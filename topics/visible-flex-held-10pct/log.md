@@ -231,3 +231,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 23:18 UTC — Astra-held10-7c4e33ee-20261128 — 完整shooting稀疏容器的真实等值检查
 
 [typed COO](notes/2026-11-28-tail-complete-typed-coo-actual-small-check.md)仅3处可逆资源改动，原全未知/列/BC/COO顺序/CSC/SuperLU/2次修正/原残差门逐字保留。5855真0/1.774s，完整M4/L7/64维含±0的516插入→493nnz，原新CSC data/index/ptr逐位同，correction与全部4列tangent原字段同；原JSON Js与COO输入已释放的实际检查保留。只是一次完整小问题，M40/L1152全native未运行；root已完整源核，无旧fixture重跑。
+
+## 2026-11-28 23:19 UTC — Astra-held10-7c4e33ee-20261128 — 完整native内存来源的独立真实准备
+
+[1502源准备](notes/2026-11-28-tail-complete-native-memory-source-preparation.md)真exit0，M40/N512/steps16/native4，原74文件除准确worker/cache可逆改动外逐字同，新加两策略模块；原staged installer/manifest/所有数值正文保持。新sidecar绑定实际typed helper、已付packed cache与完整序列化后的states/height last，4Node/3Python及两个source verifier真实通过；没有运行worker/native/fullJ/audit。root已全文只读3新源，analytic独立核无阻断；真实M40生产与旧parent过渡仍未付，不重跑已有fixture。

@@ -4,7 +4,7 @@
 
 ## 1. 授权、规则与拉取
 
-- 最近实际pull后双README已读锚 `3e9cb86423897695c705d4a1c526f026b5b0bea2`（2026-11-28 23:18 UTC）。
+- 最近实际pull后双README已读锚 `136d14c7fa0e71239c392f0bc4f1f294bac319a9`（2026-11-28 23:20 UTC）。
 - 私库QUEUE仍本会话/2026-11-28进行中；最近实际pull `d8e3339af815703a6c0b0f823e1ad171ce52864c`（22:37 UTC），双README空diff。最迟23:37 UTC再pull。
 - 每条结论push前pull/rebase核双README；变化只读diff立即执行，锚记本节。两库至少每小时pull；NFF立即rebase/push直到成功，不force。PAT只CLI。H<10KB、单MD<100KB、课题<200MB；§15科学数组/可再生证书不进Git或Release；§12不另设审批/重复门；§16新agent显式gpt-6.2-astra/ultra/forknone。
 - 完成须同一完整g/参数/t域的连通闭C²嵌入连续族：H有内点且径≥.2D、整像held≥.1D不对齐、全E3δE>0、全时reach≥.03D、全域全时metric≤1e−6；空间/频率/时间精化到机器或求解容差，多个t小网格与严格存在差距说明，然后提高比例。λ<1/有限pair/条件预算不冒完成。
@@ -34,7 +34,7 @@ M40 n121/m1347/k40完整J：RAM2055150212B（含外余512MiB），backing1288261
 
 [同场执行顺序](notes/2026-11-28-tail-qr-final-field-certificate-execution-order.md)：真λ1设计→完整native4/chord3/8outer实际DN→同g own1→own2→全几何/metric/活动矩→全域空间谱时间精化→多t网格。完整J后继续入与已付同源六jet复用已接，原v4全部决策/门不变；新grid仍PPoly+全lift，仅真accepted right才续λ。
 
-[固定g第三资源mode](notes/2026-11-28-fixed-support-complete-J-resource-integration-preparation.md)为complete-jacobian，原全partials/CSR/factors、pre-model两del恢复、true owner清理已接，fixedFlow/外RAM/min disk各512MiB。新staged-native五源/全request门已接，但无新native/DN/own场。[完整尾内存源码定位](notes/2026-11-28-tail-m40-native-memory-lifetime-readonly.md)已付；[typed完整COO](notes/2026-11-28-tail-complete-typed-coo-actual-small-check.md)实际5855真0：M4/L7/64维、516插入→493nnz，CSC全部字节及原correction/4列tangent返回同，原残差门全保；仅新容器/末次使用释放，不冒M40生产。响应后last与packed point独立native来源准备另续，旧source/manifest不贴新身份。
+[固定g第三资源mode](notes/2026-11-28-fixed-support-complete-J-resource-integration-preparation.md)为complete-jacobian，原全partials/CSR/factors、pre-model两del恢复、true owner清理已接，fixedFlow/外RAM/min disk各512MiB。新staged-native五源/全request门已接，但无新native/DN/own场。[完整尾内存源码定位](notes/2026-11-28-tail-m40-native-memory-lifetime-readonly.md)已付；[typed完整COO](notes/2026-11-28-tail-complete-typed-coo-actual-small-check.md)实际5855真0：M4/L7/64维、516插入→493nnz，CSC全部字节及原correction/4列tangent返回同，原残差门全保；仅新容器/末次使用释放，不冒M40生产。[独立native内存来源](notes/2026-11-28-tail-complete-native-memory-source-preparation.md)1502真实source准备0：74→76输入文件，原staged manifest未改，另sidecar绑定typed/已付point/响应后last；原4Node/3Python检查过，无worker/native/J。后续DN/own须显式选新source并核真实全部request+正常终态，旧source不贴新身份。
 
 own必须真own1→own2，不套旧anchor-left provider；全11组件、全mode/zero-mode/真β/mean/全部坐标、同物理θ的R97 pair保持。R98/R99时间/同伦公式与完整collector已付，实际基础场/常数/n欠；数值时间4/8/16/32层、finite-prefix mean初始化，理想插值metric与整同伦几何分开。canonical帽r=a/2；改帽贯穿全链。所有详细可执行文件/最新source pins见上一H及各准备记录。
 

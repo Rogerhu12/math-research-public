@@ -1,0 +1,72 @@
+{
+  "kind": "actual_complete_native_memory_source_preparation_only",
+  "status": "complete_source_and_syntax_preparation_returned",
+  "owned_tool_session": 1502,
+  "actual_returncode": 0,
+  "source_refs": [
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/native_complete_memory.py",
+      "sha256": "bcc23f6d18f55a7410fb098fd5085b7fed503cc79cd897bb5daebba1940befb6"
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prepare_native_complete_memory.py",
+      "sha256": "3a8adcd30240ad0825552899eaae08f27083dd97b0ffb346ec658d9734f239ca"
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/tail_worker_memory_policy.mjs",
+      "sha256": "b3752002db5c8e6efac3e43963e9f5a33791a3f73e396ff01d6cd4fa80ca45d0"
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/sparse_shooting_linear_typed_coo.py",
+      "sha256": "b92898b79b65e9da5affb9bc51af278dac2e52b32dcbd639fec6ef5fe126fe34"
+    }
+  ],
+  "bounded_point_cache": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/bounded_tail_point_cache.mjs",
+    "sha256": "7cc1a5109bd654d8b69b3dfec9120097d9d76ff12bae38f99aebbfdbce626946"
+  },
+  "original_staged_write_installer": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prepare_native_request_write_budget.py",
+    "sha256": "84242af6451f6bfb5981eecfafa27367b3c757e1cb85cdd867931090f868a511"
+  },
+  "actual_memory_sidecar": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/native-complete-memory-M40-20261128-a/native-complete-memory.json",
+    "sha256": "35ff081d06a98c736e9f0fac35d67f442a786580643994bc8645bb809e151458"
+  },
+  "actual_native_manifest": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/native-complete-memory-M40-20261128-a/native-manifest.json",
+    "sha256": "fdd27d0d6e894eb0dcdda79115729af6730b3b59df9aa845cab118db75b8a4c7"
+  },
+  "actual_staged_preparation": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/native-complete-memory-M40-20261128-a/native-write-budget-preparation.json",
+    "sha256": "c1c6fbd722f7433f594734b3c741f1535c6cbc3cdd68e9a8efaeffc1a7c252c8"
+  },
+  "original_source_topic": "/workspace/scratch/7c4e33ee17de/held10-design-work/chord-source",
+  "prepared_input_source_topic": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/native-complete-memory-M40-20261128-a-memory-input",
+  "original_input_file_count": 74,
+  "prepared_input_file_count": 76,
+  "scope": {
+    "M": 40,
+    "spacing": 3,
+    "quadrature": 512,
+    "steps": 16,
+    "projectionFloor": 0.05,
+    "orientation": 1,
+    "cuspAwareFlow": true
+  },
+  "workers": 4,
+  "actual_extra_node_syntax_checks": 4,
+  "actual_python_compile_count": 3,
+  "original_staged_verifier_passed": true,
+  "new_complete_memory_verifier_passed": true,
+  "observed_disk_free_before_preparation_bytes": 1260621824,
+  "source_preparation_budget_bytes": 34673410,
+  "native_manifest_after_preparation_modified": false,
+  "native_process_or_worker_started": false,
+  "production_response_cleanup_executed": false,
+  "real_parent_packet_transition_executed": false,
+  "old_small_linear_problem_repeated": false,
+  "new_full_height_J_or_audit_computed": false,
+  "new_accepted_field": false,
+  "original_scientific_gates_changed": false
+}
