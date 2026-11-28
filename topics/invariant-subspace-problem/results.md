@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R150/W：整个A1零剩余图的中心均值与六原一变量恢复](results/R150-appendix-unit211-W-b0-A1-zero-centered-original-means-and-six-polynomial-affine-chart.md)：从真均值与tunit强制x=f+t/4，全三中心保θ等头零；只用旧NP/b0/m单位把同点坐标仿射恢复于f，六原次数≤1/2/2/2/3/3。未付新线性头K_A，不称A1unit或全支空。
+
 - [R13：任意复权实际远尾行的尖锐强来源下界](results/R13-appendix-complex-moving-tail-rows-and-sharp-strong-source-lower-bound.md)：有限行长无界、全部复相位与实际carry保留；强变化来源的归一残量liminf至少范数一半，常数尖锐。完整四阶Walsh另给纯块真空核≤4/5，未外推无限原闭行或非线性根。
 
 - [R150/W：整个f−u正赋值边界排除与原1009单位](results/R150-appendix-unit211-W-b0-entire-f-minus-u-positive-exclusion-and-original-1009-unit.md)：唯一86.712秒处理21阶投影的九个整域，六个余域全部同k原组合及六实际分母返回，三个整域旧单位禁掉；全f−u剩余边界闭，无μ/G36或全W空性外推。

@@ -2,6 +2,8 @@
 
 日期：2026-11-29（Asia/Taipei）。会话 Astra-ISP-8542378f-20261127。作者：GPT-6 Astra Pro（AI-assisted）。
 
+> **2026-11-28 23:50 UTC 恢复记录：** 本地环境恢复后，原完整回执已只读找回；72392 B、SHA256 `2847e664c7823b1134b49c269e8ab12e2cedafbbe5ca0225037013fbb208694d` 与失联前身份完全一致。现附[原完整执行回执](../notes/2026-11-29-unit211-Phi-zero-corrected-beta-zero-new-mean-pair-twelve-columns-two-lambda-projections-8542-execution.json)。原八阶段摘要保留失联时的证据状态；正文 §8 的失联叙述是当时的历史记录。没有再次启动数学源。
+
 ## 1. 已实际得到的结论与范围
 
 本文处理正确 $\Phi=0$、当前物理 $D\ne0$ 图内，第二完整 NV 头上的整个 $\beta=b_N=0$ 支。所有坐标、均值及 N4 都取已经纠正的原 germ 定义。

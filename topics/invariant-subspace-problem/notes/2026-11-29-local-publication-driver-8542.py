@@ -30,15 +30,16 @@ def now():return datetime.datetime.now(datetime.timezone.utc).isoformat()
 def pull():
  before=txt(["rev-parse","HEAD"])
  git(["pull","--rebase","origin","main"])
- after=txt(["rev-parse","HEAD"])
- current={p:txt(["rev-parse","HEAD:"+p]) for p in EXPECTED}
+ after_head=txt(["rev-parse","HEAD"])
+ after=txt(["rev-parse","origin/main"])
+ current={p:txt(["rev-parse","origin/main:"+p]) for p in EXPECTED}
  for path,old in EXPECTED.items():
   if current[path]!=old:
    diff=txt(["diff",old,current[path],"--"])
    output({"changed_rules":path,"old":old,"new":current[path],"commit":after,"diff":diff})
    raise SystemExit(41)
  rec={"session":SESSION,"kind":"actual-local-git-pull-rebase",
-      "before":before,"after":after,"utc":now(),"rules":current,
+      "before":before,"after":after,"afterLocalHead":after_head,"utc":now(),"rules":current,
       "rulesUnchanged":True,"partialCloneFilter":txt(["config","--get","remote.origin.partialclonefilter"])}
  output({"actual_pull":rec})
  return rec
