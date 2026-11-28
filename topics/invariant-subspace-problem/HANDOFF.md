@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 486fede372b03565a3bef55942dc16bd84a5088d（2026-11-28T22:23:58.745409+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** 690ad4f47eeb5637ae5eaee032941c751b700af3（2026-11-28T22:24:09.507320+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE本会话进行中已实际核验；最近本地真实pull为2026-11-28T21:58:37.242798+00:00/28e48cab87728490c45de2b5af1728ff1224c00a，根README diff无变。公私均部分克隆blob:none。
 - **终端恢复：** 2026-11-28 21:56 UTC已恢复；本地公私重新blob:none部分克隆并真实pull。旧Actions执行身份全部保留，不重算数学。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-Haar-uniform-smoothed-graph-bridge-2415-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-Haar-whole-actual-shifted-root-graph-zero-2420-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -67,6 +67,6 @@
 
 - 原A单射/稠密像/拟幂零/非紧，普通M未知。真迹类Ky全目标稠密、核Cy⊥；每个非零像对全T循环，所有proper闭T不变L拉回=Cy⊥，此族像交点零。Cy⊥非零未付；RanKy∩RanJ0及同源Abel平方费/log→∞已付，不外推W。D非闭/固定费非localizing/闭包R无紧及MASA门冻结，未知M额外代数保持开。
 - 同源累计log费Θ(n⁵)、全尾q|pk、M有限头非Fredholm/无尾模补或幂不变闭补已付；不分裂M开，全尾不传未知限制。全C强*密度/喷射/UHF零交不付入域；指定正循环f的PXf全柱无界/C1∩Cf0/无可闭已付，普通分母路线冻结。
-- **原Haar普通格/根：** 既有I/F、Ω及真全整数逆保；逆索引r−1已勘正。新[全r原费用到移根图必要桥](results/R267-appendix-uniform-smoothed-source-graph-necessity-and-original-shifted-roots.md)：同实际来源以|s|√A_r||C^rf||保误差，统一r控制原图距离；真解析单位h_s给R_s²=C−λ_sI并保固定目标。只必要方向，不从裸图距离反推未付来源费；实际R_s全图距离下界已成随后推。
+- **原Haar普通格/根：** 新[实际移根全图零/原平滑源全排](results/R267-appendix-original-shifted-square-roots-escaping-cylinder-and-zero-strong-graph-limit.md)：任意复λ→0两解析平方根，真Haar列/全部carry给liminf dist(ξ,Graph Rλ)≥||ξ||/8，所有强图极限仅0；接全r桥得固定p*≠0任意q的inf_r m_s,r严格正下界。仅关闭当前加权曲线来源，任意闭根未排；已换可变奇次真平方族，正族裸列费用在写。
 - 真GR=RT+Q与全C自伴域可付P=RQ入域；q∤p的Q=FZR+KR第一阶整类已排，原q²结式/R171/Puiseux范围保档。真实gauge识别开。原第一正则器ell1时C∩UHF单位、非ell1全喷射平坦，不付另一分母的未知限制。
 - Haar解析循环闭包/真源费、同向量非对称双幂分类及解析单位多项式增长排除已付。非循环g、真实Green/紧扰动/负整数边界、未知域、同forcing/carry、子商损失及N=M开；全H稠密不传未知限制，正常态不代边界奇异态。

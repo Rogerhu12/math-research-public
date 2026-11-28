@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R267：全部实际移位平方根的零强图极限与当前平滑来源全排](results/R267-appendix-original-shifted-square-roots-escaping-cylinder-and-zero-strong-graph-limit.md)：任意复参数两分支的图距离下界||ξ||/8，含完整Haar carry与原相似费用；结合统一r原桥排当前全部平滑移动来源。
+
 - [R267：统一r平滑原来源到实际移根图的必要桥](results/R267-appendix-uniform-smoothed-source-graph-necessity-and-original-shifted-roots.md)：保同一来源与完整A_r费用，真实解析因子变换给固定目标图距离控制；不反向补来源或可达性。
 
 - [R150/Phi：实际C37五原权覆盖及补图五生成](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-bN-zero-original-C37-weight-cover.md)：606e首次0.5085秒完整返回C37∈(E2,E1,N1)于beta零图，保全部C37零曲线；其纯权补图五原必要代数五生成。
