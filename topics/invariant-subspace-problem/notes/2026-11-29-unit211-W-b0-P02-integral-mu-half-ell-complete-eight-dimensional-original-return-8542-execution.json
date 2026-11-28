@@ -1,0 +1,122 @@
+{
+  "bytes": 10854,
+  "sha256": "b9f4d08037fdc63096f1b7f16e7fdbae98e8277254e0d64c65b0b9b37d524f20",
+  "runner": "functions.exec V8",
+  "deadlineSeconds": 30,
+  "executionCount": 1,
+  "scope": "p1009, full k²+3k+8 field, f=1, row1=0, same mu/sigma complete four original conditions",
+  "file": "2026-11-29-unit211-W-b0-P02-integral-mu-half-ell-complete-eight-dimensional-original-return-8542.js",
+  "actualStartUTC": "2026-11-28 21:23:41 UTC",
+  "wallMilliseconds": 11,
+  "status": "completed",
+  "failure": null,
+  "recordCount": 2,
+  "stdoutBytes": 1334,
+  "stdoutSha256": "629cb91aa8ee6a6d673cb16eb9908b134e4d01f01efa35d726e5959415c69544",
+  "sourceSavedBeforeFirstCall": true,
+  "ordinaryOriginalUnitReturned": true,
+  "noGitHubActionsRunClaim": true,
+  "noRepeatedGoal": true,
+  "mathematicalRecords": [
+    {
+      "stage": "new_P02_half_ell_complete_raw_original_definitions",
+      "prime": 1009,
+      "fieldModulus": [
+        8,
+        3,
+        1
+      ],
+      "fieldDegree": 2,
+      "firstTarget": "Only entire k quadratic, f=1, row1=0 original residue component",
+      "rawNames": [
+        "q2",
+        "E2",
+        "E3",
+        "NV"
+      ],
+      "rawProfiles": [
+        {
+          "muDegree": 2,
+          "sigmaDegree": 0,
+          "terms": 3
+        },
+        {
+          "muDegree": 2,
+          "sigmaDegree": 2,
+          "terms": 4
+        },
+        {
+          "muDegree": 3,
+          "sigmaDegree": 3,
+          "terms": 6
+        },
+        {
+          "muDegree": 2,
+          "sigmaDegree": 2,
+          "terms": 6
+        }
+      ],
+      "allOriginalEmbeddingsKept": true,
+      "noP02DOrSigmaInverse": true,
+      "milliseconds": 6,
+      "statistics": {
+        "fieldProducts": 1126,
+        "fieldInverses": 29,
+        "polynomialProducts": 793,
+        "originalIdentities": 12,
+        "monicReductions": 0,
+        "columns": 0,
+        "gaussianPivots": 0
+      }
+    },
+    {
+      "stage": "new_P02_half_ell_complete_original_unit_return",
+      "rank": 4,
+      "columns": 8,
+      "quotientDimensionOverK": 4,
+      "quotientDimensionOverFp": 8,
+      "originalOrder": [
+        "q2",
+        "E2",
+        "E3",
+        "completeNV"
+      ],
+      "ordinaryMultiplierProfiles": [
+        {
+          "muDegree": 3,
+          "sigmaDegree": 1,
+          "terms": 7
+        },
+        {
+          "muDegree": 3,
+          "sigmaDegree": 2,
+          "terms": 9
+        },
+        {
+          "muDegree": 1,
+          "sigmaDegree": 1,
+          "terms": 4
+        },
+        {
+          "muDegree": -1,
+          "sigmaDegree": -1,
+          "terms": 0
+        }
+      ],
+      "originalUnitReturned": true,
+      "entireNamedQuadraticComponentExcluded": true,
+      "allOtherP02WeightsRetained": true,
+      "noModNilpotenceOrQQPromotion": true,
+      "milliseconds": 9,
+      "statistics": {
+        "fieldProducts": 2213,
+        "fieldInverses": 78,
+        "polynomialProducts": 869,
+        "originalIdentities": 23,
+        "monicReductions": 8,
+        "columns": 8,
+        "gaussianPivots": 4
+      }
+    }
+  ]
+}
