@@ -89,3 +89,10 @@
 - 因而原本原λH杀完整MW及整饱和；原Jacob端保f*λH=π2m DλH，不宣未缩df、指定首jet或whole盘单位。root/o2实读R1036 §§5–7、R1063 §§2–4及R1218–22，完整纸证，无数学执行。
 - R1223终端真推6121e529cf1217c3e95c624d4041b759520fcfbb；末真实pull c6b2e59d4e491901eda15997c72fed01ba141baa/22:12:06UTC，README空diff，attempt1。当前继续actual CM交叉配对和原完整profile，主目标OPEN。
 - 本push规则：本地真实pull至 e9dd240a5d5493c3a707a337086d01dd49496866（2026-11-28T22:12:47Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：新actual CM交叉配对公开请求
+
+- 原R1218–23实际模型付清后首次定义cross-Gram；固定59/71/83且110秒，原canonical Gram与独立过定原函数/Wronskian trace两读，保s^p和S+的−1/(3γ²)尺度。接受零值，不扩旧窗、不执行本地数学。
+- 复用既有serre-current-exact-research.yml，未改workflow/权限/路径边界；wrapper120秒。script/README运行时sha检查，五份数学源与method精确hash只标metadata pins，不冒称工作流已检查未checkout源。正文只存脚本/参数/回执hash，无raw/artifact/Release。
+- R1224终端真推0eeb9a8b76f96dd84e217fcee62c0e248cdaebe4；末pull e9dd240a5d5493c3a707a337086d01dd49496866/22:12:47UTC，两README空diff，attempt1。root完整读脚本和方法，o2窄核显示尺度；继续纸面一般p和原profile。
+- 本push规则：本地真实pull至 b6a8647ef47e89699c0ebb78f919642038bcbfbb（2026-11-28T22:13:49Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

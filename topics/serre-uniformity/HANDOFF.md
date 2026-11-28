@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：e9dd240a5d5493c3a707a337086d01dd49496866**（2026-11-28T22:12:47Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：b6a8647ef47e89699c0ebb78f919642038bcbfbb**（2026-11-28T22:13:49Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
 
@@ -51,6 +51,8 @@ R1212保实际 $\alpha$、$\Pi^2=-p$、canonical $B_s$ 和 cup 的 $2$；一般 
 **[R1224](results/R1224-original-pure-model-complete-MW-annihilation.md)已证完整 MW 消灭：** 同一 actual split-Hecke 对 $\Omega_H$ 平衡；原 P 非挠 non-CM 块只有一份 $C$ 且全部 MW 为 $F_0\beta$，挠性块第一槽为零，old/CM由根消去，异块有理 Hecke 正交。实际 Serre-tensor/image 的 $v_0i_0=Dp$ 与固定分裂系数槽证明不添 MW 复制。因此本原 $\lambda_H$ 杀整个实际 MW 及其整饱和；原端 $f^*\lambda_H=\pi_0^{2m}\mathcal D(\lambda_H)$，只在准确 $P_{\rm all}$ 称归一化本原。未缩 df、指定 Abel jet 与 whole 盘仍未宣单位。
 
 继续同一个 whole-MW 法向的原 CM 轮廓、指定有限 jet 与 whole 盘；不假整个MW总rank半秩或CM自范数unit。
+
+[新 actual CM 交叉配对探针](notes/2026-11-28-actual-CM-cross-Gram-fixed-probe-method.md)只在公开既有 Actions 跑59/71/83：原 canonical Gram与独立过定原函数/Wronskian trace两读，保s→s^p；110秒/120秒，接受零值，不预设CM自范数unit。源码/请求已备，尚无执行回执；不重跑任何旧SS/log/jet/WZ窗口。
 
 ## 其它入口与禁止重做
 
