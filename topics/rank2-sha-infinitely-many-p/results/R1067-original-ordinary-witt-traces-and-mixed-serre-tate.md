@@ -1113,3 +1113,153 @@ $$
 §112原$m_p$条件；R1073的完整$N'_p$仍要求物理$\tau$窗口，
 (CN6)的真实补偿不能删除。下一步须使用原全类的其它完整高位或其它正面输入，
 不重复此已关闭的变参路线。
+
+## 125. 普通位真实局部四阶整除与第四条完整Serre–Tate迹
+
+**已证明。** 沿§122取 $p>211$ 在原正规标记域完全分裂。固定原 $E_{17}$、$\mathfrak f=34\sqrt{-3}$、$\varepsilon$、$M$ 与完整平滑算子。通常全 $\Sha(E_{17}/\mathbb Q)[p^\infty]$ 无限时，在§122的同一个普通位有
+$$
+ \sum_T\varepsilon_T\sum_{R\in E[\alpha]^\times}
+      u_R^{-3}F_4((R,e_R)-(T,X_T))=0,
+ \qquad F_4=Z^4-6xZ^2-8yZ-3x^2.                              \tag{CO1}
+$$
+这里 $e_R=\operatorname{red}((pX_R-[u_R])/p)$ 是(CK3)的实际第二Witt位。以下证明同时给出其三次质量；(CO1)没有单独证明完整曲率读者消失。
+
+### 125.1 同一普通位的当地整除和有限化
+
+在 $\mathfrak p$ 完成，写 $\beta=\psi_{17}(\mathfrak p)$ 为形式Frobenius、$\alpha=\bar\beta$ 为分离同源，$a=\alpha\bmod p\ne0,1$。取 $V=\rho_{\mathfrak p}$，增广系数 $W_0=V^{-1}(1)=\rho_{\bar{\mathfrak p}}$ 在本位未分歧。这正是(CL3)在formal端取 $[A]^{-1}$、étale端取平凡驯角的原分量。§112.7(CB15)先在两个变量都保留的当地模 $P=H^1(K_{\mathfrak p},\mathbb W)\simeq\Lambda_2$ 中给
+$$
+ \operatorname{loc}_{\mathfrak p}\boldsymbol Z\in I^sP,
+ \qquad s=2+\operatorname{corank}_{\mathbb Z_p}\Sha[p^\infty]\ge4 .
+$$
+它使用全域首齐次项与非挠有理点的局部Tate正交性；(CB15)是在取另一变量增广以前成立的。全域只使用§105的系数截断消失。
+
+现在对这个当地模作原Shapiro第二层专门化，保留完整两方向、原标记及原逆Tate作用，再取 $p^2$ 系数。若当地射线代数有多个因子，先保其全直积：有限群在因子上的置换与限制、Kummer同构、幂映射全相容，取指定因子只在群环算子完成以后进行。没有对未分歧次数作除法。把规范可逆的 $103^2-103[g_{103}]$ 除去并同步作 $\theta^6=17$ 的物理运输，得到(CL1)的原 $r_2=e_\omega M(P_2+R_2)$。记 $l,e$ 为真正formal、étale野作用，$\mathfrak J=(l-1,e-1)$。每个源增广生成子在此层作用为一项 $d g-1=(g-1)+(d-1)g$，其中 $g$ 是 $l,e$ 的积、$d\equiv1\pmod p$ 是原Tate标量。四个这样的因子展开，无 $d-1$ 的部分在 $\mathfrak J^4$，恰有一个者在 $p\mathfrak J^3$，至少两个者在 $p^2$。故
+$$
+ r_2\in(\mathfrak J^4+p\mathfrak J^3)\mathcal P_2
+                       \pmod {p^2\mathcal P_2}.                 \tag{CO2}
+$$
+这里没有用全域 $I^4H^1$。
+
+对 $s_0\in\mathbb F_p$ 取 $h_*=l^{s_0}e$、$N=\sum_{i=0}^{p-1}h_*^i$，$L$ 用(CL2)的真实截断对数，$r=p-4$。有 $N(h_*-1)=0$，故在 $N$ 后 $e-1$ 换成 $l^{-s_0}-1\in(l-1)$，且 $L\in(l-1)$。无 $p$ 部分包含 $(l-1)^{r+4}=(l-1)^p\in p(l-1)$，由 $l^p=1$ 的二项展开即得。有 $p$ 部分包含 $p(l-1)^{r+3}\in p(l-1)$。因此 $NL^rr_2\in p(l-1)\mathcal P_2+p^2\mathcal P_2$。按§122.1的同一绝对微分，$S=\zeta_{p^2}-1$，$t=(1+S)^p-1$，$e_0=p(p-1)$，$v_S(t)=p$，$v_S(\mathfrak D)=2e_0-p$。纯formal的 $(l-1)$ 保证 $pS\Omega$ 边界；把 $S,t$ 暂作独立变量时，$\partial_t$ 的常项在 $L^r$ 后为零，因为它对平移指标至多一次且 $r\ge2$。故固定 $t$ 的 $D_S$ 同有该边界。
+
+沿§122.2的原核商、整截面 $s_B(q)$ 和 $f_B(q,X)$，(CL4)的余量 $O(t^{p-1})$ 的 $S$ 阶为 $p(p-1)>3p$。除共同因子后的准确边界 $e_0+1-rp=3p+1$ 给
+$$
+ \sum_{A,B\in\mathbb F_p^\times} A^rD_X^r
+ f_B((1+S^p)^{s_0A/B},(1+S)^{[A]}-1)=0\pmod {S^{3p+1}} .
+$$
+在 $S^{3p}$ 格取 $s_0^3$ 系数。只有 $q$ 方向的三次Taylor项能出现，系数 $(A/B)^3D_q^3/6$；$A^{r+3}=1$ 而 $\sum_A1=-1$。所以
+$$
+       \sum_{B\ne0}B^{-3}D_q^3D_X^{p-4} f_B(1,0)=0.          \tag{CO3}
+$$
+
+### 125.2 三阶水平热方程
+
+继续用(CL7)的真正水平 $D_X$ 和 $\vartheta=\log q$。它们可交换。先对 $\log M_A$ 使用(CG13)，最后再施 $D_X^{p-3}$，这保留Igusa微分随基的全部变化。写 $\mathcal T=\mathcal T_A$ 如(CG11)，$\kappa=A'(0)$ 是真正单位，$A(\vartheta)=\kappa\vartheta+O(\vartheta^4)$。由 $C_{01}=(9/2)/(4A^3+27)$，$C_{01}(0)=1/6$、$C_{01}'(0)=C_{01}''(0)=0$。原驯标记水平且 $\mathcal T$ 与群律相容，因此
+$$
+ D_q^3\log M_q|_0=\frac{\kappa^3}{12}\sum_T I_T
+              \tau_{-\widetilde T}^*(\mathcal T^2F_2|_{A=0}).
+$$
+全部式子先在通用 $A$ 族微分。直接由(CG11)得
+$$
+ \mathcal T F_2=2(C_{11}-xC_{01})Z^2-4C_{01}yZ
+                      -(6A+2A^2x+9x^2)/(4A^3+27).
+$$
+中心 $\mathcal T x=(yZ+x^2)/3$、$\mathcal T y=(x^2Z+xy)/2$、$\mathcal T Z=-(xZ+y)/6$。再次求导时，显式项 $-6A/(4A^3+27)$ 另贡献 $-2/9$。代 $y^2=x^3+1$ 正得
+$$
+ \mathcal T^2F_2|_{A=0}=-\frac{yZ^3+3x^2Z^2+3xyZ+y^2}{9}
+                         =\frac{1}{72}H^2F_4 .
+$$
+最后一式可直接对 $(H+Z)F_3=F_4$ 微分两次核定。于是 $D_q^3\log M_q|_0=(\kappa^3/864)H^2\sum_T I_T\tau_{-\widetilde T}^*F_4$。在中心 $D_X=hH$；先前真实水平截面的值仍是 $(R,e_R+b_0u_R)$，$b_0$ 由(CL8)固定。(CO3)的共同因子 $h^{p-3}\kappa^3/864$ 为单位，$u_R=Bu_0$。完整 $\mu_6$ 权中 $H^{p-1}$ 为零权，$u_R^{-3}F_4$ 的权为 $-1$，留下原 $\varepsilon$ 支。得到(CO1)左式在真实框上加 $H^{p-1}$ 后为零。
+
+### 125.3 逐点Cartier与固定框的消去
+
+(CL11)的图上留数证明同样适用于 $k=4$。在真 $\alpha$ 图 $Z^p-aZ-G=0$ 上，$F_4\omega$ 在核点的简单极留数是 $4t_R^3$。这是完整留数，因为 $\sigma(z)=z+O(z^7)$；$t_R^p=at_R$。Cartier逐留数取 $p$ 根给因子 $a^{-3}$；全纯余项由 $F_4\omega$ 的 $\mu_6$ 权 $1-4\equiv3\pmod6$ 与 $\omega$ 的权 $1$ 不同而为零。按(CL11)由 $k=0,1,2,3$ 的Appell平移展开到全部纤维，得
+$$
+ (a-H^{p-1})F_4(P,Z)=a^{-3}F_4(\operatorname{Fr}P,aZ+G(P)).
+$$
+在真实水平标记求值，$\beta^\natural$ 使 $u_{\beta R}=a u_R$，并留下共同的 $-\kappa_F u_R$ 竖校正，$\kappa_F=(\alpha-[a])/p\bmod p$；$\widetilde T$ 固定。按 $R\mapsto\beta R$ 重标，最高项系数为 $a^{-3}a^3=1$，全部其余项是(CL12)的三个低行经真实共同框平移，另有由 $\sum_T\varepsilon_T=0$ 杀的常数。故最高项余系数 $a-1$ 是单位。再按相同Appell式去掉(CL8)的固定 $b_0u_R$，即得(CO1)。
+
+### 125.4 完整四次有限轨道及第三个Witt质量
+
+令 $b_U=u_U^{-3}$。对 $E[\alpha]^\times$ 上的质量 $d_U$，取底椭圆函数 $M_d$，使 $M_d\omega$ 的非零核点留数为 $d_U$，$O$ 处留数 $-\sum_Ud_U$，仅有这些简单极。存在性是椭圆曲线简单主部的留数判据，唯一至常数；总质量为零时规定 $M_d(O)=0$。下式前三种质量各由非平凡 $\mu_6$ 权使总和为零，最后一种允许在 $O$ 有极。令 $S_4(T,Z)=\sum_{U\ne O}b_U F_4((U,e_U)-(T,Z))$，则存在两个标量 $\lambda,c$，使
+$$
+ \begin{aligned}
+ S_4={}&4F_3M_b-12F_2M_{be}+12Z M_{b(e^2+x_U)}\\
+      &-4M_{b(e^3+3x_Ue-2y_U)}+\lambda Z+c .
+ \end{aligned}                                                \tag{CO4}
+$$
+在 $T=U\ne O$，左式留数为 $-4b_U(e_U-Z)^3$。右式的 $F_3$ 给 $-8y_U b_U$，$F_2$ 给 $12x_U b_Ue_U$，最后质量恰抵消这两项；$Zx_U$ 项也由第三质量准确相消。在 $O$ 纤维，$F_3,F_2,Z$ 的极均至多简单，前三个 $M_d(O)=0$，所以唯一可能的差是标量简单极；$Z$ 在 $O$ 图的留数为一，$\lambda$ 恰消此极。全局正则余项的竖次数至多四且小于 $p$，据(CG12)后的次数引理为常数。这证明(CO4)。在原驯标记 $Z=X_T$ 作 $\varepsilon_T$ 全和，$\sum\varepsilon_TX_T=\sum\varepsilon_T=0$ 杀掉最后两标量。式(CO1)因而带有完整 $u_U^{-3}(e_U^3+3x_Ue_U-2y_U)$ 质量；它与R1073(AY7)的跨素数比较仍待证明。
+
+### 125.5 第四次真实二挠及 $\delta$ 分布
+
+沿§119的 $E_b:y^2=x^3+b$，$\mathscr L$ 为任一原角色的全标记平移，$\mathcal O$ 与这些真实挠平移交换。取非零二挠或 $\delta$ 挠点 $S=(c,d)$，其规范 $Z_S=0$，$m=(y-d)/(x-c)$、$x'=m^2-x-c$、$y'=-y+m(x-x')$、$Z'=Z+m$。直接展开得
+$$
+ \tau_S^*F_4-F_4
+ =4Z^3m+6Z^2(2x+c)+4Z(3y+d)+4x^2-2cx+c^2 .
+$$
+为核最后一项，令 $Z=0$。此时差为 $m^4-6x'm^2-8y'm-3x'^2+3x^2=4(c-x)m^2+8ym-6cx-3c^2$；而 $(y+d)m=(y^2-d^2)/(x-c)=x^2+cx+c^2$，结论即得。取(CI2)两条原全分布。二挠三个 $c$ 满足 $\sum c=\sum c^2=0$，$\sum m=3\widehat g$，全式除十二。两非零 $\delta$ 挠点有 $c=0$，$d=\pm\sqrt b$，$\sum m=2g$，全式除八。两式共有 $3xZ^2+3yZ+x^2$；相减给
+$$
+ \mathscr L(\mathcal O F_4)
+   =-24\mathscr L(\mathcal O(Z^3(g-\widehat g)))
+   =-4\mathscr L(\mathcal O(Z^3 D\log\mathfrak h)).
+$$
+另以 $\mathscr D_\delta=\tau_{(0,\sqrt b)}^*-\tau_{(0,-\sqrt b)}^*$ 作差，得
+$$
+       \mathscr D_\delta F_4=-8\sqrt b\,(Z^3/x-Z).              \tag{CO5}
+$$
+线性补项来自 $4Z(d_+-d_-)$。这些式子可用于(CO1)的整个真实轨道。这一步未将 $Q(P-T)$ 换作 $Q(P)-Q(T)$。
+
+### 125.6 保两个完整有限Fourier和的单变量主单位矩
+
+下面先在特征零用(CL8)的**实际**水平框，然后才约化。设 $\mathfrak f_0=34\sqrt{-3}$ 是原导子的固定生成元，$A=\mathfrak f_0\alpha$，$\bar A=\bar{\mathfrak f}_0\beta$，所以 $A$ 为本位单位而 $v_p(\bar A)=1$。$R_r=rR_0$ ($r\in\mathbb F_p^\times$)，$u_{R_r}=r u_0$。$[r]$ 是真实Teich提升；$c,h$ 是(CL8)与(CL7)固定的两个Igusa单位，$D_X=(1+t)\partial_t=hH$。定义 $1\le k\le4$ 的完整特征零值
+$$
+ E_k=\sum_{t,r}\varepsilon_t[r]^{1-k}
+     F_k\big((R_r,X_{R_r}-c[r]/p)-\widetilde T_t\big).
+$$
+所求约化只另有原外角 $u_0^{1-k}$。$X_{R_r}-c[r]/p$ 是真实整坐标，未将 $X_{R_r}$ 单独约化。
+
+为确定Fourier常数，取 equianharmonic 物理格 $\Lambda$，$S_\Lambda=\operatorname{area}(\mathbb C/\Lambda)/\pi$，
+$\Theta(z,w)=\sigma(z+w)/(\sigma(z)\sigma(w))$。六次对称给格的zeta拟周期 $\bar\lambda/S_\Lambda$；于是 $X_Q=\zeta(Q)-\bar Q/S_\Lambda$。规范中心移位核为
+$$
+ \Theta_{Q,0}(z,w)=e^{-w\bar Q/S_\Lambda}\Theta(z+Q,w),
+ \qquad
+ \Theta_{0,Q}(w,z)=e^{-w\bar Q/S_\Lambda}\Theta(w,z+Q).
+$$
+二者准确相等。对 $V\in E[\bar A],Q\in E[A]$ 用完美配对
+$$
+ e_A(V,Q)=\exp((\bar A V\bar Q-A\bar VQ)/S_\Lambda).
+$$
+其不依赖代表，由格对偶和 $A Q,\bar A V\in\Lambda$ 得。真正的分布为
+$$
+ \Theta_{0,Q}(w,z)=\frac1{\bar A}
+    \sum_{V\in E[\bar A]} e_A(V,Q)
+                      \Theta_{V,0}(w/\bar A,Az).               \tag{CO6}
+$$
+核证时把 $w$ 换成 $\bar A w$、把 $z$ 换成 $z/A$。在 $w=-V$ 两侧留数均为 $e_A(V,Q)e^{-z\bar V/S_\Lambda}/\bar A$，在 $w\mapsto w+\lambda$ 下均乘 $e^{z\bar\lambda/S_\Lambda}$。一般 $z$ 的这个次数零非平凡线丛没有全纯截面，延拓即证。原公式中的 $1/z$ 项在 $Q\ne O$ 时由全字符正交消失。所有真正用于求值的标记非零；按下面的原驯Gauss和先消去非primitive $V$ 后，亦不在 $V=O$ 取单项奇值。
+
+因为 $w/\sigma(w)=1+O(w^6)$，$n![w^{n-1}]\Theta_{Q,0}(0,w)=F_n(Q,X_Q)$ 对 $1\le n\le4$ 全部成立。故(CO6)的 $z^0w^{n-1}$ 系数为
+$$
+ F_n(Q,X_Q)=\frac{n}{\bar A^n}
+       \sum_V e_A(V,Q) H^{n-1}Z(V,X_V).
+$$
+此处与全 $Q=R_r-T_t$ 原和配对解释；万一 $V=O$，先作原驯字符和，整项为零。此推导也可在两形式变量中先对全部 $t,r$ 求和，再令 $z=0$。规范挠抬升与群律相容，故左式就是平移后的原值。竖平移 $-c[r]/p$ 的 Appell 展开中，第 $n$ 项的外系数为 $\binom{k}{n}(-c/p)^{k-n}[r]^{1-n}$，$n=0$ 整项由 $\sum_t\varepsilon_t=0$ 消失。
+
+写 $V=U+P_j$，其中 $U\in E[\bar{\mathfrak f}_0]=E[\mathfrak f_0]$，$P_j$ 为真实formal点 $1+t=\zeta_p^j$。两交叉因子因阶互素而一。固定和 $T_t=tT_1$ 同一标记的 $U_*=T_1$，置
+$$
+ C=\sum_t\varepsilon_t e_A(U_*,-T_t),\qquad
+ e_A(P_j,R_r)=\zeta_p^{\ell jr}\quad(\ell\in\mathbb F_p^\times).
+$$
+在 $U=sU_*$ 处 $e_A(sU_*,tT_1)=e_A(U_*,\bar s tT_1)$；原 $\varepsilon(\bar s)=\bar\varepsilon(s)$ 给驯和恰为 $C\varepsilon_s$。非primitive $s$ 处为零，因为原 $\varepsilon$ 的准确导子是 $\mathfrak f$；primitive 的Gauss和与其逆角色配对之积为 $\varepsilon(-1)N\mathfrak f$ 的单位倍，所以 $C$ 是 $p$ 单位。$C$ 与 $\ell$ 对全部 $n$ 都是同一对实际常数。由标准代数Kronecker系数与上述根单位等式运输到选定 $p$ 进嵌入；也可从已给的代数 $F_n,H^{n-1}Z$ 与有限配对直接读出同一身份。
+
+令 $\mu_U$ 是整函数芽 $Z((U,X_U)+\operatorname{formal}(1+t))$ 的Amice分布。$U$ 原始且阶素于 $p$，故此芽整。置 $\mu_\varepsilon=\sum_U\varepsilon_U\mu_U$；$U\mapsto-U$ 给其变换准确为 $-f_\varepsilon$ 的真实formal芽。$\sum_{j=0}^{p-1}\zeta_p^{j(\ell r+x)}=p\,1_{x\equiv-\ell r\ (p)}$，而 $H^{n-1}$ 乘 $(x/h)^{n-1}$。因此连接点与全部 $r$ 求和后，恰给 $p(-[\ell]/h)^{n-1}\int_{\mathbb Z_p^\times}\langle x\rangle^{n-1}d\mu_\varepsilon$，$\langle x\rangle=x/[x\bmod p]$。以 $n\binom kn=k\binom{k-1}{n-1}$ 合并全部 $n$，得到
+$$
+ E_k=\frac{Ckp}{\bar A}
+       \int_{\mathbb Z_p^\times}
+           \left(\frac{K\langle x\rangle-c}{p}\right)^{k-1}
+                       d\mu_\varepsilon(x),
+ \qquad K=-\frac{[\ell]p}{h\bar A}.                          \tag{CO7}
+$$
+这是一条特征零全和等式，无须令 $K=c$ 或舍去框的真Fermat位。
+
+最后，令任一真一变量范数单位 $V$ 的泛函为
+$\Lambda_j(V)=\int_{\mathbb Z_p^\times}\langle x\rangle^j\,d\mu_{D_X\log V}(x)$。它整且连续；$D_X\log([d]^*V)$ 的分布是 $d$ 倍的 $x\mapsto dx$ 推前，Tate因子 $d^{-1}$ 精确抵消前面的 $d$。所以 $g_d$ 在该泛函上的特征为 $\langle d\rangle^j$（逆生成子取倒数，整除相同）。于 $j=0$ 它杀 $I$，$j\ge1$ 在 $I^s$ 上取值于 $p^s$。原 $M$ 的另一 $\bar\varepsilon$ 支被 $\mu_6$ 的非平凡权杀，$f_\varepsilon$ 支与 $D_X\log M$ 的平凡驯角只差已给的物理单位；(CB17)和原平滑也都是完整单位。(CB15)推至真正单变量LT塔故使(CO7)的 $k\le4$ 各值在 $p$ 中。这样说明第四行确有(CO4)–(CO5)的曲线几何，同时其完整Gauss测量已由原单变量主单位矩蕴含；没有将它另计独立的算术强迫。

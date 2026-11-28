@@ -413,3 +413,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1067 §124：普通第二严格窗口准确回到原物理系数
 
 已证明：原真实LT参数的完整补偿由固定δ单位及全有理原函数给出，逐项保整性和全部标记留数；严格2p−2窗口无条件等于a m_p^ε。固定变参常数由Cartier零杀，剩余误差经全函数D^(p−2)x^(h+1)=−x^pL_p逐点抵消。此门是§112既有条件，不是裸τ母量N′的强迫。 [同编号全文](../results/R1067-original-ordinary-witt-traces-and-mixed-serre-tate.md)。
+
+### R1067 §125：同一普通位的第四完整Witt迹及真Gauss矩
+
+已证明：原当地I^s、s≥4在第二层准确给J⁴+pJ³，真pS边界读到三阶ST混合导数；保显式−2/9热项、全部第二Witt位和固定框，得到u⁻³F₄完整必要零。全有限轨道保e³+3xe−2y及O补极，真2/δ身份保反δ的线性−Z；两个完整Fourier和又将它准确读成原一变量至三阶主单位矩，未计独立算术加强。 [同编号全文](../results/R1067-original-ordinary-witt-traces-and-mixed-serre-tate.md)。
