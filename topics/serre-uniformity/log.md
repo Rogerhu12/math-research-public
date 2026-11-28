@@ -237,3 +237,10 @@
 - o1原证/root逐步核p²扰动、分部端点、F_B正则化、全部Pochhammer首次p因子和长段边界。无数学程序；不从零段跨奇异递推强推矛盾。末区首unit跳与完整终点另在R1243。
 - R1240非快进立即连续pull/rebase，attempt5真推8e4c4c0bd9336aea98c7729468d800bff5ea13db。五次实际pull/readme空diff依次be14a34077e5678673616643b5dbedc4fe932c7e/23:09:17、483a2a9a92da32ebfd24bcf85ac2fc40a7a1bc62/23:09:32、66a87e656ba52c153b73759ec91e06475d2faf1b/23:09:46、8e9b3a2fa7a8488928ea586bc12f4069624710b7/23:09:57、2aff36968bd4e7458f373f166ebc510351dc0f64/23:10:11UTC；每次即时按同规，未force。主目标OPEN。
 - 本push规则：本地真实pull至 89f92aa2849e3ed1158c10e8ee08dcd146c4ec31（2026-11-28T23:12:09Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1242 actual平方Cauchy低次模型
+
+- 原Lagrange基二导数的1/(s−t)项由PF根式精确抵消，全部SS含s0；对角由PF再导数锁s(s³+7)/(6r)。完整插值D单射与deg界给纯代数kerE=TA，但actual Q字典只在原new子空间使用。
+- Qeval=diagμ P_F E、平方diagμ E^(p)diagμ^(p)E保所有canonical相位/Frob；不再高展开K0，不先假平方可逆/三对角/CM自normunit。global原证/root逐式核全部显示式及scope，全文纸面无数学执行。H逐字归档before-square-Cauchy-model压缩O4历史。
+- R1241真推9f8f4b0f29034526e4adb287847c1d71e528d4df，末pull89f92aa2849e3ed1158c10e8ee08dcd146c4ec31/23:12:09UTC，README空diff。主目标OPEN。
+- 本push规则：本地真实pull至 33a3574561cac770a996ba8dac599b6ce4c380f3（2026-11-28T23:13:15Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

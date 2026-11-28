@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原SS平方Cauchy与actual Cartier平方低次表示（已证明，R1242）**：[R1242](results/R1242-original-SS-square-Cauchy-Cartier-matrix.md)原PF使完整SS插值矩阵一阶Cauchy项精确消掉：E_st=−2r_sA′_s/[A′_t(s−t)²]，E_ss=s(s³+7)/(6r_s)。全插值纯代数kerE=kTA；实际字典仅原new，Qeval=diagμ P_F E，Q²=diagμ E^(p)diagμ^(p)E，μ=2rA′/(Bs²A′_sp)，外系数不再Frob。去高K0但未假三对角/平方可逆/全p循环。
+
 - **原第一jet的第二共振p²源与双零整段传播（已证明，R1241）**：[R1241](results/R1241-original-second-resonance-and-marked-jet-plateaux.md)原literal B的balanced Saalschütz整提升在长端赋值2，逐因子modp²及完整分部给 $S_K/p=(F(K)-c)/3$（ℓ≤K≤5N+3）。原e=0恰S_m∈p²。外A五段估值保m与4N+3后真极，各增量全整；准确e=K4=0 iff T_N=T_m=0 iff T_j全为零于N≤j≤5N+3。此传播来自实际p-adic值，未跨递推奇点；末区仍须保。
 
 - **标记两序列的最小三/二阶与共同四阶（已证明，R1240）**：[R1240](results/R1240-original-separated-marked-sequences-minimal-recurrences.md)三条极轨道自证A、B、u皆无有理不定和，给新literal T_K最小阶恰3、U_K恰2；原T算子作用U为h_K u_(K+1)，1/3整数轨道总阶−2迫h≠0，故共同最小阶恰4且明确。只属自由char0序列，不跨模p奇异点搬初值；共同零仍待真实p-adic比较。

@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：89f92aa2849e3ed1158c10e8ee08dcd146c4ec31**（2026-11-28T23:12:09Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：33a3574561cac770a996ba8dac599b6ce4c380f3**（2026-11-28T23:13:15Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H逐字前态](handoff-archive-2026-11-28-before-Lame-half-contraction.md)、[最新open前态](open-archive-2026-11-28-before-paired-CM-criterion.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H逐字前态](handoff-archive-2026-11-28-before-square-Cauchy-model.md)、[最新open前态](open-archive-2026-11-28-before-paired-CM-criterion.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：完整一般p与未付算术门
 
@@ -40,21 +40,21 @@ R1237实际Teich/Fay折并含±1平方及gauge权二项，四axis得κ=(37−28�
 
 [R1239](results/R1239-original-Gaussian-Lame-adjacent-rows-and-masked-prefix.md)原双向Lamé给每个内部相邻列矩阵，行列式(s(s−1))²+4在p≡3mod4全unit，余项严格低层且整。中央重叠d_m=−4λ_(m+1)/5；准确t_s递推消上半forcing，$4t_m\lambda_{m+1}/5+\sum_3^m v_j\lambda_j=G_{p-3}(Z-Z')/2$ 非对角unit。全mask为同一低半部分和条件，I保全部Bernoulli-prefix与principal末项；该非零端值尚未与所有观测矛盾，不把恢复当排除。
 
-## O4：同一实际pure模型、完整MW与CM盘
+## O4：同一actual pure全MW与原CM盘
 
-固定原p=6n+5=12g−1、m=3n+2、a=m²、e0=m(p+1)、r=1−b³、A=bQ(b³)，P=(p−1)D0。[R1182–1217](results.md)完整原尺度/角色/整角/全CM与SS节点沿本次逐字前态。两deck完整返回S=−3γ²𝒟T，正包含A；完整V=−8·2^mν e_n(S)/A1。原T0=b²r^(n−1)给unit45343；S+=−br^n的全CM-profile零但完整V也unit，二者不可擅认wholeMW法向。
+固定p=6n+5=12g−1、m=3n+2、a=m²、e0=m(p+1)、r=1−b³、A=bQ(b³)，P=(p−1)D0。R1182–1217全部整角/角色/SS及CM node来源沿本次逐字前态。两deck完整返回S=−3γ²𝒟T，正含A；全V=−8·2^mν e_n(S)/A1。T0=b²r^(n−1)给unit45343；S+=−br^n全CM-profile零而全V也unit，不能擅认wholeMW方向。
 
-R1218/19同一算术Serre tensor/image付fi=p、if=U，BMg=VMH、j=V⁻¹B及实际 $\mathcal D=\pi^{-2m}f^*:H_{-a}\simeq q\Gamma_{all}$；new df余核(π^(p−1))^(2n)⊕(π^p)，正中心多一阶不删。R1220同一μ/p经合法PD与Fil消p给主拟极化；Fil=graph(π²ᵐT)、actual Lie=RM+，B=P(Π·,·)完美对称。Π仅在完整crystal，原Gram=3γ²Bs²1_(t=sp)/2。
+R1218/19同一Serre-tensor/image付fi=p、if=U、BMg=VMH、j=V⁻¹B，实际 $\mathcal D=\pi^{-2m}f^*:H_{-a}\simeq q\Gamma_{all}$；new df余核(π^(p−1))^(2n)⊕π^p。R1220同一μ/p经合法PD/Fil消p给整主拟极化，Fil=graph(π²ᵐT)，Lie=RM+，B=P(Π·,·)完美对称；Π只在完整crystal，原Gram=3γ²Bs²1_(t=sp)/2。R1221第二PD付2n Smithunit及actual CM饱和核/首中心kA，不跨任意同源搬jumps。
 
-R1221第二PD给redD=A_aT，2n非零Smithunit；actual CM image识别kerT为饱和CM线，首中心kA。R1222 Q=TΠ自伴、Dδ自伴且反交换；B(·,QDδ·)交替，根CM。全log深a−1+weight a付vH=π^(−a−2m)enew logHf(E_mP)实际整，T0全值unit使λH=B(DδQvH,·)本原。
+R1222 Q=TΠ自伴，Dδ自伴且反交换；B(·,QDδ·)交替根CM。全log深a−1+weight a付vH=π^(−a−2m)enew logHf(E_mP)整，T0全值使λ=B(DδQvH,·)本原。R1223 actual first-PD i*ΨT=πhT，vT=−mΣT_s e_sp/(rA′)，唯一DTA=A输入为CM核。R1224同一split-Hecke、P非挠nonCM块一份C/全部MW=F0β、P挠块第一槽零、CM/old根和异块正交，付λ杀完整MW及整饱和；只准确Pall归一本原。
 
-[R1223](results/R1223-original-high-PS-first-PD-and-explicit-pure-Lie-operator.md)实际first-PD给i*ΨT=πhT、vT=−mΣT_s e_sp/(rA′)，Q矩阵保s^p/Bs与所有因子。唯一DTA=A正输入恰CM核；原Wronskian独立付自伴。[R1224](results/R1224-original-pure-model-complete-MW-annihilation.md)同一split-Hecke平衡，P非挠nonCM块一份C且全MW=F0β；P挠块第一槽零、CM/old根、异块正交。实际Serre tensor不添MW复制，故λ杀全MW及整饱和。只准确Pall归一本原，不宣未缩df/Abeljetunit。
+R1229原CM Cartier0给唯一全局uHA（所有有限p极和m个∞已付，deg_bHA=p−2），B(vT,vTA)/γ²=−6mΣF_T(s)HA(s^p)，Tstar截断超几何，Fstar含r^(m+1)。actual Q在Fp输入为Cartier，一般系数C∘σ，两B块明确。旧actual cross probe run46195606859/job141135977211，source2a08c8018247dcbefff3c196114bf4123ee4e41a，0.168秒，59/71/83 S+cross=9/11/76；两读一致，仅有限证据，不重跑或假CM自normunit。
 
-[R1229](results/R1229-original-CM-Cartier-primitive-and-Frobenius-trace.md)Cartier0给唯一全局uHA，全部有限p极及m个∞已付，deg_bHA=p−2。B(vT,vTA)/γ²=−6mΣF_T(s)HA(s^p)；Tstar截断超几何、Fstar含r^(m+1)。实际Q在Fp输入恰原Cartier，一般系数保C∘σ，两B坐标块明确。
+[R1233](results/R1233-actual-whole-MW-Cartier-period-and-paired-CM-criterion.md)原period L=[Y^(n+1)]T/A，真实对偶ε²消掉；完整Tλ=dκ/γ²(b²t−−t+)，t+=G+⁻¹A_Cᵗℓ−、t−=G−⁻¹B_Cᵗℓ+，G+B_C=A_CᵗG−。已付odd-Q全MW族成对j步输入b²(A_CB_C)^jt−−(B_CA_C)^jt+，同一n维矩阵迫j<n够。混合CM共用原unit旗标，仅当完整D-return前n jets列空间含最后基向量才得H(w)/w全盘unit；两个分量可抵消，不能分拆wholeMW。
 
-[actual CM交叉探针](notes/2026-11-28-actual-CM-cross-Gram-fixed-probe-receipt.md)run46195606859/job141135977211，source2a08c8018247dcbefff3c196114bf4123ee4e41a，0.168秒，59/71/83 actual S+ cross=9/11/76，原Gram与独立过定原函数/trace吻合。只有限证据，不重跑/扩扫或假CM自范数unit。
+[新paired probe回执](notes/2026-11-28-actual-whole-MW-paired-CM-criterion-probe-receipt.md)：source e7241b4274038dbaf7b244b333615fee30a36bc3，run46199170720/job141147258821，0.222秒success。59/71/83 paired及wholeCM jet秩9/11/13，最后列入像；两period读法与Q逐基逐根532/782/1080次核全过。仅同一c1盘有限证据，非全曲线分类或全p；不重跑/扩扫。一般p原cyclicity与CM非退化继续。
 
-[R1233](results/R1233-actual-whole-MW-Cartier-period-and-paired-CM-criterion.md)完整原周期L(T)=[Y^(n+1)]T/A及同一κ，实际对偶次序号ε²消掉，给完整 $T_\lambda=d\kappa/\gamma^2(b^2t_--t_+)$。t+=G+⁻¹A_Cᵗℓ−、t−=G−⁻¹B_Cᵗℓ+，G+B_C=A_CᵗG−，Cartier两块及Frob全保。已付odd-Q wholeMW族在输入成对为b²(A_CB_C)^jt−−(B_CA_C)^jt+；同一个n维矩阵迫j<n生成。混合首中心共用原CM单位旗标。仅当其完整D-return的前n jets列空间含最后基向量时，才得H(w)/w全盘unit。全p该条件仍未付；两deck可抵消，不能只读一个分量。[新完整法向探针回执](notes/2026-11-28-actual-whole-MW-paired-CM-criterion-probe-receipt.md)：source e7241b4274038dbaf7b244b333615fee30a36bc3，run46199170720/job141147258821已success，0.222秒。59/71/83的paired及wholeCM jet秩均为n=9/11/13，最后列入像；两period独立读、原Q逐基逐根532/782/1080次及Gram全过。仅此原c1盘有限证据，不称全模曲线或一般p分类，不重跑/扩扫。继续一般p cyclicity与完整CM非退化。
+[R1242](results/R1242-original-SS-square-Cauchy-Cartier-matrix.md)原PF使完整SS插值矩阵一阶Cauchy项精确消掉：E_st=−2r_sA′_s/[A′_t(s−t)²]，E_ss=s(s³+7)/(6r_s)。全插值纯代数kerE=kTA；实际字典仅原new，Qeval=diagμ P_F E，Q²=diagμ E^(p)diagμ^(p)E，μ=2rA′/(Bs²A′_sp)，外系数不再Frob。去高K0但未假三对角/平方可逆/全p循环。
 
 ## O3/O5/O6及永久边界
 
