@@ -47,3 +47,10 @@
 - curl前条已核run46188811427/job141114685245成功，真推8395767ce27a4cdda04d902a5342029b63a579a3；末pull4a1c4f7097a3b783fa6540faf5896dc1d5c4e138/20:54:51.018432UTC，两README空diff。20:57起API限流，21:44:52单次退避检查恢复；期间仅纸面证明，不伪记pull。H/open超限前逐字归档before-actual-pure-image。
 - root/global/o2核实际coeff槽、全部映射顺序、两Hodge包含与V/F；全文纸面无数学执行。继续同一个精确余切、主拟极化、wholeMW与原CM jet；主目标OPEN。
 - 本push规则：公开Actions真实pull至 e12a0ebe3afbc01401a956fd1f87ee9487c25507（2026-11-28T21:48:50.488623+00:00），两README diff为空；本次真实git推送，主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1219 准确实际余切格
+
+- 同一个actual f/i与原Γ_all的整分裂给D=π⁻²ᵐf*的真实满射和单射，f*ω=π²ᵐRP_all；原正饱和额外centre精确使new df的Smith为π^(p−1)共2n、π^p共1，未删除最后一次π。
+- root原证，global/o2核character基、contravariant复合方向、全部deck满射与对偶；数学分隔符按根README4统一为$，无数学程序执行。i*的结论仅限显示最高格与pure交，指定C/wholeMW继续。
+- R1218已由run46193438752/job141129203884真推1a91ee12460267e3c6ce626f8968043b83d79d8a；非快进后立即再次pull/rebase，attempt2成功。末真实pull e12a0ebe3afbc01401a956fd1f87ee9487c25507/21:48:50.488623UTC，全部三次README空diff。
+- 本push规则：待本公开Actions真实pull及两README差异核验后自动记录。

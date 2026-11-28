@@ -1,43 +1,35 @@
 {
   "schema": 1,
   "session": "Astra-serre-24b8836b-20261126",
-  "source_branch": "serre-astra24-publish-actual-pure-image-r1218-20261128",
-  "request_id": "original-actual-pure-cuspidal-image-r1218-20261128",
-  "message": "serre: construct the actual one-p pure model and its integral special Frobenius comparison",
-  "last_read_rules_commit": "4a1c4f7097a3b783fa6540faf5896dc1d5c4e138",
+  "source_branch": "serre-astra24-publish-exact-pure-cotangent-r1219-20261128",
+  "request_id": "original-actual-pure-cotangent-lattice-r1219-20261128",
+  "message": "serre: prove the exact pure cotangent lattice and actual differential Smith factors",
+  "last_read_rules_commit": "e12a0ebe3afbc01401a956fd1f87ee9487c25507",
   "rules_git_blobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/serre-uniformity/README.md": "6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7"
   },
-  "previous_request_git_blob": "6deb7751b2676cc21c624fbe454ffa0f0d775914",
+  "previous_request_git_blob": "08acd78cda4778918a02e5438d43a4e072719ddd",
   "files": [
     {
-      "path": "topics/serre-uniformity/handoff-archive-2026-11-28-before-actual-pure-image.md",
-      "previous_git_blob": null
-    },
-    {
-      "path": "topics/serre-uniformity/open-archive-2026-11-28-before-actual-pure-image.md",
-      "previous_git_blob": null
-    },
-    {
-      "path": "topics/serre-uniformity/results/R1218-original-one-p-cuspidal-model-and-special-BT-Frobenius.md",
+      "path": "topics/serre-uniformity/results/R1219-original-actual-pure-cotangent-lattice-and-Lie-Smith.md",
       "previous_git_blob": null
     },
     {
       "path": "topics/serre-uniformity/HANDOFF.md",
-      "previous_git_blob": "b68d532dc5c4c46b4eda9655f97ac0fe8ba5cfa8"
+      "previous_git_blob": "f2ab1a03f5f3f27a14dded56372b27e7992d2a41"
     },
     {
       "path": "topics/serre-uniformity/open.md",
-      "previous_git_blob": "e9c027ef4aaac751337dbe5b41c6045e360a25fe"
+      "previous_git_blob": "767c701d46c770c51fc62c9c4343c9c819207645"
     },
     {
       "path": "topics/serre-uniformity/results.md",
-      "previous_git_blob": "d6daa25bac243bdc27ce2500341438a8ec0a2449"
+      "previous_git_blob": "addceeed0dea5911d495a710e86d92375e6ddb16"
     },
     {
       "path": "topics/serre-uniformity/log.md",
-      "previous_git_blob": "07a6935a618fe3ba06af5dde627d70cab3d2a30e"
+      "previous_git_blob": "3ea08c481c2cef2c7aa626250f79d73f8d8eff34"
     }
   ]
 }
