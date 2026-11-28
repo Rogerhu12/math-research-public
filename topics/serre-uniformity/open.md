@@ -78,6 +78,8 @@ R0=g/U^(m+1)、K=UDR0，DK=1+v²R0/U。e0 iff原有限空间存在唯一H0，K40
 
 [R1194 §9.12](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)保持同一p=6N+5的literal W_K，全部0≤j≤N准确有W_(N+j)=(-1)^j C_N/(1/2)_j·Σ_(n=0)^N(n+2/3)_j c_n Δ_+^j h_n。先Q中完整Whipple；首邻唯一unit端项与首p共振边界抵消。一般j的真实balanced Saalschütz伴随及T_j对偶付全Green式，外端两个p零×至多一p极严格在pZp。h只读到2N，j=N+1不延；这给WZ全部安全shift的同原Newton矩接口，不宣两jet非同时零。
 
+[R1194 §9.13](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)同literal W_K全部K<ℓ=(p−2)/3逐项p整；K=ℓ仅(r,s)=(0,ℓ)有一阶极，pW_ℓ=−2(ℓ!)²/[(4/3)_ℓ(3/2)_ℓ]单位。任意固定Q[K]阶τ递推的leading Aτ必含3K+3τ+2（无穷p原极强迫）。若恰一重，DA14付末τ个整W值的unit组合；保固定分母/分子例外、N+τ≤ℓ和全段leading不零条件。不将e/W_N两零冒充τ个初值全零。
+
 [原Hahn双WZ公开请求](notes/2026-11-28-original-hahn-companion-double-wz-method.md)固定literal-N双和W_N，HC.21给w(−1/2)=−K W_N/12；换s,t三角坐标后全边界已付。仅在QQ(N)[s,t]求阶1–4的exact证书，最大210×246，两份独立恒等校验后才作固定小N转录审计；不扫prime/拟合。预算3600/90秒，完整source/request/method pins见请求。已推12fab4ff；公开run46182457620/job141094852232正在exact证书阶段，尚无数学结论，原双零仍开。
 
 ## O2：原 Gaussian 全 good-mask 与共同纤维

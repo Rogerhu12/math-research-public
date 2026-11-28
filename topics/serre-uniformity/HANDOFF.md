@@ -6,23 +6,25 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：de7b778a48a4ce2d545ae596672050f0e6c57615**（2026-11-28T20:28:32Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：8583440a2a623618191df6639de01cdd8004bb88**（2026-11-28T20:31:24Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H逐字前态](handoff-archive-2026-11-28-before-actual-highest-CM.md)、[最新open前态](open-archive-2026-11-28-before-principal-CM-auxiliary.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H逐字前态](handoff-archive-2026-11-28-before-Hahn-first-pole.md)、[最新open前态](open-archive-2026-11-28-before-principal-CM-auxiliary.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：完整一般p与原实际算术来源
 
 [R1003/R1128](results.md)保full N_ns，R317整j/固定K/σ1/二三小域/小惯性C³未全关。good≥floor(p/16)+3、forced Ω(p/logp)，候选O(p^1.5logp)不排点；惰性CM不推Q-CM，小aux仍大，原abelian−1整支保留。
 
-[R1131–81](results.md)原class4/proper杯积/Heis全塔、ordered/BCH filling、SS全CM参考、三Brandt单位理想、43格Frob有限算法和绝对LT/CM全norm均已付，不重造source。R1177 physical=−synt，原reference shear/Δ及λ∞=21(1+p⁴)/11不删。R1175/76算法未执行；一般共轭路径J/B、同源组合的实际非零、Har(1,3,4)、全部七坏支与whole盘继续；有限非CM I不提升为CM I∞。全部常数/normal/σ/cross沿open和原文。
+[R1131–81](results.md)原class4/proper杯积/Heis全塔、ordered/BCH、全CM参考、三Brandt单位理想、43格Frob算法和绝对LT/CM全norm已付。R1177 physical=−synt及λ∞=21(1+p⁴)/11保；R1175/76未执行。一般路径J/B、实际非零、Har(1,3,4)、七坏支/whole盘继续，有限非CM I不提升CM I∞；全部原常数沿open。
 
 ## O1：原两jet、Hahn与真实双WZ
 
 [原Dixon/quadric/Hermitian](results.md)的Padé双缺陷、首余项unit、Jordan/normal=12tr(adjQ A²)、六123映射全部p次补偿、D⁶J=B、第7jet和同T三极norm均已付。指定e/K₄、114余项/b₆非零仍开；R1183全张量不代R1192指定C₄a。旧窗口/phase/端点只消费。
 
 [R1194 §§1–9.12](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)原companion Lw=−v/a,w0=0；两零iff P(1/4)=Q(1/4)=0。原全部Whipple/调和/Cauchy伴随及单位外因子已付，余门准确M(1)=I(MZ)=0，首共振2N+1不略。同p=6N+5的全部0≤j≤N有literal W_(N+j)=(-1)^j C_N/(1/2)_j·Σ(n+2/3)_j c_n Δ_+^jh_n；真实balanced Saalschütz与完整Green边界付所有shift，两个p零×至多一p极先合后约化。h至2N，j=N+1不延；不代e/K₄非同时零。全部源/尺度和端点沿open/原文。
+
+[R1194 §9.13](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)同literal W_K全部K<ℓ=(p−2)/3逐项p整；K=ℓ仅(r,s)=(0,ℓ)有一阶极，pW_ℓ=−2(ℓ!)²/[(4/3)_ℓ(3/2)_ℓ]单位。任意固定Q[K]阶τ递推的leading Aτ必含3K+3τ+2（无穷p原极强迫）。若恰一重，DA14付末τ个整W值的unit组合；保固定分母/分子例外、N+τ≤ℓ和全段leading不零条件。不将e/W_N两零冒充τ个初值全零。
 
 [原双WZ请求](notes/2026-11-28-original-hahn-companion-double-wz-method.md)固定原literal-N双和，换s,t后全三角边界已付。仅QQ(N)[s,t]阶1–4exact证书（最大210×246），两独立恒等校验后才审固定小N转录；不扫prime/拟合。3600/90秒预算，外层3570+kill30；pins见request。已推12fab4ff，run46182457620/job141094852232正在exact阶段，尚无数学回执；运行登记d63a2fbb已推。只按实际完整certificate/失败范围消费，不重跑旧窗。
 
@@ -42,9 +44,9 @@ H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Rel
 
 [R1209](results/R1209-original-complete-RC-CM-contraction-and-endpoint-readout.md)负S的全部SS regular与三CM analytic项严格相消，6/t及static顶项全付，完整V_m(S)=−8·2^mν e_n(S)/A1，E_S=−v²F³S/A1，t=vG/F。同actual返回E_DT=−(tT/A)″，e_n(DT)=−(m+1)(m+2)[t^(m+1)]T/A；C还乘−3γ²。不据此跳过实际Lie。
 
-[R1210](results/R1210-original-pure-cuspidal-return-log-unit.md)原T₀=b²r^(n−1)实际高PS返回给e_n(𝒟T₀)=−45343/(860160Q0)，45343=166²+3·77²，p≡2mod3迫全支非零。完整V(C(T₀))=γ²2^mν45343/(35840Q0²)为unit，V|ker𝔠本原。§7同一原CM profile恰二次且w²unit；b²的首CM值−41/4，得到(V,首CMλ)aggregate单位minor。仍未付F0-balanced/指定C/whole-MW法向单位。
+[R1210](results/R1210-original-pure-cuspidal-return-log-unit.md)T₀=b²r^(n−1)实际pure返回的完整V=γ²2^mν45343/(35840Q0²)单位；45343=166²+3·77²、p≡2mod3付全分支。V|ker𝔠本原。§7同一CM profile恰二次且w²unit；b²首CM值−41/4给(V,首CMλ)aggregate单位minor，仍不代F0-balanced/指定C/whole-MW。
 
-[R1211](results/R1211-original-whole-highest-character-projector-integrality.md)q整性扩到全部最高σ权m²的Γ_all。新增centre h1·db/u在SS产生normal m、pole m的unit，higher h只低pole；高PS同次数界排除。故Γ_all=qΓ_all⊕(1−q)Γ_all，正deck πdb/u方向仍保。不能照搬负底单射或宣布整个R-Hodge/BT整分裂；继续原Π/Φ/极化与正例外方向。
+[R1211](results/R1211-original-whole-highest-character-projector-integrality.md)q在全部最高σ权m²角色格Γ_all整并分裂，正/负/旧deck均含。新增πdb/u的SS pole m与高PS次数界已付。不能称整个R-Hodge/BT已split；正例外的实际返回与环境饱和现沿R1214–15。
 
 [R1212](results/R1212-original-arithmetic-quadratic-twist-and-highest-Frobenius.md)原两平方类ε是actual Jac(1,−1)，完整G-multiplicity Vm/V1由χ_p=χ_(−p)真twist，保δ与CM/nonCM；回N线仅有理。highest Čech给Ff_h=−Aω_h/4；τ=B²使α纯置换，Π²=−p。原B(f̃_s,f̃_t)=3γ²B_s²·1_(t=s^p)/2为k双线性、δ自伴。只付generic ambient Gram，未付pureLie限制。
 

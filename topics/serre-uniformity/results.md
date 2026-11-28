@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原 literal Hahn 首极与任意递推的必要前导因子（已证明，R1194 §9.13）**：[R1194 §9.13](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)同literal W_K全部K<ℓ=(p−2)/3逐项p整；K=ℓ仅(r,s)=(0,ℓ)有一阶极，pW_ℓ=−2(ℓ!)²/[(4/3)_ℓ(3/2)_ℓ]单位。任意固定Q[K]阶τ递推的leading Aτ必含3K+3τ+2（无穷p原极强迫）。若恰一重，DA14付末τ个整W值的unit组合；保固定分母/分子例外、N+τ≤ℓ和全段leading不零条件。不将e/W_N两零冒充τ个初值全零。
+
 - **原最高 CM 线的准确角色与真实商拉回因子（已证明，R1212 §8）**：[R1212 §8](results/R1212-original-arithmetic-quadratic-twist-and-highest-Frobenius.md)按R575实际+κ4家族，最高Vm的CM标签仅k=m，固定系数嵌入上一条正deck线。原完整BT给余切权−a；正确扭向固定h₄⁺满足全q级数g_m⁺≡Θ_q^(m−1)h₄⁺ modp，含全部坏指标。真实CM商f的最高余切拉回在R1215饱和基上generic系数∈π^(2m)W、centre系数∈π^pW，故π^(−2m)f*ω_CM∈qΓ+。不宣这些系数unit，不把CM线认作S+或A，也不将Fourier同余代实际中心比较。
 
 - **原最高纯尖点的准确环境 Hodge 饱和格（已证明，R1215）**：[R1215](results/R1215-original-highest-cuspidal-ambient-Hodge-saturation.md)取actual正Ω_A首centre=A，全部generic值/centre零层/CM零层/有理链均零，故Ω_A∈πΛ；Ω_A/π完整special恰db/u，惯性a−1。其余n个generic底与它独立，饱和约化+Nakayama给Lsat,+=ΣRΩ_j⊕RΩ_A/π、Lsat,+/(RqΓ+)=R/(π)，角色a(n份)、a−1(1份)；负RqΓ−已饱和。这里只是原ambient Hodge交及代数对偶，不把它称实际Néron Lie/BT，不由generic Gram完美推pure限制完美。

@@ -839,3 +839,10 @@
 - 原CM BT余切权为−a。对实际商f的最高余切拉回，使用R1215真饱和基及σ的准确系数角色，generic系数为π^(2m)W、centre为π^pW，直接给π^(−2m)f*ω_CM∈qΓ+；未借R1190 Lie inclusion作错误对偶上界，不宣共同p因子消失、S_CM=S+或A、Fourier常数是中心单位。root原证/o2独核标签/扭向/指数及全q输入，global实读8.4独核实际商/BT槽/饱和交和因子PASS。旧R1212前缀逐字保留，无数学程序。
 - R1215已真实推47c56a3db608f6e21460f244fdf12af2da4fd4c1，20:20:59UTC pull/read d40cb3c80a104ffa5cad7a543dfad76a8b4d9634，两README diff空。H压缩前逐字归档before-actual-highest-CM；O1完整shift公式及旧来源仍在原文/open。原双WZ run46182457620在20:24:25仍exact运行，未重跑。
 - 本push规则：本地真实pull至 de7b778a48a4ce2d545ae596672050f0e6c57615（2026-11-28T20:28:32Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126
+
+- R1194 §9.13/DA11–14：同literal W_K在K<ℓ=(p−2)/3全部逐项p整，K=ℓ唯一(r0,sℓ)极给pWℓ=−2(ℓ!)²/[(4/3)ℓ(3/2)ℓ]单位。任意固定有理多项式递推的leading必有3K+3τ+2；用全部充分大p≡5mod6和同一首极，非有限拟合。
+- 若leading因子一重，完整端点给末τ整W值的unit线性组合。保固定分母、Bτ固定值分子及整数例外对应的有限素数，并显式补N+τ≤ℓ；传播还需全段leading单位，原e/W_N两零不能当τ个初值全零。候选ed7ef402b54b25934ce5d8c94e9175f93bd52dfb、blob da5e62d2c416a3a31aa1945abebb3657f47ad5b8；root全文核唯一极/因子/端点号，o2独核首极及无限p，旧§9.12前缀逐字保留。纸面无程序，不预宣正在运行的WZ已有证书。
+- R1212 §8已真实推b87b6e84beab7c83658f2f44b99f47408962976f，20:28:32UTC pull/read de7b778a48a4ce2d545ae596672050f0e6c57615，双README diff空。H压缩前逐字归档before-Hahn-first-pole。
+- 本push规则：本地真实pull至 8583440a2a623618191df6639de01cdd8004bb88（2026-11-28T20:31:24Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
