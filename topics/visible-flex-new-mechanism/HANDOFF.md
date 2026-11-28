@@ -1,6 +1,6 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。** 会话 **Astra-new-mechanism-8cdb3418-20261128**，2026-11-28。完整候选尚未满足 README。逐字旧账及全部原失败/已付状态见[截至R782首请求的逐字交接](handoff-through-R782-first-request-20261128.md)及其完整祖链，继续沿其中逐层原档。不得重做已登记科学或抹账。
+**进行中，未完成。** 会话 **Astra-new-mechanism-8cdb3418-20261128**，2026-11-28。完整候选尚未满足 README。逐字旧账及全部原失败/已付状态见[截至R780首请求的逐字交接](handoff-through-R780-first-request-20261128.md)及其完整祖链，继续沿其中逐层原档。不得重做已登记科学或抹账。
 
 ## 规则、同步与当前环境
 
@@ -26,19 +26,17 @@
 
 **R773 原63接纳/65全J的三阶段已自然终态。** [完整原费用及真实失配](notes/2026-11-28-r773-original-63-accepts-complete-three-stage-natural-terminal.md)，run46192096621/job141124993389/21:45:45success；原2.133GB artifact15281559041。5284保留/0回收，16671列/1400叶/234试步，634.859746706秒；末501x SHA fd8e21b1…、trust3、frozen null。η.0040906774/θ≈−2.25e−10/macro−.295；原3阶段不重，R778换三周期同实体。原严格核不移给改变后的谷logit(−.1760854,−3.9088307)。
 
-**R775 原实际位置首单已自然完成。** [完整真实F/六jet与三Gram](results/R775-a-periodic-two-field-position-on-the-entire-real-annulus.md)原216/1080列、十姿保留。run46193116519/job141128202202/head36de551a…于22:27:35 success；16接受/16完整J与谱，phase .008/degree5/iter4，1080q SHA98fe415a…；第17J已付714列，next [714,720]。η .279077/.278067未fit，wall1584.077238663/archive705.636198968，2135六列批/12810列。23.465GB artifact15284171470/1b358541…原件range接收中，首完整日志已存；R779先在此实际q加零两轴，接欠366+2列，不能注销原pending。
-
-**R779 全相位两个U的非共面实物种子已构造。** [真轴速度正余量与同一周期位置](results/R779-a-monotone-axis-and-two-noncoplanar-physical-U-arcs.md)。双宽肩保持X′>.180x0′、额外轴二导<8.42；真实轴向控制在两U中心弧都降低混合平方积分，四真点体积>.00009tλ。一个统一但未定量的小t保两开带/刚袖六迹及准确周向g；原径长、全周混合、全壳厚度及宏观运动仍待完整求解。
+**R775 原16接纳与714列前沿已完整登记。** [12205原事务、12810列、16全J/全谱及全部原费用](notes/2026-11-28-r775-original-16-accepts-and-paid714-position-frontier.md)。run46193116519/job141128202202于22:27:35自然success；23.465GB artifact15284171470/1b358541…；原终态/续态/账已range逐字核，wall1584.077238663/archive705.636198968。phase .008/degree5/iter4/1080q98fe415a…，η.279077/.278067，只有0fit；第17J原714列保留，next[714,720]。
 
 R766原三层、R768连续实体、R769表示障碍、R774真条带、R776真帽二阶、R777纬圈零模的全部结论和严格资格界线，见上引逐字交接及各正式结果；均不重原排程。R778三周期全实体包和R782稳定高圈修复正接真实原终态，R780全高模响应继续。
 
-**R779 双轴218/1082完整列消费者已发布。** [完整六jet/三Gram/两U三重积/整壳](notes/2026-11-28-r779-complete-two-axis-position-and-all-material-columns.md)八源全文核，零新增系数时原实体/列/合格QR精确继承，raw/scaled补全零奇异方向。首入口将直接接R775 .008原714列；后续补.002与剩余真姿，暂未触发。
+**R779 准确从原714列续解全实体。** 八源及[首入口/全账范围](notes/2026-11-28-r775-original-16-accepts-and-paid714-position-frontier.md)根全文核：.008原q嵌零两轴、warm真继承，另付缺366+2列，raw/scaled全谱保所有零方向。原0姿/两hull/16接纳/16J+714均保，随后补.002及其余全十姿。真实父件/WF170分钟/1800科学秒先发布，再最后触发请求。两U非共面种的限定证明仍见[原结果](results/R779-a-monotone-axis-and-two-noncoplanar-physical-U-arcs.md)，全壳尚未解。
 
 **R782 稳定高圈完整续单已实际运行。** [同实体法导与原3e−4方向门](results/R782-stable-normal-derivatives-on-the-two-real-zero-circles.md)保原137对象/89列/529.563625147秒；64真实高圈行用稳定恒等，四新实扰动/全谱/试步全存。75项绑定/2400秒，末request headb7f832cc…触发run46198092844，自22:43:42运行，未读进行中日志。请求public_rules_read_commit误取同一H行的私库7441e…，真实公开sourcefirst为22:38:15/80b98a6c…，最终pull22:43:33/0b2d6437…；原字段未参与科学身份/运行pull，显式[来源更正](notes/2026-11-28-r782-public-read-metadata-correction.md)，不重触发。
 
-**R778 三个真实纬圈周期与全幅同实体校正已装成。** [完整纸证](results/R778-three-exact-latitude-periods-and-low-mode-radial-shooting.md)及[全算子范围](notes/2026-11-28-r778-full-low-mode-shooting-and-same-material-physical-corrector.md)根全文核。保R773原501q/trust3/全部原费，真目标sinθ=.02,.06,.13,.21,.275；全高模/两原生幅/低迹三隐根/两实体六jet与所有物理门保持。两侧列与方向完整原向量逐个保存，参考切换列入branch；62项/2400秒，末head0889ccfb…/request4e7a03b5…已触发，不冒已通过。
+**R778 三个真实纬圈周期与全幅同实体校正已装成。** [完整纸证](results/R778-three-exact-latitude-periods-and-low-mode-radial-shooting.md)及[全算子范围](notes/2026-11-28-r778-full-low-mode-shooting-and-same-material-physical-corrector.md)根全文核。保R773原501q/trust3/全部原费，真目标sinθ=.02,.06,.13,.21,.275；全高模/两原生幅/低迹三隐根/两实体六jet与所有物理门保持。两侧列与方向完整原向量逐个保存，参考切换列入branch；62项/2400秒，末head0889ccfb…/request4e7a03b5…触发run46198932549，自22:54:01运行，未读进行中日志。
 
-**R780 原真实双核的物理Wronskian和全二阶实体已装订。** [有向两帽泛函、4/5/6真实非共振、轴锚与六jet](results/R780-physical-wronskians-and-the-real-two-kernel-second-order-shape.md)根全文核；原342896响应单位/17775核单位/242732材料单位继承，不重五档β。三真实Δ须各自严格离零才输出全场；含零保未定，不冒共振/全非线性。新有向β/Cx/Cz与完整胞的混导/周期单列付费。入口局部变量遮蔽已在首运行前修正，47项绑定/2400秒，sourcefirst再requestlast。
+**R780 原真实双核的物理Wronskian和全二阶实体已装订。** [有向两帽泛函、4/5/6真实非共振、轴锚与六jet](results/R780-physical-wronskians-and-the-real-two-kernel-second-order-shape.md)根全文核；原342896响应单位/17775核单位/242732材料单位继承，不重五档β。三真实Δ须各自严格离零才输出全场；含零保未定，不冒共振/全非线性。新有向β/Cx/Cz与完整胞的混导/周期单列付费。入口局部变量遮蔽已在首运行前修正，47项绑定/2400秒，末请求head825d464c…/SHA3b1ab6e2…已触发，实际run待查。
 
 ## 已闭原子问题，不重排程
 

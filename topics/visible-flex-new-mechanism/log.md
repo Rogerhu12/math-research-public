@@ -342,3 +342,7 @@ R761末段原费用用语定点更正为wall880.705914869秒和原累计science 
 ## 2026-11-28 22:56:27 UTC｜R780真实两帽Wronskian及完整二阶实体
 
 **R780 原真实双核的物理Wronskian和全二阶实体已装订。** [有向两帽泛函、4/5/6真实非共振、轴锚与六jet](results/R780-physical-wronskians-and-the-real-two-kernel-second-order-shape.md)根全文核；原342896响应单位/17775核单位/242732材料单位继承，不重五档β。三真实Δ须各自严格离零才输出全场；含零保未定，不冒共振/全非线性。新有向β/Cx/Cz与完整胞的混导/周期单列付费。入口局部变量遮蔽已在首运行前修正，47项绑定/2400秒，sourcefirst再requestlast。
+
+## 2026-11-28 23:02:33 UTC｜R775全部自然原费及R779准确714列后继
+
+**R775 原16接纳与714列前沿已完整登记。** [12205原事务、12810列、16全J/全谱及全部原费用](notes/2026-11-28-r775-original-16-accepts-and-paid714-position-frontier.md)。run46193116519/job141128202202于22:27:35自然success；23.465GB artifact15284171470/1b358541…；原终态/续态/账已range逐字核，wall1584.077238663/archive705.636198968。phase .008/degree5/iter4/1080q98fe415a…，η.279077/.278067，只有0fit；第17J原714列保留，next[714,720]。 **R779 准确从原714列续解全实体。** 八源及[首入口/全账范围](notes/2026-11-28-r775-original-16-accepts-and-paid714-position-frontier.md)根全文核：.008原q嵌零两轴、warm真继承，另付缺366+2列，raw/scaled全谱保所有零方向。原0姿/两hull/16接纳/16J+714均保，随后补.002及其余全十姿。真实父件/WF170分钟/1800科学秒先发布，再最后触发请求。两U非共面种的限定证明仍见[原结果](results/R779-a-monotone-axis-and-two-noncoplanar-physical-U-arcs.md)，全壳尚未解。
