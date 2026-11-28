@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：0b0abe00b51c2826e7b2f3cdca9781f27c61a27e**（2026-11-28T23:01:41Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：15f9cdf8b0ee352a1fe3a5a436c34bed8beb815f**（2026-11-28T23:03:43Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
 
@@ -23,6 +23,8 @@ R1131–81原class4/proper杯积/Heis全塔、ordered/BCH、全CM参考、三Bra
 R1194完整原Dixon/Hahn与指定e/K4保持，全部旧公式/窗口沿本次前态。R1225/27得J_N=11u_(N+1)/18−U_N/18−M2/9，e=0给U_N=0但W_N=0不加J_N=0。R1226第二极带真实3F2/monodromy及indicial界迫原有理W递推≥4。旧WZ run46182457620/job141094852232：τ1/2无末shift、τ3求核3510.18秒timeout、τ4未试；回执与curl规范已登记，不重跑。
 
 R1230只排固定char0Gosper；R1232完整有限Cauchy在2/3unit但高半不删，M2=T(N+1)/P0仍未付端值非零。R1234付原K4高半Green桥与Y完整端项；R1236同一C(x)一阶源CN/18、C(1/6)=6M1给 $K_4=\mathrm{explicit\ unit}\cdot T_N$（e=0），$T_N=\sum_{r\le s\le N}A_sB_r$。新literal T_K三阶递推不与原W_K混同；共同零继续。全部准确核/单位在[results](results.md)，新Bprefix原插值桥在推，不另挑旁值。
+
+[R1238](results/R1238-original-prefix-Hermite-interpolation-and-first-jet.md)原T_N内B的全Cauchy有N个二重零，prefix F满足F−F(z−1)=F_B，故原网格x_i=−1/3+i上F=c,F′=d且dunit。原Hermite权恰R1236的d_i，准确 $F-c=\kappa S^2 C(-z-1/3)/V$，κ全定unit。原e=0恰F(m)=c；原第四jet仍同一prefix的A加权短留数。该共同网格导数不代F′(m)或短和unit。
 
 ## O2：原Gaussian全good-mask与完整Fay边界
 

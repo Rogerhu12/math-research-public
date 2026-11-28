@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原prefix Hermite插值与同一第一jet（已证明，R1238）**：[R1238](results/R1238-original-prefix-Hermite-interpolation-and-first-jet.md)原T_N内B的全Cauchy有N个二重零，prefix F满足F−F(z−1)=F_B，故原网格x_i=−1/3+i上F=c,F′=d且dunit。原Hermite权恰R1236的d_i，准确 $F-c=\kappa S^2 C(-z-1/3)/V$，κ全定unit。原e=0恰F(m)=c；原第四jet仍同一prefix的A加权短留数。该共同网格导数不代F′(m)或短和unit。
+
 - **原mixed Fay径向投影与实际principal差（已证明，R1237）**：[R1237](results/R1237-original-mixed-Fay-radial-projection-and-principal-difference.md)Teich径向平均在特征零准确隔离原I，r=±1保原平方，Fay两支完整折并。加gauge必须保权二w(T+U)；四axis全核给 $\kappa_p=(37-28(2/p))/4$ 单位，$d_m=\Delta(\mathcal L_m-2wF_{m-1})/\kappa_p$ 为同一实际principal差的严格低层二次读取。原mask只剩此项加低偶Bernoulli出现例外，不添I/Sreg/低差零。
 
 - **原标记第四jet的可分离三角源（已证明，R1236）**：[R1236](results/R1236-original-marked-jet-separated-triangular-source.md)同一M的Cauchy C(x)真实一阶源CN/18，零点极乘积整体处理；C(1/6)=6M1保原e。高半解 $V_s=3C_NH_s\sum_{r\le s}B_r/4$，准确I_(1/2)(MY)=M1·原行+CN YN T_N/4，T_N=Σ_(r≤s≤N)A_sB_r。e=0时原K4是显示unit×T_N；新literal T_K有三阶因子递推，不与原W_K的≥4界混用。共同零仍开。

@@ -102,6 +102,8 @@ R0=g/U^(m+1)、K=UDR0，DK=1+v²R0/U。e0 iff原有限空间存在唯一H0，K40
 
 [R1236](results/R1236-original-marked-jet-separated-triangular-source.md)同一M的Cauchy C(x)真实一阶源CN/18，零点极乘积整体处理；C(1/6)=6M1保原e。高半解 $V_s=3C_NH_s\sum_{r\le s}B_r/4$，准确I_(1/2)(MY)=M1·原行+CN YN T_N/4，T_N=Σ_(r≤s≤N)A_sB_r。e=0时原K4是显示unit×T_N；新literal T_K有三阶因子递推，不与原W_K的≥4界混用。共同零仍开。
 
+[R1238](results/R1238-original-prefix-Hermite-interpolation-and-first-jet.md)原T_N内B的全Cauchy有N个二重零，prefix F满足F−F(z−1)=F_B，故原网格x_i=−1/3+i上F=c,F′=d且dunit。原Hermite权恰R1236的d_i，准确 $F-c=\kappa S^2 C(-z-1/3)/V$，κ全定unit。原e=0恰F(m)=c；原第四jet仍同一prefix的A加权短留数。该共同网格导数不代F′(m)或短和unit。
+
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 
 [R1179 §§14–15](results/R1179-original-Gaussian-CM-norm-and-middle-Tate-moments.md)先作原q_i²低阶Weil收缩再取纯Tate幂，现付全部奇3≤s≤p−2的c_s=βE_(s−1)Bp−s/(2sC^(s−1))，包括m₀=(p−1)/2。新取原CM α≡1 mod12、n=Nα非平方，真实一般isogeny θ_α有κ=n−n^(−m₀+1)=2n单位；全ray norm/同根/全嵌入与原normal保同一常数。先K后restrict原局部F，不添2。完整Z_p已统一含principal及−βTU^(p−3)/3+βU^(p−2)/6两carry；不除Euler/Bernoulli。principal差仍无mask，低偶R仍乘原(1−B_(p+1−2R)^(p−1))；完整Fay/邻行与actual共同纤维继续。

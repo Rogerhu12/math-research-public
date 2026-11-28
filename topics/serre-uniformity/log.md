@@ -209,3 +209,10 @@
 - o2原证，root逐式核Fay符号、边界/整性、四axis、unit及全mask代入；全文纸面无数学执行。继续Lamé两向同源低层关系及全部余项，不外推共同纤维。
 - 新paired探针回执已真推6f31e11d278802b7d75b8f0b5be187e2eed66b96，末pull3c6017fd82369f58b0327b6aa48454b0d3cc825d/22:59:34UTC，README空diff。主目标OPEN。
 - 本push规则：本地真实pull至 0b0abe00b51c2826e7b2f3cdca9781f27c61a27e（2026-11-28T23:01:41Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1238 原prefix与第一jet的Hermite桥
+
+- 原B全Cauchy有N二重零，完整prefix差分保末端；共同网格值c/导数d，次数迫dunit。Hermite权比恰原C分子d_i，0留数锁κ，准确e=0 iff F(m)=c，第四jet仍同一prefix短留数。共同网格单位不传指定m导数或加权短和。
+- o1原证/root逐式核全留数/端点/权比/尺度，全文纸面无执行。进一步A全留数运输已识别会回到旧HC.20，只作为循环边界，不包装重复结论；继续实际两jet。
+- R1237真推07e5275678e7413a0ef9b4e9956b9cc3c32ae443，末pull0b0abe00b51c2826e7b2f3cdca9781f27c61a27e/23:01:41UTC，两README空diff。主目标OPEN。
+- 本push规则：本地真实pull至 15f9cdf8b0ee352a1fe3a5a436c34bed8beb815f（2026-11-28T23:03:43Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
