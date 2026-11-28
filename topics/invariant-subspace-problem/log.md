@@ -109,3 +109,9 @@
 - 终端21:56恢复，原cwd不存在后合法重建；公库blob:none部分clone/pull21:57:54到7fa669494d6bb4574c2dbdd5786ab36ce57d3be6，私库21:58:37到28e48cab87728490c45de2b5af1728ff1224c00a，README无变、QUEUE仍本会话进行中。旧functions缓存清空，全部未推稿已按原blob/SHA恢复，无数学重跑。
 - 新Phi纯原JX身份及λ仿射同构已逐式成；J是旧A0支付，不重复结论，X单位精确限U0/dZ原开条件。源05e3fc/6098B/SHA511a2263。
 - 本地授权发布器只接命令行认证、真实pull核规则/单结论commit/push，拒推立即rebase再推；不执行数学。继续D零单µ首次输入、Phi完整C37及Haar真图闭支，普通ISP未完成。
+
+2026-11-29 06:08 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 2385本地push遇非快进，立即pull --rebase并核规则无变后第二推成功main bfe4adb8a2800ef0efa3bd41dc1e7e70c5800b06；22:03:35实际pull后cbb211e4b0e9d6004ebc1f6aa4e5890e6b67ac7c，已记HANDOFF。发布器循环变量名冲突已修复，只恢复未提交文本，不重算数学。
+- 新纯原D零参数化：µ/A2/B3/T及2µ+3由D/K/q2强迫非零，完整QL_D=−2ueT付新Q头；全部权唯一同µ恢复，原W仅一单变量必要式，保σ零与模秩下降。
+- 首次d13bb94b源19841B/SHA2f18746c55edcf1b21434ede66d66b4789fdc293cb3d6f1b3c4c4a25c0032cbf，固定120秒/1GiB/外135、Python3.12.14与flint0.9.0；唯一次原W全因子/全K同f十二原gcd，结果未登记。只复用算术定义，未执行旧门。
+- 终端恢复后采用新本地唯一次驱动，完整时刻/exit/RSS/源SHA/小记录留实际回执，非Actions不造run/job。继续Phi八/五生成及C37原证书、Haar统一桥与已成真实根图排除。普通ISP未完成。

@@ -40,6 +40,8 @@
 
 ## 新增结论
 
+- [R150/W b0：D正阶完整单mu原参数图](results/R150-appendix-unit211-W-b0-D-positive-entire-single-mu-original-parameterization.md)：D/K/q2/b0逐项支付全部恢复分母，保原值碰撞与同f完整十二条件；首次单参数完整剩余域输入另附，未预判排空。
+
 - [R150/Phi：完整原JX身份与lambda单位仿射图](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-bN-zero-original-JX-identity-and-lambda-affine-chart.md)：直接原身份JX=2Qmλ−δbN/(s ell)，只复用正确A0旧J单位；准确区分普通仿射图与原非零孤立均值下的X逆。
 
 - [R150/W b0：整个一般mu极点排除与1009整性](results/R150-appendix-unit211-W-b0-entire-general-mu-pole-exclusion-and-1009-integrality.md)：原64次投影的全部8域完整回返，唯一0.833秒成功；据此mu及全部明确归一坐标整，并在独立P02边界证明之后得到P02单位。保U0/模秩及全W空性缺口。
