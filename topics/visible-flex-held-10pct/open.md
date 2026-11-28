@@ -54,6 +54,8 @@
 
 ## 3. 同一完整问题的精化
 
+[R105](results/R105-complete-true-position-Wiener-exponential-tail.md)已付同真核心的完整Wiener指数重建，保无限Taylor余项/正确3j→1mod3平移，并给Γ/Γ′/Γ″尾。真实K97二阶界235.079→8.86452，但K577新.05488大于旧.03056；各K/导数分别取合法min。仍不足当前1e−6与finiteGL/ψ组合，原场未晋级。
+
 [R104](results/R104-original-core-contour-and-complete-window-convolution-tail.md)已用正常角整函数围道与原r4全频率卷积，保同完整32系数，把K97曲率值尾界223.355→3.71763（只是界比）；15项真有理比较均收紧，尚未支付1e−6、Γ指数重建或ψ Gram。继续实际位置指数卷积与真正数值主线，不将材料频率当计算bin。
 
 [R102](results/R102-true-material-core-finite-Fourier-tail.md)已给完整真材料核心的可计算有限谱尾；真实.128/.256两输入全部系数均已实算。r4的首次Γ二阶尾上界约1.317/235.08，尚远不足1e−6，r6/r8同截止更宽；不据此换窗，不冒计算ψ的Gram bin或全非线性尾。后续须直接变紧真实输入的导数/变差预算并付真实采样误差。

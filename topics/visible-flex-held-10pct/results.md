@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R105](results/R105-complete-true-position-Wiener-exponential-tail.md)：已证明同真r4曲率由准确mean/variance到完整相位Wiener范数、全部Taylor卷积及无限余项、位置C²尾的传递；真实K97二阶尾界235.079→8.86452，K577新界较差，须逐K/导数取合法min。有限GL、supplied jets和ψ Gram仍未付。
+
 - [R104](results/R104-original-core-contour-and-complete-window-convolution-tail.md)：已证明真基础曲率正常角Fourier积分的Jacobian抵消、整函数围道系数界及原r4窗的完整无穷卷积尾；实际完整.256系数的15项曲率上界均较R102收紧。没有改核心/原窗，也未付Γ指数重建、有限GL或计算ψ Gram。
 
 - [R102](results/R102-true-material-core-finite-Fourier-tail.md)：已证明真材料核心的完整导数、分片总变差及所有三重频率类的有限Fourier尾，并给有限DFT误差合同；两份真实完整输入的有理界已算。当前界宽、未付1e−6度量或有限GL位置误差，原r4主输入不变。

@@ -207,3 +207,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 22:54 UTC — Astra-held10-7c4e33ee-20261128 — 完整M40原端口与原32模真实同值
 
 [71200完整端口](notes/2026-11-28-design-r87-M40-bounded-point-cache-port-actual.md)22:49:50.820887真join0/owned0/signals[]，22.486s/300192KiB，worker0/calls0；新纯x packed缓存保全数值字段/SameValueZero及逐字原miss，完整40模返回，前32模/cut/physical参数与已有M32逐位同，无旧port重跑。实际443177点/34977580命中、39823360B packed，FIFO/整entry逐出0；64MiB只约束packed副本、不冒进程峰。两个独立源/真实manifest齐，root完整只读核，原shared未改；后继94362全lift已真−9未返initial，另记录，端口保全继续。
+
+## 2026-11-28 22:57 UTC — Astra-held10-7c4e33ee-20261128 — R105同真核心完整位置的指数重建
+
+[R105](results/R105-complete-true-position-Wiener-exponential-tail.md)由准确mean1/曲率范围/Parseval支付零均值相位完整Wiener范数，保每个Taylor层的所有频率与准确无限余项，再按1mod3平移及最小遗漏频率给位置C²尾。原e804d1真0/.709s/36756KiB，K97 Γ″界235.079→8.86452，K577新界较差且逐K/阶min明列；原r4/全系数不变，有限GL/ψGram未付。root全文与有理实现只读核，无旧模型重跑；上一H逐字归档SHA 735e178432af427e625941af51a8467984be4e05cdaf271423f20f4d6d5e26d9，现H压缩保所有递归链接及真实94362后继。
