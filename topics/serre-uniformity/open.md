@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限素数、条件结论、低权/局部Abel/部分子群均不够。
 
-此前逐字状态在[最新open归档](open-archive-2026-11-28-before-principal-CM-auxiliary.md)，沿链保全部旧公式、来源、执行pins和关闭边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+此前逐字状态在[最新open归档](open-archive-2026-11-28-before-actual-pure-image.md)，沿链保全部旧公式、来源、执行pins和关闭边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -100,49 +100,25 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7与bad Bp−7/good Bp−5下Hankel det−T
 
 完整旧输入、角色、trace、mask及运行 pins 见[本次逐字前态](open-archive-2026-11-28-before-exact-Lame-conjugation.md)。R1076–79 的同一原 primitive / 短障碍优先；低权来源不代近 p 指定系数，跨来源比较必须保 phase/carry/本原标签。已成窗口不重开。
 
-## O4：原 Abel 像与真正高度
+## O4：原 Abel 像、实际纯模型与真正高度
 
-[R1182–90](results.md)原半秩C/β的FP首项、全尾、CM高度、implicit系数、同C小q*及双向同源/挠点网格模型均已付，全部常数及真实格沿原文/逐字前态。原t=p³w、rU_r∈Λ，m≤2(g−n)+1；事前B_*及log截2N_*，N_*=B_*+floor(log_p M_X)。本原深度3+ceil(log_p(m+1))+max(0,e_m)+1仅c₁，m≤p−2时4+e_m。原形式倍数M_form=2p(p−1)，FP可取2p^s(p−1)，s_exp/δL不删。任意实际B⊂J有pΛ_sat⊂diΛ_B⊂Λ_sat、e_sat−1≤e_B≤e_sat；至多一p格损失不代指定jet单位。
+本段全部原完整公式、常数、旧结论和窗口逐字见[本次open前态](open-archive-2026-11-28-before-actual-pure-image.md)，继续有效，不重算。R1182–1191保同一个指定 $C,\beta$、FP首项、全尾、CM高度、双向同源、挠点网格和至多一 $p$ 格损失；有效高度不代首jet单位。原 $t=p^3w$、$rU_r\in\Lambda$ 与所有坏素数尺度不删除。$F_0\supset E=\mathbf Q(\zeta_{p+1}+\zeta_{p+1}^{-1})$，$p$全裂；每个真实槽Lie/Tate维数为 $2u/4u$，$u=[F_0:E]$。AST非零不代单位。
 
-R1010非CM非挠范围p≥10¹⁸,p5mod6或p≥431,p11mod12；不外推X_d或固定候选盘。原J模型、全部M/K/E_L/H_br、implicit D^(2r−1)/(64A²)^r及商/Néron尺度保留。
+R1193–1208保原最高 $E_m=V_m+PS_{m-1}$、全部normal、finite Picard和CM旗标。原canonical $\tau=B_s^2$、$C_s^2=\gamma^2/B_s^{2p}$ 与 $\nu$ 不变。R1199漏static node已由R1208更正：$32mc_m\nu/Q_0^2$ 只是SS部分，完整 $V(T_*)=-8\,2^m\nu/Q_0^2$；原static、两个接口及整个CM截面皆保。
 
-[R1191](results/R1191-original-half-rank-factor-all-primitive-inertia-slots.md)同一半秩C的F0含E=Q(ζ_(p+1)+ζ⁻¹)，p在E完全分裂。全部primitive r给真实槽，原Tate格由剩余支持互斥/Goursat整分裂；u=[F0:E]时Lie/Tate维数2u/4u。同β与原有理Abel首向量在每F0嵌入横截，未给单位；保PS_(r−1)碰撞及J/C的Hodge格区别，继续实际normal。
+R1204–1205：$\mathscr D=r\partial_b^2-4b^2\partial_b-9b/4$，实际返回 $C(T)=-3\gamma^2\mathscr DT$。负输入 $b^2k[B]_{\le n-1}$ 的像恰为 $\ker\mathfrak c$，$\mathfrak c(S)=[B^{2n+1}]r^{2n+2}QS$ 且 $\mathfrak c(1)$ 单位。原负pure格rank $n$，返回给整基；exact centre微分不能删原节点极。
 
-R1007 三挠 Picard/自伴性迫原对应高度在ℓ²，R1008 全有理 End 中央化δ，故该框架的新 nondeck 入口已关闭；底曲线η_h与其它完整高度仍开。R696/832实际Ω={0}、R921/924整 Hom/两节点首层已成，均不删η_h或代有理排点。R945/R948 的有限227/857同h两Abel零集恰中心，只消费；候选仍可能有非零 MW 像。R575相反twist秩零断言已撤回。所有原σ/cY、eη、d/N、nonp、Poincaré、splitting及准确常数见逐字前态，不能只交模p单位。
+R1209–1210：完整SS regular与三个CM analytic列消去，$6/t$及static全留；$\mathcal V_m(S)=-8\,2^m\nu e_n(S)/A_1$，$E_S=-v^2F^3S/A_1$、$t=vG/F$，返回 $E_{\mathscr DT}=-(tT/A)''$。$T_0=b^2r^{n-1}$ 的值 $\gamma^2 2^m\nu45343/(35840Q_0^2)$ 全支单位；$45343=166^2+3\cdot77^2$ 给原惰性证明。同输入CM轮廓为二次且二次项unit，另列 $b^2$ 的首CM值 $-41/4$ 给aggregate单位2列；不代F0平衡/wholeMW。
 
-[R1193–1201](results.md)原最高整packet的simple-Cauchy首中心、完整CM旗标及其一维核T*=−r^n、m次有限Čech log和same-target有限PD均付；实际点/μ3/全部normal与simple极部保留。R1200锁canonical τ=B²、C²=γ²/B^(2p)及统一ν，R1201的Jacobi权1/CM端点32/有限RC给SS和32m c_mν/Q0²。R1199§6曾删支持node的步骤及完整V数值已由R1208更正，旧SS探针59/71/83与simple27/33/39只消费不重跑。各原公式、source/run/hash详见本次逐字前态及R1193–1201；一般全配对现由R1209付，pure返回unit现由R1210付；指定C/whole MW继续。
+R1211、R1213–1215：整个最高角色 $\Gamma_{\rm all}$ 上 $q$ 整分裂；正返回的完整首中心为 $b\,k[B]_{\le n}$，保 $A$，$\mathscr D$ 三角单位给整基。正完整CM-profile核 $S_+=b(B-1)^n$ 有pure lift及unit完整log；尚不能据此认为它是CM或nonCM线。$\Omega_A$全special为零、$\Omega_A/\pi_0$的special为 $db/u$；正环境饱和多一阶、负环境已饱和。环境交不可直接充当actual Lie。
 
-[R1202–1203](results.md)原最高负deck实际整Ω满足UΩ∈pΛ，qΓ整分裂；全normal/临界jet/centre已付。PS临界Sym^(3p−1)det^(m−1)上Ubar=−iq₂/4，原N固定矩阵[[1/4,1/8],[−1/2,−1/4]]秩一平方零，完整framing与群和常数保全。同底lift经π^−pU可改变generic底；其真实返回已由R1204读取，不先定义lift独立A(L)。
+R1212锁原实际twist、完整Frobenius与canonical cup：$\Pi=F\alpha^{-1}$、$\Pi^2=-p$，原Gram $3\gamma^2B_s^2\,\mathbf1_{t=s^p}/2$ 是双线性而非半线性；自然deck自伴。一般p同源jumps不保。原最高CM类型唯一正deck一线；full q-series同余含全部坏指标，不能代具体整格映射。
 
-[R1204](results/R1204-original-PS-return-Cartier-kernel-and-cuspidal-quotient.md)原PS中心 Ψ=uT db/(rA)、T∈b²k[b³] 的真实π^−pU返回已读：T_ret=−3γ²(rT″−4b²T′−9bT/4)。完整framing定det，原第p层最高pole由β=[W^(p−1)]Ψ/dW给出，余极部经R1203真被杀；Cartier换参及原τ/B/C²相位全保。此n→n+1二对角映射注入，像恰ker𝔠，𝔠(S)=[B^(2n+1)](1−B)^(2n+2)Q S，𝔠(1)为显示单位。原qΓ负格秩=n+λ，实际特征零multiplicity已由R1205核为n、λ=0；𝔠(T*)未宣单位，不将packet值传C/whole MW。
+R1216在合法 $R/\pi_0^2$ 给全部实际mixed first-PD图，反向恰转置、$K$完美、唯一kernel为centre；mixed群非常值。R1217的actual pure晶体仅±a，小 $R/\pi_0^{2m}$ marked常值，真实全拉回 $f^*\omega\subset\pi_0^{2m}\Lambda$；此前只付包含。
 
-[R1205](results/R1205-original-cuspidal-deck-multiplicity-and-Cartier-kernel.md)原full-six稳定子含Γ(6)，其mod p像为SL₂；除p标量后准确两pairing平方类组件。函数ε=±1给与原δ交换的η-twist，比较G重数后再用各自N固定线，付最高纯尖点自然负deck秩准确n。故R1204的λ=0，bot:qΓ/pqΓ≅ker𝔠，实际高PS返回给整基。原pure首值目标准确V_m|ker𝔠，现由R1210的实际T₀返回付unit；不需要𝔠(T*)=0。指定C与whole MW仍开。
+**[R1218](results/R1218-original-one-p-cuspidal-model-and-special-BT-Frobenius.md)已付新的实际模型：** 全Weil分支的Q对应及有限代数character系数给 $Dpq$ 的真实Serre-tensor端同态；泛纤维image、良模型和选定整系数槽产生同一个 $fi=p,if=U_m$，两向延伸不要求闭嵌入。原首图迫 special $BM_g=VM_{\mathcal H}$，$j=V^{-1}B$ 为整半线性同构，指定模型Hodge全为−a。centre权满足 $pc=c$，generic ±a交换。不能将此方向推广到任意p同源模型。
 
-[R1206](results/R1206-original-PS-return-explicit-primitive-and-p-poles.md)同一原函数域显式原函数f_T=(r/u)(T/A)′满足df_T=𝒟T db/(uA)，原返回η_CT=−3γ²df_T。SS在实际W=u/τ中完整负主部为−r_s^(2n+3)A′_sT_s W^−p/τ^p−m𝒟T(s)W^−1/(τA′_s)；两个项均保。CM处ord≥2n+1、全部∞正则消失，deckζ²。exactness不删除p阶极点，不替全图有限log或三个支持尾；继续同源period与CM末列。
-
-[R1207](results/R1207-original-CM-section-on-the-nonreduced-constant-tail.md)原c₁的CM μ₃在实际p基中为原C_ns矩阵；连同原H₆六标记运输和framing，其组合固定整CM截面。R1021的精确eigen参数/模p线性作用给(I−ζ)(α,β)=0，两个特征值差为unit，迫一个Cartan坐标在整个O/(p)精确0。因此V=0、U=±c/2，原三个支持CM截面全模p锁在Q，原H_k(c_ξ)=0。此为包含nilpotents的锁点；twister/node/G(b_lift)²与完整Čech仍须合并，不恢复撤回的CM秩零商。
-
-[R1208](results/R1208-original-CM-node-boundary-and-corrected-highest-kernel-log.md)更正原CM node平凡化：真实e_D/e_I给static σ=(1+A_tail z^(4g))^(−3aξ)，改node frame后tail–node∈1+I而centre–node须保σ。原有限Picard双接口和全normal界排高p分母；顶k=2g的H(Q)=−4·2^m A^L、H(R)=−8c_m A^L，good CM模型独立锁τ_CM^(m−1)A_tail^L=νξ⁻¹，γ_top保A(ξ)²。支持项准确8(2c_m−2^m)ν/binom(m,n)²，加旧SS项后完整V_m(T*)=−8·2^mν/binom(m,n)²为unit。旧R1199§6/1200–01完整V数值已更正，SS求积与独立R1202–07保留。一般V|ker𝔠仍须完整CM analytic项；同源E_DT=r_s(vT/A)″仅简化SS端。
-
-[R1209](results/R1209-original-complete-RC-CM-contraction-and-endpoint-readout.md)一般S的完整首对数已付：same good target的t=vG/F=cξW^m给全CM混合normal γ_k=mcξ^(3k)e_(k−1)/(3τξd_k)。原RC低阶primitive使全部I(S)=0；Gauss误差严格为3F/(Q0Q)，SS regular收缩与三个CM analytic列逐项抵消，6/t极部和static顶项全保。完整V_m(S)=−8·2^mν e_n(S)/A1，其中E_S=−v²F³S/A1。对实际返回E_DT=−(tT/A)″，故e_n(DT)=−(m+1)(m+2)[t^(m+1)]T/A；原返回还乘−3γ²。不据此跳过指定C/whole MW或两deck整格比较。
-
-[R1210](results/R1210-original-pure-cuspidal-return-log-unit.md)原纯尖点首值已为unit：取实际高PS输入T₀=b²r^(n−1)，Ω₀=q(π^(e0−p)Ψ₀)的底是C(T₀)=−3γ²𝒟T₀。same CM period的二阶Lagrange给e_n(𝒟T₀)=−45343/(860160Q0)，45343=166²+3·77²且互素，p≡2mod3迫分子全支非零。故完整V(C(T₀))=γ²2^mν·45343/(35840Q0²)为unit，V|ker𝔠本原；无需𝔠(T*)=0。§7同一输入的原CM轮廓恰二次、w²系数unit；另取b²给首CM值−41/4，得(V,首CMλ)的aggregate单位2×2 minor。它不是F0-balanced或指定C/whole-MW法向单位，继续实际Π/Φ。
-
-[R1211](results/R1211-original-whole-highest-character-projector-integrality.md)原q的整性现扩至整个最高σ权m²角色格Γ_all，含正/负/旧deck。R1202尾全normal消去不依deck；新增centre h=1·db/u在SS准确产生normal m、pole m的非零项，higher h只给低pole，故不能残留于UΩ modp。高PS中心分支沿原degree界同样排除，得Γ_all=qΓ_all⊕(1−q)Γ_all。正deck的πdb/u允许方向仍保，不能照搬负底单射；未宣整个R-Hodge/BT已split，继续同原Π/Φ/极化。
-
-[R1212](results/R1212-original-arithmetic-quadratic-twist-and-highest-Frobenius.md)两平方类ε是actual Jac的(1,−1)自同构；原Hecke满足Tℓε=(ℓ/p)εTℓ，Galois满足σε=χ_p(σ)εσ，χ_p对应Q(√−p)。完整G-multiplicity的Vm/V1真为χ_p twist并保δ、CM/nonCM；回N固定线只作有理比较。原最高gap直接Čech给Ff_h=−A_sω_h/4；τ=B²归一后α纯置换s→s^p，Π²=−p，B(f̃_s,f̃_t)=3γ²B_s²·1_(t=s^p)/2，k双线性且B(δv,w)=B(v,δw)。只付generic ambient完美Gram；ker𝔠限制及actual pure Lie/whole MW单位继续。
-
-[R1213](results/R1213-original-positive-deck-complete-log.md)actual正deck最高Ω须保整个首centre S=bP≤n，含全纯A方向；同S才给lift独立。SS保λ₀=−6/r，原RC界3p−3；CM analytic Σξ²Lξ=3L₀、static Σaξξ²=3，完整V⁺=−8·2^mν e_n(S)/A1。该文原留的actual返回A系数现由R1214支付。
-
-[R1214](results/R1214-original-positive-PS-return-and-pure-centre-isomorphism.md)同原正PS T∈k[B]≤n的实际Ω_T=π⁻ᵖUΨ_T，其完整S_T=−3γ²𝒟T。原CM第二normal 2p−1的完整Sym^(5p−3)det^(m−1)角像恰2维；从R1203真矩阵经Θ²运输，所有低极线确被U杀。good相位τ_CM²A_tail=−12γ²在b1付原A系数。D的单位三角给qΓ+/p≅b k[B]≤n和实际整基；全CM轮廓核S+=b(B−1)^n有真实pure lift，完整V⁺(S+)=−8·2^mν/A1²为unit。仍未给该线CM/nonCM身份、实际Néron Lie/BT或whole-MW本原法向；generic底只有n维。
-
-[R1215](results/R1215-original-highest-cuspidal-ambient-Hodge-saturation.md)取actual正Ω_A首centre=A，全部generic值/centre零层/CM零层/有理链均零，故Ω_A∈πΛ；Ω_A/π完整special恰db/u，惯性a−1。其余n个generic底与它独立，饱和约化+Nakayama给Lsat,+=ΣRΩ_j⊕RΩ_A/π、Lsat,+/(RqΓ+)=R/(π)，角色a(n份)、a−1(1份)；负RqΓ−已饱和。这里只是原ambient Hodge交及代数对偶，不把它称实际Néron Lie/BT，不由generic Gram完美推pure限制完美。
-
-[R1212 §8](results/R1212-original-arithmetic-quadratic-twist-and-highest-Frobenius.md)按R575实际+κ4家族，最高Vm的CM标签仅k=m，固定系数嵌入上一条正deck线。原完整BT给余切权−a；正确扭向固定h₄⁺满足全q级数g_m⁺≡Θ_q^(m−1)h₄⁺ modp，含全部坏指标。真实CM商f的最高余切拉回在R1215饱和基上generic系数∈π^(2m)W、centre系数∈π^pW，故π^(−2m)f*ω_CM∈qΓ+。不宣这些系数unit，不把CM线认作S+或A，也不将Fourier同余代实际中心比较。
-
-[R1216](results/R1216-original-highest-mixed-first-PD-Hodge-cross-matrix.md)在原整E_m实际BT的S=R/(π²)合法PD上，完整first-Hodge图仅generic H_g↔highPS H_b两块。原绝对Čech h_flat=−πρa/w与−Res给K(L,T)=2mΣτ_sL_sT(s)/(r_sA′_s)=m²ΣS(s)T(s)/(r_sA′_s²)，全SS评价使K完美；反向恰转置。全部图为[[0,K,0],[Kᵗ,0,0],[0,0,0]]，核恰centre db/u；自然相反deck和旧块分别n+1,n,n。原mixed BT不是模π²常数；不据此将q延成整BT或认ambient饱和为actual纯Lie。
-
-[R1217](results/R1217-original-pure-quotient-cotangent-divisibility.md)对同一实际纯最高商f，纯crys只有±a且tame整平均保实际格；合法S₀=R/(π^(2m))中Fil真常值。R1216首图核db/u权a−1，故f_k*Fil=0，再同一常数晶体迫全部f*ω⊂π^(2m)Λ。R1215实基准确给+a拉回∈p qΓ±、−a∈π^(2m)qΓ±；Ω_A=πH的一次项也被杀。不宣包含为等式，不定任意非CM格的权/CM首中心，不代whole-MW单位。
+**准确续门：** 用这两条actual映射支付余切格等式、同一个整主拟极化/实际Lie、最高Hodge图及完整log的本原法向；再将它与全部MW和原CM轮廓相配。R1036 §§5–7/R1063 §§1–4只对P非挠nonCM paired block给一次C、split-Hecke=F0、全部MW=F0β；P挠块不作rank断言，要用完整第一槽零。原指定C、CM整分裂与全部深盘依旧不能用一个aggregate单位替换。
 
 ## O5：原固定 Y 的有效断点
 
