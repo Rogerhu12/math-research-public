@@ -113,6 +113,7 @@ class StableRay:
             raise ValueError('Expected one genuine side and spherical material mode 2 or 3.')
         if completed['source_fingerprint'] != FINGERPRINT:
             raise ValueError('Wrong original R734 scientific source.')
+        self.first = 0
         self.paid, self.once, self.side, self.mode = paid, once, side, mode
         name = ('inner' if side == -1 else 'outer')+str(mode)
         result = completed['completed_modes'][name]
@@ -195,9 +196,9 @@ class StableRay:
         r = radius if isinstance(radius,Q) else Q(radius)
         rho = RATIOS[self.side]
         x = self.side*(REFERENCE-r/rho)
-        if not 0 < x <= BASE_LENGTH:
-            raise ValueError('The true positive dyadic interior is required.')
-        n, length = 0, BASE_LENGTH
+        n, length = self.first, BASE_LENGTH*(2**(-self.first))
+        if not 0 < x <= length:
+            raise ValueError('The true archived dyadic interior is required.')
         while x <= length/2:
             length /= 2
             n += 1
