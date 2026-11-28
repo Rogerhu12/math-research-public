@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R150/W：整个lambda正阶排除与原dZ的1009单位](results/R150-appendix-unit211-W-b0-entire-lambda-positive-exclusion-and-original-dZ-1009-unit.md)：唯一16阶投影十全域完整三原返回，支付lambda；同次规范U0单位再给原dZ单位。
+
 - [R267：移动逆费用与可变奇阶实际平方因子的真空列发散](results/R267-appendix-moving-inverse-cost-and-variable-odd-square-factor-column-divergence.md)：原高位窗给任意移动非零来源的超四次逆费；正偶与固定有限dyadic相位平方族在保Y²强*C时仍有完整真空列发散。
 
 - [R150/Phi：真β三规则的两条完整七原λ五次](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-beta-three-rules-two-original-lambda-quintics.md)：唯一2.767秒完成两固定伴随目标、七原最终common1与全部分母返回；全β零、C37零及两个未付五次首项零面保留。
