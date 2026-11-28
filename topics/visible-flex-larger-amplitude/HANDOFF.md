@@ -37,7 +37,7 @@ RET100H–Q原完整恢复链保持；[R25源/23整父](notes/2026-11-28-RET100R
 
 <!-- visible-larger-parallel-47:start -->
 Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-public/actions/runs/46171090151)；[全阶段记录](notes/2026-11-28-public-actions-46171090151-1.md)。running；已返2，exit=未返。
-并行47规则核查：2026-11-28 23:26:33 UTC，真实pull至`2e750f1883f281fd4b7f90524fcad2fe4e25fb9d`，双README无变化。
+并行47规则核查：2026-11-28 23:31:37 UTC，真实pull至`fddd10c90fc657912c66e1089f8b528f1eb85338`，双README无变化。
 <!-- visible-larger-parallel-47:end -->
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) 7f13811fc31cb56e7df7621869ff79e5c0a12f69
 <!--r797-publish-->R797 [每次双README真读](notes/r797-run60-entire-dual-port-spheres-46199512333-1-reads.json) b2ecf732454437ee1a7062ff1a03b69268bce801
