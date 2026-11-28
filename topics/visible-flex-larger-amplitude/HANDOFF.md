@@ -61,7 +61,7 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 [R789](notes/2026-11-28-R789-material-circle-rigidity-root-review.md)：同R781 g/固定右.18盘/全厚且误差1e−6，若每材料纬线整像始终圆（可各自倾轴），全像距离<.21<.2D；准确圆类只刚像。非圆自由场不在反证内。
 <!--run51-circular-free-ring-->51 [实测](notes/run51-circular-free-ring-46178008636-1.json) 双README真pull f8b4640319bfabd80ecb689bf99a46df127c0825
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 7e0b641ddebba079eb4a66866633a58ea62781b0
-<!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull d0fbdc54b28d68c804a2e7ae3d24ceac80fbeffe
 <!--run43-curved-fermi-phase-->43 [实测](notes/run43-curved-fermi-phase-46158532048-1.json) 双README真pull aa87b4210228c22eb9fe608e503f1ec2405b281b
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 359cbc06b64a6a000f31273fd497a5929d94ff90
 <!--run50-short-tube-->50 [实测](notes/run50-short-tube-46176264056-1.json) 双README真pull e10284e1c26f457291e3dff086d9aab2d9a5a78a
+<!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 5369c2c2eea3ec83b901bd19cb83ac553d54ec00
