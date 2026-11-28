@@ -62,4 +62,4 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 
 [R788](notes/2026-11-28-R788-full-periodic-central-transfer-root-review.md)：同R781 g全中央真实非平周期等距环发展及有序.045法球，双口全jets同解返回；严格幅极小，两整头BVP与宏观要求仍欠。
 <!--r792-publish-->R792 [每次双README真读](notes/r792-run55-entire-rectifying-spheres-46185844571-1-reads.json) 516e9e33884e1dc2e67de932732b3fb932a057b3
-<!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull a5bf969d16e471f6afe4331711c0ac29ae847861
+<!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 19ac909d7964c3eea3c46f065167e4f321a29d5a
