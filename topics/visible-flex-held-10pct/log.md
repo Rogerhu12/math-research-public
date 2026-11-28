@@ -121,3 +121,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 — 同一个直接CSR与原完整QR逐条映射的组合准备
 
 [组合入口](notes/2026-11-28-analytic-adopted-incremental-factor-preparation.md)把同CSR adopter与原全m−2即时record/六endpoint mapper接合，不为此增加第二完整CSR；全原solve、残差、缩放和奇层边保持。原十项代码身份及compile/help/describe已真实0、5.341340798s/61796KiB，未执行矩阵或QR；三原件实际SHA同并恢复可读，未重测。预分配factor文件不证原构造返回；当前88776仍使用已付小核的postconstructor版，不为备用改正在运行的source。所有逻辑容量均不冒RSS/cgroup节省，仍保实际分配及原完整科学门。
+
+## 2026-11-28 — 同一97ec完整续算的新生存期入口已实际启动
+
+[独立实际启动](notes/2026-11-28-design-r87-complete-J-lifetime-actual-start.md)TTY88776于21:08:40.975575 UTC真实spawn，RAM5985193984B/盘1844400128B通过原完整门；54 source/input实核，command5011547a…。新lifetime898f87…只装c56两死引用释放、观察原RHS/BC并既有trim，全部未知/批8/容差/门保全；v2 809e21…修真实join字段，完整CSR仅保safe_for_reuse=false候选。新两源实际compile/help均0；原43项checker9cf195…与comparison e1de…从保留文件恢复原SHA，不重跑。原准备历史与新actual-start各冻结，最高接受仍.128/M24，启动/早相位不当新的Newton或生产RSS改善结论。

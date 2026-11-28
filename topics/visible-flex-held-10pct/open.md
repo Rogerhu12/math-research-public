@@ -85,3 +85,5 @@
 [完整同场时间证书整合入口](notes/2026-11-28-actual-linear-time-certificate-preparation.md)已准备并实际compile/help，需真正新own fixed场的全部11组件时间常数、空间H₂/γ和whole metric/geometry后消费；未支付基础场、实际时间精化、全空间Cauchy或README其余标准，不以符号n收尾。
 
 [同CSR与完整即时QR记录的组合入口](notes/2026-11-28-analytic-adopted-incremental-factor-preparation.md)准备已落库；只有后续实际证据表明原QR构造相位仍是资源阻点，才在同原状态接此明确布局变化，不能以factor预分配文件存在判构造返回，也不把准备当新数值验证。
+
+[同97ec新生存期真实启动](notes/2026-11-28-design-r87-complete-J-lifetime-actual-start.md)已进入唯一TTY88776。下一依据真实完整RHS/BC/J/QR相位和原验收继续，不以准备/启动/早相位峰收尾；如真CSR后终止，先按全部字节/状态/源/一次prune语义判断可复用，不能盲重装配。

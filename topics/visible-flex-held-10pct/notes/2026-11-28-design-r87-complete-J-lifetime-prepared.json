@@ -1,0 +1,77 @@
+{
+  "kind": "held10_R87_complete_J_lifetime_continuation_preparation_v1",
+  "prepared_during_executor_unavailable": true,
+  "scope": "Prepared independent execution-lifetime wiring only. No new BVP, full RHS or Jacobian validation has been executed for these two new entry files.",
+  "sources": [
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_lifetime_driver.py",
+      "git_blob": "6a860b82ddd56c0cdc205f850144935e895c2654",
+      "sha256": "898f87f9001d932a30ed67156af58b15bb08074e380a6a78179d196f387fa50c",
+      "local_apply_patch_tool_cell": "g2:1032",
+      "local_write_completion_unobserved": true,
+      "compile_help_or_BVP_executed": false
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/design/launch_complete_jacobian_when_available_v2.py",
+      "git_blob": "2707cbf7bac4aa9b4d39fed845535f9a1582339f",
+      "sha256": "809e2110dd0b0df8442a3f0cbe34b8cb26f51ded6bdb3625c28e9c34fa914ede",
+      "local_write_performed": false,
+      "compile_help_or_BVP_executed": false
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/material_support_dead_array_release.py",
+      "git_blob": "79d8fba2f1c3e2fb5a6a3ce7d375171d784983e4",
+      "sha256": "c56e365b163e2e8fe8c0f2ae9aacbee1b9f187cd17796fab1fd42f110458cd3f",
+      "actual_independent_small_comparison_report_sha256": "e1de2e9125800b00b1cbb42e99213b384a3ef4c25cb2b36ff74581c6d53fde58",
+      "actual_report_role": "All original 32 physical parameters and 13 actual Gauss angles, 43 exact return/cache comparisons; no BVP or J.",
+      "actual_small_check_reported_seconds": 0.839,
+      "actual_small_check_reported_peak_KiB": 34216
+    }
+  ],
+  "unchanged_frozen_complete_storage_driver_sha256": "14c28771e75c5a4ae4830046aa6a358e77d33225209984736ea856f0df9a3324",
+  "unchanged_storage_disk_policy_sha256": "ef3c5344c1ccaebd22e895d7d5ecc2b1303831974648ce0166e019ba90e56576",
+  "unchanged_actual_complete_partial_and_CSR_comparison_sha256": "a24e3caeb2d17a3f316a52acd462ff49217230febf7c3df4790344d5ec04a29c",
+  "input_role": "same complete genuine unaccepted 1185x97 nodal state; not accepted design or tail input",
+  "input_checkpoint_sha256": "97ec9d07c25d18cd7da7dbade7d5f0902fc1c48b3bbad2ee5b22abe432ed4279",
+  "underlying_previous_command_record_sha256": "bda6fd2fc3cb9b815cc7793dcc9cccff808b03c8fddb23d36e1e25383c796edf",
+  "proposed_target": {
+    "lambda": 0.256,
+    "M": 32,
+    "N": 1024,
+    "q": 0.012,
+    "warp": 0.012,
+    "RHS_block": 8,
+    "Jacobian_block": 8,
+    "RMS_tol": 2e-7,
+    "BC_tol": 1e-7,
+    "physical_BC_tol": 2e-9,
+    "metric_tol": 0.000001,
+    "max_nodes": 6000
+  },
+  "lifetime_changes": [
+    "Install exact independently checked two-del support-provider adapter after the actual material factory module load, before make_factory/new core construction.",
+    "Retain original whole RHS and BC calls, arguments, return values, exceptions, and original eight-node radial grouping.",
+    "Record scalar phase begins/returns; use existing collect_and_trim after original calls without deleting live arrays or physical caches.",
+    "Bound added phase journal to two 1MiB segments plus scalar/latest records within the previous 48MiB logging allowance."
+  ],
+  "owner_changes": [
+    "Clone the frozen original launcher main and replace only the actual remaining_live_members field and complete-CSR post-join disposition anchors; inverse replacements must restore its exact original source.",
+    "Only after real joined child with no live owned descendants inspect one own surviving CSR plus matching actual external assembly-return trace.",
+    "Retain a genuine complete CSR candidate with original owner/layout and full nodal byte identities; no full CSR current-byte certification or reuse occurs in this retention step.",
+    "Candidate safe_for_reuse=false. Any later reader must check all current array hashes, source/state/h identity, effective post-prune nnz and one-time prune semantics.",
+    "Original partial and factor true-join cleanup still applies; current 1310 produced no CSR candidate."
+  ],
+  "no_claims": {
+    "container_memory_limit_or_OOM_cause": false,
+    "new_full_1185_node_J_or_factor_success": false,
+    "new_wrapper_bitwise_BVP_validation": false,
+    "new_bvp_acceptance": false,
+    "new_lambda_frontier": false
+  },
+  "pending_before_actual_execution": [
+    "Executor and actual bound scratch input must be available.",
+    "Materialize exact source bytes, check source/input SHA, perform compile/help only for the new entry files.",
+    "Use a fresh unique output/observer/gate directory and the complete unchanged original resource and mathematical gates.",
+    "Record actual spawn and true terminal separately; preserve every new scientific checkpoint."
+  ]
+}

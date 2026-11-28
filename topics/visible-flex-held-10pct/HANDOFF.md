@@ -6,7 +6,7 @@
 
 ## 1. 已读规则与真实拉取
 
-- 最近实际pull后双README已读锚 `63d3d05a7a1354ac6a4a0c3d060bd887d544f5ae`（2026-11-28 21:10 UTC）。
+- 最近实际pull后双README已读锚 `631837e4f1af6861cd80a16f62b5e55607631836`（2026-11-28 21:11 UTC）。
 - 私库QUEUE认领e96d935de69d7e96381ba17732e6f92350654b2a；恢复后实际pull `f7d646ee2b7ac292ca735e99fe5b934e615d5dcf`（2026-11-28 21:07 UTC），相对436516b6ca双README空diff；QUEUE仍本会话/2026-11-28进行中。最迟22:07 UTC再pull。
 - 断线期间API读锚f5f210e6133aa75c8df7a5f55718dd5575841a9a/私库95069b41；仅API检查不冒pull，详原恢复记录。现终端Git恢复，API已报限额不再调用。
 - 每结论push前pull/rebase并核双README差异；有变只读差异立即照做，锚记本节。NFF立即循环rebase/push至成功，不force。根§12不另设审批/复核门，§15科学数组/网格仅scratch，§16新agent明确gpt-6.2-astra/ultra/forknone；PAT仅CLI，H<10KB、单MD<100KB、课题<200MB。
@@ -24,7 +24,7 @@
 
 ## 3. 最新实际工程终态与下一必要方向
 
-**当前唯一BVP：TTY88776**，2026-11-28 21:08:40.975575 UTC真实spawn；原97ec/λ.256M32、RHS/Jac8，command5011547a942d065925d31cdd79ede3004cf4ec6be5c0064dfcd137899fa1b6c0。fresh RAM5985193984B/盘1844400128B过原门；尚无新接受。新lifetime+v2源码冻结，work/R87-strict-lambda256-M32-lifetime-complete-J-recovery-20261128。
+**当前唯一BVP：TTY88776**，[真实启动](notes/2026-11-28-design-r87-complete-J-lifetime-actual-start.md)于2026-11-28 21:08:40.975575 UTC。原97ec/λ.256M32、RHS/Jac8，command5011547a…及54全source/input SHA见回执；fresh RAM5985193984B/盘1844400128B过原门。out `held10-design-work/R87-strict-lambda256-M32-lifetime-complete-J-recovery-20261128`。owner70.6s仍live、原RHS/BC前段已返；尚无新Newton或接受。新两入口实际compile/help真0，43项原checker/source/comparison恢复原SHA，不重测。
 
 旧TTY1310真join child−9/tool247，31.1564s/517388KiB，只有初域返回、未preJ/任何store，无J可保，97ec不变；原因未证，cgroup不可读/HWM不证OOM。[原启动](notes/2026-11-28-design-r87-complete-J-storage-actual-start.md)、[原终态](notes/2026-11-28-design-r87-complete-J-storage-pre-J-actual-terminal.md)、[断线恢复](notes/2026-11-28-design-r87-complete-J-storage-pre-J-terminal-recovered.md)分开保原字节。新全Jac存储在该次根本未进入。
 [两del修补](notes/2026-11-28-analytic-support-dead-array-release-receipt.md)真97ec/32参数/13原GL角43项全fields/jet/β/cache同；原式/批8不变，无生产RSS收益声明。新lifetime仅原RHS/BC相位及既有trim；launcher v2修remaining_live_members，真CSR-return后保candidate绑定同Y/p/h/source，safe_for_reuse=false，后续须重核三阵/hash/effective nnz，不把半写文件当J。
