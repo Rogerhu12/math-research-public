@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root末真pull/rebase eda95d51e82b126439d51d42185a880e6ddad3e9；终端missing-server，2026-11-28 20:30Z真V8重置后pwd仍无环境，恢复即pull。云核至`68059a53dd30a740c4f816194f58639474f700a6`（非pull）。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，至少每小时真pull、变动仅读diff即遵守；runner实际记录如下。§16差异已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root末真pull/rebase eda95d51e82b126439d51d42185a880e6ddad3e9；终端missing-server，2026-11-28 20:30Z真V8重置后pwd仍无环境，恢复即pull。云核至`3e9271238e9dc6d28823f66b2fe530159a2d042e`（非pull）。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，至少每小时真pull、变动仅读diff即遵守；runner实际记录如下。§16差异已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -17,6 +17,8 @@ root末真pull/rebase eda95d51e82b126439d51d42185a880e6ddad3e9；终端missing-s
 50/51/52/54各原三族18stage及三完整末验证继续。52原首次J幂错误exit1/零stage全保，仅同多项式乘法修正后24源真实PID2804恢复；51已核18源PID2857。54保R791同初g、两真腰口三坐标自由、整腰角矩/应力和真实握/见证；数值不得借参考全t法球。
 
 R780原四归一化roll研究继续，准确帽/中央与限定硬迹反证范围不扩。R787真长壁新g、两全曲帽/四全板准确，初reach>.1319、D<4.39、原guide全像held>.90；余下曲肩与晚全管仍欠，28源四族原24报告。55/R792同一R787 g，双全宽中央真六端IFT仅证小相位；32源四族原36报告，有限闭合修正真六jet收费，宏观全g/全管/held/商距仍欠。
+
+57/R794同R787 g，两完整退化入卷领口严格小相位宽.132；原.024/.048恢复钟与另.132/.16钟不混。38冻结源、四族三层60完整报告，真实native失败/全场Gram/两端边界收费，宏观全g和晚全管待付。[完整原责任](notes/2026-11-28-R794-run57-two-complete-incoming-collars-and-original-four-families.md)。
 
 ## 已闭范围与下一实际责任
 
@@ -33,13 +35,13 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 并行47规则核查：2026-11-28 20:45:03 UTC，真实pull至`0475522a4e4b2010c8d7a66ffb39a45f8ea02446`，双README无变化。
 <!-- visible-larger-parallel-47:end -->
 <!--run45-coframe-phase-->45 [实测](notes/run45-coframe-phase-46163490136-1.json) 双README真pull c0bbc76844845379771d5e5700340909084d9100
+<!--run44-shared-rim-phase-->44 [实测](notes/run44-shared-rim-phase-46160123014-1.json) 双README真pull cad924dd8ff9f578e9589a70ccbf5058ba4d7658
+<!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) a5f3c00fd21042cf4845fd1f3265db906b1b3f95
 <!--r787-publish-->R787 [每次双README真读](notes/r787-preloaded-long-wall-fits-46185392774-1-reads.json) f60defdb06d07ae32f6fae71ae1e5bb888076bd9
 <!--r792-publish-->R792 [每次双README真读](notes/r792-run55-entire-rectifying-spheres-46185844571-1-reads.json) 516e9e33884e1dc2e67de932732b3fb932a057b3
-<!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) a5f3c00fd21042cf4845fd1f3265db906b1b3f95
-<!--run44-shared-rim-phase-->44 [实测](notes/run44-shared-rim-phase-46160123014-1.json) 双README真pull cad924dd8ff9f578e9589a70ccbf5058ba4d7658
 <!--run51-circular-free-ring-->51 [实测](notes/run51-circular-free-ring-46178008636-1.json) 双README真pull 89cc3ca5e4d50022145e7f2ad84c7c8ba9e882d0
-<!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 130b109437f4d75af8ebecfc911b43f907280ba6
-<!--run50-short-tube-->50 [实测](notes/run50-short-tube-46176264056-1.json) 双README真pull c2575e0ab69ff54d77c095d216f1b253ac42e48b
 <!--run43-curved-fermi-phase-->43 [实测](notes/run43-curved-fermi-phase-46158532048-1.json) 双README真pull 297f0b31253aea38c38ef3e54d1392ea13770042
-<!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 1921f051740c0956117128d2ef215993642fed8c
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull b65bfaea809315247497b7606f6aff76ed217b50
+<!--run50-short-tube-->50 [实测](notes/run50-short-tube-46176264056-1.json) 双README真pull c2575e0ab69ff54d77c095d216f1b253ac42e48b
+<!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 130b109437f4d75af8ebecfc911b43f907280ba6
+<!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 1921f051740c0956117128d2ef215993642fed8c

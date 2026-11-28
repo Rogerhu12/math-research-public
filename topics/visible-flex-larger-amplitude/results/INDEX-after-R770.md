@@ -86,3 +86,7 @@
 |R780|[完整记录](../notes/2026-11-28-R780-complete-crowns-and-four-normalized-roll-studies.md)|46183309461|23源，原四分支各三层7+6相，完整24报告|
 |R787|[完整记录](../notes/2026-11-28-R787-complete-long-wall-caps-and-four-original-families.md)|46185392774|28源，原四分支各三层7+6相/13图，完整24报告|
 |55/R792|[完整记录](../notes/2026-11-28-R792-run55-entire-central-cylinder-and-complete-shoulders.md)|46185844571|32源，原四族×三层shoot/guide/whole，共36完整报告|
+
+## R794 / 57 — 两完整退化入卷领口
+
+[完整证明](R794-complete-weakly-hyperbolic-incoming-collars-and-restored-panels.md)及[ROOT原38输入/四族预算](../notes/2026-11-28-R794-run57-two-complete-incoming-collars-and-original-four-families.md)：同R787 g，真实负胞内Fuchsian解加刚体开重合给整个双周期领口；小相位固定宽度.132。原57仍用.024/.048恢复钟，不能与另一个.132/.16全板证明混称。四族三层60完整报告、全部原7+6相/十三图及实际原生失败/全场费用公开执行；尚无实际成功预填，余曲肩宏观全g与晚全管仍欠。

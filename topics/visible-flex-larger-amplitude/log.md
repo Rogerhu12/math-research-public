@@ -107,3 +107,7 @@ ROOT全20378B最终证明复核：填椭圆零绕数/Schur、真实法向径seca
 ## 2026-11-28 20:33:37 UTC — 20:30实际环境重置恢复，全任务完整导航与原规则保持
 
 新V8后真实pwd仍无环境，已从完整备份并fresh main恢复，双README metadata核同无差异。仅H/open§7导航压缩，87f72原完整前态/所有ownnote/源码/原报告保全，43–55全部原预算仍在；R777/R788/R789既闭结论不重做，Q未删。详[完整导航](results/INDEX-after-R770.md)。 双README云核至`68059a53dd30a740c4f816194f58639474f700a6`无变（非pull）。
+
+## 2026-11-28 20:47:15 UTC — R794 whole degenerate collars and all four original run57 studies
+
+完整R794及38冻结源逐全文三身份核验；Fuchsian真实解+开重合覆盖两整领口，小相位固定宽.132。原57四族三层60完整报告保持.024/.048钟与全原预算，actual全null，不混另钟/局部定理/宏观全g。 双README云核至`3e9271238e9dc6d28823f66b2fe530159a2d042e`无变（非pull）。
