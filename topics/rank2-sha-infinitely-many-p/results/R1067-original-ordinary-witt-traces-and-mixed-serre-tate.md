@@ -284,3 +284,231 @@ $\mathcal H_{u^{-1}}$，其余只用到$B_{p-7}$。
 原倒数目标的普通函数仍是
 $j_p=-D^{p-2}x^{(p-3)/2}$（§119同一规范）；
 尚未证明(CK8)会杀其完整原标记读数。
+
+## 122. 真Serre–Tate混合邻点、水平Witt提升与三条原ε迹
+
+**已证明。** 本节在§121的同一普通设置中，使用原完整二变量类的另一正式方向，得到三条新的完整必要零。第二Witt位始终为实际$p^2$点给出的$e_R$；不以任意AS根替代它。所获三行本身还未强迫R1073的整个固定曲率母量消失。
+
+### 122.1 原层、实际范数及保边界的绝对微分
+
+设$p>211$，在原标记正规域$M$完全分裂。原曲线普通；完整(BT5)中的可逆因子$103^2-103[g_{103}]$先除掉，再沿同一个$\theta_6^6=17$运输原单位、标记及微分：
+$$
+ (x,y)\longmapsto(\theta_6^2x,\theta_6^3y),\qquad
+ \omega_{17}=\theta_6^{-1}\omega_1,\qquad X_{17}=\theta_6X_1.
+$$
+以下都在$E_1:y^2=x^3+1$上。令$\alpha$为分离CM商、$\beta=\bar\alpha$为坐标Frobenius，$a=\alpha\bmod p=a_p(E_1)\bmod p\ne0,1$；这里$a$表示分离商$\alpha$的约化，不表示$\beta$的约化。$a\ne1$也直接由$E_1(\mathbb Q)$的六挠点及$p\equiv1\bmod6$、Hasse界得到。Igusa基在未分歧基变换后固定；若基变换次数含$p$，沿§109已付的$H^1_{\rm unr}=0$限制单射运输原零，不能除该次数。
+
+在实际第二层写形式点$P_2=\zeta_{p^2}$、étale点$R_2=1/p^2$，令$l=G_F$只动formal方向、$e=G_E$动étale方向，$\mathfrak J=(l-1,e-1)$。原角投影保全部étale标签。通常全$\Sha[p^\infty]$无限时，(BU1)–(BU2)给原Kummer类
+$$
+ r_2=e_\omega M(P_2+R_2)
+ \in(\mathfrak J^3+p\mathfrak J^2)\mathcal P_2
+      \pmod {p^2\mathcal P_2}.                         \tag{CL1}
+$$
+$\mathcal P_2$为原第二层Kummer乘法模，式中使用其加法记法。这里真实生成子满足已付的$\mathfrak J+p$比较，$d\equiv1\bmod p^2$的残项消失；没有把系数截断零改写成$I^3H^1$。
+
+对$s_0\in\mathbb F_p$置
+$$
+ h_{s_0}=l^{s_0}e,\quad N_h=\sum_{i=0}^{p-1}h_{s_0}^i,\quad
+ L=\sum_{k=1}^{p-1}\frac{(-1)^{k-1}}k(l-1)^k.
+$$
+取$j=0,1,2$、$r=p-1-j$。因$N_h(h-1)=0$、在$N_h$后$e-1$化为$l^{-s_0}-1$，且$(l-1)^p\in p(l-1)$，(CL1)逐项给
+$$
+ N_hL^r r_2\in p(l-1)\mathcal P_2+p^2\mathcal P_2.    \tag{CL2}
+$$
+右边特意只保纯formal的$l-1$；不能把étale野作用也当作固定未分歧系数。
+
+令$S=\zeta_{p^2}-1$、$t=(1+S)^p-1$，则
+$$
+ v_S(p)=e_0=p(p-1),\quad
+ v_S(\mathfrak D)=2e_0-p>e_0+1,\quad
+ lS-S=(1+S)t.
+$$
+$l$固定未分歧系数；整单位$V$满足$d\log(lV/V)\in S\Omega$。所以(CL2)的真实绝对$d\log$落在$pS\Omega$，$p^2$误差也在所需边界之外。
+
+为核查微分的另一项，暂把$S,t$视为独立变量。实际和写为
+$$
+ \sum_{A,B\in\mathbb F_p^\times}[A]^{-1}
+ \sum_{i,k} b_k\log M\!\left(
+ \operatorname{formal}\big((1+S)^{[A]}(1+t)^{[A](is_0+k)}\big)
+ +[B]/p^2+i[B]/p\right),                            \tag{CL3}
+$$
+$b_k$是$L^r$的真实系数。此式只作对数微分，不声称每一对数可独立整除。
+$\partial_t$在$(0,0)$产生的$k$次数至多一，被$r\ge2$的$L^r$杀掉；又$t'=p(1+S)^{p-1}$。故固定$t$的$D_S=(1+S)\partial_S$仍在$pS\Omega$，其链式因子$[A]$准确抵消外面的$[A]^{-1}$。
+
+### 122.2 真实核图与可下降的整移动截面
+
+实际核为
+$\langle(\zeta_p^{s_0A},B/p)\rangle$。记$d=s_0A/B$。
+在以$(q,1)=0$记号表示的Serre–Tate extension中，真实商为
+$$
+ G(1)\longrightarrow G(q'),\qquad(x,y)\longmapsto(x,py),
+ \qquad q'=\zeta_p^d.
+$$
+在$q=(1+v)^p$的覆盖上，定义真$p$截面及其formal差
+$$
+ e_B(v)=((1+v)^{[B]},[B]/p),\qquad
+ s_B(q)=e_B(v)-\operatorname{formal}((1+v)^{[B]}).
+$$
+$v$的$\mu_p$ deck作用使两项都增加同一个
+$\operatorname{formal}(\xi^{[B]})$，因此其差由fpqc下降给出整截面$s_B(q)$。商点准确是
+$$
+ s_B(q')+\operatorname{formal}((1+S)^{[A]}).
+$$
+核范数的原函数是prime-to-$p$除子唯一提升的$M_q$；中心$\alpha T=T$，核按$\pm$配对给$M_q(O)=1$。不能换成另一个拥有相同约化除子的函数。
+
+令
+$$
+ f_B(q,X)=D_X\log M_q\big(s_B(q)+\operatorname{formal}(1+X)\big),
+ \qquad D_X=(1+X)\partial_X .
+$$
+$B\ne0$，故这是整函数。真实$l$在商上加
+$\operatorname{formal}((1+t)^{[A]})$。由§117所用的少于$p$项截断对数，
+$$
+ \frac{L^r}{\ell_{<p}(t)^r}
+   =[A]^rD_X^r+O(t^{p-1}).                          \tag{CL4}
+$$
+这里$v_S(t)=p$，所需$j p\le2p<p(p-1)$。除去共同整因子后，(CL2)的$pS$边界恰给
+$e_0+1-rp=jp+1$，故包括$S^{jp}$在内都可读取。约化$t=S^p$，得到
+$$
+ \sum_{A,B}A^rD_X^r
+ f_B\big((1+S^p)^d,(1+S)^{[A]}-1\big)
+       =0\pmod {S^{jp+1}}.                          \tag{CL5}
+$$
+取$S^{jp}$系数对$s_0$的最高$j$次项。其系数为$D_q^j/j!$，
+而$A^{r+j}=A^{p-1}=1$、$\sum_A1=-1$；$j!$可逆。因此
+$$
+ \boxed{\quad
+ \sum_{B\in\mathbb F_p^\times}B^{-j}
+   (D_q^jD_X^{p-1-j}f_B)(1,0)=0,\qquad j=0,1,2 .
+ \quad}                                             \tag{CL6}
+$$
+
+### 122.3 真实水平提升及实际第二Witt位
+
+此段用$\vartheta=\log q$作特征零有限jet参数。Katz,
+*Serre–Tate local moduli*，Theorem 4.3.1–2（印本p.176）给Igusa框架
+$\omega_0$及水平unit-root类
+$\eta_{\rm ur}=\operatorname{Fix}(T_pE(k)^\vee)$，满足
+$$
+ \nabla\omega_0=\eta_{\rm ur}\otimes d\vartheta,\qquad
+ \nabla\eta_{\rm ur}=0.
+$$
+参见作者原文
+[Serre–Tate local moduli](https://web.math.princeton.edu/~nmk/old/serretatelocmod.pdf)。
+以$H_0,J_0$为对偶，真实群型连接的水平场$\mathcal T_\vartheta$满足
+$$
+ [\mathcal T_\vartheta,H_0]=0,\qquad
+ [\mathcal T_\vartheta,J_0]=-H_0.                    \tag{CL7}
+$$
+$e_B(v)^\natural$是特征零真$p$挠点的唯一挠提升，因此水平。从它减去
+$\exp(H_0[B]\vartheta/p)$，投影恰为$s_B$，增加速度$-[B]H_0/p$；
+再加恒竖向$-[B]J_0/p$，由(CL7)增加速度$+[B]H_0/p$，两项严格抵消。
+这得到投影为$s_B$的真实水平提升。沿formal变量再加
+$\exp(H_0\log(1+X))$，仍因$H_0$水平而保持水平。
+
+这里使用的formal提升也可在整模型中验证。把$E^\natural$限制到每个
+对角化的$\mu_{p^n}$：在仿射基上先取Ga截面；若群余循环为$c(x,y)$，
+在第二变量取常系数Reynolds投影$\Lambda$，则
+$b(x)=\Lambda_zc(x,z)$满足
+$c(x,y)=b(x)+b(y)-b(xy)$。修正截面后得到群劈分。
+$\operatorname{Hom}(\mu_{p^n},\mathbb G_a)=0$保证唯一及逐级相容，
+从而给真$W[[X]]$提升；并未假设特征零指数的所有系数自动整。
+
+在短模型$E_A:y^2=x^3+Ax+1$中，$A$与$\vartheta$同为versal参数，
+其$\mu_6$原始三次权相同，所以
+$$
+ A=a_1\vartheta+O(\vartheta^4),\qquad a_1\in W^\times.
+$$
+Igusa微分与$\omega_A$的比为权零单位，前两Taylor系数为零。
+中心$\eta_{\rm ur}$是另一个CM特征线，故
+$$
+ H_0=hH,\qquad J_0=cJ,\qquad h,c\in W^\times,\qquad
+ H=D-xJ,\quad J=\partial_Z.
+$$
+原(CG12)还给$h=a_1c/6$；本节保留这些实际单位直到最后消去。
+
+水平$s_B$在中心的坐标为
+$Z=X_R-c[B]/p$。它确实整：$s_B$的$x$坐标对$\vartheta$的导数整，
+而(CG11)中$Z$的系数$2a_1C_{01}y_R$是单位（非零$p$阶点不是二挠点），
+其余项整。沿§121的同一个étale标签写$u_R=B u_0$，于是
+$c\equiv u_0\bmod p$，并且约化中心坐标准确是
+$$
+ Z=e_R+b_0u_R,\qquad
+ b_0=\frac{[u_0]-c}{p u_0}\bmod p.                  \tag{CL8}
+$$
+$e_R$始终为§121从实际$p^2$点读出的第二Witt坐标。$b_0u_R$只是同一个
+水平框架造成的共同平移，不是可独立选择的AS根。
+
+### 122.4 将混合导数化回原三条全迹
+
+由(CL7)、原(CG13)–(CG14)，对$j=0,1,2$有
+$$
+ (D_q^jD_X^{p-1-j}f_B)(1,0)
+ =h^{p-j}a_1^j c_j
+   \sum_t I_t H^{p-1}F_{j+1}
+       \big(\widetilde R_{b_0}-\widetilde T_t\big),
+ \qquad
+ (c_0,c_1,c_2)=\left(1,\frac1{12},\frac1{108}\right).
+                                                            \tag{CL9}
+$$
+其中$\widetilde R_{b_0}=(R,e_R+b_0u_R)$，
+$\widetilde T_t=(T_t,X_t)$。$j=0$的原函数就是
+$D\log M=\sum I_t\tau_{-\widetilde T_t}^*Z$；
+二阶(CG12)余项含$J(D\log M)=0$，因此没有遗漏的竖导数。
+此处所有共同单位仍是实际微分和Igusa框架的单位。
+
+把(CL9)代入(CL6)，按完整$\mu_6$作用取原字符。
+$u_R$的权为$-1$，$F_k$为$-k$，$H^{p-1}$为零权；
+两支中只留下原$\varepsilon$支。由此得到
+$$
+ \sum_t\varepsilon_t
+ \sum_{R\in E[\alpha]^\times}
+ u_R^{1-k}H^{p-1}F_k
+      (\widetilde R_{b_0}-\widetilde T_t)=0,
+ \qquad k=1,2,3.                                  \tag{CL10}
+$$
+
+接着使用全$E^\natural$上的点态恒等式
+$$
+ \boxed{\quad
+ (a-H^{p-1})F_k(P,Z)
+   =a^{1-k}F_k(\operatorname{Fr}P,aZ+G(P)),
+ \qquad G=D^{p-2}x,\quad 0\le k\le3.
+ \quad}                                             \tag{CL11}
+$$
+为证(CL11)，先限制到真AS椭圆图
+$Z^p-aZ-G(P)=0$。其$\alpha$拉回把下层不变微分变成$a$倍上层微分。
+$F_k\omega$在每个原核点的简单极留数为$k\,t_R^{k-1}$，
+且$t_R^p=a t_R$；Cartier逐留数取$p$根给因子$a^{1-k}$。
+差是全纯微分，其$\mu_6$权排除额外常数；$k=0$另由$C\omega=a\omega$。
+用
+$C(f\omega)^p/\omega^p=af-H^{p-1}f$
+得到图上的恒等式。最后按$Z\mapsto Z+v$的Appell展开，
+从$k=0$起逐阶把它延伸至全部纤维，得到(CL11)。
+此论证保留了普通Cartier常数列。
+
+真实第二Witt标记满足
+$$
+ \beta^\natural(R,e_R+b_0u_R)
+   =(\beta R,e_{\beta R}+b_0u_{\beta R}-\kappa u_R),
+ \qquad u_{\beta R}=a u_R,\qquad
+ \beta^\natural\widetilde T_t=\widetilde T_t.
+$$
+把(CL11)代入(CL10)，再按$R\mapsto\beta R$重标。
+最高$F_k$项的系数分别为$a$与
+$a^{1-k}a^{k-1}=1$；其余Appell项准确是更低的
+$u_R^{1-l}F_l$完整行。由于$a-1$可逆，按$k=1,2,3$递推可去掉
+$H^{p-1}$；共同$b_0u_R$也按同一三角展开消去。最终得到
+$$
+ \boxed{\quad
+ \sum_t\varepsilon_t
+  \sum_{R\in E[\alpha]^\times}u_R^{1-k}
+     F_k\big((R,e_R)-(T_t,X_t)\big)=0,
+ \qquad k=1,2,3 .
+ \quad}                                             \tag{CL12}
+$$
+
+这是原通常全$\Sha$坏所强迫的三条完整必要零。它们与§121的反位
+$\bar\varepsilon\,H^{p-2}F_k$行使用不同的正式方向；两者都保实际$e_R$。
+(CL12)没有把真实Igusa参数替成物理$\tau=1/\sqrt{x}$，也没有付出
+R1073固定倒数权的完整跨字符比较；后者继续是未完成的主桥。

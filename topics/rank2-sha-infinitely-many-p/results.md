@@ -656,3 +656,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1073 §40：同一固定Fourier母式与原单盘有理核
 
 已证明：真Jacobi相位z≈−2Q和Q(P(Q))+R=P(Q²)全部付清；全低层division迹把两素型的完整N统一为c_R+¼[Q^(2d)]θ₄(12τ)^4 f₀。原LT窗保ordinary ℓ′及固定非零c_R；再准确转为单值底函数(x³/y)f₀的2d−3系数，并给全部原驯/倍点/二挠canonical核，未漏任何留数或驯角。 [同编号全文](results/R1073-original-aligned-curvature-and-genus-two-readers.md)。
+
+### R1067 §122：真实Serre–Tate邻点与原ε三全迹
+
+已证明：原二层坏类经真实循环核商、整移动截面和保边界绝对微分，强迫三条Serre–Tate混合导数为零。Katz水平框架准确给实际e_R+b u_R；全点态Cartier恒等式及三角重标将其化成三条原ε u_R^(1−k)F_k完整必要零，第二Witt位未丢。固定倒数母量的跨字符比较仍缺。 [同编号全文](results/R1067-original-ordinary-witt-traces-and-mixed-serre-tate.md)。
