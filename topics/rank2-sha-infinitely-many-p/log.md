@@ -357,3 +357,15 @@ R1073§43非FF后立即实际pull --rebase：公共已读db0314ef8991b5f433da1ba
 R1075非FF后立即实际pull --rebase：公共已读c3197b1b54b2c6f05d95349bb5b6f3330cee53b0（2026-11-28 22:49:44 UTC），根/本题README diff为空；更新本次未发布提交并重推。
 
 R1075非FF后立即实际pull --rebase：公共已读69eaf74f1a530c7c48a4fb3bc8a7fa7e62d22155（2026-11-28 22:49:54 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-28 22:52:01 UTC：R1067 §126：同一原M的固定17三次逆
+
+根手核乘积系数、紧集尾收敛、17层零极不交、亚纯平移的有限轨道及完整Nevanlinna界；逐原Teich权核整导子、平滑及主单位指数。明确未覆盖的逆分母，未将复超越性冒作Sha结论。两库22:50实际pull，四README空diff及QUEUE认领保持，已读提交入H。继续其完整CM–Hurwitz归一与原曲率算术桥。
+
+R1067§126非FF后立即实际pull --rebase：公共已读87ce89b0d3317be0c2fb719c2931a43f9f470fb9（2026-11-28 22:52:45 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1067§126非FF后立即实际pull --rebase：公共已读d3e17e73406b734085996136551d7521f91bbe44（2026-11-28 22:52:56 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1067§126非FF后立即实际pull --rebase：公共已读3e75442c9a2b7966c9edf22ca428d1613e3bd02b（2026-11-28 22:53:11 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1067§126远端main引用同时更新而拒收后立即实际pull --rebase，已读0889ccfb749d9ed093505686c8aeff39fa110988（2026-11-28 22:54:19 UTC）；两README差异空，继续重推，没有force。

@@ -11,7 +11,7 @@
 ## 同步、规则与环境
 
 2026-11-28 21:56终端恢复；显式bash可用，旧工作目录和临时Git元数据未随新环境保留，已从远端重建两库blob:none/depth1/sparse克隆。公共检出本题及.github/workflows，私库仅README/QUEUE/本题README。全部已推成果已取回，没有本地数学执行。
-- 最新实际pull --rebase：公开22:49:54 UTC/main 69eaf74f1a530c7c48a4fb3bc8a7fa7e62d22155；私库22:47:52/main e6aee76c5c61fdc2d4254077c5345417475ee104。
+- 最新实际pull --rebase：公开22:54:19 UTC/main 0889ccfb749d9ed093505686c8aeff39fa110988；私库22:50:47/main 7373b7ffac72e4fcff147df58491c1e874d9b51f。
 - 四README blobs依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；每次真实diff均空。QUEUE本题仍上述认领。
 22:10实见/tmp恢复元数据又消失，工作文件仍在；立即保留修改并重建到工作区。当前两.git分别指/workspace/scratch/0b097461a16b/rank2-{public,private}-git-metadata-20261128-persistent，packs在各自其中，勿删。14:34–21:56备用发布及20:55–21:44 API额度中断均有原log，不冒充pull；终端恢复后回归命令行git。[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 
@@ -31,6 +31,8 @@ v16 transcript预算、v17 X>32000000格软件预算已失败，不重跑。
 §§114–120保原[2δ]十二盘及全部标记。§117首邻商jet恰旧第五槽，CG2及移动δ的G(Q)项均在原完整源中抵消；§119真2/δ把F₁–F₃化成Z⁰–Z²·Dlog(x³/y²)，不交换Q与群平移。
 [§121新卷](results/R1067-original-ordinary-witt-traces-and-mixed-serre-tate.md)从原反位formal范数、真实AS最高三列和第二Witt位，得到三条barε H^(p−2)F_k完整必要零；真有限留数化成S₁/S₂/S₃，e_R及e_R²+x_R全保。最高B_(p−3)只是整行一项。§122真ST核商、整水平截面和Katz框架保e_R+b u_R，点态Cartier及三角重标再给三条原ε u_R^(1−k)F_k必要零，仍未付完整N。
 [五槽形式边界](notes/2026-11-28-five-row-reciprocal-character-obstruction.md)保真实χ权反例；原全源跨角色比较仍需证明。§123真二层Wiles全迹保p²归一，倒数点测试由属二Cartier自动抵消；合法单项形式点同读原B′_(p²+p+1)，已被§117.7三中间迹蕴含，不是独立新条件。 §124已完整支付ordinary严格s与物理τ的变参：第二s窗口无条件恰a m_p^ε，固定δ单位补偿与全原标记逐点抵消；不能将其换成裸τ的N′。 §125从同一ordinary当地I^s、s≥4得到真实第四u_R⁻³F₄全迹，保三次Witt质量e³+3xe−2y、三阶热方程−2/9及反δ的−Z。全有限Fourier给原主单位至三矩，已由一变量I^s蕴含，不计独立加强；与原曲率的全积分比较仍缺。
+
+§126固定17逆真整指数乘积单值、有限二阶且在C(E)上超越；全部原权整界已给，逆新增素因子/Wieferich/阶乘仍未付。
 
 ## 固定完整曲率母量：R1073
 
