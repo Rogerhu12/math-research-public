@@ -4,7 +4,7 @@
 
 ## 规则和实际同步
 
-公开最近成功的终端 pull/双 README 检查为 **28d17f782951936e35e0197ecf41ff6ce49b6013**。私库最近实际终端 pull 为 **2026-11-28 19:44:17 UTC / 3c38b8c3e453871385beae236db01951156aa501**，根未变、QUEUE仍为本会话进行中且唯一。至少每小时实际pull；每次检查两公开README，有变只读差异立即执行，读过head记这里。NFF或cannot-lock-ref立刻pull/rebase、查两规则后重推到成功；每条结论即推。
+公开最近成功的终端 pull/双 README 检查为 **77bb3a6b12c280db2a051ef9450888ba2923458e**。私库最近实际终端 pull 为 **2026-11-28 19:44:17 UTC / 3c38b8c3e453871385beae236db01951156aa501**，根未变、QUEUE仍为本会话进行中且唯一。至少每小时实际pull；每次检查两公开README，有变只读差异立即执行，读过head记这里。NFF或cannot-lock-ref立刻pull/rebase、查两规则后重推到成功；每条结论即推。
 
 公开根blob **99c5ad8d06e939e6cfbbab1afdeffa5463f15f18**、课题 **d0432faff569c8e9af7ed4809847e12880976c11**、私根 **1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a** 未变，根16已读。三位子代理都是 **gpt-6.2-astra / ultra**，逐一确认无下级代理。仅公开Actions执行科学；本地仅纸证、源码/AST/SHA、自然完成日志解析和纯字节运输。根12不重复机械审核，根15不入库可再生大数组；H<10KB/open<30KB/md<100KB/课题<200MB。旧目录17:09丢失后在新/tmp部分克隆，原记录与失败费用全保留。
 
@@ -20,7 +20,7 @@
 
 **R760 原12单位已自然保存，首积分核重号检查失败。** [原成功对象与准确next](notes/2026-11-28-r760-original-twelve-paid-units-and-gauss-occurrence-stop.md)，run46181796301/job141092792865，25.823854399秒、0步/0J，源profile/两帧/两网等12单位不重。57.53MB原artifact15277979068已全SHA接收；新外包层保真实面板/序号/权重重数，科学身份明确升级、原.npy字节全继承，仍423/1752列。
 
-**R760 原12单位恢复已运行 run46183791068/job141099052121。** head c62e613d753f93c9783b3a03cae3f3c73cd1ea03；双原ZIP预接收成功，正在科学步骤。 [保面板/序号/权重的准确继承](notes/2026-11-28-r760-paid12-occurrence-preserving-exact-resume.md)，新软件身份9f3f7d1a434e6e48878bb6e87983d04513229409f409824b0a626cab37ce593f；原.npy字节与全部原失败/费用保全，423/1752列不变，首1200秒从phase0首未付积分核接续。
+**R760 原12对象恢复后的9步已自然保全。** [12全J/13050列及准确第13算子](notes/2026-11-28-r760-paid9-and-original-thirteenth-operator-frontier.md)，run46183791068/job141099052121，wall1056.3505581119998秒；0/.002完成仅0fit，.002峰64137.5448；.008/iteration1真实1752q及第13九导已付，next是尚未付的完整curl算子。8.513GB artifact15278898865与全部账/失败保留，同一身份准确续算，R765新场不能注销原next。
 
 **R746 原7步已终态。** [14J/10689列与六次资格](notes/2026-11-28-r746-paid7-original-fourteen-full-operators-natural-terminal.md)，仅0fit；原3.4GB及全部费用保全，R754用同g/同父receipt的全330/1371列接续。
 
