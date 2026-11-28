@@ -1,0 +1,76 @@
+name: Run 68 two fixed-metric periodic Darboux rolls and their shared central surface
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-larger-amplitude/computations/run68-joint-periodic-quarters-request.json'
+      - '.github/workflows/visible-larger-run68-joint-periodic-quarters.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: visible-larger-run68-joint-periodic-quarters
+  cancel-in-progress: false
+
+jobs:
+  finite_amplitude:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Check out the triggering public source commit
+        id: checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flex-larger-amplitude/HANDOFF.md
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r734_exact_conclusion.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r738_exact_gap.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/run36_bent_disk_actions.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run48_readme_publications.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_science_output_identities.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_r810_quarter_fit_conclusions.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/run68_four_periodic_quarter_fits.py
+            /topics/visible-flex-larger-amplitude/computations/run68-joint-periodic-quarters-design-v1.json
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r810_whole_quarter_darboux_and_plane_transport.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r810_preloaded_central_and_full_sewing.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r810_joint_full_quarter_fit.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r810_full_annulus_diagnostics.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/solve_r810_periodic_darboux_and_shared_central.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r809_prebent_polynomial_waist_cap_guide_and_cauchy_coefficients.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r808_balanced_two_caps_and_whole_graph.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r808_central_rectifying_frame_and_pose.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r808_four_quarters_cauchy_full_metric.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r808_polynomial_waist_and_macroscopic_ports.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r808_whole_sphere_geometry_and_meshes.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r802_broad_concave_sphere_and_finite_cap_guide.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r742_tilted_disk_two_jets.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r740_rolled_disk_seed.py
+            /topics/visible-flex-larger-amplitude/computations/run68-joint-periodic-quarters-request.json
+            /topics/visible-flex-larger-amplitude/notes/run68-joint-periodic-quarters-*.json
+      - name: Select the pinned public numerical Python
+        id: python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: 3.12.14
+      - name: Run the four original quarter and central fits
+        if: ${{ always() && steps.checkout.outcome == 'success' }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'
+          PYTHONUNBUFFERED: '1'
+          RUN68_PYTHON_SETUP: ${{ steps.python.outcome }}
+        shell: bash
+        run: >-
+          python -u topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_r810_quarter_fit_conclusions.py
+          --request topics/visible-flex-larger-amplitude/computations/run68-joint-periodic-quarters-request.json
+          --setup-conclusion "$RUN68_PYTHON_SETUP"

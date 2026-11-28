@@ -186,3 +186,7 @@
 ## Run50原三族完整终态与输出整身份
 
 [完整实际结论](../notes/2026-11-28-run50-three-complete-short-tube-physical-families.md)：原18stage+三69相7网全部返回，exit0；末整Gram .663712/.659268/.693726、K30.216/30.334/31.480，均未达标。完整源参/run/原点与22个原输出三身份保[紧凑记录](../notes/2026-11-28-run50-complete-terminal-identities.json)，按§15退533653原输出字节（非净数），活输入/恢复父/唯一状态保留。
+
+## Run68：两种固定g的完整双quarter联合求解
+
+[全部原责任](../notes/2026-11-28-run68-full-periodic-quarters-and-joint-centre.md)及ffa8完整包保16科学输入，plain/prebent各metric/tube四原进程，三层60逻辑报告+60真OBJ，13/25/49完整相位。R810全域无损覆盖、两端六jet/位置/frame与两独立SE(3)period同时收费，另有真正稠密覆盖。不同g不混拼；全g/全相厚性与收敛尚待实解。
