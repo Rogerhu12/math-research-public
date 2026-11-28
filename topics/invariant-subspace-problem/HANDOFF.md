@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** db6c09a06c7ac8d32fc930fa38f7e78af6368052（2026-11-28T22:17:53.850894+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** 435d5a62ac81a785608d1c003e0fe6ca746168d7（2026-11-28T22:18:12.023342+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE本会话进行中已实际核验；最近本地真实pull为2026-11-28T21:58:37.242798+00:00/28e48cab87728490c45de2b5af1728ff1224c00a，根README diff无变。公私均部分克隆blob:none。
 - **终端恢复：** 2026-11-28 21:56 UTC已恢复；本地公私重新blob:none部分克隆并真实pull。旧Actions执行身份全部保留，不重算数学。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-Phi-eight-generators-2400-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-Phi-weight-cover-five-generators-2405-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -38,7 +38,7 @@
 - **一般ell=0全闭，全局付ell。** 全三头/1146覆盖及全部余域源保总证归档，不加W/Q边界，不重放。
 - **旧D≠0图T0=0全闭，仅该图付T0。** 完整QQ4原48×35返1/旧源保档；一般头仍2u⁴Q(Q−1)³M²ell·T0(J−Q)，不传h=k。
 - **h=k错链撤回，整Δ0/ellhalf闭。** 权像维数≤1/8184保。新[完整NV–Loww91及Δ余图恢复](results/R150-appendix-unit211-hk-complete-NV-Loww-original-norm-91-and-Delta-open-two-source-quotient.md)abd714唯一8.428479614秒/0，P(72,19,9)/总91原两源返；AΔ[t]/(NV,L)=AΔ/(P)，t唯一、明列单权纤维≤2且约化，U0另计。权共同分量/原空性开。
-- **Phi错链冻，旧真闭支保。** 新[真β坐标/八生成](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-true-slope-coordinate-and-eight-generator-original-algebra.md)：原JX与旧J单位给A_J[λσt]≅A_J[λβt]；E2/E3/NV五生成经真E1首一t²及jet βt=−aN，仅余8个权模元，A_J[λ]上3生成。非free，完整β零保；C37实际五原权证书已成待推，所有权零面未排。
+- **Phi错链冻，旧真闭支保。** 真β坐标/全权八生成已付。新[原权证书→补图五生成](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-bN-zero-weight-cover-to-five-generator-original-algebra.md)：若C∈五原+(β)，纯权C开使β真逆；真首一t²完整2阶adj把逆运回moment商，t入其像，五生成。仅有β几何开集不作有限性，整个C零保8；actual C37已成随后推。
 
 ### rankH3原ess6
 

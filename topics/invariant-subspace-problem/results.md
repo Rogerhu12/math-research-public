@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R150/Phi：原beta零面权证书到补图五生成](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-bN-zero-weight-cover-to-five-generator-original-algebra.md)：以真实首一二次和完整二阶adj把beta逆运回moment商，纯权开图上得满射与五生成；保整个C零面和全部幂零结构。
+
 - [R150/Phi：真beta斜率坐标与五原必要代数八生成](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-true-slope-coordinate-and-eight-generator-original-algebra.md)：完整原仿射变化及首一E1/jet关系使整个权模八生成，固定权长度≤8；对A_J[λ]另有三生成，均不假自由。
 
 - [R150/W b0：整个D正阶排除与D、sigma、K3单位](results/R150-appendix-unit211-W-b0-entire-D-positive-exclusion-and-three-1009-units.md)：原单mu11次全7因子，三个允许完整域真E1/EBe同f普通单位返回；唯一本地0.3676秒，保所有值碰撞与模秩下降。
