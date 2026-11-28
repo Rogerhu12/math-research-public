@@ -1,0 +1,113 @@
+{
+  "schema": "true_core_finite_Fourier_tail_source_execution_scalar_receipt_v1",
+  "scope": "complete finite physical support coefficients; true-integral material-u core; explicit rational full-tail upper bounds",
+  "source_hashes": {
+    "topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/true_material_core_finite_fourier_tail.py": "cfcff38a76df3bd6dc01c3ed0d2c39d195a06cfc7f608c647d3937644619ac2d",
+    "topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/returned_core_finite_fourier_tail.py": "50bc22df04b166a85173d6dd3a02eeff10c856fa4031f0f0e0fc16a826338109",
+    "topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/symmetric_beta_window_exact_certificate.py": "e6311287b0ef82a6266e4be0fc827fed992bd11b1ccf7dbc10b92cecac4f8d08",
+    "topics/visible-flex-held-10pct/scripts/resume_transfer/material_flattened_support_core.py": "1d655f2bdad53e1d320c1115a9873abe399a9b7ba930722c415d02dedb9b1f20",
+    "topics/visible-flex-held-10pct/results/R102-true-material-core-finite-Fourier-tail.md": "60b48ae210ad33700fb454d7257ae7ce1b8426cce9d2939e3f8cc52ee095cd2b"
+  },
+  "actual_executions": [
+    {
+      "role": "accepted_original_complete_support_source",
+      "actual_tool_chunk": "7f69ff",
+      "actual_exit_code": 0,
+      "report": "/workspace/scratch/7c4e33ee17de/held10-analytic-work/true-material-core-finite-fourier-tail-20261128-a/report.json",
+      "report_sha256": "7db6e114eadcb833bbb892d1c4b00756033dbd189118ba8ca1d40ead7ddd99fb",
+      "report_bytes": 183000,
+      "source_run": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-material-continuation-20261128/attempt-001/run.json",
+      "source_run_sha256": "683d916f31de1406defc42fd7630efdc127aaf093e529ed7ab8b2030c1ec7d9c",
+      "raw_sha256": "18d8b8529b37987b1beb2225e79fcfd77c9d95c07a615cb6deb1d551621d3598",
+      "physical_sha256": "fc41587afad86727f7d15ff1c501b760bcef8f2db3d5a3980c6e960fd9a03e9b",
+      "source_modes": 24,
+      "source_angular": 768,
+      "source_lambda_exact": "1152921504606847/9007199254740992",
+      "source_settings": {
+        "homotopy": 0.128,
+        "curvature_blend": 1,
+        "halfwidth": 0.675,
+        "transition": 0.3,
+        "target_curvature": 0.5,
+        "quadrature_order": 12,
+        "integration_cells": 64,
+        "transition_cells": 24
+      },
+      "command": [
+        "python",
+        "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/true_material_core_finite_fourier_tail.py",
+        "--actual-run",
+        "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-material-continuation-20261128/attempt-001/run.json",
+        "--outdir",
+        "/workspace/scratch/7c4e33ee17de/held10-analytic-work/true-material-core-finite-fourier-tail-20261128-a"
+      ],
+      "seconds": 0.20352553499833448,
+      "maximum_rss_KiB": 35548,
+      "actual_r4_A_exact": "10252600186801144085131/37778931862957161709568",
+      "actual_r4_first_material_frequency_cutoff": 73,
+      "actual_r4_first_Gamma_second_derivative_tail_display": 1.3169890022584811,
+      "original_window_changed": false,
+      "new_field_accepted": false,
+      "matrices_or_BVP_called": false
+    },
+    {
+      "role": "complete_BVP_RMS_BC_return_metric_failed_not_accepted",
+      "actual_tool_chunk": "6181ff",
+      "actual_exit_code": 0,
+      "report": "/workspace/scratch/7c4e33ee17de/held10-analytic-work/returned-lambda256-true-core-finite-fourier-tail-20261128-a/report.json",
+      "report_sha256": "fe12e619648ca5abdbdb1450bada7fe690707dd4e0ece981666f6f00ccd624cb",
+      "report_bytes": 246359,
+      "source_run": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/run.json",
+      "source_run_sha256": "e0d745d22d9079014073a58ebdab8d6aef2b4a192efe20c5cd64e14076a08ea9",
+      "raw_sha256": "cadad1a16ffc72a712994e62bc7151436f33a0631b015d3291c0f1d6d0a1cb93",
+      "physical_sha256": "b1c79a3701d8352484b8fdb276adf760b7947894fe845ca7413a7969ac0fdcc2",
+      "source_modes": 32,
+      "source_angular": 1024,
+      "source_lambda_exact": "1152921504606847/4503599627370496",
+      "source_settings": {
+        "homotopy": 0.256,
+        "curvature_blend": 1,
+        "halfwidth": 0.675,
+        "transition": 0.3,
+        "target_curvature": 0.5,
+        "quadrature_order": 12,
+        "integration_cells": 64,
+        "transition_cells": 24
+      },
+      "command": [
+        "python",
+        "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/returned_core_finite_fourier_tail.py",
+        "--returned-run",
+        "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/run.json",
+        "--outdir",
+        "/workspace/scratch/7c4e33ee17de/held10-analytic-work/returned-lambda256-true-core-finite-fourier-tail-20261128-a"
+      ],
+      "seconds": 0.23708555400298792,
+      "maximum_rss_KiB": 37940,
+      "actual_r4_A_exact": "280741749365344642225471/604462909807314587353088",
+      "actual_r4_first_material_frequency_cutoff": 97,
+      "actual_r4_first_Gamma_second_derivative_tail_display": 235.07932416435182,
+      "original_window_changed": false,
+      "new_field_accepted": false,
+      "matrices_or_BVP_called": false
+    }
+  ],
+  "source_window_r": 4,
+  "hypothetical_comparison_window_orders": [
+    6,
+    8
+  ],
+  "Bernstein_window_subdivision_depth": 4,
+  "all_complete_derived_coefficient_and_bound_arrays_retained_only_in_scratch": true,
+  "finite_GL_position_error_paid": false,
+  "computational_psi_Gram_error_paid": false,
+  "complete_nonlinear_prefix_residual_tail_paid": false,
+  "actual_DFT_or_curve_samples_computed": false,
+  "all_original_acceptance_gates_unchanged": true,
+  "current_bound_not_sufficient_for_actual_metric_tolerance": true,
+  "publication": {
+    "original_proof_draft_sha256": "f2fd1e231cfb8dbaad0a4dd9c2b623d16b0ac5565696e206f38bc1a84e8aab81",
+    "formal_result": "R102",
+    "only_proof_title_and_location_changed": true
+  }
+}

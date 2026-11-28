@@ -46,6 +46,8 @@
 
 ## 3. 同一完整问题的精化
 
+[R102](results/R102-true-material-core-finite-Fourier-tail.md)已给完整真材料核心的可计算有限谱尾；真实.128/.256两输入全部系数均已实算。r4的首次Γ二阶尾上界约1.317/235.08，尚远不足1e−6，r6/r8同截止更宽；不据此换窗，不冒计算ψ的Gram bin或全非线性尾。后续须直接变紧真实输入的导数/变差预算并付真实采样误差。
+
 [R103](results/R103-finite-jet-angular-metric-transport-compensation.md)明确有限supplied jets的c/ζ责任、离散投影系数与Cartesian场的区别，以及固定ψ的convection混频；同格源项仅作局部分解，完整连续度量界仍需全径向/全角积分责任。已有R56/11-20理想传输/拆分直接引用。
 
 [固定g complete-jacobian第三模式](notes/2026-11-28-fixed-support-complete-J-resource-integration-preparation.md)及新native独立写盘来源已接好；原固定问题/全科学门保持，当前只actual source/CLI准备。真λ1后用此模式做own1→own2和全图证书，不把design已观察峰值当fixed峰值，完整尾/谱/时间责任仍逐项付。
