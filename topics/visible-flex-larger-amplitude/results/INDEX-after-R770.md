@@ -138,3 +138,7 @@
 ## Run64：原44未运行tube分支与明确新零released后缀
 
 [完整责任](../notes/2026-11-28-run64-original-shared-rim-unreturned-suffix.md)保原g/设计/所有优化与两套末网预算。旧44取消仅0–2返回且坐标已失；先原tube3/4→8/9/10→末，再明确新零released5/6/7→末，旧同点未返不冒补。完整原生优化状态只在同runner恢复；§15保源参/run/整身份与必要结论，不上传或切块raw。
+
+## Run63：原43两Fermi族的完整后缀
+
+[完整责任](../notes/2026-11-28-run63-original-fermi-full-suffix.md)保同g、原胜出设计/全部优化和两终网。旧43取消只返0–10且坐标已失，paired明确新零11/12与shift新零13/14/15均保完整独立验证；旧同点未返不冒补，本runner真实状态与跨job新零严格区分。
