@@ -43,3 +43,5 @@ R748/R745/R750/R746/R760paid9/23/R754及更早全部原科学、失败、原费�
 **R793 相关第六模与两真实轴平方项已装成。** [原公共尺度/方向因式、Cz22/Cz33与原7684胞的完整二阶六jet](results/R793-correlated-sixth-mode-and-the-two-real-axial-quadratics.md)根全文核；保R780原206600单位/263.506158154秒与全部祖账，原j4/j5和旧全日程不重。53项原字节绑定全部吻合，2400秒科学范围不缩；先发源码，后发请求。仅在真实第六模严格离零后推进完整受迫场，未冒有限角或README完成。
 
 **R788 一张真双核材料的所有整数高模非共振已证明。** [真实内帽四量保持图及每个高模的开稠密性](results/R788-opening-all-integer-gaps-in-a-true-inner-cap-with-four-prescribed-data.md)根全文核。只在真低台放超快衰减的c0扰动，精确保两低匹配、帽高和子午长；五真胞Vandermonde在每个邻点给高模可开，Baire选同一固定材料对全部j≥4非共振。没有定量谱隙/全域Green或有限角解；后继继续实际非线性支。
+
+**R790 同一真材料上的全部整数物理角隙已有定量界。** [真胞统一高频界、保四量的五窗导与条件小球估计](results/R790-a-quantitative-all-integer-physical-angle-gap-on-one-double-kernel-material.md)根全文核：存在一张固定双核材料使全部j≥4有 |sinθ_j|≥c exp(−Aj)，不留有限例外、不要求模间独立；给出同一材料的可算选择。该结果仅给一次解析宽损的真实端口逆，穿过全径的加权Green和可持续非线性迭代另行处理，不冒有限角壳。

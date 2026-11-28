@@ -378,3 +378,7 @@ R761末段原费用用语定点更正为wall880.705914869秒和原累计science 
 ## 2026-11-28 23:52:32 UTC｜R788真帽四量保持与全部整数非共振
 
 **R788 一张真双核材料的所有整数高模非共振已证明。** [真实内帽四量保持图及每个高模的开稠密性](results/R788-opening-all-integer-gaps-in-a-true-inner-cap-with-four-prescribed-data.md)根全文核。只在真低台放超快衰减的c0扰动，精确保两低匹配、帽高和子午长；五真胞Vandermonde在每个邻点给高模可开，Baire选同一固定材料对全部j≥4非共振。没有定量谱隙/全域Green或有限角解；后继继续实际非线性支。
+
+## 2026-11-28 23:55:21 UTC｜R790同一双核材料全部物理角隙
+
+**R790 同一真材料上的全部整数物理角隙已有定量界。** [真胞统一高频界、保四量的五窗导与条件小球估计](results/R790-a-quantitative-all-integer-physical-angle-gap-on-one-double-kernel-material.md)根全文核：存在一张固定双核材料使全部j≥4有 |sinθ_j|≥c exp(−Aj)，不留有限例外、不要求模间独立；给出同一材料的可算选择。该结果仅给一次解析宽损的真实端口逆，穿过全径的加权Green和可持续非线性迭代另行处理，不冒有限角壳。
