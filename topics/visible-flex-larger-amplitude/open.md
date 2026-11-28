@@ -115,6 +115,8 @@ R780原四归一化roll研究继续，准确帽/中央与限定硬迹反证范�
 
 57/R794同R787 g，两完整退化入卷领口严格小相位宽.132；原.024/.048恢复钟与另.132/.16钟不混。38冻结源、四族三层60完整报告，真实native失败/全场Gram/两端边界收费，宏观全g和晚全管待付。[完整原责任](notes/2026-11-28-R794-run57-two-complete-incoming-collars-and-original-four-families.md)。
 
+56/R793同R791 g，真非圆中环可小幅准确穿全腰/两完整flare/左.30袖，真实两turn/帽匹配仍欠；短completion整管不授长completion。21源三族18stage+18transfer表、三完整末网保原预算。[全原责任](notes/2026-11-28-R793-run56-full-half-transfer-flare-and-three-original-families.md)。
+
 ### 已闭范围与下一实际责任
 
 R777四exit0，ROOT全30原报告/21实际输入/三层全相核同，末整Gram2.73358–20.58844及K/端弦未付；独立帽小误差不代整球。R774原失败及恢复12整报告已闭，49/40/46/48/R769/R771各原终态保持，40点云非整网。33–35取消未返、41/42失败不冒完成；原任务不重跑。

@@ -90,3 +90,7 @@
 ## R794 / 57 — 两完整退化入卷领口
 
 [完整证明](R794-complete-weakly-hyperbolic-incoming-collars-and-restored-panels.md)及[ROOT原38输入/四族预算](../notes/2026-11-28-R794-run57-two-complete-incoming-collars-and-original-four-families.md)：同R787 g，真实负胞内Fuchsian解加刚体开重合给整个双周期领口；小相位固定宽度.132。原57仍用.024/.048恢复钟，不能与另一个.132/.16全板证明混称。四族三层60完整报告、全部原7+6相/十三图及实际原生失败/全场费用公开执行；尚无实际成功预填，余曲肩宏观全g与晚全管仍欠。
+
+## R793 / 56 — 整腰、双完整flare与真实两turn边界
+
+[完整证明](R793-prebent-half-waist-periodic-transfer-and-the-complete-shared-flare.md)与[ROOT全源及原三族](../notes/2026-11-28-R793-run56-full-half-transfer-flare-and-three-original-families.md)：同R791 g，真闭非圆中环贯穿全腰/两完整flare/左.30袖，小幅存在；短shared-flare参考整管.104及扰动.099不授予长transfer的有限帽连接。21科学输入、三族九粗+各4/8/16共18stage、18独立transfer表、三完整末点网预算不减；两turn全g/宏观全闭厚度及联合收敛仍待。

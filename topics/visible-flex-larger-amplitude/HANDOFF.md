@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root末真pull/rebase eda95d51e82b126439d51d42185a880e6ddad3e9；终端missing-server，2026-11-28 20:30Z真V8重置后pwd仍无环境，恢复即pull。云核至`3e9271238e9dc6d28823f66b2fe530159a2d042e`（非pull）。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，至少每小时真pull、变动仅读diff即遵守；runner实际记录如下。§16差异已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root末真pull/rebase eda95d51e82b126439d51d42185a880e6ddad3e9；终端missing-server，2026-11-28 20:30Z真V8重置后pwd仍无环境，恢复即pull。云核至`4afe5b03e104e4247e251ef02d30b69fb7ca9980`（非pull）。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，至少每小时真pull、变动仅读diff即遵守；runner实际记录如下。§16差异已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -19,6 +19,8 @@ root末真pull/rebase eda95d51e82b126439d51d42185a880e6ddad3e9；终端missing-s
 R780原四归一化roll研究继续，准确帽/中央与限定硬迹反证范围不扩。R787真长壁新g、两全曲帽/四全板准确，初reach>.1319、D<4.39、原guide全像held>.90；余下曲肩与晚全管仍欠，28源四族原24报告。55/R792同一R787 g，双全宽中央真六端IFT仅证小相位；32源四族原36报告，有限闭合修正真六jet收费，宏观全g/全管/held/商距仍欠。
 
 57/R794同R787 g，两完整退化入卷领口严格小相位宽.132；原.024/.048恢复钟与另.132/.16钟不混。38冻结源、四族三层60完整报告，真实native失败/全场Gram/两端边界收费，宏观全g和晚全管待付。[完整原责任](notes/2026-11-28-R794-run57-two-complete-incoming-collars-and-original-four-families.md)。
+
+56/R793同R791 g，真非圆中环可小幅准确穿全腰/两完整flare/左.30袖，真实两turn/帽匹配仍欠；短completion整管不授长completion。21源三族18stage+18transfer表、三完整末网保原预算。[全原责任](notes/2026-11-28-R793-run56-full-half-transfer-flare-and-three-original-families.md)。
 
 ## 已闭范围与下一实际责任
 
@@ -39,10 +41,10 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) a5f3c00fd21042cf4845fd1f3265db906b1b3f95
 <!--r787-publish-->R787 [每次双README真读](notes/r787-preloaded-long-wall-fits-46185392774-1-reads.json) f60defdb06d07ae32f6fae71ae1e5bb888076bd9
 <!--r792-publish-->R792 [每次双README真读](notes/r792-run55-entire-rectifying-spheres-46185844571-1-reads.json) 516e9e33884e1dc2e67de932732b3fb932a057b3
-<!--r794-publish-->R794 [每次双README真读](notes/r794-run57-complete-incoming-collars-46188218614-1-reads.json) 098538101751107f6934ab47d8942be3786404e7
-<!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 2da67dd9770273b4c7d336a074e5c555e9f5a245
-<!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 4fb94c93fc2a060b5226d9f010ad540b59377b9a
-<!--run43-curved-fermi-phase-->43 [实测](notes/run43-curved-fermi-phase-46158532048-1.json) 双README真pull 4e1aeb7256ef045fab2f2172ba1d07df4b0b0435
-<!--run50-short-tube-->50 [实测](notes/run50-short-tube-46176264056-1.json) 双README真pull f4b75a5725963d844c433175bf81882ae1849b7e
 <!--run51-circular-free-ring-->51 [实测](notes/run51-circular-free-ring-46178008636-1.json) 双README真pull c000e0df5453129451e1583f817573cddc499bc1
+<!--run43-curved-fermi-phase-->43 [实测](notes/run43-curved-fermi-phase-46158532048-1.json) 双README真pull 4e1aeb7256ef045fab2f2172ba1d07df4b0b0435
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 14be4482dd09073d58e505054cf9257ba419c43b
+<!--run50-short-tube-->50 [实测](notes/run50-short-tube-46176264056-1.json) 双README真pull f4b75a5725963d844c433175bf81882ae1849b7e
+<!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 4fb94c93fc2a060b5226d9f010ad540b59377b9a
+<!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 2da67dd9770273b4c7d336a074e5c555e9f5a245
+<!--r794-publish-->R794 [每次双README真读](notes/r794-run57-complete-incoming-collars-46188218614-1-reads.json) 098538101751107f6934ab47d8942be3786404e7

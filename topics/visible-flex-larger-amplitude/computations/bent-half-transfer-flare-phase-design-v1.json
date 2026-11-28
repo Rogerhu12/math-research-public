@@ -1,0 +1,281 @@
+{
+  "schema": "r793-full-prebent-transfer-and-shared-flare-v1",
+  "fixed_metric": "New single R791 phase-zero pre-bent material sphere, with the original .10-radian spine. On the waist in (s,theta) it is diagonal with g_ss=(1-.11*k0(s)*cos(theta))^2, g_theta_theta=.11^2, together with both full flares, two soft ends, two cap disks and every original material seam. Training, control, all refinements and phase checks retain this same tensor, material and time interval. R793 uses exactly this R791 g and these original nine charts, including the asymmetric extra .30 left cylindrical sleeve.",
+  "defining_order": 20,
+  "geometry": {
+    "R791": "7d697799356f10fd68e8e0d0b99c55ea7f78eb49131c6ea7af6bbfb2730b852f",
+    "R793_whole": "e30032bc7867ed7f537b1e93db73f38cc93f1c6f424b14d1761392b0d022c27f",
+    "R793_transfer": "35b628d2e44c1d562bac3bb68598377ce9fbc2a6c501bf09f6f5dde5ea69e87e",
+    "R793_directed": "063d3a9332d4fe10e8951bb6baa07b812841bd03f99b5c8f4bde00dbd95530fe",
+    "geometry": "R793 phase-dependent strong carrier; half-waist 2/3 closed tangent launch, FFT dealiased polynomial Gauss-Codazzi, physical Fourier/quintic jets, reflected material and full flare extension. The two flares are curved in the carrier; the right nominal support and left far material bounds remain true.",
+    "launch": "The five integer-directed launch enclosures cover all 2pi, including both signs at .045/.020 and .060/.060. These are genuine launch values only. Each transferred point validation also records the two full port centers, mean tangent turning, the true outer-label chord, the launch acceleration and local curvature."
+  },
+  "families": {
+    "hard_heads": [
+      [
+        "round-exact-waist",
+        {
+          "space": "paired",
+          "alpha": 0,
+          "cross": 0,
+          "harmonic": 2,
+          "grip": "two-caps",
+          "flap": 0,
+          "seed": [],
+          "whole_flare": false,
+          "lock_transferred": false
+        }
+      ],
+      [
+        "mixed-positive-ports",
+        {
+          "space": "paired",
+          "alpha": 0.045,
+          "cross": 0.02,
+          "harmonic": 2,
+          "grip": "two-caps",
+          "flap": 0,
+          "seed": [],
+          "whole_flare": false,
+          "lock_transferred": false
+        }
+      ],
+      [
+        "mixed-negative-ports",
+        {
+          "space": "paired",
+          "alpha": 0.045,
+          "cross": -0.02,
+          "harmonic": 2,
+          "grip": "two-caps",
+          "flap": 0,
+          "seed": [],
+          "whole_flare": false,
+          "lock_transferred": false
+        }
+      ]
+    ],
+    "free_rims": [
+      [
+        "released-head-positive",
+        {
+          "space": "free-heads",
+          "alpha": 0.045,
+          "cross": 0.02,
+          "harmonic": 2,
+          "grip": "witness-and-strip",
+          "flap": 0.025,
+          "seed": [],
+          "whole_flare": false,
+          "lock_transferred": false
+        }
+      ],
+      [
+        "released-head-negative",
+        {
+          "space": "free-heads",
+          "alpha": 0.045,
+          "cross": -0.02,
+          "harmonic": 2,
+          "grip": "witness-and-strip",
+          "flap": 0.025,
+          "seed": [],
+          "whole_flare": true,
+          "lock_transferred": true
+        }
+      ],
+      [
+        "released-head-strong",
+        {
+          "space": "free-heads",
+          "alpha": 0.06,
+          "cross": 0.06,
+          "harmonic": 2,
+          "grip": "witness-and-strip",
+          "flap": 0.035,
+          "seed": [],
+          "whole_flare": true,
+          "lock_transferred": false
+        }
+      ]
+    ],
+    "spatial_rings": [
+      [
+        "free-whole-coupled",
+        {
+          "space": "full",
+          "alpha": 0.045,
+          "cross": 0.02,
+          "harmonic": 2,
+          "grip": "witness-and-strip",
+          "flap": 0.025,
+          "seed": [],
+          "whole_flare": false,
+          "lock_transferred": false
+        }
+      ],
+      [
+        "free-whole-strong",
+        {
+          "space": "full",
+          "alpha": 0.06,
+          "cross": 0.06,
+          "harmonic": 2,
+          "grip": "witness-and-strip",
+          "flap": 0.03,
+          "seed": [],
+          "whole_flare": true,
+          "lock_transferred": false
+        }
+      ],
+      [
+        "free-whole-flipped",
+        {
+          "space": "full",
+          "alpha": 0.06,
+          "cross": -0.06,
+          "harmonic": 2,
+          "grip": "witness-and-strip",
+          "flap": 0.035,
+          "seed": [
+            [
+              [
+                "station",
+                3,
+                2,
+                1
+              ],
+              2,
+              0.0025
+            ]
+          ],
+          "whole_flare": true,
+          "lock_transferred": false
+        }
+      ]
+    ]
+  },
+  "solver": {
+    "area_floor": 0.7,
+    "area_weight": 3,
+    "curvature_bound": 10.35,
+    "curvature_weight": 0.024,
+    "jac_chunk": 32,
+    "damping": 0.0015,
+    "cg_tol": 0.0002,
+    "cg_max": 160,
+    "step_displacement": 0.03,
+    "step_tangent": 0.2,
+    "line_trials": 9,
+    "pair_weight": 0.5,
+    "worst_pairs": 144,
+    "distinct_material_distance": 0.025,
+    "chord_smoothing": 0.0004,
+    "radius": 0.0966,
+    "neighbor_ranks": [
+      2,
+      4,
+      7,
+      10,
+      16,
+      24,
+      36,
+      50,
+      70,
+      96
+    ],
+    "principal_weight": 0.035,
+    "gram_peak_count": 96,
+    "gram_peak_weight": 0.65,
+    "metric_allowance": 0.000001,
+    "metric_reach_pair_count": 160,
+    "metric_reach_pair_weight": 1.4,
+    "stress_krylov_per_operator": 5,
+    "stress_line_scales": [
+      1,
+      0.5,
+      0.125
+    ],
+    "proved_initial_D_lower": 2.99,
+    "waist_moment_weight": 1.4
+  },
+  "coarse": {
+    "level": 0,
+    "ns": 24,
+    "nv": 14,
+    "time_intervals": 2,
+    "order": 8,
+    "iterations": 5,
+    "check_ns": 33,
+    "check_nv": 19,
+    "check_order": 12,
+    "check_phases": 7,
+    "transfer_modes": 8,
+    "transfer_substeps": 6,
+    "transfer_rtol": 1e-7,
+    "transfer_atol": 2e-10,
+    "transfer_viscosity": 0
+  },
+  "refine": [
+    {
+      "level": 1,
+      "ns": 28,
+      "nv": 20,
+      "time_intervals": 4,
+      "order": 10,
+      "iterations": 7,
+      "check_ns": 37,
+      "check_nv": 25,
+      "check_order": 14,
+      "check_phases": 17,
+      "transfer_modes": 11,
+      "transfer_substeps": 9,
+      "transfer_rtol": 4e-8,
+      "transfer_atol": 1e-10,
+      "transfer_viscosity": 0
+    },
+    {
+      "level": 2,
+      "ns": 38,
+      "nv": 28,
+      "time_intervals": 8,
+      "order": 12,
+      "iterations": 8,
+      "check_ns": 49,
+      "check_nv": 35,
+      "check_order": 16,
+      "check_phases": 33,
+      "transfer_modes": 14,
+      "transfer_substeps": 13,
+      "transfer_rtol": 8e-9,
+      "transfer_atol": 3e-11,
+      "transfer_viscosity": 0
+    },
+    {
+      "level": 3,
+      "ns": 50,
+      "nv": 38,
+      "time_intervals": 16,
+      "order": 16,
+      "iterations": 9,
+      "check_ns": 65,
+      "check_nv": 47,
+      "check_order": 20,
+      "check_phases": 65,
+      "transfer_modes": 18,
+      "transfer_substeps": 18,
+      "transfer_rtol": 2e-9,
+      "transfer_atol": 6e-12,
+      "transfer_viscosity": 0
+    }
+  ],
+  "limits": [
+    "All nine coarse candidates execute. Each of the three physical families selects independently and receives the full four-, eight-, and sixteen-interval joint refinement and final same-runner 65-phase plus additional phases and union of seven complete closed meshes. The original full physical Gauss-Newton step and its backtracking are retained beside the signed second-order Gram trials.",
+    "Moment rows are full material-angle integrals of the signed normalized longitudinal Gram error at all actual waist stations, evaluated by cyclic trapezoid weights on the actual angular labels. The constant plus first, second and third cosine/sine rows enter the nonlinear loss, its true physical Jacobian and the signed compressive second variation. Each independent check records each mode maximum and its real station. Whole relative Gram, signed near-normal pairs, distant material chord, curvature, area and all cap/transition charts remain present. The stations include both full flares, all their original tangential and inflection landmarks, and the original waist. Every hard-branch trial is a single right physical flare and its per-coordinate left half-turn in a moving middle frame. It is clamped to order two at both edges. The released-head branch leaves the actual waist transfer in place and moves both full exterior heads and common rims; the last branch permits the complete physical waist to move too.",
+    "The working physical displacement is linear in its new coefficients after the finite named field is formed. Complete top-point Gram and all added moment stresses are included in a deterministic full-time Ritz model. Auxiliary nonsmooth constraint Hessians are omitted, and both candidate signs are judged by the original nonlinear full objective and true physical position/tangent trust restrictions.",
+    "All 3 families retain a certified actual material terminal witness and a pointwise fixed right strip. This does not certify embeddedness, the quotient distance or reach after free corrections. Fixed normal cost uses a stronger initial-diameter upper-bound target, while the intrinsic far-material row is necessary for the actual reach requirement. Samples and original analytic facts are distinguished throughout.",
+    "The initial metric already has positive and negative Gauss curvature cells on the actual bent shoulder. A smaller held field, a rigid far head, finite closed sampling or the absence of numerical intersections alone do not solve the full metric condition. Each full NPZ and PLY stays on the defining runner.",
+    "The working solve applies a reciprocal regularization whenever 1+Y<.18 and a growth limiter if mean squared (p,Y)>.12. Its actual activation and six-jet Gram are reported at every finite validation phase. Finite positive rank, phase convergence, the signed launch centroid acceleration and a near-regular waist alone cannot certify a complete flexible sphere. Raw noncircular Cauchy controls remain fixed under refinement; only their physical transfer resolution and outer field spaces increase.",
+    "Two starts in each released family continue the same p,Y,frame,position state through the actual complete right flare and .30 extra large-radius material for the reflected left sleeve. Their received outer traces are extended with both transverse derivatives onto the two actual rounded turns, preserving both true disk poses before free corrections. For free-heads negative, the full solved center remains locked and roll corrections are clamped to second order at the received ring. Other starts keep the entire stated complete physical spaces."
+  ]
+}
