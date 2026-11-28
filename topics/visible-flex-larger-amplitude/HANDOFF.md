@@ -43,9 +43,9 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--r794-publish-->R794 [每次双README真读](notes/r794-run57-complete-incoming-collars-46188218614-1-reads.json) 098538101751107f6934ab47d8942be3786404e7
 <!--r787-publish-->R787 [每次双README真读](notes/r787-preloaded-long-wall-fits-46185392774-1-reads.json) 5e75c471d4457e4be5b583673eeb6a6a54a7d061
 <!--run43-curved-fermi-phase-->43 [实测](notes/run43-curved-fermi-phase-46158532048-1.json) 双README真pull f51e1a431bd8eb38e9933087fda41ce2aa998cd8
-<!--run50-short-tube-->50 [实测](notes/run50-short-tube-46176264056-1.json) 双README真pull 4ca929f70fa9fca348d7e3e155e7e027c25954e3
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull babc613f2958cfd42da1268ce2e803d33e3fbba9
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 28502d44346ec78838f32bc5ef3f7da7a363756c
 <!--run51-circular-free-ring-->51 [实测](notes/run51-circular-free-ring-46178008636-1.json) 双README真pull 376922ed45aa5baf512bbebee17787359feb904e
 <!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 1f809ff60d996d35e736af1442f4fd381000ed7d
 <!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull 15d5c5f807661ba5a03bd0573d8d22dcb66376f4
+<!--run50-short-tube-->50 [实测](notes/run50-short-tube-46176264056-1.json) 双README真pull 5f19a85ccb0ead71ed2d49bb418ec171cb5685fe
