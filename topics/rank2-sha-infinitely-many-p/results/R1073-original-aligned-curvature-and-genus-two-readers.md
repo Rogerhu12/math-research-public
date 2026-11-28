@@ -1282,3 +1282,320 @@ $$
 尤其不能只付野$I^3$而漏掉原驯角分量，
 或把普通$\ell'(s)$、固定$c_R$、二挠留数丢掉。
 下一步仍须在原完整(BU1)–(BU2)源中证明该系数约束。
+
+## 41. 逆平方根的非挠固定张量、无补偿完整母量与原单列半窗
+
+**已证明。** 本节换用同一批真实倒数点的固定权
+$$
+ v_T=\frac{\rho(T)}{\lambda_T},\qquad
+ \lambda_T^2=x_T,\qquad
+ Q_T=(x_T^{-1},y_T/\lambda_T^3),\qquad \rho=\varepsilon_{17}.
+                                                               \tag{AX1}
+$$
+无需假设这些新权在$K$上线性无关：在$17$处直接证明所需反$K$型张量非挠，
+再把§34的叶闭包论证限制到实际阿贝尔子群。
+由此得到一个在无穷素数非零的完整母量，其真实固定输入就是原
+$\rho$单列，没有$X(T)^2$、插值多项式或非零常数补偿。
+原$\Sha$坏条件到它的消失仍未证明。
+
+### 41.1 正确的反K型张量与六轨
+
+相容地取$\lambda_{uT}=u^{-1}\lambda_T$，则
+$$
+ v_{uT}=u^2v_T,\qquad Q_{uT}=[u^2]Q_T .
+$$
+考虑
+$$
+ \mathcal V=\sum_T v_T\otimes Q_T
+ \ \in\ \overline{\mathbb Q}\otimes_{K,\mathrm{bar}}
+                (E_1(\overline{\mathbb Q})\otimes_{\mathbb Z}\mathbb Q),
+                                                               \tag{AX2}
+$$
+其中平衡关系明确为
+$a\otimes[u]P=\bar u\,a\otimes P$。
+每条六轨的六项因此相同。另换某一$\lambda$的符号，同时把$v$和$Q$
+换号，不改变(AX2)。这正是对偶同源中的Rosati共轭所要求的类型，
+不能换成同$K$型张量。
+
+下面证明$\mathcal V\ne0$。原primitive $2\delta$标记可取
+$$
+ R_0=(-1,0)+(0,1)=(2,-3).
+$$
+六个primitive $2\delta$标记由$\mu_6$自由传递，
+故六轨代表恰可选为$T=R_0+S$，$S\in E_1[17]^\times$。
+所有原$17$角色仍保留。
+
+### 41.2 在17处的实际非零对数
+
+在$\Phi=\mathbb Q_{17^2}$取原严格LT参数$s$：
+$$
+ [-17]s=-17s+s^{289}.
+$$
+两个形式群及其切向量在$\mathbb Z_{17}$下降，严格同构的唯一性使$s$
+也在该环下降。取$\alpha^{288}=17$，
+非零$17$挠点$S_a$的严格坐标为$a\alpha$，$a\in\mu_{288}$。
+选择未分歧Frobenius提升$\sigma$满足
+$\sigma\alpha=\alpha$、$\sigma a=a^{17}$，故$\sigma|_K=c$；
+这个在驯分裂域上的作用可延拓至代数闭包。
+取$\sqrt2\in\mathbb Q_{17}$，
+在$R_0+S_a$上以$\sqrt2$为初值取整平方根分支。
+
+原$17$处有限角色有准确阶六：$E_{17}/E_1$的扭转参数
+$17^{1/6}$在$17$惯性上的像为全部$\mu_6$。
+保持$2\delta$的CRT标签后，
+$$
+ \rho(R_0+S_a)=\rho_0a^{48}
+       \quad\hbox{或}\quad \rho_0a^{-48};
+                                                               \tag{AX3}
+$$
+$\rho_0$为同一个非零六次单位。
+若(AX2)为零，则反$K$平衡映射
+$$
+ a\otimes P\longmapsto\sigma(a)\log_{E,17}P
+$$
+必给
+$$
+ \sum_{a\in\mu_{288}}
+    \sigma\!\left(\frac{\rho(R_0+S_a)}{\lambda_{R_0+S_a}}\right)
+                  \log_{E,17}Q_{R_0+S_a}=0.                    \tag{AX4}
+$$
+平衡性在这里用$\sigma(\bar u)=u$，不是任意选择系数嵌入。
+
+令
+$$
+ u(s)=x(R_0+P(s))^{-1/2}=\sum_{k\ge0}A_ks^k
+                  \in\mathbb Z_{17}[[s]],
+$$
+$D(s)$为真实点$Q(R_0+P(s))-Q(R_0)$的严格LT参数。
+$D\in s\mathbb Z_{17}[[s]]$；
+因$Q^*\omega_Q=-u\omega$且$\ell(s)=s+O(s^{289})$，
+对$1\le l\le16$有
+$$
+ [s^l]D(s)=-A_{l-1}/l.                                        \tag{AX5}
+$$
+$Q(R_0)\in E_1(\mathbb Q_{17})$且$\#E_1(\mathbb F_{17})=18$，
+所以其实际$17$进对数在$17\mathbb Z_{17}$，不贡献下述最低阶。
+
+不能在$\alpha$处无条件把形式对数换成参数本身。
+真函数方程给
+$$
+ \ell(D)=-\ell(-17D+D^{289})/17
+        =D-D^{289}/17+O(\alpha^{17}).
+$$
+对$D=D(a\alpha)$，二项系数的$17$赋值说明
+$$
+ D(a\alpha)^{289}/17
+      \equiv D_1^{289}a\alpha\pmod{\alpha^{17}}.
+$$
+故该项只改变$l=1$系数；$l=2,\ldots,16$仍准确由(AX5)给出。
+此外$\sigma(u(a\alpha))=u(a^{17}\alpha)$。
+完整$\mu_{288}$幂和与(AX3)迫
+$$
+ 17k+l\equiv48\quad\hbox{或}\quad240\pmod {288}.
+$$
+在$k+l\le16$、$l\ge1$的范围，唯一允许对分别为
+$(k,l)=(2,14)$或$(14,2)$；没有更低总阶。
+因此只需核$A_1,A_2,A_{13},A_{14}$都是$17$单位。
+
+至上述阶，物理不变参数$z$与$s$相同。
+写$D_z=d/dz$，有
+$$
+ (D_zu)^2=1+u^6,\qquad D_z^2u=3u^5,\qquad
+ D_z^2u^j=j(j-1)u^{j-2}+j(j+2)u^{j+4}.
+$$
+逐次手算模$17$得到
+$$
+ \begin{aligned}
+ D_z^4u&=9u^3+3u^9,\\
+ D_z^6u&=3u+11u^7+8u^{13},\\
+ D_z^8u&=12u^5+3u^{11}+13u^{17},\\
+ D_z^{10}u&=2u^3+2u^9+4u^{15},\\
+ D_z^{12}u&=12u+4u^7+u^{13},\\
+ D_z^{13}u&=(12+11u^6+13u^{12})D_zu,\qquad
+ D_z^{14}u=8u^{17}.
+ \end{aligned}                                                \tag{AX6}
+$$
+在$R_0$，$u^6=1/8=-2\bmod17$、$D_zu=3/(2\sqrt2)$，
+所以$D_z^{13}u=8D_zu$；相关阶乘均为$17$单位。
+(AX4)的唯一$\alpha^{16}$项因而是非零单位乘
+$288A_k(-A_{l-1}/l)$，不会抵消。
+所以该实际对数非零，证明$\mathcal V\ne0$。
+这里没有声称任一组$1/\lambda_T$线性无关。
+
+### 41.3 不依赖权独立性的叶闭包维数
+
+取包含全部数据的固定有限正规域$\mathscr M/\mathbb Q$，
+$d=[\mathscr M:K]$。选六轨代表，令$b_i=v_i/v_1$，其中$b_1=1$。
+设$e_1=1,\ldots,e_s$是这些$b_i$的$K$张成的一组基，
+补成$\mathscr M/K$全基$e_1,\ldots,e_d$，并写
+$$
+ b_i=\sum_{j=1}^s a_{ij}e_j.
+$$
+在原$Q_i$的坐标外，仅为$e_{s+1},\ldots,e_d$添加平凡线束坐标。
+清掉一个固定共同分母后，矩阵$(a_{ij})$与后$d-s$个恒等坐标
+定义从$E_1^d$到原底阿贝尔簇的群态；其矩阵秩为$d$，
+故到像的核有限。实际底切线的阿贝尔闭包恰是这个$d$维像。
+限制标量后，全部$\sigma e_j$仍在同一个$\mathscr M$内，
+一个指定嵌入中的$d$个坐标已张满，所以全部底闭包维数仍恰为$d$。
+
+原次数零线类$(Q_i,0,\ldots,0)$拉回到$E_1^d$的第$j$坐标为
+$$
+ \sum_i[\bar a_{ij}]Q_i.
+$$
+这里用CM Rosati对合恰为共轭。
+若这些全部为挠点，则
+$$
+ \sum_i b_i\otimes_{K,\mathrm{bar}}Q_i
+   =\sum_j e_j\otimes\sum_i[\bar a_{ij}]Q_i=0,
+$$
+与41.2相矛盾。因此这个真实底子群上的拉回线类非挠。
+沿§34的同源核有限/完备性论证，全水平叶闭包维数至少$d+1$。
+
+同一个sigma函数均匀化及固定指数线性因子仍给解析阶至多二。
+完整切向量坐标张满含$1$的$\mathscr M/K$基；
+除有限分母与整基指数素数后，普通底线$p$闭仍当且仅当$p$
+在$\mathscr M$完全分裂，惰性底限制$p$幂仍为零。
+所以§34所用Herblot命题3.6、定理6.1的全部输入保持，
+不因$b_i$的关系而少掉所需非挠方向。
+文献及解析增长证明沿§34的原文，不另引未证明的代数化命题。
+
+### 41.4 一个完整无平方根母量及其正上密度
+
+原Galois重标仍给共同六次单位
+$v_{\sigma T}=\kappa_\sigma\sigma(v_T)$。
+此时复共轭相位为
+$\rho(cT)=\omega_K c\rho(T)$；平方根符号仍同时抵消。
+故限制标量联络的全部曲率分量，仍是一个完整数的非零单位倍：
+$$
+ \mathcal N'_p=\sum_Tv_T^pG_p(Q_T).
+$$
+令$p=6n-1$或$6n+1$，
+$S_{n-1}(X)=\sum_{j=0}^{n-1}\binom{-1/2}{j}X^j$。
+由(AR7)逐项得到两型统一式
+$$
+ \boxed{\quad
+ \mathcal N'_p
+   =-\sum_T\rho(T)^p y_T x_T^{-p}S_{n-1}(x_T^3).
+ \quad}                                                       \tag{AX7}
+$$
+这是全标记和，未设各$T$在$\mathbb F_{p^2}$。
+取$S$为全部惰性于$K$的有理素数与在$\mathscr M$完全分裂的素数之并，
+去掉有限坏位。41.3使全叶闭包至少$d+1$，而$S$的密度为
+$1/2+1/(2d)$。因此§34的原Herblot估计给
+$$
+ \boxed{\quad
+ \limsup_{X\to\infty}\frac1{\log X}
+  \sum_{\substack{p\le X,\ p\in S\\\mathcal N'_p\ne0}}
+       \frac{\log p}{p-1}
+       \ge\frac1{2d(d+1)}>0 .
+ \quad}                                                       \tag{AX8}
+$$
+这只是这个新固定完整母量的无穷非零，尚不是通常全$\Sha$结论。
+
+### 41.5 真实固定输入去掉X权及全部常数补偿
+
+令原单列
+$$
+ \eta_\rho=-\sum_T\rho(T)\kappa_T=f_\rho(x)\omega .
+$$
+原中心$L$值零给$\sum\rho(T)X_T=0$、$f_\rho(O)=0$。
+真实$\delta$范数关系及偶性给
+$f_\rho(O)+2f_\rho(R)=0$，所以$f_\rho(R)=f_\rho(-R)=0$，
+$R=(0,1)$。
+新权$w_T=v_T/\lambda_T=\rho(T)/x_T$的完整微分因此准确为
+$$
+ \eta'_0=-\sum_T\frac{\rho(T)}{x_T}\kappa_T
+          =x^{-1}\eta_\rho,\qquad
+ c'_R=-\sum_T\frac{\rho(T)y_T}{x_T}=0.              \tag{AX9}
+$$
+可直接以部分分式验证：$f_\rho(0)=0$杀掉$1/x$余项，
+$\mu_6$杀规范$X_T/x_T$常数；
+也可比较全$T$留数，$R,-R,O$均正则，权三排除全纯余项。
+没有把这些三挠盘的值未经范数证明设为零。
+
+沿§39真正除法点迹，新固定有理源恰为
+$$
+ F'_*(U)=-x(U)^{-1}f'_0(Q(U))
+         =-f_\rho(Q(U)).                            \tag{AX10}
+$$
+没有另余的$x$因子。取一个固定偶数$r$使所有
+$\gamma\in\operatorname{Gal}(\mathscr M/\mathbb Q)$都满足
+$\gamma^{2r}=1$。普通全分裂取$e=1$，惰性取$e=2r$，
+置$d'=p^e$、$H=(d'-1)/2$。
+§§39–40的全部低层整迹及相位运输原样适用，由$c'_R=0$得到
+$$
+ \boxed{\begin{aligned}
+ (\mathcal N'_p)^{p^{e-1}}
+   &=[s^{\,2d'-1}]
+         \tau(s)f_\rho(P(s))\ell'(s)\\
+   &=2\operatorname{Res}_R x^{-H-1}\eta_\rho .
+ \end{aligned}}                                                \tag{AX11}
+$$
+普通处的$\ell'$保留。若使用§40的Fourier变量$t$及
+$f(t)=\eta(6\tau_{\rm mod})^4$，同一个式子为
+$[t^{2d'}]f(t^2)f_\rho(P(t))$；没有改变物理切向量。
+
+(AX11)已只含真正原$\rho$单列、真实倒数积分的导数$\tau$和一个完整总角。
+取$r$为偶数也使惰性$H$被$p^2-1$整除，但这不允许删去
+$x_R(s)/(2s)$的全乘子。
+R1067§123的Wiles读者先对原单位作指定Teich投影再配形式点；
+(AX11)保$\tau f_\rho$的整个总角，两操作尚未证明可交换。
+下一算术问题正是原通常全$\Sha$坏是否强迫这个完整母量为零。
+
+### 41.6 固定代数参数的裸格与真实S3分布
+
+(AX11)还可在同一全局曲线上消去表面的$\tau$乘子。
+仍令$d'=p^e$、$H=(d'-1)/2$，所选$e$使全部原标记及平方根被
+$d'$次Frobenius固定。取实际全局有理测试
+$$
+ \Psi=\frac{y^{d'}}{x^{H+1}}.
+$$
+在$R,-R$，$y^{d'}=\pm1+O(x^{3d'})$，所以$\Psi\eta_\rho$的两个留数之和
+恰为(AX11)的右边。每个$T$的留数为
+$\rho(T)y_T^{d'}/x_T^{H+1}=\rho(T)y_T/x_T$，
+其完整和由(AX9)为零。
+在原$O$支，$y=-\tau^{-3}\sqrt{1+\tau^6}$，故
+$$
+ \Psi=-\tau^{-(2d'-1)}+O(\tau^{4d'+1}).
+$$
+全局留数定理遂给无额外常数的准确式
+$$
+ \boxed{\quad
+ (\mathcal N'_p)^{p^{e-1}}
+    =[\tau^{2d'-2}]\frac{\eta_\rho}{d\tau}.
+ \quad}                                                       \tag{AX12}
+$$
+这是固定代数参数$\tau=1/\sqrt x$中的裸$2(d'-1)$格；
+并不是原严格LT参数的同名格。
+
+还可把所有平方根都从原有理源中除掉。
+由$\mu_6$不变性，写$f_\rho(x)=F(x^3)$，
+其中$F$为同一个固定有理函数。令$n=(d'-1)/6$，
+在$R$附近依次用$y$及$t=(y-1)/(y+1)$，(AX11)给
+$$
+ \begin{aligned}
+ (\mathcal N'_p)^{p^{e-1}}
+   &=2\operatorname{Res}_{y=1}
+           F(y^2-1)(y^2-1)^{-n-1}\,dy\\
+   &=4^{-n}[t^n](1-t)^{2n}\,
+             F\!\left(\frac{4t}{(1-t)^2}\right).               \tag{AX13}
+ \end{aligned}
+$$
+$R$处$x\mapsto y$的分歧度三已计入留数，故没有遗失的三倍因子。
+若$\phi(t)=F(4t/(1-t)^2)$，真实$P\mapsto P+R$使
+$y\mapsto(y-3)/(y+1)$、$t\mapsto g(t)=1-1/t$，
+而$P\mapsto-P$使$t\mapsto1/t$。
+原$\delta$范数和偶性因此准确给
+$$
+ \phi(t)=\phi(1/t),\qquad
+ \phi+\phi\circ g+\phi\circ g^2=0.                             \tag{AX14}
+$$
+这些是原固定源的真分布，不能用其表面S3对称替代完整Teich投影。
+
+等价地，令$v=\tau^6$，(AX12)为
+$$
+ (\mathcal N'_p)^{p^{e-1}}
+   =[v^{(d'-1)/3}]\frac{F(1/v)}{\sqrt{1+v}}.
+$$
+(AX12)–(AX14)把下一步比较固定到一个明确原有理源的完整代数系数，
+仍未证明通常全$\Sha$坏时它消失。

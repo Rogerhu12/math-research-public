@@ -11,7 +11,7 @@
 ## 同步、规则与环境
 
 终端最后实际pull：公开2026-11-28 14:24:56 UTC/8c119597428802e810e867608ad7e546abbd247e；私库14:24:52/3a8366462ccc7f17d7440618378e55cc21b5fbe9。14:34后平台明确环境unavailable，只用根8允许的<100KB小文本备用通道，不伪称pull。
-- 2026-11-28 21:48:45 UTC按根规则8小文本备用通道读公开main 1b8024aa5ab16063b6779bc4a790a10dae4daf49、私库main e53fccf66d03a67ef087c89dbdff303523a04396；四README blobs仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642，与已读相同，无新差异。QUEUE 94b40e5efc64ba02a69e20076a3417eab0a76f5f本题认领仍进行中。
+- 2026-11-28 21:49:31 UTC按根规则8小文本备用通道读公开main b236cce6fa1a62c92ed8cdef2accfdc029950cea、私库main 2f474f66437936d23d109b0ac94101a7ace654dd；四README blobs仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642，与已读相同，无新差异。QUEUE 94b40e5efc64ba02a69e20076a3417eab0a76f5f本题认领仍进行中。
 每次备用发布均读两main/四README/QUEUE并核所有被改blob，保最新整树及main父链；expected_sha、force=false，发布后逐字回读。20:55:21至21:34:55读GitHub用户API均额度403，21:44:51实际恢复；期间继续手证并保存待推全文，恢复后逐条发布。不是审批拒绝，未改换凭据绕过。
 原blob:none/sparse两库在/workspace/scratch/0b097461a16b；两.git及packs已SHA核验迁往/tmp/rank2-0b097461-{public,private}-git-{metadata,pack}-20261128，四目标勿删。释放57028608B，topic约47.7MB；细节见归档。没有本地数学执行。
 
@@ -40,7 +40,7 @@ v16 transcript预算、v17 X>32000000格软件预算已失败，不重跑。
 [§§36–38](results/R1073-original-aligned-curvature-and-genus-two-readers.md)：原N准确为固定属二p−1系数及真三次商超几何系数；普通保<p整截断。真Poincaré平方及完整双投影曲率B_p全正则、Cartier解唯一。§38真Ga挠子秩五深四连接按exp(tA)下降紧C；中央曲率对称二差逐点恰N，保两型全部补偿，原CM零框动作给真实竖步长。
 §39真[p^r]全部除法点整迹在两型共用固定F_*=−x⁻¹f₀(Q)，惰性高固定层消全γ²外相位、低层保相位；普通同源读p−1窗。双sheet二次微分转移已付，保全部低层。
 §40付真Fourier相位、Q(P(Q))+R=P(Q²)及完整prime-power迹，将两型N统一为c_R+¼[Q^(2d)]θ₄(12τ)^4 f₀，固定c_R≠0及普通ℓ′均保；再化成R=(x³/y)f₀的单盘2d−3窗，全部原驯/倍点/二挠核留数完整。
-主桥仍是：原fullSha坏迫这个完整N为零。联络/除法点迹/同窗本身不代原Kummer整比较。
+§41新固定ρ/λ张量在17处由真对数16阶证非挠，Rosati降重数保正上密度；输入恰x⁻¹ηρ、c_R=0，目标为物理τ的裸2(p^e−1)格及同源S3半窗。主桥仍是：原fullSha坏迫相应完整N或N′为零。联络/除法点迹/同窗本身不代原Kummer整比较。
 
 ## 其它门与当前分工
 
