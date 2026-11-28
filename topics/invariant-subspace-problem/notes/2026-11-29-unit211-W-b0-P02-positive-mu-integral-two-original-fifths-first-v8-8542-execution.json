@@ -1,0 +1,157 @@
+{
+  "schema": "small-original-mathematical-execution-receipt-v1",
+  "task": "W/b0 entire P02-positive and mu-integral boundary, two original fifths",
+  "execution": {
+    "executionKind": "functions.exec V8",
+    "actionsRun": null,
+    "sourceBasename": "2026-11-29-unit211-W-b0-P02-positive-mu-integral-two-original-fifths-first-v8-8542.js",
+    "sourceBytes": 17878,
+    "sourceSHA256": "0e5b0610e6fd3b4a7d83bcd2b38133d49ff903b86f8a5760720c54f79ee81544",
+    "startedUTC": "2026-11-28T21:36:10.379Z",
+    "finishedUTC": "2026-11-28T21:36:11.365Z",
+    "outerMilliseconds": 986,
+    "innerMilliseconds": 986,
+    "fixedDeadlineMilliseconds": 30000,
+    "status": "completed",
+    "entireNamedChartExcluded": true,
+    "mathematicalRecords": 3,
+    "stdoutBytes": 2172,
+    "stdoutSHA256": "4e10ae04e3d639c4ecb7ac4c57b4ef6e1e8edc873a5cc76659ec986b32edfa1a",
+    "uniqueFirstAttempt": true,
+    "noOldEightDimensionalReplay": true,
+    "noFourByFourProjectionExecuted": true,
+    "memoryMeasurementAvailable": false
+  },
+  "records": [
+    {
+      "stage": "new_P02_mu_integral_entire_parameter_and_true_raw_mean_returns",
+      "milliseconds": 842,
+      "prime": 1009,
+      "originalNames": [
+        "E1",
+        "EBe",
+        "EBo",
+        "N1"
+      ],
+      "degreesChi": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "allOriginalGramReturned": true,
+      "P02ExactlyZero": true,
+      "muOnlyAssumedIntegral": true,
+      "noLambdaSigmaValueGateExecuted": true,
+      "noEightDimensionalReplay": true,
+      "statistics": {
+        "baseInverseReturns": 55448,
+        "polynomialProducts": 56111,
+        "divisionReturns": 43852,
+        "bezoutReturns": 0,
+        "rawGramReturns": 11,
+        "ordinaryOriginalReturns": 7,
+        "paidDenominatorReturns": 0
+      }
+    },
+    {
+      "stage": "new_P02_two_explicit_fifths_complete_four_original_sources",
+      "milliseconds": 910,
+      "first": {
+        "degree": 5,
+        "terms": 6,
+        "bytes": 21,
+        "sha256": "24b60992b1481b7e44fec7f97a0778e81590112cc6cfb07d8a469183f6eed5a0"
+      },
+      "second": {
+        "degree": 5,
+        "terms": 6,
+        "bytes": 21,
+        "sha256": "20ff540cfa08d93d51c3e7c066068669d4b5c329cdf01ccaf07261b6e8d36fe9"
+      },
+      "sameChi": true,
+      "oldPaidDenominatorsOnly": true,
+      "chiPlusH": {
+        "chiDegree": 1,
+        "bytes": 37,
+        "sha256": "80053b1f6192484fe87d0918534a8196cc95df4c5256c49cd0d5334b962ca354"
+      },
+      "lineAndBothFifthsReturned": true,
+      "priorEllHalfChartReusedAsUnitOnly": true,
+      "statistics": {
+        "baseInverseReturns": 59212,
+        "polynomialProducts": 59475,
+        "divisionReturns": 46715,
+        "bezoutReturns": 0,
+        "rawGramReturns": 11,
+        "ordinaryOriginalReturns": 12,
+        "paidDenominatorReturns": 30
+      }
+    },
+    {
+      "stage": "new_P02_mu_integral_two_fifths_final_original_unit_or_full_cover",
+      "milliseconds": 986,
+      "gcd": {
+        "degree": 0,
+        "terms": 1,
+        "bytes": 3,
+        "sha256": "080a9ed428559ef602668b4c00f114f1a11c3f6b02a435f0bdc154578e4d7f22"
+      },
+      "gcdIsOne": true,
+      "fullNonconstantGRetained": false,
+      "twoOriginalBezoutReturned": true,
+      "allFourOrdinaryOriginalNumeratorsReturned": true,
+      "finalPureKDenominator": {
+        "degree": 19,
+        "terms": 20,
+        "bytes": 77,
+        "sha256": "0df77913f20111fb93e128cc2639fcca63e96c3b26208a53d0f7bbd58b46cd59"
+      },
+      "allFinalDenominatorsOldPaid": true,
+      "finalNonzeroOriginalIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "certificateBytes": 1524,
+      "certificateSHA256": "0560b58d6d70e0eefb41ecf0faa2e6aa8bda6dbc4153a581095f24ba13ce0cfc",
+      "noSpectrumRootSelected": true,
+      "noRankOrFieldTargetReplay": true,
+      "statistics": {
+        "baseInverseReturns": 61383,
+        "polynomialProducts": 61473,
+        "divisionReturns": 48306,
+        "bezoutReturns": 7,
+        "rawGramReturns": 11,
+        "ordinaryOriginalReturns": 14,
+        "paidDenominatorReturns": 43
+      }
+    }
+  ],
+  "scope": {
+    "prime": 1009,
+    "muIntegralityAssumed": true,
+    "P02ResidueZero": true,
+    "priorEntireP02EllHalfChartReused": true,
+    "rawOriginalOrder": [
+      "E1",
+      "EBe",
+      "EBo",
+      "N1"
+    ],
+    "finalTarget": "1 in the old paid localization, with full ordinary original numerator return",
+    "doesNotClaimGeneralMuIntegrality": true
+  },
+  "source": {
+    "basename": "2026-11-29-unit211-W-b0-P02-positive-mu-integral-two-original-fifths-first-v8-8542.js",
+    "bytes": 17878,
+    "sha256": "0e5b0610e6fd3b4a7d83bcd2b38133d49ff903b86f8a5760720c54f79ee81544"
+  },
+  "recomputationPolicy": {
+    "sourceOnlyAndSmallReceipt": true,
+    "coefficientCertificatePayloadSaved": false,
+    "oldEightDimensionalTargetReplayed": false,
+    "fourByFourProjectionExecuted": false
+  }
+}
