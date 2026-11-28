@@ -195,3 +195,10 @@
 - o1原证，root逐式核商差/端点/反序/单位及Ore前移；全文纸面无数学执行。Bprefix新有理Hermite桥继续，原两jet共同零未关闭。
 - 新paired probe请求真推e7241b4274038dbaf7b244b333615fee30a36bc3，末pull9cd32c2b9c8dfc7c5ff7cd0a45bcedb86dbbdbed/22:56:53UTC，README空diff。实际public run46199170720于22:57:02UTC queued，未预记完成。主目标OPEN。
 - 本push规则：本地真实pull至 1b50d895bae4a59372eaf9519e9fb1cdb60c5fed（2026-11-28T22:57:41Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1233新paired探针真实成功回执
+
+- Public run46199170720/job141147258821，source e7241b4274038dbaf7b244b333615fee30a36bc3；22:57:11UTC运行0.222秒，exit0。59/71/83完整paired/CM jet秩9/11/13，最后列全在像中；两period读法、532/782/1080原Q逐basis/root及Gram/Frob检查全通过。第一whole法向次数均n，不丢两deck抵消。
+- 只登记方法、pins、真实run/job及五行stdout SHA；无raw/artifact/Release。本次H逐字归档before-paired-probe-receipt再压缩O1索引，未删除源或未付门。仅三个原c1盘有限证据，继续一般p判据，不重跑。
+- R1236真推60a0ba9e261eef445dbc17d9f78f43e4e0645271，末pull1b50d895bae4a59372eaf9519e9fb1cdb60c5fed/22:57:41UTC，README空diff。主目标OPEN。
+- 本push规则：本地真实pull至 3c6017fd82369f58b0327b6aa48454b0d3cc825d（2026-11-28T22:59:34Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

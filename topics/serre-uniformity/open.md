@@ -137,6 +137,8 @@ R1221第二PD给redD=A_aT，2n非零Smithunit；actual CM image识别kerT为饱�
 [R1233](results/R1233-actual-whole-MW-Cartier-period-and-paired-CM-criterion.md)完整原周期L(T)=[Y^(n+1)]T/A及同一κ，实际对偶次序号ε²消掉，给完整 $T_\lambda=d\kappa/\gamma^2(b^2t_--t_+)$。t+=G+⁻¹A_Cᵗℓ−、t−=G−⁻¹B_Cᵗℓ+，G+B_C=A_CᵗG−，Cartier两块及Frob全保。已付odd-Q wholeMW族在输入成对为b²(A_CB_C)^jt−−(B_CA_C)^jt+；同一个n维矩阵迫j<n生成。混合首中心共用原CM单位旗标。仅当其完整D-return的前n jets列空间含最后基向量时，才得H(w)/w全盘unit。全p该条件仍未付；两deck可抵消，不能只读一个分量。下一新有限probe准确读这个完整条件，与旧cross/jet窗口不同。
 
 
+[R1233新完整probe真实回执](notes/2026-11-28-actual-whole-MW-paired-CM-criterion-probe-receipt.md)：public run46199170720/job141147258821，source e7241b4274038dbaf7b244b333615fee30a36bc3，0.222秒success；p59/71/83 whole paired/CM jets秩9/11/13，最后列全入像。仅同一原c1盘的有限执行证据，非全部曲线点分类/一般p；两period与Q独立checks全过，不重跑。继续全p真实cyclicity与jet非退化。
+
 ## O5：原固定 Y 的有效断点
 
 R805–930 固定源/全jets/两图/Norm/trace/锚/运行 pins 见[逐字前态](open-archive-2026-11-28-before-exact-Lame-conjugation.md)沿链，不重算。R907原四artifact真404，producer_inputs_pending；不能据摘要重造数组。五目标128→672、E2176九NormΦ/两端格仍需原 producer。未付 real Rcal I_Z³、YP/FM128/634、508主部rank507、P1 c/a、原σ/cY、活跃eη、d/N、nonp/Poincaré/splitting。R870的16ni/1959位d*须合法好约化非零；YL1=0非rank0、UE=dY+2period、End⁰G=F、torus≥g+1、μ3qφ*=0均不删Y。
