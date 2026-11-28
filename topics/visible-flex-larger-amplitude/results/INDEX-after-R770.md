@@ -63,3 +63,7 @@
 ## R788 — 整个三瓣中央的真实周期等距发展
 
 [完整证明](R788-whole-central-periodic-Gauss-Codazzi-transfer-and-directed-normal-balls.md)、[ROOT复核](../notes/2026-11-28-R788-full-periodic-central-transfer-root-review.md)：同R781 g，真实非平闭Cauchy环贯穿全部中央/钟接点；Wiener全角带证明真解、双完整口六jet由同解返回，全中央有序.045法球。保证epsilon极小，非宏观闭球；两完整头BVP仍欠。实际源从位置Fourier/quintic求六jet，未冒实际收敛。
+
+## R789 — 任意倾斜材料圆纬线的全闭面限制
+
+[最终完整证明](R789-quantitative-coaxial-latitude-rigidity-on-the-complete-R781-shell.md)及[ROOT复核](../notes/2026-11-28-R789-material-circle-rigidity-root-review.md)：同R781 g、固定右.18盘、全t reach≥.03D及metric≤1e−6，若每原材料纬线整像始终圆，则任意倾轴/中心全像Hausdorff<.21<.2D；同轴强界.166。准确g的全圆类仅刚像。填椭圆零绕数、真实法向径导数和全帽截尾完整支付；非圆自由场不在此反证范围。

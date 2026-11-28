@@ -99,3 +99,7 @@ ROOT全29974B证明、四新物理/控制源码及workflow审查，28原父核�
 ## 2026-11-28 20:24:31 UTC — R788 同g全三瓣中央真实周期等距与有序法球
 
 ROOT全12814B严格证明/7841B实际六jet源复核，Wiener真解与全central层逆法球成立，双口不可独立指定；保证幅极小，未支付全头/宏观闭球。完整[复核](notes/2026-11-28-R788-full-periodic-central-transfer-root-review.md)，继续后续全域方向。 双README云核至`f11af131ce5ed5593bd461e8aad161f2c0583001`无变（非pull）。
+
+## 2026-11-28 20:25:54 UTC — R789 全闭材料圆类的准确刚性与任意倾轴定量限制
+
+ROOT全20378B最终证明复核：填椭圆零绕数/Schur、真实法向径secant、全两roll/两帽/两极共同给自由倾轴圆纬线类全像<.21<.2D；仅受限类，不扩至非圆三维场。见[完整复核](notes/2026-11-28-R789-material-circle-rigidity-root-review.md)，继续正向整域解。 双README云核至`c34b0b3120a7c6d78e7d68b9aa29ece92d6091f8`无变（非pull）。

@@ -136,3 +136,5 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 [55/R792](notes/2026-11-28-R792-run55-entire-central-cylinder-and-complete-shoulders.md)：同R787固定g，双全宽中央准确式及六端IFT只证小相位，余下完整肩继续。32源四族×三层36完整报告原预算发布；有限端闭合修正真六jet收费，宏观全g/全管未预填。
 
 [R788](notes/2026-11-28-R788-full-periodic-central-transfer-root-review.md)：同R781 g全中央真实非平周期等距环发展及有序.045法球，双口全jets同解返回；严格幅极小，两整头BVP与宏观要求仍欠。
+
+[R789](notes/2026-11-28-R789-material-circle-rigidity-root-review.md)：同R781 g/固定右.18盘/全厚且误差1e−6，若每材料纬线整像始终圆（可各自倾轴），全像距离<.21<.2D；准确圆类只刚像。非圆自由场不在反证内。
