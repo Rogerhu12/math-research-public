@@ -46,6 +46,6 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull be9a827a952d099c22f80ad42c10eaa79909f436
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull ca9bf7ab25bafd928e41ab065bf3fd660a50d0b6
 <!--run51-circular-free-ring-->51 [实测](notes/run51-circular-free-ring-46178008636-1.json) 双README真pull 96ec9e03dc2e6ad601b9ce5e353260f931c599af
-<!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 5bd532beb9a84d24bfcc1caaa2690042b608e1d5
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) 855c1042b80868eec2dd956b678121dd9672d940
 <!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull 1fcd68cdc1a1f0a847b3c4d8d59d21ec820c027d
+<!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 68e989eb9d6d6d4410da524c6ed3496485a3b826
