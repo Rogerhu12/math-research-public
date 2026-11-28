@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-28 22:05Z恢复部分克隆，真实pull/rebase至`41aef1fed35d6734e06568943d5f78190334f2b6`，两README未变；随后平台再次将执行环境标为unavailable，最后终端推送命令未启动，本地环境记录尚未推送。现按§8小文本接口继续，环境恢复即用终端pull/push。云核至`89777198002184ac3b8e9c222690e733a9a0d497`（非pull）。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，至少每小时真pull、变动仅读diff即遵守；runner实际记录如下。§16差异已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-28 22:05Z恢复部分克隆，真实pull/rebase至`41aef1fed35d6734e06568943d5f78190334f2b6`，两README未变；随后平台再次将执行环境标为unavailable，最后终端推送命令未启动，本地环境记录尚未推送。现按§8小文本接口继续，环境恢复即用终端pull/push。云核至`73fc4053d2de56872d1edea798d56f92c25c8698`（非pull）。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，至少每小时真pull、变动仅读diff即遵守；runner实际记录如下。§16差异已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -25,6 +25,8 @@ R780原四归一化roll研究继续，准确帽/中央与限定硬迹反证范�
 58/R795同R787 g，贯通Bour扇区加两完整准确非平展帽；双帽.132法球不授全壳。37源四族三层原48报告，真实肩部与宏观全g/厚/商距仍欠。[原责任](notes/2026-11-28-R795-run58-complete-bour-caps-and-original-four-families.md)。
 
 59/R796新固定g，准确完整spindle左帽及.006领口、真实非平嘴口；宏观参考整嵌/held不授优化整场。原19科学输入、三族18stage+18transfer+三完整末验证保全部预算，λ12全g/厚仍欠，见[原责任](notes/2026-11-28-R796-run59-complete-spindle-cap-and-three-full-families.md)。
+
+R799同R796 g给全λ整周期真曲条10⁻¹⁹及真实位置/frame闭合；裸W高度/环境对称受限，特定裸场混合缺陷>.16不冒优化下界，见[全文](results/R799-spindle-cap-periodic-isometric-continuation-and-forced-height.md)。整roll/闭球尚欠。
 
 ## 已闭范围与下一实际责任
 
@@ -52,6 +54,6 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--r795-publish-->R795 [每次双README真读](notes/r795-run58-bour-caps-and-both-rolls-46193302572-1-reads.json) dc2168c1db34f698dfe45a6fbe74269fabb74623
 <!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull adb61cb3e9f4eaaa3f01c75355f243cee1f6ef34
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull dba8433df540f1c5929c17864e9a68d0a0b24e1c
-<!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 85c56401fe87f0c3b28fd3bca6d67f28a2a5247d
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 68cac0e38727da4c7d4b619783f28ff995ded796
+<!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 85c56401fe87f0c3b28fd3bca6d67f28a2a5247d
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 90c60d69347e8ce33d81a20e641cda78161de5e3

@@ -114,3 +114,7 @@
 ## RET100S：107历史源的完整可恢复表示
 
 107完整原源/73完整父/22全文编辑，45新表示原净减4,119,522B；原15运行/触发和全部未知范围保持，S不碰R23父或61/63/64输入。详[完整记录](../notes/2026-11-28-RET100S-complete-historical-source-recovery.md)。科学执行0。
+
+## R799：spindle全周期薄曲领口与必须改变的高度
+
+[R799完整证明](R799-spindle-cap-periodic-isometric-continuation-and-forced-height.md)：同R796 g、所有λ∈[1,12]的真实整周期10⁻¹⁹曲条（含位置/frame闭合及C²拼合），裸高度延长、环境对称及特定裸场>.16误差的限定障碍；完整roll/整球仍欠。[完整范围说明](../notes/2026-11-28-R799-true-periodic-collar-and-forced-height.md)。
