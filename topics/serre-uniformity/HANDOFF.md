@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：15f9cdf8b0ee352a1fe3a5a436c34bed8beb815f**（2026-11-28T23:03:43Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：bcd649efb53d847d95fce43bfe9c1cb7521fe4ff**（2026-11-28T23:06:35Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H逐字前态](handoff-archive-2026-11-28-before-paired-probe-receipt.md)、[最新open前态](open-archive-2026-11-28-before-paired-CM-criterion.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H逐字前态](handoff-archive-2026-11-28-before-Lame-half-contraction.md)、[最新open前态](open-archive-2026-11-28-before-paired-CM-criterion.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：完整一般p与未付算术门
 
@@ -26,17 +26,15 @@ R1230只排固定char0Gosper；R1232完整有限Cauchy在2/3unit但高半不删�
 
 [R1238](results/R1238-original-prefix-Hermite-interpolation-and-first-jet.md)原T_N内B的全Cauchy有N个二重零，prefix F满足F−F(z−1)=F_B，故原网格x_i=−1/3+i上F=c,F′=d且dunit。原Hermite权恰R1236的d_i，准确 $F-c=\kappa S^2 C(-z-1/3)/V$，κ全定unit。原e=0恰F(m)=c；原第四jet仍同一prefix的A加权短留数。该共同网格导数不代F′(m)或短和unit。
 
-## O2：原Gaussian全good-mask与完整Fay边界
+## O2：原Gaussian全mask与真实低半forcing
 
-[R1179 §§14–15](results/R1179-original-Gaussian-CM-norm-and-middle-Tate-moments.md)原q_i²低Weil后Tate幂，全部奇3≤s≤p−2常数含principal已付；同一CM α≡1 mod12非平方norm、κ=2nunit、full ray norm/同根/全部embeddings/normal保。先K后restrict原F不添2。完整Z_p两carry、不除Euler/Bernoulli全部沿前态。
+[R1179 §§14–15](results/R1179-original-Gaussian-CM-norm-and-middle-Tate-moments.md)原q_i²低Weil后Tate、全部奇3..p−2的c_s含principal、同一CM isogeny α≡1mod12/非平方norm/κ=2nunit/full ray norm/同根/全部embeddings与normal均付。先K后restrict原F不添2；完整Zp两carry保留，不除Euler/Bernoulli。高forced c_sΔc_s=0，低偶R保(1−B_(p+1−2R)^(p−1))，principal差无mask。R1154/61所有SS/Y trace、低偶余核保；p1019不扩扫。
 
-高forced c_sΔc_s=0；低偶R仍乘(1−B_(p+1−2R)^(p−1))，principal差无mask。R1154/61原Qν、低偶余核、所有SS/Y trace保；p1019只否旁零，不扩扫。actual joint fibre和未平滑继续。
+R1228完整Fay B先减真p极ell=Δη^(p+1)/(p+1)!，Bhat=Blo+2βΣodd d_s/[s(s²−1)]−aΔη²/(12β²)。R1231保bp=2+2p modp²，Sreg=S+4ell准确为I−4Bhat+4Δη^(p+1)，不赋任何项零。R1235原热流v=2与判别式finite log L给Bhat=b(Z)−b(Z′)，b′=Z^mL(1/Z)/24、deg m/首系数−aG/6unit，完整Blo已计入。
 
-[R1228](results/R1228-original-Gaussian-complete-Fay-high-boundary.md)原gK高边界B先减真实p极ell=Δη^(p+1)/(p+1)!。Bhat=Blo+2βΣodd d_s/[s(s²−1)]−aΔη²/(12β²)，保完整低指数卷积和principal；原Appell给G_(2p−2)=−a/(3β²)。[R1231](results/R1231-original-Gaussian-mixed-Fay-regularization-and-finite-carry.md)S=I−2bpB，bp=binom(2p+1,p)=2+2p modp²；Sreg=S+4ell整，准确modp为I−4Bhat+4Δη^(p+1)。末项p×真极不能删；不赋Sreg/I/Blo零。原两twist W=Z−S/2=±√d，不是η′²=−η²。继续热流/原Hasse读取完整mixedFay。
+R1237实际Teich/Fay折并含±1平方及gauge权二项，四axis得κ=(37−28χ2)/4 unit，原principal差d_m=Δ(低Fay二次−2wF_(m−1))/κ。原两twist Z,Z′∈Fp，W=Z−S/2=±√d，不擅设互负。actual joint fibre与低偶Bernoulli缺口继续。
 
-[R1235](results/R1235-original-Gaussian-Fay-boundary-and-reversed-discriminant-log.md)原热式v=2保F−1=1/F0=w，准对角Θ^n w/[n!(n+1)!]逐项消真实gauge极后给Bhat。原判别式D0有限log=L(u²)，L′=12w0；$b'(Z)=Z^mL(1/Z)/24$、b0=0、deg b=m、首系数−aG/6。准确Bhat=b(Z)−b(Z′)，全部Blo已计入；Sreg−I=4Δ(Z^(m+1)−b(Z))。actual Z,Z′∈Fp但不预设互负，范数非零不能替整个表达式或good-mask。
-
-[R1237](results/R1237-original-mixed-Fay-radial-projection-and-principal-difference.md)Teich径向平均在特征零准确隔离原I，r=±1保原平方，Fay两支完整折并。加gauge必须保权二w(T+U)；四axis全核给 $\kappa_p=(37-28(2/p))/4$ 单位，$d_m=\Delta(\mathcal L_m-2wF_{m-1})/\kappa_p$ 为同一实际principal差的严格低层二次读取。原mask只剩此项加低偶Bernoulli出现例外，不添I/Sreg/低差零。
+[R1239](results/R1239-original-Gaussian-Lame-adjacent-rows-and-masked-prefix.md)原双向Lamé给每个内部相邻列矩阵，行列式(s(s−1))²+4在p≡3mod4全unit，余项严格低层且整。中央重叠d_m=−4λ_(m+1)/5；准确t_s递推消上半forcing，$4t_m\lambda_{m+1}/5+\sum_3^m v_j\lambda_j=G_{p-3}(Z-Z')/2$ 非对角unit。全mask为同一低半部分和条件，I保全部Bernoulli-prefix与principal末项；该非零端值尚未与所有观测矛盾，不把恢复当排除。
 
 ## O4：同一实际pure模型、完整MW与CM盘
 

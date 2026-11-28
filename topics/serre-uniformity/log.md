@@ -216,3 +216,10 @@
 - o1原证/root逐式核全留数/端点/权比/尺度，全文纸面无执行。进一步A全留数运输已识别会回到旧HC.20，只作为循环边界，不包装重复结论；继续实际两jet。
 - R1237真推07e5275678e7413a0ef9b4e9956b9cc3c32ae443，末pull0b0abe00b51c2826e7b2f3cdca9781f27c61a27e/23:01:41UTC，两README空diff。主目标OPEN。
 - 本push规则：本地真实pull至 15f9cdf8b0ee352a1fe3a5a436c34bed8beb815f（2026-11-28T23:03:43Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1239 原Lamé邻行及全mask半段收缩
+
+- 同一sigma加法自证两向Lamé，保主部抵消与全部严格低forcing。相邻矩阵det=(s(s−1))²+4由p≡3mod4全unit；不除Bernoulli/Euler。真实中央重叠−5/4锁principal差，t_s整unit递推消上半，原非对角d2给低半forcing非零端值。
+- actual mask保持低Bernoulli出现因子及principal缺席，I准确为低半forcing的Bernoulli-prefix加权。尚无与共同纤维的矛盾，不把恢复当排除。o2原证/root逐式核Lamé、边界、行列式、望远镜与换序，无数学执行。H逐字归档before-Lame-half-contraction压缩O2索引。
+- R1238真推073443f88e0a61186a30f057ffa30bb5cd8c3fa8，末pull15f9cdf8b0ee352a1fe3a5a436c34bed8beb815f/23:03:43UTC，README空diff。主目标OPEN。
+- 本push规则：本地真实pull至 bcd649efb53d847d95fce43bfe9c1cb7521fe4ff（2026-11-28T23:06:35Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

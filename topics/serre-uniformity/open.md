@@ -120,6 +120,8 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7与bad Bp−7/good Bp−5下Hankel det−T
 
 [R1237](results/R1237-original-mixed-Fay-radial-projection-and-principal-difference.md)Teich径向平均在特征零准确隔离原I，r=±1保原平方，Fay两支完整折并。加gauge必须保权二w(T+U)；四axis全核给 $\kappa_p=(37-28(2/p))/4$ 单位，$d_m=\Delta(\mathcal L_m-2wF_{m-1})/\kappa_p$ 为同一实际principal差的严格低层二次读取。原mask只剩此项加低偶Bernoulli出现例外，不添I/Sreg/低差零。
 
+[R1239](results/R1239-original-Gaussian-Lame-adjacent-rows-and-masked-prefix.md)原双向Lamé给每个内部相邻列矩阵，行列式(s(s−1))²+4在p≡3mod4全unit，余项严格低层且整。中央重叠d_m=−4λ_(m+1)/5；准确t_s递推消上半forcing，$4t_m\lambda_{m+1}/5+\sum_3^m v_j\lambda_j=G_{p-3}(Z-Z')/2$ 非对角unit。全mask为同一低半部分和条件，I保全部Bernoulli-prefix与principal末项；该非零端值尚未与所有观测矛盾，不把恢复当排除。
+
 ## O3：固定低权 cohomology 与原 Igusa 投影
 
 完整旧输入、角色、trace、mask及运行 pins 见[本次逐字前态](open-archive-2026-11-28-before-exact-Lame-conjugation.md)。R1076–79 的同一原 primitive / 短障碍优先；低权来源不代近 p 指定系数，跨来源比较必须保 phase/carry/本原标签。已成窗口不重开。
