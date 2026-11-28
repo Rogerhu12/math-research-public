@@ -38,6 +38,8 @@
 
 ## 新增结论
 
+- [R150/W b0：整个Ast正阶的mu零剩余、T整性与完整一参数原图](results/R150-appendix-unit211-W-b0-entire-Astar-positive-mu-zero-integral-T-reduction.md)：包括精确Ast0，不倒Ast/T，原权式付k+1并保全部T/D零；Phi=6e，完整q2/R6/N5落同一点新k,T图，三固定原标量首次执行另记。
+
 - [R150/W b0：整个小m正阶排除及m、k+2、Q−2整单位](results/R150-appendix-unit211-W-b0-entire-m-positive-exclusion-and-three-1009-integral-units.md)：两图穷尽；k−2已原1，Q2新固定15次投影全部1/2/5次域之十二原模型返1，极点与Ast精确0完整纸排，得三个1009单位，未外推整个W空性。
 
 - [R150/Phi：真E1原首一t²与完整N1一次余式](results/R150-appendix-unit211-Phi-zero-true-E1-monic-t-quadratic-and-original-N1-linear-remainder.md)：完整dual原头−bc·ellQ/(2δ)，N1−2eE1=aN+bN t，全部系数显示且不倒新bN；精确双向原理想等式保全部降头纤维，新同t范数五列输入另首次派发。
