@@ -264,3 +264,9 @@
 - 真实块比逐个保非单位斜率，模p²有限调和/分部才运输B的整前缀。每个q<N块所有T逐点整，双标记及块末完整；共同零仅消已付段，q=N二级异常不套旧公式。o1原证/root已全文逐项核起点、carry、所有极/零区和端点，纯纸面无数学执行。
 - R1244实际真推55a09150c6bab5360ee0e9575a0cd43fe01c6994。非快进立即重试共3次；三次实际FETCH/README空diff为ba1009ee6acb32671bdb6a81dc3f070566b2d4e7、e338693329f866891bf451f7b6dfda6e35ed52f5、7f30c726ebf6fd6093e93897b0720ab64d07958d（origin/main reflog分别23:20:26/37/50UTC，末即时规则stamp23:20:52UTC）。每次按相同两README，无force。主目标OPEN。
 - 本push规则：本地真实pull至 8bb3f9be5e3dd63979416c9a0240c60d919f467f（2026-11-28T23:25:40Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1245 原三商trace与非对称节点
+
+- 三真实除法函数乘积/同一指数给2+4^R，Weil根平方归一后trace=2^R+2^(1−R)。Gaussian位置−Z和两商平均给S非零节点的unit差；全部跨twist、norm、常数逐项补偿。不把raw quotient核当实际高Appell，也不删未平均方差。o2原证/root已核，纯纸面。
+- R1247真推aff1f2c773a25d3a10e7dfc8a377688dce3486c4；两次实际pull/README空diff为177168a501c21362d1742fd5967cfe505ff910e3/23:25:29、8bb3f9be5e3dd63979416c9a0240c60d919f467f/23:25:40UTC。23:26执行环境失联，随后CLI明确No usable execution environment；根规则8准许仅集成可用时的小文本路径，故以下用真实Git对象+非force更新，PAT从未入集成，不伪称本地pull。H前态保存并压缩。
+- 本次远端main=f0b086b5be8a6f049b0e22b9bb51725b0aebe3b8（2026-11-28 23:33:02 UTC），两README blob分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7与上次相同；仅本课题小文本，引用lease若拒立即重读main/规则并重新线性提交。主目标OPEN。

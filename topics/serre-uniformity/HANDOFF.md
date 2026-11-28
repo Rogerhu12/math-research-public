@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：8bb3f9be5e3dd63979416c9a0240c60d919f467f**（2026-11-28T23:25:40Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：f0b086b5be8a6f049b0e22b9bb51725b0aebe3b8**（2026-11-28 23:33:02 UTC；环境失联期间远端main及两README blob核对均未变，非本地pull；最近真实CLI pull为8bb3f9be5e3dd63979416c9a0240c60d919f467f/23:25:40UTC，恢复即pull）。
 
-真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
+真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。23:26UTC执行环境失联，CLI工具明确No usable execution environment；按根规则8仅用已授权GitHub集成传小文本，真实Git对象提交/非force引用更新，每次重新读取main和两README blob检查；不伪称本地pull，恢复即真pull。PAT不进集成。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H逐字前态](handoff-archive-2026-11-28-before-CM-Frobenius-source.md)、[最新open前态](open-archive-2026-11-28-before-CM-Frobenius-source.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H逐字前态](handoff-archive-2026-11-28-before-two-isogeny-source.md)、[最新open前态](open-archive-2026-11-28-before-CM-Frobenius-source.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：完整一般p与未付算术门
 
@@ -20,29 +20,23 @@ R1131–81原class4/proper杯积/Heis全塔、ordered/BCH、全CM参考、三Bra
 
 ## O1：原两jet及真实p进位
 
-原R1194完整Dixon/Hahn、quadric/Hermitian尺度、指定e/K4及所有窗口沿本次逐字前态与[results](results.md)，不重做。R1225/27 J_N=11u_(N+1)/18−U_N/18−M2/9，e=0只给U_N=0；R1226原W任意有理递推≥4。旧WZ run46182457620/job141094852232：τ1/2有限ansatz无末shift、τ3求核3510.18秒timeout、τ4未试；完整回执/curl规范已登记，不重跑。R1230固定char0Gosper障碍不排R1232有限p完整Cauchy/高半/随p证书，M2端值unit未付。
+R1194原Dixon/Hahn与指定e/K4、R1225–40的全Cauchy/高半/prefix Hermite/最小阶沿H前态及open。原e只付U_N=0，不能把不同矩相同；自由char0最小阶不跨模p奇点。旧WZ run46182457620/job141094852232：τ1/2无末shift、τ3求核3510.18秒timeout、τ4未试；不重跑。
 
-R1234/36原K4经完整高半成为 $T_N=\sum_{r\le s\le N}A_sB_r$ 的显示unit倍（e=0），C(1/6)=6M1仍原第一jet。R1238原Bprefix F、FB全Cauchy及Hermite权给F−c=κS²C(−z−1/3)/V，网格F′=dunit但不传m点。R1240新literal T最小3、U最小2、共同4阶，只char0自由序列，不跨模p奇点搬初值。
-
-[R1241](results/R1241-original-second-resonance-and-marked-jet-plateaux.md)真正balanced Saalschütz长端p²、全分部及首zero p/3给S_K/p=(F(K)−c)/3（ℓ..5N+3）；e=0 iff S_m∈p²。外A五段估值保真极，e=K4=0 iff T_N=T_m=0 iff T_j全零于N..5N+3。R1243末区真实p斜率16/75及pA留数2/3、1/2，首跳无条件unit但全末端T_(p−1)=28TN/75+13Tm/25可抵消。每个范围均真实p整，不能借普通递推跳奇点。[R1247](results/R1247-original-regular-prime-blocks-and-prefix-carry.md)原模p²的prefix carry准确为S_(qp−1)/p=q b_q(F(−1)−c)，每个q<N块全部T逐点整；双标记与块末分别为h_q TN、h_q(TN+L_qD)及h_q[(1−J_q)TN+(L_q−J_q)D]。原双零遂消所有这些段/块末；q=N首次二级分母另算，不跨奇点。共同零仍OPEN。
+R1234/36在e=0时K4为显示unit×原三角T_N；R1241 balanced长端p²和prefix给S_K/p=(F(K)−c)/3，e=K4=0 iff T_N=T_m=0 iff N..5N+3整段零。R1243末区首跳unit但终点28TN/75+13Tm/25可抵消。R1247真正模p² carry S_(qp−1)/p=q b_q(F(−1)−c)，q<N每块所有T整；双标记h_q TN、h_q(TN+L_qD)及末端h_q[(1−J_q)TN+(L_q−J_q)D]。q=N二级分母单列，不能越奇点。共同零仍OPEN。
 
 ## O2：原Gaussian全mask与真实低半forcing
 
-[R1179 §§14–15](results/R1179-original-Gaussian-CM-norm-and-middle-Tate-moments.md)原q_i²低Weil后Tate、全部奇3..p−2的c_s含principal、同一CM isogeny α≡1mod12/非平方norm/κ=2nunit/full ray norm/同根/全部embeddings与normal均付。先K后restrict原F不添2；完整Zp两carry保留，不除Euler/Bernoulli。高forced c_sΔc_s=0，低偶R保(1−B_(p+1−2R)^(p−1))，principal差无mask。R1154/61所有SS/Y trace、低偶余核保；p1019不扩扫。
+R1179原CM isogeny/全部norm/两carry付所有奇3..p−2 c_s（含principal），高forced c_sΔc_s=0，低偶保(1−B_(p+1−2R)^(p−1))，不除Bernoulli。R1154/61完整SS/Y trace保低偶余核，p1019不扩扫。R1228/31真实极ell先减、bp=2+2p，Sreg=I−4Bhat+4Δη^(p+1)，不赋低项零；R1235反序判别式log给Bhat=b(Z)−b(Z′)，b′=Z^mL(1/Z)/24，全部Blo已计。
 
-R1228完整Fay B先减真p极ell=Δη^(p+1)/(p+1)!，Bhat=Blo+2βΣodd d_s/[s(s²−1)]−aΔη²/(12β²)。R1231保bp=2+2p modp²，Sreg=S+4ell准确为I−4Bhat+4Δη^(p+1)，不赋任何项零。R1235原热流v=2与判别式finite log L给Bhat=b(Z)−b(Z′)，b′=Z^mL(1/Z)/24、deg m/首系数−aG/6unit，完整Blo已计入。
+R1237原mixed Fay含±1/gauge给κ=(37−28χ2)/4unit、principal差为完整低二次源。R1239双向Lamé矩阵det=(s(s−1))²+4unit，d_m=−4λ_(m+1)/5；全mask转同一低半partial prefix，原终点=G_(p−3)(Z−Z′)/2unit尚未产生矛盾。两twist Z,Z′∈Fp，候选Z=S/2±√d，不预设互负。全部尺度见open/原篇。
 
-R1237实际Teich/Fay折并含±1平方及gauge权二项，四axis得κ=(37−28χ2)/4 unit，原principal差d_m=Δ(低Fay二次−2wF_(m−1))/κ。原两twist Z,Z′∈Fp，W=Z−S/2=±√d，不擅设互负。actual joint fibre与低偶Bernoulli缺口继续。
-
-[R1239](results/R1239-original-Gaussian-Lame-adjacent-rows-and-masked-prefix.md)原双向Lamé给每个内部相邻列矩阵，行列式(s(s−1))²+4在p≡3mod4全unit，余项严格低层且整。中央重叠d_m=−4λ_(m+1)/5；准确t_s递推消上半forcing，$4t_m\lambda_{m+1}/5+\sum_3^m v_j\lambda_j=G_{p-3}(Z-Z')/2$ 非对角unit。全mask为同一低半部分和条件，I保全部Bernoulli-prefix与principal末项；该非零端值尚未与所有观测矛盾，不把恢复当排除。
+[R1245](results/R1245-original-Gaussian-complete-two-isogeny-trace-and-split-node.md)同一三核除法函数乘积付actual trace=(2^R+2^(1−R))原标签。Gaussian商真实位置−Z，另两商只平均；R4同纤维且S≠0给非零(N4D−)(1,−1/2,−1/2)。跨twist各β^d A_d(λt)^i连常数逐项不变，公共尺度不冒认物理N_R相等。线性trace仍零，新增支间差尚需全局约束。
 
 ## O4：同一actual pure全MW与原CM盘
 
 固定p=6n+5=12g−1、m=3n+2、a=m²、e0=m(p+1)、r=1−b³、A=bQ(b³)，P=(p−1)D0。R1182–1217全部整角/角色/SS及CM node来源沿本次逐字前态。两deck完整返回S=−3γ²𝒟T，正含A；全V=−8·2^mν e_n(S)/A1。T0=b²r^(n−1)给unit45343；S+=−br^n全CM-profile零而全V也unit，不能擅认wholeMW方向。
 
-R1218/19同一Serre-tensor/image付fi=p、if=U、BMg=VMH、j=V⁻¹B，实际 $\mathcal D=\pi^{-2m}f^*:H_{-a}\simeq q\Gamma_{all}$；new df余核(π^(p−1))^(2n)⊕π^p。R1220同一μ/p经合法PD/Fil消p给整主拟极化，Fil=graph(π²ᵐT)，Lie=RM+，B=P(Π·,·)完美对称；Π只在完整crystal，原Gram=3γ²Bs²1_(t=sp)/2。R1221第二PD付2n Smithunit及actual CM饱和核/首中心kA，不跨任意同源搬jumps。
-
-R1222 Q=TΠ自伴，Dδ自伴且反交换；B(·,QDδ·)交替根CM。全log深a−1+weight a付vH=π^(−a−2m)enew logHf(E_mP)整，T0全值使λ=B(DδQvH,·)本原。R1223 actual first-PD i*ΨT=πhT，vT=−mΣT_s e_sp/(rA′)，唯一DTA=A输入为CM核。R1224同一split-Hecke、P非挠nonCM块一份C/全部MW=F0β、P挠块第一槽零、CM/old根和异块正交，付λ杀完整MW及整饱和；只准确Pall归一本原。
+R1218–24同一Serre-tensor/image及合法PD/Fil主极化已付；$\mathcal D=\pi^{-2m}f^*:H_{-a}\simeq q\Gamma_{all}$，new df余核(π^(p−1))^(2n)⊕π^p。实际Lie=RM+、B=P(Π·,·)完美对称、Gram=3γ²Bs²1_(t=sp)/2；Π只在完整crystal。Q=TΠ自伴、Dδ自伴且反交换，原完整vH=π^(−a−2m)enew logHf(E_mP)整、本原λ=B(DδQvH,·)；split-Hecke及原P各块付杀完整MW/整饱和。actual first-PD给vT=−mΣT_s e_sp/(rA′)，DTA=A是真CM核。全部尺度、rank与排除边界在本次H前态/open，不跨任意同源搬jumps。
 
 R1229原CM Cartier0给唯一全局uHA（所有有限p极和m个∞已付，deg_bHA=p−2），B(vT,vTA)/γ²=−6mΣF_T(s)HA(s^p)，Tstar截断超几何，Fstar含r^(m+1)。actual Q在Fp输入为Cartier，一般系数C∘σ，两B块明确。旧actual cross probe run46195606859/job141135977211，source2a08c8018247dcbefff3c196114bf4123ee4e41a，0.168秒，59/71/83 S+cross=9/11/76；两读一致，仅有限证据，不重跑或假CM自normunit。
 

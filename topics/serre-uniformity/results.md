@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原完整二同源标签迹与非对称节点（已证明，R1245）**：[R1245](results/R1245-original-Gaussian-complete-two-isogeny-trace-and-split-node.md)同一三核除法函数乘积付actual trace=(2^R+2^(1−R))原标签。Gaussian商真实位置−Z，另两商只平均；R4同纤维且S≠0给非零(N4D−)(1,−1/2,−1/2)。跨twist各β^d A_d(λt)^i连常数逐项不变，公共尺度不冒认物理N_R相等。线性trace仍零，新增支间差尚需全局约束。
+
 - **原真实p块的完整prefix carry与双标记（已证明，R1247）**：[R1247](results/R1247-original-regular-prime-blocks-and-prefix-carry.md)逐完整p乘积给a_q,b_q；只有保留modp²原B前缀才得S_(qp−1)/p=q b_q(F(−1)−c)。每个q<N块的所有T整，双标记和块末保L_q、J_q真p斜率；原双零消这些段/端点，未越过q=N的新p²分母。
 
 - **原CM交叉的显式Frobenius核/Cartier余核（已证明，R1244）**：[R1244](results/R1244-original-CM-Frobenius-kernel-and-Cartier-cokernel-source.md)原 $W(B)=-\frac13\int_0^{1-B}t^{2n+2}Q(t)^2dt=F_{T_A}$ 给g=W/u^p、dg=db/u。SS仅W_s/u^p，CM阶2n+1/全部∞阶1；主部W_s^(1/p)/u给非零Frobenius核ξ（全局去极反证）。完整Serre值=mΣW(s^p)T_s/(rA′)，actual CM cross/γ²=−6m〈ξ,βT〉；原负至正Cartier像恰该泛函核。只明确同源余核，不宣Tstar或全paired cyclicityunit。
