@@ -89,3 +89,9 @@
 - 新整Ast正阶全约化：含Ast精确0，完整b0/q2排µ/T极点并付µ0/T整；原权恒等式付k+1单位，k参数化及Phi6e，T0/D0完整保留。
 - f82e新完整q/R/N5首次120秒/1GiB三固定scalar原返回，所有已付权支持外零面保，不预记空性；课题外仅本题新workflow，无旧边界重播。
 - Phi5d1新norm真9.98456543秒/78156KiB/0，固定五列整矩阵det(2,2)=880mod1009，五原tag及stdout7061B/SHA16e0cacf匹配，G0全部保；正式稿与整Phi深纸证接续。
+
+2026-11-29 04:24 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 2320实际main2c345d1ae853af1f64e7b6f0633f61dbce20feef，run46186165825/job141106434257；20:23:59 UTC pull211b57ae03fbafc441bb14ef3165303862b2b91d两README无变，私库QUEUE进行中；Ast新f82e首次派发204。
+- 新整Phi正阶d0ed纯纸证明：完整Phi N5一次正则化；有限µ全D0/µ−3/B0分支逐同点q/R矛盾，不倒U±3/µ/D、不借物理f0。
+- 唯一µpole中心(U,k)=(3,−4)的三完整原一阶与单位2592/5迫B=O(x²),E=6x+O(x²)，R末27x/2矛盾，非离散深层无漏；付Phi/k+4，合独立k+2付T0单位。
+- 仅当前原Phi≠0物理图，不把原exactPhi0非开图纳入N5；无新门/旧门重播。续Ast唯一首次结果、JQ深、Phi新Gwt原支持及Haar实际Ω根接口。
