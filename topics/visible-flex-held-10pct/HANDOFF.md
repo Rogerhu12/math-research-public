@@ -6,7 +6,7 @@
 
 ## 1. 已读规则与真实拉取
 
-- 最近实际pull后双README已读锚 `f2f8805713306b847c9cca1bdba970a14bad56b6`（2026-11-28 21:14 UTC）。
+- 最近实际pull后双README已读锚 `ed3d7d602571f8e8640cf8a92a3eafb9a8ceacc8`（2026-11-28 21:18 UTC）。
 - 私库QUEUE认领e96d935de69d7e96381ba17732e6f92350654b2a；恢复后实际pull `f7d646ee2b7ac292ca735e99fe5b934e615d5dcf`（2026-11-28 21:07 UTC），相对436516b6ca双README空diff；QUEUE仍本会话/2026-11-28进行中。最迟22:07 UTC再pull。
 - 断线期间API读锚f5f210e6133aa75c8df7a5f55718dd5575841a9a/私库95069b41；仅API检查不冒pull，详原恢复记录。现终端Git恢复，API已报限额不再调用。
 - 每结论push前pull/rebase并核双README差异；有变只读差异立即照做，锚记本节。NFF立即循环rebase/push至成功，不force。根§12不另设审批/复核门，§15科学数组/网格仅scratch，§16新agent明确gpt-6.2-astra/ultra/forknone；PAT仅CLI，H<10KB、单MD<100KB、课题<200MB。
@@ -36,10 +36,10 @@
 ## 4. 真λ1后的完整执行链
 
 [同场执行顺序](notes/2026-11-28-tail-qr-final-field-certificate-execution-order.md)保全部准备源及SHA，无新λ1/own fixed阳性。
-- [full-J actual-DN四源](notes/2026-11-28-tail-full-jacobian-qr-actual-dn-source-preparation.md)现[恢复后真compile4/4](notes/2026-11-28-tail-full-jacobian-qr-executor-return.md)，保native4/chord3/8outer/fullH/mean；独立kind及真实source gate，非新λ1/耦合接受。尚须接新metadata修复、native完整写入预算与own fixed显式provider。
-- [固定g资源/来源](notes/2026-11-28-qr-fixed-complete-prefactor-resource-and-provider.md)区分prefactor8/8与factor-only64/32，冻结δ/g/profile/chart/warp/mean/native/未知空间。真实mapped anchor后own1→own2，不套旧anchor连续provider。
+- [full-J actual-DN四源](notes/2026-11-28-tail-full-jacobian-qr-actual-dn-source-preparation.md)现[恢复后真compile4/4](notes/2026-11-28-tail-full-jacobian-qr-executor-return.md)，保native4/chord3/8outer/fullH/mean；独立kind及真实source gate，非新λ1/耦合接受。尚须接新metadata修复及native完整写入预算；own provider已明确注册，见下。
+- [固定g资源](notes/2026-11-28-qr-fixed-complete-prefactor-resource-and-provider.md)保原全部冻结量；[full-J显式provider](notes/2026-11-28-full-jacobian-fixed-anchor-provider-preparation.md)新增第三schema/kind，模型22原函数AST同，其余7源仅传递pin更新；8compile/真实gate加载真0。新own1→own2，不套旧anchor连续provider，无实际own输入。
 - [own全几何](notes/2026-11-28-tail-own-fixed-qr-complete-geometry-entry.md)→原123/10舍入→同width全tables/metric/cut；[全活动矩](notes/2026-11-28-tail-own-fixed-qr-third-activity-entry.md)保全尾/mean/字面柱长。真pair由全尾和[R97全prefix/cut C²](notes/2026-11-28-analytic-complete-prefix-c2-entry.md)消费完整共同Fraction格/全模/mean；有限差非Cauchy。
-- [R98完整11组件collector](notes/2026-11-28-tail-r98-complete-time-bound-collector.md)已接上下prefix/cut、柱、上下finite/deep/内环/Cartesian帽，真Γ5/角四阶/全谱/全部图连接项；49项精确代数及原prefix114项真过，未有实际三常数。[线性时间入口](notes/2026-11-28-actual-linear-time-refinement-preparation.md)保全6jet/4-8-16-32层与原finite-prefix mean初始化；理想界和有限GL/舍入诊断分开，无实际运行、η或收敛。
+- [R98完整collector](notes/2026-11-28-tail-r98-complete-time-bound-collector.md)11组件、真Γ5/角四阶/全谱/图连接项俱全，49项及原114项已付，无实际三常数。[数值线性时间](notes/2026-11-28-actual-linear-time-refinement-preparation.md)原6jet/4-8-16-32层、finite-prefix mean初始化；理想界与有限GL/舍入分开，无实际时间运行。
 - [R99完整空间Hessian入口](notes/2026-11-28-tail-r99-complete-spatial-hessian-entry.md)现消费同一真R98 summary，覆盖同11组件、全高度零模/真实背景/共弧长/Rθ/Cartesian图；仅完整实际覆盖发H₂/γ/B₂。三compile/help和30项纯代数真0，无actual own输入，基础常数仍欠。
 - [同场时间证书整合](notes/2026-11-28-actual-linear-time-certificate-preparation.md)绑定真实R98/H₂/whole metric/geometry全部身份，原Fraction helper给理想线性族metric及整条直线同伦embedding/reach，旗标分开；6源实hash、compile/help真0，无actual own输入或新n。
 - [全mesh](notes/2026-11-28-explicit-full-phase-mesh-entry.md)同g/全模/同phase/held。帽默认r=a/2，变化须贯穿map/metric/geometry/activity/mesh/time；科学数组/网格只scratch及再生命令/hash。

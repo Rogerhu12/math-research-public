@@ -26,11 +26,14 @@ PARAMETER_ZERO = 'log(q_actual/q_seed)'
 RUNTIME_CONFIG_KEYS = ('traceFile', 'chordMaxCorrections', 'initialCheckpoint')
 ANCHOR_SOURCE_KIND = 'actual_lambda_one_qr_chord_final_physical_height'
 MAPPED_ANCHOR_SOURCE_KIND = 'actual_lambda_one_mapped_qr_chord_final_physical_height'
+FULL_JACOBIAN_ANCHOR_SOURCE_KIND = 'actual_lambda_one_full_jacobian_qr_chord_final_physical_height'
 ANCHOR_VARIANTS = {
     ANCHOR_SOURCE_KIND:('original-lambda-one-native4-chord3-outer8-prefix-qr-v1',
                         'qr_actual_coupled_prefix.py'),
     MAPPED_ANCHOR_SOURCE_KIND:('original-lambda-one-native4-chord3-outer8-prefix-mapped-qr-v1',
-                               'mapped_qr_actual_coupled_prefix.py')}
+                               'mapped_qr_actual_coupled_prefix.py'),
+    FULL_JACOBIAN_ANCHOR_SOURCE_KIND:('original-lambda-one-native4-chord3-outer8-prefix-full-jacobian-qr-v1',
+                                     'full_jacobian_qr_actual_coupled_prefix.py')}
 REVIEWED_NUMERICAL_SOURCES = {'chord_fixed_support_actual_model.py': '5f5fde082660b02f164a0b8932bed09ca6fa9ecb212d4928768fc8210d8d82a0', 'chord_fixed_support_actual_step.py': 'a4b21f9fb08c1756b274ceeaa2c89b877ecebfa3bcd64627ebd7940cb5025359', 'chord_fixed_support_actual_acceptance.py': '23501290001a0a01f5aefc0a32772a0a357f87cb86e27f8b1143fd2592e7c93f', 'chord_fixed_support_actual_resources.py': 'c19093a00ddff270337dff47cfcd2c5c1ed426eed79d65eb083dfbc66651db15', 'run_chord_fixed_support_actual_once.py': '23b7ded6ad7791cb032ab0363c4b2e4bceb2be8beb3670cfc4c59289ef641374'}
 
 

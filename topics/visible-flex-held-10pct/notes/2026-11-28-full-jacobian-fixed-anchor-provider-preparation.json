@@ -1,0 +1,99 @@
+{
+  "schema": "actual-full-jacobian-fixed-anchor-provider-registration-preparation-v1",
+  "time_utc": "2026-11-28T21:16:24.151806+00:00",
+  "changed_sources": [
+    {
+      "path": "analytic/qr_fixed_support_actual_model.py",
+      "old_sha256": "bc3989e0433f0342ab4ccaef49dcaafd2b4d6feb85ed7c0f61934b3f997d5372",
+      "new_sha256": "09e3beec5ab82426103a1d6873c60dd02db8d294b69edcf36628031c41519d1c",
+      "bytes": 24510,
+      "change": "one explicit source-kind registration"
+    },
+    {
+      "path": "analytic/qr_fixed_actual_linear_time_certificate.py",
+      "old_sha256": "04d507ec26ccc644535ec9211640a8b79630b7b7362202edee5582a098c6a834",
+      "new_sha256": "71646a8fa17a1d6a5ac2d20b1745b44a7d493b11dd1299c8a4b9c862e6cd556e",
+      "bytes": 19023,
+      "change": "only transitive literal source SHA refresh"
+    },
+    {
+      "path": "analytic/qr_fixed_complete_prefix_c2.py",
+      "old_sha256": "70069b8367d80063f3ef085d2e3a41e68c0cca7a6c85408bd3ab95cb18a03a86",
+      "new_sha256": "ccecab4065ad6abe90d764acd02786ecd37dd3e9560b221467c9f9742b5f5ed2",
+      "bytes": 29769,
+      "change": "only transitive literal source SHA refresh"
+    },
+    {
+      "path": "tail/qr_fixed_complete_tail_geometry_chunks.py",
+      "old_sha256": "1c3ef14355fe1553e246767698eb8c87c731f996d98f453c5c530a5a73078a41",
+      "new_sha256": "17df56284fa4d59dea897189ddeeb5a1bfcd0860ccba36027b55fade8812c7ea",
+      "bytes": 11488,
+      "change": "only transitive literal source SHA refresh"
+    },
+    {
+      "path": "tail/qr_fixed_complete_spatial_hessian.py",
+      "old_sha256": "0eca24ebb745254d695ea73b128010b49f8d1cb483c4d341e165059cfcb26e27",
+      "new_sha256": "919eea7e9b18018cef330c78c2c52adf1738cc4a191d1e62dd54926dfa373147",
+      "bytes": 20248,
+      "change": "only transitive literal source SHA refresh"
+    },
+    {
+      "path": "tail/qr_fixed_prefix_time_bounds.py",
+      "old_sha256": "ae5f674c2b3717df16f4522be18f94ab6f2973d9fc8ec302c7abcb467ee19086",
+      "new_sha256": "3031630fc5b8f3617157d40dc90aff738fd79d1b40b79e556502841e5e89a176",
+      "bytes": 17987,
+      "change": "only transitive literal source SHA refresh"
+    },
+    {
+      "path": "tail/qr_fixed_complete_time_bounds.py",
+      "old_sha256": "c77441a8efd151fd8e6f8c1d3d7ed80b95ef29481a5b5228d2bf4a1f1e8e7a18",
+      "new_sha256": "85f34df9807b7f74d58fa53fc9fc1fe0545d1b076e8c210ddfbd467abd3553f5",
+      "bytes": 26821,
+      "change": "only transitive literal source SHA refresh"
+    },
+    {
+      "path": "tail/qr_fixed_complete_tail_c2.py",
+      "old_sha256": "1808a976bf4082fbe9b339fb24fdd7b87f3d29d36be05d15bcfdb7c7f24cc00e",
+      "new_sha256": "f989fc8f69c6ead590e1185582c0b1219ac8a100c54f804c00e6a0a97a501b43",
+      "bytes": 40027,
+      "change": "only transitive literal source SHA refresh"
+    }
+  ],
+  "model_function_and_class_AST_unchanged_count": 22,
+  "compile_current_sources": 8,
+  "all_three_original_schema_selectors": [
+    {
+      "schema": "original-lambda-one-native4-chord3-outer8-prefix-qr-v1",
+      "source_kind": "actual_lambda_one_qr_chord_final_physical_height",
+      "reader": "qr_actual_coupled_prefix.py"
+    },
+    {
+      "schema": "original-lambda-one-native4-chord3-outer8-prefix-mapped-qr-v1",
+      "source_kind": "actual_lambda_one_mapped_qr_chord_final_physical_height",
+      "reader": "mapped_qr_actual_coupled_prefix.py"
+    },
+    {
+      "schema": "original-lambda-one-native4-chord3-outer8-prefix-full-jacobian-qr-v1",
+      "source_kind": "actual_lambda_one_full_jacobian_qr_chord_final_physical_height",
+      "reader": "full_jacobian_qr_actual_coupled_prefix.py"
+    }
+  ],
+  "actual_full_jacobian_gate_loaded": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/full_jacobian_qr_actual_coupled_prefix.py",
+    "sha256": "cd03ca95235cdb45299e598e298ea9a068ef92c871918d85cc89d0d19d256a4e",
+    "source_kind": "actual_lambda_one_full_jacobian_qr_chord_final_physical_height",
+    "schema": "original-lambda-one-native4-chord3-outer8-prefix-full-jacobian-qr-v1",
+    "coordinator_path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/continue_original_actual_dn_full_jacobian_qr.py",
+    "coordinator_sha256": "5b991b520a0aa59761cf3d87b5a7729e9fa58ca2d7c2c351a9076f9d96fc373b"
+  },
+  "elapsed_seconds": 0.5639016349996382,
+  "maxrss_kib": 66220,
+  "actual_numerical_model_constructed": false,
+  "accepted_or_fake_source_packet_loaded": false,
+  "BVP_or_native_or_certificate_reexecuted": false,
+  "new_lambda_one_or_own_fixed_accepted": false,
+  "old_anchor_left_c2_branch_expanded": false,
+  "required_same_metric_pair": "own_fixed_1_to_own_fixed_2 for mapped or full-J anchors",
+  "historical_notes_rewritten": false,
+  "source_backups": "/workspace/scratch/7c4e33ee17de/held10-root-preparation/full-jacobian-anchor-provider-before-20261128"
+}

@@ -89,3 +89,5 @@
 [同97ec新生存期真实启动](notes/2026-11-28-design-r87-complete-J-lifetime-actual-start.md)已进入唯一TTY88776。下一依据真实完整RHS/BC/J/QR相位和原验收继续，不以准备/启动/早相位峰收尾；如真CSR后终止，先按全部字节/状态/源/一次prune语义判断可复用，不能盲重装配。
 
 [full-J actual-DN独立四源](notes/2026-11-28-tail-full-jacobian-qr-executor-return.md)已真实compile并保存准确来源；新kind只能由明确own provider承接。当前design88776首次完整partials/CSR已付但metadata kind冲突导致未QR且原异常路径删CSR，先接独立修复；native逐请求全写入预算另续，不因仅prefix reserve或编译通过冒全链资源/数学接受。
+
+[full-J own固定g来源已显式接入](notes/2026-11-28-full-jacobian-fixed-anchor-provider-preparation.md)，全来源pin同步、函数/公式未改。仍须新来源真正完成λ1及全DN后实际own1→own2；本注册和实际加载不支付任何新接受场，旧anchor-left比较分支不可拿新来源冒用。

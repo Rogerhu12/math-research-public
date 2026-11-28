@@ -129,3 +129,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 — 完整前缀Jacobian actual-DN四源与恢复后真实编译
 
 [独立full-J DN来源准备](notes/2026-11-28-tail-full-jacobian-qr-actual-dn-source-preparation.md)保native4/chord3/最多八轮outer、完整状态/H/J/mean、原prefix fullpartials/directCSR/adopted postconstructor QR，独立schema/kind不贴旧标签。最后旧patch实为environment_offline未启动；[恢复后回执](notes/2026-11-28-tail-full-jacobian-qr-executor-return.md)保旧本地四源scratch备份，明确更新为44af/5b99/cd03/478f准备版，真实8份内存compile成功且新reader pin正确，未import/运行native或BVP。512MiB仅prefix余量不冒全native/八轮历史预算；后继需接design已实际发现的metadata callback修复、逐请求真实写入预算及own fixed显式provider，无新λ1或完成声明。
+
+## 2026-11-28 — full-J真实anchor进入固定度量链的明确来源分支
+
+[显式provider登记](notes/2026-11-28-full-jacobian-fixed-anchor-provider-preparation.md)只新增第三schema/kind/reader表项，模型22原函数/类AST全同；同一真实最终δ/profile/chart/gauge/warp/mean和原数值门由原函数冻结，不改旧记录标签。两个tail消费者到prefix-C²/R98/H₂/时间整合共7文件只传递源SHA更新，原数学/已付证明不重跑、历史notes保旧SHA。0c281f真0：当前8源compile、三schema选择、新真实gate及coordinator加载核同，0.563901635s/66220KiB；无接受包或数值场。mapped/full-J仍须真own1→own2，旧anchor-left C²未扩张；无新λ1/own fixed/完成声明。
