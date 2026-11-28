@@ -11,7 +11,7 @@
 ## 同步、规则与环境
 
 终端最后实际pull：公开2026-11-28 14:24:56 UTC/8c119597428802e810e867608ad7e546abbd247e；私库14:24:52/3a8366462ccc7f17d7440618378e55cc21b5fbe9。14:34后平台明确环境unavailable，只用根8允许的<100KB小文本备用通道，不伪称pull。
-- 2026-11-28 21:46:04 UTC按根规则8小文本备用通道读公开main ed646500271b7c8e140207dad07c57985bc938d9、私库main 3c518ad1f13dd5d360ea34149b58e37bbf85da98；四README blobs仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642，与已读相同，无新差异。QUEUE 94b40e5efc64ba02a69e20076a3417eab0a76f5f本题认领仍进行中。
+- 2026-11-28 21:46:15 UTC按根规则8小文本备用通道读公开main a2f941c24a17f61714d4809ac54e71fef0de2d57、私库main a606c64b03cf0c59cdc17b07d3917db7c488f4f9；四README blobs仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642，与已读相同，无新差异。QUEUE 94b40e5efc64ba02a69e20076a3417eab0a76f5f本题认领仍进行中。
 每次备用发布均读两main/四README/QUEUE并核所有被改blob，保最新整树及main父链；expected_sha、force=false，发布后逐字回读。20:55:21至21:34:55读GitHub用户API均额度403，21:44:51实际恢复；期间继续手证并保存待推全文，恢复后逐条发布。不是审批拒绝，未改换凭据绕过。
 原blob:none/sparse两库在/workspace/scratch/0b097461a16b；两.git及packs已SHA核验迁往/tmp/rank2-0b097461-{public,private}-git-{metadata,pack}-20261128，四目标勿删。释放57028608B，topic约47.7MB；细节见归档。没有本地数学执行。
 
@@ -30,7 +30,7 @@ v16 transcript预算、v17 X>32000000格软件预算已失败，不重跑。
 §102 strict余秩s−1，fullSha有限⇔strict局部循环；parity使全域阶A_Z≤2足够。§104唯一M∈Q(E17)、div ΣI_t[T_t]、M(O)=1、原103²−103[g103]及完整CM范数均保。§105坏迫原六混合jet每k整零，不能偷写I³H¹；§106惰性五槽零。§109普通两位Euler完整，未分歧p次数以H¹_unr=0限制单射处理。
 §112同一固定logM(P_E17(z))=Σm_nz^n、m₁=0；惰性t≤min(v_p(m_p)−1,v_p(m_{p²+p−1})−1,v_p(m_{p²}))，t偶。rank2已令前两∈p、第三整，旧m_p modp非零门关闭。普通a_p(E17)≠1同有t≤v_p(m_p)−1；a_p=1仅O(√X)。若主目标失败，同一个m_p在密度一素数须∈p³，尚未排除。
 §§114–116真实[2δ]十二盘、δ分布、深二联络及M^-3的x乘积；§117真邻商GM两jet，§118证首jet恰旧第五槽且CG2逐点抵消；§119真实2/δ把F₁/F₂/F₃化成Z⁰/Z/Z²·Dlog(x³/y²)，Q交换h与1−h；§120移动δ二阶双投影G(Q)在原M_A中逐点抵消。不能把同输入/补偿非零当新约束。
-普通Witt新分卷待登记。
+[§121新卷](results/R1067-original-ordinary-witt-traces-and-mixed-serre-tate.md)从原反位formal范数、真实AS最高三列和第二Witt位，得到三条barε H^(p−2)F_k完整必要零；真有限留数化成S₁/S₂/S₃，e_R及e_R²+x_R全保。最高B_(p−3)只是整行一项，未付完整N。
 [五槽形式边界](notes/2026-11-28-five-row-reciprocal-character-obstruction.md)保真实χ权反例；原全源跨角色比较仍需证明。
 
 ## 固定完整曲率母量：R1073

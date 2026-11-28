@@ -385,3 +385,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1073 §39：完整除法点迹与同一个固定倒数源
 
 已证明：真实[p^r]万有群态给全部惰性Frob共用F_*的整除法点迹；普通全分裂同一F_*准确读p−1物理系数。低层p²−1窗保γ²外权，固定高层消尽该相位但包含全部低层。F_*=−x⁻¹f₀(Q)是原barρX²整列的真实二次微分双投影转移，双sheet相加；原坏条件向这个实际转移的比较仍缺。 [同编号全文](../results/R1073-original-aligned-curvature-and-genus-two-readers.md)。
+
+### R1067 §121：普通反位三条完整Witt迹
+
+已证明：从原全两变量Kummer与formal范数付未分歧整对数、真实AS最高三列及第二Witt坐标，得到三条barε H^(p−2)F_k完整必要零。真有限留数将全部移动R轨道化为三条Kronecker函数式，e_R与e_R²+x_R都保留；最高B_(p−3)系数不代表整行。 [同编号全文](../results/R1067-original-ordinary-witt-traces-and-mixed-serre-tate.md)。
