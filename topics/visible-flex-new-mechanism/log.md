@@ -350,3 +350,7 @@ R761末段原费用用语定点更正为wall880.705914869秒和原累计science 
 ## 2026-11-28 23:13:24 UTC｜R783真螺旋双核心
 
 **R783 两真U的螺旋核心与同一整周位置已解析构造。** [真实精确核心、两肩周期补偿和全部径角接带](results/R783-two-exact-helicoidal-U-cores-in-a-single-periodic-physical-position.md)，原g及两硬袖六jet保持，整周gσσ精确；径长/混Gram及全壳尚未解。核心局部精确不保证可在当前硬端和reach下延拓；完整保核端点障碍另见后继R787，不能把该局部种当宏观等距实体。
+
+## 2026-11-28 23:15:39 UTC｜R787正曲率传播及全向硬端预算
+
+**R787 保持真螺旋核心的全幅延拓已排除。** [C²正曲率唯一延拓、原D/reach及任意核心刚姿的硬端积分](results/R787-positive-curvature-propagation-and-the-true-meridian-endpoint-budget.md)根全文核，并核原二维椭圆UCP主定理。即使核心任意固定旋转/平移、两侧非平面，也不能在λ=1保该核心达到当前两硬端及reach。此结论限指定精确核心；不排其他真g/真正改形，也不给1e−6近似场定量唯一性。R779全场及后继R791继续改变核心曲率张量。
