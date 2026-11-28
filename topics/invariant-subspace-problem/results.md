@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R150/Phi：β0四个完整矩/NV列的非零纯权原身份](results/R150-appendix-unit211-Phi-zero-corrected-beta-zero-four-original-moment-columns-nonzero-weight-identity.md)：固定4×4系数阵的伴随全回E2/E3/NV；合法权点手算21267见证函数非零，所有头零/权零保留。首次登记新终端共同取消及QQ因子源，非整体排空。
+
 - [R150/W：整个f0剩余图的原单位二次头与六原十二列](results/R150-appendix-unit211-W-b0-f-zero-original-mean-unit-quadratic-head-and-monic-two-environment.md)：完整三mean头矩阵全图可逆，旧单位仿射恢复与共轭平均给首一S²；真自由二元环境内十二列精确呈示，固定权纤维长≤2含重根。未付funit或权支持有限性。
 
 - [R150/W：整个fu剩余图的真均值单位及同v首一二次](results/R150-appendix-unit211-W-b0-fu-residue-complete-mean-units-and-same-v-monic-two-environment.md)：完整mean付θ/r0/H/v，F与qv双向返回；NP仿射恢复λ/T，四原条件及v倍真2×8呈示、全部minor有普通原来源。尚未排空；登记唯一新计算源/输入。

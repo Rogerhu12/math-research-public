@@ -187,3 +187,9 @@
 - E0后真3mean二次头det−16b³p/q²旧单位；N0常数(1−u)T0、完整Pjet与b0给同S全部仿射恢复，H及全部新头零不倒；原平方组合共轭平均生成首一S²。
 - 六原及S倍12列双向原标签完整，真二元环境得固定权纤维≤2含幂零；不付全权有限支持、funit、几何free或未列矩阵轨道。继续新同S原minor与A1中心原图。
 - fu2500推6ded41e725abcdde6f46c7d5cade76f91529a9a8并仅派发一次；数学run46202593551唯一86.712312546秒/65288KiB/0、48记录、全九域排完、stdout79425B/SHA498c9e87。实际pull3b39c953于23:39:03两README无变。结果完整稿继续发布，普通ISP未完成。
+
+2026-11-29 07:46 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 2505新纯纸21c59c1d/8581B/SHAe74afc4a：固定E2/λE2/E3/NV四普通列，伴随给完整三原纯权身份；合法(2,2)手算det21267非零，无点值运行、不当原解、unit或整个β0空。
+- 新唯一源5d2a66bcf74b7ed877d30c51068e90c67265bc00/14181B/SHA15a97cb05be8b33eef279a109eced686a7bd2d613c52958b90e1a8a1a53f52c9，inputa99482c7/8874B/SHA6f68b8b2：固定新4列的全七末乘子common/旧单位剥、H完整QQ因子；非恒定才构造必要原λ³参数。
+- 新增课题外.github/workflows/invariant-subspace-8542-phi-beta-zero-four-moment-terminal-support.yml，用于零依赖首次120s1GiB/outer135，推送后唯一dispatch；无旧12列/5+6投影/C37/点值重放。
+- 2490纯f0稿已run46202920478推d8945abd587049bd4aeaf87cf7432c8aa755065a；23:43:23真实pullf4b31da23两README无变，私库23:43:22 pull71fc22fc2/QUEUE准确。本条续真实pull/rebase；fu实际结果、Haar新远尾行及f0新源继续，普通ISP未完成。
