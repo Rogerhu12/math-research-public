@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原标记第四jet的可分离三角源（已证明，R1236）**：[R1236](results/R1236-original-marked-jet-separated-triangular-source.md)同一M的Cauchy C(x)真实一阶源CN/18，零点极乘积整体处理；C(1/6)=6M1保原e。高半解 $V_s=3C_NH_s\sum_{r\le s}B_r/4$，准确I_(1/2)(MY)=M1·原行+CN YN T_N/4，T_N=Σ_(r≤s≤N)A_sB_r。e=0时原K4是显示unit×T_N；新literal T_K有三阶因子递推，不与原W_K的≥4界混用。共同零仍开。
+
 - **原Gaussian完整Fay高边界的反序判别式原函数（已证明，R1235）**：[R1235](results/R1235-original-Gaussian-Fay-boundary-and-reversed-discriminant-log.md)原热式v=2保F−1=1/F0=w，准对角Θ^n w/[n!(n+1)!]逐项消真实gauge极后给Bhat。原判别式D0有限log=L(u²)，L′=12w0；$b'(Z)=Z^mL(1/Z)/24$、b0=0、deg b=m、首系数−aG/6。准确Bhat=b(Z)−b(Z′)，全部Blo已计入；Sreg−I=4Δ(Z^(m+1)−b(Z))。actual Z,Z′∈Fp但不预设互负，范数非零不能替整个表达式或good-mask。
 
 - **原第四jet的完整高半Cauchy桥（已证明，R1234）**：[R1234](results/R1234-original-companion-dual-Cauchy-Green-and-high-half.md)同一原f的全长加权Cauchy在0..N恰12/P0；完整齐次G的两根段和原D/B比值已付。准确 $\mathcal I_{2/3}(MZ)=12M(1)/P0-u_\ell\mathcal I_{1/2}(MY)$，e=0时原K4换成显示单位乘后者；Y真实3F2方程保Y_N z^(N+1)/72。新分母安全到2N+1，首共振m；配对非零仍未付。

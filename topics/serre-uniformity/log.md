@@ -188,3 +188,10 @@
 - 本地仅写/读源码与文件SHA，未运行/import/compile数学程序。既有workflow运行时核新脚本、helper、两README；新数学MD仅metadata pins，范围明确。R1233剩余一处乘积逗号改薄空格，纯排版。
 - R1235非快进立即再pull/rebase后真推feb8d33419e9c0cabaa6c4601f908cc295af21a9，末pull0e5c72db168fdb0298271d404a792825ea500623/22:53:37UTC，attempt2，两次README空diff。主目标OPEN。
 - 本push规则：本地真实pull至 9cd32c2b9c8dfc7c5ff7cd0a45bcedb86dbbdbed（2026-11-28T22:56:53Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1236 原标记jet的可分离三角源
+
+- 同一M之d_n=(6n+1)m_n Cauchy商差给常数源，原HA.14锁CN/18；C(0)简单极由完整x²系数消去，不单独赋值。原高半C样值从V0=3CN/4合法递推，准确输到T_N可分离三角和及原K4全部尺度。新自由T_K三阶有理递推不外推原W_K。
+- o1原证，root逐式核商差/端点/反序/单位及Ore前移；全文纸面无数学执行。Bprefix新有理Hermite桥继续，原两jet共同零未关闭。
+- 新paired probe请求真推e7241b4274038dbaf7b244b333615fee30a36bc3，末pull9cd32c2b9c8dfc7c5ff7cd0a45bcedb86dbbdbed/22:56:53UTC，README空diff。实际public run46199170720于22:57:02UTC queued，未预记完成。主目标OPEN。
+- 本push规则：本地真实pull至 1b50d895bae4a59372eaf9519e9fb1cdb60c5fed（2026-11-28T22:57:41Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

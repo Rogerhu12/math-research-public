@@ -100,6 +100,8 @@ R0=g/U^(m+1)、K=UDR0，DK=1+v²R0/U。e0 iff原有限空间存在唯一H0，K40
 
 [R1234](results/R1234-original-companion-dual-Cauchy-Green-and-high-half.md)同一原f的全长加权Cauchy在0..N恰12/P0；完整齐次G的两根段和原D/B比值已付。准确 $\mathcal I_{2/3}(MZ)=12M(1)/P0-u_\ell\mathcal I_{1/2}(MY)$，e=0时原K4换成显示单位乘后者；Y真实3F2方程保Y_N z^(N+1)/72。新分母安全到2N+1，首共振m；配对非零仍未付。
 
+[R1236](results/R1236-original-marked-jet-separated-triangular-source.md)同一M的Cauchy C(x)真实一阶源CN/18，零点极乘积整体处理；C(1/6)=6M1保原e。高半解 $V_s=3C_NH_s\sum_{r\le s}B_r/4$，准确I_(1/2)(MY)=M1·原行+CN YN T_N/4，T_N=Σ_(r≤s≤N)A_sB_r。e=0时原K4是显示unit×T_N；新literal T_K有三阶因子递推，不与原W_K的≥4界混用。共同零仍开。
+
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 
 [R1179 §§14–15](results/R1179-original-Gaussian-CM-norm-and-middle-Tate-moments.md)先作原q_i²低阶Weil收缩再取纯Tate幂，现付全部奇3≤s≤p−2的c_s=βE_(s−1)Bp−s/(2sC^(s−1))，包括m₀=(p−1)/2。新取原CM α≡1 mod12、n=Nα非平方，真实一般isogeny θ_α有κ=n−n^(−m₀+1)=2n单位；全ray norm/同根/全嵌入与原normal保同一常数。先K后restrict原局部F，不添2。完整Z_p已统一含principal及−βTU^(p−3)/3+βU^(p−2)/6两carry；不除Euler/Bernoulli。principal差仍无mask，低偶R仍乘原(1−B_(p+1−2R)^(p−1))；完整Fay/邻行与actual共同纤维继续。

@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：9cd32c2b9c8dfc7c5ff7cd0a45bcedb86dbbdbed**（2026-11-28T22:56:53Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：1b50d895bae4a59372eaf9519e9fb1cdb60c5fed**（2026-11-28T22:57:41Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
 
@@ -29,6 +29,8 @@ R1225/27付完整三边界及M1消去，$J_N=11u_{N+1}/18-\mathcal U_N/18-M_2/9$
 [R1232](results/R1232-original-finite-Cauchy-source-and-last-moment-reflection.md)四段monic P、deg=p−2给全0..ℓ Cauchy闭式，2/3全值unit；$M_2-u_\ell\sum_0^Nv_r/(r+4/3)=\mathcal C_p$，高半不删。有限p有T/P证书，M2=T(N+1)/P0，端值非零未付。当前继续原K4的完整高半Green桥；不另挑无关短和。
 
 [R1234](results/R1234-original-companion-dual-Cauchy-Green-and-high-half.md)同一原f的全长加权Cauchy在0..N恰12/P0；完整齐次G的两根段和原D/B比值已付。准确 $\mathcal I_{2/3}(MZ)=12M(1)/P0-u_\ell\mathcal I_{1/2}(MY)$，e=0时原K4换成显示单位乘后者；Y真实3F2方程保Y_N z^(N+1)/72。新分母安全到2N+1，首共振m；配对非零仍未付。
+
+[R1236](results/R1236-original-marked-jet-separated-triangular-source.md)同一M的Cauchy C(x)真实一阶源CN/18，零点极乘积整体处理；C(1/6)=6M1保原e。高半解 $V_s=3C_NH_s\sum_{r\le s}B_r/4$，准确I_(1/2)(MY)=M1·原行+CN YN T_N/4，T_N=Σ_(r≤s≤N)A_sB_r。e=0时原K4是显示unit×T_N；新literal T_K有三阶因子递推，不与原W_K的≥4界混用。共同零仍开。
 
 ## O2：原Gaussian全good-mask与完整Fay边界
 
@@ -54,7 +56,7 @@ R1221第二PD给redD=A_aT，2n非零Smithunit；actual CM image识别kerT为饱�
 
 [actual CM交叉探针](notes/2026-11-28-actual-CM-cross-Gram-fixed-probe-receipt.md)run46195606859/job141135977211，source2a08c8018247dcbefff3c196114bf4123ee4e41a，0.168秒，59/71/83 actual S+ cross=9/11/76，原Gram与独立过定原函数/trace吻合。只有限证据，不重跑/扩扫或假CM自范数unit。
 
-[R1233](results/R1233-actual-whole-MW-Cartier-period-and-paired-CM-criterion.md)完整原周期L(T)=[Y^(n+1)]T/A及同一κ，实际对偶次序号ε²消掉，给完整 $T_\lambda=d\kappa/\gamma^2(b^2t_--t_+)$。t+=G+⁻¹A_Cᵗℓ−、t−=G−⁻¹B_Cᵗℓ+，G+B_C=A_CᵗG−，Cartier两块及Frob全保。已付odd-Q wholeMW族在输入成对为b²(A_CB_C)^jt−−(B_CA_C)^jt+；同一个n维矩阵迫j<n生成。混合首中心共用原CM单位旗标。仅当其完整D-return的前n jets列空间含最后基向量时，才得H(w)/w全盘unit。全p该条件仍未付；两deck可抵消，不能只读一个分量。[新完整法向探针](notes/2026-11-28-actual-whole-MW-paired-CM-criterion-probe-method.md)已准备：仅公开既有Actions，固定59/71/83，两period独立读、原Q逐基逐根、完整两deck paired jets最后列入像；110/120秒，接受零/失败条件。请求推送后读取真实run回执，不重跑旧cross/jet窗。
+[R1233](results/R1233-actual-whole-MW-Cartier-period-and-paired-CM-criterion.md)完整原周期L(T)=[Y^(n+1)]T/A及同一κ，实际对偶次序号ε²消掉，给完整 $T_\lambda=d\kappa/\gamma^2(b^2t_--t_+)$。t+=G+⁻¹A_Cᵗℓ−、t−=G−⁻¹B_Cᵗℓ+，G+B_C=A_CᵗG−，Cartier两块及Frob全保。已付odd-Q wholeMW族在输入成对为b²(A_CB_C)^jt−−(B_CA_C)^jt+；同一个n维矩阵迫j<n生成。混合首中心共用原CM单位旗标。仅当其完整D-return的前n jets列空间含最后基向量时，才得H(w)/w全盘unit。全p该条件仍未付；两deck可抵消，不能只读一个分量。[新完整法向探针](notes/2026-11-28-actual-whole-MW-paired-CM-criterion-probe-method.md)已准备：仅公开既有Actions，固定59/71/83，两period独立读、原Q逐基逐根、完整两deck paired jets最后列入像；110/120秒，接受零/失败条件。source e7241b4274038dbaf7b244b333615fee30a36bc3已真推，run46199170720已实际queued，正读真实回执，不重跑旧cross/jet窗。
 
 ## O3/O5/O6及永久边界
 
