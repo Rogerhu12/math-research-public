@@ -110,3 +110,11 @@
 - o1原证，root/o2已逐式核证书、三边界、原有限单位与部分分式；全文纸面无数学程序。依根8改成独立R1225；R1194此次只将code-fence外的旧LaTeX分隔符统一为$，数学文字与公式内容不改。H在超限前归档before-hahn-single-sum，保实际链全部精确来源。
 - 新actual CM探针回执终端真推a76c190d51fccf422e32e889122452559dd1db64，末pull f62050208b8841223a78e445a6cfec0951d57311/22:16:12UTC，两README空diff，attempt1。一般p trace与最后原双零继续，主目标OPEN。
 - 本push规则：本地真实pull至 c643ca5b7a36b47c305d4932a4408a219c47309a（2026-11-28T22:18:47Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1226 原递推阶至少四
+
+- 真实J单核的下一整条p极带给固定有理S_j，保首极R_J、−2P中的r项和Chu全系数；固定j再用无穷p把J递推送到S。原3F2不可约及二阶像保三维，gauge后z=1全monodromy−1。
+- 自足indicial递归按非整数根重数界定局部解维数，不假整个高阶算子正则；最高导数系数的z次数≤shift宽，故ordJ≥3、ordW≥4。o1原证、root/o2逐式核；root已亲读BH1989印刷327/331页明确输入，完整引用入文。无数学执行，旧τ3超时事实不变。
+- R1225终端真推85c56401fe87f0c3b28fd3bca6d67f28a2a5247d，末pull c643ca5b7a36b47c305d4932a4408a219c47309a/22:18:47UTC，README空diff，attempt1。不重跑旧WZ，继续原最后Cauchy矩与共同零；主目标OPEN。
+- 本次pull已实际fetch到4901663da573191c53cc45cef5d70a00d2b73149，22:20:19UTC检查两README空diff；随后共享卷满使index写失败。完整未发布commit204d60818保留，仅迁本任务repo/candidates到空闲/tmp并保原路径symlink，abort本次未完成rebase后立即重拉；未动其它会话文件。
+- 本push规则：本地真实pull至 1ba38e1d04c8c4614d3d82483e75d2ddddc10feb（2026-11-28T22:21:58Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

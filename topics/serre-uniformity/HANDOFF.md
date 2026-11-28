@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：c643ca5b7a36b47c305d4932a4408a219c47309a**（2026-11-28T22:18:47Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：1ba38e1d04c8c4614d3d82483e75d2ddddc10feb**（2026-11-28T22:21:58Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
 
@@ -26,6 +26,8 @@ H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Rel
 [原 WZ 失败回执](notes/2026-11-28-original-hahn-double-wz-bounded-attempt-receipt.md)：run46182457620/job141094852232；τ1/2有限ansatz无末shift证书，τ3在3510.180461459秒求核中断，τ4未试；不重跑。[curl规范](notes/2026-11-28-original-hahn-double-wz-curl-gauge.md)已由run46188811427/job141114685245真推8395767ce27a4cdda04d902a5342029b63a579a3；两实际pull为d240be5c…/20:54:35.311967和4a1c4f70…/20:54:51.018432UTC，两README空差异，attempt1。新纸面J单核/下一极带正在逐条发布，未把旧timeout改写成无核。
 
 [R1225](results/R1225-original-Hahn-right-factor-single-source-and-marked-sum.md)真实 $J=\mathcal HW$ 经完整r证书（含s=0上端）消掉(5/3)分母；原M=N+1内层可求和，得 $J_N=\sum_{0}^{N+1}u_r C(r)$，$C=-1/3-4/[27(r-1/3)]-1/[9(r-2/3)]$。全部端点与units保留，e=0仍剩两Cauchy矩，W_N=0不添W_(N+1)=0。
+
+[R1226](results/R1226-original-Hahn-second-residue-band-and-recurrence-order-bound.md)真实J的整条第二极带给明确 $S_j$，其生成函数是原不可约 ${}_3F_2$ 的二阶像再乘$(1-z)^{-3/2}$，全三维在z=1的monodromy为−1。自足indicial维数界迫任一J递推阶≥3，结合原多项式右因子得任意W递推阶≥4。旧τ3运行仍是timeout；不宣τ4存在或原双零排除。
 
 ## O2：原Gaussian全good-mask
 
