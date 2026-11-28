@@ -346,3 +346,7 @@ R761末段原费用用语定点更正为wall880.705914869秒和原累计science 
 ## 2026-11-28 23:02:33 UTC｜R775全部自然原费及R779准确714列后继
 
 **R775 原16接纳与714列前沿已完整登记。** [12205原事务、12810列、16全J/全谱及全部原费用](notes/2026-11-28-r775-original-16-accepts-and-paid714-position-frontier.md)。run46193116519/job141128202202于22:27:35自然success；23.465GB artifact15284171470/1b358541…；原终态/续态/账已range逐字核，wall1584.077238663/archive705.636198968。phase .008/degree5/iter4/1080q98fe415a…，η.279077/.278067，只有0fit；第17J原714列保留，next[714,720]。 **R779 准确从原714列续解全实体。** 八源及[首入口/全账范围](notes/2026-11-28-r775-original-16-accepts-and-paid714-position-frontier.md)根全文核：.008原q嵌零两轴、warm真继承，另付缺366+2列，raw/scaled全谱保所有零方向。原0姿/两hull/16接纳/16J+714均保，随后补.002及其余全十姿。真实父件/WF170分钟/1800科学秒先发布，再最后触发请求。两U非共面种的限定证明仍见[原结果](results/R779-a-monotone-axis-and-two-noncoplanar-physical-U-arcs.md)，全壳尚未解。
+
+## 2026-11-28 23:13:24 UTC｜R783真螺旋双核心
+
+**R783 两真U的螺旋核心与同一整周位置已解析构造。** [真实精确核心、两肩周期补偿和全部径角接带](results/R783-two-exact-helicoidal-U-cores-in-a-single-periodic-physical-position.md)，原g及两硬袖六jet保持，整周gσσ精确；径长/混Gram及全壳尚未解。核心局部精确不保证可在当前硬端和reach下延拓；完整保核端点障碍另见后继R787，不能把该局部种当宏观等距实体。
