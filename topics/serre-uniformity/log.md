@@ -300,3 +300,10 @@
 - 只在τ=p/6用HC.21–23的Q有限证书，原长度/上参数/u_r保持；其后分别Taylor两个已明定变形，不对单点身份误作自由参数求导。全部有限分母单位、s0外分母导数与d0零导数分别保，最终next digit含原W/p和完整D₂−6D₁。o1原证/root核证书、符号、范围与一次除p，纯纸面。
 - R1250真推35a38f00c9d5a4e1aa9fd07d2109cbe053398c24，实际pull 892c1b55fa90c69c811354fb5363f1ea9be48f9a/23:46:00UTC，两README空diff。主目标OPEN。
 - 本push规则：本地真实pull至 c2c73c1a12c2caa11f3c314ee1078f8f5d384372（2026-11-28T23:49:40Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1252 原Artin专化与三次相对类
+
+- 真smooth proper模型基变换保同一垂直重数，三商差消全部cusp规范常数；在p未分歧保证实际G×Δ，非平凡角色保全部有限位p倍估值。Std下降与Norm核以p互素次数准确互逆，ordinary unit/相对类群整正合及半局部维数全部保。o2原证/root纸面核全部分歧、整格和实际域，不假modp regulator或变动类群消失。
+- R1251真推db31cba2a7f62429bdae9ead5d4b391a5fc42edc，非快进立即三次实际pull/rebase；两README空diff的FETCH分别3e54396367f6b49dfc09c0695953022215389cf2、bc48065c0e2b32e61320d4bf2cf0196f49a89dce、c2c73c1a12c2caa11f3c314ee1078f8f5d384372（origin reflog UTC23:49:16/28/38，末规则stamp23:49:40）。主目标OPEN。
+- 本次首次实际pull因磁盘不足退出21，未成功FETCH/未声称规则已读。23:56UTC已将未推R1252完整format-patch保在本会话pending，独自工作副本迁到有空间的/tmp并保持原路径，不碰其它会话文件；随后立即重试实际pull/push。
+- 本push规则：本地真实pull至 dd01b8d8d76d5bb05ad8f95c2a2767b752bd3a57（2026-11-28T23:56:54Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

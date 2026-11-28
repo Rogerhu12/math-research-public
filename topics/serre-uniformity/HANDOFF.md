@@ -6,9 +6,9 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：c2c73c1a12c2caa11f3c314ee1078f8f5d384372**（2026-11-28T23:49:40Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：dd01b8d8d76d5bb05ad8f95c2a2767b752bd3a57**（2026-11-28T23:56:54Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
-23:26UTC执行环境失联，候选blob保全，既有公开publisher真pull/rebase/push未改边界；23:37重建blob:none/depth256部分clone并恢复CLI。所有回执沿log。数学程序仅公开Actions，本地只文本/git/metadata；root管main，代理candidate。新代理gpt-6.2-astra/ultra；每结论即推，非快进立即rebase重试。
+23:26UTC执行环境失联，候选blob保全，既有公开publisher真pull/rebase/push未改边界；23:37重建blob:none/depth256部分clone并恢复CLI。23:56UTC pull因workspace磁盘满失败，保全未推R1252 patch后仅搬本会话副本到/tmp并保持原路径；候选仍存workspace。所有回执沿log。数学程序仅公开Actions，本地只文本/git/metadata；root管main，代理candidate。新代理gpt-6.2-astra/ultra；每结论即推，非快进立即rebase重试。
 
 H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H逐字前态](handoff-archive-2026-11-28-before-Artin-two-torsion-source.md)、[最新open前态](open-archive-2026-11-28-before-CM-Frobenius-source.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
@@ -39,6 +39,8 @@ R1237原mixed Fay含±1/gauge给κ=(37−28χ2)/4unit、principal差为完整低
 [R1246](results/R1246-original-two-isogeny-fine-sign-variance-and-opposite-twists.md)两个实际非Gaussian商的奇部为mathcalN·η(L+MZ)，M=κχ G_(p−5)^p/(3δ³)单位、L/M∈Fp；无序方差=mathcalN² Z(L+MZ)²分离非零异二次特征。S=0给2mathcalN²Z(L²+M²Z²)单位。raw核与实际Mχ分别定标，跨twist逐系数补偿，原Gaussian单层只给线性trace，未将新增方差赋全局消失。
 
 [R1250](results/R1250-original-unsmoothed-two-torsion-cross-ratio-and-standard-cusp-module.md)原r_jk=(x(P)−xQj)/(x(P)−xQk)权积U_jk满足函数域2(Mj−Mk)=−κχ U_jk，完整cusp divisor为p倍；真实f_j−f_k=−m phys(U_jk)/(2bχ′)。R=p−3无需good也由actual raw三次unit给几何S3标准模单射，非原单层拉回。S0三商二阶幂和差=2Δ方差unit，但普通norm消Std、普通selfcup零；变动E[2]的Artin全局比较继续。
+
+[R1252](results/R1252-original-global-Artin-specialization-and-relative-cubic-Kummer-constraint.md)原同一三商/完整cusp常数在全部非p位保v(U_jk)∈pZ，允许二挠域分歧；L在p未分歧时非平凡χ也保p位。传递二挠群的Std专化准确为FH/F相对Norm零Kummer类，H为真实三次域；相对普通单位维数复域1/全实2、p半局部恒2，变动相对p类群和实际regulator仍保，未由非零方差排点。
 
 ## O4：同一actual pure全MW与原CM盘
 
