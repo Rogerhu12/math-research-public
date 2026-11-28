@@ -158,3 +158,7 @@
 ## Run66原三族自然终态
 
 [原真实终态与整件身份](../notes/2026-11-28-run66-terminal-halfturn-darboux-torus.md)：run46200027573/1、PID2696于23:22:57Z exit0；原18stage全部complete、无stage异常，三族各69相/7整网全返。终态整Gram1.987369/1.986486/2.052701、K1039.735/1043.205/2450.538、有序逆法弦731.511/733.709/2587.904；三族均未达同g/厚度，最细stage的Gram又比中层升高。21个网逐件SHA未被该原版本公开，不从总inventory SHA倒推；全部271件整inventory及原stdout/summary/阶段身份保留。此为原候选失败，不冒一般PDE不可能性。
+
+## R798：有限完整Bour环带与三个真实闭环面接合
+
+[完整证明](R798-finite-closed-bour-annulus-and-three-embedded-torus-completions.md)。新固定Bour环带全三Gram准确、完整周期与有限stroke已给，但原两边link=1不能分别封两个盘。三种真实闭嵌入环面接合的各自握/度量范围逐一证明；最佳准确前域与一个完整g分量、握>.58、held>.522、非零商距不代另两Gram/全reach。薄闭合的真实厚度上界保留，不再把薄参数调幅当完整候选。

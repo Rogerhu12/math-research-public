@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root最后真实终端pull/rebase至`b36d3c29e3d45ddb5022b91afe241b5090101441`，62普通推送`177168a501c21362d1742fd5967cfe505ff910e3`已成功。2026-11-28 23:30:42 UTC平台执行器unavailable，按根§8小文本API继续；云核至`1f50cec209f24b595bc4900bf1a14368bb50cfc6`（非pull），双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec无变。恢复后即真pull，至少每小时真pull并仅读新增diff；活runner各自真pull如下。§16已读bb51f8b6，新派gpt-6.2-astra/ultra/fork none。
+root最后真实终端pull/rebase至`b36d3c29e3d45ddb5022b91afe241b5090101441`，62普通推送`177168a501c21362d1742fd5967cfe505ff910e3`已成功。2026-11-28 23:30:42 UTC平台执行器unavailable，按根§8小文本API继续；云核至`f9dd68aacb3de7ecadf479ad38a6c26d695582ab`（非pull），双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec无变。恢复后即真pull，至少每小时真pull并仅读新增diff；活runner各自真pull如下。§16已读bb51f8b6，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -45,12 +45,12 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--run64-shared-rim-continuation-->64 [实测](notes/run64-shared-rim-continuation-46200361420-1.json) 双README真pull 1720bc5490f0891c8e94e00cf1a0a0f1a7b8a335
 <!--r795-publish-->R795 [每次双README真读](notes/r795-run58-bour-caps-and-both-rolls-46193302572-1-reads.json) ca379d495f479de954e72921f884a7c3a47f132b
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 0e0cc534c859961fd682ade9f37b38aae767fe2d
+<!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 05e49a52b6dded690d46b4ffac0cb52536356ce9
 <!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 2d2ae64377182516628fe25e7c60bb93da1a76d2
 <!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull 9d544cc07a7ec469c51199efaea80001f2381a01
-<!--run65-balanced-crowns-negative-waist-->65 [实测](notes/run65-balanced-crowns-negative-waist-46201968538-1.json) 双README真pull f0b086b5be8a6f049b0e22b9bb51725b0aebe3b8
-<!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull cebde99e0cf4cf02a4484c77c8629f7038da4099
-<!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 05e49a52b6dded690d46b4ffac0cb52536356ce9
-<!--run61-wide-track-torus-->61 [实测](notes/run61-wide-track-torus-46199049676-1.json) 双README真pull 7d27dd8497a95a4760d3853ac895a1e856430b46
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull aab90e824c2cfe32d80a969650261aa6dae24a45
+<!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull cebde99e0cf4cf02a4484c77c8629f7038da4099
+<!--run61-wide-track-torus-->61 [实测](notes/run61-wide-track-torus-46199049676-1.json) 双README真pull 7d27dd8497a95a4760d3853ac895a1e856430b46
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull e8f86e2effdc86615dc97ed5afa71a70a8db57a7
+<!--run65-balanced-crowns-negative-waist-->65 [实测](notes/run65-balanced-crowns-negative-waist-46201968538-1.json) 双README真pull f0b086b5be8a6f049b0e22b9bb51725b0aebe3b8
 <!--run67-longitude-transport-->67 [实测](notes/run67-longitude-transport-46202078993-1.json) 双README真pull 3619dcecc7bf4a610dfcd3e887cb4d078905f3eb
