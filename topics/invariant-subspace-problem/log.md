@@ -193,3 +193,9 @@
 - 新唯一源5d2a66bcf74b7ed877d30c51068e90c67265bc00/14181B/SHA15a97cb05be8b33eef279a109eced686a7bd2d613c52958b90e1a8a1a53f52c9，inputa99482c7/8874B/SHA6f68b8b2：固定新4列的全七末乘子common/旧单位剥、H完整QQ因子；非恒定才构造必要原λ³参数。
 - 新增课题外.github/workflows/invariant-subspace-8542-phi-beta-zero-four-moment-terminal-support.yml，用于零依赖首次120s1GiB/outer135，推送后唯一dispatch；无旧12列/5+6投影/C37/点值重放。
 - 2490纯f0稿已run46202920478推d8945abd587049bd4aeaf87cf7432c8aa755065a；23:43:23真实pullf4b31da23两README无变，私库23:43:22 pull71fc22fc2/QUEUE准确。本条续真实pull/rebase；fu实际结果、Haar新远尾行及f0新源继续，普通ISP未完成。
+
+2026-11-29 07:50 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 2510：完整fu结果9d4808ae/12994B/SHAa4507883与紧凑receipt1aba6489/9462B/SHAcb6e2206；run46202593551/job141157955287/sourcecommit5f9d4d76，唯一86.712312546秒/65288KiB/0，48数学records/stdout79425B/SHA498c9e87。
+- 真29标量回六原、固定21阶k投影u83，九全因子次数重数合83；absent0,2,6旧单位整域恒零，closed1,3,4,5,7,8各同k前三标量gcd1，全部原k,v普通乘子及实际六分母返回，无残留。
+- 末目标旧单位乘积k21，原分母乘积k68，末NS/PS乘子确为零；新条件权θ/r0/H零面均已纯mean排除，完整覆盖整个v1009(f−u)>0，故付f−uunit。不付μ/G36/funit或全W空。
+- 新Phi四列5d2a唯一run46203163894/job141159741787已0.81675417秒/45480KiB/0，H总48/625单QQ因子重1与原λ³参数全返、非unit；原pull204bb05于23:46:13两README无变。继续其全部同Q纤维及f0新输入、Haar真实源，普通ISP未完成。
