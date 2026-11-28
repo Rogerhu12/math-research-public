@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原最后 Cauchy 矩的固定特征零有理 Gosper 障碍（已证明，R1230）**：[R1230](results/R1230-original-last-Cauchy-moment-fixed-rational-Gosper-obstruction.md)原R=u_(r+1)/u_r在2/3+Z轨道无零且唯一极−4/3；最小/最大极排固定Q(r)证书把1/(r−2/3)化为多项式权。只排特征零固定有理函数，不排有限p循环或原有限变换。
+
 - **原 actual CM 的全局 Cartier 原函数、Frobenius trace 与实际Q字典（已证明，R1229）**：[R1229](results/R1229-original-CM-Cartier-primitive-and-Frobenius-trace.md)原CM核的Cartier零给唯一全局 $uH_A$，$\deg_bH_A=p-2$；去有限p极与全部m个∞分支均付。原Gram准确为 $-6m\gamma^2\sum F_T(s)H_A(s^p)$；Tstar有截断超几何闭式，Fstar含更强r^(m+1)。实际Q在Fp输入恰同原Cartier，完整系数矩阵/两B块已明；一般系数保C∘σ。全p交叉unit与指定Cartier²非本征仍开。
 
 - **原 Gaussian mixed Fay 的准确整化与有限 carry（已证明，R1231）**：[R1231](results/R1231-original-Gaussian-mixed-Fay-regularization-and-finite-carry.md)原 $S=I-2\binom{2p+1}pB$ 中二项式必须保modp²。$S_{reg}=S+4\ell$整，准确为 $I-4\widehat B+4(\eta^{p+1}-\eta'^{p+1})$ modp；末项来自p×真实极。保实际标签、整化选择、Blo、principal与全部mask，不给Sreg或I赋零。

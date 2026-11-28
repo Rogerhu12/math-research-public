@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：199e3a9b2a4f93822d061a55d5e5c683f64e881c**（2026-11-28T22:32:08Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：1bbb2bd7870ec379d37fa3dd664622a9263d9b8c**（2026-11-28T22:36:13Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
 
@@ -23,6 +23,8 @@ H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Rel
 原 Dixon/quadric/Hermitian尺度与所有窗口沿本次H前态、[R1194](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)，指定e/K4、114余项/b6与原共同零仍开。R1194 §§9.14–15付完整首极带及 $L=Q\mathcal H$ 的多项式右因子；$\mathcal H=(K+5/3)^2E-(K+3/2)(K+7/6)$。原next极 $pJ_{m-1}=(-1)^m2(m!)^2/[9(4/3)_m(3/2)_{m-1}]$ 单位，leading二因子全保。
 R1225原J单核保完整三边界，标记点 $J_N=\sum_0^{N+1}u_rC(r)$；R1227准确消M1，得 $J_N=11u_{N+1}/18-\mathcal U_N/18-M_2/9$。$e=0$仍保最后Cauchy矩，$W_N=0$不添 $J_N=0$。
 R1226第二极带的真实3F2/三维monodromy及自足indicial界给任意有理W递推阶≥4。旧run46182457620/job141094852232仍是τ1/2有限ansatz无末shift、τ3求核3510.18秒timeout、τ4未试；[回执](notes/2026-11-28-original-hahn-double-wz-bounded-attempt-receipt.md)与[curl规范](notes/2026-11-28-original-hahn-double-wz-curl-gauge.md)均已真推，不重跑。新原M2有限反序/原点值桥继续，不把低阶排除当双零排除。
+
+[R1230](results/R1230-original-last-Cauchy-moment-fixed-rational-Gosper-obstruction.md)原R=u_(r+1)/u_r在2/3+Z轨道无零且唯一极−4/3；最小/最大极排固定Q(r)证书把1/(r−2/3)化为多项式权。只排特征零固定有理函数，不排有限p循环或原有限变换。
 
 ## O2：原Gaussian全good-mask
 

@@ -146,3 +146,10 @@
 - global给原Tstar闭式与Q↔Cartier新model字典，root给Fstar提高r^(m+1)及其正号证明；原B坐标两块保全系数，all-k保C∘σ。root全文核原函数/∞/F0、次数和尺度，o2窄核显示式；修正Q公式来源号为1223.20。纸面无新执行、不扩旧probe。
 - R1231终端真推61015190b35fc65fa392cc2839d439a024e3d301，末pullf68537c0952ee1f363e731d2ad92b8e5c65d12ad/22:28:29UTC，README空diff，attempt1。继续actual全log/原CM profile及一般p trace，主目标OPEN。
 - 本push规则：本地真实pull至 199e3a9b2a4f93822d061a55d5e5c683f64e881c（2026-11-28T22:32:08Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1230 固定特征零Gosper边界
+
+- 原R全部三零两极在2/3+Z轨道给唯一极−4/3且无零；若q有轨道极，最小极先迫索引1，最大极再矛盾，R自带极只增阶。若无轨道极则不可能生右端2/3极。精确排任意固定Q(r)及多项式权修正。
+- 该结论不外推有限Fp的循环轨道、不称M2或K4非零。o1原证、root/o2核全极端点；全文纸面无执行。继续实际有限特征的完整Cauchy源及其高半，不重复失败固定证书。
+- R1229终端真推da887259ee062e94f75206ae69ab5edc499d2563；末pull199e3a9b2a4f93822d061a55d5e5c683f64e881c/22:32:08UTC，README空diff，attempt1。主目标OPEN。
+- 本push规则：本地真实pull至 1bbb2bd7870ec379d37fa3dd664622a9263d9b8c（2026-11-28T22:36:13Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
