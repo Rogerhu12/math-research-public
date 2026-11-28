@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R267：模长收敛的逆幂费用及增长字符的真实平方来源](results/R267-appendix-modulus-convergent-inverse-cost-and-growing-character-square-source.md)：弱零来源若模长逼近非零仍有严格超四次逆费；准确相位共轭翻一低项得到实际平方族，保根级数交叉抵消缺口。
+
 - [R150/Phi：七原商的完整十五列呈示](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-beta-three-overlaps-and-exact-fifteen-column-original-presentation.md)：由真正自由四元环境证明三坐标核恰三列，再加四原余式及全部β/t倍；同点支持精确，保所有幂零和未付头零，无新执行。
 
 - [R150/W：整个lambda正阶排除与原dZ的1009单位](results/R150-appendix-unit211-W-b0-entire-lambda-positive-exclusion-and-original-dZ-1009-unit.md)：唯一16阶投影十全域完整三原返回，支付lambda；同次规范U0单位再给原dZ单位。

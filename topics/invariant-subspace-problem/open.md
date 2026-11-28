@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-exact-fifteen-column-original-presentation-2460-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-growing-character-modulus-cost-2470-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -129,7 +129,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 [同W首位域与正定来源能量](results/R271-appendix-same-w-first-block-domain-and-positive-schur-source-energy.md)已给Sh∈H iff整个偶块在H，准确费用Γ(u)=sup|〈Ju,JHz〉|²/||Kz||²；原N/Y正则化列的全物理范数不能隐藏该费。W仅付g0∈closure RanK*，续同u的Γ有限性及原1/16输出逆权，不换任意闭包来源。
 
 
-原Haar I/F/Ω、r−1原整数逆及完整平滑费用、实际移根全强图零已付，旧当前加权平滑同源族闭。新[移动逆幂费用/可变奇阶真平方因子](results/R267-appendix-moving-inverse-cost-and-variable-odd-square-factor-column-divergence.md)：移动p_n→p≠0在RanC^r_n给log||C^-r_n p_n||/r_n⁴→∞，直接全r高位窗，非旧固定p单调性。真实Z=(1−δ)F+δ C^(2r+1)/β、Y=C^(r+1)√U，Z收缩强*I、Y²=CZ强*C；正偶F的同列奇项给(1−δ)/(2√δ)√β_(2r+1)||C^-r Fp||下界，任意变化r的Ω列及指定旧正偶P列全发散。固定D=2^L且degF∈Dℕ时，相位ζ∈μ_D按k≡1modD同相位，固定K_LΩ=e0运输同界；D增长/一般复相位/非正F/其它相容尾未闭，继续新真实来源。
+原Haar I/F/Ω、r−1整数逆、全平滑费用与实际移根强图零保；旧正偶F+可变奇阶、固定D相位根列全发散保快照。新[模长收敛移动逆费和增长字符真实平方族](results/R267-appendix-modulus-convergent-inverse-cost-and-growing-character-square-source.md)：仅|||p_n|−g||2→0、g非零，原全高位窗仍给log||C^-r_n p_n||/r_n⁴→∞。χ为primitive2D阶原字符，Fχ=χ(FΩ−4N_mΩ/(q+2))，q→∞模长→1且m→∞弱0，完整carry误差显式。Ftilde=F(ζC)=F−4N_m/(q+2)收缩强*I；同时旋奇扰动得真Ztilde收缩强*I、Ytilde²=CZtilde强*C、||YtildeΩ||=||Yχ||。只翻最低dyadic系数而非原F全不变；逆费不自动给根列下界，全部复交叉抵消仍开。续该实际列上界/强子列及其他原来源，不重做固定相位门。
 
 
 [闭平方根的实际gauge分母](results/R12-appendix-regularized-gauge-square-root-actual-flat-denominator.md)已给明确P=RQ与Y，完整C自伴性把PT有界返回PH入原域；奇幂根的R/Q本身也须平坦。继续支付同一未知根的实际GR=RT+Q接口及全C自伴域。R143只有原二阶乘子的该接口，不能把头像反根直接识别为它，也不能把一般平坦源变成分母。
