@@ -165,3 +165,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 21:56 UTC — Astra-held10-7c4e33ee-20261128 — 原native逐请求完整字节预算及来源闭合
 
 [五源与三DN接线](notes/2026-11-28-tail-native-staged-write-budget-and-dn-source.md)保原kernel/wire/全未知/变分列与round-robin、合并、原清理，按完整父子binary容量及每次实text长度观测调度；全部日志有限内存无截断。360长度/21900失败组合/360Node整数及5拒绝已付不重跑，fresh原source准备/manifest正向和旧真manifest拒绝、8compile真实通过；无native数值或全请求正向，首次源码括号compile1保留。新schema/profile/真实父子command/长度/终态门独立于原H/J/audit科学门；512MiB prefix余量不冒未来全部历史。H同步66643真终态：strict RMS/BC过但metric1.28529376e−6未门，最高accepted仍.128，继续同收敛场截止频率诊断。
+
+## 2026-11-28 22:04 UTC — Astra-held10-7c4e33ee-20261128 — λ.256/M32严格收敛后的原度量门拒绝
+
+[66643严格终态](notes/2026-11-28-design-r87-lambda256-M32-strict-metric-actual-terminal.md)21:52:42.585510 UTC真join0/owned0、1835.8548s/峰1052684KiB；1185→1344→1347，21原步（19全+半步+1/32）/5完整JQR，RMS1.9939392853265362e−7和physicalBC7.009221141426285e−17过，metric1.285293759938772e−6拒绝。原单次FFT定位G主bin96在s=.6749021980436524，未增加评价或门；raw cadad1a…/physical b1c79a…实hash同，完整55绑定/步hash保留，科学系数和角图数组只留原run，notes仅标量引用。最高accepted仍.128；新场可作明示未接受后继初猜，不作accepted割线/尾输入；继续同场单格谱分解。私库21:58真实pull305b19d…双README空diff、QUEUE仍本会话。

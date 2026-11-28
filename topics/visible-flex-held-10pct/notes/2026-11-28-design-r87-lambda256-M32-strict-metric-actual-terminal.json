@@ -1,0 +1,832 @@
+{
+  "scope": "Actual strict-RMS original lambda=.256/M32 terminal: original solver and physical boundary gates pass, original metric gate fails. No promotion of the accepted design frontier.",
+  "written_utc": "2026-11-28T22:03:33.528567+00:00",
+  "tool_session": 66643,
+  "actual_tool_exit_code": 0,
+  "actual_child_returncode": 0,
+  "actual_outdir": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128",
+  "actual_run_file": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/run.json",
+    "sha256": "e0d745d22d9079014073a58ebdab8d6aef2b4a192efe20c5cd64e14076a08ea9"
+  },
+  "actual_command_record": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128-command.json",
+    "sha256": "80a0e745c4a84721482a4729fd2f345808c300ee719a47c97265259c15506794"
+  },
+  "all_55_actual_source_and_input_bindings": {
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_qr_driver.py": "14c28771e75c5a4ae4830046aa6a358e77d33225209984736ea856f0df9a3324",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_budget_driver.py": "3fa5cdd8df4615d66c244cedeb3966094c928a1ae53239c14a13863f276490f5",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_streamed_jacobian_memory_budget.py": "650469736ff577aa6aecf89519b1148a0d29f32c9a33450c8173c34ab5f9438a",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/observe_owned_original_command_v4.py": "865765c7cc19e3ae0e998eda86fe8cf69a96af47f56164948102c37301d86f9f",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/observe_owned_original_command_v3.py": "b1e97f98bd3a67cda169d9d4609b04f608a28daf21e61ddc716ce607731bb436",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_mapped_jacobian_partials.py": "1ce67cd198331e84d0d7ea434fe1b30027f5c144fb5be90ab6c1af1d38c3e2f3",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/exception_safe_radial_batches.py": "2d2b413a46a23882341a4d5cac7ce2bc2c44c8444129d322d898288597c2c7a7",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/owned_process_session.py": "690b0f0cb313b319e20a721ce861803e3dd3288afda3e09419190b1aeb19c96f",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/actual_process_memory_limits.py": "1e208cfbcf58ff9c9dd9e794b4426eb8c1767d707bcfc0fcf6e78cc734071114",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_mapped_chord_metric_driver.py": "61d4d605393e89f5047b5095f316c0fd6c5ad3ded3af3ed25e6ca3d39fffa375",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_mapped_chord_checkpoint_driver.py": "0ea037f2f8a0fffc437075b89eb7d8bcfd4e57a3e9f01dae3293b8807fb3a139",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_resource_driver_v5.py": "03694026b0e650ade871b0d5ca4863f8f10375d63d39184ee76f6b40673fcf50",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_resource_driver_v4.py": "97110df100af6f411821861e6c8e53a7e05a1a38e61e128010b8405079d1dfba",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_resource_driver_v3.py": "abedbcb1496daad013522364bce10b0398610de1c64546a873a2f3388afcfc7e",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_resource_driver_v2.py": "26e5ff89f368ba4b7c7524c3ea02895f61c9af96bd7e173d2bb0686ed2411d72",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_resource_driver.py": "f405cba45336ba3a6fc65cb6f6bafea192353d46bec0e3697132549ebe5d44fd",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/accepted_newton_nodal_checkpoint.py": "11f14d4b105e2043a00180e222f30ee52ab4a8f4b1ff6aaec9920a7c03900755",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/nodal_jac_checkpoint.py": "dce571f51710714c61b2d0c4513ffe6619b72318d07a5976c0090dd75deaf32f",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/literal_design_nodal_restart.py": "881d6de294bed27939e525795bd99eb1806c759ae9b30acd4a4b0329e278bc05",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/analytic_delta_jac_adapter.py": "c201089799d1a75538002c2242a26710516dd5469ed586691c8ce23ad96834b8",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/material_core_evaluate_cache.py": "da329956d8c5a61728d6baffd3e263522b1296467bd8477392fa6107eb5ef217",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/cached_fourier_tables.py": "c5208f1ebd548dd315e9476dac9495d548e13f8c21ffaec2ce7857e09ae73df6",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_prefactor_memory_budget.py": "aaf7f4810b73c3dff8272bed4939e3d2ab572d253b2bfea77ad9a6df408a9701",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_csr_memory_budget_v2.py": "caed800bbd912fccea3f669755be2bc00e5fb5ffecca56091c475bf2ca99961d",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_csr_memory_budget.py": "92054e63aaa598383cf80d5209027f80370ad398a31510509765b283908fd2c1",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_mapped_memory_budget.py": "fd1282f5d327fae130a7d1502a7d2af62b5a2574124f3388c3fa8f74d173141e",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/mapped_complete_storage_cleanup.py": "1cc2c43d2ac260b20df96e4b69bc3e072f109f8dbb4a9a82a2ffe48a964d7fa0",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/complete_streamed_csr_disk_policy_v2.py": "ef3c5344c1ccaebd22e895d7d5ecc2b1303831974648ce0166e019ba90e56576",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/complete_streamed_csr_assembly.py": "242d00c55b68083611e49eabef7ec86c8a4f5128254a03b26e8a0c3121beaca3",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/complete_mapped_storage_reclamation_v3.py": "2dac1ddb506c7065c8f53c29e407b53ca797a298c2cc59dbb274b95cbfdf9f06",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_factor_mmap.py": "12c18e96f333b588c9e8ac8db423976d2210f36c705b40c467f144d9a06994eb",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_csr_prefactor_mmap.py": "213957953e7f98be6b3a598a67feb4454120b9abded9fdda0423ee5fe5358b99",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/block_qr_v2.py": "b008698a0959f472bea597c6fcd31246f3d61c1c41109212cc9256a322c1ebf8",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000/run.json": "39678d393d3bbfeb50c1f9685a3ce06e2ef975ba9c1463db1ba626e22979a2a1",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000/latest-unaccepted-nodal-checkpoint.json": "48c8001bf248d3d3652c340b484de3f8cd274be08f7ddcd274fcde3be8cc8a0e",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000/unaccepted-nodal-before-jac-0002.npz": "97ec9d07c25d18cd7da7dbade7d5f0902fc1c48b3bbad2ee5b22abe432ed4279",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-reclaimed-mapped-recovery-20261128-command.json": "d4c4cd418b5203c6ed57d3382c104f98e2c660725c9c444a0d7d8cf14f0c4275",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/portable_prefix_continue.py": "6dafa9551d5ae4a4f4d59e1b2d4c177efdc6b823e0a7ade826974e4ecdc5c9ea",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/runtime-source/bundle/topics/visible-flex-larger-amplitude/computations/root_short_bridge.py": "7e00a3336a302ba94c751c09e6f75749d6973c86605269538c8f0b44c60779b4",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/multistage-source/scripts/db6f-prefix-coupled.py": "37defb33c031fd967ab0e06e086da56f2d67e30dd88bbbcb8e5e13201476511a",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/multistage-source/scripts/950f-prefix-adaptive-chart-bvp-v2.py": "958a9e2e428f8d64dfc786bed515bad77a208433fa16af7cbbe6f03b1bcc7ebe",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/multistage-source/scripts/78718-prefix-fourier-jacobian.py": "aaaaafc290401164cbf2eaecd131dd5f866135b69ffe4805b70907fb8e12e462",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-single-gentle-linear-calibration-extended-20261128/linear-root-profile.json": "bf3233a3d686a8b04be011cd857477e5ec49bd8200be3aaa5b36fa3ffc1546fb",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/inputs/reference/chart.json": "dc85dda524e03896b4afa552bd1f859b73cf96f88033565ff910e227034f2f93",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-material-continuation-20261128/port-M32.json": "2be7db12b977a95afe9ad4fa127faf3e92dddd6f2487a9978630e489a69684c6",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000-two-source-mode-secant/initial.npz": "eebe2267f33a00976c8c8a441297b2e088b1da8fc1aa27c26e9d86164a969261",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/material_support_factory.py": "29d3b1e74c26a1195034546e4e47bcf784f106021e9a840ea1736445c5597c53",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000-core.json": "3d2b3e2afcc8d286701f95fda2d9af6ccb417ddc71e11422985acf5bc7294aed",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/material_delta_column.py": "7e4e6c6322a52e08169ba0d07c6a81a1ac9eabfebe2d3de746e5c3873c92db03",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/round_raw_lib/analytic_adaptive_core_jac.py": "da6690d9f11eac38cec0acee31aa07555a8d1ddd81c1b24997db0421ea19e431",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_lifetime_driver.py": "898f87f9001d932a30ed67156af58b15bb08074e380a6a78179d196f387fa50c",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/launch_complete_jacobian_when_available_v2.py": "809e2110dd0b0df8442a3f0cbe34b8cb26f51ded6bdb3625c28e9c34fa914ede",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/material_support_dead_array_release.py": "c56e365b163e2e8fe8c0f2ae9aacbee1b9f187cd17796fab1fd42f110458cd3f",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_transfer/material_flattened_support_core.py": "1d655f2bdad53e1d320c1115a9873abe399a9b7ba930722c415d02dedb9b1f20",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_event_driver.py": "b231215d60dacc791ea0be3b340569ca45ce7f903897c860efa1b5621e272c5a"
+  },
+  "read_only_gate_source_hashes": {
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261126/material_design_lifted_secant_continue.py": "519c596e3bbff4c5f61038b78b91e9c996655abba8a6a2b96acf16b6853fb373",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/continue_material_true_tail.py": "5cc434e8486ba212dbe53a00af3a60808ec2c8fa71fbef6e71c565990285de6d"
+  },
+  "actual_original_finite_checks": {
+    "tolerances": true,
+    "solver": true,
+    "rms": true,
+    "physical_bc": true,
+    "solver_and_boundary_pass": true
+  },
+  "complete_original_raw_and_physical_hashes_rechecked": true,
+  "actual_original_prefix_gate": false,
+  "metric_only_failure": true,
+  "strict_RMS_2e_minus_7_passed": true,
+  "actual_mesh_node_sequence": [
+    1185,
+    1344,
+    1347
+  ],
+  "actual_accepted_Newton_checkpoint_sequence": [
+    {
+      "file": "unaccepted-nodal-after-newton-call0001-step0000.npz",
+      "sha256": "64fb7cfc7183268ea89776b1ab54a50fc17db6f76cfebccccd11c1f906f4c22b",
+      "nodes": 1185,
+      "state_components": 97,
+      "parameters": 32,
+      "original_Newton_call": 1,
+      "local_Newton_iteration": 0,
+      "local_factor_count": 1,
+      "original_accepted_steps": 1,
+      "alpha": 0.5,
+      "accepted_bvp": false
+    },
+    {
+      "file": "unaccepted-nodal-after-newton-call0001-step0001.npz",
+      "sha256": "6cbc77d1c1f6b2755b4582fa6ac2494b2f7d39b95820cc694cb10214b03776c5",
+      "nodes": 1185,
+      "state_components": 97,
+      "parameters": 32,
+      "original_Newton_call": 1,
+      "local_Newton_iteration": 1,
+      "local_factor_count": 2,
+      "original_accepted_steps": 2,
+      "alpha": 1.0,
+      "accepted_bvp": false
+    },
+    {
+      "file": "unaccepted-nodal-after-newton-call0001-step0002.npz",
+      "sha256": "69e0e22368c429e5ee734d8e0bdb5617e4d36c22e63605b0e9abd4783a5d5ec8",
+      "nodes": 1185,
+      "state_components": 97,
+      "parameters": 32,
+      "original_Newton_call": 1,
+      "local_Newton_iteration": 2,
+      "local_factor_count": 2,
+      "original_accepted_steps": 3,
+      "alpha": 1.0,
+      "accepted_bvp": false
+    },
+    {
+      "file": "unaccepted-nodal-after-newton-call0001-step0003.npz",
+      "sha256": "632b5abe8f77936ecaf74fca62147f9f6733ab890e2bec3fdbcf1fe4b76ed53b",
+      "nodes": 1185,
+      "state_components": 97,
+      "parameters": 32,
+      "original_Newton_call": 1,
+      "local_Newton_iteration": 3,
+      "local_factor_count": 2,
+      "original_accepted_steps": 4,
+      "alpha": 1.0,
+      "accepted_bvp": false
+    },
+    {
+      "file": "unaccepted-nodal-after-newton-call0001-step0004.npz",
+      "sha256": "8cc2a1d5e6985fc85f1a7fdc904688f50286d58ef80de288f11ba37cc2630cb4",
+      "nodes": 1185,
+      "state_components": 97,
+      "parameters": 32,
+      "original_Newton_call": 1,
+      "local_Newton_iteration": 4,
+      "local_factor_count": 2,
+      "original_accepted_steps": 5,
+      "alpha": 1.0,
+      "accepted_bvp": false
+    },
+    {
+      "file": "unaccepted-nodal-after-newton-call0001-step0005.npz",
+      "sha256": "9ef49352974fe9b1cd3140dc7ad931271cb7ee2b776417f8c4c83edbefb6587a",
+      "nodes": 1185,
+      "state_components": 97,
+      "parameters": 32,
+      "original_Newton_call": 1,
+      "local_Newton_iteration": 5,
+      "local_factor_count": 2,
+      "original_accepted_steps": 6,
+      "alpha": 1.0,
+      "accepted_bvp": false
+    },
+    {
+      "file": "unaccepted-nodal-after-newton-call0001-step0006.npz",
+      "sha256": "d488ff89e425bd195143520414903558fdb4c2f96976c13f5b3e95750810371e",
+      "nodes": 1185,
+      "state_components": 97,
+      "parameters": 32,
+      "original_Newton_call": 1,
+      "local_Newton_iteration": 6,
+      "local_factor_count": 2,
+      "original_accepted_steps": 7,
+      "alpha": 1.0,
+      "accepted_bvp": false
+    },
+    {
+      "file": "unaccepted-nodal-after-newton-call0001-step0007.npz",
+      "sha256": "96bc343254bbe6e27c03f6ca678efef7e6405d2cae71b33ab7e09efb8377152f",
+      "nodes": 1185,
+      "state_components": 97,
+      "parameters": 32,
+      "original_Newton_call": 1,
+      "local_Newton_iteration": 7,
+      "local_factor_count": 2,
+      "original_accepted_steps": 8,
+      "alpha": 1.0,
+      "accepted_bvp": false
+    },
+    {
+      "file": "unaccepted-nodal-after-newton-call0001-step0008.npz",
+      "sha256": "0513e679a4be9efb60dc94af7cde836fed7eab0d7980a75490dc7c89066074fc",
+      "nodes": 1185,
+      "state_components": 97,
+      "parameters": 32,
+      "original_Newton_call": 1,
+      "local_Newton_iteration": 8,
+      "local_factor_count": 2,
+      "original_accepted_steps": 9,
+      "alpha": 1.0,
+      "accepted_bvp": false
+    },
+    {
+      "file": "unaccepted-nodal-after-newton-call0001-step0009.npz",
+      "sha256": "9a891bcd209162e3761c21c374bf9c8dcdefda657d631114c8c0180e9bc34759",
+      "nodes": 1185,
+      "state_components": 97,
+      "parameters": 32,
+      "original_Newton_call": 1,
+      "local_Newton_iteration": 9,
+      "local_factor_count": 2,
+      "original_accepted_steps": 10,
+      "alpha": 1.0,
+      "accepted_bvp": false
+    },
+    {
+      "file": "unaccepted-nodal-after-newton-call0001-step0010.npz",
+      "sha256": "7148097fe4b07522868e598465fbecccef162c6f43638e535602234b3d018c96",
+      "nodes": 1185,
+      "state_components": 97,
+      "parameters": 32,
+      "original_Newton_call": 1,
+      "local_Newton_iteration": 10,
+      "local_factor_count": 2,
+      "original_accepted_steps": 11,
+      "alpha": 1.0,
+      "accepted_bvp": false
+    },
+    {
+      "file": "unaccepted-nodal-after-newton-call0001-step0011.npz",
+      "sha256": "c238e3c49041ce0a8bdc3980929e8fa2fc44944453b5090d49052f4425cfd89e",
+      "nodes": 1185,
+      "state_components": 97,
+      "parameters": 32,
+      "original_Newton_call": 1,
+      "local_Newton_iteration": 11,
+      "local_factor_count": 2,
+      "original_accepted_steps": 12,
+      "alpha": 1.0,
+      "accepted_bvp": false
+    },
+    {
+      "file": "unaccepted-nodal-after-newton-call0001-step0012.npz",
+      "sha256": "a5b3461dd55efae7b8d9b13f44fdb43eda0292eff88aab98adcc0cca86940495",
+      "nodes": 1185,
+      "state_components": 97,
+      "parameters": 32,
+      "original_Newton_call": 1,
+      "local_Newton_iteration": 12,
+      "local_factor_count": 2,
+      "original_accepted_steps": 13,
+      "alpha": 1.0,
+      "accepted_bvp": false
+    },
+    {
+      "file": "unaccepted-nodal-after-newton-call0001-step0013.npz",
+      "sha256": "15473fc36498280fc5170f39a772869d777955f13fba29c2d0621124cd123732",
+      "nodes": 1185,
+      "state_components": 97,
+      "parameters": 32,
+      "original_Newton_call": 1,
+      "local_Newton_iteration": 13,
+      "local_factor_count": 2,
+      "original_accepted_steps": 14,
+      "alpha": 1.0,
+      "accepted_bvp": false
+    },
+    {
+      "file": "unaccepted-nodal-after-newton-call0001-step0014.npz",
+      "sha256": "27cb7c1c26f11ac06f2efa72a03017ac0591d61c60e2a730a70e1d0ca2f7aa8e",
+      "nodes": 1185,
+      "state_components": 97,
+      "parameters": 32,
+      "original_Newton_call": 1,
+      "local_Newton_iteration": 14,
+      "local_factor_count": 2,
+      "original_accepted_steps": 15,
+      "alpha": 1.0,
+      "accepted_bvp": false
+    },
+    {
+      "file": "unaccepted-nodal-after-newton-call0001-step0015.npz",
+      "sha256": "5308e322fe874e7b0d38c11ed43a5dde7bc11f2df7e75490db2bb2a88ca5be7c",
+      "nodes": 1185,
+      "state_components": 97,
+      "parameters": 32,
+      "original_Newton_call": 1,
+      "local_Newton_iteration": 15,
+      "local_factor_count": 2,
+      "original_accepted_steps": 16,
+      "alpha": 1.0,
+      "accepted_bvp": false
+    },
+    {
+      "file": "unaccepted-nodal-after-newton-call0001-step0016.npz",
+      "sha256": "db50de3709ef3dc0a4336e8da5057662359385f0126d5b57b5b1ebed8082033a",
+      "nodes": 1185,
+      "state_components": 97,
+      "parameters": 32,
+      "original_Newton_call": 1,
+      "local_Newton_iteration": 16,
+      "local_factor_count": 2,
+      "original_accepted_steps": 17,
+      "alpha": 0.03125,
+      "accepted_bvp": false
+    },
+    {
+      "file": "unaccepted-nodal-after-newton-call0001-step0017.npz",
+      "sha256": "bcfa8d5aff7033ca84172c35c85949f51c40d66813186bea0e63dd12ea30f1f3",
+      "nodes": 1185,
+      "state_components": 97,
+      "parameters": 32,
+      "original_Newton_call": 1,
+      "local_Newton_iteration": 17,
+      "local_factor_count": 3,
+      "original_accepted_steps": 18,
+      "alpha": 1.0,
+      "accepted_bvp": false
+    },
+    {
+      "file": "unaccepted-nodal-after-newton-call0001-step0018.npz",
+      "sha256": "5672b76b816eff97e8b74c2c31cbb9f5ee48d27f551083dd66814881fd44acce",
+      "nodes": 1185,
+      "state_components": 97,
+      "parameters": 32,
+      "original_Newton_call": 1,
+      "local_Newton_iteration": 18,
+      "local_factor_count": 3,
+      "original_accepted_steps": 19,
+      "alpha": 1.0,
+      "accepted_bvp": false
+    },
+    {
+      "file": "unaccepted-nodal-after-newton-call0002-step0000.npz",
+      "sha256": "a0b0a3a72f5ea531761c03bdebcb9b484c3a5042e405565821fee6f314ca6faa",
+      "nodes": 1344,
+      "state_components": 97,
+      "parameters": 32,
+      "original_Newton_call": 2,
+      "local_Newton_iteration": 0,
+      "local_factor_count": 1,
+      "original_accepted_steps": 20,
+      "alpha": 1.0,
+      "accepted_bvp": false
+    },
+    {
+      "file": "unaccepted-nodal-after-newton-call0003-step0000.npz",
+      "sha256": "e5f2dc704d38ce412162608d73c8abcb5fc353a170c3ea2dee628e957c17e0be",
+      "nodes": 1347,
+      "state_components": 97,
+      "parameters": 32,
+      "original_Newton_call": 3,
+      "local_Newton_iteration": 0,
+      "local_factor_count": 1,
+      "original_accepted_steps": 21,
+      "alpha": 1.0,
+      "accepted_bvp": false
+    }
+  ],
+  "accepted_Newton_alpha_counts": {
+    "0.5": 1,
+    "1.0": 19,
+    "0.03125": 1
+  },
+  "actual_complete_pre_J_checkpoint_sequence": [
+    {
+      "file": "unaccepted-nodal-before-jac-0001.npz",
+      "sha256": "97ec9d07c25d18cd7da7dbade7d5f0902fc1c48b3bbad2ee5b22abe432ed4279",
+      "nodes": 1185,
+      "state_components": 97,
+      "parameters": 32,
+      "checkpoint_ordinal": 1,
+      "accepted_bvp": false
+    },
+    {
+      "file": "unaccepted-nodal-before-jac-0002.npz",
+      "sha256": "64fb7cfc7183268ea89776b1ab54a50fc17db6f76cfebccccd11c1f906f4c22b",
+      "nodes": 1185,
+      "state_components": 97,
+      "parameters": 32,
+      "checkpoint_ordinal": 2,
+      "accepted_bvp": false
+    },
+    {
+      "file": "unaccepted-nodal-before-jac-0003.npz",
+      "sha256": "db50de3709ef3dc0a4336e8da5057662359385f0126d5b57b5b1ebed8082033a",
+      "nodes": 1185,
+      "state_components": 97,
+      "parameters": 32,
+      "checkpoint_ordinal": 3,
+      "accepted_bvp": false
+    },
+    {
+      "file": "unaccepted-nodal-before-jac-0004.npz",
+      "sha256": "9424be1890ff20f7c183abde41e6b459895be50dd98131319033619691536974",
+      "nodes": 1344,
+      "state_components": 97,
+      "parameters": 32,
+      "checkpoint_ordinal": 4,
+      "accepted_bvp": false
+    },
+    {
+      "file": "unaccepted-nodal-before-jac-0005.npz",
+      "sha256": "a720c70fc59952a3b6591ab3560f4296ad83b8f41620844201a9593d932eece5",
+      "nodes": 1347,
+      "state_components": 97,
+      "parameters": 32,
+      "checkpoint_ordinal": 5,
+      "accepted_bvp": false
+    }
+  ],
+  "actual_owned_terminal": {
+    "event": "actual_original_command_joined",
+    "utc": "2026-11-28T21:52:42.585510+00:00",
+    "seconds": 1835.854818015001,
+    "actual_returncode": 0,
+    "owned_session_cleanup": {
+      "leader": {
+        "pid": 6,
+        "state": "R",
+        "ppid": 5,
+        "pgid": 6,
+        "sid": 6,
+        "start_ticks": 1524833,
+        "uid": 1000
+      },
+      "returncode": 0,
+      "initial_live_members": 0,
+      "remaining_live_members": 0,
+      "signals": [],
+      "leader_observed_with_WNOWAIT": true,
+      "leader_reaped_only_after_session_cleanup": true,
+      "all_signals_bound_to_original_owned_session": true
+    },
+    "observer_limits_after_join": {
+      "pid": 5,
+      "cgroup": {
+        "text": "0::/\n"
+      },
+      "actual_cgroup_mounts": [],
+      "mountinfo_read_error": {},
+      "limits": {
+        "text": "Limit                     Soft Limit           Hard Limit           Units     \nMax cpu time              unlimited            unlimited            seconds   \nMax file size             unlimited            unlimited            bytes     \nMax data size             unlimited            unlimited            bytes     \nMax stack size            8388608              unlimited            bytes     \nMax core file size        0                    unlimited            bytes     \nMax resident set          unlimited            unlimited            bytes     \nMax processes             39792                39792                processes \nMax open files            16384                16384                files     \nMax locked memory         8388608              8388608              bytes     \nMax address space         unlimited            unlimited            bytes     \nMax file locks            unlimited            unlimited            locks     \nMax pending signals       39792                39792                signals   \nMax msgqueue size         819200               819200               bytes     \nMax nice priority         0                    0                    \nMax realtime priority     0                    0                    \nMax realtime timeout      unlimited            unlimited            us        \n"
+      },
+      "memory_files": {
+        "/sys/fs/cgroup/memory.max": {
+          "access_path": "/sys/fs/cgroup/memory.max",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.max'"
+        },
+        "/sys/fs/cgroup/memory.high": {
+          "access_path": "/sys/fs/cgroup/memory.high",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.high'"
+        },
+        "/sys/fs/cgroup/memory.current": {
+          "access_path": "/sys/fs/cgroup/memory.current",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.current'"
+        },
+        "/sys/fs/cgroup/memory.peak": {
+          "access_path": "/sys/fs/cgroup/memory.peak",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.peak'"
+        },
+        "/sys/fs/cgroup/memory.events": {
+          "access_path": "/sys/fs/cgroup/memory.events",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.events'"
+        },
+        "/sys/fs/cgroup/memory.events.local": {
+          "access_path": "/sys/fs/cgroup/memory.events.local",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.events.local'"
+        },
+        "/sys/fs/cgroup/memory.swap.max": {
+          "access_path": "/sys/fs/cgroup/memory.swap.max",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.swap.max'"
+        },
+        "/sys/fs/cgroup/memory.swap.current": {
+          "access_path": "/sys/fs/cgroup/memory.swap.current",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.swap.current'"
+        },
+        "/sys/fs/cgroup/memory.limit_in_bytes": {
+          "access_path": "/sys/fs/cgroup/memory.limit_in_bytes",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.limit_in_bytes'"
+        },
+        "/sys/fs/cgroup/memory.soft_limit_in_bytes": {
+          "access_path": "/sys/fs/cgroup/memory.soft_limit_in_bytes",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.soft_limit_in_bytes'"
+        },
+        "/sys/fs/cgroup/memory.usage_in_bytes": {
+          "access_path": "/sys/fs/cgroup/memory.usage_in_bytes",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.usage_in_bytes'"
+        },
+        "/sys/fs/cgroup/memory.max_usage_in_bytes": {
+          "access_path": "/sys/fs/cgroup/memory.max_usage_in_bytes",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.max_usage_in_bytes'"
+        },
+        "/sys/fs/cgroup/memory.failcnt": {
+          "access_path": "/sys/fs/cgroup/memory.failcnt",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.failcnt'"
+        },
+        "/sys/fs/cgroup/memory.oom_control": {
+          "access_path": "/sys/fs/cgroup/memory.oom_control",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.oom_control'"
+        }
+      },
+      "no_readable_cgroup_is_not_an_unlimited_memory_claim": true,
+      "limits_or_cgroup_changed": false
+    },
+    "leader_limits_before_reap": {
+      "pid": 6,
+      "cgroup": {
+        "text": "0::/\n"
+      },
+      "actual_cgroup_mounts": [],
+      "mountinfo_read_error": {
+        "error": "OSError",
+        "errno": 22,
+        "message": "[Errno 22] Invalid argument: '/proc/6/mountinfo'"
+      },
+      "limits": {
+        "text": "Limit                     Soft Limit           Hard Limit           Units     \nMax cpu time              unlimited            unlimited            seconds   \nMax file size             unlimited            unlimited            bytes     \nMax data size             unlimited            unlimited            bytes     \nMax stack size            8388608              unlimited            bytes     \nMax core file size        0                    unlimited            bytes     \nMax resident set          unlimited            unlimited            bytes     \nMax processes             39792                39792                processes \nMax open files            16384                16384                files     \nMax locked memory         8388608              8388608              bytes     \nMax address space         unlimited            unlimited            bytes     \nMax file locks            unlimited            unlimited            locks     \nMax pending signals       39792                39792                signals   \nMax msgqueue size         819200               819200               bytes     \nMax nice priority         0                    0                    \nMax realtime priority     0                    0                    \nMax realtime timeout      unlimited            unlimited            us        \n"
+      },
+      "memory_files": {
+        "/sys/fs/cgroup/memory.max": {
+          "access_path": "/proc/6/root/sys/fs/cgroup/memory.max",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/proc/6/root/sys/fs/cgroup/memory.max'"
+        },
+        "/sys/fs/cgroup/memory.high": {
+          "access_path": "/proc/6/root/sys/fs/cgroup/memory.high",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/proc/6/root/sys/fs/cgroup/memory.high'"
+        },
+        "/sys/fs/cgroup/memory.current": {
+          "access_path": "/proc/6/root/sys/fs/cgroup/memory.current",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/proc/6/root/sys/fs/cgroup/memory.current'"
+        },
+        "/sys/fs/cgroup/memory.peak": {
+          "access_path": "/proc/6/root/sys/fs/cgroup/memory.peak",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/proc/6/root/sys/fs/cgroup/memory.peak'"
+        },
+        "/sys/fs/cgroup/memory.events": {
+          "access_path": "/proc/6/root/sys/fs/cgroup/memory.events",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/proc/6/root/sys/fs/cgroup/memory.events'"
+        },
+        "/sys/fs/cgroup/memory.events.local": {
+          "access_path": "/proc/6/root/sys/fs/cgroup/memory.events.local",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/proc/6/root/sys/fs/cgroup/memory.events.local'"
+        },
+        "/sys/fs/cgroup/memory.swap.max": {
+          "access_path": "/proc/6/root/sys/fs/cgroup/memory.swap.max",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/proc/6/root/sys/fs/cgroup/memory.swap.max'"
+        },
+        "/sys/fs/cgroup/memory.swap.current": {
+          "access_path": "/proc/6/root/sys/fs/cgroup/memory.swap.current",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/proc/6/root/sys/fs/cgroup/memory.swap.current'"
+        },
+        "/sys/fs/cgroup/memory.limit_in_bytes": {
+          "access_path": "/proc/6/root/sys/fs/cgroup/memory.limit_in_bytes",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/proc/6/root/sys/fs/cgroup/memory.limit_in_bytes'"
+        },
+        "/sys/fs/cgroup/memory.soft_limit_in_bytes": {
+          "access_path": "/proc/6/root/sys/fs/cgroup/memory.soft_limit_in_bytes",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/proc/6/root/sys/fs/cgroup/memory.soft_limit_in_bytes'"
+        },
+        "/sys/fs/cgroup/memory.usage_in_bytes": {
+          "access_path": "/proc/6/root/sys/fs/cgroup/memory.usage_in_bytes",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/proc/6/root/sys/fs/cgroup/memory.usage_in_bytes'"
+        },
+        "/sys/fs/cgroup/memory.max_usage_in_bytes": {
+          "access_path": "/proc/6/root/sys/fs/cgroup/memory.max_usage_in_bytes",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/proc/6/root/sys/fs/cgroup/memory.max_usage_in_bytes'"
+        },
+        "/sys/fs/cgroup/memory.failcnt": {
+          "access_path": "/proc/6/root/sys/fs/cgroup/memory.failcnt",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/proc/6/root/sys/fs/cgroup/memory.failcnt'"
+        },
+        "/sys/fs/cgroup/memory.oom_control": {
+          "access_path": "/proc/6/root/sys/fs/cgroup/memory.oom_control",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/proc/6/root/sys/fs/cgroup/memory.oom_control'"
+        }
+      },
+      "no_readable_cgroup_is_not_an_unlimited_memory_claim": true,
+      "limits_or_cgroup_changed": false
+    },
+    "kernel_joined_children_maxRSS_KiB": 1052684,
+    "kernel_joined_children_user_seconds": 1930.126656,
+    "kernel_joined_children_system_seconds": 205.534987,
+    "maximum_sampled_single_process_RSS_bytes": 1030414336,
+    "one_numerical_leader_launched": true,
+    "mathematical_failure_inferred": false
+  },
+  "actual_joined_child_backing_cleanups": {
+    "complete_CSR": {
+      "kind": "joined_child_owned_complete_CSR_assembly_cleanup",
+      "child_returncode": 0,
+      "actual_child_terminal_observed": true,
+      "owner": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/complete-jacobian-storage/owner.json",
+      "owner_sha256": "3ae85b68d312397089b5336d4eeb3e3c1a6a378303738b0f6cb9a5c8f61d1b1c",
+      "store_created": true,
+      "removed": [],
+      "scientific_fields_checkpoints_or_sources_removed": false
+    },
+    "complete_partials": {
+      "actual_child_returncode": 0,
+      "actual_child_terminal_observed": true,
+      "owner": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/mapped-complete-J-partials/owner.json",
+      "owner_sha256": "f337c30af9f08b52b94601c92c46fe640d241fe2805c77a0f28cd288e59dce24",
+      "store_created": true,
+      "removed": [],
+      "original_fields_or_checkpoints_removed": false
+    },
+    "complete_factors": {
+      "scope": "Remove only an explicitly owned store after the actual child has returned.\n\nThis is called by the original controller immediately after its invoke/wait\nreturns, never by a timer or a PID guess. Small owner and cleanup records\nremain. Mathematical fields, checkpoints, source, matrix-check evidence and\nany other caller directory are outside this function's deletion scope.\n",
+      "child_returncode": 0,
+      "actual_child_terminal_observed": true,
+      "owner": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/mapped-factor-storage/owner.json",
+      "owner_sha256": "b9a65284269752134097414db3cbb9a5af7db7054aa3b087314232b77daacb1a",
+      "store_created": true,
+      "removed": [],
+      "original_fields_checkpoints_or_verification_evidence_removed": false
+    }
+  },
+  "all_large_owned_backing_was_released": true,
+  "scientific_fields_or_checkpoints_removed": false,
+  "highest_actual_accepted_lambda_remains": 0.128,
+  "current_complete_raw_role": "Converged original BVP/physical-BC input rejected by the unchanged metric gate; eligible only as an explicitly unaccepted initializer or diagnostic field.",
+  "safe_as_accepted_secant_anchor": false,
+  "full_nonlinear_tail_started": false,
+  "complete_surface": false,
+  "no_new_J_or_BVP_started_after_this_terminal": true,
+  "actual_run_scalar_summary": {
+    "gauge_q": 0.012,
+    "warp_reference": 0.012,
+    "modes": 32,
+    "angular": 1024,
+    "fixed_metric_refinement": false,
+    "actual_tail_requested": false,
+    "solver_success": true,
+    "gates": {
+      "tol": 2e-07,
+      "bc_tol": 1e-07,
+      "physical_bc_tol": 2e-09,
+      "max_nodes": 6000,
+      "original_outer_budget": 8
+    },
+    "domain_newton_stats": {
+      "calls": 3,
+      "rejected_domain_trials": 0,
+      "rejected_merit_trials": 6,
+      "accepted_steps": 21,
+      "no_step": 0,
+      "minimum_alpha": 0.03125
+    },
+    "domain_error_counts": {},
+    "physical_sha256": "b1c79a3701d8352484b8fdb276adf760b7947894fe845ca7413a7969ac0fdcc2",
+    "seconds": 1834.6376512689985,
+    "raw_return": {
+      "file": "inner-00.npz",
+      "sha256": "cadad1a16ffc72a712994e62bc7151436f33a0631b015d3291c0f1d6d0a1cb93",
+      "success": true,
+      "status": 0,
+      "message": "The algorithm converged to the desired accuracy.",
+      "nodes": 1347,
+      "rms": 1.9939392853265362e-07,
+      "actual_core_control_meaning": "normal-angle support coefficients"
+    },
+    "prefix_audit": {
+      "metric_l1": 1.285293759938772e-06,
+      "flow_defect": 3.1184288738331264e-05,
+      "darboux_l1": 0.004008236455687745,
+      "kappa_sample": 7.695962219609694,
+      "radius_max": 1.085489747226417,
+      "height_max": 0.8827914880698109,
+      "root_min": 0.0030730935828028327,
+      "chart_rho_min": 0.9039999999999999,
+      "support_amplitude": 0.012,
+      "terminal_height_coeff_max": 9.88642190994735e-05,
+      "physical_bc_max": 7.009221141426285e-17,
+      "samples_s": 2842,
+      "samples_psi": 1552,
+      "scope": "Sampled physical metric and Cartesian Darboux tensor after exact chain rule. Finite FFT l1 is not a continuous-angle proof. Linear finite port only; full nonlinear mean and Cartesian seam are unpaid.",
+      "metric_observation": {
+        "scope": "Additional observations from the original single metric FFT; all prior scalar outputs retain their original arithmetic. No additional model/flow/integral/FFT or acceptance threshold.",
+        "components": [
+          {
+            "component": "E_minus_1",
+            "metric_l1": 4.4401330485421514e-07,
+            "radial_sample_index": 717,
+            "s": 0.20794445328333297,
+            "dominant_signed_fft_bin": 96,
+            "dominant_absolute_fft_bin": 96,
+            "dominant_fft_coefficient_abs": 1.1709924600243999e-07,
+            "pointwise_max_abs": 3.504213312854887e-07,
+            "pointwise_max_psi_index": 776,
+            "pointwise_max_signed_value": -3.504213312854887e-07
+          },
+          {
+            "component": "F_over_a",
+            "metric_l1": 4.1994272374930786e-07,
+            "radial_sample_index": 596,
+            "s": 0.200471299254312,
+            "dominant_signed_fft_bin": 102,
+            "dominant_absolute_fft_bin": 102,
+            "dominant_fft_coefficient_abs": 4.485242413599636e-08,
+            "pointwise_max_abs": 3.1110571470846625e-07,
+            "pointwise_max_psi_index": 446,
+            "pointwise_max_signed_value": -3.1110571470846625e-07
+          },
+          {
+            "component": "G_over_a_squared_minus_1",
+            "metric_l1": 1.285293759938772e-06,
+            "radial_sample_index": 2225,
+            "s": 0.6749021980436524,
+            "dominant_signed_fft_bin": 96,
+            "dominant_absolute_fft_bin": 96,
+            "dominant_fft_coefficient_abs": 4.844352908292641e-07,
+            "pointwise_max_abs": 1.1888769065881988e-06,
+            "pointwise_max_psi_index": 283,
+            "pointwise_max_signed_value": -1.1888769065881988e-06
+          }
+        ],
+        "worst": {
+          "component": "G_over_a_squared_minus_1",
+          "metric_l1": 1.285293759938772e-06,
+          "radial_sample_index": 2225,
+          "s": 0.6749021980436524,
+          "dominant_signed_fft_bin": 96,
+          "dominant_absolute_fft_bin": 96,
+          "dominant_fft_coefficient_abs": 4.844352908292641e-07,
+          "pointwise_max_abs": 1.1888769065881988e-06,
+          "pointwise_max_psi_index": 283,
+          "pointwise_max_signed_value": -1.1888769065881988e-06
+        },
+        "observed_radial_samples": 2842,
+        "angular_samples": 1552,
+        "worst_matches_original_metric": true,
+        "diagnostic_errors": [],
+        "frequency_scope": "Signed bin of the original uniformly sampled audit psi grid; not a physical high-mode remainder, continuous-angle bound or error-source proof.",
+        "tie_rule": "First original radial sample and first FFT bin at an exactly tied maximum.",
+        "original_gate_unchanged": true
+      }
+    },
+    "actual_delta": 0.06810713676653116,
+    "core": {
+      "core_kind": "material-curvature-flattening",
+      "base_mode": 3,
+      "support_amplitude": 0.012,
+      "homotopy": 0.256,
+      "curvature_blend": 1.0,
+      "target_curvature": 0.5,
+      "circle_curvature": 0.5,
+      "halfwidth": 0.675,
+      "halfwidth_coordinate": "material-arclength",
+      "transition": 0.3,
+      "compensation_beta": 1.9017397940535412,
+      "exact_perimeter": 6.283185307179586,
+      "curvature_radius_lower": 0.557011328371694,
+      "curvature_radius_upper": 1.3078033617125162,
+      "curvature_lower_bound": 0.7646409462432793,
+      "curvature_upper_bound": 1.7952956233821862,
+      "quadrature_order": 12,
+      "integration_cells": 64,
+      "transition_cells": 24,
+      "reflection_roundoff": 2.2948309919001986e-13,
+      "original_kind": "PlanarSupportCore",
+      "implementation_validation": "not yet executed when source was saved",
+      "scope": "core design only; no full metric, tail, or closed-surface claim"
+    }
+  },
+  "reproducible_full_scientific_run_and_coefficient_arrays_kept_outside_git": true,
+  "original_full_run_reference_retained": true
+}

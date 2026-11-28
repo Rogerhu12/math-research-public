@@ -6,6 +6,8 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[66643严格终态](notes/2026-11-28-design-r87-lambda256-M32-strict-metric-actual-terminal.md)已明确strict2e−7下1347点RMS/BC过而metric1.28529376e−6拒绝，G主计算ψ bin96=3M；最高真实accepted仍.128。先同新完整收敛场分解谱/重建，不把单bin猜成原因；如指向截止，再同全lift/严格tol升M40区别于旧松tol平台。
+
 原R53 δ-design晚返已到λ=.128/M48全原门通过（metric1.59049982984e−7、1219点）；原.256域失败、.192 MemoryError，截止attempt011未知。完整标量及来源见 [旧执行末态](notes/2026-11-28-design-previous-frontier.json)。继续时使用最高真实锚，必要再生丢失raw不计新进展。现有跨M完整lift割线只改变未接受初猜，所有原solver/RMS/BC/metric门不变。若高M稀疏LU耗尽内存，改善执行/矩阵组织或用本仓库Actions，不以资源失败排除数学支。
 
 原v2/v3/v4失败链不原样重跑；v5以δ替首phase的metric-only输入不能晋级。R72兼容标量及实际δ/Robin响应仍可改变设计，入口基Gram可逆不替完整边值问题。λ<1没有准确圆弧保护H，δ/mean变化是设计而非固定g精化。

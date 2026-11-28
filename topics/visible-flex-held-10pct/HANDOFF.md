@@ -4,8 +4,8 @@
 
 ## 1. 规则、认领与实际拉取
 
-- 最近实际pull后双README已读锚 `5de44e12c56aee9ccd36d063044b9fe86014da94`（2026-11-28 21:56 UTC）。
-- 私库QUEUE已认领e96d935de69d7e96381ba17732e6f92350654b2a；最近实际pull `f7d646ee2b7ac292ca735e99fe5b934e615d5dcf`（2026-11-28 21:07 UTC），根/课题README空diff，QUEUE仍本会话/2026-11-28进行中。最迟22:07 UTC再pull。
+- 最近实际pull后双README已读锚 `f3c4b9c3b85f2453a90a9dfca49cfc830b405559`（2026-11-28 22:04 UTC）。
+- 私库QUEUE已认领e96d935de69d7e96381ba17732e6f92350654b2a；最近实际pull `305b19dfb84bc733064bdbc2f9f8dbc3ababada7`（2026-11-28 21:58 UTC），根/课题README空diff，QUEUE仍本会话/2026-11-28进行中。最迟22:58 UTC再pull。
 - 每结论push前pull/rebase并核双README，变更只读差异立即照做；锚记本节。NFF立刻rebase/push循环至成功，绝不force。PAT只CLI；H<10KB、单MD<100KB、课题<200MB，科学数组/可再生证书不进Git/Release。根§12不另设审批/重跑门；§16新agent显式gpt-6.2-astra/ultra/forknone。
 - 完成必须同一完整g/参数/t域的连通闭C²嵌入连续族：H有内点且径≥.2D、整像held≥.1D（不对齐）、全E3δE>0、全时reach≥.03D、全域全时metric≤1e−6；空间/频率/时间精化到机器或求解容差，多t小网格并说明严格存在差距，之后提高比例。λ<1/有限pair/条件预算不冒完成。
 - 环境断线/真实恢复、API恢复与本地原终态已正常rebase合并（667d47cfb）；原件实hash同，无重生。API403限额后只用正常终端Git；旧94831无退出码、API读锚不是pull，详前交接档。
@@ -16,7 +16,7 @@
 
 **最高整BVP接受仍[λ=.128/M24](notes/2026-11-28-design-single-gentle-r87-strict-lambda128-mapped-input-recovery-actual.md)**：1185点，RMS1.9949890856595675e−7、metric6.362597622681736e−7、physicalBC2.0279039207175011e−19，mean1168/δ.06809994455035266；8全步/0拒，502.007s/699648KiB。run683d916f…，out `held10-design-work/R87-strict-mapped-material-continuation-20261128/attempt-001`；完整原hash见链接，非新λ进展。
 
-**最新严格λ=.256/M32已真终态，未接受**：TTY66643于21:52:42.585510 UTC真join0/全部owned0，1835.8548s/峰1052684KiB。3张mesh/5完整factor，1347点RMS1.9939392853265362e−7、physicalBC7.009221141426285e−17过门，metric1.285293759938772e−6失败。最坏G/a²−1在s=.6749021980436524，主bin96=3M、abs4.844352908292641e−7；E主bin96/F主bin102。δ=.06810713676653116/mean1552。out `held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128`；run `e0d745d22d9079014073a58ebdab8d6aef2b4a192efe20c5cd64e14076a08ea9`，raw `cadad1a16ffc72a712994e62bc7151436f33a0631b015d3291c0f1d6d0a1cb93`，physical `b1c79a3701d8352484b8fdb276adf760b7947894fe845ca7413a7969ac0fdcc2`。继续同新收敛场单径向完整谱/重建分解，无新J；若升模保严格tol，不把未接受raw当割线接受锚。
+**[最新严格λ=.256/M32真终态](notes/2026-11-28-design-r87-lambda256-M32-strict-metric-actual-terminal.md)，未接受**：TTY66643于21:52:42.585510 UTC真join0/全部owned0，1835.8548s/峰1052684KiB。3张mesh/5完整factor（21步=19全步+1/2+1/32），1347点RMS1.9939392853265362e−7、physicalBC7.009221141426285e−17过门，metric1.285293759938772e−6失败。最坏G/a²−1在s=.6749021980436524，主bin96=3M、abs4.844352908292641e−7；E主bin96/F主bin102。δ=.06810713676653116/mean1552。out `held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128`；run `e0d745d22d9079014073a58ebdab8d6aef2b4a192efe20c5cd64e14076a08ea9`，raw `cadad1a16ffc72a712994e62bc7151436f33a0631b015d3291c0f1d6d0a1cb93`，physical `b1c79a3701d8352484b8fdb276adf760b7947894fe845ca7413a7969ac0fdcc2`。继续同新收敛场单径向完整谱/重建分解，无新J；若升模保严格tol，不把未接受raw当割线接受锚。
 
 恢复未接受nodal时同时核两种latest指针、完整文件及原事件次序；新mesh preJ可晚于旧mesh Newton，不固定优先文件名。旧97ec/64fb/5308仅历史，不覆盖最终完整raw。
 
@@ -28,11 +28,11 @@
 
 当前[b231修复](notes/2026-11-28-design-r87-full-CSR-callback-metadata-fix-actual.md)→898f lifetime→14c完整storage→原3fa预算；b231仅在原namespace改event形参kind为event_name、保全部row.kind，逆替换逐字原函数，真实88776 row回放/compile/help通过。lifetime仅[两处死引用释放](notes/2026-11-28-analytic-support-dead-array-release-receipt.md)与原RHS/BC观察/既有trim，原批8/全部式不改；43项真97ec小核已付不重跑。
 
-[88776终态](notes/2026-11-28-design-r87-complete-J-lifetime-callback-actual-terminal.md)：150.924s/444320KiB，完整partials/CSR内部完成，但event重名错误，child0而solver_success=false、外层J/QR未返；原异常路径删CSR，无reuse。旧1310仅初域后−9/无store，[原终态](notes/2026-11-28-design-r87-complete-J-storage-pre-J-actual-terminal.md)与[断线恢复](notes/2026-11-28-design-r87-complete-J-storage-pre-J-terminal-recovered.md)分开保真，不倒判OOM。80642/77523/20732详档。
+[88776终态](notes/2026-11-28-design-r87-complete-J-lifetime-callback-actual-terminal.md)完整CSR内部装好，但row.kind与event形参冲突，原except删CSR，未QR；新b231已修metadata且当前完整5J/QR实走通。1310/80642/77523/20732原终态与未知原因保留在前档，不判OOM或数学失败。
 
-[17原节点全变量对照](notes/2026-11-28-design-r87-complete-partial-csr-storage-actual-check.md)已付完整partials、三CSR阵、dpm、QR/统计逐字同，不重测。当前node/mid full C-order partials、direct CSR、同CSR adopter、原全QR构造后全factor映射；不删列/边界，不拿logical mapped抵RSS。[动态磁盘](notes/2026-11-28-analytic-complete-storage-disk128-preparation.md)当前最低128MiB覆盖明确输出/有界日志，随mesh重算；当前初门879505408B盘/1867210752B RAM，RAM外余512MiB保持。
+[17点全变量/全BC逐字对照](notes/2026-11-28-design-r87-complete-partial-csr-storage-actual-check.md)已付，不重跑。现用完整C-order partials/direct CSR/同CSR adopter/原构造后全factor映射；全列/BC保留，logical mapped不抵RSS。动态disk随mesh算，最低128MiB只保明确输出/有界日志；外RAM512MiB不降。按真join清理；半写/仅预分配file不证J/QR返回。
 
-[同CSR即时record备用](notes/2026-11-28-analytic-adopted-incremental-factor-preparation.md)只真compile/help/describe及代码身份，尚无实际矩阵；当前不用。其预分配file不证QR返回。launcher v2真join后可保完成CSR候选，safe_for_reuse=false；需真实三阵SHA/有效nnz/同Y,p,h,源及一次prune语义，半写文件不当J。
+[同CSR即时record备用](notes/2026-11-28-analytic-adopted-incremental-factor-preparation.md)仅source/CLI准备、无实际矩阵，当前未选。不得由预分配file或旧metadata冒复用；完整三阵SHA/有效nnz/同Y,p,h/源与一次prune语义须实核。
 
 ## 4. 真λ1后的完整执行链
 
