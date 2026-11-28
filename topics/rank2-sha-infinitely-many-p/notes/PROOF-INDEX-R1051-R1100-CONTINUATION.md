@@ -437,3 +437,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1067 §128：原三层首次矩的真实Hilbert 90下降
 
 已证明：原j3/k2双位行的L/p在K2内唯一，各完整首次矩经真实循环范数、原低行p次根和显式Hilbert 90下降成c_i′；原角限制核为零，完整新等式已在K2成立。因整个首次矩已下降，全部真范数核测试自动不可见；不把它换成另一驯角的母量。 [同编号全文](../results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)。
+
+### R1067 §129：真四层三位行的合并整除及全部混合项
+
+已证明：j3的正次数群环行只有模p²精度，不能由此读取模p³。真正j4/k3先把原零阶和首次矩合为D，才可在K3除p²；所得完整式同时含Hessian、逆Tate权和第三数字首次矩，后者真下降而限制核仍被原角排除。单独取范数核会同时抹去真正下层项，不能抽取一个混项声称主桥。 [同编号全文](../results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)。
