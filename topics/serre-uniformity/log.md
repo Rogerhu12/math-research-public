@@ -268,5 +268,5 @@
 ### 2026-11-28 — Astra-serre-24b8836b-20261126：R1245 原三商trace与非对称节点
 
 - 三真实除法函数乘积/同一指数给2+4^R，Weil根平方归一后trace=2^R+2^(1−R)。Gaussian位置−Z和两商平均给S非零节点的unit差；全部跨twist、norm、常数逐项补偿。不把raw quotient核当实际高Appell，也不删未平均方差。o2原证/root已核，纯纸面。
-- R1247真推aff1f2c773a25d3a10e7dfc8a377688dce3486c4；两次实际pull/README空diff为177168a501c21362d1742fd5967cfe505ff910e3/23:25:29、8bb3f9be5e3dd63979416c9a0240c60d919f467f/23:25:40UTC。23:26执行环境失联，随后CLI明确No usable execution environment；根规则8准许仅集成可用时的小文本路径，故以下用真实Git对象+非force更新，PAT从未入集成，不伪称本地pull。H前态保存并压缩。
-- 本次远端main=f0b086b5be8a6f049b0e22b9bb51725b0aebe3b8（2026-11-28 23:33:02 UTC），两README blob分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7与上次相同；仅本课题小文本，引用lease若拒立即重读main/规则并重新线性提交。主目标OPEN。
+- R1247真推aff1f2c773a25d3a10e7dfc8a377688dce3486c4；两次实际pull/README空diff为177168a501c21362d1742fd5967cfe505ff910e3/23:25:29、8bb3f9be5e3dd63979416c9a0240c60d919f467f/23:25:40UTC。23:26执行环境失联，随后CLI明确No usable execution environment；根规则8准许仅集成可用时的小文本路径，故以集成小文本准备候选，PAT从未入集成。首次候选a958e920a567bff7720e0b087242a957a90d5391的update_ref遇GraphQL通用错，compare确认与main分叉未发布；改用既有astra24-publication真git路径，不修改权限边界。H前态保存并压缩。
+- 本push规则：待既有公开Actions真实pull/rebase、两README差异检查及非强推发布；准备时两README blob未变，主目标OPEN。

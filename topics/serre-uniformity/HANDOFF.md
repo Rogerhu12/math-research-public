@@ -8,7 +8,7 @@
 
 **公开两README已读提交：f0b086b5be8a6f049b0e22b9bb51725b0aebe3b8**（2026-11-28 23:33:02 UTC；环境失联期间远端main及两README blob核对均未变，非本地pull；最近真实CLI pull为8bb3f9be5e3dd63979416c9a0240c60d919f467f/23:25:40UTC，恢复即pull）。
 
-真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。23:26UTC执行环境失联，CLI工具明确No usable execution environment；按根规则8仅用已授权GitHub集成传小文本，真实Git对象提交/非force引用更新，每次重新读取main和两README blob检查；不伪称本地pull，恢复即真pull。PAT不进集成。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
+真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。23:26UTC执行环境失联，CLI工具明确No usable execution environment；按根规则8仅用已授权GitHub集成传小文本，集成只准备不可变候选，既有serre-astra24-publication公开Actions作真实部分clone/pull、README差异检查、commit和非快进立即rebase/push；不改publisher路径边界。PAT不进集成。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
 
 H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H逐字前态](handoff-archive-2026-11-28-before-two-isogeny-source.md)、[最新open前态](open-archive-2026-11-28-before-CM-Frobenius-source.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
