@@ -36,7 +36,9 @@ R766原三层、R768连续实体、R769表示障碍、R774真条带、R776真帽
 
 **R782 稳定高圈完整续单已实际运行。** [同实体法导与原3e−4方向门](results/R782-stable-normal-derivatives-on-the-two-real-zero-circles.md)保原137对象/89列/529.563625147秒；64真实高圈行用稳定恒等，四新实扰动/全谱/试步全存。75项绑定/2400秒，末request headb7f832cc…触发run46198092844，自22:43:42运行，未读进行中日志。请求public_rules_read_commit误取同一H行的私库7441e…，真实公开sourcefirst为22:38:15/80b98a6c…，最终pull22:43:33/0b2d6437…；原字段未参与科学身份/运行pull，显式[来源更正](notes/2026-11-28-r782-public-read-metadata-correction.md)，不重触发。
 
-**R778 三个真实纬圈周期与全幅同实体校正已装成。** [完整纸证](results/R778-three-exact-latitude-periods-and-low-mode-radial-shooting.md)及[全算子范围](notes/2026-11-28-r778-full-low-mode-shooting-and-same-material-physical-corrector.md)根全文核。保R773原501q/trust3/全部原费，真目标sinθ=.02,.06,.13,.21,.275；全高模/两原生幅/低迹三隐根/两实体六jet与所有物理门保持。两侧列与方向完整原向量逐个保存，参考切换列入branch；62项/2400秒，sourcefirst后requestlast，不冒已通过。
+**R778 三个真实纬圈周期与全幅同实体校正已装成。** [完整纸证](results/R778-three-exact-latitude-periods-and-low-mode-radial-shooting.md)及[全算子范围](notes/2026-11-28-r778-full-low-mode-shooting-and-same-material-physical-corrector.md)根全文核。保R773原501q/trust3/全部原费，真目标sinθ=.02,.06,.13,.21,.275；全高模/两原生幅/低迹三隐根/两实体六jet与所有物理门保持。两侧列与方向完整原向量逐个保存，参考切换列入branch；62项/2400秒，末head0889ccfb…/request4e7a03b5…已触发，不冒已通过。
+
+**R780 原真实双核的物理Wronskian和全二阶实体已装订。** [有向两帽泛函、4/5/6真实非共振、轴锚与六jet](results/R780-physical-wronskians-and-the-real-two-kernel-second-order-shape.md)根全文核；原342896响应单位/17775核单位/242732材料单位继承，不重五档β。三真实Δ须各自严格离零才输出全场；含零保未定，不冒共振/全非线性。新有向β/Cx/Cz与完整胞的混导/周期单列付费。入口局部变量遮蔽已在首运行前修正，47项绑定/2400秒，sourcefirst再requestlast。
 
 ## 已闭原子问题，不重排程
 

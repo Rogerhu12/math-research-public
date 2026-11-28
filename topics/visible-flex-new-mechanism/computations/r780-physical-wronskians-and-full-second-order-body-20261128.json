@@ -1,0 +1,11 @@
+{
+  "precision_bits": 224,
+  "order": 11,
+  "absolute_local_remainder": "2e-17",
+  "maximum_subdivisions": 27,
+  "extra_negative_depth": 11,
+  "signed_panels": 2,
+  "signed_cap_count": 2,
+  "central_subdivisions": 2,
+  "reserve_seconds": 30
+}

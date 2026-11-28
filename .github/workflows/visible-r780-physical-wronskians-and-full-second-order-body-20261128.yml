@@ -1,0 +1,101 @@
+name: visible-flex physical Wronskians and the full second-order shape
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-new-mechanism/computations/request-r780-physical-wronskians-and-full-second-order-body-20261128.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-flex-r780-complete-signed-double-kernel
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 65
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+      R780_REQUEST: topics/visible-flex-new-mechanism/computations/request-r780-physical-wronskians-and-full-second-order-body-20261128.json
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/workflows/visible-r780-physical-wronskians-and-full-second-order-body-20261128.yml
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/computations/r745-original-input-transport-20261128.json
+            /topics/visible-flex-new-mechanism/computations/r745-original-natural-terminal-20261128.json
+            /topics/visible-flex-new-mechanism/computations/r759-original-first-depth6-blocks.json
+            /topics/visible-flex-new-mechanism/computations/r759-original-strict-double-kernel-terminal-20261128.json
+            /topics/visible-flex-new-mechanism/computations/r759-projective-true-valley-krawczyk-20261128.json
+            /topics/visible-flex-new-mechanism/computations/r771-original-fixed-natural-full-cost-20261128.json
+            /topics/visible-flex-new-mechanism/computations/r780-physical-wronskians-and-full-second-order-body-20261128.json
+            /topics/visible-flex-new-mechanism/computations/request-r745-thick-true-two-valley-kernel-20261128.json
+            /topics/visible-flex-new-mechanism/computations/request-r771-complete-signed-thick-double-kernel-response-20261128.json
+            /topics/visible-flex-new-mechanism/computations/request-r780-physical-wronskians-and-full-second-order-body-20261128.json
+            /topics/visible-flex-new-mechanism/results/R635-exact-boundary-cancellation-in-double-kernel-port.md
+            /topics/visible-flex-new-mechanism/results/R734-dyadic-flat-collar-and-true-decaying-spinor-directions.md
+            /topics/visible-flex-new-mechanism/results/R735-explicit-double-kernel-core-and-true-second-order-tilt-with-dyadic-caps.md
+            /topics/visible-flex-new-mechanism/results/R745-three-broad-shoulders-two-positive-valleys-and-actual-kernel-matching.md
+            /topics/visible-flex-new-mechanism/results/R759-paid-projective-enclosure-of-the-thick-two-valley-shoot.md
+            /topics/visible-flex-new-mechanism/results/R771-full-signed-response-on-the-certified-two-valley-material.md
+            /topics/visible-flex-new-mechanism/results/R776-the-forced-first-harmonic-and-second-order-true-cap.md
+            /topics/visible-flex-new-mechanism/results/R780-physical-wronskians-and-the-real-two-kernel-second-order-shape.md
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r659_finite_tilt_latitude_system_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r669_true_finite_tilt_reach_continuation_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r683_proper_phase_metric_transport_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r689_continuous_native_field_balls_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r726_closed_spinor_fourier.py
+            /topics/visible-flex-new-mechanism/scripts/r734_true_dyadic_tail.py
+            /topics/visible-flex-new-mechanism/scripts/r735_paid_tail_beta_envelope.py
+            /topics/visible-flex-new-mechanism/scripts/r738_negative_tail_and_macro_source.py
+            /topics/visible-flex-new-mechanism/scripts/r745_signed_true_cell_beta.py
+            /topics/visible-flex-new-mechanism/scripts/r745_true_valley_enclosure.py
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/scripts/r759_projective_two_valley_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r759_projective_valley_taylor.py
+            /topics/visible-flex-new-mechanism/scripts/r771_complete_signed_double_kernel_response_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r771_original_bytes_prepare.py
+            /topics/visible-flex-new-mechanism/scripts/r771_paid_projective_amplitudes_and_bulk.py
+            /topics/visible-flex-new-mechanism/scripts/r772_infinite_ray_bounds.py
+            /topics/visible-flex-new-mechanism/scripts/r772_paid_true_ray.py
+            /topics/visible-flex-new-mechanism/scripts/r776_signed_second_order_cells.py
+            /topics/visible-flex-new-mechanism/scripts/r776_true_cut_from_infinity.py
+            /topics/visible-flex-new-mechanism/scripts/r780_all_six_second_order_coefficients.py
+            /topics/visible-flex-new-mechanism/scripts/r780_cap_horizontal_position.py
+            /topics/visible-flex-new-mechanism/scripts/r780_global_two_boundary_shape.py
+            /topics/visible-flex-new-mechanism/scripts/r780_original_bytes_prepare.py
+            /topics/visible-flex-new-mechanism/scripts/r780_physical_cap_functionals.py
+            /topics/visible-flex-new-mechanism/scripts/r780_true_valley_modes.py
+            /topics/visible-flex-new-mechanism/scripts/r780_two_boundary_original_kernel_response.py
+            /topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Receive complete original archives and verify every paid input byte
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python topics/visible-flex-new-mechanism/scripts/r780_original_bytes_prepare.py
+      - name: Pull both current rules and compute the full signed response on the strict box
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+          --request topics/visible-flex-new-mechanism/computations/request-r780-physical-wronskians-and-full-second-order-body-20261128.json
+          --lane true-two-boundary-body
+      - name: Preserve all new amplitudes signed true cells complete bounds and exact next unit
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: visible-r780-paid-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/r780-paid/
+          retention-days: 30
+          if-no-files-found: error

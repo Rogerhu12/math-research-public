@@ -338,3 +338,7 @@ R761末段原费用用语定点更正为wall880.705914869秒和原累计science 
 ## 2026-11-28 22:52:27 UTC｜R778完整三周期与真幅度消费者
 
 **R778 三个真实纬圈周期与全幅同实体校正已装成。** [完整纸证](results/R778-three-exact-latitude-periods-and-low-mode-radial-shooting.md)及[全算子范围](notes/2026-11-28-r778-full-low-mode-shooting-and-same-material-physical-corrector.md)根全文核。保R773原501q/trust3/全部原费，真目标sinθ=.02,.06,.13,.21,.275；全高模/两原生幅/低迹三隐根/两实体六jet与所有物理门保持。两侧列与方向完整原向量逐个保存，参考切换列入branch；62项/2400秒，sourcefirst后requestlast，不冒已通过。
+
+## 2026-11-28 22:56:27 UTC｜R780真实两帽Wronskian及完整二阶实体
+
+**R780 原真实双核的物理Wronskian和全二阶实体已装订。** [有向两帽泛函、4/5/6真实非共振、轴锚与六jet](results/R780-physical-wronskians-and-the-real-two-kernel-second-order-shape.md)根全文核；原342896响应单位/17775核单位/242732材料单位继承，不重五档β。三真实Δ须各自严格离零才输出全场；含零保未定，不冒共振/全非线性。新有向β/Cx/Cz与完整胞的混导/周期单列付费。入口局部变量遮蔽已在首运行前修正，47项绑定/2400秒，sourcefirst再requestlast。

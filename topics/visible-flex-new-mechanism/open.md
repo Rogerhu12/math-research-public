@@ -88,3 +88,5 @@ R760原续单run46187894977已自然保全23接纳；接下文第28完整算子�
 **R782 两真零圈的稳定同实体导数与全J续接已闭合到可执行源。** [原e≈−9.49e−13处的法导恒等和全方向门](results/R782-stable-normal-derivatives-on-the-two-real-zero-circles.md)，原137对象/89列/529.563625147秒全继承，只替换实际64高圈行；原全三维curl/三Gram保留，四新实扰动完整保存，原3e−4门不放宽。真D/Dr基与幅归一单列付费键，全谱全试步保全；75项绑定/2400秒正式请求待最后push，尚无新数值通过结论。
 
 **R778 三个真实纬圈周期与全幅同实体校正已装成。** [完整纸证](results/R778-three-exact-latitude-periods-and-low-mode-radial-shooting.md)及[全算子范围](notes/2026-11-28-r778-full-low-mode-shooting-and-same-material-physical-corrector.md)根全文核。保R773原501q/trust3/全部原费，真目标sinθ=.02,.06,.13,.21,.275；全高模/两原生幅/低迹三隐根/两实体六jet与所有物理门保持。两侧列与方向完整原向量逐个保存，参考切换列入branch；62项/2400秒，sourcefirst后requestlast，不冒已通过。
+
+**R780 原真实双核的物理Wronskian和全二阶实体已装订。** [有向两帽泛函、4/5/6真实非共振、轴锚与六jet](results/R780-physical-wronskians-and-the-real-two-kernel-second-order-shape.md)根全文核；原342896响应单位/17775核单位/242732材料单位继承，不重五档β。三真实Δ须各自严格离零才输出全场；含零保未定，不冒共振/全非线性。新有向β/Cx/Cz与完整胞的混导/周期单列付费。入口局部变量遮蔽已在首运行前修正，47项绑定/2400秒，sourcefirst再requestlast。
