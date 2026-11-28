@@ -45,7 +45,7 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--run43-curved-fermi-phase-->43 [实测](notes/run43-curved-fermi-phase-46158532048-1.json) 双README真pull 3013542e0b836236de7499a045ff43ce61df8a2f
 <!--run51-circular-free-ring-->51 [实测](notes/run51-circular-free-ring-46178008636-1.json) 双README真pull 96ec9e03dc2e6ad601b9ce5e353260f931c599af
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) 855c1042b80868eec2dd956b678121dd9672d940
-<!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull 1fcd68cdc1a1f0a847b3c4d8d59d21ec820c027d
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 68e989eb9d6d6d4410da524c6ed3496485a3b826
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull f757ff335007f71ee4b47a9665677c5c32702e15
 <!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 7703805a3a09316d1bc5bff2507550b592b844c8
+<!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull e2b317238b7517acf998bf7be5680da63c7012ef
