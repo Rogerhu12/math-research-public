@@ -55,3 +55,7 @@ N_p=−Σ_T barρ(T)^p X(T)^(2p)y(T)S_{n−1}(x(T)³)，p=6n±1。
 ### R1073 §37：真Poincaré平方与完整跨投影Frobenius微分
 
 已证明：固定C₁两投影的Poincaré平方有显式F±平凡化，全部额外零点保真；有理弦项消后交叉项仍保留。两素型真G加法律给全正则j偶B_p=2(G(P)ω₂^p+G(Q)ω₁^p)，Cartier方程唯一，并准确N_p=−Σ原w_T·B_p/(2ω₂^p)(A_T)。全局B_p非零不代原完整标记非零；坏⇒此全和零仍缺。 [同编号全文](results/R1073-original-aligned-curvature-and-genus-two-readers.md)。
+
+### R1074：C₁₅的两个固定椭圆商均秩至少二
+
+已证明：给E₁₅的(1,4)、(1/4,31/8)两个11/23约化二下降读者，以及E₂₂₅的(10,35)、(−5,10)、(0,−15)三下降独立像，直接证明两曲线秩≥2，不依赖点表为基。C₁₅两真商Jac同源、交叉推拉零，∞两点差恰三挠；无穷p的Sha结论仍未付。 [同编号全文](results/R1074-fixed-genus-two-quotients-both-rank-two.md)。

@@ -11,7 +11,7 @@
 ## 实际同步与已读规则
 
 终端最后pull：公开14:24:56 UTC/8c119597428802e810e867608ad7e546abbd247e；私库14:24:52/3a8366462ccc7f17d7440618378e55cc21b5fbe9。14:34后平台明确环境unavailable，按根8仅用<100KB小文本GitHub备用通道，不伪称pull。
-- 2026-11-28 20:32:04 UTC按根规则8小文本备用通道读公开main 8571d6ee1d1425cd458897627525e0b22ca058eb、私库main 49ee044488cd86b0663b44460553ae9b1e6f3d7c；四README blobs仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642，与已读相同，无新差异。QUEUE 31d1ebf59293083d1e263e043179f47518eb882f本题认领仍进行中。
+- 2026-11-28 20:36:11 UTC按根规则8小文本备用通道读公开main cdea48cf027bdfb6be5333f212ba9d867a3ecc24、私库main c33cc1b39873209d851165e6298fdccba5e13006；四README blobs仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642，与已读相同，无新差异。QUEUE 31d1ebf59293083d1e263e043179f47518eb882f本题认领仍进行中。
 每次备用发布先读两main/四README/QUEUE，比全部所改blob，以最新整树和main父提交创建；expected_sha、force=false，拒绝立即新读重建，发布后逐字回读。终端恢复后立即实际pull并查README差异。
 两库原blob:none/depth1/sparse-index；两.git及packs于14:34经逐文件SHA核验迁往/tmp/rank2-0b097461-{public,private}-git-{metadata,pack}-20261128，原symlink/HEAD/status保留，释放57028608B。四目标勿删，路径/全回执在归档。无本地数学执行；topic约47.7MB。
 
@@ -44,4 +44,4 @@
 
 [R1070](results/R1070-original-norm-one-wild-trace-and-integral-difference-inverse.md)§§1–23原A/B/j、λ=2(1+ord B̄34)及所有Gauss/Euler/周期完整；[R1072](results/R1072-original-toric-conductor-cutoff-and-quadratic-moments.md)§§1–13付i≥1000原L非零、λ<p^1999及Θ17²全深层比较。精确参数见原文/归档，均未付中央。
 R1052/full54/六线/ψ4按[更正](notes/2026-11-27-original-psi4-common-factor-digit-and-continuity-audit.md)条件化；R736旧2048、O4/O6/O7、Smith/全39/B12/P10/伙伴及其它旧门按open归档接续，失败不重做。
-主缺口仍为无穷p的原六混合jet至少一项非零或strict循环。当前最具体桥是坏⇒新(AR2)完整数零；另一路是排除同一m_p的密度一p³整除。central_ultra攻原δ规范单位与惰性跨角色；geometry_ultra攻普通真Witt三全迹；arithmetic_ultra攻实际属二混合连接、双秩输入并低频跟踪生产。全为astra/ultra，只有README全部标准完成才收尾。
+[R1074](results/R1074-fixed-genus-two-quotients-both-rank-two.md)已手证C₁₅的两个固定商E₁₅/E₂₂₅均秩≥2：11/23二下降与显式三下降；真双商、交叉推拉零和∞三挠均付。未给两源自由互换。主缺口仍为无穷p的原六混合jet至少一项非零或strict循环。当前最具体桥是坏⇒新(AR2)完整数零；另一路是排除同一m_p的密度一p³整除。central_ultra攻原δ规范单位与惰性跨角色；geometry_ultra攻普通真Witt三全迹；arithmetic_ultra攻实际属二混合连接、双秩输入并低频跟踪生产。全为astra/ultra，只有README全部标准完成才收尾。
