@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Phi-beta-zero-finite-support-2495-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-W-fu-monic-two-first-input-2500-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/≤616824、b0≤23088及尺度3保；µ/原Gram整、P02/旧权/D/σ/K3/U0/λ/dZ单位保。新[整个t正阶与t的1009单位](results/R150-appendix-unit211-W-b0-entire-t-positive-exclusion-and-original-t-1009-unit.md)：tbar0真mean给(f−u)A1=0，A1分支原两jet与Dunit矛盾，故f=u；完整weightedNP和λunit给ell1/2，EP迫2λ−1非零再w0。三中心mean及N0/P1完整原倍给(T0−Q)ψ=u²，c=ν²+2(u−2)ν−4(u−1)、r=3ν²+(6u−8)ν−8u+4，原组合u²=(z_*/4)r−(3z_*/4+1)c矛盾；θ/V2/T0−Q头零全保，无新执行/物理模秩。故tunit，不依赖µunit。µ首次7a1f在FW原比例断言0.135294433秒/exit1、stdout0、未到投影，错误y³撤回、该执行目标冻结；µ正阶仍开。续f正阶和f−u正阶新原条件，全W未完成。
+W旧闭支/≤616824、b0≤23088及尺度3保，µ/原Gram整与旧权/P02/D/σ/K3/U0/λ/dZ/tunit已付；t正阶真原纸证和两二次组合保快照。µ首次7a1f比例断言0.135294433秒/exit1、未到投影，错误y³撤回且目标冻结，µunit未付。新[fu真均值单位/同v二次](results/R150-appendix-unit211-W-b0-fu-residue-complete-mean-units-and-same-v-monic-two-environment.md)：f=u时E1−EW+aE0=2bct(4x−4u−t)，已付t给x=u+t/4；完整mean全部头零给θ,v=t−2,r0=θ−δ,H=aδu−mθ单位。qv=v²+4θr0/H、F=r0P−2θ(r0−Q/2)H与mean双向原返，NP恢复λ/T仿射v，b0只线性L头不倒。真二元环境保L/N1/NS/PS及v倍，全28minor+F回六原。源9a1f/29183B/SHA23596b36首次120s1GiB未执行，固定F/NormL的k投影后全部Fp1009整u域同k gcd/正幂支持/实际分母返回；零投影和未知g全留，μ/G36不倒。f0继续，全W未完成。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 
