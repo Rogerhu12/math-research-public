@@ -704,3 +704,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1067 §129：真四层三位行的合并整除及全部混合项
 
 已证明：j3的正次数群环行只有模p²精度，不能由此读取模p³。真正j4/k3先把原零阶和首次矩合为D，才可在K3除p²；所得完整式同时含Hessian、逆Tate权和第三数字首次矩，后者真下降而限制核仍被原角排除。单独取范数核会同时抹去真正下层项，不能抽取一个混项声称主桥。 [同编号全文](results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)。
+
+### R1076 §§1–3：原厚循环的算术三杯与有限Prym挠点
+
+已证明：同一原交点含完整两轴刚化准确等于三Kummer杯积；真实循环盖的norm方程有与辅助素数无关的次数界。共同三阶作用将其转成Prym中真正m挠点的Frobenius平移，原new/old正交保证读数唯一，全部Artin和厚点仍在。尚未证明无穷不同p的这些实际平移非零。 [同编号全文](results/R1076-original-shadow-prym-torsion-and-local-readers.md)。
