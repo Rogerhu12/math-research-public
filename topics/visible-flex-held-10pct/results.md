@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R103](results/R103-finite-jet-angular-metric-transport-compensation.md)：已证明有限 supplied jets 的角向度量传输精确补偿及首遗漏向量模到 scalar3M 的差频机制；理想传输/残差拆分沿用R56和11-20已登记结论，不重算。固定ψ的累计谱还需convection项或固定θ特征积分；无新增连续场证书。
+
 - [R101](results/R101-complete-QR-local-defect-and-finite-inverse-certificate.md)：已证明完整保存QR树的局部defect递推、全Euclidean逆残差/逆范数、单rhs绝对误差及有限非线性球条件；所有参数/端点行保留，不把浮点solve当准确线性算子。当前因子常数与同g可求和尾仍待实付。
 
 - [R95：真实核心归一化的正权逆角平均](results/R95-actual-core-normalization-from-positive-inverse-average.md)。已证明真实 beta 的完整一维严格包围与有限 Gauss 差；历史实际系数实例已付，新 λ1 全图仍须另算。

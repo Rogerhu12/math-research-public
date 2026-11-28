@@ -46,6 +46,8 @@
 
 ## 3. 同一完整问题的精化
 
+[R103](results/R103-finite-jet-angular-metric-transport-compensation.md)明确有限supplied jets的c/ζ责任、离散投影系数与Cartesian场的区别，以及固定ψ的convection混频；同格源项仅作局部分解，完整连续度量界仍需全径向/全角积分责任。已有R56/11-20理想传输/拆分直接引用。
+
 [固定g complete-jacobian第三模式](notes/2026-11-28-fixed-support-complete-J-resource-integration-preparation.md)及新native独立写盘来源已接好；原固定问题/全科学门保持，当前只actual source/CLI准备。真λ1后用此模式做own1→own2和全图证书，不把design已观察峰值当fixed峰值，完整尾/谱/时间责任仍逐项付。
 
 [R101](results/R101-complete-QR-local-defect-and-finite-inverse-certificate.md)把全部区间/端点QR记录转为全有限逆残差q*与逆范数，再由真实完整residual支付单rhs误差；非线性球还需实际DF−J、η/L/r。当前没有捕获或读取live factors、没有数值q*；不额外卡原README数值精化。严格C²存在还须所有后续级别可求和尾，不能由几个小差外推。

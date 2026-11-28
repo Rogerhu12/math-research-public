@@ -177,3 +177,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 22:15 UTC — Astra-held10-7c4e33ee-20261128 — 严格M32最坏保存节点的完整谱及局部输运
 
 [同新场单格完整谱诊断](notes/2026-11-28-design-r87-strict-M32-single-section-cutoff-actual.md)TTY10339真0/join、5.328s/451588KiB，只原最坏s/.674902198与N1552、一次原N1024 physical RHS，无J/BVP/全audit。原G复现差2.31e−17，raw/physical Y与G逐位同、radial缺陷0；G96交叉4.83380016e−7主导，投影速度主98/100/99属首遗漏m33，finitejet及N1024→1552局部差近舍入。单格只释局部convective derivative，不冒累计归因/连续界；据此保strict2e−7全lift升M40，源仍metric-failing初猜/最高accepted.128。完整报告与科学数组留scratch，notes仅标量/引用。
+
+## 2026-11-28 22:19 UTC — Astra-held10-7c4e33ee-20261128 — R103有限jet补偿及截断差频范围
+
+[R103](results/R103-finite-jet-angular-metric-transport-compensation.md)独立证明原G材料导数增加+2d·c−2ζ·Vnormal及exact-lift的h′/h公式，完整mean对G的角导数为0；原离散投影系数与重建场明确区分，j33平面98/100和height99可差频到scalar96。理想一致场传输/原radial-comp拆分已在R56和两条11-20 notes，直接引用、不重登记。固定ψ谱累计须另有convection或特征积分，单格局部项不冒全局原因；root与tail独立只读符号/source核，无新数值或全场证书。
