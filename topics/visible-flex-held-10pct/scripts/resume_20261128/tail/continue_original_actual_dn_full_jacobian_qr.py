@@ -12,7 +12,12 @@ released, and the bounded whole-RHS/BC execution receipts are checked.
 Its prefix RAM and dynamic disk gates retain every complete partial, CSR and
 postconstructor factor entry and the original warm solves. The separately
 prepared incremental factor branch is not selected. The prefix reserve does
-not claim to bound the original full native trial-write history. This is a
+not claim to bound the original full native trial-write history. A separately
+bound staged native provider measures each actual request's entire original
+binary inventory and every subsequent actual text write; its returned source
+and all request receipts are checked without re-evaluating a native stage.
+The kernel, stage partition, original wire and mathematical gates stay fixed.
+This is a
 separate execution identity from the prefactor-only and anonymous QR paths.
 Analytical delta
 and QR arithmetic are declared changes to
@@ -49,6 +54,7 @@ ORIGINAL_ENTRY_SHA256 = '7a1ce40d5141c08f4d76b2bc201f3113b04d02f12f60c06809a9053
 SCHEMA = 'original-lambda-one-native4-chord3-outer8-prefix-full-jacobian-qr-v1'
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import prefix_actual_dn_full_jacobian_qr_driver as qr_execution
+import native_request_write_budget as native_write_budget
 
 
 def digest(path):
@@ -231,6 +237,8 @@ def main():
         execution_resource_profile=qr_execution.RESOURCE_PROFILE,
         event_callback_complete_payload_retained=True,
         original_lifetime_and_bounded_phase_archive_selected=True,
+        native_execution_resource_profile=native_write_budget.SCHEMA,
+        original_native_staged_exact_writes_selected=True,
         complete_mapped_prefix_storage=True, old_anonymous_QR_execution_claimed=False,
         complete_prefix_partials_and_direct_CSR=True,
         postconstructor_factor_mapping=True, incremental_factor_storage_selected=False,
@@ -412,15 +420,21 @@ def main():
             native/'native_batch_factory.mjs', native/'parallel_native_batch.py',
             native/'frozen_flow_production.cpp', native/'frozen_flow.h']
         files.extend([ORIGINAL_ENTRY, *qr_execution.source_files()])
+        files.extend(Path(__file__).resolve().parent/name for name in (
+            'native_request_write_budget.py', 'native_request_write_budget.mjs',
+            'parallel_native_write_budget.py', 'prepare_native_request_write_budget.py',
+            'check_native_request_write_budget.py'))
         state['source_hashes'] = {str(path.resolve()):digest(path) for path in files}
         save()
-        invoke('prepare_actual_native4', [sys.executable, native/'prepare_recovered_native.py',
+        native_installer = Path(__file__).resolve().with_name('prepare_native_request_write_budget.py')
+        invoke('prepare_actual_native4_staged_exact_writes', [sys.executable, native_installer,
             '--source-topic', chord, '--dest', native_source, '--native-cli', executable,
             '--modes', M, '--spacing', spacing, '--quadrature', N,
             '--steps', steps, '--workers', WORKERS])
         manifest_path = native_source/'native-manifest.json'
         manifest = load(manifest_path)
         verify_references(manifest)
+        prepared_write_budget = native_write_budget.verify_prepared_manifest(manifest_path)
         expected_scope = dict(M=M,spacing=spacing,quadrature=N,steps=steps,
                               projectionFloor=.05,orientation=1,cuspAwareFlow=True)
         if (manifest['schema'] != 'n4-native-batch-adapter-v1'
@@ -431,6 +445,8 @@ def main():
             raise ValueError('The fresh actual-M native binding differs')
         state['native'] = dict(manifest=reference(manifest_path),
             executable=reference(executable), fixed_scope=expected_scope, workers=WORKERS,
+            staged_write_budget_schema=native_write_budget.SCHEMA,
+            prepared_staged_write_contract=prepared_write_budget,
             prefix_python_equivalence=equal_prefix_python(original_source,native_source))
         runtime = copy.deepcopy(baseline)
         runtime.update(chordMaxCorrections=3,traceFile=str(trace_path))
@@ -542,6 +558,11 @@ def main():
         execution_path=out/'prefix-execution.json'
         write(execution_path,execution)
         state['result']['prefix_execution']=reference(execution_path)
+        save()
+        native_receipts = native_write_budget.verify_complete_run_receipts(native_runs,manifest_path)
+        native_receipts_path = out/'native-write-budget-execution.json'
+        write(native_receipts_path,native_receipts)
+        state['result']['native_write_budget_execution'] = reference(native_receipts_path)
         save()
         for key in ('physical_profile','physical_tail_parameters','physical_tail_cut',
                     'angular_chart','gauge_q','warp_reference','modes','angular',

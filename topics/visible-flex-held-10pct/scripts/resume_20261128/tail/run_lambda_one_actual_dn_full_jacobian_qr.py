@@ -12,6 +12,9 @@ independent source kind. Its prefix reserve is not a bound on native trial
 history, and the separately prepared incremental factor path is not selected.
 The actual child explicitly selects the event/lifetime successor of that
 complete storage stack and checks its bounded scalar execution terminal.
+It also explicitly selects the separately bound staged-write original-native
+provider, whose source and complete actual request receipts remain distinct
+from the unchanged full-H/J/audit mathematical acceptance gates.
 """
 import os
 for _key in ('OPENBLAS_NUM_THREADS', 'OMP_NUM_THREADS', 'MKL_NUM_THREADS'):
@@ -33,6 +36,7 @@ SCRIPTS = HERE.parents[1]
 ENTRY = HERE/'continue_original_actual_dn_full_jacobian_qr.py'
 sys.path.insert(0, str(HERE))
 import prefix_actual_dn_full_jacobian_qr_driver as qr_execution
+import native_request_write_budget as native_write_budget
 
 
 def sha(path):
@@ -124,6 +128,7 @@ def resolve(repo, work, design_summary):
     return dict(schema='actual-lambda-one-full-jacobian-qr-source-resolution-v1',
         source=ref(__file__), design_summary=summary_ref, source_run=ref(run),
         selected_actual_DN_resource_profile=qr_execution.RESOURCE_PROFILE,
+        selected_native_write_resource_profile=native_write_budget.SCHEMA,
         source_design_resource_identity_not_relabelled=True,
         raw=ref(run.parent/record['raw_return']['file']),
         physical=ref(run.parent/'physical.npz'), source_port=ref(port_path),
@@ -152,6 +157,7 @@ def main():
     state = dict(schema='actual-lambda-one-full-jacobian-qr-frontier-execution-v1',
         source=ref(__file__), command=[sys.executable, *sys.argv],
         selected_actual_DN_resource_profile=qr_execution.RESOURCE_PROFILE,
+        selected_native_write_resource_profile=native_write_budget.SCHEMA,
         status='checking_actual_terminal_design', action=args.action,
         accepted_actual_dn=False, original_design_recomputed=False, complete_surface=False)
     summary_path = out/'summary.json'
@@ -172,7 +178,7 @@ def main():
         state.update(status='original_full_height_and_full_Jacobian_QR_outer_running',
             actual_child_argv=command, actual_child_source=ref(ENTRY),
             disk_free_before_actual_child_bytes=shutil.disk_usage(work).free,
-            resource_scope='The child preserves its complete current-mesh prefactor/warm-solve RAM and mapped-disk gates. This observed free disk is not a bound on the complete native trial history.')
+            resource_scope='The child preserves its complete current-mesh partial/CSR/factor/warm-solve gates and separately selects exact staged native request/text writes. This observed free disk and the prefix spare are not bounds on the entire future native trial history.')
         write(summary_path, state)
         begin = time.monotonic()
         with (out/'actual-dn.log').open('x') as stream:

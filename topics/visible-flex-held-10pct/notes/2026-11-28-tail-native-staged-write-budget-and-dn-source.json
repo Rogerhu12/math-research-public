@@ -1,0 +1,184 @@
+{
+  "schema": "original-native-staged-write-budget-and-full-J-DN-source-preparation-v1",
+  "recorded_utc": "2026-11-28T21:47:07.233494+00:00",
+  "status": "formal_byte_capacity_source_identity_and_actual_fresh_native_preparation_passed_no_native_request",
+  "sources": [
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/native_request_write_budget.py",
+      "sha256": "bfb6af9243b507630500f0a2feb166fb5c36a1149df73d168c2b5bc27a89eaac",
+      "bytes": 51959
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/native_request_write_budget.mjs",
+      "sha256": "0a40b9eef8c5ca60f5d330e1d3219336fa09073edba158437ab69a7efe795073",
+      "bytes": 8781
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/parallel_native_write_budget.py",
+      "sha256": "f3e69c5f8b6bc0e361dbc0415261ce3f7396eb51361e8ca5f1e49a73b70c34d6",
+      "bytes": 8013
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prepare_native_request_write_budget.py",
+      "sha256": "84242af6451f6bfb5981eecfafa27367b3c757e1cb85cdd867931090f868a511",
+      "bytes": 13999
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/check_native_request_write_budget.py",
+      "sha256": "fe4851bec4a3df07ef5b3c528b00e9d675f996d6575dc06c5703d6c2644e99c9",
+      "bytes": 6261
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prefix_actual_dn_full_jacobian_qr_driver.py",
+      "sha256": "8011d60a970ad80c11574e5d59fff5ede452829372263fc086986e7abd7f721b",
+      "bytes": 46170
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/continue_original_actual_dn_full_jacobian_qr.py",
+      "sha256": "e0d26ca8c9a169dcc3ade72f638bdd9eb1c5785f85db8c4bae7a6e8622faa55e",
+      "bytes": 36918
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/full_jacobian_qr_actual_coupled_prefix.py",
+      "sha256": "adcdbd17e9aa706562495f66dbeb643be66d778ce92cad535640022ac5ef1206",
+      "bytes": 22136
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/run_lambda_one_actual_dn_full_jacobian_qr.py",
+      "sha256": "9529ef1ef255f6209d077f89f79fe848cf220cc2f73cf0372a5655ea32671dd5",
+      "bytes": 11142
+    }
+  ],
+  "original_kernel": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_n4_tail/native_extended/frozen_flow_production.cpp",
+    "sha256": "e5a7d3b0a1021aae54fabcd3c5baae0558cab4246b4a10cfdeb31b6d275a8ddf"
+  },
+  "original_parallel": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_n4_tail/native_extended/parallel_native_batch.py",
+    "sha256": "9177a8499517695deebf00907c64bdc08adc5e5fd2229c8987a2a7ac8ef6bb42"
+  },
+  "new_native_schema": "original-native-request-staged-exact-write-budget-v1",
+  "coordinator_schema": "original-lambda-one-native4-chord3-outer8-prefix-full-jacobian-qr-v1",
+  "source_kind": "actual_lambda_one_full_jacobian_qr_chord_final_physical_height",
+  "prefix_execution_resource_profile": "original-event-lifetime-full-partials-direct-CSR-postconstructor-QR-v2",
+  "native_parameters": {
+    "actual_preparation_M": 24,
+    "spacing": 3,
+    "quadrature": 512,
+    "steps": 16,
+    "workers": 4,
+    "minimum_native_write_spare_bytes": 16777216
+  },
+  "formal_checks": {
+    "report": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/native-write-budget-20261128/checker-final.json",
+      "sha256": "1118909aa3c5d32831585d58520cafe54b54f6bb2a7e7d84b2a92df6a72b00e0"
+    },
+    "byte_length_cases": 360,
+    "exact_success_inventory_checks": 360,
+    "ordered_failure_combinations": 21900,
+    "actual_Node_integer_cases": 360,
+    "actual_Node_returncode": 0,
+    "invalid_ABI_cases_rejected": 5,
+    "seconds": 0.16348001299957104,
+    "scientific_input_generated": false,
+    "native_process_executed": false,
+    "current_byte_formula_and_request_writer_AST_identical_to_that_checked_source": true,
+    "case_or_coefficient_or_certificate_arrays_in_Git": false
+  },
+  "actual_preparation": {
+    "report": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/native-write-budget-20261128/preparation-receipt-v2-process.json",
+      "sha256": "59bce87e31b374b4594e8f43222ced60954915cb653d132e79a2ba7a8613bc76"
+    },
+    "returncode": 0,
+    "seconds": 0.7146129669999937,
+    "child_maxrss_kib": 38588,
+    "python_compile_count": 4,
+    "new_manifest": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/native-write-budget-20261128/prepared-native-source-receipt-v2/native-manifest.json",
+      "sha256": "9a4446da54188a223794e3fe5643333f7ece18ae98409c03872dbef031f76380"
+    },
+    "new_preparation_receipt": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/native-write-budget-20261128/prepared-native-source-receipt-v2/native-write-budget-preparation.json",
+      "sha256": "81470772b02f1e285e7f7bf334470e76aeabf0f883ce306c25471e2c4dfa2732"
+    },
+    "complete_source_and_original_plan_reconstruction_passed": true,
+    "old_real_manifest": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/native-tail24/native-manifest.json",
+      "sha256": "c1ddc4fee28a7d5c157a771a1276a0c57def8ab9483936725482ab191cfaed53"
+    },
+    "old_real_manifest_rejected": true,
+    "old_manifest_error": "An explicit freshly prepared staged-write native manifest is required"
+  },
+  "integration_checks": {
+    "report": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/native-write-budget-20261128/native-provider-integration-source-check.json",
+      "sha256": "ac4985385bae2fa895df6d115fe4924f4a3c631f91a2f23b2d225a564799f9e5"
+    },
+    "python_compile_count": 8,
+    "changed_CLI_help_returns": [
+      0,
+      0
+    ],
+    "reader_import_and_current_coordinator_SHA_passed": true,
+    "seconds": 0.8320577459999186,
+    "old_helpers_preserved": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/native-write-budget-20261128/native_request_write_budget_before_receipt_verifiers.py",
+      "sha256": "226a80c6da16564ba23d237b9d334b36731ffdd36ae624fac1cf4a00bb2a775b"
+    },
+    "full_native_receipts_positive": false
+  },
+  "current_original_native_process_executed": false,
+  "current_full_height_request_executed": false,
+  "current_actual_DN_executed": false,
+  "true_lambda_one_input_available": false,
+  "complete_original_H_J_audit_or_acceptance_gates_changed": false,
+  "complete_modes_states_rows_or_columns_removed": false,
+  "original_child_shard_retention_policy_changed": false,
+  "unknown_future_history_given_fixed_bound": false,
+  "shared_future_free_space_guaranteed": false,
+  "native_newton_or_C_plus_plus_kernel_changed": false,
+  "old_preparation_or_old_accepted_result_relabelled": false,
+  "complete_surface": false,
+  "finalized_utc": "2026-11-28T21:54:14.157260+00:00",
+  "final_source_preparation_after_complete_command_receipts": {
+    "report": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/native-write-budget-20261128/preparation-complete-command-receipts-process.json",
+      "sha256": "a6def781769d46958b617d882994607f4d5102062e86f0b80ea099437c818369"
+    },
+    "source": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/native_request_write_budget.py",
+      "sha256": "bfb6af9243b507630500f0a2feb166fb5c36a1149df73d168c2b5bc27a89eaac"
+    },
+    "returncode": 0,
+    "seconds": 0.7259507420021691,
+    "child_maxrss_kib": 38460,
+    "in_memory_compile_count": 8,
+    "new_manifest": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/native-write-budget-20261128/prepared-native-source-complete-command-receipts/native-manifest.json",
+      "sha256": "6c977e8fcdd3c0701c7fb36c650f9b04e3c5165ab54739573c300475507d35b4"
+    },
+    "new_preparation_receipt": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/native-write-budget-20261128/prepared-native-source-complete-command-receipts/native-write-budget-preparation.json",
+      "sha256": "de36a91ab08c878bdb6c81405eddd9221587120b441dfbb4a53d56d4b7b14bee"
+    },
+    "full_original_numerical_sources_and_plan_recovered": true,
+    "old_manifest_rejected": true,
+    "parent_child_command_and_full_input_length_reader_implemented": true,
+    "actual_native_request_executed": false,
+    "full_native_request_receipts_positive": false
+  },
+  "first_source_compile_correction": {
+    "report": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/native-write-budget-20261128/command-receipt-initial-source-compile-failure.json",
+      "sha256": "128804eb62174284f56a0bfd2c128516a077bfcdffe799146d47ce427e23c567"
+    },
+    "actual_returncode": 1,
+    "phase": "source compile before any installer child",
+    "error": "unclosed expected_command list",
+    "fixed_before_final_returncode_zero": true,
+    "native_or_field_executed": false,
+    "mathematical_failure": false
+  }
+}

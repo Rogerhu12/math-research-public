@@ -13,6 +13,9 @@ continuous geometric certificate is produced by this read-only adapter.
 The selected successor also binds the actual event/lifetime resource profile
 and its complete bounded scalar execution terminal, without upgrading it to
 proof that a future full native history will fit on shared disk.
+This successor explicitly requires the original native provider with staged
+exact write gates and its real complete source/request receipts. They are a
+storage execution contract; all original H/J/audit acceptance remains below.
 """
 import gzip
 import json
@@ -29,10 +32,11 @@ TAIL = HERE.parent/'tail'
 sys.path.insert(0, str(TAIL))
 from actual_cartesian_prefix import ActualR53CartesianPrefix, SCRIPTS, module, sha
 CHORD_ENTRY = HERE/'continue_original_actual_dn_full_jacobian_qr.py'
-CHORD_SHA = 'e736a8388b2becae9f048078991045e7586bad5e6f0d6100de3c7e3ab2cb711d'
+CHORD_SHA = 'e0d26ca8c9a169dcc3ade72f638bdd9eb1c5785f85db8c4bae7a6e8622faa55e'
 REVIEWED_READER = HERE.parent/'analytic/chord_actual_coupled_prefix.py'
 REVIEWED_READER_SHA256 = '5c1e816af142b8d2f5cc8cba43d840c5bc352a032a9be212e9581f753efd625a'
 import prefix_actual_dn_full_jacobian_qr_driver as qr_execution
+import native_request_write_budget as native_write_budget
 from verified_tail_response_memo import PACKET_SOURCE_NAMES, checked, ref
 SCHEMA = 'original-lambda-one-native4-chord3-outer8-prefix-full-jacobian-qr-v1'
 SOURCE_KIND = 'actual_lambda_one_full_jacobian_qr_chord_final_physical_height'
@@ -58,6 +62,8 @@ def accepted_coupled(source_run, coupling_summary):
             or summary.get('execution_resource_profile') != qr_execution.RESOURCE_PROFILE
             or summary.get('event_callback_complete_payload_retained') is not True
             or summary.get('original_lifetime_and_bounded_phase_archive_selected') is not True
+            or summary.get('native_execution_resource_profile') != native_write_budget.SCHEMA
+            or summary.get('original_native_staged_exact_writes_selected') is not True
             or summary.get('complete_mapped_prefix_storage') is not True
             or summary.get('complete_prefix_partials_and_direct_CSR') is not True
             or summary.get('postconstructor_factor_mapping') is not True
@@ -129,6 +135,15 @@ def accepted_coupled(source_run, coupling_summary):
     native_ref = summary['native']['manifest']
     native = load(checked(native_ref))
     original.verify_references(native)
+    prepared_native = native_write_budget.verify_prepared_manifest(checked(native_ref))
+    if (summary['native'].get('staged_write_budget_schema') != native_write_budget.SCHEMA
+            or summary['native'].get('prepared_staged_write_contract') != prepared_native):
+        raise ValueError('The returned native source lost its explicit staged-write preparation')
+    native_execution_ref = summary['result']['native_write_budget_execution']
+    native_execution = load(checked(native_execution_ref))
+    if native_execution != native_write_budget.verify_complete_run_receipts(
+            coupling_summary.parent/'native-runs',checked(native_ref)):
+        raise ValueError('The complete original native request/write receipts differ')
     if (native['execution_provider']['workers'] != 4
             or native['fixed_scope'] != summary['native']['fixed_scope']
             or native['native_files']['executable'] != summary['native']['executable']):
@@ -291,6 +306,9 @@ def accepted_coupled(source_run, coupling_summary):
         complete_CSR_before_QR_and_all_factors_mapped=True,
         execution_resource_profile=qr_execution.RESOURCE_PROFILE,
         original_event_lifetime_and_bounded_phase_receipts_checked=True,
+        native_execution_resource_profile=native_write_budget.SCHEMA,
+        complete_original_native_write_receipts=native_execution_ref,
+        native_math_or_H_J_audit_gates_changed=False,
         original_7a_coordination=summary['original_coordination_source'],
         reviewed_original_reader=ref(REVIEWED_READER),
         actual_complete_QR_execution=execution['provenance'],

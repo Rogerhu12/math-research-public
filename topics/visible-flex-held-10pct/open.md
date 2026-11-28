@@ -24,6 +24,8 @@
 
 ## 2. 完整非线性尾及共同接缝
 
+[完整native逐写预算](notes/2026-11-28-tail-native-staged-write-budget-and-dn-source.md)已保全原kernel/全wire/J/全部日志，动态核每次实际完整父子binary和text写入，source/实际request消费者已接full-J DN；纯长度与fresh源码准备真过，未有真实请求正向/新λ1。不要用prefix固定余量或旧M24参数冒所有未来native历史预算。
+
 [原低模真实末态](notes/2026-11-28-tail-low-modes-actual-terminal.md)已达λ.002来源的M8 full-H；sample metric2.9133693236e−8、residual1.8949786217e−9，不含来源剩余16模。M8full→M16首请求收到失败包，具体字符串未知。新路线在较低幅度逐步升模或更细模式阶梯；最终必须原M24或最终λ1源的全部H，保原audit/完整J/native4/chord3及8outer。失败包checkpoint不作接受场。
 
 本次新879点源的[完整M24/N512/f=1原响应已返](notes/2026-11-28-tail-actual-complete-fullH.md)：1152段/55344未知、freshJ及1776项heightJ/audit齐，residual3.65238e−10。原audit normalizedFullDefect1.96429e−5如实保留，不能替代连续证书。[完整1152段有限定义](notes/2026-11-28-tail-actual-complete-geometry-bundle.md)已实际返回，18460 quintic spans和共享两jet/原global mean全核；原全尾实际终态已遍全部18460 spans和深collar：[R90](results/R90-complete-closed-all-phase-metric.md)已将原17644通过 spans 与816同场Taylor补证合成完整连续metric，全部相位严格<1e−6；Kmax10.017503096，deep/完整投影单射/共享两jet已付。原内部K<10的stage82 false保留。原8outer及整闭图仍欠，不把有限定义当完成。

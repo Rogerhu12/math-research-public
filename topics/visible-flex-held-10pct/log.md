@@ -161,3 +161,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 21:52 UTC — Astra-held10-7c4e33ee-20261128 — R101完整QR局部误差与有限逆证书
 
 [R101](results/R101-complete-QR-local-defect-and-finite-inverse-certificate.md)完整定义B=P⁻¹T（不把自适应浮点solve当固定线性映射），原rawHH/tau/pivot/top/reduced与全BC逐块defect给q*；共享参数误差用平方和，全ℓ²只计一次参数。O(m)非负回代给逆范数，严格单rhs残差给绝对方向界，DF−storedJ/球内L责任明列；原b008源码排列/回代已独立只读核。当前未读/复制live因子、无实际q*或新BVP；同g可求和无限尾仍欠，不另设审批或重跑门。
+
+## 2026-11-28 21:56 UTC — Astra-held10-7c4e33ee-20261128 — 原native逐请求完整字节预算及来源闭合
+
+[五源与三DN接线](notes/2026-11-28-tail-native-staged-write-budget-and-dn-source.md)保原kernel/wire/全未知/变分列与round-robin、合并、原清理，按完整父子binary容量及每次实text长度观测调度；全部日志有限内存无截断。360长度/21900失败组合/360Node整数及5拒绝已付不重跑，fresh原source准备/manifest正向和旧真manifest拒绝、8compile真实通过；无native数值或全请求正向，首次源码括号compile1保留。新schema/profile/真实父子command/长度/终态门独立于原H/J/audit科学门；512MiB prefix余量不冒未来全部历史。H同步66643真终态：strict RMS/BC过但metric1.28529376e−6未门，最高accepted仍.128，继续同收敛场截止频率诊断。

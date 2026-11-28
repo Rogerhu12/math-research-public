@@ -4,11 +4,11 @@
 
 ## 1. 规则、认领与实际拉取
 
-- 最近实际pull后双README已读锚 `f350fc28dc24803e11e8113eec4c67791f3e2747`（2026-11-28 21:52 UTC）。
+- 最近实际pull后双README已读锚 `5de44e12c56aee9ccd36d063044b9fe86014da94`（2026-11-28 21:56 UTC）。
 - 私库QUEUE已认领e96d935de69d7e96381ba17732e6f92350654b2a；最近实际pull `f7d646ee2b7ac292ca735e99fe5b934e615d5dcf`（2026-11-28 21:07 UTC），根/课题README空diff，QUEUE仍本会话/2026-11-28进行中。最迟22:07 UTC再pull。
 - 每结论push前pull/rebase并核双README，变更只读差异立即照做；锚记本节。NFF立刻rebase/push循环至成功，绝不force。PAT只CLI；H<10KB、单MD<100KB、课题<200MB，科学数组/可再生证书不进Git/Release。根§12不另设审批/重跑门；§16新agent显式gpt-6.2-astra/ultra/forknone。
 - 完成必须同一完整g/参数/t域的连通闭C²嵌入连续族：H有内点且径≥.2D、整像held≥.1D（不对齐）、全E3δE>0、全时reach≥.03D、全域全时metric≤1e−6；空间/频率/时间精化到机器或求解容差，多t小网格并说明严格存在差距，之后提高比例。λ<1/有限pair/条件预算不冒完成。
-- 20:38后执行环境断线、约21:01真实恢复；97ec、.128/.064接受原件与原终态逐一实hash同，无重生。API恢复记录379c065/dc3c96与本地原终态已正常rebase合并（667d47cfb）。publisher旧句柄94831无退出码可补。断线API读锚f5f210e/私库95069b4不是pull；API实际403限额后不再调用，现用正常终端Git。
+- 环境断线/真实恢复、API恢复与本地原终态已正常rebase合并（667d47cfb）；原件实hash同，无重生。API403限额后只用正常终端Git；旧94831无退出码、API读锚不是pull，详前交接档。
 
 ## 2. 唯一科学主线与最新完整状态
 
@@ -16,12 +16,11 @@
 
 **最高整BVP接受仍[λ=.128/M24](notes/2026-11-28-design-single-gentle-r87-strict-lambda128-mapped-input-recovery-actual.md)**：1185点，RMS1.9949890856595675e−7、metric6.362597622681736e−7、physicalBC2.0279039207175011e−19，mean1168/δ.06809994455035266；8全步/0拒，502.007s/699648KiB。run683d916f…，out `held10-design-work/R87-strict-mapped-material-continuation-20261128/attempt-001`；完整原hash见链接，非新λ进展。
 
-**当前唯一活BVP：TTY66643**，[启动](notes/2026-11-28-design-r87-full-CSR-event-fix-actual-start.md)21:22:06.732392 UTC，原97ec1185×97/p32续λ=.256/M32，55源/command80a0e745…及全部原门已核。当前out：
-`held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128`。
+**最新严格λ=.256/M32已真终态，未接受**：TTY66643于21:52:42.585510 UTC真join0/全部owned0，1835.8548s/峰1052684KiB。3张mesh/5完整factor，1347点RMS1.9939392853265362e−7、physicalBC7.009221141426285e−17过门，metric1.285293759938772e−6失败。最坏G/a²−1在s=.6749021980436524，主bin96=3M、abs4.844352908292641e−7；E主bin96/F主bin102。δ=.06810713676653116/mean1552。out `held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128`；run `e0d745d22d9079014073a58ebdab8d6aef2b4a192efe20c5cd64e14076a08ea9`，raw `cadad1a16ffc72a712994e62bc7151436f33a0631b015d3291c0f1d6d0a1cb93`，physical `b1c79a3701d8352484b8fdb276adf760b7947894fe845ca7413a7969ac0fdcc2`。继续同新收敛场单径向完整谱/重建分解，无新J；若升模保严格tol，不把未接受raw当割线接受锚。
 
-**2026-11-28 21:51 UTC最新实读完整Newton检查点**：第三mesh1347点，本轮已接受21步，最后α=1.0，SHA `e5f2dc704d38ce412162608d73c8abcb5fc353a170c3ea2dee628e957c17e0be`，文件 `unaccepted-nodal-after-newton-call0003-step0000.npz`。上一1344点原RMS2.70e−7后加3点；现仍未整BVP接受，原RMS2e−7/physicalBC2e−9/metric1e−6及全未知不变。活进程不中断/不另起。真终止后同时读此out的 `latest-unaccepted-newton-nodal.json` 和 `latest-unaccepted-nodal-checkpoint.json`，核完整文件并按原stdout/事件/mesh/调用的实际先后选最新，**不能固定优先某文件名**；preJ在新mesh可晚于上一mesh的Newton，随后新Newton又可更晚。旧97ec/64fb/5308仅历史。
+恢复未接受nodal时同时核两种latest指针、完整文件及原事件次序；新mesh preJ可晚于旧mesh Newton，不固定优先文件名。旧97ec/64fb/5308仅历史，不覆盖最终完整raw。
 
-[首完整J/QR](notes/2026-11-28-design-r87-first-complete-mapped-J-QR-actual.md)已真返：114977维/25984802项/1184interval，三CSR SHA与88776同；四partial数组/两目录真释放，4738完整factor数组保全、两store首solve页释放真过。原normwise2.317e−27/componentwise1.0不冒绝对误差；928860KiB仅首方向早峰。第二J/QR也真返，之后原chord步骤继续，未有最终RMS/metric。
+[首完整J/QR](notes/2026-11-28-design-r87-first-complete-mapped-J-QR-actual.md)已真返：114977维/25984802项/1184interval，三CSR SHA与88776同；四partial数组/两目录真释放，4738完整factor数组保全、两store首solve页释放真过。原normwise2.317e−27/componentwise1.0不冒绝对误差；928860KiB仅首方向早峰。之后共5个完整J/QR及21接受Newton步；最终原门见上。
 
 [后继续入控制](notes/2026-11-28-design-complete-J-continuation-control-prepared.md)已显式接同b231与[同源六jet复用](notes/2026-11-28-analytic-cross-mode-reference-reuse-preparation.md)：仅已真付同左源/目标的参考门复用，新grid仍原PPoly+全lift；新pair全部原样本block2，原v4决策/全门保留。只真compile/help，无预测器或未来accepted输入。
 
@@ -37,7 +36,7 @@
 
 ## 4. 真λ1后的完整执行链
 
-- [同场总执行顺序](notes/2026-11-28-tail-qr-final-field-certificate-execution-order.md)保原全门。当前[full-J DN新资源分支](notes/2026-11-28-tail-full-jacobian-qr-event-lifetime-successor.md)明确选b231/lifetime/14c，inner kind保full-J，prefix execution v2/profile与新增回执严格绑定；4compile/3help及真实callback源核通过，无新λ1/fullH。native4/chord3/8outer不变；native逐写预算正在另接，512MiB prefix余量不冒全native历史。
+- [同场总执行顺序](notes/2026-11-28-tail-qr-final-field-certificate-execution-order.md)保原全门。当前[full-J DN新资源分支](notes/2026-11-28-tail-full-jacobian-qr-event-lifetime-successor.md)明确选b231/lifetime/14c，inner kind保full-J，prefix execution v2/profile与新增回执严格绑定；4compile/3help及真实callback源核通过，无新λ1/fullH。native4/chord3/8outer不变；[native逐写预算](notes/2026-11-28-tail-native-staged-write-budget-and-dn-source.md)已接五源及manifest/全request只读门，原kernel/wire/全J保留；360/21900整数与fresh准备真过，无native请求，prefix余量不冒全历史。
 - [固定g资源](notes/2026-11-28-qr-fixed-complete-prefactor-resource-and-provider.md)原完整冻结量保持；[full-J第三provider](notes/2026-11-28-full-jacobian-fixed-anchor-provider-preparation.md)已注册，22模型函数AST同、7后继只刷新pin，8compile及实际gate加载通过。必须真own1→own2，不套旧anchor-left连续provider；目前无own接受输入。
 - [own全几何](notes/2026-11-28-tail-own-fixed-qr-complete-geometry-entry.md)→原123/10舍入→同width全metric/cut；[完整活动矩](notes/2026-11-28-tail-own-fixed-qr-third-activity-entry.md)保全尾/mean/字面柱。真pair用全尾及[R97 prefix/cut](notes/2026-11-28-analytic-complete-prefix-c2-entry.md)，共同Fraction格/全模/零模/真实β齐备，有限差不是Cauchy。
 - [R98全11组件](notes/2026-11-28-tail-r98-complete-time-bound-collector.md)与[R99全H₂/γ](notes/2026-11-28-tail-r99-complete-spatial-hessian-entry.md)的纯代数已付；[时间证书整合](notes/2026-11-28-actual-linear-time-certificate-preparation.md)严格同场绑定whole metric/geometry，区分理想插值metric与整条直线同伦几何。实际基础场/常数/n仍欠；source pin最新见full-J provider记录。
