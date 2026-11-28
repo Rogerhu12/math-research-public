@@ -1,0 +1,13 @@
+{
+  "schema": "isp-topic-metadata-only-storage-check-v1",
+  "utc": "2026-11-28 20:28:33 UTC",
+  "mainCommit": "1366d7c2e8f911bd34f4a60f4486d5608957fefd",
+  "tree": "5ece5c9745f19201547629dbdfbb8e391c929b47",
+  "truncated": false,
+  "totalEntries": 11348,
+  "blobCount": 11203,
+  "totalBlobBytes": 141285118,
+  "markdownAtLeast100000": [],
+  "metadataOnly": true,
+  "nextCheckDueUTC": "2026-11-28 21:28 UTC"
+}

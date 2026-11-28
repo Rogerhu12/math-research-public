@@ -38,6 +38,8 @@
 
 ## 新增结论
 
+- [R150/W b0：整个Ast正阶排除与Ast、κ整单位](results/R150-appendix-unit211-W-b0-entire-Astar-positive-exclusion-and-1009-integral-unit.md)：含精确Ast0的全约化后，f82e唯一0.078420836秒从完整q2/R6/N5构造14/20/14次三标量、全三原返1；付Ast及κ单位，全部T/D零保，未提前付µ整。
+
 - [R150/Phi第二头：真E1/N1同t范数与新非零五原权支持](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-true-E1-N1-same-t-norm-nonzero-original-weight-support.md)：5d1真9.98456543秒返回RN两原身份及五固定基倍，普遍adj给Gwt∈五原理想；整矩阵点det880证非零，度界253/137/总262，完整G0及与F共同曲线保。
 
 - [R150/W b0：整个Phi正阶的完整原纸面排除及Phi、k+4、T0整单位](results/R150-appendix-unit211-W-b0-entire-Phi-positive-exclusion-and-1009-integral-unit.md)：完整Phi N5一次正则化；有限µ三支逐同点q/R矛盾，唯一µ极点三原一阶迫27x/2非零，涵盖全部深层，无新执行；不外推原exactPhi0非开图。
