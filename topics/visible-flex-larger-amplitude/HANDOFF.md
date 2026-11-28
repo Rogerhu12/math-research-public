@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root已恢复部分稀疏克隆；2026-11-28 23:01:27 UTC真实pull/rebase至`ec2422fc91d4a50ee7499e390540bc75c18bf7a5`，双README blob均未变，终端git推送。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，至少每小时真pull、变动仅读diff即遵守；runner实际记录如下。§16差异已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-28 23:04:53 UTC启动本次终端同步；最后真实pull/rebase至`40a44a9efaad0cf893751aeb091f8e776ecbc476`，双README blob均未变，终端git推送。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，至少每小时真pull、变动仅读diff即遵守；runner实际记录如下。§16差异已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -18,7 +18,7 @@ root已恢复部分稀疏克隆；2026-11-28 23:01:27 UTC真实pull/rebase至`ec
 - R799：同R796 g全λ真实整周期10⁻¹⁹曲条，位置/frame闭合；裸W与对称限定障碍、裸场>.16混合误差不冒优化下界。整roll/全球待付，见[完整证明](results/R799-spindle-cap-periodic-isometric-continuation-and-forced-height.md)。
 - R801：[完整证明](results/R801-positive-curvature-grip-obstruction-and-thick-torus-with-negative-grip.md)严格排除旧正K开握经解析传播后所有精确C²大幅伙伴；另一个负K开握厚管guide全reach>.07、held>.509、两Gram准确，剩余g_ss仍欠。不扩反证到新输入或1e−6数值场。
 - R803/61：[完整原任务](notes/2026-11-28-R803-run61-complete-wide-track-torus.md)新固定宽凹口负握g，参考全reach≥.09、held>.465、握>.446、商距>.219，两Gram准确，纵向仍欠；9科学输入、三族18原stage和各69相/7整网全部保；实际run46199049676/1、PID3038正在运行，§15只刊整输出身份/必要结论。
-- 后续正向：R804原宏观x柱帽已发现真实材料弦及平板母线障碍，旧65不执行，另换解析负曲率截面；R805非中心三维端线须解完整双端PDE。各自新g和欠项不可混同。
+- 后续正向：R804原宏观x柱帽已发现真实材料弦及平板母线障碍，旧65不执行，另换解析负曲率截面；R805/66同R803 g的非中心半转三维端线与[十输入/三族18阶段和各69相7整网](notes/2026-11-28-R805-run66-complete-halfturn-darboux.md)完整公开，仍须解全双端PDE。各自g和欠项不可混同。
 
 ## 原运行的真实责任
 

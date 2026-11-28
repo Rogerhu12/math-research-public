@@ -111,7 +111,7 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 - R799：同R796 g全λ真实整周期10⁻¹⁹曲条，位置/frame闭合；裸W与对称限定障碍、裸场>.16混合误差不冒优化下界。整roll/全球待付，见[完整证明](results/R799-spindle-cap-periodic-isometric-continuation-and-forced-height.md)。
 - R801：[完整证明](results/R801-positive-curvature-grip-obstruction-and-thick-torus-with-negative-grip.md)严格排除旧正K开握经解析传播后所有精确C²大幅伙伴；另一个负K开握厚管guide全reach>.07、held>.509、两Gram准确，剩余g_ss仍欠。不扩反证到新输入或1e−6数值场。
 - R803/61：[完整原任务](notes/2026-11-28-R803-run61-complete-wide-track-torus.md)新固定宽凹口负握g，参考全reach≥.09、held>.465、握>.446、商距>.219，两Gram准确，纵向仍欠；9科学输入、三族18原stage和各69相/7整网全部保；实际run46199049676/1、PID3038正在运行，§15只刊整输出身份/必要结论。
-- 后续正向：R804原宏观x柱帽已发现真实材料弦及平板母线障碍，旧65不执行，另换解析负曲率截面；R805非中心三维端线须解完整双端PDE。各自新g和欠项不可混同。
+- 后续正向：R804原宏观x柱帽已发现真实材料弦及平板母线障碍，旧65不执行，另换解析负曲率截面；R805/66同R803 g的非中心半转三维端线与[十输入/三族18阶段和各69相7整网](notes/2026-11-28-R805-run66-complete-halfturn-darboux.md)完整公开，仍须解全双端PDE。各自g和欠项不可混同。
 
 ## 原运行的真实责任
 

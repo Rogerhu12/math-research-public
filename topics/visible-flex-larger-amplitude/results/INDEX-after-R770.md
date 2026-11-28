@@ -130,3 +130,7 @@
 ## R797 / 60：同g双负圆口与两个整周期退化领口
 
 [完整54168B证明](R797-two-concave-ports-and-whole-periodic-weakly-hyperbolic-terminal-collars.md)排原指定宽帽的正K接合，给新的两整帽/真唇及全周期弱双曲领口，实际共同空间宽与参数C²时间控制明确。全部领口/帽法球.14不替整肩和宏观全壳。[四原族/43输入/60完整报告](../notes/2026-11-28-R797-run60-full-dual-negative-ports.md)保各层13相与原三类求解预算，§15仅刊原整件身份/必要有限结论。
+
+## R805 / 66：真实半转holonomy与三个完整Darboux族
+
+[完整证明](R805-halfturn-holonomy-and-closed-nonplanar-heads.md)给同R803 g的非中心空间两端、同一轴半转闭合与准确两jet；旧η=.025厚度失败而未运行，η=.0003两端真实主曲率<14.74；晚相>.198导数修正费排除冒用微小C²预算。[完整十科学源及18stage/三个69相7整网](../notes/2026-11-28-R805-run66-complete-halfturn-darboux.md)保全真实场/连接/Gauss–Codazzi/三Gram与原优化预算。全闭等距/厚度待付。
