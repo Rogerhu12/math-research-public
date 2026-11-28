@@ -235,3 +235,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 23:19 UTC — Astra-held10-7c4e33ee-20261128 — 完整native内存来源的独立真实准备
 
 [1502源准备](notes/2026-11-28-tail-complete-native-memory-source-preparation.md)真exit0，M40/N512/steps16/native4，原74文件除准确worker/cache可逆改动外逐字同，新加两策略模块；原staged installer/manifest/所有数值正文保持。新sidecar绑定实际typed helper、已付packed cache与完整序列化后的states/height last，4Node/3Python及两个source verifier真实通过；没有运行worker/native/fullJ/audit。root已全文只读3新源，analytic独立核无阻断；真实M40生产与旧parent过渡仍未付，不重跑已有fixture。
+
+## 2026-11-28 23:21 UTC — Astra-held10-7c4e33ee-20261128 — λ1完整DN显式内存来源与准确port配置接线
+
+[第4memory来源](notes/2026-11-28-tail-native-memory-lambda-one-entry-preparation.md)独立schema/kind，原完整physical/H/J/audit块逐字同，legacy环境后明确覆盖typed/native-memory来源，完整prefix返回后再核真实native/worker/linear回执。实际3compile/2help/import和已有M40 port配置引用解析0/.640s，非λ1或模型；root已读3源完整diff。后续第5实际source-only暴露8011 observer来源列表路径缺口，正以独立外层准确映射修复；不从本条轻量检查推全链运行通过。

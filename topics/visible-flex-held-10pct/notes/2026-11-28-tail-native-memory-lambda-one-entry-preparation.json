@@ -1,0 +1,111 @@
+{
+  "kind": "explicit_native_memory_complete_prefix_QR_DN_entry_preparation",
+  "status": "source_only_CLI_and_actual_port_config_checks_returned",
+  "schema": "original-lambda-one-native4-chord3-outer8-prefix-full-jacobian-qr-native-memory-v1",
+  "source_kind": "actual_lambda_one_full_jacobian_qr_native_memory_final_physical_height",
+  "source_refs": [
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/continue_original_actual_dn_memory_qr.py",
+      "sha256": "4efde22b8b9f95caeacfb81806870e4ab27a73f8c2cd4f181cf26a5ea52b0f33"
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/memory_qr_actual_coupled_prefix.py",
+      "sha256": "49c6f0a98bc06d9b43bb97714424990f9d808f42490275c8da9c134d4e86cf05"
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/run_lambda_one_actual_dn_memory_qr.py",
+      "sha256": "490f33b1219bc2f3757db9ebee20028d299c7f1d0e8224ea1a8649517ad61228"
+    }
+  ],
+  "unchanged_prefix_execution": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prefix_actual_dn_full_jacobian_qr_driver.py",
+    "sha256": "8011d60a970ad80c11574e5d59fff5ede452829372263fc086986e7abd7f721b"
+  },
+  "native_memory_provider": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/native_complete_memory.py",
+    "sha256": "bcc23f6d18f55a7410fb098fd5085b7fed503cc79cd897bb5daebba1940befb6"
+  },
+  "actual_source_check_report": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/native-memory-DN-entry-source-checks-20261128.json",
+    "sha256": "a25588634d1af00f147451a97fe048932eecb00ece9f58f9c855167db53a2dc1"
+  },
+  "compile_count": 3,
+  "help_returncodes": [
+    0,
+    0
+  ],
+  "actual_seconds": 0.6399420090019703,
+  "child_maxrss_KiB": 14336,
+  "own_maxrss_KiB": 60728,
+  "actual_baseline_resolution": {
+    "selection": "actual_bound_port_execution_config_reference",
+    "baseline": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-complete-lift-20261128/tail-settings.json",
+      "sha256": "bfc7b918672051618d7b27d6bd69713f08a3af696994e3a09de4b97407e772cc"
+    },
+    "actual_port": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-M40-bounded-point-cache-port-20261128-a/linear-port.json",
+      "sha256": "cae40ae811e5b50276435f88436a1d0a58fb0c5c38638a281634ba86fd41597f"
+    },
+    "actual_port_execution": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-M40-bounded-point-cache-port-20261128-a/execution.json",
+      "sha256": "f7f754e249726d0060516a27282d6a5cd666f823b75a5db9fced46beed972e7e"
+    },
+    "exact_port_config_SHA_checked": true,
+    "physics_or_tail_solve_executed": false
+  },
+  "exact_original_scientific_blocks": [
+    {
+      "original": {
+        "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/continue_original_actual_dn_full_jacobian_qr.py",
+        "sha256": "e0d26ca8c9a169dcc3ade72f638bdd9eb1c5785f85db8c4bae7a6e8622faa55e"
+      },
+      "actual": {
+        "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/continue_original_actual_dn_memory_qr.py",
+        "sha256": "4efde22b8b9f95caeacfb81806870e4ab27a73f8c2cd4f181cf26a5ea52b0f33"
+      },
+      "start_anchor": "baseline = load(baseline_path)",
+      "end_anchor": "# Reuse only this bootstrap",
+      "complete_block_bytes": 1568,
+      "complete_block_sha256": "e9e9de9f24078c599b61e823e5af4ad062e06e77abce499c782e5f8a57bcfc3b",
+      "bytes_equal": true
+    },
+    {
+      "original": {
+        "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/continue_original_actual_dn_full_jacobian_qr.py",
+        "sha256": "e0d26ca8c9a169dcc3ade72f638bdd9eb1c5785f85db8c4bae7a6e8622faa55e"
+      },
+      "actual": {
+        "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/continue_original_actual_dn_memory_qr.py",
+        "sha256": "4efde22b8b9f95caeacfb81806870e4ab27a73f8c2cd4f181cf26a5ea52b0f33"
+      },
+      "start_anchor": "audit=result.get('prefix_audit') or {}",
+      "end_anchor": "state['result']['accepted']=original_gate",
+      "complete_block_bytes": 2565,
+      "complete_block_sha256": "7c60c72cdba4d1e00630ed66cf773a673a439875ab4a643c940468904603c3ea",
+      "bytes_equal": true
+    },
+    {
+      "original": {
+        "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/full_jacobian_qr_actual_coupled_prefix.py",
+        "sha256": "adcdbd17e9aa706562495f66dbeb643be66d778ce92cad535640022ac5ef1206"
+      },
+      "actual": {
+        "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/memory_qr_actual_coupled_prefix.py",
+        "sha256": "49c6f0a98bc06d9b43bb97714424990f9d808f42490275c8da9c134d4e86cf05"
+      },
+      "start_anchor": "from continue_material_true_tail import actual_gate",
+      "end_anchor": "provenance = dict(adapter=ref(__file__)",
+      "complete_block_bytes": 9492,
+      "complete_block_sha256": "f7d936f50ddc13a2ec70a2655399d5a9e2301f08100f65b60bddf0d0f812a67e",
+      "bytes_equal": true
+    }
+  ],
+  "actual_lambda_one_resolved": false,
+  "full_lambda_one_gate_executed": false,
+  "production_worker_or_native_or_BVP_executed": false,
+  "new_full_H_or_J_or_audit": false,
+  "own_fixed_consumer_branch_already_implemented": false,
+  "original_physical_g_relabelled": false,
+  "prefix_integral64_successor_selected": false
+}

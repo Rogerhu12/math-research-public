@@ -40,6 +40,8 @@
 
 ## 2. 完整非线性尾及共同接缝
 
+[memory DN第4来源准备](notes/2026-11-28-tail-native-memory-lambda-one-entry-preparation.md)3compile/2help/reader import及真实port准确config解析过，尚无λ1 resolve或全链执行。新第5正接eef64；source_files只读实用暴露冻结8011将observer路径误列design而实际在resume_m3，28182在source-only汇总真失败，无数值；须由第5显式元数据映射修复并记录，旧第4不冒已可执行。
+
 [完整native新资源来源实际准备](notes/2026-11-28-tail-complete-native-memory-source-preparation.md)已付74→76全input、原staged manifest不改、独立sidecar及真实语法检查；所有原chord/Newton/freshJ/heightJ/audit保全，序列化后仅保下一请求所用states/height。新DN与own必须显式环境/完整来源接线并等正常worker终态核实真实request，尚无新native生产执行。
 
 [完整typed COO实际小问题](notes/2026-11-28-tail-complete-typed-coo-actual-small-check.md)已付：原全部516插入/493非零CSC逐位同，correction和全部4列tangent及两轮长双精修正返回同；原componentwise=1.0照录，不能当绝对逆界。M40生产及原full-H/J/audit/8outer仍须真执行，原fixture不重跑。
