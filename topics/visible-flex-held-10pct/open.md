@@ -93,3 +93,5 @@
 [full-J own固定g来源已显式接入](notes/2026-11-28-full-jacobian-fixed-anchor-provider-preparation.md)，全来源pin同步、函数/公式未改。仍须新来源真正完成λ1及全DN后实际own1→own2；本注册和实际加载不支付任何新接受场，旧anchor-left比较分支不可拿新来源冒用。
 
 [R100备用窗口](results/R100-symmetric-beta-window-same-held-budget.md)的真积分核心命题已证；当前不切换r4/97ec。若实际收敛证据要求换核心，r6/r8须新来源/全部参数jets/有限GL误差和原BVP/DN/完整几何/同g精化，不能从更高渐近谱幂推有限M误差改善，也不能把β改变称作旧场加密。
+
+[88776完整装配实际终态](notes/2026-11-28-design-r87-complete-J-lifetime-callback-actual-terminal.md)已付真实全部偏导及CSR但未外层J/QR；退出0因portable捕获metadata TypeError，不是求解成功。原异常路径删了CSR，不能假称可复用；新66643仅修event形式参数、同97ec/所有门真实启动，继续等待实际方向及全部科学验收。

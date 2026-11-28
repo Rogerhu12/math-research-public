@@ -6,7 +6,7 @@
 
 ## 1. 已读规则与真实拉取
 
-- 最近实际pull后双README已读锚 `32ba4a20464dea5eb413b25eca4cbec8de9968c3`（2026-11-28 21:21 UTC）。
+- 最近实际pull后双README已读锚 `e321f6b7c95cb2fee992a65cdc41a9da9edb65b3`（2026-11-28 21:22 UTC）。
 - 私库QUEUE认领e96d935de69d7e96381ba17732e6f92350654b2a；恢复后实际pull `f7d646ee2b7ac292ca735e99fe5b934e615d5dcf`（2026-11-28 21:07 UTC），相对436516b6ca双README空diff；QUEUE仍本会话/2026-11-28进行中。最迟22:07 UTC再pull。
 - 断线期间API读锚f5f210e6133aa75c8df7a5f55718dd5575841a9a/私库95069b41；仅API检查不冒pull，详原恢复记录。现终端Git恢复，API已报限额不再调用。
 - 每结论push前pull/rebase并核双README差异；有变只读差异立即照做，锚记本节。NFF立即循环rebase/push至成功，不force。根§12不另设审批/复核门，§15科学数组/网格仅scratch，§16新agent明确gpt-6.2-astra/ultra/forknone；PAT仅CLI，H<10KB、单MD<100KB、课题<200MB。
@@ -24,9 +24,10 @@
 
 ## 3. 最新实际工程终态与下一必要方向
 
-**当前无活BVP。** [88776真实启动](notes/2026-11-28-design-r87-complete-J-lifetime-actual-start.md)之后已真join：child/tool0但run.error为event回调重复kind参数，非BVP成功；150.9238s/444320KiB。两组完整node/mid偏导及1184interval完整CSR装配已完成，外层J未返回、尚未QR；assembler异常路径已删CSR，无可保候选，原97ec不变。design仅修metadata冲突后按同全部门续算；完整终态独立登记，不回写start。command5011547a…/54源和out见启动；43项原checker恢复原SHA不重测。
+**当前唯一活BVP：TTY66643**，2026-11-28 21:22:06.732392 UTC真实spawn；同97ec1185×97/p32、λ.256M32/全部原门。仅独立b231回调event形参改名，原row.kind保留；command80a0e745…/55源实核。fresh RAM5227204608B/盘1661562880B过原1867210752B/879505408B门。out `held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128`，尚无新接受。
 
-旧TTY1310真join child−9/tool247，31.1564s/517388KiB，只有初域返回、未preJ/任何store，无J可保，97ec不变；原因未证，cgroup不可读/HWM不证OOM。[原启动](notes/2026-11-28-design-r87-complete-J-storage-actual-start.md)、[原终态](notes/2026-11-28-design-r87-complete-J-storage-pre-J-actual-terminal.md)、[断线恢复](notes/2026-11-28-design-r87-complete-J-storage-pre-J-terminal-recovered.md)分开保原字节。新全Jac存储在该次根本未进入。
+[88776真实终态](notes/2026-11-28-design-r87-complete-J-lifetime-callback-actual-terminal.md)：150.923758s/444320KiB，child/tool0但run.error重复kind/solver_success=false。237146376B完整偏导、1184interval全CSR装配及三SHA已实际完成；外层J/QR未返，异常路径已删CSR无reuse，97ec不变。不得将exit0当BVP接受。
+旧1310仅初域后−9、无store，无定因；[原终态](notes/2026-11-28-design-r87-complete-J-storage-pre-J-actual-terminal.md)与[断线恢复](notes/2026-11-28-design-r87-complete-J-storage-pre-J-terminal-recovered.md)保原字节，不据88776倒判旧OOM。
 [两del修补](notes/2026-11-28-analytic-support-dead-array-release-receipt.md)真97ec/32参数/13原GL角43项全fields/jet/β/cache同；原式/批8不变，无生产RSS收益声明。新lifetime仅原RHS/BC相位及既有trim；launcher v2修remaining_live_members，真CSR-return后保candidate绑定同Y/p/h/source，safe_for_reuse=false，后续须重核三阵/hash/effective nnz，不把半写文件当J。
 
 [17原节点全变量实核](notes/2026-11-28-design-r87-complete-partial-csr-storage-actual-check.md)已逐字付SciPy/direct16/mapped3三CSR阵、dpm副作用、完整QR/统计，partials在QR前真释放，无二次CSR。29992记录器失败的已付physics复用到30853真0，不重测。实际1185点全J尚未返回。

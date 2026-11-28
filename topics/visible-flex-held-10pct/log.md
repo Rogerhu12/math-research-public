@@ -137,3 +137,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 — R100 同保护窗的更高正则核心备用及精确改变界
 
 [R100完整证明](results/R100-symmetric-beta-window-same-held-budget.md)从原真实degree9/r4窗构造对称Beta r6/r8；真实binary S*/b*、面积J和R91/R94曲率盒保持，精确L1为75/4096与3973/131072，β差<21/200与7/40。Wη凸路径给真相位/曲率/共同中心完整核心C²显式界，非BVP存在；真曲率/曲线升C6/C8与C8/C10，Fourier幂收益有明确高导数常数代价，未声称有限M改善。5450d1真0、.034436332s/14464KiB，原完整可再生证书ad8aac…只留scratch，小摘要仅源码/参数/run/hash/标量；未重测、未换当前r4/97ec输入。下一继续真实全J/QR与原门，备用有限谱尾常数另付。
+
+## 2026-11-28 — 同97ec首次完整偏导/CSR装配与真实回调异常终态
+
+[88776独立终态](notes/2026-11-28-design-r87-complete-J-lifetime-callback-actual-terminal.md)于21:11:11.897372 UTC真join，150.923758s/444320KiB、remaining0；child/tool0而portable已捕获TypeError、solver_success=false。297原批/2369径向列/237146376B全partials及114977维/25984802全项/1184interval CSR实装完成，三原阵SHA已记；因event形参kind与完整row.kind重名，外层J未返回且原except已删CSR，未QR/方向/Newton/RMS/metric。97ec同SHA、三owned清理正常，无可复用CSR，不把工程错误判数学失败；仅metadata参数名修复后新66643已按原门真实spawn，启动历史另记。

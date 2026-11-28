@@ -1,0 +1,512 @@
+{
+  "kind": "held10_R87_actual_complete_partial_and_CSR_metadata_callback_terminal",
+  "recorded_utc": "2026-11-28T21:17:45.518974+00:00",
+  "scope": "Complete original partial/CSR execution and a caught metadata TypeError; no QR/Newton direction/BVP acceptance and no OOM inference.",
+  "tool_session": 88776,
+  "actual_tool_exit_code": 0,
+  "actual_owned_terminal_receipt": {
+    "event": "actual_original_command_joined",
+    "utc": "2026-11-28T21:11:11.897372+00:00",
+    "seconds": 150.92375805600022,
+    "actual_returncode": 0,
+    "owned_session_cleanup": {
+      "leader": {
+        "pid": 6,
+        "state": "R",
+        "ppid": 5,
+        "pgid": 6,
+        "sid": 6,
+        "start_ticks": 1444257,
+        "uid": 1000
+      },
+      "returncode": 0,
+      "initial_live_members": 0,
+      "remaining_live_members": 0,
+      "signals": [],
+      "leader_observed_with_WNOWAIT": true,
+      "leader_reaped_only_after_session_cleanup": true,
+      "all_signals_bound_to_original_owned_session": true
+    },
+    "observer_limits_after_join": {
+      "pid": 5,
+      "cgroup": {
+        "text": "0::/\n"
+      },
+      "actual_cgroup_mounts": [],
+      "mountinfo_read_error": {},
+      "limits": {
+        "text": "Limit                     Soft Limit           Hard Limit           Units     \nMax cpu time              unlimited            unlimited            seconds   \nMax file size             unlimited            unlimited            bytes     \nMax data size             unlimited            unlimited            bytes     \nMax stack size            8388608              unlimited            bytes     \nMax core file size        0                    unlimited            bytes     \nMax resident set          unlimited            unlimited            bytes     \nMax processes             39792                39792                processes \nMax open files            16384                16384                files     \nMax locked memory         8388608              8388608              bytes     \nMax address space         unlimited            unlimited            bytes     \nMax file locks            unlimited            unlimited            locks     \nMax pending signals       39792                39792                signals   \nMax msgqueue size         819200               819200               bytes     \nMax nice priority         0                    0                    \nMax realtime priority     0                    0                    \nMax realtime timeout      unlimited            unlimited            us        \n"
+      },
+      "memory_files": {
+        "/sys/fs/cgroup/memory.max": {
+          "access_path": "/sys/fs/cgroup/memory.max",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.max'"
+        },
+        "/sys/fs/cgroup/memory.high": {
+          "access_path": "/sys/fs/cgroup/memory.high",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.high'"
+        },
+        "/sys/fs/cgroup/memory.current": {
+          "access_path": "/sys/fs/cgroup/memory.current",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.current'"
+        },
+        "/sys/fs/cgroup/memory.peak": {
+          "access_path": "/sys/fs/cgroup/memory.peak",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.peak'"
+        },
+        "/sys/fs/cgroup/memory.events": {
+          "access_path": "/sys/fs/cgroup/memory.events",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.events'"
+        },
+        "/sys/fs/cgroup/memory.events.local": {
+          "access_path": "/sys/fs/cgroup/memory.events.local",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.events.local'"
+        },
+        "/sys/fs/cgroup/memory.swap.max": {
+          "access_path": "/sys/fs/cgroup/memory.swap.max",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.swap.max'"
+        },
+        "/sys/fs/cgroup/memory.swap.current": {
+          "access_path": "/sys/fs/cgroup/memory.swap.current",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.swap.current'"
+        },
+        "/sys/fs/cgroup/memory.limit_in_bytes": {
+          "access_path": "/sys/fs/cgroup/memory.limit_in_bytes",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.limit_in_bytes'"
+        },
+        "/sys/fs/cgroup/memory.soft_limit_in_bytes": {
+          "access_path": "/sys/fs/cgroup/memory.soft_limit_in_bytes",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.soft_limit_in_bytes'"
+        },
+        "/sys/fs/cgroup/memory.usage_in_bytes": {
+          "access_path": "/sys/fs/cgroup/memory.usage_in_bytes",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.usage_in_bytes'"
+        },
+        "/sys/fs/cgroup/memory.max_usage_in_bytes": {
+          "access_path": "/sys/fs/cgroup/memory.max_usage_in_bytes",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.max_usage_in_bytes'"
+        },
+        "/sys/fs/cgroup/memory.failcnt": {
+          "access_path": "/sys/fs/cgroup/memory.failcnt",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.failcnt'"
+        },
+        "/sys/fs/cgroup/memory.oom_control": {
+          "access_path": "/sys/fs/cgroup/memory.oom_control",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.oom_control'"
+        }
+      },
+      "no_readable_cgroup_is_not_an_unlimited_memory_claim": true,
+      "limits_or_cgroup_changed": false
+    },
+    "leader_limits_before_reap": {
+      "pid": 6,
+      "cgroup": {
+        "text": "0::/\n"
+      },
+      "actual_cgroup_mounts": [],
+      "mountinfo_read_error": {
+        "error": "OSError",
+        "errno": 22,
+        "message": "[Errno 22] Invalid argument: '/proc/6/mountinfo'"
+      },
+      "limits": {
+        "text": "Limit                     Soft Limit           Hard Limit           Units     \nMax cpu time              unlimited            unlimited            seconds   \nMax file size             unlimited            unlimited            bytes     \nMax data size             unlimited            unlimited            bytes     \nMax stack size            8388608              unlimited            bytes     \nMax core file size        0                    unlimited            bytes     \nMax resident set          unlimited            unlimited            bytes     \nMax processes             39792                39792                processes \nMax open files            16384                16384                files     \nMax locked memory         8388608              8388608              bytes     \nMax address space         unlimited            unlimited            bytes     \nMax file locks            unlimited            unlimited            locks     \nMax pending signals       39792                39792                signals   \nMax msgqueue size         819200               819200               bytes     \nMax nice priority         0                    0                    \nMax realtime priority     0                    0                    \nMax realtime timeout      unlimited            unlimited            us        \n"
+      },
+      "memory_files": {
+        "/sys/fs/cgroup/memory.max": {
+          "access_path": "/proc/6/root/sys/fs/cgroup/memory.max",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/proc/6/root/sys/fs/cgroup/memory.max'"
+        },
+        "/sys/fs/cgroup/memory.high": {
+          "access_path": "/proc/6/root/sys/fs/cgroup/memory.high",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/proc/6/root/sys/fs/cgroup/memory.high'"
+        },
+        "/sys/fs/cgroup/memory.current": {
+          "access_path": "/proc/6/root/sys/fs/cgroup/memory.current",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/proc/6/root/sys/fs/cgroup/memory.current'"
+        },
+        "/sys/fs/cgroup/memory.peak": {
+          "access_path": "/proc/6/root/sys/fs/cgroup/memory.peak",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/proc/6/root/sys/fs/cgroup/memory.peak'"
+        },
+        "/sys/fs/cgroup/memory.events": {
+          "access_path": "/proc/6/root/sys/fs/cgroup/memory.events",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/proc/6/root/sys/fs/cgroup/memory.events'"
+        },
+        "/sys/fs/cgroup/memory.events.local": {
+          "access_path": "/proc/6/root/sys/fs/cgroup/memory.events.local",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/proc/6/root/sys/fs/cgroup/memory.events.local'"
+        },
+        "/sys/fs/cgroup/memory.swap.max": {
+          "access_path": "/proc/6/root/sys/fs/cgroup/memory.swap.max",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/proc/6/root/sys/fs/cgroup/memory.swap.max'"
+        },
+        "/sys/fs/cgroup/memory.swap.current": {
+          "access_path": "/proc/6/root/sys/fs/cgroup/memory.swap.current",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/proc/6/root/sys/fs/cgroup/memory.swap.current'"
+        },
+        "/sys/fs/cgroup/memory.limit_in_bytes": {
+          "access_path": "/proc/6/root/sys/fs/cgroup/memory.limit_in_bytes",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/proc/6/root/sys/fs/cgroup/memory.limit_in_bytes'"
+        },
+        "/sys/fs/cgroup/memory.soft_limit_in_bytes": {
+          "access_path": "/proc/6/root/sys/fs/cgroup/memory.soft_limit_in_bytes",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/proc/6/root/sys/fs/cgroup/memory.soft_limit_in_bytes'"
+        },
+        "/sys/fs/cgroup/memory.usage_in_bytes": {
+          "access_path": "/proc/6/root/sys/fs/cgroup/memory.usage_in_bytes",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/proc/6/root/sys/fs/cgroup/memory.usage_in_bytes'"
+        },
+        "/sys/fs/cgroup/memory.max_usage_in_bytes": {
+          "access_path": "/proc/6/root/sys/fs/cgroup/memory.max_usage_in_bytes",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/proc/6/root/sys/fs/cgroup/memory.max_usage_in_bytes'"
+        },
+        "/sys/fs/cgroup/memory.failcnt": {
+          "access_path": "/proc/6/root/sys/fs/cgroup/memory.failcnt",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/proc/6/root/sys/fs/cgroup/memory.failcnt'"
+        },
+        "/sys/fs/cgroup/memory.oom_control": {
+          "access_path": "/proc/6/root/sys/fs/cgroup/memory.oom_control",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/proc/6/root/sys/fs/cgroup/memory.oom_control'"
+        }
+      },
+      "no_readable_cgroup_is_not_an_unlimited_memory_claim": true,
+      "limits_or_cgroup_changed": false
+    },
+    "kernel_joined_children_maxRSS_KiB": 444320,
+    "kernel_joined_children_user_seconds": 174.829131,
+    "kernel_joined_children_system_seconds": 29.460465,
+    "maximum_sampled_single_process_RSS_bytes": 398536704,
+    "one_numerical_leader_launched": true,
+    "mathematical_failure_inferred": false
+  },
+  "actual_owned_terminal_source": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-lifetime-complete-J-recovery-20261128-observer/actual-original-command-terminal.json",
+    "sha256": "a3acc63421005d9dc86c3bd58960f2e6a0388e1cf72d66bbe4ec95466f148a3f",
+    "bytes": 10496
+  },
+  "actual_command_record": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-lifetime-complete-J-recovery-20261128-command.json",
+    "sha256": "5011547a942d065925d31cdd79ede3004cf4ec6be5c0064dfcd137899fa1b6c0",
+    "bytes": 36378
+  },
+  "actual_run": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-lifetime-complete-J-recovery-20261128/run.json",
+    "sha256": "2bfbda0083cb2e2cb7ae63c56c780edf8bb4260dad1399e256922bcf564ae69a",
+    "bytes": 16206
+  },
+  "actual_error": "TypeError(\"main.<locals>.event() got multiple values for argument 'kind'\")",
+  "actual_traceback": "Traceback (most recent call last):\n  File \"/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_resource_driver.py::bounded_entry\", line 187, in main\n    if a.control_record:\n          ^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_resource_driver.py\", line 51, in bounded_solve\n    return original_solve(existing.split_rhs(fun, options.rhs_block), bc, x, y, p, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_mapped_chord_checkpoint_driver.py\", line 60, in solve\n    return original_solve(fun, bc, x, y, p, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/prefix_block_qr_driver_v3.py\", line 105, in qr_solve\n    return original_solve(fun, bc, x, y, p, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_lifetime_driver.py\", line 185, in solve\n    return original_solve(fun, boundary, x, y, p, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/scipy/integrate/_bvp.py\", line 1090, in solve_bvp\n    y, p, singular = solve_newton(n, m, h, col_fun, bc_wrapped, jac_sys,\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/accepted_newton_nodal_checkpoint.py::checkpointed_original_Newton\", line 13, in solve_newton\n    def solve_newton(n,m,h,col_fun,bc,jac,y,p,B,bvp_tol,bc_tol):\n                                ^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/nodal_jac_checkpoint.py\", line 62, in checkpointed\n    return sys_jac(y, p, y_middle, f, f_middle, bc0)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_budget_driver.py\", line 173, in guarded\n    matrix=sys_jac(y,p,ym,f,fm,bc0)\n           ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/scipy/integrate/_bvp.py\", line 341, in sys_jac\n    return construct_global_jac(n, m, k, i_jac, j_jac, h, df_dy,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_budget_driver.py\", line 103, in dynamic_construct\n    return assembly.construct(n,m,k,i,j,h,dy,dym,dp,dpm,bca,bcb,bcp,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/complete_streamed_csr_assembly.py\", line 337, in construct\n    record(dict(store.stats))\n  File \"/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_budget_driver.py\", line 95, in assembly_return\n    event(assembly_trace,'complete_CSR_assembly_return',**row)\nTypeError: main.<locals>.event() got multiple values for argument 'kind'\n",
+  "actual_solver_success": false,
+  "raw_return": null,
+  "actual_complete_storage_execution": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-lifetime-complete-J-recovery-20261128/complete-Jacobian-storage-execution.json",
+    "sha256": "e00e60ffcb8c81cad379618615405c55408aeabc33e5d048b850ed373bf143c3",
+    "bytes": 9411
+  },
+  "actual_complete_partial_statistics": {
+    "full_tensor_pairs": 2,
+    "original_batches": 297,
+    "filled_radial_columns": 2369,
+    "full_logical_tensor_bytes": 237146376,
+    "mapped_page_release_calls": 445,
+    "original_complete_arrays_released": 4,
+    "writable_C_order_complete_tensors": true,
+    "original_batch_calls_or_numerical_arithmetic_changed": false,
+    "file_cache_advice_is_not_proof_of_charge_reduction": true
+  },
+  "actual_internal_complete_CSR_receipt": {
+    "kind": "complete_original_CSR_assembled_directly_in_owned_backing",
+    "dimensions": {
+      "n": 97,
+      "nodes": 1185,
+      "parameters": 32
+    },
+    "complete_CSR_object_preserved": true,
+    "planned_file_bytes": 312283136,
+    "logical_array_bytes": 312277536,
+    "scratch_free_bytes_before_allocation": 1577799680,
+    "required_scratch_bytes_before_this_CSR_allocation": 463278080,
+    "disk_margin_bytes": 134217728,
+    "chunk_bytes": 8388608,
+    "copying_chunks": 0,
+    "clean_page_release_calls": 191,
+    "clean_page_release_advised_bytes": 625147904,
+    "initial_CSR_hashes": {
+      "data": "3e0258a5fa4151a30deae8bbcf0a202c21d467c3aeb37aca65978666ace4465c",
+      "indices": "860832b2bdb1a1e105c54a95faa4595e661c6d53ede6d2d0433c02bcb082984a",
+      "indptr": "daea67b0285bf1820d88c0641e4f43dde9186bb07bfcc452c009eb91b048ab85"
+    },
+    "original_zero_compactions": 0,
+    "mapped_arrays_readonly_after_original_prune": false,
+    "original_QR_arithmetic_changed": false,
+    "logical_bytes_are_not_an_RSS_credit": true,
+    "anonymous_complete_CSR_created": false,
+    "second_complete_CSR_copy_created": false,
+    "stored_zero_entries_removed_during_assembly": false,
+    "interval_blocks_written": 74,
+    "complete_intervals_written": 1184,
+    "input_partial_arrays_retained_by_store": false,
+    "original_full_width_endpoint_rows_written": true,
+    "complete_original_middle_parameter_update_retained": true,
+    "phase_journal": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-lifetime-complete-J-recovery-20261128/complete-jacobian-storage-reclamation.jsonl",
+    "backing_file": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-lifetime-complete-J-recovery-20261128/complete-jacobian-storage/complete-jac-csr-tisyj6eu/all-arrays.bin",
+    "manifest_file": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-lifetime-complete-J-recovery-20261128/complete-jacobian-storage/complete-jac-csr-tisyj6eu/layout.json",
+    "allocated_disk_bytes": 312287232,
+    "additional_storage_reclamation": {
+      "kind": "original_complete_storage_with_additional_reclamation",
+      "role": "complete_original_CSR_direct_assembly",
+      "replacement_callback_after_original_del": true,
+      "replaced_logical_original_array_bytes": 0,
+      "allocator_release_threshold_bytes": 16777216,
+      "allocator_release_calls": 1,
+      "file_cache_advice_calls": 191,
+      "file_cache_advised_bytes": 625147904,
+      "file_cache_advice_succeeded": true,
+      "file_cache_reclamation_or_cgroup_decrease_proved": false,
+      "original_constructor_peak_eliminated": false,
+      "original_math_or_acceptance_changed": false
+    },
+    "radial_temporary_block": 16,
+    "input_COO_indices_were_none": true,
+    "original_block_formula_operation_order_preserved": true,
+    "original_parameter_middle_update_preserved": true,
+    "seconds": 9.8794549560007,
+    "maximum_rss_kib": 444320,
+    "assembly_complete": true,
+    "complete_final_arrays_bound_to_same_CSR": true,
+    "source_sha256": "ef3c5344c1ccaebd22e895d7d5ecc2b1303831974648ce0166e019ba90e56576",
+    "reclamation_source_sha256": "2dac1ddb506c7065c8f53c29e407b53ca797a298c2cc59dbb274b95cbfdf9f06",
+    "original_stacked_matmul_source_sha256": "2238d8e5917a14449a662e336c194517a6892e7e8ea783b173c24bde401b33ee",
+    "original_resource_and_scientific_gates_not_changed": false,
+    "original_scientific_gates_not_changed": true,
+    "engineering_disk_minimum_bytes": 134217728,
+    "original_engineering_disk_minimum_bytes": 536870912,
+    "assembly_algorithm_source_sha256": "242d00c55b68083611e49eabef7ec86c8a4f5128254a03b26e8a0c3121beaca3"
+  },
+  "complete_original_matrix_dimension": 114977,
+  "complete_stored_entries": 25984802,
+  "actual_original_lifecycle_statistics": {
+    "rhs_calls": 6,
+    "jacobian_calls": 2,
+    "rhs_blocks": 891,
+    "jacobian_blocks": 297,
+    "collections": 1188,
+    "collected_objects": 417,
+    "collection_seconds": 16.64818424302939,
+    "exception_blocks": 0,
+    "exception_types": {},
+    "maximum_rss_kib": 444320,
+    "successful_and_exceptional_short_calls_collected": true,
+    "live_caches_cleared": false,
+    "original_exceptions_suppressed": false,
+    "original_numerical_calls_or_arithmetic_changed": false
+  },
+  "actual_lifetime_execution": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-lifetime-complete-J-recovery-20261128/complete-J-lifetime-execution.json",
+    "sha256": "1b0d2c03d34bebb9ee0b458dec4fcce3d2f37c8e5c4865786f7a4a9e3107e355",
+    "bytes": 6971
+  },
+  "actual_lifetime_statistics": {
+    "scope": "Keep the original complete design and release only dead execution storage.\n\nThe checked material adapter deletes two local arrays after their last reads.\nThe original complete RHS uses the same eight-node batches and the original\nJacobian uses the same eight-node batches and full mapped tensors/CSR/factors.\nEach existing whole RHS or boundary call is observed, then the previously\nchecked garbage collection/malloc_trim helper releases only unused allocator\npages. No extra model call, changed quadrature, or new scientific gate occurs.\nThe additional phase journal is bounded to two one-MiB segments plus scalar\nlatest/summary records. Old frozen mathematical and storage sources stay intact.\n",
+    "actual_command": [
+      "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_lifetime_driver.py",
+      "--base-driver",
+      "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_mapped_chord_metric_driver.py",
+      "--rhs-block",
+      "8",
+      "--memory-external-margin-mib",
+      "512",
+      "--storage-disk-margin-mib",
+      "128",
+      "--mmap-disk-margin-mib",
+      "128",
+      "--literal-nodal-restart",
+      "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000/unaccepted-nodal-before-jac-0002.npz",
+      "--source-topic",
+      "/workspace/scratch/7c4e33ee17de/held10-design-work/multistage-source",
+      "--short-bridge",
+      "/workspace/scratch/7c4e33ee17de/held10-design-work/runtime-source/bundle/topics/visible-flex-larger-amplitude/computations/root_short_bridge.py",
+      "--profile",
+      "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-single-gentle-linear-calibration-extended-20261128/linear-root-profile.json",
+      "--chart",
+      "/workspace/scratch/7c4e33ee17de/held10-design-work/inputs/reference/chart.json",
+      "--audit-angular",
+      "512",
+      "--nodes",
+      "401",
+      "--max-nodes",
+      "6000",
+      "--tol",
+      "2e-7",
+      "--bc-tol",
+      "1e-7",
+      "--physical-bc-tol",
+      "2e-9",
+      "--port",
+      "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-material-continuation-20261128/port-M32.json",
+      "--amplitude",
+      ".012",
+      "--warp-reference",
+      ".012",
+      "--modes",
+      "32",
+      "--angular",
+      "1024",
+      "--outdir",
+      "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-lifetime-complete-J-recovery-20261128",
+      "--core-module",
+      "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/material_support_factory.py",
+      "--core-config",
+      "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000-core.json",
+      "--raw-restart",
+      "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000/unaccepted-nodal-before-jac-0002.npz"
+    ],
+    "source_hashes": {
+      "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_qr_driver.py": "14c28771e75c5a4ae4830046aa6a358e77d33225209984736ea856f0df9a3324",
+      "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/exception_safe_radial_batches.py": "2d2b413a46a23882341a4d5cac7ce2bc2c44c8444129d322d898288597c2c7a7",
+      "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_factor_mmap.py": "12c18e96f333b588c9e8ac8db423976d2210f36c705b40c467f144d9a06994eb",
+      "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_streamed_jacobian_memory_budget.py": "650469736ff577aa6aecf89519b1148a0d29f32c9a33450c8173c34ab5f9438a",
+      "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/material_support_dead_array_release.py": "c56e365b163e2e8fe8c0f2ae9aacbee1b9f187cd17796fab1fd42f110458cd3f",
+      "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_lifetime_driver.py": "898f87f9001d932a30ed67156af58b15bb08074e380a6a78179d196f387fa50c",
+      "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/portable_prefix_continue.py": "6dafa9551d5ae4a4f4d59e1b2d4c177efdc6b823e0a7ade826974e4ecdc5c9ea",
+      "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/material_support_factory.py": "29d3b1e74c26a1195034546e4e47bcf784f106021e9a840ea1736445c5597c53",
+      "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_transfer/material_flattened_support_core.py": "1d655f2bdad53e1d320c1115a9873abe399a9b7ba930722c415d02dedb9b1f20"
+    },
+    "installed_core_lifetime_adapters": [
+      {
+        "adapter_sha256": "c56e365b163e2e8fe8c0f2ae9aacbee1b9f187cd17796fab1fd42f110458cd3f",
+        "original_provider_module_sha256": "1d655f2bdad53e1d320c1115a9873abe399a9b7ba930722c415d02dedb9b1f20",
+        "original_function_sha256": "e5dea3bab91de0b1f235c117f9973914c2a31cfeeebbb8e1a5f7281a4d91834e",
+        "executed_function_sha256": "0e06534a3705984ed93ac7e50d46adae5e5b5ff0094304d42811e6ea2b620faa",
+        "exact_insertions": [
+          "    del angle\n",
+          "    del si\n"
+        ],
+        "deleting_only_two_local_last_use_references": true,
+        "original_arithmetic_text_recovered_exactly": true,
+        "later_reads_of_released_names": false,
+        "original_quadrature_or_inverse_iterations_or_grouping_changed": false,
+        "all_original_physical_parameter_columns_and_return_fields_retained": true,
+        "logical_dead_array_reduction_formula": "2 * parameter_count * theta_count * 8 bytes",
+        "logical_reduction_is_not_observed_RSS_or_cgroup_credit": true,
+        "original_acceptance_gates_changed": false,
+        "actual_module": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_transfer/material_flattened_support_core.py",
+        "installed_before_new_core_construction": true
+      }
+    ],
+    "actual_complete_original_calls": {
+      "complete_RHS": 6,
+      "complete_BC": 2
+    },
+    "original_radial_RHS_and_Jacobian_block": 8,
+    "added_model_or_Jacobian_calls": 0,
+    "full_partial_CSR_and_factor_storage_entry": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_qr_driver.py",
+    "original_equations_quadrature_and_acceptance_changed": false,
+    "arrays_still_in_use_or_live_physical_caches_cleared": false,
+    "two_MiB_phase_archive_within_existing_48MiB_log_allowance": true
+  },
+  "actual_postjoin_cleanup": {
+    "complete_CSR": {
+      "kind": "joined_child_owned_complete_CSR_assembly_cleanup",
+      "child_returncode": 0,
+      "actual_child_terminal_observed": true,
+      "owner": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-lifetime-complete-J-recovery-20261128/complete-jacobian-storage/owner.json",
+      "owner_sha256": "328539cb4eeaad5a4b8c3c1722463b5e8f8354f05e8c6b29d9731ea5062064c2",
+      "store_created": true,
+      "removed": [],
+      "scientific_fields_checkpoints_or_sources_removed": false
+    },
+    "complete_partials": {
+      "actual_child_returncode": 0,
+      "actual_child_terminal_observed": true,
+      "owner": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-lifetime-complete-J-recovery-20261128/mapped-complete-J-partials/owner.json",
+      "owner_sha256": "e90474a054ca40da1e165c9072236d7d83829bea9b3646c308b5cb99acab2e79",
+      "store_created": true,
+      "removed": [],
+      "original_fields_or_checkpoints_removed": false
+    },
+    "complete_factors": {
+      "child_returncode": 0,
+      "store_created": false,
+      "removed": []
+    }
+  },
+  "all_owned_backing_files_gone": true,
+  "complete_CSR_candidate_survives": false,
+  "CSR_deleted_by_original_assembler_exception_path_before_outer_owner_cleanup": true,
+  "original_QR_constructor_not_entered": true,
+  "full_J_not_returned_to_original_Newton": true,
+  "new_Newton_step_or_state_update_observed": false,
+  "whole_BVP_accepted": false,
+  "original_97ec_checkpoint": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000/unaccepted-nodal-before-jac-0002.npz",
+    "sha256": "97ec9d07c25d18cd7da7dbade7d5f0902fc1c48b3bbad2ee5b22abe432ed4279"
+  },
+  "original_checkpoint_byte_identity_rechecked": true,
+  "new_pre_J_checkpoint": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-lifetime-complete-J-recovery-20261128/latest-unaccepted-nodal-checkpoint.json",
+    "sha256": "1b0a994dabe314f65595dadde40d4dfaec08a38970d125e6debf58f1890ea7ab",
+    "bytes": 2923
+  },
+  "original_source_and_mathematical_parameters_changed": false,
+  "highest_true_accepted_lambda": 0.128,
+  "memory_limit_or_OOM_attribution": false,
+  "next_fix_scope": "Independent new entry renames only the local event formal argument and its read, retaining complete producer payload kind and every numerical/storage operation."
+}
