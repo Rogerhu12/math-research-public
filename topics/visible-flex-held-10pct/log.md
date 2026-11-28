@@ -219,3 +219,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 23:03 UTC — Astra-held10-7c4e33ee-20261128 — M40完整native持有对象的只读定位
 
 [真实源码与完整维数](notes/2026-11-28-tail-m40-native-memory-lifetime-readonly.md)核原正式8μ engineCache/split Set、C++每child单段、8outer顺序，未发现全outer强引用堆积；Python json Js与数值Js、三COO列表、CSC/LU/longdouble重叠，上一last=sol另保整J。M40/L1152完整7465080条COO、Js58982400B/typed三数组119441280B均为逻辑维数，不冒RSS/填充峰。对应独立typed存储与响应后最后使用释放正实施，原worker4/chord3/outer8和所有科学门保留，无新场/J/native或旧审计重跑。
+
+## 2026-11-28 23:11 UTC — Astra-held10-7c4e33ee-20261128 — 原完整核心积分分块与真实全参数位同
+
+[eef分块适配及70项实核](notes/2026-11-28-analytic-material-integral-row-batches.md)仅分两个独立a/b积分行，保原GL12及每点全部参数，外层cumsum/中心/evaluate完整缓存不改；真实M32及原pscale全M40各271角/271位置/193加权行、constructor68行跨64边界，70项逐位同。23325真0/2.756s/55484KiB，非全1347升模、非任意BLAS逐位定理，原子批末check不放宽。原c56/9e/core未改，root已核所有原调用形状；46574后继M32 initial真返、M40未返−9另登记，原因未知不冒适配失败。

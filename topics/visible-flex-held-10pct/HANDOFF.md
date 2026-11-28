@@ -4,7 +4,7 @@
 
 ## 1. 授权、规则与拉取
 
-- 最近实际pull后双README已读锚 `073443f88e0a61186a30f057ffa30bb5cd8c3fa8`（2026-11-28 23:03 UTC）。
+- 最近实际pull后双README已读锚 `7798364cea7dd3b592cfdd10d0d6922e1bebd941`（2026-11-28 23:11 UTC）。
 - 私库QUEUE仍本会话/2026-11-28进行中；最近实际pull `d8e3339af815703a6c0b0f823e1ad171ce52864c`（22:37 UTC），双README空diff。最迟23:37 UTC再pull。
 - 每条结论push前pull/rebase核双README；变化只读diff立即执行，锚记本节。两库至少每小时pull；NFF立即rebase/push直到成功，不force。PAT只CLI。H<10KB、单MD<100KB、课题<200MB；§15科学数组/可再生证书不进Git或Release；§12不另设审批/重复门；§16新agent显式gpt-6.2-astra/ultra/forknone。
 - 完成须同一完整g/参数/t域的连通闭C²嵌入连续族：H有内点且径≥.2D、整像held≥.1D不对齐、全E3δE>0、全时reach≥.03D、全域全时metric≤1e−6；空间/频率/时间精化到机器或求解容差，多个t小网格与严格存在差距说明，然后提高比例。λ<1/有限pair/条件预算不冒完成。
@@ -22,7 +22,7 @@
 
 **[M40完整port已付](notes/2026-11-28-design-r87-M40-bounded-point-cache-port-actual.md)**：71200于22:49:50.820887真join0/owned0，22.486s/300192KiB；40模全返，前32/slopes/cut/physical参数与旧M32逐位同，worker0/calls0。port SHA cae40ae811e5b50276435f88436a1d0a58fb0c5c38638a281634ba86fd41597f，out `held10-design-work/R87-strict-M40-bounded-point-cache-port-20261128-a`。独立7cc1a510…/052f5874…只改纯point缓存表示，原miss算术同；packed39823360B/443177点/34977580命中，未逐出。64MiB只界packed副本，原shared未改。**端口不重算。**
 
-**[全lift94362真实终态](notes/2026-11-28-design-r87-M40-explicit-port-full-lift-actual-interruption.md)**：9e8327cf…显式消费上述port，22:52:14.010149→22:52:17.032276真child−9/join/owned0、3.028s/368412KiB。c56已装但无initial/transfer/原日志，不能推定kill具体调用；尚未BVP/J。原全1347点/Y,p/physical PPoly/补偿h两jet不减。下一analytic安装两个独立a/b积分的64行分块，保每点原双层GL12和外层完整cumsum/center/cache；design负责独立9e后继及唯一owner。不是拆mean或删角点。
+**[全lift94362真实终态](notes/2026-11-28-design-r87-M40-explicit-port-full-lift-actual-interruption.md)**：9e8327cf…显式消费上述port，22:52:14.010149→22:52:17.032276真child−9/join/owned0、3.028s/368412KiB。c56已装但无initial/transfer/原日志，不能推定kill具体调用；尚未BVP/J。原全1347点/Y,p/physical PPoly/补偿h两jet不减。[eef完整积分行分块](notes/2026-11-28-analytic-material-integral-row-batches.md)真实70项位同已付：同实际M32及完整升M40控制，各271角/271位置行/193加权行、constructor68行跨64边界，节点权/全参数/中心/全部缓存保留。随后46574已真启动且M32 initial4096完整返回，M40 initial5120进入未返、23:06:11.110200真child−9/owned0；原因未知，无initial/transfer/BVP。design核更细initial相位及更宽3GiB连续3观窗口，不重端口或盲改数学。
 
 旧自动20126自然join1/owned0（非缓存逐段engine、5.75GB）；shared-b工具中断丢TTY，终态未知、匹配nonce终止请求保留；独立root-c65745真join1/owned0、Node−9/calls0，无port且原因未知。完整终态notes/原件见上一H，不伪造清理、不复用旧输出目录。
 

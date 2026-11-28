@@ -1,0 +1,90 @@
+{
+  "kind": "actual_original_material_integrals_row_storage_comparison",
+  "status": "passed_bitwise",
+  "source_run": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/run.json",
+  "source_run_sha256": "e0d745d22d9079014073a58ebdab8d6aef2b4a192efe20c5cd64e14076a08ea9",
+  "raw_source_sha256": "cadad1a16ffc72a712994e62bc7151436f33a0631b015d3291c0f1d6d0a1cb93",
+  "physical_source_sha256": "b1c79a3701d8352484b8fdb276adf760b7947894fe845ca7413a7969ac0fdcc2",
+  "source_role": "converged_BVP_metric_gate_failed_not_accepted",
+  "source_modes": 32,
+  "target_modes": 40,
+  "source_hashes": {
+    "scripts/resume_20261128/analytic/material_core_integral_row_batches.py": "eef095afe2bf520158455c05806c123d633c64cebdc057634182934f8c38c5d8",
+    "scripts/resume_20261128/analytic/check_material_core_integral_row_batches.py": "c91cc039f00f6e4956d9b45bc05b363bee1dd928cf43e4e8dab5d25c66b08bf3",
+    "notes/2026-11-28-analytic-material-integral-row-batches.md": "7fc1800a292bde12e3c35c68002823ef6a2983e79f0486c8aeed8822d06cdc9f"
+  },
+  "original_material_source_sha256": "1d655f2bdad53e1d320c1115a9873abe399a9b7ba930722c415d02dedb9b1f20",
+  "original_support_source_sha256": "a529904e265ddc95635c6c6601ea173eb0e1383a75e458d3eaee024fe7078ead",
+  "actual_command": [
+    "python",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/check_material_core_integral_row_batches.py",
+    "--source-run",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/run.json",
+    "--target-modes",
+    "40",
+    "--outdir",
+    "/workspace/scratch/7c4e33ee17de/held10-analytic-work/material-integral-row-batches-actual-20261128-a"
+  ],
+  "tool_session": 23325,
+  "actual_exit_code": 0,
+  "seconds": 2.755549111003347,
+  "max_rss_kib": 55484,
+  "comparison_count": 70,
+  "all_comparisons_bitwise_equal": true,
+  "cases": [
+    {
+      "modes": 32,
+      "complete_parameter_columns": 32,
+      "theta_count": 271,
+      "position_rows": 271,
+      "weighted_rows": 193,
+      "statistics": {
+        "position": {
+          "calls": 3,
+          "requested_rows": 610,
+          "original_calls": 12,
+          "max_requested_rows": 271,
+          "max_original_rows": 64
+        },
+        "weighted": {
+          "calls": 15,
+          "requested_rows": 2445,
+          "original_calls": 48,
+          "max_requested_rows": 311,
+          "max_original_rows": 64
+        }
+      }
+    },
+    {
+      "modes": 40,
+      "complete_parameter_columns": 40,
+      "theta_count": 271,
+      "position_rows": 271,
+      "weighted_rows": 193,
+      "statistics": {
+        "position": {
+          "calls": 3,
+          "requested_rows": 610,
+          "original_calls": 12,
+          "max_requested_rows": 271,
+          "max_original_rows": 64
+        },
+        "weighted": {
+          "calls": 15,
+          "requested_rows": 2445,
+          "original_calls": 48,
+          "max_requested_rows": 311,
+          "max_original_rows": 64
+        }
+      }
+    }
+  ],
+  "full_actual_receipt": "/workspace/scratch/7c4e33ee17de/held10-analytic-work/material-integral-row-batches-actual-20261128-a/comparison.json",
+  "full_actual_receipt_sha256": "2361d46db107293c42b5bd2ddca19ebfd9254a48c5bce3a76de7a8a631a8a20c",
+  "no_J_or_BVP": true,
+  "full_1347_node_lift_executed": false,
+  "complete_six_jet_gate_executed": false,
+  "source_metric_gate_paid": false,
+  "complete_surface": false,
+  "scope": "All original GL nodes/weights/parameter columns remain; constructor full cumulative sums/center and evaluate complete theta/parameter-two-jet cache remain. This small comparison does not replace the subsequent complete lift or original acceptance gates."
+}
