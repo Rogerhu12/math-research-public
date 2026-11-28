@@ -100,3 +100,5 @@ R760原续单run46187894977已自然保全23接纳；接下文第28完整算子�
 **R781 真实三周期的二阶零模和两倾角斜率已解析确定。** [同一实际纬圈的平均及水平闭合Taylor式](results/R781-the-local-second-order-height-and-two-tilt-slopes-on-the-true-annulus.md)，给三条有号径向低模方程、真实双模倾角矩与有限隐根误差条件。原R773三仿射对象selected均null，近零倾角来自全解迭代；更改谷的实体不借原严格核。二阶设计输入不发有限角资格，真正非线性续单R778运行。
 
 **R784 两真Jacobi射线加有限低阶帽修正的精确非零支已排除。** [真高低平台渐近、最高角模自交及径向唯一性](results/R784-outer-cap-obstruction-for-polynomial-corrections-to-two-genuine-jacobi-rays.md)，作用于文中明确的固定有限多项式/角谱类；不排近似精化序列、无限非线性真尾或其他材料。后继R785/R792开放真实非线性全帽与主体形状，不重复此受限表示。
+
+**R760 原40接纳/47全J全谱及准确未付行已装订。** [全部原21192对象、74370列、27类成本及两网真失配](notes/2026-11-28-r760-original-paid40-complete-cost-and-next-relative-row.md)，原40.018GB ZIP/五原元数据/1752q dca00f34…绑定。原31科学源和1800秒保持；从phase .4的relative_value[272,280)原位接续，全十姿/原迁移12件/全部旧费保留。纯整档恢复器先发布，请求最后触发，尚无非零拟合通过。
