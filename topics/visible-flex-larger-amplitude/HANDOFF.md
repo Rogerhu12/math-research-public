@@ -55,4 +55,4 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 766167fe2d3cfb7471ee0e4184120dc9985bd271
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 6ffe4a1b9d0f703cd58d778209c5a6d045f874d3
 <!--run61-wide-track-torus-->61 [实测](notes/run61-wide-track-torus-46199049676-1.json) 双README真pull 554e3b8198eefcae091cb106ce8af3633d2df9cc
-<!--run66-halfturn-darboux-->66 [实测](notes/run66-halfturn-darboux-46200027573-1.json) 双README真pull 93d79f3b77b2a823a101d12e328137a5facc613f
+<!--run66-halfturn-darboux-->66 [实测](notes/run66-halfturn-darboux-46200027573-1.json) 双README真pull 55eff4ab170cf3a7f7e2ee85f6cb9e0fef7b71aa
