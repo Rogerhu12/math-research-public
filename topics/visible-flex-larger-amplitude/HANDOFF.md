@@ -50,3 +50,4 @@ RET100H–Q原完整恢复链保持；[R25源/23整父](notes/2026-11-28-RET100R
 <!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 11c87ec484d4110ef72bb21307697315ade0aa93
 <!--run61-wide-track-torus-->61 [实测](notes/run61-wide-track-torus-46199049676-1.json) 双README真pull 4a0f3434b5502453fbb70b51a9693daf68f43553
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 1f76f9b90902814d6884d57f986b56df4156e08a
+<!--run68-joint-periodic-quarters-->68 [实测](notes/run68-joint-periodic-quarters-46203673392-1.json) 双README真pull 48c0d613e87d71ff7c961512101a2af44d2f2a96
