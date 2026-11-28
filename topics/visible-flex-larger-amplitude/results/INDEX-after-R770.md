@@ -174,3 +174,7 @@
 ## R809：独立预弯多项式腰与全相位真实cap-side Cauchy germs
 
 [完整证明](R809-prebent-polynomial-waist-and-full-phase-cap-side-spatial-Cauchy-germs.md)。新的固定预弯g*=I+2h0′dxdy与R808原g分明；初始整reach>.2009、D*<6.571，宏观帽/唇、固定握≥1.4、held>1.35与非零商距明确。真实roll的D*含h″L0(ey·N0)并出现椭圆片，不能沿用纯双曲输入。闭解析非零曲率弧上的cap-side Cauchy germs在全部[0,.9]有统一正宽，第五阶空间项在0恢复ey；完整小相位中央已付，整quarter与全相全厚仍欠，Run65原输入不改。
+
+## R810：整个真实quarter的无损Darboux边值与双环周期
+
+[完整证明](R810-full-quarter-Darboux-boundary-transfer-and-both-annular-periods.md)。目标reach使每条完整quarter法像长<1.83<π；由实际端法向二等分方向覆盖所有可能合格场，有限重叠全宽fixed-axis图无损。完整Darboux/Monge–Ampère方程、C²分布平坦与平面developing map构成等价条件，并保两端真实位置/标架/六jet、不同轴重叠和两annuli各自独立SE(3)周期。内域MA解或局部germ不冒真实世界闭合；Run68联立这些实际边值，未断言已经求解。

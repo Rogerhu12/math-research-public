@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root最后真实终端pull/rebase至`b36d3c29e3d45ddb5022b91afe241b5090101441`，62普通推送`177168a501c21362d1742fd5967cfe505ff910e3`已成功。2026-11-28 23:30:42 UTC平台执行器unavailable，按根§8小文本API继续；云核至`875c22287740d9608cdbb00c4074b8ef818bee0a`（非pull），双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec无变。恢复后即真pull，至少每小时真pull并仅读新增diff；活runner各自真pull如下。§16已读bb51f8b6，新派gpt-6.2-astra/ultra/fork none。
+root最后真实终端pull/rebase至`b36d3c29e3d45ddb5022b91afe241b5090101441`，62普通推送`177168a501c21362d1742fd5967cfe505ff910e3`已成功。2026-11-28 23:30:42 UTC平台执行器unavailable，按根§8小文本API继续；云核至`058a7ba61bc80c832347d0daad01fc32df3fb730`（非pull），双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec无变。恢复后即真pull，至少每小时真pull并仅读新增diff；活runner各自真pull如下。§16已读bb51f8b6，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -17,7 +17,7 @@ root最后真实终端pull/rebase至`b36d3c29e3d45ddb5022b91afe241b5090101441`�
 - R796/R799/R800与59/62：同一spindle g准确左帽/全周期曲领及整左roll/袖/flare；分别[59原19源](notes/2026-11-28-R796-run59-complete-spindle-cap-and-three-full-families.md)、[62原22源](notes/2026-11-28-R800-run62-scaled-spindle-whole-world-ports.md)各18stage+18transfer+三末网完整继续。全中央/右头/宏观全g和reach仍欠；[R806完整腰/弦障碍](results/R806-spindle-through-the-entire-prebent-waist-and-a-right-grip-chord.md)只排指定解析出射口，不排自由优化场。
 - R801：[正K握刚性与新负K握guide](results/R801-positive-curvature-grip-obstruction-and-thick-torus-with-negative-grip.md)排旧输入的精确伙伴；不扩到一般新输入/1e−6场。R803/61见[新宽凹口原任务](notes/2026-11-28-R803-run61-complete-wide-track-torus.md)：固定g参考reach≥.09、held>.465、握>.446、商距>.219，两Gram准确，纵向欠；9源/原18stage+三69相7网，run46199049676/1、PID3038。
 - R805/66：[半转非平面端线及原十源](notes/2026-11-28-R805-run66-complete-halfturn-darboux.md)全18stage与三69相7网已自然返回；[自然终态](notes/2026-11-28-run66-terminal-halfturn-darboux-torus.md)末Gram1.987/1.986/2.053、K1040/1043/2451；18stage全complete，未过全g/厚。R807/67见[完整纵长规范三族](notes/2026-11-28-R807-run67-full-longitude-transport.md)：有向法投影给实际全reach≥.071的明确参考场，整g_ss准确，另两Gram仍欠；原十源18stage+三69相7网全部保，真实物理角/横向均释放。
-- R808/65：[新平衡帽/四负口原四族](notes/2026-11-28-R808-run65-complete-balanced-negative-waist.md)，新g初始reach≥.201、D<6.57、握≥1.4、held>1.36；宏观两帽/guide不授整roll。原11源四族三层60报告、13/25/49相和60实际整网全保。旧R804特定x柱帽已排且未跑；[R809另预弯g](results/R809-prebent-polynomial-waist-and-full-phase-cap-side-spatial-Cauchy-germs.md)的全相germ与R810整quarter边值独立补全。
+- R808/65：[新平衡帽/四负口原四族](notes/2026-11-28-R808-run65-complete-balanced-negative-waist.md)，新g初始reach≥.201、D<6.57、握≥1.4、held>1.36；宏观两帽/guide不授整roll。原11源四族三层60报告、13/25/49相和60实际整网全保。旧R804特定x柱帽已排且未跑；[R809另预弯g](results/R809-prebent-polynomial-waist-and-full-phase-cap-side-spatial-Cauchy-germs.md)的全相germ与[R810整quarter等价边值](results/R810-full-quarter-Darboux-boundary-transfer-and-both-annular-periods.md)保双annuli周期；68求真实解。
 
 本段完整前态保[62发布H](https://github.com/Rogerhu12/math-research-public/blob/177168a501c21362d1742fd5967cfe505ff910e3/topics/visible-flex-larger-amplitude/HANDOFF.md)，原结论/未知范围及源参身份不删。
 
