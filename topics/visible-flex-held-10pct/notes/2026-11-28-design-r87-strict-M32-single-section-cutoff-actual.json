@@ -1,0 +1,118 @@
+{
+  "kind": "actual_single_radial_spectral_diagnostic_of_metric_failing_converged_field",
+  "actual_tool_session": 10339,
+  "actual_tool_exit_code": 0,
+  "actual_start_UTC": "2026-11-28T22:11:03.239363+00:00",
+  "actual_join_UTC": "2026-11-28T22:11:09.460203+00:00",
+  "actual_report": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-converged-lambda256-M32-worst-section-20261128/diagnostic.json",
+    "sha256": "84a0a4153f1ff28e42e0ecfa009d1bcfccfd991aa2b4e6c125d2e1bae2bc6318",
+    "bytes": 79483
+  },
+  "command_record": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-converged-lambda256-M32-worst-section-20261128-command.json",
+    "sha256": "6baee15688e15d8003939a0c17157ea38b0ae96abe36e36c5a35babc360b94ae"
+  },
+  "entry_source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/diagnose_converged_metric_cutoff.py",
+    "sha256": "f7907af0390a332c2b89f4e9a7d32cec99cfaccbd8f4b088860fb5543c5bb0fa"
+  },
+  "source_run": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/run.json",
+    "sha256": "e0d745d22d9079014073a58ebdab8d6aef2b4a192efe20c5cd64e14076a08ea9"
+  },
+  "source_raw": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/inner-00.npz",
+    "sha256": "cadad1a16ffc72a712994e62bc7151436f33a0631b015d3291c0f1d6d0a1cb93"
+  },
+  "source_physical": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/physical.npz",
+    "sha256": "b1c79a3701d8352484b8fdb276adf760b7947894fe845ca7413a7969ac0fdcc2"
+  },
+  "additional_source_hashes": {
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/diagnose_converged_metric_cutoff.py": "f7907af0390a332c2b89f4e9a7d32cec99cfaccbd8f4b088860fb5543c5bb0fa",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/actual_m3_metric_model.py": "0b1dd3e35be3cc51f27a5f1a3fe5437904fa8363ef8bfcdf2d40547c0a860ba8",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/audit_full_relative_metric.py": "e128f3a5eed4b38ea1a97eb26cba9560ab254127d06884a1a976a72f780c36aa",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/material_support_dead_array_release.py": "c56e365b163e2e8fe8c0f2ae9aacbee1b9f187cd17796fab1fd42f110458cd3f"
+  },
+  "original_source_binding_count": 55,
+  "source_accepted": false,
+  "actual_solver_converged": true,
+  "source_original_RMS": 1.9939392853265362e-07,
+  "source_original_metric": 1.285293759938772e-06,
+  "source_nodes": 1347,
+  "modes": 32,
+  "single_physical_s": 0.6749021980436524,
+  "original_audit_N": 1552,
+  "original_rhs_N": 1024,
+  "seconds": 5.328196526999818,
+  "maximum_process_RSS_KiB": 451588,
+  "finite_G_l1": 1.2852937599156931e-06,
+  "original_metric_reproduction_difference": 2.3078894955601108e-17,
+  "G96": {
+    "real": 4.844352908290393e-07,
+    "imag": -1.701599453744715e-18,
+    "absolute": 4.844352908290393e-07
+  },
+  "G96_reference": {
+    "real": 1.3058064326688608e-18,
+    "imag": -1.1673214200460553e-18,
+    "absolute": 1.751504992084726e-18
+  },
+  "G96_cross": {
+    "real": 4.833800164384301e-07,
+    "imag": -1.8059151313025126e-20,
+    "absolute": 4.833800164384301e-07
+  },
+  "G96_correction_square": {
+    "real": 1.055274385214205e-09,
+    "imag": -7.072096445962217e-21,
+    "absolute": 1.055274385214205e-09
+  },
+  "finite_G_decomposition_max_abs": 5.078402975922103e-16,
+  "distance_to_nearest_saved_node": 0.0,
+  "raw_and_physical_Y_max_abs_difference": 0.0,
+  "raw_and_physical_G_max_abs_difference": 0.0,
+  "physical_radial_RHS_velocity_defect_max_norm": 0.0,
+  "local_transport_bin96": {
+    "spectral_projection": {
+      "real": 1.639085353495127e-06,
+      "imag": 9.157148643752081e-19,
+      "absolute": 1.639085353495127e-06
+    },
+    "physical_quintic_radial_RHS": {
+      "real": 0.0,
+      "imag": 0.0,
+      "absolute": 0.0
+    },
+    "finite_reference_jet_consistency": {
+      "real": -7.84369947578017e-17,
+      "imag": 5.8063495752118986e-18,
+      "absolute": 7.865161054946667e-17
+    },
+    "LHS_from_saved_physical_derivatives": {
+      "real": 1.6390853535297548e-06,
+      "imag": 8.933578677522655e-19,
+      "absolute": 1.6390853535297548e-06
+    },
+    "identity_finite_grid_defect": {
+      "real": 1.1306441287888506e-16,
+      "imag": -5.828719532297359e-18,
+      "absolute": 1.1321455485507672e-16
+    }
+  },
+  "N1024_vs_N1552_projected_velocity_max_norm": 1.030427875925663e-14,
+  "N1024_vs_N1552_local_transport_bin96": {
+    "real": -1.7935745178097475e-15,
+    "imag": 2.1929821012254704e-29,
+    "absolute": 1.7935745178097475e-15
+  },
+  "projection_velocity_bin98_norm": 7.748075101648657e-07,
+  "projection_velocity_bin100_norm": 7.418600121857138e-07,
+  "projection_velocity_bin99_norm": 2.490115712654964e-07,
+  "scientific_scope": "Finite one-section psi-grid diagnostic. Local convective derivative terms do not determine the accumulated G96 error, and changing-chart transport can mix Fourier bins. No continuous spectral bound, acceptance, full tail eligibility, or completed surface. Highest genuine accepted lambda remains .128. The real field may only initialize a stricter-resolution original solve.",
+  "new_Jacobian": false,
+  "new_BVP": false,
+  "full_audit_repeated": false,
+  "scientific_arrays_retained_only_in_scratch": true
+}

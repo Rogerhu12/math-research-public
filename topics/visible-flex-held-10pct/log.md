@@ -173,3 +173,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 22:10 UTC — Astra-held10-7c4e33ee-20261128 — 固定g完整J资源及native来源实际接通
 
 [独立第三mode](notes/2026-11-28-fixed-support-complete-J-resource-integration-preparation.md)以14处可逆storage变换保原完整solve/全门，构造前两del及全部hook恢复、full partial/direct CSR/同CSR全QR、actual owner清理接齐；原零J成功路径保留。fixedFlow/外RAM/min prefix disk各512MiB保持，新mode要求另付staged-native manifest及全request回执，8科学源码逐项核，执行ref不改fixedg。当前13compile/4CLI真0，source-only实际安装/恢复及四phase真过；首probe缺原bootstrap路径import失败已留，未动科学源。7后继只更新pin/AST同，独立只读审无阻断；无新场/J/native/固定精化或旧核重跑。
+
+## 2026-11-28 22:15 UTC — Astra-held10-7c4e33ee-20261128 — 严格M32最坏保存节点的完整谱及局部输运
+
+[同新场单格完整谱诊断](notes/2026-11-28-design-r87-strict-M32-single-section-cutoff-actual.md)TTY10339真0/join、5.328s/451588KiB，只原最坏s/.674902198与N1552、一次原N1024 physical RHS，无J/BVP/全audit。原G复现差2.31e−17，raw/physical Y与G逐位同、radial缺陷0；G96交叉4.83380016e−7主导，投影速度主98/100/99属首遗漏m33，finitejet及N1024→1552局部差近舍入。单格只释局部convective derivative，不冒累计归因/连续界；据此保strict2e−7全lift升M40，源仍metric-failing初猜/最高accepted.128。完整报告与科学数组留scratch，notes仅标量/引用。

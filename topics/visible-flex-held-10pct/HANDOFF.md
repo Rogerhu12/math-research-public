@@ -4,7 +4,7 @@
 
 ## 1. 规则、认领与实际拉取
 
-- 最近实际pull后双README已读锚 `fa29082de7248516f4b6ee0c5453fd1c47a67f7b`（2026-11-28 22:11 UTC）。
+- 最近实际pull后双README已读锚 `2434e71b581b0060e45caa1fe67e48d06531b4e5`（2026-11-28 22:15 UTC）。
 - 私库QUEUE已认领e96d935de69d7e96381ba17732e6f92350654b2a；最近实际pull `305b19dfb84bc733064bdbc2f9f8dbc3ababada7`（2026-11-28 21:58 UTC），根/课题README空diff，QUEUE仍本会话/2026-11-28进行中。最迟22:58 UTC再pull。
 - 每结论push前pull/rebase并核双README，变更只读差异立即照做；锚记本节。NFF立刻rebase/push循环至成功，绝不force。PAT只CLI；H<10KB、单MD<100KB、课题<200MB，科学数组/可再生证书不进Git/Release。根§12不另设审批/重跑门；§16新agent显式gpt-6.2-astra/ultra/forknone。
 - 完成必须同一完整g/参数/t域的连通闭C²嵌入连续族：H有内点且径≥.2D、整像held≥.1D（不对齐）、全E3δE>0、全时reach≥.03D、全域全时metric≤1e−6；空间/频率/时间精化到机器或求解容差，多t小网格并说明严格存在差距，之后提高比例。λ<1/有限pair/条件预算不冒完成。
@@ -16,7 +16,7 @@
 
 **最高整BVP接受仍[λ=.128/M24](notes/2026-11-28-design-single-gentle-r87-strict-lambda128-mapped-input-recovery-actual.md)**：1185点，RMS1.9949890856595675e−7、metric6.362597622681736e−7、physicalBC2.0279039207175011e−19，mean1168/δ.06809994455035266；8全步/0拒，502.007s/699648KiB。run683d916f…，out `held10-design-work/R87-strict-mapped-material-continuation-20261128/attempt-001`；完整原hash见链接，非新λ进展。
 
-**[最新严格λ=.256/M32真终态](notes/2026-11-28-design-r87-lambda256-M32-strict-metric-actual-terminal.md)，未接受**：TTY66643于21:52:42.585510 UTC真join0/全部owned0，1835.8548s/峰1052684KiB。3张mesh/5完整factor（21步=19全步+1/2+1/32），1347点RMS1.9939392853265362e−7、physicalBC7.009221141426285e−17过门，metric1.285293759938772e−6失败。最坏G/a²−1在s=.6749021980436524，主bin96=3M、abs4.844352908292641e−7；E主bin96/F主bin102。δ=.06810713676653116/mean1552。out `held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128`；run `e0d745d22d9079014073a58ebdab8d6aef2b4a192efe20c5cd64e14076a08ea9`，raw `cadad1a16ffc72a712994e62bc7151436f33a0631b015d3291c0f1d6d0a1cb93`，physical `b1c79a3701d8352484b8fdb276adf760b7947894fe845ca7413a7969ac0fdcc2`。继续同新收敛场单径向完整谱/重建分解，无新J；若升模保严格tol，不把未接受raw当割线接受锚。
+**[最新严格λ=.256/M32真终态](notes/2026-11-28-design-r87-lambda256-M32-strict-metric-actual-terminal.md)，未接受**：TTY66643于21:52:42.585510 UTC真join0/全部owned0，1835.8548s/峰1052684KiB。3张mesh/5完整factor（21步=19全步+1/2+1/32），1347点RMS1.9939392853265362e−7、physicalBC7.009221141426285e−17过门，metric1.285293759938772e−6失败。最坏G/a²−1在s=.6749021980436524，主bin96=3M、abs4.844352908292641e−7；E主bin96/F主bin102。δ=.06810713676653116/mean1552。out `held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128`；run e0d745d2…/raw cadad1a1…/physical b1c79a37…（完整SHA见本节终态链接）。[单格诊断](notes/2026-11-28-design-r87-strict-M32-single-section-cutoff-actual.md)10339已真0：saved-node raw/physical Y/G逐位同、径向RHS缺陷0，G96交叉项主导，局部投影主98/100/99属首遗漏m33。仅局部、不冒累计因果；据此准备同完整未接受场全lift到M40/strict2e−7，无新accepted锚。
 
 恢复未接受nodal时同时核两种latest指针、完整文件及原事件次序；新mesh preJ可晚于旧mesh Newton，不固定优先文件名。旧97ec/64fb/5308仅历史，不覆盖最终完整raw。
 

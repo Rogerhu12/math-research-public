@@ -6,6 +6,8 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[同新场单格完整谱诊断](notes/2026-11-28-design-r87-strict-M32-single-section-cutoff-actual.md)已真返：最坏s恰保存节点、raw/physical Y/G同、radial RHS0，局部投影首遗漏m33=98/99/100显著，有限jet和角求积差近舍入。下一保原全参数/网格/PPoly+lift、原严格tol2e−7升M40；不是accepted source，也不把一格S项当累计G96因果证明。
+
 [66643严格终态](notes/2026-11-28-design-r87-lambda256-M32-strict-metric-actual-terminal.md)已明确strict2e−7下1347点RMS/BC过而metric1.28529376e−6拒绝，G主计算ψ bin96=3M；最高真实accepted仍.128。先同新完整收敛场分解谱/重建，不把单bin猜成原因；如指向截止，再同全lift/严格tol升M40区别于旧松tol平台。
 
 原R53 δ-design晚返已到λ=.128/M48全原门通过（metric1.59049982984e−7、1219点）；原.256域失败、.192 MemoryError，截止attempt011未知。完整标量及来源见 [旧执行末态](notes/2026-11-28-design-previous-frontier.json)。继续时使用最高真实锚，必要再生丢失raw不计新进展。现有跨M完整lift割线只改变未接受初猜，所有原solver/RMS/BC/metric门不变。若高M稀疏LU耗尽内存，改善执行/矩阵组织或用本仓库Actions，不以资源失败排除数学支。
