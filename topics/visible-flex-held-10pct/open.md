@@ -81,3 +81,5 @@
 ## 6. 备用数学方向（保留原O1–O13）
 
 原Gauss–Codazzi完整BVP、四重核心/双模共振、真实混合首cell、短cut、旧m3联合支等全部成功/失败见继承open对应O1–O13与results索引。只有新输入、方向或表示有实质理由时再做；不重新计算已登记低幅闭图/障碍。R8退化入口唯一延拓、完整核支和真全局边值可解性仍独立，不能靠有限方阵计数或单个近核推存在/不存在。当前优先原R53的实际λ1和真正全尾。
+
+[完整同场时间证书整合入口](notes/2026-11-28-actual-linear-time-certificate-preparation.md)已准备并实际compile/help，需真正新own fixed场的全部11组件时间常数、空间H₂/γ和whole metric/geometry后消费；未支付基础场、实际时间精化、全空间Cauchy或README其余标准，不以符号n收尾。

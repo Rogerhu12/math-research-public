@@ -1,0 +1,66 @@
+{
+  "status": "same_field_R98_R99_certificate_entry_prepared_no_actual_field",
+  "source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_actual_linear_time_certificate.py",
+    "sha256": "04d507ec26ccc644535ec9211640a8b79630b7b7362202edee5582a098c6a834"
+  },
+  "actual_preparation": {
+    "status": "complete_time_certificate_consumer_compile_and_help_only",
+    "source": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_actual_linear_time_certificate.py",
+      "sha256": "04d507ec26ccc644535ec9211640a8b79630b7b7362202edee5582a098c6a834"
+    },
+    "commands": [
+      {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "-m",
+          "py_compile",
+          "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_actual_linear_time_certificate.py"
+        ],
+        "returncode": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_actual_linear_time_certificate.py",
+          "--help"
+        ],
+        "returncode": 0,
+        "stdout_sha256": "50c8a457f8841f9b5ca13bb5ab66ef449769404ec50178fa7251a07381c11b0a",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "seconds": 0.42684118899887835,
+    "maximum_children_RSS_KiB": 11520,
+    "actual_complete_field_or_fabricated_input_loaded": false,
+    "full_certificate_bound": false,
+    "numerical_field_or_time_mesh_evaluated": false,
+    "mean_or_BVP_or_native_called": false,
+    "mathematical_theorem_checks_repeated": false
+  },
+  "preparation_receipt": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-root-preparation/linear-time-certificate-20261128-a/preparation.json",
+    "sha256": "6170b012cb4f90cad175251abc9063e738de442f837b0dab05772d08d46a3458"
+  },
+  "note": {
+    "path": "topics/visible-flex-held-10pct/notes/2026-11-28-actual-linear-time-certificate-preparation.md",
+    "sha256": "a2c39f2479ba334dddd6d53f3e2fb6a0e91a6b5950459826e59f66b81af97d71"
+  },
+  "actual_pinned_source_hashes_checked": {
+    "qr_fixed_complete_time_bounds.py": "c77441a8efd151fd8e6f8c1d3d7ed80b95ef29481a5b5228d2bf4a1f1e8e7a18",
+    "qr_fixed_complete_spatial_hessian.py": "0eca24ebb745254d695ea73b128010b49f8d1cb483c4d341e165059cfcb26e27",
+    "qr_fixed_geometry_entry.py": "f7d03306323bf11f5ab83e2e22926932c7aff0322621ec94d413383c286fdef0",
+    "closed_map_complete_metric.py": "4a2a799b49f01d8eb70925b4cf406d7ef39192f1faf80448fbf73cf3216d6fad",
+    "linear_time_geometry_transfer.py": "b8e2f64f0a09d2d0629b98e9d8350d160807474919f17350f8b54933949607b5",
+    "rational_time_jet_bounds.py": "2fe82629e52bc916e2624403b111ca021290c8f57aa55791b9a2ff8511b3e3af"
+  },
+  "full_actual_input_binding_executed": false,
+  "whole_ideal_interpolant_certificate_returned": false,
+  "original_metric_and_reach_targets_changed": false,
+  "geometry_homotopy_and_metric_interpolant_scopes_separated": true,
+  "actual_held_set_or_E3_endpoint_certificate_newly_paid": false,
+  "readme_completion_claimed": false
+}

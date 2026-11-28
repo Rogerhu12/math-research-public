@@ -113,3 +113,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 — 实际环境恢复与原文件、两库拉取协调
 
 21:01后exec真实恢复；原97ec NPZ、.128/.064 run/raw/physical及1310原终态两件均实际SHA相同，没有重生旧输入。断线publisher94831句柄已不存在，不能补称其退出码；本地实际HEAD7960bfd且仅一自有未推提交，正常rebase保留已发布379c065/dc3c96两条断线记录与原终态。21:07实际public拉取0880e745、private拉取f7d646ee；根/课题README对既读锚均空diff，QUEUE仍本会话进行中；GitHub API实际403限额后未再调用，恢复原终端Git。43项checker及其原comparison也完整留存，不机械重测；新lifetime/launcher v2真实compile/help通过，下一从字面97ec按原资源门继续。
+
+## 2026-11-28 — 同一真实完整场的时间误差与全局几何证书整合
+
+[整合入口](notes/2026-11-28-actual-linear-time-certificate-preparation.md)严格绑定同actual own accepted/source/packet/mean/native/g/全atlas与11组件R98、空间Hessian、whole metric和其真实geometry引用；η/R/σ/K不手填，六数学生产者实SHA同。使用B₂=γH₂及原Fraction R99，整条直线同伦embedding/reach与理想线性族metric旗标分开；无interval参数时给这组充分界首次达原1e−6/.03目标的整数，余量不足记unresolved不作不可能。真实compile/help均0、0.426841189s/11520KiB；无模型初始化、BVP、native、旧证明重跑、实际own输入或新时间n。源码和原准备记录已从断线前文件实际hash同，未把恢复冒新运行。

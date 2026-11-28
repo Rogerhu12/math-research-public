@@ -6,7 +6,7 @@
 
 ## 1. 已读规则与真实拉取
 
-- 最近实际pull后双README已读锚 `f786c59d27bf1177b12af35d915779a86fa2baa9`（2026-11-28 21:08 UTC）。
+- 最近实际pull后双README已读锚 `a2c633bdb324b8d6bd372d6bc3e37ac55569dc44`（2026-11-28 21:09 UTC）。
 - 私库QUEUE认领e96d935de69d7e96381ba17732e6f92350654b2a；恢复后实际pull `f7d646ee2b7ac292ca735e99fe5b934e615d5dcf`（2026-11-28 21:07 UTC），相对436516b6ca双README空diff；QUEUE仍本会话/2026-11-28进行中。最迟22:07 UTC再pull。
 - 断线期间API读锚f5f210e6133aa75c8df7a5f55718dd5575841a9a/私库95069b41；仅API检查不冒pull，详原恢复记录。现终端Git恢复，API已报限额不再调用。
 - 每结论push前pull/rebase并核双README差异；有变只读差异立即照做，锚记本节。NFF立即循环rebase/push至成功，不force。根§12不另设审批/复核门，§15科学数组/网格仅scratch，§16新agent明确gpt-6.2-astra/ultra/forknone；PAT仅CLI，H<10KB、单MD<100KB、课题<200MB。
@@ -16,7 +16,7 @@
 
 [R87](results/R87-single-gentle-ramp-half-curvature-held-window.md)：q=warp=.012、k=.5/S=.675/b=.3、phase4/5、held27/50，六段单缓坡首升速0→9/20。原线性根δ=.06809451565377872/r=1.1349085942296453、calibration/profile已按原SHA恢复；不重搜根/旧高k筛选。
 
-**最高真实接受仍[λ=.128/M24](notes/2026-11-28-design-single-gentle-r87-strict-lambda128-mapped-input-recovery-actual.md)**：1185点/RMS1.9949890856595675e−7/metric6.362597622681736e−7/physicalBC2.0279039207175011e−19/mean1168/δ.06809994455035266；8全步/0拒、502.007s/699648KiB。run `683d916f31de1406defc42fd7630efdc127aaf093e529ed7ab8b2030c1ec7d9c`，out `held10-design-work/R87-strict-mapped-material-continuation-20261128/attempt-001`。只恢复历史前沿，非新λ进展。
+**最高真实接受仍[λ=.128/M24](notes/2026-11-28-design-single-gentle-r87-strict-lambda128-mapped-input-recovery-actual.md)**：1185点/RMS1.9949890856595675e−7/metric6.362597622681736e−7/physicalBC2.0279039207175011e−19/mean1168/δ.06809994455035266；8全步/0拒、502.007s/699648KiB。run683d916f…，out `held10-design-work/R87-strict-mapped-material-continuation-20261128/attempt-001`；完整hash见链接，只恢复历史前沿。
 
 **继续用完整未接受λ=.256/M32检查点 `97ec9d07c25d18cd7da7dbade7d5f0902fc1c48b3bbad2ee5b22abe432ed4279`**：1185×97及p32/pscale，已保两接受Newton步；原路径 `held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000/latest-unaccepted-nodal-checkpoint.json`。已付完整两源lift/β2初猜不重算，诊断physical不替该状态。原RMS2e−7/physicalBC2e−9/metric1e−6及全部未知不变。
 
@@ -24,12 +24,14 @@
 
 ## 3. 最新实际工程终态与下一必要方向
 
-**当前无活BVP。** TTY1310从97ec于20:27:04.295585 UTC启动，20:27:35.449486 UTC真join：child−9/tool247/remaining_live_members0，31.1564s/517388KiB。只有initial_domain_pass，未preJ/partials/CSR/factor，无新Newton/RMS/metric；三store根不存在，无J可保，97ec不变。[原启动](notes/2026-11-28-design-r87-complete-J-storage-actual-start.md)、[原实际终态](notes/2026-11-28-design-r87-complete-J-storage-pre-J-actual-terminal.md)及[断线恢复记录](notes/2026-11-28-design-r87-complete-J-storage-pre-J-terminal-recovered.md)各保原字节/完整argv/sourcehash，恢复记录不冒原38KB文件。
+**当前唯一BVP：TTY88776**，2026-11-28 21:08:40.975575 UTC真实spawn；原97ec/λ.256M32、RHS/Jac8，command5011547a942d065925d31cdd79ede3004cf4ec6be5c0064dfcd137899fa1b6c0。fresh RAM5985193984B/盘1844400128B过原门；尚无新接受。新lifetime+v2源码冻结，work/R87-strict-lambda256-M32-lifetime-complete-J-recovery-20261128。
+
+旧TTY1310从97ec于20:27:04.295585 UTC启动，20:27:35.449486 UTC真join：child−9/tool247/remaining_live_members0，31.1564s/517388KiB。只有initial_domain_pass，未preJ/partials/CSR/factor，无新Newton/RMS/metric；三store根不存在，无J可保，97ec不变。[原启动](notes/2026-11-28-design-r87-complete-J-storage-actual-start.md)、[原实际终态](notes/2026-11-28-design-r87-complete-J-storage-pre-J-actual-terminal.md)及[断线恢复记录](notes/2026-11-28-design-r87-complete-J-storage-pre-J-terminal-recovered.md)各保原字节/完整argv/sourcehash，恢复记录不冒原38KB文件。
 
 新全Jac存储根本未被进入，不判其效果。[已核核心死数组释放](notes/2026-11-28-analytic-support-dead-array-release-receipt.md)在原_support_fields仅插del angle/del si；真97ec全部32参数/13原GL角，43项全返回/缓存同，原式与批8不变，无J或生产RSS收益结论。现接原RHS/BC相位观察及既有trim，新入口已实际compile/help通过，待Git协调后原门实启；cgroup不可读、终止原因未证。launcher f89终态键误写remaining，实际为remaining_live_members；独立v2修，旧source保留。本次无store，故没有漏删实物。字段修复本身不作同布局重启理由。若未来真CSR-return后才终止，先保完整自有backing/layout和同Y/p/h/source绑定，由analytic判断合法复用；不把半写文件当J。
 
 [17原节点全变量实核](notes/2026-11-28-design-r87-complete-partial-csr-storage-actual-check.md)已逐字付SciPy/direct16/mapped3三CSR阵、dpm副作用、完整QR/统计，partials在QR前真释放，无二次CSR。29992记录器失败的已付physics复用到30853真0，不重测。实际1185点全J尚未返回。
-[磁盘策略](notes/2026-11-28-analytic-complete-storage-disk128-preparation.md)独立显式512→动态至少128MiB：当前未分配输出45174218B+有界日志50331648B+外余33554432B由134217728B覆盖，每mesh重算；全盘门879505408B、RAM门1867210752B及RAM余量512MiB保持。真free/fallocate、全部数学门不变，逻辑mapped不抵RSS。
+[磁盘策略](notes/2026-11-28-analytic-complete-storage-disk128-preparation.md)当前动态外余134217728B已覆盖完整输出/有界日志/外余，每mesh重算；全盘门879505408B、RAM门1867210752B及RAM余量512MiB保持。真free/fallocate、全部数学门不变，逻辑mapped不抵RSS。
 [增量factor准备](notes/2026-11-28-analytic-incremental-complete-factor-preparation.md)全m−2四阵/六endpoint，原算术/solve保全；逐record映射/死edge释放尚无真实矩阵执行。其backing预分配不代表constructor返回；1310仍postconstructor版。80642/77523/20732真实不同相位终态见档，均不作数学排除。
 
 ## 4. 真λ1后的完整执行链
@@ -40,6 +42,7 @@
 - [own全几何](notes/2026-11-28-tail-own-fixed-qr-complete-geometry-entry.md)→原123/10舍入→同width全tables/metric/cut；[全活动矩](notes/2026-11-28-tail-own-fixed-qr-third-activity-entry.md)保全尾/mean/字面柱长。真pair由全尾和[R97全prefix/cut C²](notes/2026-11-28-analytic-complete-prefix-c2-entry.md)消费完整共同Fraction格/全模/mean；有限差非Cauchy。
 - [R98完整11组件collector](notes/2026-11-28-tail-r98-complete-time-bound-collector.md)已接上下prefix/cut、柱、上下finite/deep/内环/Cartesian帽，真Γ5/角四阶/全谱/全部图连接项；49项精确代数及原prefix114项真过，未有实际三常数。[线性时间入口](notes/2026-11-28-actual-linear-time-refinement-preparation.md)保全6jet/4-8-16-32层与原finite-prefix mean初始化；理想界和有限GL/舍入诊断分开，无实际运行、η或收敛。
 - [R99完整空间Hessian入口](notes/2026-11-28-tail-r99-complete-spatial-hessian-entry.md)现消费同一真R98 summary，覆盖同11组件、全高度零模/真实背景/共弧长/Rθ/Cartesian图；仅完整实际覆盖发H₂/γ/B₂。三compile/help和30项纯代数真0，无actual own输入，基础常数仍欠。
+- [同场时间证书整合](notes/2026-11-28-actual-linear-time-certificate-preparation.md)绑定真实R98/H₂/whole metric/geometry全部身份，原Fraction helper给理想线性族metric及整条直线同伦embedding/reach，旗标分开；6源实hash、compile/help真0，无actual own输入或新n。
 - [全mesh](notes/2026-11-28-explicit-full-phase-mesh-entry.md)同g/全模/同phase/held。帽默认r=a/2，变化须贯穿map/metric/geometry/activity/mesh/time；科学数组/网格只scratch及再生命令/hash。
 
 ## 5. 已付数学与尚欠输入
