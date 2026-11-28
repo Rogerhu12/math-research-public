@@ -37,7 +37,6 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!-- visible-larger-parallel-47:end -->
 <!--run45-coframe-phase-->45 [实测](notes/run45-coframe-phase-46163490136-1.json) 双README真pull c0bbc76844845379771d5e5700340909084d9100
 <!--run44-shared-rim-phase-->44 [实测](notes/run44-shared-rim-phase-46160123014-1.json) 双README真pull cad924dd8ff9f578e9589a70ccbf5058ba4d7658
-<!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) 96121ac6bc48468608d36e477400f66c43480fdf
 <!--r787-publish-->R787 [全部返回](notes/r787-preloaded-long-wall-fits-46185392774-1-index.json) [每次双README真读](notes/r787-preloaded-long-wall-fits-46185392774-1-reads.json) ed9a78215c249cd64f50d8a5f5b714007fa70cf6
 <!--r792-publish-->R792 [全部返回](notes/r792-run55-entire-rectifying-spheres-46185844571-1-index.json) [每次双README真读](notes/r792-run55-entire-rectifying-spheres-46185844571-1-reads.json) 58f2afac8262d6f2736323de85afd776cbc0482b
 <!--run51-circular-free-ring-->51 [实测](notes/run51-circular-free-ring-46178008636-1.json) 双README真pull 5bb892d83a2805f823534382fa2ca4f349fee9bc
@@ -50,3 +49,4 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull c3197b1b54b2c6f05d95349bb5b6f3330cee53b0
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 8927cc0f494701210317c814c3f82b514dbef938
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 00c8b746fa52a9f69baaf96104f14a90842a633e
+<!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) 7f13811fc31cb56e7df7621869ff79e5c0a12f69
