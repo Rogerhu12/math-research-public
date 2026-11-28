@@ -1,0 +1,130 @@
+{
+  "kind": "actual_complete_M40_original_port_with_bounded_private_point_cache",
+  "written_utc": "2026-11-28T22:51:30.506020+00:00",
+  "actual_tool_session": 71200,
+  "actual_tool_exit_code": 0,
+  "execution": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-M40-bounded-point-cache-port-20261128-a/execution.json",
+    "sha256": "f7f754e249726d0060516a27282d6a5cd666f823b75a5db9fced46beed972e7e",
+    "bytes": 23611
+  },
+  "command": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-M40-bounded-point-cache-port-20261128-a-command.json",
+    "sha256": "a3a3f3bd60b0011fc559c58b5325be46347f214fc74d8425d029557b6ba3b6e5",
+    "bytes": 16200
+  },
+  "start": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-M40-bounded-point-cache-port-20261128-a-observer/first-original-command-started.json",
+    "sha256": "361c5c5974fdce1136e7751e1605b909e3ba1a4e06e6652fd21493043a96862c",
+    "bytes": 6583
+  },
+  "terminal": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-M40-bounded-point-cache-port-20261128-a-observer/actual-original-command-terminal.json",
+    "sha256": "92c6205d0fc95a5185fad759a949ed8df71f0cced90a51d630edb93773b59798",
+    "bytes": 10493
+  },
+  "complete_port": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-M40-bounded-point-cache-port-20261128-a/linear-port.json",
+    "sha256": "cae40ae811e5b50276435f88436a1d0a58fb0c5c38638a281634ba86fd41597f",
+    "bytes": 4876
+  },
+  "complete_existing_M32_port": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-material-continuation-20261128/port-M32.json",
+    "sha256": "2be7db12b977a95afe9ad4fa127faf3e92dddd6f2487a9978630e489a69684c6"
+  },
+  "actual_cache_storage": {
+    "kind": "bounded_complete_tail_point_cache",
+    "capacity_per_entry": 2048,
+    "chunk_rows": 128,
+    "maximum_packed_bytes": 67108864,
+    "registered_entries": 1440,
+    "packed_bytes": 39823360,
+    "peak_packed_bytes": 39823360,
+    "has_calls": 35420757,
+    "misses": 443177,
+    "get_calls": 34977580,
+    "set_calls": 443177,
+    "fifo_evictions": 0,
+    "whole_entry_evictions": 0,
+    "complete_numeric_fields_retained": true,
+    "original_point_miss_arithmetic_unchanged": true,
+    "retained_entries": 433,
+    "retained_points": 443177
+  },
+  "actual_existing_lower_mode_compatibility": {
+    "parameters": true,
+    "cut": true,
+    "common_modes": true,
+    "common_linear_slopes": true,
+    "complete_target_modes": true,
+    "complete_target_linear_slopes": true
+  },
+  "actual_worker_exit_events": {
+    "events": [
+      {
+        "reason": "close",
+        "returncode": 0,
+        "calls": 0,
+        "unix_time": 1795906190.484148,
+        "stderr_path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-M40-bounded-point-cache-port-20261128-a/linear-port.unused_worker_stderr.log",
+        "stderr_bytes": 0
+      }
+    ]
+  },
+  "actual_seconds": 22.486010707001697,
+  "actual_join_utc": "2026-11-28T22:49:50.820887+00:00",
+  "actual_owned_cleanup": {
+    "leader": {
+      "pid": 6,
+      "state": "R",
+      "ppid": 5,
+      "pgid": 6,
+      "sid": 6,
+      "start_ticks": 2048958,
+      "uid": 1000
+    },
+    "returncode": 0,
+    "initial_live_members": 0,
+    "remaining_live_members": 0,
+    "signals": [],
+    "leader_observed_with_WNOWAIT": true,
+    "leader_reaped_only_after_session_cleanup": true,
+    "all_signals_bound_to_original_owned_session": true
+  },
+  "kernel_joined_children_maxRSS_KiB": 300192,
+  "maximum_sampled_single_process_RSS_bytes": 307666944,
+  "original_profile_quadrature_RK_modes_and_gates_retained": true,
+  "original_point_miss_arithmetic_retained": true,
+  "new_source_role": "independent_private_cache_storage_branch",
+  "original_shared_source_unchanged": true,
+  "maximum_packed_cache_bytes": 67108864,
+  "capacity_per_entry": 2048,
+  "Map_keys_SameValueZero": true,
+  "all_original_point_geometry_and_integral_fields_kept": true,
+  "consumer_is_read_only": "closing_recalibrated_tail.physicalCell reads z.g/A/B/dA/dB and returns a new physical profile object; weighted wrapper installs new integrand before any point memo is populated",
+  "no_new_BVP_or_nonlinear_tail_response": true,
+  "highest_accepted_lambda_unchanged": 0.128,
+  "actual_numeric_cache_contract_probe": {
+    "tool_chunk": "f490c5",
+    "actual_exit_code": 0,
+    "no_physical_input": true,
+    "checked": [
+      "SameValueZero_zero_key",
+      "complete_numeric_schema",
+      "signed_zero_values",
+      "subnormal_and_maximum_finite_values",
+      "nonfinite_numeric_values",
+      "set_returns_cache",
+      "miss_returns_undefined",
+      "FIFO_only_evicts_stored_copy",
+      "existing_key_update",
+      "clear_releases_packed_blocks"
+    ]
+  },
+  "source_hashes": {
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/bounded_tail_point_cache.mjs": "7cc1a5109bd654d8b69b3dfec9120097d9d76ff12bae38f99aebbfdbce626946",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/export_bounded_point_cache_port.py": "052f587495fa1a5178a9c13183dcc53f07d986d525b392e964a7265c065a4074",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-M40-bounded-point-cache-port-20261128-a/source/scripts/closing_recalibrated_tail.mjs": "3f356b4bafe257c3bab45e9c73825e4872a3d1b579b11e7c9dbcec9b456b44cb",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-M40-bounded-point-cache-port-20261128-a/source/scripts/held10-bounded-point-cache.mjs": "7cc1a5109bd654d8b69b3dfec9120097d9d76ff12bae38f99aebbfdbce626946"
+  }
+}

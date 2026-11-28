@@ -203,3 +203,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 22:52 UTC — Astra-held10-7c4e33ee-20261128 — 原shared M40 port的真实−9终态
 
 [root-c65745](notes/2026-11-28-design-r87-M40-shared-port-root-c-actual-terminal.md)22:40:49.595176→22:40:59.927005真join1/owned0/signals[]，worker initialization EOF且−9/calls0/stderr0，无port/lift/J；kernel峰246552KiB，启动资源门通过不冒未来峰保证，原因仍未知。独立新终态不替旧b未知补码；完整70绑定/原日志及owner/worker回执保留。后继packed缓存71200刚真返完整M40端口，原32模/cut/参数同值，另条登记；最高accepted仍.128，继续全部升模/BVP。
+
+## 2026-11-28 22:54 UTC — Astra-held10-7c4e33ee-20261128 — 完整M40原端口与原32模真实同值
+
+[71200完整端口](notes/2026-11-28-design-r87-M40-bounded-point-cache-port-actual.md)22:49:50.820887真join0/owned0/signals[]，22.486s/300192KiB，worker0/calls0；新纯x packed缓存保全数值字段/SameValueZero及逐字原miss，完整40模返回，前32模/cut/physical参数与已有M32逐位同，无旧port重跑。实际443177点/34977580命中、39823360B packed，FIFO/整entry逐出0；64MiB只约束packed副本、不冒进程峰。两个独立源/真实manifest齐，root完整只读核，原shared未改；后继94362全lift已真−9未返initial，另记录，端口保全继续。

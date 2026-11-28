@@ -4,7 +4,7 @@
 
 ## 1. 规则、认领与实际拉取
 
-- 最近实际pull后双README已读锚 `69b310c3522afad69e04a5de543927d567fd9756`（2026-11-28 22:52 UTC）。
+- 最近实际pull后双README已读锚 `0b52a5074c22258f9b419a7655ffdee94a3c5942`（2026-11-28 22:56 UTC）。
 - 私库QUEUE认领e96d935de69d7e96381ba17732e6f92350654b2a；最近实际pull `d8e3339af815703a6c0b0f823e1ad171ce52864c`（2026-11-28 22:37 UTC），双README空diff、QUEUE仍本会话/2026-11-28进行中。最迟23:37 UTC再pull。
 - 每结论push前pull/rebase、核双README；有变只读差异立即执行，锚记本节。NFF立即rebase/push至成功，不force。PAT只CLI。H<10KB、单MD<100KB、课题<200MB；§15科学/可再生证书数组不进Git/Release。§12不另设审批/重跑门；§16新agent显式gpt-6.2-astra/ultra/forknone。
 - 完成须同一完整g/参数/t域的连通闭C²嵌入连续族：H有内点且径≥.2D、整像held≥.1D（不对齐）、全E3δE>0、全时reach≥.03D、全域全时metric≤1e−6；空间/谱/时间精化到机器或求解容差，多t小网格并说明严格存在差距，之后提高比例。λ<1、有限pair、条件预算均非完成。
@@ -24,7 +24,7 @@
 
 shared-port-b真启动后工具中断丢TTY，latest止0.507s/无port/terminal；匹配nonce终止请求无响应，独立PID namespace不能证明退出，保持未知。独立[root-c65745终态](notes/2026-11-28-design-r87-M40-shared-port-root-c-actual-terminal.md)22:40:59.927005真join1/owned0，Node−9/calls0/stderr0、峰246552KiB，无port；不判OOM/数学失败，也不替b补造回执。
 
-**完整M40 port已真返**：新独立packed point cache只改纯x缓存表示，71200于22:49:50.820887真join0/owned0、22.486s/300192KiB。port SHA cae40ae811e5b50276435f88436a1d0a58fb0c5c38638a281634ba86fd41597f；前32 modes/slopes及完整cut/physical参数与已付M32逐位同，新增33–40实返，worker0/calls0。out `held10-design-work/R87-strict-M40-bounded-point-cache-port-20261128-a`，packed39823360B、443177点、34977580命中，无逐出。design唯一主owner接9e显式--port全M32→40 lift，再strict BVP；不是新的接受场。
+**[完整M40 port已真返](notes/2026-11-28-design-r87-M40-bounded-point-cache-port-actual.md)**：新独立packed point cache只改纯x缓存表示，71200于22:49:50.820887真join0/owned0、22.486s/300192KiB。port SHA cae40ae811e5b50276435f88436a1d0a58fb0c5c38638a281634ba86fd41597f；前32 modes/slopes及完整cut/physical参数与已付M32逐位同，新增33–40实返，worker0/calls0。out `held10-design-work/R87-strict-M40-bounded-point-cache-port-20261128-a`，packed39823360B、443177点、34977580命中，无逐出。后继9e显式port的全lift94362于22:52:17.032276真child−9/join/owned0，3.028s/368412KiB，c56已装但无initial/transfer，具体最后调用未知。端口保全不重算；design与analytic正接纯点evaluate的完整外层分块/死引用，保持全4096/5120角点与每点原双层GL12，未有BVP或新接受场。
 
 M40/n121/m1347/k40完整J预算：RAM2055150212B、backing1288261632B、output147849216B、disk1436110848B；不得降低资源门换启动。旧mean1552与新mean1936区分。所有未接受恢复同时核latest两指针及事件次序，新mesh preJ可晚于旧Newton；最终raw优先于旧97ec等历史状态。
 
