@@ -17,3 +17,11 @@
 - o1原证；root/o2独核唯一极行、全部边界、固定j量词、Ore因子方向及多项式商证明。不可变候选37910eb9112228924e192be75a68f9f8c4c13d18；原已发§13全部前缀逐字保留。全文纸面，无数学程序。
 - 共享终端失效后继续既有astra24公开publisher；未改workflow或路径边界。root亲读run46182457620/job141094852232日志：τ1/2完成但有限ansatz无末shift非零证书；τ3 right_kernel在3510.1804614589996秒AlarmInterrupt，τ4未开始。不是不存在递推/无核/非零的结论；完整回执另存。
 - 本push规则：公开Actions真实pull至 e51dcb13cd094cfdd67bc764558c66108105673c（2026-11-28T20:45:46.602458+00:00），两README diff为空；本次真实git推送，主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1194 §9.15 与既有 WZ 回执
+
+- 真实J=HW的完整首极：ℓ−1处p²系数消旧极，其后Gauss相邻留数准确相消；W_m旧极整行Saalschütz值为零，新r=0,s=m给8，H首系数1/36和后系数p/2给J的2/9单位。由无穷p证明τ≥2及leading第二因子2K+2τ+1；未宣J等于原𝒰或两jet单位。
+- o1原证，root/o2分别独核全部整性区间、旧极行末参数、8与2/9规范及必要因子；候选f8e03dab5d13617a01dda7b7b6cf0d060dd78579，已发前缀逐字保留；没有数学程序。H在超限前逐字归档before-hahn-next-pole，原所有来源及量词沿链保留。
+- 同步保存既有公开run46182457620/job141094852232真实短回执：τ1/2有限证书范围完成且无末shift非零递推，τ3在QQ(N)求核3510.1804614589996秒触发AlarmInterrupt，τ4未试；实际checkout/pins/镜像/预算完整保留。只消费日志，无重跑、不把timeout说成无核。
+- §9.14已由公开publisher run46188042217/job141112274844真实推983b2c2af8bc9a0b65fe09fb07614707d3dfe913；实际两次pull均至e51dcb13cd094cfdd67bc764558c66108105673c（20:45:28.696274、20:45:46.602458UTC），两README diff为空，attempt1成功。
+- 本push规则：待本公开Actions真实pull --rebase及两README精确diff登记；非快进立即再pull重推，主目标OPEN。

@@ -10,7 +10,7 @@
 
 真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H逐字前态](handoff-archive-2026-11-28-before-highest-first-PD.md)、[最新open前态](open-archive-2026-11-28-before-principal-CM-auxiliary.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H逐字前态](handoff-archive-2026-11-28-before-hahn-next-pole.md)、[最新open前态](open-archive-2026-11-28-before-principal-CM-auxiliary.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：完整一般p与原实际算术来源
 
@@ -22,13 +22,11 @@ H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Rel
 
 [原Dixon/quadric/Hermitian](results.md)的Padé双缺陷、首余项unit、Jordan/normal=12tr(adjQ A²)、六123映射全部p次补偿、D⁶J=B、第7jet和同T三极norm均已付。指定e/K₄、114余项/b₆非零仍开；R1183全张量不代R1192指定C₄a。旧窗口/phase/端点只消费。
 
-[R1194 §§1–9.12](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)原companion Lw=−v/a,w0=0；两零iff P(1/4)=Q(1/4)=0。原全部Whipple/调和/Cauchy伴随及单位外因子已付，余门准确M(1)=I(MZ)=0，首共振2N+1不略。同p=6N+5的全部0≤j≤N有literal W_(N+j)=(-1)^j C_N/(1/2)_j·Σ(n+2/3)_j c_n Δ_+^jh_n；真实balanced Saalschütz与完整Green边界付所有shift，两个p零×至多一p极先合后约化。h至2N，j=N+1不延；不代e/K₄非同时零。全部源/尺度和端点沿open/原文。
+[R1194 §§1–9.15](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)同原Lw=−v/a,w0=0，两零iff P(1/4)=Q(1/4)=0；完整Whipple/调和/Green及unit外因子已付，余门准确M(1)=I(MZ)=0，首共振2N+1保留。§12全部0≤j≤N的同源Newton矩已付；h至2N、j=N+1不延。§13–14首极ℓ=(p−2)/3及0≤j≤N完整Gauss单位留数迫任意Q[K]递推L=QH，H=(K+5/3)²E−(K+3/2)(K+7/6)，Q仍多项式，leading二重；§13一重条件不发生。§14已推983b2c2af8bc9a0b65fe09fb07614707d3dfe913。
 
-[R1194 §9.13](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)原ℓ=(p−2)/3首极与R₀=−2(ℓ!)²/[(4/3)_ℓ(3/2)_ℓ]单位已付；固定分母例外、N+τ≤ℓ及全段leading非零条件保留。下节加强为二重leading，其一重条件不发生。
+[R1194 §9.15](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)真实J=HW在0≤K<m−1全p整；W_m旧s=ℓ行的Saalschütz值准确零，新s=m,r=0项给pW_m=(−1)^m8(m!)²/[(4/3)_m(3/2)_(m−1)]单位。故pJ_(m−1)=(−1)^m2(m!)²/[9(4/3)_m(3/2)_(m−1)]单位；任何W递推阶τ≥2，leading必含(3K+3τ+2)²(2K+2τ+1)。未把e/W_N两零转成J的足够初值，实际源与共同零仍开。
 
-[R1194 §9.14](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)同原W在首极后0≤j≤N准确有pW_(ℓ+j)=R₀(5/6)_j(1/2)_j/(j!)²且全unit。先固定j再取无穷p得到严格Q(K)恒等式，故任意固定多项式递推L=QH，H=(K+5/3)²E−(K+3/2)(K+7/6)。最高极阶首末槽证明Q也为多项式，leading必含(3K+3τ+2)²；§9.13的一重前提不发生，不能据其条件式宣unit强迫。实际J=HW仍需原双和读取，未认作𝒰或原e/K₄；共同零未排。
-
-[原双WZ请求](notes/2026-11-28-original-hahn-companion-double-wz-method.md)固定原literal-N双和，换s,t后全三角边界已付。仅QQ(N)[s,t]阶1–4exact证书（最大210×246），两独立恒等校验后才审固定小N转录；不扫prime/拟合。3600/90秒预算，外层3570+kill30；pins见request。已推12fab4ff，run46182457620/job141094852232已于20:40:25UTC失败：τ1/2有限ansatz无末shift非零证书；τ3求核在3510.18秒软预算中断，τ4未开始。完整回执正在登记，无非零结论，不重跑旧窗。
+[原双WZ请求](notes/2026-11-28-original-hahn-companion-double-wz-method.md)固定原literal-N双和，换s,t后全三角边界已付。仅QQ(N)[s,t]阶1–4exact证书（最大210×246），两独立恒等校验后才审固定小N转录；不扫prime/拟合。3600/90秒预算，外层3570+kill30；pins见request。已推12fab4ff，run46182457620/job141094852232已于20:40:25UTC失败：τ1/2有限ansatz无末shift非零证书；τ3求核在3510.18秒软预算中断，τ4未开始。[完整失败回执](notes/2026-11-28-original-hahn-double-wz-bounded-attempt-receipt.md)已登记；τ3未决、τ4未试，无非零结论，不重跑旧窗。
 
 ## O2：原Gaussian全good-mask
 

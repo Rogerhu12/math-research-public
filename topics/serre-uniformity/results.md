@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原右因子输出的下一首极与第二个必要前导因子（已证明，R1194 §9.15）**：[R1194 §9.15](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)真实J=HW在0≤K<m−1全p整；W_m旧s=ℓ行的Saalschütz值准确零，新s=m,r=0项给pW_m=(−1)^m8(m!)²/[(4/3)_m(3/2)_(m−1)]单位。故pJ_(m−1)=(−1)^m2(m!)²/[9(4/3)_m(3/2)_(m−1)]单位；任何W递推阶τ≥2，leading必含(3K+3τ+2)²(2K+2τ+1)。未把e/W_N两零转成J的足够初值，实际源与共同零仍开。
+
 - **原首极后的完整 Gauss 留数带与必要多项式右因子（已证明，R1194 §9.14）**：[R1194 §9.14](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)同原W在首极后0≤j≤N准确有pW_(ℓ+j)=R₀(5/6)_j(1/2)_j/(j!)²且全unit。先固定j再取无穷p得到严格Q(K)恒等式，故任意固定多项式递推L=QH，H=(K+5/3)²E−(K+3/2)(K+7/6)。最高极阶首末槽证明Q也为多项式，leading必含(3K+3τ+2)²；§9.13的一重前提不发生，不能据其条件式宣unit强迫。实际J=HW仍需原双和读取，未认作𝒰或原e/K₄；共同零未排。
 
 - **原最高混合 packet 的实际一阶 PD Hodge 矩阵（已证明，R1216）**：[R1216](results/R1216-original-highest-mixed-first-PD-Hodge-cross-matrix.md)在原整E_m实际BT的S=R/(π²)合法PD上，完整first-Hodge图仅generic H_g↔highPS H_b两块。原绝对Čech h_flat=−πρa/w与−Res给K(L,T)=2mΣτ_sL_sT(s)/(r_sA′_s)=m²ΣS(s)T(s)/(r_sA′_s²)，全SS评价使K完美；反向恰转置。全部图为[[0,K,0],[Kᵗ,0,0],[0,0,0]]，核恰centre db/u；自然相反deck和旧块分别n+1,n,n。原mixed BT不是模π²常数；不据此将q延成整BT或认ambient饱和为actual纯Lie。
