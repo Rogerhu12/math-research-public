@@ -126,6 +126,8 @@ R1216在合法 $R/\pi_0^2$ 给全部实际mixed first-PD图，反向恰转置、
 
 **[R1222](results/R1222-original-pure-integral-alternating-form-and-primitive-normal.md)已证原本原法向：** actual Fil isotropy使 $Q=T\Pi$ 对 $\mathscr B$ 自伴，$D_\delta=\delta-\delta^{-1}$ 也是自伴且与 $Q$ 反交换。$\Omega_H(x,y)=\mathscr B(x,QD_\delta y)$ 的全部 $2n$ 非零Smith单位，根恰实际CM Lie饱和线。R1196全log深 $a-1$ 加精确weight $a$ 给全 $P_{\rm all}$ 的 $\pi_0^{-a}$ 整值；真实 $\mathcal D$ 将 $v_H=\pi_0^{-(a+2m)}e_{\rm new}\log_H f(E_mP)$ 放入实际 $W$-Lie格。R1210负返回unit使 $v_{H,+}$ 本原，故 $\lambda_H=\mathscr B(D_\delta Qv_H,\cdot)$ 本原。此处尚不以消单个v代wholeMW或CM jet单位。
 
+**[R1223](results/R1223-original-high-PS-first-PD-and-explicit-pure-Lie-operator.md)已证实际矩阵：** 两条真实拉回先给 $i^*\Psi_T=\pi_0\mathcal D^{-1}\Omega_T$，原 first-PD 的 $K^{\mathsf t}$ 再逐项读实际 Lie。原基中 $Q_H(\sum T_s e_{s^p}/(r_sA'_s))=2\sum(\mathscr DT)_s e_s/(B_s^2A'_s)$；完整 $s^p$、canonical $B_s$ 与杯积因子均保。唯一 $T_A\in\mathbf F_p[B]_{\le n}$ 满足 $\mathscr DT_A=A$，其显示坐标恰实际 CM 核；Wronskian 留数另付自伴。未假 CM 自范数或交叉配对单位。
+
 **准确续门：** 实际余切、主拟极化/Lie、CM饱和核与原完整log本原法向已由R1218–1222支付。继续whole-MW同源消去和原CM轮廓的指定有限jet/whole盘排除。R1036 §§5–7/R1063 §§1–4只对P非挠nonCM paired block给一次C、split-Hecke=F0、全部MW=F0β；P挠块不作rank断言，要用完整第一槽零。原指定C、CM整分裂及全部深盘仍不能用一个aggregate单位替换。
 
 ## O5：原固定 Y 的有效断点

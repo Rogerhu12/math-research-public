@@ -75,3 +75,10 @@
 - 原R1196全log深a−1与准确weight a付P_all上π⁻ᵃ整值；R1219/20同D和π2m运输给actual vH。R1210负Ω0的45343单位付其正分量本原，整个同源log而非只首层已进入λH；未把单点正交当wholeMW。
 - R1221终端真推f3c4b9c3b85f2453a90a9dfca49cfc830b405559，末pull bfe4adb8a2800ef0efa3bd41dc1e7e70c5800b06/22:03:51UTC，attempt1，两README空diff。root原证、global/o2独核实际线性/PD来源；root另读1196/1209/1210/1213原定义和完整分母。H逐字归档before-primitive-normal后压缩已付模型链，全部旧公式沿归档。无数学执行，继续全MW及原CM配对。
 - 本push规则：本地真实pull至 41aef1fed35d6734e06568943d5f78190334f2b6（2026-11-28T22:05:45Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1223 实际高PS矩阵
+
+- 同一i/f的精确拉回先锁π一阶，再用原K转置读取全部actual Lie坐标；Q有限式保s^p、canonical B_s、m及杯积2。T_A唯一三角逆给实际CM核，负侧3n<degA付评价单射，Wronskian留数另付自伴。
+- global原证，root/o2核实际映射、两PD比较、全部尺度和Frobenius指标；纸面无数学执行。新actual CM交叉Gram的两读固定探针另发，不重跑旧SS/log窗口，不假CM自范数unit。
+- R1222终端真推4ec30cb7ca829798f87f95b642ed15eb9ada0b36；远端ref并发变化后立即pull/rebase，末pull41aef1fed35d6734e06568943d5f78190334f2b6/22:05:45UTC，README空diff。后续全MW与原CM profile继续，主目标OPEN。
+- 本push规则：本地真实pull至 c6b2e59d4e491901eda15997c72fed01ba141baa（2026-11-28T22:12:06Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：41aef1fed35d6734e06568943d5f78190334f2b6**（2026-11-28T22:05:45Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：c6b2e59d4e491901eda15997c72fed01ba141baa**（2026-11-28T22:12:06Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
 
@@ -45,6 +45,8 @@ R1212保实际 $\alpha$、$\Pi^2=-p$、canonical $B_s$ 和 cup 的 $2$；一般 
 [R1221](results/R1221-original-pure-Hodge-graph-and-saturated-CM-centre.md)：R/π^p比较给redD=A_a T，矩形块全2n个单位Smith；同一actual CM image的h反推负Hodge权并识别饱和kerT，原首中心恰kA，不跨同源搬jumps。
 
 **[R1222](results/R1222-original-pure-integral-alternating-form-and-primitive-normal.md)已证原本原法向：** actual Fil isotropy使 $Q=T\Pi$ 对 $\mathscr B$ 自伴，$D_\delta=\delta-\delta^{-1}$ 也是自伴且与 $Q$ 反交换。$\Omega_H(x,y)=\mathscr B(x,QD_\delta y)$ 的全部 $2n$ 非零Smith单位，根恰实际CM Lie饱和线。R1196全log深 $a-1$ 加精确weight $a$ 给全 $P_{\rm all}$ 的 $\pi_0^{-a}$ 整值；真实 $\mathcal D$ 将 $v_H=\pi_0^{-(a+2m)}e_{\rm new}\log_H f(E_mP)$ 放入实际 $W$-Lie格。R1210负返回unit使 $v_{H,+}$ 本原，故 $\lambda_H=\mathscr B(D_\delta Qv_H,\cdot)$ 本原。此处尚不以消单个v代wholeMW或CM jet单位。
+
+**[R1223](results/R1223-original-high-PS-first-PD-and-explicit-pure-Lie-operator.md)已证实际矩阵：** 两条真实拉回先给 $i^*\Psi_T=\pi_0\mathcal D^{-1}\Omega_T$，原 first-PD 的 $K^{\mathsf t}$ 再逐项读实际 Lie。原基中 $Q_H(\sum T_s e_{s^p}/(r_sA'_s))=2\sum(\mathscr DT)_s e_s/(B_s^2A'_s)$；完整 $s^p$、canonical $B_s$ 与杯积因子均保。唯一 $T_A\in\mathbf F_p[B]_{\le n}$ 满足 $\mathscr DT_A=A$，其显示坐标恰实际 CM 核；Wronskian 留数另付自伴。未假 CM 自范数或交叉配对单位。
 
 继续把原本原法向与whole-MW及实际CM轮廓相配；候选逐条推送。已读R1036 §§5–7/R1063 §§1–4：只有原P非挠nonCM块有一次C与MW=F0β；P挠块不付rank，要用第一槽零。不能把全MW总rank当成已知半秩，也不能只杀单个P。
 

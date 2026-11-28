@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原高 PS 首 PD 到实际纯 Lie 的显式矩阵（已证明，R1223）**：[R1223](results/R1223-original-high-PS-first-PD-and-explicit-pure-Lie-operator.md)实际 $i^*\Psi_T=\pi_0h_T$ 与原 $K^{\mathsf t}$ 逐项读出 $Q_H$ 的完整有限矩阵，保 $s\mapsto s^p$、canonical $B_s$ 和所有系数。正单位三角唯一解 $\mathscr DT_A=A$ 给 actual CM 核；负侧次数严格小于 $\deg A$，Wronskian 留数直接核自伴。未以矩阵秩代 CM 范数、whole-MW 或首 jet 单位。
+
 - **原实际纯 Lie 的整交替形式与完整 log 本原法向（已证明，R1222）**：[R1222](results/R1222-original-pure-integral-alternating-form-and-primitive-normal.md)actual Fil isotropy给$Q=T\Pi$自伴，$QD_\delta=-D_\delta Q$，$\mathscr B(\cdot,QD_\delta\cdot)$是整交替型，其根准确CM饱和线、全部非零Smith单位。原R1196全log深度/角色与R1219准确$\pi^{2m}$运输，R1210负返回unit给实际完整$v_H$和本原$\lambda_H=\mathscr B(D_\delta Qv_H,\cdot)$。wholeMW与CM jet仍另核。
 
 - **原实际纯 Hodge 图的单位秩与 CM 饱和线（已证明，R1221）**：[R1221](results/R1221-original-pure-Hodge-graph-and-saturated-CM-centre.md)同一$R/\pi_0^p$的两PD标记给$\operatorname{red}\mathcal D=\bar A_a\bar T$，两矩形块全$2n$非零Smith单位。真实CM商/tensor/image的$h$本身强迫新模型负Hodge权，零CM图识别$\ker T$为实际饱和CM线，原正首中心为$kA$。不依一般p同源jumps不变、不认未本原拉回为单位。
