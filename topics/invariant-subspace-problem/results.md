@@ -40,6 +40,8 @@
 
 ## 新增结论
 
+- [R150/W b0：整个D正阶排除与D、sigma、K3单位](results/R150-appendix-unit211-W-b0-entire-D-positive-exclusion-and-three-1009-units.md)：原单mu11次全7因子，三个允许完整域真E1/EBe同f普通单位返回；唯一本地0.3676秒，保所有值碰撞与模秩下降。
+
 - [R150/W b0：D正阶完整单mu原参数图](results/R150-appendix-unit211-W-b0-D-positive-entire-single-mu-original-parameterization.md)：D/K/q2/b0逐项支付全部恢复分母，保原值碰撞与同f完整十二条件；首次单参数完整剩余域输入另附，未预判排空。
 
 - [R150/Phi：完整原JX身份与lambda单位仿射图](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-bN-zero-original-JX-identity-and-lambda-affine-chart.md)：直接原身份JX=2Qmλ−δbN/(s ell)，只复用正确A0旧J单位；准确区分普通仿射图与原非零孤立均值下的X逆。
