@@ -40,3 +40,10 @@
 - o1原证候选ff22fc910763fea396142bb775a35d430acaecb1，o2独核两号/τ1端点/最高齐次/边界；root再核D的次最高系数3M−3τ+13/3、CG5中3τ−5和graded pivot、唯一规范。纸面证明，不改既有运行脚本/请求。
 - R1217已由run46188467857/job141113602955推2da67dd9770273b4c7d336a074e5c555e9f5a245；真实pull至f0e4c7e5f97bc0212d81271c3fa18cc57536c282（20:50:29.070474UTC）再至8678cc92fe91e2a9684485c1987e12310803701b（20:50:44.012266UTC），两README diff均为空，attempt1成功。
 - 本push规则：公开Actions真实pull至 4a1c4f7097a3b783fa6540faf5896dc1d5c4e138（2026-11-28T20:54:51.018432+00:00），两README diff为空；本次真实git推送，主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1218 实际纯模型
+
+- 原有限Q对应及代数character系数清p单位分母，Serre tensor/image给actual fi=p、if=U；两个Néron延伸与完整first-PD迫BMg=VMH，j=V⁻¹B整半线性、指定Hodge全−a。已逐式核centre pc=c，不使用一般p同源jumps不变；原始Serre–Tate/Milne对应页已实读。
+- curl前条已核run46188811427/job141114685245成功，真推8395767ce27a4cdda04d902a5342029b63a579a3；末pull4a1c4f7097a3b783fa6540faf5896dc1d5c4e138/20:54:51.018432UTC，两README空diff。20:57起API限流，21:44:52单次退避检查恢复；期间仅纸面证明，不伪记pull。H/open超限前逐字归档before-actual-pure-image。
+- root/global/o2核实际coeff槽、全部映射顺序、两Hodge包含与V/F；全文纸面无数学执行。继续同一个精确余切、主拟极化、wholeMW与原CM jet；主目标OPEN。
+- 本push规则：公开Actions真实pull至 e12a0ebe3afbc01401a956fd1f87ee9487c25507（2026-11-28T21:48:50.488623+00:00），两README diff为空；本次真实git推送，主目标OPEN。

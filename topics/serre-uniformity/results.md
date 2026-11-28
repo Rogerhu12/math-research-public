@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原最高纯尖点的实际 one-p 模型与特殊 Frobenius（已证明，R1218）**：[R1218](results/R1218-original-one-p-cuspidal-model-and-special-BT-Frobenius.md)用全Weil分支的原Q对应、有限character系数及Serre-tensor真实image，构造同一个 $fi=p,if=U_m$；Néron延伸不需闭嵌入。完整first-PD两包含使 $BM_g=VM_H$，$j=V^{-1}B$ 为整半线性同构，指定模型Hodge全−a。centre $pc=c$ 已核；不调用一般p同源jumps不变，不替指定C/wholeMW。
+
 - **原双 WZ 有限证书空间的精确 curl 商（已证明）**：[原双WZ有限curl商](notes/2026-11-28-original-hahn-double-wz-curl-gauge.md)原实际势T给严格(Δ_tT,−Δ_sT)，两坐标轴和外斜边全保。最高齐次枢轴M+1/3−b非零，唯一规范deg_s P_s≤2与原证书空间严格等价；τ3/4列161→125、246→180。可再消费原右因子必要关系，未执行新运行，不宣压缩后必有递推或τ3秩已知。
 
 - **原实际纯最高商的全小 PD 拉回消失与正权 p 整除（已证明，R1217）**：[R1217](results/R1217-original-pure-quotient-cotangent-divisibility.md)对同一实际纯最高商f，纯crys只有±a且tame整平均保实际格；合法S₀=R/(π^(2m))中Fil真常值。R1216首图核db/u权a−1，故f_k*Fil=0，再同一常数晶体迫全部f*ω⊂π^(2m)Λ。R1215实基准确给+a拉回∈p qΓ±、−a∈π^(2m)qΓ±；Ω_A=πH的一次项也被杀。不宣包含为等式，不定任意非CM格的权/CM首中心，不代whole-MW单位。

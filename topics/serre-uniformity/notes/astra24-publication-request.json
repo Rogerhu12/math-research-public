@@ -1,35 +1,43 @@
 {
   "schema": 1,
   "session": "Astra-serre-24b8836b-20261126",
-  "source_branch": "serre-astra24-publish-hahn-curl-gauge-20261128",
-  "request_id": "original-hahn-double-wz-exact-curl-gauge-20261128",
-  "message": "serre: quotient the original bounded double WZ certificate space by exact curls",
-  "last_read_rules_commit": "8678cc92fe91e2a9684485c1987e12310803701b",
+  "source_branch": "serre-astra24-publish-actual-pure-image-r1218-20261128",
+  "request_id": "original-actual-pure-cuspidal-image-r1218-20261128",
+  "message": "serre: construct the actual one-p pure model and its integral special Frobenius comparison",
+  "last_read_rules_commit": "4a1c4f7097a3b783fa6540faf5896dc1d5c4e138",
   "rules_git_blobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/serre-uniformity/README.md": "6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7"
   },
-  "previous_request_git_blob": "569bbd7089a11ae1de2eaffac782d506c76b9152",
+  "previous_request_git_blob": "6deb7751b2676cc21c624fbe454ffa0f0d775914",
   "files": [
     {
-      "path": "topics/serre-uniformity/notes/2026-11-28-original-hahn-double-wz-curl-gauge.md",
+      "path": "topics/serre-uniformity/handoff-archive-2026-11-28-before-actual-pure-image.md",
+      "previous_git_blob": null
+    },
+    {
+      "path": "topics/serre-uniformity/open-archive-2026-11-28-before-actual-pure-image.md",
+      "previous_git_blob": null
+    },
+    {
+      "path": "topics/serre-uniformity/results/R1218-original-one-p-cuspidal-model-and-special-BT-Frobenius.md",
       "previous_git_blob": null
     },
     {
       "path": "topics/serre-uniformity/HANDOFF.md",
-      "previous_git_blob": "f0c766d0bfb62cd1e582be3734ff806a304ef0c9"
+      "previous_git_blob": "b68d532dc5c4c46b4eda9655f97ac0fe8ba5cfa8"
     },
     {
       "path": "topics/serre-uniformity/open.md",
-      "previous_git_blob": "afd59f3172ae123432ffffc5f9904cab6fcadf20"
+      "previous_git_blob": "e9c027ef4aaac751337dbe5b41c6045e360a25fe"
     },
     {
       "path": "topics/serre-uniformity/results.md",
-      "previous_git_blob": "f174339bc35948d2158b823a2e95fbcf752a6873"
+      "previous_git_blob": "d6daa25bac243bdc27ce2500341438a8ec0a2449"
     },
     {
       "path": "topics/serre-uniformity/log.md",
-      "previous_git_blob": "5384116f512eb21311503ba35ecd933db318e535"
+      "previous_git_blob": "07a6935a618fe3ba06af5dde627d70cab3d2a30e"
     }
   ]
 }
