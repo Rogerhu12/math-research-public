@@ -46,8 +46,8 @@ RET100H–Q原完整恢复链保持；[R25源/23整父](notes/2026-11-28-RET100R
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull 579f37f2555a66faacd00000697489c01d58e2d0
 <!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 11c87ec484d4110ef72bb21307697315ade0aa93
 <!--run61-wide-track-torus-->61 [实测](notes/run61-wide-track-torus-46199049676-1.json) 双README真pull 4a0f3434b5502453fbb70b51a9693daf68f43553
-<!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 1f76f9b90902814d6884d57f986b56df4156e08a
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 04ab1a9a4d63aeb3cba7212628be596e677bcaf5
 <!--run68-joint-periodic-quarters-->68 [实测](notes/run68-joint-periodic-quarters-46203673392-1.json) 双README真pull 124b344c9a39772329cf214f35bf98e686a3af45
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 30fde537042e6b3aed8d5e427d853caa7d71cd36
 <!--run67-longitude-transport-->67 [实测](notes/run67-longitude-transport-46202078993-1.json) 双README真pull 80772e09f09aeb06626911e58e7014a6d0d47a62
+<!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull fc645594e6d22f7510a693d604b8349cb676941c
