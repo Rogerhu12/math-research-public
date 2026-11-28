@@ -51,6 +51,6 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull b9bcd205ee8c6420c2997178f78802a3ba2d31a6
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 9fc40e6dbd54dba0e3ecea0a9ab57fde525a4da1
 <!--run61-wide-track-torus-->61 [实测](notes/run61-wide-track-torus-46199049676-1.json) 双README真pull 7891f21b5f9052660e0e859c9b3e64168467b42e
-<!--run67-longitude-transport-->67 [实测](notes/run67-longitude-transport-46202078993-1.json) 双README真pull 74050e38bd8ca40ed0de36a5ec6df29b6d037c30
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull 057e7c66497b70056fff0ff4d69787aa1e11eeed
 <!--run65-balanced-crowns-negative-waist-->65 [实测](notes/run65-balanced-crowns-negative-waist-46201968538-1.json) 双README真pull 261ef50840de0c895816f22d16896b8786181d5a
+<!--run67-longitude-transport-->67 [实测](notes/run67-longitude-transport-46202078993-1.json) 双README真pull 244cf8fae900c06596fd2348b65a2121219c5cb1
