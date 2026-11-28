@@ -44,7 +44,6 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--run64-shared-rim-continuation-->64 [实测](notes/run64-shared-rim-continuation-46200361420-1.json) 双README真pull 1720bc5490f0891c8e94e00cf1a0a0f1a7b8a335
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 0e0cc534c859961fd682ade9f37b38aae767fe2d
 <!--run65-balanced-crowns-negative-waist-->65 [实测](notes/run65-balanced-crowns-negative-waist-46201968538-1.json) 双README真pull f0b086b5be8a6f049b0e22b9bb51725b0aebe3b8
-<!--run61-wide-track-torus-->61 [实测](notes/run61-wide-track-torus-46199049676-1.json) 双README真pull 50ee470db59ba70140fb1877d6e5fdc6df1320e4
 <!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull 53aa1f66e354b56e30d945b002c8b922c4b7683b
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull f7cc1bc2f8e57873449bf55f68da344792e78993
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) e4b5532091e822a6baafadcd727bc36458b574d3
@@ -54,3 +53,4 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--r795-publish-->R795 [全部返回](notes/r795-run58-bour-caps-and-both-rolls-46193302572-1-index.json) [每次双README真读](notes/r795-run58-bour-caps-and-both-rolls-46193302572-1-reads.json) 69666dacc1c004223487c4668e14206e7dd9ceed
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull b4ed386b258eef34b44cae829d8b8c2ca86917b9
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull 6ded41e725abcdde6f46c7d5cade76f91529a9a8
+<!--run61-wide-track-torus-->61 [实测](notes/run61-wide-track-torus-46199049676-1.json) 双README真pull 5f9d4d7685b74c2b63592b4eae0d76a65cc167b9
