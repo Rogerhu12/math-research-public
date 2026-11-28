@@ -20,23 +20,25 @@
 
 **R769 已排原有限曲率表示。** [三真平台/角平均与原生列](results/R769-three-actual-plateaux-Codazzi-mean-and-native-tail-curvatures.md)不排整个g；更强衰减的有限阈值仍开。原8558射线/全矩阵/前缀复用，仅新查询另付。
 
-**R772 两真帽全实体正在计算。** [完整89/195/318列及真实全深极图](notes/2026-11-28-r772-true-two-mode-cap-and-full-shell.md)，固定R764正g；全三Gram/旋度/两帽六jet/独立重积分。原R766九J不重，1.082GB原ZIP和25MB原receiver消费；首2400秒。触发b59662c6…，run46191711478自21:27:53运行。R767旧有限全径首包深尾不适用已弃，连续/IEEE资格未授。
+**R772 首单在完整J导数门自然失败。** run46191711478/job141123764011于21:37:56自然failure并上传278851361B artifact15281912487；全ZIP已SHA核。原137已付对象、89全列/1完整J、529.5636251469999秒科学全部保；两独立方向相对差.0012403/.0066121未过原容差，不能放宽门。原ledger5fc4efb9…已取，stage0/iter0/0接纳准确保留，正在查全J同实体导数及续接。
 
 **R768 连续消费者。** [两Codazzi积分到完整双帽六jet及物理Hessian](results/R768-two-Codazzi-integrals-and-the-actual-two-cap-physical-Hessian.md)和源码根已完整审。只消费真实整胞上界及六项舍入界；R766样本和径二分比较不冒连续证书，尚未运行新连续认证。
 
-**R760 原23接纳准确续接。** [全部27类费用与原28J/41082列、27谱](notes/2026-11-28-r760-original-paid23-complete-cost-and-exact-merge-resume.md)，run46187894977/job141111824481于21:30:24自然success并上传22.253GB artifact15282331621。phase.02/degree5/iter7/1752q a86e656a…，两网峰122054.9855未fit；next是已付两7012行叶的merge[252432,259444,266456]。原31科学源/身份/全十相位/1800秒保持，新整ZIP顺序SHA恢复器/170分钟工单及正式请求已推01091fe6c8c088f3a9c5e0ec43d1e58379272fe4，实际新run待读；未减预算、未重旧J。
+**R760 原23接纳准确续接。** [全部27类费用与原28J/41082列、27谱](notes/2026-11-28-r760-original-paid23-complete-cost-and-exact-merge-resume.md)，run46187894977/job141111824481于21:30:24自然success并上传22.253GB artifact15282331621。phase.02/degree5/iter7/1752q a86e656a…，两网峰122054.9855未fit；next是已付两7012行叶的merge[252432,259444,266456]。原31科学源/身份/全十相位/1800秒保持，新整ZIP顺序SHA恢复器/170分钟工单及正式请求已推01091fe6c8c088f3a9c5e0ec43d1e58379272fe4，实际run46193747288自21:52:02运行；未减预算、未重旧J。
 
 **R765 真成对场首单已自然失败。** run46190302168/job141119327363/head53ffa3af7f03545bd20220d38bb15c99490842c2于21:38:20自然failure并成功上传131986191B artifact15282492086（SHA b7e6f615…）。原0接纳但1全439J/1谱、121完整行块等均已付；wall39.982449589/archive31.07754677299704秒。phase.002下一R760行块发生too many values to unpack；首次完整终态日志已取，修复/原对象迁移正在做，不能清零重跑。原R763同q障碍及R770真三窗保持有效。
 
-**R771 首单自然失败，已修真正入口。** [原0单位失败、全部原费及精确修复](notes/2026-11-28-r771-original-zero-unit-bootstrap-failure-and-fixed-entry.md)。run46188672820/job141114239916于20:53:25自然failure，artifact15281255157上传成功。Jet.scalar未初始化，0新科学/0.0秒，原finally的terminal文字不冒成功。现按原224-bit初始化arb，完整源身份更新；25项绑定/原2400秒/真实严格盒和全有向响应不减，修复源已推d1a62e562d646cec4c8fcae8ddbddbfa0540780e，修复请求已推4f564537b6747b1715dd59d2d4aec585418055dc；实际第二run46193428193自21:48:13运行。原R759/R745/R738/R734全账及运输费在收据。
+**R771 完整有号响应已准确重派。** [首单0新单位失败及原费](notes/2026-11-28-r771-original-zero-unit-bootstrap-failure-and-fixed-entry.md)，Jet.scalar以原224-bit arb正确初始化；不减全盒/两侧响应/2400秒。修复请求4f564537…，实际run46193428193自21:48:13运行；原R75917775单位及全部祖账保留，首个原artifact15281255157不丢。
 
-**R773 整个真厚双谷的有限角正在计算。** [准确二次式与整壳相位](results/R773-exact-finite-tilt-moment-and-full-material-amplitude-equations.md)及[完整高度首包](notes/2026-11-28-r773-first-actual-finite-height-transport-and-solve.md)已审。宏观根后冻结g/姿/标记、两高阶段至1e−10，原全列/QR不回收；首2400秒，run46192096621自21:32:21运行（head685f6fe4…）。材料共轭只用于环带，外偏心帽固定外框、内握柄随Q_t；须实际整壳支撑见证才有1.12|sinθ|未对齐dH，不可整壳统一Rz。
+**R773 原三阶段已自然终态。** run46192096621/job141124993389于21:45:45自然success，2.133GB artifact15281559041完整。原63接纳/65全J和全谱/16671列/1400叶/234trials/1086原生单位，634.859746706秒，identity37087ee9…；末501x/trust3/frozen null。三阶段19/20/24接纳，末η.0040906774、θ≈−2.25e−10、macro负，不能将数值壳样本门当宏观运动。完整原费正登记，原排程不重；R778从真实末态换三周期低模。环带材料共轭+两不同刚帽的原R773整壳构造仍有效。
 
 **R774 十真平直条带已解析构造。** [原长S两开边之间的精确等距延拓](results/R774-exact-two-edge-isometries-on-ten-full-radial-flat-strips.md)，真源第一恒曲率弧的六端姿导数严格满秩，给十完整径条带在足够小非零相位的C²同g解及所有侧迹；未定量小邻域不冒全幅。原六局部包另受.42√λ≤.196必要限制，两个U/角脉冲的完整接合仍开。数值辅助模块尚未发布，有限DOP代表需实际微分或完整ODE误差桥。R775继续整个环带的周期两场位置。
 
 **R775 整周两标量实际位置。** [同一半转中心、精确反周期原函数、完整两Gram方程及U必须非圆](results/R775-a-periodic-two-field-position-on-the-entire-real-annulus.md)已完整纸核。新有限C²张量原函数直接给同一个F的六jet，实际角向Gram也进全216/1080列；十真姿态、两网/两物理精化、全部规定袖位置和实际壳资格。原R750/R754的19个物质对象及0姿资格逐字继承，不重旧核/J；0姿已fit时不空付新J。首1800秒，35项绑定正式请求已推36de551aa8a0397c4376a98be4e4b9194b07b6d0；实际run46193116519自21:44:29运行，全时连续和同g精化仍开。
 
 **R776 真帽全二阶响应已解析闭合。** [第一谐波两个有向积分、4/5/6频真实Duhamel及全无穷两径导零迹](results/R776-the-forced-first-harmonic-and-second-order-true-cap.md)，真实正坡不除W′；标准两余弦的一份有号结果给全部四振幅相位。切口用稳定行列式和真实水平周期/含有限K边项的原β交叉，原完整齐次核不重。两消费者已审含第零胞，尚未运行新积分；这是全帽二阶校正和O(ε³)实际Gram缺陷，中央/完整有限角和全壳仍开。
+
+**R777 真纬圈的非线性零模已解析消去。** [准确转角均值、真两帽重根与补偿残差](results/R777-a-nonlinear-latitude-equation-for-the-mean-height-of-the-actual-thick-material.md)。真实R745每个开径w>0，端点才退化；e/w小及真实径导条件给同支C²拼帽，原普通边样条不自动满足。实际原R773条件消费者保失败圈的原均值及两径迹，完整水平周期/三Gram/整壳仍保；未执行该新消费者。
 
 ## 已闭原子问题，不重排程
 
