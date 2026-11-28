@@ -1,0 +1,8 @@
+{
+  "order": 13,
+  "absolute_local_remainder": "1e-19",
+  "maximum_further_halvings": 12,
+  "krawczyk_iterations": 5,
+  "final_box_subdivisions": [2, 4],
+  "reserve_seconds": 40
+}
