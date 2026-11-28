@@ -223,3 +223,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 23:11 UTC — Astra-held10-7c4e33ee-20261128 — 原完整核心积分分块与真实全参数位同
 
 [eef分块适配及70项实核](notes/2026-11-28-analytic-material-integral-row-batches.md)仅分两个独立a/b积分行，保原GL12及每点全部参数，外层cumsum/中心/evaluate完整缓存不改；真实M32及原pscale全M40各271角/271位置/193加权行、constructor68行跨64边界，70项逐位同。23325真0/2.756s/55484KiB，非全1347升模、非任意BLAS逐位定理，原子批末check不放宽。原c56/9e/core未改，root已核所有原调用形状；46574后继M32 initial真返、M40未返−9另登记，原因未知不冒适配失败。
+
+## 2026-11-28 23:17 UTC — Astra-held10-7c4e33ee-20261128 — 全升模积分分块后的真实最后返回位置
+
+[46574真实终态](notes/2026-11-28-design-r87-M40-bounded-integrals-full-lift-actual-interruption.md)在原资源门过、137来源核实后真child−9/owner247/owned0，10.002s/169420KiB；两个构造器及M32原4096角initial均返回，trim后RSS92.6MB，新M40原5120角initial进入未返。未有完整initializer/transfer/六jet/BVP/J，未知kill原因不改称OOM或数学失败；root全文只读核3c9独立外层/真实终态，后继细phase+3GiB稳定窗继续，端口不重算。
