@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-28 22:05Z恢复部分克隆，真实pull/rebase至`41aef1fed35d6734e06568943d5f78190334f2b6`，两README未变；随后平台再次将执行环境标为unavailable，最后终端推送命令未启动，本地环境记录尚未推送。现按§8小文本接口继续，环境恢复即用终端pull/push。云核至`26879b4103309d70b96117509c24dc507114421e`（非pull）。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，至少每小时真pull、变动仅读diff即遵守；runner实际记录如下。§16差异已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-28 22:05Z恢复部分克隆，真实pull/rebase至`41aef1fed35d6734e06568943d5f78190334f2b6`，两README未变；随后平台再次将执行环境标为unavailable，最后终端推送命令未启动，本地环境记录尚未推送。现按§8小文本接口继续，环境恢复即用终端pull/push。云核至`2a08c8018247dcbefff3c196114bf4123ee4e41a`（非pull）。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，至少每小时真pull、变动仅读diff即遵守；runner实际记录如下。§16差异已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -30,7 +30,7 @@ R777四exit0，ROOT全30原报告/21实际输入/三层全相核同，末整Gram
 
 R788严格同R781 g贯穿全中央非平周期环、两口全jets及全部中央.045法球，但保证幅极小、两全头未匹配。R789只排“每原材料纬线始终圆”的准确/1e−6厚族，任意倾轴全像<.21<.2D，不排非圆自由场。R779–786/R791所有原证明、几何适用场与限制、固定非零缺陷不充精化等条件见[完整后续索引](results/INDEX-after-R770.md)，不重做。
 
-RET100H–P全部原字恢复链/完整父/原终态保持；N111整参/61父、O118整源/40父、P220整源/86父核过。Q86整源/146父/975保护及126触发路径全核同，26件完整可恢复表示净减659888B，普通入口与全部原字保[Q记录](notes/2026-11-28-RET100Q-complete-closed-source-recovery-and-root-audit.md)。活输入、未来已准备输入、恢复父及唯一状态不得删除。每子问题完成继续open下一个，课题未达全README标准不得收尾。
+RET100H–P全部原字恢复链/完整父/原终态保持；N111整参/61父、O118整源/40父、P220整源/86父核过。Q86整源/146父/975保护及126触发路径全核同，26件完整可恢复表示净减659888B，普通入口与全部原字保[Q记录](notes/2026-11-28-RET100Q-complete-closed-source-recovery-and-root-audit.md)。R25已准备历史源用23整父/三完整编辑无损恢复，净减1,381,683B，原09/10取消未知范围不改，见[R记录](notes/2026-11-28-RET100R-complete-prepared-source-recovery.md)。活输入、未来已准备输入、恢复父及唯一状态不得删除。每子问题完成继续open下一个，课题未达全README标准不得收尾。
 
 ## 各原runner真实规则读取与实际运行
 
@@ -50,5 +50,5 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--r795-publish-->R795 [每次双README真读](notes/r795-run58-bour-caps-and-both-rolls-46193302572-1-reads.json) dc2168c1db34f698dfe45a6fbe74269fabb74623
 <!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull 7f339c98d8a1034337a9e00e257e687f1a1e1c6f
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 12d3d3a969f166d3eab6bc04f3e2a31ea236b0e3
-<!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 7af7ca482954d043ea03a2c5acd2b77c47a6e94f
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 0eeb9a8b76f96dd84e217fcee62c0e248cdaebe4
+<!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 7af7ca482954d043ea03a2c5acd2b77c47a6e94f

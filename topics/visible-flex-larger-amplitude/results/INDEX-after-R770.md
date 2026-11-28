@@ -102,3 +102,7 @@
 ## R795 / 58 — 双整非平帽与贯通子午带
 
 [完整证明](R795-helical-Bour-meridians-and-two-complete-tangent-developable-caps.md)及[ROOT37源/原四族](../notes/2026-11-28-R795-run58-complete-bour-caps-and-original-four-families.md)：同R787 g，Bour贯穿真实负圆弧全宽中央、双完整pre-roll/turn/唇，单刚体放置两完整非平展帽。双帽自身/互相法球.132不代帽对其余全壳；有限肩部全g、厚度及宏观商距仍欠。37冻结源、原四族三层48完整报告，保原13相/13图/真材料图；实际run/结果待原返回。
+
+## RET100R：原25准备源的完整可恢复表示
+
+原09/10两已取消分支的25已准备源保持原字、参数和未知范围；23整父及3完整编辑正常恢复，净减1,381,683B，活输入和唯一状态不退。详[完整记录](../notes/2026-11-28-RET100R-complete-prepared-source-recovery.md)。没有科学计算或课题完成声明。
