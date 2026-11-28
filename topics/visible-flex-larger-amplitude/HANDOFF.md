@@ -34,7 +34,7 @@ RET100H–P全部原字恢复链/完整父/原终态保持；N111整参/61父、
 
 <!-- visible-larger-parallel-47:start -->
 Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-public/actions/runs/46171090151)；[全阶段记录](notes/2026-11-28-public-actions-46171090151-1.md)。running；已返2，exit=未返。
-并行47规则核查：2026-11-28 21:00:13 UTC，真实pull至`0f373cd1f01f9cbc9ce363808e2ff5fed1655025`，双README无变化。
+并行47规则核查：2026-11-28 21:05:21 UTC，真实pull至`aa48a0d52177c0732eebbc4315e63f2e4fca9fa8`，双README无变化。
 <!-- visible-larger-parallel-47:end -->
 <!--run45-coframe-phase-->45 [实测](notes/run45-coframe-phase-46163490136-1.json) 双README真pull c0bbc76844845379771d5e5700340909084d9100
 <!--run44-shared-rim-phase-->44 [实测](notes/run44-shared-rim-phase-46160123014-1.json) 双README真pull cad924dd8ff9f578e9589a70ccbf5058ba4d7658
