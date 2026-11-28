@@ -149,3 +149,5 @@
 **R775 整周两标量实际位置。** [同一半转中心、精确反周期原函数、完整两Gram方程及U必须非圆](results/R775-a-periodic-two-field-position-on-the-entire-real-annulus.md)已完整纸核。新有限C²张量原函数直接给同一个F的六jet，实际角向Gram也进全216/1080列；十真姿态、两网/两物理精化、全部规定袖位置和实际壳资格。原R750/R754的19个物质对象及0姿资格逐字继承，不重旧核/J；0姿已fit时不空付新J。首1800秒，正式请求待最后push，全时连续和同g精化仍开。
 
 **R771 原首单入口失败已准确修复。** [自然失败与零新单位的完整收据](notes/2026-11-28-r771-original-zero-unit-bootstrap-failure-and-fixed-entry.md)，run46188672820于20:53:25失败并成功上传；Jet.scalar未初始化，0新科学，原terminal标签不冒成功。现设置原224-bit arb工厂及0阶Jet，原严格盒/全响应/2400秒保持，全部原费用与运输如实保全；修复源先推，正式请求随后更新。
+
+**R760 原23接纳与准确合并续单已装订。** [28全J/41082列、27谱及全部27类成本](notes/2026-11-28-r760-original-paid23-complete-cost-and-exact-merge-resume.md)，自然run46187894977完整保存22.253GB工件；phase.02未fit，next是第28J已付两叶的合并。原31科学源和1800秒保持，逐字整档/全费用/原谱保全，恢复器先推、请求最后触发，不重已付算子。
