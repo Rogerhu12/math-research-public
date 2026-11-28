@@ -1000,3 +1000,285 @@ $f_0$偶且微分取平方，故两项相加。
 必须证明(BU1)–(BU2)的完整源在(AV6)下的算术比较。
 不能把模对应与物理CM范数直接互换，
 也不能从共同窗或同一个固定表达式宣布$\mathcal N_p=0$。
+
+## 40. 同一固定Fourier母式、原$2d$窗与单值底函数
+
+**已证明。** (AV3)–(AV6)还能把整个曲率数
+移到原曲线$O$盘的同一固定系数序列。
+本节包括真实cusp相位、全部低层除法迹、
+非零$\delta$盘常数以及普通不变微分的补偿。
+这些精确变换不把一个未付的驯角投影变为已付的Kummer关系。
+
+### 40.1 原椭圆点的准确Jacobi参数
+
+为避免与$q=p^2$混用，以下Fourier变量记为$Q=e^{2\pi i\tau}$。
+写$\theta_j=\theta_j(0\mid6\tau)$，并定义
+$$
+ f(Q)=\eta(6\tau)^4
+      =Q\prod_{n\ge1}(1-Q^{6n})^4,\quad
+ t=\frac{\theta_4^4}{\theta_3^4},\quad
+ w=\frac{4f}{\theta_3^4}.
+$$
+Jacobi恒等式给$w^3=4t(1-t)$。
+真实$E_1$点及不变微分是
+$$
+ P(Q)=\left(\frac w{1-t},\frac{1+t}{1-t}\right),\qquad
+ P^*\omega=-2f(Q)\frac{dQ}{Q}.
+                                                               \tag{AW1}
+$$
+确实，$1-t=16Q^3+\cdots$、$w=4Q+\cdots$，
+所以$x\sim(4Q^2)^{-1}$、$y\sim(8Q^3)^{-1}$，
+物理$z\sim-2Q$。
+又$Q\,dt/dQ=-3\theta_3^4t(1-t)$，
+而曲线直接给$\omega=2dt/(3w^2)$，得(AW1)。
+所用导数恒等式见W.-C. W. Li、L. Long、F.-T. Tu，
+*Computing Special L-Values of Certain Modular Forms with Complex Multiplication*，
+SIGMA **14** (2018), 090，Lemma 2.1、(2.14)，p.7，
+[作者公开全文](https://arxiv.org/pdf/1803.06072)；
+modular $\lambda$的标准归一见
+[NIST DLMF 23.15.6](https://dlmf.nist.gov/23.15#E6)。
+本节的$t$是$1-\lambda_{\rm mod}(6\tau)$。
+
+取原$O$支$\lambda^2=x$、$\lambda\sim z^{-1}$，
+以及$u=-(y-1)/\lambda^3$，则$u^2=t$、$u(O)=1$。
+Jacobi倍角给
+$$
+ t(Q^2)=\frac{4u}{(1+u)^2},\qquad
+ w(Q^2)=\frac{w(Q)^2}{u(1+u)^2}.
+$$
+第一式由$\theta_3(2\tau)^2=(\theta_3^2+\theta_4^2)/2$
+及相应$\theta_2$差式直接相除；
+这些平方恒等式也可由双theta格点的同、异奇偶分拆证明。
+第二式两边立方相同且首项同为$4Q^2$，所以没有立方根自由度。
+原弦切加法在同一支准确给
+$$
+                    Q(P(Q))+R=P(Q^2),\qquad R=(0,1).
+                                                               \tag{AW2}
+$$
+因此没有一个尚未确定的cusp根单位。
+
+若$f_1=f$、$f_3(Q)=x(P(Q)-R)f(Q)$，
+$E_\nu(Q)=\sum_{m\ge1}([Q^m]f_\nu)Q^m/m$，
+则原积分准确为
+$I_\nu(P(Q))=2E_\nu(Q^2)$。
+对$P^*\eta_\gamma=\phi_\gamma(Q)dQ/Q$，
+(AS2)也可写成
+$$
+       \mathcal N_p
+        =-b_p[Q^p]\bigl(E_\nu(Q^2)\phi_\gamma(Q)\bigr).
+                                                               \tag{AW3}
+$$
+这里$\nu=1,b_p=c_p$为惰性，$\nu=3,b_p=a_p$为普通全分裂。
+所用$E_\nu$系数仅有$m\le(p-1)/2$，分母均为$p$单位。
+换参的$(Q/z)^p$在该窗口只贡献常数$(-2)^{-p}$；
+$I_\nu\phi_\gamma$有正阶，普通对数最初可能的$p$分母项不入窗。
+准确因子$2(-2)^{-p}=-1$模$p$，给(AW3)。
+
+### 40.2 移到真实$\delta$盘的固定非零常数
+
+令
+$$
+ c_R=F_*(R)=-\sum_T\bar\rho(T)X(T)^2y_T,\qquad
+ F_R(P)=F_*(R+P).
+$$
+$c_R$为固定非零代数数：
+按原$P_t=-T_t$及同一尺度，它正是R1067 §87的$\Psi_2$；
+若换物理模型只乘已知非零共同尺度。
+此处始终以显示的完整和定号。
+
+对$L_A(Y)=y(A)/(x(Y)-x(A))$，
+实际奇CM同源$\mu$满足完整函数域恒等
+$$
+     \mu^{-1}\operatorname{Tr}_{[\mu]}L_A(Y)
+           =L_{[\mu]A}(Y)-K_\mu(A).                        \tag{AW4}
+$$
+两边在$\pm[\mu]A$的主部相同；
+$O$值由真实除法多项式的对数导数给$-K_\mu(A)$，
+故差常数也相同。
+又$F_*=\sum_Tv_TL_{Q_T}$，所以(AW4)适用整个原权。
+
+普通完全分裂时取$\mu=\pi$。
+$[\pi]R=R$，且$[\pi]Q_T$约化为$Q_T$，故
+$$
+ \pi^{-1}\sum_{U\in E[\pi]}F_*(R+U)
+               =c_R-\mathcal N_p\pmod p .
+$$
+同一完整高度一LT迹的常数项为
+$pF_R(O)/\pi=a_pc_R$；
+非零项给(AV4)的$p-1$系数。于是
+$$
+       \mathcal N_p
+          =(1-a_p)c_R-[z^{p-1}]F_R(P_E(z)).                \tag{AW5}
+$$
+普通换参前必须减$c_R$。
+由(AW1)得
+$[z^{p-1}]F_R=[Q^p](fF_R)-a_pc_R$；
+最初可能的对数$p$分母因此不污染窗口。
+将(AW5)代入，准确为
+$\mathcal N_p=c_R-[Q^p](fF_R)$。
+
+惰性取(AV3)的固定$r$，写$d=p^{2r}$。
+真严格LT多项式$f_{\rm LT}(s)=-ps+s^{p^2}$及其$r$次复合
+$f_{{\rm LT},r}$是次数$d$的monic distinguished多项式。
+准确有
+$$
+ \frac{f_{{\rm LT},r}'(s)}{p^r}
+   =(-1)^r\prod_{j=0}^{r-1}
+          \bigl(1-p f_{{\rm LT},j}(s)^{p^2-1}\bigr)
+   \equiv(-1)^r\pmod p.
+$$
+对任何整幂级数$A(s)$，有限自由代数的Lagrange迹公式及
+Weierstrass除法给
+$$
+ \frac1{p^r}\sum_{f_{{\rm LT},r}(\xi)=0}A(\xi)
+    =[s^{d-1}]\operatorname{rem}
+       \left(A\,\frac{f_{{\rm LT},r}'}{p^r},
+                                  f_{{\rm LT},r}\right)
+    \equiv(-1)^r[s^{d-1}]A .                               \tag{AW6}
+$$
+这是已经除$p^r$的整式，包含全部低层和零点；
+不能分别约化单个primitive层。
+
+取(AW4)的$\mu=p^r$并在$Y=[p^r]R$评价。
+$[p^r]Q_T=(-1)^rQ_T$模$p$，
+$[p^r]R=(-1)^rR$，因为$\gamma^{2r}=1$。
+因此完整左迹约化为
+$(-1)^r(c_R-\mathcal N_p^{p^{2r-1}})$。
+结合(AW6)，
+$$
+      \mathcal N_p^{p^{2r-1}}
+            =c_R-[s^{d-1}]F_R(P(s)).
+$$
+惰性原严格坐标的$\omega=ds$模$p$，
+而$q$次及更高对数项的导数均被$p$整除。
+(AW1)的整换参$s(Q)=-2Q+\cdots$
+于是给$[s^{d-1}]F_R=[Q^d](fF_R)$；
+$(Q/s)^d$的其它项从$d$阶起，而$fF_R$至少一阶，
+不进入该系数。
+
+### 40.3 两种素型共用同一固定系数序列
+
+令
+$$
+ (d,\mathscr N_p)=
+ \begin{cases}
+   (p,\mathcal N_p),&p\text{在}M\text{完全分裂},\\
+   (p^{2r},\mathcal N_p^{p^{2r-1}}),&p\text{惰性}.
+ \end{cases}
+$$
+由上节，两种情形均为
+$\mathscr N_p=c_R-[Q^d](f(Q)F_R(P(Q)))$。
+$f$的指数都是$1\bmod6$，故$P(-Q)=-P(Q)$。
+(AW2)及真实倒数双投影遂给
+$$
+       F_R(P(-Q^2))=-x(P(Q))f_0(P(Q)).
+$$
+$d$奇，替换$Q\mapsto-Q^2$后正好有
+$$
+ \mathscr N_p=c_R+[Q^{2d}]f(Q^2)x(P(Q))f_0(P(Q)).
+$$
+Jacobi乘积还给
+$x(P(Q))=f(Q)^2/(4f(Q^2)^2)$，以及
+$f(Q)^2/f(Q^2)=\theta_4(0\mid12\tau)^4$。
+因此
+$$
+ \boxed{\quad
+ \mathscr N_p
+    =c_R+\frac14[Q^{2d}]
+          \theta_4(0\mid12\tau)^4 f_0(P(Q))\pmod p .
+ \quad}                                                        \tag{AW7}
+$$
+整个母式固定，与$p$及惰性$\gamma$无关；
+只在这两个明确的prime-power刻度取系数。
+
+在原$O$支，
+$\lambda=-f(Q)/(2f(Q^2))$，
+故$\theta_4(12\tau)^4=-2\lambda f(Q)$。
+把(AW7)写成留数，再换成真正整LT参数$s$：
+$Q(s)/s=-1/2+O(s^6)$，
+从而$(Q(s)/s)^{-2d}=4+O(s^{6d})$模$p$。
+$\lambda\eta_0$至少一阶，误差不入所需窗口。
+得到
+$$
+ \boxed{\quad
+ \mathscr N_p=c_R+
+       [s^{2d-1}]
+          \lambda(s)f_0(P(s))\,\frac{\omega}{ds}.
+ \quad}                                                        \tag{AW8}
+$$
+普通$\omega/ds=\ell'(s)$必须保留；
+惰性才可按原严格坐标写为一。
+
+### 40.4 固定单值底函数及全部实际极
+
+取同一支的$\tau=\lambda^{-1}$。
+这只在此段用作局部参数，不是上文模参数。
+原方程准确给
+$$
+       \frac{\omega}{d\tau}
+          =(1+\tau^6)^{-1/2}=-\frac{\lambda^3}{y}.
+$$
+$\tau/s=1+O(s^6)$，同样的$p$次幂窗口比较把(AW8)变成
+$$
+ \mathscr N_p
+      =c_R+[\tau^{2d}]f_0(P(\tau))(1+\tau^6)^{-1/2}
+      =c_R-[\tau^{2d-3}]\mathcal R(P(\tau)),
+$$
+其中
+$$
+ \boxed{\quad
+             \mathcal R(P)=\frac{x(P)^3}{y(P)}f_0(P)
+                          =\left(y(P)-\frac1{y(P)}\right)f_0(P).
+ \quad}                                                        \tag{AW9}
+$$
+$\mathcal R$是底椭圆曲线上的固定单值有理函数，
+仅在原驯点、三个非零二挠点以及$O$可能有极；
+$O$的首项为$c_R/\tau$。
+这次坐标变换没有把非挠极直接说成驯挠极：
+它是(AW4)的真实除法转移和两个完整窗口之后的明确等式。
+
+还可把它的全部简单极直接还原为canonical核。
+写$a_T=x_T$、$v_T=y_T$，本段只在这些显示式中把
+$v_T$用于纵坐标，不与(AR1)的权混淆。
+定义
+$$
+ c_T=\bar\rho(T)X_T^2\,\frac{a_T^3}{v_T},\qquad
+ C_2=\sum_T\frac{\bar\rho(T)X_T^2}{v_T},\qquad
+ P_2=\sum_T\bar\rho(T)X_T^2v_T=-c_R .
+$$
+逐项恒等式
+$$
+ \frac{x^3v_T}{y(x-a_T)}
+    =\frac{a_T^3}{v_T}\frac{y}{x-a_T}
+      +\frac{x^2+a_Tx+a_T^2}{v_Ty}
+$$
+与完整$\mu_6$和、$\pm T$配对给
+$$
+ \boxed{\quad
+   \mathcal R
+      =-\sum_Tc_TK_T
+        -\frac{C_2}{3}
+                \sum_{U\in E[2]^\times}K_U .
+ \quad}                                                        \tag{AW10}
+$$
+确实，$\sum w_Ta_T/v_T=\sum w_Ta_T^2/v_T=0$；
+$\sum c_TX_T=\sum c_Tv_T/(x-a_T)=0$。
+二挠点有$X(U)=y(U)=0$，
+故$\sum_{E[2]^\times}K_U=-3x^2/y$。
+又$\sum c_T+C_2=P_2$，
+所以(AW10)在$O$的主部正是$-P_2/\tau=c_R/\tau$。
+所有二挠留数都实际在式内，没有用一个不明全纯余项补齐。
+
+权$c_T$也可用真实规范倍点式表达：
+$$
+       c_T=\frac23\bar\rho(T)X_T^2x_T
+                          \bigl(X([2]T)-2X_T\bigr),
+$$
+因为$X([2]T)-2X_T=3x_T^2/(2y_T)$。
+因此(AW10)只涉及原实际标记、实际倍点和二挠父点。
+
+(AW7)–(AW10)把完整目标变成一个固定有理函数的明确系数问题。
+它们并未说明原两变量Kummer坏条件会杀(AW10)的全部权；
+尤其不能只付野$I^3$而漏掉原驯角分量，
+或把普通$\ell'(s)$、固定$c_R$、二挠留数丢掉。
+下一步仍须在原完整(BU1)–(BU2)源中证明该系数约束。

@@ -389,3 +389,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1067 §121：普通反位三条完整Witt迹
 
 已证明：从原全两变量Kummer与formal范数付未分歧整对数、真实AS最高三列及第二Witt坐标，得到三条barε H^(p−2)F_k完整必要零。真有限留数将全部移动R轨道化为三条Kronecker函数式，e_R与e_R²+x_R都保留；最高B_(p−3)系数不代表整行。 [同编号全文](../results/R1067-original-ordinary-witt-traces-and-mixed-serre-tate.md)。
+
+### R1073 §40：同一固定Fourier母式与原单盘有理核
+
+已证明：真Jacobi相位z≈−2Q和Q(P(Q))+R=P(Q²)全部付清；全低层division迹把两素型的完整N统一为c_R+¼[Q^(2d)]θ₄(12τ)^4 f₀。原LT窗保ordinary ℓ′及固定非零c_R；再准确转为单值底函数(x³/y)f₀的2d−3系数，并给全部原驯/倍点/二挠canonical核，未漏任何留数或驯角。 [同编号全文](../results/R1073-original-aligned-curvature-and-genus-two-readers.md)。
