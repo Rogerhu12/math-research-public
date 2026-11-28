@@ -1,17 +1,16 @@
 {
-  "message": "ISP: give the complete bN-zero affine model and six generators, and dispatch the corrected new J-minus-Q original input",
-  "parentCommit": "79ae0490a482cbd18a0fcb569aed940913f52937",
+  "message": "ISP: split all original mu-pole heads, exclude kappa one-half, and parametrize the entire remaining boundary",
+  "parentCommit": "82dc6ed84b834321b977fe4e15d4b7b61778ab85",
   "rulesGitBlobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
   },
   "allowedPaths": [
-    "topics/invariant-subspace-problem/results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-bN-zero-complete-affine-f-t-original-twelve-columns.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-unit211-W-b0-internal-J-minus-Q-positive-complete-original-residue-fields-8542.py",
-    "topics/invariant-subspace-problem/notes/2026-11-29-unit211-W-b0-internal-J-minus-Q-positive-complete-original-residue-fields-8542-input.md",
-    ".github/workflows/invariant-subspace-8542-w-j-minus-q-positive-complete-original-fields.yml",
-    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-Phi-bN-zero-six-generators-2345-8542.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-Phi-bN-zero-six-generators-2345-8542.md",
+    "topics/invariant-subspace-problem/results/R150-appendix-unit211-W-b0-general-mu-poles-half-kappa-exclusion-and-original-two-parameter-chart.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-W-general-mu-poles-2350-8542.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-W-general-mu-poles-2350-8542.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-log-before-W-general-mu-poles-2350-8542.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-results-before-W-general-mu-poles-2350-8542.md",
     "topics/invariant-subspace-problem/HANDOFF.md",
     "topics/invariant-subspace-problem/open.md",
     "topics/invariant-subspace-problem/results.md",
@@ -20,7 +19,5 @@
     ".github/workflows/invariant-subspace-8542-root-terminal-publication.yml",
     "topics/invariant-subspace-problem/notes/2026-11-27-root-terminal-publication-request-8542.json"
   ],
-  "dispatchWorkflows": [
-    "invariant-subspace-8542-w-j-minus-q-positive-complete-original-fields.yml"
-  ]
+  "dispatchWorkflows": []
 }

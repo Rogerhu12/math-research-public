@@ -1,64 +1,6 @@
 # 研究日志
 
-此前全部日志见[完整快照](notes/2026-11-29-log-before-Phi-original-weight-support-2300-8542.md)及其归档链。
-
-2026-11-29 03:23 Asia/Taipei｜Astra-ISP-8542378f-20261127
-- 2245实际main7cb2d7804f09fd18a743d98c5a3b3b66b484250e，run46180764988/job141089543787；19:22:09 UTC pull1c5816c595228da5cf79808708eb2c3482de3533两README无变，私库QUEUE进行中。
-- 新Phi684ebc完整Gram推N♯=NV+2fE2，显示四阶头det精确2P02mδ(3−2ell)，复用刚成B2∩ell3/2支付，J0仍保，无J逆/旧scalar执行。
-- 原三次有限降次加E2末消σ²得到全权五生成，原生成映射给两monic5、原t²十生成必要包络；不假自由、不对几何D逆后模宣有限，完整原值尚未返空。
-- 本次归档H/open/log/results保全部原来源与失败边界；W整Vbar/δ总稿及Haar实际范数QM源接着登记，继续未闭原边界。
-
-2026-11-29 03:26 Asia/Taipei｜Astra-ISP-8542378f-20261127
-- 2250实际main7a29fafaf80d8b473177b036965c13fcb297a9e3，run46180954379/job141090130373；19:24:14 UTC pull4ac46737b2bd1d952c6abd5bfb06299a7af21d26两README无变，私库QUEUE进行中。
-- 新Haar1c947原范数B=closure(L C′)真收缩BAI及全乘子等距识别，L/CL/Pθ/RnPθ真Ω，∩C^kB原有限组整数逆共同图核；不把全旗quasi冒称norm稠密。
-- 原C逆在QM中实际存在但非regular；仅若u²=Cv²时同域闭根自动regular，存在仍未付。根核作者PDF Definitions2.2–2.3及出版方2010/91/87–103/DOI，仅补书目，不改数学。
-- W整δ/Vbar总稿接着登记，继续ell/m内部深中心与Phi小原商；无旧门执行，无新增自动开根假设。
-
-2026-11-29 03:29 Asia/Taipei｜Astra-ISP-8542378f-20261127
-- 2255实际mainfb832d8c99873015d257c59ff9175bb0132885a6，run46181188634/job141090870257；19:26:59 UTC pullc6bbd4bcb05e432d82af9152b673e54a7e3ab9d4两README无变，私库QUEUE进行中。
-- 新整Vbar总证以完整q/R/N5的固定29/29/48标量及三原乘子返1封闭最后有限µ，合此前所有深/极点补图得1009整单位；scope不升为全W空性。
-- 19:27:05 UTC只读树元数据：11267项/11122blobs/140201451B，无MD≥100000B，truncated=false；未下载大文件，下次20:27。
-- δ总稿接着登记；root继续ell/Ast同时深唯一中心，geometry续m深；Haar真实normΩ来源与Phi五生成原值继续，无旧门重跑。
-
-2026-11-29 03:33 Asia/Taipei｜Astra-ISP-8542378f-20261127
-- 2260实际maindc3a48ecfac96c258ed1c7238c5c06f07a9c98c7，run46181405033/job141091561578；19:29:38 UTC pull57afdd05d2334d6d1fda72a8508ae999f62882a7两README无变，私库QUEUE进行中。
-- 新整δ总证ec4a75及小receipt d41243登记：b2a全同µ三原返S²⁴，终端乘子普通、原分母仅S支持；u/e/Vbar/ell/m/Ast/Phi七补图逐项独立覆盖，得全1009位置δ单位。
-- 当前e,k,u,δ,Vbar单位、ell整；root继续ell/Ast唯一深中心的完整N5除ell²正则来源，geometry接m深，Phi五生成原值与Haar真实norm平方源继续。
-
-2026-11-29 03:40 Asia/Taipei｜Astra-ISP-8542378f-20261127
-- 2265实际mainbbd8e588b2a94a0e5a4ea3ecf4e2a37f4a7f7442，run46181834093/job141092916204；19:34:24 UTC pull75c8812f6aca7d4c530a3ae72899e81ad8bee755两README无变，私库QUEUE继续进行中。
-- 新019c原全等权曲线范数分离：完整翻位正交界与UHF余项给||Zuν||有界/长块压零；准确dist(L,G C′)≥1/M0覆盖Q*/T/P/X全部固定参数。
-- 全旗quasi不自动给B的norm稠密乘子像；不撤原强族或排根。正向加权来源继续补真正Ω，root续ell深中心完整N5/ell²，m及Phi原小商并行。
-
-2026-11-29 03:41 Asia/Taipei｜Astra-ISP-8542378f-20261127
-- 2270实际main1c27227da7f6d28ae5ae614065ccbcd020a3e778，run46182379326/job141094607099；19:40:44 UTC pullf4799f3f1749a0dcdba3a11faae4aa1a8f81d9a5两README无变，私库QUEUE进行中。
-- 新ea201加权同Ω二次曲线：仅j≥1收缩块完整L后误差可和，原前缀/尾费用付真实norm稠密乘子，v/u(s)∈F∩Ω及同固定Cv²范数近似，未得奇列界。
-- m深k−2新e9ceaf/4c73输入由原q/R迫唯一中心，真E1付f整，四维十原全根target1；30秒/256MiB固定首次派发。课题外仅新增本题workflow，未改其他课题。
-- root继续ell深原N5/ell²残式；geometry续Q2有限µ，Phi续五生成真作用，Haar续同Ω奇列费用；不重放旧门。
-
-2026-11-29 03:45 Asia/Taipei｜Astra-ISP-8542378f-20261127
-- 2275实际main4cb9c03e90a3f2dcec519f80ad0c66d6c885664c，run46182511943/job141095026957；19:42:18 UTC pull829057b6df12851f408000693d47a00fdd4f6400两README无变，私库QUEUE进行中。
-- Phi d2de/3a4新输入：显示五生成后的十原动作/五交换差/有限DAG列，预定p1009,(2,2)只选择真实原列，整化后普遍adj给纯权必要支持；首次120秒/1GiB，不预报非零或空性。课题外仅本题新workflow。
-- m/k−2 e9ce唯一run46182562376/job141095189005真0.033035331秒/34160KiB/0，40原列完整十源返1，stdout4584B/SHA50a4415全匹配；正式整支稿正在登记，Q2继续。
-- root继续ell深唯一权中心完整N5/ell²来源及固定两消元；Haar同Ω奇列费用继续，不等计算结束或改动旧门。
-
-2026-11-29 03:50 Asia/Taipei｜Astra-ISP-8542378f-20261127
-- 2280实际main3a2ebf63bb0f459717d5e95af596599a6bad0367，run46182871696/job141096165122；19:46:23 UTC pull7e9758e066a242d9d362cac388969c9941d68017两README无变，私库QUEUE进行中；Phi d2de首次派发204。
-- 新ell正阶完整纸证：Ast单位整支/µT极点/T零深支全排，唯一U−5/4,k−1/2；直接展开完整N5=2ell²H及原qtilde/R二阶归一，T/µ/A2真单位，无新增未付分母。
-- 57f37自含源13898B/SHA16404dd首次固定T容量(3,4)/(3,5)，全部三原乘子后Fp1009[µ]joint，只去已付µA2；120秒/1GiB/outer135，无旧门或系数缓存。课题外只本题新workflow。
-- m/k−2整支正式稿接着推，Q2/Phi及Haar同Ω奇列继续；ell有限图结果尚未预记。
-
-2026-11-29 03:51 Asia/Taipei｜Astra-ISP-8542378f-20261127
-- 2285实际mainafc26be6b2de8667d765a525ba34bfdb0e21cd46，run46183228492/job141097299796；19:50:35 UTC pull13bf3a7e4e01bdb22ea7e2583252c55cdcfcea6a两README无变，私库QUEUE进行中；ell新57f37首次派发204。
-- m/k−2新整支稿dd016及实际回执641登记：run46182562376/job141095189005真0.033035331秒/34160KiB/0，40完整原列、普通十源1；全f/σ重数，实际非零只E1常数/EB一次。
-- 明确原日志noMInverse只指小m未倒，大M在中心为真单位；整性/唯一中心支付使此为整支排除，不是任意模点推QQ空。Q2新完整有限µ源继续。
-- Phi d2de真1.451020227秒/0返非零纯权必要detB（模382，u≤142/Q≤72/总≤142），全部detB零纤维保，正式稿接续；ell/Haar仍推进。
-
-2026-11-29 03:53 Asia/Taipei｜Astra-ISP-8542378f-20261127
-- 2290实际mainafcd421b7e78268859c5b85e165ec0df987a1738，run46183362952/job141097713272；19:52:10 UTC pullb17608e217e3faf2eb648baa214f89092da4ab73两README无变，私库QUEUE进行中。
-- ell整支新总证明：唯一57f37 run46183268767/job141097425326真0.106816613秒/39244KiB/0，stdout10905B/SHAe6330daf全匹配；完整N5因子/15cofactor坐标/7原返回/22p整性全部完成。
-- 两个固定scalar度12/15仅除已付A2得10/13，首次Fp joint1，三个完整原乘子非零且den仅A2；结合已证全部极点/T零补图，整个ell正阶关闭并付ell整单位。
-- 当前e,k,u,δ,Vbar,ell单位；root转大M正阶，geometry续m/Q2，Phi纯权支持正式稿接着登记，Haar继续实际同Ω奇列与新原row输入；无旧门重放。
+此前全部日志见[完整快照](notes/2026-11-29-log-before-W-general-mu-poles-2350-8542.md)及其归档链。
 
 2026-11-29 04:02 Asia/Taipei｜Astra-ISP-8542378f-20261127
 - 2295实际main0f24866532778c7449271b2a3b4349741dc57150，run46183551631/job141098296418；19:54:27 UTC pull827abc749bd4d3fdb64cfc0237b4da2b5ba67f46两README无变，私库QUEUE进行中。
@@ -119,3 +61,9 @@
 - 新Phi bN0纯纸仿射模型与十二列：Qm/δ真单位E头，不倒u/J；完整E1/N1/EB偶奇与E2/E3/NV双向来源，旧四三次规则给首一f³、全权六生成及固定权≤6，无新执行。
 - JQ新首次源8783/输入5a94：原µpole与f²头先纸付整性，固定八阶q/R投影全Fp域及普通十二原1。未执行旧d237草稿的G误用1−ell已按真N0纠为1−u；无数学失败/旧门重跑，首次预算120秒/1GiB。
 - 课题外仅本题新workflow；继续root一般µpole完整原参数图、JQ实际收取、Phi小原均值与Haar固定q最小值费用，普通ISP未完成。
+
+2026-11-29 04:46 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 2345实际mainbc09752c574ff9e0bfa7717f53e79fec9b120051，run46187567426/job141110808366；20:40:13 UTC pulleeba91bdfabe831ab1c1075d517eb93135ee5d1e两README无变，私库QUEUE进行中；JQ修正8783首次派发204。
+- 新一般µpole纸证：q头付d单位，完整R头二分；κ1/2以W/Ast准确权身份迫ρ−3及k−4，违Phi单位，整支排，无新执行门。
+- 余分支唯一(z,m)参数κ=(4−z²)/6、ell=κ(z+2)、δ=m²/(2κ³)，完整N5头H保P02因子，未倒z/P02；新固定A/W投影和每整域同m三源输入在写，未预记µ整。
+- 2350完整归档H/open/log/results后续写；普通ISP未完成，续JQ唯一实际结果、Phi六生成图真低次均值与Haar实际固定q费用。
