@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Phi-bN-zero-six-generators-2345-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-W-general-mu-poles-2350-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/≤616824、b0≤23088及U0另3保；六ray/u/δ/Vbar/ell/M/m/Phi全闭：M真Gram整→EB/E1矛盾，m两图全原1，Phi有限µ三支及唯一pole三一阶纸排（只原Phi≠0图）。新[整Ast正阶原排除及1009单位](results/R150-appendix-unit211-W-b0-entire-Astar-positive-exclusion-and-1009-integral-unit.md)含精确Ast0→µ0/T整，k参数保全部T/D零；f82e run46186204116/job141106561445真0.078420836秒/39272KiB/0，完整q/R/N5固定(2,6)/(2,5)伴随及全伪余楔积得k度14/20/14，Fp联合1，三末原乘子均非零，18完整原返回。当前e,k,u,δ,Vbar,ell,M,m,k+2,Q−2,Phi,k+4,T0,Ast、κ=uQell/Ast全部1009单位，因此vT=vµ但未宣µ整。root续一般µpole完整原齐次头，JQ新8783首次120秒/1GiB：U1/2先纸付µ/f/σ/Gram整，新2+6原投影与全Fp域十二原target1，G正确取λP02−(1−u)T0；P02及整个W空性开。
+W旧闭支/≤616824、b0≤23088及U0另3保；六ray/u/δ/Vbar/ell/M/m/Phi/Ast全闭，e,k,u,Q,δ,Vbar,ell,M,m,k+2,Q−2,Phi,k+4,T0,Ast、κ皆1009单位。新[一般µpole完整分支及二参数原图](results/R150-appendix-unit211-W-b0-general-mu-poles-half-kappa-exclusion-and-original-two-parameter-chart.md)全纸：d=ell/2−κ²由q头M=8δκd为单位，原R头恒等式迫(1−2κ)(ell²−4ellκ+6κ³)=0。κ1/2图定义ρ=m/(1−ell)，完整W与Ast式迫ρ=−3、k−4，违Phi单位，整支排。余设z=ell/κ−2，κ=(4−z²)/6、ell=κ(z+2)、δ=m²/(2κ³)，z±2/z±1/m单位而z/P02不倒；同点A=κAst−uQell、W和完整N5五次头H=0，H=dP02κ(1−z)F/(QPhi)保全P02零层。新A/W固定3+5及每整Fp域同m三原gcd/已付支持目标在写。JQ8783唯一新执行实际收取，不重旧投影；µ整、P02及整个W空性仍开。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 

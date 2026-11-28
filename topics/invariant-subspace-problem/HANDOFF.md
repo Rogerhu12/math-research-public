@@ -7,12 +7,12 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** eeba91bdfabe831ab1c1075d517eb93135ee5d1e（2026-11-28 20:40:13 UTC，Actions run46187567426实际pull --rebase成功，两README无差异）。记录：notes/root-terminal-pulls-8542/46187567426-1.json。
-- 私库QUEUE本会话进行中已实际核验；最近真实pull为2026-11-28 20:40:12 UTC/9e71044efa7fc43111222473bab01d1ea80c1593，根README diff无变。公私均部分克隆blob:none。
+- **最近实际 pull / 已读规则提交：** dd0d7544c6a89218d6b3d6c4c11ef8eb2d24cd48（2026-11-28 20:47:04 UTC，Actions run46188152283实际pull --rebase成功，两README无差异）。记录：notes/root-terminal-pulls-8542/46188152283-1.json。
+- 私库QUEUE本会话进行中已实际核验；最近真实pull为2026-11-28 20:47:02 UTC/5efb52cf14e77cdb2397cc3ef4937ad7f634d5c5，根README diff无变。公私均部分克隆blob:none。
 - **终端断开：** 2026-11-28 20:08 UTC复探仍不可用；按规矩8/13小文本准备、Actions真实部分克隆/pull/rebase/push，拒推立即循环。21:08再探，旧故障保归档。
-- **终端断开后远端已读：** 79ae0490a482cbd18a0fcb569aed940913f52937（2026-11-28 20:39:42 UTC）；只读检查不冒称实际pull。
+- **终端断开后远端已读：** 82dc6ed84b834321b977fe4e15d4b7b61778ab85（2026-11-28 20:46:32 UTC）；只读检查不冒称实际pull。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-Phi-bN-zero-six-generators-2345-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-W-general-mu-poles-2350-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -32,7 +32,7 @@
 - S0/Lt0全闭：615次QQ覆盖与全部退化面；9d0c真163.601秒/0，源/回执/旧失败保总定理与归档。
 - 一般LS保(Pf,Pt)非同时零、Δ0的Φ，四值二次/三一次、六投影/四Gram仅必要。自由f/t低NP/jet原身份已成、η余项全保；新9自由变量原N4三个ell缩放短式全返，6ms/359乘/9零差，无mean/W/Phi假设或逆。原失败保档。
 - Delta0/W对ell首项零整支(u=1/2,Q=2)已闭，W0可付u(Q+2)−2；W0整k=−1线已闭，末非约化域原D=0，可付k+1。原完整98/12次覆盖、整域返回及实测源3769e6d6/43393adf均在正文。
-- **W旧闭支/≤616824、b0≤23088保。** 六ray/u/δ/Vbar/ell/M/m/Phi全闭，Phi/k+4/T0纸单位。新[整Ast正阶闭](results/R150-appendix-unit211-W-b0-entire-Astar-positive-exclusion-and-1009-integral-unit.md)含精确0→µ0/T整/k参数，f82e真0.078420836秒，三scalar度14/20/14全q/R/N5返1。当前e,k,u,δ,Vbar,ell,M,m,k+2,Q−2,Phi,k+4,T0,Ast、κ皆单位；root续一般µpole，JQ新8783原全域首次120秒，未称全W空。
+- **W旧闭支/≤616824、b0≤23088保。** 六ray/u/δ/Vbar/ell/M/m/Phi/Ast全闭，列明权/κ单位。新[一般µpole完整头及κ1/2纸排](results/R150-appendix-unit211-W-b0-general-mu-poles-half-kappa-exclusion-and-original-two-parameter-chart.md)：q/R全头分两支，κ1/2迫(u,k)=(3,−4)违Phi单位；余z=ell/κ−2、κ=(4−z²)/6、δ=m²/(2κ³)，全H头保P02。新(z,m)整域输入在写；JQ8783首次实际收取，µ整/全W空性未称。
 - **Q=1−u整个原图已闭，全局付u+Q−1。** 全QQ/模根/三整域返回、准确源和冻结失败保总证及归档。
 - **旧D≠0值图等权b=c全闭，仅该图付ell−u；W另付k+2/Q−2。** 824次覆盖及末m半QQ单位保总定理/归档，旧600秒门不重放。
 

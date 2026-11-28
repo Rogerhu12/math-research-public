@@ -36,7 +36,11 @@
 
 此前完整索引见[完整快照](notes/2026-11-29-results-before-Phi-original-weight-support-2300-8542.md)及归档链。
 
+此前完整索引见[完整快照](notes/2026-11-29-results-before-W-general-mu-poles-2350-8542.md)及归档链。
+
 ## 新增结论
+
+- [R150/W b0：一般mu极点的完整头分支、kappa=1/2排除与二参数原图](results/R150-appendix-unit211-W-b0-general-mu-poles-half-kappa-exclusion-and-original-two-parameter-chart.md)：q/R全头分两支，κ1/2由原W/Ast迫Phi0矛盾；余z,m全覆盖，完整N5五次头保P02，尚未宣mu整或全图空。
 
 - [R150/Phi第二头：整个bN0的原仿射图、十二列与全权六生成](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-bN-zero-complete-affine-f-t-original-twelve-columns.md)：单位E头Qm/δ给全f,t图；完整七条件双向2×12，不倒u/J/新f头。既付三次规则付首一f³，原必要商六生成、固定权≤6，未称排空或D开全基有限。
 
@@ -97,23 +101,3 @@
 - [R150：整个内部u正估值的原DVR边界排除](results/R150-appendix-unit211-W-b0-internal-u-positive-entire-original-valuation-exclusion.md)：全部k/L/h/M及µ分层后，唯一新R3/E5实际gcd1，正幂d³完整返回三个原剩余式；实际0.025592954秒/0，整v(u)>0支关闭，无QQ全图空性外推。
 
 - [R150：正e一般k的完整五原6×18及唯一剩余中心](results/R150-appendix-unit211-W-b0-positive-e-generic-k-five-original-six-generator-presentation-and-one-residue-center.md)：实际0.430858720秒/0返回18列、三固定六阶和全五原模Bézout，只余L3/4、μ−2、k−8；物理f条件未检验，不称一般k或整个射线排空。
-
-- [R12：全两列四次来源费用与增生复杂分母族排除](results/R12-appendix-full-two-column-quartic-source-cost-and-accretive-denominator-exclusion.md)：保完整回绕F0/F1，纯尾Q⁴费用≤28η||Y||⁴/c²；同一Y的polylog运输与Qtail强*I矛盾，整个Reθ>0增生分母类无有界平方分子，亦排稳定根域包含其实际像。一般flat与未知旗商仍开。
-
-- [R150：正确Phi第二头的小首一lambda三次、准确3×6和两个sigma原必要式](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-small-monic-lambda-three-by-six-and-two-sigma-scalars.md)：唯一实际0.172618653秒/0，σ5/6总16/25及全部三原乘子完整返回，六最终分母1；两头10/19未付，无联合gcd或排空。
-
-- [R12：增生复分母的准确尾像及同一分子对数费用](results/R12-appendix-accretive-denominator-exact-tail-ranges-and-same-numerator-logarithmic-fees.md)：先证明真分数幂域及同log芽，再得Pθ=Qθ,L U_L^−θ、实际像完全相同、全部低位矩阵源域运输与双向polylog费用；Qθ,L强*趋I。仅条件运输同一未知平方分子，不声称已构造。
-
-- [R150：W/b0正e、k剩余值负二的整个原赋值支排除](results/R150-appendix-unit211-W-b0-positive-e-k-minus-two-entire-original-valuation-exclusion.md)：末有限中心两原单位Jacobian给唯一整隐函数，完整N5首x²系数模1009为733；唯一实际0.911854271秒/0，与已闭正负ell及整mu极点合成整个k−2支，无泛型遗漏。
-
-- [R150：正e一般k的完整singleton首阶、九次必要式与六元同点呈示](results/R150-appendix-unit211-W-b0-positive-e-generic-k-complete-singleton-first-jets-and-six-generator-presentation.md)：唯一首阶实际0.323524320秒/0，四原首阶中两式准确零，非零固定六阶反传余L33μ9；新qμ/PB首一六元环境与完整五原6×18呈示纸证，无单位或排空。
-
-- [R150：正确Phi第二头的原幂等元极化与完整NV短三次](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-idempotent-polarization-and-small-complete-cubic.md)：六完整交叉给NV=P+σ²(n0+2sE0)，B2上t系数精确零，4Qs²Kw·NV为显示普通三次小式且无M逆。仅新原恒等式，无运行/新头单位/排空。
-
-- [R150：正e k−2 ellunit的全部μ极点原排除](results/R150-appendix-unit211-W-b0-positive-e-k-minus-two-ell-unit-entire-mu-pole-exclusion.md)：完整q2/R6先迫L1，所有正阶只两中心；唯一166f新原Jac/12jet真0.662619788秒/0，完整x5N5首−2x4/3或38x3且前阶QQ全零，两中心全排。k−2仅有限(3/5,−2)，新一般k完整N/P首阶首次派出。
-
-- [R150：正e一般k的物理f整性与原singleton零阶模型](results/R150-appendix-unit211-W-b0-positive-e-generic-unit-k-physical-f-integrality-and-singleton-model.md)：完整P_B的f³系数16(M0−1)(M0−2)/M0²已付单位，排全部f极点而保P02/D/G36首项零，全部Gram整；新完整N/P正阶输入由同点零阶恒等式衔接。附k−2全部μpole只能L1的原q2/R6纸证。
-
-- [R150：正e k−2 ellunit有限μ只余一个原中心](results/R150-appendix-unit211-W-b0-positive-e-k-minus-two-ell-unit-finite-mu-one-residue-center.md)：2e9d9c唯一0.063387298秒/0完整三源返回，未付二次准确为(L−3/5)²；原q/R6代回仅μ−2，λ1/2,T−1/2。L3/half/1有限支全排，未排最终中心；L1pole两新局部jet首次派出。
-
-- [R150：正确Phi第二头完整odd N/P八列与两九原六次](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-complete-odd-NP-eight-columns-and-two-original-sextics.md)：唯一1de198运行21.923922683秒/0，8新列32坐标并入准确4×28呈示；两固定cofactor全9原返，λ6/6总66/71、权头60/65未付。全部共同约消零纤维保，无gcd/单位/全Phi空性。
