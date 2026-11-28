@@ -527,3 +527,248 @@ $$
 下一步仍须由原(BU1)–(BU2)全部Kummer源，
 付出到(AT13)的真实映射；不得略去(AT4)交叉项
 或(AT9)普通补偿。
+
+## 38. 真紧曲线上的深四联络、完整曲率二差与实际CM位移
+
+**已证明。** 本节沿用(AT1)的同一固定属二曲线
+$C:v^2=\lambda^6+1$及两个真实椭圆投影$P,Q$，
+把(AR2)的整个数写成一个固定秩五平坦代数联络的
+指定中央$p$曲率的对称二阶差分。
+联络确实下降到紧曲线$C$；不是只在一个非紧仿射图上构造矩阵。
+实际原CM作用也给出差分步长及惰性角角色。
+这些事实不省去(BU1)–(BU2)到该联络读数的整Kummer比较。
+
+### 38.1 正则联络及真正的下降
+
+令$C^\natural=C\times_{\pi_1,E_1}E_1^\natural$，
+这是$C$上的真$\mathbb G_a$挠子。
+用原仿射向量坐标$Y$写
+$$
+ \alpha=dY+x(P)\omega_1,\qquad \beta=\omega_2,\qquad
+ L_0=1,\quad L_1=Y,\quad
+ L_2=\frac{Y^2-x(P)}2,\quad
+ L_3=\frac{Y^3-3x(P)Y-2y(P)}6.
+$$
+特别，本库的$F_2=2L_2$、$F_3=6L_3$，并未更换除幂归一化。
+取固定五维矩阵
+$$
+ A=E_{12}+E_{23}+E_{34},\qquad
+ B_i=E_{4-i,5}\quad(0\le i\le3).
+$$
+它们满足$[A,B_i]=B_{i+1}$（$i<3$）、
+$[A,B_3]=[B_i,B_j]=0$，而所有$B_iB_j=0$。
+定义
+$$
+ \boxed{\quad
+   \Omega=A\alpha+\sum_{i=0}^3 B_iL_i\beta,\qquad
+   \nabla=d-\Omega .
+ \quad}                                                        \tag{AU1}
+$$
+
+这些一次形式在整个$C^\natural$正则。
+确实，在任一真实无穷支用第一投影的不变参数$z$及
+正则竖坐标$h$，有
+$Y=z^{-1}+h$（把正则基函数吸收入$h$）、
+$x=z^{-2}+O(z^4)$、$y=-z^{-3}+O(z^3)$。
+$dY+x\omega_1$的二重极相消；
+$L_2$的二重极及$L_3$的三重极、$hz^{-2}$项逐项相消，
+所以$L_2,L_3$至多有简单极。
+$\beta/\omega_1=-1/\lambda$在两无穷支均有一阶零。
+其它点没有极，故(AU1)全正则。
+有限系数及上述恒等式给出固定有限坏素以外的整模型。
+
+又$\partial_YL_i=L_{i-1}$，纯底的一次形式与$\beta$楔积为零，
+因此
+$$
+ d\alpha=d\beta=0,\qquad
+ d(L_i\beta)=\alpha\wedge L_{i-1}\beta,\qquad
+ d\Omega=\Omega\wedge\Omega .
+$$
+故$\nabla$平坦。
+
+这里还须付出对紧底的下降。
+在完整变量$t$的竖平移下，
+$$
+ L_i(Y+t)=\sum_{j=0}^i\frac{t^j}{j!}L_{i-j}(Y),\qquad
+ \Omega(Y+t)=\operatorname{Ad}(e^{tA})\Omega(Y)+A\,dt .
+$$
+而$A\,dt=d(e^{tA})e^{-tA}$。
+因为$A^4=0$，截断指数在$\mathbb Z[1/6]$上定义且
+$e^{(t+u)A}=e^{tA}e^{uA}$。
+用此真实$\mathbb G_a$表示作关联秩五向量丛，
+局部取任意挠子截面，上式正是连接的换框公式。
+因此(AU1)严格下降为紧曲线$C$上固定的向量丛和平坦代数联络。
+竖方向算子为$\partial_Y-A$，其水平截面为$e^{YA}v$；
+相对连接项也已保留。
+
+### 38.2 两种素型的实际$p$曲率
+
+取一个足够好的$p>211$。所有函数在完整特纤函数域中计算；
+在需要时作完美常数域扩张，不改变恒等式。
+令
+$$
+ D=\omega_1^{-1}d,\quad b=\beta(D)=-\lambda^{-1},\quad
+ G=D^{p-2}x,\quad
+ a=a_p(E_1)\bmod p.
+$$
+惰性时$a=0$、$DG=c_p$；普通时$DG=ax$。
+写$c=c_p$（惰性）或$c=0$（普通）。
+沿原规范水平提升$\delta=D-x\partial_Y$，
+$$
+ D^{[p]}=aD,\qquad
+ \delta^{[p]}=a\delta-c\partial_Y .
+$$
+后式在底域及$Y$上分别核验即可：
+$\delta^pY=-D^{p-1}x=-ax-c$。
+$\Omega(\delta)=\sum_i B_i bL_i$的各矩阵两两乘积为零，
+所以Leibniz公式在特征$p$给
+$(\delta-M)^p=\delta^p-\delta^{p-1}M$。
+原联络的准确曲率是
+$$
+ \boxed{\quad
+ \Psi(\delta)=-cA+\sum_{i=0}^3B_i\Psi_i,\qquad
+ \Psi_i=(a-\delta^{p-1})(bL_i).
+ \quad}                                                        \tag{AU2}
+$$
+惰性$-cA$项不能删；普通$\Psi_0$也不能删。
+
+Cartier导子公式给
+$\Psi_0=ab^p$。
+又$[\delta,\partial_Y]=0$，故
+$\partial_Y\Psi_i=\Psi_{i-1}$。
+直接展开第一列，
+$$
+ \Psi_1=ab^pY+S,\qquad
+ S=-\sum_{j=0}^{p-2}(-1)^j
+         (D^{p-2-j}b)(D^jx).
+$$
+求导逐项相消，得到
+$$
+ DS=-xD^{p-1}b+bDG
+   =\begin{cases}
+       c_pb,&p\text{惰性},\\
+       ab^px,&p\text{普通}.
+     \end{cases}
+$$
+右边分别等于$D G(Q)$及$D(b^pG(P))$。
+不能把被$D$杀的差随意称作常数；以下用完整极除去$p$次方歧义。
+
+在两无穷支，$D$正则、$b$有一阶零，
+$D^jx$的极阶至多$j+2$，故$S$极阶至多$p-1$。
+在$S_\pm=(0,\pm1)$，
+$D=(v/\lambda)\partial_\lambda$至多增加两阶，
+$b$有简单极，而每个$D^jx$从第一椭圆拉回且在那里正则，
+所以$S$极阶至多$2p-3$。
+其它点没有极。
+$G(Q)$在无穷支正则、在$S_\pm$至多有$p$阶极；
+$b^pG(P)$也满足这两个界。
+因此相应差的$p$次根没有无穷极，
+只可能在$S_+,S_-$各有简单极。
+但
+$L(S_++S_-)=\langle1,\lambda^{-1}\rangle$，
+这是原属二曲线的次数二超椭圆线性系，
+被$j:(\lambda,v)\mapsto(\lambda,-v)$逐项固定。
+上述差及其$p$次根却在$j$下为负：
+$S$的总导数次数$p-2$为奇，$G$也是奇函数。
+故差严格为零，得到
+$$
+ \boxed{\quad
+ \Psi_1^{(P)}(Y)=
+ \begin{cases}
+    G(Q),&p\text{惰性},\\
+    ab^pY+b^pG(P),&p\text{普通}.
+ \end{cases}
+ \quad}                                                        \tag{AU3}
+$$
+
+交换两真实投影及$\omega_1,\omega_2$，
+在第二投影的真挠子上取$Y'$，同一固定构造给
+$b'=-\lambda$及
+$\Psi_1^{(Q)}(Y')=G(P)$（惰性）、
+$\Psi_1^{(Q)}(Y')=a(b')^pY'+(b')^pG(Q)$（普通）。
+这没有使用任何非挠特征零$Q_T$的非法“规范$\zeta$约化”。
+
+### 38.3 完整原权恰为中央二差
+
+置$\Delta_e^2F(0)=F(e)+F(-e)-2F(0)$。
+$\Psi_3$的竖次数至多三，而
+$\partial_Y^2\Psi_3=\Psi_1$，所以$p>3$时准确有
+$$
+          \Delta_e^2\Psi_3(0)=e^2\Psi_1(0).
+$$
+普通位的非零三次项$ab^pY^3/6$被这两个对称端准确抵消，
+而不是预先忽略。
+
+对全部原标记$T$，任选第一盖的提升$A_T=(\lambda_T,y_T)$。
+由(AT7)、(AR2)及$j_p=\lambda^pG(Q)$，
+$$
+ \boxed{\begin{aligned}
+ \mathcal N_p
+   &=\sum_T\rho(T)\lambda_T^p
+                \Delta_{G(T)}^2\Psi_3^{(P)}(A_T;0),
+                       &&p\text{惰性};\\
+ \mathcal N_p
+   &=-\sum_T\bar\rho(T)
+                \Delta_{X(T)^p}^2\Psi_3^{(Q)}(A_T;0),
+                       &&p\text{在固定}M\text{完全分裂}.
+ \end{aligned}}                                                \tag{AU4}
+$$
+第一式用$G(T)=X(T)^p$及$\bar\rho(T)^p=\rho(T)$；
+第二式用$(b')^pG(Q)=-j_p$及原完整权在$\mathbb F_p$中。
+这两式逐一等于(AR2)，没有用“若干因子各自非零”替代全和。
+改变$\lambda_T$符号不会改变每个完整读数。
+第二式的$Y'=0$只是$Q_T$纤维中的指定仿射框，
+没有给非挠$Q_T$安排一个未证明可约化的规范提升。
+
+### 38.4 同一原CM作用给出的步长与角投影
+
+对实际CM整数$d\equiv1\pmod{\mathfrak f}$，
+通用向量核上的作用为$\bar d$，准确地
+$$
+ [d]^\natural(P,Y)
+       =([d]P,\bar dY+K_d(P)),\qquad
+ K_d(T)=(1-\bar d)X(T).
+$$
+第二式因为原素于$p$的规范挠提升$(T,X(T))$在$[d]$下固定。
+核上的共轭角色也可由
+$\zeta(dz)-\bar d\,\zeta(z)$的周期性直接核定；
+不能把它换成$d$。
+
+取整数$d=1+102p$，因$\mathfrak f=34\delta$整除$102$，
+对$r\ge0$有实际整值
+$$
+ \frac{Y([d]^r(T,0))}{-102p}
+       =\frac{1-d^r}{-102p}X(T)
+       \equiv rX(T)\pmod p .
+$$
+再作实际Frobenius便给$rX(T)^p$，包括(AU4)的步长。
+惰性时对每个$a_0\in\mathbb F_{p^2}^{\times}$，
+用CRT取$d_{a_0}\equiv1\pmod{\mathfrak f}$、
+$d_{a_0}\equiv a_0\pmod p$。
+因$\bar d_{a_0}\equiv a_0^p$，同一零框轨道满足
+$$
+ Y([d_{a_0}]^\natural(T,0))^p=(1-a_0)X(T)^p
+$$
+以及完整角投影
+$$
+ \boxed{\quad
+ \frac1{p^2-1}\sum_{a_0\in\mathbb F_{p^2}^{\times}}
+        a_0^{-1}Y([d_{a_0}]^\natural(T,0))^{2p}
+       =-2X(T)^{2p}.
+ \quad}                                                        \tag{AU5}
+$$
+最后等式只用全部非零有限域元素的两个非平凡幂和为零，
+并保留原角角色；单次幂相应读出$-X(T)^p$。
+
+**剩余的准确边界。**
+(AU4)已是固定紧曲线联络的整个原加权曲率读数，
+(AU5)也已付出同一原CM动作的数值和相位。
+但原$M(P)$不依赖竖坐标$Y$，
+规范驯挠提升又在这些$[d]$下精确不动；
+而非单位$[d]$也不能被擅自当作属二曲线$C$的自映射。
+仍须把(BU1)–(BU2)同一
+$e_\tau\sum_w w^{-1}[g_w]^{-1}M(P_w)$
+经完整整局部Kummer/Tate读者送到(AU4)，
+核实除$p$损失及普通反位整轨道，
+才能推出通常全Sha坏时$\mathcal N_p=0$。
+本节没有宣称这张比较图已经成立。

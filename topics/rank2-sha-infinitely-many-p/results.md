@@ -640,3 +640,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1071 §22：原612配对行的整次数块与全行反除
 
 已证明：逐行物理帽保持；按真实最高系数profile作同一块幺模变换，所有依赖行整次数严格下降。最终完整最高矩阵逆按次数对原612行和全部配对X独立反除，双余数全零并重编码返回。v20保旧95源码/四矩阵/两HNF/postideal；同次G14先核小实例后执行原生产，部署未宣称PASS。 [同编号全文](results/R1071-original-descended-pencils-and-complete-thick-pullbacks.md)。
+
+### R1073 §38：紧曲线深四联络与完整曲率二差
+
+已证明：在真实Ga挠子构造全正则秩五连接并按exp(tA)严格下降到紧C；全部p曲率含惰性A项与普通常数列。全极和超椭圆奇偶除掉p次方歧义，中央对称二差逐点准确给原N_p，两型全部权保持；原CM零框动作也给真实X(T)^p步长及eτ平方投影。原Kummer到此读数的整比较仍未付。 [同编号全文](results/R1073-original-aligned-curvature-and-genus-two-readers.md)。
