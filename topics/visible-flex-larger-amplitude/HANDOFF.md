@@ -39,7 +39,7 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--run44-shared-rim-phase-->44 [实测](notes/run44-shared-rim-phase-46160123014-1.json) 双README真pull cad924dd8ff9f578e9589a70ccbf5058ba4d7658
 <!--run51-circular-free-ring-->51 [实测](notes/run51-circular-free-ring-46178008636-1.json) 双README真pull 89cc3ca5e4d50022145e7f2ad84c7c8ba9e882d0
 <!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 130b109437f4d75af8ebecfc911b43f907280ba6
-<!--run43-curved-fermi-phase-->43 [实测](notes/run43-curved-fermi-phase-46158532048-1.json) 双README真pull 6e8de8f8fc88fb3c7856d5fab6cbf317ddd4b1b5
 <!--run50-short-tube-->50 [实测](notes/run50-short-tube-46176264056-1.json) 双README真pull c2575e0ab69ff54d77c095d216f1b253ac42e48b
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 08e859933a96a162017fa45d22048fe2499b9e46
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull af8c78986a48c74800cc3fa0ec17246b194945ba
+<!--run43-curved-fermi-phase-->43 [实测](notes/run43-curved-fermi-phase-46158532048-1.json) 双README真pull 297f0b31253aea38c38ef3e54d1392ea13770042
