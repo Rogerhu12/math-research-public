@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原第一jet的第二共振p²源与双零整段传播（已证明，R1241）**：[R1241](results/R1241-original-second-resonance-and-marked-jet-plateaux.md)原literal B的balanced Saalschütz整提升在长端赋值2，逐因子modp²及完整分部给 $S_K/p=(F(K)-c)/3$（ℓ≤K≤5N+3）。原e=0恰S_m∈p²。外A五段估值保m与4N+3后真极，各增量全整；准确e=K4=0 iff T_N=T_m=0 iff T_j全为零于N≤j≤5N+3。此传播来自实际p-adic值，未跨递推奇点；末区仍须保。
+
 - **标记两序列的最小三/二阶与共同四阶（已证明，R1240）**：[R1240](results/R1240-original-separated-marked-sequences-minimal-recurrences.md)三条极轨道自证A、B、u皆无有理不定和，给新literal T_K最小阶恰3、U_K恰2；原T算子作用U为h_K u_(K+1)，1/3整数轨道总阶−2迫h≠0，故共同最小阶恰4且明确。只属自由char0序列，不跨模p奇异点搬初值；共同零仍待真实p-adic比较。
 
 - **原Lamé双向单位、中央重叠与全mask半段收缩（已证明，R1239）**：[R1239](results/R1239-original-Gaussian-Lame-adjacent-rows-and-masked-prefix.md)原双向Lamé给每个内部相邻列矩阵，行列式(s(s−1))²+4在p≡3mod4全unit，余项严格低层且整。中央重叠d_m=−4λ_(m+1)/5；准确t_s递推消上半forcing，$4t_m\lambda_{m+1}/5+\sum_3^m v_j\lambda_j=G_{p-3}(Z-Z')/2$ 非对角unit。全mask为同一低半部分和条件，I保全部Bernoulli-prefix与principal末项；该非零端值尚未与所有观测矛盾，不把恢复当排除。

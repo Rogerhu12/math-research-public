@@ -230,3 +230,10 @@
 - o1原证/root核轨道端点、整除、最高项、span退化及h比例；只char0自由序列，不用阶数跨p奇点代初值。跨第二共振的真实p²桥另在R1241推，不与此处范围冲突。无数学执行，不重跑旧WZ。
 - R1239真推462dcfc43a3e12cdf640e5f3eb8e56b1aef08c12，末pullbcd649efb53d847d95fce43bfe9c1cb7521fe4ff/23:06:35UTC，README空diff。主目标OPEN。
 - 本push规则：本地真实pull至 2aff36968bd4e7458f373f166ebc510351dc0f64（2026-11-28T23:10:11Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1241 原第二共振p²桥
+
+- 原B整提升用真正balanced Saalschütz，长端恰p²；全有限分部和首zero p/3给S_K/p=(F(K)−c)/3，e=0恰S_m p²。外A逐因子五段估值及pA_m unit使T全增量整，双零准确成为同T的N..5N+3长段零。
+- o1原证/root逐步核p²扰动、分部端点、F_B正则化、全部Pochhammer首次p因子和长段边界。无数学程序；不从零段跨奇异递推强推矛盾。末区首unit跳与完整终点另在R1243。
+- R1240非快进立即连续pull/rebase，attempt5真推8e4c4c0bd9336aea98c7729468d800bff5ea13db。五次实际pull/readme空diff依次be14a34077e5678673616643b5dbedc4fe932c7e/23:09:17、483a2a9a92da32ebfd24bcf85ac2fc40a7a1bc62/23:09:32、66a87e656ba52c153b73759ec91e06475d2faf1b/23:09:46、8e9b3a2fa7a8488928ea586bc12f4069624710b7/23:09:57、2aff36968bd4e7458f373f166ebc510351dc0f64/23:10:11UTC；每次即时按同规，未force。主目标OPEN。
+- 本push规则：本地真实pull至 89f92aa2849e3ed1158c10e8ee08dcd146c4ec31（2026-11-28T23:12:09Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
