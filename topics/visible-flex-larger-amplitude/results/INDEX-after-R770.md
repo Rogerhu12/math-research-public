@@ -98,3 +98,7 @@
 ## RET100Q — 原86整源完整恢复
 
 [普通完整恢复与ROOT核对](../notes/2026-11-28-RET100Q-complete-closed-source-recovery-and-root-audit.md)：86原全字/146完整父/19编辑三身份核同，33 O/P父成员清楚；975保护条目全读、126准确触发路径全身份核同、20官方run/38job终态保持。26新完整件替86平铺副本净减659888B（导航另计），活/准备/恢复父/唯一状态不退，科学执行0，课题继续。
+
+## R795 / 58 — 双整非平帽与贯通子午带
+
+[完整证明](R795-helical-Bour-meridians-and-two-complete-tangent-developable-caps.md)及[ROOT37源/原四族](../notes/2026-11-28-R795-run58-complete-bour-caps-and-original-four-families.md)：同R787 g，Bour贯穿真实负圆弧全宽中央、双完整pre-roll/turn/唇，单刚体放置两完整非平展帽。双帽自身/互相法球.132不代帽对其余全壳；有限肩部全g、厚度及宏观商距仍欠。37冻结源、原四族三层48完整报告，保原13相/13图/真材料图；实际run/结果待原返回。

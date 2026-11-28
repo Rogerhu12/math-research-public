@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root末真pull/rebase eda95d51e82b126439d51d42185a880e6ddad3e9；终端missing-server，2026-11-28 20:30Z真V8重置后pwd仍无环境，恢复即pull。云核至`0ba195943b3d10ff0e7d99bb422c6f7d1000dd40`（非pull）。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，至少每小时真pull、变动仅读diff即遵守；runner实际记录如下。§16差异已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root末真pull/rebase eda95d51e82b126439d51d42185a880e6ddad3e9；终端missing-server，2026-11-28 20:30Z真V8重置后pwd仍无环境，恢复即pull。云核至`66a2c69d42e2c2fdd535f18a0539407c86418874`（非pull）。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，至少每小时真pull、变动仅读diff即遵守；runner实际记录如下。§16差异已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -21,6 +21,8 @@ R780原四归一化roll研究继续，准确帽/中央与限定硬迹反证范�
 57/R794同R787 g，两完整退化入卷领口严格小相位宽.132；原.024/.048恢复钟与另.132/.16钟不混。38冻结源、四族三层60完整报告，真实native失败/全场Gram/两端边界收费，宏观全g和晚全管待付。[完整原责任](notes/2026-11-28-R794-run57-two-complete-incoming-collars-and-original-four-families.md)。
 
 56/R793同R791 g，真非圆中环可小幅准确穿全腰/两完整flare/左.30袖，真实两turn/帽匹配仍欠；短completion整管不授长completion。21源三族18stage+18transfer表、三完整末网保原预算。[全原责任](notes/2026-11-28-R793-run56-full-half-transfer-flare-and-three-original-families.md)。
+
+58/R795同R787 g，贯通Bour扇区加两完整准确非平展帽；双帽.132法球不授全壳。37源四族三层原48报告，真实肩部与宏观全g/厚/商距仍欠。[原责任](notes/2026-11-28-R795-run58-complete-bour-caps-and-original-four-families.md)。
 
 ## 已闭范围与下一实际责任
 
@@ -41,11 +43,11 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) 855c1042b80868eec2dd956b678121dd9672d940
 <!--r787-publish-->R787 [全部返回](notes/r787-preloaded-long-wall-fits-46185392774-1-index.json) [每次双README真读](notes/r787-preloaded-long-wall-fits-46185392774-1-reads.json) ed9a78215c249cd64f50d8a5f5b714007fa70cf6
 <!--r792-publish-->R792 [每次双README真读](notes/r792-run55-entire-rectifying-spheres-46185844571-1-reads.json) 37485dc26900ee617f35cc9eb9261d33da41dc16
+<!--run51-circular-free-ring-->51 [实测](notes/run51-circular-free-ring-46178008636-1.json) 双README真pull 5bb892d83a2805f823534382fa2ca4f349fee9bc
 <!--run43-curved-fermi-phase-->43 [实测](notes/run43-curved-fermi-phase-46158532048-1.json) 双README真pull 3013542e0b836236de7499a045ff43ce61df8a2f
+<!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull b83c437405071f845ae92eb1df57c10c2a98346f
 <!--run50-short-tube-->50 [实测](notes/run50-short-tube-46176264056-1.json) 双README真pull aba2939a9b60a5c319d9084d15358f25ee4fb572
+<!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 787f635abe71b7eed96c4f03f11c9991f324df20
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 941c63ef44a24dc9d75faecde57f3365b8207b2f
 <!--r794-publish-->R794 [每次双README真读](notes/r794-run57-complete-incoming-collars-46188218614-1-reads.json) 351110eeb3e16d708b78299509ec4a745d340141
-<!--run51-circular-free-ring-->51 [实测](notes/run51-circular-free-ring-46178008636-1.json) 双README真pull 5bb892d83a2805f823534382fa2ca4f349fee9bc
 <!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull f8ec5bdd964b95cbe00e921ed6a047ec19907b82
-<!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull b83c437405071f845ae92eb1df57c10c2a98346f
-<!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 787f635abe71b7eed96c4f03f11c9991f324df20
