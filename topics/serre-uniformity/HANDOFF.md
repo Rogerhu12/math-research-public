@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：76fa6e89bb72f322a076ee0e9c3a671a8bbc5daf**（2026-11-28T22:24:52Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：cfbbb8d3bb07b373ecef9bff956ad13fb56a9859**（2026-11-28T22:25:51Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
 
@@ -36,6 +36,8 @@ H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Rel
 [R1179 §§14–15](results/R1179-original-Gaussian-CM-norm-and-middle-Tate-moments.md)原q_i²低Weil收缩后取Tate幂，现付全部奇3≤s≤p−2的c_s=βE_(s−1)B_(p−s)/(2sC^(s−1))，包含m₀=(p−1)/2。新CM α≡1 mod12、n=Nα非平方给一般同源canonical θ_α、κ=n−n^(−m₀+1)=2n单位；全ray norm/同根/全部embeddings及normal保同源常数。先K后restrict原二次局部F，不添2。§15已推0f0e663890dcefce1f26799964f95fb0bb2e10f4。
 
 完整Z_p的principal与−βTU^(p−3)/3+βU^(p−2)/6两carry全保；不除Euler/Bernoulli。高forced为c_sΔc_s=0；低偶R仍乘(1−B_(p+1−2R)^(p−1))，principal差仍无mask。原Fay跨次数、邻行配对、actual joint fibre和未平滑继续。R1154原Qν/harmonic/3Bp−3/8，R1161完整Bol/Cartier/finite-log及其它SS/Y根trace、低偶余核均保。p1019只否旁零、不扩扫；unit corr/常数不代Δlow或真实向量场闭性。
+
+[R1228](results/R1228-original-Gaussian-complete-Fay-high-boundary.md)完整总2p+1边界先减真实gauge极 $\ell=\Delta\eta^{p+1}/(p+1)!$ 才整。$\widehat B=B_{lo}+2\beta\sum_{s\ odd}d_s/[s(s^2-1)]-a\Delta\eta^2/(12\beta^2)$，保principal列、完整低指数卷积；原Appell付 $G_{2p-2}=-a/(3\beta^2)$。mixed Euler仍保binom(2p+1,p)乘高极，不加Blo或Bhat为零。
 
 ## O4：同一实际最高商、原 log 与全 MW 接口
 

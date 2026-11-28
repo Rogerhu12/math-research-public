@@ -102,6 +102,8 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7与bad Bp−7/good Bp−5下Hankel det−T
 
 [R1154](results/R1154-original-Gaussian-first-profile-and-joint-finite-Gauss-moments.md)保原Qν/harmonic carry与3Bp−3/8补项；p1019仅否无条件旁零，不扩扫。[R1161](results/R1161-original-Gaussian-all-row-Bol-Legendre-transport.md)全good同权Bol/Cartier/finite-log及原差Res_G r_s dlog(Y_c/Y_c′)已付，其它SS/Y根trace与低偶余核保全，∞已排；Hecke不自动保Gaussian余核。全部具体式沿本次逐字前态和原文消费。
 
+[R1228](results/R1228-original-Gaussian-complete-Fay-high-boundary.md)完整总2p+1边界先减真实gauge极 $\ell=\Delta\eta^{p+1}/(p+1)!$ 才整。$\widehat B=B_{lo}+2\beta\sum_{s\ odd}d_s/[s(s^2-1)]-a\Delta\eta^2/(12\beta^2)$，保principal列、完整低指数卷积；原Appell付 $G_{2p-2}=-a/(3\beta^2)$。mixed Euler仍保binom(2p+1,p)乘高极，不加Blo或Bhat为零。
+
 ## O3：固定低权 cohomology 与原 Igusa 投影
 
 完整旧输入、角色、trace、mask及运行 pins 见[本次逐字前态](open-archive-2026-11-28-before-exact-Lame-conjugation.md)。R1076–79 的同一原 primitive / 短障碍优先；低权来源不代近 p 指定系数，跨来源比较必须保 phase/carry/本原标签。已成窗口不重开。

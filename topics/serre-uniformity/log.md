@@ -125,3 +125,10 @@
 - o1原证，root/o2已独核有理除法、边界和三个最终系数；独立新文件，全文纸面无数学执行。继续M2有限反序/原点值桥，不重复固定低次望远镜或旧WZ窗。
 - R1226终端真推7e6a4af371343a5e5c56869c84477f030ba6d990；末pull1ba38e1d04c8c4614d3d82483e75d2ddddc10feb/22:21:58UTC，README空diff。随后/tmp也接近满，仅将本任务repo迁到空闲/dev/shm并保原路径两层symlink，候选保/tmp；无提交损失、未删其它会话文件。主目标OPEN。
 - 本push规则：本地真实pull至 76fa6e89bb72f322a076ee0e9c3a671a8bbc5daf（2026-11-28T22:24:52Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1228 完整Fay高边界
+
+- 同一sigma核必须先减gauge的p极ell，保完整低log指数卷积；p+1高log的内部二项式给全奇列含principal，唯一Lucas例外由原C3/Frobenius完整源读G_(2p−2)=−a/(3β²)。得到真实Bhat/Blo边界和Euler负层，不虚添任何消失。
+- o2原证，root实读原R1179 §§14–15与完整新稿，核双次数支持、p极、二次差、c_s−c_slo与Appell下降积；o1窄核内部符号和唯一例外。独立R1228，全文纸面无数学执行；有限carry与实际mixedFay余项继续。
+- R1227终端真推7570f77eefceb73718732da173e9b4fcaf16d3c1；非快进立即再pull/rebase，末pull76fa6e89bb72f322a076ee0e9c3a671a8bbc5daf/22:24:52UTC，attempt2，两次README空diff。主目标OPEN。
+- 本push规则：本地真实pull至 cfbbb8d3bb07b373ecef9bff956ad13fb56a9859（2026-11-28T22:25:51Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
