@@ -47,5 +47,5 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--run50-short-tube-->50 [实测](notes/run50-short-tube-46176264056-1.json) 双README真pull 31fe1af5ba8d9fdebf624db7fa1200b2b8acd7d9
 <!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 41aad2a3b7fcfacc8541929995ef9a0ca8d8cf09
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 6b546ecd47c65ed2dd9054f1092a1fb0539d60da
-<!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull a1ff82aef2c2d582c6fe3ae044dc5298610a497b
 <!--run51-circular-free-ring-->51 [实测](notes/run51-circular-free-ring-46178008636-1.json) 双README真pull e05ccb6f36b3fa0b08d3ed0933bd483ac2568bbc
+<!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull 898a5821ee72609a17d0962b3df1063453e85fc4
