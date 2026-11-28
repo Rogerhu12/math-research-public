@@ -40,6 +40,8 @@
 
 ## 新增结论
 
+- [R150/W b0：整个一般mu极点排除与1009整性](results/R150-appendix-unit211-W-b0-entire-general-mu-pole-exclusion-and-1009-integrality.md)：原64次投影的全部8域完整回返，唯一0.833秒成功；据此mu及全部明确归一坐标整，并在独立P02边界证明之后得到P02单位。保U0/模秩及全W空性缺口。
+
 - [R150/W b0：整个P02正阶、mu整图排除及条件单位](results/R150-appendix-unit211-W-b0-entire-P02-positive-mu-integral-exclusion-and-conditional-unit.md)：完整k图内先排ell半，余真jet与原均值给同χ一次式和两个五次；唯一986ms V8得到四条原普通分子的单位返回，故mu整蕴含P02单位。
 
 - [R150/W b0：P02正阶、mu整内整个半总权剩余支排除](results/R150-appendix-unit211-W-b0-P02-positive-mu-integral-half-ell-entire-residue-exclusion.md)：真四均值居中、E1/N1普通一次身份及完整K上原q2/E2/E3/NV八维单位返回；唯一V8内9ms，保全部嵌入、D零和非约化方向。

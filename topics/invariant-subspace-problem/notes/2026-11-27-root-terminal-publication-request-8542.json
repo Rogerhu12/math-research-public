@@ -1,16 +1,15 @@
 {
-  "message": "ISP: exclude the entire P02-positive mu-integral residue chart with four-original fifths return",
-  "parentCommit": "abeb094cbbea2f144ce602c36770d294d7bf16ec",
+  "message": "ISP: exclude all general mu poles and prove full normalized integrality and P02 unit on W b0",
+  "parentCommit": "542929e89bc4e8d2653d0fb7f0d03654dba4f67c",
   "rulesGitBlobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
   },
   "allowedPaths": [
-    "topics/invariant-subspace-problem/results/R150-appendix-unit211-W-b0-entire-P02-positive-mu-integral-exclusion-and-conditional-unit.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-unit211-W-b0-P02-positive-mu-integral-two-original-fifths-first-v8-8542.js",
-    "topics/invariant-subspace-problem/notes/2026-11-29-unit211-W-b0-P02-positive-mu-integral-two-original-fifths-first-v8-8542-execution.json",
-    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-W-entire-P02-mu-integral-2375-8542.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-W-entire-P02-mu-integral-2375-8542.md",
+    "topics/invariant-subspace-problem/results/R150-appendix-unit211-W-b0-entire-general-mu-pole-exclusion-and-1009-integrality.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-unit211-W-b0-general-mu-pole-z-r-complete-original-fields-8542-execution.json",
+    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-W-entire-general-mu-pole-exclusion-2380-8542.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-W-entire-general-mu-pole-exclusion-2380-8542.md",
     "topics/invariant-subspace-problem/HANDOFF.md",
     "topics/invariant-subspace-problem/open.md",
     "topics/invariant-subspace-problem/results.md",
