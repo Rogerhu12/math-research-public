@@ -49,8 +49,8 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 720bbc75766d2f81b46c5cf1d7e40e2c7ba8f892
 <!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull 4899394f1e00565ee5f71afd869066160c5b7230
 <!--r794-publish-->R794 [每次双README真读](notes/r794-run57-complete-incoming-collars-46188218614-1-reads.json) 741f4de654746fcd32079ae80878b3d5be8b3ccf
-<!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull df22f56410c55386eb642e3ce90faf9204cc1c45
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 09c64d9e764503637f3c86131060332df4c2217a
 <!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 66a87e656ba52c153b73759ec91e06475d2faf1b
 <!--run66-halfturn-darboux-->66 [实测](notes/run66-halfturn-darboux-46200027573-1.json) 双README真pull 8e9b3a2fa7a8488928ea586bc12f4069624710b7
 <!--run61-wide-track-torus-->61 [实测](notes/run61-wide-track-torus-46199049676-1.json) 双README真pull 8e4c4c0bd9336aea98c7729468d800bff5ea13db
+<!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 992ae57f0769e42ee8eebba8e99b34c7937cbf7e
