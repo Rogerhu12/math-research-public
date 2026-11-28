@@ -125,3 +125,5 @@
 **R767 已排旧单径高圈表示，并证明完整径函数容纳真CK开领。** [固定非零角的二阶障碍与局部覆盖](results/R767-the-two-high-circle-germs-and-unrestricted-material-development.md)根全文审；不排R764新g。原有限Hermite H不派发，R767全径D后端正在接真物理消费者，局部正宽不冒全环延拓。
 
 **R759 原厚三峰双谷已严格同时成核。** [原17775单位/完整Krawczyk证书](notes/2026-11-28-r759-original-thick-two-valley-strict-double-kernel.md)，run46184609168/job141101585159，27.359390753秒；原中心各±1e−5严格内包含，j2/j3同时匹配且对每组固定真实cut射线盒内唯一。两先前失败与全部原账保留，artifact15279405765已全SHA接收；β/有限角仍null，R771从原箱续全有号二阶相容性，不重核。
+
+**R768 两Codazzi到真实双帽实体的连续消费者已建立。** [完整向量积分、六迹、Gram/曲率及有限Hermite误差桥](results/R768-two-Codazzi-integrals-and-the-actual-two-cap-physical-Hessian.md)根全文纸核并审源码；e_r=R(−C1,C2,0)、d_r=m e×P，保全角/全径与真实三维中心。消费者只接受完整胞上界和原代表六项舍入误差；R766中点/二分样本不能当其输入，尚未运行/未付新的连续证书或全壳资格。
