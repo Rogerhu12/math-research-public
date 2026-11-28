@@ -96,6 +96,8 @@ R0=g/U^(m+1)、K=UDR0，DK=1+v²R0/U。e0 iff原有限空间存在唯一H0，K40
 
 [R1230](results/R1230-original-last-Cauchy-moment-fixed-rational-Gosper-obstruction.md)原R=u_(r+1)/u_r在2/3+Z轨道无零且唯一极−4/3；最小/最大极排固定Q(r)证书把1/(r−2/3)化为多项式权。只排特征零固定有理函数，不排有限p循环或原有限变换。
 
+[R1232](results/R1232-original-finite-Cauchy-source-and-last-moment-reflection.md)四段根的monic P(z)、deg=p−2实现同一u_r；全0..ℓ Cauchy函数显式有理式在2/3为unit。准确 $M_2-u_\ell\sum_{0}^{N}v_r/(r+4/3)=\mathcal C_p$，高半不能删。有限p确有T/P证书，$M_2=T(N+1)/P(0)$，未付该端值非零；不与R1230固定char0范围混用。
+
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 
 [R1179 §§14–15](results/R1179-original-Gaussian-CM-norm-and-middle-Tate-moments.md)先作原q_i²低阶Weil收缩再取纯Tate幂，现付全部奇3≤s≤p−2的c_s=βE_(s−1)Bp−s/(2sC^(s−1))，包括m₀=(p−1)/2。新取原CM α≡1 mod12、n=Nα非平方，真实一般isogeny θ_α有κ=n−n^(−m₀+1)=2n单位；全ray norm/同根/全嵌入与原normal保同一常数。先K后restrict原局部F，不添2。完整Z_p已统一含principal及−βTU^(p−3)/3+βU^(p−2)/6两carry；不除Euler/Bernoulli。principal差仍无mask，低偶R仍乘原(1−B_(p+1−2R)^(p−1))；完整Fay/邻行与actual共同纤维继续。

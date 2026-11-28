@@ -153,3 +153,10 @@
 - 该结论不外推有限Fp的循环轨道、不称M2或K4非零。o1原证、root/o2核全极端点；全文纸面无执行。继续实际有限特征的完整Cauchy源及其高半，不重复失败固定证书。
 - R1229终端真推da887259ee062e94f75206ae69ab5edc499d2563；末pull199e3a9b2a4f93822d061a55d5e5c683f64e881c/22:32:08UTC，README空diff，attempt1。主目标OPEN。
 - 本push规则：本地真实pull至 1bbb2bd7870ec379d37fa3dd664622a9263d9b8c（2026-11-28T22:36:13Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1232 原完整有限Cauchy源
+
+- 同一u_r由四段monic根多项式P实现，deg=p−2；−P/[P0(z^p−z)]逐留数给完整Cauchy有理式和2/3处unit。反序高半准确为v_r及−uℓ/(r+4/3)，没有把完整unit传短M2或K4。
+- 原P/(z−2/3)可在Fp中唯一差分积分成T，真实q=T/P在短窗及后一端合法，M2=T(N+1)/P0。该p依赖证书明确不受固定char0极轨道障碍；端值非零继续。o1原证，root/o2逐式核端点/归一/号/范围；无数学执行。
+- R1230终端真推5e845a654589210193724175215344ec18b0e00e；末pull1bbb2bd7870ec379d37fa3dd664622a9263d9b8c/22:36:13UTC，README空diff。等待会话回执已回收，已由本地origin/main reflog的update by push核真推，不伪记新执行。主目标OPEN。
+- 本push规则：本地真实pull至 64b955c4c014a3fe2d9d9b3991922277096d761c（2026-11-28T22:38:45Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
