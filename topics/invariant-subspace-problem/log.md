@@ -101,3 +101,9 @@
 - 真RN=OmegaE E1+OmegaN N1不倒bN；五固定基倍及整数化全五原返回，普遍adj给Gwt∈(E2,E3,NV,E1,N1)，固定1009点(2,2)det880证非零。
 - Gwt度界u253/Q137/总262仅上界；全部G0及与Fwt共同曲线保，未算QQdet/gcd/互素，不称finite/empty，无旧comm或投影重播。
 - 续新bN0原仿射整支、W Ast实际收取及JQ深、Haar同Ω根接口；两README实际pull记录随发布回写，私库QUEUE保持进行中。
+
+2026-11-29 04:28 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 2330实际main6797f35550a0c263853fb7de759a37ca606f7d8f，run46186349452/job141107010045；20:26:12 UTC pullb9c8f81d5e12d550193b0642875353c4c0fca262两README无变，私库QUEUE进行中。
+- 整Ast唯一f82e run46186204116/job141106561445真0.078420836秒/39272KiB/0，六数学行stdout12470B/SHAd0cb620a匹配；固定三scalar度14/20/14、18原身份及最终三非零原乘子返1。
+- 完整前置含Ast精确0，T/D零全保，故Ast与κ为1009单位；续一般µpole完整头与JQ深，不提前付µ/f/Gram整、不称全W空。
+- 整点目录元数据2026-11-28 20:28:33 UTC：141285118B，11203blobs，无100KB Markdown，未截断；只读元数据并记小清单，未搬数据/系数。
