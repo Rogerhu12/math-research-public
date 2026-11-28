@@ -99,3 +99,7 @@ H另同步最新真实20:27:04.295585 UTC启动TTY1310，完整97ec/M32/1185点�
 ## 2026-11-28 — 1310真实终态与执行环境断线后的准确恢复
 
 [恢复成对记录](notes/2026-11-28-design-r87-complete-J-storage-pre-J-terminal-recovered.md)保20:27:35.449486 UTC真join/child−9/tool247/remaining_live_members0、31.1564s/517388KiB，仅initial_domain_pass、未preJ/partial/CSR/factor、97ec不变。原38KB JSON SHA597e4d9d…当前无法逐字读回，新增记录不冒原件；原MD仍有准确blob/hash。cgroup计数不可读，不能归OOM；原launcher remaining键与真实remaining_live_members不同，但本次无store。20:38后exec-server断线，恢复调用实返无可用环境，未把断线当计算结束或源码落盘。最后本地00858924f/publisher94831未确认发布，远端a5f3c00…至本次读锚无本课题变化；按根§8仅集成可用的小文本例外保本记录，不传数值数组。私库95069b41…精确API核QUEUE仍本会话进行中、根README blob同1cc6a185…、课题README两端404；这些是API读取，不冒git pull。环境恢复先核原科学文件与未推Git状态，再按原门继续。
+
+## 2026-11-28 — 原完整核心中两个已死数组的实际同值生命周期修补
+
+[准确源码与真实小回执](notes/2026-11-28-analytic-support-dead-array-release-receipt.md)只在原co/si产生后删除不再读取的angle、phi_p算完后删除不再读取的si；完整表达式/GL顺序/批8及全部返回值不改。真实97ec全部32支持参数、13个实际GL角的完整fields/geometry/三全参数jet/β/cache共43项同，a858fb真0、0.839338263s/34216KiB，无J。2MN·8仅两死数组的逻辑重叠项，未按未知内层N冒生产RSS节约或OOM原因。断线后5050B adapter逐字恢复且SHA仍c56e365b…；新增receipt明确原e1de…报告身份，不冒重建原comparison；checker原9cf195…全文当前不可读所以未补造。全部仅小文本按根§8保存，实际lifetime入口尚未运行。

@@ -1,0 +1,81 @@
+{
+  "schema": "held10_actual_support_dead_array_release_receipt_v1",
+  "date_utc": "2026-11-28",
+  "role": "record_of_an_actual_finite_provider_comparison_not_a_BVP_or_acceptance",
+  "execution": {
+    "tool_chunk_id": "a858fb",
+    "exit_code": 0,
+    "observed_stdout": {
+      "report": "/workspace/scratch/7c4e33ee17de/held10-analytic-work/check-material-support-dead-arrays-97ec-20261128-a/comparison.json",
+      "report_sha256": "e1de2e9125800b00b1cbb42e99213b384a3ef4c25cb2b36ff74581c6d53fde58",
+      "source_sha256": "9cf195ee63a696bc3500f33bf67767e8a0121b76108b2df163251f533f45b6b9",
+      "adapter_sha256": "c56e365b163e2e8fe8c0f2ae9aacbee1b9f187cd17796fab1fd42f110458cd3f",
+      "complete_comparisons": 43,
+      "all_equal": true,
+      "full_J_or_BVP_executed": false,
+      "elapsed_seconds": 0.8393382630001724,
+      "maximum_rss_kib": 34216
+    },
+    "argv": [
+      "python",
+      "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/check_material_support_dead_array_release.py",
+      "--repo",
+      "/workspace/scratch/7c4e33ee17de/math-research-public",
+      "--source-run",
+      "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-complete-J-storage-recovery-20261128/run.json",
+      "--nodal",
+      "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000/unaccepted-nodal-before-jac-0002.npz",
+      "--outdir",
+      "/workspace/scratch/7c4e33ee17de/held10-analytic-work/check-material-support-dead-arrays-97ec-20261128-a"
+    ]
+  },
+  "source_bindings": {
+    "adapter_path": "topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/material_support_dead_array_release.py",
+    "adapter_sha256": "c56e365b163e2e8fe8c0f2ae9aacbee1b9f187cd17796fab1fd42f110458cd3f",
+    "adapter_blob_sha": "79d8fba2f1c3e2fb5a6a3ce7d375171d784983e4",
+    "adapter_exact_reconstruction_bytes": 5050,
+    "adapter_exact_reconstruction_hash_matches_original": true,
+    "executed_checker_path": "topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/check_material_support_dead_array_release.py",
+    "executed_checker_sha256": "9cf195ee63a696bc3500f33bf67767e8a0121b76108b2df163251f533f45b6b9",
+    "original_material_provider_path": "topics/visible-flex-held-10pct/scripts/resume_transfer/material_flattened_support_core.py",
+    "original_material_provider_sha256": "1d655f2bdad53e1d320c1115a9873abe399a9b7ba930722c415d02dedb9b1f20",
+    "original_support_core_sha256": "a529904e265ddc95635c6c6601ea173eb0e1383a75e458d3eaee024fe7078ead",
+    "actual_unaccepted_nodal_sha256": "97ec9d07c25d18cd7da7dbade7d5f0902fc1c48b3bbad2ee5b22abe432ed4279",
+    "actual_source_lambda": 0.256,
+    "actual_source_M": 32,
+    "actual_source_nodal_role": "unaccepted"
+  },
+  "comparison_scope": {
+    "physical_support_parameters": "all 32 actual parameters from the bound unaccepted nodal state",
+    "angular_inputs": "13 actual Gauss-Legendre abscissae from the material core integration grid",
+    "original_support_fields_and_original_geometry": true,
+    "full_material_evaluate_fields": true,
+    "all_three_parameter_jets_with_all_physical_columns": true,
+    "quadrature_transition_position_grids_origin_and_cache_fields": true,
+    "scalar_core_and_curvature_fields": true,
+    "each_recorded_comparison_exact": true,
+    "original_provider_restored_after_comparison": true
+  },
+  "mathematical_changes": {
+    "inserted_statements": [
+      "del angle after co, si = np.cos(angle), np.sin(angle)",
+      "del si after phi_p = -(weight / m)[:, None] * si / rho[None, :]"
+    ],
+    "original_arithmetic_source_recovered_by_removing_insertions": true,
+    "no_later_original_name_reads_checked": true,
+    "quadrature_or_inverse_iterations_or_grouping_changed": false,
+    "original_parameter_columns_return_fields_or_gates_removed": false,
+    "logical_dead_overlap_reduction_bytes": "2 * M * N * 8 for the named float64 arrays at the corresponding later phase",
+    "logical_bytes_are_not_measured_RSS_or_cgroup_credit": true
+  },
+  "limitations": {
+    "production_memory_reduction_measured": false,
+    "production_BVP_or_J_executed": false,
+    "accepted_new_field": false,
+    "engineering_termination_cause_determined": false,
+    "original_comparison_json_reproduced_by_this_receipt": false,
+    "current_executor_unavailable_at_receipt_preparation": true,
+    "original_checker_exact_text_currently_recoverable_in_this_context": false,
+    "numerical_arrays_uploaded": false
+  }
+}

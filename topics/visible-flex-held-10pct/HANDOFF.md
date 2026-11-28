@@ -8,7 +8,7 @@
 
 - 最近实际pull后双README已读锚 `b6c23dccb6c70622b1cbe3d3f07d319398582502`（2026-11-28 20:36 UTC）。
 - 私库QUEUE认领e96d935de69d7e96381ba17732e6f92350654b2a；最近真pull436516b6ca202ac7ebf286702becce51e00eb022（19:52:40 UTC）。断线后API读95069b41d56941a4d33e4193ad6cfde8391423b6：根README blob仍1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a，课题README两端404；QUEUE仍本会话/2026-11-28进行中。API不是pull，环境恢复即补。
-- 终端断线后最新API双README已读锚 `92a936a824bcff093af1ba285537de18efc1c509`，两blob均与前已读相同；没有冒称git pull。恢复后继续原终端拉取与差异规则。
+- 终端断线后最新API双README已读锚 `f5f210e6133aa75c8df7a5f55718dd5575841a9a`，两blob均与前已读相同；没有冒称git pull。恢复后继续原终端拉取与差异规则。
 - 每结论push前pull/rebase并核双README差异；有变只读差异立即照做，锚记本节。NFF立即循环rebase/push至成功，不force。根§12不另设审批/复核门，§15科学数组/网格仅scratch，§16新agent明确gpt-6.2-astra/ultra/forknone；PAT仅CLI，H<10KB、单MD<100KB、课题<200MB。
 - 完成须同一完整g/参数/时间上的连通闭C²嵌入连续族，H内点/径≥.2D、整像δhold≥.1D、全E(3)δE>0、全时reach≥.03D、全metric≤1e−6；空间/谱/时间精化降至机器/求解容差，多t小网格并说明严格存在差距。λ<1不作准确圆弧H，设计λ/δ/帽变化不作sameg精化；达标后继续提高比例。
 
@@ -26,7 +26,7 @@
 
 **当前无活BVP。** [完整Jac存储真实启动](notes/2026-11-28-design-r87-complete-J-storage-actual-start.md)TTY1310于20:27:04.295585 UTC从97ec启动；20:27:35.449486 UTC实际join，child−9/tool247、remaining_live_members0，31.1564s/517388KiB。只返initial_domain_pass25.9712s，未到preJ完整nodal保存，三类store均不存在，无完整CSR/J可保、无新Newton/RMS/metric，97ec不变。owner内PID6不跨命名空间猜kill。命令 `bda6fd2fc3cb9b815cc7793dcc9cccff808b03c8fddb23d36e1e25383c796edf`；out `held10-design-work/R87-strict-lambda256-M32-complete-J-storage-recovery-20261128`。start记录保原字节，[断线后准确恢复终态](notes/2026-11-28-design-r87-complete-J-storage-pre-J-terminal-recovered.md)已登记，恢复JSON不冒原38KB文件。
 
-新全Jac存储根本未被进入，不判其效果。当前优先定位initial-domain→preJ原完整RHS/collocation/BC持有峰，并查已有owner cgroup证据；无定因不称OOM。launcher f89终态键误写remaining，实际为remaining_live_members；独立v2修，旧source保留。本次无store，故没有漏删实物。字段修复本身不作同布局重启理由。若未来真CSR-return后才终止，先保完整自有backing/layout和同Y/p/h/source绑定，由analytic判断合法复用；不把半写文件当J。
+新全Jac存储根本未被进入，不判其效果。[已核核心死数组释放](notes/2026-11-28-analytic-support-dead-array-release-receipt.md)在原_support_fields仅插del angle/del si；真97ec全部32参数/13原GL角，43项全返回/缓存同，原式与批8不变，无J或生产RSS收益结论。现接原RHS/BC相位观察及既有trim，待实际环境；cgroup不可读、终止原因未证。launcher f89终态键误写remaining，实际为remaining_live_members；独立v2修，旧source保留。本次无store，故没有漏删实物。字段修复本身不作同布局重启理由。若未来真CSR-return后才终止，先保完整自有backing/layout和同Y/p/h/source绑定，由analytic判断合法复用；不把半写文件当J。
 
 [17原节点全变量实核](notes/2026-11-28-design-r87-complete-partial-csr-storage-actual-check.md)已逐字付SciPy/direct16/mapped3三CSR阵、dpm副作用、完整QR/统计，partials在QR前真释放，无二次CSR。29992记录器失败的已付physics复用到30853真0，不重测。实际1185点全J尚未返回。
 [磁盘策略](notes/2026-11-28-analytic-complete-storage-disk128-preparation.md)独立显式512→动态至少128MiB：当前未分配输出45174218B+有界日志50331648B+外余33554432B由134217728B覆盖，每mesh重算；全盘门879505408B、RAM门1867210752B及RAM余量512MiB保持。真free/fallocate、全部数学门不变，逻辑mapped不抵RSS。
