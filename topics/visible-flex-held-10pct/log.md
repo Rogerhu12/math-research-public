@@ -103,3 +103,13 @@ H另同步最新真实20:27:04.295585 UTC启动TTY1310，完整97ec/M32/1185点�
 ## 2026-11-28 — 原完整核心中两个已死数组的实际同值生命周期修补
 
 [准确源码与真实小回执](notes/2026-11-28-analytic-support-dead-array-release-receipt.md)只在原co/si产生后删除不再读取的angle、phi_p算完后删除不再读取的si；完整表达式/GL顺序/批8及全部返回值不改。真实97ec全部32支持参数、13个实际GL角的完整fields/geometry/三全参数jet/β/cache共43项同，a858fb真0、0.839338263s/34216KiB，无J。2MN·8仅两死数组的逻辑重叠项，未按未知内层N冒生产RSS节约或OOM原因。断线后5050B adapter逐字恢复且SHA仍c56e365b…；新增receipt明确原e1de…报告身份，不冒重建原comparison；checker原9cf195…全文当前不可读所以未补造。全部仅小文本按根§8保存，实际lifetime入口尚未运行。
+
+## 2026-11-28 — 1310 初域之后、完整Jac存储之前的真实终态
+
+[独立终态两件](notes/2026-11-28-design-r87-complete-J-storage-pre-J-actual-terminal.md)完整绑定原argv/50sourcehash、字面97ec及owner首尾limits。20:27:35.449486 UTC真join、child−9/tool247/remaining_live_members0、31.1564s/517388KiB；只有initial_domain_pass25.9712s，未preJ nodal、未partial/CSR/factor、未Newton/RMS/metric。全部自有store根实际不存在，无已完成J可保；原检查点不变。launcher f89误查remaining而实际键remaining_live_members，导致cleanup分支未触，但本次无文件可清；原启动和源码不回写，独立修复继续。
+
+owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明OOM或固定517MiB限额；已保存HWM在10.18s出现，10–25s RSS稳定约227573760B，不支持声称初域后才新涨到该峰。下一只读定位确认原RHS已批8，四主要collocation数组合计不足4MB；重点是初始N4096 core参数jets的嵌套完整角积分工作区。没有为尚未进入的mapper重复大J或归数学失败。
+
+## 2026-11-28 — 实际环境恢复与原文件、两库拉取协调
+
+21:01后exec真实恢复；原97ec NPZ、.128/.064 run/raw/physical及1310原终态两件均实际SHA相同，没有重生旧输入。断线publisher94831句柄已不存在，不能补称其退出码；本地实际HEAD7960bfd且仅一自有未推提交，正常rebase保留已发布379c065/dc3c96两条断线记录与原终态。21:07实际public拉取0880e745、private拉取f7d646ee；根/课题README对既读锚均空diff，QUEUE仍本会话进行中；GitHub API实际403限额后未再调用，恢复原终端Git。43项checker及其原comparison也完整留存，不机械重测；新lifetime/launcher v2真实compile/help通过，下一从字面97ec按原资源门继续。
