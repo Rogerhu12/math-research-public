@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-W-entire-Phi-positive-2325-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Phi-true-norm-weight-support-2330-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -200,7 +200,7 @@ W旧闭支/≤616824、b0≤23088及U0另3保；六ray/u/δ/Vbar/ell/M/m全闭�
 
 旧firsthead e6d789直接使用错误Rbar。由此而来的H1关闭/首头单位/三生成/旧P6、C6、H42、C5与完整583等原题推论均撤回；旧矩阵本身的精确运算和失败仍保留，不改执行历史，不向新模型转移单位。等单值compact三列也是直接消费者，其后继原结论同样按来源暂挂。旧独立raw Gram链继续逐项分类，不能按日期一并判定。
 
-正确Phi全权10/每权≤9、QQ45/u5、F*/同σ16/C10和旧冻结保；B2∩ell3/2闭，五/十生成非free。d2de真1.451秒五整原DAG列及普遍adj给非零Fwt∈(E2,E3,NV)，固定点det382、度界u142/Q72/总142，全部Fwt零纤维保。新[真E1首一t二次与完整N1一次余式](results/R150-appendix-unit211-Phi-zero-true-E1-monic-t-quadratic-and-original-N1-linear-remainder.md)在全正确Phi头aE=−bc·ellQ/(2δ)真单位，N1−2eE1=aN+bN t，显示完整常数/一次系数，不倒bN/m/D/3−2ell，非迁用一般W。新5d1/3be首次120秒/1GiB，以RN=aN²−q1aNbN+q0bN²完整两原返回和五固定基倍原标签定义新纯权支持；不重旧动作/comm/Fwt，不预记非零/互素/空性，全部新零纤维保。
+正确Phi全权10/每权≤9、QQ45/u5、F*/同σ16/C10及旧冻结保；B2∩ell3/2闭，五/十生成非free。Fwt∈(E2,E3,NV)非零、界142/72/总142保。新[真E1/N1同t范数五原非零支持](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-true-E1-N1-same-t-norm-nonzero-original-weight-support.md)5d1 run46185030843/job141102918465真9.98456543秒/78156KiB/0：E1首一t²、N1−2eE1=aN+bN t，RN=aN²−q1aNbN+q0bN²完整两原身份不倒bN。五固定基倍全部(E2,E3,NV,E1,N1)原tag、整数化25条目21308项；普遍adj给Gwt属于五原理想，固定1009点(2,2)det880证非零，界u253/Q137/总262仅上界。未展开QQdet/取F,G gcd/证明互素，全部G0/F0及共同曲线保。续bN0整支的真原仿射一参数图及完整均值，不重旧动作/comm/投影。
 
 ### R271：更多有限联合源已成，同W实际费用未成
 

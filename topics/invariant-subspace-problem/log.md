@@ -95,3 +95,9 @@
 - 新整Phi正阶d0ed纯纸证明：完整Phi N5一次正则化；有限µ全D0/µ−3/B0分支逐同点q/R矛盾，不倒U±3/µ/D、不借物理f0。
 - 唯一µpole中心(U,k)=(3,−4)的三完整原一阶与单位2592/5迫B=O(x²),E=6x+O(x²)，R末27x/2矛盾，非离散深层无漏；付Phi/k+4，合独立k+2付T0单位。
 - 仅当前原Phi≠0物理图，不把原exactPhi0非开图纳入N5；无新门/旧门重播。续Ast唯一首次结果、JQ深、Phi新Gwt原支持及Haar实际Ω根接口。
+
+2026-11-29 04:25 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 新Phi5d1唯一run46185030843/job141102918465，9.98456543秒/78156KiB/source0；三数学行stdout7061B/SHA16e0cacf匹配，正式稿24e938和小回执8e92。
+- 真RN=OmegaE E1+OmegaN N1不倒bN；五固定基倍及整数化全五原返回，普遍adj给Gwt∈(E2,E3,NV,E1,N1)，固定1009点(2,2)det880证非零。
+- Gwt度界u253/Q137/总262仅上界；全部G0及与Fwt共同曲线保，未算QQdet/gcd/互素，不称finite/empty，无旧comm或投影重播。
+- 续新bN0原仿射整支、W Ast实际收取及JQ深、Haar同Ω根接口；两README实际pull记录随发布回写，私库QUEUE保持进行中。
