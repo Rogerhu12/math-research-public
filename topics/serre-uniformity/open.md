@@ -72,6 +72,8 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7与bad Bp−7/good Bp−5下Hankel det−T
 
 [R1246](results/R1246-original-two-isogeny-fine-sign-variance-and-opposite-twists.md)两个实际非Gaussian商的奇部为mathcalN·η(L+MZ)，M=κχ G_(p−5)^p/(3δ³)单位、L/M∈Fp；无序方差=mathcalN² Z(L+MZ)²分离非零异二次特征。S=0给2mathcalN²Z(L²+M²Z²)单位。raw核与实际Mχ分别定标，跨twist逐系数补偿，原Gaussian单层只给线性trace，未将新增方差赋全局消失。
 
+[R1250](results/R1250-original-unsmoothed-two-torsion-cross-ratio-and-standard-cusp-module.md)原r_jk=(x(P)−xQj)/(x(P)−xQk)权积U_jk满足函数域2(Mj−Mk)=−κχ U_jk，完整cusp divisor为p倍；真实f_j−f_k=−m phys(U_jk)/(2bχ′)。R=p−3无需good也由actual raw三次unit给几何S3标准模单射，非原单层拉回。S0三商二阶幂和差=2Δ方差unit，但普通norm消Std、普通selfcup零；变动E[2]的Artin全局比较继续。
+
 ## O4：同一实际pure模型、完整MW与CM盘
 
 固定原p=6n+5=12g−1、m=3n+2、a=m²、e0=m(p+1)、r=1−b³、A=bQ(b³)，P=(p−1)D0。[R1182–1217](results.md)完整原尺度/角色/整角/全CM与SS节点沿本次逐字前态。两deck完整返回S=−3γ²𝒟T，正包含A；完整V=−8·2^mν e_n(S)/A1。原T0=b²r^(n−1)给unit45343；S+=−br^n的全CM-profile零但完整V也unit，二者不可擅认wholeMW法向。

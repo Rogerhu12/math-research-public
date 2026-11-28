@@ -288,3 +288,9 @@
 - 同一Q_i/TA递推有限移位保全部端点，x1处整乘积先消极，给明确全p单位LA1；两原jet的位置和外单位全部保。原曲线αA各SS极阶<m+2<p、CM与全部∞正则、留数零；提系数给actual饱和中心后再次Cartier零，只属允许SS极的二类链。o1/global原证/root逐式核次数、角色及原来源，纯纸面。
 - R1248真推1d3d8ef44b34ba68a159bbeef42d92736e366c98，实际pull c8e4108224b1da2ba00b1d29bbfc7783a47ea862/23:42:27UTC，两README空diff。主目标OPEN。
 - 本push规则：本地真实pull至 979fdd663b1e94252a8cf9a0c56cef5cff95d079（2026-11-28T23:43:55Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1250 原2/p交比与标准系数
+
+- 真除子/原点首项付除法函数比平方，整数指数重标只差实际p次幂，原M全cusp p整除遂给U全局p倍除子。S3几何满群由两level CRT；actual raw三次顶项无Bernoulli除法给非平凡，再以Std不可约成单射。三商方差/二阶幂和有准确尺度；old单层及同点Tate只线性norm，不冒送selfcup。o2原证/root核函数域/几何下降、原点系数及全部相位，纯纸面。H按10KB限归档压缩。
+- R1249非快进立即重试后真推e20844218f22a6dc83f68525c8326ae5bbc77eaa；两次真实pull/readme空diff d8945abd587049bd4aeaf87cf7432c8aa755065a/23:43:45、979fdd663b1e94252a8cf9a0c56cef5cff95d079/23:43:55UTC。主目标OPEN。
+- 本push规则：本地真实pull至 892c1b55fa90c69c811354fb5363f1ea9be48f9a（2026-11-28T23:46:00Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

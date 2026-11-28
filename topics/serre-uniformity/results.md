@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原二挠交比未平滑与真实S3标准尖点模（已证明，R1250）**：[R1250](results/R1250-original-unsmoothed-two-torsion-cross-ratio-and-standard-cusp-module.md)原r_jk=(x(P)−xQj)/(x(P)−xQk)权积U_jk满足函数域2(Mj−Mk)=−κχ U_jk，完整cusp divisor为p倍；真实f_j−f_k=−m phys(U_jk)/(2bχ′)。R=p−3无需good也由actual raw三次unit给几何S3标准模单射，非原单层拉回。S0三商二阶幂和差=2Δ方差unit，但普通norm消Std、普通selfcup零；变动E[2]的Artin全局比较继续。
+
 - **原两jet与实际CM输入矩、二类Cartier链（已证明，R1249）**：[R1249](results/R1249-original-Hahn-jets-and-actual-CM-input-moments.md)p≡11mod12时原Hahn d_i=w_i Q_i/Q0，C(x)=9[(x−1)²LA(x−1)−(x−1/2)²LA(x)]/Q0，LA来自实际TA。LA(1)=−8Q0CN/3单位；原两jet准确变为另两点/带权矩，不能互换。cA=[B^ℓ]r^(ℓ+1)TA单位；αA=bTA db/(uA²)有低阶SS极且CαA=cA db/u、再C为零，是二类链，不冒作全纯Jordan链或CM自Gram。
 
 - **原首个二级共振及完整端点的两位短源（已证明，R1248）**：[R1248](results/R1248-original-first-secondary-double-pole-and-next-digit.md)全部t<K*=(p²−1)/6的字面T_t整，K*首次二级分母给恰二阶极且p²T_K*单位。完整末端p²T_L=−6h_N(T_N+D)仍可抵消；真实模p²短源p²T_L=(pA_K*)(pB_K*)V_N°，整性恰V_N°∈p²。无条件W_N=6V_N°仅modp，原双零不控制下一位。
