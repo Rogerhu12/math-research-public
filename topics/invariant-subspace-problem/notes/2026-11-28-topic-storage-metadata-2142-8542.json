@@ -1,0 +1,15 @@
+{
+  "timeUTC": "2026-11-28 21:42:12 UTC",
+  "repository": "Rogerhu12/math-research-public",
+  "mainCommit": "1b2aaf2471eead14d834b83ca53ea8980942cd25",
+  "topicTree": "3af87377afa73c4549db3944a76041ea732ae7af",
+  "treeEntries": 11375,
+  "blobs": 11230,
+  "totalBytes": 141675124,
+  "truncated": false,
+  "markdownAtOrAbove100KB": [],
+  "rootRulesBlob": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+  "topicRulesBlob": "5fbd905291dd044c88d35bd9c07ac0e586ff795a",
+  "readOnlyNotActualPull": true,
+  "catchUpForDeferred2128Metadata": true
+}
