@@ -1,35 +1,35 @@
 {
   "schema": 1,
   "session": "Astra-serre-24b8836b-20261126",
-  "source_branch": "serre-astra24-publish-pure-cotangent-20261128",
-  "request_id": "r1217-actual-pure-quotient-cotangent-20261128",
-  "message": "serre: prove actual pure quotient cotangent divisibility in the full small PD window",
-  "last_read_rules_commit": "7ad512cb88d5d49bf4bc5e8571d67cc4c9d8e698",
+  "source_branch": "serre-astra24-publish-hahn-curl-gauge-20261128",
+  "request_id": "original-hahn-double-wz-exact-curl-gauge-20261128",
+  "message": "serre: quotient the original bounded double WZ certificate space by exact curls",
+  "last_read_rules_commit": "8678cc92fe91e2a9684485c1987e12310803701b",
   "rules_git_blobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/serre-uniformity/README.md": "6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7"
   },
-  "previous_request_git_blob": "e1b0396a138d0a9c05d4e1e5b108347d62829195",
+  "previous_request_git_blob": "569bbd7089a11ae1de2eaffac782d506c76b9152",
   "files": [
     {
-      "path": "topics/serre-uniformity/results/R1217-original-pure-quotient-cotangent-divisibility.md",
+      "path": "topics/serre-uniformity/notes/2026-11-28-original-hahn-double-wz-curl-gauge.md",
       "previous_git_blob": null
     },
     {
       "path": "topics/serre-uniformity/HANDOFF.md",
-      "previous_git_blob": "97eaedeb0d4ab9edcbc4cd4a4d28a617de2de2ae"
+      "previous_git_blob": "f0c766d0bfb62cd1e582be3734ff806a304ef0c9"
     },
     {
       "path": "topics/serre-uniformity/open.md",
-      "previous_git_blob": "6fdc3b816d96875644a3eb9708d12dd4600619e5"
+      "previous_git_blob": "afd59f3172ae123432ffffc5f9904cab6fcadf20"
     },
     {
       "path": "topics/serre-uniformity/results.md",
-      "previous_git_blob": "305c9e82d74ccdd19ad562bd86e63aa982f0e0ef"
+      "previous_git_blob": "f174339bc35948d2158b823a2e95fbcf752a6873"
     },
     {
       "path": "topics/serre-uniformity/log.md",
-      "previous_git_blob": "5acc68ab490a819524a70a0185884ad10f045749"
+      "previous_git_blob": "5384116f512eb21311503ba35ecd933db318e535"
     }
   ]
 }

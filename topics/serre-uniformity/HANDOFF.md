@@ -28,6 +28,8 @@ H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Rel
 
 [原双WZ请求](notes/2026-11-28-original-hahn-companion-double-wz-method.md)固定原literal-N双和，换s,t后全三角边界已付。仅QQ(N)[s,t]阶1–4exact证书（最大210×246），两独立恒等校验后才审固定小N转录；不扫prime/拟合。3600/90秒预算，外层3570+kill30；pins见request。已推12fab4ff，run46182457620/job141094852232已于20:40:25UTC失败：τ1/2有限ansatz无末shift非零证书；τ3求核在3510.18秒软预算中断，τ4未开始。[完整失败回执](notes/2026-11-28-original-hahn-double-wz-bounded-attempt-receipt.md)已登记；τ3未决、τ4未试，无非零结论，不重跑旧窗。
 
+[原WZ curl商](notes/2026-11-28-original-hahn-double-wz-curl-gauge.md)已付真实势、全部边界及唯一deg_s P_s≤2规范；τ3/4列161→125、246→180。未新运行或宣有证书。
+
 ## O2：原Gaussian全good-mask
 
 [R1179 §§14–15](results/R1179-original-Gaussian-CM-norm-and-middle-Tate-moments.md)原q_i²低Weil收缩后取Tate幂，现付全部奇3≤s≤p−2的c_s=βE_(s−1)B_(p−s)/(2sC^(s−1))，包含m₀=(p−1)/2。新CM α≡1 mod12、n=Nα非平方给一般同源canonical θ_α、κ=n−n^(−m₀+1)=2n单位；全ray norm/同根/全部embeddings及normal保同源常数。先K后restrict原二次局部F，不添2。§15已推0f0e663890dcefce1f26799964f95fb0bb2e10f4。

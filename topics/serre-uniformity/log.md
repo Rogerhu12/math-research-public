@@ -33,3 +33,10 @@
 - global原证，候选316fb946c3f0c72fd3a544e8a39500e3399277e5；root/o2独核PD关系、稳定补空间全部角色次数、同一晶体矩阵、两种实际饱和基和GM特殊标记比较。全文纸面，无数学执行。
 - §9.15和真实WZ回执已由run46188246138/job141112912431推89948fd1958295027dd67b46b88a15a093d2c867；真实pull两次至7ad512cb88d5d49bf4bc5e8571d67cc4c9d8e698（20:47:50.818045、20:48:05.231982UTC），两README diff为空，attempt1成功。
 - 本push规则：公开Actions真实pull至 8678cc92fe91e2a9684485c1987e12310803701b（2026-11-28T20:50:44.012266+00:00），两README diff为空；本次真实git推送，主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：原 WZ 有限 curl 商
+
+- 同一个bounded certificate空间的实际势T给两通量、完整三边界与最高齐次相消。固定总次数、s次序的枢轴M+1/3−b严格非零，故唯一规范deg_s P_s≤2；只商显示的真curl，不将全部kernel先验认成curl。τ3/4矩阵列数精确125/180，没有新执行、没有读取未完成秩。
+- o1原证候选ff22fc910763fea396142bb775a35d430acaecb1，o2独核两号/τ1端点/最高齐次/边界；root再核D的次最高系数3M−3τ+13/3、CG5中3τ−5和graded pivot、唯一规范。纸面证明，不改既有运行脚本/请求。
+- R1217已由run46188467857/job141113602955推2da67dd9770273b4c7d336a074e5c555e9f5a245；真实pull至f0e4c7e5f97bc0212d81271c3fa18cc57536c282（20:50:29.070474UTC）再至8678cc92fe91e2a9684485c1987e12310803701b（20:50:44.012266UTC），两README diff均为空，attempt1成功。
+- 本push规则：待本公开Actions真实pull --rebase及两README精确diff登记；非快进立即再pull重推，主目标OPEN。
