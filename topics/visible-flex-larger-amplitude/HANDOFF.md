@@ -49,7 +49,7 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull 3e75442c9a2b7966c9edf22ca428d1613e3bd02b
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 9a4c56f4c18c09c5e0dac3af2f9ade5b4e3366e8
 <!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull e78472c9e6f90fd6bc16070ed2caf98e0ba2f70f
-<!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 825d464c41b2b9d06ef8ea39c9c3b6202cf551b4
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 3cc1b1d29d497d7b9b43c02c06d138ff1f14a52a
 <!--run61-wide-track-torus-->61 [实测](notes/run61-wide-track-torus-46199049676-1.json) 双README真pull 82744f80b51bec8bdb9a87089579e7b79725cfa8
 <!--r797-publish-->R797 [每次双README真读](notes/r797-run60-entire-dual-port-spheres-46199512333-1-reads.json) b2ecf732454437ee1a7062ff1a03b69268bce801
+<!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 25671d2cf4b25e990cb13c143370d494c2b68f53
