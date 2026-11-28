@@ -1,35 +1,39 @@
 {
   "schema": 1,
   "session": "Astra-serre-24b8836b-20261126",
-  "source_branch": "serre-astra24-publish-exact-pure-cotangent-r1219-20261128",
-  "request_id": "original-actual-pure-cotangent-lattice-r1219-20261128",
-  "message": "serre: prove the exact pure cotangent lattice and actual differential Smith factors",
-  "last_read_rules_commit": "e12a0ebe3afbc01401a956fd1f87ee9487c25507",
+  "source_branch": "serre-astra24-publish-two-isogeny-trace-r1245-20261128b",
+  "request_id": "original-complete-two-isogeny-trace-r1245-20261128b",
+  "message": "serre: prove actual complete two-isogeny trace and split-node separation",
+  "last_read_rules_commit": "f0b086b5be8a6f049b0e22b9bb51725b0aebe3b8",
   "rules_git_blobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/serre-uniformity/README.md": "6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7"
   },
-  "previous_request_git_blob": "08acd78cda4778918a02e5438d43a4e072719ddd",
+  "previous_request_git_blob": "4c5745d0ca5e0cf198e55feca7ac2f729479b6b2",
   "files": [
     {
-      "path": "topics/serre-uniformity/results/R1219-original-actual-pure-cotangent-lattice-and-Lie-Smith.md",
+      "path": "topics/serre-uniformity/results/R1245-original-Gaussian-complete-two-isogeny-trace-and-split-node.md",
+      "previous_git_blob": null
+    },
+    {
+      "path": "topics/serre-uniformity/handoff-archive-2026-11-28-before-two-isogeny-source.md",
       "previous_git_blob": null
     },
     {
       "path": "topics/serre-uniformity/HANDOFF.md",
-      "previous_git_blob": "f2ab1a03f5f3f27a14dded56372b27e7992d2a41"
+      "previous_git_blob": "3801519a48b20a87733ad1c6008c3a41e5872a5b"
     },
     {
       "path": "topics/serre-uniformity/open.md",
-      "previous_git_blob": "767c701d46c770c51fc62c9c4343c9c819207645"
+      "previous_git_blob": "b103ca165a4392a39b1f0438ea9136cc501d0f1c"
     },
     {
       "path": "topics/serre-uniformity/results.md",
-      "previous_git_blob": "addceeed0dea5911d495a710e86d92375e6ddb16"
+      "previous_git_blob": "f4428c6dabe4214f901b3cd1caac850c431827a2"
     },
     {
       "path": "topics/serre-uniformity/log.md",
-      "previous_git_blob": "3ea08c481c2cef2c7aa626250f79d73f8d8eff34"
+      "previous_git_blob": "f6088fa9290327f29c103ca0d0690731664ef113"
     }
   ]
 }
