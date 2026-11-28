@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 690ad4f47eeb5637ae5eaee032941c751b700af3（2026-11-28T22:24:09.507320+00:00，本地终端真实pull --rebase成功，两README无差异）。
-- 私库QUEUE本会话进行中已实际核验；最近本地真实pull为2026-11-28T21:58:37.242798+00:00/28e48cab87728490c45de2b5af1728ff1224c00a，根README diff无变。公私均部分克隆blob:none。
+- **最近实际 pull / 已读规则提交：** 0c4e3fd23181ad2c9106b967a7cf0d43b9ee8da7（2026-11-28T22:27:15.449067+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- 私库QUEUE本会话进行中已实际核验；最近本地真实pull为2026-11-28T22:26:04.395440+00:00/2e18376b67437f6bd4c6baba50cb45c18edf285e，根README diff无变。公私均部分克隆blob:none。
 - **终端恢复：** 2026-11-28 21:56 UTC已恢复；本地公私重新blob:none部分克隆并真实pull。旧Actions执行身份全部保留，不重算数学。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-Haar-whole-actual-shifted-root-graph-zero-2420-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-original-U0-unit-2425-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -31,7 +31,7 @@
 - S0/Lt0全闭：615次QQ覆盖与全部退化面；9d0c真163.601秒/0，源/回执/旧失败保总定理与归档。
 - 一般LS保(Pf,Pt)非同时零、Δ0的Φ，四值二次/三一次、六投影/四Gram仅必要。自由f/t低NP/jet原身份已成、η余项全保；新9自由变量原N4三个ell缩放短式全返，6ms/359乘/9零差，无mean/W/Phi假设或逆。原失败保档。
 - Delta0/W对ell首项零整支(u=1/2,Q=2)已闭，W0可付u(Q+2)−2；W0整k=−1线已闭，末非约化域原D=0，可付k+1。原完整98/12次覆盖、整域返回及实测源3769e6d6/43393adf均在正文。
-- **W旧闭支/≤616824、b0≤23088保。** µ/全归一Gram整及P02单位已付。新[整个D正阶排除/三单位](results/R150-appendix-unit211-W-b0-entire-D-positive-exclusion-and-three-1009-units.md)：原单µ11次全7因子，4原unit禁，余1/2/3次整域真ρ十二原同f返回1。d13bb94b唯一本地0.367646374秒/0，付D/σ/K3单位；保全部值碰撞来源，不把单点模单位冒称全W空。续λ0及有限µ全原条件，尺度关系正在按定义核。
+- **W旧闭支/≤616824、b0≤23088保。** µ/完整归一Gram整、P02及D/σ/K3单位均已付。新[原U0单位与三次étale恢复](results/R150-appendix-unit211-W-b0-original-U0-1009-unit-and-etale-cubic-scale-recovery.md)：原P02=2P0=−2U0³，故U0单位，原U=U0V逐坐标整；dZ=U0λ，二者同赋值。完整A[X]/(X³+P02/2)自由3且导数单位，保三尺度选择，不计未列矩阵轨道。继续λbar0/有限µ全部同点原条件。
 - **Q=1−u整个原图已闭，全局付u+Q−1。** 全QQ/模根/三整域返回、准确源和冻结失败保总证及归档。
 - **旧D≠0值图等权b=c全闭，仅该图付ell−u；W另付k+2/Q−2。** 824次覆盖及末m半QQ单位保总定理/归档，旧600秒门不重放。
 

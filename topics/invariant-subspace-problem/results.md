@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R150/W：原U0的1009单位与完整三次étale尺度恢复](results/R150-appendix-unit211-W-b0-original-U0-1009-unit-and-etale-cubic-scale-recovery.md)：从原P02=2P0=−2U0³准确支付独立尺度，全部原U列值整；保三根及λ/dZ共同正阶边界。
+
 - [R267：全部实际移位平方根的零强图极限与当前平滑来源全排](results/R267-appendix-original-shifted-square-roots-escaping-cylinder-and-zero-strong-graph-limit.md)：任意复参数两分支的图距离下界||ξ||/8，含完整Haar carry与原相似费用；结合统一r原桥排当前全部平滑移动来源。
 
 - [R267：统一r平滑原来源到实际移根图的必要桥](results/R267-appendix-uniform-smoothed-source-graph-necessity-and-original-shifted-roots.md)：保同一来源与完整A_r费用，真实解析因子变换给固定目标图距离控制；不反向补来源或可达性。
