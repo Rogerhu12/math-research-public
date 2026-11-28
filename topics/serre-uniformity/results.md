@@ -1,8 +1,10 @@
 # 结论索引
 
+- **原首极后的完整 Gauss 留数带与必要多项式右因子（已证明，R1194 §9.14）**：[R1194 §9.14](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)同原W在首极后0≤j≤N准确有pW_(ℓ+j)=R₀(5/6)_j(1/2)_j/(j!)²且全unit。先固定j再取无穷p得到严格Q(K)恒等式，故任意固定多项式递推L=QH，H=(K+5/3)²E−(K+3/2)(K+7/6)。最高极阶首末槽证明Q也为多项式，leading必含(3K+3τ+2)²；§9.13的一重前提不发生，不能据其条件式宣unit强迫。实际J=HW仍需原双和读取，未认作𝒰或原e/K₄；共同零未排。
+
 - **原最高混合 packet 的实际一阶 PD Hodge 矩阵（已证明，R1216）**：[R1216](results/R1216-original-highest-mixed-first-PD-Hodge-cross-matrix.md)在原整E_m实际BT的S=R/(π²)合法PD上，完整first-Hodge图仅generic H_g↔highPS H_b两块。原绝对Čech h_flat=−πρa/w与−Res给K(L,T)=2mΣτ_sL_sT(s)/(r_sA′_s)=m²ΣS(s)T(s)/(r_sA′_s²)，全SS评价使K完美；反向恰转置。全部图为[[0,K,0],[Kᵗ,0,0],[0,0,0]]，核恰centre db/u；自然相反deck和旧块分别n+1,n,n。原mixed BT不是模π²常数；不据此将q延成整BT或认ambient饱和为actual纯Lie。
 
-- **原 literal Hahn 首极与任意递推的必要前导因子（已证明，R1194 §9.13）**：[R1194 §9.13](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)同literal W_K全部K<ℓ=(p−2)/3逐项p整；K=ℓ仅(r,s)=(0,ℓ)有一阶极，pW_ℓ=−2(ℓ!)²/[(4/3)_ℓ(3/2)_ℓ]单位。任意固定Q[K]阶τ递推的leading Aτ必含3K+3τ+2（无穷p原极强迫）。若恰一重，DA14付末τ个整W值的unit组合；保固定分母/分子例外、N+τ≤ℓ和全段leading不零条件。不将e/W_N两零冒充τ个初值全零。
+- **原 literal Hahn 首极与任意递推的必要前导因子（已证明，R1194 §9.13）**：[R1194 §9.13](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)同literal W_K全部K<ℓ=(p−2)/3逐项p整；K=ℓ仅(r,s)=(0,ℓ)有一阶极，pW_ℓ=−2(ℓ!)²/[(4/3)_ℓ(3/2)_ℓ]单位。任意固定Q[K]阶τ递推的leading Aτ必含3K+3τ+2（无穷p原极强迫）。若恰一重，DA14付末τ个整W值的unit组合；保固定分母/分子例外、N+τ≤ℓ和全段leading不零条件。§9.14证明实际leading至少二重，故该一重前提不发生。不将e/W_N两零冒充τ个初值全零。
 
 - **原最高 CM 线的准确角色与真实商拉回因子（已证明，R1212 §8）**：[R1212 §8](results/R1212-original-arithmetic-quadratic-twist-and-highest-Frobenius.md)按R575实际+κ4家族，最高Vm的CM标签仅k=m，固定系数嵌入上一条正deck线。原完整BT给余切权−a；正确扭向固定h₄⁺满足全q级数g_m⁺≡Θ_q^(m−1)h₄⁺ modp，含全部坏指标。真实CM商f的最高余切拉回在R1215饱和基上generic系数∈π^(2m)W、centre系数∈π^pW，故π^(−2m)f*ω_CM∈qΓ+。不宣这些系数unit，不把CM线认作S+或A，也不将Fourier同余代实际中心比较。
 

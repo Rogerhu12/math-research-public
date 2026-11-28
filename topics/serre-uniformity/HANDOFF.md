@@ -24,9 +24,11 @@ H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Rel
 
 [R1194 §§1–9.12](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)原companion Lw=−v/a,w0=0；两零iff P(1/4)=Q(1/4)=0。原全部Whipple/调和/Cauchy伴随及单位外因子已付，余门准确M(1)=I(MZ)=0，首共振2N+1不略。同p=6N+5的全部0≤j≤N有literal W_(N+j)=(-1)^j C_N/(1/2)_j·Σ(n+2/3)_j c_n Δ_+^jh_n；真实balanced Saalschütz与完整Green边界付所有shift，两个p零×至多一p极先合后约化。h至2N，j=N+1不延；不代e/K₄非同时零。全部源/尺度和端点沿open/原文。
 
-[R1194 §9.13](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)同literal W_K全部K<ℓ=(p−2)/3逐项p整；K=ℓ仅(r,s)=(0,ℓ)有一阶极，pW_ℓ=−2(ℓ!)²/[(4/3)_ℓ(3/2)_ℓ]单位。任意固定Q[K]阶τ递推的leading Aτ必含3K+3τ+2（无穷p原极强迫）。若恰一重，DA14付末τ个整W值的unit组合；保固定分母/分子例外、N+τ≤ℓ和全段leading不零条件。不将e/W_N两零冒充τ个初值全零。
+[R1194 §9.13](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)原ℓ=(p−2)/3首极与R₀=−2(ℓ!)²/[(4/3)_ℓ(3/2)_ℓ]单位已付；固定分母例外、N+τ≤ℓ及全段leading非零条件保留。下节加强为二重leading，其一重条件不发生。
 
-[原双WZ请求](notes/2026-11-28-original-hahn-companion-double-wz-method.md)固定原literal-N双和，换s,t后全三角边界已付。仅QQ(N)[s,t]阶1–4exact证书（最大210×246），两独立恒等校验后才审固定小N转录；不扫prime/拟合。3600/90秒预算，外层3570+kill30；pins见request。已推12fab4ff，run46182457620/job141094852232正在exact阶段，尚无数学回执；运行登记d63a2fbb已推。只按实际完整certificate/失败范围消费，不重跑旧窗。
+[R1194 §9.14](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)同原W在首极后0≤j≤N准确有pW_(ℓ+j)=R₀(5/6)_j(1/2)_j/(j!)²且全unit。先固定j再取无穷p得到严格Q(K)恒等式，故任意固定多项式递推L=QH，H=(K+5/3)²E−(K+3/2)(K+7/6)。最高极阶首末槽证明Q也为多项式，leading必含(3K+3τ+2)²；§9.13的一重前提不发生，不能据其条件式宣unit强迫。实际J=HW仍需原双和读取，未认作𝒰或原e/K₄；共同零未排。
+
+[原双WZ请求](notes/2026-11-28-original-hahn-companion-double-wz-method.md)固定原literal-N双和，换s,t后全三角边界已付。仅QQ(N)[s,t]阶1–4exact证书（最大210×246），两独立恒等校验后才审固定小N转录；不扫prime/拟合。3600/90秒预算，外层3570+kill30；pins见request。已推12fab4ff，run46182457620/job141094852232已于20:40:25UTC失败：τ1/2有限ansatz无末shift非零证书；τ3求核在3510.18秒软预算中断，τ4未开始。完整回执正在登记，无非零结论，不重跑旧窗。
 
 ## O2：原Gaussian全good-mask
 
