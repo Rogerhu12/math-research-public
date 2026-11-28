@@ -85,3 +85,9 @@
 - 新Haar纸证：所有T整数逆有界整、原误差s²C^(2r)H_r及完整平滑来源费用、奇偶稠密像的精确最小二乘均付；无趋零/任意闭根断言。
 - 首次Phi四同f source606e47，12502B/SHA b48057ef8570c392b086a496f9a930341ffa8efcc22580c034dd4bed639630a9；inputcd54324；仅在未执行旧草稿加入已付J，固定H2/aN/H3/HV顺序120秒/1GiB/外135，唯一新workflow外置已登记。
 - W一般µpole run46192982435已结束，尚在收数学日志，绝不从外层绿灯预记排空；继续每条结论单独推送。普通ISP未完成。
+
+2026-11-29 05:50 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 2365实际main b236cce6fa1a62c92ed8cdef2accfdc029950cea，run46193462108/job141129276283；21:49:07 UTC pull1a91ee12460267e3c6ce626f8968043b83d79d8a两README无变；私库21:49:06 pull07563c7fded6e35560305893a0216113da080b07，QUEUE进行中；Phi606e首次派发204。
+- 新P02正阶/µ整/ell半整支：真Gram与E1/N1先精确迫χ0，K整个二次域中原q2/E2/E3/NV普通1；保D零，非原exact P0物理支复现。
+- 唯一V8源码10854B/SHA b9f4d08037fdc63096f1b7f16e7fdbae98e8277254e0d64c65b0b9b37d524f20；21:23:41 UTC内9ms/外11ms，两记录1334B/SHA629cb91a，非Actions且无虚构内存；不重放。
+- 一般µpole真实19条27913B/SHAf51fb96b，0.833044208秒/41276KiB/0，全部8投影域闭；正在完整归档。继续余P02原五次、Phi首次与Haar已成纸桥，普通ISP未完成。

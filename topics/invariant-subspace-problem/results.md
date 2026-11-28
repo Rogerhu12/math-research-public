@@ -40,6 +40,8 @@
 
 ## 新增结论
 
+- [R150/W b0：P02正阶、mu整内整个半总权剩余支排除](results/R150-appendix-unit211-W-b0-P02-positive-mu-integral-half-ell-entire-residue-exclusion.md)：真四均值居中、E1/N1普通一次身份及完整K上原q2/E2/E3/NV八维单位返回；唯一V8内9ms，保全部嵌入、D零和非约化方向。
+
 - [R267：全整数逆、整平方曲线与平滑移动来源费用](results/R267-appendix-all-integer-inverses-holomorphic-square-curve-and-smoothed-moving-cost.md)：原加权T的每个C逆幂都是有界整族，原误差显式分解s²C^(2r)H_r并保全A_r；真实同奇偶来源的最小二乘值精确返回，未预设其趋零。
 
 - [R150/W b0：mu整当且仅当完整归一原Gram整](results/R150-appendix-unit211-W-b0-mu-integrality-equivalent-to-full-normalized-original-Gram-integrality.md)：已付权边界后，真首一f二次与同点仿射恢复支付全部归一坐标；保P02/D零、独立U0及物理秩缺口。一般mu极点的完整z,r三原首次输入另附，不预记结果。
