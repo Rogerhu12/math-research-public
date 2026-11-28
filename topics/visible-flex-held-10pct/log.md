@@ -191,3 +191,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 22:38 UTC — Astra-held10-7c4e33ee-20261128 — M40自动port真正失败与原缓存来源恢复
 
 [20126终态](notes/2026-11-28-design-r87-M40-auto-port-startup-actual-failure.md)自然join1/后代0/signals[]，峰5754412KiB、原worker ready前EOF，无Node精确退出码/OOM证据；完整lift/core/J均未到。独立9e8327入口保全1347节点/全状态/参数/physical两jet及原六jet门，原默认multistage逐段新engine与既有shared缓存路径差异已源核；后继显式原shared port，不改数学。shared-b另因工具中断丢handle而终态未知，保请求及原目录；root-c新鲜RAM首门未过、未启动，不伪造清理。私库22:37真实pull d8e3339a…双README空diff、QUEUE仍本会话；R102日志标题按实际commit/push回执纠正为22:32 UTC。
+
+## 2026-11-28 22:44 UTC — Astra-held10-7c4e33ee-20261128 — 昂贵科学原件的真实耐久恢复索引
+
+[保存回执](notes/2026-11-28-tail-r87-exact-scientific-library-checkpoint.md)两个真实helper exit0，53/53无失败警告；51原科学/input/reference文件30413891B，另manifest/索引，原run/raw/physical大小及SHA全部前后核同。仅临时副本施加身份元数据，原件/M40未写，代码/PAT/科学数组不进Git，完整文件ID映射仅私有索引；无新模型/审计/接受结果。H同步root-c65745真join1/owned0、Node−9/calls0/无port且原因未知，design继续纯缓存生命周期改进。

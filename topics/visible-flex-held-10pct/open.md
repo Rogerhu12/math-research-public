@@ -6,6 +6,8 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[实际科学检查点保存](notes/2026-11-28-tail-r87-exact-scientific-library-checkpoint.md)已完成：三场完整run/raw/physical及直接非源码输入、97ec/已付参考共51原件，连manifest/私有索引53项全部真实返回；逐份原SHA/大小不变，不重生或重审，不改变接受角色。
+
 [M40端口前真实工程失败](notes/2026-11-28-design-r87-M40-auto-port-startup-actual-failure.md)已完整登记：20126自然join1/owned0，默认非缓存tree逐段分配，未到完整lift或J；改用原controller的shared-source同配置显式port。后一次shared-b工具中断、owner终态未知，绑定请求保留，不以新namespace无进程冒join；root-c独立目录待实际完整资源门，首门RAM不足且未启动。原完整问题/所有门不变。
 
 [同新场单格完整谱诊断](notes/2026-11-28-design-r87-strict-M32-single-section-cutoff-actual.md)已真返：最坏s恰保存节点、raw/physical Y/G同、radial RHS0，局部投影首遗漏m33=98/99/100显著，有限jet和角求积差近舍入。下一保原全参数/网格/PPoly+lift、原严格tol2e−7升M40；不是accepted source，也不把一格S项当累计G96因果证明。

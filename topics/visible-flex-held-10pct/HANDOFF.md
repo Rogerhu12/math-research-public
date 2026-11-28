@@ -4,11 +4,11 @@
 
 ## 1. 规则、认领与实际拉取
 
-- 最近实际pull后双README已读锚 `f75be70d1787119dbbc3f114077c4de9862376e0`（2026-11-28 22:38 UTC）。
+- 最近实际pull后双README已读锚 `08e78274f643f4490920ad848aa934df36f4ce17`（2026-11-28 22:45 UTC）。
 - 私库QUEUE认领e96d935de69d7e96381ba17732e6f92350654b2a；最近实际pull `d8e3339af815703a6c0b0f823e1ad171ce52864c`（2026-11-28 22:37 UTC），双README空diff、QUEUE仍本会话/2026-11-28进行中。最迟23:37 UTC再pull。
 - 每结论push前pull/rebase、核双README；有变只读差异立即执行，锚记本节。NFF立即rebase/push至成功，不force。PAT只CLI。H<10KB、单MD<100KB、课题<200MB；§15科学/可再生证书数组不进Git/Release。§12不另设审批/重跑门；§16新agent显式gpt-6.2-astra/ultra/forknone。
 - 完成须同一完整g/参数/t域的连通闭C²嵌入连续族：H有内点且径≥.2D、整像held≥.1D（不对齐）、全E3δE>0、全时reach≥.03D、全域全时metric≤1e−6；空间/谱/时间精化到机器或求解容差，多t小网格并说明严格存在差距，之后提高比例。λ<1、有限pair、条件预算均非完成。
-- 环境恢复实际记录已合并667d47cfb；原件实hash同。API403后只正常CLI Git，不改端点。共享disk有真ENOSPC及快速波动，采用执行器新鲜资源门，不删他人数据。51份原科学/input/reference文件30413891B及manifest/索引共53项已真实保存；恢复索引名visible-flex-held-10pct-R87-library-recovery-index-20261128.json、SHA df333db9ae9dcf06ca07de69e0a74b49f64f2912ed102b1e8cec2c40ce0fce01，含逐路径/SHA/真实文件ID；原件未改，不在Git存科学数组。
+- 环境恢复实际记录已合并667d47cfb；原件实hash同。API403后只正常CLI Git，不改端点。共享disk有真ENOSPC及快速波动，采用执行器新鲜资源门，不删他人数据。[科学原件恢复回执](notes/2026-11-28-tail-r87-exact-scientific-library-checkpoint.md)：51原件30413891B，连manifest/索引53项真成功；恢复索引名visible-flex-held-10pct-R87-library-recovery-index-20261128.json，完整SHA见回执，逐路径/文件ID仅私有索引，原件未改。
 
 ## 2. 科学主线与实际恢复点
 
@@ -22,17 +22,17 @@
 
 **[M40自动port实际终态](notes/2026-11-28-design-r87-M40-auto-port-startup-actual-failure.md)**：20126于22:18:05.465700真自然join1/owned0/signals[]，峰5754412KiB；worker initialization EOF，未知Node退出码、不判OOM。未到port/lift/core/J。默认multistage每段新engine；原controller的shared-source同μ缓存，双方均有稀疏helper。9e8327cf…入口保持全raw/physical/PPoly/节点/参数与原h两jet，仅参考批16→2、构造前已验证两del，缺physical拒绝、不用3jet fallback。
 
-shared-port-b于22:21:57.236356真启动（command SHAfe0c43ac…，PID/SID17/start_ticks1883883），工具中断后无TTY句柄，latest仅0.507s/无port/terminal。绑定nonce终止请求已写但无响应，各新exec独立PID namespace无法证明旧终态，保持未知。后继root-c使用全新独立目录/owner，不消费b结果、不删原件；根唯一新启动者。首实际新鲜门chunk c155ab因RAM1399181312<1610612736B在mkdir/exec前退出1，disk2435612672B足；尚无root-c数值进程，原门不降。
+shared-port-b于22:21:57.236356真启动（command SHAfe0c43ac…，PID/SID17/start_ticks1883883），工具中断后无TTY句柄，latest仅0.507s/无port/terminal。绑定nonce终止请求已写但无响应，各新exec独立PID namespace无法证明旧终态，保持未知。root-c全新目录/owner **65745** 已于22:40:49.595176真启动、22:40:59.927005真join1/owned0/signals[]，10.335s/246552KiB；shared client实记Node−9/calls0/stderr0，无port，原因未知、不判OOM。原RAM1.5GiB/disk32MiB门真过不代表峰保证；work/R87-strict-M40-original-shared-port-20261128-root-c-observer保原回执，command SHA b3c3b8a5…；旧b未知不改。下一由design唯一主owner，核并改变纯x强Map缓存生命周期，保原点计算/积分/RK/全模式/全门，不能原样赌重跑。
 
 M40/n121/m1347/k40完整J预算：RAM2055150212B、backing1288261632B、output147849216B、disk1436110848B；不得降低资源门换启动。旧mean1552与新mean1936区分。所有未接受恢复同时核latest两指针及事件次序，新mesh preJ可晚于旧Newton；最终raw优先于旧97ec等历史状态。
 
 ## 3. 已走通的完整资源链
 
-[b231](notes/2026-11-28-design-r87-full-CSR-callback-metadata-fix-actual.md)→898f lifetime→14c完整storage→原3fa；仅改event形参并保row.kind。lifetime两处死引用释放c56及原观察/trim，批8/数学不变。43项真实全字段检查和17点全变量/BC/CSR/QR对照均已付，不重跑。
+[b231](notes/2026-11-28-design-r87-full-CSR-callback-metadata-fix-actual.md)→898f lifetime→14c storage→原3fa；event形参修复保row.kind，两处死引用释放c56/原观察与trim，批8及数学不变。43项真实全字段与17点全变量/BC/CSR/QR对照已付，不重跑；完整SHA和旧未知终态见上一交接。
 
-[首次真实完整J/QR](notes/2026-11-28-design-r87-first-complete-mapped-J-QR-actual.md)114977维/25984802项/1184interval，三CSR与88776内部SHA同；全partials先真释放、同CSR无副本、全4738factor数组保留。完整5次J/QR最终已走通；小backward error不冒绝对误差。logical mapped不抵RSS，外RAM512MiB/动态disk不降；只在owned真join后清自有store。88776 callback冲突及旧未知−9终态均见档，不改为数学失败/OOM。
+[首次完整J/QR](notes/2026-11-28-design-r87-first-complete-mapped-J-QR-actual.md)114977维/25984802项，完整partials真释放、同CSR无副本、全4738factor保留；严格M32共5次J/QR已走通。小backward error不冒绝对误差，logical mapped不抵RSS，外RAM512MiB/动态disk不降，只在真join后清自有store。
 
-[完整J后继续入](notes/2026-11-28-design-complete-J-continuation-control-prepared.md)与[同源六jet复用](notes/2026-11-28-analytic-cross-mode-reference-reuse-preparation.md)已编译/CLI及只读核；仅严格同来源/目标复用已付参考门，新grid仍原PPoly+全lift。原v4全门/决策不变，待真accepted right才继续，不作未来输入。
+[完整J后继续入](notes/2026-11-28-design-complete-J-continuation-control-prepared.md)和[同源六jet复用](notes/2026-11-28-analytic-cross-mode-reference-reuse-preparation.md)源码/CLI已付；仅严格同来源/目标复用已付门，新grid仍原PPoly+全lift。原v4全门/决策不变，待真accepted right才续，不作未来输入。
 
 ## 4. 真λ1后的完整执行链
 

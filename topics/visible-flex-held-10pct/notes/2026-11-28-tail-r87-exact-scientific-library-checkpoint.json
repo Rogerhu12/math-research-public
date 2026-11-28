@@ -1,0 +1,134 @@
+{
+  "kind": "exact_scientific_recovery_checkpoint_saved_to_private_Library",
+  "recorded_utc": "2026-11-28T22:36:59.838612+00:00",
+  "scope": "Storage receipt only; no new numerical solve, audit, mathematical acceptance or README completion claim",
+  "original_scientific_files": 51,
+  "original_scientific_bytes": 30413891,
+  "total_successful_Library_items": 53,
+  "total_saved_bytes": 30524722,
+  "first_helper_actual_exitcode": 0,
+  "index_helper_actual_exitcode": 0,
+  "all_per_item_statuses_succeeded": true,
+  "all_local_metadata_applied_only_to_private_copies": true,
+  "failed_items": 0,
+  "warning_items": 0,
+  "source_scientific_bytes_and_size_reverified_after_upload": true,
+  "original_scientific_files_opened_for_writing": false,
+  "M40_live_outputs_touched": false,
+  "repository_or_code_copied": false,
+  "credentials_copied": false,
+  "new_mathematical_computation": false,
+  "first_workspace_empty_directory_creation_failed_ENOSPC": true,
+  "temporary_copies_created_only_in_private_tmp": true,
+  "no_archive_created": true,
+  "scope_limits": [
+    "The .128/M24 source is an accepted linear-DN design, not lambda-one or an actual-DN closed surface.",
+    "The .256/M32 source passed its original RMS/physical BC and failed its original metric gate; no accepted-source label is changed.",
+    "The .064/M24 predecessor, original direct numerical inputs, 97ec complete restart and previously paid left/right reference grids/lifts/receipts are retained.",
+    "Repository code and restored static sources are not uploaded; exact required code identities are recorded in the manifest and original source runs."
+  ],
+  "index": {
+    "bytes": 58481,
+    "sha256": "df333db9ae9dcf06ca07de69e0a74b49f64f2912ed102b1e8cec2c40ce0fce01"
+  },
+  "manifest": {
+    "bytes": 52350,
+    "sha256": "e82a8cc5a06431084090e9b8ddd84e6eb1db6c63d65b77dc69fd3c984da5d7bc"
+  },
+  "primary_scientific_files": [
+    {
+      "original_path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-material-continuation-20261128/attempt-000/run.json",
+      "restore_relative_path": "held10-design-work/R87-strict-mapped-material-continuation-20261128/attempt-000/run.json",
+      "bytes": 21653,
+      "sha256": "696a79d114b835ec8bc4eb8a1a3acd5a166fe5bd39003c53e0d89a36e8ff6449",
+      "roles": [
+        "accepted_predecessor:original_run"
+      ]
+    },
+    {
+      "original_path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-material-continuation-20261128/attempt-000/inner-00.npz",
+      "restore_relative_path": "held10-design-work/R87-strict-mapped-material-continuation-20261128/attempt-000/inner-00.npz",
+      "bytes": 3224545,
+      "sha256": "b5945fee2e832037379d2108c5f997d1c426e3de13ab99cec34bab4cb9ef377d",
+      "roles": [
+        "accepted_predecessor:complete_raw"
+      ]
+    },
+    {
+      "original_path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-material-continuation-20261128/attempt-000/physical.npz",
+      "restore_relative_path": "held10-design-work/R87-strict-mapped-material-continuation-20261128/attempt-000/physical.npz",
+      "bytes": 3851000,
+      "sha256": "af16685f7421761c472d053eb12bef5d62347c03ce0a6dfd629d5c392acad699",
+      "roles": [
+        "accepted_predecessor:complete_physical_PPoly"
+      ]
+    },
+    {
+      "original_path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-material-continuation-20261128/attempt-001/run.json",
+      "restore_relative_path": "held10-design-work/R87-strict-mapped-material-continuation-20261128/attempt-001/run.json",
+      "bytes": 21654,
+      "sha256": "683d916f31de1406defc42fd7630efdc127aaf093e529ed7ab8b2030c1ec7d9c",
+      "roles": [
+        "highest_accepted_design:original_run"
+      ]
+    },
+    {
+      "original_path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-material-continuation-20261128/attempt-001/inner-00.npz",
+      "restore_relative_path": "held10-design-work/R87-strict-mapped-material-continuation-20261128/attempt-001/inner-00.npz",
+      "bytes": 3369309,
+      "sha256": "18d8b8529b37987b1beb2225e79fcfd77c9d95c07a615cb6deb1d551621d3598",
+      "roles": [
+        "highest_accepted_design:complete_raw"
+      ]
+    },
+    {
+      "original_path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-material-continuation-20261128/attempt-001/physical.npz",
+      "restore_relative_path": "held10-design-work/R87-strict-mapped-material-continuation-20261128/attempt-001/physical.npz",
+      "bytes": 4027824,
+      "sha256": "fc41587afad86727f7d15ff1c501b760bcef8f2db3d5a3980c6e960fd9a03e9b",
+      "roles": [
+        "highest_accepted_design:complete_physical_PPoly"
+      ]
+    },
+    {
+      "original_path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/run.json",
+      "restore_relative_path": "held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/run.json",
+      "bytes": 25991,
+      "sha256": "e0d745d22d9079014073a58ebdab8d6aef2b4a192efe20c5cd64e14076a08ea9",
+      "roles": [
+        "converged_metric_failed_seed:original_run"
+      ]
+    },
+    {
+      "original_path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/inner-00.npz",
+      "restore_relative_path": "held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/inner-00.npz",
+      "bytes": 5085160,
+      "sha256": "cadad1a16ffc72a712994e62bc7151436f33a0631b015d3291c0f1d6d0a1cb93",
+      "roles": [
+        "converged_metric_failed_seed:complete_raw"
+      ]
+    },
+    {
+      "original_path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/physical.npz",
+      "restore_relative_path": "held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/physical.npz",
+      "bytes": 6081902,
+      "sha256": "b1c79a3701d8352484b8fdb276adf760b7947894fe845ca7413a7969ac0fdcc2",
+      "roles": [
+        "converged_metric_failed_seed:complete_physical_PPoly"
+      ]
+    }
+  ],
+  "successful_helper_batches": [
+    {
+      "actual_session": 89707,
+      "actual_exitcode": 0,
+      "successful_items": 52
+    },
+    {
+      "actual_session": 88536,
+      "actual_exitcode": 0,
+      "successful_items": 1
+    }
+  ],
+  "identifier_scope": "Complete persistent file identifiers and restore mapping remain only in the saved private recovery index; this repository receipt contains no Library file IDs."
+}
