@@ -134,3 +134,7 @@
 ## R805 / 66：真实半转holonomy与三个完整Darboux族
 
 [完整证明](R805-halfturn-holonomy-and-closed-nonplanar-heads.md)给同R803 g的非中心空间两端、同一轴半转闭合与准确两jet；旧η=.025厚度失败而未运行，η=.0003两端真实主曲率<14.74；晚相>.198导数修正费排除冒用微小C²预算。[完整十科学源及18stage/三个69相7整网](../notes/2026-11-28-R805-run66-complete-halfturn-darboux.md)保全真实场/连接/Gauss–Codazzi/三Gram与原优化预算。全闭等距/厚度待付。
+
+## Run64：原44未运行tube分支与明确新零released后缀
+
+[完整责任](../notes/2026-11-28-run64-original-shared-rim-unreturned-suffix.md)保原g/设计/所有优化与两套末网预算。旧44取消仅0–2返回且坐标已失；先原tube3/4→8/9/10→末，再明确新零released5/6/7→末，旧同点未返不冒补。完整原生优化状态只在同runner恢复；§15保源参/run/整身份与必要结论，不上传或切块raw。
