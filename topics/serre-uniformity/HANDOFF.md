@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：3c6017fd82369f58b0327b6aa48454b0d3cc825d**（2026-11-28T22:59:34Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：0b0abe00b51c2826e7b2f3cdca9781f27c61a27e**（2026-11-28T23:01:41Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
 
@@ -33,6 +33,8 @@ R1230只排固定char0Gosper；R1232完整有限Cauchy在2/3unit但高半不删�
 [R1228](results/R1228-original-Gaussian-complete-Fay-high-boundary.md)原gK高边界B先减真实p极ell=Δη^(p+1)/(p+1)!。Bhat=Blo+2βΣodd d_s/[s(s²−1)]−aΔη²/(12β²)，保完整低指数卷积和principal；原Appell给G_(2p−2)=−a/(3β²)。[R1231](results/R1231-original-Gaussian-mixed-Fay-regularization-and-finite-carry.md)S=I−2bpB，bp=binom(2p+1,p)=2+2p modp²；Sreg=S+4ell整，准确modp为I−4Bhat+4Δη^(p+1)。末项p×真极不能删；不赋Sreg/I/Blo零。原两twist W=Z−S/2=±√d，不是η′²=−η²。继续热流/原Hasse读取完整mixedFay。
 
 [R1235](results/R1235-original-Gaussian-Fay-boundary-and-reversed-discriminant-log.md)原热式v=2保F−1=1/F0=w，准对角Θ^n w/[n!(n+1)!]逐项消真实gauge极后给Bhat。原判别式D0有限log=L(u²)，L′=12w0；$b'(Z)=Z^mL(1/Z)/24$、b0=0、deg b=m、首系数−aG/6。准确Bhat=b(Z)−b(Z′)，全部Blo已计入；Sreg−I=4Δ(Z^(m+1)−b(Z))。actual Z,Z′∈Fp但不预设互负，范数非零不能替整个表达式或good-mask。
+
+[R1237](results/R1237-original-mixed-Fay-radial-projection-and-principal-difference.md)Teich径向平均在特征零准确隔离原I，r=±1保原平方，Fay两支完整折并。加gauge必须保权二w(T+U)；四axis全核给 $\kappa_p=(37-28(2/p))/4$ 单位，$d_m=\Delta(\mathcal L_m-2wF_{m-1})/\kappa_p$ 为同一实际principal差的严格低层二次读取。原mask只剩此项加低偶Bernoulli出现例外，不添I/Sreg/低差零。
 
 ## O4：同一实际pure模型、完整MW与CM盘
 

@@ -116,6 +116,8 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7与bad Bp−7/good Bp−5下Hankel det−T
 
 [R1235](results/R1235-original-Gaussian-Fay-boundary-and-reversed-discriminant-log.md)原热式v=2保F−1=1/F0=w，准对角Θ^n w/[n!(n+1)!]逐项消真实gauge极后给Bhat。原判别式D0有限log=L(u²)，L′=12w0；$b'(Z)=Z^mL(1/Z)/24$、b0=0、deg b=m、首系数−aG/6。准确Bhat=b(Z)−b(Z′)，全部Blo已计入；Sreg−I=4Δ(Z^(m+1)−b(Z))。actual Z,Z′∈Fp但不预设互负，范数非零不能替整个表达式或good-mask。
 
+[R1237](results/R1237-original-mixed-Fay-radial-projection-and-principal-difference.md)Teich径向平均在特征零准确隔离原I，r=±1保原平方，Fay两支完整折并。加gauge必须保权二w(T+U)；四axis全核给 $\kappa_p=(37-28(2/p))/4$ 单位，$d_m=\Delta(\mathcal L_m-2wF_{m-1})/\kappa_p$ 为同一实际principal差的严格低层二次读取。原mask只剩此项加低偶Bernoulli出现例外，不添I/Sreg/低差零。
+
 ## O3：固定低权 cohomology 与原 Igusa 投影
 
 完整旧输入、角色、trace、mask及运行 pins 见[本次逐字前态](open-archive-2026-11-28-before-exact-Lame-conjugation.md)。R1076–79 的同一原 primitive / 短障碍优先；低权来源不代近 p 指定系数，跨来源比较必须保 phase/carry/本原标签。已成窗口不重开。

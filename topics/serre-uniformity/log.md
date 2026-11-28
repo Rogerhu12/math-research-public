@@ -202,3 +202,10 @@
 - 只登记方法、pins、真实run/job及五行stdout SHA；无raw/artifact/Release。本次H逐字归档before-paired-probe-receipt再压缩O1索引，未删除源或未付门。仅三个原c1盘有限证据，继续一般p判据，不重跑。
 - R1236真推60a0ba9e261eef445dbc17d9f78f43e4e0645271，末pull1b50d895bae4a59372eaf9519e9fb1cdb60c5fed/22:57:41UTC，README空diff。主目标OPEN。
 - 本push规则：本地真实pull至 3c6017fd82369f58b0327b6aa48454b0d3cc825d（2026-11-28T22:59:34Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1237 原mixed Fay实际principal读取
+
+- Teich全投影先在char0隔离I，完整Fay两个非退化支及±1原平方保留，逐系数证明整性。加gauge的j=1权二项不能删。四个principal axis归一平均给κ=(37−28χ2)/4=9/4或65/4，全p>37 unit。原d_m准确变为严格低层二次差，不视作零。
+- o2原证，root逐式核Fay符号、边界/整性、四axis、unit及全mask代入；全文纸面无数学执行。继续Lamé两向同源低层关系及全部余项，不外推共同纤维。
+- 新paired探针回执已真推6f31e11d278802b7d75b8f0b5be187e2eed66b96，末pull3c6017fd82369f58b0327b6aa48454b0d3cc825d/22:59:34UTC，README空diff。主目标OPEN。
+- 本push规则：本地真实pull至 0b0abe00b51c2826e7b2f3cdca9781f27c61a27e（2026-11-28T23:01:41Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
