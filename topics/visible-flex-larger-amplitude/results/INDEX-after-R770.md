@@ -122,3 +122,7 @@
 ## R801：解析正K握持传播与独立负K握厚环面
 
 [完整证明](R801-positive-curvature-grip-obstruction-and-thick-torus-with-negative-grip.md)从C²真实Darboux方程/部分Legendre变换证明解析传播，排旧完整纬线握的所有精确伙伴；新独立guide整reach>.07、held>.509、握径>.446且δE>.2545，只有两Gram已付，g_ss仍欠。[完整源](../scripts/resume_20261126/r801_negative_grip_preloaded_track_torus.py)。
+
+## R803 / 61：有限宽凹口厚环面与三族完整双周期求解
+
+[完整证明](R803-wide-dent-thick-torus-and-nonplanar-meridian-equation.md)给新固定g、参考全reach≥.09、held>.465、握径>.446与含反射商距>.219；两Gram准确，纵向及数值全域债仍欠。精确非平面子午方程及两真实holonomy、平面/中心对称受限刚性均明示。[原完整18阶段与三69相/7整网任务](../notes/2026-11-28-R803-run61-complete-wide-track-torus.md)保九科学输入和原预算；共享§15采集器仅刊整身份/有限结论，实际运行不预填。
