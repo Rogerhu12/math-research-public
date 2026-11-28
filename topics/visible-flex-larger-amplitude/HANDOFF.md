@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root已恢复部分稀疏克隆；2026-11-28 22:55:00 UTC真实pull/rebase至`68db3efe55ed7c756fad889d9ab3ba45b4aed4c8`，双README blob均未变，终端git推送。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，至少每小时真pull、变动仅读diff即遵守；runner实际记录如下。§16差异已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root已恢复部分稀疏克隆；2026-11-28 22:59:16 UTC真实pull/rebase至`76fca064712ad509d09a007607152cd2e2b9952d`，双README blob均未变，终端git推送。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，至少每小时真pull、变动仅读diff即遵守；runner实际记录如下。§16差异已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -13,11 +13,11 @@ root已恢复部分稀疏克隆；2026-11-28 22:55:00 UTC真实pull/rebase至`68
 [完整结论及原启动索引](results/INDEX-after-R770.md)保留每一原证明、源/参数、实际点、原预算、失败与未返。此次只压导航，[7ffa413完整H](https://github.com/Rogerhu12/math-research-public/blob/7ffa4139d87c62db83baefdace360e9449b9cb7c/topics/visible-flex-larger-amplitude/HANDOFF.md)和[完整open](https://github.com/Rogerhu12/math-research-public/blob/7ffa4139d87c62db83baefdace360e9449b9cb7c/topics/visible-flex-larger-amplitude/open.md)保前态，不重做已登记结论。
 
 - R791/R793、56：同一预弯g，整个非圆中央/flare的准确小幅传递；两真roll和完整双头仍欠。21科学输入，原三族18stage+18transfer+三末网继续。
-- R787/R792/R794/R795：同一长壁g，双完整帽/真中央、双退化领口或Bour子午域已各明确；整体肩部三Gram和宏观全法球仍欠。57原38源/60报告，58原37源/48报告仍完整执行；R797/60的双负圆口整域求解待接，原数学与预算不缩水。
+- R787/R792/R794/R795：同一长壁g，双完整帽/真中央、双退化领口或Bour子午域已各明确；整体肩部三Gram和宏观全法球仍欠。57原38源/60报告，58原37源/48报告仍完整执行；R797/60的[双真实负圆口整域求解](notes/2026-11-28-R797-run60-full-dual-negative-ports.md)已完整公开：43源、四族三层60原报告/13相，原预算保持；准确领口不冒全肩。
 - R796/59：新固定spindle g，整左帽+.006领口准确，宏观参考嵌入/held不授任意优化场；19科学输入、三族18stage+18transfer+三完整末验证已公开，实际run46196066872。见[原责任](notes/2026-11-28-R796-run59-complete-spindle-cap-and-three-full-families.md)。
 - R799：同R796 g全λ真实整周期10⁻¹⁹曲条，位置/frame闭合；裸W与对称限定障碍、裸场>.16混合误差不冒优化下界。整roll/全球待付，见[完整证明](results/R799-spindle-cap-periodic-isometric-continuation-and-forced-height.md)。
 - R801：[完整证明](results/R801-positive-curvature-grip-obstruction-and-thick-torus-with-negative-grip.md)严格排除旧正K开握经解析传播后所有精确C²大幅伙伴；另一个负K开握厚管guide全reach>.07、held>.509、两Gram准确，剩余g_ss仍欠。不扩反证到新输入或1e−6数值场。
-- R803/61：[完整原任务](notes/2026-11-28-R803-run61-complete-wide-track-torus.md)新固定宽凹口负握g，参考全reach≥.09、held>.465、握>.446、商距>.219，两Gram准确，纵向仍欠；9科学输入、三族18原stage和各69相/7整网全部保，§15只刊整输出身份/必要结论。
+- R803/61：[完整原任务](notes/2026-11-28-R803-run61-complete-wide-track-torus.md)新固定宽凹口负握g，参考全reach≥.09、held>.465、握>.446、商距>.219，两Gram准确，纵向仍欠；9科学输入、三族18原stage和各69相/7整网全部保；实际run46199049676/1、PID3038正在运行，§15只刊整输出身份/必要结论。
 - 后续正向：R804原宏观x柱帽已发现真实材料弦及平板母线障碍，旧65不执行，另换解析负曲率截面；R805非中心三维端线须解完整双端PDE。各自新g和欠项不可混同。
 
 ## 原运行的真实责任

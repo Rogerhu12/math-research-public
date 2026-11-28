@@ -126,3 +126,7 @@
 ## R803 / 61：有限宽凹口厚环面与三族完整双周期求解
 
 [完整证明](R803-wide-dent-thick-torus-and-nonplanar-meridian-equation.md)给新固定g、参考全reach≥.09、held>.465、握径>.446与含反射商距>.219；两Gram准确，纵向及数值全域债仍欠。精确非平面子午方程及两真实holonomy、平面/中心对称受限刚性均明示。[原完整18阶段与三69相/7整网任务](../notes/2026-11-28-R803-run61-complete-wide-track-torus.md)保九科学输入和原预算；共享§15采集器仅刊整身份/有限结论，实际运行不预填。
+
+## R797 / 60：同g双负圆口与两个整周期退化领口
+
+[完整54168B证明](R797-two-concave-ports-and-whole-periodic-weakly-hyperbolic-terminal-collars.md)排原指定宽帽的正K接合，给新的两整帽/真唇及全周期弱双曲领口，实际共同空间宽与参数C²时间控制明确。全部领口/帽法球.14不替整肩和宏观全壳。[四原族/43输入/60完整报告](../notes/2026-11-28-R797-run60-full-dual-negative-ports.md)保各层13相与原三类求解预算，§15仅刊原整件身份/必要有限结论。
