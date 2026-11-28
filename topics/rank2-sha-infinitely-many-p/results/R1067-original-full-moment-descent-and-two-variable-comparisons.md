@@ -198,3 +198,73 @@ $$
  \mathcal K(z,w)=-\frac{C_0}{\bar l}\mathcal K(w/\bar l,lz).
 $$
 几何变量在此为物理 $z,w$；故测度两轴由 $(x,y)\mapsto(ly,x/\bar l)$ 作真正交换并带同一符号 $-C_0/\bar l=\pm1$。
+
+## 131. 原双变量Kh平方整除的有限Miller–Fay读数
+
+沿§130的同一物理格、全分裂普通位、$A_m=l\alpha^m$、$\bar A_m=\bar l\beta^m$、$h,c,C_m,\ell_m,\nu$。用(CS1)及(CS3)作特征零出发点。$\beta$ 的约化是坐标Frobenius，$a=\alpha\bmod p$，$D=\omega^{-1}d$。所有标记均从原同配对取。
+
+### 131.1. 两个球的真椭圆函数值
+
+取 $x_0\bmod p^m$、$y_0\bmod p^n$ 为单位球，$r=-\ell_m^{-1}x_0$、$R=R_r^{(m)}\in E[\alpha^m]$；置 $N=p^n,d=\beta^n$，$Q_j\in E[d]$ 是 $1+t=\zeta_N^j$ 的formal点。令 $v=A_m y_0\bmod N$。$A_m$ 在选定 $p$ 进嵌入是 $\mathbb Z_p$ 单位。取唯一 $S=S_v\in E[\bar d]$，使
+$$
+ L_v(P)=\Theta_{-S,0}(0,dz(P)),\qquad
+ L_v(P+Q_j)=\zeta_N^{jv}L_v(P).
+$$
+这个选择保留真实第二配对，因格乘子限制在 $E[d]$ 的配对完美。中心 $S\in E[\bar d]$ 使 $L_v$ 对原格周期。由精确条件测度(CS1)和第二变量全部加性Fourier，
+$$
+ \mathcal M_{mn}(x_0,y_0):=\nu(x\equiv x_0\ (p^m),y\equiv y_0\ (p^n))
+   ={\bar A_m\over C_m p^m\alpha^n}\sum_T\varepsilon_T L_v(R-T).       \tag{CT1}
+$$
+具体地，$\sum_{j\bmod N}\zeta_N^{-jv}f(P+Q_j)$ 与 $d\sum_T\varepsilon_T L_v(P-T)$ 在 $P=T+Q_i$ 的留数都为 $\varepsilon_T\zeta_N^{iv}$。仅有这些简单极，且同具非平凡 $Q_j$ 特征，全纯差为零。第二根单位投影的分母为 $N$，给剩余比例 $d/N=\alpha^{-n}$。这是保两个实际有限Fourier的等式。
+
+### 131.2. 特征零Miller–Fay因子
+
+取 $S'=[d]^{-1}S\in E[\bar d]$，其中 $[d]$ 在此étale核是自同构。$J_{N,S'}(P)=\Theta_{-S',0}(0,z(P))^N$ 是原规范Miller函数，除子 $N([S']-[O])$，$O$ 主系数一。记
+$$
+ \psi_d(P)=\frac{\sigma(dz(P))}{\sigma(z(P))^N}.
+$$
+$d\equiv1\pmod2$、$N$ 奇，sigma的所有符号拟周期相消，$\psi_d$ 是偶椭圆函数；它的除子为 $[d]^*[O]-N[O]$，主系数 $d$。在非极处有完整的特征零恒等式
+$$
+ L_v(P)^N=J_{N,S}([d]P),\qquad
+ \frac{L_v(P)}{J_{N,S'}(P)}
+     =\frac{\psi_d(P-S')}{\psi_d(P)\psi_d(S')}.                       \tag{CT2}
+$$
+为第二式可选择复代表 $S=d S'$。中心指数分子分母均为 $\exp(Nz\bar S'/S_\Lambda)$，余下三个sigma商正是所列三项。$\psi_d(-S')=\psi_d(S')$。故(CT2)是原椭圆函数的Fay差，未选任意Miller根。
+
+真étale截面 $S'$ 和 $O$ 在好模型上分离，Miller函数的整个除子在光滑模型上只有这两条水平截面及可能的整条特殊纤维；在 $O$ 的整单位首系数使竖次数为零（也可用两截面相离后在 $O$ 局部取规范方程）。故 $J_{N,S'}$ 的规范约化保除子和首项一。$[d]$ 约化为坐标 $p^n$ 次幂且 $S=[d]S'$，所以 $J_{N,S}\circ[d]\equiv J_{N,S'}^N$。第一式保证 $L_v\equiv J_{N,S'}$。$\psi_d$ 的水平零全约化到 $O$，故在特殊纤维函数域中去掉可能的统一竖次数后为非零常数。第二式的赋值为零，右侧的次数为 $-v(\psi_d)$，故 $v(\psi_d)=0$；约化第二式又得该常数恰为一。下面的商全有整意义。在(CT1)的 $P=R-T$，$T$ 非零驯标记，所有需要的 $P,P-S',S'$ 均避开 $O$ 残盘。
+
+### 131.3. 首位除法函数与真正的Fay Bockstein
+
+设 $V=D^{p-3}x$、$G=DV=D^{p-2}x$，$K_\beta=\zeta(\beta z)-\alpha\zeta(z)$。由原(CL11)的自然Frobenius，$K_\beta\bmod p=G$。记 $k(P)=(\psi_\beta(P)^{-1}-1)/p\bmod p$。因为
+$$
+ p^{-1}d\log\psi_\beta^{-1}=-\alpha^{-1}K_\beta(P)\omega,
+ \qquad dk=-a^{-1}G\omega=-a^{-1}dV ,
+$$
+$k+a^{-1}V$ 是特殊纤维函数域的 $p$ 次幂。$k$ 仅可在 $O$ 有极，至多 $p-1$ 阶：$\psi_\beta^{-1}$ 的全部极恰是 $E[\beta]\setminus\{O\}$ 共 $p-1$ 个；好模型上减一或除一次竖因子不增加任何水平极。更严格地，可取这些水平极的闭包和为有效Cartier除子 $D_0$，$\psi_\beta^{-1}-1$ 是 $\mathcal O(D_0)$ 的整截面；其一般特殊纤维约化为零，故除以 $p$ 后仍是整截面（基扩到分裂点用整除子下降亦同）。$D_0$ 在特殊纤维的次数是 $p-1$。$V$ 的极至多 $p-1$ 阶。因此该 $p$ 次幂为常数，并有
+$$
+      k(P)=\gamma-a^{-1}V(P).                                         \tag{CT3}
+$$
+$\gamma$ 是原实际 $\psi_\beta$ 的单一标量，可在任一固定好驯标记 $T$ 按 $k(T)+a^{-1}V(T)$ 定义。规范主项和除子使 $\psi_\beta$ 定义于原 $K$，所取分裂位给 $\gamma\in\mathbb F_p$。严格复合公式 $\psi_{\beta^n}(P)=\psi_\beta([\beta^{n-1}]P)\psi_{\beta^{n-1}}(P)^p$；后一因子模 $p^2$ 为一。由(CT2–CT3)得到
+$$
+ \boxed{\quad L_v(P)=J_{N,S'}(P)
+ \left[1+p\left\{\gamma-a^{-1}[V(P)+V(S')-V(P-S')]\right\}^{p^{n-1}}\right]
+                       \pmod {p^2}.\quad}                             \tag{CT4}
+$$
+以原整点读取模 $p$ 修正即可，无须选择其第二位。$V(P)+V(S')-V(P-S')$ 三项和来自特征零恒等式(CT2)，故点位和相号全部固定。也可核对其导数，$D^{p-2}m_{S'}(P)=V(P)-V(P-S')$，同一差由真实斜率给出。
+
+### 131.4. 坏时两轴第三位与全公式
+
+写 $b=p-1, L_0=b!A^{-b}, k_x=(1-c/K)/p, k_y=(1+L_0)/p$，$B=(2+L_0)b$、$D_2=(2+L_0)\binom b2+b^2$。在两个单位方向 $q_z=(\langle z\rangle-1)/p$。对每个深度二球 $i$，定义 $Q_i=[q_z\bmod p]$；在其深度三子球 $i'$，置 $q'_{i'}=(q_z-Q_i)/p\bmod p$。这些量用同一Igusa的真实根单位及实际Teich数。记 $A_i=Q_i+k_x$、$B_j=k_y+B Q_j+pD_2Q_j^2$。以 $\mathcal J_{mn}$ 表(CT1)中用 $J_{N,S'}$ 替 $L_v$ 的完整特征零和，以 $\mathcal F_{22}$ 表(CT1)中换成 $J_{p^2,S'}(P)(-a^{-1}[V(P)+V(S')-V(P-S')])^p$ 后的模 $p$ 和（$P=R-T$）。所有这些和保留(CT1)相同的实际 $\bar A_m/(C_mp^m\alpha^n)$ 和完整原 $\varepsilon$ 权。坏时有
+$$
+\begin{aligned}
+0\equiv{}&
+  \sum_{i,j\bmod p^2}^{\times} A_i B_j\,\mathcal J_{22}(i,j)\\
+ &+p\sum_{i,j\bmod p^2}^{\times}\bar A_i\bar B_j\,\mathcal F_{22}(i,j)\\
+ &+p\sum_{i'\bmod p^3,j\bmod p^2}^{\times}q'_{i'}\bar B_j\,\overline{\mathcal J}_{32}(i',j)
+ +pB\sum_{i\bmod p^2,j'\bmod p^3}^{\times}\bar A_i q'_{j'}\,\overline{\mathcal J}_{23}(i,j')
+ \pmod {p^2}.                                                       \tag{CT5}
+\end{aligned}
+$$
+确实，(CS3)的前因子乘 $p^2$ 为单位，$y$ 非单位的贡献到此精度为零；两个整括号在深度二球分别为 $A_i+p q'_{i'}$、$B_j+pB q'_{j'}$ 模 $p^2$。两者相乘，用(CT1)在各层完整求和，首行按(CT4)取下一位，其余两条进位仅需(CT2)的约化。$p\gamma^p$ 乘 $\sum\bar A_i\bar B_j\overline{\mathcal J}_{22}$ 由相同原条件的模 $p$ 约化为零；因此(CT5)已消去这个真正的统一标量，所有依赖 $S'$ 的项仍在。两条进位分开用深度 $(3,2)$、$(2,3)$ 的原标记，不在 $m=n=2$ 人为弃去。实际 $\mathcal J_{22}$ 的进位也仍留在首行。
+
+(CT5)是原坏类对完整Miller值和显式Fay Bockstein的必要条件。由此到原固定曲率 $\mathcal N'_p$ 的强迫消失尚未证明。

@@ -716,3 +716,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1067 §130：原整两变量测度、全部低对数矩与真实Kh平方整除
 
 已证明：原Kronecker核在真正Igusa整坐标给同一个双变量整测度，真实étale深度的条件测度含完整相位与半线性Coleman，两个零轴独立核符号。局部I^s使全部单位矩具相应整除，并由所有精度迫总次数小于s的中央对数矩在特征零精确为零；Kh两谱与实际框合并后坏时属于p²。尚未证明其迫完整固定母量消失。 [同编号全文](results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)。
+
+### R1067 §131：原双矩形的Miller值与两轴完整Fay进位
+
+已证明：原双变量每个有限球有准确Miller–Fay函数式，完整第二Fourier保两个真实配对。首位除法函数的p次幂歧义由全极次数消掉；坏时模p²必要式同时含实际Miller和、Fay修正及(3,2)/(2,3)两轴第三位，统一标量只凭全低行消去。仍未将此完整式认作固定曲率母量。 [同编号全文](results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)。
