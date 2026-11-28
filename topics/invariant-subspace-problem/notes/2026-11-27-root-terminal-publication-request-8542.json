@@ -1,21 +1,21 @@
 {
-  "message": "ISP: exclude all general mu poles and prove full normalized integrality and P02 unit on W b0",
-  "parentCommit": "542929e89bc4e8d2653d0fb7f0d03654dba4f67c",
+  "message": "ISP: prove corrected beta-zero finite original support and length 22260 (AI-assisted)",
+  "parentCommit": "5f35e2a1083eaf27ad8bcdb056f93850143b8a09",
   "rulesGitBlobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
   },
   "allowedPaths": [
-    "topics/invariant-subspace-problem/results/R150-appendix-unit211-W-b0-entire-general-mu-pole-exclusion-and-1009-integrality.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-unit211-W-b0-general-mu-pole-z-r-complete-original-fields-8542-execution.json",
-    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-W-entire-general-mu-pole-exclusion-2380-8542.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-W-entire-general-mu-pole-exclusion-2380-8542.md",
+    "topics/invariant-subspace-problem/results/R150-appendix-unit211-Phi-zero-corrected-beta-zero-new-mean-pair-finite-weight-support-and-length-22260.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-unit211-Phi-zero-corrected-beta-zero-new-mean-pair-twelve-columns-two-lambda-projections-8542-execution-summary.json",
+    "topics/invariant-subspace-problem/notes/2026-11-29-unit211-Phi-zero-corrected-beta-zero-new-mean-pair-twelve-columns-two-lambda-projections-8542-input.md",
     "topics/invariant-subspace-problem/HANDOFF.md",
     "topics/invariant-subspace-problem/open.md",
     "topics/invariant-subspace-problem/results.md",
     "topics/invariant-subspace-problem/log.md",
-    "topics/invariant-subspace-problem/notes/2026-11-27-root-terminal-publication-8542.py",
-    ".github/workflows/invariant-subspace-8542-root-terminal-publication.yml",
+    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-Phi-beta-zero-finite-support-2495-8542.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-Phi-beta-zero-finite-support-2495-8542.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-topic-metadata-size-2333-8542.json",
     "topics/invariant-subspace-problem/notes/2026-11-27-root-terminal-publication-request-8542.json"
   ],
   "dispatchWorkflows": []

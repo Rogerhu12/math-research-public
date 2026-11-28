@@ -1,0 +1,365 @@
+{
+  "documentType": "actual-execution-summary-after-local-environment-loss",
+  "session": "Astra-ISP-8542378f-20261127",
+  "subject": "corrected Phi second NV head, entire beta=0, new mean-pair twelve columns and two fixed lambda projections",
+  "scope": {
+    "originalPhysicalChart": "correct Phi=0, D nonzero, second complete NV head, beta=b_N=0",
+    "sourceInvocations": 1,
+    "thisDocumentIsOriginalFullReceipt": false,
+    "thisDocumentContainsAllOriginalFields": false,
+    "thisDocumentContainsCoefficientPayload": false,
+    "noMathematicalReexecution": true,
+    "basis": "All eight actual mathematical JSON records and the complete original receipt metadata were personally read before the environment became unavailable; this document records the retained exact fields and stage summaries.",
+    "restorationStatus": "The original full local receipt and raw stdout are not presently recoverable from the unavailable execution environment. They were not saved as a known Git blob by this agent. This is a summary, not a recreation of their full contents."
+  },
+  "source": {
+    "blob": "6fe68191c21edcebaabb13404d90aa7dd9f7ae7e",
+    "bytes": 16421,
+    "sha256": "cc11c06844ee5ebfab5d27202be14e0782d02bd9f12d43abf088645fcf6eb5c7",
+    "commit": "e364db3dfe5935f3509168e05f08ae2305ba134b",
+    "basename": "2026-11-29-unit211-Phi-zero-corrected-beta-zero-new-mean-pair-twelve-columns-two-lambda-projections-8542.py"
+  },
+  "input": {
+    "actuallyCopiedBlob": "195912762df5ff3feffd3ec632c45cd8f5f32176",
+    "actuallyCopiedBytes": 11164,
+    "actuallyCopiedSha256": "55ba56617d184cfb1121bdb5d462f26c111a7487ab4e14f9bc88104bddd65f62",
+    "correctedTextOnlyBlob": "ff2237362313c2efb93edd8a3513d3ece49d4986",
+    "correctedTextOnlyBytes": 11164,
+    "correctedTextOnlySha256": "d22fbee3cab49325e0d5330b54613349280f3727ec64f39b2d369875a2d36a3f",
+    "onlyTextChange": "其余十个原列 -> 完整十二原列",
+    "mathematicalSourceBudgetColumnOrderTargetsChanged": false
+  },
+  "execution": {
+    "type": "local Linux Python, not an Actions mathematical run",
+    "startedAt": "2026-11-28T23:14:13.844750+00:00",
+    "endedAt": "2026-11-28T23:14:29.337617+00:00",
+    "driverSeconds": 15.492724051997357,
+    "lastMathStageSeconds": 15.298515713999222,
+    "maxRssKiB": 65672,
+    "exitCode": 0,
+    "sourceInvocations": 1,
+    "pythonVersion": "3.12.14",
+    "pythonFlintVersion": "0.9.0",
+    "innerSecondsLimit": 120,
+    "innerAddressSpaceBytes": 1073741824,
+    "outerSecondsLimit": 135,
+    "timeout": false,
+    "stderrBytes": 0,
+    "unparsedRecords": [],
+    "mathematicalRecordCount": 8,
+    "rootReadmeBlob": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+    "topicReadmeBlob": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+  },
+  "originalFilesNotCurrentlyRecovered": {
+    "fullReceipt": {
+      "path": "/workspace/scratch/8542378f2b73/staging/2026-11-29-unit211-Phi-zero-corrected-beta-zero-new-mean-pair-twelve-columns-two-lambda-projections-8542-execution.json",
+      "bytes": 72392,
+      "sha256": "2847e664c7823b1134b49c269e8ab12e2cedafbbe5ca0225037013fbb208694d"
+    },
+    "rawStdout": {
+      "path": "/workspace/scratch/8542378f2b73/beta-zero-new-mean-pair-first-stdout.jsonl",
+      "bytes": 34679,
+      "sha256": "8853fbf9f25af17a819661effe6fed295eeecad379c11517eddc43cb8def8b9a",
+      "mathematicalJsonRecordCount": 8
+    }
+  },
+  "stageSummaries": [
+    {
+      "index": 0,
+      "stage": "new_beta_zero_natural_original_representatives",
+      "seconds": 0.8238911659973382,
+      "originalLabels": [
+        "E2",
+        "true_E1",
+        "complete_N1",
+        "E3",
+        "complete_NV",
+        "EBe",
+        "EBo"
+      ],
+      "aDefinition": "-E2",
+      "bDefinition": "-(N1-2(u-1)E1)",
+      "aLambdaDegree": 2,
+      "bLambdaDegree": 2,
+      "aAndBIndependentOfT": true,
+      "monicTQuadratic": "E1/aE=t^2-c2*t-c0",
+      "monicTVerified": true,
+      "aNumeratorSha256": "013a8e45212946930c70b42427b5f761cf85f539b9e027920aba8ccf7edb46ce",
+      "bNumeratorProfile": {
+        "uDegree": 13,
+        "QDegree": 6,
+        "lambdaDegree": 2,
+        "totalDegree": 14,
+        "terms": 162,
+        "sha256": "5af34825dcff03adcab419018d768ace50438259fc7c7f12bb26d82c12fd4de7"
+      },
+      "monicTNumeratorProfile": {
+        "uDegree": 14,
+        "QDegree": 8,
+        "lambdaDegree": 2,
+        "tDegree": 2,
+        "totalDegree": 16,
+        "terms": 418,
+        "sha256": "06aec10f4a45ea49ecc0ad6204b62a91680335af202783f8d9c39d4cbc6ee4ed"
+      }
+    },
+    {
+      "index": 1,
+      "stage": "new_free_two_generator_twelve_column_exact_original_presentation",
+      "seconds": 1.112010711000039,
+      "seedLabels": [
+        "a",
+        "b",
+        "E3",
+        "complete_NV",
+        "EBe",
+        "EBo"
+      ],
+      "seedCoordinateLambdaDegrees": [
+        [
+          2,
+          -1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "originalColumns": 12,
+      "coordinateReturns": 24,
+      "monicDivisions": 6,
+      "reverseOriginalReturns": 7,
+      "fullHeadZeroFibersRetained": true
+    },
+    {
+      "index": 2,
+      "stage": "two_new_mean_pair_scalars_before_fixed_lambda_projections",
+      "seconds": 1.2056791399991198,
+      "crossNumerator": {
+        "uDegree": 18,
+        "QDegree": 8,
+        "lambdaDegree": 3,
+        "totalDegree": 19,
+        "terms": 365,
+        "sha256": "62206a2e23b719d84aab79bcd5da20f96e26602efbe5f38f8fbccb824ab8f652"
+      },
+      "meanBNormNumerator": {
+        "uDegree": 34,
+        "QDegree": 17,
+        "lambdaDegree": 4,
+        "totalDegree": 37,
+        "terms": 1754,
+        "sha256": "ddbdc83a41dee2b0370483d325b27d9c09bf70715918e36c182a8a3ede01b99c"
+      },
+      "crossNonzeroOriginalTags": [
+        "true_E1",
+        "EBe",
+        "EBo"
+      ],
+      "normNonzeroOriginalTags": [
+        "true_E1",
+        "EBe"
+      ],
+      "bothOrdinaryOriginalIdentitiesReturned": true
+    },
+    {
+      "index": 3,
+      "summaryLabel": "first fixed five-by-five adjugate",
+      "seconds": 1.9564379549992736,
+      "fixedLambdaCapacities": [
+        2,
+        3
+      ],
+      "actualLambdaDegrees": [
+        2,
+        3
+      ],
+      "determinantProfile": {
+        "uDegree": 84,
+        "QDegree": 42,
+        "totalDegree": 87,
+        "terms": 1923,
+        "sha256": "a9131f26c09ff24213f6381306a92f520257a96ce42b0e92c085a7ec0f036065"
+      },
+      "sourceMultiplierLambdaDegrees": [
+        2,
+        1
+      ],
+      "adjugateCoordinateReturns": 5,
+      "bareissDivisions": 70,
+      "bareissProducts": 140
+    },
+    {
+      "index": 4,
+      "summaryLabel": "first complete seven-original terminal cancellation and support",
+      "seconds": 4.359669292000035,
+      "terminalDenominator": {
+        "uDegree": 0,
+        "QDegree": 2,
+        "totalDegree": 2,
+        "terms": 3,
+        "sha256": "09e1bf60ee4068992d0a359a8846c49ab86fe865370b6b7f9e03ddeb3617ef12"
+      },
+      "allSevenCommonFactor": {
+        "uDegree": 15,
+        "QDegree": 6,
+        "totalDegree": 15,
+        "terms": 70,
+        "sha256": "7523e61b55211b12152ef3488803f44b31d5c8f95d83febca6be6f1d24df4afe"
+      },
+      "oldPaidRemoved": {
+        "uDegree": 17,
+        "QDegree": 11,
+        "totalDegree": 21,
+        "terms": 124,
+        "sha256": "999f4f1b691c882f5106b481081b5d1b34c6b649fc36323d251733a830618b9a"
+      },
+      "finalSupport": {
+        "uDegree": 52,
+        "QDegree": 27,
+        "totalDegree": 53,
+        "terms": 780,
+        "sha256": "43ef649e535227d40899782e19e3fd081678816037867ba4d97b2e5e7ed7a161"
+      },
+      "finalNonzeroOriginalMultipliers": [
+        "E2",
+        "true_E1",
+        "EBe",
+        "EBo"
+      ],
+      "finalNonzeroMultiplierLambdaDegree": 2,
+      "finalMultiplierTDegree": 0,
+      "allFinalDenominatorsOldPaid": true,
+      "completeOriginalReturn": true
+    },
+    {
+      "index": 5,
+      "summaryLabel": "second fixed six-by-six adjugate",
+      "seconds": 7.391085310999188,
+      "fixedLambdaCapacities": [
+        2,
+        4
+      ],
+      "actualLambdaDegrees": [
+        2,
+        4
+      ],
+      "determinantProfile": {
+        "uDegree": 116,
+        "QDegree": 58,
+        "totalDegree": 119,
+        "terms": 3808,
+        "sha256": "1d69ea0702275754a63ccb3b3d6445e9ee9bf6eaa830d39d0aba6ca1fb059ecc"
+      },
+      "sourceMultiplierLambdaDegrees": [
+        3,
+        1
+      ],
+      "cumulativeAdjugateCoordinateReturns": 11,
+      "cumulativeBareissDivisions": 250,
+      "cumulativeBareissProducts": 500
+    },
+    {
+      "index": 6,
+      "summaryLabel": "second complete seven-original terminal cancellation and support",
+      "seconds": 15.253511443999741,
+      "terminalDenominator": {
+        "uDegree": 0,
+        "QDegree": 3,
+        "totalDegree": 3,
+        "terms": 4,
+        "sha256": "a4767974d368b0bbea016a0f5c467ed6e048292c365143a6f653f2132d0dc505"
+      },
+      "allSevenCommonFactor": {
+        "uDegree": 29,
+        "QDegree": 11,
+        "totalDegree": 29,
+        "terms": 228,
+        "sha256": "879946c04e921e340a2a560cf7fda6b8a970e81693311841f9517e2580488a88"
+      },
+      "oldPaidRemoved": {
+        "uDegree": 19,
+        "QDegree": 13,
+        "totalDegree": 23,
+        "terms": 170,
+        "sha256": "58be3c12f0e139b12984bcd82337aee7f555b7114578e335579774717150749a"
+      },
+      "finalSupport": {
+        "uDegree": 68,
+        "QDegree": 37,
+        "totalDegree": 70,
+        "terms": 1424,
+        "sha256": "10bf0fc1ad269b7723467c3f256edc38a56f66de87c5273a57ac74d95334ff45"
+      },
+      "finalNonzeroOriginalMultipliers": [
+        "true_E1",
+        "complete_N1",
+        "EBe"
+      ],
+      "E1AndEBeMultiplierDegrees": {
+        "lambda": 3,
+        "t": 1
+      },
+      "N1MultiplierDegrees": {
+        "lambda": 3,
+        "t": 0
+      },
+      "allFinalDenominatorsOldPaid": true,
+      "completeOriginalReturn": true
+    },
+    {
+      "index": 7,
+      "summaryLabel": "new two-support QQ gcd and completion",
+      "seconds": 15.298515713999222,
+      "bothNonzero": true,
+      "gcdIsConstant": true,
+      "gcdValue": "1",
+      "bothGcdQuotientProductsReturned": true,
+      "newFiniteWeightClaim": true,
+      "wholeBetaZeroExcluded": false,
+      "statistics": {
+        "adjugateCoordinates": 11,
+        "bareissDivisions": 250,
+        "bareissProducts": 500,
+        "exactPolynomialProducts": 7968,
+        "finalCommonProducts": 16,
+        "finalDenominatorProducts": 14,
+        "finalPaidProducts": 16,
+        "lambdaPolynomialReturns": 2,
+        "naturalBetaZeroReturns": 3,
+        "newMeanPairOriginalReturns": 2,
+        "paidDenominatorChecks": 35,
+        "reverseSevenReturns": 7,
+        "seedDivisionReturns": 6,
+        "sevenOriginalReturns": 8,
+        "twelveColumnCoordinates": 24,
+        "twelveOriginalColumns": 12
+      }
+    }
+  ],
+  "mathematicalConsequences": {
+    "fromActualIdentities": "Both new pure-weight polynomials lie in the seven-original ideal over the already paid coefficient ring.",
+    "weightIntersectionLengthBound": 3710,
+    "additionalPaperArgument": "Existing original moment/NV four-head unit gives three lambda generators on beta=0; current monic t^2 then gives six generators. The actual pure-weight identities descend the module to the Artin weight quotient.",
+    "sevenOriginalAlgebraLengthBound": 22260,
+    "rhoAndU0NotCounted": true,
+    "unresolvedAllCommonWeightFibersRetained": true,
+    "noWholeBranchExclusion": true
+  }
+}

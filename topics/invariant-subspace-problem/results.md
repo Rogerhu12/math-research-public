@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R150/Phi：整个β0支的有限权支持与七原长度22260](results/R150-appendix-unit211-Phi-zero-corrected-beta-zero-new-mean-pair-finite-weight-support-and-length-22260.md)：唯一15.493秒完整十二列及两固定λ投影全回七原式；总53/70互素权式给Artin长3710，六生成满射给22260且含权幂零。全共同纤维保留，非排空；失联回执以明确阶段摘要保存。
+
 - [R267：原字符双向交换单位费用与增长相位根列完整排除](results/R267-appendix-dyadic-character-commuting-unit-cost-and-growing-phase-root-column-divergence.md)：明确低频primitive有深度无关费用，关闭真实翻一项平方族；最后一列/三叶给更宽可付深度，仍保非共轭来源。
 
 - [R150/W：整个t正阶的原均值和jet排除](results/R150-appendix-unit211-W-b0-entire-t-positive-exclusion-and-original-t-1009-unit.md)：新中心化两二次原组合等于u²，保全部原头零；不用µ单位、模物理秩或旧t0投影，支付原t的1009单位。
