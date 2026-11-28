@@ -166,3 +166,7 @@
 ## R802：宽凹端口的整个两turn传递与宏观闭guide
 
 [完整证明](R802-broad-concave-ports-two-turn-propagation-and-finite-closed-guide.md)。新宽凹固定g的初始整reach≥.1515、D<4.97；宏观闭guide嵌入、两整帽/唇准确、握≥1.4、held>1.08与非零商距明证。任意固定ε的真实单侧Cauchy解贯穿quarter/中央/另一quarter，但无ε→0统一相幅。指定双帽使中央m=0不可能，真实混合项积分下界保留；两真roll的完整g及宏观全厚仍欠。
+
+## R806：完整预弯腰的准确spindle传递与真实握持材料弦障碍
+
+[完整证明](R806-spindle-through-the-entire-prebent-waist-and-a-right-grip-chord.md)。同R800左数据在Λ−1≤exp(−10^12)贯穿完整1.4预弯腰，实际整周期第二形式、世界位置/frame与小幅法球.098明确。宏观π/2指定右腰出射点到固定握点的弦>.700，实际flare材料路径<.684，故保这些端点的任何完成都有Gram>.045。此只排该解析全腰迹，不排Run62已释放的全域优化场；完整右盘的Cartesian六迹边界条件给出。
