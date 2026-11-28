@@ -1,43 +1,35 @@
 {
   "schema": 1,
   "session": "Astra-serre-24b8836b-20261126",
-  "source_branch": "serre-astra24-publish-hahn-next-pole-20261128",
-  "request_id": "r1194-915-original-right-factor-output-next-pole-20261128",
-  "message": "serre: prove the actual right-factor output first pole and record the bounded WZ receipt",
-  "last_read_rules_commit": "e51dcb13cd094cfdd67bc764558c66108105673c",
+  "source_branch": "serre-astra24-publish-pure-cotangent-20261128",
+  "request_id": "r1217-actual-pure-quotient-cotangent-20261128",
+  "message": "serre: prove actual pure quotient cotangent divisibility in the full small PD window",
+  "last_read_rules_commit": "7ad512cb88d5d49bf4bc5e8571d67cc4c9d8e698",
   "rules_git_blobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/serre-uniformity/README.md": "6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7"
   },
-  "previous_request_git_blob": "1b4e89e5690861d056b2e27c9733ee02237fd6c9",
+  "previous_request_git_blob": "e1b0396a138d0a9c05d4e1e5b108347d62829195",
   "files": [
     {
-      "path": "topics/serre-uniformity/results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md",
-      "previous_git_blob": "7a4d6d991d21fbdc2f33ee612d4e6486c574af05"
-    },
-    {
-      "path": "topics/serre-uniformity/notes/2026-11-28-original-hahn-double-wz-bounded-attempt-receipt.md",
-      "previous_git_blob": null
-    },
-    {
-      "path": "topics/serre-uniformity/handoff-archive-2026-11-28-before-hahn-next-pole.md",
+      "path": "topics/serre-uniformity/results/R1217-original-pure-quotient-cotangent-divisibility.md",
       "previous_git_blob": null
     },
     {
       "path": "topics/serre-uniformity/HANDOFF.md",
-      "previous_git_blob": "c3fb9870c3c4e81e171c64be15f64135682a3d61"
+      "previous_git_blob": "97eaedeb0d4ab9edcbc4cd4a4d28a617de2de2ae"
     },
     {
       "path": "topics/serre-uniformity/open.md",
-      "previous_git_blob": "bee1fb54fb883b7dd6c2f9bcb18011c0ce751d14"
+      "previous_git_blob": "6fdc3b816d96875644a3eb9708d12dd4600619e5"
     },
     {
       "path": "topics/serre-uniformity/results.md",
-      "previous_git_blob": "007c7de17ae030b20a007c32ef9497f476807f16"
+      "previous_git_blob": "305c9e82d74ccdd19ad562bd86e63aa982f0e0ef"
     },
     {
       "path": "topics/serre-uniformity/log.md",
-      "previous_git_blob": "87de3b739ad86429d07b4d4a7476e8881560e07e"
+      "previous_git_blob": "5acc68ab490a819524a70a0185884ad10f045749"
     }
   ]
 }

@@ -52,6 +52,8 @@ H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Rel
 
 [R1216](results/R1216-original-highest-mixed-first-PD-Hodge-cross-matrix.md)在原整E_m实际BT的S=R/(π²)合法PD上，完整first-Hodge图仅generic H_g↔highPS H_b两块。原绝对Čech h_flat=−πρa/w与−Res给K(L,T)=2mΣτ_sL_sT(s)/(r_sA′_s)=m²ΣS(s)T(s)/(r_sA′_s²)，全SS评价使K完美；反向恰转置。全部图为[[0,K,0],[Kᵗ,0,0],[0,0,0]]，核恰centre db/u；自然相反deck和旧块分别n+1,n,n。原mixed BT不是模π²常数；不据此将q延成整BT或认ambient饱和为actual纯Lie。
 
+[R1217](results/R1217-original-pure-quotient-cotangent-divisibility.md)同一实际纯商crys仅±a，合法R/(π^(2m))的Fil真常值。首图核db/u权a−1迫f_k*Fil=0，同一常数晶体给f*ω⊂π^(2m)Λ；实基再给+a拉回∈p qΓ±、−a∈π^(2m)qΓ±。尚非等式或任意同源格权/whole-MW单位。
+
 ## 其它入口与禁止重做
 
 [R1125](results/R1125-original-full47-rational-point-classification.md)完整47Q恰八CM，全部4513 whole盘/高度/全维来源和q²审计已成；41/47、SS59/71/83及旧jet窗口不重跑。O3–6全部精确入口沿open/逐字前态。O5 R907 artifacts真404，不据摘要重造；O6仍须导子无关q<p²/4、ε_q=−1、a_q非零。同h仍保原σ/cY、η_h、d/N、nonp/Poincaré/splitting，模p单位不替全目标。主标准未达，继续。
