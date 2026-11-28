@@ -1,0 +1,30 @@
+{
+  "sourceCommit": "a9d63f00c6155b3f18546f00dae17faaf3753e58",
+  "pulls": [
+    {
+      "format": "isp-8542-actual-actions-pull-v1",
+      "remoteCommit": "211b57ae03fbafc441bb14ef3165303862b2b91d",
+      "beforeCommit": "c130ee8ed6ba246250d16a412787a463cab54fed",
+      "utc": "2026-11-28 20:23:59 UTC",
+      "actualPullRebaseSucceeded": true,
+      "rulesUnchanged": true,
+      "rulesGitBlobs": {
+        "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+        "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+      },
+      "executionEnvironment": "GitHubActions",
+      "runId": "46186165825",
+      "runAttempt": "1",
+      "workflowURL": "https://github.com/Rogerhu12/math-research-public/actions/runs/46186165825"
+    }
+  ],
+  "privateCoordinationPull": {
+    "actualPullRebaseSucceeded": true,
+    "baselineCommit": "2904c82e909a56412f3e401c0c19139e6bd46a36",
+    "remoteCommit": "cf27ec8b620e806037282d795b1491f590e4c4a8",
+    "utc": "2026-11-28 20:23:58 UTC",
+    "rootRulesGitBlob": "1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a",
+    "rootRulesUnchanged": true,
+    "queueSessionStateVerified": true
+  }
+}
