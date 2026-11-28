@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原最高 CM 线的准确角色与真实商拉回因子（已证明，R1212 §8）**：[R1212 §8](results/R1212-original-arithmetic-quadratic-twist-and-highest-Frobenius.md)按R575实际+κ4家族，最高Vm的CM标签仅k=m，固定系数嵌入上一条正deck线。原完整BT给余切权−a；正确扭向固定h₄⁺满足全q级数g_m⁺≡Θ_q^(m−1)h₄⁺ modp，含全部坏指标。真实CM商f的最高余切拉回在R1215饱和基上generic系数∈π^(2m)W、centre系数∈π^pW，故π^(−2m)f*ω_CM∈qΓ+。不宣这些系数unit，不把CM线认作S+或A，也不将Fourier同余代实际中心比较。
+
 - **原最高纯尖点的准确环境 Hodge 饱和格（已证明，R1215）**：[R1215](results/R1215-original-highest-cuspidal-ambient-Hodge-saturation.md)取actual正Ω_A首centre=A，全部generic值/centre零层/CM零层/有理链均零，故Ω_A∈πΛ；Ω_A/π完整special恰db/u，惯性a−1。其余n个generic底与它独立，饱和约化+Nakayama给Lsat,+=ΣRΩ_j⊕RΩ_A/π、Lsat,+/(RqΓ+)=R/(π)，角色a(n份)、a−1(1份)；负RqΓ−已饱和。这里只是原ambient Hodge交及代数对偶，不把它称实际Néron Lie/BT，不由generic Gram完美推pure限制完美。
 
 - **原正 PS 返回的完整中心与实际纯尖点整基（已证明，R1214）**：[R1214](results/R1214-original-positive-PS-return-and-pure-centre-isomorphism.md)同原正PS T∈k[B]≤n的实际Ω_T=π⁻ᵖUΨ_T，其完整S_T=−3γ²𝒟T。原CM第二normal 2p−1的完整Sym^(5p−3)det^(m−1)角像恰2维；从R1203真矩阵经Θ²运输，所有低极线确被U杀。good相位τ_CM²A_tail=−12γ²在b1付原A系数。D的单位三角给qΓ+/p≅b k[B]≤n和实际整基；全CM轮廓核S+=b(B−1)^n有真实pure lift，完整V⁺(S+)=−8·2^mν/A1²为unit。仍未给该线CM/nonCM身份、实际Néron Lie/BT或whole-MW本原法向；generic底只有n维。

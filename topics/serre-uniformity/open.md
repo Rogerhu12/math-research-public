@@ -130,6 +130,8 @@ R1007 三挠 Picard/自伴性迫原对应高度在ℓ²，R1008 全有理 End �
 
 [R1215](results/R1215-original-highest-cuspidal-ambient-Hodge-saturation.md)取actual正Ω_A首centre=A，全部generic值/centre零层/CM零层/有理链均零，故Ω_A∈πΛ；Ω_A/π完整special恰db/u，惯性a−1。其余n个generic底与它独立，饱和约化+Nakayama给Lsat,+=ΣRΩ_j⊕RΩ_A/π、Lsat,+/(RqΓ+)=R/(π)，角色a(n份)、a−1(1份)；负RqΓ−已饱和。这里只是原ambient Hodge交及代数对偶，不把它称实际Néron Lie/BT，不由generic Gram完美推pure限制完美。
 
+[R1212 §8](results/R1212-original-arithmetic-quadratic-twist-and-highest-Frobenius.md)按R575实际+κ4家族，最高Vm的CM标签仅k=m，固定系数嵌入上一条正deck线。原完整BT给余切权−a；正确扭向固定h₄⁺满足全q级数g_m⁺≡Θ_q^(m−1)h₄⁺ modp，含全部坏指标。真实CM商f的最高余切拉回在R1215饱和基上generic系数∈π^(2m)W、centre系数∈π^pW，故π^(−2m)f*ω_CM∈qΓ+。不宣这些系数unit，不把CM线认作S+或A，也不将Fourier同余代实际中心比较。
+
 ## O5：原固定 Y 的有效断点
 
 R805–930 固定源/全jets/两图/Norm/trace/锚/运行 pins 见[逐字前态](open-archive-2026-11-28-before-exact-Lame-conjugation.md)沿链，不重算。R907原四artifact真404，producer_inputs_pending；不能据摘要重造数组。五目标128→672、E2176九NormΦ/两端格仍需原 producer。未付 real Rcal I_Z³、YP/FM128/634、508主部rank507、P1 c/a、原σ/cY、活跃eη、d/N、nonp/Poincaré/splitting。R870的16ni/1959位d*须合法好约化非零；YL1=0非rank0、UE=dY+2period、End⁰G=F、torus≥g+1、μ3qφ*=0均不删Y。

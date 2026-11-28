@@ -832,3 +832,10 @@
 - 原特殊惯性a(n份)、a−1(1份)与最高W角色格不同；这付环境交及其代数对偶的准确Smith因子，未将其当实际Néron Lie、完整BT或CM特征零身份。global原证/root全文核所有尾/中心/链、格秩和饱和证明，纯纸面，无程序。H压缩前逐字归档before-pure-Hodge-saturation。
 - R1214已真实推32b1ff022eb2bb0b19c8d95bcad41e73df11fc71，20:16:52UTC真实pull读7b10990ac1b692eb5e45c9890e585c79081a45b1，两README diff空；原正返回及全部CM轮廓末审PASS已随文登记。
 - 本push规则：本地真实pull至 d40cb3c80a104ffa5cad7a543dfad76a8b4d9634（2026-11-28T20:20:59Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126
+
+- R1212 §8：亲回读R575实际+κ4 cocycle/正CM嵌入及R390完整BT局部结论后，原最高Vm只有k=m符合5mod6，CM正deck在固定p系数槽一维。κ4两向在p平凡但全局不能互换；实际h₄⁺逐理想指数1+(p−1)m=(p+1)(m−1)+3给g_m⁺≡Θ_q^(m−1)h₄⁺，2/3坏Euler及p缺项全保。
+- 原CM BT余切权为−a。对实际商f的最高余切拉回，使用R1215真饱和基及σ的准确系数角色，generic系数为π^(2m)W、centre为π^pW，直接给π^(−2m)f*ω_CM∈qΓ+；未借R1190 Lie inclusion作错误对偶上界，不宣共同p因子消失、S_CM=S+或A、Fourier常数是中心单位。root原证/o2独核标签/扭向/指数及全q输入，global实读8.4独核实际商/BT槽/饱和交和因子PASS。旧R1212前缀逐字保留，无数学程序。
+- R1215已真实推47c56a3db608f6e21460f244fdf12af2da4fd4c1，20:20:59UTC pull/read d40cb3c80a104ffa5cad7a543dfad76a8b4d9634，两README diff空。H压缩前逐字归档before-actual-highest-CM；O1完整shift公式及旧来源仍在原文/open。原双WZ run46182457620在20:24:25仍exact运行，未重跑。
+- 本push规则：本地真实pull至 de7b778a48a4ce2d545ae596672050f0e6c57615（2026-11-28T20:28:32Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

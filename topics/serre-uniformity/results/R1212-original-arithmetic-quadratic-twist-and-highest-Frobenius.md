@@ -319,3 +319,130 @@ $$
 全文为代数几何来源与纸面计算；没有数学程序执行，没有重跑已登记窗口。Serre 主目标仍 OPEN。
 
 root独立逐节纸核：两平方类来源、真实Hecke pull–trace、Galois下降、N角Schur论证、direct Čech号以及R1036/R1200的原Fp下降与canonical相位均核准；没有增加实际纯Lie格比较。
+
+
+## 8. 原最高 CM 线的准确角色、完整 Fourier 输入与真实拉回因子
+
+本节沿 R575 更正后的实际家族，补足最高型中的 CM 算术标签。它不识别 R1214 的轮廓核 $S_+$ 为 CM 线；所证明的是实际 CM 线确切只有一条、它在良模型余切上的角色，以及它拉回到 R1215 环境饱和格时必须保留的因子。
+
+### 8.1 必须使用正向 $\kappa_4$ 的实际家族
+
+固定 R575 的正无穷型嵌入
+$$
+K_0=\mathbf Q(\sqrt{-3}),\qquad
+\theta_k(\alpha)=[\bar\alpha]^{(p-1)k},\qquad k\pmod{p+1}.
+$$
+原条件是 $k\equiv5\pmod6$。实际原曲线的 CM 家族是
+$$
+g_k^+=f_{\Psi_{\theta_k}\kappa_4},\qquad
+\Psi_{\theta_k}((\alpha))
+=\alpha\epsilon_3(\alpha)\theta_k(\alpha).
+\tag{1212.CM1}
+$$
+这里的 $+\kappa_4$ 由 R575.21–24 的同一个代数 cocycle 和正 CM 嵌入确定；不能将 R390 更正前正文的 $\kappa_4^{-1}$ 原样搬入。R390 的局部 $p$ 型和完整 BT 结论仍适用，因为两种三次角色在这里的 $p$ 处都平凡：$p\equiv2\pmod3$，故 $x\mapsto x^3$ 在 $\mathbf F_p^\times$ 双射，$x^3=4$ 的简单根由 Hensel 提升到 $\mathbf Q_p$。
+
+原全部 CM 新部的域由 R1010 §3 确定为 $K_0$，二处未分歧、三处导子二的 canonical 来源正是上述 $\Psi_{\theta_k}$；再作同一个 $\kappa_4$ 下降。$K_0$ 的类数为一，三处的 $\epsilon_3$ 已固定，所以给定 $\theta_k$ 后没有另一个未分歧理想类角色的自由度。
+
+在原 $p$ 型中，$V_m$ 对应的局部标签是 $k=m$ 或 $-m$。因
+$$
+m=6g-1\equiv5\pmod6,
+\qquad -m\equiv m+2=6g+1\equiv1\pmod6
+\quad(\bmod p+1),
+$$
+只留下 $k=m$。其实际出现性不是仅从一个有限类型猜出：R575 §§1–3 的 theta 形式在原 full-six 标准平面给唯一 $H_6$ 不变线，$m$ 为允许的奇数又给真实 $V_m^N$ 一维。故在一个已固定的 $p$ 进系数嵌入上，
+$$
+\boxed{\quad
+\text{原最高纯尖点的新 CM Hodge 部分恰一维，标签为 }k=m.
+\quad}
+\tag{1212.CM2}
+$$
+自然 deck 是 R575 已纠正的 $\zeta$。此处“恰一维”按原最高 $p$ 型槽读取，不把不同系数嵌入或全部 CM 型合并计为一维。
+
+### 8.2 同一实际家族的完整 Fourier 同余
+
+定义固定的正确扭向权四 CM 形式
+$$
+\Phi_4^+((\alpha))=\alpha^3\epsilon_3(\alpha)\kappa_4((\alpha)),
+\qquad h_4^+=f_{\Phi_4^+}.
+$$
+R390 §5 的导子证明对 $\kappa_4$ 和 $\kappa_4^{-1}$ 相同：两者在 $1+\sqrt{-3}\mathcal O_3$ 都是非平凡三次角色，不能被二次 $\epsilon_3$ 消去。因此 $h_4^+$ 的准确层仍为 $108$，权四，平凡 nebentypus，系数为有理整数；这与把扭向漏掉是两回事。
+
+令 $\Theta_q=q\,d/dq$，仅表示形式 Fourier 算子。对素于 $6p$ 的理想 $\mathfrak a=(\alpha)$，记 $d=N\mathfrak a$。在固定 $p$ 位有 $\bar\alpha=\alpha^p$，而整数指数恒等式为
+$$
+1+(p-1)m=(p+1)(m-1)+3.
+$$
+于是逐理想有
+$$
+\alpha\theta_m(\alpha)
+\equiv d^{m-1}\alpha^3\pmod p.
+$$
+乘同一个 $\epsilon_3\kappa_4$ 再按范数求和，得所有 $p\nmid d$ 的 Fourier 系数同余。二、三两处两边的准确 Euler 因子都是 $1$；$p$ 处 $g_m^+$ 分歧，所以含 $p$ 的指标全部为零，而 $m-1>0$ 使 $\Theta_q^{m-1}$ 在这些指标上模 $p$ 为零。因此有完整级数等式
+$$
+\boxed{\quad
+g_m^+\equiv\Theta_q^{m-1}h_4^+\pmod p.
+\quad}
+\tag{1212.CM3}
+$$
+它包括所有坏指标，不只比较好素数特征值；没有把一个固定 tame 截面直接认成原 $p$ 水平的中心微分。
+
+### 8.3 完整 CM BT 给 $-a$ 余切角色
+
+R390 §§2–4 的完整局部证明给：标签 $k$ 的实际 CM 因子在任意同源代表中，其良模型一维余切角色为
+$\xi^{-(p-1)k}$，其中原 $\varpi^{p^2-1}=p$、$\sigma(\varpi)=\xi\varpi$。该结论使用原实际参考 BT 群、互不相撞的残余惯性、稳定 Tate 格及完整 BT 全忠实性，不是从一个有理表示擅自读整 Hodge 格。R575 的更正只改变此处平凡的三次局部角色，不改变该局部论证。
+
+与本文的 $\pi_0$ 取 $\varpi^2=\pi_0$，于是 $\xi_0=\xi^2$ 为原 $e_0$ 次根。坐标权精确换算为 $-mk$。在 (1212.CM2) 的最高槽，实际不变微分可以由单位平均取为精确本征生成元 $\omega_{\mathrm{CM}}$，满足
+$$
+\boxed{\quad
+\sigma^*\omega_{\mathrm{CM}}
+=\xi_0^{-a}\omega_{\mathrm{CM}},\qquad
+\delta^*\omega_{\mathrm{CM}}=\zeta\omega_{\mathrm{CM}},
+\qquad a=m^2.
+\quad}
+\tag{1212.CM4}
+$$
+这是坐标环/余切的原作用；不能因为 transported Tate 有限角色取相反号而将这里改成 $+a$。
+
+可以先取原全部 CM 的实际阿贝尔商 $f:J\twoheadrightarrow B_{\mathrm{CM}}$，然后使用 R390 的整 CM 型幂等元在其完整 BT/余切中取最高一维槽。这个操作给 (1212.CM4) 的实际微分，不需要假设 $e_{V_m}$ 已在整个 $J$ 的 BT 上整。
+
+### 8.4 拉回到原环境格的准确因子
+
+取上一段的同一个实际商和微分，令
+$$
+\eta=f^*\omega_{\mathrm{CM}}\in\Lambda.
+$$
+在良约化底上这是实际态射的不变微分拉回，故整；泛纤维满射使它非零。按 (1212.CM2)，其有理 Hodge 线属于同一个最高纯尖点正 deck 空间，因而 $\eta\in L_{\mathrm{sat},+}$。
+
+使用 R1215 的真实饱和基
+$$
+L_{\mathrm{sat},+}
+=\bigoplus_{j=1}^nR\Omega_j\ \oplus\ R\widetilde\Omega_A,
+\qquad \widetilde\Omega_A=\Omega_A/\pi_0.
+$$
+这些基的惯性权分别是 $a$ 与 $a-1$。写
+$\eta=\sum_jc_j\Omega_j+c_A\widetilde\Omega_A$。
+由 (1212.CM4) 逐基比较系数角色，
+$$
+\sigma(c_j)=\xi_0^{-2a}c_j=\xi_0^{2m}c_j,
+\qquad
+\sigma(c_A)=\xi_0^{1-2a}c_A=\xi_0^pc_A,
+$$
+因为 $e_0-2a=2m$、$2m+1=p$。
+在 $R=\bigoplus_{h=0}^{e_0-1}W\pi_0^h$ 中各角色为显示的直和，故准确有
+$$
+c_j\in\pi_0^{2m}W,\qquad c_A\in\pi_0^pW.
+$$
+于是得到真正的整包含与因子分解
+$$
+\boxed{\quad
+f^*\omega_{\mathrm{CM}}
+=\pi_0^{2m}\left(\sum_{j=1}^nd_j\Omega_j+d_A\Omega_A\right),
+\qquad d_j,d_A\in W,
+\quad \pi_0^{-2m}f^*\omega_{\mathrm{CM}}\in q\Gamma_+.
+\quad}
+\tag{1212.CM5}
+$$
+这里没有用 R1190 的 Lie inclusion 上界充作 quotient 微分的上界；只是实际拉回、准确饱和基和同一惯性作用的直接结果。特别地，(1212.CM5) 不声称某个 $d_j$ 或 $d_A$ 是单位；它们可以有共同的 $p$ 因子。若全都除去实际共同 $p$ 幂，所得原 CM 线在 $q\Gamma_+$ 中为本原，但其首中心多项式仍须另算。
+
+因此目前可继续使用的是 CM 标签、完整 Fourier 输入、$-a$ 余切角色及实际 $\pi_0^{2m}$ 因子。既不能把 (1214.24) 的 $S_+$ 认作该 CM 线，也不能单由 (1212.CM3) 将 Fourier 的单位首项等同于此处某个 $d_j$ 的单位。
+
+来源：R575 §§1–5 的实际正 CM 嵌入/全部六层来源/正确三次下降；R1010 §3 的全部新 CM 域和局部型；R390 §§1–5 的完整局部 BT、坐标权和 Fourier 逐理想方法（全程使用 R575 后的正确扭向）；R1214–1215 的实际纯返回与环境饱和基。纸面证明，无数学程序或新窗口。root推导，o2独立核实际扭向、标签、指数及全 Fourier 系数；global另独立实读并复核实际商/完整BT槽、环境饱和交、两系数角色及真实拉回因子，PASS。

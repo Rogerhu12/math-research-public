@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：d40cb3c80a104ffa5cad7a543dfad76a8b4d9634**（2026-11-28T20:20:59Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：de7b778a48a4ce2d545ae596672050f0e6c57615**（2026-11-28T20:28:32Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H逐字前态](handoff-archive-2026-11-28-before-pure-Hodge-saturation.md)、[最新open前态](open-archive-2026-11-28-before-principal-CM-auxiliary.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H逐字前态](handoff-archive-2026-11-28-before-actual-highest-CM.md)、[最新open前态](open-archive-2026-11-28-before-principal-CM-auxiliary.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：完整一般p与原实际算术来源
 
@@ -22,9 +22,7 @@ H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Rel
 
 [原Dixon/quadric/Hermitian](results.md)的Padé双缺陷、首余项unit、Jordan/normal=12tr(adjQ A²)、六123映射全部p次补偿、D⁶J=B、第7jet和同T三极norm均已付。指定e/K₄、114余项/b₆非零仍开；R1183全张量不代R1192指定C₄a。旧窗口/phase/端点只消费。
 
-[R1194 §§1–9.11](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)原全Hahn无权范数unit不代真实短谱。actual companion Lw=−v/a、w0=0，双零iff P(1/4)=Q(1/4)=0；Whipple取消参数调和余项不删。原两槽统一为c_na_n/c_nh_n，两Saalschütz矩和有限Cauchy伴随Ag=−4u_N/9−𝒰/2+𝒰/[3(n+4/3)]均付。e0下w(−1/2)=K C_N I(MZ)/(16u_N)，K₄=−3δ²Γ K C_N I(MZ)/(32v₀²u_N)，外因子全unit；I只读deg≤2N，Z真实强迫与M四阶伴随不同。准确余门M(1)=I(MZ)=0，首共振2N+1保留，继续Green/contiguous原余项。
-
-[R1194 §9.12](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)保持同一p=6N+5的literal W_K，全部0≤j≤N准确有W_(N+j)=(-1)^j C_N/(1/2)_j·Σ_(n=0)^N(n+2/3)_j c_n Δ_+^j h_n。先在Q付全Whipple三角；j1唯一unit端项被首p共振边界抵消。一般j由真正balanced Saalschütz伴随付T_j对偶，完整上边有两个p零×至多一p极，模p消；h只读到2N，j=N+1不延。此为原WZ所有shift的Newton矩接口，不代原两jet非同时零。
+[R1194 §§1–9.12](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)原companion Lw=−v/a,w0=0；两零iff P(1/4)=Q(1/4)=0。原全部Whipple/调和/Cauchy伴随及单位外因子已付，余门准确M(1)=I(MZ)=0，首共振2N+1不略。同p=6N+5的全部0≤j≤N有literal W_(N+j)=(-1)^j C_N/(1/2)_j·Σ(n+2/3)_j c_n Δ_+^jh_n；真实balanced Saalschütz与完整Green边界付所有shift，两个p零×至多一p极先合后约化。h至2N，j=N+1不延；不代e/K₄非同时零。全部源/尺度和端点沿open/原文。
 
 [原双WZ请求](notes/2026-11-28-original-hahn-companion-double-wz-method.md)固定原literal-N双和，换s,t后全三角边界已付。仅QQ(N)[s,t]阶1–4exact证书（最大210×246），两独立恒等校验后才审固定小N转录；不扫prime/拟合。3600/90秒预算，外层3570+kill30；pins见request。已推12fab4ff，run46182457620/job141094852232正在exact阶段，尚无数学回执；运行登记d63a2fbb已推。只按实际完整certificate/失败范围消费，不重跑旧窗。
 
@@ -55,6 +53,8 @@ H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Rel
 [R1214](results/R1214-original-positive-PS-return-and-pure-centre-isomorphism.md)actual正PS Ω_T=π⁻ᵖUΨ_T的完整S_T=−3γ²𝒟T，包含A系数。CM第二normal 2p−1的完整Sym^(5p−3)det^(m−1)角恰2维，R1203矩阵经Θ²运输杀全部低极线；原τ_CM²A_tail=−12γ²锁b1。D单位三角给qΓ+/p≅b k[B]≤n与actual整基。全CM轮廓核S+=b(B−1)^n有pure lift，完整V⁺=−8·2^mν/A1²单位；CM/nonCM身份与whole-MW仍未定。
 
 [R1215](results/R1215-original-highest-cuspidal-ambient-Hodge-saturation.md)取actual正Ω_A首centre=A，全部generic值/centre零层/CM零层/有理链均零，故Ω_A∈πΛ；Ω_A/π完整special恰db/u，惯性a−1。其余n个generic底与它独立，饱和约化+Nakayama给Lsat,+=ΣRΩ_j⊕RΩ_A/π、Lsat,+/(RqΓ+)=R/(π)，角色a(n份)、a−1(1份)；负RqΓ−已饱和。这里只是原ambient Hodge交及代数对偶，不把它称实际Néron Lie/BT，不由generic Gram完美推pure限制完美。
+
+[R1212 §8](results/R1212-original-arithmetic-quadratic-twist-and-highest-Frobenius.md)按R575实际+κ4家族，最高Vm的CM标签仅k=m，固定系数嵌入上一条正deck线。原完整BT给余切权−a；正确扭向固定h₄⁺满足全q级数g_m⁺≡Θ_q^(m−1)h₄⁺ modp，含全部坏指标。真实CM商f的最高余切拉回在R1215饱和基上generic系数∈π^(2m)W、centre系数∈π^pW，故π^(−2m)f*ω_CM∈qΓ+。不宣这些系数unit，不把CM线认作S+或A，也不将Fourier同余代实际中心比较。
 
 ## 其它入口与禁止重做
 
