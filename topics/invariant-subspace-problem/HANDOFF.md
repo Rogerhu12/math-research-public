@@ -7,12 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 3fae27fe32d5ab1091bd274f0fa7603785e858c3（2026-11-28 21:54:02 UTC，Actions run46193879159实际pull --rebase成功，两README无差异）。记录：notes/root-terminal-pulls-8542/46193879159-1.json。
-- 私库QUEUE本会话进行中已实际核验；最近真实pull为2026-11-28 21:54:01 UTC/d8b44b7077171b613888f26ec22c2e2af51ea1a3，根README diff无变。公私均部分克隆blob:none。
-- **终端断开：** 2026-11-28 21:08 UTC复探仍不可用；按规矩8/13小文本准备、Actions真实部分克隆/pull/rebase/push，拒推立即循环。22:08再探，旧故障保归档。
-- **终端断开后远端已读：** 542929e89bc4e8d2653d0fb7f0d03654dba4f67c（2026-11-28 21:53:30 UTC）；只读检查不冒称实际pull。
+- **最近实际 pull / 已读规则提交：** cbb211e4b0e9d6004ebc1f6aa4e5890e6b67ac7c（2026-11-28T22:03:35.602543+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- 私库QUEUE本会话进行中已实际核验；最近本地真实pull为2026-11-28T21:58:37.242798+00:00/28e48cab87728490c45de2b5af1728ff1224c00a，根README diff无变。公私均部分克隆blob:none。
+- **终端恢复：** 2026-11-28 21:56 UTC已恢复；本地公私重新blob:none部分克隆并真实pull。旧Actions执行身份全部保留，不重算数学。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-W-entire-general-mu-pole-exclusion-2380-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-Phi-original-JX-affine-2385-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -39,7 +38,7 @@
 - **一般ell=0全闭，全局付ell。** 全三头/1146覆盖及全部余域源保总证归档，不加W/Q边界，不重放。
 - **旧D≠0图T0=0全闭，仅该图付T0。** 完整QQ4原48×35返1/旧源保档；一般头仍2u⁴Q(Q−1)³M²ell·T0(J−Q)，不传h=k。
 - **h=k错链撤回，整Δ0/ellhalf闭。** 权像维数≤1/8184保。新[完整NV–Loww91及Δ余图恢复](results/R150-appendix-unit211-hk-complete-NV-Loww-original-norm-91-and-Delta-open-two-source-quotient.md)abd714唯一8.428479614秒/0，P(72,19,9)/总91原两源返；AΔ[t]/(NV,L)=AΔ/(P)，t唯一、明列单权纤维≤2且约化，U0另计。权共同分量/原空性开。
-- **Phi错链冻，旧真闭支保。** B2∩ell3/2闭，F/G支持、完整共同零面保。bN0真仿射十二列及六生成已付；新606e四同f原H2/aN/H3/HV首次120秒/1GiB待实际日志，完整五原来源与清分母支持必须保。派发前只补旧A0已付J单位；旧7363未执行，未重跑norm/comm。
+- **Phi错链冻，旧真闭支保。** B2∩ell3/2闭，F/G共同零面保。新[原JX身份/λ仿射图](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-bN-zero-original-JX-identity-and-lambda-affine-chart.md)：JX=2Qmλ−δbN/(s ell)，J=−正确A0早已付，bN0给f=u−u/(2ell)+2Qmλ/J，不新倒u/λ；X单位仅限原U0/dZ非零。606e真0.5085秒返C37完整五原支持，C0保，正文待推。
 
 ### rankH3原ess6
 

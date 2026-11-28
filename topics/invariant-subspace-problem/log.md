@@ -103,3 +103,9 @@
 - 新整个一般µpole排空：κ半纸排后完整z,r保P02；2a55固定A/W八阶原64次投影全8域，4旧unit禁、4同r三原普通支持返，无残留。所有取头/分母/原N5及域嵌入范围完整入正文。
 - 唯一run46192982435/job141127788395内0.833044208秒/41276KiB/0，19小记录27913B/SHAf51fb96b8fe3dd9acaa6780a62a59bb8618a0c6b0b540aff0ceaa30ec1e12e54全字节吻合；21:43:07实际pull0ba195943b3d10ff0e7d99bb422c6f7d1000dd40并核README未变。
 - µ整使全部明列归一Gram/值坐标整，结合独立条件P02原五次才付P02单位，无循环；下一为全D零/有限µ原剩余条件及Phi/Haar新输入。独立U0、模秩、普通ISP未完成。
+
+2026-11-29 06:02 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 2380实际main85a9a1c495f398b555b029813cb7ec4102d34cf4，Actions21:54:02 pull3fae27fe32d5ab1091bd274f0fa7603785e858c3；两README无变。µ整/全归一Gram整及P02单位已归档。
+- 终端21:56恢复，原cwd不存在后合法重建；公库blob:none部分clone/pull21:57:54到7fa669494d6bb4574c2dbdd5786ab36ce57d3be6，私库21:58:37到28e48cab87728490c45de2b5af1728ff1224c00a，README无变、QUEUE仍本会话进行中。旧functions缓存清空，全部未推稿已按原blob/SHA恢复，无数学重跑。
+- 新Phi纯原JX身份及λ仿射同构已逐式成；J是旧A0支付，不重复结论，X单位精确限U0/dZ原开条件。源05e3fc/6098B/SHA511a2263。
+- 本地授权发布器只接命令行认证、真实pull核规则/单结论commit/push，拒推立即rebase再推；不执行数学。继续D零单µ首次输入、Phi完整C37及Haar真图闭支，普通ISP未完成。
