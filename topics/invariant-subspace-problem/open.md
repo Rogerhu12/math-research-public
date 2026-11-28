@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-W-entire-D-positive-2395-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Phi-eight-generators-2400-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -129,7 +129,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 [同W首位域与正定来源能量](results/R271-appendix-same-w-first-block-domain-and-positive-schur-source-energy.md)已给Sh∈H iff整个偶块在H，准确费用Γ(u)=sup|〈Ju,JHz〉|²/||Kz||²；原N/Y正则化列的全物理范数不能隐藏该费。W仅付g0∈closure RanK*，续同u的Γ有限性及原1/16输出逆权，不换任意闭包来源。
 
 
-原Haar I/F、closureF=I及同列强桥、全Pθ单平方源关闭、旧等权norm像非稠保快照。B真BAI/M(B)=C′/Ω及加权同Ω平方曲线保。新[全整数逆、整平方曲线与平滑移动费用](results/R267-appendix-all-integer-inverses-holomorphic-square-curve-and-smoothed-moving-cost.md)：Zν=CVν明确有限多项式，任意j取a_N≥j，T^[−j]=C^(a_N−j)∏Vν^pν T_N，真实有界唯一逆且Fréchet整、B范数主像稠。u_r=B(s)T^[−(r+1)](s²)b、v_r=g0T^[−(r+1)](0)b；原误差E=s²C^(2r)H_r，显式A_r付||H_r||，同J配对实际费用|s|²A_r||C^r f||²。原H+经C^r的稠密同奇偶像给强制算子精确m_s,r，r可动但A_r及来源成本不能漏。此篇未证明m趋零；下一已成统一r原图必要桥/实际移根图全界顺次归档，非任意闭根结论。
+原Haar I/F、closureF=I及同列强桥、全Pθ单平方源关闭、旧等权norm像非稠保快照。B真BAI/M(B)=C′/Ω及加权同Ω平方曲线保。新[全整数逆、整平方曲线与平滑移动费用](results/R267-appendix-all-integer-inverses-holomorphic-square-curve-and-smoothed-moving-cost.md)：Zν=CVν明确有限多项式，任意j取a_N≥j，T^[−j]=C^(a_N−j)∏Vν^pν T_N，真实有界唯一逆且Fréchet整、B范数主像稠。u_r=B(s)T^[−(r−1)](s²)b、v_r=g0T^[−(r−1)](0)b；原误差E=s²C^(2r)H_r，显式A_r付||H_r||，同J配对实际费用|s|²A_r||C^r f||²。原H+经C^r的稠密同奇偶像给强制算子精确m_s,r，r可动但A_r及来源成本不能漏。此篇未证明m趋零；下一已成统一r原图必要桥/实际移根图全界顺次归档，非任意闭根结论。
 
 
 [闭平方根的实际gauge分母](results/R12-appendix-regularized-gauge-square-root-actual-flat-denominator.md)已给明确P=RQ与Y，完整C自伴性把PT有界返回PH入原域；奇幂根的R/Q本身也须平坦。继续支付同一未知根的实际GR=RT+Q接口及全C自伴域。R143只有原二阶乘子的该接口，不能把头像反根直接识别为它，也不能把一般平坦源变成分母。
@@ -200,7 +200,7 @@ W旧闭支/≤616824、b0≤23088及U0另3保；µ/完整归一Gram与值坐标�
 
 旧firsthead e6d789直接使用错误Rbar。由此而来的H1关闭/首头单位/三生成/旧P6、C6、H42、C5与完整583等原题推论均撤回；旧矩阵本身的精确运算和失败仍保留，不改执行历史，不向新模型转移单位。等单值compact三列也是直接消费者，其后继原结论同样按来源暂挂。旧独立raw Gram链继续逐项分类，不能按日期一并判定。
 
-正确Phi旧真闭支、B2∩ell3/2闭、五/十生成、F/G支持及共同零曲线保快照。bN0完整仿射/十二列/六生成保。新[原JX身份与λ仿射恢复](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-bN-zero-original-JX-identity-and-lambda-affine-chart.md)：未取bN商时J(f−u+u/(2ell))=2Qmλ−δbN/(s ell)；当前物理D非零图的J=−正确A0已全闭，不重登记单位。A_J上bN0与λ同点单位仿射，(X)=(λ)但不自动删λ0；完整V迹dZ=U0λ明确付原U0,dZ非零图的X逆，不能从D非零偷换。新606e同f真0.508529531秒/0返回C37五原支持，全部C37零曲线留；八生成、C补图五生成正文和新β三规则输入在接续。
+正确Phi旧真闭支、B2∩ell3/2、F/G支持和共同零曲线保快照；原JX/旧J单位及bN0真仿射/六生成保。新[真jet斜率β与五原代数八生成](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-true-slope-coordinate-and-eight-generator-original-algebra.md)：β=bN的σ头ell²JQ²m/(2δT0)单位，整个A_J[λσt]≅A_J[λβt]，不倒u/λ/β。原E2/E3/NV由1,λ,β,λ²,λβ生成，真E1首一t²给10项，jet βt=−aN及其λ倍去两项，必要商全权8生成/固定复权长度≤8；A_J[λ]上1,β,t三生成，只普通规则不假free或丢overlap。全基D局部化不自动有限，ρ/U0另计。606e唯一已成C37必要权支持，整零曲线保，下一条件五生成与actual正文顺次推。
 
 ### R271：更多有限联合源已成，同W实际费用未成
 

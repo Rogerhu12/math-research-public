@@ -1,0 +1,121 @@
+# 已得结果
+
+**R150计数范围（2026-11-28）：** 各点数/长度限于明列的比值与Gram坐标；原p归一不同时固定U0。独立U0³=−P0须另添三次，未列物理矩阵轨道不计。见[完整尺度说明](results/R150-appendix-unit211-hk-Delta-zero-reduced-base-and-4788-coordinate-Artin-envelope.md) §6。
+
+> **优先更正（2026-11-28）：** 旧 compact 二重点均值平方错误已确认。凡沿错误 R2/Rbar 的原必要性、有限性或排除声明，以[更正与撤回范围](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)为准；旧矩阵运行记录不能继续充当原题证明。
+
+普通复可分无限维 Hilbert ISP 仍未完成。AI-assisted GPT-6 Astra Pro；当前接续见[HANDOFF](HANDOFF.md)与[open](open.md)。只有各正文完整证明的明确范围算已闭。
+
+本次压缩前的完整结果索引、原日期/来源/计算身份与适用边界保[完整索引快照](notes/2026-11-28-results-before-alpha-chi-ten-formal-8542.md)及其全部归档链。原全W31/W127、Γ120、原权7–11和此前R271长链及截至11月26日的完整结论均已登记，不重算；此处保本会话新增结论。旧条目中的“仍开”仅被后续明确同范围的结论更新，省略不算关闭。
+
+此前完整索引见[完整快照](notes/2026-11-28-results-before-W-global-monic-f-two-8542.md)及归档链。
+
+此前完整索引见[完整快照](notes/2026-11-28-results-before-W-I11-actual-Phi-support-8542.md)及归档链。
+
+此前完整索引见[完整快照](notes/2026-11-28-results-index-before-Haar-vacuum-divergence-first-W-B1-8542.md)及归档链。
+
+此前完整索引见[完整快照](notes/2026-11-28-results-index-before-hk-Artin-scope-first-W-three-fields-8542.md)及归档链。
+
+此前完整索引见[完整快照](notes/2026-11-28-results-before-hk-unique-Q-1860-8542.md)及归档链。
+
+此前完整索引见[完整快照](notes/2026-11-28-results-before-Phi-392-new-Vlow-Newton-1900-8542.md)及归档链。
+
+此前完整索引见[完整快照](notes/2026-11-28-results-before-hk-entire-ellhalf-1950-8542.md)及归档链。
+
+此前完整索引见[完整快照](notes/2026-11-28-results-through-hk-NV-Loww91-2000-8542.md)及归档链。
+
+此前完整索引见[完整快照](notes/2026-11-28-results-before-W-e-one-DM-exclusion-2050-8542.md)及归档链。
+
+此前完整索引见[完整快照](notes/2026-11-28-results-before-W-k-four-original-tangent-exclusion-2100-8542.md)及归档链。
+
+此前完整索引见[完整快照](notes/2026-11-29-results-before-W-ellunit-one-finite-mu-center-2150-8542.md)及归档链。
+
+此前完整索引见[完整快照](notes/2026-11-29-results-before-W-internal-positive-u-closure-2200-8542.md)及归档链。
+
+此前完整索引见[完整快照](notes/2026-11-29-results-before-Phi-global-second-head-five-generators-2250-8542.md)及归档链。
+
+此前完整索引见[完整快照](notes/2026-11-29-results-before-Phi-original-weight-support-2300-8542.md)及归档链。
+
+此前完整索引见[完整快照](notes/2026-11-29-results-before-W-general-mu-poles-2350-8542.md)及归档链。
+
+## 新增结论
+
+- [R150/W b0：整个D正阶排除与D、sigma、K3单位](results/R150-appendix-unit211-W-b0-entire-D-positive-exclusion-and-three-1009-units.md)：原单mu11次全7因子，三个允许完整域真E1/EBe同f普通单位返回；唯一本地0.3676秒，保所有值碰撞与模秩下降。
+
+- [R150/W b0：D正阶完整单mu原参数图](results/R150-appendix-unit211-W-b0-D-positive-entire-single-mu-original-parameterization.md)：D/K/q2/b0逐项支付全部恢复分母，保原值碰撞与同f完整十二条件；首次单参数完整剩余域输入另附，未预判排空。
+
+- [R150/Phi：完整原JX身份与lambda单位仿射图](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-bN-zero-original-JX-identity-and-lambda-affine-chart.md)：直接原身份JX=2Qmλ−δbN/(s ell)，只复用正确A0旧J单位；准确区分普通仿射图与原非零孤立均值下的X逆。
+
+- [R150/W b0：整个一般mu极点排除与1009整性](results/R150-appendix-unit211-W-b0-entire-general-mu-pole-exclusion-and-1009-integrality.md)：原64次投影的全部8域完整回返，唯一0.833秒成功；据此mu及全部明确归一坐标整，并在独立P02边界证明之后得到P02单位。保U0/模秩及全W空性缺口。
+
+- [R150/W b0：整个P02正阶、mu整图排除及条件单位](results/R150-appendix-unit211-W-b0-entire-P02-positive-mu-integral-exclusion-and-conditional-unit.md)：完整k图内先排ell半，余真jet与原均值给同χ一次式和两个五次；唯一986ms V8得到四条原普通分子的单位返回，故mu整蕴含P02单位。
+
+- [R150/W b0：P02正阶、mu整内整个半总权剩余支排除](results/R150-appendix-unit211-W-b0-P02-positive-mu-integral-half-ell-entire-residue-exclusion.md)：真四均值居中、E1/N1普通一次身份及完整K上原q2/E2/E3/NV八维单位返回；唯一V8内9ms，保全部嵌入、D零和非约化方向。
+
+- [R267：全整数逆、整平方曲线与平滑移动来源费用](results/R267-appendix-all-integer-inverses-holomorphic-square-curve-and-smoothed-moving-cost.md)：原加权T的每个C逆幂都是有界整族，原误差显式分解s²C^(2r)H_r并保全A_r；真实同奇偶来源的最小二乘值精确返回，未预设其趋零。
+
+- [R150/W b0：mu整当且仅当完整归一原Gram整](results/R150-appendix-unit211-W-b0-mu-integrality-equivalent-to-full-normalized-original-Gram-integrality.md)：已付权边界后，真首一f二次与同点仿射恢复支付全部归一坐标；保P02/D零、独立U0及物理秩缺口。一般mu极点的完整z,r三原首次输入另附，不预记结果。
+
+- [R150/W b0：整个J−Q正阶排除及J−Q、2u−1整单位](results/R150-appendix-unit211-W-b0-entire-J-minus-Q-positive-exclusion-and-two-1009-integral-units.md)：8783唯一5.027196387秒；先原整性后22次全投影，三个完整1/1/12次域之4/4/48维模型全部普通十二原1，实际19/19/228列，无未排剩余。
+
+- [R150/W b0：一般mu极点的完整头分支、kappa=1/2排除与二参数原图](results/R150-appendix-unit211-W-b0-general-mu-poles-half-kappa-exclusion-and-original-two-parameter-chart.md)：q/R全头分两支，κ1/2由原W/Ast迫Phi0矛盾；余z,m全覆盖，完整N5五次头保P02，尚未宣mu整或全图空。
+
+- [R150/Phi第二头：整个bN0的原仿射图、十二列与全权六生成](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-bN-zero-complete-affine-f-t-original-twelve-columns.md)：单位E头Qm/δ给全f,t图；完整七条件双向2×12，不倒u/J/新f头。既付三次规则付首一f³，原必要商六生成、固定权≤6，未称排空或D开全基有限。
+
+- [R267：移动来源平方误差预算、原稳定闭根与精确最小二乘入口](results/R267-appendix-moving-source-square-error-budget-stable-roots-and-exact-least-squares.md)：两原输出强收敛及ε||f_n||²→0给完整稳定域；同奇偶直接超不变。加权同Ω曲线允许来源o(1/|s|)，原H+真逆给固定q精确m_s(q)，趋零尚未付。
+
+- [R150/W b0：整个Ast正阶排除与Ast、κ整单位](results/R150-appendix-unit211-W-b0-entire-Astar-positive-exclusion-and-1009-integral-unit.md)：含精确Ast0的全约化后，f82e唯一0.078420836秒从完整q2/R6/N5构造14/20/14次三标量、全三原返1；付Ast及κ单位，全部T/D零保，未提前付µ整。
+
+- [R150/Phi第二头：真E1/N1同t范数与新非零五原权支持](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-true-E1-N1-same-t-norm-nonzero-original-weight-support.md)：5d1真9.98456543秒返回RN两原身份及五固定基倍，普遍adj给Gwt∈五原理想；整矩阵点det880证非零，度界253/137/总262，完整G0及与F共同曲线保。
+
+- [R150/W b0：整个Phi正阶的完整原纸面排除及Phi、k+4、T0整单位](results/R150-appendix-unit211-W-b0-entire-Phi-positive-exclusion-and-1009-integral-unit.md)：完整Phi N5一次正则化；有限µ三支逐同点q/R矛盾，唯一µ极点三原一阶迫27x/2非零，涵盖全部深层，无新执行；不外推原exactPhi0非开图。
+
+- [R150/W b0：整个Ast正阶的mu零剩余、T整性与完整一参数原图](results/R150-appendix-unit211-W-b0-entire-Astar-positive-mu-zero-integral-T-reduction.md)：包括精确Ast0，不倒Ast/T，原权式付k+1并保全部T/D零；Phi=6e，完整q2/R6/N5落同一点新k,T图，三固定原标量首次执行另记。
+
+- [R150/W b0：整个小m正阶排除及m、k+2、Q−2整单位](results/R150-appendix-unit211-W-b0-entire-m-positive-exclusion-and-three-1009-integral-units.md)：两图穷尽；k−2已原1，Q2新固定15次投影全部1/2/5次域之十二原模型返1，极点与Ast精确0完整纸排，得三个1009单位，未外推整个W空性。
+
+- [R150/Phi：真E1原首一t²与完整N1一次余式](results/R150-appendix-unit211-Phi-zero-true-E1-monic-t-quadratic-and-original-N1-linear-remainder.md)：完整dual原头−bc·ellQ/(2δ)，N1−2eE1=aN+bN t，全部系数显示且不倒新bN；精确双向原理想等式保全部降头纤维，新同t范数五列输入另首次派发。
+
+- [R150/W b0：整个大M正阶排除与完整原Gram整性](results/R150-appendix-unit211-W-b0-entire-M-positive-exclusion-and-original-Gram-integrality.md)：原W付三辅助单位、q/R付谱整、真ME1单位二次头付f整，EC/PC排全部t/Y极点；合法c0剩余后EB迫X=u、E1=p²(2ell−1)²/2单位矛盾。全纸证明，得M整单位，不外推辅助单位或全W空性。
+
+- [R150/Phi第二头：五条真实原列的非零纯权必要支持](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-five-generator-nonzero-original-weight-support.md)：d2de唯一1.451秒，原c3/c4及三实际动作整化五列，普遍adj返E2/E3/NV，固定模点det382付非零，度界u142/Q72/总142；全Fwt零集保留，未宣空性。
+
+- [R150/W b0：整个ell正阶排除及1009整单位](results/R150-appendix-unit211-W-b0-entire-ell-positive-exclusion-and-1009-integral-unit.md)：完整N5显式ell²正则因子支付全极点/T零支，唯一有限中心由57f37首执行两固定scalar及三原Bézout返1关闭；e,k,u,δ,Vbar,ell当前均为单位，不自动支付其他分母或全W空性。
+
+- [R150/W b0：m正阶、k=-2整个原支排除](results/R150-appendix-unit211-W-b0-internal-m-positive-k-minus-two-entire-original-exclusion.md)：原q/R唯一中心U29/49,µ−7/2，真E1单位f²头付整性；唯一e9ce四维40列后完整普通十源返1，实际仅E1/EB非零乘子，全部谱根重数保，不关闭Q2余图。
+
+- [R150/W b0：ell正阶仅余唯一有限T单位中心及完整N5二阶归一](results/R150-appendix-unit211-W-b0-ell-positive-unique-centre-poles-and-zero-T-exclusion.md)：原q/R排Ast单位及全部µ/T极点，完整N5=2ell²H原展开排T零支，唯一U−5/4,k−1/2且T/µ/A2皆单位；首次两固定完整原消元输入已定义，不预记剩余有限图空。
+
+- [R267：同一真正范数稠密分母中的完整加权原平方曲线](results/R267-appendix-weighted-original-square-curve-in-one-norm-dense-denominator.md)：仅j≥1加权块保最低C²/γ偶和完整carry，L后可和误差付B上的稠密乘子像；固定v与每u(s)真F∩Ω，u(s)²→Cv²范数，原全旗及单列桥保，奇列强紧性和根仍开。
+
+- [R267：整个旧等权平坦曲线与范数稠密主理想的严格分离](results/R267-appendix-original-flat-curve-and-norm-dense-principal-ideal-separation.md)：保原Haar/carry，构造Z有界的翻位向量使Luν单位而G uν→0，故dist(L,G C′)≥1/M0；Q*/T/P/X每固定参数都不在B上生成稠密乘子像，旧全旗准亲和不变，无不存平方根声明。
+
+- [R150：W/b0整个delta正阶边界排除及1009整单位性](results/R150-appendix-unit211-W-b0-entire-delta-positive-exclusion-and-1009-integral-unit.md)：b2a唯一真10.529501826秒/0，同mu完整三原返回S²⁴，七个剩余补图以已刊原证明覆盖，得v(delta)=0；不宣其他内部分母已付。
+
+- [R150：W/b0整个Vbar正阶边界排除及1009整单位性](results/R150-appendix-unit211-W-b0-entire-Vbar-positive-exclusion-and-1009-integral-unit.md)：fbf84唯一实际0.160428316秒/0，完整q2/R6/N5的29/29/48三标量回传原单位1；与全部ell/特殊L/M深/mu极点覆盖相接，得v(Vbar)=0，其他内部边界仍保。
+
+- [R12：真实范数Banach理想、全部原乘子与共同整数逆核心](results/R12-appendix-actual-norm-ideal-full-multipliers-quasimultipliers-and-common-inverse-core.md)：B=closure(L C′)有收缩BAI、M(B)=C′等距，L/CL/Pθ/RnPθ实际范数稠密主理想；原Hilbert最大分式与全旗图核支付，C逆非regular，已存在平方根才自动regular，无存在声明。
+
+- [R150：正确Phi全第二头的显示四原头单位及五生成](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-global-four-head-unit-and-five-generator-algebra.md)：新完整N♯=NV+2fE2及显示det=2P02mδ(3−2ell)，所有三次降到二次后E2消σ²，给整个原必要商五生成；原t²延拓十生成，非自由、非充分，无新执行。
+
+- [R150：δ正阶的ell零与Phi零两个整个原支排除](results/R150-appendix-unit211-W-b0-internal-delta-positive-ell-zero-and-Phi-zero-original-exclusion.md)：完整q2/R6估值排ell任意正阶；Phi零U3/4只用原二次余式及非零整数262，无Phi逆。两个补图全mu值与极点均保，无新执行。
+
+- [R150：Vbar正阶的整个M深中心排除与mu整性](results/R150-appendix-unit211-W-b0-Vbar-positive-entire-M-zero-exclusion-and-mu-integrality.md)：7fe1唯一实际0.085350214秒/0，固定D/K五列与F的全三原单位排所有M正阶；完整q/R/N5的mu最高头联合原返1，故mu整。一般有限mu仍需新完整原输入。
+
+- [R150：正确Phi第二NV头与ell=3/2的整个交集排除](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-ell-three-halves-complete-original-exclusion.md)：c8e84唯一实际6.470644042秒/0，完整四次矩域、原u二次和真t²的16维包络保全部重数；128原列返回后整个A[t]三mean乘子返1，只在第二头支付ell−3/2。
+
+- [R12：增生分母的实际共同全部幂准亲和范数逼近](results/R12-appendix-accretive-sources-norm-approximated-by-common-power-quasiaffinities.md)：加权Pauli界、完整carry及原增生能量给同L范数误差；可和尾积真实支付全C幂除商和全旗准亲和，同列对全部Reθ>0复逆幂在紧集范数逼近，显式Pθ∈closureF\CA；不推平方分子。
+
+- [R150：δ正阶、Astar任意正阶的整个原支排除](results/R150-appendix-unit211-W-b0-internal-delta-positive-Astar-entire-original-valuation-exclusion.md)：完整原N5/T⁵的线性项和准确余项理想，结合原q2/R6覆盖mu恰零、正阶、单位及任意极点；两个Astar剩余根同时排除，无新执行。delta的一般有限mu仍保。
+
+- [R150：δ正阶、u剩余二分之一的整个原支排除](results/R150-appendix-unit211-W-b0-internal-delta-positive-u-half-entire-original-valuation-exclusion.md)：完整(m,δ)整局部坐标与余项理想覆盖mu全部极点、有限值及所有相对阶；原N5末非零1/72、2/9，任意深M分别支付。无新数学执行，δ其他剩余值仍保。
+
+- [R150：全ell整性与Vbar正阶的有限权图](results/R150-appendix-unit211-W-b0-global-ell-integrality-and-Vbar-positive-finite-weight-chart.md)：统一原q2/R6排全部ell极点，无delta逆；Vbar只余U1/2,k−4、z整，四个原深中心L0/1/4/1/2/7/4逐支排除。M两零值和一般mu尚未支付，无新数学执行。
+
+- [R12：真实尾块的完全等距主理想闭包商及平方来源必要条件](results/R12-appendix-actual-tail-coefficient-isometric-principal-ideal-quotient-and-square-source.md)：到closure(C C′)的准确范数距离等于同一零阶尾块范数极限；乘法误差趋零。完整同Y平方方程迫P⁴在该闭包，不反推P小、可除或商半单。
+
+- [R150：整个正e射线关闭及e、k、u的1009整单位性](results/R150-appendix-unit211-W-b0-entire-positive-e-ray-exclusion-and-e-k-u-integral-units.md)：唯一末中心完整两singleton给显式单位Bézout；合全部k中心关闭正e，再复用五ray及Newton穷尽性得ve=vk=0，整内部u排除得vu0。其余原分母仍须逐一支付。
+
+- [R150：整个内部u正估值的原DVR边界排除](results/R150-appendix-unit211-W-b0-internal-u-positive-entire-original-valuation-exclusion.md)：全部k/L/h/M及µ分层后，唯一新R3/E5实际gcd1，正幂d³完整返回三个原剩余式；实际0.025592954秒/0，整v(u)>0支关闭，无QQ全图空性外推。
+
+- [R150：正e一般k的完整五原6×18及唯一剩余中心](results/R150-appendix-unit211-W-b0-positive-e-generic-k-five-original-six-generator-presentation-and-one-residue-center.md)：实际0.430858720秒/0返回18列、三固定六阶和全五原模Bézout，只余L3/4、μ−2、k−8；物理f条件未检验，不称一般k或整个射线排空。
