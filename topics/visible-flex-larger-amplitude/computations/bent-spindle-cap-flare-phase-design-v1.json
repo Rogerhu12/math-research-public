@@ -1,0 +1,228 @@
+{
+  "schema": "r796-fixed-spindle-cap-full-closed-refinement-v1",
+  "fixed_metric": "Exactly the phase-zero R796 sphere at lambda=1, A=10, all original material labels, enlarged end length R791-L+.006 and two filled caps of material coordinate radius .43-db-.006. Its northern plate has Cartesian metric I+(x,z)(x,z)^T/(A^2-x^2-z^2). The new left roll includes the actual spherical axial shear. The R793 carrier supplies the original nine charts outside the changed head and the actual fixed world grip. All working quadratures approximate this one analytic tensor. Phase-zero target and world anchor use the same definition at every refinement and in all three branches.",
+  "defining_order": 20,
+  "geometry": {
+    "spindle": "164505143ca93c388be636a878ee7ce0308f35b4c9698c9ff937fcc5fe983dc8",
+    "fields": "e397adbb0c933469972ef4b6d3f4a87628f522754fec84b7f6777a3ffa6f2c8b",
+    "normal": "062518bed817a641610d40e29a2ad5c9b18ec86021d22ce654a2f41676ccd0fc",
+    "stress": "e37aad01aea0d21d332008c9a7fad920d1145a00dc31f13eb75ee156a273e7f2",
+    "main": "c06ba7c540407a341693f8bed2bd534f210e941a50f2fa1f2fcc02662d1b1af2",
+    "small_reach_branch": 1.000001,
+    "finite_stretch_limit": 12,
+    "actuator": "lambda=1+(Lambda-1)*sin(t)^2. At all lambda the complete spherical plate and its real outward .006 collar have identical true metric. Lambda=12 has periodic rim y-pair separation exceeding .060. Source finite quadrature, free shape coefficients, complete cuff/flare and after-fit geometry distinct from analytic reference bounds."
+  },
+  "families": {
+    "hard_heads": [
+      [
+        "certified-small-stretch",
+        {
+          "stretch": 1.000001,
+          "space": "hard",
+          "waist_seed": 0,
+          "seed": []
+        }
+      ],
+      [
+        "middle-stretch",
+        {
+          "stretch": 5.5,
+          "space": "hard",
+          "waist_seed": 0,
+          "seed": []
+        }
+      ],
+      [
+        "finite-full-stroke",
+        {
+          "stretch": 12,
+          "space": "hard",
+          "waist_seed": 0,
+          "seed": []
+        }
+      ]
+    ],
+    "free_rims": [
+      [
+        "free-four",
+        {
+          "stretch": 4,
+          "space": "free",
+          "waist_seed": 0,
+          "seed": []
+        }
+      ],
+      [
+        "free-eight",
+        {
+          "stretch": 8,
+          "space": "free",
+          "waist_seed": 0,
+          "seed": []
+        }
+      ],
+      [
+        "free-twelve",
+        {
+          "stretch": 12,
+          "space": "free",
+          "waist_seed": 0,
+          "seed": [
+            [
+              [
+                "left-roll",
+                2,
+                0,
+                0
+              ],
+              1,
+              0.001
+            ]
+          ]
+        }
+      ]
+    ],
+    "spatial_rings": [
+      [
+        "spatial-medium",
+        {
+          "stretch": 4,
+          "space": "spatial",
+          "waist_seed": 0.002,
+          "seed": []
+        }
+      ],
+      [
+        "spatial-plus",
+        {
+          "stretch": 9,
+          "space": "spatial",
+          "waist_seed": 0.004,
+          "seed": []
+        }
+      ],
+      [
+        "spatial-minus",
+        {
+          "stretch": 12,
+          "space": "spatial",
+          "waist_seed": -0.004,
+          "seed": [
+            [
+              [
+                "wide-ring",
+                2,
+                1,
+                1
+              ],
+              2,
+              0.0025
+            ]
+          ]
+        }
+      ]
+    ]
+  },
+  "solver": {
+    "area_floor": 0.7,
+    "area_weight": 3,
+    "curvature_bound": 10.31,
+    "curvature_weight": 0.024,
+    "jac_chunk": 32,
+    "damping": 0.0015,
+    "cg_tol": 0.0002,
+    "cg_max": 160,
+    "step_displacement": 0.03,
+    "step_tangent": 0.2,
+    "line_trials": 9,
+    "pair_weight": 0.5,
+    "worst_pairs": 144,
+    "distinct_material_distance": 0.025,
+    "chord_smoothing": 0.0004,
+    "radius": 0.0969,
+    "neighbor_ranks": [
+      2,
+      4,
+      7,
+      10,
+      16,
+      24,
+      36,
+      50,
+      70,
+      96
+    ],
+    "principal_weight": 0.035,
+    "gram_peak_count": 96,
+    "gram_peak_weight": 0.65,
+    "metric_allowance": 0.000001,
+    "metric_reach_pair_count": 160,
+    "metric_reach_pair_weight": 1.4,
+    "stress_krylov_per_operator": 5,
+    "stress_line_scales": [
+      1,
+      0.5,
+      0.125
+    ],
+    "proved_initial_D_lower": 2.99,
+    "waist_moment_weight": 1.4
+  },
+  "coarse": {
+    "level": 0,
+    "ns": 24,
+    "nv": 14,
+    "time_intervals": 2,
+    "order": 8,
+    "iterations": 5,
+    "check_ns": 33,
+    "check_nv": 19,
+    "check_order": 12,
+    "check_phases": 7
+  },
+  "refine": [
+    {
+      "level": 1,
+      "ns": 28,
+      "nv": 20,
+      "time_intervals": 4,
+      "order": 10,
+      "iterations": 7,
+      "check_ns": 37,
+      "check_nv": 25,
+      "check_order": 14,
+      "check_phases": 17
+    },
+    {
+      "level": 2,
+      "ns": 38,
+      "nv": 28,
+      "time_intervals": 8,
+      "order": 12,
+      "iterations": 8,
+      "check_ns": 49,
+      "check_nv": 35,
+      "check_order": 16,
+      "check_phases": 33
+    },
+    {
+      "level": 3,
+      "ns": 50,
+      "nv": 38,
+      "time_intervals": 16,
+      "order": 16,
+      "iterations": 9,
+      "check_ns": 65,
+      "check_nv": 47,
+      "check_order": 20,
+      "check_phases": 65
+    }
+  ],
+  "limits": [
+    "All nine starts execute at the complete stated coarse budget. Each of the three independently ranked branches receives all 4/8/16 positive-phase interval refinements plus its same-runner final 65-phase union and seven complete PLY meshes. Each fixed-target layer retains all old physical coefficient keys exactly. The signed second-order trials and Gauss-Newton backtracking keep the same stage/iteration budgets as run 56.",
+    "All three relative tensor components, full pointwise maxima, both signs of the principal operator inequalities, area, ordered near-normal chords and all active material-far chords enter the common objective. Additionally the full Fourier moments of ee,sqrt(2) mixed,vv at every complete angular station in the central chart, turns, cap-normal and polar caps enter the objective, Jacobian and compressive stress. Modes are 0,1,2,3,4,6 with both real parities. Independent evaluation returns worst signed mode values with their phase and material station. The nonpolar Cartesian center patch is separately evaluated without treating arbitrary Cartesian rows as angular circles.",
+    "All three world components remain available on both rounded cuffs, flares, the extra sleeve and the waist. The hard family locks both filled caps and both complete exact .006 terminal collars. Free-rims adds shared three-direction ambient controls with actual common rim position and transverse two-jets; spatial-rings adds wide waist/flare spanning physically noncircular directions and a world space-ring launch. All nonfixed elements enter actual fields. The original R791/R793 g and the new spindle g are distinct.",
+    "Every fit preserves the true right head strip through both radius-.43 antipodes and one true left witness at e=pi*.43, v=R791-L on the end- chart. Thus static zero-metric-error shape at positive phase cannot give the required material fit at those points. The analytic initial whole radial support is <.597. After-fit signed tubes, immersion elsewhere and quotient distance still require verification on the same shape.",
+    "The fixed normal design radius .0969 comes from .03*3.23; the separate all-material necessary screen uses .03*2.99 from the two actual initial axial cap centers, whose R791 separation was >2.99 and grows under the R796 positive outward initial pole shift. The original signed support and all true meshes are evaluated in the fixed world frame.",
+    "The physical cap coefficients are spatial integrals and the material basis uses the order-20 initial embedding. Train/independent shape and target integrations use the explicit stage orders; every final mesh uses order 20. Finite comparisons cannot certify fixed-input convergence, global ordered pairs or true suprema."
+  ]
+}

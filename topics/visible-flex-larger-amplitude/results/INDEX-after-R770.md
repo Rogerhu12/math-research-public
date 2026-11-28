@@ -106,3 +106,7 @@
 ## RET100R：原25准备源的完整可恢复表示
 
 原09/10两已取消分支的25已准备源保持原字、参数和未知范围；23整父及3完整编辑正常恢复，净减1,381,683B，活输入和唯一状态不退。详[完整记录](../notes/2026-11-28-RET100R-complete-prepared-source-recovery.md)。没有科学计算或课题完成声明。
+
+## R796：平面嘴口限定刚性与有限准确spindle整帽
+
+[R796完整证明](R796-planar-mouth-rigidity-and-a-finite-exact-spindle-cap.md)给新固定g完整球帽/领口、整个参考嵌入与宏观几何；大λ整面g/厚仍欠。[Run59原三族18stage+18transfer+三末网](../notes/2026-11-28-R796-run59-complete-spindle-cap-and-three-full-families.md)保全部预算与真实收费，不能借参考厚度给优化场。
