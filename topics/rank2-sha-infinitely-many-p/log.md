@@ -433,3 +433,21 @@ R1073§44非FF后立即实际pull --rebase：公共已读177168a501c21362d1742fd
 R1073§44非FF后立即实际pull --rebase：公共已读85f6413db42095e17b7193e29d45aee6c3455059（2026-11-28 23:25:36 UTC），根/本题README diff为空；更新本次未发布提交并重推。
 
 恢复真实同步记录非FF后立即实际pull --rebase：公共已读78a48b328b900435fd0a7b76702878bcf8c3e90e（2026-11-28 23:38:31 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-28 23:45:30 UTC：R1067 §130：原整两变量测度、全部低对数矩与真实Kh平方整除
+
+根核完整双Laurent整性、BK Cor.2.21真实CRT相位、两零轴Gauss符号、Loeffler–Zerbes Th6.9的系数Frobenius及整等变性、局部I^s的全部精度读者和Kh两谱实际前因子。未对含p的未分歧次数取平均，未把局部I幂换成全域I幂。23:43私库pull因index临时写入磁盘不足失败；只删逐文件SHA256相同的本会话重复检出，全部独有旧文件/工作树/元数据保留。随后两库23:44实际pull成功，四README空diff、QUEUE保持；读提交入H。H压缩前逐字归档，v20实际step4仍运行且无新增PASS。继续原完整Miller/Fay和实际中央非零。
+
+R1067§130非FF后立即实际pull --rebase：公共已读892c1b55fa90c69c811354fb5363f1ea9be48f9a（2026-11-28 23:46:04 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1067§130非FF后立即实际pull --rebase：公共已读204bb05e2f8e80559f19662da5af70c96d169bc6（2026-11-28 23:46:15 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1067§130非FF后立即实际pull --rebase：公共已读af1c063c5ac19a6c882e033f0a2287a3eba48a64（2026-11-28 23:46:34 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1067§130非FF后立即实际pull --rebase：公共已读7764b236e1420c4b338d354cd4392adc2b11ed09（2026-11-28 23:46:47 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1067§130非FF后立即实际pull --rebase：公共已读567e13a1bbe8e62dfcc09a1baf84c75dafe4b08c（2026-11-28 23:47:00 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1067§130非FF后立即实际pull --rebase：公共已读3b9142a365d344c998ee0a05a078093fe8cbfe09（2026-11-28 23:47:14 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1067§130非FF后立即实际pull --rebase：公共已读06fa928391a69753ef143e424a7782903bb075c9（2026-11-28 23:47:28 UTC），根/本题README diff为空；更新本次未发布提交并重推。

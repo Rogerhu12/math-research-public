@@ -6,16 +6,14 @@
 
 固定E/Q，证明rank≥2且无穷不同p的通常全Sha[p∞]有限；固定有限族联合无穷可用鸽巢。有限p、变曲线、条件接口不完成。root独占refs/H/open/log/index，每条完整结论即推；非FF立即实际git pull --rebase并重推至成功，禁止force。每推前且至少每小时实际pull两库，核两README差异。令牌仅命令行/进程，不入文件/提交/API。
 数学执行仅公开Actions，4CPU/16GB/6h、账户≤20并发；根15不存可重算数据/log/矩阵，只留源、参数、run和hash。H<10KB、每MD<100KB、topic<200MB。根12不加审批门，根16代理显式gpt-6.2-astra/ultra。私库QUEUE认领仍“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
-[本次压缩前完整H](notes/2026-11-28-handoff-before-original-prym-readers.md)逐字保存至R1067§129、R1073§43、R1075及全部更早归档链。[open](open.md)、[results](results.md)、[索引](notes/PROOF-INDEX-R1051-R1100.md)及[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)保完整已证链，不重做。
+[本次压缩前完整H](notes/2026-11-28-handoff-before-original-two-variable-measure.md)逐字保存至R1067§129、R1073§44、R1076§3及全部更早归档链。[open](open.md)、[results](results.md)、[索引](notes/PROOF-INDEX-R1051-R1100.md)及[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)保完整已证链，不重做。
 
 ## 同步、规则与环境
 
-2026-11-28 21:56终端恢复；显式bash可用，旧工作目录和临时Git元数据未随新环境保留，已从远端重建两库blob:none/depth1/sparse克隆。公共检出本题及.github/workflows，私库仅README/QUEUE/本题README。全部已推成果已取回，没有本地数学执行。
-- 最新实际pull --rebase：公开23:38:31 UTC/main 78a48b328b900435fd0a7b76702878bcf8c3e90e；私库23:37:05/main 48dca59edc50d82b7d3a5fa3e9a418051b67b047。
+两库已恢复实际命令行git；blob:none/depth1/sparse，public检出本题和.github/workflows，private仅README/QUEUE/本题README。两.git指工作区rank2-{public,private}-git-metadata-20261128-persistent；packs勿删。两次环境中断、API备用发布及真实恢复/rebase记录完整见log和[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)，API不称pull。
+- 最新实际pull --rebase：公开23:47:28 UTC/main 06fa928391a69753ef143e424a7782903bb075c9（2026-11-28），私库23:44:40 UTC/main aa070debd49c17e894a2af7fdb8a42e803e08ceb（2026-11-28）。
 - 四README blobs依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；每次真实diff均空。QUEUE本题仍上述认领。
-22:10实见/tmp恢复元数据又消失，工作文件仍在；立即保留修改并重建到工作区。当前两.git分别指/workspace/scratch/0b097461a16b/rank2-{public,private}-git-metadata-20261128-persistent，packs在各自其中，勿删。14:34–21:56备用发布及20:55–21:44 API额度中断均有原log，不冒充pull；终端恢复后回归命令行git。[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
-
-23:27–23:35环境中断；§44经原稿blob恢复，已发布22de1ff2b9fa8b4ad2eccee8be7caa782adba3f0。恢复后原文件/持久git元数据均在，已保留本地未发布分支与log，23:36/37实际pull两库、四README空diff；同节重复补丁的三冲突以远端已审全文解，并补回五次真实rebase记录。不重复该节。API检查和断开细节见log。
+23:27–35中断时§44由原稿blob恢复并发布22de1ff2b9fa8b4ad2eccee8be7caa782adba3f0；恢复后本地备份分支/独有log完整保留，真实pull冲突以远端已审全文合并，未重复证明。同步恢复记录已推b4ed386b258eef34b44cae829d8b8c2ca86917b9。23:43私库pull因磁盘不足失败，未称成功；只删除本会话恢复检出中与现检出逐文件SHA256完全相同的重复副本，独有文件/两库元数据全留，随后23:44两库实际pull成功。
 
 ## 原厚点生产：R1071
 
@@ -32,7 +30,7 @@ v16 transcript预算、v17 X>32000000格软件预算已失败，不重跑。
 §§102–112：strict余秩s−1、fullSha有限⇔strict局部循环，A_Z≤2足够；唯一M∈Q(E17)及全部103/CM范数保真。坏迫六混合jet每k整零，不是I³H¹；惰性五槽、普通两位Euler及p次数限制均已付。固定logM=Σm_nz^n；惰性t≤min(v_p(m_p)−1,v_p(m_(p²+p−1))−1,v_p(m_(p²)))，普通a_p≠1有t≤v_p(m_p)−1。rank2已使首两∈p，旧m_p modp门关闭；若主目标失败，同一m_p在密度一素数∈p³，尚未排除。a_p=1仅O(√X)。
 §§114–127完整原Witt/ST/2δ/严格窗比较均见上述归档及[新卷](results/R1067-original-ordinary-witt-traces-and-mixed-serre-tate.md)：所有真实Witt位、框、混项均保。严格第二窗只是a m_p；第四Witt也准确回原至三矩，不计独立加强。固定17逆虽单值有限二阶且超越，其逆分母未付；CM–Hurwitz整归一虽小分母但真实Gevrey三/四阶，所需阶乘未付。不要重复已关闭窗口。
 
-[§§128–129新卷](results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)：原j3/k2全首次矩经真H90全部下降K2，原角限制单射，实际L/p+Σc_i′已在下层为零；所有ker Norm测试本来不可见，不再枚举。§129真j4/k3须先合并D再除p²，全Hessian/逆Tate/第三数字均保，j3群环无第三位。
+[§§128–130新卷](results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)：原j3/k2全首次矩经真H90全部下降K2，原角限制单射，实际L/p+Σc_i′已在下层为零；所有ker Norm测试本来不可见，不再枚举。§129真j4/k3须先合并D再除p²，全Hessian/逆Tate/第三数字均保，j3群环无第三位。 §130原整两变量ν已保真实CM相位、Coleman半线性和全未分歧因子；locZ∈I^s给所有精度低对数矩精确零，坏时Kh整合读数∈p²，保h/c/K及两括号真实Fermat/Wilson位。真正固定母量强迫仍缺。
 
 ## 固定完整曲率母量：R1073
 

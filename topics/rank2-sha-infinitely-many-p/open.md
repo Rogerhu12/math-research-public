@@ -135,3 +135,7 @@ N_p=−Σ_T barρ(T)^p X(T)^(2p)y(T)S_{n−1}(x(T)³)，p=6n±1。
 ### R1073 §44：原普通Miller全迹与完整Fay首半窗
 
 已证明：逐实际剩余类保Miller两个Witt位、真实Gauss相位及三个完整驯谱，全部框常数在原标记逐项相消。两条全Fay式将同一N′准确化为原ζf、U₂的首半窗，并给独立全留数符号核验；正确Gauss号为负，所得等式没有新增一个坏必要零。固定τζ因子仍须保，主算术桥未付。 [同编号全文](results/R1073-original-aligned-curvature-and-genus-two-readers.md)。
+
+### R1067 §130：原整两变量测度、全部低对数矩与真实Kh平方整除
+
+已证明：原Kronecker核在真正Igusa整坐标给同一个双变量整测度，真实étale深度的条件测度含完整相位与半线性Coleman，两个零轴独立核符号。局部I^s使全部单位矩具相应整除，并由所有精度迫总次数小于s的中央对数矩在特征零精确为零；Kh两谱与实际框合并后坏时属于p²。尚未证明其迫完整固定母量消失。 [同编号全文](results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)。
