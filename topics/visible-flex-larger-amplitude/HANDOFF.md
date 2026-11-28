@@ -48,4 +48,4 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--r794-publish-->R794 [每次双README真读](notes/r794-run57-complete-incoming-collars-46188218614-1-reads.json) 098538101751107f6934ab47d8942be3786404e7
 <!--run51-circular-free-ring-->51 [实测](notes/run51-circular-free-ring-46178008636-1.json) 双README真pull e3267ada9a3fec4df947da7ff7dccb01fe270884
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 1588ff20cee87509589f392ad93600e2bb4f602c
-<!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull 7f32651a11bba8283227d177e351c728f0a0c244
+<!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull f37457c7cbcd396477654576c33896cfa464c915
