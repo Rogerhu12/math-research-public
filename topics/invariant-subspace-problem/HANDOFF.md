@@ -9,9 +9,9 @@
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
 - **最近实际 pull / 已读规则提交：** 906ef45e490d4d080186b76d468f7d93f698d730（2026-11-28T23:24:51.405863+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE本会话进行中已实际核验；最近本地真实pull为2026-11-28T23:12:04.552396+00:00/ddb64cbe3fcedcceddd47e1d84bdffff7abc8a1a，根README diff无变。公私均部分克隆blob:none。
-- **终端恢复：** 2026-11-28 21:56 UTC已恢复；本地公私重新blob:none部分克隆并真实pull。旧Actions执行身份全部保留，不重算数学。
+- **执行环境：** 23:26 UTC本地失联，改用既有Actions真实pull/发布；已成数学不重跑。β0完整回执身份保小摘要，原全文暂不可读取。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-growing-phase-root-column-exclusion-2485-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-Phi-beta-zero-finite-support-2495-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -38,7 +38,7 @@
 - **一般ell=0全闭，全局付ell。** 全三头/1146覆盖及全部余域源保总证归档，不加W/Q边界，不重放。
 - **旧D≠0图T0=0全闭，仅该图付T0。** 完整QQ4原48×35返1/旧源保档；一般头仍2u⁴Q(Q−1)³M²ell·T0(J−Q)，不传h=k。
 - **h=k错链撤回，整Δ0/ellhalf闭。** 权像维数≤1/8184保。新[完整NV–Loww91及Δ余图恢复](results/R150-appendix-unit211-hk-complete-NV-Loww-original-norm-91-and-Delta-open-two-source-quotient.md)abd714唯一8.428479614秒/0，P(72,19,9)/总91原两源返；AΔ[t]/(NV,L)=AΔ/(P)，t唯一、明列单权纤维≤2且约化，U0另计。权共同分量/原空性开。
-- **Phi错链冻，旧真闭支保。** 两λ五次/C37/七原15列保。新[β0真均值12列与两λ投影首次输入](notes/2026-11-29-unit211-Phi-zero-corrected-beta-zero-new-mean-pair-twelve-columns-two-lambda-projections-8542-input.md)：自然a=−E2,b=−(N1−2sE1),qt=E1/aE；六种子两基倍精确商。只新EB/EO cross与EB norm，固定5/6阶λ投影完整7原乘子/common返回，首项零保。源6fe68191/16421B，首次120s1GiB未执行；不重生C37/旧三规则。
+- **Phi错链冻，旧真闭支保。** 两λ五次/C37/七原15列保。新[β0两个纯权原支持与总长22260](results/R150-appendix-unit211-Phi-zero-corrected-beta-zero-new-mean-pair-finite-weight-support-and-length-22260.md)：6fe唯一15.492724052秒/65672KiB/0，真12列、5/6伴随与末7原全部返回；Ccross/Cnorm总53/70、QQ gcd1⇒权长≤3710，旧λ³与真t²六生成⇒七原全长≤22260含幂零。仅有限性，全部共同权纤维/头零保；完整回执失联、实际8阶段摘要已存，不重算。续新E2/E3/NV四列及同Q整域原商。
 
 ### rankH3原ess6
 

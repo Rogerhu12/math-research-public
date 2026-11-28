@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-growing-phase-root-column-exclusion-2485-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Phi-beta-zero-finite-support-2495-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -200,7 +200,7 @@ W旧闭支/≤616824、b0≤23088及尺度3保；µ/原Gram整、P02/旧权/D/σ
 
 旧firsthead e6d789直接使用错误Rbar。由此而来的H1关闭/首头单位/三生成/旧P6、C6、H42、C5与完整583等原题推论均撤回；旧矩阵本身的精确运算和失败仍保留，不改执行历史，不向新模型转移单位。等单值compact三列也是直接消费者，其后继原结论同样按来源暂挂。旧独立raw Gram链继续逐项分类，不能按日期一并判定。
 
-正确Phi旧闭支/C37补图5零面8、两λ五次及七原15列精确商保快照。新[β0完整均值12列/两固定λ投影输入](notes/2026-11-29-unit211-Phi-zero-corrected-beta-zero-new-mean-pair-twelve-columns-two-lambda-projections-8542-input.md)：直接真β0 Gram，a=−E2,b=−(N1−2sE1),qt=E1/aE的真实首一t二元自由环境；a,b,E3,NV,EBe,EBo六种子与t倍共12列，全7原正反身份。新K=pBhO−pOhB、NB=pB²+c2pBhB−c0hB²只用完整均值，固定Res(a,K)5阶/Res(b,NB)6阶，实际最终7乘子统一清分母/common/旧paid返。全h/λ头零/C37零保，两个新权式若非零仅首次QQ共同支持，不以多变量gcd1判空。6fe68191/16421B/SHA cc11c068，首次120s1GiB未执行；无旧E2aN/C37/三规则重放，余同λ/t纤维继续。
+正确Phi旧闭支/C37补图5零面8、两λ五次及七原15列精确商保快照。新[β0全七原有限权支持与总长22260](results/R150-appendix-unit211-Phi-zero-corrected-beta-zero-new-mean-pair-finite-weight-support-and-length-22260.md)：6fe68191唯一15.492724052秒/65672KiB/0，真12列、完整均值cross/norm及固定5/6阶λ伴随全返原七式；末Ccross(52,27,total53)/780、Cnorm(68,37,total70)/1424，QQ gcd1只付权长≤3710。旧三次头全权单位与β0斜率付λ³，结合真首一t²给六生成，实际两权关系下降Artin基⇒全七原长≤22260含权幂零，不计rho/U0。全共同权纤维、λ头零、C37零保，绝不称排空；原72392B回执/SHA2847失联，小摘要明确不冒充全文，不重跑已成源。续新完整E2/E3/NV四列权关系及每同Q整域六元原商，未知原1目标继续。
 
 ### R271：更多有限联合源已成，同W实际费用未成
 
