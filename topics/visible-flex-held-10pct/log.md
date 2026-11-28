@@ -95,3 +95,7 @@ H另同步最新真实20:27:04.295585 UTC启动TTY1310，完整97ec/M32/1185点�
 ## 2026-11-28 — R99 同一完整真实atlas的空间Hessian消费入口
 
 [完整H₂/γ/B₂来源入口](notes/2026-11-28-tail-r99-complete-spatial-hessian-entry.md)只消费真完成R98 summary、同own accepted/physical-H/全部尾数据和same atlas；prefix/cut全物理θ两jet与同正target半径、原柱/core、全部有限尾/deep/内环及完整canonical盘覆盖11组件。保全部模及高度零模、原背景真实w/w_R；同时给共弧长、物理Rθ及Cartesian全连接项和混合重数2，极点不用发散极坐标图。全输入/库存/数学源实核完成才给三Fraction常数；逐组件B₂与保守γH₂均保持有效，不把法向二阶形式当完整Hessian。三compile/help真0，30项独立形式有理微分/归一化检查真0，receipt a2712ccd…；没有真实own fixed输入、旧几何重算或新n/reach，现R99整合器继续绑定同场whole metric与几何。
+
+## 2026-11-28 — 1310真实终态与执行环境断线后的准确恢复
+
+[恢复成对记录](notes/2026-11-28-design-r87-complete-J-storage-pre-J-terminal-recovered.md)保20:27:35.449486 UTC真join/child−9/tool247/remaining_live_members0、31.1564s/517388KiB，仅initial_domain_pass、未preJ/partial/CSR/factor、97ec不变。原38KB JSON SHA597e4d9d…当前无法逐字读回，新增记录不冒原件；原MD仍有准确blob/hash。cgroup计数不可读，不能归OOM；原launcher remaining键与真实remaining_live_members不同，但本次无store。20:38后exec-server断线，恢复调用实返无可用环境，未把断线当计算结束或源码落盘。最后本地00858924f/publisher94831未确认发布，远端a5f3c00…至本次读锚无本课题变化；按根§8仅集成可用的小文本例外保本记录，不传数值数组。私库95069b41…精确API核QUEUE仍本会话进行中、根README blob同1cc6a185…、课题README两端404；这些是API读取，不冒git pull。环境恢复先核原科学文件与未推Git状态，再按原门继续。

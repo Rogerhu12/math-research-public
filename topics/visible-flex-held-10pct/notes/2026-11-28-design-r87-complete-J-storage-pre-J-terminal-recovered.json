@@ -1,0 +1,247 @@
+{
+  "kind": "held10_R87_1310_terminal_recovery_from_actual_tool_returns_after_environment_unavailable_v1",
+  "scope": "New transcript recovery record; it is not the missing original 38086-byte JSON, a new numerical execution, or a BVP acceptance.",
+  "recovery_context_date_UTC": "2026-11-28",
+  "original_terminal_note": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-28-design-r87-complete-J-storage-pre-J-actual-terminal.json",
+    "bytes": 38086,
+    "sha256": "597e4d9da49d5b7ace41f1d1331d9cdcb5b55248a310e4569d13c2bec3a10251",
+    "actual_write_and_sha_observed_before_environment_became_unavailable": true,
+    "exact_original_JSON_body_available_to_this_recovery": false,
+    "not_recreated_or_mislabeled_as_original_bytes": true
+  },
+  "original_MD_exact_recovered": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-28-design-r87-complete-J-storage-pre-J-actual-terminal.md",
+    "bytes": 3623,
+    "sha256": "c941cefcaeff3c859b59f8166787a0346c4f50b1b00f0ed543be03b88df67f88",
+    "github_blob": "b4c941dd827aa6b56bcff0d7fe47260d74a0c1ee",
+    "SHA256_of_recovered_UTF8_text_matches_actual_pre_disconnect_SHA": true
+  },
+  "tool_session": 1310,
+  "actual_tool_exit_code": 247,
+  "actual_child_returncode": -9,
+  "actual_start_UTC": "2026-11-28T20:27:04.295585+00:00",
+  "actual_join_UTC": "2026-11-28T20:27:35.449486+00:00",
+  "actual_elapsed_seconds": 31.15641181800129,
+  "actual_owned_session_cleanup": {
+    "leader": {
+      "pid": 6,
+      "state": "R",
+      "ppid": 5,
+      "pgid": 6,
+      "sid": 6,
+      "start_ticks": 1194589,
+      "uid": 1000
+    },
+    "returncode": -9,
+    "initial_live_members": 0,
+    "remaining_live_members": 0,
+    "signals": [],
+    "leader_observed_with_WNOWAIT": true,
+    "leader_reaped_only_after_session_cleanup": true,
+    "all_signals_bound_to_original_owned_session": true,
+    "PID_identity_usable_only_inside_the_original_owner_namespace": true
+  },
+  "command_record": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-complete-J-storage-recovery-20261128-command.json",
+    "bytes": 32939,
+    "sha256": "bda6fd2fc3cb9b815cc7793dcc9cccff808b03c8fddb23d36e1e25383c796edf",
+    "actual_read_of_full_command_before_disconnect": true,
+    "original_50_source_hashes_were_rechecked_after_join_before_disconnect": true,
+    "not_claimed_to_be_rechecked_while_environment_unavailable": true
+  },
+  "actual_command_transcribed": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-u",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_qr_driver.py",
+    "--base-driver",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_mapped_chord_metric_driver.py",
+    "--rhs-block",
+    "8",
+    "--memory-external-margin-mib",
+    "512",
+    "--storage-disk-margin-mib",
+    "128",
+    "--mmap-disk-margin-mib",
+    "128",
+    "--literal-nodal-restart",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000/unaccepted-nodal-before-jac-0002.npz",
+    "--source-topic",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/multistage-source",
+    "--short-bridge",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/runtime-source/bundle/topics/visible-flex-larger-amplitude/computations/root_short_bridge.py",
+    "--profile",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-single-gentle-linear-calibration-extended-20261128/linear-root-profile.json",
+    "--chart",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/inputs/reference/chart.json",
+    "--audit-angular",
+    "512",
+    "--nodes",
+    "401",
+    "--max-nodes",
+    "6000",
+    "--tol",
+    "2e-7",
+    "--bc-tol",
+    "1e-7",
+    "--physical-bc-tol",
+    "2e-9",
+    "--port",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-material-continuation-20261128/port-M32.json",
+    "--amplitude",
+    ".012",
+    "--warp-reference",
+    ".012",
+    "--modes",
+    "32",
+    "--angular",
+    "1024",
+    "--outdir",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-complete-J-storage-recovery-20261128",
+    "--core-module",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/material_support_factory.py",
+    "--core-config",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000-core.json",
+    "--raw-restart",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000/unaccepted-nodal-before-jac-0002.npz"
+  ],
+  "complete_unaccepted_input": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000/unaccepted-nodal-before-jac-0002.npz",
+    "sha256": "97ec9d07c25d18cd7da7dbade7d5f0902fc1c48b3bbad2ee5b22abe432ed4279",
+    "nodes": 1185,
+    "state_components": 97,
+    "parameters": 32,
+    "lambda": 0.256,
+    "modes": 32,
+    "source_role": "genuine_complete_unaccepted_nodal_after_two_original_Newton_steps",
+    "source_run": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000/run.json",
+      "sha256": "39678d393d3bbfeb50c1f9685a3ce06e2ef975ba9c1463db1ba626e22979a2a1"
+    },
+    "pre_J_metadata": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000/latest-unaccepted-nodal-checkpoint.json",
+      "sha256": "48c8001bf248d3d3652c340b484de3f8cd274be08f7ddcd274fcde3be8cc8a0e"
+    },
+    "checkpoint_unchanged_at_actual_postjoin_check": true,
+    "raw_arrays_not_reconstructed_by_this_record": true
+  },
+  "unchanged_original_gates": {
+    "RMS_tolerance": 2e-7,
+    "BC_tolerance": 1e-7,
+    "physical_BC_tolerance": 2e-9,
+    "metric_tolerance": 0.000001,
+    "max_nodes": 6000,
+    "full_RHS_and_Jacobian_radial_block": 8,
+    "all_original_states_modes_parameters_BC_and_domain_checks": true
+  },
+  "actual_only_numerical_event": {
+    "event": "initial_domain_pass",
+    "elapsed": 25.971218366999892,
+    "nodes": 1185,
+    "max_rhs": 14.666811191160877,
+    "p0": 0.000008918873536071538,
+    "reported_delta": 0.0681034345273148,
+    "initial_domain_is_not_BVP_acceptance": true
+  },
+  "actual_phase_boundary": {
+    "new_full_pre_J_nodal_checkpoint": false,
+    "full_J_resource_gate": false,
+    "complete_partial_allocation": false,
+    "complete_CSR_assembly_return": false,
+    "QR_factor_start": false,
+    "new_Newton_direction": false,
+    "accepted_Newton_step": false,
+    "raw_return": false,
+    "outer_RMS_return": false,
+    "metric_return": false,
+    "all_three_owned_backing_roots_actually_absent": true,
+    "completed_CSR_available_for_reuse": false,
+    "new_complete_J_storage_branch_not_entered": true
+  },
+  "actual_memory": {
+    "kernel_joined_children_maxRSS_KiB": 517388,
+    "maximum_sampled_single_process_RSS_bytes": 416317440,
+    "actual_HWM_at_10_175963_seconds_bytes": 529805312,
+    "actual_RSS_at_10_175963_seconds_bytes": 227569664,
+    "actual_RSS_at_15_246205_and_20_358917_and_25_467902_seconds_bytes": 227573760,
+    "actual_cgroup_text": "0::/\n",
+    "readable_actual_cgroup_mounts": [],
+    "readable_numeric_memory_file_fields_before": 0,
+    "readable_numeric_memory_file_fields_after": 0,
+    "memory_files_reported_FileNotFoundError": [
+      "memory.max",
+      "memory.high",
+      "memory.current",
+      "memory.peak",
+      "memory.events",
+      "memory.events.local",
+      "memory.swap.max",
+      "memory.swap.current",
+      "memory.limit_in_bytes",
+      "memory.soft_limit_in_bytes",
+      "memory.usage_in_bytes",
+      "memory.max_usage_in_bytes",
+      "memory.failcnt",
+      "memory.oom_control"
+    ],
+    "actual_AS_DATA_RSS_rlimit_text": "unlimited",
+    "OOM_or_container_limit_proven": false,
+    "absence_of_readable_cgroup_does_not_prove_unlimited_container_memory": true,
+    "initial_domain_post_return_memory_increase_not_proven": true
+  },
+  "actual_file_receipts": {
+    "owner_terminal": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-complete-J-storage-recovery-20261128-observer/actual-original-command-terminal.json",
+      "sha256": "2e4aebcfc206197b1242b27fcec548245768b7f9151942fae00b1314e3645cbb",
+      "bytes": 10495
+    },
+    "first_owned_limits": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-complete-J-storage-recovery-20261128-observer/first-owned-member-limits.json",
+      "sha256": "7f77f0f03972b32e587ded5ca7a8f7c9942848c4739656fda48a7be0c40e500e",
+      "bytes": 5187
+    },
+    "first_owned_start": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-complete-J-storage-recovery-20261128-observer/first-original-command-started.json",
+      "sha256": "8d885ce5cf2b4d4947c963e86523545ff2682d03f2f2a2f332d713f0808ee952",
+      "bytes": 8081
+    },
+    "bounded_archive": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-complete-J-storage-recovery-20261128-observer/bounded-event-archive.json",
+      "sha256": "0a8f8eaabaa47404c268b36698a14c45f2dedc129c7b2bf9b96ac594368e711a",
+      "bytes": 1111,
+      "records": 11,
+      "rotations": 0,
+      "cumulative_original_record_sha256": "d470aac2b43f09704e202c4aeb9680a1b05a5262e918a780245f0f2529281686"
+    },
+    "numerical_events": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-complete-J-storage-recovery-20261128/events.jsonl",
+      "sha256": "bfcbea6d9a8ceb0306c52026f2ac2ad341aabdbf20b7f62342e11cb91b4e31fd",
+      "bytes": 1137
+    },
+    "launch_gate_return": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-complete-J-storage-recovery-20261128-launch-gate/latest.json",
+      "sha256": "5fdbdc877ed94344a67f64777f2ad5a200fdddabdf94b0cbcb38a82d4602af42",
+      "bytes": 14148
+    }
+  },
+  "frozen_launcher_cleanup_field_issue": {
+    "source_sha256": "f89d35df53b2ff96e0b08eb8797338b5d8517e9e1b25973f73f76b3989809c3a",
+    "tested_field": "remaining",
+    "actual_field": "remaining_live_members",
+    "actual_backing_cleanup_calls": {},
+    "all_owned_backing_roots_were_absent": true,
+    "field_fix_alone_not_reason_for_same_layout_restart": true
+  },
+  "latest_highest_true_accepted_anchor": {
+    "lambda": 0.128,
+    "modes": 24,
+    "run_path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-material-continuation-20261128/attempt-001/run.json",
+    "run_sha256": "683d916f31de1406defc42fd7630efdc127aaf093e529ed7ab8b2030c1ec7d9c"
+  },
+  "mathematical_failure_inferred": false,
+  "whole_BVP_accepted": false,
+  "signal_cause": "unknown",
+  "live_BVP_after_actual_join": false,
+  "new_numerical_calculation_performed_for_recovery": false,
+  "original_missing_JSON_bytes_reproduced": false
+}

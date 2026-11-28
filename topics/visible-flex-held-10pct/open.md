@@ -16,6 +16,8 @@
 
 [当前97ec首次原残差/metric诊断](notes/2026-11-28-design-r87-lambda256-97ec-original-metric-diagnostic.md)真0，但RMS.0079227和BC未过；最坏G在原节点本身，不能以该未收敛状态解释历史已收敛平台或归因GL。[新存储v3恢复的实际终态](notes/2026-11-28-design-r87-lambda256-before-reclaimed-storage-actual-terminal.md)在其入口之前、完整CSR返回之前child−9；该分支未被调用，不判其效果。[完整node/mid dY+dP与直接CSR分块实现](notes/2026-11-28-design-r87-complete-partial-csr-storage-actual-check.md)的真实17点全变量/全BC对照已逐字通过，非1185点BVP；现在接真实full执行及精确磁盘生命周期预算，不重复同布局、删未知或以工程终止判数学失败。
 
+[1310真实终态及断线恢复](notes/2026-11-28-design-r87-complete-J-storage-pre-J-terminal-recovered.md)：只有初域返回、未preJ或任何完整Jac存储，原97ec不变；原因未证，当前原数值scratch因执行环境不可用而不可读，不能先认定丢失。恢复后先核原文件/hash与旧publisher状态，不重算已付17点/旧诊断。当前两del核心死数组改动已经真实少角全字段核过，接线仍须在实际环境执行。
+
 [R94真实窗舍入后果](results/R94-binary64-core-window-period-budget.md)已付实际binary64 S/b下原R91核心预算；最终完整支持A≤8/9、Gauss与材料角求值误差仍须单独核，不用理论真实积分替代有限实现。
 
 ## 2. 完整非线性尾及共同接缝
