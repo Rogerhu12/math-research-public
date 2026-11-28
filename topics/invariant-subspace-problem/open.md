@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-W-entire-Astar-positive-2335-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Haar-moving-source-2340-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -129,7 +129,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 [同W首位域与正定来源能量](results/R271-appendix-same-w-first-block-domain-and-positive-schur-source-energy.md)已给Sh∈H iff整个偶块在H，准确费用Γ(u)=sup|〈Ju,JHz〉|²/||Kz||²；原N/Y正则化列的全物理范数不能隐藏该费。W仅付g0∈closure RanK*，续同u的Γ有限性及原1/16输出逆权，不换任意闭包来源。
 
 
-原Haar I/F、closureF=I、每非零列本性及同列强桥保。全Pθ平方分子已排；旧等权Q*/T/P/X每固定参数dist(L,G C′)≥1/M0，不能直接作B稠密乘子。B=closure(L C′)真BAI、M(B)=C′、L/CL/Pθ/RnPθ真Ω和整数逆共同图核保，C逆非regular。新[加权同Ω原二次曲线](results/R267-appendix-weighted-original-square-curve-in-one-norm-dense-denominator.md)采用j≥1加权原块，仍最低C²/γ偶，Σdν||(I−Fν)L||可和；准确尾L范数界及前缀C^e单位返真实B范数单位。固定v=QhatPθ及每非零u(s)=Xhat(s)Pθ均F∩Ω，||u(s)²−Cv²||≤常数|s|²，所有普通旗准亲和和原首位γ桥保。这里新v不同旧等权Q*和已排单Pθ；未得奇列一致界/强子列或实际平方源，普通格与一般flat继续。
+原Haar I/F、closureF=I及同列强桥保；全Pθ单平方分子已排，旧等权Q*/T/P/X的B范数乘子像非稠。B真BAI/M(B)=C′/Ω/整数逆核、加权同Ω平方曲线仍保。新[移动原来源平方误差预算与精确最小二乘](results/R267-appendix-moving-source-square-error-budget-stable-roots-and-exact-least-squares.md)不要求f_n有界/收敛：vf_n→循环p、u_nf_n→q强、ε_n||f_n||²→0，完整J配对给S0两列可闭及DomS²=DomS、S²=C；同首位奇偶使两K±强极限非零且对全C′湮灭，可m0=0直接超不变。原γL=L(I+ΔL)^−1付γB=B；b=PθγPθ、v=Qhat b、u=Xhat b均真F∩Ω且v奇，实际误差O(|s|²)，来源范数o(1/|s|)足够。原H+上Gs=Π+(v*v+u*u+|s|²I)给固定q的精确m_s(q)，m_s_n(q)→0等价三费用齐付；尚未得任何固定q/该极限/来源，不能用逐s最小化或Ω稠密替代。
 
 
 [闭平方根的实际gauge分母](results/R12-appendix-regularized-gauge-square-root-actual-flat-denominator.md)已给明确P=RQ与Y，完整C自伴性把PT有界返回PH入原域；奇幂根的R/Q本身也须平坦。继续支付同一未知根的实际GR=RT+Q接口及全C自伴域。R143只有原二阶乘子的该接口，不能把头像反根直接识别为它，也不能把一般平坦源变成分母。
