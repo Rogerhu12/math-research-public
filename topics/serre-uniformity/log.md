@@ -258,3 +258,9 @@
 - 原Serre留数和与canonical Bs平方相位给actual CM cross/γ²=−6m Serre，两个角色/完美对偶及已付Cartier秩识别余核。global原证/root全文核尺度、极点、非零及scope，未宣指定Tstar值或成对全p循环。纸面无执行。H/open逐字归档before-CM-Frobenius-source，压缩O1索引。
 - R1243真推b41a37f56fd15d52299cc89333ed2020b1bed269，末pull7be9bb54b3d8f8606f831dab1b52da8a1ff4cc72/23:14:37UTC，README空diff。主目标OPEN。
 - 本push规则：本地真实pull至 7f30c726ebf6fd6093e93897b0720ab64d07958d（2026-11-28T23:20:52Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1247 原p块prefix carry
+
+- 真实块比逐个保非单位斜率，模p²有限调和/分部才运输B的整前缀。每个q<N块所有T逐点整，双标记及块末完整；共同零仅消已付段，q=N二级异常不套旧公式。o1原证/root已全文逐项核起点、carry、所有极/零区和端点，纯纸面无数学执行。
+- R1244实际真推55a09150c6bab5360ee0e9575a0cd43fe01c6994。非快进立即重试共3次；三次实际FETCH/README空diff为ba1009ee6acb32671bdb6a81dc3f070566b2d4e7、e338693329f866891bf451f7b6dfda6e35ed52f5、7f30c726ebf6fd6093e93897b0720ab64d07958d（origin/main reflog分别23:20:26/37/50UTC，末即时规则stamp23:20:52UTC）。每次按相同两README，无force。主目标OPEN。
+- 本push规则：本地真实pull至 8bb3f9be5e3dd63979416c9a0240c60d919f467f（2026-11-28T23:25:40Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

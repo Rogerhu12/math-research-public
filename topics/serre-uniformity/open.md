@@ -40,7 +40,7 @@ R1148同一canonical cusp φ_h(Ξ5,9;14)、全global H¹L3/5/9生成及共享γ5
 
 R1234/36原K4经完整高半成为 $T_N=\sum_{r\le s\le N}A_sB_r$ 的显示unit倍（e=0），C(1/6)=6M1仍原第一jet。R1238原Bprefix F、FB全Cauchy及Hermite权给F−c=κS²C(−z−1/3)/V，网格F′=dunit但不传m点。R1240新literal T最小3、U最小2、共同4阶，只char0自由序列，不跨模p奇点搬初值。
 
-[R1241](results/R1241-original-second-resonance-and-marked-jet-plateaux.md)真正balanced Saalschütz长端p²、全分部及首zero p/3给S_K/p=(F(K)−c)/3（ℓ..5N+3）；e=0 iff S_m∈p²。外A五段估值保真极，e=K4=0 iff T_N=T_m=0 iff T_j全零于N..5N+3。R1243末区真实p斜率16/75及pA留数2/3、1/2，首跳无条件unit但全末端T_(p−1)=28TN/75+13Tm/25可抵消。每个范围均真实p整，不能借普通递推跳奇点。后续真正p-block的prefix carry、二级p²共振与原O1/actualTA跨源桥在推；共同零仍OPEN。
+[R1241](results/R1241-original-second-resonance-and-marked-jet-plateaux.md)真正balanced Saalschütz长端p²、全分部及首zero p/3给S_K/p=(F(K)−c)/3（ℓ..5N+3）；e=0 iff S_m∈p²。外A五段估值保真极，e=K4=0 iff T_N=T_m=0 iff T_j全零于N..5N+3。R1243末区真实p斜率16/75及pA留数2/3、1/2，首跳无条件unit但全末端T_(p−1)=28TN/75+13Tm/25可抵消。每个范围均真实p整，不能借普通递推跳奇点。[R1247](results/R1247-original-regular-prime-blocks-and-prefix-carry.md)原模p²的prefix carry准确为S_(qp−1)/p=q b_q(F(−1)−c)，每个q<N块全部T逐点整；双标记与块末分别为h_q TN、h_q(TN+L_qD)及h_q[(1−J_q)TN+(L_q−J_q)D]。原双零遂消所有这些段/块末；q=N首次二级分母另算，不跨奇点。共同零仍OPEN。
 
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 
