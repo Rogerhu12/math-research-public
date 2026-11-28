@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：b5c0bb7d490e100aef4904aaedbf48ed9706cdb7**（2026-11-28T23:40:20Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：c8e4108224b1da2ba00b1d29bbfc7783a47ea862**（2026-11-28T23:42:27Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。23:26UTC执行环境失联，临时克隆/候选盘丢失；候选小文本blob保全。23:37UTC重建部分clone（blob:none、depth256）、原路径并真pull，后续恢复CLI推送；按根规则8仅用已授权GitHub集成传小文本，集成只准备不可变候选，既有serre-astra24-publication公开Actions作真实部分clone/pull、README差异检查、commit和非快进立即rebase/push；不改publisher路径边界。PAT不进集成。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
 
@@ -23,6 +23,8 @@ R1131–81原class4/proper杯积/Heis全塔、ordered/BCH、全CM参考、三Bra
 R1194原Dixon/Hahn与指定e/K4、R1225–40的全Cauchy/高半/prefix Hermite/最小阶沿H前态及open。原e只付U_N=0，不能把不同矩相同；自由char0最小阶不跨模p奇点。旧WZ run46182457620/job141094852232：τ1/2无末shift、τ3求核3510.18秒timeout、τ4未试；不重跑。
 
 R1234/36在e=0时K4为显示unit×原三角T_N；R1241 balanced长端p²和prefix给S_K/p=(F(K)−c)/3，e=K4=0 iff T_N=T_m=0 iff N..5N+3整段零。R1243末区首跳unit但终点28TN/75+13Tm/25可抵消。R1247真正模p² carry S_(qp−1)/p=q b_q(F(−1)−c)，q<N每块所有T整；双标记h_q TN、h_q(TN+L_qD)及末端h_q[(1−J_q)TN+(L_q−J_q)D]。q=N二级分母单列，不能越奇点。共同零仍OPEN。
+
+[R1248](results/R1248-original-first-secondary-double-pole-and-next-digit.md)全部t<K*=(p²−1)/6的字面T_t整，K*首次二级分母给恰二阶极且p²T_K*单位。完整末端p²T_L=−6h_N(T_N+D)仍可抵消；真实模p²短源p²T_L=(pA_K*)(pB_K*)V_N°，整性恰V_N°∈p²。无条件W_N=6V_N°仅modp，原双零不控制下一位。
 
 ## O2：原Gaussian全mask与真实低半forcing
 

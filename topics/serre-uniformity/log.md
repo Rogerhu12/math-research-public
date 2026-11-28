@@ -276,3 +276,9 @@
 - 原Mχ与真实transported formal参数直接给至多三次，Cartier保A_(p(p−5))=A_(p−5)^p，最高项原G_(p−5)(E_e)单位。i-homothety及Frob锁L/M∈Fp，真实两twist逐系数连常数补偿；符号方差分异二次特征，S0不退化。o2原证/root核全部因子、Lucas、first lift与原两README，纸面无执行。
 - R1245既有publisher run46202289564/job141156990324 success，source d2f3af2f9d1c1e0f84c438491c6b65b47ef2196b，实际真推f9dd68aacb3de7ecadf479ad38a6c26d695582ab。两次实际pull/README空diff为1dc9619e4a4d6c62f0082f6a6556373804de5d1d/23:35:04.368113、22de1ff2b9fa8b4ad2eccee8be7caa782adba3f0/23:35:23.529991UTC。未改publisher边界。环境恢复后新部分clone与原symlink恢复，全部7个candidate hash与已存blob相同；实际pull ed7164aa36a869429d6b4a73cca639c2c71d2653/23:37:29.691754UTC，两README空diff。结尾在非repo cwd的status报错不影响已成功pull/receipt，随后在真repo status洁净。
 - 本push规则：本地真实pull至 b5c0bb7d490e100aef4904aaedbf48ed9706cdb7（2026-11-28T23:40:20Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1248 首二级极与原谱短源
+
+- q=N的原前缀合法保到K*−1，全部先前T整；首p²/6双分母给pB=−b_N F_B/2、pA=−12a_N ResA，首T二阶极。完整末端保全部留数，模p²原比值在K*=−1/6+p²/6准确转V°；原HC有限递推及末端只给W_N=6V° modp，不假完整端点整。o1原证/root纸面逐项核p斜率、端点、字面比值及HC.21–23。
+- R1246真推9fc40e6dbd54dba0e3ecea0a9ab57fde525a4da1，实际pull b5c0bb7d490e100aef4904aaedbf48ed9706cdb7/23:40:20UTC，两README空diff。候选从远端已核blob原样恢复，无旧数学窗口重跑。主目标OPEN。
+- 本push规则：本地真实pull至 c8e4108224b1da2ba00b1d29bbfc7783a47ea862（2026-11-28T23:42:27Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
