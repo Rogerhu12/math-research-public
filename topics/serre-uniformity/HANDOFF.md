@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：0e5c72db168fdb0298271d404a792825ea500623**（2026-11-28T22:53:37Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：9cd32c2b9c8dfc7c5ff7cd0a45bcedb86dbbdbed**（2026-11-28T22:56:53Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
 
@@ -54,7 +54,7 @@ R1221第二PD给redD=A_aT，2n非零Smithunit；actual CM image识别kerT为饱�
 
 [actual CM交叉探针](notes/2026-11-28-actual-CM-cross-Gram-fixed-probe-receipt.md)run46195606859/job141135977211，source2a08c8018247dcbefff3c196114bf4123ee4e41a，0.168秒，59/71/83 actual S+ cross=9/11/76，原Gram与独立过定原函数/trace吻合。只有限证据，不重跑/扩扫或假CM自范数unit。
 
-[R1233](results/R1233-actual-whole-MW-Cartier-period-and-paired-CM-criterion.md)完整原周期L(T)=[Y^(n+1)]T/A及同一κ，实际对偶次序号ε²消掉，给完整 $T_\lambda=d\kappa/\gamma^2(b^2t_--t_+)$。t+=G+⁻¹A_Cᵗℓ−、t−=G−⁻¹B_Cᵗℓ+，G+B_C=A_CᵗG−，Cartier两块及Frob全保。已付odd-Q wholeMW族在输入成对为b²(A_CB_C)^jt−−(B_CA_C)^jt+；同一个n维矩阵迫j<n生成。混合首中心共用原CM单位旗标。仅当其完整D-return的前n jets列空间含最后基向量时，才得H(w)/w全盘unit。全p该条件仍未付；两deck可抵消，不能只读一个分量。下一新有限probe准确读这个完整条件，与旧cross/jet窗口不同。
+[R1233](results/R1233-actual-whole-MW-Cartier-period-and-paired-CM-criterion.md)完整原周期L(T)=[Y^(n+1)]T/A及同一κ，实际对偶次序号ε²消掉，给完整 $T_\lambda=d\kappa/\gamma^2(b^2t_--t_+)$。t+=G+⁻¹A_Cᵗℓ−、t−=G−⁻¹B_Cᵗℓ+，G+B_C=A_CᵗG−，Cartier两块及Frob全保。已付odd-Q wholeMW族在输入成对为b²(A_CB_C)^jt−−(B_CA_C)^jt+；同一个n维矩阵迫j<n生成。混合首中心共用原CM单位旗标。仅当其完整D-return的前n jets列空间含最后基向量时，才得H(w)/w全盘unit。全p该条件仍未付；两deck可抵消，不能只读一个分量。[新完整法向探针](notes/2026-11-28-actual-whole-MW-paired-CM-criterion-probe-method.md)已准备：仅公开既有Actions，固定59/71/83，两period独立读、原Q逐基逐根、完整两deck paired jets最后列入像；110/120秒，接受零/失败条件。请求推送后读取真实run回执，不重跑旧cross/jet窗。
 
 ## O3/O5/O6及永久边界
 

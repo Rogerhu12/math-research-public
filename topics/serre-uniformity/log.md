@@ -181,3 +181,10 @@
 - o2原证，root逐式核原热式、阶乘、Wilson、log精度、最高系数及同一Legendre尺度。保actual twist、I/Sreg与所有mask，不附送非零。R1233乘积逗号仅改TeX薄空格，纯排版不变公式。全文纸面，无数学执行。
 - R1234真推69b310c3522afad69e04a5de543927d567fd9756，末pull541617e1568ae8437a227ba4293da80ad033a141/22:52:08UTC，两README空diff。主目标OPEN。
 - 本push规则：本地真实pull至 0e5c72db168fdb0298271d404a792825ea500623（2026-11-28T22:53:37Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：新R1233完整whole-MW/CM探针请求
+
+- 只对新actual paired criterion执行固定59/71/83；完整两deck、原period两种独立读取、canonical Gram及Q逐根核、n步paired界、真实最后jet入像。接受零值，不预设单位。只复用旧脚本通用函数，不调用旧probe主程序。标准库110/120秒；所有数学执行限公开Actions。
+- 本地仅写/读源码与文件SHA，未运行/import/compile数学程序。既有workflow运行时核新脚本、helper、两README；新数学MD仅metadata pins，范围明确。R1233剩余一处乘积逗号改薄空格，纯排版。
+- R1235非快进立即再pull/rebase后真推feb8d33419e9c0cabaa6c4601f908cc295af21a9，末pull0e5c72db168fdb0298271d404a792825ea500623/22:53:37UTC，attempt2，两次README空diff。主目标OPEN。
+- 本push规则：本地真实pull至 9cd32c2b9c8dfc7c5ff7cd0a45bcedb86dbbdbed（2026-11-28T22:56:53Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

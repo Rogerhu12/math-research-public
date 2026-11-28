@@ -3,38 +3,39 @@
     "root": "539f1ea02feb8a63c5aa734ed560ab6ecbf3ff7f570212e46788413bb072f444",
     "topic": "6ce1403bd2d2587bb9cca70bd0095a1264b1167fe2c4b62f0652ae671e6277a5"
   },
-  "rules_last_read_commit": "e9dd240a5d5493c3a707a337086d01dd49496866",
-  "execution_attempt": "New actual CM cross-Gram first defined by R1218–R1223. Fixed p=59,71,83; no old SS log, jet window, or WZ computation is repeated.",
+  "rules_last_read_commit": "0e5c72db168fdb0298271d404a792825ea500623",
+  "execution_attempt": "New actual whole-MW paired Cartier/complete period/CM flag criterion from R1233, fixed 59,71,83. Does not call or repeat old cross-Gram, SS-log, jet or WZ computations.",
   "computations": [
     {
-      "name": "new-actual-CM-cross-Gram-and-independent-primitive-trace",
-      "script": "r1223_actual_cm_cross_gram_probe.py",
-      "script_sha256": "bbe1f1ebd43018eddf7175628990d812002c41c52c919078c7ac2e885d926ca0",
+      "name": "new-actual-whole-MW-paired-Cartier-period-CM-criterion",
+      "script": "r1233_actual_whole_mw_cm_flag_probe.py",
+      "script_sha256": "54f0ddfe59be5caf43a0bea243854486b6bc36c52e774f88da99af6975f213c2",
       "arguments": [],
       "wrapper_timeout_seconds": 120
     }
   ],
-  "source_sha256": {},
+  "source_sha256": {
+    "scripts/r1223_actual_cm_cross_gram_probe.py": "bbe1f1ebd43018eddf7175628990d812002c41c52c919078c7ac2e885d926ca0"
+  },
   "mathematical_sources": [
-    "R1220 actual polarization and canonical Gram, published 02e75dd9b44296c520b3eed92df2fe65f4eaef50",
-    "R1221 actual saturated CM kernel, published f3c4b9c3b85f2453a90a9dfca49cfc830b405559",
-    "R1222 original complete log and primitive actual normal, published 4ec30cb7ca829798f87f95b642ed15eb9ada0b36",
-    "R1223 actual high-PS first-PD operator and CM polynomial coordinate, published 6121e529cf1217c3e95c624d4041b759520fcfbb",
-    "R1224 complete actual MW annihilation, published 0eeb9a8b76f96dd84e217fcee62c0e248cdaebe4",
-    "2026-11-28-actual-CM-cross-Gram-fixed-probe-method.md"
+    "results/R1220-original-pure-BT-polarization-and-integral-Lie-Frobenius-form.md",
+    "results/R1223-original-high-PS-first-PD-and-explicit-pure-Lie-operator.md",
+    "results/R1224-original-pure-model-complete-MW-annihilation.md",
+    "results/R1229-original-CM-Cartier-primitive-and-Frobenius-trace.md",
+    "results/R1233-actual-whole-MW-Cartier-period-and-paired-CM-criterion.md",
+    "notes/2026-11-28-actual-whole-MW-paired-CM-criterion-probe-method.md"
   ],
   "mathematical_source_file_hashes": {
     "results/R1220-original-pure-BT-polarization-and-integral-Lie-Frobenius-form.md": "2871ebf8b9ca23e1733145e555f98ce66d30f18729c00a5d38357349174a0c0a",
-    "results/R1221-original-pure-Hodge-graph-and-saturated-CM-centre.md": "f74ae578d1593eec931cc16ca65aa3457c9606250bb9768ac310a17dc02b0377",
-    "results/R1222-original-pure-integral-alternating-form-and-primitive-normal.md": "d325ec58b795ccaa29a9e62a5e29be8479011d4561ef2b2ae00eb4aac4752bd1",
     "results/R1223-original-high-PS-first-PD-and-explicit-pure-Lie-operator.md": "9bf7f3517bf49c613b239b5f7560e7cac1cfb7839700b7f8dc63bffd6be2f989",
     "results/R1224-original-pure-model-complete-MW-annihilation.md": "49bec0004cf7698cc7bbc935fb659f6a1ef7b435648a8707c9ea2a1478b00940",
-    "notes/2026-11-28-actual-CM-cross-Gram-fixed-probe-method.md": "e521685f15ad2fb9dea958b545f6103eec805851cf8d0fa8ae14000f02cb3e61"
+    "results/R1229-original-CM-Cartier-primitive-and-Frobenius-trace.md": "b76dc82f613e0e48fe343332378072a4da33f1636c2b47567352b5d61884a2c3",
+    "results/R1233-actual-whole-MW-Cartier-period-and-paired-CM-criterion.md": "4859b1248d813cc48826422fd2e5bbe67cdf5ef4bef978a61f1325705ebca91c",
+    "notes/2026-11-28-actual-whole-MW-paired-CM-criterion-probe-method.md": "0bfc07c93e5bbddb11492cdd4e38d8129be26db5a3abe64efe87d17da1ade0c1"
   },
-  "source_hash_scope": "Script and both README hashes are checked by the existing workflow. Mathematical source file hashes below are metadata pins; this workflow does not runtime-check those result files.",
-  "runtime": "CPython standard library. Exact F_p^2 with i^2=-1. No mathematical execution outside public GitHub Actions. Script hard scope three primes, 110 seconds; wrapper 120 seconds.",
-  "fixed_scope": "Original monic Q, every simple SS root, canonical B_s squared and Frobenius, unique triangular T_A/Tstar, independent overdetermined global primitive, full Wronskian derivative checks; canonical actual Gram versus independent primitive trace.",
-  "acceptance": "All roots and denominators checked, both readings agree, output is in F_p, zero exit required. Zero cross or self values are valid outcomes; no nonvanishing assumed.",
-  "storage": "Only script, method, parameters, run/job and stdout hash recorded; no recomputable raw arrays, artifacts, or Releases.",
-  "mathematical_boundary": "Finite exploratory actual cross-Gram values; no all-prime nonvanishing, CM self-norm unit, Abel-jet unit, whole-disc exclusion, or Serre completion."
+  "source_hash_scope": "Workflow checks new script, imported helper and both READMEs. Mathematical MD hashes are metadata pins only; existing checkout does not include those new result files.",
+  "runtime": "Standard CPython, exact Fp and Fp2, fixed 110 seconds; public Actions only; no files or network.",
+  "acceptance": "All original matrix and independent period checks pass. Any whole CM jet rank and either target-column outcome are valid. No rank or nonvanishing assumed.",
+  "storage": "No raw arrays, artifacts, Releases. Only script/method/request/source pins, run/job and five-line stdout digest.",
+  "mathematical_boundary": "Finite evidence only; no all-prime unit, general whole-disc exclusion or Serre completion."
 }

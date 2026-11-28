@@ -124,7 +124,7 @@ $$
 G(T,U):=\frac{\mathscr B(v_T,v_U)}{\gamma^2}
 =\frac{3m^2}{2}\sum_{A(s)=0}
 \frac{\mathfrak B_s^2\,T(s)U(s^p)}
-{r_sA'_s,r_{s^p}A'_{s^p}}.
+{r_sA'_s\,r_{s^p}A'_{s^p}}.
 \tag{1233.12}
 $$
 必须保留 $s^p$。自然 $\delta$ 对 $\mathscr B$ 自伴，两个不同角色正交；$\mathscr B$ 完美，所以两块 Gram $G_+,G_-$ 都可逆。它们在上述 $\mathbf F_p$ 基中落在 $\mathbf F_p$，因为所有原多项式系数及完整根集稳定于 Frobenius，且 $\mathfrak B_s^2$ 被 Frobenius 固定。
