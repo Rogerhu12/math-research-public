@@ -25,3 +25,11 @@
 - 同步保存既有公开run46182457620/job141094852232真实短回执：τ1/2有限证书范围完成且无末shift非零递推，τ3在QQ(N)求核3510.1804614589996秒触发AlarmInterrupt，τ4未试；实际checkout/pins/镜像/预算完整保留。只消费日志，无重跑、不把timeout说成无核。
 - §9.14已由公开publisher run46188042217/job141112274844真实推983b2c2af8bc9a0b65fe09fb07614707d3dfe913；实际两次pull均至e51dcb13cd094cfdd67bc764558c66108105673c（20:45:28.696274、20:45:46.602458UTC），两README diff为空，attempt1成功。
 - 本push规则：公开Actions真实pull至 7ad512cb88d5d49bf4bc5e8571d67cc4c9d8e698（2026-11-28T20:48:05.231982+00:00），两README diff为空；本次真实git推送，主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1217
+
+- 从已实际存在的原纯最高商与其BT映射出发，good-reduction comparison和tame整平均给实际crys只有±a。source在合法S₀=R/(π^(2m))上的Hodge图因角色次数真常值；同一crys的f为特殊矩阵常基变换。R1216完整first-PD核仅db/u（权a−1），故f_k*Fil=0，实际全拉回在π2m内。
+- 用R1215的实际独立基Ω_j、H=Ω_A/π：+a源的W系数及πW centre一次项均被杀，精确落p qΓ±；−a源落π2m qΓ±。没有宣等式、系数unit、任意p同源权不变或whole-MW法向单位。
+- global原证，候选316fb946c3f0c72fd3a544e8a39500e3399277e5；root/o2独核PD关系、稳定补空间全部角色次数、同一晶体矩阵、两种实际饱和基和GM特殊标记比较。全文纸面，无数学执行。
+- §9.15和真实WZ回执已由run46188246138/job141112912431推89948fd1958295027dd67b46b88a15a093d2c867；真实pull两次至7ad512cb88d5d49bf4bc5e8571d67cc4c9d8e698（20:47:50.818045、20:48:05.231982UTC），两README diff为空，attempt1成功。
+- 本push规则：公开Actions真实pull至 8678cc92fe91e2a9684485c1987e12310803701b（2026-11-28T20:50:44.012266+00:00），两README diff为空；本次真实git推送，主目标OPEN。

@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原实际纯最高商的全小 PD 拉回消失与正权 p 整除（已证明，R1217）**：[R1217](results/R1217-original-pure-quotient-cotangent-divisibility.md)对同一实际纯最高商f，纯crys只有±a且tame整平均保实际格；合法S₀=R/(π^(2m))中Fil真常值。R1216首图核db/u权a−1，故f_k*Fil=0，再同一常数晶体迫全部f*ω⊂π^(2m)Λ。R1215实基准确给+a拉回∈p qΓ±、−a∈π^(2m)qΓ±；Ω_A=πH的一次项也被杀。不宣包含为等式，不定任意非CM格的权/CM首中心，不代whole-MW单位。
+
 - **原右因子输出的下一首极与第二个必要前导因子（已证明，R1194 §9.15）**：[R1194 §9.15](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)真实J=HW在0≤K<m−1全p整；W_m旧s=ℓ行的Saalschütz值准确零，新s=m,r=0项给pW_m=(−1)^m8(m!)²/[(4/3)_m(3/2)_(m−1)]单位。故pJ_(m−1)=(−1)^m2(m!)²/[9(4/3)_m(3/2)_(m−1)]单位；任何W递推阶τ≥2，leading必含(3K+3τ+2)²(2K+2τ+1)。未把e/W_N两零转成J的足够初值，实际源与共同零仍开。
 
 - **原首极后的完整 Gauss 留数带与必要多项式右因子（已证明，R1194 §9.14）**：[R1194 §9.14](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)同原W在首极后0≤j≤N准确有pW_(ℓ+j)=R₀(5/6)_j(1/2)_j/(j!)²且全unit。先固定j再取无穷p得到严格Q(K)恒等式，故任意固定多项式递推L=QH，H=(K+5/3)²E−(K+3/2)(K+7/6)。最高极阶首末槽证明Q也为多项式，leading必含(3K+3τ+2)²；§9.13的一重前提不发生，不能据其条件式宣unit强迫。实际J=HW仍需原双和读取，未认作𝒰或原e/K₄；共同零未排。

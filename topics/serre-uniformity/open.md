@@ -140,6 +140,8 @@ R1007 三挠 Picard/自伴性迫原对应高度在ℓ²，R1008 全有理 End �
 
 [R1216](results/R1216-original-highest-mixed-first-PD-Hodge-cross-matrix.md)在原整E_m实际BT的S=R/(π²)合法PD上，完整first-Hodge图仅generic H_g↔highPS H_b两块。原绝对Čech h_flat=−πρa/w与−Res给K(L,T)=2mΣτ_sL_sT(s)/(r_sA′_s)=m²ΣS(s)T(s)/(r_sA′_s²)，全SS评价使K完美；反向恰转置。全部图为[[0,K,0],[Kᵗ,0,0],[0,0,0]]，核恰centre db/u；自然相反deck和旧块分别n+1,n,n。原mixed BT不是模π²常数；不据此将q延成整BT或认ambient饱和为actual纯Lie。
 
+[R1217](results/R1217-original-pure-quotient-cotangent-divisibility.md)对同一实际纯最高商f，纯crys只有±a且tame整平均保实际格；合法S₀=R/(π^(2m))中Fil真常值。R1216首图核db/u权a−1，故f_k*Fil=0，再同一常数晶体迫全部f*ω⊂π^(2m)Λ。R1215实基准确给+a拉回∈p qΓ±、−a∈π^(2m)qΓ±；Ω_A=πH的一次项也被杀。不宣包含为等式，不定任意非CM格的权/CM首中心，不代whole-MW单位。
+
 ## O5：原固定 Y 的有效断点
 
 R805–930 固定源/全jets/两图/Norm/trace/锚/运行 pins 见[逐字前态](open-archive-2026-11-28-before-exact-Lame-conjugation.md)沿链，不重算。R907原四artifact真404，producer_inputs_pending；不能据摘要重造数组。五目标128→672、E2176九NormΦ/两端格仍需原 producer。未付 real Rcal I_Z³、YP/FM128/634、508主部rank507、P1 c/a、原σ/cY、活跃eη、d/N、nonp/Poincaré/splitting。R870的16ni/1959位d*须合法好约化非零；YL1=0非rank0、UE=dY+2period、End⁰G=F、torus≥g+1、μ3qφ*=0均不删Y。

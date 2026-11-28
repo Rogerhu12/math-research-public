@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：7ad512cb88d5d49bf4bc5e8571d67cc4c9d8e698**（2026-11-28T20:48:05.231982+00:00；本公开Actions真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：8678cc92fe91e2a9684485c1987e12310803701b**（2026-11-28T20:50:44.012266+00:00；本公开Actions真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
 
@@ -51,6 +51,8 @@ H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Rel
 [R1212 §8](results/R1212-original-arithmetic-quadratic-twist-and-highest-Frobenius.md)R575实际+κ4家族的highest CM仅k=m，固定系数槽正deck一线。R390完整BT特殊来源给余切−a；全q级数g_m⁺≡Θ_q^(m−1)h₄⁺ modp含全部坏指标。actual CM商拉回generic系数π^(2m)W、centre π^pW，故π^(−2m)f*ω_CM∈qΓ+；不宣d单位或CM=S+/A，不用Lie inclusion冒充quotient微分上界。
 
 [R1216](results/R1216-original-highest-mixed-first-PD-Hodge-cross-matrix.md)在原整E_m实际BT的S=R/(π²)合法PD上，完整first-Hodge图仅generic H_g↔highPS H_b两块。原绝对Čech h_flat=−πρa/w与−Res给K(L,T)=2mΣτ_sL_sT(s)/(r_sA′_s)=m²ΣS(s)T(s)/(r_sA′_s²)，全SS评价使K完美；反向恰转置。全部图为[[0,K,0],[Kᵗ,0,0],[0,0,0]]，核恰centre db/u；自然相反deck和旧块分别n+1,n,n。原mixed BT不是模π²常数；不据此将q延成整BT或认ambient饱和为actual纯Lie。
+
+[R1217](results/R1217-original-pure-quotient-cotangent-divisibility.md)同一实际纯商crys仅±a，合法R/(π^(2m))的Fil真常值。首图核db/u权a−1迫f_k*Fil=0，同一常数晶体给f*ω⊂π^(2m)Λ；实基再给+a拉回∈p qΓ±、−a∈π^(2m)qΓ±。尚非等式或任意同源格权/whole-MW单位。
 
 ## 其它入口与禁止重做
 
