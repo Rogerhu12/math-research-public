@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：8583440a2a623618191df6639de01cdd8004bb88**（2026-11-28T20:31:24Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：7c2a65fedffcee2e4892ed08a2fcb174bfcf37cc**（2026-11-28T20:37:27Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H逐字前态](handoff-archive-2026-11-28-before-Hahn-first-pole.md)、[最新open前态](open-archive-2026-11-28-before-principal-CM-auxiliary.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H逐字前态](handoff-archive-2026-11-28-before-highest-first-PD.md)、[最新open前态](open-archive-2026-11-28-before-principal-CM-auxiliary.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：完整一般p与原实际算术来源
 
@@ -38,25 +38,19 @@ H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Rel
 
 [R1182–91](results.md)同C/β的FP首项、全尾、CM高度、实际q*、双向同源/挠点网格/格损失至多一p均付；巨大有效界不代jet unit。原t=p³w和rU_r∈Λ保留。F0含E=Q(ζ_(p+1)+ζ⁻¹)，p全裂，u=[F0:E]的Lie/Tate槽2u/4u；AST非零不代单位。指定C、whole MW饱和格不可用消单一P替代。
 
-[R1193–1208](results.md)原最高E_m=τ_m+PS_(m−1)、η=S db/(uA)、全部normal/有限Picard和CM旗标已付。canonical τ=B²、C_s²=γ²/B^(2p)、ν保持；R1199§6漏static node已更正：32m c_mν/Q0²仅SS，完整V(T*)=−8·2^mν/Q0²。static σ=(1+A_tail z^(4g))^(−3aξ)及两个接口保留；Htop(Q)=−4·2^mA^L、Htop(R)=−8c_mA^L，原CM截面全O/(p)锁Q。旧探针只消费。
+[R1193–1208](results.md)同最高E_m=τ_m+PS_(m−1)、全部normal、finite Picard与CM旗标已付。原canonical τ=B²、C_s²=γ²/B^(2p)、ν保。R1199漏static node已由R1208更正：32m c_mν/Q0²仅SS，完整V(T*)=−8·2^mν/Q0²；原static σ与两个接口、CM截面全O/(p)锁Q保。旧窗口不重跑。
 
-原负qΓ整分裂；PS临界Ubar=−iq₂/4，actual返回C(T)=−3γ²𝒟T，𝒟=r∂²−4b²∂−9b/4。imC=ker𝔠，𝔠(S)=[B^(2n+1)]r^(2n+2)QS且𝔠(1)unit；full-six/p两平方类ε保δ重数，rank qΓ=n、bot:qΓ/p≅ker𝔠，高PS返回给原整基。原df_T=𝒟T db/(uA)的SS p阶/简单主部均保，exact不删p极。同底lift自由度、临界N矩阵及原相位沿前态。
+[R1204–05](results.md)原PS临界Ubar=−iq₂/4及actual返回C(T)=−3γ²𝒟T已付，𝒟=r∂²−4b²∂−9b/4。负T∈b²k[B]≤n−1的像恰ker𝔠，𝔠(S)=[B^(2n+1)]r^(2n+2)QS、𝔠(1)unit。actual pure负rank=n，bot:qΓ−/p≅ker𝔠且返回给整基。R1206显式df_T=DT db/(uA)的SS p极/简单极全保，不因exact删极。
 
-[R1209](results/R1209-original-complete-RC-CM-contraction-and-endpoint-readout.md)负S的全部SS regular与三CM analytic项严格相消，6/t及static顶项全付，完整V_m(S)=−8·2^mν e_n(S)/A1，E_S=−v²F³S/A1，t=vG/F。同actual返回E_DT=−(tT/A)″，e_n(DT)=−(m+1)(m+2)[t^(m+1)]T/A；C还乘−3γ²。不据此跳过实际Lie。
+[R1209–10](results.md)同一完整V_m(S)=−8·2^mν e_n(S)/A1，E_S=−v²F³S/A1、t=vG/F；所有SS regular与三CM analytic严格消，6/t/static全保。actual返回E_DT=−(tT/A)″。T₀=b²r^(n−1)给V(C(T₀))=γ²2^mν45343/(35840Q0²)单位，45343=166²+3·77²付全p支。其CM profile恰二次且w²unit，b²首CM−41/4给aggregate二列unit；不代F0-balanced或whole-MW。
 
-[R1210](results/R1210-original-pure-cuspidal-return-log-unit.md)T₀=b²r^(n−1)实际pure返回的完整V=γ²2^mν45343/(35840Q0²)单位；45343=166²+3·77²、p≡2mod3付全分支。V|ker𝔠本原。§7同一CM profile恰二次且w²unit；b²首CM值−41/4给(V,首CMλ)aggregate单位minor，仍不代F0-balanced/指定C/whole-MW。
+[R1211、R1213–15](results.md)q在整个最高σ=a=m²的Γ_all整分裂。正deck须保全首centre S=bP≤n含A；完整V⁺仍−8·2^mν e_n/A1。原CM第二normal2p−1的完整二维角经Θ²给actual S_T=−3γ²DT，包括A系数；good τ_CM²A_tail=−12γ²锁b1。D单位三角给qΓ+/p≅b k[B]≤n与actual整基。全CM profile核S+=b(B−1)^n真有pure lift、完整V⁺=−8·2^mν/A1²单位，但未认CM/nonCM。首S=A的Ω_A在全special零，Ω_A/π完整special=db/u；Lsat,+/(RqΓ+)=R/(π)，special权a(n份)、a−1(1份)，负RqΓ−已饱和。仅ambient Hodge交，不代actual Néron/BT。
 
-[R1211](results/R1211-original-whole-highest-character-projector-integrality.md)q在全部最高σ权m²角色格Γ_all整并分裂，正/负/旧deck均含。新增πdb/u的SS pole m与高PS次数界已付。不能称整个R-Hodge/BT已split；正例外的实际返回与环境饱和现沿R1214–15。
+[R1212 §§1–7](results/R1212-original-arithmetic-quadratic-twist-and-highest-Frobenius.md)两pairing平方类ε是actual Jac(1,−1)，完整G-multiplicity Vm/V1由χ_(−p)真twist保δ/CM身份，回N线仅有理。最高Čech Ff_h=−Aω_h/4；τ=B²使α纯置换，Π²=−p。原generic B(f̃_s,f̃_t)=3γ²B_s²·1_(t=s^p)/2，k双线性且δ自伴。未付pure限制/actual Lie。一般p同源不保tame Hodge jumps（[Halle–Nicaise §4.5–6](https://ems.press/content/serial-article-files/26137)，p.952），不能从有理twist直接传整余切权。
 
-[R1212](results/R1212-original-arithmetic-quadratic-twist-and-highest-Frobenius.md)原两平方类ε是actual Jac(1,−1)，完整G-multiplicity Vm/V1由χ_p=χ_(−p)真twist，保δ与CM/nonCM；回N线仅有理。highest Čech给Ff_h=−Aω_h/4；τ=B²使α纯置换，Π²=−p。原B(f̃_s,f̃_t)=3γ²B_s²·1_(t=s^p)/2为k双线性、δ自伴。只付generic ambient Gram，未付pureLie限制。
+[R1212 §8](results/R1212-original-arithmetic-quadratic-twist-and-highest-Frobenius.md)R575实际+κ4家族的highest CM仅k=m，固定系数槽正deck一线。R390完整BT特殊来源给余切−a；全q级数g_m⁺≡Θ_q^(m−1)h₄⁺ modp含全部坏指标。actual CM商拉回generic系数π^(2m)W、centre π^pW，故π^(−2m)f*ω_CM∈qΓ+；不宣d单位或CM=S+/A，不用Lie inclusion冒充quotient微分上界。
 
-[R1213](results/R1213-original-positive-deck-complete-log.md)actual正deck最高Ω须保整个首centre S=bP≤n，含全纯A方向；同S才给lift独立。SS保λ₀=−6/r，原RC界3p−3；CM analytic Σξ²Lξ=3L₀、static Σaξξ²=3，完整V⁺=−8·2^mν e_n(S)/A1。该文原留的actual返回A系数现由R1214支付。
-
-[R1214](results/R1214-original-positive-PS-return-and-pure-centre-isomorphism.md)actual正PS Ω_T=π⁻ᵖUΨ_T的完整S_T=−3γ²𝒟T，包含A系数。CM第二normal 2p−1的完整Sym^(5p−3)det^(m−1)角恰2维，R1203矩阵经Θ²运输杀全部低极线；原τ_CM²A_tail=−12γ²锁b1。D单位三角给qΓ+/p≅b k[B]≤n与actual整基。全CM轮廓核S+=b(B−1)^n有pure lift，完整V⁺=−8·2^mν/A1²单位；CM/nonCM身份与whole-MW仍未定。
-
-[R1215](results/R1215-original-highest-cuspidal-ambient-Hodge-saturation.md)取actual正Ω_A首centre=A，全部generic值/centre零层/CM零层/有理链均零，故Ω_A∈πΛ；Ω_A/π完整special恰db/u，惯性a−1。其余n个generic底与它独立，饱和约化+Nakayama给Lsat,+=ΣRΩ_j⊕RΩ_A/π、Lsat,+/(RqΓ+)=R/(π)，角色a(n份)、a−1(1份)；负RqΓ−已饱和。这里只是原ambient Hodge交及代数对偶，不把它称实际Néron Lie/BT，不由generic Gram完美推pure限制完美。
-
-[R1212 §8](results/R1212-original-arithmetic-quadratic-twist-and-highest-Frobenius.md)按R575实际+κ4家族，最高Vm的CM标签仅k=m，固定系数嵌入上一条正deck线。原完整BT给余切权−a；正确扭向固定h₄⁺满足全q级数g_m⁺≡Θ_q^(m−1)h₄⁺ modp，含全部坏指标。真实CM商f的最高余切拉回在R1215饱和基上generic系数∈π^(2m)W、centre系数∈π^pW，故π^(−2m)f*ω_CM∈qΓ+。不宣这些系数unit，不把CM线认作S+或A，也不将Fourier同余代实际中心比较。
+[R1216](results/R1216-original-highest-mixed-first-PD-Hodge-cross-matrix.md)在原整E_m实际BT的S=R/(π²)合法PD上，完整first-Hodge图仅generic H_g↔highPS H_b两块。原绝对Čech h_flat=−πρa/w与−Res给K(L,T)=2mΣτ_sL_sT(s)/(r_sA′_s)=m²ΣS(s)T(s)/(r_sA′_s²)，全SS评价使K完美；反向恰转置。全部图为[[0,K,0],[Kᵗ,0,0],[0,0,0]]，核恰centre db/u；自然相反deck和旧块分别n+1,n,n。原mixed BT不是模π²常数；不据此将q延成整BT或认ambient饱和为actual纯Lie。
 
 ## 其它入口与禁止重做
 

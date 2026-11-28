@@ -134,6 +134,8 @@ R1007 三挠 Picard/自伴性迫原对应高度在ℓ²，R1008 全有理 End �
 
 [R1212 §8](results/R1212-original-arithmetic-quadratic-twist-and-highest-Frobenius.md)按R575实际+κ4家族，最高Vm的CM标签仅k=m，固定系数嵌入上一条正deck线。原完整BT给余切权−a；正确扭向固定h₄⁺满足全q级数g_m⁺≡Θ_q^(m−1)h₄⁺ modp，含全部坏指标。真实CM商f的最高余切拉回在R1215饱和基上generic系数∈π^(2m)W、centre系数∈π^pW，故π^(−2m)f*ω_CM∈qΓ+。不宣这些系数unit，不把CM线认作S+或A，也不将Fourier同余代实际中心比较。
 
+[R1216](results/R1216-original-highest-mixed-first-PD-Hodge-cross-matrix.md)在原整E_m实际BT的S=R/(π²)合法PD上，完整first-Hodge图仅generic H_g↔highPS H_b两块。原绝对Čech h_flat=−πρa/w与−Res给K(L,T)=2mΣτ_sL_sT(s)/(r_sA′_s)=m²ΣS(s)T(s)/(r_sA′_s²)，全SS评价使K完美；反向恰转置。全部图为[[0,K,0],[Kᵗ,0,0],[0,0,0]]，核恰centre db/u；自然相反deck和旧块分别n+1,n,n。原mixed BT不是模π²常数；不据此将q延成整BT或认ambient饱和为actual纯Lie。
+
 ## O5：原固定 Y 的有效断点
 
 R805–930 固定源/全jets/两图/Norm/trace/锚/运行 pins 见[逐字前态](open-archive-2026-11-28-before-exact-Lame-conjugation.md)沿链，不重算。R907原四artifact真404，producer_inputs_pending；不能据摘要重造数组。五目标128→672、E2176九NormΦ/两端格仍需原 producer。未付 real Rcal I_Z³、YP/FM128/634、508主部rank507、P1 c/a、原σ/cY、活跃eη、d/N、nonp/Poincaré/splitting。R870的16ni/1959位d*须合法好约化非零；YL1=0非rank0、UE=dY+2period、End⁰G=F、torus≥g+1、μ3qφ*=0均不删Y。
