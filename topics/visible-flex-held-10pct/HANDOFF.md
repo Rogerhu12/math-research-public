@@ -4,7 +4,7 @@
 
 ## 1. 规则和实际拉取
 
-- 最近实际pull后双README已读锚 `10af56bd15806a0c808719890aee218508d7832e`（2026-11-28 20:25 UTC）。
+- 最近实际pull后双README已读锚 `9c988bffa7a770278497470ca3bc235328fcb995`（2026-11-28 20:27 UTC）。
 - 私库QUEUE认领e96d935de69d7e96381ba17732e6f92350654b2a；最新实际pull `436516b6ca202ac7ebf286702becce51e00eb022`（2026-11-28T19:52:40.570651+00:00），相对5d146903e36f双README空diff；QUEUE仍本会话/2026-11-28进行中。最迟20:45 UTC再pull。
 - 每结论pull后核双README差异并推；NFF立刻rebase循环成功，不force。根§12不另设审批/独立审查门；§15只保存源/参数/hash/小标量，科学数组/网格留scratch；§16新spawn显式gpt-6.2-astra/ultra/forknone。PAT仅CLI。H<10KB，单MD<100KB，题目录<200MB。
 - 完成按题README七条：同一完整g/参数/时间域的连通闭C²嵌入连续族；H有内点/直径≥.2D、整像δhold≥.1D、全E(3) δE>0、全时reach≥.03D、全metric≤1e−6、空间/谱/时间精化降到机器或求解容差，多个t小网格及严格存在差距。设计λ/δ/帽变化非同g精化；λ<1非准确圆弧H；完成后继续提高比例。
@@ -15,7 +15,7 @@
 
 **当前真正接受锚：[λ=.128/M24](notes/2026-11-28-design-single-gentle-r87-strict-lambda128-mapped-input-recovery-actual.md)**，1185点/RMS1.9949890856595675e−7/metric6.362597622681736e−7/physicalBC2.0279039207175011e−19/mean1168/δ.06809994455035266。8全步/零拒、502.007s/699648KiB；全部原门及全来源/raw/physical/hash实核。run683d916f31de1406defc42fd7630efdc127aaf093e529ed7ab8b2030c1ec7d9c，out `held10-design-work/R87-strict-mapped-material-continuation-20261128/attempt-001`。已恢复历史前沿，非新λ进展；[.064](notes/2026-11-28-design-single-gentle-r87-strict-lambda064-mapped-input-recovery-actual.md)/[.032](notes/2026-11-28-design-r87-strict-lambda032-mapped-input-recovery.md)前驱保留。
 
-**当前无活BVP；完整Jac/CSR分块实现中。** [20732真实终态](notes/2026-11-28-design-r87-lambda256-before-reclaimed-storage-actual-terminal.md)：19:43:20 UTC从完整未接受λ=.256/M32、1185×97/p32状态 `97ec9d07c25d18cd7da7dbade7d5f0902fc1c48b3bbad2ee5b22abe432ed4279` 原样续算；19:45:46.779515 UTC真child−9/owner247/剩余0，峰514424KiB。只有初域及完整preJ预算门，无CSR-return/factor-start/新storage journal，v3回收根本未进入，不能评价其效果。无新Newton，97ec不变；无store可清。[完整partials/直接CSR实核](notes/2026-11-28-design-r87-complete-partial-csr-storage-actual-check.md)已付：真97ec的17点/97state/p32，原SciPy/direct16/mapped3全部CSR、dpm副作用、QR方向/诊断/prune逐字同；30853真0，仅复用29992记录器失败前已付physics。partials在QR前真释放，CSR无二次copy。非1185点BVP接受；driver与真实盘峰继续接入，不重复同布局大J。
+**最新prelaunch尚未spawn：全存储命令bda6fd2f…已冻，最后实测RAM1,281,576,960B<1,867,210,752B；盘1,391,194,112B>879,505,408B。唯一fresh gate等真实双门，无J副本。** [20732真实终态](notes/2026-11-28-design-r87-lambda256-before-reclaimed-storage-actual-terminal.md)：19:43:20 UTC从完整未接受λ=.256/M32、1185×97/p32状态 `97ec9d07c25d18cd7da7dbade7d5f0902fc1c48b3bbad2ee5b22abe432ed4279` 原样续算；19:45:46.779515 UTC真child−9/owner247/剩余0，峰514424KiB。只有初域及完整preJ预算门，无CSR-return/factor-start/新storage journal，v3回收根本未进入，不能评价其效果。无新Newton，97ec不变；无store可清。[完整partials/直接CSR实核](notes/2026-11-28-design-r87-complete-partial-csr-storage-actual-check.md)已付：真97ec的17点/97state/p32，原SciPy/direct16/mapped3全部CSR、dpm副作用、QR方向/诊断/prune逐字同；30853真0，仅复用29992记录器失败前已付physics。partials在QR前真释放，CSR无二次copy。非1185点BVP接受；driver与真实盘峰继续接入，不重复同布局大J。
 [97ec首次原诊断](notes/2026-11-28-design-r87-lambda256-97ec-original-metric-diagnostic.md)55513真0：RMS.00792274554/物理BC4.62439e−8，2518×1552原metric.00026738003，最坏G在原节点923/s.67851474，未收敛且不能判历史最终平台。诊断physical不作接受源。[完整两源升模](notes/2026-11-28-design-r87-two-source-lift-engineering-handoffs.md)保全部样本/六jet，仅参考batch16→2；已付真left/right lift及β2初猜不重算。旧最高.128与失败.256/M32/M40/未知M48标量、旧raw不可读及全部终态详交接档；旧M40 metric1.24844e−6平台不当已解决，不能机械重复高M。
 
 ## 3. 已付恢复诊断（不重做）
@@ -23,6 +23,8 @@
 旧λ0 support/δ/RMS/舍入/断点诊断与完整M8→16→真.002恢复均已登记，详交接档。80642两接受步保存97ec；77523真child−9但完整CSR及原QR constructor已返，factor转存未完、真join后只清两owned store。[两终态](notes/2026-11-28-design-r87-lambda256-trimmed-recovery-actual-terminal.md)不作OOM或数学排除。[逐数组回收v3](notes/2026-11-28-analytic-complete-storage-reclamation-preparation.md)保原QR/solve，constructor后及每16MiB原数组释放后trim、同文件页对齐fadvise；journal在cleanup域外。20732未进入该类，不判效果。四全partials/直接CSR的已付逐字对照见§2。
 
 [完整factor逐record映射准备](notes/2026-11-28-analytic-incremental-complete-factor-preparation.md)只在原top和后继edge全部copy完成后即映射4阵、释放已死edge引用；全m−2记录及6endpoint阵保全，原浮点/solve/residual不变。实际compile/help/describe0，尚无矩阵运行；factor backing提前分配，文件存在不再能推出constructor已返。尚未组合direct adopter，不冒当前实跑已使用。
+
+[独立动态磁盘策略](notes/2026-11-28-analytic-complete-storage-disk128-preparation.md)保全部原数学/矩阵/真fallocate，仅显式把工程最低disk512→128MiB；默认仍512，调用者按当前mesh完整输出/有界日志上界增加。全factor pages398401536B及原manifest/journal保留，RAM余量512不改；128并非无限日志承诺。八原body身份及四标量入口真过，无新J。
 
 ## 4. 真λ1后的同场执行链
 

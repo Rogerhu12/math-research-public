@@ -1,0 +1,217 @@
+{
+  "kind": "independent_complete_storage_engineering_disk_policy_preparation",
+  "date_utc": "2026-11-28",
+  "source": "scripts/resume_20261128/analytic/complete_streamed_csr_disk_policy_v2.py",
+  "source_sha256": "ef3c5344c1ccaebd22e895d7d5ecc2b1303831974648ce0166e019ba90e56576",
+  "preparation": {
+    "source": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/complete_streamed_csr_disk_policy_v2.py",
+    "source_sha256": "ef3c5344c1ccaebd22e895d7d5ecc2b1303831974648ce0166e019ba90e56576",
+    "commands": [
+      {
+        "stage": "compile",
+        "returncode": 0,
+        "stderr": ""
+      },
+      {
+        "stage": "help",
+        "returncode": 0,
+        "stderr": ""
+      },
+      {
+        "stage": "describe",
+        "returncode": 0,
+        "stderr": ""
+      }
+    ],
+    "elapsed_seconds": 5.741000116000578,
+    "max_child_rss_kib": 62196,
+    "large_J_or_BVP_executed": false
+  },
+  "actual_scalar_guard_record": {
+    "source_sha256": "ef3c5344c1ccaebd22e895d7d5ecc2b1303831974648ce0166e019ba90e56576",
+    "guard_returns": [
+      {
+        "entry": "registry",
+        "rejected_below_minimum_before_allocation": true,
+        "error": "This explicit policy requires at least 128MiB external scratch margin"
+      },
+      {
+        "entry": "CSR",
+        "rejected_below_minimum_before_allocation": true,
+        "error": "Keep the explicit >=128MiB engineering spare and page-aligned chunks"
+      },
+      {
+        "entry": "adopter",
+        "rejected_below_minimum_before_allocation": true,
+        "error": "The explicit >=128MiB disk policy and aligned chunks are required"
+      },
+      {
+        "entry": "factor",
+        "rejected_below_minimum_before_allocation": true,
+        "error": "The declared engineering spare must be at least 128MiB"
+      }
+    ],
+    "registry_explicit_128MiB_preserved": true,
+    "registry_default_512MiB_preserved": true,
+    "no_storage_root_created": true,
+    "no_matrix_or_BVP_created": true
+  },
+  "code_identity": {
+    "complete_construct_code_object_original": true,
+    "partial_make_split_jac_method_original": true,
+    "partial_allocate_code_object_original": true,
+    "complete_install_code_object_original": true,
+    "complete_QR_constructor_code_object_original": true,
+    "complete_QR_solve_method_original": true,
+    "original_csr_cleanup_unchanged": true,
+    "original_partial_cleanup_unchanged": true
+  },
+  "source_transforms": {
+    "partial_registry_guard": {
+      "original_function_source_sha256": "ad4042d82e3c74a4b6d84976e0349fbb300eb665035f6023cfe807e8fe29b787",
+      "adapted_function_source_sha256": "c864892954be8282fd1745277b926eaa9190193f5b4a8f5882310824607bb157",
+      "declared_replacements": [
+        {
+          "before": "if external_disk_bytes < 512*MIB:",
+          "after": "if external_disk_bytes < 128*MIB:"
+        },
+        {
+          "before": "'At least 512MiB external scratch margin is required'",
+          "after": "'This explicit policy requires at least 128MiB external scratch margin'"
+        }
+      ],
+      "reverse_declared_changes_reproduces_original_source": true
+    },
+    "complete_CSR_guard": {
+      "original_function_source_sha256": "cf374a0039a259b20f207cbcd601c080e18ee4dc252a1ac97e4e272b325570f1",
+      "adapted_function_source_sha256": "7f43f403c3f5efdc09ccf0b4b262e908b28cb4ed91f2cc31ed2bdc9395854a0b",
+      "declared_replacements": [
+        {
+          "before": "if disk_margin_bytes < 512*MIB or",
+          "after": "if disk_margin_bytes < 128*MIB or"
+        },
+        {
+          "before": "'Keep the original explicit margin and page-aligned copy/hash chunks'",
+          "after": "'Keep the explicit >=128MiB engineering spare and page-aligned chunks'"
+        }
+      ],
+      "reverse_declared_changes_reproduces_original_source": true
+    },
+    "CSR_provenance_only": {
+      "original_function_source_sha256": "0dc564c2ee3053bd3e6ee2a935f8cbd7f7981f1accbb9b70e41bb9d5bb3dabb2",
+      "adapted_function_source_sha256": "86a604f7a361d9bea8449b498e37e767e4ec17272808800d1797bbc46248ba32",
+      "declared_replacements": [
+        {
+          "before": "original_resource_and_scientific_gates_not_changed=True)",
+          "after": "original_resource_and_scientific_gates_not_changed=False,\n        original_scientific_gates_not_changed=True,\n        engineering_disk_minimum_bytes=MINIMUM_DISK_SPARE,\n        original_engineering_disk_minimum_bytes=ORIGINAL_MINIMUM_DISK_SPARE,\n        assembly_algorithm_source_sha256=ASSEMBLY_ALGORITHM_SHA)"
+        }
+      ],
+      "reverse_declared_changes_reproduces_original_source": true
+    },
+    "same_complete_CSR_adoption_guard": {
+      "original_function_source_sha256": "4c164eb6a7ea816c88f01e9bfb1d2110c259562be196cbd93f9fd668ed6be9f6",
+      "adapted_function_source_sha256": "8a38aafd25b58b7d724ee569796f9a8d1efd63f804645c5373f4550cb3a87e22",
+      "declared_replacements": [
+        {
+          "before": "if disk_margin_bytes < 512*MIB or",
+          "after": "if disk_margin_bytes < 128*MIB or"
+        },
+        {
+          "before": "'The original explicit storage policy must be retained'",
+          "after": "'The explicit >=128MiB disk policy and aligned chunks are required'"
+        }
+      ],
+      "reverse_declared_changes_reproduces_original_source": true
+    },
+    "complete_factor_guard_and_v3_retirement": {
+      "original_function_source_sha256": "54562e86193af4666cd6a33c1235a081e7ca2acfca53fece56219bc4b40bcabc",
+      "adapted_function_source_sha256": "4ed0866058c938b53a0038d30b9f6cf4aacb609d70e9241961f1f3148aa1f390",
+      "declared_replacements": [
+        {
+          "before": "disk_margin_bytes < 512*MIB or",
+          "after": "disk_margin_bytes < 128*MIB or"
+        },
+        {
+          "before": "'At least 512MiB disk margin and page-aligned chunks are required'",
+          "after": "'At least 128MiB explicit disk spare and page-aligned chunks are required'"
+        },
+        {
+          "before": "            del source, flat, mapped\n",
+          "after": "            del source, flat, mapped\n            self._after_array_replacement(row['nbytes'])\n"
+        }
+      ],
+      "reverse_declared_changes_reproduces_original_source": true
+    }
+  },
+  "frozen_dependencies": {
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/complete_streamed_csr_assembly.py": "242d00c55b68083611e49eabef7ec86c8a4f5128254a03b26e8a0c3121beaca3",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_mapped_jacobian_partials.py": "1ce67cd198331e84d0d7ea434fe1b30027f5c144fb5be90ab6c1af1d38c3e2f3",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/complete_mapped_storage_reclamation_v3.py": "2dac1ddb506c7065c8f53c29e407b53ca797a298c2cc59dbb274b95cbfdf9f06",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_factor_mmap.py": "12c18e96f333b588c9e8ac8db423976d2210f36c705b40c467f144d9a06994eb",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_csr_prefactor_mmap.py": "213957953e7f98be6b3a598a67feb4454120b9abded9fdda0423ee5fe5358b99",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/block_qr_v2.py": "b008698a0959f472bea597c6fcd31246f3d61c1c41109212cc9256a322c1ebf8"
+  },
+  "shape_bound": {
+    "n": 97,
+    "nodes": 1185,
+    "parameters": 32,
+    "internal_records": 1183,
+    "original_complete_record_array_bytes": [
+      150544,
+      776,
+      776,
+      175376
+    ],
+    "original_endpoint_array_bytes": [
+      233232,
+      408608,
+      1808,
+      1808,
+      408608,
+      1808
+    ],
+    "persistent_arrays": 4738,
+    "pivot_capacity_itemsize_bytes": 8,
+    "original_array_page_alignment_bytes": 4096,
+    "all_factor_file_bytes_upper": 398401536,
+    "manifest_allowance_bytes": 8388608,
+    "external_factor_journal_allowance_bytes": 8388608,
+    "total_backing_and_manifest_upper_bytes": 415178752,
+    "actual_mapper_still_rechecks_its_full_layout_and_free_disk": true,
+    "exact_shapes_not_actual_factor_or_BVP_execution": true,
+    "logical_storage_is_not_an_RSS_or_cgroup_credit": true
+  },
+  "CSR_bound": {
+    "n": 97,
+    "nodes": 1185,
+    "parameters": 32,
+    "rows": 114977,
+    "columns": 114977,
+    "complete_stored_width": 226,
+    "complete_stored_entries": 25984802,
+    "index_dtype": "<i4",
+    "complete_logical_CSR_bytes": 312277536,
+    "preallocated_CSR_file_bytes": 312283136,
+    "manifest_and_external_journal_allowance_bytes": 16777216,
+    "complete_original_partial_logical_bytes": 237146376,
+    "second_complete_CSR_copy_required": false,
+    "logical_storage_bytes_are_not_an_RSS_credit": true
+  },
+  "conditional_current_shape_disk_accounting": {
+    "n": 97,
+    "nodes": 1185,
+    "parameters": 32,
+    "complete_partial_page_allocations": 237154304,
+    "external_spare_minimum": 134217728,
+    "partial_and_CSR_phase_upper": 700432384,
+    "CSR_and_factor_phase_upper": 878456832,
+    "partial_files_must_be_actually_gone_before_factor_phase": true,
+    "old_factor_and_CSR_files_must_be_actually_gone_before_new_J": true,
+    "caller_must_pay_remaining_outputs_and_bounded_observation_within_dynamic_spare": true,
+    "source_97ec_never_modified_by_this_preparation": true
+  },
+  "large_J_or_BVP_executed": false,
+  "scientific_gates_changed": false,
+  "engineering_minimum_disk_spare_changed_from_512MiB_to_128MiB": true,
+  "unbounded_log_claim": false
+}

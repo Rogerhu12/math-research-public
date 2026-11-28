@@ -71,3 +71,9 @@
 [独立增量factor准备](notes/2026-11-28-analytic-incremental-complete-factor-preparation.md)在原_apply、top.copy和剩余edge三个copy之后，才把该完整record四阵逐字验证映射并释放两条已死edge引用；全m−2记录和六endpoint数组保留。去掉两处存储插入后原constructor算术逐字同，solve/_apply/残差方法同对象。全部容量预分配发生在QR之前，因此backing存在不再表示constructor返回，真实阶段journal须分别记录。当前1185/n97/k32边207645184B、完整记录386940372B及旧首层main live505101504B只是静态容量，不冒RSS。compile/help/describe真实0、4.142s/49996KiB，无矩阵/物理J/BVP，未改变当前design已冻分支；新的direct CSR组合仍另行实现。
 
 本条前H逐字保存于[交接档](notes/2026-11-28-handoff-before-incremental-factor.md)，SHA256 `54a2aebee3ef82cfc8f66eb2f6b0723c5e229ceafd40433be418f41e7ea220a1`；只压缩已有日志/档案覆盖的历史段，不删原终态。
+
+## 2026-11-28 — 有完整库存和生命周期依据的独立磁盘最低余量策略
+
+[独立v2源及真实准备记录](notes/2026-11-28-analytic-complete-storage-disk128-preparation.md)明确把工程最低disk512MiB改为128MiB，原默认512保留，调用者必须显式支付当mesh新增完整checkpoint/最终输出/有界日志。原全部偏导/CSR/QR/solve/清理代码对象身份与全数学门不变，真实free和posix_fallocate不伪造；科学未知/参数/BC/显零均未删。当前n97/m1185/k32的4738完整factor数组逐页预算398401536B，原8MiB manifest和8MiB journal保留。偏导与CSR、偏导实际释放后的CSR与factor两个phase分别计盘，不重叠虚抵，原97ec检查点在临时store之外。compile/help/describe真0、5.741s/62196KiB；八原body身份及四入口低余量分配前真拒全部登记，未重复已付17点物理J/QR。没有新大型矩阵或BVP结果。
+
+设计完整新命令bda6fd2f…已冻、当前动态reserve134217728B覆盖未预分配科学输出45174218B+有界日志50331648B+外余33554432B。最后prelaunch RAM1,281,576,960B未达保守1,867,210,752B，disk已过879,505,408B；截至该观察尚未spawn，不能把早先门过的快照记成实际启动。后续唯一fresh gate等真实双门，按真实start另登记。
