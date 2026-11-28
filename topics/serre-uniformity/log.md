@@ -223,3 +223,10 @@
 - actual mask保持低Bernoulli出现因子及principal缺席，I准确为低半forcing的Bernoulli-prefix加权。尚无与共同纤维的矛盾，不把恢复当排除。o2原证/root逐式核Lamé、边界、行列式、望远镜与换序，无数学执行。H逐字归档before-Lame-half-contraction压缩O2索引。
 - R1238真推073443f88e0a61186a30f057ffa30bb5cd8c3fa8，末pull15f9cdf8b0ee352a1fe3a5a436c34bed8beb815f/23:03:43UTC，README空diff。主目标OPEN。
 - 本push规则：本地真实pull至 bcd649efb53d847d95fce43bfe9c1cb7521fe4ff（2026-11-28T23:06:35Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1240 新literal最小递推及共同四阶
+
+- A/B/u三条自足有理求和障碍，X/Y独立且T低阶span迫A有理原函数，给T最小3、U最小2。原T算子作用U的h不零由同一整数轨道总阶−2证明，显式共同4阶且最小，不依Ore黑箱。
+- o1原证/root核轨道端点、整除、最高项、span退化及h比例；只char0自由序列，不用阶数跨p奇点代初值。跨第二共振的真实p²桥另在R1241推，不与此处范围冲突。无数学执行，不重跑旧WZ。
+- R1239真推462dcfc43a3e12cdf640e5f3eb8e56b1aef08c12，末pullbcd649efb53d847d95fce43bfe9c1cb7521fe4ff/23:06:35UTC，README空diff。主目标OPEN。
+- 本push规则：本地真实pull至 2aff36968bd4e7458f373f166ebc510351dc0f64（2026-11-28T23:10:11Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

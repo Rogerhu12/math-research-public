@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：bcd649efb53d847d95fce43bfe9c1cb7521fe4ff**（2026-11-28T23:06:35Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：2aff36968bd4e7458f373f166ebc510351dc0f64**（2026-11-28T23:10:11Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
 
@@ -25,6 +25,8 @@ R1194完整原Dixon/Hahn与指定e/K4保持，全部旧公式/窗口沿本次前
 R1230只排固定char0Gosper；R1232完整有限Cauchy在2/3unit但高半不删，M2=T(N+1)/P0仍未付端值非零。R1234付原K4高半Green桥与Y完整端项；R1236同一C(x)一阶源CN/18、C(1/6)=6M1给 $K_4=\mathrm{explicit\ unit}\cdot T_N$（e=0），$T_N=\sum_{r\le s\le N}A_sB_r$。新literal T_K三阶递推不与原W_K混同；共同零继续。全部准确核/单位在[results](results.md)，新Bprefix原插值桥在推，不另挑旁值。
 
 [R1238](results/R1238-original-prefix-Hermite-interpolation-and-first-jet.md)原T_N内B的全Cauchy有N个二重零，prefix F满足F−F(z−1)=F_B，故原网格x_i=−1/3+i上F=c,F′=d且dunit。原Hermite权恰R1236的d_i，准确 $F-c=\kappa S^2 C(-z-1/3)/V$，κ全定unit。原e=0恰F(m)=c；原第四jet仍同一prefix的A加权短留数。该共同网格导数不代F′(m)或短和unit。
+
+[R1240](results/R1240-original-separated-marked-sequences-minimal-recurrences.md)三条极轨道自证A、B、u皆无有理不定和，给新literal T_K最小阶恰3、U_K恰2；原T算子作用U为h_K u_(K+1)，1/3整数轨道总阶−2迫h≠0，故共同最小阶恰4且明确。只属自由char0序列，不跨模p奇异点搬初值；共同零仍待真实p-adic比较。
 
 ## O2：原Gaussian全mask与真实低半forcing
 
