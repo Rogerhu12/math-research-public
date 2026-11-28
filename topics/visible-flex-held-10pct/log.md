@@ -55,3 +55,9 @@
 
 [通用assembler准备](notes/2026-11-28-analytic-complete-streamed-csr-and-adoption-preparation.md)保原完整14参/A/B/P运算顺序/全部显零/BC/参数及原dpm副作用，四全partials由原批8 provider直接映射，CSR三阵直接预分配落盘，QR采用同对象同backing不复制第二份。[真实实施核验](notes/2026-11-28-design-r87-complete-partial-csr-storage-actual-check.md)从97ec选17原节点含两端、全97state/p32，只作实现诊断；29992已付物理partials/全矩阵断言，后因np.bool_事件JSON失败exit1且未进QR。独立v2只复用已保存真实f5e4788f…包，30853真exit0/1.843s/93824KiB；1681维/379906 stored/38973显零，原SciPy/direct16/mapped3全部三阵及dpm副作用逐字同，prune后及原QR完整方向/所有统计亦同。原Jz-b绝对max3.0393548355e−11只属该粗诊断线性系统，不是完整BVP门。四partials在QR前实际无引用/目录消失，结束factor/CSR也真释放。原physics阶段515296KiB与v2纯存储峰分别记录。四源、两份准备/真实记录及全部SHA保留；未启动完整1185点J或减任何科学未知/门。当前按实际共享磁盘容量继续独立全phase预算和driver接入。
 
+
+## 2026-11-28 — R98 同一完整闭图11组件的时间常数collector
+
+[完整源及真实准备记录](notes/2026-11-28-tail-r98-complete-time-bound-collector.md)将已付prefix/cut/柱入口接到上下完整finite tail/deep/旋转内环/Cartesian三重帽，共11组件。全mode union/零模存在性、真实背景与mean/H/source、实际Span.provenance及两种真实完整定义壳保留；时间导数杀掉固定高度后仍先核原定义。完整Rθ、共同sθ与Cartesian图中所有Hessian连接项/混合重数/归一化及帽生成元均支付。真实三compile/help0，49项精确代数0，receipt6f20480f…；没有调用新BVP/native、重算旧尾或虚构own输入。仅完整同源覆盖后才发whole_surface/all_chart flags及三Fraction常数，此次没有实际M₂/Mg₂/Vg1、全时metric或完成声明。
+
+本条前完整H逐字归档于[交接档](notes/2026-11-28-handoff-before-complete-jacobian-storage.md)，SHA256 `0e111ee0cb34f914928792a31ca8bfc2d2dcee2cfc4303ff3fc1c0c1ee6044c1`；新H缩写已登记历史并保全部恢复锚与原链接。

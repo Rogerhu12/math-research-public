@@ -1,0 +1,82 @@
+{
+  "status": "implemented_and_exact_algebra_checked_no_actual_complete_field_execution",
+  "sources": [
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/rational_tail_time_bounds.py",
+      "sha256": "9c62683761ac5b8c14e334000cd5c739c81986f1b000a83ab7fa1e9f0b9bcd7f",
+      "bytes": 7606
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_complete_time_bounds.py",
+      "sha256": "c77441a8efd151fd8e6f8c1d3d7ed80b95ef29481a5b5228d2bf4a1f1e8e7a18",
+      "bytes": 26821
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/check_rational_tail_time_bounds.py",
+      "sha256": "7f232da39b0726a2a25ca9b53129b35619f4a5fa0df816dd2a70c56e8b818a3b",
+      "bytes": 6976
+    }
+  ],
+  "note": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-28-tail-r98-complete-time-bound-collector.md",
+    "sha256": "c63170063dda1c132ed72f38d671fcf1bfda1418d58ee055b410012b5206613a",
+    "bytes": 8258
+  },
+  "actual_algebra_receipt": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/rational-tail-time-20261128/algebra.json",
+    "sha256": "6f20480fa339c5670a6c612205173652afee9855ddf970c0ffaf8bc784c206a0",
+    "bytes": 3556
+  },
+  "actual_checker_status": "exact_full_spectrum_tail_time_and_chart_algebra_checks_passed",
+  "exact_check_count": 49,
+  "compile_returncodes": [
+    0,
+    0,
+    0
+  ],
+  "collector_help_returncode": 0,
+  "actual_commands": [
+    "python -m py_compile topics/visible-flex-held-10pct/scripts/resume_20261128/tail/rational_tail_time_bounds.py topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_complete_time_bounds.py topics/visible-flex-held-10pct/scripts/resume_20261128/tail/check_rational_tail_time_bounds.py",
+    "python topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_complete_time_bounds.py --help",
+    "python topics/visible-flex-held-10pct/scripts/resume_20261128/tail/check_rational_tail_time_bounds.py --out /workspace/scratch/7c4e33ee17de/held10-tail-preparation/rational-tail-time-20261128/algebra.json"
+  ],
+  "complete_summary_schema": "genuine-own-fixed-complete-closed-map-rational-R98-time-bounds-v1",
+  "complete_summary_status_only_after_true_return": "actual_complete_closed_map_R98_time_constants_certified",
+  "exact_constant_fields": [
+    "R98_constants.M2_exact",
+    "R98_constants.Mg2_exact",
+    "R98_constants.Vg1_exact"
+  ],
+  "accepted_definition_statuses": [
+    "own_fixed_actual_complete_map_constructed",
+    "own_fixed_actual_complete_closed_map_defined"
+  ],
+  "required_component_count": 11,
+  "actual_own_fixed_input_executed": false,
+  "actual_complete_time_constants_returned": false,
+  "numerical_time_constants": null,
+  "endpoint_metric_operator_error_consumed": false,
+  "new_BVP_or_native_calls": 0,
+  "old_tail_or_mean_rebuilt": false,
+  "source_or_cap_design_changed": false,
+  "scientific_arrays_in_git": false,
+  "complete_tail_reader": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_complete_tail_c2.py",
+    "sha256": "1808a976bf4082fbe9b339fb24fdd7b87f3d29d36be05d15bcfdb7c7f24cc00e",
+    "bytes": 40027
+  },
+  "prefix_time_component": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_prefix_time_bounds.py",
+    "sha256": "ae5f674c2b3717df16f4522be18f94ab6f2973d9fc8ec302c7abcb467ee19086",
+    "bytes": 17987
+  },
+  "original_polynomial_algebra": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261126/seam_compare_tail_c2_v2.py",
+    "sha256": "efcbcf6694c7327ca7ffe062aa883dd1226b75a884d9a3fb1f7249946ba11d33"
+  },
+  "original_background_result": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/results/R58-q060-valley-background-height-and-curvature.md",
+    "sha256": "6c85383d7e1f84a7c498fd904b6ee443582fe8557e10ca973f776c06b59b8ed2",
+    "bytes": 13057
+  }
+}

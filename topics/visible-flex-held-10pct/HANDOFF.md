@@ -1,10 +1,10 @@
 # HANDOFF — Astra-held10-7c4e33ee-20261128
 
-**进行中，未完成：没有满足全部10%标准的真实闭族。** 接Astra-held10-06bbeb39-20261126，不能以阶段/时长/输入不足停。root独占Git/H/open/log/results；design推进真λ1，tail全DN/尾/几何，analytic核心/固定g。完整历史见[上一完整交接](notes/2026-11-28-handoff-before-post-qr-storage.md)及其链接，不重算已登记结论。
+**进行中，未完成：没有满足全部10%标准的真实闭族。** 接Astra-held10-06bbeb39-20261126，不能以阶段/时长/输入不足停。root独占Git/H/open/log/results；design推进真λ1，tail全DN/尾/几何，analytic核心/固定g。完整历史见[上一完整交接](notes/2026-11-28-handoff-before-complete-jacobian-storage.md)及其链接，不重算已登记结论。
 
 ## 1. 规则和实际拉取
 
-- 最近实际pull后双README已读锚 `a58b2badfeabdbe59fe8b8000734f05be27bb3d2`（2026-11-28 20:13 UTC）。
+- 最近实际pull后双README已读锚 `0a298d0dee59dc4b986783b86bd5686d1ca7f8a0`（2026-11-28 20:22 UTC）。
 - 私库QUEUE认领e96d935de69d7e96381ba17732e6f92350654b2a；最新实际pull `436516b6ca202ac7ebf286702becce51e00eb022`（2026-11-28T19:52:40.570651+00:00），相对5d146903e36f双README空diff；QUEUE仍本会话/2026-11-28进行中。最迟20:45 UTC再pull。
 - 每结论pull后核双README差异并推；NFF立刻rebase循环成功，不force。根§12不另设审批/独立审查门；§15只保存源/参数/hash/小标量，科学数组/网格留scratch；§16新spawn显式gpt-6.2-astra/ultra/forknone。PAT仅CLI。H<10KB，单MD<100KB，题目录<200MB。
 - 完成按题README七条：同一完整g/参数/时间域的连通闭C²嵌入连续族；H有内点/直径≥.2D、整像δhold≥.1D、全E(3) δE>0、全时reach≥.03D、全metric≤1e−6、空间/谱/时间精化降到机器或求解容差，多个t小网格及严格存在差距。设计λ/δ/帽变化非同g精化；λ<1非准确圆弧H；完成后继续提高比例。
@@ -21,18 +21,18 @@
 
 旧视图最高真接受λ=.128/M24（run7f8bfa03…，metric6.3560e−7、mean1168）raw已不可读；当时λ=.256/M24/M32/M40的metric分别8.8414e−5/1.28584e−6/1.24844e−6未门，M40有952点/RMS9.69144e−7。旧M48无接受、89083真exit1原因未知。[M40小回执](notes/2026-11-28-design-single-gentle-lambda256-m40-recovered-observation.md)不冒旧JSON逐字恢复；这些只是历史，不用旧场替代当前锚。
 
-## 3. 已完成恢复诊断（不重做）
+## 3. 已付恢复诊断（不重做）
 
-旧λ0解析support/δ/RMS/最坏格均已付，RHS舍入/断点假设已排、原λ0未接受；完整M8→16保全部节点后真.002接受再接当前锚。旧数值/终态详上一交接，不重做。
-[.256完整状态恢复](notes/2026-11-28-design-r87-lambda256-interruption-and-allocator-recovery.md)冻结80642终态及77523真启动；[trim真实终态](notes/2026-11-28-design-r87-lambda256-trimmed-recovery-actual-terminal.md)保原QR constructor已返的文件生命周期证据、实际trim、真join后两owned目录清理与97ec同SHA。只释放空闲页，全部原门不改；无BVP接受/原因证明。 [逐数组存储v3](notes/2026-11-28-analytic-complete-storage-reclamation-preparation.md)已备：原QR构造/solve同code，constructor后及每16MiB已替换数组trim，flush/MADV后同文件页对齐fadvise；journal在cleanup域外。三版真实准备史保留，未有实际因子/回收阳性。
+旧λ0 support/δ/RMS/舍入/断点诊断与完整M8→16→真.002恢复均已登记，详交接档。80642两接受步保存97ec；77523真child−9但完整CSR及原QR constructor已返，factor转存未完、真join后只清两owned store。[两终态](notes/2026-11-28-design-r87-lambda256-trimmed-recovery-actual-terminal.md)不作OOM或数学排除。[逐数组回收v3](notes/2026-11-28-analytic-complete-storage-reclamation-preparation.md)保原QR/solve，constructor后及每16MiB原数组释放后trim、同文件页对齐fadvise；journal在cleanup域外。20732未进入该类，不判效果。四全partials/直接CSR的已付逐字对照见§2。
 
-## 4. 真λ1后的执行链
+## 4. 真λ1后的同场执行链
 
-[同场执行顺序](notes/2026-11-28-tail-qr-final-field-certificate-execution-order.md)及上一完整交接逐项链接全部准备源/原SHA；没有新λ1/own fixed阳性。
-- [全映射actual-DN](notes/2026-11-28-tail-mapped-qr-actual-dn-entry.md)：独立mapped kind/schema/reader，保原native4/chord3/8outer、所有未知/J/H/数值门；完整CSR-before-QR及全factor/双store实清。真正controller result.run→内层summary，最终只绑physical-H与实际mean，不冒旧匿名kind。
-- [固定g显式资源/来源版本](notes/2026-11-28-qr-fixed-complete-prefactor-resource-and-provider.md)：prefactor8/8/双store与旧factor-only64/32分开；step/owner/acceptance/launcher同argv和源SHA。冻结完整δ/g/profile/chart/warp/mean/native背景及原未知空间，完整残差诊断后再次清页。科学模型/8outer/原门不改。真mapped anchor后先own fixed1→own fixed2，不能套旧anchor连续provider。
-- [own全几何](notes/2026-11-28-tail-own-fixed-qr-complete-geometry-entry.md)→原123/10舍入→真tables/metric/cut，使用同一实际width；[完整活动矩](notes/2026-11-28-tail-own-fixed-qr-third-activity-entry.md)保全prefix/cut/尾flux/字面柱长及准确合并。全尾C²与[R97完整prefix/cut入口](notes/2026-11-28-analytic-complete-prefix-c2-entry.md)消费真实own pair；真实tables/full cut、全部共同Fraction径向格/模/mean/Δe已接线，逐格fsync及完整覆盖才给有限pair界；无真pair阳性，有限差非Cauchy。
-- [时间数值入口](notes/2026-11-28-qr-fixed-actual-time-refinement-entry.md)与[完整mesh](notes/2026-11-28-explicit-full-phase-mesh-entry.md)保4/5、27/50、k.5/S.675、全模、sameg；CubicSpline诊断不是R98连续证书。 [R98真实时间界入口](notes/2026-11-28-tail-r98-rational-time-jet-entry.md)已接全prefix/cut/柱的Γ5/角四阶/逆θ有理majorant；原114项代数真过，无真own fixed输入，整尾/deep/盘仍待接，不给全图常数。帽默认r=a/2；改帽必须贯穿map/metric/geometry/activity/mesh/time后冻结。数组/多t网格只存scratch及再生命令/hash。
+[执行顺序](notes/2026-11-28-tail-qr-final-field-certificate-execution-order.md)及交接档保全部准备源/原SHA；没有新λ1或own fixed阳性。
+- [全映射actual-DN](notes/2026-11-28-tail-mapped-qr-actual-dn-entry.md)保native4/chord3/8outer、全未知/J/H与原门；真实controller result.run→内summary及final physical-H/mean。当前仅CSR-before-QR及factor映射，尚未含新全partials版。
+- [固定g显式资源/来源](notes/2026-11-28-qr-fixed-complete-prefactor-resource-and-provider.md)区分prefactor8/8双store与旧factor-only64/32；冻结δ/g/profile/chart/warp/mean/native及原未知空间。真mapped anchor后own1→own2，不套旧anchor连续provider。
+- [own全几何](notes/2026-11-28-tail-own-fixed-qr-complete-geometry-entry.md)→原123/10舍入→同width完整tables/metric/cut；[完整活动矩](notes/2026-11-28-tail-own-fixed-qr-third-activity-entry.md)保全prefix/cut/尾/mean/字面柱长。全尾与[R97全prefix/cut C²入口](notes/2026-11-28-analytic-complete-prefix-c2-entry.md)消费真own pair/全模/mean及全部共同Fraction格，完整覆盖才给有限pair界；有限差非Cauchy。
+- [R98完整时间常数collector](notes/2026-11-28-tail-r98-complete-time-bound-collector.md)已接上下prefix/cut、柱、上下全finite tail/deep/内环/Cartesian帽共11组件；原全谱/零模/真背景、全图变换及Γ5/角四阶保全，49项新精确代数真过。只有完整覆盖才给whole flags与M₂/Mg₂/Vg1，未有实际own输入/常数。原[prefix入口](notes/2026-11-28-tail-r98-rational-time-jet-entry.md)114项已付，不重做。
+- 原[数值时间入口](notes/2026-11-28-qr-fixed-actual-time-refinement-entry.md)的CubicSpline不作R98证书；[全mesh](notes/2026-11-28-explicit-full-phase-mesh-entry.md)保phase4/5、held27/50、k.5/S.675、全模/sameg。帽默认r=a/2；改帽须贯穿全部定义。数组/多t网格只存scratch及再生命令/hash。
 
 ## 5. 已付严格结论与剩余责任
 
