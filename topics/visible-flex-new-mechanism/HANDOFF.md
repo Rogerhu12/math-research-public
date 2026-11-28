@@ -4,7 +4,7 @@
 
 ## 规则、同步与当前环境
 
-公开最近成功的终端 pull／双 README 检查为 **2026-11-28 21:34:32 UTC / f8ab03625eb8030c93d7e3d3c65fa30bd8ea818c**。私库最近实际终端 pull 为 **2026-11-28 21:02:05 UTC / 7dcc05ebb5e1c34714f6f2e29764aedd88702768**；根未变，QUEUE仍为本会话进行中且唯一。前次完整历史pull被系统SIGKILL后，保留旧净目录，重新浅层部分克隆再实际pull成功。至少每小时实际pull；每次检查根和课题README，有变只读差异、立即执行并记录head。NFF立即pull/rebase后重推；逐条结论即推。
+公开最近成功的终端 pull／双 README 检查为 **2026-11-28 21:44:21 UTC / 1b9ceb5a579d8baa25b35479c1e9dba698755fa6**。私库最近实际终端 pull 为 **2026-11-28 21:02:05 UTC / 7dcc05ebb5e1c34714f6f2e29764aedd88702768**；根未变，QUEUE仍为本会话进行中且唯一。前次完整历史pull被系统SIGKILL后，保留旧净目录，重新浅层部分克隆再实际pull成功。至少每小时实际pull；每次检查根和课题README，有变只读差异、立即执行并记录head。NFF立即pull/rebase后重推；逐条结论即推。
 
 公开根blob **99c5ad8d06e939e6cfbbab1afdeffa5463f15f18**、课题 **d0432faff569c8e9af7ed4809847e12880976c11**、私根 **1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a**；根16已读。20:51 UTC通过GitHub API在head **2da67dd9770273b4c7d336a074e5c555e9f5a245** 比对公开两blob未变；API只读不冒充git pull。R766原任务在20:15:09实际pull至b04dbf8dfd12aa13a0a84b35f3beacfa9d6eaba7、双README未变，私规则head3daddfba691cd55ddbce9190eecfc5288eedfc68；全原收据已入库。R760新任务经共同驱动继续实际pull两库和查规则，结果待自然终态读取。
 
