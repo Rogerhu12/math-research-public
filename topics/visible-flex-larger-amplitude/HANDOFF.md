@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-28 23:13:05 UTC启动本次终端同步；最后真实pull/rebase至`e8c8063c886b2748b0911d9c7abfacf131867bfa`，双README blob均未变，终端git推送。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，至少每小时真pull、变动仅读diff即遵守；runner实际记录如下。§16差异已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-28 23:21:36 UTC启动本次终端同步；最后真实pull/rebase至`b36d3c29e3d45ddb5022b91afe241b5090101441`，双README blob均未变，终端git推送。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，至少每小时真pull、变动仅读diff即遵守；runner实际记录如下。§16差异已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -15,6 +15,7 @@ root于2026-11-28 23:13:05 UTC启动本次终端同步；最后真实pull/rebase
 - R791/R793、56：同一预弯g，整个非圆中央/flare的准确小幅传递；两真roll和完整双头仍欠。21科学输入，原三族18stage+18transfer+三末网继续。
 - R787/R792/R794/R795：同一长壁g，双完整帽/真中央、双退化领口或Bour子午域已各明确；整体肩部三Gram和宏观全法球仍欠。57原38源/60报告，58原37源/48报告仍完整执行；R797/60的[双真实负圆口整域求解](notes/2026-11-28-R797-run60-full-dual-negative-ports.md)已完整公开：43源、四族三层60原报告/13相，原预算保持；准确领口不冒全肩。
 - R796/59：新固定spindle g，整左帽+.006领口准确，宏观参考嵌入/held不授任意优化场；19科学输入、三族18stage+18transfer+三完整末验证已公开，实际run46196066872。见[原责任](notes/2026-11-28-R796-run59-complete-spindle-cap-and-three-full-families.md)。
+- R800/62：[完整左头与双世界口](notes/2026-11-28-R800-run62-scaled-spindle-whole-world-ports.md)同g准确整roll/袖/flare小幅延拓；22科学输入、18stage+18传递与三末网全保，真实中央/全域仍欠。R806仅排指定解析整腰出射口的固定握闭合，不排自由优化场。
 - R799：同R796 g全λ真实整周期10⁻¹⁹曲条，位置/frame闭合；裸W与对称限定障碍、裸场>.16混合误差不冒优化下界。整roll/全球待付，见[完整证明](results/R799-spindle-cap-periodic-isometric-continuation-and-forced-height.md)。
 - R801：[完整证明](results/R801-positive-curvature-grip-obstruction-and-thick-torus-with-negative-grip.md)严格排除旧正K开握经解析传播后所有精确C²大幅伙伴；另一个负K开握厚管guide全reach>.07、held>.509、两Gram准确，剩余g_ss仍欠。不扩反证到新输入或1e−6数值场。
 - R803/61：[完整原任务](notes/2026-11-28-R803-run61-complete-wide-track-torus.md)新固定宽凹口负握g，参考全reach≥.09、held>.465、握>.446、商距>.219，两Gram准确，纵向仍欠；9科学输入、三族18原stage和各69相/7整网全部保；实际run46199049676/1、PID3038正在运行，§15只刊整输出身份/必要结论。
@@ -24,11 +25,13 @@ root于2026-11-28 23:13:05 UTC启动本次终端同步；最后真实pull/rebase
 
 43、44、45已被平台取消：分别仅11/16、3/11、6/13原stage及无原末验证，不冒完成或推断取消原因。43/44旧继承坐标只留SHA，[64完整后缀](notes/2026-11-28-run64-original-shared-rim-unreturned-suffix.md)已公开：先原未跑tube3/4→8/9/10→末，再released新零5/6/7；[63两原Fermi族](notes/2026-11-28-run63-original-fermi-full-suffix.md)的明确新零11/12及13/14/15也已完整公开，旧同点未返仍保。可重算原始坐标/完整状态依§15仅留runner，不上传artifact或切块。
 
-50、51官方success且各18stage+三末完整返回；50整Gram约.645–.693，不达标，51完整指标按实际原报告登记。R787四exit0全24报告、55四exit0全36报告均返回，最细层整Gram分别约426–2658和176–2811，未得完整等距闭面。52/53/54/56、57/58和R780继续。47原140角色/32stage按原报告真实回溯，不借旧run33同hash接受；后来点与退出只据本run记录。
+50、51官方success且各18stage+三末完整返回；50末69相整Gram约.659–.694，不达标，51完整指标按实际原报告登记。R787四exit0全24报告、55四exit0全36报告均返回，最细层整Gram分别约426–2658和176–2811，未得完整等距闭面。52/53/54/56、57/58和R780继续。47原140角色/32stage按原报告真实回溯，不借旧run33同hash接受；后来点与退出只据本run记录。
 
 已闭R777全30原报告/21输入，R774/49/40/46/48/R769/R771原终态保全；33–35取消、41/42失败不冒成功。R788中央准确小幅和R789“每材料纬线始终圆”受限刚性范围保持，不能扩至一般三维非圆场。
 
 RET100H–Q原完整恢复链保持；[R25源/23整父](notes/2026-11-28-RET100R-complete-prepared-source-recovery.md)与[S107源/73整父](notes/2026-11-28-RET100S-complete-historical-source-recovery.md)完整原字恢复、原运行/未知范围不改；活输入、完整恢复父与唯一状态不退。公共§12不设重复独立机械准入，主要时间用于真正全g/全相/厚性。每完成一个有意义步骤立即普通推，继续open的下一真实欠项。
+
+已结束/取消的43、44、45、50、51、R787、55规则行保于[0d83完整H](https://github.com/Rogerhu12/math-research-public/blob/0d83a20361f42dc65b3ea48bd3627e8e16ec0380/topics/visible-flex-larger-amplitude/HANDOFF.md)，原终态/输入/输出身份及欠项不删。
 
 ## 各原runner真实规则读取与实际运行
 
@@ -36,13 +39,6 @@ RET100H–Q原完整恢复链保持；[R25源/23整父](notes/2026-11-28-RET100R
 Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-public/actions/runs/46171090151)；[全阶段记录](notes/2026-11-28-public-actions-46171090151-1.md)。running；已返2，exit=未返。
 并行47规则核查：2026-11-28 23:24:06 UTC，真实pull至`ef646b0dcdf37f32884824d831b81526ab397d54`，双README无变化。
 <!-- visible-larger-parallel-47:end -->
-<!--run45-coframe-phase-->45 [实测](notes/run45-coframe-phase-46163490136-1.json) 双README真pull c0bbc76844845379771d5e5700340909084d9100
-<!--run44-shared-rim-phase-->44 [实测](notes/run44-shared-rim-phase-46160123014-1.json) 双README真pull cad924dd8ff9f578e9589a70ccbf5058ba4d7658
-<!--r787-publish-->R787 [全部返回](notes/r787-preloaded-long-wall-fits-46185392774-1-index.json) [每次双README真读](notes/r787-preloaded-long-wall-fits-46185392774-1-reads.json) ed9a78215c249cd64f50d8a5f5b714007fa70cf6
-<!--r792-publish-->R792 [全部返回](notes/r792-run55-entire-rectifying-spheres-46185844571-1-index.json) [每次双README真读](notes/r792-run55-entire-rectifying-spheres-46185844571-1-reads.json) 58f2afac8262d6f2736323de85afd776cbc0482b
-<!--run51-circular-free-ring-->51 [实测](notes/run51-circular-free-ring-46178008636-1.json) 双README真pull 5bb892d83a2805f823534382fa2ca4f349fee9bc
-<!--run43-curved-fermi-phase-->43 [实测](notes/run43-curved-fermi-phase-46158532048-1.json) 双README真pull 3013542e0b836236de7499a045ff43ce61df8a2f
-<!--run50-short-tube-->50 [实测](notes/run50-short-tube-46176264056-1.json) 双README真pull aba2939a9b60a5c319d9084d15358f25ee4fb572
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) 7f13811fc31cb56e7df7621869ff79e5c0a12f69
 <!--r797-publish-->R797 [每次双README真读](notes/r797-run60-entire-dual-port-spheres-46199512333-1-reads.json) b2ecf732454437ee1a7062ff1a03b69268bce801
 <!--r794-publish-->R794 [每次双README真读](notes/r794-run57-complete-incoming-collars-46188218614-1-reads.json) 741f4de654746fcd32079ae80878b3d5be8b3ccf

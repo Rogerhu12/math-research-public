@@ -142,3 +142,7 @@
 ## Run63：原43两Fermi族的完整后缀
 
 [完整责任](../notes/2026-11-28-run63-original-fermi-full-suffix.md)保同g、原胜出设计/全部优化和两终网。旧43取消只返0–10且坐标已失，paired明确新零11/12与shift新零13/14/15均保完整独立验证；旧同点未返不冒补，本runner真实状态与跨job新零严格区分。
+
+## R800 / 62：非圆spindle贯穿整个左roll、袖和flare
+
+[完整证明](R800-noncircular-spindle-through-complete-roll-sleeve-and-flare.md)在同R796 g给|λ−1|≤2⁻⁵¹的准确整左域与真实周期/两jet，小幅法球不冒全腰/右头。[22源、18阶段/18完整传递/三末网](../notes/2026-11-28-R800-run62-scaled-spindle-whole-world-ports.md)以有尺度全非线性变量支付真实世界双口及自由中央/全闭费用，原预算保持。

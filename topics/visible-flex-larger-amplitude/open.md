@@ -99,27 +99,13 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 
 课题上次104清理后168796207B；未知旧JSON未全分类，不声称已完成所有存储责任。HANDOFF<10000B，各Markdown<100KB；此open通过同目录逐字检查点保全旧内容。源码、完整证明和实际结论按授权直接发表，不新增fixture、审批或六/九jet机器门。
 
-## 7. 当前完整求解与未付条件
+## 7. 当前完整域方向与真实后缀
 
-## 当前研究与未付条件
+所有早前未付条件及完整导航保[0d83原open](https://github.com/Rogerhu12/math-research-public/blob/0d83a20361f42dc65b3ea48bd3627e8e16ec0380/topics/visible-flex-larger-amplitude/open.md)；上面§1–6不变。每条完整证明与原来源在[续索引](results/INDEX-after-R770.md)，真实run、原状态/取消与每次规则读取持续写[HANDOFF](HANDOFF.md)。
 
-[完整结论及原启动索引](results/INDEX-after-R770.md)保留每一原证明、源/参数、实际点、原预算、失败与未返。此次只压导航，[7ffa413完整H](https://github.com/Rogerhu12/math-research-public/blob/7ffa4139d87c62db83baefdace360e9449b9cb7c/topics/visible-flex-larger-amplitude/HANDOFF.md)和[完整open](https://github.com/Rogerhu12/math-research-public/blob/7ffa4139d87c62db83baefdace360e9449b9cb7c/topics/visible-flex-larger-amplitude/open.md)保前态，不重做已登记结论。
+- R803/61、R805/66及后继R807：同一宽凹口负K握环面g，分别解完整双周期位置/框架以及全纵长约束后两个剩余Gram。参考全几何不授数值场，旧正K握和平面/中心对称子午类已排，不重复执行。
+- R796/R799/R800及59/62：完整左帽/领/roll/袖/flare的小幅准确传递已证；全闭中央/右头与宏观全管必须由真实自由场支付。指定解析腰出射迹的短材料弦障碍不能冒一般不可能性。
+- R797/60及R808/65：双真实负曲口完整PDE和全肩三Gram继续；局部全周期领口、宏观帽/guide及Cauchy germ不代整个卷肩贯通。旧R804的特定x柱帽已排，换新g后各条件重付。
+- 原43/44取消而坐标失存；63/64保原后缀预算，旧同点未返与新零场明确区分。其他原活动计算及完整末验证按HANDOFF继续，不以子问题或局部返回收尾。
 
-- R791/R793、56：同一预弯g，整个非圆中央/flare的准确小幅传递；两真roll和完整双头仍欠。21科学输入，原三族18stage+18transfer+三末网继续。
-- R787/R792/R794/R795：同一长壁g，双完整帽/真中央、双退化领口或Bour子午域已各明确；整体肩部三Gram和宏观全法球仍欠。57原38源/60报告，58原37源/48报告仍完整执行；R797/60的[双真实负圆口整域求解](notes/2026-11-28-R797-run60-full-dual-negative-ports.md)已完整公开：43源、四族三层60原报告/13相，原预算保持；准确领口不冒全肩。
-- R796/59：新固定spindle g，整左帽+.006领口准确，宏观参考嵌入/held不授任意优化场；19科学输入、三族18stage+18transfer+三完整末验证已公开，实际run46196066872。见[原责任](notes/2026-11-28-R796-run59-complete-spindle-cap-and-three-full-families.md)。
-- R799：同R796 g全λ真实整周期10⁻¹⁹曲条，位置/frame闭合；裸W与对称限定障碍、裸场>.16混合误差不冒优化下界。整roll/全球待付，见[完整证明](results/R799-spindle-cap-periodic-isometric-continuation-and-forced-height.md)。
-- R801：[完整证明](results/R801-positive-curvature-grip-obstruction-and-thick-torus-with-negative-grip.md)严格排除旧正K开握经解析传播后所有精确C²大幅伙伴；另一个负K开握厚管guide全reach>.07、held>.509、两Gram准确，剩余g_ss仍欠。不扩反证到新输入或1e−6数值场。
-- R803/61：[完整原任务](notes/2026-11-28-R803-run61-complete-wide-track-torus.md)新固定宽凹口负握g，参考全reach≥.09、held>.465、握>.446、商距>.219，两Gram准确，纵向仍欠；9科学输入、三族18原stage和各69相/7整网全部保；实际run46199049676/1、PID3038正在运行，§15只刊整输出身份/必要结论。
-- 后续正向：R804原宏观x柱帽已发现真实材料弦及平板母线障碍，旧65不执行，另换解析负曲率截面；R805/66同R803 g的非中心半转三维端线与[十输入/三族18阶段和各69相7整网](notes/2026-11-28-R805-run66-complete-halfturn-darboux.md)完整公开，仍须解全双端PDE。各自g和欠项不可混同。
-
-## 原运行的真实责任
-
-43、44、45已被平台取消：分别仅11/16、3/11、6/13原stage及无原末验证，不冒完成或推断取消原因。43/44旧继承坐标只留SHA，[64完整后缀](notes/2026-11-28-run64-original-shared-rim-unreturned-suffix.md)已公开：先原未跑tube3/4→8/9/10→末，再released新零5/6/7；[63两原Fermi族](notes/2026-11-28-run63-original-fermi-full-suffix.md)的明确新零11/12及13/14/15也已完整公开，旧同点未返仍保。可重算原始坐标/完整状态依§15仅留runner，不上传artifact或切块。
-
-50、51官方success且各18stage+三末完整返回；50整Gram约.645–.693，不达标，51完整指标按实际原报告登记。R787四exit0全24报告、55四exit0全36报告均返回，最细层整Gram分别约426–2658和176–2811，未得完整等距闭面。52/53/54/56、57/58和R780继续。47原140角色/32stage按原报告真实回溯，不借旧run33同hash接受；后来点与退出只据本run记录。
-
-已闭R777全30原报告/21输入，R774/49/40/46/48/R769/R771原终态保全；33–35取消、41/42失败不冒成功。R788中央准确小幅和R789“每材料纬线始终圆”受限刚性范围保持，不能扩至一般三维非圆场。
-
-RET100H–Q原完整恢复链保持；[R25源/23整父](notes/2026-11-28-RET100R-complete-prepared-source-recovery.md)与[S107源/73整父](notes/2026-11-28-RET100S-complete-historical-source-recovery.md)完整原字恢复、原运行/未知范围不改；活输入、完整恢复父与唯一状态不退。公共§12不设重复独立机械准入，主要时间用于真正全g/全相/厚性。每完成一个有意义步骤立即普通推，继续open的下一真实欠项。
-
+全部几何比例、一个固定g、全域1e−6与原输入的空间/频率/时间精化必须在同一个闭场上同时成立；未做到时接着下一个真实欠项。根§15保源参/run/整身份和必要结论，不以保存raw代替解题。
