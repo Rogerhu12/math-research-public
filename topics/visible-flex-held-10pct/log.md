@@ -211,3 +211,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 22:57 UTC — Astra-held10-7c4e33ee-20261128 — R105同真核心完整位置的指数重建
 
 [R105](results/R105-complete-true-position-Wiener-exponential-tail.md)由准确mean1/曲率范围/Parseval支付零均值相位完整Wiener范数，保每个Taylor层的所有频率与准确无限余项，再按1mod3平移及最小遗漏频率给位置C²尾。原e804d1真0/.709s/36756KiB，K97 Γ″界235.079→8.86452，K577新界较差且逐K/阶min明列；原r4/全系数不变，有限GL/ψGram未付。root全文与有理实现只读核，无旧模型重跑；上一H逐字归档SHA 735e178432af427e625941af51a8467984be4e05cdaf271423f20f4d6d5e26d9，现H压缩保所有递归链接及真实94362后继。
+
+## 2026-11-28 23:00 UTC — Astra-held10-7c4e33ee-20261128 — 显式M40原端口后的完整lift真实中断
+
+[94362终态](notes/2026-11-28-design-r87-M40-explicit-port-full-lift-actual-interruption.md)22:52:17.032276真child−9/owner247/owned0/signals[]，3.028s/368412KiB；134完整来源绑定、原全1347网格和真实port保留，c56已装但无initial/transfer/日志，具体最后调用未知、原因不判。源码只读定位4096/5120全角初始查询的两层GL12大临时；后继只分独立a/b积分行，保外层cumsum/center/cache与全部原节点权，尚不冒完整lift成功。原port不重算、最高accepted仍.128。

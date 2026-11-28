@@ -6,6 +6,8 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[94362显式port全lift终态](notes/2026-11-28-design-r87-M40-explicit-port-full-lift-actual-interruption.md)真实child−9/owner247/后代0，c56已装但无initializer/transfer/六jet结果，不推定终止具体点。原M40 port保全；独立两个a/b积分64行分块保持每点原GL12、全部角点和外层cumsum/center/cache，正在接真实后继。
+
 [完整M40端口真实阳性](notes/2026-11-28-design-r87-M40-bounded-point-cache-port-actual.md)71200真join0/owned0，40模式完整、前32/cut/物理参数与旧原端口逐位同；只改私有point缓存表示，原miss公式不变且本次无逐出，packed约39.8MB。显式port后全lift94362真−9、无initializer/transfer，原端口保全不重算；继续完整core入口临时存储处理，不以端口成功冒BVP。
 
 [root-c共享原端口终态](notes/2026-11-28-design-r87-M40-shared-port-root-c-actual-terminal.md)65745真实join1/后代0，worker−9/calls0/无port，原因未知；旧b工具中断仍未知。后继独立有界packed point缓存71200已真返完整M40 port，原前32模/cut/参数同值；design继续完整升模和严格BVP，不把端口成功冒接受场。

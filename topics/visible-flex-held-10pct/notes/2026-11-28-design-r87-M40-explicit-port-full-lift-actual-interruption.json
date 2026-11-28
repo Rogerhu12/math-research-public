@@ -1,0 +1,106 @@
+{
+  "kind": "actual_complete_M40_lift_process_interruption_before_return",
+  "actual_tool_session": 94362,
+  "actual_tool_exit_code": 247,
+  "actual_child_returncode": -9,
+  "actual_start": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-complete-lift-explicit-port-20261128-observer/first-original-command-started.json",
+    "sha256": "05eb19aeb0184116f8153a533cfff66b41c3f7e8498ee11c7e15614bc5fcc741",
+    "bytes": 6714
+  },
+  "actual_terminal": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-complete-lift-explicit-port-20261128-observer/actual-original-command-terminal.json",
+    "sha256": "5b93644b830e11e95c2f249968b375a8fb218c27dca675dff794575d130b4967",
+    "bytes": 10494
+  },
+  "actual_command": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-complete-lift-explicit-port-20261128-command.json",
+    "sha256": "d52de06dcf0530cda5fd572f606d50dc424eea2fa09a4a46696add92c0285859",
+    "bytes": 32570
+  },
+  "complete_source_bindings": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-complete-lift-explicit-port-20261128-source-bindings.json",
+    "sha256": "0616a693e2c87006193088c90cf688e0ab9f7aad5174293d3cc22046bf10105f",
+    "bytes": 32276
+  },
+  "actual_lift_execution": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-complete-lift-explicit-port-20261128-execution.json",
+    "sha256": "396bf9986dd608696df7cc557e0da8559ea1319b42b0bd46e41432f0128c3b95",
+    "bytes": 35671
+  },
+  "actual_original_log": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-complete-lift-explicit-port-20261128-observer/original.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "actual_join_utc": "2026-11-28T22:52:17.032276+00:00",
+  "actual_seconds": 3.028386900998157,
+  "actual_cleanup": {
+    "leader": {
+      "pid": 6,
+      "state": "R",
+      "ppid": 5,
+      "pgid": 6,
+      "sid": 6,
+      "start_ticks": 2065560,
+      "uid": 1000
+    },
+    "returncode": -9,
+    "initial_live_members": 0,
+    "remaining_live_members": 0,
+    "signals": [],
+    "leader_observed_with_WNOWAIT": true,
+    "leader_reaped_only_after_session_cleanup": true,
+    "all_signals_bound_to_original_owned_session": true
+  },
+  "kernel_joined_children_maxRSS_KiB": 368412,
+  "maximum_sampled_single_process_RSS_bytes": 377589760,
+  "last_execution_status": "starting_original_complete_lift",
+  "actual_dead_array_release_installation": {
+    "adapter_sha256": "c56e365b163e2e8fe8c0f2ae9aacbee1b9f187cd17796fab1fd42f110458cd3f",
+    "original_provider_module_sha256": "1d655f2bdad53e1d320c1115a9873abe399a9b7ba930722c415d02dedb9b1f20",
+    "original_function_sha256": "e5dea3bab91de0b1f235c117f9973914c2a31cfeeebbb8e1a5f7281a4d91834e",
+    "executed_function_sha256": "0e06534a3705984ed93ac7e50d46adae5e5b5ff0094304d42811e6ea2b620faa",
+    "exact_insertions": [
+      "    del angle\n",
+      "    del si\n"
+    ],
+    "deleting_only_two_local_last_use_references": true,
+    "original_arithmetic_text_recovered_exactly": true,
+    "later_reads_of_released_names": false,
+    "original_quadrature_or_inverse_iterations_or_grouping_changed": false,
+    "all_original_physical_parameter_columns_and_return_fields_retained": true,
+    "logical_dead_array_reduction_formula": "2 * parameter_count * theta_count * 8 bytes",
+    "logical_reduction_is_not_observed_RSS_or_cgroup_credit": true,
+    "original_acceptance_gates_changed": false,
+    "actual_module": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_transfer/material_flattened_support_core.py",
+    "installed_before_new_core_construction": true
+  },
+  "actual_phase_after_installation_unknown": true,
+  "complete_lift_initializer_returned": false,
+  "reference_six_jet_result_returned": false,
+  "new_BVP_or_Jacobian_started": false,
+  "mathematical_failure_inferred": false,
+  "OOM_cause_proved": false,
+  "highest_accepted_lambda": 0.128,
+  "complete_metric_failed_source_run": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/run.json",
+    "sha256": "e0d745d22d9079014073a58ebdab8d6aef2b4a192efe20c5cd64e14076a08ea9"
+  },
+  "complete_source_raw": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/inner-00.npz",
+    "sha256": "cadad1a16ffc72a712994e62bc7151436f33a0631b015d3291c0f1d6d0a1cb93"
+  },
+  "complete_source_physical": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/physical.npz",
+    "sha256": "b1c79a3701d8352484b8fdb276adf760b7947894fe845ca7413a7969ac0fdcc2"
+  },
+  "complete_actual_M40_port": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-M40-bounded-point-cache-port-20261128-a/linear-port.json",
+    "sha256": "cae40ae811e5b50276435f88436a1d0a58fb0c5c38638a281634ba86fd41597f",
+    "bytes": 4876
+  },
+  "original_M40_port_will_not_be_recomputed": true,
+  "next_storage_scope": "Independent row batching of the two material Gauss integrals; preserve every point, each GL12 sum, all parameter columns and outer complete cumsum/center/cache",
+  "next_storage_branch_not_yet_executed": true
+}
