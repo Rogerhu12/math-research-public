@@ -461,3 +461,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1067 §132：原Miller的全部Witt位、固定张量与加法降层
 
 已证明：全部真实矩形的Miller值为未分歧单位的p次幂，统一标量的低Witt位也由实际Teich值确定。原Fay商写成同一个固定有理张量；严格CM复合给规范g_p及全部principal位，纯étale half-character消尽剩余相位，对角与零轴单独核定。所有常数权加法球精确降层，带中央log权的完整总和仍须保留。 [同编号全文](../results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)。
+
+### R1067 §133：固定原射线对数非零及完整负一次热矩
+
+已证明：原εX权在真正2/δ/17本原字符线上有非零分量；完整Gauss和、第二Kronecker极限及Brumer定理使同一固定L_X,p在所有充分好p上非零。该数准确等于原热函数的单位负一次矩，包含ζf与U₂全差及x非单位球。全Kronecker反射只返回同一恒等式，尚未将此非零量化为中央二阶或坏时必要零。 [同编号全文](../results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)。

@@ -372,3 +372,91 @@ $$
     =\alpha^j L_{[\beta^{-j}]S,d}([\alpha^j]P).                      \tag{CU6}
 $$
 两边所有极是 $[d\alpha^j]^{-1}(O)$，各仅简单。$O$ 的留数为 $1/d$。$E[\alpha^j]$ 平移不变，formal $E[d]$ 平移按同一非平凡特征作用：配对核中 $[\alpha^j]$ 的对偶为 $[\beta^j]$。故全部极的留数一致，正则差为常数，而非平凡formal特征使其为零。任一离散 $r$ 球即为相应核的陪集，故(CU6)对带完整常数权的每个球都精确降层。在 $P=-T$ 时是 $\alpha^j H_{-T}^{\rm Kr}(-[\beta^{-j}]S/l)$。含 $\log\langle r\rangle$ 的精确中央矩仍带每一级principal非零陪集的真实贡献。
+
+## 133. 固定射线对数的非零证书及其在原heat中的精确位置
+
+沿原普通 $E_1$、$l=34\sqrt{-3}$、$p=\alpha\beta$ 的规范，不动原 $E_{17}$ 的六次运输。令 $M=102$、$r_M=\sigma(Mz)/\sigma(z)^{M^2}$，
+$$
+ H_T=(M/(Dr_M)(T))^2,\qquad w_T=\varepsilon_T X_T,\qquad
+  L_{X,p}=\sum_{T\ {
+m primitive}}w_T\log_p H_T .
+$$
+全部 $w_T,H_T$ 是同一固定模型的代数数，原中央零给 $\sum w_T=0$。$w$ 为偶，$H_{-T}=H_T$。(CU1)已给原规范 $c_T$ 的无歧义 $H_T=c_T^{2M^2}$ 及 $\psi_{\beta^n}(T)^{-2M^2}=H_T^{p^n-1}$。以下给 $L_{X,p}$ 的非零，而其是否是原坏必须消失的二阶jet仍待比较。
+
+### 133.1. 原射线组和本原字符分量
+
+$\mathcal O_K$ 类数一，$l$ 的三个素因子是 $2,\delta=\sqrt{-3},17$。$G=(\mathcal O_K/l)^\times/\mu_6\simeq\mathbb F_{289}^\times$：$\mu_6$ 在 $\mathbb F_4^\times\times\mathbb F_3^\times$ 上为同构。$w_{uT}=w_T$，因 $\varepsilon(u)=u,X_{uT}=u^{-1}X_T$。$H_{uT}=H_T$ 来自 $\sigma(uz)=u\sigma(z)$ 及 $6\mid2M^2$。因此可在 $G$ 上用唯一代表 $T=T_s+P$，其中 $T_s$ 是原基点的固定primitive $E[2\delta]$ 分量，$P\in E[17]\setminus\{O\}$；全部原和是该和的六倍。原CM互反在primitive标记上的作用按射线理想乘法给出，可能的曲线模型扭曲单位对 $H_T$ 平凡。因此 $[g]\mapsto [H_{gT_*}]$ 是从 $\mathbb Q[G]$ 到（原射线域的乘法群张 $\mathbb Q$）的 $G$ 等变线性映射；若用逆Artin约定，同时取逆，以下所有本原性不变。也可用标准Weber函数：$H_T$ 是 $K$ 上的 $\mu_6$ 不变的有理函数在原射线标记处的值。
+
+$\varepsilon$ 的17处局部字符在 $\mu_6\subset\mathbb F_{289}^\times$ 上为一，因为其阶整除六，$288/6=48$ 是六的倍数。故 $w(T_s+P)$ 的 $P\mapsto uP$ 的权 $-1$ Fourier投影，至 $P$ 共同非零因子，准确是
+$$
+     \sum_{u\in\mu_6} u^{-1} X_{T_s+uP}.
+$$
+由真实横截面与群律，$X_{T_s+uP}=X_{T_s}+u^{-1}X_P+m(uP,T_s)$，其中 $m$ 是规范zeta加法斜率。前两个项全消，因为 $\sum u^{-1}=\sum u^{-2}=0$。余下是底椭圆函数，在六个各异的 $-u^{-1}T_s$ 都有实际非零简单极；$T_s$ 的单位稳定子平凡。斜率在 $O$ 的全部主部由 $\sum u^{-2}=0$ 消去。故此函数次数六，不能在 $288$ 个不同的 $P$ 全零。于是 $w$ 在 $G$ 上有某字符 $\chi$ 的非零Fourier分量，其对于 $\mu_6\subset\mathbb F_{289}^\times$ 的限制是本原六次。在原乘积群中 $\chi$ 的 $2$、$\delta$ 分量分别非平凡（阶三及二），$17$ 分量亦非平凡，故 $\chi$ 的准确导子为 $l$。$\chi^{-1}$ 同样本原。
+
+### 133.2. 本原极限和、乘性关系和p进非零
+
+Bannai–Furusho–Kobayashi，*p-adic Eisenstein–Kronecker series for CM elliptic curves and the Kronecker limit formulas*，Nagoya Math. J. 219 (2015), 269–302，作者全文Theorem 1.1(ii)及§2证明：对 $t\ne0$，$S_\Lambda K_0^*(0,t,1)=-2\log|c_t|$ 加仅依赖格的常数。等谐格的reduced theta即此 $\sigma$。[原定理及证明](https://arxiv.org/pdf/0807.4007)。
+
+对任何上述本原射线字符 $\chi$，在 $\Re(s)>1$ 将 $K_0^*(0,t,s)=\sum_{\lambda\ne0}\langle\lambda,t\rangle|\lambda|^{-2s}$ 作 $t$ 的完整本原加权有限和。取原 $T_*$ 及 $\Lambda=\Omega\mathcal O_K$，加性配对对 $\mathcal O_K/l$ 完美（单位及可能共轭仅重编标签）。非primitive频率为零，primitive频率给非零有限Gauss和乘 $\chi^{-1}$ 或其共轭。剩余格和即固定非零格尺度、六次单位数倍及该本原Gauss和乘相应有限阶Hecke $L(s,\chi')$。$\chi'$ 仍非平凡且原始。其 $L(1,\chi')\ne0$ 也可直接用射线类域的Dedekind zeta分解：两端在1的单极及所有非平凡因子在1全纯，故无一因子可零。延拓到1，$\chi$ 杀格常数，得到 $\sum_g\chi(g)\log|H_{gT_*}|\ne0$。因此每个本原字符线在上述乘法群表示中的像均非零。$w$ 已有一个这样的非零分量，故 $\sum_g w_g[H_{gT_*}]$ 在乘法群张 $\overline{\mathbb Q}$ 中非零。此处用所有本原线同时非零，故不依赖傅里叶取逆约定。
+
+除掉固定有限个素数，使所有 $H_T$ 在所选 $p$ 位为单位。对有限生成的 $H_T$ 乘法群，$\log_p$ 的有理核等于乘法扭子，因在局部单位中对数核是根单位。取这些单位的适当共同幂进入小圆盘，再在其对数的 $\mathbb Q$ 张成中取基。A. Brumer, *On the units of algebraic number fields*, Mathematika 14 (1967), 121–124, Theorem 1，使该基仍 $\overline{\mathbb Q}$ 线性无关。[Brumer原论文](https://doi.org/10.1112/S0025579300003703)。因此非零乘性张量给
+$$
+                    L_{X,p}\ne0.                                      \tag{CV1}
+$$
+不需要这些数逐个独立。未将其模 $p$ 归一Fermat商断言非零。
+
+### 133.3. 原热函数的精确负一次矩
+
+在 $O$ 盘定义 $B_w(P)=\frac12\sum_Tw_T\log_p(1-x_T/x(P))$；实际 $\sum w=0$ 使它等于 $\frac12\sum_Tw_T\log_p(x(P)-x_T)$，首值 $B_w(O)=0$。$w$ 偶，所以 $\pm T$ 斜率相加或直接微分给
+$$
+ dB_w=f_w\omega,\qquad
+ f_w=U_{1,\varepsilon X}=Z f_\varepsilon-\tfrac12 U_2.          \tag{CV2}
+$$
+最后的等式在 $E^\natural$ 全局成立。两边独立于竖坐标，$T$ 处留数同为 $\varepsilon_T X_T$，$O$ 图的 $Z f_\varepsilon$ 正则，$U_2$ 也正则。全纯差是常数，$\mu_6$ 权 $-1$ 消去。实际水平芽中 $Z=\zeta(z)$。
+
+真实函数范数恰为
+$$
+ \prod_{Q\in E[\beta]}(x(P+Q)-x_T)
+       =\psi_\beta(T)^2\{x([\beta]P)-x_T\}.                             \tag{CV3}
+$$
+因为 $[\beta]T=T$，两边除子相同；在 $O$ 比首系数，右边所需归一是 $\beta^2\prod_{Q\ne O}(x_Q-x_T)$。而 $\psi_\beta(P)=\beta\prod_{Q\ne O\,/\pm}(x(P)-x_Q)$，平方即此数。对(CV3)取半个 $w$ 对数和并到 $O$，借(CU1)得
+$$
+ \sum_{Q\in E[\beta]}B_w(Q)=\sum_T w_T\log_p\psi_\beta(T)
+            =\frac{1-p}{2M^2}L_{X,p}.                                  \tag{CV4}
+$$
+公式对实际formal点取值，无边界对数误用。写 $D_X=(1+t)\partial_t$、$D_XB_w=h f_w$，$\mu_{f_w}$ 是真 $f_w$ 芽的整Amice测度。$1-\frac1p\sum_{\zeta^p=1}\tau_\zeta$ 是 $y$ 单位支撑投影。将它用在 $B_w$，导数为相同投影的 $h f_w$，而在单位支撑除以 $y$ 唯一；更严格地，该解析投影与任意积分常数的差是常数，再施此幂等算子将常数杀掉。故在 $t=0$，
+$$
+ h\int_{\mathbb Z_p^\times}\frac{d\mu_{f_w}(y)}{y}
+    =B_w(O)-\frac1p\sum_{Q\in E[\beta]}B_w(Q)
+    =\frac{p-1}{2M^2 p}L_{X,p}\ne0.                                   \tag{CV5}
+$$
+原坏时的准确零是两主单位方向的总次数 $<s$ 的对数矩。式(CV2)使(CV5)准确包含原 $\zeta f_\varepsilon$ 与 $U_2/2$ 两项；固定 $l$ 的(CO6)使后者的读者具有 $x/y$ 角。尚未证明其完整差是原 $a_2$，或坏时应零。
+
+此位 $v_p(\beta)=1,v_p(\alpha)=0$，真 $E[\beta]$ 是该Igusa坐标的formal核。$\mu_{f_w}$ 是物理 $O$ 盘 $z=h\log(1+t)$ 的原芽测度。对固定 $l$ 的(CO6)在 $w$ 取一次、保 $z$，给 $U_2(P,\zeta(P))/2=(C_0/\bar l^2)\partial_1\mathcal K(0,lP)$。因而
+$$
+ h\int_{Y\in\mathbb Z_p^\times}Y^{-1}\,d\mu_{U_2/2}(Y)
+ =\frac{C_0}{l\bar l^2}
+   \int_{x\in\mathbb Z_p,\ y\in\mathbb Z_p^\times}\frac{x}{y}\,d\nu(x,y).
+$$
+$x$ 未删非单位球。Brumer原论文第1页的定理文本亦见[出版社原页影像](https://londmathsoc.onlinelibrary.wiley.com/cms/asset/857d90b1-6c49-42c0-bb47-f02689adbfe3/s0025579300003703.fp.png)。
+
+### 133.4. 固定Kronecker反射的全量核证
+
+令 $F(y)=1_{p\nmid y}/y$，$H(x)$ 是 $\sum_{j=1}^xF(j)$ 从非负整数到 $\mathbb Z_p$ 的连续延拓（也可直接按Mahler和算子定义），$A_\sigma=D_X\log(\sigma(h\log(1+t))/(ht))$ 的整Amice测度记 $\lambda_\sigma$。由 $h\zeta=(1+t)/t+A_\sigma$，有
+$$
+ W(x)=H(x)+\int (F(z+x)-F(z))\,d\lambda_\sigma(z),\qquad
+ h\int F\,d\mu_{\zeta f}=\int W(x)\,d\mu_f(x).
+$$
+先对整 $x$ 展开 $((1+t)^x-1)(1+t)/t$ 作有限等比和，继而按连续性；$f(O)=0$ 用于去常数。$W(ux)=W(x)$ 对 $u\in\mu_6$ 源于 $\zeta(uP)=u^{-1}\zeta(P)$ 和 $F(uY)=u^{-1}F(Y)$。所以(CV5)的整个原核也等于 $C_0/\bar l$ 乘 $\int[W(ly)-xF(y)/(l\bar l)]d\nu$。
+
+固定两变量theta本身的微分反射，准确为
+$$
+ \partial_1\mathcal K(0,w)=\partial_2\mathcal K(0,w)+\zeta(w)\mathcal K(0,w)
+             -\sum_U\varepsilon_U X_U\Theta_{U,0}(0,w).
+$$
+代 $w=lP$、$\mathcal K(0,lP)=\bar l f(P)/C_0$ 及(CV2)，得
+$$
+  f_w=-K_l f/\bar l-Df/(l\bar l)
+                       +(C_0/\bar l^2)\sum_U\varepsilon_U X_UH_U^{\rm Kr}(P).
+$$
+写 $b=\varepsilon*X$，$X_O=0$ 为有限部。由各原 $T$ 的主部，$K_l f+Df/l=f_b/l-\bar l f_w$；二次极由 $Df/l$ 抵消，全部简单留数是 $b(T)/l-\bar l w_T$（包括非primitive $T$），奇性杀全纯常数。最后一项的全部留数在 $T$ 为 $(\mathcal F_+w)(T)/l$，而 $\mathcal F_+ b=-C_0\bar l w$、$C_0^2=-l\bar l$、$w$ 偶。故完整反射恰消去 $b$ 项，并返回同一个 $f_w$ 与(CV5)。没有由该反射产生一条独立的中央零式。

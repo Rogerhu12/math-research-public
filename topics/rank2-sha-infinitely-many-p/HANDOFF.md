@@ -11,7 +11,7 @@
 ## 同步、规则与环境
 
 两库已恢复实际命令行git；blob:none/depth1/sparse，public检出本题和.github/workflows，private仅README/QUEUE/本题README。两.git指工作区rank2-{public,private}-git-metadata-20261128-persistent；packs勿删。两次环境中断、API备用发布及真实恢复/rebase记录完整见log和[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)，API不称pull。
-- 最新实际pull --rebase：公开23:52:49 UTC/main 47c2f2801daf879288a420c71ed3200c80c4d749（2026-11-28），私库23:51:20 UTC/main 8fcaf9c1bc5a5eb707642a280d843b82f7219481（2026-11-28）。
+- 最新实际pull --rebase：公开23:57:31 UTC/main eda602972cb844e3ad06dfd56951e4482e522ceb（2026-11-28），私库23:54:43 UTC/main a2859af15549f2f24f4d73be894300b707ecc60f（2026-11-28）。
 - 四README blobs依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；每次真实diff均空。QUEUE本题仍上述认领。
 23:27–35中断时§44由原稿blob恢复并发布22de1ff2b9fa8b4ad2eccee8be7caa782adba3f0；恢复后本地备份分支/独有log完整保留，真实pull冲突以远端已审全文合并，未重复证明。同步恢复记录已推b4ed386b258eef34b44cae829d8b8c2ca86917b9。23:43私库pull因磁盘不足失败，未称成功；只删除本会话恢复检出中与现检出逐文件SHA256完全相同的重复副本，独有文件/两库元数据全留，随后23:44两库实际pull成功。
 
@@ -30,7 +30,7 @@ v16 transcript预算、v17 X>32000000格软件预算已失败，不重跑。
 §§102–112：惰性CB8及普通CB15的局部H¹整自由与基变换已付；strict余秩s−1、fullSha有限⇔strict局部循环，A_Z≤2足够；唯一M∈Q(E17)及全部103/CM范数保真。坏迫六混合jet每k整零，不是I³H¹；惰性五槽、普通两位Euler及p次数限制均已付。固定logM=Σm_nz^n；惰性t≤min(v_p(m_p)−1,v_p(m_(p²+p−1))−1,v_p(m_(p²)))，普通a_p≠1有t≤v_p(m_p)−1。rank2已使首两∈p，旧m_p modp门关闭；若主目标失败，同一m_p在密度一素数∈p³，尚未排除。a_p=1仅O(√X)。
 §§114–127的全部原Witt/ST/2δ/严格窗及真实框见归档和[新卷](results/R1067-original-ordinary-witt-traces-and-mixed-serre-tate.md)。第二严格窗只回a m_p；第四Witt仍回原至三矩。17差分逆的全新增分母、CM–Hurwitz真实Gevrey三/四阶的多重阶乘尚未付，不重复已关闭代数化门。
 
-[§§128–132新卷](results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)：原j3/k2全首次矩经真H90全部下降K2，原角限制单射，实际L/p+Σc_i′已在下层为零；所有ker Norm测试本来不可见，不再枚举。§129真j4/k3须先合并D再除p²，全Hessian/逆Tate/第三数字均保，j3群环无第三位。 §130原整两变量ν已保真实CM相位、Coleman半线性和全未分歧因子；locZ∈I^s给所有精度低对数矩精确零，坏时Kh整合读数∈p²，保h/c/K及两括号真实Fermat/Wilson位。§131真双矩形的Miller/Fay保全部相位、全极界、两轴第三位；统一γ由全低行杀，实际Teich加法进位仍保。§132共同Miller也为真实未分歧p^n次幂；固定Fay张量、规范g_p及纯étale half-character保全部位/相位，常数权加法球精确降层。完整log加权和仍在，真正固定母量强迫仍缺。
+[§§128–133新卷](results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)：原j3/k2全首次矩经真H90全部下降K2，原角限制单射，实际L/p+Σc_i′已在下层为零；所有ker Norm测试本来不可见，不再枚举。§129真j4/k3须先合并D再除p²，全Hessian/逆Tate/第三数字均保，j3群环无第三位。 §130原整两变量ν已保真实CM相位、Coleman半线性和全未分歧因子；locZ∈I^s给所有精度低对数矩精确零，坏时Kh整合读数∈p²，保h/c/K及两括号真实Fermat/Wilson位。§131真双矩形的Miller/Fay保全部相位、全极界、两轴第三位；统一γ由全低行杀，实际Teich加法进位仍保。§132共同Miller也为真实未分歧p^n次幂；固定Fay张量、规范g_p及纯étale half-character保全部位/相位，常数权加法球精确降层。完整log加权和仍在，§133固定L_X,p由本原字符/Brumer在所有好p非零，准确读ζf−U₂/2的单位负一次矩；全反射仅回自身，x/y移位不是中央log导数。真正固定母量强迫仍缺。
 
 ## 固定完整曲率母量：R1073
 
