@@ -1,0 +1,115 @@
+{
+  "schema": "R100-exact-window-run-identities-and-scalar-results-v1",
+  "proof": "results/R100-symmetric-beta-window-same-held-budget.md",
+  "source": "scripts/resume_20261128/analytic/symmetric_beta_window_exact_certificate.py",
+  "source_sha256": "e6311287b0ef82a6266e4be0fc827fed992bd11b1ccf7dbc10b92cecac4f8d08",
+  "parameters": {
+    "r_values": [
+      4,
+      6,
+      8
+    ],
+    "literal_S": "0.675",
+    "literal_b": "0.3",
+    "k": "1/2",
+    "kappa_min": "9/17",
+    "kappa_max": "9",
+    "true_period_lower": "111/53"
+  },
+  "original_source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_transfer/material_flattened_support_core.py",
+    "sha256": "1d655f2bdad53e1d320c1115a9873abe399a9b7ba930722c415d02dedb9b1f20",
+    "actual_degree": 9,
+    "actual_r": 4
+  },
+  "actual_tool_chunk": "5450d1",
+  "actual_exit_code": 0,
+  "actual_full_report_path": "held10-analytic-work/symmetric-beta-window-exact-20261128-a/report.json",
+  "actual_full_report_sha256": "ad8aac32f1d72eb7c52ae8c3a700bfa229e7ca79ba25173aff0cfd852f681012",
+  "elapsed_seconds": 0.03443633200004115,
+  "maximum_rss_kib": 14464,
+  "window_scalar_results": [
+    {
+      "r": 4,
+      "degree": 9,
+      "density_normalizer": 630,
+      "integral_exact": "1/2",
+      "halfpoint_exact": "1/2",
+      "zero_endpoint_derivatives_through_order": 4,
+      "exact_maximum_first_derivative": "315/128",
+      "exact_maximum_second_derivative_squared": "1476225/16807",
+      "maximum_second_derivative_strictly_less_than": 10,
+      "first_nonmatching_endpoint_derivative_coefficient": 15120,
+      "primitive_at_half": "63/1024"
+    },
+    {
+      "r": 6,
+      "degree": 13,
+      "density_normalizer": 12012,
+      "integral_exact": "1/2",
+      "halfpoint_exact": "1/2",
+      "zero_endpoint_derivatives_through_order": 6,
+      "exact_maximum_first_derivative": "3003/1024",
+      "exact_maximum_second_derivative_squared": "6550400390625/37727163056",
+      "maximum_second_derivative_strictly_less_than": 14,
+      "first_nonmatching_endpoint_derivative_coefficient": 8648640,
+      "primitive_at_half": "429/8192"
+    },
+    {
+      "r": 8,
+      "degree": 17,
+      "density_normalizer": 218790,
+      "integral_exact": "1/2",
+      "halfpoint_exact": "1/2",
+      "zero_endpoint_derivatives_through_order": 8,
+      "exact_maximum_first_derivative": "109395/32768",
+      "exact_maximum_second_derivative_squared": "4008136265223179089/13839609375000000",
+      "maximum_second_derivative_strictly_less_than": 18,
+      "first_nonmatching_endpoint_derivative_coefficient": 8821612800,
+      "primitive_at_half": "12155/262144"
+    }
+  ],
+  "difference_scalar_results": [
+    {
+      "r": 6,
+      "same_literal_S": "3039929748475085/4503599627370496",
+      "same_literal_b": "5404319552844595/18014398509481984",
+      "unchanged_J": "29723757540645275/18014398509481984",
+      "strict_lower_bound_on_D": "424239084898300649/954763121002545152",
+      "inherited_true_beta_upper_bound": "2423837319450800873/848478169796601298",
+      "transition_L1_difference_exact": "75/4096",
+      "absolute_window_difference_strictly_less_than": "1/23",
+      "true_beta_difference_bound": "193339532003015386125/1846288497477404424448",
+      "true_beta_difference_strictly_less_than": "21/200",
+      "true_phase_difference_per_lambda_abs_delta_eta_bound": "1952830961458789788813881223684302625/31303319300734763331891015192607195136",
+      "true_phase_difference_per_lambda_abs_delta_eta_strictly_less_than": "1/16",
+      "true_curvature_difference_per_lambda_abs_delta_eta_bound": "25414531471752234188331/42464635441980301762304",
+      "true_curvature_difference_per_lambda_abs_delta_eta_strictly_less_than": "3/5",
+      "first_jump_coefficient_ratio_to_r4": "572"
+    },
+    {
+      "r": 8,
+      "same_literal_S": "3039929748475085/4503599627370496",
+      "same_literal_b": "5404319552844595/18014398509481984",
+      "unchanged_J": "29723757540645275/18014398509481984",
+      "strict_lower_bound_on_D": "424239084898300649/954763121002545152",
+      "inherited_true_beta_upper_bound": "2423837319450800873/848478169796601298",
+      "transition_L1_difference_exact": "3973/131072",
+      "absolute_window_difference_strictly_less_than": "3/40",
+      "true_beta_difference_bound": "10241839475306401720995/59081231919276941582336",
+      "true_beta_difference_strictly_less_than": "7/40",
+      "true_phase_difference_per_lambda_abs_delta_eta_bound": "103447965465010291079434001355969791055/1001706217623512426620512486163430244352",
+      "true_phase_difference_per_lambda_abs_delta_eta_strictly_less_than": "21/200",
+      "true_curvature_difference_per_lambda_abs_delta_eta_bound": "7385899126944550543767/7205028282838651412480",
+      "true_curvature_difference_per_lambda_abs_delta_eta_strictly_less_than": "21/20",
+      "first_jump_coefficient_ratio_to_r4": "583440"
+    }
+  ],
+  "all_exact_checks_passed": true,
+  "regenerable_polynomial_and_Bernstein_coefficients_committed": false,
+  "source_field_loaded": false,
+  "Jacobian_or_BVP_executed": false,
+  "original_window_or_current_input_modified": false,
+  "new_design_or_fixed_metric_refinement_accepted": false,
+  "source_of_summary": "Actual original report, summarized without rerunning the certificate."
+}

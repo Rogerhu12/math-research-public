@@ -133,3 +133,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 — full-J真实anchor进入固定度量链的明确来源分支
 
 [显式provider登记](notes/2026-11-28-full-jacobian-fixed-anchor-provider-preparation.md)只新增第三schema/kind/reader表项，模型22原函数/类AST全同；同一真实最终δ/profile/chart/gauge/warp/mean和原数值门由原函数冻结，不改旧记录标签。两个tail消费者到prefix-C²/R98/H₂/时间整合共7文件只传递源SHA更新，原数学/已付证明不重跑、历史notes保旧SHA。0c281f真0：当前8源compile、三schema选择、新真实gate及coordinator加载核同，0.563901635s/66220KiB；无接受包或数值场。mapped/full-J仍须真own1→own2，旧anchor-left C²未扩张；无新λ1/own fixed/完成声明。
+
+## 2026-11-28 — R100 同保护窗的更高正则核心备用及精确改变界
+
+[R100完整证明](results/R100-symmetric-beta-window-same-held-budget.md)从原真实degree9/r4窗构造对称Beta r6/r8；真实binary S*/b*、面积J和R91/R94曲率盒保持，精确L1为75/4096与3973/131072，β差<21/200与7/40。Wη凸路径给真相位/曲率/共同中心完整核心C²显式界，非BVP存在；真曲率/曲线升C6/C8与C8/C10，Fourier幂收益有明确高导数常数代价，未声称有限M改善。5450d1真0、.034436332s/14464KiB，原完整可再生证书ad8aac…只留scratch，小摘要仅源码/参数/run/hash/标量；未重测、未换当前r4/97ec输入。下一继续真实全J/QR与原门，备用有限谱尾常数另付。

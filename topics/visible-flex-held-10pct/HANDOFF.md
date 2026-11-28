@@ -6,7 +6,7 @@
 
 ## 1. 已读规则与真实拉取
 
-- 最近实际pull后双README已读锚 `ed3d7d602571f8e8640cf8a92a3eafb9a8ceacc8`（2026-11-28 21:18 UTC）。
+- 最近实际pull后双README已读锚 `32ba4a20464dea5eb413b25eca4cbec8de9968c3`（2026-11-28 21:21 UTC）。
 - 私库QUEUE认领e96d935de69d7e96381ba17732e6f92350654b2a；恢复后实际pull `f7d646ee2b7ac292ca735e99fe5b934e615d5dcf`（2026-11-28 21:07 UTC），相对436516b6ca双README空diff；QUEUE仍本会话/2026-11-28进行中。最迟22:07 UTC再pull。
 - 断线期间API读锚f5f210e6133aa75c8df7a5f55718dd5575841a9a/私库95069b41；仅API检查不冒pull，详原恢复记录。现终端Git恢复，API已报限额不再调用。
 - 每结论push前pull/rebase并核双README差异；有变只读差异立即照做，锚记本节。NFF立即循环rebase/push至成功，不force。根§12不另设审批/复核门，§15科学数组/网格仅scratch，§16新agent明确gpt-6.2-astra/ultra/forknone；PAT仅CLI，H<10KB、单MD<100KB、课题<200MB。
@@ -24,7 +24,7 @@
 
 ## 3. 最新实际工程终态与下一必要方向
 
-**当前无活BVP。** [88776真实启动](notes/2026-11-28-design-r87-complete-J-lifetime-actual-start.md)之后已真join：child/tool0但run.error为event回调重复kind参数，非BVP成功；150.9238s/444320KiB。两组完整node/mid偏导及1184interval完整CSR均真返回，尚未QR；assembler异常路径已删CSR，无可保候选，原97ec不变。design仅修metadata冲突后按同全部门续算；完整终态独立登记，不回写start。command5011547a…/54源和out见启动；43项原checker恢复原SHA不重测。
+**当前无活BVP。** [88776真实启动](notes/2026-11-28-design-r87-complete-J-lifetime-actual-start.md)之后已真join：child/tool0但run.error为event回调重复kind参数，非BVP成功；150.9238s/444320KiB。两组完整node/mid偏导及1184interval完整CSR装配已完成，外层J未返回、尚未QR；assembler异常路径已删CSR，无可保候选，原97ec不变。design仅修metadata冲突后按同全部门续算；完整终态独立登记，不回写start。command5011547a…/54源和out见启动；43项原checker恢复原SHA不重测。
 
 旧TTY1310真join child−9/tool247，31.1564s/517388KiB，只有初域返回、未preJ/任何store，无J可保，97ec不变；原因未证，cgroup不可读/HWM不证OOM。[原启动](notes/2026-11-28-design-r87-complete-J-storage-actual-start.md)、[原终态](notes/2026-11-28-design-r87-complete-J-storage-pre-J-actual-terminal.md)、[断线恢复](notes/2026-11-28-design-r87-complete-J-storage-pre-J-terminal-recovered.md)分开保原字节。新全Jac存储在该次根本未进入。
 [两del修补](notes/2026-11-28-analytic-support-dead-array-release-receipt.md)真97ec/32参数/13原GL角43项全fields/jet/β/cache同；原式/批8不变，无生产RSS收益声明。新lifetime仅原RHS/BC相位及既有trim；launcher v2修remaining_live_members，真CSR-return后保candidate绑定同Y/p/h/source，safe_for_reuse=false，后续须重核三阵/hash/effective nnz，不把半写文件当J。
@@ -46,6 +46,7 @@
 
 ## 5. 已付数学与尚欠输入
 
-[结果索引](results.md)的R91/R94付实际窗/A≤8/9核心条件，R92全细网格弦可逆运输不能搬旧J/V到新λ1。R93高阶相位/字面两柱活动矩及full-E3距离尚待新真实全图矩。R95真实beta正权平均，真.002 core不转移新场；R96完整三重帽Hessian≤23/10已证，未改帽/g。[字面柱长预算](notes/2026-11-28-r87-literal-cylinder-budget.md)的H/held/reach三比例有完整图前提，未支付该前提。
-R97同物理θ完整prefix/cut有限pair及有限Gauss查询差，R98同场h²/Gram/Γ5均已证。[R99](results/R99-linear-time-complete-embedding-curvature-and-reach.md)给整条直线同伦浸入/同向/支撑/全曲率及R23全局reach，46项精确代数真过；真实基础完整坐标Hessian H₂与γ=||g⁻¹||、全metric/几何/三时间常数必须同场，形式1415不是实际网格。仍欠真实新λ1/全DN、own固定g空间/谱/时间收敛和严格存在差距的完整交付；没有完成声明。
-旧q=.06/λ.002的R82/R89/R90全几何/fullE3/1152段全时metric已付，不重算、不冒当前完成。旧执行视图/native恢复及全部来源详档；M24 bootstrap不当最终M。
+[结果索引](results.md)：R91/R94付真实窗/A≤8/9核心盒；R92完整细网格弦运输不搬旧J/V到新λ1。R93全E3高阶矩尚待新全图矩。R95真beta正权平均不搬旧.002常数；R96完整三重帽Hessian≤23/10未改帽。字面柱长比例只在完整新图前提下有效。
+R97同物理θ全prefix/cut有限pair、R98同场h²/Gram/Γ5、R99整条直线同伦全局embedding/reach均已证；实际全H₂/γ/metric/geometry/时间常数须同一新场，有限pair不是Cauchy、形式n不是实际网格。
+[R100](results/R100-symmetric-beta-window-same-held-budget.md)新r6/r8窗保真实S*/b*/面积与曲率盒，给β差/连续Wη及真核心C²界；只作备用新设计，当前r4/97ec不改，有限M尾常数/新BVP仍欠。仍须真正λ1/全DN、own固定g空间/谱/时间收敛和严格存在差距的完整交付。
+旧q=.06/λ.002的R82/R89/R90全几何/fullE3/1152段metric已付，不重算、不冒当前完成；M24 bootstrap不是最终M。全部原来源/hash/终态详档。

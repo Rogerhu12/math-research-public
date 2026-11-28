@@ -91,3 +91,5 @@
 [full-J actual-DN独立四源](notes/2026-11-28-tail-full-jacobian-qr-executor-return.md)已真实compile并保存准确来源；新kind只能由明确own provider承接。当前design88776首次完整partials/CSR已付但metadata kind冲突导致未QR且原异常路径删CSR，先接独立修复；native逐请求全写入预算另续，不因仅prefix reserve或编译通过冒全链资源/数学接受。
 
 [full-J own固定g来源已显式接入](notes/2026-11-28-full-jacobian-fixed-anchor-provider-preparation.md)，全来源pin同步、函数/公式未改。仍须新来源真正完成λ1及全DN后实际own1→own2；本注册和实际加载不支付任何新接受场，旧anchor-left比较分支不可拿新来源冒用。
+
+[R100备用窗口](results/R100-symmetric-beta-window-same-held-budget.md)的真积分核心命题已证；当前不切换r4/97ec。若实际收敛证据要求换核心，r6/r8须新来源/全部参数jets/有限GL误差和原BVP/DN/完整几何/同g精化，不能从更高渐近谱幂推有限M误差改善，也不能把β改变称作旧场加密。
