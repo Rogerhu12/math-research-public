@@ -101,40 +101,26 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 
 ## 7. 当前完整求解与未付条件
 
-[0bc451完整open前态](https://github.com/Rogerhu12/math-research-public/blob/0bc451bda55c384dfe96bdfbf4c17aca8cf49166/topics/visible-flex-larger-amplitude/open.md)及旧固定链保原全部责任；本次仅缩本节导航，§1–6不改，各proof/源参/完整身份/ownnote不减。已闭结论不重做，阶段或时长不停止。
+本节仅缩导航，§1–6原字保持。[87f72完整open前态](https://github.com/Rogerhu12/math-research-public/blob/87f72a2f57dcc7a7d2cb7fc0e78704b27b10ea34/topics/visible-flex-larger-amplitude/open.md)及旧固定链保全部原责任、源参、原预算、失败/未返/真pull；已刊proof/完整源码/ownnote不减。[43–55全部完整启动及逐条结论](results/INDEX-after-R770.md)有每个原任务的直接完整入口。
 
-[43](notes/2026-11-28-run43-curved-fermi-two-family-complete-launch.md)46158532048：21科学冻结真PID2592，7移相+3成对、两族各4/8/16及各65相/七网原预算；正K号/硬rim障碍明记。
+### 当前完整任务
 
-[44](notes/2026-11-28-run44-shared-rim-complete-joint-launch.md)46160123014：22输入真PID2540；5粗+两族各4/8/16，全时间联合三向共rim A/B/C六jet，完整终网/预算继续。
+全部原启动、源/参、预算、实际点与逐条结论见[43–55完整导航](results/INDEX-after-R770.md)，各自完整ownnote与原报告继续。此次只缩导航，[87f72完整前态](https://github.com/Rogerhu12/math-research-public/blob/87f72a2f57dcc7a7d2cb7fc0e78704b27b10ea34/topics/visible-flex-larger-amplitude/HANDOFF.md)及旧固定链保全部历史/条件/真pull，不重做已登记结论。
 
-[45](notes/2026-11-28-run45-coframe-and-joint-whole-shape-launch.md)46163490136：26/26真输入PID2746，首3低峰/1排厚对照全返；低峰Gram约3e17，Hessian权致巨步，握R准确不能代全g；原13阶段/两族4/8/16和各65相七网继续。
+43/44/45各原两族全阶段继续；53是保44全部原预算的独立真实12物理jet+4逆坐标输运，44/45不动，未据早无tube分支报加速。47原140角色/32stage：首291f394、半步8e3194完整reach违约16.64809/7.78964均拒，四分步1ea6125实际进入，接受0。
 
-[47](notes/2026-11-28-run47-complete-native-horner-chain-launch.md)46171090151/PID3601：首291f394和半步8e3194整几何reach违约16.64809/7.78964均拒；四分步1ea6125实际进入，接受0。原140角色/32stage继续，无整体加速证。
+50/51/52/54各原三族18stage及三完整末验证继续。52原首次J幂错误exit1/零stage全保，仅同多项式乘法修正后24源真实PID2804恢复；51已核18源PID2857。54保R791同初g、两真腰口三坐标自由、整腰角矩/应力和真实握/见证；数值不得借参考全t法球。
 
-[50](notes/2026-11-28-run50-three-complete-short-tube-physical-families.md)：同R776初g三族19源/九初点+各4/8/16共18stage/各69相七网；真实谱曲率/96最坏全Gram及全像位移约束共同入场，所有新数值待返。
+R780原四归一化roll研究继续，准确帽/中央与限定硬迹反证范围不扩。R787真长壁新g、两全曲帽/四全板准确，初reach>.1319、D<4.39、原guide全像held>.90；余下曲肩与晚全管仍欠，28源四族原24报告。55/R792同一R787 g，双全宽中央真六端IFT仅证小相位；32源四族原36报告，有限闭合修正真六jet收费，宏观全g/全管/held/商距仍欠。
 
-[51](notes/2026-11-28-run51-circular-metric-free-rims-and-complete-three-family-launch.md)46178008636/PID2857：18实际冻结源全核同，真实18:50:50Z启动，索引六粗已返待独立数值核读；原三族18stage/各69相七网继续，固定初D厚弦/全谱/真内握不变。
+### 已闭范围与下一实际责任
 
-[R777](notes/2026-11-28-R777-complete-bent-caps-and-four-original-studies.md)46179547740四exit0：ROOT全30报告/原21输入及三层全相核同；末全Gram2.73358–20.58844，K及端弦未付。独立帽小误差不代全g；完整终态/源参/真pull保，不重跑。
+R777四exit0，ROOT全30原报告/21实际输入/三层全相核同，末整Gram2.73358–20.58844及K/端弦未付；独立帽小误差不代整球。R774原失败及恢复12整报告已闭，49/40/46/48/R769/R771各原终态保持，40点云非整网。33–35取消未返、41/42失败不冒完成；原任务不重跑。
 
-[52](notes/2026-11-28-run52-mild-cap-stress-and-complete-three-family-launch.md)：初46182255429真实J幂错误exit1/零stage全保；最小修复后46182901571/PID2804于19:46:47Z真实启动，24输入ROOT全核，7粗已返，三族18stage/三末网原预算继续。
+R788严格同R781 g贯穿全中央非平周期环、两口全jets及全部中央.045法球，但保证幅极小、两全头未匹配。R789只排“每原材料纬线始终圆”的准确/1e−6厚族，任意倾轴全像<.21<.2D，不排非圆自由场。R779–786/R791所有原证明、几何适用场与限制、固定非零缺陷不充精化等条件见[完整后续索引](results/INDEX-after-R770.md)，不重做。
 
-[R780](notes/2026-11-28-R780-complete-crowns-and-four-normalized-roll-studies.md)：新g完整曲帽/末领/中央准确，四硬中央/平领迹被直母线延拓排精确。23源/四原PID各三层7+6相完整预算照原发；改变真迹的新方向继续，实际待返。
+RET100H–P全部原字恢复链/完整父/原终态保持；N111整参/61父、O118整源/40父、P220整源/86父核过。Q仅待完整保护引用复核，尚未退源。活输入、未来已准备输入、恢复父及唯一状态不得删除。每子问题完成继续open下一个，课题未达全README标准不得收尾。
 
-[53/R790](notes/2026-11-28-run53-original-shared-rim-budget-with-R790-transport.md)46183731999/PID2552：27实际冻结全核，19:56:35Z真启动；3无tube粗已返，未据此报加速。保44全部11stage/双末网、12物理jet原精度及完整恢复；44/45不动。
+### 全部完成标准
 
-[54](notes/2026-11-28-run54-prebent-waist-full-moments-and-three-complete-families.md)：16科学源/三族18stage，R791同g整腰七角矩/应力与两真可动口，实际右握和左宏观见证保持；初D下/上界两半径用途明分，三完整末验证预算，结果待返。
-
-[R787](notes/2026-11-28-R787-complete-long-wall-caps-and-four-original-families.md)：新g真长左壁/两整曲帽/四全返回板；初reach>.1319、D<4.39，guide全像held>.90，余下曲肩g/晚全管未付。28源含真cap逆二jet，原四族×三层7+6相/13图/全材料路径正常发布。
-
-### 全部完成责任
-
-闭连通C²嵌入、全t强C²、同一个固定g；D为整初像直径，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射刚体商距>0，全t reach≥.03D，整relative metric算子≤1e−6。同g/参数/全时间真空间、频率及时间精化到机器或原solver容差，多时刻完整mesh。固定小缺陷、换参渐近、单独曲帽/平板都不能充完成；数值与严格存在的差别须明记，先全标准再提高三比值。
-
-所有原R773–791限制/几何及40/46/48/49/R769/R771/R774全终态、实际系数/源参/预算/真pull见[完整后续索引](results/INDEX-after-R770.md)和各ownnote。R781/R785/R786/R791的参考全t几何不自动属于拟合；R786固定非零领误差不是同g精化至零；R791腰口真精确修复须至少一口动>.015，54完整三坐标保留。R777两保留镜帽障碍不扩及三坐标释放。RET100H–P完整原字恢复链继续，原输入/父/唯一状态不退。
-
-[55/R792](notes/2026-11-28-R792-run55-entire-central-cylinder-and-complete-shoulders.md)：同R787固定g，双全宽中央准确式及六端IFT只证小相位，余下完整肩继续。32源四族×三层36完整报告原预算发布；有限端闭合修正真六jet收费，宏观全g/全管未预填。
-
-[R788](notes/2026-11-28-R788-full-periodic-central-transfer-root-review.md)：同R781 g全中央真实非平周期等距环发展及有序.045法球，双口全jets同解返回；严格幅极小，两整头BVP与宏观要求仍欠。
-
-[R789](notes/2026-11-28-R789-material-circle-rigidity-root-review.md)：同R781 g/固定右.18盘/全厚且误差1e−6，若每材料纬线整像始终圆（可各自倾轴），全像距离<.21<.2D；准确圆类只刚像。非圆自由场不在反证内。
+闭连通M、所有Ft C²嵌入、全t强C²；同一个固定g、整初像D，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射商距>0，所有t reach≥.03D，全relative metric算子≤1e−6。同g/全参数/全时间通过真空间、频率与时间精化到机器或原solver容差，多时刻完整mesh；固定小缺陷、换参数渐近、只完整帽/板/中央都不是完成。数值与严格存在之差必须明示，全部条件支付后再提高三比例。

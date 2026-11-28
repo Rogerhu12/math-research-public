@@ -67,3 +67,22 @@
 ## R789 — 任意倾斜材料圆纬线的全闭面限制
 
 [最终完整证明](R789-quantitative-coaxial-latitude-rigidity-on-the-complete-R781-shell.md)及[ROOT复核](../notes/2026-11-28-R789-material-circle-rigidity-root-review.md)：同R781 g、固定右.18盘、全t reach≥.03D及metric≤1e−6，若每原材料纬线整像始终圆，则任意倾轴/中心全像Hausdorff<.21<.2D；同轴强界.166。准确g的全圆类仅刚像。填椭圆零绕数、真实法向径导数和全帽截尾完整支付；非圆自由场不在此反证范围。
+
+## 全部继续中的原任务与恢复导航（20:30Z环境重置后）
+
+以下只整合导航，所有源/参/原预算、未返与已有实际结论保各完整ownnote和原actual报告；不据表提前宣称未核结果。root新V8后实际pwd仍无可用执行环境，仍用根§8小文本途径，云读非pull。公开runner继续原科学且每2700秒实际pull/双README核查。
+
+|任务|原完整启动与逐次结论|已登记run / PID|全部原预算/状态|
+|---|---|---|---|
+|43|[完整记录](../notes/2026-11-28-run43-curved-fermi-two-family-complete-launch.md)|46158532048 / PID2592|21源，原7+3粗、两族4/8/16、各完整末验证|
+|44|[完整记录](../notes/2026-11-28-run44-shared-rim-complete-joint-launch.md)|46160123014 / PID2540|22源，原5粗、两族4/8/16、各完整末验证|
+|45|[完整记录](../notes/2026-11-28-run45-coframe-and-joint-whole-shape-launch.md)|46163490136 / PID2746|26源，原13stage、两族4/8/16及两末验证|
+|47|[完整记录](../notes/2026-11-28-run47-complete-native-horner-chain-launch.md)|46171090151 / PID3601|17源、全部140角色/32stage，首与半步实际拒、四分步继续|
+|50|[完整记录](../notes/2026-11-28-run50-three-complete-short-tube-physical-families.md)|46176264056 / PID2576|19源，三族18stage/三个完整末验证|
+|51|[完整记录](../notes/2026-11-28-run51-circular-metric-free-rims-and-complete-three-family-launch.md)|46178008636 / PID2857|18源，三族18stage/三个完整末验证|
+|52|[完整记录](../notes/2026-11-28-run52-mild-cap-stress-and-complete-three-family-launch.md)|46182901571 / PID2804|24源，原初46182255429零stage失败保；修后原18stage/三末验证|
+|53/R790|[完整记录](../notes/2026-11-28-run53-original-shared-rim-budget-with-R790-transport.md)|46183731999 / PID2552|27源，保44原11stage/两末验证与物理原精度；加速待完整比较|
+|54/R791|[完整记录](../notes/2026-11-28-run54-prebent-waist-full-moments-and-three-complete-families.md)|46184263875 / 实际冻结待ROOT登记|16源，原三族18stage/三末验证；真实腰口可动|
+|R780|[完整记录](../notes/2026-11-28-R780-complete-crowns-and-four-normalized-roll-studies.md)|46183309461|23源，原四分支各三层7+6相，完整24报告|
+|R787|[完整记录](../notes/2026-11-28-R787-complete-long-wall-caps-and-four-original-families.md)|46185392774|28源，原四分支各三层7+6相/13图，完整24报告|
+|55/R792|[完整记录](../notes/2026-11-28-R792-run55-entire-central-cylinder-and-complete-shoulders.md)|46185844571|32源，原四族×三层shoot/guide/whole，共36完整报告|
