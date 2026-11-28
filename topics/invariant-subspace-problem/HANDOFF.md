@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** d137ca4307c557342fadedd916140e03f68cd724（2026-11-28T22:58:20.070952+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** 7648c7fff36fdc4ef66ed00e9281e8ec730d5074（2026-11-28T22:58:59.787633+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE本会话进行中已实际核验；最近本地真实pull为2026-11-28T22:26:04.395440+00:00/2e18376b67437f6bd4c6baba50cb45c18edf285e，根README diff无变。公私均部分克隆blob:none。
 - **终端恢复：** 2026-11-28 21:56 UTC已恢复；本地公私重新blob:none部分克隆并真实pull。旧Actions执行身份全部保留，不重算数学。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-mu-first-assertion-failure-2465-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-exact-fifteen-column-original-presentation-2460-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -38,7 +38,7 @@
 - **一般ell=0全闭，全局付ell。** 全三头/1146覆盖及全部余域源保总证归档，不加W/Q边界，不重放。
 - **旧D≠0图T0=0全闭，仅该图付T0。** 完整QQ4原48×35返1/旧源保档；一般头仍2u⁴Q(Q−1)³M²ell·T0(J−Q)，不传h=k。
 - **h=k错链撤回，整Δ0/ellhalf闭。** 权像维数≤1/8184保。新[完整NV–Loww91及Δ余图恢复](results/R150-appendix-unit211-hk-complete-NV-Loww-original-norm-91-and-Delta-open-two-source-quotient.md)abd714唯一8.428479614秒/0，P(72,19,9)/总91原两源返；AΔ[t]/(NV,L)=AΔ/(P)，t唯一、明列单权纤维≤2且约化，U0另计。权共同分量/原空性开。
-- **Phi错链冻，旧真闭支保。** 新[β三规则的两条原λ五次](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-beta-three-rules-two-original-lambda-quintics.md)：6a65唯一2.767383秒/0，两完整7原C_E(22,11,5,total26)/903项、C_V(25,13,5,total29)/1209项，全部共同乘子因子1；全β0/C37零及两个未付λ头零保。非自由/合流假设。下一同λ权投影/整头零原返回；旧C37补图5、零面8仍按范围。
+- **Phi错链冻，旧真闭支保。** 两原λ五次6a65与C37覆盖保。新[七原十五列精确呈示](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-beta-three-overlaps-and-exact-fifteen-column-original-presentation.md)：真四自由模商βt−b后完整核r1,r2,βr2；六倍闭合，4真余式及β/t倍共12列，R15→R3→七原商精确。全三阶minor同点支持且J³⊂Fitt⊂J，非消去理想相等；未运行新门，所有未付头零保。续共同头零/权支持。
 
 ### rankH3原ess6
 

@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-mu-first-assertion-failure-2465-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-exact-fifteen-column-original-presentation-2460-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -200,7 +200,7 @@ W旧闭支/≤616824、b0≤23088及独立尺度3保；µ/原Gram整、P02/旧�
 
 旧firsthead e6d789直接使用错误Rbar。由此而来的H1关闭/首头单位/三生成/旧P6、C6、H42、C5与完整583等原题推论均撤回；旧矩阵本身的精确运算和失败仍保留，不改执行历史，不向新模型转移单位。等单值compact三列也是直接消费者，其后继原结论同样按来源暂挂。旧独立raw Gram链继续逐项分类，不能按日期一并判定。
 
-正确Phi旧真闭支/B2∩ell3/2/F/G共同零及C37原权覆盖保快照；C37补图5生成/零面8不作点数。新[真β三规则与两条完整七原λ五次](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-beta-three-rules-two-original-lambda-quintics.md)源6a65唯一local2.767383043秒/34728KiB/0，12records49326B/SHAd33f7fa0；三规则正反原身份、4新行实际λdegrees(3,2,0),(3,2,0),(2,1,1),(2,1,1)，前两末坐标为零。固定两3阶adj及全部7原最终分母/common1返回得C_E(22,11,5,total26)/903项/SHA494daa20和C_V(25,13,5,total29)/1209项/SHA94a36906。旧支持以外因子未剥，λ5首项总21/24都未付；整β0、C37零、所有新头零及两式共同分量保，不宣有限/空。下一真正同λ投影或全头零原条件，不重跑d20/606/本次三规则。
+正确Phi旧真闭支/B2∩ell3/2/F/G共同零及C37补图5、零面8保；6a65两完整七原λ五次C_E/C_V与未付λ头零保快照。新[七原十五列完整呈示](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-beta-three-overlaps-and-exact-fifteen-column-original-presentation.md)：真首一四自由模先商βt−b，三坐标核恰r1,r2,βr2；显式6倍闭合和4矩阵缺陷，另4原余式及β/t真倍共12列，给精确R15→R3→七原商。所有三阶minor λ度≤10，同复点全minor零⇔七原有同一点β,t；J³⊂Fitt0⊂J，不称理想相等。仅纸面普通原标签，无新矩阵/投影执行；未付a0/b0/C37/两五次头零均保，未加其余singleton或几何D。续真正共同头零/完整权支持，不重放旧三规则。
 
 ### R271：更多有限联合源已成，同W实际费用未成
 

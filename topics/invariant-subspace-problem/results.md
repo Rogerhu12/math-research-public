@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R150/Phi：七原商的完整十五列呈示](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-beta-three-overlaps-and-exact-fifteen-column-original-presentation.md)：由真正自由四元环境证明三坐标核恰三列，再加四原余式及全部β/t倍；同点支持精确，保所有幂零和未付头零，无新执行。
+
 - [R150/W：整个lambda正阶排除与原dZ的1009单位](results/R150-appendix-unit211-W-b0-entire-lambda-positive-exclusion-and-original-dZ-1009-unit.md)：唯一16阶投影十全域完整三原返回，支付lambda；同次规范U0单位再给原dZ单位。
 
 - [R267：移动逆费用与可变奇阶实际平方因子的真空列发散](results/R267-appendix-moving-inverse-cost-and-variable-odd-square-factor-column-divergence.md)：原高位窗给任意移动非零来源的超四次逆费；正偶与固定有限dyadic相位平方族在保Y²强*C时仍有完整真空列发散。
