@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原第四jet的完整高半Cauchy桥（已证明，R1234）**：[R1234](results/R1234-original-companion-dual-Cauchy-Green-and-high-half.md)同一原f的全长加权Cauchy在0..N恰12/P0；完整齐次G的两根段和原D/B比值已付。准确 $\mathcal I_{2/3}(MZ)=12M(1)/P0-u_\ell\mathcal I_{1/2}(MY)$，e=0时原K4换成显示单位乘后者；Y真实3F2方程保Y_N z^(N+1)/72。新分母安全到2N+1，首共振m；配对非零仍未付。
+
 - **实际完整MW法向的两块Cartier–周期矩阵与同盘判据（已证明，R1233）**：[R1233](results/R1233-actual-whole-MW-Cartier-period-and-paired-CM-criterion.md)原period L、canonical Gram和两个Cartier块锁实际Tλ=dκ/γ²(b²t−−t+)；统一对偶次序号消掉，不丢任一deck。既有odd-Q wholeMW族的成对轨道由同一个n维矩阵控制，j<n足够。原混合CM旗标给最后jet基向量入像⇒整H/w全盘unit；尚未证明全p列条件。
 
 - **原有限 Cauchy 完整源、最后矩的高半与有限特征证书（已证明，R1232）**：[R1232](results/R1232-original-finite-Cauchy-source-and-last-moment-reflection.md)四段根的monic P(z)、deg=p−2实现同一u_r；全0..ℓ Cauchy函数显式有理式在2/3为unit。准确 $M_2-u_\ell\sum_{0}^{N}v_r/(r+4/3)=\mathcal C_p$，高半不能删。有限p确有T/P证书，$M_2=T(N+1)/P(0)$，未付该端值非零；不与R1230固定char0范围混用。

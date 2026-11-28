@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：4e7651030389ef7374eaba93d9556b729dde1e60**（2026-11-28T22:50:55Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：541617e1568ae8437a227ba4293da80ad033a141**（2026-11-28T22:52:08Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
 
@@ -27,6 +27,8 @@ R1225/27付完整三边界及M1消去，$J_N=11u_{N+1}/18-\mathcal U_N/18-M_2/9$
 **旧WZ不重跑：** run46182457620/job141094852232，τ1/2有限ansatz无末shift，τ3求核3510.18秒timeout，τ4未试；[回执](notes/2026-11-28-original-hahn-double-wz-bounded-attempt-receipt.md)/[curl规范](notes/2026-11-28-original-hahn-double-wz-curl-gauge.md)均真推。R1230只排固定char0有理Gosper，不排有限p。
 
 [R1232](results/R1232-original-finite-Cauchy-source-and-last-moment-reflection.md)四段monic P、deg=p−2给全0..ℓ Cauchy闭式，2/3全值unit；$M_2-u_\ell\sum_0^Nv_r/(r+4/3)=\mathcal C_p$，高半不删。有限p有T/P证书，M2=T(N+1)/P0，端值非零未付。当前继续原K4的完整高半Green桥；不另挑无关短和。
+
+[R1234](results/R1234-original-companion-dual-Cauchy-Green-and-high-half.md)同一原f的全长加权Cauchy在0..N恰12/P0；完整齐次G的两根段和原D/B比值已付。准确 $\mathcal I_{2/3}(MZ)=12M(1)/P0-u_\ell\mathcal I_{1/2}(MY)$，e=0时原K4换成显示单位乘后者；Y真实3F2方程保Y_N z^(N+1)/72。新分母安全到2N+1，首共振m；配对非零仍未付。
 
 ## O2：原Gaussian全good-mask与完整Fay边界
 

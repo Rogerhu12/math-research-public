@@ -167,3 +167,10 @@
 - root原证，global窄核真实对偶/ε²/角色与偶幂槽；全文纸面无数学执行。H/open逐字归档before-paired-CM-criterion并压缩旧入口，不撤销旧公式、回执或未付门。下一probe仅这个新完整whole法向/CM判据。
 - R1232真推f75be70d1787119dbbc3f114077c4de9862376e0，末pull64b955c4c014a3fe2d9d9b3991922277096d761c/22:38:45UTC，两README空diff；本地origin/main reflog的update by push核实。主目标OPEN。
 - 本push规则：本地真实pull至 4e7651030389ef7374eaba93d9556b729dde1e60（2026-11-28T22:50:55Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1234 原K4的完整高半Green桥
+
+- 原加权全Cauchy给f_all=12/P0在完整原网格；n=0保权因子零，齐次有理G同原D/B伴随且全零一次。高半反序Q精确不变，原I_2/3(MZ)=12M1/P0−uℓI_1/2(MY)，全部原K4因子和号保。新Y末端强迫1/72不删。
+- o1续分支原证，root逐式对原HA与R1232核全长/端点/尺度；独立新文件，纸面无数学执行，非零未宣。继续新可分离Cauchy源。
+- R1233真推9e5ab91b987f75267c6a198b39a235bc80360a38，末pull4e7651030389ef7374eaba93d9556b729dde1e60/22:50:55UTC，两README空diff。主目标OPEN。
+- 本push规则：本地真实pull至 541617e1568ae8437a227ba4293da80ad033a141（2026-11-28T22:52:08Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
