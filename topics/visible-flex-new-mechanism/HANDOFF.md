@@ -4,7 +4,7 @@
 
 ## 规则、同步与当前环境
 
-公开最近成功的终端 pull／双 README 检查为 **2026-11-28 23:16:58 UTC / bd40d720242bd543eae5a190d8ed0afe3740a9db**。私库最近实际终端 pull 为 **2026-11-28 22:49:25 UTC / b5b4e9fbed40b529435b672d45bf1faa2248491a**；根未变，QUEUE仍为本会话进行中且唯一。至少每小时实际pull；每次检查双README，有变只读差异立即执行。NFF立即pull/rebase重推；逐结论即推。
+公开最近成功的终端 pull／双 README 检查为 **2026-11-28 23:22:12 UTC / 973cf96c751383b439048868a437fc397cdfee46**。私库最近实际终端 pull 为 **2026-11-28 22:49:25 UTC / b5b4e9fbed40b529435b672d45bf1faa2248491a**；根未变，QUEUE仍为本会话进行中且唯一。至少每小时实际pull；每次检查双README，有变只读差异立即执行。NFF立即pull/rebase重推；逐结论即推。
 
 公开根blob **99c5ad8d06e939e6cfbbab1afdeffa5463f15f18**、课题 **d0432faff569c8e9af7ed4809847e12880976c11**、私根 **1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a**；根16已读。所有此前实际pull、规则对照和源绑定逐字保在上引交接及各自然终态收据。
 
