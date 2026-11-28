@@ -102,3 +102,7 @@ Sage10.6 image固定为
 ## 6. 接口恢复后的真实状态
 
 21:45 UTC根从实际job steps读到第3步success、第4步仍in_progress；v18的job141050876340也仍第4步in_progress。21:46:02对本v20 job的真实logs请求返回404 BlobNotFound，未取得G14或生产的任何新回执。20:55–21:34的GitHub用户额度限制已于21:44恢复；本次没有因此重跑、取消或改写源。继续等待实际结果并研究原算术门，不能从长时间第4步推断G14成功。
+
+### 2026-11-28 22:15:13 UTC实际跟踪
+
+arithmetic_ultra实际读取job，步骤1–3 success、4 in_progress、8 pending，结论仍空。实际日志仍404 BlobNotFound，响应22:15:13.0935893Z；尚无可验G14或原生产终门回执。没有重启或改写该运行。

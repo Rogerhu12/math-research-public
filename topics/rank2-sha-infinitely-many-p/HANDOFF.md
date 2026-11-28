@@ -4,24 +4,24 @@
 
 ## 目标与执行规则
 
-固定E/Q，证明rank≥2且无穷不同p的通常全Sha[p∞]有限；固定有限族联合无穷可用鸽巢。有限p、变曲线、条件接口不完成。root独占refs/H/open/log/index，每条完整结论即推；非FF立即新读两main重建，禁止force。终端恢复即实际pull --rebase两库，此后每推前且至少每小时pull，核两README差异。令牌仅命令行/进程，不入文件/提交/API。
+固定E/Q，证明rank≥2且无穷不同p的通常全Sha[p∞]有限；固定有限族联合无穷可用鸽巢。有限p、变曲线、条件接口不完成。root独占refs/H/open/log/index，每条完整结论即推；非FF立即实际git pull --rebase并重推至成功，禁止force。每推前且至少每小时实际pull两库，核两README差异。令牌仅命令行/进程，不入文件/提交/API。
 数学执行仅公开Actions，4CPU/16GB/6h、账户≤20并发；根15不存可重算数据/log/矩阵，只留源、参数、run和hash。H<10KB、每MD<100KB、topic<200MB。根12不加审批门，根16代理显式gpt-6.2-astra/ultra。私库QUEUE认领仍“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [本次压缩前完整H](notes/2026-11-28-handoff-before-complete-division-and-ordinary-witt-readers.md)逐字保存至R1073§38、全部原参数及更早归档链。[open](open.md)、[results](results.md)、[索引](notes/PROOF-INDEX-R1051-R1100.md)及[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)保完整已证链，不重做。
 
 ## 同步、规则与环境
 
-终端最后实际pull：公开2026-11-28 14:24:56 UTC/8c119597428802e810e867608ad7e546abbd247e；私库14:24:52/3a8366462ccc7f17d7440618378e55cc21b5fbe9。14:34后平台明确环境unavailable，只用根8允许的<100KB小文本备用通道，不伪称pull。
-- 2026-11-28 21:51:27 UTC按根规则8小文本备用通道读公开main 6915a68f1f51e310bb5232ac04e2200add0a4c0e、私库main c3311ed870456354c50b334a57adac5ca96a6ceb；四README blobs仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642，与已读相同，无新差异。QUEUE 94b40e5efc64ba02a69e20076a3417eab0a76f5f本题认领仍进行中。
-每次备用发布均读两main/四README/QUEUE并核所有被改blob，保最新整树及main父链；expected_sha、force=false，发布后逐字回读。20:55:21至21:34:55读GitHub用户API均额度403，21:44:51实际恢复；期间继续手证并保存待推全文，恢复后逐条发布。不是审批拒绝，未改换凭据绕过。
-原blob:none/sparse两库在/workspace/scratch/0b097461a16b；两.git及packs已SHA核验迁往/tmp/rank2-0b097461-{public,private}-git-{metadata,pack}-20261128，四目标勿删。释放57028608B，topic约47.7MB；细节见归档。没有本地数学执行。
+2026-11-28 21:56终端恢复；显式bash可用，旧工作目录和临时Git元数据未随新环境保留，已从远端重建两库blob:none/depth1/sparse克隆。公共检出本题及.github/workflows，私库仅README/QUEUE/本题README。全部已推成果已取回，没有本地数学执行。
+- 最新实际pull --rebase：公开22:16:07 UTC/main f62050208b8841223a78e445a6cfec0951d57311；私库22:17:34/main 352a5066e82e16f2bca9882f30c3bd03d439b3b5。
+- 四README blobs依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；每次真实diff均空。QUEUE本题仍上述认领。
+22:10实见/tmp恢复元数据又消失，工作文件仍在；立即保留修改并重建到工作区。当前两.git分别指/workspace/scratch/0b097461a16b/rank2-{public,private}-git-metadata-20261128-persistent，packs在各自其中，勿删。14:34–21:56备用发布及20:55–21:44 API额度中断均有原log，不冒充pull；终端恢复后回归命令行git。[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 
 ## 原厚点生产：R1071
 
 [证明§§17–22](results/R1071-original-descended-pencils-and-complete-thick-pullbacks.md)保原306图/1156格、G3/W8、四端点18×9/九pairs、N/D/postideal及原F/P全部pins。
 v16 transcript预算、v17 X>32000000格软件预算已失败，不重跑。
-[v18](notes/2026-11-28-original-short-global-graph-production-v18.md)：source702f361f1cf4725a870a1740a34688e75b2bc469/run46147595142/job141050876340；17:03开始，根18:55取得2101845B前缀及23全摘要、85pins/原F/P皆核。∞列82/306之后未取到新回执，21:45实际仍step4；四交点/九pairs/PASS未知。
+[v18](notes/2026-11-28-original-short-global-graph-production-v18.md)：source702f361f1cf4725a870a1740a34688e75b2bc469/run46147595142/job141050876340；17:03开始，根18:55取得2101845B前缀及23全摘要、85pins/原F/P皆核。∞列82/306之后未取到新回执，22:15实际仍step4，同一前缀0新字节；四交点/九pairs/PASS未知。
 [v19](notes/2026-11-28-original-descended-pencil-scalar-production-v19.md)：source d61834ef33bbaf6b28b96c50999d71ad33e19c8c/run46154552030/job141008207171；20:15真实21000s外层超时/124失败，完整907423B日志/15回执已核。endpoint0 RR228/pencil秩840及四矩阵返回，完整rectangular压缩未回；不是OOM/数学失败，不重跑原版。
-[v20](notes/2026-11-28-original-degree-block-pencil-production-v20.md)：source4fb94c93fc2a060b5226d9f010ad540b59377b9a/run46188573090/job141113929342，20:51启动；根21:45实际见step4 in_progress。真612次数块整行变换+全原行独立反除，旧95源不变；同一真实进程先验G14再生产。21:46实际job日志返回BlobNotFound，未取得G14结果，不宣称PASS。恢复后先读实际job/log；失败修根因，不原样重跑。AJ非零也仍需跨p原Robert比较。
+[v20](notes/2026-11-28-original-degree-block-pencil-production-v20.md)：source4fb94c93fc2a060b5226d9f010ad540b59377b9a/run46188573090/job141113929342，20:51启动；22:15实际仍step4 in_progress。真612次数块整行变换+全原行独立反除，旧95源不变；同一真实进程先验G14再生产。22:15实际job日志仍返回BlobNotFound，未取得G14结果，不宣称PASS。恢复后先读实际job/log；失败修根因，不原样重跑。AJ非零也仍需跨p原Robert比较。
 
 ## 固定原源与全域坏条件：R1067
 
@@ -46,4 +46,4 @@ v16 transcript预算、v17 X>32000000格软件预算已失败，不重跑。
 
 [R1070](results/R1070-original-norm-one-wild-trace-and-integral-difference-inverse.md)§§1–23全部原A/B/j、Gauss/Euler/周期；[R1072](results/R1072-original-toric-conductor-cutoff-and-quadratic-moments.md)§§1–13原i≥1000的L非零及λ<p^1999。R1052/full54/六线/ψ4依[更正](notes/2026-11-27-original-psi4-common-factor-digit-and-continuity-audit.md)条件化；R736旧2048及其它旧门见open归档，不重做失败。
 [R1074](results/R1074-fixed-genus-two-quotients-both-rank-two.md)已手证固定C15双商E15/E225均rank≥2（11/23二下降和显式三下降），但两Robert源不得无证互换。
-当前arithmetic_ultra攻真二层Wiles全配对及p²除法误差；central_ultra攻完整固定张量与实际跨角色比较；geometry_ultra攻普通真实Witt/ST/Fay全迹。全部astra/ultra。所有分工仍服务无穷p原六jet非零或strict循环；达到README全部标准才收尾。
+当前arithmetic_ultra攻惰性原Cartier差和更厚2/3固定秩二族；central_recovery接续原深度1源的整算术逆及正面非消失；geometry_recovery接续普通真实Witt/ST/Kh全Gauss迹。后两代理因环境恢复重新建立，未重做已发表结论，全部astra/ultra。所有分工仍服务无穷p原六jet非零或strict循环；达到README全部标准才收尾。

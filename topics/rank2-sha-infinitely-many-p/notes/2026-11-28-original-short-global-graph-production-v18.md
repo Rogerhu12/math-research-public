@@ -130,3 +130,7 @@ remaining determinant degree448，证明的全局界1837，实际已见最大左
 ## 后续实际状态（不改写上述历史前缀）
 
 2026-11-28 21:45 UTC根再读本job实际steps，原第4步仍in_progress，未取得新的完整交点或终门回执。v19已在20:15以真实21000s/124终止，详见其note；新v20已启动但仍未取到G14/生产日志。此处未重启本run，也不以旧前缀推断当前进度。
+
+### 2026-11-28 22:15:13 UTC实际跟踪
+
+arithmetic_ultra实际读取job，步骤1–3 success、4 in_progress、8 pending，结论仍空。可见前缀仍2101845B/SHA256 `44bed570a70c56bc720eb10eaa5ae72e5254cabd27cd7b6984701a69a90dd6a8`，23 RESULT，最后∞82/306，0新字节；四交点/九pairs/终门未回。没有重启或改写该运行。
