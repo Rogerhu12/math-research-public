@@ -182,3 +182,7 @@
 ## Run47本运行一真接受点与下一未决点
 
 [取消及原两点](../notes/2026-11-28-run47-cancellation-and-two-restoration-points.md)：run46171090151/1、PID3601在23:33:28Z被取消，次秒终止，官方job结束23:33:36Z。原140角色/32stage没有完成；本run独立几何全读接受1f0c5699的1/16步，g=.49660239、Gram=.40627342、K=12.05033。下一alpha1点25eefb17只返Phi735.0187907和Gram.4088589347，几何判定/科学exit/最后pure reread未返；不借旧33同hash，不从SHA复活坐标。
+
+## Run50原三族完整终态与输出整身份
+
+[完整实际结论](../notes/2026-11-28-run50-three-complete-short-tube-physical-families.md)：原18stage+三69相7网全部返回，exit0；末整Gram .663712/.659268/.693726、K30.216/30.334/31.480，均未达标。完整源参/run/原点与22个原输出三身份保[紧凑记录](../notes/2026-11-28-run50-complete-terminal-identities.json)，按§15退533653原输出字节（非净数），活输入/恢复父/唯一状态保留。

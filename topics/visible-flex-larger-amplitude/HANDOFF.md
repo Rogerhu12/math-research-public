@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-28 23:40:31 UTC启动本次终端同步；最后真实pull/rebase至`1634560c14b82a43a5d7f2f1e5365d7a825b7bc9`，双README未变，终端git推送。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec；至少每小时真pull，变动仅读diff即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-28 23:45:35 UTC启动本次终端同步；最后真实pull/rebase至`876f85a803150f482a9c8347aba5a0e843903d8f`，双README未变，终端git推送。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec；至少每小时真pull，变动仅读diff即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -25,7 +25,7 @@ root于2026-11-28 23:40:31 UTC启动本次终端同步；最后真实pull/rebase
 
 43、44、45已被平台取消：分别仅11/16、3/11、6/13原stage及无原末验证，不冒完成或推断取消原因。43/44旧继承坐标只留SHA，[64完整后缀](notes/2026-11-28-run64-original-shared-rim-unreturned-suffix.md)已公开：先原未跑tube3/4→8/9/10→末，再released新零5/6/7；[63两原Fermi族](notes/2026-11-28-run63-original-fermi-full-suffix.md)的明确新零11/12及13/14/15也已完整公开，旧同点未返仍保。可重算原始坐标/完整状态依§15仅留runner，不上传artifact或切块。
 
-50、51官方success且各18stage+三末完整返回；50末69相整Gram约.659–.694，不达标，51完整指标按实际原报告登记。R787四exit0全24报告、55四exit0全36报告均返回，最细层整Gram分别约426–2658和176–2811，未得完整等距闭面。52/53/54/56、57/58和R780继续。[47已取消](notes/2026-11-28-run47-cancellation-and-two-restoration-points.md)：原140角色/32stage未完成，本run独立接受1f0c5699的1/16步；下一25eefb17的几何/exit未返，不借旧run33同hash。
+50、51官方success且各18stage+三末完整返回；[50整身份/末指标](notes/2026-11-28-run50-complete-terminal-identities.json)保三69相整Gram.659–.694，未达标；51完整指标按实际原报告登记。R787四exit0全24报告、55四exit0全36报告均返回，最细层整Gram分别约426–2658和176–2811，未得完整等距闭面。52/53/54/56、57/58和R780继续。[47已取消](notes/2026-11-28-run47-cancellation-and-two-restoration-points.md)：原140角色/32stage未完成，本run独立接受1f0c5699的1/16步；下一25eefb17的几何/exit未返，不借旧run33同hash。
 
 已闭R777全30原报告/21输入，R774/49/40/46/48/R769/R771原终态保全；33–35取消、41/42失败不冒成功。R788中央准确小幅和R789“每材料纬线始终圆”受限刚性范围保持，不能扩至一般三维非圆场。
 
