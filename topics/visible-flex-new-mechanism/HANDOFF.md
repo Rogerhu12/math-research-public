@@ -1,6 +1,6 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。** 会话 **Astra-new-mechanism-8cdb3418-20261128**，2026-11-28。完整候选尚未满足 README。逐字旧账及全部原失败/已付状态见[截至R769与R760原paid9的交接](handoff-through-R769-and-R760-paid9-20261128.md)，继续沿其中逐层原档。不得重做已登记科学或抹账。
+**进行中，未完成。** 会话 **Astra-new-mechanism-8cdb3418-20261128**，2026-11-28。完整候选尚未满足 README。逐字旧账及全部原失败/已付状态见[截至R774和R765首次触发的交接](handoff-through-R774-and-R765-first-trigger-20261128.md)及其完整祖链，继续沿其中逐层原档。不得重做已登记科学或抹账。
 
 ## 规则、同步与当前环境
 
@@ -8,7 +8,7 @@
 
 公开根blob **99c5ad8d06e939e6cfbbab1afdeffa5463f15f18**、课题 **d0432faff569c8e9af7ed4809847e12880976c11**、私根 **1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a**；根16已读。20:51 UTC通过GitHub API在head **2da67dd9770273b4c7d336a074e5c555e9f5a245** 比对公开两blob未变；API只读不冒充git pull。R766原任务在20:15:09实际pull至b04dbf8dfd12aa13a0a84b35f3beacfa9d6eaba7、双README未变，私规则head3daddfba691cd55ddbce9190eecfc5288eedfc68；全原收据已入库。R760新任务经共同驱动继续实际pull两库和查规则，结果待自然终态读取。
 
-20:39 UTC本地执行环境被系统标记unavailable。此前R738/R748/R745/R759原ZIP已经完整接收；这些本地副本当前不可访问，原公开Actions工件仍在。最后本地R760装订没有得到完成回执，不声称成功；随后通过已连接GitHub授权逐字发布原四件，已确认实际run。当时用GitHub小文本、纸证和公开Actions继续，API提交不冒本地push。20:58:42运行时恢复，但旧/tmp和工作根未保留；21:01–21:02重新部分克隆并实际pull两库，规则未变，恢复终端git推送。20:55两代理遇REST限额不轮询，正常git工作继续。并发分支更新用当前父提交与expected SHA，遇冲突读新head并重建提交，禁止强推。
+20:39执行环境丢失，20:58:42恢复；旧/tmp未保留，21:01–21:02两库重新部分克隆/实际pull。已恢复正常终端git；旧原ZIP本地副本丢失但公开工件保全。REST额度截至21:35:32 UTC不可用，不轮询；Actions凭自身token可接收原物。原完整经过逐字留在上引交接。
 
 三位子代理均 **gpt-6.2-astra / ultra**，已逐一询问，均无下级代理。仅公开Actions运行科学；根侧只做纸证、源码/元数据/SHA、自然完成日志解析和纯字节运输。根12不重复机械审核；根15可再生大数组不进git。H<10KB/open<30KB/每md<100KB/课题<200MB。
 
@@ -20,7 +20,7 @@
 
 **R769 新曲率列与平均尺度。** [三真实平台排除及原生稳定列](results/R769-three-actual-plateaux-Codazzi-mean-and-native-tail-curvatures.md)根已全文审：只排原有限解析表示，完整Codazzi角平均又使外领kappa=.013且|u|≤4不可能精确成立。新列消费原8558射线/完整矩阵/前缀，新真查询/导数/截止另付；明确更强衰减的有限认证阈值仍开。
 
-**R767/R772 真径与深帽。** R767旧单径高圈输入已严格排除，完整径函数容纳真CK开领；局部正宽不冒全环。新增R772论文已发表[准确帽换角与真实稳定模](results/R772-deep-material-amplitude-and-an-exact-cap-coordinate-change.md)，原有限全径首包又有深尾幅值障碍，故不派该旧包。后继接准确全阶帽坐标并加入每一真深层活动的R734两稳定模；全壳非线性和完整资格仍需实际付。
+**R767/R772 真径与深帽。** R767旧单径高圈输入已严格排除，完整径函数容纳真CK开领；局部正宽不冒全环。新增R772原有限全径首包有深尾幅值障碍而不派；[准确帽换角与真实稳定模](results/R772-deep-material-amplitude-and-an-exact-cap-coordinate-change.md)的完整首包现已装订：固定原R764新g、89/195/318全列、全部三Gram/旋度/两帽六jet，真实射线贯穿全部深尾。原R766完整ZIP与25MB原receiver按SHA消费，不重原九J；必要新W/Wp、整向量哈希恢复坐标和真叶内段另费。精确极图、有限Hermite实体及连续缺口分列，首2400秒，正式请求待最后push。
 
 **R768 连续消费者。** [两Codazzi积分到完整双帽六jet及物理Hessian](results/R768-two-Codazzi-integrals-and-the-actual-two-cap-physical-Hessian.md)和源码根已完整审。只消费真实整胞上界及六项舍入界；R766样本和径二分比较不冒连续证书，尚未运行新连续认证。
 

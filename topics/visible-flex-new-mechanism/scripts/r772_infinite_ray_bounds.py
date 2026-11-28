@@ -23,12 +23,13 @@ def envelope(length, side, mode, f_coord, z_coord):
     """Supremum for the *whole* true cell, including the thin moving layers."""
     rho = into_interval(RATIOS[side])
     k = mode**2
-    minr, maxr = B-L0, B+L0
+    largest = max_i(length,L0)
+    minr, maxr = B-largest, B+largest
     f = (maxr/B)**k*f_coord
     ycoef = (B/minr)**k*z_coord/32
     # y<=ycoef L^4; W>=(L/2)^5/32. |d(log W)/dr_m| follows
     # from disjoint change strata and max S'=15/8 <2.
-    wm = 8*L0**3
+    wm = 8*largest**3
     m = 1+wm**2
     inverse_w = 1024/length**5
     yw = 1024*ycoef/length
@@ -36,7 +37,7 @@ def envelope(length, side, mode, f_coord, z_coord):
     wp_over_w = lograte/rho
     fr = (k*f/minr+yw)/rho
     frr = lograte*yw/(rho**2)
-    u = maxr*ycoef*L0**4/(k-1)
+    u = maxr*ycoef*largest**4/(k-1)
     ur = wm*fr
     r = rho*minr
     b = (1+m)*fr*inverse_w/mode
