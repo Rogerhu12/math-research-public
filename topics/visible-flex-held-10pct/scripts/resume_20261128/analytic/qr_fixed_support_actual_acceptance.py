@@ -164,7 +164,8 @@ def accepted_actual_input(path,*,repo=None,seen=None):
     resource_mode = record.get('resource_mode','factor-only')
     resource_files = {
         'factor-only':'qr_fixed_support_actual_resources.py',
-        'prefactor':'qr_fixed_support_actual_prefactor_resources.py'}
+        'prefactor':'qr_fixed_support_actual_prefactor_resources.py',
+        'complete-jacobian':'qr_fixed_support_actual_complete_jacobian_resources.py'}
     if resource_mode not in resource_files:
         raise ValueError('Unknown explicit fixed actual resource execution')
     resource_option_count = record['command'].count('--resource-mode')
@@ -319,7 +320,8 @@ def accepted_actual_input(path,*,repo=None,seen=None):
     resource = record['resource_execution']
     expected_rhs,expected_jac,expected_storage = {
         'factor-only':(64,32,'complete_factor_only_mmap'),
-        'prefactor':(8,8,'complete_CSR_before_QR_and_all_factors_after_QR')}[resource_mode]
+        'prefactor':(8,8,'complete_CSR_before_QR_and_all_factors_after_QR'),
+        'complete-jacobian':(8,8,'complete_partials_direct_CSR_same_CSR_adoption_all_factors_after_QR')}[resource_mode]
     if (resource['rhs_block'] != expected_rhs or resource['jacobian_block'] != expected_jac
             or resource['matrix_format'] != 'complete_CSR'
             or resource['storage'] != expected_storage
@@ -327,14 +329,41 @@ def accepted_actual_input(path,*,repo=None,seen=None):
             or resource['original_complete_QR_arithmetic_unchanged'] is not True
             or resource['mapped_logical_bytes_are_not_RSS_credit'] is not True):
         raise ValueError('The declared complete original linear solve/resource contract changed')
-    if resource_mode == 'prefactor':
+    if resource_mode in ('prefactor','complete-jacobian'):
         actual_resources = module('_accepted_fixed_complete_prefactor_resources',
             local_scripts/resource_files[resource_mode])
         if (resource['source_hashes'] != actual_resources.sources()
                 or resource.get('both_store_clean_page_release_required_before_nonlinear') is not True
                 or resource.get('original_complete_matrix_residual_diagnostic_retained') is not True):
             raise ValueError('The complete prefactor execution lost its real full-source or two-store contract')
+        if resource_mode == 'complete-jacobian':
+            actual_resources.verify_record(record)
     for filename,digest in resource['source_hashes'].items():
         if sha(filename) != digest:
             raise ValueError('A bound full-matrix resource component changed')
+    native_manifest_path = checked(record['native_manifest'])
+    native_manifest = load(native_manifest_path)
+    if 'staged_write_budget_schema' in native_manifest:
+        native_budget = module('_accepted_fixed_native_write_budget',
+            local_scripts.parent/'tail/native_request_write_budget.py')
+        if (record.get('native_resource_profile') != native_budget.SCHEMA
+                or record['native_write_budget_preparation']
+                    != native_budget.verify_prepared_manifest(native_manifest_path)):
+            raise ValueError('The actual fixed native preparation lost its explicit source contract')
+        for name in ('native_request_write_budget.py','native_request_write_budget.mjs',
+                'parallel_native_write_budget.py','prepare_native_request_write_budget.py',
+                'check_native_request_write_budget.py'):
+            source = local_scripts.parent/'tail'/name
+            if record['source_hashes'].get(str(source)) != sha(source):
+                raise ValueError('An actual fixed native resource source was not bound')
+        directory = Path(cfg['traceFile']).parent/'native-runs'
+        if Path(record['native_run_directory']).resolve() != directory.resolve():
+            raise ValueError('The actual original native run directory differs from its runtime')
+        if load(checked(record['native_write_budget_execution'])) != native_budget.verify_complete_run_receipts(
+                directory,native_manifest_path):
+            raise ValueError('The complete fixed original native request receipts differ')
+    elif (resource_mode == 'complete-jacobian'
+            or record.get('native_resource_profile','original-native-provider-without-staged-write-receipts')
+                != 'original-native-provider-without-staged-write-receipts'):
+        raise ValueError('An old native manifest cannot claim a new staged-write execution')
     return record

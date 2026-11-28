@@ -1,0 +1,59 @@
+{
+  "schema": "original-fixed-support-complete-J-storage-and-native-source-preparation-v1",
+  "utc": "2026-11-28T22:10:22.978573+00:00",
+  "resource_mode": "complete-jacobian",
+  "resource_profile": "original-fixed-support-complete-partials-direct-CSR-postconstructor-QR-v1",
+  "current_source_hashes": {
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/fixed_support_complete_jacobian_memory_budget.py": "e952080b78630980f744c0785487f7f04552219d120f63911cef70b016208c12",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_actual_linear_time_certificate.py": "2e300eb0d7d17b13c8a6a2f647383ec6defc65c0149e966058adfef69fafca02",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_complete_prefix_c2.py": "b1cab1a0fa04841d9043737ba62ce984843e2cd0a89121e8be0f8a940f240da1",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_support_actual_acceptance.py": "3e663f65ae01a87b5260a6cdfe649be5b1a9d3a74e07ba2b55f3ea230a535cc3",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_support_actual_complete_jacobian_resources.py": "bf239fdc5eab5bda7a2151ee767abe76e1bd0f2aa11ae5f2a7823e3165c48c4d",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_support_actual_step.py": "c613f83ba60ddbc1529a42c764a063b689c00e4da8366d19ac4f2476fdd39af6",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/run_qr_anchor_fixed_actual.py": "38bac5d4af8aed8a154bc3333952d18d2a5cf55101926e2e4ddedae541d0504c",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/run_qr_fixed_support_actual_once.py": "da88d4ab7fc77d653f77af9a03bfe56415f8873a5960c31862fd8900a4e25cb9",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_complete_spatial_hessian.py": "3eec20c045dc95715777f144f873267ae187c208e74b2a54d43f7545b450ceea",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_complete_tail_c2.py": "c4e720431e71029db56fa9140bb64e8d59ff8e597cc511ee8bdf006fec3d25d1",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_complete_tail_geometry_chunks.py": "ceb21dd4d79cc63dbf0eaf2ae379551539a970f8d0f13c4f4de1a03e57f18c7b",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_complete_time_bounds.py": "e0d16942580b19de4f96af3cc178eaab3c5c2fee950192bbb645d7fa039affd3",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_prefix_time_bounds.py": "196ace7a1ea58948a0ae9a7180945d660172e0219bc3e5344f3346467662da04"
+  },
+  "original_fixed_Flow_reserve_bytes": 536870912,
+  "original_external_RAM_margin_bytes": 536870912,
+  "minimum_prefix_disk_reserve_bytes": 536870912,
+  "native_profile": "original-native-request-staged-exact-write-budget-v1",
+  "actual_final_source_and_CLI_check": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-root-preparation/fixed-complete-J-integration-20261128/final-source-and-CLI-preparation.json",
+    "sha256": "43d3d0eb79fb41e13b031b063fd8dffcf4bd63e41068417ee7b8a4d9251565f2"
+  },
+  "actual_compile_count": 13,
+  "CLI_returncodes": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "exact_reversible_original_solve_storage_changes": 14,
+  "source_pin_only_consumer_count": 7,
+  "seconds": 1.6245432120012993,
+  "maximum_child_rss_kib": 64728,
+  "actual_initial_probe_missing_bootstrap_path": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-root-preparation/fixed-complete-J-integration-20261128/source-lifetime-and-phase-check.json",
+    "sha256": "56132adabb0087c3abd45e734540fd7f6b54487166fa73b3da49fa7a32cf656f"
+  },
+  "actual_corrected_source_only_lifetime_probe": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-root-preparation/fixed-complete-J-integration-20261128/source-lifetime-and-phase-check-with-real-bootstrap-path.json",
+    "sha256": "6cd9c12bff0c859dd1c0430bde335b11b0f8de1b6a95e382fdc9a9d6c2a4a149"
+  },
+  "independent_source_review": "tail_closure read actual current six sources; no specific blocker; no numerical rerun",
+  "zero_J_original_success_path_retained": true,
+  "legacy_resource_modes_and_defaults_preserved": true,
+  "actual_scientific_core_constructed": false,
+  "actual_field_loaded": false,
+  "actual_J_QR_BVP_native_or_fixed_refinement_executed": false,
+  "new_accepted_field": false,
+  "design_RSS_relabelled_as_fixed_RSS": false,
+  "prefix_reserve_claimed_to_cover_native_history": false,
+  "old_mathematical_checks_repeated": false,
+  "complete_surface": false
+}

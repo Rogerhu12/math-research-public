@@ -77,13 +77,16 @@ def main():
     parser.add_argument('--max-nodes',type=int,default=6000)
     parser.add_argument('--verbose',type=int,default=2)
     parser.add_argument('--prepare-only',action='store_true')
-    parser.add_argument('--resource-mode',choices=('factor-only','prefactor'),default='factor-only',
-        help='Explicit execution storage; both choices retain the complete original equations and gates')
+    parser.add_argument('--resource-mode',choices=('factor-only','prefactor','complete-jacobian'),default='factor-only',
+        help='Explicit execution storage; every choice retains the complete original equations and gates')
     args = parser.parse_args()
     execution_resources = resources
     if args.resource_mode == 'prefactor':
         execution_resources = module('_fixed_actual_complete_prefactor_resources',
             HERE/'qr_fixed_support_actual_prefactor_resources.py')
+    elif args.resource_mode == 'complete-jacobian':
+        execution_resources = module('_fixed_actual_complete_jacobian_resources',
+            HERE/'qr_fixed_support_actual_complete_jacobian_resources.py')
     repo,work,out = args.repo.resolve(),args.work.resolve(),args.outdir.resolve()
     source_path,native = args.source_run.resolve(),args.native_source.resolve()
     if repo != HERE.parents[4]:
@@ -102,6 +105,8 @@ def main():
     begin = time.monotonic()
     lock,done = threading.RLock(),threading.Event()
     tail = monitor = None
+    execution_lifetime_restore = None
+    native_write_resources = None
     record = dict(schema='original-r53-fixed-support-qr-anchor-actual-dn-run-v1',scope=__doc__,
         model_kind=model.KIND,anchor_source_kind=None,resource_mode=args.resource_mode,
         repository=str(repo),command=[sys.executable,*sys.argv],
@@ -165,6 +170,8 @@ def main():
         record['first_actual_anchor_unknowns_converted_to_fixed_metric'] = (
             context['role']=='accepted_original_support_qr_chord_design_actual_return')
         record['actual_design_source_relabelled_as_a_fixed_solver_return'] = False
+        if args.resource_mode == 'complete-jacobian':
+            execution_lifetime_restore = execution_resources.install_model_lifetime(model,record)
         obj,x,y,par,transfer = model.prepare(context,record,radial_refine=args.radial_refine)
         model.validate_refinement_definition(record,context)
         record['complete_lift_transfer'] = transfer
@@ -185,6 +192,15 @@ def main():
         manifest = load(manifest_path)
         original = module('_fixed_actual_original_chord_api',scripts/'resume_20261126/continue_original_actual_dn_chord.py')
         original.verify_references(manifest)
+        if 'staged_write_budget_schema' in manifest:
+            native_write_resources = module('_fixed_actual_native_write_budget',
+                HERE.parent/'tail/native_request_write_budget.py')
+            record.update(native_resource_profile=native_write_resources.SCHEMA,
+                native_write_budget_preparation=native_write_resources.verify_prepared_manifest(manifest_path))
+        else:
+            if args.resource_mode == 'complete-jacobian':
+                raise ValueError('The explicit complete-J prefix requires a separately prepared staged-write native provider')
+            record['native_resource_profile'] = 'original-native-provider-without-staged-write-receipts'
         expected_native = dict(M=obj.M,spacing=3,quadrature=cfg['quadrature'],steps=cfg['steps'],
                                projectionFloor=.05,orientation=1,cuspAwareFlow=True)
         if (manifest['fixed_scope'] != expected_native
@@ -205,6 +221,11 @@ def main():
             scripts/'resume_m3/actual_m3_metric_model.py',scripts/'resume_m3/audit_full_relative_metric.py',
             scripts/'resume_20261126/continue_original_actual_dn_chord.py',
             manifest_path,args.base_tail_config,args.tail_config,args.port]
+        if native_write_resources is not None:
+            paths.extend(HERE.parent/'tail'/name for name in (
+                'native_request_write_budget.py','native_request_write_budget.mjs',
+                'parallel_native_write_budget.py','prepare_native_request_write_budget.py',
+                'check_native_request_write_budget.py'))
         record.update(source_hashes={**source['source_hashes'],**execution_resources.sources(),
                 **{str(p.resolve()):sha(p) for p in paths}},
             native_manifest=ref(manifest_path),native_workers=manifest['execution_provider']['workers'],
@@ -236,6 +257,7 @@ def main():
             VISIBLE_FLEX_NATIVE_RUN_DIR=str(Path(cfg['traceFile']).parent/'native-runs'),
             VISIBLE_FLEX_SPARSE_PYTHON=sys.executable,
             VISIBLE_FLEX_SPARSE_LINEAR_HELPER=str(scripts/'nonlinear_tail/m3_sparse_shooting_deliverable/sparse_shooting_linear.py'))
+        record['native_run_directory'] = str(Path(cfg['traceFile']).parent/'native-runs')
         for key in ('LD_PRELOAD','LD_LIBRARY_PATH'):
             os.environ.pop(key,None)
         def watch():
@@ -451,7 +473,17 @@ def main():
                 full_height_record=str(final_packet),full_height_record_sha256=sha(final_packet),
                 final_height_reference_kind='actual_saved_physical_quintic_endpoint',
                 full_Cartesian_seam_paid=False,C2_convergence_proven=False,complete_surface=False))
+        if execution_lifetime_restore is not None:
+            execution_lifetime_restore()
+            execution_lifetime_restore = None
         save()
+        if native_write_resources is not None:
+            receipts = native_write_resources.verify_complete_run_receipts(
+                record['native_run_directory'],manifest_path)
+            receipt_path = out/'native-write-budget-execution.json'
+            write(receipt_path,receipts)
+            record['native_write_budget_execution'] = ref(receipt_path)
+            save()
         if accepted:
             gate = module('_fixed_actual_final_readback_gate',HERE/'qr_fixed_support_actual_acceptance.py')
             gate.accepted_actual_input(out/'run.json',repo=repo)
@@ -469,8 +501,13 @@ def main():
         done.set()
         if monitor is not None:
             monitor.join(timeout=2)
-        if tail is not None:
-            tail.close()
+        try:
+            if tail is not None:
+                tail.close()
+        finally:
+            if execution_lifetime_restore is not None:
+                execution_lifetime_restore()
+                save()
 
 
 if __name__ == '__main__':

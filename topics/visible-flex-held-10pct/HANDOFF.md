@@ -4,7 +4,7 @@
 
 ## 1. 规则、认领与实际拉取
 
-- 最近实际pull后双README已读锚 `f3c4b9c3b85f2453a90a9dfca49cfc830b405559`（2026-11-28 22:04 UTC）。
+- 最近实际pull后双README已读锚 `fa29082de7248516f4b6ee0c5453fd1c47a67f7b`（2026-11-28 22:11 UTC）。
 - 私库QUEUE已认领e96d935de69d7e96381ba17732e6f92350654b2a；最近实际pull `305b19dfb84bc733064bdbc2f9f8dbc3ababada7`（2026-11-28 21:58 UTC），根/课题README空diff，QUEUE仍本会话/2026-11-28进行中。最迟22:58 UTC再pull。
 - 每结论push前pull/rebase并核双README，变更只读差异立即照做；锚记本节。NFF立刻rebase/push循环至成功，绝不force。PAT只CLI；H<10KB、单MD<100KB、课题<200MB，科学数组/可再生证书不进Git/Release。根§12不另设审批/重跑门；§16新agent显式gpt-6.2-astra/ultra/forknone。
 - 完成必须同一完整g/参数/t域的连通闭C²嵌入连续族：H有内点且径≥.2D、整像held≥.1D（不对齐）、全E3δE>0、全时reach≥.03D、全域全时metric≤1e−6；空间/频率/时间精化到机器或求解容差，多t小网格并说明严格存在差距，之后提高比例。λ<1/有限pair/条件预算不冒完成。
@@ -37,7 +37,7 @@
 ## 4. 真λ1后的完整执行链
 
 - [同场总执行顺序](notes/2026-11-28-tail-qr-final-field-certificate-execution-order.md)保原全门。当前[full-J DN新资源分支](notes/2026-11-28-tail-full-jacobian-qr-event-lifetime-successor.md)明确选b231/lifetime/14c，inner kind保full-J，prefix execution v2/profile与新增回执严格绑定；4compile/3help及真实callback源核通过，无新λ1/fullH。native4/chord3/8outer不变；[native逐写预算](notes/2026-11-28-tail-native-staged-write-budget-and-dn-source.md)已接五源及manifest/全request只读门，原kernel/wire/全J保留；360/21900整数与fresh准备真过，无native请求，prefix余量不冒全历史。
-- [固定g资源](notes/2026-11-28-qr-fixed-complete-prefactor-resource-and-provider.md)原完整冻结量保持；[full-J第三provider](notes/2026-11-28-full-jacobian-fixed-anchor-provider-preparation.md)已注册，22模型函数AST同、7后继只刷新pin，8compile及实际gate加载通过。必须真own1→own2，不套旧anchor-left连续provider；目前无own接受输入。
+- [固定g完整J资源](notes/2026-11-28-fixed-support-complete-J-resource-integration-preparation.md)已接显式第三mode、pre-model两del恢复、全partials/directCSR/sameCSR/allfactors及真join清理；保fixedFlow/外RAM/min disk各512MiB，native另核新逐写manifest/全请求。13compile/4CLI、真实source-only安装恢复及只读审过，7后继仅pin更新，无own场/J。既有full-J第三provider保持，必须真own1→own2，不套旧anchor-left连续provider。
 - [own全几何](notes/2026-11-28-tail-own-fixed-qr-complete-geometry-entry.md)→原123/10舍入→同width全metric/cut；[完整活动矩](notes/2026-11-28-tail-own-fixed-qr-third-activity-entry.md)保全尾/mean/字面柱。真pair用全尾及[R97 prefix/cut](notes/2026-11-28-analytic-complete-prefix-c2-entry.md)，共同Fraction格/全模/零模/真实β齐备，有限差不是Cauchy。
 - [R98全11组件](notes/2026-11-28-tail-r98-complete-time-bound-collector.md)与[R99全H₂/γ](notes/2026-11-28-tail-r99-complete-spatial-hessian-entry.md)的纯代数已付；[时间证书整合](notes/2026-11-28-actual-linear-time-certificate-preparation.md)严格同场绑定whole metric/geometry，区分理想插值metric与整条直线同伦几何。实际基础场/常数/n仍欠；source pin最新见full-J provider记录。
 - [数值线性时间](notes/2026-11-28-actual-linear-time-refinement-preparation.md)保原6jet/4-8-16-32层与finite-prefix mean初始化，理想误差和有限GL/舍入分开；[全mesh](notes/2026-11-28-explicit-full-phase-mesh-entry.md)同g/全模/同phase/held。canonical帽r=a/2，改帽须贯穿全链；未有实际时间/网格精化。

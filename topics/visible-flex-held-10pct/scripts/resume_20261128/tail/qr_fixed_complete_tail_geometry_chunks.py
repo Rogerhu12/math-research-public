@@ -39,7 +39,7 @@ REVIEWED = {
     ANALYTIC/'qr_fixed_support_actual_model.py':
         '09e3beec5ab82426103a1d6873c60dd02db8d294b69edcf36628031c41519d1c',
     ANALYTIC/'qr_fixed_support_actual_acceptance.py':
-        'b6c1c5a323ffd98a2e8a62f03860b6328c13eaccec33d770d8d8156eaf2776bc',
+        '3e663f65ae01a87b5260a6cdfe649be5b1a9d3a74e07ba2b55f3ea230a535cc3',
 }
 ORIGINAL_SHA = 'c165678d912761163ef29cfca1eb9c4dfc4bbf3102de6a00b228ca537f727615'
 

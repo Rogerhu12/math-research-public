@@ -60,17 +60,24 @@ def main():
     if values.count('--resource-mode') > 1:
         raise ValueError('Select one explicit complete resource execution')
     resource_mode = option('--resource-mode') if '--resource-mode' in values else 'factor-only'
-    if resource_mode not in ('factor-only','prefactor'):
+    if resource_mode not in ('factor-only','prefactor','complete-jacobian'):
         raise ValueError('Unknown actual fixed resource execution')
     cleanup = cleanup_complete_joined_child if resource_mode == 'prefactor' else cleanup_joined_child
-    resource_name = ('qr_fixed_support_actual_prefactor_resources.py' if resource_mode == 'prefactor'
-                     else 'qr_fixed_support_actual_resources.py')
+    resource_name = {'factor-only':'qr_fixed_support_actual_resources.py',
+        'prefactor':'qr_fixed_support_actual_prefactor_resources.py',
+        'complete-jacobian':'qr_fixed_support_actual_complete_jacobian_resources.py'}[resource_mode]
     cleanup_name = 'mapped_complete_storage_cleanup.py' if resource_mode == 'prefactor' else 'mapped_factor_cleanup.py'
     entry = HERE/'qr_fixed_support_actual_step.py'
     command = [sys.executable,'-u',str(entry),*values]
     sources = [Path(__file__),entry,HERE/'qr_fixed_support_actual_model.py',
         HERE/'qr_fixed_support_actual_acceptance.py',HERE/resource_name,
         DESIGN/'owned_process_session.py',DESIGN/cleanup_name]
+    if resource_mode == 'complete-jacobian':
+        sys.path.insert(0,str(HERE))
+        import qr_fixed_support_actual_complete_jacobian_resources as complete_resources
+        cleanup = complete_resources.cleanup_joined_child
+        sources.extend(Path(name) for name in complete_resources.sources()
+                       if Path(name) not in sources)
     inherited = None
     if os.environ.get('GITHUB_ACTIONS') == 'true' and not args.inherit_owned_session:
         raise ValueError('Under CI v3 explicitly inherit its owned session; do not create an escaping nested session')

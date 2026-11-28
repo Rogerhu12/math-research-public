@@ -58,7 +58,7 @@ REVIEWED = {
     'resume_20261128/analytic/qr_fixed_support_actual_model.py':
         '09e3beec5ab82426103a1d6873c60dd02db8d294b69edcf36628031c41519d1c',
     'resume_20261128/analytic/qr_fixed_support_actual_acceptance.py':
-        'b6c1c5a323ffd98a2e8a62f03860b6328c13eaccec33d770d8d8156eaf2776bc',
+        '3e663f65ae01a87b5260a6cdfe649be5b1a9d3a74e07ba2b55f3ea230a535cc3',
     'resume_20261128/analytic/qr_fixed_actual_prefix_continuous.py':
         'eb5ceef73221e761bf8de9d80e0e60454c2db19e794909a09f6859bcc157e323',
     'resume_20261128/geometry/cartesian_prefix_metric_tables.py':

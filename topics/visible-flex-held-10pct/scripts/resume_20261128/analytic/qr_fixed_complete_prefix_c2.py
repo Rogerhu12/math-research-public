@@ -39,7 +39,7 @@ sys.path.insert(0,str(HERE))
 import prefix_physical_theta_c2_bounds as bounds
 
 PAIR_GATE = SCRIPTS/'resume_20261128/tail/qr_fixed_complete_tail_c2.py'
-PAIR_SHA = 'f989fc8f69c6ead590e1185582c0b1219ac8a100c54f804c00e6a0a97a501b43'
+PAIR_SHA = 'c4e720431e71029db56fa9140bb64e8d59ff8e597cc511ee8bdf006fec3d25d1'
 SCHEMA = 'genuine-QR-fixed-problem-complete-prefix-cut-same-material-theta-C2-v1'
 
 

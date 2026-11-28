@@ -129,8 +129,10 @@ def resolve(args, out):
         '--verbose',str(args.verbose),'--resource-mode',args.resource_mode]
     sources = [Path(__file__),OWNER,HERE/'qr_fixed_support_actual_model.py',
         HERE/'qr_fixed_support_actual_step.py',HERE/'qr_fixed_support_actual_acceptance.py',
-        HERE/('qr_fixed_support_actual_prefactor_resources.py' if args.resource_mode == 'prefactor'
-              else 'qr_fixed_support_actual_resources.py'),model.checked(context['anchor_gate'])]
+        HERE/{'factor-only':'qr_fixed_support_actual_resources.py',
+              'prefactor':'qr_fixed_support_actual_prefactor_resources.py',
+              'complete-jacobian':'qr_fixed_support_actual_complete_jacobian_resources.py'}[args.resource_mode],
+        model.checked(context['anchor_gate'])]
     result = dict(schema='first-fixed-g-from-actual-QR-inner-return-resolution-v1',
         source=model.ref(__file__),actual_inner_summary=summary_ref,resource_mode=args.resource_mode,
         actual_source_role=context['role'],required_anchor_source_kind=context['anchor_source_kind'],
@@ -172,7 +174,7 @@ def main():
     parser.add_argument('--radial-refine',type=int,default=1)
     parser.add_argument('--max-nodes',type=int,default=6000)
     parser.add_argument('--verbose',type=int,default=2)
-    parser.add_argument('--resource-mode',choices=('factor-only','prefactor'),default='prefactor',
+    parser.add_argument('--resource-mode',choices=('factor-only','prefactor','complete-jacobian'),default='prefactor',
         help='Explicit complete storage path for the actual fixed solve')
     owner = parser.add_mutually_exclusive_group(required=True)
     owner.add_argument('--own-child-session',action='store_true')

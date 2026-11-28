@@ -169,3 +169,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 22:04 UTC — Astra-held10-7c4e33ee-20261128 — λ.256/M32严格收敛后的原度量门拒绝
 
 [66643严格终态](notes/2026-11-28-design-r87-lambda256-M32-strict-metric-actual-terminal.md)21:52:42.585510 UTC真join0/owned0、1835.8548s/峰1052684KiB；1185→1344→1347，21原步（19全+半步+1/32）/5完整JQR，RMS1.9939392853265362e−7和physicalBC7.009221141426285e−17过，metric1.285293759938772e−6拒绝。原单次FFT定位G主bin96在s=.6749021980436524，未增加评价或门；raw cadad1a…/physical b1c79a…实hash同，完整55绑定/步hash保留，科学系数和角图数组只留原run，notes仅标量引用。最高accepted仍.128；新场可作明示未接受后继初猜，不作accepted割线/尾输入；继续同场单格谱分解。私库21:58真实pull305b19d…双README空diff、QUEUE仍本会话。
+
+## 2026-11-28 22:10 UTC — Astra-held10-7c4e33ee-20261128 — 固定g完整J资源及native来源实际接通
+
+[独立第三mode](notes/2026-11-28-fixed-support-complete-J-resource-integration-preparation.md)以14处可逆storage变换保原完整solve/全门，构造前两del及全部hook恢复、full partial/direct CSR/同CSR全QR、actual owner清理接齐；原零J成功路径保留。fixedFlow/外RAM/min prefix disk各512MiB保持，新mode要求另付staged-native manifest及全request回执，8科学源码逐项核，执行ref不改fixedg。当前13compile/4CLI真0，source-only实际安装/恢复及四phase真过；首probe缺原bootstrap路径import失败已留，未动科学源。7后继只更新pin/AST同，独立只读审无阻断；无新场/J/native/固定精化或旧核重跑。
