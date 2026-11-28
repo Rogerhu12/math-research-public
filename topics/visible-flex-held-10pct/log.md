@@ -117,3 +117,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 — 同一真实完整场的时间误差与全局几何证书整合
 
 [整合入口](notes/2026-11-28-actual-linear-time-certificate-preparation.md)严格绑定同actual own accepted/source/packet/mean/native/g/全atlas与11组件R98、空间Hessian、whole metric和其真实geometry引用；η/R/σ/K不手填，六数学生产者实SHA同。使用B₂=γH₂及原Fraction R99，整条直线同伦embedding/reach与理想线性族metric旗标分开；无interval参数时给这组充分界首次达原1e−6/.03目标的整数，余量不足记unresolved不作不可能。真实compile/help均0、0.426841189s/11520KiB；无模型初始化、BVP、native、旧证明重跑、实际own输入或新时间n。源码和原准备记录已从断线前文件实际hash同，未把恢复冒新运行。
+
+## 2026-11-28 — 同一个直接CSR与原完整QR逐条映射的组合准备
+
+[组合入口](notes/2026-11-28-analytic-adopted-incremental-factor-preparation.md)把同CSR adopter与原全m−2即时record/六endpoint mapper接合，不为此增加第二完整CSR；全原solve、残差、缩放和奇层边保持。原十项代码身份及compile/help/describe已真实0、5.341340798s/61796KiB，未执行矩阵或QR；三原件实际SHA同并恢复可读，未重测。预分配factor文件不证原构造返回；当前88776仍使用已付小核的postconstructor版，不为备用改正在运行的source。所有逻辑容量均不冒RSS/cgroup节省，仍保实际分配及原完整科学门。
