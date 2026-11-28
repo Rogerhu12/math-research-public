@@ -182,8 +182,12 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 
 [R103](results/R103-finite-jet-angular-metric-transport-compensation.md)独立证明原G材料导数增加+2d·c−2ζ·Vnormal及exact-lift的h′/h公式，完整mean对G的角导数为0；原离散投影系数与重建场明确区分，j33平面98/100和height99可差频到scalar96。理想一致场传输/原radial-comp拆分已在R56和两条11-20 notes，直接引用、不重登记。固定ψ谱累计须另有convection或特征积分，单格局部项不冒全局原因；root与tail独立只读符号/source核，无新数值或全场证书。
 
-## 2026-11-28 22:34 UTC — Astra-held10-7c4e33ee-20261128 — R102真实材料核心有限谱尾
+## 2026-11-28 22:32 UTC — Astra-held10-7c4e33ee-20261128 — R102真实材料核心有限谱尾
 
 [R102](results/R102-true-material-core-finite-Fourier-tail.md)以完整系数的精确有理链式导数、分片Bell界和12端点跳跃给真实κ/Γ的全无穷Fourier尾及带采样误差的DFT合同；材料频率与计算ψ/BVP M明确分开。原7f69ff/6181ff两份真实全输入已付，.128/.256 r4首次Γ二阶尾1.317/235.08仍宽，未付度量/有限GL，r6/r8不冒同g精化；原r4不改、科学数组只留原报告。root逐式及核心实现只读核，无重跑。
 
 上一H逐字归档[完整交接](notes/2026-11-28-handoff-before-strict-M40-port.md)，SHA256 `27130e302d249f3e293fa4f4afade9009c96eb72adc4c82914cf9911cc70c36d`；新H保全部恢复链接、当前严格M32 metric拒绝、20126自然port前失败与显式shared-source后继，尚无M40 BVP。
+
+## 2026-11-28 22:38 UTC — Astra-held10-7c4e33ee-20261128 — M40自动port真正失败与原缓存来源恢复
+
+[20126终态](notes/2026-11-28-design-r87-M40-auto-port-startup-actual-failure.md)自然join1/后代0/signals[]，峰5754412KiB、原worker ready前EOF，无Node精确退出码/OOM证据；完整lift/core/J均未到。独立9e8327入口保全1347节点/全状态/参数/physical两jet及原六jet门，原默认multistage逐段新engine与既有shared缓存路径差异已源核；后继显式原shared port，不改数学。shared-b另因工具中断丢handle而终态未知，保请求及原目录；root-c新鲜RAM首门未过、未启动，不伪造清理。私库22:37真实pull d8e3339a…双README空diff、QUEUE仍本会话；R102日志标题按实际commit/push回执纠正为22:32 UTC。

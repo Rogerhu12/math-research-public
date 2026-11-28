@@ -1,0 +1,176 @@
+{
+  "kind": "actual_M40_automatic_port_startup_failure_before_complete_mode_lift",
+  "tool_session": 20126,
+  "actual_tool_exit_code": 1,
+  "actual_owned_terminal": {
+    "event": "actual_original_command_joined",
+    "utc": "2026-11-28T22:18:05.465700+00:00",
+    "seconds": 156.9862235110013,
+    "actual_returncode": 1,
+    "owned_session_cleanup": {
+      "leader": {
+        "pid": 6,
+        "state": "R",
+        "ppid": 5,
+        "pgid": 6,
+        "sid": 6,
+        "start_ticks": 1845008,
+        "uid": 1000
+      },
+      "returncode": 1,
+      "initial_live_members": 0,
+      "remaining_live_members": 0,
+      "signals": [],
+      "leader_observed_with_WNOWAIT": true,
+      "leader_reaped_only_after_session_cleanup": true,
+      "all_signals_bound_to_original_owned_session": true
+    },
+    "kernel_joined_children_maxRSS_KiB": 5754412,
+    "maximum_sampled_single_process_RSS_bytes": 5888008192
+  },
+  "terminal_ref": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-complete-lift-20261128-observer/latest.json",
+    "sha256": "6ce7f029aa7d2c72ba2f10ef55f2506d49e32787bfac79916d46448316b2e2de",
+    "bytes": 12053
+  },
+  "first_actual_start_ref": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-complete-lift-20261128-observer/first-original-command-started.json",
+    "sha256": "5713f1fc6b9316170ffaae8e059d1df580ac79b7d0975d750fdcdd1a87c5474b",
+    "bytes": 6638
+  },
+  "original_output_log_ref": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-complete-lift-20261128-observer/original.log",
+    "sha256": "3b57171294fa1aabde80519eb99e202c94a3f564323b26978606b2041b986b08",
+    "bytes": 3012
+  },
+  "original_execution_receipt": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-complete-lift-20261128-execution.json",
+    "sha256": "ccf4a1b8b2156e30acdf9c190a5032660e675cebf0af1364a76df185ceea759b",
+    "bytes": 16343
+  },
+  "original_command_record": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-complete-lift-20261128-command.json",
+    "sha256": "46766885b4650673c4c330156cbf1b804717b5de84a03dbc9087308b2041d3f8",
+    "bytes": 15294
+  },
+  "new_complete_lift_entry": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/lift_converged_metric_seed.py",
+    "sha256": "9e8327cf8e1fe97fec95a912fa04f07ddb7ea5ac23476a46f92d4be9a22feb66",
+    "bytes": 9378
+  },
+  "original_complete_lift_entry": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/prepare_lifted_mode_restart.py",
+    "sha256": "c1f7741ee1882bd8413a04f280df759da4165792291f5419b243b7deed2882fe",
+    "bytes": 12932
+  },
+  "original_exporter": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/recovered_q021/export_original_worker_port.py",
+    "sha256": "d877903064fdee3760dde0e407c84b2500b21492b7365d4e6cf389d8a87cdddf",
+    "bytes": 1914
+  },
+  "true_source_run": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/run.json",
+    "sha256": "e0d745d22d9079014073a58ebdab8d6aef2b4a192efe20c5cd64e14076a08ea9"
+  },
+  "complete_raw": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/inner-00.npz",
+    "sha256": "cadad1a16ffc72a712994e62bc7151436f33a0631b015d3291c0f1d6d0a1cb93"
+  },
+  "complete_physical": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/physical.npz",
+    "sha256": "b1c79a3701d8352484b8fdb276adf760b7947894fe845ca7413a7969ac0fdcc2"
+  },
+  "source_role": "true_original_strict_BVP_converged_metric_only_failed_M32_field_not_accepted",
+  "target_lambda": 0.256,
+  "source_modes": 32,
+  "target_modes": 40,
+  "source_nodes": 1347,
+  "source_original_RMS": 1.9939392853265362e-07,
+  "source_original_metric": 1.285293759938772e-06,
+  "original_complete_lift_or_Jacobian_started": false,
+  "actual_material_lifetime_installation_present": false,
+  "actual_failure": "CalledProcessError: Command '['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python', '/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/recovered_q021/export_original_worker_port.py', '--source-topic', '/workspace/scratch/7c4e33ee17de/held10-design-work/multistage-source', '--config', '/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-complete-lift-20261128/tail-settings.json', '--out', '/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-complete-lift-20261128/linear-port.json']' returned non-zero exit status 1.",
+  "actual_owner_internal_child_returncode": 1,
+  "worker_Node_exact_returncode_recorded": false,
+  "OOM_attribution_established": false,
+  "manual_termination_caused_exit": false,
+  "control_input_attempt_tool_result": "A later Control-C write_stdin returned the already completed real exit1; the owner recorded signals=[] and zero remaining members. No manual termination is inferred.",
+  "source_binding_count": 63,
+  "same_physical_M40_tail_config": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-complete-lift-20261128/tail-settings.json",
+    "sha256": "bfc7b918672051618d7b27d6bd69713f08a3af696994e3a09de4b97407e772cc",
+    "bytes": 2114
+  },
+  "linear_port_output_exists": false,
+  "complete_lift_output_exists": false,
+  "actual_same_static_source_comparison": {
+    "950f-tail-client-v3.py": {
+      "multistage-source": {
+        "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/multistage-source/scripts/950f-tail-client-v3.py",
+        "sha256": "12ff3db3867f4f4919032199e5954b830180a9b3697ed53b6feae4ebca0f86b1",
+        "bytes": 3675
+      },
+      "shared-source": {
+        "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/shared-source/scripts/950f-tail-client-v3.py",
+        "sha256": "d25e1b388ae1ab1bb46d720ebe250fd4be5a0653f4dca64619dcdc79a5240e1b",
+        "bytes": 4676
+      }
+    },
+    "950f-tail-stage-port-v3.mjs": {
+      "multistage-source": {
+        "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/multistage-source/scripts/950f-tail-stage-port-v3.mjs",
+        "sha256": "41a3fc113a8565dc2382966ed0dd299532a0510bee279552fb191aca3cb99f45",
+        "bytes": 6973
+      },
+      "shared-source": {
+        "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/shared-source/scripts/950f-tail-stage-port-v3.mjs",
+        "sha256": "41a3fc113a8565dc2382966ed0dd299532a0510bee279552fb191aca3cb99f45",
+        "bytes": 6973
+      }
+    },
+    "950f-tail-stage-core.mjs": {
+      "multistage-source": {
+        "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/multistage-source/scripts/950f-tail-stage-core.mjs",
+        "sha256": "fdf5943ea9655f98cacd2c749d0155cfad08111c88915ce31b2c832bea68d68e",
+        "bytes": 14745
+      },
+      "shared-source": {
+        "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/shared-source/scripts/950f-tail-stage-core.mjs",
+        "sha256": "5bede8d49d85030d5df7b08e3be4c9050fe2fd53212eb506d5681639c7718a53",
+        "bytes": 14934
+      }
+    },
+    "950f-tail-stage-split.mjs": {
+      "multistage-source": {
+        "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/multistage-source/scripts/950f-tail-stage-split.mjs",
+        "sha256": "f5b812f74914f19bed0a77b6bf9b0678e82c677a2f9b5aa206746d66034f730c",
+        "bytes": 1770
+      },
+      "shared-source": {
+        "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/shared-source/scripts/950f-tail-stage-split.mjs",
+        "sha256": "74ad405a9eefb3c071a2f2164724ceada677b186185f3c0733470ab6e2e270b4",
+        "bytes": 1872
+      }
+    },
+    "950f-tail-subdivision.mjs": {
+      "multistage-source": {
+        "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/multistage-source/scripts/950f-tail-subdivision.mjs",
+        "sha256": "e44317579d483147aa7fe73b086aba059695aa0f675b831c178902a2c0cb62e6",
+        "bytes": 5118
+      },
+      "shared-source": {
+        "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/shared-source/scripts/950f-tail-subdivision.mjs",
+        "sha256": "e44317579d483147aa7fe73b086aba059695aa0f675b831c178902a2c0cb62e6",
+        "bytes": 5118
+      }
+    }
+  },
+  "source_working_set_estimate_disproved": {
+    "prepared_900MiB_process_estimate": 943718400,
+    "actual_joined_process_maxRSS_KiB": 5754412,
+    "explanation": "The same configured complete port startup allocated one full engine per stage in the multistage tree. The previously used shared tree instead caches fixed-option engines by mu. This source lifetime difference was actually read; no allocation trace or specific OS kill cause was established."
+  },
+  "highest_genuine_accepted_lambda_unchanged": 0.128,
+  "mathematical_failure_inferred": false,
+  "next_execution_contract": "Generate the same literal original M40 port explicitly from the existing shared-source used by the original continuation controller, then supply its actual path/SHA to the original complete lift through --port. Keep the full raw/physical references, all original finite six-jet samples, complete state, original gates and unaccepted initializer role."
+}

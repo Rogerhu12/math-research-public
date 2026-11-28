@@ -4,11 +4,11 @@
 
 ## 1. 规则、认领与实际拉取
 
-- 最近实际pull后双README已读锚 `da887259ee062e94f75206ae69ab5edc499d2563`（2026-11-28 22:32 UTC）。
-- 私库QUEUE认领e96d935de69d7e96381ba17732e6f92350654b2a；最近实际pull `305b19dfb84bc733064bdbc2f9f8dbc3ababada7`（2026-11-28 21:58 UTC），双README空diff、QUEUE仍本会话/2026-11-28进行中。最迟22:58 UTC再pull。
+- 最近实际pull后双README已读锚 `f75be70d1787119dbbc3f114077c4de9862376e0`（2026-11-28 22:38 UTC）。
+- 私库QUEUE认领e96d935de69d7e96381ba17732e6f92350654b2a；最近实际pull `d8e3339af815703a6c0b0f823e1ad171ce52864c`（2026-11-28 22:37 UTC），双README空diff、QUEUE仍本会话/2026-11-28进行中。最迟23:37 UTC再pull。
 - 每结论push前pull/rebase、核双README；有变只读差异立即执行，锚记本节。NFF立即rebase/push至成功，不force。PAT只CLI。H<10KB、单MD<100KB、课题<200MB；§15科学/可再生证书数组不进Git/Release。§12不另设审批/重跑门；§16新agent显式gpt-6.2-astra/ultra/forknone。
 - 完成须同一完整g/参数/t域的连通闭C²嵌入连续族：H有内点且径≥.2D、整像held≥.1D（不对齐）、全E3δE>0、全时reach≥.03D、全域全时metric≤1e−6；空间/谱/时间精化到机器或求解容差，多t小网格并说明严格存在差距，之后提高比例。λ<1、有限pair、条件预算均非完成。
-- 环境恢复实际记录已合并667d47cfb；原件实hash同。API403后只正常CLI Git，不改端点。共享disk有真ENOSPC及快速波动，采用执行器新鲜资源门，不删他人数据。tail正把昂贵科学原件耐久保存，尚无完成上传声明。
+- 环境恢复实际记录已合并667d47cfb；原件实hash同。API403后只正常CLI Git，不改端点。共享disk有真ENOSPC及快速波动，采用执行器新鲜资源门，不删他人数据。51份原科学/input/reference文件30413891B及manifest/索引共53项已真实保存；恢复索引名visible-flex-held-10pct-R87-library-recovery-index-20261128.json、SHA df333db9ae9dcf06ca07de69e0a74b49f64f2912ed102b1e8cec2c40ce0fce01，含逐路径/SHA/真实文件ID；原件未改，不在Git存科学数组。
 
 ## 2. 科学主线与实际恢复点
 
@@ -20,7 +20,9 @@
 
 [同场单格诊断](notes/2026-11-28-design-r87-strict-M32-single-section-cutoff-actual.md)10339真0：恰保存节点，raw/physical Y/G逐位同、径向RHS缺陷0；G96交叉项主导，局部投影主98/100/99属首遗漏j33，finitejet/角求积局部差近舍入。仅局部、不冒累计因果；据此保strict2e−7，将同完整场全lift到M40。
 
-**M40 lift前的20126工程终态**：22:15:28.490569→22:18:05.465700 UTC，自然child/tool1、join/owned0、signals[]，worker initialization EOF，未知Node退出码、不判OOM。未到port ready/lift/core/J。原默认multistage-source每1152段反复构造引擎，峰5754412KiB；原控制器本来显式shared-source，后者同μ缓存引擎，双方均有稀疏helper。下一按原shared-source显式导出port，再9e8327cf…全lift；只改原参考批16→2并拒绝缺physical的3jet fallback，全网格1347/全状态/参数/PPoly/原h两jet保留。更早一次新command曾ENOSPC成0字节且未启动；恢复后发现22:21:57.236356已另真启动shared-port-b，command完整15492B/SHAfe0c43ac…，owner PID/SID17/start_ticks1883883，latest仅0.5077s initial_limits、无port/terminal且工具句柄丢失。终态未知，design正按绑定nonce请求原owner清理并核身份；root不得重复启动。
+**[M40自动port实际终态](notes/2026-11-28-design-r87-M40-auto-port-startup-actual-failure.md)**：20126于22:18:05.465700真自然join1/owned0/signals[]，峰5754412KiB；worker initialization EOF，未知Node退出码、不判OOM。未到port/lift/core/J。默认multistage每段新engine；原controller的shared-source同μ缓存，双方均有稀疏helper。9e8327cf…入口保持全raw/physical/PPoly/节点/参数与原h两jet，仅参考批16→2、构造前已验证两del，缺physical拒绝、不用3jet fallback。
+
+shared-port-b于22:21:57.236356真启动（command SHAfe0c43ac…，PID/SID17/start_ticks1883883），工具中断后无TTY句柄，latest仅0.507s/无port/terminal。绑定nonce终止请求已写但无响应，各新exec独立PID namespace无法证明旧终态，保持未知。后继root-c使用全新独立目录/owner，不消费b结果、不删原件；根唯一新启动者。首实际新鲜门chunk c155ab因RAM1399181312<1610612736B在mkdir/exec前退出1，disk2435612672B足；尚无root-c数值进程，原门不降。
 
 M40/n121/m1347/k40完整J预算：RAM2055150212B、backing1288261632B、output147849216B、disk1436110848B；不得降低资源门换启动。旧mean1552与新mean1936区分。所有未接受恢复同时核latest两指针及事件次序，新mesh preJ可晚于旧Newton；最终raw优先于旧97ec等历史状态。
 

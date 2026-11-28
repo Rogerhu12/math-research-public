@@ -6,6 +6,8 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[M40端口前真实工程失败](notes/2026-11-28-design-r87-M40-auto-port-startup-actual-failure.md)已完整登记：20126自然join1/owned0，默认非缓存tree逐段分配，未到完整lift或J；改用原controller的shared-source同配置显式port。后一次shared-b工具中断、owner终态未知，绑定请求保留，不以新namespace无进程冒join；root-c独立目录待实际完整资源门，首门RAM不足且未启动。原完整问题/所有门不变。
+
 [同新场单格完整谱诊断](notes/2026-11-28-design-r87-strict-M32-single-section-cutoff-actual.md)已真返：最坏s恰保存节点、raw/physical Y/G同、radial RHS0，局部投影首遗漏m33=98/99/100显著，有限jet和角求积差近舍入。下一保原全参数/网格/PPoly+lift、原严格tol2e−7升M40；不是accepted source，也不把一格S项当累计G96因果证明。
 
 [66643严格终态](notes/2026-11-28-design-r87-lambda256-M32-strict-metric-actual-terminal.md)已明确strict2e−7下1347点RMS/BC过而metric1.28529376e−6拒绝，G主计算ψ bin96=3M；最高真实accepted仍.128。先同新完整收敛场分解谱/重建，不把单bin猜成原因；如指向截止，再同全lift/严格tol升M40区别于旧松tol平台。
