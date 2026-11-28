@@ -55,9 +55,9 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 
 [55/R792](notes/2026-11-28-R792-run55-entire-central-cylinder-and-complete-shoulders.md)：同R787固定g，双全宽中央准确式及六端IFT只证小相位，余下完整肩继续。32源四族×三层36完整报告原预算发布；有限端闭合修正真六jet收费，宏观全g/全管未预填。
 <!--r792-publish-->R792 [每次双README真读](notes/r792-run55-entire-rectifying-spheres-46185844571-1-reads.json) 516e9e33884e1dc2e67de932732b3fb932a057b3
-<!--run43-curved-fermi-phase-->43 [实测](notes/run43-curved-fermi-phase-46158532048-1.json) 双README真pull 47c56a3db608f6e21460f244fdf12af2da4fd4c1
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull f5eac3e91a44f12ef422f2359372eafc80f8f5a6
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull bdcce977716d494a45bfafe728c5b26f68b3d385
 <!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 10dd33c5d6e68945b18591287577feb97d6a09e2
 <!--run51-circular-free-ring-->51 [实测](notes/run51-circular-free-ring-46178008636-1.json) 双README真pull ac94f0bac657dedfb07034098dd01204d8b9a219
 <!--run50-short-tube-->50 [实测](notes/run50-short-tube-46176264056-1.json) 双README真pull 291990f2980a2ce10db1222aba72d8bda34610f6
+<!--run43-curved-fermi-phase-->43 [实测](notes/run43-curved-fermi-phase-46158532048-1.json) 双README真pull 175c2083451fdf447fbc8ddef7d58cd0c4a27002
