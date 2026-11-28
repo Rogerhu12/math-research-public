@@ -772,3 +772,231 @@ $e_\tau\sum_w w^{-1}[g_w]^{-1}M(P_w)$
 核实除$p$损失及普通反位整轨道，
 才能推出通常全Sha坏时$\mathcal N_p=0$。
 本节没有宣称这张比较图已经成立。
+
+## 39. 完整除法点迹、同一个固定有理源与真实二次微分转移
+
+**已证明。** 继续使用(AR1)–(AR6)的全体原标记、
+$w_T=\bar\rho(T)X(T)^2$、$v_T=w_T\lambda_T$，
+以及$Q_T=(x_T^{-1},y_T/\lambda_T^3)$。
+以下得到一个与$p$和Frobenius无关的固定有理函数，
+同时读取全部惰性素数和固定正规域$M$完全分裂的普通素数的
+整个$\mathcal N_p$。
+所有迹都在真实椭圆除法点上进行；不把$Q_T$当作特征零挠点。
+
+### 39.1 首个惰性层与实际$q-1$窗
+
+令$p$为好惰性素数，$q=p^2$，$\gamma$为$M$中
+一个实际算术Frobenius。定义
+$$
+ F_\gamma(U)=
+ \sum_{T\in\mathcal T}
+    \frac{\gamma^2(v_T)y_T/\lambda_T}{x_Tx(U)-1}.
+$$
+只舍去固定有限多个使原标记、坐标和分母模型不整的素数。
+改变任一$\lambda_T$符号同时改变两个因子，
+所以$F_\gamma$不依赖该选择，且$F_\gamma(O)=0$。
+准确有
+$$
+ \boxed{\quad
+ \mathcal N_p^p
+   =\overline{\frac1p\sum_{0\ne U\in E_1[p]}F_\gamma(U)}
+   =-[z^{p^2-1}]F_\gamma(P_E(z))\pmod p .
+ \quad}                                                        \tag{AV1}
+$$
+
+证明从真实$p$除法多项式开始。
+在物理$\sigma$归一化下
+$\psi_p=\sigma(pz)/\sigma(z)^{p^2}$为常数倍
+$\prod_{U\in E[p]^\times/\{\pm1\}}(x-x_U)$，
+且
+$$
+ K_p=\frac1pD\log\psi_p=\zeta(pz)-p\zeta(z),\qquad
+ [p]^\natural(Q,Z)=([p]Q,pZ+K_p(Q)).
+$$
+$Q_T$与$[p]Q_T$都在好整仿射图中，
+故$K_p(Q_T)$整。
+在特纤上$[p]=-\operatorname{Fr}^2$。
+原§113的真群态
+$\iota(P)=(\operatorname{Fr}P,G_p(P))$
+与$[p]^\natural$给
+$$
+ [p]^\natural=-\iota\circ\operatorname{Fr}\circ\operatorname{pr},
+ \qquad K_p(Q_T)=-G_p(Q_T)^p .
+$$
+这不是仅由导数猜提升：两个群态都杀竖$\mathbb G_a$，
+覆盖同一个$-\operatorname{Fr}^2$；
+其差因子化为$E_1\to\mathbb G_a$群态，
+由$E_1$的完备性只能为零。
+
+直接把$x(Q_T)=1/x_T$、$y(Q_T)=y_T/\lambda_T^3$
+代入对数导数，得到
+$$
+ -K_p(Q_T)=\frac2p\frac{y_T}{\lambda_T}
+       \sum_{U\in E[p]^\times/\{\pm1\}}
+                     \frac1{x_Tx_U-1}.
+$$
+对(AR6)的$\mathcal N_p=\sum_Tv_T^pG_p(Q_T)$取$p$次幂；
+在上述已经除$p$且整的每个标记项上，
+才可把$v_T^{p^2}$约化替成$\gamma^2(v_T)$。
+半和乘二恰是全部非零$p$挠点，得(AV1)首式。
+
+最后取同一$E_1$上的真严格LT参数
+$[-p]s=-ps+s^q$，其切向为一。
+全部非零$p$挠点为$s=\xi s_1$，
+$\xi\in\mu_{q-1}$、$s_1^{q-1}=p$。
+每个原分式都在$s^2\mathcal O[[s]]$，
+因为
+$1/(x_Tx(U)-1)=x(U)^{-1}/(x_T-x(U)^{-1})$。
+若$F_\gamma(s)=\sum d_ms^m$，完整迹准确给
+$$
+ \frac1p\sum_{U\ne O}F_\gamma(U)
+       =(q-1)\sum_{r\ge1}d_{r(q-1)}p^{r-1}
+       \equiv-d_{q-1}\pmod p .
+$$
+尾和收敛且整。
+物理对数$\ell(s)=s+O(s^q)$，
+所以$d_{q-1}=[z^{q-1}]F_\gamma(P_E(z))$；
+没有忽略一个可能落入该窗的$\ell_q/p$项。
+
+### 39.2 固定较高层消尽外Frobenius
+
+定义同一个特征零有理函数
+$$
+ \boxed{\quad
+ F_*(U)=\sum_T
+            \frac{\bar\rho(T)X(T)^2y_T}{x_Tx(U)-1}.
+ \quad}                                                        \tag{AV2}
+$$
+取固定正整数$r$，使$\operatorname{Gal}(M/\mathbb Q)$
+的指数整除$2r$，例如取其群阶。
+则对全部好惰性$p$及每个实际$\gamma$，
+$$
+ \boxed{\quad
+ \mathcal N_p^{p^{\,2r-1}}
+   =(-1)^{r+1}
+       \overline{\frac1{p^r}
+             \sum_{0\ne U\in E_1[p^r]}F_*(U)} .
+ \quad}                                                        \tag{AV3}
+$$
+这里必须取全部非零$p^r$挠点，包括全部低层；
+不能把每个primitive层单独除以$p^r$。
+
+确实，$\iota$及$G_p$在$\mathbb F_p$上定义，
+$\operatorname{pr}\circ\iota=\operatorname{Fr}$，
+并与Frobenius及$[-1]$交换。
+归纳给出完整群态
+$$
+ [p^r]^\natural
+      =(-1)^r\iota\circ\operatorname{Fr}^{\,2r-1}
+                     \circ\operatorname{pr}.
+$$
+于是原整群态的
+$K_{p^r}=p^{-r}D\log\psi_{p^r}$
+在每个$Q_T$上整，且
+$K_{p^r}(Q_T)=(-1)^rG_p(Q_T)^{p^{2r-1}}$模$p$。
+另一方面，真实$\psi_{p^r}$含全部非零$p^r$挠点的简单零，
+同一代入给
+$$
+ K_{p^r}(Q_T)=
+   -\frac1{p^r}\frac{y_T}{\lambda_T}
+          \sum_{U\in E[p^r]^\times}\frac1{x_Tx_U-1}.
+$$
+把(AR6)取$p^{2r-1}$次幂后，
+$v_T^{p^{2r}}=\gamma^{2r}(v_T)=v_T$模$p$。
+仍然只在已除$p^r$且整的完整单标记迹上替系数。
+再用$v_T/\lambda_T=\bar\rho(T)X(T)^2$即得(AV3)。
+Frobenius幂不改零性，且$F_*$不再随$\gamma$改变。
+
+### 39.3 普通全分裂的同一源及$p-1$窗
+
+若$p$在$M$完全分裂，
+令$\pi$为$E_1$的实际CM Frobenius，选$p$位使$\pi$为参数，
+$\bar\pi\bmod p=a_p(E_1)$。
+同一个$F_*$满足
+$$
+ \boxed{\quad
+ \mathcal N_p
+  =-\overline{\frac1\pi
+          \sum_{0\ne U\in E_1[\pi]}F_*(U)}
+  =-[z^{p-1}]F_*(P_E(z))\pmod p .
+ \quad}                                                        \tag{AV4}
+$$
+
+在真实CM$\sigma$归一化中，
+$\psi_\pi$的除子是全部非零$\pi$挠点减$(p-1)(O)$，
+可取为常数倍$\prod_{U/\{\pm1\}}(x-x_U)$。
+由$\sigma(\pi z)/\sigma(z)^p$的对数导数得到
+$$
+ K_\pi=\pi^{-1}D\log\psi_\pi
+             =\zeta(\pi z)-\bar\pi\zeta(z).
+$$
+这里$\mu_6$稳定的核使可能的二次指数修正为零；
+同样可用原CM群态及极除数核定这一归一化。
+模$p$的完整群态为
+$[\pi]^\natural(P,Z)=(\operatorname{Fr}P,aZ+G_p(P))$，
+所以$K_\pi(Q_T)$整且约化为$G_p(Q_T)$。
+同一代入给
+$$
+ K_\pi(Q_T)=
+   -\frac1\pi\frac{y_T}{\lambda_T}
+       \sum_{U\in E[\pi]^\times}\frac1{x_Tx_U-1}.
+$$
+全部原外权在$\mathbb F_p$，故(AR6)直接给(AV4)首式。
+
+用真实高度一LT参数$[\pi]s=\pi s+s^p$，
+全部非零$\pi$挠点有$s=\xi s_1$、
+$\xi\in\mu_{p-1}$、$s_1^{p-1}=-\pi$。
+若$F_*(s)=\sum d_ms^m\in s^2\mathcal O[[s]]$，则
+$$
+ \frac1\pi\sum_{U\ne O}F_*(U)
+   =(p-1)\sum_{r\ge1}(-1)^r d_{r(p-1)}\pi^{r-1}
+   \equiv d_{p-1}\pmod p .
+$$
+物理对数在次数$p$以下等于$s$，
+所以$d_{p-1}=[z^{p-1}]F_*(P_E(z))$。
+这里只用这个完整整窗，未把整个普通物理对数当作模$p$整函数。
+
+### 39.4 原二层列的真正双投影二次微分
+
+令(AS3)的原固定列
+$$
+ \eta_0=-\sum_T w_T\kappa_T=f_0\,\omega .
+$$
+$w_{-T}=-w_T$使含随动$y$的两项成对相消；
+$\sum_Tw_TX_T=0$由完整$\mu_6$的$u^{-4}$角色给出。
+因此严格有
+$$
+ f_0(U)=\sum_T\frac{w_Ty_T}{x(U)-x_T},\qquad
+ \boxed{\quad F_*(U)=-x(U)^{-1}f_0(Q(U)).\quad}                \tag{AV5}
+$$
+$f_0$是偶函数，所以上式不依赖$Q(U)$的两支。
+这是同一个带$X(T)^2$原权的列，不是无权或单$\varepsilon$列。
+
+在原$C$上置$\pi_1=P$、$\pi_2=Q+R$，
+$R=(0,1)$，并令$t_{-R}$为椭圆平移。
+由$Q^*\omega=-\lambda^{-1}\omega_1$，
+在两个真实sheet上分别核得
+$$
+ \boxed{\quad
+ F_*\omega^{\otimes2}
+   =-\frac12(\pi_1)_*(\pi_2)^*
+              \bigl((t_{-R}^*\eta_0)\otimes\omega\bigr).
+ \quad}                                                        \tag{AV6}
+$$
+此处二次微分的迹就是两个sheet的和。
+另一sheet把$Q$变成$-Q$，
+$f_0$偶且微分取平方，故两项相加。
+准确系数$1/2$来自次数二覆盖。
+这保留真实$Q+R$对应，避免了对一次奇微分取迹时的自动相消。
+
+(AV3)、(AV4)因而把整个目标统一到
+同一个固定有理函数的完整物理除法点迹；
+(AV6)也把该函数写为原带平方权列的实际二次微分转移。
+但(AV1)的$q-1$窗与原$m_{p^2}$同阶，
+或者(AV4)的$p-1$窗与原$m_p$相邻，
+都不意味着原坏条件已经传到$F_*$。
+原平移核的极在$x(U)=x_T$，
+此处的真实极在$x(U)=1/x_T$；
+必须证明(BU1)–(BU2)的完整源在(AV6)下的算术比较。
+不能把模对应与物理CM范数直接互换，
+也不能从共同窗或同一个固定表达式宣布$\mathcal N_p=0$。

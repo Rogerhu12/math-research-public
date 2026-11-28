@@ -644,3 +644,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1073 §38：紧曲线深四联络与完整曲率二差
 
 已证明：在真实Ga挠子构造全正则秩五连接并按exp(tA)严格下降到紧C；全部p曲率含惰性A项与普通常数列。全极和超椭圆奇偶除掉p次方歧义，中央对称二差逐点准确给原N_p，两型全部权保持；原CM零框动作也给真实X(T)^p步长及eτ平方投影。原Kummer到此读数的整比较仍未付。 [同编号全文](results/R1073-original-aligned-curvature-and-genus-two-readers.md)。
+
+### R1073 §39：完整除法点迹与同一个固定倒数源
+
+已证明：真实[p^r]万有群态给全部惰性Frob共用F_*的整除法点迹；普通全分裂同一F_*准确读p−1物理系数。低层p²−1窗保γ²外权，固定高层消尽该相位但包含全部低层。F_*=−x⁻¹f₀(Q)是原barρX²整列的真实二次微分双投影转移，双sheet相加；原坏条件向这个实际转移的比较仍缺。 [同编号全文](results/R1073-original-aligned-curvature-and-genus-two-readers.md)。
