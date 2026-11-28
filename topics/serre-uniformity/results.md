@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原 Gaussian mixed Fay 的准确整化与有限 carry（已证明，R1231）**：[R1231](results/R1231-original-Gaussian-mixed-Fay-regularization-and-finite-carry.md)原 $S=I-2\binom{2p+1}pB$ 中二项式必须保modp²。$S_{reg}=S+4\ell$整，准确为 $I-4\widehat B+4(\eta^{p+1}-\eta'^{p+1})$ modp；末项来自p×真实极。保实际标签、整化选择、Blo、principal与全部mask，不给Sreg或I赋零。
+
 - **原 Gaussian 完整 Fay 高边界与真实 gauge 极（已证明，R1228）**：[R1228](results/R1228-original-Gaussian-complete-Fay-high-boundary.md)完整总2p+1边界先减真实gauge极 $\ell=\Delta\eta^{p+1}/(p+1)!$ 才整。$\widehat B=B_{lo}+2\beta\sum_{s\ odd}d_s/[s(s^2-1)]-a\Delta\eta^2/(12\beta^2)$，保principal列、完整低指数卷积；原Appell付 $G_{2p-2}=-a/(3\beta^2)$。mixed Euler仍保binom(2p+1,p)乘高极，不加Blo或Bhat为零。
 
 - **原 Hahn 第一个 Cauchy 矩的精确消去（已证明，R1227）**：[R1227](results/R1227-original-Hahn-first-Cauchy-moment-elimination.md)原有理证书 $q(r)=r^2(r+1/3)/(r-1/3)$、两端0/−1/12给 $M_1=9u_{N+1}/8-15\mathcal U_N/8$，遂 $J_N=11u_{N+1}/18-\mathcal U_N/18-M_2/9$。e=0时M1单位，最后M2仍保；未加J_N=0条件。

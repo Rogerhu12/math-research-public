@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：cfbbb8d3bb07b373ecef9bff956ad13fb56a9859**（2026-11-28T22:25:51Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：f68537c0952ee1f363e731d2ad92b8e5c65d12ad**（2026-11-28T22:28:29Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H逐字前态](handoff-archive-2026-11-28-before-hahn-single-sum.md)、[最新open前态](open-archive-2026-11-28-before-actual-pure-image.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H逐字前态](handoff-archive-2026-11-28-before-mixed-Fay-regularization.md)、[最新open前态](open-archive-2026-11-28-before-actual-pure-image.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：完整一般p与原实际算术来源
 
@@ -20,16 +20,9 @@ H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Rel
 
 ## O1：原两 jet、完整 Hahn 与真实 WZ
 
-原 Dixon/quadric/Hermitian 的全部原尺度和已付窗口沿[完整前态](handoff-archive-2026-11-28-before-actual-pure-image.md)；指定 $e/K_4$、114余项/$b_6$ 和实际共同零仍开。
-[R1194 §§1–9.15](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)：原两零等价 $P(1/4)=Q(1/4)=0$，完整 Whipple/调和/Green/安全 Newton 矩已付。首极带迫任何 $W$ 递推 $L=QH$，$H=(K+5/3)^2E-(K+3/2)(K+7/6)$，且 $Q$ 仍多项式；下一极给 $pJ_{m-1}=(-1)^m2(m!)^2/[9(4/3)_m(3/2)_{m-1}]$ 单位与 leading 必含 $(3K+3\tau+2)^2(2K+2\tau+1)$。没有支付原双零排除。
-
-[原 WZ 失败回执](notes/2026-11-28-original-hahn-double-wz-bounded-attempt-receipt.md)：run46182457620/job141094852232；τ1/2有限ansatz无末shift证书，τ3在3510.180461459秒求核中断，τ4未试；不重跑。[curl规范](notes/2026-11-28-original-hahn-double-wz-curl-gauge.md)已由run46188811427/job141114685245真推8395767ce27a4cdda04d902a5342029b63a579a3；两实际pull为d240be5c…/20:54:35.311967和4a1c4f70…/20:54:51.018432UTC，两README空差异，attempt1。新纸面J单核/下一极带已由R1225–26发布，未把旧timeout改写成无核。
-
-[R1225](results/R1225-original-Hahn-right-factor-single-source-and-marked-sum.md)真实 $J=\mathcal HW$ 经完整r证书（含s=0上端）消掉(5/3)分母；原M=N+1内层可求和，得 $J_N=\sum_{0}^{N+1}u_r C(r)$，$C=-1/3-4/[27(r-1/3)]-1/[9(r-2/3)]$。全部端点与units保留，e=0仍剩两Cauchy矩，W_N=0不添W_(N+1)=0。
-
-[R1226](results/R1226-original-Hahn-second-residue-band-and-recurrence-order-bound.md)真实J的整条第二极带给明确 $S_j$，其生成函数是原不可约 ${}_3F_2$ 的二阶像再乘$(1-z)^{-3/2}$，全三维在z=1的monodromy为−1。自足indicial维数界迫任一J递推阶≥3，结合原多项式右因子得任意W递推阶≥4。旧τ3运行仍是timeout；不宣τ4存在或原双零排除。
-
-[R1227](results/R1227-original-Hahn-first-Cauchy-moment-elimination.md)原有理证书 $q(r)=r^2(r+1/3)/(r-1/3)$、两端0/−1/12给 $M_1=9u_{N+1}/8-15\mathcal U_N/8$，遂 $J_N=11u_{N+1}/18-\mathcal U_N/18-M_2/9$。e=0时M1单位，最后M2仍保；未加J_N=0条件。
+原 Dixon/quadric/Hermitian尺度与所有窗口沿本次H前态、[R1194](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)，指定e/K4、114余项/b6与原共同零仍开。R1194 §§9.14–15付完整首极带及 $L=Q\mathcal H$ 的多项式右因子；$\mathcal H=(K+5/3)^2E-(K+3/2)(K+7/6)$。原next极 $pJ_{m-1}=(-1)^m2(m!)^2/[9(4/3)_m(3/2)_{m-1}]$ 单位，leading二因子全保。
+R1225原J单核保完整三边界，标记点 $J_N=\sum_0^{N+1}u_rC(r)$；R1227准确消M1，得 $J_N=11u_{N+1}/18-\mathcal U_N/18-M_2/9$。$e=0$仍保最后Cauchy矩，$W_N=0$不添 $J_N=0$。
+R1226第二极带的真实3F2/三维monodromy及自足indicial界给任意有理W递推阶≥4。旧run46182457620/job141094852232仍是τ1/2有限ansatz无末shift、τ3求核3510.18秒timeout、τ4未试；[回执](notes/2026-11-28-original-hahn-double-wz-bounded-attempt-receipt.md)与[curl规范](notes/2026-11-28-original-hahn-double-wz-curl-gauge.md)均已真推，不重跑。新原M2有限反序/原点值桥继续，不把低阶排除当双零排除。
 
 ## O2：原Gaussian全good-mask
 
@@ -38,6 +31,8 @@ H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Rel
 完整Z_p的principal与−βTU^(p−3)/3+βU^(p−2)/6两carry全保；不除Euler/Bernoulli。高forced为c_sΔc_s=0；低偶R仍乘(1−B_(p+1−2R)^(p−1))，principal差仍无mask。原Fay跨次数、邻行配对、actual joint fibre和未平滑继续。R1154原Qν/harmonic/3Bp−3/8，R1161完整Bol/Cartier/finite-log及其它SS/Y根trace、低偶余核均保。p1019只否旁零、不扩扫；unit corr/常数不代Δlow或真实向量场闭性。
 
 [R1228](results/R1228-original-Gaussian-complete-Fay-high-boundary.md)完整总2p+1边界先减真实gauge极 $\ell=\Delta\eta^{p+1}/(p+1)!$ 才整。$\widehat B=B_{lo}+2\beta\sum_{s\ odd}d_s/[s(s^2-1)]-a\Delta\eta^2/(12\beta^2)$，保principal列、完整低指数卷积；原Appell付 $G_{2p-2}=-a/(3\beta^2)$。mixed Euler仍保binom(2p+1,p)乘高极，不加Blo或Bhat为零。
+
+[R1231](results/R1231-original-Gaussian-mixed-Fay-regularization-and-finite-carry.md)原 $S=I-2\binom{2p+1}pB$ 中二项式必须保modp²。$S_{reg}=S+4\ell$整，准确为 $I-4\widehat B+4(\eta^{p+1}-\eta'^{p+1})$ modp；末项来自p×真实极。保实际标签、整化选择、Blo、principal与全部mask，不给Sreg或I赋零。
 
 ## O4：同一实际最高商、原 log 与全 MW 接口
 

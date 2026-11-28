@@ -132,3 +132,10 @@
 - o2原证，root实读原R1179 §§14–15与完整新稿，核双次数支持、p极、二次差、c_s−c_slo与Appell下降积；o1窄核内部符号和唯一例外。独立R1228，全文纸面无数学执行；有限carry与实际mixedFay余项继续。
 - R1227终端真推7570f77eefceb73718732da173e9b4fcaf16d3c1；非快进立即再pull/rebase，末pull76fa6e89bb72f322a076ee0e9c3a671a8bbc5daf/22:24:52UTC，attempt2，两次README空diff。主目标OPEN。
 - 本push规则：本地真实pull至 cfbbb8d3bb07b373ecef9bff956ad13fb56a9859（2026-11-28T22:25:51Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1231 原mixed Fay有限carry
+
+- 原Euler负层给S=I−2bpB；初等积得bp=2+2p modp²、Wilson给p ell=−Δeta^(p+1)。先特征零相消，Sreg=S+4ell确整，modp保I−4Bhat+4Δeta^(p+1)，不得把bp先降成2漏有限carry。
+- o2原证/root逐式核整化、端点、原标签和+4号；所有Blo、principal及实际mask仍保，不虚添消失，不把eta^(p+1)换eta²。全文纸面无数学执行，继续实际mixedFay读取Sreg。H按大小归档before-mixed-Fay-regularization，压缩O1旧来源入口，不删除旧结论或回执。
+- R1228终端真推60bd9995bdad184a3702a9638a144e6012d63e5a；末pullcfbbb8d3bb07b373ecef9bff956ad13fb56a9859/22:25:51UTC，README空diff，attempt1。主目标OPEN。
+- 本push规则：本地真实pull至 f68537c0952ee1f363e731d2ad92b8e5c65d12ad（2026-11-28T22:28:29Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
