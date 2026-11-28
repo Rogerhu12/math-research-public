@@ -1,5 +1,7 @@
 name: visible-flex publish reviewed topic with actual CLI pull rebase and push
 on:
+  push:
+    branches: ['astra-8cdb3418-*']
   workflow_dispatch:
     inputs:
       staged_branch:
@@ -19,7 +21,7 @@ jobs:
       - name: Publish only reviewed topic changes with actual terminal synchronization
         env:
           MR_TOKEN: ${{ secrets.MR_TOKEN }}
-          STAGED_BRANCH: ${{ inputs.staged_branch }}
+          STAGED_BRANCH: ${{ inputs.staged_branch || github.ref_name }}
           PYTHONDONTWRITEBYTECODE: '1'
           PYTHONUNBUFFERED: '1'
         run: |
