@@ -48,7 +48,7 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--r795-publish-->R795 [每次双README真读](notes/r795-run58-bour-caps-and-both-rolls-46193302572-1-reads.json) dc2168c1db34f698dfe45a6fbe74269fabb74623
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 12d3d3a969f166d3eab6bc04f3e2a31ea236b0e3
 <!--r792-publish-->R792 [全部返回](notes/r792-run55-entire-rectifying-spheres-46185844571-1-index.json) [每次双README真读](notes/r792-run55-entire-rectifying-spheres-46185844571-1-reads.json) 58f2afac8262d6f2736323de85afd776cbc0482b
-<!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 2ce3f7f17bc9ecfe88f431dd779edc4c8d3c6df4
 <!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull adb61cb3e9f4eaaa3f01c75355f243cee1f6ef34
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull a76c190d51fccf422e32e889122452559dd1db64
 <!--r794-publish-->R794 [每次双README真读](notes/r794-run57-complete-incoming-collars-46188218614-1-reads.json) 564d6b29060f349b15129cff117620bf2afcc49c
+<!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull dcd2e9cc6be3940ced4c297ec368ee9821487ff2
