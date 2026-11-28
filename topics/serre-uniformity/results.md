@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原CM交叉的显式Frobenius核/Cartier余核（已证明，R1244）**：[R1244](results/R1244-original-CM-Frobenius-kernel-and-Cartier-cokernel-source.md)原 $W(B)=-\frac13\int_0^{1-B}t^{2n+2}Q(t)^2dt=F_{T_A}$ 给g=W/u^p、dg=db/u。SS仅W_s/u^p，CM阶2n+1/全部∞阶1；主部W_s^(1/p)/u给非零Frobenius核ξ（全局去极反证）。完整Serre值=mΣW(s^p)T_s/(rA′)，actual CM cross/γ²=−6m〈ξ,βT〉；原负至正Cartier像恰该泛函核。只明确同源余核，不宣Tstar或全paired cyclicityunit。
+
 - **原完整末区的单位首跳与准确终点（已证明，R1243）**：[R1243](results/R1243-original-complete-last-band-and-terminal-return.md)原B跨双零/双极的真实p斜率给末区B_y/p=(16/75)F_B(y)，前缀同式；外A在m的p-res比2/3、其它末极比1/2。首跳T_(5N+4)−T_m无条件unit，但完整末端准确 $T_{p-1}=28T_N/75+13T_m/25$。双零会使末端归零；其余末区可抵消首跳，不冒推矛盾。下一真正p-block须保prefix carry。
 
 - **原SS平方Cauchy与actual Cartier平方低次表示（已证明，R1242）**：[R1242](results/R1242-original-SS-square-Cauchy-Cartier-matrix.md)原PF使完整SS插值矩阵一阶Cauchy项精确消掉：E_st=−2r_sA′_s/[A′_t(s−t)²]，E_ss=s(s³+7)/(6r_s)。全插值纯代数kerE=kTA；实际字典仅原new，Qeval=diagμ P_F E，Q²=diagμ E^(p)diagμ^(p)E，μ=2rA′/(Bs²A′_sp)，外系数不再Frob。去高K0但未假三对角/平方可逆/全p循环。

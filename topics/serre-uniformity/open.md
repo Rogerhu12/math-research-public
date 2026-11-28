@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限素数、条件结论、低权/局部Abel/部分子群均不够。
 
-此前逐字状态在[最新open归档](open-archive-2026-11-28-before-paired-CM-criterion.md)，沿链保全部旧公式、来源、执行pins和关闭边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+此前逐字状态在[最新open归档](open-archive-2026-11-28-before-CM-Frobenius-source.md)，沿链保全部旧公式、来源、执行pins和关闭边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -34,81 +34,13 @@ R1148同一canonical cusp φ_h(Ξ5,9;14)、全global H¹L3/5/9生成及共享γ5
 
 [R1125](results/R1125-original-full47-rational-point-classification.md)原完整47Q恰八CM、全部4513 whole盘/全维高度与后到q²审计已成；41/47和旧窗口不重跑。真实run/source/hash沿前态。一般p的相对Frobenius、SS实际中央值和小aux affine像继续。
 
-## O1：原两 jet 的实际临界非零
+## O1：原两jet及真实p进位
 
-完整已付来源/公式/run见[本次前态](open-archive-2026-11-28-before-weight-eight-Frobenius-readout.md)及其归档链，禁止重算窗口。
+原R1194完整Dixon/Hahn、quadric/Hermitian尺度、指定e/K4及所有窗口沿本次逐字前态与[results](results.md)，不重做。R1225/27 J_N=11u_(N+1)/18−U_N/18−M2/9，e=0只给U_N=0；R1226原W任意有理递推≥4。旧WZ run46182457620/job141094852232：τ1/2有限ansatz无末shift、τ3求核3510.18秒timeout、τ4未试；完整回执/curl规范已登记，不重跑。R1230固定char0Gosper障碍不排R1232有限p完整Cauchy/高半/随p证书，M2端值unit未付。
 
-[R1137](results/R1137-original-Lame-conjugation-with-complete-boundaries.md)原Padé N=(p−5)/6、F=₂F₁(1/3,1/2;4/3)，contact2N+1且首余项/P_N单位。e=K4=0 iff P,Q同含x²，约后degree≤N−2/contact2N−1。F²=D_N−g_N²x^(2N+1)，D/G无重根互素、Pell余式W非零degree≤N−3；W0未unit。换x=4z/(1+z)²后必须保reciprocal约束，不套普通对角Jacobi正常性。
+R1234/36原K4经完整高半成为 $T_N=\sum_{r\le s\le N}A_sB_r$ 的显示unit倍（e=0），C(1/6)=6M1仍原第一jet。R1238原Bprefix F、FB全Cauchy及Hermite权给F−c=κS²C(−z−1/3)/V，网格F′=dunit但不传m点。R1240新literal T最小3、U最小2、共同4阶，只char0自由序列，不跨模p奇点搬初值。
 
-[原Dixon §§1–10](notes/2026-11-28-original-genus-four-Dixon-Jordan-chain.md)实际Fermat/Hesse/Schur/Jordan源已付，normal=12tr(adjQ A²)非spectral，指定中列未cyclic。原r_N/η_k与两谱jet尺度沿原文保全，两个指定读数共同零未排。
-
-[原genus4 §§6–8](notes/2026-11-28-original-genus-four-global-Raynaud-vanishing.md)原45槽/七维低插入/K4尺度及A3/A9回Dixon已付；全部pth补偿保留。114的Λp未unit，18个cross与高极项仍保，准确式沿原文及逐字前态。
-
-[R1126](results/R1126-original-X108-complete-CM-Raynaud-pairing.md)原X108六CM十五对完整表及A/S/T仅付准确尺度，T未unit；原四非CM目标的普通性不能移到Fermat6。真实gd=c²、uv=h²可继续高Cartier乘法；Pfaffian恒零且不含S。
-
-[R1145](results/R1145-original-Pade-banded-self-adjoint-exclusion.md)有限八系统仅标量，只消费。原Tate normal-FM、Prym三同源及R1095/R1113/R1130的phase/primitive/Leibniz/相邻单位沿[逐字前态](open-archive-2026-11-28-before-Hermitian-and-uniform-CM-chart.md)保全，均不代e/K4非同时零。
-
-### 同一 Fermat 原 quadric、两指定 Cartier 与有界链
-
-[同续篇 §9](notes/2026-11-28-original-Fermat-six-quadric-Cartier-continuation.md)原全部十个P_ab满足σP_ab+P_ba=r_ab/(x^b y^a)^p，r_ab=k(ak−1)!(bk−1)!/((a+b)k−1)!单位。设a=xP12,b=yP21,c=xyP11、F=ab−cP，则(Dscr+(x⁶−y⁶)/(x²y²))F=a+b−c−P，其Cartier准确为−(−1)^m r11 h*/2。双零只杀a/b的r≤4插入，c的114余项仍在，不能据旁unit宣矛盾。
-
-[原genus4 §§9–15](notes/2026-11-28-original-genus-four-global-Raynaud-vanishing.md)canonical P22、六123映射/全部pth补偿、V4/114与高极及A3/A9谱jet gauge已付。只在123的eK40第0…4层可按已付零删除补偿；114的Λ及高极项仍保，完整相位沿原文/逐字前态。
-
-原A=xP12+x⁻¹P32、B=xP12−x⁻¹P32满足DA=vB/U−2/b0、DB=vA/U；B=Σt_jU^(3j+1)且所有t_j单位。F=P12P32=C0U^p−Σ(3j+1)t_jU^(3j+2)/{b0v(3j+2)}，C0=ρ²/(b0²δ²)，W=F−P²顶系数(ρ²−1)/(b0²δ²)unit。α=C_rel(Bω)/ω′=−2ρe/(b0δ)，ΨrB第1…5层及第6层−5αU′³+b6全保；b6=8δ³C(Rcal³Bω)/ω′是不同源，不换名K4。原45槽、九mixed及七维消失范围沿归档，σ/Λ/T仍未unit。
-
-[quadric续篇 §§1–11](notes/2026-11-28-original-Fermat-six-quadric-Cartier-continuation.md)原A=D³I、a3=2ρδK4/b0−4vα，双零恰α=a3=0。全部kernel的4ve、absolute有序插入/尺度与高Lamé上下段沿[逐字前态](open-archive-2026-11-28-before-effective-CM-height.md)及原文保全，不重算。
-
-R0=g/U^(m+1)、K=UDR0，DK=1+v²R0/U。e0 iff原有限空间存在唯一H0，K40 iff相应M3存在；M0=K²−v²R0²、DM0=2K后有完整五次有界链，K=D⁵M4/2。因此 **e=K4=0 ⇔ D^(p−5)K=0**。原二次限制v²(D⁵M4)²−U²(D⁶M4−2)²=4v²D⁴M4保非齐次2。全S3 primitive交换保p次补偿；114交叉源的Cartier单位不能删掉双零后残存的114项。
-
-§10在e0时以六个具体有限空间付D⁶J=B、poleJ≤p−9，b6=−δ⁷[τ⁻⁸]B/7；后续插入r6..9为b6、0、−28b6U′、168b6V′。双零时完整七次kernel/Leibniz给D_R⁷Φ(U^m)(−Q)=−7b0δ b6/(2ρ)，等价b6=2¹²·3²·5ρv⁷H_{p,2}/(b0δ)。原Q14强迫120C(U³I)/ω′+48v²βI=vα+2δ/b0仍须与同一链比较，未证b6或两jet非零。继续三极norm/同源交叉源，旧窗口不重跑。
-
-§11完整Green锁AK−vBR0=D²I−M0/b0、zN=vδ/(2ρ)。双零的实际T=D²M4+b0I满足(D³T)²−U²(D⁴T)²/v²=4ρ²U^p/δ²，极界O为p−3、Q±为m−3；两个ℓ±^p及全ve修正保留。仍未证该实际有界空间矛盾。
-
-[R1183](results/R1183-original-Hermitian-Cartier-Serre-trilinear-tensor.md)原Hermitian完整Cartier–Serre张量=det(∂)^(p−2)，由有理primitive/留数自证；degree k²的Fermat6拉回给原e的准确单槽，半线性/相位全保。全Hodge radical零不代十维限制非退化；同原高primitive插入继续。
-
-[R1192](results/R1192-original-Hermitian-fourth-insertion-and-endpoint-blocks.md)保原第四Cartier插入的五端点块及四上端两个p窗口；e0时C2整块零，C1=C3=0、C4a=C4b，原K4=(-1)^k k⁴δ²C4a/(4c^(2k−2))。指定C4a非零仍开。
-
-[R1194](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)原零谱核扩大为M=4N+2的对称Hahn块，原q_j(0)全左半无权范数准确为−ℓ!/[2(M+1)(M!)²]单位。原短谱仍读Σq_j²/(3j+2)，e0给三切点/四段；未把新全范数替成K4，继续实际权重运输。
-
-[R1194 §9](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)原谱导数准确为q_j′(0)=w(a_j)−w(2)v(a_j)，唯一偶w满足Lw=−v/a且w(0)=0；v=aP(a²),w=a²Q(a²)，原双零 iff P(1/4)=Q(1/4)=0。真正Casoratian源−v²/a及完整非齐次Wilson–Newton逆式已付；HC.21–24以自足望远镜给两条终止balanced4F3。普通second-kind源不同，未据此宣互素。
-
-[R1194 §§9.7–9.9](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)已付同原L的半步分解T₂T₁、短核/全格点核及全长Saalschütz空间导数单位；该导数未冒认谱导数。实际t_r=(2m−1)F_m′(0)/(24m)来自先终止后微分，Whipple后取消参数的调和余项完整保留；HC.34–35给同一个原w(-1/2)的加权导数/有限三角源。继续全部余项与边界到4D_N′(1)+(4/3)D_N(1)的实际箭头，指定双零仍未排。
-
-[R1194 §§9.10–9.11](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)原两槽统一为c_na_n/c_nh_n，e点值桥不微分。两准确Saalschütz moments、完整两条二次分母伴随及端点付HA.14–16。原有限Cauchy伴随f的极点全在求和格外，右端D零及左端B双零均保；完整u_N尾给Ag=−4u_N/9−𝒰/2+𝒰/[3(n+4/3)]。故e0时同一个原w(−1/2)=K C_N I(MZ)/(16u_N)，K₄=−3δ²Γ K C_N I(MZ)/(32v₀²u_N)，外因子全unit。I只在deg≤2N定义；Z的真实三阶强迫ζ₀/27和M的四阶伴随不同，首共振2N+1未略。共同零准确剩M(1)=I(MZ)=0，继续实际Green/contiguous余项；不以强迫或Dixon导数unit冒认配对非零。
-
-[R1194 §9.12](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)保持同一p=6N+5的literal W_K，全部0≤j≤N准确有W_(N+j)=(-1)^j C_N/(1/2)_j·Σ_(n=0)^N(n+2/3)_j c_n Δ_+^j h_n。先Q中完整Whipple；首邻唯一unit端项与首p共振边界抵消。一般j的真实balanced Saalschütz伴随及T_j对偶付全Green式，外端两个p零×至多一p极严格在pZp。h只读到2N，j=N+1不延；这给WZ全部安全shift的同原Newton矩接口，不宣两jet非同时零。
-
-[R1194 §9.13](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)同literal W_K全部K<ℓ=(p−2)/3逐项p整；K=ℓ仅(r,s)=(0,ℓ)有一阶极，pW_ℓ=−2(ℓ!)²/[(4/3)_ℓ(3/2)_ℓ]单位。任意固定Q[K]阶τ递推的leading Aτ必含3K+3τ+2（无穷p原极强迫）。若恰一重，DA14付末τ个整W值的unit组合；保固定分母/分子例外、N+τ≤ℓ和全段leading不零条件。不将e/W_N两零冒充τ个初值全零。
-
-[R1194 §9.14](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)同原W在首极后0≤j≤N准确有pW_(ℓ+j)=R₀(5/6)_j(1/2)_j/(j!)²且全unit。先固定j再取无穷p得到严格Q(K)恒等式，故任意固定多项式递推L=QH，H=(K+5/3)²E−(K+3/2)(K+7/6)。最高极阶首末槽证明Q也为多项式，leading必含(3K+3τ+2)²；§9.13的一重前提不发生，不能据其条件式宣unit强迫。实际J=HW仍需原双和读取，未认作𝒰或原e/K₄；共同零未排。
-
-[R1194 §9.15](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)真实J=HW在0≤K<m−1全p整；W_m旧s=ℓ行的Saalschütz值准确零，新s=m,r=0项给pW_m=(−1)^m8(m!)²/[(4/3)_m(3/2)_(m−1)]单位。故pJ_(m−1)=(−1)^m2(m!)²/[9(4/3)_m(3/2)_(m−1)]单位；任何W递推阶τ≥2，leading必含(3K+3τ+2)²(2K+2τ+1)。未把e/W_N两零转成J的足够初值，实际源与共同零仍开。
-
-[原Hahn双WZ公开请求](notes/2026-11-28-original-hahn-companion-double-wz-method.md)固定literal-N双和W_N，HC.21给w(−1/2)=−K W_N/12；换s,t三角坐标后全边界已付。仅在QQ(N)[s,t]求阶1–4的exact证书，最大210×246，两份独立恒等校验后才作固定小N转录审计；不扫prime/拟合。预算3600/90秒，完整source/request/method pins见请求。已推12fab4ff；公开run46182457620/job141094852232于20:40:25UTC失败：τ1/2有限ansatz无末shift非零证书；τ3求核3510.18秒触发AlarmInterrupt，τ4未开始。[完整运行回执](notes/2026-11-28-original-hahn-double-wz-bounded-attempt-receipt.md)已保存；未得完整证书或非零结论，原双零仍开；不重跑此窗。
-
-[原双WZ有限curl商](notes/2026-11-28-original-hahn-double-wz-curl-gauge.md)原实际势T给严格(Δ_tT,−Δ_sT)，两坐标轴和外斜边全保。最高齐次枢轴M+1/3−b非零，唯一规范deg_s P_s≤2与原证书空间严格等价；τ3/4列161→125、246→180。可再消费原右因子必要关系，未执行新运行，不宣压缩后必有递推或τ3秩已知。
-
-[R1225](results/R1225-original-Hahn-right-factor-single-source-and-marked-sum.md)真实 $J=\mathcal HW$ 经完整r证书（含s=0上端）消掉(5/3)分母；原M=N+1内层可求和，得 $J_N=\sum_{0}^{N+1}u_r C(r)$，$C=-1/3-4/[27(r-1/3)]-1/[9(r-2/3)]$。全部端点与units保留，e=0仍剩两Cauchy矩，W_N=0不添W_(N+1)=0。
-
-[R1226](results/R1226-original-Hahn-second-residue-band-and-recurrence-order-bound.md)真实J的整条第二极带给明确 $S_j$，其生成函数是原不可约 ${}_3F_2$ 的二阶像再乘$(1-z)^{-3/2}$，全三维在z=1的monodromy为−1。自足indicial维数界迫任一J递推阶≥3，结合原多项式右因子得任意W递推阶≥4。旧τ3运行仍是timeout；不宣τ4存在或原双零排除。
-
-[R1227](results/R1227-original-Hahn-first-Cauchy-moment-elimination.md)原有理证书 $q(r)=r^2(r+1/3)/(r-1/3)$、两端0/−1/12给 $M_1=9u_{N+1}/8-15\mathcal U_N/8$，遂 $J_N=11u_{N+1}/18-\mathcal U_N/18-M_2/9$。e=0时M1单位，最后M2仍保；未加J_N=0条件。
-
-[R1230](results/R1230-original-last-Cauchy-moment-fixed-rational-Gosper-obstruction.md)原R=u_(r+1)/u_r在2/3+Z轨道无零且唯一极−4/3；最小/最大极排固定Q(r)证书把1/(r−2/3)化为多项式权。只排特征零固定有理函数，不排有限p循环或原有限变换。
-
-[R1232](results/R1232-original-finite-Cauchy-source-and-last-moment-reflection.md)四段根的monic P(z)、deg=p−2实现同一u_r；全0..ℓ Cauchy函数显式有理式在2/3为unit。准确 $M_2-u_\ell\sum_{0}^{N}v_r/(r+4/3)=\mathcal C_p$，高半不能删。有限p确有T/P证书，$M_2=T(N+1)/P(0)$，未付该端值非零；不与R1230固定char0范围混用。
-
-[R1234](results/R1234-original-companion-dual-Cauchy-Green-and-high-half.md)同一原f的全长加权Cauchy在0..N恰12/P0；完整齐次G的两根段和原D/B比值已付。准确 $\mathcal I_{2/3}(MZ)=12M(1)/P0-u_\ell\mathcal I_{1/2}(MY)$，e=0时原K4换成显示单位乘后者；Y真实3F2方程保Y_N z^(N+1)/72。新分母安全到2N+1，首共振m；配对非零仍未付。
-
-[R1236](results/R1236-original-marked-jet-separated-triangular-source.md)同一M的Cauchy C(x)真实一阶源CN/18，零点极乘积整体处理；C(1/6)=6M1保原e。高半解 $V_s=3C_NH_s\sum_{r\le s}B_r/4$，准确I_(1/2)(MY)=M1·原行+CN YN T_N/4，T_N=Σ_(r≤s≤N)A_sB_r。e=0时原K4是显示unit×T_N；新literal T_K有三阶因子递推，不与原W_K的≥4界混用。共同零仍开。
-
-[R1238](results/R1238-original-prefix-Hermite-interpolation-and-first-jet.md)原T_N内B的全Cauchy有N个二重零，prefix F满足F−F(z−1)=F_B，故原网格x_i=−1/3+i上F=c,F′=d且dunit。原Hermite权恰R1236的d_i，准确 $F-c=\kappa S^2 C(-z-1/3)/V$，κ全定unit。原e=0恰F(m)=c；原第四jet仍同一prefix的A加权短留数。该共同网格导数不代F′(m)或短和unit。
-
-[R1240](results/R1240-original-separated-marked-sequences-minimal-recurrences.md)三条极轨道自证A、B、u皆无有理不定和，给新literal T_K最小阶恰3、U_K恰2；原T算子作用U为h_K u_(K+1)，1/3整数轨道总阶−2迫h≠0，故共同最小阶恰4且明确。只属自由char0序列，不跨模p奇异点搬初值；共同零仍待真实p-adic比较。
-
-[R1241](results/R1241-original-second-resonance-and-marked-jet-plateaux.md)原literal B的balanced Saalschütz整提升在长端赋值2，逐因子modp²及完整分部给 $S_K/p=(F(K)-c)/3$（ℓ≤K≤5N+3）。原e=0恰S_m∈p²。外A五段估值保m与4N+3后真极，各增量全整；准确e=K4=0 iff T_N=T_m=0 iff T_j全为零于N≤j≤5N+3。此传播来自实际p-adic值，未跨递推奇点；末区仍须保。
-
-[R1243](results/R1243-original-complete-last-band-and-terminal-return.md)原B跨双零/双极的真实p斜率给末区B_y/p=(16/75)F_B(y)，前缀同式；外A在m的p-res比2/3、其它末极比1/2。首跳T_(5N+4)−T_m无条件unit，但完整末端准确 $T_{p-1}=28T_N/75+13T_m/25$。双零会使末端归零；其余末区可抵消首跳，不冒推矛盾。下一真正p-block须保prefix carry。
+[R1241](results/R1241-original-second-resonance-and-marked-jet-plateaux.md)真正balanced Saalschütz长端p²、全分部及首zero p/3给S_K/p=(F(K)−c)/3（ℓ..5N+3）；e=0 iff S_m∈p²。外A五段估值保真极，e=K4=0 iff T_N=T_m=0 iff T_j全零于N..5N+3。R1243末区真实p斜率16/75及pA留数2/3、1/2，首跳无条件unit但全末端T_(p−1)=28TN/75+13Tm/25可抵消。每个范围均真实p整，不能借普通递推跳奇点。后续真正p-block的prefix carry、二级p²共振与原O1/actualTA跨源桥在推；共同零仍OPEN。
 
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 
@@ -152,6 +84,8 @@ R1221第二PD给redD=A_aT，2n非零Smithunit；actual CM image识别kerT为饱�
 [R1233新完整probe真实回执](notes/2026-11-28-actual-whole-MW-paired-CM-criterion-probe-receipt.md)：public run46199170720/job141147258821，source e7241b4274038dbaf7b244b333615fee30a36bc3，0.222秒success；p59/71/83 whole paired/CM jets秩9/11/13，最后列全入像。仅同一原c1盘的有限执行证据，非全部曲线点分类/一般p；两period与Q独立checks全过，不重跑。继续全p真实cyclicity与jet非退化。
 
 [R1242](results/R1242-original-SS-square-Cauchy-Cartier-matrix.md)原PF使完整SS插值矩阵一阶Cauchy项精确消掉：E_st=−2r_sA′_s/[A′_t(s−t)²]，E_ss=s(s³+7)/(6r_s)。全插值纯代数kerE=kTA；实际字典仅原new，Qeval=diagμ P_F E，Q²=diagμ E^(p)diagμ^(p)E，μ=2rA′/(Bs²A′_sp)，外系数不再Frob。去高K0但未假三对角/平方可逆/全p循环。
+
+[R1244](results/R1244-original-CM-Frobenius-kernel-and-Cartier-cokernel-source.md)原 $W(B)=-\frac13\int_0^{1-B}t^{2n+2}Q(t)^2dt=F_{T_A}$ 给g=W/u^p、dg=db/u。SS仅W_s/u^p，CM阶2n+1/全部∞阶1；主部W_s^(1/p)/u给非零Frobenius核ξ（全局去极反证）。完整Serre值=mΣW(s^p)T_s/(rA′)，actual CM cross/γ²=−6m〈ξ,βT〉；原负至正Cartier像恰该泛函核。只明确同源余核，不宣Tstar或全paired cyclicityunit。
 
 ## O5：原固定 Y 的有效断点
 

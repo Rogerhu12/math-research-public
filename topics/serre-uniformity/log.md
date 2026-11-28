@@ -251,3 +251,10 @@
 - o1原证/root逐项核所有因子、根极区、首跳反序与全留数；全文纸面无执行。联合零仍允许末区抵消，继续真正p-block携带与二级共振，不重跑旧窗。
 - R1242真推86ceeaf30feb3f7e464ec86b939361d55cf9f9ab，末pull33a3574561cac770a996ba8dac599b6ce4c380f3/23:13:15UTC，README空diff。主目标OPEN。
 - 本push规则：本地真实pull至 7be9bb54b3d8f8606f831dab1b52da8a1ff4cc72（2026-11-28T23:14:37Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1244 原CM显式Frobenius核源
+
+- 只依Q的显示W primitive准确等于F_TA；g=W/u^p给db/u，SS全部负项只有u^-p，CM与全部∞严格正阶。原principal parts除p给Fξ=0且ξ非零，反证用全局去极而非逐点任选。
+- 原Serre留数和与canonical Bs平方相位给actual CM cross/γ²=−6m Serre，两个角色/完美对偶及已付Cartier秩识别余核。global原证/root全文核尺度、极点、非零及scope，未宣指定Tstar值或成对全p循环。纸面无执行。H/open逐字归档before-CM-Frobenius-source，压缩O1索引。
+- R1243真推b41a37f56fd15d52299cc89333ed2020b1bed269，末pull7be9bb54b3d8f8606f831dab1b52da8a1ff4cc72/23:14:37UTC，README空diff。主目标OPEN。
+- 本push规则：本地真实pull至 7f30c726ebf6fd6093e93897b0720ab64d07958d（2026-11-28T23:20:52Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
