@@ -825,3 +825,10 @@
 - 同一good CM phase τ²A_tail=−12γ²及 E_DT=−(tT/A)″给S_T(1)=−3γ²DT(1)，合已付所有SS值，严格锁全S_T=−3γ²DT，包含此前未付A方向。正D单位三角给actual qΓ+首centre同构与真实高PS返回整基；全CM profile核S+=b(B−1)^n有实际pure提升，V⁺=−8·2^mν/A1²为unit。未把此线认作nonCM或冒付whole-MW/实际Lie。
 - root原推/global独立逐式核完整源、framing、二维角、Θ²、正号/尺度，末审另核真实基及全部CM轮廓 §§7–8；纯纸面，无数学执行或新素数窗口。H压缩前逐字归档before-positive-PS-return。R1213已真实推bea61102cd31c3e92468fcb62469066f67396795；非快进立即pull--rebase后第2次成功，最后读9f3b92986946cb92f4101bdcb720fede209556b9/20:04:55UTC，双README diff空。
 - 本push规则：本地真实pull至 7b10990ac1b692eb5e45c9890e585c79081a45b1（2026-11-28T20:16:52Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126
+
+- R1215：消费已真实发布R1214，首centre=A的actual Ω_A在所有special组件均零；原自由Hodge base change给真正Ω_A/π∈Λ，其全部special恰centre db/u。选其余n个generic底基，与该中心向量约化独立；饱和交的约化单射及Nakayama准确给Lsat,+/(RqΓ+)=R/(π)，负RqΓ−已饱和。
+- 原特殊惯性a(n份)、a−1(1份)与最高W角色格不同；这付环境交及其代数对偶的准确Smith因子，未将其当实际Néron Lie、完整BT或CM特征零身份。global原证/root全文核所有尾/中心/链、格秩和饱和证明，纯纸面，无程序。H压缩前逐字归档before-pure-Hodge-saturation。
+- R1214已真实推32b1ff022eb2bb0b19c8d95bcad41e73df11fc71，20:16:52UTC真实pull读7b10990ac1b692eb5e45c9890e585c79081a45b1，两README diff空；原正返回及全部CM轮廓末审PASS已随文登记。
+- 本push规则：本地真实pull至 d40cb3c80a104ffa5cad7a543dfad76a8b4d9634（2026-11-28T20:20:59Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

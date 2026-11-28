@@ -128,6 +128,8 @@ R1007 三挠 Picard/自伴性迫原对应高度在ℓ²，R1008 全有理 End �
 
 [R1214](results/R1214-original-positive-PS-return-and-pure-centre-isomorphism.md)同原正PS T∈k[B]≤n的实际Ω_T=π⁻ᵖUΨ_T，其完整S_T=−3γ²𝒟T。原CM第二normal 2p−1的完整Sym^(5p−3)det^(m−1)角像恰2维；从R1203真矩阵经Θ²运输，所有低极线确被U杀。good相位τ_CM²A_tail=−12γ²在b1付原A系数。D的单位三角给qΓ+/p≅b k[B]≤n和实际整基；全CM轮廓核S+=b(B−1)^n有真实pure lift，完整V⁺(S+)=−8·2^mν/A1²为unit。仍未给该线CM/nonCM身份、实际Néron Lie/BT或whole-MW本原法向；generic底只有n维。
 
+[R1215](results/R1215-original-highest-cuspidal-ambient-Hodge-saturation.md)取actual正Ω_A首centre=A，全部generic值/centre零层/CM零层/有理链均零，故Ω_A∈πΛ；Ω_A/π完整special恰db/u，惯性a−1。其余n个generic底与它独立，饱和约化+Nakayama给Lsat,+=ΣRΩ_j⊕RΩ_A/π、Lsat,+/(RqΓ+)=R/(π)，角色a(n份)、a−1(1份)；负RqΓ−已饱和。这里只是原ambient Hodge交及代数对偶，不把它称实际Néron Lie/BT，不由generic Gram完美推pure限制完美。
+
 ## O5：原固定 Y 的有效断点
 
 R805–930 固定源/全jets/两图/Norm/trace/锚/运行 pins 见[逐字前态](open-archive-2026-11-28-before-exact-Lame-conjugation.md)沿链，不重算。R907原四artifact真404，producer_inputs_pending；不能据摘要重造数组。五目标128→672、E2176九NormΦ/两端格仍需原 producer。未付 real Rcal I_Z³、YP/FM128/634、508主部rank507、P1 c/a、原σ/cY、活跃eη、d/N、nonp/Poincaré/splitting。R870的16ni/1959位d*须合法好约化非零；YL1=0非rank0、UE=dY+2period、End⁰G=F、torus≥g+1、μ3qφ*=0均不删Y。

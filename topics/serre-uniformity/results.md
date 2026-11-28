@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原最高纯尖点的准确环境 Hodge 饱和格（已证明，R1215）**：[R1215](results/R1215-original-highest-cuspidal-ambient-Hodge-saturation.md)取actual正Ω_A首centre=A，全部generic值/centre零层/CM零层/有理链均零，故Ω_A∈πΛ；Ω_A/π完整special恰db/u，惯性a−1。其余n个generic底与它独立，饱和约化+Nakayama给Lsat,+=ΣRΩ_j⊕RΩ_A/π、Lsat,+/(RqΓ+)=R/(π)，角色a(n份)、a−1(1份)；负RqΓ−已饱和。这里只是原ambient Hodge交及代数对偶，不把它称实际Néron Lie/BT，不由generic Gram完美推pure限制完美。
+
 - **原正 PS 返回的完整中心与实际纯尖点整基（已证明，R1214）**：[R1214](results/R1214-original-positive-PS-return-and-pure-centre-isomorphism.md)同原正PS T∈k[B]≤n的实际Ω_T=π⁻ᵖUΨ_T，其完整S_T=−3γ²𝒟T。原CM第二normal 2p−1的完整Sym^(5p−3)det^(m−1)角像恰2维；从R1203真矩阵经Θ²运输，所有低极线确被U杀。good相位τ_CM²A_tail=−12γ²在b1付原A系数。D的单位三角给qΓ+/p≅b k[B]≤n和实际整基；全CM轮廓核S+=b(B−1)^n有真实pure lift，完整V⁺(S+)=−8·2^mν/A1²为unit。仍未给该线CM/nonCM身份、实际Néron Lie/BT或whole-MW本原法向；generic底只有n维。
 
 - **原正deck最高首中心的完整RC–CM读数（已证明，R1213）**：[R1213](results/R1213-original-positive-deck-complete-log.md)actual正deck最高Ω须保整个首centre S=bP≤n，含全纯A方向；同S才给lift独立。SS保λ₀=−6/r，原RC界3p−3；CM analytic Σξ²Lξ=3L₀、static Σaξξ²=3，完整V⁺=−8·2^mν e_n(S)/A1。该文原留的actual返回A系数现由R1214支付。
