@@ -151,3 +151,9 @@
 - 当前primitive2D字符χ和原F有精确Fχ=χ(FΩ−4N_mΩ/(q+2))；完整carry显式误差给模长趋1，同时弱零。故不能把弱零本身当作降低实际逆费的机制。
 - 原酉共轭给Ftilde=F−4N_m/(q+2)、Ztilde=Z(ζC)、Ytilde=ζ^-1/2Y(ζC)，真实收缩/强*平方和根列等式均付；同时改F低项与奇混合相位，未冒称只旋奇项。
 - 全文6130B/SHAa49eba337eb80a05703bb5f9a5bd152b2b8416dfdc599e11b20a6250add396ff/blob7ef02fcb1ed82b5fa1608d47a79512bd709ab18d；纯证明无新执行。根级数复交叉项、真实根列费和普通ISP仍开，继续。
+
+2026-11-29 07:05 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 新纯纸面排除整个v(t)>0：真实tbar0 mean先给(f−u)A1=0，A1=t0的两原jet与已付D单位矛盾，强制f=u。
+- 完整weightedNP与两jet的原误差倍逐式给ell1/2；EP=−P02(λ+1)(2λ−1)²−2u³付2λ−1非零，故w0。没有借旧λhalf物理秩或µunit。
+- 中心χ/ψ的三true mean与N0/P1给(T0−Q)ψ=u²，保θ/V2/所有新头零；两纯权二次c,r的普通组合精确等于u²，整个剩余图矛盾。原Gram整性遂付tunit。
+- 全文12343B/SHA6c19087f7edcd33bcb3bc3b09af304f0b5538eabe020eda2d3dba22888a0a17a/blobba960f64481497d1d6cfc0012008864a39789647。没有新数学执行，不重放旧t0投影；µ失败源保持冻结，续新f/f−u原正阶。普通ISP未完成。

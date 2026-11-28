@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R150/W：整个t正阶的原均值和jet排除](results/R150-appendix-unit211-W-b0-entire-t-positive-exclusion-and-original-t-1009-unit.md)：新中心化两二次原组合等于u²，保全部原头零；不用µ单位、模物理秩或旧t0投影，支付原t的1009单位。
+
 - [R267：模长收敛的逆幂费用及增长字符的真实平方来源](results/R267-appendix-modulus-convergent-inverse-cost-and-growing-character-square-source.md)：弱零来源若模长逼近非零仍有严格超四次逆费；准确相位共轭翻一低项得到实际平方族，保根级数交叉抵消缺口。
 
 - [R150/Phi：七原商的完整十五列呈示](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-beta-three-overlaps-and-exact-fifteen-column-original-presentation.md)：由真正自由四元环境证明三坐标核恰三列，再加四原余式及全部β/t倍；同点支持精确，保所有幂零和未付头零，无新执行。
