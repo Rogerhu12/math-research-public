@@ -38,6 +38,8 @@
 
 ## 2. 完整非线性尾及共同接缝
 
+[M40完整native对象持有关系](notes/2026-11-28-tail-m40-native-memory-lifetime-readonly.md)源码已核：原正式shared/periodic/chord有8μ引擎缓存，C++每child单段Engine，8outer顺序；大重叠来自Python JSON Js/COO列表与上一响应整J。M40/L1152有7465080条完整COO；typed容器/最后使用释放分支正在接，不以逻辑字节数冒实际RSS、SuperLU fill或生产通过。
+
 [完整native逐写预算](notes/2026-11-28-tail-native-staged-write-budget-and-dn-source.md)已保全原kernel/全wire/J/全部日志，动态核每次实际完整父子binary和text写入，source/实际request消费者已接full-J DN；纯长度与fresh源码准备真过，未有真实请求正向/新λ1。不要用prefix固定余量或旧M24参数冒所有未来native历史预算。
 
 [原低模真实末态](notes/2026-11-28-tail-low-modes-actual-terminal.md)已达λ.002来源的M8 full-H；sample metric2.9133693236e−8、residual1.8949786217e−9，不含来源剩余16模。M8full→M16首请求收到失败包，具体字符串未知。新路线在较低幅度逐步升模或更细模式阶梯；最终必须原M24或最终λ1源的全部H，保原audit/完整J/native4/chord3及8outer。失败包checkpoint不作接受场。

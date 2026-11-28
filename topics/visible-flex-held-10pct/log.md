@@ -215,3 +215,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 23:00 UTC — Astra-held10-7c4e33ee-20261128 — 显式M40原端口后的完整lift真实中断
 
 [94362终态](notes/2026-11-28-design-r87-M40-explicit-port-full-lift-actual-interruption.md)22:52:17.032276真child−9/owner247/owned0/signals[]，3.028s/368412KiB；134完整来源绑定、原全1347网格和真实port保留，c56已装但无initial/transfer/日志，具体最后调用未知、原因不判。源码只读定位4096/5120全角初始查询的两层GL12大临时；后继只分独立a/b积分行，保外层cumsum/center/cache与全部原节点权，尚不冒完整lift成功。原port不重算、最高accepted仍.128。
+
+## 2026-11-28 23:03 UTC — Astra-held10-7c4e33ee-20261128 — M40完整native持有对象的只读定位
+
+[真实源码与完整维数](notes/2026-11-28-tail-m40-native-memory-lifetime-readonly.md)核原正式8μ engineCache/split Set、C++每child单段、8outer顺序，未发现全outer强引用堆积；Python json Js与数值Js、三COO列表、CSC/LU/longdouble重叠，上一last=sol另保整J。M40/L1152完整7465080条COO、Js58982400B/typed三数组119441280B均为逻辑维数，不冒RSS/填充峰。对应独立typed存储与响应后最后使用释放正实施，原worker4/chord3/outer8和所有科学门保留，无新场/J/native或旧审计重跑。

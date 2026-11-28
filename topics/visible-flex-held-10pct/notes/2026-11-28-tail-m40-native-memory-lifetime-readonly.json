@@ -1,0 +1,65 @@
+{
+  "kind": "readonly_complete_M40_native_chord_outer_memory_lifetime_source_analysis",
+  "status": "source_analysis_only_no_native_or_BVP_or_field_audit_executed",
+  "source_hashes": {
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261126/continue_original_actual_dn_chord.py": "7a1ce40d5141c08f4d76b2bc201f3113b04d02f12f60c06809a9053ba03321cc",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/continue_original_actual_dn_full_jacobian_qr.py": "e0d26ca8c9a169dcc3ade72f638bdd9eb1c5785f85db8c4bae7a6e8622faa55e",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_n4_tail/native_extended/prepare_recovered_native.py": "08f6f0de7e1737a41864d9d420f48255a523c8aebea36dfa75de1a45940bc99b",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_n4_tail/native_extended/native_batch_factory.mjs": "4bf754298349103c1e5a4fe3c6330cb183bf61b9a306bbef2148eb531ef15c53",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_n4_tail/native_extended/native_batch_adapter.mjs": "9931feea9bc905cdc700c4f5078a6ad2af0a215fa5bc2fd1c84212662cbd2718",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_n4_tail/native_extended/parallel_native_batch.py": "9177a8499517695deebf00907c64bdc08adc5e5fd2229c8987a2a7ac8ef6bb42",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_n4_tail/native_extended/frozen_flow_production.cpp": "e5a7d3b0a1021aae54fabcd3c5baae0558cab4246b4a10cfdeb31b6d275a8ddf",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/parallel_native_write_budget.py": "f3e69c5f8b6bc0e361dbc0415261ce3f7396eb51361e8ca5f1e49a73b70c34d6",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/install_bounded_chord_tail.py": "8f9bc468e89bc0523d14e45601e131c723931955d4642781fdaeca4b267fd3a9",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/nonlinear_tail/m3_sparse_shooting_deliverable/sparse_shooting_linear.py": "a52567b2bfaded2fa9271a08f3cd969dc0291261f22cf2847c83234d93462fa5",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/portable_prefix_continue.py": "6dafa9551d5ae4a4f4d59e1b2d4c177efdc6b823e0a7ade826974e4ecdc5c9ea",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/chord-source/scripts/950f-tail-stage-core.mjs": "0b61c0adb03643fcc62fb5b79111197e34a4a533c741e043eca42be4b2c92c32",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/chord-source/scripts/950f-tail-stage-split.mjs": "e93b9e946e8b9b5916bfefc8bc64b44094eb5c62a6eff1eab73f2381d6c2d55a",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/chord-source/scripts/950f-tail-stage-port-v3.mjs": "4e5f7f4cd31c81b633c826a24b208bc8a0aa2b791132c73238a5a61cf0e2a398",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/chord-source/scripts/950f-tail-client-v3.py": "d25e1b388ae1ab1bb46d720ebe250fd4be5a0653f4dca64619dcdc79a5240e1b",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/chord-source/scripts/950f-tail-subdivision.mjs": "e44317579d483147aa7fe73b086aba059695aa0f675b831c178902a2c0cb62e6",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/chord-source/scripts/periodic-quadrature/f6tail_fast_split_flux_engine.mjs": "f2322f2467e7e4f6d921276514b96be06e27ebdcc46ef273092a3db30f305654",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/chord-source/scripts/periodic-quadrature/general_root_tail_momentum.mjs": "c393638eff2e681b046d78b31799b301e4382c2927e1f1eb8f53828ef675623a",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/chord-source/repro/source-root/topics/large-amplitude-twist-flex/scripts/f6tail_momentum_physical_jets.mjs": "2b96df25211c5d6ebfc7faf689ea7035704bf0bf7c1ea3aa50b1c137fbe39ea8"
+  },
+  "conditional_scope": {
+    "M40_is_a_future_full_tail_configuration_not_an_observed_lambda_one_field": true,
+    "original_stage_count": 1152,
+    "original_quad_rule": "N > 4*M*spacing; original baseline N=512 remains admissible for M=40, spacing=3",
+    "stage_count_and_grid_must_be_bound_again_by_actual_native_metadata": true
+  },
+  "exact_dimension_arithmetic": {
+    "M": 40,
+    "stage_count": 1152,
+    "K": 80,
+    "unknowns": 92240,
+    "complete_stage_J_elements": 7372800,
+    "stage_J_binary64_bytes": 58982400,
+    "complete_COO_entry_count_before_zero_elimination": 7465080,
+    "typed_COO_data_plus_int32_indices_bytes": 119441280,
+    "maximum_CSC_bytes_with_int32_indices": 89949924,
+    "full_native_J_output_bytes": 61295704,
+    "tangent_rhs_columns": 40,
+    "tangent_dense_binary64_bytes": 29516800,
+    "stage_J_longdouble_bytes_if_itemsize16": 117964800,
+    "tangent_dense_longdouble_bytes_if_itemsize16": 59033600
+  },
+  "findings": {
+    "same_mu_engine_cache": "one fixed DN cache keyed by actual mu; original split replacement Set preserves engine identity and replaces each only once",
+    "native_CLI_lifetime": "one stage Engine per child at a time; four original workers retain every state and Jacobian column without all-stage C++ Engine retention",
+    "python_sparse_helper": "json-loaded Js lists survive np.asarray; row/col/data Python lists survive CSC conversion and LU/residual; tangent additionally materializes n*M arrays",
+    "worker_last_response": "last retains full sol.linearizedFlowJacobians although later requests read only last.states and last.jets.height",
+    "chord_fresh_overlap": "old cachedJ and last flows can overlap a new full native-J evaluation; cached J remains required during actual chord corrections",
+    "audit_evaluator": "a pure physical-jet evaluator and its angle tables are recreated for each stage; no unbounded retained evaluator list was found",
+    "bounded_history": "one Python client response cache, one Node last response, weak graph cache; no all-outer response accumulation found"
+  },
+  "proposed_priority": [
+    "independent original sparse helper with typed preallocated COO storage in unchanged entry order; release raw JSON Js after copied and COO inputs after CSC; preserve original splu/refinement/backward-error mathematics",
+    "independent worker retains only complete states and cut height between requests after all original full-J/heightJ/audit work and original packet serialization; release current full sol at last use",
+    "per-fixed-DN WeakMap for original physical-jet evaluators keyed by unchanged actual engine; no change to samples, arithmetic or audit gates"
+  ],
+  "unchanged_existing_sources": true,
+  "new_gate_or_test_required_by_this_note": false,
+  "new_math_conclusion": false,
+  "memory_scope": "Logical live objects and exact array dimensions, not measured RSS, cgroup peak, predicted SuperLU fill or an accepted large-mode tail."
+}
