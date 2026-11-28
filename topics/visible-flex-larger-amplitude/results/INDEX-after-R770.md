@@ -178,3 +178,7 @@
 ## R810：整个真实quarter的无损Darboux边值与双环周期
 
 [完整证明](R810-full-quarter-Darboux-boundary-transfer-and-both-annular-periods.md)。目标reach使每条完整quarter法像长<1.83<π；由实际端法向二等分方向覆盖所有可能合格场，有限重叠全宽fixed-axis图无损。完整Darboux/Monge–Ampère方程、C²分布平坦与平面developing map构成等价条件，并保两端真实位置/标架/六jet、不同轴重叠和两annuli各自独立SE(3)周期。内域MA解或局部germ不冒真实世界闭合；Run68联立这些实际边值，未断言已经求解。
+
+## Run47本运行一真接受点与下一未决点
+
+[取消及原两点](../notes/2026-11-28-run47-cancellation-and-two-restoration-points.md)：run46171090151/1、PID3601在23:33:28Z被取消，次秒终止，官方job结束23:33:36Z。原140角色/32stage没有完成；本run独立几何全读接受1f0c5699的1/16步，g=.49660239、Gram=.40627342、K=12.05033。下一alpha1点25eefb17只返Phi735.0187907和Gram.4088589347，几何判定/科学exit/最后pure reread未返；不借旧33同hash，不从SHA复活坐标。
