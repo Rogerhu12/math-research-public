@@ -55,5 +55,5 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull dba8433df540f1c5929c17864e9a68d0a0b24e1c
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 68cac0e38727da4c7d4b619783f28ff995ded796
 <!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 85c56401fe87f0c3b28fd3bca6d67f28a2a5247d
-<!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 90c60d69347e8ce33d81a20e641cda78161de5e3
 <!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull ea0baa7be952d293640f6fbf2852945d9d3d76f7
+<!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 48fa40d34e95be79202a05eafaacaa6e7b41226c
