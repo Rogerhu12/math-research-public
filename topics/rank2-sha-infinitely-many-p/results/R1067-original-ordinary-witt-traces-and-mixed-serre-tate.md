@@ -1286,3 +1286,27 @@ $$ v_p(C_n)\ge s(1+v_p(k)). $$
 主单位生成元 $d$ 满足 $v_p(d^k-1)=1+v_p(k)$，原平滑 $103^2-103^n$ 及另一普通位因子 $1-\alpha^{-n}$ 均为单位。惰性 $q=p^2$ 处，若 $n\equiv1\pmod{q-1}$，(CB8) 给 $v_p(C_n)\ge h(1+v_p(k))$。若 $n\equiv p\pmod{q-1}$，共轭真特征为 $d^n/\bar d$，给 $v_p(C_n)\ge h$。其全部主单位差的共同赋值恰一，因为实方向与范数一方向分别给 $n-1$、$n+1$，其中至少一项为 $p$ 单位。全程保完整驯幂等和平滑算子。这里的阶乘归一不取代 §112 三个指定权的较精确整读者。
 
 当 $p\nmid17$ 时，三次 17 逆需付 $3v_p(17^{n-1}-1)$，这在 $\operatorname{ord}_p(17)\mid n-1$ 就可能出现。普通原驯块只覆盖 $p-1\mid n-1$，惰性只覆盖前述两个同余类。例如 $307=17^2+17+1$ 为素，在 $n=7$ 已出现原驯块未覆盖的逆分母。此例没有确定 $v_{307}(m_7)$。在覆盖的普通块中，还须保 $v_p(17^{p-1}-1)$ 及从 $C_n$ 到 $m_n$ 的 $n!$。故尚未证明对该超越叶应用代数化定理所需的算术型界或 LG 整性。
+
+## 127. 原全部普通权支付一个固定 CM–Hurwitz 乘子的分母
+
+取 $t=-x/y$、$w=-1/y=t^3u$。曲线方程给 $u=1+17t^6u^3$，故 $u\in1+t^6\mathbb Z[[t^6]]$。不变微分为
+$$\ell'(t)=1+t u'/(2u)\in1+t^6\mathbb Z[[t^6]].$$
+写 $\ell'(t)=\sum f_j t^j$。对 $6\mid k>0$ 置
+$$g_k=[z^{k-1}](-y/x)(P_E(z)),\quad B_k=(k-1)!g_k,\quad J_k=C_{k+1}B_k^3.$$
+由 $z/t(z)=\sum \widehat B_jz^j/j!$，$B_k$ 正是通用 divided Bernoulli 数 $\widehat B_k/k$ 的这一特化。Y. Ônishi, *Generalized Bernoulli–Hurwitz Numbers and the Universal Bernoulli Numbers*, 作者校订稿 2012-06-05，§2.1 及 Proposition 2.9（Clarke 定理），[作者原稿](https://math-meijo-u.heteml.net/research/pub/bho_e.pdf)。其公式给每一奇素 $p$ 处只有 $p-1\mid k$ 才可能有分母。此时唯一非整候选项为 $p^{-1-v_p(k)}$ 乘一个 $p$ 单位再乘 $f_{p-1}^{k/(p-1)}$。惰性 $p>3$ 有 $f_{p-1}=0$。普通 $p>3$ 的 Cartier 不变微分常项给 $f_{p-1}\bmod p$ 为非零 Hasse 不变量，故若 $p-1\mid k$ 则 $v_p(B_k)=-1-v_p(k)$。
+
+因此，对前节全部普通 $p>211$、$a_p\ne1$，当 $p-1\mid k$ 时
+$$ v_p(J_k)\ge (s-3)(1+v_p(k)). $$
+若 $t_p\ge2$，$J_k$ 对每个 $k$ 都 $p$ 整，且在该同余内至少有 $1+v_p(k)$ 位。惰性好素处无须坏假设。固定有理函数 $M$ 的 $t$ 展开可在一个固定整数 $d$ 缩放后满足 $M(t=dv)\in1+v\mathbb Z[[v]]$。具体只须将有理式写为 $t$ 和上述整 $u$ 的式，提出首个 $t$ 次幂、吸收分母常数。因 $dD_z=\ell'(dv)^{-1}\partial_v$ 为整导子，$d^n C_n\in\mathbb Z$ 对所有 $n$ 成立。有限素的 $B_k^3$ 分母在 $k\le N$ 的最大对数成本为 $O(\log N)$，在 2 同用 Proposition 2.9（$f_1=f_3=0$）。若原主目标失败，则仅有限个 $p$ 可有 $t_p=0$。剩余例外普通素满足 $4p=1+3b^2$。$p\le N+1$ 至多 $O(\sqrt N)$ 个，每个的统一分母指数至多 $3(1+\log N/\log p)$。所以
+$$ \log\operatorname{lcm}_{6\mid k\le N}\operatorname{den}(d^{k+1}J_k)=O(\sqrt N\log N). $$
+
+### 127.1 两个归一化的准确增长
+
+$(-y/x)(P_E(z))=-\tfrac12\partial_z\log x(P_E(z))$。其简单极在 $\delta^{-1}\Lambda$，在 $\Lambda$ 上留数为 $1$，另两平移格上为 $-1/2$。由绝对收敛的极和（或对椭圆函数作足够次导数以消去正则项），对 $k\ge3$ 有
+$$ g_k=(\delta^k-3)G_k(\Lambda)/2,\qquad G_k(\Lambda)=\sum_{\lambda\in\Lambda\setminus\{0\}}\lambda^{-k}. $$
+$k=6r$ 时六个最短周期的相位相同，其余格点距原点至少为严格较大的第二半径；将绝对收敛的四次尾作为常数即得 $|g_k|=(3+o(1))(|\delta|/|\varpi|)^k$。原 $A$ 的 $1\bmod6$ 投影 $A_1=\tfrac16\sum_{u\in\mu_6}u^{-1}A(uz)$ 的导数在 $T_t$ 的留数为 $\tfrac16\sum u^{-1}I_{ut}=-\omega\varepsilon(t)\ne0$。故该芽收敛半径 $0<R_1<\infty$，且 $\limsup_{6\mid k}|m_{k+1}|^{1/(k+1)}=1/R_1$。Stirling 公式给
+$$
+\limsup_{6\mid k}\frac{|m_{k+1}B_k^3|^{1/(k+1)}}{k^3}=\frac{(|\delta|/|\varpi|)^3}{e^3R_1},\qquad
+\limsup_{6\mid k}\frac{|J_k|^{1/(k+1)}}{k^4}=\frac{(|\delta|/|\varpi|)^3}{e^4R_1}.
+$$
+故这些算术归一分别有精确 Gevrey 阶 3、4，复收敛半径为零。将 $B_k$ 换回指数增长的 $g_k$ 要除以 $(k-1)!$，三次乘子需除 $((k-1)!)^3$。前述 $v_p(J_k)$ 下界不提供这一阶乘补偿，例如 $k=(p-1)(1+pj)$ 下所获保证为常数而阶乘赋值随 $j$ 无界。这些分母与增长结论没有证明固定 $E$ 的无穷多个通常全 $\Sha[p^\infty]$ 有限。

@@ -134,3 +134,11 @@ remaining determinant degree448，证明的全局界1837，实际已见最大左
 ### 2026-11-28 22:15:13 UTC实际跟踪
 
 arithmetic_ultra实际读取job，步骤1–3 success、4 in_progress、8 pending，结论仍空。可见前缀仍2101845B/SHA256 `44bed570a70c56bc720eb10eaa5ae72e5254cabd27cd7b6984701a69a90dd6a8`，23 RESULT，最后∞82/306，0新字节；四交点/九pairs/终门未回。没有重启或改写该运行。
+
+## 2026-11-28 22:54–22:58 UTC：真实终态及完整日志复核
+
+arithmetic_ultra与根分别实际取得run46147595142/job141050876340终态failure。第4步失败，其余设置/清理完成。完整日志4002600B，SHA256 `1d7917ec094ddee32877ec77b830f02374809da0ad60a69b912d1ece9677f4c3`；根逐相邻核35组RESULT/SHA256全部一致，14种frame，未按标签去重。按运行顺序的35个摘要加LF为2275B/SHA256 `f55e4882a952280325df5dcc8f72729f821d2ef9f9c906bdcdea9d037cb93202`；首23条列表1495B/`c2b796837286e2d1e43423818ad67d50a5ccde45ea7bc6d9a9416d3a3dfb6fc6`，与早先前缀相同，其余12条为完整native-row回执。只保存这些可重取回执的索引和摘要，不入库日志/矩阵。
+
+22:53:21.9921522Z host明确pipeline incomplete、无mathematical PASS；21000s外层timeout发signal15，22:53:22.5745296Z进程exit124。不是OOM或已定位的数学异常。四个原T/v paired fraction graph在18:32:42、18:42:49、18:53:33、19:03:23先后返回，九条scalar支持也返回。20:01:14实际进入endpoint0的两图degree13；operators43–46完整两图矩阵各核2963304个素域系数。最后20:09:16.1931596Z finite operator47核5210568系数，输出摘要 `24185704a746ccb3f2690deceb770f9562a1e68c5a48c4c9c6ddf2871c5f24e4`。
+
+`original_short_graph_global.py`的原调用顺序表明operator47是MW的构造；前面的实际单右端digits和wMD≡N模q全坐标核已通过，否则不能到此。其后单位回核、306行zMD≡MN_i、全窗口/核/秩返回尚无里程碑，因此不从最后一行推断具体卡在哪一行或各段耗时。未返回A0完整G13、任一endpoint postideal、18×9、九对或production PASS。该版不原样重跑；v20在独立进程执行针对整次数块的改写，22:54实际仍step4、log BlobNotFound，亦未声明其G14 PASS。

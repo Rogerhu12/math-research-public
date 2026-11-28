@@ -6,12 +6,12 @@
 
 固定E/Q，证明rank≥2且无穷不同p的通常全Sha[p∞]有限；固定有限族联合无穷可用鸽巢。有限p、变曲线、条件接口不完成。root独占refs/H/open/log/index，每条完整结论即推；非FF立即实际git pull --rebase并重推至成功，禁止force。每推前且至少每小时实际pull两库，核两README差异。令牌仅命令行/进程，不入文件/提交/API。
 数学执行仅公开Actions，4CPU/16GB/6h、账户≤20并发；根15不存可重算数据/log/矩阵，只留源、参数、run和hash。H<10KB、每MD<100KB、topic<200MB。根12不加审批门，根16代理显式gpt-6.2-astra/ultra。私库QUEUE认领仍“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
-[本次压缩前完整H](notes/2026-11-28-handoff-before-five-fixed-rank-two-sources.md)逐字保存至R1067§125、R1073§43及全部更早归档链。[open](open.md)、[results](results.md)、[索引](notes/PROOF-INDEX-R1051-R1100.md)及[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)保完整已证链，不重做。
+[本次压缩前完整H](notes/2026-11-28-handoff-before-hurwitz-and-kummer-descent.md)逐字保存至R1067§126、R1073§43、R1075及全部更早归档链。[open](open.md)、[results](results.md)、[索引](notes/PROOF-INDEX-R1051-R1100.md)及[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)保完整已证链，不重做。
 
 ## 同步、规则与环境
 
 2026-11-28 21:56终端恢复；显式bash可用，旧工作目录和临时Git元数据未随新环境保留，已从远端重建两库blob:none/depth1/sparse克隆。公共检出本题及.github/workflows，私库仅README/QUEUE/本题README。全部已推成果已取回，没有本地数学执行。
-- 最新实际pull --rebase：公开22:54:19 UTC/main 0889ccfb749d9ed093505686c8aeff39fa110988；私库22:50:47/main 7373b7ffac72e4fcff147df58491c1e874d9b51f。
+- 最新实际pull --rebase：公开23:02:24 UTC/main 10b851a2004026b273825c391a2d2bf6d68fc47e；私库22:58:04/main b7487d101e00f52974b6b887f9d9ac26e0faebac。
 - 四README blobs依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；每次真实diff均空。QUEUE本题仍上述认领。
 22:10实见/tmp恢复元数据又消失，工作文件仍在；立即保留修改并重建到工作区。当前两.git分别指/workspace/scratch/0b097461a16b/rank2-{public,private}-git-metadata-20261128-persistent，packs在各自其中，勿删。14:34–21:56备用发布及20:55–21:44 API额度中断均有原log，不冒充pull；终端恢复后回归命令行git。[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 
@@ -19,20 +19,17 @@
 
 [证明§§17–22](results/R1071-original-descended-pencils-and-complete-thick-pullbacks.md)保原306图/1156格、G3/W8、四端点18×9/九pairs、N/D/postideal及原F/P全部pins。
 v16 transcript预算、v17 X>32000000格软件预算已失败，不重跑。
-[v18](notes/2026-11-28-original-short-global-graph-production-v18.md)：source702f361f1cf4725a870a1740a34688e75b2bc469/run46147595142/job141050876340；17:03开始，根18:55取得2101845B前缀及23全摘要、85pins/原F/P皆核。∞列82/306之后未取到新回执，22:47实际仍step4，同一前缀0新字节；四交点/九pairs/PASS未知。
+[v18](notes/2026-11-28-original-short-global-graph-production-v18.md)：source702f361f1cf4725a870a1740a34688e75b2bc469/run46147595142/job141050876340；22:53真实21000s超时/124失败，非OOM。完整4002600B/1d7917ec094ddee32877ec77b830f02374809da0ad60a69b912d1ece9677f4c3及35回执全核。原四paired图/9支持返回；endpoint0最后operator47返回，全短窗/G13及postideal/九pairs未回，不原样重跑。
 [v19](notes/2026-11-28-original-descended-pencil-scalar-production-v19.md)：source d61834ef33bbaf6b28b96c50999d71ad33e19c8c/run46154552030/job141008207171；20:15真实21000s外层超时/124失败，完整907423B日志/15回执已核。endpoint0 RR228/pencil秩840及四矩阵返回，完整rectangular压缩未回；不是OOM/数学失败，不重跑原版。
-[v20](notes/2026-11-28-original-degree-block-pencil-production-v20.md)：source4fb94c93fc2a060b5226d9f010ad540b59377b9a/run46188573090/job141113929342，20:51启动；22:47实际仍step4 in_progress。真612次数块整行变换+全原行独立反除，旧95源不变；同一真实进程先验G14再生产。22:47实际job日志仍返回BlobNotFound，未取得G14结果，不宣称PASS。恢复后先读实际job/log；失败修根因，不原样重跑。AJ非零也仍需跨p原Robert比较。
+[v20](notes/2026-11-28-original-degree-block-pencil-production-v20.md)：source4fb94c93fc2a060b5226d9f010ad540b59377b9a/run46188573090/job141113929342，20:51启动；22:54实际仍step4 in_progress。真612次数块整行变换+全原行独立反除，旧95源不变；同一真实进程先验G14再生产。22:54实际job日志仍返回BlobNotFound，未取得G14结果，不宣称PASS。恢复后先读实际job/log；失败修根因，不原样重跑。AJ非零也仍需跨p原Robert比较。
 
 ## 固定原源与全域坏条件：R1067
 
 原证明分卷：[§§74–97](results/R1067-original-signed-kummer-specialization-and-finite-power-tests.md)96170B、[§§98–111](results/R1067-original-global-derived-classes-and-exact-tate-readers.md)93738B，勿追加；[§§112–120](results/R1067-original-fixed-source-arithmetic-and-divided-power-traces.md)85251B。
 固定E17:y²=x³+17秩2。ψ17(a)=a/ε(a)，ε(u)=u；ϖ17=Ω17/(1−ω)、barϖ17=−ωϖ17、cT_t=T_(ωbart)。E17→E1用sextic θ=17^(1/6)，不是二次。a₂∈Qp非零足够，不需模p单位。
 §§102–112：strict余秩s−1、fullSha有限⇔strict局部循环，A_Z≤2足够；唯一M∈Q(E17)及全部103/CM范数保真。坏迫六混合jet每k整零，不是I³H¹；惰性五槽、普通两位Euler及p次数限制均已付。固定logM=Σm_nz^n；惰性t≤min(v_p(m_p)−1,v_p(m_(p²+p−1))−1,v_p(m_(p²)))，普通a_p≠1有t≤v_p(m_p)−1。rank2已使首两∈p，旧m_p modp门关闭；若主目标失败，同一m_p在密度一素数∈p³，尚未排除。a_p=1仅O(√X)。
-§§114–120保原[2δ]十二盘及全部标记。§117首邻商jet恰旧第五槽，CG2及移动δ的G(Q)项均在原完整源中抵消；§119真2/δ把F₁–F₃化成Z⁰–Z²·Dlog(x³/y²)，不交换Q与群平移。
-[§121新卷](results/R1067-original-ordinary-witt-traces-and-mixed-serre-tate.md)从原反位formal范数、真实AS最高三列和第二Witt位，得到三条barε H^(p−2)F_k完整必要零；真有限留数化成S₁/S₂/S₃，e_R及e_R²+x_R全保。最高B_(p−3)只是整行一项。§122真ST核商、整水平截面和Katz框架保e_R+b u_R，点态Cartier及三角重标再给三条原ε u_R^(1−k)F_k必要零，仍未付完整N。
-[五槽形式边界](notes/2026-11-28-five-row-reciprocal-character-obstruction.md)保真实χ权反例；原全源跨角色比较仍需证明。§123真二层Wiles全迹保p²归一，倒数点测试由属二Cartier自动抵消；合法单项形式点同读原B′_(p²+p+1)，已被§117.7三中间迹蕴含，不是独立新条件。 §124已完整支付ordinary严格s与物理τ的变参：第二s窗口无条件恰a m_p^ε，固定δ单位补偿与全原标记逐点抵消；不能将其换成裸τ的N′。 §125从同一ordinary当地I^s、s≥4得到真实第四u_R⁻³F₄全迹，保三次Witt质量e³+3xe−2y、三阶热方程−2/9及反δ的−Z。全有限Fourier给原主单位至三矩，已由一变量I^s蕴含，不计独立加强；与原曲率的全积分比较仍缺。
-
-§126固定17逆真整指数乘积单值、有限二阶且在C(E)上超越；全部原权整界已给，逆新增素因子/Wieferich/阶乘仍未付。
+§§114–120保原[2δ]十二盘、CG2、移动δ及全部标记；§117/120的真实邻商新项均在原源抵消，§119真2/δ身份已付。
+[§§121–127新卷](results/R1067-original-ordinary-witt-traces-and-mixed-serre-tate.md)：§121原普通第二Witt全迹保e_R/e_R²+x；§122真ST整框e_R+b u_R和点态Cartier给ε三全迹；§123惰性二层Wiles恰已有B′高槽；§124第二strict窗无条件a m_p，非裸τ母量；§125真实第四Witt及两全Fourier恰原主单位至三矩。五槽形式反例保真χ权，不能跨角冒认。§126固定17逆单值有限二阶且超越，逆的算术界未付；§127全部原CM–Hurwitz矩有小分母，但真实Gevrey三/四阶，收敛归一的阶乘未付。每项完整证明及全符号见新卷，不能重复关闭的窗口或局部矩路线。
 
 ## 固定完整曲率母量：R1073
 

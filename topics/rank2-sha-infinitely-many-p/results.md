@@ -692,3 +692,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1067 §126：固定17逆的单值有限阶超越叶与完整原权
 
 已证明：同一个原M的三次17差分逆以整指数无穷乘积在复平面单值亚纯，T(R)=O(R²)；各17进层零极不交且阶无界，故在C(E)上超越。全部原普通/惰性矩的整性与I阶界准确给出，但17逆的全部新增素因子、Wieferich位及阶乘仍须支付，未得到代数化所需算术界。 [同编号全文](results/R1067-original-ordinary-witt-traces-and-mixed-serre-tate.md)。
+
+### R1067 §127：全部原矩的CM–Hurwitz分母与准确Gevrey阶
+
+已证明：由同一原曲线的整参数及Clarke公式，CM–Hurwitz数B_k只在普通p−1整除k处有精确分母；原坏的完整矩能支付C_(k+1)B_k³。若主目标失败，其共同缩放分母对数仅O(√N logN)。但两种真实归一的复增长准确为Gevrey三/四阶，半径零；将其换回收敛归一的三重阶乘尚未获补偿，不据此套代数化。 [同编号全文](results/R1067-original-ordinary-witt-traces-and-mixed-serre-tate.md)。
