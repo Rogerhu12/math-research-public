@@ -397,3 +397,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1067 §122：真实Serre–Tate邻点与原ε三全迹
 
 已证明：原二层坏类经真实循环核商、整移动截面和保边界绝对微分，强迫三条Serre–Tate混合导数为零。Katz水平框架准确给实际e_R+b u_R；全点态Cartier恒等式及三角重标将其化成三条原ε u_R^(1−k)F_k完整必要零，第二Witt位未丢。固定倒数母量的跨字符比较仍缺。 [同编号全文](../results/R1067-original-ordinary-witt-traces-and-mixed-serre-tate.md)。
+
+### R1067 §123：真二层Wiles全配对及既有混合高槽的同读
+
+已证明：保原全部角/野权及p²整归一，真实Wiles五行化到一个混合高槽。真倒数点测试的因子由属二Cartier与全极证明恒零；合法第二层单项形式点准确读原B′_(p²+p+1)，完整ω_K相位保真。此槽已由§117.7中间三迹蕴含，未计独立加强；固定曲率比较仍缺。 [同编号全文](../results/R1067-original-ordinary-witt-traces-and-mixed-serre-tate.md)。

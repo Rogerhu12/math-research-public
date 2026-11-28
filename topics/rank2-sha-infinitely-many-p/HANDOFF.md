@@ -11,7 +11,7 @@
 ## 同步、规则与环境
 
 终端最后实际pull：公开2026-11-28 14:24:56 UTC/8c119597428802e810e867608ad7e546abbd247e；私库14:24:52/3a8366462ccc7f17d7440618378e55cc21b5fbe9。14:34后平台明确环境unavailable，只用根8允许的<100KB小文本备用通道，不伪称pull。
-- 2026-11-28 21:47:20 UTC按根规则8小文本备用通道读公开main 6e4f831cc0bcbb4c7d6899743f849fcf9abd1e5e、私库main f0a42a9a16164424b9702f8aeaf889a3f87a053d；四README blobs仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642，与已读相同，无新差异。QUEUE 94b40e5efc64ba02a69e20076a3417eab0a76f5f本题认领仍进行中。
+- 2026-11-28 21:48:45 UTC按根规则8小文本备用通道读公开main 1b8024aa5ab16063b6779bc4a790a10dae4daf49、私库main e53fccf66d03a67ef087c89dbdff303523a04396；四README blobs仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642，与已读相同，无新差异。QUEUE 94b40e5efc64ba02a69e20076a3417eab0a76f5f本题认领仍进行中。
 每次备用发布均读两main/四README/QUEUE并核所有被改blob，保最新整树及main父链；expected_sha、force=false，发布后逐字回读。20:55:21至21:34:55读GitHub用户API均额度403，21:44:51实际恢复；期间继续手证并保存待推全文，恢复后逐条发布。不是审批拒绝，未改换凭据绕过。
 原blob:none/sparse两库在/workspace/scratch/0b097461a16b；两.git及packs已SHA核验迁往/tmp/rank2-0b097461-{public,private}-git-{metadata,pack}-20261128，四目标勿删。释放57028608B，topic约47.7MB；细节见归档。没有本地数学执行。
 
@@ -31,7 +31,7 @@ v16 transcript预算、v17 X>32000000格软件预算已失败，不重跑。
 §112同一固定logM(P_E17(z))=Σm_nz^n、m₁=0；惰性t≤min(v_p(m_p)−1,v_p(m_{p²+p−1})−1,v_p(m_{p²}))，t偶。rank2已令前两∈p、第三整，旧m_p modp非零门关闭。普通a_p(E17)≠1同有t≤v_p(m_p)−1；a_p=1仅O(√X)。若主目标失败，同一个m_p在密度一素数须∈p³，尚未排除。
 §§114–116真实[2δ]十二盘、δ分布、深二联络及M^-3的x乘积；§117真邻商GM两jet，§118证首jet恰旧第五槽且CG2逐点抵消；§119真实2/δ把F₁/F₂/F₃化成Z⁰/Z/Z²·Dlog(x³/y²)，Q交换h与1−h；§120移动δ二阶双投影G(Q)在原M_A中逐点抵消。不能把同输入/补偿非零当新约束。
 [§121新卷](results/R1067-original-ordinary-witt-traces-and-mixed-serre-tate.md)从原反位formal范数、真实AS最高三列和第二Witt位，得到三条barε H^(p−2)F_k完整必要零；真有限留数化成S₁/S₂/S₃，e_R及e_R²+x_R全保。最高B_(p−3)只是整行一项。§122真ST核商、整水平截面和Katz框架保e_R+b u_R，点态Cartier及三角重标再给三条原ε u_R^(1−k)F_k必要零，仍未付完整N。
-[五槽形式边界](notes/2026-11-28-five-row-reciprocal-character-obstruction.md)保真实χ权反例；原全源跨角色比较仍需证明。
+[五槽形式边界](notes/2026-11-28-five-row-reciprocal-character-obstruction.md)保真实χ权反例；原全源跨角色比较仍需证明。§123真二层Wiles全迹保p²归一，倒数点测试由属二Cartier自动抵消；合法单项形式点同读原B′_(p²+p+1)，已被§117.7三中间迹蕴含，不是独立新条件。
 
 ## 固定完整曲率母量：R1073
 

@@ -512,3 +512,430 @@ $$
 $\bar\varepsilon\,H^{p-2}F_k$行使用不同的正式方向；两者都保实际$e_R$。
 (CL12)没有把真实Igusa参数替成物理$\tau=1/\sqrt{x}$，也没有付出
 R1073固定倒数权的完整跨字符比较；后者继续是未完成的主桥。
+
+## 123. 真二层Wiles全配对、倒数测试的抵消与原混合高槽
+
+**已证明。** 本节给真实二层局部符号的完整比较和一条测试路线的排除。对全部好惰性$p>211$，原通常全$\Sha$坏条件强迫
+$$
+ [s^{p^3+p^2-2}]D\log M_\theta(P(s))=0\pmod p,
+ \qquad\text{等价地}\quad B'_{p^2+p+1}=0.            \tag{CM1}
+$$
+这里$s$是原严格Lubin–Tate参数，$M_\theta$是同一个原Robert单位，
+$B'$沿§109的$-T$相位。本节从真实第二层局部符号证明(CM1)，保全部野和、
+角权、外嵌入与除$p^2$的精度。(CM1)亦已由§117.7的三条中间完整迹蕴含；下文不是将它登记为独立加强。同时证明：属二倒数点$Q(P)-R_-$这个
+看似自然的测试在原五槽下实际自动为零，不能用它强迫固定全标记曲率数。
+
+### 123.1 原两层点、完整六行及真实局部符号
+
+置$q=p^2$、$b=q-1$、$\pi=-p$、$\Phi=\mathbb Q_{p^2}$、
+$k=\mathbb F_q$、$\Delta=\mu_b$。沿原$\theta^6=17$运输$M$到$E_1$，
+记$M_\theta$；$\theta\in\Phi$，原(BT6)给严格范数恒等式
+$[\pi]_*M_\theta=M_\theta$。实际相容点取$Q_j=(-1)^jP_j$，
+因此$Q_2$就是原(BU3)的阶$p^2$点。严格参数及微分满足
+$$
+ [\pi]s=\pi s+s^q,\qquad \omega=\ell'(s)\,ds,\qquad
+ \ell'(s)\equiv1\pmod p.
+$$
+写$s_j=s(Q_j)$、$v=s_2^b$。由$s_1=s_2(v-p)$及$s_1^b=p$，
+$$
+ L=\Phi(s_2)^\Delta=\Phi(v),\qquad
+ F(v)=v(v-p)^b-p=0.                                 \tag{CM2}
+$$
+$F$为$q$次Eisenstein多项式，$G=\operatorname{Gal}(L/\Phi)\simeq k^+$。
+$z\in k$用$u=1+p[z]$提升，$[z]$为Teich提升或零。
+原$\mathfrak f=34\delta$层只添次数素于$p$的未分歧扩张；
+其剩余群阶仅含$2,3$，故已知Kummer零限制后可用范数除单位退回$\Phi(s_2)$。
+
+通常全$\Sha$坏时，取(BU2)–(BU3)的$k=1$，先除原完整可逆Euler
+因子$103^2-103[g_{103}]$及$\varepsilon(p)^2(1+\omega_K)/6$。
+对$w=\zeta u$，原两个一次行、三个二次行及常数行的$k$张成空间，
+准确对应原单位$M_\theta([w]Q_2)$的权
+$$
+ \zeta^{-1}\cdot1,\quad
+ \zeta^{-1}z,\quad\zeta^{-1}z^p,\quad
+ \zeta^{-1}z^2,\quad\zeta^{-1}z^{p+1},\quad
+ \zeta^{-1}z^{2p}.
+$$
+这是原圆/反圆坐标的模$p$线性部由$z,z^p$张成、且$2$可逆的直接结果。
+把外$\mathcal O$通过非平凡嵌入$\sigma$与LT Tate模配对后，
+$\zeta^{-1}$成为$\zeta^{-p}$，五个非恒指数仍是
+$$
+ \mathcal L=\{1,p,2,p+1,2p\}.
+$$
+可用实际整权$\zeta^{-p}[z]^l/\bar u$提升：最终在$E[p^2]$中乘$p$
+再读取$E[p]$，所以提升差不改变最后的模$p$符号；完整$\bar u$不得先丢。
+
+在$C_1:v_C^2=\lambda^6+1$的原$\infty_-$支取
+$\lambda=\sqrt{x}\sim s^{-1}$，
+$Q(P)=(1/x,y/\lambda^3)$、$R_-=(0,-1)$。
+真实形式点$B(P)=Q(P)-R_-$在$s=0$有二阶零。
+记
+$$
+ h(s)=-\log_E B(P(s))=I_1(\ell(s)),\qquad
+ a(s)=D\log M_\theta(P(s))=\sum_{n\ge0}a_n s^n.
+$$
+$D$以真实$\omega$为单位，故$a(s)\in\mathcal O[[s]]$。
+对每个$\zeta u$，Coleman输入仍是同一严格范数系
+$M_\theta\circ[\zeta u]$，其不变导数乘$\zeta u$。
+
+使用Wiles, *Higher explicit reciprocity laws*,
+Ann. of Math. **107** (1978), 235–254,
+[期刊出处](https://annals.math.princeton.edu/1978/170-2/p04)；
+所用规范可直接见Venjakob,
+*Explicit reciprocity laws in Iwasawa theory* (2024),
+[Theorem 4, p.10](https://www.mathi.uni-heidelberg.de/~venjakob/papervenjakob/explizitreciprocityLaw.pdf)。
+对于真实范数相容Coleman单位$g$及$\xi\in F(s_2\mathcal O)$，
+符号的$s_2$坐标是
+$\pi^{-2}\operatorname{Tr}(\log_F\xi\,D\log g(s_2))$。
+此处$B(s_2)\in F(s_2^2\mathcal O)$，满足所需条件；
+所有外$\mathcal O$权按双线性逐项作用。
+
+令$r=q-p$，$e_i$抽取$s$指数模$b$等于$i$的全$\Delta$分量，定义
+$$
+ A(V)=\sum_{j\ge0}a_{p-1+jb}V^j,\quad
+ H(V)=s^{-r}e_rh(s),\quad
+ r_u(V)=\frac{[u]s}{s},\quad V=s^b.
+$$
+$r_u\in\mathcal O[[V]]$，$v_u=v\,r_u(v)^b$。先取原全部$\zeta$和，
+再取$\Phi(s_2)/L$的真实$\Delta$迹，得到五个完整Wiles坐标
+$$
+ \boxed{\quad
+ -\frac{b^2}{\pi^2}\operatorname{Tr}_{L/\Phi}
+       \big(vH(v)S_l(v)\big),\qquad
+ S_l(V)=\sum_{z\in k}[z]^l\frac{u}{\bar u}
+          r_u(V)^{p-1}A(Vr_u(V)^b),
+ \quad l\in\mathcal L .
+ \quad}                                             \tag{CM3}
+$$
+$\zeta^{-p}$与链式导数中的$\zeta$恰抽$p-1$格；
+$h$必须取$r=q-p$角，两角和为$b$，给出$v$。
+两个$b$分别来自原完整角和及真实$\Delta$迹。
+通常全$\Sha$坏时，(CM3)模$p$均为零。
+
+### 123.2 真积分差、不同及全迹的$p^2$归一
+
+置
+$$
+ J(s)=h(s)-\pi^{-1}h([\pi]s),\qquad J_r(V)=s^{-r}e_rJ(s).
+$$
+$B([\pi]s)$与$[\pi]B(s)$模$p$为同一个实际$q$次Frobenius；
+其真群差的参数在$p s^2\mathcal O[[s]]$，群对数除$\pi$仍整。
+故$J_r\in\mathcal O[[V]]$，不需要选择任意Coleman修正。
+
+设
+$$
+ X=(v-p)^{1-p}A(v),\qquad
+ Y_j=\frac{(e_rh)(s_j)}{s_1^r},\qquad
+ \alpha_z=[z]^l u/\bar u.
+$$
+由$s_1=s_2(v-p)$，
+$$
+ Y_2=\pi^{-1}Y_1+(v-p)^{-r}J_r(v),\qquad
+ vH(v)S_l(v)=pY_2\sum_z\alpha_z\gamma_zX.             \tag{CM4}
+$$
+$Y_1\in\mathcal O$：$B(s_1)$的赋值$2/b$超过LT对数保赋值界$1/b$；
+抽$r$角再除$s_1^r$所得属于$\Phi$且赋值严格大于$-1$。
+又
+$$
+ F'(v)=(v-p)^{b-1}(qv-p),
+$$
+所以$L/\Phi$的不同指数为$2q-2$。
+由$v_L(X)\ge1-p$，得$\operatorname{Tr}X\in p\mathcal O$。
+另一方面，把$(1+p[z])/(1+p[z]^p)$展开至$p^2$，
+每个出现的Teich幂次都严格在$0$和$b$之间，因此
+$\sum_z\alpha_z\in p^3\mathcal O$。
+故(CM4)的$\pi^{-1}Y_1$整项在原模$p$符号中消失，剩下准确是
+$$
+ -\frac{b^2}{p^2}\operatorname{Tr}_{L/\Phi}
+               \big(vJ_r(v)S_l(v)\big).             \tag{CM5}
+$$
+
+写$T_n=\operatorname{Tr}(v^n)$。由(CM2)的倒数多项式，
+$$
+ \sum_{n\ge1}\frac{T_n}{n}t^n
+ =-b\log(1-pt)+
+   \sum_{k\ge1}\frac{p^kt^{qk}}{k(1-pt)^{bk}}.       \tag{CM6}
+$$
+右边第二项在$n=qk+j$的贡献为
+$n\,p^{k+j}\binom{bk+j-1}{j}/k$。
+模$p^3$只有
+$$
+ T_1=bp,\qquad T_2=bp^2,\qquad
+ T_{q+1}\equiv b(q+1)p^2
+$$
+可能非零；$T_q=bp^q+qp$已在$p^3$，$k\ge3$的估值也至少三。
+对$P(V)=J_rS_l$，其常数在$p^2\mathcal O$：
+$r_u(0)=u$，$\sum[z]^lu^p/\bar u$模$p^2$的每项仍是非零小幂次的Teich和。
+下一段证明$P_1\equiv0\bmod p$。所以(CM5)精确约化为
+$$
+ \boxed{\quad -b^3(q+1)[V^q](J_r(V)S_l(V)) .\quad}    \tag{CM7}
+$$
+这里$p^2$分母是在真实全迹后才处理的。
+
+模$p$写真实LT群律为$\mathcal F$，则
+$$
+ r_z(V)=\frac{\mathcal F(s,-z s^q)}s.
+$$
+每个非线性项$s^at^d$满足$a+d=1+bk$、$k\ge1$；
+代入后是常数乘$z^dV^{d+k}$，线性部分为$1-zV$。
+因此$r_z$的任意整数幂，以及
+$r_z^{p-1}A(Vr_z^b)$的$V^j$系数，都是$z$次数至多$j$的多项式。
+完整$\mathbb F_q$幂和逐格给
+$$
+ \operatorname{ord}_V S_l\ge b-l.                   \tag{CM8}
+$$
+特别$P_1\equiv0$，且(CM7)只读取$J_r$的$0$至$l+1$格。
+
+### 123.3 真$p^2$除法误差及全部$p$根的消除
+
+记$\tau=1/\lambda$、$c=c_p\ne0$。在特殊纤维，
+$$
+ dJ=(\tau-\tau^q)\,ds,\qquad
+ dG(P)=c\,ds,\qquad dG(Q)=-c\tau\,ds.
+$$
+完美系数形式域中的微分核给
+$$
+ \bar J=-\frac{G(Q)+\tau^qG(P)}c+K(s)^p,             \tag{CM9}
+$$
+且$K$在原盘正则。这一根并非自由修正，甚至可以用同一真实除法式定全：
+在$W_2$写
+$$
+ x([\pi]P)=x^q+pU_p(x)\pmod {p^2}.
+$$
+在$\pi_1$的étale部分，真$\Phi_C$由
+$\Phi_C(\lambda)^2=x([\pi]P)$、$\Phi_C(\lambda)\equiv\lambda^q$唯一给出。
+比较$Q\Phi_C$与$[\pi]Q$的横坐标及共同约化纵坐标，得到
+$$
+ \bar J=\frac{x^{-2q}U_p(x)+U_p(1/x)}
+                  {2(y/\lambda^3)^q},\qquad
+ U_p'(x)=-(1+x^3)^{(q-1)/2}.                        \tag{CM10}
+$$
+完整$U_p$由原$p$除法多项式模$p^2$决定，也由固定真倍点函数
+$$
+ d_2(x)=\frac{x(x^3-8)}{4(x^3+1)}
+$$
+的唯一方程决定：
+$$
+ U_p(d_2(x))-d_2'(x^q)U_p(x)
+    =\frac{d_2(x^q)-d_2(x)^q}{p}\pmod p.            \tag{CM11}
+$$
+右边是真特征零有理式之整商。
+若齐次解为$V(x)$，则$V(x)/(2y^q)$在$[2]$拉回下变为两倍；
+若非恒，映射次数左边为四倍、右边不变，矛盾；常数解也只能零。
+因此(CM11)确实唯一确定包括所有$p$幂项在内的$U_p$。
+此外
+$$
+ M_p(P)^p=\frac{G(P)}c+\frac{U_p(x)}{2y^q},\qquad
+ K=M_p(Q)+\lambda^{-p}M_p(P),                       \tag{CM12}
+$$
+右边第一式导数为零，故在完美基函数域中有唯一$p$根。
+
+现在定义保实际微分的
+$$
+ \beta_l=s^{p-1}S_l(s^b)\,ds
+  =\frac1b\sum_{\zeta,z}\zeta^{-p}z^l
+        [\zeta(1+p[z])]^*(d\log M_\theta).           \tag{CM13}
+$$
+Cartier固定每条真实对数微分，对外权取$p$根。令$l'=pl\bmod b$，
+仍属于$\mathcal L$，$D_0(V)=\sum a_{jb}V^j$，则
+$$
+ C\beta_l=\widetilde S_{l'}(s^b)\,ds,\qquad
+ \widetilde S_{l'}(V)=\sum_z z^{l'}D_0(Vr_z^b),\qquad
+ \operatorname{ord}_V\widetilde S_{l'}\ge b-l'.       \tag{CM14}
+$$
+$e_rK^p/s^r=(e_{p-1}K/s^{p-1})^p$；
+由(CM8)，$q$格只可能碰到其中$V^{jp}$、$j=0,1,2$。
+但
+$$
+ [V^{q-jp}]S_l=
+       \big([V^{p-j}]\widetilde S_{l'}\big)^p=0,
+ \qquad j=0,1,2,                                   \tag{CM15}
+$$
+因为
+$p-1+b(q-jp)=p(1+b(p-j))-1$。
+这是含$ds$的完整Cartier系数公式，不能少掉加一。
+故(CM9)的整个$p$根在真实归一后的符号中消失。
+
+再写$G(P)=cs+H_0^p$，$H_0$仅有简单极。
+$\tau^qG(P)=cs\tau^q+(\tau^pH_0)^p$；
+后者为正则根的$p$幂，已被(CM15)杀掉。
+前者只含$s^{1+qk}$，其$r$角要求
+$k\equiv r-1\bmod b$，最小$k=q-p-1$。
+首指数$1+q(q-p-1)$严格超过$r+b(l+1)$，所以补偿项也全消。
+(CM7)对倒数测试成为
+$$
+ \frac{b^3(q+1)}c[V^q]
+       \left(\frac{e_rG(Q)}{s^r}S_l(V)\right)
+ =\frac{b^3(q+1)}c
+       \operatorname{Res}_O s^{-q^2}G(Q(P(s)))\beta_l. \tag{CM16}
+$$
+$r+p-1=b$、$q^2=b(q+1)+1$验证了留数指数及$ds$的加一。
+
+### 123.4 全五行仅可能保留一个混合槽
+
+写$A_k=a_{p-1+kb}$、$Y_i=[s^{r+ib}]G(Q(P(s)))$。
+由于特殊纤维不变微分为$ds$，真实群律的两个偏导均为一，
+故$\mathcal F-s-t\in k[[s^p,t^p]]$。
+置$T=zV$，把$r_z$重排为
+$$
+ R(T,V)=1-T+\sum_{a\ge1}V^aH_a(T^p).
+$$
+每个有限截断都是多项式，而且
+$Vr_z^b\equiv V/r_z\bmod V^{q+1}$。
+(CM16)中$A_kY_i$的系数恰为
+$$
+ -[T^{b-l}V^{l+1-i-k}]R^{p-1-k},\qquad i+k\le l+1. \tag{CM17}
+$$
+负号来自全$\mathbb F_q$幂和；总次数界排除了$2b-l$等更高的$z$指数。
+
+写$l=tp+e$、$k=k_1p+k_0$、$0\le k_0<p$，将
+$R^{p-1-k}=R^{p-1-k_0}(R^p)^{-k_1}$。
+若第一因子取了$j$个非线性项，其余所有$T$指数都被$p$整除；
+只有$(1-T)^{p-1-k_0-j}$能提供目标$b-l$的个位$p-1-e$。
+因此$k_0+j\le e$。连同$i+k\le l+1$，五种$l$仅允许
+$$
+ k\in\{0,1,2,p,2p,p+1\}.                            \tag{CM18}
+$$
+
+这里必须使用原字符相位，而非重命名$B'$：
+原$I=-\omega_K\varepsilon-\bar\omega_K\bar\varepsilon$，
+§109的$\nu$以$-T$记标，故
+$d\log M_\theta=\omega_K\nu+\bar\omega_K C\nu$。
+指数$p-1+kb$只留下$\bar\omega_K C\nu$分量，完整Cartier给
+$$
+ A_k^p=\omega_K B'_{1+pk},\qquad
+ B'_{1+qj}=(B'_j)^q.                               \tag{CM19}
+$$
+原rank条件使$A_0,A_p$恒零；通常全$\Sha$坏时，
+既有五槽使$A_1,A_2,A_{2p}$也零。
+仅$l=p+1$、$k=p+1$可能剩下。
+此时$k_0=e=1$迫$j=0$，第二因子的$V$次数被$p$整除，
+剩余$V^{1-i}$只能是$i=1$。其系数为
+$$
+ -[T^{q-p-2}](1-T)^{-2}=-(q-p-1)=1\pmod p.
+$$
+所以倒数测试仅可能给
+$$
+ A_{p+1}[s^{2q-p-1}]G(Q)=0,\qquad
+ [s^{2q-p-1}]G(Q)=c[s^{2q-p-2}]\tau.                \tag{CM20}
+$$
+
+### 123.5 倒数测试的无标记因子确实恒零
+
+这不是待假设的非零因子。真$\mu_6$作用
+$(\lambda,v_C)\mapsto(u^{-1}\lambda,u^{-3}v_C)$固定两个无穷支。
+$\omega_1$、$\tau\omega_1=-\omega_2$的权分别为$u,u^2$。
+第二椭圆商超奇异，所以$C(\tau\omega_1)=0$。
+令$g=G(P)/c=s+H_0^p$。
+$g\tau\omega_1$只可能在两个无穷支有至多$p-1$阶极。
+每支的留数必须有平凡角色，而该微分权为$u^3$，
+故两处留数均零。Cartier后不剩任何极；
+所得全纯微分的权仍为$u^{3/p}=u^3$，不同于全纯基
+$\omega_1,\omega_2$的两个权，因此
+$$
+ C(g\tau\omega_1)=0.
+$$
+在原严格盘中
+$$
+ C(s\tau\,ds)=C(g\tau\omega_1)-H_0C(\tau\omega_1)=0,
+ \quad\Longrightarrow\quad
+ [s^{pk-2}]\tau=0\quad(k\ge1).                       \tag{CM21}
+$$
+(CM20)的因子确实恒零，原五个倒数点测试在既有五槽下全自动。
+
+同时可核对物理不变参数的整组合：若$\tau(z)=\sum d_nz^n$，
+则
+$$
+ \ell(s)=s+a_\pi s^q+O(s^{2q-1}),\qquad
+ a_\pi=(\pi-\pi^q)^{-1},
+$$
+所以
+$$
+ [s^{2q-p-2}]\tau
+ =d_{2q-p-2}+(q-p-1)a_\pi d_{q-p-1}\equiv0\pmod p.
+$$
+这里两项只能在整组合后约化，不能删去$a_\pi$一项。
+
+### 123.6 改用合法单项形式点，直接读出混合高槽
+
+原(BU)零可与任何真正LT形式点取同一个局部符号。
+取第二层严格LT参数为$s_2^m$的实际点$B_{\rm new}$，其中
+$$
+ m=r+b=2q-p-1.
+$$
+它在$F(s_2\mathcal O)$，Wiles公式适用；在第一层的深度$m/b$
+也满足前述$Y_1$整性条件。令
+$$
+ h_{\rm new}(s)=-\ell(s^m),\qquad
+ J_{\rm new}(s)=h_{\rm new}(s)-\pi^{-1}h_{\rm new}(\pi s+s^q).
+$$
+$s\mapsto s^m$仍与$q$次Frobenius相容，真形式群差的对数除$\pi$整。
+在$e_r$的整窗口$i\le l+1\le2p+1$内，准确有
+$$
+ J_{\rm new}(s)\equiv-s^m\pmod p,\qquad
+ J_{{\rm new},r}(V)\equiv-V.                        \tag{CM22}
+$$
+证明是直接的整精度估计：$\ell(s^m)=s^m+O(s^{mq})$，
+$mq$超过全窗；另一项首部分
+$\pi^{-1}(\pi s+s^q)^m$在$s^{m+kb}$的系数为
+$\binom mk\pi^{m-k-1}$，所有可见$k\le2p$均有正赋值。
+更高对数项也超过全窗。
+
+对这一不同测试直接使用(CM7)，不套用倒数点的$G(Q)$公式。
+(CM17)–(CM19)的五行化简原封保留；
+唯一混合行$l=p+1$给
+$$
+ [V^q]J_{{\rm new},r}S_{p+1}=-A_{p+1}.
+$$
+其系数为单位，故原通常全$\Sha$坏确实迫$A_{p+1}=0$。
+由$p-1+(p+1)(q-1)=p^3+p^2-2$及(CM19)，得到(CM1)。
+
+此完整高槽是原二变量混合行的真实局部读者，不能以任意形式权替换。它与§117.7的既有中间迹同读，不是新增独立必要条件。
+本节没有证明它对无穷$p$非零，也没有把它与R1073的完整固定张量母量等同；
+这些仍须继续证明。倒数点测试的自动抵消已排除，不原样重做。
+
+### 123.7 与§117.7的既有三条中间迹准确同读
+
+为避免把同一消失换写后登记为独立进展，现给完整对应。
+置$k_0=q+p-1$、$N=p+(p+1)b=q(p+1)-1$。
+在原紧椭圆核(CC0)中
+$\iota(P')=(\operatorname{Fr}_pP',G(P'))$，
+$\iota^*F_2=2cL_{p-1}$。竖次数零的真Hasse读取给
+$$
+ (h_{k_0}F_2)(\iota P')
+      =2c\,h_{pk_0}^{\rm ell}L_{p-1}(P')
+      =-2cL_N(P').                                  \tag{CM23}
+$$
+第二等号是(CH5)：$pk_0$为奇数、总$\mu_6$权非平凡，且
+$\binom{N-1}{pk_0}=\binom{N-1}{p-2}\equiv1\bmod p$。
+这些函数在$\mathbb F_p$下降，故
+$$
+ (h_{k_0}F_2)^p(\iota P')=-2cL_N(\operatorname{Fr}_pP').
+$$
+取$P'=T_t^{1/p}$，则$\iota(P')=\widetilde T_t$。
+因此完整$\sum_t\varepsilon(t)h_{k_0}F_2(\widetilde T_t)$的$p$次幂，
+准确为$-2c\sum_t\bar\varepsilon(t)L_N(T_t)$。
+这里在整个真实标记和后取$p$次幂，没有逐点假设$T_t\in E(\mathbb F_q)$。
+全局留数定理以$L_N$的唯一主部$s^{-N}$，
+将后一整和与(CM1)的$A_{p+1}$识别至同一个非零常数；
+沿原$-T$记号只增加统一符号，与(CM19)的$\omega_K$相容。
+
+另一面，令$U_2$保持§117的原整数$I_t$完整平移和。
+$h_{k_0}F_2$权为$u^{-k_0-2}=u^{-1}$，因此其全和只留下原$\varepsilon$支。
+真实Artin–Hasse乘积逐项给
+$$
+ h_{k_0}U_2=
+ e_{p-1}H^{p-1}LU_2
+ +c e_{p-1}e_p JU_2
+ -c e_{2p-1}e_{p-1}H^{p-1}K^{p-1}JU_2.             \tag{CM24}
+$$
+含$L$时只可能$i=p-1,j=0$；
+不含$L$时$i=p-1,2p-1,3p-1,\ldots$，
+用$K^p=-H$、$H^p=-cJ$及$H^{p-1}J^2U_2=0$逐项得到(CM24)，没有丢高位。
+
+§117.7已分别证明在$e$处的
+$JU_2$、$H^{p-1}K^{p-1}JU_2$、$H^{p-1}LU_2$三条中间值为零；
+$e_{p-1}=-1$为单位。所以在前两条既有零之下，
+(CM1)恰同读§117.7最后一条。单项Wiles测试给的是这一既有条件的
+完整互反律解释；本节真正排除的是用倒数点测试的表面非零曲率
+来新增该条件或直接实现R1073完整母量的路线。
