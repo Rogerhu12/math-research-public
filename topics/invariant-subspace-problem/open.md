@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-new-beta-three-rules-first-input-2430-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-lambda-zero-u-xi-first-input-2440-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/≤616824、b0≤23088及尺度另3保；µ/完整归一Gram与值整、P02及全部旧权单位保快照。d13bb94b唯一0.367646374秒/27396KiB/0，D0原单µ11次全7因子：4原unit禁、余1/2/3次整域真十二原同f返回1，付D/σ/K3单位，原剩余值仍异。新[原U0单位/完整三次étale恢复](results/R150-appendix-unit211-W-b0-original-U0-1009-unit-and-etale-cubic-scale-recovery.md)直接由原定义P02=2P0=−2U0³和已付P02unit推出；同一次p+q=2规范中U0unit，U=U0V所有列值整，dZ=U0λ且v(dZ)=v(λ)。原尺度环境A[X]/(X³+P02/2)自由3/étale，三根全保；不把额外取商视为自由，不计未列物理矩阵轨道。下一λbar0及有限µ原模型；未称整个W空。
+W旧闭支/≤616824、b0≤23088及尺度另3保；µ/全部归一Gram与值整、P02/旧权/D/σ/K3单位保快照；U0由P02=−2U0³付单位，原U整、dZ与λ同赋值，完整三次恢复保。新[λbar0/µbar−3完整u,xi输入](notes/2026-11-29-unit211-W-b0-lambda-zero-u-xi-three-original-value-fields-8542-input.md)：790e2ec7/22370B/SHA85be15bd；xi=ell/κ−2=s(k+2)/Vbar全权双向图，B=s−xi,C=u xi−s,N=xi²−(u+1)xi+s全由旧unit付，不用旧µpole κ=(4−xi²)/6，xi−2与全部新头零保。准确q2/R6及完整N5，先固定第一对u投影，再全部Fp1009 xi域同u三原gcd；旧支持正幂乘完整Ui回原3分子与实际分母，Ui依赖u也不倒。唯一120s1GiB/outer135尚未执行，不预报域数或排空；另µbar0新两u二次与N5仍在写。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 
