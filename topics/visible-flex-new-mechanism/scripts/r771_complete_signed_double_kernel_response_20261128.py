@@ -8,7 +8,7 @@ from collections import ChainMap
 from fractions import Fraction as F
 from pathlib import Path
 from flint import arb,ctx
-from r689_continuous_native_field_balls_20261128 import public_only,pack_ball,unball
+from r689_continuous_native_field_balls_20261128 import Jet,public_only,pack_ball,unball
 from r734_true_dyadic_tail import I
 from r735_paid_tail_beta_envelope import cap_mode
 from r745_true_valley_enclosure import iv
@@ -98,6 +98,7 @@ def main():
     spec={'sources':req['source_sha256'],'configuration':opt,'originals':FILES,'r759_fingerprint':FP759}
     ctx.prec=opt['original_arb_precision_bits']
     if ctx.prec!=224:raise ValueError('Reconstruct original cone keys at their actual 224-bit precision.')
+    Jet.scalar=arb;Jet.order=0
     b=Book(args.paid_dir,digest(bytes_of(spec)),args.max_seconds,opt['reserve_seconds'])
     p=DonatedCaps(b,old,new);status='terminal';ans=dict(certified_common_kernel=True)
     history=dict(r759_units=q['retained_units'],r759_ledger=q['retained_exclusive_unit_seconds'],
