@@ -7,6 +7,8 @@
 - [R97：同物理材料角的完整前缀与切口 C² 比较](results/R97-complete-prefix-c2-in-common-physical-material-angle.md)。已证明保全真核心、全模、mean、中心、切口和逆角图两jet的有限对传递；没有真实新 pair 或 Cauchy 声明。
 - [R98：线性时间加密的完整 C² 与相对度量界](results/R98-linear-time-refinement-complete-c2-and-relative-metric.md)。已证明同一完整场的 h²M₂/8 插值界、端点 Gram 恒等式及显式时间导数预算；实际新场常数、嵌入与 reach 仍须支付。
 
+- [R99：线性时间插值的完整嵌入、曲率与 reach 传递](results/R99-linear-time-complete-embedding-curvature-and-reach.md)。已证明同一atlas的完整二阶误差对整条直线同伦的浸入、正支撑、曲率及全局reach传递；必须付真实基础坐标Hessian和同场全常数，不以局部Gram或准备夹具冒实际证书。
+
 - [R1：温和椭圆核心的 10% 条件几何窗口](results/R1-mild-ellipse-ten-percent-geometry-window.md)。已证明的条件预算：若完整连接器满足所列尺寸、支撑、曲率与等距条件，则 held/D≥0.10336、Hdiam/D≥0.20672、reach/D≥0.03307；连接器和非全等性尚未实现，非完成结果。
 - [R2：Gauss–Codazzi 的平面圆领边界条件](results/R2-gauss-codazzi-flat-collar-boundary.md)。已证明：实际周期浸入满足 a′=-1、L=M=N=0 的末端自动为可C²接平盘的圆；明确混合型系统与正则/退化端的区别。尚未解出两端连接器。
 

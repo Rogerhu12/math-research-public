@@ -1,0 +1,61 @@
+{
+  "status": "complete_conditional_proof_and_exact_rational_implementation_verified",
+  "candidate_result": "R99",
+  "recorded_utc": "2026-11-28T20:18:03.757564+00:00",
+  "scope": "Ideal same-atlas linear time interpolants and their complete straight-map homotopy; all actual-field numerical constants remain separate inputs.",
+  "sources": [
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/linear_time_geometry_transfer.py",
+      "sha256": "b8e2f64f0a09d2d0629b98e9d8350d160807474919f17350f8b54933949607b5",
+      "bytes": 8808
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/check_linear_time_geometry_transfer.py",
+      "sha256": "01e459f1e2d5e0a5d0ab71dd11d9fea4fb670d87198260a1809fc1feb1f7879b",
+      "bytes": 7927
+    }
+  ],
+  "proof": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-28-tail-linear-time-geometry-transfer.md",
+    "sha256": "73a0b1523c964da6b2561e607f73145ba53fac59753ffd300c0967c98509f615",
+    "bytes": 10592
+  },
+  "rational_root_source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/rational_time_jet_bounds.py",
+    "sha256": "2fe82629e52bc916e2624403b111ca021290c8f57aa55791b9a2ff8511b3e3af"
+  },
+  "execution": [
+    {
+      "command": "python -m py_compile topics/visible-flex-held-10pct/scripts/resume_20261128/tail/linear_time_geometry_transfer.py topics/visible-flex-held-10pct/scripts/resume_20261128/tail/check_linear_time_geometry_transfer.py",
+      "actual_exit_code": 0
+    },
+    {
+      "command": "python topics/visible-flex-held-10pct/scripts/resume_20261128/tail/check_linear_time_geometry_transfer.py --out /workspace/scratch/7c4e33ee17de/held10-tail-preparation/linear-time-geometry-20261128/algebra.json",
+      "actual_exit_code": 0,
+      "receipt": {
+        "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/linear-time-geometry-20261128/algebra.json",
+        "sha256": "87c4c03185f6dc65e8efe5c8557429091bac11bbba47b651086ac4fd1e26e0f8",
+        "bytes": 3349
+      },
+      "exact_check_count": 46
+    }
+  ],
+  "coordinate_contract": {
+    "B2": "sup |D2_coord Y[v,v]| over every declared chart, phase and g-unit v",
+    "b2": "sup |D2_coord E[v,v]| over the identical atlas and g-unit v",
+    "alternative": "B2=gamma*H2, b2=gamma*h2, where gamma>=||g^-1|| and H2/h2 are full vector Hessian Frobenius bounds",
+    "mixed_Hessian_term_has_factor_two": true,
+    "coordinate_Hessian_is_not_covariant_Hessian": true
+  },
+  "whole_homotopy_u_0_1_controlled": true,
+  "global_embedding_uses_existing_R23_positive_support_theorem": true,
+  "actual_accepted_field_used": false,
+  "actual_complete_time_geometry_certified": false,
+  "actual_spatial_Hessian_bound_still_pending": true,
+  "actual_numeric_time_grid_claimed": false,
+  "formal_algebra_fixture_minimal_integer": 1415,
+  "new_native_BVP_mean_or_old_tail_executed": false,
+  "new_cap_or_fixed_metric_design": false,
+  "spatial_Cauchy_or_exact_existence_proved": false,
+  "readme_completion_claimed": false
+}

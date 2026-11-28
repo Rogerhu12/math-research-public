@@ -77,3 +77,9 @@
 [独立v2源及真实准备记录](notes/2026-11-28-analytic-complete-storage-disk128-preparation.md)明确把工程最低disk512MiB改为128MiB，原默认512保留，调用者必须显式支付当mesh新增完整checkpoint/最终输出/有界日志。原全部偏导/CSR/QR/solve/清理代码对象身份与全数学门不变，真实free和posix_fallocate不伪造；科学未知/参数/BC/显零均未删。当前n97/m1185/k32的4738完整factor数组逐页预算398401536B，原8MiB manifest和8MiB journal保留。偏导与CSR、偏导实际释放后的CSR与factor两个phase分别计盘，不重叠虚抵，原97ec检查点在临时store之外。compile/help/describe真0、5.741s/62196KiB；八原body身份及四入口低余量分配前真拒全部登记，未重复已付17点物理J/QR。没有新大型矩阵或BVP结果。
 
 设计完整新命令bda6fd2f…已冻、当前动态reserve134217728B覆盖未预分配科学输出45174218B+有界日志50331648B+外余33554432B。最后prelaunch RAM1,281,576,960B未达保守1,867,210,752B，disk已过879,505,408B；截至该观察尚未spawn，不能把早先门过的快照记成实际启动。后续唯一fresh gate等真实双门，按真实start另登记。
+
+## 2026-11-28 — R99 完整线性时间同伦的嵌入、曲率与reach传递
+
+[R99正式证明](results/R99-linear-time-complete-embedding-curvature-and-reach.md)保原完整note/JSON和Fraction源：同atlas下先由最小奇异值支付整条u∈[0,1]浸入及方向，再用完整叉积和普通坐标Hessian给支撑与主曲率界。B₂/b₂按g单位向量归一；坐标Frobenius界转换因子为γ=||g⁻¹||，保混合项重数2、切向二阶分量及新法线下坐标加速度消去。正支撑结合已证R23一层覆盖/法向偏移有序得到全局嵌入与reach≥min(σ*,1/K*)，没有把局部正Gram当嵌入。R98全时h²界加真实全metric严格余量给充分整数网格，保原时间端点和固定H；空间Cauchy仍欠。两compile及46项有理检查实际0，形式1415仅夹具，无新own场/H₂/n/reach数字。正文/两源码/原note/JSON分别保存，结果索引与open同步。
+
+H另同步最新真实20:27:04.295585 UTC启动TTY1310，完整97ec/M32/1185点原样继续；此前未spawn的prelaunch观察仍保留原日志，不回写历史。真实启动不是完整Jac返回、接受或完成。

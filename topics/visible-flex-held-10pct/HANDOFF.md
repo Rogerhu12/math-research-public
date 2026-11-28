@@ -4,7 +4,7 @@
 
 ## 1. 规则和实际拉取
 
-- 最近实际pull后双README已读锚 `9c988bffa7a770278497470ca3bc235328fcb995`（2026-11-28 20:27 UTC）。
+- 最近实际pull后双README已读锚 `b87b6e84beab7c83658f2f44b99f47408962976f`（2026-11-28 20:28 UTC）。
 - 私库QUEUE认领e96d935de69d7e96381ba17732e6f92350654b2a；最新实际pull `436516b6ca202ac7ebf286702becce51e00eb022`（2026-11-28T19:52:40.570651+00:00），相对5d146903e36f双README空diff；QUEUE仍本会话/2026-11-28进行中。最迟20:45 UTC再pull。
 - 每结论pull后核双README差异并推；NFF立刻rebase循环成功，不force。根§12不另设审批/独立审查门；§15只保存源/参数/hash/小标量，科学数组/网格留scratch；§16新spawn显式gpt-6.2-astra/ultra/forknone。PAT仅CLI。H<10KB，单MD<100KB，题目录<200MB。
 - 完成按题README七条：同一完整g/参数/时间域的连通闭C²嵌入连续族；H有内点/直径≥.2D、整像δhold≥.1D、全E(3) δE>0、全时reach≥.03D、全metric≤1e−6、空间/谱/时间精化降到机器或求解容差，多个t小网格及严格存在差距。设计λ/δ/帽变化非同g精化；λ<1非准确圆弧H；完成后继续提高比例。
@@ -15,7 +15,8 @@
 
 **当前真正接受锚：[λ=.128/M24](notes/2026-11-28-design-single-gentle-r87-strict-lambda128-mapped-input-recovery-actual.md)**，1185点/RMS1.9949890856595675e−7/metric6.362597622681736e−7/physicalBC2.0279039207175011e−19/mean1168/δ.06809994455035266。8全步/零拒、502.007s/699648KiB；全部原门及全来源/raw/physical/hash实核。run683d916f31de1406defc42fd7630efdc127aaf093e529ed7ab8b2030c1ec7d9c，out `held10-design-work/R87-strict-mapped-material-continuation-20261128/attempt-001`。已恢复历史前沿，非新λ进展；[.064](notes/2026-11-28-design-single-gentle-r87-strict-lambda064-mapped-input-recovery-actual.md)/[.032](notes/2026-11-28-design-r87-strict-lambda032-mapped-input-recovery.md)前驱保留。
 
-**最新prelaunch尚未spawn：全存储命令bda6fd2f…已冻，最后实测RAM1,281,576,960B<1,867,210,752B；盘1,391,194,112B>879,505,408B。唯一fresh gate等真实双门，无J副本。** [20732真实终态](notes/2026-11-28-design-r87-lambda256-before-reclaimed-storage-actual-terminal.md)：19:43:20 UTC从完整未接受λ=.256/M32、1185×97/p32状态 `97ec9d07c25d18cd7da7dbade7d5f0902fc1c48b3bbad2ee5b22abe432ed4279` 原样续算；19:45:46.779515 UTC真child−9/owner247/剩余0，峰514424KiB。只有初域及完整preJ预算门，无CSR-return/factor-start/新storage journal，v3回收根本未进入，不能评价其效果。无新Newton，97ec不变；无store可清。[完整partials/直接CSR实核](notes/2026-11-28-design-r87-complete-partial-csr-storage-actual-check.md)已付：真97ec的17点/97state/p32，原SciPy/direct16/mapped3全部CSR、dpm副作用、QR方向/诊断/prune逐字同；30853真0，仅复用29992记录器失败前已付physics。partials在QR前真释放，CSR无二次copy。非1185点BVP接受；driver与真实盘峰继续接入，不重复同布局大J。
+**当前真活算：TTY1310，2026-11-28 20:27:04.295585 UTC启动完整Jac存储续算。** 原未接受λ=.256/M32、1185×97/p32状态 `97ec9d07c25d18cd7da7dbade7d5f0902fc1c48b3bbad2ee5b22abe432ed4279` 原样续；命令bda6fd2fc3cb9b815cc7793dcc9cccff808b03c8fddb23d36e1e25383c796edf，out `held10-design-work/R87-strict-lambda256-M32-complete-J-storage-recovery-20261128`。真实spawn前RAM1,969,180,672B/盘1,391,108,096B均过；owner内PID/PGID/SID6仅属其命名空间，不用于外部猜kill。完整partials/直接CSR及动态disk已接，当前仍postconstructor factor版；未有新完整J/QR/Newton验收回执。
+[20732前CSR终态](notes/2026-11-28-design-r87-lambda256-before-reclaimed-storage-actual-terminal.md)真child−9/owner247、remaining0，未进入新v3回收类，原因不明、无新Newton。[完整partials/CSR实核](notes/2026-11-28-design-r87-complete-partial-csr-storage-actual-check.md)已付真实97ec的17原节点全97state/p32：原SciPy/direct16/mapped3三CSR阵、dpm副作用、完整QR/统计逐字同；30853真0复用29992记录器失败前已付physics，partials在QR前真释放，CSR无二次copy。非1185点BVP接受，不重复此核验。
 [97ec首次原诊断](notes/2026-11-28-design-r87-lambda256-97ec-original-metric-diagnostic.md)55513真0：RMS.00792274554/物理BC4.62439e−8，2518×1552原metric.00026738003，最坏G在原节点923/s.67851474，未收敛且不能判历史最终平台。诊断physical不作接受源。[完整两源升模](notes/2026-11-28-design-r87-two-source-lift-engineering-handoffs.md)保全部样本/六jet，仅参考batch16→2；已付真left/right lift及β2初猜不重算。旧最高.128与失败.256/M32/M40/未知M48标量、旧raw不可读及全部终态详交接档；旧M40 metric1.24844e−6平台不当已解决，不能机械重复高M。
 
 ## 3. 已付恢复诊断（不重做）
@@ -39,7 +40,7 @@
 
 完整正文见[结果索引](results.md)及上一交接，全部不重做：R91/R94为实际窗/A≤8/9核心预算；R95是真beta正权积分区间，真.002 core仅限原输入。R92为全细网格弦可逆运输，旧J/V不搬新λ1。R93为有限高阶相位/两柱长活动矩/full-E(3)定量距离；新λ1矩/全几何未付。R96完整三重帽Hessian≤23/10准确PSD已付，未选新帽或改g。
 [字面柱长预算](notes/2026-11-28-r87-literal-cylinder-budget.md)保实际.0025/.005半长下H/held/reach三比例，但完整图前提尚欠。
-R97是同物理θ完整prefix/cut有限pair C²传递及有限Gauss查询差；R98是同场线性时间h²M₂/8、完整Gram/Γ5界。真pair/M₂/Vg1待付，有限差非Cauchy、条目误差非operator界、数值CubicSpline非连续证书。R95–98索引已齐。
+R97完整同物理θ有限pair、R98同场h²/Gram/Γ5责任均已付。[R99](results/R99-linear-time-complete-embedding-curvature-and-reach.md)现给整条线性同伦的浸入/同向/支撑/完整曲率与R23全局reach传递，46项精确代数真过；基础完整坐标Hessian必须另付，g归一因子为γ=||g⁻¹||。真own pair/时间/Hessian常数仍欠；有限差非Cauchy，数值查询非连续证书，R95–99索引齐。
 旧q=.06/λ.002的R82/R89/R90全几何/full-E3/全时metric已付，非λ1/finalH/同g精化；1152段不重算，旧数组不可读、失败/未知保留。
 
 ## 6. 恢复与执行边界
