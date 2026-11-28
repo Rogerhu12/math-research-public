@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Phi-actual-C37-original-cover-2410-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Haar-uniform-smoothed-graph-bridge-2415-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -129,7 +129,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 [同W首位域与正定来源能量](results/R271-appendix-same-w-first-block-domain-and-positive-schur-source-energy.md)已给Sh∈H iff整个偶块在H，准确费用Γ(u)=sup|〈Ju,JHz〉|²/||Kz||²；原N/Y正则化列的全物理范数不能隐藏该费。W仅付g0∈closure RanK*，续同u的Γ有限性及原1/16输出逆权，不换任意闭包来源。
 
 
-原Haar I/F、closureF=I及同列强桥、全Pθ单平方源关闭、旧等权norm像非稠保快照。B真BAI/M(B)=C′/Ω及加权同Ω平方曲线保。新[全整数逆、整平方曲线与平滑移动费用](results/R267-appendix-all-integer-inverses-holomorphic-square-curve-and-smoothed-moving-cost.md)：Zν=CVν明确有限多项式，任意j取a_N≥j，T^[−j]=C^(a_N−j)∏Vν^pν T_N，真实有界唯一逆且Fréchet整、B范数主像稠。u_r=B(s)T^[−(r−1)](s²)b、v_r=g0T^[−(r−1)](0)b；原误差E=s²C^(2r)H_r，显式A_r付||H_r||，同J配对实际费用|s|²A_r||C^r f||²。原H+经C^r的稠密同奇偶像给强制算子精确m_s,r，r可动但A_r及来源成本不能漏。此篇未证明m趋零；下一已成统一r原图必要桥/实际移根图全界顺次归档，非任意闭根结论。
+原Haar I/F、Ω、完整整数逆和平滑费用保快照。2365索引已按正文纠为U_r=T^[−(r−1)]，u_r=B U_r b、v_r=g0U_r0 b；原误差s²C^(2r)H_r与显式A_r均保。新[统一r平滑原来源的图必要桥](results/R267-appendix-uniform-smoothed-source-graph-necessity-and-original-shifted-roots.md)：h=CT(s²)bf,t=|s|√A_r||C^rf||，||h−g0^-1vf||≤|s|t/√(2||W||)，B_s h=u_s f；原三费用下界为D_s^-1 dist²((g0^-1p,q),Graph B_s)，D_s统一r。真实隐函数λ_s及有界可逆h_s把B_s变成R_s²=C−λ_sI，固定目标图距离≤统一常数√m_s,r+O(s²)||q||。只必要方向，不从裸图反推原f/费用；下一已成整个实际解析移根图距离下界顺次推，任意闭根仍未排。
 
 
 [闭平方根的实际gauge分母](results/R12-appendix-regularized-gauge-square-root-actual-flat-denominator.md)已给明确P=RQ与Y，完整C自伴性把PT有界返回PH入原域；奇幂根的R/Q本身也须平坦。继续支付同一未知根的实际GR=RT+Q接口及全C自伴域。R143只有原二阶乘子的该接口，不能把头像反根直接识别为它，也不能把一般平坦源变成分母。
