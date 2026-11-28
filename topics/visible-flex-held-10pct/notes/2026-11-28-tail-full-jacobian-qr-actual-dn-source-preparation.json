@@ -1,0 +1,155 @@
+{
+  "schema": "original-actual-DN-full-prefix-Jacobian-resource-source-preparation-v1",
+  "status": "source_preparation_only_no_actual_DN_or_new_accepted_field",
+  "recorded_utc": "2026-11-28 20:50:32 UTC",
+  "current_source_files": [
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prefix_actual_dn_full_jacobian_qr_driver.py",
+      "sha256": "44af6bb9ca2e306b819b8620b02f12a6a2bd89f3d94c533239c8d7037ebf4930",
+      "bytes": 31468
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/tail/continue_original_actual_dn_full_jacobian_qr.py",
+      "sha256": "5b991b520a0aa59761cf3d87b5a7729e9fa58ca2d7c2c351a9076f9d96fc373b",
+      "bytes": 34767
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/tail/full_jacobian_qr_actual_coupled_prefix.py",
+      "sha256": "cd03ca95235cdb45299e598e298ea9a068ef92c871918d85cc89d0d19d256a4e",
+      "bytes": 19834
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/tail/run_lambda_one_actual_dn_full_jacobian_qr.py",
+      "sha256": "478f7d9d0a09c2882f886d5074c1ccd999fdde7dcdd3c0985c5675d1b35830a2",
+      "bytes": 9680
+    }
+  ],
+  "source_recovery": {
+    "published_base_commit": "a5f3c00fd21042cf4845fd1f3265db906b1b3f95",
+    "base_files": [
+      {
+        "file": "continue_original_actual_dn_mapped_qr.py",
+        "sha256": "5de346ed200632dc0631ca04b8a2eb2cab795624e00d11e7c1fb8a4ba3298381"
+      },
+      {
+        "file": "mapped_qr_actual_coupled_prefix.py",
+        "sha256": "9b7d4c749af3e3583529d356f5eaa501a1988a46c823a2d3647b33c7d906d265"
+      },
+      {
+        "file": "run_lambda_one_actual_dn_mapped_qr.py",
+        "sha256": "4d5ac0e53fbfec6a7b7990fea9005f87759227af3c3613cb7336b0c31987e729"
+      },
+      {
+        "file": "prefix_actual_dn_mapped_qr_driver.py",
+        "sha256": "f2353b1269bb6746cd66b70de8485880fd80a76dc6499e1f495fec750ce85d3f"
+      }
+    ],
+    "coordinator_reader_frontier": "Published bases plus explicit resource name/schema, trace, block-eight and metadata changes. Native, original finite-gate and physical-height mathematical bodies are retained.",
+    "driver": "Current cloud preparation reconstructed against the complete selected resource sources. Identity with an unread local pre-outage file is not claimed.",
+    "reader_CHORD_SHA": "5b991b520a0aa59761cf3d87b5a7729e9fa58ca2d7c2c351a9076f9d96fc373b",
+    "last_local_CHORD_pin_operation": {
+      "cell_id": "g3:1074",
+      "return_observed": false,
+      "write_or_success_assumed": false
+    },
+    "last_preoutage_compile": {
+      "four_source_py_compile_returncode": 0,
+      "before_final_metadata_and_documentation_patches": true,
+      "applies_to_current_cloud_source_hashes": false
+    },
+    "final_current_source_compile": {
+      "performed": false,
+      "reason": "Executor environment unavailable; no remote execution or test result is fabricated."
+    },
+    "github_fallback": "Only small UTF-8 source/metadata blobs. Parent alone attaches trees, commits and main refs. No scientific arrays or binary data."
+  },
+  "resource_contract": {
+    "schema": "original-lambda-one-native4-chord3-outer8-prefix-full-jacobian-qr-v1",
+    "source_kind": "actual_lambda_one_full_jacobian_qr_chord_final_physical_height",
+    "execution_schema": "original-actual-dn-complete-prefix-partials-csr-qr-execution-v1",
+    "backend": "complete_original_prefix_partials_direct_CSR_adopted_QR_postconstructor_factors_V5_checkpoints",
+    "rhs_block": 8,
+    "requested_assembly_block": 16,
+    "minimum_prefix_disk_reserve_MiB": 512,
+    "external_RAM_margin_MiB": 512,
+    "complete_partials_C_order": true,
+    "complete_CSR_directly_assembled": true,
+    "same_CSR_adopted": true,
+    "post_original_QR_constructor_factor_mapping": true,
+    "incremental_factor_storage_selected": false,
+    "source_only_no_resource_success_claim": true,
+    "prefix_dynamic_reserve_covers_all_native_trial_history": false,
+    "sources": [
+      {
+        "path": "design/prefix_complete_jacobian_qr_driver.py",
+        "sha256": "14c28771e75c5a4ae4830046aa6a358e77d33225209984736ea856f0df9a3324"
+      },
+      {
+        "path": "design/prefix_complete_jacobian_budget_driver.py",
+        "sha256": "3fa5cdd8df4615d66c244cedeb3966094c928a1ae53239c14a13863f276490f5"
+      },
+      {
+        "path": "design/complete_streamed_jacobian_memory_budget.py",
+        "sha256": "650469736ff577aa6aecf89519b1148a0d29f32c9a33450c8173c34ab5f9438a"
+      },
+      {
+        "path": "design/complete_mapped_jacobian_partials.py",
+        "sha256": "1ce67cd198331e84d0d7ea434fe1b30027f5c144fb5be90ab6c1af1d38c3e2f3"
+      },
+      {
+        "path": "analytic/complete_streamed_csr_disk_policy_v2.py",
+        "sha256": "ef3c5344c1ccaebd22e895d7d5ecc2b1303831974648ce0166e019ba90e56576"
+      }
+    ],
+    "original_parallel_shard_policy": {
+      "installer_retain_shards": false,
+      "original_successful_merge_cleanup_retained": true,
+      "budget_counts_all_child_input_and_output_before_merge_cleanup": true,
+      "permanent_child_retention_claimed": false
+    }
+  },
+  "original_scientific_scope": {
+    "native_workers": 4,
+    "chord_max_corrections": 3,
+    "maximum_original_outer_iterations": 8,
+    "actual_original_full_height": true,
+    "all_original_state_and_parameter_columns": true,
+    "full_original_native_J_and_height_J": true,
+    "original_audit_and_finite_gates": true,
+    "final_physical_H_separately_bound_from_raw_H": true,
+    "source_mean_and_GL6_retained": true,
+    "new_metric_or_geometry_certificate": false,
+    "new_fixed_metric_refinement": false
+  },
+  "last_actual_design_observation": {
+    "run": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-complete-J-storage-recovery-20261128/run.json",
+    "session": 1310,
+    "child_return": -9,
+    "tool_return": 247,
+    "returned_utc": "2026-11-28 20:27:35.449486 UTC",
+    "elapsed_seconds": 31.156,
+    "initial_domain_pass": true,
+    "new_preJ": false,
+    "new_partials": false,
+    "new_CSR": false,
+    "new_QR": false,
+    "highest_real_accepted_lambda": ".128/M24",
+    "source_execution_provenance": null,
+    "source_model_kind": null,
+    "command_manifest_sha": "bda6fd2fc3cb9b815cc7793dcc9cccff808b03c8fddb23d36e1e25383c796edf",
+    "not_mathematical_failure": true,
+    "resource_method_success_not_claimed": true
+  },
+  "remaining": {
+    "actual_lambda_one_source": false,
+    "actual_outer_return": false,
+    "final_current_source_compile_required_on_available_executor": true,
+    "pre_J_RHS_collocation_memory_failure_not_solved_by_this_source_preparation": true,
+    "native_per_request_disk_gate_not_implemented_in_this_package": true,
+    "own_fixed_model_new_source_kind_branch_not_added_by_this_package": true
+  },
+  "note": {
+    "path": "topics/visible-flex-held-10pct/notes/2026-11-28-tail-full-jacobian-qr-actual-dn-source-preparation.md",
+    "sha256": "1d692147926d643d65c70af131e8bd20a27aff77bfa1560c0705dae0d4c2613e"
+  }
+}

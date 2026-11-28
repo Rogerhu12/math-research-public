@@ -1,0 +1,85 @@
+{
+  "schema": "full-prefix-Jacobian-DN-real-executor-return-and-source-replacement-v1",
+  "status": "four_current_cloud_sources_installed_and_all_four_really_compiled",
+  "recorded_utc": "2026-11-28T21:10:26.728217+00:00",
+  "sources": [
+    {
+      "source": {
+        "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prefix_actual_dn_full_jacobian_qr_driver.py",
+        "sha256": "44af6bb9ca2e306b819b8620b02f12a6a2bd89f3d94c533239c8d7037ebf4930"
+      },
+      "bytes": 31468,
+      "actual_compile": "passed",
+      "old_backup": {
+        "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/full-J-local-before-cloud-20261128/prefix_actual_dn_full_jacobian_qr_driver.py",
+        "sha256": "e4153923ee620915dc5dbec43b59254737720207ead87b389934ccb9b7ccfe75"
+      },
+      "old_actual_compile": "passed",
+      "AST_equal_before_named_pin_correction": false
+    },
+    {
+      "source": {
+        "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/continue_original_actual_dn_full_jacobian_qr.py",
+        "sha256": "5b991b520a0aa59761cf3d87b5a7729e9fa58ca2d7c2c351a9076f9d96fc373b"
+      },
+      "bytes": 34767,
+      "actual_compile": "passed",
+      "old_backup": {
+        "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/full-J-local-before-cloud-20261128/continue_original_actual_dn_full_jacobian_qr.py",
+        "sha256": "b88bced31ba9cf8f6cd7fbb4dcfbfec5d8e4f01d65adc273c944d5ad4c24c1d7"
+      },
+      "old_actual_compile": "passed",
+      "AST_equal_before_named_pin_correction": true
+    },
+    {
+      "source": {
+        "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/full_jacobian_qr_actual_coupled_prefix.py",
+        "sha256": "cd03ca95235cdb45299e598e298ea9a068ef92c871918d85cc89d0d19d256a4e"
+      },
+      "bytes": 19834,
+      "actual_compile": "passed",
+      "old_backup": {
+        "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/full-J-local-before-cloud-20261128/full_jacobian_qr_actual_coupled_prefix.py",
+        "sha256": "1ec2acff17f6b559a5df6c585338bbe235a179df1ca5e281208bb610c0aa5de8"
+      },
+      "old_actual_compile": "passed",
+      "AST_equal_before_named_pin_correction": false
+    },
+    {
+      "source": {
+        "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/run_lambda_one_actual_dn_full_jacobian_qr.py",
+        "sha256": "478f7d9d0a09c2882f886d5074c1ccd999fdde7dcdd3c0985c5675d1b35830a2"
+      },
+      "bytes": 9680,
+      "actual_compile": "passed",
+      "old_backup": {
+        "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/full-J-local-before-cloud-20261128/run_lambda_one_actual_dn_full_jacobian_qr.py",
+        "sha256": "a6004c3bcab8cf7c5025cbb9e83f46d763898f0ddc287edd24954c8c1039fc3b"
+      },
+      "old_actual_compile": "passed",
+      "AST_equal_before_named_pin_correction": true
+    }
+  ],
+  "backup_manifest": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/full-J-local-before-cloud-20261128/manifest.json",
+    "sha256": "fa330423a31504e3eab4ddcc4945be7d9b911d05a537894444151aa16d302906"
+  },
+  "actual_current_compile_count": 4,
+  "actual_preserved_prior_compile_count": 4,
+  "reader_pin_equals_actual_coordinator": true,
+  "g3_1074_actual_terminal": "CreateProcess environment_offline; command not successfully started",
+  "historical_preparation_note_unchanged": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-28-tail-full-jacobian-qr-actual-dn-source-preparation.md",
+    "sha256": "1d692147926d643d65c70af131e8bd20a27aff77bfa1560c0705dae0d4c2613e"
+  },
+  "historical_preparation_json_unchanged": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-28-tail-full-jacobian-qr-actual-dn-source-preparation.json",
+    "sha256": "8cc7ddae676abaeb2ab287bd5cb1a57b151444bed5570ccad8507d08a021f103"
+  },
+  "pyc_or_temporary_compile_file_written": false,
+  "help_or_solver_execution_claimed": false,
+  "native_process_started": false,
+  "new_accepted_field": false,
+  "prior_source_overwritten_without_backup": false,
+  "current_source_is_explicit_new_preparation_version_not_byte_recovery_of_prior_source": true
+}

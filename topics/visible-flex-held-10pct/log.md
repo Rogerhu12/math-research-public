@@ -125,3 +125,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 — 同一97ec完整续算的新生存期入口已实际启动
 
 [独立实际启动](notes/2026-11-28-design-r87-complete-J-lifetime-actual-start.md)TTY88776于21:08:40.975575 UTC真实spawn，RAM5985193984B/盘1844400128B通过原完整门；54 source/input实核，command5011547a…。新lifetime898f87…只装c56两死引用释放、观察原RHS/BC并既有trim，全部未知/批8/容差/门保全；v2 809e21…修真实join字段，完整CSR仅保safe_for_reuse=false候选。新两源实际compile/help均0；原43项checker9cf195…与comparison e1de…从保留文件恢复原SHA，不重跑。原准备历史与新actual-start各冻结，最高接受仍.128/M24，启动/早相位不当新的Newton或生产RSS改善结论。
+
+## 2026-11-28 — 完整前缀Jacobian actual-DN四源与恢复后真实编译
+
+[独立full-J DN来源准备](notes/2026-11-28-tail-full-jacobian-qr-actual-dn-source-preparation.md)保native4/chord3/最多八轮outer、完整状态/H/J/mean、原prefix fullpartials/directCSR/adopted postconstructor QR，独立schema/kind不贴旧标签。最后旧patch实为environment_offline未启动；[恢复后回执](notes/2026-11-28-tail-full-jacobian-qr-executor-return.md)保旧本地四源scratch备份，明确更新为44af/5b99/cd03/478f准备版，真实8份内存compile成功且新reader pin正确，未import/运行native或BVP。512MiB仅prefix余量不冒全native/八轮历史预算；后继需接design已实际发现的metadata callback修复、逐请求真实写入预算及own fixed显式provider，无新λ1或完成声明。
