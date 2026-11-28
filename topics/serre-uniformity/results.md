@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原实际纯商的准确余切格与微分 Smith 因子（已证明，R1219）**：[R1219](results/R1219-original-actual-pure-cotangent-lattice-and-Lie-Smith.md)同一actual $f,i$ 与原全deck整分裂给 $\pi_0^{-2m}f^*:H_{-a}\simeq q\Gamma_{\rm all}$。实际new $df$余核恰 $(R/\pi_0^{p-1})^{2n}\oplus R/\pi_0^p$，保正中心多一阶；反向像只在已述最高格/纯饱和限制内断言。不以ambient交冒认Néron格，不代任意指定C/wholeMW。
+
 - **原最高纯尖点的实际 one-p 模型与特殊 Frobenius（已证明，R1218）**：[R1218](results/R1218-original-one-p-cuspidal-model-and-special-BT-Frobenius.md)用全Weil分支的原Q对应、有限character系数及Serre-tensor真实image，构造同一个 $fi=p,if=U_m$；Néron延伸不需闭嵌入。完整first-PD两包含使 $BM_g=VM_H$，$j=V^{-1}B$ 为整半线性同构，指定模型Hodge全−a。centre $pc=c$ 已核；不调用一般p同源jumps不变，不替指定C/wholeMW。
 
 - **原双 WZ 有限证书空间的精确 curl 商（已证明）**：[原双WZ有限curl商](notes/2026-11-28-original-hahn-double-wz-curl-gauge.md)原实际势T给严格(Δ_tT,−Δ_sT)，两坐标轴和外斜边全保。最高齐次枢轴M+1/3−b非零，唯一规范deg_s P_s≤2与原证书空间严格等价；τ3/4列161→125、246→180。可再消费原右因子必要关系，未执行新运行，不宣压缩后必有递推或τ3秩已知。

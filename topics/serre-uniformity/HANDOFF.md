@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：e12a0ebe3afbc01401a956fd1f87ee9487c25507**（2026-11-28T21:48:50.488623+00:00；本公开Actions真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：01091fe6c8c088f3a9c5e0ec43d1e58379272fe4**（2026-11-28T21:52:01.937549+00:00；本公开Actions真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
 
@@ -41,7 +41,9 @@ R1212保实际 $\alpha$、$\Pi^2=-p$、canonical $B_s$ 和 cup 的 $2$；一般 
 
 **[R1218](results/R1218-original-one-p-cuspidal-model-and-special-BT-Frobenius.md)新已证：** 原全部Weil分支的Q定义有限对应、有限character系数清 $p$-单位分母，Serre tensor的真实image给指定actual纯 $\mathcal H$ 与 $fi=p,if=U_m$。两向Néron延伸不要求闭嵌入。special $AB=BA=p$ 只在generic子晶体；完整first-PD两包含给 $\ker\bar A=\operatorname{im}\bar B=\operatorname{Fil}_{\mathcal H}$，$BM_g=VM_{\mathcal H}$。故 $j=V^{-1}B$ 是整 $\sigma_W$-半线性同构，实际Hodge全部 $-a$。centre算术是 $pc=c$，非 $-c$。
 
-继续同一实际格的精确拉回、极化、Hodge图和whole-MW整法向；纸面续证已准备，按每结论单独真实push登记。已读R1036 §§5–7/R1063 §§1–4：只有原P非挠nonCM块有一次C与MW=F0β；P挠块不付rank，要用第一槽零。不能把全MW总rank当成已知半秩，也不能只杀单个P。
+**[R1219](results/R1219-original-actual-pure-cotangent-lattice-and-Lie-Smith.md)已证准确格：** 同一 $f,i$ 与全 $\Gamma_{\rm all}$ 给 $\mathcal D=\pi_0^{-2m}f^*:H_{-a}\simeq q\Gamma_{\rm all}$，因此 $f^*\omega_H=\pi_0^{2m}RP_{\rm all}$；用 $p v=f^*i^*x=p\mathcal D y$ 消无挠 $p$ 支付满射。真实 new $df$ 的余核为 $(R/\pi_0^{p-1})^{2n}\oplus R/\pi_0^p$；正方向多的一阶保留。反向 $i^*$ 只在所述pure饱和交上读指数，不冒充整个mixed像。
+
+继续同一实际格的极化、Hodge图和whole-MW整法向；纸面续证按每结论单独真实push登记。已读R1036 §§5–7/R1063 §§1–4：只有原P非挠nonCM块有一次C与MW=F0β；P挠块不付rank，要用第一槽零。不能把全MW总rank当成已知半秩，也不能只杀单个P。
 
 ## 其它入口与禁止重做
 
