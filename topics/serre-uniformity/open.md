@@ -88,6 +88,8 @@ R0=g/U^(m+1)、K=UDR0，DK=1+v²R0/U。e0 iff原有限空间存在唯一H0，K40
 
 [原双WZ有限curl商](notes/2026-11-28-original-hahn-double-wz-curl-gauge.md)原实际势T给严格(Δ_tT,−Δ_sT)，两坐标轴和外斜边全保。最高齐次枢轴M+1/3−b非零，唯一规范deg_s P_s≤2与原证书空间严格等价；τ3/4列161→125、246→180。可再消费原右因子必要关系，未执行新运行，不宣压缩后必有递推或τ3秩已知。
 
+[R1225](results/R1225-original-Hahn-right-factor-single-source-and-marked-sum.md)真实 $J=\mathcal HW$ 经完整r证书（含s=0上端）消掉(5/3)分母；原M=N+1内层可求和，得 $J_N=\sum_{0}^{N+1}u_r C(r)$，$C=-1/3-4/[27(r-1/3)]-1/[9(r-2/3)]$。全部端点与units保留，e=0仍剩两Cauchy矩，W_N=0不添W_(N+1)=0。
+
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 
 [R1179 §§14–15](results/R1179-original-Gaussian-CM-norm-and-middle-Tate-moments.md)先作原q_i²低阶Weil收缩再取纯Tate幂，现付全部奇3≤s≤p−2的c_s=βE_(s−1)Bp−s/(2sC^(s−1))，包括m₀=(p−1)/2。新取原CM α≡1 mod12、n=Nα非平方，真实一般isogeny θ_α有κ=n−n^(−m₀+1)=2n单位；全ray norm/同根/全嵌入与原normal保同一常数。先K后restrict原局部F，不添2。完整Z_p已统一含principal及−βTU^(p−3)/3+βU^(p−2)/6两carry；不除Euler/Bernoulli。principal差仍无mask，低偶R仍乘原(1−B_(p+1−2R)^(p−1))；完整Fay/邻行与actual共同纤维继续。

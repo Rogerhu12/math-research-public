@@ -103,3 +103,10 @@
 - 全根、canonical相位、输入回代、过定原函数和Wronskian逐项断言通过；stdout五行精确SHA见短回执。只有固定有限证据，不扩扫、不重跑旧窗，无本地数学。初次workflow子集合fetch URL被工具路径校验拒绝，改用文档明确支持的仓库runs集合只读，未改访问限制。
 - 请求终端真推2a08c8018247dcbefff3c196114bf4123ee4e41a；末pull b6a8647ef47e89699c0ebb78f919642038bcbfbb/22:13:49UTC，两README空diff，attempt1。继续原一般p trace与原CM轮廓，主目标OPEN。
 - 本push规则：本地真实pull至 f62050208b8841223a78e445a6cfec0951d57311（2026-11-28T22:16:12Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1225 原J单核与标记单和
+
+- 原J=HW完整r方向证书保两轴及s=0的独立上端，真实消(5/3)分母；原M=N+1第二证书给内层显值和精确C(r)，不删u_(N+1)。e=0还剩两Cauchy矩；W_N零不添下一值零。
+- o1原证，root/o2已逐式核证书、三边界、原有限单位与部分分式；全文纸面无数学程序。依根8改成独立R1225；R1194此次只将code-fence外的旧LaTeX分隔符统一为$，数学文字与公式内容不改。H在超限前归档before-hahn-single-sum，保实际链全部精确来源。
+- 新actual CM探针回执终端真推a76c190d51fccf422e32e889122452559dd1db64，末pull f62050208b8841223a78e445a6cfec0951d57311/22:16:12UTC，两README空diff，attempt1。一般p trace与最后原双零继续，主目标OPEN。
+- 本push规则：本地真实pull至 c643ca5b7a36b47c305d4932a4408a219c47309a（2026-11-28T22:18:47Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
