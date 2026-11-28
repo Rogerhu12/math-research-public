@@ -83,3 +83,11 @@
 [R99正式证明](results/R99-linear-time-complete-embedding-curvature-and-reach.md)保原完整note/JSON和Fraction源：同atlas下先由最小奇异值支付整条u∈[0,1]浸入及方向，再用完整叉积和普通坐标Hessian给支撑与主曲率界。B₂/b₂按g单位向量归一；坐标Frobenius界转换因子为γ=||g⁻¹||，保混合项重数2、切向二阶分量及新法线下坐标加速度消去。正支撑结合已证R23一层覆盖/法向偏移有序得到全局嵌入与reach≥min(σ*,1/K*)，没有把局部正Gram当嵌入。R98全时h²界加真实全metric严格余量给充分整数网格，保原时间端点和固定H；空间Cauchy仍欠。两compile及46项有理检查实际0，形式1415仅夹具，无新own场/H₂/n/reach数字。正文/两源码/原note/JSON分别保存，结果索引与open同步。
 
 H另同步最新真实20:27:04.295585 UTC启动TTY1310，完整97ec/M32/1185点原样继续；此前未spawn的prelaunch观察仍保留原日志，不回写历史。真实启动不是完整Jac返回、接受或完成。
+
+## 2026-11-28 — 全偏导/CSR存储和有界观察的真实启动入口
+
+[原冻结start与五源](notes/2026-11-28-design-r87-complete-J-storage-actual-start.md)保实际完整97ec命令bda6fd2f…、50个source/input核及真实fresh gate。20:27:04.208658 UTC实测RAM1969180672B/盘1391108096B过；20:27:04.295585 UTC TTY1310内owner实际spawn原1185×97/p32。完整偏导注册/直接CSR同backing adopter及postconstructor全factor保所有原运算，按每mesh完整checkpoints/最终raw/physical写入及有界2×4MiB observer日志推动态disk；等待只覆盖latest，first/terminal/峰/limits摘要保留。当前reserve134217728B，原RAM512MiB余量与全warm矩阵/solve预算保留，不抵逻辑mapped。原startnote不回写后来的终态。
+
+发布时已知本次20:27:35.449486 UTC真join/child−9/owner247/remaining_live_members0，只过initial_domain_pass、无preJ或三store，因此H如实改无活BVP；终态细证另登记。launcher f89实际cleanup键拼写差异保原源码，后续只用独立版修。
+
+本条前H完整逐字归档于[交接档](notes/2026-11-28-handoff-before-complete-J-terminal.md)，SHA256 `472a25eb51d6bad8217e1329208221c47b35bd1e5983bfcb06d901aa5f57079e`，新H缩写历史而保全部可恢复状态与档链。

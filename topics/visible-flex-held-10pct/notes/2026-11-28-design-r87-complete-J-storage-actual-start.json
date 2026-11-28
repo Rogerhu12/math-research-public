@@ -1,0 +1,543 @@
+{
+  "kind": "actual_original_lambda256_complete_J_storage_start",
+  "recorded_utc": "2026-11-28T20:28:36.878555+00:00",
+  "scope": "Actual start from original complete 97ec unaccepted nodal state, with full mapped Jacobian storage and an explicit dynamic engineering disk reserve; not a BVP acceptance.",
+  "tool_TTY_session": 1310,
+  "new_sources": [
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_streamed_jacobian_memory_budget.py",
+      "sha256": "650469736ff577aa6aecf89519b1148a0d29f32c9a33450c8173c34ab5f9438a"
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_budget_driver.py",
+      "sha256": "3fa5cdd8df4615d66c244cedeb3966094c928a1ae53239c14a13863f276490f5"
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_qr_driver.py",
+      "sha256": "14c28771e75c5a4ae4830046aa6a358e77d33225209984736ea856f0df9a3324"
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/observe_owned_original_command_v4.py",
+      "sha256": "865765c7cc19e3ae0e998eda86fe8cf69a96af47f56164948102c37301d86f9f"
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/launch_complete_jacobian_when_available.py",
+      "sha256": "f89d35df53b2ff96e0b08eb8797338b5d8517e9e1b25973f73f76b3989809c3a"
+    }
+  ],
+  "actual_source_hashes": {
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_qr_driver.py": "14c28771e75c5a4ae4830046aa6a358e77d33225209984736ea856f0df9a3324",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_budget_driver.py": "3fa5cdd8df4615d66c244cedeb3966094c928a1ae53239c14a13863f276490f5",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_streamed_jacobian_memory_budget.py": "650469736ff577aa6aecf89519b1148a0d29f32c9a33450c8173c34ab5f9438a",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/observe_owned_original_command_v4.py": "865765c7cc19e3ae0e998eda86fe8cf69a96af47f56164948102c37301d86f9f",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/observe_owned_original_command_v3.py": "b1e97f98bd3a67cda169d9d4609b04f608a28daf21e61ddc716ce607731bb436",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_mapped_jacobian_partials.py": "1ce67cd198331e84d0d7ea434fe1b30027f5c144fb5be90ab6c1af1d38c3e2f3",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/exception_safe_radial_batches.py": "2d2b413a46a23882341a4d5cac7ce2bc2c44c8444129d322d898288597c2c7a7",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/owned_process_session.py": "690b0f0cb313b319e20a721ce861803e3dd3288afda3e09419190b1aeb19c96f",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/actual_process_memory_limits.py": "1e208cfbcf58ff9c9dd9e794b4426eb8c1767d707bcfc0fcf6e78cc734071114",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_mapped_chord_metric_driver.py": "61d4d605393e89f5047b5095f316c0fd6c5ad3ded3af3ed25e6ca3d39fffa375",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_mapped_chord_checkpoint_driver.py": "0ea037f2f8a0fffc437075b89eb7d8bcfd4e57a3e9f01dae3293b8807fb3a139",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_resource_driver_v5.py": "03694026b0e650ade871b0d5ca4863f8f10375d63d39184ee76f6b40673fcf50",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_resource_driver_v4.py": "97110df100af6f411821861e6c8e53a7e05a1a38e61e128010b8405079d1dfba",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_resource_driver_v3.py": "abedbcb1496daad013522364bce10b0398610de1c64546a873a2f3388afcfc7e",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_resource_driver_v2.py": "26e5ff89f368ba4b7c7524c3ea02895f61c9af96bd7e173d2bb0686ed2411d72",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_resource_driver.py": "f405cba45336ba3a6fc65cb6f6bafea192353d46bec0e3697132549ebe5d44fd",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/accepted_newton_nodal_checkpoint.py": "11f14d4b105e2043a00180e222f30ee52ab4a8f4b1ff6aaec9920a7c03900755",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/nodal_jac_checkpoint.py": "dce571f51710714c61b2d0c4513ffe6619b72318d07a5976c0090dd75deaf32f",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/literal_design_nodal_restart.py": "881d6de294bed27939e525795bd99eb1806c759ae9b30acd4a4b0329e278bc05",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/analytic_delta_jac_adapter.py": "c201089799d1a75538002c2242a26710516dd5469ed586691c8ce23ad96834b8",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/material_core_evaluate_cache.py": "da329956d8c5a61728d6baffd3e263522b1296467bd8477392fa6107eb5ef217",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/cached_fourier_tables.py": "c5208f1ebd548dd315e9476dac9495d548e13f8c21ffaec2ce7857e09ae73df6",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_prefactor_memory_budget.py": "aaf7f4810b73c3dff8272bed4939e3d2ab572d253b2bfea77ad9a6df408a9701",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_csr_memory_budget_v2.py": "caed800bbd912fccea3f669755be2bc00e5fb5ffecca56091c475bf2ca99961d",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_csr_memory_budget.py": "92054e63aaa598383cf80d5209027f80370ad398a31510509765b283908fd2c1",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_mapped_memory_budget.py": "fd1282f5d327fae130a7d1502a7d2af62b5a2574124f3388c3fa8f74d173141e",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/mapped_complete_storage_cleanup.py": "1cc2c43d2ac260b20df96e4b69bc3e072f109f8dbb4a9a82a2ffe48a964d7fa0",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/complete_streamed_csr_disk_policy_v2.py": "ef3c5344c1ccaebd22e895d7d5ecc2b1303831974648ce0166e019ba90e56576",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/complete_streamed_csr_assembly.py": "242d00c55b68083611e49eabef7ec86c8a4f5128254a03b26e8a0c3121beaca3",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/complete_mapped_storage_reclamation_v3.py": "2dac1ddb506c7065c8f53c29e407b53ca797a298c2cc59dbb274b95cbfdf9f06",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_factor_mmap.py": "12c18e96f333b588c9e8ac8db423976d2210f36c705b40c467f144d9a06994eb",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_csr_prefactor_mmap.py": "213957953e7f98be6b3a598a67feb4454120b9abded9fdda0423ee5fe5358b99",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/block_qr_v2.py": "b008698a0959f472bea597c6fcd31246f3d61c1c41109212cc9256a322c1ebf8",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000/run.json": "39678d393d3bbfeb50c1f9685a3ce06e2ef975ba9c1463db1ba626e22979a2a1",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000/latest-unaccepted-nodal-checkpoint.json": "48c8001bf248d3d3652c340b484de3f8cd274be08f7ddcd274fcde3be8cc8a0e",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000/unaccepted-nodal-before-jac-0002.npz": "97ec9d07c25d18cd7da7dbade7d5f0902fc1c48b3bbad2ee5b22abe432ed4279",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-reclaimed-mapped-recovery-20261128-command.json": "d4c4cd418b5203c6ed57d3382c104f98e2c660725c9c444a0d7d8cf14f0c4275",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/portable_prefix_continue.py": "6dafa9551d5ae4a4f4d59e1b2d4c177efdc6b823e0a7ade826974e4ecdc5c9ea",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/runtime-source/bundle/topics/visible-flex-larger-amplitude/computations/root_short_bridge.py": "7e00a3336a302ba94c751c09e6f75749d6973c86605269538c8f0b44c60779b4",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/multistage-source/scripts/db6f-prefix-coupled.py": "37defb33c031fd967ab0e06e086da56f2d67e30dd88bbbcb8e5e13201476511a",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/multistage-source/scripts/950f-prefix-adaptive-chart-bvp-v2.py": "958a9e2e428f8d64dfc786bed515bad77a208433fa16af7cbbe6f03b1bcc7ebe",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/multistage-source/scripts/78718-prefix-fourier-jacobian.py": "aaaaafc290401164cbf2eaecd131dd5f866135b69ffe4805b70907fb8e12e462",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-single-gentle-linear-calibration-extended-20261128/linear-root-profile.json": "bf3233a3d686a8b04be011cd857477e5ec49bd8200be3aaa5b36fa3ffc1546fb",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/inputs/reference/chart.json": "dc85dda524e03896b4afa552bd1f859b73cf96f88033565ff910e227034f2f93",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-material-continuation-20261128/port-M32.json": "2be7db12b977a95afe9ad4fa127faf3e92dddd6f2487a9978630e489a69684c6",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000-two-source-mode-secant/initial.npz": "eebe2267f33a00976c8c8a441297b2e088b1da8fc1aa27c26e9d86164a969261",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/material_support_factory.py": "29d3b1e74c26a1195034546e4e47bcf784f106021e9a840ea1736445c5597c53",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000-core.json": "3d2b3e2afcc8d286701f95fda2d9af6ccb417ddc71e11422985acf5bc7294aed",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/material_delta_column.py": "7e4e6c6322a52e08169ba0d07c6a81a1ac9eabfebe2d3de746e5c3873c92db03",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/round_raw_lib/analytic_adaptive_core_jac.py": "da6690d9f11eac38cec0acee31aa07555a8d1ddd81c1b24997db0421ea19e431"
+  },
+  "command_record": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-complete-J-storage-recovery-20261128-command.json",
+    "sha256": "bda6fd2fc3cb9b815cc7793dcc9cccff808b03c8fddb23d36e1e25383c796edf"
+  },
+  "actual_command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-u",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_qr_driver.py",
+    "--base-driver",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_mapped_chord_metric_driver.py",
+    "--rhs-block",
+    "8",
+    "--memory-external-margin-mib",
+    "512",
+    "--storage-disk-margin-mib",
+    "128",
+    "--mmap-disk-margin-mib",
+    "128",
+    "--literal-nodal-restart",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000/unaccepted-nodal-before-jac-0002.npz",
+    "--source-topic",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/multistage-source",
+    "--short-bridge",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/runtime-source/bundle/topics/visible-flex-larger-amplitude/computations/root_short_bridge.py",
+    "--profile",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-single-gentle-linear-calibration-extended-20261128/linear-root-profile.json",
+    "--chart",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/inputs/reference/chart.json",
+    "--audit-angular",
+    "512",
+    "--nodes",
+    "401",
+    "--max-nodes",
+    "6000",
+    "--tol",
+    "2e-7",
+    "--bc-tol",
+    "1e-7",
+    "--physical-bc-tol",
+    "2e-9",
+    "--port",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-material-continuation-20261128/port-M32.json",
+    "--amplitude",
+    ".012",
+    "--warp-reference",
+    ".012",
+    "--modes",
+    "32",
+    "--angular",
+    "1024",
+    "--outdir",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-complete-J-storage-recovery-20261128",
+    "--core-module",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/material_support_factory.py",
+    "--core-config",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000-core.json",
+    "--raw-restart",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000/unaccepted-nodal-before-jac-0002.npz"
+  ],
+  "prepared_before_launch_gate_was_false": true,
+  "actual_gate_that_permitted_launch": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-complete-J-storage-recovery-20261128-launch-gate/actual-prelaunch-gate.json",
+    "sha256": "3722fc9ea222ccee35f528e3ea3d5439518734611d31479dc59bd6e21750580b"
+  },
+  "actual_gate_contents": {
+    "scope": "Wait for the explicit full resource gate, run one owned command, then clean.\n\nThis light coordinator never imports a model or changes its command. Only one\nnumerical child can be started. Waiting writes a bounded latest observation.\nThe exact v4 owner retains original PID/SID identity and control/cleanup. Only\nafter its recorded real join and zero remaining descendants may the three\nseparately owned temporary backing roots be cleaned. Scientific fields stay.\n",
+    "source_sha256": "f89d35df53b2ff96e0b08eb8797338b5d8517e9e1b25973f73f76b3989809c3a",
+    "command_record": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-complete-J-storage-recovery-20261128-command.json",
+    "command_record_sha256": "bda6fd2fc3cb9b815cc7793dcc9cccff808b03c8fddb23d36e1e25383c796edf",
+    "required_RAM_bytes": 1867210752,
+    "required_disk_bytes": 879505408,
+    "numerical_child_outdir": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-complete-J-storage-recovery-20261128",
+    "observer_outdir": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-complete-J-storage-recovery-20261128-observer",
+    "original_source_and_input_hashes_verified": true,
+    "engineering_disk_reserve_was_explicitly_changed": true,
+    "original_mathematical_gates_or_RAM_margin_changed": false,
+    "event": "waiting_for_original_full_resource_gate",
+    "utc": "2026-11-28T20:27:04.208658+00:00",
+    "elapsed_seconds": 0.00033876999987114687,
+    "available_RAM_bytes": 1969180672,
+    "disk_available_bytes": 1391108096,
+    "allowed": true,
+    "numerical_child_started": false,
+    "waiting_observations_are_bounded_latest_only": true
+  },
+  "immutable_actual_owned_start": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-complete-J-storage-recovery-20261128-observer/first-original-command-started.json",
+    "sha256": "8d885ce5cf2b4d4947c963e86523545ff2682d03f2f2a2f332d713f0808ee952"
+  },
+  "actual_owned_start_contents": {
+    "event": "actual_original_command_started",
+    "utc": "2026-11-28T20:27:04.295585+00:00",
+    "seconds": 0.00251039800059516,
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "-u",
+      "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_qr_driver.py",
+      "--base-driver",
+      "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_mapped_chord_metric_driver.py",
+      "--rhs-block",
+      "8",
+      "--memory-external-margin-mib",
+      "512",
+      "--storage-disk-margin-mib",
+      "128",
+      "--mmap-disk-margin-mib",
+      "128",
+      "--literal-nodal-restart",
+      "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000/unaccepted-nodal-before-jac-0002.npz",
+      "--source-topic",
+      "/workspace/scratch/7c4e33ee17de/held10-design-work/multistage-source",
+      "--short-bridge",
+      "/workspace/scratch/7c4e33ee17de/held10-design-work/runtime-source/bundle/topics/visible-flex-larger-amplitude/computations/root_short_bridge.py",
+      "--profile",
+      "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-single-gentle-linear-calibration-extended-20261128/linear-root-profile.json",
+      "--chart",
+      "/workspace/scratch/7c4e33ee17de/held10-design-work/inputs/reference/chart.json",
+      "--audit-angular",
+      "512",
+      "--nodes",
+      "401",
+      "--max-nodes",
+      "6000",
+      "--tol",
+      "2e-7",
+      "--bc-tol",
+      "1e-7",
+      "--physical-bc-tol",
+      "2e-9",
+      "--port",
+      "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-material-continuation-20261128/port-M32.json",
+      "--amplitude",
+      ".012",
+      "--warp-reference",
+      ".012",
+      "--modes",
+      "32",
+      "--angular",
+      "1024",
+      "--outdir",
+      "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-complete-J-storage-recovery-20261128",
+      "--core-module",
+      "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/material_support_factory.py",
+      "--core-config",
+      "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000-core.json",
+      "--raw-restart",
+      "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000/unaccepted-nodal-before-jac-0002.npz"
+    ],
+    "command_record": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-complete-J-storage-recovery-20261128-command.json",
+    "command_record_sha256": "bda6fd2fc3cb9b815cc7793dcc9cccff808b03c8fddb23d36e1e25383c796edf",
+    "source_hashes": {
+      "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/observe_owned_original_command_v4.py": "865765c7cc19e3ae0e998eda86fe8cf69a96af47f56164948102c37301d86f9f",
+      "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/owned_process_session.py": "690b0f0cb313b319e20a721ce861803e3dd3288afda3e09419190b1aeb19c96f",
+      "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/actual_process_memory_limits.py": "1e208cfbcf58ff9c9dd9e794b4426eb8c1767d707bcfc0fcf6e78cc734071114"
+    },
+    "actual_leader_identity": {
+      "pid": 6,
+      "state": "R",
+      "ppid": 5,
+      "pgid": 6,
+      "sid": 6,
+      "start_ticks": 1194589,
+      "uid": 1000
+    },
+    "observer_initial_limits": {
+      "pid": 5,
+      "cgroup": {
+        "text": "0::/\n"
+      },
+      "actual_cgroup_mounts": [],
+      "mountinfo_read_error": {},
+      "limits": {
+        "text": "Limit                     Soft Limit           Hard Limit           Units     \nMax cpu time              unlimited            unlimited            seconds   \nMax file size             unlimited            unlimited            bytes     \nMax data size             unlimited            unlimited            bytes     \nMax stack size            8388608              unlimited            bytes     \nMax core file size        0                    unlimited            bytes     \nMax resident set          unlimited            unlimited            bytes     \nMax processes             39792                39792                processes \nMax open files            16384                16384                files     \nMax locked memory         8388608              8388608              bytes     \nMax address space         unlimited            unlimited            bytes     \nMax file locks            unlimited            unlimited            locks     \nMax pending signals       39792                39792                signals   \nMax msgqueue size         819200               819200               bytes     \nMax nice priority         0                    0                    \nMax realtime priority     0                    0                    \nMax realtime timeout      unlimited            unlimited            us        \n"
+      },
+      "memory_files": {
+        "/sys/fs/cgroup/memory.max": {
+          "access_path": "/sys/fs/cgroup/memory.max",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.max'"
+        },
+        "/sys/fs/cgroup/memory.high": {
+          "access_path": "/sys/fs/cgroup/memory.high",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.high'"
+        },
+        "/sys/fs/cgroup/memory.current": {
+          "access_path": "/sys/fs/cgroup/memory.current",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.current'"
+        },
+        "/sys/fs/cgroup/memory.peak": {
+          "access_path": "/sys/fs/cgroup/memory.peak",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.peak'"
+        },
+        "/sys/fs/cgroup/memory.events": {
+          "access_path": "/sys/fs/cgroup/memory.events",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.events'"
+        },
+        "/sys/fs/cgroup/memory.events.local": {
+          "access_path": "/sys/fs/cgroup/memory.events.local",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.events.local'"
+        },
+        "/sys/fs/cgroup/memory.swap.max": {
+          "access_path": "/sys/fs/cgroup/memory.swap.max",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.swap.max'"
+        },
+        "/sys/fs/cgroup/memory.swap.current": {
+          "access_path": "/sys/fs/cgroup/memory.swap.current",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.swap.current'"
+        },
+        "/sys/fs/cgroup/memory.limit_in_bytes": {
+          "access_path": "/sys/fs/cgroup/memory.limit_in_bytes",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.limit_in_bytes'"
+        },
+        "/sys/fs/cgroup/memory.soft_limit_in_bytes": {
+          "access_path": "/sys/fs/cgroup/memory.soft_limit_in_bytes",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.soft_limit_in_bytes'"
+        },
+        "/sys/fs/cgroup/memory.usage_in_bytes": {
+          "access_path": "/sys/fs/cgroup/memory.usage_in_bytes",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.usage_in_bytes'"
+        },
+        "/sys/fs/cgroup/memory.max_usage_in_bytes": {
+          "access_path": "/sys/fs/cgroup/memory.max_usage_in_bytes",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.max_usage_in_bytes'"
+        },
+        "/sys/fs/cgroup/memory.failcnt": {
+          "access_path": "/sys/fs/cgroup/memory.failcnt",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.failcnt'"
+        },
+        "/sys/fs/cgroup/memory.oom_control": {
+          "access_path": "/sys/fs/cgroup/memory.oom_control",
+          "error": "FileNotFoundError",
+          "errno": 2,
+          "message": "[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.oom_control'"
+        }
+      },
+      "no_readable_cgroup_is_not_an_unlimited_memory_claim": true,
+      "limits_or_cgroup_changed": false
+    },
+    "launcher_requested_threads": 2,
+    "original_module_thread_settings_retained": true
+  },
+  "actual_first_member_limits": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-complete-J-storage-recovery-20261128-observer/first-owned-member-limits.json",
+    "sha256": "7f77f0f03972b32e587ded5ca7a8f7c9942848c4739656fda48a7be0c40e500e"
+  },
+  "source_run": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000/run.json",
+    "sha256": "39678d393d3bbfeb50c1f9685a3ce06e2ef975ba9c1463db1ba626e22979a2a1"
+  },
+  "complete_checkpoint_metadata": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000/latest-unaccepted-nodal-checkpoint.json",
+    "sha256": "48c8001bf248d3d3652c340b484de3f8cd274be08f7ddcd274fcde3be8cc8a0e"
+  },
+  "complete_raw_restart": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000/unaccepted-nodal-before-jac-0002.npz",
+    "sha256": "97ec9d07c25d18cd7da7dbade7d5f0902fc1c48b3bbad2ee5b22abe432ed4279"
+  },
+  "source_role": "genuine_complete_unaccepted_nodal_after_two_original_Newton_steps",
+  "source_nodes": 1185,
+  "state_components": 97,
+  "parameters": 32,
+  "target_lambda": 0.256,
+  "original_physical_profile": {
+    "direction": "outward",
+    "vu": 0.45,
+    "vd": 0.5,
+    "ramp": 0.4,
+    "ramp_eta": 0.05,
+    "ramp_law": "held10_multistage_flat_v1",
+    "cycles": 1,
+    "delta": 0.06809451565377872,
+    "prefix_bridge": {
+      "kind": "turn_plateau_v1",
+      "curvature": 4,
+      "peak_fraction": 0.2
+    },
+    "multistage_flat": {
+      "reference_delta": "3/50",
+      "eta": "1/20",
+      "up": [
+        [
+          "0",
+          "9/20",
+          "10/57"
+        ],
+        [
+          "9/20",
+          "9/20",
+          "1/855"
+        ],
+        [
+          "9/20",
+          "0",
+          "4/45"
+        ]
+      ],
+      "down": [
+        [
+          "0",
+          "-1/2",
+          "2/25"
+        ],
+        [
+          "-1/2",
+          "-1/2",
+          "1/25"
+        ],
+        [
+          "-1/2",
+          "0",
+          "2/25"
+        ]
+      ]
+    }
+  },
+  "original_core_settings": {
+    "homotopy": 0.256,
+    "curvature_blend": 1,
+    "halfwidth": 0.675,
+    "transition": 0.3,
+    "target_curvature": 0.5,
+    "quadrature_order": 12,
+    "integration_cells": 64,
+    "transition_cells": 24
+  },
+  "unchanged_original_RMS_tol": 2e-07,
+  "unchanged_physical_BC_tol": 2e-09,
+  "unchanged_metric_tol": 1e-06,
+  "unchanged_original_radial_batch": 8,
+  "unchanged_original_assembly_block": 16,
+  "engineering_minimum_disk_reserve_changed_from_512_to_128_MiB": true,
+  "actual_dynamic_reserve_plan": {
+    "kind": "dynamic_original_mesh_output_and_bounded_observer_reserve",
+    "engineering_reserve_changed_from_512MiB": true,
+    "minimum_reserve_bytes": 134217728,
+    "actual_dynamic_reserve_bytes": 134217728,
+    "current_mesh_snapshot_upper_bytes": 995080,
+    "maximum_current_mesh_full_J_checkpoints": 8,
+    "maximum_current_mesh_accepted_Newton_checkpoints": 24,
+    "next_mesh_checkpoint_nodes_upper": 3553,
+    "next_mesh_checkpoint_upper_bytes": 2851592,
+    "final_raw_cubic_output_upper_bytes": 4781641,
+    "final_physical_quintic_output_upper_bytes": 5698425,
+    "all_new_scientific_writes_before_next_gate_upper_bytes": 45174218,
+    "maximum_complete_solve_calls_per_original_mesh": 512,
+    "complete_solve_event_group_budget_bytes": 32768,
+    "all_phase_log_and_bounded_owner_allowance_bytes": 50331648,
+    "external_unallocated_write_allowance_bytes": 33554432,
+    "total_unallocated_writes_and_allowance_bytes": 129060298,
+    "bounded_resource_wait_and_observer_journals_required": true,
+    "every_new_J_rechecks_actual_disk_and_recomputes_mesh_reserve": true,
+    "previous_fields_or_checkpoints_deleted": false,
+    "shared_external_disk_availability_guaranteed": false,
+    "mathematical_or_RAM_margin_changed": false
+  },
+  "complete_storage_disk_plan": {
+    "kind": "complete_partial_then_shared_CSR_and_complete_factor_storage",
+    "full_partial_files_with_page_padding_bytes": 237154304,
+    "full_CSR_bound": {
+      "n": 97,
+      "nodes": 1185,
+      "parameters": 32,
+      "rows": 114977,
+      "columns": 114977,
+      "complete_stored_width": 226,
+      "complete_stored_entries": 25984802,
+      "index_dtype": "<i4",
+      "complete_logical_CSR_bytes": 312277536,
+      "preallocated_CSR_file_bytes": 312283136,
+      "manifest_and_external_journal_allowance_bytes": 16777216,
+      "complete_original_partial_logical_bytes": 237146376,
+      "second_complete_CSR_copy_required": false,
+      "logical_storage_bytes_are_not_an_RSS_credit": true
+    },
+    "additional_factor_bound": {
+      "n": 97,
+      "nodes": 1185,
+      "parameters": 32,
+      "internal_records": 1183,
+      "original_complete_record_array_bytes": [
+        150544,
+        776,
+        776,
+        175376
+      ],
+      "original_endpoint_array_bytes": [
+        233232,
+        408608,
+        1808,
+        1808,
+        408608,
+        1808
+      ],
+      "persistent_arrays": 4738,
+      "pivot_capacity_itemsize_bytes": 8,
+      "original_array_page_alignment_bytes": 4096,
+      "all_factor_file_bytes_upper": 398401536,
+      "manifest_allowance_bytes": 8388608,
+      "external_factor_journal_allowance_bytes": 8388608,
+      "total_backing_and_manifest_upper_bytes": 415178752,
+      "actual_mapper_still_rechecks_its_full_layout_and_free_disk": true,
+      "exact_shapes_not_actual_factor_or_BVP_execution": true,
+      "logical_storage_is_not_an_RSS_or_cgroup_credit": true,
+      "kind": "complete_factor_shape_capacity_after_same_CSR_adoption",
+      "second_complete_CSR_copy_required": false,
+      "existing_CSR_file_bytes_not_credited_as_available_RAM": true,
+      "original_external_disk_margin_must_be_added": true
+    },
+    "partial_owner_and_journal_allowance_bytes": 1048576,
+    "full_partial_and_CSR_phase_bytes": 567263232,
+    "full_CSR_and_factor_phase_bytes": 745287680,
+    "total_backing_and_manifest_upper_bytes": 745287680,
+    "simultaneous_all_three_without_verified_release_bytes": 982441984,
+    "partial_disk_credit_requires_actual_no_references_and_owned_files_gone": true,
+    "original_external_disk_margin_not_included_here": true,
+    "second_full_CSR_copy_created": false
+  },
+  "full_RAM_phase_plan": {
+    "full_partial_arrays": 103540560,
+    "direct_CSR_assembly": 220772632,
+    "CSR_conversion_and_pruning": 337443360,
+    "recursive_QR_factorization": 505101504,
+    "complete_streaming_diagnostics": 710342652,
+    "retained_QR_and_original_nonlinear_evaluation": 1073741824,
+    "complete_CSR_and_initial_edges_before_page_release": 520155952,
+    "post_factor_mapping_copy_overlap": 724383732,
+    "streamed_CSR_final_hash_and_identity": 25165824
+  },
+  "unchanged_external_RAM_margin_bytes": 536870912,
+  "all_original_complete_warm_solve_storage_still_budgeted": true,
+  "actual_original_97ec_bytes_unchanged": true,
+  "earlier_accepted_steps_or_lift_not_recomputed": true,
+  "owned_observer_archive_two_4MiB_segments": true,
+  "original_owned_process_control_and_join_statements_unchanged": true,
+  "three_owned_backing_cleanups_only_after_real_join_and_zero_descendants": true,
+  "full_original_matrix_or_BVP_return_at_start_unobserved": true,
+  "highest_true_accepted_lambda_at_start": 0.128,
+  "source_files_frozen_during_actual_execution": true
+}
