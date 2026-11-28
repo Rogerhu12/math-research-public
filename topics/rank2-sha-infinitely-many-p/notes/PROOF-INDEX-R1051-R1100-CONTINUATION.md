@@ -365,3 +365,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1067 §120：真邻商双覆盖的二阶位移与原单位抵消
 
 已证明：真三挠r_A=A²/12、第二商A∨=−A²/12；实际Q_Aφ_A−φ_A∨Q的二阶群对数为−ZA/(6λ)+(G(Q)+y′Z²+2λZ+y/λ)A²/72，δ两支有真极。在原M_A的x−r完整乘积中，第二曲线变形和真实位移的G(Q)项逐标记抵消；不产生新的独立坏约束。 [同编号全文](../results/R1067-original-fixed-source-arithmetic-and-divided-power-traces.md)。
+
+### R1073 §37：真Poincaré平方与完整跨投影Frobenius微分
+
+已证明：固定C₁两投影的Poincaré平方有显式F±平凡化，全部额外零点保真；有理弦项消后交叉项仍保留。两素型真G加法律给全正则j偶B_p=2(G(P)ω₂^p+G(Q)ω₁^p)，Cartier方程唯一，并准确N_p=−Σ原w_T·B_p/(2ω₂^p)(A_T)。全局B_p非零不代原完整标记非零；坏⇒此全和零仍缺。 [同编号全文](../results/R1073-original-aligned-curvature-and-genus-two-readers.md)。

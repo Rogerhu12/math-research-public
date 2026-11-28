@@ -296,3 +296,234 @@ Frobenius角色，不能仅据两表达来自同一属二曲线就作识别。
 有正上对数密度的非零值。
 尚未证明原通常全Sha坏条件迫(AS9)这个完整系数为零；
 (AS5)–(AS9)只把待比较对象精确固定。
+
+## 37. 真Poincaré平凡化与完整标记的跨投影Frobenius微分
+
+**已证明。** 固定属二双覆盖的两个真正投影给出显式
+Poincaré平方平凡化，以及一条全曲线正则的$p$次微分。
+它在两种素型中都准确重现§35的完整$\mathcal N_p$。
+这里不把非挠点的复规范提升非法约化，也不把
+全局形式非零误当原完整标记泛函非零。
+
+### 37.1 平方线的真实除子与有理修正
+
+在$C=C_1:v^2=\lambda^6+1$上固定
+$$
+ P=\pi_1=(\lambda^2,v),\qquad
+ Q=\pi_2=(\lambda^{-2},v/\lambda^3),\qquad
+ \omega_1=\lambda\,d\lambda/v,\quad \omega_2=-d\lambda/v .
+$$
+所有关系先在特征零成立，再排除有限整坏素数。
+令$\mathcal P$为$E_1\times E_1$上的标准Poincaré线
+$$
+ m^*\mathcal O(O)\otimes
+       \mathrm{pr}_1^*\mathcal O(-O)\otimes
+       \mathrm{pr}_2^*\mathcal O(-O).
+$$
+记两无穷点为$b_\pm$，
+$S_\pm=(0,\pm1)$、$W_\pm=(\pm i,0)$、
+$A_\pm=(-1,\pm\sqrt2)$。
+真和映射$\phi_+=P+Q$的$O$纤维恰为
+$W_++W_-+A_++A_-$：
+$x(P)=x(Q)$迫$\lambda^4=1$，
+再由$P=-Q$选出上述点。
+拉回微分为$(\lambda-1)d\lambda/v$，
+在这四点均不为零，所以重数均为一。
+两个原投影的$O$纤维分别为$b_++b_-$和$S_++S_-$。
+直接计算函数除子得
+$$
+ F_+=(\lambda^2+1)\left(\frac{\lambda+1}{\lambda}\right)^2,
+ \quad
+ \operatorname{div}F_+
+    =2\bigl(\phi_+^*[O]-\pi_1^*[O]-\pi_2^*[O]\bigr).
+                                                               \tag{AT1}
+$$
+因此$d=(\pi_1,\pi_2)$给出的$d^*\mathcal P^{\otimes2}$
+有这个实际有理平凡化。
+差映射同样给
+$$
+ F_-=(\lambda^2+1)\left(\frac{\lambda-1}{\lambda}\right)^2,
+ \qquad F_+F_-=(x(P)-x(Q))^2 .                                \tag{AT2}
+$$
+这里$\phi_\pm$的额外点均已实际计入，
+没有把$(\mp1,\pm\sqrt2)$假设成挠点。
+
+设
+$$
+ R_+=\frac{y(P)-y(Q)}{x(P)-x(Q)}
+    =\frac{v(\lambda^2+\lambda+1)}
+                 {\lambda(\lambda+1)(\lambda^2+1)},\qquad
+ R_-=\frac{y(P)+y(Q)}{x(P)-x(Q)} .
+$$
+逐项求导给
+$$
+ d\log F_+=2R_+(\omega_1+\omega_2)
+   =\frac{2(\lambda^3-1)\,d\lambda}
+                {\lambda(\lambda+1)(\lambda^2+1)},\qquad
+ d\log F_-=2R_-(\omega_1-\omega_2).                           \tag{AT3}
+$$
+这消掉的是实际有理弦斜率项。
+例如在复局部均匀化中仍有准确式
+$$
+ d\log\frac{\sigma(z_1+z_2)}
+                 {\sigma(z_1)\sigma(z_2)}
+ =R_+(\omega_1+\omega_2)
+       +\zeta(z_1)\omega_2+\zeta(z_2)\omega_1.                 \tag{AT4}
+$$
+所以不能仅据(AT1)便宣布整个混合连接水平平凡；
+后两个交叉项必须保留。
+
+### 37.2 两素型统一的真实加法律
+
+置$G=G_p=D^{p-2}x$。沿§35，在惰性位
+$DG=c_p$；在普通位$DG=A x$，
+其中$A=a_p(E_1)\bmod p$。为统一记号，惰性置$A=0$。
+真正群加法律为
+$$
+       G(P+Q)-G(P)-G(Q)=R(P,Q)^p-A R(P,Q),
+ \qquad R(P,Q)=\frac{y(P)-y(Q)}{x(P)-x(Q)} .                  \tag{AT5}
+$$
+证明不需要选择非挠点的规范提升。
+原$\zeta$加法律求导给
+$$
+ dR=-x(P+Q)(\omega_P+\omega_Q)
+                   +x(P)\omega_P+x(Q)\omega_Q .
+$$
+据此(AT5)两边之差的导数为零；
+惰性情形则用不变微分的可加性。
+固定一般$Q$，其在$P=O,-Q$的可能极阶至多$p$。
+$G$的最高Laurent项为$s^{-p}$，
+与$R^p$相应最高主部恰好抵消；
+余下极阶严格小于$p$而导数为零，故没有极。
+差因此在$P$上常数，对称性又使其在$Q$上常数，
+同时取负$(P,Q)\mapsto(-P,-Q)$的奇性迫此常数为零。
+这是整个函数域上的恒等式。
+
+在原万有向量扩张的群律
+$(P,Y)+(Q,Z)=(P+Q,Y+Z+R(P,Q))$中，
+$$
+                  \chi_p(P,Y)=Y^p-A Y-G(P)                 \tag{AT6}
+$$
+由(AT5)为加性群同态，原点的标准图消掉全部极，
+故是到$\mathbb G_a$的全正则同态。
+任一素于$p$阶点的唯一同阶提升因此落在其核内。
+特别对原固定驯点的规范提升，
+$$
+                       G(T)=X(T)^p-A X(T).                  \tag{AT7}
+$$
+亦可只用真$[103]$恒等式核准：
+$[103]T=T$、$K_{103}(T)=(1-103)X(T)$，
+将(AT5)重复相加并除以$p$单位$1-103$，就得(AT7)。
+
+普通完全分裂位的$X(T)$都在$\mathbb F_p$，
+故$G(T)=(1-A)X(T)$。
+且$1-A\ne0$：若$A=1$，
+Hasse界在$p>211$迫整数$a_p=1$，
+而$\#E_1(\mathbb F_p)=p$与其真有理六挠子群矛盾。
+惰性时(AT7)则为$G(T)=X(T)^p$。
+对非挠的特征零$Q_T$从未写下一个可直接约化的$X(Q_T)$。
+
+### 37.3 全曲线正则的混合$p$次微分
+
+在特征$p$的$C$上定义
+$$
+ \boxed{\quad
+ \mathcal B_p
+       =2\bigl(G(P)\omega_2^{\otimes p}
+                    +G(Q)\omega_1^{\otimes p}\bigr)
+                  \in H^0(C,\Omega_C^{\otimes p}).
+ \quad}                                                       \tag{AT8}
+$$
+确为全曲线正则：
+$G(P)$只在$b_\pm$有至多$p$阶极，
+而$\omega_2$在那里各有一阶零；
+$G(Q)$只在$S_\pm$有至多$p$阶极，
+而$\omega_1$在那里各有一阶零。
+没有遗漏其它支撑。
+
+将(AT3)、(AT5)直接代入，得到完整极化式
+$$
+\begin{aligned}
+ \mathcal B_p/2={}&G(P+Q)(\omega_1+\omega_2)^{\otimes p}
+             -G(P)\omega_1^{\otimes p}-G(Q)\omega_2^{\otimes p}\\
+ &-\left(\tfrac12d\log F_+\right)^{\otimes p}
+   +\tfrac A2(d\log F_+)(\omega_1+\omega_2)^{\otimes(p-1)} .
+\end{aligned}                                                  \tag{AT9}
+$$
+最后一项是普通位的实际补偿，不能省掉。
+此处张量积在曲线的秩一余切线中进行，
+所以特征$p$的二项公式准确适用。
+
+还有不含任何任意primitive的内禀刻画。
+$\Omega_C^{\otimes p}=F_C^*\Omega_{C^{(p)}}$
+带规范Cartier连接$\nabla$，$\omega_i^{\otimes p}$水平。
+令$\kappa(P)=c_p$（惰性）或$A x(P)$（普通）。
+则
+$$
+ \nabla\mathcal B_p
+  =2\bigl(\kappa(P)\omega_1\otimes\omega_2^{\otimes p}
+          +\kappa(Q)\omega_2\otimes\omega_1^{\otimes p}\bigr).
+                                                               \tag{AT10}
+$$
+右边也是全正则，普通$x$的二阶极
+被另一投影微分的$p$重零抵消。
+超椭圆对合$j:(\lambda,v)\mapsto(\lambda,-v)$
+在$\mathcal B_p$上为偶。
+(AT10)的全纯$j$偶解唯一：
+两解之差在Cartier核
+$F_C^*H^0(C^{(p)},\Omega)$内，
+它由$\omega_1^{\otimes p},\omega_2^{\otimes p}$张成，
+$j$在二者上均为负号。
+
+在$v/\lambda^3\to e=\pm1$的真无穷支，
+$Q\to(0,e)$，由三次单位权$G(Q)=0$；
+$\pi_1$的物理局参$s\sim-e/\lambda$，
+所以
+$$
+       \left.\frac{\mathcal B_p}{2\omega_1^{\otimes p}}
+                                           \right|_{\infty_e}=e.
+                                                               \tag{AT11}
+$$
+这证明全局混合形式在每个好$p$非零，
+但它本身还不是原完整标记泛函的非零。
+
+### 37.4 完整原权准确读取这个跨投影余项
+
+因为$\omega_1=-\lambda\omega_2$且$p$奇，
+在两个投影均有定义的开集上准确有
+$$
+ \frac{\mathcal B_p}{2\omega_2^{\otimes p}}
+                =G(P)-\lambda^pG(Q)=G(P)-j_p(P).             \tag{AT12}
+$$
+对原$T$的任一$\pi_1$提升$A_T$都给同一值：
+换$\lambda$号同时将$Q$和$G(Q)$取负。
+写(AR2)的完整同点权
+$w_T=\bar\rho(T)^pX(T)^{2p}$。
+在每个真实六单位轨，
+$w_{uT}G(uT)=u^{-4p}w_TG(T)$，
+其单位角色非平凡，所以$\sum_Tw_TG(T)=0$。
+由(AR2)、(AT12)，得到两种素型共同的精确原式
+$$
+ \boxed{\quad
+ \mathcal N_p
+   =-\sum_{T\in\mathcal T}w_T
+         \frac{\mathcal B_p}{2\omega_2^{\otimes p}}(A_T).
+ \quad}                                                       \tag{AT13}
+$$
+它包括所有实际$\gamma$、所有标记及其原权。
+若置$\chi_p=1$（惰性）或$1-A$（普通完全分裂），
+(AT7)又给
+$$
+ \mathcal N_p=-\chi_p^{-2}\sum_T\bar\rho(T)^pG(T)^2
+         \frac{\mathcal B_p}{2\omega_2^{\otimes p}}(A_T).
+                                                               \tag{AT14}
+$$
+因此原门已写成真实跨两个椭圆投影的全正则微分的
+完整标记评价，而不是非挠点的非法解析提升。
+
+(AT1)的平方平凡化、(AT9)的全极化以及(AT11)的全局非零
+均不自动迫使(AT13)的加权和非零，
+也不自动从通常全Sha坏条件推出该和为零。
+下一步仍须由原(BU1)–(BU2)全部Kummer源，
+付出到(AT13)的真实映射；不得略去(AT4)交叉项
+或(AT9)普通补偿。
