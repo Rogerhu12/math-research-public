@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R101](results/R101-complete-QR-local-defect-and-finite-inverse-certificate.md)：已证明完整保存QR树的局部defect递推、全Euclidean逆残差/逆范数、单rhs绝对误差及有限非线性球条件；所有参数/端点行保留，不把浮点solve当准确线性算子。当前因子常数与同g可求和尾仍待实付。
+
 - [R95：真实核心归一化的正权逆角平均](results/R95-actual-core-normalization-from-positive-inverse-average.md)。已证明真实 beta 的完整一维严格包围与有限 Gauss 差；历史实际系数实例已付，新 λ1 全图仍须另算。
 - [R96：完整三重帽 Hessian 的二变量 PSD 证书](results/R96-complete-marker-hessian-two-variable-psd.md)。已证明完整有理帽的 Hessian 范数不超过23/10，准确 Bernstein 证书已实核；新帽参数及全图责任不自动支付。
 - [R97：同物理材料角的完整前缀与切口 C² 比较](results/R97-complete-prefix-c2-in-common-physical-material-angle.md)。已证明保全真核心、全模、mean、中心、切口和逆角图两jet的有限对传递；没有真实新 pair 或 Cauchy 声明。

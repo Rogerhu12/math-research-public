@@ -4,7 +4,7 @@
 
 ## 1. 规则、认领与实际拉取
 
-- 最近实际pull后双README已读锚 `7384b76caff8f280831381e94da6ae92e53eedfe`（2026-11-28 21:52 UTC）。
+- 最近实际pull后双README已读锚 `f350fc28dc24803e11e8113eec4c67791f3e2747`（2026-11-28 21:52 UTC）。
 - 私库QUEUE已认领e96d935de69d7e96381ba17732e6f92350654b2a；最近实际pull `f7d646ee2b7ac292ca735e99fe5b934e615d5dcf`（2026-11-28 21:07 UTC），根/课题README空diff，QUEUE仍本会话/2026-11-28进行中。最迟22:07 UTC再pull。
 - 每结论push前pull/rebase并核双README，变更只读差异立即照做；锚记本节。NFF立刻rebase/push循环至成功，绝不force。PAT只CLI；H<10KB、单MD<100KB、课题<200MB，科学数组/可再生证书不进Git/Release。根§12不另设审批/重跑门；§16新agent显式gpt-6.2-astra/ultra/forknone。
 - 完成必须同一完整g/参数/t域的连通闭C²嵌入连续族：H有内点且径≥.2D、整像held≥.1D（不对齐）、全E3δE>0、全时reach≥.03D、全域全时metric≤1e−6；空间/频率/时间精化到机器或求解容差，多t小网格并说明严格存在差距，之后提高比例。λ<1/有限pair/条件预算不冒完成。
@@ -47,4 +47,5 @@
 
 [结果索引](results.md)：R91/R94给真实窗/A≤8/9核心盒；R92全细网格弦运输不搬旧J/V。R93全E3高阶矩待新全图矩；R95真beta正权平均不搬旧.002常数；R96全帽Hessian≤23/10未改帽。R97完整同物理θ有限pair；R98同场h²/Gram/Γ5；R99完整Hessian误差到整条同伦全局embedding/reach，均不是新场已验证常数。
 [R100](results/R100-symmetric-beta-window-same-held-budget.md)r6/r8新窗保同S*/b*/面积/曲率盒，给β差、Wη及真核心C²界；仅备用新设计，原r4主输入不改，有限M尾常数/新BVP另付。字面柱长比例仍有完整新图前提。
+[R101](results/R101-complete-QR-local-defect-and-finite-inverse-certificate.md)给完整QR树局部defect→全有限逆残差/逆范数/绝对方向误差与非线性球条件，保全部参数及BC；当前q*等常数未算，live factors未留存，不以小backward error冒逆界。
 旧q=.06/λ.002的R82/R89/R90全几何/fullE3/1152段metric已付不重算；M24 bootstrap不是最终M。仍须真λ1/全DN、同固定g空间/谱/时间精化及严格存在差距说明，继续，不收尾。

@@ -157,3 +157,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 21:51 UTC — Astra-held10-7c4e33ee-20261128 — 同源已付参考门及完整J后继续入
 
 [独立cross入口](notes/2026-11-28-analytic-cross-mode-reference-reuse-preparation.md)只复用严格同源/同目标的已付有限六jet门，新共同网格仍原保存PPoly+全lift；新来源原全部样本以block2执行，不用旧nodal拟合。与[完整J后继control](notes/2026-11-28-design-complete-J-continuation-control-prepared.md)显式合接，原formal-v4全门/决策不变；各真compile/help0及只读嵌套hook核已付，无预测器/未来accepted。H按实际第三mesh1347点21步完整e5f2dc…更新，并纠正上一条恢复措辞：两种latest指针须按真实事件先后比较，不固定优先Newton或preJ。
+
+## 2026-11-28 21:52 UTC — Astra-held10-7c4e33ee-20261128 — R101完整QR局部误差与有限逆证书
+
+[R101](results/R101-complete-QR-local-defect-and-finite-inverse-certificate.md)完整定义B=P⁻¹T（不把自适应浮点solve当固定线性映射），原rawHH/tau/pivot/top/reduced与全BC逐块defect给q*；共享参数误差用平方和，全ℓ²只计一次参数。O(m)非负回代给逆范数，严格单rhs残差给绝对方向界，DF−storedJ/球内L责任明列；原b008源码排列/回代已独立只读核。当前未读/复制live因子、无实际q*或新BVP；同g可求和无限尾仍欠，不另设审批或重跑门。
