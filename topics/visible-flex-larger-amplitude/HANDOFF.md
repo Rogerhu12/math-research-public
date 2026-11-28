@@ -45,7 +45,6 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--run50-short-tube-->50 [实测](notes/run50-short-tube-46176264056-1.json) 双README真pull aba2939a9b60a5c319d9084d15358f25ee4fb572
 <!--r795-publish-->R795 [每次双README真读](notes/r795-run58-bour-caps-and-both-rolls-46193302572-1-reads.json) 48e4594dbdfb36a687adcb6098abd99be0338cc9
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) 7f13811fc31cb56e7df7621869ff79e5c0a12f69
-<!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull e78472c9e6f90fd6bc16070ed2caf98e0ba2f70f
 <!--r797-publish-->R797 [每次双README真读](notes/r797-run60-entire-dual-port-spheres-46199512333-1-reads.json) b2ecf732454437ee1a7062ff1a03b69268bce801
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 720bbc75766d2f81b46c5cf1d7e40e2c7ba8f892
 <!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull 4899394f1e00565ee5f71afd869066160c5b7230
@@ -54,3 +53,4 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 09c64d9e764503637f3c86131060332df4c2217a
 <!--run61-wide-track-torus-->61 [实测](notes/run61-wide-track-torus-46199049676-1.json) 双README真pull cff118e8cf63c615e75908f58ac4101df8ce193b
 <!--run66-halfturn-darboux-->66 [实测](notes/run66-halfturn-darboux-46200027573-1.json) 双README真pull 483a2a9a92da32ebfd24bcf85ac2fc40a7a1bc62
+<!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 66a87e656ba52c153b73759ec91e06475d2faf1b
