@@ -6,7 +6,7 @@
 
 ## 1. 已读规则与真实拉取
 
-- 最近实际pull后双README已读锚 `09638857603741a025f304e172c62cbc72de772e`（2026-11-28 21:25 UTC）。
+- 最近实际pull后双README已读锚 `faa2fad3cbe32e0e4b475a831fde0201ffbdbccf`（2026-11-28 21:29 UTC）。
 - 私库QUEUE认领e96d935de69d7e96381ba17732e6f92350654b2a；恢复后实际pull `f7d646ee2b7ac292ca735e99fe5b934e615d5dcf`（2026-11-28 21:07 UTC），相对436516b6ca双README空diff；QUEUE仍本会话/2026-11-28进行中。最迟22:07 UTC再pull。
 - 断线期间API读锚f5f210e6133aa75c8df7a5f55718dd5575841a9a/私库95069b41；仅API检查不冒pull，详原恢复记录。现终端Git恢复，API已报限额不再调用。
 - 每结论push前pull/rebase并核双README差异；有变只读差异立即照做，锚记本节。NFF立即循环rebase/push至成功，不force。根§12不另设审批/复核门，§15科学数组/网格仅scratch，§16新agent明确gpt-6.2-astra/ultra/forknone；PAT仅CLI，H<10KB、单MD<100KB、课题<200MB。
@@ -18,13 +18,13 @@
 
 **最高真实接受仍[λ=.128/M24](notes/2026-11-28-design-single-gentle-r87-strict-lambda128-mapped-input-recovery-actual.md)**：1185点/RMS1.9949890856595675e−7/metric6.362597622681736e−7/physicalBC2.0279039207175011e−19/mean1168/δ.06809994455035266；8全步/0拒、502.007s/699648KiB。run683d916f…，out `held10-design-work/R87-strict-mapped-material-continuation-20261128/attempt-001`；完整hash见链接，只恢复历史前沿。
 
-**继续用完整未接受λ=.256/M32检查点 `97ec9d07c25d18cd7da7dbade7d5f0902fc1c48b3bbad2ee5b22abe432ed4279`**：1185×97及p32/pscale，已保两接受Newton步；原路径 `held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000/latest-unaccepted-nodal-checkpoint.json`。已付完整两源lift/β2初猜不重算，诊断physical不替该状态。原RMS2e−7/physicalBC2e−9/metric1e−6及全部未知不变。
+**最新完整未接受λ=.256/M32检查点为 `64fb7cfc7183268ea89776b1ab54a50fc17db6f76cfebccccd11c1f906f4c22b`**：66643原Newton本轮首步α=.5已接受，1185×97及p32/pscale全保；在当前out的 `unaccepted-nodal-after-newton-call0001-step0000.npz`，同before-jac-0002。进程仍活，不另起；如真终止，从此点续，不回退97ec。原97ec及两先前接受步保留历史。原RMS2e−7/physicalBC2e−9/metric1e−6及全部未知不变，未有整BVP接受。
 
 [97ec首次原诊断](notes/2026-11-28-design-r87-lambda256-97ec-original-metric-diagnostic.md)真0但RMS.00792274554/BC未过、metric.00026738003，不能诊断历史已收敛约1.25e−6平台。旧M48终态/全部恢复见档，不机械重复已付诊断。
 
 ## 3. 最新实际工程终态与下一必要方向
 
-**当前唯一活BVP：TTY66643**，[真实启动](notes/2026-11-28-design-r87-full-CSR-event-fix-actual-start.md)于2026-11-28 21:22:06.732392 UTC；同97ec1185×97/p32、λ.256M32/全部原门。[独立b231修复](notes/2026-11-28-design-r87-full-CSR-callback-metadata-fix-actual.md)仅改event形参、保row.kind；真实原row回放/compile/help均0，无重J；command80a0e745…/55源实核。fresh RAM5227204608B/盘1661562880B过原1867210752B/879505408B门。out `held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128`，尚无新接受。
+**当前唯一活BVP：TTY66643**，[真实启动](notes/2026-11-28-design-r87-full-CSR-event-fix-actual-start.md)于21:22:06.732392 UTC，同原97ec/λ.256M32起；55源及完整资源门已付，[b231 metadata修复](notes/2026-11-28-design-r87-full-CSR-callback-metadata-fix-actual.md)不改原row.kind/数学。[首完整J/QR](notes/2026-11-28-design-r87-first-complete-mapped-J-QR-actual.md)真返，三CSR SHA与88776相同，四partial/两目录真释放、两store首solve页释放；早峰928860KiB非最终峰。当前已收α=.5/64fb并进入第二J。out `held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128`。
 
 [88776真实终态](notes/2026-11-28-design-r87-complete-J-lifetime-callback-actual-terminal.md)：150.923758s/444320KiB，child/tool0但run.error重复kind/solver_success=false。237146376B完整偏导、1184interval全CSR装配及三SHA已实际完成；外层J/QR未返，异常路径已删CSR无reuse，97ec不变。不得将exit0当BVP接受。
 旧1310仅初域后−9、无store，无定因；[原终态](notes/2026-11-28-design-r87-complete-J-storage-pre-J-actual-terminal.md)与[断线恢复](notes/2026-11-28-design-r87-complete-J-storage-pre-J-terminal-recovered.md)保原字节，不据88776倒判旧OOM。

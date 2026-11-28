@@ -145,3 +145,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 — 完整CSR真实row的metadata修复及同原全门实际重启
 
 [独立b231修复](notes/2026-11-28-design-r87-full-CSR-callback-metadata-fix-actual.md)只将冻结3fa.main中event形式参数与其唯一读取kind→event_name，逆替换逐字还原；保原模块CURRENT_REGISTRY/全部row.kind和其他payload，原文件不改。真实88776完整row调用修复后的event/assembly_return逐字段同，compile/help均0，report9490d09d…，无RHS/J/QR或旧小核重跑。[TTY66643实际启动](notes/2026-11-28-design-r87-full-CSR-event-fix-actual-start.md)21:22:06.732392 UTC：55 source/input真核、command80a0e745…，fresh RAM5227204608B/盘1661562880B过原完整门，仍同97ec/λ.256M32及全部未知/批8/数学门；没有启动即接受的声明。
+
+## 2026-11-28 — 首个当前完整Jacobian/QR方向真实返回并保留新Newton进展
+
+[完整J/QR实际小结论](notes/2026-11-28-design-r87-first-complete-mapped-J-QR-actual.md)：66643于148.628s全CSR返、162.405s全QR返、163.797s首solve返，全部114977维/25984802项/1184interval，三阵SHA与88776内部结果相同；四完整partial数组/两个目录真释放，无第二CSR。1183消元节点/4738factor数组全保，原normwise2.317237158375996e−27与componentwise1.0原样列，不冒绝对误差；两store页释放真成功，928860KiB仅首方向早峰。之后原Newton本轮首步α=.5实际接受，新完整64fb7cfc…检查点已保存并为第二J输入，整BVP RMS/metric未过门，不回退97ec或以首方向收尾。

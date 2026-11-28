@@ -97,3 +97,5 @@
 [88776完整装配实际终态](notes/2026-11-28-design-r87-complete-J-lifetime-callback-actual-terminal.md)已付真实全部偏导及CSR但未外层J/QR；退出0因portable捕获metadata TypeError，不是求解成功。原异常路径删了CSR，不能假称可复用；新66643仅修event形式参数、同97ec/所有门真实启动，继续等待实际方向及全部科学验收。
 
 [独立event形式参数修复已真实核](notes/2026-11-28-design-r87-full-CSR-callback-metadata-fix-actual.md)，原row.kind完整保留；[66643同原门实际执行](notes/2026-11-28-design-r87-full-CSR-event-fix-actual-start.md)已启动。full-J DN旧准备只选14c，必须明确选新b231→lifetime路径并核新增回执，不能因预算原文件3fa未变而假称已自动修好；tail正在接该新来源。
+
+[当前首全J/QR方向已真返回](notes/2026-11-28-design-r87-first-complete-mapped-J-QR-actual.md)，原整体方程/三CSR阵/全部因子与残差诊断保全；后续本轮首Newton α=.5已保存完整64fb7cfc…，当前第二J原算继续。任何终止先保存最新完整checkpoint，不回退97ec；最高整BVP接受仍λ=.128，原RMS/BC/metric及固定g责任未完成。
