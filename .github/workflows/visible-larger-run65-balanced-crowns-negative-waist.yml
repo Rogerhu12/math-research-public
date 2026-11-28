@@ -1,0 +1,71 @@
+name: Run 65 four complete balanced-cap and negative-waist sphere fits
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-larger-amplitude/computations/run65-balanced-crowns-negative-waist-request.json'
+      - '.github/workflows/visible-larger-run65-balanced-crowns-negative-waist.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: visible-larger-run65-balanced-crowns-negative-waist
+  cancel-in-progress: false
+
+jobs:
+  finite_amplitude:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Check out the triggering public source commit
+        id: checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flex-larger-amplitude/HANDOFF.md
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r734_exact_conclusion.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r738_exact_gap.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/run36_bent_disk_actions.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run48_readme_publications.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_science_output_identities.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_r808_original_branches.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/run65_four_balanced_crowns.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r808_polynomial_waist_and_macroscopic_ports.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r808_balanced_two_caps_and_whole_graph.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r808_central_rectifying_frame_and_pose.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r808_four_quarters_cauchy_full_metric.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r808_whole_sphere_geometry_and_meshes.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/solve_r808_balanced_caps_on_negative_waist.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r802_broad_concave_sphere_and_finite_cap_guide.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r742_tilted_disk_two_jets.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r740_rolled_disk_seed.py
+            /topics/visible-flex-larger-amplitude/computations/run65-four-balanced-crowns-design-v1.json
+            /topics/visible-flex-larger-amplitude/computations/run65-balanced-crowns-negative-waist-request.json
+            /topics/visible-flex-larger-amplitude/notes/run65-balanced-crowns-negative-waist-*.json
+      - name: Select the pinned public numerical Python
+        id: python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: 3.12.14
+      - name: Run the four original balanced-cap sphere solvers and retain whole identities
+        if: ${{ always() && steps.checkout.outcome == 'success' }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'
+          PYTHONUNBUFFERED: '1'
+          RUN65_PYTHON_SETUP: ${{ steps.python.outcome }}
+        shell: bash
+        run: >-
+          python -u topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_r808_original_branches.py
+          --request topics/visible-flex-larger-amplitude/computations/run65-balanced-crowns-negative-waist-request.json
+          --setup-conclusion "$RUN65_PYTHON_SETUP"

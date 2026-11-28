@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-28 23:21:36 UTC启动本次终端同步；最后真实pull/rebase至`b36d3c29e3d45ddb5022b91afe241b5090101441`，双README blob均未变，终端git推送。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，至少每小时真pull、变动仅读diff即遵守；runner实际记录如下。§16差异已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root最后真实终端pull/rebase至`b36d3c29e3d45ddb5022b91afe241b5090101441`，62普通推送`177168a501c21362d1742fd5967cfe505ff910e3`已成功。2026-11-28 23:30:42 UTC平台执行器unavailable，按根§8小文本API继续；云核至`cd7ee0699538e5667fc6ca15f29e945518f3e57b`（非pull），双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec无变。恢复后即真pull，至少每小时真pull并仅读新增diff；活runner各自真pull如下。§16已读bb51f8b6，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -12,14 +12,14 @@ root于2026-11-28 23:21:36 UTC启动本次终端同步；最后真实pull/rebase
 
 [完整结论及原启动索引](results/INDEX-after-R770.md)保留每一原证明、源/参数、实际点、原预算、失败与未返。此次只压导航，[7ffa413完整H](https://github.com/Rogerhu12/math-research-public/blob/7ffa4139d87c62db83baefdace360e9449b9cb7c/topics/visible-flex-larger-amplitude/HANDOFF.md)和[完整open](https://github.com/Rogerhu12/math-research-public/blob/7ffa4139d87c62db83baefdace360e9449b9cb7c/topics/visible-flex-larger-amplitude/open.md)保前态，不重做已登记结论。
 
-- R791/R793、56：同一预弯g，整个非圆中央/flare的准确小幅传递；两真roll和完整双头仍欠。21科学输入，原三族18stage+18transfer+三末网继续。
-- R787/R792/R794/R795：同一长壁g，双完整帽/真中央、双退化领口或Bour子午域已各明确；整体肩部三Gram和宏观全法球仍欠。57原38源/60报告，58原37源/48报告仍完整执行；R797/60的[双真实负圆口整域求解](notes/2026-11-28-R797-run60-full-dual-negative-ports.md)已完整公开：43源、四族三层60原报告/13相，原预算保持；准确领口不冒全肩。
-- R796/59：新固定spindle g，整左帽+.006领口准确，宏观参考嵌入/held不授任意优化场；19科学输入、三族18stage+18transfer+三完整末验证已公开，实际run46196066872。见[原责任](notes/2026-11-28-R796-run59-complete-spindle-cap-and-three-full-families.md)。
-- R800/62：[完整左头与双世界口](notes/2026-11-28-R800-run62-scaled-spindle-whole-world-ports.md)同g准确整roll/袖/flare小幅延拓；22科学输入、18stage+18传递与三末网全保，真实中央/全域仍欠。R806仅排指定解析整腰出射口的固定握闭合，不排自由优化场。
-- R799：同R796 g全λ真实整周期10⁻¹⁹曲条，位置/frame闭合；裸W与对称限定障碍、裸场>.16混合误差不冒优化下界。整roll/全球待付，见[完整证明](results/R799-spindle-cap-periodic-isometric-continuation-and-forced-height.md)。
-- R801：[完整证明](results/R801-positive-curvature-grip-obstruction-and-thick-torus-with-negative-grip.md)严格排除旧正K开握经解析传播后所有精确C²大幅伙伴；另一个负K开握厚管guide全reach>.07、held>.509、两Gram准确，剩余g_ss仍欠。不扩反证到新输入或1e−6数值场。
-- R803/61：[完整原任务](notes/2026-11-28-R803-run61-complete-wide-track-torus.md)新固定宽凹口负握g，参考全reach≥.09、held>.465、握>.446、商距>.219，两Gram准确，纵向仍欠；9科学输入、三族18原stage和各69相/7整网全部保；实际run46199049676/1、PID3038正在运行，§15只刊整输出身份/必要结论。
-- 后续正向：R804原宏观x柱帽已发现真实材料弦及平板母线障碍，旧65不执行，另换解析负曲率截面；R805/66同R803 g的非中心半转三维端线与[十输入/三族18阶段和各69相7整网](notes/2026-11-28-R805-run66-complete-halfturn-darboux.md)完整公开，仍须解全双端PDE。各自g和欠项不可混同。
+- R791/R793、56：同一预弯g的完整非圆中央/flare准确小幅传递已证，两真roll/双头仍欠；21输入原18stage+18transfer+三末网继续。
+- R787/R792/R794/R795与57/58：同一长壁g的双整帽/真中央及退化领口或Bour子午域已明确，全肩三Gram/宏观全法球仍欠；原38/37源及60/48报告保持。R797/60见[43源四族60报告](notes/2026-11-28-R797-run60-full-dual-negative-ports.md)，局部领口不冒整肩。
+- R796/R799/R800与59/62：同一spindle g准确左帽/全周期曲领及整左roll/袖/flare；分别[59原19源](notes/2026-11-28-R796-run59-complete-spindle-cap-and-three-full-families.md)、[62原22源](notes/2026-11-28-R800-run62-scaled-spindle-whole-world-ports.md)各18stage+18transfer+三末网完整继续。全中央/右头/宏观全g和reach仍欠；R806只排指定解析腰出射口，不排自由优化场。
+- R801：[正K握刚性与新负K握guide](results/R801-positive-curvature-grip-obstruction-and-thick-torus-with-negative-grip.md)排旧输入的精确伙伴；不扩到一般新输入/1e−6场。R803/61见[新宽凹口原任务](notes/2026-11-28-R803-run61-complete-wide-track-torus.md)：固定g参考reach≥.09、held>.465、握>.446、商距>.219，两Gram准确，纵向欠；9源/原18stage+三69相7网，run46199049676/1、PID3038。
+- R805/66：[半转非平面端线及原十源](notes/2026-11-28-R805-run66-complete-halfturn-darboux.md)全18stage与三69相7网已自然返回；末Gram约1.987/1.986/2.053、K约1040/1043/2451，未过全g/厚。R807后继以全闭纵长约束继续，端口Cauchy不冒全双周期PDE。
+- R808/65：[新平衡帽/四负口原四族](notes/2026-11-28-R808-run65-complete-balanced-negative-waist.md)，新g初始reach≥.201、D<6.57、握≥1.4、held>1.36；宏观两帽/guide不授整roll。原11源四族三层60报告、13/25/49相和60实际整网全保。旧R804特定x柱帽已排且未跑；R809另预弯g与R810整quarter边值方向独立补全。
+
+本段完整前态保[62发布H](https://github.com/Rogerhu12/math-research-public/blob/177168a501c21362d1742fd5967cfe505ff910e3/topics/visible-flex-larger-amplitude/HANDOFF.md)，原结论/未知范围及源参身份不删。
 
 ## 原运行的真实责任
 
@@ -44,12 +44,12 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--r794-publish-->R794 [每次双README真读](notes/r794-run57-complete-incoming-collars-46188218614-1-reads.json) 741f4de654746fcd32079ae80878b3d5be8b3ccf
 <!--run64-shared-rim-continuation-->64 [实测](notes/run64-shared-rim-continuation-46200361420-1.json) 双README真pull 1720bc5490f0891c8e94e00cf1a0a0f1a7b8a335
 <!--r795-publish-->R795 [每次双README真读](notes/r795-run58-bour-caps-and-both-rolls-46193302572-1-reads.json) ca379d495f479de954e72921f884a7c3a47f132b
+<!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 0e0cc534c859961fd682ade9f37b38aae767fe2d
+<!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 6afc2dba960ad620ed4324ada703229524c6154e
 <!--run66-halfturn-darboux-->66 [实测](notes/run66-halfturn-darboux-46200027573-1.json) 双README真pull 55eff4ab170cf3a7f7e2ee85f6cb9e0fef7b71aa
 <!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 2d2ae64377182516628fe25e7c60bb93da1a76d2
 <!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull a75d2ae3b71d0ad8272809732b21294c88131b3c
-<!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull cce0b7834d5d6a045fcfc6880907c6f2c877dd0f
-<!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 0e0cc534c859961fd682ade9f37b38aae767fe2d
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull a2c469075a2f3c1f97ec39844ccbe1e7cb2ac079
-<!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 6afc2dba960ad620ed4324ada703229524c6154e
+<!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull cce0b7834d5d6a045fcfc6880907c6f2c877dd0f
 <!--run61-wide-track-torus-->61 [实测](notes/run61-wide-track-torus-46199049676-1.json) 双README真pull f48876e0cc6400a872cc4e23325af486d4114e1c
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull ec3e08fbb5e7f2e18f374fa5797bd015a57a875d

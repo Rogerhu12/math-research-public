@@ -146,3 +146,7 @@
 ## R800 / 62：非圆spindle贯穿整个左roll、袖和flare
 
 [完整证明](R800-noncircular-spindle-through-complete-roll-sleeve-and-flare.md)在同R796 g给|λ−1|≤2⁻⁵¹的准确整左域与真实周期/两jet，小幅法球不冒全腰/右头。[22源、18阶段/18完整传递/三末网](../notes/2026-11-28-R800-run62-scaled-spindle-whole-world-ports.md)以有尺度全非线性变量支付真实世界双口及自由中央/全闭费用，原预算保持。
+
+## R808 / 65：四个真实负端口与平衡宏观双帽
+
+[完整证明](R808-balanced-macroscopic-caps-on-four-negative-ports-of-a-polynomial-waist.md)给新固定多项式腰g，初始reach≥.201/D<6.57、宏观整帽/唇及全guide几何；跨帽材料弦满足必要条件，旧x柱帽障碍不复用。完整小相位中央和宏观cap-side Cauchy germs不代整quarter，裸中央末Gram缺陷>.076且真实roll必须出XY。[原四族/11科学源/三层60报告与60完整网](../notes/2026-11-28-R808-run65-complete-balanced-negative-waist.md)保持原预算和全部有限相位，§15只刊整身份/必要结论；全g、全相厚性仍欠。
