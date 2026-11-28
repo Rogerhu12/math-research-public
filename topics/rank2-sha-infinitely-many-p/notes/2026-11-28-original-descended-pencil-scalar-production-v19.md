@@ -1,6 +1,6 @@
 # 原下降G3端点和四条直接标量图：v19真实生产
 
-会话：Astra-rank2-Sha-0b097461-20261127。**部署时尚无本v19实际运行或完整生产PASS。** 同一原29/shadow/artinian/2453/64/minimal/false输入、完整厚图与四交门继续执行。
+会话：Astra-rank2-Sha-0b097461-20261127。**本次已真实运行；21000秒外层超时失败，原完整终门未回。** 同一原29/shadow/artinian/2453/64/minimal/false输入、完整厚图与四交门继续执行。
 
 ## 1. 原来源与实际变更
 
@@ -41,3 +41,77 @@ P：run44714703201/job136215000168/sourceb688d6ac703fec422a7c864bcdc997cc553185f
 2026-11-28 14:29:22 UTC根读API：source d61834ef33bbaf6b28b96c50999d71ad33e19c8c，run46154552030，job141008207171，第1–3步success、第4步in_progress。14:46:29代理独立job roster付job14:25:08Z、计算14:25:39Z启动；同一head实际95个Git blob与manifest复核相同，runner日志仍BlobNotFound。尚不能记本次实际F/P、四端点或终门PASS。
 
 旧v18 run46147595142根读pending且jobs为空。CLI带令牌只读API GET先返回HTTP403，取消POST尚未执行，故未取消；v17仍in_progress。平台环境随后明确unavailable，公开Actions独立继续；此处只记元数据，不保存可重算完整执行日志。
+
+## 6. 真实终态：21000秒外层超时，未回最终厚点门
+
+2026-11-28 20:25–20:29 UTC根与arithmetic_ultra取得同一次完整日志。
+run46154552030/job141008207171、source
+d61834ef33bbaf6b28b96c50999d71ad33e19c8c：
+第4步实际14:25:39至20:15:39 UTC，failure；
+job于20:15:42完成。日志末尾明确是外层
+timeout --kill-after=45s 21000s所发signal15，
+host在sage.wait处被打断，进程退出码124。
+不是137、没有显示OOM或数学恒等式错误，
+也不能改写为6小时job上限触发。
+
+完整原log为907423B，
+SHA256 ebf34717f3ad40ca3f83542920a3903cd8cc05213df7cd85d49464167e2c9fb6。
+按根规则15不保存可重算log、矩阵或数据。
+15条RESULT、14种tag逐条与同次对应SHA配对全部相符；
+RANK2_COMPLETE_NATIVE_ROW两条是实际不同原行输入，不是重复回执。
+账本逐行格式为“tag 同tag从1计的序号 bytes SHA256\n”，
+1506B，SHA256
+841fe5964e2d082defa37764552a7840ea10762bedf8c05da5336eb4c7fd22e9。
+根从独立取得的原日志重新核得相同字节及摘要。
+
+arithmetic_ultra按实际source独立逐一读取99个Git源码/请求/workflow/README
+原字节，合1667420B，99/99与host运行map一致，
+95/95代码与原请求basename map一致。
+99项ASCII路径顺序map为14812B，
+SHA256 b8dfe22dcb1f0e26f9a14cf4fc53efd67e1d1afb4c426513d26e4644e71219ef；
+95项原manifest为10225B、SHA见§2。
+运行前NumPy未载入、四凭据均不存在；
+线程4/4/1按原约定改为4/4/4后才载数学。
+原F/P的实际历史log SHA仍为
+713dc9376db902365468c7455de566d23bcd1d7ca6f445df378e56b5fcb490eb、
+bb102259c78e82156062be27a83de20fe31f355e58e21e32a032072971a511b7，
+两RESULT仍为§3固定值，完整合成envelope SHA为
+b59c77ae691642aed2b8039b904e1280289eec879e16205b357b601fcc6cdb25。
+上述都是实际本次绑定，不把早先软件PASS当本次生产。
+
+**实际已返回：**
+
+- 两个原无穷图的612×306完整行HNF，均做全多项式双包含；
+  长度612，完整Hermite基SHA同为
+  a7adfc1bac1c41562429b565ab0fc7b39349f82d7cfff45923fb5bde467af319。
+  两回执SHA分别为
+  662e0d6f52bf4e88bf65595498d1435908fe83b627aa7e4c6cfdc86366a5c215、
+  fa7e3dd5f1f4955cf88aa5fb9fe2ebee6ca1f573f848b1fd1060143066da78b6。
+- 真T/v主理想的零极长度612；
+  日志显示9次完整scalar-base支撑、11次scalar-primary行、
+  24次真实residue kernel返回。
+  这些调用次数不等于最终“4+9全13”usage门通过。
+- endpoint0的真实G3构造于16:59:38开始，
+  17:10:54返回complete_RR_dimension=228、
+  actual_pencil_rank=840。
+  这次确实运行了原1156来源的第一条pencil，
+  不是仅执行小软件测试。
+- 随后的四个真实原乘法矩阵已经产生。
+  最后一条数学阶段于17:19:53.4323588：
+  finite chart、operator_call54、306个非零输入坐标、
+  2963304个全输出系数；
+  SHA256 d07d4fa34a82ad575ebb4f1c46b11aba46865de87163c0515f3b5281fbf8f6f6。
+
+**未返回及接续：**
+endpoint0的四理想完整压缩/外层回收尚无回执，
+endpoint1/pencil、四端点18×9厚块、九pairs和最终PASS均未返回。
+源中真实顺序是两对物理N·h=D·x及四矩阵返回后，
+进入rectangular压缩；其内部while与全部612反包含没有进度输出。
+所以只能定位到这个无标记区间，
+不能凭最后一行指认其中某个具体循环。
+下一步改进这一真实压缩算法并增加阶段读数，仍保全原行与双包含，
+不重跑未经改变的v19。
+
+同时20:25 UTC的v18仍在第4步；其实际可读前缀仍为
+2101845B/44bed570a70c56bc720eb10eaa5ae72e5254cabd27cd7b6984701a69a90dd6a8，
+与此前前缀相同，不能据此判断卡死或终态。
