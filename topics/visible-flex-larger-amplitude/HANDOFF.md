@@ -51,7 +51,7 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 0abac9564bc419ca1644757ef06fa9ba2866ef44
 <!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull af3f92fc62dac2197684a4f43770e906f834c51f
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 9f8f4b0f29034526e4adb287847c1d71e528d4df
-<!--run66-halfturn-darboux-->66 [实测](notes/run66-halfturn-darboux-46200027573-1.json) 双README真pull e364db3dfe5935f3509168e05f08ae2305ba134b
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull c65cb455b52a04d89031ce86c5548b3066685de6
 <!--run61-wide-track-torus-->61 [实测](notes/run61-wide-track-torus-46199049676-1.json) 双README真pull 86ceeaf30feb3f7e464ec86b939361d55cf9f9ab
 <!--run64-shared-rim-continuation-->64 [实测](notes/run64-shared-rim-continuation-46200361420-1.json) 双README真pull 1720bc5490f0891c8e94e00cf1a0a0f1a7b8a335
+<!--run66-halfturn-darboux-->66 [实测](notes/run66-halfturn-darboux-46200027573-1.json) 双README真pull 87e1f579cb83ad505a3427d49acdec5bac2f1732
