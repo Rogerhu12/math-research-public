@@ -94,3 +94,7 @@
 ## R793 / 56 — 整腰、双完整flare与真实两turn边界
 
 [完整证明](R793-prebent-half-waist-periodic-transfer-and-the-complete-shared-flare.md)与[ROOT全源及原三族](../notes/2026-11-28-R793-run56-full-half-transfer-flare-and-three-original-families.md)：同R791 g，真闭非圆中环贯穿全腰/两完整flare/左.30袖，小幅存在；短shared-flare参考整管.104及扰动.099不授予长transfer的有限帽连接。21科学输入、三族九粗+各4/8/16共18stage、18独立transfer表、三完整末点网预算不减；两turn全g/宏观全闭厚度及联合收敛仍待。
+
+## RET100Q — 原86整源完整恢复
+
+[普通完整恢复与ROOT核对](../notes/2026-11-28-RET100Q-complete-closed-source-recovery-and-root-audit.md)：86原全字/146完整父/19编辑三身份核同，33 O/P父成员清楚；975保护条目全读、126准确触发路径全身份核同、20官方run/38job终态保持。26新完整件替86平铺副本净减659888B（导航另计），活/准备/恢复父/唯一状态不退，科学执行0，课题继续。
