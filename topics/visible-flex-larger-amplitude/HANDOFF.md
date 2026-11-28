@@ -52,4 +52,4 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 825d464c41b2b9d06ef8ea39c9c3b6202cf551b4
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 3cc1b1d29d497d7b9b43c02c06d138ff1f14a52a
 <!--run61-wide-track-torus-->61 [实测](notes/run61-wide-track-torus-46199049676-1.json) 双README真pull 82744f80b51bec8bdb9a87089579e7b79725cfa8
-<!--r797-publish-->R797 [每次双README真读](notes/r797-run60-entire-dual-port-spheres-46199512333-1-reads.json) 65a0790672182c5a35660bf1ced999cb2ab3b1e5
+<!--r797-publish-->R797 [每次双README真读](notes/r797-run60-entire-dual-port-spheres-46199512333-1-reads.json) b2ecf732454437ee1a7062ff1a03b69268bce801
