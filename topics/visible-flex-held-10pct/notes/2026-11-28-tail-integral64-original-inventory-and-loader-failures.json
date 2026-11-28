@@ -1,0 +1,34 @@
+{
+  "kind": "original_DN_integral64_preparation_actual_failure_and_readonly_lifetime_gap",
+  "note": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-28-tail-integral64-original-inventory-and-loader-failures.md",
+    "sha256": "54fc27c53abf738273b0852f53199c4a6a085b9e6717f28dcf2fd17860897d7c"
+  },
+  "source_only_failure": {
+    "report": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/integral64-DN-source-hook-28182-failure.json",
+      "sha256": "9bd2a02eac4f27d2558c11881bd215892a848e0b4d5308a5a89a354b291388e6"
+    },
+    "actual_returncode": 1,
+    "exception": "FileNotFoundError",
+    "numerical_computation_executed": false
+  },
+  "limited_direct_hook_success": {
+    "report": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/integral64-DN-source-hook-check-20261128-b.json",
+      "sha256": "c41bb96f1c7d8298ff53f12485fa98866d1de27859bb4b50b803790f4167e4ae"
+    },
+    "actual_returncode": 0,
+    "seconds": 8.173894769999606,
+    "maximum_own_RSS_KiB": 66080,
+    "actual_nested_inner_main_executed": false
+  },
+  "frozen_v1_source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prefix_actual_dn_integral_qr_driver.py",
+    "sha256": "7e84a38d11556cea59b891d60b20969444f7553ae05c0c248b1dfefa0149e5fa"
+  },
+  "v1_nested_loader_problem_found_by": "read_only_actual_lifetime_and_metric_source_chain",
+  "v1_production_execution_attempted": false,
+  "original_frozen_sources_changed": false,
+  "scientific_acceptance_claimed": false
+}

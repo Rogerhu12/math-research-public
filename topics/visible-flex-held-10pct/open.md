@@ -42,6 +42,8 @@
 
 ## 2. 完整非线性尾及共同接缝
 
+[真实清单失败与有限hook检查边界](notes/2026-11-28-tail-integral64-original-inventory-and-loader-failures.md)：28182源SHA汇集真缺文件；56084直接hook0未覆盖真实nested链，后续只读确认v1过强portable.module identity。独立v2修正完整私有链退休，旧源/失败/实际范围不回写；新来源正独立发布。
+
 [memory DN第4来源准备](notes/2026-11-28-tail-native-memory-lambda-one-entry-preparation.md)3compile/2help/reader import及真实port准确config解析过，尚无λ1 resolve或全链执行。新第5正接eef64；source_files只读实用暴露冻结8011将observer路径误列design而实际在resume_m3，28182在source-only汇总真失败，无数值；须由第5显式元数据映射修复并记录，旧第4不冒已可执行。
 
 [完整native新资源来源实际准备](notes/2026-11-28-tail-complete-native-memory-source-preparation.md)已付74→76全input、原staged manifest不改、独立sidecar及真实语法检查；所有原chord/Newton/freshJ/heightJ/audit保全，序列化后仅保下一请求所用states/height。新DN与own必须显式环境/完整来源接线并等正常worker终态核实真实request，尚无新native生产执行。

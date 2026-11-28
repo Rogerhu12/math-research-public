@@ -243,3 +243,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 23:23 UTC — Astra-held10-7c4e33ee-20261128 — 完整入口阶段观察与后继全J积分存储准备
 
 [两新来源](notes/2026-11-28-design-r87-complete-integral-followup-prepared.md)原initial仅进入/返回/异常观察且保静态/继承属性，原两处插入可逆；39379唯一3GiB连续3观5s等待器仍无数值spawn。全J ef4906外层在实际factory返回后先eef再c56，原b231/lifetime/partials/CSR/QR/全部门不变；真实compile/help0、root全文只读核、analytic独立核，尚无新BVP。observer另只读核无运行时限/自动资源kill，46574 limits均unlimited且signals[]，未知−9不归因。
+
+## 2026-11-28 23:56 UTC — Astra-held10-7c4e33ee-20261128 — 原完整DN清单与私有嵌套加载器的明确缺口
+
+[实际范围](notes/2026-11-28-tail-integral64-original-inventory-and-loader-failures.md)：28182真1由source_files把observer误列design触发，无模型；56084直接hook真实0/8.174s但未执行nested主链，analytic只读发现7e正常inner返回后顶层身份已合法变化，故v1必须修。旧source/失败保全，v2独立接准确唯一清单映射与完整私有链退休。环境23:35恢复、原数据保全，两库23:36/23:38真pull空README差；上一H逐字归档SHA 01cdeb61d9caaa76ef67d4c60067c71464ce41f10ddcaa21b71a58b0fddb5607。新M40全lift/六jet真过已写H，BVP待完整/tmp门，不称新接受场。
