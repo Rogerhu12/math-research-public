@@ -58,8 +58,8 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 
 [R788](notes/2026-11-28-R788-full-periodic-central-transfer-root-review.md)：同R781 g全中央真实非平周期等距环发展及有序.045法球，双口全jets同解返回；严格幅极小，两整头BVP与宏观要求仍欠。
 <!--r792-publish-->R792 [每次双README真读](notes/r792-run55-entire-rectifying-spheres-46185844571-1-reads.json) 516e9e33884e1dc2e67de932732b3fb932a057b3
-<!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 19ac909d7964c3eea3c46f065167e4f321a29d5a
 <!--run43-curved-fermi-phase-->43 [实测](notes/run43-curved-fermi-phase-46158532048-1.json) 双README真pull e97ce910938dc6b0dc95443e43fef85048921b7f
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull b5f92e98e9b49b49672fa93938fe7f1296f79c0a
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 6797f35550a0c263853fb7de759a37ca606f7d8f
 <!--run50-short-tube-->50 [实测](notes/run50-short-tube-46176264056-1.json) 双README真pull 1366d7c2e8f911bd34f4a60f4486d5608957fefd
+<!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 7a0282114a91da1c5fcde43489d943f0742534e5
