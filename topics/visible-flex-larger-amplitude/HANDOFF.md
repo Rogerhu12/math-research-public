@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root最后真实终端pull/rebase至`b36d3c29e3d45ddb5022b91afe241b5090101441`，62普通推送`177168a501c21362d1742fd5967cfe505ff910e3`已成功。2026-11-28 23:30:42 UTC平台执行器unavailable，按根§8小文本API继续；云核至`f9dd68aacb3de7ecadf479ad38a6c26d695582ab`（非pull），双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec无变。恢复后即真pull，至少每小时真pull并仅读新增diff；活runner各自真pull如下。§16已读bb51f8b6，新派gpt-6.2-astra/ultra/fork none。
+root最后真实终端pull/rebase至`b36d3c29e3d45ddb5022b91afe241b5090101441`，62普通推送`177168a501c21362d1742fd5967cfe505ff910e3`已成功。2026-11-28 23:30:42 UTC平台执行器unavailable，按根§8小文本API继续；云核至`b36f3df84f9dd65f94c430ed7b4e436f68ba7ee3`（非pull），双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec无变。恢复后即真pull，至少每小时真pull并仅读新增diff；活runner各自真pull如下。§16已读bb51f8b6，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 

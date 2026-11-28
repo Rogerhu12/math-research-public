@@ -162,3 +162,7 @@
 ## R798：有限完整Bour环带与三个真实闭环面接合
 
 [完整证明](R798-finite-closed-bour-annulus-and-three-embedded-torus-completions.md)。新固定Bour环带全三Gram准确、完整周期与有限stroke已给，但原两边link=1不能分别封两个盘。三种真实闭嵌入环面接合的各自握/度量范围逐一证明；最佳准确前域与一个完整g分量、握>.58、held>.522、非零商距不代另两Gram/全reach。薄闭合的真实厚度上界保留，不再把薄参数调幅当完整候选。
+
+## R802：宽凹端口的整个两turn传递与宏观闭guide
+
+[完整证明](R802-broad-concave-ports-two-turn-propagation-and-finite-closed-guide.md)。新宽凹固定g的初始整reach≥.1515、D<4.97；宏观闭guide嵌入、两整帽/唇准确、握≥1.4、held>1.08与非零商距明证。任意固定ε的真实单侧Cauchy解贯穿quarter/中央/另一quarter，但无ε→0统一相幅。指定双帽使中央m=0不可能，真实混合项积分下界保留；两真roll的完整g及宏观全厚仍欠。
