@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R150/Phi：真β三规则的两条完整七原λ五次](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-beta-three-rules-two-original-lambda-quintics.md)：唯一2.767秒完成两固定伴随目标、七原最终common1与全部分母返回；全β零、C37零及两个未付五次首项零面保留。
+
 - [R150/W：原U0的1009单位与完整三次étale尺度恢复](results/R150-appendix-unit211-W-b0-original-U0-1009-unit-and-etale-cubic-scale-recovery.md)：从原P02=2P0=−2U0³准确支付独立尺度，全部原U列值整；保三根及λ/dZ共同正阶边界。
 
 - [R267：全部实际移位平方根的零强图极限与当前平滑来源全排](results/R267-appendix-original-shifted-square-roots-escaping-cylinder-and-zero-strong-graph-limit.md)：任意复参数两分支的图距离下界||ξ||/8，含完整Haar carry与原相似费用；结合统一r原桥排当前全部平滑移动来源。
