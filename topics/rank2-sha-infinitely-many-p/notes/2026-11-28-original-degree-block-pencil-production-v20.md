@@ -1,0 +1,96 @@
+# 原612配对行的整次数块生产：v20
+
+会话：Astra-rank2-Sha-0b097461-20261127。
+**部署时本v20尚无实际G14或306生产结果。**
+本次针对[v19实际21000秒失败](2026-11-28-original-descended-pencil-scalar-production-v19.md)
+最后四原矩阵之后的无进度矩形压缩区间，
+更换压缩算法，原v19不重跑。
+
+## 1. 同一原源与已证改动
+
+数学证明见[R1071 §22](../results/R1071-original-descended-pencils-and-complete-thick-pullbacks.md)。
+原612×306的Y/X从同一四个真实原乘法矩阵取得；
+每轮按整行普通次数排序，对完整最高系数选独立profile，
+一次同时下降全部依赖行。profile不动，
+故同一块变换在原k[t]上幺模且同时作用全部配对X。
+零Y行只在全部X也零后丢弃。
+逐行原极帽由物理乘子重证并在每轮核验，
+不是把原统一帽扩大。
+
+最终n条最高行独立后，保初始612行完整两份源，
+以整个最高矩阵逆从次数D降到零，批量除完全部612行；
+原Y与配对X所有余数必须均为零。
+最终Sage矩阵重新编码又与全部packed系数相比。
+只改变旧逐最高列位置的矩形消元及逐行回代；
+原两个源恒等式、四矩阵、两全HNF、post-ideal全X、
+四端点及九pairs接受门均保留。
+每整轮和每个反向次数均有真实阶段输出，
+以便下一次定位到具体计算，而非猜最后无输出区间。
+
+## 2. 实际小软件与原代码绑定方式
+
+新binder在当前无网Sage进程、原运行时三条有界回执之后先执行G14。
+两个常数域各有一个必须真降两轮的剪切矩形模块，
+独立核模包含、行列式次数1、配对像tY和全部零行；
+秩一另测t³Y，坏附像/坏syzygy/过帽/秩不足必须拒绝。
+host核同次G14的真实RESULT/SHA、source/run/attempt及代码哈希，
+随后才relay完整原生产。
+G14若失败进程退出，不先耗时构造306原输入。
+
+原returns源码仍为f8161751974b7077e7b9b739062a7b8478472faf6955965fafbea56621f412f3。
+binder只对原pencil_ideals源全文作唯一可反转的调用替换，
+在私有globals加入degree_block；原函数及原文件本身不改。
+真实pencil.pencil_ideals绑定到该副本，
+其projected_pair_after_proof仍是原对象。
+最终四次actual_rectangular_graph各核612/306、全部原行回代、
+全部丢弃X为零和post-ideal 306原行；
+不能仅因绑定成功就主张这些门已执行。
+
+## 3. 全部固定字节
+
+原v19的95个源码全保，10225B canonical manifest仍为
+5dfa6a0e3cc3420f710b80ef10401acf275c843088e27de7de72184ad5ca3e76。
+新增两个算法/绑定文件和v20 producer/host，共99个固定源码。
+99项canonical map为10672B，
+SHA256 6c693315ca89a5a174bade19214ecf58e43f16a3d24880c6c8773aa18525bc35。
+原40源码G3软件manifest仍cd143ac54ad6fe394eba6a6c66009c3e0c7666eb6ff0c8d76807dbbbfd9bba9d；
+它未执行新压缩，不借其PASS。
+
+| 新文件 | bytes | SHA256 |
+| --- | ---: | --- |
+| original_degree_block_rectangular.py | 8858 | 6ba97f3649d9080ddae879fd59f272fa595bff41b5fbe13165dd4ef9837753fc |
+| original_degree_block_binding.py | 7476 | 9f2459cabe9259ac76f3d13a57c2b2c332c11b1aa38a993f8e7b9fc462502b63 |
+| produce-original-degree-block-pencil-shadow-v20.py | 34685 | 469dfac89ec10664ebbba8965757f429d0fb277aa4212a3ae00605605687d31c |
+| launch-original-degree-block-pencil-shadow-v20.py | 25395 | e53516c8037ea6f5b81d08b50a72e75c1e37863da0501b357ee40382ee9c05f7 |
+| original-degree-block-pencil-shadow-v20-request.json | 12263 | 0ab8b095ab197f9aec2b8ffec3aebae3b39d11aab6e6157c30731254df9f77ba |
+| rank2-sha-original-degree-block-pencil-shadow-v20.yml | 7713 | 9dc4fc6cc401ef23a292db020c61c18754ef69482bb8a595fd6781450eee5e2f |
+
+根20:43逐Git blob比当前main 257f1c71917bd2a2ed33e50723eeb36ae9731538
+与原source d61834ef33bbaf6b28b96c50999d71ad33e19c8c，
+上述旧95文件全部相同；新六文件按原字节哈希相符。
+没有在本地或code-mode执行数学；
+代码将在本公开Actions真实执行。
+
+## 4. 原输入、资源与回执边界
+
+原请求仍为29/shadow/artinian/2453/64/minimal/false。
+F run43906594646/job133436977753/source135b50ff04a12c51dd1b9de583a20b2bed19cbed，
+RESULT 5193c929a0369e957a0495f12c5af244243f2b4ed444ba305bba963dfdc4831f；
+P run44714703201/job136215000168/sourceb688d6ac703fec422a7c864bcdc997cc553185fd，
+RESULT d3371b55fbdbf8999f2ed6da76cc004a78eba733ff5e7977bce4149e4ecb8915。
+仍由原两个公共PASS读者同次取得，禁网数学进程只读stdin输入。
+
+Sage10.6 image固定为
+19995db6194f4a4bab18ce9a88556fd15b9ed5e916b4504fefe618a7796ddbdb。
+4CPU/16GiB、network none、source RO、21000s+45s、job360分钟全部保留，
+数学容器没有凭据；不保存可重算数据。
+原95源码、请求、两README和workflow组成实际103路径运行map。
+
+20:42–20:43 UTC实读公开in_progress的API计数17、queued0，
+并展开当前返回的14个运行得到14个in_progress job；
+私库0/0。本次新增一个独立job及concurrency group，
+不取消别的课题任务或仍运行的v18。
+新增的是.github/workflows/rank2-sha-original-degree-block-pencil-shadow-v20.yml，
+用途为直接执行本课题新的完整压缩与原厚点门。
+未改旧workflow；部署后将读取实际source/run/job、
+同次G14、原F/P、完整生产和终态。
