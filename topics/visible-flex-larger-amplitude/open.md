@@ -101,36 +101,24 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 
 ## 7. 当前完整求解与未付条件
 
-本节仅缩导航，§1–6原字保持。[87f72完整open前态](https://github.com/Rogerhu12/math-research-public/blob/87f72a2f57dcc7a7d2cb7fc0e78704b27b10ea34/topics/visible-flex-larger-amplitude/open.md)及旧固定链保全部原责任、源参、原预算、失败/未返/真pull；已刊proof/完整源码/ownnote不减。[43–55全部完整启动及逐条结论](results/INDEX-after-R770.md)有每个原任务的直接完整入口。
+## 当前研究与未付条件
 
-### 当前完整任务
+[完整结论及原启动索引](results/INDEX-after-R770.md)保留每一原证明、源/参数、实际点、原预算、失败与未返。此次只压导航，[7ffa413完整H](https://github.com/Rogerhu12/math-research-public/blob/7ffa4139d87c62db83baefdace360e9449b9cb7c/topics/visible-flex-larger-amplitude/HANDOFF.md)和[完整open](https://github.com/Rogerhu12/math-research-public/blob/7ffa4139d87c62db83baefdace360e9449b9cb7c/topics/visible-flex-larger-amplitude/open.md)保前态，不重做已登记结论。
 
-全部原启动、源/参、预算、实际点与逐条结论见[43–55完整导航](results/INDEX-after-R770.md)，各自完整ownnote与原报告继续。此次只缩导航，[87f72完整前态](https://github.com/Rogerhu12/math-research-public/blob/87f72a2f57dcc7a7d2cb7fc0e78704b27b10ea34/topics/visible-flex-larger-amplitude/HANDOFF.md)及旧固定链保全部历史/条件/真pull，不重做已登记结论。
+- R791/R793、56：同一预弯g，整个非圆中央/flare的准确小幅传递；两真roll和完整双头仍欠。21科学输入，原三族18stage+18transfer+三末网继续。
+- R787/R792/R794/R795：同一长壁g，双完整帽/真中央、双退化领口或Bour子午域已各明确；整体肩部三Gram和宏观全法球仍欠。57原38源/60报告，58原37源/48报告仍完整执行；R797/60的双负圆口整域求解待接，原数学与预算不缩水。
+- R796/59：新固定spindle g，整左帽+.006领口准确，宏观参考嵌入/held不授任意优化场；19科学输入、三族18stage+18transfer+三完整末验证已公开，实际run46196066872。见[原责任](notes/2026-11-28-R796-run59-complete-spindle-cap-and-three-full-families.md)。
+- R799：同R796 g全λ真实整周期10⁻¹⁹曲条，位置/frame闭合；裸W与对称限定障碍、裸场>.16混合误差不冒优化下界。整roll/全球待付，见[完整证明](results/R799-spindle-cap-periodic-isometric-continuation-and-forced-height.md)。
+- R801：[完整证明](results/R801-positive-curvature-grip-obstruction-and-thick-torus-with-negative-grip.md)严格排除旧正K开握经解析传播后所有精确C²大幅伙伴；另一个负K开握厚管guide全reach>.07、held>.509、两Gram准确，剩余g_ss仍欠。不扩反证到新输入或1e−6数值场。
+- 后续正向：R803真正宽凹口负握厚环面与61的完整双周期求解；R804预载自由帽/准确全中央仍须付四真roll；R805非中心三维端线仍须解完整双端PDE。各自新g和真正欠项不可混同。
 
-43/44/45各原两族全阶段继续；53是保44全部原预算的独立真实12物理jet+4逆坐标输运，44/45不动，未据早无tube分支报加速。47原140角色/32stage：首291f394、半步8e3194完整reach违约16.64809/7.78964均拒，四分步1ea6125实际进入，接受0。
+## 原运行的真实责任
 
-50/51/52/54各原三族18stage及三完整末验证继续。52原首次J幂错误exit1/零stage全保，仅同多项式乘法修正后24源真实PID2804恢复；51已核18源PID2857。54保R791同初g、两真腰口三坐标自由、整腰角矩/应力和真实握/见证；数值不得借参考全t法球。
+43、44、45已被平台取消：分别仅11/16、3/11、6/13原stage及无原末验证，不冒完成或推断取消原因。43/44旧继承坐标只留SHA，63/64明确新的零初值责任；64先未跑过的原tube3/4→8/9/10→末，再released新零5/6/7，63两新零11/12及13/14/15；原同点未返仍保。可重算原始坐标/完整状态依§15仅留runner，不上传artifact或切块。
 
-R780原四归一化roll研究继续，准确帽/中央与限定硬迹反证范围不扩。R787真长壁新g、两全曲帽/四全板准确，初reach>.1319、D<4.39、原guide全像held>.90；余下曲肩与晚全管仍欠，28源四族原24报告。55/R792同一R787 g，双全宽中央真六端IFT仅证小相位；32源四族原36报告，有限闭合修正真六jet收费，宏观全g/全管/held/商距仍欠。
+50、51官方success且各18stage+三末完整返回；50整Gram约.645–.693，不达标，51完整指标按实际原报告登记。R787四exit0全24报告、55四exit0全36报告均返回，最细层整Gram分别约426–2658和176–2811，未得完整等距闭面。52/53/54/56、57/58和R780继续。47原140角色/32stage按原报告真实回溯，不借旧run33同hash接受；后来点与退出只据本run记录。
 
-57/R794同R787 g，两完整退化入卷领口严格小相位宽.132；原.024/.048恢复钟与另.132/.16钟不混。38冻结源、四族三层60完整报告，真实native失败/全场Gram/两端边界收费，宏观全g和晚全管待付。[完整原责任](notes/2026-11-28-R794-run57-two-complete-incoming-collars-and-original-four-families.md)。
+已闭R777全30原报告/21输入，R774/49/40/46/48/R769/R771原终态保全；33–35取消、41/42失败不冒成功。R788中央准确小幅和R789“每材料纬线始终圆”受限刚性范围保持，不能扩至一般三维非圆场。
 
-56/R793同R791 g，真非圆中环可小幅准确穿全腰/两完整flare/左.30袖，真实两turn/帽匹配仍欠；短completion整管不授长completion。21源三族18stage+18transfer表、三完整末网保原预算。[全原责任](notes/2026-11-28-R793-run56-full-half-transfer-flare-and-three-original-families.md)。
+RET100H–Q原完整恢复链保持；[R25源/23整父](notes/2026-11-28-RET100R-complete-prepared-source-recovery.md)与[S107源/73整父](notes/2026-11-28-RET100S-complete-historical-source-recovery.md)完整原字恢复、原运行/未知范围不改；活输入、完整恢复父与唯一状态不退。公共§12不设重复独立机械准入，主要时间用于真正全g/全相/厚性。每完成一个有意义步骤立即普通推，继续open的下一真实欠项。
 
-58/R795同R787 g，贯通Bour扇区加两完整准确非平展帽；双帽.132法球不授全壳。37源四族三层原48报告，真实肩部与宏观全g/厚/商距仍欠。[原责任](notes/2026-11-28-R795-run58-complete-bour-caps-and-original-four-families.md)。
-
-59/R796新固定g，准确完整spindle左帽及.006领口、真实非平嘴口；宏观参考整嵌/held不授优化整场。原19科学输入、三族18stage+18transfer+三完整末验证保全部预算，λ12全g/厚仍欠，见[原责任](notes/2026-11-28-R796-run59-complete-spindle-cap-and-three-full-families.md)。
-
-R799同R796 g给全λ整周期真曲条10⁻¹⁹及真实位置/frame闭合；裸W高度/环境对称受限，特定裸场混合缺陷>.16不冒优化下界，见[全文](results/R799-spindle-cap-periodic-isometric-continuation-and-forced-height.md)。整roll/闭球尚欠。
-
-### 已闭范围与下一实际责任
-
-R777四exit0，ROOT全30原报告/21实际输入/三层全相核同，末整Gram2.73358–20.58844及K/端弦未付；独立帽小误差不代整球。R774原失败及恢复12整报告已闭，49/40/46/48/R769/R771各原终态保持，40点云非整网。33–35取消未返、41/42失败不冒完成；原任务不重跑。
-
-R788严格同R781 g贯穿全中央非平周期环、两口全jets及全部中央.045法球，但保证幅极小、两全头未匹配。R789只排“每原材料纬线始终圆”的准确/1e−6厚族，任意倾轴全像<.21<.2D，不排非圆自由场。R779–786/R791所有原证明、几何适用场与限制、固定非零缺陷不充精化等条件见[完整后续索引](results/INDEX-after-R770.md)，不重做。
-
-RET100H–P全部原字恢复链/完整父/原终态保持；N111整参/61父、O118整源/40父、P220整源/86父核过。Q86整源/146父/975保护及126触发路径全核同，26件完整可恢复表示净减659888B，普通入口与全部原字保[Q记录](notes/2026-11-28-RET100Q-complete-closed-source-recovery-and-root-audit.md)。R25已准备历史源用23整父/三完整编辑无损恢复，净减1,381,683B，原09/10取消未知范围不改，见[R记录](notes/2026-11-28-RET100R-complete-prepared-source-recovery.md)。S107历史源/73整父/22全文编辑保原字，净减4,119,522B，见[S记录](notes/2026-11-28-RET100S-complete-historical-source-recovery.md)。活输入、未来已准备输入、恢复父及唯一状态不得删除。每子问题完成继续open下一个，课题未达全README标准不得收尾。
-
-### 全部完成标准
-
-闭连通M、所有Ft C²嵌入、全t强C²；同一个固定g、整初像D，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射商距>0，所有t reach≥.03D，全relative metric算子≤1e−6。同g/全参数/全时间通过真空间、频率与时间精化到机器或原solver容差，多时刻完整mesh；固定小缺陷、换参数渐近、只完整帽/板/中央都不是完成。数值与严格存在之差必须明示，全部条件支付后再提高三比例。

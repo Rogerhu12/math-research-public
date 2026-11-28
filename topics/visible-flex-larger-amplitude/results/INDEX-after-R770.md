@@ -118,3 +118,7 @@
 ## R799：spindle全周期薄曲领口与必须改变的高度
 
 [R799完整证明](R799-spindle-cap-periodic-isometric-continuation-and-forced-height.md)：同R796 g、所有λ∈[1,12]的真实整周期10⁻¹⁹曲条（含位置/frame闭合及C²拼合），裸高度延长、环境对称及特定裸场>.16误差的限定障碍；完整roll/整球仍欠。[完整范围说明](../notes/2026-11-28-R799-true-periodic-collar-and-forced-height.md)。
+
+## R801：解析正K握持传播与独立负K握厚环面
+
+[完整证明](R801-positive-curvature-grip-obstruction-and-thick-torus-with-negative-grip.md)从C²真实Darboux方程/部分Legendre变换证明解析传播，排旧完整纬线握的所有精确伙伴；新独立guide整reach>.07、held>.509、握径>.446且δE>.2545，只有两Gram已付，g_ss仍欠。[完整源](../scripts/resume_20261126/r801_negative_grip_preloaded_track_torus.py)。
