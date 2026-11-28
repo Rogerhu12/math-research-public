@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原 Hahn 第一个 Cauchy 矩的精确消去（已证明，R1227）**：[R1227](results/R1227-original-Hahn-first-Cauchy-moment-elimination.md)原有理证书 $q(r)=r^2(r+1/3)/(r-1/3)$、两端0/−1/12给 $M_1=9u_{N+1}/8-15\mathcal U_N/8$，遂 $J_N=11u_{N+1}/18-\mathcal U_N/18-M_2/9$。e=0时M1单位，最后M2仍保；未加J_N=0条件。
+
 - **原 Hahn 第二极带与所有有理系数递推的四阶下界（已证明，R1226）**：[R1226](results/R1226-original-Hahn-second-residue-band-and-recurrence-order-bound.md)真实J的整条第二极带给明确 $S_j$，其生成函数是原不可约 ${}_3F_2$ 的二阶像再乘$(1-z)^{-3/2}$，全三维在z=1的monodromy为−1。自足indicial维数界迫任一J递推阶≥3，结合原多项式右因子得任意W递推阶≥4。旧τ3运行仍是timeout；不宣τ4存在或原双零排除。
 
 - **原 Hahn 右因子输出的完整单核与标记单和（已证明，R1225）**：[R1225](results/R1225-original-Hahn-right-factor-single-source-and-marked-sum.md)真实 $J=\mathcal HW$ 经完整r证书（含s=0上端）消掉(5/3)分母；原M=N+1内层可求和，得 $J_N=\sum_{0}^{N+1}u_r C(r)$，$C=-1/3-4/[27(r-1/3)]-1/[9(r-2/3)]$。全部端点与units保留，e=0仍剩两Cauchy矩，W_N=0不添W_(N+1)=0。

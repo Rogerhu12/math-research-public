@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：1ba38e1d04c8c4614d3d82483e75d2ddddc10feb**（2026-11-28T22:21:58Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：76fa6e89bb72f322a076ee0e9c3a671a8bbc5daf**（2026-11-28T22:24:52Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
 
@@ -23,11 +23,13 @@ H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Rel
 原 Dixon/quadric/Hermitian 的全部原尺度和已付窗口沿[完整前态](handoff-archive-2026-11-28-before-actual-pure-image.md)；指定 $e/K_4$、114余项/$b_6$ 和实际共同零仍开。
 [R1194 §§1–9.15](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)：原两零等价 $P(1/4)=Q(1/4)=0$，完整 Whipple/调和/Green/安全 Newton 矩已付。首极带迫任何 $W$ 递推 $L=QH$，$H=(K+5/3)^2E-(K+3/2)(K+7/6)$，且 $Q$ 仍多项式；下一极给 $pJ_{m-1}=(-1)^m2(m!)^2/[9(4/3)_m(3/2)_{m-1}]$ 单位与 leading 必含 $(3K+3\tau+2)^2(2K+2\tau+1)$。没有支付原双零排除。
 
-[原 WZ 失败回执](notes/2026-11-28-original-hahn-double-wz-bounded-attempt-receipt.md)：run46182457620/job141094852232；τ1/2有限ansatz无末shift证书，τ3在3510.180461459秒求核中断，τ4未试；不重跑。[curl规范](notes/2026-11-28-original-hahn-double-wz-curl-gauge.md)已由run46188811427/job141114685245真推8395767ce27a4cdda04d902a5342029b63a579a3；两实际pull为d240be5c…/20:54:35.311967和4a1c4f70…/20:54:51.018432UTC，两README空差异，attempt1。新纸面J单核/下一极带正在逐条发布，未把旧timeout改写成无核。
+[原 WZ 失败回执](notes/2026-11-28-original-hahn-double-wz-bounded-attempt-receipt.md)：run46182457620/job141094852232；τ1/2有限ansatz无末shift证书，τ3在3510.180461459秒求核中断，τ4未试；不重跑。[curl规范](notes/2026-11-28-original-hahn-double-wz-curl-gauge.md)已由run46188811427/job141114685245真推8395767ce27a4cdda04d902a5342029b63a579a3；两实际pull为d240be5c…/20:54:35.311967和4a1c4f70…/20:54:51.018432UTC，两README空差异，attempt1。新纸面J单核/下一极带已由R1225–26发布，未把旧timeout改写成无核。
 
 [R1225](results/R1225-original-Hahn-right-factor-single-source-and-marked-sum.md)真实 $J=\mathcal HW$ 经完整r证书（含s=0上端）消掉(5/3)分母；原M=N+1内层可求和，得 $J_N=\sum_{0}^{N+1}u_r C(r)$，$C=-1/3-4/[27(r-1/3)]-1/[9(r-2/3)]$。全部端点与units保留，e=0仍剩两Cauchy矩，W_N=0不添W_(N+1)=0。
 
 [R1226](results/R1226-original-Hahn-second-residue-band-and-recurrence-order-bound.md)真实J的整条第二极带给明确 $S_j$，其生成函数是原不可约 ${}_3F_2$ 的二阶像再乘$(1-z)^{-3/2}$，全三维在z=1的monodromy为−1。自足indicial维数界迫任一J递推阶≥3，结合原多项式右因子得任意W递推阶≥4。旧τ3运行仍是timeout；不宣τ4存在或原双零排除。
+
+[R1227](results/R1227-original-Hahn-first-Cauchy-moment-elimination.md)原有理证书 $q(r)=r^2(r+1/3)/(r-1/3)$、两端0/−1/12给 $M_1=9u_{N+1}/8-15\mathcal U_N/8$，遂 $J_N=11u_{N+1}/18-\mathcal U_N/18-M_2/9$。e=0时M1单位，最后M2仍保；未加J_N=0条件。
 
 ## O2：原Gaussian全good-mask
 

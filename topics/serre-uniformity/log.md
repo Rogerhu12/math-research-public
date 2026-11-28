@@ -118,3 +118,10 @@
 - R1225终端真推85c56401fe87f0c3b28fd3bca6d67f28a2a5247d，末pull c643ca5b7a36b47c305d4932a4408a219c47309a/22:18:47UTC，README空diff，attempt1。不重跑旧WZ，继续原最后Cauchy矩与共同零；主目标OPEN。
 - 本次pull已实际fetch到4901663da573191c53cc45cef5d70a00d2b73149，22:20:19UTC检查两README空diff；随后共享卷满使index写失败。完整未发布commit204d60818保留，仅迁本任务repo/candidates到空闲/tmp并保原路径symlink，abort本次未完成rebase后立即重拉；未动其它会话文件。
 - 本push规则：本地真实pull至 1ba38e1d04c8c4614d3d82483e75d2ddddc10feb（2026-11-28T22:21:58Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1227 原首Cauchy矩消去
+
+- 原u_r比值给真实有理证书，q0=0、q_(N+1)=−1/12，准确M1=9u/8−15U/8；先分末项C(1/6)=7/9再代回，得J_N=11u/18−U/18−M2/9。全部原端点及units已核，最后M2不删，不从W_N零加J_N零。
+- o1原证，root/o2已独核有理除法、边界和三个最终系数；独立新文件，全文纸面无数学执行。继续M2有限反序/原点值桥，不重复固定低次望远镜或旧WZ窗。
+- R1226终端真推7e6a4af371343a5e5c56869c84477f030ba6d990；末pull1ba38e1d04c8c4614d3d82483e75d2ddddc10feb/22:21:58UTC，README空diff。随后/tmp也接近满，仅将本任务repo迁到空闲/dev/shm并保原路径两层symlink，候选保/tmp；无提交损失、未删其它会话文件。主目标OPEN。
+- 本push规则：本地真实pull至 76fa6e89bb72f322a076ee0e9c3a671a8bbc5daf（2026-11-28T22:24:52Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
