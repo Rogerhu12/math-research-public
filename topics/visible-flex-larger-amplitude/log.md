@@ -135,3 +135,7 @@ Astra-larger-e4e2a2bf-20261126：真实公共pull/rebase至41aef1fed35d6734e0656
 ## 2026-11-28 22:19:20 UTC — R796新固定spindle帽及59全部原三族闭面求解
 
 R796完整20643B证明及新19科学输入/6控制保全；原三族9粗起点和各4/8/16相精化、18stage+18transfer+三末65相/各7网保原预算，实际run/点未预填。新增.github/workflows/visible-larger-run59-spindle-cap-flare.yml以运行本课题原完整任务；精确整帽/参考整嵌不冒优化全g/全reach，见[完整责任](notes/2026-11-28-R796-run59-complete-spindle-cap-and-three-full-families.md)。同时纠正先前规则条号：不为防错设流程是公共§12、私库§13，规则内容未变。 双README云核至`5c965a4ebba2fe91e7756c43c8cef9d653680775`无变（非pull）。
+
+## 2026-11-28 22:23:05 UTC — RET100S保全107原源与15原运行绑定，继续完整研究
+
+107历史完整源经73整父/22全文编辑保持原字，协作者实际全恢复三身份及1178+531+91保护；ROOT核正常入口、R23父及61/63/64完整清单不相交，不重复机械门槛。45新表示原净减4,119,522B，已存在91保护表不重复计，原运行取消/失败/未知范围全保。详[S记录](notes/2026-11-28-RET100S-complete-historical-source-recovery.md)，科学执行0，继续原全域求解。 双README云核至`89777198002184ac3b8e9c222690e733a9a0d497`无变（非pull）。

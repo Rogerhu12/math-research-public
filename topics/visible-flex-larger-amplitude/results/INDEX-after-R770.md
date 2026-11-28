@@ -110,3 +110,7 @@
 ## R796：平面嘴口限定刚性与有限准确spindle整帽
 
 [R796完整证明](R796-planar-mouth-rigidity-and-a-finite-exact-spindle-cap.md)给新固定g完整球帽/领口、整个参考嵌入与宏观几何；大λ整面g/厚仍欠。[Run59原三族18stage+18transfer+三末网](../notes/2026-11-28-R796-run59-complete-spindle-cap-and-three-full-families.md)保全部预算与真实收费，不能借参考厚度给优化场。
+
+## RET100S：107历史源的完整可恢复表示
+
+107完整原源/73完整父/22全文编辑，45新表示原净减4,119,522B；原15运行/触发和全部未知范围保持，S不碰R23父或61/63/64输入。详[完整记录](../notes/2026-11-28-RET100S-complete-historical-source-recovery.md)。科学执行0。
