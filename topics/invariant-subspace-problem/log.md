@@ -181,3 +181,9 @@
 - 正文3829029a/8669B/SHA765385cc；冻结新源9a1f2cff/29183B/SHA23596b36及input442a96cc/7749B/SHA4d14e3a7首次发布。28个2×8 minor加F回六原，固定F/NormL唯一k投影和全部整u域同k返回，120s1GiB/outer135，尚未数学执行。
 - 新增课题外.github/workflows/invariant-subspace-8542-w-f-minus-u-positive-two-generator-original-minors.yml，复用已刊focused driver，只workflow_dispatch且本次推送后派发一次，Python3.12.14/flint0.9、零执行依赖，旧目标不重放。
 - 2495已在run46202316886/job141157069871推84ceb851；公库23:35:40 pull02b8f657、私库23:35:39 pull652b66d69，两根及题规无变/QUEUE进行中。本条继续真实pull/rebase，f0与β0新原关系继续，普通ISP未完成。
+
+2026-11-29 07:43 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 2490：f0纯证新独立正文2551388381ca236c4b62cb1157020d88778bde6c，12523B/SHA c779949d2b090fdbca755bb916c611829f15e9cf4f0f4328f918a38e8fd1b0f2；它不是失联8837B草稿的字节恢复，无新数学执行。
+- E0后真3mean二次头det−16b³p/q²旧单位；N0常数(1−u)T0、完整Pjet与b0给同S全部仿射恢复，H及全部新头零不倒；原平方组合共轭平均生成首一S²。
+- 六原及S倍12列双向原标签完整，真二元环境得固定权纤维≤2含幂零；不付全权有限支持、funit、几何free或未列矩阵轨道。继续新同S原minor与A1中心原图。
+- fu2500推6ded41e725abcdde6f46c7d5cade76f91529a9a8并仅派发一次；数学run46202593551唯一86.712312546秒/65288KiB/0、48记录、全九域排完、stdout79425B/SHA498c9e87。实际pull3b39c953于23:39:03两README无变。结果完整稿继续发布，普通ISP未完成。

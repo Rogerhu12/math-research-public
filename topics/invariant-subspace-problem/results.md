@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R150/W：整个f0剩余图的原单位二次头与六原十二列](results/R150-appendix-unit211-W-b0-f-zero-original-mean-unit-quadratic-head-and-monic-two-environment.md)：完整三mean头矩阵全图可逆，旧单位仿射恢复与共轭平均给首一S²；真自由二元环境内十二列精确呈示，固定权纤维长≤2含重根。未付funit或权支持有限性。
+
 - [R150/W：整个fu剩余图的真均值单位及同v首一二次](results/R150-appendix-unit211-W-b0-fu-residue-complete-mean-units-and-same-v-monic-two-environment.md)：完整mean付θ/r0/H/v，F与qv双向返回；NP仿射恢复λ/T，四原条件及v倍真2×8呈示、全部minor有普通原来源。尚未排空；登记唯一新计算源/输入。
 
 - [R150/Phi：整个β0支的有限权支持与七原长度22260](results/R150-appendix-unit211-Phi-zero-corrected-beta-zero-new-mean-pair-finite-weight-support-and-length-22260.md)：唯一15.493秒完整十二列及两固定λ投影全回七原式；总53/70互素权式给Artin长3710，六生成满射给22260且含权幂零。全共同纤维保留，非排空；失联回执以明确阶段摘要保存。

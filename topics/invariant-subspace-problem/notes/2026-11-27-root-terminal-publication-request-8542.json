@@ -1,24 +1,19 @@
 {
-  "message": "ISP: prove full fu mean units and publish first same-v original field input (AI-assisted)",
-  "parentCommit": "4077a1d1dc4ebbb359b6bad936e8307a074a7b36",
+  "message": "ISP: prove f-zero original unit quadratic head and exact twelve-column quotient (AI-assisted)",
+  "parentCommit": "1634560c14b82a43a5d7f2f1e5365d7a825b7bc9",
   "rulesGitBlobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
   },
   "allowedPaths": [
-    "topics/invariant-subspace-problem/results/R150-appendix-unit211-W-b0-fu-residue-complete-mean-units-and-same-v-monic-two-environment.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-unit211-W-b0-f-minus-u-positive-two-generator-original-minors-8542.py",
-    "topics/invariant-subspace-problem/notes/2026-11-29-unit211-W-b0-f-minus-u-positive-two-generator-original-minors-8542-input.md",
-    ".github/workflows/invariant-subspace-8542-w-f-minus-u-positive-two-generator-original-minors.yml",
+    "topics/invariant-subspace-problem/results/R150-appendix-unit211-W-b0-f-zero-original-mean-unit-quadratic-head-and-monic-two-environment.md",
     "topics/invariant-subspace-problem/HANDOFF.md",
     "topics/invariant-subspace-problem/open.md",
     "topics/invariant-subspace-problem/results.md",
     "topics/invariant-subspace-problem/log.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-W-fu-monic-two-first-input-2500-8542.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-W-fu-monic-two-first-input-2500-8542.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-W-f-zero-monic-two-original-2490-8542.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-W-f-zero-monic-two-original-2490-8542.md",
     "topics/invariant-subspace-problem/notes/2026-11-27-root-terminal-publication-request-8542.json"
   ],
-  "dispatchWorkflows": [
-    "invariant-subspace-8542-w-f-minus-u-positive-two-generator-original-minors.yml"
-  ]
+  "dispatchWorkflows": []
 }
