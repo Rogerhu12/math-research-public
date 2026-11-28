@@ -33,7 +33,6 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 并行47规则核查：2026-11-28 20:34:57 UTC，真实pull至`b360a4f186e6b9fef2506bc2a8e0c66ab37c5af0`，双README无变化。
 <!-- visible-larger-parallel-47:end -->
 <!--run45-coframe-phase-->45 [实测](notes/run45-coframe-phase-46163490136-1.json) 双README真pull c0bbc76844845379771d5e5700340909084d9100
-<!--run44-shared-rim-phase-->44 [实测](notes/run44-shared-rim-phase-46160123014-1.json) 双README真pull 8948c1839ad51b787ffe69b078f445d47857dc5f
 <!--r787-publish-->R787 [每次双README真读](notes/r787-preloaded-long-wall-fits-46185392774-1-reads.json) f60defdb06d07ae32f6fae71ae1e5bb888076bd9
 <!--r792-publish-->R792 [每次双README真读](notes/r792-run55-entire-rectifying-spheres-46185844571-1-reads.json) 516e9e33884e1dc2e67de932732b3fb932a057b3
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) a5f3c00fd21042cf4845fd1f3265db906b1b3f95
@@ -43,3 +42,4 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull ff85307e3037ba04b44fb36258a3dd036123b6d6
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 8a0942722294793369c369d442388cde98941023
 <!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull ad0c4cd7f298587448fd6457b4bbf842fd3b2254
+<!--run44-shared-rim-phase-->44 [实测](notes/run44-shared-rim-phase-46160123014-1.json) 双README真pull cad924dd8ff9f578e9589a70ccbf5058ba4d7658
