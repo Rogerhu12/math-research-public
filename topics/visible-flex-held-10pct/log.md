@@ -61,3 +61,7 @@
 [完整源及真实准备记录](notes/2026-11-28-tail-r98-complete-time-bound-collector.md)将已付prefix/cut/柱入口接到上下完整finite tail/deep/旋转内环/Cartesian三重帽，共11组件。全mode union/零模存在性、真实背景与mean/H/source、实际Span.provenance及两种真实完整定义壳保留；时间导数杀掉固定高度后仍先核原定义。完整Rθ、共同sθ与Cartesian图中所有Hessian连接项/混合重数/归一化及帽生成元均支付。真实三compile/help0，49项精确代数0，receipt6f20480f…；没有调用新BVP/native、重算旧尾或虚构own输入。仅完整同源覆盖后才发whole_surface/all_chart flags及三Fraction常数，此次没有实际M₂/Mg₂/Vg1、全时metric或完成声明。
 
 本条前完整H逐字归档于[交接档](notes/2026-11-28-handoff-before-complete-jacobian-storage.md)，SHA256 `0e111ee0cb34f914928792a31ca8bfc2d2dcee2cfc4303ff3fc1c0c1ee6044c1`；新H缩写已登记历史并保全部恢复锚与原链接。
+
+## 2026-11-28 — 同一完整固定场的独立线性时间数值与理想界入口
+
+[执行入口及实际准备回执](notes/2026-11-28-actual-linear-time-refinement-preparation.md)保全原4/5时间、27/50 held窗、全部模/mean和六jet，绑定真实完整R98三常数/schema/source/hash、实际完整定义两种合法壳及同atlas/帽/柱。不同n只改变同场时间插值，原CubicSpline源码不改；理想h²M₂/8、归一化一阶h²Mg₂/8及Gram代价独立报告，实际有限GL/舍入查询误差不伪装连续证书。原load_fixed_prefix的finite mean重建仍发生，明确记录其成本而不当新科学进展。真32221 compile/help0、1.09977s/62908KiB，receipt2945ab86…；当时producer尚未冻结如实保留，消费时核实际现源。没有载真场、调用BVP/native或执行时间加密；whole metric η仍未消费，不能声称数值收敛/完成。

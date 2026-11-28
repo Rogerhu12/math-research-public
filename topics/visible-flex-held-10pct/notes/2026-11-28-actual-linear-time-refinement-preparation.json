@@ -1,0 +1,45 @@
+{
+  "status": "linear_time_entry_prepared_for_declared_complete_R98_schema_no_actual_field",
+  "preparation_receipt": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-root-preparation/linear-time-entry-20261128-a/preparation.json",
+    "sha256": "2945ab860ad144cd3255f95e17d4c2fd68faaac7bab2d20337824f75a300a98b"
+  },
+  "actual_preparation": {
+    "scope": "Independent piecewise-linear time entry preparation only; no field or artificial accepted input loaded.",
+    "compile_returncode": 0,
+    "actual_help_returncode": 0,
+    "actual_command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_actual_linear_time_refinement.py",
+      "--help"
+    ],
+    "seconds": 1.099769759000992,
+    "maximum_child_RSS_KiB": 62908,
+    "sources": {
+      "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_actual_linear_time_refinement.py": "03322e427db3873a17311e4daadcea9a97c8a3746b0b0cebf304be5a5092c284",
+      "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_actual_time_refinement.py": "231a6726b6c4d3aecd4767dbcedd97889f3272a76f5407e8d9bf3fe57aad9364",
+      "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_actual_cartesian_prefix.py": "3e341d44b6c4a3976b266f7791e5a542447e39a3bfe6260bd7a6a92779224a0b",
+      "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_actual_closed_map.py": "ea1bd53b8a5ff8c23f68d1c08e49f47f688345050556ccd04277d31afd2afbc5",
+      "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_actual_prefix_continuous.py": "eb5ceef73221e761bf8de9d80e0e60454c2db19e794909a09f6859bcc157e323",
+      "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/material_circle_phase_contract.py": "dd09438764416d7e6e1f0093dda4b6146d412ca82d3df846703add4315bde2c9"
+    },
+    "whole_time_producer_frozen_at_preparation": false,
+    "whole_time_producer_checked_by_current_actual_ref_at_consumption": true,
+    "full_field_loaded": false,
+    "BVP_or_native_invoked": false,
+    "time_interpolation_executed": false,
+    "true_whole_time_bound_consumed": false
+  },
+  "note": {
+    "path": "notes/2026-11-28-actual-linear-time-refinement-preparation.md",
+    "sha256": "255313d838cc362381db9ee994961951eda7b6ceddda307544cd19cf50e71dbf"
+  },
+  "ideal_R98_bound_and_sampled_query_claims_separated": true,
+  "old_CubicSpline_source_or_preparation_changed": false,
+  "complete_endpoint_operator_metric_certificate_consumed": false,
+  "spatial_or_time_numerical_convergence_returned": false,
+  "whole_true_field_executed": false,
+  "readme_completion_claimed": false,
+  "original_finite_prefix_mean_reconstruction_required_by_query_loader": true,
+  "mean_reconstruction_claimed_as_new_scientific_progress": false
+}

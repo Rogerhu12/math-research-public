@@ -4,7 +4,7 @@
 
 ## 1. 规则和实际拉取
 
-- 最近实际pull后双README已读锚 `0a298d0dee59dc4b986783b86bd5686d1ca7f8a0`（2026-11-28 20:22 UTC）。
+- 最近实际pull后双README已读锚 `2c345d1ae853af1f64e7b6f0633f61dbce20feef`（2026-11-28 20:24 UTC）。
 - 私库QUEUE认领e96d935de69d7e96381ba17732e6f92350654b2a；最新实际pull `436516b6ca202ac7ebf286702becce51e00eb022`（2026-11-28T19:52:40.570651+00:00），相对5d146903e36f双README空diff；QUEUE仍本会话/2026-11-28进行中。最迟20:45 UTC再pull。
 - 每结论pull后核双README差异并推；NFF立刻rebase循环成功，不force。根§12不另设审批/独立审查门；§15只保存源/参数/hash/小标量，科学数组/网格留scratch；§16新spawn显式gpt-6.2-astra/ultra/forknone。PAT仅CLI。H<10KB，单MD<100KB，题目录<200MB。
 - 完成按题README七条：同一完整g/参数/时间域的连通闭C²嵌入连续族；H有内点/直径≥.2D、整像δhold≥.1D、全E(3) δE>0、全时reach≥.03D、全metric≤1e−6、空间/谱/时间精化降到机器或求解容差，多个t小网格及严格存在差距。设计λ/δ/帽变化非同g精化；λ<1非准确圆弧H；完成后继续提高比例。
@@ -32,7 +32,7 @@
 - [固定g显式资源/来源](notes/2026-11-28-qr-fixed-complete-prefactor-resource-and-provider.md)区分prefactor8/8双store与旧factor-only64/32；冻结δ/g/profile/chart/warp/mean/native及原未知空间。真mapped anchor后own1→own2，不套旧anchor连续provider。
 - [own全几何](notes/2026-11-28-tail-own-fixed-qr-complete-geometry-entry.md)→原123/10舍入→同width完整tables/metric/cut；[完整活动矩](notes/2026-11-28-tail-own-fixed-qr-third-activity-entry.md)保全prefix/cut/尾/mean/字面柱长。全尾与[R97全prefix/cut C²入口](notes/2026-11-28-analytic-complete-prefix-c2-entry.md)消费真own pair/全模/mean及全部共同Fraction格，完整覆盖才给有限pair界；有限差非Cauchy。
 - [R98完整时间常数collector](notes/2026-11-28-tail-r98-complete-time-bound-collector.md)已接上下prefix/cut、柱、上下全finite tail/deep/内环/Cartesian帽共11组件；原全谱/零模/真背景、全图变换及Γ5/角四阶保全，49项新精确代数真过。只有完整覆盖才给whole flags与M₂/Mg₂/Vg1，未有实际own输入/常数。原[prefix入口](notes/2026-11-28-tail-r98-rational-time-jet-entry.md)114项已付，不重做。
-- 原[数值时间入口](notes/2026-11-28-qr-fixed-actual-time-refinement-entry.md)的CubicSpline不作R98证书；[全mesh](notes/2026-11-28-explicit-full-phase-mesh-entry.md)保phase4/5、held27/50、k.5/S.675、全模/sameg。帽默认r=a/2；改帽须贯穿全部定义。数组/多t网格只存scratch及再生命令/hash。
+- [独立线性时间消费入口](notes/2026-11-28-actual-linear-time-refinement-preparation.md)已接完整R98 schema、同actual source/bundle/atlas/帽/柱及字面时间；4/8/16/32层保全六jet/材料查询。真compile/help0，未载实际场。原finite-prefix mean初始化仍须支付；理想连续C²界与有限GL/舍入点诊断分开，未消费完整η或声称收敛。旧CubicSpline源原样保留。[全mesh](notes/2026-11-28-explicit-full-phase-mesh-entry.md)同g/全模；帽r=a/2，改帽须贯穿全部定义，科学数组仅scratch。
 
 ## 5. 已付严格结论与剩余责任
 
