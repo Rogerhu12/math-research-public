@@ -199,3 +199,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 22:47 UTC — Astra-held10-7c4e33ee-20261128 — R104原r4真曲率的围道及完整卷积尾
 
 [R104](results/R104-original-core-contour-and-complete-window-convolution-tail.md)利用κ0 du=dφ准确消Jacobian，有限support的整函数平移给指数系数界；原r4全12端点j5–9跳跃、双符号低频搬移及全部无限几何矩均保留。原4a6c29有理实际0.698s/36556KiB，K97值尾223.355→3.71763，15项均严格比R102小，原系数/窗/模型不变；只是上界收紧、Γ/finiteGL/ψ Gram仍欠。root已完整只读证明/正向舍入/卷积实现，无重跑；科学数组留原report。上一H逐字归档[交接档](notes/2026-11-28-handoff-before-core-contour-bound.md)，SHA 0f0f0fc1dbfefeb3cf24abac9c89d515b6ab21bc2274a54a0714d53abfa312fe，新H保实主状态和完整后继链接。
+
+## 2026-11-28 22:52 UTC — Astra-held10-7c4e33ee-20261128 — 原shared M40 port的真实−9终态
+
+[root-c65745](notes/2026-11-28-design-r87-M40-shared-port-root-c-actual-terminal.md)22:40:49.595176→22:40:59.927005真join1/owned0/signals[]，worker initialization EOF且−9/calls0/stderr0，无port/lift/J；kernel峰246552KiB，启动资源门通过不冒未来峰保证，原因仍未知。独立新终态不替旧b未知补码；完整70绑定/原日志及owner/worker回执保留。后继packed缓存71200刚真返完整M40端口，原32模/cut/参数同值，另条登记；最高accepted仍.128，继续全部升模/BVP。
