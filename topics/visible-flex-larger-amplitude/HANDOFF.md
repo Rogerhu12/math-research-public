@@ -44,8 +44,8 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--run50-short-tube-->50 [实测](notes/run50-short-tube-46176264056-1.json) 双README真pull aba2939a9b60a5c319d9084d15358f25ee4fb572
 <!--r787-publish-->R787 [全部返回](notes/r787-preloaded-long-wall-fits-46185392774-1-index.json) [每次双README真读](notes/r787-preloaded-long-wall-fits-46185392774-1-reads.json) ed9a78215c249cd64f50d8a5f5b714007fa70cf6
 <!--run43-curved-fermi-phase-->43 [实测](notes/run43-curved-fermi-phase-46158532048-1.json) 双README真pull 3013542e0b836236de7499a045ff43ce61df8a2f
-<!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull c2c558fb7341012ead55696d85d210611e2edb28
 <!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull be9a827a952d099c22f80ad42c10eaa79909f436
 <!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull 38ff568b5a4900b25f01f528f81e8cd3bfc51ddd
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull ca9bf7ab25bafd928e41ab065bf3fd660a50d0b6
 <!--run51-circular-free-ring-->51 [实测](notes/run51-circular-free-ring-46178008636-1.json) 双README真pull 96ec9e03dc2e6ad601b9ce5e353260f931c599af
+<!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 5bd532beb9a84d24bfcc1caaa2690042b608e1d5
