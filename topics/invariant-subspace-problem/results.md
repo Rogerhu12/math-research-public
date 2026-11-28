@@ -38,6 +38,8 @@
 
 ## 新增结论
 
+- [R267：移动来源平方误差预算、原稳定闭根与精确最小二乘入口](results/R267-appendix-moving-source-square-error-budget-stable-roots-and-exact-least-squares.md)：两原输出强收敛及ε||f_n||²→0给完整稳定域；同奇偶直接超不变。加权同Ω曲线允许来源o(1/|s|)，原H+真逆给固定q精确m_s(q)，趋零尚未付。
+
 - [R150/W b0：整个Ast正阶排除与Ast、κ整单位](results/R150-appendix-unit211-W-b0-entire-Astar-positive-exclusion-and-1009-integral-unit.md)：含精确Ast0的全约化后，f82e唯一0.078420836秒从完整q2/R6/N5构造14/20/14次三标量、全三原返1；付Ast及κ单位，全部T/D零保，未提前付µ整。
 
 - [R150/Phi第二头：真E1/N1同t范数与新非零五原权支持](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-true-E1-N1-same-t-norm-nonzero-original-weight-support.md)：5d1真9.98456543秒返回RN两原身份及五固定基倍，普遍adj给Gwt∈五原理想；整矩阵点det880证非零，度界253/137/总262，完整G0及与F共同曲线保。
