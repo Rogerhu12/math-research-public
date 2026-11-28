@@ -1599,3 +1599,212 @@ $$
 $$
 (AX12)–(AX14)把下一步比较固定到一个明确原有理源的完整代数系数，
 仍未证明通常全$\Sha$坏时它消失。
+
+## 42. 第五幂固定张量与普通完整曲率的一维Cartier读者
+
+**已证明。** 取同一原标记及同一倒数点，改用
+$b_T=\varepsilon_T\lambda_T^5$。这些固定权确实在$K$上线性无关，
+故§34–35的正上密度结论适用。其普通全分裂曲率可准确化为一个
+全局全纯Cartier标量，包含固定补偿而没有未说明的变参单位。
+本节不把该标量的全局描述等同于原$\Sha$坏条件。
+
+### 42.1 固定权的严格独立性
+
+记号沿§35，$\varepsilon=\rho=\varepsilon_{17}$，
+$\lambda_T^2=x_T$、$Q_T=(x_T^{-1},y_T/\lambda_T^3)$。
+取$\lambda_{uT}=u^{-1}\lambda_T$，则
+$$
+ b_{uT}=u^2b_T,\qquad Q_{uT}=[u^2]Q_T.
+$$
+另换平方根仍同时改变$b,Q$的符号。
+从每条原$\mu_6$轨取一个代表。
+将复格同尺度缩成$\mathcal O_K$；所有$x_T$与
+$\wp(t/\mathfrak f)$只差一个共同非零因子，
+$\mathfrak f=34\delta$、$|\mathfrak f|^2=3468$。
+取Voronoi最近代表，$r=|t/\mathfrak f|\le1/\sqrt3$。
+
+沿§31的同一六角格估计，$|G_{6k}|<8$，故
+$$
+ \left|\wp(z)-z^{-2}\right|
+ \le8r^4\,\frac{5+r^6}{(1-r^6)^2}\le44r^4.
+$$
+函数$(1+44u)^{5/2}$在$0\le u\le1/27$的端点弦给
+$$
+ |\wp(z)|^{5/2}\le r^{-5}+300r .
+$$
+唯一单位轨$r=|\mathfrak f|^{-1}$的绝对值至少
+$|\mathfrak f|^5-110/|\mathfrak f|$。
+其余轨的绝对值总和至多
+$$
+ |\mathfrak f|^5\bigl(\zeta_K(5/2)-1\bigr)
+       +300|\mathfrak f|^2/\sqrt3.                            \tag{AY1}
+$$
+每个Eisenstein整数理想只有六个生成元，故按$\mu_6$轨计数给第一项；
+第二项用了更宽的$|\mathfrak f|^2$个代表上界，边界选择不影响它。
+交错Dirichlet级数给$L(5/2,\chi_{-3})<1$，且
+$$
+ \zeta(5/2)-1
+ \le2^{-5/2}+3^{-5/2}+\frac23\,3^{-3/2}<0.4.
+$$
+由于$|\mathfrak f|>50$，(AY1)严格小于单位轨的下界。
+
+若存在非零$K$线性关系，取绝对值最大的系数。
+§31原CM射线作用在这些六轨代表上可把对应轨送到单位轨；
+$G_K$固定所有关系系数，$\varepsilon$、平方根符号及$\mu_6$重标
+只增加绝对值为一的因子。单位轨严格支配全部其余项，矛盾。
+所以这些$b_T$在$K$上线性无关。
+全部$Q_T$仍是§20已证非挠的同一批点，
+不是新猜测的非挠输入。
+
+### 42.2 全Galois母量及两型共用的显式核
+
+在含全部标记和平方根的固定正规域$M$上，
+以$b_T/b_{T_1}$补齐$M/K$基，构造§34的同一个积联络。
+按原角色重标，有共同$\kappa_\sigma\in\mu_6$使
+$b_{\sigma T}=\kappa_\sigma\sigma b_T$。
+全部曲率分量因此仍为同一个完整数的非零单位倍：
+$$
+ \mathcal N_p^{(5)}=\sum_T b_T^pG_p(Q_T).
+$$
+令$S$为全部惰性与$M$全裂普通素数之并，
+$d=[M:K]$，剔除有限坏素数。§34–35遂给
+$$
+ \limsup_{X\to\infty}\frac1{\log X}
+ \sum_{\substack{p\le X,\ p\in S\\\mathcal N_p^{(5)}\ne0}}
+       \frac{\log p}{p-1}\ge\frac1{2d(d+1)}>0.                 \tag{AY2}
+$$
+不预设这些非零素数落在哪一个素型。
+
+对$p=6n-1$或$6n+1$，定义同一个特征零有理系数多项式
+$$
+ Y_n(y)=-y\sum_{j=0}^{n-1}\binom{-1/2}{j}(y^2-1)^j.
+$$
+它满足
+$$
+ Y_n(\pm1)=\mp1,\qquad
+ Y_n'(y)=-(2n-1)\binom{-1/2}{n-1}(y^2-1)^{n-1}.
+$$
+(AR7)直接给全域恒等式
+$$
+ \lambda^pG_p(Q)=Y_n(y)\pmod p.
+$$
+平方根变号时$Q$取负，两者相消；原边界常数在两种素型均为单位。
+因此
+$$
+ \boxed{\quad
+ \mathcal N_p^{(5)}
+     =\sum_T\varepsilon_T^p x_T^{2p}Y_n(y_T),\qquad
+ \mathcal N'_p
+     =\sum_T\varepsilon_T^p x_T^{-p}Y_n(y_T).
+ \quad}                                                       \tag{AY3}
+$$
+第二式是§41的逆平方根母量。
+这是同一低极核在全部原标记上的真实两种权，
+没有假设惰性时各标记在$\mathbb F_q$。
+
+### 42.3 普通全分裂处的完整物理系数
+
+以下$p=6n+1$在$M$完全分裂，$h=(p-1)/2=3n$、
+$a=a_p(E_1)\bmod p$；全部标记、规范$X$、角色与平方根都在同一个
+$\mathbb F_p$中。
+令原单列
+$$
+ f_\varepsilon=-\sum_T\varepsilon_TK_T
+       =\sum_T\frac{\varepsilon_Ty_T}{x-x_T},\qquad
+ \eta=f_\varepsilon\omega.
+$$
+原中央值$\sum\varepsilon_TX_T=0$给上述常数正规化，
+$\mu_6$另给$\sum\varepsilon_Ty_T=\sum\varepsilon_Tx_Ty_T=0$。
+置
+$$
+ A_j=\sum_T\varepsilon_Tx_T^{3j-1}y_T\quad(j\ge1),\qquad
+ X_3=\sum_T\varepsilon_Tx_T^3X_T .
+$$
+新权$w_T=b_T/\lambda_T=\varepsilon_Tx_T^2$的规范函数准确为
+$f_w=x^2f_\varepsilon$，其固定$R$补偿是$c_R=-A_1$。
+在物理$\tau=x^{-1/2}\sim z$支，
+$\omega=d\tau/\sqrt{1+\tau^6}$，有
+$$
+ \boxed{\quad
+ \mathcal N_p^{(5)}
+     =-A_1+[\tau^{2p+4}]
+           \frac{f_\varepsilon(P(\tau))}{\sqrt{1+\tau^6}} .
+ \quad}                                                       \tag{AY4}
+$$
+
+这里可逐标记核验，毋须假设不同读者已经相同。
+$f_\varepsilon=\sum_{j\ge1}A_j\tau^{6j}$；
+令$v=x_T^3$，则$v^n=x_T^h=1$，
+$(1+v^{-1})^{3n}=(y_T^2/x_T^3)^h=1$。
+又$d_k=\binom{-1/2}{k}\equiv\binom{3n}{k}\bmod p$，所以
+$$
+ \sum_{k=0}^{2n}d_kv^{2n-k}
+     =1-\sum_{j=0}^{n-1}d_jv^j.
+$$
+右边的尾通过$k=3n-j$的二项式对称得到。
+乘$\varepsilon_Tx_T^2y_T$后对全体$T$求和，
+(AY4)恰成为(AY3)的普通式，全部较低项均保留。
+
+取真正同切向严格参数$s$，$\ell'(s)ds=\omega$。
+$\mu_6$使$\tau/s=1+O(s^6)$，故
+$(s/\tau)^p=1+O(s^{6p})$。
+把(AY4)写成留数，核
+$\tau^{-(2p+5)}$与$s^{-p}\tau^{-(p+5)}$之比即为$(s/\tau)^p$；
+乘$\eta$后误差没有留数。因此完整变参准确给
+$$
+ [\tau^{2p+4}]\frac{\eta}{d\tau}
+    =[s^{p-1}]\,x^{h+3}f_\varepsilon(P(s))\ell'(s).             \tag{AY5}
+$$
+这一步消掉了实际的第五幂变参单位，未将它先设为一。
+
+### 42.4 全局全纯Cartier标量及固定补偿
+
+逐项多项式除法给
+$$
+ x^3f_\varepsilon=f_{\varepsilon x^3}^{\rm can}+A_1+X_3,
+ \qquad
+ f_{\varepsilon x^3}^{\rm can}
+       =-\sum_T\varepsilon_Tx_T^3K_T .
+$$
+每个规范$K_T\omega$由真实素于$p$的Miller对数微分给出。
+在当前全分裂位，各外权属于$\mathbb F_p$，故Cartier固定该完整规范列，
+而$C\omega=a\omega$。因此
+$$
+ C(x^3\eta)=x^3\eta+(a-1)(A_1+X_3)\omega.                      \tag{AY6}
+$$
+不能对未运输到同一全分裂位的个别权擅自使用这个固定性。
+
+由于每个$x_T^h=1$，
+$(x^h-1)x^3\eta$在全部原$T$的极严格相消，
+在$O$至多有$p-1$阶极且无留数，所以其Cartier像全纯。
+在$O$评价并用(AY4)–(AY6)，得到
+$$
+ \boxed{\quad
+ C\big((x^h-1)x^3\eta\big)
+   =\{\mathcal N_p^{(5)}
+        -(a-1)(A_1+X_3)\}\omega .
+ \quad}                                                       \tag{AY7}
+$$
+原输入本身甚至是显式多项式：
+$$
+ (x^h-1)x^3f_\varepsilon
+       =\sum_{k=0}^{n-1}A_{k+1}x^{3(n-k)}.                     \tag{AY8}
+$$
+这是在每个原标记上作差商并利用$x_T^h=1$的结果；
+$A_{j+n}=A_j$使所有负幂抵消，常数也准确抵消。
+对每一项，
+$C(x^{3(n-k)}\omega)$的$\omega$系数为
+$$
+ [x^{p-1}]x^{3(n-k)}(x^3+1)^h=\binom{3n}{n+k}.
+$$
+因此整个曲率等于
+$$
+ \boxed{\quad
+ \mathcal N_p^{(5)}
+  =(a-1)(A_1+X_3)+
+       \sum_{k=0}^{n-1}\binom{3n}{n+k}A_{k+1}.
+ \quad}                                                       \tag{AY9}
+$$
+固定补偿$A_1+X_3$不得丢掉。
+(AY7)给一个真实全局一维Hodge投影，不含未知Igusa换参项；
+原完整坏条件是否强迫(AY9)为零仍需另证。

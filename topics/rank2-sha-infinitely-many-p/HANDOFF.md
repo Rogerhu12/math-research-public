@@ -11,7 +11,7 @@
 ## 同步、规则与环境
 
 终端最后实际pull：公开2026-11-28 14:24:56 UTC/8c119597428802e810e867608ad7e546abbd247e；私库14:24:52/3a8366462ccc7f17d7440618378e55cc21b5fbe9。14:34后平台明确环境unavailable，只用根8允许的<100KB小文本备用通道，不伪称pull。
-- 2026-11-28 21:49:31 UTC按根规则8小文本备用通道读公开main b236cce6fa1a62c92ed8cdef2accfdc029950cea、私库main 2f474f66437936d23d109b0ac94101a7ace654dd；四README blobs仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642，与已读相同，无新差异。QUEUE 94b40e5efc64ba02a69e20076a3417eab0a76f5f本题认领仍进行中。
+- 2026-11-28 21:51:27 UTC按根规则8小文本备用通道读公开main 6915a68f1f51e310bb5232ac04e2200add0a4c0e、私库main c3311ed870456354c50b334a57adac5ca96a6ceb；四README blobs仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642，与已读相同，无新差异。QUEUE 94b40e5efc64ba02a69e20076a3417eab0a76f5f本题认领仍进行中。
 每次备用发布均读两main/四README/QUEUE并核所有被改blob，保最新整树及main父链；expected_sha、force=false，发布后逐字回读。20:55:21至21:34:55读GitHub用户API均额度403，21:44:51实际恢复；期间继续手证并保存待推全文，恢复后逐条发布。不是审批拒绝，未改换凭据绕过。
 原blob:none/sparse两库在/workspace/scratch/0b097461a16b；两.git及packs已SHA核验迁往/tmp/rank2-0b097461-{public,private}-git-{metadata,pack}-20261128，四目标勿删。释放57028608B，topic约47.7MB；细节见归档。没有本地数学执行。
 
@@ -21,7 +21,7 @@
 v16 transcript预算、v17 X>32000000格软件预算已失败，不重跑。
 [v18](notes/2026-11-28-original-short-global-graph-production-v18.md)：source702f361f1cf4725a870a1740a34688e75b2bc469/run46147595142/job141050876340；17:03开始，根18:55取得2101845B前缀及23全摘要、85pins/原F/P皆核。∞列82/306之后未取到新回执，21:45实际仍step4；四交点/九pairs/PASS未知。
 [v19](notes/2026-11-28-original-descended-pencil-scalar-production-v19.md)：source d61834ef33bbaf6b28b96c50999d71ad33e19c8c/run46154552030/job141008207171；20:15真实21000s外层超时/124失败，完整907423B日志/15回执已核。endpoint0 RR228/pencil秩840及四矩阵返回，完整rectangular压缩未回；不是OOM/数学失败，不重跑原版。
-[v20](notes/2026-11-28-original-degree-block-pencil-production-v20.md)：source4fb94c93fc2a060b5226d9f010ad540b59377b9a/run46188573090/job141113929342，20:51启动；根21:45实际见step4 in_progress。真612次数块整行变换+全原行独立反除，旧95源不变；同一真实进程先验G14再生产。限流前尚未取得G14结果，不宣称PASS。恢复后先读实际job/log；失败修根因，不原样重跑。AJ非零也仍需跨p原Robert比较。
+[v20](notes/2026-11-28-original-degree-block-pencil-production-v20.md)：source4fb94c93fc2a060b5226d9f010ad540b59377b9a/run46188573090/job141113929342，20:51启动；根21:45实际见step4 in_progress。真612次数块整行变换+全原行独立反除，旧95源不变；同一真实进程先验G14再生产。21:46实际job日志返回BlobNotFound，未取得G14结果，不宣称PASS。恢复后先读实际job/log；失败修根因，不原样重跑。AJ非零也仍需跨p原Robert比较。
 
 ## 固定原源与全域坏条件：R1067
 
@@ -40,7 +40,7 @@ v16 transcript预算、v17 X>32000000格软件预算已失败，不重跑。
 [§§36–38](results/R1073-original-aligned-curvature-and-genus-two-readers.md)：原N准确为固定属二p−1系数及真三次商超几何系数；普通保<p整截断。真Poincaré平方及完整双投影曲率B_p全正则、Cartier解唯一。§38真Ga挠子秩五深四连接按exp(tA)下降紧C；中央曲率对称二差逐点恰N，保两型全部补偿，原CM零框动作给真实竖步长。
 §39真[p^r]全部除法点整迹在两型共用固定F_*=−x⁻¹f₀(Q)，惰性高固定层消全γ²外相位、低层保相位；普通同源读p−1窗。双sheet二次微分转移已付，保全部低层。
 §40付真Fourier相位、Q(P(Q))+R=P(Q²)及完整prime-power迹，将两型N统一为c_R+¼[Q^(2d)]θ₄(12τ)^4 f₀，固定c_R≠0及普通ℓ′均保；再化成R=(x³/y)f₀的单盘2d−3窗，全部原驯/倍点/二挠核留数完整。
-§41新固定ρ/λ张量在17处由真对数16阶证非挠，Rosati降重数保正上密度；输入恰x⁻¹ηρ、c_R=0，目标为物理τ的裸2(p^e−1)格及同源S3半窗。主桥仍是：原fullSha坏迫相应完整N或N′为零。联络/除法点迹/同窗本身不代原Kummer整比较。
+§41新固定ρ/λ张量在17处由真对数16阶证非挠，Rosati降重数保正上密度；输入恰x⁻¹ηρ、c_R=0，目标为物理τ的裸2(p^e−1)格及同源S3半窗。§42另取ελ⁵，严格K独立保密度，普通全母量准确为C((x^h−1)x³η)的一维标量加(a−1)(A₁+X₃)。主桥仍是：原fullSha坏迫相应完整N、N′或N⁽⁵⁾为零。联络/除法点迹/同窗本身不代原Kummer整比较。
 
 ## 其它门与当前分工
 

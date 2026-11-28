@@ -668,3 +668,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1073 §41：逆平方根固定非挠张量与无补偿原单列
 
 已证明：同一Q_T改取ρ/λ固定权；17处真实LT对数的唯一16阶项手证反K型张量非挠，不假设逆平方根独立。以真实矩阵/Rosati限制到阿贝尔子群后，Herblot原密度界仍成立。全Galois母量无平方根，固定输入恰x⁻¹ηρ、c_R=0，真实division迹给τ fρ总角及δ盘半窗；原坏条件到全母量的比较仍缺。 全局有理留数再把目标准确化为物理τ的裸2(p^e−1)格与同源S3半窗，strict变参仍须付。 [同编号全文](results/R1073-original-aligned-curvature-and-genus-two-readers.md)。
+
+### R1073 §42：第五幂固定权与普通全局Cartier标量
+
+已证明：同一倒数点的ελ⁵权以严格六角格dominance证明K独立，保原全Galois正上密度。两型共享显式beta多项式核；普通全裂的完整母量经真实Igusa变参准确化为一维全纯Cartier投影，给全部差商多项式及固定A₁+X₃补偿。尚未将该投影送入原坏条件。 [同编号全文](results/R1073-original-aligned-curvature-and-genus-two-readers.md)。
