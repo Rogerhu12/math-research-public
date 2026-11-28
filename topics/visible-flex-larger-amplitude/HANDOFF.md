@@ -48,7 +48,7 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) 7f13811fc31cb56e7df7621869ff79e5c0a12f69
 <!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull 3e75442c9a2b7966c9edf22ca428d1613e3bd02b
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 9a4c56f4c18c09c5e0dac3af2f9ade5b4e3366e8
-<!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 543a8b49fd7ca1e7791d8d290c3f3aa039dd51dc
 <!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull e78472c9e6f90fd6bc16070ed2caf98e0ba2f70f
 <!--run61-wide-track-torus-->61 [实测](notes/run61-wide-track-torus-46199049676-1.json) 双README真pull 27a1f71548669d87d2777c342529019d5d190233
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 60a0ba9e261eef445dbc17d9f78f43e4e0645271
+<!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 825d464c41b2b9d06ef8ea39c9c3b6202cf551b4
