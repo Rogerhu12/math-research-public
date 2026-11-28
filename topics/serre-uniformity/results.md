@@ -1,5 +1,7 @@
 # 结论索引
 
+- **实际CM与指定SS主部的Serre配对（已证明）**：[R1253](results/R1253-original-CM-Serre-pairing-and-low-SS-principal-parts.md)原αS全部SS有限极部准确降为E_s/u，Serre配对P(S,T)=mΣE_sT_s/(rA′)；在原TA取值−m cS hℓ。S=TA、Tstar各cS单位，实际Gram第一槽却是ωS=−Σ2E_s/(3γ²Bs²)e_s，不等同vS/vH。S=Q明确给原Cartier余核方向；不能由此宣canonical指定CM cross或wholeMW jet非零。
+
 - **原二挠标准系数的全局专化（已证明）**：[R1252](results/R1252-original-global-Artin-specialization-and-relative-cubic-Kummer-constraint.md)原同一三商/完整cusp常数在全部非p位保v(U_jk)∈pZ，允许二挠域分歧；L在p未分歧时非平凡χ也保p位。传递二挠群的Std专化准确为FH/F相对Norm零Kummer类，H为真实三次域；相对普通单位维数复域1/全实2、p半局部恒2，变动相对p类群和实际regulator仍保，未由非零方差排点。
 
 - **原二级末端与字面Hahn和的完整下一位（已证明，R1251）**：[R1251](results/R1251-original-secondary-terminal-lift-and-literal-Hahn-sum.md)在固定τ=p/6保持原三角形，只改一个下参数，真Q有限证书给Wtilde=6V(τ)。逐项合法modp²得到6V_N°−W_N=(p/6)(D₂−6D₁)；W_N≡0时pT_L=G[W_N/(6p)+(D₂−6D₁)/36]。两条全调和纠正和原W/p均保留，不能由一次jet零推出端点整。

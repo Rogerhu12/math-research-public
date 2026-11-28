@@ -307,3 +307,9 @@
 - R1251真推db31cba2a7f62429bdae9ead5d4b391a5fc42edc，非快进立即三次实际pull/rebase；两README空diff的FETCH分别3e54396367f6b49dfc09c0695953022215389cf2、bc48065c0e2b32e61320d4bf2cf0196f49a89dce、c2c73c1a12c2caa11f3c314ee1078f8f5d384372（origin reflog UTC23:49:16/28/38，末规则stamp23:49:40）。主目标OPEN。
 - 本次首次实际pull因磁盘不足退出21，未成功FETCH/未声称规则已读。23:56UTC已将未推R1252完整format-patch保在本会话pending，独自工作副本迁到有空间的/tmp并保持原路径，不碰其它会话文件；随后立即重试实际pull/push。
 - 本push规则：本地真实pull至 dd01b8d8d76d5bb05ad8f95c2a2767b752bd3a57（2026-11-28T23:56:54Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1253 实际CM与低SS主部
+
+- 在原u参数完整取两阶负幂，global J去掉高极而保CM/∞正则；指定CM原函数的全部∞支及Cartier常项给−m cS hℓ。实际对偶第一槽由原Gram逐点运输，不认作vS。S=TA、Tstar的显示系数均单位，原canonical目标仍待付。o1/global原证/root纸面核全部极阶、三角色、局部导数和符号。H完整前态归档后压缩至规限内。
+- R1252真推628891643f9589f79436c71e56fbf33bce3c0dae，恢复磁盘后实际pull dd01b8d8d76d5bb05ad8f95c2a2767b752bd3a57/23:56:54UTC，两README空diff。主目标OPEN。
+- 本push规则：本地真实pull至 798327ec3044e5affe6cd0e29fd2edd9666cc822（2026-11-28T23:59:31Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
