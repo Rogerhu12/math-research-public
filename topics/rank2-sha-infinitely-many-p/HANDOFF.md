@@ -11,11 +11,11 @@
 ## 同步、规则与环境
 
 2026-11-28 21:56终端恢复；显式bash可用，旧工作目录和临时Git元数据未随新环境保留，已从远端重建两库blob:none/depth1/sparse克隆。公共检出本题及.github/workflows，私库仅README/QUEUE/本题README。全部已推成果已取回，没有本地数学执行。
-- 最新实际pull --rebase：公开23:23:45 UTC/main 2d2ae64377182516628fe25e7c60bb93da1a76d2；私库23:23:56/main 3ef068f0fa3f17c01b0fe4357fdc05e7919a385b。
+- 最新实际pull --rebase：公开23:38:31 UTC/main 78a48b328b900435fd0a7b76702878bcf8c3e90e；私库23:37:05/main 48dca59edc50d82b7d3a5fa3e9a418051b67b047。
 - 四README blobs依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；每次真实diff均空。QUEUE本题仍上述认领。
 22:10实见/tmp恢复元数据又消失，工作文件仍在；立即保留修改并重建到工作区。当前两.git分别指/workspace/scratch/0b097461a16b/rank2-{public,private}-git-metadata-20261128-persistent，packs在各自其中，勿删。14:34–21:56备用发布及20:55–21:44 API额度中断均有原log，不冒充pull；终端恢复后回归命令行git。[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 
-23:27执行环境再次unavailable，§44本地提交后多轮真实rebase的最终push未完成；本地同步log待恢复核回。2026-11-28 23:33:57 UTC通过现有GitHub连接器核公共main 1dc9619e4a4d6c62f0082f6a6556373804de5d1d、私main 4acd4ea3a9578317ef4631b2c6564cf1add3eb91，四README blobs仍如上；API检查不冒充pull。§44完整备份blob 0c0276e1d7b752f8713ca6298bdeec4c3e8ac0f1已回读审查，当前按远端恢复发布。环境恢复先保留未发布log/H，再实际pull --rebase；同节冲突以本次远端已审全文为准，合并真实同步log，不重复登记。研究与公开Actions继续。
+23:27–23:35环境中断；§44经原稿blob恢复，已发布22de1ff2b9fa8b4ad2eccee8be7caa782adba3f0。恢复后原文件/持久git元数据均在，已保留本地未发布分支与log，23:36/37实际pull两库、四README空diff；同节重复补丁的三冲突以远端已审全文解，并补回五次真实rebase记录。不重复该节。API检查和断开细节见log。
 
 ## 原厚点生产：R1071
 
