@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原两个二同源商的完整fine方差（已证明，R1246）**：[R1246](results/R1246-original-two-isogeny-fine-sign-variance-and-opposite-twists.md)两个实际非Gaussian商的奇部为mathcalN·η(L+MZ)，M=κχ G_(p−5)^p/(3δ³)单位、L/M∈Fp；无序方差=mathcalN² Z(L+MZ)²分离非零异二次特征。S=0给2mathcalN²Z(L²+M²Z²)单位。raw核与实际Mχ分别定标，跨twist逐系数补偿，原Gaussian单层只给线性trace，未将新增方差赋全局消失。
+
 - **原完整二同源标签迹与非对称节点（已证明，R1245）**：[R1245](results/R1245-original-Gaussian-complete-two-isogeny-trace-and-split-node.md)同一三核除法函数乘积付actual trace=(2^R+2^(1−R))原标签。Gaussian商真实位置−Z，另两商只平均；R4同纤维且S≠0给非零(N4D−)(1,−1/2,−1/2)。跨twist各β^d A_d(λt)^i连常数逐项不变，公共尺度不冒认物理N_R相等。线性trace仍零，新增支间差尚需全局约束。
 
 - **原真实p块的完整prefix carry与双标记（已证明，R1247）**：[R1247](results/R1247-original-regular-prime-blocks-and-prefix-carry.md)逐完整p乘积给a_q,b_q；只有保留modp²原B前缀才得S_(qp−1)/p=q b_q(F(−1)−c)。每个q<N块的所有T整，双标记和块末保L_q、J_q真p斜率；原双零消这些段/端点，未越过q=N的新p²分母。

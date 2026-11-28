@@ -6,9 +6,9 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：22de1ff2b9fa8b4ad2eccee8be7caa782adba3f0**（2026-11-28T23:35:23.529991+00:00；本公开Actions真实git pull --rebase，两README差异为空）。
+**公开两README已读提交：b5c0bb7d490e100aef4904aaedbf48ed9706cdb7**（2026-11-28T23:40:20Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
-真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。23:26UTC执行环境失联，CLI工具明确No usable execution environment；按根规则8仅用已授权GitHub集成传小文本，集成只准备不可变候选，既有serre-astra24-publication公开Actions作真实部分clone/pull、README差异检查、commit和非快进立即rebase/push；不改publisher路径边界。PAT不进集成。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
+真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。23:26UTC执行环境失联，临时克隆/候选盘丢失；候选小文本blob保全。23:37UTC重建部分clone（blob:none、depth256）、原路径并真pull，后续恢复CLI推送；按根规则8仅用已授权GitHub集成传小文本，集成只准备不可变候选，既有serre-astra24-publication公开Actions作真实部分clone/pull、README差异检查、commit和非快进立即rebase/push；不改publisher路径边界。PAT不进集成。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
 
 H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H逐字前态](handoff-archive-2026-11-28-before-two-isogeny-source.md)、[最新open前态](open-archive-2026-11-28-before-CM-Frobenius-source.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
@@ -31,6 +31,8 @@ R1179原CM isogeny/全部norm/两carry付所有奇3..p−2 c_s（含principal）
 R1237原mixed Fay含±1/gauge给κ=(37−28χ2)/4unit、principal差为完整低二次源。R1239双向Lamé矩阵det=(s(s−1))²+4unit，d_m=−4λ_(m+1)/5；全mask转同一低半partial prefix，原终点=G_(p−3)(Z−Z′)/2unit尚未产生矛盾。两twist Z,Z′∈Fp，候选Z=S/2±√d，不预设互负。全部尺度见open/原篇。
 
 [R1245](results/R1245-original-Gaussian-complete-two-isogeny-trace-and-split-node.md)同一三核除法函数乘积付actual trace=(2^R+2^(1−R))原标签。Gaussian商真实位置−Z，另两商只平均；R4同纤维且S≠0给非零(N4D−)(1,−1/2,−1/2)。跨twist各β^d A_d(λt)^i连常数逐项不变，公共尺度不冒认物理N_R相等。线性trace仍零，新增支间差尚需全局约束。
+
+[R1246](results/R1246-original-two-isogeny-fine-sign-variance-and-opposite-twists.md)两个实际非Gaussian商的奇部为mathcalN·η(L+MZ)，M=κχ G_(p−5)^p/(3δ³)单位、L/M∈Fp；无序方差=mathcalN² Z(L+MZ)²分离非零异二次特征。S=0给2mathcalN²Z(L²+M²Z²)单位。raw核与实际Mχ分别定标，跨twist逐系数补偿，原Gaussian单层只给线性trace，未将新增方差赋全局消失。
 
 ## O4：同一actual pure全MW与原CM盘
 

@@ -270,3 +270,9 @@
 - 三真实除法函数乘积/同一指数给2+4^R，Weil根平方归一后trace=2^R+2^(1−R)。Gaussian位置−Z和两商平均给S非零节点的unit差；全部跨twist、norm、常数逐项补偿。不把raw quotient核当实际高Appell，也不删未平均方差。o2原证/root已核，纯纸面。
 - R1247真推aff1f2c773a25d3a10e7dfc8a377688dce3486c4；两次实际pull/README空diff为177168a501c21362d1742fd5967cfe505ff910e3/23:25:29、8bb3f9be5e3dd63979416c9a0240c60d919f467f/23:25:40UTC。23:26执行环境失联，随后CLI明确No usable execution environment；根规则8准许仅集成可用时的小文本路径，故以集成小文本准备候选，PAT从未入集成。首次候选a958e920a567bff7720e0b087242a957a90d5391的update_ref遇GraphQL通用错，compare确认与main分叉未发布；改用既有astra24-publication真git路径，不修改权限边界。H前态保存并压缩。
 - 本push规则：公开Actions真实pull至 22de1ff2b9fa8b4ad2eccee8be7caa782adba3f0（2026-11-28T23:35:23.529991+00:00），两README diff为空；本次真实git推送，主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1246 实际fine方差与恢复CLI
+
+- 原Mχ与真实transported formal参数直接给至多三次，Cartier保A_(p(p−5))=A_(p−5)^p，最高项原G_(p−5)(E_e)单位。i-homothety及Frob锁L/M∈Fp，真实两twist逐系数连常数补偿；符号方差分异二次特征，S0不退化。o2原证/root核全部因子、Lucas、first lift与原两README，纸面无执行。
+- R1245既有publisher run46202289564/job141156990324 success，source d2f3af2f9d1c1e0f84c438491c6b65b47ef2196b，实际真推f9dd68aacb3de7ecadf479ad38a6c26d695582ab。两次实际pull/README空diff为1dc9619e4a4d6c62f0082f6a6556373804de5d1d/23:35:04.368113、22de1ff2b9fa8b4ad2eccee8be7caa782adba3f0/23:35:23.529991UTC。未改publisher边界。环境恢复后新部分clone与原symlink恢复，全部7个candidate hash与已存blob相同；实际pull ed7164aa36a869429d6b4a73cca639c2c71d2653/23:37:29.691754UTC，两README空diff。结尾在非repo cwd的status报错不影响已成功pull/receipt，随后在真repo status洁净。
+- 本push规则：本地真实pull至 b5c0bb7d490e100aef4904aaedbf48ed9706cdb7（2026-11-28T23:40:20Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
