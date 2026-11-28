@@ -38,8 +38,8 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) a5f3c00fd21042cf4845fd1f3265db906b1b3f95
 <!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull ad0c4cd7f298587448fd6457b4bbf842fd3b2254
 <!--run44-shared-rim-phase-->44 [实测](notes/run44-shared-rim-phase-46160123014-1.json) 双README真pull cad924dd8ff9f578e9589a70ccbf5058ba4d7658
-<!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 35129942d7204bc48473ed3caab56fe8f78749d2
 <!--run50-short-tube-->50 [实测](notes/run50-short-tube-46176264056-1.json) 双README真pull bc09752c574ff9e0bfa7717f53e79fec9b120051
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 913abcbbda6faa518e2b2b4413185a8971b29549
 <!--run43-curved-fermi-phase-->43 [实测](notes/run43-curved-fermi-phase-46158532048-1.json) 双README真pull 7446ae6766831aaf113ac2ab5813f58f3c4f1ead
 <!--run51-circular-free-ring-->51 [实测](notes/run51-circular-free-ring-46178008636-1.json) 双README真pull 89cc3ca5e4d50022145e7f2ad84c7c8ba9e882d0
+<!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull f3a88271bf570117ea73eb40f91ed3815539eff6
