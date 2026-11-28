@@ -48,5 +48,5 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--r795-publish-->R795 [每次双README真读](notes/r795-run58-bour-caps-and-both-rolls-46193302572-1-reads.json) 48e4594dbdfb36a687adcb6098abd99be0338cc9
 <!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull dab29b0f93b6ff408f3296984dc384c53b21684a
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull f67ee680477eb65eaea5adcbe10235f0a3822876
-<!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull d53320b04b5cb92ca37a1970082a7d61e519825a
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 7e77638f5bad00d1089c1c0cee3b4456d2ddc4a9
+<!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 032c82a5b4b025af40d3cd42e7a0909c20b7f64d
