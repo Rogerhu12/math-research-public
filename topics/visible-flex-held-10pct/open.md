@@ -6,6 +6,8 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[完整积分后继来源准备](notes/2026-11-28-design-r87-complete-integral-followup-prepared.md)两新源实际compile/help0：485e只观察原initial现有调用，不添求值；ef4906在原b231/lifetime/full-J首次core前接eef64，原RHS/J批8与全变量/门保持。39379为唯一等待器，未spawn不冒升模成功；真实全lift返回才可绑下一BVP。
+
 [原Gauss独立行分块](notes/2026-11-28-analytic-material-integral-row-batches.md)已对真实完整M32/原pscale升M40作70项位同核；两个积分各64行，完整外层cumsum/center/cache不变，各271/193行真实跨块，非1347全lift。[生产后继46574真终态](notes/2026-11-28-design-r87-M40-bounded-integrals-full-lift-actual-interruption.md)已返M32全4096角initial、M40未返且−9/owned0，无initial/transfer/六jet；原因未知。唯一39379继续等3GiB连续3观后执行同完整问题，细phase不增加任何原求值。
 
 [94362显式port全lift终态](notes/2026-11-28-design-r87-M40-explicit-port-full-lift-actual-interruption.md)真实child−9/owner247/后代0，c56已装但无initializer/transfer/六jet结果，不推定终止具体点。原M40 port保全；独立两个a/b积分64行分块保持每点原GL12、全部角点和外层cumsum/center/cache，正在接真实后继。

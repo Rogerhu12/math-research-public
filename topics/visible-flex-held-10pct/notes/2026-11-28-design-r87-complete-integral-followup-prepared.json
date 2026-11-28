@@ -1,0 +1,116 @@
+{
+  "kind": "prepared_complete_integral_storage_followup_and_scalar_initial_observations",
+  "recorded_utc": "2026-11-28T23:13:54.299310+00:00",
+  "sources": {
+    "initial_phase_entry": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/lift_converged_metric_seed_initial_phases.py",
+      "sha256": "485e3ed9dec9823a44c36aa71188bfa03186dc118d32c9b4028dc949e3f3418d",
+      "bytes": 7077
+    },
+    "complete_J_integral_entry": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_integral_driver.py",
+      "sha256": "ef4906f66d024aefcabce211d2d4ba5333e64dd3fe99b0e638957401fe89dbad",
+      "bytes": 6887
+    },
+    "validated_integral_adapter": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/material_core_integral_row_batches.py",
+      "sha256": "eef095afe2bf520158455c05806c123d633c64cebdc057634182934f8c38c5d8",
+      "bytes": 6420
+    },
+    "delegated_lift": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/lift_converged_metric_seed_bounded_integrals.py",
+      "sha256": "3c9a2bce48c7375fa569174b2345ad2f1c200c5cb25e3292b33fc06cc33c25a3",
+      "bytes": 9523
+    },
+    "delegated_complete_J": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_event_driver.py",
+      "sha256": "b231215d60dacc791ea0be3b340569ca45ce7f903897c860efa1b5621e272c5a",
+      "bytes": 4153
+    }
+  },
+  "actual_preflight_tool_receipts_transcribed_as_scalars": [
+    {
+      "source_sha256": "485e3ed9dec9823a44c36aa71188bfa03186dc118d32c9b4028dc949e3f3418d",
+      "compile_returncode": 0,
+      "help_returncode": 0,
+      "help_stdout_bytes": 1220,
+      "stderr_bytes": 0,
+      "tool_completion_chunk": "508aac",
+      "model_J_BVP_called": false
+    },
+    {
+      "source_sha256": "ef4906f66d024aefcabce211d2d4ba5333e64dd3fe99b0e638957401fe89dbad",
+      "compile_returncode": 0,
+      "help_returncode": 0,
+      "help_stdout_bytes": 2436,
+      "stderr_bytes": 0,
+      "tool_completion_chunk": "5f66c1",
+      "model_J_BVP_called": false
+    }
+  ],
+  "new_full_lift_command": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-complete-lift-stable-memory-20261128-command.json",
+    "sha256": "9c4f5397be62820734d0e7e2bda2c4722fd8cba3374c47c44593126653cd22a6",
+    "bytes": 34259
+  },
+  "new_full_lift_argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-u",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/lift_converged_metric_seed_initial_phases.py",
+    "--execution-command",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-complete-lift-stable-memory-20261128-source-bindings.json",
+    "--source-run",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/run.json",
+    "--modes",
+    "40",
+    "--angular",
+    "1280",
+    "--port",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-M40-bounded-point-cache-port-20261128-a/linear-port.json",
+    "--outdir",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-complete-lift-stable-memory-20261128",
+    "--material-integral-adapter",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/material_core_integral_row_batches.py",
+    "--material-integral-adapter-sha256",
+    "eef095afe2bf520158455c05806c123d633c64cebdc057634182934f8c38c5d8"
+  ],
+  "light_waiter_TTY": 39379,
+  "light_waiter_started_utc": "2026-11-28T23:11:52.792220+00:00",
+  "light_waiter_latest_path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-complete-lift-stable-memory-20261128-resource-waiter/latest.json",
+  "queued_fresh_RAM_requirement_bytes": 3221225472,
+  "previous_RAM_requirement_bytes": 1610612736,
+  "required_consecutive_allowed_observations": 3,
+  "observation_interval_seconds": 5,
+  "queued_free_disk_requirement_bytes": 67108864,
+  "source_binding_count": 139,
+  "scope_of_initial_phase_entry": {
+    "only_existing_calls_inside_original_Base_initial": [
+      "Flow.angular",
+      "Flow.basis",
+      "Flow.project",
+      "Flow.values",
+      "MaterialCore.__init__",
+      "MaterialCore.evaluate",
+      "MaterialCore.parameter_derivatives",
+      "MaterialCore.jet_parameter_derivatives"
+    ],
+    "staticmethod_and_original_inheritance_restored": true,
+    "original_support_class_and_eef_strict_source_checks_unchanged": true,
+    "no_new_field_evaluation": true,
+    "reverse_two_declared_installations_recovers_frozen_main": true
+  },
+  "scope_of_complete_J_entry": {
+    "actual_original_portable_loader_before_factory": true,
+    "integral_adapter_installed_before_existing_dead_array_adapter_and_first_core": true,
+    "full_original_RHS_and_Jacobian_radial_batch": 8,
+    "original_partial_CSR_factor_storage_and_resource_gates_retained": true,
+    "all_original_RMS_BC_metric_domain_and_mode_gates_retained": true,
+    "source_and_outer_sidecar_bindings_explicit": true,
+    "no_actual_BVP_run_yet": true
+  },
+  "engineering_gate_increase_is_not_OOM_proof": true,
+  "unaccepted_lambda256_M32_role_unchanged": true,
+  "accepted_frontier_lambda": 0.128,
+  "no_finite_six_jet_or_full_BVP_success_claimed": true,
+  "scientific_arrays_in_repository": false
+}

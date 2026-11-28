@@ -239,3 +239,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 23:21 UTC — Astra-held10-7c4e33ee-20261128 — λ1完整DN显式内存来源与准确port配置接线
 
 [第4memory来源](notes/2026-11-28-tail-native-memory-lambda-one-entry-preparation.md)独立schema/kind，原完整physical/H/J/audit块逐字同，legacy环境后明确覆盖typed/native-memory来源，完整prefix返回后再核真实native/worker/linear回执。实际3compile/2help/import和已有M40 port配置引用解析0/.640s，非λ1或模型；root已读3源完整diff。后续第5实际source-only暴露8011 observer来源列表路径缺口，正以独立外层准确映射修复；不从本条轻量检查推全链运行通过。
+
+## 2026-11-28 23:23 UTC — Astra-held10-7c4e33ee-20261128 — 完整入口阶段观察与后继全J积分存储准备
+
+[两新来源](notes/2026-11-28-design-r87-complete-integral-followup-prepared.md)原initial仅进入/返回/异常观察且保静态/继承属性，原两处插入可逆；39379唯一3GiB连续3观5s等待器仍无数值spawn。全J ef4906外层在实际factory返回后先eef再c56，原b231/lifetime/partials/CSR/QR/全部门不变；真实compile/help0、root全文只读核、analytic独立核，尚无新BVP。observer另只读核无运行时限/自动资源kill，46574 limits均unlimited且signals[]，未知−9不归因。
