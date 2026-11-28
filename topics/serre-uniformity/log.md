@@ -139,3 +139,10 @@
 - o2原证/root逐式核整化、端点、原标签和+4号；所有Blo、principal及实际mask仍保，不虚添消失，不把eta^(p+1)换eta²。全文纸面无数学执行，继续实际mixedFay读取Sreg。H按大小归档before-mixed-Fay-regularization，压缩O1旧来源入口，不删除旧结论或回执。
 - R1228终端真推60bd9995bdad184a3702a9638a144e6012d63e5a；末pullcfbbb8d3bb07b373ecef9bff956ad13fb56a9859/22:25:51UTC，README空diff，attempt1。主目标OPEN。
 - 本push规则：本地真实pull至 f68537c0952ee1f363e731d2ad92b8e5c65d12ad（2026-11-28T22:28:29Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1229 原CM全局原函数与实际Cartier
+
+- 原函数域p基自证Cartier0→原函数；RR匹配全部有限p极、μm平均、同一最高系数处理m个∞点，付唯一HA的deg_b=p−2。actual Gram准确化为同Frobenius轨道的−6mγ²ΣF_T H_A(s^p)，不假CM自范数unit。
+- global给原Tstar闭式与Q↔Cartier新model字典，root给Fstar提高r^(m+1)及其正号证明；原B坐标两块保全系数，all-k保C∘σ。root全文核原函数/∞/F0、次数和尺度，o2窄核显示式；修正Q公式来源号为1223.20。纸面无新执行、不扩旧probe。
+- R1231终端真推61015190b35fc65fa392cc2839d439a024e3d301，末pullf68537c0952ee1f363e731d2ad92b8e5c65d12ad/22:28:29UTC，README空diff，attempt1。继续actual全log/原CM profile及一般p trace，主目标OPEN。
+- 本push规则：本地真实pull至 199e3a9b2a4f93822d061a55d5e5c683f64e881c（2026-11-28T22:32:08Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

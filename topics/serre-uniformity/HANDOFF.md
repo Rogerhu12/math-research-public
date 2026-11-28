@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：f68537c0952ee1f363e731d2ad92b8e5c65d12ad**（2026-11-28T22:28:29Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：199e3a9b2a4f93822d061a55d5e5c683f64e881c**（2026-11-28T22:32:08Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
 
@@ -51,6 +51,8 @@ R1222：$Q=T\Pi$与$D_\delta=\delta-\delta^{-1}$自伴且反交换，$\Omega_H=B
 继续同一个 whole-MW 法向的原 CM 轮廓、指定有限 jet 与 whole 盘；不假整个MW总rank半秩或CM自范数unit。
 
 [新 actual CM 交叉配对探针](notes/2026-11-28-actual-CM-cross-Gram-fixed-probe-method.md)只在公开既有 Actions 跑59/71/83：原 canonical Gram与独立过定原函数/Wronskian trace两读，保s→s^p；110秒/120秒，接受零值，不预设CM自范数unit。已由[run46195606859/job141135977211回执](notes/2026-11-28-actual-CM-cross-Gram-fixed-probe-receipt.md)完成，source2a08c8018247dcbefff3c196114bf4123ee4e41a；0.168秒，actual S+ cross=9/11/76，两读一致。仍仅有限证据，不扩扫或重跑旧窗。
+
+[R1229](results/R1229-original-CM-Cartier-primitive-and-Frobenius-trace.md)原CM核的Cartier零给唯一全局 $uH_A$，$\deg_bH_A=p-2$；去有限p极与全部m个∞分支均付。原Gram准确为 $-6m\gamma^2\sum F_T(s)H_A(s^p)$；Tstar有截断超几何闭式，Fstar含更强r^(m+1)。实际Q在Fp输入恰同原Cartier，完整系数矩阵/两B块已明；一般系数保C∘σ。全p交叉unit与指定Cartier²非本征仍开。
 
 ## 其它入口与禁止重做
 

@@ -142,6 +142,8 @@ R1216在合法 $R/\pi_0^2$ 给全部实际mixed first-PD图，反向恰转置、
 
 [新 actual CM 交叉配对探针](notes/2026-11-28-actual-CM-cross-Gram-fixed-probe-method.md)只在公开既有 Actions 跑59/71/83：原 canonical Gram与独立过定原函数/Wronskian trace两读，保s→s^p；110秒/120秒，接受零值，不预设CM自范数unit。已由[run46195606859/job141135977211回执](notes/2026-11-28-actual-CM-cross-Gram-fixed-probe-receipt.md)完成，source2a08c8018247dcbefff3c196114bf4123ee4e41a；0.168秒，actual S+ cross=9/11/76，两读一致。仍仅有限证据，不扩扫或重跑旧窗。
 
+[R1229](results/R1229-original-CM-Cartier-primitive-and-Frobenius-trace.md)原CM核的Cartier零给唯一全局 $uH_A$，$\deg_bH_A=p-2$；去有限p极与全部m个∞分支均付。原Gram准确为 $-6m\gamma^2\sum F_T(s)H_A(s^p)$；Tstar有截断超几何闭式，Fstar含更强r^(m+1)。实际Q在Fp输入恰同原Cartier，完整系数矩阵/两B块已明；一般系数保C∘σ。全p交叉unit与指定Cartier²非本征仍开。
+
 **准确续门：** 实际余切、主拟极化/Lie、CM饱和核与原完整log本原法向已由R1218–1222支付。whole-MW同源消去现由R1224支付；继续原CM轮廓的指定有限jet/whole盘排除。R1036 §§5–7/R1063 §§1–4只对P非挠nonCM paired block给一次C、split-Hecke=F0、全部MW=F0β；P挠块不作rank断言，要用完整第一槽零。原指定C、CM整分裂及全部深盘仍不能用一个aggregate单位替换。
 
 ## O5：原固定 Y 的有效断点
