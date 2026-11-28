@@ -61,3 +61,10 @@
 - root/global/o2核两PD对象、GM同一评价、完整j/α、canonical B_s≠b³与原Gram q_s/2；全文纸面。R1219由run46193712094/job141130054333真推7384b76caff8f280831381e94da6ae92e53eedfe，末pull01091fe6c8c088f3a9c5e0ec43d1e58379272fe4/21:52:01.937549UTC，attempt1，两README空diff。
 - 执行环境恢复后已回终端git：21:55:01.077670UTC实际pull至0d4775e5eab89dbe845c4f8009004d7a2eb8480a，两README差异为空；未改publisher路径限制。环境切换的内存候选按已核全文恢复到实际文件。继续actual CM核/全MW与原有限jet，主目标OPEN。
 - 本push规则：本地真实pull至 279a93a7c07be373edb79713b88d842a98fda55c（2026-11-28T22:03:06Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1221 实际CM核与首中心
+
+- 合法R/π^p两PD结构在π^(p−1)子理想上相同，多保一阶后整除才读到red(D)=A_a T；矩形块有理秩上界排除更高p层，给全部2n个单位Smith和一维饱和核。
+- CM方向用同一个actual h另证：实际height2 image小PD常值，deck使全图零；若Hodge+a，常数h*的Fil像落L∩Fil_H=0，与真实阿贝尔商非零余切矛盾，故−a。T h*=0准确识别CM核，原首中心kA，不跨模型搬jumps。
+- R1220终端真推02e75dd9b44296c520b3eed92df2fe65f4eaef50；非快进后立即pull/rebase，末pull279a93a7c07be373edb79713b88d842a98fda55c/22:03:06UTC，attempt2成功，两README空diff。root原证，global/o2分别核完整PD、除法精度及actual CM image/选槽/非零，文本恢复后保留该补强。继续原完整log的本原整法向及wholeMW，不将CM核识别当jet单位；无数学执行。
+- 本push规则：本地真实pull至 bfe4adb8a2800ef0efa3bd41dc1e7e70c5800b06（2026-11-28T22:03:51Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

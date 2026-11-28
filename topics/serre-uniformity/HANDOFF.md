@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：279a93a7c07be373edb79713b88d842a98fda55c**（2026-11-28T22:03:06Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：bfe4adb8a2800ef0efa3bd41dc1e7e70c5800b06**（2026-11-28T22:03:51Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
 
@@ -45,7 +45,9 @@ R1212保实际 $\alpha$、$\Pi^2=-p$、canonical $B_s$ 和 cup 的 $2$；一般 
 
 **[R1220](results/R1220-original-pure-BT-polarization-and-integral-Lie-Frobenius-form.md)已证实际主拟极化/Lie：** 同一 $\mu=i^\vee\lambda_Gi$ 的 $\lambda'=\mu/p$ 先在特殊纤维由 $P_H=p^{-1}\langle A\cdot,A\cdot\rangle_g$ 整完美，再由合法 $I=(\pi_0^{p-1})$ 的usual PD及Fil无挠消p提升为真实主拟极化。actual Fil为 $\operatorname{graph}(\pi_0^{2m}T:M_-\to M_+)$，canonical actual Lie为 $RM_+$。完整晶体 $\Pi=F\alpha^{-1}$ 给整完美对称型 $\mathscr B(x,y)=P_H(\Pi x,y)$、原Gram $3\gamma^2B_s^2\mathbf1_{t=s^p}/2$；$\Pi$本身不称Lie端同态。原log按准确 $\pi_0^{2m}$ 运输。
 
-继续同一实际Hodge图的CM饱和核、整交替型、原完整log与whole-MW；各条续证单独推送。已读R1036 §§5–7/R1063 §§1–4：只有原P非挠nonCM块有一次C与MW=F0β；P挠块不付rank，要用第一槽零。不能把全MW总rank当成已知半秩，也不能只杀单个P。
+**[R1221](results/R1221-original-pure-Hodge-graph-and-saturated-CM-centre.md)已证CM饱和核：** 合法 $R/\pi_0^p$ 多保一阶PD比较给 $\operatorname{red}(\mathcal D y)=\bar A_a\bar T y$；正/负矩形块的有理秩上界与约化秩使全部 $2n$ 非零Smith单位。实际CM image映射 $h$、零deck图及 $L\cap\operatorname{Fil}_H=0$ 强迫该模型Hodge为−a，不跨同源搬jumps。$T h^*=0$ 遂识别唯一饱和CM线；经真实 $\mathcal D$ 的首中心恰 $kA$。不宣任一CM拉回本原或任意提升等于整条CM线。
+
+继续原整交替型、完整log的本原法向及whole-MW；各条续证单独推送。已读R1036 §§5–7/R1063 §§1–4：只有原P非挠nonCM块有一次C与MW=F0β；P挠块不付rank，要用第一槽零。不能把全MW总rank当成已知半秩，也不能只杀单个P。
 
 ## 其它入口与禁止重做
 

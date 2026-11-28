@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原实际纯 Hodge 图的单位秩与 CM 饱和线（已证明，R1221）**：[R1221](results/R1221-original-pure-Hodge-graph-and-saturated-CM-centre.md)同一$R/\pi_0^p$的两PD标记给$\operatorname{red}\mathcal D=\bar A_a\bar T$，两矩形块全$2n$非零Smith单位。真实CM商/tensor/image的$h$本身强迫新模型负Hodge权，零CM图识别$\ker T$为实际饱和CM线，原正首中心为$kA$。不依一般p同源jumps不变、不认未本原拉回为单位。
+
 - **原实际纯模型的主拟极化、Lie 格和 Frobenius 对称型（已证明，R1220）**：[R1220](results/R1220-original-pure-BT-polarization-and-integral-Lie-Frobenius-form.md)同一$\mu/p$经特殊两角色单位矩阵、合法高PD与Fil无挠真正提升为整主拟极化；actual Lie准确为$RM_+$。$\Pi=F\alpha^{-1}$只在完整晶体上用，给整完美对称型，$j$运输与原canonical Gram尺度完整。保真实Hecke/Rosati、自然deck自伴和log的$\pi_0^{2m}$；未代wholeMW/jet单位。
 
 - **原实际纯商的准确余切格与微分 Smith 因子（已证明，R1219）**：[R1219](results/R1219-original-actual-pure-cotangent-lattice-and-Lie-Smith.md)同一actual $f,i$ 与原全deck整分裂给 $\pi_0^{-2m}f^*:H_{-a}\simeq q\Gamma_{\rm all}$。实际new $df$余核恰 $(R/\pi_0^{p-1})^{2n}\oplus R/\pi_0^p$，保正中心多一阶；反向像只在已述最高格/纯饱和限制内断言。不以ambient交冒认Néron格，不代任意指定C/wholeMW。
