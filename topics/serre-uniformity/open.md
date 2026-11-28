@@ -128,7 +128,9 @@ R1216在合法 $R/\pi_0^2$ 给全部实际mixed first-PD图，反向恰转置、
 
 **[R1223](results/R1223-original-high-PS-first-PD-and-explicit-pure-Lie-operator.md)已证实际矩阵：** 两条真实拉回先给 $i^*\Psi_T=\pi_0\mathcal D^{-1}\Omega_T$，原 first-PD 的 $K^{\mathsf t}$ 再逐项读实际 Lie。原基中 $Q_H(\sum T_s e_{s^p}/(r_sA'_s))=2\sum(\mathscr DT)_s e_s/(B_s^2A'_s)$；完整 $s^p$、canonical $B_s$ 与杯积因子均保。唯一 $T_A\in\mathbf F_p[B]_{\le n}$ 满足 $\mathscr DT_A=A$，其显示坐标恰实际 CM 核；Wronskian 留数另付自伴。未假 CM 自范数或交叉配对单位。
 
-**准确续门：** 实际余切、主拟极化/Lie、CM饱和核与原完整log本原法向已由R1218–1222支付。继续whole-MW同源消去和原CM轮廓的指定有限jet/whole盘排除。R1036 §§5–7/R1063 §§1–4只对P非挠nonCM paired block给一次C、split-Hecke=F0、全部MW=F0β；P挠块不作rank断言，要用完整第一槽零。原指定C、CM整分裂及全部深盘仍不能用一个aggregate单位替换。
+**[R1224](results/R1224-original-pure-model-complete-MW-annihilation.md)已证完整 MW 消灭：** 同一 actual split-Hecke 对 $\Omega_H$ 平衡；原 P 非挠 non-CM 块只有一份 $C$ 且全部 MW 为 $F_0\beta$，挠性块第一槽为零，old/CM由根消去，异块有理 Hecke 正交。实际 Serre-tensor/image 的 $v_0i_0=Dp$ 与固定分裂系数槽证明不添 MW 复制。因此本原 $\lambda_H$ 杀整个实际 MW 及其整饱和；原端 $f^*\lambda_H=\pi_0^{2m}\mathcal D(\lambda_H)$，只在准确 $P_{\rm all}$ 称归一化本原。未缩 df、指定 Abel jet 与 whole 盘仍未宣单位。
+
+**准确续门：** 实际余切、主拟极化/Lie、CM饱和核与原完整log本原法向已由R1218–1222支付。whole-MW同源消去现由R1224支付；继续原CM轮廓的指定有限jet/whole盘排除。R1036 §§5–7/R1063 §§1–4只对P非挠nonCM paired block给一次C、split-Hecke=F0、全部MW=F0β；P挠块不作rank断言，要用完整第一槽零。原指定C、CM整分裂及全部深盘仍不能用一个aggregate单位替换。
 
 ## O5：原固定 Y 的有效断点
 
