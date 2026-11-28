@@ -1,0 +1,1 @@
+{"run":"46185844571","attempt":"1","source_commit":"60d15c1c3d4b12fcc92e5048347fbc1f1c40f059","checked_pulls":[{"ordinal":1,"commit":"60d15c1c3d4b12fcc92e5048347fbc1f1c40f059","utc":"2026-11-28T20:20:11.415975+00:00","stage":"bootstrap","live_pids":{},"rules":"both exact SHA256 and actual git diff read"}]}
