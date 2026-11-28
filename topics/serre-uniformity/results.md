@@ -1,5 +1,7 @@
 # 结论索引
 
+- **实际完整MW法向的两块Cartier–周期矩阵与同盘判据（已证明，R1233）**：[R1233](results/R1233-actual-whole-MW-Cartier-period-and-paired-CM-criterion.md)原period L、canonical Gram和两个Cartier块锁实际Tλ=dκ/γ²(b²t−−t+)；统一对偶次序号消掉，不丢任一deck。既有odd-Q wholeMW族的成对轨道由同一个n维矩阵控制，j<n足够。原混合CM旗标给最后jet基向量入像⇒整H/w全盘unit；尚未证明全p列条件。
+
 - **原有限 Cauchy 完整源、最后矩的高半与有限特征证书（已证明，R1232）**：[R1232](results/R1232-original-finite-Cauchy-source-and-last-moment-reflection.md)四段根的monic P(z)、deg=p−2实现同一u_r；全0..ℓ Cauchy函数显式有理式在2/3为unit。准确 $M_2-u_\ell\sum_{0}^{N}v_r/(r+4/3)=\mathcal C_p$，高半不能删。有限p确有T/P证书，$M_2=T(N+1)/P(0)$，未付该端值非零；不与R1230固定char0范围混用。
 
 - **原最后 Cauchy 矩的固定特征零有理 Gosper 障碍（已证明，R1230）**：[R1230](results/R1230-original-last-Cauchy-moment-fixed-rational-Gosper-obstruction.md)原R=u_(r+1)/u_r在2/3+Z轨道无零且唯一极−4/3；最小/最大极排固定Q(r)证书把1/(r−2/3)化为多项式权。只排特征零固定有理函数，不排有限p循环或原有限变换。

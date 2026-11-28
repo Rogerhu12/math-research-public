@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限素数、条件结论、低权/局部Abel/部分子群均不够。
 
-此前逐字状态在[最新open归档](open-archive-2026-11-28-before-actual-pure-image.md)，沿链保全部旧公式、来源、执行pins和关闭边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+此前逐字状态在[最新open归档](open-archive-2026-11-28-before-paired-CM-criterion.md)，沿链保全部旧公式、来源、执行pins和关闭边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -114,41 +114,22 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7与bad Bp−7/good Bp−5下Hankel det−T
 
 完整旧输入、角色、trace、mask及运行 pins 见[本次逐字前态](open-archive-2026-11-28-before-exact-Lame-conjugation.md)。R1076–79 的同一原 primitive / 短障碍优先；低权来源不代近 p 指定系数，跨来源比较必须保 phase/carry/本原标签。已成窗口不重开。
 
-## O4：原 Abel 像、实际纯模型与真正高度
+## O4：同一实际pure模型、完整MW与CM盘
 
-本段全部原完整公式、常数、旧结论和窗口逐字见[本次open前态](open-archive-2026-11-28-before-actual-pure-image.md)，继续有效，不重算。R1182–1191保同一个指定 $C,\beta$、FP首项、全尾、CM高度、双向同源、挠点网格和至多一 $p$ 格损失；有效高度不代首jet单位。原 $t=p^3w$、$rU_r\in\Lambda$ 与所有坏素数尺度不删除。$F_0\supset E=\mathbf Q(\zeta_{p+1}+\zeta_{p+1}^{-1})$，$p$全裂；每个真实槽Lie/Tate维数为 $2u/4u$，$u=[F_0:E]$。AST非零不代单位。
+固定原p=6n+5=12g−1、m=3n+2、a=m²、e0=m(p+1)、r=1−b³、A=bQ(b³)，P=(p−1)D0。[R1182–1217](results.md)完整原尺度/角色/整角/全CM与SS节点沿本次逐字前态。两deck完整返回S=−3γ²𝒟T，正包含A；完整V=−8·2^mν e_n(S)/A1。原T0=b²r^(n−1)给unit45343；S+=−br^n的全CM-profile零但完整V也unit，二者不可擅认wholeMW法向。
 
-R1193–1208保原最高 $E_m=V_m+PS_{m-1}$、全部normal、finite Picard和CM旗标。原canonical $\tau=B_s^2$、$C_s^2=\gamma^2/B_s^{2p}$ 与 $\nu$ 不变。R1199漏static node已由R1208更正：$32mc_m\nu/Q_0^2$ 只是SS部分，完整 $V(T_*)=-8\,2^m\nu/Q_0^2$；原static、两个接口及整个CM截面皆保。
+R1218/19同一算术Serre tensor/image付fi=p、if=U，BMg=VMH、j=V⁻¹B及实际 $\mathcal D=\pi^{-2m}f^*:H_{-a}\simeq q\Gamma_{all}$；new df余核(π^(p−1))^(2n)⊕(π^p)，正中心多一阶不删。R1220同一μ/p经合法PD与Fil消p给主拟极化；Fil=graph(π²ᵐT)、actual Lie=RM+，B=P(Π·,·)完美对称。Π仅在完整crystal，原Gram=3γ²Bs²1_(t=sp)/2。
 
-R1204–1205：$\mathscr D=r\partial_b^2-4b^2\partial_b-9b/4$，实际返回 $C(T)=-3\gamma^2\mathscr DT$。负输入 $b^2k[B]_{\le n-1}$ 的像恰为 $\ker\mathfrak c$，$\mathfrak c(S)=[B^{2n+1}]r^{2n+2}QS$ 且 $\mathfrak c(1)$ 单位。原负pure格rank $n$，返回给整基；exact centre微分不能删原节点极。
+R1221第二PD给redD=A_aT，2n非零Smithunit；actual CM image识别kerT为饱和CM线，首中心kA。R1222 Q=TΠ自伴、Dδ自伴且反交换；B(·,QDδ·)交替，根CM。全log深a−1+weight a付vH=π^(−a−2m)enew logHf(E_mP)实际整，T0全值unit使λH=B(DδQvH,·)本原。
 
-R1209–1210：完整SS regular与三个CM analytic列消去，$6/t$及static全留；$\mathcal V_m(S)=-8\,2^m\nu e_n(S)/A_1$，$E_S=-v^2F^3S/A_1$、$t=vG/F$，返回 $E_{\mathscr DT}=-(tT/A)''$。$T_0=b^2r^{n-1}$ 的值 $\gamma^2 2^m\nu45343/(35840Q_0^2)$ 全支单位；$45343=166^2+3\cdot77^2$ 给原惰性证明。同输入CM轮廓为二次且二次项unit，另列 $b^2$ 的首CM值 $-41/4$ 给aggregate单位2列；不代F0平衡/wholeMW。
+[R1223](results/R1223-original-high-PS-first-PD-and-explicit-pure-Lie-operator.md)实际first-PD给i*ΨT=πhT、vT=−mΣT_s e_sp/(rA′)，Q矩阵保s^p/Bs与所有因子。唯一DTA=A正输入恰CM核；原Wronskian独立付自伴。[R1224](results/R1224-original-pure-model-complete-MW-annihilation.md)同一split-Hecke平衡，P非挠nonCM块一份C且全MW=F0β；P挠块第一槽零、CM/old根、异块正交。实际Serre tensor不添MW复制，故λ杀全MW及整饱和。只准确Pall归一本原，不宣未缩df/Abeljetunit。
 
-R1211、R1213–1215：整个最高角色 $\Gamma_{\rm all}$ 上 $q$ 整分裂；正返回的完整首中心为 $b\,k[B]_{\le n}$，保 $A$，$\mathscr D$ 三角单位给整基。正完整CM-profile核 $S_+=b(B-1)^n$ 有pure lift及unit完整log；尚不能据此认为它是CM或nonCM线。$\Omega_A$全special为零、$\Omega_A/\pi_0$的special为 $db/u$；正环境饱和多一阶、负环境已饱和。环境交不可直接充当actual Lie。
+[R1229](results/R1229-original-CM-Cartier-primitive-and-Frobenius-trace.md)Cartier0给唯一全局uHA，全部有限p极及m个∞已付，deg_bHA=p−2。B(vT,vTA)/γ²=−6mΣF_T(s)HA(s^p)；Tstar截断超几何、Fstar含r^(m+1)。实际Q在Fp输入恰原Cartier，一般系数保C∘σ，两B坐标块明确。
 
-R1212锁原实际twist、完整Frobenius与canonical cup：$\Pi=F\alpha^{-1}$、$\Pi^2=-p$，原Gram $3\gamma^2B_s^2\,\mathbf1_{t=s^p}/2$ 是双线性而非半线性；自然deck自伴。一般p同源jumps不保。原最高CM类型唯一正deck一线；full q-series同余含全部坏指标，不能代具体整格映射。
+[actual CM交叉探针](notes/2026-11-28-actual-CM-cross-Gram-fixed-probe-receipt.md)run46195606859/job141135977211，source2a08c8018247dcbefff3c196114bf4123ee4e41a，0.168秒，59/71/83 actual S+ cross=9/11/76，原Gram与独立过定原函数/trace吻合。只有限证据，不重跑/扩扫或假CM自范数unit。
 
-R1216在合法 $R/\pi_0^2$ 给全部实际mixed first-PD图，反向恰转置、$K$完美、唯一kernel为centre；mixed群非常值。R1217的actual pure晶体仅±a，小 $R/\pi_0^{2m}$ marked常值，真实全拉回 $f^*\omega\subset\pi_0^{2m}\Lambda$；此前只付包含。
+[R1233](results/R1233-actual-whole-MW-Cartier-period-and-paired-CM-criterion.md)完整原周期L(T)=[Y^(n+1)]T/A及同一κ，实际对偶次序号ε²消掉，给完整 $T_\lambda=d\kappa/\gamma^2(b^2t_--t_+)$。t+=G+⁻¹A_Cᵗℓ−、t−=G−⁻¹B_Cᵗℓ+，G+B_C=A_CᵗG−，Cartier两块及Frob全保。已付odd-Q wholeMW族在输入成对为b²(A_CB_C)^jt−−(B_CA_C)^jt+；同一个n维矩阵迫j<n生成。混合首中心共用原CM单位旗标。仅当其完整D-return的前n jets列空间含最后基向量时，才得H(w)/w全盘unit。全p该条件仍未付；两deck可抵消，不能只读一个分量。下一新有限probe准确读这个完整条件，与旧cross/jet窗口不同。
 
-**[R1218](results/R1218-original-one-p-cuspidal-model-and-special-BT-Frobenius.md)已付新的实际模型：** 全Weil分支的Q对应及有限代数character系数给 $Dpq$ 的真实Serre-tensor端同态；泛纤维image、良模型和选定整系数槽产生同一个 $fi=p,if=U_m$，两向延伸不要求闭嵌入。原首图迫 special $BM_g=VM_{\mathcal H}$，$j=V^{-1}B$ 为整半线性同构，指定模型Hodge全为−a。centre权满足 $pc=c$，generic ±a交换。不能将此方向推广到任意p同源模型。
-
-**[R1219](results/R1219-original-actual-pure-cotangent-lattice-and-Lie-Smith.md)已证准确格：** 同一 $f,i$ 与全 $\Gamma_{\rm all}$ 给 $\mathcal D=\pi_0^{-2m}f^*:H_{-a}\simeq q\Gamma_{\rm all}$，因此 $f^*\omega_H=\pi_0^{2m}RP_{\rm all}$；用 $p v=f^*i^*x=p\mathcal D y$ 消无挠 $p$ 支付满射。真实 new $df$ 的余核为 $(R/\pi_0^{p-1})^{2n}\oplus R/\pi_0^p$；正方向多的一阶保留。反向 $i^*$ 只在所述pure饱和交上读指数，不冒充整个mixed像。
-
-**[R1220](results/R1220-original-pure-BT-polarization-and-integral-Lie-Frobenius-form.md)已证实际主拟极化/Lie：** 同一 $\mu=i^\vee\lambda_Gi$ 的 $\lambda'=\mu/p$ 先在特殊纤维由 $P_H=p^{-1}\langle A\cdot,A\cdot\rangle_g$ 整完美，再由合法 $I=(\pi_0^{p-1})$ 的usual PD及Fil无挠消p提升为真实主拟极化。actual Fil为 $\operatorname{graph}(\pi_0^{2m}T:M_-\to M_+)$，canonical actual Lie为 $RM_+$。完整晶体 $\Pi=F\alpha^{-1}$ 给整完美对称型 $\mathscr B(x,y)=P_H(\Pi x,y)$、原Gram $3\gamma^2B_s^2\mathbf1_{t=s^p}/2$；$\Pi$本身不称Lie端同态。原log按准确 $\pi_0^{2m}$ 运输。
-
-**[R1221](results/R1221-original-pure-Hodge-graph-and-saturated-CM-centre.md)已证CM饱和核：** 合法 $R/\pi_0^p$ 多保一阶PD比较给 $\operatorname{red}(\mathcal D y)=\bar A_a\bar T y$；正/负矩形块的有理秩上界与约化秩使全部 $2n$ 非零Smith单位。实际CM image映射 $h$、零deck图及 $L\cap\operatorname{Fil}_H=0$ 强迫该模型Hodge为−a，不跨同源搬jumps。$T h^*=0$ 遂识别唯一饱和CM线；经真实 $\mathcal D$ 的首中心恰 $kA$。不宣任一CM拉回本原或任意提升等于整条CM线。
-
-**[R1222](results/R1222-original-pure-integral-alternating-form-and-primitive-normal.md)已证原本原法向：** actual Fil isotropy使 $Q=T\Pi$ 对 $\mathscr B$ 自伴，$D_\delta=\delta-\delta^{-1}$ 也是自伴且与 $Q$ 反交换。$\Omega_H(x,y)=\mathscr B(x,QD_\delta y)$ 的全部 $2n$ 非零Smith单位，根恰实际CM Lie饱和线。R1196全log深 $a-1$ 加精确weight $a$ 给全 $P_{\rm all}$ 的 $\pi_0^{-a}$ 整值；真实 $\mathcal D$ 将 $v_H=\pi_0^{-(a+2m)}e_{\rm new}\log_H f(E_mP)$ 放入实际 $W$-Lie格。R1210负返回unit使 $v_{H,+}$ 本原，故 $\lambda_H=\mathscr B(D_\delta Qv_H,\cdot)$ 本原。此处尚不以消单个v代wholeMW或CM jet单位。
-
-**[R1223](results/R1223-original-high-PS-first-PD-and-explicit-pure-Lie-operator.md)已证实际矩阵：** 两条真实拉回先给 $i^*\Psi_T=\pi_0\mathcal D^{-1}\Omega_T$，原 first-PD 的 $K^{\mathsf t}$ 再逐项读实际 Lie。原基中 $Q_H(\sum T_s e_{s^p}/(r_sA'_s))=2\sum(\mathscr DT)_s e_s/(B_s^2A'_s)$；完整 $s^p$、canonical $B_s$ 与杯积因子均保。唯一 $T_A\in\mathbf F_p[B]_{\le n}$ 满足 $\mathscr DT_A=A$，其显示坐标恰实际 CM 核；Wronskian 留数另付自伴。未假 CM 自范数或交叉配对单位。
-
-**[R1224](results/R1224-original-pure-model-complete-MW-annihilation.md)已证完整 MW 消灭：** 同一 actual split-Hecke 对 $\Omega_H$ 平衡；原 P 非挠 non-CM 块只有一份 $C$ 且全部 MW 为 $F_0\beta$，挠性块第一槽为零，old/CM由根消去，异块有理 Hecke 正交。实际 Serre-tensor/image 的 $v_0i_0=Dp$ 与固定分裂系数槽证明不添 MW 复制。因此本原 $\lambda_H$ 杀整个实际 MW 及其整饱和；原端 $f^*\lambda_H=\pi_0^{2m}\mathcal D(\lambda_H)$，只在准确 $P_{\rm all}$ 称归一化本原。未缩 df、指定 Abel jet 与 whole 盘仍未宣单位。
-
-[新 actual CM 交叉配对探针](notes/2026-11-28-actual-CM-cross-Gram-fixed-probe-method.md)只在公开既有 Actions 跑59/71/83：原 canonical Gram与独立过定原函数/Wronskian trace两读，保s→s^p；110秒/120秒，接受零值，不预设CM自范数unit。已由[run46195606859/job141135977211回执](notes/2026-11-28-actual-CM-cross-Gram-fixed-probe-receipt.md)完成，source2a08c8018247dcbefff3c196114bf4123ee4e41a；0.168秒，actual S+ cross=9/11/76，两读一致。仍仅有限证据，不扩扫或重跑旧窗。
-
-[R1229](results/R1229-original-CM-Cartier-primitive-and-Frobenius-trace.md)原CM核的Cartier零给唯一全局 $uH_A$，$\deg_bH_A=p-2$；去有限p极与全部m个∞分支均付。原Gram准确为 $-6m\gamma^2\sum F_T(s)H_A(s^p)$；Tstar有截断超几何闭式，Fstar含更强r^(m+1)。实际Q在Fp输入恰同原Cartier，完整系数矩阵/两B块已明；一般系数保C∘σ。全p交叉unit与指定Cartier²非本征仍开。
-
-**准确续门：** 实际余切、主拟极化/Lie、CM饱和核与原完整log本原法向已由R1218–1222支付。whole-MW同源消去现由R1224支付；继续原CM轮廓的指定有限jet/whole盘排除。R1036 §§5–7/R1063 §§1–4只对P非挠nonCM paired block给一次C、split-Hecke=F0、全部MW=F0β；P挠块不作rank断言，要用完整第一槽零。原指定C、CM整分裂及全部深盘仍不能用一个aggregate单位替换。
 
 ## O5：原固定 Y 的有效断点
 

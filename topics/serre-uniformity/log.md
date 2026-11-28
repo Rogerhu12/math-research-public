@@ -160,3 +160,10 @@
 - 原P/(z−2/3)可在Fp中唯一差分积分成T，真实q=T/P在短窗及后一端合法，M2=T(N+1)/P0。该p依赖证书明确不受固定char0极轨道障碍；端值非零继续。o1原证，root/o2逐式核端点/归一/号/范围；无数学执行。
 - R1230终端真推5e845a654589210193724175215344ec18b0e00e；末pull1bbb2bd7870ec379d37fa3dd664622a9263d9b8c/22:36:13UTC，README空diff。等待会话回执已回收，已由本地origin/main reflog的update by push核真推，不伪记新执行。主目标OPEN。
 - 本push规则：本地真实pull至 64b955c4c014a3fe2d9d9b3991922277096d761c（2026-11-28T22:38:45Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1233 完整whole-MW两块与同盘判据
+
+- 原完整period经有限Lagrange给两行L；actual principal对偶的统一ε两次相消，保两deck相对负号。canonical Gram/Cartier自伴给显式t±，完整法向而非单component。已登记odd-Q族只运输新actual模型，成对n步界与同一混合CM归纳给准确最后jet入像充分条件，无全p rank预断。
+- root原证，global窄核真实对偶/ε²/角色与偶幂槽；全文纸面无数学执行。H/open逐字归档before-paired-CM-criterion并压缩旧入口，不撤销旧公式、回执或未付门。下一probe仅这个新完整whole法向/CM判据。
+- R1232真推f75be70d1787119dbbc3f114077c4de9862376e0，末pull64b955c4c014a3fe2d9d9b3991922277096d761c/22:38:45UTC，两README空diff；本地origin/main reflog的update by push核实。主目标OPEN。
+- 本push规则：本地真实pull至 4e7651030389ef7374eaba93d9556b729dde1e60（2026-11-28T22:50:55Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
