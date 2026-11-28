@@ -7,12 +7,12 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** a0cca94ef4176b6850f361dd578aa2011630490c（2026-11-28 21:42:46 UTC，Actions run46192935414实际pull --rebase成功，两README无差异）。记录：notes/root-terminal-pulls-8542/46192935414-1.json。
-- 私库QUEUE本会话进行中已实际核验；最近真实pull为2026-11-28 21:42:45 UTC/35aa15935a112027a3be6ceb7a988810ea9dece6，根README diff无变。公私均部分克隆blob:none。
+- **最近实际 pull / 已读规则提交：** 1a91ee12460267e3c6ce626f8968043b83d79d8a（2026-11-28 21:49:07 UTC，Actions run46193462108实际pull --rebase成功，两README无差异）。记录：notes/root-terminal-pulls-8542/46193462108-1.json。
+- 私库QUEUE本会话进行中已实际核验；最近真实pull为2026-11-28 21:49:06 UTC/07563c7fded6e35560305893a0216113da080b07，根README diff无变。公私均部分克隆blob:none。
 - **终端断开：** 2026-11-28 21:08 UTC复探仍不可用；按规矩8/13小文本准备、Actions真实部分克隆/pull/rebase/push，拒推立即循环。22:08再探，旧故障保归档。
-- **终端断开后远端已读：** 1b2aaf2471eead14d834b83ca53ea8980942cd25（2026-11-28 21:42:13 UTC）；只读检查不冒称实际pull。
+- **终端断开后远端已读：** 1b8024aa5ab16063b6779bc4a790a10dae4daf49（2026-11-28 21:48:32 UTC）；只读检查不冒称实际pull。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-W-mu-Gram-integrality-and-general-pole-input-2360-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-Haar-integer-cost-Phi-same-f-2365-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -39,7 +39,7 @@
 - **一般ell=0全闭，全局付ell。** 全三头/1146覆盖及全部余域源保总证归档，不加W/Q边界，不重放。
 - **旧D≠0图T0=0全闭，仅该图付T0。** 完整QQ4原48×35返1/旧源保档；一般头仍2u⁴Q(Q−1)³M²ell·T0(J−Q)，不传h=k。
 - **h=k错链撤回，整Δ0/ellhalf闭。** 权像维数≤1/8184保。新[完整NV–Loww91及Δ余图恢复](results/R150-appendix-unit211-hk-complete-NV-Loww-original-norm-91-and-Delta-open-two-source-quotient.md)abd714唯一8.428479614秒/0，P(72,19,9)/总91原两源返；AΔ[t]/(NV,L)=AΔ/(P)，t唯一、明列单权纤维≤2且约化，U0另计。权共同分量/原空性开。
-- **Phi错链冻，旧真闭支保。** B2∩ell3/2闭，五/十生成及F/G非零界保，完整共同零面开。新[bN0原仿射/十二列/六生成](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-bN-zero-complete-affine-f-t-original-twelve-columns.md)：真bN的E头Qm/δ为单位，整个A[λ,σ,t]/bN≅A[f,t]，七原条件准确2×12，旧三次规则付首一f³与t²环境，必要商全权六生成、固定权≤6；无u/J新逆或排空。
+- **Phi错链冻，旧真闭支保。** B2∩ell3/2闭，F/G支持、完整共同零面保。bN0真仿射十二列及六生成已付；新606e四同f原H2/aN/H3/HV首次120秒/1GiB待实际日志，完整五原来源与清分母支持必须保。派发前只补旧A0已付J单位；旧7363未执行，未重跑norm/comm。
 
 ### rankH3原ess6
 
@@ -68,6 +68,6 @@
 
 - 原A单射/稠密像/拟幂零/非紧，普通M未知。真迹类Ky全目标稠密、核Cy⊥；每个非零像对全T循环，所有proper闭T不变L拉回=Cy⊥，此族像交点零。Cy⊥非零未付；RanKy∩RanJ0及同源Abel平方费/log→∞已付，不外推W。D非闭/固定费非localizing/闭包R无紧及MASA门冻结，未知M额外代数保持开。
 - 同源累计log费Θ(n⁵)、全尾q|pk、M有限头非Fredholm/无尾模补或幂不变闭补已付；不分裂M开，全尾不传未知限制。全C强*密度/喷射/UHF零交不付入域；指定正循环f的PXf全柱无界/C1∩Cf0/无可闭已付，普通分母路线冻结。
-- **原Haar普通格/根：** I/F、closureF=I保，Pθ单平方源全排，旧等权norm像不稠。B真Ω/加权同分母平方曲线保。新[移动来源/精确最小二乘](results/R267-appendix-moving-source-square-error-budget-stable-roots-and-exact-least-squares.md)：vf_n→循环p、u_nf_n→q强且ε_n||f_n||²→0给原稳定闭根；同奇偶给原超不变。真γB=B、v=QhatPθγPθ奇，|s|||f_n||→0足够。原H+真逆给固定q之m_s(q)，其趋零/实际来源仍开。
+- **原Haar普通格/根：** I/F、Ω及既有闭支保。新[全整数逆/平滑来源费用](results/R267-appendix-all-integer-inverses-holomorphic-square-curve-and-smoothed-moving-cost.md)：加权T(z)所有C逆幂真为有界范数整族；u²−Cv²=s²C^(2r)H_r，显式A_r保全，来源真实费用|s|²A_r||C^r f||²。原奇偶稠密像上的强制最小二乘精确给m_s,r，不预设趋零；统一r桥与实际移根图正在归档。
 - 真GR=RT+Q与全C自伴域可付P=RQ入域；q∤p的Q=FZR+KR第一阶整类已排，原q²结式/R171/Puiseux范围保档。真实gauge识别开。原第一正则器ell1时C∩UHF单位、非ell1全喷射平坦，不付另一分母的未知限制。
 - Haar解析循环闭包/真源费、同向量非对称双幂分类及解析单位多项式增长排除已付。非循环g、真实Green/紧扰动/负整数边界、未知域、同forcing/carry、子商损失及N=M开；全H稠密不传未知限制，正常态不代边界奇异态。

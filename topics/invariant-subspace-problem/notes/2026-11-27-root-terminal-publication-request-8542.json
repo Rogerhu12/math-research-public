@@ -1,20 +1,17 @@
 {
-  "message": "ISP: prove full normalized Gram integrality criterion and prepare first general mu-pole residue input",
-  "parentCommit": "1b2aaf2471eead14d834b83ca53ea8980942cd25",
+  "message": "ISP: prove all integer inverse curves and smoothed source cost; prepare first Phi same-f original input",
+  "parentCommit": "1b8024aa5ab16063b6779bc4a790a10dae4daf49",
   "rulesGitBlobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
   },
   "allowedPaths": [
-    "topics/invariant-subspace-problem/results/R150-appendix-unit211-W-b0-mu-integrality-equivalent-to-full-normalized-original-Gram-integrality.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-unit211-W-b0-general-mu-pole-z-r-complete-original-fields-8542.py",
-    "topics/invariant-subspace-problem/notes/2026-11-29-unit211-W-b0-general-mu-pole-z-r-complete-original-fields-8542-input.md",
-    ".github/workflows/invariant-subspace-8542-w-general-mu-pole-z-r-complete-original-fields.yml",
-    "topics/invariant-subspace-problem/notes/2026-11-28-terminal-environment-reprobe-2108-8542.json",
-    "topics/invariant-subspace-problem/notes/2026-11-28-root-publication-preparer-8542.js",
-    "topics/invariant-subspace-problem/notes/2026-11-28-topic-storage-metadata-2142-8542.json",
-    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-W-mu-Gram-integrality-and-general-pole-input-2360-8542.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-W-mu-Gram-integrality-and-general-pole-input-2360-8542.md",
+    "topics/invariant-subspace-problem/results/R267-appendix-all-integer-inverses-holomorphic-square-curve-and-smoothed-moving-cost.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-unit211-Phi-zero-corrected-second-NV-head-bN-zero-four-same-f-original-bezout-8542.py",
+    "topics/invariant-subspace-problem/notes/2026-11-29-unit211-Phi-zero-corrected-second-NV-head-bN-zero-four-same-f-original-bezout-8542-input.md",
+    ".github/workflows/invariant-subspace-8542-phi-bn-zero-four-same-f-original-bezout.yml",
+    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-Haar-integer-cost-Phi-same-f-2365-8542.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-Haar-integer-cost-Phi-same-f-2365-8542.md",
     "topics/invariant-subspace-problem/HANDOFF.md",
     "topics/invariant-subspace-problem/open.md",
     "topics/invariant-subspace-problem/results.md",
@@ -24,6 +21,6 @@
     "topics/invariant-subspace-problem/notes/2026-11-27-root-terminal-publication-request-8542.json"
   ],
   "dispatchWorkflows": [
-    "invariant-subspace-8542-w-general-mu-pole-z-r-complete-original-fields.yml"
+    "invariant-subspace-8542-phi-bn-zero-four-same-f-original-bezout.yml"
   ]
 }

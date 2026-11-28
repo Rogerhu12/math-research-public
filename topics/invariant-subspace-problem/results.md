@@ -40,6 +40,8 @@
 
 ## 新增结论
 
+- [R267：全整数逆、整平方曲线与平滑移动来源费用](results/R267-appendix-all-integer-inverses-holomorphic-square-curve-and-smoothed-moving-cost.md)：原加权T的每个C逆幂都是有界整族，原误差显式分解s²C^(2r)H_r并保全A_r；真实同奇偶来源的最小二乘值精确返回，未预设其趋零。
+
 - [R150/W b0：mu整当且仅当完整归一原Gram整](results/R150-appendix-unit211-W-b0-mu-integrality-equivalent-to-full-normalized-original-Gram-integrality.md)：已付权边界后，真首一f二次与同点仿射恢复支付全部归一坐标；保P02/D零、独立U0及物理秩缺口。一般mu极点的完整z,r三原首次输入另附，不预记结果。
 
 - [R150/W b0：整个J−Q正阶排除及J−Q、2u−1整单位](results/R150-appendix-unit211-W-b0-entire-J-minus-Q-positive-exclusion-and-two-1009-integral-units.md)：8783唯一5.027196387秒；先原整性后22次全投影，三个完整1/1/12次域之4/4/48维模型全部普通十二原1，实际19/19/228列，无未排剩余。

@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-W-mu-Gram-integrality-and-general-pole-input-2360-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Haar-integer-cost-Phi-same-f-2365-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -129,7 +129,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 [同W首位域与正定来源能量](results/R271-appendix-same-w-first-block-domain-and-positive-schur-source-energy.md)已给Sh∈H iff整个偶块在H，准确费用Γ(u)=sup|〈Ju,JHz〉|²/||Kz||²；原N/Y正则化列的全物理范数不能隐藏该费。W仅付g0∈closure RanK*，续同u的Γ有限性及原1/16输出逆权，不换任意闭包来源。
 
 
-原Haar I/F、closureF=I及同列强桥保；全Pθ单平方分子已排，旧等权Q*/T/P/X的B范数乘子像非稠。B真BAI/M(B)=C′/Ω/整数逆核、加权同Ω平方曲线仍保。新[移动原来源平方误差预算与精确最小二乘](results/R267-appendix-moving-source-square-error-budget-stable-roots-and-exact-least-squares.md)不要求f_n有界/收敛：vf_n→循环p、u_nf_n→q强、ε_n||f_n||²→0，完整J配对给S0两列可闭及DomS²=DomS、S²=C；同首位奇偶使两K±强极限非零且对全C′湮灭，可m0=0直接超不变。原γL=L(I+ΔL)^−1付γB=B；b=PθγPθ、v=Qhat b、u=Xhat b均真F∩Ω且v奇，实际误差O(|s|²)，来源范数o(1/|s|)足够。原H+上Gs=Π+(v*v+u*u+|s|²I)给固定q的精确m_s(q)，m_s_n(q)→0等价三费用齐付；尚未得任何固定q/该极限/来源，不能用逐s最小化或Ω稠密替代。
+原Haar I/F、closureF=I及同列强桥、全Pθ单平方源关闭、旧等权norm像非稠保快照。B真BAI/M(B)=C′/Ω及加权同Ω平方曲线保。新[全整数逆、整平方曲线与平滑移动费用](results/R267-appendix-all-integer-inverses-holomorphic-square-curve-and-smoothed-moving-cost.md)：Zν=CVν明确有限多项式，任意j取a_N≥j，T^[−j]=C^(a_N−j)∏Vν^pν T_N，真实有界唯一逆且Fréchet整、B范数主像稠。u_r=B(s)T^[−(r+1)](s²)b、v_r=g0T^[−(r+1)](0)b；原误差E=s²C^(2r)H_r，显式A_r付||H_r||，同J配对实际费用|s|²A_r||C^r f||²。原H+经C^r的稠密同奇偶像给强制算子精确m_s,r，r可动但A_r及来源成本不能漏。此篇未证明m趋零；下一已成统一r原图必要桥/实际移根图全界顺次归档，非任意闭根结论。
 
 
 [闭平方根的实际gauge分母](results/R12-appendix-regularized-gauge-square-root-actual-flat-denominator.md)已给明确P=RQ与Y，完整C自伴性把PT有界返回PH入原域；奇幂根的R/Q本身也须平坦。继续支付同一未知根的实际GR=RT+Q接口及全C自伴域。R143只有原二阶乘子的该接口，不能把头像反根直接识别为它，也不能把一般平坦源变成分母。
@@ -200,7 +200,7 @@ W旧闭支/≤616824、b0≤23088及U0另3保；六ray/u/δ/Vbar/ell/M/m/Phi/Ast
 
 旧firsthead e6d789直接使用错误Rbar。由此而来的H1关闭/首头单位/三生成/旧P6、C6、H42、C5与完整583等原题推论均撤回；旧矩阵本身的精确运算和失败仍保留，不改执行历史，不向新模型转移单位。等单值compact三列也是直接消费者，其后继原结论同样按来源暂挂。旧独立raw Gram链继续逐项分类，不能按日期一并判定。
 
-正确Phi全权10/每权≤9、QQ45/u5、F*/同σ16/C10及旧冻结保；B2∩ell3/2闭、五/十生成非free，Fwt与Gwt非零必要支持界142/72/总142及253/137/总262保，全部共同零曲线未排。新[bN0完整原仿射及十二列/六生成](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-bN-zero-complete-affine-f-t-original-twelve-columns.md)纯纸：bN=(QmE+[2eM+Q(2ell−1)m]f+C0)/δ，单位E头给全A[λ,σ,t]/bN≅A[f,t]，不用u/J逆。完整真E1首一t²、N1余aN(f)，原EB偶奇各留一次；E2/E3/NV/aN及两均值余式和其t倍准确2×12、f条目≤3，全部头零保。既付四三次原规则作用真实f³再同点仿射代入得首一qf，必要商全权六生成，固定复权纤维≤6，未称free/全基D开有限或空性；QQ物理单位不自动付1009剩余单位。续低次原均值/jet直接关系，未执行旧norm/comm或新weight大门。
+正确Phi旧真闭支、B2∩ell3/2闭、五/十生成、F/G非零必要支持界及全部共同零曲线保快照。bN0真仿射A[λσt]/bN≅A[ft]、十二原列/必要商六生成已付，未称free或空性。首次新606e47四同f输入H2,aN,H3,HV按固定次序，完整真实E2/E3/NV/E1/N1乘子合并后仅清实际终端分母，保全部未付纯权零面；120秒/1GiB/外135，未执行旧norm/comm/矩阵门。未执行旧7363仅在首次派发前补PAID J：J=−正确A0早已全闭；不是新增物理逆或失败重试。JX原仿射/八生成纸稿已完待逐条推送。
 
 ### R271：更多有限联合源已成，同W实际费用未成
 
