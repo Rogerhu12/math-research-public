@@ -163,3 +163,9 @@
 - 只新增完整EBe/EBo的cross K与EBe norm NB，容量(2,3)/(2,4)固定5/6阶λ Sylvester及完整伴随、最终七原rational分母/common/旧权支持返回。
 - 源6fe68191c21edcebaabb13404d90aa7dd9f7ae7e，16421B/SHA cc11c06844ee5ebfab5d27202be14e0782d02bd9f12d43abf088645fcf6eb5c7；输入195912762df5ff3feffd3ec632c45cd8f5f32176，11164B/SHA55ba56617d184cfb1121bdb5d462f26c111a7487ab4e14f9bc88104bddd65f62。
 - 首次120秒/1GiB/outer135尚未数学执行；全λ头零、C37零与同t纤维保。不重放旧gcd或投影；新两权式即便gcd1也只作有限权交点，不称原支排空。普通ISP未完成。
+
+2026-11-29 07:23 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 新原字符单位Hχ=J_Lζ J_L^-1，真HχΩ=χ且Hχ±1均有显式phase variation范数；指定低频primitive和共轭统一e^(2π+1)，不外推任意奇倍primitive。
+- 同一交换单位给Yχ与YΩ两向费用比较，已成正族根列下界实际运输到当前primitive2D与同时翻一dyadic低项的真实平方族，完整关闭其根列费用缺口。
+- 新增r≥1末单柱和r0三不同末叶下界，全部原路径/carry/物理柱测度保留；log||YΩ||≥b16^(J−2)，支付一般dyadic深L=o(16^(J−2))，其相应平方强*条件另保。
+- 全文8220B/SHA341e8a303560dcfd2aa7cca8411ae0693011cd064e8bb0501e00ec4a8c9b4ba1/blob7ef2c0c614d029b4e2b3c8586bde8a5cee384393；纯证明无新运行。接非共轭独立相位或超显式费用来源，普通ISP未完成。 私库23:12:04.552396UTC真实pull到ddb64cbe3fcedcceddd47e1d84bdffff7abc8a1a，根README无差异，QUEUE本会话进行中状态准确，公私blob:none。 发布记录预检先后真实pull06269daec0582ed23215254167a2b631e0bc67ee（23:17:51.885310UTC）及55a09150c6bab5360ee0e9575a0cd43fe01c6994（23:21:28.532932UTC），两README均无变化；只修manifest日志数/私库记录类型，未进入写库或数学运行。

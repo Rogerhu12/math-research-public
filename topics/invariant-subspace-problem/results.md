@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R267：原字符双向交换单位费用与增长相位根列完整排除](results/R267-appendix-dyadic-character-commuting-unit-cost-and-growing-phase-root-column-divergence.md)：明确低频primitive有深度无关费用，关闭真实翻一项平方族；最后一列/三叶给更宽可付深度，仍保非共轭来源。
+
 - [R150/W：整个t正阶的原均值和jet排除](results/R150-appendix-unit211-W-b0-entire-t-positive-exclusion-and-original-t-1009-unit.md)：新中心化两二次原组合等于u²，保全部原头零；不用µ单位、模物理秩或旧t0投影，支付原t的1009单位。
 
 - [R267：模长收敛的逆幂费用及增长字符的真实平方来源](results/R267-appendix-modulus-convergent-inverse-cost-and-growing-character-square-source.md)：弱零来源若模长逼近非零仍有严格超四次逆费；准确相位共轭翻一低项得到实际平方族，保根级数交叉抵消缺口。
