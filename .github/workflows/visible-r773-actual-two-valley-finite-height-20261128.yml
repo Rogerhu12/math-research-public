@@ -1,0 +1,106 @@
+name: visible-flex complete finite height on the genuine thick two-valley material
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-new-mechanism/computations/request-r773-actual-two-valley-finite-height-20261128.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-flex-r773-finite-two-valley-height
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+      R773_REQUEST: topics/visible-flex-new-mechanism/computations/request-r773-actual-two-valley-finite-height-20261128.json
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/computations/request-r773-actual-two-valley-finite-height-20261128.json
+            /topics/visible-flex-new-mechanism/computations/r745-original-natural-terminal-20261128.json
+            /topics/visible-flex-new-mechanism/computations/r745-three-broad-valleys-20261128.json
+            /topics/visible-flex-new-mechanism/computations/r759-original-strict-double-kernel-terminal-20261128.json
+            /topics/visible-flex-new-mechanism/computations/r773-actual-two-valley-finite-height-20261128.json
+            /topics/visible-flex-new-mechanism/computations/request-r745-thick-true-two-valley-kernel-20261128.json
+            /topics/visible-flex-new-mechanism/notes/2026-11-28-r773-first-actual-finite-height-transport-and-solve.md
+            /topics/visible-flex-new-mechanism/results/R773-exact-finite-tilt-moment-and-full-material-amplitude-equations.md
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r659_finite_tilt_latitude_system_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r669_true_finite_tilt_reach_continuation_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r683_proper_phase_metric_transport_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r687_darboux_frame_transport_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r689_continuous_native_field_balls_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r703_material_geometry_observer.py
+            /topics/visible-flex-new-mechanism/scripts/r703_real_material_mass_continuation_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r703_transported_lattice_anchor.py
+            /topics/visible-flex-new-mechanism/scripts/r703_weighted_material_field.py
+            /topics/visible-flex-new-mechanism/scripts/r726_closed_spinor_fourier.py
+            /topics/visible-flex-new-mechanism/scripts/r726_paid_half_projection.py
+            /topics/visible-flex-new-mechanism/scripts/r728_closed_spinor_continuation_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r728_full_spinor_geometry.py
+            /topics/visible-flex-new-mechanism/scripts/r728_paid_spinor_hermite.py
+            /topics/visible-flex-new-mechanism/scripts/r728_paid_spinor_input.py
+            /topics/visible-flex-new-mechanism/scripts/r734_true_dyadic_tail.py
+            /topics/visible-flex-new-mechanism/scripts/r735_paid_tail_beta_envelope.py
+            /topics/visible-flex-new-mechanism/scripts/r738_deep_cap_bounds.py
+            /topics/visible-flex-new-mechanism/scripts/r738_macro_spline_space.py
+            /topics/visible-flex-new-mechanism/scripts/r738_negative_tail_and_macro_source.py
+            /topics/visible-flex-new-mechanism/scripts/r738_paid_true_native_input.py
+            /topics/visible-flex-new-mechanism/scripts/r738_real_macro_reference.py
+            /topics/visible-flex-new-mechanism/scripts/r738_whole_material_macro_continuation_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r745_completed_source_and_paid_units.py
+            /topics/visible-flex-new-mechanism/scripts/r745_shooting_and_actual_response.py
+            /topics/visible-flex-new-mechanism/scripts/r745_three_broad_valleys.py
+            /topics/visible-flex-new-mechanism/scripts/r748_deep_height_sector.py
+            /topics/visible-flex-new-mechanism/scripts/r748_single_height_development.py
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/scripts/r758_material_jet_and_angles.py
+            /topics/visible-flex-new-mechanism/scripts/r761_unrestricted_frame_and_solid.py
+            /topics/visible-flex-new-mechanism/scripts/r769_paid_native_relative_curvature_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r773_finite_height_physical_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r773_original_bytes_prepare.py
+            /topics/visible-flex-new-mechanism/scripts/r773_original_profile_modes.py
+            /topics/visible-flex-new-mechanism/scripts/r773_paid_full_height_solve_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r773_quadratic_height_and_modes.py
+            /topics/visible-flex-new-mechanism/scripts/r773_single_actual_material_surface.py
+            /topics/visible-flex-new-mechanism/scripts/r773_true_double_valley_height_space.py
+            /topics/visible-flex-new-mechanism/scripts/r773_whole_native_cap_bounds.py
+            /topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+            /.github/workflows/visible-r773-actual-two-valley-finite-height-20261128.yml
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Receive complete original archives and verify every paid input byte
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python topics/visible-flex-new-mechanism/scripts/r773_original_bytes_prepare.py
+      - name: Pull both current rules and solve both material valleys and the full finite height
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+          --request topics/visible-flex-new-mechanism/computations/request-r773-actual-two-valley-finite-height-20261128.json
+          --lane full-material-finite-height
+      - name: Preserve all new native queries modes full Jacobians QR leaves and every accepted material state
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: visible-r773-paid-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/r773-paid/
+          retention-days: 30
+          if-no-files-found: error
