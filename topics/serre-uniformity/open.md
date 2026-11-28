@@ -130,7 +130,7 @@ R1216在合法 $R/\pi_0^2$ 给全部实际mixed first-PD图，反向恰转置、
 
 **[R1224](results/R1224-original-pure-model-complete-MW-annihilation.md)已证完整 MW 消灭：** 同一 actual split-Hecke 对 $\Omega_H$ 平衡；原 P 非挠 non-CM 块只有一份 $C$ 且全部 MW 为 $F_0\beta$，挠性块第一槽为零，old/CM由根消去，异块有理 Hecke 正交。实际 Serre-tensor/image 的 $v_0i_0=Dp$ 与固定分裂系数槽证明不添 MW 复制。因此本原 $\lambda_H$ 杀整个实际 MW 及其整饱和；原端 $f^*\lambda_H=\pi_0^{2m}\mathcal D(\lambda_H)$，只在准确 $P_{\rm all}$ 称归一化本原。未缩 df、指定 Abel jet 与 whole 盘仍未宣单位。
 
-[新 actual CM 交叉配对探针](notes/2026-11-28-actual-CM-cross-Gram-fixed-probe-method.md)只在公开既有 Actions 跑59/71/83：原 canonical Gram与独立过定原函数/Wronskian trace两读，保s→s^p；110秒/120秒，接受零值，不预设CM自范数unit。源码/请求已备，尚无执行回执；不重跑任何旧SS/log/jet/WZ窗口。
+[新 actual CM 交叉配对探针](notes/2026-11-28-actual-CM-cross-Gram-fixed-probe-method.md)只在公开既有 Actions 跑59/71/83：原 canonical Gram与独立过定原函数/Wronskian trace两读，保s→s^p；110秒/120秒，接受零值，不预设CM自范数unit。已由[run46195606859/job141135977211回执](notes/2026-11-28-actual-CM-cross-Gram-fixed-probe-receipt.md)完成，source2a08c8018247dcbefff3c196114bf4123ee4e41a；0.168秒，actual S+ cross=9/11/76，两读一致。仍仅有限证据，不扩扫或重跑旧窗。
 
 **准确续门：** 实际余切、主拟极化/Lie、CM饱和核与原完整log本原法向已由R1218–1222支付。whole-MW同源消去现由R1224支付；继续原CM轮廓的指定有限jet/whole盘排除。R1036 §§5–7/R1063 §§1–4只对P非挠nonCM paired block给一次C、split-Hecke=F0、全部MW=F0β；P挠块不作rank断言，要用完整第一槽零。原指定C、CM整分裂及全部深盘仍不能用一个aggregate单位替换。
 

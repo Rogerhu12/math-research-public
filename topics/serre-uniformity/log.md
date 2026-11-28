@@ -96,3 +96,10 @@
 - 复用既有serre-current-exact-research.yml，未改workflow/权限/路径边界；wrapper120秒。script/README运行时sha检查，五份数学源与method精确hash只标metadata pins，不冒称工作流已检查未checkout源。正文只存脚本/参数/回执hash，无raw/artifact/Release。
 - R1224终端真推0eeb9a8b76f96dd84e217fcee62c0e248cdaebe4；末pull e9dd240a5d5493c3a707a337086d01dd49496866/22:12:47UTC，两README空diff，attempt1。root完整读脚本和方法，o2窄核显示尺度；继续纸面一般p和原profile。
 - 本push规则：本地真实pull至 b6a8647ef47e89699c0ebb78f919642038bcbfbb（2026-11-28T22:13:49Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：新actual CM交叉配对真实回执
+
+- 公开run46195606859/job141135977211在source2a08c8018247dcbefff3c196114bf4123ee4e41a成功，22:14:04–05UTC、0.168秒；59/71/83 actual S+ cross=9/11/76，原Gram与独立primitive trace全一致，CMself/γ²=58/39/75。
+- 全根、canonical相位、输入回代、过定原函数和Wronskian逐项断言通过；stdout五行精确SHA见短回执。只有固定有限证据，不扩扫、不重跑旧窗，无本地数学。初次workflow子集合fetch URL被工具路径校验拒绝，改用文档明确支持的仓库runs集合只读，未改访问限制。
+- 请求终端真推2a08c8018247dcbefff3c196114bf4123ee4e41a；末pull b6a8647ef47e89699c0ebb78f919642038bcbfbb/22:13:49UTC，两README空diff，attempt1。继续原一般p trace与原CM轮廓，主目标OPEN。
+- 本push规则：本地真实pull至 f62050208b8841223a78e445a6cfec0951d57311（2026-11-28T22:16:12Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
