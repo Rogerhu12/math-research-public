@@ -24,11 +24,11 @@
 
 **R768 连续消费者。** [两Codazzi积分到完整双帽六jet及物理Hessian](results/R768-two-Codazzi-integrals-and-the-actual-two-cap-physical-Hessian.md)和源码根已完整审。只消费真实整胞上界及六项舍入界；R766样本和径二分比较不冒连续证书，尚未运行新连续认证。
 
-**R760 原23接纳准确续接。** [全部27类费用与原28J/41082列、27谱](notes/2026-11-28-r760-original-paid23-complete-cost-and-exact-merge-resume.md)，run46187894977/job141111824481于21:30:24自然success并上传22.253GB artifact15282331621。phase.02/degree5/iter7/1752q a86e656a…，两网峰122054.9855未fit；next是已付两7012行叶的merge[252432,259444,266456]。原31科学源/身份/全十相位/1800秒保持，新整ZIP顺序SHA行政恢复器及170分钟工单已成，请求待最后推；未减预算、未重旧J。
+**R760 原23接纳准确续接。** [全部27类费用与原28J/41082列、27谱](notes/2026-11-28-r760-original-paid23-complete-cost-and-exact-merge-resume.md)，run46187894977/job141111824481于21:30:24自然success并上传22.253GB artifact15282331621。phase.02/degree5/iter7/1752q a86e656a…，两网峰122054.9855未fit；next是已付两7012行叶的merge[252432,259444,266456]。原31科学源/身份/全十相位/1800秒保持，新整ZIP顺序SHA行政恢复器及170分钟工单已推1780c938，本次正式请求最后推；未减预算、未重旧J。
 
 **R765 真成对场首单已自然失败。** run46190302168/job141119327363/head53ffa3af7f03545bd20220d38bb15c99490842c2于21:38:20自然failure并成功上传131986191B artifact15282492086（SHA b7e6f615…）。原0接纳但1全439J/1谱、121完整行块等均已付；wall39.982449589/archive31.07754677299704秒。phase.002下一R760行块发生too many values to unpack；首次完整终态日志已取，修复/原对象迁移正在做，不能清零重跑。原R763同q障碍及R770真三窗保持有效。
 
-**R771 首单自然失败，已修真正入口。** [原0单位失败、全部原费及精确修复](notes/2026-11-28-r771-original-zero-unit-bootstrap-failure-and-fixed-entry.md)。run46188672820/job141114239916于20:53:25自然failure，artifact15281255157上传成功。Jet.scalar未初始化，0新科学/0.0秒，原finally的terminal文字不冒成功。现按原224-bit初始化arb，完整源身份更新；25项绑定/原2400秒/真实严格盒和全有向响应不减，修复源已推d1a62e562d646cec4c8fcae8ddbddbfa0540780e，修复请求已推4f564537b6747b1715dd59d2d4aec585418055dc；实际第二run待读。原R759/R745/R738/R734全账及运输费在收据。
+**R771 首单自然失败，已修真正入口。** [原0单位失败、全部原费及精确修复](notes/2026-11-28-r771-original-zero-unit-bootstrap-failure-and-fixed-entry.md)。run46188672820/job141114239916于20:53:25自然failure，artifact15281255157上传成功。Jet.scalar未初始化，0新科学/0.0秒，原finally的terminal文字不冒成功。现按原224-bit初始化arb，完整源身份更新；25项绑定/原2400秒/真实严格盒和全有向响应不减，修复源已推d1a62e562d646cec4c8fcae8ddbddbfa0540780e，修复请求已推4f564537b6747b1715dd59d2d4aec585418055dc；实际第二run46193428193自21:48:13运行。原R759/R745/R738/R734全账及运输费在收据。
 
 **R773 有限角准确矩与整壳相位。** [真实全高度的二次式、第一模通量/倾角矩](results/R773-exact-finite-tilt-moment-and-full-material-amplitude-equations.md)已纸核。对环带作材料共轭，同时外偏心帽在外框逐点固定、内握柄随Q_t运动，再由该实际握柄决定世界刚体框。只有实际两端整壳支撑均落在真外帽球片时，才得1.12|sinθ|未对齐dH下界；整壳同一个绕轴旋转不能冒此见证。完整有限角新高度首包已成：真实两谷/三中心/倾角/完整正余弦高度全列、实际第一模仿射角预测、两帽六jet/三Gram/曲率/两端支撑与同实体内点均入求解。两次自然旧ZIP及原17775单位直接继承；宏观根通过后冻结同一g和姿态，续两更高阶段至1e−10。原全列/QR不回收，中央连续及IEEE证书仍开；正式请求685f6fe42fb71ff90a77748af68cbc8e270797cd，实际run46192096621自21:32:21运行。
 
