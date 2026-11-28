@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：8678cc92fe91e2a9684485c1987e12310803701b**（2026-11-28T20:50:44.012266+00:00；本公开Actions真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：4a1c4f7097a3b783fa6540faf5896dc1d5c4e138**（2026-11-28T20:54:51.018432+00:00；本公开Actions真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
 
@@ -27,6 +27,8 @@ H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Rel
 [R1194 §9.15](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)真实J=HW在0≤K<m−1全p整；W_m旧s=ℓ行的Saalschütz值准确零，新s=m,r=0项给pW_m=(−1)^m8(m!)²/[(4/3)_m(3/2)_(m−1)]单位。故pJ_(m−1)=(−1)^m2(m!)²/[9(4/3)_m(3/2)_(m−1)]单位；任何W递推阶τ≥2，leading必含(3K+3τ+2)²(2K+2τ+1)。未把e/W_N两零转成J的足够初值，实际源与共同零仍开。
 
 [原双WZ请求](notes/2026-11-28-original-hahn-companion-double-wz-method.md)固定原literal-N双和，换s,t后全三角边界已付。仅QQ(N)[s,t]阶1–4exact证书（最大210×246），两独立恒等校验后才审固定小N转录；不扫prime/拟合。3600/90秒预算，外层3570+kill30；pins见request。已推12fab4ff，run46182457620/job141094852232已于20:40:25UTC失败：τ1/2有限ansatz无末shift非零证书；τ3求核在3510.18秒软预算中断，τ4未开始。[完整失败回执](notes/2026-11-28-original-hahn-double-wz-bounded-attempt-receipt.md)已登记；τ3未决、τ4未试，无非零结论，不重跑旧窗。
+
+[原WZ curl商](notes/2026-11-28-original-hahn-double-wz-curl-gauge.md)已付真实势、全部边界及唯一deg_s P_s≤2规范；τ3/4列161→125、246→180。未新运行或宣有证书。
 
 ## O2：原Gaussian全good-mask
 

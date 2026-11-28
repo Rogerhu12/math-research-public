@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原双 WZ 有限证书空间的精确 curl 商（已证明）**：[原双WZ有限curl商](notes/2026-11-28-original-hahn-double-wz-curl-gauge.md)原实际势T给严格(Δ_tT,−Δ_sT)，两坐标轴和外斜边全保。最高齐次枢轴M+1/3−b非零，唯一规范deg_s P_s≤2与原证书空间严格等价；τ3/4列161→125、246→180。可再消费原右因子必要关系，未执行新运行，不宣压缩后必有递推或τ3秩已知。
+
 - **原实际纯最高商的全小 PD 拉回消失与正权 p 整除（已证明，R1217）**：[R1217](results/R1217-original-pure-quotient-cotangent-divisibility.md)对同一实际纯最高商f，纯crys只有±a且tame整平均保实际格；合法S₀=R/(π^(2m))中Fil真常值。R1216首图核db/u权a−1，故f_k*Fil=0，再同一常数晶体迫全部f*ω⊂π^(2m)Λ。R1215实基准确给+a拉回∈p qΓ±、−a∈π^(2m)qΓ±；Ω_A=πH的一次项也被杀。不宣包含为等式，不定任意非CM格的权/CM首中心，不代whole-MW单位。
 
 - **原右因子输出的下一首极与第二个必要前导因子（已证明，R1194 §9.15）**：[R1194 §9.15](results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md)真实J=HW在0≤K<m−1全p整；W_m旧s=ℓ行的Saalschütz值准确零，新s=m,r=0项给pW_m=(−1)^m8(m!)²/[(4/3)_m(3/2)_(m−1)]单位。故pJ_(m−1)=(−1)^m2(m!)²/[9(4/3)_m(3/2)_(m−1)]单位；任何W递推阶τ≥2，leading必含(3K+3τ+2)²(2K+2τ+1)。未把e/W_N两零转成J的足够初值，实际源与共同零仍开。
