@@ -227,3 +227,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 23:17 UTC — Astra-held10-7c4e33ee-20261128 — 全升模积分分块后的真实最后返回位置
 
 [46574真实终态](notes/2026-11-28-design-r87-M40-bounded-integrals-full-lift-actual-interruption.md)在原资源门过、137来源核实后真child−9/owner247/owned0，10.002s/169420KiB；两个构造器及M32原4096角initial均返回，trim后RSS92.6MB，新M40原5120角initial进入未返。未有完整initializer/transfer/六jet/BVP/J，未知kill原因不改称OOM或数学失败；root全文只读核3c9独立外层/真实终态，后继细phase+3GiB稳定窗继续，端口不重算。
+
+## 2026-11-28 23:18 UTC — Astra-held10-7c4e33ee-20261128 — 完整shooting稀疏容器的真实等值检查
+
+[typed COO](notes/2026-11-28-tail-complete-typed-coo-actual-small-check.md)仅3处可逆资源改动，原全未知/列/BC/COO顺序/CSC/SuperLU/2次修正/原残差门逐字保留。5855真0/1.774s，完整M4/L7/64维含±0的516插入→493nnz，原新CSC data/index/ptr逐位同，correction与全部4列tangent原字段同；原JSON Js与COO输入已释放的实际检查保留。只是一次完整小问题，M40/L1152全native未运行；root已完整源核，无旧fixture重跑。

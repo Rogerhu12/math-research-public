@@ -40,6 +40,8 @@
 
 ## 2. 完整非线性尾及共同接缝
 
+[完整typed COO实际小问题](notes/2026-11-28-tail-complete-typed-coo-actual-small-check.md)已付：原全部516插入/493非零CSC逐位同，correction和全部4列tangent及两轮长双精修正返回同；原componentwise=1.0照录，不能当绝对逆界。M40生产及原full-H/J/audit/8outer仍须真执行，原fixture不重跑。
+
 [M40完整native对象持有关系](notes/2026-11-28-tail-m40-native-memory-lifetime-readonly.md)源码已核：原正式shared/periodic/chord有8μ引擎缓存，C++每child单段Engine，8outer顺序；大重叠来自Python JSON Js/COO列表与上一响应整J。M40/L1152有7465080条完整COO；typed容器/最后使用释放分支正在接，不以逻辑字节数冒实际RSS、SuperLU fill或生产通过。
 
 [完整native逐写预算](notes/2026-11-28-tail-native-staged-write-budget-and-dn-source.md)已保全原kernel/全wire/J/全部日志，动态核每次实际完整父子binary和text写入，source/实际request消费者已接full-J DN；纯长度与fresh源码准备真过，未有真实请求正向/新λ1。不要用prefix固定余量或旧M24参数冒所有未来native历史预算。

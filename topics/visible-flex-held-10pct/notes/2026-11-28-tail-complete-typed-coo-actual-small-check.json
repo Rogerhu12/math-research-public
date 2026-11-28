@@ -1,0 +1,81 @@
+{
+  "kind": "complete_typed_COO_original_shooting_storage_actual_small_check",
+  "actual_session": 5855,
+  "actual_exitcode": 0,
+  "status": "one_complete_small_shooting_matrix_and_both_original_protocols_checked",
+  "source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/check_typed_shooting_storage.py",
+    "sha256": "5eb764d912b0741400f150d945daabdd1d19eb306ff1e9456b89bb421580db37"
+  },
+  "helper": {
+    "schema": "original-all-node-shooting-typed-coo-storage-v1",
+    "source": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/sparse_shooting_linear_typed_coo.py",
+      "sha256": "b92898b79b65e9da5affb9bc51af278dac2e52b32dcbd639fec6ef5fe126fe34"
+    },
+    "original_source": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/nonlinear_tail/m3_sparse_shooting_deliverable/sparse_shooting_linear.py",
+      "sha256": "a52567b2bfaded2fa9271a08f3cd969dc0291261f22cf2847c83234d93462fa5"
+    },
+    "original_source_sha256": "a52567b2bfaded2fa9271a08f3cd969dc0291261f22cf2847c83234d93462fa5",
+    "executed_source_sha256": "03c997e9396f1976ab220f2f4273db5c72f9c23a8887a56fe0544b8fe5f10e3e",
+    "reversing_declared_storage_changes_restores_original": true,
+    "original_rhs_splu_refinements_residual_block_sha256": "6a41039bbca0f4de415645db34eca9698d7700a497b02eea7867e1208e8a9719",
+    "original_COO_insertion_order_preserved": true,
+    "complete_index_rule": "int32 iff max(n, complete_COO_entries) <= int32.max; otherwise int64",
+    "no_mode_or_column_or_endpoint_reduction": true,
+    "mathematical_acceptance_inferred": false
+  },
+  "actual_report": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/typed-coo-complete-linear-check-20261128/summary.json",
+    "sha256": "a940c5e479dbe526ae6918e9109f8a2fb91bdb79a3aa2d26e34a5f813151ac30"
+  },
+  "complete_matrix": {
+    "shape": [
+      64,
+      64
+    ],
+    "nnz": 493,
+    "complete_COO_slots": 516,
+    "bitwise_equal_arrays": {
+      "data": true,
+      "indices": true,
+      "indptr": true
+    },
+    "index_dtype": "int32",
+    "storage_reference_release": {
+      "JSON_Js_present_in_original": true,
+      "JSON_Js_absent_after_typed_copy": true,
+      "old_COO_lists_remain": true,
+      "typed_COO_inputs_absent_after_CSC": true
+    }
+  },
+  "protocols": [
+    {
+      "mode": "correction",
+      "dimension": 64,
+      "rhs_columns": 1,
+      "normwise_backward_error": 9.023100797218132e-18,
+      "componentwise_backward_error": 7.068190362969733e-17,
+      "residual_linf": 3.1956859034010243e-17,
+      "all_original_result_fields_except_wall_seconds_identical": true
+    },
+    {
+      "mode": "tangent",
+      "dimension": 64,
+      "rhs_columns": 4,
+      "normwise_backward_error": 3.0105543642790955e-17,
+      "componentwise_backward_error": 1.0,
+      "residual_linf": 5.898059818321144e-15,
+      "all_original_result_fields_except_wall_seconds_identical": true
+    }
+  ],
+  "seconds": 1.7735374809999485,
+  "scientific_fixture_and_complete_outputs_stay_in_scratch": true,
+  "one_constructed_complete_matrix_with_both_original_protocols": true,
+  "actual_native_full_J_used": false,
+  "new_BVP_or_native_or_audit_executed": false,
+  "production_field_accepted": false,
+  "original_source_unchanged": true,
+  "future_actual_native_still_requires_original_full_J_height_J_and_audit": true
+}
