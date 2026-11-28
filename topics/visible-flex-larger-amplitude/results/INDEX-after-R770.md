@@ -170,3 +170,7 @@
 ## R806：完整预弯腰的准确spindle传递与真实握持材料弦障碍
 
 [完整证明](R806-spindle-through-the-entire-prebent-waist-and-a-right-grip-chord.md)。同R800左数据在Λ−1≤exp(−10^12)贯穿完整1.4预弯腰，实际整周期第二形式、世界位置/frame与小幅法球.098明确。宏观π/2指定右腰出射点到固定握点的弦>.700，实际flare材料路径<.684，故保这些端点的任何完成都有Gram>.045。此只排该解析全腰迹，不排Run62已释放的全域优化场；完整右盘的Cartesian六迹边界条件给出。
+
+## R809：独立预弯多项式腰与全相位真实cap-side Cauchy germs
+
+[完整证明](R809-prebent-polynomial-waist-and-full-phase-cap-side-spatial-Cauchy-germs.md)。新的固定预弯g*=I+2h0′dxdy与R808原g分明；初始整reach>.2009、D*<6.571，宏观帽/唇、固定握≥1.4、held>1.35与非零商距明确。真实roll的D*含h″L0(ey·N0)并出现椭圆片，不能沿用纯双曲输入。闭解析非零曲率弧上的cap-side Cauchy germs在全部[0,.9]有统一正宽，第五阶空间项在0恢复ey；完整小相位中央已付，整quarter与全相全厚仍欠，Run65原输入不改。
