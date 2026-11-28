@@ -1,0 +1,348 @@
+{
+  "schema": "isp-original-exact-small-execution-v1",
+  "session": "Astra-ISP-8542378f-20261127",
+  "scope": "correct Phi, physical D nonzero, second NV head, entire bN=0 affine f chart",
+  "run_id": 46193510943,
+  "job_id": 141129433739,
+  "run_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46193510943",
+  "source": {
+    "basename": "2026-11-29-unit211-Phi-zero-corrected-second-NV-head-bN-zero-four-same-f-original-bezout-8542.py",
+    "git_blob": "606e47f218a1efff7178c588bbf7cabfc2b3d18f",
+    "sha256": "b48057ef8570c392b086a496f9a930341ffa8efcc22580c034dd4bed639630a9",
+    "bytes": 12502,
+    "input_blob": "cd54324b69d80cd2d308d4a3abf06feb631f1b64"
+  },
+  "unexecuted_drafts": {
+    "source_blob": "736313abfebc84f512a3902127f3a8eb6b7e7166",
+    "input_blob": "9d7bb2037a771626dbbbd3f8d41c75127cc101d3",
+    "reason": "Before any mathematical execution, only the already-paid old true-A0 factor J was added to PAID. Algorithm, order, target, and budget unchanged."
+  },
+  "driver": {
+    "elapsed_seconds": 0.5085295310000006,
+    "max_child_rss_kib": 41564,
+    "ordinary_isp_claim": false,
+    "rules_reads": [
+      {
+        "after": "b236cce6fa1a62c92ed8cdef2accfdc029950cea",
+        "before": "b236cce6fa1a62c92ed8cdef2accfdc029950cea",
+        "rules_git_blobs": {
+          "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+          "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+        },
+        "rules_unchanged": true,
+        "utc": "2026-11-28T21:49:27.041405+00:00"
+      }
+    ],
+    "run_attempt": "1",
+    "run_id": "46193510943",
+    "schema": "isp-frozen-exact-actions-execution-v1",
+    "session": "Astra-ISP-8542378f-20261127",
+    "source_commit": "b236cce6fa1a62c92ed8cdef2accfdc029950cea",
+    "source_exit_code": 0,
+    "source_git_blob": "606e47f218a1efff7178c588bbf7cabfc2b3d18f",
+    "source_sha256": "b48057ef8570c392b086a496f9a930341ffa8efcc22580c034dd4bed639630a9",
+    "stdout_bytes": 15076,
+    "stdout_sha256": "213ec49c62cad5bdb278bcae14a2a1010c017695966db39ed71f6c67b1389be1",
+    "stop_reason": null
+  },
+  "independently_read_complete_math_records": 7,
+  "independently_reconstructed_stdout": {
+    "bytes": 15076,
+    "sha256": "213ec49c62cad5bdb278bcae14a2a1010c017695966db39ed71f6c67b1389be1",
+    "matched_driver": true
+  },
+  "original_input_degrees": [
+    2,
+    2,
+    3,
+    3
+  ],
+  "original_order": [
+    "E2",
+    "E3",
+    "completeNV",
+    "trueE1",
+    "completeN1"
+  ],
+  "fixed_gcd_chain": [
+    {
+      "index": 0,
+      "usedInputs": [
+        0
+      ],
+      "monicDegree": 2,
+      "seconds": 0.061752735999998976
+    },
+    {
+      "index": 1,
+      "usedInputs": [
+        0,
+        1
+      ],
+      "monicDegree": 0,
+      "seconds": 0.30817605500000056
+    }
+  ],
+  "terminal": {
+    "actualFinalDenominatorLCM": {
+      "degrees": [
+        39,
+        20,
+        0,
+        0
+      ],
+      "sha256": "0316f538f449a7a9e0472766aa72251037e4a410a2765bc5340fb8273045ad0e",
+      "terms": 477,
+      "totalDegree": 40
+    },
+    "commonActualFactor": {
+      "degrees": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "85ba3945e5e6cb8eec471231aab1eeb677edd9175964ce33b8996ecd767db937",
+      "terms": 1,
+      "totalDegree": 0
+    },
+    "ordinaryTarget": {
+      "degrees": [
+        39,
+        20,
+        0,
+        0
+      ],
+      "sha256": "0316f538f449a7a9e0472766aa72251037e4a410a2765bc5340fb8273045ad0e",
+      "terms": 477,
+      "totalDegree": 40
+    },
+    "ordinaryMultipliers": [
+      {
+        "degrees": [
+          37,
+          19,
+          1,
+          0
+        ],
+        "sha256": "43d4acd273215a99ab778431595959a5989344e57aa964ea240f74b70580fe0c",
+        "terms": 894,
+        "totalDegree": 38
+      },
+      {
+        "degrees": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "terms": 0,
+        "totalDegree": -1
+      },
+      {
+        "degrees": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "terms": 0,
+        "totalDegree": -1
+      },
+      {
+        "degrees": [
+          36,
+          19,
+          1,
+          0
+        ],
+        "sha256": "f349c669cbd80d4af9ab1f721bcc65979038900907c3a406e54bb53ab7798286",
+        "terms": 820,
+        "totalDegree": 38
+      },
+      {
+        "degrees": [
+          35,
+          19,
+          1,
+          0
+        ],
+        "sha256": "67744cf6d0a5ae5237109f8f8f53a8271c2c9a6c87d17f31ad0d1d4d3f5957e0",
+        "terms": 780,
+        "totalDegree": 37
+      }
+    ],
+    "usedInputs": [
+      0,
+      1
+    ]
+  },
+  "support": {
+    "actualCover": {
+      "degrees": [
+        36,
+        19,
+        0,
+        0
+      ],
+      "sha256": "5326ba32a99959f83412ffdf36d71e254bc3278293b26d31b71d710d4c92cbd5",
+      "terms": 396,
+      "totalDegree": 37
+    },
+    "removedOldPaidProduct": {
+      "degrees": [
+        3,
+        1,
+        0,
+        0
+      ],
+      "sha256": "b3da21b94cdbe8218948497c26f28fa56b6bf41912b8aeb1b3a893700259e512",
+      "terms": 7,
+      "totalDegree": 3
+    },
+    "finalFiveMultiplierProfiles": [
+      {
+        "denominator": {
+          "degrees": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha256": "85ba3945e5e6cb8eec471231aab1eeb677edd9175964ce33b8996ecd767db937",
+          "terms": 1,
+          "totalDegree": 0
+        },
+        "numerator": {
+          "degrees": [
+            34,
+            18,
+            1,
+            0
+          ],
+          "sha256": "79c2a94cdae0edf6323ccf0268e18b5ddb2b5343e58b8815b1a2b2373c192ee4",
+          "terms": 740,
+          "totalDegree": 35
+        }
+      },
+      {
+        "denominator": {
+          "degrees": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha256": "85ba3945e5e6cb8eec471231aab1eeb677edd9175964ce33b8996ecd767db937",
+          "terms": 1,
+          "totalDegree": 0
+        },
+        "numerator": {
+          "degrees": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "terms": 0,
+          "totalDegree": -1
+        }
+      },
+      {
+        "denominator": {
+          "degrees": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "sha256": "85ba3945e5e6cb8eec471231aab1eeb677edd9175964ce33b8996ecd767db937",
+          "terms": 1,
+          "totalDegree": 0
+        },
+        "numerator": {
+          "degrees": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "terms": 0,
+          "totalDegree": -1
+        }
+      },
+      {
+        "denominator": {
+          "degrees": [
+            2,
+            1,
+            0,
+            0
+          ],
+          "sha256": "6a79f2285cc0b31132073bb6a1b675241cf1b9a9ac2e726f074b2c9e3740a797",
+          "terms": 5,
+          "totalDegree": 2
+        },
+        "numerator": {
+          "degrees": [
+            35,
+            19,
+            1,
+            0
+          ],
+          "sha256": "22c70971626e820f62fac229fb309ca82c8553007c7a9dfbfbd544b8854c924d",
+          "terms": 780,
+          "totalDegree": 37
+        }
+      },
+      {
+        "denominator": {
+          "degrees": [
+            3,
+            1,
+            0,
+            0
+          ],
+          "sha256": "b3da21b94cdbe8218948497c26f28fa56b6bf41912b8aeb1b3a893700259e512",
+          "terms": 7,
+          "totalDegree": 3
+        },
+        "numerator": {
+          "degrees": [
+            35,
+            19,
+            1,
+            0
+          ],
+          "sha256": "67744cf6d0a5ae5237109f8f8f53a8271c2c9a6c87d17f31ad0d1d4d3f5957e0",
+          "terms": 780,
+          "totalDegree": 37
+        }
+      }
+    ],
+    "clearDenominatorExponent": 1,
+    "excludesEntireBNZero": false,
+    "preservesEntireUnpaidCoverZero": true,
+    "factorizationOrOldSupportComparisonPerformed": false
+  },
+  "completed_math_seconds": 0.43934469699999923,
+  "statistics": {
+    "exactPolynomialProducts": 2677,
+    "finalCommonProducts": 6,
+    "finalDenominatorProducts": 6,
+    "finalFiveOriginalIdentityReturns": 2,
+    "mergedOriginalCoefficients": 4,
+    "newAffineCoordinateReturns": 7,
+    "newOrdinaryJetReturns": 1,
+    "oldPaidDenominatorChecks": 14,
+    "pairBezoutCoefficients": 1,
+    "univariateDivisionCoefficients": 8
+  },
+  "conclusion": "A nonzero total-degree-37 pure-weight cover C is returned from the complete original E2/E1/N1 identity on bN=0. The E3 and full NV terminal multipliers are zero. Every C=0 fiber remains unresolved by this input.",
+  "no_coefficient_payload": true,
+  "no_new_execution_for_receipt": true
+}

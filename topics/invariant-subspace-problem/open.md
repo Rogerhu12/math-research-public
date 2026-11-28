@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Phi-weight-cover-five-generators-2405-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Phi-actual-C37-original-cover-2410-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -200,7 +200,7 @@ W旧闭支/≤616824、b0≤23088及U0另3保；µ/完整归一Gram与值坐标�
 
 旧firsthead e6d789直接使用错误Rbar。由此而来的H1关闭/首头单位/三生成/旧P6、C6、H42、C5与完整583等原题推论均撤回；旧矩阵本身的精确运算和失败仍保留，不改执行历史，不向新模型转移单位。等单值compact三列也是直接消费者，其后继原结论同样按来源暂挂。旧独立raw Gram链继续逐项分类，不能按日期一并判定。
 
-正确Phi全部旧真闭支、B2∩ell3/2、F/G及共同零曲线保快照；真β全权八生成/固定≤8、A_J[λ]三生成已付。新[原beta零面权证书到整个补图五生成](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-bN-zero-weight-cover-to-five-generator-original-algebra.md)：条件是实际C∈(E2,E3,NV,E1,N1,β)完整原证书。A_J[C^-1]上β真可逆；首一E1给β^-1=c+dt，完整2×2 adj得e=2c−dq1−β(c²−cdq1+d²q0)来自moment商且βe=1，故t=−aN e，原moment商满射五原商，全权五生成/固定≤5。C整零面保既有8；单独β几何开不自动有限，全基D开不作有限断言。actual C37完整身份另稿接续，不预称任何整支空。
+正确Phi旧真闭支、B2∩ell3/2、F/G和全部共同零曲线保快照；真β坐标八生成及原权证书→五生成已付。新[整β零面的actual C37五原覆盖](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-bN-zero-original-C37-weight-cover.md)：606e47唯一run46193510943/job141129433739，0.508529531秒/41564KiB/0，7records15076B/SHA213ec49c。同f四原次序2/2/3/3中E2/aN即gcd1，E3/NV全构造后零乘子；五个最终乘子LCM(39,20,total40)/477项，公共因子1，仅旧paid乘积(3,1,total3)剥后C37(36,19,total37)/396项，完整原E2/E1/N1身份。没有因式或旧支持比较；全C37零曲线保，37不是点数界。C37补图用已成2阶adj论证得全权5生成/固定≤5，零面仍8，不宣全Phi空。新β三普通规则和(E3,EBe,EBo)/(NV,EBe,EBo)两固定3列输入尚未执行，与旧d20三组4列目标明确不同。
 
 ### R271：更多有限联合源已成，同W实际费用未成
 

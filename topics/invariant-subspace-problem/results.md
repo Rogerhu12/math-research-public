@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R150/Phi：实际C37五原权覆盖及补图五生成](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-bN-zero-original-C37-weight-cover.md)：606e首次0.5085秒完整返回C37∈(E2,E1,N1)于beta零图，保全部C37零曲线；其纯权补图五原必要代数五生成。
+
 - [R150/Phi：原beta零面权证书到补图五生成](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-bN-zero-weight-cover-to-five-generator-original-algebra.md)：以真实首一二次和完整二阶adj把beta逆运回moment商，纯权开图上得满射与五生成；保整个C零面和全部幂零结构。
 
 - [R150/Phi：真beta斜率坐标与五原必要代数八生成](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-true-slope-coordinate-and-eight-generator-original-algebra.md)：完整原仿射变化及首一E1/jet关系使整个权模八生成，固定权长度≤8；对A_J[λ]另有三生成，均不假自由。
