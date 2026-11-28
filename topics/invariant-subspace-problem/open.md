@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Haar-moving-source-2340-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Phi-bN-zero-six-generators-2345-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/≤616824、b0≤23088及U0另3保；六ray/u/δ/Vbar/ell/M/m/Phi全闭：M真Gram整→EB/E1矛盾，m两图全原1，Phi有限µ三支及唯一pole三一阶纸排（只原Phi≠0图）。新[整Ast正阶原排除及1009单位](results/R150-appendix-unit211-W-b0-entire-Astar-positive-exclusion-and-1009-integral-unit.md)含精确Ast0→µ0/T整，k参数保全部T/D零；f82e run46186204116/job141106561445真0.078420836秒/39272KiB/0，完整q/R/N5固定(2,6)/(2,5)伴随及全伪余楔积得k度14/20/14，Fp联合1，三末原乘子均非零，18完整原返回。当前e,k,u,δ,Vbar,ell,M,m,k+2,Q−2,Phi,k+4,T0,Ast、κ=uQell/Ast全部1009单位，因此vT=vµ但未宣µ整。root续一般µpole完整原齐次头，geometry续JQ深U1/2；P02及整个W空性开。
+W旧闭支/≤616824、b0≤23088及U0另3保；六ray/u/δ/Vbar/ell/M/m/Phi全闭：M真Gram整→EB/E1矛盾，m两图全原1，Phi有限µ三支及唯一pole三一阶纸排（只原Phi≠0图）。新[整Ast正阶原排除及1009单位](results/R150-appendix-unit211-W-b0-entire-Astar-positive-exclusion-and-1009-integral-unit.md)含精确Ast0→µ0/T整，k参数保全部T/D零；f82e run46186204116/job141106561445真0.078420836秒/39272KiB/0，完整q/R/N5固定(2,6)/(2,5)伴随及全伪余楔积得k度14/20/14，Fp联合1，三末原乘子均非零，18完整原返回。当前e,k,u,δ,Vbar,ell,M,m,k+2,Q−2,Phi,k+4,T0,Ast、κ=uQell/Ast全部1009单位，因此vT=vµ但未宣µ整。root续一般µpole完整原齐次头，JQ新8783首次120秒/1GiB：U1/2先纸付µ/f/σ/Gram整，新2+6原投影与全Fp域十二原target1，G正确取λP02−(1−u)T0；P02及整个W空性开。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 
@@ -200,7 +200,7 @@ W旧闭支/≤616824、b0≤23088及U0另3保；六ray/u/δ/Vbar/ell/M/m/Phi全�
 
 旧firsthead e6d789直接使用错误Rbar。由此而来的H1关闭/首头单位/三生成/旧P6、C6、H42、C5与完整583等原题推论均撤回；旧矩阵本身的精确运算和失败仍保留，不改执行历史，不向新模型转移单位。等单值compact三列也是直接消费者，其后继原结论同样按来源暂挂。旧独立raw Gram链继续逐项分类，不能按日期一并判定。
 
-正确Phi全权10/每权≤9、QQ45/u5、F*/同σ16/C10及旧冻结保；B2∩ell3/2闭，五/十生成非free。Fwt∈(E2,E3,NV)非零、界142/72/总142保。新[真E1/N1同t范数五原非零支持](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-true-E1-N1-same-t-norm-nonzero-original-weight-support.md)5d1 run46185030843/job141102918465真9.98456543秒/78156KiB/0：E1首一t²、N1−2eE1=aN+bN t，RN=aN²−q1aNbN+q0bN²完整两原身份不倒bN。五固定基倍全部(E2,E3,NV,E1,N1)原tag、整数化25条目21308项；普遍adj给Gwt属于五原理想，固定1009点(2,2)det880证非零，界u253/Q137/总262仅上界。未展开QQdet/取F,G gcd/证明互素，全部G0/F0及共同曲线保。续bN0整支的真原仿射一参数图及完整均值，不重旧动作/comm/投影。
+正确Phi全权10/每权≤9、QQ45/u5、F*/同σ16/C10及旧冻结保；B2∩ell3/2闭、五/十生成非free，Fwt与Gwt非零必要支持界142/72/总142及253/137/总262保，全部共同零曲线未排。新[bN0完整原仿射及十二列/六生成](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-bN-zero-complete-affine-f-t-original-twelve-columns.md)纯纸：bN=(QmE+[2eM+Q(2ell−1)m]f+C0)/δ，单位E头给全A[λ,σ,t]/bN≅A[f,t]，不用u/J逆。完整真E1首一t²、N1余aN(f)，原EB偶奇各留一次；E2/E3/NV/aN及两均值余式和其t倍准确2×12、f条目≤3，全部头零保。既付四三次原规则作用真实f³再同点仿射代入得首一qf，必要商全权六生成，固定复权纤维≤6，未称free/全基D开有限或空性；QQ物理单位不自动付1009剩余单位。续低次原均值/jet直接关系，未执行旧norm/comm或新weight大门。
 
 ### R271：更多有限联合源已成，同W实际费用未成
 

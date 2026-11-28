@@ -38,6 +38,8 @@
 
 ## 新增结论
 
+- [R150/Phi第二头：整个bN0的原仿射图、十二列与全权六生成](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-bN-zero-complete-affine-f-t-original-twelve-columns.md)：单位E头Qm/δ给全f,t图；完整七条件双向2×12，不倒u/J/新f头。既付三次规则付首一f³，原必要商六生成、固定权≤6，未称排空或D开全基有限。
+
 - [R267：移动来源平方误差预算、原稳定闭根与精确最小二乘入口](results/R267-appendix-moving-source-square-error-budget-stable-roots-and-exact-least-squares.md)：两原输出强收敛及ε||f_n||²→0给完整稳定域；同奇偶直接超不变。加权同Ω曲线允许来源o(1/|s|)，原H+真逆给固定q精确m_s(q)，趋零尚未付。
 
 - [R150/W b0：整个Ast正阶排除与Ast、κ整单位](results/R150-appendix-unit211-W-b0-entire-Astar-positive-exclusion-and-1009-integral-unit.md)：含精确Ast0的全约化后，f82e唯一0.078420836秒从完整q2/R6/N5构造14/20/14次三标量、全三原返1；付Ast及κ单位，全部T/D零保，未提前付µ整。
