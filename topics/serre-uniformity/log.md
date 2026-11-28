@@ -282,3 +282,9 @@
 - q=N的原前缀合法保到K*−1，全部先前T整；首p²/6双分母给pB=−b_N F_B/2、pA=−12a_N ResA，首T二阶极。完整末端保全部留数，模p²原比值在K*=−1/6+p²/6准确转V°；原HC有限递推及末端只给W_N=6V° modp，不假完整端点整。o1原证/root纸面逐项核p斜率、端点、字面比值及HC.21–23。
 - R1246真推9fc40e6dbd54dba0e3ecea0a9ab57fde525a4da1，实际pull b5c0bb7d490e100aef4904aaedbf48ed9706cdb7/23:40:20UTC，两README空diff。候选从远端已核blob原样恢复，无旧数学窗口重跑。主目标OPEN。
 - 本push规则：本地真实pull至 c8e4108224b1da2ba00b1d29bbfc7783a47ea862（2026-11-28T23:42:27Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1249 原Hahn与actual CM输入桥
+
+- 同一Q_i/TA递推有限移位保全部端点，x1处整乘积先消极，给明确全p单位LA1；两原jet的位置和外单位全部保。原曲线αA各SS极阶<m+2<p、CM与全部∞正则、留数零；提系数给actual饱和中心后再次Cartier零，只属允许SS极的二类链。o1/global原证/root逐式核次数、角色及原来源，纯纸面。
+- R1248真推1d3d8ef44b34ba68a159bbeef42d92736e366c98，实际pull c8e4108224b1da2ba00b1d29bbfc7783a47ea862/23:42:27UTC，两README空diff。主目标OPEN。
+- 本push规则：本地真实pull至 979fdd663b1e94252a8cf9a0c56cef5cff95d079（2026-11-28T23:43:55Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原两jet与实际CM输入矩、二类Cartier链（已证明，R1249）**：[R1249](results/R1249-original-Hahn-jets-and-actual-CM-input-moments.md)p≡11mod12时原Hahn d_i=w_i Q_i/Q0，C(x)=9[(x−1)²LA(x−1)−(x−1/2)²LA(x)]/Q0，LA来自实际TA。LA(1)=−8Q0CN/3单位；原两jet准确变为另两点/带权矩，不能互换。cA=[B^ℓ]r^(ℓ+1)TA单位；αA=bTA db/(uA²)有低阶SS极且CαA=cA db/u、再C为零，是二类链，不冒作全纯Jordan链或CM自Gram。
+
 - **原首个二级共振及完整端点的两位短源（已证明，R1248）**：[R1248](results/R1248-original-first-secondary-double-pole-and-next-digit.md)全部t<K*=(p²−1)/6的字面T_t整，K*首次二级分母给恰二阶极且p²T_K*单位。完整末端p²T_L=−6h_N(T_N+D)仍可抵消；真实模p²短源p²T_L=(pA_K*)(pB_K*)V_N°，整性恰V_N°∈p²。无条件W_N=6V_N°仅modp，原双零不控制下一位。
 
 - **原两个二同源商的完整fine方差（已证明，R1246）**：[R1246](results/R1246-original-two-isogeny-fine-sign-variance-and-opposite-twists.md)两个实际非Gaussian商的奇部为mathcalN·η(L+MZ)，M=κχ G_(p−5)^p/(3δ³)单位、L/M∈Fp；无序方差=mathcalN² Z(L+MZ)²分离非零异二次特征。S=0给2mathcalN²Z(L²+M²Z²)单位。raw核与实际Mχ分别定标，跨twist逐系数补偿，原Gaussian单层只给线性trace，未将新增方差赋全局消失。

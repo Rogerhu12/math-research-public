@@ -44,6 +44,8 @@ R1234/36原K4经完整高半成为 $T_N=\sum_{r\le s\le N}A_sB_r$ 的显示unit�
 
 [R1248](results/R1248-original-first-secondary-double-pole-and-next-digit.md)全部t<K*=(p²−1)/6的字面T_t整，K*首次二级分母给恰二阶极且p²T_K*单位。完整末端p²T_L=−6h_N(T_N+D)仍可抵消；真实模p²短源p²T_L=(pA_K*)(pB_K*)V_N°，整性恰V_N°∈p²。无条件W_N=6V_N°仅modp，原双零不控制下一位。
 
+[R1249](results/R1249-original-Hahn-jets-and-actual-CM-input-moments.md)p≡11mod12时原Hahn d_i=w_i Q_i/Q0，C(x)=9[(x−1)²LA(x−1)−(x−1/2)²LA(x)]/Q0，LA来自实际TA。LA(1)=−8Q0CN/3单位；原两jet准确变为另两点/带权矩，不能互换。cA=[B^ℓ]r^(ℓ+1)TA单位；αA=bTA db/(uA²)有低阶SS极且CαA=cA db/u、再C为零，是二类链，不冒作全纯Jordan链或CM自Gram。
+
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 
 [R1179 §§14–15](results/R1179-original-Gaussian-CM-norm-and-middle-Tate-moments.md)先作原q_i²低阶Weil收缩再取纯Tate幂，现付全部奇3≤s≤p−2的c_s=βE_(s−1)Bp−s/(2sC^(s−1))，包括m₀=(p−1)/2。新取原CM α≡1 mod12、n=Nα非平方，真实一般isogeny θ_α有κ=n−n^(−m₀+1)=2n单位；全ray norm/同根/全嵌入与原normal保同一常数。先K后restrict原局部F，不添2。完整Z_p已统一含principal及−βTU^(p−3)/3+βU^(p−2)/6两carry；不除Euler/Bernoulli。principal差仍无mask，低偶R仍乘原(1−B_(p+1−2R)^(p−1))；完整Fay/邻行与actual共同纤维继续。
