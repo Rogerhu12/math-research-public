@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R267：移动逆费用与可变奇阶实际平方因子的真空列发散](results/R267-appendix-moving-inverse-cost-and-variable-odd-square-factor-column-divergence.md)：原高位窗给任意移动非零来源的超四次逆费；正偶与固定有限dyadic相位平方族在保Y²强*C时仍有完整真空列发散。
+
 - [R150/Phi：真β三规则的两条完整七原λ五次](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-beta-three-rules-two-original-lambda-quintics.md)：唯一2.767秒完成两固定伴随目标、七原最终common1与全部分母返回；全β零、C37零及两个未付五次首项零面保留。
 
 - [R150/W：原U0的1009单位与完整三次étale尺度恢复](results/R150-appendix-unit211-W-b0-original-U0-1009-unit-and-etale-cubic-scale-recovery.md)：从原P02=2P0=−2U0³准确支付独立尺度，全部原U列值整；保三根及λ/dZ共同正阶边界。
