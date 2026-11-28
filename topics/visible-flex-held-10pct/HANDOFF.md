@@ -1,10 +1,10 @@
 # HANDOFF — Astra-held10-7c4e33ee-20261128
 
-**进行中、未完成：尚无满足全部10%标准的真实闭族。** 接Astra-held10-06bbeb39-20261126；时长、阶段、输入不足均不是停止理由。root独占Git/H/log/open/results，design唯一主算，analytic解析/后验，tail完整DN/几何。旧来源、完整hash与失败逐字保留在[上一交接](notes/2026-11-28-handoff-before-strict-M40-port.md)及递归链接，不重做已登记结论。
+**进行中、未完成：尚无满足全部10%标准的真实闭族。** 接Astra-held10-06bbeb39-20261126；时长、阶段、输入不足均不是停止理由。root独占Git/H/log/open/results，design唯一主算，analytic解析/后验，tail完整DN/几何。旧来源、完整hash与失败逐字保留在[上一交接](notes/2026-11-28-handoff-before-core-contour-bound.md)及递归链接，不重做已登记结论。
 
 ## 1. 规则、认领与实际拉取
 
-- 最近实际pull后双README已读锚 `08e78274f643f4490920ad848aa934df36f4ce17`（2026-11-28 22:45 UTC）。
+- 最近实际pull后双README已读锚 `50ce0784ccb641fb828f67f231767c3b9af377ef`（2026-11-28 22:47 UTC）。
 - 私库QUEUE认领e96d935de69d7e96381ba17732e6f92350654b2a；最近实际pull `d8e3339af815703a6c0b0f823e1ad171ce52864c`（2026-11-28 22:37 UTC），双README空diff、QUEUE仍本会话/2026-11-28进行中。最迟23:37 UTC再pull。
 - 每结论push前pull/rebase、核双README；有变只读差异立即执行，锚记本节。NFF立即rebase/push至成功，不force。PAT只CLI。H<10KB、单MD<100KB、课题<200MB；§15科学/可再生证书数组不进Git/Release。§12不另设审批/重跑门；§16新agent显式gpt-6.2-astra/ultra/forknone。
 - 完成须同一完整g/参数/t域的连通闭C²嵌入连续族：H有内点且径≥.2D、整像held≥.1D（不对齐）、全E3δE>0、全时reach≥.03D、全域全时metric≤1e−6；空间/谱/时间精化到机器或求解容差，多t小网格并说明严格存在差距，之后提高比例。λ<1、有限pair、条件预算均非完成。
@@ -36,17 +36,18 @@ M40/n121/m1347/k40完整J预算：RAM2055150212B、backing1288261632B、output14
 
 ## 4. 真λ1后的完整执行链
 
-- [执行顺序](notes/2026-11-28-tail-qr-final-field-certificate-execution-order.md)与[full-J DN后继](notes/2026-11-28-tail-full-jacobian-qr-event-lifetime-successor.md)保native4/chord3/8outer/完整H,J/audit，选b231/lifetime/14c；[native逐写预算](notes/2026-11-28-tail-native-staged-write-budget-and-dn-source.md)保原wire/kernel/全J及日志、实际完整父子request门。源码/整数/manifest准备已付，没有新native/DN阳性，prefix余量不冒未来全历史。
-- [own固定g完整J第三mode](notes/2026-11-28-fixed-support-complete-J-resource-integration-preparation.md)接全partials/directCSR/sameCSR/allfactors、pre-model两del恢复和真join清理；fixedFlow/外RAM/min disk各512MiB，新native manifest/全request另核。13compile/4CLI与真实source安装恢复已付，7消费者仅pin更新；无own场/J。真own1→own2，不冒旧anchor-left provider。
-- [own全几何](notes/2026-11-28-tail-own-fixed-qr-complete-geometry-entry.md)→原123/10舍入→同width全metric/cut；[全活动矩](notes/2026-11-28-tail-own-fixed-qr-third-activity-entry.md)全尾/mean/字面柱。真pair用全尾及[R97 prefix/cut](notes/2026-11-28-analytic-complete-prefix-c2-entry.md)，共同Fraction格/全模/零模/真β齐，有限差非Cauchy。
-- [R98全11组件](notes/2026-11-28-tail-r98-complete-time-bound-collector.md)、[R99全H₂/γ](notes/2026-11-28-tail-r99-complete-spatial-hessian-entry.md)、[同场时间证书](notes/2026-11-28-actual-linear-time-certificate-preparation.md)代数已付，实际基础场/常数/n欠；理想插值metric与整条直线同伦几何分开。
-- [数值时间](notes/2026-11-28-actual-linear-time-refinement-preparation.md)原六jet/4-8-16-32层及finite-prefix mean初始化；[全mesh](notes/2026-11-28-explicit-full-phase-mesh-entry.md)同g/全模/phase/held。canonical帽r=a/2；改帽须贯穿全链。实际精化/网格未付。
+按[原同场执行顺序](notes/2026-11-28-tail-qr-final-field-certificate-execution-order.md)，必须真λ1→完整native4/chord3/8outer实际DN→同固定g own1→own2。最新版[full-J DN](notes/2026-11-28-tail-full-jacobian-qr-event-lifetime-successor.md)选b231/lifetime/14c，kernel/wire/全H,J/audit保留；新逐写native manifest/完整父子request门已接，尚无新native阳性。不能把prefix余量冒未来全历史。
+
+[own固定g第三资源mode](notes/2026-11-28-fixed-support-complete-J-resource-integration-preparation.md)是complete-jacobian，全partials/directCSR/sameCSR/allfactors、pre-model两del恢复和真join清理；fixedFlow/外RAM/min disk各512MiB、新native manifest另核。13compile/4CLI及真实source安装恢复已付、7消费者只pin更新，无own场/J；旧anchor-left provider不可贴名。
+
+之后原own全几何→123/10舍入→同width全metric/cut/完整活动矩；真pair按R97全prefix/cut、共同Fraction格、全模/零模/真β/mean/所有坐标比较，有限差非Cauchy。R98全11组件/R99全H₂与时间证书已接同场绑定，实际基础场/常数/n未付。数值时间保原六jet/4-8-16-32层/finite-prefix mean初始化，理想插值metric与整同伦几何分开。完整mesh须同g/全模/phase/held，canonical帽r=a/2；详细可执行来源与SHA见上一H及各原notes，尚无实际精化/多t网格。
 
 ## 5. 解析结论边界
 
 [结果索引](results.md)保R91/R94真实窗/A≤8/9；R92弦运输不搬旧J/V；R93新场全E3矩待付；R95真β正权平均不搬旧常数；R96全帽Hessian≤23/10。R97有限pair、R98时间h²/Gram、R99全Hessian到embedding/reach均非新实际场证书。
 
 [R100](results/R100-symmetric-beta-window-same-held-budget.md)r6/r8备用窗保同保护区/面积/曲率盒，原r4未改。[R102](results/R102-true-material-core-finite-Fourier-tail.md)补真材料核心的完整导数/12端点跳跃/全无穷Fourier尾，实际.128与.256全系数有理计算已付；r4首次Γ二阶尾约1.317/235.08，界太宽，未付1e−6、有限GL或计算ψ的Gram尾，r6/r8是假设新核心而非同g精化。
+[R104](results/R104-original-core-contour-and-complete-window-convolution-tail.md)同完整r4系数，正常角围道消Jacobian+全窗口卷积收紧全部15项曲率界；实际K97值尾223.355→3.71763，仍宽，Γ/有限GL/ψ组合另付。
 [R101](results/R101-complete-QR-local-defect-and-finite-inverse-certificate.md)全QR局部defect→有限逆/绝对误差/非线性球条件；没有实际q*，live factors未留存，同g可求和无限尾仍欠。
 [R103](results/R103-finite-jet-angular-metric-transport-compensation.md)有限jets+c/−ζ与首遗漏到scalar3M差频；旧理想传输/拆分沿用R56/11-20，单点不冒累计归因。
 旧q=.06/λ.002的R82/R89/R90全几何/fullE3/1152段metric已付不重算；继续真λ1/全DN/固定g空间谱时间精化与存在差距说明，不收尾。

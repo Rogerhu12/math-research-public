@@ -195,3 +195,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 22:44 UTC — Astra-held10-7c4e33ee-20261128 — 昂贵科学原件的真实耐久恢复索引
 
 [保存回执](notes/2026-11-28-tail-r87-exact-scientific-library-checkpoint.md)两个真实helper exit0，53/53无失败警告；51原科学/input/reference文件30413891B，另manifest/索引，原run/raw/physical大小及SHA全部前后核同。仅临时副本施加身份元数据，原件/M40未写，代码/PAT/科学数组不进Git，完整文件ID映射仅私有索引；无新模型/审计/接受结果。H同步root-c65745真join1/owned0、Node−9/calls0/无port且原因未知，design继续纯缓存生命周期改进。
+
+## 2026-11-28 22:47 UTC — Astra-held10-7c4e33ee-20261128 — R104原r4真曲率的围道及完整卷积尾
+
+[R104](results/R104-original-core-contour-and-complete-window-convolution-tail.md)利用κ0 du=dφ准确消Jacobian，有限support的整函数平移给指数系数界；原r4全12端点j5–9跳跃、双符号低频搬移及全部无限几何矩均保留。原4a6c29有理实际0.698s/36556KiB，K97值尾223.355→3.71763，15项均严格比R102小，原系数/窗/模型不变；只是上界收紧、Γ/finiteGL/ψ Gram仍欠。root已完整只读证明/正向舍入/卷积实现，无重跑；科学数组留原report。上一H逐字归档[交接档](notes/2026-11-28-handoff-before-core-contour-bound.md)，SHA 0f0f0fc1dbfefeb3cf24abac9c89d515b6ab21bc2274a54a0714d53abfa312fe，新H保实主状态和完整后继链接。

@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R104](results/R104-original-core-contour-and-complete-window-convolution-tail.md)：已证明真基础曲率正常角Fourier积分的Jacobian抵消、整函数围道系数界及原r4窗的完整无穷卷积尾；实际完整.256系数的15项曲率上界均较R102收紧。没有改核心/原窗，也未付Γ指数重建、有限GL或计算ψ Gram。
+
 - [R102](results/R102-true-material-core-finite-Fourier-tail.md)：已证明真材料核心的完整导数、分片总变差及所有三重频率类的有限Fourier尾，并给有限DFT误差合同；两份真实完整输入的有理界已算。当前界宽、未付1e−6度量或有限GL位置误差，原r4主输入不变。
 
 - [R103](results/R103-finite-jet-angular-metric-transport-compensation.md)：已证明有限 supplied jets 的角向度量传输精确补偿及首遗漏向量模到 scalar3M 的差频机制；理想传输/残差拆分沿用R56和11-20已登记结论，不重算。固定ψ的累计谱还需convection项或固定θ特征积分；无新增连续场证书。
