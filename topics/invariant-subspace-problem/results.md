@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R13：任意复权实际远尾行的尖锐强来源下界](results/R13-appendix-complex-moving-tail-rows-and-sharp-strong-source-lower-bound.md)：有限行长无界、全部复相位与实际carry保留；强变化来源的归一残量liminf至少范数一半，常数尖锐。完整四阶Walsh另给纯块真空核≤4/5，未外推无限原闭行或非线性根。
+
 - [R150/W：整个f−u正赋值边界排除与原1009单位](results/R150-appendix-unit211-W-b0-entire-f-minus-u-positive-exclusion-and-original-1009-unit.md)：唯一86.712秒处理21阶投影的九个整域，六个余域全部同k原组合及六实际分母返回，三个整域旧单位禁掉；全f−u剩余边界闭，无μ/G36或全W空性外推。
 
 - [R150/Phi：β0四个完整矩/NV列的非零纯权原身份](results/R150-appendix-unit211-Phi-zero-corrected-beta-zero-four-original-moment-columns-nonzero-weight-identity.md)：固定4×4系数阵的伴随全回E2/E3/NV；合法权点手算21267见证函数非零，所有头零/权零保留。首次登记新终端共同取消及QQ因子源，非整体排空。
