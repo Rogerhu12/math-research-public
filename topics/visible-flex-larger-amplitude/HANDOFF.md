@@ -60,8 +60,8 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--r792-publish-->R792 [每次双README真读](notes/r792-run55-entire-rectifying-spheres-46185844571-1-reads.json) 516e9e33884e1dc2e67de932732b3fb932a057b3
 
 [R789](notes/2026-11-28-R789-material-circle-rigidity-root-review.md)：同R781 g/固定右.18盘/全厚且误差1e−6，若每材料纬线整像始终圆（可各自倾轴），全像距离<.21<.2D；准确圆类只刚像。非圆自由场不在反证内。
-<!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 49eea6de31c95032d219e0758096aa104b5b3e63
 <!--run51-circular-free-ring-->51 [实测](notes/run51-circular-free-ring-46178008636-1.json) 双README真pull f8b4640319bfabd80ecb689bf99a46df127c0825
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 7e0b641ddebba079eb4a66866633a58ea62781b0
 <!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull d0fbdc54b28d68c804a2e7ae3d24ceac80fbeffe
 <!--run43-curved-fermi-phase-->43 [实测](notes/run43-curved-fermi-phase-46158532048-1.json) 双README真pull aa87b4210228c22eb9fe608e503f1ec2405b281b
+<!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 359cbc06b64a6a000f31273fd497a5929d94ff90
