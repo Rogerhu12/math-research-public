@@ -49,8 +49,8 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--run66-halfturn-darboux-->66 [实测](notes/run66-halfturn-darboux-46200027573-1.json) 双README真pull 55eff4ab170cf3a7f7e2ee85f6cb9e0fef7b71aa
 <!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 2d2ae64377182516628fe25e7c60bb93da1a76d2
 <!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull 9d544cc07a7ec469c51199efaea80001f2381a01
-<!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull 0f3d12232e35f05a567af99aad87aade85b7d23d
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 213f472322dfb448216e47552cf7fee0b0e91c86
 <!--run61-wide-track-torus-->61 [实测](notes/run61-wide-track-torus-46199049676-1.json) 双README真pull f48876e0cc6400a872cc4e23325af486d4114e1c
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull ec3e08fbb5e7f2e18f374fa5797bd015a57a875d
 <!--run65-balanced-crowns-negative-waist-->65 [实测](notes/run65-balanced-crowns-negative-waist-46201968538-1.json) 双README真pull f494481755c6885863fb9ce702170bd41737d44d
+<!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull f646e9c0ee41d47bb8428e9990209a2c9ffa7d89
