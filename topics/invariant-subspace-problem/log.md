@@ -157,3 +157,9 @@
 - 完整weightedNP与两jet的原误差倍逐式给ell1/2；EP=−P02(λ+1)(2λ−1)²−2u³付2λ−1非零，故w0。没有借旧λhalf物理秩或µunit。
 - 中心χ/ψ的三true mean与N0/P1给(T0−Q)ψ=u²，保θ/V2/所有新头零；两纯权二次c,r的普通组合精确等于u²，整个剩余图矛盾。原Gram整性遂付tunit。
 - 全文12343B/SHA6c19087f7edcd33bcb3bc3b09af304f0b5538eabe020eda2d3dba22888a0a17a/blobba960f64481497d1d6cfc0012008864a39789647。没有新数学执行，不重放旧t0投影；µ失败源保持冻结，续新f/f−u原正阶。普通ISP未完成。
+
+2026-11-29 07:11 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 新正确Phi第二NV头整个β0输入：用自然真Gram三角代表a,b,qt，不重建旧β三规则；首一t²自由二元环境六种子两基倍给完整12列，正反七原标签保全。
+- 只新增完整EBe/EBo的cross K与EBe norm NB，容量(2,3)/(2,4)固定5/6阶λ Sylvester及完整伴随、最终七原rational分母/common/旧权支持返回。
+- 源6fe68191c21edcebaabb13404d90aa7dd9f7ae7e，16421B/SHA cc11c06844ee5ebfab5d27202be14e0782d02bd9f12d43abf088645fcf6eb5c7；输入195912762df5ff3feffd3ec632c45cd8f5f32176，11164B/SHA55ba56617d184cfb1121bdb5d462f26c111a7487ab4e14f9bc88104bddd65f62。
+- 首次120秒/1GiB/outer135尚未数学执行；全λ头零、C37零与同t纤维保。不重放旧gcd或投影；新两权式即便gcd1也只作有限权交点，不称原支排空。普通ISP未完成。
