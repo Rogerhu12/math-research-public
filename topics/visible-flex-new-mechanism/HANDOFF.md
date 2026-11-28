@@ -20,7 +20,7 @@
 
 **R769 新曲率列与平均尺度。** [三真实平台排除及原生稳定列](results/R769-three-actual-plateaux-Codazzi-mean-and-native-tail-curvatures.md)根已全文审：只排原有限解析表示，完整Codazzi角平均又使外领kappa=.013且|u|≤4不可能精确成立。新列消费原8558射线/完整矩阵/前缀，新真查询/导数/截止另付；明确更强衰减的有限认证阈值仍开。
 
-**R767/R772 真径与深帽。** R767旧单径高圈输入已严格排除，完整径函数容纳真CK开领；局部正宽不冒全环。新增R772原有限全径首包有深尾幅值障碍而不派；[准确帽换角与真实稳定模](results/R772-deep-material-amplitude-and-an-exact-cap-coordinate-change.md)的完整首包现已装订：固定原R764新g、89/195/318全列、全部三Gram/旋度/两帽六jet，真实射线贯穿全部深尾。原R766完整ZIP与25MB原receiver按SHA消费，不重原九J；必要新W/Wp、整向量哈希恢复坐标和真叶内段另费。精确极图、有限Hermite实体及连续缺口分列，首2400秒，正式请求待最后push。
+**R767/R772 真径与深帽。** R767旧单径高圈输入已严格排除，完整径函数容纳真CK开领；局部正宽不冒全环。新增R772原有限全径首包有深尾幅值障碍而不派；[准确帽换角与真实稳定模](results/R772-deep-material-amplitude-and-an-exact-cap-coordinate-change.md)的完整首包现已装订：固定原R764新g、89/195/318全列、全部三Gram/旋度/两帽六jet，真实射线贯穿全部深尾。原R766完整ZIP与25MB原receiver按SHA消费，不重原九J；必要新W/Wp、整向量哈希恢复坐标和真叶内段另费。精确极图、有限Hermite实体及连续缺口分列，首2400秒；正式请求已写入待本次push触发，实际run尚未读取。
 
 **R768 连续消费者。** [两Codazzi积分到完整双帽六jet及物理Hessian](results/R768-two-Codazzi-integrals-and-the-actual-two-cap-physical-Hessian.md)和源码根已完整审。只消费真实整胞上界及六项舍入界；R766样本和径二分比较不冒连续证书，尚未运行新连续认证。
 
