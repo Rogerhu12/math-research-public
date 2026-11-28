@@ -99,3 +99,5 @@
 [独立event形式参数修复已真实核](notes/2026-11-28-design-r87-full-CSR-callback-metadata-fix-actual.md)，原row.kind完整保留；[66643同原门实际执行](notes/2026-11-28-design-r87-full-CSR-event-fix-actual-start.md)已启动。full-J DN旧准备只选14c，必须明确选新b231→lifetime路径并核新增回执，不能因预算原文件3fa未变而假称已自动修好；tail正在接该新来源。
 
 [当前首全J/QR方向已真返回](notes/2026-11-28-design-r87-first-complete-mapped-J-QR-actual.md)，原整体方程/三CSR阵/全部因子与残差诊断保全；后续本轮首Newton α=.5已保存完整64fb7cfc…，当前第二J原算继续。任何终止先保存最新完整checkpoint，不回退97ec；最高整BVP接受仍λ=.128，原RMS/BC/metric及固定g责任未完成。
+
+[full-J DN已明确选新event/lifetime来源](notes/2026-11-28-tail-full-jacobian-qr-event-lifetime-successor.md)，新增回执责任与原全数学门并存；不是仅改SHA。尚未真λ1/fullH，native逐写预算继续接。主66643保持活，最新接受Newton状态以其latest-unaccepted-newton-nodal.json为准，旧preJ指针可能落后；最高整BVP接受仍λ=.128。

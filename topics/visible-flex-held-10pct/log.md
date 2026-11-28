@@ -149,3 +149,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 — 首个当前完整Jacobian/QR方向真实返回并保留新Newton进展
 
 [完整J/QR实际小结论](notes/2026-11-28-design-r87-first-complete-mapped-J-QR-actual.md)：66643于148.628s全CSR返、162.405s全QR返、163.797s首solve返，全部114977维/25984802项/1184interval，三阵SHA与88776内部结果相同；四完整partial数组/两个目录真释放，无第二CSR。1183消元节点/4738factor数组全保，原normwise2.317237158375996e−27与componentwise1.0原样列，不冒绝对误差；两store页释放真成功，928860KiB仅首方向早峰。之后原Newton本轮首步α=.5实际接受，新完整64fb7cfc…检查点已保存并为第二J输入，整BVP RMS/metric未过门，不回退97ec或以首方向收尾。
+
+## 2026-11-28 21:36 UTC — Astra-held10-7c4e33ee-20261128 — actual-DN明确选择event/lifetime完整资源来源
+
+[DN后继接线](notes/2026-11-28-tail-full-jacobian-qr-event-lifetime-successor.md)四源前向选择b231→898f→14c，真实callback可逆变换/完整lifetime安装/原RHS与BC计数/有界phase后缀和终态来源门接齐，原schema/kind保留、prefix profile v2另列；原baseline至全raw/physical/H/J/audit大门字节同。真实4compile/3help及现有不可变callback源核通过，无新native/DN/BVP或假终态；原准备历史不回写，native逐写预算另接。H同步真实活66643的16接受步及完整5308e322fe874e7b0d38c11ed43a5dde7bc11f2df7e75490db2bb2a88ca5be7c检查点，恢复须优先latest-unaccepted-newton-nodal，不能误用旧preJ指针；整BVP门仍未付。

@@ -1,0 +1,152 @@
+{
+  "utc": "2026-11-28T21:32:31.345466+00:00",
+  "schema": "actual-dn-event-lifetime-source-successor-preparation-v1",
+  "status": "source_compile_help_and_real_callback_installation_identity_passed_no_actual_dn_run",
+  "source_files": [
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prefix_actual_dn_full_jacobian_qr_driver.py",
+      "sha256": "8011d60a970ad80c11574e5d59fff5ede452829372263fc086986e7abd7f721b"
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/continue_original_actual_dn_full_jacobian_qr.py",
+      "sha256": "e736a8388b2becae9f048078991045e7586bad5e6f0d6100de3c7e3ab2cb711d"
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/full_jacobian_qr_actual_coupled_prefix.py",
+      "sha256": "3f54ea2a673c6169ec0f731f78ed25b5f5bdf0460eb2ac21378619b0dff03117"
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/run_lambda_one_actual_dn_full_jacobian_qr.py",
+      "sha256": "7fd930bb82a1d94dc22685783285c1ed13351f8d858289ef2bf15795881020b0"
+    }
+  ],
+  "previous_published_source_backup": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/full-J-before-event-lifetime-20261128/manifest.json",
+    "sha256": "9fabc9284a006ecdf655e777465c6e6e15569ea5032d9aecc50198845dbafbf2"
+  },
+  "actual_light_check": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/full-J-event-lifetime-source-check-20261128/source-check.json",
+    "sha256": "7055e9a0372fe8df9b5f7b50f892a264ba8d7182f87d6f36f0795e2ef12c3043"
+  },
+  "light_check": {
+    "utc": "2026-11-28T21:31:25.374149+00:00",
+    "source": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prefix_actual_dn_full_jacobian_qr_driver.py",
+      "sha256": "8011d60a970ad80c11574e5d59fff5ede452829372263fc086986e7abd7f721b"
+    },
+    "scope": "Actual existing callback and actual dead-array installation source identities only; no full lifetime terminal, full QR, native or accepted field inferred",
+    "callback_receipt": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128-callback-event-adapter.json",
+      "sha256": "9d642f3d15fb642f18155e5338502c2b659087ccf52ec21e1842d165a8904f6a"
+    },
+    "callback_immutable_bytes": true,
+    "observed_lifetime_record_path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/complete-J-lifetime-execution.json",
+    "observed_lifetime_record_sha256": "f7c56af3994da18c46526f7c6c4173eef0c3f57c16f9e7f9d409125ef29064c4",
+    "observed_lifetime_installations": 1,
+    "source_only_gate_passed": true,
+    "full_lifetime_or_QR_terminal_checked": false,
+    "original_or_new_field_solve_launched": false,
+    "native_request_executed": false,
+    "help_commands": [
+      {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prefix_actual_dn_full_jacobian_qr_driver.py",
+          "--help"
+        ],
+        "returncode": 0,
+        "seconds": 0.9521738550010923,
+        "stdout_sha256": "b3224c1cb0999b2cf2f96360fdaa5fe0572662d2dbd0451a86217233f08cda9e",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/continue_original_actual_dn_full_jacobian_qr.py",
+          "--help"
+        ],
+        "returncode": 0,
+        "seconds": 0.08034923500053992,
+        "stdout_sha256": "30b9cb1b9933be5b045e9ff760d057f1670a3a86f4149c3252337bddf14e2f40",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/run_lambda_one_actual_dn_full_jacobian_qr.py",
+          "--help"
+        ],
+        "returncode": 0,
+        "seconds": 0.06872570400082623,
+        "stdout_sha256": "0192141f39c3e765a02d1530a51e9ac72415427d01cdc72b2dafa8ff02df1439",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "seconds": 1.177213502000086,
+    "child_maxrss_kib": 66852
+  },
+  "literal_checks": {
+    "coordinator_helper_function_AST_identical": [
+      "digest",
+      "load",
+      "reference",
+      "module",
+      "diagnostic_json",
+      "write",
+      "option",
+      "replace",
+      "verify_references",
+      "equal_prefix_python",
+      "last_scalar_event",
+      "check_streamed_provenance",
+      "source_streamed_block"
+    ],
+    "coordinator_main_AST_identical_after_removing_only_four_new_metadata_keys": true,
+    "full_partial_CSR_QR_checker_and_original_inner_base_argv_functions_unchanged": [
+      "check_partial_pairs",
+      "check_adopted_trace",
+      "check_full_jacobian_trace",
+      "inner_qr_argv",
+      "base_argv",
+      "resource_argv"
+    ],
+    "reader_baseline_config_original_finite_raw_physical_full_H_state_height_J_audit_block_byte_identical": true
+  },
+  "selected_sources": [
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_event_driver.py",
+      "sha256": "b231215d60dacc791ea0be3b340569ca45ce7f903897c860efa1b5621e272c5a"
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_lifetime_driver.py",
+      "sha256": "898f87f9001d932a30ed67156af58b15bb08074e380a6a78179d196f387fa50c"
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_qr_driver.py",
+      "sha256": "14c28771e75c5a4ae4830046aa6a358e77d33225209984736ea856f0df9a3324"
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_budget_driver.py",
+      "sha256": "3fa5cdd8df4615d66c244cedeb3966094c928a1ae53239c14a13863f276490f5"
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/material_support_dead_array_release.py",
+      "sha256": "c56e365b163e2e8fe8c0f2ae9aacbee1b9f187cd17796fab1fd42f110458cd3f"
+    }
+  ],
+  "outer_schema": "original-lambda-one-native4-chord3-outer8-prefix-full-jacobian-qr-v1",
+  "source_kind": "actual_lambda_one_full_jacobian_qr_chord_final_physical_height",
+  "prefix_execution_schema": "original-actual-dn-complete-prefix-partials-csr-qr-execution-v2",
+  "resource_profile": "original-event-lifetime-full-partials-direct-CSR-postconstructor-QR-v2",
+  "original_native_workers": 4,
+  "original_chord_max_corrections": 3,
+  "original_outer_budget": 8,
+  "original_RHS_and_Jacobian_block": 8,
+  "actual_full_lifetime_terminal_checked": false,
+  "actual_DN_or_native_executed": false,
+  "lambda_one_field_available": false,
+  "complete_surface": false,
+  "native_staged_write_budget_selected": false,
+  "prefix_reserve_claimed_to_bound_whole_native_history": false,
+  "old_preparation_note_or_result_rewritten": false
+}

@@ -6,6 +6,9 @@ Only the original-support R53 family is admitted. Its complete portable
 residuals, physical gates, raw/physical distinction, native requests and
 final physical-height binding remain unchanged. The actual prefix executable
 is explicitly the full-partial/direct-CSR/adopted-QR V5/checkpoint adapter.
+It now selects the explicit event/lifetime successor: the complete producer
+payload is retained, only dead local references/unused allocator pages are
+released, and the bounded whole-RHS/BC execution receipts are checked.
 Its prefix RAM and dynamic disk gates retain every complete partial, CSR and
 postconstructor factor entry and the original warm solves. The separately
 prepared incremental factor branch is not selected. The prefix reserve does
@@ -225,6 +228,9 @@ def main():
     state = dict(schema=SCHEMA, scope=__doc__, status='checking_real_lambda_one_source', stages=[],
         original_coordination_source=reference(ORIGINAL_ENTRY),
         execution_backend='complete_original_prefix_partials_direct_CSR_adopted_QR_postconstructor_factors_V5_checkpoints',
+        execution_resource_profile=qr_execution.RESOURCE_PROFILE,
+        event_callback_complete_payload_retained=True,
+        original_lifetime_and_bounded_phase_archive_selected=True,
         complete_mapped_prefix_storage=True, old_anonymous_QR_execution_claimed=False,
         complete_prefix_partials_and_direct_CSR=True,
         postconstructor_factor_mapping=True, incremental_factor_storage_selected=False,
@@ -381,6 +387,7 @@ def main():
             source_execution_provenance=copy.deepcopy(record.get('execution_provenance')),
             source_streamed_rhs_block=source_block,selected_streamed_rhs_block=streamed_block,
             actual_prefix_backend='complete_original_prefix_partials_direct_CSR_adopted_QR_postconstructor_factors_V5_checkpoints',
+            selected_execution_resource_profile=qr_execution.RESOURCE_PROFILE,
             source_core_settings=copy.deepcopy(record['core_settings']),
             original_base_profile=copy.deepcopy(record['physical_profile']),
             source_actual_profile=copy.deepcopy(record['frozen_profile']),
@@ -517,6 +524,9 @@ def main():
             original_portable_command_fabricated=False,
             source_execution_inherited=False,
             execution_backend='complete_original_prefix_partials_direct_CSR_adopted_QR_postconstructor_factors_V5_checkpoints',
+            execution_resource_profile=qr_execution.RESOURCE_PROFILE,
+            event_callback_complete_payload_retained=True,
+            original_lifetime_and_bounded_phase_archive_selected=True,
             complete_mapped_prefix_storage=True, old_anonymous_QR_execution_claimed=False,
             complete_prefix_partials_and_direct_CSR=True,
             postconstructor_factor_mapping=True, incremental_factor_storage_selected=False,

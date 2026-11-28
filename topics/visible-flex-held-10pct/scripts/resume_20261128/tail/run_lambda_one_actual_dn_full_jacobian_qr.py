@@ -10,6 +10,8 @@ eight-outer coordinator with its complete prefix partials/direct CSR/adopted
 QR and postconstructor factor mapping, explicit prefix resource gates, and
 independent source kind. Its prefix reserve is not a bound on native trial
 history, and the separately prepared incremental factor path is not selected.
+The actual child explicitly selects the event/lifetime successor of that
+complete storage stack and checks its bounded scalar execution terminal.
 """
 import os
 for _key in ('OPENBLAS_NUM_THREADS', 'OMP_NUM_THREADS', 'MKL_NUM_THREADS'):
@@ -29,6 +31,8 @@ import time
 HERE = Path(__file__).resolve().parent
 SCRIPTS = HERE.parents[1]
 ENTRY = HERE/'continue_original_actual_dn_full_jacobian_qr.py'
+sys.path.insert(0, str(HERE))
+import prefix_actual_dn_full_jacobian_qr_driver as qr_execution
 
 
 def sha(path):
@@ -103,6 +107,7 @@ def resolve(repo, work, design_summary):
         'prefactor-storage-and-flow-lifecycle.json',
         'latest-complete-prefactor-storage-budget.json',
         'complete-Jacobian-storage-execution.json',
+        'complete-J-lifetime-execution.json',
         'complete-J-partial-storage.jsonl',
         'metric-audit-observer-execution.json',
         'accepted-newton-checkpoint-execution.json')
@@ -110,8 +115,16 @@ def resolve(repo, work, design_summary):
         path = run.parent/name
         if path.is_file():
             sidecars[name] = ref(path)
+    for name,path in (
+            ('callback-event-adapter.json', run.parent.with_name(run.parent.name+'-callback-event-adapter.json')),
+            ('bounded-execution-phases/archive.json', run.parent.with_name(run.parent.name+'-execution-phases')/'archive.json'),
+            ('bounded-execution-phases/latest.json', run.parent.with_name(run.parent.name+'-execution-phases')/'latest.json')):
+        if path.is_file():
+            sidecars[name] = ref(path)
     return dict(schema='actual-lambda-one-full-jacobian-qr-source-resolution-v1',
         source=ref(__file__), design_summary=summary_ref, source_run=ref(run),
+        selected_actual_DN_resource_profile=qr_execution.RESOURCE_PROFILE,
+        source_design_resource_identity_not_relabelled=True,
         raw=ref(run.parent/record['raw_return']['file']),
         physical=ref(run.parent/'physical.npz'), source_port=ref(port_path),
         baseline_tail_config=ref(config), native_modes=M,
@@ -138,6 +151,7 @@ def main():
     out.mkdir(parents=True, exist_ok=False)
     state = dict(schema='actual-lambda-one-full-jacobian-qr-frontier-execution-v1',
         source=ref(__file__), command=[sys.executable, *sys.argv],
+        selected_actual_DN_resource_profile=qr_execution.RESOURCE_PROFILE,
         status='checking_actual_terminal_design', action=args.action,
         accepted_actual_dn=False, original_design_recomputed=False, complete_surface=False)
     summary_path = out/'summary.json'

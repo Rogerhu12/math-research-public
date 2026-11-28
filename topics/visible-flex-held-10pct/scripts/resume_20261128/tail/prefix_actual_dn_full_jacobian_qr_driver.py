@@ -6,6 +6,9 @@ outer iterations, complete residuals, domain rules and final finite gates.
 This independent prefix resource identity retains every original partial,
 node, parameter, endpoint row, CSR entry and QR factor. It selects the explicit
 postconstructor factor mapper, not the separately prepared incremental mapper.
+The explicit event/lifetime entry preserves the producer's complete `kind`
+field, releases only two dead local references and unused allocator pages,
+and records each original RHS/BC call in a bounded scalar phase archive.
 The pre-J budget covers the declared prefix phases and bounded prefix writes.
 It does not bound the whole native trial history or prove shared free space
 will stay available. Native per-request storage needs its separate contract.
@@ -16,11 +19,13 @@ for _key in ('OPENBLAS_NUM_THREADS', 'OMP_NUM_THREADS', 'MKL_NUM_THREADS'):
     os.environ[_key] = '1'
 
 import argparse
+import ast
 import hashlib
 import importlib.util
 import json
 from pathlib import Path
 import sys
+import textwrap
 import time
 
 HERE = Path(__file__).resolve().parent
@@ -29,11 +34,16 @@ SCRIPTS = ROOT.parent
 DESIGN = ROOT/'design'
 ANALYTIC = ROOT/'analytic'
 PORTABLE = SCRIPTS/'resume_m3/portable_prefix_continue.py'
-QR = DESIGN/'prefix_complete_jacobian_qr_driver.py'
+QR = DESIGN/'prefix_complete_jacobian_event_driver.py'
+LIFETIME = DESIGN/'prefix_complete_jacobian_lifetime_driver.py'
+FULL_QR = DESIGN/'prefix_complete_jacobian_qr_driver.py'
+DEAD_ARRAYS = ANALYTIC/'material_support_dead_array_release.py'
 INNER_QR = ROOT/'prefix_block_qr_driver_v3.py'
 BASE = DESIGN/'prefix_mapped_chord_metric_driver.py'
 V5 = DESIGN/'prefix_resource_driver_v5.py'
-SCHEMA = 'original-actual-dn-complete-prefix-partials-csr-qr-execution-v1'
+SCHEMA = 'original-actual-dn-complete-prefix-partials-csr-qr-execution-v2'
+RESOURCE_PROFILE = 'original-event-lifetime-full-partials-direct-CSR-postconstructor-QR-v2'
+DEAD_PROVIDER_SHA256 = '1d655f2bdad53e1d320c1115a9873abe399a9b7ba930722c415d02dedb9b1f20'
 MINIMUM_DISK_RESERVE_MIB = 512
 ASSEMBLY_BLOCK = 16
 
@@ -102,7 +112,8 @@ def source_files():
     analytic = ('complete_streamed_csr_disk_policy_v2.py',
         'complete_streamed_csr_assembly.py', 'complete_mapped_storage_reclamation_v3.py',
         'material_delta_column.py')
-    return [Path(__file__).resolve(), QR, INNER_QR, ROOT/'block_qr_v2.py', PORTABLE,
+    return [Path(__file__).resolve(), QR, LIFETIME, FULL_QR, DEAD_ARRAYS,
+        INNER_QR, ROOT/'block_qr_v2.py', PORTABLE,
         SCRIPTS/'resume_20261126/streamed_release_prefix_driver.py',
         SCRIPTS/'resume_m3/round_raw_lib/analytic_adaptive_core_jac.py',
         *[DESIGN/name for name in design], *[ANALYTIC/name for name in analytic]]
@@ -135,13 +146,230 @@ def evidence_paths(out):
     internal = ('radial-batching.json', 'fourier-table-cache.json',
         'material-core-evaluate-cache.json', 'analytical-delta-and-nodal-checkpoints.json',
         'complete-Jacobian-storage-execution.json', 'complete-J-partial-storage.jsonl',
+        'complete-J-lifetime-execution.json',
         'latest-complete-prefactor-storage-budget.json',
         'accepted-newton-checkpoint-execution.json', 'metric-audit-observer-execution.json')
     result = {name:out/name for name in internal}
     for suffix in ('block-qr.jsonl', 'direct-csr.jsonl', 'flow-lifecycle.jsonl',
-                   'prefactor-nodal-budget.jsonl', 'csr-prefactor-mapped.jsonl'):
+                   'prefactor-nodal-budget.jsonl', 'csr-prefactor-mapped.jsonl',
+                   'callback-event-adapter.json'):
         result[suffix] = out.with_name(out.name+'-'+suffix)
+    phases = out.with_name(out.name+'-execution-phases')
+    for name in ('archive.json', 'latest.json', 'events.jsonl', 'events-previous.jsonl'):
+        result['bounded-execution-phases/'+name] = phases/name
     return result
+
+
+def original_function_text(path, name):
+    """Read a literal top-level definition; no provider/model call is made."""
+    source = Path(path).read_text()
+    definitions = [node for node in ast.parse(source).body
+                   if isinstance(node, ast.FunctionDef) and node.name == name]
+    if len(definitions) != 1 or definitions[0].decorator_list:
+        raise ValueError('The literal original source definition is ambiguous: '+name)
+    node = definitions[0]
+    return textwrap.dedent(''.join(source.splitlines(keepends=True)[node.lineno-1:node.end_lineno]))
+
+
+def exact_source_edit(before, edits):
+    after = before
+    for old, new in edits:
+        if after.count(old) != 1:
+            raise ValueError('The exact metadata/lifetime source anchor differs')
+        after = after.replace(old, new)
+    restored = after
+    for old, new in reversed(edits):
+        if restored.count(new) != 1:
+            raise ValueError('The explicit source transformation is ambiguous')
+        restored = restored.replace(new, old)
+    if restored != before:
+        raise ValueError('An undeclared source transformation was introduced')
+    return after
+
+
+def check_event_adapter(path, expected_command):
+    """Bind the real callback receipt to both exact original source strings."""
+    before = original_function_text(DESIGN/'prefix_complete_jacobian_budget_driver.py', 'main')
+    edits = (
+        ('    def event(path,kind,**fields):',
+         '    def event(path,event_name,**fields):'),
+        ('            stream.write(json.dumps(dict(event=kind,elapsed_seconds=time.monotonic()-started,',
+         '            stream.write(json.dumps(dict(event=event_name,elapsed_seconds=time.monotonic()-started,'))
+    after = exact_source_edit(before, edits)
+    wanted = dict(adapter_sha256=sha(QR),
+        original_budget_file_sha256=sha(DESIGN/'prefix_complete_jacobian_budget_driver.py'),
+        original_main_sha256=hashlib.sha256(before.encode()).hexdigest(),
+        executed_main_sha256=hashlib.sha256(after.encode()).hexdigest(),
+        exact_changes=[dict(before=old, after=new) for old,new in edits],
+        reversing_declared_changes_restores_exact_original_source=True,
+        complete_original_producer_payload_including_kind_retained=True,
+        original_CURRENT_REGISTRY_and_owner_namespace_retained=True,
+        numerical_calls_or_arithmetic_or_acceptance_changed=False,
+        actual_command=list(map(str, expected_command)),
+        previous_lifetime_source_sha256=sha(LIFETIME),
+        original_producer_or_other_trace_schemas_changed=False,
+        original_partial_CSR_factor_ownership_source_hashes_unchanged=True)
+    receipt = load(path)
+    if any(receipt.get(key) != value for key,value in wanted.items()):
+        raise ValueError('The actual event adapter differs from the exact metadata-only edit')
+    return ref(path)
+
+
+def check_dead_array_installation(installation, sources):
+    """The two literal local deletions are after their last original reads."""
+    original = Path(installation['actual_module']).resolve()
+    if sha(original) != DEAD_PROVIDER_SHA256 or sources.get(str(original)) != DEAD_PROVIDER_SHA256:
+        raise ValueError('The lifetime adapter lost its actual complete material provider')
+    before = original_function_text(original, '_support_fields')
+    edits = (
+        ('    co, si = np.cos(angle), np.sin(angle)\n',
+         '    co, si = np.cos(angle), np.sin(angle)\n    del angle\n'),
+        ('    phi_p = -(weight / m)[:, None] * si / rho[None, :]\n',
+         '    phi_p = -(weight / m)[:, None] * si / rho[None, :]\n    del si\n'))
+    after = exact_source_edit(before, edits)
+    for name in ('angle', 'si'):
+        suffix = after.split('    del '+name+'\n', 1)[1]
+        tree = ast.parse('def _later():\n'+''.join('    '+line+'\n' for line in suffix.splitlines()))
+        if any(isinstance(node, ast.Name) and node.id == name and isinstance(node.ctx, ast.Load)
+               for node in ast.walk(tree)):
+            raise ValueError('The released original local has a later read')
+    wanted = dict(adapter_sha256=sha(DEAD_ARRAYS),
+        original_provider_module_sha256=DEAD_PROVIDER_SHA256,
+        original_function_sha256=hashlib.sha256(before.encode()).hexdigest(),
+        executed_function_sha256=hashlib.sha256(after.encode()).hexdigest(),
+        exact_insertions=[new[len(old):] for old,new in edits],
+        deleting_only_two_local_last_use_references=True,
+        original_arithmetic_text_recovered_exactly=True, later_reads_of_released_names=False,
+        original_quadrature_or_inverse_iterations_or_grouping_changed=False,
+        all_original_physical_parameter_columns_and_return_fields_retained=True,
+        logical_dead_array_reduction_formula='2 * parameter_count * theta_count * 8 bytes',
+        logical_reduction_is_not_observed_RSS_or_cgroup_credit=True,
+        original_acceptance_gates_changed=False, installed_before_new_core_construction=True)
+    if any(installation.get(key) != value for key,value in wanted.items()):
+        raise ValueError('The actual complete material lifetime transformation differs')
+
+
+def check_lifetime_trace(out, expected_command):
+    """Check completed whole calls and the retained bounded scalar suffix.
+
+    After more than one rotation the dropped scalar history is not reopened
+    or claimed to have been independently rehashed. The bound real producer
+    records its cumulative digest/counts; every retained byte is still checked.
+    No physical array or scientific field is discarded by that scalar archive.
+    """
+    paths = evidence_paths(out)
+    callback = check_event_adapter(paths['callback-event-adapter.json'], expected_command)
+    record = load(paths['complete-J-lifetime-execution.json'])
+    wanted = dict(actual_command=list(map(str, expected_command)),
+        original_radial_RHS_and_Jacobian_block=8, added_model_or_Jacobian_calls=0,
+        full_partial_CSR_and_factor_storage_entry=str(FULL_QR),
+        original_equations_quadrature_and_acceptance_changed=False,
+        arrays_still_in_use_or_live_physical_caches_cleared=False,
+        two_MiB_phase_archive_within_existing_48MiB_log_allowance=True)
+    if any(record.get(key) != value for key,value in wanted.items()):
+        raise ValueError('The original lifetime entry or full-call execution differs')
+    sources = record['source_hashes']
+    source_group(sources)
+    for path in (LIFETIME, FULL_QR, DEAD_ARRAYS, PORTABLE,
+                 SCRIPTS/'resume_m3/material_support_factory.py'):
+        if sources.get(str(path)) != sha(path):
+            raise ValueError('The lifetime record lacks a selected original source')
+    installations = record['installed_core_lifetime_adapters']
+    if not isinstance(installations, list) or not installations:
+        raise ValueError('The original material provider has no actual installed lifetime adapter')
+    for installation in installations:
+        check_dead_array_installation(installation, sources)
+    calls = record['actual_complete_original_calls']
+    if (set(calls) != {'complete_RHS', 'complete_BC'}
+            or any(type(value) is not int or value < 1 for value in calls.values())):
+        raise ValueError('The original lifetime execution has no actual complete RHS/BC calls')
+    archive = load(paths['bounded-execution-phases/archive.json'])
+    archive_wanted = dict(kind='bounded_original_RHS_BC_execution_phase_archive',
+        segment_count=2, segment_limit_bytes=2**20, maximum_record_bytes=16*1024,
+        arrays_or_exceptions_retained=False, additional_numerical_calls=0,
+        scientific_inputs_or_outputs_deleted=False)
+    if any(archive.get(key) != value for key,value in archive_wanted.items()):
+        raise ValueError('The bounded phase archive has another storage or scientific scope')
+    counts = {'original_complete_lifetime_entry_requested': 1,
+              'original_material_two_dead_references_released': len(installations),
+              'original_complete_lifetime_entry_return_or_exception': 1}
+    for name,value in calls.items():
+        counts['original_'+name+'_begin'] = value
+        counts['original_'+name+'_return_or_exception'] = value
+    if archive.get('event_counts') != counts or archive.get('cumulative_records') != sum(counts.values()):
+        raise ValueError('The whole-call lifetime and cumulative phase counts differ')
+    rotations = archive['rotations']
+    if type(rotations) is not int or rotations < 0:
+        raise ValueError('The bounded scalar archive has an invalid rotation count')
+    previous = paths['bounded-execution-phases/events-previous.jsonl']
+    if previous.is_file() != (rotations > 0):
+        raise ValueError('The actual retained scalar segment inventory differs')
+    retained = []
+    for path in ([previous] if rotations else [])+[paths['bounded-execution-phases/events.jsonl']]:
+        data = path.read_bytes()
+        if not 0 < len(data) <= 2**20 or not data.endswith(b'\n'):
+            raise ValueError('A retained scalar phase segment exceeds its real finite bound')
+        for line in data.splitlines(keepends=True):
+            if len(line) > 16*1024:
+                raise ValueError('A phase record exceeds the original bounded producer limit')
+            row = json.loads(line)
+            if row.get('event') not in counts:
+                raise ValueError('An unknown phase event was substituted')
+            retained.append((line, row))
+    observed = {}
+    last_ordinals = {}
+    for _,row in retained:
+        event = row['event']
+        observed[event] = observed.get(event, 0)+1
+        if observed[event] > counts[event]:
+            raise ValueError('Retained phase records exceed their real cumulative count')
+        for name,number in calls.items():
+            if event in ('original_'+name+'_begin', 'original_'+name+'_return_or_exception'):
+                ordinal = row.get('ordinal')
+                if (type(ordinal) is not int or not 1 <= ordinal <= number
+                        or ordinal <= last_ordinals.get(event, 0)):
+                    raise ValueError('The observed original full-call ordinal is invalid')
+                last_ordinals[event] = ordinal
+                if name == 'complete_RHS' and row['dimensions'].get('original_radial_block') != 8:
+                    raise ValueError('The observed whole RHS changed its original radial groups')
+                if event.endswith('_return_or_exception') and (
+                        row.get('original_return_or_exception_preserved') is not True
+                        or row.get('live_arrays_changed') is not False):
+                    raise ValueError('The lifetime wrapper changed an original result or live array')
+        if event == 'original_material_two_dead_references_released':
+            if row.get('installation') not in installations:
+                raise ValueError('The retained provider-installation record differs')
+        if event == 'original_complete_lifetime_entry_requested':
+            if (row.get('actual_command') != list(map(str, expected_command))
+                    or row.get('original_RHS_and_Jacobian_block') != 8
+                    or row.get('extra_numerical_calls') != 0
+                    or row.get('original_acceptance_changed') is not False):
+                raise ValueError('The retained original lifetime request differs')
+            source_group(row['source_hashes'])
+    latest = load(paths['bounded-execution-phases/latest.json'])
+    terminal = dict(event='original_complete_lifetime_entry_return_or_exception',
+        original_calls=calls, lifetime_adapters_installed=len(installations),
+        owned_hooks_restored=True, accepted_BVP_inferred=False)
+    if latest != retained[-1][1] or any(latest.get(key) != value for key,value in terminal.items()):
+        raise ValueError('The real bounded phase archive has no completed restored terminal')
+    retained_bytes = b''.join(line for line,_ in retained)
+    cumulative_bytes = archive['cumulative_original_bytes']
+    cumulative_hash = archive['cumulative_original_sha256']
+    if (type(cumulative_bytes) is not int or not len(retained_bytes) <= cumulative_bytes <=
+            archive['cumulative_records']*16*1024 or not isinstance(cumulative_hash, str)
+            or len(cumulative_hash) != 64
+            or any(c not in '0123456789abcdef' for c in cumulative_hash)):
+        raise ValueError('The cumulative original scalar archive has an invalid count or digest')
+    if rotations <= 1 and (observed != counts or len(retained_bytes) != cumulative_bytes
+            or hashlib.sha256(retained_bytes).hexdigest() != cumulative_hash):
+        raise ValueError('The unexpired complete scalar archive fails its exact byte/hash inventory')
+    return dict(callback_adapter=callback, lifetime=ref(paths['complete-J-lifetime-execution.json']),
+        bounded_archive=ref(paths['bounded-execution-phases/archive.json']),
+        actual_original_calls=calls, retained_scalar_rows=len(retained),
+        cumulative_scalar_rows=archive['cumulative_records'], rotations=rotations,
+        complete_scalar_history_independently_rehashed=rotations <= 1,
+        dropped_rotated_scalar_history_claimed_retained=False,
+        source_bound_cumulative_digest=cumulative_hash, accepted_field_inferred=False)
 
 
 def check_partial_pairs(path, statistics):
@@ -361,7 +589,10 @@ def check_execution(path, actual_argv, wrapper, portable, block, expected_sha=No
         raise ValueError('The actual full-J prefix wrapper/argument identity differs')
     arguments = actual_argv[4:]
     delegated = delegated_argv(arguments, block)
-    wanted = dict(schema=SCHEMA, command=actual_argv[1:],
+    wanted = dict(schema=SCHEMA, execution_resource_profile=RESOURCE_PROFILE,
+        event_callback_complete_payload_retained=True,
+        original_lifetime_and_bounded_phase_archive_selected=True,
+        command=actual_argv[1:],
         original_portable_argv=[actual_argv[0], str(PORTABLE), *arguments],
         delegated_in_process_application_argv=delegated,
         original_inner_QR_application_argv=inner_qr_argv(arguments, block),
@@ -399,7 +630,7 @@ def check_execution(path, actual_argv, wrapper, portable, block, expected_sha=No
     paths, bound = evidence_paths(path.parent), record.get('evidence', {})
     optional = {'complete-J-partial-storage.jsonl', 'latest-complete-prefactor-storage-budget.json',
                 'accepted-newton-checkpoint-execution.json', 'prefactor-nodal-budget.jsonl',
-                'direct-csr.jsonl'}
+                'direct-csr.jsonl', 'bounded-execution-phases/events-previous.jsonl'}
     if not set(paths)-optional <= set(bound) or set(bound)-set(paths):
         raise ValueError('The actual original full-J sidecars are incomplete')
     for name, value in bound.items():
@@ -460,6 +691,7 @@ def check_execution(path, actual_argv, wrapper, portable, block, expected_sha=No
     if adopted['recorded_mapped_solve_returns'] != solves:
         raise ValueError('The original full solves and complete mapped solve returns differ')
     check_full_jacobian_trace(path.parent, base_argv(arguments, block), factors)
+    check_lifetime_trace(path.parent, delegated)
     return ref(path)
 
 
@@ -490,7 +722,9 @@ def main():
         raise FileExistsError(out)
     sources = {str(p):sha(p) for p in source_files()}
     start = out.with_name(out.name+'-actual-dn-full-jacobian-qr-start.json')
-    record = dict(schema=SCHEMA, scope=__doc__, command=command,
+    record = dict(schema=SCHEMA, scope=__doc__, execution_resource_profile=RESOURCE_PROFILE,
+        event_callback_complete_payload_retained=True,
+        original_lifetime_and_bounded_phase_archive_selected=True, command=command,
         original_portable_argv=[sys.executable, str(PORTABLE), *arguments],
         delegated_in_process_application_argv=delegated,
         original_inner_QR_application_argv=inner_qr_argv(arguments, options.rhs_block),

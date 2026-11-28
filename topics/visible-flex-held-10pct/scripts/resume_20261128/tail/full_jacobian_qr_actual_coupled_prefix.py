@@ -10,6 +10,9 @@ source kind binds every actual full partial/CSR/adopted QR storage return,
 including the original postconstructor factor mapper, without relabeling an
 old prefactor-only/anonymous QR or unexecuted incremental factor return. No BVP/tail solve or
 continuous geometric certificate is produced by this read-only adapter.
+The selected successor also binds the actual event/lifetime resource profile
+and its complete bounded scalar execution terminal, without upgrading it to
+proof that a future full native history will fit on shared disk.
 """
 import gzip
 import json
@@ -26,7 +29,7 @@ TAIL = HERE.parent/'tail'
 sys.path.insert(0, str(TAIL))
 from actual_cartesian_prefix import ActualR53CartesianPrefix, SCRIPTS, module, sha
 CHORD_ENTRY = HERE/'continue_original_actual_dn_full_jacobian_qr.py'
-CHORD_SHA = '5b991b520a0aa59761cf3d87b5a7729e9fa58ca2d7c2c351a9076f9d96fc373b'
+CHORD_SHA = 'e736a8388b2becae9f048078991045e7586bad5e6f0d6100de3c7e3ab2cb711d'
 REVIEWED_READER = HERE.parent/'analytic/chord_actual_coupled_prefix.py'
 REVIEWED_READER_SHA256 = '5c1e816af142b8d2f5cc8cba43d840c5bc352a032a9be212e9581f753efd625a'
 import prefix_actual_dn_full_jacobian_qr_driver as qr_execution
@@ -52,6 +55,9 @@ def accepted_coupled(source_run, coupling_summary):
     if (sha(REVIEWED_READER) != REVIEWED_READER_SHA256
             or summary.get('schema') != SCHEMA
             or summary.get('execution_backend') != 'complete_original_prefix_partials_direct_CSR_adopted_QR_postconstructor_factors_V5_checkpoints'
+            or summary.get('execution_resource_profile') != qr_execution.RESOURCE_PROFILE
+            or summary.get('event_callback_complete_payload_retained') is not True
+            or summary.get('original_lifetime_and_bounded_phase_archive_selected') is not True
             or summary.get('complete_mapped_prefix_storage') is not True
             or summary.get('complete_prefix_partials_and_direct_CSR') is not True
             or summary.get('postconstructor_factor_mapping') is not True
@@ -91,6 +97,9 @@ def accepted_coupled(source_run, coupling_summary):
             or execution.get('actual_argv') != summary['actual_command']
             or execution.get('original_portable_command_fabricated') is not False
             or execution.get('execution_backend') != 'complete_original_prefix_partials_direct_CSR_adopted_QR_postconstructor_factors_V5_checkpoints'
+            or execution.get('execution_resource_profile') != qr_execution.RESOURCE_PROFILE
+            or execution.get('event_callback_complete_payload_retained') is not True
+            or execution.get('original_lifetime_and_bounded_phase_archive_selected') is not True
             or execution.get('complete_mapped_prefix_storage') is not True
             or execution.get('complete_prefix_partials_and_direct_CSR') is not True
             or execution.get('postconstructor_factor_mapping') is not True
@@ -280,6 +289,8 @@ def accepted_coupled(source_run, coupling_summary):
         old_7a_or_streamed_execution_claimed=False,
         old_anonymous_QR_execution_claimed=False,
         complete_CSR_before_QR_and_all_factors_mapped=True,
+        execution_resource_profile=qr_execution.RESOURCE_PROFILE,
+        original_event_lifetime_and_bounded_phase_receipts_checked=True,
         original_7a_coordination=summary['original_coordination_source'],
         reviewed_original_reader=ref(REVIEWED_READER),
         actual_complete_QR_execution=execution['provenance'],
