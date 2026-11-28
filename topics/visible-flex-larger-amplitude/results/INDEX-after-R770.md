@@ -150,3 +150,7 @@
 ## R808 / 65：四个真实负端口与平衡宏观双帽
 
 [完整证明](R808-balanced-macroscopic-caps-on-four-negative-ports-of-a-polynomial-waist.md)给新固定多项式腰g，初始reach≥.201/D<6.57、宏观整帽/唇及全guide几何；跨帽材料弦满足必要条件，旧x柱帽障碍不复用。完整小相位中央和宏观cap-side Cauchy germs不代整quarter，裸中央末Gram缺陷>.076且真实roll必须出XY。[原四族/11科学源/三层60报告与60完整网](../notes/2026-11-28-R808-run65-complete-balanced-negative-waist.md)保持原预算和全部有限相位，§15只刊整身份/必要结论；全g、全相厚性仍欠。
+
+## R807 / 67：实际有向法投影、完整经线总长与三族双周期场
+
+[完整证明](R807-signed-normal-projection-and-exact-global-longitude-transport.md)给degree-one有向法投影的全嵌入/reach定理，不先假定目标嵌入；明确同R803 g的全闭非平面参考场准确g_ss、全reach≥.071及宏观见证，另两Gram仍欠。[十原输入/18stage与三个69相7网](../notes/2026-11-28-R807-run67-full-longitude-transport.md)释放物理角、两横向分量和锚，完整长度与隐函数/反演/周期数值残差全部收费。最终a544整包只补实际输出整身份观测，原科学预算不变。
