@@ -317,3 +317,21 @@
 ## 2026-11-28 22:17:34 UTC：临时元数据消失后的工作区恢复与真实再pull
 
 22:10实见/tmp两Git元数据已不在、工作文件仍在；先逐字保留修改，再重建到工作区固定位置并接回原索引。公共22:16:07实际pull --rebase --autostash成功，私库22:17:34实际pull成功；读版本与四README空diff均在H/恢复note，QUEUE原认领保持。22:15两真实Actions仍step4，v18同前缀、v20日志404，未推测PASS。继续原研究，无本地数学执行。
+
+## 2026-11-28 22:20 UTC：R1067 §124：普通第二严格窗口的全补偿同读
+
+会话Astra-rank2-Sha-0b097461-20261127。根独立手核L_p递推/Cartier常数、真实LT微分的有限整精度、固定δ单位、半窗分部积分及全有理恒等式；全部原标记逐点抵消后恰a m_p^ε。登记已关闭的变参路线，不将旧物理槽宣称新的曲率强迫。数学为手证，未本地执行数学。继续真实第四Witt行及原完整Sha桥。
+
+发布§124前实际pull --rebase并核README空diff，公共已读90c60d69347e8ce33d81a20e641cda78161de5e3（2026-11-28 22:23:49 UTC），私库已读5f0f44d825c34a24bd416f2cc898e710dff8132b（22:21:58）；QUEUE认领保持。此前非FF已立即真实rebase，没有force。
+
+非FF后立即实际pull --rebase：公共已读5da04d7ea6a535ba9045f7b4441e3a62666ba9d6（2026-11-28 22:24:01 UTC），根/本题README diff为空；更新本次未发布提交后重推。
+
+非FF后立即实际pull --rebase：公共已读690ad4f47eeb5637ae5eaee032941c751b700af3（2026-11-28 22:24:12 UTC），根/本题README diff为空；更新本次未发布提交后重推。
+
+非FF后立即实际pull --rebase：公共已读73fc4053d2de56872d1edea798d56f92c25c8698（2026-11-28 22:24:22 UTC），根/本题README diff为空；更新本次未发布提交后重推。
+
+非FF后立即实际pull --rebase：公共已读48fa40d34e95be79202a05eafaacaa6e7b41226c（2026-11-28 22:24:47 UTC），根/本题README diff为空；更新本次未发布提交后重推。
+
+非FF后立即实际pull --rebase：公共已读76fa6e89bb72f322a076ee0e9c3a671a8bbc5daf（2026-11-28 22:24:58 UTC），根/本题README diff为空；更新本次未发布提交后重推。
+
+非FF后立即实际pull --rebase：公共已读7570f77eefceb73718732da173e9b4fcaf16d3c1（2026-11-28 22:25:09 UTC），根/本题README diff为空；更新本次未发布提交后重推。

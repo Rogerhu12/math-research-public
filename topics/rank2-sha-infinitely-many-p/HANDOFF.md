@@ -11,7 +11,7 @@
 ## 同步、规则与环境
 
 2026-11-28 21:56终端恢复；显式bash可用，旧工作目录和临时Git元数据未随新环境保留，已从远端重建两库blob:none/depth1/sparse克隆。公共检出本题及.github/workflows，私库仅README/QUEUE/本题README。全部已推成果已取回，没有本地数学执行。
-- 最新实际pull --rebase：公开22:16:07 UTC/main f62050208b8841223a78e445a6cfec0951d57311；私库22:17:34/main 352a5066e82e16f2bca9882f30c3bd03d439b3b5。
+- 最新实际pull --rebase：公开22:25:09 UTC/main 7570f77eefceb73718732da173e9b4fcaf16d3c1；私库22:21:58/main 5f0f44d825c34a24bd416f2cc898e710dff8132b。
 - 四README blobs依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；每次真实diff均空。QUEUE本题仍上述认领。
 22:10实见/tmp恢复元数据又消失，工作文件仍在；立即保留修改并重建到工作区。当前两.git分别指/workspace/scratch/0b097461a16b/rank2-{public,private}-git-metadata-20261128-persistent，packs在各自其中，勿删。14:34–21:56备用发布及20:55–21:44 API额度中断均有原log，不冒充pull；终端恢复后回归命令行git。[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 
@@ -31,7 +31,7 @@ v16 transcript预算、v17 X>32000000格软件预算已失败，不重跑。
 §112同一固定logM(P_E17(z))=Σm_nz^n、m₁=0；惰性t≤min(v_p(m_p)−1,v_p(m_{p²+p−1})−1,v_p(m_{p²}))，t偶。rank2已令前两∈p、第三整，旧m_p modp非零门关闭。普通a_p(E17)≠1同有t≤v_p(m_p)−1；a_p=1仅O(√X)。若主目标失败，同一个m_p在密度一素数须∈p³，尚未排除。
 §§114–116真实[2δ]十二盘、δ分布、深二联络及M^-3的x乘积；§117真邻商GM两jet，§118证首jet恰旧第五槽且CG2逐点抵消；§119真实2/δ把F₁/F₂/F₃化成Z⁰/Z/Z²·Dlog(x³/y²)，Q交换h与1−h；§120移动δ二阶双投影G(Q)在原M_A中逐点抵消。不能把同输入/补偿非零当新约束。
 [§121新卷](results/R1067-original-ordinary-witt-traces-and-mixed-serre-tate.md)从原反位formal范数、真实AS最高三列和第二Witt位，得到三条barε H^(p−2)F_k完整必要零；真有限留数化成S₁/S₂/S₃，e_R及e_R²+x_R全保。最高B_(p−3)只是整行一项。§122真ST核商、整水平截面和Katz框架保e_R+b u_R，点态Cartier及三角重标再给三条原ε u_R^(1−k)F_k必要零，仍未付完整N。
-[五槽形式边界](notes/2026-11-28-five-row-reciprocal-character-obstruction.md)保真实χ权反例；原全源跨角色比较仍需证明。§123真二层Wiles全迹保p²归一，倒数点测试由属二Cartier自动抵消；合法单项形式点同读原B′_(p²+p+1)，已被§117.7三中间迹蕴含，不是独立新条件。
+[五槽形式边界](notes/2026-11-28-five-row-reciprocal-character-obstruction.md)保真实χ权反例；原全源跨角色比较仍需证明。§123真二层Wiles全迹保p²归一，倒数点测试由属二Cartier自动抵消；合法单项形式点同读原B′_(p²+p+1)，已被§117.7三中间迹蕴含，不是独立新条件。 §124已完整支付ordinary严格s与物理τ的变参：第二s窗口无条件恰a m_p^ε，固定δ单位补偿与全原标记逐点抵消；不能将其换成裸τ的N′。
 
 ## 固定完整曲率母量：R1073
 

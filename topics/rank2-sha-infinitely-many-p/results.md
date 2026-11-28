@@ -672,3 +672,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1073 §42：第五幂固定权与普通全局Cartier标量
 
 已证明：同一倒数点的ελ⁵权以严格六角格dominance证明K独立，保原全Galois正上密度。两型共享显式beta多项式核；普通全裂的完整母量经真实Igusa变参准确化为一维全纯Cartier投影，给全部差商多项式及固定A₁+X₃补偿。尚未将该投影送入原坏条件。 [同编号全文](results/R1073-original-aligned-curvature-and-genus-two-readers.md)。
+
+### R1067 §124：普通第二严格窗口准确回到原物理系数
+
+已证明：原真实LT参数的完整补偿由固定δ单位及全有理原函数给出，逐项保整性和全部标记留数；严格2p−2窗口无条件等于a m_p^ε。固定变参常数由Cartier零杀，剩余误差经全函数D^(p−2)x^(h+1)=−x^pL_p逐点抵消。此门是§112既有条件，不是裸τ母量N′的强迫。 [同编号全文](results/R1067-original-ordinary-witt-traces-and-mixed-serre-tate.md)。

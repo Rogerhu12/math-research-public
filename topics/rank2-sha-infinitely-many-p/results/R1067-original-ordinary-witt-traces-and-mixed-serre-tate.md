@@ -939,3 +939,177 @@ $e_{p-1}=-1$为单位。所以在前两条既有零之下，
 (CM1)恰同读§117.7最后一条。单项Wiles测试给的是这一既有条件的
 完整互反律解释；本节真正排除的是用倒数点测试的表面非零曲率
 来新增该条件或直接实现R1073完整母量的路线。
+
+
+## 124. 普通第二原参数窗口与既有物理系数的精确同读
+
+**已证明。** 沿用§122的同一完全分裂普通素数$p>211$、同一原标记、同一六次运输和同一真实严格参数$s$。在R1073§§41–42的原$\varepsilon$分支写
+$$
+ F(z)=\log U(P(z))=\sum_{j\ge7}m_j^\varepsilon z^j,\qquad
+ \eta=dF=f_\varepsilon\omega,\qquad
+ \tau=x^{-1/2},\quad
+ \omega=\frac{d\tau}{\sqrt{1+\tau^6}} .
+$$
+这里$z=\int\omega$是物理对数，$U$表示原Robert源的这个分支；只在合法整线性投影后使用此记号。原$\mu _6$权给$j\equiv1\bmod6$，中央一次值为零。$a=\alpha\bmod p=a_p(E_1)\ne0,1$。那么
+$$
+ \boxed{\ [s^{2p-2}]\frac{dF}{ds}
+                  =a\,m_p^\varepsilon\pmod p.\ }                \tag{CN1}
+$$
+(CN1)不假设坏Sha。它说明第二个严格参数窗口就是原(CB15)已经控制的物理系数，不能把它换成R1073(AX12)的裸$\tau$窗口，从而宣称新的$N'_p$强迫。
+
+### 124.1 整性、固定有理原函数与真实对数单位
+
+在本节的普通全分裂位，原完整范数及(CK1)给
+$$
+ C\eta=\eta,\qquad f_\varepsilon(O)=0,\qquad
+ L_F:=\operatorname{red}\left(F-\frac{F\circ[\beta]}p\right)
+              =a^{-1}D^{p-2}f_\varepsilon.                     \tag{CN2}
+$$
+(CK1)对原两个分支的整投影分别成立；没有把新权另当一个原单位。
+因此$[\tau^{p-1}](\eta/d\tau)=0\bmod p$。
+$\eta$本身整，积分时至次数$p$唯一可能的非单位分母是$p$，
+上式恰使该系数整。所以$F(\tau)$至次数$p$整。
+又$F$从七次起，$z^j$在总次数不超过$p$时只需$z$中低于$p$次的整系数，
+故$m_j^\varepsilon$对$j\le p$全部整。
+
+置$p=6n+1$、$h=(p-1)/2=3n$。在$E_1$上定义
+$$
+ L_p=y\sum_{j=0}^{n-1}c_jx^{-3j-2},\qquad
+ c_0=-1,\qquad
+ c_j=-\frac{6j-2}{6j+1}c_{j-1}.                              \tag{CN3}
+$$
+各分母均是$p$单位。直接微分
+$$
+ D(yx^{-3j-2})
+ =-(6j+1)x^{-3j}-(6j+4)x^{-3j-3}
+$$
+使相邻项抵消，得到$DL_p=1-bx^{-h}$。
+因$[\tau^{p-1}](dL_p/d\tau)=0$而
+$[\tau^{p-1}](\omega/d\tau)=a$，必有$b=a$。
+因此
+$$
+ DL_p=1-a x^{-h}.                                           \tag{CN4}
+$$
+$L_p$为奇函数，$O$处为$\tau+O(\tau^7)$；
+在$R_\pm=(0,\pm1)$的极阶至多$h-1$，没有其它极。
+
+固定
+$$
+ A(\tau)=\tau\left(\frac{2}{1+\sqrt{1+\tau^6}}\right)^{1/3}.
+$$
+取与$\tau$一致的立方根芽。实际$O$支为
+$y=-\tau^{-3}\sqrt{1+\tau^6}$，$\lambda=\tau^{-1}$，
+故
+$$
+ A^3=-2(y+\lambda^3),\qquad d\log A=\omega/\tau.              \tag{CN5}
+$$
+这是固定$\delta$单位的真实芽，不是任意选择的变参补偿。
+
+### 124.2 严格参数的全部相关误差
+
+同一普通Lubin–Tate规范为$[\beta]s=\beta s+s^p$。
+对$\ell(\beta s+s^p)=\beta\ell(s)$微分并约化，
+因$p/\beta=\alpha$，得到
+$$
+ \ell'(s)=(1+a s^{p-1})\,\ell'(s^p)\pmod p.
+$$
+$\mu _6$对称使$s/\tau=1+O(\tau^6)$；所需截断中
+$$
+ ds=\omega\{1-a s^{p-1}+O(\tau^{2p-2})\},\qquad
+ s^p=\tau^p+O(\tau^{7p}).
+$$
+在低于$p$次的范围，$s$与$z$相同。
+将(CN4)与这两个式子相减，在下述读者能见的精度内有
+$$
+ d(s-L_p)
+       =a\tau^p(d\log A-d\log z).
+$$
+这里只用$\log(A/z)$低于$p$次的整截断；
+不能把普通物理对数在整个盘上说成整。
+微分在所需次数中唯一看不见的正次数是$p$，故存在由原严格参数决定的实际常数$d$，使
+$$
+ s=L_p+d\tau^p+a\tau^p\log(A/z)+O(\tau^{2p-7}).              \tag{CN6}
+$$
+误差乘上$\eta=O(\tau^6)d\tau$后不进入下面的留数。
+不把$d$设为零；它的全部贡献将由(CN2)消掉。
+
+因为$(\tau/s)^{2p}=1+O(\tau^{6p})$，真实留数换参给
+$$
+ \begin{aligned}
+ [s^{2p-2}]\,dF/ds
+   &=\operatorname{Res}_{O}s^{1-2p}\eta\\
+   &=\operatorname{Res}_{O}\tau^{-2p}L_p\eta
+      +a\operatorname{Res}_{O}\tau^{-p}\log(A/z)\eta .
+ \end{aligned}                                             \tag{CN7}
+$$
+$d$项恰为$d[\tau^{p-1}](\eta/d\tau)=0$。
+(CN7)保留了整个固定补偿，未用$s\sim\tau$直接换读者。
+
+### 124.3 半窗口分部积分及全标记留数
+
+先在特征零的有限整截断中分部积分：
+$$
+ \begin{aligned}
+ \operatorname{Res}_{O}\tau^{-p}\log(A/z)\,dF
+  &=p\operatorname{Res}_{O}\tau^{-p-1}F\log(A/z)\,d\tau\\
+  &\quad-\operatorname{Res}_{O}\tau^{-p}F\,d\log A
+       +\operatorname{Res}_{O}\tau^{-p}F\,d\log z .
+ \end{aligned}
+$$
+第一项所见系数均整，约化后为零；这是$F=O(\tau^7)$所保证的精度，
+不是对一个非整无限对数的形式分部积分。
+第二项用(CN5)和$x^{h+1}=\tau^{-p-1}$。
+在此窗口$L_F\equiv F$，因为$F(\beta z)/p$的所有相关系数都被$p$整除。
+第三项可将$\tau^{-p}$换为$z^{-p}$：
+所需低截断中$(z/\tau)^p=1+O(\tau^{6p})$，所有被用系数都整。
+故
+$$
+ \operatorname{Res}_{O}\tau^{-p}\log(A/z)\eta
+       =m_p^\varepsilon-\operatorname{Res}_{O}x^{h+1}L_F\omega
+       =m_p^\varepsilon-
+          a^{-1}\sum_T\varepsilon_T D^{p-2}x^{h+1}(T).       \tag{CN8}
+$$
+最后一步按$D^{p-2}$在$O$分部积分，$p-2$为奇数。
+原$f_\varepsilon\omega$在每个完整原标记$T$的留数是$\varepsilon_T$，
+而$D^{p-2}x^{h+1}$只在$O$有极；全局留数定理给(CN8)的正号。
+因此没有删原驯点、把单个支的非零冒作完整和，或改变$\varepsilon$。
+
+另一方面，$x^pL_p$在$R_\pm$都正则，
+其唯一可能极是$O$。原全部$T$在$\mathbb F_p$上，
+所以
+$$
+ \operatorname{Res}_{O}\tau^{-2p}L_p\eta
+       =-\sum_T\varepsilon_T x_T L_p(T).                   \tag{CN9}
+$$
+
+### 124.4 全函数恒等式与准确抵消
+
+剩余所需的恒等式是
+$$
+             D^{p-2}x^{h+1}=-x^pL_p.                       \tag{CN10}
+$$
+先以Cartier直接核
+$C(x^{h+1}\omega)=x\omega$：
+在$x^{3n+1}(x^3+1)^{3n}$中，
+$x^{p-1}$格不存在，$x^{2p-1}$格的系数恰一，
+且没有更高的Cartier格。
+由$D^p=aD$的真实Cartier公式，
+(CN10)左边的导数是$a x^{h+1}-x^p$；
+右边由(CN4)有同一导数。
+
+两边都只在$O$有至多$2p-1$阶极，故其差的$p$次根
+只可能在$O$有至多一阶极。椭圆曲线上没有仅有一个简单极的非常数函数，
+此根为常数；两边的奇性迫该常数为零。
+这证明全函数(CN10)，而不仅是单盘的有限系数身份。
+
+将(CN8)–(CN10)代入(CN7)，全部原标记项逐点抵消：
+$$
+ -\sum_T\varepsilon_Tx_TL_p(T)
+ +a m_p^\varepsilon
+ -\sum_T\varepsilon_TD^{p-2}x^{h+1}(T)
+       =a m_p^\varepsilon .
+$$
+(CN1)得证。坏Sha给出的这个严格窗口必要零因而没有增加
+§112原$m_p$条件；R1073的完整$N'_p$仍要求物理$\tau$窗口，
+(CN6)的真实补偿不能删除。下一步须使用原全类的其它完整高位或其它正面输入，
+不重复此已关闭的变参路线。
