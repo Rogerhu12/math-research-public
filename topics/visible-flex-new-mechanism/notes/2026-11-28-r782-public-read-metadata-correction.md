@@ -1,0 +1,7 @@
+# R782 公开规则已读提交的行政字段更正
+
+正式请求在 b7f832cc34fc3e3c9f0ac26e7bb08cf36f286e29 已触发 run 46198092844。其原始 15248 字节、SHA256 b5eb4fd78df9991065e48613c9c0e5d37dae8512afc2eb36347ae40539c946cb 保留不改。根代理构建请求时使用了贪婪正则，公开/私有同步位于 HANDOFF 同一行，错误地把 private 7441e7a1aa48d057e553a1f7993d62d0aa138b1d 写入 public_rules_read_commit。
+
+真实公开 source-first 终端 pull/双 README 检查是 2026-11-28 22:38:15 UTC /80b98a6ce37c63a42768ef82571041af5b5c791e；末请求发布的实际 pull 是22:43:33 UTC /0b2d64377eb242e3029994e7d5cb5bb004cec983。两次公开根blob均为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18，课题blob均为d0432faff569c8e9af7ed4809847e12880976c11。
+
+公共运行入口 run_inverse_rotational_metric_20261126.py 不读取 public_rules_read_commit；它在 runner 实际 pull，核 expected_readme_blobs 并记录实际 public_after。75项源码绑定、原父科学对象、真实材料、预算和科学指纹均未因此改变。本更正只说明原来源字段错误，不修改已经触发的请求、不重跑原科学。后续解析只匹配第一个结束双星号与句点。

@@ -1,10 +1,10 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。** 会话 **Astra-new-mechanism-8cdb3418-20261128**，2026-11-28。完整候选尚未满足 README。逐字旧账及全部原失败/已付状态见[截至R771原342896单位自然终态的逐字交接](handoff-through-R771-fixed-natural-full-cost-20261128.md)及其完整祖链，继续沿其中逐层原档。不得重做已登记科学或抹账。
+**进行中，未完成。** 会话 **Astra-new-mechanism-8cdb3418-20261128**，2026-11-28。完整候选尚未满足 README。逐字旧账及全部原失败/已付状态见[截至R782首请求的逐字交接](handoff-through-R782-first-request-20261128.md)及其完整祖链，继续沿其中逐层原档。不得重做已登记科学或抹账。
 
 ## 规则、同步与当前环境
 
-公开最近成功的终端 pull／双 README 检查为 **2026-11-28 22:43:33 UTC / 0b2d64377eb242e3029994e7d5cb5bb004cec983**。私库最近实际终端 pull 为 **2026-11-28 21:52:13 UTC / 7441e7a1aa48d057e553a1f7993d62d0aa138b1d**；根未变，QUEUE仍为本会话进行中且唯一。至少每小时实际pull；每次检查双README，有变只读差异立即执行。NFF立即pull/rebase重推；逐结论即推。
+公开最近成功的终端 pull／双 README 检查为 **2026-11-28 22:43:33 UTC / 0b2d64377eb242e3029994e7d5cb5bb004cec983**。私库最近实际终端 pull 为 **2026-11-28 22:49:25 UTC / b5b4e9fbed40b529435b672d45bf1faa2248491a**；根未变，QUEUE仍为本会话进行中且唯一。至少每小时实际pull；每次检查双README，有变只读差异立即执行。NFF立即pull/rebase重推；逐结论即推。
 
 公开根blob **99c5ad8d06e939e6cfbbab1afdeffa5463f15f18**、课题 **d0432faff569c8e9af7ed4809847e12880976c11**、私根 **1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a**；根16已读。所有此前实际pull、规则对照和源绑定逐字保在上引交接及各自然终态收据。
 
@@ -18,23 +18,25 @@
 
 **R772 首单在完整J导数门自然失败。** run46191711478/job141123764011于21:37:56自然failure并上传278851361B artifact15281912487；全ZIP已SHA核。原137已付对象、89全列/1完整J、529.5636251469999秒科学全部保；两独立方向相对差.0012403/.0066121未过原容差，不能放宽门。原ledger5fc4efb9…已取，stage0/iter0/0接纳准确保留，正在查全J同实体导数及续接。
 
-**R760 原23接纳准确续接。** [全部27类费用与原28J/41082列、27谱](notes/2026-11-28-r760-original-paid23-complete-cost-and-exact-merge-resume.md)，run46187894977/job141111824481于21:30:24自然success并上传22.253GB artifact15282331621。phase.02/degree5/iter7/1752q a86e656a…，两网峰122054.9855未fit；next是已付两7012行叶的merge[252432,259444,266456]。原31科学源/身份/全十相位/1800秒保持，新整ZIP顺序SHA恢复器/170分钟工单及正式请求已推01091fe6c8c088f3a9c5e0ec43d1e58379272fe4，实际run46193747288自21:52:02运行；未减预算、未重旧J。
+**R760 原23接纳续单已自然结束。** 原23接纳、28J/41082列及所有祖账见[完整原费](notes/2026-11-28-r760-original-paid23-complete-cost-and-exact-merge-resume.md)。续run46193747288/job141130165531/head01091fe6…自然success，40接纳/47完整J与谱，完成前6姿仅0fit；next为phase .4真实1752q dca00f34…的r760_relative_value[272:280]。40.018GB artifact15284164303，5e2ba581…，首日志已完整保存；本轮完整自然收据/原元数据待接，不重旧算子。
 
-**R765 原465事务已保全、准确修复首个欠付行。** [完整原费及真失败场](notes/2026-11-28-r765-first-natural-complete-cost-and-scope.md)；run46190302168/job141119327363于21:38:20自然failure，原132MB artifact15282492086。0接纳但1全439J/1谱/121块/116叶/115合并等465对象均保；wall39.982449589/archive31.07754677299704。原twist返回3项被解包2项，现新入口仅适配该必失败分支，原45源/NPZ语义全继承，整个1800秒原排程继续。新完整原档接收/工单已推1d4b059d，正式请求已推6c3782a0873e7544f9bd470badf792c9d70ea6a7，实际run46194697764自22:03:29运行，22:10元数据仍in_progress，未取进行中日志。
+**R765 原465事务恢复续单已自然结束。** [首失败/全部原费](notes/2026-11-28-r765-first-natural-complete-cost-and-scope.md)不抹。续run46194697764/job141133141828/head6c3782a0…success，12接纳/15全增广J与谱；.002/degree5仍未fit，两网峰63050.2645。下一项为.008真U的r765_interior_witness_kernel，原12.466GB artifact15284039889/69fc04c5…与首完整日志已保；完整新收据待原metadata，不重复原45源或旧J。
 
 **R771 修复单已自然保全342896单位。** [全部原费与未定号响应](notes/2026-11-28-r771-original-342896-signed-units-and-unresolved-response.md)。 run46193428193/job141129171868于21:54:51自然success并上传109915731B artifact15282174045。独占349.585859944/wall349.589669275；5档有号总β均含0，末约[−3.51550e22,3.53092e22]，whole_beta=null，不冒非零响应。全部真实两侧倍数/中央分区/新有号帽胞保留，原17775核单位和0新单位首失败祖账仍在；接R780物理Wronskian/高频非共振，不重原5档。
 
 **R773 原63接纳/65全J的三阶段已自然终态。** [完整原费用及真实失配](notes/2026-11-28-r773-original-63-accepts-complete-three-stage-natural-terminal.md)，run46192096621/job141124993389/21:45:45success；原2.133GB artifact15281559041。5284保留/0回收，16671列/1400叶/234试步，634.859746706秒；末501x SHA fd8e21b1…、trust3、frozen null。η.0040906774/θ≈−2.25e−10/macro−.295；原3阶段不重，R778换三周期同实体。原严格核不移给改变后的谷logit(−.1760854,−3.9088307)。
 
-**R775 整周两标量实际位置。** [同一半转中心、精确反周期原函数、完整两Gram方程及U必须非圆](results/R775-a-periodic-two-field-position-on-the-entire-real-annulus.md)已完整纸核。新有限C²张量原函数直接给同一个F的六jet，实际角向Gram也进全216/1080列；十真姿态、两网/两物理精化、全部规定袖位置和实际壳资格。原R750/R754的19个物质对象及0姿资格逐字继承，不重旧核/J；0姿已fit时不空付新J。首1800秒，35项绑定正式请求已推36de551aa8a0397c4376a98be4e4b9194b07b6d0；实际run46193116519自21:44:29运行，全时连续和同g精化仍开。
+**R775 原实际位置首单已自然完成。** [完整真实F/六jet与三Gram](results/R775-a-periodic-two-field-position-on-the-entire-real-annulus.md)原216/1080列、十姿保留。run46193116519/job141128202202/head36de551a…于22:27:35 success；16接受/16完整J与谱，phase .008/degree5/iter4，1080q SHA98fe415a…；第17J已付714列，next [714,720]。η .279077/.278067未fit，wall1584.077238663/archive705.636198968，2135六列批/12810列。23.465GB artifact15284171470/1b358541…原件range接收中，首完整日志已存；R779先在此实际q加零两轴，接欠366+2列，不能注销原pending。
 
 **R779 全相位两个U的非共面实物种子已构造。** [真轴速度正余量与同一周期位置](results/R779-a-monotone-axis-and-two-noncoplanar-physical-U-arcs.md)。双宽肩保持X′>.180x0′、额外轴二导<8.42；真实轴向控制在两U中心弧都降低混合平方积分，四真点体积>.00009tλ。一个统一但未定量的小t保两开带/刚袖六迹及准确周向g；原径长、全周混合、全壳厚度及宏观运动仍待完整求解。
 
 R766原三层、R768连续实体、R769表示障碍、R774真条带、R776真帽二阶、R777纬圈零模的全部结论和严格资格界线，见上引逐字交接及各正式结果；均不重原排程。R778三周期全实体包和R782稳定高圈修复正接真实原终态，R780全高模响应继续。
 
-**R779 双轴完整实际位置与218/1082全列已接成。** [同一六jet、全Gram/周期/双U三重积和整壳消费者](notes/2026-11-28-r779-complete-two-axis-position-and-all-material-columns.md)；两个新增系数为零时精确复用原实体、原列及合格QR子树，raw/scaled均补足所有零奇异方向。八件源已全文核且按真实SHA保存；原R775仍运行，后继尚未执行，原连续全族资格仍开。
+**R779 双轴218/1082完整列消费者已发布。** [完整六jet/三Gram/两U三重积/整壳](notes/2026-11-28-r779-complete-two-axis-position-and-all-material-columns.md)八源全文核，零新增系数时原实体/列/合格QR精确继承，raw/scaled补全零奇异方向。首入口将直接接R775 .008原714列；后续补.002与剩余真姿，暂未触发。
 
-**R782 两真零圈的稳定同实体导数与全J续接已闭合到可执行源。** [原e≈−9.49e−13处的法导恒等和全方向门](results/R782-stable-normal-derivatives-on-the-two-real-zero-circles.md)，原137对象/89列/529.563625147秒全继承，只替换实际64高圈行；原全三维curl/三Gram保留，四新实扰动完整保存，原3e−4门不放宽。真D/Dr基与幅归一单列付费键，全谱全试步保全；75项绑定/2400秒正式请求本次最后push；仅恢复原137对象和缺的真实64行，不重89全列，尚无新数值通过结论。
+**R782 稳定高圈完整续单已实际运行。** [同实体法导与原3e−4方向门](results/R782-stable-normal-derivatives-on-the-two-real-zero-circles.md)保原137对象/89列/529.563625147秒；64真实高圈行用稳定恒等，四新实扰动/全谱/试步全存。75项绑定/2400秒，末request headb7f832cc…触发run46198092844，自22:43:42运行，未读进行中日志。请求public_rules_read_commit误取同一H行的私库7441e…，真实公开sourcefirst为22:38:15/80b98a6c…，最终pull22:43:33/0b2d6437…；原字段未参与科学身份/运行pull，显式[来源更正](notes/2026-11-28-r782-public-read-metadata-correction.md)，不重触发。
+
+**R778 三个真实纬圈周期与全幅同实体校正已装成。** [完整纸证](results/R778-three-exact-latitude-periods-and-low-mode-radial-shooting.md)及[全算子范围](notes/2026-11-28-r778-full-low-mode-shooting-and-same-material-physical-corrector.md)根全文核。保R773原501q/trust3/全部原费，真目标sinθ=.02,.06,.13,.21,.275；全高模/两原生幅/低迹三隐根/两实体六jet与所有物理门保持。两侧列与方向完整原向量逐个保存，参考切换列入branch；62项/2400秒，sourcefirst后requestlast，不冒已通过。
 
 ## 已闭原子问题，不重排程
 

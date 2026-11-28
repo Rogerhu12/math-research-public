@@ -86,3 +86,5 @@ R760原续单run46187894977已自然保全23接纳；接下文第28完整算子�
 **R779 双轴完整实际位置与218/1082全列已接成。** [同一六jet、全Gram/周期/双U三重积和整壳消费者](notes/2026-11-28-r779-complete-two-axis-position-and-all-material-columns.md)；两个新增系数为零时精确复用原实体、原列及合格QR子树，raw/scaled均补足所有零奇异方向。八件源已全文核且按真实SHA保存；原R775仍运行，后继尚未执行，原连续全族资格仍开。
 
 **R782 两真零圈的稳定同实体导数与全J续接已闭合到可执行源。** [原e≈−9.49e−13处的法导恒等和全方向门](results/R782-stable-normal-derivatives-on-the-two-real-zero-circles.md)，原137对象/89列/529.563625147秒全继承，只替换实际64高圈行；原全三维curl/三Gram保留，四新实扰动完整保存，原3e−4门不放宽。真D/Dr基与幅归一单列付费键，全谱全试步保全；75项绑定/2400秒正式请求待最后push，尚无新数值通过结论。
+
+**R778 三个真实纬圈周期与全幅同实体校正已装成。** [完整纸证](results/R778-three-exact-latitude-periods-and-low-mode-radial-shooting.md)及[全算子范围](notes/2026-11-28-r778-full-low-mode-shooting-and-same-material-physical-corrector.md)根全文核。保R773原501q/trust3/全部原费，真目标sinθ=.02,.06,.13,.21,.275；全高模/两原生幅/低迹三隐根/两实体六jet与所有物理门保持。两侧列与方向完整原向量逐个保存，参考切换列入branch；62项/2400秒，sourcefirst后requestlast，不冒已通过。
