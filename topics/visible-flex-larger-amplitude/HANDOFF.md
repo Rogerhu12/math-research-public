@@ -50,7 +50,7 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull 9d544cc07a7ec469c51199efaea80001f2381a01
 <!--run61-wide-track-torus-->61 [实测](notes/run61-wide-track-torus-46199049676-1.json) 双README真pull 29a11d5e9e749c85af22877512b77718e5a00179
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 25c3b77ed1de0b6f327efaae0f4c10cb87ddb91e
-<!--run67-longitude-transport-->67 [实测](notes/run67-longitude-transport-46202078993-1.json) 双README真pull b09134e7ea25e4504c2d0d02056b49598643fa17
 <!--run65-balanced-crowns-negative-waist-->65 [实测](notes/run65-balanced-crowns-negative-waist-46201968538-1.json) 双README真pull f0b086b5be8a6f049b0e22b9bb51725b0aebe3b8
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull 2154b24246ee809ecb5b25dc05ee4f2254fa15cc
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull cebde99e0cf4cf02a4484c77c8629f7038da4099
+<!--run67-longitude-transport-->67 [实测](notes/run67-longitude-transport-46202078993-1.json) 双README真pull 5f35e2a1083eaf27ad8bcdb056f93850143b8a09
