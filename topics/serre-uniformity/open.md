@@ -120,7 +120,9 @@ R1216在合法 $R/\pi_0^2$ 给全部实际mixed first-PD图，反向恰转置、
 
 **[R1219](results/R1219-original-actual-pure-cotangent-lattice-and-Lie-Smith.md)已证准确格：** 同一 $f,i$ 与全 $\Gamma_{\rm all}$ 给 $\mathcal D=\pi_0^{-2m}f^*:H_{-a}\simeq q\Gamma_{\rm all}$，因此 $f^*\omega_H=\pi_0^{2m}RP_{\rm all}$；用 $p v=f^*i^*x=p\mathcal D y$ 消无挠 $p$ 支付满射。真实 new $df$ 的余核为 $(R/\pi_0^{p-1})^{2n}\oplus R/\pi_0^p$；正方向多的一阶保留。反向 $i^*$ 只在所述pure饱和交上读指数，不冒充整个mixed像。
 
-**准确续门：** 实际余切格等式已由R1219支付；继续同一个整主拟极化/实际Lie、最高Hodge图及完整log的本原法向；再将它与全部MW和原CM轮廓相配。R1036 §§5–7/R1063 §§1–4只对P非挠nonCM paired block给一次C、split-Hecke=F0、全部MW=F0β；P挠块不作rank断言，要用完整第一槽零。原指定C、CM整分裂与全部深盘依旧不能用一个aggregate单位替换。
+**[R1220](results/R1220-original-pure-BT-polarization-and-integral-Lie-Frobenius-form.md)已证实际主拟极化/Lie：** 同一 $\mu=i^\vee\lambda_Gi$ 的 $\lambda'=\mu/p$ 先在特殊纤维由 $P_H=p^{-1}\langle A\cdot,A\cdot\rangle_g$ 整完美，再由合法 $I=(\pi_0^{p-1})$ 的usual PD及Fil无挠消p提升为真实主拟极化。actual Fil为 $\operatorname{graph}(\pi_0^{2m}T:M_-\to M_+)$，canonical actual Lie为 $RM_+$。完整晶体 $\Pi=F\alpha^{-1}$ 给整完美对称型 $\mathscr B(x,y)=P_H(\Pi x,y)$、原Gram $3\gamma^2B_s^2\mathbf1_{t=s^p}/2$；$\Pi$本身不称Lie端同态。原log按准确 $\pi_0^{2m}$ 运输。
+
+**准确续门：** 实际余切格等式已由R1219支付；实际主拟极化/实际Lie已由R1220支付；继续最高Hodge图的CM核及完整log的本原法向；再将它与全部MW和原CM轮廓相配。R1036 §§5–7/R1063 §§1–4只对P非挠nonCM paired block给一次C、split-Hecke=F0、全部MW=F0β；P挠块不作rank断言，要用完整第一槽零。原指定C、CM整分裂与全部深盘依旧不能用一个aggregate单位替换。
 
 ## O5：原固定 Y 的有效断点
 

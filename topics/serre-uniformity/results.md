@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原实际纯模型的主拟极化、Lie 格和 Frobenius 对称型（已证明，R1220）**：[R1220](results/R1220-original-pure-BT-polarization-and-integral-Lie-Frobenius-form.md)同一$\mu/p$经特殊两角色单位矩阵、合法高PD与Fil无挠真正提升为整主拟极化；actual Lie准确为$RM_+$。$\Pi=F\alpha^{-1}$只在完整晶体上用，给整完美对称型，$j$运输与原canonical Gram尺度完整。保真实Hecke/Rosati、自然deck自伴和log的$\pi_0^{2m}$；未代wholeMW/jet单位。
+
 - **原实际纯商的准确余切格与微分 Smith 因子（已证明，R1219）**：[R1219](results/R1219-original-actual-pure-cotangent-lattice-and-Lie-Smith.md)同一actual $f,i$ 与原全deck整分裂给 $\pi_0^{-2m}f^*:H_{-a}\simeq q\Gamma_{\rm all}$。实际new $df$余核恰 $(R/\pi_0^{p-1})^{2n}\oplus R/\pi_0^p$，保正中心多一阶；反向像只在已述最高格/纯饱和限制内断言。不以ambient交冒认Néron格，不代任意指定C/wholeMW。
 
 - **原最高纯尖点的实际 one-p 模型与特殊 Frobenius（已证明，R1218）**：[R1218](results/R1218-original-one-p-cuspidal-model-and-special-BT-Frobenius.md)用全Weil分支的原Q对应、有限character系数及Serre-tensor真实image，构造同一个 $fi=p,if=U_m$；Néron延伸不需闭嵌入。完整first-PD两包含使 $BM_g=VM_H$，$j=V^{-1}B$ 为整半线性同构，指定模型Hodge全−a。centre $pc=c$ 已核；不调用一般p同源jumps不变，不替指定C/wholeMW。

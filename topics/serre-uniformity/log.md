@@ -54,3 +54,10 @@
 - root原证，global/o2核character基、contravariant复合方向、全部deck满射与对偶；数学分隔符按根README4统一为$，无数学程序执行。i*的结论仅限显示最高格与pure交，指定C/wholeMW继续。
 - R1218已由run46193438752/job141129203884真推1a91ee12460267e3c6ce626f8968043b83d79d8a；非快进后立即再次pull/rebase，attempt2成功。末真实pull e12a0ebe3afbc01401a956fd1f87ee9487c25507/21:48:50.488623UTC，全部三次README空diff。
 - 本push规则：公开Actions真实pull至 01091fe6c8c088f3a9c5e0ec43d1e58379272fe4（2026-11-28T21:52:01.937549+00:00），两README diff为空；本次真实git推送，主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1220 实际主拟极化与Lie型
+
+- 同一μ=i∨λGi的μ/p由两角色A单位/p单位矩阵整完美；marked S0常值、I=(π^(p−1))的完整PD估值和无挠Fil消p，付真实R上主拟极化及整逆。实际Lie商/图T和Fα⁻¹所给完美对称型保原全部尺度及Rosati方向。
+- root/global/o2核两PD对象、GM同一评价、完整j/α、canonical B_s≠b³与原Gram q_s/2；全文纸面。R1219由run46193712094/job141130054333真推7384b76caff8f280831381e94da6ae92e53eedfe，末pull01091fe6c8c088f3a9c5e0ec43d1e58379272fe4/21:52:01.937549UTC，attempt1，两README空diff。
+- 执行环境恢复后已回终端git：21:55:01.077670UTC实际pull至0d4775e5eab89dbe845c4f8009004d7a2eb8480a，两README差异为空；未改publisher路径限制。环境切换的内存候选按已核全文恢复到实际文件。继续actual CM核/全MW与原有限jet，主目标OPEN。
+- 本push规则：本地真实pull至 279a93a7c07be373edb79713b88d842a98fda55c（2026-11-28T22:03:06Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
