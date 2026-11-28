@@ -40,6 +40,8 @@
 
 ## 新增结论
 
+- [R150/W b0：整个J−Q正阶排除及J−Q、2u−1整单位](results/R150-appendix-unit211-W-b0-entire-J-minus-Q-positive-exclusion-and-two-1009-integral-units.md)：8783唯一5.027196387秒；先原整性后22次全投影，三个完整1/1/12次域之4/4/48维模型全部普通十二原1，实际19/19/228列，无未排剩余。
+
 - [R150/W b0：一般mu极点的完整头分支、kappa=1/2排除与二参数原图](results/R150-appendix-unit211-W-b0-general-mu-poles-half-kappa-exclusion-and-original-two-parameter-chart.md)：q/R全头分两支，κ1/2由原W/Ast迫Phi0矛盾；余z,m全覆盖，完整N5五次头保P02，尚未宣mu整或全图空。
 
 - [R150/Phi第二头：整个bN0的原仿射图、十二列与全权六生成](results/R150-appendix-unit211-Phi-zero-corrected-second-NV-head-bN-zero-complete-affine-f-t-original-twelve-columns.md)：单位E头Qm/δ给全f,t图；完整七条件双向2×12，不倒u/J/新f头。既付三次规则付首一f³，原必要商六生成、固定权≤6，未称排空或D开全基有限。

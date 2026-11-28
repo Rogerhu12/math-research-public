@@ -1,16 +1,15 @@
 {
-  "message": "ISP: split all original mu-pole heads, exclude kappa one-half, and parametrize the entire remaining boundary",
-  "parentCommit": "82dc6ed84b834321b977fe4e15d4b7b61778ab85",
+  "message": "ISP: exclude the entire J-minus-Q positive boundary and prove two more 1009-integral units",
+  "parentCommit": "92a936a824bcff093af1ba285537de18efc1c509",
   "rulesGitBlobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
   },
   "allowedPaths": [
-    "topics/invariant-subspace-problem/results/R150-appendix-unit211-W-b0-general-mu-poles-half-kappa-exclusion-and-original-two-parameter-chart.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-W-general-mu-poles-2350-8542.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-W-general-mu-poles-2350-8542.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-log-before-W-general-mu-poles-2350-8542.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-results-before-W-general-mu-poles-2350-8542.md",
+    "topics/invariant-subspace-problem/results/R150-appendix-unit211-W-b0-entire-J-minus-Q-positive-exclusion-and-two-1009-integral-units.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-unit211-W-b0-internal-J-minus-Q-positive-complete-original-residue-fields-receipt-8542.json",
+    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-W-entire-J-minus-Q-positive-2355-8542.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-W-entire-J-minus-Q-positive-2355-8542.md",
     "topics/invariant-subspace-problem/HANDOFF.md",
     "topics/invariant-subspace-problem/open.md",
     "topics/invariant-subspace-problem/results.md",
