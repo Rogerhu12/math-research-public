@@ -20,6 +20,8 @@
 
 [R94真实窗舍入后果](results/R94-binary64-core-window-period-budget.md)已付实际binary64 S/b下原R91核心预算；最终完整支持A≤8/9、Gauss与材料角求值误差仍须单独核，不用理论真实积分替代有限实现。
 
+[同源参考复用与完整J后继控制](notes/2026-11-28-design-complete-J-continuation-control-prepared.md)已就绪；只有真实新accepted right出现才续下一λ，新grid保原PPoly+全lift，全原门不变。当前恢复依两种latest指针的实际事件顺序，不能固定优先旧mesh Newton。
+
 ## 2. 完整非线性尾及共同接缝
 
 [原低模真实末态](notes/2026-11-28-tail-low-modes-actual-terminal.md)已达λ.002来源的M8 full-H；sample metric2.9133693236e−8、residual1.8949786217e−9，不含来源剩余16模。M8full→M16首请求收到失败包，具体字符串未知。新路线在较低幅度逐步升模或更细模式阶梯；最终必须原M24或最终λ1源的全部H，保原audit/完整J/native4/chord3及8outer。失败包checkpoint不作接受场。

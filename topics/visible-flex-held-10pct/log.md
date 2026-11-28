@@ -153,3 +153,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 21:36 UTC — Astra-held10-7c4e33ee-20261128 — actual-DN明确选择event/lifetime完整资源来源
 
 [DN后继接线](notes/2026-11-28-tail-full-jacobian-qr-event-lifetime-successor.md)四源前向选择b231→898f→14c，真实callback可逆变换/完整lifetime安装/原RHS与BC计数/有界phase后缀和终态来源门接齐，原schema/kind保留、prefix profile v2另列；原baseline至全raw/physical/H/J/audit大门字节同。真实4compile/3help及现有不可变callback源核通过，无新native/DN/BVP或假终态；原准备历史不回写，native逐写预算另接。H同步真实活66643的16接受步及完整5308e322fe874e7b0d38c11ed43a5dde7bc11f2df7e75490db2bb2a88ca5be7c检查点，恢复须优先latest-unaccepted-newton-nodal，不能误用旧preJ指针；整BVP门仍未付。
+
+## 2026-11-28 21:51 UTC — Astra-held10-7c4e33ee-20261128 — 同源已付参考门及完整J后继续入
+
+[独立cross入口](notes/2026-11-28-analytic-cross-mode-reference-reuse-preparation.md)只复用严格同源/同目标的已付有限六jet门，新共同网格仍原保存PPoly+全lift；新来源原全部样本以block2执行，不用旧nodal拟合。与[完整J后继control](notes/2026-11-28-design-complete-J-continuation-control-prepared.md)显式合接，原formal-v4全门/决策不变；各真compile/help0及只读嵌套hook核已付，无预测器/未来accepted。H按实际第三mesh1347点21步完整e5f2dc…更新，并纠正上一条恢复措辞：两种latest指针须按真实事件先后比较，不固定优先Newton或preJ。

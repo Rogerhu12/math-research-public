@@ -4,7 +4,7 @@
 
 ## 1. 规则、认领与实际拉取
 
-- 最近实际pull后双README已读锚 `aab2470ecdc66de50cfddbf5db28b1b4df355915`（2026-11-28 21:36 UTC）。
+- 最近实际pull后双README已读锚 `7384b76caff8f280831381e94da6ae92e53eedfe`（2026-11-28 21:52 UTC）。
 - 私库QUEUE已认领e96d935de69d7e96381ba17732e6f92350654b2a；最近实际pull `f7d646ee2b7ac292ca735e99fe5b934e615d5dcf`（2026-11-28 21:07 UTC），根/课题README空diff，QUEUE仍本会话/2026-11-28进行中。最迟22:07 UTC再pull。
 - 每结论push前pull/rebase并核双README，变更只读差异立即照做；锚记本节。NFF立刻rebase/push循环至成功，绝不force。PAT只CLI；H<10KB、单MD<100KB、课题<200MB，科学数组/可再生证书不进Git/Release。根§12不另设审批/重跑门；§16新agent显式gpt-6.2-astra/ultra/forknone。
 - 完成必须同一完整g/参数/t域的连通闭C²嵌入连续族：H有内点且径≥.2D、整像held≥.1D（不对齐）、全E3δE>0、全时reach≥.03D、全域全时metric≤1e−6；空间/频率/时间精化到机器或求解容差，多t小网格并说明严格存在差距，之后提高比例。λ<1/有限pair/条件预算不冒完成。
@@ -19,9 +19,11 @@
 **当前唯一活BVP：TTY66643**，[启动](notes/2026-11-28-design-r87-full-CSR-event-fix-actual-start.md)21:22:06.732392 UTC，原97ec1185×97/p32续λ=.256/M32，55源/command80a0e745…及全部原门已核。当前out：
 `held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128`。
 
-**2026-11-28 21:36 UTC最新实读完整Newton检查点**：本轮已接受16步，最后α=1.0，SHA `5308e322fe874e7b0d38c11ed43a5dde7bc11f2df7e75490db2bb2a88ca5be7c`，文件 `unaccepted-nodal-after-newton-call0001-step0015.npz`。该状态仍未整BVP接受；原RMS2e−7/physicalBC2e−9/metric1e−6、全部节点/参数/模态保留。活进程不中断/不另起。若真终止，先读此out的 `latest-unaccepted-newton-nodal.json` 并核其完整文件；它可能比 `latest-unaccepted-nodal-checkpoint.json`（只在preJ更新）更新，不能误回退97ec/64fb。原97ec保留为历史输入。
+**2026-11-28 21:51 UTC最新实读完整Newton检查点**：第三mesh1347点，本轮已接受21步，最后α=1.0，SHA `e5f2dc704d38ce412162608d73c8abcb5fc353a170c3ea2dee628e957c17e0be`，文件 `unaccepted-nodal-after-newton-call0003-step0000.npz`。上一1344点原RMS2.70e−7后加3点；现仍未整BVP接受，原RMS2e−7/physicalBC2e−9/metric1e−6及全未知不变。活进程不中断/不另起。真终止后同时读此out的 `latest-unaccepted-newton-nodal.json` 和 `latest-unaccepted-nodal-checkpoint.json`，核完整文件并按原stdout/事件/mesh/调用的实际先后选最新，**不能固定优先某文件名**；preJ在新mesh可晚于上一mesh的Newton，随后新Newton又可更晚。旧97ec/64fb/5308仅历史。
 
 [首完整J/QR](notes/2026-11-28-design-r87-first-complete-mapped-J-QR-actual.md)已真返：114977维/25984802项/1184interval，三CSR SHA与88776同；四partial数组/两目录真释放，4738完整factor数组保全、两store首solve页释放真过。原normwise2.317e−27/componentwise1.0不冒绝对误差；928860KiB仅首方向早峰。第二J/QR也真返，之后原chord步骤继续，未有最终RMS/metric。
+
+[后继续入控制](notes/2026-11-28-design-complete-J-continuation-control-prepared.md)已显式接同b231与[同源六jet复用](notes/2026-11-28-analytic-cross-mode-reference-reuse-preparation.md)：仅已真付同左源/目标的参考门复用，新grid仍原PPoly+全lift；新pair全部原样本block2，原v4决策/全门保留。只真compile/help，无预测器或未来accepted输入。
 
 ## 3. 已实用的完整资源链与旧终态
 

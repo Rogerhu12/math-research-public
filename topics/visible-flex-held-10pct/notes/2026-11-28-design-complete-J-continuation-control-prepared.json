@@ -1,0 +1,54 @@
+{
+  "scope": "Independent source/CLI preparation for original accepted-design continuation through the actually exercised complete-J entry; no successor field or predictor has been executed.",
+  "written_utc": "2026-11-28T21:49:37.146577+00:00",
+  "source_hashes": {
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/run_design_complete_jacobian_control.py": "af4e19d642d63e5e7bea5cfe9e0cb9c030d90dd4b4d15a870dead2e349348dd3",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/run_design_stage_control_v4.py": "a0cb7e4042bfae7b785d1f6b3747f335a80fc41a29d7c9319f402861d6e34caa",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/cross_mode_secant_reuse_complete_reference.py": "22d27a58236eb60d20d3c52e80d619c62337becf6026028b9369825ff4ab40c6",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_event_driver.py": "b231215d60dacc791ea0be3b340569ca45ce7f903897c860efa1b5621e272c5a",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_mapped_chord_metric_driver.py": "61d4d605393e89f5047b5095f316c0fd6c5ad3ded3af3ed25e6ca3d39fffa375"
+  },
+  "actual_source_only_preflight": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/check-complete-storage-continuation-control-20261128/preflight.json",
+    "sha256": "0ee8f6784cad4074898af2677b5d8c7491ea859599fce11338051d56019ba605",
+    "record": {
+      "scope": "Source/CLI only for the independent continuation selection. No physical source loaded, no predictor, Jacobian or BVP invoked.",
+      "source": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/run_design_complete_jacobian_control.py",
+      "source_sha256": "af4e19d642d63e5e7bea5cfe9e0cb9c030d90dd4b4d15a870dead2e349348dd3",
+      "compile_passed": true,
+      "help_returncode": 0,
+      "help_sha256": "3d1a3a82d0e09ceba88b0ad45ea9cf13ca15308437b2d12caa0caaf18cd4d4a8",
+      "seconds": 0.1532990689993312,
+      "maximum_children_RSS_KiB": 25664,
+      "new_BVP": false,
+      "new_J": false,
+      "predictor_executed": false
+    }
+  },
+  "existing_completed_reference": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000-two-source-mode-secant/right/lift.json",
+    "sha256": "1ecf8969df25740b0e861b0c35762c0bb6945c0faaedafb4ebd3a10eb4ce0868",
+    "source_run": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-material-continuation-20261128/attempt-001/run.json",
+    "source_run_sha256": "683d916f31de1406defc42fd7630efdc127aaf093e529ed7ab8b2030c1ec7d9c",
+    "original_modes": 24,
+    "target_modes": 32,
+    "target_angular": 1024
+  },
+  "original_stage_controller_main_modified": false,
+  "original_stage_stop_and_acceptance_rules_retained": true,
+  "selected_original_math_child_entry": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_event_driver.py",
+  "selected_RHS_and_Jacobian_batch": 8,
+  "all_modes_use_complete_original_mapped_CSR_and_QR": true,
+  "only_exact_original_cross_predictor_subprocesses_replaced": true,
+  "completed_reference_only_offered_for_same_actual_source_and_target": true,
+  "strict_complete_receipt_validation_owned_by_22d_adapter": true,
+  "new_or_different_target_reference_uses_all_original_samples_radial_block2": true,
+  "old_lifted_nodal_values_fitted_as_new_cubic": false,
+  "all_new_grid_values_use_original_source_PPoly_plus_full_lift": true,
+  "active_66643_process_or_bound_sources_modified": false,
+  "new_predictor_executed": false,
+  "new_BVP_started": false,
+  "new_field_accepted": false,
+  "next_actual_command_requires_genuine_completed_accepted_run_and_hash": true,
+  "scientific_highest_accepted_lambda": 0.128
+}

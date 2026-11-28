@@ -1,0 +1,21 @@
+{
+  "status": "prepared_compile_and_help_only",
+  "source": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/cross_mode_secant_reuse_complete_reference.py",
+  "source_sha256": "22d27a58236eb60d20d3c52e80d619c62337becf6026028b9369825ff4ab40c6",
+  "source_bytes": 14355,
+  "compile_passed": true,
+  "help_returncode": 0,
+  "real_prior_reference_receipt": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000-two-source-mode-secant/right/lift.json",
+  "real_prior_reference_sha256": "1ecf8969df25740b0e861b0c35762c0bb6945c0faaedafb4ebd3a10eb4ce0868",
+  "real_prior_source_run_sha256": "683d916f31de1406defc42fd7630efdc127aaf093e529ed7ab8b2030c1ec7d9c",
+  "real_prior_reference_check_s": 101,
+  "real_prior_reference_check_angular": 3104,
+  "real_prior_target_port_sha256": "2be7db12b977a95afe9ad4fa127faf3e92dddd6f2487a9978630e489a69684c6",
+  "new_actual_right_accepted_source_available": false,
+  "predictor_executed": false,
+  "physical_reference_recomputed": false,
+  "full_J_assembled": false,
+  "BVP_invoked": false,
+  "seconds": 0.15759200700267684,
+  "maximum_rss_kib": 12288
+}
