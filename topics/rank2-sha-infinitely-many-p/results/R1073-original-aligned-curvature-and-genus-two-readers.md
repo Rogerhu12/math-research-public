@@ -1808,3 +1808,72 @@ $$
 固定补偿$A_1+X_3$不得丢掉。
 (AY7)给一个真实全局一维Hodge投影，不含未知Igusa换参项；
 原完整坏条件是否强迫(AY9)为零仍需另证。
+
+## 43. 原逆平方根母量的惰性低窗和真正权三的驯源
+
+**已证明。**
+
+沿R1073 §§39–41，$E:y^2=x^3+1$，$D=(dx/(2y))^{-1}d$，$\omega=dx/(2y)$。固定原标记 $T$、$\rho(T)$、$\lambda_T^2=x_T$ 及一个包含全部这些数据的固定正规域 $\mathscr M$。取好惰性 $p=6n-1>211$，在选定未分歧位以 $\gamma$ 表示算术 Frobenius；它在剩余域中取 $p$ 次幂。记 $h=(p-1)/2$，并取任一正整数 $r$ 使 $\gamma^{2r}=1$。置 $e=2r,d=p^e$。不假设各原标记在 $\mathbf F_{p^2}$。
+
+写 $\nu=-\sum_T\rho(T)\kappa_T=f_\rho(x)\omega$。由(AX9)，$\nu$ 在 $O$ 正则并且 $(\nu/\omega)(O)=0$。真双覆盖的 $O_+$ 支取 $t=\tau=x^{-1/2}$，使 $(\omega/dt)(O_+)=1$。由(AX12)，此处的完整算术母量准确满足
+$$
+  (\mathcal N'_p)^{p^{e-1}}
+       =[t^{2d-2}]\nu/dt
+       =\operatorname{Res}_{O_+}x^d\,t\nu.                 \tag{AZ1}
+$$
+以下压下的只是其读取阶数。仍使用整个原Galois和与同一物理参数。
+
+### 43.1 原椭圆曲线上的加权Cartier算子
+
+令 $C$ 为绝对Cartier，定义 $T_p(\eta)=C(x^h\eta)$。由于 $t=t^p x^h$，对从原曲线拉回的微分有严格恒等式
+$$
+  C^j(t\eta)=t\,T_p^j(\eta).                               \tag{AZ2}
+$$
+绝对Cartier与可分拉回相容。并且 $T_p\omega=0$。事实上令 $d_i=\binom{-1/2}{i}$，则 $Y=-y\sum_{i=0}^{n-1}d_i(x^3)^i$ 的导数为 $-3(2n-1)d_{n-1}x^h$，乘子在所给范围为单位。因此 $x^h\omega$ 是恰当微分。
+
+设 $[u]^*\eta=u^m\eta$ 且 $\eta$ 在 $O$ 正则、在全原标记至多有简单极。$x^h$ 在 $O$ 的极阶为 $p-1$，其 $\mu_6$ 权为 $1-p\equiv2$。若 $m=1,3$，则 $x^h\eta$ 在 $O$ 的权为 $3,5$，故无留数。因其极阶小于 $p$，Cartier 后在 $O$ 正则。其余各处仍只可能有原标记的简单极。新权为 $p^{-1}(m+1-p)\equiv-m-2\bmod6$，因而依次为 $1,3,1,3,\ldots$。
+
+设 $a_{j,T}$ 是 $T_p^j\nu$ 在原标记 $T$ 的留数。由 Cartier 留数公式及 $\bar\lambda_T^{p-1}=\bar x_T^h$，在固定剩余域（此式中省略约化横线）有
+$$
+ a_{0,T}=\rho(T),\qquad
+ a_{j+1,T}=\gamma^{-1}(a_{j,T})\,\frac{\lambda_T}{\gamma^{-1}\lambda_T},
+ \qquad
+ a_{j,T}=\gamma^{-j}\!\left(\rho(T)\right)\frac{\lambda_T}{\gamma^{-j}\lambda_T}.
+                                                               \tag{AZ3}
+$$
+这个计算在同一个几何标记的局部环中取留数，未把 Frobenius 作用误写成点点恒等。每个符号更换同时改变分子、分母之号，不改变(AZ3)。
+
+### 43.2 固定Frobenius权和低 $2p-2$ 窗
+
+对固定的 $\gamma$ 定义特征零的权 $w_{\gamma,T}=\gamma(\rho(T))\lambda_T/\gamma(\lambda_T)$，以及
+$$
+  \nu_\gamma=f_\gamma(x)\omega,\qquad
+  f_\gamma(x)=\sum_T\frac{w_{\gamma,T}y_T}{x-x_T}.
+                                                               \tag{AZ4}
+$$
+原 $\rho(uT)=u\rho(T)$，$\lambda_{uT}=u^{-1}\lambda_T$，且惰性 $\gamma(u)=u^{-1}$，所以 $w_{\gamma,uT}=u^3 w_{\gamma,T}$。在 $T,-T$ 配对后(AZ4)的留数恰为 $w_{\gamma,T}$，并在 $O$ 正则。它的微分权为三，$\mu_3$ 分组给 $f_\gamma(x)=x^2 R_\gamma(x^3)$。原曲线的全纯微分仅有权一的 $\omega$，故(AZ4)是具有这些留数和权的唯一微分。这一步不引入全纯常数或选择不明的二类积分。
+
+$e-1$ 为奇数，$\gamma^{-(e-1)}=\gamma$，故(AZ3)与唯一性给 $T_p^{e-1}\nu=\nu_\gamma$ 的约化。$T_p^e\nu$ 的留数重新与 $\nu$ 相同，从而有唯一 $k$ 满足 $T_p^e\nu=\nu+k\omega$。对(AZ1)取 $e$ 次Cartier，用(AZ2)得
+$$
+ (\mathcal N'_p)^{p^{e-1}}
+   =\big(\operatorname{Res}_{O_+}xt(\nu+k\omega)\big)^d=k^d
+$$
+，因为 $xt=t^{-1}$ 且 $\nu(O)=0$。因此 $\mathcal N'_p=k^p$。在 $O_+$ 用 $t$ 算 $T_p\nu_\gamma$ 的常数项，则
+$$
+ \boxed{\quad
+ \mathcal N'_p
+   =[t^{p-1}]x^h\nu_\gamma/dt
+   =[t^{2p-2}]\nu_\gamma/dt.
+ \quad}                                                       \tag{AZ5}
+$$
+这是原完整母量本身，外面不再附单位、相位或 $p$ 次幂。特别(AZ5)与原先为分裂标记而选的 $r$ 无关。写 $v=t^6$，还可逐项核为
+$$
+ \mathcal N'_p
+   =[v^{\,2n-1}]
+     \frac{\sum_T w_{\gamma,T}y_T/(1-x_T^3v)}{\sqrt{1+v}}.   \tag{AZ6}
+$$
+在任一固定 Frobenius 类处，分子是真正固定的代数有理函数。
+
+### 43.3 原固定权三的真实驯Kummer张量
+
+(AZ4)的全部留数可以由实际驯单位张量实现。取 $m=102$ 杀所有原标记，选真Miller函数 $\varphi_T$ 满足 $\operatorname{div}\varphi_T=m([T]-[O])$。取 $\sum (w_{\gamma,T}/m)\varphi_T$ 的权三投影，在乘法函数群的加法张量中取 $d\log$，其留数与权给回(AZ4)。这里 $w_{\gamma,T}$ 一般是代数系数。即使所得微分在局部下降，也不可把这些分数幂逐个当作底域上的标量Coleman单位。已付通常全 $\Sha$ 坏条件针对原权 $1,p$ 的真实 $\Gamma$ 喷流。(AZ5)提出的必要比较是同一坏条件能否迫此权三驯张量的实际低窗为零，此处尚未推出这个跨权蕴含。

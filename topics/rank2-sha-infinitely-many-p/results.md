@@ -680,3 +680,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1067 §125：同一普通位的第四完整Witt迹及真Gauss矩
 
 已证明：原当地I^s、s≥4在第二层准确给J⁴+pJ³，真pS边界读到三阶ST混合导数；保显式−2/9热项、全部第二Witt位和固定框，得到u⁻³F₄完整必要零。全有限轨道保e³+3xe−2y及O补极，真2/δ身份保反δ的线性−Z；两个完整Fourier和又将它准确读成原一变量至三阶主单位矩，未计独立算术加强。 [同编号全文](results/R1067-original-ordinary-witt-traces-and-mixed-serre-tate.md)。
+
+### R1073 §43：惰性完整母量的准确低窗与真权三张量
+
+已证明：原E上的加权Cartier算子T=C(x^h·)交替权一/三且杀全纯ω；任意为标记分裂而取的高层都压成同一真γ权的νγ。原N′准确等于[τ^(2p−2)]νγ/dτ，没有外部单位或Frobenius幂；还给固定有理beta系数和真实102-Miller全张量。尚未把原坏全类送进这个权三读者。 [同编号全文](results/R1073-original-aligned-curvature-and-genus-two-readers.md)。

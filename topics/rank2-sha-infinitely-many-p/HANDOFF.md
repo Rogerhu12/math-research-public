@@ -11,7 +11,7 @@
 ## 同步、规则与环境
 
 2026-11-28 21:56终端恢复；显式bash可用，旧工作目录和临时Git元数据未随新环境保留，已从远端重建两库blob:none/depth1/sparse克隆。公共检出本题及.github/workflows，私库仅README/QUEUE/本题README。全部已推成果已取回，没有本地数学执行。
-- 最新实际pull --rebase：公开22:35:05 UTC/main efc553941f87bd1bb8382e529294642880c83fe9；私库22:31:14/main 1ce71e6dc209f5657e96c68c5a109ab78b6d8236。
+- 最新实际pull --rebase：公开22:40:10 UTC/main db0314ef8991b5f433da1bac618689d40db5e84d；私库22:37:16/main 218fb0acb76ac04810aa0d9b2f41fdeabe61fb51。
 - 四README blobs依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；每次真实diff均空。QUEUE本题仍上述认领。
 22:10实见/tmp恢复元数据又消失，工作文件仍在；立即保留修改并重建到工作区。当前两.git分别指/workspace/scratch/0b097461a16b/rank2-{public,private}-git-metadata-20261128-persistent，packs在各自其中，勿删。14:34–21:56备用发布及20:55–21:44 API额度中断均有原log，不冒充pull；终端恢复后回归命令行git。[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 
@@ -38,7 +38,7 @@ v16 transcript预算、v17 X>32000000格软件预算已失败，不重跑。
 [§§1–16](results/R1073-original-fixed-quadratic-curve-pair-and-central-certificates.md)、[§§17–35](results/R1073-original-first-shell-traces-and-modular-unit-geometry.md)保E65/E8125双秩、完整390/5/双13及原参考。§§31–35固定v_T=barρ X(T)²λ_T，λ_T²=x_T；Q_T=(1/x_T,y_T/λ_T³)非挠，K独立和全部Galois重标已付。
 完整N_p=−Σ barρ(T)^pX(T)^(2p)y(T)S_{n−1}(x_T³)，p=6n±1。在全部惰性与固定正规M全裂普通素的集合中，N非零素upper-log密度≥1/[2d(d+1)]，d=[M:K]。惰性N=ΣρG²j_p，普通保barρX²j_p；有限角色/单项非零不代这个母量。
 [§§36–40](results/R1073-original-aligned-curvature-and-genus-two-readers.md)已把同一N付成固定属二p−1/超几何系数、真Poincaré全曲率及紧C秩五连接；中央二差逐点等于N。全部[p^r]除法点迹共用F_*=−x⁻¹f₀(Q)，保低层外相位、双sheet及ordinary整截断。真实Landen/Fourier又给c_R+¼[Q^(2d)]θ₄⁴f₀及底函数(x³/y)f₀的2d−3格，固定c_R≠0和所有标记/二挠留数完整。
-§41新固定ρ/λ张量在17处由真对数16阶证非挠，Rosati降重数保正上密度；输入恰x⁻¹ηρ、c_R=0，目标为物理τ的裸2(p^e−1)格及同源S3半窗。§42另取ελ⁵，严格K独立保密度，普通全母量准确为C((x^h−1)x³η)的一维标量加(a−1)(A₁+X₃)。主桥仍是：原fullSha坏迫相应完整N、N′或N⁽⁵⁾为零。联络/除法点迹/同窗本身不代原Kummer整比较。
+§41新固定ρ/λ张量在17处由真对数16阶证非挠，Rosati降重数保正上密度；输入恰x⁻¹ηρ、c_R=0，目标为物理τ的裸2(p^e−1)格及同源S3半窗。§42另取ελ⁵，严格K独立保密度，普通全母量准确为C((x^h−1)x³η)的一维标量加(a−1)(A₁+X₃)。主桥仍是：原fullSha坏迫相应完整N、N′或N⁽⁵⁾为零。联络/除法点迹/同窗本身不代原Kummer整比较。 §43进一步消尽inert高层：T=C(x^h·)、Tω=0，真γ权wγ,T=γρ(T)λT/γλT给唯一权三νγ；原N′恰[τ^(2p−2)]νγ/dτ，无外相位，m=102的真实Miller张量实现该微分。原坏⇒此权三低窗零仍缺。
 
 ## 其它门与当前分工
 
