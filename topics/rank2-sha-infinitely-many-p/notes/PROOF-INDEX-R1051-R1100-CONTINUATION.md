@@ -457,3 +457,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1067 §131：原双矩形的Miller值与两轴完整Fay进位
 
 已证明：原双变量每个有限球有准确Miller–Fay函数式，完整第二Fourier保两个真实配对。首位除法函数的p次幂歧义由全极次数消掉；坏时模p²必要式同时含实际Miller和、Fay修正及(3,2)/(2,3)两轴第三位，统一标量只凭全低行消去。仍未将此完整式认作固定曲率母量。 [同编号全文](../results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)。
+
+### R1067 §132：原Miller的全部Witt位、固定张量与加法降层
+
+已证明：全部真实矩形的Miller值为未分歧单位的p次幂，统一标量的低Witt位也由实际Teich值确定。原Fay商写成同一个固定有理张量；严格CM复合给规范g_p及全部principal位，纯étale half-character消尽剩余相位，对角与零轴单独核定。所有常数权加法球精确降层，带中央log权的完整总和仍须保留。 [同编号全文](../results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)。

@@ -268,3 +268,107 @@ $$
 确实，(CS3)的前因子乘 $p^2$ 为单位，$y$ 非单位的贡献到此精度为零；两个整括号在深度二球分别为 $A_i+p q'_{i'}$、$B_j+pB q'_{j'}$ 模 $p^2$。两者相乘，用(CT1)在各层完整求和，首行按(CT4)取下一位，其余两条进位仅需(CT2)的约化。$p\gamma^p$ 乘 $\sum\bar A_i\bar B_j\overline{\mathcal J}_{22}$ 由相同原条件的模 $p$ 约化为零；因此(CT5)已消去这个真正的统一标量，所有依赖 $S'$ 的项仍在。两条进位分开用深度 $(3,2)$、$(2,3)$ 的原标记，不在 $m=n=2$ 人为弃去。实际 $\mathcal J_{22}$ 的进位也仍留在首行。
 
 (CT5)是原坏类对完整Miller值和显式Fay Bockstein的必要条件。由此到原固定曲率 $\mathcal N'_p$ 的强迫消失尚未证明。
+
+## 132. 原Miller全位、固定Fay张量与真实加法降层
+
+沿§§130–131的同一原测度、物理格、完整标记和两个实际配对；所有未分歧值在同一个选定p进嵌入。以下同时固定共同Miller标量和相对项，保留完整原加权和。
+
+### 132.1. 有限原驯标记的精确对数与整个矩形的Fay张量
+
+取固定 $m_0=102$，任一非零 $m_0$ 挠标记 $T$，用原物理代表 $t$。记 $r_{m_0}(z)=\sigma(m_0z)/\sigma(z)^{m_0^2}$，
+$$
+ c_t=e^{-|t|^2/(2S_\Lambda)}\sigma(t),\qquad
+ H_T=\left(\frac{m_0}{(D r_{m_0})(T)}\right)^2.
+$$
+在 $m_0 t\in\Lambda$ 取首导数，sigma的准周期给 $c_t^{m_0^2}=\epsilon_\Lambda(m_0 t)m_0/(Dr_{m_0})(T)$，故 $c_t^{2m_0^2}=H_T$。换代表 $t+\lambda$ 时，$c_{t+\lambda}/c_t=\epsilon_\Lambda(\lambda)\exp((\bar\lambda t-\lambda\bar t)/(2S_\Lambda))$ 阶整除 $2m_0$。$\beta^nT=T$ 对原驯标记成立，因此
+$$
+ \psi_{\beta^n}(T)^{-2m_0^2}=H_T^{p^n-1},\qquad
+ \lim_{n\to\infty}\log_p \psi_{\beta^n}(T)^{-1}
+           =-\frac{\log_p H_T}{2m_0^2}.                               \tag{CU1}
+$$
+所有素数除去固定有限集后，$H_T$ 为此位单位。令 $R_+=(0,1)$。$(CT3)$ 的确切固定驯点读数为
+$$
+ V(T)-V(R_+)=-\frac a{2m_0^2}\,
+       \frac{(H_T/H_{R_+})^{p-1}-1}{p}\pmod p .
+$$
+由 $G=-y\sum_{i<n_0}\binom{-1/2}i x^{(p-1)/2-1-3i}$、$DV=G$，左侧也准确是 $\sum_{i<n_0}\binom{-1/2}i x_T^{(p-1)/2-3i}/(6i+1)$，其中 $n_0=(p-1)/6$。固定参数中的对数和Fermat商是两种不同精度的真实量。
+
+(CT1)还可逐矩形收成一个完整固定张量。选取任一固定原驯标记 $T_0$，令 $H_{-T}^{\rm Kr}(U)=\Theta_{-T,0}(0,lU)$，$F_T(U)=H_{-T}^{\rm Kr}(U)/H_{-T_0}^{\rm Kr}(U)$。这是固定椭圆函数，$F_T(O)=1$。在原 $p$ 挠群上唯一取 $R=lU,S'=lV$。对每个 $T$ 有特征零等式
+$$
+ \frac{L_v(R-T)}{L_v(R-T_0)}
+     =\frac{F_T([d](U-V))}{F_T([d]U)},\qquad
+ \frac{J_{N,S'}(R-T)}{J_{N,S'}(R-T_0)}
+     =\left(\frac{F_T(U-V)}{F_T(U)}\right)^N.                        \tag{CU2}
+$$
+为第一式，先在一般的 $R$ 除 $L_v(R)$，写 $dT=T+\lambda_T$。平移两个sigma的商后与 $H_{-T}^{\rm Kr}$ 相比，唯一余相为
+$\exp((\overline{dT}S-dT\bar S)/S_\Lambda)=\exp(N(S'\bar T-T\bar S')/S_\Lambda)$。$NV\in\Lambda,\bar l T\in\Lambda$，由格对偶此相准确为一。对 $T_0$ 再除得式；第二式直接用 $J=\Theta^N$ 同算。两边是固定商的椭圆函数恒等，故延拓到 $R=S'$ 也成立，$F_T(O)=1$ 避免单独除 $J_{N,S'}(S')=0$。任意原标记 $R-T$ 和 $R-T_0$ 皆远离Miller的零极约化盘；各比值为单位。
+
+于是每个矩形的 $\varepsilon$ 全和准确等于同一个 $L_v(R-T_0)$（在 $J$ 时为 $J_{N,S'}(R-T_0)$）乘固定有理张量
+$$
+    \mathcal T(A,B)=\sum_T\varepsilon_T\,\frac{F_T(A-B)}{F_T(A)}
+$$
+在 $(A,B)=([d]U,[d]V)$ 的值；$J$ 版本对每个比值先作 $N$ 次幂，不能对整个原和作幂。由于单位 $w^{p^n}\equiv[\bar w^{p^n}]\bmod p^{n+1}$，$J$ 版本在精度 $p^{n+1}$ 的全部驯相对项由Teich值确定，仍有统一的原 $J_{N,S'}(R-T_0)$ 首因子。$\mathcal T(A,O)=0$，但在原矩形中 $V$ 为primitive；不作零轴替换。
+
+在 $m=n$，$e_{A_m}(Q_j,R_r)=e_{\alpha^m}(Q_j,lR_r)$，而 $L_v(P+Q_j)/L_v(P)=e_{\alpha^m}(Q_j,S_v)$。数值 $v=A_my_0\bmod p^m$ 用formal嵌入；此同一有理整标量在étale核上等于 $[\bar A_m]y_0$。故真实双离散坐标为 $R=-[x_0/\ell_m]R_m'$、$S'=N(l)[y_0/\ell_m]R_m'$。交换两个单位轴时，在两原核坐标中对应 $(R,S')\mapsto(-S'/\bar l,-lR)$。式(CU1)给固定驯点对数；全原log矩(CS5)的(CT1)、(CU2)尚保留primitive的 $R,S'$ 及原标量，未证明它们的完整总和化为仅(CU1)的线性式。
+
+### 132.2. 共同Miller标量的所有位
+
+在 (CU2) 中连共同 $J$ 的Witt位也能直接确定。令 $P=R-T$，在同一étale加驯的有限挠子群中取 $P'=[\beta^n]^{-1}P$。函数 $G_{S'}(Z)=\Theta_{-S',0}(0,\beta^nz(Z))$ 有除子 $[\beta^n]^*([S']-[O])$、$O$ 首项 $(\beta^nz)^{-1}$。这两样惟一确定椭圆函数，故定义于包含 $S'$ 的未分歧系数域。$G_{S'}(P')^{p^n}=J_{p^n,S'}(P)$；后者在此为单位，前者因而是未分歧单位。特别
+$$
+   J_{p^n,S'}(P)\equiv [\overline{J_{p^n,S'}(P)}]\pmod{p^{n+1}} .     \tag{CU3}
+$$
+(CT5)第一行的Miller值可逐 $T$ 直接取上述Teich值，标量的未知Witt位已消。各实际Teich值以及它们加权相加产生的进位仍在。
+
+对任何非零未分歧étale加驯挠标记 $U$，令
+$$
+ g_p(U)=\lim_{j\to\infty,\,[\beta^j]U=U}\psi_{\beta^j}(U).
+$$
+$\psi_{\beta^j}(U)\equiv1\bmod p$；$\beta$ 在 $U$ 所在有限群是置换。在 $j\ge k$ 且返到 $U$ 的指标上，严格复合公式给 $\psi_{\beta^j}(U)\equiv\psi_{\beta^k}([\beta^{-k}]U)\bmod p^{k+1}$。故极限存在于 $1+pW$。用 $j+n$ 的两种复合再取极限，有
+$$
+  \psi_{\beta^n}(U)=g_p([\beta^n]U)/g_p(U)^{p^n}.
+$$
+取任一消去 $U$ 的整数 $M_U$；(CU1)的准周期论证无需 $M_U$ 素于 $p$。用 $j$ 返回 $U$，在特征零的 $p$ 进域中取对数再让 $j\to\infty$，得 $\log_p g_p(U)=\log_p c_u$，其中原 $c_u^{2M_U^2}= (M_U/(Dr_{M_U})(U))^2$；$c_u$ 是代数数。当 $U$ 在上述étale挠群且非零，$c_u$ 是 $p$ 单位，这也可由 $\psi_{\beta^j}(U)^{2M_U^2}=c_u^{2M_U^2(1-p^j)}$ 直接判定。换代表的有限相位对对数为零。没有在模 $p^k$ 下约掉 $M_U^2$。
+
+$Z,S$ 为上述挠点、$Z,S,Z-S\ne O$ 时，规范sigma的真中心指数给
+$$
+ \Theta_{-S,0}(0,Z)=
+      -\frac{c_{Z-S}}{c_Zc_S}\,
+           \exp\left(\frac{Z\bar S-\bar Z S}{2S_\Lambda}\right).
+$$
+复指数在挠点为根单位。于是挠源的完整未分歧单位 $L_v(P)$ 和 $J_{N,S'}(P)$ 满足
+$$
+ \begin{split}
+ L_v(P)&=[\bar J_{N,S'}(P)]\,
+       \frac{g_p([d]P-S)}{g_p([d]P)g_p(S)},\\
+ J_{N,S'}(P)&=[\bar J_{N,S'}(P)]\,
+       \left(\frac{g_p(P-S')}{g_p(P)g_p(S')}\right)^{p^n}.
+ \end{split}                                                          \tag{CU4}
+$$
+两者各自由其 $p$ 进对数和真实模 $p$ 值唯一确定，从而没有剩余的 $p$ 幂相位。(CU4)适用于(CT1)内所有 $P=R-T$；例如 $R=S'$ 时 $P-S'=-T\ne O$。因此中央对数矩(CS5)的有限读者中，全部原标记权、单个Miller标量的所有Witt位与实际Teich进位均有规范函数表达。固定对数 $L_{X,p}:=\sum_T\varepsilon_TX_T\log_pH_T$ 同样使用 $g_p(T)$，但中央读者此时仍在 $dR-T-S,dR-T,S$ 各移动点取值。
+
+另可将原两条中央log角严格由纯代数除法jet读取。若 $R=rR'_m$ 是primitive，$D\log\psi_{\alpha^m}=\alpha^mK_{\alpha^m}$ 在 $R+z$ 的常项为 $-p^mX_R$，也为 $(D^2\psi_{\alpha^m})(R)/(2D\psi_{\alpha^m}(R))$。对于任一 $r$ 可用素于 $p$ 的有理整代表，$X_{rR'}=rX_{R'}+K_r(R')$，$K_r$ 在此整（$r$ 素于 $p$、$R'$ 的约化仍有 $p^m$ 阶）。所以 $p^mX_R/(p^mX_{R'_m})\equiv r\bmod p^m$，此处 $p^mX_{R'_m}$ 为单位。该单位性也由简单极处 $[\alpha^m]$ 的形式群与特殊纤维的自然真图给出；可直接用条件测度(CS1)与 $F_2$ 的相同条件式：取在某一primitive剩余点 $f(R)\bmod p\ne0$，比较同一球 $\int x\,d\nu\equiv x_0\int1\,d\nu\bmod p^m$，而 $U_2(R,X_R)/2=X_R f(R)+U_2(R,0)/2$，即得 $\bar A_m h X_R\equiv x_0\bmod p^m$；点的存在由固定有理函数的零点数有界、$p$ 充分大得。乘法传播至所有primitive点。于是归一除法jet比值的 $p$ 进对数在模 $p^m$ 正是 $\log\langle r\rangle$，两轴同理，不需把 $x/y$ 误读成中心导数。
+
+### 132.3. 将原Teich振幅及每个加法球的降层一起固定
+
+在纯étale群 $U\in E[\alpha^\infty]\setminus\{O\}$，取 $N=p^k$ 消 $U$ 和复代表 $u$，记 $e(\lambda)$ 是原sigma格half-character。定义
+$$
+ s(U)=\left[e(Nu)\,\bar c_u\right]g_p(U).
+$$
+这与代表及消去幂无关。事实上 $c_{u+\lambda}/c_u=e(\lambda)\exp((\bar\lambda u-\lambda\bar u)/(2S_\Lambda))$，在 $p$ 剩余域中相位为 $(-1)^{E(\lambda,Nu)}$，因为 $N$ 是奇 $p$ 幂，$E$ 是原格的整数交替配对。$e(Nu+N\lambda)=e(Nu)e(\lambda)(-1)^{E(\lambda,Nu)}$ 抵消这两项，且 $e(pNu)=e(Nu)$。$s(-U)=-s(U)$、$s(\beta U)$ 的Teich位为 $s(U)$ 的Teich位的 $p$ 次幂。原(CU4)的 $g_p$ 保留全部principal位。在非零 $X,Y,X-Y$ 的纯étale点，比较规范theta的对数及其约化得到
+$$
+ \Theta_{-Y,0}(0,X)=-\frac{s(X-Y)}{s(X)s(Y)}
+$$
+其中左侧以使其值在未分歧域的共同纯étale相位规范解释，或先取 $\Theta_{-Y,0}(0,dP)$ 的完整椭圆函数值 $X=dP$ 再使用。准确地，(CU4)给全部principal位；mod $p$ 的相位是 $(-1)^{E(NX,NY)}$（两点用同一 $N$），正等于 $e(N(X-Y))/(e(NX)e(NY))$。因此在(CT1)的实际未分歧点值不遗留任何未知相位。
+
+对固定 $T$ 置 $v_T(U)=s(U)H^{\rm Kr}_{-T}(U/l)$ ($U\ne O$)，$v_T(O)=1$，其中纯étale群上可除 $l$。所有这些值均非零、$p$ 整单位。在整个原矩形中有
+$$
+          L_v(R-T)=-\frac{v_T([d]R-S)}{v_T([d]R)s(S)}.                \tag{CU5}
+$$
+当 $[d]R\ne O,S$，由前式与(CU2)证明中的未归一交叉比直接得到。当 $R=O$，有 $L_v(-T)=H_{-T}^{\rm Kr}(-S/l)$，与 $s(-S)=-s(S)$ 相合。当 $[d]R=S$，在同一sigma关系中消去 $c_0$ 的零与 $H_{-T}^{\rm Kr}$ 的极，两首系数为一；或将 $L_v(R-T)H_{-T}^{\rm Kr}(S/l)$ 的原sigma乘积直接展开（$dT=T+\lambda$ 的相位仍与(CU2)相同），得 $-1/s(S)^2$。这排除了对角上的未定常数。
+
+保 $S\in E[\alpha^n]$、$d=\beta^n$ 固定，任取 $j\ge0$。记 $L_{S,d}(P)=\Theta_{-S,0}(0,dP)$，完整的加法迹为
+$$
+  \sum_{V\in E[\alpha^j]}L_{S,d}(P+V)
+    =\alpha^j L_{[\beta^{-j}]S,d}([\alpha^j]P).                      \tag{CU6}
+$$
+两边所有极是 $[d\alpha^j]^{-1}(O)$，各仅简单。$O$ 的留数为 $1/d$。$E[\alpha^j]$ 平移不变，formal $E[d]$ 平移按同一非平凡特征作用：配对核中 $[\alpha^j]$ 的对偶为 $[\beta^j]$。故全部极的留数一致，正则差为常数，而非平凡formal特征使其为零。任一离散 $r$ 球即为相应核的陪集，故(CU6)对带完整常数权的每个球都精确降层。在 $P=-T$ 时是 $\alpha^j H_{-T}^{\rm Kr}(-[\beta^{-j}]S/l)$。含 $\log\langle r\rangle$ 的精确中央矩仍带每一级principal非零陪集的真实贡献。
