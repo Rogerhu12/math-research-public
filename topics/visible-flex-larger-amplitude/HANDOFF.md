@@ -46,6 +46,6 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 28502d44346ec78838f32bc5ef3f7da7a363756c
 <!--run51-circular-free-ring-->51 [实测](notes/run51-circular-free-ring-46178008636-1.json) 双README真pull 376922ed45aa5baf512bbebee17787359feb904e
 <!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 1f809ff60d996d35e736af1442f4fd381000ed7d
-<!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull 15d5c5f807661ba5a03bd0573d8d22dcb66376f4
 <!--run50-short-tube-->50 [实测](notes/run50-short-tube-46176264056-1.json) 双README真pull 5f19a85ccb0ead71ed2d49bb418ec171cb5685fe
 <!--run43-curved-fermi-phase-->43 [实测](notes/run43-curved-fermi-phase-46158532048-1.json) 双README真pull aa5f54863c5fd88a27e575ddcd63d4fb7f042724
+<!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull 8e3778f0ba71c281e75c75701dd3c5dfa0d89431
