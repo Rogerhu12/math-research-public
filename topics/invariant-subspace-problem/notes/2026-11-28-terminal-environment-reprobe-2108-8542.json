@@ -1,0 +1,12 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "timeUTC": "2026-11-28 21:08:20 UTC",
+  "command": "pwd",
+  "result": "No usable execution environment is available. Wait for an environment to become available before using this tool.",
+  "actualLocalPullPerformed": false,
+  "nextTerminalProbeUTC": "2026-11-28 22:08:00 UTC",
+  "continuation": "Repository-authorized GitHub Actions partial clone/pull/rebase/push; no local success claimed",
+  "publication2355ReadStatus": "Initial Actions run-list read rejected; no actual push inferred or pending status cleared",
+  "lastDetailedAPIFailure": "2026-11-28 20:56:24 UTC / HTTP 403 API rate limit",
+  "noMathematicalExecutionFromFailure": true
+}

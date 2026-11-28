@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-W-entire-J-minus-Q-positive-2355-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-W-mu-Gram-integrality-and-general-pole-input-2360-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/≤616824、b0≤23088及U0另3保；六ray/u/δ/Vbar/ell/M/m/Phi/Ast全闭，e,k,u,Q,δ,Vbar,ell,M,m,k+2,Q−2,Phi,k+4,T0,Ast、κ皆1009单位。新[整J−Q正阶及J−Q/2u−1单位](results/R150-appendix-unit211-W-b0-entire-J-minus-Q-positive-exclusion-and-two-1009-integral-units.md)8783 run46187611373/job141110953446真5.027196387秒/41508KiB/0：先q/R付µ整、真E1 f²头付f/Gram整；22次固定8阶原投影7全因子，4个原单位排，余1/1/12次域4/4/48维、19/19/228列全部普通十二原1，完整G取1−u。一般[µpole原头/二参数图](results/R150-appendix-unit211-W-b0-general-mu-poles-half-kappa-exclusion-and-original-two-parameter-chart.md)已付d单位并二分，κ1/2原W/Ast迫ρ−3/k−4违Phi单位全排；余z=ell/κ−2，κ=(4−z²)/6、ell=κ(z+2)、δ=m²/(2κ³)，同点A/W/完整H=0，H保P02因子，z/P02不倒。新A/W固定3+5及每整Fp域同m三源gcd/已付支持正幂在写，不预记一般µ整；P02及整个W空性开。
+W旧闭支/≤616824、b0≤23088及U0另3保；六ray/u/δ/Vbar/ell/M/m/Phi/Ast/JQ正阶全闭，准确源/回执及全部已列1009单位保快照。新[µ整与完整归一原Gram整性等价](results/R150-appendix-unit211-W-b0-mu-integrality-equivalent-to-full-normalized-original-Gram-integrality.md)：µ整付λ/T/σ整，ρ平方及bc/pq单位付b/c/p/q单位；完整自由f恢复的系数整，真qf=cf(EBe+ellδ/m EBo)首一且cf=bce/(u²Phi)单位，付f及全部归一Gram/值坐标整。没有P02/D/几何头新逆，不付U0或模物理秩。一般µpole已纸排κ1/2；余z=ell/κ−2、κ=(4−z²)/6、δ=m²/(2κ³)，完整H保P02。新2a55首次120秒/1GiB：A/W八阶、全Kφ同m三原支持返回待收取；z/P02不倒，µ整/全W空性未预记。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 
