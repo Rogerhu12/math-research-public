@@ -1,17 +1,14 @@
 {
-  "message": "ISP: reduce the entire Astar-positive boundary to integral T and dispatch its first complete original scalar return",
-  "parentCommit": "c130ee8ed6ba246250d16a412787a463cab54fed",
+  "message": "ISP: exclude the entire W Phi-positive boundary by complete original valuation identities",
+  "parentCommit": "a5bf969d16e471f6afe4331711c0ac29ae847861",
   "rulesGitBlobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
   },
   "allowedPaths": [
-    "topics/invariant-subspace-problem/results/R150-appendix-unit211-W-b0-entire-Astar-positive-mu-zero-integral-T-reduction.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-unit211-W-b0-entire-Astar-positive-mu-zero-three-original-scalars-8542.py",
-    "topics/invariant-subspace-problem/notes/2026-11-29-unit211-W-b0-entire-Astar-positive-mu-zero-three-original-scalars-8542-input.md",
-    ".github/workflows/invariant-subspace-8542-w-astar-positive-mu-zero-three-original-scalars.yml",
-    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-W-Astar-positive-input-2320-8542.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-W-Astar-positive-input-2320-8542.md",
+    "topics/invariant-subspace-problem/results/R150-appendix-unit211-W-b0-entire-Phi-positive-exclusion-and-1009-integral-unit.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-W-entire-Phi-positive-2325-8542.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-W-entire-Phi-positive-2325-8542.md",
     "topics/invariant-subspace-problem/HANDOFF.md",
     "topics/invariant-subspace-problem/open.md",
     "topics/invariant-subspace-problem/results.md",
@@ -20,7 +17,5 @@
     ".github/workflows/invariant-subspace-8542-root-terminal-publication.yml",
     "topics/invariant-subspace-problem/notes/2026-11-27-root-terminal-publication-request-8542.json"
   ],
-  "dispatchWorkflows": [
-    "invariant-subspace-8542-w-astar-positive-mu-zero-three-original-scalars.yml"
-  ]
+  "dispatchWorkflows": []
 }

@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-W-Astar-positive-input-2320-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-W-entire-Phi-positive-2325-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/≤616824、b0≤23088及U0另3保；六ray/内部u/δ/Vbar/ell/M全闭，M原Gram整性及c0真EB/E1纸矛盾保。新[整小m正阶与三个1009整单位](results/R150-appendix-unit211-W-b0-entire-m-positive-exclusion-and-three-1009-integral-units.md)：m=u(k+2)(Q−2)/(kVbar)两图穷尽；k−2历史四维十原1，Q2 8634 run46184328225真2.656787932秒/39408KiB/0，15次固定投影全因子、1/2/5次常数域之4/8/20维十二原模型全部返1。原q/R先付µ整、真E1单位f²头付f整；Ast精确0直接µ0、64T²+224与K14+8T矛盾单列，全部退化保。故当前e,k,u,δ,Vbar,ell,M,m,k+2,Q−2均为1009整单位。新[Ast深全约化](results/R150-appendix-unit211-W-b0-entire-Astar-positive-mu-zero-integral-T-reduction.md)含Ast精确0：原b0/q2付µ0/T整，Ast权式付k+1单位并u=(k−2)/4(k+1)，Phi=6e；T零/D零均保。f82e首次120秒/1GiB完整q/R/N5、固定(2,6)/(2,5)伴随及全伪余楔积三原目标，不预记空。geometry续Phi深k−4完整纸证；T0/JQ/P02及整个W空性开。
+W旧闭支/≤616824、b0≤23088及U0另3保；六ray/u/δ/Vbar/ell/M/m全闭：M原Gram整性→三维EB/E1矛盾，小m两图含Ast精确0、Q2全1/2/5次域十二原1。新[整Phi正阶与Phi/k+4/T0整单位](results/R150-appendix-unit211-W-b0-entire-Phi-positive-exclusion-and-1009-integral-unit.md)全纸：kbar−4且Ast单位，Phi N5完整一次正则化；µ整原N5分为D0/µ−3/B0，逐同点q/R矛盾；µpole仅U3，x=1/µ，三原Q/F/R一阶(288,792/5,−1728)/(−18,−81/10,108)/(9/4,99/80,0)迫B=O(x²),E=6x+O(x²)，末27x/2矛盾，非离散深层全保。只沿原Phi≠0物理图，不额外声明exactPhi0非开图。当前e,k,u,δ,Vbar,ell,M,m,k+2,Q−2,Phi,k+4,T0均为1009单位。Ast深已付µ0/T整和k参数，f82e首次120秒三固定完整原scalar在跑，T/D零均保；geometry续JQ深U1/2，P02及整个W空性开。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 

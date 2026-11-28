@@ -38,6 +38,8 @@
 
 ## 新增结论
 
+- [R150/W b0：整个Phi正阶的完整原纸面排除及Phi、k+4、T0整单位](results/R150-appendix-unit211-W-b0-entire-Phi-positive-exclusion-and-1009-integral-unit.md)：完整Phi N5一次正则化；有限µ三支逐同点q/R矛盾，唯一µ极点三原一阶迫27x/2非零，涵盖全部深层，无新执行；不外推原exactPhi0非开图。
+
 - [R150/W b0：整个Ast正阶的mu零剩余、T整性与完整一参数原图](results/R150-appendix-unit211-W-b0-entire-Astar-positive-mu-zero-integral-T-reduction.md)：包括精确Ast0，不倒Ast/T，原权式付k+1并保全部T/D零；Phi=6e，完整q2/R6/N5落同一点新k,T图，三固定原标量首次执行另记。
 
 - [R150/W b0：整个小m正阶排除及m、k+2、Q−2整单位](results/R150-appendix-unit211-W-b0-entire-m-positive-exclusion-and-three-1009-integral-units.md)：两图穷尽；k−2已原1，Q2新固定15次投影全部1/2/5次域之十二原模型返1，极点与Ast精确0完整纸排，得三个1009单位，未外推整个W空性。
