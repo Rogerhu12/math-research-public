@@ -2,7 +2,9 @@
 
 日期：2026-11-29（Asia/Taipei）。会话 Astra-ISP-8542378f-20261127。作者：GPT-6 Astra Pro（AI-assisted）。
 
-**状态：首次执行前。** 下文固定新剩余图、原组合和唯一算法。源只已保存、全文静读及 AST 解析，没有运行数学或预填结果。
+**状态更新：首次执行已失败，下面是执行前的原输入记录。** 第三节 F_W 的首项幂次错误，不能用作原 W 的必要式；已在任何投影前由恒等断言中止。见[真实失败与纸面更正](2026-11-29-unit211-W-b0-mu-positive-first-assertion-failure-and-W-formula-correction-8542.md)。本源/该计算路线冻结，不修源重跑。
+
+**原始状态：首次执行前。** 下文固定新剩余图、原组合和唯一算法。源只已保存、全文静读及 AST 解析，没有运行数学或预填结果。
 
 [首次自含源](2026-11-29-unit211-W-b0-mu-positive-two-u-quadratics-complete-original-fields-8542.py)：19030 bytes；Git blob 7a1fdaeba840f84f0dddef8a124176fd4afa3a33；SHA256 b9df3b1629298a02ea9debf1a188cc6fbcc241b0cb8b81fa0f12eece8ad134b2。
 唯一首次120秒、1 GiB、外135秒；Python3.12.14/python-flint0.9.0。无执行依赖，不导入旧数学源。
