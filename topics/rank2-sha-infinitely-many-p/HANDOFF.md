@@ -11,7 +11,7 @@
 ## 同步、规则与环境
 
 2026-11-28 21:56终端恢复；显式bash可用，旧工作目录和临时Git元数据未随新环境保留，已从远端重建两库blob:none/depth1/sparse克隆。公共检出本题及.github/workflows，私库仅README/QUEUE/本题README。全部已推成果已取回，没有本地数学执行。
-- 最新实际pull --rebase：公开23:02:24 UTC/main 10b851a2004026b273825c391a2d2bf6d68fc47e；私库22:58:04/main b7487d101e00f52974b6b887f9d9ac26e0faebac。
+- 最新实际pull --rebase：公开23:09:09 UTC/main be14a34077e5678673616643b5dbedc4fe932c7e；私库23:07:00/main be66e6071511b49188779fd84beb272f42a84100。
 - 四README blobs依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；每次真实diff均空。QUEUE本题仍上述认领。
 22:10实见/tmp恢复元数据又消失，工作文件仍在；立即保留修改并重建到工作区。当前两.git分别指/workspace/scratch/0b097461a16b/rank2-{public,private}-git-metadata-20261128-persistent，packs在各自其中，勿删。14:34–21:56备用发布及20:55–21:44 API额度中断均有原log，不冒充pull；终端恢复后回归命令行git。[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 
@@ -30,6 +30,8 @@ v16 transcript预算、v17 X>32000000格软件预算已失败，不重跑。
 §§102–112：strict余秩s−1、fullSha有限⇔strict局部循环，A_Z≤2足够；唯一M∈Q(E17)及全部103/CM范数保真。坏迫六混合jet每k整零，不是I³H¹；惰性五槽、普通两位Euler及p次数限制均已付。固定logM=Σm_nz^n；惰性t≤min(v_p(m_p)−1,v_p(m_(p²+p−1))−1,v_p(m_(p²)))，普通a_p≠1有t≤v_p(m_p)−1。rank2已使首两∈p，旧m_p modp门关闭；若主目标失败，同一m_p在密度一素数∈p³，尚未排除。a_p=1仅O(√X)。
 §§114–120保原[2δ]十二盘、CG2、移动δ及全部标记；§117/120的真实邻商新项均在原源抵消，§119真2/δ身份已付。
 [§§121–127新卷](results/R1067-original-ordinary-witt-traces-and-mixed-serre-tate.md)：§121原普通第二Witt全迹保e_R/e_R²+x；§122真ST整框e_R+b u_R和点态Cartier给ε三全迹；§123惰性二层Wiles恰已有B′高槽；§124第二strict窗无条件a m_p，非裸τ母量；§125真实第四Witt及两全Fourier恰原主单位至三矩。五槽形式反例保真χ权，不能跨角冒认。§126固定17逆单值有限二阶且超越，逆的算术界未付；§127全部原CM–Hurwitz矩有小分母，但真实Gevrey三/四阶，收敛归一的阶乘未付。每项完整证明及全符号见新卷，不能重复关闭的窗口或局部矩路线。
+
+[§128新卷](results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)：原j3/k2全首次矩经真H90全部下降K2，原角限制单射，实际L/p+Σc_i′已在下层为零；所有ker Norm测试本来不可见，不再枚举。
 
 ## 固定完整曲率母量：R1073
 

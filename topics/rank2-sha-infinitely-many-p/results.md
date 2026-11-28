@@ -696,3 +696,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1067 §127：全部原矩的CM–Hurwitz分母与准确Gevrey阶
 
 已证明：由同一原曲线的整参数及Clarke公式，CM–Hurwitz数B_k只在普通p−1整除k处有精确分母；原坏的完整矩能支付C_(k+1)B_k³。若主目标失败，其共同缩放分母对数仅O(√N logN)。但两种真实归一的复增长准确为Gevrey三/四阶，半径零；将其换回收敛归一的三重阶乘尚未获补偿，不据此套代数化。 [同编号全文](results/R1067-original-ordinary-witt-traces-and-mixed-serre-tate.md)。
+
+### R1067 §128：原三层首次矩的真实Hilbert 90下降
+
+已证明：原j3/k2双位行的L/p在K2内唯一，各完整首次矩经真实循环范数、原低行p次根和显式Hilbert 90下降成c_i′；原角限制核为零，完整新等式已在K2成立。因整个首次矩已下降，全部真范数核测试自动不可见；不把它换成另一驯角的母量。 [同编号全文](results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)。
