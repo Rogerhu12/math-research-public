@@ -44,7 +44,6 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--run64-shared-rim-continuation-->64 [实测](notes/run64-shared-rim-continuation-46200361420-1.json) 双README真pull 1720bc5490f0891c8e94e00cf1a0a0f1a7b8a335
 <!--r795-publish-->R795 [每次双README真读](notes/r795-run58-bour-caps-and-both-rolls-46193302572-1-reads.json) ca379d495f479de954e72921f884a7c3a47f132b
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 0e0cc534c859961fd682ade9f37b38aae767fe2d
-<!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 2d2ae64377182516628fe25e7c60bb93da1a76d2
 <!--run65-balanced-crowns-negative-waist-->65 [实测](notes/run65-balanced-crowns-negative-waist-46201968538-1.json) 双README真pull f0b086b5be8a6f049b0e22b9bb51725b0aebe3b8
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 656b6e8032c508bd707aaf879846ac1488b8fa8d
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 4077a1d1dc4ebbb359b6bad936e8307a074a7b36
@@ -54,3 +53,4 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull f7cc1bc2f8e57873449bf55f68da344792e78993
 <!--run67-longitude-transport-->67 [实测](notes/run67-longitude-transport-46202078993-1.json) 双README真pull a7bcff3e719d6361ffc9c8dfd624e70ee7a40d59
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) e4b5532091e822a6baafadcd727bc36458b574d3
+<!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull fc9b38e7a933252c032be0ab3ba4bbe36b9327ea
