@@ -154,3 +154,7 @@
 ## R807 / 67：实际有向法投影、完整经线总长与三族双周期场
 
 [完整证明](R807-signed-normal-projection-and-exact-global-longitude-transport.md)给degree-one有向法投影的全嵌入/reach定理，不先假定目标嵌入；明确同R803 g的全闭非平面参考场准确g_ss、全reach≥.071及宏观见证，另两Gram仍欠。[十原输入/18stage与三个69相7网](../notes/2026-11-28-R807-run67-full-longitude-transport.md)释放物理角、两横向分量和锚，完整长度与隐函数/反演/周期数值残差全部收费。最终a544整包只补实际输出整身份观测，原科学预算不变。
+
+## Run66原三族自然终态
+
+[原真实终态与整件身份](../notes/2026-11-28-run66-terminal-halfturn-darboux-torus.md)：run46200027573/1、PID2696于23:22:57Z exit0；原18stage全部complete、无stage异常，三族各69相/7整网全返。终态整Gram1.987369/1.986486/2.052701、K1039.735/1043.205/2450.538、有序逆法弦731.511/733.709/2587.904；三族均未达同g/厚度，最细stage的Gram又比中层升高。21个网逐件SHA未被该原版本公开，不从总inventory SHA倒推；全部271件整inventory及原stdout/summary/阶段身份保留。此为原候选失败，不冒一般PDE不可能性。
