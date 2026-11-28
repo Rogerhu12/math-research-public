@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：892c1b55fa90c69c811354fb5363f1ea9be48f9a**（2026-11-28T23:46:00Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：c2c73c1a12c2caa11f3c314ee1078f8f5d384372**（2026-11-28T23:49:40Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 23:26UTC执行环境失联，候选blob保全，既有公开publisher真pull/rebase/push未改边界；23:37重建blob:none/depth256部分clone并恢复CLI。所有回执沿log。数学程序仅公开Actions，本地只文本/git/metadata；root管main，代理candidate。新代理gpt-6.2-astra/ultra；每结论即推，非快进立即rebase重试。
 
@@ -25,6 +25,8 @@ R1234/36在e=0时K4为显示unit×原三角T_N；R1241 balanced长端p²和prefi
 [R1248](results/R1248-original-first-secondary-double-pole-and-next-digit.md)全部t<K*=(p²−1)/6的字面T_t整，K*首次二级分母给恰二阶极且p²T_K*单位。完整末端p²T_L=−6h_N(T_N+D)仍可抵消；真实模p²短源p²T_L=(pA_K*)(pB_K*)V_N°，整性恰V_N°∈p²。无条件W_N=6V_N°仅modp，原双零不控制下一位。
 
 [R1249](results/R1249-original-Hahn-jets-and-actual-CM-input-moments.md)p≡11mod12时原Hahn d_i=w_i Q_i/Q0，C(x)=9[(x−1)²LA(x−1)−(x−1/2)²LA(x)]/Q0，LA来自实际TA。LA(1)=−8Q0CN/3单位；原两jet准确变为另两点/带权矩，不能互换。cA=[B^ℓ]r^(ℓ+1)TA单位；αA=bTA db/(uA²)有低阶SS极且CαA=cA db/u、再C为零，是二类链，不冒作全纯Jordan链或CM自Gram。
+
+[R1251](results/R1251-original-secondary-terminal-lift-and-literal-Hahn-sum.md)在固定τ=p/6保持原三角形，只改一个下参数，真Q有限证书给Wtilde=6V(τ)。逐项合法modp²得到6V_N°−W_N=(p/6)(D₂−6D₁)；W_N≡0时pT_L=G[W_N/(6p)+(D₂−6D₁)/36]。两条全调和纠正和原W/p均保留，不能由一次jet零推出端点整。
 
 ## O2：原Gaussian全mask与真实低半forcing
 

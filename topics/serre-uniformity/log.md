@@ -294,3 +294,9 @@
 - 真除子/原点首项付除法函数比平方，整数指数重标只差实际p次幂，原M全cusp p整除遂给U全局p倍除子。S3几何满群由两level CRT；actual raw三次顶项无Bernoulli除法给非平凡，再以Std不可约成单射。三商方差/二阶幂和有准确尺度；old单层及同点Tate只线性norm，不冒送selfcup。o2原证/root核函数域/几何下降、原点系数及全部相位，纯纸面。H按10KB限归档压缩。
 - R1249非快进立即重试后真推e20844218f22a6dc83f68525c8326ae5bbc77eaa；两次真实pull/readme空diff d8945abd587049bd4aeaf87cf7432c8aa755065a/23:43:45、979fdd663b1e94252a8cf9a0c56cef5cff95d079/23:43:55UTC。主目标OPEN。
 - 本push规则：本地真实pull至 892c1b55fa90c69c811354fb5363f1ea9be48f9a（2026-11-28T23:46:00Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1251 原二级端点的真正modp²比较
+
+- 只在τ=p/6用HC.21–23的Q有限证书，原长度/上参数/u_r保持；其后分别Taylor两个已明定变形，不对单点身份误作自由参数求导。全部有限分母单位、s0外分母导数与d0零导数分别保，最终next digit含原W/p和完整D₂−6D₁。o1原证/root核证书、符号、范围与一次除p，纯纸面。
+- R1250真推35a38f00c9d5a4e1aa9fd07d2109cbe053398c24，实际pull 892c1b55fa90c69c811354fb5363f1ea9be48f9a/23:46:00UTC，两README空diff。主目标OPEN。
+- 本push规则：本地真实pull至 c2c73c1a12c2caa11f3c314ee1078f8f5d384372（2026-11-28T23:49:40Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
