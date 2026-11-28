@@ -50,4 +50,4 @@ RET100H–Q原完整恢复链保持；[R25源/23整父](notes/2026-11-28-RET100R
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull bc551a4c9bdc6e33bfaca4804f36ace98733dd10
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 628891643f9589f79436c71e56fbf33bce3c0dae
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull d96a456d3c9fd01c91fe94675f9b7e24a047fa9d
-<!--run67-longitude-transport-->67 [实测](notes/run67-longitude-transport-46202078993-1.json) 双README真pull 3cb52badf3609fd07e2272d9e01e559b57d0d9fa
+<!--run67-longitude-transport-->67 [实测](notes/run67-longitude-transport-46202078993-1.json) 双README真pull 169c3483df38c98139b1f3375b75e457a51caaf3
