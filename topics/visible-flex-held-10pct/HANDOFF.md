@@ -4,7 +4,7 @@
 
 ## 1. 已读规则与真实拉取
 
-- 最近实际pull后双README已读锚 `89d0b6c646fd686a6c766bcb2079cc983733965e`（2026-11-28 20:32 UTC）。
+- 最近实际pull后双README已读锚 `b6c23dccb6c70622b1cbe3d3f07d319398582502`（2026-11-28 20:36 UTC）。
 - 私库QUEUE认领e96d935de69d7e96381ba17732e6f92350654b2a；最新实际pull `436516b6ca202ac7ebf286702becce51e00eb022`（2026-11-28T19:52:40.570651+00:00），相对5d146903e36f双README空diff；QUEUE仍本会话/2026-11-28进行中。最迟20:45 UTC再pull。
 - 每结论push前pull/rebase并核双README差异；有变只读差异立即照做，锚记本节。NFF立即循环rebase/push至成功，不force。根§12不另设审批/复核门，§15科学数组/网格仅scratch，§16新agent明确gpt-6.2-astra/ultra/forknone；PAT仅CLI，H<10KB、单MD<100KB、课题<200MB。
 - 完成须同一完整g/参数/时间上的连通闭C²嵌入连续族，H内点/径≥.2D、整像δhold≥.1D、全E(3)δE>0、全时reach≥.03D、全metric≤1e−6；空间/谱/时间精化降至机器/求解容差，多t小网格并说明严格存在差距。λ<1不作准确圆弧H，设计λ/δ/帽变化不作sameg精化；达标后继续提高比例。
@@ -36,6 +36,7 @@
 - [固定g资源/来源](notes/2026-11-28-qr-fixed-complete-prefactor-resource-and-provider.md)区分prefactor8/8与factor-only64/32，冻结δ/g/profile/chart/warp/mean/native/未知空间。真实mapped anchor后own1→own2，不套旧anchor连续provider。
 - [own全几何](notes/2026-11-28-tail-own-fixed-qr-complete-geometry-entry.md)→原123/10舍入→同width全tables/metric/cut；[全活动矩](notes/2026-11-28-tail-own-fixed-qr-third-activity-entry.md)保全尾/mean/字面柱长。真pair由全尾和[R97全prefix/cut C²](notes/2026-11-28-analytic-complete-prefix-c2-entry.md)消费完整共同Fraction格/全模/mean；有限差非Cauchy。
 - [R98完整11组件collector](notes/2026-11-28-tail-r98-complete-time-bound-collector.md)已接上下prefix/cut、柱、上下finite/deep/内环/Cartesian帽，真Γ5/角四阶/全谱/全部图连接项；49项精确代数及原prefix114项真过，未有实际三常数。[线性时间入口](notes/2026-11-28-actual-linear-time-refinement-preparation.md)保全6jet/4-8-16-32层与原finite-prefix mean初始化；理想界和有限GL/舍入诊断分开，无实际运行、η或收敛。
+- [R99完整空间Hessian入口](notes/2026-11-28-tail-r99-complete-spatial-hessian-entry.md)现消费同一真R98 summary，覆盖同11组件、全高度零模/真实背景/共弧长/Rθ/Cartesian图；仅完整实际覆盖发H₂/γ/B₂。三compile/help和30项纯代数真0，无actual own输入，基础常数仍欠。
 - [全mesh](notes/2026-11-28-explicit-full-phase-mesh-entry.md)同g/全模/同phase/held。帽默认r=a/2，变化须贯穿map/metric/geometry/activity/mesh/time；科学数组/网格只scratch及再生命令/hash。
 
 ## 5. 已付数学与尚欠输入

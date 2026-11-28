@@ -91,3 +91,7 @@ H另同步最新真实20:27:04.295585 UTC启动TTY1310，完整97ec/M32/1185点�
 发布时已知本次20:27:35.449486 UTC真join/child−9/owner247/remaining_live_members0，只过initial_domain_pass、无preJ或三store，因此H如实改无活BVP；终态细证另登记。launcher f89实际cleanup键拼写差异保原源码，后续只用独立版修。
 
 本条前H完整逐字归档于[交接档](notes/2026-11-28-handoff-before-complete-J-terminal.md)，SHA256 `472a25eb51d6bad8217e1329208221c47b35bd1e5983bfcb06d901aa5f57079e`，新H缩写历史而保全部可恢复状态与档链。
+
+## 2026-11-28 — R99 同一完整真实atlas的空间Hessian消费入口
+
+[完整H₂/γ/B₂来源入口](notes/2026-11-28-tail-r99-complete-spatial-hessian-entry.md)只消费真完成R98 summary、同own accepted/physical-H/全部尾数据和same atlas；prefix/cut全物理θ两jet与同正target半径、原柱/core、全部有限尾/deep/内环及完整canonical盘覆盖11组件。保全部模及高度零模、原背景真实w/w_R；同时给共弧长、物理Rθ及Cartesian全连接项和混合重数2，极点不用发散极坐标图。全输入/库存/数学源实核完成才给三Fraction常数；逐组件B₂与保守γH₂均保持有效，不把法向二阶形式当完整Hessian。三compile/help真0，30项独立形式有理微分/归一化检查真0，receipt a2712ccd…；没有真实own fixed输入、旧几何重算或新n/reach，现R99整合器继续绑定同场whole metric与几何。

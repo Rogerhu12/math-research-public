@@ -1,0 +1,72 @@
+{
+  "status": "complete_source_bound_spatial_Hessian_entry_prepared_and_exact_algebra_checked",
+  "recorded_utc": "2026-11-28T20:28:02.882479+00:00",
+  "sources": [
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/rational_spatial_hessian_bounds.py",
+      "sha256": "bf1febbd9de77b1ac8bc20ed0233c64026ae8859f65ab462bf6f2f59dbd0a910",
+      "bytes": 7160
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_complete_spatial_hessian.py",
+      "sha256": "0eca24ebb745254d695ea73b128010b49f8d1cb483c4d341e165059cfcb26e27",
+      "bytes": 20248
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/check_rational_spatial_hessian.py",
+      "sha256": "dab40d1766e909097ec1cae8d944afd379249827a634de78fa8dee056d38dc34",
+      "bytes": 7799
+    }
+  ],
+  "note": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-28-tail-r99-complete-spatial-hessian-entry.md",
+    "sha256": "4f2e4d96ceba1283df1886ad20e89d46093f49268284e8d09dd8e8cca93f0ae9",
+    "bytes": 9475
+  },
+  "whole_time_source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_complete_time_bounds.py",
+    "sha256": "c77441a8efd151fd8e6f8c1d3d7ed80b95ef29481a5b5228d2bf4a1f1e8e7a18",
+    "bytes": 26821
+  },
+  "schema": "genuine-own-fixed-complete-coordinate-spatial-Hessian-v1",
+  "required_actual_terminal_status": "actual_complete_same_atlas_spatial_Hessian_certified",
+  "exact_output_keys": [
+    "H2_exact",
+    "gamma_exact",
+    "B2_exact"
+  ],
+  "whole_map_components_required": 11,
+  "execution": [
+    {
+      "command": "python -m py_compile topics/visible-flex-held-10pct/scripts/resume_20261128/tail/rational_spatial_hessian_bounds.py topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_complete_spatial_hessian.py topics/visible-flex-held-10pct/scripts/resume_20261128/tail/check_rational_spatial_hessian.py",
+      "actual_exit_code": 0
+    },
+    {
+      "command": "python topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_complete_spatial_hessian.py --help",
+      "actual_exit_code": 0
+    },
+    {
+      "command": "python topics/visible-flex-held-10pct/scripts/resume_20261128/tail/check_rational_spatial_hessian.py --out /workspace/scratch/7c4e33ee17de/held10-tail-preparation/spatial-Hessian-20261128/algebra.json",
+      "actual_exit_code": 0,
+      "exact_check_count": 30,
+      "receipt": {
+        "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/spatial-Hessian-20261128/algebra.json",
+        "sha256": "a2712ccd5af94a64bee283b037f129ccec7892b6914dd930f3bf76669681cc6f",
+        "bytes": 2803
+      }
+    }
+  ],
+  "actual_coordinate_Hessian_bound_paid": false,
+  "actual_own_fixed_field_available": false,
+  "actual_positive_field_execution": false,
+  "formal_algebra_inputs_are_accepted_fields": false,
+  "full_height_zero_mode_and_true_background_derivatives_retained": true,
+  "normal_curvature_scalar_substituted_for_full_Hessian": false,
+  "complete_chart_inverse_metric_factor_is_gamma_not_square_root": true,
+  "finite_GL_position_jets_used_as_proof": false,
+  "old_certificate_or_native_or_mean_recomputed": false,
+  "original_whole_time_source_rewritten": false,
+  "complete_Hessian_not_claimed_before_all_components": true,
+  "geometric_transfer_or_time_grid_execution": false,
+  "readme_completion_claimed": false
+}

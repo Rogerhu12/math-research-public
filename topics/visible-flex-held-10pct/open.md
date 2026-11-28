@@ -50,6 +50,8 @@
 
 [R99](results/R99-linear-time-complete-embedding-curvature-and-reach.md)已补同一atlas下整条时间误差直线同伦的嵌入/曲率/reach条件传递。除了R98，还须真实基础场完整坐标Hessian H₂及γ=||g⁻¹||，不能以第二基本形式PSD替代；b₂≤γh²M₂/8的γ不是平方根。真实whole metric、几何及H₂与R98必须同source/g/帽/柱/时间，足够网格的存在有条件证明，形式夹具1415不作实际网格。
 
+[同场完整Hessian入口](notes/2026-11-28-tail-r99-complete-spatial-hessian-entry.md)已将R99所需H₂/γ/B₂接到真正完整R98来源；保全真实背景、完整高度零模、全prefix/cut/尾/深领/帽及全部声明图，极点只用Cartesian。30项纯代数真过，实际11组件常数尚未运行，不能把原法向PSD或形式输入冒实际空间Hessian。
+
 [独立线性时间执行入口](notes/2026-11-28-actual-linear-time-refinement-preparation.md)现绑定全R98真实schema和同source/bundle/atlas/帽/柱，保全六jet及4/8/16/32嵌套时间层。源码真compile/help0，无实际场或时间加密运行；有限GL位置/返回jet不冒真场C²导数，原finite-prefix mean初始化成本保留。理想h²常数、端点Gram代价及数值采样各自报告；尚未消费whole metric η，不假称全时metric或收敛。
 
 至少给固定问题的频率、径向和时间精化，完整度量误差持续下降到机器或求解容差，不能用设计λ/δ变化冒充。R63/R69及actual-tail-C²比较器只给结构/有限差，不自动给C² Cauchy或精确解存在。对严格存在还有完整可求和/逆界责任；数值完成须按README说明此差距。
