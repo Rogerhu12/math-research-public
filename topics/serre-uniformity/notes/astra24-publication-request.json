@@ -1,39 +1,35 @@
 {
   "schema": 1,
   "session": "Astra-serre-24b8836b-20261126",
-  "source_branch": "serre-astra24-publish-pure-return-quadratic-CM-profile-20261128",
-  "request_id": "r1210-original-quadratic-return-profile-20261128",
-  "message": "serre: identify the actual pure return quadratic CM profile and unit two-column minor",
-  "last_read_rules_commit": "3974ef95c971f0dbac2a41110a013a81d38e64db",
+  "source_branch": "serre-astra24-publish-hahn-gauss-right-factor-20261128",
+  "request_id": "r1194-914-gauss-residue-polynomial-right-factor-20261128",
+  "message": "serre: prove the full first-pole Gauss band and polynomial recurrence right factor",
+  "last_read_rules_commit": "7c2a65fedffcee2e4892ed08a2fcb174bfcf37cc",
   "rules_git_blobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/serre-uniformity/README.md": "6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7"
   },
-  "previous_request_git_blob": "664e125380579a6a11858653dd0ff4472564d914",
+  "previous_request_git_blob": "7c5b366b64f00b1d1032f1d15aaddc36cb06d498",
   "files": [
     {
-      "path": "topics/serre-uniformity/results/R1210-original-pure-cuspidal-return-log-unit.md",
-      "previous_git_blob": "5848ef2bb5516e3710e7dc170f924f15f7f31855"
-    },
-    {
-      "path": "topics/serre-uniformity/handoff-archive-2026-11-28-before-quadratic-return.md",
-      "previous_git_blob": null
+      "path": "topics/serre-uniformity/results/R1194-original-Dixon-Hahn-extension-and-exact-kernel-norm.md",
+      "previous_git_blob": "652765b51984aab182f4afaf870b880465376526"
     },
     {
       "path": "topics/serre-uniformity/HANDOFF.md",
-      "previous_git_blob": "f36f43ab7183f24f46f2149f4de371af5308b424"
+      "previous_git_blob": "5124c4803d8fc20bf13ce2f843a9309b05543084"
     },
     {
       "path": "topics/serre-uniformity/open.md",
-      "previous_git_blob": "3e0a1a5c0fe952e3f33465b4a9fe728b162b4b31"
+      "previous_git_blob": "a5aa7769d4dfcc536c1ee420cbf4a1cd32ec5cf3"
     },
     {
       "path": "topics/serre-uniformity/results.md",
-      "previous_git_blob": "4a5367f41f466f449c2b0969894d6829a7cffd17"
+      "previous_git_blob": "dd21d27ac7ca4a19150988e663b41476ba5fa5b0"
     },
     {
       "path": "topics/serre-uniformity/log.md",
-      "previous_git_blob": "717c359e347a6cdc33e9d44de0225a9f63f52fe1"
+      "previous_git_blob": "b466e82735703e924a4cbe67eeae7157dd4aa9de"
     }
   ]
 }

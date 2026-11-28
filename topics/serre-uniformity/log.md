@@ -10,3 +10,10 @@
 - R1194 §9.13已真实推87f72a2f57dcc7a7d2cb7fc0e78704b27b10ea34；两次push非快进均立即pull--rebase再推，第3次成功。三次读6583ab892637fd8d5798252c416258f53df4b6a8/20:30:56、6c50982cb57d42d9fc5f5814c30c429a9528d3b9/20:31:10、8583440a2a623618191df6639de01cdd8004bb88/20:31:24UTC，双README diff每次为空。
 - 另亲读Halle–Nicaise正式PDF p.952 Cor4.5/Remark4.6：一般p同源不保tame Hodge jumps，有理twist不能直接传整Hodge权；该捷径未用于本篇，R1212 §8仅用已付CM完整BT。原文入口随R1216登记。
 - 本push规则：本地真实pull至 7c2a65fedffcee2e4892ed08a2fcb174bfcf37cc（2026-11-28T20:37:27Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1194 §9.14
+
+- 同一literal W的唯一极行s=ℓ经准确Saalschütz求值给全部0≤j≤N的Gauss单位留数。固定j后用无穷p，才推出严格Q(K)差分恒等与右因子H；最高极阶首末槽排所有有限极，付多项式右商与二重leading。§9.13的一重条件因此不发生；没有把实际J=HW认作原Dixon单位。
+- o1原证；root/o2独核唯一极行、全部边界、固定j量词、Ore因子方向及多项式商证明。不可变候选37910eb9112228924e192be75a68f9f8c4c13d18；原已发§13全部前缀逐字保留。全文纸面，无数学程序。
+- 共享终端失效后继续既有astra24公开publisher；未改workflow或路径边界。root亲读run46182457620/job141094852232日志：τ1/2完成但有限ansatz无末shift非零证书；τ3 right_kernel在3510.1804614589996秒AlarmInterrupt，τ4未开始。不是不存在递推/无核/非零的结论；完整回执另存。
+- 本push规则：公开Actions真实pull至 e51dcb13cd094cfdd67bc764558c66108105673c（2026-11-28T20:45:46.602458+00:00），两README diff为空；本次真实git推送，主目标OPEN。
