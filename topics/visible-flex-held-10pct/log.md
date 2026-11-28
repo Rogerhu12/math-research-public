@@ -65,3 +65,9 @@
 ## 2026-11-28 — 同一完整固定场的独立线性时间数值与理想界入口
 
 [执行入口及实际准备回执](notes/2026-11-28-actual-linear-time-refinement-preparation.md)保全原4/5时间、27/50 held窗、全部模/mean和六jet，绑定真实完整R98三常数/schema/source/hash、实际完整定义两种合法壳及同atlas/帽/柱。不同n只改变同场时间插值，原CubicSpline源码不改；理想h²M₂/8、归一化一阶h²Mg₂/8及Gram代价独立报告，实际有限GL/舍入查询误差不伪装连续证书。原load_fixed_prefix的finite mean重建仍发生，明确记录其成本而不当新科学进展。真32221 compile/help0、1.09977s/62908KiB，receipt2945ab86…；当时producer尚未冻结如实保留，消费时核实际现源。没有载真场、调用BVP/native或执行时间加密；whole metric η仍未消费，不能声称数值收敛/完成。
+
+## 2026-11-28 — 完整QR消元记录按真实最后使用时点立即映射
+
+[独立增量factor准备](notes/2026-11-28-analytic-incremental-complete-factor-preparation.md)在原_apply、top.copy和剩余edge三个copy之后，才把该完整record四阵逐字验证映射并释放两条已死edge引用；全m−2记录和六endpoint数组保留。去掉两处存储插入后原constructor算术逐字同，solve/_apply/残差方法同对象。全部容量预分配发生在QR之前，因此backing存在不再表示constructor返回，真实阶段journal须分别记录。当前1185/n97/k32边207645184B、完整记录386940372B及旧首层main live505101504B只是静态容量，不冒RSS。compile/help/describe真实0、4.142s/49996KiB，无矩阵/物理J/BVP，未改变当前design已冻分支；新的direct CSR组合仍另行实现。
+
+本条前H逐字保存于[交接档](notes/2026-11-28-handoff-before-incremental-factor.md)，SHA256 `54a2aebee3ef82cfc8f66eb2f6b0723c5e229ceafd40433be418f41e7ea220a1`；只压缩已有日志/档案覆盖的历史段，不删原终态。

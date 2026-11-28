@@ -1,0 +1,127 @@
+{
+  "actual_factor_or_matrix_or_BVP_run": false,
+  "actual_preparation": {
+    "Jacobian_or_BVP_executed": false,
+    "commands": [
+      {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "-m",
+          "py_compile",
+          "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/complete_incremental_factor_mmap.py"
+        ],
+        "exit_code": 0,
+        "seconds": 0.19204849100060528,
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/complete_incremental_factor_mmap.py",
+          "--help"
+        ],
+        "exit_code": 0,
+        "seconds": 2.1724066460010363,
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "6c5d0af6978fbe678c0291daa37547998ce44d67a288bfc64ed55502914d7265"
+      },
+      {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/complete_incremental_factor_mmap.py",
+          "--describe"
+        ],
+        "exit_code": 0,
+        "seconds": 1.7775311410005088,
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "87d0a7b4b482c482f52bd13d763cb64f2936d21db2b0c634728faaae8a598b87"
+      }
+    ],
+    "contract": {
+      "consumed_edges_cleared_after_their_last_original_QR_use": true,
+      "extra_observation_journal_outside_backing_store": true,
+      "factor_backing_preallocation_does_not_mean_constructor_return": true,
+      "full_original_CSR_rows_parameters_and_endpoint_preserved": true,
+      "matrix_or_BVP_or_positive_scientific_run_executed": false,
+      "new_storage_hook_constructor_sha256": "90a9b63682fee77cb9a24c808ad99f4364a6afde68b7d3213fd6816282e02739",
+      "original_QR_apply_solve_residual_methods_identical": true,
+      "original_block_constructor_sha256": "da73e848cacdf97a935e90c97a72a72218257dc8121edd22f5f3c1a9b07692a6",
+      "original_resource_gates_must_be_kept_by_caller": true,
+      "original_solve_method_identical": true,
+      "record_inventory_required": "exactly m-2 records, four complete arrays each, six endpoint arrays",
+      "records_mapped_after_original_top_and_remaining_edge_copies": true,
+      "scope": "Map complete QR elimination records immediately after their last QR use.\n\nThe original transformed top and all three remaining-edge arrays are copied\nfirst. Only then are all four saved elimination arrays mapped, byte checked,\nand made readonly; consumed old-edge list references are discarded. Every\noriginal floating arithmetic statement, unknown, parameter, endpoint row,\ncomplete CSR entry, solve and residual/refinement operation remains.\n\nAll m-2 complete records and the six endpoint arrays have one real reserved\nbacking file. The original endpoint system and small LU run in the original\norder; their persistent arrays are mapped after the original constructor\nreturns. This changes storage timing, so existence of the factor backing no\nlonger means that the QR constructor has returned. A durable phase journal\nrecords that distinction. This source alone runs no BVP or matrix test.\n",
+      "source_preparation_only": true,
+      "static_sizes_at_1185_nodes": [
+        {
+          "add_constant_pair_arrays_LAPACK_CSR_baseline_file_cache_and_allocator_separately": true,
+          "all_persistent_elimination_factor_bytes": 386940372,
+          "complete_initial_edge_bytes": 207645184,
+          "incremental_main_live_edge_bytes": 207645184,
+          "n": 97,
+          "nodes": 1185,
+          "old_first_level_main_live_array_bytes": 505101504,
+          "one_edge_bytes": 175376,
+          "one_record_with_int32_pivot_bytes": 327084,
+          "parameters": 32,
+          "these_numbers_are_not_process_RSS_or_an_actual_run": true
+        },
+        {
+          "add_constant_pair_arrays_LAPACK_CSR_baseline_file_cache_and_allocator_separately": true,
+          "all_persistent_elimination_factor_bytes": 601773172,
+          "complete_initial_edge_bytes": 323203584,
+          "incremental_main_live_edge_bytes": 323203584,
+          "n": 121,
+          "nodes": 1185,
+          "old_first_level_main_live_array_bytes": 785946304,
+          "one_edge_bytes": 272976,
+          "one_record_with_int32_pivot_bytes": 508684,
+          "parameters": 40,
+          "these_numbers_are_not_process_RSS_or_an_actual_run": true
+        },
+        {
+          "add_constant_pair_arrays_LAPACK_CSR_baseline_file_cache_and_allocator_separately": true,
+          "all_persistent_elimination_factor_bytes": 863850260,
+          "complete_initial_edge_bytes": 464222720,
+          "incremental_main_live_edge_bytes": 464222720,
+          "n": 145,
+          "nodes": 1185,
+          "old_first_level_main_live_array_bytes": 1128624320,
+          "one_edge_bytes": 392080,
+          "one_record_with_int32_pivot_bytes": 730220,
+          "parameters": 48,
+          "these_numbers_are_not_process_RSS_or_an_actual_run": true
+        }
+      ],
+      "storage_cleanup_uses_original_complete_qr_directory_contract": true,
+      "two_inserted_storage_statements_only": true,
+      "use_this_module_full_backing_upper_bound_for_its_additional_capacity": true
+    },
+    "factor_mapping_executed": false,
+    "large_arrays_created": false,
+    "maximum_children_RSS_KiB": 49996,
+    "seconds": 4.142381622999892,
+    "source": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/complete_incremental_factor_mmap.py",
+    "source_sha256": "3ef1a3074b1f1ef92ee606dfae5ad9593246d8c11dd15fe8a54624471a3ea28d",
+    "status": "complete_incremental_factor_storage_source_preparation_only"
+  },
+  "actual_preparation_path": "/workspace/scratch/7c4e33ee17de/held10-analytic-work/incremental-factor-preparation-20261128-a/preparation.json",
+  "actual_preparation_sha256": "fad80adbd21ea0ef92a3701b4906f29b2ca87be399de2f478b92be88c6d5dd7e",
+  "complete_record_fields": [
+    "householder",
+    "tau",
+    "pivot",
+    "top"
+  ],
+  "current_20732_sources_changed": false,
+  "endpoint_array_count": 6,
+  "expected_records": "m-2",
+  "future_caller_must_use_new_capacity_bound_and_original_scientific_gates": true,
+  "original_constructor_arithmetic_preserved_by_exact_two_statement_insertion": true,
+  "resource_peak_prediction_proved": false,
+  "source": "scripts/resume_20261128/analytic/complete_incremental_factor_mmap.py",
+  "source_sha256": "3ef1a3074b1f1ef92ee606dfae5ad9593246d8c11dd15fe8a54624471a3ea28d",
+  "status": "source_static_dependency_analysis_and_compile_only",
+  "storage_phase_change": "The factor backing is now allocated before original QR starts, so file existence is not a constructor-return receipt."
+}
