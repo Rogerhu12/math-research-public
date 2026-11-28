@@ -127,3 +127,9 @@
 - 局部Linux唯一790e源commitdb0314ef8991b5f433da1bac618689d40db5e84d，22:39:57.882362→22:40:03.650100UTC；5.767720498999552秒/29392KiB/0；真实24records36167B/SHA5391c2120cccfdb29da2d137b6c0c7c1853c6bb80e98f8e86ff54480311053ac。
 - 26是qqOriginalIdentities计数，真实JSON记录为24；回执本来正确。原图完整覆盖付λunit，既刊P02=−2U0³付U0unit，故同次p+q2规范dZ=U0λ也是unit，未假定未知物理轨道或模秩。
 - 纯原μbar0及t正阶新目标接续，不重算已付μpole/P02/D/λ0；普通ISP未完成。
+
+2026-11-29 06:56 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 新µ正阶原图：q2/R6普通组合强制A=98u−25单位，y=ell/u的整图恢复使原W/R6各为u二次，全部比例写全；完整N5保原自由f常数系数身份。
+- 冻结源7a1fdaeba840f84f0dddef8a124176fd4afa3a33，19030B/SHAb9df3b1629298a02ea9debf1a188cc6fbcc241b0cb8b81fa0f12eece8ad134b2；输入7126B/SHAad2ec7531d32b503571bc37091b16e84d16eed771e95f095ff9e7aeb5750f62a。
+- 只新固定FR/uFR/FW/uFW四行投影，全部模y因子同u三原gcd，原分母完整返回；所有新头零/未付因子保。旧特征零λ3/2精确排除与新正赋值边界区别，不重跑旧F18/QQ投影或xgcd。
+- 首次120s1GiB/outer135尚未数学执行；源和完整定义先推，再调用一次。普通ISP未完成。
