@@ -244,3 +244,10 @@
 - Qeval=diagμ P_F E、平方diagμ E^(p)diagμ^(p)E保所有canonical相位/Frob；不再高展开K0，不先假平方可逆/三对角/CM自normunit。global原证/root逐式核全部显示式及scope，全文纸面无数学执行。H逐字归档before-square-Cauchy-model压缩O4历史。
 - R1241真推9f8f4b0f29034526e4adb287847c1d71e528d4df，末pull89f92aa2849e3ed1158c10e8ee08dcd146c4ec31/23:12:09UTC，README空diff。主目标OPEN。
 - 本push规则：本地真实pull至 33a3574561cac770a996ba8dac599b6ce4c380f3（2026-11-28T23:13:15Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1243 原完整末区与首unit跳
+
+- 原F_B的字面p因子依次1/3、(2/3)²、(5/6)^−2给16/75，外A各真实p斜率给m处2/3及末区1/2留数规范。首跳单位由明确F_B值付出；全Acal(F−c)留数含原短窗、m、全部末区且∞零，终点28/75TN+13/25Tm。
+- o1原证/root逐项核所有因子、根极区、首跳反序与全留数；全文纸面无执行。联合零仍允许末区抵消，继续真正p-block携带与二级共振，不重跑旧窗。
+- R1242真推86ceeaf30feb3f7e464ec86b939361d55cf9f9ab，末pull33a3574561cac770a996ba8dac599b6ce4c380f3/23:13:15UTC，README空diff。主目标OPEN。
+- 本push规则：本地真实pull至 7be9bb54b3d8f8606f831dab1b52da8a1ff4cc72（2026-11-28T23:14:37Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

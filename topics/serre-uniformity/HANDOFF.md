@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：33a3574561cac770a996ba8dac599b6ce4c380f3**（2026-11-28T23:13:15Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：7be9bb54b3d8f8606f831dab1b52da8a1ff4cc72**（2026-11-28T23:14:37Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
 
@@ -29,6 +29,8 @@ R1230只排固定char0Gosper；R1232完整有限Cauchy在2/3unit但高半不删�
 [R1240](results/R1240-original-separated-marked-sequences-minimal-recurrences.md)三条极轨道自证A、B、u皆无有理不定和，给新literal T_K最小阶恰3、U_K恰2；原T算子作用U为h_K u_(K+1)，1/3整数轨道总阶−2迫h≠0，故共同最小阶恰4且明确。只属自由char0序列，不跨模p奇异点搬初值；共同零仍待真实p-adic比较。
 
 [R1241](results/R1241-original-second-resonance-and-marked-jet-plateaux.md)原literal B的balanced Saalschütz整提升在长端赋值2，逐因子modp²及完整分部给 $S_K/p=(F(K)-c)/3$（ℓ≤K≤5N+3）。原e=0恰S_m∈p²。外A五段估值保m与4N+3后真极，各增量全整；准确e=K4=0 iff T_N=T_m=0 iff T_j全为零于N≤j≤5N+3。此传播来自实际p-adic值，未跨递推奇点；末区仍须保。
+
+[R1243](results/R1243-original-complete-last-band-and-terminal-return.md)原B跨双零/双极的真实p斜率给末区B_y/p=(16/75)F_B(y)，前缀同式；外A在m的p-res比2/3、其它末极比1/2。首跳T_(5N+4)−T_m无条件unit，但完整末端准确 $T_{p-1}=28T_N/75+13T_m/25$。双零会使末端归零；其余末区可抵消首跳，不冒推矛盾。下一真正p-block须保prefix carry。
 
 ## O2：原Gaussian全mask与真实低半forcing
 
