@@ -175,3 +175,9 @@
 - Ccross/Cnorm总次数53/70且QQ gcd1，仅权Artin长≤3710；旧全权原λ³与当前t²六生成降到该Artin基，完整七原代数长≤22260含幂零，rho/U0未计，全共同点和头零保留。
 - 23:26 UTC本地环境失联，原完整JSON暂不可取；发布f4c79摘要明确缺失范围及3bf18正文，不重算数学。复用既有根Actions发布通道真实公私pull和非快进立即rebase，不改课题外文件。
 - 23:33:51 UTC递归题树5dee014元数据审计：11361 blobs/143411659B，无MD≥100KB、未截断；只保源/定义/小回执。接fu新首算、f0纯原模型与β0新同点有限商，普通ISP未完成。
+
+2026-11-29 07:38 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 2500：fu纯原结构由tunit给x=u+t/4，全部θ/v/r0/H头零在真mean排除；qv首一且常数单位，F与偶奇mean双向原倍，λ/T由真N0/Pjet同v恢复，未倒μ/G36/新线性头。
+- 正文3829029a/8669B/SHA765385cc；冻结新源9a1f2cff/29183B/SHA23596b36及input442a96cc/7749B/SHA4d14e3a7首次发布。28个2×8 minor加F回六原，固定F/NormL唯一k投影和全部整u域同k返回，120s1GiB/outer135，尚未数学执行。
+- 新增课题外.github/workflows/invariant-subspace-8542-w-f-minus-u-positive-two-generator-original-minors.yml，复用已刊focused driver，只workflow_dispatch且本次推送后派发一次，Python3.12.14/flint0.9、零执行依赖，旧目标不重放。
+- 2495已在run46202316886/job141157069871推84ceb851；公库23:35:40 pull02b8f657、私库23:35:39 pull652b66d69，两根及题规无变/QUEUE进行中。本条继续真实pull/rebase，f0与β0新原关系继续，普通ISP未完成。
