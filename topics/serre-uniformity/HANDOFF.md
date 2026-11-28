@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：541617e1568ae8437a227ba4293da80ad033a141**（2026-11-28T22:52:08Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：0e5c72db168fdb0298271d404a792825ea500623**（2026-11-28T22:53:37Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
 
@@ -37,6 +37,8 @@ R1225/27付完整三边界及M1消去，$J_N=11u_{N+1}/18-\mathcal U_N/18-M_2/9$
 高forced c_sΔc_s=0；低偶R仍乘(1−B_(p+1−2R)^(p−1))，principal差无mask。R1154/61原Qν、低偶余核、所有SS/Y trace保；p1019只否旁零，不扩扫。actual joint fibre和未平滑继续。
 
 [R1228](results/R1228-original-Gaussian-complete-Fay-high-boundary.md)原gK高边界B先减真实p极ell=Δη^(p+1)/(p+1)!。Bhat=Blo+2βΣodd d_s/[s(s²−1)]−aΔη²/(12β²)，保完整低指数卷积和principal；原Appell给G_(2p−2)=−a/(3β²)。[R1231](results/R1231-original-Gaussian-mixed-Fay-regularization-and-finite-carry.md)S=I−2bpB，bp=binom(2p+1,p)=2+2p modp²；Sreg=S+4ell整，准确modp为I−4Bhat+4Δη^(p+1)。末项p×真极不能删；不赋Sreg/I/Blo零。原两twist W=Z−S/2=±√d，不是η′²=−η²。继续热流/原Hasse读取完整mixedFay。
+
+[R1235](results/R1235-original-Gaussian-Fay-boundary-and-reversed-discriminant-log.md)原热式v=2保F−1=1/F0=w，准对角Θ^n w/[n!(n+1)!]逐项消真实gauge极后给Bhat。原判别式D0有限log=L(u²)，L′=12w0；$b'(Z)=Z^mL(1/Z)/24$、b0=0、deg b=m、首系数−aG/6。准确Bhat=b(Z)−b(Z′)，全部Blo已计入；Sreg−I=4Δ(Z^(m+1)−b(Z))。actual Z,Z′∈Fp但不预设互负，范数非零不能替整个表达式或good-mask。
 
 ## O4：同一实际pure模型、完整MW与CM盘
 

@@ -174,3 +174,10 @@
 - o1续分支原证，root逐式对原HA与R1232核全长/端点/尺度；独立新文件，纸面无数学执行，非零未宣。继续新可分离Cauchy源。
 - R1233真推9e5ab91b987f75267c6a198b39a235bc80360a38，末pull4e7651030389ef7374eaba93d9556b729dde1e60/22:50:55UTC，两README空diff。主目标OPEN。
 - 本push规则：本地真实pull至 541617e1568ae8437a227ba4293da80ad033a141（2026-11-28T22:52:08Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1235 原完整Fay高边界的新单变量读取
+
+- 原v=2热式首负层与权二项保留，准确准对角阶乘；先减唯一h=p+1极，再Wilson将整部分变为有限w0/Φ卷积。原判别式ΘD=12wD及安全finite log给反序b，最高系数−aG/6unit；准确Bhat=b(Z)−b(Z′)，低Blo全保并可回解。
+- o2原证，root逐式核原热式、阶乘、Wilson、log精度、最高系数及同一Legendre尺度。保actual twist、I/Sreg与所有mask，不附送非零。R1233乘积逗号仅改TeX薄空格，纯排版不变公式。全文纸面，无数学执行。
+- R1234真推69b310c3522afad69e04a5de543927d567fd9756，末pull541617e1568ae8437a227ba4293da80ad033a141/22:52:08UTC，两README空diff。主目标OPEN。
+- 本push规则：本地真实pull至 0e5c72db168fdb0298271d404a792825ea500623（2026-11-28T22:53:37Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

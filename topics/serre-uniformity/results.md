@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原Gaussian完整Fay高边界的反序判别式原函数（已证明，R1235）**：[R1235](results/R1235-original-Gaussian-Fay-boundary-and-reversed-discriminant-log.md)原热式v=2保F−1=1/F0=w，准对角Θ^n w/[n!(n+1)!]逐项消真实gauge极后给Bhat。原判别式D0有限log=L(u²)，L′=12w0；$b'(Z)=Z^mL(1/Z)/24$、b0=0、deg b=m、首系数−aG/6。准确Bhat=b(Z)−b(Z′)，全部Blo已计入；Sreg−I=4Δ(Z^(m+1)−b(Z))。actual Z,Z′∈Fp但不预设互负，范数非零不能替整个表达式或good-mask。
+
 - **原第四jet的完整高半Cauchy桥（已证明，R1234）**：[R1234](results/R1234-original-companion-dual-Cauchy-Green-and-high-half.md)同一原f的全长加权Cauchy在0..N恰12/P0；完整齐次G的两根段和原D/B比值已付。准确 $\mathcal I_{2/3}(MZ)=12M(1)/P0-u_\ell\mathcal I_{1/2}(MY)$，e=0时原K4换成显示单位乘后者；Y真实3F2方程保Y_N z^(N+1)/72。新分母安全到2N+1，首共振m；配对非零仍未付。
 
 - **实际完整MW法向的两块Cartier–周期矩阵与同盘判据（已证明，R1233）**：[R1233](results/R1233-actual-whole-MW-Cartier-period-and-paired-CM-criterion.md)原period L、canonical Gram和两个Cartier块锁实际Tλ=dκ/γ²(b²t−−t+)；统一对偶次序号消掉，不丢任一deck。既有odd-Q wholeMW族的成对轨道由同一个n维矩阵控制，j<n足够。原混合CM旗标给最后jet基向量入像⇒整H/w全盘unit；尚未证明全p列条件。

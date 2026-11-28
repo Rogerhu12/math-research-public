@@ -66,7 +66,7 @@ $$
 $$
 \boxed{\quad
 \operatorname{ev}(h_T,\bar v_{\mathcal H})=\kappa L(T),\qquad
-\kappa=-\frac{24\gamma^2,2^m\nu(m+1)(m+2)}{A_1}\in k^\times.
+\kappa=-\frac{24\gamma^2\,2^m\nu(m+1)(m+2)}{A_1}\in k^\times.
 \quad}
 \tag{1233.6}
 $$
@@ -123,7 +123,7 @@ canonical 相位为 $\mathfrak B_s=2r_s^{n+2}A'_s$。由 R1220 的原 gap Gram �
 $$
 G(T,U):=\frac{\mathscr B(v_T,v_U)}{\gamma^2}
 =\frac{3m^2}{2}\sum_{A(s)=0}
-\frac{\mathfrak B_s^2,T(s)U(s^p)}
+\frac{\mathfrak B_s^2\,T(s)U(s^p)}
 {r_sA'_s,r_{s^p}A'_{s^p}}.
 \tag{1233.12}
 $$
