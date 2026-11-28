@@ -68,3 +68,10 @@
 - CM方向用同一个actual h另证：实际height2 image小PD常值，deck使全图零；若Hodge+a，常数h*的Fil像落L∩Fil_H=0，与真实阿贝尔商非零余切矛盾，故−a。T h*=0准确识别CM核，原首中心kA，不跨模型搬jumps。
 - R1220终端真推02e75dd9b44296c520b3eed92df2fe65f4eaef50；非快进后立即pull/rebase，末pull279a93a7c07be373edb79713b88d842a98fda55c/22:03:06UTC，attempt2成功，两README空diff。root原证，global/o2分别核完整PD、除法精度及actual CM image/选槽/非零，文本恢复后保留该补强。继续原完整log的本原整法向及wholeMW，不将CM核识别当jet单位；无数学执行。
 - 本push规则：本地真实pull至 bfe4adb8a2800ef0efa3bd41dc1e7e70c5800b06（2026-11-28T22:03:51Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-28 — Astra-serre-24b8836b-20261126：R1222 原完整log本原法向
+
+- 同一actual Fil isotropy给Q自伴、Q与Dδ反交换，ΩH整交替且2n非零Smith全unit；根恰真实CM Lie饱和线，不先假CM范数unit。Q正deck饱和单射，使正分量本原的向量给本原法向，DQ/QD负号保留。
+- 原R1196全log深a−1与准确weight a付P_all上π⁻ᵃ整值；R1219/20同D和π2m运输给actual vH。R1210负Ω0的45343单位付其正分量本原，整个同源log而非只首层已进入λH；未把单点正交当wholeMW。
+- R1221终端真推f3c4b9c3b85f2453a90a9dfca49cfc830b405559，末pull bfe4adb8a2800ef0efa3bd41dc1e7e70c5800b06/22:03:51UTC，attempt1，两README空diff。root原证、global/o2独核实际线性/PD来源；root另读1196/1209/1210/1213原定义和完整分母。H逐字归档before-primitive-normal后压缩已付模型链，全部旧公式沿归档。无数学执行，继续全MW及原CM配对。
+- 本push规则：本地真实pull至 41aef1fed35d6734e06568943d5f78190334f2b6（2026-11-28T22:05:45Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

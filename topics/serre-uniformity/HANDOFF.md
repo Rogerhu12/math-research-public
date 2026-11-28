@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：bfe4adb8a2800ef0efa3bd41dc1e7e70c5800b06**（2026-11-28T22:03:51Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：41aef1fed35d6734e06568943d5f78190334f2b6**（2026-11-28T22:05:45Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 真实部分clone与各次pull/readme/旧提交恢复沿log及逐字归档。数学程序仅本公开仓库Actions；本地/V8只作文本、git、metadata。新workflow已按用户授权CLI发布，既有publisher路径边界未改。root管main/H/open/index/log；子研究只candidate。新派代理按根规则16用gpt-6.2-astra/ultra。每条结论即推，非快进立即pull --rebase再推至成功。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H逐字前态](handoff-archive-2026-11-28-before-actual-pure-image.md)、[最新open前态](open-archive-2026-11-28-before-actual-pure-image.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H逐字前态](handoff-archive-2026-11-28-before-primitive-normal.md)、[最新open前态](open-archive-2026-11-28-before-actual-pure-image.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：完整一般p与原实际算术来源
 
@@ -39,15 +39,14 @@ H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Rel
 R1215：正 $P_+$ 的实际饱和额外基为 $\Omega_A/\pi_0$，完整special $db/u$；负 $RP_-$ 已饱和。R1216完整first-PD矩阵为 $\left(\begin{smallmatrix}0&K&0\\K^{\mathsf t}&0&0\\0&0&0\end{smallmatrix}\right)$，$K(L,T)=2m\sum\tau_sL_sT_s/(r_sA'_s)$ 完美，核只有中心；原mixed BT非常值。R1217对actual pure商付全 $f^*\omega\subset\pi_0^{2m}\Lambda$，只是不等式。
 R1212保实际 $\alpha$、$\Pi^2=-p$、canonical $B_s$ 和 cup 的 $2$；一般 $p$-同源jumps不变错误，不可使用。
 
-**[R1218](results/R1218-original-one-p-cuspidal-model-and-special-BT-Frobenius.md)新已证：** 原全部Weil分支的Q定义有限对应、有限character系数清 $p$-单位分母，Serre tensor的真实image给指定actual纯 $\mathcal H$ 与 $fi=p,if=U_m$。两向Néron延伸不要求闭嵌入。special $AB=BA=p$ 只在generic子晶体；完整first-PD两包含给 $\ker\bar A=\operatorname{im}\bar B=\operatorname{Fil}_{\mathcal H}$，$BM_g=VM_{\mathcal H}$。故 $j=V^{-1}B$ 是整 $\sigma_W$-半线性同构，实际Hodge全部 $-a$。centre算术是 $pc=c$，非 $-c$。
+[R1218](results/R1218-original-one-p-cuspidal-model-and-special-BT-Frobenius.md)：全Weil分支Q对应、finite character和Serre-tensor实际image给同一fi=p、if=U；真实首PD迫BMg=VMH，j=V⁻¹B整半线性，指定Hodge全−a；centre pc=c。
+[R1219](results/R1219-original-actual-pure-cotangent-lattice-and-Lie-Smith.md)：同一D=π⁻²ᵐf*整同构到qΓ_all，实际new df余核为(R/π^(p−1))^(2n)⊕R/π^p，保中心一阶；i*只在已述限制读。
+[R1220](results/R1220-original-pure-BT-polarization-and-integral-Lie-Frobenius-form.md)：μ/p经实际两PD及Fil无挠消p提升为整主拟极化；actual Lie=RM+，Fil=graph(π²ᵐT)，B(x,y)=P(Πx,y)整完美对称，canonical Gram全保；Π只在完整crystal作用。
+[R1221](results/R1221-original-pure-Hodge-graph-and-saturated-CM-centre.md)：R/π^p比较给redD=A_a T，矩形块全2n个单位Smith；同一actual CM image的h反推负Hodge权并识别饱和kerT，原首中心恰kA，不跨同源搬jumps。
 
-**[R1219](results/R1219-original-actual-pure-cotangent-lattice-and-Lie-Smith.md)已证准确格：** 同一 $f,i$ 与全 $\Gamma_{\rm all}$ 给 $\mathcal D=\pi_0^{-2m}f^*:H_{-a}\simeq q\Gamma_{\rm all}$，因此 $f^*\omega_H=\pi_0^{2m}RP_{\rm all}$；用 $p v=f^*i^*x=p\mathcal D y$ 消无挠 $p$ 支付满射。真实 new $df$ 的余核为 $(R/\pi_0^{p-1})^{2n}\oplus R/\pi_0^p$；正方向多的一阶保留。反向 $i^*$ 只在所述pure饱和交上读指数，不冒充整个mixed像。
+**[R1222](results/R1222-original-pure-integral-alternating-form-and-primitive-normal.md)已证原本原法向：** actual Fil isotropy使 $Q=T\Pi$ 对 $\mathscr B$ 自伴，$D_\delta=\delta-\delta^{-1}$ 也是自伴且与 $Q$ 反交换。$\Omega_H(x,y)=\mathscr B(x,QD_\delta y)$ 的全部 $2n$ 非零Smith单位，根恰实际CM Lie饱和线。R1196全log深 $a-1$ 加精确weight $a$ 给全 $P_{\rm all}$ 的 $\pi_0^{-a}$ 整值；真实 $\mathcal D$ 将 $v_H=\pi_0^{-(a+2m)}e_{\rm new}\log_H f(E_mP)$ 放入实际 $W$-Lie格。R1210负返回unit使 $v_{H,+}$ 本原，故 $\lambda_H=\mathscr B(D_\delta Qv_H,\cdot)$ 本原。此处尚不以消单个v代wholeMW或CM jet单位。
 
-**[R1220](results/R1220-original-pure-BT-polarization-and-integral-Lie-Frobenius-form.md)已证实际主拟极化/Lie：** 同一 $\mu=i^\vee\lambda_Gi$ 的 $\lambda'=\mu/p$ 先在特殊纤维由 $P_H=p^{-1}\langle A\cdot,A\cdot\rangle_g$ 整完美，再由合法 $I=(\pi_0^{p-1})$ 的usual PD及Fil无挠消p提升为真实主拟极化。actual Fil为 $\operatorname{graph}(\pi_0^{2m}T:M_-\to M_+)$，canonical actual Lie为 $RM_+$。完整晶体 $\Pi=F\alpha^{-1}$ 给整完美对称型 $\mathscr B(x,y)=P_H(\Pi x,y)$、原Gram $3\gamma^2B_s^2\mathbf1_{t=s^p}/2$；$\Pi$本身不称Lie端同态。原log按准确 $\pi_0^{2m}$ 运输。
-
-**[R1221](results/R1221-original-pure-Hodge-graph-and-saturated-CM-centre.md)已证CM饱和核：** 合法 $R/\pi_0^p$ 多保一阶PD比较给 $\operatorname{red}(\mathcal D y)=\bar A_a\bar T y$；正/负矩形块的有理秩上界与约化秩使全部 $2n$ 非零Smith单位。实际CM image映射 $h$、零deck图及 $L\cap\operatorname{Fil}_H=0$ 强迫该模型Hodge为−a，不跨同源搬jumps。$T h^*=0$ 遂识别唯一饱和CM线；经真实 $\mathcal D$ 的首中心恰 $kA$。不宣任一CM拉回本原或任意提升等于整条CM线。
-
-继续原整交替型、完整log的本原法向及whole-MW；各条续证单独推送。已读R1036 §§5–7/R1063 §§1–4：只有原P非挠nonCM块有一次C与MW=F0β；P挠块不付rank，要用第一槽零。不能把全MW总rank当成已知半秩，也不能只杀单个P。
+继续把原本原法向与whole-MW及实际CM轮廓相配；候选逐条推送。已读R1036 §§5–7/R1063 §§1–4：只有原P非挠nonCM块有一次C与MW=F0β；P挠块不付rank，要用第一槽零。不能把全MW总rank当成已知半秩，也不能只杀单个P。
 
 ## 其它入口与禁止重做
 

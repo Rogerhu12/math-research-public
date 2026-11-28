@@ -124,7 +124,9 @@ R1216在合法 $R/\pi_0^2$ 给全部实际mixed first-PD图，反向恰转置、
 
 **[R1221](results/R1221-original-pure-Hodge-graph-and-saturated-CM-centre.md)已证CM饱和核：** 合法 $R/\pi_0^p$ 多保一阶PD比较给 $\operatorname{red}(\mathcal D y)=\bar A_a\bar T y$；正/负矩形块的有理秩上界与约化秩使全部 $2n$ 非零Smith单位。实际CM image映射 $h$、零deck图及 $L\cap\operatorname{Fil}_H=0$ 强迫该模型Hodge为−a，不跨同源搬jumps。$T h^*=0$ 遂识别唯一饱和CM线；经真实 $\mathcal D$ 的首中心恰 $kA$。不宣任一CM拉回本原或任意提升等于整条CM线。
 
-**准确续门：** 实际余切格等式已由R1219支付；实际主拟极化/实际Lie已由R1220支付；最高Hodge图的CM饱和核已由R1221支付；继续完整log的本原整法向；再将它与全部MW和原CM轮廓相配。R1036 §§5–7/R1063 §§1–4只对P非挠nonCM paired block给一次C、split-Hecke=F0、全部MW=F0β；P挠块不作rank断言，要用完整第一槽零。原指定C、CM整分裂与全部深盘依旧不能用一个aggregate单位替换。
+**[R1222](results/R1222-original-pure-integral-alternating-form-and-primitive-normal.md)已证原本原法向：** actual Fil isotropy使 $Q=T\Pi$ 对 $\mathscr B$ 自伴，$D_\delta=\delta-\delta^{-1}$ 也是自伴且与 $Q$ 反交换。$\Omega_H(x,y)=\mathscr B(x,QD_\delta y)$ 的全部 $2n$ 非零Smith单位，根恰实际CM Lie饱和线。R1196全log深 $a-1$ 加精确weight $a$ 给全 $P_{\rm all}$ 的 $\pi_0^{-a}$ 整值；真实 $\mathcal D$ 将 $v_H=\pi_0^{-(a+2m)}e_{\rm new}\log_H f(E_mP)$ 放入实际 $W$-Lie格。R1210负返回unit使 $v_{H,+}$ 本原，故 $\lambda_H=\mathscr B(D_\delta Qv_H,\cdot)$ 本原。此处尚不以消单个v代wholeMW或CM jet单位。
+
+**准确续门：** 实际余切、主拟极化/Lie、CM饱和核与原完整log本原法向已由R1218–1222支付。继续whole-MW同源消去和原CM轮廓的指定有限jet/whole盘排除。R1036 §§5–7/R1063 §§1–4只对P非挠nonCM paired block给一次C、split-Hecke=F0、全部MW=F0β；P挠块不作rank断言，要用完整第一槽零。原指定C、CM整分裂及全部深盘仍不能用一个aggregate单位替换。
 
 ## O5：原固定 Y 的有效断点
 

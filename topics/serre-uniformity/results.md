@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原实际纯 Lie 的整交替形式与完整 log 本原法向（已证明，R1222）**：[R1222](results/R1222-original-pure-integral-alternating-form-and-primitive-normal.md)actual Fil isotropy给$Q=T\Pi$自伴，$QD_\delta=-D_\delta Q$，$\mathscr B(\cdot,QD_\delta\cdot)$是整交替型，其根准确CM饱和线、全部非零Smith单位。原R1196全log深度/角色与R1219准确$\pi^{2m}$运输，R1210负返回unit给实际完整$v_H$和本原$\lambda_H=\mathscr B(D_\delta Qv_H,\cdot)$。wholeMW与CM jet仍另核。
+
 - **原实际纯 Hodge 图的单位秩与 CM 饱和线（已证明，R1221）**：[R1221](results/R1221-original-pure-Hodge-graph-and-saturated-CM-centre.md)同一$R/\pi_0^p$的两PD标记给$\operatorname{red}\mathcal D=\bar A_a\bar T$，两矩形块全$2n$非零Smith单位。真实CM商/tensor/image的$h$本身强迫新模型负Hodge权，零CM图识别$\ker T$为实际饱和CM线，原正首中心为$kA$。不依一般p同源jumps不变、不认未本原拉回为单位。
 
 - **原实际纯模型的主拟极化、Lie 格和 Frobenius 对称型（已证明，R1220）**：[R1220](results/R1220-original-pure-BT-polarization-and-integral-Lie-Frobenius-form.md)同一$\mu/p$经特殊两角色单位矩阵、合法高PD与Fil无挠真正提升为整主拟极化；actual Lie准确为$RM_+$。$\Pi=F\alpha^{-1}$只在完整晶体上用，给整完美对称型，$j$运输与原canonical Gram尺度完整。保真实Hecke/Rosati、自然deck自伴和log的$\pi_0^{2m}$；未代wholeMW/jet单位。
