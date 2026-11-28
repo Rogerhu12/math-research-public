@@ -445,3 +445,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1076 §§1–3：原厚循环的算术三杯与有限Prym挠点
 
 已证明：同一原交点含完整两轴刚化准确等于三Kummer杯积；真实循环盖的norm方程有与辅助素数无关的次数界。共同三阶作用将其转成Prym中真正m挠点的Frobenius平移，原new/old正交保证读数唯一，全部Artin和厚点仍在。尚未证明无穷不同p的这些实际平移非零。 [同编号全文](../results/R1076-original-shadow-prym-torsion-and-local-readers.md)。
+
+### R1073 §44：原普通Miller全迹与完整Fay首半窗
+
+已证明：逐实际剩余类保Miller两个Witt位、真实Gauss相位及三个完整驯谱，全部框常数在原标记逐项相消。两条全Fay式将同一N′准确化为原ζf、U₂的首半窗，并给独立全留数符号核验；正确Gauss号为负，所得等式没有新增一个坏必要零。固定τζ因子仍须保，主算术桥未付。 [同编号全文](../results/R1073-original-aligned-curvature-and-genus-two-readers.md)。

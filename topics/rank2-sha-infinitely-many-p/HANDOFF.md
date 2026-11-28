@@ -11,9 +11,11 @@
 ## 同步、规则与环境
 
 2026-11-28 21:56终端恢复；显式bash可用，旧工作目录和临时Git元数据未随新环境保留，已从远端重建两库blob:none/depth1/sparse克隆。公共检出本题及.github/workflows，私库仅README/QUEUE/本题README。全部已推成果已取回，没有本地数学执行。
-- 最新实际pull --rebase：公开23:19:45 UTC/main c688ad2631db70c839f5ffdf3bb406d2dd52382b；私库23:18:31/main 5c9bba8de6ee11c2654569e523d19d29505e3cea。
+- 最新实际pull --rebase：公开23:23:45 UTC/main 2d2ae64377182516628fe25e7c60bb93da1a76d2；私库23:23:56/main 3ef068f0fa3f17c01b0fe4357fdc05e7919a385b。
 - 四README blobs依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；每次真实diff均空。QUEUE本题仍上述认领。
 22:10实见/tmp恢复元数据又消失，工作文件仍在；立即保留修改并重建到工作区。当前两.git分别指/workspace/scratch/0b097461a16b/rank2-{public,private}-git-metadata-20261128-persistent，packs在各自其中，勿删。14:34–21:56备用发布及20:55–21:44 API额度中断均有原log，不冒充pull；终端恢复后回归命令行git。[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
+
+23:27执行环境再次unavailable，§44本地提交后多轮真实rebase的最终push未完成；本地同步log待恢复核回。2026-11-28 23:33:57 UTC通过现有GitHub连接器核公共main 1dc9619e4a4d6c62f0082f6a6556373804de5d1d、私main 4acd4ea3a9578317ef4631b2c6564cf1add3eb91，四README blobs仍如上；API检查不冒充pull。§44完整备份blob 0c0276e1d7b752f8713ca6298bdeec4c3e8ac0f1已回读审查，当前按远端恢复发布。环境恢复先保留未发布log/H，再实际pull --rebase；同节冲突以本次远端已审全文为准，合并真实同步log，不重复登记。研究与公开Actions继续。
 
 ## 原厚点生产：R1071
 
@@ -21,7 +23,7 @@
 v16 transcript预算、v17 X>32000000格软件预算已失败，不重跑。
 [v18](notes/2026-11-28-original-short-global-graph-production-v18.md)：source702f361f1cf4725a870a1740a34688e75b2bc469/run46147595142/job141050876340；22:53真实21000s超时/124失败，非OOM。完整4002600B/1d7917ec094ddee32877ec77b830f02374809da0ad60a69b912d1ece9677f4c3及35回执全核。原四paired图/9支持返回；endpoint0最后operator47返回，全短窗/G13及postideal/九pairs未回，不原样重跑。
 [v19](notes/2026-11-28-original-descended-pencil-scalar-production-v19.md)：source d61834ef33bbaf6b28b96c50999d71ad33e19c8c/run46154552030/job141008207171；20:15真实21000s外层超时/124失败，完整907423B日志/15回执已核。endpoint0 RR228/pencil秩840及四矩阵返回，完整rectangular压缩未回；不是OOM/数学失败，不重跑原版。
-[v20](notes/2026-11-28-original-degree-block-pencil-production-v20.md)：source4fb94c93fc2a060b5226d9f010ad540b59377b9a/run46188573090/job141113929342，20:51启动；22:54实际仍step4 in_progress。真612次数块整行变换+全原行独立反除，旧95源不变；同一真实进程先验G14再生产。22:54实际job日志仍返回BlobNotFound，未取得G14结果，不宣称PASS。恢复后先读实际job/log；失败修根因，不原样重跑。AJ非零也仍需跨p原Robert比较。
+[v20](notes/2026-11-28-original-degree-block-pencil-production-v20.md)：source4fb94c93fc2a060b5226d9f010ad540b59377b9a/run46188573090/job141113929342，20:51启动；23:31根实读仍step4 in_progress。真612次数块整行变换+全原行独立反除，旧95源不变；同一真实进程先验G14再生产。22:54实际job日志仍返回BlobNotFound，未取得G14结果，不宣称PASS。恢复后先读实际job/log；失败修根因，不原样重跑。AJ非零也仍需跨p原Robert比较。
 
 ## 固定原源与全域坏条件：R1067
 
@@ -36,7 +38,7 @@ v16 transcript预算、v17 X>32000000格软件预算已失败，不重跑。
 
 [§§1–16](results/R1073-original-fixed-quadratic-curve-pair-and-central-certificates.md)、[§§17–35](results/R1073-original-first-shell-traces-and-modular-unit-geometry.md)保E65/E8125双秩、完整390/5/双13及原参考。§§31–35固定v_T=barρ X(T)²λ_T，λ_T²=x_T；Q_T=(1/x_T,y_T/λ_T³)非挠，K独立和全部Galois重标已付。
 完整N_p=−Σ barρ(T)^pX(T)^(2p)y(T)S_{n−1}(x_T³)，p=6n±1。在全部惰性与固定正规M全裂普通素的集合中，N非零素upper-log密度≥1/[2d(d+1)]，d=[M:K]。惰性N=ΣρG²j_p，普通保barρX²j_p；有限角色/单项非零不代这个母量。
-[§§36–43](results/R1073-original-aligned-curvature-and-genus-two-readers.md)保完整属二系数、真Poincaré曲率、紧C秩五连接及全部division迹；真Landen/Fourier的固定c_R非零及所有补极均保。§41的ρ/λ固定非挠张量使c_R=0，原目标N′为裸τ的2(p^e−1)窗；§42的ελ⁵独立张量在ordinary须保(a−1)(A₁+X₃)。§43用T=C(x^h·)杀全纯并交替权一/三，给真γ权νγ与102-Miller张量，N′准确为[τ^(2p−2)]νγ/dτ，无外相位。主桥仍是原fullSha坏迫完整N、N′或N⁽⁵⁾零；这些等式本身不代全源算术比较。
+[§§36–44](results/R1073-original-aligned-curvature-and-genus-two-readers.md)保完整属二系数、真Poincaré曲率、紧C秩五连接及全部division迹；真Landen/Fourier的固定c_R非零及所有补极均保。§41的ρ/λ固定非挠张量使c_R=0，原目标N′为裸τ的2(p^e−1)窗；§42的ελ⁵独立张量在ordinary须保(a−1)(A₁+X₃)。§43用T=C(x^h·)杀全纯并交替权一/三，给真γ权νγ与102-Miller张量，N′准确为[τ^(2p−2)]νγ/dτ，无外相位。主桥仍是原fullSha坏迫完整N、N′或N⁽⁵⁾零；这些等式本身不代全源算术比较。§44已保真Miller/Fourier的负Gauss号及全Fay，N′准确回原ζf/U₂首半窗；全部Witt/框抵消但没有新增坏必要零，固定τζ不可丢。
 
 ## 其它门与当前分工
 

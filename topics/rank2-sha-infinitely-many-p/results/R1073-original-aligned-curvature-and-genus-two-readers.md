@@ -1877,3 +1877,148 @@ $$
 ### 43.3 原固定权三的真实驯Kummer张量
 
 (AZ4)的全部留数可以由实际驯单位张量实现。取 $m=102$ 杀所有原标记，选真Miller函数 $\varphi_T$ 满足 $\operatorname{div}\varphi_T=m([T]-[O])$。取 $\sum (w_{\gamma,T}/m)\varphi_T$ 的权三投影，在乘法函数群的加法张量中取 $d\log$，其留数与权给回(AZ4)。这里 $w_{\gamma,T}$ 一般是代数系数。即使所得微分在局部下降，也不可把这些分数幂逐个当作底域上的标量Coleman单位。已付通常全 $\Sha$ 坏条件针对原权 $1,p$ 的真实 $\Gamma$ 喷流。(AZ5)提出的必要比较是同一坏条件能否迫此权三驯张量的实际低窗为零，此处尚未推出这个跨权蕴含。
+
+## 44. 普通原Robert测度的真实Miller、Gauss与Fay比较
+
+**已证明的接口，未证明通常全Sha对无穷素数有限。** 取R1067§122同一普通全分裂 $p=6n+1$，$h_0=(p-1)/2=3n$。固定 $E_{17}$、$\theta^6=17$ 的同标签六次运输、原 $E_1:y^2=x^3+1$、$\varepsilon$、$\mathfrak f_0=34\sqrt{-3}$。原通常全Sha坏迫整源条件见R1067 §§105、112.7、122、125。以下是无条件的真实原源等式。记 $D=\omega^{-1}d$、$J=\partial_Z$、$H=D-xJ$，$G=D^{p-2}x$，$\alpha$ 分离、$\beta=\bar\alpha$ 为坐标Frobenius，$a=\alpha\bmod p\ne0,1$。置 $\widetilde T=(T,X_T)$，
+$$
+ U_j(P,Z)=\sum_T\varepsilon_T F_j((P,Z)-\widetilde T),\qquad
+ f=U_1=f_\varepsilon,\quad B=U_2(P,0),\quad B_3^0=U_3(P,0).
+$$
+这里 $B$ 是固定有理函数；Fay核的一般系数在下文写为 $\mathscr B_j$，以免和 $B$ 混同。$F_1=Z$、$F_2=Z^2-x$、$F_3=Z^3-3xZ-2y$。原中央值 $\sum\varepsilon_TX_T=0$，$f(O)=0$。沿R1073§41(AX12)，$\tau=1/\sqrt x\sim z$、$z=\int\omega$，原完整曲率母量在普通位准确为
+$$
+ \mathcal N'_p=[\tau^{2p-2}]f(P(\tau))\omega/d\tau .
+$$
+
+### 44.1. 在每个实际加性剩余类保住Gauss相位
+
+沿(CO6–7)，$A=\mathfrak f_0\alpha$、$\bar A=\bar{\mathfrak f}_0\beta$。在真实Igusa基中 $D_X=(1+t)\partial_t=h H$，记 $k=1/h$，从 $H^p=aH$ 得 $k^{p-1}\equiv a$。实际的 $R_r=rR_0\in E[\alpha]$、$u_{R_r}=r u_0$；$[r]$ 表示Teich提升。$P_j$ 为formal $1+t=\zeta_p^j$。取(CO6)的完美配对，记 $e_A(P_j,R_r)=\zeta_p^{\ell jr}$，$C=\sum_t\varepsilon_t e_A(T_1,-T_t)$，$c_*=\bar A/(Cp)\in W^\times$。令 $\mu=\sum_U\varepsilon_U\mu_U$，$\mu_U$ 为 $Z((U,X_U)+\operatorname{formal}(1+t))$ 的整Amice分布；其全变换为 $-f$，因为 $\varepsilon_{-U}=-\varepsilon_U$。对每个 $r$ 记 $r_0=-\ell r$、$\mu_r=\mu|_{r_0+p\mathbb Z_p}$。由(CO6)在 $r$ 上尚未求和的原特征零身份，
+$$
+ \sum_t\varepsilon_t F_j((R_r,X_{R_r})-\widetilde T_t)
+ =\frac{C j p}{\bar A^j h^{j-1}}\int x^{j-1}d\mu_r(x),
+ \qquad 1\le j\le4 .
+$$
+这是原primitive驯Gauss及 $\sum_i\zeta^{i(\ell r+x)}$ 正交。$r=0$ 的左端用原群恒等点的规范提升，仍先对驯标记求和使非primitive谱消失。尤其 $\mu_r(1)=c_* f(R_r)$，$\mu_0(1)=\int_{p\mathbb Z_p}x\,d\mu=0$，后两式分别由中央值及 $\sum\varepsilon_T F_2(-\widetilde T)=0$ 给出。
+
+令 $K=-[\ell]pk/(\bar A)$，$c$ 为(CL8)的真实水平竖单位。在单个 $r\ne0$，对 $F_2$ 施真竖移 $-c[r]/p$ 后上式给整的 $2Cp[r]/\bar A$ 倍的 $(K\int\langle x\rangle d\mu_r-c\mu_r(1))/p$。固定非零 $f$ 的零除子次数有界，故所有充分大 $p$ 有一个 $R_r\ne O$ 使 $f(R_r)\bmod p\ne0$。于是 $K\equiv c\equiv u_0$。只略去有限素数。此后只用此真实规范，不将可能非零的 $(K-c)/p$ 擅自设零。
+
+### 44.2. 真实Miller校正，两个Witt位精确相消
+
+对 $r\ne0$ 写 $R=R_r$、$U=\beta^{-1}R\in E[\alpha]$，取 $S=[-\mathfrak f_0]U$。由 $u_{\beta U}=a u_U$ 和固定CM同源 $d$ 的 $u_{dU}=\bar d u_U$，有 $u_S=-k r_0$。令 $J_{p,S}$ 为特征零Miller函数，除子 $p([S]-[O])$，物理 $O$ 主项为 $\tau^{-p}$，所以其整模型约化保此除子。规范的特征零公式为
+$$
+ J_{p,S}(P)=\Theta_{-S,0}(0,z(P))^p,\qquad
+ d\log J_{p,S}=p(m_S-X_S)\omega,\qquad m_S=(y+y_S)/(x-x_S).
+$$
+幂使其格乘子为一，zeta加法给导式。令 $A_0(\tau)=(1+t(\tau))^{[r_0]}$，$D_0=X_S+k[r_0]/p\in W$。则
+$$
+ d\log(\tau^pJ_{p,S}/A_0)=p\xi_S,\qquad
+ \xi_S=d\log\tau+(m_S-D_0)\omega .
+$$
+$\xi_S$ 在 $O$ 整。在 $<2p$ 次仅 $p$ 次Frobenius位能留在约化，故 $\tau^p J_{p,S}/A_0=1+\delta_S\tau^p+O(\tau^{2p})$ 模 $p$，$\delta_S=[\tau^{p-1}]\xi_S/d\tau$。可直接在特征零积分后指数化：到 $<2p$ 次，$p\int\xi_S$ 仅 $p$ 次系数可能为单位；其平方在 $2p$ 次以后。
+
+将(CL11)一次式用于 $Z((P,Z)-(S,e))-Z+e=m_S$，得 $(a-D^{p-1})m_S=m_{\beta S}(\operatorname{Fr}P)-G(S)=m_S^p-G(S)$。$d\log\tau=-\tfrac12d\log x$ 为Cartier固定而 $C\omega=a\omega$，$(d\log\tau+m_S\omega)(O)=0$，故
+$$
+             \delta_S=-G(S)-a\overline{D_0}.
+$$
+这同时保住 $e_S^p$ 及真实框的Fermat校正。
+
+置 $q(x)=(\langle x\rangle-1)/p$、$Q_r=\int q(x)d\mu_r$。$j=2$ 的未平移式以 $U_2(R,X_R)=2X_R f(R)+B(R)$ 展开，精确为
+$$
+ \alpha k[r_0] Q_r
+   =c_*\left\{\frac{\bar{\mathfrak f}_0}{2}B(R)
+       +\left(\bar{\mathfrak f}_0 X_R-
+                       \frac{\alpha k[r_0]}p\right)f(R)\right\}.
+$$
+在 $k^p r_0 Q_r-\delta_S\mu_r(1)$ 中，两个 $k[r_0]/p$ 先在特征零正好相消。剩下的 $\bar{\mathfrak f}_0 X_R+\alpha X_S$ 是整值；严格CM同源式给它等于 $K_{-\mathfrak f_0}(R)-K_\beta(S)$，因为 $\beta S=[-\mathfrak f_0]R$。由(CL11)的真实自然Frobenius，$K_\beta(S)\bmod p=G(S)$。因此
+$$
+ k^p r_0 Q_r-\delta_S\mu_r(1)=c_* W(R)\pmod p,\qquad
+ W=\frac{\bar{\mathfrak f}_0}{2}B+K_{-\mathfrak f_0} f .
+$$
+已经消去全部Witt与框常数，$W$ 是固定底有理函数。
+
+### 44.3. 全部移动Miller留数只用到固定三挠核
+
+$\mathcal N'_p$ 用 $\mu$ 写作 $-[\tau^{2p}]\tau^2\int(1+t)^x d\mu\,\omega/d\tau$。对于 $x\equiv r_0\ne0$，到所需阶 $(1+t)^x=A_0(1+k^p r_0 q(x)\tau^p+O(\tau^{2p}))$ 模 $p$，由 $t=k\tau+O(\tau^2)$ 得。用上节的 $A_0=\tau^pJ_{p,S}(1-\delta_S\tau^p+O(\tau^{2p}))$，全零位是 $\mu_r(1)\operatorname{Res}_O x^{h_0}J_{p,S}\omega$，它在全局无其它极故为零。$r=0$ 球的两矩均如前为零。于是
+$$
+ \mathcal N'_p=-c_*\sum_{U\in E[\alpha]^\times}W(U)^p
+                         \operatorname{Res}_O\tau J_{p,[-\mathfrak f_0]U}\omega .
+$$
+写 $d_i=\binom{-1/2}{i}$，$Q_p=-y\sum_{i=0}^{n-1}d_i x^{-3i-2}=G/x^{h_0+1}$，后式由R1073§35.3(AR7)的显式 $G$ 得。$Q_p=\tau+O(\tau^p)$，仅 $R_\pm=(0,\pm1)$ 有极，阶 $h_0-1<p$。因此可以 $Q_p$ 代 $\tau$，按全局留数只用 $R_\pm$。在两盘令 $z_0(x)=\frac12\int_0^x (1+t^3)^{-1/2}dt$。$Q_p\omega=-\tfrac12\sum_i d_i x^{-3i-2}dx$，且 $J_{p,S}(P)/J_{p,S}(R_\pm)=\exp(\mp u_S z_0(x))$ 至所需 $<p$ 次。于是
+$$
+ \operatorname{Res}_O\tau J_{p,S}\omega
+    =\frac12\sum_\pm J_{p,S}(R_\pm)
+       \sum_{i<n}d_i[x^{3i+1}]\exp(\mp u_S z_0(x)).
+$$
+还有准确的特征零Miller互易 $J_{p,[-\mathfrak f_0]U}(T)=H_T(U)^p$，其中 $H_T(U)=\Theta_{T,0}(0,\mathfrak f_0 U)$ 对 $T\in E[\bar{\mathfrak f}_0]$ 为固定椭圆函数。两个中心theta核的比的 $p$ 次相位是 $\exp((T\overline{pS}-pS\bar T)/S_\Lambda)=1$，因为 $pU\in\Lambda$ 而 $\bar{\mathfrak f}_0T=0$；同一配对也证明 $H_T$ 在 $U$ 上格周期。$W$ 奇而 $H_{R_\pm}(-U)=-H_{R_\mp}(U)$，故两项在 $U\mapsto-U$ 后重合，再令 $U\mapsto\beta U$ 以除去 $p$ 次幂。设 $R_*=R_+$，$\mathcal L(g)=\sum_{i<n}d_i[x^{3i+1}]g$，得到
+$$
+ \mathcal N'_p=-c_*\mathcal L\left(\sum_{U\ne O}
+       (W H_{R_*})(U)\exp((\bar{\mathfrak f}_0/a)u_U z_0(x))\right).
+$$
+
+### 44.4. 三个完整驯谱和真正的水平移动
+
+简写 $l=\mathfrak f_0$，$d=l\bar l$，$l=-\bar l$。在有限群 $E[l]$ 将 $\varepsilon$ 延为非primitive处零，$X_O=x_O=0$ 是物理Laurent有限部。令 $b=\varepsilon*X$、$b_2=\varepsilon*(X^2-x)$、$c_1=-\varepsilon*x$，星为加性卷积。在每个 $T_0\in E[l]$ 以实际 $z$ 水平平移。$f(T_0+z)=\varepsilon_{T_0}/z+b(T_0)+c_1(T_0)z+O(z^2)$，而 $U_2$ 在这个水平截面中心的值为 $b_2(T_0)$，因 $F_2$ 于共同标记的水平中心有限部为零。从 $K_{-l}=-\zeta(lz)+\bar l Z_{\rm hor}$ 及 $B=U_2-2Z_{\rm hor}f$，得 $W$ 的二极、一次极、常项依序是
+$$
+ -\varepsilon_{T_0}/l,\qquad -b(T_0)/l,\qquad
+                (\bar l/2)b_2(T_0)-c_1(T_0)/l .
+$$
+$H_{R_*}(T_0+z)=e_l(R_*,T_0)((lz)^{-1}+O(z^2))$，因为 $X_{R_*}=x_{R_*}=0$。故 $WH_{R_*}$ 的三、二、一次极分别为此三量再乘 $e_l(R_*,T_0)/l$。在 $O$ 三个质量都零；也可用 $f=O(\tau^6),\ B=O(\tau^5)$ 直接核 $WH_{R_*}$ 正则。没有其它极。
+
+对 $1\le j\le h_0-2$，(CK5)的质量 $u_U^j$ 对应函数 $a(-a)^j\mathscr B_{j+1}(\alpha P,K_\alpha(P))/(j+1)$ 加常数。这里取严格Kronecker $\mathscr B_m=m![w^{m-1}]\Theta_{T,0}(0,w)$：$m\le h_0-1<p-1$，其普通整性由R295§2的原sigma整性（或短窗积分）给出，且 $O$ 留数准确为 $mV^{m-1}$，所以(CK5)适用。$U$ 处留数 $u_U^j$；其归一常数在全部 $T_0$ 极的和中消失。全局留数定理把 $\sum_Uu_U^j(WH_{R_*})(U)$ 化成 $-a(-a)^j/(j+1)$ 倍这三个全驯主部与 $a^i H^i\mathscr B_{j+1}(T_0,X_{T_0})/i!$ 的配对，$i=2,1,0$。因为 $\alpha T_0=T_0$、$K_\alpha(T_0)\equiv X_{T_0}$，此式使用原点。$T_0=O$ 质量为零，故无需单项求奇值。
+
+沿(CO6)在固定 $l$ 再作真正Fourier，$\mathcal Fg(s)=\sum_Te_l(s,T)g(T)$，配对因 $l$ 纯虚而对称。对非零 $T_0$ 的完整谱，
+$$
+ H^i\mathscr B_{j+1}(T_0,X_{T_0})
+  =\frac{j+1}{i+1}\frac{l^i}{\bar l^{j+1}}
+          \sum_s e_l(s,T_0)H^jF_{i+1}(s,X_s).
+$$
+这是双Taylor系数交换，须先作完整有限和；$s=O$ 在此的质量给 $s+R_*=R_*$ 非primitive，故也消失。对 $X,x$ 本身取物理有限部则 $\mathcal FX=\bar l X$、$\mathcal Fx=-\bar l^2(X^2-x)/2$。后一式由双Taylor (i=0,j=1)及 $HZ=-x$，原点两侧均零；第一式同理。因 $\mathcal F^2g(s)=d g(-s)$，得 $\mathcal F(X^2-x)=-2l x/\bar l$。$e_A(U,T)=e_l(\beta U,T)$ 而 $\beta$ 固定 $E[l]$。须保相位方向：$C$ 定义取 $e_A(T_1,-T_t)$，本段 $\mathcal F$ 取 $e_l(s,+T_t)$，原 $\varepsilon(-1)=-1$，故 $\mathcal F\varepsilon=-C\varepsilon$。于是三种主部的Fourier谱分别为 $+C\varepsilon/l^2$、$+C\bar l\varepsilon X/l^2$、$+C\varepsilon(X^2+x)/2$，一律在 $s+R_*=T$ 读取。
+
+将 $u^j$ 的前系数 $(\bar l/a)^j/j!$ 连同留数插值及Taylor交换，全部 $j$ 只留下 $(-1)^j/j!$，共同尺度 $c_*Ca/\bar l=1$。剩余的三系数在 $s$ 依序是 $+a^2/6,-aX_{s+R_*}/2,+(X_{s+R_*}^2+x_{s+R_*})/2$。于是 $j$ 的全和是准确的水平移动 $s-\exp(H z_0(x))$。$j=0$ 不贡献任何 $[x^{3i+1}]$；所有需用 $j\le h_0-2<p$，没有非整阶乘。置 $P(x)=(x,+\sqrt{1+x^3})$，其实际水平抬升在 $R_*$ 的坐标为
+$$
+ Z_R(x)=-\tfrac12\int_0^x t(1+t^3)^{-1/2}dt .
+$$
+$s-\exp(H z_0)=\widetilde T-(P,Z_R)$。$F_1,F_3$ 奇、$F_2$ 偶，故最终
+$$
+ \mathcal N'_p=-\mathcal L\left(\sum_T\varepsilon_T
+  \left\{\tfrac{a^2}{6}F_3+\tfrac{aX_T}{2}F_2+
+                        \tfrac{X_T^2+x_T}{2}F_1\right\}
+                  ((P,Z_R)-\widetilde T)\right).
+$$
+
+### 44.5. 两条完整Fay恒等式真实合成原角色的三条heat函数
+
+对任一权 $w$ 写 $U_{j,w}=\sum_T w_T F_j((P,Z)-\widetilde T)$。整个 $E^\natural$ 上有
+$$
+ U_{2,\varepsilon X}=Z U_2-\tfrac23U_3,\qquad
+ U_{1,\varepsilon(X^2+x)}=(Z^2+x)U_1-ZU_2+\tfrac13 U_3 .
+$$
+逐个原标记 $T$ 的简单极留数分别是 $2\varepsilon_T X_T(Z-X_T)$、$\varepsilon_T(X_T^2+x_T)$。$O$ 图用 $V=Z+y/x$。$U_1=f=O(\tau^6)$；整条纤维 $U_2(O,V)=\sum\varepsilon_T[(V-X_T)^2-x_T]=0$，因为 $\sum\varepsilon=\sum\varepsilon X=\sum\varepsilon(X^2-x)=0$（中项是原中央值，其它由六次权）。所以 $ZU_2$ 与 $(Z^2+x)U_1$ 在 $O$ 图正则。两差均在整个非平凡 $\mathbb G_a$ 扩张上正则，竖次数小于 $p$。如(CG12)后的证明，若最高竖次数 $d'>0$，最高系数为常数 $c'$，次一系数的粘合差代表 $d' c'$ 倍的非零扩张类，矛盾。因此差确为标量，再由 $\mu_6$ 的非平凡权 $-2$ 消去。得到
+$$
+ \mathcal N'_p=-\mathcal L\left(\tfrac{(a-1)^2}6 U_3
+       +\tfrac{a-1}2 Z_R U_2+\tfrac{Z_R^2+x}2 U_1\right)(P,Z_R).
+$$
+原 $X_T^2+x_T$ 项在此是实现逐个T留数相等所需的真实补偿。
+
+### 44.6. 由 $\delta$ 盘回到原O盘的首个半窗
+
+由 $DG=ax$，$G(R_\pm)=0$，在全个所需 $<p$ 窗以 $Z_R=-G/a$ 代入上式，且通过 $U_2=2Zf+B,\ U_3=3Z^2f+3ZB+B_3^0$，得到底有理函数
+$$
+ S=(G^2+x)f/2-(a-1)GB/2+(a-1)^2 B_3^0/6 .
+$$
+$\mathcal N'_p=2\operatorname{Res}_{R_+}Q_p S\omega$。$S$ 偶而 $Q_p$ 奇，两个 $R_\pm$ 留数相等。在任一原标记，$S$ 留数是 $\varepsilon_T((aZ-(a-1)X_T)^2+x_T)/2=\varepsilon_Tx_T/2$，这里用真实 $G(T)=(1-a)X_T$。因 $x_T^{h_0}=1$，$Q_p(T)x_T=G(T)$；所有驯点留数和由中央值为零。故 $\mathcal N'_p=-\operatorname{Res}_O Q_p S\omega$。在 $O$ 有 $B=O(\tau^5),B_3^0=O(\tau^4)$：水平 $U_j(P(z),\zeta(z))$ 正则且 $\mu_6$ 权 $1-j$，再用Appell和 $f=O(\tau^6)$ 即得。因此项 $xG f,B_3^0 G$ 乘 $x^{-h_0-1}$ 后在 $O$ 无留数。
+
+令 $K_1=G-\tau^{-p}=-a/\tau+O(\tau^5)$，首项由 $d_n=\binom{-1/2}n\equiv a$。在 $Q_pS$ 展开 $G^3,G^2$，所有含 $K_1^2 f$ 或 $K_1 B$ 的后项均无留数。首项为 $\tfrac12\operatorname{Res}_O\tau^{1-2p} f\omega=\mathcal N'_p/2$，另一个是 $\tfrac12\operatorname{Res}_O\tau^{1-p}(3K_1 f-(a-1)B)\omega$。故
+$$
+ -3\mathcal N'_p=[\tau^{p-2}](3K_1 f-(a-1)B)\,\omega/d\tau .
+$$
+这里还有一个独立符号核验：$\tau^{1-p}=x^{h_0}$，$x^{h_0}Gf\omega$ 和 $x^{h_0}B\omega$ 的 $O$ 留数都零，因为在各 $T$ 的留数分别为 $\varepsilon_T(1-a)X_T$、$-2\varepsilon_TX_T$，而 $\sum\varepsilon_TX_T=0$。用 $K_1=G-\tau^{-p}$ 展开右边，准确返回 $-3\mathcal N'_p$。因此回原点后的这个恒等式并不增加一个独立的消失条件。
+
+在所需精度，$K_1=-a\zeta(z)$，因为两导数均为 $a x\omega$、首极相等、两者奇；此窗的 $\zeta$ 系数均整（$\tau^{-1}$ 项后只用至 $p-7$，由 $d\zeta=-x\omega$ 直接积分）。用 $z^{-p}$ 替 $\tau^{-p}$，只需 $<p-1$ 的整 $z/\tau$ 系数，被乘项至少六阶，故误差无留数。由 $U_2(P(z),\zeta(z))=2\zeta(z)f+B$，得到同一个原量的两个首窗表达
+$$
+ \mathcal N'_p=\tfrac13[z^{p-1}]\tau(z)
+       \bigl((a+2)\zeta(z) f(P(z))+
+                 (a-1)U_2(P(z),\zeta(z))\bigr)
+      =a[z^{p-1}]\tau(z)\zeta(z)f(P(z)).
+$$
+固定的 $\tau(z)\zeta(z)$ 仍不能换为一。后一式也可直接用上述 $\operatorname{Res}_O x^{h_0}G f\omega=0$ 得到。§117(CG13)、§122(CL7)说明 $U_2$ 是原 $\log M$ 的Serre–Tate热导数（取同一个 $\varepsilon$ 分量）。真实Miller、Fourier及Fay比较付清 $\delta$ 盘上三条原heat行的精确组合；尚未证明实际坏类强迫这个完整半窗为零。
