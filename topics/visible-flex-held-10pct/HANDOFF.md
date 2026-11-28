@@ -6,7 +6,7 @@
 
 ## 1. 已读规则与真实拉取
 
-- 最近实际pull后双README已读锚 `e321f6b7c95cb2fee992a65cdc41a9da9edb65b3`（2026-11-28 21:22 UTC）。
+- 最近实际pull后双README已读锚 `09638857603741a025f304e172c62cbc72de772e`（2026-11-28 21:25 UTC）。
 - 私库QUEUE认领e96d935de69d7e96381ba17732e6f92350654b2a；恢复后实际pull `f7d646ee2b7ac292ca735e99fe5b934e615d5dcf`（2026-11-28 21:07 UTC），相对436516b6ca双README空diff；QUEUE仍本会话/2026-11-28进行中。最迟22:07 UTC再pull。
 - 断线期间API读锚f5f210e6133aa75c8df7a5f55718dd5575841a9a/私库95069b41；仅API检查不冒pull，详原恢复记录。现终端Git恢复，API已报限额不再调用。
 - 每结论push前pull/rebase并核双README差异；有变只读差异立即照做，锚记本节。NFF立即循环rebase/push至成功，不force。根§12不另设审批/复核门，§15科学数组/网格仅scratch，§16新agent明确gpt-6.2-astra/ultra/forknone；PAT仅CLI，H<10KB、单MD<100KB、课题<200MB。
@@ -24,7 +24,7 @@
 
 ## 3. 最新实际工程终态与下一必要方向
 
-**当前唯一活BVP：TTY66643**，2026-11-28 21:22:06.732392 UTC真实spawn；同97ec1185×97/p32、λ.256M32/全部原门。仅独立b231回调event形参改名，原row.kind保留；command80a0e745…/55源实核。fresh RAM5227204608B/盘1661562880B过原1867210752B/879505408B门。out `held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128`，尚无新接受。
+**当前唯一活BVP：TTY66643**，[真实启动](notes/2026-11-28-design-r87-full-CSR-event-fix-actual-start.md)于2026-11-28 21:22:06.732392 UTC；同97ec1185×97/p32、λ.256M32/全部原门。[独立b231修复](notes/2026-11-28-design-r87-full-CSR-callback-metadata-fix-actual.md)仅改event形参、保row.kind；真实原row回放/compile/help均0，无重J；command80a0e745…/55源实核。fresh RAM5227204608B/盘1661562880B过原1867210752B/879505408B门。out `held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128`，尚无新接受。
 
 [88776真实终态](notes/2026-11-28-design-r87-complete-J-lifetime-callback-actual-terminal.md)：150.923758s/444320KiB，child/tool0但run.error重复kind/solver_success=false。237146376B完整偏导、1184interval全CSR装配及三SHA已实际完成；外层J/QR未返，异常路径已删CSR无reuse，97ec不变。不得将exit0当BVP接受。
 旧1310仅初域后−9、无store，无定因；[原终态](notes/2026-11-28-design-r87-complete-J-storage-pre-J-actual-terminal.md)与[断线恢复](notes/2026-11-28-design-r87-complete-J-storage-pre-J-terminal-recovered.md)保原字节，不据88776倒判旧OOM。
@@ -37,7 +37,7 @@
 ## 4. 真λ1后的完整执行链
 
 [同场执行顺序](notes/2026-11-28-tail-qr-final-field-certificate-execution-order.md)保全部准备源及SHA，无新λ1/own fixed阳性。
-- [full-J actual-DN四源](notes/2026-11-28-tail-full-jacobian-qr-actual-dn-source-preparation.md)现[恢复后真compile4/4](notes/2026-11-28-tail-full-jacobian-qr-executor-return.md)，保native4/chord3/8outer/fullH/mean；独立kind及真实source gate，非新λ1/耦合接受。尚须接新metadata修复及native完整写入预算；own provider已明确注册，见下。
+- [full-J actual-DN四源](notes/2026-11-28-tail-full-jacobian-qr-actual-dn-source-preparation.md)现[恢复后真compile4/4](notes/2026-11-28-tail-full-jacobian-qr-executor-return.md)，保native4/chord3/8outer/fullH/mean；独立kind及真实source gate，非新λ1/耦合接受。tail正明确接b231/lifetime和native完整写入预算；own provider已注册，见下。
 - [固定g资源](notes/2026-11-28-qr-fixed-complete-prefactor-resource-and-provider.md)保原全部冻结量；[full-J显式provider](notes/2026-11-28-full-jacobian-fixed-anchor-provider-preparation.md)新增第三schema/kind，模型22原函数AST同，其余7源仅传递pin更新；8compile/真实gate加载真0。新own1→own2，不套旧anchor连续provider，无实际own输入。
 - [own全几何](notes/2026-11-28-tail-own-fixed-qr-complete-geometry-entry.md)→原123/10舍入→同width全tables/metric/cut；[全活动矩](notes/2026-11-28-tail-own-fixed-qr-third-activity-entry.md)保全尾/mean/字面柱长。真pair由全尾和[R97全prefix/cut C²](notes/2026-11-28-analytic-complete-prefix-c2-entry.md)消费完整共同Fraction格/全模/mean；有限差非Cauchy。
 - [R98完整collector](notes/2026-11-28-tail-r98-complete-time-bound-collector.md)11组件、真Γ5/角四阶/全谱/图连接项俱全，49项及原114项已付，无实际三常数。[数值线性时间](notes/2026-11-28-actual-linear-time-refinement-preparation.md)原6jet/4-8-16-32层、finite-prefix mean初始化；理想界与有限GL/舍入分开，无实际时间运行。

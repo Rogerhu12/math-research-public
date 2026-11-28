@@ -95,3 +95,5 @@
 [R100备用窗口](results/R100-symmetric-beta-window-same-held-budget.md)的真积分核心命题已证；当前不切换r4/97ec。若实际收敛证据要求换核心，r6/r8须新来源/全部参数jets/有限GL误差和原BVP/DN/完整几何/同g精化，不能从更高渐近谱幂推有限M误差改善，也不能把β改变称作旧场加密。
 
 [88776完整装配实际终态](notes/2026-11-28-design-r87-complete-J-lifetime-callback-actual-terminal.md)已付真实全部偏导及CSR但未外层J/QR；退出0因portable捕获metadata TypeError，不是求解成功。原异常路径删了CSR，不能假称可复用；新66643仅修event形式参数、同97ec/所有门真实启动，继续等待实际方向及全部科学验收。
+
+[独立event形式参数修复已真实核](notes/2026-11-28-design-r87-full-CSR-callback-metadata-fix-actual.md)，原row.kind完整保留；[66643同原门实际执行](notes/2026-11-28-design-r87-full-CSR-event-fix-actual-start.md)已启动。full-J DN旧准备只选14c，必须明确选新b231→lifetime路径并核新增回执，不能因预算原文件3fa未变而假称已自动修好；tail正在接该新来源。

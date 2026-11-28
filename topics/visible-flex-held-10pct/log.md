@@ -141,3 +141,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 — 同97ec首次完整偏导/CSR装配与真实回调异常终态
 
 [88776独立终态](notes/2026-11-28-design-r87-complete-J-lifetime-callback-actual-terminal.md)于21:11:11.897372 UTC真join，150.923758s/444320KiB、remaining0；child/tool0而portable已捕获TypeError、solver_success=false。297原批/2369径向列/237146376B全partials及114977维/25984802全项/1184interval CSR实装完成，三原阵SHA已记；因event形参kind与完整row.kind重名，外层J未返回且原except已删CSR，未QR/方向/Newton/RMS/metric。97ec同SHA、三owned清理正常，无可复用CSR，不把工程错误判数学失败；仅metadata参数名修复后新66643已按原门真实spawn，启动历史另记。
+
+## 2026-11-28 — 完整CSR真实row的metadata修复及同原全门实际重启
+
+[独立b231修复](notes/2026-11-28-design-r87-full-CSR-callback-metadata-fix-actual.md)只将冻结3fa.main中event形式参数与其唯一读取kind→event_name，逆替换逐字还原；保原模块CURRENT_REGISTRY/全部row.kind和其他payload，原文件不改。真实88776完整row调用修复后的event/assembly_return逐字段同，compile/help均0，report9490d09d…，无RHS/J/QR或旧小核重跑。[TTY66643实际启动](notes/2026-11-28-design-r87-full-CSR-event-fix-actual-start.md)21:22:06.732392 UTC：55 source/input真核、command80a0e745…，fresh RAM5227204608B/盘1661562880B过原完整门，仍同97ec/λ.256M32及全部未知/批8/数学门；没有启动即接受的声明。

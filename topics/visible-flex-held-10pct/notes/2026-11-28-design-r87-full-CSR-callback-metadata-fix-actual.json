@@ -1,0 +1,41 @@
+{
+  "kind": "actual_same_structure_original_metadata_callback_check_only",
+  "utc": "2026-11-28T21:16:33.308484+00:00",
+  "adapter_source": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_event_driver.py",
+  "adapter_sha256": "b231215d60dacc791ea0be3b340569ca45ce7f903897c860efa1b5621e272c5a",
+  "actual_original_complete_CSR_receipt_source": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-lifetime-complete-J-recovery-20261128/complete-Jacobian-storage-execution.json",
+  "actual_original_complete_CSR_receipt_source_sha256": "e00e60ffcb8c81cad379618615405c55408aeabc33e5d048b850ed373bf143c3",
+  "actual_original_CSR_numerical_source_sha256": "ef3c5344c1ccaebd22e895d7d5ecc2b1303831974648ce0166e019ba90e56576",
+  "source_transformation": {
+    "adapter_sha256": "b231215d60dacc791ea0be3b340569ca45ce7f903897c860efa1b5621e272c5a",
+    "original_budget_file_sha256": "3fa5cdd8df4615d66c244cedeb3966094c928a1ae53239c14a13863f276490f5",
+    "original_main_sha256": "8240d3c945ebfcab740df6555d41572bd762659a86590f40b78cfd4c3952baf7",
+    "executed_main_sha256": "4d0bf36a4e9b45b76792bfa8547f3c6ff4da41a8e7671bdcfc0261aef8ced743",
+    "exact_changes": [
+      {
+        "before": "    def event(path,kind,**fields):",
+        "after": "    def event(path,event_name,**fields):"
+      },
+      {
+        "before": "            stream.write(json.dumps(dict(event=kind,elapsed_seconds=time.monotonic()-started,",
+        "after": "            stream.write(json.dumps(dict(event=event_name,elapsed_seconds=time.monotonic()-started,"
+      }
+    ],
+    "reversing_declared_changes_restores_exact_original_source": true,
+    "complete_original_producer_payload_including_kind_retained": true,
+    "original_CURRENT_REGISTRY_and_owner_namespace_retained": true,
+    "numerical_calls_or_arithmetic_or_acceptance_changed": false
+  },
+  "all_original_receipt_fields_including_kind_retained_exactly": true,
+  "actual_old_production_event_and_assembly_return_functions_used": true,
+  "actual_callback_event_name": "complete_CSR_assembly_return",
+  "actual_callback_output": "/workspace/scratch/7c4e33ee17de/held10-design-work/check-original-CSR-metadata-callback-20261128/actual-patched-original-callback.jsonl",
+  "actual_callback_output_sha256": "edabbb826919217a670d22f6cedbe69641f717e0d7a81da26738ec0c5646a963",
+  "compile_passed": true,
+  "actual_help_returncode": 0,
+  "help_log_sha256": "b3224c1cb0999b2cf2f96360fdaa5fe0572662d2dbd0451a86217233f08cda9e",
+  "new_RHS_partial_J_CSR_QR_or_BVP_executed": false,
+  "original_scientific_arrays_or_sources_modified": false,
+  "process_max_RSS_KiB": 62500,
+  "actual_check_report_sha256": "9490d09dcc3e1bec64694b56e15c4bc4b3a4e91f55b31bd5be2c8ff76d6d7289"
+}
