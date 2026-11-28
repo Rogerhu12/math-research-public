@@ -41,5 +41,5 @@ Actions47：[run 46171090151/1](https://github.com/Rogerhu12/math-research-publi
 <!--run43-curved-fermi-phase-->43 [实测](notes/run43-curved-fermi-phase-46158532048-1.json) 双README真pull 375fa1c805d1e05cd36c5b5dc5f9f7199cd235df
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull e71f3a934df6a0f8d48cbace0ad4a28dce487e6c
 <!--run50-short-tube-->50 [实测](notes/run50-short-tube-46176264056-1.json) 双README真pull 99585b08dd89ee88962d75cce8c4c0111ef5eecb
-<!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 4671057387099a79c71b6b4258b1e6bbe9e3d360
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull b62e7dc6decb52badcd2cfed73b7462d31b6c50e
+<!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 807925ab4e7358779bb8e0fc7deca1bf76de6241
