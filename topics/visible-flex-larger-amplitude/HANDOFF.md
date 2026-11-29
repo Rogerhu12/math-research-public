@@ -36,4 +36,4 @@ root于2026-11-29T10:08:20.309113+00:00在公共Actions临时partial sparse clon
 <!--run100-screened-physical-two-rim-tori-->100 [实测](notes/run100-screened-physical-two-rim-tori-46234388745-1.json) 双README真pull 75f3284761d6cf8795dba98aa4ea071c7b4484b7
 <!--run91-positive-packet-periodic-cauchy-->91 [实测](notes/run91-positive-packet-periodic-cauchy-46226665358-1.json) 双README真pull 2b9be0ea48106a09a72f3b085ee4a12b3500f098
 <!--run102-physical-cartesian-response-tori-->102 [实测](notes/run102-physical-cartesian-response-tori-46237795502-1.json) 双README真pull 0bbe287d4c09d47ac9bcca2fa3304b15e72cfd67
-<!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull e86d6c455e9e5ec807378429d4f960099c6876c2
+<!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull f4f0254666ec0ccff1906932a328baab292e5ad7
