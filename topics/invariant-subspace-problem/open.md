@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-critical-power-norms-2915-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-g0-C126-actual-2920-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -200,7 +200,7 @@ W旧闭支/≤616824、b0≤23088保；e207整Bv撤，仅14条件域C124unit。�
 
 旧firsthead e6d789直接使用错误Rbar。由此而来的H1关闭/首头单位/三生成/旧P6、C6、H42、C5与完整583等原题推论均撤回；旧矩阵本身的精确运算和失败仍保留，不改执行历史，不向新模型转移单位。等单值compact三列也是直接消费者，其后继原结论同样按来源暂挂。旧独立raw Gram链继续逐项分类，不能按日期一并判定。
 
-正确Phi旧闭支/β≤7821与失败边界保。373436仅三记录，纸证(I7,H,3s+1)=1；其泛H/余尾冻。0b9c58整g0唯一120.2015s/−14，49真实记录，前五QQ域ordinary8+φ返回，第六域及全部未返尾冻结，正式稿待刊。新[完整singleton N/P四个三次原值](results/R150-appendix-unit211-Phi-zero-beta-zero-complete-singleton-NP-Hmix-four-cubics-and-exact-ten-value-model.md)从五条完整真Gram迹给N/P各偶奇四原误差，总(ζ,t)≤3；qE首一短除F=QFqE+AF+BFt，再S_F=AF−b0p−(b1+b2ζ)q，完整十二源身份保−b0ζtH/dh，均只旧权逆。整H模型是原六值加四S_F共十值，理想双向、全部降头/重数保；直接t=−p的粗六次与三次差有C4/C3完整标签。没有新非零/互素/单位结果；不续旧Hmix、ab032d、odd八列或g0尾。
+正确Phi旧闭支/β≤7821保；373436整Hmix只s=−1/3纸证闭，未返尾冻。新[g0首跑真实C126与余71](results/R150-appendix-unit211-Phi-zero-beta-zero-geometric-head-C126-five-whole-fields-and-degree-71-remainder.md)：唯一120.2014996s/−14，49记录；前三新纯权gcd 11→1→0，完整ordinary8实际分母LCM177/common后C126。七QQ因子1^15,1^17,2²,3,16,16,55，前五整域ordinary8+φ全返，WH正幂2/4/1/0/0经G=dh−Hζ普通消H。余16+55重1给纯s71支持；第二16域已返Ph Q11，55域由Ph的s度≤19<55证明Q11头非零，g0原恢复给规范核心长≤781，不含另添ρ/U0。第二16域首次联合gcd及55全尾冻结，g未付unit。已刊完整NP偶奇四三次给整H十原值/完整十二源；继续新增完整N/P条件，不重放旧6种子或剩余域。
 
 ### R271：更多有限联合源已成，同W实际费用未成
 

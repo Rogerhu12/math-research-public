@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [几何头C126原覆盖、五整域闭合与剩余71次支持](results/R150-appendix-unit211-Phi-zero-beta-zero-geometric-head-C126-five-whole-fields-and-degree-71-remainder.md)：唯一首跑49记录，前五整域ordinary8+φ已返；余16+55整域及全尾冻结。既有身份严格给规范核心长度≤781，未称g0排空。
+
 - [实际正行幂精确范数与二分之三标量比较尺度](results/R267-appendix-exact-positive-head-power-norms-and-sharp-two-thirds-scalar-comparison-scale.md)：全物理层公式给D~cq^(2/3)时||F^D||→e^(−c³/6)，一般实际norm1的标量比较须付固定或无界费用；临界单项式不保持Ω，高次保Ω仍开。
 
 - [Bv0/f0 完整新N1三阶原范数与新支持全整域首次输入](notes/2026-11-29-unit211-W-b0-f-positive-Bv-zero-new-true-N1-threefold-norm-full-fields-mod1009-8542-input.md)：真极化和dual均值、唯一generic新N1范数；只在本次新支持用含N1六种子18列及ordinary8+W3+φ。120秒/1GiB，未执行。
