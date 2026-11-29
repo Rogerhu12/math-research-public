@@ -26,7 +26,8 @@ N_p=−Σ_T barρ(T)^p X(T)^(2p)y(T)S_{n−1}(x(T)³)，p=6n±1。
 
 ## 原306图与1156格的真实生产
 
-[R1071](results/R1071-original-descended-pencils-and-complete-thick-pullbacks.md) §§17–21保完整G3/W8和四标量Bézout图。[v17](notes/2026-11-28-original-adaptive-scalar-graph-production-v17.md)已于17:02 UTC因实际X超过32000000格的显式软件预算失败，306配对行已核但完整X/H与终门未返回，不重跑。v18 run46147595142/job141050876340于17:03开始；[v19](notes/2026-11-28-original-descended-pencil-scalar-production-v19.md)source d61834ef33bbaf6b28b96c50999d71ad33e19c8c/run46154552030/job141008207171于14:25开始。18:55 UTC根取得v18真前缀2101845B（SHA及全部核验见v18 note），原85pins/F/P与23 RESULT摘要全核，central T两图10条全行回执及∞列82/306已显示；四交点/九pairs/终门仍未返回。v19于20:15实际因21000s外层超时/124失败：完整907423B日志及15回执已核，第一原pencil RR维228/秩840和四矩阵已回，随后完整rectangular压缩无终回执，终门全无。正改此压缩，不重跑原v19；v18 20:25仍step4，前缀相同但不得猜终态。两版无v17该总格门，保95pins/原F/P/四端点/九pairs与全部原门，等待实际输出并继续理论。
+[R1071](results/R1071-original-descended-pencils-and-complete-thick-pullbacks.md) §§17–22保完整G3/W8、四标量Bézout图、612配对次数块及全部原行反除。[v17](notes/2026-11-28-original-adaptive-scalar-graph-production-v17.md)因明确总格预算失败，未回终门；[v18](notes/2026-11-28-original-short-global-graph-production-v18.md)和[v19](notes/2026-11-28-original-descended-pencil-scalar-production-v19.md)均已真实21000秒超时/124，非OOM。原日志哈希、真实前缀和全部返回回执见各记录；没有任一完整生产PASS，不原样重跑。
+[v20](notes/2026-11-28-original-degree-block-pencil-production-v20.md) source4fb94c93fc2a060b5226d9f010ad540b59377b9a/run46188573090/job141113929342保95pins、真612行、G14和全部原门；2026-11-29 01:08:40 UTC根实际API回收，steps1–3成功，step4仍in_progress，post pending。未回G14/终门，不从运行时长猜结论。继续实际生产与理论，失败按真实日志定位。
 
 ## 其它未闭门
 
@@ -199,3 +200,7 @@ N_p=−Σ_T barρ(T)^p X(T)^(2p)y(T)S_{n−1}(x(T)³)，p=6n±1。
 ### R1073 §45：原倒数相邻截断在固定复共轭素类不等
 
 同一原 p、同一 h 的两个实际相邻截断之差等于固定复共轭全和 S_c 的约化乘单位。原本原 2δ 支撑给六个单位向量严格主导完整绝对收敛尾，故 S_c≠0；Chebotarev 的一个无限惰性类上两截断不能同时为零。原坏 Sha 尚未迫两者为零或相等。 [同编号全文](results/R1073-original-reciprocal-truncations-and-delta-branches.md)。
+
+### R1076 §10：指定103负二单位的精确类群指数
+
+在真实有限 Teich 角色与原射线层上，eTNC、真实 Robert 范数及 5↔103 交换给指定原单位的整格恰为 Fitt(Cl_δ)·U_δ；其模 p Soulé 类及正位局部化非零当且仅当 h_δ=0。完整有限支撑、方向和根单位均核准；未给无穷 p 的 h_δ=0。 [同编号全文](results/R1076-original-shadow-prym-torsion-and-local-readers.md)。

@@ -344,3 +344,61 @@ $F_*v$ 是 $F_*(Ne)$ 的原 Kummer Frobenius 坐标。$\ker\pi^*$ 是此循环�
         =h_\delta+\mathbf1_{\{\text{联合像为正轴}\}},
 \]
 与已证奇数比较即得定理。它仍未指定原几何或原 Robert 数在非零轴上必定为生成元。
+
+## 10. 同一原 103–ν_j 第一层的精确单位指数
+
+沿用 §§7–9。令 \(L=H_{34}(E_0[p])\)、\(G=\operatorname{Gal}(L/K)\)、\(\delta=\bar\nu_j\)，\(\tilde\delta\) 为同一个有限 G 角色的 Teichmüller 提升。\(\mathcal O\) 为包含相应特征值的未分歧 p-adic 整数环。以下结论只涉及第一层及其由原系统得到的模 p Soulé 类，未将 \(\tilde\delta\) 冒充真 p-adic 无限角色 \(\nu_{j,p}\)。
+
+对 \(u_1=N_{K(34\delta_K p)/L}({}_{103}\theta(1)^{-1})\) 和普通全单位 \(U_L=\mathcal O\otimes\mathcal O_L^\times\)，有整格等式
+\[
+ \mathcal O e_{\tilde\delta}u_1
+ =\operatorname{Fitt}_{\mathcal O}^0
+ \big((\mathcal O\otimes\mathrm{Cl}(L))^{\tilde\delta}\big)
+       U_L^{\tilde\delta}.
+\]
+特别§8 构造的原始第一层 \(z_{j,1}\) 满足
+\[
+ \operatorname{loc}_{\mathfrak p_+}z_{j,1}\ne0
+ \quad\Longleftrightarrow\quad z_{j,1}\ne0
+ \quad\Longleftrightarrow\quad \mathrm{Cl}(L)[p]^\delta=0.
+\]
+
+### 10.1. 实际有限特征、ray modulus 与支持
+
+H 的 conductor 为34；\(E_0\) 的 Hecke conductor 为 \(2\delta_K\)，所以 L 的 conductor 除 \(34\delta_Kp\)。R806 已付原 \(\nu_j\) 在 \(2,\delta_K,17\) 的实际有限惯性及 conductor \(34\delta_K\)。对删除的固定小素外，模 p 约化在这些有限根单位上单射，未改其 conductor 指数。p 上两个惯性特征 \(\epsilon^{-1},\epsilon^2\) 均非平凡且 tame，故 \(\tilde\delta\) 作为有限 Hecke 角色的 conductor 恰是 \(34\delta_K p\)。它由 L 定义，故 L 的 conductor 就等于此数。设 \(S=\{\infty,2,\delta_K,17,\mathfrak p,\bar{\mathfrak p}\}\)，\(T=\{(5)\}\)，其中 (5) 是 K 中的单一惰性素理想，范数25。上述每个有限 \(v\in S\) 的分解群上 \(\tilde\delta\) 非平凡。选择 T 处的算术 Frobenius；\(\nu_j((5))=-5\)、\(\epsilon((5))=25\)，故 \(\tilde\delta(\mathrm{Fr}_{(5)})\not\equiv25\pmod p\)。
+
+因此 S 有限地方的自由除子模群不含 \(\tilde\delta\)；T 位的剩余乘法群的 p-部分也没有该分量，因为其分解群 Frobenius 在剩余 p-根单位上的作用是25。取 δ 分量后，\((S,T)\)-单位就是普通单位，\((S,T)\)-类群的 p-部分就是普通类群的该分量。T 模条件杀全部 p 次单位根：一个 prime-to-p 剩余特征处对1的约化在 p 幂根单位上无非平凡核。无穷位在 L 完全分解，\(X_{L,S}^{\tilde\delta}\) 有由一个选定上方位投影给出的整基；\(\delta\ne1\) 消去次数商。因 \(|G|\) 是 p 单位，选用投影基或标准正则表示基只差单位。
+
+### 10.2. eTNC 的一维整行列式
+
+D. Bullach、M. Hofer, *The equivariant Tamagawa number conjecture for abelian extensions of imaginary quadratic fields*, [原刊全文](https://ems.press/content/serial-article-files/28566?nt=1)，Theorem B(a) / 5.8(a) 对虚二次体及任意有限阿贝尔 L/K、任意在 K 分裂的 p 证明 \(h^0(\mathrm{Spec}\,L)\) 的 \(\mathbb Z_p[G]\)-eTNC。该定理在本处没有对类数或 p 不整除 L 中根单位个数的附加条件。按其 §3.2、(3.2) 的 finite-level 修正 Weil–étale 复形，有 \(H^0=U_{L,S,T}\) 及 \(0\to A_{L,S,T}\to H^1\to X_{L,S}\to0\)；(3.7) 给等秩自由二项呈示。取上述 \(\tilde\delta\) 的整幂等分量。
+
+eTNC 的整 zeta 元生成该复形的整行列式；在唯一无穷位的有理基上用 Dirichlet regulator 识别其像，就是原刊 §2 的秩一 Rubin–Stark 元 \(\epsilon^\infty_{L/K,S,T}\) 的该分量。这两者用同一去 S 和 T 平滑的复 L-leading term 定义。为核方向，可将该自由二项复形写成各 \([\mathcal O\xrightarrow{d_i}\mathcal O]\)（\(d_i\ne0\)）和秩一零块的直和；平凡化在每个非零块把源基的行列式乘 \(d_i\)，不是 \(d_i^{-1}\)。于是
+\[
+ \mathcal O e_{\tilde\delta}\epsilon^\infty_{L/K,S,T}
+  =\Big(\prod_i d_i\Big) U_L^{\tilde\delta},\qquad
+ H^1_{\rm tors}=\bigoplus_i\mathcal O/(d_i)
+       =(\mathcal O\otimes\mathrm{Cl}(L))^{\tilde\delta}.
+\]
+最后一项是整格理想等式，不依赖选定每个基的单位。
+
+### 10.3. 精确识别为原 Robert 103，而非整个椭圆单位群
+
+Bullach–Hofer Example 2.3(c) 用 Robert 规范函数 \(\psi(1;\mathfrak m,\mathfrak a^{-1}\mathfrak m)\) 的域范数，乘以 \(\delta_T/\delta_{\{\mathfrak a\}}\)。同一算术 Frobenius 下，
+\[
+ \delta_{\{\mathfrak a\}}=1-N\mathfrak a\,\mathrm{Fr}_{\mathfrak a}^{-1}
+ =-\mathrm{Fr}_{\mathfrak a}^{-1}(N\mathfrak a-\mathrm{Fr}_{\mathfrak a}).
+\]
+前因子在整群环可逆。这里取 \(T=\{\mathfrak a\}=\{(5)\}\)，两者的比恰为一。另取 \(\mathfrak f_0=(17)\)，\(\mathcal O_K^\times\) 在其剩余群中单射。
+
+比较两个规范函数时固定同一复嵌入及标准标记 \(1\pmod{\mathfrak m}\)。Johnson-Leung–Kings §3.2、Def. 3.2、Prop. 3.3 的证明指出，Kato 的 \({}_{\mathfrak a}\theta\) 是 de Shalit II.2 的 \(\Theta(z;L,\mathfrak a)\) 的十二次根，其定义的 Kummer 元取逆。Bley–Hofer §2.1 指出，Example 2.3(c) 所取的 Robert \(\psi\) 是同一 \(\Theta\) 的十二次根。两函数之比至多是常数 \(\mu_{12}\)。其域范数仍在 \(\mu_{12}\)，对任意 \(p>3,n\ge1\) 均映零于 \(p^n\)-Kummer 群。因而 \(\psi\) 与原 \(\theta^{-1}\) 的差在加法 Kummer 记号中至多是一个固定负号。若以 de Shalit 的十二次方为原始单位，则常数是固定的 \(-1/12\)。[Johnson-Leung–Kings §3.2，作者稿 pp. 13–15](https://arxiv.org/pdf/0804.2828)；[Bley–Hofer §2.1](https://www.math.lmu.de/~bley/ImagSolRank2.pdf)。
+
+设 \(\mathfrak m=34\delta_Kp\)。因为 \((17)\mid\mathfrak m\)，射线核 \(\operatorname{Gal}(K(17\mathfrak m)/K(\mathfrak m))\) 以 \(1+u,\ u\in\mathfrak m/17\mathfrak m\) 无重枚举。每个代表在 \(17\mathfrak m\) 的全部素因子处都是单位。两层同余于1的根单位都只有1。CM 互反在 \(\mathbb C/(17\mathfrak m)\) 给全部标记 \(1+u\)，逆 Artin 约定只是置换这个集合。乘积恰遍历 \(\mathbb C/(17\mathfrak m)\to\mathbb C/\mathfrak m\) 在1上方的整条纤维。该同源经源的同位伸缩识别为原 \([17]\)，其 Kato 范数恰为下层规范函数。也可直接使用 Johnson-Leung–Kings Prop. 3.3(2) 的 \(\mathfrak q\mid\mathfrak m\) 分支。于是 \(\operatorname{Norm}_{K(17\mathfrak m)/K(\mathfrak m)}\psi_{17\mathfrak m,\mathfrak a}\) 与 \(\psi_{\mathfrak m,\mathfrak a}\) 在全部 \(p^n\)-Kummer 中相等。该范数给一次下层值，其后到 \(L\) 只是范数传递性。
+
+因为 (103) 在 K 分裂，**不**把 (103) 说成 Example 2.3(c) 要的一个素理想。用两个真实规范函数的交换式回到它。对 \(a=103,b=5\)，\((b^2-[b]^*)\operatorname{div}({}_a\theta)=(a^2-[a]^*)\operatorname{div}({}_b\theta)\)；这来自 \([b]^*[O]=\sum_{P\in E[b]}[P]\) 和 \(a,b\) 互素。相应比为常数；对整数 2、3 的互素 norm 分布给常数 \(C^{2^2-1}=C^{3^2-1}=1\)，故 C=1。应用于原 primitive 标记及其所有共轭并取到 L 的 norm，得实际交换
+\[
+ (25-\sigma_{(5)})u_{103}=(103^2-\sigma_{(103)})u_{5}
+\]
+（单位群用加法记，\(u_a\) 各取规范逆）。CM reciprocity 把乘标记5、103读成相同方向的算术 Frobenius。对使用的整 Teichmüller 分量，两个算子的约化分别为 \(25-(-5)=30\) 与 \(103^2-103\)，均为 p 单位。故 \(e_{\tilde\delta}u_{103}\) 与指定 rank-one Rubin–Stark 元严格生成同一 \(\mathcal O\)-格。这也说明此处没有从所有 elliptic units 的总指数推断某个未证生成元。
+
+整格为 rank1，故模 p 的 \(e_\delta u_1\) 非零当且仅当上面的 Fitting 理想为单位，即 \(h_\delta=0\)。若 \(h_\delta=0\)，§§7、9 的 joint localization 没有核且所选轴为正轴；若 \(h_\delta>0\)，原单位在全域便是 p 倍。结合 §8 的真标量 \(|G|/b\) 给所陈两个等价。此式专属原 103–负二第一层，不把有限特征的复/局部对数当真 \((2,-1)\) 的跨 p 非零值。

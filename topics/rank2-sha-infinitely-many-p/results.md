@@ -776,3 +776,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1073 §45：原倒数相邻截断在固定复共轭素类不等
 
 同一原 p、同一 h 的两个实际相邻截断之差等于固定复共轭全和 S_c 的约化乘单位。原本原 2δ 支撑给六个单位向量严格主导完整绝对收敛尾，故 S_c≠0；Chebotarev 的一个无限惰性类上两截断不能同时为零。原坏 Sha 尚未迫两者为零或相等。 [同编号全文](results/R1073-original-reciprocal-truncations-and-delta-branches.md)。
+
+### R1076 §10：指定103负二单位的精确类群指数
+
+在真实有限 Teich 角色与原射线层上，eTNC、真实 Robert 范数及 5↔103 交换给指定原单位的整格恰为 Fitt(Cl_δ)·U_δ；其模 p Soulé 类及正位局部化非零当且仅当 h_δ=0。完整有限支撑、方向和根单位均核准；未给无穷 p 的 h_δ=0。 [同编号全文](results/R1076-original-shadow-prym-torsion-and-local-readers.md)。

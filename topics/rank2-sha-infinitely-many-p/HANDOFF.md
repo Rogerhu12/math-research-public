@@ -12,7 +12,7 @@
 
 ## 实际同步和工作区
 
-- 最新实际pull --rebase：公开01:02:43 UTC/main 3d6d797c402a779f893f1f7f5388e01985f0d9fa（2026-11-29），私库01:00:57 UTC/main 13946d4c02f820e522569782c48138cf80a40197（2026-11-29）。
+- 最新实际pull --rebase：公开01:11:56 UTC/main 9dbab7705fc63ef73dbef9a1b473dec138e6e1b1（2026-11-29），私库01:07:17 UTC/main 547b77e27d4a0f6aefc33e5517104dc553c954cd（2026-11-29）。
 - 四README blobs依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；真实diff均空，QUEUE认领保持。
 两库blob:none/depth1/sparse；public检出本题和.github/workflows，private检出README/QUEUE/本题README。两.git指工作区rank2-{public,private}-git-metadata-20261128-persistent；packs勿删。磁盘中断/恢复/API备用与真实pull区别见[记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)及log；API不是pull。只清过本会话恢复检出的逐SHA相同副本，独有文件及所有git元数据保留。index.version4只压索引；写文件先临时写全再原子替换。
 
@@ -37,10 +37,10 @@ strict余秩s−1，s=2+t、fullSha无限的t为正偶数；fullSha有限⇔stri
 
 ## 原Prym与负二分支：R1076
 
-[§§1–9](results/R1076-original-shadow-prym-torsion-and-local-readers.md)：原两轴三杯=同一原shadow；循环Prym的m挠Frob平移保原Artin/厚点，new/old正交使读者唯一。临界AS尾严格S^p−S=U^e，全正属饱和迫紧型，但P_special→尾乘积次数p^(g−1)须保。
+[§§1–10](results/R1076-original-shadow-prym-torsion-and-local-readers.md)：原两轴三杯=同一原shadow；循环Prym的m挠Frob平移保原Artin/厚点，new/old正交使读者唯一。临界AS尾严格S^p−S=U^e，全正属饱和迫紧型，但P_special→尾乘积次数p^(g−1)须保。
 §5同一好p：原AJ_p非零⇔正密度惰性r的同一原非零p初级shadow，保v_p(r+1)=a、cZ和两CM线。§6原B/F的诱导极化与真Miller值给原ν虚拟单位，正负轴分别由U₂/U_(p−2)固定数目rec读取；临界尾χ与AJχ²/χ⁻¹无共同野商。§7镜像δ^c=ε/δ给联合核维hδ、像维1；全Hilbert互反迫其恰为一条坐标轴。§8在真正全射线F_n及原L_n间取Norm，构造同一103–ν_j Soulé类；其首层严格为|G|/(103²−103)倍原eδu₁的Kummer像，外系数共轭方向已核。原数是否落核、几何/Robert非零比例和跨p非零尚未付。
 §9已核整残余Selmer奇偶：正轴⇔hδ为偶；未给跨p奇偶分布或原数非零。
-后续原103 Soulé/类群指数/整BK对数、真正全层Fourier及无周期高阶行列式已在root逐条复核，继续按同编号发布；有限层非零和高精度必要条件本身不证明原Qp极限非零。
+§10用eTNC与真正Robert范数/5↔103交换付整格=Fitt(Clδ)·Uδ，故原模p类及正位非零⇔hδ=0；不是无限角色的跨p非零。后续整BK、全层Fourier和高阶行列式继续同编号发布。
 
 ## 固定有限族及其它已关闭门
 
@@ -50,7 +50,7 @@ R1070、R1072原全部Gauss/Euler/周期及toric cutoff见索引。R1052/full54/
 ## 真实公开Actions
 
 R1071 [v18](notes/2026-11-28-original-short-global-graph-production-v18.md)和[v19](notes/2026-11-28-original-descended-pencil-scalar-production-v19.md)均实际21000秒超时/124，非OOM；原日志hash/回执已核，完整终门未回，不原样重跑。
-[v20](notes/2026-11-28-original-degree-block-pencil-production-v20.md)：source4fb94c93fc2a060b5226d9f010ad540b59377b9a/run46188573090/job141113929342，2026-11-28 20:51开始；11-29 00:23根实读仍step4，未取得G14/终门，不称PASS。保真612次数块、旧95源及全部原行独立反除；失败查根因。
+[v20](notes/2026-11-28-original-degree-block-pencil-production-v20.md)：source4fb94c93fc2a060b5226d9f010ad540b59377b9a/run46188573090/job141113929342，2026-11-28 20:51开始；11-29 01:08:40根实读仍step4，未取得G14/终门，不称PASS。保真612次数块、旧95源及全部原行独立反除；失败查根因。
 [原横向Hilbert八项独立核验](notes/2026-11-29-original-transverse-hilbert-coefficient-check.md)：源5879B/hash14c034e61dbf6866b8f18471f1cf3e960a038e941c2bc6dea0fb902969a5001c。前两次分别入口127/用户126，数学未执行；第三次source0d53d9e1456a87eb76cb9e028b5291883ab5de89/run46206747647/job141171077530于00:31:40真实成功。p11/17/23的四双线性行与两嵌入全过；592B规范回执SHA25616493d9e0aea495013f2f6c4b2afafc2f6834ae25bd93593d22ad3b3b12e582d，原log16082B/hash92505928a2afe2d9e5ae0b03098895b7ab34015b0b9232cccbf287b16406ae28。仅形式恒等式，不证原M/跨p非零。
 
 当前arithmetic_ultra攻原六局部行与δ双盘全曲率；geometry_recovery攻真倒数Frob误差和完整混合中央矩；central_recovery攻原负二全层Fourier/无周期Casoratian。全为astra/ultra，root独占仓库。持续研究至README全部标准真正满足。

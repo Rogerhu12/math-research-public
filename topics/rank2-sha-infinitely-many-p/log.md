@@ -575,3 +575,19 @@ R1067§137非FF后立即实际pull --rebase：公共已读9ac3e112d561dacc5d5003
 R1073§45非FF后立即实际pull --rebase：公共已读2ff9113cc3ad5d57064019eab0ec7f06caa85253（2026-11-29 01:02:32 UTC），根/本题README diff为空；更新本次未发布提交并重推。
 
 R1073§45非FF后立即实际pull --rebase：公共已读3d6d797c402a779f893f1f7f5388e01985f0d9fa（2026-11-29 01:02:43 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 01:09:10 UTC：R1076 §10：指定103负二单位的精确类群指数
+
+核完 Bullach–Hofer 原主定理、秩一 determinant 的整方向与 Example 2.3(c)，再以两套相同Θ十二次根、含17的真范数和完整辅助算子认定原103生成元。未由整个椭圆单位群指数猜单个单位。同步时首次index-pack因空间暂满失败，未计成功；空间恢复后已重新实际pull两库并核README。01:08:40根直接API核v20仍step4，当前open改为真实v18/v19终态及v20状态。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R1076§10非FF后立即实际pull --rebase：公共已读ad3f590030bff3abb47056961d5b2bea14bff451（2026-11-29 01:10:52 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1076§10非FF后立即实际pull --rebase：公共已读8e8c15d2fd2af6b4f284f265c7bf7f4f81b5609f（2026-11-29 01:11:04 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1076§10非FF后立即实际pull --rebase：公共已读262995818b13f6d9a40906232eac1f738f1baab7（2026-11-29 01:11:16 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1076§10非FF后立即实际pull --rebase：公共已读659f139bfcc17a45f1bf683bd3ba41dcde0313c6（2026-11-29 01:11:28 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1076§10非FF后立即实际pull --rebase：公共已读f72186fdfb67e79018dc44d45fb1ea5feca40d35（2026-11-29 01:11:42 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1076§10非FF后立即实际pull --rebase：公共已读9dbab7705fc63ef73dbef9a1b473dec138e6e1b1（2026-11-29 01:11:56 UTC），根/本题README diff为空；更新本次未发布提交并重推。
