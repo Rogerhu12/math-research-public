@@ -61,3 +61,5 @@ R765原完整12接受/15增广J全谱及11568保存、1旧失败的全部费用�
 R794已审并发表[同一真实材料全部高模的多项式帽线角隙](results/R794-polynomial-angle-gaps-on-a-single-real-oscillatory-cap-section.md)：保两低核与真实双帽，所有高频同时选一次W。此处只是切口角，尚未把它当全域Green范数或非零有限角解。
 
 R795已审发表[同一W的全域物理加权逆](results/R795-a-global-weighted-physical-inverse-on-a-single-true-double-kernel-material.md)：真实全L²谱的同时选材、d¹²权及d⁹/d⁸/d⁵完整帽迹重建给高模多项式界，二次源仍在可解权内。它超过R794的切口角隙，但只对这一固定水平基件成立；非轴轨迹统一逆及有限角根仍开。
+
+R792自然完整run46205694782已结束且首次读全日志：16296单位/30接受/14178列/30全谱，1153.744403832002科学秒。两真深帽通过，但85/319/859层末η约.234/.125/.106、末κ61.80，全部未合格。原件1.809GB/完整SHA及每层原观测见[自然结果](notes/2026-11-29-r792-original-three-shape-levels-and-true-deep-caps.md)。next=null；R799继承859实参数、真实母场与全部费用，不重原排程。
