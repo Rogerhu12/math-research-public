@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **已证明／唯一2+2反向块内边T0整个原图闭合；全局T单位** — [2026-11-29-unique-two-pair-opposite-internal-edges-entire-Tzero-first-success-8542.md](notes/2026-11-29-unique-two-pair-opposite-internal-edges-entire-Tzero-first-success-8542.md)：唯一run46316964568/job141515951629，0.414575884秒/0/RSS37528；全64普通商、真四mean/P/N及8原分子先成，固定八序gcd2与实际den原返，字面W54²由2次真实短除完整普通DAG返回，保全部根/厚度。巨大展开乘子未算；与旧K/退化及U0证书合并付全局T/U，不迁h/k/r单位，继续一般J图。
+
 - **已证明／Z=2、−6 五坐标cusp与活动简单零根不相容；亏格二cusp整型排除** — [R150-appendix-unit211-Z-two-minus-six-five-coordinate-cusp-active-simple-zero-and-entire-genus-two-exclusion.md](results/R150-appendix-unit211-Z-two-minus-six-five-coordinate-cusp-active-simple-zero-and-entire-genus-two-exclusion.md)：真θ普通unit与两个配对给固定W3；实际五次polar二次余商的A²判别式经3阶及QQ2两阶伴随返回原1，保全部根、重数和∞，不置一般迹为零。完整P/N局部长度及已刊整A分歧/外部T排除覆盖整个pa(C4)=2 cusp型。U≠0节点+活动T尚开；0数学执行。
 
 - **执行前登记／唯一2+2反向T0整曲线全部八原一元FIRST** — [2026-11-29-unit-four-unique-two-pair-opposite-internal-edges-eight-original-one-variable-first-8542-input.md](notes/2026-11-29-unit-four-unique-two-pair-opposite-internal-edges-eight-original-one-variable-first-8542-input.md)：source46600f98/18868B/SHAa40da635，input4250dce5/11091B/SHA5c0770dc；全64普通乘法商、完整四mean/四P/N以及八式实际分母先成；固定QQ[r]全八序标签返1或字面W^deg(g)普通DAG，保完整d/h/k代数和全部r厚度。仅静态AST，无数学预运行，唯一120s/1GiB/135。
