@@ -4,7 +4,7 @@
 
 ## 必须遵守
 
-公开最近成功的终端 pull／双 README 检查为 **2026-11-29 00:33:23 UTC / 46e5f9072c74c80e5fce243f16098486f3cb2a53**。私库最近实际终端 pull 为 **2026-11-29 00:33:23 UTC / 2b7cbfa953b48140d9cfb186784f7bebfbcd501f**；QUEUE 唯一本课题行仍为本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-11-29 00:37:39 UTC / 9f9ad2a21378e5a4f5710c6a3620a0fddbf8cef2**。私库最近实际终端 pull 为 **2026-11-29 00:37:41 UTC / ca725a9f1484c8dfe047c686b7317240101a8d7f**；QUEUE 唯一本课题行仍为本会话进行中。
 
 根blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题blobd0432faff569c8e9af7ed4809847e12880976c11、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a均未变，根16已读。≥每小时实际pull；每次比两README，有变只读差异立刻照新规。每结论即推；NFF立即真pull/rebase循环重推。根侧executor23:25后不可用，00:17再查仍不可用；公开Actions reviewed-topic publisher实际clone/pull/rebase/push，收据见各computations。API读取不冒充pull。每轮publisher写回上述最新两次实际pull号。
 
