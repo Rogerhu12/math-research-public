@@ -143,3 +143,5 @@
 - [R150-POSNEIGHBOUR：真实无限频背景的完整正侧一致逆](results/R150-nonlinear-uniform-full-positive-inverse-and-both-root-charts-on-a-true-neighbourhood.md) — 保mean/q′的真实congruence给全正σ>1.6e−5，三个root chart及准入height全逆；严格角范数球和非线性实际入球分开。
 
 - [R150-POSREGULARITY：真变型圆至cut的全正次椭圆与tame正则](results/R150-nonlinear-subelliptic-full-positive-inverse-and-tame-angular-recovery-through-the-cut.md) — 真实传输补未加权v H1/6及u H1/2，弱源/mean/端条件完整；全阶内部tame与巨大常数诚实保留，非零残差解未授。
+
+- [R150-FLATPOLECLOSED：平极闭球、算术谱及静开片无穷小弯曲](results/R150-supplement-closed-flat-pole-sphere-arithmetic-modes-and-open-grip.md) — 全真实C²两极/闭嵌入、全频补逆与有限传播静diamond；只一阶，不宣称有限等距族。

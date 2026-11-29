@@ -177,3 +177,5 @@ RAW96：真原96低行可用odd primitive实算，M对称部>1/50；C_H x_H与�
 POSNEIGHBOUR：真无限频邻域内全正三chart及admitted selected height均逆（A¹2e−9/A³1e−7/端9e−10）；不由现有raw球推入球。
 
 POSREGULARITY：全真root普通H1/6/H1/2与截至内部cut全阶tame已付，弱常数6e25；真实校正入球和可求和迭代仍待。
+
+FLATPOLECLOSED：真C²闭球已有静开片的全局非零无穷小弯曲及完整算术补逆；尚须真实finite template与宏观几何。
