@@ -304,3 +304,7 @@ K=−15的两个父均权一，靶属周期由两固定二次扭的精确L/Ω=4�
 ### 2026-11-29 14:08:33 UTC — R1079 §12
 
 在同一真实389rℓ剩余本征行，逐父有限–横向公式及两次Chebot使属差双导数单位，并在最后ℓ同步保零阶属周期。原通常坏只杀两父无权和，所以坏假设下两单父可为相反单位；正槽仍须独立证明非零。 [全文](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。逐点原文4.8–4.10及8.1、Howard1.7.4已实读；不以属差/符号块替代原无权槽。单结论即推；备用API公开7f6e275904c48c41e6ecbeec4ead0777a1d592f0、私库32e6a3f5c7271fbe396278d28ab08d0d5c4b333c，四README/QUEUE保持；实际pull待执行器恢复。
+
+### 2026-11-29 14:12:55 UTC — R1078 §46
+
+原P及真两点×β一层整Miller除子构造正确双对偶角的Y；在同一原反射ℓ主轨Hilbert非零，两p位为p次幂、固定坏位无贡献。真实[-ℓ]使新支撑仅为原始E[ℓ]，完整单轨范数在唯一全分歧素不损p。互反迫其它良素返还，不能删作矛盾；与原usual类的逐角桥尚缺。 [全文](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。单结论即推；备用API公开a094a2896600a4c14e4f30fe5feccfdede3a204f、私库681ba5414d3d736f6285982fd405db6f9e1e98b8，四README/QUEUE保持；实际pull待执行器恢复。

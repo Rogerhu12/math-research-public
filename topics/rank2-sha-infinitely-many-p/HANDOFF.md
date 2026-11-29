@@ -7,15 +7,15 @@
 固定 E/Q、rank≥2、无穷不同 p 的通常全 Sha[p∞] 有限；固定有限族联合无穷可用鸽巢。有限 p、变曲线或条件接口均非完成。root 独占 refs/H/open/log/index；每结论即推，非FF或 cannot-lock-ref 立即实际 pull --rebase、核 README 差异、再推至成功，禁 force。两库每推前且至少每小时实际 pull；新规则只读 diff 立即执行，已读提交记此。已登记不重做。令牌只在命令行/进程，不入文件、提交或 API。
 根12无额外审批门；根16新代理须 gpt-6.2-astra/ultra。**数学执行仅公开 Actions：4CPU/16GB/6h，账户≤20并发**；本地仅文本、哈希、语法。根15不存可重算输出、log、矩阵，仅源/参数/run/hash。H<10KB、每MD<100KB、topic<200MB。
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
-[此前完整H](notes/2026-11-29-handoff-before-raised-original-eigenrow.md)逐字保至R295§68/R1077§47/R1078§45/R1079§9、v22实际生产及全部归档链；[此前完整open](open-before-full-f-and-horizontal-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
+[此前完整H](notes/2026-11-29-handoff-before-original-mordell-miller.md)逐字保至R295§68/R1077§47/R1078§45/R1079§12、v22实际生产及全部归档链；[此前完整open](open-before-full-f-and-horizontal-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
 
 - 最新实际pull --rebase：公开10:50:32 UTC/main 72f26fb1f34a4eacf4ac7343b299cad6ae9a6b4a（2026-11-29），私库10:49:59 UTC/main 5b3971e6ada92c79b93ac6153ab834f550081530（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 **10:55 UTC起执行环境不可用**，所有exec均直接失败，未进行本地Git/数学执行。11:49:59起每小时实际pull要求存在客观缺口；API检查绝不计作pull。根README第8条允许仅GitHub集成可用时提交<100KB小文本，故依该备用通道逐条保存证明和H；更新main只用新父提交和expected SHA、force=false。环境恢复立即两库实际pull、只读README差异、核QUEUE并修复tmpfs工作树。
-2026-11-29 14:08:33 UTC备用通道已读公开 7f6e275904c48c41e6ecbeec4ead0777a1d592f0、私库 32e6a3f5c7271fbe396278d28ab08d0d5c4b333c；四README同blob、QUEUE保持。这是API快照，不是实际pull。
+2026-11-29 14:12:55 UTC备用通道已读公开 a094a2896600a4c14e4f30fe5feccfdede3a204f、私库 681ba5414d3d736f6285982fd405db6f9e1e98b8；四README同blob、QUEUE保持。这是API快照，不是实际pull。
 API曾于12:23–12:39限流；全记录及原草稿位置在此前完整H。
 两库blob:none/sparse-index，不加depth1；refs持久存于rank2-git-persistent-20261129-0827，公开工作树与objects在/dev/shm。恢复时先重建丢失临时对象/工作树、实际两库pull并核README；全部磁盘/断连事故和原草稿位置保于前H及恢复记录。
-已推R295至§56及§§58–68（§57待原稿）、R1077至§47、R1078至§37及§§41–45（§§38–40待原稿）。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
+已推R295至§56及§§58–68（§57待原稿）、R1077至§47、R1078至§37及§§41–46（§§38–40待原稿）。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -35,12 +35,12 @@ R295已推至§56及§§58–68，§57原稿仍待取回；[完整续索引](not
 
 ## 固定 E±89 的两条真实源
 
-R1078已推§§1–37及§§41–45；§§38–40冻结原稿仍待执行器恢复，§40另有原字节blob，未假登记。原f+=2·89δ/f−=4·89δ、1069平滑、负支负号/2⁻¹[g₂]⁻¹/θ−=iθ+全保。旧双Cartan、全域T³、ordinary CW₁、图端点F列等详此前H与旧惰性双矩卷。
-[第二框卷](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)§41原2/3回返给q的Möbius核并保89新标，真toric重叠v₃=−2；§42同一左Γ评价及原三次ξ的精确24/3中央比给2h(k³)+2h(k⁶)≠0；§43原7首次六支整恒等不能迭代到指定深路径。§44三真实二挠平移恢复秩零伙伴，单S剪切差=(2p/3η̄₂(S))Rπ[V*]；全β范数/LT/两轴restriction及真反射Kummer给阶p非零。§45同一剪切量逐点为保全部2δ89标、两本原p²轴与π一层点的Miller弦；固定实三次F二商C及Res三因子给大p usual Sel_Q≅Sel_F。真正Lπ/M₁只有一个上方素，Hilbert cor无p损失；保全闭点后仍需对偶三次及β Tate两角。原坏到这带S弦/深路径之零仍未付，Miller/同源余不许删。
+R1078已推§§1–37及§§41–46；§§38–40冻结原稿仍待执行器恢复，§40另有原字节blob，未假登记。原f+=2·89δ/f−=4·89δ、1069平滑、负支负号/2⁻¹[g₂]⁻¹/θ−=iθ+全保。旧双Cartan、全域T³、ordinary CW₁、图端点F列等详此前H与旧惰性双矩卷。
+[第二框卷](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)§41原2/3回返给q的Möbius核并保89新标，真toric重叠v₃=−2；§42同一左Γ评价及原三次ξ的精确24/3中央比给2h(k³)+2h(k⁶)≠0；§43原7首次六支整恒等不能迭代到指定深路径。§44三真实二挠平移恢复秩零伙伴，单S剪切差=(2p/3η̄₂(S))Rπ[V*]；全β范数/LT/两轴restriction及真反射Kummer给阶p非零。§45同一剪切量逐点为保全部2δ89标、两本原p²轴与π一层点的Miller弦；固定实三次F二商C及Res三因子给大p usual Sel_Q≅Sel_F。真正Lπ/M₁只有一个上方素，Hilbert cor无p损失；保全闭点后仍需对偶三次及β Tate两角。§46由原P=(−2,9)真CM倍点构造双对偶角Miller Y=F([−ℓ]P′)/F(P′)；主ℓ全轨杯非零、两p位及固定坏位已付，互反返还其它良素必须保留。Y是同一完整原始E[ℓ]轨的精确范数，唯一全分歧上方素不损p。原坏到该具体双槽/finite–singular的桥仍未付。
 
 ## 固定 389a 的原双导数
 
-[R1079](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)已推§§1–12。原两CM父、两log、完整单位质量、原Hecke树与负admissible升层全保；BD逐点分量图及Zhang给原双导数modp非零⇒通常全Sha[p∞]=0。§§2–3真实秩一源核Fourier=q²、Hom格Shimizu下降至固定层389。§4 K=−15两父无权迹配属对偶，固定二次扭L/Ω=4、2给非零原f测试系数。§5实际极大环/Hom胶合严格成为四项CM乘积，U_M恰回同一双零锥。§§6–7完整母第28格非零及任意固定好Hecke多项式的首格单位均已付，但都在最终U_M前；无穷p的原e_fU_M非零尚未付。新两锥续证：§8已穿过真正第一U并给精确单位首格；仍需第二U。§9真R_k深标已保两U首格，旧平均/2k降层的所有补项仍须付。新本征续证：§10两负升层经真Heegner差/Sah/Chebot及逐点图给同一本征行属周期单位，原usual正槽保留；§11真(+,-,-)全符号及双U的首格单位已付，原单一本征槽不可由全符号替代；§12两次真有限–横向换型把双q属差单位接到原剩余本征行；坏只给H₀+H₁=0，不能拿H₀−H₁单位代正槽。
+[R1079](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)已推§§1–12。原两CM父/两log/质量和BD–Zhang局部图保通常读者；负admissible处H¹(Q_r,V)=0保原全部正Selmer。§§2–5真实秩一Fourier、固定389 Shimizu、K=−15属对偶L/Ω=4、2及实际极大环/Hom胶合给原四项CM母。§§6–8付母及固定好Hecke、第一U的单位首格；最终第二U仍缺。§9深389子环已保两U首格，但旧平均/2k降层全补项不可删。§10两负升层以实际Heegner差、Sah/Chebot及逐点图给同一本征行的属周期单位；§11全(+,-,-)符号和双U首格非零还含其它同符号行。§12真实有限–横向两次换型已给同一389rℓ剩余本征行的双q属差单位，仍只知坏⇒H₀+H₁=0，不能由H₀−H₁单位代原正槽。继续固定原本征行及无权父迹。
 
 ## 其他未闭原路线和禁重开边界
 

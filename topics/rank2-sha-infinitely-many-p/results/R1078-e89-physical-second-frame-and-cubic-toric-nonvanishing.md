@@ -220,3 +220,61 @@ $$
 
 
 本节的固定秩零输入、两条三次扭和中央值均承 §42；通常 Selmer 的同源不变性及 Shapiro 在排除固定次数后逐处用于完整 Kummer 当地条件。这里新的非零检测保留全闭点及双对偶角，不声称其已经受原坏条件强迫为零。
+
+## 46. 原 Mordell 点的双角 Miller 检测与单一原始辅助层
+
+### 46.1. 两真实角的整 Miller 函数
+
+在 (AY1)–(AY4)、(AZ1)–(AZ4) 的正支物理曲线 $E=E_{89}$，取 $P=(-2,9)$，$0\ne B_1\in E[\beta]$，写 $X=X_1(A_1)$。对 $G=\operatorname{Gal}(M_1/K)$ 中的 $g$，记其在两 $p$ 轴及二标的乘子分别为 $d,e,u$。由 (AY1) 的二标变换，$gV_*=\eta_2(u)V_*$（常数消于 $X$）。也可由 $\epsilon(\rho_f(g))=1$ 核 $\epsilon_*(\rho_f(g))^{-1}=\eta_2(u)$。故 $X\bmod p$ 的角为 $d\eta_2(u)$，$\mu_p$ 的角为 $de$。两组整数 $c_s,b_v$ 分别提升研究嵌入下的 $\eta_2(s)$、$v^{-1}$，其中 $s\in\mathbf F_4^\times,v\in\mathbf F_p^\times$。各取精确和零（前者调整一项，后者取 $b_{-v}=-b_v$）。定义
+$$
+ D=\sum_{s,v}c_s b_v[S_s+vB_1],\qquad
+ F=\prod_{s,v} g_{S_s,vB_1}^{-c_s b_v}.
+ \tag{BA1}
+$$
+全部四点弦在 $O$ 处首项一。两精确零质量消 $[S_s],[vB_1],[O]$，故 $\operatorname{div}F=D$、$F(O)=1$，没有 $p$ 阶 Miller 分母。逐标 $b_{e^{-1}v}\equiv e b_v$、$c_{u^{-1}s}\equiv\bar\eta_2(u)c_s$ 给 $gF=e\bar\eta_2(u)F$ 于函数模 $p$ 次幂。换整提升只差弦的 $p$ 次幂，特征零的整函数并非这个模 $p$ 特征的本征向量。
+
+### 46.2. 在同一反射射线上选择原 Mordell 点
+
+$P$ 在 $E(K)$ 非挠。除有限 $p$，它不被 $\pi$ 或 $\beta$ 整除，否则有理共轭将给两者皆整除、即 $p$ 整除。在素于 $p$ 的 $M_1/K$ 两 Kummer 角保持非零，再到 $M_2$ 的限制核来自两主单位群对 $E[p]$ 的同态，其在 $\Delta_\pi\times\Delta_\beta$ 的不变部为零。两角不等，故 $\operatorname{Gal}(M_2(p^{-1}P)/M_2)=E[p]$。$P\notin2E(\mathbf Q)$ 可在良素 $5$ 直接核：$\#E(\mathbf F_5)=6$，$2\widetilde P=(0,3)$、$3\widetilde P=(1,0)$，故 $\widetilde P$ 阶六而非 $2E(\mathbf F_5)$ 中元素。$E(K)[2]=0$ 保到 $K$ 的注入。$K(E[2])/K=C_3$ 之模二正上同调为零且 $E[2]$ 不可约，故 $K(E[2],2^{-1}P)/K(E[2])$ 的平移群为全 $E[2]$，在 $K$ 上的最大阿贝尔子域为 $K(E[2])$。
+
+令 $N=|E(\mathbf F_p)|=p+1-a_p$，原射线上 $p\nmid N$。在 (AY4) 的真惯性 $\ell$ 同时加 $\ell\equiv-1\bmod N$、$\tilde P$ 在 $E(\mathbf F_\ell)$ 非二倍亦非 $p$ 倍。为证兼容，在 $\mathbf Q(\mu_N)$ 取实际复共轭；它对 $K$ 的合成域阿贝尔且在 $p$ 未分歧，因此 (AY4) 的两处主单位标签可保持（$M_2/M'$ 的两净 $p$ 方向各由相应惯性生成）。添此圆分层不缩减所需 Kummer 自由度：该 $K$-阿贝尔扩张的共轭作用平凡，$P/p$ 的两个平移角和参照 (AY4) 的两个 $\mu_p$-对偶角在 $\Delta_\pi\times\Delta_\beta$ 上均非平凡。在 $M_2$ 的 $p$-Kummer 扩张中比较 $P/p$ 与包含各 $R_2$ 共轭之根的场，取固定 $\ker\epsilon$ 三次投影在二标不平凡而固定 $E[p^2]$（原 $p$ 两惯性给两轴独立于固定驯标）。它在 $P/p$ 平移群平凡，在参照闭包只给互逆非平凡三次部，故可独立选择。二分半层对 $K$ 的阿贝尔交已核，余为二次幂度、与这些 $p$-Kummer 层互素。因而可独立变 $P/2,P/p$ 两仿射集合上的平移，使分别避开 $(x-1)E[2]$、$(x-1)E[p]$。两个余商皆非零，因为反射固定一个非零二点，且在 $E[p]$ 上有 $+1,-1$ 各一条线。再用 (AY4) 的 rank-zero Kummer 方向使 $\tilde x^{2p}$ 的剩余值非零。Chebotarev 给无穷同时满足的良 $\ell$，仍有 $v_p(\ell+1)=1$。
+
+$\tilde P$ 的二分量在循环二群中（唯一非零有理二点），$p$ 分量是反射正线的非零 $p$ 点，其 $\beta$ 投影非零因反射交换两轴。用整数 $n$ 将二分量送至 $S_\ell$、保持 $p$ 分量并杀其余素，再用 $\alpha\in{\cal O}_K$ 使 $\alpha=1\bmod2$、$\alpha=0\bmod\pi$、$\alpha=1\bmod\beta$。于是 $P'=[\alpha n]P\in E(K)$ 非挠，且在该标定 $\mathfrak Q_1$ 有 $\widetilde {P'}=S_{s_0}+v_0 B_1$，$S_{s_0}=S_\ell$、$v_0\ne0$。该真 CM 倍取决于 $\ell$。
+
+### 46.3. 全部位及新的实际 $\ell$ 除点
+
+定义真全局第二槽
+$$
+ Y=F([-\ell]P')/F(P')\in M_1^\times .
+ \tag{BA2}
+$$
+非挠性保证两值有定义。真正的 $[-\ell]$ 既在 $2p$ 标上恒等，又是原 $\ell$ 处的平方 Frobenius 的约化。$P'\in E(K)$ 使 $Y\bmod p$ 保整个 $e\bar\eta_2(u)$ 角。在 $\mathfrak Q_1$ 处只有 $T_0=S_{s_0}+v_0B_1$ 同管。$[-\ell]T_0=T_0$，而该局部域在 $\ell$ 未分歧，形式对数在正整数估价是等距的。因此 $t([-\ell]P'-T_0)$ 比 $t(P'-T_0)$ 的估价恰多 $1$。同一垂直常数在比中消去，得到
+$$
+ v_{\mathfrak Q_1}Y=c_{s_0}b_{v_0}\not\equiv0\bmod p,\qquad
+ (X,Y)_{\mathfrak Q_1,p}\ne1 .
+ \tag{BA3}
+$$
+后一非零由 (AY4)、(AZ3–4) 的真剩余非幂及单位/均匀化子的 Hilbert 公式。全 $G$ 轨上 $(d\eta_2(u))(e\bar\eta_2(u))=de$，在共同的 $\mu_p$ 中各处 Hilbert 值都相同。$(\ell)$ 在 $M_1/K$ 完全分裂，轨长 $|G|$ 是 $p$ 单位，故所有 $\ell$ 位总乘积仍非一。
+
+在两个 $p$ 位，$[-\ell-1]P'\in E_2(\mathbf Q_p)$，因 $[N]P'\in E_1(\mathbf Q_p)$、$p\mid(-\ell-1)/N$。在 $\pi$，$B_1$ 是 étale，各 $S_s+vB_1$ 的约化阶 $2p$，故不能碰 $N$ 阶群中的 $\tilde P'$。在 $\beta$，$B_1$ 是一层形式挠，参数估价 $1/(p-1)$。同一 $S_s$ 管内，$P'-S_s$ 定义在未分歧域、参数估价至少 $1$，故 $P'$ 与每个 $S_s+vB_1$ 的参数差估价恰 $1/(p-1)$，异管则差为单位。整好模型的该管上可逐标除去 $(z-z(T))$ 的真实水平整数幂，余同一垂直因子与整正规单位。因此各零极因子在两次取值的比均在 $1+\{v_p\ge 2-1/(p-1)\}$，正规单位的比在 $1+\{v_p\ge2\}$。$p>3$ 时前一深度大于 $1+1/(p-1)$，用对数、除 $p$、指数得 $Y$ 在所有 $p$ 位为 $p$ 次幂。
+
+$X$ 在任一 $r\nmid p$ 的估价在模 $p$ 为零。确实取固定潜在好扩域（度素于充分大 $p$），每个 $tA_1$ 的 $p$ 阶约化与全部驯 $f$ 标互异，固定函数的垂直常数消于 $\sum_t t^{-1}=0\bmod p$。而 $Y$ 的评值函数在特征零的全除子为
+$$
+ \operatorname{div}([-\ell]^*F/F)
+ =\sum_{0\ne C\in E[-\ell]}\tau_{C,*}D .
+ \tag{BA4}
+$$
+因 $[-\ell]$ 在所有旧 $2p$ 标上是恒等，旧除子严格抵消。在任一预先固定需排的素 $r$（含全部坏素）选同一潜在好域，$P'$ 的约化阶受固定剩余群阶的界。取 $\ell$ 足够大，(BA4) 的每点有非零 $\ell$ 分量，不碰 $\tilde P'$ 或 $O$。又比函数在 $O$ 精确取一，故垂直估价也为零。这些位 $Y$ 是单位。
+
+全域 Hilbert 乘积由此给另一良位 $\mathfrak r\nmid 2p\ell f$，其中 $v_{\mathfrak r}Y\not\equiv0\bmod p$ 且 $X$ 的剩余单位部分非 $p$ 次幂。令 $\mathfrak r_K=\mathfrak r|K$；由 (BA4)，
+$$
+ \widetilde{P'}=S_s+vB_1+C,\qquad C\in E[-\ell]\setminus\{0\},\quad v\ne0 .
+$$
+三项阶互素且 $P'\in E(K)$，故分别在 $\kappa(\mathfrak r_K)$ 有理。$2,\ell$ 在 $K$ 惰性，$K$-Frobenius 在相应 CM 素层是有限域标量，各固定一个非零点即固定全层。故 $\mathfrak r_K$ 完全分裂 $E[2]$、$E[\beta]$、$E[\ell]$。这是由原 Mordell 倍点与完整双角取得的实际闭点及非剩余。原 usual 坏是否会杀 (BA3) 或 (BA4) 全部额外位，仍须由原 Selmer 类或全 $\ell$ 射线的有限—奇异比较证明；单个 Frobenius 在 $E[\ell]$ 是恒等不足以删这些位。
+
+还有同一辅助层的精确全范数。取 $0\ne C_0\in E[\ell]$，$M_{1,\ell}=M_1(E[\ell])$。$M_1$ 在好惯性 $\ell$ 未分歧，$[-\ell]$ 在其原二次底域约化为 $\ell^2$ 次 Frobenius，导数为均匀化子 $-\ell$。这个一维形式 $\mathcal O_{K,\ell}$ 模的非零一层挠参数估价恰 $1/(\ell^2-1)$，其 Weierstrass 方程除以参数是 Eisenstein；故当地总分歧度 $\ell^2-1$。全局 CM 作用上界已是 $|(\mathcal O/\ell)^\times|=\ell^2-1$，因而每个 $\mathfrak Q_1$ 有惟一上方素，且完整非零 $E[\ell]$ 是单一 Galois 轨。两边除子 (BA4) 及 $O$ 值一准确给
+$$
+ Y=N_{M_{1,\ell}/M_1}\frac{F(P'-C_0)}{F(-C_0)} .
+ \tag{BA5}
+$$
+在该 $\ell$ 位，$C_0$ 的估价严格小于 $P'-T_0$，在新域归一化后 $t(P'-C_0-T_0)$ 的估价恰一，$F(-C_0)$ 是单位。上层杯的余数域不变、单素的 $\operatorname{inv}\circ\operatorname{cor}=\operatorname{inv}$；因此 (BA5) 连同 (BA3) 未在实际 $p\mid(\ell+1)$ 的辅助层丢因子。新层的函数由原 $P'$、真二点和 $\beta$ 一层给定。把它与原 $V_{\bar\epsilon}$ 的已付单辅助有限—奇异类等同，仍需给出逐角比较；(BA5) 本身只证明了这个完整 $\ell$ 范数。
