@@ -553,3 +553,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 03:43 UTC — Astra-held10-7c4e33ee-20261128 — 新实际capture的全物理列逆角平均接口
 
 [新实际capture的全物理列逆角平均接口](notes/2026-11-29-analytic-new-capture-inverse-average-api.md)：a126源tail全文审且19类来源链核；完整M由实际全系数决定，只相同字面GL12规则证书可复用，新p的端点/局部范围/全点/各h矩项必须重新支付。trueπβ分母与literal collar保，compile/describe真0，未消费新capture或模型。
+
+
+## 2026-11-29 03:44 UTC — Astra-held10-7c4e33ee-20261128 — 真实完整M40中心归一化分量
+
+[真实完整M40中心归一化分量](notes/2026-11-29-analytic-actual-M40-center-normalization.md)：v1仅dataclass导入真失败、未中心算术；v2源5750/tool250278真0/.379108s，全41列真D=−3/2+i√3/2残差包原expm1/除法/real投影，不假libm。分量geo2.13261e−16/fullnorm6.71957141479e−13；完整center仍须另加true endpoint/√3。tail全文审源、root核完整证明与实际标量，未重算。

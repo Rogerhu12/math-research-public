@@ -6,6 +6,8 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[真实完整M40中心归一化分量](notes/2026-11-29-analytic-actual-M40-center-normalization.md)：v1仅dataclass导入真失败、未中心算术；v2源5750/tool250278真0/.379108s，全41列真D=−3/2+i√3/2残差包原expm1/除法/real投影，不假libm。分量geo2.13261e−16/fullnorm6.71957141479e−13；完整center仍须另加true endpoint/√3。tail全文审源、root核完整证明与实际标量，未重算。
+
 [新实际capture的全物理列逆角平均接口](notes/2026-11-29-analytic-new-capture-inverse-average-api.md)：a126源tail全文审且19类来源链核；完整M由实际全系数决定，只相同字面GL12规则证书可复用，新p的端点/局部范围/全点/各h矩项必须重新支付。trueπβ分母与literal collar保，compile/describe真0，未消费新capture或模型。
 
 [完整M48严格BVP实际准备与唯一候补](notes/2026-11-29-design-M48-ordinary-complete-J-stage-prepared.md)：metadata真0、236绑定command4cb7、完整四字段3fdb字节同；唯一32244按真实RAM2899943876/盘2316234752B排队。每J原全装配QR、tol2e−7/RHS8/mean/BC/metric全保，首门RAM未过且未numeric child；准备不冒接受。
