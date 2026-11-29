@@ -1,0 +1,134 @@
+name: Held10 read the latest native mixed15 continuation progress
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/held10-slow36-mixed15-read.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  native-progress:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 17
+    env:
+      PRODUCER: '46303111029'
+      PRODUCER_HEAD: 963aae975ff9664c97213dba827990dd85a295fc
+      RULES_READ: 22dbd1d98d8af6a4a7bbc97aafb6eff8e7a4bbec
+      TOPIC: topics/visible-flex-held-10pct
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-held-10pct/README.md
+          filter: blob:none
+          persist-credentials: false
+      - name: Read the two original rule files
+        run: |
+          git fetch --depth=1 --filter=blob:none --no-tags origin "$RULES_READ"
+          git fetch --depth=1 --filter=blob:none --no-tags origin "$PRODUCER_HEAD"
+          git show "$PRODUCER_HEAD:$TOPIC/scripts/resume_20261126/material_design_continue.py" > "$RUNNER_TEMP/material_design_continue.py"
+          git pull --rebase origin main
+          git rev-parse HEAD
+          git diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+      - name: Find the latest small native progress archive for this exact solve
+        id: pick
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const {owner,repo}=context.repo;
+            const run_id=Number(process.env.PRODUCER);
+            const {data:run}=await github.rest.actions.getWorkflowRun({owner,repo,run_id});
+            if (run.head_sha!==process.env.PRODUCER_HEAD) throw Error("Different native producer revision");
+            for (let n=0;n<24;n++) {
+              const {data}=await github.rest.actions.listWorkflowRunArtifacts({owner,repo,run_id,per_page:100});
+              const progress=data.artifacts.filter(a=>!a.expired && a.size_in_bytes>0 && a.size_in_bytes<20000 &&
+                /^held10-mixed15-progress-\d+-46303111029-1$/.test(a.name));
+              progress.sort((a,b)=>b.created_at.localeCompare(a.created_at)||b.name.localeCompare(a.name));
+              if (progress.length) {
+                const accepted=data.artifacts.filter(a=>!a.expired && /^held10-mixed15-a\d+-G/.test(a.name) &&
+                  a.name.includes("-46303111029-1-run") && a.size_in_bytes<2000000);
+                core.setOutput("accepted_map",JSON.stringify(Object.fromEntries(accepted.map(a=>[a.name,a.id]))));
+                const a=progress[0];
+                core.setOutput("name",a.name); core.setOutput("id",String(a.id)); return;
+              }
+              if (run.status==="completed") break;
+              await new Promise(resolve=>setTimeout(resolve,30000));
+            }
+            throw Error("No published native progress archive for this run");
+      - name: Read the selected scalar artifact through Actions
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 46303111029
+          name: ${{ steps.pick.outputs.name }}
+          path: ${{ runner.temp }}/mixed15-original-progress
+      - name: Restore the original accepted scalar packages
+        if: steps.pick.outputs.accepted_map != '{}'
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 46303111029
+          pattern: held10-mixed15-a*-G*
+          path: ${{ runner.temp }}/mixed15-original-accepts
+      - name: Print the complete native scalar observation
+        env:
+          ACCEPTED_IDS: ${{ steps.pick.outputs.accepted_map }}
+          SOURCE_ARTIFACT: ${{ steps.pick.outputs.id }}
+          ORIGINAL_NAME: ${{ steps.pick.outputs.name }}
+        run: |
+          python - <<'PY'
+          import hashlib, json, math, os, sys
+          from pathlib import Path
+          p=Path(os.environ["RUNNER_TEMP"])/"mixed15-original-progress/progress.json"
+          data=p.read_bytes()
+          if not 0<len(data)<10000:
+              raise ValueError("Unexpected native progress length")
+          row=json.loads(data)
+          if (row["repository_head"]!=os.environ["PRODUCER_HEAD"] or row["workflow_run"]!=os.environ["PRODUCER"]
+                  or row["workflow_attempt"]!="1"):
+              raise ValueError("The scalar observation belongs to a different solver invocation")
+          print(json.dumps(dict(mixed15_observed_progress=row,source_artifact=int(os.environ["SOURCE_ARTIFACT"]),
+                original_name=os.environ["ORIGINAL_NAME"],progress_sha256=hashlib.sha256(data).hexdigest()),
+                allow_nan=False))
+          sys.path.insert(0,os.environ["RUNNER_TEMP"])
+          from material_design_continue import original_finite_checks
+          accepted=json.loads(os.environ["ACCEPTED_IDS"])
+          directories=Path(os.environ["RUNNER_TEMP"])/"mixed15-original-accepts"
+          for name,artifact in sorted(accepted.items()):
+              folder=directories/name
+              runbytes=(folder/"run.json").read_bytes()
+              ret=json.loads(runbytes)
+              note=json.loads((folder/"acceptance.json").read_bytes())
+              runsha=hashlib.sha256(runbytes).hexdigest()
+              raw,audit=ret["raw_return"],ret["prefix_audit"]
+              core=raw["core_summary"]
+              modes=ret["modes"]
+              g=core["gauge_current"]
+              coeff,frequency=core["coefficients"],core["frequencies"]
+              checks=original_finite_checks(ret)
+              if (not checks["solver_and_boundary_pass"] or not 0<=audit["metric_l1"]<=1e-6 or
+                      ret["gates"]["tol"]>2e-7 or note["accepted"] is not True or runsha!=note["run_sha256"] or
+                      note["raw_sha256"]!=raw["sha256"] or note["physical_sha256"]!=ret["physical_sha256"] or
+                      coeff!=note["physical_coefficients"] or raw["parameters"]!=note["parameters"] or
+                      ret["parameter_scales"]!=note["pscale"] or len(coeff)!=modes or len(raw["parameters"])!=modes
+                      or len(ret["parameter_scales"])!=modes-1 or frequency!=[3*i for i in range(1,modes+1)]
+                      or g!=note["gauge"] or g<=0 or note["physical_a9_share"]!=coeff[2]/g
+                      or abs(math.fsum(coeff[::2])-g)>8*math.ulp(g)):
+                  raise ValueError("The accepted scalar package, full support coordinates or original gates differ")
+              if (raw["rms"]!=note["rms"] or audit["physical_bc_max"]!=note["physical_bc"] or
+                      audit["metric_l1"]!=note["metric"] or ret["frozen_profile"]["delta"]!=note["physical_delta"]):
+                  raise ValueError("The accepted values differ from the original solver run")
+              rho0=math.fsum([1.]+[(1-k*k)*a for k,a in zip(frequency,coeff)])
+              report=dict(source_artifact=artifact,producer=int(os.environ["PRODUCER"]),run_sha256=runsha,
+                  acceptance=note,original_finite_checks=checks,original_solver_status=raw["status"],
+                  original_solver_message=raw["message"],original_prefix_audit={k:v for k,v in audit.items()
+                      if isinstance(v,(float,int))},support_rho_at_zero_from_finite_coefficients=rho0,
+                  a2_over_G_squared=coeff[1]/(g*g),native_core_curvature_radius_lower=core["curvature_radius_lower"],
+                  native_core_curvature_radius_upper=core["curvature_radius_upper"])
+              print(json.dumps(dict(mixed15_original_accepted=report),allow_nan=False))
+          PY

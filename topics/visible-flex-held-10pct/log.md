@@ -683,3 +683,12 @@ read-g001只做最小branches:[main]过滤并修正slow36为径向物理profile�
 另[普通G原终态](notes/2026-11-29-f9f458c8-plain-gauge-native-terminal.json)保原M24/48未接受与M64超时，原15327106363全部29文件的小只读入口本次启用；零新BVP，用真实保存情况决定能否续接，未从有artifact推定有Newton末态。
 
 前条native141475825438实际pull d16ba944b97dd9bab093be595a9e31d5a8edbc82→正常push d1269e89cd34fc3e6cd387e806e7665f3459b5a6，根亲读并核双README未变。
+
+
+## 2026-11-29 20:15 UTC — 普通G实际pre-J14完整可恢复状态与mixed第二真锚精读入口
+
+根亲读plain只读46304933242/job141478002574：原29文件均核原ZIP/receipt/manifest/指针SHA。M64/G=.03896961394493633真实pre-J14为193×3727、全64p/63scale，raw7b0a0dbe2e1a0e42b971b6ebf86fe21a5492d44ec309ca215297c414424e901a；pointer9b7c80c31aeb77fc931d572ae057c38eebeb2d694b64eb087c24a3109cf1a90e。42完整线性事件末为factor_return/J14、3725pairs；全部文件确无CSR/QR/新方向/后继修正状态，[原完整小索引](notes/2026-11-29-f9f458c8-plain-gauge-native-terminal-index.json)保所有29SHA/布局和明确恢复边界。可直接恢复这一全nodal场，必须重建丢失J14因子；此前13次迭代和冷初猜不重做。3727点实际原RMS/BC还未评，不用415冷入口误替。
+
+mixed15同一续算已于20:07出严格.0003/957点接受小包15327591756及完整场15327318006，后继实际.000435继续。当前先真通过的原源码支持此接受回执，根尚未亲读全部精度；本次发布同生产者/源head的零Newton只读入口，核原门与完整run/acceptance/24a/p/23scale三方一致，报告全精度及实际核形态，不以artifact名近似替代参数。
+
+原生publish141477888062于20:09:53真实pull fef6875005a7ecc242b5993de15e070cf5b920f1→push7d3078d50ba6db68517bd0658734eb4a1e775bc0；根自读双README未变。只读141478002574另于20:10:01真pull到0f15e8cccf7bf127e54057164085516cac009db1，根/题仍99c5ad8/35d9acd；同源metric46304933375/job141478002947已实起并过所有原源和NPZ闸。

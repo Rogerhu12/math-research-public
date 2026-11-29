@@ -1,0 +1,148 @@
+{
+  "origin_run_id": 46273797779,
+  "origin_job_id": 141380363059,
+  "artifact_id": 15327106363,
+  "original_zip_sha256": "225fbe74070156ba35929b34bea691c1afceafa38c42bbb640185c988a911049",
+  "reader_run_id": 46304933242,
+  "reader_job_id": 141478002574,
+  "actual_fixed_G": 0.03896961394493633,
+  "accepted_prefixes": [],
+  "complete_retained_filenames_sha256": {
+    "cold-M24-tail.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cold-M48-tail.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cold-M64-tail.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cold-seed/chart.json": "dc85dda524e03896b4afa552bd1f859b73cf96f88033565ff910e227034f2f93",
+    "cold-seed/cold-input.json": "10d38a4e164020bcf85c993dbd24a7766cc9e8a681ff74a3698047f0f048a74a",
+    "cold-seed/cold-seed-result.json": "9aae2bf50410ca377eeec6a3135df57f0cfed85360f98c3f710ad42dabb1812c",
+    "cold-seed/core.json": "a39d8ad5dccbd405a68235f26c26e3e1d8cb28e238d7b7c619b637b73c6c67e2",
+    "cold-seed/gauge-profile.json": "b8a4f629c2f774dc7987ae104dc879531451ff5d5684e2c5ab83f0d763ac6a3e",
+    "cold-seed/initial.npz": "5b9ee3661b6da4138756eda901c59a35e75526ba604bc3fb3943d433865c932c",
+    "cold-seed/linear-port.json": "2df63b001ea1a48e9bade209d1a4662f1fa600c1ef71d3148d724bf7a21f3d81",
+    "cold-seed/manifest.json": "84ef5068c7446e95f076da3df767232ca43cb50d0945c4aea22fb27fa52ec998",
+    "last-full-Newton-input/command.json": "7d7666ba1bb65625ad216d78320bc9de58e3b2864a4be7345baeb2115f1f79a2",
+    "last-full-Newton-input/core.json": "a39d8ad5dccbd405a68235f26c26e3e1d8cb28e238d7b7c619b637b73c6c67e2",
+    "last-full-Newton-input/gauge-first-boundary.json": "1520a346326db60759bd478fc0a679063f4552c6d7458a5d0d692b09c6527aac",
+    "last-full-Newton-input/latest-unaccepted-nodal-checkpoint.json": "9b7c80c31aeb77fc931d572ae057c38eebeb2d694b64eb087c24a3109cf1a90e",
+    "last-full-Newton-input/linear-events.jsonl": "39f00de0dd706b04b03390aa606f501fec33659a3df670bbf90552fb6c309d69",
+    "last-full-Newton-input/run.json": "4ac6ff2892f045410786645b33289bb552b2a36f8e78d0ff3bcdc716dd0f1212",
+    "last-full-Newton-input/unaccepted-nodal-before-jac-0014.npz": "7b0a0dbe2e1a0e42b971b6ebf86fe21a5492d44ec309ca215297c414424e901a",
+    "last-unaccepted/command.json": "ed9bc2d9e5a62e349e91212875f7ce67eee13129d48ef756ff5155aba415e706",
+    "last-unaccepted/core.json": "a39d8ad5dccbd405a68235f26c26e3e1d8cb28e238d7b7c619b637b73c6c67e2",
+    "last-unaccepted/gauge-first-boundary.json": "f95b5a49c759c1df1efc93424e74124d23d6731f406c1b1dc59e2ec083311a27",
+    "last-unaccepted/manifest.json": "d180300c91c32cf6057ede0b096eb1cb98b61971ea53b11d56157e729634eb5a",
+    "last-unaccepted/run.json": "105d542b5448172e9c61d2250e9489b95fe2e9716e117477663d866ff0b14206",
+    "port-M48-tail.txt": "9a5862b74ce8f488db94ca1aee0f4354f457b9cd963bb4860166d9f8153b6809",
+    "port-M64-tail.txt": "72d1508a48eb6badd0d8d0f5d8464119301cecaacdcfa0c9477b159a02444582",
+    "receipt.json": "8a82d41c451a862d745202d0b20d5956ac7ae5e6f5bb1e5db1b67dcf12302475",
+    "rules-read-heads.txt": "a0072513b582ace9224e60eab190e9f6f92859b04208046bfc35144899f3011b",
+    "solve-000-tail.txt": "ac39edeb399c43ed0cb95f8dba81f50515e098fb92b3fedef3180a232bab9588",
+    "solve-001-tail.txt": "05052420bed822fcf68feab925f76aef752587219e6f5eed7e1ac5c29acbdafc"
+  },
+  "retained_newton_nodal_pointer": {
+    "accepted_bvp": false,
+    "before_full_J_assembly": true,
+    "checkpoint_ordinal": 14,
+    "file": "unaccepted-nodal-before-jac-0014.npz",
+    "kind": "unaccepted_complete_nodal_restart",
+    "mesh_min_spacing": 0.000010738168512824942,
+    "nodes": 3727,
+    "parameters": 64,
+    "sha256": "7b0a0dbe2e1a0e42b971b6ebf86fe21a5492d44ec309ca215297c414424e901a",
+    "state_components": 193
+  },
+  "retained_newton_array_layout": {
+    "p": {
+      "dtype": "<f8",
+      "fortran": false,
+      "shape": [
+        64
+      ]
+    },
+    "pscale": {
+      "dtype": "<f8",
+      "fortran": false,
+      "shape": [
+        63
+      ]
+    },
+    "x": {
+      "dtype": "<f8",
+      "fortran": false,
+      "shape": [
+        3727
+      ]
+    },
+    "y": {
+      "dtype": "<f8",
+      "fortran": true,
+      "shape": [
+        193,
+        3727
+      ]
+    }
+  },
+  "retained_cold_array_layout": {
+    "p": {
+      "dtype": "<f8",
+      "fortran": false,
+      "shape": [
+        64
+      ]
+    },
+    "pscale": {
+      "dtype": "<f8",
+      "fortran": false,
+      "shape": [
+        63
+      ]
+    },
+    "x": {
+      "dtype": "<f8",
+      "fortran": false,
+      "shape": [
+        415
+      ]
+    },
+    "y": {
+      "dtype": "<f8",
+      "fortran": false,
+      "shape": [
+        193,
+        415
+      ]
+    }
+  },
+  "retained_native_boundary": {
+    "accepted_bvp": false,
+    "gauge_argument": 0.012,
+    "inlet_inf": 1.3877787807814457e-17,
+    "native_complete_initial_rhs_returned": true,
+    "nodes": 415,
+    "physical_a1": 0.038979692537199156,
+    "physical_higher_control_readback_error": 0,
+    "physical_terminal_inf": 0.0000029549871300189424,
+    "q_scale": 0.012,
+    "signed_odd_support_sum": 0.03896961394493633,
+    "target_signed_odd_support_sum": 0.03896961394493633,
+    "weighted_terminal_inf": 0.00014774935650094711
+  },
+  "source_linear_events": {
+    "complete_rows": 42,
+    "first": {
+      "elapsed": 75.26848316799988,
+      "event": "assembling",
+      "nodes": 415,
+      "number": 1
+    },
+    "last": {
+      "complete_pairs": 3725,
+      "elapsed": 8701.807992055,
+      "event": "factor_return",
+      "matrix_infinity": 984547.1613370966,
+      "number": 14,
+      "rss_kib": 556180
+    }
+  },
+  "restart": "The original complete M64 nodal state before J14 is present. Reassembly and refactorization are required. The 29 members contain no CSR, Householder factors, solved direction or subsequently corrected state.",
+  "outer_or_dn_accepted": false
+}
