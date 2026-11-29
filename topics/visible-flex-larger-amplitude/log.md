@@ -219,3 +219,9 @@ R984 root核K0精确零均值/一阶矩、K1三点非零和两端二jet clamped�
 R982在同R966固定正ε输入上，以两个真实上半曲线长度射击给全宽上面三Gramexact，再于disjoint真凸肩normal graph严格射中整个闭像面积。root核全原面积亏Yℓ(B−Ba)末>.119、top过渡所耗上界与余面积>.045、负小范围/相0连续和真实法管内graph嵌入；原底/中央S1/端/两equator性质保。握/held/全E3体积差仍实付，但新reach只正未定量；第二高频子族真主曲率≥cM明确破.03D。后继须换分布方式/真实场，不把面积exact或小位置改动冒厚度。
 
 本条公共Actions真实CLI pull于2026-11-29T17:12:42.241599+00:00至7e0930f887340a237449c0a871f2a00e1f8b34b4后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R983-full-cut-domain-exact-metric-and-sewing — Astra-larger-e4e2a2bf-20261126
+
+R983 root逐式核真光学chart的双asymptotic、正mixed Gauss根与Codazzi符号；t=s+x的严格超曲全尺寸时间、H3.6到CtH3的严格半导余量、实际background延伸和有限速保护下collar。由真实flat GW连接积分得同g0全cut rectangle exact immersion，与R975真场C2差Oε5；两station边未先验周期。真实1D signed-II返回与上pose完整表征C2缝，三actual moment/Vandermonde控制经非线性IFT消三rim投影；其余无限维返回/pose和宏观仍欠，未把cutimmersion冒闭嵌入。
+
+本条公共Actions真实CLI pull于2026-11-29T17:12:45.069343+00:00至0d205508766296f86a7496378b342fe1a1cc4632后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

@@ -461,3 +461,5 @@
 - **Run122实际启动** — 源3e32087060e45791e5a1389c9d93758955200e91，[run46287467262](https://github.com/Rogerhu12/math-research-public/actions/runs/46287467262)：三家87/87真实源与九粗进程均实核，原18/9/207/21继续。
 
 - **R982** — [同闭面全上面与精确总面积](R982-a-full-width-upper-panel-and-the-entire-area-of-the-same-closed-macroscopic-shell.md)：真全宽上面3Gram/全面积exact，宏观保；高频面积修补真κ≥cM，所需归一reach未付。
+
+- **R983** — [整个剪开period与宽的精确g及真接缝map](R983-exact-fixed-metric-immersions-on-the-full-cut-period-and-width-with-a-one-dimensional-sewing-map.md)：下collar固定、3rim投影exact，其余station/rim函数和上pose Oε5；尚未闭合。
