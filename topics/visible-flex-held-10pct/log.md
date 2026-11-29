@@ -413,3 +413,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 02:21 UTC — Astra-held10-7c4e33ee-20261128 — M40普通盘首J前真实工程终态
 
 [M40普通盘首J前真实工程终态](notes/2026-11-29-design-r87-M40-relocated-ext4-before-J-terminal.md)：72886于02:05:28.195385真join，child−9/tool247/remaining0/signals[]。原initial_domain与首1537点完整RHS真返，最后第二RHS begin，无preJ/复用矩阵核验/QR。kernel208676KiB，shared MemAvailable下降不定因；owner无时间/RAM自动杀分支。旧大矩阵与完整状态保全，真实core capture独立保留。root全文核终态及原phase证据。
+
+
+## 2026-11-29 02:21 UTC — Astra-held10-7c4e33ee-20261128 — 真实M40对象的完整binary规则证书绑定
+
+[真实M40对象的完整binary规则证书绑定](notes/2026-11-29-analytic-actual-M40-binary-rule-reference-binding.md)：72886原initial自然真返后fcb02捕获全部实际12gx/gw及40物理列；af6738真实0/.062796s/14208KiB，经冻结reader核完整上下文及全部字节与7f72相同，无新leggauss/core/场/J。故该对象可用已付矩缺陷、ΔK和binary核上界，周围BVP仍未接受，点/累计/中心未付。root全文审源与恒等证明，不重算规则。

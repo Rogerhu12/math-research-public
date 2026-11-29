@@ -6,6 +6,8 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[真实M40对象的完整binary规则证书绑定](notes/2026-11-29-analytic-actual-M40-binary-rule-reference-binding.md)：72886原initial自然真返后fcb02捕获全部实际12gx/gw及40物理列；af6738真实0/.062796s/14208KiB，经冻结reader核完整上下文及全部字节与7f72相同，无新leggauss/core/场/J。故该对象可用已付矩缺陷、ΔK和binary核上界，周围BVP仍未接受，点/累计/中心未付。root全文审源与恒等证明，不重算规则。
+
 [M40普通盘首J前真实工程终态](notes/2026-11-29-design-r87-M40-relocated-ext4-before-J-terminal.md)：72886于02:05:28.195385真join，child−9/tool247/remaining0/signals[]。原initial_domain与首1537点完整RHS真返，最后第二RHS begin，无preJ/复用矩阵核验/QR。kernel208676KiB，shared MemAvailable下降不定因；owner无时间/RAM自动杀分支。旧大矩阵与完整状态保全，真实core capture独立保留。root全文核终态及原phase证据。
 
 [完整普通盘M40恢复真实起动](notes/2026-11-29-design-r87-M40-relocated-ext4-original-recovery-started.md)：唯一72886于02:03:46.610154真实起动；实际第三门RAM2298941440≥2229690292、普通盘free19233705984≥1629609984。9cfe完整同f953、105绑定、原全部未知/参数/门保留。05c584与171353只改普通盘入口/四条observer位置；root全文、analytic/tail独立审查。起动不是接受，后续终态独立记录。
