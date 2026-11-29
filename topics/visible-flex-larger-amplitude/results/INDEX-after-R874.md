@@ -489,3 +489,5 @@ Run123实际源bf38a773f8bd3be78e28aed3cd0d2578dcba3237/run46292713295/1，三�
 [R1005完整稿](R1005-zero-phase-one-sided-normal-and-fixed-cartesian-primitive.md)：真实直边旧跨段normal stencil假二导定位；同Cartesian primitive+独立g*，整初实数Gram条件界与IEEE/非零相责任分清。
 
 [Run124完整请求](../computations/run124-fixed-analytic-guide-complete-spheres-request.json)：四独立球面原三层60报告84网、独立g*及修正真导数；实际科学返回另记。
+
+| R1018 | 已证明：旧真末肩锁窗Gram>.24；真固定岛端到帽端的解析弦>7.15而原路<7.07，排该输入任何补肩的1e−6 | [全文](R1018-the-hard-end-taper-forces-a-terminal-material-Gram-defect.md) |
