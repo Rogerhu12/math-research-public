@@ -2,6 +2,8 @@
 """Frozen two-grid metric refinement by local tangent-frame clipping and global spline projection."""
 import json
 
+from copy import copy
+
 import numpy as np
 from scipy.linalg import LinAlgError, cholesky_banded, cho_solve_banded
 from scipy.sparse import csr_matrix
@@ -90,6 +92,19 @@ def refine(proj, stage, x, steps, top):
     """Optional continuation of one actual fixed stage with unchanged target, placement and five gates."""
     if stage.frozen is None or steps < 1 or top < 1:
         raise ValueError('Require an actual frozen stage, positive steps and positive active count')
+    # The incoming spectral stage has already recorded step zero.  Share its
+    # actual models, cap and frozen target, but own every frame checkpoint.
+    stage = copy(stage)
+    parent = stage.work
+    index = 1
+    while True:
+        stage.work = parent / ('same-g-frame-%02d' % index)
+        try:
+            stage.work.mkdir()
+            break
+        except FileExistsError:
+            index += 1
+    stage.records = stage.work / 'steps.jsonl'
     geo, design = proj.geo, proj.design
     models = (stage.train, stage.common)
     gt, gc = stage.fixed
