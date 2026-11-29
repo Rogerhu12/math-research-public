@@ -653,3 +653,11 @@ R1078 section 17非FF后立即实际pull --rebase：公共已读3a35bc7224495e91
 根手核两步 ramification、第二跃迁唯一贡献、不同理想的迹格同构、Coleman norm 在 O 的取值，以及全部父点逆分支。原稿SHA 2bb0295a3506c79914c4a266303fbfaf510dcbf1189f76c2c6c8c90127a59528。同编号续登；raw非零、全k同首格及规范单槽都未冒作usual全Sha结论。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
 
 R1077 section 28非FF后立即实际pull --rebase：公共已读dcdd32f5af5c68212f9f881cde0093f97f831334（2026-11-29 05:43:59 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 05:45:15 UTC：R1078§18：固定Mordell点的完整本原除子与两位Kummer检验
+
+根核Streng主定理及完整理想本原部分、两种剩余次数、[p^j]局部重数、群环重标和逐Miller张量的完整Weil互反。未把本原分母高度当非剩余。原稿SHA 9e4ccb8fae8a74a24d0a2a679a80e0133c60018e97b2187865851da3f6f5d7de。同编号续登；raw非零、全k同首格及规范单槽都未冒作usual全Sha结论。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R1078 section 18非FF后立即实际pull --rebase：公共已读1c88ca264c52efae1587456745286ae0985a3b90（2026-11-29 05:45:28 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1078 section 18非FF后立即实际pull --rebase：公共已读7b9a48e8bd1fd5e1561d2c8b75268ff514a0fd69（2026-11-29 05:45:43 UTC），根/本题README diff为空；更新本次未发布提交并重推。

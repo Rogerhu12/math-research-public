@@ -849,3 +849,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1077§28：第三级整转置与真实中央首位
 
 全父场相对迹保 U 对父层的作用；最后 ramification break、第二 jet 和 different 逐项给 gr_(p+2) 的非零读者。该读者严格等于原 h(O) 的首位，完整逆分支仍保全部相对角，尚未排除跨 p 中央零。 [同编号全文](../results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
+
+### R1078§18：固定Mordell点的完整本原除子与两位Kummer检验
+
+Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两轴和Weil配对的μ_(p^j)实际同在辅助剩余域。原六行保两变量与所有Miller外系数，任一真非剩余足够；总范数互反严格消角，仍待真正有权非剩余。 [同编号全文](../results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
