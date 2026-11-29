@@ -7,7 +7,11 @@
 
 ## 新增结论
 
-- [R362：原g*的实际五步强闭族与完整几何](results/R362-actual-strong-fixed-metric-successor-and-complete-geometry.md)（有限几何已证、度量数值改进）：真57ef全[0,.72]复合连续证497837叶/0未决，余域三原父逐字同；全闭reach≥.113、D≤3.759、held/D>.2057、δE/D>.0607。同完整651×1447网五步降到.000331644418，未达1e−6。
+- [R364：同原帽全曲率及完整七成四接收域](results/R364-whole-cap-curvature-and-continuous-point74-receiving-region.md)（已证明）：203行后再定向109行，完整29023行K≤6.434376272682818；真binary64 .74倍reach>.1150072623。完整既有放置凸包的帽可用r=.115，5778/8682各自reach/D>.0408808916/>.0408905018。新桥仍另付。
+
+- [R363：实际点法曲率下界与强构造必要尺度](results/R363-actual-cap-curvature-lower-bound-and-necessary-strong-scale.md)（已证明）：原实际r=4755477515419909/2^53、θ=π真反演给κ>6.4289761084，独立镜经线给>6.411007985。保原帽真点/原紧臂时λ>.7175507984，绝对r=.115需λ>.7393322524；仅排此类.70，不排换肩/新闭图。两原修正场按自身R253另转。
+
+- [R362：原g*的实际五步强闭族与完整几何](results/R362-actual-strong-fixed-metric-successor-and-complete-geometry.md)（有限几何已证、度量数值改进）：真57ef全[0,.72]复合连续证497837叶/0未决，余域三原父逐字同；全闭reach≥.113、D≤3.759、held/D>.2057、δE/D>.0607。W48五步后真正W96继续至.0003307756883164604，实际4fc52b2f全[0,.72]501007叶/0未决再付同强几何；CDF与首个二维LS联动未下降，尚未达1e−6。
 
 - [R361：任意属窄平圆缝强制单图并阻断旧换帽强商](results/R361-narrow-planar-cuffs-force-graph-caps-and-block-strong-quotient.md)（已证明）：a<2r的平圆缝及真实内侧领迫使整个内侧为原圆盘上的单图并分离闭面，无属假设；原R262任何固定替换帽仍δE/D<.0351，换宽肩/不同运动律开放。
 
