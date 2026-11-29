@@ -8,11 +8,11 @@
 
 **公开两README已读提交：299f5da6fe2b4e3991c2b118b93ec0c42c5e8bb1**（2026-11-29T03:45:20Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
-远端额外规则比对：fdcb8b142a4e6ee7c8c3c0f8493ffec9fcdf4658（2026-11-29 04:31:34 UTC；两README/本课题差异为空，非CLI pull）。
+远端额外规则比对：b3d4a04c77197263fbc6a00ed3bb3f1fb68b6211（2026-11-29 04:32:58 UTC；两README/本课题差异为空，非CLI pull）。
 
 11-29T03:51Z执行环境再次unavailable，CLI恢复超时；已授权Git接口逐条安全快进，非pull，恢复即补真实pull。03:19Z曾以新partial clone serre-live-20261129b恢复。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-reverse-Fourier-Toeplitz.md)、[最新open前态](open-archive-2026-11-29-before-reverse-Fourier-Toeplitz.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-Gaussian-full-p-divisibility.md)、[最新open前态](open-archive-2026-11-29-before-Gaussian-full-p-divisibility.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -36,7 +36,7 @@ R1234–89原双零/T_N=T_m、carry/调和纠正、同P(V)、真实Padé与三�
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 
-R1179全部奇mask含principal，Bernoulli不反除；R1237/39已付单位仍不排全mask。Z,Z′∈Fp不能预设互负，p1019旧窗不扩扫。R1245/46/1250/52真实三商、Std与相对Norm保标记；变化域regulator仍待。R1263/65完整±p标记增长筛依赖E；R1256/67有向Hilbert/整AH四层在Gaussian first-lift盘自动，不能排点。
+R1179–1267全部奇mask/principal、标记三商/Std/Norm、±p筛及有向Hilbert/整AH已付；Bernoulli不反除，Z,Z′不预设互负，Gaussian first-lift盘可自动。保变化域regulator、actual共同纤维和全相位；p1019不扩扫。
 
 R1271/72/76：全模2=S3，三次导子1/2保单位像、分母2p及±1相位；整j同扭Sturm迫d>707。纠缠任意j排h2/4，整j排h≤4；变化大域保留。R1277奇D₂迫k_N=Q√−m（m奇、3∤m），Q8的dyadic指数排3；虚二挠h1/3的Gaussian替代域排尽，任意j纠缠。
 
@@ -54,17 +54,17 @@ R1281–83：p>37、p≡1(3)、任意j排h(k_N)=2,3；h4仅(1012,43)，非存在
 
 [R1302](results/R1302-original-Fermat-quotients-and-full-relative-Mordell-Weil-rank.md)：原c0在非双曲循环商六点秩5，三个双曲商各秩3；H/Q增秩≥5p−16，Hζp/Qζp增秩≥(p−1)(5p−16)。d处三簇、形式核及完整角色独立沿文；各K扭正秩，尚无普遍上界。
 
-[R1304](results/R1304-original-Hurwitz-Klein-small-quotient-faithful-rank-and-root-numbers.md)：原c0在维h=(p−1)/6的Hurwitz小商B给K二次非挠类，并迫TD四项秩差≥φ(3^v)。真实Res同源底为D₀；全部Hurwitz支自动tame，N_B=p^(2h)，W(B^K)=(−2/p)、Std根数(−1)^h。仍待真正代数上界，未据符号排点。
+[R1304](results/R1304-original-Hurwitz-Klein-small-quotient-faithful-rank-and-root-numbers.md)：原c0在维h=(p−1)/6的Hurwitz小商B给K二次非挠类，并迫TD四项秩差≥φ(3^v)。真实Res同源底为D₀；全部Hurwitz支自动tame，N_B=p^(2h)，W(B^K)=(−2/p)、Std根数(−1)^h。R1310给单进程上界，未据符号排点。
 
 [R1306](results/R1306-original-Hurwitz-terminal-two-isogenies-and-Heisenberg-descent.md)：真实[p]分解的末核εω²、次末εω⁵；固定K₈例外外次末点群双射，原Z过末两箭头 iff[M(U)]=0。非零类在固定K₂例外外属唯一εω⁻¹单位线；全部分母局部零，Gaussian p处亦零，仅迫εω²类群，不据此排点。
 
+[R1310](results/R1310-original-Gaussian-full-local-p-divisibility-and-Hurwitz-rank-bound.md)：全部原同源局部指数为前h个1、后h个p；rank B^K(Q)≤⌈h/2⌉+2Σr_s，s=5,11,…,p−2。单一B_(s,ε)进程全单位⇒r_s=0且全局p饱和；实际Gaussian Z在当地总属p^m，m=v_p(U−V)，该条件下全球亦然。上界仍不足强迫原点消失，保真实类群和首次除点后的条件。
+
 ## O4：actual格、完整MW和指定CM盘
 
-R1218–24原Λ上B=P(Π·,·)完美、Q=TΠ自伴；Π仅full crystal，正方向额外π保留。原v=π^(−m²−2m)enew logH f(E_mP)的same even-Hecke双deck同系数杀wholeMW及整饱和；全部晶体/PD尺度沿原文。
+R1218–24原Λ上B=P(Π·,·)完美、Q=TΠ自伴；Π仅full crystal，正方向额外π、same even-Hecke双deck及整饱和全保。R1233 source e7241b4274038dbaf7b244b333615fee30a36bc3、run46199170720/job141147258821：59/71/83秩9/11/13末列入像；cross同3p，不重跑。G(TA,T∞)单位不准任取MW，L(TA)仍开。
 
-R1233公开run46199170720/job141147258821，source e7241b4274038dbaf7b244b333615fee30a36bc3：59/71/83秩9/11/13、末列入像；旧cross同3p，不重跑。R1253–66的G(TA,T∞)单位不使T∞任取MW方向，指定L(TA)仍开。
-
-R1257/68原A≅Λ*≅Λ、Q∈Aodd；v=xe+qye、R=Aeven/Ann q、I=(xbar,y)、M=R(y,−xbar)。Hom(Msat/M,F/W)=Isat/I，保inactive/原Λ。R1269/70真实CM范数η及前驱给R/(I,q²)=W/(η,b₀,b₁)，残socle须整条剩余域线，不能只测一个trace。
+R1257/68原A≅Λ*≅Λ、v=xe+qye、R=Aeven/Ann q、I=(xbar,y)，Hom(Msat/M,F/W)=Isat/I。R1269/70真实η及前驱给R/(I,q²)=W/(η,b₀,b₁)；保inactive、原Λ及整条剩余域socle，单trace不够。
 
 [R1273](results/R1273-original-integral-Abel-jets-and-period-ideal-last-CM-column.md)：实际z_j∈I，饱和末列恰z₁∉Σ_(j≥2)Wz_j+pI；未饱和由Γ全核图/P°单位末jet表达。保同一r、双deck、跨因子及I/pI。R1274部分p的b₀特征零非零不推modp单位或全局除点。
 

@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限素数、条件结论、低权/局部Abel/部分子群均不够。
 
-此前逐字状态在[最新open归档](open-archive-2026-11-29-before-reverse-Fourier-Toeplitz.md)，沿链保全部旧公式、来源、执行pins和关闭边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-Gaussian-full-p-divisibility.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -28,7 +28,7 @@ R1148同一canonical cusp φ_h(Ξ5,9;14)、全global H¹L3/5/9生成及共享γ5
 
 原R1194完整Dixon/Hahn、quadric/Hermitian尺度、指定e/K4及所有窗口沿本次逐字前态与[results](results.md)，不重做。R1225/27 J_N=11u_(N+1)/18−U_N/18−M2/9，e=0只给U_N=0；R1226原W任意有理递推≥4。旧WZ run46182457620/job141094852232：τ1/2有限ansatz无末shift、τ3求核3510.18秒timeout、τ4未试；完整回执/curl规范已登记，不重跑。R1230固定char0Gosper障碍不排R1232有限p完整Cauchy/高半/随p证书，M2端值unit未付。
 
-R1234/36的原K₄同T_N双和、R1238完整Cauchy/Hermite权与网格导数、R1240特征零最小递推沿原文及[此前open](open-archive-2026-11-29-before-reverse-Fourier-Toeplitz.md)。它们均未将首行或网格单位传给指定末端；p共振与完整双和不能删。
+R1234/36的原K₄同T_N双和、R1238完整Cauchy/Hermite权与网格导数、R1240特征零最小递推沿原文及[此前open](open-archive-2026-11-29-before-Gaussian-full-p-divisibility.md)。它们均未将首行或网格单位传给指定末端；p共振与完整双和不能删。
 
 [R1241](results/R1241-original-second-resonance-and-marked-jet-plateaux.md)原e=K4=0 iff T_N=T_m=0 iff T_j全零于N..5N+3。R1243首跳unit仍容末端抵消。R1247完整模p² prefix carry给S_(qp−1)/p=q b_q(F(−1)−c)，各块末的TN、D、L_q、J_q全项沿前态及原文，双零消这些块末但q=N另有二级分母；不跨共振。
 
@@ -40,7 +40,7 @@ R1234/36的原K₄同T_N双和、R1238完整Cauchy/Hermite权与网格导数、R
 
 [R1284](results/R1284-original-Fourier-Pade-common-zero-and-distinct-pole-bound.md)：原Padé约去g，c=deg g、d=ord₀g；全极点/高重零给3c−d+ε₁+B≤N，故d≤⌊N/2⌋。全部额外扣除沿文，仍允许原e=K₄=0即d≥2。
 
-[R1286](results/R1286-original-second-elliptic-quotient-and-separated-Fourier-residues.md)：R1278原P完整等于Padé靶的倒数齐次化；同一genus4上第二degree3商给H₊=(δα)⁻¹η^(−p)Ψ₂，无未知p次幂。第四源在二挠点只留K₄简单极、三挠点只留e的三级极；全相对Frob和常数明确。由真三挠平移的安全高阶误差，原e是单位倍Σbinom(4N+3,i)²，K₄为同一c_i向量的全部定权非对角自相关；未删其余项，非同时零仍待。
+[R1286](results/R1286-original-second-elliptic-quotient-and-separated-Fourier-residues.md)：原P恰Padé靶倒数齐次化；同一genus4的第二三次商给H₊=(δα)⁻¹η^(−p)Ψ₂。第四源分别留K₄的二挠简单极与e的三挠三级极，保相对Frob/全部常数。原e是单位倍Σbinom(4N+3,i)²，K₄是同一向量的全定权非对角自相关；共同零未排，完整平移误差沿归档。
 
 [R1289](results/R1289-original-Fourier-companion-low-pole-and-Cartier-square.md)：原e0旁列极阶p−2，唯一有界原函数A=u²C_A/(1+X)^N的0/−1/最高项皆单位；K₄是其指定加权系数，零恰第二个有界原函数存在。全部三Cartier零、平移误差、次数及尺度沿文；仍未排两原函数共存。
 
@@ -62,13 +62,11 @@ R1234/36的原K₄同T_N双和、R1238完整Cauchy/Hermite权与网格导数、R
 
 R1179 §§1–12的J4/J6/J8、T3/T5/T7与bad Bp−7/good Bp−5下Hankel det−T5²均保原尺度；它不是Δlow。R1135两twist统一z∈Fp，actual-good代数仅d非零平方余对待排；真实向量场闭性未付。R1127/29的跨盘unit及线性多nonconstant不代盘内高度/注入。
 
-[R1154](results/R1154-original-Gaussian-first-profile-and-joint-finite-Gauss-moments.md)保原Qν/harmonic carry与3Bp−3/8补项；p1019仅否无条件旁零，不扩扫。[R1161](results/R1161-original-Gaussian-all-row-Bol-Legendre-transport.md)全good同权Bol/Cartier/finite-log及原差Res_G r_s dlog(Y_c/Y_c′)已付，其它SS/Y根trace与低偶余核保全，∞已排；Hecke不自动保Gaussian余核。全部具体式沿本次逐字前态和原文消费。
+[R1154](results/R1154-original-Gaussian-first-profile-and-joint-finite-Gauss-moments.md)/[R1161](results/R1161-original-Gaussian-all-row-Bol-Legendre-transport.md)：原Qν/carry/3Bp−3/8、全good同权Bol/Cartier/有限log与实际差Res_G r_s dlog(Y_c/Y_c′)已付；保其它SS/Y根trace、低偶余核及真实尺度。p1019仅否无条件旁零，不扩扫；∞已排，Hecke不自动保Gaussian余核，跨盘unit不代盘内注入。
 
 [R1228](results/R1228-original-Gaussian-complete-Fay-high-boundary.md)完整总2p+1边界先减真实gauge极 $\ell=\Delta\eta^{p+1}/(p+1)!$ 才整。$\widehat B=B_{lo}+2\beta\sum_{s\ odd}d_s/[s(s^2-1)]-a\Delta\eta^2/(12\beta^2)$，保principal列、完整低指数卷积；原Appell付 $G_{2p-2}=-a/(3\beta^2)$。mixed Euler仍保binom(2p+1,p)乘高极，不加Blo或Bhat为零。
 
-[R1231](results/R1231-original-Gaussian-mixed-Fay-regularization-and-finite-carry.md)原 $S=I-2\binom{2p+1}pB$ 中二项式必须保modp²。$S_{reg}=S+4\ell$整，准确为 $I-4\widehat B+4(\eta^{p+1}-\eta'^{p+1})$ modp；末项来自p×真实极。保实际标签、整化选择、Blo、principal与全部mask，不给Sreg或I赋零。
-
-[R1235](results/R1235-original-Gaussian-Fay-boundary-and-reversed-discriminant-log.md)原热式v=2保F−1=1/F0=w，准对角Θ^n w/[n!(n+1)!]逐项消真实gauge极后给Bhat。原判别式D0有限log=L(u²)，L′=12w0；$b'(Z)=Z^mL(1/Z)/24$、b0=0、deg b=m、首系数−aG/6。准确Bhat=b(Z)−b(Z′)，全部Blo已计入；Sreg−I=4Δ(Z^(m+1)−b(Z))。actual Z,Z′∈Fp但不预设互负，范数非零不能替整个表达式或good-mask。
+[R1231](results/R1231-original-Gaussian-mixed-Fay-regularization-and-finite-carry.md)/[R1235](results/R1235-original-Gaussian-Fay-boundary-and-reversed-discriminant-log.md)：真实整化S_reg=I−4Bhat+4(η^(p+1)−η′^(p+1))，末项为p乘真实极；保原Blo/principal及全mask，不赋I或S_reg零。原热式v2与完整gauge消去给Bhat=b(Z)−b(Z′)、b′(Z)=Z^m L(1/Z)/24、b0=0、deg b=m，首项−aG/6；S_reg−I=4Δ(Z^(m+1)−b(Z))。actual Z,Z′∈Fp不预设互负，范数非零不替完整表达式。所有原尺度/标签已归档。
 
 [R1237](results/R1237-original-mixed-Fay-radial-projection-and-principal-difference.md)Teich径向平均在特征零准确隔离原I，r=±1保原平方，Fay两支完整折并。加gauge必须保权二w(T+U)；四axis全核给 $\kappa_p=(37-28(2/p))/4$ 单位，$d_m=\Delta(\mathcal L_m-2wF_{m-1})/\kappa_p$ 为同一实际principal差的严格低层二次读取。原mask只剩此项加低偶Bernoulli出现例外，不添I/Sreg/低差零。
 
@@ -76,9 +74,11 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7与bad Bp−7/good Bp−5下Hankel det−T
 
 [R1302](results/R1302-original-Fermat-quotients-and-full-relative-Mordell-Weil-rank.md)：原c0在非双曲循环商六点秩5，三个双曲商各秩3；H/Q增秩≥5p−16，Hζp/Qζp增秩≥(p−1)(5p−16)。d处三簇、形式核及完整角色独立沿文；各K扭正秩，尚无普遍上界。
 
-[R1304](results/R1304-original-Hurwitz-Klein-small-quotient-faithful-rank-and-root-numbers.md)：原c0在维h=(p−1)/6的Hurwitz小商B给K二次非挠类，并迫TD四项秩差≥φ(3^v)。真实Res同源底为D₀；全部Hurwitz支自动tame，N_B=p^(2h)，W(B^K)=(−2/p)、Std根数(−1)^h。仍待真正代数上界，未据符号排点。
+[R1304](results/R1304-original-Hurwitz-Klein-small-quotient-faithful-rank-and-root-numbers.md)：原c0在维h=(p−1)/6的Hurwitz小商B给K二次非挠类，并迫TD四项秩差≥φ(3^v)。真实Res同源底为D₀；全部Hurwitz支自动tame，N_B=p^(2h)，W(B^K)=(−2/p)、Std根数(−1)^h。R1310给单进程上界，未据符号排点。
 
 [R1306](results/R1306-original-Hurwitz-terminal-two-isogenies-and-Heisenberg-descent.md)：真实[p]分解的末核εω²、次末εω⁵；固定K₈例外外次末点群双射，原Z过末两箭头 iff[M(U)]=0。非零类在固定K₂例外外属唯一εω⁻¹单位线；全部分母局部零，Gaussian p处亦零，仅迫εω²类群，不据此排点。
+
+[R1310](results/R1310-original-Gaussian-full-local-p-divisibility-and-Hurwitz-rank-bound.md)：全部原同源局部指数为前h个1、后h个p；rank B^K(Q)≤⌈h/2⌉+2Σr_s，s=5,11,…,p−2。单一B_(s,ε)进程全单位⇒r_s=0且全局p饱和；实际Gaussian Z在当地总属p^m，m=v_p(U−V)，该条件下全球亦然。上界仍不足强迫原点消失，保真实类群和首次除点后的条件。
 
 ## O3：固定低权 cohomology 与原 Igusa 投影
 

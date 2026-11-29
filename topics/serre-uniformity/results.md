@@ -1,5 +1,7 @@
 # 结论索引
 
+- **Gaussian原点的完整局部p整除与Hurwitz代数秩上界（已证明）**：[R1310](results/R1310-original-Gaussian-full-local-p-divisibility-and-Hurwitz-rank-bound.md)：全部原同源局部指数为前h个1、后h个p；rank B^K(Q)≤⌈h/2⌉+2Σr_s，s=5,11,…,p−2。单一B_(s,ε)进程全单位⇒r_s=0且全局p饱和；实际Gaussian Z在当地总属p^m，m=v_p(U−V)，该条件下全球亦然。上界仍不足强迫原点消失，保真实类群和首次除点后的条件。
+
 - **实际反向Fourier块的Toeplitz平方与指定Pfaffian（已证明）**：[R1309](results/R1309-original-reverse-Fourier-block-Toeplitz-cosquare-and-Pfaffian-gates.md)：原反向块准确给MD_b⁻¹M=c₀JT⁻¹；Toeplitz pencil全简单谱6i+5、ker(T−Tᵗ)=kMe_N。原e/K₄双零恰首两指定主Pfaffian同零，v₁=5q_N(0)/6−a³q_N′(0)及共同尺度已核；未从整谱简单推出缺列非零。
 
 - **原Hurwitz点的末两次同源下降与Heisenberg障碍（已证明）**：[R1306](results/R1306-original-Hurwitz-terminal-two-isogenies-and-Heisenberg-descent.md)：真实[p]分解的末核εω²、次末εω⁵；固定K₈例外外次末点群双射，原Z过末两箭头 iff[M(U)]=0。非零类在固定K₂例外外属唯一εω⁻¹单位线；全部分母局部零，Gaussian p处亦零，仅迫εω²类群，不据此排点。

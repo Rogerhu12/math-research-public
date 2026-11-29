@@ -75,3 +75,11 @@
 - 根回读R1061.59的F/V相对双向平方，核原1/U、D与D₀的尺度及输出次数使mod U^p系数决定整函数；逐矩阵核J、D_b反序和T上三角方向，得到真实cosquare全简单谱。Pfaffian仅用秩2N、外幂与adjugate给共同尺度，保指定两缺列而不以全Gram范数代替。根在未引用的初候选中查出一阶Gram权差四倍，已改v₁=5q_N(0)/6−a³q_N′(0)及K₄=3δ²Γv₁/(2a³v_E²)后全文通过；坏blob未发布。未运行数学程序。
 - 上一条R1306安全快进6c6c3bc247d2c63295f47019d2e4936e15140ec5，唯一父4b2a16289d622f538316cbff8aee8eec0513126e（2026-11-29 04:17:29 UTC）。初父abfdcf87ccf6b11447ee9949fb321408e1dfe124更新UNKNOWN即读959fe703dfae9f958c298de010c6fd2070dddee4；再UNKNOWN即读4b2a16289d622f538316cbff8aee8eec0513126e，各次两README/课题差异为空，第三次成功。R1309修正候选blob44a44e000d4c2f52a4464720e4bfef63349a6b03全文核通过；H/open完整前态归档后压缩旧接口，保全部未付门。04:29:51Z CLI仍No usable execution environment；上一真实pull为03:45:20Z，恢复即补。
 - 本push规则：本次R1309 API第1次安全快进；真实main fdcb8b142a4e6ee7c8c3c0f8493ffec9fcdf4658（2026-11-29 04:31:34 UTC），对父6c6c3bc247d2c63295f47019d2e4936e15140ec5比两README/本课题差异为空。唯一父、expected_sha及force=false；拒绝即读新head比较重建。API非pull，恢复补真实pull；主目标OPEN。
+
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1310 Gaussian全p整除与Hurwitz秩上界
+
+- 根逐层核真实临界模型t^p−t=c*s²、全属分量与Shu Proposition3.12式(3.14)的tame惯性，L的二次层确杀二次角色；好模型余切权3,9,…,p−4与Cartier零给整个当地p部。先在未分歧Néron形式群取log再除p^m，才移入深度≥3的好模型指数盘，核原两个光滑截面及唯一反不变除点。全部2h箭头用真CM同源/单位的过滤对角和不变整格算指数，不漏Tamagawa或未分歧下降因子。
+- 对每个核εω^a逐位核两种奇偶的连接类、类群本征型与单位消去，完整相乘得秩界；p饱和保所有中间唯一当地提升。亲读Sharifi Lemma4.5.2/Theorem4.5.6及Rubin §3.4，核扩理想的p单射、全导子dp、(σ_b−b)首因子单位及广义Bernoulli模p²幂和，准确只取s≡5(6)进程。没有假全进程regular，也没有从全球可整除推出原点为零。未运行数学程序。
+- 上一条R1309安全快进64f9eba50ac744fefaa236b8e53f916d81fd6edf，唯一父fdcb8b142a4e6ee7c8c3c0f8493ffec9fcdf4658（2026-11-29 04:31:34 UTC），两README/本课题差异为空，第一次成功。本篇候选87c378cc036799e591fbadda70075680bacbb61d经根全文核通过，仅在本提交补确切Stickelberger原始出处；H/open完整前态归档后压缩旧段。
+- 本push规则：本次R1310 API第1次安全快进；真实main b3d4a04c77197263fbc6a00ed3bb3f1fb68b6211（2026-11-29 04:32:58 UTC），对父64f9eba50ac744fefaa236b8e53f916d81fd6edf比两README/本课题差异为空。唯一父、expected_sha及force=false；拒绝即读新head比较重建。API非pull，恢复补真实pull；主目标OPEN。
