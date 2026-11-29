@@ -4,8 +4,8 @@
 
 ## 1. 授权、规则、拉取
 
-- 最近实际pull后双README已读锚 `2a890bfe4c2f44dcea43c039c59f3c3ff5615026`（2026-11-29 01:01 UTC）。
-- 私库00:11:46真pull已读 `e0f3178d4e937aafc7d206abd437b733acf607f0`，全部28次pull双README空diff；QUEUE更新本会话/2026-11-29进行中已push `e206633fa2411cbf93c87c35abe7e6f95d762540`。最迟01:11 UTC再pull。
+- 最近实际pull后双README已读锚 `10a8f808ae915edd06a710384268b0f3e4f7628a`（2026-11-29 01:05 UTC）。
+- 私库01:01:20真pull已读 `342f797b5d95ca621b35427c97511b00cb775de9`，双README空diff，QUEUE仍本会话/2026-11-29进行中（原push e206633f…）。最迟02:01 UTC再pull。
 - 每条结论push前pull/rebase核根与课题README；变化只读diff立即执行并记锚。两库至少每小时pull，NFF立即rebase/push至成功、不force。PAT只CLI。H<10KB、单MD<100KB、课题<200MB；§15科学/证书数组全不进Git/Release；§12不另设审批或重复门；§16新agent显式gpt-6.2-astra/ultra/forknone。API403不换端点规避，正常CLI Git。
 - 真完成须同一完整g/参数/t域的连通闭C²嵌入连续族：H有内点/径≥.2D，整像held≥.1D不对齐，全E3 δE>0，全时reach≥.03D，全域全时metric≤1e−6；空间/频率/时间精化到机器或求解容差，多个t小网格、严格存在差距，再提高比例。有限pair/λ<1/条件预算均非完成。
 
@@ -27,7 +27,7 @@
 
 ## 3. 资源、DN与后继接线
 
-[原tmpfs联合门](notes/2026-11-29-tail-complete-prefix-tmpfs-joint-budget.md)469f/ebbf冻结：RAM全付原P−已观测baseline+E512MiB+完整B+W+J8MiB，st_blocks只抵已经占盘，DONTNEED零RAM信用；6global+3method恢复与全部原门/codeidentity已source-only付。1537原门重复计已完constructor，tail正另写mapping/ready phase，不改旧源或旧记录；保持全B/W/J/E及所有原资源门。
+[原tmpfs联合门](notes/2026-11-29-tail-complete-prefix-tmpfs-joint-budget.md)469f/ebbf冻结：RAM全付原P−已观测baseline+E512MiB+完整B+W+J8MiB，st_blocks只抵已经占盘，DONTNEED零RAM信用；6global+3method恢复与全部原门/codeidentity已source-only付。[独立mapping/ready phase](notes/2026-11-29-tail-tmpfs-post-QR-phase-source.md)已付source-only35929真0/4.847s/63656KiB：只在原完整QR/discard真返进mapping，完整原mapper/替换/trim真返进ready并先过门；新preJ前回full。1537历史样本整数式分别2258755584/3307331584B，仍全付B/W/J/E与原门，无驻留信用或生产阶段结果。
 
 [完整native memory](notes/2026-11-28-tail-complete-native-memory-source-preparation.md)保staged manifest/完整H/J/audit，typedCOO完整位同已付，无生产native。第[5 DN v2](notes/2026-11-28-tail-integral64-memory-dn-v2-preparation.md)直接原8011、eef先c56后、inner结束才退私有loader；native4/chord3/8outer/真mean不变。[λ1原字节路径桥](notes/2026-11-29-tail-literal-lambda-one-import-for-frozen-DN.md)真λ1原全门后才复制五原件并直接委托第五coordinator；原summary/run/绝对依赖不改，compile/help/describe真0，无实际进口/native。第六DN只源草稿，不能冒已执行。
 

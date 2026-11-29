@@ -322,3 +322,7 @@ Astra-held10-7c4e33ee-20261128：登记[89原件恢复增量](notes/2026-11-29-M
 ## 2026-11-29 01:00 UTC — R106全部物理参数列weighted误差有理预算实算
 
 Astra-held10-7c4e33ee-20261128：登记[完整weighted有理预算](notes/2026-11-29-analytic-weighted-gauss12-all-columns.md)。唯一actual 80f4db真exit0/.405389885s/13436KiB；源码5922ab1e…只读两个已付R102与864e5d83…理想核报告，对全部25/33列作Fraction E/P/H/六阶Leibniz、24increment和25行Omega、真同D的beta/phase传递；平方根isqrt向上舍入。几何phase界约1.197613126e−12/1.519022910e−9，最高物理参数列3.445046261e−6/.003661721865；未用pscale/logq，未省参数或改r4，未把m=3j误当psi频。完整报告39d222d7…/1128198B已保存，数组不进Git。只证理想GL12、准确参考panels/点值/运算，尚欠实际binary/affine/内核点值/浮点累加和外层position/center；界大小不认作实际误差。没有重跑R102/理想核/core/field/J/BVP或接受门。
+
+## 2026-11-29 01:03 UTC — 完整QR后真实mapping/ready分阶段资源入口
+
+Astra-held10-7c4e33ee-20261128：登记[独立资源阶段来源](notes/2026-11-29-tail-tmpfs-post-QR-phase-source.md)，f3ebb493…/7dc36a14…/9eee5b71…保冻结469f/ebbf及原8 codeidentity。只在原_CONSTRUCTOR/discard真返的唯一caller进mapping，全部原bytecheck/字段替换/原trim/v3退引用真返后进ready且立即过完整后续门；下一preJ原trim前回full，实际budget重绑当前mesh。保全部B/W/J/E、原baseline与原门、零文件/RSS/DONTNEED信用。35929真实source-only0/4.847009816s/63656KiB，三compile/help/describe/2真实hook安装恢复/9cfe头核；无core/J/native/QR或mapping-return生产执行。历史1537新mapping2258755584B、ready3307331584B只为整数预算，不重标旧gate。root全文核源码，无重复数值检查。另01:01:20私库真pull至342f797b…双README空diff/QUEUE本会话进行中不变；公开ENOSPC仅清已持久保存的32自有重复副本并逐原5文件恢复rebase，已继续正常push，科学原件不动。

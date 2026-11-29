@@ -6,11 +6,11 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
-**最新实际输入**：[完整M40参考升模](notes/2026-11-28-design-r87-M40-staged-complete-lift-actual.md)51256真join0/owned0、原102径向×3872角全六jet门过，最大5.551392671943392e−15；完整1347点/121状态/40参数保存。两阶段原完整initial参数J已实算。最高接受仍λ=.128，新initial未接受；design已于00:20:30 UTC以TTY28569唯一启动严格M40完整BVP；独立tmpfs联合门保完整原资源与数学要求，当前实际状态见HANDOFF。旧39379已走原nonce撤销未来spawn协议，其自身终态未知；下列旧等待记录保留历史，不再是当前owner。
+**最新实际输入**：[严格M40第二J后终态](notes/2026-11-29-design-r87-M40-tmpfs-second-J-interrupted.md)28569真child−9/tool247/owned0，原因未知，最高接受仍λ=.128。已付[完整lift](notes/2026-11-28-design-r87-M40-staged-complete-lift-actual.md)、首完整QR/3个Newton全步及1347→1537；原第二完整CSR保留，候选仍safe_for_reuse=false。完整f953 preJ #2保1537/121/40，已存逐C字节同的9cfe四字段恢复包。[独立mapping/ready资源入口](notes/2026-11-29-tail-tmpfs-post-QR-phase-source.md)只source-only真返、无新科学求值，接严格同点首J读取后继续唯一完整求解；不改原方程/资源门/接受阈值。原件[恢复索引89项](notes/2026-11-29-M40-preJ2-weighted-durable-recovery.md)已保存。旧39379原nonce已撤销未来spawn、自身终态未知；下列旧等待与工程来源保留历史，不是当前owner。
 
-[完整积分后继来源准备](notes/2026-11-28-design-r87-complete-integral-followup-prepared.md)两新源实际compile/help0：485e只观察原initial现有调用，不添求值；ef4906在原b231/lifetime/full-J首次core前接eef64，原RHS/J批8与全变量/门保持。39379为唯一等待器，未spawn不冒升模成功；真实全lift返回才可绑下一BVP。
+[完整积分后继来源准备](notes/2026-11-28-design-r87-complete-integral-followup-prepared.md)两新源实际compile/help0：485e只观察原initial现有调用，不添求值；ef4906在原b231/lifetime/full-J首次core前接eef64，原RHS/J批8与全变量/门保持。该记录当时39379为唯一等待器，未spawn不冒升模成功；现真实全lift已由后继完成，39379撤销见最新状态。
 
-[原Gauss独立行分块](notes/2026-11-28-analytic-material-integral-row-batches.md)已对真实完整M32/原pscale升M40作70项位同核；两个积分各64行，完整外层cumsum/center/cache不变，各271/193行真实跨块，非1347全lift。[生产后继46574真终态](notes/2026-11-28-design-r87-M40-bounded-integrals-full-lift-actual-interruption.md)已返M32全4096角initial、M40未返且−9/owned0，无initial/transfer/六jet；原因未知。唯一39379继续等3GiB连续3观后执行同完整问题，细phase不增加任何原求值。
+[原Gauss独立行分块](notes/2026-11-28-analytic-material-integral-row-batches.md)已对真实完整M32/原pscale升M40作70项位同核；两个积分各64行，完整外层cumsum/center/cache不变，各271/193行真实跨块，非1347全lift。[生产后继46574真终态](notes/2026-11-28-design-r87-M40-bounded-integrals-full-lift-actual-interruption.md)已返M32全4096角initial、M40未返且−9/owned0，无initial/transfer/六jet；原因未知。该记录当时39379等待3GiB连续3观，细phase未增加原求值；后来已撤销未来spawn，见最新状态。
 
 [94362显式port全lift终态](notes/2026-11-28-design-r87-M40-explicit-port-full-lift-actual-interruption.md)真实child−9/owner247/后代0，c56已装但无initializer/transfer/六jet结果，不推定终止具体点。原M40 port保全；独立两个a/b积分64行分块保持每点原GL12、全部角点和外层cumsum/center/cache，正在接真实后继。
 

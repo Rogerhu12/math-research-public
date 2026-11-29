@@ -1,0 +1,75 @@
+{
+  "kind": "source_only_real_complete_QR_mapping_ready_phase_resource_entry",
+  "scope": "Independent added engineering gates; no new scientific solve or acceptance.",
+  "note": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-29-tail-tmpfs-post-QR-phase-source.md",
+    "sha256": "9234a6e98f29c9d5b177e26dc4c931c699895a75df77f7a8a790a4247668fb81",
+    "bytes": 4731
+  },
+  "source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prefix_tmpfs_post_qr_phase_driver.py",
+    "sha256": "f3ebb4936ef1cbcce2b1647a49e739436a569dd3ba1461244fe602b1181d5dda",
+    "bytes": 9956
+  },
+  "phase_budget": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/tmpfs_post_qr_phase_budget.py",
+    "sha256": "7dc36a14291120421e91ba14e0a7949af94fda8e09b715d8ad37d8999ded98c4",
+    "bytes": 11906
+  },
+  "checker": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/check_tmpfs_post_qr_phase_source.py",
+    "sha256": "9eee5b715632dffe5f7fb11688e1f92c562bd748ad139adc60467ddc2bde37df",
+    "bytes": 8130
+  },
+  "actual_source_only_report": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/tmpfs-post-QR-phases-source-check-20261129.json",
+    "sha256": "4ffc79cd6fcb0797fda5d8f041ca1bce515ceca20fc8005b457928621854ae7e",
+    "bytes": 14865
+  },
+  "actual_session": 35929,
+  "actual_tool_exit_code": 0,
+  "actual_elapsed_seconds": 4.847009816003265,
+  "peak_process_RSS_KiB": 63656,
+  "source_compile_count": 3,
+  "CLI_return_codes": {
+    "--help": 0,
+    "--describe": 0
+  },
+  "protected_original_code_identity_count": 8,
+  "all_protected_code_identities_original": true,
+  "actual_two_metadata_hooks_installed_and_restored": true,
+  "actual_numerical_or_storage_constructor_calls": 0,
+  "actual_QR_or_mapping_transition_executed": false,
+  "source_only_historical_dimensions": {
+    "n": 121,
+    "nodes": 1537,
+    "k": 40
+  },
+  "source_only_historical_requirements": {
+    "original_full_joint_RAM_bytes": 3669811124,
+    "mapping_only_joint_RAM_bytes": 2258755584,
+    "mapped_ready_joint_RAM_bytes": 3307331584,
+    "complete_tmpfs_backing_writes_and_journal_bytes": 1629609984,
+    "actual_st_blocks_credited_only_against_disk_bytes": 1430380544,
+    "mapped_logical_or_DONTNEED_RAM_credit_bytes": 0
+  },
+  "historical_budget_source": {
+    "path": "/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40/latest-complete-prefactor-storage-budget.json",
+    "sha256": "571ad3ee81c4f2a8b96d50e3b98eedbb0a07d7f497b63373a65ab3104f53d891",
+    "bytes": 14347
+  },
+  "historical_last_observation": {
+    "path": "/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/tmpfs-joint-budget/latest.json",
+    "sha256": "66199f40cf95ae86cf61ae966eff321aaf717b93ae4dddfdf528b9e74b66059d",
+    "bytes": 2534
+  },
+  "complete_initializer": {
+    "path": "/tmp/held10-design-7c4e33ee17de-20261128/M40-complete-J-f953-C-order-restart-20261129/initial.npz",
+    "sha256": "9cfe33b527756f93cda3afa5e2400d38b217901eab1fc93b8b7564e265878601",
+    "bytes": 1419883
+  },
+  "original_source_or_scientific_bytes_modified": false,
+  "old_termination_cause_inferred": false,
+  "current_resource_admission_claimed": false,
+  "positive_new_BVP_or_lambda_one_or_full_DN_claimed": false
+}
