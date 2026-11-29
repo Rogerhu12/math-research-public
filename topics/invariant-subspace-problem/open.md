@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-D-star-delta-3797-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-whole-affine-success-3798-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴，degree2闭。仿射3796数学第2次修错已登记，未预报。新[全D-star Delta普通身份](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-general-nonneighbor-star-delta-original-identities.md)给Delta(Rmu−2f)=RnW+κED+4ND−2PD；nunit图双因子unit，n0整面仅乘积0，另由平方零厚度+旧常数D面得(mu,Q)=1。四邻单点原四次/未知头、唯一2+2条件trace继续；余节点/物理未付。
+1. rankH4余211/1⁴，degree2闭。三邻完整K4的[整个仿射D面已闭](notes/2026-11-29-whole-affine-corrective-success-8542.md)：3796数学第2次一字符修复后0.164173s/0，全9/gcd1/Theta消回8原ordinary，右端三次旧unit；第1次NameError保。γ现在全图unit，可规范1；不外推仿射nunit，保一般Delta及n0(mu,Q)覆盖。四邻单点四次/未知头、唯一2+2条件trace、其余物理/算子桥继续。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

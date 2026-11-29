@@ -449,3 +449,9 @@
 - 合成全误差Delta(Rmu−2f)=RnW+κED+4ND−2PD，完整K4只付W/R；nunit图才付Delta与Rmu−2f，两个整零面准确归n0，不删d1。
 - n0再加mu=Q0时，cτT²−2ctmu−mu²+2bxmu=−abx²和y=−bx/c给边差J²0；旧常数D面1=F+xA+yB经1=F(2−F)+(1−F)²普通提升，付(mu,Q)=1而非分别unit。
 - 完整纯证明和原同源身份直接登记；0数学程序，不重复旧常数面计算。继续n0各新支/一般非仿射，仿射修错第二次仍等实际回执。
+
+2026-11-30 02:55 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 3796修错数学第2次实际SUCCESS：run46297385171/job141454332799/pinad0993ec，0.164173073s/0/RSS20576，stdout7403B/70483aa6；第1次运行期NameError完整保。
+- 全部3mean/5同m NP/Theta和三项预定单位先形成；全9gcd1，Theta实际306L消回，八原ordinary右端Dclear为三次已付unit（不是常数），仅E0/E1/N0末乘子非零16/16/6。
+- 所有恢复分母和先前闭面均有普通来源，全厚度仿射原商含1；一般T=alpha+beta v+gamma e上1∈I+(gamma)，支付gamma，可规范1但不外推仿射n/1+2d。
+- 本次runner真实18:49 pull及两README无变保小回执；18:50私库真实pull状态相符。只登记实际返回，不复跑缩源验证，继续非仿射/四邻/完整物理及ISP主问题。
