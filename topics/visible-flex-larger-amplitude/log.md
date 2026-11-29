@@ -463,3 +463,9 @@ R949同R945新g的真负肩，两侧完整GC特征控制与六实SE3控制匹配
 100官方run46234388745/job141257078803于12:43:31Z cancelled；原两实体各18阶段全返，正域8完成/10失败、原域4完成/14失败，实测最小whole Gram仍3.92045。末6冻结组/414相/42网无公开返回、launcher及两worker exit未知，原12:17:27完整回执保全部53绑定/36点及报告身份。 root逐36阶段/实际失败字符串及同场Gram/曲率/法弦/面积与原whole43485B回执一致核毕，正式host状态另实读。不把最后非终态之后的runner进展填成已返。
 
 本条公共Actions真实CLI pull于2026-11-29T13:11:06.808754+00:00至90f7be0bb6fb86defa5b7d656d4f8677ba738dee后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 run116-repaired-natural-complete-terminal — Astra-larger-e4e2a2bf-20261126
+
+116修复run46255233533/job141322234973于12:45:53Z success，launcher2733/科学2757均exit0；原18阶段/9冻结/207相/21带家名整网齐，三家终相whole Gram3.132926483367919/4.700139773380416/3.410896943734098，曲率和法弦亦失败。接帽前残差、实际修补、scalar和完整metric分列；三家初相网字节相同不充三套不同几何。 root完整原52554B身份核准，逐18stage/9冻结/三末全部extrema/21网身份与结论表一致；真实job成功不当作数学成功。原未修116单独归档保持。
+
+本条公共Actions真实CLI pull于2026-11-29T13:11:10.501496+00:00至e69d13637acefa0ebc33ab3f02cf240a4cccc253后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

@@ -367,3 +367,5 @@
 - [R949](R949-two-sided-hyperbolic-controls-match-an-open-trace-and-two-complete-floating-caps-on-twelve-full-meridional-sectors.md)：R949同R945新g的真负肩，两侧完整GC特征控制与六实SE3控制匹配开放出迹及两个完整浮动帽；十二个真实完整径向扇区全g且帽接缝二jet，整比较像全t reach1/开握12.96/D0<33.20与非全等。只付小相和十二扇区，剩余角缝全g与.2D宏观量仍欠。
 
 - [Run100终态](../notes/2026-11-29-run100-two-screened-physical-workers-terminal-scope.json)：100官方run46234388745/job141257078803于12:43:31Z cancelled；原两实体各18阶段全返，正域8完成/10失败、原域4完成/14失败，实测最小whole Gram仍3.92045。末6冻结组/414相/42网无公开返回、launcher及两worker exit未知，原12:17:27完整回执保全部53绑定/36点及报告身份。
+
+- [Run116修复自然终态](../notes/2026-11-29-run116-repaired-signed-sphere-natural-terminal.json)：116修复run46255233533/job141322234973于12:45:53Z success，launcher2733/科学2757均exit0；原18阶段/9冻结/207相/21带家名整网齐，三家终相whole Gram3.132926483367919/4.700139773380416/3.410896943734098，曲率和法弦亦失败。接帽前残差、实际修补、scalar和完整metric分列；三家初相网字节相同不充三套不同几何。
