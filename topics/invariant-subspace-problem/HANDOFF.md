@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 81bb4999dcc7927349302bff37335e899654801c（2026-11-29T13:50:18.822932+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** 48dfee771178b8d33a408d10fab55e7b644be797（2026-11-29T13:52:31.157167+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE本会话进行中；2026-11-29 13:30:42 UTC恢复部分检出后真实pull，根规则无变、状态相符；私有回执不公开。
 - **执行环境：** 13:30恢复blob:none检出并真实pull，API只读亦可用；最新13:43准确tree核156258037B/12290blobs，MD与单件全无超限[回执](notes/2026-11-29-topic-metadata-size-1343-8542.json)。无数学重跑。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-AD0-transverse-3540-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-NV-head-pair-3545-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -31,7 +31,7 @@
 - S0/Lt0全闭：615次QQ覆盖与全部退化面；9d0c真163.601秒/0，源/回执/旧失败保总定理与归档。
 - 一般LS保(Pf,Pt)非同时零、Δ0的Φ，四值二次/三一次、六投影/四Gram仅必要。自由f/t低NP/jet原身份已成、η余项全保；新9自由变量原N4三个ell缩放短式全返，6ms/359乘/9零差，无mean/W/Phi假设或逆。原失败保档。
 - Delta0/W对ell首项零整支(u=1/2,Q=2)已闭，W0可付u(Q+2)−2；W0整k=−1线已闭，末非约化域原D=0，可付k+1。原完整98/12次覆盖、整域返回及实测源3769e6d6/43393adf均在正文。
-- **W旧闭支/冻尾保。** h0/k1及对称、h0旧unit保；a=h0/tunit已付r/J_B、整q/A1恢复。新[真mean首一s²/NV一次](results/R150-appendix-unit211-h-zero-a-zero-true-mean-monic-s-square-and-original-NV-linear-model.md)：真实E1−c(1+4c)EC头8c²旧unit，E0/EC/NV给完整2×6原列；保全部moment误差、κ1及p−t0。NV头两因子k+2−2λ、k−1+κw均未付，继续其原零面/其它PN。≤4纤维须固定b,c,λ,k,w,r,t；整图未闭。
+- **W旧闭支/冻尾保。** h0/k1/对称及h0旧unit；a=h0/tunit已付r/J_B，整q/A1、真mean首一s²/原2×6保。新[NV两头共同零面整闭](results/R150-appendix-unit211-h-zero-a-zero-original-NV-two-linear-heads-common-zero-exclusion.md)：H1=k+2−2λ、H2=k−1+κw，原三矩保整k²−2k−1；NV常数付U0，真PB/NB给z²，E1/EC常数−16bc t²并普通提升厚度。只付(H1,H2)=1，单头及整a0未闭，续原PN/物理。
 - **Q=1−u整个原图已闭，全局付u+Q−1。** 全QQ/模根/三整域返回、准确源和冻结失败保总证及归档。
 - **旧D≠0值图等权b=c全闭，仅该图付ell−u；W另付k+2/Q−2。** 824次覆盖及末m半QQ单位保总定理/归档，旧600秒门不重放。
 

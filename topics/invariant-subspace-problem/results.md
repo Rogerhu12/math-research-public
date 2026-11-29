@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜已证明：unit211 a=h=0 的两个原 NV 头不能同时为零。** [R150 NV 两头交集普通排除](results/R150-appendix-unit211-h-zero-a-zero-original-NV-two-linear-heads-common-zero-exclusion.md)：原三矩/头差保整k²−2k−1和两根，真NV常数付U0，完整PB与NB/EB给精确z²厚度；两真mean中心组合−16bc t²，经真实普通差商及1=(1+E)T+E²返原单位。只给(H1,H2)=1，两整单头仍保，不付乘积unit/不宣a0空；无数学执行。
+
 - **2026-11-29｜已证明：三邻 AD 零边的原二元横截与 D 来源恢复。** [R150 AD0 原横截](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-AD-zero-binary-transversality-and-source-recovery.md)在BD/CD单位图保AB/AC可零：P′闭面由真D偏导/mean/Euler返回2a²单位，B(t)闭面再按四权面返回1；因此y−xt与detG真unit，同源恢复x/y，Euler常数给显示κ二次。反向仅原D三偏导及Euler四来源，未宣AD0或混合缺边整闭，无数学执行。
 
 - **2026-11-29｜已证明：四邻八个原节点值的共同尺度呈示与活动路径 mean 理想。** [R150 八值消元与 path 原模型](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-nonzero-moment-eight-node-value-elimination-and-active-path-mean-model.md)：真Hi/Ci支付Pi/Ni，普通双向恢复Ui=mPi/Ni并保同m首一三次/三cross；零节点三矩与H完整运输。路径四mean精确等于(1−2(a+c),y−x−z)，保h/L零面；全部八节点值和原NB双非退化块显式，活动NB秩4/完整N秩5。路径/整四邻未闭，无数学执行。
