@@ -1,0 +1,17 @@
+{
+  "kind": "public",
+  "status": "restored-partial-clone-and-actual-pull-rebase",
+  "before": "508eb20cfd1dcb3947c34259870d664d99b9189b",
+  "after": "0048a4752774c8eb0b34169a2cd365ddd0cb9e54",
+  "utc": "2026-11-29T14:35:08.275747+00:00",
+  "rules": {
+    "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+    "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+  },
+  "rulesUnchanged": true,
+  "filter": "blob:none",
+  "recoveryPath": "/tmp/isp-8542-git-storage-20261129/public-recovered-1434",
+  "ownWorktreeRelocatedTo": "/workspace/scratch/8542378f2b73/public-persistent-1437",
+  "relocatedUTC": "2026-11-29T14:37:41.083575+00:00",
+  "reason": "Own 17 MB partial checkout fits scratch; avoid repeated loss of /tmp on executor reset. No mathematical execution."
+}
