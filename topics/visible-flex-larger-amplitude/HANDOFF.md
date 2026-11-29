@@ -37,3 +37,4 @@ root于2026-11-29 03:09:42 UTC因02:30终端实际断连/恢复超时按§8从�
 <!--run68-joint-periodic-quarters-->68 [实测](notes/run68-joint-periodic-quarters-46203673392-1.json) 双README真pull 095429ffc4485a504a7e3c8261e9212b61e23845
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 36ce549014a38d1390ea7cdcdac28e6c60f13af4
 <!--run79-conformal-spectral-shell-->79 [实测](notes/run79-conformal-spectral-shell-46219071745-1.json) 双README真pull 7e7216d20f6cf9f48a1685738cb51d2b33e9e9d2
+<!--run81-compressing-caps-active-sectors-->81 [实测](notes/run81-compressing-caps-active-sectors-46219087531-1.json) 双README真pull eeaa039c77c2364d8b12bc636ed022ddeb0440c7
