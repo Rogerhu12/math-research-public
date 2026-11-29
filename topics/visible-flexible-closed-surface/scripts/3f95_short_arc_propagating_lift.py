@@ -2,6 +2,7 @@
 """Add true incoming Fourier propagation directions to an already frozen bridge."""
 import copy
 import json
+import os
 from pathlib import Path
 
 import numpy as np
@@ -12,6 +13,7 @@ KEYS=((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))
 # real decay, characteristic frequency, first included angular mode
 SPECS=((.12,0.,13),(.28,.72,13),(.24,1.4,13),(.85,1.4,13),
        (1.3,0.,13),(.14,.95,94))
+GAMMA_WAVES=((3,17,.026),(4,10,.050))
 DEFINITION="actual-inlet-compensated-complex-rate-lifts-v1"
 
 
@@ -25,8 +27,23 @@ def factor(H,t,L,coef,freq,beta,omega):
             np.real(ex*(h[2]-2*z*h[1]+z*z*h[0]))/L**2]
 
 
-def atom_tables(ports,model,L,base):
-    n=len(SPECS)
+def gamma_columns(ports,t,u,L):
+    """Actual cylindrical Cartesian derivatives of paired rotated material shifts."""
+    curve=ports.curve(u)
+    result=[]
+    for p,q,du in GAMMA_WAVES:
+        c=(p+q)**(p+q)/(p**p*q**q)
+        h=1-t
+        values=(t**p*h**q,
+                p*t**(p-1)*h**q-q*t**p*h**(q-1),
+                p*(p-1)*t**(p-2)*h**q-2*p*q*t**(p-1)*h**(q-1)+q*(q-1)*t**p*h**(q-2))
+        diff=(ports.curve(u+du)+ports.curve(u-du))/2-curve
+        result.append([c/L**a*values[a][:,None,None]*diff[b][None,:,:] for a,b in KEYS])
+    return result
+
+
+def atom_tables(ports,model,L,base,with_gamma):
+    n=len(SPECS)+(len(GAMMA_WAVES) if with_gamma else 0)
     t,u=model.t,model.u
     H=[base.upper.polynomials(t,a) for a in range(3)]
     raw=ports.raw
@@ -49,6 +66,9 @@ def atom_tables(ports,model,L,base):
                 diff=(trial[a]-ref[a])*keep[None,:]
                 diff[(t==0)|(t==1)]=0.
                 out[ix][:,:,:,col]+=np.einsum("tk,uck->tuc",diff,angular[b],optimize=True)
+    if with_gamma:
+        for j,columns in enumerate(gamma_columns(ports,t,u,L),len(SPECS)):
+            for k,value in enumerate(columns):out[k][:,:,:,j]=value
     return out
 
 
@@ -103,9 +123,10 @@ def refine(proj,stage,x,steps,top,work):
     tid=proj.metric_id(stage.ports,*stage.frozen,"frozen")
     gsha=[design.arrsha(g) for g in target]
     L=proj.D[3]
-    cols=[atom_tables(stage.ports,m,L,design.base) for m in models]
+    with_gamma=os.environ.get("ASTRA_FIXED_PROPAGATION_GAMMA","0")=="1"
+    cols=[atom_tables(stage.ports,m,L,design.base,with_gamma) for m in models]
     source=proj.arc.hashfile(Path(__file__))
-    atom=np.zeros(len(SPECS));x=x.copy()
+    atom=np.zeros(cols[0][0].shape[-1]);x=x.copy()
     obs=[design.observe(m,x,g,stage.cap) for m,g in zip(models,target)]
     if not all(geo.sample_feasible(z) for z in obs):
         raise ValueError("Need a feasible physical fixed-target field for a same-g successor")
@@ -113,7 +134,8 @@ def refine(proj,stage,x,steps,top,work):
               true_donor=stage.ports.payload_sha,space=stage.space,fixture=self_test(design.base))
     def record(step,y,weights,ob,action,extra):
         packet=design.save_field(work,"field-%03d"%step,x=y,propagation=weights,
-            space=stage.space,rates=np.asarray(SPECS),target_sha=tid,physical=proj.D,
+            space=stage.space,rates=np.asarray(SPECS),gamma_windows=np.asarray(GAMMA_WAVES if with_gamma else []),
+            target_sha=tid,physical=proj.D,
             train_metric=gsha[0],common_metric=gsha[1],donor=stage.ports.payload_sha,
             incoming=getattr(stage.ports,"incoming_cut",float(stage.ports.analytic["s"][-1])),
             rotation=float(getattr(stage.ports.raw,"delta",0.)),representation=DEFINITION,
