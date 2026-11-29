@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞的完整反例族。**O0–O6仍OPEN，未达README标准；继续，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读；初始clone/pull及规程已读，不重做登记结论/窗口。
 
-**公开两README已读提交：1ddd7c9c54064eecb90ad2d45ef1e02a077a65f9**（2026-11-29 19:48:55 UTC；终端无环境，compare确认无变化）。最后成功真实pull是 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。18:31、19:30小时pull及18:39/18:53/19:09/19:46复试均无执行环境；API compare绝不记作pull。恢复先核本地再真实pull，每pull查两README差异、至少每小时。
+**公开两README已读提交：59cf40f61dfd6c4d4d42ca4bb6ef4379f2045c69**（2026-11-29 19:54:22 UTC；终端无环境，compare确认无变化）。最后成功真实pull是 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。18:31、19:30小时pull及18:39/18:53/19:09/19:46复试均无执行环境；API compare绝不记作pull。恢复先核本地再真实pull，每pull查两README差异、至少每小时。
 
 CLI目录serre-live-20261129d为depth1/partial、极小非cone检出。17时旧clone盘满后，仅自身干净clone在完整保存4a0补丁并核正文同remote后重建；17:30整课题对origin核同。17:42又断连，R1405本地publisher/receipt未知，随后API已发布；恢复先保全并核该副本，勿盲重跑。root独占main。终端可用必git；不可用依根规8只小文本API。非FF立即rebase/无force重推；API拒绝立即核新头接入。数学只公开Actions，本地/V8仅文本、git、metadata；新代理gpt-6.2-astra/ultra。
 
@@ -50,10 +50,10 @@ R1218–1374的晶体、饱和Hecke整格、全部原窗及inactive/κ-socle沿o
 
 R1394/97原∞余行、KS/Bol/Igusa全部尺度保真；三阶必扭χ_p，S_Tβ_bd保(u³/r)^p。[同尖札记](notes/2026-11-29-original-cusp-Frobenius-and-finite-Hecke-readout.md)给ε^(p+1)=1、Q²=U_p²，完整余行仅j≤3p−1的全部原Hecke系数，偶j不删；CF.12/13在I/pI保ε∞(ηa_ev−ξb)。toral∂²为原primitive而非Q²，固定λ值零不推导数零。
 
-global下一p层note候选7a23f31fd0648ee1785c5220f5f48b19d5ff4920待根核：原moving Abel深π^(3m)、modp²度≤m，上部q+h列有C/(3h+1)原低列，q列由L0消；真正低列仍未知，不能据此排根。
+[原下一p层札记](notes/2026-11-29-original-Abel-next-p-upper-coefficients.md)：同一moving Abel深π^(3m)，有限Picard log模π^(a+e₀+1)只需i≤m<p，所有含p分母高尾均更深；真正F(w)模p²次数≤m。原高列[z_(q+h)/p]=C_high[z_h]/(3h+1)，C_high=3^(q+1)A₁²/4，q列由原I/pI内L0消；同一完整一维角及V^p消槽给n+2…q全入p²I。真几何μ3固定j、a，原Reynolds u严格eigen，v仅1mod3次，故原source Dickson立方已模p准确。临界i=n+1的M_p二维Ω及1…n+1低digits仍待，不能把高部或source补强冒作Hensel障碍非零。
 
 ## 其它分支与当前工作
 
 R1179–1332全mask/原Kummer/五域辛模2pg沿open；h3完整8788/16域run46212590954及[回执](notes/2026-11-29-original-class-three-trace-check.md)已付，h4仅(1012,43)不称存在。R1375全六点迹非挠；R1377有界关系下界不付所有系数。full47八CM和4513 whole盘已成，41/47窗不重跑。O5 R907 artifact404不能据摘要重造。O6仍需导子无关q<p²/4、εq−1且aq非零。K₂/K₈、3511/1093、p1019边界永久保留；有限域平方和不可作实正定。
 
-当前：O1续R1413第三臂与原Padé中心/完整投影；O2续原标量Frob余支的CM标记轨分布与高rank根；global续next-p原低列。R1416已推84696d482149a8bb6cc495286a0df8fcdc3a4b71。主问题全部OPEN。
+当前：O1续R1413第三臂与原Padé中心/完整投影；O2续原标量Frob余支的CM标记轨分布与高rank根；global续next-p原低列及临界二维Ω。R1417已推745d1f9105e80deafcb887e2ce1ae0e886aa9c31。主问题全部OPEN。

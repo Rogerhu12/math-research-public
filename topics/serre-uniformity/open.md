@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-Cartan-Gaussian.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-Abel-next-p.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -48,7 +48,7 @@ R1396原c1在m=(p+1)/3的B_m：除“完全splitH且q≡1modp”外总质量O(p)
 [R1412](results/R1412-original-optimal-CM-norm-phase-interpolation-and-division-trace.md)：同一M非零p挠的范数相位由f唯一最小度(p²−1)/4读取，g达下一最小3(p²−1)/4；ψ_p真迹、原G精确高度、全部好/坏位及v(g−f)=e_q沿[完整前态](open-archive-2026-11-29-before-adjacent-CM-mass.md)与原文。单侧两费用恰满原预算，不排原点。
 
 
-[R1414](results/R1414-original-Cartan-Gaussian-inverse-norm-phase-and-oriented-height.md)：A_(p−1)两harmonic theta经原有限高斯核构造真正Q定义Cartan模函数U_k，尖值ζ^(k/(A²+dC²))、误差q_T^((p−3)/(2p))；T/S/GL₂作用、物理标记转置和原Weil乘子均付，定向原值在K且共轭逆。与K₀非实f(G)比较严格非零，原每无序h类只得一半绝对分母质量；各q同时split或同时inert两域。全有限位/内点极和∞估计给h(U)≤((p−1)/12+1/p)h(j)+O(p+logp)=O_d(p³)，仍高于二次资源。单二元格有界harmonic/导数替代的短壳与全尖高斯独立严格排该方案，不排一般低权模形式。
+[R1414](results/R1414-original-Cartan-Gaussian-inverse-norm-phase-and-oriented-height.md)：原harmonic theta/高斯核、Cartan/反射/物理转置给真逆范数相位；异二次域保证差非零，每h类只计半质量。全位O(p³)及单二元有界harmonic方案的精确否定范围沿[完整前态](open-archive-2026-11-29-before-Abel-next-p.md)与原文；改进见R1415。
 
 
 [R1415](results/R1415-original-fixed-weight-Cartan-phase-and-quadratic-height.md)：原Weil表示以权15/14完整尖jets实现ν≤5/6、差O(logp/√p)的单槽；有理迹稳定协变空间，仅≤p行整数系统，log|共同首b|≪p logp。权34核保全部Cartan/反射/物理标记相位，至多两核覆盖每非零类。各原q误差≥e_q−2v_q(b)，总损失O(p logp)，绝对定向权仍1/2；真实分母总质量保证专化两截面非共同零。全位h(W_S(R))≤(7/6+O(logp/√p))h(jF)+O(p logp)，模侧改进为O_d(p²)，首整数坏位与内点极全计。当前常数仍不足排原点。
@@ -144,12 +144,14 @@ R1316完整L_λ及唯一原CM点主部K_λ、c₁0、λ³单位三角基已付�
 
 [原ML/Gauss边界](notes/2026-11-29-original-ML-logarithmic-boundary-and-Gauss-carry.md)已证明：β_bd=(u/r)db满足Cβ=β=dh/h，(C(fβ)/β)^p=f−∂^(p−1)f；原Kλ的gλ^pβ=r^(4n+2)Kλ(b^p)db/A²。最后安全Gauss C到h=(p−2)/3，κ_E(f₁DC−CDf₁)=−1−αJ、C(Jω/f₁²)=Q₀²ω/α，deg J=m<p。全部实际参数/极界保真；其它CM/SS/∞项未消，未付原I/pI共同根。
 
-[R1394](results/R1394-original-Mobius-raising-infinity-row-and-Hasse-boundary.md)：原R³K−∂λ³K给deg≤3p−2的真∞多项式Eλ，SS处须保Eλ+∂λ³K∈(A³)，exact只消两p共振槽。真实N²/N³逐项付，S_T=N³(T/A)为A⁴倍且deg≤3p−1；同原周期∂λ³Lλ(T)=Res∞KλS_Tdb，最高项t_TKλ(0)/A₁⁶。原I/pI中t_𝕋=η，全部低∞行仍保。β_A=Φ_cusp(12Ha)的原Hecke特征为(N/p)σ₁(N)，deck平凡；不因old边界删实际(T/A)β_A或共同根。
+[R1394](results/R1394-original-Mobius-raising-infinity-row-and-Hasse-boundary.md)：原R³K−∂λ³K的∞多项式Eλ、SS条件Eλ+∂λ³K∈(A³)、两p共振槽和同一N²/N³均沿[完整前态](open-archive-2026-11-29-before-Abel-next-p.md)与原文。原∂λ³Lλ=Res∞KλS_Tdb及t_𝕋=η保所有低∞行；β_A的真实Hecke特征不消原共同根。
 
 [R1397](results/R1397-original-KS-Bol-sources-and-canonical-quadratic-Hecke-twist.md)：原KS=−ω_E/(2κ_E)，Frobenius Hodge平坦线给真Bol₂/Bol₃；同源输出48z²𝒟T、−96z²ℋ_T及θ₆的144/216全部固定。二阶canonical Hecke不扭，三阶必带(N/p)，不能改作原R内闭合。二/三原Igusa primitive及SS/CM/∞极界完整；S_Tβ_bd与第三输出间必须保(u³/r)^p。剩余Kλf₁⁴、pth补项及原I/pI共同根仍待。
 
 [同尖Fourier/Hecke来源札记](notes/2026-11-29-original-cusp-Frobenius-and-finite-Hecke-readout.md)：原σ(q₆)=εq₆且ε^(p+1)=1，真Q系数为ε^j a_pj，Q²=U_p²。原∂λ³Lλ余行准确为C∞Σ_(1≤j≤3p−1,(j,3p)=1)j³k_(3p−j)a_j；φ₆^(−p)全部高尾因正阶不进该槽，偶j保留。a[j]在同一实际饱和order唯一，ϑ对偶张量给a_j(𝕌)=ε∞b[j]、a_j(𝕍)=ε∞a[j]_ev，因此在真正I/pI读ηa_ev−ξb，无假注入/删inactive。toral∂²(T/A)是原primitive，∂³才接有χ_p的Bol；未付的是固定原λ的共同根及指定CM行非零，不能从值零微分出额外约束。
 
+
+[原Abel下一p层札记](notes/2026-11-29-original-Abel-next-p-upper-coefficients.md)：同一moving点深π^(3m)，模π^(a+e₀+1)的有限Picard log、全部p分母高尾和饱和对偶给真F(w) modp²次数≤m。高列[z_(q+h)/p]=3^(q+1)A₁²[z_h]/(4(3h+1))，q列由I/pI内L0消；完整一维角及V^p消槽给n+2…q全零。原几何μ3/六标记固定a，原u严格eigen迫v仅1mod3次，所以source已模p准确。临界n+1仍是二维Ω系数，1…n+1下一digits及真共同根商类未付；不以假提升或R/p代I/pI。
 
 ## O5：原固定 Y 的有效断点
 
