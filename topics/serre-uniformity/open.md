@@ -50,6 +50,9 @@ R1411–1417 全文、原公式和各边界沿[完整前态](open-archive-2026-1
 
 [R1424](results/R1424-original-denominator-adjoint-character-and-CM-marking-readouts.md)：在四域同指标原i的modp²首伴随差上取Tr(JC)，得满反圆分χ:G_K→Fp，导子恰N O_K、N=radZ，p/d全为零。每个原分母真实Tate指数6p v_qZ及同一Weil乘子给非零惯性6v_qZ·N_A(v)；真模六迹把全部小范数理想核扩大至9p²/4。原始理想射线注入及自适应停止/小范数尾给liminf logN·loglogp/log²p≥2，也把旧Gaussian R158最小支撑常数1改2；不把四域height搬给Gaussian。对同一标量邻q，χ(Frob)=−4db/λ·N(k)/(N(h)−N(k))准确读CM双陪集，AC.6等于原radZ全部位的物理惯性权×p次剩余指数和，方向/符号/两K位保全。p²仍标量时q≥dp⁴/4且无轨区分，未证明其质量小。新的相反根基界或同一射线取值约束仍待。
 
+
+[R1426](results/R1426-original-full-adjoint-ray-and-same-generator-local-constraints.md)：四固定参考D=Q(A[p])^sc，导子(p)、唯一p位。DFG仅排固定有限p，strict W Selmer0及flat比较付唯一dual线/locp非零，e_(ε+W)Cl(D)/p0。原C_D满sl₂、导子恰N、p/d局部0；(α_Q)=Q^ẽb^p准确主化，C_Q=Σ_N w_l(α)L_vl，α在p的范数Fermat值给原CM S，真四维(C,S)独立。实际邻C²=−SχI，χ0 iff C0；S0另须C0，允许集1+p(p−1)²仅为局部约束，不作EDS密度。Q|N以有理一致化元读α°，tame关系modp³给Σw_l(α°)[v_l,v_Q]v_l+S Jv_Q=(NQ−1)v_Q/(2p)，整数先除p。固定A的p线商判别式U由Kato归一及(5)Robert/Gras真生成W对偶，保全部位支撑正交；原F代替单杯配恰相消。继续p²标量支上同i的p+1判别式阵列及其真实高度/质量，尚无相反界。
+
 ## O1：原两jet及真实p进位
 
 R1194–1385全部Dixon/Hahn/Racah、Fourier/Cartier/Padé、三挠和相对Picard原式/source/run/hash逐字保于[本次完整前态](open-archive-2026-11-29-before-signed-doubling.md)及原文；不重跑旧窗。AT像、g/W末项、两个−p−1槽、两迹O单位与非对角盖、真六盖惯性均保。R1305同一d=ord₀H_p=ord₀q_N=ord₀r_N；相邻单位、几何简单或群不可约不付e/K₄非同零。
