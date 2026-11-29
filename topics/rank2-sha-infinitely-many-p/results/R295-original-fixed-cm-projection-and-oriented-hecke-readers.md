@@ -105,7 +105,7 @@ g=θ(λ1), h=θ(λ2) 均 cuspidal，因为其与共轭之比非平凡。真实�
 
 三个辅助 Elliptic 中央值为 E1=36a1, E−8=576e1, E−136=166464ds1（由 E1、E17 二次扭 −2 得负常数两曲线）。John Cremona allcurves/allbsd 与模符号的确切 L(E,1)/Ω 依次为 1/6,1,4，特别都非零。根实际复核 ecdata 的 allbsd blob 6520c43b8d6ec6d2e76e8a9ea8789f066d544c76 中 36 a 1、576 e 1 和 blob 3a0cdcc8df7622f38554f963115a23bed77a8703 中 166464 ds 1：三模型均是所写曲线，rank 0、torsion 6/2/1、Tamagawa product 6/4/4、analytic Sha 1。LMFDB 经审 reliability 说明该范围 rank 0 的有理 L/Ω 与 analytic Sha 由精确 modular symbols 得到；故这些有理值由定义恒等式 L/Ω=Sha_an·c/tors² 读取，不使用近似小数，不假设 analytic Sha 等于实际 Sha。原 E17 的正符号已见 R290、R295 §5；正偶阶消失亦由 R295 (13) 和 s0=0。局部总符号逐处为正：在2，17为六次幂（平方因 17≡1 mod8，立方在主单位可逆），四曲线两两相同；在17与3，χ−8 在当地平凡（17,3的 χ−8 都为 +1），每曲线与自己的扭曲相同；其余良好素数有限 epsilon 因子为1。自对偶正规化使每项为 ±1，故成对乘积为正。这也逐项核 Hsieh 的有限根数条件 (2.4)，它沿同一支不变。E17 与 E1 在3的额外模型同构无须使用。
 
-Castella §3.1–3.3 原文要求 p split、p∤h_K、固定 prime-to-p conductors、λ0 型 (−1,0)（其理想值约定等于本篇正权一）、(3.6) 和 §3.2 的 c-稳定导子。Lemma 3.2.1 是对当地残余比 ξ0^{c−1}|_{G_{K_p}} 非平凡的条件，由上一段的普通惯性得到。该 lemma 的 prime-to-p ray-torsion 限制亦如上。§6.1 原文用两不同 split 辅助素数求存在；不能用这一存在命题代替本构造。§3.3 Prop 3.3.1 证明 p.13 所提两个 ramified local principal series 并非一般 CM 结论。此处直接满足 Hsieh Theorem A / Castella Thm 2.2.1(i) 的 genuine squarefree gcd，故走有 (i) 的普通分支，完全不借 p.13 的 principal-series 例外。重量 (2,1,1) 满足 unbalanced 范围 k0≥k1+k2。Hsieh 引言的 arithmetic k≥2 定义不能单独覆盖本点；实际使用正文 §3.1 的 classical weight one 与 §3.5 (3.14) 明定的 k_i≥1 经典特化域，正是 Castella §2.2 的 X^cls 两支。另两残余比由 ray 已证；π0 的残余既绝对不可约又 p-distinguished 支付 (ii)。原物理四角色之前的实际 x、y 分配在二处两比均分歧，三者 local supercuspidal 时不能用同一 squarefree 论证。
+Castella §3.1–3.3 原文要求 p split、p∤h_K、固定 prime-to-p conductors、λ0 型 (−1,0)（其理想值约定等于本篇正权一）、(3.6) 和 §3.2 的 c-稳定导子。Lemma 3.2.1 是对当地残余比 ξ0^{c−1}|_{G_{K_p}} 非平凡的条件，由上一段的普通惯性得到。该 lemma 的 prime-to-p ray-torsion 限制亦如上。§6.1 原文用两不同 split 辅助素数求存在；不能用这一存在命题代替本构造。§3.3 Prop 3.3.1 证明 p.13 所提两个 ramified local principal series 并非一般 CM 结论。此处直接满足 Hsieh Theorem A / Castella Thm 2.2.1(i) 的 genuine squarefree gcd，故走有 (i) 的普通分支，完全不借 p.13 的 principal-series 例外。重量 (2,1,1) 满足 unbalanced 范围 k0≥k1+k2。Hsieh 引言的 arithmetic k≥2 定义不能单独覆盖本点；实际使用2025-11-11作者本正文§3.1印刷p.23：局部代数点允许k≥1、classical集合允许权一（arithmetic仍k≥2）；再用§3.7印刷p.30首段明定的X^f⊂X^+_{I1}×X^cls_{I2}×X^cls_{I3}及k1≥k2+k3。正是Castella §2.2的X^cls两支。原所引(3.14)是印刷p.33的测试向量公式，并非经典点定义。另两残余比由 ray 已证；π0 的残余既绝对不可约又 p-distinguished 支付 (ii)。原物理四角色之前的实际 x、y 分配在二处两比均分歧，三者 local supercuspidal 时不能用同一 squarefree 论证。
 
 ### 35.3. 与原中央导数的精确比较
 
@@ -146,6 +146,51 @@ Castella §4.1 Thm 4.1.3 对四个 self-dual CM 角色逐一适用：原扩域 K
 \]
 这复用 §6.3 的证明，不把本构造声称为 §6.1 的两个 split 导子。p=13 原证书使该固定选择的 κalt,13 非零。同一固定三元组在每个 ray 素数的两变量大类均非挠；无穷多个 p 的**中央特殊化**非零仍缺。这里没有证明 κalt,p 非零推出 J′_p 非零，也没有证明这些不同 p 的 Hida 对角类来自单一固定 Chow 类。
 
-原始文献：F. Castella, Generalised Kato classes on CM elliptic curves of rank 2, 2026-02-13 author version, §§2.1–3.3 pp.7–14, §§4.1,4.3 pp.15–18, §§5.1–5.2 pp.19–21, §§6.1–6.3 pp.21–26, https://web.math.ucsb.edu/~castella/Kato-Schoen.pdf 。M.-L. Hsieh, Hida families and p-adic triple product L-functions, American J. Math. 143(2) (2021), 411–532, DOI 10.1353/ajm.2021.0011；2025-11-11 作者本 Theorem A pp.6–7、§3.5 (3.14) p.30、§7.1 Theorem7.1 p.90, https://www.math.ntu.edu.tw/~mlhsieh/research/TRIPLE3.pdf 。J. Cremona, elliptic curve data, allcurves/allbsd https://github.com/JohnCremona/ecdata ，数据的严格范围 https://www.lmfdb.org/knowledge/show/rcs.rigor.ec.q 。
+原始文献：F. Castella, Generalised Kato classes on CM elliptic curves of rank 2, 2026-02-13 author version, §§2.1–3.3 pp.7–14, §§4.1,4.3 pp.15–18, §§5.1–5.2 pp.19–21, §§6.1–6.3 pp.21–26, https://web.math.ucsb.edu/~castella/Kato-Schoen.pdf 。M.-L. Hsieh, Hida families and p-adic triple product L-functions, American J. Math. 143(2) (2021), 411–532, DOI 10.1353/ajm.2021.0011；2025-11-11 作者本 Theorem A pp.6–7、§3.1 p.23、§3.7 p.30（经典点域）、式(3.14) p.33（测试向量）、§7.1 Theorem7.1 p.90, https://www.math.ntu.edu.tw/~mlhsieh/research/TRIPLE3.pdf 。J. Cremona, elliptic curve data, allcurves/allbsd https://github.com/JohnCremona/ecdata ，数据的严格范围 https://www.lmfdb.org/knowledge/show/rcs.rigor.ec.q 。
 
 范围补记：κalt,p 在通常 Selmer 中还处于当地零的 strict 交；如 R39 已登记的 p-adic logarithm 独立性，不能把它等同于单个固定代数系数 Mordell 点组合的非零 Kummer 类。固定两个点的 wedge 及 p-adic 对数收缩仍需与此实际对角类作新的、非零的比较，13 锚本身不提供跨 p 比较。
+
+## 36. 原S的irregular二支差、真实测试投影及十九锚
+
+### 36.1. 共同的 Hsieh 目标
+
+用上一稿的 λ0=ψ/(AB), λ1=A^c, λ2=B^c, χ=χ−8∘N，κ=ψ0/ψ。现在选择另一条固定理想 ray，使 p>7, p split K, χ−8(p)=1, κ(𝔭)≠1。可直接取 z≡4+δ mod 8·17δ 的 ideal ray（对模δ规范只有其非零剩余类重要）。N(4+δ)=19。该 ray 含 p=19 且有正密度。设两个 λ_{1,+}=λ1、λ_{1,-}=λ1^c，固定 f=θ(λ0), h=θ(λ2)。f 的 residual 绝对不可约、p-distinguished 以及 Hsieh (ev),(sf), Σ^-=∅ 同上一稿。反过来 g=θ(λ1)=θ(λ1^c) 是真正 cuspidal，因 λ1/λ1^c=χ 非平凡，但 p 上两个 Frobenius 根相等。此处使用 Hsieh 的 f-dominant 解析构造；Castella (4.2) 对 g 的假设在本 ray 失效，不取此前 generalized Kato 特化等价。对原 S 我们仍有 R295 的 full-Sha 充分判据。
+
+选源 §3.3 的 u，取局部解析 s=log((1+S1)/u),t=log((1+S2)/u)。则 1+W1=exp((s+t)/2)，1+W2=exp((s−t)/2)。令 F_± 是用相同目标 f 家族、选同一 congruence generator 的 Hsieh 读数。四 Katz 分解对两枝均有效，因为只需 dominating f 的 (CR)。F_+ 的原 ψ 在第二槽 W1，其他三个 Katz 在零不消。F_- 的 ψ 则在第三槽 W2，带反演，另一 W1 与 W2 槽在中心均非零。设 d=ord_0 J_p≥1，于是 F_+=unit·(s+t)^d，F_-=unit·(s−t)^d 作为中心解析 germ（局部 analytic unit，仅说因子分解，未规定两 unit 相等）。特别 ∂s F_+=∂t F_+；∂s F_-=−∂t F_-，包括高阶时同为零的情况。
+
+原 q 展开 g_±(s)=Σ_{(a,𝔭 c_A)=1}λ_{1,±}(a) exp(−sℓ_𝔭(a))q^{Na}，ℓ_𝔭(a) 是 Castella (3.1) 的固定整数值 p-adic weight exponent。由固定 class number一及 Artin 规范，ℓ_𝔭((z)) 等于 log_p⟨z⟩/log_p u，或在对偶 Artin 规范整体反号；二者处理始终相同。于 s=0，两个未稳定 weight-one theta 完全相同，p-stabilization 也逐项相同（λ1(𝔭)=λ1(bar𝔭)）。在整个 family，g_-=g_+⊗χ−8，按 q 展开逐项核，此处 p-stabilized 的 χ−8(p)=1。
+
+各 tame 坏位只有 2、3、17。这里每个 ℓ 在 K 中惰性或分歧，且当地 Ψ_𝔭、Ψ_bar𝔭 都未分歧、在唯一素理想 Frobenius 相等，因为其理想在 c 下固定。在等式 g_-=θ(λ1Ψ_bar𝔭) 的描述下，两枝是相同的局部诱导表示族。换言之，Hsieh §6.1 的共同局部 twist-minimalizing characters、§3.5 Def.3.3 的同一组选根，以及它和 §3.7 (3.8)–(3.9) 的 V_ℓ、β_ℓ、U_{d_f/n_I} 的 tame test recipes 可以不随正负重选；若在辅助有限系数扩域中选根，一并固定相同局部根。f 家族及 h 家族相同；两三元组 weight map 相同。Hsieh 2025-11-11 作者本 §3.6 印刷 pp.28–30 将共同 Θ 同时作 p-depletion 并作用于 h*，再与 g* 相乘，施 e=lim U_p^{m!}、辅助 tame U、Tr_{N/N_f}、f congruence projector 和首 Fourier 系数。其 §3.1 印刷 p.23 定义 k≥1 的局部代数点及 classical 点（arithmetic 仍要求k≥2），§3.7 印刷 p.30 首段明确 Xᶠ=X⁺_{I₁}×Xᶜˡˢ_{I₂}×Xᶜˡˢ_{I₃} 中取 k₁≥k₂+k₃，因此所用 h 的权一古典点在范围内。因此在 s=0 两条实际读数对任意 t 相同，不靠为两平方根独立定号。
+
+依此在零点得到一条含绝对测试向量的等式
+\[
+ \partial_s(F_+-F_-)=2\partial_tF_+,\qquad
+ J'_p(0)\ne0\ \Longleftrightarrow\ \partial_s(F_+-F_-)\ne0 .
+\]
+令 D=∂s(g_+−g_-)|0。源文 §3.5 Def.3.3 的 g*（其局部自守多项式见印刷p.31式(3.9)）为共同有限线性 q-操作随 s 的族，故 ∂(g_+^*−g_-^*)=该操作在0作用于D。所有来自 Θ、h*、共同 tame 正规化的导数乘 g_+(0)−g_-(0)=0。剩余读数是对 D*·(h*|Θ_0^{[p]}) 的原始有限 tame U、普通 e、tame trace、同一个 f-Hida idempotent 及其首项，不删去 p-depletion 或 tame U。在原中心 Θ₀(n)=1 对所有 p∤n。具体说，§1.1 印刷 p.2 的 ψᵢω⁻ᵏⁱ 参数使 (2,1,1) 的三条 p 部分为 (ω²,ω,ω)，原半扭取 a_intro=2；§3.1 印刷 p.23 改用 ψᵢω²⁻ᵏⁱ，各支 ψᵢ,(p) 相应为 (1,ω⁻¹,ω⁻¹)，同一半扭在 §3.5 (ev) 取 a=−1。野角色均平凡。§3.6 印刷 p.28 给 Θ=ψ₁,(p)ω⁻ᵃ⁻¹⟨·⟩₁¹ᐟ²⟨·⟩₂⁻¹ᐟ²⟨·⟩₃⁻¹ᐟ²，后面三因子的指数在 k₁=k₂+k₃ 时为零；另一二次半扭会改变原 ψ 的四个 GL₁ 因子，故此处的选择已由原动机固定。p|n 的 Fourier 项仍由定义删去。§3.6 Def.3.5 印刷 p.30 及 §3.7 把 e 与所选 f-isotypic Petersson 读数相连。印刷 p.33 的式(3.14) 是 φ 的实际自守测试向量公式，θ_p^κ 作用于原 π_{h,p} 的一个向量。
+
+### 36.2. D 的系数只含一个取向素数
+
+两枝具有同一有限 central character，普通 p 分量的 U_p 特征值沿整个 s 完全相同（唯一理想 bar𝔭 的 finite λ 值在本 ray 相同，Ψ_𝔭相同）。所以 U_p D=λ1(bar𝔭)D，a1(D)=ap(D)=0。对任一 tame-good ℓ，split K 写 ℓ=z_ℓ bar z_ℓ。若 χ−8(ℓ)=-1，则中央 aℓ(g)=0，D_ℓ 为
+\[
+ -2\lambda_1((z_\ell))\,\bigl(\ell_{\mathfrak p}((z_\ell))-\ell_{\mathfrak p}((\bar z_\ell))\bigr).
+\]
+这不依所选取向，换向同时反转符号。若 χ−8(ℓ)=1，两枝的整个 ℓ Hecke 多项式相同；惰性 ℓ 的 aℓ 恒0而 determinant 也相同。两、三处当地整个族相同，故对原有的 bad Euler factors 亦无导数差。记 ε_g Nebentypus。在二支的共同 Euler 乘积上微分，并按 Dirichlet series 形式乘法解释 V_m 的 q 膨胀，获得逐 Fourier 系数有限的恒等
+\[
+ D=\sum_{\ell\ {\rm split}\ K,\ \chi_{-8}(\ell)=-1}
+ D_\ell\sum_{j\ge0}(-\epsilon_g(\ell))^j V_{\ell^{2j+1}}g_\alpha .
+\]
+这里排除 tame/original p；p 的传播已由共同 U_p 根支付。在每个 n，若 n 有两个上述 ℓ 的奇指数，则第二个 ℓ 处仍留 a_{ℓ^{odd}}(g)=0。若恰有一个，则贡献仅来自它；如没有，全部零。于是 D_n 有时为零，在所有情况下都是代数数乘单个 split-prime log 或零。例如 13=(1+2δ)(1−2δ) 且 χ−8(13)=−1。两素理想不同，故 (1+2δ)/(1−2δ) 非根单位，其 log 在这条 ray 每一个 p（均不等于13）非零，证 D_13≠0。
+
+这是 q-adic 逐项恒等。在每个固定 ℓ,j，V_{ℓ^{2j+1}}gα 是同一 automorphic representation 的古典有限 tame 平移。先在该较高层对它与原 h^{[p]},f 及其任何有限 test translates 作自守三线性 period，中心复 L 含原零因子 L(E17,1)。由 Ichino 的三线性积分公式（可对有限纯向量逐项，绝对平方为零）每个这种 fully traced period 都零。故不能把上述无限和与跨 tame levels 的普通投影、各自标准 trace 按 Schwarz 和交换来求 J′。有限项刚性化后的 trace 本身不保此无穷 q-adic 极限。R295§33 的有理 P_CM 只施于已经 classical ordinary 的同层读数，不能把未投影逐项古典 tame trace 反作变动层的通用连续延拓。
+
+### 36.3. 本射线的原十九中央证书
+
+取 z=4+δ。N z=19≡3 mod8，χ−8(19)=1。模17，bar z/z=(4−δ)²/19=−2−4δ，平方 7−δ，三次方 8+8δ=barω，因此 κ((z))≠1。按原 R295 的 x=z^-2+az⁴+bz¹⁰+⋯（此处 z 是 x 的解析参数），由 x′²=4x³+68, x″=6x² 得 a=−17/7,b=a²/13。−(log σ)″=x 给 log(σ/z)=−az⁶/30−bz¹²/132+O(z¹⁸)。原多项式 x²P4(x³)=x¹⁴+53a x¹¹−84a²x⁸+O(x⁵)。为求原 s18 只需这些项：
+\[
+ s_{18}/a^2=(14-17/66)/13+91+(17/15)^2/2-238/15+53(11-17/15)-84
+ =231619/450+907/858 .
+\]
+公分母64350与十九互素，分子231619·143+907·75≡285=15·19 mod361。故 v19(18!s18)=1。R295 (7) 取 n=0，给 J′19(0)≠0，usual-full Sha(E17/Q)[19∞] 有限。这也给上文原 Hsieh 投影在**本条 irregular ray** 的真非零锚。十九处 F± 的正负相位没有由这个数值指定。
+
+参考 Hsieh, Hida families and p-adic triple product L-functions, American J. Math.143 (2021),411–532, DOI 10.1353/ajm.2021.0011，作者更新本 https://www.math.ntu.edu.tw/~mlhsieh/research/TRIPLE3.pdf ，pp.23,30–33,90；Castella, Generalised Kato classes on CM elliptic curves of rank 2, §3.3 (3.8)–(3.12), https://web.math.ucsb.edu/~castella/Kato-Schoen.pdf 。Lauder–Rotger, Elliptic Stark conjectures at irregular weight one CM forms, §§1–2 原文 https://people.maths.ox.ac.uk/lauder/papers/LR1.pdf 的 (5), Conj.2.1 是关于 g-dominant iterated-integral generalized eigenform 与 regulator 的猜想；这里用的 f-dominant 普通投影和 D 有区别，本稿不以该猜想支付非零。

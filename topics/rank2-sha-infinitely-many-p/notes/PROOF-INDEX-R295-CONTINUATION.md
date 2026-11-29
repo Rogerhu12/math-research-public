@@ -73,3 +73,7 @@
 ### R295§35：固定四角色三重积及原中心专化判据
 
 固定 A(8)、B(17δ) 分配使三水平公因子平方自由，真正 Hsieh 插值与四Katz因式逐项适用；三辅助中央值按精确模符号数据非零。对角阶等于原 J_p 阶，实际κ非零等价本p全Sha有限；只用DVR零支撑与compact注入，不把两变量非挠当无穷p中心非零。 [同编号全文](../results/R295-original-fixed-cm-projection-and-oriented-hecke-readers.md)。
+
+### R295§36：irregular两枝差的真实单权一投影
+
+在含19的新固定ray，两条CM枝于中央同p-stabilization，完整Hsieh差的导数准确只读真实D及共同p-depletion/tame算子；D系数各只有单个取向素log，D13必非零，十九原证书付该ray一锚。跨无穷tame层逐项period虽零，不能交换其q-adic和与普通投影；无穷p的原J′仍缺。 [同编号全文](../results/R295-original-fixed-cm-projection-and-oriented-hecke-readers.md)。

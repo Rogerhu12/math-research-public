@@ -427,3 +427,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R1077§29：同一固定全对数的首Witt位与完整普通环带
 
 实际β核碰撞与Cartier给固定全log首Witt读者，原native首位仍由rank2消。全β^k管保精确卷积与全部负矩，归一后反对角质量不能删；固定六角与互补真实Hecke单位log、独立乘法等型证明非原角总和非零，未移作原坏控制。 [同编号全文](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
+
+### R295§36：irregular两枝差的真实单权一投影
+
+在含19的新固定ray，两条CM枝于中央同p-stabilization，完整Hsieh差的导数准确只读真实D及共同p-depletion/tame算子；D系数各只有单个取向素log，D13必非零，十九原证书付该ray一锚。跨无穷tame层逐项period虽零，不能交换其q-adic和与普通投影；无穷p的原J′仍缺。 [同编号全文](results/R295-original-fixed-cm-projection-and-oriented-hecke-readers.md)。
