@@ -8,11 +8,11 @@
 
 私库QUEUE认领已提交/读回bcba8eadc56ebae21d4c3a5311c2940dfbe8fb2a：进行中（Astra-held10-f9f458c8-20261129 / 2026-11-29）。12:31:04 UTC真实私库pull至5f8c42b46764ecf1373acfd361b272fb523bb660，README diff为空（blob 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a）、QUEUE核同。私工作树/workspace/library-files/held10-f9f458c8-private-sync，gitdir为同层held10-f9f458c8-git-storage/private.git；旧d648f55不重推。
 
-13:26 UTC起执行器再次失联；13:31:04起私库每小时实际pull存在客观缺口。API规则/QUEUE快照不算pull；恢复即两库pull --rebase。备用核读public 498fd984e8ec954c9befd2d8f3f8d5d8c00093dd、private 2fa3e5f523f9ea8eb18c219b0f91bb9b408a8893，三README同上述blob，QUEUE保持。
+13:26 UTC起执行器再次失联；私库13:31:04起、公库最后真pull满一小时后，每小时实际pull有客观缺口。API规则/QUEUE快照不算pull；恢复即两库pull --rebase。14:34 UTC备用核读public 508eb20cfd1dcb3947c34259870d664d99b9189b、private 2fb42ba1e29869b215851b1e8109dbb8b54909e7，三README同上述blob，QUEUE保持。
 
 公工作树/workspace/library-files/held10-f9f458c8-public-worktree，gitdir为同层held10-f9f458c8-git-storage/public.git；/workspace/scratch/f9f458c83d56/math-research-public是其symlink。两次宿主unavailable时使用根§8小文本connector，不冒充pull；只迁移/恢复本会话目录。子代理依根§16用gpt-6.2-astra/ultra/fork none。H<10KB、单MD<100KB、open尽量<30KB、题<200MB；可再生数组不入Git/Release，令牌仅CLI。
 
-本次发布重试实际核读双README（无变化）：471f254a6b5a992ff8697eabceb632ee7b3d2588、1a397bdfeb254adc879f8eab3cb9b51b8fe112d5
+本次发布及重试核读头见log；此前471f254a6b5a992ff8697eabceb632ee7b3d2588、1a397bdfeb254adc879f8eab3cb9b51b8fe112d5双规则未变。
 
 ## 完成门
 
@@ -29,8 +29,6 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129。
 
 5. [真实双端修正](notes/2026-11-29-f9f458c8-math-lambda400-both-endpoint-ramps.md)：从.40原step6保x/p/pscale，只改左右.02窗，全部193BC到原门（入口8.272e−25、加权出口1.269e−17）。全部受改181格实算，未动1606格RMS=.003230502819416108大于改动后各峰，故全最大RMS不变，远未2e−7；场ROOT/f9f458c8-M48-short36-lambda400-both-ramps-step6/unaccepted-inlet-ramp-0.02.npz，SHA a1376950db6a938a34512db0c9f0b8b5fb4e8c0aa89cf0f4b51eb84d47985175。复用原J6/QR求完整新残差，必要只换181真Jac块/端口，尚待实际执行。七点多h原解析导数对照无所测方向的系统偏差；真出口有限步二阶余明显，见[诊断](notes/2026-11-29-f9f458c8-math-lambda400-directional-jac.md)。
 
-保全部node/mean/48p/边界/物理尺度和原门；新输入不带旧接受标签，不传私有能力URL，不把场数组改名参数塞Git/Release。.375已验收的raw/physical/run已实存私有备份，仅其临时J/QR/偏导已释放；当前.40/.3875各自保完整状态。
-
 ## 已证入口与并行真输入
 
 [R107–R114细节与完整来源](https://github.com/Rogerhu12/math-research-public/blob/45c1b85da007ab5f351cb29bbd070f8d50912d15/topics/visible-flex-held-10pct/HANDOFF.md)保圆心、帽对称、准确换参和全部时间预算；递归保更早规则读头，不重做旧结论。
@@ -45,6 +43,8 @@ R113证明S36同核根在[.35,.40]唯一且在(.375079,.375827)。[R114](results
 
 真实独立Actions：S58 [46256332689](https://github.com/Rogerhu12/math-research-public/actions/runs/46256332689)/job141325665545科学5运行，S36 [46261793947](https://github.com/Rogerhu12/math-research-public/actions/runs/46261793947)/job141342917886科学6运行（14:03 UTC），各自准备全过。共用ci_short_window_bvp.py：各自λ1→原DN/own1，必要warm/升频。不重启或取消、无内部接受回执。
 
+
+[R117](results/R117-uniform-material-jets-and-inlet-of-plain-gap-anchor.md)已在V8真证旧严格.256/M48与普通48项核同全局材料整圆差：F<4.243047e−10、Ft<6.354090e−8、Ftt<1.147592e−5，原入口投影差<7.071745e−8。完整参数、有限48列导数对照和保x/y/p0的G初值入口已推；Python/全场原门尚未真跑。设计固定G、δ仍自由，原q_sc/warp=.012，真a1也守1e−7<a1<.124；真DN后才冻结最终g。
 
 ## 正在执行与下一步
 

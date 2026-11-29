@@ -273,3 +273,14 @@ R7二重固定帽使极点在同半径球交中孤立，帽Hessian又排连续�
 构造λ0/q=.1235的22项有理三重支持曲线；直接BigInt Chebyshev→Bernstein/de Casteljau给全角.1505<ρ<5.939、h>.8234、|Γ|²<1.231，四项分别8/2/1/2叶，最大深5。binary64舍入误差单独付清。原构造器8192点保守slack仍留>.123749，而高系数A=5.742944998不冒R91小范数盒。柱全长.572将所有非柱点隔至|z|≥.286，核心支撑差准确.285919412给完整像见证；条件全D≤2.84、未插柱reach≥.0852时held/D>.100675、全reach/D≥.03，帽H可固定且径充分。源码/真实整数标量/完整证明[R116](results/R116-cap-held-column-and-rational-threefold-core.md)登记。原48参数的G仿射规范及固定g指数首列全链式写明，实际a1/G/q_sc不混用，未冒新BVP接受。
 
 新增q20真实run46270725167/job141370802080，head8fb218263113aafd21fec99f85b6d254c581e7a1，14:03:36启动，checkout/Python/不可变源恢复/py_compile全过，科学step5运行。S58/S36两原job仍在科学步骤，均未取消；三个输入按真实返回继续。
+
+
+## 2026-11-29 14:34 UTC — 普通支撑真实warm、全角R117与全维G入口
+
+从原严格.256/M48的真实48母系数（原run ab28328112d247e8832ef16cf457609492e6898f6212b25d522bd44342bd56c4）变换得到普通48项核，G=.03896961394493633。有限同全局材料三jet/逆弧长与全部48方向的独立导数比较已实算；[R117](results/R117-uniform-material-jets-and-inlet-of-plain-gap-anchor.md)再用全角有向区间、准确轴心和有号积分付F<4.243047e−10、Ft<6.354090e−8、Ftt<1.147592e−5，原145入口投影差<7.071745e−8。有限计算/三层全角数学函数均真在V8返回，Node包装与Python/native全场未跑，未计旧场残差或原生GL误差，不称新BVP接受。
+
+发布G坐标工厂/保x,y,p0的warm输入器/原全BVP记录器；保原q_sc与warp=.012、全部物理a_j及链式导数，并在真a1另加原1e−7<a1<.124域。设计G固定而δ自由，只有真实DN返回后才冻结最终g，固定g的G响应须重验held。
+
+本次API核读public 6d8a0141b86a06a6e6514ee1990d7b8f1df2c455、private 2fb42ba1e29869b215851b1e8109dbb8b54909e7：两公规则和私规则blob未变，私QUEUE认领未变。宿主14:30仍不可达；API快照不是git pull，实际每小时pull缺口已记H，恢复即两库pull --rebase。
+
+发布前再次核读双README于 508eb20cfd1dcb3947c34259870d664d99b9189b，blob未变；此为API核读。

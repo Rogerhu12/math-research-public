@@ -1,0 +1,70 @@
+{
+  "source_run_sha256": "ab28328112d247e8832ef16cf457609492e6898f6212b25d522bd44342bd56c4",
+  "plain_anchor_blob": "78dd5bcc3f51866f5e3628f92f61f9c267d9a791",
+  "scope": "Uniform same-material two-jet of the two exact cores; native GL and full prefix are separate.",
+  "rows": [
+    {
+      "normal_subintervals": 8192,
+      "common_material_panels": 4096,
+      "old_beta": [
+        1.9017397905958147,
+        1.9017397907420677
+      ],
+      "uniform_curvature_difference_first_derivative": 0.0034592811521425783,
+      "uniform_curvature_difference_second_derivative": 7.378938935301263,
+      "uniform_tangent_difference_second_derivative": 0.003504519918361819,
+      "signed_position_integral_abs_error": 4.290308225533253e-11,
+      "integral_remainder_abs": 1.553498399804088e-11,
+      "verified_inverse_equation_residual": 2.331468351712829e-14,
+      "node_normal_angle_difference": 6.326954304913813e-8,
+      "node_curvature_difference": 0.000011381377760022461,
+      "uniform_material_curvature_difference": 0.000011510772469175935,
+      "uniform_normal_angle_difference": 6.54252055573388e-8,
+      "uniform_global_material_F_difference": 5.513190817940014e-10,
+      "uniform_global_material_Ft_difference": 6.54252055573388e-8,
+      "uniform_global_material_Ftt_difference": 0.000011606684964913973
+    },
+    {
+      "normal_subintervals": 32768,
+      "common_material_panels": 16384,
+      "old_beta": [
+        1.9017397906653288,
+        1.9017397906726219
+      ],
+      "uniform_curvature_difference_first_derivative": 0.002174868074778311,
+      "uniform_curvature_difference_second_derivative": 2.0752902615422166,
+      "uniform_tangent_difference_second_derivative": 0.0022196062405387984,
+      "signed_position_integral_abs_error": 1.698305890154556e-12,
+      "integral_remainder_abs": 6.068353124234718e-14,
+      "verified_inverse_equation_residual": 2.3536728122053322e-14,
+      "node_normal_angle_difference": 6.327445267739763e-8,
+      "node_curvature_difference": 0.000011382337373078146,
+      "uniform_material_curvature_difference": 0.000011384611849650556,
+      "uniform_normal_angle_difference": 6.380746166963572e-8,
+      "uniform_global_material_F_difference": 4.291377109725609e-10,
+      "uniform_global_material_Ft_difference": 6.380746166963572e-8,
+      "uniform_global_material_Ftt_difference": 0.000011478152754005536
+    },
+    {
+      "normal_subintervals": 65536,
+      "common_material_panels": 32768,
+      "old_beta": [
+        1.9017397906653193,
+        1.9017397906726323
+      ],
+      "uniform_curvature_difference_first_derivative": 0.002106155087652161,
+      "uniform_curvature_difference_second_derivative": 1.2152803728489048,
+      "uniform_tangent_difference_second_derivative": 0.00215088465504716,
+      "signed_position_integral_abs_error": 4.114310921453042e-13,
+      "integral_remainder_abs": 3.792720702646699e-15,
+      "verified_inverse_equation_residual": 2.3536728122053322e-14,
+      "node_normal_angle_difference": 6.327443813347601e-8,
+      "node_curvature_difference": 0.000011382436410967147,
+      "uniform_material_curvature_difference": 0.000011382769391705817,
+      "uniform_normal_angle_difference": 6.354089949915436e-8,
+      "uniform_global_material_F_difference": 4.243046692059483e-10,
+      "uniform_global_material_Ft_difference": 6.354089949915436e-8,
+      "uniform_global_material_Ftt_difference": 0.000011475919519404882
+    }
+  ]
+}
