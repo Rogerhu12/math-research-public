@@ -113,3 +113,5 @@
 - [R150-PLANARCOLLAR：平腰及精确旋转的同一解通过全根领圈](results/R150-nonlinear-planar-waist-exact-rotation-complete-collar-and-physical-body-port.md) — 全原collar和实际129端口已付，raw<1e−4，线性同输入比较误差<1.83e−9；不能代替外body/cap匹配。
 
 - [R150-FIXEDMETRIC：一固定度量上的真实非恒定内环带族](results/R150-nonlinear-one-fixed-metric-family-with-planar-waist-and-full-rotation-to-body-cut.md) — 同一κ̄、全平腰/目标旋转、C²连续到body cut；解析零集给真shape弧，不假rotation函数解析。共同外解及闭面尚未给出。
+
+- [R150-SEVENWEAK：原七弱正侧端口的完整解与全物理腰估计](results/R150-finite-actual-seven-weak-positive-ports-and-complete-physical-waist.md) — 真高弱particular加完整强有限余项，ordinary体费<3.33e8、terminal费4.11B∂、强height费<.000106；所有独立mean/jump和域限制保留。

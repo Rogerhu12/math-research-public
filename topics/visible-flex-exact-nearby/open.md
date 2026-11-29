@@ -177,3 +177,5 @@ PLANARPHASE：同真负场平腰/fullrotation已联合（|κ|<8.5e−6）；root
 PLANARCOLLAR：上述同场已到原body cut，全raw<1e−4，129同输入响应差<1.83e−9；body/外帽匹配仍待。
 
 FIXEDMETRIC：同一κ̄上的非恒定精确内annulus族已到body cut；闭面、静H与可见振幅仍须外端同解匹配。
+
+SEVENWEAK：原7弱正输入已完整实解到PW两primitive/两mean；独立height保留，一般弱selected cut与signed腰逆未授。
