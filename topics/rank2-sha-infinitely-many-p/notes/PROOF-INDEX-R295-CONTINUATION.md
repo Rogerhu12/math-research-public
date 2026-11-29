@@ -61,3 +61,7 @@
 ### R295§32：全部辅助Hecke矩与原读数的固定CM旧部分
 
 完整导子删除和两次边界给所有辅助射线Hecke矩；不用除J′即可分离本征系，原总首系数仅由固定有限CM twists的普通旧组贡献。没有断言整个H_p无p-new，仍须原CM投影总值非零。 [同编号全文](../results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。
+
+### R295§33：固定有理CM投影、双退化迹与原零质量
+
+在固定完全分裂射线上，真双退化给p(1−b⁻²)，固定有理CM投影读回原J′；零阶完整质量同时使log(−17)移位的合计精确消失。余下两种单位图的真实方向对数差仍需非零。 [同编号全文](../results/R295-original-fixed-cm-projection-and-oriented-hecke-readers.md)。

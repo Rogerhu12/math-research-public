@@ -342,3 +342,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R1078§15：第四配对的真实native全推前与单一规范系数
 
 真实p²辅助整数、全部逆点及五列极主部完整；4/9使二阶Frobenius交叉极消。十二盘共用同一负源，固定三阶有理对偶给唯一Δ线性坐标，原第四门精确归单个4(p−1)系数，跨p非零未付。 [同编号全文](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
+
+### R295§33：固定有理CM投影、双退化迹与原零质量
+
+在固定完全分裂射线上，真双退化给p(1−b⁻²)，固定有理CM投影读回原J′；零阶完整质量同时使log(−17)移位的合计精确消失。余下两种单位图的真实方向对数差仍需非零。 [同编号全文](results/R295-original-fixed-cm-projection-and-oriented-hecke-readers.md)。

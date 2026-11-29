@@ -9,7 +9,7 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-e63-and-original-s.md)保至 R1067§154、R1073§46、R1076§17 及所有旧归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)。
 
-- 最新实际pull --rebase：公开05:13:58 UTC/main d9eb05e42f726c938c88c2f54ec7c326301298d6（2026-11-29），私库05:13:48 UTC/main 49b749a294584fe3329c9c9813985c41e6f99f76（2026-11-29）。
+- 最新实际pull --rebase：公开05:23:48 UTC/main 97c52fd7aadd703393dffe311a12db8b1c6334f7（2026-11-29），私库05:23:55 UTC/main 629bd0c51858f31d1896db6dd05ef2356f26f137（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse，后续pull不加depth1。公开Git元数据在持久目录 /workspace/scratch/0b097461a16b/rank2-git-20261129-0356/public；私库只读缓存因共享磁盘满，于05:01移到 /dev/shm/rank2-private-git-20261129-0501，243文件逐个hash同，已推HEAD/工作树/QUEUE不改；缓存失效可从main重新部分克隆。03:52重启后，重新部分克隆的3431/3选中文件与工作树逐字全同，再正常pull；无未推结论丢失。完整环境及此前研究状态保于 [逐字前态](notes/2026-11-29-handoff-before-full-translates.md)，恢复链见 [环境记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。本地只做文本/哈希/语法，勿手删packs；不入可重算输出。
 
@@ -30,7 +30,7 @@ E63两点由5/11二下降独立；κ=2−δ、D=252、h=D/κ。完整ε63、253�
 
 ## 原 S 的独立直接门
 
-R295续登记至§32。完整导子删除和两次边界给所有辅助射线Hecke矩；不用除J′即可分离本征系，原总首系数仅由固定有限CM twists的普通旧组贡献。没有断言整个H_p无p-new，仍须原CM投影总值非零。 [完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。
+R295续登记至§33。在固定完全分裂射线上，真双退化给p(1−b⁻²)，固定有理CM投影读回原J′；零阶完整质量同时使log(−17)移位的合计精确消失。余下两种单位图的真实方向对数差仍需非零。 [完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。
 
 
 [R295](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md) 原固定 S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)、X=x³、s6=1。真正普通Katz平方及AH usual全Selmer给 2+corankSha≤2ordG；原J′_S(0)≠0即足够（有理非零，无需单位）。R300全p-core保真实S，不能换输入。
@@ -51,5 +51,5 @@ R1074 E15/E225、R1075五源E17/204/612/1224/4896均rank≥2，尚欠实际Rober
 ## Actions 实际终态及正在运行的后段
 
 [v20完整记录](notes/2026-11-28-original-degree-block-pencil-production-v20.md)：11-29 02:42:11在21000s/124终止，非OOM；全612反代/2255链已闭，未过终门。v18/v19亦超时，详细source/run/log哈希保于 [此前完整H](notes/2026-11-29-handoff-before-e89-and-full-native.md)。
-[v21](notes/2026-11-29-original-krylov-boundary-v21.md)：新software真实PASS source5ec9fefe/run46219042982/job141209475488，原边界/双图/四拒绝已根核；同99旧源和全部厚门生产source239084a318b5e5a91ddb65ead231a5291b0f8acd/run46220094927/job141212618922，03:22:53启动，04:55:38实读仍in_progress，等待实际终态。软件不代306生产，生产亦不代无穷p。
+[v21](notes/2026-11-29-original-krylov-boundary-v21.md)：新software真实PASS source5ec9fefe/run46219042982/job141209475488，原边界/双图/四拒绝已根核；同99旧源和全部厚门生产source239084a318b5e5a91ddb65ead231a5291b0f8acd/run46220094927/job141212618922，03:22:53启动，05:22:30实读仍in_progress，等待实际终态。软件不代306生产，生产亦不代无穷p。
 [八项形式检查](notes/2026-11-29-original-transverse-hilbert-coefficient-check.md) run46206747647/job141171077530成功；仅核固定形式恒等，不证原M非零。
