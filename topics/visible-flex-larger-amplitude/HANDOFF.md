@@ -33,7 +33,6 @@ R777全30/21输入及R774/49/40/46/48/R769/R771终态保全；33–35取消、41
 ## 各原runner真实规则读取与实际运行
 
 <!--r794-publish-->R794 [每次双README真读](notes/r794-run57-complete-incoming-collars-46188218614-1-reads.json) 741f4de654746fcd32079ae80878b3d5be8b3ccf
-<!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) e4b5532091e822a6baafadcd727bc36458b574d3
 <!--r795-publish-->R795 [全部返回](notes/r795-run58-bour-caps-and-both-rolls-46193302572-1-index.json) [每次双README真读](notes/r795-run58-bour-caps-and-both-rolls-46193302572-1-reads.json) 69666dacc1c004223487c4668e14206e7dd9ceed
 <!--run65-balanced-crowns-negative-waist-->65 [实测](notes/run65-balanced-crowns-negative-waist-46201968538-1.json) 双README真pull 8fee6146a7d8357e478bb4f5f511ad581e04f9cc
 <!--r797-publish-->R797 [每次双README真读](notes/r797-run60-entire-dual-port-spheres-46199512333-1-reads.json) af1c063c5ac19a6c882e033f0a2287a3eba48a64
@@ -49,3 +48,4 @@ R777全30/21输入及R774/49/40/46/48/R769/R771终态保全；33–35取消、41
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull f2518e9c2faf88e3eb6a9588762afa0fb91a1dbe
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull a79545c4f37b1a7793ae9eda14b9465aff471d3e
 <!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull 91d4ac0d2c261e4d31a5f7b4ac70ea18d8cdd539
+<!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) 4aeb6dba645220833509c0901d20038be01c289a
