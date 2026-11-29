@@ -133,3 +133,7 @@ root独立核官方source8843adab、attempt1/completed-success；完整40667B末
 ## 2026-11-29 — R918新初g上的全精确肩障碍
 
 root完整核19555B：Legendre各项符号、m=7低阶系数/方程自举与能量、严格侧界全内锥延拓、真实softened ζ两侧容量、actual E而非mouth ψ、正f/G及末有理平方弦>.002；metric另独立复核。R915同路径仅范围末段更新，原结论保。R920真实换帽/R921完整三维转移继续。105末态已恢复CLI实推62b99eb6，实际pull08:29:15；本次执行环境与V8先后重置后重建独立partial clone，所有API只准备对象，未冒pull或绕过删除拒绝。
+
+## 2026-11-29 — R909全连续rolling误差传递
+
+root通读26571B核Jacobi双向能量、spin连接坐标转化、真实平滑→两端Duhamel唯一、角导极限/强C¹、六jet全部差式、X/w商模数、cell与时间覆盖、实际修图(17)、ODE残差(18)及ellipse实际弧长常数；不加∇Γ/∇K为C²假设，不填写107未测常数，实际物理法管条件独立。

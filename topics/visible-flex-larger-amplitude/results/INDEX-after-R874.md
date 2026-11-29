@@ -227,3 +227,7 @@
 ## R918 — 新初g的真实右刚肩锁楔与末帽弦矛盾
 
 [完整证明](R918-a-rigid-shoulder-characteristic-wedge-forces-an-overlong-terminal-cap-chord.md)，19555B/Gitd6ea810a1fe4b1cbf5afd0d4754ea214372434c6。原全径刚collar经flat guard真母线传初值，再ξ⁷退化partial-Legendre自举Vξ=O(ξ⁸)、能量O(ξ⁹)消7/ξ，以实际ζ特征两侧内锥锁真ψ=1.05、u=L−.47。S<1.327，两边ζ>1.42/1.35；真cap足E处ψ>.55与正f位移、G下界给末平方弦超过.47²+.002。仅精确C²、保原g/整径刚collar/指定帽，无近等距稳定断言。同步更新R915末范围14174B/Git588cd095044223cb5484d0fb2af3061ec9b0d509；113全部prepared无run。
+
+## R909 — 仅空间C²真诱导rolling与六jet全时空界
+
+[完整证明](R909-a-space-time-enclosure-of-the-actual-rolling-area-from-six-cartesian-jets.md)，26571B/Git779d0dfa835db4b97b8cf25e622bd3aefa0d731a。真实Cartesian平滑用曲率Jacobi统一正反流Lipschitz，经两端Duhamel证明连续Christoffel的该特定诱导ODE唯一；真角导三系统给C¹标签及精确时C²。全六jet联合模数、seed/target不同label、ODE残差、真cell质量、全时间覆盖和实际C²修图计费；R904全Gram界需实际残差而非有限平均。离散项在规定相对精度下无正floor，真实种子/修补/物理误差仍可不消。ellipse常数仅明确该几何，不授107。
