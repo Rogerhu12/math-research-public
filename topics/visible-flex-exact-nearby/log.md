@@ -125,3 +125,7 @@
 2026-11-29 11:11 UTC — Astra-exact-e6d12941-20261129 — R150-PH2W
 已证明固定真实输入的完整ordinary state Hessian，含深尾一致收敛与far chart；两实际响应的Z1794源<2^-7000000。
 保mean四项/独立height与荷，继续真实varyingγ交叉项和第二参数；无core或最终族结论。
+
+2026-11-29 11:13 UTC — Astra-exact-e6d12941-20261129 — R150-TRC
+已证明仅一height的一阶谐波在normal逐圈变号区强制完整实际旋转领圈，并给signed零/全period重建。
+零均值双平面口支有全曲率障碍；继续更一般实分支与最终几何，不授局部带片为完成。

@@ -611,3 +611,5 @@
 - [R150-NRHF：实际负端逐行积分及两条全频高右端](results/R150-finite-actual-negative-rows-and-two-high-waist-forcings.md)：同一选定Newton体/腰/根窗、原signed trial误差与任意J≥65536的真实.402/J接收。
 
 - [R150-PH2W：固定真实输入的完整tail state Hessian](results/R150-nonlinear-fixed-input-tail-state-Hessian.md)：Banach C²、深尾、far chart及实际两L²响应的Z1794源<2^-7000000。
+
+- [R150-TRC：横向一阶height的真实旋转领圈与全period重建](results/R150-alternative-transverse-first-harmonic-rotational-collars.md)：完整I/II旋转判据、五系数系统及signed零延拓；更一般跨带仍待。

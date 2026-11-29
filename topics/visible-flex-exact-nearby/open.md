@@ -169,3 +169,5 @@ R150-PH2支付固定第二设计参数时真实principal反项及全无限第一
 R150-NRHF已消费原全部逐行源与原ASQ27R签名trial，负Newton普通body<1.182196e−8、腰<4.171202e−8。新完整physical receiver在任意J≥65536有.402/J；只授Newton/ν-defect两个实高右端，完整H_J⁻¹、其余root/positive/affine/独立mean与物理square仍未闭。原宽上界和旧false不撤，新增实际1363B原JSON已保存。
 
 R150-PH2W给固定真实γ/第二参数的全state Hessian及实际两响应Z1794源<2^-7000000；保普通mean四项、原weighted graph域和far chart。继续补varyingγ的Dγw、Dγγ和真实第二设计参数；固定输入C²不是selected-tail全C²。
+
+R150-TRC另输入已给正旋转领圈判据、五实系数系统和无遗漏signed零重建；未有实际跨带/嵌入/量化reach。继续非零均值与变化相位分支，不能用该局部重建替换同一闭族要求。

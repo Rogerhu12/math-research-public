@@ -5,7 +5,7 @@
 
 ## 规则、接手与环境
 
-公开部分克隆已 pull 到 eac667da6e2c54d30e4364884e53455865cb1e8a，根/topic README 无差异；API发布前读到 2574f64d94012c114a629b9b98f00497112c5813，两 blob 分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。私库根核至945024ce5d27c66ffefb04ffbb533293b4343742，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功 a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
+公开部分克隆已 pull 到 eac667da6e2c54d30e4364884e53455865cb1e8a，根/topic README 无差异；API发布前读到 b747143eb3ffebfcdafed43bb201cf7a394e4097，两 blob 分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。私库根核至945024ce5d27c66ffefb04ffbb533293b4343742，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功 a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
 每次pull（至少每小时）核两库根及topic规则、只读差异。子代理全部显式gpt-6.2-astra/ultra。新结论有完整证明才进results，逐条推送，禁止force；非快进立即rebase再推。终端不可用时按根#8只传<100KB完整小文本，以新父树非强制快进直至成功。
 本次私库索引85MB，pull/稀疏索引操作出现137；其后系统将executor标unavailable。公开终端已恢复过但现同样不可调用；不等待环境恢复，继续GitHub小文本与公开Actions。详见[接手与TC三段续算](notes/2026-11-29-takeover-and-TCF-three-gaps.md)。不公布令牌，不上传可再算大数据。topic≤200000000B、H<10KB/open<30KB/Markdown<100KB；原不可重跑目标及全部旧false/unknown保持。
 
@@ -43,3 +43,5 @@ Zdef6a71cb8109b095cd242823d181e7c1ef525355b9b90bf8c59f88668b68231d04。
 - **R150-NRHF已证明**：[逐行真实负Newton及两高右端](results/R150-finite-actual-negative-rows-and-two-high-waist-forcings.md)。首run46255208926/1实际成功：2670原行/2671区间/260根窗，完整1363B输出SHA639448d9a5155746b44f15fb15d060d8103f2c9735733a362ed0f0404061c3fd；body<1.182196e−8、腰<4.171202e−8、根窗<2.7920e−10，绕原ASQ27R signed trial误差与两mean/五读出均保。对所有完整raw H、J≥65536真高接收<.402||H||/J，Newton及ν-defect两高右端分别<1.677e−8/J、1.468e−5/J。必须再付真正H_J⁻¹及其他全部signed块/端口；此成功计算不重跑。
 
 - **R150-PH2W已证明**：[固定真实γ及其第二参数的tail Hessian](results/R150-nonlinear-fixed-input-tail-state-Hessian.md)。全ordinary图/远端chart在state上真C²，有限胞元导数及深尾uniform收敛；实际两个L²响应的canonical Z1794二阶state源<2^-7000000，holonomy mean保ΠD²f、两个DΠDf和D²Πf全式。另付seed/slopes的L²×A0混合导；varyingγ mixed/第二参数全方向、core和world未由此闭合。
+
+- **R150-TRC已证明**：[横向一阶height的真实旋转领圈](results/R150-alternative-transverse-first-harmonic-rotational-collars.md)。只限制一笛卡尔height的三项，不限制embedding Fourier带宽；每圈normal变号强制完整II独立角度，从而同轴真实circle action。给五系数Darboux方程、signed零处Gauss–Codazzi/height frame延拓及初始真实领圈消全角period的完整重建。零均值无扭双平面口简单支由全曲率严格排除；正在求非零均值/变化相位跨带，尚无闭族或几何门。
