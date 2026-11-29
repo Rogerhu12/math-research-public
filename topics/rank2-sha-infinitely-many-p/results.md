@@ -179,3 +179,6 @@
 
 
 **R1081：CM−7原首formal核与完整水平Fourier已证明**：保全部原16标，首formal系数为(p−1)t·DlogU，实际Gauss=40√−7，split/inert变换使用正确q阶Weil对偶框。坏s≥4迫原S0,S1,S2零；惰q时前两恒零，唯有norm-circle二次仍待非零。深λ角色原norm回第一层，不能代替此门。 [完整证明](results/R1081-cm7-native-formal-coefficient-and-horizontal-fourier.md)。
+
+
+**R1081：78400v1原norm-circle与有理模符号二阶的精确接口已证明**：同原Cremona blob核78400v1与Néron周期Ω/√2；完整CRT和Gauss给Pq=√2F[NF]⁻¹GqΘq#，不除群阶。固定模符号分母排除后，原S2=−√2FΣbinom(ellq(a),2)M⁺E(a/q) modπ；这只识别原读数，未证明其非零。 [完整证明](results/R1081-cm7-inert-rational-modular-symbol-interface.md)。
