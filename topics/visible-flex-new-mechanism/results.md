@@ -351,3 +351,5 @@
 - [R902：真实新右转材料的完整已知外翼、全部六迹及与全静壳的双向法球](results/R902-an-exact-outgoing-annulus-with-two-sided-clearance-to-the-marked-shell.md)
 
 - [R906：新赤道静带与完整活动环带至底盘的严格条件净距、全部固定接缝](results/R906-a-stationary-equatorial-band-with-entire-active-bottom-clearance.md)
+
+- [R912｜完整偏心圆翼、折平盘与单一固定材料中央环；真实整壳几何合格，公共度量方程仍开](results/R912-two-whole-metric-wings-of-a-displaced-circular-body-and-folded-disk.md)
