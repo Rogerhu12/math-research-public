@@ -290,3 +290,7 @@
 ## Run74首个真实设计四结点与严格标量序列化修复
 
 [2519B原终态](../notes/2026-11-29-run74-first-actual-gauss-sweep-and-json-failure.md)保46209080987/1、source0e7d637、科学PID2654自然1及原供体前后完整同SHA。四knot末全角Gauss .22193554、实际tilt .01164835；写第一stage报告时np.int64不被JSON支持，真实0/18 stage报告及0终场。只将NumPy整数/布尔/≤64位float无损转标准scalar，allow_nan=False保留。entry12385B/1b93、request27943B/00dc、manifest29482B/bcfd全旧/新身份；原11输入、三族18及3×69/7、同场三精化不变，重跑独立从原供体开始。
+
+## R825：两个真实reach障碍与整条有限四肩腰截线
+
+[完整15430B证明](R825-two-reach-obstructions-and-an-exact-macroscopic-four-shoulder-waist.md)在原两g全部13初图得D<6.067，故.1821足够覆盖.03D；.1971仅更强目标。真正内外球排R822原积分腰，直接负梯度证明全曲面短弦—内距不等式，再用全材料1-Lipschitz坐标排固定.70替代腰（两版均未运行）。第三版用真实角时钟密度构成全四肩/中央/帽腰凸闭截线，保原各材料长、所有端点/法向，截线reach≥.185；通过真实预弯腰g付全肩Gauss/空间两jet和两主曲率。全角延拓、13图/世界period及整面reach仍待同场真实解。
