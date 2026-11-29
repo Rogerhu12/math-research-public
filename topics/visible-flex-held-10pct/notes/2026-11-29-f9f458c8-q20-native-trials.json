@@ -1,0 +1,206 @@
+{
+  "run": 46282373186,
+  "job": 141407234582,
+  "artifact": 15318443778,
+  "source_head": "092e5b2bb29904d547a4c34a9785db36953bc8f9",
+  "source_sha256": {
+    "78718-prefix-tail-tangent-fourier-worker.mjs": "36cf8235d42dfdb2477e6e709dfb721633ac39259b45aeadff2e13491e64864a",
+    "78718-tail-tangent-core.mjs": "ac2fc99923962d1ee63257a3d118a1bccd25ed1aca64c4fd10460e675c3295b3",
+    "78718-tail-tangent-split.mjs": "bacb4f2d57d75fa648ae880ef029152263052d6a15030154082732b8a89e1089"
+  },
+  "diagnostic_sha256": "c5f27d15e19d51022fbdac288d976a81302ddfd72af3422253be02a6701fe9a9",
+  "response_sha256": "d79cf52719adf6c1b1873d559f76f19e99c131c96fd34925b128b33878105205",
+  "iteration_sha256": "611eaa8b7d3f12e60f7e9fb189c36a9af630c7ce7683110e2a8f68bc782381f0",
+  "newton_updates": 0,
+  "results": [
+    {
+      "alpha": 0,
+      "norm": 2.7176662276346852e-8,
+      "strict_descent": false,
+      "prediction_error": 0,
+      "offset_corrected_error": 0,
+      "worst_native": {
+        "norm": 2.7176662276346852e-8,
+        "kind": "shooting",
+        "node": 14,
+        "raw_cell": 0,
+        "raw_segment": 1,
+        "row": 45,
+        "coefficient": "momentum",
+        "physical_mode": 44,
+        "trial_residual": -1.2306134303155673e-13,
+        "variational_base_residual": -1.2306134303155673e-13,
+        "complete_trial_scale": 0.000004528199297625408
+      },
+      "guards": {
+        "returned_rk_roots": 18552,
+        "minA": 0.998847726819391,
+        "minD": 0.9999992531771242,
+        "minS": 0.9999999999974969,
+        "max_root_relative": 7.698642204431232e-14
+      }
+    },
+    {
+      "alpha": 1,
+      "norm": 3.2686509902753145e-7,
+      "strict_descent": false,
+      "prediction_error": 3.2686509902753145e-7,
+      "offset_corrected_error": 3.2686509902753145e-7,
+      "worst_native": {
+        "norm": 3.2686509902753145e-7,
+        "kind": "shooting",
+        "node": 14,
+        "raw_cell": 0,
+        "raw_segment": 1,
+        "row": 46,
+        "coefficient": "momentum",
+        "physical_mode": 46,
+        "trial_residual": 1.4801103118347273e-12,
+        "variational_base_residual": -6.767309598125396e-15,
+        "complete_trial_scale": 0.000004528199297625408
+      },
+      "guards": {
+        "returned_rk_roots": 18552,
+        "minA": 0.998847726819391,
+        "minD": 0.9999992531771242,
+        "minS": 0.9999999999974969,
+        "max_root_relative": 7.698642204431237e-14
+      }
+    },
+    {
+      "alpha": 0.5,
+      "norm": 1.23999087474542e-7,
+      "strict_descent": false,
+      "prediction_error": 1.2474632817148682e-7,
+      "offset_corrected_error": 1.2474632817148682e-7,
+      "worst_native": {
+        "norm": 1.23999087474542e-7,
+        "kind": "shooting",
+        "node": 14,
+        "raw_cell": 0,
+        "raw_segment": 1,
+        "row": 46,
+        "coefficient": "momentum",
+        "physical_mode": 46,
+        "trial_residual": 5.614925808084126e-13,
+        "variational_base_residual": -6.767309598125396e-15,
+        "complete_trial_scale": 0.000004528199297625408
+      },
+      "guards": {
+        "returned_rk_roots": 18552,
+        "minA": 0.998847726819391,
+        "minD": 0.9999992531771242,
+        "minS": 0.9999999999974969,
+        "max_root_relative": 7.698642204431235e-14
+      }
+    },
+    {
+      "alpha": 0.25,
+      "norm": 1.026924521506148e-7,
+      "strict_descent": false,
+      "prediction_error": 1.0381331319603204e-7,
+      "offset_corrected_error": 1.0381331319603204e-7,
+      "worst_native": {
+        "norm": 1.026924521506148e-7,
+        "kind": "shooting",
+        "node": 14,
+        "raw_cell": 0,
+        "raw_segment": 1,
+        "row": 46,
+        "coefficient": "momentum",
+        "physical_mode": 46,
+        "trial_residual": 4.650118896998448e-13,
+        "variational_base_residual": -6.767309598125396e-15,
+        "complete_trial_scale": 0.000004528199297625408
+      },
+      "guards": {
+        "returned_rk_roots": 18552,
+        "minA": 0.998847726819391,
+        "minD": 0.9999992531771242,
+        "minS": 0.9999999999974969,
+        "max_root_relative": 7.698642204431232e-14
+      }
+    },
+    {
+      "alpha": 0.125,
+      "norm": 1.0400750786182774e-7,
+      "strict_descent": false,
+      "prediction_error": 1.0531517908148118e-7,
+      "offset_corrected_error": 1.0531517908148118e-7,
+      "worst_native": {
+        "norm": 1.0400750786182774e-7,
+        "kind": "shooting",
+        "node": 14,
+        "raw_cell": 0,
+        "raw_segment": 1,
+        "row": 46,
+        "coefficient": "momentum",
+        "physical_mode": 46,
+        "trial_residual": 4.709667240476975e-13,
+        "variational_base_residual": -6.767309598125396e-15,
+        "complete_trial_scale": 0.000004528199297625408
+      },
+      "guards": {
+        "returned_rk_roots": 18552,
+        "minA": 0.998847726819391,
+        "minD": 0.9999992531771242,
+        "minS": 0.9999999999974969,
+        "max_root_relative": 7.698642204431232e-14
+      }
+    },
+    {
+      "alpha": 0.0625,
+      "norm": 2.5061751991888343e-8,
+      "strict_descent": true,
+      "prediction_error": 2.1958546168443605e-9,
+      "offset_corrected_error": 2.1958546168443605e-9,
+      "worst_native": {
+        "norm": 2.5061751991888343e-8,
+        "kind": "shooting",
+        "node": 14,
+        "raw_cell": 0,
+        "raw_segment": 1,
+        "row": 45,
+        "coefficient": "momentum",
+        "physical_mode": 44,
+        "trial_residual": -1.1348460776693096e-13,
+        "variational_base_residual": -1.2306134303155673e-13,
+        "complete_trial_scale": 0.000004528199297625408
+      },
+      "guards": {
+        "returned_rk_roots": 18552,
+        "minA": 0.998847726819391,
+        "minD": 0.9999992531771242,
+        "minS": 0.9999999999974969,
+        "max_root_relative": 7.698642204431232e-14
+      }
+    },
+    {
+      "alpha": 0.03125,
+      "norm": 2.6327364672540423e-8,
+      "strict_descent": true,
+      "prediction_error": 4.3512652788071804e-11,
+      "offset_corrected_error": 4.3512652788071804e-11,
+      "worst_native": {
+        "norm": 2.6327364672540423e-8,
+        "kind": "shooting",
+        "node": 14,
+        "raw_cell": 0,
+        "raw_segment": 1,
+        "row": 45,
+        "coefficient": "momentum",
+        "physical_mode": 44,
+        "trial_residual": -1.1921555421852553e-13,
+        "variational_base_residual": -1.2306134303155673e-13,
+        "complete_trial_scale": 0.000004528199297625408
+      },
+      "guards": {
+        "returned_rk_roots": 18552,
+        "minA": 0.998847726819391,
+        "minD": 0.9999992531771242,
+        "minS": 0.9999999999974969,
+        "max_root_relative": 7.698642204431232e-14
+      }
+    }
+  ]
+}

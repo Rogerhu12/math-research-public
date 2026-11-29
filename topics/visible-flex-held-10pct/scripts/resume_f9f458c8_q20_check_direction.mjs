@@ -90,22 +90,65 @@ function rowLocation(block, i, depth, M, spacing, cells) {
     raw_cell:cell?.rawCell, raw_segment:cell?.rawSegment, row:i, coefficient:(isDeep||i>=M)?'momentum':'height',
     physical_mode:spacing*(i%M+1)};
 }
-function trialReplays(dn, base, states, target, scales, delta, savedNorm) {
+function stopComparison(rows, baseline) {
+  const histogram={}, stage14Histogram={}, backtracks={}, stage14Backtracks={}, changed=[];
+  let fallbacks=0, stage14Fallbacks=0, changedAll=0, changed14=0, max14=0, closest=Infinity, closest14=Infinity;
+  for(let i=0;i<rows.length;i++){
+    const r=rows[i], prior=baseline?.[i], h=String(r.iterations), pattern=r.steps.join(',')||'none';
+    closest=Math.min(closest,Math.abs(8e-14-r.relative));
+    histogram[h]=(histogram[h]??0)+1;
+    backtracks[pattern]=(backtracks[pattern]??0)+1;
+    if(r.fallback) fallbacks++;
+    if(r.stage===14){
+      stage14Histogram[h]=(stage14Histogram[h]??0)+1;
+      stage14Backtracks[pattern]=(stage14Backtracks[pattern]??0)+1;
+      if(r.fallback) stage14Fallbacks++;
+      max14=Math.max(max14,r.relative);closest14=Math.min(closest14,Math.abs(8e-14-r.relative));
+    }
+    if(!prior) continue;
+    insist(r.stage===prior.stage && r.local===prior.local && r.radius===prior.radius && r.x===prior.x,
+      'Root observations no longer align on the same physical RK grid');
+    if(r.iterations!==prior.iterations || r.fallback!==prior.fallback || pattern!==(prior.steps.join(',')||'none')){
+      changedAll++;
+      if(r.stage===14){
+        changed14++;
+        if(changed.length<16) changed.push({index:r.local,x:r.x,radius:r.radius,previous_steps:prior.steps,
+          steps:r.steps,previous_fallback:prior.fallback,fallback:r.fallback,relative:r.relative});
+      }
+    }
+  }
+  if(baseline) insist(rows.length===baseline.length,'Different numbers of physical RK roots');
+  return {returned_root_iteration_count:histogram,returned_step_exponents:backtracks,roundoff_fallbacks:fallbacks,
+    stage14_iteration_count:stage14Histogram,stage14_step_exponents:stage14Backtracks,
+    stage14_roundoff_fallbacks:stage14Fallbacks,stage14_max_returned_root_relative:max14,
+    min_absolute_distance_to_original_convergence_threshold:closest,
+    stage14_min_absolute_distance_to_original_convergence_threshold:closest14,
+    changed_paths:baseline?changedAll:null,stage14_changed_paths:baseline?changed14:null,stage14_examples:changed};
+}
+
+function trialReplays(dn, base, states, target, scales, delta, savedNorm, rootStops) {
   const M=target.length, depth=states.length-1, rows0=remainingRows(base,states,target);
   const results=[];
-  let residualOnlyBase;
+  let residualOnlyBase, firstRootRows, previousRootRows;
   for (const alpha of [0,1,1/2,1/4,1/8,1/16,1/32]) {
     const current=alpha===0?states:states.map((v,n)=>Float64Array.from(v,(x,j)=>x+alpha*delta[n][j]));
     const guards={returned_rk_roots:0,minA:Infinity,minD:Infinity,minS:Infinity,max_root_relative:0};
     const observer=Symbol.for('held10.q20.returned.root');
-    globalThis[observer]=(a,d,s,relative)=>{
+    let currentStage=-1, localIndex=0;
+    const rootRows=[];
+    if(rootStops) globalThis[Symbol.for('held10.q20.stage')]=n=>{currentStage=n;localIndex=0;};
+    globalThis[observer]=(a,d,s,relative,its,fallback,steps,radius,x)=>{
+      if(rootStops){
+        insist(currentStage>=0 && Array.isArray(steps) && steps.length===its,'Incomplete original root update history');
+        rootRows.push({stage:currentStage,local:localIndex++,relative,iterations:its,fallback,steps,radius,x});
+      }
       guards.returned_rk_roots++;
       guards.minA=Math.min(guards.minA,a); guards.minD=Math.min(guards.minD,d); guards.minS=Math.min(guards.minS,s);
       guards.max_root_relative=Math.max(guards.max_root_relative,relative);
     };
     let e,fail;
     try { e=dn.tail.evaluate(current,target,false,scales); } catch (err) {fail=err;}
-    finally {delete globalThis[observer];}
+    finally {delete globalThis[observer];delete globalThis[Symbol.for('held10.q20.stage')];}
     if(guards.returned_rk_roots===0) guards.minA=guards.minD=guards.minS=null;
     if(fail) {
       results.push({alpha,completed:false,guards,error:String(fail),stage:fail.tailStage,
@@ -113,6 +156,12 @@ function trialReplays(dn, base, states, target, scales, delta, savedNorm) {
       continue;
     }
     insist(guards.returned_rk_roots>0,'Actual residual-only RK root observer did not fire');
+    if(rootStops){
+      guards.root_stops_vs_alpha_zero=stopComparison(rootRows,firstRootRows);
+      if(previousRootRows) guards.changed_since_preceding_alpha=stopComparison(rootRows,previousRootRows);
+      if(alpha===0) firstRootRows=rootRows;
+      previousRootRows=rootRows;
+    }
     const trialRows=remainingRows(e,current,target);
     if(alpha===0) residualOnlyBase=trialRows;
     const maxima={nonlinear:null,linear_prediction_difference:null,offset_corrected_difference:null};
@@ -138,7 +187,7 @@ function trialReplays(dn, base, states, target, scales, delta, savedNorm) {
     physical_inputs_unchanged:true,newton_updates:0,additional_jacobian_assemblies:0,results};
 }
 
-export function checkDirection(dn, zero, responseFile, iterationFile, output, includeTrials=false) {
+export function checkDirection(dn, zero, responseFile, iterationFile, output, includeTrials=false, rootStops=false) {
   const original = packet(responseFile, RESPONSE), saved = packet(iterationFile, ITERATION);
   const r = original.response, prior = saved.checkpoint, next = r.checkpoint;
   const hist = r.history.at(-1), M = original.config.modes, K = 2*M;
@@ -179,7 +228,7 @@ export function checkDirection(dn, zero, responseFile, iterationFile, output, in
     arithmetic:'Exact signed dyadic multiply/accumulate for the saved binary64 Jacobian and direction. Only displayed normalizations round.',
     newton_updates:0, operator_assemblies:1
   };
-  if(includeTrials) result.finite_trial_replay=trialReplays(dn,ev,states,target,scales,cor.delta,r.residual);
+  if(includeTrials) result.finite_trial_replay=trialReplays(dn,ev,states,target,scales,cor.delta,r.residual,rootStops);
   fs.writeFileSync(output, JSON.stringify(result,null,2)+'\n', {flag:'wx'});
   console.log(JSON.stringify(result));
 }
@@ -188,7 +237,9 @@ function run() {
   const options = Object.fromEntries(['source-topic','response','iteration','output'].map(k=>[k,{type:'string'}]));
   const required=Object.keys(options);
   options.trials={type:'boolean',default:false};
+  options['root-stops']={type:'boolean',default:false};
   const a = parseArgs({options}).values;
+  if(a['root-stops']) a.trials=true;
   if (required.some(k => !a[k])) throw Error('Require --source-topic --response --iteration --output');
   const source = path.resolve(a['source-topic']), scripts=path.join(source,'scripts');
   const raw=packet(a.response, RESPONSE);
@@ -207,11 +258,17 @@ function run() {
   const core=fs.readFileSync(path.join(scripts,CORE),'utf8');
   const hook='return {solve,initial,evaluate,cells,graphs,gains,physical,';
   insist(core.split(hook).length===2,'Ambiguous private solver entry');
-  fs.writeFileSync(path.join(tmp,CORE),core.replace(hook,'return {solve,initial,evaluate,correction,scaleFor,cells,graphs,gains,physical,'));
+  let exposed=core.replace(hook,'return {solve,initial,evaluate,correction,scaleFor,cells,graphs,gains,physical,');
+  if(a['root-stops']){
+    const stage='function cellFlow(n,input,withJac){';
+    insist(exposed.split(stage).length===2,'Ambiguous original stage');
+    exposed=exposed.replace(stage,stage+"if(!withJac)globalThis[Symbol.for('held10.q20.stage')]?.(n);");
+  }
+  fs.writeFileSync(path.join(tmp,CORE),exposed);
   const w=fs.readFileSync(path.join(scripts,WORKER),'utf8'), end='let last=null,call=0,';
   insist(w.split(end).length===2,'Ambiguous original worker initialization');
   const branch=w.slice(0,w.indexOf(end))+'\nimport {checkDirection} from '+JSON.stringify(import.meta.url)+';\n'+
-    'checkDirection(dn,zero,process.argv[3],process.argv[4],process.argv[5],process.argv[6]==="true");\n';
+    'checkDirection(dn,zero,process.argv[3],process.argv[4],process.argv[5],process.argv[6]==="true",process.argv[7]==="true");\n';
   fs.writeFileSync(path.join(tmp,WORKER),branch);
   let sourceRoot=path.join(source,'repro/source-root');
   if(a.trials) {
@@ -222,12 +279,30 @@ function run() {
     const code=fs.readFileSync(flux,'utf8'), checkpoint='statistics.evaluations++;';
     insist(hash(Buffer.from(code))==='5d77ca058adb634547c91998002eeffb9de5395a9e1e130f7edd4fa65014f578' &&
       code.split(checkpoint).length===2,'Different original physical split-flux evaluation');
-    const observe="if(!knownRoot)globalThis[Symbol.for('held10.q20.returned.root')]?.(rt.e.minA,rt.e.minD,rt.e.minS,rt.err/rt.scale);";
+    let observe="if(!knownRoot)globalThis[Symbol.for('held10.q20.returned.root')]?.(rt.e.minA,rt.e.minD,rt.e.minS,rt.err/rt.scale);";
+    if(a['root-stops']){
+      const rootFile=path.join(path.dirname(flux),'general_root_tail_momentum.mjs');
+      let original=fs.readFileSync(rootFile,'utf8');
+      insist(hash(Buffer.from(original))==='182847f2ff1b27ff211364729c2969e4b417973efe0bba5977b2ef26e500528c',
+        'Different physical momentum root source');
+      const edits=[
+        ['let last;\n  for(let it=0;it<30;it++){',
+         'const seenSteps=globalThis[Symbol.for("held10.q20.stage")]?[]:null;let last;\n  for(let it=0;it<30;it++){'],
+        ['last={L,e,g,err,scale,iterations:it};','last={L,e,g,err,scale,iterations:it,seenSteps};'],
+        ['L=trial;accepted=true;break;','seenSteps?.push(k);L=trial;accepted=true;break;']
+      ];
+      for(const [before,after] of edits){
+        insist(original.split(before).length===2,'Ambiguous momentum-root observation point');
+        original=original.replace(before,after);
+      }
+      fs.writeFileSync(rootFile,original);
+      observe=observe.replace('rt.err/rt.scale);','rt.err/rt.scale,rt.iterations,!!rt.roundoffFallback,rt.seenSteps,rt.g.r,x);');
+    }
     fs.writeFileSync(flux,code.replace(checkpoint,observe+'\n'+checkpoint));
     sourceRoot=shadow;
   }
   const args=[path.join(tmp,WORKER),path.join(tmp,'config.json'),path.resolve(a.response),
-              path.resolve(a.iteration),path.resolve(a.output),String(a.trials)];
+              path.resolve(a.iteration),path.resolve(a.output),String(a.trials),String(a['root-stops'])];
   const child=spawnSync(process.execPath,args,{stdio:'inherit',env:{...process.env,
     VISIBLE_FLEX_SOURCE_ROOT:sourceRoot, CLOSING_TAIL_CACHE:path.join(sourceRoot,'topics/large-amplitude-twist-flex/scripts'),
     VISIBLE_FLEX_TAIL_JACOBIAN_BACKEND:'fourier', VISIBLE_FLEX_TAIL_PREDICTOR_BACKEND:'tangent'}});
