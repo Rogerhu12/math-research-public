@@ -11,7 +11,7 @@
 最新成功实际 pull --rebase（2026-11-29）：公开22:30:59 UTC，5012ef689d175b8043d2ccf4c61867a2a7460216；私库22:30:54 UTC，5cdf4f0ab65d0ad6a4c829386650c9323e531057。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 本地树 /dev/shm/rank2-public-worktree-20261129-2214、rank2-private-worktree-20261129-2214 各.git，根链接；blob:none/单main/cone+sparse-index。22:54私库补1024历史fetch报invalid index-pack，随后执行器transport disconnected恢复超时；23:30:11真实pull命令仍明确“No usable execution environment”。故暂API小文本备份，恢复立即检查两树或新部分克隆并实际pull；后续pull不重复截短浅历史。未删除别人文件。根store保全文、SHA/config及rank2_api_publish_helper；API不冒充真实pull。
-API读取（非pull）：公开 cd04077b561aa19d884e85faba5016a72981644a；私库 56edbe1991bc426c5715f2be5222b727052024ad；2026-11-29 23:33:08 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 8af09d430a9fa249d8693b37eb38d9d7297760be；私库 633b3fd3be3f46979d03f6212f846763be5a70d8；2026-11-29 23:33:12 UTC；四README blob未变、QUEUE保持。
 
 ## R1080：原二阶、晶体与严格类
 
@@ -51,3 +51,6 @@ v22生产run46267290603/job141360000052于19:15:07 timeout21000s，2255商链/30
 
 
 [R1080：十九真实regular方向与原单轴双轴二次坐标](results/R1080-controlled-nineteen-directions-and-quadratic-source-coordinates.md)：d=3时正strict H²维4、负维≤1且加acyclic regular素不增维；两线性及八二次障碍在19方向由CW给有两个strict R₃ lifts的非零真商，因此该商b₂0。整push e_h↦e_ρh保所有双轴项，明确原加权二次式，无p¹⁸除法；存在零方向不等于所需非零。
+
+
+[R1083：真CM全射线的研究p处Hodge本原归一](results/R1083-cm-ray-research-prime-hodge-normalization.md)：whole Φ先由LLZ整头/Faltings在Q构造（固定good B保真Uq0旧线），未分歧p上Raynaud付Hodge split injection后再添µp^b。坐标1的未平均wµ和q¹=1真theta均本原，所有Aµ为研究p单位；AµAµ⁻¹∈Q(µ)^+且全p单位。无隐藏群阶，未推Petersson、极化或Chow–Heegner标度单位。

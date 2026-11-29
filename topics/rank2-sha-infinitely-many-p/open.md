@@ -227,3 +227,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1080：十九真实regular方向与原单轴双轴二次坐标已证明**：d=3时正strict H²维4、负维≤1且加acyclic regular素不增维；两线性及八二次障碍在19方向由CW给有两个strict R₃ lifts的非零真商，因此该商b₂0。整push e_h↦e_ρh保所有双轴项，明确原加权二次式，无p¹⁸除法；存在零方向不等于所需非零。 [完整证明](results/R1080-controlled-nineteen-directions-and-quadratic-source-coordinates.md)。
+
+
+**R1083：真CM全射线的研究p处Hodge本原归一已证明**：whole Φ先由LLZ整头/Faltings在Q构造（固定good B保真Uq0旧线），未分歧p上Raynaud付Hodge split injection后再添µp^b。坐标1的未平均wµ和q¹=1真theta均本原，所有Aµ为研究p单位；AµAµ⁻¹∈Q(µ)^+且全p单位。无隐藏群阶，未推Petersson、极化或Chow–Heegner标度单位。 [完整证明](results/R1083-cm-ray-research-prime-hodge-normalization.md)。
