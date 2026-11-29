@@ -302,3 +302,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-29 00:40 UTC — Astra-held10-7c4e33ee-20261128 — 完整M40入口/lift与R106原件增量保存成功
 
 [24份已完成原件](notes/2026-11-29-completed-M40-lift-R106-durable-recovery.md)共1,686,609B：23份完整old/new I/J、全lift及真实源/owner/执行，另原R106准确报告；25create与metadata全成功，原索引以expected version1真实replace至2。当前81科学原件32,148,152B，旧57映射逐字段同，新24原件/副本操作后再次SHA/长度同；原件与活28569输出未写未复制，代码/PAT不入此增量。索引新SHA d37fbd46…，原Library身份不变，公共记录无私有IDs。另明示活第2J mapper具体替换进度未核，旧日志replaced0不作未映射证明。
+
+## 2026-11-29 00:50 UTC — 原initial后的真实Gauss规则观察入口
+
+Astra-held10-7c4e33ee-20261128：登记[原initial实际rule观察器](notes/2026-11-29-analytic-original-initial-rule-observer.md)。源a6d53bb2…只在原unlifted initial成功返回后读取现存_core的完整gx/gw、参数与设置，经冻结db07ca78…保存；原initial只调用一次、返回对象同一，原异常照传，普通观察元数据错误不另造接受门，拥有者恢复不覆盖他人hook。实际compile/help各0；没有安装、捕获、core/field/J/BVP调用。当前28569冻结且未接入。本条是可接入准备，不是实际浮点规则或整场误差已支付。

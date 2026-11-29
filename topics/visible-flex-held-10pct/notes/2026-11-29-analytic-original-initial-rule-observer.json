@@ -1,0 +1,41 @@
+{
+  "kind": "prepared_optional_original_initial_return_Gauss12_metadata_observer",
+  "prepared_utc": "2026-11-29T00:24:48.106218+00:00",
+  "status": "source_prepared_compiled_and_help_returned_no_actual_core_capture",
+  "source": {
+    "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/observe_actual_core_rule_at_initial.py",
+    "sha256": "a6d53bb2230962708572e997ad7b6494c03bdb32968262dee07be886e691633e"
+  },
+  "note": {
+    "path": "topics/visible-flex-held-10pct/notes/2026-11-29-analytic-original-initial-rule-observer.md",
+    "sha256": "3e7c9e66ae5ba69c609a03857350d34247f455acbfa7dbb9c085c260cd5b01d0"
+  },
+  "dependencies": {
+    "original_initial_file_sha256": "eb70e36397ea47638e042e7f2ef465ccef30cd853342adf049c2e3718261ac70",
+    "actual_binary_gauss12_rule_sha256": "db07ca7878830cf2259dbf2859a3ea47b6808210f3dc4140f0b231d0f3df8287",
+    "actual_material_core_source_sha256": "1d655f2bdad53e1d320c1115a9873abe399a9b7ba930722c415d02dedb9b1f20",
+    "actual_original_support_source_sha256": "a529904e265ddc95635c6c6601ea173eb0e1383a75e458d3eaee024fe7078ead"
+  },
+  "API": "install_on_original_base(Base, fresh_scratch_rule_json, context_refs=immutable_actual_refs) -> (record, restore)",
+  "actual_preparation_checks": [
+    {
+      "command": "python -m py_compile topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/observe_actual_core_rule_at_initial.py",
+      "exit_code": 0,
+      "tool_chunk": "44827b"
+    },
+    {
+      "command": "python topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/observe_actual_core_rule_at_initial.py --help",
+      "exit_code": 0,
+      "tool_chunk": "948100"
+    }
+  ],
+  "actual_Base_installation": false,
+  "actual_core_rule_captured": false,
+  "core_factory_or_integral_evaluations": 0,
+  "additional_BVP_or_Jacobian": false,
+  "actual_binary_rule_certificate_computed": false,
+  "current_running_M40_entry_modified": false,
+  "original_solver_or_scientific_gate_changed": false,
+  "numerical_acceptance_inferred": false,
+  "receipt_scope": "prepared optional metadata only; actual lifecycle and physical rule still require a genuine future original initial return"
+}
