@@ -1,0 +1,127 @@
+name: Upload and independently reopen one entire original checkpoint ZIP on a hosted runner
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/visible-independent-whole-checkpoint-nested-upload-20261129.yml]
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+concurrency:
+  group: visible-independent-whole-checkpoint-nested-upload
+  cancel-in-progress: false
+jobs:
+  original:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r802_receive_completed_cartesian.py
+            /topics/visible-flex-new-mechanism/computations/r796-completed-Cartesian-provider-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/r760_completed_paid23_prefetch.py
+            /topics/visible-flex-new-mechanism/scripts/r796_fast_verified_reusable_cartesian_archive.py
+            /topics/visible-flex-new-mechanism/computations/r796-real-material-cache-provider-for-axial-annuli-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/visible_verified_read_only_paid_zip.py
+            /topics/visible-flex-new-mechanism/scripts/r827_prepare_immutable_cartesian_and_angular_donors.py
+            /topics/visible-flex-new-mechanism/scripts/visible_complete_ancestor_archive_file.py
+            /topics/visible-flex-new-mechanism/scripts/visible_independent_nested_checkpoint_capsule.py
+            /topics/visible-flex-new-mechanism/computations/r791-completed-meridian-provider-20261128.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install hosted kernel user-space mount runtime and verify literal sources
+        run: |
+          sha256sum --check --strict <<'PINS'
+          6fcf6c8f2a10c5e7eb9fa608e8ecb36352182b81be88dfdc903e2eeff2237f96  topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+          f30e44f1a9bc5917dfb0afd8f9549e4152bb77c80fb34f11215270d5bef947a9  topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+          3c83afa9798eb94f9b7ae40ca4ab1b73962f53b2845ee1a9793ee8dcb229d89a  topics/visible-flex-new-mechanism/scripts/r802_receive_completed_cartesian.py
+          c1292044648453588008ba2ad302dfc1af9aec8c3b2fe0efb3087baa8770a7fb  topics/visible-flex-new-mechanism/computations/r796-completed-Cartesian-provider-20261129.json
+          76d0f476c75480f24f55f858448416161150389cc5e6c881fa962764a804ef69  topics/visible-flex-new-mechanism/scripts/r760_completed_paid23_prefetch.py
+          28768bdfa553246a08d7b40f578cc2abf6ccaadf68bce7d484dc22b92d39817a  topics/visible-flex-new-mechanism/scripts/r796_fast_verified_reusable_cartesian_archive.py
+          9eb8322d2cbfc57c8dc6e452c8d82f71e0db67406cecc5c591d2ec0cc0f06a06  topics/visible-flex-new-mechanism/computations/r796-real-material-cache-provider-for-axial-annuli-20261129.json
+          b3939c610ea254fbc6a8b2f1b9a92eef800a2925211879b18cf6dea5fba4d655  topics/visible-flex-new-mechanism/scripts/visible_verified_read_only_paid_zip.py
+          1d2596e1e3d2eee594d0c5405a42127033f98feb11651cf75443bbd5e88e5ae5  topics/visible-flex-new-mechanism/scripts/r827_prepare_immutable_cartesian_and_angular_donors.py
+          690c05c2fa2e97303789d96f4fcaaf316723bb18e35f946f61d00f1a3b101470  topics/visible-flex-new-mechanism/scripts/visible_complete_ancestor_archive_file.py
+          32f39a7f38e105e984ce9a94ee9fe54e108451ed23999813a29b403431f37dbd  topics/visible-flex-new-mechanism/scripts/visible_independent_nested_checkpoint_capsule.py
+          623e4987d25cbb4f7a384b97001462963424ef50aafce1fc3a187b815f60c622  topics/visible-flex-new-mechanism/computations/r791-completed-meridian-provider-20261128.json
+          PINS
+          sudo -n apt-get update -qq
+          sudo -n apt-get install -y --no-install-recommends libfuse2t64 fuse3
+          python -m pip install --disable-pip-version-check --no-cache-dir fusepy==3.0.1
+          if [ ! -c /dev/fuse ]; then sudo -n modprobe fuse; fi
+          test -c /dev/fuse
+          test -r /dev/fuse
+          test -w /dev/fuse
+      - name: Prepare a genuine prior archive and a new administrative record
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          root="$RUNNER_TEMP/nested-receive"
+          mkdir -p "$root/bundle/current" "$root/report"
+          python - "$root/bundle" topics/visible-flex-new-mechanism/computations/r791-completed-meridian-provider-20261128.json <<'PY'
+          import hashlib,json,sys
+          from pathlib import Path
+          root=Path(sys.argv[1]);s=json.loads(Path(sys.argv[2]).read_bytes())
+          record=(json.dumps(dict(pilot=True,retained_source=s['artifact_id'],new_scientific_units=0),sort_keys=True)+'\n').encode()
+          (root/'current'/'terminal.json').write_bytes(record)
+          inherited={n:dict(bytes=s['native_bytes'][n],sha256=h) for n,h in s['native_member_sha256'].items() if n!='terminal.json'}
+          m=dict(ancestor_archive=dict(bytes=s['artifact_bytes'],sha256=s['artifact_sha256']),inherited_files=inherited,
+                 current_files={'terminal.json':dict(bytes=len(record),sha256=hashlib.sha256(record).hexdigest())})
+          (root/'checkpoint-map.json').write_text(json.dumps(m,sort_keys=True)+'\n')
+          PY
+          python -u topics/visible-flex-new-mechanism/scripts/visible_complete_ancestor_archive_file.py --source topics/visible-flex-new-mechanism/computations/r791-completed-meridian-provider-20261128.json --mount "$root/bundle/ancestor-source" --receipt "$root/report/stream.json" >"$root/report/server.log" 2>&1 &
+          pid=$!
+          echo "$pid" >"$root/server.pid"
+          for i in {1..90}; do if mountpoint -q "$root/bundle/ancestor-source"; then break; fi; kill -0 "$pid"; sleep 1; done
+          mountpoint -q "$root/bundle/ancestor-source"
+          test "$(stat -c '%s' "$root/bundle/ancestor-source/original-checkpoint.zip")" = 49175076
+      - name: Store the visible complete original as one official member with the new state
+        id: original
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: independent-original-checkpoint-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/nested-receive/bundle/
+          include-hidden-files: true
+          compression-level: 0
+          retention-days: 30
+          if-no-files-found: error
+      - name: Verify complete delivery from the mount and close the original transport
+        if: always()
+        run: |
+          set -euo pipefail
+          root="$RUNNER_TEMP/nested-receive"
+          if mountpoint -q "$root/bundle/ancestor-source"; then fusermount3 -u "$root/bundle/ancestor-source"; fi
+          for i in {1..30}; do if ! kill -0 "$(cat "$root/server.pid")" 2>/dev/null; then break; fi; if grep -q '"closed"' "$root/report/stream.json"; then break; fi; sleep 1; done
+          python - "$root/report/stream.json" <<'PY'
+          import json,sys
+          a=json.load(open(sys.argv[1]))
+          assert a['status']=='closed' and a['errors']==0 and a['original_whole']['bytes']==49175076
+          assert a['actual_range_union']==[[0,49175076]] and a['source']['artifact_sha256']==a['original_whole']['sha256']
+          PY
+      - name: Receive the official new archive and read its old and new logical paths
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_ID: ${{ steps.original.outputs.artifact-id }}
+          ARTIFACT_SHA: ${{ steps.original.outputs.artifact-digest }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/visible_independent_nested_checkpoint_capsule.py --fixture topics/visible-flex-new-mechanism/computations/r791-completed-meridian-provider-20261128.json --artifact "$ARTIFACT_ID" --sha "$ARTIFACT_SHA"
+          --out "$RUNNER_TEMP/nested-receive/report/whole-independent-reread.json"
+      - name: Preserve both physical transfer receipts
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: independent-original-capsule-receipts-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/nested-receive/report/
+          retention-days: 30
+          if-no-files-found: warn

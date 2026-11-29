@@ -309,3 +309,5 @@
 - [R888 — 偏心非半转对称真闭壳的全局厚度/握持/整像位移与完整真实帽面求解输入（同g待解）](results/R888-a-displaced-asymmetric-oval-cylinder-with-globally-thick-marked-caps.md)
 
 - [R881 — 同一R877材料的有限振幅周期中间曲面、原圈厚度否证与实际全角Cauchy输入（两侧闭壳接合未完）](results/R881-a-finite-amplitude-periodic-middle-surface-through-the-first-unit-speed-fold.md)
+
+- [R889：真实弧长保护的新径向材料避开实际四个两弧预算与 Enneper 小变差排除；完整空间求解待执行](results/R889-a-protected-radial-material-beyond-the-two-Enneper-curvature-exclusions.md)
