@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-[完整前态](open-archive-2026-11-29-before-moving-Fourier-rows.md)保原公式/source/pins/边界；[HANDOFF](HANDOFF.md)记同步。已登记项不重算。
+[完整前态](open-archive-2026-11-29-before-first-resonant-period.md)保原公式/source/pins/边界；[HANDOFF](HANDOFF.md)记同步。已登记项不重算。
 
 ## 原最低型：准确未付入口
 
@@ -58,10 +58,7 @@ R1399给d≤⌊(N+1)/3⌋及d≥1时3T≥2N−1；R1401更给floor((3d+1)²/4)�
 
 R1403全实际极型满足(ℓ+1)(2(q−ℓ)_++Σ(j_P−ℓ)_+)≤2(m−ℓ)，每个1≤ℓ≤m，q=1+3d、m=(p−1)/2；两标记越p清列和各大极Vandermonde支付，无近顶W非零假设。故floor((j_P+3)²/4)≤p+1及6(N−d−T)+2≤√(4p+5)−3，含d0。
 
-[R1410](results/R1410-original-genus-five-doubling-Cartier-rows-and-high-pole-chain.md)构造原属五[2]盖XW=−2c，实际π与K²d_u身份锁曲面Cartier负号，消去整个E₂第三类微分后保A/B两条完整原行。静态P(t)单极2p−1，(D+2h)/(D+h)在真q+2阶差给D^(h−2)(P+2^−q t^k)=C_*X^p，C_*=−2^(−q−2)δ^−2D^h(t^k)为单位。高块的D³单Jordan中ord P̄恰d+1，三个归一负槽ℓ0/1/2都准确；ℓ0(P)=0，原d≥2恰ℓ1(P)=ℓ2(P)=0。全部relative/F(-Q)/高负槽及系数公式在原文；共同零是否不可能仍待。
-
-[R1413](results/R1413-original-nonkernel-three-torsion-Fourier-rows-and-elliptic-traces.md)：全部六非核三挠r³=−4b的原移动行G(µ,r^p)=9^−m[X^(p−1)]((X−9µ)(X+3r)²−6r²(X+3r)+4b)^m；双Vélu、源/靶扭线及乘子1锁无隐藏标度，µ不施Frob。µ0读E₃:y²=z³−9z−9的SS；µr读j=−497664的SS及唯一双根。准确Q(4)=(-4b)^−k a_p(E₃)，ζ9实三根使p2/5mod9时迹奇且|a_p|<p，故第三臂unit、[3]塔(a,f)=(4,6)。P(4)的同源deRham读数是−2(-4b)^−3k b_p/(3a₀)，b_p未证unit。原Q(0)、Q′(0)共同零仍待，不能把固定第三臂值移作目标。
-
+R1410/1413的完整原式沿[完整前态](open-archive-2026-11-29-before-first-resonant-period.md)及原文：属五倍二盖锁Cartier负号，静态单极2p−1、原D³链和三归一负槽全部付，d≥2仍恰两实际槽共零；六非核三挠的整µ行/双Vélu/固定两j迹全付，Q(4)仅在p2/5mod9必unit、P(4)读数b_p未付unit，不能把第三臂移作Q(0)/Q′(0)。
 
 [R1419](results/R1419-original-moving-Fourier-contiguous-rows-and-third-ramified-arm.md)：原全µ双移行2gσAσ=E₀−(P/aσ^p)J₀，普通共同图µ=V_a/ψ−P；每臂异常图是原属二盖µ=(c/y)^p。真零度p²−2、两端各q、三二挠正支各p−1给完整有限交长p²−3p+1−2q。三行共零只在E_*超奇异的三个二挠负支，长2ord_wG(−a,w)，并不把其µ单根性当w单根。第三臂R度p−2、四个m分歧、µ₃商三临界值和原端点J₀单位均付；仍须d≤1，不能从交长/反向Cartier把低jet非同零读出。
 
@@ -147,6 +144,8 @@ R1316完整L_λ及唯一原CM点主部K_λ、c₁0、λ³单位三角基已付�
 
 
 [原Abel下一p层札记](notes/2026-11-29-original-Abel-next-p-upper-coefficients.md)：同一moving点深π^(3m)，模π^(a+e₀+1)的有限Picard log、全部p分母高尾和饱和对偶给真F(w) modp²次数≤m。高列[z_(q+h)/p]=3^(q+1)A₁²[z_h]/(4(3h+1))，q列由I/pI内L0消；完整一维角及V^p消槽给n+2…q全零。原几何μ3/六标记固定a，原u严格eigen迫v仅1mod3次，所以source已模p准确。临界n+1仍是二维Ω系数，1…n+1下一digits及真共同根商类未付；不以假提升或R/p代I/pI。
+
+[首共振周期札记](notes/2026-11-29-original-first-resonant-period-and-critical-high-pole.md)：原[t^(p+1)]T/A=A₁((Q−1)T)(1)，全局Wronskian首carry由同一对数边界锁−A₁²，外系数不多施Frob。有限PD/CM字符将其接回原target，e_(q−1)(DT)=−2A₁((Q−1)T)(1)。临界M_p两维的真实最高系数α=3mγ²A₁^−2((Q−1)T)(1)，两deck同b1定标；原Abel临界槽为λ₀^(−n−1)c^(p−3)(β/2−α)/(m+1)。第二β仍待，不能用超出原modp模型的UΨ输入normal或exactness将它置零。
 
 ## O5：原固定 Y 的有效断点
 

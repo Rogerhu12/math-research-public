@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞的完整反例族。**O0–O6仍OPEN，未达README标准；继续，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读；初始clone/pull及规程已读，不重做登记结论/窗口。
 
-**公开两README已读提交：85f02d8d1ffa4af47bd4fbdd8a5d2bebdbb2f83f**（2026-11-29 20:25:40 UTC；终端无环境，compare确认无变化）。最后成功真实pull是 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。18:31、19:30小时pull及18:39/18:53/19:09/19:46/20:11复试均无执行环境；API compare绝不记作pull。恢复先核本地再真实pull，每pull查两README差异、至少每小时。
+**公开两README已读提交：e1188bb9227049a699f3fdf8ac27ea9c0458df91**（2026-11-29 20:37:43 UTC；终端无环境，compare确认无变化）。最后成功真实pull是 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。18:31、19:30、20:28小时同步尝试及其间复试均无执行环境；API compare绝不记作pull。恢复先核本地再真实pull，每pull查两README差异、至少每小时。
 
 CLI目录serre-live-20261129d为depth1/partial、极小非cone检出。17时旧clone盘满后，仅自身干净clone在完整保存4a0补丁并核正文同remote后重建；17:30整课题对origin核同。17:42又断连，R1405本地publisher/receipt未知，随后API已发布；恢复先保全并核该副本，勿盲重跑。root独占main。终端可用必git；不可用依根规8只小文本API。非FF立即rebase/无force重推；API拒绝立即核新头接入。数学只公开Actions，本地/V8仅文本、git、metadata；新代理gpt-6.2-astra/ultra。
 
-H<10KB、open<30KB、每MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[完整H前态](handoff-archive-2026-11-29-before-moving-Fourier-rows.md)、[完整open前态](open-archive-2026-11-29-before-moving-Fourier-rows.md)沿链保原公式/source/run/hash与全部未付门；[open](open.md)/[索引](results.md)为入口。缩写不撤任何原条件。
+H<10KB、open<30KB、每MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[完整H前态](handoff-archive-2026-11-29-before-first-resonant-period.md)、[完整open前态](open-archive-2026-11-29-before-first-resonant-period.md)沿链保原公式/source/run/hash与全部未付门；[open](open.md)/[索引](results.md)为入口。缩写不撤任何原条件。
 
 ## O0：一般域及四固定序列
 
@@ -26,7 +26,7 @@ R1415同一ρ权15/14全尖q<1 jets由Serre对偶满射；Galois协变保原有�
 
 R1416同一邻项B_((p+1)/3)：真标记含trace0锁两个K定义CM点，全位整weight12 jets/RR给非标量质量O_d(p√logp)。c1原本原余质量≫p²保Frob±I、q1modp、splitH和全射线分裂，q≥dp²/4。R1417同一子集占≫p/logp个CM有理轨（每轨≤2(p+1)，每q两K位各半权）；无域次数损失的短全核已付。R1400另给≫p/√logp条Fermat线及q、log根基≫p√logp，未假两标签独立或反向界。
 
-R1418对四域全部原大素r,p且B_r=Z^p，取δ≡r(3)、ε=δζ₃、β=(r−ε)/√−3。x(βG)的非零三挠纤维给总质量(4N(r−ε)/3)ĥG+o(r²)，每q唯一K₀位半权；实际[r]G=εG迫q同时split K₀,K，j_r近j_A深D_q。weight12 CM jets取t=√p、r²≫p扣非标量o(r²)，无需c1或p惰K₀。O₀/(r−ε)=Z/N锁原阶n|N，全部n≤r^(2−η)质量o(r²)，故正质量同时标量及n>r^(2−η)。标量为αI、只环类全split，q≥dp²/4；非全射线且无反向界。
+R1418全部原大素r的非实CM邻元β=(r−δζ₃)/√−3：非零三挠纤维给≫r²质量，同q split K/K₀、原[r]G=δζ₃G；weight12 jets及唯一ann理想扣非标量和低阶，余标量且ord G>r^(2−η)。不需c1或p惰K₀，标量一般αI仅环类全split，q≥dp²/4。完整半权/坏位及一般指标下降沿前态/原文，无反向界。
 
 R1420同指标c1改取同一β=(p+ζ₃)/√−3的零纤维：O₀/β=Z/u、u=(p²−p+1)/3，理想Möbius给原始半权质量φ(u)ĥG+O(τ(u)polylogp)。原三标记在−ζQ_i的四个单位导数保真，扣不splitH/q≠1及非标量后仍≫p²/loglogp；真实ord G=u、π_M≡1(β)、π_A=±(1+pθ)。同一q的双范数和六单位强迫q≳p³，K与K₀两模射线同时分裂；原逐线界迫≫p/(√logp loglogp)条线/q，仍无相反质量界。
 
@@ -40,7 +40,7 @@ R1410属五倍二盖XW=−2c及实际π锁Cartier负号，E₂全部第三类car
 
 R1413六非核三挠的整µ行G(µ,r^p)=9^−m[X^(p−1)]Hµ^m锁全部帧，µ不Frob；µ0/µr分别读固定j6912/−497664的SS，后者唯一双根门。Q(4)=(-4b)^−k a_p(E₃)，ζ9二挠给p2/5mod9全unit及[3]塔(4,6)。P(4)=−2(-4b)^−3k b_p/(3a₀)，互补b_p未付unit；不代Q(0)/Q′(0)。
 
-R1419原移动核的两平移相邻行满足2gσAσ=E₀−(P/aσ^p)J₀，普通共同概形在μ=V_a/ψ−P。每臂真异常图是原属二盖μ=(c/y)^p，全部极/原三挠端点及二挠正支p−1消阶给交长p²−3p+1−2q，q=1+3d；三行共同点只可能是E_*超奇异时三个二挠负支，精确长度沿正文。第三臂R度p−2，在三二挠和∞皆分歧m，μ₃商Belyi及端点J₀单位已付；这些全图身份仍不排d≥2。
+R1419全µ双移行、原属二异常图/准确范数/反向Cartier及全部端点碰撞已付；单臂交长p²−3p+1−2q，三行共零仅可能E_*超奇异的三个二挠负支。第三臂R度p−2、四个m分歧及µ₃商Belyi/原端点单位全保。精确局部长沿全文，仍不排d≥2。
 
 R1421将同一Φ扩为全E[p−1]的真实theta等变：半点余类θ₀、精确X/Y、n阶DFT及Cartier反射锁Y=−X^(p)。偶基在Fp²，全部网格分母为unit，原1/4槽的两个有限和及e/K₄常数全付。二挠协变R1326已成，不重记；反线性移位仍不证明指定两槽非同零。
 
@@ -52,8 +52,10 @@ R1394/97原∞余行、KS/Bol/Igusa全部尺度保真；三阶必扭χ_p，S_Tβ
 
 [原下一p层札记](notes/2026-11-29-original-Abel-next-p-upper-coefficients.md)：同一moving Abel深π^(3m)，有限Picard log模π^(a+e₀+1)只需i≤m<p，所有含p分母高尾均更深；真正F(w)模p²次数≤m。原高列[z_(q+h)/p]=C_high[z_h]/(3h+1)，C_high=3^(q+1)A₁²/4，q列由原I/pI内L0消；同一完整一维角及V^p消槽给n+2…q全入p²I。真几何μ3固定j、a，原Reynolds u严格eigen，v仅1mod3次，故原source Dickson立方已模p准确。临界i=n+1的M_p二维Ω及1…n+1低digits仍待，不能把高部或source补强冒作Hensel障碍非零。
 
+[首共振周期札记](notes/2026-11-29-original-first-resonant-period-and-critical-high-pole.md)：同一global C/f₁与Cartier留数给[t^(p+1)]T/A=A₁((Q−1)T)(1)，T=A对数边界锁carryρ₁=−A₁²。有限PD长p−1及实际CM字符把它接回原target；e_(q−1)(DT)=−2A₁((Q−1)T)(1)。临界M_p两基ω₀/ω₁的原最高系数α=3mγ²A₁^−2((Q−1)T)(1)，两deck在指定b1支同尺度；临界Abel读β/2−α，第二β仍未付。整I/pI及低digits不撤。
+
 ## 其它分支与当前工作
 
 R1179–1332全mask/原Kummer/五域辛模2pg沿open；h3完整8788/16域run46212590954及[回执](notes/2026-11-29-original-class-three-trace-check.md)已付，h4仅(1012,43)不称存在。R1375全六点迹非挠；R1377有界关系下界不付所有系数。full47八CM和4513 whole盘已成，41/47窗不重跑。O5 R907 artifact404不能据摘要重造。O6仍需导子无关q<p²/4、εq−1且aq非零。K₂/K₈、3511/1093、p1019边界永久保留；有限域平方和不可作实正定。
 
-当前：R1419–1421已根核发布。O1续原全theta群的半点配对与两个实际槽，不把旧p+1谱重报。O2续固定2的Tate/Kummer及同一全局条件；普通Hilbert自动、HNP消障碍均不排点。global首共振Cartier札记待根核，临界二维Ω第二低pole与低digits仍待。主问题全部OPEN。
+当前：R1419–1421及首共振札记已根核发布。O1续原p分布的真实theta gauge、Ψ差张量及两槽；O2换非自动二次符号输入，三边恒负square/HNP消障碍不排点。global续临界第二低pole系数、实际CM尾0-cochain与低digits。主问题全部OPEN。

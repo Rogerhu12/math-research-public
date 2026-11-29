@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原首共振周期的Cartier有限行与临界最高极部（已证明身份；来源札记）**：[首共振札记](notes/2026-11-29-original-first-resonant-period-and-critical-high-pole.md)完整保留global Gauss carry，给[t^(p+1)]T/A=A₁((Q−1)T)(1)。有限PD与原CM字符支付target精度，原primitive把它读成e_(q−1)；在临界二维M_p中锁实际最高系数α=3mγ²A₁^−2((Q−1)T)(1)。另一低极系数β及真实Abel组合β/2−α仍未确定。
+
 - **原完整E[p−1]的theta等变、半点负相位与指定两槽（已证明）**：[R1421](results/R1421-original-full-prime-minus-one-theta-equivariance-and-fixed-half-point-phase.md)由同一刚化核在整个L((p−1)O)推精确平移与DFT；半点余类的实际Cartier反射锁Y=−X^(p)，偶基及系数在Fp²。所有原三挠网格分母为单位，原e/K₄准确由同一有限和的1/4阶导数读取；整体可逆性和反线性移位不替代两个指定读数的非同零。
 
 - **非实邻元零纤维的原始质量与同素数双CM射线（已证明）**：[R1420](results/R1420-original-complex-neighbour-primitive-mass-and-two-CM-rays.md)在同指标c1的β=(p+ζ₃)/√−3零纤维上作理想Möbius，得真实阶u=(p²−p+1)/3的质量≫p²/loglogp。原六根深度和CM jets共同扣余项，保q splitH/K₀、q1modp、Frob_A=±I且π_M≡1(β)。两CM范数在同一q上比较，固定六单位迫q≳p³；不同Fermat线及q数≫p/(√logp loglogp)。未获得相反质量界。
