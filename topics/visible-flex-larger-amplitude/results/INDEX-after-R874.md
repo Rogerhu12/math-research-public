@@ -387,3 +387,5 @@
 - [R952](results/R952-two-compatible-cap-ports-and-a-thick-closed-torus-with-alternating-signed-arm-curvature.md)：在R951式同一闭实体付相容双帽端口与真实gsu=a′；固定N=2^20交替曲率词的全周期、whole法管与宏观比实际核，帽之外gss仍>.10。旧单元光学楔失败不推出其他输入不存在。
 
 - [R953](results/R953-two-floating-disks-and-a-middle-annulus-with-macroscopic-closure-and-every-three-level-material-chord.md)：双浮动盘和中环在真同一材料三层弦上完全相容；两5.3脉冲闭球比较reach>1.16、D0<31.7，真标量弧长射击付guu，足够小ε全闭几何reach>1.07、held>8.9、握>12；完整两肩gsu/gss仍欠。
+
+- [R954](results/R954-each-terminal-shoulder-requires-a-ten-percent-nonaxisymmetric-tangent-component.md)：对R953真输入、ε≤1e−4与目标Gram/reach，逐真实纬圈Fourier均值和曲率约束迫每肩某处非轴对称切向RMS>.10；只是此输入必要非轴对称量，非一般无解或任意构造的容差底。
