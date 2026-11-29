@@ -39,7 +39,6 @@ R861固定首弧真实混合系数变号排精确同g、不排1e−6；实际Z=C
 <!--run78-prebent-radial-cap-boundary-->78 [实测](notes/run78-prebent-radial-cap-boundary-46216698593-1.json) 双README真pull b267851aeae3be1201b6e63872e4b03abdd562a8
 <!--run80-travelling-static-cell-->80 [实测](notes/run80-travelling-static-cell-46217382329-1.json) 双README真pull f247beca30e34059a6ee2b9918e23ef0f46e3222
 <!--run64-shared-rim-continuation-->64 [实测](notes/run64-shared-rim-continuation-46200361420-1.json) 双README真pull c83817de132b3cdafbe67ea880dc13892b65cd01
-<!--run68-joint-periodic-quarters-->68 [实测](notes/run68-joint-periodic-quarters-46203673392-1.json) 双README真pull 69c325fca1cb1c93b5cd82e62f80ad47d0f41d40
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull 918c2af215cbd6a228a1591e59ac4e8fbe670253
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull e6c98908fde22dde8c19d1dd9509e6e81037c7f9
 <!--run86-four-window-fixed-trace-->86 [实测](notes/run86-four-window-fixed-trace-46222586566-1.json) 双README真pull 298185a37a928312bd2ec754489250fd05aa421a
@@ -49,3 +48,4 @@ R861固定首弧真实混合系数变号排精确同g、不排1e−6；实际Z=C
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 428be6f46e25f2effaab6dfab3e73af239386370
 <!--run82-entire-periodic-temporal-lips-->82 [实测](notes/run82-entire-periodic-temporal-lips-46219235403-1.json) 双README真pull 643b2fec410d14b1c5907fceb5f0c9f6b7366d96
 <!--run81-compressing-caps-active-sectors-->81 [实测](notes/run81-compressing-caps-active-sectors-46219087531-1.json) 双README真pull 19aebbeb7f236eaf0e02a783716fc0e7efac2d73
+<!--run68-joint-periodic-quarters-->68 [实测](notes/run68-joint-periodic-quarters-46203673392-1.json) 双README真pull 2b5d7396a5eba357645c2873e800e9a1431422da
