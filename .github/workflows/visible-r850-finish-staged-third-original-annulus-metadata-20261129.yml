@@ -1,0 +1,56 @@
+name: Finish the complete R850 original fee ledger from its staged documents
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/visible-r850-finish-staged-third-original-annulus-metadata-20261129.yml]
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+concurrency:
+  group: r850-220-previously-staged-metadata-recovery
+  cancel-in-progress: false
+jobs:
+  receive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r850_finish_previously_staged_third_complete_annulus_metadata.py
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/scripts/r850_read_second_complete_native_archive_and_costs.py
+            /topics/visible-flex-new-mechanism/scripts/r850_read_third_complete_annulus_endpoint_and_costs.py
+            /topics/visible-flex-new-mechanism/computations/request-r850-complete-318-leaves-original-annulus-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r850-second-213-complete-native-material-checkpoint-20261129.json
+      - name: Check the actual original request and read all native checkpoint documents
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          sha256sum --check --strict <<'PINS'
+          7066b038374a67ab6a26b86bfa4d861939fdf981e7c12997d0fe163141d96b4f  topics/visible-flex-new-mechanism/scripts/r850_finish_previously_staged_third_complete_annulus_metadata.py
+          f30e44f1a9bc5917dfb0afd8f9549e4152bb77c80fb34f11215270d5bef947a9  topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+          6fcf6c8f2a10c5e7eb9fa608e8ecb36352182b81be88dfdc903e2eeff2237f96  topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+          87ddf5681af57875a05e10df006f0c1d5fbb10a40280d8d7a9b0029f0220b3a8  topics/visible-flex-new-mechanism/scripts/r850_read_second_complete_native_archive_and_costs.py
+          d3edbd8c4b15f6d9b82fb6a6cc256e97fac70625410a3cfb547ad6692f99278b  topics/visible-flex-new-mechanism/scripts/r850_read_third_complete_annulus_endpoint_and_costs.py
+          943f327f707d24d3964e92ede27a8bedd0d7b57313e36c10f5ffec07a70655c0  topics/visible-flex-new-mechanism/computations/request-r850-complete-318-leaves-original-annulus-20261129.json
+          093a6dfebaecabd7f6f3b4b447320b27c7f40bb3361e9983e87dbd9b3b89dc25  topics/visible-flex-new-mechanism/computations/r850-second-213-complete-native-material-checkpoint-20261129.json
+          PINS
+          python topics/visible-flex-new-mechanism/scripts/r850_finish_previously_staged_third_complete_annulus_metadata.py --out "$RUNNER_TEMP/r850-220-original"
+      - name: Save the whole directory, all native journals and the original printed endpoint identity
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: r850-220-recovered-third-complete-original-metadata-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/r850-220-original/
+          retention-days: 30
+          if-no-files-found: error

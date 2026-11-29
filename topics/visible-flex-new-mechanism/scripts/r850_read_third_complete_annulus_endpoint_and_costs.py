@@ -31,7 +31,7 @@ def previous(native, entries, documents, fixed):
     check(binding(raw) == fixed['metadata_member'], 'changed original received metadata')
     meta = json.loads(raw)
     check(meta['source'] == fixed['source'] and
-          meta['science_evaluations'] == meta['old_log_reads'] == 0,
+          meta['science_evaluations'] == meta['old_logs_read'] == 0,
           'changed original allocator or cost attribution')
     olddocs = meta['documents']
     for name, pin in olddocs.items():

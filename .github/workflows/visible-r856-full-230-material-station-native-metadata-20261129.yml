@@ -40,7 +40,7 @@ jobs:
           python-version: '3.12.14'
       - name: Verify the exact administrative sources and original 230 request
         run: |
-          echo 'bd917d1c1cee2d667d20060462320d4041eee921186864ce77d3659775cfe08d  topics/visible-flex-new-mechanism/scripts/r856_complete_natural_230_native_state.py' | sha256sum --check --strict
+          echo '5c28ac32c0a1f04d0daeac31b628d8fe653fc312b32e2bfd1d3c5749b39f91a9  topics/visible-flex-new-mechanism/scripts/r856_complete_natural_230_native_state.py' | sha256sum --check --strict
           echo 'a2babc04ce0c45b62e5e5c73de76665c202b013a2fe29a02619ab612fe24b0b3  topics/visible-flex-new-mechanism/computations/request-r856-original-225-material-station-recovery-20261129.json' | sha256sum --check --strict
           echo 'f30e44f1a9bc5917dfb0afd8f9549e4152bb77c80fb34f11215270d5bef947a9  topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py' | sha256sum --check --strict
           echo '6fcf6c8f2a10c5e7eb9fa608e8ecb36352182b81be88dfdc903e2eeff2237f96  topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py' | sha256sum --check --strict

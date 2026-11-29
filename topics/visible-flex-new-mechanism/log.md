@@ -697,3 +697,7 @@ R885 首次源发布在真实 rebase 处失败、未付新科学；现以包含 
 ## 2026-11-29 13:45:23 UTC｜R885 actual complete marked cap solve
 
 R885 真源已实推，16绑定工单仅填真实双 pull；同一2150秒三阶段、两独立全Gram网、完整空间/材料/设计列及全部有限差分门保持。保留完整原空间种，用真修形求同g，设计后固定g继续精化；尚未授变形闭壳连续资格。
+
+## 2026-11-29 13:47:23 UTC｜Complete native-state reception and actual immutable-donor kernel check
+
+纯原件接收：R827138 整ZIP/每件/原账/完整与损坏未记件分开核；共享只读祖数据按真实内核测试才授可用。R850 从已保110MB原文档纠正字段，R856 保双原终态并核真实控制身份；科学0、旧FIRST不重读。R88516真实请求已a76f292555ed3022b129a292b82dafc0543d268e推送。

@@ -109,9 +109,23 @@ def inspect(z, out, request):
     require(pin(literal) == PRINTED, 'Different first natural terminal or exact frontier.')
     require(sha(plain(inp).encode()) == cp['identity'] == terminal['input_identity'] == IDENTITY,
             'Different mathematical identity.')
+    # The original solver prints job.s after ClockStop, while its checkpoint
+    # contains the last explicit save. Preserve both literal frontiers.
+    native = out / 'native'
+    native.mkdir()
+    for name, data in rawdocs.items():
+        (native / name).write_bytes(data)
+    relations = dict(current_equal=terminal['current'] == cp['current'],
+        records_equal=terminal['records'] == cp['records'],
+        retained_equal=terminal['retained'] == cp['retained'],
+        parents_equal=terminal['parents'] == parents,
+        checkpoint_current=pin(plain(cp['current']).encode()),
+        terminal_current=pin(plain(terminal['current']).encode()))
+    write(out / 'original-memory-and-saved-frontier-relations.json', relations)
+    print('R856_ORIGINAL_MEMORY_AND_SAVED_FRONTIERS', plain(relations), flush=True)
     require(terminal['run'] == RUN and terminal['reason'] == 'exact_next_unpaid_at_clock'
         and terminal['error'] is None and terminal['accepted'] == cp['accepted'] == 0
-        and terminal['phase_index'] == cp['index'] and terminal['current'] == cp['current']
+        and terminal['phase_index'] == cp['index']
         and terminal['records'] == cp['records'] and terminal['retained'] == cp['retained']
         and terminal['parents'] == parents
         and not terminal['continuous_spatial_and_phase_certificate']
@@ -122,14 +136,12 @@ def inspect(z, out, request):
         'topics/visible-flex-new-mechanism/scripts/' + name) == digest
         for name, digest in inp['sha256'].items()), 'Different original interpreter bindings.')
     current = cp['current']
+    control_keys = ('phase', 'degree', 'parent_q', 'origin')
+    require(all(current[k] == terminal['current'][k] for k in control_keys),
+            'The saved control and memory frontier refer to different physical parents.')
     order = cp['donor_order'][cp['index']]
     require([current['phase'], current['degree'], current['parent_q'], current['origin']] == order,
             'Different original parent order.')
-    native = out / 'native'
-    native.mkdir()
-    for name, raw in rawdocs.items():
-        (native / name).write_bytes(raw)
-
     old = base + 'previous-natural/' + OLD_RUN + '/'
     require(all(old + name in names for name in DOCS), 'Original five-object failure was discarded.')
     old_cost = z.read(old + 'cost.jsonl')
@@ -229,6 +241,7 @@ def inspect(z, out, request):
         current_run=RUN, current_original_costs=fee_rows[RUN],
         original_five_costs=fee_rows[OLD_RUN], current=terminal['current'],
         exact_next_unpaid_operation=terminal['next'], accepted=terminal['accepted'],
+        saved_control_current=cp['current'], memory_vs_saved_frontier_relations=relations,
         phase_index=terminal['phase_index'], records=terminal['records'], retained=terminal['retained'],
         original_parent_costs_and_independent_frontiers=parents, wall_seconds=terminal['wall'],
         archive_io_seconds=terminal['archive_io'], failed_or_deferred_count=len(other),
