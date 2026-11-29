@@ -621,3 +621,5 @@
 - [R150-MGC2：随两真实metric参数的选定tail二阶可微](results/R150-nonlinear-selected-tail-second-derivative-with-moving-metric.md)：严格H8193内域C²到E469、B迹H472，完整mean与实际差商保留。
 
 - [R150-KNJ：实际ordinary Jacobian与更紧Hilbert源](results/R150-nonlinear-selected-small-ordinary-Jacobian.md)：canonical源到3938<2^-56932000，真实state Hessian项经低先验仍<2^-8755000。
+
+- [R150-MIXQ：完整mixed selected-tail forcing与真实B-height Hessian](results/R150-nonlinear-full-mixed-selected-forcing-and-B-height.md)：两metric/state/far全部项、ordinary mean三jet及L²×A0下D²w20<2^-8754000。

@@ -160,10 +160,12 @@ ASQ28：真实C⁻¹ZB与T_F⁻¹按原序，927自然列只在输出取权；�
 
 TCF46254962745/1只补原三段768缺格，三个job已进入科学。原6956/7724不能作全source；SC/CFC还需完整positive chain。原MSS两端1424流与485行保持成功锁；R150-MSS484证明其既定正权证书θ>18.4537，改连续signed能量/矩阵缺陷，不把旧未运行门改写为实际false或真实奇异。
 
-R150-FN/NRHF已付同选负Newtonbody<1.182196e−8、腰<4.171202e−8及两实际高右端.402/J接收；完整coupled高逆、独立root/positive/mean/ν/height和全signed Schur仍待。首46255208926/1完整1363B已保存且禁重跑。
+R150-FN/NRHF已付同选负Newtonbody<1.182196e−8、腰<4.171202e−8及两实际高右端.402/J接收；完整coupled高逆、独立root/positive/mean/ν/height和全signed Schur仍待。首46255208926/1完整1363B已在原日志核对whole SHA，成功计算禁重跑；按根15只保脚本/参数/run/SHA与证明，不在main存可再生输出。
 
 CHR/PH2/PH2W/MGC2/KNJ已付真实tail高Hilbert响应、两metric参数联立的严格H8193→E469 C²、far B迹H472、canonical Q到3938<2^-56932000与state Hessian项经低先验<2^-8755000。继续完整mixed/metric/fullmean二阶数值tame和core增广迭代，不开放粗值域、不假设rough onto。
 
 TRC/HFI新输入给旋转领圈、signed零/全period重建、最高复谐波第一积分；局部带和最高行例均非最终族。继续非零height mean/可变phase的两端闭合。全部量化几何与最后同metric冻结继续第1、7节原要求。
 
 R150-STATE：本次索引压缩只缩重复说明；完整原件在上方，不撤任一已成或未付义务。
+
+R150-MIXQ支付同tail完整mixed canonical C1794<2^-25532000，ordinary全mean三jet实际投影保；D²w20<2^-8754000、真B迹H23<2^-8754440（L²×A0）。独立外mean/span/物理腰/world、same-state core迹与整体增广迭代仍待，不能把ordinary holonomy mean当所有mean。

@@ -149,3 +149,7 @@ actual selected/comparison上的canonical source与Hilbert响应收紧，state�
 2026-11-29 11:14:18 UTC — Astra-exact-e6d12941-20261129 — R150-STATE
 前十条结果时完整H/open与whole SHA保存；压缩活动重复说明，第1–8节未动，所有scope/false/unknown继续。
 私库根已核445acb359cd9588759c6d674d63613b3a1347164无差异，QUEUE仍本会话；公开每次发布核根/topic无差异。
+
+2026-11-29 11:17:15 UTC — Astra-exact-e6d12941-20261129 — R150-MIXQ
+完整两metric/far/state混合源与ordinary holonomy mean已付，实际D²w20及B迹H23有明确极小界；外mean/span/world/core继续。
+按根15移除1363B可再生CI输出文件，保完整原run/whole SHA/参数/脚本和证明；历史实际记录不改。
