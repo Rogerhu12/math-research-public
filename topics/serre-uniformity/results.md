@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1336（已证明）**：[R1336](results/R1336-original-marked-level-six-and-prime-index-perfect-power-equivalence.md)：四个固定整EDS的裸B_r=Z^p>1（r,p大素数）反造同一非CM F_r[6]辛同A_d[6]及F_r[p]≅A_d[p]，故大分裂素指数全排。真X_A(6)至M_d为12同源平移，核C₃×V₄指数6，P₀+6M_d(Q)全可lift；所有坏位及p处有限平坦逐一付，固定水平d²的非有理形式用有限迹范数排、有理类全表只余参考CM。最大素因子下降也覆盖任意指标，ERS固定指数有限性给该四个已标记真立方原分支有界p iff四EDS全部非平凡完幂有限。惰性大指数仍开；范围不扩到变化k/[c]。
+
 - **R1335（已证明）**：[R1335](results/R1335-original-four-Mordell-rank-one-and-prime-index-perfect-power-descent.md)：四个M_d:y²=x³+27d³自含二下降给秩1、挠C₂；实际δ=[3d]锁整自由生成元G_d，原P=nG_d、(n,6)=1。三次类[y+3d√3d]若平凡即使原二挠可约，故排3|n；p处及二处真好超奇已核，B_n=Z^p且支集恰原j分母。最大素因子r→∞，B_r=Z_r^p>1，任q|B_r有q≥2p−1、q>r、2r|#M_d(Fq)，形式群单位乘法逐赋值保持完幂；r≫√(p logp)。整起点的一般完幂有限性仍未付。
 
 - **R1334（已证明）**：[R1334](results/R1334-original-Cauchy-pencils-and-unique-Fourier-norm.md)：原Q(x)=K det(B−xA)，A=C01 C11⁻¹C10、B=C02 C22⁻¹C20，K为完整非零尺度；e=−2vKdetB。若e0，kerB恰一维，由f=Π_I0(X−i)/Π_I2(X+j)的残数ξ及C20u=C22ξ唯一规范；K₄=−96v²K(detH)²uᵀAu/(δ²detC22)。两组Cauchy逐元、平方节点F0F1F2=Y^m−1及g=Q2/P0·Σωj/(X−j)均精确付真实输入。唯一待证是这个指定uᵀAu非零，有限域无正定性。

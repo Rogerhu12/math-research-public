@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-four-Mordell-prime-index.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-marked-six-perfect-power-equivalence.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -22,7 +22,7 @@ R1320/21实际三商K₃=Q√[−3(t²+12t+144)]给K₃≠K时D≥p²/512，重�
 
 [R1324](results/R1324-original-integral-cube-nonsplit-five-and-Fibonacci.md)：X_ns⁺(5)非零整立方j仅六CM，故原实际模5满且与整p塔不交；非整且不满5给5A⁶−Y²=4C^(3p)、den(j)=|C|^(15p)。固定重合三商覆盖大p满5/7、全部立方j大p满11，六点及全常数沿原文/前态。
 
-[R1325](results/R1325-original-virtual-Artin-witness-and-superquadratic-discriminant.md)：全Euler比较/正常域残数/PY+MV给p1mod3异域D≫p^(12/5+η)；全p真p²≪D^(5/6−2δ+ε)U^(1−4δ+ε)，kQ有U≫p^(6−ε)、U1排空。纠缠整j满4且p1mod3或U1给D≫p^(2−ε)。完整2/3/实镜像及有理立方kQ/i排除沿文，变化D/U仍开。
+R1325全Euler/正常域残数/PY+MV给全p带U权下界，p1mod3异域D≫p^(12/5+η)、纠缠整j指定满4支D≫p^(2−ε)、kQ迫U≫p^(6−ε)。全式和2/3/实镜像/U1范围沿原文及前态，变化D/U无上界。
 
 [R1328](results/R1328-original-Gaussian-two-division-cubic-and-all-phase-five-exclusion.md)：k=i的U1实际9导子三商由q5及奇Hasse迹全μ12排空；一般p≤16q、固定支集有界、U≫p^(1+η_G)，固定残数/MV及全部局部证明沿文/前态。
 
@@ -35,6 +35,8 @@ R1331固定k/[c]的大p仅余真立方及k=K负19/43/67/163，同一二次扭F[6
 R1332只固定K=i允许k变化，U1全p排ν⁴三差并给四次扭同模p；固定支集大p迫U1。U1或p7mod12时H/k导子|2，真三轮换同g奇偶迹给p≤4√q，τ导子≤4D及PY/MV给D≫p^(4+η)。五处全相位、p47/e4及原坏位同扩域条件沿原文/前态；无D上界。
 
 [R1335](results/R1335-original-four-Mordell-rank-one-and-prime-index-perfect-power-descent.md)：四个M_d:y²=x³+27d³自含二下降给秩1、挠C₂；实际δ=[3d]锁整自由生成元G_d，原P=nG_d、(n,6)=1。三次类[y+3d√3d]若平凡即使原二挠可约，故排3|n；p处及二处真好超奇已核，B_n=Z^p且支集恰原j分母。最大素因子r→∞，B_r=Z_r^p>1，任q|B_r有q≥2p−1、q>r、2r|#M_d(Fq)，形式群单位乘法逐赋值保持完幂；r≫√(p logp)。整起点的一般完幂有限性仍未付。
+
+[R1336](results/R1336-original-marked-level-six-and-prime-index-perfect-power-equivalence.md)：四个固定整EDS的裸B_r=Z^p>1（r,p大素数）反造同一非CM F_r[6]辛同A_d[6]及F_r[p]≅A_d[p]，故大分裂素指数全排。真X_A(6)至M_d为12同源平移，核C₃×V₄指数6，P₀+6M_d(Q)全可lift；所有坏位及p处有限平坦逐一付，固定水平d²的非有理形式用有限迹范数排、有理类全表只余参考CM。最大素因子下降也覆盖任意指标，ERS固定指数有限性给该四个已标记真立方原分支有界p iff四EDS全部非平凡完幂有限。惰性大指数仍开；范围不扩到变化k/[c]。
 
 ## O1：原两jet及真实p进位
 
@@ -60,7 +62,7 @@ R1301/03的原Dixon整谱、中央共振、三次靶/常Wronskian及Padé双Hank
 
 [R1323](results/R1323-original-bivariate-Fourier-equation-and-terminated-Sturm-polynomial.md)：同一G的闭三阶方程、T/E终止行、反序d_i及完整Sturm与ψd_m−2vd_(m−1)=L_mψ^p均沿文；两原jet正是d_m的ψ/ψ⁴，不在截断环除ψ。
 
-[R1326](results/R1326-original-two-torsion-Fourier-covariance-and-fourth-Green-integral.md)：原三二挠全空间协变给G(a,w)=−(3a²)^m(w−a^p)^m及μ³+v²|(t₄−81vE)。终止Sturm四端完整Dirichlet值固定原相位；Green保z^p首项，e0时K₄精准等于H₁²+5v²z²H₂²−4z(1+v²z³)(H₂′)²的指定有限积分。分部界与尺度全付，积分非零仍开。
+R1326原三二挠协变及终止Sturm四端值已付；K₄为保z^p首项的指定第四Green积分。全源、相位、尺度与积分式沿原文/前态，积分非零仍待。
 
 [R1330](results/R1330-original-Fourier-complete-branch-scheme-and-Pade-gcd.md)：完整临界理想(G,G_μ)=(μ−w^p,B)，B=G(w^p,w)/h^m、deg2m(m−1)、discG=cB；二挠Deuring行/自由模同长给scheme等号。原gcd(P,Q)=x^d，R1284 c=d；B在0阶1+3d，d≤1仍待，纤维唯一双根不代判别除子单根。
 
@@ -76,7 +78,7 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7和bad Bp−7/good Bp−5时Hankel det−T
 
 [R1154](results/R1154-original-Gaussian-first-profile-and-joint-finite-Gauss-moments.md)/[R1161](results/R1161-original-Gaussian-all-row-Bol-Legendre-transport.md)：原Qν/carry/3Bp−3/8、全good同权Bol/Cartier/有限log与实际差Res_G r_s dlog(Y_c/Y_c′)已付；保其它SS/Y根trace、低偶余核及真实尺度。p1019仅否无条件旁零，不扩扫；∞已排，Hecke不自动保Gaussian余核，跨盘unit不代盘内注入。
 
-R1228/31/35的完整Fay高边界、实际gauge整化与carry沿[逐字前态](open-archive-2026-11-29-before-four-Mordell-prime-index.md)。先减ℓ=Δη^(p+1)/(p+1)!才整，Bhat保principal、全部低卷积及高极mixed binom(2p+1,p)；G_(2p−2)=−a/(3β²)。S_reg=I−4Bhat+4(η^(p+1)−η′^(p+1))的末项为p乘真极，不赋I/S_reg/Blo/Bhat为零。实际Bhat=b(Z)−b(Z′)，b′=Z^mL(1/Z)/24、b₀0、deg m及S_reg−I=4Δ(Z^(m+1)−b(Z))已付；Z,Z′∈Fp不预设互负，范数非零不代整个表达式。
+R1228/31/35的完整Fay高边界、实际gauge整化与carry沿[逐字前态](open-archive-2026-11-29-before-marked-six-perfect-power-equivalence.md)。先减ℓ=Δη^(p+1)/(p+1)!才整，Bhat保principal、全部低卷积及高极mixed binom(2p+1,p)；G_(2p−2)=−a/(3β²)。S_reg=I−4Bhat+4(η^(p+1)−η′^(p+1))的末项为p乘真极，不赋I/S_reg/Blo/Bhat为零。实际Bhat=b(Z)−b(Z′)，b′=Z^mL(1/Z)/24、b₀0、deg m及S_reg−I=4Δ(Z^(m+1)−b(Z))已付；Z,Z′∈Fp不预设互负，范数非零不代整个表达式。
 
 R1237/39原Teich径向平均隔离I、r±1保平方；gauge保权二w(T+U)。四axis全核κ_p=(37−28(2/p))/4单位，d_m=Δ(L_m−2wF_(m−1))/κ_p是原principal差的严格低层二次读取。双向Lamé相邻矩阵det=(s(s−1))²+4在p3mod4单位，中央d_m=−4λ_(m+1)/5与完整t_s递推保所有低forcing；4t_mλ_(m+1)/5+Σ_3^m v_jλ_j=G_(p−3)(Z−Z′)/2非对角unit。全mask仍为同一Bernoulli-prefix加principal末项的低半和条件；真实端非零尚未同全部观测矛盾，恢复不代排除，低偶例外不删。
 
@@ -166,7 +168,7 @@ R1253–66原规范Jcan/SS主部、有限Beta、长除端差、实际KS/full-six
 
 [R1307](results/R1307-original-unit-Hecke-Cartier-system-and-period-ideal-rows.md)：原a₁=ε∞[B^n]P锁规范U,V满足DU=JV、DV=tJU−A、topV=1；J仅反演deg<degA，保非零/非约化Hecke块。全部残行恰ε∞⁻¹∂^h(ηDV−ξDU)(1)∈I/pI；最后行非包含仍待，不能以零谱链或删A替换。
 
-[R1316](results/R1316-original-Mobius-period-global-principal-parts-and-Cartier-adjoint.md)：完整L_λ=[t^(m+1)](1−λt)^mT/A的原短jet给K_λ=Σ_(j2..n+2)c_j/(b−1)^j，c₁精确零；H̃=−z²K/(3κ_E)唯一仅原CM点有极，H̃ω=Kdb/3为exact，λ³系数为全部主部的单位三角基。同一Q的完整伴随L_λ(QT)=Res₁ r^(4n+2)K_λ(b^p)T/A³db，保SS Frobenius、external λ及全部极界。Γ/active/原I/pI末行非包含仍待。
+R1316完整L_λ及唯一原CM点主部K_λ、c₁0、λ³单位三角基已付；H̃ω=Kdb/3 exact，原Q伴随保全部SS Frobenius/external λ和极界。全式沿原文/前态，Γ/active/原I/pI末行仍待。
 
 ## O5：原固定 Y 的有效断点
 

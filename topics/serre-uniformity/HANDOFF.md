@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：dc26417001975b8c212129b0a266b5646e8207d3**（2026-11-29T07:27:19Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：0c1de18d9349141876fbfe6045eeb364a3a22cc3**（2026-11-29T07:33:54Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 CLI06:16Z恢复、06:56:45Z真实pull；06:58Z短暂中断后恢复，旧备用索引清理及sparse-index已解除满盘，恢复真实pull。03:51Z中断/04:45:20Z逾期与当时Actions回执沿归档保留。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-four-Mordell-prime-index.md)、[最新open前态](open-archive-2026-11-29-before-four-Mordell-prime-index.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-marked-six-perfect-power-equivalence.md)、[最新open前态](open-archive-2026-11-29-before-marked-six-perfect-power-equivalence.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -38,6 +38,8 @@ R1332只固定K=i允许k变化，U1全p排ν⁴三差并给四次扭同模p；�
 
 [R1335](results/R1335-original-four-Mordell-rank-one-and-prime-index-perfect-power-descent.md)：四个M_d:y²=x³+27d³自含二下降给秩1、挠C₂；实际δ=[3d]锁整自由生成元G_d，原P=nG_d、(n,6)=1。三次类[y+3d√3d]若平凡即使原二挠可约，故排3|n；p处及二处真好超奇已核，B_n=Z^p且支集恰原j分母。最大素因子r→∞，B_r=Z_r^p>1，任q|B_r有q≥2p−1、q>r、2r|#M_d(Fq)，形式群单位乘法逐赋值保持完幂；r≫√(p logp)。整起点的一般完幂有限性仍未付。
 
+[R1336](results/R1336-original-marked-level-six-and-prime-index-perfect-power-equivalence.md)：四个固定整EDS的裸B_r=Z^p>1（r,p大素数）反造同一非CM F_r[6]辛同A_d[6]及F_r[p]≅A_d[p]，故大分裂素指数全排。真X_A(6)至M_d为12同源平移，核C₃×V₄指数6，P₀+6M_d(Q)全可lift；所有坏位及p处有限平坦逐一付，固定水平d²的非有理形式用有限迹范数排、有理类全表只余参考CM。最大素因子下降也覆盖任意指标，ERS固定指数有限性给该四个已标记真立方原分支有界p iff四EDS全部非平凡完幂有限。惰性大指数仍开；范围不扩到变化k/[c]。
+
 ## O1：原两jet及真实p进位
 
 原双零、全carry/Padé、Dixon整谱、相邻字符及WZ已付边界沿open/归档，不重跑。
@@ -46,7 +48,7 @@ R1305/08/09/13/15/19原全阶d、两Pfaffian/Padé、三次同源及六Cartier�
 
 R1322/23同一移动分支、完整第四行及终止Sturm全式沿open/原文；反序d_i的ψ/ψ⁴是原两jet，截断环不得除ψ。e0较低源单位仍不代K₄。
 
-[R1326](results/R1326-original-two-torsion-Fourier-covariance-and-fourth-Green-integral.md)：原三二挠全空间协变给G(a,w)=−(3a²)^m(w−a^p)^m及μ³+v²|(t₄−81vE)。终止Sturm四端完整Dirichlet值固定原相位；Green保z^p首项，e0时K₄精准等于H₁²+5v²z²H₂²−4z(1+v²z³)(H₂′)²的指定有限积分。分部界与尺度全付，积分非零仍开。
+R1326原三二挠协变及终止Sturm四端值已付；K₄为保z^p首项的指定第四Green积分。全源、相位、尺度与积分式沿原文/前态，积分非零仍待。
 
 R1330原完整临界理想(G,G_μ)=(μ−w^p,B)、discG=cB及gcd(P,Q)=x^d已付；原点B阶1+3d仍待≤4。三二挠与全部scheme尺度沿open/原文。
 
@@ -54,7 +56,7 @@ R1333原二阶Sturm、反向C[(μ−w^p)/(hG²)dμ]=(μ′−w)dμ′/h、三极
 
 [R1334](results/R1334-original-Cauchy-pencils-and-unique-Fourier-norm.md)：原Q(x)=K det(B−xA)，A=C01 C11⁻¹C10、B=C02 C22⁻¹C20，K为完整非零尺度；e=−2vKdetB。若e0，kerB恰一维，由f=Π_I0(X−i)/Π_I2(X+j)的残数ξ及C20u=C22ξ唯一规范；K₄=−96v²K(detH)²uᵀAu/(δ²detC22)。两组Cauchy逐元、平方节点F0F1F2=Y^m−1及g=Q2/P0·Σωj/(X−j)均精确付真实输入。唯一待证是这个指定uᵀAu非零，有限域无正定性。
 
-当前：O1/global并攻原Cauchy小铅笔ker B上的uᵀAu；O2继续四个整EDS的惰性素指数及真模6p反向构造。O4的Γ/Jacobi与Z₀完整主部checkpoint保留，原I/pI末行尚未付。
+当前：O1/global并攻原Cauchy小铅笔ker B上的uᵀAu；O2继续四个整EDS惰性素指数；真模6p反向构造已付。O4的Γ/Jacobi与Z₀完整主部checkpoint保留，原I/pI末行尚未付。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 
@@ -82,7 +84,7 @@ R1257/68原A≅Λ*≅Λ、v=xe+qye、R=Aeven/Ann q、I=(xbar,y)，Hom(Msat/M,F/W
 
 [R1307](results/R1307-original-unit-Hecke-Cartier-system-and-period-ideal-rows.md)：原a₁=ε∞[B^n]P锁规范U,V满足DU=JV、DV=tJU−A、topV=1；J仅反演deg<degA，保非零/非约化Hecke块。全部残行恰ε∞⁻¹∂^h(ηDV−ξDU)(1)∈I/pI；最后行非包含仍待，不能以零谱链或删A替换。
 
-[R1316](results/R1316-original-Mobius-period-global-principal-parts-and-Cartier-adjoint.md)：完整L_λ=[t^(m+1)](1−λt)^mT/A的原短jet给K_λ=Σ_(j2..n+2)c_j/(b−1)^j，c₁精确零；H̃=−z²K/(3κ_E)唯一仅原CM点有极，H̃ω=Kdb/3为exact，λ³系数为全部主部的单位三角基。同一Q的完整伴随L_λ(QT)=Res₁ r^(4n+2)K_λ(b^p)T/A³db，保SS Frobenius、external λ及全部极界。Γ/active/原I/pI末行非包含仍待。
+R1316完整L_λ及唯一原CM点主部K_λ、c₁0、λ³单位三角基已付；H̃ω=Kdb/3 exact，原Q伴随保全部SS Frobenius/external λ和极界。全式沿原文/前态，Γ/active/原I/pI末行仍待。
 
 ## O3/O5/O6及永久边界
 
