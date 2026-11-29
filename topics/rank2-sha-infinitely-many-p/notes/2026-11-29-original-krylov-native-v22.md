@@ -1,6 +1,6 @@
 # 原完整Krylov边界 v22：精确原域多项式内核
 
-**状态：源与参数已实现，尚未运行新的公开软件检查，更未得到生产PASS。主目标未完成。** v21真实终态已回读；v22不删任何原数学返回条件。
+**状态：新的公开软件检查已真实PASS并经根完整回读；原生产尚未PASS，主目标未完成。** v21真实终态已回读；v22不删任何原数学返回条件。
 
 ## v21的实际终态
 
@@ -46,3 +46,22 @@ W未换成pivot约化余式。FLINT执行完整多项式乘法，nmod_poly_shift
 12:47:34—12:47:43 UTC逐14个非归档owned仓库核in_progress/queued/waiting/pending/requested并读全部16个实际job，均无分页遗漏/错误，未完成共16，本次加一为17≤20。12:48:39前读自10:50起103个run的两页，无native v22已有run；旧断连会话17934没有可用终态，不据此重复一个已知作业。新提交只请求一次软件检查；尚未把触发请求当作运行或PASS。完成后以实际run/job/同源完整返回为准。
 
 本次API读公开 2587359c8f5b95c17baec27ae440b51ef8b61324、私库 370eb16304ca887636949ca696883e3a0d1077dc，四README同blob、QUEUE保持；实际pull仍为公开10:50:32/私库10:49:59，恢复后立即执行两库pull及README差异核验。
+
+## 2026-11-29 12:55:05 UTC — 新公开软件真实PASS及根完整回读
+
+source 86535e20039ca1e87086c926286cc2adbd9b7a47，run [46264245823](https://github.com/Rogerhu12/math-research-public/actions/runs/46264245823)，job 141350525537；12:49:53进入容器，12:50:16全部返回，六步终态均success。根取得完整解码日志（UTF-8含初始BOM），对五对唯一RESULT/SHA分别重算，并恢复完整attached stream及checker原字节，均与host见证一致。三实际常数域的直接检查与同一次旧完整图检查均返回，真实native计数覆盖两种原常数域。4CPU/16GB、network none、源码只读、无凭据、退出0均为实际合同记录。没有执行原rank306生产，不能把软件PASS当作原厚几何结论。
+
+| 对象 | bytes | SHA-256 |
+|---|---:|---|
+| 完整job日志 | 56182 | ddc306da5dcd469f19383a93d8558b8fe5f2eaf206671841bd50a213ec5337f7 |
+| 新fixture | 3723 | 458afe187f2ecf9d822a0bd801f7c1b0a099ab42cb16cfac4ec6d2ddde9b1f7a |
+| PUBLIC | 10725 | ff9990de74379c967eb2640e11614f204097a217811be17bec936c6e9d47c711 |
+| HOST | 820 | 2821892060acd5bcb7cd54309606a8be0c33cadae63e7d5b331a80a4d8ad7c1c |
+| CONTRACT | 6476 | 7b45297de3fa52c5e7a123612f47f34878460b6dab99eb738336568d5b09c963 |
+| runtime | 508 | b8fe46a2c1f4cd885f7a20952f8dcb0921ce66cd0b2bee4f567bb9f2c41b1926 |
+| 完整attached stream | 24920 | d23e2d950990f3281c879fd29dd1c3370faadfa27a59ccfb443f0276885490df |
+| 完整checker stdout | 6915 | d51fa0cccfb3e64ce59d1013c381fb1ce1bcb6790e19408116f08aa8dea9c215 |
+
+同一次保留的旧boundary fixture SHA 9878dc12bb6bbcb35c95ed069dcb252f4b687346be900a39e1cc7b4940c3da27，完整旧graph SHA 951d375e5bcc8d9ab5566ae834e4fe084c7869aba01a579b5cf11e3d111b22ea。48源清单仍为 f709a798f1acfe1bee79bbb7631fa6502b6be2d7f500f628f653c2dff8dfcdf6；本次实际workflow（已加窄push触发）SHA 7f39eb9a5eefd77161c63d52d196b49f8e0709d57f6427cb90b4e2f3791c308e，launcher仍 d6d9eb583408c39aab92ff9d7cef5a95950b874b927292ffbb6c3ca715cedcad。仅这些源、参数、实际run和哈希入库，日志/矩阵不入库。
+
+实际pull仍因执行器不可用停在公开10:50:32/私库10:49:59；本次API新父 ec5a9c4b640cc135627df7ae8e726a73cdc873e6，四README同blob、QUEUE保持。下一项是同一原生产的源码重建与有真实软件见证的部署，所有原门完整保留。
