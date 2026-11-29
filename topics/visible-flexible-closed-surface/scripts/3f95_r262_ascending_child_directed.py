@@ -304,10 +304,10 @@ def go(o):
             gr=relative(j,tar);m=G.raw_measure(j,8.69)
             if (correlated and gr>=effective and m["raw_K_Sylvester_min"]>0 and
                     l*L>=Q(".0002") and (1-l-h)*L>=Q(".0002")):
-                t=l+h/2
+                tm=l+h/2
                 pnt=physical(evaluate_control(c,Q(1,2)),evaluate_control(sp,Q(1,2)),right,centers,
-                             df,phase,nu,t,Q(0),True)
-                gt=base.metric_boxes(base.physical(ref,right,t,Q(0)),refs,t,Q(0))
+                             df,phase,nu,tm,Q(0),True)
+                gt=base.metric_boxes(base.physical(ref,right,tm,Q(0)),refs,tm,Q(0))
                 bound=correlated.centered(kernel,j,pnt,old,gt,tar,base.box(h*L/2)[1],du)
                 usage["evaluations"]+=1;usage["improved"]+=int(bound<gr)
                 usage["saved"]+=int(bound<effective);gr=min(gr,bound)
