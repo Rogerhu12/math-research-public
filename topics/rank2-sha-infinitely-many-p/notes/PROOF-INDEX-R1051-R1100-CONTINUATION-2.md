@@ -380,3 +380,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1083：四次quarter真平均的全部有限局部因子已证明**：保Γav物理范数8/3、α2=2、β2为1和1/2，α389=1/390、两β389=390/389及q处两个toric，完整比为4·389²/390³·((q+1)/q)²；未推全局点标度或导数本原。 [完整证明](../results/R1083-quartic-quarter-translation-and-all-finite-local-factors.md)。
+
+
+**R1083：固定good CM背景的全深度本位消失已证明**：B=y²=x³−x的原LLZ双腿norm为pr11*+q^−1prqq*；vertical只在无挠几何H¹除m，四真Frobenius组合D/m整，完整old P1/Pi=0；horizontal有限域杯零。全H¹(L,T)本位0，不杀原全局类。 [完整证明](../results/R1083-fixed-good-cm-full-depth-own-prime-zero.md)。
