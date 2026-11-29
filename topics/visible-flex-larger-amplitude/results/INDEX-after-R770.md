@@ -338,3 +338,7 @@
 ## R829：两负帽完整肩与真实二维全径向贯通
 
 [完整14258B证明](R829-uniform-spatial-opening-through-both-entire-negative-cap-shoulders.md)以紧支且零质量腰钟保两真rigid开collar、finite曲率余量，完整内肩作为一个严格双曲角向Cauchy问题；有限传播/唯一性在两头开放重合，再真Gauss–Weingarten接完整中央宽/全部负lip/同一负帽竖片。两原g、全原相位有统一正角宽，强C²依赖和该片所有自配对.1821切球成立。角宽未数值量化，完整圆周/正帽/其他图配对仍欠；73现有source与任务不更换。
+
+## Run76：完整等温逆度量、全模双窗与真实三族整壳
+
+[完整任务](../notes/2026-11-29-run76-full-conformal-inverse-metric-and-real-shells.md)与27608B/dd522交付表保15完整科学输入；一次选择一个径向g并冻结，真实耦合IVP/隐式标量与全部系数导数、两ray实际世界角/位置、完整Gauss及物理Gram同求。三族原18stage、每族固定场三级求值/69相7网全保，连续证按实际世界系数/knots/最细角及真实帽support绑定。run及结果在实际返回前未知。
