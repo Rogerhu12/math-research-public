@@ -18,8 +18,8 @@
 - 私库14:53:10 UTC，main 8a2cd9b843682a141ea566dbbeda788acdd5193b。
 四README依次blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；实际diff空，QUEUE保持。
 
-14:57执行器再次失联，18:55:09实际探测仍“No usable execution environment”。每小时实际pull当前因服务不可用未完成。根README8备用API仅保小文本；**API读取从未计作pull**。恢复后先检查残留，实际两库pull并只读四README差异，勿重放已API发布的旧本地任务。
-2026-11-29 18:59:54 UTC备用通道读公开 0a352e3ae388126ebd20e80e95863661bd1c3d7e、私库 343f007e4ebbeb0bfb4864067fd0688fd0afaa17；四README同blob，QUEUE保持。
+14:57执行器再次失联，19:03:25实际探测仍“No usable execution environment”。每小时实际pull当前因服务不可用未完成。根README8备用API仅保小文本；**API读取从未计作pull**。恢复后先检查残留，实际两库pull并只读四README差异，勿重放已API发布的旧本地任务。
+2026-11-29 19:12:41 UTC备用通道读公开 a1d4774d55115f774b354c89358fbfe77555ab55、私库 cd3d9a36a7daf1535c3a549c98edbfd18910c30f；四README同blob，QUEUE保持。
 14:42短暂恢复时重建blob:none/稀疏/256历史；持久盘满，活动worktree/gitdir/objects/index在/dev/shm，旧持久草稿保留。精确路径与恢复经过见[恢复记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。
 
 ## 新中央桥：原整系统到通常全Sha
@@ -54,7 +54,7 @@ geometry新稿：真实weight4线性Brandt母、balanced symbol、同p-new原显
 ## 固定389的新素数扭曲输入
 
 [完整单位证明](notes/2026-11-29-prime-twist-moving-p-units.md)已付：模符号整数、无浮点种子0<M₃<4、同一Kohnen线C3=1与公共分母；筛后2整，F=Hθ的真2-adic新旧分解保全部分母，Frob3给正密度p≡3mod8、(p/389)=(−43/p)=−1。AFE初等界|C(p)|≪p^(3/4)给移动p处C(p)²单位，同时可普通/ap≠±1/大像。未借BSD或浮点精确值。
-正在将其接到真实全Pic属迹：固定E²（或43亦裂的E²¹）rank1线上指标与C(p)比，及环类全层p本原；此比较待根核。原43 socle的全部n/迹/其它order仍须保留，单轨非零不代底类。
+[全Pic属迹](notes/2026-11-29-genus-heegner-trace-p-primitivity.md)已付：Kp=Q√−2p、χ8全类群和的CST高度比C(p)²，正投影至固定rank1 E²(Q)给指数p单位；满GL₂/可解性使全部环类层无p挠，唯一除点下降保全层p本原，不限p|类数。原43 socle全部n/迹/order仍须保，单轨不代底类。
 
 ## 其它原输入与冻结门
 
@@ -66,5 +66,5 @@ R1073固定N/N′/N5跨p非零已付，bad到完整母零未付；Q非群态。R
 ## 原native v22生产
 
 [v22记录](notes/2026-11-29-original-krylov-native-v22.md)。软件源86535e20039ca1e87086c926286cc2adbd9b7a47/run46264245823/job141350525537实际PASS，根核完整日志、五对RESULT/SHA；只证软件。
-原生产source53100ada5da2c29b1e03ce5fa06b10dc87590a3f/run46267290603/job141360000052，13:25:07计算开始，**18:52:14根查仍in_progress**，完整生产日志未得，不称PASS、不重复启动。21000s名义至19:15:07；终止后读完整回执再决定。13:23额度14库11未完成，加一12≤20；新启动前重新核全账户。
+原生产source53100ada5da2c29b1e03ce5fa06b10dc87590a3f/run46267290603/job141360000052，13:25:07计算开始，**18:52:14根查仍in_progress**，完整生产日志未得，不称PASS、不重复启动。21000s名义至19:15:07；终止后读完整回执再决定。19:06:48额度实核15库17未完run但28未完jobs（含他题matrix），未新增任务；准备精确Manin种子源，降至<20再启。
 112/103/software hash、G14先行、两hook、306 B/H/Y/X、8投影、多乘数、postideal/四端点均保。固定系数ℓ的原AJ shadow中r变≠无穷p；生产PASS也非主目标。
