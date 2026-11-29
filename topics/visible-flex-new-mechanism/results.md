@@ -299,3 +299,5 @@
 - [R882 — Exact reach from opposite-side balls, actual flat-foot clearance and continuous near-pair bounds](results/R882-opposite-side-rolling-balls-and-the-required-clearance-above-a-marked-flat-bottom.md)
 
 - [R883 — C² Cauchy uniqueness from a parabolic circle and the specified R877 cone](results/R883-Cauchy-uniqueness-from-a-parabolic-circle-into-the-positive-side-and-the-R877-cone.md)
+
+- [R885 — A complete C² marked mirror-cylinder seed with a global tube and the remaining one-cap metric problem](results/R885-a-complete-marked-mirror-cylinder-seed-with-a-global-normal-tube.md)
