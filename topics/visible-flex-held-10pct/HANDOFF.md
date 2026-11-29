@@ -8,7 +8,7 @@
 
 私库QUEUE认领已提交/读回bcba8eadc56ebae21d4c3a5311c2940dfbe8fb2a：进行中（Astra-held10-f9f458c8-20261129 / 2026-11-29）。12:31:04 UTC真实私库pull至5f8c42b46764ecf1373acfd361b272fb523bb660，README diff为空（blob 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a）、QUEUE核同。私工作树/workspace/library-files/held10-f9f458c8-private-sync，gitdir为同层held10-f9f458c8-git-storage/private.git；旧d648f55不重推。
 
-13:26 UTC起执行器再次失联；私库13:31:04起、公库最后真pull满一小时后，每小时实际pull有客观缺口。API规则/QUEUE快照不算pull；恢复即两库pull --rebase。15:33 UTC备用核读public 7f9f3c8b5b943f843f91569882fd3a0d7ce4fab4、private 2fb42ba1e29869b215851b1e8109dbb8b54909e7，三README同上述blob，QUEUE保持。
+13:26 UTC起执行器再次失联；私库13:31:04起、公库最后真pull满一小时后，每小时实际pull有客观缺口。API规则/QUEUE快照不算pull；恢复即两库pull --rebase。15:50 UTC备用核读public 46323ea79d697edb6346ec393feefd3f07f256b2、private 5065210b1bdab18ec7dbf81d0a113c79fd8e62bf，三README同上述blob，QUEUE保持；15:40实际exec仍No usable execution environment。
 
 公工作树/workspace/library-files/held10-f9f458c8-public-worktree，gitdir为同层held10-f9f458c8-git-storage/public.git；/workspace/scratch/f9f458c83d56/math-research-public是其symlink。两次宿主unavailable时使用根§8小文本connector，不冒充pull；只迁移/恢复本会话目录。子代理依根§16用gpt-6.2-astra/ultra/fork none。H<10KB、单MD<100KB、open尽量<30KB、题<200MB；可再生数组不入Git/Release，令牌仅CLI。
 
@@ -22,12 +22,9 @@
 
 ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129。
 
-1. **最高原验收仍是S=.36/λ=.3754538333421505/M48**：[原有限BVP](notes/2026-11-29-f9f458c8-numeric-short36-accepted.md)的1717×145/48p，RMS1.9916980070261443e−7、physicalBC5.193672271321817e−15、有限metric4.231501576191741e−8，accepted_original真返。actual δ=.06810713680013404，q=warp=.012/k=.5/b=.3；仍是线性DN有限前缀。
-2. 当前接受场目录ROOT/f9f458c8-M48-short36-real-field-stage-run/original-prefix；三件完整SHA及原验收在上述note，已实存持久备份；只释放可再生线代临时件。
-3. [两新窗工程终态和真M64端口](notes/2026-11-29-f9f458c8-numeric-short36-two-stages-and-port.md)：.40七个原Newton步后J6/全部1715QR已返，下一回溯owner−9；最新未接受场SHA7b32c0f67e38555f438caa415daa4da112ef30edab41923a21435f152094338e。目录ROOT/f9f458c8-M48-short36-lambda400，linear-006/candidate.json与qr保全。独立.3875也仅有原步接受后−9，全部场保在ROOT/f9f458c8-M48-short36-lambda3875。两者原真步/残差/完整SHA详该note，未过整体验收。
-4. 原线性exporter真返64模/斜率，六比较含原共同48项逐字同，port SHA4ca843abee01c0c7d72ea86fbe25be5683be445e67ecfcc84f4d72acc4be2b38；原六jet lift先被−9，尚无M64初猜。当前优先复用J6对真实双端修正场求全残差；重进程只开一条。旧分支原状态保全，详7c688版H。
+最高原有限接受仍为S=.36/λ=.3754538333421505/M48：1717×145/48p，RMS1.9916980070261443e−7、physicalBC5.193672271321817e−15、有限metric4.231501576191741e−8，actualδ=.06810713680013404。完整场在ROOT/f9f458c8-M48-short36-real-field-stage-run/original-prefix，真备份/三SHA见[验收note](notes/2026-11-29-f9f458c8-numeric-short36-accepted.md)。
 
-5. [真实双端修正](notes/2026-11-29-f9f458c8-math-lambda400-both-endpoint-ramps.md)：从.40原step6保x/p/pscale，只改左右.02窗，全部193BC到原门（入口8.272e−25、加权出口1.269e−17）。全部受改181格实算，未动1606格RMS=.003230502819416108大于改动后各峰，故全最大RMS不变，远未2e−7；场ROOT/f9f458c8-M48-short36-lambda400-both-ramps-step6/unaccepted-inlet-ramp-0.02.npz，SHA a1376950db6a938a34512db0c9f0b8b5fb4e8c0aa89cf0f4b51eb84d47985175。复用原J6/QR求完整新残差，必要只换181真Jac块/端口，尚待实际执行。七点多h原解析导数对照无所测方向的系统偏差；真出口有限步二阶余明显，见[诊断](notes/2026-11-29-f9f458c8-math-lambda400-directional-jac.md)。
+.40、.3875都只有原Newton步接受后owner−9，未过全门。保ROOT/f9f458c8-M48-short36-lambda400内linear-006/candidate.json、全部1715 QR与J6；最新raw SHA7b32c0f67e38555f438caa415daa4da112ef30edab41923a21435f152094338e。[双端.02修正](notes/2026-11-29-f9f458c8-math-lambda400-both-endpoint-ramps.md)全部193BC过原门，181受改格实算，但未改cell1606仍RMS=.003230502819416108，整体未收敛。新完整raw在ROOT/f9f458c8-M48-short36-lambda400-both-ramps-step6/unaccepted-inlet-ramp-0.02.npz，SHA a1376950db6a938a34512db0c9f0b8b5fb4e8c0aa89cf0f4b51eb84d47985175；恢复即复用J6/QR求新全残差，必要只换181格/BCJac，不重建全部。M64只有真实线性端口返回，未有完整初猜/BVP。其余.3875、旧.512/.32场位置、全部SHA与原验收保于[本H a026版](https://github.com/Rogerhu12/math-research-public/blob/a0262645b05fa6480b50bff8a5014d54f94e13cc/topics/visible-flex-held-10pct/HANDOFF.md)及其递归历史，均不删除。
 
 ## 已证入口与并行真输入
 
@@ -42,7 +39,9 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129。
 
 [R121](results/R121-mode-independent-support-density-budget.md)真证具体连续母核窗口：ρ∈[.0852,4.8]、a1≤.1238迫G<.142938459；不是全BVP无解。
 
-[Cartesian首段](notes/2026-11-29-f9f458c8-math-cartesian-first-ramp.md)实际四层到s=.04，N4096有限Gram9.55524e−9、原物理速度残差1.28526e−5；只作新初猜。原生比较run46278222985已生成完整cold（SHA7d848636e35eab5ef8885a8449408e5a508965d6c9201186ffb12ea9a2b5286d），第二次安装原工厂时报错，未有RMS。修复直接取artifact15317052626该场，只建一次模型；五个完整job继续。
+[Cartesian原生全场对比](notes/2026-11-29-f9f458c8-native-cartesian-full-domain.md) run46279038895/job141396779929真返：首12格峰RMS304.1745→186.2719、入口2.78e−17→0，但未改402格仍92原Frenet失败（12–15、17–86、104–121），全RMS=null；物理出口2.5739e−6未过门，Newton=0。完整原/候选raw和97BC保artifact15317680468，原raw SHA7d848636e35eab5ef8885a8449408e5a508965d6c9201186ffb12ea9a2b5286d；不再把局部改好当全可行。
+
+新原χ全域低模候选μ=χ[.6+.4W(s;.01,.06或.18)]保原ExactLift/全部x/p/scale/g，有限全前缀m约≥.288；现准备held10-slow36-leaves.yml复用同415节点场，实际全414格/97BC决定唯一后续Newton输入。窄参考窗另隔离子进程，只作备选，不能冒原表示。所有候选尚未accepted。
 
 ## 正在执行与下一步
 

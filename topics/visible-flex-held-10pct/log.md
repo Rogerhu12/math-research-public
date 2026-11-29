@@ -367,3 +367,8 @@ Slow36+B真实run46276621039/job141389201089，head ec0915db8a59689492225c025684
 同workflow附只读快job，按原q20官方SHA读artifact15314708756的response_0001真实20步标量/history/effective预算/末state shape；零求解调用。这使旧尾history可在正在执行的完整耦合结束前返回，停止以错误的前缀4步或未实测噪声推测尾行为。当前五项完整科学计算均不改。
 
 发布前API核读public 7f9f3c8b5b943f843f91569882fd3a0d7ce4fab4，双README blob未变，未计作实际pull。
+
+### 2026-11-29 15:53 UTC — Astra-held10-f9f458c8-20261129
+- 原生run46279038895真返：首段局部改善而92后缀格仍Frenet失败，全RMS=null，97BC物理出口2.5739e−6未过；记录真实完整raw/源码/端口/chart哈希和临时artifact。
+- 同原场接全前缀低模初值，添加课题外.github/workflows/held10-slow36-leaves.yml以实际检查全部414格/97BC；原χ三候选优先，窄参考窗隔离；不重复已有长BVP，不把诊断称验收。
+- 公库5850bf0/私库5065210 API规则、QUEUE无变；宿主15:40仍失联，真实本地pull缺口照记，恢复即pull/rebase。继续真实原Newton与完整闭图。
