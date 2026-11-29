@@ -450,3 +450,7 @@ R795已审发表[同一W的全域物理加权逆](results/R795-a-global-weighted
 ## 2026-11-29 00:51:51 UTC｜R792 three real shape levels complete with failed ordinary body and valid deep caps
 
 R792自然完整run46205694782已结束且首次读全日志：16296单位/30接受/14178列/30全谱，1153.744403832002科学秒。两真深帽通过，但85/319/859层末η约.234/.125/.106、末κ61.80，全部未合格。原件1.809GB/完整SHA及每层原观测见[自然结果](notes/2026-11-29-r792-original-three-shape-levels-and-true-deep-caps.md)。next=null；R799继承859实参数、真实母场与全部费用，不重原排程。
+
+## 2026-11-29 00:53:15 UTC｜R797 open actual cap tilt while preserving four exact data
+
+R797已审发表[保四个准确数据而开真实二阶帽倾角](results/R797-opening-the-physical-second-order-cap-tilt-with-four-exact-data.md)。两低核、H/S及两帽实际幅的保值扰动给β非零材料选择，并可与R795同一次基材选择相容；没有把原R793未分离的theta2改作数值正证，也没有得到有限幅壳。

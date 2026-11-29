@@ -63,3 +63,5 @@ R794已审并发表[同一真实材料全部高模的多项式帽线角隙](resu
 R795已审发表[同一W的全域物理加权逆](results/R795-a-global-weighted-physical-inverse-on-a-single-true-double-kernel-material.md)：真实全L²谱的同时选材、d¹²权及d⁹/d⁸/d⁵完整帽迹重建给高模多项式界，二次源仍在可解权内。它超过R794的切口角隙，但只对这一固定水平基件成立；非轴轨迹统一逆及有限角根仍开。
 
 R792自然完整run46205694782已结束且首次读全日志：16296单位/30接受/14178列/30全谱，1153.744403832002科学秒。两真深帽通过，但85/319/859层末η约.234/.125/.106、末κ61.80，全部未合格。原件1.809GB/完整SHA及每层原观测见[自然结果](notes/2026-11-29-r792-original-three-shape-levels-and-true-deep-caps.md)。next=null；R799继承859实参数、真实母场与全部费用，不重原排程。
+
+R797已审发表[保四个准确数据而开真实二阶帽倾角](results/R797-opening-the-physical-second-order-cap-tilt-with-four-exact-data.md)。两低核、H/S及两帽实际幅的保值扰动给β非零材料选择，并可与R795同一次基材选择相容；没有把原R793未分离的theta2改作数值正证，也没有得到有限幅壳。
