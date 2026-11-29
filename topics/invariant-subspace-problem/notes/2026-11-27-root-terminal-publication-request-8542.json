@@ -1,14 +1,14 @@
 {
-  "message": "ISP: exclude bounded roots of actual even-denominator polar models (AI-assisted)",
-  "parentCommit": "b2c34474b4e5cfaae1fa4bc768bf6dec36b83704",
+  "message": "ISP: transport canonical models and the same numerator through commutant units (AI-assisted)",
+  "parentCommit": "eaf857ae6b72e3a5be6a247ec58e3c147b03d415",
   "rulesGitBlobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
   },
   "allowedPaths": [
     "topics/invariant-subspace-problem/results/R12-appendix-even-denominator-canonical-half-range-model-has-no-bounded-root.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-even-P-no-root-3030-8542.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-even-P-no-root-3030-8542.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-unit-denominator-3035-8542.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-unit-denominator-3035-8542.md",
     "topics/invariant-subspace-problem/HANDOFF.md",
     "topics/invariant-subspace-problem/open.md",
     "topics/invariant-subspace-problem/results.md",

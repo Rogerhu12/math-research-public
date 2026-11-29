@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [有界单位乘分母的规范相似与同分子费用](results/R12-appendix-even-denominator-canonical-half-range-model-has-no-bounded-root.md)：新增§4实际构造A与逆，条件数≤√cond(Q)，Ξ的同一乘后分子精确运输；无根范围扩到偶准亲和×有界unit。
+
 - [偶分母的实际半值域模型无有界根](results/R12-appendix-even-denominator-canonical-half-range-model-has-no-bounded-root.md)：真实首位与完整尾交换子给可逆四次等于拟幂零的矛盾；同偶P平方分子若存在则规范半范围双费用必失败。
 
 - [整 f0 倒数µ的二维原NV/三矩模型](results/R150-appendix-unit211-W-b0-f-zero-inverse-mu-two-dimensional-original-NV-third-moment-model.md)：原二矩固定头首一化，完整NV和E3同根双一次及2×4模呈示；全部普通原返回、未知六次头与新Gν0原定义。
