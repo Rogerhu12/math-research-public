@@ -37,7 +37,6 @@ root于2026-11-29 00:43:38 UTC启动本次终端同步；最后真实pull/rebase
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) 4aeb6dba645220833509c0901d20038be01c289a
 <!--run70-global-codazzi-stress-->70 [实测](notes/run70-global-codazzi-stress-46205636636-1.json) 双README真pull 295dde0116797091faa057e1621b82d1ff8f04e4
 <!--run71-darboux-finite-shell-->71 [实测](notes/run71-darboux-finite-shell-46207270813-1.json) 双README真pull caf17df95ae6050a074116e8d77de5e208be8c92
-<!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 22015c0e83390b69b83e967b38d16cec202c1e3d
 <!--run64-shared-rim-continuation-->64 [实测](notes/run64-shared-rim-continuation-46200361420-1.json) 双README真pull fc64f4a18c8a2f170e706c81ee571a0512c299fe
 <!--run68-joint-periodic-quarters-->68 [实测](notes/run68-joint-periodic-quarters-46203673392-1.json) 双README真pull f60054b5baf04beaa9c38d9e6dfab6014b3d715b
 <!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 3f3382c5d7e2e592cf61e1052a01d6d6ce88cc19
@@ -47,3 +46,4 @@ root于2026-11-29 00:43:38 UTC启动本次终端同步；最后真实pull/rebase
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull eff58640660b27b6a4390e009056565a706962a6
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull 570dca3cbacd8dcd202e6e5497212aaad6255399
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 955883379fc1f3e465a2141d161cd6376aa3f01c
+<!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 543fe5a9ff1d015cfe1c70f861ada42d22b6bc42
