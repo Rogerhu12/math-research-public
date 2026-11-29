@@ -54,3 +54,5 @@ R857c855208d… ideal high-shoulder witness/initial-valley obstruction paper roo
 R8585eac2edc… continuous two-order/two-sign normal-ball/true seams/global reach paper root+terminal reviewed; original-net9178ca79… plus four continuous-jet/block sources and complete ledger under fixed. R859 reserved fixed for actual same-g radial arclength clock and true angular flow/outer mark defect, keeping every physical failure and old fee. R860 reserved finite for R855 rootless-seed replacement with actual new geometry and all-angle branch/curvature checks. Next free R861. No R299/R302/R309/R317/R319 rigid-arc reopening.
 
 R851 actual18 原样22501B自然终局与完整收据已登记：10540新单元、16真接受、四级日程、五相位原网格；新科学300.5097867079987s，完整档IO519.590128531996s。最后接受为166维stage2迭代3，末346维是原零扩而非新接受，原冻结10设计95ac895c…全保。最终独立三Gram峰[868.6912472920542,8.582854811923061,.4934713787229511]、采样曲率147.166466116592，连续资格false；不重跑旧算子/射线/已终止日程。R858/R859消费这件实际原场，以新身份修复连续迹和同g径钟，保留全部旧费用及原失败。
+
+R851 首18纯接收源c0c91558…/WF637ae61…经root及terminal全文审查：整5.439GB ZIP、10540原NPZ与完整start/saved/failed费用、原97射线张量/全外坡/166真接受到346零扩/冻结10设计/五完整网格逐字核验。双工件保存全部原ZIP及可直接使用的原张量与全账；0新科学，0旧日志。后继只消费真原件，C²改体/全三Gram/全部连续法球须独立付出。
