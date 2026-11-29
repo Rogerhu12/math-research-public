@@ -80,6 +80,24 @@ def gram_cuts(model,data,dx,top):
     return rows
 
 
+def check_metric_rows(model,mean,x):
+    direction=np.cos(np.arange(len(x))*.731+.217)/np.sqrt(len(x))
+    data=gram_data(model,mean,x)
+    rows=gram_cuts(model,data,direction,3)
+    h=2e-7
+    lower=gram_data(model,mean,x-h*direction)[-1]
+    upper=gram_data(model,mean,x+h*direction)[-1]
+    err=0.;checked=0
+    for (name,t,u),row,rhs,_ in rows:
+        i=int(np.searchsorted(model.t,t));j=int(np.searchsorted(model.u,u));k=int(name[-1])
+        if -rhs<1e-5:continue
+        finite=(upper[k][0][i,j]-lower[k][0][i,j])/(2*h)
+        analytic=row@direction
+        err=max(err,abs(finite-analytic)/(1+abs(analytic)));checked+=1
+    if not checked or err>2e-6:raise ArithmeticError(f"Actual changing-mean metric derivative {err} on {checked} sites")
+    return err
+
+
 def merit(o):
     return max(o['gram'],(o['k']-limits['curvature'])/weights['abs_k0'],
         (o['norm']-limits['norm'])/weights['norm'],(o['mixed']-limits['mixed'])/weights['mixed'],
@@ -133,6 +151,7 @@ def grids(ports,d,space):
 
 def improve(ports,d,cap,space,x,iterations,top):
     models=grids(ports,d,space)
+    derivative_check=check_metric_rows(*models[0],x)
     old,loss=stats(models,x,cap)
     first=old.copy();accepted=0;trust=.045
     for it in range(iterations):
@@ -155,7 +174,7 @@ def improve(ports,d,cap,space,x,iterations,top):
             if take:break
             trust*=.3
         if not take:break
-    return x,dict(first=first,final=old,merit=loss,accepted=accepted,space=space)
+    return x,dict(first=first,final=old,merit=loss,accepted=accepted,space=space,derivative_check=derivative_check)
 
 def observer(ports,d,cap,space,x):
     sp=space[0]
@@ -201,7 +220,7 @@ def main():
               donor=port.payload_sha,design_source=reg.arc.hashfile(Path(__file__)),
               screen_sha=reg.arc.hashfile(o.screen),early_sha=reg.arc.hashfile(o.early))
         data=dict(tag=tag,design=d,registration=flag,space=space,start=rowout["first"],local=rowout["final"],
-            accepted=rowout["accepted"],observation=obs,merit=merit(obs),solver_feasible=geo.sample_feasible(obs),
+            accepted=rowout["accepted"],derivative_check=rowout["derivative_check"],observation=obs,merit=merit(obs),solver_feasible=geo.sample_feasible(obs),
             physical_sample_gates=bool(obs["k"]<1/.113 and obs["norm"]<1.8795 and obs["mixed"]<3.759
                                       and obs["support"]>.113 and obs["area"]>0),
             field_sha=saved["sha"],field_file=saved["file"],coef_sha=design.arrsha(before))
