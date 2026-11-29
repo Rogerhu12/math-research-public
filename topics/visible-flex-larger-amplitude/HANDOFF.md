@@ -49,5 +49,5 @@ root于2026-11-29 01:21:17 UTC启动本次终端同步；最后真实pull/rebase
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull 63c3896a30e6e4541c191cbc171f600aad76ee3b
 <!--run75-parity-gauss-kernel-shell-->75 [实测](notes/run75-parity-gauss-kernel-shell-46210425774-1.json) 双README真pull 92aace3f52ce682dc58fcd7262c94d3e3b1fd85c
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 40cbc2d864a6ed0778c8b2e3b48e68ada8838d4a
-<!--run73-multiaxis-middle-true-cap-chords-->73 [实测](notes/run73-multiaxis-middle-true-cap-chords-46210785423-1.json) 双README真pull 2608ca9e7cd770958f504c453fbeea21f0013fb8
 <!--run74-full-angular-codazzi-shell-->74 [实测](notes/run74-full-angular-codazzi-shell-46209779968-1.json) 双README真pull 30da71150e707cabee71aefcff45b5924e980dc4
+<!--run73-multiaxis-middle-true-cap-chords-->73 [实测](notes/run73-multiaxis-middle-true-cap-chords-46210785423-1.json) 双README真pull c4fc5d22db2e21761e0b1809b7188421b2e06b94
