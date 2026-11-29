@@ -732,3 +732,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1076 §4：原循环Prym的全部临界尾与整同源缺损
 
 已证明：原CM同源及真实临界点参数严格给πs+s^p=u^e，缩放后得到所有AS尾；全部分量属已等于泛属，故对偶图为树、Jacobian潜在好约化。真实Prym到AS尾Jacobian乘积仍有p^(g−1)同源次数，原临界值的Kummer角色准确读尾平移；p-rank零不代原AJ非零。 [同编号全文](results/R1076-original-shadow-prym-torsion-and-local-readers.md)。
+
+### R1067：原横向 Hilbert 八项的独立形式核验源
+
+固定原完整卷积、旧零和两个嵌入的 p=11,17,23 独立核验源已静态复核；仅公开 Actions 执行，未取得运行结论 [同编号全文](notes/2026-11-29-original-transverse-hilbert-coefficient-check.md)。

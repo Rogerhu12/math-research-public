@@ -483,3 +483,9 @@ R1067§133非FF后立即实际pull --rebase：公共已读eda602972cb844e3ad06df
 根逐阶核原CM坐标的整严格共轭、分歧截面稳定及Hensel参数、所有正属除子赋值与中央纯不可分分量、属数饱和和三个同源次数。保Prym整p格缺损与原临界Kummer平移，未由特殊纤维p-rank零推几何类非零。继续同一p的原AJ双向检测和实际Miller数。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
 
 R1076§4非FF后立即实际pull --rebase：公共已读0009fbcdf5977099829661e32a609eee24bfa0c7（2026-11-29 00:12:34 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 00:14:45 UTC：R1067：原横向 Hilbert 八项的独立形式核验源
+
+根会话手算核对八项后提交独立卷积源及仅手动派发工作流。源5879B/SHA256 14c034e61dbf6866b8f18471f1cf3e960a038e941c2bc6dea0fb902969a5001c；本地只作文本/AST/哈希。单容器4CPU/16GB/300s。派发前须再次核账户并发；此提交没有数学运行回执。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R1067 transverse Hilbert check source非FF后立即实际pull --rebase：公共已读af908800e209b3790037acaae8e34d38fd7cf1e1（2026-11-29 00:15:16 UTC），根/本题README diff为空；更新本次未发布提交并重推。

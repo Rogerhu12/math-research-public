@@ -11,7 +11,7 @@
 ## 同步、规则与环境
 
 两库已恢复实际命令行git；blob:none/depth1/sparse，public检出本题和.github/workflows，private仅README/QUEUE/本题README。两.git指工作区rank2-{public,private}-git-metadata-20261128-persistent；packs勿删。两次环境中断、API备用发布及真实恢复/rebase记录完整见log和[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)，API不称pull。
-- 最新实际pull --rebase：公开00:12:34 UTC/main 0009fbcdf5977099829661e32a609eee24bfa0c7（2026-11-29），私库00:00:29 UTC/main 13a6f68635443d505bd98a90821268b91fa39ab8（2026-11-29）。
+- 最新实际pull --rebase：公开00:15:16 UTC/main af908800e209b3790037acaae8e34d38fd7cf1e1（2026-11-29），私库00:13:35 UTC/main 5c443b8e4aa64fe1daa536bf213b0c321ca22a05（2026-11-29）。
 - 四README blobs依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；每次真实diff均空。QUEUE本题仍上述认领。
 23:27–35中断时§44由原稿blob恢复并发布22de1ff2b9fa8b4ad2eccee8be7caa782adba3f0；恢复后本地备份分支/独有log完整保留，真实pull冲突以远端已审全文合并，未重复证明。同步恢复记录已推b4ed386b258eef34b44cae829d8b8c2ca86917b9。23:43私库pull因磁盘不足失败，未称成功；只删除本会话恢复检出中与现检出逐文件SHA256完全相同的重复副本，独有文件/两库元数据全留，随后23:44两库实际pull成功。
 
@@ -45,3 +45,5 @@ v16 transcript预算、v17 X>32000000格软件预算已失败，不重跑。
 [R1075](results/R1075-five-rank-two-sources-and-complete-thick-ray-layers.md)手证E204/E612/E1224/E4896双点独立；连E17五固定rank≥2源在共同真实厚射线占五角色，612/4896给两个完整半层，原十七标记不可逐点改权。
 [R1076 §§1–4](results/R1076-original-shadow-prym-torsion-and-local-readers.md)已将同一原shadow保两轴改写为算术三杯及有限Prym m挠点的Frobenius平移；new/old正交保读数唯一。§4的实际临界盘严格化为S^p−S=U^e，全部正属饱和强迫紧型；P_special到全AS尾乘积的次数p^(g−1)须保，临界Kummer平移只给各尾真实平移。同p逆Chebotarev、Miller/103读者继续，跨p非零未付。
 当前arithmetic_ultra攻惰性真实深层补偿和反δ方向；central_recovery攻原Prym/Robert同一行的实际非零；geometry_recovery攻真实双变量原测度与固定对数非零的整比较。全部astra/ultra，root独占仓库写入。达到README全部标准才收尾。
+
+[原横向Hilbert八项核验源](notes/2026-11-29-original-transverse-hilbert-coefficient-check.md)已静态核对并提交，仅手动Actions；派发须重新核账户≤20。尚无运行回执，形式核验不替代原M或跨p证明。
