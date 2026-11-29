@@ -111,3 +111,67 @@ $$
  \ge\frac{a_-\chi_0\delta_0-(\|M_t\|_\infty+K)/(4N)}{\max D}.
 $$
 Consequently the supremum of the ordinary normalized metric operator error on these shears has a strictly positive lower limit for this fixed immersed $X$ and this fixed positive length gap. No frequency budget, angular grid or averaged weak limit is used for the two specified material labels. The constants depend on the source, the prescribed length and the bump. They do not give a common lower bound on varying spatial inputs, a prescribed numerical tolerance without evaluating the constants, or all possible relabelings.
+
+## 5. Approximation of every positive radial clock with the prescribed second traces
+
+Let $B$ be any degree-one radial clock of §3 with $B\in C^2$, $B_r\ge\epsilon>0$, and the identity two-jet at both boundaries, for every angle. The finite positive densities there approximate $B$ in the complete $C^2$ norm. The statement concerns the radial clock for each angle. The one chosen oscillatory angular shear remains the specified family in §§1–4.
+
+First put $G=B-r$. Its full two-jet vanishes at the endpoints. On width $h$, $\|D^jG\|\le C h^{2-j}\omega(h)$ for $j=0,1,2$, using the common modulus of continuity of the second derivatives and integration of signed derivatives along a radial segment. Cut $G$ to zero within distance $h$ of each rim by a smooth cutoff supported away from the boundary with derivative of order $j$ bounded by $C_j h^{-j}$. The error in $C^2$ is $O(\omega(2h))$. Extend by zero and mollify with a periodic angular kernel and a radial kernel smaller than $h/2$. This produces a smooth $B^*$ equal to $r$ on the two end collars and with $B_r^*\ge\epsilon/2$, arbitrarily close in $C^2$.
+
+Write $v=B_r^*$, so $\int_0^1v(r,\phi)\,dr=1$. With $r_j=j/M$ take the four hard coefficients of §3 and, internally, set
+$$
+ p_j(\phi)=\frac{(M-3)v(r_j,\phi)}{S_M(\phi)},\qquad
+ S_M=\sum_{j=2}^{M-2}v(r_j,\phi).
+$$
+For all sufficiently large $M$, the four end samples are already identically one. The composite trapezoidal rule with uniformly bounded second radial derivative gives
+$\sum_{j=0}^{M}v(r_j,\phi)=M+1+O(M^{-1})$, uniformly also after one or two angular derivatives of the discrepancy. Hence $(M-3)/S_M=1+O(M^{-2})$ in $C^2_\phi$. The unmodified Bernstein polynomials of the samples converge uniformly to $v$ and its first two angular derivatives by continuity and concentration of the binomial distribution. Their radial derivatives use the Bernstein polynomials of $M(v(r_{j+1})-v(r_j))$, uniformly close to the corresponding samples of $v_r$. Changing the interior ordinates by $O(M^{-2})$ preserves these conclusions: the extra radial derivative is bounded by $2M\,O(M^{-2})$. This last estimate accounts for the joins to the hard coefficients.
+
+The antiderivatives from zero consequently converge in $C^2$ to $B^*$. The interior normalization is exactly a softmax with $g_j=\log v(r_j,\phi)-\log v(r_{M-2},\phi)$. At each fixed $M$ these smooth periodic functions can be approximated in $C^2_\phi$ by real trigonometric polynomials, keeping the reference log identically zero. Finite-dimensional differentiation of the softmax and the Bernstein antiderivative is continuous on a compact range. First take $M$ large and then make the angular approximations sufficiently accurate. All the finite radial clocks remain strictly positive and have the two prescribed hard jets, including the angular and mixed traces. This yields convergence at every positive radial clock under the stated boundary hypothesis; it gives no rate for a varying physical world and does not remove the mixed defect in §4.
+
+## 6. A quantitative mixed row on the ideal broad two-axis shoulder
+
+Use the **raw ideal** R862 §6 surface, including its exact common outer collar, with no vertical length bump. The target is the zero-design material in that section. Use the finite wave of the accompanying source: on $1/8<t<7/8$ put $\chi=64[u(1-u)]^3$ for $u=(t-1/8)/(3/4)$ and extend by zero. For every sufficiently large integer $N$, the exact positive-length branch and exact radius clock of §§1–2 satisfy
+$$
+  \sup_{r,\phi}\frac{|Y_r\cdot Y_\phi|}{mD}>7\,10^{-4}.
+$$
+This is an obstruction on an actual marked direction of the same fixed physical image. It uses no sampled mixed rows.
+
+Work on the high reflection axis $\phi=0$. In the central band $x=t/T_0$, write the horizontal map as $a(x)e^{i\phi}+b(x)e^{-3i\phi}$, with the notation of R862 §6. There $b\le0$, $T\le a\le R_e<1.05$: $a'>0$ follows by adding the strict bounds on $a'+b'$ and $a'-b'$. From the initial $b=-T^3/3$, the inner cut of width $h=1/3$, $|A_{0,3}|<.277$, $|B_{0,3}|<.365$ and the exact cutoff integrals $h/2,h^2/7$, one has $|b|<.194$. The high angular tangent is purely horizontal and perpendicular to the high meridian. Hence $X_t\cdot X_s=0$ and $.75\le |X_s|=a-3b<1.64$ on the whole central high axis. The outer collar has angular speed below $1.05001$. R862 §6 gives the high central length $<1.335$; target central length is the original binary $1.52$. The identical true outer length is added to both. At $\phi=0$ the averaged length at amplitude $1/10$ is at most $H_0(0)+.1(1.64)(2/\pi)<H_0(0)+.105$. Strict increase of the averaged branch and uniform convergence in §1 give $a_N(0)>.1$ for all sufficiently large finite $N$. This estimate involves the high angular tangent of the actual source, independently of how fast either height varies on the other meridians.
+
+A bound for the high meridian speed follows directly from its true height equation. Write $q(p)=p/\sqrt{1-p^2}$, and let $\lambda$ denote its middle slope parameter. With the notation of R862 §6 the horizontal gap is above $.430$, the two turn widths add to less than $.2095$, and the constant middle length exceeds $.2205$. The physical height change is greater than $-1.013$. The inner kick is confined to $A=0$, where $|p-.96|<(.1385)(2.93)(.002)<.00082$. The outer kick is likewise confined to its endpoint constant, with $|p|<10^{-8}$ there by the original collar bounds. Elsewhere $p$ is an interpolation between the corresponding endpoint and $\lambda<-.91$. Therefore $q(p)<3.5$ everywhere. Subtracting the maximal turn contribution from the end height gives
+$$
+ q(\lambda)>\frac{-1.013-.210(3.5)}{.2205}>-8 .
+$$
+Off the two small kicks $p\ge\lambda$; on either kick the stated endpoint bounds imply the same inequality. Thus $|q(p)|<8$. On the central high ray, the horizontal derivative $\rho_x$ is a convex combination of $C_\rho<.657$ and the local hard linear velocities. The inner velocity is at most $u_0(1-T^2)<.216$ with nonpositive quadratic correction, and the outer velocity is constant $<.05$. Consequently $|X_t|=\rho_x\sqrt{1+q(p)^2}/T_0<6.6$ throughout the central band.
+
+Choose $I=[.45,.55]$ inside this band, where $\chi>1/2$. Use the consecutive zeroes of $b_N$ from §4. The two unclocked signed projections on the high axis are opposite in sign. At each one their absolute value is
+$$
+ \frac{|c|\, |X_s|^2}{\sqrt{|X_t|^2+c^2|X_s|^2}}
+ \ \ge\ \frac{.05(.75)^2}{\sqrt{6.6^2+(.05)^2(.75)^2}}>.0042,\qquad
+ |c|=a_N(0)\chi(t_\pm)>.05 .
+$$
+Here the fraction is increasing separately in $|c|$ and $|X_s|$. Both terms already refer to their own true $t_\pm$, so the comparison only pays the variation of $s_\phi$. The bound $|\partial_t s_\phi|\le K$ from §4 is uniform in $N$. For sufficiently large $N$ its contribution $K/(2N)$ is below $.0042$. The difference of the two actually clocked mixed rows divided by $m$ is then greater than $.0042$. At least one has absolute value greater than $.0021$.
+
+Finally $D<3$ on the frozen zero-design material. Its central circumferential-radius controls are the degree-five Hermite controls in actual arclength on $[0,L_*]$. At the two ends $D<1.2$, $|D_\ell|<2$, $|D_{\ell\ell}|<1$ by the original formulas $(1+3T^2)/(1+T^2)$, $4T/(1+T^2)^3$, $1/\sqrt{1+v^2}$ and $vv_1/[S(1+v^2)^2]$. Every control is below $1.2+2(1.521)(2)/5+(1.521)^2/20<3$; the outer radius is below $1.05001$. Division gives the asserted strict lower bound. The proof selects no numerical cutoff for $N$. A finite two-axis spline, a different vertical graph, a finite approximate clock or a changed spatial coefficient defines a different assertion. Its actual amplitude and speeds, its two signed projections and the partial-length derivative must be paid or independently bounded before applying these constants to it.
+
+## 7. The R855 intrinsic distance test on the unchanged two-axis image
+
+The R855 length comparison applies to the same raw ideal R862 §6 world at **every** reparametrization, including all finite frequencies. This application uses a short path that already lies on that world. Let $Y=X\circ\Psi$, where $\Psi$ is any $C^1$ diffeomorphism of the entire moving annulus mapping each of its two end circles onto itself. The target is the same zero-design material as in §6. Normalize the full Gram error by $g=\operatorname{diag}(m^2,D^2)$ and call its supremum $\eta$. Then
+$$
+ \eta>.78 .
+$$
+The high-frequency estimate in §6 gives an individual signed *mixed* row on the high axis. This different bound applies to the complete quadratic form and needs no preserved angular label, axis or intermediate circle.
+
+Indeed take the original low meridian from the true inner Enneper circle through the ideal two-axis central graph, then along the common radial positive collar to the real outer rim. Its physical length is less than $.706+\ell_o$ by R862 §6. The same collar appears in the target. Its length obeys
+$$
+ 0\le \ell_o=S\int_0^{d_*}\sqrt{1+W(d)^2}\,dd
+ \le S(d_*+M)<.0094 ,
+$$
+where $d_*=1/512$, $0\le W$, $M=\int_0^{d_*}W(d)\,dd$, $SM<2.1\,10^{-8}$ and $S=R_b/.22<4.78$. The pullback by $\Psi^{-1}$ of this path joins the two material rims and has $g$-length at least $\int m=L_*+\ell_o$, since its length dominates the total variation of the material arclength coordinate. This holds even if its radial coordinate backtracks. If $\eta<1$, its observed physical length is at least $\sqrt{1-\eta}$ times this target length. Thus
+$$
+ \eta>1-\left(\frac{.706+\ell_o}{L_*+\ell_o}\right)^2
+ \ge 1-\left(\frac{.706+.0094}{1.5199+.0094}\right)^2>.78 .
+$$
+For $\eta\ge1$ the assertion follows at once. When the radial Gram holds exactly, one of the normalized mixed error $|Y_r\cdot Y_\phi|/(mD)$ and angular error $\big||Y_\phi|^2/D^2-1\big|$ must somewhere exceed $.48$. Indeed the operator norm of a symmetric matrix with zero radial diagonal and both other entries bounded by $.48$ is at most $.48(1+\sqrt5)/2<.78$.
+
+For a finite two-axis participant, its original whole low path can be bounded independently from its actual root and the cellwise slope controls. If its central length upper bound is $U$, the same comparison uses $U$ in place of $.706$. This paper does not assign the ideal bound to the neighboring-angle native input. The positive *vertical* bump in the R862 solve and its three-dimensional shape directions change the path's spatial image; their true lengths and target must be checked on each new field. The unchanged-image obstruction also leaves other target metrics open.

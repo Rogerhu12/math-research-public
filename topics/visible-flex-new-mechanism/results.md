@@ -254,7 +254,7 @@
 
 - [R862（已证明的条件构造与指定族排除）：真实共同经长、双轴肩和全单元判据；未授有限壳资格](results/R862-marked-meridian-variation-and-full-spatial-directions-for-one-true-length.md)
 
-- [R863（已证明）：有限正材料钟、原像保持及固定世界的混合度量障碍](results/R863-actual-meridian-equalization-by-an-image-preserving-circle-shear-and-positive-clock.md)
+- [R863（已证明）：正材料钟稠密性、理想双轴混合Gram下界与原低子午线的全改标障碍](results/R863-actual-meridian-equalization-by-an-image-preserving-circle-shear-and-positive-clock.md)
 
 - [R864（已证明）：真实空间度量的调和坐标、全部边界角提升与同一固定度量方程](results/R864-the-physical-harmonic-coordinate-and-one-marked-shell-eikonal-equation.md)
 
