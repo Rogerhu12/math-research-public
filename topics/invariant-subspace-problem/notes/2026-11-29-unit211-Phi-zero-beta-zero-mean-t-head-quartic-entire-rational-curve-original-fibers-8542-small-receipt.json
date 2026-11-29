@@ -1,0 +1,306 @@
+{
+  "schema": "isp-8542-derived-small-receipt-v1",
+  "session": "Astra-ISP-8542378f-20261127",
+  "status": "unique-first-execution-success-entire-original-PDelta-branch-excluded",
+  "fullReceipt": {
+    "gitBlob": "ff29afb1115465783c6489a2f3e4d8208fecc524",
+    "bytes": 31087,
+    "sha256": "eae4a33dcbefbcbec1315d6a0253e790e2a74b3da97ae7d45999d521074a7291",
+    "fullyRead": true
+  },
+  "execution": {
+    "session": "Astra-ISP-8542378f-20261127",
+    "executionKind": "local Linux terminal Python",
+    "actionsRun": null,
+    "sourceBasename": "2026-11-29-unit211-Phi-zero-beta-zero-mean-t-head-quartic-entire-rational-curve-original-fibers-8542.py",
+    "sourceBytes": 24616,
+    "sourceSHA256": "88681247e8b07769453bc2d69db9d8ba22aa0288dee682ba8e7daef2c7e25b50",
+    "sourceGitBlob": "32198cca59718f6f1443ea7d5857091b50cf5eb2",
+    "sourceCommit": "e7cd7d92a4c49b2a220a7b095141445133672c32",
+    "startedUTC": "2026-11-29T01:24:26.935075+00:00",
+    "finishedUTC": "2026-11-29T01:24:27.255539+00:00",
+    "elapsedSeconds": 0.32044355900143273,
+    "sourceExitCode": 0,
+    "outerTimeout": false,
+    "outerSeconds": 135,
+    "maxChildRSSKiB": 29260,
+    "pythonVersion": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "pythonFlintVersion": "0.9.0",
+    "rulesGitBlobsRead": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    },
+    "readCommit": "e7cd7d92a4c49b2a220a7b095141445133672c32",
+    "thisDriverPerformsNoPull": true,
+    "stdoutBytes": 17948,
+    "stdoutSHA256": "f7fb6f687aae33d767ecb973acc37f37f8a6e8caa569b15af5798693a4fb10d0",
+    "stderrBytes": 0,
+    "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "ordinaryISPClaim": false,
+    "sourceInvocations": 1
+  },
+  "mathRecords": [
+    {
+      "index": 0,
+      "stage": "new_entire_quartic_parameter_and_complete_mean_scalar",
+      "seconds": 0.10340340699985973
+    },
+    {
+      "index": 1,
+      "stage": "new_fixed_mean_E2_projection_complete_original",
+      "seconds": 0.1181172090000473
+    },
+    {
+      "index": 2,
+      "stage": "new_parameter_support_complete_QQ_factors",
+      "seconds": 0.11921032399914111
+    },
+    {
+      "index": 3,
+      "stage": "new_whole_QQ_field_same_lambda_original_gcd",
+      "seconds": 0.144095240997558
+    },
+    {
+      "index": 4,
+      "stage": "new_whole_QQ_field_complete_finite_original_ideal",
+      "seconds": 0.2646405059967947
+    },
+    {
+      "index": 5,
+      "stage": "new_whole_QQ_field_original_target_return",
+      "seconds": 0.27904347000003327
+    },
+    {
+      "index": 6,
+      "stage": "new_entire_quartic_curve_original_fiber_outcome",
+      "seconds": 0.2794249269973079
+    }
+  ],
+  "firstOriginalProjection": {
+    "fixedColumns": [
+      "E2",
+      "lambda_E2",
+      "Bq",
+      "lambda_Bq"
+    ],
+    "fixedCapacity": [
+      2,
+      2
+    ],
+    "supportThreeVariableProfile": {
+      "degrees": [
+        24,
+        0,
+        0
+      ],
+      "sha256": "935b8199d730294fca2abda405ce33886f79e19119c88b8f4161d576679823ce",
+      "terms": 25,
+      "totalDegree": 24
+    },
+    "supportOneVariableProfile": {
+      "degree": 24,
+      "sha256": "7f753515e07dc4c8a1998daeadb2180afe14b42b8180cdd7e3c067fb38e80906",
+      "terms": 25
+    },
+    "finalDenLCM": {
+      "degrees": [
+        38,
+        0,
+        0
+      ],
+      "sha256": "a4f302118439bb5e99e0d36c72789077eef52218016c71e7e94c0ecdd63cdaf4",
+      "terms": 39,
+      "totalDegree": 38
+    },
+    "commonAllSeven": {
+      "degrees": [
+        2,
+        0,
+        0
+      ],
+      "sha256": "5fa896b7c5ab7408142a4363b4c0f396740defed8fbe0c87a16a1b0390a4d0e4",
+      "terms": 3,
+      "totalDegree": 2
+    },
+    "removedPaid": {
+      "degrees": [
+        14,
+        0,
+        0
+      ],
+      "sha256": "8cd83380040212f09aaf5d58e44a37089952fa4457f92fcbf8fad8679fd838ea",
+      "terms": 15,
+      "totalDegree": 14
+    },
+    "allSevenOriginalReturn": true,
+    "noOldSupportRegenerated": true
+  },
+  "wholeConstantField": {
+    "factorConstant": "64",
+    "completeFactors": [
+      {
+        "multiplicity": 1,
+        "profile": {
+          "degree": 24,
+          "sha256": "f497b22328f31900b26e5d9595e1de541e4cb2363910dc24f37af3cd52eaf964",
+          "terms": 25
+        }
+      }
+    ],
+    "fieldDegree": 24,
+    "multiplicity": 1,
+    "sameLambdaGcd": {
+      "geometricTerms": 2,
+      "lambdaDegree": 1,
+      "sha256": "60aaf9a22d1971594d70d8b88dca097d78cce19f8cd7e362df919d294bc0e8c6",
+      "tDegree": 0
+    },
+    "sameLambdaDegree": 1,
+    "freeKDimension": 2,
+    "QQEnvironmentDimension": 48,
+    "originalColumnCount": 14,
+    "fullIdealRank": 2,
+    "targetPower": 0,
+    "targetIsOriginalDValNumeratorPower": false,
+    "completeQQOriginalSevenPlusFieldIdentityReturned": true,
+    "liftedQQTarget": {
+      "degrees": [
+        0,
+        0,
+        0
+      ],
+      "sha256": "6d6e9acb07675d304e0af78dbf898882a60a543d09cdfdff01f22c333f45ccfd",
+      "terms": 1,
+      "totalDegree": 0
+    },
+    "fieldMultiplier": {
+      "degrees": [
+        14,
+        3,
+        2
+      ],
+      "sha256": "9db432844bf4e8ef4547a2b994b40f4813d66bfc0ae530c83bbc94cba6770153",
+      "terms": 124,
+      "totalDegree": 16
+    },
+    "liftedQQSevenTags": [
+      {
+        "degrees": [
+          23,
+          1,
+          0
+        ],
+        "sha256": "35f9ca6bce4e8ea4f588729e4ccde8f4951191e0cb4ce2fe44b9ebde3459a575",
+        "terms": 48,
+        "totalDegree": 24
+      },
+      {
+        "degrees": [
+          23,
+          1,
+          0
+        ],
+        "sha256": "b58bf367304c101feed8d4cecd53644d73617637bd110bbdc45f711ef48fa090",
+        "terms": 48,
+        "totalDegree": 24
+      },
+      {
+        "degrees": [
+          23,
+          0,
+          0
+        ],
+        "sha256": "81f32c0d0acedb8548dd060dd3870796203e911ee558d9656d2dec13383d1e35",
+        "terms": 24,
+        "totalDegree": 23
+      },
+      {
+        "degrees": [
+          -1,
+          -1,
+          -1
+        ],
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "terms": 0,
+        "totalDegree": -1
+      },
+      {
+        "degrees": [
+          -1,
+          -1,
+          -1
+        ],
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "terms": 0,
+        "totalDegree": -1
+      },
+      {
+        "degrees": [
+          23,
+          1,
+          0
+        ],
+        "sha256": "06004c01eca3b0a64203ed29f6fc5a75ac6fed96259b47424c379727b7d185c1",
+        "terms": 48,
+        "totalDegree": 24
+      },
+      {
+        "degrees": [
+          23,
+          1,
+          0
+        ],
+        "sha256": "4ebdfe6c4973b1834c3297d25c4ce542fcbcf88f907d04a26a7047e64319c843",
+        "terms": 48,
+        "totalDegree": 24
+      }
+    ],
+    "allComplexEmbeddingsRetained": true,
+    "noDInverse": true
+  },
+  "outcome": {
+    "parameterizedCurveExcluded": true,
+    "originalWholeMeanTHeadZeroExcluded": true,
+    "usesPublishedUZeroCompletion": true,
+    "allPrimaryMultiplicitiesRetained": true,
+    "retained": [],
+    "wholeBetaZeroExcluded": false,
+    "ordinaryISPClaim": false
+  },
+  "derivedPaperConsequencesNotAdditionalExecution": {
+    "originalIdealUnit": "1 in (E2,E1,N1,EBe,EBo,PDelta), in the same original beta-zero coefficient chart",
+    "actualUnusedTerminalOriginals": [
+      "E3",
+      "NV"
+    ],
+    "uZeroCompletionConstant": 24457,
+    "DeltaTUnitInOriginalQuotient": true,
+    "bareCoefficientRingUnitClaim": false,
+    "trueEnvironmentRankAfterDeltaLocalization": 3,
+    "originalQuotientFreeClaim": false,
+    "priorWeightArtinLengthBound": 2607,
+    "currentOriginalSevenLengthBound": 7821,
+    "rhoAndIndependentU0Included": false
+  },
+  "finalStatistics": {
+    "exactPolynomialProducts": 8018,
+    "newAdjugateCoordinates": 4,
+    "newCoordinateReturns": 3,
+    "newFieldBasisReturns": 2,
+    "newFieldInverses": 17,
+    "newFieldLambdaDivisions": 2,
+    "newFieldLambdaTagReturns": 3,
+    "newFieldLiftedQQSevenReturns": 1,
+    "newFieldMonicSteps": 40,
+    "newFieldOrdinarySevenReturns": 1,
+    "newFieldOriginalColumns": 14,
+    "newFieldTargetReturns": 1,
+    "newMeanScalarReturns": 1,
+    "newProjectionFactorProducts": 2,
+    "newTerminalCommonProducts": 8,
+    "newTerminalDenProducts": 8,
+    "newTerminalOrdinaryReturns": 3,
+    "newTerminalPaidProducts": 2,
+    "paidDenominatorChecks": 26
+  }
+}

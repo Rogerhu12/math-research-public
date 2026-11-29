@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-f0-full-NV-actual-2675-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-PDelta-actual-2680-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/≤616824、b0≤23088/尺度3保；µ/Gram及旧权/P02/D/σ/K3/U0/λ/dZ/t/f−u已付，µ/G36/f/A1unit未付。µ7a1f、71bf/096两f0尾及0d5718七高次域尾冻；A1旧16核/35阶u347/20因子、3absent+10全原一次域闭，余u必要乘积66/平方自由53非Gram长度，Γ平方头/Γ²保。新[f0完整NV同σ实际](results/R150-appendix-unit211-W-b0-f-zero-full-NV-same-sigma-seven-original-scalar-104.md)：a99唯一4.609108473秒/45684KiB/0，四列伴随226原det→全七乘子common97→129普通目标，旧U25后F104(u61,k71)/3226项，原七源及实分母4.542182秒前完整；Bv0等全保，无因式/投影/新长度/空性。A1新53760785/05acb4eb六原完整N1/NS/PS、15新必要核首算中，固定crossLbN1/crossLbPS，不生旧rmean/q2/R6/normLb/35或七域尾。
+W旧闭支/≤616824、b0≤23088/尺度3保；µ/Gram及旧权/P02/D/σ/K3/U0/λ/dZ/t/f−u已付，µ/G36/f/A1unit未付。µ7a1f、71bf/096两f0尾及0d5718七高次域尾冻；A1旧16核/35阶u347/20因子、3absent+10全原一次域闭，余u必要乘积66/平方自由53非Gram长度，Γ平方头/Γ²保。新[f0完整NV同σ实际](results/R150-appendix-unit211-W-b0-f-zero-full-NV-same-sigma-seven-original-scalar-104.md)：a99唯一4.609108473秒/45684KiB/0，四列伴随226原det→全七乘子common97→129普通目标，旧U25后F104(u61,k71)/3226项，原七源及实分母4.542182秒前完整；Bv0等全保，无因式/投影/新长度/空性。A1新53760785/05acb4eb六原完整N1/NS/PS、15新必要核首算已完、回执待独立登记，固定crossLbN1/crossLbPS，不生旧rmean/q2/R6/normLb/35或七域尾。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 
@@ -200,7 +200,7 @@ W旧闭支/≤616824、b0≤23088/尺度3保；µ/Gram及旧权/P02/D/σ/K3/U0/�
 
 旧firsthead e6d789直接使用错误Rbar。由此而来的H1关闭/首头单位/三生成/旧P6、C6、H42、C5与完整583等原题推论均撤回；旧矩阵本身的精确运算和失败仍保留，不改执行历史，不向新模型转移单位。等单值compact三列也是直接消费者，其后继原结论同样按来源暂挂。旧独立raw Gram链继续逐项分类，不能按日期一并判定。
 
-正确Phi旧闭支/C37/H48/λ³/幺模6×30与W71保；ab032d同Q尾冻。W71(u69,Q36,total71)/1432项QQ单不可约含Δt0，配C37双次36/19给权长2607/七原15642含幂零，非空性。Δt=旧单位·PΔ首一Q²四次；u0真四式24457、ν双向参数及全部旧U拉回已付，头零长≤1152。新[整PΔ原纤维输入](notes/2026-11-29-unit211-Phi-zero-beta-zero-mean-t-head-quartic-entire-rational-curve-original-fibers-8542-input.md)32198cca/2fd26e3未执行：同ν真七原，新Bq纯λ²与E2固定四列一伴随，全QQ因子保重；每整个Kφ同λgcd后保真qt与所有七原基倍，固定1,N_D,…,N_D^dim；成功必须普通QQ[ν,λ,t]七原分子+φ身份返，primary幂提升。120s/1GiB/外135唯一首次，不再生旧C37/H48/W71，不倒D；未返全域保。
+正确Phi旧闭支/C37/H48/W71/λ³及幺模模型保，ab032d同Q尾冻。新[整PΔ原单位与全β长度7821](results/R150-appendix-unit211-Phi-zero-beta-zero-entire-mean-head-quartic-exclusion-and-length-7821.md)：32198唯一0.320443559秒/29260KiB/0，全新Cν=64φ24单QQ不可约重1；wholeK24同λ一次gcd、真free2全部14原列rank2，固定目标1在普通QQ[ν,λ,t]中七原分子+φ乘回，0.279425秒全返，全部嵌入/重数保。合旧u0真24457/双向ν参数得1∈(E2,E1,N1,Be,Bo,PΔ)，E3/NV末乘子为0；故Δt在原五式商为单位，不是裸A unit。全β t=−g/Δt与首一λ³真free3覆盖，旧W71/C37权Artin≤2607给I7长≤7821（不含ρ/独立U0）；不称整个β空，续完整三元环境的新原条件。
 
 ### R271：更多有限联合源已成，同W实际费用未成
 

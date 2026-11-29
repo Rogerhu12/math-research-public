@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** b4dee14b54efd47e6006670dffa07968f1b70ca8（2026-11-29T01:29:16.878077+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** 767da78b915f41fe0a8579aacd2bbadc59c09537（2026-11-29T01:34:54.687947+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE状态按用户授权已更新并复核；私有核验回执保留在私有工作范围。
 - **执行环境：** 23:50 UTC本地恢复，旧进程均结束，回终端git；β0原72392B回执已只读找回且SHA2847完全一致，数学不重跑。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-f0-full-NV-actual-2675-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-PDelta-actual-2680-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -31,14 +31,14 @@
 - S0/Lt0全闭：615次QQ覆盖与全部退化面；9d0c真163.601秒/0，源/回执/旧失败保总定理与归档。
 - 一般LS保(Pf,Pt)非同时零、Δ0的Φ，四值二次/三一次、六投影/四Gram仅必要。自由f/t低NP/jet原身份已成、η余项全保；新9自由变量原N4三个ell缩放短式全返，6ms/359乘/9零差，无mean/W/Phi假设或逆。原失败保档。
 - Delta0/W对ell首项零整支(u=1/2,Q=2)已闭，W0可付u(Q+2)−2；W0整k=−1线已闭，末非约化域原D=0，可付k+1。原完整98/12次覆盖、整域返回及实测源3769e6d6/43393adf均在正文。
-- **W旧闭支/≤616824、b0≤23088保。** µ/Gram及旧权/P02/D/σ/K3/U0/λ/dZ/t/f−u已付；µ/G36/f/A1unit未付。µ7a1f/f0两旧尾/A1七域尾冻，Γ平方头保。新[f0完整NV实际](results/R150-appendix-unit211-W-b0-f-zero-full-NV-same-sigma-seven-original-scalar-104.md)：a99唯一4.609108秒/45684KiB/0，全七原终端/实分母返，规范F104(u61,k71)/3226项，仅必要支持，Bv0保，无投影/因式。A1新53760785完整NP/15新核唯一首算中，不接旧35/七域。
+- **W旧闭支/≤616824、b0≤23088保。** µ/Gram及旧权/P02/D/σ/K3/U0/λ/dZ/t/f−u已付；µ/G36/f/A1unit未付。µ7a1f/f0两旧尾/A1七域尾冻，Γ平方头保。新[f0完整NV实际](results/R150-appendix-unit211-W-b0-f-zero-full-NV-same-sigma-seven-original-scalar-104.md)：a99唯一4.609108秒/45684KiB/0，全七原终端/实分母返，规范F104(u61,k71)/3226项，仅必要支持，Bv0保，无投影/因式。A1新53760785完整NP/15新核首算已完，回执待独立登记，不接旧35/七域。
 - **Q=1−u整个原图已闭，全局付u+Q−1。** 全QQ/模根/三整域返回、准确源和冻结失败保总证及归档。
 - **旧D≠0值图等权b=c全闭，仅该图付ell−u；W另付k+2/Q−2。** 824次覆盖及末m半QQ单位保总定理/归档，旧600秒门不重放。
 
 - **一般ell=0全闭，全局付ell。** 全三头/1146覆盖及全部余域源保总证归档，不加W/Q边界，不重放。
 - **旧D≠0图T0=0全闭，仅该图付T0。** 完整QQ4原48×35返1/旧源保档；一般头仍2u⁴Q(Q−1)³M²ell·T0(J−Q)，不传h=k。
 - **h=k错链撤回，整Δ0/ellhalf闭。** 权像维数≤1/8184保。新[完整NV–Loww91及Δ余图恢复](results/R150-appendix-unit211-hk-complete-NV-Loww-original-norm-91-and-Delta-open-two-source-quotient.md)abd714唯一8.428479614秒/0，P(72,19,9)/总91原两源返；AΔ[t]/(NV,L)=AΔ/(P)，t唯一、明列单权纤维≤2且约化，U0另计。权共同分量/原空性开。
-- **Phi错链冻，旧真闭支保。** C37/H48/λ³/幺模6×30及W71成；ab032d尾冻。W71(u69,Q36)/QQ单不可约，与C37给权长2607/七原15642非空性。PΔ四次曲线/u0原24457/ν双向参数成，头零长≤1152。新[整PΔ原纤维首次](notes/2026-11-29-unit211-Phi-zero-beta-zero-mean-t-head-quartic-entire-rational-curve-original-fibers-8542-input.md)32198cca未执行：Bq与E2固定四阶/全QQ因子/同λ及真qt全部七原理想，正D目标和普通QQ+φ末返回；全部未返整域保。
+- **Phi错链冻，旧真闭支保。** C37/H48/W71/λ³保，ab032d尾冻。新[整PΔ头零闭合/全β长7821](results/R150-appendix-unit211-Phi-zero-beta-zero-entire-mean-head-quartic-exclusion-and-length-7821.md)：32198唯一0.320444秒/29260KiB/0，Cν=64φ24重1，整K同λ一次/真free2全14列，目标1普通QQ七原+φ全返；实际E3/NV乘子零，五原已付Δtunit。u0/参数逆与幂零保；全β真free3包络×旧权2607⇒≤7821，非全β空。
 
 ### rankH3原ess6
 

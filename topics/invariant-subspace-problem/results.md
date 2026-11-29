@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [整三均值头四次曲线原单位、Delta 全图恢复与长度 7821](results/R150-appendix-unit211-Phi-zero-beta-zero-entire-mean-head-quartic-exclusion-and-length-7821.md)：32198 唯一 0.320444 秒，Cν24 全域原 1 及普通 QQ+φ 末返回；五原已付 Δt，真三元包络将全 β 七原长度收紧到 7821。
+
 - [f0 完整 NV 同 σ 四列的实际七原返回与纯权 F104](results/R150-appendix-unit211-W-b0-f-zero-full-NV-same-sigma-seven-original-scalar-104.md)：a99 唯一 4.609108 秒/45684 KiB/0；完整七原与实分母，规范双次 61/71、总次 104/3226 项，仅必要支持。
 
 - [A1 完整加权 N/P 原条件与十五新子式首次输入](notes/2026-11-29-unit211-W-b0-A1-positive-full-weighted-NP-fifteen-new-minors-mod1009-8542-input.md)：53760785，六原、真二元八列、每代表含新 N/P；固定 cross(Lb,N1)/cross(Lb,PS)，旧 norm(Lb) 及七域不生成。未执行。
