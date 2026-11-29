@@ -297,3 +297,5 @@
 - [R931：四真实球面透镜与两整可展帽](R931-four-mirrored-spherical-lenses-realize-two-complete-developable-caps-with-common-end-poses-on-a-signed-radial-shoulder.md)：真实四lens全SE(3)时钟付两整盘、共同两端pose和隔离子域r1，whole held>7.02、D0<32.9；原指定中央/帽组合现由R935排1e−6+reach完成，不能冒全肩可解。
 
 - [R933：旧负Gauss瓣与完整母线强迫整平帽刚性](R933-negative-Gauss-lobes-and-complete-rulings-force-the-entire-R915-cap-to-be-rigid.md)：对原R915类初g/刚性正K腔，整闭Gauss degree加真guard扩展的完整可展母线强迫平帽单一刚体；排该旧边界族，不给1e−6正底，也不排新signed输入。
+
+- [R934：真双侧等距领口、帽端分数迹与正岛逆](R934-exact-two-sided-shoulder-collars-the-fractional-active-cap-trace-and-a-positive-island-inverse.md)：原R930真实mouth/cap各有局部精确全Gram场；活cap自然径宽cτ²ᐟ⁵，Q真迹含7/6幂，正K岛仅付加权Dirichlet逆；两端全接合、零点/变号接口和全法管尚欠。
