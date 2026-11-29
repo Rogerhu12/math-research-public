@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜unit211特殊Z与活动简单根的指定节点配对排除。** [完整证明](results/R150-appendix-unit211-Z-zero-infinity-active-simple-root-node-pair-exclusion.md)：真实T-polar与完成节点环迫T分歧；两组原A二jet给二次/三次QQ互素证书，保关联图厚度及∞降头。只排pa2下node(Z,T)，别处node/cusp与(1,4)保留。
+
 - **2026-11-29｜degree2两真三次头单位与原剩余二次环境。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-individual-cubic-heads-and-residual-quadratic-divisor.md)：两原CC/CD直接给wC,wD逆；D2避五支撑点并准确首一，真16P在其中给同点三次关系。V非单位例外每几何纤维至多一约化点且为共同平移像；保norm零面和底参数厚度。
 
 - **2026-11-29｜unit211特殊Z的两个真实中心线及亏格二外根排除。** [完整证明](results/R150-appendix-unit211-Z-zero-infinity-two-original-center-lines-and-genus-two-external-root-exclusion.md)：完整P/N与自足导子界迫另一个非活动简单根T分歧；逐行K逆得到两中心线，Hankel三阶子式以保头Gauss和Sylvester伴随返回QQ普通单位。仅pa2、Z0/∞、T非活动，保(1,4)/活动T/原U图外。
