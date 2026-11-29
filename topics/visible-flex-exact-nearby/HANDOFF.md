@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 11:30:40 UTC。
+维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 11:32:01 UTC。
 **总任务未完成，继续推进，不等用户回复。**
 
 ## 规则、接手与环境
 
-终端恢复后已用partial clone、必要小文本sparse检出，公开pull/规则已读 fcda481569a188f55e4cca4927506eee910e8141；根/topic blob分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库pull/根已读 ed86df84f6e938800b34f0ce51cb5a0287b7b9ab，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
+终端恢复后已用partial clone、必要小文本sparse检出，公开pull/规则已读 6a7783aafce8f6766a372b300f2bc11a81a970a0；根/topic blob分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库pull/根已读 36496b3afb8bb2a5cf9bff928bcaf9609a5362df，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
 每次pull（至少每小时）核两库根及topic规则、只读差异。子代理全部显式gpt-6.2-astra/ultra。新结论有完整证明才进results，逐条推送，禁止force；非快进立即rebase再推。终端不可用时按根#8只传<100KB完整小文本，以新父树非强制快进直至成功。
 此前私库索引/稀疏操作137且系统executor不可用，已以GitHub小文本持续推进。11:22 UTC系统恢复后重新partial clone，仅检出必要小文本，恢复终端git；共享磁盘紧张，不下载可再生大载体。详见[接手与TC三段续算](notes/2026-11-29-takeover-and-TCF-three-gaps.md)。不公布令牌，不上传可再算大数据。topic≤200000000B、H<10KB/open<30KB/Markdown<100KB；原不可重跑目标及全部旧false/unknown保持。
 
@@ -40,3 +40,5 @@ Zdef6a71cb8109b095cd242823d181e7c1ef525355b9b90bf8c59f88668b68231d04。
 - **R150-E193-ENTRY首次入口**：[全原1424胞元的signed能量合同](notes/2026-11-29-R150-finite-signed-low193-energy-contract.md)。四个不相交shard，各356格；同21旧载体/18校核/29same-operator、全193 signed A和真r*，不重原flow/MSS目标。先验完整192主子块及九个同一全局mean profile测整193，Arb H−LLᵀ与原mean signed Schur有向验证；跨profile不拼，实际全覆盖正门后才授TF hybrid的对应BVP逆。全DF/CFB/finite-high/ρ桥/七ports仍独立；新run待接收。
 
 - **R150-E193-YAML启动修复**：46256637094/1在workflow解析时失败，0 job/0科学；pip行含冒号改为YAML folded block，原脚本/参数/四分片全不改。新首科学run接收中。
+
+- **R150-CS2已证明**：[selected帽两独立mean/实际span二阶](results/R150-nonlinear-cap-independent-means-and-selected-span-Hessian.md)：真SCAP整体C²到O470；normalized L²×A0相对同点fixed-f曲率Hessian的完整高度反馈<2^-8754350，保B/Cmean、long holonomy和无衰减积分span。世界位置和core仍独立。

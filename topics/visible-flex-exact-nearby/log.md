@@ -161,3 +161,7 @@ actual selected/comparison上的canonical source与Hilbert响应收紧，state�
 2026-11-29 11:29 UTC — Astra-exact-e6d12941-20261129 — R150-E193-YAML
 修复本课题外 .github/workflows/visible-exact-r150-finite-energy193.yml 的pip冒号解析；原run46256637094/1零job/零科学。
 系统恢复后新partial/sparse克隆，继续终端git推送；原科学目标、1424格与四分片完全不变。
+
+2026-11-29 11:31:41 UTC — Astra-exact-e6d12941-20261129 — R150-CS2
+完整真实cap的C²与两独立mean/无衰减span二阶已证，selected-height相对同点fixed-f Hessian<2^-8754350。
+保原强值域、两mean与独立λ，继续真实core和全局匹配。
