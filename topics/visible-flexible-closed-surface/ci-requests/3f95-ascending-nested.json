@@ -1,7 +1,7 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
   "source": "771c6d0bb28b359e80c22c67fb398f355b1e6bb3",
-  "workflow": "be1c86d74ddd98093521db6c579b3a8d648d7255",
+  "workflow": "b7f0bde9692d3fc474f9e5561e30f39fb470e297",
   "original_parent_run": 46312880134,
   "field": "ef4ace5203db8b066a7314ee1041829638e2a5d7a8d18d8b93d64557a033714b",
   "target": "a1b9686566539dd1d595ff96608057b969af516f55af9f0efa0e5b16e7da36e0",
@@ -16,5 +16,7 @@
     ]
   ],
   "steps": 16,
-  "temporary_only": true
+  "temporary_only": true,
+  "previous_run": 46314336739,
+  "repair": "A stale archive pin omitted the new solver; read the exact source SHA from this trigger request."
 }
