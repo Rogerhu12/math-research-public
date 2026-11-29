@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R150/Phi：两个新原范数、已返非零余式与七原长16992](results/R150-appendix-unit211-Phi-zero-beta-zero-two-original-norms-nonzero-remainder-and-length-16992.md)：唯一120.048秒/−14，两范数全返；N3/H非零23余式与H不可约性已足证互素，权长2832/七原16992。最终Bézout与cover未完成，全部原纤维保留。
+
 - [R150/Phi：原三矩幺模二次化与精确6×30呈示](results/R150-appendix-unit211-Phi-zero-beta-zero-unimodular-moments-and-exact-six-by-thirty-original-presentation.md)：显示旧单位v2−cJv3，原E2/E3/NV双向换首一三次/E2/rW；五seed全六基原倍精确呈示七原商，J^6⊆Fitt⊆J，全部首项零与幂零保留。
 
 - [R150/W：整个A1零图的r0单位与显式整数Bézout](results/R150-appendix-unit211-W-b0-A1-zero-r0-unit-and-integer-bezout-exclusion.md)：完整r0零面由W恢复ell=m=u/2，已付ξ给t=2；原均值二次与NP/b0四次的整数终端为1580，排除全部该面，未扩到整个W。
