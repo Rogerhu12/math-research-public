@@ -1,14 +1,14 @@
 {
-  "message": "ISP: classify the degree-three nonzero-moment charts and pay a sixth-power collision bound",
-  "parentCommit": "7250cb40d5aec9c7bab5e983c75fe7d7fcd1d721",
+  "message": "ISP: close the entire actual five-coordinate tangent association at special Z with active simple root",
+  "parentCommit": "faaa8864231b55074d7d772e48687950be532f9b",
   "rulesGitBlobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
   },
   "allowedPaths": [
-    "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-nonzero-moment-interpolation-and-sixth-power-collision.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-degree-three-nonzero-moment-3430-8542.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-degree-three-nonzero-moment-3430-8542.md",
+    "topics/invariant-subspace-problem/results/R150-appendix-unit211-Z-zero-infinity-active-zero-root-entire-five-coordinate-cusp-exclusion.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-special-Z-entire-cusp-3435-8542.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-special-Z-entire-cusp-3435-8542.md",
     "topics/invariant-subspace-problem/HANDOFF.md",
     "topics/invariant-subspace-problem/open.md",
     "topics/invariant-subspace-problem/results.md",

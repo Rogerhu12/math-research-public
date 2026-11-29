@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-degree-three-nonzero-moment-3430-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-special-Z-entire-cusp-3435-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧≤616824/b0≤23088、µ等unit/HN0真4/44；e207撤及JN/edaf/fea786/38abb4尾冻保。真J/8jets/9余、全左核、双碰撞及本U-atlas A分歧整scheme闭/两开覆盖保档。特殊Z-pa2外部T、活动T的node(Z,T)闭；别处node/cusp均留。新[(1,4)型A=0/∞几何排除](results/R150-appendix-unit211-smooth-one-four-type-excludes-zero-infinity-double-activity.md)：真实Segre四截面W=H0(O1)⟨g0,g1⟩，两独立F/G的2×2一次行det非零则gcd≤2，det0的完整UFD分解则gcd4；原kA/dotkA在0/∞齐次gcd恰3，矛盾。无需A分歧，真原线性系未扩张；只指定几何型，不外推相对束分解/非平坦单位。继续活动T的别处奇点、其它A浸入及U图外。
+W旧≤616824/b0≤23088、µ等unit/HN0真4/44；e207撤及JN/edaf/fea786/38abb4尾冻保。真J/全左核/双碰撞、本U图A分歧、特殊Z外根/node(Z,T)及(1,4)A0/∞闭保档。新[Z0/∞且T活动时整个五坐标切向关联闭](results/R150-appendix-unit211-Z-zero-infinity-active-zero-root-entire-five-coordinate-cusp-exclusion.md)：R5c=0旧split核κ的显式逆给原(S−Z)(S−A)²(S−B)(S−C)=0；A用旧整证，Z用真实2A+B左逆，B用U′旧unit，C用两完整K乘法余式/判别式Q2-D4或Q2-D6 QQ互素。所有精确面unit后乘回原平方因子，保全厚度/∞/降头；不需pa2。若pa2，现只余别处node及四坐标cuspT，尚未排空；U图外全留。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 
