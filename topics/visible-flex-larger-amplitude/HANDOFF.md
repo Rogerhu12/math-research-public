@@ -40,3 +40,4 @@ R850在原R846同场加两整真帽disk/全.006平唇，任意帽高与整腰/�
 <!--run82-entire-periodic-temporal-lips-->82 [实测](notes/run82-entire-periodic-temporal-lips-46219235403-1.json) 双README真pull 36f0a861e8697f2213738034783a9ee4196d9878
 <!--run81-compressing-caps-active-sectors-->81 [实测](notes/run81-compressing-caps-active-sectors-46219087531-1.json) 双README真pull 0b6ea4110651abc6c94433f2f898b519d42ebad8
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull d9f0c6c1c6abcd9324912dc9c8bf7c7e700a3f60
+<!--run83-global-positive-density-lips-->83 [实测](notes/run83-global-positive-density-lips-46220041059-1.json) 双README真pull ab681114eb6c7a3363b42ab6f15f03d3caba34cb
