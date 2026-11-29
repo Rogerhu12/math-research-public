@@ -49,3 +49,11 @@
 - root亲读R1257完整KS/norm/六层返回，β_A确为12Ha的原logarithmic源；q-exp原则给整个Hecke等式(N/p)σ₁(N)，完整new deck投影杀β本身，但不杀带非平凡乘子的β_T。剩余∞行/实际Q闭合/共同根都未宣已付，继续真Bol同源源。全文纸面，无数学程序。
 - R1393已API推a903fc78e932ef2dc940ea83b19f93e61e4d1fc4，父/两README已核d5fff1e4cce1d73868de38716eb1e96b3bf2ad46（15:27:53Z），首次租约成功。H/open与接近90KB的自身log逐字归档，当前log保最近五轮和新轮；15:31终端仍unavailable，真实pull边界如实保留。
 - 本push规则：2026-11-29T15:40:26Z读取main 73307b558b7c51490664ea8195324382fae1a81f，与前次已核版无本课题/两README差异；根规8小文本API，force=false且expected_sha租约，冲突立即读新头重建；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1395 原两加权迹与Lang字符
+
+- root全文纸核4dbd1dc4f42af28caa962fff048d45b5c5b87e12并亲读R1380原文：R递推、两截段Lucas消项、第四端仅e0及β₄=4δ²K₄逐项校准；未以更高Cartier槽为额外假设。
+- Dixon三个原函数的零极、pth差空间、反射与A的原O相位全部核；同一Fp点集的两Fourier和保P(1)、P(1)J(1)两个单位，不删O。Lang三次根由真弦乘积、全纤维除子和有理二挠二阶展开确定，χ群律及全部留数无缺位。
+- 原TχF_Q和Tχ⁻¹F_Q的一阶值按原有限V幂和纸算，首式确非零；TχΨ=−H₊^p的负项和字符给全函数等式。这并未给原e/K₄同零矛盾，O1继续具体Lang/Fermat源。全文纸面，无数学程序。
+- R1394已API推a65196a91bc1ebb26005169bb4d274c6f64fcf8c，父/两README核73307b558b7c51490664ea8195324382fae1a81f（15:40:26Z）。15:51及15:52终端仍无环境，小时真实pull受阻；15:52远端3f7466a2b2573c8c47803332fe21ad35e71c898f无两README/本课题差异，API检查未记作pull，最后真实pull仍14:51:43Z。
+- 本push规则：2026-11-29 15:55:55 UTC读取main 25469374511036b888ec66c221bd7f93f1debf9a，与前次已核版无本课题/两README差异；根规8小文本API，force=false且expected_sha租约，冲突立即读新头重建；首次ref返回UNKNOWN后即读新头，确认仅他课题两提交且本课题未发布，重建后重试；API未充作真实pull，主目标OPEN。

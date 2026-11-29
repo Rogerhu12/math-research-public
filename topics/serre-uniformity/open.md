@@ -77,6 +77,8 @@ R1385原Ψ群A_p、∞惯性C_p⋊C_m/下跳m+1，全部p条E[3]仅diag；原π^
 
 [R1392](results/R1392-original-translation-tensor-and-bidegree-apolar-corank.md)：原a=(V−v)/U、b=(V+v)/U给光滑(2,2)式J=su w²−u²rw−2vs²r²。真实全平移张量K=(b(P)−b(T))^p F_Q(P+T)在H=L(pO+pQ)两条p链上恰秩2p−2−6d；原R1305常数尺度已付。等价地原apolar矩阵f↦𝒟_J(Jf)的核维恰2+6d，原e/K₄同零 iff该维≥14。三项系数及全部边界保留；仍须证明核维≤8。
 
+[R1395](results/R1395-original-weighted-elliptic-traces-and-Lang-three-torsion-kernel.md)：原e=(va₀c/C)H_k；e0时K₄=−64κva₀⁴c S/(δ²C³)，S=ΣH_jH_(j+k)/j。Dixon三原函数的全部pth差和A=−36γ²/δ已锁，两有限有理点加权和必须保O单位项。实际Lang π=1−F核的H₊³=Vπ−v，全部简单极/χ留数给原两和单Res_O式；同Miller输入χ一阶非零、χ⁻¹一阶零。仍未排原两读数同零。
+
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 
 R1179与R1154/61、R1135及R1127/29原全部good-mask、CM α/isogeny尺度、p进carry、两twist共同z及全Cartier/Bol/Fay沿[逐字前态](open-archive-2026-11-29-before-ML-logarithmic-boundary.md)和原文。保principal、全部低卷积、Euler/Bernoulli零因子、同h的其余SS/Y根trace与共同纤维；不反除零值，不由跨盘单位推盘内注入，真实向量场闭性/高度/像排除仍待。p1019及旧有限窗口永久不扩扫。

@@ -224,3 +224,5 @@
 ## 既往索引
 
 [此前完整结论索引（逐字保存）](results-index-archive-2026-11-29-before-three-torsion-Fourier.md)，继续包含其更早归档入口；所有旧结论、边界与未付条件均有效，不重做已登记窗口。
+
+- **原两读数的有理点加权和与真Lang三挠核（已证明）**：[R1395](results/R1395-original-weighted-elliptic-traces-and-Lang-three-torsion-kernel.md)：原e=(va₀c/C)H_k；e0时K₄=−64κva₀⁴c S/(δ²C³)，S=ΣH_jH_(j+k)/j。Dixon三原函数的全部pth差和A=−36γ²/δ已锁，两有限有理点加权和必须保O单位项。实际Lang π=1−F核的H₊³=Vπ−v，全部简单极/χ留数给原两和单Res_O式；同Miller输入χ一阶非零、χ⁻¹一阶零。仍未排原两读数同零。
