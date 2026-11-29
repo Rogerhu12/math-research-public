@@ -152,3 +152,6 @@
 
 
 **R1081：普通Frob真两轨与唯一混合单点已证明**：实际辅助CRT使gcd(p−1,q−1)=2；普通ν的真两轨和同负号把完整v_p精确化为U(β(A+C))_p的单位次幂。坏迫同一单值p²幂；全16标仍保留。一般局部幂不推K^ab全域根，指定mixed非幂仍缺。 [完整证明](results/R1081-cm7-ordinary-single-mixed-point.md)。
+
+
+**R1083：四次真端点q因子与conductor-q toric已证明**：原两CM finite types的完整Borel积分给αq=(q+1)^−2，活动βq=q/(q+1)^2，αq/βq=1/q；middle为0，端点全局函数仍在。仅局部Hermitian整式，不推原导数非零。 [完整证明](results/R1083-quartic-endpoint-q-factor-and-toric-test.md)。
