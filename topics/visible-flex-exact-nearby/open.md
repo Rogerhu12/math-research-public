@@ -177,3 +177,5 @@ TRC/HFI局部和Laurent闭二形刚性不满足最终验收，继续新输入。
 **R150-H65MEAN**：同actual全正侧high65↔独立mean完整含外无限列返回<.003988，逆<1.00401；真正只余128非均值径向Schur，未删端口或低匹配。
 
 **R150-ROOTMEAN**：真负annulus e_z·X>.397，物理C常数quarter-angle Schur>.537；两真实周期片匹配B/P⊥C即全C匹配，误差完整式(6)保。任意受迫试探外mean仍独立。
+
+**R150-GAUGE-ENTRY**：首次低频n≤64实际连续partial trace gauge，全部真实反射/有序primitive/mean及原七端口保，等待actual门。

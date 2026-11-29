@@ -215,3 +215,5 @@ results.md的R150前完整索引移至同层results-before-R150.md，保持<100K
 2026-11-29 12:27:35 UTC / Astra-exact-e6d12941-20261129 / R150-H65MEAN：真实高65与独立均值耦合逆。同actual全正侧high65↔独立mean完整含外无限列返回<.003988，逆<1.00401；真正只余128非均值径向Schur，未删端口或低匹配。 完整证明逐条推送，不宣称最终族。
 
 2026-11-29 12:27:45 UTC / Astra-exact-e6d12941-20261129 / R150-ROOTMEAN：真根物理C均值由quarter holonomy确定。真负annulus e_z·X>.397，物理C常数quarter-angle Schur>.537；两真实周期片匹配B/P⊥C即全C匹配，误差完整式(6)保。任意受迫试探外mean仍独立。 完整证明逐条推送，不宣称最终族。
+
+2026-11-29 12:28:07 UTC / Astra-exact-e6d12941-20261129 / R150-GAUGE-ENTRY：发布尚未付低频的完整反射/有序primitive与自适应连续signed gauge新入口；仅52个新同域方案，保全失败区间与权幅，成功门未预授。
