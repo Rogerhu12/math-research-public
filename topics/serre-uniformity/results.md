@@ -1,5 +1,7 @@
 # 结论索引
 
+- **固定Legendre单位线与真实第一位提升（已证明）**：[R1287](results/R1287-original-fixed-Legendre-unit-line-and-first-lift.md)：五个固定S3域H中Cl(H)[p]=0；Minkowski给三次域h≤28，实际CM单位用范数/判别式界排全部p>37指数例外。故原有序交比[x_F]=c[x_A]、[1−x_F]=c[1−x_A]，唯一同一c∈Fp贯穿六标记及三p位。真实l(u)=(u^p/σu−1)/p给Tr(z^p l(x))=−Σz^i/i及首提升的精确仿射线；保c=0、b=0和trace退化，不能由模p²同余推出CM。
+
 - **原两jet的第二椭圆商与分离留数（已证明）**：[R1286](results/R1286-original-second-elliptic-quotient-and-separated-Fourier-residues.md)：R1278原P完整等于Padé靶的倒数齐次化；同一genus4上第二degree3商给H₊=(δα)⁻¹η^(−p)Ψ₂，无未知p次幂。第四源在二挠点只留K₄简单极、三挠点只留e的三级极；全相对Frob和常数明确。由真三挠平移的安全高阶误差，原e是单位倍Σbinom(4N+3,i)²，K₄为同一c_i向量的全部定权非对角自相关；未删其余项，非同时零仍待。
 
 - **虚类数一固定严格辛2p模型与分母范数（已证明）**：[R1285](results/R1285-original-fixed-Heegner-full-symplectic-two-p-model-and-Tate-norm.md)：虚二挠h=1的五域中，同一有理扭F严格辛F[2p]≅A_d[2p]，固定CM参考Δ_A=−d³，且Δ_F=−d³B^(2p)、N_F=d²radB。原分裂分母ℓ=(s+px)²+dp²y²≥(d+1)p²−2p+1，保x≡y(2)、y≠0和同一符号。完整S3域为固定导子二环类域；非整j与惰性分母仍未排，继续消费固定标记。
