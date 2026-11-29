@@ -1,0 +1,347 @@
+{
+  "utc": "2026-11-29 21:47:58 UTC",
+  "method": "Entire natural job with upload and post steps completed before each unique first log read. Complete literal native outputs, full decoded original logs and official metadata preserved. No scientific evaluations.",
+  "runs": [
+    {
+      "prefix": "r827Actual171",
+      "jobs": {
+        "jobs": [
+          {
+            "id": 141481089147,
+            "name": "research",
+            "status": "completed",
+            "conclusion": "success",
+            "run_id": 46305917427,
+            "logs_url": null,
+            "steps": [
+              {
+                "name": "Set up job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 1
+              },
+              {
+                "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 2
+              },
+              {
+                "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 3
+              },
+              {
+                "name": "Authenticate the successor and every retained original binding",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 4
+              },
+              {
+                "name": "Record the original allocation before receiving the verified donors",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 5
+              },
+              {
+                "name": "Verify the complete request, original source closure and historical kernel transport",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 6
+              },
+              {
+                "name": "Prepare pinned flat upload before receiving all native data",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 7
+              },
+              {
+                "name": "Receive the naturally completed and fully pinned R791 material artifact",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 8
+              },
+              {
+                "name": "Authenticate both immutable originals and preserve native donor documents",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 9
+              },
+              {
+                "name": "Mount bounded verified ancestor copies and open one real member from each",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 10
+              },
+              {
+                "name": "Recover every native object and all three actual donor receipts",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 11
+              },
+              {
+                "name": "Pull current rules and solve both complete R827 material representations",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 12
+              },
+              {
+                "name": "Close immutable donors and keep their actual reads and final disk accounting",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 13
+              },
+              {
+                "name": "Locate received scientific files on every exit",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 14
+              },
+              {
+                "name": "Preserve every source member, complete endpoint Jacobian and exact next operation",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 15
+              },
+              {
+                "name": "Retain the received native files when restoration stops",
+                "status": "completed",
+                "conclusion": "skipped",
+                "number": 16
+              },
+              {
+                "name": "Preserve original donor and metadata receipts",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 17
+              },
+              {
+                "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 33
+              },
+              {
+                "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 34
+              },
+              {
+                "name": "Complete job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 35
+              }
+            ]
+          }
+        ]
+      },
+      "first_read_utc": "2026-11-29 21:46:56 UTC",
+      "native": {
+        "path": "topics/visible-flex-new-mechanism/computations/r827-actual171-complete-original-source-speed-return-20261129.json",
+        "blob": "65e4f8915b00661e9ba17c493cff9711c16246ba",
+        "bytes": 5581,
+        "sha256": "424ea2159c570939b8f60f8d8a10ff8bed97ff37b230826736686842ccebad06"
+      },
+      "original_log": {
+        "path": "topics/visible-flex-new-mechanism/computations/r827-actual171-complete-original-source-speed-return-20261129-first-complete-natural-job.log",
+        "blob": "ee3cb2d301f7d9abc7e06b1696f84192608589a5",
+        "bytes": 910137,
+        "sha256": "eee4c7d90baa169235429a132c39087fb5cafc1a0ef5e3b34b4e7b92baed79a8"
+      },
+      "artifacts": {
+        "artifacts": [
+          {
+            "id": 15330911472,
+            "name": "r827-148-source-and-donor-receipts-46305917427-1",
+            "size_in_bytes": 23415,
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15330911472",
+            "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15330911472/zip",
+            "expired": false,
+            "created_at": "2026-11-29T21:36:42Z",
+            "expires_at": "2026-12-29T21:36:42Z",
+            "updated_at": "2026-11-29T21:36:42Z",
+            "digest": "sha256:9ab459caf681a6afe6a1b400eedf55e69c51c24d7b25072fe868358e91d3bdd4",
+            "workflow_run": {
+              "id": 46305917427,
+              "repository_id": 1457408986,
+              "head_repository_id": 1457408986,
+              "head_branch": "main",
+              "head_sha": "75c2c8fe97b8189d68c082e8d85237e861505011"
+            }
+          },
+          {
+            "id": 15330821982,
+            "name": "visible-r827-accepted-step-and-complete-ring-continuation-46305917427-1",
+            "size_in_bytes": 75083721901,
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15330821982",
+            "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15330821982/zip",
+            "expired": false,
+            "created_at": "2026-11-29T21:36:41Z",
+            "expires_at": "2026-12-29T21:00:02Z",
+            "updated_at": "2026-11-29T21:36:41Z",
+            "digest": "sha256:248ef4fe06ce56e40c45c29dd5fab1f13dee01dffcb0d29023de4d0da1afb36f",
+            "workflow_run": {
+              "id": 46305917427,
+              "repository_id": 1457408986,
+              "head_repository_id": 1457408986,
+              "head_branch": "main",
+              "head_sha": "75c2c8fe97b8189d68c082e8d85237e861505011"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "prefix": "r906SameMaterial185",
+      "jobs": {
+        "jobs": [
+          {
+            "id": 141491269085,
+            "name": "research",
+            "status": "completed",
+            "conclusion": "success",
+            "run_id": 46309132932,
+            "logs_url": null,
+            "steps": [
+              {
+                "name": "Set up job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 1
+              },
+              {
+                "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 2
+              },
+              {
+                "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 3
+              },
+              {
+                "name": "Prepare the pinned flat artifact uploader",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 4
+              },
+              {
+                "name": "Verify every bound Python source and transitive local import",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 5
+              },
+              {
+                "name": "Install the scientific request's exact runtime for the native receivers",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 6
+              },
+              {
+                "name": "Receive the verified compact from the completed R851 metadata job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 7
+              },
+              {
+                "name": "Receive the completed R858 and R859 parent operands and both full cost ledgers",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 8
+              },
+              {
+                "name": "Recover the real first deeper-shell checkpoint, original costs and nested donors",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 9
+              },
+              {
+                "name": "Continue the same four-grid solve from its first unpaid measurement",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 10
+              },
+              {
+                "name": "Preserve the native state, full ancestor archive, new operands and cost ledger",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 11
+              },
+              {
+                "name": "Preserve partial reception and administration on failure",
+                "status": "completed",
+                "conclusion": "skipped",
+                "number": 12
+              },
+              {
+                "name": "Retain every generated scientific operand if the full native upload failed",
+                "status": "completed",
+                "conclusion": "skipped",
+                "number": 13
+              },
+              {
+                "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 25
+              },
+              {
+                "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 26
+              },
+              {
+                "name": "Complete job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 27
+              }
+            ]
+          }
+        ]
+      },
+      "first_read_utc": "2026-11-29 21:46:56 UTC",
+      "native": {
+        "path": "topics/visible-flex-new-mechanism/computations/r906-actual185-complete-original-deeper-shell-continuation-return-20261129.json",
+        "blob": "3ae19de771e13f6a7e84bf60179b0d3e8f736bd4",
+        "bytes": 8301,
+        "sha256": "e65cd5408fe8f0dda754fe38ffee2f2a9295bf919f250c1ffa9878c2a34fac66"
+      },
+      "original_log": {
+        "path": "topics/visible-flex-new-mechanism/computations/r906-actual185-complete-original-deeper-shell-continuation-return-20261129-first-complete-natural-job.log",
+        "blob": "ae2114567be112504557e0f4e21b86d9d0b36c52",
+        "bytes": 419699,
+        "sha256": "173834d573616ace10ddcdb17dd9be5287cc93e285859194b0588147e2f9208d"
+      },
+      "artifacts": {
+        "artifacts": [
+          {
+            "id": 15330539305,
+            "name": "visible-r906-177-continued-deeper-shell-46309132932-1",
+            "size_in_bytes": 2414240272,
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15330539305",
+            "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15330539305/zip",
+            "expired": false,
+            "created_at": "2026-11-29T21:42:11Z",
+            "expires_at": "2026-12-29T21:40:34Z",
+            "updated_at": "2026-11-29T21:42:11Z",
+            "digest": "sha256:33aa9f28648f51ca8c111c30a221b3d9c33ca65f41eb3c8799a32dc60772076b",
+            "workflow_run": {
+              "id": 46309132932,
+              "repository_id": 1457408986,
+              "head_repository_id": 1457408986,
+              "head_branch": "main",
+              "head_sha": "8bd9d6d61968bf71e07011a27e4791f48e6bce41"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

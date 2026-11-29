@@ -1,0 +1,54 @@
+{
+  "schema": "R932-first-public-exact-source-geometry-and-registered-solid-inertia",
+  "repository": "Rogerhu12/math-research-public",
+  "queue_session": "Astra-new-mechanism-8cdb3418-20261128",
+  "expected_readme_blobs": {
+    "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+    "topics/visible-flex-new-mechanism/README.md": "d0432faff569c8e9af7ed4809847e12880976c11"
+  },
+  "expected_private_readme_blobs": {
+    "README.md": "1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a"
+  },
+  "public_rules_read_commit": "8e9ebaca86b8c252a305bbeeb46dbaa087c3706d",
+  "private_rules_read_commit": "1ae91607026b95d313f2da2c9b17a1061e2f4c06",
+  "runtime": {
+    "python": "3.12.14",
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    },
+    "checkout_action": "11d5960a326750d5838078e36cf38b85af677262",
+    "setup_python_action": "a26af69be951a213d495a4c3e4e4022e16d87065"
+  },
+  "lanes": {
+    "R932-first-public-whole-marker-certificate": {}
+  },
+  "entry_point": "topics/visible-flex-new-mechanism/scripts/r932_first_public_exact_verification_of_the_whole_marked_world.py",
+  "workflow": ".github/workflows/visible-r932-first-public-exact-slice-and-rigid-inertia-certificate-20261129.yml",
+  "common_parameters": {
+    "config": "topics/visible-flex-new-mechanism/computations/r932-first-public-exact-geometry-and-inertia-input-20261129.json",
+    "request-path": "topics/visible-flex-new-mechanism/computations/request-r932-first-public-verification-of-the-whole-marked-world-20261129.json"
+  },
+  "scope": {
+    "ordered_pair_table": 676,
+    "first_public_verification": true,
+    "earlier_exploratory_code_and_outputs": "5f27ce0fbf3372620037ea19383317e2abc96706",
+    "applies_to": "New R932 registered starting solid and its half-turn. Full bridge strain and a closed-shell isometric family remain open."
+  },
+  "source_sha256": {
+    "topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py": "59b79ca8f5bd52ff942c5bf55c12d2c3dc508313cfbcead4cb4c3896bdb1662c",
+    "topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py": "a97334fb7004ce750c0c949469be2db21ca7a187e53b48032dba2f330cf5e8ae",
+    "topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py": "7693f9c57c7218f8a1ccc561345af85be1dedd175cf5eb26c271b7519917a2f2",
+    "topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py": "ed72eecd027dc76124b741fbbe4f886dc79cd1821dd4063af8eb2f4e15f392da",
+    "topics/visible-flex-new-mechanism/scripts/r885_complete_named_scientific_operands.py": "f558bee0d1ee8f4b4a974a9b433554e1a7da80de30395c6b330a814b23dee8f6",
+    "topics/visible-flex-new-mechanism/scripts/r894_certified_mass_energy_on_registered_tangent_boxes.py": "18fabdd15df1aeee50ec5a9ef45521db76d726a4fee258fc154465a30071e5a8",
+    "topics/visible-flex-new-mechanism/scripts/r912_displaced_circular_meridian_and_folded_sheet.py": "5471487c5f8ac87be39976910e1e08dd9612101b09cd88c1dc4e03a5751144d2",
+    "topics/visible-flex-new-mechanism/results/R932-a-visible-fixed-cap-and-an-inertia-bound-for-every-rigid-registration.md": "4e952d830e843d443323c828b61eb0a9b2d8326fb8a8de267d5543b73d16a228",
+    "topics/visible-flex-new-mechanism/scripts/r932_complete_slices_and_rigid_inertia_of_the_marked_solids.py": "37546036954eca15ef7f99777041690cd41edd57773db3289d05f259f6dd3804",
+    "topics/visible-flex-new-mechanism/scripts/r932_first_public_exact_verification_of_the_whole_marked_world.py": "8e9e0fc5fefdcc988da4ad9565a1cb956b65dc8509724d386e51cfe1c9354e1f",
+    "topics/visible-flex-new-mechanism/computations/r932-first-public-exact-geometry-and-inertia-input-20261129.json": "dd847026450214ee553f810b44cce9f80f7143c197108707d025d522b553c4be",
+    ".github/workflows/visible-r932-first-public-exact-slice-and-rigid-inertia-certificate-20261129.yml": "e58f34c73b0dc169034eee4db3b4f5b0eaf52d099e72247bf3da9b35315c9128"
+  },
+  "source_publication_commit": "853fc1e46945cd070cf5de6f4ec563fbdcda1908",
+  "source_publication_utc": "2026-11-29 21:46:33 UTC"
+}
