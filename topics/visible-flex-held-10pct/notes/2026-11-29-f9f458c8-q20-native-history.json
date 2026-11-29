@@ -1,0 +1,99 @@
+{
+  "scope": "Scalar analysis of the original saved q20 Newton history; no solver calls in the read job",
+  "source_run": 46270725167,
+  "read_run": 46279038895,
+  "read_job": 141396780193,
+  "response_sha256": "d79cf52719adf6c1b1873d559f76f19e99c131c96fd34925b128b33878105205",
+  "effective": {
+    "modes": 24,
+    "spacing": 2,
+    "quadrature": 384,
+    "steps": 32,
+    "maxIterations": 20,
+    "solveTolerance": 1e-9
+  },
+  "checkpoint_shape": [
+    145,
+    48
+  ],
+  "raw_node_count": 9,
+  "converged": false,
+  "failed": null,
+  "final_residual": 2.5061751991888343e-8,
+  "strict_decrease": true,
+  "step_counts": {
+    "1": 3,
+    "0.03125": 6,
+    "0.0625": 10,
+    "0.5": 1
+  },
+  "minA": 0.9988473357149751,
+  "minD": 0.999999253163522,
+  "max_chart_condition": 105682817554.925,
+  "selected_history": [
+    {
+      "iteration": 0,
+      "norm": 15.967903749117642,
+      "minA": 0.9988473357149751,
+      "minD": 0.999999253163522,
+      "chartCondition": 105682817508.67598,
+      "step": 1
+    },
+    {
+      "iteration": 1,
+      "norm": 0.000026938809162779375,
+      "minA": 0.9988477268193182,
+      "minD": 0.9999992531771242,
+      "chartCondition": 105682817554.925,
+      "step": 1
+    },
+    {
+      "iteration": 2,
+      "norm": 5.025688810923382e-7,
+      "minA": 0.998847726819391,
+      "minD": 0.9999992531771242,
+      "chartCondition": 105682817554.925,
+      "step": 1
+    },
+    {
+      "iteration": 3,
+      "norm": 1.0213674052179761e-7,
+      "minA": 0.998847726819391,
+      "minD": 0.9999992531771242,
+      "chartCondition": 105682817554.925,
+      "step": 0.03125
+    },
+    {
+      "iteration": 10,
+      "norm": 7.907256642084732e-8,
+      "minA": 0.998847726819391,
+      "minD": 0.9999992531771242,
+      "chartCondition": 105682817554.925,
+      "step": 0.5
+    },
+    {
+      "iteration": 13,
+      "norm": 3.946242869874289e-8,
+      "minA": 0.998847726819391,
+      "minD": 0.9999992531771242,
+      "chartCondition": 105682817554.925,
+      "step": 0.0625
+    },
+    {
+      "iteration": 16,
+      "norm": 3.2951242764030124e-8,
+      "minA": 0.998847726819391,
+      "minD": 0.9999992531771242,
+      "chartCondition": 105682817554.925,
+      "step": 0.0625
+    },
+    {
+      "iteration": 19,
+      "norm": 2.7176662276346852e-8,
+      "minA": 0.998847726819391,
+      "minD": 0.9999992531771242,
+      "chartCondition": 105682817554.925,
+      "step": 0.0625
+    }
+  ]
+}

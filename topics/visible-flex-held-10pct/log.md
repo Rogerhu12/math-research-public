@@ -377,3 +377,8 @@ Slow36+B真实run46276621039/job141389201089，head ec0915db8a59689492225c025684
 - 原χ全域初值run46280859629真实success：s06/s18全414格五点域与97BC过、RMS79.09595仍不接受；选择s18完整raw e62cf967…，保原全部g/控制/参考窗。
 - 添加课题外.github/workflows/held10-slow36-leaf-bvp.yml并扩展共同driver的--original-leaf，立即从同一完整场进入原Newton/真实DN/同g首fixed；失败保最新完整状态，不重复另跑Gwarm。
 - 原生runner真pull核双README至95fdfd34、0b8d599b，无变；宿主15:53仍无环境。继续全部原方程，不把初猜通过冒BVP。
+
+### 2026-11-29 15:59 UTC — Astra-held10-f9f458c8-20261129
+- 从正式只读job141396780193登记原q20全部20步的实质结论：连续下降、1/32与1/16小步、A/D正常、cond约1e11；原1e−9验收仍未过，不推断坏方向。
+- 添加课题外.github/workflows/held10-q20-direction.yml，只读既有完整检查点、原J与原Riccati一次、精确dyadic核全部6960行并重放第19步；零Newton更新，当前q20续算保持。
+- 继续真实新场原全Newton、完整尾与固定g精化；此诊断不作收尾。
