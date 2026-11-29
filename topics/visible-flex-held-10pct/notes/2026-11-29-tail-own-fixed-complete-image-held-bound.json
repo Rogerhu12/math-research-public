@@ -1,0 +1,61 @@
+{
+  "status": "prepared_genuine_own_complete_image_held_consumer_with_explicit_true_core_and_query_debts",
+  "scope": "R3/R54 same-complete-image source application and finite-query C0 error transfer; no new actual field",
+  "sources": [
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/held_complete_image_bounds.py",
+      "sha256": "bca2e2ce741dd340550b7396d1eca7a125faa3e14a53365e2c26959626640633"
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_complete_held_bound.py",
+      "sha256": "d8f9ebfb302b6e0c4f0c142190d58988d03c1b955e324fe4b2b310d409173f81"
+    }
+  ],
+  "proof_note": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-29-tail-own-fixed-complete-image-held-bound.md",
+    "sha256": "241b4d8c847b974d3c3c2c81ecb325617b3a8ded014185061e06a60bd2b56bc2"
+  },
+  "actual_receipts": [
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/held-complete-image-source-preparation-20261129-a/execution.json",
+      "sha256": "c5265891bda1aeefe4c9c4db8176406927df8d37a28cd77b26c7b3d12065fd45"
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/held-complete-image-source-preparation-20261129-a/command-1.json",
+      "sha256": "f49e841b0b501e52266d7d3a971ea8ff490a98551c3957fc60b67f13e213955a"
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/held-complete-image-source-preparation-20261129-a/command-2.json",
+      "sha256": "321360f1f36988758b820f3236d10395d8b773c940f7d51c24511a9715b54064"
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/held-complete-image-source-preparation-20261129-a/command-3.json",
+      "sha256": "216a33e73488694928a5076ce28c17d934f537dbb7872c2ef824d7d40c1ccb4a"
+    }
+  ],
+  "actual_source_only_execution": {
+    "status": "complete_held_consumer_source_only_checks_passed",
+    "compile_count": 2,
+    "CLI_returncodes": [
+      0,
+      0,
+      0
+    ],
+    "seconds": 0.4098337609975715,
+    "peak_rss_kib": 12544,
+    "exact_query_transfer_identities_checked": true,
+    "exact_center_argument_debt_checked": true,
+    "nonexact_or_unsupported_scalar_inputs_rejected": 4,
+    "conditional_fixture_not_an_actual_field": true,
+    "actual_source_or_geometry_supplied": false,
+    "core_instances_BVP_native_J_or_continuous_boxes": 0
+  },
+  "actual_complete_own_input_or_held_ratio_paid": false,
+  "old_R87_rational_thresholds_reused_only_to_check_API_transcription": true,
+  "complete_true_integral_Cartesian_field_distinct_from_finite_GL_query": true,
+  "same_source_angular_core_full_spectrum_full_mean_geometry_required": true,
+  "holding_fixed_exactly_for_declared_real_field_only": true,
+  "finite_query_errors_assumed_zero": false,
+  "finite_query_error_transfer_implemented_but_no_actual_uniform_error_certificate": true,
+  "full_E3_metric_refinement_or_README_completion_claimed": false
+}

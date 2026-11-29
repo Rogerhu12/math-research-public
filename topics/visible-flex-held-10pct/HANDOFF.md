@@ -4,18 +4,18 @@
 
 ## 1. 规则、授权与完成门
 
-- 最近实际pull后双README已读锚 `d74980216865d511f39b951a9e089756443addca`（2026-11-29 04:36 UTC）。
+- 最近实际pull后双README已读锚 `24be4071fde56cf7cb24e96ec753ef585a4bc9bb`（2026-11-29 04:39 UTC）。
 - 私库04:24:11.346422 UTC真pull，已读4601ac1bc44316ecf2e994ffb41b9c93cc391243；根/课题README空diff。QUEUE本会话/2026-11-29进行中；最迟05:24再pull。
 - 两库至少每小时pull；每结论单commit/push，push前pull/rebase后核双README，变更只读diff立即执行并记锚。NFF/fetchfirst/cannotlockref立即循环，不force。PAT只CLI。H<10KB/单MD<100KB/课题<200MB；§15可再生数组不进Git/Release；§12不加审批或重复门；§16新agent明确gpt-6.2-astra/ultra/forknone。已见API/Actions403不换端点规避，CLI Git正常。
 - 完成须同完整g/参数/t域的闭连通C²嵌入连续族；D=diamF0，H有内点/径≥.2D/逐点固定；不对齐δhold≥.1D、全E3含反射δE>0、全时reach≥.03D、全域全时metric≤1e−6。同g空间/频率/时间精化至机器或求解容差，多t小网格及明确严格存在差距，随后提高比例。两δ可异时；λ<1、有限pair、条件预算、源码准备不算完成。
 
-## 2. 唯一活数值：M48 第二完整J
+## 2. 唯一活数值：M48 第二网格继续验收
 
 ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129，0700普通ext4/dev65056，owner af689fae…。TTY71434，04:06:06.905159真start，PID/PGID/SID6/startticks3948850。完整command62bce07b33dd6d5b73b100e7c4686301769ce6a0203be46d865d03112083bab8/247绑定；源15a42/7633/8593保持。numeric=ROOT/M48-strict-lambda256-incremental-full-J-20261129-a/original-prefix；observer=ROOT/M48-strict-lambda256-incremental-full-J-observer-20261129-a。原λ=.256/tol2e−7/RHS8/全部均值/BC/metric门不变。
 
 [首完整CSR/QR/方向](notes/2026-11-29-design-M48-first-complete-incremental-QR-and-direction-return.md)已真返：229003维/77403014项/1579节点/145状态/48参数；1577records/6314arrays齐，首solve三全pass，normwise4.767956361909215e−26/componentwise1如实保留。此前HWM1127088KiB非最终峰；不重做矩阵。原前两Newton全步α=1已接受，完整状态1d207992、987aecfe；均非BVP接受。
 
-原第1mesh RMS约1.49e−6/BC约1.45e−11，原规则增138点→1717。新preJ2完整6a445b8dd78b539e77f7f2a3e2be859d45f55e9c0cc04493ffb30da50842c7b7比987更新；旧CSR/factor原流程真删除，新动态门RAMextra1744231818B/盘2498740224B真过，第二J节点partial已返、中点partial继续。2NPZ/2pointer原观察清单ROOT/M48-first-mesh-complete-states-preservation-inputs-20261129-a.json，14b7b2f5…，下一批保存；不能把首QR结论冒第二QR返回。
+原第1mesh RMS约1.49e−6/BC约1.45e−11，原规则增138点→1717。新preJ2完整6a445b8dd78b539e77f7f2a3e2be859d45f55e9c0cc04493ffb30da50842c7b7比987更新；旧CSR/factor原流程真删除，新动态门RAMextra1744231818B/盘2498740224B真过，第二完整CSR/QR/方向亦真返，1715records/6866arrays全齐；第3个Newton α=1已接受，最新1717点完整checkpoint177a0f51aa572473d1042440f9ce2fe106884397104b65f7ee39549a89059551比6a445更新，第二mesh最终结果尚未出。2NPZ/2pointer原观察清单ROOT/M48-first-mesh-complete-states-preservation-inputs-20261129-a.json，14b7b2f5…，下一批保存；全部仍非整场接受。
 
 完整初猜来自M40→M48真port e60ad295/N1024和全1579×145 lift3fdb8bd1/dc557266：102×4640全部六jet原门通过，共同mean/完整p/47scale/参考系数1保。此初猜与M40来源未接受。M40最终30122真0/1579点RMS1.9916984393790988e−7、BC9.444048874635187e−13过，但全metric1.2172887152626452e−6真拒；全run/raw/physical8d35/7e45/6b1c已保存。
 
@@ -31,7 +31,7 @@ ROOT/dn-work-20261129-a原installer真0；native1b47只旧编译的逐字copy。
 
 [完整时间来源v2](notes/2026-11-29-analytic-complete-time-source-v2-preparation.md)修复两个真实旧pin拒绝，五新入口0660/7746/ec7c/8db7/9cf0的10替换逆向全文同原数学。5compile/help、16来源、11组件真核同，无场/时间运行。后继用v2全链；intervals可继续64/128/256…，标量collector可自动N，但数值采样不冒全域。原make_target初始化成本保留；真积分与有限查询分层，R99允许held frame移动中心c(t)。
 
-完整held消费两源bca2/d8f9与说明已冻，root全文审、analytic独立审中；必须真own完整几何/真核心/全C3/同D，非λ标签或点位移。tail正补prefix+tail现成pair尚未包含的柱/帽/held-frame差，保同g/同atlas/同帽参数；有限pair不冒Cauchy。条件切向法线、两时点全E3与复高阶相位证明已付，未来须真实A/B/R/σ/D，不冒新own积分。
+[完整held消费](notes/2026-11-29-tail-own-fixed-complete-image-held-bound.md)bca2/d8f9已全文及独立审无具体阻断；只消费真own完整几何/真核心/全C3/同D的整像下界和H径，不以λ标签或材料点位移代付。2compile/3CLI真0，尚无实际场；有限查询E0/E1/center/rigid误差另扣，准确H只属声明真积分图。tail正补prefix+tail现成pair尚未包含的柱/帽/held-frame差，保同g/同atlas/同帽参数；有限pair不冒Cauchy。条件切向法线、两时点全E3与复高阶相位证明已付，未来须真实A/B/R/σ/D，不冒新own积分。
 
 ## 4. 已付核心参考的范围
 

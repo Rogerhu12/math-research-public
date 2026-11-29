@@ -212,6 +212,8 @@
 
 ## 4. 完整闭面与全时比例
 
+[真own同闭图的完整held两门入口](notes/2026-11-29-tail-own-fixed-complete-image-held-bound.md)：准确消费原R3/R54整像支持下界与H弦径，同实际D/λ1真圆弧/全支持系数正域/C3/11图/完整mean/帽来源再核。有限GL查询另付E0/E1/圆心/刚体误差，未冒逐字固定H。2compile/3CLI真0、0实际场，root全文核数学/两源且analytic独立核metadata/shape/缓存一致，无新数值门或重复旧样例。
+
 [完整高阶复张量的有限有理相位见证](notes/2026-11-29-tail-complex-high-order-rational-phase-bound.md)：全阶P(x)=(1+x²)^JΔI(2atan(x)/3)为2J次实多项式，P(i)抽最高aJ+i bJ；2J个准确有理半角节点均在原Ω内，保全部sine/cos及对F0定义。任一真Re/Im或独立模长排零可用原R93全E3常数，未伪造高阶own reader/新活动矩。31新代数检查真0，root全文审完整全阶证明/两源，不把有限checks当全阶证明。
 
 [同完整闭图中点终点的全E3定量分离](notes/2026-11-29-tail-own-fixed-two-time-full-euclidean-bound.md)：三阶完整张量只需C3/z反射，t=.5/1准确消未知ImA；保同0→Ω及对F0定义，Ω4/5系数132/361，以同源全R/σ/D消费原R93全pose常数。新collector保同mean/finalH/cut/全部11图来源，未拿未accepted场执行。8新有理检查真0，root全文核三源和完整证明；没有新场δE。
