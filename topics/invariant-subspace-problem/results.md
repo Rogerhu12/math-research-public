@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [外部复对称转置交织与真实稳定闭根来源](results/R12-appendix-external-complex-symmetric-transpose-sources-and-dense-range-stable-roots.md)：准亲和双向来源给同一有界平方分母、最小/最大域与原γ桥；更宽稠密像版本另付对称和交换条件。实际非局部X仍待构造。
+
 - [g0整零面六个新纯权原同Q首次输入](notes/2026-11-29-unit211-Phi-zero-beta-zero-geometric-head-six-pure-weight-ordinary-Q-fibers-8542-input.md)：完整普通八源清分母、固定六式Bézout和H正幂消头；泛型最终纯s覆盖与全部QQ常数域事前固定，120秒/1GiB，未执行。
 
 - [第一 NV 头的1009赋值分离与特征零整支排除](results/R150-appendix-unit211-W-b0-first-NV-head-1009-valuation-separation-and-characteristic-zero-exclusion.md)：全部原整性和18单位支付同点约化，min{ν(f),ν(T+uσ)}=0；特征零f0第一头整支排除，Bv0上另付µ+2σ单位，未恢复Bv单位。

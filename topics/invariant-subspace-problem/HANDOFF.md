@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 84deed13e0874e9a6df41bd47dbe8366d091a372（2026-11-29T04:22:28.192461+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** cb180a54703c3b1c23ae8ef043431e22b6d761b4（2026-11-29T04:30:24.187974+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE本会话进行中已复核；2026-11-29 04:09:22 UTC真实pull、根规矩无变，私有回执不公开。
-- **执行环境：** 03:56终端恢复后公私已重新blob:none浅部分克隆，数学未重跑；03:25 UTC元数据148148694B/11684blobs，无MD≥100KB或单件>5MB，[小回执](notes/2026-11-29-topic-metadata-size-0325-8542.json)。
+- **执行环境：** 03:56终端恢复后公私重新blob:none浅部分克隆，数学未重跑；04:22 UTC元数据148891299B/11738blobs，无MD≥100KB或单件>5MiB，[小回执](notes/2026-11-29-topic-metadata-size-0422-8542.json)。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-beta-g0-source-2895-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-external-transpose-2900-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -67,6 +67,6 @@
 
 - 原A单射/稠密像/拟幂零/非紧，普通M未知。真迹类Ky全目标稠密、核Cy⊥；每个非零像对全T循环，所有proper闭T不变L拉回=Cy⊥，此族像交点零。Cy⊥非零未付；RanKy∩RanJ0及同源Abel平方费/log→∞已付，不外推W。D非闭/固定费非localizing/闭包R无紧及MASA门冻结，未知M额外代数保持开。
 - 同源累计log费Θ(n⁵)、全尾q|pk、M有限头非Fredholm/无尾模补或幂不变闭补已付；不分裂M开，全尾不传未知限制。全C强*密度/喷射/UHF零交不付入域；指定正循环f的PXf全柱无界/C1∩Cf0/无可闭已付，普通分母路线冻结。
-- **原Haar普通格/根：** 强1/2/纯核3/4与旧费用保。全参数相位正行单奇项Schur根已闭。新[线性质量/正临界次数](results/R267-appendix-linear-schur-mass-budget-and-positive-critical-polynomial-degree-window.md)：M(h)≤q/32无保Ω也原列∞；实际||F||≤1−49/[50(q+2)]支付固定标量e^.01与保Ω。实际近压缩多项式D≤q^(2/3)/1000由L=ceil100(D+1)、logκ≤1/2000和窗口费≤log(100/99)/2归入，全部m/v/δ/相位原列∞；δ→0仍平方强*C。更高次数/不同平方/闭根及普通ISP开。
+- **原Haar普通格/根：** 旧结论/全参数相位Schur闭、M≤q/32与D≤q^(2/3)/1000窗保。新[外部转置来源](results/R12-appendix-external-complex-symmetric-transpose-sources-and-dense-range-stable-roots.md)：CX=XT准亲和、T复对称、R²=T且R∈T″给P=XXᵗ/Y=XRXᵗ、Y²=CP²及最小/最大稳定闭根；PH只为最小图核心，Sminᵗ=Smax。更宽稠密像须Rᵗ=R及[R,XᵗX]=0；m0≥1才付上一原尾。紧准亲和/便宜C⊕C不付源。实际X未构造，普通ISP开。
 - 真GR=RT+Q与全C自伴域可付P=RQ入域；q∤p的Q=FZR+KR第一阶整类已排，原q²结式/R171/Puiseux范围保档。真实gauge识别开。原第一正则器ell1时C∩UHF单位、非ell1全喷射平坦，不付另一分母的未知限制。
 - Haar解析循环闭包/真源费、同向量非对称双幂分类及解析单位多项式增长排除已付。非循环g、真实Green/紧扰动/负整数边界、未知域、同forcing/carry、子商损失及N=M开；全H稠密不传未知限制，正常态不代边界奇异态。

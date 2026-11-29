@@ -1,0 +1,15 @@
+{
+  "schema": "isp-topic-metadata-size-audit-v1",
+  "session": "Astra-ISP-8542378f-20261127",
+  "observedUTC": "2026-11-29 04:22:31 UTC",
+  "method": "GitHub recursive tree metadata only; no file payload read",
+  "topic": "topics/invariant-subspace-problem",
+  "treeSHA": "9760a3b86af07750465c54228edfc719bb619654",
+  "truncated": false,
+  "entries": 11884,
+  "blobCount": 11738,
+  "totalBytes": 148891299,
+  "markdownAtOrAbove100000": [],
+  "itemsAbove5MiB": [],
+  "byteLimit": 200000000
+}
