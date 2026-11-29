@@ -481,3 +481,9 @@ R1076 section 21 非FF后立即实际pull --rebase：公共已读f02239feb1dbe2f
 ## 2026-11-29 04:41:20 UTC：R295§27：原最短线逐素理想的真实取向边及全包约分
 
 根逐式核真实Hermitian两列、完整ℓ投影、2/17的实际升举和各Gauss分支；Kondyrev Thm3.1已由根实开核假设。原稿SHA f232ce0be23a6c73a1b42a11db3f48ccf40d5ff7b8e7662ef6f00a3ab0641894。保持原13锚及短坐标全部费用，未以消包数替代所需总高度。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+## 2026-11-29 04:41:38 UTC：R295§28：两个活类全部外素取向的精确算术角色
+
+根逐式核真实Hermitian两列、完整ℓ投影、2/17的实际升举和各Gauss分支；Kondyrev Thm3.1已由根实开核假设。原稿SHA abadaee41e50999fd4794b3cabf8c5d431a3bccbcbbb159f98924a76ded9b6fb。保持原13锚及短坐标全部费用，未以消包数替代所需总高度。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R295 section 28 非FF后立即实际pull --rebase：公共已读f4d399da16850c127ecd02f362f82e812c7057a0（2026-11-29 04:41:49 UTC），根/本题README diff为空；更新本次未发布提交并重推。

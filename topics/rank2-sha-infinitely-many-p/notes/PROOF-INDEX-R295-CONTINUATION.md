@@ -41,3 +41,7 @@
 ### R295§27：原最短线逐素理想的真实取向边及全包约分
 
 四个真实相邻格的完整ℓ平均与规范因子严格相消，给逐点取向相位。独立取向包有至少两处零和时全部约去，恰一处时只留该素方向；相位及剩余总高度继续计算。 [同编号全文](../results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。
+
+### R295§28：两个活类全部外素取向的精确算术角色
+
+真实目标格迹、完整2/17升举及横截Lefschetz给全部相位：x边为χ₋₄或χ₋₂，y边再乘ψ₀/ψ₁₇。公δ分支与v₂D=2的交换均保，留下包的总外分母仍待估计。 [同编号全文](../results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。
