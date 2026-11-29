@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-[完整前态](open-archive-2026-11-29-before-nonreal-CM-neighbour.md)保原公式/source/pins/边界；[HANDOFF](HANDOFF.md)记同步。已登记项不重算。
+[完整前态](open-archive-2026-11-29-before-moving-Fourier-rows.md)保原公式/source/pins/边界；[HANDOFF](HANDOFF.md)记同步。已登记项不重算。
 
 ## 原最低型：准确未付入口
 
@@ -42,20 +42,7 @@ R1396原c1在m=(p+1)/3的B_m：除“完全splitH且q≡1modp”外总质量O(p)
 
 [R1409](results/R1409-original-Heisenberg-fibre-as-a-cyclotomic-unit-and-adjacent-Frobenius.md)在c1原点上以带B根积盖严格识别原Heis纤维为ρ^b，ρ是显式非零εω^−1圆分单位，b与R1408完全相同；从universal缩回有限Kummer域的Δ核及小域下降都付，故原全部循环商第二提升同过 iff b=0。ρ在p当地pth iff B_(p−2,ε)=0，截断π^(p−2)首项和U_(p−1)/U_p/U_(p+1)全部尾支付；此时固定线有非平凡未歧、p全split扩张，原纤维还需b≠0。每个真实相邻splitH、q1modp位满足同一ρ^[b(q^f−1)/p]=ζ^[f(A_q j−B_q i)]，保s_B实际IA与剩余次数f。不假已知原素数的Chebotarev分布，不排c1或跳高层。
 
-[R1411](results/R1411-original-full-level-Runge-cover-and-two-CM-cusp-orbits.md)：真细模6p沿[p]连通拉回Y、两CM惯性完整范数积核给≥(p−1)/2+1有理尖轨及每轨O(p³)，原|S|≪p/logp。全部普通轴/异指标Kummer、Levin变化S、tensor/Kodaira/RR及CDT界限沿[完整前态](open-archive-2026-11-29-before-adjacent-CM-mass.md)与原文；原点非零的统一小高度仍待。
-
-
-[R1412](results/R1412-original-optimal-CM-norm-phase-interpolation-and-division-trace.md)：同一M非零p挠的范数相位由f唯一最小度(p²−1)/4读取，g达下一最小3(p²−1)/4；ψ_p真迹、原G精确高度、全部好/坏位及v(g−f)=e_q沿[完整前态](open-archive-2026-11-29-before-adjacent-CM-mass.md)与原文。单侧两费用恰满原预算，不排原点。
-
-
-[R1414](results/R1414-original-Cartan-Gaussian-inverse-norm-phase-and-oriented-height.md)：原harmonic theta/高斯核、Cartan/反射/物理转置给真逆范数相位；异二次域保证差非零，每h类只计半质量。全位O(p³)及单二元有界harmonic方案的精确否定范围沿[完整前态](open-archive-2026-11-29-before-Abel-next-p.md)与原文；改进见R1415。
-
-
-[R1415](results/R1415-original-fixed-weight-Cartan-phase-and-quadratic-height.md)：权15/14全尖jets、有理协变迹与≤p行Cramer给log|b|≪p logp；权34保真实相位，至多两核覆盖所有类。各q只失2v_q(b)、总O(p logp)，仍半质量；全位h(W_S)≤(7/6+O(logp/√p))h(jF)+O(p logp)=O_d(p²)。坐标非共同零、首项坏位/内点极全沿[完整前态](open-archive-2026-11-29-before-nonreal-CM-neighbour.md)，常数仍不足。
-
-[R1416](results/R1416-original-adjacent-Mordell-mass-and-scalar-CM-Frobenius.md)：同一m=(p+1)/3的splitK非标量A[p]位质量≪p√logp；真±扭标记中心化子含trace0、两个K点、完整权12/全位Taylor/短全核/RR及minor素因子均付，沿[完整前态](open-archive-2026-11-29-before-nonreal-CM-neighbour.md)。c1本原余质量≫p²，Frob±I、q1modp、splitH，模p射线全split及q≥dp²/4；标量未排。
-
-[R1417](results/R1417-original-adjacent-CM-marking-orbits-and-scalar-prime-dispersion.md)：同一标量本原子集占≫p/logp条CM轨，每轨≤2(p+1)，每q至多两轨、两K位各半权。D₀/b整给无域次数损失的全核/RR；R1400另给≫p/√logp条Fermat线及q、log根基≫p√logp。两标签不假独立，无反向界。
+R1411–1417 全文、原公式和各边界沿[完整前态](open-archive-2026-11-29-before-moving-Fourier-rows.md)及[索引](results.md)：真full-level Runge固定曲线有效但统一小高度未付；CM最小度相位的单侧预算恰满。R1415固定权34的真Cartan读数有h≤(7/6+O(logp/√p))h(jF)+O(p logp)，仅半定向质量，常数不足。R1416同B_((p+1)/3)非标量质量O_d(p√logp)，c1留下≫p²本原标量质量、Frob±I/q1modp/splitH/全射线。R1417在同一子集迫≫p/logp个CM轨；两K位各半权、无域次数的短全核保真。R1400另给≫p/√logp条Fermat线及q，未假标签独立，无反向界。
 
 [R1418](results/R1418-original-nonreal-CM-neighbour-and-high-order-scalar-primes.md)：四域全部原大素r,p的B_r=Z^p，不需c1或p惰K₀。ε=δζ₃、β=(r−ε)/√−3的非零三挠纤维给x(βG)正质量≫r²，唯一K₀位半权，q同时split K/K₀且原[r]G=εG、j_r近j_A。R1416权12证明与p模12无关，t=√p、r²≫p使非标量只o(r²)。O₀/(r−ε)=Z/N唯一ann理想和全坏/∞界扣所有小阶，余同一正质量有A[p]标量及ord G>r^(2−η)，ord|r²+δr+1。q≥dp²/4且只导子p环类全split；一般αI非±I，不称全射线，无反向质量界。
 
@@ -73,6 +60,8 @@ R1403全实际极型满足(ℓ+1)(2(q−ℓ)_++Σ(j_P−ℓ)_+)≤2(m−ℓ)，�
 
 [R1413](results/R1413-original-nonkernel-three-torsion-Fourier-rows-and-elliptic-traces.md)：全部六非核三挠r³=−4b的原移动行G(µ,r^p)=9^−m[X^(p−1)]((X−9µ)(X+3r)²−6r²(X+3r)+4b)^m；双Vélu、源/靶扭线及乘子1锁无隐藏标度，µ不施Frob。µ0读E₃:y²=z³−9z−9的SS；µr读j=−497664的SS及唯一双根。准确Q(4)=(-4b)^−k a_p(E₃)，ζ9实三根使p2/5mod9时迹奇且|a_p|<p，故第三臂unit、[3]塔(a,f)=(4,6)。P(4)的同源deRham读数是−2(-4b)^−3k b_p/(3a₀)，b_p未证unit。原Q(0)、Q′(0)共同零仍待，不能把固定第三臂值移作目标。
 
+
+[R1419](results/R1419-original-moving-Fourier-contiguous-rows-and-third-ramified-arm.md)：原全µ双移行2gσAσ=E₀−(P/aσ^p)J₀，普通共同图µ=V_a/ψ−P；每臂异常图是原属二盖µ=(c/y)^p。真零度p²−2、两端各q、三二挠正支各p−1给完整有限交长p²−3p+1−2q。三行共零只在E_*超奇异的三个二挠负支，长2ord_wG(−a,w)，并不把其µ单根性当w单根。第三臂R度p−2、四个m分歧、µ₃商三临界值和原端点J₀单位均付；仍须d≤1，不能从交长/反向Cartier把低jet非同零读出。
 
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 

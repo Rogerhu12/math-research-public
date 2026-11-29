@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原Fourier全移动分支、两条相邻行与第三分歧图（已证明）**：[R1419](results/R1419-original-moving-Fourier-contiguous-rows-and-third-ramified-arm.md)在原空间推精确移动核和2gσAσ=E₀−(P/aσ^p)J₀；属二异常图、准确范数和反向Cartier保全部µ分支。逐点计入三挠端点及二挠碰撞，单臂有限交长p²−3p+1−2q；三行共同点仅可能是E_*超奇异的三个二挠负支。第三图R度p−2、四个m分歧及µ₃商Belyi全部核定；原d≤1仍未付。
+
 - **全部原素指标的非实CM邻元与高阶标量素位（已证明）**：[R1418](results/R1418-original-nonreal-CM-neighbour-and-high-order-scalar-primes.md)从β=(r−δζ₃)/√−3的非零三挠纤维构造≫r²正质量，迫同一q在K/K₀分裂、[r]G=δζ₃G并靠近j(A)。权12双CM jets取√p扣去全部非标量o(r²)，不需c1或p惰K₀。O₀/(r−δζ₃)=Z/N及唯一ann理想再扣全部低阶，留下标量A[p]且ord G>r^(2−η)的共同正质量。q≥dp²/4、只环类全split；仍无相反质量界。
 
 - **原整Abel向量下一p层的完整上部（已证明身份；来源札记）**：[下一p层札记](notes/2026-11-29-original-Abel-next-p-upper-coefficients.md)在同一饱和I中给F(w) modp²次数≤m、[z_(q+h)/p]=C_high[z_h]/(3h+1)及n+2…q中段全零。深度3m的有限Picard log与全部p分母尾付；原CM稳定子和严格eigen坐标另把source Dickson式提高到模p。临界M_p的二维实际Ω、低1…n+1下一digits及共同根Hensel障碍非零仍未确定。
