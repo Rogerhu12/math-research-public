@@ -28,7 +28,6 @@ root于2026-11-29T10:50:21.012997+00:00在公共Actions临时partial sparse clon
 <!--run107-calibrated-physical-rolling-->107 [实测](notes/run107-calibrated-physical-rolling-46239630510-1.json) 双README真pull dd82bacfd9d55e35b13d1c448c2e0d6a5a438b79
 <!--run110-continuous-material-dwell-torus-->110 [实测](notes/run110-continuous-material-dwell-torus-46241134473-1.json) 双README真pull 40195ccecd73829132a5e992c58a82e576d11543
 <!--run112-prescribed-exit-shoulders-->112 [实测](notes/run112-prescribed-exit-shoulders-46245274968-1.json) 双README真pull d278d2e613a550f172cc5173175dd1ffa0324220
-<!--run94-central-cylinder-free-disks-and-shoulders-->94 [实测](notes/run94-central-cylinder-free-disks-and-shoulders-46230662285-1.json) 双README真pull 0cfca75249ab1d7a4383ebf6ec9f1d20514bbf56
 <!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull c3d651a861b9a9eb05a7eff060ceb411bde044e7
 <!--run104-real-marked-area-and-shear-->104 [实测](notes/run104-real-marked-area-and-shear-46239025509-1.json) 双README真pull 2e24ac6d0a8cdd94ec6529adc5983f4e9214e848
 <!--run91-positive-packet-periodic-cauchy-->91 [实测](notes/run91-positive-packet-periodic-cauchy-46226665358-1.json) 双README真pull 5ae4a7bd30d00f917c8bd68872d90c2f37035aa6
@@ -36,3 +35,4 @@ root于2026-11-29T10:50:21.012997+00:00在公共Actions临时partial sparse clon
 <!--run102-physical-cartesian-response-tori-->102 [实测](notes/run102-physical-cartesian-response-tori-46237795502-1.json) 双README真pull cdfdfdc3d822355a6b27817d7da5d2e052995d5d
 <!--run115-nonplanar-arclength-counterdwells-->115 [实测](notes/run115-nonplanar-arclength-counterdwells-46251774404-1.json) 双README真pull 25f6b02347ea9ad7076e418fa978e879adbf4263
 <!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull 3cdbc187137b7002763351398acba5a81345932a
+<!--run94-central-cylinder-free-disks-and-shoulders-->94 [实测](notes/run94-central-cylinder-free-disks-and-shoulders-46230662285-1.json) 双README真pull 69dbbea7b92cd0a80209a903c6bf8fa1dafc92b7
