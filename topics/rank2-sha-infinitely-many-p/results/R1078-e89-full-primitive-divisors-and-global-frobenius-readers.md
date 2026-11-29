@@ -332,3 +332,133 @@ $$
 $f_-=2f_+$、原 $1069^2-1069[g_{1069}]$、完整两 primitive $\beta$ 范数；比较共同父帧时还要保持整组 $2^{-1}[g_2]^{-1}$ 和原 N4 父标负号。
 
 本节的 $f$-Frobenius 平方为一，不能套用 §20 的 $7920$ 单轨分标。已证的是 (X8)–(X10) 的单个实际野非幂与固定点来源。原两 Robert 完整行尚未把这个 $z$ 本身变成 $p^{j-1}$ 次幂；尚缺的仍是同一来源的双槽、移动野标比较，主目标未完成。
+
+## 23. 两个相反 Tate 原类控制同一个有极父函数及实际野剪切
+
+**已证明。** 本节用 §22 的辅助超奇异几何，但全域论证使用同一 $E_{89}$ 的两个真正 Tate 直因子。它并非从一个当地乘法恒等式重新制造第二个全域输入。保 $p=\pi\beta$、$c=1+p$；现在可取任意
+$$
+ j\ge3,\quad k\le j,\quad d=\lceil k/3\rceil,\quad
+ m=p^{d-1},\quad s=-\ell\equiv c^m\pmod{p^j},
+$$
+且 $\ell\equiv-1\pmod{1068}$。按 §22.3 取同一剩余域 $k^*$，使
+$v_p(|k^{*\times}|)=j$。不需本节的 $\ell$ 同时满足 §22 的两个固定点条件。
+
+### 23.1. 保留两个不同逆 Tate 扭的同一单轴特化
+
+设通常全 $\Sha(E_{89}/\mathbb Q)[p^\infty]$ 无限。对
+$\eta\in\{\pi,\beta\}$ 保留
+$$
+ \mathbb W_\eta=\Lambda_2^\#\otimes T_\eta^{-1}(1),\qquad
+ I=(U_\pi,U_\beta).
+$$
+§2 的两变量完整 BU 输入在同一 $G_{K,S}$ 中给
+$$
+ \mathcal Z_\eta\longmapsto0
+   \quad\hbox{于 }H^1(G_{K,S},\mathbb W_\eta/I^3).
+$$
+两个原类均只专化 $U_\beta\mapsto0$，留下 $\Lambda_\pi$。$T_\eta$ 本身一律保留；尤其 $\eta=\beta$ 时不把 $T_\beta$ 改成 $T_\pi$。按 §20 的自然系数正方形和同一连续短正合列，分别得到
+$$
+ z_{\eta;\pi}=U_\pi^3Y_{\eta;\pi}
+ \quad\hbox{于 }H^1(G_{K,S},\Lambda_\pi^\#\otimes T_\eta^{-1}(1)).
+                                                               \tag{Y1}
+$$
+这一步仅在单变量主理想上除法，没有将多变量的系数截断零改写成 $I^3H^1$。
+
+取 $B_j=(\mathbb Z/p^j)[\Gamma_\pi/\gamma^{p^{j-1}}]$，抽其固定 $\pi$ 野坐标。在 $M'(E[\pi^j])$ 的 Shapiro 子群上仍保 $T_\eta^{-1}(1)$，随后限制到两个轴的全分点域，才用对应 $\eta$ 轴基把它识别为乘法 Kummer。
+
+原 $\beta$ 变量保全部 primitive $v\in(\mathbb Z/p^j)^\times$。当 $\eta=\beta$ 时保实际 $v^{-1}$ 权，当 $\eta=\pi$ 时不带这个权。这里使用原完整 primitive 数组、原平滑和共同的驯单位归一；不把 $\beta$ 野逆 Tate 和当作无权 $\pi$ 范数，不除野次数，也不逆一个未核为单位的 Euler 因子。
+
+在本辅助素上，$F^2=[s]$ 固定全部 $M'$ 与原标记。原剩余 Kummer 的转置标量严格是
+$$
+ \frac{\chi_{\rm cyc}(F^2)}{T_\eta(F^2)}
+       =\frac{\ell^2}{s}=s\pmod{p^j}                         \tag{Y2}
+$$
+对两个 $\eta$ 相同。也可直接在 $\eta=\beta$ 的原数组核验：$F^2$ 同时令
+$a\mapsto sa,\ v\mapsto sv$，保留的 $v^{-1}$ 权重排后恰给额外 $s$，所以剩余 $\pi$ 群元作用是 $\ell^2/s$，而不是裸 $\ell^2$。
+
+对 (Y1) 施三个真实短和 $S_m(\gamma)^3$，(Y2) 使其像被 $(s-1)^3$ 消到模 $p^k$。令
+$$
+ r_1,r_2,r_3\in[0,m),\qquad
+ a=t\,c^{r_1+r_2+r_3},\quad t\in\mu_{p-1},
+$$
+且 $v$ 仍遍全部 $(\mathbb Z/p^j)^\times$。令 $\varepsilon_\pi=\varepsilon$、
+$\varepsilon_\beta=\bar\varepsilon$，全部外系数用同一个选定 $\pi$ 嵌入表达。于是两个实际原式为
+$$
+ \begin{split}
+ R_\pi&=\sum_{r_1,r_2,r_3,t,v}
+          a^{-1}V_\varepsilon(aA+vB)=0,\\
+ R_\beta&=\sum_{r_1,r_2,r_3,t,v}
+          v^{-1}V_{\bar\varepsilon}(aA+vB)=0
+       \quad\bmod p^k .
+ \end{split}                                                  \tag{Y3}
+$$
+第一式对 $c^{r_1+r_2+r_3}$ 也有原逆 Tate；第二式则保全部 $v^{-1}$，没有附加一个错误的 $a^{-1}$。
+
+### 23.2. 两条原行确实支付同一个有 $O$ 极的父函数
+
+记 $m_0=1068$，并沿 §20 的原正支字符取
+$$
+ H_0(P)=\prod_{T\in(\ker\varepsilon)T_1}\psi_{T,m_0}(P).
+$$
+它保全部 $7920$ 个正权，$O$ 的极阶为 $7920m_0$。本节 $F^2$ 固定每个原标记，绝不使用 §20 那条不同辅助射线上的 $7920$ 单轨 Frobenius。
+
+对原标记分解 $T=uT_0,\ u\in\mu_6,\ T_0\in(\ker\varepsilon)T_1$。在 degree-zero Kummer 测试中，真实 $O$ 规范给
+$$
+ \psi_{uT_0,m_0}(aA+vB)
+ =\psi_{T_0,m_0}(u_\pi^{-1}aA+u_\beta^{-1}vB),
+ \qquad u_\beta=u_\pi^{-1}.
+$$
+$r_1,r_2,r_3$ 不动，重排 Teich $t$ 和完整 $\beta$ 单位 $v$。在第一式中 $a^{-1}$ 的变化抵消 $\varepsilon(u)$；在第二式中 $v^{-1}$ 的变化抵消 $\bar\varepsilon(u)$。因此 (Y3) 两行均可准确换成同一个 $H_0$，乘同一单位 $6/m_0$。换言之，
+$$
+ \begin{split}
+ \mathcal R_\pi&=\sum_{r_1,r_2,r_3,t,v}a^{-1}H_0(aA+vB)=0,\\
+ \mathcal R_\beta&=\sum_{r_1,r_2,r_3,t,v}v^{-1}H_0(aA+vB)=0
+       \quad\bmod p^k .
+ \end{split}                                                  \tag{Y4}
+$$
+原负角并没有被当成正角；它恰由另一真实 Tate 输入给出。由于两轴标记都本原，全部评价点避开 $O$ 及固定 tame 支撑。相反系数提升使每行 degree 精确为零，故函数规范中的常数也严格消失。
+
+### 23.3. 一个实际非 CM 剪切的完整整数公式
+
+取 $\lambda\in p^d\mathbb Z/p^j$，令 $n=v_p(\lambda)$ 且 $2n\ge k$。
+置
+$$
+ R=B+\lambda A .
+$$
+对每个固定 $r_1,r_2,r_3,t$，作完整单位重标
+$$
+ w=\frac{v}{1+\lambda v/a},\qquad
+ v=\frac{w}{1-\lambda w/a}.
+$$
+这在 $(\mathbb Z/p^j)^\times$ 上为真双射。令
+$u=(1-\lambda w/a)^{-1}\in1+p^d$，则
+$$
+ aA+vR=u(aA+wB).                                             \tag{Y5}
+$$
+由 (X4)，$s$ 生成模 $p^j$ 的 $1+p^d$ 主单位群。$F^2$ 固定 $H_0$ 的全部系数与标记，所以对任意 $u\in1+p^d$，实际 Frobenius 幂给
+$$
+ H_0([u]Z)=u^2 H_0(Z)
+   \quad\hbox{于 }k^{*\times}/(k^{*\times})^{p^j}.             \tag{Y6}
+$$
+这里右边的 $u^2$ 采用乘法张量的加法标量记号；它来自
+$\chi_{\rm cyc}(F^2)=s^2$，不是假定 $H_0$ 是二次多项式。
+
+由 (Y5)–(Y6) 逐项得到
+$$
+ v^{-1}H_0(aA+vR)
+ =\frac{w^{-1}}{1-\lambda w/a}H_0(aA+wB)
+ =\left(w^{-1}+\frac{\lambda}{a}\right)H_0(aA+wB)
+       \quad\bmod p^k,                                      \tag{Y7}
+$$
+所有后项由 $2n\ge k$ 消失。因此这个实际剪切的完整 $\beta$ 逆 Tate 行等于
+$$
+ \sum_{r_1,r_2,r_3,t,v}v^{-1}H_0(aA+vR)
+      =\mathcal R_\beta+\lambda\mathcal R_\pi=0
+          \quad\bmod p^k.                                  \tag{Y8}
+$$
+第二项由另一真正全域类支付，且 $H_0$ 的 $O$ 极从未预先删除。
+
+例如 $j=k=3,d=1,m=1,\lambda=p^2$ 合法。完整 $\beta$ 逆 Tate 除子的 Abel–Jacobi 像为
+$p^2(p-1)B$，与 $\pi^3$ 轴基的相应 Weil 值有准确的 $p$ 阶，能在 $|k^{*\times}|_p=p^3$ 中由 $p^3$ 次幂条件检测。此时 $p^2\lambda=0\bmod p^3$，故剪切没有改变该 Abel–Jacobi 像。
+
+(Y8) 仍保全部 $v$ 的整包。它尚未将 §22 的单个 $z=F_\pi(W_\beta)$ 识别为一条原 Robert 行；仅凭改变基而保持 Weil 配对，也没有产生矛盾。接续必须给同一野 Miller 函数与这些完整行之间的实际比较。
