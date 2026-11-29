@@ -275,3 +275,7 @@
 ### R1076§22：原负二真零与固定双原函数的完整核迹
 
 实际p分布及已知正四矩锁定负parity；I₀真零等价所有原π核上的双原函数完整迹为零。原函数只是解析对象，尚未证明其该迹代数。 [同编号全文](results/R1076-original-negative-two-global-traces-and-denominators.md)。
+
+### R1076§23：三条真实有限Teich投影的共同单位比例
+
+非零共轭、准确对面Gauss赋值及复Parseval给至少1/4−o(1)角同时使三条投影为单位；原射线已满足p≡7 mod12，但未指定负二自身属于这些角。 [同编号全文](results/R1076-original-negative-two-global-traces-and-denominators.md)。
