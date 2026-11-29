@@ -771,3 +771,9 @@ R295§42非FF后立即实际pull --rebase：公共已读3146cf76843053c631ff3e82
 ## 2026-11-29 08:16:20 UTC：R1078§24：完整辅助射线的整增广和真实剩余增阶
 
 根核BH Ex2.3(c)/Prop3.2/Th5.5/Prop5.6(a)原文、Burns Lem4.1的有限层AV三角、整Smith、全原平滑和βEuler、Gysin对偶及p倍Kummer兼容。 根审正文SHA256 51378ad9d9e0d375bc539e0a309f865b70f4c1a449edd2653b82db017b0e35f0。逐有限层补明AV三角再取逆极限；不同精度的整Smith与modp Gysin增阶分别证明，未由本位Norm偷取单值。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+## 2026-11-29 08:28:24 UTC：R1078§25：实际水平Robert混合导数与单个野Miller值
+
+逐项核对双角色Kummer独立、有限系数严格对偶、全部旧H²的Gysin消去、真实Robert行列式顶项及独立测试位的Weil收缩。根审正文SHA256 eab8f5cc7b1f281402d06d3a648d87349207beca2f2c1d78c1f63d85fb745d92。环境再重置后已恢复scratch持久Git副本；§24提交daacdba8edcef21ea083609cf2dd832bd42246d5成功已核。v21实际仍运行，不标PASS。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R1078§25非FF后立即实际pull --rebase：公共已读fb73df6e59d0f20c42a10b074a5b1aad2d4ab70e（2026-11-29 08:28:38 UTC），根/本题README diff为空；更新本次未发布提交并重推。

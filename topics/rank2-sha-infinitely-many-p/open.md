@@ -434,3 +434,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R1078§24：完整辅助射线的整增广和真实剩余增阶
 
 在原单π轴保任意有限p射线群，BH整det与真实开复形给整J³必要零、全部精确水平矩；同一双MW标记可杀旧对偶类，使新辅助位的modp H²逐位增加一。未派生本位Norm不隔离单野值。 [同编号全文](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。
+
+### R1078§25：实际水平Robert混合导数与单个野Miller值
+
+在真实有限射线方幂零商，用同时控制旧严格对偶和原Mordell线的辅助素，证明完整Robert顶项等于单位乘原Kummer类；在独立的原惯性测试素，其Weil读数就是原野Miller值的本原幂。辅助素数为旧残余H²维数，尚未压至两个。 [同编号全文](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。

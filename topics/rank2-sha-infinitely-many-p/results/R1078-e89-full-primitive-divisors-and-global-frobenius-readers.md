@@ -526,3 +526,80 @@ $$
  \longrightarrow\bigoplus_i H^1(k_i,\bar W(-1))\longrightarrow0.
 $$
 第一个箭头的 Artin–Verdier 对偶，是 $H^1_c(\mathcal O_{K,\Sigma_0},\bar W^\vee(1))$ 到各 $H^1(k_i,\bar W^\vee(1))$ 的限制。它通过忘紧支持至普通 $H^1$；旧边界的 $H^0$ 项先被杀。每个 $\lambda_i$ 在 $D$ 分裂，故整个限制为零。最右各维一，得到真正 $h^2_{\rm new}=h^2_{\rm old}+n$。在模 $p$ 增广上复形的矩阵经过基变换至少有 $n+s_E-1$ 行落入全部原自变量的增广理想，所以原 Robert 坐标在模 $p$ 属于该总次幂。对每一不同新增素取一次读数以后，仍有原剩余阶的约束。这是模 $p$ 增阶；Y2 的整三阶来自另一条整 Smith 论证。因此坏时原类在模 $p$ 的总增广 $J^{n+3}$ 系数截断中为零；取每个新增变量的一次项后仍保原三阶必要零。这个构造本身尚未把原全源低阶项识别为§22的单 Miller 值。
+
+## 25. 实际水平 Robert 混合导数、完整 Mordell 线与 §22 的单个野 Miller 值
+
+固定 R1078 中任一 $E_\pm$、其一个真正 CM 轴 $W=T_\eta(E)^{-1}(1)$，记 $V=W^\vee(1)=T_\eta(E)$。原导子、$1069$ 平滑、另一 $p$ 位本原范数等悉依 §§2、20、22；比较负曲线时仅在 $K(i)$ 上作原同源运输，保 $2^{-1}[g_2]^{-1}$，不更换同标负支的原负号。下用 §24.1 的有限射线整行列式。$P_W$ 为原固定非挠 Mordell 点在 $W$ 的整 Kummer 类，排其在所在饱和格之固定有限指数的素因子，其模 $p$ 像本原。对正曲线可用 $P=(-2,9)$；负曲线的点为 $(5,6)$，在共同模型上为 $Q=(-5,-6i)$。
+
+### 25.1. 同一超奇异辅助素的局部横向 Bockstein
+
+先用 §24.4 的加深版本 $a=1$，$d\ge e+1$，$N=p^{e+1}$；取 $F=K_{(\ell)}$，余域是 $\mathbb F_{\ell^2}$。在测试用 $\mathbb F_{\ell^{2h}}$ 可定义 §22 两个高层野除子，而以下各点的 Kummer 及 cup 必须先在 $F$ 计算。$F$ 包含 $E[N]$ 和 $\mu_N$，且在负曲线上固定约定的 $i$。置
+$$
+ U_+=S_\pi+S_\beta,\qquad U_-=\delta_\pi(S_\pi-S_\beta),\qquad
+ \zeta=e_{p^e}(S_\pi,S_\beta)=z/{}^Cz .
+$$
+按 §22 的共同取向，若交换 Weil 定义则同时取逆。§24.4 标记给 $[(\ell+1)/N]P=U_+$、$[(\ell+1)/N]Q=U_-$ 于特殊纤维。$F$ 在 $N$ 除点上的实际 Frobenius 为 $[-\ell]$，故 $\kappa_N(P),\kappa_N(Q)$ 均未分歧，Frobenius 值分别为 $-U_+,-U_-$。选择同轴提升 $[p]\widetilde S_i=S_i$。Weil 配对的可容性给 $e_N(\widetilde S_i,U)=e_{p^e}(S_i,U)$ 对 $U\in E[p^e]$ 成立。将原 $H_\lambda$ 的射线投 $t_\lambda:G_{K,\Sigma+\lambda}\to\mathbb Z/N$，在本位惯性满。系数短正合是
+$$
+ 0\to W_N X\to W_N\otimes (\mathbb Z/N)[X]/(X^2)\to W_N\to0,\qquad
+ g\mapsto\rho_{W_N}(g)(1\mathbin{\pm} t_\lambda(g)X).
+$$
+其全球连接为 $\pm t_\lambda\cup\kappa_N$，由 cochain 取任意常数项提升立即得。相同号依原群环行动是否为逆。收缩 $\widetilde S_\pi,\widetilde S_\beta$ 后取当地不变量，未分歧–驯完美对偶只多相同的惯性定向单位。将值的 $p^e$ 阶线用 $\zeta$ 安置，所得矩阵是
+$$
+ \begin{array}{c|rr}
+ &P&Q\\ \hline
+ \widetilde S_\pi&-1&\delta_\pi\\
+ \widetilde S_\beta&1&\delta_\pi
+ \end{array}
+ \qquad(\det=-2\delta_\pi\in(\mathbb Z/p^e)^\times).
+$$
+收缩前的全域类分别属于各自原曲线/原轴。收缩是 $F$ 中的 Tate 检验，整个方阵组合的是两真实物理类及两 Tate 轴。若先扩到余域 $\mathbb F_{\ell^{2h}}$，未分歧类的 restriction 在本已平凡的 $E[N]$ 作用下乘 $h$，不能在那里倒推上式。
+
+### 25.2. 预定一条原 Mordell 线后，选取实际有限辅助素
+
+固定 $b\ge1$、$A=\mathbb Z/p^b$，$W_b=W/p^b$、$V_b=V/p^b$。$\Sigma_0$ 是原全域开集的有限坏位、两处 $p$ 和复位。置
+$$
+ B=H^1(G_{K,\Sigma_0},\bar W),\quad
+ D_1=\ker\bigl(H^1(G_{K,\Sigma_0},\bar V)\to\textstyle\bigoplus_{v\in\Sigma_0}H^1(K_v,\bar V)\bigr),\quad
+ r=\dim H^2(G_{K,\Sigma_0},\bar W).
+$$
+原有限坏位的真实非平凡驯惯性、两普通位的非异常性及形式轴惯性给 $H^0(K_v,\bar V)=0$；复位用 Poitou–Tate 修正群。于各 $b$，有限系数 Poitou–Tate 因而识别 $H^2(G_{K,\Sigma_0},W_b)^\vee=D_b$，其中 $D_b$ 为上式以 $V_b$ 替换的严格核。$B$ 维 $r+1$，$D_1$ 维 $r$。
+
+取 $L=M'E[p^\infty]$。在 $L$ 上所有剩余类都是加法同态。向 $L$ 的限制对 $\bar W,\bar V$ 均单射，由真 CM 环面有中心 $-I$、对其使用 Sah 引理可知。两个字符在环面不同，故其切出的剩余加法扩张独立。在 $W$ 轴，原 $P$ 的整 Kummer 限制在 $L$ 映满 $\mathbb Z_p$：模 $p$ 非零来自上述单射及原始性，闭子群 Nakayama 即得。只加入其 $W$ 轴的 $p^b$ 除点，再能留作未知的旧 $W$ 剩余类恰为 $B/\mathbb F_p\bar P_W$，因为因子化过一个循环 $p^b$ 群的 $\bar W$ 加法同态仅一维。对偶轴的上述 $D_1$ 仍完全可用。此处不要求实际点的另一轴同时分裂。
+
+由这些同态线性独立，群元素的评价满射到其全对偶。施 Chebotarev 于有限层得到 $r$ 个不同的、在有理数上分裂的素理想 $\lambda_i$，不取互共轭者，均分裂 $M'E[p^b]$ 和所选 $W$ 轴的 $P/p^b$。可同时令 $D_1$ 的 $r$ 个评价为一组基、$B$ 的 $r$ 个评价为一组基于 $\operatorname{Ann}(\bar P_W)$。选定理想而非将共轭理想并入同一模数；需要同时控制所有共轭域时先取正规闭包，再选定 Frobenius 代表及其上方素点。惯性群的真实射线 $p$-商 $H_i$ 循环，其阶 $p^{d_i}$ 满足 $d_i\ge b$，因 $N\lambda_i\equiv1\bmod p^b$。
+
+### 25.3. 开复形消去全部旧 $H^2$，保全部有限 $p$ 挠
+
+记 $\Sigma_+=\Sigma_0\cup\{\lambda_i\}$。系数短正合与原全域及每个旧有限位的 $H^0(\bar V)=0$ 给 $D_b[p]=D_1$，其中嵌入用 $\bar V\to V_b,\ u\mapsto p^{b-1}u$。在新增 $\lambda_i$ 系数已平凡，在未分歧 $H^1(k_i,-)$ 上同一嵌入仍单射。$D_1$ 在新增素的评价单射，因此 $D_b$ 的评价也单射：每个非零有限 $p$ 群的核都含 $p$ 阶元。Gysin 左端
+$$
+ \bigoplus_i H^0(k_i,W_b(-1))\longrightarrow H^2(G_{K,\Sigma_0},W_b)
+$$
+的对偶即上述严格限制，故该箭头满。局部化于是给
+$$
+ H^2(G_{K,\Sigma_+},W_b)\ \xrightarrow{\;\sim\;}\ \bigoplus_i H^1(k_i,W_b(-1))\simeq A^r.
+$$
+各识别选择相容的原 Tate 生成元。模 $p$ 此 Gysin 更是两边同维的同构，故 $H^1(G_{K,\Sigma_+},\bar W)=B$，所有这些模 $p$ 类在每个新素均未分歧。此论证未设原 $H^2(\mathbb Z_p)$ 无挠，也未设旧 $\Sha[p]$ 由有理点生成。
+
+### 25.4. 方幂零商中的原带号最高子式
+
+在 §24.1 的真实原轴 determinant 先令 $T=0$ 再取商
+$$
+ S=A[\textstyle\prod_i H_i]/(X_i^2\ ;\ 1\le i\le r)
+   =A[X_1,\ldots,X_r]/(X_1^2,\ldots,X_r^2).
+$$
+$X_i=[\tau_i]-1$，$p^{d_i}\ge p^b$ 且 $p^b\mid p^{d_i}$，所以这确是自由的方幂零单项式基。$J=(X_i)$ 满足 $J^{r+1}=0$，顶级 $J^r=A X_1\cdots X_r$；不除 $r!$。完美开复形的极小基数在剩余域为 $r+1,r$，得 $S^{r+1}\to S^r$。其 $J$ 增广余核依 §25.3 是 $A^r$，故增广矩阵整为零（长度或有限群阶数）。因而 $H^1(G_{K,\Sigma_+},W_b)=A^{r+1}$，可选末基为本原 $P_W\bmod p^b$。
+
+整一阶矩阵是系数列 $0\to W_b\otimes_A J/J^2\to W_S/J^2W_S\to W_b\to0$ 的 Bockstein。局部在每个 $\lambda_i$，$P_W$ 精确为零，且 §25.3 将全部 $H^2$ 单射到这些残数。因此末列全在 $J^2$。模 $p$ 其余每行的 $X_l$ 系数是 $t_l\cup B$ 在 $\lambda_i$ 的惯性残数；$l\ne i$ 时两类未分歧，所以为零；$l=i$ 时为 $\mathrm{ev}_{\lambda_i}(B)$ 乘真惯性单位及共同作用号。§25.2 使 $r$ 行在除 $P$ 以外的基上独立。每个最高子式都在 $J^r$；任何含末列的子式实际为零。不含末列的子式是 $u_bX_1\cdots X_r$，其模 $p$ 系数非零，故 $u_b\in A^\times$。§24.1 的真正 Robert determinant 基只多一整单位，于顶次只读其增广单位。由 $H^0$ 在任何这类增广滤层为零，顶系数的上同调类在回到 $W_S$ 时也唯一。得到实际同一个有限辅助层的全部原带权类
+$$
+ Z_{\Sigma_+,S}=u_b X_1\cdots X_r\ \kappa_{p^b}(P_W)\quad\hbox{于 }H^1(G_{K,\Sigma_+},W_S).
+$$
+$[\tau_i^{n_i}]$ 在该商等于 $1+n_i X_i$；有逆标签时用实际负指标。因此顶读数是完整的 $\prod_i n_i$ 水平离散对数权，已包括真正每一 $\lambda_i$ 的其余本原标签及全部原导子、$p$ 塔两位 Euler 和平滑；没有将导数换为任意造出的 Kummer 类。
+
+### 25.5. 同一单野 Miller 值与独立测试素
+
+现在测试 $\ell_*$ 采用 §22 的原未加深选择，$\kappa_{p^e}(P)(\mathrm{Fr}_{\ell_*^2})=-(S_\pi+S_\beta)$，并可要求 $K_{(\ell_*)}$ 分裂所有前述辅助 $p$ 射线因子。这些射线因子及其共轭分别在各自不同 $\lambda_i$ 全分歧、其它新素不分歧；任一非平凡阿贝尔 $p$ 子扩张在至少一个新素分歧。§22 的原 $f,p$ 分点和 $P,Q$ 的 $p$ 除点扩张在这些好素均不分歧，故相交平凡，原 Chebotarev 可同时指定。若只先分裂 $p$ 射线，剩余素于 $p$ 的标签一律保在真实范数，不要求每个标签都是 $\mathbb F_{\ell_*^2}$ 有理。在 $b=e$ 的 §25.4 顶格，取 $W=T_\beta$ 的本原轴、选同一 §22 小域 $F=K_{(\ell_*)}$ 并与 $S_\pi$ 作 Weil 收缩，则
+$$
+ e_{p^e}\!\left(S_\pi,\,\mathrm{ev}_{\mathrm{Fr}_{\ell_*^2}}[X_1\cdots X_r]Z_{\Sigma_+,S}\right)
+      =\zeta^{-u_e},\qquad \zeta=z/{}^Cz .
+$$
+以 $Q$ 为负物理原点时同式为 $\zeta^{\delta_\pi u_e^-}$，择反 Tate 轴用 §25.1 相应行。若不先分裂 $S$ 或不作顶级的规范嵌入，系数不能任意逐项扭转。$\zeta$ 原在 $\mathbb F_{\ell_*^2}$，且 §22 的 $z$ 的整个 $p$-初等分量就是 $\zeta^{1/2}$。因此真实水平导数检测的阶恰 $p^e$。这支付了某个实际多素水平原导数与原野 Miller 值之间的非零比较。辅助素数目为真正的 $r=\dim H^2_{\rm old}(\bar W)$；当旧 Selmer 有更多方向时，这个数随之增加。此处尚未将标记固定到两个辅助素、或得到 $r\le2$ 于无穷 $p$。
