@@ -35,3 +35,5 @@ Original R851 nonzero phase-floor waves are not C²; microscopic finite-shift kn
 R863 assigned to finite for exact same-image angular shear and positive clocks. Next free R864. Do not reopen rigid-arc R299/R302/R309/R317/R319. Continue open until genuine completion; no final for phase reports.
 
 R859 15源已实际724d4a90…；40绑定请求只补本次双库实际pull号，原2400秒、336空间列、两标线真目标和全部闭壳门不变。从完整R858原件与原R851母状态复用付费，继续求解同一g。
+
+R860 actual51 自然完成09:07:56：3904新单元、14接受，第三层439列仅接受1次后独立方向检查失败；全原生51593B与2.743GB官方存档均保留。独立η205.179、κ31278.44及负间隔仍不合格，material_selected/fixed_design均null。离散PL位移比.314932不是连续整像证书；原33和全部新费/原439向量不重算。转入新物理肩部与同像材料变量。
