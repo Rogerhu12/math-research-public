@@ -610,3 +610,7 @@
 ## R873：新正曲率宏观核及真正周期非直纹精确袖
 
 [完整证明](R873-positive-spherical-curvature-macro-core-with-exact-skew-period-and-nonruled-periodic-collars.md)：改一个移动宽包且全角全相.010<球面κ<4.59；恒定弧长物质角、三个真正固定窗闭三周期，固定小d>0/变h(ψ)的真实双核共同g、K<0及并集reach>.1815成立。新H=.50/L=.96/r=.17完整正端矩候选D<4.80、held>1.04、握≥1、条件全E3；不把候选闭合冒精确中央。真实rim角II统一正，严格双曲周期Gauss–Codazzi给各相共同正宽、非直纹且精确三Gram的真C²袖，平坦连接保持全Euclidean holonomy；无需解析角cutoff。该存在宽度未达全.96或指定对端，91继续同新输入完整连接。
+
+## Run88：完整源与原预算，prepared-not-run
+
+[完整交付](../computations/run88-complete-prepared-unit-meridian-sphere-delivery.json)：R862完整单位经线/两角Gram/两真period的34科学输入、完整参数与四原worker预算已保存：四族×三层×五报告=60、四族×三层×七整网=84的原计划全部可复现。R865已严格排除这一规定帽位的1e−6填充，故workflow仅保存在computations/prepared-workflows，未安装到Actions；实际run/PID为空、0子进程、0科学返回。准备状态不冒实际执行或结论，后继已换真实输入。

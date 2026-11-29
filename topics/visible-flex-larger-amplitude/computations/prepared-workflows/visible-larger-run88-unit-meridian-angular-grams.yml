@@ -1,0 +1,98 @@
+name: Run 88 unit meridian, both angular Grams and two cap periods
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-larger-amplitude/computations/run88-unit-meridian-angular-grams-request.json'
+      - '.github/workflows/visible-larger-run88-unit-meridian-angular-grams.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: visible-larger-run88-unit-meridian-angular-grams-${{ github.sha }}
+  cancel-in-progress: false
+
+jobs:
+  finite_amplitude:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Check out the triggering public source commit
+        id: checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flex-larger-amplitude/HANDOFF.md
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/run88_four_physical_meridian_fits.py
+            /topics/visible-flex-larger-amplitude/computations/run88-unit-meridian-angular-grams-design-v1.json
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r862_true_caps_and_both_concave_port_fans.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r859_r862_true_unit_meridian_and_spatial_moments.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r862_entire_physical_sphere_and_sewn_angular_derivatives.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r862_two_true_material_periods_and_radial_darboux.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/solve_r862_unit_meridian_and_two_angular_grams.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r846_flat_plateau_and_true_material_sphere.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r846_two_compressing_caps_and_closed_waist.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r838_moving_clock_and_material_axis.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r838_actual_prebent_cap_cauchy_collars.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r838_whole_signed_radial_darboux.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/run70_four_global_stress_fits.py
+            /topics/visible-flex-larger-amplitude/computations/run70-global-codazzi-stress-design-v1.json
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r813_signed_band_metric_and_material_frames.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r813_global_stress_and_eight_shear_constraints.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r813_signed_gauss_weingarten_transfer.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r813_c2_sewn_sphere_from_stress.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r813_joint_gauss_tractions_periods_and_tube.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/solve_r813_two_cap_codazzi_global_stress.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r810_whole_quarter_darboux_and_plane_transport.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r810_preloaded_central_and_full_sewing.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r810_joint_full_quarter_fit.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r810_full_annulus_diagnostics.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r809_prebent_polynomial_waist_cap_guide_and_cauchy_coefficients.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r808_balanced_two_caps_and_whole_graph.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r808_central_rectifying_frame_and_pose.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r808_four_quarters_cauchy_full_metric.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r808_polynomial_waist_and_macroscopic_ports.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r808_whole_sphere_geometry_and_meshes.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r802_broad_concave_sphere_and_finite_cap_guide.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r742_tilted_disk_two_jets.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r740_rolled_disk_seed.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r825_oriented_inside_outside_ball_constraints.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_r862_unit_meridian_caps.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r734_exact_conclusion.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r738_exact_gap.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/run36_bent_disk_actions.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run48_readme_publications.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_science_output_identities.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_r815_double_shoulder_conclusions.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/finite_conclusion_tables.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_r846_complete_angular_sector_conclusions.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_finite_terminal_receipt.py
+            /topics/visible-flex-larger-amplitude/computations/run88-unit-meridian-angular-grams-request.json
+            /topics/visible-flex-larger-amplitude/notes/run88-unit-meridian-angular-grams-*.json
+      - name: Select the pinned public numerical Python
+        id: python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: 3.12.14
+      - name: Fit both physical angular Gram equations with all caps, both periods and the complete sphere
+        if: ${{ always() && steps.checkout.outcome == 'success' }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'
+          PYTHONUNBUFFERED: '1'
+          RUN88_PYTHON_SETUP: ${{ steps.python.outcome }}
+        shell: bash
+        run: >-
+          python -u topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_r862_unit_meridian_caps.py
+          --request topics/visible-flex-larger-amplitude/computations/run88-unit-meridian-angular-grams-request.json
+          --setup-conclusion "$RUN88_PYTHON_SETUP"
