@@ -44,4 +44,4 @@ root于2026-11-29 08:07:38 UTC实际git pull --rebase至`6edf5df5cbc2283c20b49c8
 <!--run102-physical-cartesian-response-tori-->102 [实测](notes/run102-physical-cartesian-response-tori-46237795502-1.json) 双README真pull 04ec44a6bed22d0e4eb8fefca47bc3072597e7fa
 <!--run104-real-marked-area-and-shear-->104 [实测](notes/run104-real-marked-area-and-shear-46239025509-1.json) 双README真pull b2fbd0c1b3a360e9a681f896f33bec085e0010b9
 <!--run110-continuous-material-dwell-torus-->110 [实测](notes/run110-continuous-material-dwell-torus-46241134473-1.json) 双README真pull 8dae31f4a5d451b97aa11cb7d715429053ff6571
-<!--run109-true-anchor-covariance-torus-->109 [实测](notes/run109-true-anchor-covariance-torus-46240787162-1.json) 双README真pull 34ff5abfb636c8700c831de236c92a910dbda35b
+<!--run109-true-anchor-covariance-torus-->109 [实测](notes/run109-true-anchor-covariance-torus-46240787162-1.json) 双README真pull 50b1598c3f68dd742e7af5dd625a3b35d4abf38a
