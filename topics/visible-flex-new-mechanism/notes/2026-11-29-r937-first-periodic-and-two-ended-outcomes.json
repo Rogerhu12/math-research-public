@@ -1,0 +1,47 @@
+{
+  "kind": "actual first R937 periodic and two-ended numerical outcomes",
+  "head_sha": "8330aa078eb3e8894a1259899d9ce9241b5372ac",
+  "common_failure": "ValueError: interpolated material lost positivity",
+  "scope": "This is a solver interpolation defect and finite chart/step evidence, not exclusion of the original exact metric.",
+  "periodic": {
+    "run_id": 46323787454,
+    "job_id": 141537773652,
+    "summary_sha256": "917e6122d95fefd07348c1ec4e69bb1fa230cbefe1a7d86176560268efb7baaf",
+    "Gauss_Codazzi_frontier": {
+      "t": 0.8066471354166668,
+      "reason": "Gauss-Codazzi chart l crossed zero",
+      "largest_required_chord": 0.68960023322339,
+      "remaining_interpolated_length": 0.1230945306482536
+    },
+    "Frenet_frontier": {
+      "t": 0.8123931437283821,
+      "reason": "signed positive Cauchy chart reached its numerical floor",
+      "largest_required_chord": 0.6522928079229096,
+      "remaining_interpolated_length": 0.02965216316029026
+    },
+    "fit_accepted": null
+  },
+  "two_ended": {
+    "run_id": 46323787488,
+    "job_id": 141537773567,
+    "summary_sha256": "641266b3a0344479c2271398b07b68dc197945e3f6c8c1559882aa5906cb94bc",
+    "initial_collocation_residual": 678.017235863836,
+    "final_collocation_residual": 12.796697954834345,
+    "original_true_grid_gram": [
+      0.8935132246478301,
+      0.9209299211275994
+    ],
+    "scale_one_eighth_true_grid_gram": [
+      0.775231130819539,
+      0.7888044919322106
+    ],
+    "accepted_scale": null,
+    "artifact": {
+      "id": 15334619667,
+      "bytes": 67410,
+      "sha256": "4985303e7465344193a7aa9787d78686d158a2e53087c35fa47b8a59fbb7b14f"
+    }
+  },
+  "repair": "Use log positive meridional speed, log angular norm and free twist for the solver interpolant. Actual shape replay retains the original eight-angle target.",
+  "whole_shell_qualified": false
+}
