@@ -1,0 +1,160 @@
+name: visible-flex R811 first material column checkpoint and full natural endpoint and all original fees
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/visible-r811-first-natural-original-metadata-20261129.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r811-first-natural-original-metadata
+  cancel-in-progress: false
+jobs:
+  read_original:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 74dcf3630fd40decc4a75e4b849092dce9982322
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+      - name: Receive only naturally completed original metadata and cost records
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PYTHONPATH: topics/visible-flex-new-mechanism/scripts
+          PYTHONDONTWRITEBYTECODE: '1'
+          PYTHONUNBUFFERED: '1'
+        run: |
+          python - <<'PY'
+          import hashlib
+          from pathlib import Path
+          p=Path('topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py')
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=='6fcf6c8f2a10c5e7eb9fa608e8ecb36352182b81be88dfdc903e2eeff2237f96'
+          import hashlib,json,os,re,struct,time,zipfile
+          from pathlib import Path
+          from r754_ranged_zip import RangedArchive,api
+          SPECS=json.loads(r'''[{"label":"r811-first-natural","run_id":46221946104,"job_id":141218391630,"head_sha":"74dcf3630fd40decc4a75e4b849092dce9982322","artifact_id":15295527949,"artifact_bytes":10906067569,"artifact_sha256":"3d9f25064695483b1a665843bb4bc724e8403a8beb435743414d99d12548f339","expected_conclusion":"success"}]''')
+          OUT=Path(os.environ['RUNNER_TEMP'])/'r811-first-natural-original-metadata';OUT.mkdir()
+          def plain(x):return json.dumps(x,ensure_ascii=False,sort_keys=True,separators=(',',':'),allow_nan=False)
+          def sha(raw):return hashlib.sha256(raw).hexdigest()
+          def slim(x,path=''):
+           if isinstance(x,list):
+            if len(x)>64:
+             v={'original_json_pointer':path,'items':len(x),'sha256_canonical_json':sha(plain(x).encode())}
+             if all(isinstance(z,(int,float)) and not isinstance(z,bool) for z in x):
+              v.update(parsed_float64_le_sha256=sha(b''.join(struct.pack('<d',z) for z in x)),encoding_note='JSON numbers parsed as float64; original raw member separately SHA-bound')
+             elif x:
+              v['first_entry']=slim(x[0],path+'/0');v['last_entry']=slim(x[-1],path+'/'+str(len(x)-1))
+             return v
+            return [slim(z,path+'/'+str(i)) for i,z in enumerate(x)]
+           if isinstance(x,dict):
+            if path.rsplit('/',1)[-1] in ('original_array_receipts','complete_fees_by_original_key_pattern') and len(x)>20:
+             return {'original_json_pointer':path,'objects':len(x),'sha256_canonical_index':sha(plain(x).encode()),'first_original_entry':slim(next(iter(x.items())),path+'/first-record'),'last_original_entry':slim(next(reversed(x.items())),path+'/last-record'),'full_original_index_retained_in_artifact':True}
+            if path.rsplit('/',1)[-1] in ('kept','retired') and len(x)>20:
+             groups={};seconds={};numeric_fields=set()
+             for key,v in x.items():
+              if not isinstance(v,dict):continue
+              kind=str(v.get('kind',v.get('unit','unspecified_original_unit')))
+              groups[kind]=groups.get(kind,0)+1
+              for k,z in v.items():
+               if isinstance(z,(int,float)) and not isinstance(z,bool) and any(t in k.lower() for t in ('seconds','bytes','duration')):
+                seconds[k]=seconds.get(k,0)+z;numeric_fields.add(k)
+             return {'original_json_pointer':path,'objects':len(x),'sha256_canonical_index':sha(plain(x).encode()),'original_unit_counts':groups,'all_direct_cost_fields_summed':seconds,'first_original_entry':slim(next(iter(x.values())),path+'/first-record'),'full_original_index_retained_in_artifact':True}
+            return {k:slim(v,path+'/'+k) for k,v in x.items()}
+           return x
+          
+          def parse_original(raw,name):
+           if name.endswith('.npz'):
+            return dict(binary_original_preserved=True,numerical_decoding_or_evaluation=0)
+           if not name.endswith('.jsonl'):return json.loads(raw)
+           rows=[json.loads(line) for line in raw.splitlines() if line.strip()]
+           if name.rsplit('/',1)[-1]=='units.jsonl':
+            fees={};identities={};keys=set();kinds={};array_members={}
+            for row in rows:
+             key=row['key'];assert key not in keys;keys.add(key)
+             identity=row.get('fingerprint',row.get('identity',row.get('scientific_fingerprint')));assert isinstance(identity,str);identities[identity]=identities.get(identity,0)+1
+             group=re.sub(r'[0-9]+','#',key);bucket=kinds.setdefault(group,dict(units=0,seconds=0,first_actual_key=key,last_actual_key=key))
+             bucket['units']+=1;bucket['seconds']+=row['seconds'];bucket['last_actual_key']=key
+             fees['exclusive_scientific_seconds']=fees.get('exclusive_scientific_seconds',0)+row['seconds']
+             value=row.get('data',row.get('value'))
+             if isinstance(value,dict) and ('file' in value or 'filename' in value):array_members[key]=value
+            return dict(original_units=len(rows),identities=identities,original_key_set_sha256=sha(plain(sorted(keys)).encode()),
+              all_original_fee_fields=fees,grouping='replace decimal digit runs in exact original key by #; no scientific regrouping',
+              complete_fees_by_original_key_pattern=kinds,original_array_receipts=array_members,
+              exact_original_journal_retained=True,scientific_evaluations=0,old_log_requests=0)
+           if name.rsplit('/',1)[-1]!='cost.jsonl':return rows
+           by_event={};by_run={}
+           for row in rows:
+            event=str(row.get('event','unspecified'));kind=str(row.get('kind',row.get('unit','unspecified')))
+            run=str(row.get('run',row.get('run_id','unspecified')))
+            by_event[event]=by_event.get(event,0)+1
+            bucket=by_run.setdefault(run,{}).setdefault(kind,{}).setdefault(event,{'rows':0,'numeric_cost_fields':{}})
+            bucket['rows']+=1
+            for k,v in row.items():
+             if isinstance(v,(int,float)) and not isinstance(v,bool) and any(t in k.lower() for t in ('seconds','bytes','duration','wall')):
+              a=bucket['numeric_cost_fields'].setdefault(k,{'count':0,'sum':0,'min':v,'max':v})
+              a['count']+=1;a['sum']+=v;a['min']=min(a['min'],v);a['max']=max(a['max'],v)
+           return dict(original_cost_rows=len(rows),events=by_event,all_original_cost_fields_by_run_kind_event=by_run,
+                       first_original_row=rows[0] if rows else None,last_original_row=rows[-1] if rows else None,
+                       exact_original_cost_jsonl_retained=True,all_time_fields_kept_separate=True,
+                       scientific_evaluations=0,old_log_requests=0)
+          
+          receipts=[]
+          for spec in SPECS:
+           start=time.monotonic()
+           with api('/actions/runs/'+str(spec['run_id'])) as f:run=json.load(f)
+           with api('/actions/jobs/'+str(spec['job_id'])) as f:job=json.load(f)
+           assert run['status']=='completed' and run['conclusion']==spec['expected_conclusion'] and run['head_sha']==spec['head_sha']
+           assert job['status']=='completed' and job['conclusion']==spec['expected_conclusion'] and job['run_id']==spec['run_id'] and job['head_sha']==spec['head_sha']
+           assert job['completed_at']=='2026-11-29T04:42:21Z'
+           dest=OUT/spec['label'];dest.mkdir()
+           arc=RangedArchive(spec,authenticated=True)
+           record=dict(source=spec,natural_job_completed_at=job['completed_at'],natural_run_updated_at=run['updated_at'],scientific_evaluations=0,old_log_requests=0,full_zip_sha256_recomputed=False,provider_digest_verified=True,documents={},metadata=[])
+           with zipfile.ZipFile(arc) as z:
+            names=z.namelist();assert len(names)==len(set(names))
+            record['archive_members']=len(names);record['uncompressed_bytes']=sum(i.file_size for i in z.infolist())
+            wanted=[n for n in names if n.rsplit('/',1)[-1] in ('terminal.json','continuation.json','input-identity.json','source-identity.json','final.json','units.jsonl','cost.jsonl','original-byte-transport.json','original-input-receipt.json','ledger.json') or ('/' not in n and n.endswith('.json'))]
+            assert {'terminal.json','continuation.json','input-identity.json','cost.jsonl'}<=set(wanted)
+            inventory=[dict(name=i.filename,bytes=i.file_size,compressed=i.compress_size,CRC32=i.CRC,local_header=i.header_offset,method=i.compress_type) for i in z.infolist()]
+            index_bytes=plain(inventory).encode()
+            (dest/'complete-original-member-index.json').write_bytes(index_bytes)
+            record['native_full_index_file']=dict(name='complete-original-member-index.json',bytes=len(index_bytes),sha256=sha(index_bytes))
+            record['all_selected_metadata_members']=wanted
+            record['root_member_name_count']=sum('/' not in n for n in names)
+            record['complete_original_member_index_sha256']=sha(plain(names).encode())
+            for no,n in enumerate(wanted):
+             info=z.getinfo(n);assert info.file_size<=512*2**20
+             raw=z.read(n);obj=parse_original(raw,n)
+             if n=='terminal.json':
+              assert sha(plain(obj).encode())=='08d119577d515408cba4adb95a49236ade95700e5acaa5b628aace2bcb8c0f35'
+              assert obj['input_identity']=='177f8a31e2781f19b065d9a892366019263b73ee1032d74a340fda630e3d201b' and obj['accepted']==0 and obj['reason']=='wall_clock_exact_next_unpaid'
+              assert obj['active_operation']['kind']=='r811_full_material_column_range' and obj['active_operation']['key']==[1,5,1,'train',1,{'dtype':'<f8','sha256':'efaef3795c48ad33bac4670b4c0ddc1a95cb712a09c5f110f8527140050eefc6','shape':[3251]},108,114,110,165,2288,2304]
+             path=dest/(str(no).zfill(3)+'-'+n.replace('/','__'))
+             path.write_bytes(raw)
+             binding=dict(member=n,bytes=len(raw),sha256=sha(raw),retained_name=path.name)
+             record['documents'][n]=binding
+             compressed=slim(obj)
+             record['metadata'].append(dict(**binding,parsed=compressed))
+             print('ORIGINAL_METADATA_DOCUMENT '+plain(dict(label=spec['label'],**binding,parsed=compressed)),flush=True)
+           record.update(strong_etag=arc.etag,range_requests=arc.ranges,range_bytes=arc.bytes_received,administrative_seconds=time.monotonic()-start)
+           (dest/'metadata-receipt.json').write_text(plain(record)+'\n')
+           receipts.append({k:v for k,v in record.items() if k!='metadata'})
+           print('ORIGINAL_ENDPOINT_METADATA_COMPLETE '+plain(receipts[-1]),flush=True)
+          (OUT/'all-original-metadata-receipts.json').write_text(plain(receipts)+'\n')
+          print('ALL_ORIGINAL_METADATA_COMPLETE '+plain(dict(scientific_evaluations=0,old_log_requests=0,complete=True,receipts=receipts)),flush=True)
+          
+          PY
+      - name: Preserve the exact original metadata including every original cost row
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: r811-first-natural-original-metadata-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/r811-first-natural-original-metadata
+          retention-days: 30
+          if-no-files-found: error
