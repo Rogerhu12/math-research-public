@@ -111,6 +111,8 @@ R1221第二PD给redD=A_aT，2n非零Smithunit；actual CM image识别kerT为饱�
 
 [R1257](results/R1257-original-highest-Hecke-source-and-finite-CM-reachability.md)原KS几何/六层尖点规范为2r^(n+1)T与12r^(n+1)T；完整norm与r0返回给N^(m+1)及准确首系数相位。一次θPodd在fine Γ6单射，weight2p给good指数N≤12p检测；a↦a1a双向证明实际Hecke像A≅T*、commutant=A，故实际Q在A_odd、Q²在A_even。wholeMW空间精确A_even T0并保同一两deck；最后CM jet可达仍是待证条件，无半单/全局inert冒称。
 
+[R1258](results/R1258-original-Radau-Beta-moments-and-Frobenius-reflection-weights.md)原节点权w0=Q0^−2、wλ=[3λ²(1−λ)Q′²]^−1的矩s_j=s0(1/3)_j/(5/3)_j至2N，s_2N=−1/4。Jacobi双极留数付每个端点与共振前单位，故实际P(S,T)=m s0·Beta(J_ST)/2。非零反射权vλ平方在Fp但vλ不必在Fp；canonical读数仍保Φ_T(λ)^p，反射与Frob不混同，未宣指定cross单位。
+
 ## O5：原固定 Y 的有效断点
 
 R805–930 固定源/全jets/两图/Norm/trace/锚/运行 pins 见[逐字前态](open-archive-2026-11-28-before-exact-Lame-conjugation.md)沿链，不重算。R907原四artifact真404，producer_inputs_pending；不能据摘要重造数组。五目标128→672、E2176九NormΦ/两端格仍需原 producer。未付 real Rcal I_Z³、YP/FM128/634、508主部rank507、P1 c/a、原σ/cY、活跃eη、d/N、nonp/Poincaré/splitting。R870的16ni/1959位d*须合法好约化非零；YL1=0非rank0、UE=dY+2period、End⁰G=F、torus≥g+1、μ3qφ*=0均不删Y。

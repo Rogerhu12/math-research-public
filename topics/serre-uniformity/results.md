@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原正块的完整有限Beta矩及Frobenius反射权（已证明）**：[R1258](results/R1258-original-Radau-Beta-moments-and-Frobenius-reflection-weights.md)原节点权w0=Q0^−2、wλ=[3λ²(1−λ)Q′²]^−1的矩s_j=s0(1/3)_j/(5/3)_j至2N，s_2N=−1/4。Jacobi双极留数付每个端点与共振前单位，故实际P(S,T)=m s0·Beta(J_ST)/2。非零反射权vλ平方在Fp但vλ不必在Fp；canonical读数仍保Φ_T(λ)^p，反射与Frob不混同，未宣指定cross单位。
+
 - **实际最高Hecke来源与12p有限生成（已证明）**：[R1257](results/R1257-original-highest-Hecke-source-and-finite-CM-reachability.md)原KS几何/六层尖点规范为2r^(n+1)T与12r^(n+1)T；完整norm与r0返回给N^(m+1)及准确首系数相位。一次θPodd在fine Γ6单射，weight2p给good指数N≤12p检测；a↦a1a双向证明实际Hecke像A≅T*、commutant=A，故实际Q在A_odd、Q²在A_even。wholeMW空间精确A_even T0并保同一两deck；最后CM jet可达仍是待证条件，无半单/全局inert冒称。
 
 - **原有向对偶Hilbert条件及Gaussian完整自动退化（已证明）**：[R1256](results/R1256-original-oriented-dual-cross-ratio-and-entangled-Hilbert-determinant.md)真有向交比W以ω^−3 εN运输，Tate逐行权和付全部非p位p倍估值。εN=sgnE[2]时局部Hilbert指数−4Tr(AB)与全部p位给真实交错行列式D=0；但原平移Appell核对称性保全部常数，实际两Gaussian包严格B_j=72(2δβ^(p+1)/Γ)^(p−8)A_j，所以该必要式在整个Gaussian族自动成立，不排任何节点。原全mask及其它SS分量继续。
