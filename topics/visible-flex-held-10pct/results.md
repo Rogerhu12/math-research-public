@@ -297,3 +297,5 @@ R86 后续实际入口：[当前CLI修复与真实完整构造器](notes/2026-11
 - [R112：固定正面积长柱握持、S=.36端核与全部组件直径预算](results/R112-tall-column-short-window-whole-diameter-budget.md)：真区间端核/握持比例、同球覆盖所有组件与交叉点对的具体充分窗口，实际.256前缀两层有限诊断及未接受48项warm；新完整BVP与几何仍待验。
 
 - [R113：长柱新窗的准确换参根和局部唯一性](results/R113-tall-window-exact-warm-anchor-and-uniqueness.md)：在真实原48系数准确材料积分上，S=.36整λ盒导数严格为负；存在唯一保q且保同子核的根，严格λ*∈(.375079,.375827)。新CLI三层真区间输出与旧R109入口逐字回归，有限M48完整BVP仍需验收。
+
+- [R114：旋转参考扰动的全时间预算与长柱交换](results/R114-rotating-reference-time-slabs-and-column-commutation.md)：同一R112桥尾静态预算推出时间弦的支持、曲率和固定g误差；非保护前缀新增一个真实Hessian标量。插柱和线性时间弦交换，真实种子柱五层有理计算已付；未冒新完整场证书。

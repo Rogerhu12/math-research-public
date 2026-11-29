@@ -1,0 +1,139 @@
+{
+  "phase": "7/10",
+  "diameter_design": "141/50",
+  "required_absolute_reach": "423/5000",
+  "actual_seed_core_curvature_upper": "2.262918533541",
+  "active_design_full_field_certified": false,
+  "rows": [
+    {
+      "N": 1024,
+      "m_lower": "0.999999985396861",
+      "bridge_if_static_R112": {
+        "static_metric_ceiling": "-0.0000026286052886",
+        "added_defect_at_eta_zero_upper": "0.000003628614827",
+        "support_lower": "0.400484270810",
+        "curvature_upper": "11.601725576817"
+      },
+      "tail_if_static_R112": {
+        "static_metric_ceiling": "0.0000007407440557",
+        "added_defect_at_eta_zero_upper": "0.000000259255753",
+        "support_lower": "0.509661218281",
+        "curvature_upper": "11.690934563934"
+      },
+      "R112_actual_seed_cylinder": {
+        "metric_upper": "0.000000363078609",
+        "support_lower": "0.598968900207",
+        "curvature_upper": "2.262919355159"
+      },
+      "R67_cap_if_same_marker": {
+        "metric_upper": "0.000000029206276",
+        "support_lower": "0.099699998544",
+        "curvature_upper": "0.025200000736"
+      }
+    },
+    {
+      "N": 2048,
+      "m_lower": "0.999999996349215",
+      "bridge_if_static_R112": {
+        "static_metric_ceiling": "0.0000000928462090",
+        "added_defect_at_eta_zero_upper": "0.000000907153707",
+        "support_lower": "0.400484282289",
+        "curvature_upper": "11.601725266899"
+      },
+      "tail_if_static_R112": {
+        "static_metric_ceiling": "0.0000009351860013",
+        "added_defect_at_eta_zero_upper": "0.000000064813939",
+        "support_lower": "0.509661225323",
+        "curvature_upper": "11.690934299927"
+      },
+      "R112_actual_seed_cylinder": {
+        "metric_upper": "0.000000090769653",
+        "support_lower": "0.599484450103",
+        "curvature_upper": "2.262918738946"
+      },
+      "R67_cap_if_same_marker": {
+        "metric_upper": "0.000000007301569",
+        "support_lower": "0.099699999636",
+        "curvature_upper": "0.025200000184"
+      }
+    },
+    {
+      "N": 4096,
+      "m_lower": "0.999999999087303",
+      "bridge_if_static_R112": {
+        "static_metric_ceiling": "0.0000007732113979",
+        "added_defect_at_eta_zero_upper": "0.000000226788427",
+        "support_lower": "0.400484285158",
+        "curvature_upper": "11.601725189420"
+      },
+      "tail_if_static_R112": {
+        "static_metric_ceiling": "0.0000009837964995",
+        "added_defect_at_eta_zero_upper": "0.000000016203485",
+        "support_lower": "0.509661227084",
+        "curvature_upper": "11.690934233926"
+      },
+      "R112_actual_seed_cylinder": {
+        "metric_upper": "0.000000022692414",
+        "support_lower": "0.599742225051",
+        "curvature_upper": "2.262918584892"
+      },
+      "R67_cap_if_same_marker": {
+        "metric_upper": "0.000000001825393",
+        "support_lower": "0.099699999909",
+        "curvature_upper": "0.025200000046"
+      }
+    },
+    {
+      "N": 8192,
+      "m_lower": "0.999999999771825",
+      "bridge_if_static_R112": {
+        "static_metric_ceiling": "0.0000009433028398",
+        "added_defect_at_eta_zero_upper": "0.000000056697107",
+        "support_lower": "0.400484285876",
+        "curvature_upper": "11.601725170050"
+      },
+      "tail_if_static_R112": {
+        "static_metric_ceiling": "0.0000009959491248",
+        "added_defect_at_eta_zero_upper": "0.000000004050872",
+        "support_lower": "0.509661227524",
+        "curvature_upper": "11.690934217425"
+      },
+      "R112_actual_seed_cylinder": {
+        "metric_upper": "0.000000005673104",
+        "support_lower": "0.599871112525",
+        "curvature_upper": "2.262918546379"
+      },
+      "R67_cap_if_same_marker": {
+        "metric_upper": "0.000000000456349",
+        "support_lower": "0.099699999977",
+        "curvature_upper": "0.025200000012"
+      }
+    },
+    {
+      "N": 16384,
+      "m_lower": "0.999999999942956",
+      "bridge_if_static_R112": {
+        "static_metric_ceiling": "0.0000009858257093",
+        "added_defect_at_eta_zero_upper": "0.000000014174277",
+        "support_lower": "0.400484286055",
+        "curvature_upper": "11.601725165208"
+      },
+      "tail_if_static_R112": {
+        "static_metric_ceiling": "0.0000009989872812",
+        "added_defect_at_eta_zero_upper": "0.000000001012718",
+        "support_lower": "0.509661227634",
+        "curvature_upper": "11.690934213300"
+      },
+      "R112_actual_seed_cylinder": {
+        "metric_upper": "0.000000001418276",
+        "support_lower": "0.599935556262",
+        "curvature_upper": "2.262918536751"
+      },
+      "R67_cap_if_same_marker": {
+        "metric_upper": "0.000000000114088",
+        "support_lower": "0.099699999994",
+        "curvature_upper": "0.025200000003"
+      }
+    }
+  ]
+}
