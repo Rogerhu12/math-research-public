@@ -586,3 +586,7 @@
 ## R868：精确新袖的全正常管与真新rim
 
 [完整证明](R868-the-exact-sleeve-normal-tube-and-the-new-unmarked-rim-curves.md)：R866真径区[.990499,2.009501]全部双核/四精确袖、全角全相全±.1422，用原同一Λ16世界场有n·X>.0064且完整主曲率<6.05，真三Gram恒等同时成立。新实际r_*、ψ+ξ_*四接缝在中央真二次起钟且其余像C³时恰为全非C³ locus，原3间隙空间曲线标识适用于新半径，实际嵌入条件下全E3不等形。其余C²frame不能自动借此标识；中央三Gram/II/flow及同输入精化仍欠。
+
+## R869：真实中央height图与角向输运
+
+[完整证明](R869-a-central-height-atlas-and-the-integrated-true-angular-transport-defect.md)：R866真新rim上用单一真实F0的f,w，给三维height+纵向三分量IVP和一真实角余式；实际角误差是其带符号向量积分，g误差≤3|ε|/w+(|ε|/w)^2。三世界高度图必须按实际法向换符号/付接口误差，负radicand不clip。全角全相真长.12例分母>.828S/曲率<2.83，仅付解码非退化，未付余式/全.881匹配。89原实际三图两二jet分量及全Gram/II/正常流继续。
