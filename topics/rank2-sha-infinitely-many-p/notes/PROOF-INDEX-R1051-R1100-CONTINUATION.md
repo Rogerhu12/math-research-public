@@ -765,3 +765,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1076§26：每个固定外素的有限例外与全分母边界
 
 实际通用向量扩张Frob给每一固定外素只有限例外，并保明确的新split分母例；此逐素有限性不能替代随层全部外素的统一界，也未付到原E17的非零比较。 [同编号全文](../results/R1076-original-negative-two-global-traces-and-denominators.md)。
+
+### R1077§17：固定二挠积分、完整逆支方差与裸全母四差
+
+固定Z_S成为三个真定点积分，全[a]拉回严格留下完整逆支方差；原整数Γ生成元的裸四差全log非零。此结论在施原eτ之前，不能将全域四差代作native比较。 [同编号全文](../results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。

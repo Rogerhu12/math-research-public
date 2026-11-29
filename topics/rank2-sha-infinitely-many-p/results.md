@@ -299,3 +299,7 @@
 ### R295§28：两个活类全部外素取向的精确算术角色
 
 真实目标格迹、完整2/17升举及横截Lefschetz给全部相位：x边为χ₋₄或χ₋₂，y边再乘ψ₀/ψ₁₇。公δ分支与v₂D=2的交换均保，留下包的总外分母仍待估计。 [同编号全文](results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。
+
+### R1077§17：固定二挠积分、完整逆支方差与裸全母四差
+
+固定Z_S成为三个真定点积分，全[a]拉回严格留下完整逆支方差；原整数Γ生成元的裸四差全log非零。此结论在施原eτ之前，不能将全域四差代作native比较。 [同编号全文](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
