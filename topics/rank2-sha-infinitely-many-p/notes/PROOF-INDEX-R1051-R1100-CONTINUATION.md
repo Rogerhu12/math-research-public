@@ -557,3 +557,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1076§15：原theta分割点的去根、有界复值与固定外分母
 
 用两个真实CM核的Bezout式给s(P)²的全球代数表达；全部复嵌入有统一界，固定整数D清各层输入的全部分母。负二权新增分母仍保留。 [同编号全文](../results/R1076-original-shadow-prym-torsion-and-local-readers.md)。
+
+### R1076§16：原Fourier互补CM同源的全相位与两个p格
+
+完整磁平移和真实Weil标记给w(k)=A_{ΦD}(Q_k)、Φ^†Φ=1/p^r及全部复界；确定两个p位整格和原负二完整和的共轭位补偿。 [同编号全文](../results/R1076-original-shadow-prym-torsion-and-local-readers.md)。

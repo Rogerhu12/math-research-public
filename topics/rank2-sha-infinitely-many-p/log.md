@@ -679,3 +679,11 @@ R1076 section 14 reviewed finite-layer proof非FF后立即实际pull --rebase：
 R1076 section 15 reviewed finite-layer proof非FF后立即实际pull --rebase：公共已读775ca6cef7fa43c2673660ddbc90247fe36778a4（2026-11-29 01:47:23 UTC），根/本题README diff为空；更新本次未发布提交并重推。
 
 R1076 section 15 reviewed finite-layer proof非FF后立即实际pull --rebase：公共已读9e6d12e425ac4da82d7563b776b87d1502e6b93c（2026-11-29 01:47:36 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 01:48:01 UTC：R1076§16：原Fourier互补CM同源的全相位与两个p格
+
+逐项核规范拉回、Gauss相位、所有整数向量的原单位矩及n>m求值单射，不以单一截面代表整个整格。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R1076 section 16 reviewed finite-layer proof非FF后立即实际pull --rebase：公共已读ee9b1b3853cbe29f0c0cb16002e132334c2062bd（2026-11-29 01:48:22 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1076 section 16 reviewed finite-layer proof非FF后立即实际pull --rebase：公共已读b92baac4be0faa6bd8414224036912f315877963（2026-11-29 01:48:35 UTC），根/本题README diff为空；更新本次未发布提交并重推。
