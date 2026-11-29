@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-moving-positive-even-damping-3395-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-zero-degree-two-plane-quartic-3400-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；degree2旧闭面/ℒ𝒦TJunit、degree3-m0二重差与两真接触、degree4-m0原插值Π保档。新[外围总头S6=δT+6α整零面闭](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-peripheral-cubic-sum-head-unit.md)：I+αB/δ原组合和真CC+CD在条件面为旧unit−9αℒ²/(2δ²)，两个显式普通差商返完整标签；不依K/T/h新unit。附原h+2πZ=2πℒS6/(αδ)unit。旧漏3链仍撤、正确T证已刊。继续剩余四Ci/11H/16P/三jet与真实平面四次投影，以及其它degree/m≠0原条件。
+1. rankH4余211/1⁴；degree2旧闭面及ℒ𝒦TJS6/h+2πZunit、degree3/4-m0完整原结论保档。新[原平面四次](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-unique-smooth-projection-and-original-plane-quartic.md)：四活动极式无基点，完整三等向分类排w第二原像；V一阶给完整基点理想(ℓw)，除后真三四次无基点。原N关于U线性付几何双有理，γw尺度准确；完整原式给w像[0:−πT/α:1]及二阶C2。像次数/光滑/正规化仅几何纤维，不假设相对平坦；Lproj/C2零面全留。继续剩余二次除子、四Ci/11H/16P和其它degree/m≠0。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
