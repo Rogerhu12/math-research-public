@@ -416,6 +416,10 @@ def completed_publication_log(repo,item,head,when):
             actual_log_tail=raw.decode("utf8",errors="replace")[-1000:].replace(chr(27),"<ESC>"))
     except Exception as error:
         record["diagnostic_failure"]={"step":step,"type":type(error).__name__,"message":str(error)}
+    if spec.get("metadata_only") is True:
+        record.pop("actual_log_tail",None)
+        record.pop("excerpt_kind",None)
+        record["scope"]="Administrative whole-log identity only; root will retrieve the complete original text after this metadata permits it. No scientific computation or log excerpt."
     data=(json.dumps(record,ensure_ascii=False,separators=(",",":"))+"\n").encode()
     if len(data)>=20000:
         record["actual_log_tail"]=record.get("actual_log_tail","")[-1500:]
@@ -828,6 +832,36 @@ def inventory_current_json_whitespace(repo,item,head,when):
     return {JSON_WHITESPACE_INVENTORY:data}
 
 
+
+JSON_WHITESPACE_BINDING = TOPIC+"notes/2026-11-29-current-note-json-whitespace-prepared-binding.json"
+
+def capture_current_json_whitespace(repo,item,head,when):
+    key="current_json_whitespace_capture"
+    if key not in item:
+        return {}
+    if (set(item)!={"id","message",key,"files","edits"} or item["files"]
+            or item[key]!={"binding_path":JSON_WHITESPACE_BINDING}
+            or file_at(repo,head,JSON_WHITESPACE_BINDING) is not None
+            or any(e["path"] not in (HANDOFF,TOPIC+"log.md")
+                   or e["op"] not in ("root_pull_ledger","replace","append") for e in item["edits"])):
+        raise ValueError("inventory capture permits only read-only inventory, its binding and H/log bookkeeping")
+    prepared={"id":item["id"],"message":item["message"],
+              "current_json_whitespace_inventory":{"receipt_path":JSON_WHITESPACE_INVENTORY},
+              "files":[],"edits":[]}
+    raw=inventory_current_json_whitespace(repo,prepared,head,when)[JSON_WHITESPACE_INVENTORY]
+    obj=api("git/blobs",post={"content":raw.decode("utf8"),"encoding":"utf-8"})
+    if obj.get("sha")!=gitsha(raw):
+        raise ValueError("complete temporary JSON inventory object identity disagrees")
+    descriptor=dict(schema="whole-current-note-json-whitespace-prepared-binding-v1",
+        full_inventory=dict(path=JSON_WHITESPACE_INVENTORY,bytes=len(raw),git_blob_sha=obj["sha"],sha256=sha(raw)),
+        head=head,actual_pull_utc=when,run=os.environ["GITHUB_RUN_ID"],
+        attempt=os.environ["GITHUB_RUN_ATTEMPT"],
+        scope="Temporary complete read-only administrative inventory for root review; all existing source, proof, state and report bytes remain unchanged. Any later eligible formatting publication must include this complete inventory in the topic. This grants no formatting permission.")
+    data=(json.dumps(descriptor,separators=(",",":"))+"\n").encode("ascii")
+    if len(data)>=1300:
+        raise ValueError("inventory binding exceeds its declared bound")
+    return {JSON_WHITESPACE_BINDING:data}
+
 def install(repo,item,head,when):
     changes,formatted_names=install_formats(repo,item,head,when)
     changes.update(completed_publication_log(repo,item,head,when))
@@ -835,6 +869,7 @@ def install(repo,item,head,when):
     changes.update(capture_historical_handoff_audit(repo,item,head,when))
     changes.update(guard_historical_handoff_navigation(repo,item,head,when))
     changes.update(inventory_current_json_whitespace(repo,item,head,when))
+    changes.update(capture_current_json_whitespace(repo,item,head,when))
     for f in item.get("files",[]):
         name=path_ok(f["path"])
         if name in changes:
@@ -939,6 +974,9 @@ def main():
             paths.add(path_ok(item["historical_handoff_navigation"]["receipt_path"]))
         if "current_json_whitespace_inventory" in item:
             paths.add(path_ok(item["current_json_whitespace_inventory"]["receipt_path"]))
+        if "current_json_whitespace_capture" in item:
+            paths.add(path_ok(item["current_json_whitespace_capture"]["binding_path"]))
+            paths.add(TOPIC+"notes/")
     with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
         repo=Path(tmp)/"main"
         call(tmp,"clone","--filter=blob:none","--single-branch","--branch","main","--depth=16",
