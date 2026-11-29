@@ -247,3 +247,8 @@ R112付固定S=.36、Ω=.70、w=.01、柱长.568、D*=2.82的严格条件比例�
 .40真实完成七次原Newton赋值，J6全部249013维/78606304项与1715对QR已返，最新原场SHA7b32c0f67e38555f438caa415daa4da112ef30edab41923a21435f152094338e；下一回溯前owner信号9。独立.3875首完整J后原α1至1/8逐次域拒，α1/16原merit84236.97843→74036.42223接受，下一J2装配中owner信号9。最高完整验收仍.3754538333421505，工程负码不冒数值不收敛。原线性tail exporter随后真返完整64模/斜率，含共同48模逐比特匹配的全部六门、0 nonlinear calls；port SHA4ca843abee01c0c7d72ea86fbe25be5683be445e67ecfcc84f4d72acc4be2b38。首M64完整lift被信号9中断，未产出初猜。只登记小源/原结果和哈希；[完整记录](notes/2026-11-29-f9f458c8-numeric-short36-two-stages-and-port.md)。
 
 13:26 UTC起执行器失联，13:31:04起私库每小时实际pull有客观缺口；API核规则和QUEUE不冒git pull。依根§8仅用集成传小文本，恢复即两库pull --rebase和规则diff。当前备用快照public 02fc06560c309807243e410e68dc5e5750b29699、private 2fa3e5f523f9ea8eb18c219b0f91bb9b408a8893，两README/私README均原blob、QUEUE仍本会话进行中。
+
+
+## 2026-11-29 — Astra-held10-f9f458c8-20261129：真实双端原门与保持全RMS的完整初猜
+
+七点/六方向/四步长对原V5真fun/BC和解析Jac作实际比较，delta列最佳相对差1.918e−10，真实上一Newton方向误差随h²下降，未在所测子空间发现系统导数错；不冒完整逆界。真实J4全方向原边界线性残差1.099e−14，但全有限步末端误差.0277301，定位到真实有限步非线性。固定48p的48×145终端修正仅2.748e−8，加原145入口及左右.02 quintic窗后，新完整场a1376950db6a938a34512db0c9f0b8b5fb4e8c0aa89cf0f4b51eb84d47985175真过全部193BC。全部受改181单元原Lobatto与域已真返；左局部RMS增至.000430083（没有隐瞒），右.00104270，未改1606格.00323050更大，故全最大RMS完全不变、仍未收敛。全部其余网格/控制/物理尺度位同。[实际场](notes/2026-11-29-f9f458c8-math-lambda400-both-endpoint-ramps.md)、[方向诊断](notes/2026-11-29-f9f458c8-math-lambda400-directional-jac.md)和[已观察标量摘录](notes/2026-11-29-f9f458c8-math-lambda400-observed-scalar-excerpt.json)保存；摘要JSON按已返回数重新编排，不冒本地原JSON的字节身份。宿主仍不可用，复用完整J6的全场候选求解尚待恢复，不在此作为完成。

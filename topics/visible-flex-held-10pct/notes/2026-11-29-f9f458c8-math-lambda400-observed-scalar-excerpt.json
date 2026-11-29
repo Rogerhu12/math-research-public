@@ -1,0 +1,344 @@
+{
+  "scope": "Recovered scalar excerpt from live executions on the original M48/angular-1536 S=.36, lambda=.40 model. Full raw scalar files remain local. Excerpt numbers retain displayed precision. No nodal data or assembled Jacobian is included.",
+  "accepted_BVP": false,
+  "step3": "868149d44970db80c83c43f3bf26fa0afce669b16e2f9d7c23340f059e3a2ffe",
+  "step4": "b49b21978b25027f292466c66f68d88f7bab6980f79a1b5da241b9f7ef055c6a",
+  "step5": "33caf0f9c7ee47571021132d8964f1d479d6cf4808090903ff6bcb31c361c02b",
+  "step6": "7b32c0f67e38555f438caa415daa4da112ef30edab41923a21435f152094338e",
+  "rhs_nodes": [
+    0,
+    178,
+    244,
+    456,
+    735,
+    1357,
+    1716
+  ],
+  "physical_s": [
+    0,
+    0.1094457255496129,
+    0.17511316087938067,
+    0.3004481817792797,
+    0.43839093400706064,
+    1.0934178158426489,
+    1.459092982963848
+  ],
+  "base_BC": {
+    "row_convention": "zero-based, terminal index measured within the 48 ending entries of the 193-vector",
+    "terminal_weight_to_physical": 0.02,
+    "rows": [
+      "iteration",
+      "inlet_inf",
+      "inlet_peak",
+      "outlet_inf",
+      "outlet_peak"
+    ],
+    "values": [
+      [
+        3,
+        0.000002911939279912068,
+        0,
+        0.00008495951785652842,
+        46
+      ],
+      [
+        4,
+        0.0000028664402362127417,
+        0,
+        0.00008375652674831969,
+        46
+      ],
+      [
+        5,
+        0.000002821652103635053,
+        0,
+        0.00008234220157630756,
+        46
+      ],
+      [
+        6,
+        0.000002645298941936214,
+        0,
+        0.00007729378879977778,
+        46
+      ]
+    ]
+  },
+  "original_V5_delta": {
+    "calls": 7,
+    "original_function_sha256": "6b9e028b36f3fcd57c5b0e7eb6acfec1564899bea9ca0e49e8b9f678583b0507",
+    "executed_function_sha256": "8a8b800799cc557992e882c907b98488bcd9bb20bb0d0495ede5afec0c31e052",
+    "analytic_column_source_sha256": "7e4e6c6322a52e08169ba0d07c6a81a1ac9eabfebe2d3de746e5c3873c92db03"
+  },
+  "actual_previous_increment": {
+    "state_inf": 0.000012884566408369602,
+    "scaled_p_inf": 0.11927191599534126,
+    "physical_delta_change": 7.965767254600086e-9
+  },
+  "directions": [
+    {
+      "name": "additive_delta",
+      "h": [
+        0.00004,
+        0.00001,
+        0.0000025,
+        6.25e-7
+      ],
+      "relative_rhs": [
+        3.83466e-8,
+        2.38398e-9,
+        1.9176217761983975e-10,
+        4.03937e-10
+      ],
+      "best_absolute_rhs": 3.888691590958615e-8,
+      "exact_rhs_inf": 202.78720440180905
+    },
+    {
+      "name": "support_harmonic_6",
+      "h": [
+        0.001,
+        0.00025,
+        0.0000625,
+        0.000015625
+      ],
+      "relative_rhs": [
+        0.000088080955,
+        0.0000036875899760315013,
+        0.000017076707,
+        0.000059190869
+      ],
+      "best_absolute_rhs": 7.724302797211535e-9,
+      "exact_rhs_inf": 0.002094675071636964
+    },
+    {
+      "name": "support_harmonic_72",
+      "h": [
+        0.001,
+        0.00025,
+        0.0000625,
+        0.000015625
+      ],
+      "relative_rhs": [
+        0.00001951107001794805,
+        0.0000033471128896972514,
+        0.000011008714447862137,
+        0.00003618347019232351
+      ],
+      "best_absolute_rhs": 9.474562126746963e-9,
+      "exact_rhs_inf": 0.0028306653045758984
+    },
+    {
+      "name": "support_harmonic_144",
+      "h": [
+        0.001,
+        0.00025,
+        0.0000625,
+        0.000015625
+      ],
+      "relative_rhs": [
+        0.0000013044530454760361,
+        8.066383719153313e-8,
+        9.58528115889064e-9,
+        4.491985726345882e-8
+      ],
+      "best_absolute_rhs": 3.212006177192813e-8,
+      "exact_rhs_inf": 3.3509775107250253
+    },
+    {
+      "name": "step4_minus_step3_state",
+      "h": [
+        2,
+        0.5,
+        0.125,
+        0.03125
+      ],
+      "relative_rhs": [
+        0.0016106145435066809,
+        0.00010065006895244352,
+        0.000006290577152405553,
+        3.931607910505261e-7
+      ],
+      "best_absolute_rhs": 1.185813394526114e-9,
+      "exact_rhs_inf": 0.003016101695040058,
+      "relative_terminal": [
+        0.08884563243327787,
+        0.005576380138558151,
+        0.0003486161774433574,
+        0.000021788874774550203
+      ]
+    },
+    {
+      "name": "step4_minus_step3_full",
+      "h": [
+        2,
+        0.5,
+        0.125,
+        0.03125
+      ],
+      "relative_rhs": [
+        0.0016106148405707285,
+        0.00010065008753301669,
+        0.0000062905777964399945,
+        3.9316086226281374e-7
+      ],
+      "best_absolute_rhs": 1.1858137080773823e-9,
+      "exact_rhs_inf": 0.0030161019462541755,
+      "relative_terminal": [
+        0.08884563243103764,
+        0.005576380139103705,
+        0.0003486161487898013,
+        0.000021788874774550203
+      ],
+      "terminal_best_absolute": 4.875624005047293e-10
+    }
+  ],
+  "J4_ray": {
+    "linear_BC_inf": 1.098393362483803e-14,
+    "accepted_alpha": 0.015625,
+    "columns": [
+      "alpha",
+      "true_weighted_outlet_inf",
+      "peak",
+      "outlet_nonlinear_remainder_inf",
+      "remainder_peak"
+    ],
+    "values": [
+      [
+        0,
+        0.00008375652674831969,
+        46,
+        0,
+        0
+      ],
+      [
+        0.015625,
+        0.00008234220157630756,
+        46,
+        0.000003283961389785595,
+        7
+      ],
+      [
+        0.03125,
+        0.00008066084052138455,
+        46,
+        0.000013140620101072197,
+        7
+      ],
+      [
+        0.0625,
+        0.00007615800926699823,
+        46,
+        0.000052632641709933706,
+        7
+      ],
+      [
+        0.125,
+        0.0001988817189210872,
+        7,
+        0.00021161351413191915,
+        7
+      ],
+      [
+        0.25,
+        0.0008531383263391574,
+        7,
+        0.0008640512936627256,
+        7
+      ],
+      [
+        0.5,
+        0.0037747189239224575,
+        7,
+        0.0037819942354714977,
+        7
+      ],
+      [
+        1,
+        0.02773006922003584,
+        7,
+        0.027730069220035826,
+        7
+      ]
+    ]
+  },
+  "terminal_projection_step5": {
+    "rows": [
+      "weighted_inf",
+      "physical_inf",
+      "correction_inf",
+      "singular_max",
+      "singular_min"
+    ],
+    "values": [
+      [
+        0.00008234220157630756,
+        0.0000016468440315261513,
+        3.622803886290296e-8,
+        519340.24351189786,
+        202.84443309619817
+      ],
+      [
+        8.822783920301704e-10,
+        1.764556784060341e-11,
+        7.005413942124002e-13,
+        519340.1291199455,
+        202.82991999608902
+      ],
+      [
+        1.6254901070988926e-17,
+        3.2509802141977855e-19,
+        null,
+        null,
+        null
+      ]
+    ],
+    "both_ranks": 48
+  },
+  "two_endpoints_step6": {
+    "right_field_sha256": "299e792ea52abc04dd17eb7275ecd2e1c4f8bdb09ffe039d803dd2d7bd8bbdf4",
+    "two_endpoints_field_sha256": "a1376950db6a938a34512db0c9f0b8b5fb4e8c0aa89cf0f4b51eb84d47985175",
+    "grid_control_scale_equal": true,
+    "unchanged_node_span_inclusive": [
+      129,
+      1664
+    ],
+    "full_changed_native_cell_counts": [
+      129,
+      52
+    ],
+    "left_width": 0.02,
+    "right_width": 0.02,
+    "all_native_changed_cells_in_domain": true,
+    "prepost_left_max": [
+      0.00003058495814024908,
+      0.0004300828935947763
+    ],
+    "peak_cells_left": [
+      128,
+      119
+    ],
+    "prepost_right_max": [
+      0.0010426692980572945,
+      0.00104270131723742
+    ],
+    "peak_cells_right": [
+      1664,
+      1664
+    ],
+    "unchanged_witness": {
+      "cell": 1606,
+      "x": 0.944375,
+      "rms": 0.003230502819416108
+    },
+    "global_max_RMS_exactly_preserved": true,
+    "weighted_inlet": 8.271806125530277e-25,
+    "weighted_terminal": 1.2685348059559654e-17,
+    "terminal_weighted_history": [
+      0.00007729378879977778,
+      3.7528191691725165e-10,
+      1.2685348059559654e-17
+    ],
+    "terminal_correction_inf": 2.747985275954241e-8,
+    "inlet_correction_inf": 0.000002645298941936214
+  }
+}
