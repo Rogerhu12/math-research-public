@@ -89,3 +89,7 @@ R1078§§29–30已付全Miller Gauss号、物理双Cartan角及惰性p的BSS整
 ### R1078§34：原两角在固定判别式三向量上的完整收缩
 
 CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定整Brandt向量的两原Cartan收缩；完整/c因子先保留，研究位才以c≡1化简。全四元数式保同一ab与12重计数。 [同编号全文](results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)。
+
+### R1078§35：两个原Cartan的完整长行非零占比
+
+保持物理初始线与有限标；两原角中心化的常数逐行保留。真Kummer覆盖和满级Brandt计数给1−O_f(1/p)完整原行非零；总和中的相消仍未排除。 [同编号全文](results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)。

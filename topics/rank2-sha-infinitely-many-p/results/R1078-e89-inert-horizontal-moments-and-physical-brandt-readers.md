@@ -296,3 +296,46 @@ $$
 [Cai–Shu–Tian，*Explicit Gross–Zagier and Waldspurger formulae*，定理 1.8](https://msp.org/ant/2014/8-10/ant-v8-n10-p05-p.pdf)。[BHKO，式 (1.6)、(3.7)，引理 3.2、定理 1.11 与备注 4.10](https://arxiv.org/pdf/2408.13932)。
 
 **状态：本节各显示恒等与局部/行/图非零只按各自范围使用；原双角总周期的独立非零仍未证明。**
+
+## 35. 两个原Cartan的完整长行非零占比
+
+沿用 (AR1–5)，令 $l=q_1,\ r=q_2,\ M=3n$。固定充分大的研究素 $p$，再取 $l\equiv-1\bmod Mp$ 充分大，最后取 $r\equiv-1\bmod Mp$ 充分大。全程保留 $F=F_\psi$ 及其原 $f$ 级。$\Gamma=\mathcal O_B^\times$ 有十二元。$\beta,\eta$ 分别遍历范数 $l,r$ 的全部整四元数。在 $\alpha=\beta\eta$ 中，两个原出线依次是 $\operatorname{im}\beta\bmod l$ 与 $\beta D,\ D=\operatorname{im}\eta\bmod r$；返回的原标记是 $\bar\eta\bar\beta x_0$。对每个总右理想，先取其唯一指数 $l$ 第一邻理想，再取第二个邻理想，生成元对恰有 $12^2$ 个。设 $\mathcal V$ 为模 $M$ 的可逆四元数中减范数为 $-1$ 的全体。定义
+$$
+ H_v(D)=\sum_{N\beta=l} L_1(\operatorname{im}\beta)
+       F(\bar v\bar\beta x_0)L_2(\beta D),\qquad
+ K_B={1\over 12^2}\sum_{N\eta=r}H_{\eta\bmod M}(\operatorname{im}\eta).
+ \tag{AS1}
+$$
+$M\mathcal O_B\subset f\mathcal O_B$，所以 $v$ 足以决定上式的原标记。$\eta$ 的十二个右生成元给同一求和项。$H_v$ 中所有 $\beta D$ 都来自 (AR2) 的实际格乘法。
+
+保留原标尺。置 $c_i=L_i(u_i)$，其中 $j(z)=u_i\bar z$，故 $L_i(jD)=c_i-L_i(D)$，而 $L_i(uD)=L_i(D)$ 对 $u\in\mu_6$ 成立。设 $L_i^\circ=L_i-c_i/2$，这是对同一原数值取中心。原 $K_q^\times$ 不变测试线受 $j$ 的标量为 $\epsilon(\pi_q)\epsilon(B_q)$，见 BHKO 引理 3.13 证明引用的局部定理；好处 $j$ 本在极大紧群，标量一。有限处标量积为 $+1$，因为原 $E$ 全局符号 $+1$，无穷处两个符号都为 $-1$。所以 $F(x\bar u)=F(x)$ 对原对角的 $u\in\Gamma$ 成立，$\bar u x_0$ 使用 $x_0=1$。从每个左 $\Gamma$ 轨选 $\beta$。因 $AB+(c_1-A)(c_2-B)=2(A-c_1/2)(B-c_2/2)+c_1c_2/2$，故 $H_v/12=\sum_{[\beta]}F(\bar v\bar\beta x_0)(L_1^\circ(\operatorname{im}\beta)L_2^\circ(\beta D)+c_1c_2/4)$。令 $c_{\beta,v}=L_1^\circ(\operatorname{im}\beta)F(\bar v\bar\beta x_0)$，其符号随代表与第二个中心化角同步改变。原标尺附加项完整留在这个逐行式内。
+
+在 $r$ 处将 Cartan 识别为 $\mathbf F_{r^2}^\times/\mathbf F_r^\times$。令 $z$ 为 $D$ 的 $\mathbf F_{r^2}$ 坐标，固定两线性嵌入作比 $U_\beta(D)=(\beta z)/\overline{\beta z}$。作为 $\mathbf P^1$ 到范数一代数环面的有理映射，其一个几何零点和一个极点是两非分裂 Cartan 特征线的 $\beta^{-1}$ 像，二者被 $r$ 次 Frobenius 交换。对不同左轨及充分大的 $r$，这些二点集彼此不交。确实若在特征零重合，$\beta'\beta^{-1}$ 归一化 $K$：一条 $K$ 特征线重合后其共轭线也重合。此元减范数一、在 $l$ 外整，而 $N_{B^\times}(K)=K^\times\sqcup K^\times j$；$l$ 在 $K$ 惰性，加上范数一迫其所有地方估价零，即属于 $\Gamma$。给定 $l$ 共有限多对，特征零不重合只需再删有限多个 $r$；可直接在 $K$ 上固定分裂矩阵模型并约化这两个共轭线来验证。
+
+只要某个 $c_{\beta,v}\ne0$，则以 $0,\ldots,p-1$ 整数代表构造 $R_v=\prod_\beta U_\beta^{[c_{\beta,v}]}$，其几何除子有一处重数非 $p$ 倍。把 $L_2$ 限制到范数一群，$L_2(U_\beta(D))=2L_2(\beta D)$。故 $2H_v(D)/12-L_2(R_v(D))$ 是上式已明确、与 $D$ 无关的域内常数。$L_2$ 在范数一群上满射，取 $k_v$ 具有这个常数的 $L_2$ 值。范数一环面的 $[p]$ 经 $k_vR_v$ 的回拉是几何连通的次数 $p$ Kummer 覆盖，每个 $\mathbf F_r$ 有理点都不分歧；其核的 $p$ 元均在 $\mathbf F_r$。一个有理纤维完全分裂当且仅当原 $H_v(D)=0$。分歧点数至多 $2(l+1)$；Riemann–Hurwitz 给属数 $\le(p-1)l$，Hasse–Weil 遂给
+$$
+ \left|\#\{D\in\mathbf P^1(\mathbf F_r):H_v(D)=0\}
+                  -(r+1)/p\right|\le 2l\sqrt r .
+ \tag{AS2}
+$$
+
+最后说明所有 $v$ 均真有这样的 $\beta$。BHKO 命题 5.12 给 $F$ 在正号范数分支非零。固定一处 $F(gx_0)\ne0$，除有限个 $p$ 后剩余仍非零。可取 $g$ 在模 $M$ 减范数一：右乘 $\widehat{\mathcal R}_f^\times$ 可调节其减范数，BHKO 引理 3.11 在本原各处分歧级给其范数为 $\operatorname{N}_{K_q/\mathbf Q_q}\mathcal O_{K,q}^\times$，全局仅在 $3$ 留二分支；$x_0$ 属正分支。对每个 $v$，由 $\bar v\bar b=g\bmod M$ 确定一个模 $M$、减范数 $-1$ 的类 $b$。
+
+在这里固定的主同余层 $U(M)$ 上，给定可逆 $b\in\mathcal O_B/M$ 且 $\operatorname{Nrd}b\equiv l\bmod M$，有
+$$
+ \#\{\beta:N\beta=l,\ \beta\equiv b\bmod M\}
+ =\kappa_b(l+1)+O_M(\sqrt l),\qquad \kappa_b>0.
+ \tag{AS3}
+$$
+可取足够细固定层后推回。由范数一群在分裂的 $l$ 处强逼近，固定层 $l$-图内惟一一维本征表示均经减范数。全范数陪集指示函数到这些表示的投影是固定正质量。相应 Brandt 矩阵的其余本征值为绝对值 $\le2\sqrt l$，由 Jacquet–Langlands 与权二 Deligne 界。范数 $l$ 的右理想和落入指定 $\Gamma$-轨的生成元，给这一个矩阵元；对 $M>2$，固定模 $M$ 代表在十二个互异生成元中恰取一个，从矩阵元恰还原 (AS3)。固定有限多类可取公用正下界。至多 $12(l+1)/p$ 个生成元的第一原角等于 $c_1/2$。因此对 $p\gg_M1,\ l\gg_{M,p}1$ 每个 $v$ 皆有 $c_{\beta,v}\ne0$。
+
+并集界和 (AS2) 给出原实际的 $r+1$ 条第二因子线中，至少
+$$
+ (1-|\mathcal V|/p)(r+1)-2|\mathcal V|l\sqrt r
+ \tag{AS4}
+$$
+条的 $H_{\eta\bmod M}(\operatorname{im}\eta)$ 非零。所有第一方向及真实的两 Cartan 相对框都已保留。判据 (AR4) 要求 (AS1) 的总和；(AS4) 没有排除这些真正非零的行在 $\mathbf F_p$ 中相消。
+
+[BHKO，引理 3.11 与 3.13、命题 5.12](https://arxiv.org/pdf/2408.13932)。
+
+**状态：本节各显示恒等与局部/行/图非零只按各自范围使用；原双角总周期的独立非零仍未证明。**
