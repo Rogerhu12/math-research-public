@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/open-before-CNP-five-source-3075-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/open-before-fixed-analytic-root-denominators-3080-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -129,7 +129,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 [同W首位域与正定来源能量](results/R271-appendix-same-w-first-block-domain-and-positive-schur-source-energy.md)已给Sh∈H iff整个偶块在H，准确费用Γ(u)=sup|〈Ju,JHz〉|²/||Kz||²；原N/Y正则化列的全物理范数不能隐藏该费。W仅付g0∈closure RanK*，续同u的Γ有限性及原1/16输出逆权，不换任意闭包来源。
 
 
-原Haar旧逆/平滑/强图、临界窗/幂尺度/全射线/power1保；偶×unit无根、Qunit同分子相似及√condQ实际费用尖锐保。新[P=C的真实外部来源和图核心](results/R12-appendix-canonical-half-range-explicit-exterior-commutant-source-and-graph-core.md)：T=M√(w(y)w(y−1))U，||T^(2^j−1)||=βtop√(aj/c)。旧同bj给R=ΣbjT^(2^j−1)绝对norm收敛、ΞC(R)=旧W、R²=ρC(Z)；W非C整除使R在ρC像外/范数闭包内，故表示像真不闭。λC+W=X(λI+R)Xᵗ为实际非整除准亲和，RanX⊂Dom(C⁻¹W)、LX=XR且RanX是图核心；图Hilbert运输也实际准亲和。平方目标仍旧Z非原C，含RanC旧域仍被原根兼容论证排；继续共同flat原C来源与普通格。
+原Haar旧逆/平滑/强图、临界窗/幂尺度/全射线/power1、偶×unit无根/尖锐费用、P=C的Ξ外部R/旧W图核心保。新[增生分母全部固定解析因子排除](results/R12-appendix-fixed-analytic-factors-of-accretive-denominators-and-all-odd-head-orders.md)：任意固定f=z^ku、u(0)≠0及Reθ>0，Y²=C(f(C)Pθ)²无有界原解。完整有限头的全部低阶回绕≤BnτL||Y||²；整数系数环奇阶引理q^(2^(k+2))∈(d0,d2,…,d2k,q²−d2k+1)付真实尾幂费用。同一U_L^θ仅polylog增长、纯尾Q_L有界强*I，故矛盾。实际闭稳定根域不含Ran(f(C)Pθ)，规范半值域T无有界根；R88原C′有界强多项式逼近已付域交换。只求逆真u(C)单位，不倒f(C)，不主张移动k预算。非解析一般候选、共同flat原C来源及普通格续。
 
 
 [闭平方根的实际gauge分母](results/R12-appendix-regularized-gauge-square-root-actual-flat-denominator.md)已给明确P=RQ与Y，完整C自伴性把PT有界返回PH入原域；奇幂根的R/Q本身也须平坦。继续支付同一未知根的实际GR=RT+Q接口及全C自伴域。R143只有原二阶乘子的该接口，不能把头像反根直接识别为它，也不能把一般平坦源变成分母。

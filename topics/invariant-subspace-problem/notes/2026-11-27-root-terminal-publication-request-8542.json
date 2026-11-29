@@ -1,14 +1,14 @@
 {
-  "message": "ISP: prove full singleton NP five-source sigma elimination and quartic",
-  "parentCommit": "512e993f0dc074e5c07c29dd029126acb53aaa60",
+  "message": "ISP: exclude every fixed analytic factor of accretive root denominators",
+  "parentCommit": "a3d9dbb4e8d896edd4f92504dee7831043ca5e03",
   "rulesGitBlobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
   },
   "allowedPaths": [
-    "topics/invariant-subspace-problem/results/R150-appendix-unit211-W-b0-f-zero-full-singleton-NP-five-original-sigma-elimination-and-quartic.md",
-    "topics/invariant-subspace-problem/notes/HANDOFF-before-CNP-five-source-3075-8542.md",
-    "topics/invariant-subspace-problem/notes/open-before-CNP-five-source-3075-8542.md",
+    "topics/invariant-subspace-problem/results/R12-appendix-fixed-analytic-factors-of-accretive-denominators-and-all-odd-head-orders.md",
+    "topics/invariant-subspace-problem/notes/HANDOFF-before-fixed-analytic-root-denominators-3080-8542.md",
+    "topics/invariant-subspace-problem/notes/open-before-fixed-analytic-root-denominators-3080-8542.md",
     "topics/invariant-subspace-problem/HANDOFF.md",
     "topics/invariant-subspace-problem/open.md",
     "topics/invariant-subspace-problem/results.md",
