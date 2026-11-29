@@ -249,3 +249,9 @@ R989全篇10780B/root逐段审：真实mirror选e、四独立零均值rim响应�
 R987全篇33946B/root独立逐段核：固定真实director/弧长与skew，四affine肩全部同初g，扩大半径.926..2.074联合reach>.1815；两实际opposite末段的正交新能量/真二长度交换支付完整4矩、6/7正长、横曲率界与cov>8.4e−9。固定材料mark位置/切rank5k含真实inverse，任意目标ODE仅开角/正相；另真正二维曲patch全宏相exact并留held>1.035，整体central g/全像管/E3未付。
 
 本条公共Actions真实CLI pull于2026-11-29T17:47:51.858025+00:00至c7f3ea1af0b35ed595b86074b55c9dc90d5c301c后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R991-fixed-finite-annulus-and-triangular-metric — Astra-larger-e4e2a2bf-20261126
+
+R991全篇16916B/root独立核：真正固定N1024有限director和自身F0，dyadic全poly residual/J²、6节点精确有理插值和完整6导余项给整个四扩肩，数值阈值尚未运行；实际skew/normal cone与两annuli分离另界，中心contacts不授。精确Legendre对旧degree≤10正交，真primitive endpoints与投影误差分开。完整C=[[s/s0,(h−a h0)/p0],[0,p/p0]]，新world vector和径速四行给||C−I||F，导数/adjoint保两jets全依赖。原训练/验证/全终检全部保持；prepared source bug另在审修正未运行。
+
+本条公共Actions真实CLI pull于2026-11-29T17:47:55.018019+00:00至668ef8e025281d91345b5bfed827d262b3efcab6后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

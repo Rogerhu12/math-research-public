@@ -471,3 +471,5 @@
 - [119官方终态与全部原件定位](../notes/2026-11-29-run119-symmetric-turn-extrema-official-terminal.json)。17:28:32Z cancelled；8/18 complete，余后缀/9冻结/207相21网和child退出未知，已返全Gram失败。
 
 - [R987：四完整扩肩与强末端真实补偿](R987-two-exact-extended-shoulders-and-strong-paired-bends-with-a-curved-material-isometry-patch.md)。全肩g和真四矩/横曲率已付，局部大目标及全相曲patch；整体中央g/法管未付。
+
+- [R991：同一有限扩肩的全域界与真实三角度量](R991-fixed-expanded-annulus-gram-enclosure-and-full-triangular-metric-on-strong-end-intervals.md)。固定N1024、完整有理界方法、新末段与全部物理度量；需正式完整返回，不授整体central g/管。
