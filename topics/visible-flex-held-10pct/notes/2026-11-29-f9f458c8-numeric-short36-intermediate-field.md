@@ -1,0 +1,9 @@
+# Complete interpolated field for the intermediate short-window target
+
+At λ = 0.3875, the original `S=0.36` material model evaluated all 1,717 initial RHS columns and passed its domain check. The maximum absolute component was 15.028047626379777. The original full adaptive solver then entered its Newton iteration.
+
+The initializer interpolates in the common computational coordinate between the strict λ = 0.3754538333421505 field and the sixth complete nonlinear assignment at λ = 0.4. The latter was taken from the actual original α = 1/64 assignment, SHA-256 `33caf0f9c7ee47571021132d8964f1d479d6cf4808090903ff6bcb31c361c02b`. The share of the upper field was 0.4907555149348471. Both meshes, all 145 state components, all 48 parameters and the physical support scales were retained. The maximum change from the lower field was 0.0798768516054218 in the nodal state and 0.00015213569852413553 in a physical support coefficient. The intermediate field has SHA-256 `7d87018f1b597fc509542d6295df55da05dc52c4a9c75b4012f8cbd0edbf5749`.
+
+The interpolation uses a strictly accepted lower source and an unaccepted upper BVP. It supplies a starting field for the intermediate target. Its own acceptance requires a complete residual, boundary and metric audit. The λ = 0.4 solve continues independently.
+
+`resume_f9f458c8_bridge_step.py REPO ACCEPTED_RUN UPPER_NEWTON_FIELD OUTDIR TARGET` writes the actual intermediate initializer. In the ordinary execution root, the input is `f9f458c8-M48-short36-lambda3875-interpolated/initial.npz` and the new stage is `f9f458c8-M48-short36-lambda3875`. The stage uses `resume_f9f458c8_trace.py` around the published bounded solver. It records the full weighted boundary and collocation residuals already supplied to each complete QR solve, its squared direction norm, and the factor's running maxima for backward errors.
