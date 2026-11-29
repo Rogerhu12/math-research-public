@@ -109,3 +109,7 @@ root核新3863B cone的真实球弧长度/向量及二导、m0移动导、12步s
 ## 2026-11-29 — Run109真实最后混合与全导
 
 root读完整11894B density，核加权四矩、四anchor真实质量、actual returned mean covariance、1/β JVP及array转置，独立整个waypoint实割线保。完整63交付/47科学原18/207/21发布，世界位置与初g按新density重建，不沿用旧半径或全g通过结论。原108与105不替换。
+
+## 2026-11-29 — Run110完整真实连续长度输入
+
+root读真实Jet、五rational弧、多项式原函数、括区隐式逆全部两导、六顶点polytope正纤维和移动驻留，核16×16 Duffy对25阶量的实际积分、同源真实物理JVP及array转置/两步secant、独立native/doubled连续cov。shell将每个中央sample映回同一材料位置，其余两CK/匹配/core保持原实际场。完整49科学和原18/207/21发布；有限native core输入仍各有自己的g0，未把不同divisor当同一输入无底收敛。根自动审批拒绝的删除不重试，原数据继续保留。

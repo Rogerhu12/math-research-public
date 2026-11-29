@@ -203,3 +203,7 @@
 ## Run109 — 最后实际自由混合守住四anchor
 
 [完整全交付](../computations/run109-true-anchor-covariance-torus-delivery.json)52095B/Git9b03b387a646f30ad907284bc6c0b447d4315a32，47科学、49420B请求、8502Bworkflow。实际density源11894B/Gitb9463a0abe164ed607393e66f1a51fbe26b5db12改变真实density与位置，最后α′=.75α；实际有限未缩放cov和自身四anchor下界独立测，JVP/VJP带正确1/β，真实waypoint变化全链同源。原三族18/三冻17,33,65/独立1,1.5,2/207相21网保，待真run；有限节点质量不当连续材料原子。
+
+## Run110 — 真连续弧长、实际驻留和同一物理位置的两导
+
+[完整全交付](../computations/run110-continuous-material-dwell-torus-delivery.json)51789B/Git819c30b7d83bde5555ae752390ffa02089bc7ca6，49科学/65交付与49078B请求、8723Bworkflow。新9py含真实六纤维正分配、正Bernstein/analytic reserved原函数、带括区的同一弧长隐式逆、移动接合两jet和全实际Cartesian矩阵/JVP/转置。全材料cov由真dwells与连续曲线积分组成，native/doubled误差独立测；原radius.17/五弧/全六方向/两实际CK/自己的F0保持。原18/三冻17,33,65/独立1,1.5,2/207相21网，实际run待回执；完整全相CK和曲面法管仍未证。
