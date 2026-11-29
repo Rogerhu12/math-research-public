@@ -321,3 +321,5 @@
 - 116：[完整原始交付](../computations/run116-signed-area-normal-spheres-delivery.json)，新有限S形全肩/帽实际三Gram、II/法向弦与完整网；原18/三冻结/207相21网实际启动，结论以原回证为准。
 
 - 117：[完整prepared交付](../computations/run117-aligned-waist-signed-shoulders-delivery.json)，四实体/60报告84整网原预算；R938排指定精确全场，因此从未运行。
+
+- 87：[官方终态与完整已返范围](../notes/2026-11-29-run87-official-end-and-returned-scientific-evidence.json)，5原阶段实际有限袖套及中央Gram；child退出和未返原后缀未知。

@@ -259,3 +259,9 @@ R941为每个真实材料母线证明端弦长度余量及实际两端frame、�
 117完整20件（8科学）保留真实R931/R936输入、完整Cartesian atlas/六jet、周期/整网/法向对、四独立实体的三层五组60报告84原整网全部原预算，prepared workflow仅在computations/prepared-workflows。R938已经排该原指定场的精确闭嵌入，故此次只保存完整可复现输入，不注册活动workflow，不声称已run/有PID或有限1e−6失败。继续换实际正K分配的118输入。
 
 本条公共Actions真实CLI pull于2026-11-29T10:44:47.459979+00:00至1a7d6bfeae9949f7ceeca2f9b27dfa9aa1463ca6后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。未达全部标准，继续。
+
+## 2026-11-29 run87-official-end — Astra-larger-e4e2a2bf-20261126
+
+87官方run46224028273/1/job141224906940在10:20:56Z cancelled，最后已返观测04:20:11Z；原PID2759的实际child exit仍未知。完整94240B原观测身份和5个原coarse阶段各11相的实际Gram/曲率/法向弦全部保留；有限Cartesian袖套Gram约6.63e−5，不等同R863理想袖套，中央Gram仍约4.52–5.00和7.97–8.80。其余13阶段/独立冻结/207末相/21网未知，不能由Actions终态补齐。只退已终结87的HANDOFF runner行，其他上游行完整保。
+
+本条公共Actions真实CLI pull于2026-11-29T10:44:50.148491+00:00至51983b64246e127f07ba245ed954315cf4d6063a后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。未达全部标准，继续。
