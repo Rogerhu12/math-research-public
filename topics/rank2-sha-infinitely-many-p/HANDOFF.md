@@ -12,7 +12,7 @@
 
 ## 实际同步和环境
 
-- 最新实际pull --rebase：公开02:50:45 UTC/main 83b085ee66ad01b1c88567c777c0894ec73e35c6（2026-11-29），私库02:50:32 UTC/main c4a9f8e0f23559d9992fa625ab65556a9719ed56（2026-11-29）。
+- 最新实际pull --rebase：公开02:50:57 UTC/main e1f70edcf6f4ff10bf67b5ddd2a9cccff01c4674（2026-11-29），私库02:51:07 UTC/main c328341e37888a490b4f2d70a20113adc05bf171（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；本次diff全空，QUEUE保持。
 两库blob:none/depth1/sparse；public检出本题及.github/workflows，private检出README/QUEUE/本题README。.git现指/dev/shm/rank2-0b097461-git-20261129-0242/{public,private}。02:31执行环境重启使/dev/shm旧metadata消失，工作文件全保；02:38由最后已推公共d31a9e84、私库f4e2b640以depth1/blob:none重建134MB metadata；共享磁盘再满，02:42逐字节核后整体置/dev/shm，no-tags保部分克隆；一次depth1更新破浅边界，保清洁旧头后对齐已取新main，再实际pull。未使用API写入、未丢未推提交；勿手删packs。写文件先全写临时再原子换。磁盘曾反复暂满，失败index-pack不算pull完成；只清过本会话逐SHA相同的恢复检出副本，独有备份全保。API不等于pull。[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 
@@ -29,7 +29,7 @@ R1067前卷[§§74–97](results/R1067-original-signed-kummer-specialization-and
 - §134原hδ=(y−1)/(y+1)、2δ十二标记、参考与局部商0→Λ₂r→P→Λ₂→0。§§135–137完整BV、LT、Lucas八项；给定五低零，三单槽/三二次关系⇔j2,k1六当地行零，非全域/高k。
 - §138两高槽清分母为固定5+5项序列；坏各只多一位。§139同一1728点/μ6的288代数给P₁及T_p=V^−dP₁(1/V)，N′/N5/N保实际q-Frob、平方根及不同权。
 - §140惰性/普通中间原函数K_mid/K_+及完整补偿均付；导数值不替代全标记原函数值。
-[§§141–150](results/R1067-original-cyclic-traces-and-marked-miller-readers.md)：真p循环/34与17 Miller/Gauss/Jacobi、Somekawa及Brauer转移已付；Wiles完整迹保低极补偿。§150整弦C=pC₁、48留数及固定M₈非零的真深点检测；全Δ检测不能独投原源。
+[§§141–151](results/R1067-original-cyclic-traces-and-marked-miller-readers.md)：真p循环/34与17 Miller/Gauss/Jacobi、Somekawa及Brauer转移已付；Wiles完整迹保低极补偿。§150整弦C=pC₁、48留数及固定M₈非零的真深点检测；全Δ检测不能独投原源。
 
 ## R1073原倒数与邻接
 

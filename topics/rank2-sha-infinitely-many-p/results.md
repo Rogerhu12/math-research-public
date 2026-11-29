@@ -51,3 +51,7 @@
 ### R1067§150：首层整弦除p、四十八留数及固定第八矩的真深点
 
 整弦直接给C=pC₁及全部48留数；真实深点Hilbert检测和固定M₈非零已付，完整Δ族尚未转成原源的独立投影。 [同编号全文](results/R1067-original-cyclic-traces-and-marked-miller-readers.md)。
+
+### R1067§151：深偏移的Artin–Hasse两总次数与原三次野差
+
+完整Teich变形只留次数1与p，p次混合谱全保；固定K的实际三次野差在真Kummer分次非零，不能当作I³零测试元。 [同编号全文](results/R1067-original-cyclic-traces-and-marked-miller-readers.md)。
