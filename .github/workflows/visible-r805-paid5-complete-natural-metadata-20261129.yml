@@ -1,0 +1,47 @@
+name: R805 paid five complete natural records and exact unpaid full leaf
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/visible-r805-paid5-complete-natural-metadata-20261129.yml]
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+concurrency:
+  group: r805-paid5-complete-natural-metadata
+  cancel-in-progress: false
+jobs:
+  native:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/scripts/r827_r829_complete_natural_records.py
+            /topics/visible-flex-new-mechanism/scripts/r805_receive_complete_natural_paid5.py
+            /topics/visible-flex-new-mechanism/computations/request-r805-paid3-complete-original-merge-resume-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r805-paid1-original-Cartesian-block-resume-20261129.json
+      - name: Read all original documents and complete native paid inventory
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'
+          PYTHONUNBUFFERED: '1'
+        run: |
+          echo '6fcf6c8f2a10c5e7eb9fa608e8ecb36352182b81be88dfdc903e2eeff2237f96  topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py' | sha256sum --check --strict
+          echo '323176b7db3ab561e7fe259ee0543cc3fd00fe4076509399a0679654f189d3e4  topics/visible-flex-new-mechanism/scripts/r827_r829_complete_natural_records.py' | sha256sum --check --strict
+          echo 'd0bba487273a0566c8f81c0d7c3ceb9c58a5988c8478895334c908772280a298  topics/visible-flex-new-mechanism/scripts/r805_receive_complete_natural_paid5.py' | sha256sum --check --strict
+          python topics/visible-flex-new-mechanism/scripts/r805_receive_complete_natural_paid5.py --out "$RUNNER_TEMP/r805-paid5-original"
+      - name: Retain every received native document and original cost row
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: r805-paid5-complete-native-metadata-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/r805-paid5-original/
+          retention-days: 30
+          if-no-files-found: error

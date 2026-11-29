@@ -1,0 +1,47 @@
+name: R829 complete original documents and unpaid material frontier
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/visible-r829-natural-complete-140-all-original-metadata-20261129.yml]
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+concurrency:
+  group: r829-complete-140-native-metadata
+  cancel-in-progress: false
+jobs:
+  native:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r827_r829_complete_natural_records.py
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/computations/request-r829-first-two-window-circulation-from-actual-r827-20261129.json
+      - name: Receive all original documents, journal and complete ZIP directory
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          echo '323176b7db3ab561e7fe259ee0543cc3fd00fe4076509399a0679654f189d3e4  topics/visible-flex-new-mechanism/scripts/r827_r829_complete_natural_records.py' | sha256sum --check --strict
+          echo '6fcf6c8f2a10c5e7eb9fa608e8ecb36352182b81be88dfdc903e2eeff2237f96  topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py' | sha256sum --check --strict
+          cat > "$RUNNER_TEMP/source.json" <<'EXACT_SOURCE'
+          {"head_sha":"28e6094a2bdc772428274d397af7684d61870d99","run_id":46230994758,"job_id":141246519692,"completed_at":"2026-11-29T10:11:04Z","artifact_id":15305847945,"artifact_bytes":13965290928,"artifact_sha256":"325e25de4c619d56352d75de87c66401c58afc1889beb88ddc10c4a6bff59e82","expected_conclusion":"success","original_request":"topics/visible-flex-new-mechanism/computations/request-r829-first-two-window-circulation-from-actual-r827-20261129.json","original_request_pin":{"bytes":26097,"sha256":"492eee950c2bb13b03bc16c1c061a7023e34ec8c9e14bfd7ba2ae7091fba6531"},"stdout":{"bytes":11408,"sha256":"a3c1db344fb0e07a92523e0f2f369a693b9418d2da0ed2e5a2b95dec8bf63326"},"identity":"241fa7178679254350bed6a2b3c72da7f2770ebfc493bdd778adb3dcda55da53","current_q":{"dtype":"<f8","sha256":"59522378f58102563e8f9942a1c2d8d19e6500b94a70daa72aed196ba69c8384","shape":[3270]},"next":{"key":[1.0,5,1,"validation",2,{"dtype":"<f8","sha256":"1036570a4d90c7418b4d9171eb32e8c830b62bedda0d700727996ab7fb7675e8","shape":[1623]},{"dtype":"<f8","sha256":"a604f6448ccceb4d268bda19c3cfe8372668fabcd5271beb61d3687e06c94243","shape":[6]},{"dtype":"<f8","sha256":"360c312014ee55f978ae016277dc4450c753557c0d4a1bb911c29fc572829351","shape":[55]}],"kind":"r805_exact_original_Cartesian_block_with_partial_full_label_inheritance","run":"46230994758-1"},"journal_prefixes":{},"preserved_ancestor_documents":{"administrative-input/r829-genuine-r827-byte-receipt-46230994758/continuation.json":{"bytes":231080,"sha256":"13ef979832e0a6cb5a90202dea2b4695a619a7c289b8b80e916d503558c9f982"},"administrative-input/r829-genuine-r827-byte-receipt-46230994758/cost.jsonl":{"bytes":15124973,"sha256":"0e982cfe99399c46acc7abee91b435f1141c27961938d65137aa2ddae33308c4"},"administrative-input/r829-genuine-r827-byte-receipt-46230994758/input-identity.json":{"bytes":9414,"sha256":"698a8e373696b0b3fdc5d1dacb6313091f295b85021f7139d382ff48810c54de"},"administrative-input/r829-genuine-r827-byte-receipt-46230994758/original-parent-costs-and-independent-frontiers.json":{"bytes":883,"sha256":"9496c5f56db95ec5048726077ad2f2eb3639319a34867f96dde40ac21bdea35e"},"administrative-input/r829-genuine-r827-byte-receipt-46230994758/terminal.json":{"bytes":8503,"sha256":"bcc9a8a059de97d3cfce5260fd14ff74d4d58c7e650c551f2ca8daeaf8c8bc0a"}}}
+          EXACT_SOURCE
+          python topics/visible-flex-new-mechanism/scripts/r827_r829_complete_natural_records.py --spec "$RUNNER_TEMP/source.json" --out "$RUNNER_TEMP/r829-original"
+      - name: Preserve every original document and exact costs
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: visible-r829-all-original-metadata-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/r829-original/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 30
