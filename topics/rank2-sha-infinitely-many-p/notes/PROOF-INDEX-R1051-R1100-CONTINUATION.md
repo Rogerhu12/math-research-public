@@ -629,3 +629,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1077§2：E63的usual全Selmer、真实六BU行与当地整源
 
 原root number/通常Selmer奇偶、JLK行列式、253平滑及完整Tate/CM相位给六个截断BU行和两原角的当地I^(s−1)；不加强为全域I幂H¹。 [同编号全文](../results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。
+
+### R1077§3：纯κ的真实Euler值、有限C角色与原固定根
+
+全部父相位自相关给三个精确Euler因子和固定纯κ非零值；该线与原不变源的Hom_C为零。原CW1另在同一规范直接给R_h(ξ)=0。 [同编号全文](../results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。
