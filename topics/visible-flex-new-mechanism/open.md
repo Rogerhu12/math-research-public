@@ -125,3 +125,5 @@ R805[原暖能量导槽恢复](notes/2026-11-29-r805-original-warm-derivative-re
 R803[三真实硬帽矩与高度散度](results/R803-three-exact-hard-cap-moments-and-the-self-adjoint-height-residual.md)两审发表：三矩严格保真实两端，非线性高度残差给自伴散度和实际 C²/强范数边界。矩约束与局部式尚未解出全域非零根；硬帽、中央、有限姿态与全t法管仍需共同完成。
 
 R804[真非轴全径有限角块](results/R804-real-nonaxisymmetric-full-radial-spectra-on-finite-angular-blocks.md)旧两审稿实际发表：同一保 j=2,3 真核且 β≠0 的材料路径、两完整无限帽与全部径模，在有限角压缩取得 cJ^(-1320) 谱距。R812 后继已加强部分界；这里与后继均不把有限角压缩冒作无限角物理逆。
+
+R778[全三级自然终态](notes/2026-11-29-r778-natural-terminal-complete-three-stages.md)：31接受/33完整J/33谱/17321列，原64877对象与累计5425.763955426999科学秒全保，pending=null。末层原cmp误差.0027731647083047714、独立cross误差.00277497298715646，宏观余量−.2742161529185738；全三级未过。原11.202GB及全ledger/原费登记，旧排程不重跑。
