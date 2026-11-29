@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-kappa-corrective-second-3833-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Ztriple-node-3834-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；单半/211pa2特殊Z闭、整个n0付f、2+2 U0同块Ui差原单位已付。[κ0修错第2次全14/Psi-Euler](notes/2026-11-29-three-neighbor-nzero-kappa-zero-all-original-Psi-Euler-Sylvester-corrective-second-8542-input.md)：原E2+2bh²，Ψ=6HsE2，只除已付G0；同一完整14来源和固定Euler/第一adj列，120s/1G/135待实际，driver/source均明记数学2；旧失败字节保。λ=−μ新完整恢复和U J支继续。
+1. rankH4余211/1⁴；单半整闭、整个n0付f；κ0修错2待实际。[211 pa2/Z=2,−6且五坐标node含Z整交支闭](results/R150-appendix-unit211-triple-isolated-zero-Z-two-minus-six-node-through-Z-entire-genus-two-exclusion.md)：真五行迫另一根T活动；T分歧固定5列与整QQ2 adj返1，T浸入用真实node局部环迫余根S cusp，两个原polar/完整二次短除回非零常数。有限型下降保nil；别处node/cusp、smooth/(1,4)保，2+2 U0全原继续。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

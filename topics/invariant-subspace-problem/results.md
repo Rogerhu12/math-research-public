@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **纯证明／三重孤立零Z2或−6经过Z的亏格二node整交支排空** — [R150-appendix-unit211-triple-isolated-zero-Z-two-minus-six-node-through-Z-entire-genus-two-exclusion.md](results/R150-appendix-unit211-triple-isolated-zero-Z-two-minus-six-node-through-Z-entire-genus-two-exclusion.md)：真实五行中心kZ−ηkT=θ(x−Z)g，T必活动；T分歧固定5×5矩阵、四条mod13/11左行+完整QQ2乘法adj原返1。T浸入时真实ordinary node完成环同构，亏格差迫余根S cusp；两真实polars回17034S−54113或238230S+877289，与完整二次普通非零常数。有限型下降保nil，只命名交支，0数学执行。
+
 - **显式数学尝试2已登记／修正原mean后的全14/Psi-Euler** — [2026-11-29-three-neighbor-nzero-kappa-zero-all-original-Psi-Euler-Sylvester-corrective-second-8542-input.md](notes/2026-11-29-three-neighbor-nzero-kappa-zero-all-original-Psi-Euler-Sylvester-corrective-second-8542-input.md)：新源74518791/19833B/SHA565af6b1；真E2补2bh²，Psi=Phi_corr/G0=6HsE2，仍同一原mean/Euler一对、完整14先成/第一adj列/普通全部实际分母，120秒/1GiB/外135；driver明确attempt2，旧run46309587311实际失败保，新源0执行无pilot。
 
 - **新纯证明／更正原mean支付整个n0内部均值f** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-internal-mean-unit-from-corrected-kappa-branch.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-internal-mean-unit-from-corrected-kappa-branch.md)：κ0中真Ψ(r0)=−2t(3t+4)(4t+3)=−2G(3−R)，普通差商rQr−Ψ=2G(3−R)给r/λ单位；再准确1=Aκ+Bλ+I及κ(λ+1)∈I回1=λ(B−Aκ)+I，付整个n0的f。旧μ0f0范围不同，0数学执行；同步两正文与完整E0/E1不变更正附录，旧首失败不改。

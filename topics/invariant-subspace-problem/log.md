@@ -659,3 +659,9 @@
 - 最终输入含3832新r付款但本次不改固定旧支持；只有文本/AST/字节检查，新源数学0。原失败run46309587311/job141492732439及旧源不改，明确登记数学尝试2。
 - 新增课题外 workflow invariant-subspace-8542-nzero-kappa-zero-psi-euler-corrective-second.yml；固定120s/1GiB/外135，真partial pull比两README后pin调用；新runner明确attempt2与corrective kind，Actions自身attempt1。
 - 只保存源/input/metadata定义及实际回执；不选新来源对/泛根/额外域或补时。继续原两分量，全题未完。
+
+2026-11-30 05:17 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 三重U自零Z2/−6保完整两根QQ2与真实五坐标node；kZ−ηkT=θ(x−Z)g普通源迫另一端T活动，KT(S)固定非零、kT′(Z)原单位。
+- 若T分歧，原两身份给θH4在四固定三次×一次列包，5×5 determinant由模13/11四条左行/秩4证明整QQ2单位，再2×2乘法adj普通回原1，未反未知头。
+- 若T浸入，两真实切线独立给实际ordinary node局部环同构；pa2亏格差只剩简单S，真U²/U³迫cusp。两原polar值/jet直接回两个一次必要式，完整二次短除与非零有理常数排空。
+- 有限型原图无代数闭特征零点遂全环零，保nil；只pa2且node含Z的整交支，别处node/cusp、smooth/(1,4)继续，0数学执行，未重放旧域/Hcal。
