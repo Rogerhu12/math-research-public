@@ -4,14 +4,14 @@
 
 ## 1. 授权与规则
 
-- 最近实际pull后双README已读锚 `ca8ce8c0a1ae611a9be53ea20894058f9ec16be9`（2026-11-29 02:21 UTC）。
+- 最近实际pull后双README已读锚 `af3a0cbf24fd8df58f9ad1650875326df1922aa3`（2026-11-29 02:21 UTC）。
 - 私库01:48:58真pull已读 `7e296d37642a8343894750682c5d5c32ae419257`，双README空diff、QUEUE仍本会话/2026-11-29进行中；最迟02:48 UTC再pull。
 - 每条结论单推；push前pull/rebase核根/课题README，变化只读diff立即执行并记锚。两库至少每小时pull；NFF立即循环rebase/push，不force。PAT仅CLI。H<10KB、单MD<100KB、课题<200MB。§15科学/证书数组不进Git/Release；§12不另加审批/重复门；§16新agent显式gpt-6.2-astra/ultra/forknone。已见API403不换端点规避，正常CLI Git。
 - 完成须同一完整g/参数/t域的连通闭C²嵌入连续族：H内点/径≥.2D、整像held≥.1D不对齐、全E3 δE>0、全时reach≥.03D、全域全时metric≤1e−6；空间/频率/时间精化到机器或求解容差、多t小网格、明确严格存在差距，再提高比例。λ<1/有限pair/条件预算不算完成。
 
 ## 2. 最新真实恢复点：当前无活数值
 
-唯一普通盘数值72886于02:03:46.610154真起，02:05:28.195385真join，child−9/tool a9ca57=247、remaining0、signals=[]。原initial_domain真过、首1537点完整RHS真返（65.864s/max_rhs14.668825252089963），止于第二完整RHS begin，尚无preJ、未读复用CSR、无QR；原因未知，不称OOM或reader失败。峰值208676KiB，采样213704704B。最高accepted仍λ=.128。
+[唯一普通盘数值72886](notes/2026-11-29-design-r87-M40-relocated-ext4-original-recovery-started.md)于02:03:46.610154真起，02:05:28.195385真join，child−9/tool a9ca57=247、remaining0、signals=[]。原initial_domain真过、首1537点完整RHS真返（65.864s/max_rhs14.668825252089963），止于第二完整RHS begin，尚无preJ、未读复用CSR、无QR；原因未知，不称OOM或reader失败。峰值208676KiB，采样213704704B。最高accepted仍λ=.128。
 
 ordinary根 `/workspace/library-files/held10-execution-7c4e33ee17de-20261129`，独占0700、ext4 dev65056，owner af689fae…。实际command97a5ef41982a1ebf2ab4a9525d8e91a394397078070d25030acf0789f7090f40；105来源绑定。数值out `M40-f953-ext4-recovery-20261129-a/strict-lambda256-M40`；observer `M40-f953-ext4-observer-20261129-a`。原完整RAM门2229690292B/盘1629609984B；真实filesystem变更后不加tmpfs backing，也不虚减任何RAM。
 
