@@ -1099,6 +1099,124 @@ def guard_capacity_navigation_format(repo,item,head,when):
     return {CAPACITY_NAV_FORMAT_GUARD:data}
 
 
+
+WHITESPACE_ZERO_BINDING = TOPIC+"notes/2026-11-29-whitespace-zero-reference-binding.json"
+def capture_whitespace_zero_references(repo,item,head,when):
+    key="whitespace_zero_reference_capture"
+    if key not in item:
+        return {}
+    spec=item[key]
+    if (set(item)!={"id","message",key,"files","edits"} or item["files"]
+            or set(spec)!={"input","binding_path"}
+            or spec["binding_path"]!=WHITESPACE_ZERO_BINDING
+            or file_at(repo,head,WHITESPACE_ZERO_BINDING) is not None
+            or any(e["path"] not in (HANDOFF,TOPIC+"log.md")
+                   or e["op"] not in ("root_pull_ledger","replace","append") for e in item["edits"])):
+        raise ValueError("zero-reference calculation changes only its binding and administrative H/log")
+    prepared=json.loads(source(spec["input"]))
+    if prepared["schema"]!="read-only-whitespace-zero-reference-candidates-v1":
+        raise ValueError("unexpected read-only candidate list")
+    candidates=prepared["candidates"]
+    tracked,gitlinks=nav_tree(repo,head)
+    if gitlinks:
+        raise ValueError("current Git tree contains unsupported gitlinks")
+    known=prepared["known_nonconsumer"]
+    if (known["path"]!=JSON_WHITESPACE_INVENTORY
+            or known["git_blob_sha"]!="83d657647323677af99c17b24d87c81227a6a21e"
+            or known["sha256"]!="22a4e9c09eb53d22855d1c5875410661a9c7148e250d4733d46a8834de24e01e"
+            or tracked.get(known["path"])!=("100644",known["git_blob_sha"])):
+        raise ValueError("the sole previously reviewed inventory exemption changed")
+    knownraw=call(repo,"cat-file","blob",known["git_blob_sha"]).stdout
+    if sha(knownraw)!=known["sha256"]:
+        raise ValueError("known inventory whole-byte identity mismatch")
+    words=[]
+    for c in candidates:
+        name=path_ok(c["path"])
+        if (not name.startswith(TOPIC+"notes/") or not name.endswith(".json")
+                or re.search(r"(?:^|[/_-])(?:run(?:36|46|48|49)|r48)(?:[/_.-]|$)",name,re.I)
+                or tracked.get(name)!=("100644",c["git_blob_sha"])):
+            raise ValueError("original candidate is protected or changed: "+name)
+        raw=call(repo,"cat-file","blob",c["git_blob_sha"]).stdout
+        if (not 0<c["bytes"]<5000000 or len(raw)!=c["bytes"]
+                or sha(raw)!=c["sha256"] or gitsha(raw)!=c["git_blob_sha"]):
+            raise ValueError("original complete local candidate identity mismatch")
+        after=json_tokens_unchanged(raw)
+        if (len(after)!=c["formatted_bytes"] or sha(after)!=c["formatted_sha256"]
+                or gitsha(after)!=c["formatted_git_blob"]
+                or len(raw)-len(after)!=c["whitespace_bytes"]):
+            raise ValueError("complete token-only formatting identity differs")
+        words.extend(w.encode("ascii") for w in (name,name[len(TOPIC):],
+                    PurePosixPath(name).name,c["git_blob_sha"],c["sha256"]))
+    if len(set(words))!=len(words):
+        raise ValueError("candidate literals overlap by exact word")
+    pattern=re.compile(b"|".join(map(re.escape,words)))
+    retain=max(map(len,words))-1
+    global nav_scan_cache
+    prior=nav_scan_cache
+    nav_scan_cache={}
+    try:
+        scan_nav_archive(repo,head,tracked,words,pattern,retain)
+        cache=nav_scan_cache
+        for oid in sorted({oid for _,oid in tracked.values()}-cache.keys()):
+            cache[oid]=direct_nav_blob(repo,oid,words,pattern,retain)
+    finally:
+        nav_scan_cache=prior
+    nonmd=[set() for c in candidates]
+    md=[set() for c in candidates]
+    matched_rows=[]
+    for path,(mode,oid) in tracked.items():
+        size,digest,hits=cache[oid]
+        if not hits:
+            continue
+        ids=sorted({hit[0]//5 for hit in hits})
+        ismd=path.lower().endswith((".md",".markdown"))
+        excluded=(path==known["path"] and oid==known["git_blob_sha"] and digest==known["sha256"])
+        matched_rows.append([path,mode,oid,size,digest,ismd,excluded,ids,len(hits)])
+        if excluded:
+            continue
+        dest=md if ismd else nonmd
+        for i in ids:
+            dest[i].add(path)
+    rows=[]
+    eligible=[]
+    for i,c in enumerate(candidates):
+        row=dict(c,non_markdown_reference_files=len(nonmd[i]),markdown_reference_files=len(md[i]))
+        rows.append(row)
+        if not nonmd[i]:
+            eligible.append(row)
+    result=dict(schema="complete-current-zero-nonmarkdown-reference-whitespace-v1",
+        head=head,tree=line(repo,"rev-parse",head+"^{tree}"),actual_pull_utc=when,
+        run=os.environ["GITHUB_RUN_ID"],attempt=os.environ["GITHUB_RUN_ATTEMPT"],
+        complete_current_tree_scan=True,tracked_blob_paths=len(tracked),
+        distinct_verified_blobs=len({oid for _,oid in tracked.values()}),
+        original_input=spec["input"],sole_known_nonconsumer=known,
+        literal_set_sha256=sha(b"\0".join(words)),
+        literal_order="For each candidate: full path, topic-relative path, basename, old Git blob, old SHA256.",
+        all_reference_aggregation_sha256=sha((json.dumps(matched_rows,separators=(",",":"))+"\n").encode("utf8")),
+        candidate_rows=rows,eligible_count=len(eligible),
+        eligible_whitespace_bytes=sum(c["whitespace_bytes"] for c in eligible),
+        eligible=eligible,
+        scope="Complete whole-object literal scan, including every code/workflow/JSON/binary and every original candidate. Only the one exact fully reviewed administrative inventory is exempted. Any other non-Markdown reference excludes that candidate; no excluded file is modified or inferred safe. Markdown references retain exact originals at this immutable main head. Dynamic, compressed, external or untracked consumers are not enumerated. No original state is changed by this read-only calculation.")
+    data=(json.dumps(result,ensure_ascii=True,separators=(",",":"))+"\n").encode("ascii")
+    if len(data)>=90000:
+        raise ValueError("whole zero-reference conclusion exceeds 90KB")
+    obj=api("git/blobs",post={"content":data.decode("ascii"),"encoding":"utf-8"})
+    if obj.get("sha")!=gitsha(data):
+        raise ValueError("whole zero-reference conclusion object mismatch")
+    binding=dict(schema="whole-whitespace-zero-reference-binding-v1",
+        full_conclusion=dict(path=TOPIC+"notes/2026-11-29-whitespace-zero-reference-full.json",
+            bytes=len(data),git_blob_sha=obj["sha"],sha256=sha(data)),
+        head=head,actual_pull_utc=when,run=os.environ["GITHUB_RUN_ID"],attempt=os.environ["GITHUB_RUN_ATTEMPT"],
+        eligible_count=len(eligible),eligible_whitespace_bytes=result["eligible_whitespace_bytes"],
+        scope="All original files unchanged. Whole zero-reference conclusion is a temporary small text object for root review before any separately specified token-only formatting.")
+    packed=(json.dumps(binding,separators=(",",":"))+"\n").encode("ascii")
+    if len(packed)>=1400:
+        raise ValueError("zero-reference binding oversized")
+    emit("whole_whitespace_zero_reference_calculation",head=head,candidates=len(candidates),
+         eligible=len(eligible),whitespace_bytes=result["eligible_whitespace_bytes"],bytes=len(data))
+    return {WHITESPACE_ZERO_BINDING:packed}
+
+
 def install(repo,item,head,when):
     changes,formatted_names=install_formats(repo,item,head,when)
     changes.update(completed_publication_log(repo,item,head,when))
@@ -1108,6 +1226,7 @@ def install(repo,item,head,when):
     changes.update(inventory_current_json_whitespace(repo,item,head,when))
     changes.update(capture_current_json_whitespace(repo,item,head,when))
     changes.update(capture_ten_capacity_references(repo,item,head,when))
+    changes.update(capture_whitespace_zero_references(repo,item,head,when))
     changes.update(guard_capacity_navigation_format(repo,item,head,when))
     for f in item.get("files",[]):
         name=path_ok(f["path"])
@@ -1219,6 +1338,8 @@ def main():
         if "ten_capacity_reference_capture" in item:
             paths.add(path_ok(item["ten_capacity_reference_capture"]["binding_path"]))
             paths.add(TOPIC+"notes/")
+        if "whitespace_zero_reference_capture" in item:
+            paths.add(path_ok(item["whitespace_zero_reference_capture"]["binding_path"]))
         if "six_open_two_json_guard" in item:
             paths.add(path_ok(item["six_open_two_json_guard"]["receipt_path"]))
     with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
