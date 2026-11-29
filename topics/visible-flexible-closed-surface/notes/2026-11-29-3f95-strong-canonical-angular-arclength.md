@@ -39,3 +39,5 @@ python -u scripts/3f95_strong_99958_angular_cdf.py "$COLLAR" "$PORT" "$H12" "$H2
 ~~~
 
 Only a direct common-grid decrease selects a new field. The two invariants are sampled diagnostics, and the script states whether a continuous metric certification remains open.
+
+The complete replay also accepts `--cdf --density 1536`. It passes the actual last accepted spatial state and its full canonical baseline directly to this consumer in the same temporary working directory.
