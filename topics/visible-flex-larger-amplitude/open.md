@@ -113,4 +113,6 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 
 - [R842](results/R842-all-four-real-six-end-shoulders-on-the-macroscopic-prebent-annulus.md)：在J=[.45,.9]的原R809 g*，真实中央CK与四真实cap collar之间，完整定长切向球相对ample关系加四矩精确修复支付四全肩的位置/帧/两jet；真实负K角向双曲张开给同一个固定正角宽环带。原0接续、全角闭周及reach均未付；实际有限II必须另满足给出的m²双边界，不以高曲率存在性当厚解。
 
+- [R844](results/R844-one-travelling-cell-and-two-sided-true-metric-tolerance-on-the-closed-torus.md)：R843完整实际世界cell含两个独立P平移常量、固定marker及真开握；两lip只求单个静态cell与共同背景的另两Gram。全相真同g当且仅当两行静态残差为0；a²+ε|b−2fa|≤ε²w²精确等价相对谱界，静态ε给全时2ε/(1−ε)，真实全时τ反迫静态≤τ/(1−τ)。不做时间微分也成立。真3×3端矩阵λmin>.224、有限输入.003有唯一端根；尚无两行零点或reach证。
+
 全部几何比例、一个固定g、全域1e−6与同输入空间/频率/时间精化须在同一个闭场上同时成立；未做到即接着真实欠项。 根§15保完整源参/run/整身份及必要结论，raw留runner。
