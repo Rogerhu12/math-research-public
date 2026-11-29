@@ -8,11 +8,11 @@
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
 - **最近实际 pull / 已读规则提交：** af4049061b0931f5924b27ea7c2d092492e57797（2026-11-29T16:59:41.111461+00:00，本地终端真实pull --rebase成功，两README无差异）。
-- **远端头/规则读取：** 3e32087060e45791e5a1389c9d93758955200e91（2026-11-29 17:03:56 UTC；集成读两README未变，非实际git pull）。
-- 私库QUEUE本会话进行中；2026-11-29 16:05:41 UTC真实部分重克隆/pull，根规则未变、状态相符；私有回执不公开。
-- **执行环境：** 17:01终端不可用；依根规8用集成小文本/CAS非强推。两half旧首算失败尾冻、新整闭纯证明；16:55题158448771B/12470件无超限。私库新pull因磁盘/index-pack失败未计完成。
+- **远端头/规则读取：** 22dbd1d98d8af6a4a7bbc97aafb6eff8e7a4bbec（2026-11-29 17:08:51 UTC；集成读两README未变，非实际git pull）。
+- 私库QUEUE本会话进行中；16:05真pull保。17:04集成核状态/根规则相符，未计新pull；16:55后两次本地失败已记。
+- **执行环境：** 17:01终端不可用；根规8集成小文本/CAS非强推。16:55题158448771B/12470件无超限；全部旧失败/冻尾与真实pull回执保档。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-two-half-entire-3720-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-half-partition-separation-3725-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -20,7 +20,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5仅Cat3/dimW4/y∉W；rankH3/degree2闭，rankH4余211/1⁴。三邻只余K4，D三等边面闭。四邻两等对闭；新[两half整族闭](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-entire-two-half-weighted-original-trace-exclusion.md)：原weighted trace付v1/3，AB同m³与一次矩给两四次式、固定QQ伴随返1，全部厚度/边界保。旧失败尾仍冻；续一般权四邻/三邻真K4。
+- 外均值5仅Cat3/dimW4/y∉W；rankH3/degree2闭，rankH4余211/1⁴。三邻仅K4、D三等边闭。四邻两等对/twohalf整族闭；新[七半权面普通分离](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-reducible-center-exclusion-and-seven-half-partition-separation.md)：任意两h生成unit理想，A/(Πh)真CRT，全几何中心三次不可约。续光滑、唯一单点半权、唯一2+2半权三型；不报一般四邻全空。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭

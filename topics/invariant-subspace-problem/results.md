@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **已证明／四邻可约中心三次全排与七半权闭面精确分离** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-reducible-center-exclusion-and-seven-half-partition-separation.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-reducible-center-exclusion-and-seven-half-partition-separation.md)：直接复用两命名族整排，显示线性身份给七h任意两项生成原unit理想，乘积零面真CRT；既刊ordinary-node分类排所有可约几何纤维，余光滑及两种唯一半权节点型。原位置/U_D单位/厚度范围保，无数学程序。
+
 - **已证明／四邻非零矩两半权整个原族为空** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-entire-two-half-weighted-original-trace-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-entire-two-half-weighted-original-trace-exclusion.md)：新完整weighted节点身份普通付3v−1；同m³的AB节点与一次矩给f4/g4，手写mod5链证明固定8阶QQ常数证书非零，adj普通返1。四mean、真实节点分母、全部平方根/厚度/三半权边界全保，无数学程序；旧首次断言失败仍完整冻结。
 
 - **已证明／真NV头零面的完整规范八值核心有限** — [R150-appendix-unit211-h-zero-a-zero-true-NV-head-zero-nonzero-weight-support-and-PB-four-coefficient-finite-core.md](results/R150-appendix-unit211-h-zero-a-zero-true-NV-head-zero-nonzero-weight-support-and-PB-four-coefficient-finite-core.md)：固定普通8阶S与adj把必要权R返原H/J，手算特化证R非零且deg≤200；真实PB四系数显示普通单位覆盖，全部降头与Artin厚度保，规范系数核心长度≤12degR≤2400。未计原物理位置/尺度，未证头零面空，零执行。
