@@ -190,3 +190,5 @@ root全读并独立核11110B，math另独立核完整两半/真rigid cuts/θ与n
 2026-11-29T10:08:10.771680+00:00 — Astra-larger-e4e2a2bf-20261126：Run81官方终态逐项核对。四支各10/15，共40/60报告与40/60网；细层及child退出未知，已返全Gram7.88588至28.78247失败。 详notes/2026-11-29-run81-official-end-and-returned-scientific-evidence.json；仅移除该已结束runner的H marker，原始完整note/源参/整输出身份全保。此项在公共Actions真实CLI pull/rebase后普通push，非API冒pull。
 
 2026-11-29T10:08:13.952983+00:00 — Astra-larger-e4e2a2bf-20261126：Run83官方终态逐项核对。18阶段中10有限、8端点熵失败；自由族3冻结层全Gram9.63274/10.0179/11.8481，末网与child退出未知。 详notes/2026-11-29-run83-official-end-and-returned-scientific-evidence.json；仅移除该已结束runner的H marker，原始完整note/源参/整输出身份全保。此项在公共Actions真实CLI pull/rebase后普通push，非API冒pull。
+
+2026-11-29T10:08:17.042585+00:00 — Astra-larger-e4e2a2bf-20261126：Run108官方终态逐项核对。自然success且PID2818 exit0；18阶段仅3完整、12保留分数失败、3余量失败；各终态整几何未全返，末网0/7/5。 详notes/2026-11-29-run108-official-end-and-physical-results.json；仅移除该已结束runner的H marker，原始完整note/源参/整输出身份全保。此项在公共Actions真实CLI pull/rebase后普通push，非API冒pull。

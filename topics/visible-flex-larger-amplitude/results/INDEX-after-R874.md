@@ -283,3 +283,5 @@
 - [Run81官方终态与完整已返范围](../notes/2026-11-29-run81-official-end-and-returned-scientific-evidence.json)：四支各10/15，共40/60报告与40/60网；细层及child退出未知，已返全Gram7.88588至28.78247失败。 原完整源参/报告/网身份依准确原note保留，官方结束不补造科学后缀。
 
 - [Run83官方终态与完整已返范围](../notes/2026-11-29-run83-official-end-and-returned-scientific-evidence.json)：18阶段中10有限、8端点熵失败；自由族3冻结层全Gram9.63274/10.0179/11.8481，末网与child退出未知。 原完整源参/报告/网身份依准确原note保留，官方结束不补造科学后缀。
+
+- [Run108官方终态与完整已返范围](../notes/2026-11-29-run108-official-end-and-physical-results.json)：自然success且PID2818 exit0；18阶段仅3完整、12保留分数失败、3余量失败；各终态整几何未全返，末网0/7/5。 原完整源参/报告/网身份依准确原note保留，官方结束不补造科学后缀。
