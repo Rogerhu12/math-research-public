@@ -493,3 +493,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 03:10 UTC — Astra-held10-7c4e33ee-20261128 — 完整高阶复张量的有限有理相位见证
 
 [完整高阶复张量的有限有理相位见证](notes/2026-11-29-tail-complex-high-order-rational-phase-bound.md)：全阶P(x)=(1+x²)^JΔI(2atan(x)/3)为2J次实多项式，P(i)抽最高aJ+i bJ；2J个准确有理半角节点均在原Ω内，保全部sine/cos及对F0定义。任一真Re/Im或独立模长排零可用原R93全E3常数，未伪造高阶own reader/新活动矩。31新代数检查真0，root全文审完整全阶证明/两源，不把有限checks当全阶证明。
+
+
+## 2026-11-29 03:11 UTC — Astra-held10-7c4e33ee-20261128 — 原实际M40累计角和β的严格全列后验界
+
+[原实际M40累计角和β的严格全列后验界](notes/2026-11-29-analytic-M40-inverse-average-48-original-tables.md)：e0ceaa真实0/263.257s/33012KiB，新48片576点全41列，不重旧288；父24完整D6范围复用，半宽六矩全部重算。原25行omega逐列最大Frob≤7.92583301978e−7、beta≤3.56698294466e−6，geometry分别7.5425342448e−14/3.38129078073e−13。全实际source/rule/p/table字节绑定并付literal网格collar、真π分母，不假libm；只f953初始p及offset坐标，绝对u/position/center/新query未付。root全文审源/证明/实际报告。

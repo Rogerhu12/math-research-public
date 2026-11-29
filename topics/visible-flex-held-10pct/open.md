@@ -6,6 +6,8 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[原实际M40累计角和β的严格全列后验界](notes/2026-11-29-analytic-M40-inverse-average-48-original-tables.md)：e0ceaa真实0/263.257s/33012KiB，新48片576点全41列，不重旧288；父24完整D6范围复用，半宽六矩全部重算。原25行omega逐列最大Frob≤7.92583301978e−7、beta≤3.56698294466e−6，geometry分别7.5425342448e−14/3.38129078073e−13。全实际source/rule/p/table字节绑定并付literal网格collar、真π分母，不假libm；只f953初始p及offset坐标，绝对u/position/center/新query未付。root全文审源/证明/实际报告。
+
 [真实25端点与24段完整逆角平均余项](notes/2026-11-29-analytic-M40-inverse-average-panels-actual.md)：37457 dad428真0/21.4688s/20552KiB，25新端点+24连续panel全41列，signedD_u、Bell、Bernstein和完整Leibniz；Wprime全延拓仅C3，六阶只在单多项式闭分支。geo余项4.78863e−12/全Frob5.07211e−5，不冒实际omega误差。report72055及两gzip已普通盘保全，旧288/R102/规则不重算。root全文核证明与全部source。
 
 [一次完整RHS真实命中及同点完整CSR原QR返回](notes/2026-11-29-design-r87-M40-first-RHS-memo-retained-CSR-QR-return.md)：30122真initial后严格匹配69027880B模型状态并消费一次F；完整F2f68/全积分表a680保。首同完整1537状态及三有效数组hash/finite/zero-free真核后186017维原QR factor/solve真返，normwise5.4687e−20而componentwise1，未冒绝对残差或BVP通过。首不可变事件分别保存，不复制活trace。

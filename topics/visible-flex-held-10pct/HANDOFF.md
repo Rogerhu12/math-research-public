@@ -4,7 +4,7 @@
 
 ## 1. 授权与规则
 
-- 最近实际pull后双README已读锚 `f494989b31272eefc825c57a5f603cd594beb028`（2026-11-29 03:10 UTC）。
+- 最近实际pull后双README已读锚 `c33b932b2aa3a86bec59b28bca97cd671fd08e70`（2026-11-29 03:11 UTC）。
 - 私库03:04:42实际pull已读 `e5ec92007a232a6677bc8bb385f0b8c822f54621`，双README空diff；QUEUE仍本会话/2026-11-29进行中，最迟04:04 UTC再pull。
 - 每结论单推；每push前pull/rebase核根/题README，只读变化立即执行并记锚；两库至少每小时pull，NFF立即循环到成功不force。PAT仅CLI。H<10KB/单MD<100KB/课题<200MB。§15科学数组不进Git/Release；§12不新加审批/重复门；§16新agent明确gpt-6.2-astra/ultra/forknone。已见API403不换端点规避；正常CLI Git。
 - 完成：同完整g/参数/t域闭连通C²嵌入连续族；D=diamF0，H含内点/径≥.2D/逐点固定；整像δhold≥.1D不对齐、全E3 δE>0、全时reach≥.03D、全域全时metric≤1e−6；同g空间/频率/时间精化到机器或求解容差，多t小网格、严格存在差距，再提高比例。两δ见证不必同t；λ<1/有限pair/条件证明不算完成。
@@ -47,7 +47,7 @@ R87 q=warp=.012/k=.5/S=.675/b=.3/phase4/5/held27/50，原δ=.06809451565377872�
 
 [新25端点/24局部段](notes/2026-11-29-analytic-M40-inverse-average-panels-actual.md)534b/dad428真0/21.4688s，signedD_u/Bell/局部Bernstein/完整Leibniz全41列；report72055及2gzip已保存。Wprime全延拓只C3，六阶只在单多项式闭分支使用。24段geo余项4.78863e−12/fullFrob5.07211e−5，非实际FP误差。
 
-新48panel/576点1c5809源/e0ceaa真0/263.257s，逐半段重算全部六矩，只有Peano项缩64；与31e215/a680字面全表同系数/规则/设置后验比较。reportce572932…在ROOT/analytic-M40-inverse-average-48-actual-table-posterior-20261129-a。原25行omega geo≤7.5425342448e−14/q≤3.77482797337e−11/maxcol≤3.83315314845e−7/fullFrob≤7.92583301978e−7；beta geo≤3.38129078073e−13/maxcol≤1.72509676609e−6/fullFrob≤3.56698294466e−6。不假libm；仅本次f953初始p，不移未来λ1，尚欠position/center/连续新query。完整新原件即纳下一保存批，root正在审新源/proof。analytic继续同符号法的独立真实新capture参数化入口。
+[新48panel/576点全表后验](notes/2026-11-29-analytic-M40-inverse-average-48-original-tables.md)1c5809源/e0ceaa真0/263.257s，逐半段重算全部六矩，只有Peano项缩64；与31e215/a680字面全表同系数/规则/设置后验比较。reportce572932…在ROOT/analytic-M40-inverse-average-48-actual-table-posterior-20261129-a。原25行omega geo≤7.5425342448e−14/q≤3.77482797337e−11/maxcol≤3.83315314845e−7/fullFrob≤7.92583301978e−7；beta geo≤3.38129078073e−13/maxcol≤1.72509676609e−6/fullFrob≤3.56698294466e−6。不假libm；仅本次f953初始p，不移未来λ1，尚欠position/center/连续新query。完整新原件即纳下一保存批，root正在审新源/proof。analytic继续同符号法的独立真实新capture参数化入口。
 
 ## 6. 原件与下一事务
 
