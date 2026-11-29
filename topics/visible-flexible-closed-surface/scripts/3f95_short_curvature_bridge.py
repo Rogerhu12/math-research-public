@@ -9,6 +9,7 @@ import importlib.util
 import json
 import math
 import os
+import zipfile
 from pathlib import Path
 
 for var in ("OMP_NUM_THREADS","OPENBLAS_NUM_THREADS","MKL_NUM_THREADS"):
@@ -52,15 +53,32 @@ def angular(modes,u,deriv):
 class Endpoints:
     def __init__(self,state,port):
         with np.load(state) as z:
-            self.core=upper.Collar(core.physics.NormalCurve(),z["mesh"].copy(),z["coefficients" if "coefficients" in z else "deltaSpectrum"].copy())
+            mesh=z['mesh'].copy()
+            key='coefficients' if 'coefficients' in z.files else 'deltaSpectrum'
+        if not mesh[-1]==upper.L:raise ValueError('Different physical collar endpoint')
+        # At the final quintic knot the three prescribed rows are the exact
+        # value and radial derivatives. Stream past all other angular rows.
+        with zipfile.ZipFile(state) as archive,archive.open(key+'.npy') as handle:
+            version=np.lib.format.read_magic(handle)
+            if version==(1,0):shape,fortran,dtype=np.lib.format.read_array_header_1_0(handle)
+            elif version==(2,0):shape,fortran,dtype=np.lib.format.read_array_header_2_0(handle)
+            else:raise ValueError('Unsupported NPY shape header')
+            if fortran or len(shape)!=4 or shape[:2]!=(len(mesh),3) or shape[-1]!=3:
+                raise ValueError('Invalid collar tensor storage')
+            row=int(np.prod(shape[1:],dtype=np.int64))*dtype.itemsize
+            skip=(shape[0]-1)*row
+            while skip:
+                block=handle.read(min(skip,1<<20))
+                if not block:raise ValueError('The physical collar archive is truncated')
+                skip-=len(block)
+            self.cs=np.frombuffer(handle.read(row),dtype=dtype).reshape(shape[1:])
+        self.core=upper.Collar(core.physics.NormalCurve(),mesh,None)
         self.port=json.loads(Path(port).read_text())
         q=np.asarray(self.port['cylindricalRadialPVA'])
         self.rm=[(i,3*j) for i in range(3) for j in range(q.shape[-1]) if i!=1 or j]
         self.rc=np.stack([q[:,i,k//3] for i,k in self.rm],axis=1)
-        self.cs=[self.core.coefficients([upper.L],j)[0] for j in range(3)]
-        # All bridge evaluations use only terminal spectra and the inlet curve.
-        self.core.spectrum=None
-        self.state_sha=hashlib.sha256(Path(state).read_bytes()).hexdigest()
+        with Path(state).open("rb") as physical:
+            self.state_sha=hashlib.file_digest(physical,"sha256").hexdigest()
         self.port_sha=hashlib.sha256(Path(port).read_bytes()).hexdigest()
         self.cache={}
 
@@ -140,7 +158,8 @@ class Field:
             ang=angular(modes,u,b)
             self.factors[a,b]=(rad,ang)
             if operator:self.mat[a,b]=turn_matrix(rad,ang)
-        self.center=kron(eye(len(t)),csr_matrix(np.eye(len(u))-np.full((len(u),len(u)),1/len(u))),format='csr')
+        if operator:
+            self.center=kron(eye(len(t)),csr_matrix(np.eye(len(u))-np.full((len(u),len(u)),1/len(u))),format='csr')
 
     def jets(self,x,keys):
         result=[]

@@ -104,4 +104,4 @@ $$
 
 ## 4　复算与当前边界
 
-运行 `python scripts/3f95_short_plateau_disk_bounds.py` 重算全部定向积分及深度格。构造和前驱 S7 转角的比较见[真实三扇区定义](../notes/2026-11-29-3f95-short-exact-developable-disk.md)及[新平台转角记录](../notes/2026-11-29-3f95-short-strong-plateau-disk.md)。$\.15743243>.115$ 提供对现有闭母面绝对厚度目标的裕量；它的初相直径、固定集和比例在本条均只属于此完整有边圆盘，不能直接转给将来闭面。真实口、物理连接和闭族共同度量继续处理。Astra-visible-flex-3f95e8ce-20261129，2026-11-29。
+运行 `python scripts/3f95_short_plateau_disk_bounds.py` 重算全部定向积分及深度格。构造和前驱 S7 转角的比较见[真实三扇区定义](../notes/2026-11-29-3f95-short-exact-developable-disk.md)及[新平台转角记录](../notes/2026-11-29-3f95-short-strong-plateau-disk.md)。$.15743243>.115$ 提供对现有闭母面绝对厚度目标的裕量；它的初相直径、固定集和比例在本条均只属于此完整有边圆盘，不能直接转给将来闭面。真实口、物理连接和闭族共同度量继续处理。Astra-visible-flex-3f95e8ce-20261129，2026-11-29。
