@@ -1,6 +1,6 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "purpose": "Reproduce actual W96 4fc52, then test full meridional/angular material maps and genuine XYZ normal directions driven by measured Schur and ring residuals.",
+  "purpose": "At the identical 4fc52 W96 physical field and fixed original metric, audit the failed weighted directions, then exchange both signed principal-strain supports over both actual grids, optimize the complete convex line, and evaluate genuine chart plus fourteen physical normal columns at both distinct hotspots.",
   "parentRun": 46300370528,
   "parentField": "4fc52b2f4a92dedddfa19cf98fc9f67673baa91afab3e67875cf4967aebb31e7",
   "metric": "fda33efc09ee618d99e9f6aecde3289344d720e0d015d1bb0288bbd50f9b7bb7",
@@ -9,6 +9,9 @@
     1447
   ],
   "parentPeak": 0.0003307756883164604,
-  "source": "58221ce368fd0bc29e7072c0667a5416f48f81f7",
-  "continuousGeometry": "Actual selected physical field, all changed supports, original unchanged exterior."
+  "source": "a1275e8de6fba5b4ce08d280447c7b7e30e8db1d",
+  "continuousGeometry": "Actual selected physical field, all changed supports, original unchanged exterior.",
+  "failedJointRun": 46303154293,
+  "actualJacobianCheck": true,
+  "lpStatus": "HiGHS finite-space objectives and duals are numerical diagnostics, not rigorous lower bounds or obstruction proofs."
 }
