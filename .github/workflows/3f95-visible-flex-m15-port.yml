@@ -36,14 +36,13 @@ jobs:
           git archive "$GITHUB_SHA" "$topic/scripts" "$topic/ci-requests/3f95-m15-port.json" | tar -xC "$RUNNER_TEMP/m15-frozen"
       - name: Pull private main and check its current rules
         shell: bash
-        continue-on-error: true
         env:
           PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
         run: |
           set -euo pipefail
           if test -z "$PRIVATE_READ_TOKEN"; then
             echo "MR_TOKEN is unavailable; private literal pull has not occurred."
-            exit 1
+            exit 0
           fi
           credential='!f() { printf "username=x-access-token\npassword=%s\n" "$PRIVATE_READ_TOKEN"; }; f'
           git -c credential.helper="$credential" clone --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research.git "$RUNNER_TEMP/m15-private"
@@ -52,8 +51,7 @@ jobs:
           expected=1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
           actual=$(git -C "$RUNNER_TEMP/m15-private" rev-parse HEAD:README.md)
           if test "$actual" != "$expected"; then
-            echo "PRIVATE RULES CHANGED: read the following diff before continuing."
-            git -C "$RUNNER_TEMP/m15-private" diff "$expected" HEAD:README.md
+            echo "PRIVATE RULES CHANGED: the root must read their diff through the private connector before continuing."
             exit 1
           fi
       - uses: actions/setup-python@v5
