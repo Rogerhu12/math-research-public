@@ -1,0 +1,28 @@
+# q20 真实 Cartesian 张量与原连续几何的完整绑定入口
+
+状态：源已由主代理逐行审查；本提交启用实际只读计算，尚无本次返回。原已登记R11对象不重跑。
+
+## 输入与对象
+
+恢复artifact15314708756/run46270725167的实际固定q20/M24场，严格核三个源SHA256：
+`fixed.json.gz` 8281b52b7fb6e6ee690a71421c0da92e4a575ffec6d5c96e0131bee32eac5252；
+两个系数分片55ed9bdce05b06a14309948f43b641bc518481eb3d503e3bdfd1890271178186、
+2427aac8ca0414393a13815f90d0a3246eb234fb6d07ab50d1734b34770587ad。
+
+核真实固定profile、物理port fd2bdd92b8e76ef9746c60a9d2d66213ae796bb29fc96e1c111bac4ccbbb84c9、原24参数/23尺度、实际24个支持系数、2..48频率、物理弧长、clamped chart的E0/Epp及.04中心宽。原独立linear-only恢复chart另做全JSON比较；不会用参数近似相似替代定义相同。
+
+所验证对象为原Cartesian Fourier/Hermite及中心二jet构造定义的显示C²代表。原未截短Frenet重构与它的有限二jet差不能抹去；它也不是尚未返回的非线性尾或完整闭族。
+
+## 无重复推定的分流
+
+原R11 checkpoint=596312b90989255c9b51ee979cf0d228b6835457ab222adc7f6bc42f0cdc23e6，
+完整张量NPZ=e8d758d74170402e3a3f9a0031a30fd47cc7bed3fc6e67c0fa848c306bf6f315。
+本入口逐字节核原producer、两个中心/代表helper和两个区间源/旧证书。以原63阶、1536角/2049径向有限audit重建当前对象。
+
+十定义字段为knots、jets、core_frequencies、core_coefficients、odd、even、chart_E0、chart_Epp、lift_width、primary_q；各自记录dtype/shape/C序数据hash，Y/D/Q另记。整包等hash时直接复用R11，不重复证书；若提供原NPZ，还核其完整digest并比全部十字段bits。整包不等且没有原数组时，同值状态严格记null，不以gzip/container差异推断相等或不等。
+
+后一情况立即以原完整区间程序对实际新NPZ计算全部径向×512角盒、完整中心反演及全部原八几何门；要求零漏盒/零失败、相同阈值、完整s范围和源绑定。只有实际返回通过才能引用新界。结果另报R115更细见证底数是否真过，有限metric不冒连续metric。
+
+代码为scripts/geometry_f9f458c8_q20_r11_identity.py（Git blob 9e2b987645deff92fa95d1ebce44ddce5c7d09f6）；工作流held10-q20-tensor-identity.yml（54ab905e9142096f7a0236a2df90245230fe812a）。新大张量仅runner临时再生，上传小JSON三日回执；不入Git。该步不启动BVP、不改正在运行的q20全H求解或原门。
+
+后续真实耦合DN若改变前缀，须对那一实际新代表重新绑定，并支付其真实尾接缝。物理port的cut.radius=.30000000000000004与parameters.rCut=.3等末位差须按原端点图处理，不直接写相等。

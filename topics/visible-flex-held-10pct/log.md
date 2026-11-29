@@ -652,3 +652,14 @@ read-g001只做最小branches:[main]过滤并修正slow36为径向物理profile�
 原job141462119995/19:40:02.458 UTC真实accepted=true/status0；根亲读全部回执。G=.0002、943点/RMS1.8649761225984642e−7、physicalBC6.630762320412929e−18、metric4.79742661295854e−10、真实δ=.07297631005278264、自由a9/G=.16543508446061816。完整run/raw/physical SHA及全部24a/p/23scale保[首真锚](notes/2026-11-29-f9f458c8-native-mixed15-strict-anchor.md)；全场15325604419。现直接启动已审全部943点/24p运输→新G=.0003，再全两锚secant、原DN/fixed，不重算首点。下降双共振另真status1/RMS.016921178/4468点，保artifact15326198334，非真分支。
 
 本次同时触发双仓真实规则pull，旧最后18:57:09不冒新同步已完成。前条native141468716331于19:38:21.447真pull a360c5bb89269670341751d0e8b99f3fd8db3920→push 5fcbc49aa567d5bc0ac2f39373db857b16aebb15，双README未变。
+
+
+## 2026-11-29 19:53 UTC — 真锚续接已起、双仓规则真pull与q20全张量绑定入口
+
+原生publish141472143716于19:50:14.799实际pull0aadebe224e407e3db0108520a13b8dd62da0456→正常push963aae975ff9664c97213dba827990dd85a295fc；根亲读并核现主线，双README未变。mixed15完整943点→新G=.0003原续行已实起run46303111029/job141472277971，previous-accepted保相邻两真全场，不预报成功。
+
+双库run46303110988/job141472277721于19:50:26.4457952Z实际partial/sparse clone并pull --rebase：公963aae975ff9664c97213dba827990dd85a295fc，私b87dad7c431d92b7538b1714a86d520148756abf；公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/题35d9acd0fe2eb3c1d411383c804ee23dc8b44266/私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a均未变，QUEUE6b06f613364ff4429e308359886fefc02b375ba1认领匹配。根自读实际日志；前次18:57:09至此53分17秒，在一小时内；目标20:40前再pull，小时界20:50:26。旧本地工作树没有因此恢复。
+
+[q20完整张量源核验](notes/2026-11-29-f9f458c8-q20-tensor-identity-launch.md)源和工作流已逐行审定，现启实际原producer/十字段绑定；若不能证明与旧R11相同，则对真实新对象付原完整连续几何，不对旧对象重复求解、不把同参数/压缩格式当同值证据。当前还无该新回执。
+
+下降双共振原三层769→1815→4468及所有真实24a/p/23scale、未接受raw/run SHA保[完整原返回](notes/2026-11-29-f9f458c8-numeric-dual39-G001-original-return.json)，metric/physicalBC保持null。该失败不冒分支或不存在性，也不重新跑该输入。
