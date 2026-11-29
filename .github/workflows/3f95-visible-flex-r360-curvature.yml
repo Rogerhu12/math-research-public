@@ -1,4 +1,4 @@
-name: 3f95 close remaining actual cap rows for scale point74
+name: 3f95 remaining actual cap rows for radius point115
 on:
   push:
     branches: [main]
@@ -61,7 +61,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "24.22.3"
-      - name: Cover the 203 remaining true rows and inherit all disjoint proven cells
+      - name: Cover the 109 new true rows while retaining both completed certificates
         run: |
           S="$RUNNER_TEMP/r360-curvature-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_short_r349_receiving_scale_074.py" --work "$RUNNER_TEMP/r21-new-curvature" --out "$RUNNER_TEMP/r21-global074.json" --radial 4 --angular 256 --max-bisections 3
+          python -u "$S/3f95_r262_refine_cap_threshold.py" --work "$RUNNER_TEMP/r21-new-curvature" --out "$RUNNER_TEMP/true-cap-109.json" --radial 4 --angular 256 --angular-max 1024 --depth 4
