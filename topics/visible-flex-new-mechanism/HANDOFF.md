@@ -4,8 +4,8 @@
 
 ## Authorization / actual rules / synchronization
 
-公开最近成功的终端 pull／双 README 检查为 **2026-11-29 13:03:04 UTC / 4ff1a5f0d9eed80bbbd6ce742528ba5532b60fcb**。
-私库最近实际终端 pull 为 **2026-11-29 13:03:06 UTC / 2536e7fccbf7c636083b37497657a81fc6c3c59f**；QUEUE 本课题仍为本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-11-29 13:07:16 UTC / bc3cc1cae9969d624d8dcab51c2a19142f02e597**。
+私库最近实际终端 pull 为 **2026-11-29 13:07:17 UTC / b7f75dcdc9f76390b985e2bb14b261e96dbfee0f**；QUEUE 本课题仍为本会话进行中。
 
 Read unchanged root99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/topicd0432faff569c8e9af7ed4809847e12880976c11/private1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a. Actualpartialclone/pull BOTH≥hourly; EVERYpull comparebothREADME/readONLYdiff/recordreadcommit. API≠pull. Eachconclusion actualCLIpush; NFF immediatelypull--rebase/retrytosuccess. ExistingpublicActions publisher doesrealCLI whileexecutorunavailable10:14. Oldlocaldetachedrebase andpartialclone preserved; executorcurrentlyunavailable.
 ScienceONLYpublicActions. Wholejob INCLUDINGupload NATURALLYcomplete beforeFIRSTfulllog; cacheliteralONCE; neverlive/repeatedlogs/cancel/paidreplay. Lastcommonmetadata13:01; ≥10mininterval. API primaryquota12:19:34–12:59:44: no accountrotation, offlineproofs continued; actualR879sourcepush12:19 nowverified. H<10KB/open<30KB/md<100KB/topic<200MB. No scientificarrays inchat.
