@@ -71,7 +71,7 @@ function ellRim(state,nu=64,nr=128,records=24,native=null,rimModes=35){
  const top=d.C+Math.sqrt((d.h-d.C)**2+2*row(0).s[0][0]),h=1/nr;
  let minH=2,maxAbsK=0;
  for(let j=0;j<=nu;j++){const u=j*Math.PI/(3*nu),c=Array.from({length:M+1},(_,m)=>Math.cos(3*m*u)),s=Array.from({length:M+1},(_,m)=>Math.sin(3*m*u));
-  function form(t){const {g,s:terms}=row(t),v=new Float64Array(6);for(let m=0;m<=M;m++)for(let k=0;k<6;k++)v[k]+=terms[m][k]*(k===2||k===4?s[m]:c[m]);const [w,gr,ga,rr,ra,aa]=v,H=Math.sqrt(g.ht*g.ht+2*w-2*g.g1*gr-gr*gr-ga*ga),kr=(g.ht*g.kr+rr)/H,km=ra/H,ka=(g.ht*g.kt+aa)/H;
+  function form(t){const {g,s:terms}=row(t),v=new Float64Array(6);for(let m=0;m<=M;m++)for(let k=0;k<6;k++)v[k]+=terms[m][k]*(k===2||k===4?s[m]:c[m]);if(state.addAngular){const z=state.addAngular(t,u,g);for(let k=0;k<6;k++)v[k]+=z[k];}const [w,gr,ga,rr,ra,aa]=v,H=Math.sqrt(g.ht*g.ht+2*w-2*g.g1*gr-gr*gr-ga*ga),kr=(g.ht*g.kr+rr)/H,km=ra/H,ka=(g.ht*g.kt+aa)/H;
   minH=Math.min(minH,H);maxAbsK=Math.max(maxAbsK,Math.abs(kr+ka)/2+Math.hypot((kr-ka)/2,km));return [g.ae,kr,km];}
   function rhs(t,y,z){const [a,r,m]=form(t);for(let i=0;i<3;i++){z[i]=a*y[3+i];z[3+i]=a*r*y[9+i];z[6+i]=a*m*y[9+i];z[9+i]=-a*r*y[3+i]-a*m*y[6+i];}}
   const y=new Float64Array([0,0,top,1,0,0,0,1,0,0,0,1]);rings[0].push([...y,form(0)[1]]);const [a,b,c1,e,tmp]=Array.from({length:5},()=>new Float64Array(12));if(nodes){let rec=1;for(let j=1;j<mesh.length;j++){const t=mesh[j-1],h=mesh[j]-t;rhs(t,y,a);for(let k=0;k<12;k++)tmp[k]=y[k]+h*a[k]/2;
