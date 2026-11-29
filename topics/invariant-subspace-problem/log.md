@@ -438,3 +438,8 @@
 - 2735完整纯证ed87af0800166a733cb805d56bedb4e6f22efdd5（8879B/SHA4932067ddfda4e2dcd3122d22b7b05f84ed9b9c481fd5a161cdbbf0c8e5e844d）：已刊角色单位显式D²，真实首柱/尾分块联合D^(3/2)恢复式保全部f_(L,j)(B_L)。
 - 有限标量S_L与真尾差由同Mρ、W_L和θ=βDρ^−D支付；另原算子截断费E_L=aL Mρρ^−1(Σβkρ^−k)²，全权/全carry实际返回，无Hilbert相似范数偷换。
 - 当前同p根的同ρ正常数芽和Mρ乘积界完整给出；并未把Catalan混合高叶当实际次数系数，能压过费用的S_L下界仍是下一原输入，普通ISP未完。
+
+2026-11-29 10:14 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 2740完整纯证1992286745f69f1e578059ef07cfd8da1cf65ef5（9670B/SHAed888487ab56fe943f9c17f353a73e2b35f8ced4cff01a88aa696fe376ff1c4f）：整Bv0已付µ/Y/Bµ/cJ，F3/RH两个unit仿射步骤双向消κ,u。
+- 原W权EW完整乘回2µ³BµY·EW=W3，ξ³头µ²Bµ²，保E*=4m²ellE2；只有固定µ权谱子系统长≤3，依ξ的旧unit局部化不自动全局有限，f0以外未抹去f。
+- f0 Nhat=YS+ucJwGv完整原组合ucJ·NV/2+uS·QB/(2ell)−ucJS·E2/ell，对角unit；未计算均值/系数/核/投影，不重生C14/17/20。
