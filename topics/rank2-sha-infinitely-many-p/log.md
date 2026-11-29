@@ -9,3 +9,9 @@
 R1077§35非FF后立即实际pull --rebase：公共已读4c9771eaa11c78bd0514cc48f38f47b517298b62（2026-11-29 09:03:51 UTC），根/本题README diff为空；更新本次未发布提交并重推。
 
 R1077§35非FF后立即实际pull --rebase：公共已读ff2ad5ece56bebf15a91ac09b6f3311626cf0827（2026-11-29 09:04:04 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 09:05:24 UTC：R1077§36：重数二的四个真实BF投影和原秩二圆分全因子
+
+根逐式核KLZ7.2.3/10.1.1真实Tate-diamond规范和BMP7.1证明，独立四残数秩论证付中央普通张量秩二，不借错误权一重数一。原BF全模投影、完整X轴和通常秩零Sha条件逐项保留；KLZ2.7.4/7.7.2/10.2.2给全部Gauss、p-Euler、坏Euler及Petersson周期常数，明确保原Lp(E63)全因子。根审正文SHA256 c023cf681545cc9c17025e28e90119cbe477893a8f91fe2a735f58ec4427eb96。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R1077§36非FF后立即实际pull --rebase：公共已读250536054e6ab451bae4464cf2aae03e2af3b97b（2026-11-29 09:05:35 UTC），根/本题README diff为空；更新本次未发布提交并重推。

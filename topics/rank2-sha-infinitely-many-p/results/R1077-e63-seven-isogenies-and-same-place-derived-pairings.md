@@ -415,3 +415,81 @@ $$
 这是 $f$-主导的 Dirichlet 系数检验。共轭分支的局部普通线仍然不同。
 
 [Betina–Dimitrov，导言的双 CM 四分支专例，§4.2 与命题 5.4](https://arxiv.org/pdf/1907.09422)。[同作者，§§2.2、2.6、3.1](https://www.numdam.org/item/10.5802/jtnb.1176.pdf)。
+
+## 36. 权一双 CM 节点的真实重数二 Beilinson–Flach 特化
+
+沿用 §35.1–35.3 的 $f,g_0,K,K',F,E,E'$ 和物理标记。令 $k=\overline{\mathbf Q}_p$，$A=k[[s]]$，$s=k_{\rm wt}-1$ 是四条分支的同一权坐标，下面的普通 Hecke 完成均在特征零。以 $X$ 表示另一个圆分变量，其原点为 KLZ 的 $\mathbf j=0$、平凡有限角色。
+
+### 36.1. 四个实际投影与 Ohta 模的中央普通线
+
+双 CM 节点的反圆分角色 $\lambda/\lambda^c=\chi_{-7}|_K$ 对应双二次域 $F/\mathbf Q$，$p$ 在其中全裂。Betina–Dimitrov 的 Klein 型专例给完成 Hecke 代数
+$$
+ T=\{(b_1,b_2,b_3,b_4)\in A^4:b_1(0)=b_2(0)=b_3(0)=b_4(0)\},
+ \qquad \mathfrak m=sA^4 .
+$$
+$\rho\bmod p$ 绝对不可约，因为 $p>253$，且一反射的两个异特征线被另一反射交换。在 KLZ 的 $\mathbf Z_p(1)$ 系数规范，以 $\mathcal H$ 记 $g_\alpha$ 处的普通中间上同调。Ohta 的短正合列给
+$$
+ 0\to T\to\mathcal H\to T^\vee=\operatorname{Hom}_A(T,A)\to0.
+$$
+这里采用 KLZ 定理 7.2.3(ii)–(v) 对应的实际角色。$\mathcal F^-$ 在算术 Frobenius 取 $U'_p$，不分歧，其 $A$-模是 $T^\vee$；$\mathcal F^+$ 的角色为 $\chi_{\rm cyc}^{1+\mathbf k'}\operatorname{unr}(\langle p^{-1}\rangle_N/U'_p)$。KLZ 的自伴完美 $A$-配对将 $\mathcal F^+$ 的无角色系数识别为 $\operatorname{Hom}_A(T^\vee,A)=T$，用到了 $T$ 在 $A$ 上有限自由。与 BMP 的普通 étale 模 (63) 比较要变换系数：KLZ 在 $Y_1(N)$ 用阶 $N$ 点而非 $\mu_N$ 嵌入，并用 $\mathbf Z_p(1)$；其定理证明给整体 Tate/diamond 扭 $\chi_{\rm cyc}^{1+\mathbf k'}\varepsilon_N$，其中 $\varepsilon_N$ 是模 $N$ 圆分作用后接 $d\mapsto\langle d^{-1}\rangle_N$。因此 BMP 未分歧子上的说法不直接移作 KLZ 的子。权一 $\mathbf k'=-1$ 时 $\chi_g(p)=1$ 且 $\alpha^{-1}=\alpha$，两当地角色在本点都取 $\alpha$。每个 KLZ 分支的 $\mathcal F^+$ 仍由其泛权的分歧 CM 线选定：对泛权诱导的两个 CM 特征，取在该分支沿权改变惯性的那个；在另一域的诱导基也用相同规则。下面的四线按这些几何线标号，同时反取对偶或改基时须同步交换标号。使用 BMP §7 的是其特征零局部代数及重数二的证明，$\mathcal F^\pm$ 的角色取自上述 KLZ 定理。由坐标乘积的和配对，
+$$
+ T^\vee=\{(h_1/s,h_2/s,h_3/s,h_4/s):h_j\in A,\ \sum_j h_j(0)=0\}.
+$$
+确实，在 $T$ 内逐项测试 $sA$，再测试常元 $(1,1,1,1)$ 即可。$\mathfrak mT^\vee=A^4$，故 $T^\vee/\mathfrak mT^\vee$ 是 $k^4$ 中的三维零和超平面。$\mathcal H_0=\mathcal H/\mathfrak m\mathcal H$ 的维数为 $3$ 或 $4$。Galois 作用满足 $\rho$ 的度二特征多项式，Boston–Lenstra–Ribet 对绝对不可约 $\rho$ 的定理给 $\mathcal H_0=\rho\otimes P$，其中 $P$ 为平凡重数空间。故总维数为 $4$，$\dim P=2$，左槽生成元的像 $v$ 非零，且张成残数总映射的核。这里是 Betina–Maksoud–Pozzi §7 的证明，所需的四叉代数已由 Klein 专例给定。
+
+对每个分支取 $\mathcal H_j=(\mathcal H\otimes_{T,j}A)/\mathrm{tors}$。较高经典权的重数一及普通控制给泛秩二，泛表示是相应 theta 族的诱导表示，由各好素迹和密的经典点决定。该 DVR 稳定格模 $s$ 的半单化为绝对不可约 $\rho$，故其中心本身不可约。$\mathcal H\to\mathcal H_j$ 满射，所以中心上的投影形如 $1_\rho\otimes\ell_j$，$\ell_j\in P^\vee$ 非零，与物理 $\rho$ 的同构暂允许非零常数。$s\operatorname{pr}_j$ 将 $T^\vee$ 映满 $A$，从而 $\mathcal H_j\to A$ 也满。其核是该 CM 分支的饱和普通线，因为泛点上是 $\mathcal F^+$ 而商无挠。在显式诱导格中两当地角色分开，故此线在中心即 §35.3 的普通线。两个同一泛表示的稳定格若有绝对不可约剩余，则仅差齐次标量：相乘适当的 $s$ 幂使一个包含于另一个且模 $s$ 像非零，剩余不可约与 Nakayama 给相等。
+
+因此四个实际残数行形如 $\nu_j\otimes\ell_j$，$\nu_j\in\rho^\vee$ 的核分别是四条不同的普通线；其总像为零和三平面。若 $v=e\otimes x$ 的张量秩为一，则至多一个 $\nu_j(e)=0$，其余至少三个 $\ell_j$ 均在 $x^\perp$。将唯一残数关系 $\sum_j\nu_j\otimes\ell_j=0$ 投到 $P^\vee/x^\perp$，知第四个 $\ell_j$ 也在 $x^\perp$，使总秩至多 $2$，矛盾。故 $v$ 给同构 $P^\vee\to\rho$。用此同构写 $\mathcal H_0=\operatorname{End}(\rho)$，$v$ 为恒等。在各分支固定唯一的相对标量，使 $v$ 的像分别为
+$$
+ u_1=e_1,\quad u_2=e_2,\quad u_3=e_1+i e_2,\quad u_4=e_1-i e_2 .
+$$
+四个中心投影就是 $Z\mapsto Zu_j$。取 $\det(e_1,e_2)=1$；存在同一个 $C\in k^\times$，使真实 $s\operatorname{pr}_j(T^\vee)$ 的残数为
+$$
+ \operatorname{res}_j(Z)=C c_j\det(u_j,Zu_j),\qquad
+ (c_1,c_2,c_3,c_4)=(-2,2,1,1).
+$$
+每行必为所列行的倍数，且 $\sum_j\operatorname{res}_j=0$；唯一二次关系为 $-2e_1^2+2e_2^2+(e_1+i e_2)^2+(e_1-i e_2)^2=0$。$C$ 随 Ohta 同构及 $v$ 的共同选择变化。
+
+[Betina–Dimitrov，导言及 §4.2](https://arxiv.org/pdf/1907.09422)。[Betina–Maksoud–Pozzi，定理 7.1 及推论 7.2、7.3 的证明](https://arxiv.org/pdf/2502.00876)。[Kings–Loeffler–Zerbes，定理 7.2.3](https://arxiv.org/pdf/1503.02888)。
+
+### 36.2. 全圆分局部条件及两份通常 Selmer 类
+
+取 $c>1$ 与 $6pN_fN_g$ 互素，$m=1$。KLZ 定义 8.1.1 先在全普通 Hecke 模构造 $\ {}_c\mathrm{BF}$；命题 8.1.7 将 $f$ 槽投到未分歧商后的局部类置于 $\mathcal F_f^-\otimes\mathcal F_g^+$。这两步先于权一重数一假设。特化 $f$ 至权二、$g$ 至 $\mathcal H_0$，保留 $X$，得到实际全域类
+$$
+ z\in H^1(\mathbf Q,(V_pE\oplus V_pE')\otimes P\otimes\Lambda_{\rm cyc}^{\#}),
+$$
+其中仅允许在 $2,3,7,p$ 分歧；$\#$ 指 KLZ 的通用逆圆分角色，系数已延至 $k$。全 $X$ 轴上四个分支像严格为 $z_1,z_2,z_1+i z_2,z_1-i z_2$，其中 $z_1,z_2$ 是前两真投影。设 $\sigma$ 为在同一 $\mathbf Q_p$ 将 $f$ 槽映到 $\mathcal F_f^-$ 的局部映射。固定 $f$ 的基使 $f^-$ 来自 $K$ 的第二角色，则 §35.2 给 $f^-\otimes e_1$ 位于 $E'$，$f^-\otimes e_2$ 位于 $E$。由 KLZ，$\sigma(z)$ 来自 $f^-\otimes kv\otimes\Lambda_{\rm cyc}^\#$。用所定框在同一完成辨认两未分歧线，有
+$$
+ \sigma(z_{1,E})=\sigma(z_{2,E'})=0,\qquad
+ \sigma(z_{1,E'})=\sigma(z_{2,E})=C_{\rm cyc}
+$$
+为同一个完整圆分局部类。交换物理 $f$ 基时须同步交换标记。
+
+$X=0$ 时，$E(\mathbf Q)$ 的无限阶点在 $p$ 的 Kummer 张量非零，因为当地对数的核仅为挠点。$H^1_f(\mathbf Q_p,V_pE)$ 维数为一。任一全域 $E$ 类与此点的总 Tate 符号为零，而在 $\ell\ne p$ 的点 Kummer 张量为零，因为 $E(\mathbf Q_\ell)^{\wedge p}\otimes\mathbf Q_p=0$。故该全域类在 $p$ 与整条有限线正交，亦在有限线。对普通 CM 分裂，$H^1_f$ 正是投到未分歧槽的核，因单位根 $u\ne1$。故 $C_{\rm cyc}(0)=0$，两份 $E'$ 的原点分量也在 $p$ 有限。在 $\ell\ne p$，$H^0(\mathbf Q_\ell,V_pE')=H^0(\mathbf Q_\ell,V_pE'^*(1))=0$，因当地 $p$ 初级挠有限；局部 Euler 特征数使 $H^1(\mathbf Q_\ell,V_pE')=0$。所以这两个 $E'$ 分量均属于通常 Selmer，而 $L(E',1)/\Omega^+=4$ 和秩零定理使该 Selmer 张量为零。原点的真实大类因而取值于 $H^1_f(\mathbf Q,V_pE)\otimes P$。本式尚不决定这两份 $E$ 类的非零性。
+
+### 36.3. 权二主导的大对数带原 $E$ 的全因子
+
+记 $L_p(E,\chi)$ 为普通 MSD 分布，采用
+$$
+ L_p(E,\chi)=G(\chi)u^{-r}L(E,\chi^{-1},1)/\Omega_E^{\chi(-1)}
+$$
+对原始 $p^r$ 非平凡角色的周期规范；在 $1$ 补 $(1-u^{-1})^2$。取 $\Omega^-$ 的传统复周期，或同时在规范常数中搬运它的相位。$E,E'$ 的共同单位根为 $u$，$f$ 根为 $\alpha_f=\alpha u,\beta_f=\alpha p/u$，$g$ 有重复根 $\alpha$，$\alpha^2=1$。将 $r_{\rm wt}=2,r'_{\rm wt}=1,s_{\rm crit}=1$ 代 KLZ 定理 2.7.4，任一原始 $p^r$ 非平凡角色的有限乘子为 $G(\chi)^2u^{-2r}$，平凡角色则取 $(1-u^{-1})^4$。在 $2,3,7$ 的原 Euler 比由 §35.2 为 $1$。因此在固定符号 $\epsilon$ 的全圆分角上，
+$$
+ L_p(f,g,1+\chi)=
+ \frac{\Omega_E^\epsilon\Omega_{E'}^\epsilon}
+ {-8i\pi_{\mathbf R}^2\langle f,f\rangle_{N_f}
+   (1-u^{-2})(1-p/u^2)}
+ L_p(E,\chi)L_p(E',\chi) .
+$$
+其中 $\pi_{\mathbf R}$ 为圆周率，复周期比按上述插值搬到研究 $p$ 的代数系数域；两个分母均非零，因为普通 $u$ 为 $p$ 进单位且 $u\ne\pm1$。周期比的代数性也可在同符号上用 Rohrlich 的同时非零圆分扭值和三份代数插值求商；有限圆分特征的测度唯一性给整轴恒等。KLZ 定理 7.7.2 在第二个形式为经典权一时仍给此 $f$-主导插值。权二 $\eta_f$ 与权一 $\omega_{\mathbf g}$ 的 Ohta 大配对由其定理 10.2.2 在全模给
+$$
+ \langle\mathcal L(\ {}_c\mathrm{BF}),\eta_f\otimes\omega_{\mathbf g}\rangle
+ =\lambda_{N_f}(f)^{-1}(-1)^{1+\mathbf j}
+   (c^2-c^{1+2\mathbf j}\varepsilon_f(c)^{-1}\varepsilon_g(c)^{-1})
+       L_p(f,g,1+\mathbf j).
+$$
+此处 $\mathbf k=0,\mathbf k'=-1$；$\omega_{\mathbf g}$ 在 $\mathcal F_g^+$ 的真实 Ohta 读数由 KLZ 命题 10.1.1 为同构。比如取 $c=253$，其与 $6pN_fN_g$ 互素，$\varepsilon_f(c)\varepsilon_g(c)=1$，括号在原点为 $c^2-c\ne0$。故 $C_{\rm cyc}$ 的大对数保留整个 $L_p(E,X)$ 因子。$E'$ 的原秩零对偶指数单独不能决定任一混合分支的一阶局部读数。
+
+[KLZ，定理 2.7.4、7.7.2、10.2.2 及命题 8.1.7](https://arxiv.org/pdf/1503.02888)。
+
+在 $K'$ 分支与原额外反圆分方向的匹配由 §35.2 给出。该方向的派生全域类和原 $E$ 的 $T^{-2}$ Robert 类之间仍需证明比较；§36.1 中的 $g$-主导留数规定四个实际局部系数的相对常数。

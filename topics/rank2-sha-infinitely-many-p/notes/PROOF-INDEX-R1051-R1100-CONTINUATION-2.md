@@ -5,3 +5,7 @@
 ### R1077§35：实际双CM权一形式、四个分支与全部Fourier首导
 
 显式D4扩张给g=η(3z)η(21z)及权二搭档，实际张量恰为E63与其秩零−7扭；原坏Euler全保。四条CM分支首导的差为指定非零p-adic log乘未稳定化g(pz)，另域反圆方向由真Mackey给出。 [同编号全文](../results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
+
+### R1077§36：重数二的四个真实BF投影和原秩二圆分全因子
+
+核KLZ实际Tate/diamond规范，四叉Hecke代数的Ohta中央纤维为ρ⊗P且dim P=2，四真普通投影和共同残数比−2:2:1:1固定。全圆分BF奇异槽同一；权二主导对数恰保Lp(E63)·Lp(E′)全因子，不能由秩零参考跳至原二阶槽。 [同编号全文](../results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
