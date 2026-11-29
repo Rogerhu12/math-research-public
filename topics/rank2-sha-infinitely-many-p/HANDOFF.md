@@ -11,7 +11,7 @@
 ## 同步、规则与环境
 
 两库已恢复实际命令行git；blob:none/depth1/sparse，public检出本题和.github/workflows，private仅README/QUEUE/本题README。两.git指工作区rank2-{public,private}-git-metadata-20261128-persistent；packs勿删。两次环境中断、API备用发布及真实恢复/rebase记录完整见log和[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)，API不称pull。
-- 最新实际pull --rebase：公开00:20:17 UTC/main 502364db9d92f709a82db41672edbecdf025fdef（2026-11-29），私库00:17:11 UTC/main 3196895b84916cf2379a1ba8bd61aa1b30a34a3d（2026-11-29）。
+- 最新实际pull --rebase：公开00:26:04 UTC/main 9971f7031f1b0b844c351d8c11628723cc293856（2026-11-29），私库00:23:18 UTC/main 40ffd24e119f446a43e5dc04ed4401ac54a60a5e（2026-11-29）。
 - 四README blobs依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；每次真实diff均空。QUEUE本题仍上述认领。
 
 ## 原厚点生产：R1071
@@ -20,7 +20,7 @@
 v16 transcript预算、v17 X>32000000格软件预算已失败，不重跑。
 [v18](notes/2026-11-28-original-short-global-graph-production-v18.md)：run46147595142/job141050876340；22:53真实21000s超时/124，非OOM。4002600B原log及35回执全核；四paired图/9支持已回，operator47后完整G13/postideal/九pairs未回，不重跑。
 [v19](notes/2026-11-28-original-descended-pencil-scalar-production-v19.md)：run46154552030/job141008207171；20:15真实21000s/124，非OOM。907423B原log及15回执已核；RR228秩840/四矩阵已回，完整压缩未回，不重跑。
-[v20](notes/2026-11-28-original-degree-block-pencil-production-v20.md)：source4fb94c93fc2a060b5226d9f010ad540b59377b9a/run46188573090/job141113929342，20:51启动；23:31根实读仍step4 in_progress。真612次数块整行变换+全原行独立反除，旧95源不变；同一真实进程先验G14再生产。22:54实际job日志仍返回BlobNotFound，未取得G14结果，不宣称PASS。恢复后先读实际job/log；失败修根因，不原样重跑。AJ非零也仍需跨p原Robert比较。
+[v20](notes/2026-11-28-original-degree-block-pencil-production-v20.md)：source4fb94c93fc2a060b5226d9f010ad540b59377b9a/run46188573090/job141113929342，20:51启动；00:23（2026-11-29）根实读仍step4 in_progress。真612次数块整行变换+全原行独立反除，旧95源不变；同一真实进程先验G14再生产。22:54实际job日志仍返回BlobNotFound，未取得G14结果，不宣称PASS。恢复后先读实际job/log；失败修根因，不原样重跑。AJ非零也仍需跨p原Robert比较。
 
 ## 固定原源与全域坏条件：R1067
 
@@ -42,7 +42,7 @@ v16 transcript预算、v17 X>32000000格软件预算已失败，不重跑。
 [R1070](results/R1070-original-norm-one-wild-trace-and-integral-difference-inverse.md)§§1–23全部原A/B/j、Gauss/Euler/周期；[R1072](results/R1072-original-toric-conductor-cutoff-and-quadratic-moments.md)§§1–13原i≥1000的L非零及λ<p^1999。R1052/full54/六线/ψ4依[更正](notes/2026-11-27-original-psi4-common-factor-digit-and-continuity-audit.md)条件化；R736旧2048及其它旧门见open归档，不重做失败。
 [R1074](results/R1074-fixed-genus-two-quotients-both-rank-two.md)已手证固定C15双商E15/E225均rank≥2（11/23二下降和显式三下降），但两Robert源不得无证互换。
 [R1075](results/R1075-five-rank-two-sources-and-complete-thick-ray-layers.md)手证E204/E612/E1224/E4896双点独立；连E17五固定rank≥2源在共同真实厚射线占五角色，612/4896给两个完整半层，原十七标记不可逐点改权。
-[R1076 §§1–5](results/R1076-original-shadow-prym-torsion-and-local-readers.md)已将同一原shadow保两轴改写为算术三杯及有限Prym m挠点的Frobenius平移；new/old正交保读数唯一。§4的实际临界盘严格化为S^p−S=U^e，全部正属饱和强迫紧型；P_special到全AS尾乘积的次数p^(g−1)须保，临界Kummer平移只给各尾真实平移。§5已证每个好p：原AJ_p非零当且仅当正密度惰性r给同一原非零p初级shadow，保v_p(r+1)精度、两CM角及cZ；跨p非零未付。
+[R1076 §§1–6](results/R1076-original-shadow-prym-torsion-and-local-readers.md)已将同一原shadow保两轴改写为算术三杯及有限Prym m挠点的Frobenius平移；new/old正交保读数唯一。§4的实际临界盘严格化为S^p−S=U^e，全部正属饱和强迫紧型；P_special到全AS尾乘积的次数p^(g−1)须保，临界Kummer平移只给各尾真实平移。§5已证每个好p：原AJ_p非零当且仅当正密度惰性r给同一原非零p初级shadow，保v_p(r+1)精度、两CM角及cZ；§6原B/F经诱导极化与真正Miller函数给同一ν的虚拟单位；每p局部只读固定数目U₂/U_(p−2)实际rec测试，临界尾χ与AJ χ²/χ⁻¹无共同野商。类群像/跨p非零未付。
 当前arithmetic_ultra攻惰性真实深层补偿和反δ方向；central_recovery攻原Prym/Robert同一行的实际非零；geometry_recovery攻真实双变量原测度与固定对数非零的整比较。全部astra/ultra，root独占仓库写入。达到README全部标准才收尾。
 
-[原横向Hilbert八项核验源](notes/2026-11-29-original-transverse-hilbert-coefficient-check.md)源已推a2f75ef00f6a400a7795bb1b790e7cfedc83ff79；手动派发HTTP403未启动，改本库既有push触发并须先核账户≤20。尚无回执，不替代原M/跨p证明。
+[原横向Hilbert八项核验源](notes/2026-11-29-original-transverse-hilbert-coefficient-check.md)源已推a2f75ef00f6a400a7795bb1b790e7cfedc83ff79；手动派发HTTP403后push触发run46205904303/job141168415452；源hash通过，python3入口不存在/127，数学未执行。已按原launcher改sage -python并加清理；重启前核≤20。无PASS。

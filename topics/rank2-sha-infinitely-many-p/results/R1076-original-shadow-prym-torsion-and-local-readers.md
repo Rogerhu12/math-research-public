@@ -133,3 +133,84 @@ $F_*v$ 是 $F_*(Ne)$ 的原 Kummer Frobenius 坐标。$\ker\pi^*$ 是此循环�
 ### 5.3. 每个 p 的精确量词
 
 因有限各层 \(H^0(H,T_m)\) 满足 Mittag–Leffler，整连续上同调类若在每个 \(H^1(H,T_m)\) 约化皆零即为零。R859(20) 又保证整 \(H^1(H,T)\) 无挠。因此对以上每个 p，原有理 \(AJ_p(Z)\ne0\) 当且仅当有正密度的惰性有理 r 满足 \(p\mid r+1\) 并在某一 H 位给原非零 p 初级 shadow。r 的集合可依 p 而变。命题没有给出满足左侧的无穷不同 p，也没有把这份原循环的非零等同于 usual-full-Sha 的 Robert 条件。
+
+## 6. 原 B、F 的整 Prym 配对、同一 ν 的 Miller 数及局部有限读取
+
+使用前两稿的原 X,E=E0,A,B,F，几何域 H=H34；固定大于固定坏集的分裂 p，m=p，L=H(E[p])。保原 Artin 标号，每个单项在 H 上；外系数经模所选素位后可按剩余系数域作张量，不能自动视为整数幂。本篇统一 theta 对易子和 Cartier 对偶的约定为下述图核恒等式及平移函数比值，因而不需从抽象同源默猜一个符号。
+
+### 6.1. 只用自身诱导极化的读法
+
+写 q:Y→X 为所选 A 的真实循环盖，σ 是固定生成元，λ=1−σ，P 为连通 Prym，i:P→J_Y。D=ker q* 是 J_X[p] 中的一线，D^⊥ 的正交用 J_X 的主极化 Weil 配对。q_*q*=[p] 的对偶分解给
+\[
+ H_0=\{x\in J_X[p]:q^*x\in P\}=D^\perp .
+\]
+具体地写 \(q_* = n\circ \mathrm{pr}\)，\(n:J_Y/P\to J_X\) 为次数 p 的同源，\(C=\mathrm{pr}\circ q^*\)，有 \(nC=[p]\)。Cartier 对偶将 \(\ker\hat n=D\)（利用 q_* 与 q* 及两主极化互为对偶）与 \(\ker C\subset J_X[p]\) 的 Weil 正交识别：用 [p] 的完美同源配对，x 与所有从 \(\ker\hat n\) 来的点相配为一，恰好 Cx=0。由 \(J_Y^\sigma=q^*J_X\) 得 \(K_0=P[\lambda]=q^*H_0=H_0/D\)。
+
+令 \(\mathcal L=i^*\Theta_Y\)。P 的极化正交补是 q*J_X，故 \(\ker\varphi_\mathcal L=P\cap q^*J_X=K_0\)，可写 \(\varphi_\mathcal L=h\lambda\)，\(h:P\xrightarrow{\sim}P^\vee\)。以主极化统一 Rosati，\(\lambda^\dagger=1-\sigma^{-1}=-\sigma^{-1}\lambda\)，得到 \(\hat h=-h\sigma\)。加法同源 \(J_X\times P\to J_Y\) 拉回主极化的两对角块是 \(p\Theta_X,\mathcal L\)，交叉块为零。其核为 \((x,-q^*x),\ x\in H_0\)，在拉回线丛上拥有自然提升，故 theta 对易子在此图核上恒等于 1。于是
+\[
+ e^{\mathcal L}(q^*x,q^*y)=e_p^{J_X}(x,y)^{-1}\qquad(x,y\in H_0).
+\]
+取真实同符号标量角，令 \(D_B=B^*([T_B]-[O]),~D_F=F^*([T_F]-[O])\)。D_B 的几何各向同性已由 R 的非平凡平方角色证明；D_F 同理，亦可用 \(F_*A^*=0\)。所以 \(x_B=-q^*D_B,y_F=q^*D_F\) 在 \(K_0(L)\)。选 \(e_B\in P[p](\bar L)\) 满足 \(\lambda e_B=x_B\)，如前稿的群环计算。对 \(g\in G_L\)，定义
+\[
+ w_{A,B,F}(g)=e^{\mathcal L}((g-1)e_B,y_F)\in\mu_p .
+\]
+这是同态：y_F 和 µp 固定，且差总在 K_0；换 lift 的差 k∈K_0 后，新增的对易子为 \(g(e^{\mathcal L}(k,y_F))/e^{\mathcal L}(k,y_F)=1\)。前稿有限域式 \(q^*v=-(\Phi-1)e_B\) 结合图核等式给 \(w_{A,B,F}(\Phi)=e_p^E(F_*v,T_F)\)。
+
+### 6.2. 全部 \(G_L\) 上的原 AJ 标量
+
+取三份原 [p] Kummer 拉回，第一份经原循环盖的坐标成为 \(\alpha\in H^1(X,\mathbb F_p)\)，另两份以与上式一致的 Weil 次序成为 \(b,\tau\in H^1(X,\mu_p)\)。在 L 上所有这些坐标均固定。对 L 的任一好有限位（删 p），其有限剩余域上前稿 Bleher–Chinburg 定理和 θ 公式给
+\[
+ w_{A,B,F}(\Phi)=\operatorname{Tr}_{X/k}(\alpha\smile b\smile\tau)(\Phi).
+\]
+这里三角直接取原三个标量，故无需假设存在一个反 CM 有理同源。标准 Miller 标量代表 b：其除子 pD_B，原点 Laurent 首项归一；拉回到 cusp 的首项尺度是 p 次幂，保持 Kummer 刚化。τ 对原 \([Ne]\) 的检测由 Gysin 和 Weil 配对给右侧上节的 \(e_p(F_*v,T_F)\)。两个表达都是 \(G_L\to\mu_p\) 的连续同态，好位外不分歧；Chebotarev 给它们在全部 \(G_L\) 相等。
+
+这个三杯是原 R859 最高 AJ 的真正 Künneth 坐标。确实在 \(E^3\) 上先取同序三个原 [p] Kummer 标量的杯 Ξ，再计算 \(\operatorname{Tr}_{E^3/L}(\operatorname{cl} Z\smile\Xi)\)。源次数 \(4+3=7\)，proper trace 后为1；原 \(\Pi H^3(2)\) 的 CM 格与 \((T_pE)^{\otimes3}(-1)\) 按原主极化一致。Hochschild–Serre 中 \(\operatorname{cl} Z\) 几何为零，基次数1的 edge 恰是 AJ，Ξ 的几何类是三个 [p] cover 在 \(H^1\otimes E[p]\) 中的恒等张量的所选分量；更高的基次数不能进入最终 \(H^1(L)\)。由此该 trace 为相同坐标的 contraction。另一方面逐个 \(\Phi_{\rho*}[X]\) 用投影公式给上述原三杯。\(\pi_1^{\otimes3}\) 保此三角（每份在 O 刚化），三个同符号角使 R 特征乘积为一。按 R859 原许可的轴次序及外 Artin 系数取和；若改变三轴排序，次数各一，须同时保 Koszul 符号。
+
+### 6.3. 实际几何 Miller 值
+
+令 \(Q_F\in P^\vee[\hat\lambda](L)\) 为 Cartier 对偶中代表 \(k\mapsto e^{\mathcal L}(k,y_F)\) 的唯一点。将同源 Weil 配对定义为 \(g_F(z+k)/g_F(z)\)，便完全固定其方向；在对应的极化对偶约定中 \(Q_F=\hat h(y_F)\)。取 L 上代表该点的除子 \(\mathcal D\)，避开 0 与 x_B。L-有理线丛由 Poincaré 丛和有理原点给出，除子可用线丛的有理平凡化及对有限个点的移动取得。取 L 上的函数
+\[
+ \operatorname{div}(f_F)=p\mathcal D,\quad
+ \operatorname{div}(g_F)=\lambda^*\mathcal D,\quad f_F(0)=g_F(0)=1.
+\]
+主性分别来自 pQ_F=0、\(\hat\lambda Q_F=0\)；0 的归一消除所有常数。两者的除子比较严格给 \(f_F\circ\lambda=g_F^p\)。于是
+\[
+ C_{A,B,F,p}=f_F(x_B)\in L^\times/L^{\times p},\qquad
+ g_F(e_B)^p=f_F(x_B),\qquad
+ g(g_F(e_B))/g_F(e_B)=w_{A,B,F}(g).
+\]
+换除子所得类不变（相应函数乘一项在 x_B 与 0 的有理值商的 p 次幂）。这是实际几何函数值；多个外系数的原行取其 Kummer 标量线性组合，严格落在 \((L^\times/L^{\times p})\otimes\kappa_\lambda\)。原 Galois 角色 \(V_j=\eta_j^{-1}\chi^3/\varepsilon\) 的这份 Kummer 数在 \(G=\operatorname{Gal}(L/K)\) 下的特征恰是
+\[
+ \delta=\varepsilon/V_j=\eta_j\chi^{-1}\bar\chi^2 .
+\]
+这是 R806/R1009 原 \(\nu_j\) 的模 p 特征。原因是 Kummer 的系数是 µp，作用 ε；源特征为 \(V_j\) 的平移变成标量后，Kummer 数取商 \(\varepsilon/V_j\)。
+
+### 6.4. 系数 p 的地方只须固定数目的实际测试
+
+设 \(F_v=H_v\)，删掉固定坏集后为未分歧扩张，\(k_v=\mathbb F_{p^f}\)，\(f\le[H:K]\)。令 \(L_v=F_0(\mu_p)\)，其中 \(F_0/F_v\) 是真 étale CM 线所给的未分歧扩张，次数 \(n\mid p-1\)。这个等式来自整 CM 分裂：Tate 两线为 \(\varepsilon/u\)、u，其中 u 是 étale 未分歧角色。故 \(\Delta=\operatorname{Gal}(L_v/F_0)\simeq\mathbb F_p^\times\)，\(\lambda_c=\zeta_p-1\) 是均匀化子。
+
+局部 reciprocity 取算术 Frobenius 规范。取 \(U_i=1+\lambda_c^i\mathcal O_{L_v}\)；在 \(U_i/U_{i+1}=k_0\) 上 \(\Delta\) 作用为 \(\bar\varepsilon^i\)。\(U_{p+1}\subset L_v^{\times p}\) 由 log 除以 p 后赋值至少2、exp 收敛得出；p 次幂若属于 U_1，取根即属 U_1，二项式给其实际上属于 U_p。因此 \(2\le i\le p-2\) 的相关单位格无额外 p 次幂核。valuation 商为平凡 Δ 特征，\(U_p/U_{p+1}\) 只可能为 \(\bar\varepsilon\)。由 \(p\nmid|\Delta|\)，正线 \(V_+\) 的局部 Galois 平移（惯性 \(\bar\varepsilon^2\)）只由 \(U_2/U_3\) 读取，负线（惯性 \(\bar\varepsilon^{-1}\)）只由 \(U_{p-2}/U_{p-1}\) 读取。反向，原数 C 的 Kummer 单位特征为 \(\bar\varepsilon^{-1}\) 或 \(\bar\varepsilon^2\)，故其非平凡残余单位仅在与上述 Artin 读取对偶的另一格。因 \([L_v:F_v]\) 素于 p，此 restriction 不丢任何非零残余局部类。
+
+更明确地，在特殊纤维 étale 线上取本原 \(T_0\in E[p](k_0)\)，定义
+\[
+ \operatorname{div}(G_{T_0})=p([T_0]-[O]),\qquad
+ d\log G_{T_0}=h_0\,\bar\omega_E .
+\]
+该 dlog 正则，且非零：若零，完善常数域上的函数为 p 次幂，迫 \([T_0]-[O]\) 主，矛盾。\(h_{aT_0}=a h_{T_0}\)，因相关除子差是一个主除子的 p 倍。若 \(\Phi T_0=uT_0\)（\(\Phi\) 为 \(p^f\) 次算术 Frobenius），则 \(h_0^{p^f}=u h_0\)。取 \(F_0/F_v\) 的生成元提升使其固定 µp。在正线上它作用为 \(u^{-3}\)，负线上为 \(u^3\)。剩余域 \(k_0/k_v\) 上该循环作用的这两个特征子空间准确是 \(h_0^{-3}k_v\)、\(h_0^3 k_v\)。循环群阶 \(n\mid p-1\) 且特征在 \(\mathbb F_p\)，故其余特征被所选行杀。于是取任意 \(\mathbb F_p\)-基 \(b_1,\ldots,b_f\) 的 k_v，正线局部原 AJ 非零当且仅当以下 f 个原数中至少一个非零：
+\[
+ w_Z\!\left(\operatorname{rec}_{L_v}(1+[h_0^{-3} b_i]\lambda_c^2)\right).
+\]
+方括号可取 Teichmüller 提升。负线以 \(h_0^3 b_i,\lambda_c^{p-2}\) 代替。当地类已取全原 Artin 行。每个输入还可在 \(L_v^\times/L_v^{\times p}\) 中施所测试的 Δ 幂等投影，目标标量不变。
+
+与临界尾的关系亦确定。扩大未分歧域固定所有 R 和 A(R)，再在最大驯扩张上看野惯性 W。由 \(gQ_R-Q_R\in E[\varpi]\)，全部真实尾下降平移域的群嵌入同一 \(\bar\varepsilon\) 特征的若干份。原最高局部 AJ 所切的野平移群是 \(\bar\varepsilon^2\oplus\bar\varepsilon^{-1}\) 的子群；对 p>3，与前者没有共同不可约商。两群均小学阿贝尔 p 群，故两平移域在最大驯扩张上线性不交。可令一个检出真正局部原行的野元素固定全部临界 Q_R。特别单从尾的几何平移或 p-rank 无从计算上述真实矩阵元。
+
+### 6.5. 全局虚拟单位及剩余的理想类
+
+上面原完整 \(\delta=\bar\nu_j\) 合成在每个地方的估值模 p 均为零。好 \(\ell\ne p\) 处原 AJ 无分歧，由 Kummer 给估值在 pZ。对原固定坏集的每个有限 \(\ell\)，先取固定有限扩张使 E 潜在好且 Artin 平凡，再取其一个 \(\ell\) 位的算术 Frobenius 提升 d。两条 Tate 根均为复绝对值 \(\sqrt{Nw}\) 的 Weil 数，\(\chi(d)^{-1}\bar\chi(d)^2\) 的复绝对值为 \(\sqrt{Nw}>1\)。另删有限个 p 使此数减一为 p 单位，则原 \(\delta\) 对该地方分解群非平凡；估值商在分解群下平凡，故所有该行估值模 p 为零。p 上两惯性特征是 \(\bar\varepsilon^{-1},\bar\varepsilon^2\)，亦均非平凡。所有排除均与变化 p 无关。
+
+令 \(\mathcal V_L=\{x\in L^\times:\operatorname{div}(x)\in p\operatorname{Div}(L)\}/L^{\times p}\)。原合成于是落入确切的正合列
+\[
+ 0\to(\mathcal O_L^\times/\mathcal O_L^{\times p})^\delta
+ \to\mathcal V_L^\delta\to\mathrm{Cl}(L)[p]^\delta\to0 .
+\]
+最后一箭把 \((x)=\mathfrak a^p\) 送到 \([\mathfrak a]\)。G 阶与 p 互素；按需先扩标量至原剩余系数域。Dirichlet 对虚二次 K 的有限阿贝尔扩张 L 给单位的有理 G 模恰为正则表示减平凡表示，因为 K 的一个复位在 L 完全分解。非平凡角色逐一在 p 进整数环取 Teichmüller lift 幂等元，p 不整除群阶，每个这样的单位自由部分秩一；µp 仅贡献 cyclotomic 角色。原 \(\delta\ne1,\bar\varepsilon\) 可直接用 p 处的惯性特征核对。因此正合列左项精确一维。此事实没有把原类的 \(\mathrm{Cl}(L)[p]^\delta\) 像证为零，更没有支付原 Robert 单位生成该整线或原 Miller 数本身的跨 p 非零。

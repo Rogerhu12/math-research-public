@@ -740,3 +740,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1076 §5：每个系数素的原 AJ 与真正惰性 shadow 双向检测
 
 固定d₅和d₇给真实两线分离、Sah单射与commutator；原AJ模pᵃ非零推出正密度惰性r且v_p(r+1)=a的同一原shadow非零，反向也成立；未给无穷不同p [同编号全文](results/R1076-original-shadow-prym-torsion-and-local-readers.md)。
+
+### R1076 §6：原 B、F 的整 Prym–Miller 数和有限局部读者
+
+由原诱导极化的图核符号得到同一最高AJ的实际Miller值和ν残余特征；正/负当地轴分别用U₂与U_(p−2)的固定数目测试，原类在虚拟单位正合列中，未消去其类群像 [同编号全文](results/R1076-original-shadow-prym-torsion-and-local-readers.md)。

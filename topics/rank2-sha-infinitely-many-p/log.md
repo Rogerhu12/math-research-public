@@ -503,3 +503,13 @@ R1076§5 and public formal check非FF后立即实际pull --rebase：公共已读
 R1076§5 and public formal check非FF后立即实际pull --rebase：公共已读861d690cda9bf60a3de30ce0c0241480874c6d7f（2026-11-29 00:20:07 UTC），根/本题README diff为空；更新本次未发布提交并重推。
 
 R1076§5 and public formal check非FF后立即实际pull --rebase：公共已读502364db9d92f709a82db41672edbecdf025fdef（2026-11-29 00:20:17 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 00:25:15 UTC：R1076 §6：原 B、F 的整 Prym–Miller 数和有限局部读者
+
+核完原极化hλ、Cartier对偶、原三杯到AJ的全标量、实际Miller函数与归一常数、地方单位过滤及完整虚拟单位正合列。独立Actions首跑run46205904303/job141168415452在源hash通过后因镜像PATH无python3退出127，数学未执行；原日志15489B/SHA256 2d7abc8b1b9484d1a988210a4ab611d8f0117262ea7f8cda7d52798b19aac5df。按原成功launcher改/usr/bin/sage -python并补DOT_SAGE临时目录与超时容器清理，源/输入/hash不变。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R1076§6 and corrected public check entry非FF后立即实际pull --rebase：公共已读795856771a76f83b8028448bad1652c177c5ce54（2026-11-29 00:25:42 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1076§6 and corrected public check entry非FF后立即实际pull --rebase：公共已读8d8644de18f82f1b877e40fc5cfd040d2a3b1891（2026-11-29 00:25:53 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1076§6 and corrected public check entry非FF后立即实际pull --rebase：公共已读9971f7031f1b0b844c351d8c11628723cc293856（2026-11-29 00:26:04 UTC），根/本题README diff为空；更新本次未发布提交并重推。
