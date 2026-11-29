@@ -4,8 +4,8 @@
 
 ## 授权、规矩和同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-11-29 23:23:28 UTC / 690e3cd12b5f5b8defc03ad9ee49b350c563eb80**。
-私库最近实际终端 pull 为 **2026-11-29 23:24:51 UTC / 42825ab5ba8e97132aa0755203c8d829f91ef708**；QUEUE仍为本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-11-29 23:24:54 UTC / d9149d5c37536ebeb42897683aff6c134f652576**。
+私库最近实际终端 pull 为 **2026-11-29 23:25:04 UTC / 82437edc1a9f071cb4235e5eb61fb69cdf84c62e**；QUEUE仍为本会话进行中。
 已读根README blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题README d0432faff569c8e9af7ed4809847e12880976c11、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每次真正部分克隆/pull逐轮核这三份，有变只读差异立即执行，至少每小时；迄今无变。每次非快进均即时rebase再推，全部轮次核README。每条结论真推；禁止force。当前本地终端23时前仍无可用执行环境，公开Actions publisher实际CLI拉取/推送，API暂存不计pull。
 
 **根12/15优先。** 22:27已纠正旧HANDOFF额外流程：不要求完整逐字源审、双peer、唯一FIRST、所有多代祖档递归恢复、每原子永不重算、禁止取消。已有完整证明直接登记；已登记数学结论引用，不重做。必要中间量可新公开run如实计费重建，不冒旧数组、旧费或零费。数学上同一个固定g仍是完成标准，绝不可偷换。可重现输出只保脚本/参数/run/SHA和简明实际摘要，不在库或Release堆证书、整日志。632850cd已普通删除44旧log共20214383B，旧git历史保留；详细纠偏/删除清单在notes/2026-11-29-stop-extra-audit-and-archive-prerequisites.md及同日deleted-reproducible-action-logs.json。H<10KB/open<30KB/Markdown<100KB/topic<200MB。
