@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-inert-square-traces.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-Mobius-infinity-row.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -158,6 +158,8 @@ R1275同一E的真Lamé f₁、Cartier(ω/f₁²)、完整Z₀原函数及period
 R1316完整L_λ及唯一原CM点主部K_λ、c₁0、λ³单位三角基已付；H̃ω=Kdb/3 exact，原Q伴随保全部SS Frobenius/external λ和极界。全式沿原文/前态，Γ/active/原I/pI末行仍待。
 
 [原ML/Gauss边界](notes/2026-11-29-original-ML-logarithmic-boundary-and-Gauss-carry.md)已证明：β_bd=(u/r)db满足Cβ=β=dh/h，(C(fβ)/β)^p=f−∂^(p−1)f；原Kλ的gλ^pβ=r^(4n+2)Kλ(b^p)db/A²。最后安全Gauss C到h=(p−2)/3，κ_E(f₁DC−CDf₁)=−1−αJ、C(Jω/f₁²)=Q₀²ω/α，deg J=m<p。全部实际参数/极界保真；其它CM/SS/∞项未消，未付原I/pI共同根。
+
+[R1394](results/R1394-original-Mobius-raising-infinity-row-and-Hasse-boundary.md)：原R³K−∂λ³K给deg≤3p−2的真∞多项式Eλ，SS处须保Eλ+∂λ³K∈(A³)，exact只消两p共振槽。真实N²/N³逐项付，S_T=N³(T/A)为A⁴倍且deg≤3p−1；同原周期∂λ³Lλ(T)=Res∞KλS_Tdb，最高项t_TKλ(0)/A₁⁶。原I/pI中t_𝕋=η，全部低∞行仍保。β_A=Φ_cusp(12Ha)的原Hecke特征为(N/p)σ₁(N)，deck平凡；不因old边界删实际(T/A)β_A或共同根。
 
 ## O5：原固定 Y 的有效断点
 

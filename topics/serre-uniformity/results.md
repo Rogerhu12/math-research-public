@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原Möbius三次raising、完整无穷远行和Hasse边界（已证明身份）**：[R1394](results/R1394-original-Mobius-raising-infinity-row-and-Hasse-boundary.md)：原R³K−∂λ³K给deg≤3p−2的真∞多项式Eλ，SS处须保Eλ+∂λ³K∈(A³)，exact只消两p共振槽。真实N²/N³逐项付，S_T=N³(T/A)为A⁴倍且deg≤3p−1；同原周期∂λ³Lλ(T)=Res∞KλS_Tdb，最高项t_TKλ(0)/A₁⁶。原I/pI中t_𝕋=η，全部低∞行仍保。β_A=Φ_cusp(12Ha)的原Hecke特征为(N/p)σ₁(N)，deck平凡；不因old边界删实际(T/A)β_A或共同根。
+
 - **固定普通见证与四列同指标的整支排除（已证明）**：[R1393](results/R1393-original-singleton-ordinary-witnesses-and-equal-index-class.md)：原q=(11,11,23,47)有参考普通迹平方判别式−d基本、类数1，故同迹唯一j；真模3排有限惯性、模p Tate迹排乘性，立方双射迫nG=±G。原生成元在四位确切阶(12,12,24,48)已逐步手算，故所有大素指数的原素指标r≡±1模各阶。同指标r=p、p≡5mod6只容负号，四域全部p≡5mod12支已排；d67/163更须p≡−1mod24/48。r≠p只限r；fine模六ε=−1不允许再删负号。
 
 - **原全平移张量与实际apolar精确余秩（已证明；上界仍待）**：[R1392](results/R1392-original-translation-tensor-and-bidegree-apolar-corank.md)：原a=(V−v)/U、b=(V+v)/U给光滑(2,2)式J=su w²−u²rw−2vs²r²。真实全平移张量K=(b(P)−b(T))^p F_Q(P+T)在H=L(pO+pQ)两条p链上恰秩2p−2−6d；原R1305常数尺度已付。等价地原apolar矩阵f↦𝒟_J(Jf)的核维恰2+6d，原e/K₄同零 iff该维≥14。三项系数及全部边界保留；仍须证明核维≤8。
