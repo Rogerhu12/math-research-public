@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [整个 β 的 u 零支：完整五原短式、A 原单位与 F6 常数域入口](results/R150-appendix-unit211-Phi-zero-beta-zero-entire-u-zero-five-original-short-identities-and-sextic-field-input.md)：未施 PΔ；真 N1+2E1、二矩和 51264 原身份给唯一 λ 与首一 t²，全部 QQ 域目标尚未执行。
+
 - [Bv 零头上的 J 原单位与 f0 完整 NV 新首一 mu 二次](results/R150-appendix-unit211-W-b0-Bv-zero-J-unit-and-f-zero-full-NV-monic-mu-two.md)：整个 Bv0∩J0 由原 q2/E2/H 排除；N2 完整四原组合有旧单位二次头，七原+Bv 真二元包络及两向呈示，不用旧均值首一式。
 
 - [A1 完整加权 N/P 的十五条六原必要式及固定 70 阶投影边界](results/R150-appendix-unit211-W-b0-A1-zero-complete-NP-fifteen-six-original-scalars-and-frozen-seventy-projection.md)：53760785 唯一 120.084868 秒/60436 KiB/−14；十五原式全成，固定 27+43 投影无返回，整个尾冻结。
