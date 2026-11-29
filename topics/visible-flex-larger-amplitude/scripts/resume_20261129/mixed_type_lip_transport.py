@@ -133,12 +133,17 @@ class Transport:
         ds=f.s-b.s;dsq=f.values[...,6]-b.values[...,6];j=self.x[...,0]
         forcing=np.maximum.reduce((abs(j*f.w+dsq),abs(ds*f.v-j*f.a),abs(obs[...,5]-self.x[...,1])))
         def propagation(rate,forcing,delta,dist):
-            v=np.max(abs(delta),axis=-1);out=[v.copy()]
+            initial=np.max(abs(delta),axis=-1);out=[initial.copy()]
+            with np.errstate(divide="ignore"):logv=np.log(initial)
             for step,r0,r1,p0,p1 in zip(dist,rate,rate[1:],forcing,forcing[1:]):
                 r=np.maximum(r0,r1);p=np.maximum(p0,p1);a=step*r
-                with np.errstate(over="ignore"):
-                    v=np.exp(a)*v+step*np.expm1(a)/np.maximum(a,1e-300)*p
-                out.append(v.copy())
+                # log[(exp(a)-1)/a], with its actual value exactly zero at a=0.
+                rel=np.zeros_like(a);small=(a>0)&(a<=40);large=a>40
+                rel[small]=np.log(np.expm1(a[small])/a[small])
+                rel[large]=a[large]+np.log1p(-np.exp(-a[large]))-np.log(a[large])
+                with np.errstate(divide="ignore",over="ignore"):
+                    logv=np.logaddexp(logv+a,np.log(step*p)+rel)
+                    out.append(np.exp(logv))
             return np.asarray(out)
         spacing=np.diff(self.l)
         L=propagation(rate,forcing,state[0],spacing)

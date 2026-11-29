@@ -86,6 +86,8 @@ class Beam:
         self.A=SimpleNamespace(T=T,ts=ts,speed=speed)
         self.d=moment.Density(T,W,speed,self.weights,self.goal,self.theta,self.reserve,self.w.theta,self.w.central,curve)
         arc=self.arc=control.Arc(self.s,self.d.residual_density,self.v,curve)
+        if np.any(~np.isfinite(arc.pq)) or np.any(arc.pq<=0):
+            raise ArithmeticError("five-arc inverse physical speed is not representable at the requested material point")
         flow=T*self.d.residual_density[...,None]
         self.vel=arc.true*arc.pre_speed[...,None]+flow[arc.i,arc.q]*(1-arc.t[...,None])+flow[arc.i+1,arc.q]*arc.t[...,None]
         self.local=self.upper[None,:,:]+self.localize(arc.pre_pos+arc.integral(flow))

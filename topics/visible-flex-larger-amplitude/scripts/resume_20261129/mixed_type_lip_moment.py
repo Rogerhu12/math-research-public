@@ -72,6 +72,8 @@ class Density(base.Density):
         self.C=self.S-self.mu[None,:,:]
         self.residual_density=mass[None,:]*self.P
         self.p=self.m0+self.residual_density
+        if np.any(~np.isfinite(self.p)) or np.any(self.p<=0):
+            raise ArithmeticError("positive physical five-arc density is not representable at a genuine arclength node")
         self.error=float(np.max(np.linalg.norm((mean-self.mu)*mass[:,None]/self.axis,axis=1)))
         if self.error>1e-8:raise ArithmeticError("finite fixed-trace covariance solve did not reach the real endpoint")
         self.minimum_singular=float(np.min(np.linalg.eigvalsh(self.cov)))

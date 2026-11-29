@@ -63,7 +63,7 @@ def measure(world, phases, nx, nq):
     q = np.unique(np.r_[2*np.pi*(np.arange(nq)+.17)/nq,.003,.009,.013,
                        world.donor.center,world.donor.center+world.donor.shift])
     x=np.unique(np.r_[0.,x[(x>2.e-10)&(x<1-2.e-10)],1.])
-    D=full.stencil.differential(q,1,2*np.pi)
+    angular_differentiation=full.stencil.differential(q,1,2*np.pi)
     xx,qq = np.meshgrid(x,q,indexing="ij")
     initial = [world.chart(i,xx,qq,0.) for i in range(4)]
     ini = [geometry.quantities(j) for j in initial]
@@ -107,7 +107,7 @@ def measure(world, phases, nx, nq):
                 base_phys,_=charts.actual_physical_chart(initial[i],i,x)
                 ch=charts.Transport(phys,base_phys,l,1.,False,world.edge)
                 chart_reports[a].append(dict(phase=float(t),**ch.facts))
-                trans=full.Transport(phys,base_phys,l,q,D,1.,False)
+                trans=full.Transport(phys,base_phys,l,q,angular_differentiation,1.,False)
                 transport_reports[a].append(dict(phase=float(t),**trans.facts))
                 rr = row_comparison(j,initial[i])
                 physical=control.clock(x if i==1 else 1-x)[0]
