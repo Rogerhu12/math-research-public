@@ -4,7 +4,7 @@
 
 ## 规则、同步与工作树
 
-根/课题README全文及H/log/open已读，无AGENTS。双规则blob仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / 35d9acd0fe2eb3c1d411383c804ee23dc8b44266。最近真正public pull --rebase已到 99ff2a76dbf787b433dd6c47c3de9e66465f431e，双README diff为空；每次pull查差异、至少每小时pull、每条结论及时推、拒绝即rebase再推，不force。此前所有核读头和工程终态见[本H d48b480版本](https://github.com/Rogerhu12/math-research-public/blob/d48b480fac7078bbddd4c28f028a982f160783a1/topics/visible-flex-held-10pct/HANDOFF.md)及其递归历史。
+根/课题README全文及H/log/open已读，无AGENTS。双规则blob仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / 35d9acd0fe2eb3c1d411383c804ee23dc8b44266。最近真正public pull --rebase已到 2e676072a8e39a107bd2768cc2ab47b140b7a648，双README diff为空；每次pull查差异、至少每小时pull、每条结论及时推、拒绝即rebase再推，不force。此前所有核读头和工程终态见[本H d48b480版本](https://github.com/Rogerhu12/math-research-public/blob/d48b480fac7078bbddd4c28f028a982f160783a1/topics/visible-flex-held-10pct/HANDOFF.md)及其递归历史。
 
 私库QUEUE已提交并读回bcba8eadc56ebae21d4c3a5311c2940dfbe8fb2a，进行中（Astra-held10-f9f458c8-20261129 / 2026-11-29）；真实私库pull至cf2ccd4ff11e6f6588e0eb4debc8299cb146f86a，README无变，blob 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a，QUEUE核同。private工作树=/workspace/library-files/held10-f9f458c8-private-sync，gitdir=/workspace/library-files/held10-f9f458c8-git-storage/private.git。旧本地d648f55认领不重推。
 
@@ -12,7 +12,7 @@
 
 子代理按根§16 gpt-6.2-astra/ultra/fork none。H<10KB、单MD<100KB、open尽量<30KB、题<200MB；可再生矩阵/网格不入Git/Release；令牌仅CLI。原完整[H](https://github.com/Rogerhu12/math-research-public/blob/96f5dcd233f4f29adfe2491628b2c040ae296f48/topics/visible-flex-held-10pct/HANDOFF.md)、[open](https://github.com/Rogerhu12/math-research-public/blob/96f5dcd233f4f29adfe2491628b2c040ae296f48/topics/visible-flex-held-10pct/open.md)及其引用保留全部既有结论、失败、来源，压缩索引不撤销它们。
 
-本次发布重试实际核读双README（无变化）：ac2263b00e5b127a9f8036ee00660c9c96b34f99、99ff2a76dbf787b433dd6c47c3de9e66465f431e
+本次发布重试实际核读双README（无变化）：ac2263b00e5b127a9f8036ee00660c9c96b34f99、99ff2a76dbf787b433dd6c47c3de9e66465f431e、5ed2656b1c3c715b188ae0a4d7cabd37b322c6bd、2e676072a8e39a107bd2768cc2ab47b140b7a648
 
 ## 完成门
 
@@ -36,6 +36,8 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129。R87 q=war
 - [R108](results/R108-two-fixed-phase-euclidean-witnesses-by-cap-symmetry.md)：同一canonical帽、C3/上下反射、正支撑及准确R87/R107λ1核心下全相位两两全E(3)非全等，端点自身δE>0。定性门不再以第三活动矩/尾通量或改柱长为必经；真实完整图前提仍须付。
 - [R109](results/R109-exact-short-window-warm-reparametrization.md)：对原.256全部48物理系数定义的真核，区间证明短窗存在λs∈(float(.2783),float(.2791))保持q=.012和同准确子核/材料二jet；整盒母κ∈[.867643344,1.191514263]。完整函数空间换参与48模初猜分开，未迁移BVP接受。有限warmλ≈.27872370480447656。
 - [R110](results/R110-first-time-slab-metric-curvature-and-reach.md)：原Cartesian时间弦有η*=η+d²/4、σ*=σ−Rd/√(2(1−η))、K*=K+(Kd²+ds)/(4(1−η−d²/4))；d为同g端点一阶差，s为各自诱导联络差，全首段覆盖等分全时间。可由静态二jet给d≤V/N、s≤3E/(1−η)。已付短窗明确种子柱/规范帽/未扰动背景五层数，N1024柱metric≤5.52113e−7；短前缀/扰动尾未填。旧R82/R90仅得到充分大N，未报未知有限N；新空间/频率和定量C²精化仍须真实支付。
+
+[R111](results/R111-reflected-column-reach-and-threefold-diameter.md)证明镜像闭图插任意直柱不降低绝对reach；完整D(ℓ)=max方向(w₀+ℓ|v_z|)，并给有限整数方向覆盖/三重纬圈直径法。真实六段首周期含.43柱的全点对D≤2.687521080；未涵盖桥尾交叉点对。S=.48,w=.325,Ω=.625条件held/D>.101525014、H径/D>.200290050，实际种子补偿≤.683319997。旧R82真实全闭族额外.30柱仍reach/D>.030279444288。短弧的三个准确κ=k保护段还保证旋转群恰C3，无需旧长弧条件。所有新完整图仍待实际求解。
 
 独立短窗Actions [run46256332689](https://github.com/Rogerhu12/math-research-public/actions/runs/46256332689)/job141325665545：依赖/不可变源/双README/编译已过，科学步骤仍运行，live日志尚不可下载；没有BVP/DN/own1真接受回执。入口 .github/workflows/held10-r107-short-window.yml 和 scripts/resume_20261128/design/ci_short_window_bvp.py；新S=.58 M48直接λ1，必要warm延续/升M64，真接受后同job完整DN再固定g own1。规则独立worktree每50min真正pull检查；短期checkpoint仅runner/artifact，不入Git/Release。不要重复启动同作业或等用户分工。
 

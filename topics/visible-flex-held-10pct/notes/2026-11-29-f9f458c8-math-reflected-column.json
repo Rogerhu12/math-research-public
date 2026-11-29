@@ -1,0 +1,168 @@
+{
+  "core_nodes": 2048,
+  "source_run_sha256": "ab28328112d247e8832ef16cf457609492e6898f6212b25d522bd44342bd56c4",
+  "frozen_first_cycle_r_upper": "23/20",
+  "boxes_per_profile_segment": 48,
+  "total_radial_boxes": 288,
+  "unordered_pair_boxes": 41616,
+  "first_cycle": {
+    "0": {
+      "diameter_upper": "2.558285048",
+      "maximizing_bound_cell_pair": [
+        41,
+        287
+      ]
+    },
+    "3/10": {
+      "diameter_upper": "2.638269000",
+      "maximizing_bound_cell_pair": [
+        97,
+        287
+      ]
+    },
+    "43/100": {
+      "diameter_upper": "2.687521080",
+      "maximizing_bound_cell_pair": [
+        102,
+        287
+      ]
+    },
+    "27/50": {
+      "diameter_upper": "2.734423027",
+      "maximizing_bound_cell_pair": [
+        106,
+        287
+      ]
+    }
+  },
+  "target_D": "67251/25000",
+  "designs": [
+    {
+      "label": "moderate",
+      "S_binary": "4818851601286431/9007199254740992",
+      "omega": "61/100",
+      "held_width": "9/20",
+      "total_new_column": "3/10",
+      "sweep_margin": [
+        "0.005000000",
+        "0.005000001"
+      ],
+      "diagonal": [
+        "0.540043649",
+        "0.540043650"
+      ],
+      "H_over_D": [
+        "0.200756735",
+        "0.200756736"
+      ],
+      "uniform_center_lower_expression": [
+        "1.032222829",
+        "1.032222830"
+      ],
+      "uniform_held_lower_expression": [
+        "0.271593443",
+        "0.271593444"
+      ],
+      "uniform_held_over_D_expression": [
+        "0.100962603",
+        "0.100962604"
+      ],
+      "universal_beta_upper_expression": [
+        "1.945616553",
+        "1.945616554"
+      ],
+      "actual_complete_seed_beta": [
+        "0.892730310",
+        "0.894142046"
+      ]
+    },
+    {
+      "label": "intermediate",
+      "S_binary": "1080863910568919/2251799813685248",
+      "omega": "5/8",
+      "held_width": "13/40",
+      "total_new_column": "43/100",
+      "sweep_margin": [
+        "0.004999999",
+        "0.005000000"
+      ],
+      "diagonal": [
+        "0.538788246",
+        "0.538788247"
+      ],
+      "H_over_D": [
+        "0.200290050",
+        "0.200290051"
+      ],
+      "uniform_center_lower_expression": [
+        "1.013257281",
+        "1.013257282"
+      ],
+      "uniform_held_lower_expression": [
+        "0.273106349",
+        "0.273106350"
+      ],
+      "uniform_held_over_D_expression": [
+        "0.101525014",
+        "0.101525015"
+      ],
+      "universal_beta_upper_expression": [
+        "1.755037988",
+        "1.755037989"
+      ],
+      "actual_complete_seed_beta": [
+        "0.682094373",
+        "0.683319997"
+      ]
+    },
+    {
+      "label": "long",
+      "S_binary": "3332663724254167/9007199254740992",
+      "omega": "67/100",
+      "held_width": "3/50",
+      "total_new_column": "27/50",
+      "sweep_margin": [
+        "0.004999999",
+        "0.005000000"
+      ],
+      "diagonal": [
+        "0.543322859",
+        "0.543322860"
+      ],
+      "H_over_D": [
+        "0.201975754",
+        "0.201975755"
+      ],
+      "uniform_center_lower_expression": [
+        "0.971508963",
+        "0.971508964"
+      ],
+      "uniform_held_lower_expression": [
+        "0.280536625",
+        "0.280536626"
+      ],
+      "uniform_held_over_D_expression": [
+        "0.104287157",
+        "0.104287158"
+      ],
+      "universal_beta_upper_expression": [
+        "1.493173762",
+        "1.493173763"
+      ],
+      "actual_complete_seed_beta": [
+        "0.412560938",
+        "0.413530835"
+      ]
+    }
+  ],
+  "R107_seed_cylinder_width_grid_order": 12,
+  "R107_seed_cylinder_width_probe_count": 1875,
+  "R107_seed_cylinder_length": "43/100",
+  "R107_seed_cylinder_grid_diameter_upper": "2.145523840200",
+  "R82_exact_extra_column": "3/10",
+  "R82_extended_D_upper": "2.685016681039",
+  "R82_all_time_reach_lower": "10/123",
+  "R82_extended_reach_over_D": "0.030279444288",
+  "new_closed_lambda1_BVP": false,
+  "bridge_tail_diameter_paid_for_new_design": false
+}

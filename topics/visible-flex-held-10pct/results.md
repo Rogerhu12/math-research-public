@@ -291,3 +291,5 @@ R86 后续实际入口：[当前CLI修复与真实完整构造器](notes/2026-11
 - [R109：真实M48核的短窗精确换参与原主模保持](results/R109-exact-short-window-warm-reparametrization.md)：全部原物理支持系数的逐格区间积分，严格正母曲率及主模两端符号，保证同q且同准确几何核心；有限截断BVP仍需实际验收。
 
 - [R110：同一材料线性时间弦的首段证书与真实短窗圆柱预算](results/R110-first-time-slab-metric-curvature-and-reach.md)：由端点Jacobian和诱导联络差直接控制全时metric/曲率/支持/reach，首段覆盖全等分网格；真实短核区域五层有理预算及历史完整族的充分大N余量。
+
+- [R111：镜像插柱保reach、三重纬圈直径与更短材料窗](results/R111-reflected-column-reach-and-threefold-diameter.md)：证明任意长度插柱不降绝对reach，完整直径的准确方向宽度式和有限覆盖；实付六段首周期41616点对盒、S=.48端核补偿及旧完整族加长实例，未代替新BVP。
