@@ -421,3 +421,9 @@
 - o2原证/root全文核q=3野惯性到p表示的忠实、q=p潜在SS与非零j、C3只在2分歧的排除、实际ring/ray区别与局部J三倍门、奇分歧位分裂、signed三次域判别式。亲读R37/R40并明确新全p1mod3范围不需CM参考；全部Tate分母相位原标记保留。纯纸面。
 - R1270真推d88811b510657c16632bd4b39a3d5b934846a33c；非快进立即循环rebase，4次真实pull/两README空diff：34e55ecb6035ffc06ff2ed14b5faccd6572f4bac/00:43:51、fe2b80c0b4760d24bbac86a546d6e69b39e704fe/00:44:01、fc64f4a18c8a2f170e706c81ee571a0512c299fe/00:44:10、dbf0239e33a6eaa2d27950fce670cf9d45622b90/00:44:20UTC。主目标OPEN。
 - 本push规则：本地真实pull至 fa35b31891db302cba2eae897b664d147b222920（2026-11-29T00:45:26Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1272 原整 j 纠缠域的准确导子、偶惯性迹与类数至少三
+
+- 逐项复核原有限惯性、模二排四、同一次全局二次扭、Freitas–Kraus Proposition 6/Table 5二处C4赋值九/十五、同层非CM自扭Sturm及2p整除；独立打开Zywina Example 1.3完整N≤500000结论与Watkins文末N=2行最大427。没有本地数学执行，没有将依赖判别式的界写成绝对界。
+- 上一条R1271已真实推送 b4bf1be619b6840498886f688980f9e5189cbfb4；此前真实pull fa35b31891db302cba2eae897b664d147b222920（2026-11-29T00:45:26Z），两README差异为空。
+- 本push规则：本地真实pull至 4088295b743060db87313f9bfa6c176ae5b9fe1a（2026-11-29T00:54:14Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原整 j 纠缠域的准确导子、偶惯性迹与类数至少三（已证明）**：[R1272](results/R1272-original-entangled-integral-conductor-and-class-number-one-exclusion.md)：p≡1(mod3)、p>37、整j且k₂=k_N=k时h(k)≥3；奇基本判别式绝对值d满足同一有理扭F与F^(k)导子均d²，原惰性见证迹为非零2p倍，故p²≤B(d²)。纸面关闭h=1；完整小导子覆盖给d>707，关闭h=2。固定k₂另有有效但依赖该域的归约；变化域、非整j及不纠缠支仍OPEN。
+
 - **所有p一模三异常像的完整S3与准确二导子（已证明）**：[R1271](results/R1271-original-full-two-division-image-and-anticyclotomic-cubic-conductor.md)p≡1(3)的每个原异常候选都须模2全S3，L/k反圆分三次仅准导子1或2（后者2惰性）；保真实单位像及J⊄3Pic O2，三次最大环disc=d_k f²。Gaussian full-p域与L的交准确由εN=sgnE2决定。纠缠时全部分母赋值2p倍，+1全裂、−1未分歧换位，并保j=A³/B^(2p)的Legendre相位。只此全范围C3支已关，变化k的S3继续。
 
 - **原period理想的socle与两条实际CM周期（已证明）**：[R1270](results/R1270-original-period-ideal-socle-and-two-CM-period-criterion.md)在足够有限unram系数扩张后，每个实际Rk局部Frobenius因子的socle为k线，w=qse是真even-Hecke共同特征向量；I在该因子非unit恰L(U)=L(CσU)=0，两槽共用已定非零尺度。未扩域则须整条κ-socle上双泛函都零，不能只读一个trace。仍保inactive与原混合末jet，未以测试U添whole-MW方向。
