@@ -38,3 +38,11 @@ W未换成pivot约化余式。FLINT执行完整多项式乘法，nmod_poly_shift
 | rank2-sha-original-krylov-native-v22-software.yml | a82a008078351786b6e0bb1269152c09b2a146cb0d87d6944c126682d19683aa |
 
 源清单SHA-256：f709a798f1acfe1bee79bbb7631fa6502b6be2d7f500f628f653c2dff8dfcdf6。
+
+## 2026-11-29 12:49:09 UTC — 执行器中断下启动同一公开软件检查
+
+执行器仍不可用，不能实际pull或用CLI派发。根README8的GitHub集成备用通道允许小文本更新；本次给同一workflow增加只匹配自身文件、仅main的push触发，原手动触发保留。没有改数学源、固定请求、48源清单、完整新旧图检查、容器资源或420秒时限。launcher原本把实际workflow SHA-256写入同run见证，workflow不在48源固定清单中；原记录的workflow哈希保留为修改前版本，待本run读回新哈希。
+
+12:47:34—12:47:43 UTC逐14个非归档owned仓库核in_progress/queued/waiting/pending/requested并读全部16个实际job，均无分页遗漏/错误，未完成共16，本次加一为17≤20。12:48:39前读自10:50起103个run的两页，无native v22已有run；旧断连会话17934没有可用终态，不据此重复一个已知作业。新提交只请求一次软件检查；尚未把触发请求当作运行或PASS。完成后以实际run/job/同源完整返回为准。
+
+本次API读公开 2587359c8f5b95c17baec27ae440b51ef8b61324、私库 370eb16304ca887636949ca696883e3a0d1077dc，四README同blob、QUEUE保持；实际pull仍为公开10:50:32/私库10:49:59，恢复后立即执行两库pull及README差异核验。

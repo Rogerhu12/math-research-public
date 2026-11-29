@@ -1,6 +1,10 @@
 name: Rank2 exact native v22 boundary and unchanged complete graph software
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/rank2-sha-original-krylov-native-v22-software.yml
 permissions:
   contents: read
 concurrency:
