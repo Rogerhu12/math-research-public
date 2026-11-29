@@ -1,17 +1,14 @@
 {
-  "message": "ISP: close whole fixed-T N1 slope-zero branch by all nine C88 original fields (AI-assisted)",
-  "parentCommit": "3d779ad2c122b0bf5dd7aaad9855cbd10722ef42",
+  "message": "ISP: lift the fixed-T N1 slope exclusion through all original 1009 units (AI-assisted)",
+  "parentCommit": "85a5b75179edcbd3591ba5314cd09551b8b5bdd8",
   "rulesGitBlobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
   },
   "allowedPaths": [
-    "topics/invariant-subspace-problem/results/R150-appendix-unit211-W-b0-f-zero-entire-fixed-T-N1-slope-zero-C88-nine-original-exclusion.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-unit211-W-b0-f-zero-fixed-T-N1-slope-zero-seven-weight-nine-original-fields-8542-execution-metadata.json",
-    "topics/invariant-subspace-problem/notes/2026-11-29-unit211-W-b0-f-zero-fixed-T-N1-slope-zero-seven-weight-nine-original-fields-8542-input.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-topic-metadata-size-0615-8542.json",
-    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-hatBN-C88-closure-3060-8542.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-hatBN-C88-closure-3060-8542.md",
+    "topics/invariant-subspace-problem/results/R150-appendix-unit211-W-b0-fixed-T-N1-slope-1009-separation-characteristic-zero-units-and-original-transport.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-hatBN-valuation-lift-3065-8542.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-hatBN-valuation-lift-3065-8542.md",
     "topics/invariant-subspace-problem/HANDOFF.md",
     "topics/invariant-subspace-problem/open.md",
     "topics/invariant-subspace-problem/results.md",
