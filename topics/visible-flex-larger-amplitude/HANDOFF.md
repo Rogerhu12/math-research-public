@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29 04:33:53 UTC因02:30终端实际断连/恢复超时按§8从真实main `abb7ec6d426841f6841786ae5bc6cc8828526148`整合，双README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变。最后真实终端pull为02:28:25至af8b935af5e166ce95ab54c706b2831740cf0173，末CLI推40070c25454cca26c372b4b88edb95a640784f21。2026-11-29 04:07:27 UTC实际重试终端仍返No usable execution environment，未执行pull。API读取不冒pull；每小时实际同步义务保留、终端可用即恢复。新README仅阅差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-29 04:33:59 UTC因02:30终端实际断连/恢复超时按§8从真实main `5da5b0e854b37503d6fb436df77c571fbed343e8`整合，双README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变。最后真实终端pull为02:28:25至af8b935af5e166ce95ab54c706b2831740cf0173，末CLI推40070c25454cca26c372b4b88edb95a640784f21。2026-11-29 04:07:27 UTC实际重试终端仍返No usable execution environment，未执行pull。API读取不冒pull；每小时实际同步义务保留、终端可用即恢复。新README仅阅差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -18,6 +18,8 @@ root于2026-11-29 04:33:53 UTC因02:30终端实际断连/恢复超时按§8从�
 - **真实原闭场运行。** 77/80/83/84/85/86各原18/三冻结/三69相7网独立续，完整身份见上链和各原footer。87源7f8e667f/run46224028273/1 job141224906940/PID2759于04:16:20Z起，26输入同完整预算；原R863袖有限六jetg约6.63e−5与连续界分记，中央约4.52/7.99，未精化确认。旧原场不得用新R866结论替换。
 - **帽路线既定结论。** R829–833局部角、R838真端长、R842四肩/二jet/积分勘正保。R845原g*带界场、R846新g平台/R850整帽平lip正常球.1821；R852软层不排强C²时间。R853真下rim长排该1e−6。R856共同S帽/真端位和R859全原长meridian/二jet/g_uu=1/径κ已付；R860正K与回帽二jet排精确延拓。R862负K口/全部刚凸分量/上非平台/子集正常球宏观保，但R865真对角<2.89对末弦>2.92排该输入1e−6。88完整prepared未run；R870换真实初g和帽输入，必须同时付跨角/跨径/混合各类，不借已排模型。
 - **其他原责任。** 81源7e7216d四族60/60全13图册/24帽CK端头细末续；78源04ee30ed四族60/60；73旧plain异常/prebent及新740bde7四族60/60分责保。70四族60/60、62原18stage18transfer三末、63/64后缀续。R814/816/821/824/826/827/828厚核二型rim世界场，R839/841成本/全谱恢复保。
+
+R871旧变号核的开标签区迫所有几何法偏移jet平坦；真终相全解析.881连接与−.47末端矛盾。C²/分段/flat/1e−6未排；继续R873全相统一正κ的新宏观核，不把旧有限法标当精确族。
 
 ## 真实终态与原责任
 

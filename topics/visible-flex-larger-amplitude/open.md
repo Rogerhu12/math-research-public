@@ -115,4 +115,6 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 
 [R869](results/R869-a-central-height-atlas-and-the-integrated-true-angular-transport-defect.md)：R866真新rim上用单一真实F0的f,w，给三维height+纵向三分量IVP和一真实角余式；实际角误差是其带符号向量积分，g误差≤3|ε|/w+(|ε|/w)^2。三世界高度图必须按实际法向换符号/付接口误差，负radicand不clip。全角全相真长.12例分母>.828S/曲率<2.83，仅付解码非退化，未付余式/全.881匹配。89原实际三图两二jet分量及全Gram/II/正常流继续。
 
+[R871](results/R871-all-order-common-core-jets-and-a-whole-analytic-connector-obstruction.md)：真实新rim有开材料区的平行法曲率随相跨零；任意阶空间jet若存在，同一共同材料重参后几何法偏移每阶均零，无高阶时间导要求。终相真常纬skew核有解析螺旋图，全.881路径两端同水平点且不能绕轴；若该实际曲线连端到全区间解析，恒等定理与末端真−.47冲突。有限jet法向标/全解析类不能冒精确等距；C²、平坦起步、分段、正1e−6及新正κ核均未排。
+
 全部几何比例、一个固定g、全域1e−6与同输入空间/频率/时间精化须在同一个闭场上同时成立；未做到即接着真实欠项。根§15保完整源参/run/整身份及必要结论，raw留runner。
