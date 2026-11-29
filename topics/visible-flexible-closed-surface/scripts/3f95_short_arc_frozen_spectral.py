@@ -340,6 +340,12 @@ def refine(proj,stage,x,steps,top):
     if angular_steps:
         material=proj.module('3f95_short_arc_material_angular_map')
         material.refine(proj,stage,x,angular_steps,stage.work/'same-g-angular-material')
+    full_steps=int(os.environ.get('ASTRA_FIXED_MATERIAL_FULL_STEPS','0'))
+    if full_steps<0:
+        raise ValueError('ASTRA_FIXED_MATERIAL_FULL_STEPS must be nonnegative')
+    if full_steps:
+        material=proj.module('3f95_short_arc_material_full_map')
+        material.refine(proj,stage,x,full_steps,stage.work/'same-g-2D-material')
     return x,row
 
 
