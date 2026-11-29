@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [整个正确 β 图的四个完整 NP 三次与十一原单变量商](results/R150-appendix-unit211-Phi-zero-beta-zero-global-four-complete-singleton-NP-cubics-and-exact-eleven-original-model.md)：全十一原标签和反向理想等式，均值原倍支付六次压为三次；保全部 H/g 和未付头零。
+
 - [实际四次幂衰减、每射线增长和极分解模型的相似障碍](results/R12-appendix-quartic-power-decay-ray-growth-and-similarity-obstructions-for-actual-polar-models.md)：自含割域引理把多项式来源界反推幂核；覆盖全主理想、实际T_P及可能有界根，闭逆预解和所有相似半平面均有明确边界。
 
 - [正确 β/g0 四个完整 NP 的唯一新原输入](notes/2026-11-29-unit211-Phi-zero-beta-zero-g-zero-four-complete-NP-weight-values-twelve-original-cover-8542-input.md)：固定四新纯权、每条完整 Di 与十二原返回，终端实际 cover；与旧余支持只作已刊规范身份比较，未执行状态登记。

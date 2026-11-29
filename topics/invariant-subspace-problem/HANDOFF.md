@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** fe0e2719a60a0db92ff3f8853c7c8386e770b037（2026-11-29T05:00:54.333389+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** 8f1aa168686c2879f519980da00bf6ecf8a26eca（2026-11-29T05:02:21.691370+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE本会话进行中已复核；2026-11-29 04:09:22 UTC真实pull、根规矩无变，私有回执不公开。
 - **执行环境：** 03:56终端恢复后公私重新blob:none浅部分克隆，数学未重跑；04:22 UTC元数据148891299B/11738blobs，无MD≥100KB或单件>5MiB，[小回执](notes/2026-11-29-topic-metadata-size-0422-8542.json)。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-fast-ray-2960-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-global-NP-2965-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -38,7 +38,7 @@
 - **一般ell=0全闭，全局付ell。** 全三头/1146覆盖及全部余域源保总证归档，不加W/Q边界，不重放。
 - **旧D≠0图T0=0全闭，仅该图付T0。** 完整QQ4原48×35返1/旧源保档；一般头仍2u⁴Q(Q−1)³M²ell·T0(J−Q)，不传h=k。
 - **h=k错链撤回，整Δ0/ellhalf闭。** 权像维数≤1/8184保。新[完整NV–Loww91及Δ余图恢复](results/R150-appendix-unit211-hk-complete-NV-Loww-original-norm-91-and-Delta-open-two-source-quotient.md)abd714唯一8.428479614秒/0，P(72,19,9)/总91原两源返；AΔ[t]/(NV,L)=AΔ/(P)，t唯一、明列单权纤维≤2且约化，U0另计。权共同分量/原空性开。
-- **Phi错链冻；正确β旧支保。** Hmix旧373436仅−1/3闭；g0六原新C126闭5域，余16/55尾冻结。已刊四完整NP的H三次/g0纯权12身份。新[四NP唯一输入](notes/2026-11-29-unit211-Phi-zero-beta-zero-g-zero-four-complete-NP-weight-values-twelve-original-cover-8542-input.md)源000c50d7ca49503ad23381db84eef424fb2aa29b已冻结未执行：只Pe/Po/Ne/No四新TF，保Di普通12返后剥WH、同Q组合、终端实际分母cover/一次因式；仅比较已刊16/55规范身份，不进旧域。120s/1GiB/外135仅一次；全β开。
+- **Phi错链冻；正确β旧支保。** H旧373436、g0旧六源余16/55冻。新四NP000c唯一120.055s/−14仅四纯权普通12返及Pe Q23首步，无cover，后续冻结。新[全β四NP三次](results/R150-appendix-unit211-Phi-zero-beta-zero-global-four-complete-singleton-NP-cubics-and-exact-eleven-original-model.md)：Sall=AF−b0p−(Bhat+b0h)q=F−QFqE−b0L−(Bhat+b0h)M，全11原倍；完整商为10个ζ值，保H/g及全部零头厚度；无需H/g单位。全β继续真正新原信息。
 
 ### rankH3原ess6
 
