@@ -65,3 +65,6 @@
 
 
 **R1081 原单普通轴公式 Q 已证明**：选择真实辅助同源及统一指数，逐个杀掉第二除子的全部新核，保第一除子的完整闭点转移，原读数只留下研究 $\pi$ 塔上的两个槽；没有删除任何辅助核或除以 $p$。 [完整证明](results/R1081-cm7-single-ordinary-axis-and-complete-boundary-elimination.md)。
+
+
+**R1081 固定双函数公式 R 已证明**：完整 Weil 互反把 Q 的辅助 Miller 函数化为同一固定 $H$ 上的 $H(\alpha J)-H(J)$；常数由全 $\pi$ 纤维严格消去，投影公式把差分搬至原 $U$。$H$ 的真实第二权为 $e_B^2$，无额外 $\theta$，未知的全相关消失不由此自动得到。 [完整证明](results/R1081-cm7-fixed-miller-function-and-ordinary-euler-difference.md)。
