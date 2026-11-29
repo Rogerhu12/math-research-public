@@ -1,35 +1,36 @@
 {
-  "number": 3866,
-  "message": "ISP R150: close entire Szero by literal old unit fourth power and pay global S eta",
-  "archiveH": "notes/2026-11-29-HANDOFF-before-Szero-success-3866-8542.md",
-  "archiveOpen": "notes/2026-11-29-open-before-Szero-success-3866-8542.md",
+  "number": 3867,
+  "message": "ISP R150: transport original nonaffine gamma into full kappa Cramer unit with ordinary tags",
+  "archiveH": "notes/2026-11-29-HANDOFF-before-kappa-gamma-unit-3867-8542.md",
+  "archiveOpen": "notes/2026-11-29-open-before-kappa-gamma-unit-3867-8542.md",
   "hLines": [
     [
+      "- 私库QUEUE",
+      "- 私库QUEUE本会话进行中；22:32:42 UTC真实部分pull；23:23只读核状态相符。断开期间不冒称私库pull；私库来源不入公库。"
+    ],
+    [
       "- 外均值5",
-      "- 外均值5仅Cat3/dimW4/y∉W；rankH4余211/1⁴。单半/λ=−µ及Z2/−6 pa2闭；κ0必要C41冻。[2+2整个S0闭](notes/2026-11-29-unique-two-pair-entire-Szero-first-success-and-S-unit-8542.md)：run46322446511，0.264530秒/0，全8真原/16基/33身份及den返，g4、W次数128、字面W⁴普通DAG；全局T/U/S/z/η单位。续h0新原图、一般J/κ二次/一般Z。"
+      "- 外均值5仅Cat3/dimW4/y∉W；rankH4余211/1⁴。单半/λ=−µ、Z2/−6 pa2及2+2 S0闭，T/U/S/η单位。κ0必要C41冻；新[原γ→Gγ普通单位](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-original-nonaffine-cramer-unit-and-parameter-source.md)：真N/P六系数、3余子式及两评价基，ΔxGγ+2detNγΔv=原节点标签；0数学。续κζ二次、h0/一般J及一般Z/(1,4)。"
     ]
   ],
   "openLines": [
     [
       "1. rankH4",
-      "1. rankH4余211/1⁴；单半/λ=−µ及Z2/−6整pa2闭。[唯一2+2整个S0首次闭](notes/2026-11-29-unique-two-pair-entire-Szero-first-success-and-S-unit-8542.md)：run46322446511/job141533465311，0.264529910秒/0/RSS37500，全8真源/16基/33原身份及实际den先成，固定g39→g4，3个小整除完整ordinary DAG返literal W_old^4（W次数128）。h/k正乘仅必要，全部零头厚度保。全局T/U/S/z/η已付；继续整h0/k0新源与一般模型，κ0必要C41冻尾转真γ/ζ二次，一般Z/(1,4)开。"
+      "1. rankH4余211/1⁴；单半/λ=−µ、Z2/−6整pa2、2+2 S0全闭，后者全局T/U/S/z/η单位。κ0必要C41仍冻；新[完整非仿射Cramer单位](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-original-nonaffine-cramer-unit-and-parameter-source.md)：真K3乘法与同一四点N/P六系数，明确3余子式给Gγ−2detN ζ=ΣL(C−2vH)，两真评价基给−Δxζ=γΔv；原γ/detN/两判别式已付，Gγ真单位。原r,t有限表达及B^84保守分母界全列；旧support未含此新物理来源，未排C41因子。续ζ首一二次/整h0/一般模型及一般Z/(1,4)。"
     ]
   ],
-  "indexEntry": "- **实际整图完成／唯一2+2半权整个S0、全图S/z/η单位** — [2026-11-29-unique-two-pair-entire-Szero-first-success-and-S-unit-8542.md](notes/2026-11-29-unique-two-pair-entire-Szero-first-success-and-S-unit-8542.md)：run46322446511/job141533465311，0.264529910秒/0/RSS37500；16基普通返、33原身份、1111节点DAG及全部8真源/实际den先成，固定g39→g4，字面W_old^4经3个小整除ordinary DAG返回，W次数128。仅正乘h/k奇项而完整覆盖零头/厚度；原恢复给1∈I+(S)，全图付S/z/η。巨大总乘子未展开，原发布失败数学0次如实保，继续一般图。",
+  "indexEntry": "- **纯原单位／κ0 真非仿射列的完整Cramer运输** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-original-nonaffine-cramer-unit-and-parameter-source.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-original-nonaffine-cramer-unit-and-parameter-source.md)：blobb7e9e0497869996192264deee6bb729eef247880，11566B/SHA6a3a9b0a，0数学。完整四点原N/P六系数及真K3矩阵，三余子式给Gγ−2detN ζ的原C−2vH标签；两原评价基将已付γ运为Gγ普通单位，所有分母旧支撑。固定r,t有限表达与B^84清分母界，不展开可再生系数；新支持不同于旧C51冻结尾，C41没有因此宣闭。",
   "logLines": [
-    "S0准确源96b6e5e唯一数学run46322446511/job141533465311，23:17:12.562551–12.827228 UTC，0.264529910秒/0/RSS37500，源码/输入/120s预算全不变；此前纯发布NFF身份失败并未执行数学，完整回执保。",
-    "先16基ordinary、33真原身份及1111节点权理想DAG，全8真实分子/den；g39在FA1后g4，余6仍完整处理，普通8分子和全部真实den回乘。七旧support实际W次数128/64项，不加h/k/F或未知cross。",
-    "3小整除有限普通DAG返回literal W_old^4，未展开巨大总乘子；全S0厚度闭，准确原差商给1∈I+(S)，全图付S/z/η。h0新源保持原字节继续，不重跑已闭面。",
-    "只读Git subtree metadata检查题当前164328555 bytes，完整无截断，所有MD<100KB；无下载系数负载。逐次真实pull/README核验及每结论push维持，主ISP未完成。"
+    "b7e9e049全文读核：原K3/四点N/P/同m节点全保，真实乘N矩阵第三伴随行3余子式直接给Gγ−2detNζ=ΣL(C−2vH)，无新代数逆或选根。",
+    "两真实评价基行列式Δx、Δv已付，−Δxζ=γΔv；原整仿射面已付γ，故ΔxGγ+2detNγΔv=原节点标签给普通单位。来源不外推别的图。",
+    "全部r,t参数有限表达及B=sH0G0的84保守分母账明确，不展开大系数；静读旧support未含Gγ。数学0，必要C41及资源尾仍保，后继改用真正ζ首一二次原输入。",
+    "S0完整实际已由3866逐条发表；私库23:23只读QUEUE状态正确，仍保22:32真实pull时刻，断开不冒称。继续真实public runner pull/规则检查/push，未触已闭数学。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/notes/2026-11-29-unique-two-pair-entire-Szero-first-success-and-S-unit-8542.md",
-      "blob": "a70f53d1d0b8c9794da3b2f90a001a29e7df7c19"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/2026-11-29-unique-two-pair-entire-Szero-first-success-and-S-unit-8542-metadata.json",
-      "blob": "8c9ab9ca425c35913ec3bffe3253d8431843a7ff"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-original-nonaffine-cramer-unit-and-parameter-source.md",
+      "blob": "b7e9e0497869996192264deee6bb729eef247880",
+      "sha256": "6a3a9b0a58b9a53b698cebbbef508d5e7d20309d52e26a9a0e5bb0f9bc28e5d4"
     }
   ]
 }
