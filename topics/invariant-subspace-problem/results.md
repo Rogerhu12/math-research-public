@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **纯证明／n0κ0的全mean双参数曲线与完整原节点输入** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-two-parameter-curve-and-original-node-input.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-two-parameter-curve-and-original-node-input.md)：c1整闭后r,t无额外头逆；H/G及3−R由原式付款，Φ=6HGsE2精确回填全部mean；同一真三点/四点D构造所有节点，M3=−τN/2及v=P/(2N)普通运输三系数、Euler、三矩/N(v,0)，曲线未闭，零数学执行。
+
 - **纯证明／一般唯一2+2全mean行列式单位与四次余模型** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-full-mean-determinant-unit-and-quartic-remainder.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-full-mean-determinant-unit-and-quartic-remainder.md)：完整adj原误差给T²U，K0准确CRT；U0交支同实际Gram完整P/N trace返回旧unit4g⁴Δ²，余(T,S)^3运输已成平衡证书；K全unit后4mean恰三仿射恢复+U·J，J的S⁴头A³B³旧unit，U0整分量不删；零新数学运行。
 
 - **实际部分返回／C175五整域普通闭，69整域未返及必要≤276** — [2026-11-29-unique-half-C175-whole-fields-first-partial-and-C69-8542.md](notes/2026-11-29-unique-half-C175-whole-fields-first-partial-and-C69-8542.md)：run46305205277/job141478854602，120.088617597s/−14/RSS228816；全6QQ因子原重数返回，前5每域20列/字面VS⁴七原完整，4.928255s最后；69阶段全未知，旧重数DAG给C69·UχV43S168∈I，非全图空。

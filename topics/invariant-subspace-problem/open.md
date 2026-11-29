@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-two-pair-K-unit-3823-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-kappa0-curve-3824-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；三邻γ/n0-μQ/κ0-c1、211pa2的Z0/∞闭；单半C69≤276接新B2。[一般2+2全mean行列式K全unit及准确四次余模型](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-full-mean-determinant-unit-and-quartic-remainder.md)：K0 CRT(T²,U)，U0同实际Gram原trace返4g⁴Δ²，余(T,S)^3接平衡全闭；全部4mean普通等价P/Q/R恢复及U·J。U0与J0俱保，不倒一般h/k/S。
+1. rankH4余211/1⁴；211pa2的Z0/∞闭，2+2 Kunit及U J余模型保，单半C69≤276接新B2。[三邻n0κ0的精确双参曲线与全部原节点](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-two-parameter-curve-and-original-node-input.md)：r=λ/M,t=ch/M、原单位sRHG(3−R)，Φ=6HGsE2；恢复同一3点/完整D，三Ni³+M3Pi²、Euler、三矩及N(v,0)齐，未执行/未闭。另一λ−1支继续。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
