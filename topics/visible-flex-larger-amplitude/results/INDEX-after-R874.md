@@ -425,3 +425,5 @@
 - [R970](R970-a-rigid-open-upper-wing-forces-two-incompatible-bottom-frames.md)：R966任一非零相，若正K上翼某开集保持单一原刚体，则真平柱完整ruling和四阶退化凸角C2 Carleman把同一刚体传到两个底角，迫不相容末frame。R968局部比较仍有效；全精确延拓必须使上翼处处非刚，无1e−6统一底。
 
 - [R971](R971-common-axis-rotation-four-anchor-compensation-and-physical-rank-at-two-material-sites.md)：整个五turn共同轴转由四正anchor精确支付总长/端向量，保≥半锚和全moving六jet。真实119 turn1、120/08新turn3和外dwell2给三物理列rank3；真raw零optional种子仍有零导。解释120三零种子的复杂步实域检查错误，121是独立prepared后继，尚无121数值结果。
+
+- [R972](R972-a-nonrigid-equator-pays-both-end-frames-and-forces-a-horizontal-cost-on-two-real-periodic-prisms.md)：同一真实低侧equator的原速/连接/Gauss及两个完整末frame和高度可于小ρ精确射中；右水平位移必付>.028ρ²+o费用。两实际完整周期平柱支付该真实位移，两入口给跨K=0的真实二维解；中弯整二维域、真实端角和全宏观尚欠。

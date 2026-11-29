@@ -111,3 +111,9 @@ R966任一非零相，若正K上翼某开集保持单一原刚体，则真平柱
 整个五turn共同轴转由四正anchor精确支付总长/端向量，保≥半锚和全moving六jet。真实119 turn1、120/08新turn3和外dwell2给三物理列rank3；真raw零optional种子仍有零导。解释120三零种子的复杂步实域检查错误，121是独立prepared后继，尚无121数值结果。 完整正文root已逐式读，原范围和未付条件不作升级。
 
 本条公共Actions真实CLI pull于2026-11-29T15:51:37.740154+00:00至7f313ad76e110fabae707c2ff067ad620e632c29后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R972-complete-physical-result — Astra-larger-e4e2a2bf-20261126
+
+同一真实低侧equator的原速/连接/Gauss及两个完整末frame和高度可于小ρ精确射中；右水平位移必付>.028ρ²+o费用。两实际完整周期平柱支付该真实位移，两入口给跨K=0的真实二维解；中弯整二维域、真实端角和全宏观尚欠。 完整正文root已逐式读，原范围和未付条件不作升级。
+
+本条公共Actions真实CLI pull于2026-11-29T15:51:40.733566+00:00至3f7466a2b2573c8c47803332fe21ad35e71c898f后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
