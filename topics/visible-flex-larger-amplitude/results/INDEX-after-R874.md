@@ -475,3 +475,5 @@
 - [R991：同一有限扩肩的全域界与真实三角度量](R991-fixed-expanded-annulus-gram-enclosure-and-full-triangular-metric-on-strong-end-intervals.md)。固定N1024、完整有理界方法、新末段与全部物理度量；需正式完整返回，不授整体central g/管。
 
 - [123完整新输入与修正交付](../computations/run123-strong-end-expanded-affine-annuli-delivery.json)：96科学+17控，固定N1024四整affine肩、真实两强端；两初词slice修正后原18/9冻结/207相21网正式触发，实际run/首读随后以原note绑定。
+
+Run123实际源bf38a773f8bd3be78e28aed3cd0d2578dcba3237/run46292713295/1，三官方jobs与九粗PID、完整96源投影见[log](../log.md)及各原note；仍待原完整科学返回。
