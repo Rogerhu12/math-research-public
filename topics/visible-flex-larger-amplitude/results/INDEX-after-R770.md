@@ -426,3 +426,7 @@
 ## R843
 
 [完整16205B证明](R843-simultaneous-transverse-arclength-and-parallel-length-invariants-on-a-closed-macro-torus.md)：实际竖移双核的两lip通过完整真弧长重参数给全闭面所有相位精确g_xx、真实双端/两jet；每条整角圈长和每条带面积守恒。整像held>.2039D、握>.2127D、四真rim non-C³排全E3。三维切向词用均匀正定3×3端积分恢复−.40ez且保g_xx；另两Gram及全reach仍欠，角重参数不同时免费保其余行；双Gram式明确引用R811。
+
+## Run76：完整逆度量原三末与连续宏观界
+
+[18141B完整结论](../notes/2026-11-29-run76-full-conformal-shell-terminal-conclusions.md)：46212626407/1 job141189507537科学自然0，18stage/三冻结三级69相7网全返。真实g0 Gram .034731/.037810/.035232、κ148.41/119.94/191.59均败；各全E3与开握>.204393D真，held下界仅.07077/.07387/.07310D。全六隐窗/真实两ray/三组9精化与21网身份齐，不与其他场混。
