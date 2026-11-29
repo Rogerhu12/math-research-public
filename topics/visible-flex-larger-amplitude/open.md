@@ -124,3 +124,5 @@ R986在R982真实左上面原平metric和两硬端下，以贯穿全宽直母线
 R988换两真实上端反向滑移与共同弯场，整上/下面及完整S1带三Gram合格、全厚/宏观比齐，整余mixed>.300；高q项真实保留，aux面积/体积不同于全Gram。
 
 R990移动整个真转弯，双完整帽exact、双面及全域面积密度tol、全reach/held/grip/E3合格；原flat产品的整个真周期母线排该lower trace的exact闭合，不推固定1e−6；实际mixed>.927仍须换真实输入。
+
+R1005在同R945真直边S=cuts[2]+v/34、u=L定位旧跨段法向假二导>32000；真理想stencil模型g误差>50000，不伪认实际全局argmax。新同位置primitive与解析法向、独立原g*下，exact-real且四端修正D≤1e−10时整初Gram<3.2e−7；IEEE/真端坐标误差及非零相全g仍须实际付。

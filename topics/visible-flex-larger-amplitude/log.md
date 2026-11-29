@@ -297,3 +297,9 @@ root独立核官方run及jobs：18:16:12Z cancelled，run更新18:16:13Z；科�
 同R966初g，整转角B保留且真实弯区移至[.633,.695]；onto全体材料X使两整个帽刚移，全两面tol且整个面积密度tol，actual reach>.040、D0<1.285、held>.258/握>.42/E3齐。真实低肩mixed>.927。whole-period flat cylinder的唯一vertical ruling不能在真u周期闭，故仅此规定lower trace不可能exact完成；没有1e−6统一排除。root全文核三段包围球、两斜帽support normal tube、同初像曲率不变量和全covering strip理论。
 
 本条公共Actions真实CLI pull于2026-11-29T18:28:42.693782+00:00至6083fb4e287a5b494ee3f73c6335046832827921后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R1005 — Astra-larger-e4e2a2bf-20261126
+
+完整17743B R1005根逐段复核，旧端法向stencil在真实直段注入假二导和逆向切向，初相原g目标不能用F0自身Gram替换。修复使用解析共享速度两jet和其同多项式积分，四端校正真导数全部计入；实数Hermite理论明确独立于IEEE数值和全时几何。原Run118全部实际返回保留。第41次官方publish run46295419375/job141448179351成功18:28:46Z，四项各普通main结论已实刊。
+
+本条公共Actions真实CLI pull于2026-11-29T18:42:43.715059+00:00至c69d60bc2cca6e0cbc22756d693dfdb8be56fed9后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

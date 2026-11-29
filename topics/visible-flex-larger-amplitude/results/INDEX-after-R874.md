@@ -485,3 +485,5 @@ Run123实际源bf38a773f8bd3be78e28aed3cd0d2578dcba3237/run46292713295/1，三�
 [R988完整原稿](R988-a-sliding-closed-shell-with-the-whole-roof-a-periodic-band-and-normalized-thickness.md)：R988换两真实上端反向滑移与共同弯场，整上/下面及完整S1带三Gram合格、全厚/宏观比齐，整余mixed>.300；高q项真实保留，aux面积/体积不同于全Gram。
 
 [R990完整原稿](R990-moving-the-whole-turn-pays-both-entire-caps-both-faces-area-and-thickness.md)：R990移动整个真转弯，双完整帽exact、双面及全域面积密度tol、全reach/held/grip/E3合格；原flat产品的整个真周期母线排该lower trace的exact闭合，不推固定1e−6；实际mixed>.927仍须换真实输入。
+
+[R1005完整稿](R1005-zero-phase-one-sided-normal-and-fixed-cartesian-primitive.md)：真实直边旧跨段normal stencil假二导定位；同Cartesian primitive+独立g*，整初实数Gram条件界与IEEE/非零相责任分清。
