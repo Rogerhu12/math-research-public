@@ -517,3 +517,9 @@ Run120首次发布完整原输入：72个科学对象原bytes不变，新增执�
 102 run46237795502/job141267570289于13:28:45Z cancelled；36报告，正域7/11、原域4/14完成/失败，17有限Cartesian算子全行秩仍最小whole Gram2.742698248291635，6冻结/414相42网未返、launcher2734和2771/2772退出未知。 17个有限Cartesian校准全行秩；原域stage16 rank160、最小奇异值0.006889644605898097和响应0.12068955932454797，仍无完整目标变形。 [完整独立附注](notes/2026-11-29-run102-two-domain-cartesian-response-official-terminal.json)准确绑定原完整观察的Git/bytes/SHA和逐字段位置；原科学主note未改。
 
 本条公共Actions真实CLI pull于2026-11-29T14:39:33.546280+00:00至ed73f61f689377bce0389df169c2e2ef9312fbc2后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 run104-official-terminal — Astra-larger-e4e2a2bf-20261126
+
+104 run46239025509/job141271408519于13:44:59Z cancelled；原36阶段全数值失败，10独立whole几何已返；正域16内/外面积根64/65及65/65、Gram21.98264833747298/14.616534597983744；6冻结/414相42网未返，2836/2873/2874退出未知。 保原missing edge属性错误、真实凸包外和端质量失正三类失败；独立面积/Gram回执不改整阶段失败状态。 [完整独立附注](notes/2026-11-29-run104-two-domain-marked-area-and-shear-official-terminal.json)准确绑定原完整观察的Git/bytes/SHA和逐字段位置；原科学主note未改。
+
+本条公共Actions真实CLI pull于2026-11-29T14:39:36.147988+00:00至3466a46f0d90935b5907f113859d268bf625f153后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
