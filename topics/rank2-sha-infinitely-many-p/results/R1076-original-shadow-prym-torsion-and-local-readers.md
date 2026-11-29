@@ -527,3 +527,66 @@ R806(23)–(24) 规范化 \(D_{j,1}=\sigma^{34}P_j(x^3)\) 及 \(\nu_{D_{j,1}}=\t
  \pmod{\mathfrak p}.
 \]
 两种表述使用同一有限域核与原 \(P_j\)。两三挠点贡献相等只消去了这两个点之间的抵消。每个点处是完整高阶留数，其中各单项仍可抵消，尚未从此式得到无穷非零。
+
+### 13.13. 原负二矩在每个 \(p^r\) 层的真实 CM 除法点 Fourier 表达
+
+固定§12的原普通射线、\(E_0,\mathfrak p,\pi,\bar\pi,t,z(t),D_{j,1}\)。本文保 \(\mathbb Q_p\)-非零这个较弱目标。即使在第一层三个原系数均被 \(p\) 整除，以下逐层判据仍然适用。
+
+### 13.1. 原规范 \(\sigma\) 的全阶普通整性
+
+置 \(S(t)=\sigma(z(t))/t\)，首项1。令 \(f(t)\) 为 \([\bar\pi]\) 在该 \(t\) 中的正式群参数。此 \(t\) 与原光滑模型的 \(-x/y\) 互换整参数，因为 \(-x/y=t/\sqrt{1+t^6}\) 且线性系数1。故 \(f(t)\in t\,\mathcal O_{K_{\mathfrak p}}[[t]]\)，首项 \(\bar\pi t\)。§12关于全部 quasi-period 符号的复恒等式给
+\[
+ S(f(t))=\frac{\bar\pi t}{f(t)}\,t^{p-1}h(t^{-2})S(t)^p.
+\]
+需要的核 \(h\) 在这里取特征零整提升，来自全部真实 étale \(\bar\pi\) 分割点。右侧两显式因子都是整幂级数、常数项1。若已证 \(S\) 的前 \(k-1\) 项整，在 \(t^k\) 方程把未知 \(s_k\) 的两端系数收集，得 \((\bar\pi^k-p)s_k\) 为整。其括号模 \(p\) 非零。归纳得 \(S\in1+t\mathcal O_{K_{\mathfrak p}}[[t]]\)。因此对任意严格开单位圆盘上的正式点，\(S(t(P))\) 收敛且属于 \(1+\mathfrak m\)。这个步骤全用原复 Taylor 系数、原射线普通端和同一 Lubin–Tate 刚性化。
+
+### 13.2. 单个 \(p^r\) 层的各个真实代数值
+
+给定 \(r\ge1\)，取
+\[
+ \alpha=1+2\pi^r,\quad d=N_{K/\mathbb Q}\alpha.
+\]
+则 \(\alpha\equiv1\bmod2\)，\(d\) 奇。它在所选 \(\mathfrak p\) 为单位，\(d-1\equiv2\bar\pi^r\not\equiv0\bmod\mathfrak p\)。其全部 \(\alpha\)-分割点在该位都为 étale 核；这只需 \(\alpha\) 的主微分是单位，即使 \(\bar{\mathfrak p}\mid\alpha\) 也成立。定义
+\[
+ h_\alpha(x)=\prod_{T\in(E_0[\alpha]-\{0\})/\{\pm1\}}(x-x_T).
+\]
+它的次数为 \((d-1)/2\)，首一且在所选位整。由 \(\eta(\ell)=c\bar\ell\)、\(\alpha\) 在 \(\Lambda/2\Lambda\) 可逆以及首项，可逐字对 \(\alpha\) 应用§12的证明，给
+\[
+ \sigma(\alpha z)=\alpha h_\alpha(x(z))\sigma(z)^d .
+\]
+先将两边拉回 \(t\) 原正式幂级数，再用第一节得到的整收敛。因此在每个 \(P\in E_0[\pi^r]-\{0\}\) 的正式盘内成立。此处 \([\alpha]P=P\)，对非零 \(t=t(P)\) 约去一个 \(t S(t)\)，准确得到
+\[
+ \boxed{\
+ S(t(P))^{d-1}=
+       [\alpha t(P)^{d-1}h_\alpha(x(P))]^{-1}.\
+ }
+\]
+右端在 \(P\) 的有限局部域中是 \(1+\mathfrak m\) 的代数数，因为 \(x=t^{-2}\)、\(h_\alpha\) 首一且整、\(\alpha\equiv1\bmod\mathfrak p\)。\(d-1\) 是单位，故在 \(1+\mathfrak m\) 中有唯一指定 Hensel 根，即原 \(S(t(P))\)。各 \(x(P),t(P)\) 都是代数数，其中 \(t\) 的平方根按原 \(y\) 负支唯一确定。该有限选择没有改变原 \(\sigma\) 的 Tate 基或选取自由的标量。
+
+### 13.3. 原 Amice 测度的逐层 Fourier 反演
+
+采用 R804、R806 的原普通固定 Tate 基和周期 \(\Omega_{p,0}\)。它们给正式同构 \(\widehat{\mathbb G}_m\to\widehat E_0\)，恒等点处的复合对数为 \(\Omega_{p,0}\log(1+T)\)。记 \(P_\xi\) 为 \(T=\xi-1\) 的像，\(\xi\in\mu_{p^r}\)；这是原 \(\pi^r\) 核的同一个标记，不能自行更换 \(k\mapsto ck\)。对 \(\xi=1\) 置 \(A_j(1)=0\)，对其余 \(\xi\) 置
+\[
+ A_j(\xi)=t(P_\xi)^{34}S(t(P_\xi))^{34}
+                 P_j(x(P_\xi)^3).
+\]
+由同一 Amice 变换与原代数 theta 公式的正式复合相等，以及第一节收敛和原形式同构的整性，此数就是 \(\int_{\mathbb Z_p}\xi^x\,d\nu_{D_{j,1}}(x)\)。尽管 \(\log(\xi)=0\)，这里用的是原复合幂级数在圆盘内的收敛值，无须也不能先在另一个复合展开中把 \(\log(\xi)\) 单独代零。每个 \(A_j(\xi)\) 按第二节给出的真实有限域中的代数数与指定局部根确定。
+
+有限角色正交现在给确切等式
+\[
+ w_{j,r}(k)=\nu_{D_{j,1}}(k+p^r\mathbb Z_p)
+  =\frac1{p^r}\sum_{\xi^{p^r}=1}\xi^{-k}A_j(\xi).
+\]
+虽有 \(p^{-r}\)，左端的原有界整测度给 \(w_{j,r}(k)\) 整。以 \(1\le k<p^r\) 的真整数代表，作
+\[
+ J_{j,r}=\theta^{-4}\!\!
+ \sum_{\substack{1\le k<p^r\\ p\nmid k}}
+      k^{-2}w_{j,r}(k).
+\]
+若 \(x\equiv k\bmod p^r,\ p\nmid k\)，则 \(x^{-2}-k^{-2}\in p^r\mathbb Z_p\)。用 R806(24) 的 \(\theta^4\) 同一变量测度因子，逐完整陪集积分得到
+\[
+ v_p(I_{j,-2,p}-J_{j,r})\ge r,\qquad
+ I_{j,-2,p}\ne0\quad\Longleftrightarrow\quad
+       \exists r\ge1\ \ v_p(J_{j,r})<r .
+\]
+在§11的 \(h_{\delta_j}>0\) 情形，第一层会在模 \(p\) 消失；本式仍保所有更深层，且每一层只读原代数 CM 分割点。它尚未给出能保证 \(v_p(J_{j,r})<r\) 的层数，也未给无穷多个不同 \(p\) 的非零结论。

@@ -12,7 +12,7 @@
 
 ## 实际同步和环境
 
-- 最新实际pull --rebase：公开01:44:25 UTC/main 5ab3d9a39229e94d102708c07835f897b44e30ef（2026-11-29），私库01:41:35 UTC/main 4f78ac248aeb18b1b92e98b736c88dcc61c51d73（2026-11-29）。
+- 最新实际pull --rebase：公开01:45:59 UTC/main 5e2ab4ea72a66df67214b5290e05b8283812fe7f（2026-11-29），私库01:44:49 UTC/main e215465d89db22a02e63785c6b11d6c4206a86e2（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；本次diff全空，QUEUE保持。
 两库blob:none/depth1/sparse；public检出本题及.github/workflows，private检出README/QUEUE/本题README。.git指工作区rank2-{public,private}-git-metadata-20261128-persistent。勿手删packs/metadata；写文件先全写临时再原子换。磁盘曾反复暂满，失败index-pack不算pull完成；只清过本会话逐SHA相同的恢复检出副本，独有备份全保。API不等于pull。[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 
@@ -39,8 +39,8 @@ R1067前卷[§§74–97](results/R1067-original-signed-kummer-specialization-and
 
 ## R1076原Prym/103负二路线
 
-[§§1–12](results/R1076-original-shadow-prym-torsion-and-local-readers.md)：真Prym/三杯/Miller及原AJ_p；同一p的AJ非零⇔正密度惰性r原shadow非零。极化与原ν虚拟单位、δ^c=ε/δ反射给joint kernel hδ、像单坐标轴，正轴⇔hδ偶。真实F_n→L_n范数、103–ν_j Soulé、eTNC/Robert范数给整格=Fitt(Clδ)Uδ；原模p类及正位非零⇔hδ=0。
-§11原整BK对数格=p²O d_j，hδ=0⇔同一[z^(p−3)]D_j1非零modp。§12原Verschiebung核表达p−3格及两δ点等留数，未得非零。未给无穷p的单位性/有理非零。**负二I即使无穷p非零，原几何/103非零比例及回E17 fullSha仍须独立证明。**不同射线、有限角色、Tate权不无证拼接；旧Kriz已条件化。
+[§§1–13](results/R1076-original-shadow-prym-torsion-and-local-readers.md)：真Prym/三杯/Miller及原AJ_p；同一p的AJ非零⇔正密度惰性r原shadow非零。极化与原ν虚拟单位、δ^c=ε/δ反射给joint kernel hδ、像单坐标轴，正轴⇔hδ偶。真实F_n→L_n范数、103–ν_j Soulé、eTNC/Robert范数给整格=Fitt(Clδ)Uδ；原模p类及正位非零⇔hδ=0。
+§11原整BK对数格=p²O d_j，hδ=0⇔同一[z^(p−3)]D_j1非零modp。§12原Verschiebung核表达p−3格及两δ点等留数，未得非零。§13全层真实值/Fourier给I−J_r∈p^r，I≠0 iff某层v(J_r)<r。未给无穷p的单位性/有理非零。**负二I即使无穷p非零，原几何/103非零比例及回E17 fullSha仍须独立证明。**不同射线、有限角色、Tate权不无证拼接；旧Kriz已条件化。
 已完整审核待逐条发布：Verschiebung窗、全层真实Fourier、反射双零、代数值高度、有限磁矩阵、固定域逆标号迹及外分母。有限非零近似不代表极限非零。
 
 ## 当前继续的真正接口与旧门

@@ -653,3 +653,15 @@ R1067 section 141 genuine cyclic traces非FF后立即实际pull --rebase：公�
 支付整sigma分布、真实Verschiebung核、参数符号及相对p−7截断；未假定高阶留数或跨p非零。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
 
 R1076 section 12 genuine Verschiebung kernel非FF后立即实际pull --rebase：公共已读5ab3d9a39229e94d102708c07835f897b44e30ef（2026-11-29 01:44:25 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 01:44:49 UTC：R1076§13：原负二矩的全层CM分割点与精确Fourier
+
+完整保原Tate基、每个真实CM点及原Amice复合收敛，未把logξ单独代零，未用有限近似非零替代极限。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R1076 section 13 reviewed finite-layer proof非FF后立即实际pull --rebase：公共已读c348e706987136d14068f26f1a3324dca4fa1938（2026-11-29 01:45:13 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1076 section 13 reviewed finite-layer proof非FF后立即实际pull --rebase：公共已读017b1ada920d5bdb0598be2f5ec5bb9e3482ebf4（2026-11-29 01:45:33 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1076 section 13 reviewed finite-layer proof非FF后立即实际pull --rebase：公共已读f3c4b3d4ea5352fc231aecb7982469b03177fe61（2026-11-29 01:45:46 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1076 section 13 reviewed finite-layer proof非FF后立即实际pull --rebase：公共已读5e2ab4ea72a66df67214b5290e05b8283812fe7f（2026-11-29 01:45:59 UTC），根/本题README diff为空；更新本次未发布提交并重推。

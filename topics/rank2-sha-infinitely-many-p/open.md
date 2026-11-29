@@ -232,3 +232,7 @@ N_p=−Σ_T barρ(T)^p X(T)^(2p)y(T)S_{n−1}(x(T)³)，p=6n±1。
 ### R1076§12：原负二p−3格的真实Verschiebung核公式
 
 原p−3固定格用真实étale核的H_p/W_p及精确短窗L表达；两原δ点留数相等，仍保每点的完整高阶抵消。 [同编号全文](results/R1076-original-shadow-prym-torsion-and-local-readers.md)。
+
+### R1076§13：原负二矩的全层CM分割点与精确Fourier
+
+原sigma在普通形式盘全阶整；各真实分割点值由指定Hensel根确定，原有限Fourier给I−J_r∈p^r及I≠0的逐层等价。 [同编号全文](results/R1076-original-shadow-prym-torsion-and-local-readers.md)。
