@@ -39,8 +39,8 @@ R857把全部闭面reach化为两lip连续全主曲率与真偏移n·X>0：真�
 <!--run83-global-positive-density-lips-->83 [实测](notes/run83-global-positive-density-lips-46220041059-1.json) 双README真pull a6e981fa8973fba13e7afbddff9e885daaebd625
 <!--run68-joint-periodic-quarters-->68 [实测](notes/run68-joint-periodic-quarters-46203673392-1.json) 双README真pull 69c325fca1cb1c93b5cd82e62f80ad47d0f41d40
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull 918c2af215cbd6a228a1591e59ac4e8fbe670253
-<!--run82-entire-periodic-temporal-lips-->82 [实测](notes/run82-entire-periodic-temporal-lips-46219235403-1.json) 双README真pull 018aca9d20e2d134c3d5b078f2faa3e5fcecfba5
 <!--run85-fixed-trace-signed-flow-->85 [实测](notes/run85-fixed-trace-signed-flow-46222072957-1.json) 双README真pull d287cf002d98bfb33687686e7e6f39399fadfa4a
 <!--run84-wide-periodic-lip-reach-->84 [实测](notes/run84-wide-periodic-lip-reach-46221177238-1.json) 双README真pull 3dacbc9dcc6bffe767d913c1bb9b38dd5a222b0c
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 8180484603442e3c59712565d25f1c014a4f5233
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull d0e6a72b56f1e220eb6be452b1f2d35d1367b7d1
+<!--run82-entire-periodic-temporal-lips-->82 [实测](notes/run82-entire-periodic-temporal-lips-46219235403-1.json) 双README真pull f7866e88b64fa481b0ad0eaa7b43651d88ad9a30
