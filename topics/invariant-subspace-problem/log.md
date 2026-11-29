@@ -117,3 +117,8 @@
 - 2950刊d3fedd2c619ade64c8f2bf3eddf53add24a1f3c2/11953B/SHA79b484c5c94e285a375535525e79fede72f9e78b62fe644a45390bc467f2b362；root全文读并核固定T与Pjet坐标差及ordinary运输，无数学执行。
 - 由f0已付A/Bv得完整NV真实一次头c_v=2bc A Bv/ell²单位；真LN固定T式比Pjet式多4λL_P，δhatB=mPλ+C_N，未倒置hatB或J_N。
 - 同点R_P三次/R_N四次各有完整原倍；其余原式G#及普通商给双向消t，保旧t对应d_v单位。J_N=0真实F_N(e,k)与µ=0均保，整W/普通ISP仍开。
+
+2026-11-29 12:57 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 2955登记源000c50d7ca49503ad23381db84eef424fb2aa29b/31854B/SHA bff3831cf55647a25e02c88f13c4acb6d210f3394baa5cc39bf77d658a6a2367，输入1cc8dd33933c8d087836999de1f64e84fddc88ae/13774B/SHA2c53109587d21520a04eb09e61787660923bf63ec7097ce1e49c29bfd65f756c；root全文读783行和输入，尚无执行。
+- 新原信息仅完整Pe/Po/Ne/No四TF；保每条Di的普通12返、WH的G几何运输及全部未知头。只本次新同Q组合与实际终端12乘子分母cover，不构造旧六种子/C126/16或55域尾。
+- 首发后根唯一120s/1GiB外135；新因子与旧余16/55只有次数和规范哈希不等的反推，相同只保候选。所有结果待实际回执。
