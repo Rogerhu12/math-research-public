@@ -1,0 +1,36 @@
+{
+  "source": {
+    "artifact_bytes": 38708446862,
+    "artifact_id": 15317024303,
+    "artifact_sha256": "4ec87ef18481e68e00043888fdc6af5dcf8e0280e6278315ba2eda4fc8d0d0bc",
+    "expected_conclusion": "success",
+    "head_sha": "781fc96ff33251a48f2e524a4f5e57a5ce7b03ea",
+    "job_id": 141375979054,
+    "naturally_completed_at": "2026-11-29T15:33:30Z",
+    "run_id": 46272391951
+  },
+  "metadata_allocation": {
+    "run_id": 46282241707,
+    "job_id": 141406811684,
+    "head_sha": "01c62c9a286a88e7baf1d3e6bb77bcb2395d9081",
+    "naturally_completed_at": "2026-11-29T16:10:33Z",
+    "expected_conclusion": "success",
+    "artifact_id": 15318831593,
+    "artifact_bytes": 185813879,
+    "artifact_sha256": "07f449c6467727149d3d7838dab439c4a02d047cfd40354f0435f88d445ed56d"
+  },
+  "metadata_member": {
+    "bytes": 31897,
+    "sha256": "dcdf3f88c339ec3ec203d87e7b4f349589c21557d549b8f4de924e72ef5e4ab3"
+  },
+  "printed_metadata": "topics/visible-flex-new-mechanism/computations/r850-actual233-complete-fourth-original-metadata-20261129.json",
+  "printed_metadata_pin": {
+    "bytes": 8936,
+    "sha256": "d6c6edfee2c7d69814609d1fa58edecc7fc01365d5ad0e4e54868d53f6f136e2"
+  },
+  "actual_prior_request": "topics/visible-flex-new-mechanism/computations/request-r850-complete-440-leaves-original-annulus-20261129.json",
+  "source_whole_hash_recomputed_in_prior_metadata": false,
+  "requires_complete_physical_whole_zip_restore": true,
+  "old_saved": 373557,
+  "whole_leaves": 545
+}
