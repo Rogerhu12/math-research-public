@@ -442,3 +442,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R1078§26：有限旧挠仅付整Smith成本，最小水平素数等于通常余秩减一
 
 只控制两整自由格即可用恰n=s_E−1个辅助素；旧有限H²挠以p的固定c次幂进入完整原Robert顶项，提高精度即保野Miller检测。GPZ无条件下降核实两固定曲线秩恰二；单素或至多二素非零证书与通常全Sha的p初等部分有限等价，尚未证于无穷p。 [同编号全文](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。
+
+### R1077§31：实际七线定义域、同曲反射与秩零对向导数
+
+明确七线环类域与物理六线域，保同曲双Tate轴、全部49中心及实际未分歧符号；全局同曲反射杯在两普通位互反消失。原36盘二次和严格比较Agboola秩零对向塔，恰一阶零及其派生对数非零；尚不等于原T⁻²单槽。 [同编号全文](results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
