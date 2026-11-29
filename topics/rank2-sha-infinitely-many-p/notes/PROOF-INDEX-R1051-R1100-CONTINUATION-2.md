@@ -9,3 +9,7 @@
 ### R1077§36：重数二的四个真实BF投影和原秩二圆分全因子
 
 核KLZ实际Tate/diamond规范，四叉Hecke代数的Ohta中央纤维为ρ⊗P且dim P=2，四真普通投影和共同残数比−2:2:1:1固定。全圆分BF奇异槽同一；权二主导对数恰保Lp(E63)·Lp(E′)全因子，不能由秩零参考跳至原二阶槽。 [同编号全文](../results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
+
+### R1077§37：实际两条K′分支的全域同式及特征零节点控制
+
+用系数短列的核、局部W无挠和Krull交证明双普通严格Greenberg核在真二维特征零节点为零。两真实CM扭支在完整Euler/Ohta归一下的BF类由同一全域恒等识别；不提升至原整p格，也不删原Lp(E63)因子。 [同编号全文](../results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
