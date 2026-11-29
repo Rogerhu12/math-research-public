@@ -1,4 +1,4 @@
-"""Enclose the actual 8/8 modal-spline child and test strict decrease on the same continuous target."""
+"""Enclose actual dyadic modal-spline children on the same continuous ascending-crown target."""
 import argparse
 from bisect import bisect_right
 from fractions import Fraction as Q
@@ -82,8 +82,8 @@ def solve_small(A,Y):
                 d=M[j][i];M[j]=[x-d*y for x,y in zip(M[j],M[i])]
     return [row[n:] for row in M]
 
-def spline_tables(x):
-    shape=(8,8);n,m=shape;desc=[(axis,k) for k in range(m+1) for axis in range(3) if k or axis!=1]
+def spline_tables(x,shape=(8,8)):
+    n,m=shape;desc=[(axis,k) for k in range(m+1) for axis in range(3) if k or axis!=1]
     width=len(desc);zero=[Q(0)]*width
     ctrl=[list(zero) for _ in range(3)]+[list(map(nested.rational,v)) for v in x.reshape(n-1,width)]+[list(zero) for _ in range(3)]
     knots=nested.knot_vector(n)
@@ -111,7 +111,7 @@ def power_vector(baseval,nu):
         b=F.mul(b,b);index>>=1
     return ans
 
-def angles(c,df,phase,nu):
+def angles(c,df,phase,nu,centers_only=False):
     """All positive frequencies at the half-cell phase, with the true angular derivative factor three."""
     nm=c[0].shape[-1];v=np.zeros((3,nm+1,3,2,2))
     for ax in range(3):
@@ -133,13 +133,16 @@ def angles(c,df,phase,nu):
                 if b==2:z[0],z[1]=F.sub(F.sub(z[0],F.mul(F.pt(2.),d(a,1,j+1))),d(a,0,j)),F.sub(F.add(z[1],F.mul(F.pt(2.),d(a,0,j+1))),d(a,1,j))
                 return z
             vals,sl,acc=[derivative(j) for j in range(3)]
+            if centers_only:
+                out[a,b]=vals
+                continue
             wt=F.hi(((freqs+1)**b*freqs**3).astype(float))
             bd=F.hi(float(np.sum(F.hi(mag[a]*wt)))*(1+2e-12)+1e-280)
             out[a,b]=[base.grow(q,F.hi(F.hi(F.hi(delta*base.mag(d1))+F.hi(ab*base.mag(d2)))+F.hi(ac*bd)))
                       for q,d1,d2 in zip(vals,sl,acc)]
     return out
 
-def true_frame(path,nu):
+def true_frame(path,nu,centers_only=False):
     tab=json.loads(path.read_text());delta=F.ivbox(iv.pi/(6*nu))[1]
     if tab["tau"]!=1 or tab["kernel_blob"]!="2d4d847c4b9566bc7816ad15f932be2bdaab72d5" or len(tab["rows"])!=nu:
         raise ValueError("Unrecognized frame table")
@@ -151,24 +154,27 @@ def true_frame(path,nu):
             for k,row in enumerate(tab["rows"]):
                 if row["query"]!={"pi":[2*k+1,6*nu]}:raise ValueError("Wrong frame grid")
                 lo,hi=row["jets"][b][ax];bounds[:,k]=float(lo),float(hi)
-            v.append(base.grow((F.lo(bounds[0]),F.hi(bounds[1])),F.hi(delta*lim)) if ax<2 else F.pt(np.zeros(nu)))
+            values=F.lo(bounds[0]),F.hi(bounds[1])
+            if not centers_only:values=base.grow(values,F.hi(delta*lim))
+            v.append(values if ax<2 else F.pt(np.zeros(nu)))
         out[b]=v
     return out
 
-def physical(c,spl,right,gamma,df,phase,nu,l,h):
+def physical(c,spl,right,gamma,df,phase,nu,l,h,centers_only=False):
     bound=(np.min(c[0],axis=0),np.max(c[1],axis=0));nm=bound[0].shape[-1]
     k=base.exact_iv(3*Q(.9)*L);e=iv.exp(-k*iv.mpf([base.exact_iv(l).a,base.exact_iv(l+h).b]))
     coeff=F.mul(bound,power_vector(F.ivbox(e),nm))
     rr=(np.min(spl[0],axis=0),np.max(spl[1],axis=0))
-    c0=F.add((coeff[0][:,:,:9],coeff[1][:,:,:9]),rr)
-    coeff[0][:,:,:9],coeff[1][:,:,:9]=c0
+    count=rr[0].shape[-1]
+    c0=F.add((coeff[0][:,:,:count],coeff[1][:,:,:count]),rr)
+    coeff[0][:,:,:count],coeff[1][:,:,:count]=c0
     for a in range(3):
         wr=[base.chart_range([Q(v)*L**(j-a) for v in core.derivative(core.HERMITE[j+3],a)],l,h) for j in range(3)]
         for ax in (0,2):
             z=(coeff[0][a,ax,0],coeff[1][a,ax,0])
             for j in range(3):z=F.add(z,F.mul(wr[j],right[j,0][ax]))
             coeff[0][a,ax,0],coeff[1][a,ax,0]=z
-    jets=angles(coeff,df,phase,nu)
+    jets=angles(coeff,df,phase,nu,centers_only)
     for a,b in base.PAIRS:
         wt=base.chart_range([Q(v)/L**a for v in core.derivative(core.HERMITE[0],a)],l,h)
         const=[(1.,0.,0.),(0.,1.,0.),(-1.,0.,0.)][b]
@@ -186,26 +192,50 @@ def relative(jets,target,lower=False):
         return float(np.max(np.minimum(row,spectral)))
     # A point in each angular cell and every real ray direction in the
     # list are valid witnesses. Interval endpoints only lower the result.
-    ans=0.
+    av=F.mul(F.pt(.5),F.add(x,z))
+    di=F.mul(F.pt(.5),F.sub(x,z))
+    # For the actual symmetric two-by-two matrix, the absolute eigenvalue
+    # maximum is |trace/2|+hypot((x-z)/2,y). Each term is enclosed below.
+    ab=np.maximum(0.,np.maximum(av[0],-av[1]))
+    rad=I.iroot(F.add(I.square(di),I.square(y)))
+    ans=float(np.max(F.lo(ab+rad[0])))
     for q in range(-10,11):
         for p in (1,3,7):
             v=F.div(F.add(F.add(F.mul(F.pt(p*p),x),F.mul(F.pt(2*p*q),y)),F.mul(F.pt(q*q),z)),F.pt(p*p+q*q))
             ans=max(ans,float(np.max(np.maximum(v[0],-v[1]))))
     return ans
 
+def field_data(path):
+    with np.load(path,allow_pickle=False) as z:
+        x=z["x"].copy();md=json.loads(str(z["modal"]));shape=tuple(map(int,z["space"]))
+        if shape not in ((8,8),(16,12),(32,16)):
+            raise ValueError("Unknown spline space")
+        n,m=shape
+        coeff=hashlib.sha256(np.asarray(x,dtype="<f8").tobytes()).hexdigest()
+        observer=str(z["target_sha"])
+        if (observer!=PARENT or tuple(z["design"])!=(1.05,1.25,.07,float(L),0.) or
+            float(z["cut"])!=float(base.CUT) or md["amplitude"]!=1 or md["decay"]!=.9 or
+            md["fraction"]!=1 or md["threshold"]!=12 or not np.isfinite(x).all() or
+            x.dtype!=np.dtype("float64") or x.shape!=((n-1)*(3*m+2),)):
+            raise ValueError("Different physical design, modal rule, target label, or coefficient shape")
+        return x,shape,coeff,observer,(shape==(8,8) and coeff==COEF)
+
+def evaluate_control(c,t):
+    if not 0<=t<=1:raise ValueError("Outside Bernstein segment")
+    one=base.box(1-t);v=base.box(t)
+    while c[0].shape[0]>1:
+        c=F.add(F.mul(one,(c[0][:-1],c[1][:-1])),F.mul(v,(c[0][1:],c[1][1:])))
+    return c
+
 def go(o):
     nu=o.angles
     if nu<512 or nu&(nu-1) or not 5<=o.max_depth<=14:raise ValueError("Bad angular or radial grid")
-    with np.load(o.field,allow_pickle=False) as z:
-        x=z["x"].copy();md=json.loads(str(z["modal"]))
-        coeff=hashlib.sha256(np.asarray(x,dtype="<f8").tobytes()).hexdigest()
-        observer=str(z["target_sha"])
-        historical=(observer==PARENT and coeff==COEF)
-        if (tuple(z["space"])!=(8,8) or tuple(z["design"])!=(1.05,1.25,.07,float(L),0.) or float(z["cut"])!=float(base.CUT)
-            or md["amplitude"]!=1 or md["decay"]!=.9 or md["fraction"]!=1 or md["threshold"]!=12
-            or not np.isfinite(x).all() or x.shape!=(7*26,)):raise ValueError("The actual fixed physical parameters differ")
-        if not historical and not o.allow_recomputed_child:raise ValueError("The historical field or numerical metric bytes differ")
-        if not historical:print(json.dumps(dict(stage="independent_recomputed_crown_child",coefficient=coeff,observer=observer)),flush=True)
+    x,shape,coeff,observer,historical=field_data(o.field)
+    if not historical and not o.allow_recomputed_child:
+        raise ValueError("Supply --allow-recomputed-child for an independently identified field")
+    if o.expected_field and F.sha(o.field)!=o.expected_field:raise ValueError("Unexpected archive digest")
+    if o.expected_coefficient and coeff!=o.expected_coefficient:raise ValueError("Unexpected coefficient digest")
+    if not historical:print(json.dumps(dict(stage="independent_recomputed_crown_child",space=shape,coefficient=coeff,observer=observer)),flush=True)
     raw,_,idx=base.coefficients(o.manifest);right=base.crown();gamma=true_frame(o.frame,nu)
     df=F.DirectedDFT(2*nu);phase=df.phase(962,1,2*nu)
     l0,h0=raw;rs=np.zeros((3,3,961,2))
@@ -232,9 +262,26 @@ def go(o):
         ids.append(k)
     parent=base.physical(left,right,Q(.5059230769230769),Q(0))
     witness=relative(parent,base.metric_boxes(parent,ids,Q(.5059230769230769),Q(0)),lower=True)
+    bare_witness=witness
     effective=min(o.goal,.99*witness)
     print(json.dumps(dict(stage="ascending_parent_directed_lower",witness=witness,working_goal=effective)),flush=True)
-    cv=exact_radial_tables(raw);sv=spline_tables(x)
+    cv=exact_radial_tables(raw);sv=spline_tables(x,shape)
+    prior=None
+    if o.parent_field:
+        parent_x,p_shape,pc,_,_=field_data(o.parent_field)
+        if F.sha(o.parent_field) not in (ARCHIVE,"d3e20f1267d0152ed419de4f4a0f5839afbcc180baedb8f3cb187040a95af6be"):
+            raise ValueError("The comparison parent is not one of the two audited actual archives")
+        pp=spline_tables(parent_x,p_shape);cg=true_frame(o.frame,nu,True)
+        lower=0.
+        for q in (.665734693877551,.6722612612612612,.6737552447552447,.6738045977011494):
+            t=Q(q);i=int(t*p_shape[0])
+            pt=physical(evaluate_control(cv,t),evaluate_control(pp[i],t*p_shape[0]-i),
+                        right,cg,df,phase,nu,t,Q(0),True)
+            target=base.metric_boxes(base.physical(left,right,t,Q(0)),ids,t,Q(0))
+            lower=max(lower,relative(pt,target,lower=True))
+        prior=dict(field=F.sha(o.parent_field),coefficient=pc,space=p_shape,witness=lower)
+        if o.require_parent_decrease:effective=min(effective,math.nextafter(lower,-math.inf))
+        print(json.dumps(dict(stage="actual_nested_parent_lower",parent=prior,working_goal=effective)),flush=True)
     totals=dict(boxes=0,leaves=0,failed=0,maximum_depth=0,gram=0.,W=9.,rho=9.,z=9.,area=9.,sylvester=9.,norm=0.,mixed=0.)
     first=[]
     def visit(t,depth,c,sp):
@@ -259,12 +306,16 @@ def go(o):
                 return
         ca,cb=split(c);sa,sb=split(sp)
         visit(2*t,depth+1,ca,sa);visit(2*t+1,depth+1,cb,sb)
-    for t,(cv0,sv0) in enumerate(zip(subcells(cv,3),sv)):
-        visit(t,3,cv0,sv0)
+    start=shape[0].bit_length()-1
+    cv_pieces=subcells(cv,start)
+    if len(cv_pieces)!=len(sv):raise ValueError("Radial coverage differs")
+    for t,(cv0,sv0) in enumerate(zip(cv_pieces,sv)):
+        visit(t,start,cv0,sv0)
         print(json.dumps(dict(stage="directed_crown_child_segment",segment=t,leaves=totals["leaves"],failures=totals["failed"],peak=totals["gram"])),flush=True)
     out=dict(source=F.sha(Path(__file__)),kernel=F.sha(Path(base.__file__)),historical_numerical_parent=PARENT,observer_target=observer,historical_coefficients_and_target=historical,coefficient=coeff,field=F.sha(o.field),
              numerical_archive_equal=F.sha(o.field)==ARCHIVE,halfsector_angular=nu,source_span=idx,frame=F.sha(o.frame),
-             parent_lower=witness,goal=effective,failed_examples=first,summary=totals,
+             parent_lower=bare_witness,actual_space=shape,nested_parent=prior,goal=effective,failed_examples=first,summary=totals,
+             strict_against_actual_nested_parent=(not totals["failed"] and totals["gram"]<prior["witness"]) if prior is not None else None,
              strict_same_target_decrease=(not totals["failed"] and totals["gram"]<witness))
     o.out.write_text(json.dumps(out,allow_nan=False)+"\n")
     print(json.dumps(dict(out,receipt=F.sha(o.out)),allow_nan=False),flush=True)
@@ -274,4 +325,9 @@ if __name__=="__main__":
     for k in ("manifest","frame","field","out"):p.add_argument("--"+k,type=Path,required=True)
     p.add_argument("--angles",type=int,default=2048);p.add_argument("--max-depth",type=int,default=11)
     p.add_argument("--goal",type=float,default=.056);p.add_argument("--allow-recomputed-child",action="store_true")
-    go(p.parse_args())
+    p.add_argument("--parent-field",type=Path)
+    p.add_argument("--expected-field");p.add_argument("--expected-coefficient")
+    p.add_argument("--require-parent-decrease",action="store_true")
+    opts=p.parse_args()
+    if opts.require_parent_decrease and not opts.parent_field:p.error("A real parent archive is required")
+    go(opts)
