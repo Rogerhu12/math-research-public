@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R150/Phi：完整三均值 W71 原支持及七原长度 15642](results/R150-appendix-unit211-Phi-zero-beta-zero-three-mean-original-W71-global-support-and-length-15642.md)：49.10秒唯一完成全部21列、固定伴随与七原全图末返；W71 QQ不可约，配C37精确双次纯证权2607/七原15642，原支未排空。
+
 - [R150/W：A1 线性均值的平方头与精确乘积理想](results/R150-appendix-unit211-W-b0-A1-zero-linear-mean-square-head-and-exact-product-ideal.md)：rm=ΓL/r0、一次头为旧单位×Γ²；原两均值精确(qη,ΓL)，开图/闭图及平方头幂零结构全部保留，无新单位宣称。
 
 - [R267：实际负指数真空界与复 Blaschke 整逆源](results/R267-appendix-actual-negative-exponential-vacuum-bound-and-complex-blaschke-inverse-sources.md)：完整 carry 逐位张量递推与同一 Laplace 卷积支付有限复乘积；一个实 Blaschke 因子仍不能控制正根列，一般复移动来源继续。
