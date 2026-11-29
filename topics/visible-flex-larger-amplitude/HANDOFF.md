@@ -40,5 +40,5 @@ root于2026-11-29T21:52:25.731088+00:00在公共Actions临时partial sparse clon
 <!--run123-strong-end-expanded-affine-annuli-short-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-short-gc-46292713295-1.json) 双README真pull 3e2d4523056978c202835bb3d57c93ffd9400908
 <!--run122-curved-dwell-true-metric-triples-middle-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-middle-gc-46287467262-1.json) 双README真pull 8fd9c2a86f1a2a45e9a5c7696bf5cdc0e568bd7e
 <!--run125-two-height-finite-static-spheres-balanced-disk-->125 [实测](notes/run125-two-height-finite-static-spheres-balanced-disk-46314558856-1.json) 双README真pull ee31d5268c43015c971a95bba27f104b0d4a1213
-<!--run125-two-height-finite-static-spheres-flux-gate-->125 [实测](notes/run125-two-height-finite-static-spheres-flux-gate-46314558856-1.json) 双README真pull b7f0bde9692d3fc474f9e5561e30f39fb470e297
 <!--run125-two-height-finite-static-spheres-normal-budget-->125 [实测](notes/run125-two-height-finite-static-spheres-normal-budget-46314558856-1.json) 双README真pull 4caae0e76e99c5c618764cf7f9fd9b2b4851e9d0
+<!--run125-two-height-finite-static-spheres-flux-gate-->125 [实测](notes/run125-two-height-finite-static-spheres-flux-gate-46314558856-1.json) 双README真pull 4f190dc135eeee91faddf0883f8a6983c1661a83
