@@ -1,0 +1,315 @@
+#!/usr/bin/env python3
+"""Projected physical ArcPorts/R349 bridge search with a single frozen metric."""
+import argparse
+import hashlib
+import importlib.util
+import json
+import os
+from pathlib import Path
+from types import SimpleNamespace
+import tempfile
+
+for name in ('OPENBLAS_NUM_THREADS','OMP_NUM_THREADS','MKL_NUM_THREADS','NUMEXPR_NUM_THREADS'):
+    os.environ[name]='1'
+import numpy as np
+from scipy.linalg import LinAlgError
+
+HERE=Path(__file__).resolve().parent
+PAYLOAD='eb08b027b0d8f09e4a57ee5a31986a8a41757980844e019daebac9d10f7c2a36'
+MANIFEST='385d5799a024f1212e6096d2be7e3835839de1c1f000c78429658749e07e6ccc'
+D=(1.84,1.015,-.055,.73)
+DYNAMIC=((12,10),(24,14))
+FROZEN=((48,22),(96,30))
+
+
+def module(stem):
+    p=HERE/(stem+'.py')
+    spec=importlib.util.spec_from_file_location(stem,p)
+    m=importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+arc=module('3f95_short_arc_r349')
+dynamic=module('3f95_short_dynamic_metric')
+geo=module('3f95_short_geometry_projection')
+design=arc.design
+band=design.band
+mid=(np.arange(181)+.5)*np.pi/(3*181)
+OPTIONS=SimpleNamespace(peak_weight=5.,support=-1e4,sw=0.,kw=.17,kappa=8.08)
+
+
+def canonical(data):
+    return json.dumps(data,sort_keys=True,allow_nan=False,separators=(',',':')).encode()
+
+
+def identity(data):
+    return hashlib.sha256(canonical(data)).hexdigest()
+
+
+def emit(stage,**kw):
+    print(json.dumps(dict(stage=stage,**kw),allow_nan=False,separators=(',',':')),flush=True)
+
+
+def common_grid(port):
+    # One literal angular/radial observer for every variable and frozen level.
+    knots=np.arange(97)/96
+    h=.0001/D[3]
+    t=np.unique(np.clip(np.r_[0.,1.,(np.arange(169)+.313)/169,knots,knots-2e-5,knots+2e-5,
+                              .5*h,h,1-h,1-.5*h],0.,1.))
+    u=np.unique(np.r_[0.,np.pi/3,(np.arange(211)+.379)*np.pi/(3*211),port.u0,port.u0+port.w,port.u0+port.w/2])
+    return t,u
+
+
+def grid_sha(t,u):
+    return identity({'t':design.arrsha(t),'u':design.arrsha(u)})
+
+
+def metric_id(port,space,x,mode):
+    # Actual coefficients, donor, geometry, representation and mean rule all enter.
+    return identity(dict(mode=mode,physical=D,space=space,coeff=design.arrsha(x),
+                         donor=port.payload_sha,manifest=port.manifest_sha,
+                         arc_source=arc.hashfile(HERE/'3f95_short_arc_r349.py'),
+                         design_source=arc.hashfile(HERE/'3f95_short_long_r262_design.py'),
+                         midpoint_angles=design.arrsha(mid),endpoint_anchor_width=.0001 if mode=='frozen' else 0.))
+
+
+def violation(obs):
+    L=geo.LIMITS
+    return max(0.,obs['norm']/L['norm']-1,obs['mixed']/L['mixed']-1,
+               (L['support']-obs['support'])/L['support'],obs['k']/L['curvature']-1,
+               (L['area']-obs['area'])/L['area'])
+
+
+def compact(obs):
+    keys=('gram','norm','mixed','support','k','area')
+    return {k:obs[k] for k in keys}
+
+
+def buffered(prepared):
+    # Second-order correction if the exact linear halfspaces repeatedly give
+    # a nonlinear wall violation. Nonlinear acceptance always uses geo.LIMITS.
+    spare=dict(norm=.00003,mixed=.00005,negative_support=.00007,
+               negative_area=.0001,abs_k0=.004,abs_k1=.004)
+    result=[]
+    for model,rows in prepared:
+        adjusted=[]
+        for key,val,limit,cov in rows:
+            # Endpoint two-jets are immutable in the quintic tangent space.
+            ends=np.r_[np.flatnonzero(model.t==0),np.flatnonzero(model.t==1)]
+            end_spare=(limit-np.max(val[ends])) if len(ends) else np.inf
+            budget=min(spare[key],max(0.,.45*end_spare))
+            adjusted.append((key,val,limit-budget,cov))
+        result.append((model,adjusted))
+    return result
+
+
+class Stage:
+    def __init__(self,ports,cap,space,work,common_xy,frozen):
+        self.ports,self.cap,self.space,self.work=ports,cap,space,work
+        self.frozen=frozen
+        sp,mo=space
+        t=np.unique(np.r_[0.,1.,(np.arange(3*sp+3)+.5)/(3*sp+3),np.arange(sp+1)/sp])
+        u=mid if frozen is None else np.unique(np.r_[0.,np.pi/3,
+            (np.arange(max(65,3*mo+5))+.271)*np.pi/(3*max(65,3*mo+5)),
+            ports.u0,ports.u0+ports.w])
+        self.train=design.Field(ports,D,t,u,*space)
+        tc,uc=common_xy
+        self.common=design.Field(ports,D,tc,uc,*space)
+        self.common_mean=None
+        if frozen is None:
+            self.common_mean=design.Field(ports,D,tc,mid,*space)
+        else:
+            self.fixed=(design.target_frozen(ports,D,t,*frozen),design.target_frozen(ports,D,tc,*frozen))
+        self.train_grid=grid_sha(t,u)
+        self.common_grid=grid_sha(tc,uc)
+        self.work.mkdir()
+        self.records=self.work/'steps.jsonl'
+
+    def target(self,x,common):
+        if self.frozen is not None:
+            return self.fixed[int(common)]
+        return design.mean_metric(self.common_mean if common else self.train,x)
+
+    def record(self,step,x,gt,gc,obs,branch,diag):
+        coef=design.arrsha(x)
+        target=metric_id(self.ports,self.space,x,'variable') if self.frozen is None else metric_id(
+            self.ports,*self.frozen,'frozen')
+        stored=design.save_field(self.work,'step-%03d'%step,x=x,physical=D,space=self.space,
+                                 coeff_sha=coef,target_sha=target,donor_sha=self.ports.payload_sha)
+        feasible=all(geo.sample_feasible(o) for o in obs)
+        item=dict(space=self.space,step=step,branch=branch,feasible=feasible,field_sha=stored['sha'],
+                  coefficient_sha=coef,target_sha=target,training_target_sha=design.arrsha(gt),
+                  common_target_sha=design.arrsha(gc),training=compact(obs[0]),common=compact(obs[1]),
+                  training_grid=self.train_grid,common_grid=self.common_grid,projection=diag)
+        with self.records.open('ab') as out:
+            out.write(canonical(item)+b'\n')
+        emit('accepted_field' if step else 'stage_input',**item)
+        return item
+
+    def run(self,x,steps,top):
+        train,common=self.train,self.common
+        gt,gc=self.target(x,False),self.target(x,True)
+        obs=(design.observe(train,x,gt,self.cap),design.observe(common,x,gc,self.cap))
+        item=self.record(0,x,gt,gc,obs,'input',{})
+        best=(obs[1]['gram'],x.copy(),item) if item['feasible'] else None
+        mu=.002
+        accepted=0
+        failures=[]
+        for it in range(1,steps+1):
+            if self.frozen is None:
+                H,grad,w=dynamic.normal_system(band,train,x,gt,OPTIONS)
+            else:
+                H,grad,w=band.normal_system(train,x,gt,OPTIONS)
+            loss=band.objective(train,x,gt,w,OPTIONS)[0]
+            sc=1/np.sqrt(np.maximum(H[0],1e-10))
+            for j in range(len(H)):
+                H[j,:len(x)-j]*=sc[j:]*sc[:len(x)-j]
+            diag=H[0].copy()
+            physical=geo.prepare(band,[train,common],x)
+            restored=not all(geo.sample_feasible(o) for o in obs)
+            oldv=max(map(violation,obs))
+            got=False
+            wall=False
+            attempts=[]
+            for attempt in range(7):
+                H[0]=diag+mu
+                pay_buffer=wall and attempt>=2
+                constraints=buffered(physical) if pay_buffer else physical
+                try:
+                    dx,report=geo.project(H,sc,grad,constraints,top=top,tol=1e-7)
+                except (LinAlgError,ArithmeticError,ValueError) as error:
+                    attempts.append(dict(mu=mu,error=str(error)))
+                    mu*=5
+                    continue
+                info=dict(mu=mu,buffered=pay_buffer,**report)
+                attempts.append(info)
+                if not report['optimized']:
+                    mu*=4
+                    continue
+                for factor in (1.,.5,.25,.125,.0625,.03125,.015625,.0078125,.00390625):
+                    y=x+factor*dx
+                    gy=self.target(y,False)
+                    yl=band.objective(train,y,gy,w,OPTIONS)[0]
+                    if not restored and (not np.isfinite(yl) or yl>=loss):
+                        continue
+                    at=design.observe(train,y,gy,self.cap)
+                    if not restored and not geo.sample_feasible(at):
+                        wall=True
+                        continue
+                    gyc=self.target(y,True)
+                    ac=design.observe(common,y,gyc,self.cap)
+                    proposal=(at,ac)
+                    feasible=all(geo.sample_feasible(o) for o in proposal)
+                    if not feasible:
+                        wall=True
+                    if restored:
+                        if not np.isfinite(yl) or (not feasible and max(map(violation,proposal))>=oldv*(1-1e-5)):
+                            continue
+                    elif not feasible:
+                        continue
+                    x,gt,gc,obs=y,gy,gyc,proposal
+                    detail=dict(**info,factor=factor,old_loss=float(loss),new_loss=float(yl))
+                    branch='restore' if restored else 'feasible_descent'
+                    item=self.record(it,x,gt,gc,obs,branch,detail)
+                    if feasible and (best is None or ac['gram']<best[0]):
+                        best=(ac['gram'],x.copy(),item)
+                    accepted+=1
+                    mu=max(1e-9,mu*(.7 if factor<.25 else .45))
+                    got=True
+                    break
+                if got:
+                    break
+                mu*=5
+            if not got:
+                failures=attempts
+                emit('stage_stalled',space=self.space,iteration=it,attempts=attempts)
+                break
+        if best is None:
+            raise ArithmeticError('No genuinely feasible observed field on both grids: '+str(self.space))
+        emit('stage_selected',space=self.space,accepted=accepted,requested=steps,
+             selected=best[2],steps_sha=arc.hashfile(self.records),stalled=bool(failures))
+        return best[1],best[2]
+
+
+def seam(ports,space,x,angles):
+    field=design.Field(ports,D,np.array([0.,1.]),angles,*space)
+    import copy
+    raw=copy.copy(ports.raw)
+    raw.scale,raw.height=D[1],D[2]
+    direct=raw.point(D[0],angles)
+    left=ports.left(angles)
+    a=[];b=[]
+    for key,j,rv in zip(arc.api.KEYS,field.jets(x,arc.api.KEYS),direct):
+        v=j.reshape(2,len(angles),3)
+        a.append(float(np.linalg.norm(v[0]-left[key[0],key[1]],axis=-1).max()))
+        b.append(float(np.linalg.norm(v[1]-rv,axis=-1).max()))
+    if max(a+b)>2e-9:
+        raise ArithmeticError(('Physical endpoint mismatch',a,b))
+    return {'left':a,'right':b}
+
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--manifest',type=Path,required=True)
+    p.add_argument('--work',type=Path,required=True)
+    p.add_argument('--data',type=Path)
+    p.add_argument('--dynamic-steps',type=int,default=80)
+    p.add_argument('--frozen-steps',type=int,default=60)
+    p.add_argument('--top',type=int,default=3)
+    a=p.parse_args()
+    if min(a.dynamic_steps,a.frozen_steps,a.top)<1:
+        p.error('Positive stage step counts and active quota are required')
+    emit('python_fixtures',moving_Gram=dynamic.self_test(),physical_projection=geo.self_test())
+    a.work.mkdir(parents=True,exist_ok=True)
+    out=Path(tempfile.mkdtemp(prefix='projected-arc-r349-',dir=a.work))
+    data=a.data or out/'m12-prefix-data.npz.gz'
+    if a.data is None:
+        recover=module('2ecf-r262-four-field-reconstruction')
+        recover.fetch_blob(recover.PREFIX_BLOB,3112330,recover.PREFIX_SHA,data)
+    ports=arc.ArcPorts(a.manifest,data)
+    if (ports.manifest_sha,ports.payload_sha)!=(MANIFEST,PAYLOAD):
+        raise ValueError(('Expected the frozen physical fine donor',ports.manifest_sha,ports.payload_sha))
+    cap=design.cap_bounds(design.retained(ports,[D[0]])[D[0]],D)
+    if not cap['complete_retained_proof'] or not cap['cap_norm_gate']:
+        raise ValueError('The selected original full R349 cap is required')
+    common=common_grid(ports)
+    emit('physical_input',physical=D,donor_manifest=MANIFEST,donor_payload=PAYLOAD,
+         original_prefix=arc.hashfile(data),retained=cap,bridge_trial_limits=geo.LIMITS,
+         common_observer=[len(q) for q in common],common_grid_sha=grid_sha(*common),
+         driver=arc.hashfile(Path(__file__)),projection=arc.hashfile(HERE/'3f95_short_geometry_projection.py'),
+         dynamic=arc.hashfile(HERE/'3f95_short_dynamic_metric.py'))
+    x=None
+    rows=[]
+    previous=None
+    frozen=None
+    for phase,spaces,steps in [('variable',DYNAMIC,a.dynamic_steps),('frozen',FROZEN,a.frozen_steps)]:
+        for space in spaces:
+            if x is None:
+                x=np.zeros((space[0]-1)*(3*space[1]+2))
+            else:
+                x=design.transfer(x,previous,space)
+            stage=Stage(ports,cap,space,out/(phase+'-'+str(space[0])),common,frozen)
+            x,row=stage.run(x,steps,a.top)
+            actual=seam(ports,space,x,common[1])
+            emit('physical_two_jets',phase=phase,space=space,field_sha=row['field_sha'],seam=actual)
+            rows.append(row)
+            previous=space
+            del stage
+        if phase=='variable':
+            frozen=(previous,x.copy())
+            tgt=metric_id(ports,*frozen,'frozen')
+            g=design.target_frozen(ports,D,common[0],*frozen)
+            packet=design.save_field(out,'frozen-target',x=frozen[1],space=previous,physical=D,
+                    donor_payload=PAYLOAD,donor_manifest=MANIFEST,target_sha=tgt,
+                    t=common[0],g=g,midpoint_angles=181,anchor_width=.0001)
+            emit('freeze_once',target_sha=tgt,target_file_sha=packet['sha'],common_target_sha=design.arrsha(g),
+                 source_field=rows[-1]['field_sha'],mean_angular_count=len(mid),anchor_width=.0001)
+    if rows[2]['target_sha']!=rows[3]['target_sha'] or rows[2]['common_target_sha']!=rows[3]['common_target_sha']:
+        raise ArithmeticError('Frozen target or common observer changed at the last level')
+    emit('finished',target=rows[-1]['target_sha'],selected=rows,
+         physical_scope='Numerical bridge with exact structural endpoint jets and the complete R349 receiving caps; continuous bridge Gram, curvature and global reach remain to certify.')
+
+
+if __name__=='__main__':
+    main()
