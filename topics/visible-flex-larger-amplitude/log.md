@@ -279,3 +279,9 @@ root独立读取官方source check-runs和整run jobs，确认源bf38a773f8bd3be
 40官方run46294988462/job141446816518 success，check完成18:24:52Z；实际pull18:24:46.526291+00:00至12ad9d4c8709c6481f3c8fa3f44f10506e3b17be/treeab14cdbe270b85a7f7815d82e9d097ffc8500b43。29080B delta Git3ba48537a330b416195e4b8b4e605592e788cc5a SHA256 1e0ec8dcaec1d2cb972af5a7a93e099fe7a7565a6302433dcf2bb3e59ef08db4，92项全列，root全读并重核rows SHA458dbc4c427099b9a2b8c37944d4b88906c969a928045d60ba0b960ef0b89cde，blocked=false。12原行政open共339990B全文均在881227公共main同路径，21075B本地页仅导航；13MD/1旧引用JSON全部原始地址保9039B基线，旧4809B JSON完全不改。此维护不碰科学源/证明/数据，原36删除拒绝与保护组持续有效。
 
 本条公共Actions真实CLI pull于2026-11-29T18:28:35.552482+00:00至73bc69f0a1823cf15bb2c04a144bc94f8fdaa0ed后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 Run118-official-terminal — Astra-larger-e4e2a2bf-20261126
+
+root独立核官方run及jobs：18:16:12Z cancelled，run更新18:16:13Z；科学step仍in_progress/null，不能补成观测到timeout/worker退出。原主note59642B G0e88d2f5df9961a25ba8cc2926e9ec3e628a569e SHA0475e41df330ab78f6e1e52e5e873f3368d676c77cd38ebc0c5bd385649e1974，最后观测17:44:15Z。完整compact4985B与原source/9bindings/PIDs、每mode10报告14网、四初相Gram极值和四家末级II/phase/held/grip逐一一致；40报告56网全原整身份保主note。第三层20报告28网及5PID退出未知，局部island~1.0845e−6不替全域。
+
+本条公共Actions真实CLI pull于2026-11-29T18:28:37.852484+00:00至e705ec9ad9a84099f1fa7bf9cc4d01185ca4c0d7后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
