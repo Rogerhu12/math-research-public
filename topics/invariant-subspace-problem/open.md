@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-two-pair-hzero-first-3872-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-kappa-forward-first-3873-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；已闭/付款见归档，κC41尾冻。新[整单块等权h0 FIRST](notes/2026-11-29-unit-four-unique-two-pair-h-zero-eight-positive-original-one-variable-first-8542-input.md)：全四行/16基普通商/真PN先成，固定八QQ[t]源返回1或字面W_old^deg(g)，全部实际分母/幂零保。源5271dbb、input70f438未改S/η支持；172 AST静核，数学0登记，120s/1GiB/135唯一执行。结果未返不宣h/k单位；下一κ完整正向FIRST及一般Z/(1,4)。
+1. rankH4余211/1⁴；已闭/单位保索引，κC41尾冻。h0 FIRST3872已登记待实际返回；新[κ正向完整二次模块FIRST](notes/2026-11-29-three-neighbor-nzero-kappa-zero-forward-quadratic-full-module-first-8542-input.md)：源916b597e/input833c832c，家族5/新目标1，266 AST、预数学0；全16原矩/同m N/P/Nw先成，全14个A+Bζ整列及ζ倍数全普通回填，再固定lex minors。QQ(r)分母最终清回纯r覆盖；θ/判别/未付t头保，120s/1GiB/135，无N逆或旧尾重建。继一般Z/(1,4)/真实重根几何。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

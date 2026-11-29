@@ -258,3 +258,9 @@
 - root全部源码/输入已读，静态AST172及字节/SHA核合；数学预执行0。完整四行mean/PN、四元全16基商、全部八必要正源先成，再固定QQ[t] gcd与字面W_old^degree(g)。
 - 原真m/三个同点矩/Nzero及实际分母全部普通回填；FA1=kz正乘，k/z所有根与z0厚度保。固定120s/1GiB/外135，任何未返只记实际前缀，禁止自动重跑或换目标。
 - 题外新增workflow .github/workflows/invariant-subspace-8542-two-pair-hzero-positive-eight-first.yml，仅本请求push pin与attempt1触发；先真实部分pull/两README差异检查，再唯一执行已推送source。仅传小元数据/哈希，不提交可再生系数。
+
+2026-11-30 07:49 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 注册3873新物理目标：3867真Gγ与3868原Qζ/整ell0付款提供不同来源。源916b597e、input833c832c完整核读/AST266/hash相符，预数学0；家族5/新目标FIRST1。
+- 先同一真四点N/P与全部16原矩/mean/同m节点/Nw，再7源各连ζ倍数形成14整列；Qζ误差全16标签保，不能把A+Bζ两系数分设零。θ/二次判别/所有未付t头全保。
+- 固定lex两列minor在QQ(r)[t]带标签生成，真实r分母清回、全16原分子和实际分母双ordinary回乘。仅删实际已付支持；余gcd/纯r覆盖保全部根和重数，不另分域/改序。
+- 题外新增workflow .github/workflows/invariant-subspace-8542-nzero-kappa-forward-quadratic-first.yml，仅该请求push pin/attempt1，先真实pull/规则检查；120s/1GiB/外135，未返尾冻结，无N逆/C51字段重建。仅输出有界元数据/哈希。
