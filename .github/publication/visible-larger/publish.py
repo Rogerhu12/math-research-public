@@ -380,8 +380,43 @@ def install_formats(repo,item,head,when):
     return changes,{row[0] for row in canonical}
 
 
+def completed_publication_log(repo,item,head,when):
+    spec=item.get("publication_job_log")
+    if spec is None:
+        return {}
+    job=spec["job"]
+    if type(job) is not int or job<=0:
+        raise ValueError("invalid completed publication job")
+    meta=api("actions/jobs/"+str(job))
+    if meta["run_id"]!=spec["run"] or meta["status"]!="completed":
+        raise ValueError("completed publication job identity changed")
+    dest=path_ok(spec["path"])
+    if not dest.startswith(TOPIC+"notes/") or not dest.endswith(".json") or file_at(repo,head,dest) is not None:
+        raise ValueError("diagnostic destination already exists or is outside notes")
+    diagnostic_env=dict(os.environ,GH_TOKEN=api_token)
+    result=subprocess.run(["gh","api","repos/"+REPO+"/actions/jobs/"+str(job)+"/logs"],
+        env=diagnostic_env,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
+    if result.returncode:
+        raise RuntimeError("completed job log retrieval failed: "+
+                           result.stderr.decode(errors="replace")[-1200:])
+    raw=result.stdout
+    text=raw.decode("utf8",errors="replace")
+    record={"schema":"actual-completed-publication-job-diagnostic-v1",
+        "run":spec["run"],"job":job,"conclusion":meta["conclusion"],
+        "source_commit":meta.get("head_sha"),"started_at":meta["started_at"],
+        "completed_at":meta["completed_at"],"whole_log_bytes":len(raw),
+        "whole_log_sha256":sha(raw),"excerpt_kind":"last 12000 decoded UTF-8 characters",
+        "actual_log_tail":text[-12000:],"actual_pull_head":head,"actual_pull_utc":when,
+        "scope":"Administrative failure diagnosis only; no scientific computation or raw scientific artifact."}
+    data=(json.dumps(record,ensure_ascii=False,separators=(",",":"))+"\n").encode()
+    if len(data)>=20000:
+        raise ValueError("administrative log excerpt exceeds bounded report")
+    return {dest:data}
+
+
 def install(repo,item,head,when):
     changes,formatted_names=install_formats(repo,item,head,when)
+    changes.update(completed_publication_log(repo,item,head,when))
     for f in item.get("files",[]):
         name=path_ok(f["path"])
         if name in changes:
@@ -474,6 +509,8 @@ def main():
         prepare_formats(item)
         paths.update(path_ok(e["path"]) for e in item.get("files",[])+item.get("edits",[]))
         paths.update(row[0] for row in item.get("_format_rows",[]))
+        if "publication_job_log" in item:
+            paths.add(path_ok(item["publication_job_log"]["path"]))
         if "format_json" in item:
             paths.add(path_ok(item["format_json"]["receipt_path"]))
     with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
