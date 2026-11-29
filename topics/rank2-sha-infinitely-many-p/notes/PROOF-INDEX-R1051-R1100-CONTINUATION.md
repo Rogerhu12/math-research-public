@@ -617,3 +617,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1067§154：双近邻消齐野极与原投影份额的逐盘零
 
 双近邻严格收缩使所有野极比值整为一；参数族协变不能独投第一槽。真正native份额由原CB8逐盘为零，第八矩检测的其余角仍无原坏约束。 [同编号全文](../results/R1067-original-wild-weil-roots-and-drift-pairings.md)。
+
+### R1071§23：完整原Krylov边界卷积与全部H行的真实配对返回
+
+原接受商向量给每条canonical H的完整原坐标；实际rB、rC、两独立外图及反向包含保留。仅部署新公开软件，尚无实际新PASS。 [同编号全文](../results/R1071-original-descended-pencils-and-complete-thick-pullbacks.md)。

@@ -294,3 +294,40 @@ host先核同次G14字节和实际运行来源，
 随后同一禁网Sage进程才进入完整原生产。
 参数、源码、workflow和真实run接续见
 [本次v20记录](../notes/2026-11-28-original-degree-block-pencil-production-v20.md)。
+
+## 23. 同一完整 Krylov 边界给规范 Hermite 行的原坐标
+
+**状态：等式与完整验收门保持已证明；本次只部署公开软件检查，原生产未通过。**
+
+v20 的最后实际回执在 original_short_graph_multichain.py 的第 192 行。该回执证明 306 个按逆序访问的坐标已经全部关闭、接受类达 2255。它仍在几何源 fraction graph 回返内，在 Artinian pairing consumer 以前。其后 100 分钟无更细回执；不能从旧 log 指定是哪一行耗完时间。
+
+### 23.1 算法和等式
+
+取同一原强 Popov 投影 $B\in k[t]^{n\times n}$。第 s 行主项 $t^{d_s}e_s$，所有尾项在第 i 列均严格低于 $d_i$。这两条由原 StandardQuotient 构造逐行逐列实查，弱 Popov 本身不足。设 $v_{i,a}$ 是 $t^a e_i$ 的真实标准余式。程序保存的是 chain.A 对应的未再作 Gaussian 消元的值。$d_s>0$ 时令 $b_{i,a,s}$ 是该余式的第 s 块、$t^{d_s-1}$ 的原系数。逐块乘 t 的真实余式规则准确给
+$$
+ t v_{i,a}= v_{i,a+1}+\sum_{s:d_s>0}b_{i,a,s}B_s .
+$$
+强 Popov 所保证的每个尾都是标准余式，因而一步即可付清全部边界。若 $d_i=0$，$v_{i,0}=e_i-B_i$；否则 $v_{i,0}=e_i$。这给任意 $k\le\eta_i$ 的精确分解
+$$
+ t^k e_i=v_{i,k}+\mathbf1_{d_i=0}t^k B_i+
+ \sum_{s:d_s>0}\sum_{a<k} b_{i,a,s}t^{k-1-a}B_s .
+$$
+闭链末点 $k=\eta_i$ 的余式是独立保存及验过的 targets；不要求它是接受行。$W_{is}=\sum_{a<\eta_i}b_{i,a,s}t^{\eta_i-1-a}$ 从全部实际接受行取。规范行 $u=H_j$ 有 $\deg u_i\le\eta_i$，其余式由原 answer·A=targets 全等式为零。设置
+$$
+ r_s=\mathbf1_{d_s=0}u_s+
+       \sum_i \left\lfloor u_i W_{is}/t^{\eta_i}\right\rfloor,\qquad
+            W_{is}=0\quad(d_s=0).
+$$
+这里取普通多项式除法的商，程序的 shift(-eta) 就是丢弃低于 eta 的项、再向下平移。取 $u_i$ 内的 $t^k$，乘积中的第 a 项在商中出现当且仅当 $a<k$，故 $rB=u$。零主次、零链、非循环商和最高允许次数均包括。新式不对原函数分子、分母、规范 H、真正 paired C 或后续 Artin 模作截断。
+
+紧边界的数据规模为 $L\#\{s:d_s>0\}$ 个原域系数，原 chain.A 已含这些数据。若 $M(d)$ 为一次度 d 多项式乘，则每条 H 行的全部回代需至多活动列数乘 $\sum_i O(M(\eta_i)+\eta_i)$，另加真实 $rB$、$rC$ 整积。没有旧 divide_into_rows 在每次消一个主单项时都重复复制、扫描和解码整个长行的二次长度开销。
+
+### 23.2 接口与完整门
+
+新实现只新增 original_krylov_boundary_rows.py。生产端在同一个 Public Actions 进程及原 prepare/bind 顺序，完成 quadratic.bind_original_returns() 后、启动任何 endpoint 以前调用一次 original_krylov_boundary_rows.bind()。它替换原 outer 模块的 projection_return 和 PairedSource 两个可调用对象。原 projected_pair_after_proof 函数体和读取其源码的四条标量快速路径保持同一版本。标量注入仍覆盖这两个原接口，调用签名保持兼容；无需更改原脚本的源码固定值。将新模块和软件检查的实际哈希加入新版本 source ledger；root 负责运行绑定、门及提交。
+
+完整矩阵初始 K、A、B 的全部行等式、answer·K=S 和 answer·A=targets 不变。新的阶段信息定位三角块、每八个 K·B 重建块、两个完整依赖验证、H 组装、原环每个 H→B 全积和反向包含、原 Y/X 的低权独立除法双返、源/外层的 rB 与 rC。两个独立 immutable H/B/C 仍分别从其实际 B、C 建完整域乘法算子。仍疾验原 rB=h，实际 rC 产生 x，原 require_outer_row 仍检查 mn/md 整系数、与独立旧图行比较及归入实际正 H。各反向包含归原完整 Hermite remainder。任何 plan 损坏都不能使非成员通过实际 rB=h 门。外场换环仅接受原素域的规范嵌入并用实际 coerce_map_from，不解释转写的整数编码为扩域元素。
+
+软件检查文本包含 $B=((t²,0,0),(0,t,0),(c,0,1))$，真实 $d=(2,1,0)$、$\eta=(0,1,2)$。$c$ 分别在素域及扩域取值，附块含非平凡原系数。每行与旧完整除法逐坐标比较并实核两个全积，同时检查单位理想、界内非成员、越界、真实素域嵌入。再在已绑定的新投影上运行原软件套件的 8 个两图比较和原 post-ideal / proper-subgraph 污染拒绝。此稿仅经文本和 AST 核对，软件实例须在公共 Actions 执行。
+
+部署副本仅在返回的完整 projection 回执增加实际边界行数、Y/X 返回及商长度元数据；不改上述算术。新公开软件同一进程中先付新边界的两域/零主次/零链/完整正反积，再通过绑定后的原八个完整双图和四个污染拒绝。实际结果另记录在 [v21软件及生产记录](../notes/2026-11-29-original-krylov-boundary-v21.md)。

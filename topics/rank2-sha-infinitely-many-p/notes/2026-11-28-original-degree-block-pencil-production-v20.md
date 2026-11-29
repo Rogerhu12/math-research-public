@@ -129,3 +129,13 @@ shell退出124，恰为21000秒时限；没有OOM证据，不将其写成内存�
 保全原门下可研究利用已接受Krylov边界给出完整商坐标，
 避免重复逐最高单项的长Popov除法。这个候选需完整证明和真实后继运行；
 本条没有宣称已运行，也不重跑同一v20。
+
+## 8. 同一真实日志的独立完整核验
+
+根与 arithmetic_ultra 独立对同一 job 逐字核验，UTF8（含BOM/LF）924307B、2295行，SHA仍3dbaa3b58825a06fdc84b1e5fe74c89550d64423d5f370bd039e0a486d10c049。
+16对RESULT/SHA（15名，其中COMPLETE_NATIVE_ROW两次）全部一致；对应哈希行列表1040B/SHA b9221449a325c8d1a08d6bb0bf792e23a029def80ee921b8b0845a78f8725fe0。
+103项实际运行source-map与103份实际源码字节全部相同，canonical15423B/SHA d8ca3c96707f00d6f5d68b06087f95c668cd7da547eda35f2d72573431688fc6。
+去stage的完整host manifest18563B/SHA 4c24114326d717299830857390d133aaeba39b1cdf091a7411594177f1281d10，99源码+4元数据；原95/40门仍在。
+运行环境508B/SHA b8fe46a2c1f4cd885f7a20952f8dcb0921ce66cd0b2bee4f567bb9f2c41b1926，真实before4/4/1→4/4/4、NumPy未载入、四凭据标记全false。
+绑定14936B/SHA cdfb714b4684b2bde6c25d0a4a9e3d07f5103ef6fe50fa8740521bbbbfb7693c。
+两个原F/P authenticated log/result与指定run43906594646/44714703201均相符。以上不填补未返回的最终whole shadow门；原最后无输出区间仍不能精确归因某一行。

@@ -34,3 +34,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R295§9：原双反导的全有限平坦函数、真theta迹及全部集中核成本
 
 真实有限平坦X、全有限处单生成商、固定theta提升及相容迹已付；集中核复端达平方根尺度，但3处指数成本及原整行抵消仍保留。 [同编号全文](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md)。
+
+### R1071§23：完整原Krylov边界卷积与全部H行的真实配对返回
+
+原接受商向量给每条canonical H的完整原坐标；实际rB、rC、两独立外图及反向包含保留。仅部署新公开软件，尚无实际新PASS。 [同编号全文](results/R1071-original-descended-pencils-and-complete-thick-pullbacks.md)。
