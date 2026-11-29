@@ -1,5 +1,7 @@
 # 结论索引
 
+- **五域全部严格辛CM同余层的准确最大值（已证明）**：[R1299](results/R1299-original-exact-full-CM-congruence-modulus-in-five-Heegner-fields.md)：五域在一个绝对但非显式p₀之后，F[m]≅A_d[m] iff m|2pg，且全部同构层可严格辛。DG真实proper方程排固定有限指数；同层唯一新形式+DY强不可约降层付变化r的任意幂（含p|g），Hermite有限域/全迹矩阵刚性单付4挠。d处同一四次好模型与整centralizer付2/3乘子；反向Tate惯性给准确gcd。仍允许g=1，非整原点未排。
+
 - **五域全部奇异常素数的准确集合（已证明）**：[R1298](results/R1298-original-complete-odd-exceptional-prime-set-in-five-Heegner-fields.md)：五域同一F的全部奇异常素数在原全部p>37范围都整除pg；p>5,000,001时恰为pg的奇素因子，全部同K/同CM表示。无有理同源给不可约，含r阶幺幂元即满GL₂，Tate逐分母迫r|2pg；r自为分母仅在r>37处消费R1/R2。d11原全p模3满；g=1仍允许只异常于原p。
 
 - **原全部辅助分母指数与十一域立方全排（已证明）**：[R1297](results/R1297-original-all-auxiliary-exponents-and-Heegner-eleven-cube-exclusion.md)：五域原F，g=gcd vℓB；p>5,000,001时所有素数r|g同时满足F[r]≅A_d[r]且r惰性。d²层降层、同层清Euler、RC去r与Sturm共同窗对变化r统一，含r=3/d；d11的3∤g对全部原p>37成立。P=rad_odd(pg)给−1分母模P、＋1真实π≡同sℓ(mod2P)及范数下界(d+1)P²−2P+1；r≥5严格辛。保g=1及变化惰性指标，不宣曲线已排。

@@ -590,3 +590,10 @@
 - 根逐式核两条不同固定线的真实transvection给全上下初等群，det满得到GL₂，含r3；自为分母的残余r因原R2先得r>37，才用R1分类，不对小r越界。每个真乘性处未分歧扭与tame惯性保全，gcd确为2pg；反向独立消费R1297。d11全部原p的模3满仅用R1297 §4，不挪用大p门。原g1单异常未排，未混入素数幂/素进结论；未执行数学程序。
 - 上一条R1297最终安全快进2865cbd3b37e61150d10ebc9648558d427cf063d，唯一父bfa405cfac7a23b40d2148dee9c857a2e236c74b于2026-11-29T02:57:34Z比对，两README/课题无差异。首次ref返回UNKNOWN后立即重读新head并重建，第二次success；完整经过在上一条。R1298候选blob1e8734a7681eacabf14bbf9444cf410acf0be332全文读核，只明示同CM断言的大p范围。H/open完整前态归档，H精简已有接口保边界。
 - 本push规则：CLI仍不可用；真实main 11e5ba6a4638d952e3d4152658750f920479ac5e（2026-11-29 03:02:28 UTC）与上一已推比较，两README/本课题无新增差异。七个本课题路径，以此head唯一父和force=false/expected_sha快进；拒绝即读新head重建，恢复补真实pull。总目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1299 全部有限严格辛CM同余层
+
+- 根亲读DG原Theorem2及proper定义、DY原Definition1/Theorem2/Remark3，逐项付(c4,B)=1、t≥2到绝对p界、固定有限新形式Norm差集合、p本身及r≥5强不可约。核模4时B平方才有惯性零、bounded-degree/ramification的Hermite有限性、全迹给两个群代数满矩阵映射同核及局部环inner，未取半单化替完整挠模。
+- 根核d处同一π=d^(1/4)的好模型、u比平方即四次幂与全部semilinear作用交换；Z_r[i]自由秩一给模r^e完整centralizer x+yi、2y=0，二主平方乘子亦保，CRT标记严格辛。反向逐Tate惯性给恰m|2pg。只改候选 §5“无理同源”为“无有理同源”；无数学程序执行。R1299原blob6311285ee9b882dd7ebeeb4293ea01fcd642fdd2。
+- 上一条R1298已安全快进96fda08d96b63a73f24c55fabdef5bbe0c346344，唯一父11e5ba6a4638d952e3d4152658750f920479ac5e于2026-11-29T03:02:28Z核，两README/课题无新增差异，无ref拒推。H/open完整前态另存，精简旧接口保全部未付门、公式和来源链。
+- 本push规则：CLI仍不可用；真实main 1034abe7beab04332e0955dd5f5c9134e7ddcd80（2026-11-29 03:08:14 UTC）与上一已推比较，两README/本课题无新增差异。七个本课题路径，以此head唯一父和force=false/expected_sha快进；拒绝即读新head重建，恢复补真实pull。总目标OPEN。

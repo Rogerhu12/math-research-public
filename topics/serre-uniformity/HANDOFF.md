@@ -8,27 +8,25 @@
 
 **公开两README已读提交：10b250895f1d37cce599baec8448ed43222963b4**（2026-11-29T02:26:38Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
-远端额外规则比对：11e5ba6a4638d952e3d4152658750f920479ac5e（2026-11-29 03:02:28 UTC；两README差异为空，非CLI pull）。
+远端额外规则比对：1034abe7beab04332e0955dd5f5c9134e7ddcd80（2026-11-29 03:08:14 UTC；两README差异为空，非CLI pull）。
 
 执行环境11-29约02:30Z再次unavailable，未能创建CLI进程；已授权Git数据接口暂逐条安全快进，非实际pull，恢复即补。历史partial clone在/tmp，原路径仍可用。root管main，代理只写candidate/blob；数学程序仅公开Actions。本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-exceptional-primes.md)、[最新open前态](open-archive-2026-11-29-before-exceptional-primes.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-full-CM-level.md)、[最新open前态](open-archive-2026-11-29-before-full-CM-level.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
 R1003/R1128保full N_ns；整j、变化K、小惯性等仍未全关。R1131–81原来源、全CM参考、43格及R1177尺度已付；R1175/76未执行。旧接口沿open/索引/前态，不重做；密度、有限窗或惰性CM均不代总目标。
 
-[R1292](results/R1292-original-small-class-exponent-branches-and-odd-class-quotient-growth.md)：full N且h>1时，预先固定r₀的expCl|3·2^r₀或expCl=5子支有绝对p界，无效但无条件。EV/属论给m·2^{r(ω(D)−1)}≫D^{1/6−ε}；m=D^{o(1)}时liminf r/logloglogp≥1/(3log2)。保h=1、变化r与其余增长类群，不以有限表代全域。
+[R1292](results/R1292-original-small-class-exponent-branches-and-odd-class-quotient-growth.md)：h>1且固定r₀的expCl|3·2^r₀或expCl=5有绝对非显式p界；小奇商时二部指数须随logloglogp增长。保h1、变化r及其它类群，完整常数沿文。
 
 ## O1：原两jet及真实p进位
 
-R1234/36/41原e=K₄=0恰T_N=T_m=0及N..5N+3零平台。R1247/48/51保所有carry、二级双极、T_N+D、W_N/p与调和纠正，不跨共振。旧WZ τ1/2无末shift、τ3超时、τ4未试；run/job及全部pins沿前态，不重跑。
+R1234/36/41原双零恰T_N=T_m=0及长零平台；R1247/48/51全部carry/二级双极/调和纠正保全。旧WZ τ1/2无末shift、τ3超时、τ4未试，pins沿前态，不重跑。
 
 R1278/84/86原同一P(V)与第二椭圆商保两jet全部相位/留数。Padé共同零仅界d≤⌊N/2⌋，未排d≥2；对角平方和及全非对角自相关仍共同待控。[R1289](results/R1289-original-Fourier-companion-low-pole-and-Cartier-square.md)在e=0给旁列极阶p−2和唯一deg C_A=N−1原函数，三个边值unit；K₄零恰第二指定极界原函数存在，未排存在。
 
-[R1294](results/R1294-original-two-Fourier-jets-on-one-Catalan-row.md)：原e与e=0分支K₄是同一Catalan行μ_r=binom(N+2r+1,r)/(4^r(2r+1))对g_r和H_r的单位倍读数。H由原反序b_r作一次一阶递推；C=2N+1，全部相对Frob及留数尺度保真。Gram det1和各槽unit不排共同零，继续真Racah/Casoratian。
-
-[R1296](results/R1296-original-Racah-half-step-derivative-and-forcing-at-the-marked-zero.md)：同一原谱G,H满足RG=λ_NG、(R−λ_N)H=F，完整恒等F(s)=−(G(s+1/2)−G(s−1/2))/(24As)。真中格全值由带权Lagrange给unit，两有限格以N个平方插值接合；原e=0时指定F(1/4)=−G(3/4)/(6A)必unit。该结论不等同H(1/4)非零，仍追第四端。
+[R1294](results/R1294-original-two-Fourier-jets-on-one-Catalan-row.md)/[R1296](results/R1296-original-Racah-half-step-derivative-and-forcing-at-the-marked-zero.md)：原e与e0时K₄是同一Catalan行对g_r/H_r的真实读数；谱RG=λ_NG、(R−λ_N)H=F，F(s)=−(G(s+1/2)−G(s−1/2))/(24As)。真中格全值unit，指定e0⇒F(1/4)unit，仍须H(1/4)非零；不能由Gram/各槽/forcing单位替代。完整递推及尺度沿两文，继续实际半臂Green/同源intertwiner。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 
@@ -57,6 +55,8 @@ R1288 Gaussian仅x̄=1/2与一quartic twist；除b≠0、Trb=q_p(2)=0外至多�
 [R1297](results/R1297-original-all-auxiliary-exponents-and-Heegner-eleven-cube-exclusion.md)：五域原F，g=gcd vℓB；p>5,000,001时所有素数r|g同时满足F[r]≅A_d[r]且r惰性。d²层降层、同层清Euler、RC去r与Sturm共同窗对变化r统一，含r=3/d；d11的3∤g对全部原p>37成立。P=rad_odd(pg)给−1分母模P、＋1真实π≡同sℓ(mod2P)及范数下界(d+1)P²−2P+1；r≥5严格辛。保g=1及变化惰性指标，不宣曲线已排。
 
 [R1298](results/R1298-original-complete-odd-exceptional-prime-set-in-five-Heegner-fields.md)：五域同一F的全部奇异常素数在原全部p>37范围都整除pg；p>5,000,001时恰为pg的奇素因子，全部同K/同CM表示。不可约/幺幂元及逐Tate惯性付必要性；自分母r先界>37才用R1。d11原全p模3满；g=1仍允许只异常于原p。
+
+[R1299](results/R1299-original-exact-full-CM-congruence-modulus-in-five-Heegner-fields.md)：五域在一个绝对但非显式p₀之后，F[m]≅A_d[m] iff m|2pg，且全部同构层可严格辛。DG排固定例外、DY付变化奇幂（含p|g）、全迹刚性付4挠；d处共同好模型付全部严格辛，反向Tate锁gcd。仍允许g=1，非整原点未排。
 
 ## O4：actual格、完整MW和指定CM盘
 
