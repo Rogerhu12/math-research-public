@@ -28,6 +28,6 @@ root于2026-11-29T12:18:43.722383+00:00在公共Actions临时partial sparse clon
 <!--run115-nonplanar-arclength-counterdwells-->115 [实测](notes/run115-nonplanar-arclength-counterdwells-46251774404-1.json) 双README真pull 23b28c94c5f27e5ced84ba7d3a99aadccf9db260
 <!--run119-symmetric-tail-physical-extreme-gram-->119 [实测](notes/run119-symmetric-tail-physical-extreme-gram-46257008692-1.json) 双README真pull bd2ed900302a1b09527f217fb96cd02ce8c0f3fd
 <!--run118-signed-return-positive-island-spheres-->118 [实测](notes/run118-signed-return-positive-island-spheres-46260937449-1.json) 双README真pull 92274db2fc44164ec872a5cadd8c7d71f9c5261e
-<!--run116-signed-area-normal-spheres-->116 [实测](notes/run116-signed-area-normal-spheres-46255233533-1.json) 双README真pull b49898338d398df2dbb07fe30c8008fc1243754d
 <!--run100-screened-physical-two-rim-tori-->100 [实测](notes/run100-screened-physical-two-rim-tori-46234388745-1.json) 双README真pull c9dd1859c02c0b292c005765920c15cf9a58fdcb
 <!--run104-real-marked-area-and-shear-->104 [实测](notes/run104-real-marked-area-and-shear-46239025509-1.json) 双README真pull bd18df2a497c43c6a2dba303b95cab3294d0ed80
+<!--run116-signed-area-normal-spheres-->116 [实测](notes/run116-signed-area-normal-spheres-46255233533-1.json) 双README真pull c28b5d9c53000e7a2168881aadeb98bb60c32c95
