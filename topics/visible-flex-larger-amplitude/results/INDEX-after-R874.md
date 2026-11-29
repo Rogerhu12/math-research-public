@@ -47,3 +47,5 @@
 ## Run97：原全宽五弧任务的完整预算修复重跑
 
 [完整31科学输入与原18阶段/三冻结/207相21网](../computations/run97-repaired-mixed-type-whole-width-cauchy-delivery.json)。原93真实终态已存；97仅依原真实错误修复：角微分矩阵与5点宽数组分名、两向输运费用稳定log形式/正确零率极限、非正有限密度或逆弧长速度保真实失败、非有限报告明确路径与IEEE类别并保持严格JSON。六端正矩凸包、真实曲率/Gram和全.17预约不放宽。未从旧run补坐标或验证，整个原任务独立开始；发布时actual run未知。
+
+- **Run63 原host终态**：[完整记录](../notes/2026-11-29-run63-original-continuation-host-terminal-and-return-scope.json)，46200722433/1 job141152068559于05:20:40Z cancelled；原PID2564退出码未知，科学step仍in_progress/null。仅新zero-paired八区间stage11完整20762B身份；12–15及paired/shift两完整末场未返回。末公开05:19:18Z，checkpoint metadata不含可恢复坐标；原完整源参/预算均保。
