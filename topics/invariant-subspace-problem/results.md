@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜已证明：三邻非零矩AB零边轨道的共同邻点c=1/2整面为空。** [四条原mean直接排除](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-AB-zero-common-neighbor-half-weight-exclusion.md)：全原二阶矩身份8Q2=τE先完整推导；c半权时EC=2d(L−Rμs)、ED=−2RQ−2Rμs+L，且Q2=EC/4−dRQ/2。旧d/R/s/t单位给Q/μ的显示原组合，最终1=(2/R)[(1+(1−2μ)/t)μ+2Q/t]返全厚度常数。不是AD0轨道、不需未知节点导数逆；c−1/2现付，c1/其余AB0未闭，无数学执行。
+
 - **2026-11-29｜已证明：整个AD零边图的原二阶矩单位及第四均值精确尺度恢复。** [AD0原ED与全部行和](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-AD-zero-second-moment-units-and-last-mean-scale-recovery.md)：t=1由真D二次和ED返−2eb²；完整矩身份付Q及p2−μ²，原P/B身份再付b+c、b+c−1。未删项ED因式2Q[−R(1−t)+2e(aα(1−t)+c)]支付新分母并唯一恢复e；ax=R/2−cu、ay=t(R/2+bu)、F=μ/2与全部原行和准确成立。μ和x/y不取逆，其余原mean/节点/物理保，不是整AD0空性；无数学执行。
 
 - **2026-11-29｜已证明：unit211整个a=h=0、t单位原图上的Θ_B为单位。** [完整PB/NB及四真mean返回](results/R150-appendix-unit211-h-zero-a-zero-complete-means-original-Theta-unit.md)：Θ0先由原q付款κ/s，E1+cEC给κ(1+2c)=1；ρ=−1/c下原Θ/PB给显示二次Q/一次L及精确长除，两个普通身份付纯权R/Xlin而不倒未知D。完整E0−cκEC和J分解返s²0，再用原q=κs的单位矛盾合成1。全过程保同点、厚度、全部ρ根且无需NV头额外零条件；不支付2X+t/U全图单位，无数学执行。

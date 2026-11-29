@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-AD0-scale-3580-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-AB0-half-3585-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴，degree2闭；三邻m≠0经3560余K4及单缺边两轨道。新[整AD0原ED尺度恢复](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-AD-zero-second-moment-units-and-last-mean-scale-recovery.md)付t−1、b+c、b+c−1、Q、p2−μ²；原恒等(1−t)B+t(b+c)P′/3=cP及ED双向消e，给F=μ/2、三行和，μ零面保。续其余mean/C、AB0/K4。四邻star/matching/path b=c、全1/4及三半权面/中心三线已闭（3570）；一般双等权/双半权、line+conic/节点/光滑、三邻m0及全部物理仍开。
+1. rankH4余211/1⁴，degree2闭；三邻m≠0余K4及单缺边两轨道。整AD0由3580真ED恢复F=μ/2；新[AB0的c=1/2整面排除](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-AB-zero-common-neighbor-half-weight-exclusion.md)用原Q2=τE/8及EC/ED显示组合付Q/μ，终端只倒旧d/R/s/t，保厚度。该图c−1/2unit而c1仍开；续完整原mean/D/C。四邻star/matching/path b=c及全1/4/三半权面、几何三线闭（3570）；其余权图/三邻m0/全物理继续。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
