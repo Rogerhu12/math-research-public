@@ -8,14 +8,14 @@
 
 18:14:31 UTC双库真实partial/sparse clone及pull（run46294077191/job141443970568）：公1cbe32aafb3d4320e8aca33a73c4884e5b90392e；私742d4cc08640ed670d16a12c8d669d9b72e7d499。三README未变，QUEUE6b06f613364ff4429e308359886fefc02b375ba1认领匹配；原认领bcba8eadc56ebae21d4c3a5311c2940dfbe8fb2a为“进行中（Astra-held10-f9f458c8-20261129 / 2026-11-29）；在math-research-public”。前次17:30完整头保log/前版H；下一双库真pull≤19:05 UTC。
 
-原生Git发布每次真pull --rebase并核双README。最新18:43 job141452406311读92c65de87a3715febc53bc3dcd8a6d7c2c9d745d→push 557788315795a18315ea3cadc341d72eba40c819，两README未变。17:50、18:05、18:11、18:14、18:20、18:25、18:30、18:33、18:35、18:39的完整实际读头/发布头已在log及前版H逐条保存。
+原生Git发布每次真pull --rebase并核双README。最新18:45 job141453055465读17c29946d546453bf4ccf94b7e05f06ce0cb1774→push 4dc375bdb2514ef199a8f75163a67d4ca635373f，两README未变。各次完整实际读头/发布头保log及前版H。
 候选只含本题小文本，独立分支实际git pull --rebase/正常push、遇非快进循环；仅删除本次成功临时分支。使用已有secret，非用户PAT。
 
 13:26本地执行器失联，18:06子代理短暂exec成功后18:07根exec又transport disconnected/环境unavailable。没有完成本地恢复pull；远端pull不更新旧工作树，也不抹去旧本地每小时同步缺口。根§8允许小文本connector建立审定候选，API读取不冒pull。最后本地公pull 1a397bdfeb254adc879f8eab3cb9b51b8fe112d5；私12:31:04为5f8c42b46764ecf1373acfd361b272fb523bb660。稳定恢复后先保护未推源，再两库rebase/规则差异/QUEUE。
 
 公/workspace/library-files/held10-f9f458c8-public-worktree；symlink /workspace/scratch/f9f458c83d56/math-research-public；私/workspace/library-files/held10-f9f458c8-private-sync；gitdir同层held10-f9f458c8-git-storage/{public,private}.git。
 ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129。
-所有更早读头/SHA/细节保于[bd851f版H](https://github.com/Rogerhu12/math-research-public/blob/bd851f27d634874641509d6b2f77e171cb39005c/topics/visible-flex-held-10pct/HANDOFF.md)及递归历史，不撤销已登记结果，不重推旧d648f55。
+所有更早读头/SHA/细节保于[bd851f版H](https://github.com/Rogerhu12/math-research-public/blob/bd851f27d634874641509d6b2f77e171cb39005c/topics/visible-flex-held-10pct/HANDOFF.md)及[4dc375前版H](https://github.com/Rogerhu12/math-research-public/blob/4dc375bdb2514ef199a8f75163a67d4ca635373f/topics/visible-flex-held-10pct/HANDOFF.md)和递归历史，不撤销已登记结果，不重推旧d648f55。
 
 ## 完成门
 
@@ -28,24 +28,27 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129。
 |S58真锚续算|46285735179 / 141417905752|从原pending完整场原Newton继续|
 |普通22项G旧profile|46273797779 / 141380363059|原Gwarm→目标→真DN/fixed继续|
 |q20新4×16|46289401719 / 141430044877|prepare通过，原全H Newton继续|
-|slow36 G=.001三阶|46293277778 / solve141441783304|prepare141441458291成功，真accepted已到G=.00365315；只读141445858871自核前5个全部原门|
+|slow36 G=.001三阶|46293277778 / solve141441783304|prepare141441458291成功，真accepted至少8锚；只读141451546027自核前7个原全门|
 |slow36 G=.012严格接受|46293783400 / native141444114130|1044点/原RMS1.986307609e−7、metric5.417096144e−9，accepted_gauge真过；继续>.012|
 |S58完整场转S36|46294077287 / solve141444077480|prepare141443971316成功，λ=.04986154854129945原完整Newton已启动|
 |S36云端终态|46261793947 / 141342917886|17:37 timeout，零新接受，保artifact15321702704|
 |q20原2×32终态|46275715895 / 141386404967|post60 3.297823521e−9，幂fallback2.945687983e−8；均未过1e−9|
 |q20原post60续接|46295604065 / 141448807610|旧两返回prepare141448755985真过；首全6960行norm逐位闸后原64步已启|
 |slow36双严格锚|46295922171 / 141449756117|从实际G=.001/.012完整两场起步，首新G=.014，原全门/真DN/fixed已启动|
+|新固定双共振profile|发布后待原run/job|完整二阶初场与原M24/73态/24自由量/97BC入口就绪，尚无新Newton接受|
 |slow36 G=.012终态|46283203558 / 141410022791|4904点/RMS3.524332784e−7，未过2e−7|
 
 [S58完整接受](notes/2026-11-29-f9f458c8-native-s58-accepted-resume.md)：λ=.03484046310055957、M48、1208点、RMS1.986036730732566e−7、metric2.0307854210974214e−9、BC2.090273146715016e−19、δ=.06809649808298174。artifact15318979140保真完整场，后pendingλ=.05226069465 raw8b36bd00b2aa8d379c5d475725c4dd6a799c61cb3a4b2606d11183eded8ce073；不重做旧六阶段。
 
-[G=.012严格原生锚](notes/2026-11-29-f9f458c8-native-g012-strict-anchor.md)已真通过：原完整job141444114130/status0/solver_success及accepted_gauge均真，1044点、RMS1.9863076089257042e−7、BC2.976255002814948e−19、metric5.417096143941253e−9，δ=.0749145709714931。全24p/物理a相对旧4904场不变；raw f3e660801e9ed03ace14929ebe7256dda8d81e31307e4182a19c3700edf37af0，run97697332b97095f68b677fab9642b4fd12b9f6f8291618e35829470ce5317d1f，完整artifact15322504938。下一从此真场到G>.012，不重做这个接受点。
+[G=.012严格原生锚](notes/2026-11-29-f9f458c8-native-g012-strict-anchor.md)真过原job141444114130/status0/solver_success和accepted_gauge：1044点、RMS1.9863076089257042e−7、BC2.976255002814948e−19、metric5.417096143941253e−9，δ=.0749145709714931。全24p/物理a相对旧4904不变；完整raw/run/physical及artifact15322504938在note。只从真场继续更高G。
 
 原4904未接受场到1044原严格接受的完整链保于上note与[初始回执](notes/2026-11-29-f9f458c8-numeric-slow36-g012-4904-return.json)。四个局部区保p/区外场及97BC，全部原五点真改善后才原Newton；不要重跑原415初场，也不把prepare冒接受。
 
-[G=.001完整三阶入口](notes/2026-11-29-f9f458c8-native-cubic-launch.md)：原baseδ=.0645，qsc/warp=.012，原M24/73场/24参数/97BC。V8原415点RMS5.64899716e−5，细分45父格至542点预测1.84295248e−7；根已读native prepare真全541格RMS1.8429540833609862e−7、weighted97 6.279440403677999e−12、physical24 1.2558880807356e−13；其本身非Newton接受。随后真accepted小artifact15322782418/15322294327对应G=.001/.0014，完整精度和24a待只读展开，首全场15322129142已保。每真接受即时3日小artifact，首接受另保完整场；继续G=.1422→真DN→同g精化。
+[G=.001完整三阶入口](notes/2026-11-29-f9f458c8-native-cubic-launch.md)的原生prepare与原415→542全格RMS/97BC证据已付且保持可复算。五个真接受全24a/p/scale已永久保存；只读141451546027又核到第7锚G=.006775365875000002/RMS1.9793954433098395e−7。其后官方小回执显示第8到约.00919674393；先读实际完整精度再写全部控制。继续G=.1422→真DN→同g精化，原prepare不冒接受。
 
 旧s18全BVP run46281569432为3727点/RMS163.633、未接受，保artifact15318353752；旧slow36冷/Gwarm全部失败见[note](notes/2026-11-29-f9f458c8-native-slow36-cold-return.md)。这些输入不重跑。
+
+[新固定有理双共振轮廓](notes/2026-11-29-f9f458c8-math-double-resonance.md)只改变真实下降四段，保原上升/端口/桥；独立定位m3/m9共同线性共振与全部0/6/12/18二阶。原全场输入初设a9/G=.15，全部23高控制在Newton自由；固定v的非线性份额不能由初猜保证。新profile须重付实际全图/固定g，原R120路径照常继续。
 
 ## 本地不可丢弃状态
 

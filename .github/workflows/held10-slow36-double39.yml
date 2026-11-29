@@ -1,0 +1,184 @@
+name: Held10 original physical double resonance at G=.001
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/held10-slow36-double39.yml'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-native-double39
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: 22dbd1d98d8af6a4a7bbc97aafb6eff8e7a4bbec
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-held-10pct
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read both rule files and recover immutable numerical sources
+        run: |
+          python -m pip install numpy==2.3.5 scipy==1.17.0
+          python - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+          topic = Path(os.environ["TOPIC"])
+          manifest = topic/"scripts/nonlinear_tail/m3_coupled_seed_deliverable/m3_source_recovery_manifest.json"
+          revisions = {r["revision"] for r in json.loads(manifest.read_text())["files"]}
+          for rev in sorted(revisions | {os.environ["RULES_READ"]}):
+              subprocess.run(["git","fetch","--depth=1","--filter=blob:none","--no-tags","origin",rev],check=True)
+          PY
+          rules="$RUNNER_TEMP/dual39-rules"
+          git worktree add --detach --no-checkout "$rules" HEAD
+          git -C "$rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+          git -C "$rules" checkout --detach HEAD
+          git -C "$rules" pull --rebase origin main
+          git -C "$rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git -C "$rules" rev-parse HEAD >> "$RUNNER_TEMP/dual39-rule-heads.txt"
+          git -C "$rules" rev-parse HEAD
+          python -m py_compile "$TOPIC/scripts/resume_f9f458c8_double39.py" "$TOPIC/scripts/geometry_f9f458c8_double_resonant_seed.py"
+      - name: Recover the original prefix implementation
+        run: |
+          work="$RUNNER_TEMP/dual39-physics"
+          mkdir "$work"
+          python "$TOPIC/scripts/nonlinear_tail/m3_coupled_seed_deliverable/recover_m3_source.py" --repo "$GITHUB_WORKSPACE" --dest "$work/recovered-source"
+          python "$TOPIC/scripts/nonlinear_tail/m3_sparse_shooting_deliverable/make_sparse_source.py" --source-recovery "$work/recovered-source" --dest "$work/runtime-source"
+          python "$TOPIC/scripts/resume_m3/multistage_flat_profile.py" --source-topic "$work/runtime-source/bundle/topics/visible-flexible-closed-surface" --dest "$work/multistage-source"
+      - name: Restore the original physical cut and coordinate chart
+        uses: actions/download-artifact@v4
+        with:
+          name: held10-slow36-cubic-seed-46293277778-1
+          run-id: 46293277778
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/shared-reference
+      - name: Evaluate the new meridian and free M24 mixed-mode input on its original mesh and all refined cells
+        run: |
+          python -u "$TOPIC/scripts/resume_f9f458c8_double39.py" prepare --work "$RUNNER_TEMP/dual39-physics" --reference "$RUNNER_TEMP/shared-reference" --field "$RUNNER_TEMP/dual39-native-field"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-dual39-native-input-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/dual39-native-field
+          retention-days: 3
+          if-no-files-found: warn
+  original:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 335
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: 22dbd1d98d8af6a4a7bbc97aafb6eff8e7a4bbec
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-held-10pct
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read both rule files and recover immutable numerical sources
+        run: |
+          python -m pip install numpy==2.3.5 scipy==1.17.0
+          python - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+          topic = Path(os.environ["TOPIC"])
+          manifest = topic/"scripts/nonlinear_tail/m3_coupled_seed_deliverable/m3_source_recovery_manifest.json"
+          revisions = {r["revision"] for r in json.loads(manifest.read_text())["files"]}
+          for rev in sorted(revisions | {os.environ["RULES_READ"]}):
+              subprocess.run(["git","fetch","--depth=1","--filter=blob:none","--no-tags","origin",rev],check=True)
+          PY
+          rules="$RUNNER_TEMP/dual39-rules"
+          git worktree add --detach --no-checkout "$rules" HEAD
+          git -C "$rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+          git -C "$rules" checkout --detach HEAD
+          git -C "$rules" pull --rebase origin main
+          git -C "$rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git -C "$rules" rev-parse HEAD >> "$RUNNER_TEMP/dual39-rule-heads.txt"
+          git -C "$rules" rev-parse HEAD
+          python -m py_compile "$TOPIC/scripts/resume_f9f458c8_double39.py" "$TOPIC/scripts/geometry_f9f458c8_double_resonant_seed.py"
+      - name: Recover the original prefix implementation
+        run: |
+          work="$RUNNER_TEMP/dual39-physics"
+          mkdir "$work"
+          python "$TOPIC/scripts/nonlinear_tail/m3_coupled_seed_deliverable/recover_m3_source.py" --repo "$GITHUB_WORKSPACE" --dest "$work/recovered-source"
+          python "$TOPIC/scripts/nonlinear_tail/m3_sparse_shooting_deliverable/make_sparse_source.py" --source-recovery "$work/recovered-source" --dest "$work/runtime-source"
+          python "$TOPIC/scripts/resume_m3/multistage_flat_profile.py" --source-topic "$work/runtime-source/bundle/topics/visible-flexible-closed-surface" --dest "$work/multistage-source"
+      - uses: actions/download-artifact@v4
+        with:
+          name: held10-dual39-native-input-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/dual39-native-field
+      - name: Solve the original complete M24 design with all 24 unknown controls
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/dual39-physics"
+          field="$RUNNER_TEMP/dual39-native-field"
+          export DUAL_FIELD="$field"
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,json,os
+          f=Path(os.environ["DUAL_FIELD"])
+          r=json.loads((f/"double39-input.json").read_text())
+          for key,name in (("raw_sha256","initial.npz"),("base_profile_sha256","double-resonance-profile.json"),("chart_sha256","chart.json"),("port_sha256","linear-port.json")):
+              if hashlib.sha256((f/name).read_bytes()).hexdigest()!=r[key]:
+                  raise ValueError("Native complete scientific input changed")
+          PY
+          setsid --wait timeout --kill-after=30s 295m python -u "$TOPIC/scripts/resume_f9f458c8_gauge_run.py" "$field/command.json" "$field/initial.npz" "$work/returned" &
+          science=$!
+          (
+            while sleep 3000; do
+              rules="$RUNNER_TEMP/dual39-rules"
+              if ! git -C "$rules" pull --rebase origin main || ! git -C "$rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"; then
+                kill -TERM -- "-$science" 2>/dev/null || true
+                exit 1
+              fi
+              git -C "$rules" rev-parse HEAD
+            done
+          ) &
+          watcher=$!
+          trap 'kill "$watcher" 2>/dev/null || true' EXIT
+          wait "$science"
+      - name: Read the original solver, independent physical audit and complete free controls
+        if: always()
+        run: |
+          python -u "$TOPIC/scripts/resume_f9f458c8_double39.py" summary --work "$RUNNER_TEMP/dual39-physics" --field "$RUNNER_TEMP/dual39-native-field" --repo "$GITHUB_WORKSPACE"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-dual39-native-return-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/dual39-physics/return-scalars.json
+            ${{ runner.temp }}/dual39-physics/last-nodal/
+            ${{ runner.temp }}/dual39-physics/returned/core-config.json
+            ${{ runner.temp }}/dual39-physics/returned/linear-events.jsonl
+            ${{ runner.temp }}/dual39-physics/returned/linear-solves.jsonl
+            ${{ runner.temp }}/dual39-physics/returned/original-prefix/run.json
+            ${{ runner.temp }}/dual39-physics/returned/original-prefix/inner-00.npz
+            ${{ runner.temp }}/dual39-physics/returned/original-prefix/physical.npz
+            ${{ runner.temp }}/dual39-physics/returned/original-prefix/gauge-first-boundary.json
+          retention-days: 3
+          if-no-files-found: warn

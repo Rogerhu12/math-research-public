@@ -594,3 +594,10 @@ read-g001只做最小branches:[main]过滤并修正slow36为径向物理profile�
 [原s18与同物理输入低模初值的曲率比较](notes/2026-11-29-f9f458c8-math-real-planar-meridian-curvature.md)保存三层实际完整Cartesian两jet计算：原峰18.80581→18.85036，新权重11.60059→11.66170，但相对metric仍.69340/.55491，两个均未是原BVP解。它说明R124的C0直径/距离对照不能继承reach；有限采样/差分绝不充连续几何证书。当前真实G分支不为此重跑初场。
 
 上次原生发布job141452406311实际pull92c65de87a3715febc53bc3dcd8a6d7c2c9d745d→push557788315795a18315ea3cadc341d72eba40c819，双README未变。H措辞明确最终目标需要非零负变差V_-，并非泛指正变差。
+
+
+## 2026-11-29 18:58 UTC — 固定有理新下降轮廓的双线性共振和全二阶原入口
+
+[独立公式、分层数值、严格参考几何适用范围](notes/2026-11-29-f9f458c8-math-double-resonance.md)及MJS/JSON/Python全源已保存。原R120上升不动，新四段下降v=7227863/125000000、u=2833759151/5750000000严格满足原总降程；两条真实原port射线在δ≈.07381544581共同近共振。全部二阶0/6/12/18含材料弧长核修正；初猜a9/G=.15全部高参数在原Newton自由。有限ODE/新种子不冒非线性分支、闭图或同g收敛。原入口与主代理独立审计保73态/24p/97BC、原RMS/物理BC/独立metric与输入/源SHA。已安排新固定profile原生prepare及一次全BVP；真实job/返回后继补记。
+
+前一曲率诊断实际native发布job141453055465：真pull读取17c29946d546453bf4ccf94b7e05f06ce0cb1774，正常push 4dc375bdb2514ef199a8f75163a67d4ca635373f；根/题README仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/35d9acd0fe2eb3c1d411383c804ee23dc8b44266。本次同时触发双仓真实pull/QUEUE认领核对，尚未冒称已完成。
