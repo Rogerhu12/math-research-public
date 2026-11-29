@@ -357,3 +357,5 @@
 - [R913｜两完整原merit与14真观测门的有限可行方向；实际两壳验收与全域证明仍须分别完成](results/R913-bounded-simultaneous-descent-of-two-actual-shell-merits-under-all-fourteen-observed-limits.md)
 
 - [R908｜四独立补偿特征缝、整个两材料同距非全等盘与真实全外圈六迹（外桥仍开）](results/R908-four-free-characteristic-seams-and-noncongruent-complete-isometric-disks.md)
+
+- [R922｜原硬圈与正K整回转的精确符号冲突；新的完整同号折翼、整壳几何及固定小弯全回转误差界](results/R922-opposite-curvature-on-the-frozen-rim-and-a-single-sign-whole-folded-wing.md)
