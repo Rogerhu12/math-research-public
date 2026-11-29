@@ -12,8 +12,8 @@
 ## 实际同步与执行器
 
 最新成功实际 pull --rebase（2026-11-29）：
-- 公开22:28:47 UTC，main d0a96a30d79a71ae74caf1770e3e669d3aac5b89。
-- 私库22:28:42 UTC，main dff97c3e14489a75756b3228df9cac7eb4f9a335。
+- 公开22:29:47 UTC，main 241b7076a2bf03afc4ad9f4bcfdee7bdc560dea9。
+- 私库22:29:58 UTC，main 90086f75f0a8c801087c8350607f0b1f5e4c17b6。
 四 README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；差异空，QUEUE正确。
 22:13两临时树再次被执行环境重置；重新部分克隆并实际pull。当前 /dev/shm/rank2-public-worktree-20261129-2214、rank2-private-worktree-20261129-2214，.git各在树内，根两链接同步。blob:none/单main/64历史、cone+sparse-index；公开本题 results/notes 及父级文本。未删除别人文件。根8备用API不计pull，CLI可用就用CLI。恢复史见[记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。根checkpoints保发表脚本、来源、哈希；tmpfs亦可能重置。
 
@@ -58,3 +58,6 @@ R1079全Cartan原完整c_b(qr)、固定有限族、原E17同一m_p∈p³、R295�
 
 
 [R1083：四次中点真局部型与完整本位排除](results/R1083-quartic-middle-type-and-full-self-prime-exclusion.md)：真middle首腿在全GL₂(Fq)框架固定，非平凡两CM类型不对偶；全Weil组件transfer严格杀中点上层。逐原fine flag端点是同一Frob作用，故原Y_q的大素数部分0，阶素支撑限于固定有限集。仅关闭本位读数，未杀全域endpoint导数。
+
+
+[R1080：正则split首素数的真首导数桥](results/R1080-regular-split-first-ring-class-derivative.md)：对q≡1 modp且Fq−1可逆的真实首层，b_q≠0仍推出通常全Sha[p∞]=0；q处整个H¹=0，单位q面用实际0-cochain校正及virtual第三下降支付。未证明该b_q非零。

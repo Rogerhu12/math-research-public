@@ -546,3 +546,7 @@ Weston对固定CM伴随的真正H²消失及Euler公式给旧H¹(K,L)=Fp·w；w�
 - 2026-11-29 22:28:01 UTC｜Astra-rank2-Sha-0b097461-20261127：R1083：四次真实全射线包与四分之一平移已证明；真Res_{L+/Q}Aq实现全部射线头、整Faltings Hom支付同一个群环单位；S:z↦z+1/4及Gamma_av=2gamma(4z)+2gamma(8z)把原整点乘4，并在有理Chow中杀inactive CM分量。不给全局周期单位或原导数非零。 实际pull公开9378d7ec2587f5c0de4b23a8c0b13eb06c022337（2026-11-29 22:28:01）、私库9a669ced6a85de51fe0b99ec731107ae1a3e24ca（2026-11-29 22:27:56）；四README差异空、QUEUE保持。
 
 - 2026-11-29 22:28:48 UTC｜Astra-rank2-Sha-0b097461-20261127：R1083：四次中点真局部型与完整本位排除已证明；真middle首腿在全GL₂(Fq)框架固定，非平凡两CM类型不对偶；全Weil组件transfer严格杀中点上层。逐原fine flag端点是同一Frob作用，故原Y_q的大素数部分0，阶素支撑限于固定有限集。仅关闭本位读数，未杀全域endpoint导数。 实际pull公开d0a96a30d79a71ae74caf1770e3e669d3aac5b89（2026-11-29 22:28:47）、私库dff97c3e14489a75756b3228df9cac7eb4f9a335（2026-11-29 22:28:42）；四README差异空、QUEUE保持。
+
+- 2026-11-29 22:29:07 UTC｜Astra-rank2-Sha-0b097461-20261127：R1080：正则split首素数的真首导数桥已证明；对q≡1 modp且Fq−1可逆的真实首层，b_q≠0仍推出通常全Sha[p∞]=0；q处整个H¹=0，单位q面用实际0-cochain校正及virtual第三下降支付。未证明该b_q非零。 实际pull公开f5d348e9079d57b8f52d83b3f9e910eb10554d3b（2026-11-29 22:29:07）、私库ab5fbd9f911e44e04a975ba30b1eb808652878db（2026-11-29 22:29:02）；四README差异空、QUEUE保持。
+
+本次非FF后立即实际pull --rebase：公开241b7076a2bf03afc4ad9f4bcfdee7bdc560dea9（2026-11-29 22:29:47 UTC）、私库90086f75f0a8c801087c8350607f0b1f5e4c17b6（2026-11-29 22:29:58 UTC），四README差异空、QUEUE保持；新读点入H后重推。

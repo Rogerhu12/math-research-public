@@ -164,3 +164,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1083：四次中点真局部型与完整本位排除已证明**：真middle首腿在全GL₂(Fq)框架固定，非平凡两CM类型不对偶；全Weil组件transfer严格杀中点上层。逐原fine flag端点是同一Frob作用，故原Y_q的大素数部分0，阶素支撑限于固定有限集。仅关闭本位读数，未杀全域endpoint导数。 [完整证明](results/R1083-quartic-middle-type-and-full-self-prime-exclusion.md)。
+
+
+**R1080：正则split首素数的真首导数桥已证明**：对q≡1 modp且Fq−1可逆的真实首层，b_q≠0仍推出通常全Sha[p∞]=0；q处整个H¹=0，单位q面用实际0-cochain校正及virtual第三下降支付。未证明该b_q非零。 [完整证明](results/R1080-regular-split-first-ring-class-derivative.md)。
