@@ -1,0 +1,96 @@
+name: Held10 q20 exact input update propagation
+
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-q20-input-quantization.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: held10-f9f458c8-q20-exact-input-quantization
+  cancel-in-progress: false
+
+jobs:
+  measure-input-rounding:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: 95fdfd3413434c413a493f5b29f6d5229c045b60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-held-10pct
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: held10-mode-two-q20-46270725167-1
+          github-token: ${{ github.token }}
+          run-id: 46270725167
+          path: ${{ runner.temp }}/q20-input
+      - uses: actions/download-artifact@v4
+        with:
+          name: held10-q20-trials-46282373186-1
+          github-token: ${{ github.token }}
+          run-id: 46282373186
+          path: ${{ runner.temp }}/q20-previous-trials
+      - name: Read both rule files and restore the actual worker and its numerical sources
+        run: |
+          set -euo pipefail
+          scripts="$TOPIC/scripts"
+          coupling="$scripts/nonlinear_tail/adaptive_coupled_seed_deliverable"
+          python - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+          scripts = Path(os.environ["TOPIC"])/"scripts"
+          manifests = [scripts/"prefix_recovery_manifest.json", scripts/"smallcut_manifest_patch.json",
+                       scripts/"nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json"]
+          revisions = {row["revision"] for m in manifests for row in json.loads(m.read_text())["files"]}
+          for revision in sorted(revisions | {os.environ["RULES_READ"]}):
+              subprocess.run(["git","fetch","--depth=1","--filter=blob:none","--no-tags","origin",revision], check=True)
+          PY
+          rules="$RUNNER_TEMP/q20-direction-rules"
+          git worktree add --detach --no-checkout "$rules" HEAD
+          git -C "$rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+          git -C "$rules" checkout --detach HEAD
+          git -C "$rules" pull --rebase origin main
+          git -C "$rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          cat "$rules/README.md" "$rules/$TOPIC/README.md" >/dev/null
+          git -C "$rules" rev-parse HEAD >> "$RUNNER_TEMP/q20-direction-rule-heads.txt"
+          node --check "$scripts/resume_f9f458c8_q20_check_direction.mjs"
+          python "$scripts/recover_prefix.py" --repo "$GITHUB_WORKSPACE" --dest "$RUNNER_TEMP/q20-recovered" --endpoints
+          python "$coupling/recover_sources.py" --repo "$GITHUB_WORKSPACE" --output "$RUNNER_TEMP/q20-recovered"
+      - name: Measure the propagated input rounding against saved nonlinear trial residuals
+        run: |
+          set -euo pipefail
+          input="$RUNNER_TEMP/q20-input/q20-actual-coupled"
+          node "$TOPIC/scripts/resume_f9f458c8_q20_check_direction.mjs" \
+            --source-topic "$RUNNER_TEMP/q20-recovered/bundle/topics/visible-flexible-closed-surface" \
+            --response "$input/response_0001.json.gz" \
+            --iteration "$input/iteration-recovery.json.gz" \
+            --output "$RUNNER_TEMP/q20-direction.json" --quantization-report "$RUNNER_TEMP/q20-previous-trials/q20-direction.json"
+      - name: Record final rule read
+        if: always()
+        run: |
+          set -euo pipefail
+          rules="$RUNNER_TEMP/q20-direction-rules"
+          git -C "$rules" pull --rebase origin main
+          git -C "$rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          cat "$rules/README.md" "$rules/$TOPIC/README.md" >/dev/null
+          git -C "$rules" rev-parse HEAD >> "$RUNNER_TEMP/q20-direction-rule-heads.txt"
+          cat "$RUNNER_TEMP/q20-direction-rule-heads.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-q20-input-quantization-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/q20-direction.json
+            ${{ runner.temp }}/q20-direction-rule-heads.txt
+          retention-days: 3
+          if-no-files-found: warn

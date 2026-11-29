@@ -65,3 +65,11 @@ run46282373186/job141407234582真实成功，source092e5b2bb29904d547a4c34a9785d
 run46283906948/job141412042412在原general_root_tail_momentum模块身份检查时拒绝，尚未产生科学评价。额外记录内部backtrack序列曾改动该临时模块字节，原pinner正确指出Git blob由d9330384760a740c04b0e0fccad22ec218643d9a变为732f44b5cbd549be8086671eafba13bf464055b4。
 
 修复保持整个原momentum模块和其校验器不动，只从已有返回对象读取iterations与roundoffFallback，按原RK位置对齐；不再主张读取内部backtrack序列。同迭代次数/fallback时不能据此排除内部步长差异。新的实际结果另记，原内外阈值和物理方程仍完全不改。
+
+## 原RK停止次数已真实逐点核完
+
+run46284370372/job141413533584（修复源head55859872a343702d2ced42756a6d0d7cb8fed526）成功。七个α各有18,552个相同物理RK位置：0次Newton更新1313处、1次14723处、2次2516处，roundoffFallback均为0；每一个位置相对α=0及相邻α的迭代次数/fallback位图差均为0。
+
+问题所在node14的128个RK根在每个α均恰做1次更新，最大返回规范余量2.1955570000712548e−16，与原8e−14准停阈值至少相隔7.978044429999287e−14；全18,552处最小阈值距离仍为3.01357795568768e−15。因此本次1/8到1/16跃迁没有由已观察的停止次数或fallback切换解释。内部backtrack序列没有被记录，不据此排除未观察的差异。
+
+下一项held10-q20-input-quantization.yml复用已经保存的七次非线性评价（报告SHA-256 9ce0ae121ae9ed9effcb679e9921fe109269069e55a34deea85cfd88ea7852fc），只重建同一原J/方向，逐binary64精确计算输入舍入 e=fl(pre+α·direction)−pre−α·direction 与原全6960行的 J e，再与原D=F(pre+α·direction)−(1−α)F(pre)比较。零次新非线性试探、零次Newton更新；先测清输入舍入传播，才判断是否需要改变shooting段长或数值评价算法。原完整q20续算继续。

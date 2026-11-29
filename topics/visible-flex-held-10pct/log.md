@@ -441,3 +441,8 @@ Slow36+B真实run46276621039/job141389201089，head ec0915db8a59689492225c025684
 - S58原run46256332689真得M48/λ=.03484046310055957完整接受锚，RMS1.986e−7/metric2.031e−9/physicalBC2.09e−19；后续.05226未接受，到时保原37MB临时包。
 - 添加课题外held10-r107-accepted-resume.yml并给既有driver增加只恢复实际完整锚/匹配nodal的入口，跳过已完六阶段；两个旧workflow只按自身YAML/启动JSON触发，共享driver变更不重跑它们。
 - 添加课题外held10-read-both-rules.yml，以已有MR_TOKEN（若可用）只读真实部分克隆/pull两库，私库仅报头/blob/claim布尔，无私库正文/令牌持久化，无QUEUE写入；用于宿主失联时补实际规则pull。
+
+
+## 2026-11-29 16:59:58 UTC — 原q20逐点root停止次数、真实两库pull与S58接受锚
+
+[q20原记录](notes/2026-11-29-f9f458c8-q20-native-history.md)追加run46284370372实际七α/18,552位置：迭代次数和fallback位图均无变化，问题段128根均一次更新；不声称内部backtrack已核。紧接复用既有七次残差，原6960行精确传播输入舍入，零新非线性试探。H已记16:45:04双库真实pull公ed7a15af、私b3fdc95b，三规则blob未变/QUEUE匹配；记录S58实际接受及从pending完整节点续算run46285735179，不冒固定g完成。

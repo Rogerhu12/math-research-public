@@ -185,7 +185,89 @@ function trialReplays(dn, base, states, target, scales, delta, savedNorm, rootSt
     physical_inputs_unchanged:true,newton_updates:0,additional_jacobian_assemblies:0,results};
 }
 
-export function checkDirection(dn, zero, responseFile, iterationFile, output, includeTrials=false, rootStops=false) {
+function minus(x) { return [-x[0],x[1]]; }
+function rational([m,e], scale) {
+  const [n,f]=dyadic(scale);
+  insist(n>0n,'Nonpositive shooting scale');
+  return e>=f ? [m<<BigInt(e-f),n] : [m,n<<BigInt(f-e)];
+}
+function absolute([n,d]) { return [n<0n?-n:n,d]; }
+function larger([n,d],[m,q]) { return n*q>m*d; }
+function combine([n,d],[m,q],sign=1n) { return [n*q+sign*m*d,d*q]; }
+function normalized(v) {
+  const [n,d]=v;
+  if(n===0n) return {display:0,exact:'0'};
+  let a=n<0n?-n:n,b=d;
+  while(b!==0n) [a,b]=[b,a%b];
+  const abs=n<0n?-n:n;
+  const p=Math.max(0,abs.toString(2).length-53),q=Math.max(0,d.toString(2).length-53);
+  return {display:(n<0n?-1:1)*Number(abs>>BigInt(p))/Number(d>>BigInt(q))*2**(p-q),
+    exact:String(n/a)+'/'+String(d/a)};
+}
+function quantizationGains(file, ev, states, target, scales, dn, delta) {
+  const bytes=fs.readFileSync(file);
+  insist(hash(bytes)==='9ce0ae121ae9ed9effcb679e9921fe109269069e55a34deea85cfd88ea7852fc',
+    'Need the exact prior finite-trial report from artifact 15318443778');
+  const old=JSON.parse(bytes), M=target.length, K=2*M, depth=states.length-1;
+  insist(old.iteration_sha256===ITERATION && old.response_sha256===RESPONSE && old.replay_pre_norm===ev.norm &&
+    scales.every(x=>x>=2**-1022 && Number.isFinite(x)),'Different or nonnormal numerical trial inputs');
+  const results=[];
+  for(const trial of old.finite_trial_replay.results){
+    const alpha=trial.alpha, known=trial.linear_prediction_difference;
+    insist(trial.completed && known && trial.guards.returned_rk_roots===18552,'Incomplete previous nonlinear evaluation');
+    const byAlpha=dyadic(alpha);
+    const e=states.map((v,n)=>Array.from(v,(x,j)=>{
+      const stored=x+alpha*delta[n][j];
+      return add(add(dyadic(stored),dyadic(-x)),minus(mul(byAlpha,dyadic(delta[n][j]))));
+    }));
+    let largest=[0n,1n], worst=null, knownQ=null, knownBase=null;
+    function observe(node,row,kind,defect,base){
+      const value=rational(defect,scales[node]);
+      if(worst===null || larger(absolute(value),largest)){
+        largest=absolute(value);
+        const k=kind==='shooting'?dn.tail.cells[node]:null;
+        worst={node,row,kind,physical_mode:dn.tail.parameters.spacing*(row%M+1),raw_cell:k?.rawCell,raw_segment:k?.rawSegment};
+      }
+      if(known.kind===kind && known.node===node && known.row===row){
+        insist(base===known.variational_base_residual && scales[node]===known.complete_trial_scale,
+          'Saved worst nonlinear row differs from the reconstructed original');
+        knownQ=value;knownBase=base;
+      }
+    }
+    for(let j=0;j<M;j++)observe(0,j,'inlet',e[0][j],states[0][j]-target[j]);
+    for(let n=0;n<depth;n++){
+      const J=ev.flows[n].J;
+      for(let i=0;i<K;i++){
+        let d=minus(e[n][i]);
+        for(let j=0;j<K;j++) d=add(d,mul(dyadic(J[i*K+j]),e[n+1][j]));
+        observe(n,i,'shooting',d,ev.residuals[n][i]);
+      }
+    }
+    for(let j=0;j<M;j++)observe(depth,j,'deep',
+      add(e[depth][M+j],mul(dyadic(-dn.tail.graphs[depth][j]),e[depth][j])),ev.end[j]);
+    insist(knownQ!==null,'Cannot locate the previous nonlinear worst row');
+    const signedD=rational(add(dyadic(known.trial_residual),mul(dyadic(alpha-1),dyadic(knownBase))),scales[known.node]);
+    const remainder=combine(signedD,knownQ,-1n);
+    const reverseTriangle=combine(absolute(signedD),largest,-1n);
+    const low=larger(reverseTriangle,absolute(remainder))?reverseTriangle:absolute(remainder);
+    // The old magnitude() discarded <1 ulp before a binary64 division and a power-of-two scaling.
+    // Over normal positive row scales its maximum is covered by this conservative outward padding.
+    const previousUpper=known.norm*(1+16*Number.EPSILON)+16*Number.MIN_VALUE;
+    const high=combine(rational(dyadic(previousUpper),1),largest);
+    results.push({alpha,nonlinear_original_norm:trial.original_trial_norm,original_D_inf_display:known.norm,
+      quantization_gain_full_max:normalized(largest),quantization_worst:worst,
+      previous_D_worst:{node:known.node,row:known.row,kind:known.kind,physical_mode:known.physical_mode},
+      signed_D_at_previous_worst:normalized(signedD),signed_quantization_at_previous_worst:normalized(knownQ),
+      signed_remaining_at_previous_worst:normalized(remainder),remaining_full_inf_lower:normalized(low),
+      remaining_full_inf_upper:normalized(high)});
+  }
+  return {source_trial_run:46282373186,source_trial_artifact:15318443778,source_report_sha256:hash(bytes),
+    row_count:(depth+1)*K,new_nonlinear_trial_evaluations:0,
+    definition:'For all rows Q is J applied to exact stored binary update minus ideal alpha times the native direction. D is the earlier finite residual minus (1-alpha) times the original residual.',
+    remainder_includes_tiny_original_linear_direction_defect:true,results};
+}
+
+export function checkDirection(dn, zero, responseFile, iterationFile, output, includeTrials=false, rootStops=false, quantizationFile=null) {
   const original = packet(responseFile, RESPONSE), saved = packet(iterationFile, ITERATION);
   const r = original.response, prior = saved.checkpoint, next = r.checkpoint;
   const hist = r.history.at(-1), M = original.config.modes, K = 2*M;
@@ -226,6 +308,7 @@ export function checkDirection(dn, zero, responseFile, iterationFile, output, in
     arithmetic:'Exact signed dyadic multiply/accumulate for the saved binary64 Jacobian and direction. Only displayed normalizations round.',
     newton_updates:0, operator_assemblies:1
   };
+  if(quantizationFile) result.input_quantization=quantizationGains(quantizationFile,ev,states,target,scales,dn,cor.delta);
   if(includeTrials) result.finite_trial_replay=trialReplays(dn,ev,states,target,scales,cor.delta,r.residual,rootStops);
   fs.writeFileSync(output, JSON.stringify(result,null,2)+'\n', {flag:'wx'});
   console.log(JSON.stringify(result));
@@ -236,7 +319,9 @@ function run() {
   const required=Object.keys(options);
   options.trials={type:'boolean',default:false};
   options['root-stops']={type:'boolean',default:false};
+  options['quantization-report']={type:'string'};
   const a = parseArgs({options}).values;
+  if(a['quantization-report'] && (a.trials||a['root-stops'])) throw Error('Use the exact saved trials for this check');
   if(a['root-stops']) a.trials=true;
   if (required.some(k => !a[k])) throw Error('Require --source-topic --response --iteration --output');
   const source = path.resolve(a['source-topic']), scripts=path.join(source,'scripts');
@@ -266,7 +351,7 @@ function run() {
   const w=fs.readFileSync(path.join(scripts,WORKER),'utf8'), end='let last=null,call=0,';
   insist(w.split(end).length===2,'Ambiguous original worker initialization');
   const branch=w.slice(0,w.indexOf(end))+'\nimport {checkDirection} from '+JSON.stringify(import.meta.url)+';\n'+
-    'checkDirection(dn,zero,process.argv[3],process.argv[4],process.argv[5],process.argv[6]==="true",process.argv[7]==="true");\n';
+    'checkDirection(dn,zero,process.argv[3],process.argv[4],process.argv[5],process.argv[6]==="true",process.argv[7]==="true",process.argv[8]||null);\n';
   fs.writeFileSync(path.join(tmp,WORKER),branch);
   let sourceRoot=path.join(source,'repro/source-root');
   if(a.trials) {
@@ -288,7 +373,7 @@ function run() {
     sourceRoot=shadow;
   }
   const args=[path.join(tmp,WORKER),path.join(tmp,'config.json'),path.resolve(a.response),
-              path.resolve(a.iteration),path.resolve(a.output),String(a.trials),String(a['root-stops'])];
+              path.resolve(a.iteration),path.resolve(a.output),String(a.trials),String(a['root-stops']),a['quantization-report']?path.resolve(a['quantization-report']):''];
   const child=spawnSync(process.execPath,args,{stdio:'inherit',env:{...process.env,
     VISIBLE_FLEX_SOURCE_ROOT:sourceRoot, CLOSING_TAIL_CACHE:path.join(sourceRoot,'topics/large-amplitude-twist-flex/scripts'),
     VISIBLE_FLEX_TAIL_JACOBIAN_BACKEND:'fourier', VISIBLE_FLEX_TAIL_PREDICTOR_BACKEND:'tangent'}});
