@@ -1,23 +1,29 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "version": 1,
-  "purpose": "Generate the finite physical W585 ring and solve a new bridge into the original raw R262 prefix with one fixed metric; evaluate independent whole-domain sample observations and actual two-jet seams",
-  "driver": "3f95_short_long_r262_ci.py",
-  "scientific_source_commit": "398dd155",
+  "version": 2,
+  "purpose": "Solve actual W585-to-R21 closed receiving caps, select two physical designs, then refine each one fixed metric",
+  "driver": "3f95_short_long_r262_design.py",
+  "scientific_source_commit": "01ae606589b1319f203773d68465bd79d8cdaf13",
   "radial_levels": [
-    14,
-    28
+    12,
+    24,
+    48
   ],
   "angular_orders": [
-    10,
-    17
+    9,
+    12,
+    20
   ],
-  "native_window": [
-    0.77,
-    1.24
+  "original_native_ends": [
+    1.12,
+    1.27,
+    1.42,
+    1.57,
+    1.7,
+    1.84
   ],
-  "physical_shift": -0.04,
   "inlet_modes": 400,
-  "scope": "Actual new finite bridge. No old 5778 identity, continuous Gram, full closed reach or completed surface is presumed.",
+  "complete_cap": "R21 actual complete receiving cap and exact R347 axis field; original 5778 correction not borrowed",
+  "scope": "Actual finite position fields; continuous bridge Gram and exact W585-to-finite-inlet connection remain to be proved",
   "artifacts": false
 }
