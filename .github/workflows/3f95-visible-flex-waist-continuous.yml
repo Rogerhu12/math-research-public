@@ -1,0 +1,62 @@
+name: 3f95 actual closed Neumann mother full continuous certificate
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flexible-closed-surface/ci-requests/3f95-waist-continuous.json
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: 3f95-visible-flex-waist-continuous
+  cancel-in-progress: false
+jobs:
+  port:
+    if: github.repository == 'Rogerhu12/math-research-public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      NUMEXPR_NUM_THREADS: "1"
+    steps:
+      - name: Pull public main, inspect its rules, freeze the source
+        shell: bash
+        run: |
+          set -euo pipefail
+          topic=topics/visible-flexible-closed-surface
+          git clone --filter=blob:none --sparse --single-branch --branch main "https://github.com/$GITHUB_REPOSITORY.git" "$GITHUB_WORKSPACE"
+          git sparse-checkout set "$topic"
+          git pull --quiet --rebase origin main
+          git diff --exit-code f2baebf2787adcc47a9191031b42c109897729ac HEAD -- README.md "$topic/README.md"
+          git rev-parse HEAD HEAD:README.md "HEAD:$topic/README.md"
+          mkdir "$RUNNER_TEMP/waist-continuous-frozen"
+          git archive "$GITHUB_SHA" "$topic" | tar -xC "$RUNNER_TEMP/waist-continuous-frozen"
+      - name: Pull private main and check its current rules
+        shell: bash
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          if test -z "$PRIVATE_READ_TOKEN"; then
+            echo "MR_TOKEN is unavailable; private literal pull has not occurred."
+            exit 0
+          fi
+          credential='!f() { printf "username=x-access-token\npassword=%s\n" "$PRIVATE_READ_TOKEN"; }; f'
+          git -c credential.helper="$credential" clone --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research.git "$RUNNER_TEMP/waist-continuous-private"
+          git -C "$RUNNER_TEMP/waist-continuous-private" -c credential.helper="$credential" pull --quiet --rebase origin main
+          git -C "$RUNNER_TEMP/waist-continuous-private" rev-parse HEAD HEAD:README.md
+          expected=1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
+          actual=$(git -C "$RUNNER_TEMP/waist-continuous-private" rev-parse HEAD:README.md)
+          if test "$actual" != "$expected"; then
+            echo "PRIVATE RULES CHANGED: the root must read their diff through the private connector before continuing."
+            exit 1
+          fi
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24.22.3"
+      - name: Reconstruct both actual closed mothers for one final fixed warp
+        run: node "$RUNNER_TEMP/waist-continuous-frozen/topics/visible-flexible-closed-surface/scripts/3f95_strong_waist_continuous.cjs" --prepare "$RUNNER_TEMP/waist-local.json"
+      - name: Consume all actual spans, polar limits, analytic warp and genuine cylinder
+        run: node "$RUNNER_TEMP/waist-continuous-frozen/topics/visible-flexible-closed-surface/scripts/3f95_strong_waist_continuous.cjs" --consume "$RUNNER_TEMP/waist-local.json"
