@@ -1,0 +1,358 @@
+name: R765 complete 76-acceptance checkpoint and original probe
+on:
+  push:
+    branches: [main]
+    paths: [topics/visible-flex-new-mechanism/computations/request-r765-seventy-six-accepted-self-contained-original-resume-20261129.json]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-flex-r765-complete-scientific-material
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r732_compensated_pulses.py
+            /topics/visible-flex-new-mechanism/scripts/r732_closed_ring.py
+            /topics/visible-flex-new-mechanism/scripts/r732_physical_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r732_disk_fields.py
+            /topics/visible-flex-new-mechanism/scripts/r732_disk_qualification.py
+            /topics/visible-flex-new-mechanism/scripts/r732_disk_solver.py
+            /topics/visible-flex-new-mechanism/scripts/r688_actual_r664_window_collars.py
+            /topics/visible-flex-new-mechanism/scripts/r688_true_caps_and_reference_sections.py
+            /topics/visible-flex-new-mechanism/scripts/r733_inserted_meridian.py
+            /topics/visible-flex-new-mechanism/scripts/r733_physical_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r740_weak_material_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r740_material_rotation_space.py
+            /topics/visible-flex-new-mechanism/scripts/r740_disk_solver.py
+            /topics/visible-flex-new-mechanism/scripts/r742_native_tsqr.py
+            /topics/visible-flex-new-mechanism/scripts/r743_early_material_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r743_native_disk_solver.py
+            /topics/visible-flex-new-mechanism/scripts/r750_rigid_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r750_relative_boundary.py
+            /topics/visible-flex-new-mechanism/scripts/r750_annulus_solver.py
+            /topics/visible-flex-new-mechanism/scripts/r760_meridian_moments.py
+            /topics/visible-flex-new-mechanism/scripts/r760_angular_shoulders.py
+            /topics/visible-flex-new-mechanism/scripts/r760_triple_period.py
+            /topics/visible-flex-new-mechanism/scripts/r760_full_annulus_frame.py
+            /topics/visible-flex-new-mechanism/scripts/r760_relative_material_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r760_original_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r760_conserved_quadratures.py
+            /topics/visible-flex-new-mechanism/scripts/r760_nested_operator.py
+            /topics/visible-flex-new-mechanism/scripts/r760_two_boundary_solver.py
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/scripts/r754_tsqr_reuse.py
+            /topics/visible-flex-new-mechanism/scripts/r760_gauss_occurrence_continuation.py
+            /topics/visible-flex-new-mechanism/scripts/r763_material_twist.py
+            /topics/visible-flex-new-mechanism/scripts/r763_true_curl_energy.py
+            /topics/visible-flex-new-mechanism/scripts/r765_paired_material.py
+            /topics/visible-flex-new-mechanism/scripts/r765_radial_transfer.py
+            /topics/visible-flex-new-mechanism/scripts/r765_seed_displacements.py
+            /topics/visible-flex-new-mechanism/scripts/r765_augmented_instruments.py
+            /topics/visible-flex-new-mechanism/scripts/r765_actual_householders.py
+            /topics/visible-flex-new-mechanism/scripts/r765_implicit_u_hessian.py
+            /topics/visible-flex-new-mechanism/scripts/r765_circular_radial_hessian.py
+            /topics/visible-flex-new-mechanism/scripts/r765_true_paired_hessian.py
+            /topics/visible-flex-new-mechanism/scripts/r765_same_representative_u.py
+            /topics/visible-flex-new-mechanism/scripts/r765_original_objects.py
+            /topics/visible-flex-new-mechanism/scripts/r765_physical_qualification.py
+            /topics/visible-flex-new-mechanism/scripts/r765_paired_continuation.py
+            /topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/computations/r750-original-completed-parent-20261128.json
+            /topics/visible-flex-new-mechanism/computations/r760-original-paid9-checkpoint-20261128.json
+            /topics/visible-flex-new-mechanism/computations/r765-scientific-source-closure-20261128.json
+            /topics/visible-flex-new-mechanism/scripts/r765_completed_donors.py
+            /topics/visible-flex-new-mechanism/results/R750-two-rigid-core-disks-and-all-prescribed-annulus-chords.md
+            /topics/visible-flex-new-mechanism/results/R760-true-meridian-shortening-and-the-two-edge-three-curl-field.md
+            /topics/visible-flex-new-mechanism/results/R763-the-forced-axial-slope-on-the-U-and-a-radial-period-preserving-curl-descent.md
+            /topics/visible-flex-new-mechanism/results/R765-paired-true-meridian-rotations-change-the-interior-and-preserve-every-endpoint.md
+            /.github/workflows/visible-r765-paired-true-material-two-edge-field-20261128.yml
+            /topics/visible-flex-new-mechanism/computations/request-r765-paired-true-material-two-edge-field-20261128.json
+            /topics/visible-flex-new-mechanism/scripts/r765_unpaired_rows_continuation.py
+            /topics/visible-flex-new-mechanism/scripts/r765_receive_original_row_checkpoint.py
+            /topics/visible-flex-new-mechanism/computations/r765-first-original-row-checkpoint-20261128.json
+            /topics/visible-flex-new-mechanism/notes/2026-11-28-r765-first-paid-physical-rows-and-unpaired-twist-recovery.md
+            /.github/workflows/visible-r765-first-paid-unpaired-row-recovery-20261128.yml
+            /topics/visible-flex-new-mechanism/computations/r765-original-paid12-exact-checkpoint-20261129.json
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r765-original-paid12-and-exact-material-continuation.md
+            /.github/workflows/visible-r765-paid12-exact-material-frontier-20261129.yml
+            /topics/visible-flex-new-mechanism/scripts/completed_exact_paid_endpoint_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r760_completed_paid23_prefetch.py
+            /topics/visible-flex-new-mechanism/computations/request-r765-paid12-exact-material-frontier-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/r765_paid23_original_exact_transport_20261129.py
+            /topics/visible-flex-new-mechanism/computations/r765-original-paid23-exact-checkpoint-20261129.json
+            /.github/workflows/visible-r765-paid23-exact-material-frontier-20261129.yml
+            /topics/visible-flex-new-mechanism/computations/request-r765-paid23-exact-material-frontier-20261129.json
+            /.github/workflows/visible-r765-paid35-exact-material-frontier-20261129.yml
+            /topics/visible-flex-new-mechanism/computations/r765-original-paid35-exact-checkpoint-20261129.json
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r765-original-paid35-and-exact-material-continuation.md
+            /.github/workflows/visible-r765-paid35-first-natural-metadata-20261129.yml
+            /topics/visible-flex-new-mechanism/scripts/r765_paid35_original_exact_transport_20261129.py
+            /topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py
+            /topics/visible-flex-new-mechanism/computations/request-r765-paid35-exact-material-frontier-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r765-paid44-complete-original-metadata-receipt-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/completed_r765_paid44_durable_transport_20261129.py
+            /topics/visible-flex-new-mechanism/scripts/r765_receive_complete_natural_paid44.py
+            /.github/workflows/visible-r765-paid44-first-natural-metadata-20261129.yml
+            /topics/visible-flex-new-mechanism/scripts/completed_r760_paid64_transport_ranges_20261129.py
+            /topics/visible-flex-new-mechanism/scripts/completed_r760_paid64_ranges_to_original_state_20261129.py
+            /topics/visible-flex-new-mechanism/scripts/completed_r760_paid64_endpoint_prefetch_20261129.py
+            /.github/workflows/visible-r765-paid44-durable-ranges-resume-20261129.yml
+            /topics/visible-flex-new-mechanism/computations/request-r765-paid44-durable-ranges-resume-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/r765_receive_complete_natural_paid53.py
+            /.github/workflows/visible-r765-paid53-first-natural-metadata-20261129.yml
+            /topics/visible-flex-new-mechanism/scripts/completed_r765_paid53_durable_transport_20261129.py
+            /.github/workflows/visible-r765-paid53-durable-ranges-resume-20261129.yml
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r765-paid53-exact-paired-leaf-and-durable-donor-ranges.md
+            /topics/visible-flex-new-mechanism/computations/r765-paid53-complete-original-metadata-receipt-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/r765_receive_complete_natural_paid64.py
+            /.github/workflows/visible-r765-paid64-first-natural-metadata-20261129.yml
+            /topics/visible-flex-new-mechanism/scripts/completed_r765_paid64_durable_transport_20261129.py
+            /.github/workflows/visible-r765-paid64-durable-ranges-resume-20261129.yml
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r765-paid64-exact-paired-leaf-and-durable-donor-ranges.md
+            /topics/visible-flex-new-mechanism/computations/r765-paid64-complete-original-metadata-receipt-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r765-paid53-durable-ranges-resume-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/r796_fast_verified_reusable_cartesian_archive.py
+            /topics/visible-flex-new-mechanism/scripts/r827_r829_complete_natural_records.py
+            /topics/visible-flex-new-mechanism/scripts/r802_receive_completed_cartesian.py
+            /topics/visible-flex-new-mechanism/scripts/visible_verified_read_only_paid_zip.py
+            /topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py
+            /topics/visible-flex-new-mechanism/scripts/visible_complete_ancestor_archive_with_checked_read_ranges.py
+            /topics/visible-flex-new-mechanism/scripts/visible_independent_nested_checkpoint_capsule.py
+            /topics/visible-flex-new-mechanism/scripts/r805_verify_self_contained_scientific_checkpoint.py
+            /topics/visible-flex-new-mechanism/scripts/r765_receive_eight_original_material_donor_segments.py
+            /topics/visible-flex-new-mechanism/scripts/r765_restore_seventy_six_accepted_checkpoint.py
+            /topics/visible-flex-new-mechanism/scripts/r765_open_self_contained_original_and_new_state.py
+            /topics/visible-flex-new-mechanism/scripts/r765_resume_original_seventy_six_accepted_material.py
+            /topics/visible-flex-new-mechanism/scripts/r765_receive_complete_natural_paid76.py
+            /topics/visible-flex-new-mechanism/computations/request-r765-paid64-durable-ranges-resume-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r765-seventy-six-accepted-original-byte-provider-20261129.json
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r765-seventy-six-accepted-original-probe-continuation.md
+            /.github/workflows/visible-r765-seventy-six-accepted-self-contained-material-resume-20261129.yml
+            /.github/workflows/visible-r765-paid76-complete-original-material-metadata-20261129.yml
+            /.github/workflows/visible-independent-whole-checkpoint-nested-upload-20261129.yml
+            /.github/workflows/visible-recover-failed-nested-upload-and-reopen-official-checkpoint-20261129.yml
+            /.github/workflows/visible-verified-native-paid-read-only-donor-cold-read-20261129.yml
+            /topics/visible-flex-new-mechanism/computations/r805-six-accepted-whole-original-and-capsule-provider-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r765-seventy-six-accepted-self-contained-original-resume-20261129.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Check every actual bound source and install the original public kernel interface
+        run: |
+          set -euo pipefail
+          admin="$GITHUB_WORKSPACE/r765-seventy-six-administration/administrative-input"
+          mkdir -p "$admin"
+          PYTHONPATH=topics/visible-flex-new-mechanism/scripts python - topics/visible-flex-new-mechanism/computations/request-r765-seventy-six-accepted-self-contained-original-resume-20261129.json "$admin/source-closure.json" <<'PY'
+          import json,sys
+          from pathlib import Path
+          from r850_verified_transitive_material_source_bindings import verify
+          req=json.loads(Path(sys.argv[1]).read_bytes())
+          assert req['runtime']['packages']=={'numpy':'2.3.5','scipy':'1.17.0'}
+          # fuse is the import name of the administrative package fusepy==3.0.1.
+          # The checked-in scientific request is untouched.
+          req['runtime']['packages']=dict(req['runtime']['packages'],fuse='fusepy==3.0.1')
+          report=verify(req)
+          Path(sys.argv[2]).write_text(json.dumps(report,sort_keys=True)+'\n')
+          PY
+          python topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py bootstrap --receipt "$admin/upload-bootstrap.json"
+          sudo -n apt-get update -qq
+          sudo -n apt-get install -y --no-install-recommends libfuse2t64 fuse3
+          python -m pip install --disable-pip-version-check --no-cache-dir numpy==2.3.5 fusepy==3.0.1
+          if [ ! -c /dev/fuse ]; then sudo -n modprobe fuse; fi
+          test -c /dev/fuse
+          test -r /dev/fuse
+          test -w /dev/fuse
+      - name: Restore both original donors, all 39455 old payments and the exact unpaid probe
+        id: prepared
+        env:
+          R765_RUNNER_ENVIRONMENT: ${{ runner.environment }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          admin="$GITHUB_WORKSPACE/r765-seventy-six-administration/administrative-input"
+          python topics/visible-flex-new-mechanism/scripts/r765_restore_seventy_six_accepted_checkpoint.py prepare --provider topics/visible-flex-new-mechanism/computations/r765-seventy-six-accepted-original-byte-provider-20261129.json 2>&1 | tee "$admin/prepare.log"
+      - name: Expose immutable native objects under their original names
+        id: mounted
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          admin="$GITHUB_WORKSPACE/r765-seventy-six-administration"
+          docs="$admin/administrative-input"
+          base="$admin/prior-native"
+          mkdir "$RUNNER_TEMP/r765-original-paid-cache"
+          python -u topics/visible-flex-new-mechanism/scripts/visible_verified_read_only_paid_zip.py --source "$docs/source-archive.json" --members "$base/staged-member-sha256.json" --mount "$base/paid" --cache "$RUNNER_TEMP/r765-original-paid-cache" --bytes 1073741824 --receipt "$docs/paid-mount.json" >"$docs/paid-mount.log" 2>&1 &
+          pid=$!
+          for i in {1..90}; do if mountpoint -q "$base/paid"; then break; fi; kill -0 "$pid"; sleep 1; done
+          mountpoint -q "$base/paid"
+          python - "$base/staged-member-sha256.json" <<'PY'
+          from pathlib import Path
+          import hashlib,json,sys
+          pins=json.loads(Path(sys.argv[1]).read_bytes())
+          name=min(pins,key=lambda k:(pins[k][0],k))
+          with (Path('r765-paid-state')/name).open('rb') as f:assert hashlib.file_digest(f,'sha256').hexdigest()==pins[name][1]
+          PY
+      - name: Run the original paired continuation on its two unchanged donors
+        id: science
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+          --request topics/visible-flex-new-mechanism/computations/request-r765-seventy-six-accepted-self-contained-original-resume-20261129.json --lane complete-paired-annulus
+      - name: Seal the original byte namespace and newly paid scientific work
+        id: sealed
+        if: always() && steps.mounted.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          admin="$GITHUB_WORKSPACE/r765-seventy-six-administration"
+          docs="$admin/administrative-input"
+          bundle="$GITHUB_WORKSPACE/r765-complete-capsule"
+          exec > >(tee -a "$docs/seal.log") 2>&1
+          test -f "$admin/private-empty-seal-reserve.bin"
+          rm -- "$admin/private-empty-seal-reserve.bin"
+          fusermount3 -u "$admin/prior-native/paid"
+          for i in {1..30}; do if grep -q '"status":"closed"' "$docs/paid-mount.json"; then break; fi; sleep 1; done
+          hist=r765-paid-state/previous-natural/46254744174
+          cp "$docs/paid-mount.json" "$hist/final-paid-mount.json"
+          df --block-size=1 "$GITHUB_WORKSPACE" "$RUNNER_TEMP" >"$hist/final-space.txt"
+          mkdir "$bundle" "$admin/post-upload"
+          python topics/visible-flex-new-mechanism/scripts/r765_restore_seventy_six_accepted_checkpoint.py seal --bundle "$bundle"
+          python -u topics/visible-flex-new-mechanism/scripts/visible_complete_ancestor_archive_with_checked_read_ranges.py --source "$docs/source-archive.json" --mount "$bundle/ancestor-source" --receipt "$admin/post-upload/whole-stream.json" >"$admin/post-upload/whole-stream.log" 2>&1 &
+          pid=$!
+          for i in {1..90}; do if mountpoint -q "$bundle/ancestor-source"; then break; fi; kill -0 "$pid"; sleep 1; done
+          mountpoint -q "$bundle/ancestor-source"
+      - name: Upload the complete 102 GB original, both external archives and the full scientific result
+        id: capsule
+        if: always() && steps.sealed.outcome == 'success'
+        uses: ./.github/actions/visible-original-upload
+        with:
+          name: r765-complete-original-and-current-material-${{ github.run_id }}-${{ github.run_attempt }}
+          path: r765-complete-capsule/
+          include-hidden-files: true
+          compression-level: 0
+          retention-days: 30
+          if-no-files-found: error
+      - name: Verify the complete byte range actually read by the uploader
+        id: coverage
+        if: always() && steps.sealed.outcome == 'success'
+        run: |
+          set -euo pipefail
+          fusermount3 -u "$GITHUB_WORKSPACE/r765-complete-capsule/ancestor-source"
+          f=r765-seventy-six-administration/post-upload/whole-stream.json
+          for i in {1..30}; do if grep -q '"closed"' "$f"; then break; fi; sleep 1; done
+          python - "$f" <<'PY'
+          import json,sys
+          r=json.load(open(sys.argv[1]))
+          assert r['status']=='closed' and r['errors']==0 and r['actual_range_union']==[[0,102050883558]]
+          assert r['original_whole']['sha256']=='4d3ef80c13225dd0a895af7bedfd3b0065574160f765bf9ad6a2a400b231c687'
+          PY
+      - name: Authenticate and reread native checkpoint files from the new official archive alone
+        id: reopened
+        if: always() && steps.capsule.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_ID: ${{ steps.capsule.outputs.artifact-id }}
+          ARTIFACT_SHA: ${{ steps.capsule.outputs.artifact-digest }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r765_open_self_contained_original_and_new_state.py --artifact "$ARTIFACT_ID" --sha "$ARTIFACT_SHA"
+          --out r765-seventy-six-administration/post-upload/standalone-reread.json
+      - name: Record step outcomes and preserve a failed scientific workspace
+        if: always()
+        env:
+          RESTORE_OUTCOME: ${{ steps.prepared.outcome }}
+          MOUNT_OUTCOME: ${{ steps.mounted.outcome }}
+          SCIENCE_OUTCOME: ${{ steps.science.outcome }}
+          SEAL_OUTCOME: ${{ steps.sealed.outcome }}
+          UPLOAD_OUTCOME: ${{ steps.capsule.outcome }}
+          COVERAGE_OUTCOME: ${{ steps.coverage.outcome }}
+          REREAD_OUTCOME: ${{ steps.reopened.outcome }}
+          OUTGOING_ARTIFACT: ${{ steps.capsule.outputs.artifact-id }}
+        run: |
+          python - <<'PY'
+          import json, os, stat
+          from pathlib import Path
+          admin=Path('r765-seventy-six-administration')
+          receipt=admin/'post-upload'
+          receipt.mkdir(parents=True,exist_ok=True)
+          result={k:os.environ.get(k,'') for k in ('RESTORE_OUTCOME','MOUNT_OUTCOME','SCIENCE_OUTCOME',
+              'SEAL_OUTCOME','UPLOAD_OUTCOME','COVERAGE_OUTCOME','REREAD_OUTCOME','OUTGOING_ARTIFACT')}
+          checked=all(result[k]=='success' for k in ('SEAL_OUTCOME','UPLOAD_OUTCOME','COVERAGE_OUTCOME','REREAD_OUTCOME'))
+          def record():
+              (receipt/'step-outcomes-and-storage.json').write_text(json.dumps(result,sort_keys=True)+'\n')
+          result.update(whole_official_capsule_verified=checked,fallback_is_complete_capsule=False)
+          record()
+          if result['SCIENCE_OUTCOME'] not in ('','skipped') and not checked:
+              state=Path('r765-paid-state')
+              dst=Path('r765-failed-regular-state')
+              dst.mkdir(exist_ok=True)
+              reserve=admin/'private-empty-seal-reserve.bin'
+              if reserve.is_file() and not reserve.is_symlink():reserve.unlink()
+              links={};count=size=0
+              errors=[]
+              for d,dirs,names in os.walk(state,followlinks=False):
+                  p=Path(d)
+                  for n in list(dirs):
+                      f=p/n
+                      if f.is_symlink() or f.is_mount():
+                          dirs.remove(n);links[str(f.relative_to(state))]=os.readlink(f) if f.is_symlink() else 'mount skipped'
+                  for n in names:
+                      f=p/n
+                      rel=f.relative_to(state)
+                      try:
+                          info=f.lstat()
+                          if stat.S_ISLNK(info.st_mode):
+                              links[str(rel)]=os.readlink(f);continue
+                          if not stat.S_ISREG(info.st_mode):
+                              errors.append([str(rel),'special file']);continue
+                          target=dst/rel
+                          target.parent.mkdir(parents=True,exist_ok=True)
+                          os.link(f,target,follow_symlinks=False);count+=1;size+=info.st_size
+                      except OSError as exc:errors.append([str(rel),str(exc)])
+              status=dict(regular_files=count,regular_bytes=size,errors=errors,symlinks_never_dereferenced=links)
+              (dst/'failed-storage-inventory.json').write_text(json.dumps(status,sort_keys=True)+'\n')
+              result.update(fallback_regular_files=count,fallback_regular_bytes=size,fallback_errors=errors)
+              record()
+              if not state.is_dir() or errors:raise RuntimeError('scientific fallback incomplete; see retained evidence')
+          PY
+      - name: Preserve restore, seal and official independent-reader receipts
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: r765-standalone-checkpoint-storage-receipts-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            r765-seventy-six-administration/administrative-input/
+            r765-seventy-six-administration/post-upload/
+          include-hidden-files: true
+          retention-days: 30
+          if-no-files-found: error
+      - name: Preserve every available writable native file after an incomplete official checkpoint
+        if: always() && steps.science.outcome != 'skipped' && steps.science.outcome != '' && (steps.sealed.outcome != 'success' || steps.capsule.outcome != 'success' || steps.coverage.outcome != 'success' || steps.reopened.outcome != 'success')
+        uses: ./.github/actions/visible-original-upload
+        with:
+          name: r765-incomplete-checkpoint-regular-files-${{ github.run_id }}-${{ github.run_attempt }}
+          path: r765-failed-regular-state/
+          include-hidden-files: true
+          compression-level: 0
+          retention-days: 30
+          if-no-files-found: error
