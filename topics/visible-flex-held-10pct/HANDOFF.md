@@ -4,7 +4,7 @@
 
 ## 1. 授权、规则、拉取
 
-- 最近实际pull后双README已读锚 `10a8f808ae915edd06a710384268b0f3e4f7628a`（2026-11-29 01:05 UTC）。
+- 最近实际pull后双README已读锚 `03dd6c3177839a770271fbcc5a1ac318d423f5a7`（2026-11-29 01:09 UTC）。
 - 私库01:01:20真pull已读 `342f797b5d95ca621b35427c97511b00cb775de9`，双README空diff，QUEUE仍本会话/2026-11-29进行中（原push e206633f…）。最迟02:01 UTC再pull。
 - 每条结论push前pull/rebase核根与课题README；变化只读diff立即执行并记锚。两库至少每小时pull，NFF立即rebase/push至成功、不force。PAT只CLI。H<10KB、单MD<100KB、课题<200MB；§15科学/证书数组全不进Git/Release；§12不另设审批或重复门；§16新agent显式gpt-6.2-astra/ultra/forknone。API403不换端点规避，正常CLI Git。
 - 真完成须同一完整g/参数/t域的连通闭C²嵌入连续族：H有内点/径≥.2D，整像held≥.1D不对齐，全E3 δE>0，全时reach≥.03D，全域全时metric≤1e−6；空间/频率/时间精化到机器或求解容差，多个t小网格、严格存在差距，再提高比例。有限pair/λ<1/条件预算均非完成。

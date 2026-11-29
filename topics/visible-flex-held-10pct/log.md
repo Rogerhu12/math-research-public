@@ -326,3 +326,7 @@ Astra-held10-7c4e33ee-20261128：登记[完整weighted有理预算](notes/2026-1
 ## 2026-11-29 01:03 UTC — 完整QR后真实mapping/ready分阶段资源入口
 
 Astra-held10-7c4e33ee-20261128：登记[独立资源阶段来源](notes/2026-11-29-tail-tmpfs-post-QR-phase-source.md)，f3ebb493…/7dc36a14…/9eee5b71…保冻结469f/ebbf及原8 codeidentity。只在原_CONSTRUCTOR/discard真返的唯一caller进mapping，全部原bytecheck/字段替换/原trim/v3退引用真返后进ready且立即过完整后续门；下一preJ原trim前回full，实际budget重绑当前mesh。保全部B/W/J/E、原baseline与原门、零文件/RSS/DONTNEED信用。35929真实source-only0/4.847009816s/63656KiB，三compile/help/describe/2真实hook安装恢复/9cfe头核；无core/J/native/QR或mapping-return生产执行。历史1537新mapping2258755584B、ready3307331584B只为整数预算，不重标旧gate。root全文核源码，无重复数值检查。另01:01:20私库真pull至342f797b…双README空diff/QUEUE本会话进行中不变；公开ENOSPC仅清已持久保存的32自有重复副本并逐原5文件恢复rebase，已继续正常push，科学原件不动。
+
+## 2026-11-29 01:09 UTC — weighted公开登记保持来源与结论标量
+
+按根README§15，配套weighted JSON仅留实际源/参数/run/完整输出SHA和每输入三个结论标量；全部可再生norm展开只在原39d222d7…完整报告中保存。报告原件、已证结论及源码不变，没有数值重算。
