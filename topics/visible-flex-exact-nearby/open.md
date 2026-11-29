@@ -156,18 +156,12 @@ ASQ28：真实C⁻¹ZB与T_F⁻¹按原序，927自然列只在输出取权；�
 
 ## 9. 2026-11-29 当前实际接续
 
-会话Astra-exact-e6d12941-20261129；QUEUE认领不变。第1–8节逐字保留。[本次压缩前完整open](https://github.com/Rogerhu12/math-research-public/blob/81bb4999dcc7927349302bff37335e899654801c/topics/visible-flex-exact-nearby/open.md)保全部原球/域/means/ports/失败与unknown及递归历史；results.md列完整证明。旧成功目标禁止重算，最终义务不删。
+Astra-exact-e6d12941-20261129；QUEUE仍进行中。第1–8节逐字保留。[本次压缩前完整open](https://github.com/Rogerhu12/math-research-public/blob/70c2db9ccbe78dc696242436d2f764b3dd854299/topics/visible-flex-exact-nearby/open.md)保全部新旧球/域/means/ports/失败/unknown与递归历史；完整证明见results.md。旧成功不重算，旧false不改。
 
-TC46254962745/1真7724/7724/原96列三目标完整。H65/MEANACT/FARHIGH/FARLOW实消high≥65+mean+选定远height，ROBIN64付真实64外端与第四scalar；ROOTALL/COLLARINV/C129保全部根迹。MATRIX46264391898/1完整12片4650格/32target及全Gram已实收复核，n≥5/λ32真过；进一步全n1连续mean只消费原Gram，待独立完整有理接收与物理端口定理。ASQ25 46259882161/1四目标全成；GAUGE46262440812/1部分n≥17门过。完整负侧反馈、原CℱB/PH⁻¹序与同态条件仍待。
+POSALL已真正实解所有正角频率+独立mean+96 root-even/无限stable+全真实Robin与selected非mean height，旧low128/low8全部消去。MATRIX原4650全Gram及连续mean固定mask已接，Fraction46270365421/1全4650过，下界1/36864，原无权L²体逆<1.43e11。负侧waist/phase/单world及所有同态非线性接口仍须解。原SC/CFC缺的旧数值单元不伪填。
 
-NTRACE/NCOLLAR是真负核同腰族到全正root collar，外body/caps未匹配；NPTRUE真原ν相位pivot，NPENVELOPE46268130789/1已739窗实收pair<.191835、pair_phi<.811823。WAISTCOER已证精确Πv=−a当且仅当腰u=0，但一阶为零；有限phase选择及平腰须联合。RULED/MIXEDRIMS显式可见annulus已有完整幅/reach、moving正K延拓，仍有边界，真正闭帽待。
+NTRACE/NCOLLAR真实同腰负核已到全正root collar，但外body/caps未匹配；WAISTCOER精确Πv=−a iff腰u=0，均值一阶为零。NP739已全收，NPFINITE真有限支有唯一平均phase根|κ(t)|<5.32e−6、O′>.0295，但腰odd自由且ν随t变。ASQ25四目标完整却两负列误差仍宽；ASQ28修复原0/3后46269908633/1待实际。TC全7724格已成。新RULED/MIXEDRIMS及flat/cap方向继续真闭合。
 
-所有原ν/height/phase/normalizer/第四Robin/腰、qν−Z≤.005、同态H1/fullmean/residual0、全C0/γA0/H8193、完整tame/可求和迭代及同解B/C/Cmean、period/holonomy/单world/双regular caps和最后一次固定ν*/Γ*/η/metric继续；只达README真闭嵌入族才结束。
+原CℱB/PH⁻¹次序、全部negative/ν/height/phase/normalizer/第四Robin/腰、qν−Z≤.005、H1/fullmean/residual0、全C0/γA0/H8193、tame/可求和迭代、B/C/Cmean/period/holonomy/单world/双regular caps及最终固定metric全部义务继续，达到README真闭嵌入族才结束。
 
-ASQ28原0/3已定位GRID缺BLIS线程变量；同入口修复并保两child终态/末次完整高源，原数学不变，继续接三未成目标。详情见notes/2026-11-29-R150-ASQ28-runtime-and-terminal-receipt-fix.md。
-
-**R150-POSALL已证明**：[完整证明](results/R150-finite-actual-complete-positive-physical-inverse-with-mean-and-selected-height.md)。同原Q0+δZ全正侧所有j≥1、独立mean、96 even root/无限stable、全真实Robin和selected非mean far-height组成真双射；余low128/low8径向未知全部实消。全4650原Gram上连续mean有理σ>.0000271267，物理无权L²→L²<1.43e11（全部权重损失已付），单位height真volume<.046，完整返回<1/2。phase/单world/负腰/全negative Schur仍未授；同SHA mask只还原、首次独立有理审核入口，原矩阵不重算。
-
-**R150-NPFINITE已证明**：[完整证明](results/R150-nonlinear-unique-finite-supported-parameter-for-the-genuine-averaged-phase.md)。以NP739实际pair<.191835/角导<.811823，在真实固定外核负解上，对|κ|≤9e−6完整Cauchy支有O′>.0295、secant>.0365；唯一真平均相位根|κ(t)|<5.32e−6，原t支上光滑。全raw变动<.237|κ|、同冻结trial误差<.045|κ|；腰odd仍自由，κ随t变，不是最终固定metric族。
-
-POSALL独立Fraction实际46270365421/1已4650/4650通过、精确下界1/36864；全部原物理权重/端口费用实收，正侧全径向分量已解。
+**R150-PHASEROT已证明**：[完整证明](results/R150-nonlinear-genuine-full-target-rotation-and-smooth-phase-conjugacy.md)。同固定外核的真负解可实选|κ|<7e−6，使全两ray物理return的旋转数恰Ω15，且存在光滑degree-one真共轭；331真实平移的全点误差<5.9e−8被两端均值符号6.15e−8夹住，Yoccoz原定理p335已核。未授g′定量/旧strip、κ(t)连续或同fixedmetric/平腰/外帽联合。
