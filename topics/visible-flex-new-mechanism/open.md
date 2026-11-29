@@ -67,3 +67,5 @@ R792自然完整run46205694782已结束且首次读全日志：16296单位/30接
 R797已审发表[保四个准确数据而开真实二阶帽倾角](results/R797-opening-the-physical-second-order-cap-tilt-with-four-exact-data.md)。两低核、H/S及两帽实际幅的保值扰动给β非零材料选择，并可与R795同一次基材选择相容；没有把原R793未分离的theta2改作数值正证，也没有得到有限幅壳。
 
 R798已审发表[原长子午全周的真实变形能量门](results/R798-a-whole-circle-deformation-energy-on-the-actual-long-meridian.md)：原硬端与reach输入迫精确实体E_S>1.12、相应sup梯度>.647；1e−6近等距下仍E_S>.82。全部全周/两角弯预算均保，只对这张原材料及原硬边值成立，R802据此放开真实中心位移，未宣称新壳合格。
+
+R796首run46207804268在原R791全ZIP校验后因祖同名续态歧义自然失败，科学0次、无artifact。现只选SHA绑定的根continuation，提前保存运输收据，48绑定中仅接收源SHA改变；全部科学与1800秒参数保持。[失败与修复](notes/2026-11-29-r796-zero-science-original-root-reception-fix.md)已记录，源先发、请求后发。

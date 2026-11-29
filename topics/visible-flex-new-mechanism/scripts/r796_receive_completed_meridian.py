@@ -24,7 +24,12 @@ def main():
     state=Path(args.state);state.mkdir(parents=True,exist_ok=True)
     io=state/'administrative-input';io.mkdir(exist_ok=True)
     archive=root.with_suffix('.zip')
+    name=os.environ['GITHUB_RUN_ID']+'-'+os.environ.get('GITHUB_RUN_ATTEMPT','1')
+    report_path=io/(name+'.json')
+    report_path.write_text(transport.plain(dict(stage='receiving_completed_original',scientific_evaluations=0,original_logs_read=0))+'\n')
     received=transport.receive(spec,archive);start=time.monotonic();tmp=root.with_suffix('.restoring')
+    report_path.write_text(transport.plain(dict(stage='full_original_zip_verified',provider=received,
+                                             scientific_evaluations=0,original_logs_read=0))+'\n')
     check(not tmp.exists(),'ambiguous pre-existing transfer')
     with zipfile.ZipFile(archive) as z:
         infos=z.infolist();names=[e.filename for e in infos]
@@ -34,7 +39,9 @@ def main():
             check(parts.parts and not parts.is_absolute() and '..' not in parts.parts and chr(92) not in name and
                   chr(0) not in name and stat.S_IFMT(e.external_attr>>16) in (0,stat.S_IFREG,stat.S_IFDIR),
                   'unsafe original member')
-        matches=[n for n in names if n=='continuation.json' or n.endswith('/continuation.json')]
+        # The received R791 archive has its own three pinned documents at the root.
+        # Earlier original-material ancestors intentionally retain their own continuations.
+        matches=[n for n in names if n=='continuation.json']
         check(len(matches)==1,'ambiguous completed R791 continuation')
         prefix=matches[0][:-len('continuation.json')]
         docs={};digests={}
