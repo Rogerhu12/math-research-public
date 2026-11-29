@@ -41,6 +41,6 @@ root于2026-11-29 09:54:33 UTC在真实main 6eb77fd71d6f75a1e50d084c0896f911eb0b
 <!--run104-real-marked-area-and-shear-->104 [实测](notes/run104-real-marked-area-and-shear-46239025509-1.json) 双README真pull d1165dc3424c4dfb548177b5169ba5613ecd2fe3
 <!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull d58c892913a236c7ddd1b6384c34ca6293d7c168
 <!--run100-screened-physical-two-rim-tori-->100 [实测](notes/run100-screened-physical-two-rim-tori-46234388745-1.json) 双README真pull 75f3284761d6cf8795dba98aa4ea071c7b4484b7
-<!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull 519f92fb0b443b1799d4d10072ca95872564b31c
 <!--run91-positive-packet-periodic-cauchy-->91 [实测](notes/run91-positive-packet-periodic-cauchy-46226665358-1.json) 双README真pull 2b9be0ea48106a09a72f3b085ee4a12b3500f098
 <!--run102-physical-cartesian-response-tori-->102 [实测](notes/run102-physical-cartesian-response-tori-46237795502-1.json) 双README真pull 0bbe287d4c09d47ac9bcca2fa3304b15e72cfd67
+<!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull 46870eababf01fa7825ee5ba60eae1dc59a91cca
