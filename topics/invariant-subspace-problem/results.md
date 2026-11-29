@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- 2026-11-29｜[完整 NP 两个 σ 首项的普通原覆盖与 CNP/C7 剩余头](results/R150-appendix-unit211-W-b0-f-zero-complete-NP-two-sigma-heads-original-cover-and-CNP-C7-exceptional-head.md)：D² 普通身份给物理图 (Be,Bo)=1，保完整方案；另一组合头 H_N 仍未付。在 H_N=0 上支付 a0 单位，保真正 η 二次、二矩及新判别头零面，不以两个相关必要式替代完整 NP。
+
 - 2026-11-29｜[一个真实共同全部幂分母及全部固定奇阶平方源排除](results/R12-appendix-one-actual-common-flat-product-all-fixed-odd-square-sources-excluded.md)：单一自适应乘积 R 有原收缩强*单位、全旗准亲和及 B 上范数稠密像，却对全部固定 k 和 Reθ>0 都没有 Y²=C^(2k+1)(RPθ)²。完整尾误差和增长幂在同一 Ω 上支付；此类 RεPθ 可在范数中逼近 Pθ，范围限于所构造选择。
 
 - 2026-11-29｜[六头零常数理想中 σ-free 四次的精确替换](results/R150-appendix-unit211-W-b0-f-zero-Gnu-zero-six-heads-sigma-free-quartic-and-exact-constant-ideal-replacement.md)：完整 q* 余式 R0/R1 保留 A3 误差；用旧单位 3ellM 将 Pe 常数精确替成 R0，R1 的冗余依赖保留 No。普通 Fµ 身份支付九原加头的回返；未知常数理想及全部 Fitting 厚度保持。

@@ -1,14 +1,14 @@
 {
-  "message": "ISP: construct one actual common-flat source with all fixed odd square sources excluded",
-  "parentCommit": "e8ed0b05b6e499642face6c33d8ff060551740b6",
+  "message": "ISP: prove original full-NP two-head cover and retain the exact CNP-C7 exceptional head",
+  "parentCommit": "a1129c5f035a90c2c154734a68a370bf44a6f3bf",
   "rulesGitBlobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
   },
   "allowedPaths": [
-    "topics/invariant-subspace-problem/results/R12-appendix-one-actual-common-flat-product-all-fixed-odd-square-sources-excluded.md",
-    "topics/invariant-subspace-problem/notes/HANDOFF-before-one-flat-source-3120-8542.md",
-    "topics/invariant-subspace-problem/notes/open-before-one-flat-source-3120-8542.md",
+    "topics/invariant-subspace-problem/results/R150-appendix-unit211-W-b0-f-zero-complete-NP-two-sigma-heads-original-cover-and-CNP-C7-exceptional-head.md",
+    "topics/invariant-subspace-problem/notes/HANDOFF-before-NP-two-head-cover-3125-8542.md",
+    "topics/invariant-subspace-problem/notes/open-before-NP-two-head-cover-3125-8542.md",
     "topics/invariant-subspace-problem/HANDOFF.md",
     "topics/invariant-subspace-problem/open.md",
     "topics/invariant-subspace-problem/results.md",

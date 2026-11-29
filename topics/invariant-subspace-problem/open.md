@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/open-before-one-flat-source-3120-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/open-before-NP-two-head-cover-3125-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/≤616824、b0≤23088、两NV头、µ0C40/1009分离、hatBN C88/真单位保；e207撤；JN C29/≤174及edaf未返联合/cover/域尾冻。自由ξ20列/旧unit cubic头、六头固定二次、CNP+C7同λ四标量十原模型保；新首次源准备未执行。新[六头常数理想的σ-free四次精确替换](results/R150-appendix-unit211-W-b0-f-zero-Gnu-zero-six-heads-sigma-free-quartic-and-exact-constant-ideal-replacement.md)：µ⁻⁴ΠNP按固定q*=ν²+4ν/5+22/175得完整R0/R1，保q−q*=2A3/7误差；六头零后R0=3ellM Pe常数+mM Po常数+3mMκ/ell No常数+4Pδell²B3，以旧unit3ellM替Pe；R1−3R0=3mM(1−3κ/ell)No常数，不倒后因子/不删No。普通Fµ有限幂身份消µ³给九原+全六头来源，常数理想和Fitt平方全厚度不变，未知空性不预记。下一完整f0新N双头普通覆盖/CNP+C7首派续，不设六头补算源，不续edaf尾；整W/ISP开。
+W旧闭支/≤616824、b0≤23088、两NV头、µ0/hatBN及真单位保；e207撤；JN C29/≤174及edaf未返联合/cover/域尾冻。自由ξ20列、六头常数理想CNP桥、CNP+C7十原模型保。新[完整NP两头覆盖/剩余HN](results/R150-appendix-unit211-W-b0-f-zero-complete-NP-two-sigma-heads-original-cover-and-CNP-C7-exceptional-head.md)：普通4λPδD²∈(Be,Bo,FNe,FNo,E2)，仅末端旧λ/D单位付(Be,Bo)=1，完整方案/幂零不丢；两个开图精确用(Re,C7)/(Ro,C7)取代Re/Ro。CNP完整五原运输矩阵det=MH_N，H_N=3ellBe+mBo未付；HN0上两头各unit而C7=−Bo CNP/(3ellM)，仍保一条完整原一次式。普通16λPmδD身份付该支a0unit，η=a0/σ满足首一η²+(m/ell+3ellδ/m)η+4δ，且Dη²−Ma0²；新判别头m²−9δell²及全部重根保。CNP+C7首次源仅执行前导入/字面旧unit终端修正，目标预算不动、数学0次；准备首派，不改旧尾。HN0原同点四元纯模型续；整f0/W/ISP开。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 
