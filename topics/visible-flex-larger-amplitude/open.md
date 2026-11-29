@@ -112,4 +112,6 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 
 - [R837](results/R837-the-actual-end-tangent-length-cost-of-the-nearly-taut-R836-shoulder.md)：真实reach约束曲线端切方向到弦方向的偏角，给完整最短路长度下界。R836早期实际负帽肩需>.334、指定末相需>.3285，而原g*含完整1e−6允许误差的实际路径上界<.3281；具体两个场均不可能接肩。弦与内外球通过不充分，旋转材轴本身及不同端位不被排除。
 
+- [R839](results/R839-closed-surface-determinant-cost-for-two-exact-isometric-cores.md)：取真实初嵌入二次距离f，用共同Gauss精确消去其非凸Hessian项；闭面Codazzi分部积分及log符号给∫|trB|≤Aε+RA d²+2RV/log(ε/d)，d²=||detB||∞，V是真实trace的W1,1变差。d=0迫B=0；R834每core确切贡献S∫|Δq|，双反射核的绝对费用不抵消，真lip须产生非零det差。只适用共同准确g及所述正则性，不把reach当V界，也不排完整非线性闭合或近似Gram。
+
 全部几何比例、一个固定g、全域1e−6与同输入空间/频率/时间精化须在同一个闭场上同时成立；未做到即接着真实欠项。 根§15保完整源参/run/整身份及必要结论，raw留runner。

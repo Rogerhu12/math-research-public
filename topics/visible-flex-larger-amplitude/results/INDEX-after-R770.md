@@ -394,3 +394,7 @@
 ## R837：真实端切的全肩长度费用
 
 [完整5080B证明](R837-the-actual-end-tangent-length-cost-of-the-nearly-taut-R836-shoulder.md)：真实reach约束曲线端切方向到弦方向的偏角，给完整最短路长度下界。R836早期实际负帽肩需>.334、指定末相需>.3285，而原g*含完整1e−6允许误差的实际路径上界<.3281；具体两个场均不可能接肩。弦与内外球通过不充分，旋转材轴本身及不同端位不被排除。
+
+## R839：闭面双精确核心的非零行列式费用
+
+[完整9571B证明](R839-closed-surface-determinant-cost-for-two-exact-isometric-cores.md)：取真实初嵌入二次距离f，用共同Gauss精确消去其非凸Hessian项；闭面Codazzi分部积分及log符号给∫|trB|≤Aε+RA d²+2RV/log(ε/d)，d²=||detB||∞，V是真实trace的W1,1变差。d=0迫B=0；R834每core确切贡献S∫|Δq|，双反射核的绝对费用不抵消，真lip须产生非零det差。只适用共同准确g及所述正则性，不把reach当V界，也不排完整非线性闭合或近似Gram。
