@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜零degree2的非邻CD0整面排除。** [完整原证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-nonneighbor-edge-nonzero.md)：四mean逐行返原源，未先倒h；h0生active叶，补图付δ并保两factor及交集，真实CC/CD排所有根与零cross。结论再付CD单位，不依另刊接触定理，也不预称全degree2空。
+
 - **2026-11-29｜首位r0的实际两行来源与弱端点准确等价。** [完整证明](results/R267-appendix-original-r-zero-two-row-source-and-weak-endpoint-hyperinvariant-interface.md)：真D_n解析单位仅r0；删去旧循环第一列后，非零两输出及√δ费用等价于原正收缩E_n某弱极限有核，真K±/J返回同C超不变。全伴随cross、二次缺陷下界、B′模不变与固定有限柱统一正下界全保；端点存在性继续。
 
 - **2026-11-29｜剩余零degree2的原差极式恰三重接触。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-exact-triple-contact-polar.md)：原完整中心立方展开保全部项，H(w)旧单位排c=d及非邻差双零；邻差三重/非邻差单零准确，前两Taylor源普通返回与完整degree12余式保厚度/∞。真wAB三角其余原约束继续。
