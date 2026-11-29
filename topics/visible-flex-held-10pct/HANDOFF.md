@@ -8,7 +8,7 @@
 
 18:14:31 UTC双库真实partial/sparse clone及pull（run46294077191/job141443970568）：公1cbe32aafb3d4320e8aca33a73c4884e5b90392e；私742d4cc08640ed670d16a12c8d669d9b72e7d499。三README未变，QUEUE6b06f613364ff4429e308359886fefc02b375ba1认领匹配；原认领bcba8eadc56ebae21d4c3a5311c2940dfbe8fb2a为“进行中（Astra-held10-f9f458c8-20261129 / 2026-11-29）；在math-research-public”。前次17:30完整头保log/前版H；下一双库真pull≤19:05 UTC。
 
-原生Git发布每次真pull --rebase并核双README。最新18:30 job141448609903读7146d778f058e1e0d785b011bf0d4899b341b990→push 8ef5da26d654fe293233a894b27b5c7eadb92567，两README未变。17:50、18:05、18:11、18:14、18:20、18:25的完整实际读头/发布头已在log及前版H逐条保存。
+原生Git发布每次真pull --rebase并核双README。最新18:33 job141449638839读926fbe8c676025bd568d90f3302c92a4751b305c→push 84ccfe385df50165c0c3f31e171bd14d57031c43，两README未变。17:50、18:05、18:11、18:14、18:20、18:25、18:30的完整实际读头/发布头已在log及前版H逐条保存。
 候选只含本题小文本，独立分支实际git pull --rebase/正常push、遇非快进循环；仅删除本次成功临时分支。使用已有secret，非用户PAT。
 
 13:26本地执行器失联，18:06子代理短暂exec成功后18:07根exec又transport disconnected/环境unavailable。没有完成本地恢复pull；远端pull不更新旧工作树，也不抹去旧本地每小时同步缺口。根§8允许小文本connector建立审定候选，API读取不冒pull。最后本地公pull 1a397bdfeb254adc879f8eab3cb9b51b8fe112d5；私12:31:04为5f8c42b46764ecf1373acfd361b272fb523bb660。稳定恢复后先保护未推源，再两库rebase/规则差异/QUEUE。
@@ -34,7 +34,7 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129。
 |S36云端终态|46261793947 / 141342917886|17:37 timeout，零新接受，保artifact15321702704|
 |q20原2×32终态|46275715895 / 141386404967|post60 3.297823521e−9，幂fallback2.945687983e−8；均未过1e−9|
 |q20原post60续接|46295604065 / 141448807610|旧两返回prepare141448755985真过；首全6960行norm逐位闸后原64步已启|
-|slow36双严格锚|held10-slow36-g012-pair.yml|本提交从实际G=.001/.012完整两场起步，首新G=.014，全原门/真DN/fixed|
+|slow36双严格锚|46295922171 / 141449756117|从实际G=.001/.012完整两场起步，首新G=.014，原全门/真DN/fixed已启动|
 |slow36 G=.012终态|46283203558 / 141410022791|4904点/RMS3.524332784e−7，未过2e−7|
 
 [S58完整接受](notes/2026-11-29-f9f458c8-native-s58-accepted-resume.md)：λ=.03484046310055957、M48、1208点、RMS1.986036730732566e−7、metric2.0307854210974214e−9、BC2.090273146715016e−19、δ=.06809649808298174。artifact15318979140保真完整场，后pendingλ=.05226069465 raw8b36bd00b2aa8d379c5d475725c4dd6a799c61cb3a4b2606d11183eded8ce073；不重做旧六阶段。
@@ -54,6 +54,8 @@ S36最高真接受λ=.3754538333421505/M48：1717×145/48p，RMS1.99169800702614
 λ.40/.3875仅Newton步接受后owner−9，非整体接受。保ROOT/f9f458c8-M48-short36-lambda400/linear-006/candidate.json、全1715QR/J6；raw7b32c0f67e38555f438caa415daa4da112ef30edab41923a21435f152094338e。双端.02修正raw：ROOT/f9f458c8-M48-short36-lambda400-both-ramps-step6/unaccepted-inlet-ramp-0.02.npz，SHAa1376950db6a938a34512db0c9f0b8b5fb4e8c0aa89cf0f4b51eb84d47985175；193BC过/181改格实算，但旧cell1606 RMS.003230502819416108仍在。恢复复用J6/QR，必要仅改181格/BCJac。保未推A/B/C/D、区间Hessian源；M64仅真线性port无非线性接受。
 
 ## 既有证明与q20精确工作
+
+[完整四母场比较](notes/2026-11-29-f9f458c8-math-complete-resonant-inlet.md)已永久保存原73态/97BC/全414格的独立计算与原生候选生成器；仅one_native有该对照的原生基线，新组合本身未经此比较的Newton。其two_c2最坏材料ψ九次组引出已执行三阶路线，不重做四初场。
 
 [results.md](results.md)保R107–R125，不重做。R115是q20条件闭合；R119B核G=.1422/.1047<ρ<4.882；R120/R123仅部分直径；R122原解析Frenet域不替代原Hermite；R124原未解s18+半柱.17有D≤2.782757/见证≥.318067，未付reach；R125给最终核a2/a3必要门，不能硬拒中间设计。所有返回核/场重新核几何。
 
