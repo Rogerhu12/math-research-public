@@ -2,6 +2,7 @@
 """Regenerate the R329 M15 port and print its 54 binary64 coefficients as hex."""
 import argparse
 import hashlib
+import importlib.util
 import json
 import os
 from pathlib import Path
@@ -15,6 +16,12 @@ EXPECTED = {
     'position': 'd5f358acd72fa0481304edfcf88202f10dbf0991a668d8618b1b655b8254f28d',
     'first': '749a493f0596b8d5abff01dedb1d682ee286a6f1472195354bcc48cc40223508',
     'second': '1724aff6d280f13688fbe7575529513cc53f56290d772e6389400ff4cd8ddc2c',
+}
+OBSERVED_RETRY = {
+    'radius': EXPECTED['radius'],
+    'position': '710dde81e7a0ec3af7576982b5cd9a29f0113a54aad66e2ebc7fa152c0b3f419',
+    'first': 'cbadcc30117c70c2ed0e24b657862e7251697873adb4eba2e888e23ac1f6a6de',
+    'second': '3f158878465cd8b9b5782115a57e3ca3caaec0f6ab605e85a98fcf6a92a1d468',
 }
 PORT_SHA = '648b98fba148a52242d23a42d2fd5179c25f5287e8e35c45e3f282e130bfea65'
 SOURCES = {
@@ -32,18 +39,68 @@ def sha(path):
         return hashlib.file_digest(f, 'sha256').hexdigest()
 
 
-def main():
-    ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument('--scripts', type=Path, default=Path(__file__).resolve().parent)
-    ap.add_argument('--work', type=Path, required=True)
-    ap.add_argument('--existing', action='store_true',
-                    help='Validate existing d3fine.json, d3m15.npz and d3-port-m15.json')
-    a = ap.parse_args()
+CANDIDATE_SOURCES = {
+    '3f95_strong_prufer_reach.py': '1ba4f52a6be662470ed69d6d370bf4f07b7787b7e22ccae8592fcafdab23a8b7',
+    '3f95_strong_prufer_slope.py': '2157b4e1880f66f020a891bcc9bb933df1521090f46577fdd52d673e69658bb0',
+    '3f95_strong_prufer_coefficients.py': 'a6c82a1c8c688a4738392e02e8d2a363cd33e04458bd67226d6d0ab2452e4540',
+    '3f95_short_exact_port.py': 'cdb2377afc8f579f0bdfabccb75a95c355ada80ee441cb18d9d3668c24ecfcc8',
+}
+
+
+def candidate_certificate(scripts, data, field, port, hashes, physical_port):
+    if not __debug__:
+        raise ValueError('R332 arithmetic assertions must be enabled')
+    if any(sha(scripts/n)!=expected for n,expected in CANDIDATE_SOURCES.items()):
+        raise ValueError('Original physical certificate source changed')
+    path = scripts/'3f95_strong_prufer_reach.py'
+    original = path.read_text()
+    # Retain every R332 check and proof operation. Rebind only the four M15
+    # receipt literals in this separately identified in-memory consumer.
+    adapted = original
+    for key, known in EXPECTED.items():
+        if adapted.count(known) != 1:
+            raise ValueError('Unexpected historical identity literal')
+        adapted = adapted.replace(known, hashes[key])
+    namespace = {'__name__':'independent_R332_candidate', '__file__':str(path)}
+    exec(compile(adapted,str(path),'exec'), namespace)
+    certificate = namespace['certify'](data, field)
+    p = scripts/'3f95_short_exact_port.py'
+    spec = importlib.util.spec_from_file_location('R330_true_mouth', p)
+    actual_port = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(actual_port)
+    mouth = actual_port.certify(data,field,port)
+    gram = physical_port['certificate']
+    if (certificate['field']!=hashes or not gram['certified_less_than_2e_9']
+            or not certificate['coefficient_hessian']['pass_budget']
+            or certificate['physical_reach_strictly_above']!=.1329
+            or mouth['records'][port.name]!=sha(port) or mouth['rationalRadius']!='27/20'):
+        raise ArithmeticError('Incomplete independent Gram/geometry/analytic-mouth certificate')
+    return {'R332_original_sha256':sha(path),
+            'R332_candidate_consumer_sha256':hashlib.sha256(adapted.encode()).hexdigest(),
+            'field_array_sha256':hashes,'matches_trial_46271913057':hashes==OBSERVED_RETRY,
+            'certificate_kernel_sha256':CANDIDATE_SOURCES,
+            'Gram_certified_less_than_2e_9':True,
+            'Gram_upper_display':gram['continuous_bound_display'],
+            'full_disk_reach_strict_lower':.1329,
+            'normalized_Hessian_display':certificate['normalized_Hessian'],
+            'horizontal_lipschitz_display':certificate['horizontal_lipschitz'],
+            'rational_R_mouth':'27/20','true_minus_printed_mouth_upper':mouth['mouthResiduals'],
+            'R330_input_file_sha256':mouth['records']}
+
+
+def provide_disk(work, *, scripts=None, new_candidate=False, existing=False):
+    """Build and validate one full disk and its material port in work.
+
+    Historical mode requires the original byte identities. Candidate mode
+    pays the complete reach/Gram and analytic trace checks on this field.
+    The fine/coeff/port entries are pathlib objects usable by downstream code.
+    """
     for name in ('OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','OMP_NUM_THREADS','NUMEXPR_NUM_THREADS'):
         os.environ[name] = '1'
     import numpy as np
     import scipy
-    s, w = a.scripts.resolve(), a.work.resolve()
+    s = (Path(scripts) if scripts is not None else Path(__file__).resolve().parent).resolve()
+    w = Path(work).resolve()
     w.mkdir(parents=True, exist_ok=True)
     fine, check = w/'d3fine.json', w/'d3check.json'
     field, port = w/'d3m15.npz', w/'d3-port-m15.json'
@@ -53,7 +110,7 @@ def main():
     def arr_hash(x):
         return hashlib.sha256(np.ascontiguousarray(x, dtype='<f8').view(np.uint8)).hexdigest()
     check_sources()
-    if not a.existing:
+    if not existing:
         if any(p.exists() for p in (fine,check,field,port)):
             raise FileExistsError('Fresh temporary M15 files required')
         # Imported legacy modules also inspect process.argv. Keep argv neutral
@@ -77,9 +134,9 @@ for (const [path, args] of [[process.env.M15_FINE,[20,6,0,200]],
                       'python':platform.python_version(),'numpy':np.__version__,
                       'scipy':scipy.__version__,
                       'node':subprocess.check_output(['node','--version'],text=True).strip()}),flush=True)
-    if len(radius)!=13161 or rh!=EXPECTED['radius']:
+    if len(radius)!=13161 or (rh!=EXPECTED['radius'] and not new_candidate):
         raise ValueError('Original M15 physical radial nodes were not reproduced')
-    if not a.existing:
+    if not existing:
         feedback = subprocess.run([sys.executable,str(s/'2ecf-prufer-symmetry-harmonic-feedback.py'),
             str(fine),str(field),'--order','15','--steps','12','--verify',str(check)],
             cwd=w, stdout=subprocess.PIPE, text=True, check=True)
@@ -91,27 +148,60 @@ for (const [path, args] of [[process.env.M15_FINE,[20,6,0,200]],
                  [('position','delta'),('first','derivative'),('second','second')]}}
     print(json.dumps({'stage':'M15-array-identities','sha256':hashes,
                       'historical_equal':{k:hashes[k]==v for k,v in EXPECTED.items()}}),flush=True)
-    if hashes != EXPECTED:
+    if hashes != EXPECTED and not new_candidate:
         raise ValueError('Field coefficients differ from the historical R329 M15')
-    if not a.existing:
+    if not existing:
         subprocess.run([sys.executable,str(s/'2ecf-prufer-macro-port.py'),str(fine),
             str(field),str(port),'--scale','.5','--height','.85'],cwd=w,
             stdout=subprocess.PIPE,text=True,check=True)
     raw_hash = sha(port)
     d = json.loads(port.read_text())
     c = np.asarray(d['cylindricalRadialPVA'],dtype=np.float64)
-    if (d['certificate']['hashes']!=EXPECTED or d['fundamental']!=3
+    if (d['certificate']['hashes']!=hashes or d['fundamental']!=3
         or d['physicalScale']!=.5 or d['correctedAxisHeight']!=.85
         or c.shape!=(3,3,6) or not np.all(np.isfinite(c))):
         raise ValueError('The printed mouth does not bind the complete true radial jets')
     print(json.dumps({'stage':'M15-port-identity','sha256':raw_hash,
                       'historical_equal':raw_hash==PORT_SHA}),flush=True)
-    if raw_hash!=PORT_SHA:
+    if raw_hash!=PORT_SHA and not new_candidate:
         raise ValueError('The printed complete M15 port differs from its historical identity')
-    print(json.dumps({'stage':'M15-registered-port','port_sha256':raw_hash,
+    cert, proof = None, None
+    if new_candidate:
+        cert = candidate_certificate(s,fine,field,port,hashes,d)
+        proof = w/'r332-r330-candidate-proof.json'
+        encoded = (json.dumps(cert,indent=2,allow_nan=False)+'\n').encode()
+        if proof.exists():
+            if proof.read_bytes()!=encoded:
+                raise FileExistsError('Existing candidate proof has a different identity')
+        else:
+            with proof.open('xb') as f:
+                f.write(encoded)
+        print(json.dumps({'stage':'M15-new-candidate-proof-identity',
+                          'proof_sha256':sha(proof)}),flush=True)
+        print(json.dumps({'stage':'M15-new-candidate-full-certificates',**cert},
+                         separators=(',',':')),flush=True)
+    historical = hashes==EXPECTED and raw_hash==PORT_SHA
+    label = 'M15-registered-port' if historical else 'M15-new-candidate-port'
+    print(json.dumps({'stage':label,'port_sha256':raw_hash,'historical_equal':historical,
         'field_array_sha256':hashes,'axis_height':.85,'physical_scale':.5,
         'cylindricalRadialPVA_hex':[[[float(x).hex() for x in row] for row in plane]
                                     for plane in c]},separators=(',',':')),flush=True)
+    return {'fine':fine,'coeff':field,'port':port,
+            'identity':{'historical_equal':historical,'port_sha256':raw_hash,
+                        'field_array_sha256':hashes,'matches_trial_46271913057':hashes==OBSERVED_RETRY},
+            'R332_R330_candidate_certificate':cert,'certificate_path':proof,'printed_port':d}
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument('--scripts', type=Path, default=Path(__file__).resolve().parent)
+    ap.add_argument('--work', type=Path, required=True)
+    ap.add_argument('--existing', action='store_true',
+                    help='Validate existing d3fine.json, d3m15.npz and d3-port-m15.json')
+    ap.add_argument('--new-candidate', action='store_true',
+                    help='Evaluate this actual new field with its own full R332/R330 certificates')
+    a = ap.parse_args()
+    provide_disk(a.work,scripts=a.scripts,new_candidate=a.new_candidate,existing=a.existing)
 
 
 if __name__=='__main__':
