@@ -280,3 +280,7 @@ K=−15的两个父均权一，靶属周期由两固定二次扭的精确L/Ω=4�
 ### 2026-11-29 13:56:53 UTC — R295 §67
 
 原PF微分恒等与CM靶给t_C e₂*≡−2，真热时间精确匹配六阶Hermite关联分次。保√α、dU及O相位后，该单壳变换为χu⁻⁵，原紧读者须χu，所以完整T平均将六阶芯消去；不能以单C的21/2证明J′。 [全文](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。单结论即推；备用API公开45e82e1467af38b88894d16a169483c435264633、私库52266688ce03f265bbb370ceb89191d915c22a37，四README/QUEUE保持；实际pull待执行器恢复。
+
+### 2026-11-29 13:56:57 UTC — R295 §68
+
+原有标Teich作用使偶m壳相对原读者差u⁻ᵐ，首正相容为p+1。保所有p极，H_p的第二紧读数首项为−b(2η)^((p−1)/2)、估值恰1/2；Dwork数位界统一支付所有较低项。所乘s_(p+1)单位性是旧充分门，真框与所有更高同相位项未付。 [全文](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。单结论即推；备用API公开81b5f84300750312a100a4e10399881adda48e0d、私库955e1ad0cdf47a9e33efcf29148ae2008e4fa981，四README/QUEUE保持；实际pull待执行器恢复。

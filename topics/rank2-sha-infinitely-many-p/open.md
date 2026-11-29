@@ -209,3 +209,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R295 §67：原六阶热壳及完整Cartan相位
 
 **已证明。** 原PF微分恒等与CM靶给t_C e₂*≡−2，真热时间精确匹配六阶Hermite关联分次。保√α、dU及O相位后，该单壳变换为χu⁻⁵，原紧读者须χu，所以完整T平均将六阶芯消去；不能以单C的21/2证明J′。 [完整证明](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
+
+### R295 §68：第一相位相容Hermite窗的完整半阶
+
+**已证明。** 原有标Teich作用使偶m壳相对原读者差u⁻ᵐ，首正相容为p+1。保所有p极，H_p的第二紧读数首项为−b(2η)^((p−1)/2)、估值恰1/2；Dwork数位界统一支付所有较低项。所乘s_(p+1)单位性是旧充分门，真框与所有更高同相位项未付。 [完整证明](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
