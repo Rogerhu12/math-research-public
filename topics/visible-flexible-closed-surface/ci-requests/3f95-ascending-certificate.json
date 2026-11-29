@@ -1,12 +1,14 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
   "source": "91a0aff99adc5b17fc1300d2a686e2c31faeafcb",
-  "workflow": "b4fd8965f01f93e661e383563a0de6b50b3bfc25",
+  "workflow": "ab80d3e5cb24943e3d5a075a11f20ccaf64576c9",
   "original_search_run": 46310767429,
   "case": "prove a real continuous whole-domain strict decrease on the same actual toroidal crown target",
   "temporary_only": true,
   "complete_parent_run": 46311540350,
   "selected_historical_coeff": "b08d6736c7d859fd42e439d029c605f1335fb1c3bc8657b88c0091763fc28071",
-  "previous_run": 46312437087,
-  "repair": "Remove unrelated R21 prefix dependency; use only the complete canonical R358 payload and its exact manifest, current physical replay and unchanged complete comparison."
+  "previous_run": 46312880134,
+  "previous_upper": 0.05997546016555789,
+  "previous_lower": 0.05712245789727943,
+  "refinement": "Use 4096 true half-sector cells and dyadic radial depth 12 on the identical physical field and exact 181-angle metric."
 }
