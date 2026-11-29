@@ -261,3 +261,5 @@
 - [R859（已证明的条件坐标构造）：同一冻结度量的正材料钟与全特征](results/R859-a-positive-material-clock-on-all-characteristics-of-the-frozen-Enneper-shell.md)。真实成功根与全壳资格仍开。
 
 - [R865（已证明的条件构造与整像不变量）：宽幅固定底面和所有欧氏对齐下的分离](results/R865-a-broad-stationary-bottom-and-whole-image-Euclidean-separation.md)。新全g；理想双轴整像的严格正下界不授有限等距壳。
+
+- [R866（已证明）：一实均曲率场、双侧全部Hopf矩、有界传播与真实外端空间位姿](results/R866-one-real-mean-curvature-field-and-both-marked-Enneper-Hopf-moments.md)
