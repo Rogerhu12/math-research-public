@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **已证明／unit211 a=h=0 全图真首一t³与完整九原二十七列** — [R150-appendix-unit211-h-zero-a-zero-complete-simple-NP-means-global-monic-t-cubic-and-twenty-seven-original-columns.md](results/R150-appendix-unit211-h-zero-a-zero-complete-simple-NP-means-global-monic-t-cubic-and-twenty-seven-original-columns.md)：PB/NB/EB/PC四个真实首项的显示ordinary单位组合构造原理想中首一三次；固定差商回E0/FN/FP/M1，九值与余式双向等价，3×27列给准确商呈示。没有倒新头或假设最终商自由，Hcal0既有≤2400核心保；全物理仍开，零程序。
+
 - **已证明／唯一单点半权的真平方零压缩、两个整面排除及三参数mean模型** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-original-nilpotent-compression-and-three-parameter-mean-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-original-nilpotent-compression-and-three-parameter-mean-model.md)：全部四mean给C²=Q P0/2；原节点排整C0、原mean排整φ0，普通对角覆盖保全部厚度，v与差值付款；三线性系数精确呈示mean并普通付唯一D头，三个比值加原尺度双向恢复。UD旧unit、全节点/物理仍开，零程序。
 
 - **已证明／三邻K4非邻D列与原零点邻值列比例整面为空** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-proportional-nonneighbor-and-zero-columns-is-empty.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-proportional-nonneighbor-and-zero-columns-is-empty.md)：完整ED/H(w)保nf，原mean及真H常数头排整个f0后付n0；完整原三维N/P、同一第五点贡献与普通末端返6102，未倒未知二次头。只付两比例minor单位理想，全部厚度保，零程序。
