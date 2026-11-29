@@ -38,5 +38,5 @@ root于2026-11-29T19:08:42.367199+00:00在公共Actions临时partial sparse clon
 <!--run120-null-moment-straight-intervals-long-gc-->120 [实测](notes/run120-null-moment-straight-intervals-long-gc-46272412520-1.json) 双README真pull df0b3e2fb42ad8d676832653298ae83347aa8cb0
 <!--run124-fixed-analytic-guide-complete-spheres-enriched-forward-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-enriched-forward-46296788551-1.json) 双README真pull 3b2c0194fe0ff2fc9a63d12294c7c6781f1185ed
 <!--run124-fixed-analytic-guide-complete-spheres-standard-forward-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-standard-forward-46296788551-1.json) 双README真pull 99c6a4779d853fd7422ba8e08dc4919a4c8a7145
-<!--run121-compensated-common-rotation-long-gc-->121 [实测](notes/run121-compensated-common-rotation-long-gc-46285742402-1.json) 双README真pull 2bf75ef2d540eb15b69ae2173d6c257a23cc5fc1
 <!--run121-compensated-common-rotation-short-gc-->121 [实测](notes/run121-compensated-common-rotation-short-gc-46285742402-1.json) 双README真pull 9e92a11832a31eeb70b691d5f7c38bc950947f0a
+<!--run121-compensated-common-rotation-long-gc-->121 [实测](notes/run121-compensated-common-rotation-long-gc-46285742402-1.json) 双README真pull 764a7619dea6d9a6ad4d0e04d75a4974a0a9fe7c
