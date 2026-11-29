@@ -2,14 +2,16 @@
 
 日期：2026-11-29（UTC）。会话 Astra-ISP-8542378f-20261127。AI-assisted GPT-6 Astra Pro。
 
-**这是尚未执行的第一次新输入。** 它只处理 $\widehat B_N=0$，不恢复 JN 的 29 次域或其它冻结尾。固定 $\mathbb F_{1009}$，零源依赖，120 秒、1 GiB，外层 135 秒。任何资源截止后未返回的域或目标完整冻结，不续算、不重排、不改算法补跑。
+**唯一首次执行已于2026-11-29 06:05:31—06:05:51 UTC完成，20.522187962秒、退出0。** [正式原排除](../results/R150-appendix-unit211-W-b0-f-zero-entire-fixed-T-N1-slope-zero-C88-nine-original-exclusion.md)与[实际小回执](2026-11-29-unit211-W-b0-f-zero-fixed-T-N1-slope-zero-seven-weight-nine-original-fields-8542-execution-metadata.json)记录C88全部九个整域的普通九原返回。以下保留执行前冻结的原规格，未重跑。
+
+**原首次输入规格。** 它只处理 $\widehat B_N=0$，不恢复 JN 的 29 次域或其它冻结尾。固定 $\mathbb F_{1009}$，零源依赖，120 秒、1 GiB，外层 135 秒。任何资源截止后未返回的域或目标完整冻结，不续算、不重排、不改算法补跑。
 
 源：[2026-11-29-unit211-W-b0-f-zero-fixed-T-N1-slope-zero-seven-weight-nine-original-fields-8542.py](2026-11-29-unit211-W-b0-f-zero-fixed-T-N1-slope-zero-seven-weight-nine-original-fields-8542.py)。
 
 - Git blob：`87d8cf0f6effcbc5af8dac3b2742923dbbb10e8f`；
 - 字节数：33,637；
 - SHA256：`8cf9681487d4a3deffb2183f1a2df461441d8e435a062aa39d4630ad9c99c784`；
-- 当前数学执行次数：0。
+- 登记时数学执行次数：0；现为1，已完整结束。
 
 源的远端 create/fetch 全字节匹配。作者完成逐段静态文本审读及计数器/单一时钟文本检查；本地 AST-only 检查在进程创建前遇环境失联，因此不冒称已完成 AST 或数学运行。本说明不预记 gcd、次数、因子、单位目标或排空。
 
