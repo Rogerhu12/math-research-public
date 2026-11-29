@@ -1,7 +1,7 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "source": "462eb79040d976d35ac7682eee70e6781165c197",
-  "workflow": "b7f0bde9692d3fc474f9e5561e30f39fb470e297",
+  "source": "f6c3859651b9bc50c4bbd1aa4788700d9c8a88e4",
+  "workflow": "8936fc409b452d6c40093ccaa81236b14d52b3f2",
   "original_parent_run": 46312880134,
   "target": "a1b9686566539dd1d595ff96608057b969af516f55af9f0efa0e5b16e7da36e0",
   "spaces": [
@@ -14,10 +14,9 @@
       16
     ]
   ],
-  "steps": 16,
+  "steps": 12,
   "temporary_only": true,
-  "previous_run": 46314666519,
-  "repair": "Each of the two actually reproduced 8/8 numerical parents has its own checked full-domain certificate and its own precise archive and coefficient identity.",
+  "previous_run": 46315340139,
   "parents": [
     {
       "field": "ef4ace5203db8b066a7314ee1041829638e2a5d7a8d18d8b93d64557a033714b",
@@ -29,5 +28,7 @@
       "coefficient": "eb9e5f3edd64ea2d65702bf7e84dbb4e2a9b789b15444cc511aedec0cf2abe8e",
       "certificate": 46313611323
     }
-  ]
+  ],
+  "previous_true_16": "367493956c6f0c6e3e75896bc45b00b68748ceae1e7f829a038c3ff774cc3d21",
+  "active_inequality": "actual generalized principal curvature at the membrane wall, both signs; all four true observers and original geometry gates remain mandatory"
 }
