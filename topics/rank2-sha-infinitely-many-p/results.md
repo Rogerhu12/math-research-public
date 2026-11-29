@@ -587,3 +587,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R1078§31：同一四元数剩余符号与完整超奇异母非零
 
 原两水平线的对数角同为实际α=a+bΠ中的b/a在两位的剩余符号；完整原标、微分、范数与终顶条件保全。原权一Miller形式的首Fourier系数在每个Weil分量固定非零，Hasse除法给全部充分大惰性p上的超奇异母非零，尚不能分离指定(+,+)权。 [同编号全文](results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)。
+
+### R295§52：原同时角的两平方比较、整权差与二盘六位读数
+
+原Ξc及负点T_{−cQʳ}的全局部标记保全；以秩零伴随给不除零的两平方恒等。全Hecke范数构成真正整权差，固定两盘读出全部21个精度六系数；固定Kronecker系数高度给密度一素上的多角低权单位，仍未排原坏高整除。 [同编号全文](results/R295-original-s-negative-rays-and-integral-sphere-readers.md)。

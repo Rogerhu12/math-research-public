@@ -7,12 +7,12 @@
 固定 E/Q、rank≥2、无穷不同 p 的通常全 Sha[p∞] 有限；固定有限族联合无穷可用鸽巢。有限 p、变曲线或条件接口均非完成。root 独占 refs/H/open/log/index；每结论即推，非FF或 cannot-lock-ref 立即实际 pull --rebase、核 README 差异、再推至成功，禁 force。两库每推前且至少每小时实际 pull；新规则只读 diff 立即执行，已读提交记此。已登记不重做。令牌只在命令行/进程，不入文件、提交或 API。
 根12无额外审批门；根16新代理须 gpt-6.2-astra/ultra。**数学执行仅公开 Actions：4CPU/16GB/6h，账户≤20并发**；本地仅文本、哈希、语法。根15不存可重算输出、log、矩阵，仅源/参数/run/hash。H<10KB、每MD<100KB、topic<200MB。
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
-[此前完整H](notes/2026-11-29-handoff-before-full-f-and-horizontal.md)保至R295§51/R1077§41/R1078§30及全部归档链；[此前完整open](open-before-full-f-and-horizontal-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
+[此前完整H](notes/2026-11-29-handoff-before-integral-all-depth-readers.md)保至R295§51/R1077§42/R1078§31及全部归档链；[此前完整open](open-before-full-f-and-horizontal-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
 
-- 最新实际pull --rebase：公开09:58:11 UTC/main 3c2447eb0675d90a937ed6a39e3b72ea1762d5e4（2026-11-29），私库09:58:16 UTC/main e6c8020dd1d023d171676016f6b180b04cb0d786（2026-11-29）。
+- 最新实际pull --rebase：公开10:01:18 UTC/main 6e9e78a531dd830587cf3bdd925001d39c78f0f6（2026-11-29），私库10:01:23 UTC/main b2a9ba59f111fd8813350d56189647c5766b3978（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse-index，不加depth1；持久树与refs在rank2-git-persistent-20261129-0827，objects暂存/dev/shm，09:15已于断连后用部分克隆补齐。环境事故和一小时pull延误逐字保此前H及[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
-已推R295至§51、R1077至§42、R1078至§31。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
+已推R295至§52、R1077至§42、R1078至§31。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -25,11 +25,12 @@ R1067的原野Weil、全native低矩及三差与原I³槽结论、旧卷位置�
 
 R1077已登记至§42，全文见 [E63完整源](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)、[原O母量续卷](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)及 [七同源与同处派生类](results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
 E63两点由5/11二下降独立；κ=2−δ、D=252、h=D/κ。完整ε63、253平滑、真实θ、usual全Selmer s≥2且坏s≥4保全；JLK两变量及局部整基给两位真实I^s，不借全域自由假设。固定R_h(ξ)=0、R′_h(ξ)≠0，全部π/β纤维与κ²四十二标记已付；固定Cauchy全矩不得代原单槽。
-§§27–34付全七线迹与原π局部杯；反对角不可径直全域除法。§§35–38付D4双CM真张量、四普通残数−2:2:1:1、双普通核零及逐全部水平DVR的BF行列式像。§39反号首Y-Bockstein零，真两普通位消E′单位主元，系数在(X,Y²)^(s−1)、f主导在(X,Y²)^s，坏时W阶≥8；二阶保秩一补偿。§40完整圆分CM主猜想给倍率和大对数节点单位。§41真三变量W=0消秩零复形但保H²全部Smith因子，JLK/253/六轨得pr_E z=u·Z_Robert，u(0)≠0；整个原两变量平面对应，不把纯W²等于原t²。§42以F真整迹基、全单位及两分歧Gauss逐项比较CS有界测度与原Rankin切片，保全未分歧相位，坏W阶≥8移同一母。独立原O/T²和完整混合二阶非零仍未付。此七同源卷已近100KB，下节必须开续卷。
+§§27–38的全七线、同处杯、真D4双CM及逐水平BF行列式保此前H。§39真两普通位消E′单位主元，系数在(X,Y²)^(s−1)、f主导在(X,Y²)^s，坏W阶≥8；不可删二阶秩一补偿。§40完整圆分CM主猜想给倍率/大对数节点单位。§41真三变量W=0保H²全部Smith因子，pr_E z=u·Z_Robert且u(0)≠0，识别整个原两变量平面。§42保F完整驯导子、单位和两分歧Gauss，CS有界测度等同原Rankin切片，坏高阶移到同一母。独立原O/T²和完整混合二阶非零未付。七同源卷97KB，下节另卷。
+
 
 ## 原 S 的独立直接门
 
-R295至§51。[完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。§§41–44付原极的Cartier²、完整Hecke中心极限、各盘残数与反向分母。§§45–47付固定权25忠实角、相反CM型/共同Ω归一、辅助7/19及原signed指定角深层非零；非零不代估值上界。§48真有向同源的原中心/指定角/cusp三项准确残数恒等仍需排相消。§49原Rubin负一特化经Kato原r=1角及系数Frob等同相对L值；同一固定dlog在物理LT首层的四系数精度给原A赋值，参考首系数unit。四项不零等价旧s_(p+1)单位。新[负射线卷](results/R295-original-s-negative-rays-and-integral-sphere-readers.md)§50正权Kato实现a=p^(2r)的原负专化，保全有限Gauss/CM格/系数Frob；CST真实周期比的估值为2r·ord₀J+c_p，参考及目标在足够大r非零。统一整参数/框给完整径向迹；权零极限导为真权二尖点形式，不能伪装成有理函数对数。§51以BFH局部全分裂二次扭作共同指数泛函的非零见证，BKO参考signed整基给初值非零同角的全部r参考非零；不改变主曲线，不证参考赋值。所需2r+O(1)上界仍未付。
+R295至§52。[完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。旧§§41–49的原Cartier²、完整Hecke、指定角和负一特化比较逐字保此前H及原卷；四系数精度单位门不比旧s_(p+1)弱。新[负射线卷](results/R295-original-s-negative-rays-and-integral-sphere-readers.md)：§50以高权Kato保原角/CM格/系数Frob实现T_{−p^(2r)}，真实CST周期比v(P17/P1)=2r·ord₀J+c_p。统一整参数/框给完整径向迹；权零极限是权二尖点形式，不能装成有理函数对数。§51 BFH全局扭仅见证同一signed整基的局部指数非零，得初值非零同角的全部r参考非零。§52变权和Ξc一起移，原秩零伴随给不除零两平方式；全范数整权差在同一双盘给21个精度六系数，坏J′零迫v≥2(3+vp(c))。固定Kronecker高度给密度一素的多角低权单位，尚未排这些高整除或付2r+O(1)上界。全Witt后续仍审中。
 
 
 [R295](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md) 原固定 S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)、X=x³、s6=1。真正普通Katz平方及AH usual全Selmer给 2+corankSha≤2ordG；原J′_S(0)≠0即足够（有理非零，无需单位）。R300全p-core保真实S，不能换输入。

@@ -113,3 +113,133 @@ At $T_a=q_{\rm ac}^{-a}-1$, specialize the local module in the common convention
 The twisted exponential is nonzero by $L(f_a\otimes\chi_D,a)\ne0$. If the common local map annihilated $\xi_1$, it would annihilate $b_D(T)\xi_1$, a contradiction. Applying the same Kato identification to $\xi_1$ proves the asserted nonzero reference value. The argument establishes no valuation for $b_D(T_a)$ and replaces neither the target curve nor the original sufficient Sha comparison.
 
 Sources: D. Bump, S. Friedberg and J. Hoffstein, “Nonvanishing theorems for $L$-functions of modular forms and their derivatives”, Invent. Math. 102 (1990), 543–618, introduction Theorem (ii), https://wstein.org/papers/bib/bump-friedberg-hoffstein-nonvanishing.pdf . A. Burungale, S. Kobayashi and K. Ota, “$p$-adic $L$-functions and rational points on CM elliptic curves at inert primes”, JIMJ 23 (2024), §2.2.1 (2.7)–(2.9), §3.1.1, Proposition 3.1, §3.3.1 and (3.14), proof of Corollary 4.11(i), https://doi.org/10.1017/S147474802300021X . K. Kato, Astérisque 295 (2004), §15.8, Lemma 15.11, (15.16.1) and Theorem 12.5(1), https://archive.numdam.org/item/AST_2004__295__117_0.pdf .
+
+## 52. 原同时角的两平方比较、整权差与二盘六位读数
+
+**状态：本节所列恒等、整性及比较已证明；原指定读数的独立非零或目标估值上界仍未证明。**
+
+Use the physical reversed marking, the projected plus theta and the original R303 Rubin coefficient $\mathcal A$ of $E_{17}$ compared with $E_1$. Set $Q=p^2,d=p+1$, write $u$ for a Fourier parameter, and denote the full Hecke norm of $E_{p-1}$ by $B_p$. It has weight $Q-1$, integral $u$-expansion congruent to 1 modulo $p$, and vanishes in characteristic zero at every actual marked neighbour $Q_C$ of the inverse Frobenius marking. All tangent and frame normalizations below are the ones in the negative-ray note. We discard a fixed finite set of primes, including primes of the level, the chosen finite transforms and the nonzero fixed pairing constants. The conclusions using simultaneous rank-zero Katz weights use the specified inert progression and the further fixed progression in that weight. This calculation concerns the usual full Sha gate $J'_p(0)\ne0$ of R303.
+
+### 52.1. Changing the angular label and the arithmetic weight together
+
+For every $c>1$ congruent to 1 modulo 24, put
+$$
+ a=cQ^r,\quad m=a-1,\quad \Xi_c=\Theta^c\eta^{-1},\qquad
+ \Theta=[\psi_1/\bar\psi_1\bmod p],\quad\eta=\psi_1/\bar\psi_1 .
+$$
+Then $\Xi_c\eta^{-m}=\Lambda^a$, $\Lambda=\Theta\eta^{-1}$. One may use the same formula with $\psi_{17}$: its ratio differs by $\rho^2$, $\rho=\psi_{17}/\psi_1$ sextic, and the correction is $\rho^{2(c-1)}=1$. The character $\Xi_c$ is trivial on the rational center and at the fixed nonsplit tame places as an entire local character. More explicitly, use the CM identity $\bar\psi=\psi\circ c_K$. At 2 and 17 choose the rational uniformizers 2 and 17, so $\eta_v=\Theta_v=1$ on them. At 3 choose $\delta$, with $\delta^{c_K}=-\delta$; then $\eta_\delta(\delta)=\psi_\delta(-1)^{-1}\in\{1,-1\}$, whose Teichmüller lift is itself, and odd $c$ gives $\Xi_c(\delta)=1$. On the three local unit groups the ratio is in $\mu_6$, so $24\mid c-1$ kills the entire remaining character. Indeed there the unit parts have order dividing six and the uniformizer phase for a CM generator is a root of unity of bounded order dividing twelve. Its opposite-torus $p$-weight is $\xi^{-c}$. This character is nontrivial since $c$ is odd and $d$ even; being faithful would additionally require $(c,d)=1$.
+
+For $j=17,1$ write $P_{j,a}$ for the actual opposite-torus sum of the prescribed fixed tame plus projection $h^{j,+}_{a-1}$ of $\operatorname{AI}(A_0^c\psi_1^{a-1})$, with angular weight $\xi^{-c}$, using the transported differentials. Here $A_0^c$ denotes conjugation of the Artin character as in R295 and is unrelated to the integer $c$. Use toric character $\mu_m^j\Xi_c\eta^{-m}$. The splitting of the two GL1 factors, with arithmetic center 1, is
+$$
+ L(\psi_j\chi\Xi_c,1)\,L(\psi_j\Lambda^a,1).
+$$
+All underlying local test vectors may be kept fixed in unitary normalization: the two nonsplit bad CM inductions are locally interchanged by conjugation since $\eta^m=1$, and the original nontrivial spherical-neighbour projector at $p$ has norm ratio $1/p$ for *every* nontrivial character of the compact orbit. The archimedean extreme weight, period powers and the residual $p$-normalization are the same between $j=1,17$. The rational normalizer used in the negative-ray note makes the two periods in CST's pairing literally equal.
+
+Use also an auxiliary induction $\operatorname{AI}(\psi_1^{c-1})$, with toric character $\nu_j\psi_1^{c-1}\Xi_c\eta^{-(c-1)}$, $\nu_j=\psi_j\chi$. Its tame test $h'_{j,c-1}$ can be fixed uniformly in the indicated weights: at all bad nonsplit places the induction is principal and its compact torus contains every compatible character, and at all other good places use the spherical vector. Write $Q_{j,c}$ for its opposite sum on the identical neighbours with character $\xi^{-c}$. Its two factors are
+$$
+ L(\nu_j\Xi_c,1)\,L(\nu_j\Lambda^c,1).
+$$
+These are square identities over $\mathbf C$. They also apply if a central factor vanishes. The first factor for $Q_{j,c}$ is the identical fixed-in-$a$ factor for $P_{j,a}$.
+
+The true negative-ray Kato comparison now uses $\lambda_{j,a}=\psi_j^{2a-1}\Theta_j^{-a}$. Here $\Theta_j^{-a}=\Theta_j^{-c}$; neither the change of label nor the high tensor changes the original analytic variable. In fact
+$$
+ \lambda_{17,a}/\lambda_{1,a}=\rho^{2a-1-2c}=\rho^{-1},\qquad
+ \bar\lambda_{j,a}N^{1-a}=\psi_j\Lambda^a .
+$$
+Thus the rank-one Kato tensor identification, coefficient Frobenius, identical finite Gauss line, sextic descent and Néron-unit comparison of the negative-ray note apply verbatim with the displayed finite exponents. The point is $T_{-a}=q_{\rm ac}^{-a}-1$, with $v_p(T_{-a})=1+v_p(a)$. For the quadratic companion pair $\nu_{17},\nu_1$, the quadratic twist cancels in each angular ratio, so the same statement holds at $T_{-c}$ with the same $\Lambda$. Both companion curves $E_{-136},E_{-8}$ have fixed nonzero central modular-symbol values (R295 §35), respectively 4 and 1 in real-period normalization. Their primitive CM periods differ from these by a fixed nonzero algebraic change of basis. Outside fixed primes, BKO, proof of Corollary 4.11(i), shows that both local elliptic classes generate the same signed line after the genuine $p$-local isomorphism. Hence their relative coefficient $\mathcal A_\chi(T)$ is in $\Lambda_{\rm ac}^\times$.
+
+Consequently we have the following un-divided comparison of $p$-adic valuations:
+$$
+ 2v_p(P_{17,a}Q_{1,c}) =
+ 2v_p(P_{1,a}Q_{17,c})+
+ v_p\mathcal A(T_{-a})-v_p\mathcal A_\chi(T_{-c}).       \tag{1}
+$$
+Use the zero convention, or read it as the equality of the two products squared up to a $p$-adic unit and the displayed two local coefficients. Indeed the factors $L(\nu_j\Xi_c,1)$ occur on both sides as an identical product, without any division when either is zero. The two moving $L$-value comparisons come from equalities of the localized classes under the same linear specialization and dual exponential. A zero reference exponential forces the compared source exponential to be zero as well, and for the companion pair the proportionality scalar is a unit in both directions. Thus both products vanish in these cases. In the remaining case one takes the genuine ratios. The distinct CST factors between $j=17,1$ are confined to 2,3,17. At those places the unitary characters, projected vectors and Haar factors are fixed across $p,c,r$; at $p$ the local elliptic characters match and the angular characters match in each pair, and the other good factors are normalized spherical factors. The common archimedean power (including the factor $p^{-a/2}$ or $p^{-c/2}$) and adjoint of each induction cancel within its own pair. The ratios of any Néron-to-complex period powers between the two elliptic curves are powers of a fixed algebraic $p$-unit. The residual fixed constants are algebraic: evaluate once at a nonzero instance of the ratios, using the faithful single-angle theorem for both fixed factors and the nonvanishing along the auxiliary split 7-adic weight disk (or evaluate the common fixed finite local factors directly). If using differing charts for $A_*$, choose from their fixed finite set with the same algebraic frame on numerator and denominator. Excluding fixed primes therefore gives (1); no $c$-dependent gauging of the angle is made.
+
+### 52.2. A finite difference at all weights and its exact reduction
+
+Take $r=1$. Define the following modular form of weight $cQ$ on the fixed fine tame cover:
+$$
+ {\cal F}_{j,c}=p^{1-c}\sum_{b=0}^c(-1)^{c-b}{c\choose b}B_p^{c-b}
+                      h^{j,+}_{c-1+b(Q-1)} .                    \tag{2}
+$$
+The finite theta model used in R295 §39 applies to the chosen projected vectors as well. At a cusp its terms have the form $\sum_{x\in K}\Phi(x) X^m u^{N(x)/b_0}$ at degree $m$, where $b_0>0$ is a fixed rational determinant, $X=x/\sqrt {b_0}$ (or its conjugate coordinate under the equivalent model) and constant prefactors are absorbed in $\Phi$. One may have a fixed finite sum of such transforms. This follows by reducing the finite translates to $\mathrm{SL}_2(\mathbb A_f)$, where the finite Weil transform acts only on the fixed Schwartz function, while the harmonic monomial at infinity is $x^m$. The finite projection has constant character on compact units for all the weights in (2). The support and periodicity lattices and coefficient denominators are fixed. At our primes $X$ is integral and its residue is in $\mathbf F_Q$. The chosen integral Fourier parameter on a full tame component may have a fixed cusp width; all powers in this argument are read in that parameter.
+
+The contribution of a single transform to the $u$-expansion of (2) is exactly
+$$
+       p\sum_{0\ne x}\frac{\Phi(x)}{X}\,Z_x(u)^c\,u^{N(x)/b_0},
+        \qquad Z_x(u)=\frac{X^Q-X B_p(u)}p.                \tag{3}
+$$
+The exponents $c-1+b(Q-1)$ are positive, so the omitted $x=0$ term is identically zero before any division. The whole $B_p(u)$, including its nonconstant coefficients, is retained in the binomial identity. If $X$ is a $p$-unit, $X^{Q-1}\equiv B_p(u)\equiv1\bmod p$; the term $pX^{-1}Z_x^c$ belongs to $p\mathcal O[[u^{1/w}]]$. If $v_p(X)=j\ge1$, $v_p(Z_x)\ge j-1$ and $v_p(pX^{-1}Z_x^c)\ge(c-1)(j-1)$. Thus all terms are integral, and for $c\ge25$ the layers $j\ge2$ disappear upon reduction. Bounded positive Fourier exponents have finitely many contributing lattice vectors, so the expression is unambiguous coefficientwise.
+
+For completeness the complete finite phases in the surviving $j=1$ layer are as follows. At every transformed cusp, outside the good prime $p$,
+$$
+             \Phi(p y)=\kappa(p)\,\sigma_p^2(\Phi(y)),
+                                                               \tag{4}
+$$
+where $\sigma_p$ is arithmetic prime-to-$p$ Frobenius on the fixed roots of unity and $\kappa(p)$ is the value of the original finite inducing character at the rational ideal $(p)$. For the untwisted auxiliary model $\kappa=1$. Before transforming, (4) is the ideal-character identity and $\sigma_p^2$ fixes the original $\mu_4,\mu_6$ character values. To see that the same relation holds after all finite Weil transforms, for an upper unipotent use $e(uN(py))=\sigma_p^2 e(uNy)$. Diagonal changes of variables commute with scalar multiplication by $p$. For the Fourier generator substitute $z=p z'$ in the finite bad-place integral; $p$ is a unit there and preserves Haar measure, and the new Fourier phase is $e(p^2\operatorname{Tr}(\bar y z'))$. The fixed square roots of rational norms and Weil indices are fixed by square Frobenius (in particular $p^2\equiv1\bmod8$). This proves (4) for the Bruhat generators and hence the projected finite sum; the compact torus coefficients likewise belong to $\mu_4\mu_6$ times fixed rational Haar weights. At the good $p$-component restrict $y$ to the integral lattice after $x=p y$. Since $X_y\in K(\sqrt {b_0})$, $\sigma_p^2$ fixes $X_y$.
+
+Only the $b=0$ piece of (2) on the $p$-divisible terms contributes modulo $p$. With $x=py$ its reduction is the Fourier series of $(-1)^c\kappa(p)\sigma_p^2(h^{j,+}_{c-1})(u^Q)$. Modulo $p$ this is the literal $Q$-th power of the original lower weight form, times its displayed scalar. Both sides have weight $cQ$, and the integral q-expansion principle, componentwise if necessary, now yields
+$$
+     {\cal F}_{j,c}\text{ integral},\qquad
+     {\cal F}_{j,c}\equiv (-1)^c\kappa(p)(h^{j,+}_{c-1})^Q
+                       \pmod p .                             \tag{5}
+$$
+In an admissible choice of tame translates any fixed common rescaling can first be cleared or the same fixed test, without extraneous scalars, can be used on every component. Most importantly, at every physical $Q_C$, $B_p(Q_C)=0$, so
+$$
+             {\cal F}_{j,c}(Q_C)=p^{1-c}h^{j,+}_{cQ-1}(Q_C)
+                                                               \tag{6}
+$$
+as values in the *same* Hodge line of weight $cQ$, in characteristic zero.
+
+### 52.3. One integral two-variable trace and all six digits
+
+Use the single integral parameter $x$ at $A$, the Néron frame $E'$ and the tame uniformizer $w$ of the negative-ray note. They obey $x(Q_C)=\xi_C w=\varphi_C^*E'(Q_C)/\omega_*$. Write $b_p=w^d$, $v_p(b_p)=1$. With two independent copies of this disk, form
+$$
+ H_{j,\ell,c}(x,y)=
+  ({\cal F}_{j,c}/E'^{\,cQ})(x)
+  \,(h'_{\ell,c-1}/E'^{\,c})(y)
+     =\sum_{i,j'} H_{i,j'}x^iy^{j'} .
+$$
+This is the local coefficient function of a section of
+$\omega^{cQ}\boxtimes\omega^c$; these line bundles vary with $c$. The single physical frame trivializes each of their powers and permits the same integral coefficient-functional to be applied after trivialization. There is no comparison of two different powers as unframed global sections. Character orthogonality with $Q\equiv1\bmod d$, together with (6), gives exactly
+$$
+ \widetilde P_{j,cQ}\widetilde Q_{\ell,c}
+   :=\frac{P_{j,cQ}}{d w^{cQ}p^{c-1}}\,
+     \frac{Q_{\ell,c}}{d w^c}
+     =\sum_{u,v\ge0} H_{du,dv}\,b_p^{u+v}.                 \tag{7}
+$$
+Both factors on the left are integral. All terms with $u+v\ge6$ are divisible by $p^6$, independently of $c$. The precision-six reader takes the 21 coefficients indexed by $u,v\ge0,\ u+v<6$; equivalently multiply the two lists of six one-variable radial coefficients while keeping their correct precisions. This is the same bounded operator on two integral power-series rings for every $c$; it samples increasing weights through their own actual forms. If $h^{1,+}_{c-1}(A)$ is a $p$-unit, (5) and reduction at $Q_C$ show $\widetilde P_{1,cQ}$ is a unit. If $h'_{1,c-1}(A)$ is also a unit then $\widetilde Q_{1,c}$ is a unit. The corresponding high target satisfies $h^{17,+}_{c-1}(A)=0$ from the original toric factor $L(\psi_{17},1)=0$.
+
+If $J'_p(0)=0$, R303 gives $T^4\mid\mathcal A(T)$. Therefore for every $c\equiv1\bmod24,\ c\ge25$, taking (1), (7), the integral opposite product and the unit $\mathcal A_\chi$ gives
+$$
+       v_p(\widetilde P_{17,cQ}\widetilde Q_{1,c})
+                          \ \ge\ 2(3+v_p(c)).                \tag{8}
+$$
+If the target product is zero read this inequality directly. For $25\le c<p$ the angles are distinct, nontrivial and number a positive proportion of $p+1$. The un-divided statement (8) needs no units of the individual low-weight values, and does not assert that every such $c$ is coprime to $p+1$. The two-variable Fourier origin before geometric evaluation is also uniform: writing $Y$ for the auxiliary lattice variable, it is the sum with coefficient $p\,\Phi(x)\Phi'(y)/(XY)$ and single moment $(Z_x(u_1)Y)^c$ at the two Fourier exponents. At $Y=0$ omit the term as $c-1>0$; nonunits of $Y$ have the original factor $Y^{c-1}$. This identity at the Fourier cusps does not permit termwise substitution of the supersingular CM points. Formula (7) gives the actual integral evaluations. The six-digit algebraic moment identity and (8) have not yet given a counterexample to those congruences at infinitely many primes.
+
+### 52.4. Many unit low-weight readings on the same primes
+
+One may separate the factors for many $c$ using fixed rank-zero curves only. The needed characters $\nu$ are $\psi_1,\psi_1\chi,\psi_{17}\chi$, all with $L(\nu,1)\ne0$ by the fixed exact modular-symbol data. Ordinary interpolation at 7, with the specified nonzero modified Euler and the correct CM type, gives a **single** congruence $m\equiv0\bmod 24\cdot 7^B$ on which $L(\nu\eta^m,1)\ne0$ for all three. Indeed one may take a common open neighbourhood of the nonzero weight zero on their three fixed branches. For $m=c-1>0$ in this progression, the original (unreversed) tame test with nonzero local factors has nonzero value at $A$: its Rankin pair consists of $\nu$ and $\nu\eta^m$ for the auxiliary model, and of $\psi_1$ and $\psi_1\chi\eta^m$ for the reference plus model. At any remaining $p$ where these algebraic evaluations are units, their opposite sums at $a=c$ have first order precisely $c/d$ since the weight $c$ equals the chosen angular exponent. This pays any initial nonzero factor needed in the separate quadratic-twist-witness lemma, if desired. The $a=cQ$ high reference is already a unit after (7)'s normalization by (5).
+
+Here is a bound on the exceptional prime divisors uniform in $c$. For each of the three fixed CM characters and a fixed primitive generator period $\varpi_\nu$, put
+$$
+ {\cal E}_{\nu,m}=(2\pi/\sqrt3)^m
+       L(\nu\eta^m,1)/(m!\varpi_\nu^{2m+1}) .
+$$
+Since $6\mid m$, the ideal character in this expression is the corresponding odd power of the elliptic character divided by $N^m$. The class-number-one finite coset calculation of R298 §3, with $m$ in place of 6, gives a finite sum of $[z^mw^m]\Theta_t(z,w)$ over fixed prime-to-conductor torsion $t$, times a fixed algebraic number to the power $O(m)$ and fixed coefficients. Indeed the reduced Kronecker coefficient is $e^*_{m,m+1}(t,0)/(m!A^m)$, $A=\sqrt3|\varpi|^2/(2\pi)$ on the base curve. The multiplier at a conductor generator $f$ is $\bar f^m/(6f^{m+1})$; converting between the base curve and the indicated fixed elliptic twist multiplies by a fixed sixth root to exponent $2m+1$. No varying torsion or level enters this coefficient formula.
+
+To bound its denominator let $U_t(z)=e^{-\bar t z/A}\sigma(t+z)/\sigma(t)$. For nonzero torsion $t$, $X_t'=2Y_t,\ Y_t'=3X_t^2,\ Z_t'=-X_t,\ U_t'=Z_tU_t$, with $Z_t(0)=\zeta(t)-\bar t/A$ algebraic: the torsion zeta addition law, or its fixed multiplication formula, gives this over a fixed number field. For example for an integer $n$ stabilizing $t$ modulo the lattice with $n>1$, the reduced zeta addition identity $\zeta(nz)-n\zeta(z)$ is rational and evaluation at $t$ gives $(1-n)(\zeta(t)-\bar t/A)$. Choose $n\equiv1\bmod\operatorname{ord}t$ to avoid poles at $t,nt$. The derivatives of the displayed polynomial system have integral polynomial coefficients in the initial values and degree increasing by at most a fixed constant per differentiation. Thus their degree-$j$ Taylor coefficients have denominators dividing $D^{O(j+1)}j!$ for an integer $D$ independent of $j$. For $\sigma$ at zero use a fixed $t_0$ with $2t_0\ne0,\ X_{t_0}'(0)\ne0$. The sigma addition identity gives $\sigma(z)$ as a fixed multiple of $(X_{t_0}(z)-X_{t_0}(0))U_{t_0}(z)^2/U_{2t_0}(z)$, normalized by derivative 1. Inverses of series with constant 1 preserve the $D^{O(j)}j!$ bound by the composition formula and $\prod j_i!\mid j!$. For $\sigma(w)/w$, the bound uses $(j+1)!$; every product in the reciprocal satisfies $\prod(j_i+1)!\mid(2j)!$ for positive $j_i$ of sum $j$. Finally
+$$
+                 w\Theta_t(z,w)=
+                 \frac{w}{\sigma(w)}\,\frac{U_t(z+w)}{U_t(z)} .
+$$
+Its total-degree-$n$ coefficients thus have denominator dividing $D^{O(n+1)}(2n)!$. The needed coefficient of this regular series has total degree $2m+1$. Cauchy's estimate on a fixed analytic bidisk bounds every complex conjugate by $C^{2m+1}$; the same result follows for conjugate algebraic initial data from their analytic polynomial differential systems. The log norm of the numerator ideal of each nonzero ${\cal E}_{\nu,m}$ is consequently $O(m\log(m+2))$. For $p>4m+2$ outside fixed support it has no $p$-denominator.
+
+To keep the archimedean normalization explicit, §38(A) gives $T_m^2=C\Omega_A^{-2m-2}\Gamma(m+1)(2\pi/\sqrt3)^mL(\nu_m,1)L(\nu_*,1)$, since the CST factor is $C_\infty=4^m\pi^{m+2}/m!$. Substituting the definition of ${\cal E}_{\nu,m}$ gives exactly $C(m!)^2{\cal E}_{\nu,m}L_*^{\rm alg}(\varpi_\nu/\Omega_A)^{2m+1}(\varpi_*/\Omega_A)$. The two period ratios are fixed nonzero algebraic numbers because the fixed CM curves are isogenous with the specified algebraic differentials. Thus no varying factorial is hidden in a unit.
+
+The genuine original CST square for each of the foregoing fixed families expresses $h_{c-1}(A)^2$, up to a fixed nonzero algebraic number and powers of fixed algebraic numbers, as $(m!)^2{\cal E}_{\nu,m}$ times the fixed rank-zero central value in its CM period. This is the archimedean weight/period computation of the literal-square formula: the factor $\Gamma(m+1)(2\pi/\sqrt3)^m$ of CST multiplies the raw moving central value and the normalized CM period power; in the quotient the ratio of the base/reference CM periods is an algebraic number to a linear power. The fixed local test types do not vary with $m$, and the fixed constants are algebraic by evaluating at one nonzero weight. Hence, apart from a fixed set and primes $\le4m+2$, any prime where some such algebraic physical evaluation fails to be a unit divides a nonzero numerator of the stated height bound.
+
+For $p\in[X,2X]$ in the fixed prime progression and $c\le Y=o(X)$ in the fixed weight progression, the number of exceptional pairs is $O(Y^2\log(Y+2)/\log X)$: sum the preceding log norms and charge at least $\log X$ per rational prime. There are $\asymp XY/\log X$ eligible pairs by the prime number theorem in the fixed progression. For $Y=X/(\log X)^{1+\epsilon}$, $\epsilon>0$ fixed, the exceptional proportion tends to zero. Markov's inequality shows that on a subset of relative density one of those primes, a proportion tending to one of the eligible $c$'s have all these unit readings. In particular at each such prime one gets $\gg p/(\log p)^{1+\epsilon}$ distinct original angular exponents for which the low companion factor can be removed and both references have the indicated units. If all $c\le Y$ are required to succeed simultaneously, $Y=\sqrt X/\log X$ suffices by the union bound. These lower bounds do not say that arbitrary Teichmüller conjugation preserves a valuation; each arithmetic weight and its toric testing character were changed together.
+
+Primary sources: Bannai–Kobayashi, “Algebraic theta functions and $p$-adic interpolation of Eisenstein–Kronecker numbers”, Duke Math. J. 153 (2010), Theorem 1.17, https://arxiv.org/pdf/math/0610163 . Cai–Shu–Tian, Algebra & Number Theory 8 (2014), (2-1) and Theorems 1.8–1.9, https://msp.org/ant/2014/8-10/ant-v8-n10-p05-p.pdf . Kato, Astérisque 295 (2004), §15.8 and (15.16.1), https://archive.numdam.org/item/AST_2004__295__117_0.pdf . Burungale–Kobayashi–Ota, JIMJ 23 (2024), §3.3.1 and Corollary 4.11(i), https://doi.org/10.1017/S147474802300021X . The physical Gaussian transforms, the full $B_p$, the adapted trace and the original full-Sha implication are those of R295 and R303.

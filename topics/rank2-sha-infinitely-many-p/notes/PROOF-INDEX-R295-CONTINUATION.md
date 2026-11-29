@@ -137,3 +137,7 @@
 ### R295§51：同一局部signed整基与BFH二次扭见证参考所有负权非零
 
 在初值非零的同一角上，BFH选局部全分裂的正二次扭；原Kato特化的共同局部泛函若杀参考signed基也必杀该扭，与其非零中央值矛盾。得到每个r的参考非零，不改变主曲线、不推出估值单位。 [同编号全文](../results/R295-original-s-negative-rays-and-integral-sphere-readers.md)。
+
+### R295§52：原同时角的两平方比较、整权差与二盘六位读数
+
+原Ξc及负点T_{−cQʳ}的全局部标记保全；以秩零伴随给不除零的两平方恒等。全Hecke范数构成真正整权差，固定两盘读出全部21个精度六系数；固定Kronecker系数高度给密度一素上的多角低权单位，仍未排原坏高整除。 [同编号全文](../results/R295-original-s-negative-rays-and-integral-sphere-readers.md)。
