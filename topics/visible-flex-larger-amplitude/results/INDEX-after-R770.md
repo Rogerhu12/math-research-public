@@ -466,3 +466,7 @@
 ## Run81：新压缩双帽的全角度闭球求解
 
 [完整源参任务](../notes/2026-11-29-run81-new-compressing-caps-and-all-remaining-angular-sectors.md)：R846新初g，33科学输入/四独立完整分支；全13图册、24真帽CK与24真端位姿/二jet，原60报告60整网及13/25/49相位全部保留。代数Gauss/曲率界不冒缝合物理Gram或全reach。
+
+## Run82：全周期、真实时间与唯一初度量的两条连接带
+
+[完整源参任务](../notes/2026-11-29-run82-entire-periodic-time-dependent-lips-with-one-true-initial-metric.md)：17科学输入，释放 lip 开放缓冲区并保核心固定握；真正三分量端根、完整角/时间词、同一非轴对称初始 Cartesian 度量。原18stage、三冻结17/33/65及三69相7网全部保，原80继续。小根域宏观条件未满足时真实 null。

@@ -1,0 +1,80 @@
+name: Run 82 full periodic temporal lips and whole double-core torus
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-larger-amplitude/computations/run82-entire-periodic-temporal-lips-request.json'
+      - '.github/workflows/visible-larger-run82-entire-periodic-temporal-lips.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: visible-larger-run82-entire-periodic-temporal-lips
+  cancel-in-progress: false
+
+jobs:
+  finite_amplitude:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Check out the triggering public source commit
+        id: checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flex-larger-amplitude/HANDOFF.md
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/periodic_tail_lip_field.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/periodic_tail_lip_inverse.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/periodic_tail_lip_measure.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/periodic_tail_lip_shell_phase.py
+            /topics/visible-flex-larger-amplitude/computations/ruled-entire-periodic-temporal-lip-design-v1.json
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/travelling_cell_unit_tangent.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/travelling_cell_world.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/travelling_cell_static_system.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/travelling_cell_macro_certificate.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/ruled_closed_core.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/ruled_closed_lip_geometry.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/ruled_closed_lip_field.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/ruled_closed_lip_system.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/macro_lips_whole_torus_terminal.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_torus_mesh_terminal.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_terminal.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_geometry.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_r848_entire_periodic_lip_conclusions.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r734_exact_conclusion.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r738_exact_gap.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/run36_bent_disk_actions.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run48_readme_publications.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_science_output_identities.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_longitude_stage_conclusions.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_macro_lip_torus_conclusions.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/finite_conclusion_tables.py
+            /topics/visible-flex-larger-amplitude/computations/run82-entire-periodic-temporal-lips-request.json
+            /topics/visible-flex-larger-amplitude/notes/run82-entire-periodic-temporal-lips-*.json
+      - name: Select the pinned public numerical Python
+        id: python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: 3.12.14
+      - name: Fit both entire periodic moving lips against the actual fixed Cartesian initial metric
+        if: ${{ always() && steps.checkout.outcome == 'success' }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'
+          PYTHONUNBUFFERED: '1'
+          RUN82_PYTHON_SETUP: ${{ steps.python.outcome }}
+        shell: bash
+        run: >-
+          python -u topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_r848_entire_periodic_lip_conclusions.py
+          --request topics/visible-flex-larger-amplitude/computations/run82-entire-periodic-temporal-lips-request.json
+          --setup-conclusion "$RUN82_PYTHON_SETUP"
