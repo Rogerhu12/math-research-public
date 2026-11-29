@@ -189,3 +189,5 @@ results.md的R150前完整索引移至同层results-before-R150.md，保持<100K
 2026-11-29 12:04:15 UTC — R150-PINV：所有n≥33真实投影BVP指数0，已付n=193真双射及raw L²源延拓；完整低385/mean/负侧匹配未授。 继续原全core/全matching完成门。
 
 2026-11-29 12:04:36 UTC — R150-HANKEL-ENTRY：新增.github/workflows/visible-exact-r150-finite-hankel-positive.yml以首算全原4650行的9个未付截点；保真Hankel/mean/原序primitive，不重已成j≥193目标。
+
+2026-11-29 12:04:50 UTC — R150-E128：46257605746/1四shard全1424；原hybrid128块真逆<228.785，原CℱB完整两式Schur与低65保；整193门未付。 继续原全core/全matching完成门。

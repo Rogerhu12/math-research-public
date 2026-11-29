@@ -173,3 +173,5 @@ CHR/PH2/PH2W/MGC2/KNJ/MIXQ/CS2真实tail/metric/cap D²、两mean/span及tinyhei
 **R150-PINV**：所有n≥33真实投影BVP指数0，已付n=193真双射及raw L²源延拓；完整低385/mean/负侧匹配未授。
 
 **R150-HANKEL-ENTRY**：真97..192与以下未付块的首个完整Hankel能量入口已发，待实际正门；原mean与补块反馈保留。
+
+**R150-E128**：46257605746/1四shard全1424；原hybrid128块真逆<228.785，原CℱB完整两式Schur与低65保；整193门未付。
