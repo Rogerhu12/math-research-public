@@ -1,14 +1,11 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "utc": "2026-11-29 18:51:32 UTC",
-  "purpose": "Recover the registered R327 M15 strong closed field and apply new genuine spatial frame, rotated stretch, and exact fixed-metric line steps; every accepted candidate must lower the original full-circle observer and pay its own changed geometry",
-  "source_replay": "bf5b2bd9475700ebe2af89afcb93e215c62e6bed",
-  "source_frame": "25a91a2d1c16a53a44c17919de2311790ee46abe",
-  "target_legacy_source": "efc44bdf86c736c2e2bda2fa280f9c7bf6d07681",
-  "historical_overlay": "99958bf71822e616e840a61cdfd42d6da05624f787601f7f918cfb896860fbba",
-  "historical_common_peak": 0.00033238258777569676,
-  "backend_identity_policy": "Report all six actual parents; if h12 differs this is its own frozen metric and no historical geometric certificate transfers",
-  "new_steps": 5,
-  "original_R262_replayed": false,
-  "save_artifacts": false
+  "purpose": "Recover the actual 57ef five-step physical successor, exactly insert W48 into W96, continue the same g*, evaluate a positive angular material map and certify actual composite geometry.",
+  "originalRun": 46297596440,
+  "actualParent": "57ef95314daf014f84fabdc120358bfaf4d2698c55cdd6729729d7ae9a6baae6",
+  "metric": "fda33efc09ee618d99e9f6aecde3289344d720e0d015d1bb0288bbd50f9b7bb7",
+  "spans": 96,
+  "steps": 5,
+  "cdfDensity": 1536,
+  "sourceCommit": "f191e32daa403e827a739b33428cc2cc7985fba8"
 }
