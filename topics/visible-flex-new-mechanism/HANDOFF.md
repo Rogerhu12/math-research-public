@@ -6,8 +6,8 @@
 
 ## 规则与真实同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-11-29 17:37:24 UTC / eb9919bd2b3c143f3147b8de44e932d6e7366ec3**。
-私库最近实际终端 pull 为 **2026-11-29 17:37:25 UTC / b2d69783c2b5ae2139e36c3910df0975e5c1ae68**；QUEUE 仍为本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-11-29 17:40:31 UTC / 0718dbd3ffa1932685e242859d673baf6113a0c4**。
+私库最近实际终端 pull 为 **2026-11-29 17:40:32 UTC / 6b6a3958097585d2b56ca7ae3baf47f76b3a341c**；QUEUE 仍为本会话进行中。
 最近真实 CLI 推 **25b647c90cec737125a01a921eabde412a9cea24 / 17:37:26 UTC**；后续实际收据附下。
 
 已全文读规则 blob：根 **99c5ad8d06e939e6cfbbab1afdeffa5463f15f18**、课题 **d0432faff569c8e9af7ed4809847e12880976c11**、私根 **1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a**。至少每小时真正部分 clone/pull 两库；每次 pull 对比根/课题 README，只读差异并立即遵守，记提交；当前均未变。API 读 ref 不冒充 pull；本地执行宿主不可用时，由公开 publisher 真执行 CLI。每条结论推；NFF 立即 pull --rebase 再推直到成功。失败的 R897 publisher 缺原锚点已保留真实失败记录，并已55b4692e成功重推；不得再删上面两个终端 pull 句式。
