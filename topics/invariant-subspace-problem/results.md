@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜两参数图四个原 H 节点值与全部十五节点偏导。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-four-true-H-node-values-and-all-fifteen-node-derivatives.md)以独立普通矩展开、mean来源及四条同点物理评价给双向三角转换；真AB/CD行的极化消去平方根符号，新增四个纯ν,x原必要条件。七纯式与γ³−G仍需全原物理约束，未执行联合计算。
+
 - **2026-11-29｜特殊Z剩余节点的两实际十四次中心代数与同点T分歧。** [完整证明](results/R150-appendix-unit211-special-Z-remaining-node-two-degree-fourteen-centers-and-same-point-simple-cusp.md)：真实割线单位规范化、B配对及固定K余式给一个中心参数，原A两jet付准确十四次判别式；头2458080/1373直接列算。同一点T分歧保完整两系数式/三共r式，不称原临界长度或排空。
 
 - **2026-11-29｜degree2完整剩余四mean的两参数恢复及四真三次等价。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-three-mean-factors-and-two-parameter-four-original-cubics.md)：原Q−C三因子和已付Δ1/Δ2给准确双向恢复；所有新分母有原乘法来源，保两平方环境与全部旧单位像。四真Ci化为三个纯参数式及γ³−G，保物理输入，未执行联合消元。
