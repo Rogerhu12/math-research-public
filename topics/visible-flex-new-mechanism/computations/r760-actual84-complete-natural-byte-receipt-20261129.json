@@ -1,0 +1,24 @@
+{
+  "schema": "r76084-first-complete-natural-result-v1",
+  "run_id": 46227161306,
+  "job_id": 141240958936,
+  "head_sha": "93652f429b154cd8e9f8816278f895bb9b498ff9",
+  "naturally_completed_at": "2026-11-29T06:36:14Z",
+  "expected_conclusion": "success",
+  "artifact_id": 15299063096,
+  "artifact_bytes": 72944925761,
+  "artifact_sha256": "04145e1137a5eff2181471bc91c63e174fa9983d394be971eb37a224639dd3aa",
+  "first_complete_log": {
+    "bytes": 980976,
+    "sha256": "2b74395202dc19bdb28e0fd581a0bd0dfbc7ba78ec10b34ce0621b7c4f31c353",
+    "read_after_natural_completion": true,
+    "already_read_do_not_fetch_again": true
+  },
+  "original_stdout_json": {
+    "bytes": 164892,
+    "sha256": "3441912f3a58df35e68634d580f5d88b4ea795b9aeb5ba3728f05220f53c7656",
+    "blob": "170db2c87fa388abe446be79bb81a476700782a4",
+    "exact_single_line_without_linefeed": true
+  },
+  "scientific_reexecution_for_this_receipt": 0
+}
