@@ -10,6 +10,7 @@ function customEllipse(D,f,p,z0=.64){
 }
 
 function ellgeom(t,d){
+ if(d.turnEvaluate)return d.turnEvaluate(t,d);
  const th=d.angle*t,c=Math.cos(th),s=Math.sin(th),v0=Math.cos(d.angle),dl=1-v0,x=(c-v0)/dl;
  let h=0,h1=0,h2=0;const am=d.profile||[];
  for(const [n,m,v] of am){
@@ -71,9 +72,14 @@ function ellRim(state,nu=64,nr=128,records=24,native=null,rimModes=35){
   function form(t){const {g,s:terms}=row(t),v=new Float64Array(6);for(let m=0;m<=M;m++)for(let k=0;k<6;k++)v[k]+=terms[m][k]*(k===2||k===4?s[m]:c[m]);const [w,gr,ga,rr,ra,aa]=v,H=Math.sqrt(g.ht*g.ht+2*w-2*g.g1*gr-gr*gr-ga*ga),kr=(g.ht*g.kr+rr)/H,km=ra/H,ka=(g.ht*g.kt+aa)/H;
   minH=Math.min(minH,H);maxAbsK=Math.max(maxAbsK,Math.abs(kr+ka)/2+Math.hypot((kr-ka)/2,km));return [g.ae,kr,km];}
   function rhs(t,y,z){const [a,r,m]=form(t);for(let i=0;i<3;i++){z[i]=a*y[3+i];z[3+i]=a*r*y[9+i];z[6+i]=a*m*y[9+i];z[9+i]=-a*r*y[3+i]-a*m*y[6+i];}}
-  const y=new Float64Array([0,0,top,1,0,0,0,1,0,0,0,1]);rings[0].push([...y,form(0)[1]]);const [a,b,c1,e,tmp]=Array.from({length:5},()=>new Float64Array(12));for(let i=0;i<nr;i++){rhs(i/nr,y,a);for(let h0=0;h0<12;h0++)tmp[h0]=y[h0]+h*a[h0]/2;
+  const y=new Float64Array([0,0,top,1,0,0,0,1,0,0,0,1]);rings[0].push([...y,form(0)[1]]);const [a,b,c1,e,tmp]=Array.from({length:5},()=>new Float64Array(12));for(let i=0;i<nr;i++){if(state.breakpoints){const from=i/nr,to=(i+1)/nr,points=[from,...(state.breakpoints||[]).filter(t=>t>from&&t<to),to];
+   for(let q=1;q<points.length;q++){const t=points[q-1],h=points[q]-t;rhs(t,y,a);for(let k=0;k<12;k++)tmp[k]=y[k]+h*a[k]/2;
+   rhs(t+h/2,tmp,b);for(let k=0;k<12;k++)tmp[k]=y[k]+h*b[k]/2;rhs(t+h/2,tmp,c1);for(let k=0;k<12;k++)tmp[k]=y[k]+h*c1[k];rhs(t+h,tmp,e);
+   for(let k=0;k<12;k++)y[k]+=h*(a[k]+2*b[k]+2*c1[k]+e[k])/6;}
+   }else{rhs(i/nr,y,a);for(let h0=0;h0<12;h0++)tmp[h0]=y[h0]+h*a[h0]/2;
    rhs((i+.5)/nr,tmp,b);for(let h0=0;h0<12;h0++)tmp[h0]=y[h0]+h*b[h0]/2;rhs((i+.5)/nr,tmp,c1);for(let h0=0;h0<12;h0++)tmp[h0]=y[h0]+h*c1[h0];rhs((i+1)/nr,tmp,e);
    for(let h0=0;h0<12;h0++)y[h0]+=h*(a[h0]+2*b[h0]+2*c1[h0]+e[h0])/6;
+   }
    if((i+1)*records%nr===0)rings[(i+1)*records/nr].push([...y,form((i+1)/nr)[1]]);
   }const kr=form(1)[1];PVA.push([Array.from(y.slice(0,3)),Array.from(y.slice(3,6)),Array.from(y.slice(9,12),v=>v*kr)]);
  }const co=Array.from({length:degree+1},()=>Array.from({length:3},()=>[0,0,0]));for(let m=0;m<=degree;m++)for(let i=0;i<=nu;i++){const u=i*Math.PI/(3*nu),w=(m===0||m===nu?1:2)*(i===0||i===nu?.5:1)/nu;for(let c=0;c<3;c++)for(let a=0;a<3;a++)co[m][c][a]+=w*PVA[i][a][c]*(c===1?(m===nu?0:Math.sin(3*m*u)):Math.cos(3*m*u));}
