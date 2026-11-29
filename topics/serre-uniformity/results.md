@@ -1,5 +1,7 @@
 # 结论索引
 
+- **非实邻元零纤维的原始质量与同素数双CM射线（已证明）**：[R1420](results/R1420-original-complex-neighbour-primitive-mass-and-two-CM-rays.md)在同指标c1的β=(p+ζ₃)/√−3零纤维上作理想Möbius，得真实阶u=(p²−p+1)/3的质量≫p²/loglogp。原六根深度和CM jets共同扣余项，保q splitH/K₀、q1modp、Frob_A=±I且π_M≡1(β)。两CM范数在同一q上比较，固定六单位迫q≳p³；不同Fermat线及q数≫p/(√logp loglogp)。未获得相反质量界。
+
 - **原Fourier全移动分支、两条相邻行与第三分歧图（已证明）**：[R1419](results/R1419-original-moving-Fourier-contiguous-rows-and-third-ramified-arm.md)在原空间推精确移动核和2gσAσ=E₀−(P/aσ^p)J₀；属二异常图、准确范数和反向Cartier保全部µ分支。逐点计入三挠端点及二挠碰撞，单臂有限交长p²−3p+1−2q；三行共同点仅可能是E_*超奇异的三个二挠负支。第三图R度p−2、四个m分歧及µ₃商Belyi全部核定；原d≤1仍未付。
 
 - **全部原素指标的非实CM邻元与高阶标量素位（已证明）**：[R1418](results/R1418-original-nonreal-CM-neighbour-and-high-order-scalar-primes.md)从β=(r−δζ₃)/√−3的非零三挠纤维构造≫r²正质量，迫同一q在K/K₀分裂、[r]G=δζ₃G并靠近j(A)。权12双CM jets取√p扣去全部非标量o(r²)，不需c1或p惰K₀。O₀/(r−δζ₃)=Z/N及唯一ann理想再扣全部低阶，留下标量A[p]且ord G>r^(2−η)的共同正质量。q≥dp²/4、只环类全split；仍无相反质量界。

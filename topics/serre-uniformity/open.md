@@ -46,6 +46,8 @@ R1411–1417 全文、原公式和各边界沿[完整前态](open-archive-2026-1
 
 [R1418](results/R1418-original-nonreal-CM-neighbour-and-high-order-scalar-primes.md)：四域全部原大素r,p的B_r=Z^p，不需c1或p惰K₀。ε=δζ₃、β=(r−ε)/√−3的非零三挠纤维给x(βG)正质量≫r²，唯一K₀位半权，q同时split K/K₀且原[r]G=εG、j_r近j_A。R1416权12证明与p模12无关，t=√p、r²≫p使非标量只o(r²)。O₀/(r−ε)=Z/N唯一ann理想和全坏/∞界扣所有小阶，余同一正质量有A[p]标量及ord G>r^(2−η)，ord|r²+δr+1。q≥dp²/4且只导子p环类全split；一般αI非±I，不称全射线，无反向质量界。
 
+[R1420](results/R1420-original-complex-neighbour-primitive-mass-and-two-CM-rays.md)：同指标c1的β=(p+ζ₃)/√−3零纤维，u=(p²−p+1)/3；理想Möbius给半权原始质量φ(u)ĥG+O(τ(u)polylogp)，实际ord G=u。全部六根在−ζQ_i的四读数保持深度，扣不splitH/q≠1及非标量后仍≫p²/loglogp，π_M≡1(β)、π_A=±(1+pθ)。同一q的双CM范数给q≳p³，两模射线同时分裂；原逐Fermat线界给≫p/(√logp loglogp)条线及q。零纤维与R1418非零三挠纤维严格区分；仍无反向质量/个数界。
+
 ## O1：原两jet及真实p进位
 
 R1194–1385全部Dixon/Hahn/Racah、Fourier/Cartier/Padé、三挠和相对Picard原式/source/run/hash逐字保于[本次完整前态](open-archive-2026-11-29-before-signed-doubling.md)及原文；不重跑旧窗。AT像、g/W末项、两个−p−1槽、两迹O单位与非对角盖、真六盖惯性均保。R1305同一d=ord₀H_p=ord₀q_N=ord₀r_N；相邻单位、几何简单或群不可约不付e/K₄非同零。
