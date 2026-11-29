@@ -1,0 +1,18 @@
+{
+  "original": {
+    "run_id": 46253049251,
+    "job_id": 141315397807,
+    "head_sha": "6e2bf4d8b3406733dd5566c43ad07d5d7c087516",
+    "naturally_completed_at": "2026-11-29T10:37:37Z",
+    "expected_conclusion": "success",
+    "artifact_id": 15306398671,
+    "artifact_bytes": 44161167,
+    "artifact_sha256": "830d7ec30a72348d2b387ce8f55819df3decf26906ddc7b417be72387ff1da70"
+  },
+  "input_identity": "6b3c9864e91f05ebb2a7fec41aeb8e8c6be3d3e0049054a045742e7e88b0980b",
+  "printed_final_bytes": 33756,
+  "printed_final_sha256": "625753e9d23f626cf0142b76aaf198f5f24e97a16f0dac7f0a3d92c6016ff331",
+  "archive_prefix": "",
+  "finished_R865_units": 542,
+  "original_request_sha256": "9a13c62d053a080405611957f07d7a6ca0e92d559d012db26127c2295810a8ed"
+}
