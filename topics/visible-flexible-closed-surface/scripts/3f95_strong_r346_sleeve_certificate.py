@@ -115,6 +115,12 @@ def prove(folder,tangent,position):
         raise ValueError("Invalid curvature derivative table")
     TT=F.material(data,nodes)
     base,du=G.true_frame(position,nodes)
+    # The first R343 helper used 4.591 in the horizontal position Taylor
+    # remainder. The public R327 bound is 4.591883. Add the full difference
+    # even on helper revisions already employing 4.592.
+    extra=I.hi(I.hi(I.hi(du*du)*I.hi(.001000001))/2)
+    for c in (0,1):
+        base[0][c]=I.add(base[0][c],(-extra,extra))
     dft=F.DirectedDFT(nodes)
     sums=[]
     for piece,offset in (("quartic",0.),("coast",P.JOIN)):
@@ -146,6 +152,8 @@ def prove(folder,tangent,position):
         result=dict(piece=piece,spans=len(rows),angles=nodes,wholeCircle=True,
                     fieldSHA=P.digest(file),meshSHA=P.digest(folder/(piece+"-mesh.npy")),
                     centerFrameSHA=P.digest(position),tangentSHA=P.digest(tangent),consumerSHA=P.digest(__file__),
+                    geometryHelperSHA=P.digest(ROOT/"3f95_long_negative_geometry.py"),
+                    gramHelperSHA=P.digest(ROOT/"3f95_finite_collar_gram.py"),positionXYExtra=float(extra),
                     minW=min(r["minW"] for r in rows),maxNorm=max(r["maxNorm"] for r in rows),
                     maxMixed=max(r["maxMixed"] for r in rows),minHeight=min(r["minHeight"] for r in rows),
                     relativeGram=max(r["relativeGram"] for r in rows),

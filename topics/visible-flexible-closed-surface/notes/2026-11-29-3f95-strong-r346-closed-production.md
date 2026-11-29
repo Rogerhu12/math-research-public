@@ -24,7 +24,7 @@ At 513 equispaced radial knots take one set of 181-angle means of the resulting 
 
 ## Continuous consumers
 
-* On every binary collar radial span the directed DFT, radial Bernstein interpolation, exact Frenet rows and angular Taylor bounds from R339/R343 operate on the newly generated coefficients. The two collar PVA agree exactly at their common knot. For $1-f^2$ on the coast, convert the positive hyperbolic Taylor polynomial of degree six into Bernstein form and charge a directed seventh-derivative Lagrange remainder before squaring.
+* On every binary collar radial span the directed DFT, radial Bernstein interpolation, exact Frenet rows and angular Taylor bounds from R339/R343 operate on the newly generated coefficients. The horizontal position Taylor enclosure pays the gap between curvature constants 4.591 and the safe 4.592 at every material box. The two collar PVA agree exactly at their common knot. For $1-f^2$ on the coast, convert the positive hyperbolic Taylor polynomial of degree six into Bernstein form and charge a directed seventh-derivative Lagrange remainder before squaring.
 * On the actual full bridge, the R336 independent interval reconstruction includes the complete inlet field, the exact donor allowance, every spline span, physical angular differentiation and both principal-curvature matrix signs. It also encloses the frozen scalar target over each radial interval by exact rational subdivision of its literal Bernstein controls. The two inward seam germs are enclosed separately at every intersected box. All angles, including the reflected sectors and nonsymmetric Fourier leakage of the actual source, are covered. The relative Gram bound uses the two row sums of the normalized symmetric matrix.
 * Both consumers use $W=(x,y,\lambda(z))$ from R347, with the odd axial component zero up to $|z|=.78$, quadratic over the next $.02$ and with slope one thereafter. Require $W\cdot\nu>.113$, both curvature magnitudes under $8.84$, physical norm below $1.879$, mixed initial diameter bound below $3.759$ and upper-sector height strictly above $.348$ in every tested cell. A nonzero unresolved-cell count is reported. The R332 new-disk derivative bounds, the unchanged R327 central geometry and R347's covering lemma supply the remaining analytic pieces **if all these tests pass**. The separate R340 two-arm diameter and witnesses apply with these budgets.
 * The script prints the actual best attainable fixed-metric Gram bound and a separate boolean for the $10^{-6}$ condition. An exit status of zero on a completed numerical search does not assert that the scientific threshold was reached or that an exact limiting isometry exists.
@@ -36,7 +36,7 @@ The small source files are bound by these SHA-256 values.
 | 3f95_strong_r346_fields.py | 47ff8eea5bee5f608cfd21f2d2bc81cfea50c9436afa4555cee9db0b651a8983 |
 | 3f95_strong_r346_fit.py | dd4b3671221ab006f6dfaf8c8572d7db6c37d3cd79963c186265d2a769555e34 |
 | 3f95_strong_r346_bridge_certificate.py | 821f6c4c875fde958ef5033d8390dad9d8761ca97737028e745d9fbc1337e432 |
-| 3f95_strong_r346_sleeve_certificate.py | dfdd16a9f8729a2067ca530eac57e5ef1ac35c92b72dcba35678da08844a9be0 |
+| 3f95_strong_r346_sleeve_certificate.py | ad78b038bae467a0d0758fa195e90bafb9a27f87a8e6ed11d5751a193c76a0ab |
 | 3f95_strong_r346_closed_ci.py | 7608c89de071d3a3619983643f3385542c125a60e2d168a3080b4a7081292b7e |
 
 Astra-visible-flex-3f95e8ce-20261129. 2026-11-29.
