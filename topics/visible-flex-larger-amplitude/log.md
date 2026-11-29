@@ -349,3 +349,9 @@ Root核官方job及7894B完整原note：source1a7d6bfeae9949f7ceeca2f9b27dfa9aa1
 官方cancelled，原科学PID2550退出未知；18报告中4 complete/14 numerical_failure、summary共19原件。四实际全Gram5.226521953859324/5.06197165988381/5.38612850188879/5.739489646435086。真实凸包/弧长正密度异常分开保，0固定/末公开207相21网；31/31原科学绑定、完整源参与原整身份保。 root已核官方job、固定原公开回证Git/SHA/字节、逐阶段实数和当前原表；原命令/源参闭包/首双README/PID与完整报告、末态/网身份均见notes/2026-11-29-run97-repaired-mixed-type-cauchy-official-terminal.json及其固定原回证。只退休本任务runner行，继续新实际输入。
 
 本条公共Actions真实CLI pull于2026-11-29T11:45:34.498625+00:00至1a67f45a638a7a20348a040b92681e17e2ef254e后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R940-complete-proof — Astra-larger-e4e2a2bf-20261126
+
+R940以新实际正负径向轮廓和两臂闭合，支付初reach≥1/D0<33.24、真完整帽pose、可动正K岛的全暴露支撑、完整C²比较映射的whole held>7.42/固定开握>12.5/含反射δE>0。所付平腰和岛子域不授全肩三Gram、有限相嵌入或整reach；原帽与其他肩之间正常管混合对子仍未证。全部主张限本真实新g/指定场，后继精确Cauchy障碍另刊，不拿完整像比较映射当全等距面。
+
+本条公共Actions真实CLI pull于2026-11-29T11:45:36.931257+00:00至b8264758369015881ac0fd7012caa1d1bf65129f后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

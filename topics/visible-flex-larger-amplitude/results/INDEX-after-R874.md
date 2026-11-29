@@ -345,3 +345,5 @@
 - 95：[官方终态与完整实返范围](../notes/2026-11-29-run95-shared-rotating-meridian-flow-official-terminal.json)；18报告仅2实际complete，其余错误；后缀未知。
 
 - 97：[官方终态与完整实返范围](../notes/2026-11-29-run97-repaired-mixed-type-cauchy-official-terminal.json)；18报告仅4实际complete，Gram5.06–5.74；后缀未知。
+
+- [R940](R940-a-moving-positive-shoulder-island-supports-the-full-four-lens-image-in-the-exposed-Gauss-directions.md)：R940新真正K岛及完整C²比较像付whole held>7.42/握>12.5/δE>0、初r1；有限相全g/嵌入/全管欠。
