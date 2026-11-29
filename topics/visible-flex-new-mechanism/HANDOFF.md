@@ -35,3 +35,5 @@ R783原螺旋核心与R787保核全幅不可能、R781真低迹、R784限定多�
 **R785 可恢复版已装订。** [真半无穷非线性投影帽与全部未投影余项](results/R785-nonlinear-deep-cap-with-all-retained-modes-and-full-angular-remainder.md)明确是新内容身份；原逐字稿失存不冒恢复。R734真实整胞常数、低模真实有号幅与高模稳定入口、连续六项位置导数、两阶普通补偿及全角深尾界均保；两代理交审且根核正文与全部SHA。九依赖随正文发布，原受限八姿态求解不派；由R792继续真正全形状、全部三Gram和整壳。
 
 **R792 全形状首包已装订。** [七速度、完整三Gram及真帽有序姿态](results/R792-closed-ring-shape-registration-with-all-rigid-speeds-and-true-cap-holonomy.md)和[真实范围](notes/2026-11-28-r792-complete-registered-ring-shape-and-cap-pose-scope.md)已根核；另一代理逐源交审，61路径SHA全部吻合。完整85/319/859列、原两有号目标、所有三Gram/双深帽、两尺度全方向及全部QR/SVD均保留；固定原E与单一Hermite实体/相位，连续误差另闭。源先发，2400秒请求随后最后推；未执行前无新拟合或整壳结果。
+
+**R792 首请求。** 61项已绑定，源先真实推至 `1e921ef5b30d9315cc4e8c32b7243c52de32ff73`，请求最后独立提交。仍2400科学秒/全部85→319→859列与真双帽、两有号宏观种；只有原工作自然终态和完整上传可给下一结论。
