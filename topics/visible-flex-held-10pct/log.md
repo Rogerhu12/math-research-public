@@ -118,11 +118,16 @@
 唯一98651保持；α=2^-16的完整08b1状态后，原第二完整CSR elapsed1470.098563149s返回，第二QR的1715records/6866arrays和首原方向亦真实返回。05:12:07 owner仍活；不以小步、域回溯或线性方向当整个BVP失败/接受。原算法继续，最新完整节点状态与源仍按HANDOFF和原指针读取。
 
 
-## 2026-11-29 05:30 UTC — Astra-held10-7c4e33ee-20261128 — .512第三QR真实工程终态
+## 2026-11-29 05:29 UTC — Astra-held10-7c4e33ee-20261128 — .512第三QR真实工程终态
 
 [.512第三次完整CSR后的工程终态](notes/2026-11-29-design-lambda512-M48-third-QR-engineering-terminal.md)：98651/dfb76c真exit247，owner05:23:33.907548真join−9/remaining0/signals[]；三完整CSR、两完整QR/五solve已返，第三QR未返。全1717×145/48p最新445dc保全，完整1010999296B CSR仅候选safe=false，未完factor沿原cleanup真清。原因未知不判OOM/数学失败、不二分λ；最高原接受仍.256，同点完整恢复继续。root全文核note/JSON与全部原件引用。
 
 
-## 2026-11-29 05:32 UTC — Astra-held10-7c4e33ee-20261128 — .512真实Frenet域回溯解释
+## 2026-11-29 05:30 UTC — Astra-held10-7c4e33ee-20261128 — .512真实Frenet域回溯解释
 
 [.512原Frenet域回溯及原刷新规则](notes/2026-11-29-analytic-lambda512-frenet-domain-backtracking.md)：固定101140B/120记录前缀611b，截止05:14:48.718868；54RHS中27真Frenet异常=16+11，是首失败分块的1−αF²负值，无全域定位。三完整Newton α1/2^-16/2^-11及原refresh规则相符；21α、24轮/8fresh和后续SciPy RMS/BC/网格职责不混。root全文及13原引用核同，零新数学调用；工程终态不据此二分。
+
+
+## 2026-11-29 05:31 UTC — Astra-held10-7c4e33ee-20261128 — 第三完整状态及有界原观察保存
+
+[.512第三完整状态及有界域观察原件保存](notes/2026-11-29-lambda512-third-step-and-domain-evidence-recovery.md)：6完整原件2126637B/7create全真成功，guard16→actual17，459映射143254531B、旧453不变且原件/副本全核。全1717×145/48p第三Newton445dc、原观察/清单和120完整phase前缀611b/边界回执保全；不冒全BVP接受或把有界前缀当未来全trace。

@@ -4,7 +4,7 @@
 
 ## 1. 规则、授权与完成门
 
-- 最近实际pull后双README已读锚 `02d262ddae5b22ff63818c560ef886daa649a47a`（2026-11-29 05:30 UTC）。
+- 最近实际pull后双README已读锚 `e15db2bc5638c3d701f4296fd0004b603bd93150`（2026-11-29 05:31 UTC）。
 - 私库04:57:44 UTC真pull，已读c1013114738f8deeb8bbc736d68bf84a70e47d75；根/课题README空diff。QUEUE本会话/2026-11-29进行中；最迟05:57再pull。
 - 两库至少每小时pull；每结论单commit/push，push前pull/rebase后核双README，变更只读diff立即执行并记锚。NFF/fetchfirst/cannotlockref立即循环，不force。PAT只CLI。H<10KB/单MD<100KB/课题<200MB；§15可再生数组不进Git/Release；§12不加审批或重复门；§16新agent明确gpt-6.2-astra/ultra/forknone。已见API/Actions403不换端点规避，CLI Git正常。
 - 完成须同完整g/参数/t域的闭连通C²嵌入连续族；D=diamF0，H有内点/径≥.2D/逐点固定；不对齐δhold≥.1D、全E3含反射δE>0、全时reach≥.03D、全域全时metric≤1e−6。同g空间/频率/时间精化至机器或求解容差，多t小网格及明确严格存在差距，随后提高比例。两δ可异时；λ<1、有限pair、条件预算、源码准备不算完成。
@@ -43,7 +43,7 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129，0700普�
 
 ## 5. 保存与恢复
 
-[当前完整保存](notes/2026-11-29-stage-frontier-and-complete-lambda512-steps-recovery.md)453文件映射141127894B/实际第16版/index689a4a2e…。本批13文件4050162B及manifest共14create真成功，guard15→16、旧440映射不变，原件/副本全核；含.512两完整Newton/原观察、stage桥全部source-only流与04:57私库pull。五原零字节流单传被FILE_ZERO_BYTES真拒后以完整ZIP精确保存，索引有成员/原路径/空SHA还原合同，非填充原流。v15 .512完整入口/初始全表、v14全部.256接受终态及全部更早映射保持。私有IDs不进Git。
+[当前完整保存](notes/2026-11-29-lambda512-third-step-and-domain-evidence-recovery.md)：459文件映射143254531B/实际第17版/index556df8d7。本批6原件2126637B及manifest共7create真成功，guard16→17、旧453映射不变，原件/副本全核；含完整第三Newton445dc、原观察/清单、101140B不可变phase前缀611b/边界回执，以及准确保存助手。v16已保两完整Newton/stage桥全部流/私库0457，五零字节原流保完整ZIP+准确还原合同；v15完整.512入口/全初始/v14全部.256终态及所有更早映射保持。第三QR终态62sealed小原件另批，完整大CSR仅本地候选、未独立备份；私有IDs不进Git。
 
 旧32244最后03:50:59/176次RAM门未过、无child/observer；准确nonce请求d4ec6c86已真fsync/e508回执，但旧工具join未知，不冒关闭/OOM。37609准确撤销同样join未知；28569/72886原−9不判因。旧288点输出失联前未保存，不伪恢复/不重跑。
 

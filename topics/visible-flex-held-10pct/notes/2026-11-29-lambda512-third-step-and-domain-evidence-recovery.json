@@ -1,0 +1,86 @@
+{
+  "kind": "complete_third_lambda512_Newton_and_bounded_domain_evidence_preserved",
+  "actual_completion": {
+    "completed_utc": "2026-11-29T05:28:24.740175+00:00",
+    "actual_creates_succeeded": 7,
+    "new_file_mapping_count": 6,
+    "new_file_bytes": 2126637,
+    "all_new_original_and_uploaded_copy_hashes_verified": true,
+    "actual_index_version": 17,
+    "prior_file_mapping_count": 453,
+    "prior_mappings_unchanged": true,
+    "total_file_mapping_count": 459,
+    "total_file_bytes": 143254531,
+    "index_sha256": "556df8d7d1cdce887882cb1672c25ea3274e93d4794931fb5379bcbf938b90f3",
+    "index_replacement_receipt_sha256": "098baa3096c5e7618eab5e4f4a704528aff34a03c5121ddbed30594672a19dc0",
+    "manifest_sha256": "bcc5cb5f9f60972ed1c4a293ffb48ceea656000fdf484946ded2ec941bbabdae",
+    "all_local_metadata_applied": true
+  },
+  "receipts": {
+    "completion": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/library-preservation-lambda512-third-step-domain-evidence-20261129-a/completed-saving-receipt.json",
+      "sha256": "8f3522d26a195beff1fdb4a0ce23f1aa014c168a6225c16c7b5191267c49f119",
+      "bytes": 701
+    },
+    "replacement": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/library-preservation-lambda512-third-step-domain-evidence-20261129-a/index-replace-result.json",
+      "sha256": "098baa3096c5e7618eab5e4f4a704528aff34a03c5121ddbed30594672a19dc0",
+      "bytes": 646
+    }
+  },
+  "scientific_originals": [
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-20261129-a/original-prefix/unaccepted-nodal-after-newton-call0001-step0002.npz",
+      "sha256": "445dc0a1319fc609374c50c6bfd39b36dc15160795a79b758143e4a48623a883",
+      "bytes": 2007184,
+      "roles": [
+        "complete_original_third_Newton_observation"
+      ]
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-third-step-preservation-20261129-a/completed-third-step-and-preJ-observations.json",
+      "sha256": "9bcf3d0050dbef55fc85acbbeb2ce6a4a305a4ffe4033fba1f672f17b9d0dfa8",
+      "bytes": 5872,
+      "roles": [
+        "complete_original_third_Newton_observation"
+      ]
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-third-complete-step-preservation-inputs-20261129-a.json",
+      "sha256": "0d71b02410b7147d39071bcc4ba6d11a0f575c981750558f23ca145d56c7f92d",
+      "bytes": 1169,
+      "roles": [
+        "complete_third_Newton_state_original_manifest"
+      ]
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/analytic-lambda512-domain-backtracking-observations-20261129-a/completed-phase-prefix.jsonl",
+      "sha256": "611b997799adfa0665a2f7ee3c443c98db2b4c2c734a558bf2ce3e4c5c937746",
+      "bytes": 101140,
+      "roles": [
+        "immutable_observation_of_120_complete_original_phase_records_to_051448"
+      ]
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/analytic-lambda512-domain-backtracking-observations-20261129-a/observation.json",
+      "sha256": "f761a7b24c560c327427527508b2d8e2bdfb84f48f4d63f24ea549686870b77b",
+      "bytes": 2129,
+      "roles": [
+        "exact_completed_phase_prefix_boundary_and_identity_receipt"
+      ]
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/recovery_batch_tools_v1.py",
+      "sha256": "725f8a425ae5fef3b44f131f0372fa116ebcd6b86c30a39cda62d82b8b0387f9",
+      "bytes": 9143,
+      "roles": [
+        "local_exact_copy_bookkeeping_source_no_network_or_mathematics"
+      ]
+    }
+  ],
+  "scientific_acceptance_changed": false,
+  "highest_whole_accepted_lambda": 0.256,
+  "live_trace_given_fixed_hash": false,
+  "large_CSR_backing_saved": false,
+  "private_library_identifiers_excluded": true
+}
