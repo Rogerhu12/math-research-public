@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** e349ea22471b162311115389e959d761791266fc（2026-11-29T03:35:33.305953+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** ae49c755d4da5b98a03242b891a6b7b6600f277f（2026-11-29T03:36:26.877837+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE状态按用户授权已更新并复核；私有核验回执保留在私有工作范围。
 - **执行环境：** 本地终端git可用，所有数学不重跑。03:25 UTC完整metadata核题148148694B/11684blobs，无MD≥100KB或单件>5MB；[小回执](notes/2026-11-29-topic-metadata-size-0325-8542.json)。旧私库克隆Git缓存已清，工作文件保留，当前私库部分克隆独立正常。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-first-NV-C63-2840-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-entire-Hmix-source-2845-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -38,7 +38,7 @@
 - **一般ell=0全闭，全局付ell。** 全三头/1146覆盖及全部余域源保总证归档，不加W/Q边界，不重放。
 - **旧D≠0图T0=0全闭，仅该图付T0。** 完整QQ4原48×35返1/旧源保档；一般头仍2u⁴Q(Q−1)³M²ell·T0(J−Q)，不传h=k。
 - **h=k错链撤回，整Δ0/ellhalf闭。** 权像维数≤1/8184保。新[完整NV–Loww91及Δ余图恢复](results/R150-appendix-unit211-hk-complete-NV-Loww-original-norm-91-and-Delta-open-two-source-quotient.md)abd714唯一8.428479614秒/0，P(72,19,9)/总91原两源返；AΔ[t]/(NV,L)=AΔ/(P)，t唯一、明列单权纤维≤2且约化，U0另计。权共同分量/原空性开。
-- **Phi错链冻，旧真闭支保。** C37/H48/W71/失败尾不续；PΔ/u0/Q+2s²已付，全β七原长≤7821非全空。新[整Hmix与g0精确原商](results/R150-appendix-unit211-Phi-zero-beta-zero-Hmix-six-original-values-and-geometric-head-pure-weight-quotient.md)：真三mean给M=ζt+q，ℒ=(1−hζ)t+p；Hmix0同ζ六原C4/C3/E2/aN/E3/NV度4/3/2/2/3/3。g0由原hζ=1唯一恢复ζ/t/λ，六纯权式的双向普通标签全显；新头未付，整Hmix唯一新源准备中。
+- **Phi错链冻，旧真闭支保。** C37/H48/W71/ab032d尾冻；PΔ/u0/Q+2s²已付，β长≤7821非全空。整Hmix/g0纯商保。新[整Hmix唯一输入](notes/2026-11-29-unit211-Phi-zero-beta-zero-entire-Hmix-new-C3-C4-nine-dimensional-original-fibers-8542-input.md)：373436/38321B，先s=−1/3整Q²再QQ(s)整Q³/ζ³，六seed含新C3/C4×全基≤54列，唯一target1；所有普通七原+H终端先合，再清实际末den得纯s/全QQ域/φ及旧W正幂。120s/1GiB，源尚未执行，无旧门重放。
 
 ### rankH3原ess6
 
