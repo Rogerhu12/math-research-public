@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜degree2新边均值ℒ整零面排除。** [完整原证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-edge-mean-L-nonzero.md)：四mean与真外围CC/CD的普通组合给1312；中间不反演U+6α、19α+4或T，h仅在条件图由πZ付。新增ℒ单位，保全部厚度与∞，不依全图半权排除，不同于旧L0已闭目标。
+
 - **2026-11-29｜四邻m0原插值单位证书与完整最高三次式。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-zero-moment-original-interpolation-and-cubic.md)：三原幂矩的显示组合付每个U差，四权Lagrange式和原矩精确等理想；第四矩为原单位。原N(w)保六边，中心三次Π完整展开、全部16最高运输且保六阶物理接触。保非约化和∞，不把输入坐标化当整分支排空。
 
 - **2026-11-29｜恰三邻、m0的原三矩理想与二重差厚度。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-moment-double-difference-classification.md)：普遍零节点Aw/Bw/Cw普通身份；三非零U通过首一特征式和已付权得到精确(S,L,x²)，无差值逆。N(w)完整gx一次修正保留，非邻行关系仅约化直接成立。不是整个物理方案长度二，也不覆盖degree3的m≠0。
