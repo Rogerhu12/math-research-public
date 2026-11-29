@@ -1,5 +1,7 @@
 # 结论索引
 
+- **固定权的原Cartan相位与二次高度（已证明）**：[R1415](results/R1415-original-fixed-weight-Cartan-phase-and-quadratic-height.md)以权15/14全尖第一层满射、有理协变迹及≤p行Cramer系统构造共同首项，log|b|≪p logp。权34单核在每真尖读ζ^(2v j_*²/Q)，至多两核覆盖所有类；每q只失2v_q(b)，半定向总损失O(p logp)。完整有限位及∞给h(W_S)≤(7/6+O(logp/√p))h(jF)+O(p logp)=O_d(p²)，比R1414降一阶；常数仍不足排原点。
+
 - **真正Cartan逆范数模函数与定向高度（已证明）**：[R1414](results/R1414-original-Cartan-Gaussian-inverse-norm-phase-and-oriented-height.md)以两harmonic theta及有限高斯核得到Q定义U_k；全部T/S/GL₂与物理转置锁原相位，定向值属K、共轭逆，与不同K₀中的f(G)严格非同。原尖深度全付，但一个定向差只计无序范数类一半质量；全部内点/有限坏位计入的高度为O_d(p³)。单二元有界harmonic降权方案不能保全尖精度，一般低权输入仍待。
 
 - **原非核三挠整Fourier行与第三臂整数迹（已证明）**：[R1413](results/R1413-original-nonkernel-three-torsion-Fourier-rows-and-elliptic-traces.md)以双Vélu及两角色精确锁六个非核三挠的完整µ行。Q(4)=(-4b)^−k a_p(y²=z³−9z−9)，p2/5mod9时由真实二挠置换得unit；[3]塔校准为(4,6)。µr另读j=−497664及原唯一双根门，P(4)为同曲线互补deRham系数的显式倍数，尚未付其非零或原Q(0)/Q′(0)。

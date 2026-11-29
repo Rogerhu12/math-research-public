@@ -51,6 +51,8 @@ R1396原c1在m=(p+1)/3的B_m：除“完全splitH且q≡1modp”外总质量O(p)
 [R1414](results/R1414-original-Cartan-Gaussian-inverse-norm-phase-and-oriented-height.md)：A_(p−1)两harmonic theta经原有限高斯核构造真正Q定义Cartan模函数U_k，尖值ζ^(k/(A²+dC²))、误差q_T^((p−3)/(2p))；T/S/GL₂作用、物理标记转置和原Weil乘子均付，定向原值在K且共轭逆。与K₀非实f(G)比较严格非零，原每无序h类只得一半绝对分母质量；各q同时split或同时inert两域。全有限位/内点极和∞估计给h(U)≤((p−1)/12+1/p)h(j)+O(p+logp)=O_d(p³)，仍高于二次资源。单二元格有界harmonic/导数替代的短壳与全尖高斯独立严格排该方案，不排一般低权模形式。
 
 
+[R1415](results/R1415-original-fixed-weight-Cartan-phase-and-quadratic-height.md)：原Weil表示以权15/14完整尖jets实现ν≤5/6、差O(logp/√p)的单槽；有理迹稳定协变空间，仅≤p行整数系统，log|共同首b|≪p logp。权34核保全部Cartan/反射/物理标记相位，至多两核覆盖每非零类。各原q误差≥e_q−2v_q(b)，总损失O(p logp)，绝对定向权仍1/2；真实分母总质量保证专化两截面非共同零。全位h(W_S(R))≤(7/6+O(logp/√p))h(jF)+O(p logp)，模侧改进为O_d(p²)，首整数坏位与内点极全计。当前常数仍不足排原点。
+
 ## O1：原两jet及真实p进位
 
 R1194–1385全部Dixon/Hahn/Racah、Fourier/Cartier/Padé、三挠和相对Picard原式/source/run/hash逐字保于[本次完整前态](open-archive-2026-11-29-before-signed-doubling.md)及原文；不重跑旧窗。AT像、g/W末项、两个−p−1槽、两迹O单位与非对角盖、真六盖惯性均保。R1305同一d=ord₀H_p=ord₀q_N=ord₀r_N；相邻单位、几何简单或群不可约不付e/K₄非同零。
