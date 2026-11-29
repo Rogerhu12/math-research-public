@@ -455,3 +455,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R1078§23：两个相反Tate原类与同一有极父函数的真实野剪切
 
 同一两变量BU保不同逆Tate扭后专化一轴，给带a⁻¹和v⁻¹的两条真原行；六单位重排把它们归到同一个有O极父函数。完整剪切精确为两行的整组合，单个野Miller比较仍未付。 [同编号全文](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。
+
+### R295§40：原惰性两枝全深差商、固定微分及真实数字路径
+
+同一有限Schwartz函数给整差商及非零q-log；原CM值的全部阶乘由固定λ微分精确支付，极限正比完整J′。真实相邻Hodge格尺度及数字路径依赖均明确，q展开非零尚不付指定临界值的跨p非零。 [同编号全文](results/R295-original-fixed-cm-projection-and-oriented-hecke-readers.md)。

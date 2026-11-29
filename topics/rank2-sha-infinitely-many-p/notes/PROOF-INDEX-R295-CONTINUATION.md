@@ -89,3 +89,7 @@
 ### R295§39：单Gaussian全周期与原S的整截面鉴定
 
 固定有限toric轨全部化为同一Schwartz/Gaussian；两轴真实乘子给与S(z/√34)相同曲率。辅助7处仅用有界测度和真core定十二倍权相位，再以四个实周期类及Bohr频率分离给整截面恰为原S或固定六倍交替。b只可能在34或102的有理平方类；此识别未证无穷p简单零。 [同编号全文](../results/R295-original-fixed-cm-projection-and-oriented-hecke-readers.md)。
+
+### R295§40：原惰性两枝全深差商、固定微分及真实数字路径
+
+同一有限Schwartz函数给整差商及非零q-log；原CM值的全部阶乘由固定λ微分精确支付，极限正比完整J′。真实相邻Hodge格尺度及数字路径依赖均明确，q展开非零尚不付指定临界值的跨p非零。 [同编号全文](../results/R295-original-fixed-cm-projection-and-oriented-hecke-readers.md)。

@@ -399,3 +399,274 @@ Gaussian 衰减使此函数在 C² 局部正规收敛。取固定 lattice L=nO_K
 第一种须 b∈34(Q×)²，第二种须 b∈102(Q×)²；其中 b 是原 chosen translate 的 determinant ideal，并非另选复 period 代表。换 ω/δ 取向、双重对偶或重新选择允许的 w 时应重新核这条 b 分类。两式在 m≡6 mod12 时给相反的固定符号，绝不逐 m 自选。由此 fixed toric 原 raw moments 以及全部有限处分母都与 R295 真有理 hₘ=m!sₘ 按固定 c、34^{-m/2} 和至多六倍交替相位关联。这个完整鉴定表明该单截面回到了原 S；它没有证明 J′ₚ 在无穷多个普通素数非零。
 
 来源：R295 主卷 (1),(4),(15),(18)–(21)、其混合导子续卷 §19 的 7-core，以及 R300(22)–(25)；另见上稿使用的 CST Theorems 1.8–1.9 的实际单环面积分及 Katz 插补。
+
+## 40. 原惰性环面两枝的全深差商与固定非单位微分
+
+**已证明。** 沿 §§38–39 的同一 $K=\mathbb Q(\sqrt{-3})$、$\tau=\omega$ 的实际 CM 点 $A$、原代数微分 $\omega_A$、完整 tame 环面泛函，以及 R301(2),(4),(19)–(22)、R303(28)–(30)。取 $p\equiv11\pmod{12}$，除去固定 tame 分母、固定扩域的分歧素及下文 $c_G\ne0$ 的分子分母，选其上方一个位。原来的整个 $J_p$ 保留，不改成一个固定低权矩。
+
+### 40.1. 同一个有限 Schwartz 函数的整差商
+
+§39 的共同有理行列式记为 $b>0$，共同有限 Schwartz 函数记为 $\Phi$。实际当地修改仅在 $S=\{2,3,17\}$，故 $b$ 为 $S$ 单位；$\Phi$ 是 $\mu_6$ 不变的，并在 $S$ 外取 $\mathcal O_{K,\ell}$ 指示。把 §39 的相同有限平移作用在未专门化的上半平面变量，在一个充分深、固定的 tame level 分支上得到真实的权 $m+1$ 模形式
+$$
+ \begin{split}
+ h_m^-&=b^{-(m+1)/2}\sum_{x\in K}\Phi(x)x^m q^{Nx/b},\\
+ h_m^+&=b^{-(m+1)/2}\sum_{x\in K}\Phi(x)\bar x^{\,m}q^{Nx/b}.
+ \end{split}                                                   \tag{I1}
+$$
+分数指数使用同一个固定 cusp width；$\sqrt b$ 及物理相位一次固定。对 $12\mid m$，§39 的两个可能 $\zeta_{12}$ 旋转相位一致，故
+$$
+ h_m^+(A,\omega_A)=0,\qquad
+ h_m^-(A,\omega_A)=T_m=c_G34^{-m/2}m!s_m,\quad c_G\in\overline{\mathbb Q}^{\,\times}.
+                                                               \tag{I2}
+$$
+$m=0$ 的零使用 §38(B) 在辅助 $7$ 处、其非零 $E_0\Omega_7$ 及两个权一形式在 $m=0$ 相等；不在权一错误套用离散系列公式。
+
+令
+$$
+ d=p+1,\quad k_r=(p-1)p^r,\quad m_r=dk_r=(p^2-1)p^r,\qquad
+ D_r=\frac{h_{m_r}^--h_{m_r}^+}{p^{r+1}}\quad(r\ge0).
+$$
+$K_p/\mathbb Q_p$ 未分歧二次，故 $x^p\equiv\bar x\bmod p$。于是
+$(h_d^--h_d^+)/p$ 是整的权 $p+2$ 形式，其指定值为
+$c_G34^{-d/2}(p+1)!s_{p+1}/p$。此值模 $p$ 非零时，R303(29) 给这个 $p$ 的通常全 Sha 有限。
+
+全部 $D_r$ 也为整形式：若 $x$ 是 $p$ 单位，则 $x^{p^2-1}$、$\bar x^{p^2-1}$ 在 $1+p\mathcal O_{K_p}$，其 $p^r$ 次幂之差可被 $p^{r+1}$ 除；非单位的 $m_r$ 次幂则在 $p^{m_r}$。因此指定 cusp 的每个系数整。由于 $p$ 不除 tame level，在相应几何 full-level 的固定连通分支上用整 $q$ 展开原则：清分母后，降模截面在一个 cusp 的完成处为零，便在光滑不可约特殊纤维上为零，逐次除 $p$ 即恢复整性。不把不同 tame 分支无证混同。
+
+### 40.2. 真正非零的 $q$ 展开极限
+
+在该 cusp 的系数 supremum 范数中，
+$$
+ D_r\longrightarrow
+ \mathcal L=\frac{p^2-1}{p\sqrt b}
+       \sum_{\substack{x\in K\\x\ p\text{-单位}}}
+        \Phi(x)\log_p(x/\bar x)\,q^{Nx/b}.                    \tag{I3}
+$$
+证明直接在单位上展开
+$\exp(p^r\log(x^{p^2-1}))$：除 $p^{r+1}$ 后的误差对全部单位一致趋零。非单位误差的赋值至少 $m_r-r-1\to\infty$。又
+$b^{-m_r/2}\to1$。每个范数壳有限，超距三角不引入随壳点数增长的误差。
+
+(I3) 有一个固定的非零系数。首先有 $x_0\ne0$ 使
+$\Phi(x_0)\ne\Phi(\bar x_0)$；否则 §39 的两个 Gaussian 轴相同，而其中一轴全零、另一轴是已证非零的原整截面，矛盾。
+
+选 $\beta_0\in K^\times$，使其分式理想仅支于 $S$，并在这些素处与 $(x_0)$ 有相同赋值。类数一保证存在。三个有理素 $2,3,17$ 在 $K$ 都不分裂，所以
+$\beta_0/\bar\beta_0\in\mu_6$。射线类素理想定理允许一次选定 degree-one 素生成元 $z$，在 $S$ 各处足够接近 $x_0/\beta_0$，使
+$$
+ \Phi(\beta_0z)=\Phi(x_0),\qquad
+ \Phi(\beta_0\bar z)=\Phi(\bar x_0).
+$$
+令 $q_0=Nz$。$\Phi$ 支撑中范数为 $N\beta_0q_0$ 的元素仅可能在
+$\mu_6\beta_0z$ 和 $\mu_6\beta_0\bar z$ 两轨：在 $S$ 外无分母，每个 $S$ 处的赋值由范数唯一确定，而 $q_0$ 分裂为两个素理想。因此相应 $q$ 系数精确为
+$$
+ \frac{6(p^2-1)}{p\sqrt b}
+   \bigl(\Phi(x_0)-\Phi(\bar x_0)\bigr)\log_p(z/\bar z).       \tag{I4}
+$$
+对所有好惰性 $p\ne q_0$，它在 $\overline{\mathbb Q}_p$ 中非零：
+$z/\bar z$ 在 $q_0$ 的一个素理想上有非零赋值，故不是根单位；
+它在 $p$ 为单位，而有限局部扩张的单位上的 $\log_p$ 核是挠群。
+
+若只为一个给定 $p$ 要求模 $p$ 的单位，可在同一 tame 射线上另加
+$z\equiv1+p\sqrt{-3}\bmod p^2$，于是
+$\log_p(z/\bar z)/p\equiv2\sqrt{-3}\bmod p$。此时 $z$ 随 $p$ 而变；
+固定 $z$ 的 (I4) 只称有理 $p$ 进非零。上述非零完全在同一 $\Phi$ 内证明，尚未推出原指定超奇异 CM 值非零。
+
+
+### 40.3. 全深读数的确切阶乘和两个收敛单位
+
+记
+$$
+ c_p=[z^{p+1}]\log(\sigma_1(z)/z),\qquad pc_p\in\mathbb Z_p^\times.
+$$
+R301 给 $s_m=17^{m/6-1}\alpha_m$ 和
+$J_p(k)=k!(34c_p)^{-k}\alpha_{(p+1)k}$。代入 (I2) 得每个 $r$ 的准确恒等式
+$$
+ \frac{D_r(A,\omega_A)}{k_r!}
+   =\frac{c_G}{17}\,u_r\,\frac{J_p(k_r)}{p^{r+1}},             \tag{I5}
+$$
+其中
+$$
+ u_r=
+  17^{m_r/6}34^{-m_r/2}(34pc_p)^{k_r}
+  \frac{(pk_r)!}{p^{k_r}k_r!}
+  \binom{(p+1)k_r}{k_r}.                                    \tag{I6}
+$$
+这是 $((p+1)k)!/(k!)^2=\binom{(p+1)k}{k}(pk)!/k!$ 的直接代入，没有删去变权阶乘。
+
+(I6) 前三因子趋于 $1$：各底为 $p$ 单位，指数是固定整数乘
+$(p-1)p^r$。第四因子
+$$
+ C_r=\frac{(pk_r)!}{p^{k_r}k_r!}
+    =\prod_{\substack{1\le a\le pk_r\\p\nmid a}}a
+    \equiv1\pmod{p^{r+1}}                                   \tag{I7}
+$$
+也趋于 $1$。确实 $pk_r=(p-1)p^{r+1}$，分成 $p-1$ 个完整模
+$p^{r+1}$ 的块；每块单位的乘积为 $-1$，因为逆配对后只剩 $\pm1$。
+
+令 $a_0=p^2-1,b_0=p-1$，
+$B_r=\binom{a_0p^r}{b_0p^r}$。Lucas 给 $B_0$ 为单位。逐因子分开 $p\mid j$ 的项，
+$$
+ \frac{B_{r+1}}{B_r}
+ =\prod_{\substack{1\le j\le b_0p^{r+1}\\p\nmid j}}
+      \left(1+\frac{(a_0-b_0)p^{r+1}}j\right)
+ \equiv1\pmod{p^{r+2}},                                     \tag{I8}
+$$
+因为 $a_0-b_0=p(p-1)$。故 $B_r$ 为 Cauchy 列并收敛到
+$\beta_p\in\mathbb Z_p^\times$，进而 $u_r\to\beta_p$。
+
+原 $J_p$ 在 $0$ 解析且 $J_p(0)=0$。于是 (I5) 给
+$$
+ \lim_r\frac{D_r(A,\omega_A)}{k_r!}
+       =\frac{c_G}{17}\beta_p\frac{p-1}{p}\,J'_p(0).         \tag{I9}
+$$
+另一方面，未除 $k_r!$ 的 $D_r(A,\omega_A)$ 对每个 $p$ 无条件趋零，
+因为 $v_p(k_r!)=p^r-1$，而 (I5) 其余部分的赋值有统一下界。
+因此不能把 (I3) 的非零 $q$ 展开先作通常 CM 评价，再称它等于 (I9)。
+
+### 40.4. 一个固定微分精确支付全部阶乘
+
+取一次固定的代数根
+$$
+ \lambda^{p^2-1}=-p.
+$$
+此处只使用这个根，不把它无证认作某个既定严格 Lubin–Tate 参数。置
+$$
+ w_r=\frac{p\,k_r!}{\lambda^{m_r}} .
+$$
+因 $\lambda^{m_r}=-p^{p^r}$、$v_p(k_r!)=p^r-1$，每个 $w_r$ 都是
+$\mathbb Z_p$ 单位，且 $w_0=-(p-1)!$。准确地
+$$
+ \frac{w_{r+1}}{w_r}=C_r\equiv1\pmod{p^{r+1}} .
+$$
+整条尾乘积仍有同一精度，故 $w_r\to w_p\in\mathbb Z_p^\times$；
+这里不仅使用“相邻比趋于一”。
+
+模形式的微分齐次性给真正逐权 CM 点值
+$$
+ \boxed{\quad
+ p\lambda\lim_rD_r(A,\lambda\omega_A)
+   =\frac{c_G}{17}w_p\beta_p\frac{p-1}{p}\,J'_p(0).
+ \quad}                                                       \tag{I10}
+$$
+同一个 $A$、同一个非单位微分 $\lambda\omega_A$ 已足够，不需逐权任意除数。
+(I10) 的非零逐 $p$ 即足够原 R303 的通常全 Sha 判据；仍未证明它对无穷 $p$ 非零。
+
+这一固定微分也给精确的解析边界。对任意 $a\in\mathbb C_p^\times$，
+$$
+ D_r(A,a\omega_A)=a^{-(m_r+1)}D_r(A,\omega_A).
+$$
+若 $v_p(a)<1/(p^2-1)$，则其赋值主项至少为
+$$
+ p^r\bigl(1-(p^2-1)v_p(a)\bigr)+O(1)\longrightarrow+\infty;
+$$
+故这些值无条件趋零。若 $J'_p(0)\ne0$，(I10) 的临界框非零。
+因此不存在沿同一 Hodge 纤维、同时含 $a=\lambda$ 及任一上述外侧子环的连通刚性环域，使整列 $D_r$ 局部一致收敛到一个解析函数：外侧极限恒零，恒等原理便使临界框也为零，矛盾。
+这不排除仅在 $|a/\lambda-1|<1$ 的局部盘存在极限，也没有构造从 cusp 到该盘的共同 Banach 域。
+
+
+### 40.5. 惰性球面迹及相邻 CM 曲线的实际 Hodge 格
+
+两枝在 $p$ 都球面且 $a_p=0$，中心角色相同，环面字符在单位上平凡。先共同未分歧扭去中心。非分裂紧环面在 $PGL_2(\mathbb Q_p)$ 树的第 $n$ 球面上传递：$\mathcal O_{K_p}/p^n$ 的本原有理直线都是单位乘标准线，其稳定群是有理单位，故轨大小为 $(p+1)p^{n-1}$。
+
+记球面整和为 $A_n$。真实树递推
+$$
+ A_1^2=A_2+(p+1),\qquad
+ A_1A_n=A_{n+1}+pA_{n-1}\quad(n\ge2)
+$$
+在 $a_p=0$ 上给：奇 $n$ 环面平均为零，偶 $n=2j>0$ 的平均为
+$(-1)^jp^{-j}$。撤回中心扭后，统一附上 $\omega_g(p)^j$。
+两枝的因子完全相同，没有从 $p$ 邻点平均产生一条额外的差读数。
+代数微分的尺度须另算。
+
+取几何循环 $C_n\subset A[p^n]$ 和商 $\phi_n:A\to A_n=A/C_n$。
+未分歧 height-two CM Lubin–Tate Newton 多边形给本原 $p^j$ 参数的赋值
+$$
+ \frac1{(p^2-1)p^{2(j-1)}}.
+$$
+在 Néron 微分下，$\phi_n^*\omega_{A_n}/\omega_A$ 的赋值为全部非零核参数赋值之和。确实有限平坦商的形式参数由 Weierstrass 准备写为
+$t\prod_{P\ne0}(t-t(P))$ 乘整单位，取线性系数即得
+$$
+ v_p(\phi_n^*\omega_{A_n}/\omega_A)
+ =\sum_{j=1}^n\frac{\varphi(p^j)}{(p^2-1)p^{2(j-1)}}
+ =\frac{p(1-p^{-n})}{p^2-1}.                                \tag{I11}
+$$
+
+Andreatta–Iovita, *Katz type p-adic L-functions for primes p non-split in the CM field*,
+Comment. Math. Helv. **99** (2024), 641–716，Lemma 3.1（印页659）给
+$$
+ v_p(\operatorname{Hdg}(A_n))=\frac1{p^{n-1}(p+1)}.
+$$
+其 §§4.1、5.2 的 Hodge 格由
+$\Omega_{A_n}=\delta_n\omega_{A_n}$ 生成，其中
+$\delta_n^{p-1}$ 生成 Hodge 理想。因此
+$$
+ v_p(\phi_n^*\Omega_{A_n}/\omega_A)=\frac p{p^2-1}.           \tag{I12}
+$$
+它与 (I10) 的尺度 $1/(p^2-1)$ 恰差 $1/(p+1)$。出版文 §§5.1–5.3 的评价在有足够大 $p$ 导子及 canonical subgroup 的 $A_n$ 上进行，不能直接当成原未分歧行的权一 $q$ 极限在 $(A,\lambda\omega_A)$ 的评价。[出版全文](https://ems.press/content/serial-article-files/48931?nt=1)。
+
+(I1)–(I12) 已给同一原源、同一 CM 点的确切全深判据；$q$ 展开非零、相邻曲线可评价及原临界框非零是三个有明确比较问题的陈述。
+
+
+### 40.6. 同一临界框上的真实数字路径依赖
+
+仍不换 (I1) 的两个形式。对任意固定 $N\ge1$，置
+$$
+ a_N=1+p^3+\cdots+p^{3(N-1)},\quad
+ k_{r,N}=a_N(p-1)p^r,\quad m_{r,N}=(p+1)k_{r,N},
+$$
+并用
+$$
+ D_{r,N}=\frac{h_{m_{r,N}}^--h_{m_{r,N}}^+}{a_Np^{r+1}} .
+$$
+因为 $a_N$ 为 $p$ 单位，§40.2 的同一个一致估计给每条固定 $N$ 的路径
+$D_{r,N}\to\mathcal L$，包括 (I4) 的同一个固定非零系数。原有限权、tame 泛函、CM 点及 $\lambda\omega_A$ 都未改变。
+
+记 $s_p(n)$ 为 $p$ 进数字和，$F(n)=n!\,p^{-v_p(n!)}$。把 (I5) 的阶乘完全展开，令 $k=k_{r,N},m=(p+1)k$，得到
+$$
+ \begin{split}
+ p\lambda D_{r,N}(A,\lambda\omega_A)
+  ={}&\frac{c_G}{17}\,17^{m/6}34^{-m/2}(34pc_p)^k
+       (-1)^{a_N}p^{\,1-N}\\
+    &\cdot\frac{F(a_N(p^2-1)p^r)}{F(a_N(p-1)p^r)}
+       \frac{J_p(k)}{a_Np^{r+1}} .
+ \end{split}                                                   \tag{I13}
+$$
+为核其中唯一的 $p$ 幂，Legendre 精确给
+$$
+ 1+\frac{s_p(k)-s_p((p+1)k)}{p-1}=1-N.
+$$
+各非零三位块之间有一位空隙，所以两个数字和分别为
+$N(p-1)$ 和 $2N(p-1)$，没有跨块进位。
+
+(I13) 的单位阶乘比确有非零极限。对任一固定偶数 $A$，
+$F(Ap^{r+1})/F(Ap^r)$ 为 $1,\ldots,Ap^{r+1}$ 中全部 $p$ 单位的乘积；
+分成 $A$ 个完整块即得它模 $p^{r+1}$ 等于 $1$。
+将此分别用于 $A=a_N(p^2-1)$ 和 $A=a_N(p-1)$，得比值是 Cauchy 单位。
+其余单位因子趋于 $1$，且
+$J_p(k)/(a_Np^{r+1})\to(p-1)J'_p(0)/p$。
+
+因此若 $J'_p(0)\ne0$，每个 $N$ 的真实临界极限均存在，且
+$$
+ v_p\!\left(\lim_r p\lambda D_{r,N}(A,\lambda\omega_A)\right)
+ =v_p\!\left(\frac{c_G}{17}\frac{p-1}{p}J'_p(0)\right)+1-N.   \tag{I14}
+$$
+同一非零 $q$ 极限在同一框上，随真实趋零权路径产生任意低的估值。
+故不存在一个对这个共同 $q$ 范数连续、并与全部这些古典 CM 评价相容的普遍评价泛函；这个结论甚至不需要连接临界框与外环。若 $J'_p(0)=0$，则每个固定 $N$ 的 (I13) 极限同时为零。要使用原 $J'_p(0)$，必须保持指定数字路径或完整的原测度／平方公式。
+
+这一区别有一个纯手算的实际锚 $p=23$，不作为无穷素数结论。沿 R301(17) 取 $t=z^6$，
+$$
+ W=1+At+Bt^2+Ct^3+\cdots,\qquad
+ A=-1/7,\ B=A^2/13,\ C=AB/19 .
+$$
+模 $23$，$(A,B,C)=(13,13,21)$；由
+$[t^n]\log(\sigma_1(z)/z)=-[t^n]W/((6n)(6n-1))$，
+前三项为 $(8,6,20)$，$\exp(34\log(\sigma_1/z))$ 的前三项为 $(19,5,22)$。
+原多项式
+$$
+ P=W^{14}-\frac{53}{7}tW^{11}-\frac{12}{7}t^2W^8
+                         -\frac{80}{7}t^3W^5
+$$
+的 $t^0,\ldots,t^3$ 系数为 $(1,20,3,6)$。所以
+$$
+ \alpha_{24}=6+3\cdot19+20\cdot5+22=185\equiv1\pmod{23},
+ \qquad s_{24}=17^3\alpha_{24}\equiv14\pmod{23}.
+$$
+R303(29) 遂给原 $J'_{23}(0)\ne0$。固定比较常数 $c_G$ 在 $23$ 即使不是单位，仍非零；它不改变 (I10)、(I14) 的非零与不连续结论。

@@ -9,12 +9,11 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-e63-and-original-s.md)保至 R1067§154、R1073§46、R1076§17 及所有旧归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)。
 
-- 最新实际pull --rebase：公开07:59:36 UTC/main 8b2b6a1681f47f6dab471da06bdbd69f96a0c232（2026-11-29），私库07:59:43 UTC/main 4c68f79446b11d5265d7c94843ba22b832df9110（2026-11-29）。
+- 最新实际pull --rebase：公开08:02:38 UTC/main 7945edb78e4f1ec2e433846fe2949a9d2dc34306（2026-11-29），私库08:01:06 UTC/main 7a8673bc8835f3f21b42a47180714ef1d832fc82（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse，后续pull不加depth1。06:09恢复后重新部分克隆并实际pull；缓存分别在/dev/shm/rank2-public-cache-20261129-0612与rank2-private-cache-20261129-0612，原路径为符号链接。勿手删packs，重启失效时按[环境记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)重建。
 06:56–07:52 executor中断，旧shm缓存随后丢失；07:47实际pull重试仍未能创建进程，故07:48/07:49每小时截止确实逾时，API核对不计pull。07:52恢复后两库重新blob:none部分克隆并实际pull，已读提交见上；中断细节保于5031e9c36f4bcb3042012a22142c5c3a2eeecee1的H。
-已推R295至§39、R1077至§29、R1078至§23。**以下尚未登记/发布**：
-- 待发R295§40完整根稿源码blob：03ad33079e6c61e6c932ae7c5c8a9ee6f95a8e23。
+已推R295至§40、R1077至§29、R1078至§23。**以下尚未登记/发布**：
 - R1077§30全稿在geometry_recovery会话store e63linesfull及本会话完整消息。原全49 Mellin非零落二次角；两完成CW乘积非同处Hilbert，真实中心自对偶cup由全局互反零。
 R295§41/42完整根审稿待发：源码blob 530922896c00a9f909a6d07f611ac40523e0a092、64065119af03fdd538a285e8f2e853203ab58f11。现继续双源真野Miller与新辅助射线；原q-log指定极及真实同源归一；七线同处配对与圆分导数。均未冒作完成。
 
@@ -33,7 +32,7 @@ E63两点由5/11二下降独立；κ=2−δ、D=252、h=D/κ。完整ε63、253�
 
 ## 原 S 的独立直接门
 
-R295续登记至§39。固定有限toric轨全部化为同一Schwartz/Gaussian；两轴真实乘子给与S(z/√34)相同曲率。辅助7处仅用有界测度和真core定十二倍权相位，再以四个实周期类及Bohr频率分离给整截面恰为原S或固定六倍交替。b只可能在34或102的有理平方类；此识别未证无穷p简单零。 [完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。
+R295续登记至§40。同一有限Schwartz函数给整差商及非零q-log；原CM值的全部阶乘由固定λ微分精确支付，极限正比完整J′。真实相邻Hodge格尺度及数字路径依赖均明确，q展开非零尚不付指定临界值的跨p非零。 [完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。
 
 
 [R295](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md) 原固定 S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)、X=x³、s6=1。真正普通Katz平方及AH usual全Selmer给 2+corankSha≤2ordG；原J′_S(0)≠0即足够（有理非零，无需单位）。R300全p-core保真实S，不能换输入。
