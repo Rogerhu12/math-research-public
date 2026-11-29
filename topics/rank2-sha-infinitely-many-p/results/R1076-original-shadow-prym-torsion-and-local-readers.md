@@ -303,3 +303,44 @@ $F_*v$ 是 $F_*(Ne)$ 的原 Kummer Frobenius 坐标。$\ker\pi^*$ 是此循环�
  H_{cw}(cx,cy)=-H_w(x,y)
 \]
 因为几何 \(c\zeta_p=\zeta_p^{-1}\)；Hilbert 的交替性给 \(H_{cw}(a^c,a)=-H_{cw}(a,a^c)\)。两式取 \(x=a,y=a^c\) 即得 \(H_{cw}(a,a^c)=H_w(a,a^c)\)。对 \(g\in G\)，左侧的几何系数为 \(\delta(g)\delta^c(g)=\epsilon(g)\)，右侧的目标 µp 也恰乘 \(\epsilon(g)\)，故同一 G 轨道内各 w 值一样。固定坏 ℓ 上则由前稿对每个 ℓ 先取一个固定潜在良好域的 Frobenius、除去其非单位有限集合使 \(\delta|_{D_\ell}\ne1\)，证明几何合成的估值模 p 为零；Robert 数本身为全局单位。该检查对原全部有限标签逐项可作固定有限并集。
+
+## 9. 原负二虚拟单位的单轴位置与剩余 Selmer 奇偶
+
+保持 §§6–8 的 H、L、δ、κ，并排固定系数域判别式，故 p 也是所用整系数局部环的均匀化子。以原 \(V_j=\eta_j^{-1}\chi^3\epsilon^{-1}\) 的 Tate 指数2的 K 位称正位，另一指数 −1 的 K 位称负位。写 \(h_\delta=\dim_\kappa(\mathrm{Cl}(L)[p]\otimes\kappa)^\delta\)。则
+\[
+       \mathrm{im}(\mathrm{loc}_p)\text{ 是正轴}
+                   \quad\Longleftrightarrow\quad h_\delta\equiv0\pmod2 .
+\]
+这个结果识别原轴的位置；它对 h_δ 的跨 p 分布没有断言。
+
+**原新形式和原格。** R806 的 \(\Theta_j=\eta_j^{-1}\psi_0^3\) 给权四 primitive CM 新形式 \(g_j\)，level 10404，已付中心 root number −1。与 conductor 互素的有理主理想 (n) 上 \(\eta_j((n))=1\)，因为环类互反中 n 是原 order 的元素；\(\psi_0((n))=\chi_K(n)n\) 来自原有理 E0 的 trivial nebentypus。因此 theta 新形式的 nebentypus 为 \(\chi_K\chi_K^3=1\)。原中心自对偶表示是 \(\mathbb V=\mathrm{Ind}_{G_K}^{G_{\mathbb Q}} V_j\)，选择系数域使两条 CM 线分裂，等于 \(V_p(g_j)(2)\)。其有序诱导格 \(\mathbb T=\mathrm{Ind}_{G_K}^{G_{\mathbb Q}}T_j\) 在 \(G_K\) 上行列式为 \(V_jV_j^c=\epsilon\)，在真 c 上是 −1，故行列式在全部 \(G_{\mathbb Q}\) 为 ε。整外积给值于 \(\mathcal O(1)\) 的完美交替配对。K 在 p 分裂，对应一个 p 位的两条剩余惯性为 \(\bar\epsilon^2,\bar\epsilon^{-1}\)，相异；c 交换两条诱导线，故 \(\bar{\mathbb T}\) 绝对不可约。特别全域有理和剩余 \(H^0\) 都为零。系数域从新形式的本征值域作有限标量扩张不改变被计算的维数。
+
+**使用的主定理及整误差。** J. Nekovář, *Some consequences of a formula of Mazur and Rubin for arithmetic local constants*, Algebra & Number Theory **7** (2013), 1101–1120, [原刊单篇](https://msp.org/ant/2013/7-5/ant-v7-n5-p03-s.pdf)。Theorem B 对 trivial-character even-weight normalized newform、\(p\ne2\)，且半权 r>1 时 residual irreducible，给 \(\dim H_f^1(\mathbb Q,\mathbb V)\equiv\operatorname{ord}_{s=2}L(g_j,s)\equiv1\pmod2\)。同文 (1.1.1) 将 \(H_f^1(\mathbb Q,\mathbb V/\mathbb T)[p]\) 与 propagated residual Selmer 的差显式写成全域 \(H^0\)；(1.1.3) 借 Flach 的非退化反对称 Cassels–Tate 配对及 Bloch–Kato Prop.3.8 给
+\[
+ \dim H_f^1(\mathbb Q,\mathbb V)-\dim H^0(\mathbb Q,\mathbb V)
+ \equiv\dim H_f^1(\mathbb Q,\bar{\mathbb T})-
+                  \dim H^0(\mathbb Q,\bar{\mathbb T})\pmod2 .
+\]
+因而剩余 Selmer 维数同样是奇数。这一步计入有限 p 部；没有以有理结论直接替代剩余维数。
+
+**逐地方 propagated 条件。** 用 Shapiro 及两份位的直和把所用 Selmer 改写成 K 上的单线。对此单线记 V,T,\(\bar T\)。Nekovář 的公式 (1.1.2) 在调用自对偶之前已对任一局部线及其传播给出
+\[
+ \dim_\kappa H^1_f(K_v,\bar T)=
+ \dim_\kappa H^0(K_v,\bar T)+
+ \dim H^1_f(K_v,V)-\dim H^0(K_v,V).
+\]
+
+* 正、负 p 位的有理与剩余 \(H^0\) 均为零；剩余 Tate 对偶的惯性分别是 \(\bar\epsilon^{-1},\bar\epsilon^2\)，也非平凡。局部 Euler 特征得两处 \(\dim H^1(K_v,\bar T)=1\)。对晶体 V，Bloch–Kato 本地维数为 \(\dim D_{\mathrm{dR}}(V)/\mathrm{Fil}^0+\dim H^0(V)\)，在两处分别为 1、0；以上公式使 propagated 残余条件正位是**全部**、负位是**零**。
+* 好 \(\ell\ne p\) 处 T 不分歧。因 \(I_v\) 在 T 上恒等，\(H^1(I_v,T)\hookrightarrow H^1(I_v,V)\)，故传播到 \(\bar T\) 的条件包含于不分歧子群；(1.1.2) 给其维数恰为 \(\dim H^0(K_v,\bar T)\)，等于完整剩余不分歧子群的维数。此处允许无穷多个好 \(\ell\) 令剩余 \(H^0\ne0\)，并未将这些有限域 Kummer 值清零。
+* 固定有限坏集每一 \(\ell\) 先在固定有限 M/K 使有限 Artin 平凡并获潜好；删 \(p\mid[M:K]\)。固定该 M 位的一枚算术 Frobenius；其在 V 和 \(\epsilon/V\) 的两个值都是复绝对值 \(\sqrt{Nw}>1\) 的代数数。再排二者减一的分子范数的固定素因子，得残余 \(H^0,H^2\) 均零，由 \(\ell\ne p\) 的局部 Euler 特征得 \(H^1(M_w,\bar T)=0\)，经素于 p 次数核心限制 K 位同样为零。
+
+**返回原虚拟单位。** \([L:K]\) 素于 p，\(\bar T=\kappa(\epsilon/\delta)\)，所以
+\[
+ H^1(K,\bar T)\simeq ((L^\times/L^{\times p})\otimes\kappa)^\delta
+\]
+经真实 Kummer 扭平凡化（严格说两边相差所选已固定的一维基）。p 外不分歧条件即对应估值为 p 倍；坏位上当地 δ 分量本为空。p 处的估值在 δ 行自动为零，因为估值商惯性平凡而 δ 在两处非平凡。因此前述 propagated Selmer 正是 \(\mathcal V_L^\delta\) 内负位局部化为零的子空间。§7 给联合像单轴，联合核维 h_δ。于是
+\[
+  \dim_\kappa H_f^1(\mathbb Q,\bar{\mathbb T})
+        =h_\delta+\mathbf1_{\{\text{联合像为正轴}\}},
+\]
+与已证奇数比较即得定理。它仍未指定原几何或原 Robert 数在非零轴上必定为生成元。

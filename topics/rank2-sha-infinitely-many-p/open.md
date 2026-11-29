@@ -187,3 +187,7 @@ N_p=−Σ_T barρ(T)^p X(T)^(2p)y(T)S_{n−1}(x(T)³)，p=6n±1。
 ### R1067 §136：原混合八项式与六权的三条二次关系
 
 原 LT 加法在全 X、Z<q 窗的精确式与 Lucas 过滤把混合读数压成保双嵌入的八项；完整 BU 六权另强迫两条高位线性零和三条二次关系，含范数权 t^(p+1)。真 AH 参考隔离与原参考给相同必要零。独立公开 Actions 的 p=11,17,23 四行/双嵌入已实际通过；无原源非零结论。 [同编号全文](results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)。
+
+### R1076 §9：原负二单位轴的位置等价于类群 p 秩奇偶
+
+对同一原权四 CM 新形式、完整诱导格及 propagated 剩余局部条件，用 Nekovář 的已核主定理和整误差公式证明：原 δ 虚拟单位的联合像在正轴，当且仅当 h_δ 为偶数。逐地方条件及有限 p 部均保留；未指定原 Robert 或几何数必为生成元，也不声称跨 p 的类群奇偶分布。 [同编号全文](results/R1076-original-shadow-prym-torsion-and-local-readers.md)。
