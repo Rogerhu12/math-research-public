@@ -1,0 +1,54 @@
+{
+  "kind": "small-failed-first-execution-metadata",
+  "actions": {
+    "runId": 46285394361,
+    "jobId": 141416759628,
+    "attempt": 1
+  },
+  "execution": {
+    "invocation": "ISP-8542-20261129-two-half-seven-original-3691-first",
+    "kind": "unique-native-first-invocation",
+    "publishedCommit": "3e97a780232578a435fc4c4dda9a0c0e98a49ed1",
+    "sourceSha256": "7fd9b164336ca3777461426222c85387c1e1d22c33e772033fe5779eb38df1e1",
+    "sourceBytes": 31908,
+    "inputSha256": "0ebbe14017cc7b79720fbf688f95323096dda52f87915a969da53c5ee0ef676a",
+    "inputBytes": 15658,
+    "python": "3.12.14",
+    "pythonFlint": "0.9.0",
+    "innerWallLimitSeconds": 120,
+    "addressSpaceLimitBytes": 1073741824,
+    "outerWallLimitSeconds": 135,
+    "attempt": 1,
+    "rawOutputsTemporaryOnly": true,
+    "startUTC": "2026-11-29T16:41:21.199860+00:00",
+    "endUTC": "2026-11-29T16:41:21.464579+00:00",
+    "elapsedSeconds": 0.2645538380000012,
+    "returncode": 1,
+    "externalTimeout": false,
+    "peakRSSKiB": 41772,
+    "stdoutBytes": 0,
+    "stdoutSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderrBytes": 536,
+    "stderrSha256": "46a99f6a9a03ebf528a899358eb651af7e5430b84476a18703ec731994a87b15",
+    "noRestart": true,
+    "unreturnedWorkFrozen": true
+  },
+  "actualPull": {
+    "kind": "actual-actions-git-pull-rebase-rules-read",
+    "after": "ac7efc95938d7e042ddad66ca7512e6ee7fce194",
+    "utc": "2026-11-29T16:41:20.563562+00:00",
+    "rules": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    },
+    "rulesUnchanged": true
+  },
+  "failedSourceLine": 328,
+  "failedAssertLine": 153,
+  "mathematicsStarted": true,
+  "returnedMathematicalRecords": 0,
+  "failure": "RAW_E base-component assertion",
+  "allUnreturnedWorkFrozen": true,
+  "mathematicalReplay": false,
+  "rawOutputsPersisted": false
+}
