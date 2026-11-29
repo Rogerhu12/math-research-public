@@ -1,0 +1,91 @@
+name: Held10 read the 4904-knot G=.012 original solver return
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/held10-slow36-resonance-return.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  inspect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: held10-slow36-resonant-bvp-46283203558-1
+          run-id: 46283203558
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/resonance-return
+      - name: Read the original checkpoint, solver message and Newton decisions
+        run: |
+          python -m pip install numpy==2.3.5
+          python - <<'PY'
+          from collections import Counter
+          import hashlib,json,os
+          from pathlib import Path
+          import numpy as np
+          root=Path(os.environ["RUNNER_TEMP"])/"resonance-return"
+          def sha(p):
+              with p.open("rb") as f: return hashlib.file_digest(f,"sha256").hexdigest()
+          def load(p): return json.loads(p.read_text())
+          def scalars(obj):
+              return {k:v for k,v in obj.items() if v is None or type(v) in (str,int,float,bool)}
+          receipt=load(root/"receipt.json")
+          if sha(root/"receipt.json")!="0f26299fc3ebe8a6fa1b6719b8192ba825acae3cc12c0deb58dd50984416fcc1":
+              raise ValueError("Saved original receipt differs")
+          output=dict(source_run=46283203558,source_job=141410022791,zero_solver_calls=True,
+              phase=receipt["phase"],attempts=receipt["attempts"],files=[str(p.relative_to(root)) for p in sorted(root.rglob("*")) if p.is_file()])
+          for p in sorted(root.rglob("run.json")):
+              run=load(p)
+              raw=run.get("raw_return") or {}
+              entry=dict(sha256=sha(p),record=scalars(run),raw=scalars(raw),
+                         coefficients=(raw.get("core_summary") or {}).get("coefficients"),
+                         true_parameters=raw.get("parameters"),domain_newton=run.get("domain_newton_stats"),
+                         domain_errors=run.get("domain_error_counts"))
+              for key in ("status","solver_status","newton","iterations","message"):
+                  if key in raw: entry[key]=raw[key]
+              output[str(p.relative_to(root))]=entry
+          for p in sorted(root.rglob("*.npz")):
+              if "adopted-resonance" in p.parts: continue
+              with np.load(p,allow_pickle=False) as z:
+                  v=dict(sha256=sha(p),keys=list(z.files))
+                  if "x" in z:
+                      x=z["x"];v["nodes"]=len(x)
+                  if "y" in z: v["states_shape"]=list(z["y"].shape)
+                  if "p" in z:
+                      param=z["p"];v["parameters"]=param.tolist()
+                      v["actual_delta"]=float(.0645+param[0])
+                      if "pscale" in z and len(param)==24:
+                          hi=param[1:]*z["pscale"];v["physical_coefficients"]=[float(.012-sum(hi[1::2])),*hi.tolist()]
+                  for key in z.files:
+                      if "rms" in key.lower():
+                          a=z[key]
+                          if a.ndim==1 and len(a)>0:
+                              i=int(np.argmax(a));v[key]=dict(count=len(a),maximum=float(a[i]),cell=i)
+                              if "x" in z and len(a)+1==len(x):
+                                  bad=np.flatnonzero(a>2e-7)
+                                  high=np.flatnonzero(a>=2e-5)
+                                  v[key].update(x=x[i:i+2].tolist(),above_tolerance=len(bad),above_100tol=len(high),
+                                      count_after_original_refinement=len(x)+len(bad)+len(high),
+                                      worst_cells=[dict(cell=int(j),rms=float(a[j]),t=x[j:j+2].tolist()) for j in np.argsort(a)[-12:][::-1]])
+                  output[str(p.relative_to(root))]=v
+          for p in sorted(root.rglob("latest-unaccepted*.json")):
+              output[str(p.relative_to(root))]=load(p)
+          for p in sorted(root.rglob("linear-events.jsonl")):
+              events=[json.loads(l) for l in p.read_text().splitlines() if l.strip()]
+              kinds=Counter(str(r.get("event",r.get("kind","?"))) for r in events)
+              chosen=[scalars(e) for e in events if any(k in e for k in ("alpha","step_size","cost","accepted","decision"))]
+              output[str(p.relative_to(root))]=dict(count=len(events),kinds=dict(kinds),
+                  first=[scalars(e) for e in events[:3]],last=[scalars(e) for e in events[-10:]],
+                  decisions=chosen[-32:])
+          for p in sorted(root.glob("*tail.txt")):
+              output[p.name]=p.read_text(errors="replace")[-4070:]
+          for k,v in output.items():
+              print(json.dumps({k:v},allow_nan=False,default=str))
+          PY

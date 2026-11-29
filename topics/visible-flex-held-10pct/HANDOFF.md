@@ -8,7 +8,7 @@
 
 **17:30:27 UTC两库真实partial/sparse clone后pull --rebase成功**：run46289949549/job141431064004，公HEAD a8db802605c5ada3865571c72c180027fcce4ac5，私HEAD 569bd2a9e3fb8340a1bcc6a8d0bf62ff90ff1e50。前次16:45:04为公ed7a15af/私b3fdc95b，完整SHA保log/前版H。以上三README blob全未变，已核读；QUEUE blob53d77c36b4fe8e0dae5e4ad4f91c41c051a3ce35，认领匹配true。认领原提交bcba8eadc56ebae21d4c3a5311c2940dfbe8fb2a：进行中（Astra-held10-f9f458c8-20261129 / 2026-11-29）；在math-research-public。下一次双库真pull不晚于18:20 UTC。
 
-13:26起本地执行器失联，17:07根实际exec仍No usable execution environment。失联期原每小时本地pull存在缺口；以上是远端真实clone/pull，既不更新失联工作树也不抹去旧缺口。根§8允许的小文本connector仅发布已审源码/标量；API读取不冒pull。最后本地公pull为1a397bdfeb254adc879f8eab3cb9b51b8fe112d5，私12:31:04为5f8c42b46764ecf1373acfd361b272fb523bb660，均规则未变。恢复立即保护未推源，再两库pull --rebase/读差异/核QUEUE。
+13:26起本地执行器失联，17:07根实际exec仍No usable execution environment。失联期原每小时本地pull存在缺口；以上是远端真实clone/pull，既不更新失联工作树也不抹去旧缺口。根§8小文本connector仅发已审源/标量；native-publish候选入口将真pull --rebase/正常push，非快进循环真rebase，待首回执。API不冒pull。最后本地公pull为1a397bdfeb254adc879f8eab3cb9b51b8fe112d5，私12:31:04为5f8c42b46764ecf1373acfd361b272fb523bb660，均规则未变。恢复立即保护未推源，再两库pull --rebase/读差异/核QUEUE。
 
 公工作树/workspace/library-files/held10-f9f458c8-public-worktree；symlink /workspace/scratch/f9f458c83d56/math-research-public。私/workspace/library-files/held10-f9f458c8-private-sync。gitdir同层held10-f9f458c8-git-storage/{public,private}.git。ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129。旧d648f55不重推，仅迁移/恢复本会话目录。更早规则读头、未列SHA和所有历史均保于[4d6c9418版H](https://github.com/Rogerhu12/math-research-public/blob/4d6c9418abdf0268d680c046c3101489d9429208/topics/visible-flex-held-10pct/HANDOFF.md)及递归历史，不撤销结果。
 
@@ -21,11 +21,13 @@
 | 分支 | 实际run/job | 最近已核状态 |
 |---|---|---|
 |S58接受锚续算|46285735179 / 141417905752|inspect141417830698成功，原完整Newton已启动|
-|S36原短窗|46261793947 / 141342917886|原科学步骤继续，315分钟点17:37 UTC；未见新接受|
+|S36云端终态|46261793947 / 141342917886|17:37 timeout，无新接受；复用S58实际完整场换窗|
 |普通22项G旧profile|46273797779 / 141380363059|原全Gwarm→目标→真DN→首fixed继续|
 |q20新4×16|46289401719 / solve141430044877|prepare141429313784已真通过，完整新Newton启动|
 |q20原末态续算|46275715895 / 141386404967|同M24完整场/全H/1e−9门，不取消|
-|slow36自身低G共振|46283203558 / 141410022791|prepare成功；原全Newton→G目标→真DN/fixed继续|
+|slow36 G=.012终态|46283203558 / 141410022791|4904节点/RMS3.524332784e−7未接受，原末态只读入口已备|
+
+[S36云端真实终态](notes/2026-11-29-f9f458c8-native-s36-cloud-return.md)不混同本地.37545接受；保档15321702704，直接消费S58完整场换窗。
 
 S58原run46256332689/job141325665545于16:30:45到315分钟。真接受λ=.03484046310055957、M48、1208节点、RMS1.986036730732566e−7、有限metric2.0307854210974214e−9、物理BC2.090273146715016e−19、δ=.06809649808298174。artifact15318979140含完整源场；接受后λ=.0696809262域失败，实际pendingλ=.05226069465的1208×145/48p nodal SHA8b36bd00b2aa8d379c5d475725c4dd6a799c61cb3a4b2606d11183eded8ce073已核。新续算不重做原六阶段。[全部SHA/恢复门](notes/2026-11-29-f9f458c8-native-s58-accepted-resume.md)。
 

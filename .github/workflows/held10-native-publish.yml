@@ -1,0 +1,129 @@
+name: Held10 native candidate publication
+
+on: create
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    if: github.event.ref_type == 'branch' && startsWith(github.event.ref, 'held10-f9f458c8-publish-') && github.repository == 'Rogerhu12/math-research-public'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULE_ROOT: 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+      RULE_TOPIC: 35d9acd0fe2eb3c1d411383c804ee23dc8b44266
+      GIT_TERMINAL_PROMPT: '0'
+    steps:
+      - name: Partially clone the single candidate branch and inspect its exact change
+        shell: bash
+        run: |
+          set -euo pipefail
+          branch="$GITHUB_REF_NAME"
+          case "$branch" in
+            "held10-f9f458c8-publish-notes-${GITHUB_SHA:0:12}"|"held10-f9f458c8-publish-topic-${GITHUB_SHA:0:12}") ;;
+            *) exit 1 ;;
+          esac
+          git clone --filter=blob:none --no-checkout --single-branch --no-tags --branch "$branch" \
+            https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/publish"
+          cd "$RUNNER_TEMP/publish"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          git fetch --filter=blob:none --no-tags origin refs/heads/main:refs/remotes/origin/main
+          test "$(git rev-list --parents -1 "$GITHUB_SHA" | wc -w)" = 2
+          git merge-base --is-ancestor "$GITHUB_SHA^" refs/remotes/origin/main
+          python - <<'PY'
+          import os, pathlib, re, subprocess
+          def git(*args):
+              return subprocess.check_output(["git", *args])
+          head = os.environ["GITHUB_SHA"]
+          topic = os.environ["TOPIC"]
+          raw = git("diff", "--name-status", "--no-renames", "-z", head+"^", head).split(b"\0")[:-1]
+          if not raw or len(raw)%2: raise ValueError("Expected a single nonempty candidate commit")
+          names = []
+          for status, entry in zip(raw[::2],raw[1::2]):
+              name = entry.decode("ascii")
+              if status not in (b"A",b"M") or not re.fullmatch(r"[A-Za-z0-9_./-]+",name):
+                  raise ValueError("Unexpected change or filename")
+              own_workflow = re.fullmatch(r"\.github/workflows/held10-(?:f9f458c8-[\w-]+|q20-[\w-]+|slow36-[\w-]+|plain-gauge|r10[78]-[\w-]+|r111-[\w-]+|read-both-rules|native-publish)\.yml",name)
+              in_topic = name.startswith(topic+"/") and name != topic+"/README.md"
+              if not in_topic and not own_workflow: raise ValueError("Unexpected candidate path")
+              if "-publish-notes-" in os.environ["GITHUB_REF_NAME"] and not name.startswith(topic+"/notes/"):
+                  raise ValueError("Notes-only candidate changed another path")
+              mode = git("ls-tree",head,"--",name).split(b" ",1)[0]
+              if mode not in (b"100644",b"100755"): raise ValueError("Expected ordinary text")
+              obj = head+":"+name
+              size = int(git("cat-file","-s",obj))
+              if size>=100000 or (name==topic+"/HANDOFF.md" and size>=10000):
+                  raise ValueError("Candidate text exceeds the topic size rule")
+              content=git("show",obj)
+              if b"\0" in content: raise ValueError("Binary content in a publication candidate")
+              content.decode("utf-8")
+              names.append(name)
+          out = pathlib.Path(os.environ["RUNNER_TEMP"])
+          (out/"publish-paths").write_text("\n".join(names)+"\n")
+          sparse = ["/README.md", "/"+topic+"/README.md", *["/"+s for s in names]]
+          subprocess.run(["git","sparse-checkout","set","--no-cone","--stdin"],input="\n".join(sparse)+"\n",text=True,check=True)
+          PY
+          git checkout "$branch"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+      - name: Pull with rebase and publish by a normal native Git push
+        shell: bash
+        env:
+          BUILTIN: ${{ github.token }}
+          SCIENCE_PUSH: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/publish"
+          branch="$GITHUB_REF_NAME"
+          if [[ "$branch" == held10-f9f458c8-publish-notes-* ]]; then
+            export PUBLISH_TOKEN="$BUILTIN"
+          else
+            test -n "$SCIENCE_PUSH"
+            export PUBLISH_TOKEN="$SCIENCE_PUSH"
+          fi
+          unset BUILTIN SCIENCE_PUSH
+          export GIT_ASKPASS="$RUNNER_TEMP/publish-askpass"
+          cat >"$GIT_ASKPASS" <<'SH'
+          #!/bin/sh
+          case "$1" in
+            *Username*) printf '%s\n' x-access-token ;;
+            *Password*) printf '%s\n' "$PUBLISH_TOKEN" ;;
+            *) exit 1 ;;
+          esac
+          SH
+          chmod 700 "$GIT_ASKPASS"
+          trap 'rm -f "$GIT_ASKPASS"' EXIT
+          mapfile -t allowed < "$RUNNER_TEMP/publish-paths"
+          while true; do
+            git pull --rebase origin main
+            base="$(git rev-parse FETCH_HEAD)"
+            test "$(git rev-parse "$base:README.md")" = "$RULE_ROOT"
+            test "$(git rev-parse "$base:$TOPIC/README.md")" = "$RULE_TOPIC"
+            test "$(git rev-parse HEAD:README.md)" = "$RULE_ROOT"
+            test "$(git rev-parse "HEAD:$TOPIC/README.md")" = "$RULE_TOPIC"
+            cat README.md "$TOPIC/README.md" >/dev/null
+            git merge-base --is-ancestor "$base" HEAD
+            count="$(git rev-list --count "$base"..HEAD)"
+            if [[ "$count" = 0 ]]; then
+              git diff --quiet "$GITHUB_SHA" HEAD -- "${allowed[@]}"
+            else
+              test "$count" = 1
+              git diff --no-renames --name-only "$base" HEAD > "$RUNNER_TEMP/rebased-paths"
+              if [[ -n "$(comm -23 <(LC_ALL=C sort "$RUNNER_TEMP/rebased-paths") <(LC_ALL=C sort "$RUNNER_TEMP/publish-paths"))" ]]; then
+                exit 1
+              fi
+            fi
+            if git push --porcelain origin HEAD:refs/heads/main > "$RUNNER_TEMP/push-result" 2>&1; then
+              echo "actual_pull_base=$base published_head=$(git rev-parse HEAD) rules=$RULE_ROOT,$RULE_TOPIC"
+              break
+            fi
+            if ! grep -Eq '\[rejected\].*(non-fast-forward|fetch first)' "$RUNNER_TEMP/push-result"; then
+              cat "$RUNNER_TEMP/push-result" >&2
+              exit 1
+            fi
+          done
+          if [[ "$(git ls-remote --heads origin "refs/heads/$branch" | cut -f1)" == "$GITHUB_SHA" ]]; then
+            git push origin --delete "$branch"
+          fi

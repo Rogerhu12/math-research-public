@@ -515,3 +515,10 @@ run46289401719/prepare141429313784真实成功：289×48初场SHA bd4f7132739ce7
 [原解析δ列源码核读](notes/2026-11-29-f9f458c8-numeric-slow36-delta-column.md)：实际driver v5→OriginalDeltaColumn对原slow36全部缩放六段成立，固定t有aδ=(a−1)/δ、a′δ=0，ExactLift的h′δ=−χs/δ；源未遗漏特定慢上坡项。这是源码/链式法则检查，不冒已执行数值整列差分。
 
 17:30:27 UTC run46289949549/job141431064004两库真实pull后，root已读回公a8db802605c5ada3865571c72c180027fcce4ac5、私569bd2a9e3fb8340a1bcc6a8d0bf62ff90ff1e50；三README blob仍99c5ad8/35d9acd/1cc6a18，QUEUE blob53d77c3、claim_matches=true，无规则差异。17:30前一条connector发布也遇一次422，已核新main并非强制重建3b7a33efcca0e26aa3f59a385903365f0c178afd后成功；该步骤与随后的真正远端pull区分。正在准备通过真实git发布的小入口，让以后非快进走原生pull --rebase循环；未使用用户令牌到文件或connector。
+
+
+## 2026-11-29 17:49:55 UTC — S36实际终态、低G末态只读与原生Git候选入口
+
+[S36原回执](notes/2026-11-29-f9f458c8-native-s36-cloud-return.md)：五次cold已真失败，17:37在λ.02346586中断、无新接受，保原档，消费S58完整接受场换窗而不重做失败cold。本地.37545接受仍另保。slow36 .012原全求解也真实返回4904节点/RMS3.524332784e−7未接受；新增只读原档入口，零求解器调用，先取status/最坏格/下一真实网格预算。
+
+新增native-publish候选用真实partial clone/pull --rebase/正常push，非快进则真实rebase循环；只限已审本题小文本/自有workflow，双规则blob不变才发。候选准备不冒主线发布成功，凭据仅现有runner环境，不写用户令牌。
