@@ -79,7 +79,9 @@ class Setup:
         ell=b*b/q-self.mu2*q
         left=[base.rotate_to_cyl(v,u) for v in (rows[:,1:4],rows[:,4:7],ell[:,None]*rows[:,10:13])]
         right=self.point(self.s0,u)
-        self.diff=harmonics(left,u,self.modes)-harmonics([right[i] for i in (0,1,3)],u,self.modes)
+        self.left_coef=harmonics(left,u,self.modes)
+        self.native_coef=harmonics([right[i] for i in (0,1,3)],u,self.modes)
+        self.diff=self.left_coef-self.native_coef
 
     def point(self,s,u):
         jets=self.src.point(joint.LD(s)/self.src.metric.total,np.asarray(u,dtype=joint.LD))
@@ -87,6 +89,28 @@ class Setup:
             jets[i]=self.scale**(1-a)*base.rotate_to_cyl(jets[i],u)
         jets[0,:,2]+=self.height
         return jets
+
+    def native_entrance(self,u):
+        # All six physical seam jets are the original direct analytic evaluator.
+        # Higher angular derivatives here occur only inside an added C2 residual
+        # lift. Evaluate those mixed derivatives with fourth-order differences
+        # in a common physical frame. The analytic field uses literal derivatives.
+        raw=self.point(self.s0,u)
+        table=np.empty((3,3,len(u),3))
+        for key,rr in zip(KEYS,raw):table[key]=rr
+        h=2e-4
+        side={}
+        for m in (-2,-1,1,2):
+            z=self.point(self.s0,u+m*h)[[1,3]].copy()
+            c=np.cos(m*h);si=np.sin(m*h)
+            x,y=z[:,:,0].copy(),z[:,:,1].copy()
+            z[:,:,0]=c*x-si*y
+            z[:,:,1]=si*x+c*y
+            side[m]=z
+        for j,a in enumerate((1,2)):
+            table[a,2]=(-side[-2][j]+16*side[-1][j]-30*raw[(1,3)[j]]+16*side[1][j]-side[2][j])/(12*h*h)
+        table[2,1]=(side[-2][1]-8*side[-1][1]+8*side[1][1]-side[2][1])/(12*h)
+        return table
 
     def target(self,t):
         s=self.s0+(self.s1-self.s0)*t
@@ -118,9 +142,20 @@ class Connector(base.Field):
         h,hp,hpp=(trans(z,j) for j in range(3))
         field=(e*h*v,e*(hp*v+h*(vp-v*rates))/L,
                e*(hpp*v+2*hp*(vp-v*rates)+h*(c-2*rates*vp+rates*rates*v))/L**2)
+        trace=setup.native_entrance(u)
+        # The short physical Hermite packet removes the whole original angular
+        # remainder, including any high mode not retained in the decaying lift.
+        # Consequently the actual inlet field is exactly the fixed Fourier
+        # representation of the projected ring and the outlet is the native map.
+        cap=.095
         for i,(a,b) in enumerate(KEYS):
             ang=base.angular(setup.modes,u,b)
             lift=np.einsum("tk,uck->tuc",field[a],ang,optimize=True)
+            native_hat=np.einsum("jk,uck->juc",setup.native_coef,ang,optimize=True)
+            remainder=native_hat-trace[:,b]
+            short=base.upper.polynomials(np.minimum(t/cap,1),a)[:,:3]*cap**(np.arange(3)-a)
+            short[t>=cap]=0
+            lift+=np.einsum("tr,ruc->tuc",short,remainder*L**np.arange(3)[:,None,None])/L**a
             self.base[a,b]=(physical[:,i]+lift).reshape(-1,3)
             self.factors[a,b]=(base.radial(t,spans,a)/L**a,base.angular(channels,u,b))
 
