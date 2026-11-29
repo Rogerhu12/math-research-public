@@ -7,6 +7,10 @@
 
 ## 新增结论
 
+- [R350：实际R346双段袖的全连续度量与轴向几何](results/R350-actual-R346-sleeves-full-continuous-metric-and-geometry.md)（已证明）：实际3072角全谱、88+256径片，5636096闭盒给两段Gram<5.524e−8/<2.248e−7和K<8.84、真W支撑，未决0；任意原节点截短沿用同一对象。原生产M15桥未过，不冒整闭完成。
+
+- [R349：原R21完整接收帽的正式轴场支撑及全部尺寸](results/R349-actual-R21-complete-receiving-cap-and-axial-support.md)（已证明）：准确cut前.186至18552尾/领/原帽全覆盖，真R347场扣.009后支撑>.13097、曲率<8.592、Gram<2.57212e−8；15组混合距离<3.708，13组范数<1.8795。真实新桥仍需自身全域证。
+
 - [R348：R343真实长袖的全材料连续Gram及全圈几何](results/R348-actual-long-sleeve-continuous-Gram-and-geometry.md)（2026-11-29）：原03d71995完整场逐字重生，8388608度量闭盒给相对误差<1.895e−7，4194304几何盒全过；位置Taylor余项的1.1e−10显式补充已付，桥及整闭法管另算。
 
 - [R303：短相位真端口、两斜附件及完整闭面](results/R303-two-oblique-rigid-attachments-on-a-complete-short-phase-surface.md)（2026-11-28）：全时闭C2嵌入，两强形变比>.20936/.08039；薄件 reach<1/320、关闭段同g误差>2.5，继续真实厚件与度量修正。
