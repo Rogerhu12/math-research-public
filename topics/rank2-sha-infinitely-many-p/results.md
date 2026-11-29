@@ -135,3 +135,7 @@
 ### R295§16：完整68维theta传递的有限真矩阵
 
 有限Heisenberg实际互换定射影，原O整行及ample平方无基点定共同相位；整个真矩阵有限，但未取得带标号单值后继或原J′非零。 [同编号全文](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md)。
+
+### R295§17：统一外分母与小坐标恢复原乘法标签
+
+每个固定theta基的全部外素分母统一；真实商格短基给四元正范数和log标签模p^(s−1)，未假设坐标固定素支持。 [同编号全文](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md)。
