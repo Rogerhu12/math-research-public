@@ -371,3 +371,7 @@
 ### R295§31：原J′的常权二CM乘积和完整普通投影
 
 两种真实单位图及全部格重数给原J′的精确普通theta读数；同总正权差商在全q范数一致收敛，Hida权二控制保留p-new。固定tame层与非零显式比例已付，原读数非零仍待证。 [同编号全文](results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。
+
+### R295§32：全部辅助Hecke矩与原读数的固定CM旧部分
+
+完整导子删除和两次边界给所有辅助射线Hecke矩；不用除J′即可分离本征系，原总首系数仅由固定有限CM twists的普通旧组贡献。没有断言整个H_p无p-new，仍须原CM投影总值非零。 [同编号全文](results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。

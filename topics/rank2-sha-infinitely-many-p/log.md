@@ -591,3 +591,13 @@ R1078 section 14 非FF后立即实际pull --rebase：公共已读d38b74e85c6ea2c
 R295§31非FF后立即实际pull --rebase：公共已读3aed2fdf94ef328dcdc0529a0b9fd1003509ddf7（2026-11-29 05:11:31 UTC），根/本题README diff为空；更新本次未发布提交并重推。
 
 R295§31非FF后立即实际pull --rebase：公共已读914158cac6e8d91afed00e9ec79c80d6e158dac2（2026-11-29 05:11:42 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 05:12:00 UTC：R295§32：全部辅助Hecke矩与原读数的固定CM旧部分
+
+根实开核Hida §3 Theorem3.1的权二和Teich范围及§4.1表示输入；逐式核两种单位图、全范数收敛、每个辅助幂的边界和无需除J′的有限CM分离。原稿SHA 290f730d185fb90db6b1c258d7ab94ed76135e830faa198227d1cc1c1763c3b3。未把权二p-new整体抹掉，亦未以固定有限CM列代其原投影非零。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R295§32非FF后立即实际pull --rebase：公共已读e9ee40346e3ebdf9f150b2d949a2dd0783ef6818（2026-11-29 05:12:10 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R295§32非FF后立即实际pull --rebase：公共已读3e07c218f1fe20d763763ac3277caa55477a0815（2026-11-29 05:12:22 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R295§32非FF后立即实际pull --rebase：公共已读777419376fe43618c14abc1941b75b2dc2223556（2026-11-29 05:12:35 UTC），根/本题README diff为空；更新本次未发布提交并重推。
