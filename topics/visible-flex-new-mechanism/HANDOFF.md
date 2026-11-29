@@ -49,3 +49,5 @@ R808[逐纬选材与两帽恢复](results/R808-selecting-one-real-material-from-
 R802[真实整圈注册](results/R802-one-registered-spatial-ring-and-a-moving-centre-on-the-real-annulus.md)及九个已审依赖源发表，供R805全角位置读取原R796真实q/行/费用与完整物理门。R805已证单独共同中心不能给原g精确解，故旧R802独立排程不启动；其注册、原字节接收、全六迹和曲率/有号法球模块由新全角空间严格继承。
 
 R805完整658/3250实列、328/1624全奇有号二次型、三真实网的精确四次步及全列几何修正源交审通过并发表；68实际绑定核齐，唯原R796 provider待自然完整结束后绑定。新增[全角变化代价](notes/2026-11-29-r805-complete-odd-angular-variation-bound.md)约束一般平均中心的径/角变化，保全部原R796材料行、原J和费用；未触发占位请求，未宣称有限角壳。
+
+R811[八个真实标记弧与整圈修正](results/R811-eight-marked-arc-lengths-and-an-exact-full-material-ring-retraction.md)经两次全文复核：八独立长度根保所有硬材料标，以同一C²全圈反标精确给周向Gram；完整五导和真六迹、原参考量化根支、τ=0原全J严格恒等均明确。有限实现须实测同一代表，径/混Gram、宏观和reach仍待求。
