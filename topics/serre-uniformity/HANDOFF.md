@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：f2d02b38a3a930b1d811c3dd7ef2b4c1e3f75695**（2026-11-29 17:01:07 UTC；终端 unavailable，远端compare核两README无变化；最后已核真实pull为ec9fbdab1bd3e28535d449cb9357b79d5f11d2bf，14:51:43Z）。每次pull检查diff，至少每小时；恢复终端立即真实pull。
+**公开两README已读提交：ce4ad42abcd10362366c6ec6527f9ce413362707**（2026-11-29 17:09:22 UTC；终端 unavailable，远端compare核两README无变化；最后已核真实pull为ec9fbdab1bd3e28535d449cb9357b79d5f11d2bf，14:51:43Z）。每次pull检查diff，至少每小时；恢复终端立即真实pull。
 
 CLI目录serre-live-20261129c为浅层partial/cone/sparse-index，仅results和根层；notes/旧史按需取。15:04起终端unavailable（16:53:40再核，整点真实pull仍受阻），按根规8小文本API发布；本地4a0b1f9a须在恢复时先保全，再真实pull核整课题，重复只能处理自身提交。此前满盘/断连恢复全过程沿归档log。root独占main；仅文本/git/metadata本地运行，数学只公开Actions；新代理gpt-6.2-astra/ultra，禁force。
 
@@ -24,8 +24,6 @@ R1381/83/84/86/87原c1独立点、深同源层、末未歧除点及最深全球Y
 
 R1388–1391在固定L以两混合3型Frey降层、Varma/Blasius QC2实现有限非CM椭圆目标，再锁全L负二中心μ^σμ=−2、惰性a_w=2Q−2b²和Q<p²/8整迹提升。定向二挠、有限S扭、T_*平方类和全部量词见四原文及[逐字前态](handoff-archive-2026-11-29-before-rational-Heisenberg.md)；r1真实目标仍存，无大指标排除。
 
-R1390/91的全部整化、两列尺度及Res端代数Q√−2沿上述原文/前态，未将同迹或L素理想密度当作全排。
-
 R1393原q=(11,11,23,47)的普通同迹唯一j，真模3/模p迹后迫nG=±G；G原确切阶(12,12,24,48)。同指标r=p、p≡5mod6的四域p≡5mod12支全排，d67/163更须p≡−1mod24/48；r≠p只限制r。原手算/有限惯性排除见原文及逐字前态，fine模6负号保留。
 
 R1396原c1在m=(p+1)/3的B_m：除“完全splitH且q≡1modp”外总质量O(p)，本原质量≫p²。六根真秩二、q=p补一层/固定坏位/David与全部非本原扣除沿原文；逐q的p^(3/2)界被R1400的整线界加强。
@@ -33,6 +31,8 @@ R1396原c1在m=(p+1)/3的B_m：除“完全splitH且q≡1modp”外总质量O(p)
 R1400原c1同B_m(m=(p+1)/3)：每条完全splitH、q≡1modp的非零μp²剩余线总质量≪p√logp，本原质量≫p²迫≫p/√logp条线及q。原商下降、同一RR非零截面、整minor/所有非p尾、零向量O(p)见原文；没有反向个数上界，仍不排c1。
 
 R1402：原有理三尖基点锁定真实Heis纤维e_P∈H¹(Q,ε_dω²)，含s_B的IA剪切；原T上第二提升与全部p−2个正属循环商第二提升同零。非零则小域J=Kζp有普通类群ε_dω²商且p位全split；固定K₂消其Kummer对偶类群后只剩一条全单位线，Stickelberger及精确同余迫p|B_(p−2,ε_d)。Bernoulli为unit即全过第二箭头，逆命题/更高层未付。
+
+R1404原同指标c1的全部p−2个正属循环商、所有w|p：同一s=v_p(log_E([p+1]Q))−1下，D=[P−B]可除p^(s−1)再过末p−2箭头；全商全位的共同最大p幂恰p^(s−1)。真t−1光滑图、特殊有理纤维及好整微分每次π差分给临界严格深球，wild唯一下降；原双曲位给反向。全体当地p可除恰原第三位消失，不推全局。
 
 ## O1：原两jet及真实p进位
 
@@ -42,7 +42,7 @@ R1380/82原三挠交叉、Norm_[2]Ψ、非对角盖和两带权迹全式见原�
 
 R1385原Ψ群A_p、∞惯性C_p⋊C_m/下跳m+1，全部p条E[3]仅diag；原π^*T/f^*T独立。真实h=η⁻¹六盖完整群μ₆^(p−1)⋊A_p，split由精确Kummer度与∏h_i=1模型给出。全部0/∞惯性及原两Cartier行沿原文/前态，群不可约不代非零。
 
-当前：R1402有理第二障碍/Bernoulli门已成；R1403全部实际极型界已成；R1404全循环商p局部深度、R1405尖同源Selmer在root核。O1续d≤1，O2续真实更高连接，global续同KS的Hecke primitive及原I/pI；O0–O6仍OPEN。
+当前：R1402有理第二障碍/Bernoulli门已成；R1403全部实际极型界已成；R1404全循环商p局部深度已成，R1405尖同源Selmer在root核。O1续d≤1，O2续真实更高连接，global续同KS的Hecke primitive及原I/pI；O0–O6仍OPEN。
 
 R1392：原a/b的光滑(2,2)式J和两条p导链给全平移张量秩2p−2−6d；同一apolar算子f↦𝒟_J(Jf)核维恰2+6d。三项矩阵、原常数及全部边界沿原文/本次逐字前态；e/K₄同零恰核维≥14，仍须≤8。
 

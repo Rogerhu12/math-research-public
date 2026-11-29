@@ -242,3 +242,5 @@
 - **原有理Heisenberg第二提升与固定二次Bernoulli门（已证明）**：[R1402](results/R1402-original-rational-Heisenberg-second-lift-and-quadratic-Bernoulli-obstruction.md)：原有理三尖基点锁定真实Heis纤维e_P∈H¹(Q,ε_dω²)，含s_B的IA剪切；原T上第二提升与全部p−2个正属循环商第二提升同零。非零则小域J=Kζp有普通类群ε_dω²商且p位全split；固定K₂消其Kummer对偶类群后只剩一条全单位线，Stickelberger及精确同余迫p|B_(p−2,ε_d)。Bernoulli为unit即全过第二箭头，逆命题/更高层未付。
 
 - **原两标记越特征阶消列及全部极型统一界（已证明）**：[R1403](results/R1403-original-all-pole-Wronskian-and-wrapped-jet-defect-bound.md)：同原Y的全部实际极阶j_P满足每个1≤ℓ≤m：(ℓ+1)(2(q−ℓ)_++Σ(j_P−ℓ)_+)≤2(m−ℓ)，q=1+3d、m=(p−1)/2。两标记越p清列和每个大极的Vandermonde共同支付；无需假近顶W非零。故floor((j_P+3)²/4)≤p+1，特别6(N−d−T)+2≤√(4p+5)−3，含d0。d≤1仍待。
+
+- **原全部循环商的p局部末层及准确共同除法深度（已证明）**：[R1404](results/R1404-original-all-cyclic-Fermat-quotients-exact-common-local-p-depth.md)：原同指标c1的全部p−2个正属循环商、所有w|p：同一s=v_p(log_E([p+1]Q))−1下，D=[P−B]可除p^(s−1)再过末p−2箭头；全商全位的共同最大p幂恰p^(s−1)。真t−1光滑图、特殊有理纤维及好整微分每次π差分给临界严格深球，wild唯一下降；原双曲位给反向。全体当地p可除恰原第三位消失，不推全局。
