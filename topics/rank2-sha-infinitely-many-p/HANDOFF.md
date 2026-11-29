@@ -18,7 +18,7 @@
 22:13执行环境再次重置tmpfs；重新部分克隆并实际pull，现 /dev/shm/rank2-public-worktree-20261129-2214、rank2-private-worktree-20261129-2214，各自.git，根链接同步。blob:none/单main/64历史/cone+sparse-index。22:54私库浅历史补齐fetch失败（invalid index-pack）；随后exec-server transport disconnected且恢复超时，实际pull未成功。依根8暂用API小文本备份，API从不计pull；恢复立即实际pull并核README，后续pull不重复截短浅历史。未删除别人文件。
 checkpoints、git-recovery-checkpoints保来源；根store保完整文本/SHA/config。空间常满且tmpfs可重置；新发表helper v2支持逐字归档log；来源在根store rank2_register_v2_source。
 
-API读取（非pull）：公开 205d0f9bc026a04a4f69fa137cbaccf31fb2aadc；私库 338283bde10383bf236a53b301f82b93071d2ea4；2026-11-29 22:57:29 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 cdeae0c7c810c73928a1f4ffa1adb2c8748518a1；私库 21dc267c59e88eda57540dadd0fb87f4dab8b480；2026-11-29 22:57:44 UTC；四README blob未变、QUEUE保持。
 
 ## R1080：首导与可检测的原二阶
 
@@ -62,3 +62,6 @@ R1079原全Cartan c_b(qr)、固定有限族、E17原m_p∈p³、R295原S、E63�
 
 
 [R1082：原−43四点整证书与同Frob3双单位](results/R1082-original-minus-fortythree-four-point-certificate.md)：真实3邻Gross格=MRVT表3第12行，保W389两类及权重，CST精确给M129+=M5+；U43真半整母的全系数2整与同Frob3 Chebotarev给M_p−、M43p+同时p单位，故原右genus为p单位。
+
+
+[R1082：原−43全mixed普通比较](results/R1082-original-minus-fortythree-mixed-ordinary-toric-factor.md)：真43 Eichler的两个端点迹都保两项，同号由(43/p)=1与ρ(−1)=1支付；原全q/p箭头及质量给unit×S1Θq，S1已在原Frob3为单位。只剩左完整二阶及原primitive局部log的实际比较，未声称非零。

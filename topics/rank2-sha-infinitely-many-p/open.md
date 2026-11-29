@@ -185,3 +185,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082：原−43四点整证书与同Frob3双单位已证明**：真实3邻Gross格=MRVT表3第12行，保W389两类及权重，CST精确给M129+=M5+；U43真半整母的全系数2整与同Frob3 Chebotarev给M_p−、M43p+同时p单位，故原右genus为p单位。 [完整证明](results/R1082-original-minus-fortythree-four-point-certificate.md)。
+
+
+**R1082：原−43全mixed普通比较已证明**：真43 Eichler的两个端点迹都保两项，同号由(43/p)=1与ρ(−1)=1支付；原全q/p箭头及质量给unit×S1Θq，S1已在原Frob3为单位。只剩左完整二阶及原primitive局部log的实际比较，未声称非零。 [完整证明](results/R1082-original-minus-fortythree-mixed-ordinary-toric-factor.md)。
