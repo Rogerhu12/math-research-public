@@ -403,7 +403,7 @@ def completed_publication_log(repo,item,head,when):
             raise ValueError("completed publication job identity changed")
         step="read original completed job log"
         diagnostic_env=dict(os.environ,GH_TOKEN=api_token)
-        result=subprocess.run(["gh","api","repos/"+REPO+"/actions/jobs/"+str(job)+"/logs"],
+        result=subprocess.run(["gh","api","--allow-escape-sequences","repos/"+REPO+"/actions/jobs/"+str(job)+"/logs"],
             env=diagnostic_env,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
         if result.returncode:
             raise RuntimeError("completed job log retrieval failed: "+
@@ -411,7 +411,7 @@ def completed_publication_log(repo,item,head,when):
         raw=result.stdout
         record.update(log_retrieved=True,whole_log_bytes=len(raw),whole_log_sha256=sha(raw),
             excerpt_kind="last 6000 decoded UTF-8 characters",
-            actual_log_tail=raw.decode("utf8",errors="replace")[-6000:])
+            actual_log_tail=raw.decode("utf8",errors="replace")[-6000:].replace(chr(27),"<ESC>"))
     except Exception as error:
         record["diagnostic_failure"]={"step":step,"type":type(error).__name__,"message":str(error)}
     data=(json.dumps(record,ensure_ascii=False,separators=(",",":"))+"\n").encode()
