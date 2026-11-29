@@ -11,3 +11,9 @@
 当前log的49493B完整旧文保上述已公开main同一路径，本次原位续写；所有科学原件、旧结论和真实运行账不改。维护 .github/publication/visible-larger 的普通CLI批次及只读引用审计，释放日志重复占用以继续正式发布；不存在用移走科学内容规避题目录上限。
 
 本条公共Actions真实CLI pull于2026-11-29T21:02:25.833951+00:00至ce8c71b4082caedaf08a44d4cfb0bb87e41739c8后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 publication48-official-diagnostic — Astra-larger-e4e2a2bf-20261126
+
+48官方run46308883593已failure，未见候选引用binding入main；6旧open与4JSON全保。先获取原行政job完整日志长度与SHA，再根整读查实际原因，不从状态猜。
+
+本条公共Actions真实CLI pull于2026-11-29T21:02:28.815279+00:00至e171699d95503cec4890358aee8b78ba61df98f7后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
