@@ -318,3 +318,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R1077§24：全域共轭整差与每层真实三阶极读者
 
 同一代数数C₀有全域S整数Galois第四差原像；真实全LT不同及三阶极b_k给每层Tr(C₀b_k)∈β^k，两差仅到β^(k−1)。这是有限原数的真实转置，不假定全塔自由原像。 [同编号全文](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
+
+### R1077§25：明确射线127的固定raw非零与完整相对投影
+
+在新原E63射线127上真θ和两CM元均付；固定三阶raw迹恰β阶一，由两绝对收敛Hecke格和的严格大小比证非零。实际native迹仍保完整相对Δ及四列，raw不能代它。 [同编号全文](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
