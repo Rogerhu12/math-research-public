@@ -32,3 +32,11 @@
 - 根回读原J.19–28，核三对角双端、真实Wilson反序及全部安全阶乘。核三次商E′的无穷极系数、D L(pO)与p次幂核给a单位；k_z顶极唯一−z，三次水平乘积的−z³及J_z的−z²给指定三次式/常Wronskian。消z²后只余modλ^ell；ODE偶/奇递推分母逐一单位，完整原q_(2N)系数付至ell−1，不借末补项跨首p分母。另核原右块正交泛函、两个矩行列式恒等及e/K₄等价；未把整靶导数单位当短谱导数，未运行数学程序。
 - 上一条R1302实际CLI推送493ad23450cc84314fb5c9828a32ca1a39be18ad，2026-11-29T03:34:31Z真实pull至8f2841ce54e9be8b7025cd30aa7d833830c542c7，两README diff空，首次推送成功。R1303完整候选blob0e9e72a33bfaade17d5c82f848bf54f1fe527962全文核通过；H/open完整前态归档。
 - 本push规则：本地真实pull至 299f5da6fe2b4e3991c2b118b93ec0c42c5e8bb1（2026-11-29T03:45:20Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1304 原Hurwitz小商与根数
+
+- 根逐项核三轮换轨道给实际K二次点、d处形式核非挠；实际CM半线性不变量给Res_{D/D₀}B_D与J_C在D₀上的同源，保v>1时的真实底域；以原S3标准块的C3非平凡作用，核仅忠实Qζ_(3^v)可承载及TD/HD两项相对秩。亲读Lim §§1–2及6、Shu Proposition3.12/Theorem3.13，核真正(t−p)^t与Teichmüller消去，导子p^(2h)。另读Bisatt的非分歧扭及对偶根数式，逐位核奇循环基变、K二次扭/Std在p及其余有限位和∞的符号；没有将根数或原点正秩当作统一上界。未运行数学程序。
+- 上一条R1303实际CLI推送774dd99bccb14d22051ee80a5d556de92100306a：03:44:32Z先pull 56aa928365438ddb36be75c2061e86b5902441ab，cannot-lock-ref拒推即03:44:49Z pull --rebase至69c325fca1cb1c93b5cd82e62f80ad47d0f41d40；fetch-first拒推即03:45:03Z rebase至ccc0d16324f3ce0864242be294bf1c3fc0db4983；再次cannot-lock-ref拒推即03:45:20Z rebase至299f5da6fe2b4e3991c2b118b93ec0c42c5e8bb1，第四次成功。四次两README diff均空。R1304候选blob2cade1c819121336274292a331394431a8a7469e全文根核通过；H/open完整前态归档。
+- 03:51Z本地首次apply_patch失败，后续归档/暂存/提交命令均未执行；独立exec恢复超时，03:58:17Z环境明确No usable execution environment。转已授权Git接口保存，未将API调用记为pull。
+- 本push规则：首次expected_sha快进遇UNKNOWN接口错误，立即读取已前进main f83b7e35cecc2e5cd9eb77c4b17291b646cc0fa7（2026-11-29 03:59:30 UTC），与先父298185a37a928312bd2ec754489250fd05aa421a比两README/本课题无差异；重建唯一父树，expected_sha及force=false再推。API非pull；恢复补真实pull，主目标OPEN。

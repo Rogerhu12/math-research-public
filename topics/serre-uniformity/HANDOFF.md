@@ -8,15 +8,15 @@
 
 **公开两README已读提交：299f5da6fe2b4e3991c2b118b93ec0c42c5e8bb1**（2026-11-29T03:45:20Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
-远端额外规则比对：a7072649e64291474cf239cca4fa69e69c027acf（2026-11-29 03:16:19 UTC；两README差异为空，非CLI pull）。
+远端额外规则比对：f83b7e35cecc2e5cd9eb77c4b17291b646cc0fa7（2026-11-29 03:59:30 UTC；两README/本课题差异为空，非CLI pull）。
 
-11-29约02:30Z执行环境unavailable期间，以已授权Git数据接口安全快进，未冒称pull；03:17Z恢复后新partial clone serre-live-20261129b，03:19:11Z已补真实pull。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
+11-29T03:51Z执行环境再次unavailable，CLI恢复超时；已授权Git接口逐条安全快进，非pull，恢复即补真实pull。03:19Z曾以新partial clone serre-live-20261129b恢复。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-Dixon-spectral-target.md)、[最新open前态](open-archive-2026-11-29-before-Dixon-spectral-target.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-Hurwitz-small-quotient.md)、[最新open前态](open-archive-2026-11-29-before-Hurwitz-small-quotient.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
-R1003/R1128保full N_ns；整j、变化K、小惯性等仍未全关。R1131–81原来源、全CM参考、43格及R1177尺度已付；R1175/76未执行。旧接口沿open/索引/前态，不重做；密度、有限窗或惰性CM均不代总目标。
+R1003/R1128保full N_ns；整j、变化K、小惯性仍开。R1131–81全部原来源/CM参考/43格与尺度已付；R1175/76未执行。旧接口沿open/索引/前态，不重做；密度或有限窗不代总目标。
 
 [R1292](results/R1292-original-small-class-exponent-branches-and-odd-class-quotient-growth.md)：h>1且固定r₀的expCl|3·2^r₀或expCl=5有绝对非显式p界；小奇商时二部指数须随logloglogp增长。保h1、变化r及其它类群，完整常数沿文。
 
@@ -40,11 +40,9 @@ R1271全模2为S3，反圆分三次导子仅1或2且保单位像；纠缠分母�
 
 R1281–83：全部p>37、p≡1(3)、任意j已排h(k_N)=2,3；h=4仅余(D,p)=(1012,43)，纠缠时另排，不宣存在。λ²/λ⁴全相位、8788完整界、十六域及907/67最后q23沿[R1282](results/R1282-original-quartic-Cartan-character-and-all-class-three-quotients.md)与R1283；不扩有限扫描。
 
-R1283勘误：D568,q11,a2的S₄=82，原结论不变。
-
 [R1285](results/R1285-original-fixed-Heegner-full-symplectic-two-p-model-and-Tate-norm.md)虚二挠h1五域−11/19/43/67/163有同一F严格辛F[2p]≅固定A_d[2p]；Δ_F=−d³B^(2p)、N_F=d²radB。完整S3域固定为导子二环类域；分裂分母ℓ≥(d+1)p²−2p+1，非整和惰性分母仍开。
 
-公开Actions run46212590954/job141189401610已success（01:45:05Z）：完整8788界、16域、survivors=[]。source c348e706987136d14068f26f1a3324dca4fa1938及全certificate hash沿[回执](notes/2026-11-29-original-class-three-trace-check.md)。原403/授权push触发经过已登记，不重跑、不存raw。
+R1282公开run46212590954/job141189401610已success：完整8788界、16域、survivors=[]。source c348e706987136d14068f26f1a3324dca4fa1938及hash沿[回执](notes/2026-11-29-original-class-three-trace-check.md)，不重跑、不存raw。
 
 R1287–90原固定H无p类、CM单位Std的同c及c0切线同c₁均保；Gaussian单quartic twist与所有零斜率/第三位不反除。
 
@@ -52,13 +50,13 @@ R1287–90原固定H无p类、CM单位Std的同c及c0切线同c₁均保；Gauss
 
 [R1293](results/R1293-original-fixed-signed-two-division-field-and-effective-disjoint-discriminant.md)/[R1295](results/R1295-original-weight-one-Sturm-and-nearly-linear-two-division-discriminant.md)：全部p≡1(3)、任意j及有符号D₂，异域k₂≠k_N有效|D₂|≫p/√loglog(3p)。固定k₂大p仅余上述五纠缠域；真权一/Sturm、排q=p和全部常数沿文，变化D₂及五域本身仍开。
 
-[R1297](results/R1297-original-all-auxiliary-exponents-and-Heegner-eleven-cube-exclusion.md)/[R1298](results/R1298-original-complete-odd-exceptional-prime-set-in-five-Heegner-fields.md)：五域g=gcd vℓB；原全p>37的奇异常素数均整除pg，p>5,000,001时恰为pg奇素因子且全同K/CM。d11原全p模3满且3∤g。全部r含3/d的同层RC/Sturm、P=rad_odd(pg)的±1相位/范数界及r≥5严格辛沿两文；g=1仍保原p异常。
-
-[R1299](results/R1299-original-exact-full-CM-congruence-modulus-in-five-Heegner-fields.md)：五域在绝对非显式p₀后，F[m]≅A_d[m] iff m|2pg，全部可严格辛。DG、DY、4挠全迹和d处整centralizer的完整假设/证明沿文；g=1及原非整点未排。
+[R1297](results/R1297-original-all-auxiliary-exponents-and-Heegner-eleven-cube-exclusion.md)/[R1298](results/R1298-original-complete-odd-exceptional-prime-set-in-five-Heegner-fields.md)/[R1299](results/R1299-original-exact-full-CM-congruence-modulus-in-five-Heegner-fields.md)：五域g=gcd vℓB；原全p奇异常均除pg，大p恰取等且同CM；最终F[m]≅A_d[m] iff m|2pg，全可严格辛。d11全p模3满。全部统一阈值、逐幂假设、相位/范数界沿文；g=1及原非整点未排。
 
 [R1300](results/R1300-original-archimedean-height-and-weighted-Fermat-cusp-denominators.md)：固定五域全部c有有效2p logB≤h(j(F))≤(2p+C log(2p))logB。c0时主Fermat相位分母满足p logB_pr≤(1+O(logp/p))logB+3log2，故非主部分承载1−(1+o(1))/p权重且非空；再有c₁0则这一部分全部ℓ≡χ_K(ℓ)(modp²)，正负皆保。两个同Std类不要求和1；原c0点次数6且不在费马直线。B未有上界，仍不排实际曲线。
 
 [R1302](results/R1302-original-Fermat-quotients-and-full-relative-Mordell-Weil-rank.md)：原c0六点在每个非双曲p循环商生成sgn⊕Std²秩5，三个双曲商各秩3；H相对Q总增秩≥5p−16，Hζp相对Qζp≥(p−1)(5p−16)。d处三簇微分评价及整Abel对数付独立；每个固定K二次扭必正秩，非双曲商三次域增秩≥2。尚无足够普遍上界，c0未排。
+
+[R1304](results/R1304-original-Hurwitz-Klein-small-quotient-faithful-rank-and-root-numbers.md)：原c0在维h=(p−1)/6的Hurwitz小商B给K二次非挠类，并迫TD四项秩差≥φ(3^v)。真实Res同源底为D₀；全部Hurwitz支自动tame，N_B=p^(2h)，W(B^K)=(−2/p)、Std根数(−1)^h。仍待真正代数上界，未据符号排点。
 
 ## O4：actual格、完整MW和指定CM盘
 

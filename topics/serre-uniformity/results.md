@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原Hurwitz小商的忠实三幂增秩与根数（已证明）**：[R1304](results/R1304-original-Hurwitz-Klein-small-quotient-faithful-rank-and-root-numbers.md)：原c0在维h=(p−1)/6的Hurwitz小商B给K二次非挠类，并迫TD四项秩差≥φ(3^v)。真实Res同源底为D₀；全部Hurwitz支自动tame，N_B=p^(2h)，W(B^K)=(−2/p)、Std根数(−1)^h。仍待真正代数上界，未据符号排点。
+
 - **原Dixon谱靶的Fermat三次式与常Wronskian（已证明）**：[R1303](results/R1303-original-Dixon-spectral-Pade-target-Fermat-cubic-and-constant-Wronskian.md)：原q_(2N)是同一Dixon矩反序；A_*³−A_*(−λ)³=λ及常Wronskian锁全部低谱为a·B_-²。原双零恰H_N²(a)=H_N³(a)=0；a_ell与整谱靶导数unit尚不排指定子式，继续实际过量接触。
 
 - **原零标量在全部Fermat循环商的相对秩（已证明）**：[R1302](results/R1302-original-Fermat-quotients-and-full-relative-Mordell-Weil-rank.md)：原c0六点在每个非双曲p循环商生成sgn⊕Std²秩5，三个双曲商各秩3；H相对Q总增秩≥5p−16，Hζp相对Qζp≥(p−1)(5p−16)。d处三簇微分评价及整Abel对数付独立；每个固定K二次扭必正秩，非双曲商三次域增秩≥2。尚无足够普遍上界，c0未排。
