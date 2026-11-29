@@ -126,6 +126,7 @@ def read_cut(cell,R,centre_slice):
     return {"true_radius_squared_residual":h2.pack(),
             "mean_curvature":mean.pack(),
             "jacobian":((2+u-v)*X*Y).pack(),
+            "physical_area_density":((1+radius).sq()*(2+u-v)*X*Y).pack(),
             "six_polar":[pack(t) for t in six],
             "relative_world":pack(world),
             "touches_chosen_Q_ray":centre_slice}

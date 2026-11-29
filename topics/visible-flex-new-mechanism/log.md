@@ -557,3 +557,7 @@ Actual source CLI push eac667da6e2c54d30e4364884e53455865cb1e8a at10:52:40. Publ
 ## 2026-11-29 11:05:33 UTC｜Three naturally completed original endpoints: complete native metadata
 
 Actual request CLI push2b6ea86e…10:56:22. R805paid5/R827129/R829140 now receive every original JSON/JSONL and full native inventory from their natural whole archives; current paid-key bijections, exact pending1.0 keys, original requests and earlier costs remain bound. These three necessary workflows perform metadata I/O only, with zero scientific evaluation.
+
+## 2026-11-29 11:07:27 UTC｜R874 §6: explicit existence width in the actual frozen material
+
+R874§6 proves a full four-parameter C² embedded disk through true radiusT+2^-31 for the original frozen10-coefficient material, with wholeharddisk fixed. Explicit actual coefficient/Volterra/frame bounds use no analytic rim trace. Publish both full interval kernels and R871 actual area density. This local existence width is not a closed or macroscopic solution; continue across the full original shoulder.
