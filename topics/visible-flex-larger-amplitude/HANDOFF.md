@@ -35,7 +35,6 @@ root于2026-11-29 08:53:07 UTC实际git pull --rebase至`aa2c6648b155a4754eb77f7
 <!--run98-harmonic-two-rim-registered-torus-->98 [实测](notes/run98-harmonic-two-rim-registered-torus-46230827947-1.json) 双README真pull 2461e1c7e65ba474e658c8588611b591bbb653fb
 <!--run107-calibrated-physical-rolling-->107 [实测](notes/run107-calibrated-physical-rolling-46239630510-1.json) 双README真pull dd82bacfd9d55e35b13d1c448c2e0d6a5a438b79
 <!--run110-continuous-material-dwell-torus-->110 [实测](notes/run110-continuous-material-dwell-torus-46241134473-1.json) 双README真pull 2f0c0ec7641c5db5d94156c37565dcf0a2bcb771
-<!--run102-physical-cartesian-response-tori-->102 [实测](notes/run102-physical-cartesian-response-tori-46237795502-1.json) 双README真pull efcdd49f35fa68ff2c43fa8cd9245776f54cf5d0
 <!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull c8d47d8855d620a5ae61ad0323893c6700e3a930
 <!--run108-retained-four-mass-torus-->108 [实测](notes/run108-retained-four-mass-torus-46240685107-1.json) 双README真pull 641ec8c91e3062279610ec7dc6f467985d78d263
 <!--run91-positive-packet-periodic-cauchy-->91 [实测](notes/run91-positive-packet-periodic-cauchy-46226665358-1.json) 双README真pull 70481cf18802bba805fd517a85dac000bed5745c
@@ -44,3 +43,4 @@ root于2026-11-29 08:53:07 UTC实际git pull --rebase至`aa2c6648b155a4754eb77f7
 <!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull 0e62b37997cdee165a52857f6a1c78bba6555c83
 <!--run104-real-marked-area-and-shear-->104 [实测](notes/run104-real-marked-area-and-shear-46239025509-1.json) 双README真pull d5479b3923ca36ebe3dea78d6c970dd4dc51fca2
 <!--run100-screened-physical-two-rim-tori-->100 [实测](notes/run100-screened-physical-two-rim-tori-46234388745-1.json) 双README真pull e354e3b14c6fbd34de9fcc354b9a4c40af32fef5
+<!--run102-physical-cartesian-response-tori-->102 [实测](notes/run102-physical-cartesian-response-tori-46237795502-1.json) 双README真pull 1bdef1ad98c1b0aea4418a4a660b0514fef20b98
