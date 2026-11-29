@@ -869,3 +869,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R1078§21：固定单点全精度与原Frobenius的Kummer充要门
 
 真全域T³在新辅助ray无短和给固定144标函数的任意j单点p^j幂；取逆消O极。全q条件精确等价数域整一差，保Kummer提升offset与β下降。有限群双射表明全部β参数仍只读原native槽，原T³已付其交；非剩余存在及跨p结论仍缺。 [同编号全文](../results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。
+
+### R1078§22：超奇异辅助素的单个野Miller值与两个固定Mordell点
+
+固定正负两个Mordell点的全Tate–Kummer像给同一超奇异辅助素；真实Frob对合将一个有序Miller值的p初级部分精确识别为本原Weil值的平方根。原Robert行到该单值的比较仍缺。 [同编号全文](../results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。

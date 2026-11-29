@@ -9,12 +9,12 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-e63-and-original-s.md)保至 R1067§154、R1073§46、R1076§17 及所有旧归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)。
 
-- 最新实际pull --rebase：公开07:56:20 UTC/main 07e7cff8f165d265cc29a5599d9d77b6a1f29b8e（2026-11-29），私库07:55:21 UTC/main 6eb1da85728108c7b0af1a280daec6d51dd239b6（2026-11-29）。
+- 最新实际pull --rebase：公开07:57:05 UTC/main 66ddc78f06938995dcd4178d39771b5e4cb780ac（2026-11-29），私库07:57:12 UTC/main d77d1bf3663adab5aa2c048aeb5638cc3b9d3bfc（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse，后续pull不加depth1。06:09恢复后重新部分克隆并实际pull；缓存分别在/dev/shm/rank2-public-cache-20261129-0612与rank2-private-cache-20261129-0612，原路径为符号链接。勿手删packs，重启失效时按[环境记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)重建。
 06:56–07:52 executor中断，旧shm缓存随后丢失；07:47实际pull重试仍未能创建进程，故07:48/07:49每小时截止确实逾时，API核对不计pull。07:52恢复后两库重新blob:none部分克隆并实际pull，已读提交见上；中断细节保于5031e9c36f4bcb3042012a22142c5c3a2eeecee1的H。
-已推R295至§39、R1077至§29、R1078至§21。**以下尚未登记/发布**：
-- R1078§22/§23与R295§40完整根稿另保为公开库未挂ref的文本blob：57ef6f05aea30e66d2aef369d94567aa2deb1a0f、1765d36a2dfcebdd710128f3a571800953033959、03ad33079e6c61e6c932ae7c5c8a9ee6f95a8e23；可fetch_blob恢复。它们不是已推结论。
+已推R295至§39、R1077至§29、R1078至§22。**以下尚未登记/发布**：
+- 待发R1078§23、R295§40的完整根稿源码blob：1765d36a2dfcebdd710128f3a571800953033959、03ad33079e6c61e6c932ae7c5c8a9ee6f95a8e23。
 - R1077§30全稿在geometry_recovery会话store e63linesfull及本会话完整消息。原全49 Mellin非零落二次角；两完成CW乘积非同处Hilbert，真实中心自对偶cup由全局互反零。
 R295§41/42完整根审稿待发：源码blob 530922896c00a9f909a6d07f611ac40523e0a092、64065119af03fdd538a285e8f2e853203ab58f11。现继续双源真野Miller与新辅助射线；原q-log指定极及真实同源归一；七线同处配对与圆分导数。均未冒作完成。
 
@@ -42,8 +42,8 @@ R295续登记至§39。固定有限toric轨全部化为同一Schwartz/Gaussian�
 
 ## 固定 E±89 的两条真实源
 
-R1078已登记至§21，见 [两符号原源](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)及 [全本原与全域Frob续卷](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。各两点手证rank≥2；h=89δ、f+=2h、f−=4h，原N3=Cauchy≠0、N5同一∞量。两条原usual全Selmer与1069平滑、两位I^s、N4逐12盘原角均付；raw负支的负号、2⁻¹[g₂]⁻¹及θ−=iθ+不得省。
-真全域T³在新辅助ray无短和给固定144标函数的任意j单点p^j幂；取逆消O极。全q条件精确等价数域整一差，保Kummer提升offset与β下降。有限群双射表明全部β参数仍只读原native槽，原T³已付其交；非剩余存在及跨p结论仍缺。 主定理未完成。
+R1078已登记至§22，见 [两符号原源](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)及 [全本原与全域Frob续卷](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。各两点手证rank≥2；h=89δ、f+=2h、f−=4h，原N3=Cauchy≠0、N5同一∞量。两条原usual全Selmer与1069平滑、两位I^s、N4逐12盘原角均付；raw负支的负号、2⁻¹[g₂]⁻¹及θ−=iθ+不得省。
+§§20–21全域T³和全部β本原标签已付。§22在同一实际惰性辅助位，以固定Mordell点P、Q构造两个本原Tate分点；单个有序野Miller值的p部分精确为原始p^e Weil值的唯一平方根。原两坏Robert行仍为p^(j−1)次幂，但由完整行提取此单值的桥未付，未冒作全Sha结论。
 
 ## 其他未闭原路线和禁重开边界
 

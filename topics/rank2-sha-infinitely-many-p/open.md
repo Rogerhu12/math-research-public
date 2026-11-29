@@ -406,3 +406,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R295§39：单Gaussian全周期与原S的整截面鉴定
 
 固定有限toric轨全部化为同一Schwartz/Gaussian；两轴真实乘子给与S(z/√34)相同曲率。辅助7处仅用有界测度和真core定十二倍权相位，再以四个实周期类及Bohr频率分离给整截面恰为原S或固定六倍交替。b只可能在34或102的有理平方类；此识别未证无穷p简单零。 [同编号全文](results/R295-original-fixed-cm-projection-and-oriented-hecke-readers.md)。
+
+### R1078§22：超奇异辅助素的单个野Miller值与两个固定Mordell点
+
+固定正负两个Mordell点的全Tate–Kummer像给同一超奇异辅助素；真实Frob对合将一个有序Miller值的p初级部分精确识别为本原Weil值的平方根。原Robert行到该单值的比较仍缺。 [同编号全文](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。

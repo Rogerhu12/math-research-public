@@ -719,3 +719,7 @@ R1078§21非FF后立即实际pull --rebase：公共已读28b1cf33bef7a3c819a7be1
 根全文手核有限determinant统一、SL₂有限Weil与共轭作用、Gaussian两次平移、共同曲率、R295(15)的34权因子；逐项对照原普通sigma、§19真7-core与R300双平方定号，并核Bohr频率分离及零点消常量。权一常数项明确改由7处解析极限，不越用CST离散系列公式。 原稿SHA 0dc0d6fddae2f0f11673be532f656b3482310d6b78ae06ca8e8e2658c32e3149。同一原S的全相位识别不冒作新输入非零。06:56 executor再次中断前的fetch遇signal9，官方低内存repack已成功；06:56–07:52中断导致每小时实际pull逾时，07:52恢复且shm缓存丢失，已重新部分克隆并实际pull两库、核四README与QUEUE。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
 
 R295§39非FF后立即实际pull --rebase：公共已读07e7cff8f165d265cc29a5599d9d77b6a1f29b8e（2026-11-29 07:56:20 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 07:57:12 UTC：R1078§22：超奇异辅助素的单个野Miller值与两个固定Mordell点
+
+根逐项核两点O独立、饱和/Sah/Nakayama全像、Chebotarev负号、同一有限域及两个物理曲线号；保全部原平滑、Tate与负支父标。无数学程序执行。 完整根稿源码blob 57ef6f05aea30e66d2aef369d94567aa2deb1a0f；所证为原Mordell点及单野值的真实几何实现，原Robert行到该单值仍缺。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。

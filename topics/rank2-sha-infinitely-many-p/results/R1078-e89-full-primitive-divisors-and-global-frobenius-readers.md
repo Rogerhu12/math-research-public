@@ -185,3 +185,150 @@ Frob_q 的 p^(j−1) 次幂在 π 标签只留下 t 的 p^(j−1) 次幂，在 �
 其余每个 σ₀ 驯块上 r−σ 为单位，因约化后的两特征相异而野部分幂零。非分裂系数环可先经 prime-to-p 未分歧扩张分解再忠实下降。物理 [u]，u∈μ₆，同时将 T,A 换为 uT,uA；ψ_(uT)(uP) 与 ψ_T(P) 仅差 O 首项带来的 u 的 1068 次幂，因 6|1068 而为1。故上式正是原 ε 全本原标签和的 π-轴 eτ 槽，差一个明确的 p 单位归一：若采用 m₀V_ε=Σ_t ε(t)ψ_(T_t,m₀)、ε(T)=1，则 e_τ V_ε=(6h/m₀)e^(G_f)_1e^(Δπ)_τ B（O 正则规范及除去常数按前稿）。在剩余 k，Frob 的纯驯幂实现 σ₀ 并在 μ_m 以 ζ 作用，所以 a 和 e a 的 m 次幂类相等。纯驯幂可取 n 的 CRT 幂：对 h 及 p−1 为1、对 p^(j−1)为0，β 主单位同时消。在 (p−1)/b 含2时还有一个纯驯幂固定 f、作用 A↦−A、µ_m 取逆，所以 a(A)a(−A) 的剩余 m 次幂类是零；固定母函数在 O 的 144·1068 极完全位于这个自动部分。
 
 在 e 块的模 m 群环中，r−σ 与 t^ℓ−c⁻¹γ 只差 p 单位群环因子：取 σ_w 的 ℓ 次幂，几何和增广为 ℓ mod p。故 V1 给对所有所选 t 同时的整差，因为在此商中 (c⁻¹γ−1)^3=(t^ℓ−1)^3≡0 modm。另外 m 在 (r−σ) 的像中，是因为 r^n−1=m·(p单位) 且 σ^n=1。这解释有限精度可等价写成 (3) 的精确 Z_p 格。上述 Chebotarev 判据给单点违反原坏条件的完整有限证书。它本身没有证明某个研究 p 存在此种违反，亦没有从多 r 的交得到超出原三阶的约束。
+
+## 22. 超奇异辅助素上的单个野 Miller 值与两个固定 Mordell 点
+
+**已证明。** 本节仍用 §2 的同一固定 $E=E_{89}$、普通目标 $p=\pi\beta$ 及两条物理源。超奇异的是辅助有理素数 $\ell$，不是目标 $p$。记 $K=\mathbb Q(\omega)$、$\delta=1+2\omega$、$\mathcal O=\mathbb Z[\omega]$。所有乘法 Kummer 类沿 §20 用加法记号，实际函数评价仍是通常乘法。
+
+### 22.1. 两个固定点的全部 Tate–Kummer 像
+
+由
+$$
+ \iota:E_{-89}\longrightarrow E,\qquad (x,y)\longmapsto(-x,-iy)
+$$
+固定
+$$
+ P=(-2,9),\qquad Q=\iota(5,6)=(-5,-6i).
+$$
+§1 已证明所取两点非挠。置
+$$
+ M'=K(i,E[f_-],\mu_{1068}),\qquad
+ f_-=4\cdot89\delta,\quad f_+=2\cdot89\delta .
+$$
+这是固定的、在 $\mathbb Q$ 上 Galois 且在 $K$ 上阿贝尔的域。它的分歧支撑固定。作用 $i\mapsto-i$ 固定 $P$、把 $Q$ 送到 $-Q$；对任何 $\mathcal O$ 线性关系取和与差，得 $P,Q$ 在 $\mathcal O$ 上独立。
+
+在 $E(M')/\mathrm{tors}$ 内，$\mathcal OP+\mathcal OQ$ 在它的 $K$ 线性张成中的饱和指数有限。除去其素因子、固定挠群的素因子及固定坏素。以下对这些有限例外之外的目标 $p$ 工作，不假定 $E(M')$ 由 $P,Q$ 生成。
+
+物理 CM Artin 标签为 $a/\varepsilon(a)$。在定义 $M'$ 的一个固定射线模上令 $a\equiv1$，并用 CRT 在两个 $p$ 位独立指定任意单位。射线类素理想定理遂给
+$$
+ \operatorname{Gal}(M'(E[p^\infty])/M')=(\mathbb Z_p^\times)^2.       \tag{X1}
+$$
+给两点都添入相容的全部 $p$ 幂除点。其在 $M'(E[p^\infty])$ 上的 Galois 群，经两个 Kummer 坐标，成为 $T_p(E)^2$ 的闭 $\mathbb Z_p$ 子模。该子模模 $p$ 若非满，(X1) 的两个独立 Tate 标将其分解成 $\pi,\beta$ 两轴；至少一轴存在非零 $(a,b)\in\mathbb F_p^2$ 杀掉像。于是 $aP+bQ$ 的该轴 Kummer 类在 $M'(E[p^\infty])$ 上为零。inflation–restriction 的核
+$$
+ H^1((\mathbb Z_p^\times)^2,E[\pi])
+ \quad\hbox{或}\quad
+ H^1((\mathbb Z_p^\times)^2,E[\beta])
+$$
+由中央 $(-1,-1)$ 的 Sah 恒等式消失：该元素作用为 $-1$，而 $2$ 可逆。原 $\pi$ 或 $\beta$ 除法类已经在 $M'$ 上为零，与上述饱和性矛盾。这里全 $p$-Kummer 投到一轴与该轴除法只差另一轴标签的单位。最后闭子模的 Nakayama 引理给
+$$
+ \operatorname{Gal}\bigl(M'(E[p^\infty],p^{-\infty}P,p^{-\infty}Q)/
+                         M'(E[p^\infty])\bigr)=T_p(E)^2.          \tag{X2}
+$$
+故不改 $M'$ 和全部 Tate 标签时，可以独立指定两个有限 Kummer 坐标。
+
+### 22.2. 同一个辅助素的两固定点剩余值
+
+取
+$$
+ j\ge13,\quad k=j-1,\quad d=\lceil k/3\rceil,\quad
+ m=p^{d-1},\quad h=p^{j-d},\quad e=j-3(d-1)\in\{2,3,4\}.
+$$
+于是 $d\ge e$，$h$ 为奇数。记 $c=1+p$。先取
+$g=\sigma\iota_c\in G_{\mathbb Q}$，其中 $\iota_c$ 是复共轭，
+$\sigma$ 固定 $M'$，其两个 Tate 标签为 $(1,c^m)$。
+在 $E[p^j]$ 上 $g^2=[c^m]$，在 $E[p^d]$ 上 $g^2=1$，且 $g$ 交换两轴。同时 $gP=P,\ gQ=-Q$。
+
+取 $[p^d]P'=P,[p^d]Q'=Q$。由 (X2)，可任意独立指定
+$$
+ v=gP'-P',\qquad w=gQ'+Q'\qquad\text{于 }E[p^d].
+$$
+准确地，
+$$
+ (g^2-1)P'=(1+g)v,\qquad (g^2-1)Q'=(g-1)w.                  \tag{X3}
+$$
+因为 $p$ 为奇数，右边分别遍历交换两轴的对合 $g$ 的正、负自由直线。又 $\delta g=-g\delta$，且 $\delta$ 为 $p$ 单位。选正直线的一个生成元 $T_+$，使 (X3) 两值分别为 $-T_+$、$-\delta T_+$。
+
+这些条件只涉及固定的一个有限 Galois 层。Chebotarev 给无穷有理素 $\ell$，并选其上方素使实际 Frobenius 为所定元素。删去固定坏素及本次层的有限分歧素。因为 $g$ 在 $\mu_{1068}$ 上为复共轭，且 $\det g=-c^m\bmod p^j$，有
+$$
+ \ell\equiv-1\pmod{1068},\qquad
+ -\ell\equiv c^m\pmod{p^j},\qquad v_p(\ell+1)=d.             \tag{X4}
+$$
+特别 $\ell\equiv2\pmod3$。立方映射在 $\mathbb F_\ell$ 上为置换，故 $E_{\pm89}$ 在 $\ell$ 都有迹零。以 $F$ 记 $E$ 的实际 $\ell$-Frobenius，则 $F^2=[-\ell]$。在良约化的 $p^d$ 挠群与两预像上用 (X3)，得到
+$$
+ [(\ell+1)/p^d]\bar P=T_+,\qquad
+ [(\ell+1)/p^d]\bar Q=\delta T_+ .                            \tag{X5}
+$$
+这里负号由 $F^2-1=[-(\ell+1)]$ 付清，未把减法 Frobenius 换成其逆。
+
+### 22.3. 真实剩余域和它的 Kummer 坐标
+
+置 $k^*=\mathbb F_{\ell^{2h}}$。LTE 与 $h=p^{j-d}$ 给
+$$
+ v_p(\ell^h+1)=v_p(|k^{*\times}|)=j .
+$$
+由于 $h$ 为奇数，
+$$
+ F^{2h}=[-\ell^h],\qquad E(k^*)=E[\ell^h+1].
+$$
+$C=F^h$ 是 $k^*/\mathbb F_{\ell^h}$ 的对合，在 $\mu_{p^j}$ 上取逆，在 $E[p^j]$ 上交换两轴。在 $E[p^d]$ 上它与 $F$ 相同。
+
+对于任意 $U\in E(k^*)$，取一个 $[p^j]U'=U$。其 $p^j$-Kummer cocycle 在算术 Frobenius $F^{2h}$ 上的值严格为
+$$
+ (F^{2h}-1)U'=-[(\ell^h+1)/p^j]U .                          \tag{X6}
+$$
+右边的额外整数因子是 $p$ 单位。这是有限域 Kummer 的实际坐标，不是一个未定非零比例。
+
+### 22.4. 与两个固定点相连的原三短和除子
+
+选 $\pi^j$ 生成点 $A$，使
+$$
+ S_\pi=[(p-1)m^3]A=e_\pi[p^{d-e}]T_+.
+$$
+可解，因为左边系数的 $p$ 估价恰为 $j-e$。取 $B=CA$。沿 §20(V3) 的三短和与完整 Teich 权，以 $t,-t$ 的相反整数提升取 degree-zero 除子 $W_\pi$，再令 $W_\beta=CW_\pi$。这与另一轴使用相同整数提升的原除子完全一致；其两个支撑是互不相交的本原轴，均不含 $O$。
+
+其 Abel–Jacobi 像 $S_\pi,S_\beta=CS_\pi$ 都恰有阶 $p^e$，且
+$$
+ \begin{split}
+ S_\pi+S_\beta&=[(\ell+1)/p^e]\bar P,\\
+ \delta_\pi(S_\pi-S_\beta)&=[(\ell+1)/p^e]\bar Q .
+ \end{split}                                                \tag{X7}
+$$
+这里 $\delta_\pi$ 是 $\delta$ 的 $\pi$ 标签，另一标签为 $-\delta_\pi$。因 $\ell\equiv3\pmod4$、$h$ 为奇数，第一点在 $E(\mathbb F_{\ell^h})$，第二点在 $\iota(E_{-89}(\mathbb F_{\ell^h}))$。两个物理曲线号及 $i$ 的 Frobenius 负号均保留。
+
+### 22.5. 一个有序 Miller 值本身的野非幂
+
+在 $k^*$ 取
+$$
+ \operatorname{div}F_\pi=p^eW_\pi,\qquad F_\pi(O)=1 .
+$$
+Abel–Jacobi 给存在性；由于 $O$ 不在支撑上，规范使该函数在 $k^*$ 上下降。令 $F_\beta=CF_\pi$，则它有完全相同的规范且
+$\operatorname{div}F_\beta=p^eW_\beta$。
+
+置 $z=F_\pi(W_\beta)$。固定 Weil 配对取向，使
+$$
+ \frac{F_\pi(W_\beta)}{F_\beta(W_\pi)}
+   =\frac z{Cz}
+   =z^{\,1-\ell^h}
+   =e_{p^e}(S_\pi,S_\beta)=:\zeta .                           \tag{X8}
+$$
+另一常用取向同时把右边取逆，不改以下结论。两个轴点构成 $E[p^e]$ 的基，故 $\zeta$ 本原。在 $k^{*\times}$ 的 $p$ 初级循环子群内，$C$ 是取逆，故 (X8) 精确给
+$$
+ z_{(p)}=\zeta^{1/2},\qquad \operatorname{ord}z_{(p)}=p^e.    \tag{X9}
+$$
+$1/2$ 是 $\mathbb Z/p^j$ 中的逆元。特别 $z$ 不是 $p^{j-1}$ 次幂；不是只知道两个 Miller 值的商不为幂。
+
+同一固定点的真实 Weil 值为
+$$
+ e_{p^e}\bigl([(\ell+1)/p^e]\bar P,[(\ell+1)/p^e]\bar Q\bigr)
+       =e_{p^e}(S_\pi,S_\beta)^{-2\delta_\pi}.                \tag{X10}
+$$
+这是对 (X7) 用交替双线性直接得到的行列式，指数为单位，故仍本原。
+
+最后说明原 Sha 输入已经给了什么。若两固定曲线在这个 $p$ 同时有无限通常全 Sha，则在 $K$ 的辅助素 $(\ell)$ 上，实际 $F^2=[-\ell]$ 固定全部原 $f_\pm$ 标，其两个 $p$ 标签均为 $c^m$。§20 的三短和转置系数为
+$$
+ (c^{-m}\ell^2-1)^3\equiv(c^m-1)^3\pmod{p^j},
+$$
+可被 $p^{3d}$ 整除。于是正支及以 $\iota$ 运输的负支、各自的两轴原 Robert 行都给相应 $W$ 上的 $p^{j-1}$ 次幂。负支必须保持
+$f_-=2f_+$、原 $1069^2-1069[g_{1069}]$、完整两 primitive $\beta$ 范数；比较共同父帧时还要保持整组 $2^{-1}[g_2]^{-1}$ 和原 N4 父标负号。
+
+本节的 $f$-Frobenius 平方为一，不能套用 §20 的 $7920$ 单轨分标。已证的是 (X8)–(X10) 的单个实际野非幂与固定点来源。原两 Robert 完整行尚未把这个 $z$ 本身变成 $p^{j-1}$ 次幂；尚缺的仍是同一来源的双槽、移动野标比较，主目标未完成。
