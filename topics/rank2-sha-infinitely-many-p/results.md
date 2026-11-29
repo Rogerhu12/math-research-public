@@ -219,3 +219,7 @@
 ### R1077§15：二阶与七阶联合平移的三个确切有限角色
 
 真实4层加性Fourier与7层Jacobi展开只留原源及两个导子2κ的相逆三次角色；完整常数与下降核均核。后两者对应K上63d²、63d⁴，不能借原Q曲线的坏条件删除。 [同编号全文](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。
+
+### R1077§16：全二κ逆点收回原O槽的真实母量及固定八层全对数
+
+真实κ范数及q_S两支把所有第一槽收回同一原O盘；保28→4除点、O重数和准确1/4号。固定level8张量本原非零，Baker–Brumer付全log非零；原eτ T⁴到该母量仍待局部比较。 [同编号全文](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
