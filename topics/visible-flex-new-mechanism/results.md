@@ -335,3 +335,5 @@
 - [R895：同一固定材料上的完整两肩、短转弯限定排除与精确输入积分](results/R895-a-right-hand-cone-strip-and-two-complete-unit-speed-shoulders.md)
 
 - [R898：从完整原物理列精确增加按实际度量归一的曲率行](results/R898-dimensionless-curvature-inequalities-from-the-complete-R876-material-columns.md)
+
+- [R899：原保护R889材质的完整弱特征与旧底碰撞排除（精确C²，未排非零应变）](results/R899-one-sided-characteristics-rule-out-the-entire-protected-R889-family-at-the-old-bottom.md)
