@@ -661,3 +661,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1077§7：普通两位的usual全Selmer与真实范数整源
 
 原JLK两变量及真实互反给当地I^s；全β范数含未分歧p次数仍按Kummer限制单射下降，具体射线和六次周期均保。 [同编号全文](../results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。
+
+### R1077§8：普通全β纤维、κ²中心与∞七盘的完整读数
+
+真两相位和全部β分支给完整K2身份；固定Cauchy及∞一阶矩非零，实际π除点深度和单槽角缺口明确保留。 [同编号全文](../results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。
