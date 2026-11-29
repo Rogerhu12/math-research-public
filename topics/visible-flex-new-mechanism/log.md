@@ -569,3 +569,7 @@ R86284 root full-source review complete: all75 original bindings retained, all84
 ## 2026-11-29 11:11:16 UTC｜R86284: actual request for eighteen complete signed attributions
 
 R86284 source actualCLIpushb4ead707cf887492ebc9afff2759195c37d1019311:09:38. Actual request fills only the two real rule-pull commits; all84 source bindings and original3884 native objects retained. The18 fullsigned diagnostics charge new work and keep both failed original derivative checks unchanged.
+
+## 2026-11-29 11:12:14 UTC｜R872: all four deformed marks and the first parabolic curvature budget
+
+R872 fullfive sections root/peer verified: four distinct null tangencies on any negative-curvature disk; nonminimal marked identity and all one-sided smooth jets; at a first transverse K=0 circle, the stated angular traces imply maxκ²≥−Dℓℓℓ/Dℓ and Dℓ>0. These are conditional port budgets, not an obstruction for everyC² extension or a completed shell.
