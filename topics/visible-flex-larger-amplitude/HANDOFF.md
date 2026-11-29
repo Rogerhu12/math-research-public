@@ -25,7 +25,6 @@ root于2026-11-29T19:57:59.312944+00:00在公共Actions临时partial sparse clon
 
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) e2007954fc771545c4d93ef45e219ee079f3d55f
 <!--run122-curved-dwell-true-metric-triples-long-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-long-gc-46287467262-1.json) 双README真pull cdd841a567955ecb0fa011fcbec069ebc10730c3
-<!--run120-null-moment-straight-intervals-short-gc-->120 [实测](notes/run120-null-moment-straight-intervals-short-gc-46272412520-1.json) 双README真pull ec4278782da1107c2f4a70fceac457bebfe03745
 <!--run124-fixed-analytic-guide-complete-spheres-standard-forward-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-standard-forward-46296788551-1.json) 双README真pull 99c6a4779d853fd7422ba8e08dc4919a4c8a7145
 <!--run122-curved-dwell-true-metric-triples-middle-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-middle-gc-46287467262-1.json) 双README真pull 52759a3a081d055ecc998d67d244dafab3d4cb33
 <!--run122-curved-dwell-true-metric-triples-short-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-short-gc-46287467262-1.json) 双README真pull 41f5a15feae054ba3bca02810ffd46e48a4e2345
@@ -40,3 +39,4 @@ root于2026-11-29T19:57:59.312944+00:00在公共Actions临时partial sparse clon
 <!--run124-fixed-analytic-guide-complete-spheres-enriched-forward-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-enriched-forward-46296788551-1.json) 双README真pull d7b0cf65701d29eab1975af5334437a286a9760a
 <!--run121-compensated-common-rotation-long-gc-->121 [实测](notes/run121-compensated-common-rotation-long-gc-46285742402-1.json) 双README真pull 6e406bcb9e20c484f9459708bf4f152094616573
 <!--run124-fixed-analytic-guide-complete-spheres-standard-reverse-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-standard-reverse-46296788551-1.json) 双README真pull 3ef9cf169bfe422dcb730ed8d440b41aeff5e4c5
+<!--run120-null-moment-straight-intervals-short-gc-->120 [实测](notes/run120-null-moment-straight-intervals-short-gc-46272412520-1.json) 双README真pull 41e48ea4fc4c8646e0319e9c6b67cca8a6d3ed9e
