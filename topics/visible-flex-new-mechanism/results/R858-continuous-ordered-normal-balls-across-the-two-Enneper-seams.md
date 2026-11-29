@@ -97,3 +97,33 @@ $$
  \beta_{tt}=\frac{2\pi}{C}(I_{tt}-I C_{tt}/C)-2(C_t/C)\beta_t .
 $$
 Differentiating $\beta_s=2\pi v/C$ gives the mixed and angular second derivatives. The implicit inverse then gives all six world material jets, including both radial differentiations, and all three components of the relative Gram matrix. Structural material constants originally calculated from the frozen design are recomputed once and charged with their own identity. The selected material coefficients and source functions are never fitted to the reconstructed world object. If the all-angle or radial interval budget remains open the software records its extent. The multiple complete-rotation bounds for moving points against stationary marks are only sufficient for the required quarter-turn family. A negative result using a wider relative-phase interval alone does not exhibit a failure on the smaller family.
+
+
+## 6. One explicit continuous target and the old finite material readouts
+
+The accepted R851 record stores the ten binary64 design coefficients. The producing entry describes its material as the positive outer $W$ and the central $m_0,R_0$ with the named logarithmic basis. It does not serialize every real-number evaluation rule or rounding convention. R858 therefore fixes the following full real target as the interpretation of that stored design. This is its first completely explicit continuous identity. The original finite evaluator and the new whole-real definition have distinct identities. Only actually retained finite rows are compared. Every later R858 or R859 mesh uses the same target.
+
+For the primary target, let $t_0,R_b,R_o,I,L,\gamma$ be the exact rational values of the IEEE-754 binary64 literals $.82,1.02,.22,.60,1.52,.30$ in the bound R851 source. Put $T=3/4$, $c=1/512$, $S=R_b/R_o$, $B=Sc/(1-t_0)$. Perform **all subsequent arithmetic in the reals**, including products, divisions, power basis conversions, square roots, integrals and exponentials. The ten retained coefficient values, in their original order (five for $m$, five for $D$), are the exact dyadic rationals represented by their bytes. No design is reselected. A second comparison evaluates the displayed decimal root constants as exact rationals. It is a distinct rounding-sensitivity check. Every strict scalar exclusion reported from their interval hull holds for the primary target, irrespective of this interpretation.
+
+Let $S_5(y)=10y^3-15y^4+6y^5$ on $[0,1]$, constant outside. For $t_0\le t\le1$ put $d=c(1-t)/(1-t_0)$. On the complete mother cell $L_n/2\le d\le L_n$, $L_n=c\,2^{-n}$, set $x=L_n/R_o$ and
+$$
+ H=\tfrac12-\tfrac12 S_5\!\left(\frac{d/L_n-(1+x)/2}{x/2}\right)
+ +S_5\!\left(\frac{d/L_n-(3/4-x)}{2x}\right)
+ -\tfrac12 S_5\!\left(\frac{d/L_n-(1-x)}{x/2}\right),\qquad
+ W=\frac{d^5}{32}(256/d^2)^H .
+$$
+Set $W(0)=0$. On that outer branch the target is exactly $m=B\sqrt{1+W^2},\ D=R_b-B(1-t)$. Here $0\le H\le1$, $0\le W\le8d^3$, and the three steps have uniformly bounded first two derivatives in their rescaled arguments. In the original $d$ these bound $H'$ by $C/d^2$ and $H''$ by $C/d^4$. Logarithmic differentiation gives $W'=O(d(1+|\log d|))$ and $W''=O(d^{-1}(1+|\log d|)^2)$. Thus $W^2$ and its first two derivatives tend to zero at the real endpoint, and the targets have the matching $C^2$ outer traces. At successive mother boundaries the same $H=1/2$ with zero first two step derivatives occurs on both sides. The finite-shift spatial primitive and its finite log-phase floor do not appear anywhere in $m,D$.
+
+For a six-control degree-five Bernstein polynomial $P$, prescribe the value, first and second derivatives at both endpoints in a variable of total length $h$ by the control lists $(v,v+hv'/5,v+2hv'/5+h^2v''/20,w-2hw'/5+h^2w''/20,w-hw'/5,w)$. For $0\le t\le t_0$, let $u=t/t_0$, $p=u^3(1-u)^3$. Form the speed controls from the start jet $(I(1+T^2),2TI^2,2I^3)$ and the end jet of the exact outer speed above in $t$, with $h=t_0$. Set
+$$
+ m_0=P(u)+140\left(L/t_0-\tfrac16\sum P_i\right)p,\qquad
+ \ell(t)=\int_0^t m_0(v)\,dv .
+$$
+The factor $140$ is the inverse of $\int_0^1u^3(1-u)^3\,du$. The radius polynomial in $\ell/L$ starts at $(T(1+T^2),(1+3T^2)/(1+T^2),4T/(1+T^2)^3)$ and has end jet $(R_b-Sc,1/v_*,ww'/(Sv_*^4))$ in $\ell$, with $w=c^4/2$, $w'=2c^3$, $v_*=\sqrt{1+w^2}$ and $h=L$. Denote it $D_0$. With $T_j$ the ordinary Chebyshev polynomial, define on the central part only
+$$
+ b_j(t)=64\gamma [t(1-t)]^3[1-S_5(t/t_0)]T_j(2t-1),\qquad
+ m=m_0\exp{\textstyle\sum a_jb_j},\quad D=D_0\exp{\textstyle\sum b_j^{\rm design}b_j}.
+$$
+Here the second five design numbers are denoted $b_j^{\rm design}$. Each basis has zero value, first and second derivatives at both ends and is extended by zero after $t_0$. No wave, logarithmic cutoff or rounded polynomial convolution defines this design basis.
+
+The original source separates spatial $v,v_1$ from material $W,W'$ in the output of `SlopePrimitive.at`. Columns four and five of the zero-based numerical tail table are $W,W'$; the reference selects those columns for its outer metric. Its central BPoly and polynomial operations were binary computations. The new consumer encloses the structurally defined controls with outward operations, integrates the Bernstein controls cumulatively and uses the exact antiderivative $u^4/4-3u^5/5+u^6/2-u^7/7$. It records the actual numerical $m,D$ from **every retained terminal work and independent radius** beside the corresponding outward real interval and the signed discrepancy. The physical shell mesh supplies its Cartesian curvature peak. Its three-dimensional arrays do not imply a third stored marked-metric table. Original unqueried microscopic radii acquire no numerical R851 readout by this comparison. A rejection derived for a reconstructed spatial field applies to the precisely fixed primary target above.
