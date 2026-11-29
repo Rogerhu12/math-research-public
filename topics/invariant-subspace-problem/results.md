@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜两邻剩余图的原 H 九次曲线及真正首一环境。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-original-H-degree-nine-parameter-curve.md)给H9与真实H_AB差的准确原单位倍数、非零九次最高齐次、ν首一9及已付x首一6。归一Gram核心维≤1，固定ν/x的全厚度长度分别≤72/108；不代表物理位置或临界理想长度，未执行消元。
+
 - **2026-11-29｜三邻非零矩的全部碰撞闭面含厚度排空。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-nonzero-moment-equal-neighbor-face-is-empty.md)使用原Ci的普通两边覆盖、全mean的λ(λ+1)来源与半权差平方零，给相等邻值层g⁶；旧x⁶再把单位证书返还完整闭面。由此全分支的1−vi及邻值差均付为单位，Lagrange图覆盖整个剩余非碰撞分支；未排互异图。
 
 - **2026-11-29｜两参数图四个原 H 节点值与全部十五节点偏导。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-four-true-H-node-values-and-all-fifteen-node-derivatives.md)以独立普通矩展开、mean来源及四条同点物理评价给双向三角转换；真AB/CD行的极化消去平方根符号，新增四个纯ν,x原必要条件。七纯式与γ³−G仍需全原物理约束，未执行联合计算。
