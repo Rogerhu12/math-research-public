@@ -43,3 +43,4 @@ root于2026-11-29 04:54:59 UTC因02:30终端实际断连/恢复超时按§8从�
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 0255434108e2a9a52a1f123d0924d3370e086b81
 <!--run91-positive-packet-periodic-cauchy-->91 [实测](notes/run91-positive-packet-periodic-cauchy-46226665358-1.json) 双README真pull ac24075d2ebf9b68d3d8932ae4dd9a6b205e765e
 <!--run84-wide-periodic-lip-reach-->84 [实测](notes/run84-wide-periodic-lip-reach-46221177238-1.json) 双README真pull ae611075b602717d0a3dfa7cd6d021d448b622f2
+<!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull dfc126841e979e1b7787d5bce94197620bcaafa3
