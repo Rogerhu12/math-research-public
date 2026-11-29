@@ -368,3 +368,7 @@ K=−15的两个父均权一，靶属周期由两固定二次扭的精确L/Ω=4�
 ### 2026-11-29 15:36:32 UTC — R1079 §17
 
 同一有向Eichler格上α=z+wj的真实晶体位移是zw/(bn)，原核角为h(−t_qw/z)。保全部m、父点、方向及核数后，原局部单素导数等于zw·[h(w/ w̄)−h(z/ z̄)]的完整范数壳。p处仍为非平凡二维仿射晶体型，不能改成最大阶不变的标量Brandt投影；该完整壳在无穷p非零尚未证明。 [全文](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。单结论即推；备用API公开143b3f1550d07b0e4238045f6a862fbcd66f19ab、私库60fe642033b255d233a42085527f1cbece25b398，四README/QUEUE保持；最新实际pull公开14:53:03/私库14:53:10，执行器仍不可用。
+
+### 2026-11-29 15:39:31 UTC — R1078 §49
+
+同一反射辅助素上，带符号升层的首个实际惯性层深t满足1≤t≤vϖ(p)，并非默认原p²层。真实CM标号给(ad V₋)off≅Hom(V₊,V₀)off；已付秩零X降出的原类与该首差杯在ℓ处非零，但其新增ℓ边界尚不在旧H²。 [全文](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。单结论即推；备用API公开76c1365711905864cad6f70a2f9af0559bc234c7、私库42b39d65775d0a9f9cad73c04558e29973eeddc4，四README/QUEUE保持；最新实际pull公开14:53:03/私库14:53:10，执行器仍不可用。

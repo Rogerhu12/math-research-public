@@ -335,3 +335,71 @@ $$
 这可在同一个真反射素 $\ell$ 读到。取所有 $H$ 处上述原单位的 $p$ 根之 Galois 闭包。真 Kummer 对偶准许给 $G$-稳定的有限 span 指定线性函数。$M_2/M_1$ 的限制核在 Kummer 侧仅有 $de$；$\chi,\chi^c$ 均非此型。保留 (AY4) 的主单位层 Frobenius $(1,1+p)c$，将其提升乘 Kummer 群的元素；在 $\mu_p$ 上 $c$ 为负，其平方的 Kummer 读者改变 $\lambda-\lambda c$ 的任意标量倍。选取规约 $\ell^2$ 的剩余 Kummer 值时只在 $M_1$ 层使用此平方。两槽采用同一变动，所得二次多项式的最高项 (BB4) 非零，故对 $p>2$ 可避其零点；若同时避 (AY4) 的一个仿射零点，在相应非零线上的有限坏根数仍有界（或以独立自变量并取充分大 $p$）。Chebotarev 得无穷同型真 $\ell$ 使完整同点对角张量经同一剩余非幂读者的平方仍非零。这是两次数值 Frobenius 读数的乘积；若把一槽解释为有限—奇异导数，须对真正属于辅助 Euler 系统的标及范数分别核对，不能把单位对单位的 Hilbert 杯认作此乘积。
 
 底层单标栏可见尚欠处。纯 $\chi,\chi^c$ 变动中，$u(s,i,j)=\Lambda(U(S_s+iA+jB))$ 的 $\chi^c$ 部不合原 $\mu_3$ 权而零；$\chi$ 及独立的 $d,e,u$ 迫 $u=\eta(s)i C_0$ 于 $j=0$，$u=\eta(s)i C_1$ 于 $j\ne0$，$S=O$ 或 $i=0$ 时零。整 $\beta$ 范数给 $C_0-C_1=\beta_\pi C_0$。于是 $B_\beta u$ 在 $j\ne0$ 是 $-\eta(s)i\beta_\pi C_0/j$，在 $j=0$ 为零；对方是真共轭的 $j/i$。这逐项解释 (BB3) 的全迹为何能非零，亦保留原已付 native 零中心及实际的同轴平移。仍须由原 usual 坏在相同高层或另一源支付这些偏移，才可推出目标。
+## 49. 同一反射素的真实升层惯性及跨曲线杯
+
+
+取原 $E_0=E_{89}$，$V_0=E_0[p]$，及 §42 的两条秩零三次扭。设 $\xi=\eta_2(u)$，其中 $u$ 为 §46 在三个非零二点上的物理标号。以 $d,e$ 分别记 $E_0[\pi],E_0[\beta]$ 的字符。用 $+$、$-$ 给两条秩零扭加以区分，使
+$$
+ V_i|_{G_K}=(d\xi^i)\oplus(e\xi^{-i}),\qquad i=0,+1,-1 .
+ \tag{BC1}
+$$
+在每一条曲线的两轴取 $B_i=cA_i$；$c$ 是实际复共轭。这个正负号用于两条三次扭，与 $E_{\pm89}$ 的符号各自定义。研究素及辅助素都取 §§44–48 的真射线。于是 $\ell$ 在各曲线都好，$a_\ell=0$，$v_p(\ell+1)=1$，在共同的 $p$ 挠与三次标域上确定的 $\mathrm{Fr}_\ell=c$；若先整体共轭上方素，须相应共轭三套基。
+
+在每一固定下层的权二新形式，排有限个 $p$ 后，残余绝对不可约，且在 $\mathbf Q(\sqrt{(-1)^{(p-1)/2}p})$ 上仍绝对不可约。这也可由 CM 两轴不同及真正交换两轴的元素看出：在该二次域与 $K$ 的合成上两轴之比的惯性像阶随 $p$ 增长，且该二次域不含 $K$。各旧坏位潜在好，惯性作用及其高分歧过滤在大 $p$ 的剩余表示中保持，故原层即剩余导子。对同一固定权、层和特征的其余新形式分别取一处不同的 Hecke 特征值，排其非零差的范数素因子；原有理新形式在这个原层没有同余伙伴。两个条件的例外不随 $\ell$ 改动。
+
+对 $V_-$ 对应的下层新形式 $f_-$，Ribet 带符号升层给 $\ell$-new 权二、平凡特征的 $g_\varepsilon$，$U_\ell(g_\varepsilon)=\varepsilon$，$\varepsilon=\pm1$ 任取。条件是 $\bar\rho$ 绝对不可约及 $a_\ell(f_-)=\varepsilon(\ell+1)\pmod p$；剩余最小性保证新层是原层乘 $\ell$。取系数域 $\varpi\mid p$，$e_\varpi=v_\varpi(p)$，$t$ 为 $g_\varepsilon,f_-$ 的整体表示同余的最大 $\varpi$-整指数。Dieulefait–Taixés i Ventosa 定理 2、推论 3 给真实的
+$$
+  \rho_{g_\varepsilon}(\tau)=1+\varpi^t uN
+  \quad\hbox{对适当的驯惯性生成元，}\qquad
+  1\le t\le e_\varpi .
+  \tag{BC2}
+$$
+其中 $u$ 为单位，$N$ 为秩一原始幂零矩阵。上界由两条原 Frobenius 迹 $0$ 与 $\varepsilon(\ell+1)$ 给出。该文推论 4 本身包括下层 CM，新高阶降层用在 $\mathbf Q$ 上。因而 $\rho_{g_\varepsilon}$ 与原表示不能在模 $p^2$ 全同；$\varpi^{t}/\varpi^{t+1}$ 绝不能默认就是那个整数 $p/p^2$ 层。
+
+选同余到 $\varpi^t$ 的整基后，
+$$
+ C_\varepsilon(\sigma)=
+ \overline{(\rho_{g_\varepsilon}(\sigma)\rho_{f_-}(\sigma)^{-1}-1)/\varpi^t}
+ \in H^1(\mathbf Q,\operatorname{ad}^0 V_-\otimes k_\varpi).
+ \tag{BC3}
+$$
+余圈律来自表示乘法，迹为零来自两行列式相同，换同余基只改余边界或共同初始标架。下层在 $\ell$ 未分歧，故该处惯性值独立于余边界。在反射基 $A_-\pm B_-$，斯坦伯格惯性把 $\varepsilon$ 线送到 $-\varepsilon$ 线，且不杀前一条线。其像线的 Frobenius 标量是 $\ell\varepsilon$，商线的标量是 $\varepsilon$。原 $H^1(\mathbf Q_\ell,V_i)$ 的未分歧线和奇异线各一维，分别取于 $\mathrm{Fr}_\ell=+1$ 与 $\mathrm{Fr}_\ell=\ell=-1$ 的本征空间；$H^2(\mathbf Q_\ell,V_i)$ 亦一维。到了 $K_\ell$，$\mathrm{Fr}_\ell^2=1$ 且 $\ell^2=1\bmod p$，两条 $H^1$ 部分各有二维。原普通 Selmer 在 $\mathbf Q_\ell$ 的条件是未分歧线。BD 定理 4.1、4.2 的可容许素另要求 $\ell^2\ne1\bmod p$；不能在本处借其一维 $K_\ell$ 识别。
+
+### 两条秩零扭之间的一项，值在原 $V_0$
+
+从 $\operatorname{ad}^0 V_-$ 取关于两条 $K$-CM 轴的两个非对角项。这是 $G_{\mathbf Q}$-等变投影：$G_K$ 保持每个标，$c$ 互换两个标。同一固定标架给
+$$
+ (\operatorname{ad} V_-)_{\rm off}
+  \simeq \operatorname{Hom}(V_+,V_0)_{\rm off}.
+ \tag{BC4}
+$$
+确实，从第二轴到第一轴的字符为 $(d\xi^{-1})/(e\xi)=(d/e)\xi$，等于 $d/(e\xi^{-1})$；相反项共轭。两边的 $c$ 均真正互换矩阵元。此关系也来自 $\rho_{g_\varepsilon}\otimes\operatorname{Ind}_{G_K}^{G_{\mathbf Q}}\xi$ 在 CM 基点的直和 $V_0\oplus V_+$：在 $G_K$ 展开四条轴，作用保持 $\xi$ 或 $\xi^{-1}$ 的张量因子，非对角才在两曲间横行。若写完整矩阵，另一个反向块和原对角项亦存在；(BC4) 是取指定 $G_{\mathbf Q}$ 直和投影。
+
+以 $X=(B_\pi V_*)(O)$ 表 §§45–48 的同一个乘法类。它在 $G=\operatorname{Gal}(M_1/K)$ 上的真实角为 $d\xi$。$\kappa(X)\otimes(d\xi)^{-1}$ 因而给 $G$ 不动的 $H^1(M_1,\mu_p\otimes(d\xi)^{-1})$ 类，系数即 $e\xi^{-1}$。$|G|$ 素于 $p$，所以唯一下降至 $H^1(K,e\xi^{-1})$；以其共轭与 Shapiro 对应得
+$$
+ z_X\in H^1(\mathbf Q,V_+) .
+ \tag{BC5}
+$$
+这里的下降直接用单个已证明不为 $p$ 次幂的 $X$。在 (AZ4) 已选的同一 $\ell$，$\kappa(X)$ 对剩余 $\mathrm{Fr}_\ell^2$ 非零，$z_X$ 未分歧，其 $\mathbf Q_\ell$ 的未分歧 $+$ 线值亦非零：在余圈上平方使该本征坐标乘 $2$。这个构造不需要把任意 relaxed 类代入。
+
+令 $C_\varepsilon^\times$ 为 (BC3) 经 (BC4) 的像。给定惯性生成元并吸收非零单位，真惯性矩阵在 $A_-,B_-$ 基为
+$$
+ \frac12\begin{pmatrix}1&1\\-1&-1\end{pmatrix}
+ \quad\hbox{或}\quad
+ \frac12\begin{pmatrix}1&-1\\1&-1\end{pmatrix}.
+$$
+因此 (BC4) 之后在两个不同曲线的反射基间，惯性给非零倍的
+$(A_++B_+)\mapsto A_0-B_0$。未分歧—驯惯性剩余杯公式推出
+$$
+ \operatorname{loc}_\ell
+  (C_\varepsilon^\times\smile z_X)
+ \ne0\quad \text{于 }H^2(\mathbf Q_\ell,V_0\otimes k_\varpi).
+ \tag{BC6}
+$$
+可直接在 $H^1(I_\ell,V_0)$ 先代惯性余圈，再用未分歧 Frobenius；局部 $H^2$ 取 $\mathrm{Fr}_\ell-\ell$ 的余核，所得非零负本征线正好保留。若需 $\mathbf F_p$ 系数，择 $k_\varpi\to\mathbf F_p$ 的线性函数不消此惯性单位。其真全域作用也可放进模 $p^2$ 扩张：在 $T_0/p^2\oplus T_+/p^2$ 的下层直和作用左乘 $1+p\widetilde C_\varepsilon^\times$，填入从后者到前者的单一块。余圈律保证表示律，提升 $\mathbf F_p$ 余圈到矩阵系数的选择不影响结果。这给一个在 $\ell$ 确实分歧的系数模。
+
+(BC6) 是新增 $\ell$ 后的全域 $H^2$ 的非零局部边界。在旧坏集 $\Sigma$ 的定位序列中，它在 $H^1(\kappa(\ell),V_0(-1))$ 的分量非零，因而它不在旧 $H^2(G_{\mathbf Q,\Sigma},V_0)$ 的像内。将单个秩零扭的斯坦伯格层换回整 $E_0[p^2]$ 也会消去该真实惯性。现有通常坏对原 Euler 类的增广阶尚无蕴涵使 (BC6) 归零。要比较这种跨曲线变形与原 usual 门，须付完整 $\ell$-Euler 因子和原 $\Sigma$ 的紧支撑比较；仅此非零局部边界在原 Selmer 有限时同样成立。
+
+带符号的 Ribet 定理见 Dieulefait–Soto, *Raising the level at your favorite prime*, Theorem 1.8；高阶惯性与 CM 范围见 Dieulefait–Taixés i Ventosa, *Congruences between modular forms and lowering the level mod $\ell^n$*, JTNB 21 (2009), 109–118, Theorem 2 and Corollaries 3–4。BD 的本地条件见 Bertolini–Darmon, *Iwasawa’s main conjecture for elliptic curves over anticyclotomic $\mathbf Z_p$-extensions*, §2 及 Theorems 4.1–4.2。
+
+原始来源：[Dieulefait–Soto, Raising the level at your favorite prime, Thm. 1.8](https://arxiv.org/pdf/1805.10937)；[Dieulefait–Taixés i Ventosa, JTNB 21 (2009), Thm. 2、Cor. 3–4](https://www.numdam.org/article/JTNB_2009__21_1_109_0.pdf)；[Bertolini–Darmon, 2005, §2、Thms. 4.1–4.2](https://www.math.mcgill.ca/darmon/pub/Articles/Research/27.Main-conjecture/pub27.pdf)。这里的剩余不可约性、下层最小性和唯一同余伙伴已在应用前逐一核对；辅助素为反射 Kolyvagin 素，未借用另一种 admissible 素的局部维数。

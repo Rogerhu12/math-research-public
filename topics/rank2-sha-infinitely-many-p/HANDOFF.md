@@ -7,13 +7,13 @@
 固定 E/Q、rank≥2、无穷不同 p 的通常全 Sha[p∞] 有限；固定有限族联合无穷可用鸽巢。有限 p、变曲线或条件接口均非完成。root 独占 refs/H/open/log/index；每结论即推，非FF或 cannot-lock-ref 立即实际 pull --rebase、核 README 差异、再推至成功，禁 force。两库每推前且至少每小时实际 pull；新规则只读 diff 立即执行，已读提交记此。已登记不重做。令牌只在命令行/进程，不入文件、提交或 API。
 根12无额外审批门；根16新代理须 gpt-6.2-astra/ultra。**数学执行仅公开 Actions：4CPU/16GB/6h，账户≤20并发**；本地仅文本、哈希、语法。根15不存可重算输出、log、矩阵，仅源/参数/run/hash。H<10KB、每MD<100KB、topic<200MB。
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
-[此前完整H](notes/2026-11-29-handoff-before-original-witt-hecke-reader.md)逐字保至R295§76/R1078§48/R1079§15及全部归档链；[此前完整open](open-before-full-f-and-horizontal-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
+[此前完整H](notes/2026-11-29-handoff-before-original-level-raised-cup.md)逐字保至R295§76/R1078§48/R1079§17及全部归档链；[此前完整open](open-before-full-f-and-horizontal-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
 
 - 最新实际pull --rebase：公开14:53:03 UTC/main 4f3f76f19ae94089e63dae8b9ba04980dae3e81b（2026-11-29），私库14:53:10 UTC/main 8a2cd9b843682a141ea566dbbeda788acdd5193b（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 **实际pull曾于14:53恢复；14:57执行器再次断连。** 10:55—14:42不可用期间依根README8用API逐条保存小文本，所有快照均未冒作pull。14:42短暂恢复后重建两库blob:none/稀疏/256历史；满盘阻断index/ref后活动gitdir/index/objects/工作树全置tmpfs，旧持久草稿保留。首两库成功公开14:53:03、私库14:53:10；最新实际提交见上。14:57创建提交进程被执行服务拒绝，API确认尚无该结论，恢复备用提交。完整经过及恢复路径见[恢复记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。恢复后检查残留修改、实际两库pull、只读README差异；API不计pull。
-2026-11-29 15:36:32 UTC备用通道已读公开 143b3f1550d07b0e4238045f6a862fbcd66f19ab、私库 60fe642033b255d233a42085527f1cbece25b398；四README同blob、QUEUE保持。API不是pull。
-已推R295至§56及§§58–76（§57待原稿）、R1077至§47、R1078至§37及§§41–48（§§38–40待原稿）。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
+2026-11-29 15:39:31 UTC备用通道已读公开 76c1365711905864cad6f70a2f9af0559bc234c7、私库 42b39d65775d0a9f9cad73c04558e29973eeddc4；四README同blob、QUEUE保持。API不是pull。
+已推R295至§56及§§58–76（§57待原稿）、R1077至§47、R1078至§37及§§41–49（§§38–40待原稿）。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -34,8 +34,9 @@ R295已推至§56及§§58–76，§57原稿待恢复；[完整续索引](notes/
 
 ## 固定 E±89 的两条真实源
 
-R1078已推§§1–37及§§41–48；§§38–40冻结原稿仍待执行器恢复，§40另有原字节blob，未假登记。原f+=2·89δ/f−=4·89δ、1069平滑、负支负号/2⁻¹[g₂]⁻¹/θ−=iθ+全保。旧双Cartan、全域T³、ordinary CW₁、图端点F列等详此前H与旧惰性双矩卷。
-[第二框卷](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md) §§41–43原2/3回返及秩零三次伙伴的24/3比给真实非零；7首次六支不可迭代到指定路径。§44原三二挠平移V*保89全标，单S剪切差为(2p/3η̄₂(S))RπV*；§45真Miller弦、固定实三次F及Res三因子给大p usual Sel_Q≅Sel_F，唯一Lπ/M₁上方素的Hilbert cor无p损失。§46原P=(−2,9)构造Y=F([−ℓ]P′)/F(P′)，主ℓ全轨杯非零、两p和固定坏位已付；其它互反良素不可删，Y是完整原始E[ℓ]轨的精确范数。§47原四点Hilbert转置系数−3/8，π全迹不损p，β偏移不可设零。§48全4p²同点张量回两匹配native源、同反射读数非零，但显式i/j·j/i来自偏移；原坏对这些位置仍未付。
+R1078已推§§1–37及§§41–49；§§38–40冻结原稿待执行器，§40另有原字节blob，未假登记。真实f±、1069平滑、负支负号与全部原CM尺度保全；[第二框卷](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)§§41–43真2/3回返和秩零伙伴24/3比；§44单S剪切=(2p/3η̄₂(S))RπV*；§45真三次F上的usual限制无p损失；§46原P的Miller全ℓ轨杯保其余互反素；§47四点Hilbert转置−3/8、π全迹无p损、β偏移保留；§48全4p²同点张量回两native源，非零来自i/j·j/i偏移，原中心仍未付。
+
+§49同一反射素的真实首升层惯性t≤vϖ(p)经CM异块与原秩零X成杯，新增ℓ边界非零，尚非旧H²。
 
 ## 固定 389a 的原导数
 
