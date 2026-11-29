@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：dc19f7da20a805d2315e1b4122c21c83b98f2975**（2026-11-29T07:44:36Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：93f03035f7731970b0fcd2d25eae5b855bc1eb92**（2026-11-29T08:02:57Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 CLI06:16Z恢复、06:56:45Z真实pull；06:58Z短暂中断后恢复，旧备用索引清理及sparse-index已解除满盘，恢复真实pull。03:51Z中断/04:45:20Z逾期与当时Actions回执沿归档保留。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-prime-index-density.md)、[最新open前态](open-archive-2026-11-29-before-prime-index-density.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-three-torsion-Fourier.md)、[最新open前态](open-archive-2026-11-29-before-three-torsion-Fourier.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -42,7 +42,7 @@ R1336裸B_r=Z^p反造同一辛模6及CM模p的非CM F_r；真X_A(6)的12同源�
 
 R1337以固定二倍式首步36/以后4的约分及实侧界给2ĥ(G)>0.9、2ĥ(P₀)<12，(n₀,6)=1迫G=±P₀。d163真q17 Hasse两值和阶9给大指数r≡±1mod9；原尺度/整下降沿文，未排余类。
 
-[R1338](results/R1338-original-prime-index-perfect-power-density-and-narrow-CM-sector.md)：四整EDS的真完幂素指标有相对密度0；大素指数p>P的指标r≤R至多C R X^−1/100，X_*≤X≤min(R,P²/64)。Coleman真窄扇区给CM迹判别式−db²且|b|≪X^.21；高度排小阶后选H_q>X^.23，Schoof普通类数仅≪X^.215，再用次数6的原j映射数真实剩余类。固定X先取素指标极限、ERS排固定小指数后才令X增，保r=H_q及q≠p。全指标自然密度0亦已付，有限性和惰性指数绝对界仍开。
+R1338四整EDS完幂素指标相对密度0，p>P、r≤R时计数≤C R X^−.01（X_*≤X≤min(R,P²/64)）；真CM窄扇区、类数及原j次数均已付。全指标自然密度0，不能代有限性。
 
 ## O1：原两jet及真实p进位
 
@@ -54,13 +54,15 @@ R1322/23同一移动分支、完整第四行及终止Sturm全式沿open/原文�
 
 R1326原三二挠协变及终止Sturm四端值已付；K₄为保z^p首项的指定第四Green积分。全源、相位、尺度与积分式沿原文/前态，积分非零仍待。
 
-R1330原完整临界理想(G,G_μ)=(μ−w^p,B)、discG=cB及gcd(P,Q)=x^d已付；原点B阶1+3d仍待≤4。三二挠与全部scheme尺度沿open/原文。
+R1330原临界理想(G,G_μ)=(μ−wᵖ,B)、discG=cB及gcd(P,Q)=xᵈ已付；原点B阶1+3d仍待≤4，完整尺度沿原文/前态。
 
-R1333原二阶Sturm、反向C[(μ−w^p)/(hG²)dμ]=(μ′−w)dμ′/h、三极log和全Cramer归一已付；分母D_m常单位，分歧处−hRG_μμ=1。原两Frob图横截不代重数界，完整尺度沿open/原文。
+R1333原二阶Sturm、反向Cartier、三极log及全Cramer归一已付，D_m常单位、分歧处−hRG_μμ=1；全部尺度沿原文/前态，Frob图横截不代B重数界。
 
 R1334原Q=Kdet(B−xA)、e=−2vKdetB；e0则kerB=k u规范唯一，K₄=−96v²K(detH)²uᵀAu/(δ²detC22)。原Cauchy节点/残数、插值和尺度全沿原文/前态；指定uᵀAu非零仍待，无有限域正定性。
 
-当前：O1/global并攻原Cauchy小铅笔ker B上的uᵀAu；O2继续四个整EDS惰性素指数；真模6p反向构造已付。O4的Γ/Jacobi与Z₀完整主部checkpoint保留，原I/pI末行尚未付。
+[R1339](results/R1339-original-three-torsion-Fourier-cycles-and-terminal-boundary.md)：原H±的真实三挠W±循环阶3，核弦线比给保常项P±及ΦW±=P±Φ；原顶像全式Φ(W₊Uᵐ)=−(2v)²ᵏ[z²ᵏQ(−4z/(z−1)²)/(z−1)]pol，次数ℓ−d。最高列两复合须先各减1再补B_Q，ΦB_Q=−((V+v)²ᵏ+(V−v)²ᵏ−(2v)²ᵏ)/U。全符号、定义域、O(tᵖ)误差与边界单位已付；边界仅一加项，d≥2及原K₄仍待排。
+
+当前：O1追原完整R的第二Padé和三挠边界；global核固定三挠盖的实际Petri；O2攻四EDS惰性指数的同指标下降和增长分离。O4的Γ/Jacobi与Z₀完整主部checkpoint保留，原I/pI末行尚未付。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 
