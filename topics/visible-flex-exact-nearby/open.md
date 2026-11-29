@@ -179,3 +179,5 @@ PLANARCOLLAR：上述同场已到原body cut，全raw<1e−4，129同输入响�
 FIXEDMETRIC：同一κ̄上的非恒定精确内annulus族已到body cut；闭面、静H与可见振幅仍须外端同解匹配。
 
 SEVENWEAK：原7弱正输入已完整实解到PW两primitive/两mean；独立height保留，一般弱selected cut与signed腰逆未授。
+
+FIVENEG：原根u1/v1/u2/v2/mean的完整负Cauchy五列首次运行；待实际全收，minor只属原五列，不等于positive-selected腰逆。
