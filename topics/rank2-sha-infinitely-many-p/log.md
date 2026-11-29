@@ -559,3 +559,7 @@ R1077 section 22 非FF后立即实际pull --rebase：公共已读a14afbe99804918
 根逐式核完整除点、真实群环、物理普通嵌入和全部进位；新N12明确点上Frob为[π]，不以局部标量β替换。原稿SHA 6036d4199bffba73fe45daee4fabef6d8079fa4b9c88966dd325094dda1fd903。同编号续登；没有把非定量非零或有限Tate角作为usual全Sha结论。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
 
 R1077 section 23 非FF后立即实际pull --rebase：公共已读ff5b88645ec59bf1d187f5c5449347ae6b0e1fb6（2026-11-29 04:53:05 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 04:53:25 UTC：R1078§13：真实深移动K₂母量与原第二除层非零闭纤维
+
+根逐式核完整除点、真实群环、物理普通嵌入和全部进位；新N12明确点上Frob为[π]，不以局部标量β替换。原稿SHA b322abcf258845cce5ce09960d2c26d93792b26753f65887236e676f4c4fa737。同编号续登；没有把非定量非零或有限Tate角作为usual全Sha结论。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。

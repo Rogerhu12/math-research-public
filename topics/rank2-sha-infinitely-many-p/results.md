@@ -347,3 +347,7 @@
 ### R1077§23：两普通位同一全域整群环的第四次差与三条整数矩
 
 两位各用原坏条件后，同一有限X_k在固定S整群环I⁴中；全部p嵌入及β投影相容均保，等价三条真实binom(m,j)整矩。未把有限原像抬作全域Selmer自由可除。 [同编号全文](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
+
+### R1078§13：真实深移动K₂母量与原第二除层非零闭纤维
+
+非零代数深点给真正有限K₂剩余的固定4M首格；全Faddeev两专化差及顶单位Hilbert配对给实际非零，逆像严格是24条原F₂/F₁轨。该非零未经native投影，不能当作坏条件的矛盾。 [同编号全文](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
