@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Frozen two-grid metric refinement by local tangent-frame clipping and global spline projection."""
 import json
+import os
 
 from copy import copy
 
@@ -114,6 +115,13 @@ def refine(proj, stage, x, steps, top):
         raise ValueError('Require two-grid feasibility at entry')
     line = proj.module('3f95_short_arc_stretch_line')
     proj.emit('fixed_frame_ray_fixture', **line.self_test())
+    rounds = int(os.environ.get('ASTRA_FIXED_ROTATED_STRETCH','0'))
+    if not 0 <= rounds <= 4:
+        raise ValueError('ASTRA_FIXED_ROTATED_STRETCH must lie between zero and four')
+    if rounds:
+        rotated = proj.module('3f95_short_arc_rotating_stretch')
+        spectral = proj.module('3f95_short_arc_frozen_spectral')
+        proj.emit('fixed_rotated_stretch_fixture', **rotated.self_test(spectral))
     mu = .0001
     for it in range(1, steps+1):
         old = max(o['gram'] for o in obs)
@@ -142,35 +150,47 @@ def refine(proj, stage, x, steps, top):
                     A = np.stack([pair[0] for pair in pool.values()])
                     b = np.array([pair[1] for pair in pool.values()])
                     dx, rep = geo.linear_projection(chol, sc, grad, A, b, y0=y0, tol=1e-7)
+                directions = [(dx, dict(exchange=0, cuts=len(pool), **rep))]
+                if rounds:
+                    try:
+                        directions.extend(rotated.exchange(proj, spectral, models, (gt,gc), x, goals, dx,
+                                                           chol, sc, grad, y0, guide, top, rounds))
+                    except (ValueError, LinAlgError, ArithmeticError) as error:
+                        attempts.append(dict(rate=rate, rotated_error=str(error)))
                 del chol
             except (ValueError, LinAlgError, ArithmeticError) as error:
                 attempts.append(dict(rate=rate, error=str(error)))
                 mu = min(1e3, mu*4)
                 continue
-            if not np.isfinite(dx).all():
-                raise ArithmeticError('Nonfinite frame-projection direction')
             best = None
-            ranks, ray = line.proposals(models, x, dx, (gt, gc), [o['gram'] for o in obs])
-            for alpha in ranks:
-                y = x+alpha*dx
-                trial = []
-                for m, g in zip(models, (gt, gc)):
-                    observed = design.observe(m, y, g, stage.cap)
-                    if not geo.sample_feasible(observed) or not np.isfinite(observed['gram']) or observed['gram'] >= old:
-                        break
-                    trial.append(observed)
-                if len(trial) != 2 or trial[1]['gram'] >= obs[1]['gram']:
-                    continue
-                peak = max(o['gram'] for o in trial)
-                best = (peak, trial, y, alpha)
-                break
-            evidence = dict(rate=rate, grids=info, mu=mu, cuts=len(pool), ray=ray, **rep)
+            rays = []
+            for direction, proposal in directions:
+                if not np.isfinite(direction).all():
+                    raise ArithmeticError('Nonfinite frame-projection direction')
+                ranks, ray = line.proposals(models, x, direction, (gt,gc), [o['gram'] for o in obs])
+                rays.append(dict(ray=ray, **proposal))
+                for alpha in ranks:
+                    y = x+alpha*direction
+                    trial = []
+                    for m, g in zip(models, (gt,gc)):
+                        observed = design.observe(m, y, g, stage.cap)
+                        if not geo.sample_feasible(observed) or not np.isfinite(observed['gram']) or observed['gram'] >= old:
+                            break
+                        trial.append(observed)
+                    if len(trial) != 2 or trial[1]['gram'] >= obs[1]['gram']:
+                        continue
+                    peak = max(o['gram'] for o in trial)
+                    if best is None or (peak,trial[1]['gram']) < (best[0],best[1][1]['gram']):
+                        best = (peak,trial,y,alpha,proposal)
+                    break
+            evidence = dict(rate=rate, grids=info, mu=mu, directions=rays)
             attempts.append(evidence)
             if best is not None:
-                peak, trial, x, alpha = best
+                peak, trial, x, alpha, proposal = best
                 obs = tuple(trial)
                 row = stage.record(it, x, gt, gc, obs, 'fixed_frame_descent',
-                                   dict(**evidence, alpha=alpha, old_union_peak=old, new_union_peak=peak))
+                                   dict(**evidence, alpha=alpha, selected_exchange=proposal['exchange'],
+                                        old_union_peak=old, new_union_peak=peak))
                 mu = max(1e-7, mu*.7)
                 accepted = True
                 break
