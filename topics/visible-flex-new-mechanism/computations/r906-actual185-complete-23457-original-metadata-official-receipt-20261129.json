@@ -1,0 +1,151 @@
+{
+  "schema": "complete-natural-original-metadata-administration-v1",
+  "run": 46316038267,
+  "job": 141513011667,
+  "head": "8bdaec1589a4e6ac232db6ba9b858df62791fc98",
+  "whole_job_completed_at": "2026-11-29T22:11:09Z",
+  "unique_first_fetch_utc": "2026-11-29 22:12:36 UTC",
+  "complete_original_native": {
+    "path": "topics/visible-flex-new-mechanism/computations/r906-actual185-complete-23457-operands-and-original-checkpoint-metadata-20261129.json",
+    "blob": "3a4976cae82a4568858156af7a1fe5d6e169ab10",
+    "bytes": 11134,
+    "sha256": "44b5b237f9f5f72b79f8cfb27a7a30075763274d3b6aa75b11b9437277dea9b5"
+  },
+  "complete_original_first_log": {
+    "path": "topics/visible-flex-new-mechanism/computations/r906-actual185-complete-23457-original-metadata-first-complete-natural-job-20261129.log",
+    "blob": "7aa09096ee0d1504c0f82833c518817a7ee97d76",
+    "bytes": 36220,
+    "sha256": "d2ab82cf1b6e889b6898d681e9e09c8f5a461ad11bf523ee7e62dd7979fc41c4"
+  },
+  "official_artifacts": {
+    "artifacts": [
+      {
+        "id": 15332206406,
+        "name": "r906-complete-original-185-administration-46316038267-1",
+        "size_in_bytes": 7560536,
+        "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15332206406",
+        "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15332206406/zip",
+        "expired": false,
+        "created_at": "2026-11-29T22:11:06Z",
+        "expires_at": "2026-12-29T22:11:03Z",
+        "updated_at": "2026-11-29T22:11:06Z",
+        "digest": "sha256:0f37848c38d04825c55c477a4b94625b68927a1a9f279cbee26fed6157ec30eb",
+        "workflow_run": {
+          "id": 46316038267,
+          "repository_id": 1457408986,
+          "head_repository_id": 1457408986,
+          "head_branch": "main",
+          "head_sha": "8bdaec1589a4e6ac232db6ba9b858df62791fc98"
+        }
+      }
+    ]
+  },
+  "complete_jobs": {
+    "total_count": 1,
+    "jobs": [
+      {
+        "id": 141513011667,
+        "run_id": 46316038267,
+        "workflow_name": "R906 complete second deeper-shell checkpoint and all 23457 operands",
+        "head_branch": "main",
+        "run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/46316038267",
+        "run_attempt": 1,
+        "node_id": "CR_kwDOVt5L2s8AAAAg8tUx0w",
+        "head_sha": "8bdaec1589a4e6ac232db6ba9b858df62791fc98",
+        "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/jobs/141513011667",
+        "html_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46316038267/job/141513011667",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-11-29T22:08:02Z",
+        "started_at": "2026-11-29T22:08:04Z",
+        "completed_at": "2026-11-29T22:11:09Z",
+        "name": "receive",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1,
+            "started_at": "2026-11-29T22:08:05Z",
+            "completed_at": "2026-11-29T22:08:06Z"
+          },
+          {
+            "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2,
+            "started_at": "2026-11-29T22:08:06Z",
+            "completed_at": "2026-11-29T22:08:08Z"
+          },
+          {
+            "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3,
+            "started_at": "2026-11-29T22:08:08Z",
+            "completed_at": "2026-11-29T22:08:15Z"
+          },
+          {
+            "name": "Verify the original receiver and install its exact array reader",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4,
+            "started_at": "2026-11-29T22:08:15Z",
+            "completed_at": "2026-11-29T22:08:18Z"
+          },
+          {
+            "name": "Verify every original member and every scientific array and fee",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5,
+            "started_at": "2026-11-29T22:08:18Z",
+            "completed_at": "2026-11-29T22:11:03Z"
+          },
+          {
+            "name": "Preserve complete fee and member indexes with native originals",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6,
+            "started_at": "2026-11-29T22:11:03Z",
+            "completed_at": "2026-11-29T22:11:06Z"
+          },
+          {
+            "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 11,
+            "started_at": "2026-11-29T22:11:06Z",
+            "completed_at": "2026-11-29T22:11:06Z"
+          },
+          {
+            "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 12,
+            "started_at": "2026-11-29T22:11:06Z",
+            "completed_at": "2026-11-29T22:11:06Z"
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 13,
+            "started_at": "2026-11-29T22:11:06Z",
+            "completed_at": "2026-11-29T22:11:06Z"
+          }
+        ],
+        "check_run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/check-runs/141513011667",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "runner_id": 1000014617,
+        "runner_name": "GitHub Actions 1000014617",
+        "runner_group_id": 0,
+        "runner_group_name": "GitHub Actions"
+      }
+    ]
+  },
+  "scientific_evaluations": 0,
+  "original_paid_population": 23457,
+  "original_allocation_not_replayed": true
+}
