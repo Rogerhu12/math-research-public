@@ -12,7 +12,7 @@
 
 ## 实际同步和工作区
 
-- 最新实际pull --rebase：公开01:11:56 UTC/main 9dbab7705fc63ef73dbef9a1b473dec138e6e1b1（2026-11-29），私库01:07:17 UTC/main 547b77e27d4a0f6aefc33e5517104dc553c954cd（2026-11-29）。
+- 最新实际pull --rebase：公开01:16:15 UTC/main ab72100a05c6636a7bd054c7e4ab3adc781b8eb5（2026-11-29），私库01:14:02 UTC/main b22177c32a29b0bfb4cb911ce9c1e4a7ecc4b236（2026-11-29）。
 - 四README blobs依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；真实diff均空，QUEUE认领保持。
 两库blob:none/depth1/sparse；public检出本题和.github/workflows，private检出README/QUEUE/本题README。两.git指工作区rank2-{public,private}-git-metadata-20261128-persistent；packs勿删。磁盘中断/恢复/API备用与真实pull区别见[记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)及log；API不是pull。只清过本会话恢复检出的逐SHA相同副本，独有文件及所有git元数据保留。index.version4只压索引；写文件先临时写全再原子替换。
 
@@ -23,9 +23,11 @@ strict余秩s−1，s=2+t、fullSha无限的t为正偶数；fullSha有限⇔stri
 固定logM=Σm_nz^n：惰性t≤min(v_p(m_p)−1,v_p(m_(p²+p−1))−1,v_p(m_(p²)))；普通a_p≠1有t≤v_p(m_p)−1。rank2已使首两∈p，旧modp门已关；若目标失败，同一m_p在密度一素数∈p³，尚未排除。a_p=1仅O(√X)。
 
 [§§74–97](results/R1067-original-signed-kummer-specialization-and-finite-power-tests.md)96170B、[§§98–111](results/R1067-original-global-derived-classes-and-exact-tate-readers.md)93738B勿追加；[§§112–120](results/R1067-original-fixed-source-arithmetic-and-divided-power-traces.md)85251B。全部Witt/ST/2δ/严格窗见[§§121–127](results/R1067-original-ordinary-witt-traces-and-mixed-serre-tate.md)与归档。第二严格窗/第四Witt只回旧矩；17差分逆新分母及Gevrey多重阶乘仍未付。
-[§§128–137](results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)：原整两变量ν保全部CM相位/半线性/未分歧因子；坏给低中央log矩精确零。真实Miller全为整pⁿ次幂，Fay、g_p和纯étale半字符保全位，常数加法球降层。§133 Brumer给固定L_X,p非零，但仅读ζf−U₂/2负一次矩，不能冒充中央导数。
+[§§128–138](results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)：原整两变量ν保全部CM相位/半线性/未分歧因子；坏给低中央log矩精确零。真实Miller全为整pⁿ次幂，Fay、g_p和纯étale半字符保全位，常数加法球降层。§133 Brumer给固定L_X,p非零，但仅读ζf−U₂/2负一次矩，不能冒充中央导数。
 §134原δ单位h=(y−1)/(y+1)及2δ十二标记只一列，原参考=12ω²(c²−[c]*)eτh(S₀+Q)。真局部商0→Λ₂r→P→Λ₂→0，D(0)/[V]D读原一次/混合类的有限坐标，PT另读singular坐标；signed轴仍按(17/p)=1。§135完整BV两项保Weil相位、Witt代入、双嵌入与外系数。§136全X、Z<q的真LT/Lucas给八项混合式，六权给三单槽与三二次关系，103全平滑保持。
 §137反向也已付：给定BV3五低零，三单槽/三关系⇔实际j2,k1六个当地Kummer行全零；Hilbert完整对偶含uniformizer型检查。不推出全域零、更高k或全Sha无限，跨p非零仍未付。
+
+§138两个真高槽化为H^(p−1)KLU₃与H^(p−2)L²U₂全迹，再清真实分母得固定特征零5+5项序列；坏只各增一位整除，三条二次关系也保完整F₁–F₄。
 
 ## 已证固定曲率母量与待付主桥：R1073
 
@@ -40,7 +42,7 @@ strict余秩s−1，s=2+t、fullSha无限的t为正偶数；fullSha有限⇔stri
 [§§1–10](results/R1076-original-shadow-prym-torsion-and-local-readers.md)：原两轴三杯=同一原shadow；循环Prym的m挠Frob平移保原Artin/厚点，new/old正交使读者唯一。临界AS尾严格S^p−S=U^e，全正属饱和迫紧型，但P_special→尾乘积次数p^(g−1)须保。
 §5同一好p：原AJ_p非零⇔正密度惰性r的同一原非零p初级shadow，保v_p(r+1)=a、cZ和两CM线。§6原B/F的诱导极化与真Miller值给原ν虚拟单位，正负轴分别由U₂/U_(p−2)固定数目rec读取；临界尾χ与AJχ²/χ⁻¹无共同野商。§7镜像δ^c=ε/δ给联合核维hδ、像维1；全Hilbert互反迫其恰为一条坐标轴。§8在真正全射线F_n及原L_n间取Norm，构造同一103–ν_j Soulé类；其首层严格为|G|/(103²−103)倍原eδu₁的Kummer像，外系数共轭方向已核。原数是否落核、几何/Robert非零比例和跨p非零尚未付。
 §9已核整残余Selmer奇偶：正轴⇔hδ为偶；未给跨p奇偶分布或原数非零。
-§10用eTNC与真正Robert范数/5↔103交换付整格=Fitt(Clδ)·Uδ，故原模p类及正位非零⇔hδ=0；不是无限角色的跨p非零。后续整BK、全层Fourier和高阶行列式继续同编号发布。
+§10用eTNC与真正Robert范数/5↔103交换付整格=Fitt(Clδ)·Uδ，故原模p类及正位非零⇔hδ=0；不是无限角色的跨p非零。后续整BK、全层Fourier和高阶行列式继续同编号发布。即使原负二I在无穷p非零，原几何/103的非零比例及返回E17通常fullSha的比较仍未付；旧Kriz跨权只为条件陈述。
 
 ## 固定有限族及其它已关闭门
 

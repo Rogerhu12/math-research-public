@@ -517,3 +517,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1076 §10：指定103负二单位的精确类群指数
 
 在真实有限 Teich 角色与原射线层上，eTNC、真实 Robert 范数及 5↔103 交换给指定原单位的整格恰为 Fitt(Cl_δ)·U_δ；其模 p Soulé 类及正位局部化非零当且仅当 h_δ=0。完整有限支撑、方向和根单位均核准；未给无穷 p 的 h_δ=0。 [同编号全文](../results/R1076-original-shadow-prym-torsion-and-local-readers.md)。
+
+### R1067 §138：原高槽的两条纯 Kronecker 迹和固定五项序列
+
+原 A_(p,p+2)、A_(p,2p+1) 的真正 Hasse 输入化成完整 KL、L² 迹；全部 Artin–Hasse 补偿用已证真实迹消去。显式有理周期提升把它们写成固定特征零的两条五项整除式，坏条件各增加一位精度。三条二次关系也全部实现于原 F₁–F₄；未对已知零数任取导数。 [同编号全文](../results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)。

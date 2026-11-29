@@ -591,3 +591,19 @@ R1076§10非FF后立即实际pull --rebase：公共已读659f139bfcc17a45f1bf683
 R1076§10非FF后立即实际pull --rebase：公共已读f72186fdfb67e79018dc44d45fb1ea5feca40d35（2026-11-29 01:11:42 UTC），根/本题README diff为空；更新本次未发布提交并重推。
 
 R1076§10非FF后立即实际pull --rebase：公共已读9dbab7705fc63ef73dbef9a1b473dec138e6e1b1（2026-11-29 01:11:56 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 01:14:53 UTC：R1067 §138：原高槽的两条纯 Kronecker 迹和固定五项序列
+
+核准ι*F₄的全部主部、所有Hasse/Lucas符号及真实整体Frobenius，再展开两张完整Artin–Hasse表。K₀/L₀提升的各差项在原e处以已付迹消去；清b²和b/p给精确2p+3、p+3阈值，扣掉无条件整性后各仅新增一位。H另明确原负二I即便非零仍有原几何/Robert和E17 fullSha两处比较缺口。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R1067§138非FF后立即实际pull --rebase：公共已读f760ff810a0a36fb0af073da834d1ec8b073c2de（2026-11-29 01:15:10 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1067§138非FF后立即实际pull --rebase：公共已读f9dc1e5afa4a45bd00badcebfc13ebb939195b2c（2026-11-29 01:15:21 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1067§138非FF后立即实际pull --rebase：公共已读947c46201225aae6e62041d095793cde58b3b202（2026-11-29 01:15:33 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1067§138非FF后立即实际pull --rebase：公共已读f063e77439a3d12d9e414f1d73cdda0a5b6a35e4（2026-11-29 01:15:44 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1067§138非FF后立即实际pull --rebase：公共已读c89cd56915b48cb340a6692af199048623951016（2026-11-29 01:15:59 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1067§138非FF后立即实际pull --rebase：公共已读ab72100a05c6636a7bd054c7e4ab3adc781b8eb5（2026-11-29 01:16:15 UTC），根/本题README diff为空；更新本次未发布提交并重推。
