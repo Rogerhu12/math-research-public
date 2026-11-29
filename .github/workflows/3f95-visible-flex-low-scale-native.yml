@@ -1,4 +1,4 @@
-name: 3f95 actual low-scale receiving-cap continuation
+name: 3f95 actual smaller caps with longer native physical bridges
 on:
   push:
     branches: [main]
@@ -67,7 +67,7 @@ jobs:
       - name: Compile the new genuine low-scale physical consumers
         run: |
           S="$RUNNER_TEMP/low-scale-native-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -m py_compile "$S/3f95_short_arc_low_scale_native.py" "$S/3f95_short_arc_native_homotopy.py" "$S/3f95_short_r349_height_box.py"
+          python -m py_compile "$S/3f95_short_arc_low_scale_native.py" "$S/3f95_short_arc_native_homotopy.py" "$S/3f95_short_r349_receipt_placement.py"
       - name: Reconstruct the true fine inlet and complete native receiving cap
         run: |
           S="$RUNNER_TEMP/low-scale-native-frozen/topics/visible-flexible-closed-surface/scripts"
@@ -77,8 +77,8 @@ jobs:
       - name: Pay the new low-scale high-placement complete cap from the actual full-curvature theorem
         run: |
           S="$RUNNER_TEMP/low-scale-native-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_short_r349_height_box.py" --wide "$RUNNER_TEMP/wide-box.json" --early "$RUNNER_TEMP/early-cap.json" --out "$RUNNER_TEMP/low-box.json"
+          python -u "$S/3f95_short_r349_receipt_placement.py" --wide "$RUNNER_TEMP/wide-box.json" --early "$RUNNER_TEMP/early-cap.json" --out "$RUNNER_TEMP/low-box.json" --scale-range .74 .80 --heights -.14 .165 --radius .113
       - name: Select actual source and receiving cuts then continue the two best genuine native segments
         run: |
           S="$RUNNER_TEMP/low-scale-native-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_short_arc_low_scale_native.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --early "$RUNNER_TEMP/early-cap.json" --cap-box "$RUNNER_TEMP/low-box.json" --out "$RUNNER_TEMP/low-native" --max-scale .90 --keep-per-scale 3 --fine-candidates 8 --solve 2 --homotopy-steps 14 --design-steps 28 --fixed-steps 30 --peak-steps 24
+          python -u "$S/3f95_short_arc_low_scale_native.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --early "$RUNNER_TEMP/early-cap.json" --cap-box "$RUNNER_TEMP/low-box.json" --out "$RUNNER_TEMP/low-native" --max-scale .80 --length-range .75 1.06 --source-count 11 --entrance-count 33 --keep-per-scale 3 --fine-candidates 8 --solve 2 --homotopy-steps 14 --design-steps 28 --fixed-steps 30 --peak-steps 24 --all-selected
