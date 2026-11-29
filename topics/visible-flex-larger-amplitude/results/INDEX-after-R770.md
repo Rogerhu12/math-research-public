@@ -506,3 +506,7 @@
 ## R854：加宽闭布局的两核、异lip与完整横圈法弦
 
 [完整证明](R854-a-wider-closed-layout-pays-both-cores-cross-lip-and-complete-meridian-chords.md)：新H=.47/L=.82/r=.143输入，原宽包β/β′/β″联合估计使两真含边界核心的并集reach>.1432；整初D<4.74、整像held>.9587/握≥1不降目标。保半转序的全词付全部外–内lip、远径向核–lip及明确远经度全对；曲率预约基场的小固定正yaw付完整真实横圈任意正常弦且全相嵌入。近对角全II/中角异ψ法球和两余Gram仍欠。真实primitive及所有半径/经度域均计入，基场小yaw存在邻域不当任意词的数值范围。
+
+## Run84：加宽布局的完整二型与异经度正常弦
+
+[完整源参任务](../notes/2026-11-29-run84-wide-layout-full-second-form-and-remaining-normal-pairs.md)：25科学输入、H=.47/L=.82/r=.143，原三族18stage/三冻结17/33/65/三69相7网全保。求同F0两Gram/全II两个符号/未付近角真对，实际积分与端根加密；小yaw基场证书不挪任意词。自然末一份完整有限结论收据及整件身份避免容量重试吞掉返回。
