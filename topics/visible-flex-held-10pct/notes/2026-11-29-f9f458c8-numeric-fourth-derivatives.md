@@ -1,0 +1,16 @@
+# Fourth M48 Hermite Jacobian at λ = 0.512: full derivatives and 704 stored intervals
+
+The original full stage started from the fourth Newton assignment with SHA-256 `f21b2bb9fe9449e36d73b9068608a5b2d8cdb2472779d288c69882f90b7ba71a`. Its own pre-J checkpoint is byte-for-byte identical. Its 145 × 1,717 initial nodal RHS is also bitwise identical to the accepted trial's saved RHS. The maximum absolute component is 24.724124899108514 and its canonical float64 SHA-256 is `caaf425033ce3334dec3d8e15d0cc28e77091a1946add42abaaba919fecd5b2e`.
+
+The original physical Jacobian callback returned **both complete derivative tensor pairs**, including all 48 normalized parameters. The producer journal recorded `complete_original_partial_pair_return` after the final flush of 1,717 nodal columns and after the final flush of 1,716 midpoint columns.
+
+| Native input to Hermite assembly | dy shape and float64 bytes | dp shape and float64 bytes |
+| --- | --- | --- |
+| Nodal | (145,145,1717); 288799400 | (145,48,1717); 95602560 |
+| Midpoint | (145,145,1716); 288631200 | (145,48,1716); 95546880 |
+
+The four tensor payloads contain 768580040 bytes. Their backing files include page padding. The tensors remain in the recorded stage after the original child exited. The source stage command is `f9f458c8-M48-lambda512-after-third-J-inputs/command.json` relative to the ordinary execution root. The nodal pair is in `f9f458c8-M48-lambda512-after-third-J-run/original-prefix/mapped-complete-J-partials/complete-partials-2ko7zb78/` and the midpoint pair in the sibling `complete-partials-s7ghsiov/`. Each contains `layout.json`, `dy.bin`, and `dp.bin`.
+
+The original producer wrote the full 193 endpoint rows with their complete left, right and parameter columns before assembling interval blocks. Native row pointers matched the full-width formula throughout. The producer completed 44 blocks of 16 intervals, or **704 complete original intervals of 145 equations each**, followed by the left-state A block of intervals 704–719. The right-state B block and parameter block in that last group were zero throughout the readback. The producer writes B before it modifies the corresponding midpoint parameter derivatives. The preceding standard in-place correction to midpoint parameter derivatives must therefore be used exactly once for intervals 0–703, while it has yet to be applied for intervals 704–1715.
+
+The ordinary child exited with signal 9 after 590.8710267379938 seconds. Its kernel-recorded peak resident size was 963876 KiB. The stage returned no complete CSR receipt, no fourth QR or Newton direction, and no BVP verdict. The surviving native file in `original-prefix/complete-jacobian-storage/complete-jac-csr-_gqz1735/all-arrays.bin` is a 1,010,999,296-byte partial assembly. The assembly script retains its complete endpoint rows and finished interval blocks, uses the two complete physical derivative pairs for the remaining intervals, and applies SciPy's zero-elimination rule once to each disjoint row. It verifies matching original Hermite blocks before writing the final manifest. The independent compact assembly did not return a complete array manifest before the execution host became unavailable. The latest strictly accepted BVP remains λ = 0.256.

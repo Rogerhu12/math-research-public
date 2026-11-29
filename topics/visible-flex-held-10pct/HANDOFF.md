@@ -4,7 +4,7 @@
 
 ## 规则、同步与工作树
 
-根/课题README全文及H/log/open已读，无AGENTS。双规则blob仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / 35d9acd0fe2eb3c1d411383c804ee23dc8b44266。最近真正public pull --rebase已到 ac2263b00e5b127a9f8036ee00660c9c96b34f99，双README diff为空；每次pull查差异、至少每小时pull、每条结论及时推、拒绝即rebase再推，不force。此前所有核读头和工程终态见[本H d48b480版本](https://github.com/Rogerhu12/math-research-public/blob/d48b480fac7078bbddd4c28f028a982f160783a1/topics/visible-flex-held-10pct/HANDOFF.md)及其递归历史。
+根/课题README全文及H/log/open已读，无AGENTS。双规则blob仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / 35d9acd0fe2eb3c1d411383c804ee23dc8b44266。最近真正public pull --rebase已到 99ff2a76dbf787b433dd6c47c3de9e66465f431e，双README diff为空；每次pull查差异、至少每小时pull、每条结论及时推、拒绝即rebase再推，不force。此前所有核读头和工程终态见[本H d48b480版本](https://github.com/Rogerhu12/math-research-public/blob/d48b480fac7078bbddd4c28f028a982f160783a1/topics/visible-flex-held-10pct/HANDOFF.md)及其递归历史。
 
 私库QUEUE已提交并读回bcba8eadc56ebae21d4c3a5311c2940dfbe8fb2a，进行中（Astra-held10-f9f458c8-20261129 / 2026-11-29）；真实私库pull至cf2ccd4ff11e6f6588e0eb4debc8299cb146f86a，README无变，blob 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a，QUEUE核同。private工作树=/workspace/library-files/held10-f9f458c8-private-sync，gitdir=/workspace/library-files/held10-f9f458c8-git-storage/private.git。旧本地d648f55认领不重推。
 
@@ -12,7 +12,7 @@
 
 子代理按根§16 gpt-6.2-astra/ultra/fork none。H<10KB、单MD<100KB、open尽量<30KB、题<200MB；可再生矩阵/网格不入Git/Release；令牌仅CLI。原完整[H](https://github.com/Rogerhu12/math-research-public/blob/96f5dcd233f4f29adfe2491628b2c040ae296f48/topics/visible-flex-held-10pct/HANDOFF.md)、[open](https://github.com/Rogerhu12/math-research-public/blob/96f5dcd233f4f29adfe2491628b2c040ae296f48/topics/visible-flex-held-10pct/open.md)及其引用保留全部既有结论、失败、来源，压缩索引不撤销它们。
 
-本次发布重试实际核读双README（无变化）：ac2263b00e5b127a9f8036ee00660c9c96b34f99
+本次发布重试实际核读双README（无变化）：ac2263b00e5b127a9f8036ee00660c9c96b34f99、99ff2a76dbf787b433dd6c47c3de9e66465f431e
 
 ## 完成门
 
@@ -25,7 +25,7 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129。R87 q=war
 1. 最高[.256/M48](notes/2026-11-29-design-lambda256-M48-strict-accepted.md)：1717×145/48p，RMS1.9916980017373248e−7、BC4.768649745586807e−12、finite metric6.846617353797747e−8；run SHA ab28328112d247e8832ef16cf457609492e6898f6212b25d522bd44342bd56c4。非最终闭族。
 2. [第三完整QR](notes/2026-11-29-f9f458c8-numeric-third-complete-QR.md)和[方向](notes/2026-11-29-f9f458c8-numeric-third-newton-direction.md)实际返回；[原回溯](notes/2026-11-29-f9f458c8-numeric-third-line-search.md)前13步真Frenet域拒绝，α=2^-13过strict-cost，产生第四次Newton赋值。ROOT/f9f458c8-M48-third-Newton-two-thread/trial-13/iterate.npz，SHA f21b2bb9fe9449e36d73b9068608a5b2d8cdb2472779d288c69882f90b7ba71a。全RMS=.6860485414221666，远高于2e−7。
 3. J4原stage=ROOT/f9f458c8-M48-lambda512-after-third-J-inputs/command.json，原输出同名-run/original-prefix。节点/中点两对全偏导均真返回，原装配590.871s后−9、HWM963876KiB，无完整CSR回执，不作数学失败。其mapped-complete-J-partials/complete-partials-2ko7zb78与complete-partials-s7ghsiov分别存layout/dy/dp。旧未完CSR含前704完整格及全193端点；**前704中点dp已就地修正，禁止重复加项**。
-4. 已从该原704格/端点与剩余1012格全偏导完成整个J4：ROOT/f9f458c8-M48-fourth-finished-J-b/{candidate.json,layout.json,all-arrays.bin}，78606304精确非零，data SHA 8e407b2057ec1a7860589469b974be9bcf2f09e3904a7ecd7dd8880a1b6d16a0。实返7.58s/135420KiB/0。第四QR在ROOT/f9f458c8-M48-fourth-QR-pairs真实完成全部1715对（16.39s/80460KiB/0）。
+4. [第四完整J/QR/方向实际记录](notes/2026-11-29-f9f458c8-numeric-fourth-complete-jacobian-and-direction.md)：从原704格/端点与剩余1012格全偏导完成整个J4：ROOT/f9f458c8-M48-fourth-finished-J-b/{candidate.json,layout.json,all-arrays.bin}，78606304精确非零，data SHA 8e407b2057ec1a7860589469b974be9bcf2f09e3904a7ecd7dd8880a1b6d16a0。实返7.58s/135420KiB/0。第四QR在ROOT/f9f458c8-M48-fourth-QR-pairs真实完成全部1715对（16.39s/80460KiB/0）。
 5. 第四完整方向已返回（27.22s/250152KiB/0）：|F|∞=.013115318603895145，|d|∞=230978.17294504246，cost79329949637.41457，direction SHA 5023f451e3a32248c3db0a94facf2bc82b0848350d9a266393d4d99f93490574。normwise5.3981e−25但componentwise=1.0，不冒良好逐分量逆界；原21试探正在续接。
 
 保全部node/mean/48p/边界和原门；若.512真实近停，可用已核同profile/chart/q/warp/尾参数的.128/M24与.256/M48全场作较近λ=.32割线初猜，保留.512状态，不把工程退出算数学失败、不重跑旧接受结果。

@@ -97,6 +97,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ('candidate','qr','original_rhs','outdir'):
         parser.add_argument(name,type=Path)
+    parser.add_argument('--direction-only',action='store_true')
     args = parser.parse_args()
     c = json.loads(args.candidate.read_text())
     raw = Path(c['actual_pre_J_checkpoint']['path'])
@@ -116,7 +117,8 @@ def main():
     initial = residual(model,x,y,p,base,nodal_reference=args.original_rhs)
     factor = DiskQR(PagedCSR(c),args.qr)
     stepfile = base/'step.npz'
-    if stepfile.exists():
+    reportfile=base/'direction.json'
+    if stepfile.exists() and reportfile.exists():
         with np.load(stepfile,allow_pickle=False) as z:
             if z['rhs_sha256'].item() != fingerprint(initial):
                 raise ValueError('Residual differs from saved direction')
@@ -128,8 +130,19 @@ def main():
     base_info = dict(dimension=len(step),residual_inf=float(np.max(abs(initial))),
                      direction_inf=float(np.max(abs(step))),cost=cost,
                      residual_sha256=fingerprint(initial),direction_sha256=fingerprint(step),
-                     complete_nodal_RHS_matches_original=True, **factor.stats)
-    (base/'direction.json').write_text(json.dumps(base_info,indent=2)+'\n')
+                     complete_nodal_RHS_matches_original=True,
+                     pre_jacobian_sha256=c['actual_pre_J_checkpoint']['sha256'],
+                     matrix_hashes=factor.matrix.hashes, **factor.stats)
+    if reportfile.exists():
+        previous=json.loads(reportfile.read_text())
+        if previous['direction_sha256']!=base_info['direction_sha256'] or previous['residual_sha256']!=base_info['residual_sha256']:
+            raise ValueError('Saved direction or residual differs from its receipt')
+        base_info=previous
+    else:
+        reportfile.write_text(json.dumps(base_info,indent=2)+'\n')
+    if args.direction_only:
+        print(json.dumps(base_info),flush=True)
+        return
     n,m=y.shape
     dy,dp=step[:n*m].reshape((n,m),order='F'),step[n*m:]
     for back in range(21):

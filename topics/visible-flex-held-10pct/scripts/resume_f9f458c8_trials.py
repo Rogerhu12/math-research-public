@@ -13,10 +13,6 @@ for name in ("OPENBLAS_NUM_THREADS", "OMP_NUM_THREADS", "MKL_NUM_THREADS"):
 import numpy as np
 import resume_f9f458c8_newton as newton
 
-BASE_DIRECTION = "9bf47c025148aea6d242760469cc416422fd02fbc023eb027710aa48c7ce7d9c"
-BASE_RESIDUAL = "f820c8ba28cf04da748802df9ce3977adb1178e74823b58667b2bc5d0650ce30"
-
-
 def save_json(path, data):
     temporary = path.with_suffix(".tmp")
     temporary.write_text(json.dumps(data, indent=2) + "\n")
@@ -52,31 +48,35 @@ def resumable_rhs(model, t, y, p, directory, label):
 
 
 def one_trial(candidate, qr, output, index):
+    base = json.loads((output / "base" / "direction.json").read_text())
+    base_direction, base_residual = base["direction_sha256"], base["residual_sha256"]
     directory = output / f"trial-{index:02d}"
     directory.mkdir(exist_ok=True)
     verdict = directory / "decision.json"
     if verdict.exists():
         decision = json.loads(verdict.read_text())
-        if decision["direction_sha256"] != BASE_DIRECTION:
+        if decision["direction_sha256"] != base_direction:
             raise ValueError("Existing trial uses a different direction")
         return decision
     c = json.loads(candidate.read_text())
+    if "pre_jacobian_sha256" in base and (base["pre_jacobian_sha256"] != c["actual_pre_J_checkpoint"]["sha256"] or base["matrix_hashes"] != c["actual_manifest"]["statistics"]["post_original_zero_compaction_CSR_hashes"]):
+        raise ValueError("Direction receipt belongs to another Jacobian or state")
     raw = Path(c["actual_pre_J_checkpoint"]["path"])
     if newton.sha(raw) != c["actual_pre_J_checkpoint"]["sha256"]:
         raise ValueError("Pre-J source changed")
     with np.load(raw) as z:
         x, y, p, scale = (z[k] for k in ("x", "y", "p", "pscale"))
     with np.load(output / "base" / "step.npz") as z:
-        if z["rhs_sha256"].item() != BASE_RESIDUAL:
+        if z["rhs_sha256"].item() != base_residual:
             raise ValueError("Saved residual changed")
         step = z["step"]
-    if newton.fingerprint(step) != BASE_DIRECTION:
+    if newton.fingerprint(step) != base_direction:
         raise ValueError("Saved direction changed")
     n, m = y.shape
     alpha = 2. ** -index
     ty = y - alpha * step[:n*m].reshape((n, m), order="F")
     tp = p - alpha * step[n*m:]
-    decision = dict(backtrack=index, alpha=alpha, direction_sha256=BASE_DIRECTION, accepted=False)
+    decision = dict(backtrack=index, alpha=alpha, direction_sha256=base_direction, accepted=False)
     cmd = c["actual_command"]
     model = newton.make_model(cmd[cmd.index("--") + 1:])
     if not np.array_equal(model.pscale, scale):
