@@ -628,6 +628,130 @@ def administrative_nav_audit(repo,item,head,when):
     return {dest:body}
 
 
+
+# An independent audit of four earlier log navigation copies. Their preserved
+# archive bytes and primary log bytes differ by the stated navigation edits.
+FOUR_LOG_SNAPSHOT = "2cd7f8395b3610cf1da28d433ff572b91e64ec09"
+FOUR_LOG_SOURCES = [["log-archive-before-1930-2026-11-14.md",65137,"66aba2d1486dd193474e062aae05bb1c841c9981","1ab9a02c3a4035726c9dec4501936ff195d835f7d3eac6f62da38d903418f3f7","d843fb1dcc8cb4b80e54956d98f8076a9c1398c5",65136,"d72beb782b020670f0733248347527477ed4d10d","ffe4ab99d836882c240fb59b67c6c138cbd6c793c2ecbfad8cdfe7fb148489be"],["log-archive-before-request17-2026-11-14.md",67527,"2914d103ff055a7dc2422d8b7e182dcb3ec6a2e5","f20f70e69a7da7d033dab4ed0b98d16d78b2cc6119903927bfd7340a8dbcccb3","61aaa79cdeaa8345187bf3d0e960478fe3476f4f",67526,"a8efa2a73fdec1175b1ce6407a79939fe805a6b1","cd1513275613bccaa55686cf60fad6e03095ecb4a316272f8a9bdc1e49d8f0c4"],["log-checkpoint-before-R431.md",99074,"83a22ad53209cf2d7f284384b043c48cfce4070b","df1f8bc0577ea966049f027579e2a813d7fcebfcb9e2d8ac63416425d33e5896","e2da1847c9865f3309e2c56fe0ea3b41883b0d98",98941,"db0a477339be0b6be687216541f87f9c6afc7a51","3b75bf33fca3ed3cf3e81153685c1f3d7cc2c9e6acfa7282d37be0a5fc7e377d"],["log-through-R478-2026-11-16.md",92604,"4ced3974068226e6c64a7eec331b6b587a762363","9259027d3cb055650621031d0befd70bff261383fbdf6a8177cf4aedc6176c3f","717728428875340decc4a924bcedd3b939b22619",92312,"cd5161a968aa41faa0fdb53c9b60b1bcce7c5923","7af699ea6fc93d633b883c26b42560c348e03add52a8a2fb92c40fd8d3c469be"]]
+FOUR_LOG_RECEIPT = TOPIC+"notes/2026-11-29-four-historical-log-navigation-current-reference-audit.json"
+FOUR_HISTORY_RECEIPT = TOPIC+"notes/2026-11-29-five-navigation-copies-current-reference-audit.json"
+FOUR_HISTORY_OID = "71f6b3962a3545189537edc6acd167f89567dc4f"
+FOUR_HISTORY_SHA256 = "d658e1a4df2a86c241f93efb3939bef88b99ea087ec645cda87d7104dbea42dc"
+four_log_caches = {}
+
+
+def four_history_commit(repo,commit):
+    if call(repo,"cat-file","-e",commit+"^{commit}",safe=False).returncode:
+        call(repo,"fetch","--no-tags","--depth=1","--filter=blob:none","origin",commit)
+
+
+def four_expected_copy(index,body):
+    if index<2:
+        return body+b"\n"
+    lines=body.splitlines(keepends=True)
+    prefix=b"https://github.com/Rogerhu12/math-research-public/blob/2e85e46cf5771a4764d1ac15a25da806e3e1f36d/topics/visible-flex-larger-amplitude/"
+    if index==2:
+        key=b"notes/2026-11-15-open-checkpoint-before-requests186-188.md"
+        changes=((483,key,prefix+key),)
+    else:
+        changes=[]
+        for line_number,stem in ((191,b"R457"),(196,b"R459")):
+            key=b"notes/2026-11-16-handoff-checkpoint-before-"+stem+b".md"
+            changes.append((line_number,key,"[原全文](".encode()+prefix+key+b")"))
+    for line_number,key,replacement in changes:
+        first=lines[line_number-1]
+        if first.count(key)!=1:
+            raise ValueError("fixed log navigation comparison lost its unique old target")
+        lines[line_number-1]=first.replace(key,replacement,1)
+    return b"".join(lines)
+
+
+def audit_four_log_references(repo,item,head,when):
+    global nav_scan_cache
+    cfg=item.get("four_historical_log_reference_audit")
+    if cfg is None:
+        return {}
+    if (set(item)!={"id","message","four_historical_log_reference_audit"}
+        or cfg!={"receipt_path":FOUR_LOG_RECEIPT} or file_at(repo,head,FOUR_LOG_RECEIPT) is not None):
+        raise ValueError("the four-log audit has one new administrative receipt and no other change")
+    entries,gitlinks=nav_tree(repo,head)
+    four_history_commit(repo,FOUR_LOG_SNAPSHOT)
+    candidates=[];words=[];aliases=[]
+    for i,row in enumerate(FOUR_LOG_SOURCES):
+        name,size,oid,digest,commit,prior_size,prior_oid,prior_digest=row
+        path=TOPIC+name
+        if entries.get(path)!=("100644",oid) or file_at(repo,FOUR_LOG_SNAPSHOT,path)!=oid:
+            raise ValueError("four-log archive changed: "+path)
+        four_history_commit(repo,commit)
+        if file_at(repo,commit,TOPIC+"log.md")!=prior_oid:
+            raise ValueError("four-log primary identity changed: "+name)
+        copy=call(repo,"cat-file","blob",oid).stdout
+        prior=call(repo,"cat-file","blob",prior_oid).stdout
+        if ((len(copy),gitsha(copy),sha(copy))!=(size,oid,digest) or
+            (len(prior),gitsha(prior),sha(prior))!=(prior_size,prior_oid,prior_digest)
+            or four_expected_copy(i,prior)!=copy):
+            raise ValueError("archive is not the exact documented navigation edit of its original: "+name)
+        candidates.append([i+1,path,size,oid,digest,FOUR_LOG_SNAPSHOT,commit,TOPIC+"log.md",
+                           prior_size,prior_oid,prior_digest,("terminal LF","terminal LF","link line 483","links lines 191 and 196")[i]])
+        for variant,val in (("repository_path",path),("topic_relative",name),("basename",name),
+                            ("git_blob",oid),("sha256",digest)):
+            word=val.encode("ascii")
+            if word not in words:
+                words.append(word);aliases.append([])
+            aliases[words.index(word)].append([i+1,variant])
+    if len(words)!=16:
+        raise ValueError("unexpected four-log literal count")
+    pattern=re.compile(b"|".join(re.escape(word) for word in words))
+    retain=max(map(len,words))-1
+    signature=sha(b"\0".join(words))
+    cache=four_log_caches.setdefault(signature,{})
+    ids={oid for _,oid in entries.values()}
+    # Both full repository scans use the same verified archive reader. It is
+    # synchronous. Restore the first-five namespace even if the read fails.
+    if len(ids-cache.keys())>256:
+        five_cache=nav_scan_cache
+        try:
+            nav_scan_cache=cache
+            scan_nav_archive(repo,head,entries,words,pattern,retain)
+        finally:
+            nav_scan_cache=five_cache
+    for oid in sorted(ids-cache.keys()):
+        cache[oid]=direct_nav_blob(repo,oid,words,pattern,retain)
+    rows=[];history_rows=[];other_non_md=[];n=0
+    for path,(mode,oid) in entries.items():
+        size,digest,hits=cache[oid]
+        if not hits:
+            continue
+        is_md=path.lower().endswith((".md",".markdown"))
+        historic=(path==FOUR_HISTORY_RECEIPT and oid==FOUR_HISTORY_OID and size==4809
+            and digest==FOUR_HISTORY_SHA256 and [(t[0],t[1]) for t in hits]==[(8,2989),(9,3026),(10,3067),(11,3116)])
+        row_index=len(rows)
+        if historic:
+            history_rows.append(row_index)
+        elif not is_md:
+            other_non_md.append(row_index)
+        rows.append([path,mode,oid,size,digest,is_md,hits]);n+=len(hits)
+    receipt=dict(schema="four-historical-log-current-tracked-literal-references-v1",
+        head=head,tree=line(repo,"rev-parse",head+"^{tree}"),actual_pull_utc=when,
+        administrative_run=os.environ.get("GITHUB_RUN_ID"),attempt=os.environ.get("GITHUB_RUN_ATTEMPT"),
+        candidate_columns=["candidate","path","bytes","git_blob","sha256","immutable_archive_commit",
+                           "primary_commit","primary_path","primary_bytes","primary_git_blob","primary_sha256","verified_difference"],
+        candidates=candidates,literal_aliases_by_zero_based_id=aliases,
+        ordered_literal_bytes_sha256=signature,hash_encoding="Literal ASCII bytes in declared order separated by a single NUL, no trailing NUL.",
+        all_tracked_blob_paths=len(entries),unique_verified_blobs=len(ids),gitlinks=gitlinks,
+        matched_file_count=len(rows),non_markdown_matched_files=len(history_rows)+len(other_non_md),
+        known_historical_receipt_rows=history_rows,other_non_markdown_rows=other_non_md,
+        historical_scope="The exact first-five 4809-byte receipt lists the R431 archive as a Markdown consumer at /matched_files/0. Its four literal offsets refer exclusively to that row identity. Any other non-Markdown matches, even under notes/, appear in other_non_markdown_rows.",
+        literal_addresses=n,match_columns=["path","mode","git_blob","bytes","sha256","markdown","addresses"],
+        address_columns=["literal_id","zero_based_byte_offset","one_based_line","one_based_byte_column"],
+        matched_files=rows,complete=True,
+        scope="Read-only exact literal scan of the named tracked tree. File body bytes including symlink targets are examined once per distinct verified Git blob. No untracked, decompressed, externally constructed or abbreviated references are inferred. No archive replacement is authorized by this receipt.")
+    body=(json.dumps(receipt,ensure_ascii=True,separators=(",",":"))+"\n").encode("ascii")
+    if len(body)>=30000:
+        raise ValueError("complete four-log reference receipt exceeds 29999 bytes: "+str((len(body),len(rows),n)))
+    emit("four_historical_log_references",head=head,matched=len(rows),historical=len(history_rows),other_non_markdown=len(other_non_md))
+    return {FOUR_LOG_RECEIPT:body}
+
 NAV_RECEIPT = TOPIC+"notes/2026-11-29-five-navigation-copies-current-reference-audit.json"
 NAV_RECEIPT_GIT = "71f6b3962a3545189537edc6acd167f89567dc4f"
 nav_delta_cache = {}
@@ -709,6 +833,7 @@ def install(repo,item,head,when):
     changes,formatted_names=install_formats(repo,item,head,when)
     changes.update(completed_publication_log(repo,item,head,when))
     changes.update(administrative_nav_audit(repo,item,head,when))
+    changes.update(audit_four_log_references(repo,item,head,when))
     delta_receipt,blocked=nav_replacement_delta(repo,item,head,when)
     changes.update(delta_receipt)
     if blocked:
@@ -809,6 +934,8 @@ def main():
             paths.add(path_ok(item["publication_job_log"]["path"]))
         if "format_json" in item:
             paths.add(path_ok(item["format_json"]["receipt_path"]))
+        if "four_historical_log_reference_audit" in item:
+            paths.add(path_ok(item["four_historical_log_reference_audit"]["receipt_path"]))
         if "administrative_nav_reference_audit" in item:
             paths.add(path_ok(item["administrative_nav_reference_audit"]["receipt_path"]))
         if "guard_five_navigation_replacements" in item:
