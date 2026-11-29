@@ -331,3 +331,9 @@
 - root核Steinberg化简、p局部未分歧Kummer指数、两权真实first lift及各分歧位。R1116.26全文安全范围1≤r≤p−3已核；先用global Ψ平移身份再展开O(Tp²)，没有平移局部误差。完整i0与Fay/二同源刚化保全，Wilson因子72逐项成立。o2原证，纯纸面；R1252来源链接已纠正。
 - R1255真推8b004b715b8e450b0e377c4df32c7d16824cd56f，实际pull 275c76c8034a2915ad4a4e932c3decfe510a20ae/2026-11-29 00:03:21UTC，两README空diff。主目标OPEN。
 - 本push规则：本地真实pull至 33268d1796d102ef1a869541e292db92b4211018（2026-11-29T00:05:01Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1257 实际最高Hecke来源与12p有限生成
+
+- global原证/o2窄核/root全文核；R1063§9.1实际Qp对应/PD交换、R952.8和R918度6逐一核源。r0尖点矩阵、prime-power标量、正则模双向代数及even整提升均保。最终采用一次Katz导数M=12p，未运行有限矩阵或重跑旧探针；原whole-MW F0平衡与同盘完整period未改。
+- R1256真推685eafb3868e0b91027de33ee8e2de862a1f98d3；非快进立即重试，两次实际pull 235917840a5789670b50a8889f68d54dd6637c40/00:04:52及33268d1796d102ef1a869541e292db92b4211018/00:05:01UTC，两个README空diff。主目标OPEN。
+- 本push规则：本地真实pull至 316fd64fceefc61f2358771a209af7881d6442d6（2026-11-29T00:09:24Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
