@@ -175,3 +175,7 @@
 ## R908 — 整正则材料圈的共同纵向收缩限制
 
 [完整短证明](R908-no-continuous-common-longitudinal-contraction-around-a-whole-regular-material-level.md)3991B/Git329ddd5fe8ab9fe517d4693d1cf798d74bd19ac0。任何闭嵌入C²精确等距族，若一整X0正则水平圈邻域始终Xt=f_t(X0)，则0<f′<1不能覆盖非退区间。测地曲率q固定，平面简单圈给∫q/(1−c²a²)^.5=±2π；解析系数使所有正幂矩零，而a_min>0使1由无常数多项式一致逼近，矛盾。含非凸圈、不给1e−6误差底；新真肩释放该全域限制。
+
+## Run104 — 两个真实物理面积目标、两rim图和剩余剪切
+
+[完整全交付](../computations/run104-real-marked-area-and-shear-delivery.json)75322B/Gitde822b75f6900b07043a5ff51c5c70a5d040b276。64科学含新物理root/正密度proxy/双rim生成图/Hamiltonian改剪切、实际新F0及全原共享源；68421B请求、10242Bworkflow、双原实体36stage/414相42网全部保。真面积先下降时求minimum后正坡根，der≤0或不可达真实失败不改冻结目标。独立stage和每个冻结主/替代表示均直接付全geometry，再另测流和面积；单辅助错不能吞已返回物理结果。所有代理与Gauss值仅数值，连续误差/真实全像法厚待付，当前待真实run。
