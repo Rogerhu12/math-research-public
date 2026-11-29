@@ -167,3 +167,7 @@
 ## R904 — 同一 rolling 的面积控制其整剪切
 
 [完整证明](R904-the-signed-area-of-the-actual-rolling-map-determines-its-entire-shear.md)11810B/Gitc821d1c60c3b909e61386e47b37806d22feb0526。以真实源T0、w及ω有(wc)_x=wω(r−1)，r=1且首剪切0即三Gram全零；有限η、κ、首值给完整二阶算子矩阵和ε阈值。每个实际rolling cell的物理δ面积=实体trace体项+四真实边通量，Ft与改变的F0及固定area root皆付。有限积分cells必须再加真实时空模数和积分误差，不用别的配准图面积替代。实际C²修图与整闭像厚度继续。
+
+## Run99 — 原全任务自然结束，完整度量未通过
+
+[紧凑真实终态与所有整身份](../notes/2026-11-29-run99-actual-three-terminal-returns-and-safe-moment-loss.json)24125B/Git3269f3999571485c6e95196666da032259c30b1e。46232275499/1/job141250501499 07:06:58官方success，PID2561 07:06:52 exit0；18原stage全返、9成9错。三末整网0/5/5，middle/long g4.7013833/5.1064845、K41.19523/18.44830，均无完整69相7网；中长实际几何相数null诚实保留。有限held/D .270859/.270705和握.216543/.216750不能替完整度量。短外真自由质量7.91e−33、协方差4.73e−20；四端矩相位数量单列，不冒闭几何返回。≥100KB原stdout/receipt只收完整字节SHA，未整读或分块绕读。

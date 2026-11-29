@@ -71,3 +71,7 @@ root审完整Hom曲率符号、A/b闭系统、两原函数、物理参数C_g与C
 ## 2026-11-29 — R904 同图实际面积恢复全部Gram
 
 root逐核(wc)'恒等式、正交基的两乘二完整Gram、任意初剪切下quadratic门槛和η≤ε/[1+sqrt((1+ε)(1+κ²))]特例；核真cell的bulk与四边Stokes项、共享初实体形导及δs=−δA/A_s。完整11810B推导不把只正密度或有限cell零当全isometry；R909继续用真实六jet模数付所有空间/物理t之间。
+
+## 2026-11-29 — Run99 自然末态归档
+
+root直接核官方run jobs为completed/success，逐读24125B小记录的18stage身份、三固定point、三真实terminal index与十完整mesh双SHA、两端真实矩数量/失败。短0整mesh，中长各5，不写成两家零，也不由moment计数反推几何。中长own-F0完整Gram最大4.70138/5.10648，任务数学失败；104/107真实物理修改和108/109/110保持新输入独立推进。原source d32b06c52bf963244eeef63477653e13911d5d93与全预算及未返保，不重跑替代终态。
