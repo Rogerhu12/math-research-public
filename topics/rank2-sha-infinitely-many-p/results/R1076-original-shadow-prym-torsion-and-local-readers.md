@@ -402,3 +402,46 @@ Bullach–Hofer Example 2.3(c) 用 Robert 规范函数 \(\psi(1;\mathfrak m,\mat
 （单位群用加法记，\(u_a\) 各取规范逆）。CM reciprocity 把乘标记5、103读成相同方向的算术 Frobenius。对使用的整 Teichmüller 分量，两个算子的约化分别为 \(25-(-5)=30\) 与 \(103^2-103\)，均为 p 单位。故 \(e_{\tilde\delta}u_{103}\) 与指定 rank-one Rubin–Stark 元严格生成同一 \(\mathcal O\)-格。这也说明此处没有从所有 elliptic units 的总指数推断某个未证生成元。
 
 整格为 rank1，故模 p 的 \(e_\delta u_1\) 非零当且仅当上面的 Fitting 理想为单位，即 \(h_\delta=0\)。若 \(h_\delta=0\)，§§7、9 的 joint localization 没有核且所选轴为正轴；若 \(h_\delta>0\)，原单位在全域便是 p 倍。结合 §8 的真标量 \(|G|/b\) 给所陈两个等价。此式专属原 103–负二第一层，不把有限特征的复/局部对数当真 \((2,-1)\) 的跨 p 非零值。
+
+## 11. 原负二曲线的整对数格与固定theta截面的首层判据
+
+固定 R804、R806 的三个 \(j\in\{4,10,16\}\) 之一及同一 \(\mathfrak p\) 普通射线。沿用原 \(\mathcal O,e_j,\xi_{\rm LT},\xi_{\rm cyc},\sqrt{17},\Omega_{p,0},d_j\) 及 \(T_j=\mathcal O(1)\widehat\nu_j^{-1}\)，避开§§8–10列出的固定有限素数。这里 \(\mathcal O\) 未分歧，故以 \(p\) 为一致化元。原 5 和 103 单位在完整 Iwasawa 塔的交换式经同一角色特殊化后，两个算子在 \(\mathcal O\) 上分别成为 \(25-\nu_j((5))=30\) 与 \(103^2-\nu_j((103))=103^2-103\)。在两边同时采用 \(\theta^{-1}\) 规范、除相应算子后，两条整 Soulé 类相等。换用原相同 Robert 十二次方、Artin 或 Kato 负号约定只引入§10逐项说明的单位。于是§8的 \(z_{j,1}\) 就检测 R804 的指定类在其原格的模 \(p\) 像。
+
+### 11.1. 同一局部de Rham标架的整格
+
+在 \(K_{\mathfrak p}=\mathbb Q_p\)，有 \(T_j=\mathcal O(2)\otimes U\)，其中 \(U\) 是秩一未分歧整格，算术 Frobenius 特征值 \(u=-\bar\pi_0^{-3}\)，晶体 Frobenius 特征值 \(q=p^{-2}u^{-1}\)。两个惯性特征 \(\epsilon^2,\epsilon^{-1}\) 使模 \(p\) 的 \(H^0\) 以及对偶 \(H^0\) 均零。因此 \(H^1(T_j)\) 是无挠秩一，模 \(p\) 约化正是全部 \(H^1(T_j/p)\)；有理 Bloch–Kato 有限局部条件等于全部 \(H^1(V_j)\)。
+
+具体取任一整扩张 \(0\to T_j\to E\to\mathcal O\to0\)。扭 \((-2)\) 后在协变 \(D_{\rm cris}\) 的过滤指标为 \([0,2]\)。每一有理扩张为晶体；对这种区间长度 \(2\le p-2\) 的晶体表示的每一稳定格，Fontaine–Laffaille 在未分歧基域给强可除格，并且模 \(p\) 的函子全忠实、在短区间保持正合。在 Breuil 的反变叙述可先取对偶再用协变 \(D_{\rm cris}\)。有限未分歧系数扩张只须把原格的 \(\mathcal O\)-作用一并输送。[Breuil，*Une remarque sur les représentations locales p-adiques et les congruences entre formes modulaires de Hilbert*，Proposition 3](https://smf.emath.fr/system/files/2017-08/smf_bull_127_459-472.pdf)。
+
+在这个格中，底项的权零基 \(\beta\) 满足 \(\varphi\beta=u^{-1}\beta\)；商的权二基有唯一 \(\mathrm{Fil}^2\) 提升 \(x\)。过滤严格正合给存在，底项的 \(\mathrm{Fil}^2=0\) 给唯一性。于是
+\[
+ \varphi(x)=p^2(x+b\beta),\qquad b\in\mathcal O.
+\]
+所有 \(b\) 都给强可除格，因 \(\varphi(\beta)\) 与 \(\varphi(x)/p^2\) 生成。固定两端后，各 \(b\) 给不同扩张，约化扩张为零当且仅当 \(\bar b=0\)。在原 \(D_{\rm cris}(E)\) 扭回，以 \(x',\beta'\) 表示相应基。现 \(\mathrm{Fil}^0\) 提升为 \(x'\)，\(\varphi(x')=x'+b\beta'\)，\(\varphi(\beta')=q\beta'\)。唯一 \(\varphi=1\) 提升为 \(x'+b(1-q)^{-1}\beta'\)。两提升的差给 Bloch–Kato 对数到 \(D_{\rm dR}(V_j)/\mathrm{Fil}^0\) 的值，交换差的方向至多改变其号。
+
+R804(16) 给 \(t_{\rm cyc}^2d_j=\sqrt{17}\Omega_{p,0}^{-3}\otimes v_j\)。右侧在未分歧周期格中系数为单位，兼有对应 \(U\) 的实际 Galois 变换律。任何两个这样的未分歧单位基之比是 \(\mathcal O^\times\)，故 \(\beta'\) 与 \(d_j\) 只差单位。因 \(v_p(q)=-2\)，得到等式
+\[
+ \log_{\rm BK}H^1(K_{\mathfrak p},T_j)
+ =(1-q)^{-1}\mathcal O\,d_j=p^2\mathcal O\,d_j.
+\]
+结合 R804(23) 的实际平方与 \(p^2\) Euler 因子，在前述原好素处，
+\[
+ \operatorname{loc}_{\mathfrak p}z_{j,1}\ne0
+ \quad\Longleftrightarrow\quad I_{j,-2,p}\in\mathcal O_{\mathbf C_p}^{\times}.
+\]
+
+### 11.2. 固定代数截面的逐项模p量
+
+R806(23)–(24) 规范化 \(D_{j,1}=\sigma^{34}P_j(x^3)\) 及 \(\nu_{D_{j,1}}=\theta^4\nu_{D_{j,17}}\)。这些系数及有界测度在原固定好素处整。对所有 \(x\in\mathbb Z_p^\times\)，\(x^{-2}\equiv x^{p-3}\bmod p\)，对 \(x\in p\mathbb Z_p\)，后一个正权函数模 \(p\) 为零。故在同一剩余系数扩张里直接有
+\[
+ I_{j,-2,p}\equiv
+ \theta^{-4}\Omega_{p,0}^{\,p-3}(p-3)!
+ [z^{p-3}]D_{j,1}(z)\pmod p .
+\]
+原测度变量没有改变；\(\theta,\Omega_{p,0},(p-3)!\) 都是单位。设 \(L=H_{34}(E_0[p])\)、\(\delta_j=\bar\nu_j\)。结合§10真实103单位指数得到
+\[
+ \mathrm{Cl}(L)[p]^{\delta_j}=0
+ \quad\Longleftrightarrow\quad
+ [z^{p-3}]D_{j,1}(z)\not\equiv0\bmod p .
+\]
+三条 \(j\) 分别成立。这涉及原 \(I_{j,-2,p}\) 的单位性；原 R806(41) 三项的线性和值和外部仍需不同的关系。

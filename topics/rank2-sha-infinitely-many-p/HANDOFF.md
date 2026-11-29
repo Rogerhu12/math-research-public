@@ -12,7 +12,7 @@
 
 ## 实际同步与环境
 
-- 最新实际pull --rebase：公开01:30:39 UTC/main c915f02e6466512870561421884a89c3a6f90813（2026-11-29），私库01:28:16 UTC/main 035c57ca78a0d1dfe2c2d0f728cd11f52cc3bf17（2026-11-29）。
+- 最新实际pull --rebase：公开01:34:40 UTC/main fbf35b23e7b326c7b82fa4a42544a947605aab77（2026-11-29），私库01:33:14 UTC/main 451f1ab1db28d6a2428da78fce8264331a65160d（2026-11-29）。
 - 四README blobs依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff均空，QUEUE认领保持。
 两库blob:none/depth1/sparse；public检出本题及.github/workflows，private检出README/QUEUE/本题README。.git指工作区rank2-{public,private}-git-metadata-20261128-persistent；勿手删packs/metadata。写文件先临时全写再原子替换。磁盘曾反复暂满；只清过本会话经逐SHA相同的恢复检出副本，独有备份保留，index.version4仅压索引。最新失败的index-pack未计pull成功，空间恢复后已实际重拉。API不等于pull，恢复记录见[notes](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 
@@ -42,11 +42,11 @@ strict余秩s−1，s=2+t；fullSha无限的t为正偶数。有限⇔strict当�
 
 ## 原Prym与负二分支：R1076
 
-[§§1–10](results/R1076-original-shadow-prym-torsion-and-local-readers.md)：
+[§§1–11](results/R1076-original-shadow-prym-torsion-and-local-readers.md)：
 原两轴三杯=同一原shadow；真循环Prym保Artin/厚点，new/old正交给唯一读者。临界AS尾S^p−S=U^e，全属饱和迫紧型，但P_special→尾乘积次数p^(g−1)须保。
 同一好p：原AJ_p非零⇔正密度惰性r同一原非零p初级shadow，保v_p(r+1)=a及两CM线。原B/F极化及Miller给原ν虚拟单位；正/负轴由U₂/U_(p−2)读取。临界尾χ不等AJχ²/χ⁻¹，不能代非零。
 δ^c=ε/δ反射给联合核hδ、像一条坐标轴；完整Selmer奇偶给正轴⇔hδ偶。真F_n→L_n范数构造同一103–ν_j Soulé类，首层|G|/(103²−103)倍eδu₁。eTNC+Robert范数及5↔103交换给整格=Fitt(Clδ)Uδ，故原模p类及正位非零⇔hδ=0。
-尚未给无穷p的hδ=0或原Qp矩非零。**即使负二I无穷p非零，原几何/103非零比例及返回E17 fullSha的比较仍未付。**旧Kriz跨权已条件化，不能拼接不同射线/角色。后续整BK、全层原Fourier/真正固定域迹正逐条核发；有限非零近似不能代极限非零。
+§11整BK对数格恰p²O d_j，hδ=0等价原[z^(p−3)]D_j1非零modp；没有弱化为任意Qp非零。尚未给无穷p的hδ=0或原Qp矩非零。**即使负二I无穷p非零，原几何/103非零比例及返回E17 fullSha的比较仍未付。**旧Kriz跨权已条件化，不能拼接不同射线/角色。后续整BK、全层原Fourier/真正固定域迹正逐条核发；有限非零近似不能代极限非零。
 
 ## 固定族与不可重开的旧门
 

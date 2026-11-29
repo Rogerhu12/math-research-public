@@ -533,3 +533,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1073§46：原倒数读者的真δ三轨与邻接边界
 
 原倒数和化为同一真实标记上的Y_n及其Sym^(p−2)三点轨道；保留原函数而非单点导数。§45下一截断不在这三轨张成中，尚不能由已有δ关系强迫它消失。 [同编号全文](../results/R1073-original-reciprocal-truncations-and-delta-branches.md)。
+
+### R1076§11：原负二整Bloch–Kato对数格与固定首层jet
+
+在原普通射线和原de Rham标架内证明整对数格为p²O d_j；真实103首层类非零等价负二矩为单位，亦等价同一固定theta截面的p−3格非零modp。没有把单位性降成有理非零。 [同编号全文](../results/R1076-original-shadow-prym-torsion-and-local-readers.md)。

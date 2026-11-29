@@ -633,3 +633,11 @@ R1073 section 46 actual delta orbit and adjacent boundary非FF后立即实际pul
 R1073 section 46 actual delta orbit and adjacent boundary非FF后立即实际pull --rebase：公共已读7972b341b9bce61ccf28b4559edbb2fa80bf3d95（2026-11-29 01:30:23 UTC），根/本题README diff为空；更新本次未发布提交并重推。
 
 R1073 section 46 actual delta orbit and adjacent boundary非FF后立即实际pull --rebase：公共已读c915f02e6466512870561421884a89c3a6f90813（2026-11-29 01:30:39 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 01:33:52 UTC：R1076§11：原负二整Bloch–Kato对数格与固定首层jet
+
+以未分歧Fontaine–Laffaille的实际扩张逐项核对整格、原p² Euler因子及103/5规范；原首层模p判据与主Sha比较分开记录。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R1076 section 11 integral negative-two logarithm非FF后立即实际pull --rebase：公共已读800e6dc37aa05774d5dff00f08b3b3f8589b7c7f（2026-11-29 01:34:26 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1076 section 11 integral negative-two logarithm非FF后立即实际pull --rebase：公共已读fbf35b23e7b326c7b82fa4a42544a947605aab77（2026-11-29 01:34:40 UTC），根/本题README diff为空；更新本次未发布提交并重推。
