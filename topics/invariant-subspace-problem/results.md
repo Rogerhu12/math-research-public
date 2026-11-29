@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜旧增生理想之外的正时间共同幂分母及全部固定奇阶平方源排除。** [完整同源证明](results/R12-appendix-positive-time-common-power-denominators-outside-old-ideal-and-odd-square-exclusion.md)：同一递归Rε保F/全旗quasi/范数逼近S及精确距离||RεS||；真实有界头运输、未来删头预算和原线性N移动尾幂给所有固定t≥0,k≥0的平方分子矛盾。完整保carry/共同域/未知分子范数，范围限于这次实际选择及列明因子，不推广任意F或未知普通旗商。
+
 - **2026-11-29｜unit1⁴零点叶仅其邻点具有半权。** [完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-leaf-unique-half-weight.md)：假定第二half，原mean的准确omit平方值先付b±½，再由四独立原节点grad迫b²=5/4；第五条迫b²=25/16，矛盾。保所有邻边/差值零、两权±½及∞至其实际排除处；故另三活跃点的β均非零，剩余零叶三角仍开。
 
 - **2026-11-29｜unit1⁴零点叶的全部缺边路径排除。** [完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-leaf-forces-active-triangle.md)：零点邻权½；若余三点缺边，原节点梯度迫第二half及相反两权，真实最高极式整除与完整各向同性三点分类导向两个三次笔。显示泛函对全部共轭根排除所需二重根，故余三点必须成三角、全Gram秩5，零点避开完整C6六根。保全部权/scales/∞；剩余zero-leaf triangle仍开。

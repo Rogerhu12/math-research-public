@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-zero-leaf-unique-half-3235-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-outside-B-positive-time-root-exclusion-3240-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -129,7 +129,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 [同W首位域与正定来源能量](results/R271-appendix-same-w-first-block-domain-and-positive-schur-source-energy.md)已给Sh∈H iff整个偶块在H，准确费用Γ(u)=sup|〈Ju,JHz〉|²/||Kz||²；原N/Y正则化列的全物理范数不能隐藏该费。W仅付g0∈closure RanK*，续同u的Γ有限性及原1/16输出逆权，不换任意闭包来源。
 
 
-原Haar旧逆/平滑/全旗、外部R、解析右倍数/指定flat排除、全低系数最优线性及长幂指数窗费用均保。新[正时间共同幂范数源与严格理想分离](results/R12-appendix-positive-time-common-power-norm-sources-and-strict-accretive-ideal-separation.md)：对固定非负a∈ℓ²∖ℓ¹，同一全旗quasi R_n∈F在紧正时间窗范数逼近S_a(t)，且R_nS_a(t)∈F。真实nil-head保全部carry，纯尾移动高频有限柱给精确||S(t+h)−S(t)||→2||S(t)||，标量范数连续；B_a=closure((I+X_a)^−1 C′)恰半群norm连续来源，dist(S(t),B_a)=||S(t)||，于是充分大n实际R_nS_a(t)∈F∖B_a。ℓ¹行S为unit不入closureF，成员二分保。谐和B_a即原B；现固定此新实际族求同P平方分子/真实闭根，未称J等于全flat核或完成普通ISP。
+原Haar旧逆/平滑/全旗、解析右倍数/指定flat排除、全低系数最优线性及长幂指数窗均保。a≥0∈ℓ²∖ℓ¹的S_a(t)∈closureF、B_a恰norm连续来源及ℓ¹成员二分保。新[正时间外理想分母的同源奇阶排除](results/R12-appendix-positive-time-common-power-denominators-outside-old-ideal-and-odd-square-exclusion.md)：按固定预算递归选同Rε，P=RεS_a(t)∈F全旗quasi，正时间紧窗范数逼近S且dist(P,B_a)=||P||>0。真实共同域付S_t e^(tH_L)=S_tail；future删头和移动N=2(di+k)+4真尾Ω保全部carry、未知||Y||^N，故全固定t≥0,k≥0的Y²=C^(2k+1)P²无解。只此Rε及明列解析/解析右倍因子、原全H闭根域；不排任意共同flat或未知旗商。已转未覆盖真实平方来源，J=全flat核/普通ISP仍开。
 
 
 [闭平方根的实际gauge分母](results/R12-appendix-regularized-gauge-square-root-actual-flat-denominator.md)已给明确P=RQ与Y，完整C自伴性把PT有界返回PH入原域；奇幂根的R/Q本身也须平坦。继续支付同一未知根的实际GR=RT+Q接口及全C自伴域。R143只有原二阶乘子的该接口，不能把头像反根直接识别为它，也不能把一般平坦源变成分母。
