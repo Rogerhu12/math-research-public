@@ -123,3 +123,5 @@ R801[共反射全阶三Gram与两真硬帽](results/R801-common-reflection-all-o
 R805[原暖能量导槽恢复](notes/2026-11-29-r805-original-warm-derivative-recovery.md)根+finite完整审：原255成功/1失败/512账行、426718727B完整档及原next均保；45.797157986999764成功科学秒、0.006115684000008059失败秒、16.517537841999058归档秒各记。仅用实际两导槽适配tuple索引，原69科学来源/参数/身份不变，76绑定全核；先源与全费，真实请求最后发。尚无接纳/合格壳。
 
 R803[三真实硬帽矩与高度散度](results/R803-three-exact-hard-cap-moments-and-the-self-adjoint-height-residual.md)两审发表：三矩严格保真实两端，非线性高度残差给自伴散度和实际 C²/强范数边界。矩约束与局部式尚未解出全域非零根；硬帽、中央、有限姿态与全t法管仍需共同完成。
+
+R804[真非轴全径有限角块](results/R804-real-nonaxisymmetric-full-radial-spectra-on-finite-angular-blocks.md)旧两审稿实际发表：同一保 j=2,3 真核且 β≠0 的材料路径、两完整无限帽与全部径模，在有限角压缩取得 cJ^(-1320) 谱距。R812 后继已加强部分界；这里与后继均不把有限角压缩冒作无限角物理逆。
