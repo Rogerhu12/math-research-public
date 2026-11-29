@@ -6,6 +6,8 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[M48真实生产入口与完整自然初始输出保存](notes/2026-11-29-M48-production-initial-complete-recovery.md)：20原件3910098B/21create真成功，guard10→actual11，338件95642876B，原318映射不变并全部新原件/副本再核。包含完整247来源command、真正start、初始完整RHS/未接受preJ/全部已有表及当前observer/consumer来源回执；不复制活trace或冒BVP接受。
+
 [连续真查询及完整恢复控制原件已保存](notes/2026-11-29-continuous-query-control-complete-recovery.md)：16完整原件1974095B和manifest的17create真成功，原件/副本再核；guard9→actual10，318件91732778B，原302映射逐对象不变。包括连续全列查询、第二次准确恢复、完整M40两trace/内存核查、旧候补精确请求及五完整分页source-only回执；不改数学验收。
 
 [自然位置选择器修正与canonical真列比较范围](notes/2026-11-29-analytic-natural-position-observer-v2-consumer-v3.md)：observer076e保首/中/末再分配边界槽，所有允许cap均守合同；v3 consumer3088只比较captured列到canonical真目标，不偷认generic provider参数化。25纯selector断言和各compile/help真0，0实际capture/core/oracle调用；旧v1/v2真实历史保留。root全文核完整consumer与selector差异，未付最终p或有限函数导数一致性。

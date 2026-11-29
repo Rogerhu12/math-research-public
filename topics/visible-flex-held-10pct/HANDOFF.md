@@ -1,10 +1,10 @@
 # HANDOFF — Astra-held10-7c4e33ee-20261128
 
-**进行中、未完成。** 接Astra-held10-06bbeb39-20261126。root独占Git/H/log/open/保存，design唯一数值owner，analytic完整严格core查询，tail完整DN/own及确实需要的QR降峰。已登记不重做；不因时间、阶段或缺输入停。历史完整SHA/路径/结果沿[上一H](notes/2026-11-29-handoff-after-continuous-position-and-second-restoration.md)递归。
+**进行中、未完成。** 接Astra-held10-06bbeb39-20261126。root独占Git/H/log/open/保存，design唯一数值owner，analytic完整严格core查询，tail完整DN/own及确实需要的QR降峰。已登记不重做；不因时间、阶段或缺输入停。历史完整SHA/路径/结果沿[上一H](notes/2026-11-29-handoff-after-M48-incremental-start-and-natural-observer.md)递归。
 
 ## 1. 授权、规则与完成门
 
-- 最近实际pull后双README已读锚 `6c6c3bc247d2c63295f47019d2e4936e15140ec5`（2026-11-29 04:17 UTC）。
+- 最近实际pull后双README已读锚 `068eaa52df3ae4c0ef6aab26f63545554848d251`（2026-11-29 04:21 UTC）。
 - 私库03:47:01.955107实际pull已读8dcadd0a5c86b41a51d908fb01ad1ba497814fbf、双README空diff；QUEUE仍本会话/2026-11-29进行中；最迟04:47 UTC再pull。
 - 每结论单push；每push前pull/rebase核根/题README，只读差异立刻执行并记锚；两库至少每小时pull，NFF立即循环不force。PAT只CLI。H<10KB/单MD<100KB/课题<200MB。§15科学数组不进Git/Release；§12不加审批/重复门；§16新agent明确gpt-6.2-astra/ultra/forknone。API403不换端点，CLI Git正常。
 - 完成须同完整g/参数/t域闭连通C²嵌入连续族；D=diamF0，H含内点/径≥.2D/逐点固定；不对齐δhold≥.1D、全E3 δE>0、全时reach≥.03D、全域全时metric≤1e−6；同g空间/频率/时间精化至机器或求解容差、多t小网格、明确严格存在差距，再提高比例。两δ可异时；λ<1/有限pair/条件命题不算。
@@ -15,9 +15,7 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129，独占070
 
 旧32244工具join仍未知，最后03:50:59.447039/176次门RAM1275224064未过，无child/observer。原command4cb7/236绑定和原2899943876B门未改；[精确请求](notes/2026-11-29-design-M48-old-gate-revocation-after-transport-loss.md)d4ec6c86已真实fsync，receipt e5083f72，准确nonce每轮/exec前读取，不冒已消费/已关闭。后继实际启动有自己的来源和预算，旧未接受状态不晋级。
 
-前M48 a端口因N512≤4×48×3真拒，b按原while倍增N1024，于03:24:04.887304 owner真0；全部48模式port e60ad295…且参数/cut/前40模式和slopes实际逐字同。原toolhandle未保，不能冒新tool0。原3GiB分段候补12413准确nonce撤销/fe8fc7真4无child；独立b据旧真实峰改1GiB过程+512MiB工程门、非峰保证，后继BVP原预算未改。
-
-完整old I121/J121×40：27197真0，27.3831s/203376KiB；完整new I145/J145×48：96339真0，36.0293s/262352KiB；全transfer50195/83859d真0，03:35:13.738965/58.9224s/326308KiB。全部1579旧节点、全物理quintic/参数/scale/共同mean/参考补偿系数1保持；102×4640完整六jet实际门通过，不作连续证书。transfer dc557266…/initial3fdb8bd1…，明确accepted_bvp=false。λ=.256、tol2e−7、RHS8、原BC/metric门均不改。
+前M48 N512因原分辨率门真拒；b按原while倍增N1024后全port e60ad295真0，前40模式及slopes/参数逐字同。完整old/new initial与transfer三原owner均真0，全1579×145/p48/scale47/C-order initial3fdb、transferdc557；102×4640六jet/共同mean/参考补偿系数1保。完整原件已v9保存，旧候补12413准确撤销真4；不是accepted或连续证书，全部来源沿上一H与原notes。
 
 [已结束M40内存只读核查](notes/2026-11-29-design-existing-M40-nonlinear-memory-observations.md)：29RHS/8BC与295样本，RHS最大样本364736512B，不是瞬时峰；原1GiB nonlinear保持。
 
@@ -47,7 +45,7 @@ center v2 5750/250278真0，全41列归一化残差norm≤6.71957141479e−13，
 
 ## 5. 恢复、保存与执行卫生
 
-[最新完整保存](notes/2026-11-29-continuous-query-control-complete-recovery.md)当前318件91732778B/第10版/index49355220…。本次16原件1974095B及manifest共17create真成功，guard9→10，原302映射逐对象不变；全新原件/副本再核。新增连续全41列查询、第二恢复、M40完整两trace与内存核查、旧32244准确请求、五完整分页来源回执。此前v9完整M48两initial/全lift及全部408/34/35/69位置后验均保留；不作BVP接受。
+[最新完整保存](notes/2026-11-29-M48-production-initial-complete-recovery.md)当前338件95642876B/第11版/index0be26417…。新增20原件3910098B及manifest的21create真成功、guard10→11，原318映射逐对象不变，全原件/副本再核。含71434完整command/真实start与原自然初始RHS/首preJ/全表/规则、三个新source-only回执和两完整清单；初场不冒最终接受。v10全连续查询/第二恢复/完整M40两trace与五分页准备、v9完整升模及408/34/35/69后验均保留。
 
 scratch暂存ENOSPC已实修：64件已成功上传的副本逐SHA移至ROOT/completed-recovery-staging-relocation-20261129-a，旧path仅保symlink，原科学数据/活任务未动；释放26515978B，receipt92fa3f5…。后续全部大暂存放ordinary，不再占scratch。失败的新稿0B已告agent准确重写，没冒已执行。
 

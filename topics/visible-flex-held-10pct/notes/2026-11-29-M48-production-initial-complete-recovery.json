@@ -1,0 +1,21 @@
+{
+  "schema": "held10_complete_original_recovery_increment_v11",
+  "completion_receipt": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/library-preservation-M48-actual-start-initial-20261129-a/completed-saving-receipt.json",
+    "sha256": "f6ed2ec8783a24f18f31fda7be20b0b3dac9dd20266731f85772abc7727cb35d",
+    "bytes": 671
+  },
+  "completed_utc": "2026-11-29T04:20:09.441206+00:00",
+  "actual_creates_succeeded": 21,
+  "new_original_count": 20,
+  "new_original_bytes": 3910098,
+  "all_new_original_and_uploaded_copy_hashes_verified": true,
+  "actual_index_version": 11,
+  "prior_318_mappings_unchanged": true,
+  "total_original_count": 338,
+  "total_original_bytes": 95642876,
+  "index_sha256": "0be264178f9f014bd7726d170632378e5b307b907230478be4e44435e2ece0ab",
+  "index_replacement_receipt_sha256": "39930c548fb321461b283287dff8fca0cf4299cc7f76f4345a629314daa3d697",
+  "manifest_sha256": "560b1fa0d0db0362736c7dbf51b53fc073ff053bb9006f882d55b9a2557f4c8b",
+  "all_local_metadata_applied": true
+}
