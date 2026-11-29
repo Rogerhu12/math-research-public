@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-kappa-zero-first-3829-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-two-pair-U0-neighbor-differences-3830-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；单半全图/211pa2特殊Z已闭；2+2 U0的S/η(1−η)/h/k原单位，另U J支保。[三邻nκ0全14原/Phi-Euler首试](notes/2026-11-29-three-neighbor-nzero-kappa-zero-all-original-Phi-Euler-Sylvester-first-8542-input.md)：完整四点N/P与mean、真N逆、同m三节点/三矩/零点N全部先成，固定一个Sylvester/第一adj列及14实际分母回乘；120s/1G/135，数学首次待返，非常数仅必要纯r。λ=−μ另一支继续。
+1. rankH4余211/1⁴；单半全图/211pa2特殊Z已闭；三邻nκ0全14/Phi-Euler首试3829待实际、λ=−μ续原恢复。[2+2 U0同块邻值差](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-equal-internal-edges-same-block-neighbor-difference-units.md)：原两斜率F/G与weighted T用三级普通组合返8ABδ³，回真C/H差付UA−UB/UC−UD；不倒η+1/η+3/3η−1/3η+5/v，保跨块碰撞。U0的S/ηδ/h/k及原Kunit/U J另支范围保。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

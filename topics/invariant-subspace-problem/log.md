@@ -635,3 +635,9 @@
 - 固定先全来源后唯一Phi/Euler Sylvester，Bareiss实际整除及第一adj列回所有14分子和实际分母；只sRH0G0(3−R)/真Ndet旧支持剥除，保未付首项/重数及非常数纯r余层。
 - 新增课题外 .github/workflows/invariant-subspace-8542-nzero-kappa-zero-phi-euler-first.yml，只触发本题3829请求；真实部分checkout/pull/README比较后不可变调用，120s/1GiB/外135，实际版本与小回执。
 - 源与输入由真实原模型新增，旧AD0/仿射/单半成功与69失败不重算；具体实现错误保失败并另记修复尝试，未返数学不换目标/补时；继续λ=−μ与2+2原图。
+
+2026-11-30 05:00 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- U0完整真节点斜率F/G与原weighted T保同点；w=2Akz/h只倒已付h。三个显式普通链E0/EA/EB含参数关系误差，全部旧单位分母。
+- 最终R=8AB(η+1)δ³及AvR−8ABδ³E0=8ABδ³，全旧字面单位目标；η+1/η+3/3η−1/3η+5/v均未反演，全部厚度保。
+- 原C/H两节点差将F/G明确回UA−UB；T用τC−2τH−2Pw−mEw/(2g³)与完整mean恢复误差，同一原商付UA−UB，对称付UC−UD。
+- 纯推源5fa77683/8708B/SHA8747c50e，0数学执行；只U0两个同块差，跨块碰撞、整个2+2及U J另支继续，不称全图闭。
