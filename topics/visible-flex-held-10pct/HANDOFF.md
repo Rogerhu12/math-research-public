@@ -8,7 +8,7 @@
 
 私库QUEUE认领已提交/读回bcba8eadc56ebae21d4c3a5311c2940dfbe8fb2a：进行中（Astra-held10-f9f458c8-20261129 / 2026-11-29）。12:31:04 UTC真实私库pull至5f8c42b46764ecf1373acfd361b272fb523bb660，README diff为空（blob 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a）、QUEUE核同。私工作树/workspace/library-files/held10-f9f458c8-private-sync，gitdir为同层held10-f9f458c8-git-storage/private.git；旧d648f55不重推。
 
-13:26 UTC起执行器再次失联；私库13:31:04起、公库最后真pull满一小时后，每小时实际pull有客观缺口。API规则/QUEUE快照不算pull；恢复即两库pull --rebase。15:08 UTC备用核读public 3adf17f6ed149038bc38aa790f365cc4950c79ad、private 2fb42ba1e29869b215851b1e8109dbb8b54909e7，三README同上述blob，QUEUE保持。
+13:26 UTC起执行器再次失联；私库13:31:04起、公库最后真pull满一小时后，每小时实际pull有客观缺口。API规则/QUEUE快照不算pull；恢复即两库pull --rebase。15:12 UTC备用核读public bc869d211be0ee7353ce54c31922bfbabba04646、private 2fb42ba1e29869b215851b1e8109dbb8b54909e7，三README同上述blob，QUEUE保持。
 
 公工作树/workspace/library-files/held10-f9f458c8-public-worktree，gitdir为同层held10-f9f458c8-git-storage/public.git；/workspace/scratch/f9f458c83d56/math-research-public是其symlink。两次宿主unavailable时使用根§8小文本connector，不冒充pull；只迁移/恢复本会话目录。子代理依根§16用gpt-6.2-astra/ultra/fork none。H<10KB、单MD<100KB、open尽量<30KB、题<200MB；可再生数组不入Git/Release，令牌仅CLI。
 
@@ -38,11 +38,13 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129。
 - [R117](results/R117-uniform-material-jets-and-inlet-of-plain-gap-anchor.md)真证旧严格.256/M48与普通48项核整圆同材料F<4.243047e−10/Ft<6.354090e−8/Ftt<1.147592e−5、原入口投影差<7.071745e−8；不转移到M24冷场，也不冒全径向BVP已解。
 - [R118](results/R118-equatorial-distance-after-reflected-column-insertion.md)证整像距≥min(平面核心距,h+r)，同场帽Z≥r。D*=2.84/r=.0852时全柱.398或.402过定量门；选定柱后固定整个g，仍需未插柱全reach/新完整D。
 - [R119](results/R119-three-compact-normal-radius-gap-cores.md)真BigInt全角核A同G/M48有.0935<ρ<4.872，B G=.1422/M24有.1047<ρ<4.882，C G=.141/M24有.1197<ρ<4.668；全物理参数和原8192正性门已付，径向/尾未付。
-- [R120](results/R120-slower-positive-ramp-and-certified-first-cycle-diameter.md)另改真实上行峰速.45→.36、参考段长×1.25，位移不变，峰加速度×.64；原下行/短桥不变，δ仍自由。δ≤.069/.075时，六段+镜像+全柱.402的连续直径上界2.747205757/2.807597477；桥尾和跨组件点对另付。B核配新profile独立原全BVP入口已发布，实际启动待核。
+- [R120](results/R120-slower-positive-ramp-and-certified-first-cycle-diameter.md)另改真实上行峰速.45→.36、参考段长×1.25，位移不变，峰加速度×.64；原下行/短桥不变，δ仍自由。δ≤.069/.075时，六段+镜像+全柱.402的连续直径上界2.747205757/2.807597477；桥尾和跨组件点对另付。B核配新profile独立原全BVP已真运行，见下。
+
+[R121](results/R121-mode-independent-support-density-budget.md)以连续对偶积分真证：ρ∈[.0852,4.8]且a1≤.1238时任意模数G<.142938459，不能保旧.142959706；a1≤.1235则G<.142658034。仅此母核窗口约束，支持改a1/G或真实径向轮廓，不作全BVP不存在结论。
 
 ## 正在执行与下一步
 
-Slow36+B独立入口held10-slow36-gauge.yml：保δbase=.0645，先直接G=.1422/全部24核的原401节点cold；失败保真实场，再同新profile从Gwarm继续。原DN仍δ自由、真返回才冻结g/首fixed。源码准备不作完成；所有旧job保持原head。
+Slow36+B run46276621039/job141389201089（head ec0915db8a59689492225c0256845e69e8e6fd73），原依赖/三个CLI/物理恢复成功，15:09 UTC科学step6运行。入口held10-slow36-gauge.yml：保δbase=.0645，先直接G=.1422/全部24核的原401节点cold；失败保真实场，再同新profile从Gwarm继续。原DN仍δ自由、真返回才冻结g/首fixed。源码准备不作完成；所有旧job保持原head。
 
 S58 run46256332689/job141325665545与S36 run46261793947/job141342917886在14:58 UTC仍为原全科学步骤，未见内部新接受回执；不重启或取消。
 

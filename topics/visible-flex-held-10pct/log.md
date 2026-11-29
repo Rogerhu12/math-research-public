@@ -331,10 +331,19 @@ q20续算run46275715895/job141386404967已于14:58:06 UTC真启动，9件原长/
 发布前API核读public 01ae606589b1319f203773d68465bd79d8cdaf13，双README blob同前，未计作实际pull。
 
 
-## 2026-11-29 15:08 UTC — 启动R120+B真实独立全BVP链
+## 2026-11-29 15:07 UTC — 启动R120+B真实独立全BVP链
 
 专属slow36 workflow/原CI --slow36绑定R120准确六段profile、R119 B全部24物理核。保base δ=.0645，先从原完整401节点seed直接求G=.1422；若原域/原全BVP失败，保真实初值和返回，再在同一新profile中从Gwarm继续。所有物理控制、全state/mean、原21回溯、RMS/BC/metric门均不删；真DN设计δ自由，接受后才冻结最终g，并实际首个radial2/tol1e−7 fixed。专属入口使TARGET=.1422跨真实execv保留，源记录另含共用first_fixed_actual.py。旧三个job不可变head未动，旧workflow未触发。
 
 发布包含原Python编译/三个原CLI --help及每50分钟实际pull规则检查/读头记录；完整暂存字段3天artifact，Git仅代码参数标量。没有以启动入口冒称BVP/尾/闭图接受。
 
 发布前API核读public 3adf17f6ed149038bc38aa790f365cc4950c79ad，双规则blob同前；未计作实际pull。
+
+
+## 2026-11-29 15:12 UTC — R121连续密度对偶与真实slow36启动
+
+[R121](results/R121-mode-independent-support-density-budget.md)由真实normal密度的平均值、第一Fourier矩和两轴支持差，导出任意模数/任意偶三重C²核的连续对偶。准确λ=44631/100000、μ=21977/1000000把正部符号化为三次多项式，三个根有向隔离、根式/arcsin严格尾及Machin π界实际在V8返回。在ρ∈[.0852,4.8]中，a1≤.1235/.1238分别迫G<.142658034/.142938459。不是有限网格优化回执，不是全BVP无解；它解释为何应换a1、G或真实径向轮廓。Node包装与原生全场未由此声称执行。
+
+Slow36+B真实run46276621039/job141389201089，head ec0915db8a59689492225c0256845e69e8e6fd73：官方准备步骤与原物理chart/port/native恢复已成功，15:09 UTC现step6实际design及后续full DN运行。当前五个独立科学job在执行，仍无新完整闭族接受回执。
+
+发布前API核读public bc869d211be0ee7353ce54c31922bfbabba04646，双规则blob未变；未替代实际pull。

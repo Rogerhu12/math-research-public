@@ -311,3 +311,5 @@ R86 后续实际入口：[当前CLI修复与真实完整构造器](notes/2026-11
 - [R119：同G较小最大曲率半径及两条24模新输入](results/R119-three-compact-normal-radius-gap-cores.md)：完整有理系数、真实全角整数证书与原正性门；只证明具体核心几何。
 
 - [R120：上行峰速.36的真实profile及首六段直径](results/R120-slower-positive-ramp-and-certified-first-cycle-diameter.md)：准确六段参数、加速度下降36%、连续盒完整首周期点对界；桥尾另付。
+
+- [R121：不依赖模数的支持差与曲率半径预算](results/R121-mode-independent-support-density-budget.md)：连续密度对偶、三次根隔离与严格积分；排除具体母核参数窗口，非全问题障碍。
