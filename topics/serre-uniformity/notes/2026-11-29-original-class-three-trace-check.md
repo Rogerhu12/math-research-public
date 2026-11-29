@@ -13,3 +13,7 @@
 2026-11-29T01:38:14Z：超过API所示reset后再次向同一源码dispatch，仍返回用户core限额403，未创建run。继续纸证；按根规则2/13准备仅限本源码及本workflow路径的push入口，保持只读与源码摘要检查。
 
 2026-11-29T01:41Z：API读取恢复后，固定源码的POST dispatch明确返回 `Resource not accessible by personal access token`（HTTP403），此令牌不能手动dispatch。按已授权的仓库workflow写入和根规则2/13，新增main上仅匹配本workflow或本源码的push触发；push时source_commit严格取github.sha，手动入口仍按输入提交。源码与摘要未变，不增加权限、外部上传或输出保存。新入口推送后只执行这一完整证明表。
+
+## 实际完成回执
+
+公开 Actions [run 46212590954](https://github.com/Rogerhu12/math-research-public/actions/runs/46212590954)，[job 141189401610](https://github.com/Rogerhu12/math-research-public/actions/runs/46212590954/job/141189401610)，2026-11-29T01:44:55Z–01:45:05Z **success**。source/head commit 均为 `c348e706987136d14068f26f1a3324dca4fa1938`；脚本 SHA-256 `b9b17dfa0198a90ffcbccab55ca5dfbf3239bcd1ad957ef10a2c6f42b4d6397f`。规范 JSON 的 SHA-256 为 `d05a2959ae6212090cf813ae6ba2eee79e7063517f8552a69017c7354c098f95`；输出为完整界 `8788`、判别式 `16`、`survivors=[]`，断言通过。只读取公开job日志，未在本地执行数学程序；可重算JSON仅在Actions日志，不入仓库或Release。

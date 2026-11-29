@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：4bd2383c709da36c2f84fadf9143364af7e7aa4d**（2026-11-29T01:44:42Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：9003a322c4dc96ecd200a1400b6426982c08b0f3**（2026-11-29T01:57:30Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 会话环境曾失联及磁盘满，已保全候选并将本会话partial clone移至/tmp；原路径仍可用，全部经过沿log。root管main，代理只写candidate；数学程序仅公开Actions，本地只文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，非快进立即rebase重试。
 
@@ -40,9 +40,11 @@ R1271全模2为S3，反圆分三次导子仅1或2且保单位像；纠缠分母�
 
 [R1285](results/R1285-original-fixed-Heegner-full-symplectic-two-p-model-and-Tate-norm.md)虚二挠h1五域−11/19/43/67/163有同一F严格辛F[2p]≅固定A_d[2p]；Δ_F=−d³B^(2p)、N_F=d²radB。完整S3域固定为导子二环类域；分裂分母ℓ≥(d+1)p²−2p+1，非整和惰性分母仍开。
 
-公开Actions：原手动源ab72100a05c6636a7bd054c7e4ab3adc781b8eb5；两次API限额后，01:41Z手动dispatch明确因令牌权限返回403，未创建run。已改本workflow/源码两路径限定的main push入口，保持contents:read、源码摘要和精确git提交检查；此次推送将执行新完整p≤8788十六域表，见[记录](notes/2026-11-29-original-class-three-trace-check.md)。等待真实run回执，纸证已登记。
+公开Actions已成：run46212590954/job141189401610，source c348e706987136d14068f26f1a3324dca4fa1938，01:45:05Z success。完整p≤8788、16域、survivors=[]；源码及certificate完整SHA256沿[R1282](results/R1282-original-quartic-Cartan-character-and-all-class-three-quotients.md)与[回执](notes/2026-11-29-original-class-three-trace-check.md)。原手动API限额及权限403已记录，以获授权的路径限定push入口完成，不重跑。
 
 [R1287](results/R1287-original-fixed-Legendre-unit-line-and-first-lift.md)：五个固定S3域H中Cl(H)[p]=0；Minkowski给三次域h≤28，实际CM单位用范数/判别式界排全部p>37指数例外。故原有序交比[x_F]=c[x_A]、[1−x_F]=c[1−x_A]，唯一同一c∈Fp贯穿六标记及三p位。真实l(u)=(u^p/σu−1)/p给Tr(z^p l(x))=−Σz^i/i及首提升的精确仿射线；保c=0、b=0和trace退化，不能由模p²同余推出CM。
+
+[R1288](results/R1288-original-fixed-Heegner-Gaussian-disks-and-denominator-Kummer.md)：同一有序Legendre梯度给实际原Cartan粗盘，p≡7(12)的Gaussian只准x̄=1/2及一种quartic twist；除b≠0且Trb=q_p(2)=0外，每个固定d,p至多一粗盘，未排盘内点。c≠0时固定L=H(A[p],√[p]x_A,√[p](1−x_A))约束−1/＋1分母，比例1/p及(3p−2)/p²。c=0且有全裂q=kp+1、3^φ(k)<q<p²时以真4p迹/CM域排；不假设小q总存在。
 
 ## O4：actual格、完整MW和指定CM盘
 

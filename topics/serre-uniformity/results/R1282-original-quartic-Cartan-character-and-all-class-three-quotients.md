@@ -1,6 +1,6 @@
 # R1282：四次 Cartan 特征与全部一模三素数的类数三商域排除
 
-日期：2026-11-29。会话：Astra-serre-24b8836b-20261126；o2_gaussian_resume。
+日期：2026-11-29。状态：**已证明（中间进展）**。会话：Astra-serre-24b8836b-20261126；o2_gaussian_resume。
 
 设 $E/\mathbf Q$ 非 CM，$p>37$，$p\equiv1\bmod3$，原实际模 $p$ 像为非分裂 Cartan 正规化子，$K=k_N$ 为商二次域。则
 $$
@@ -86,3 +86,7 @@ $$
 随文精确整数脚本对所有素数 $37<p\le8788$ 中 $p\equiv1\bmod3$、在对应 $K$ 惰性者逐一检查，并按 $p\bmod12$ 使用平方或四次的原必要式。它逐行从范数方程求 $T,Y$，在全 Hasse 区间枚举整数，保留 $q=p$ 与 $q\equiv1\bmod p$ 例外，输出每个见证后的完整余集及规范 JSON 的 SHA256。有限范围来自 (QT.5)，不是一次有限采样。对变化的更高类数，这里尚无同样的统一结论；本结果也不处理类数一域上的非整 $j$ 曲线。
 
 来源为 [R2](R2-exact-tate-local-criterion.md)、[R5](R5-quadratic-self-twist-and-inertness.md)、[R15](R15-ramification-splitting-and-cube-numerator.md)、[R21](R21-twelfth-power-signature-and-cm-twists.md)、[R58](R58-ring-class-splitting-and-small-split-primes.md)、[R63](R63-all-prime-classes-and-quotient-discriminant-growth.md)、[R91](R91-unramified-cubic-class-number-three-prime-bound.md) 与 [R1281](R1281-original-square-Cartan-character-and-class-three-exclusion.md)。独立精确核验源码为 [R1282_public_class_three_quartic_trace.py](../scripts/R1282_public_class_three_quartic_trace.py)。
+
+## 5. 公开完整计算回执
+
+公开 Actions [run 46212590954](https://github.com/Rogerhu12/math-research-public/actions/runs/46212590954)，[job 141189401610](https://github.com/Rogerhu12/math-research-public/actions/runs/46212590954/job/141189401610)，2026-11-29T01:44:55Z–01:45:05Z **success**。source/head commit 均为 `c348e706987136d14068f26f1a3324dca4fa1938`；脚本 SHA-256 `b9b17dfa0198a90ffcbccab55ca5dfbf3239bcd1ad957ef10a2c6f42b4d6397f`。规范 JSON 的 SHA-256 为 `d05a2959ae6212090cf813ae6ba2eee79e7063517f8552a69017c7354c098f95`；输出为完整界 `8788`、判别式 `16`、`survivors=[]`，断言通过。只读取公开job日志，未在本地执行数学程序；可重算JSON仅在Actions日志，不入仓库或Release。
