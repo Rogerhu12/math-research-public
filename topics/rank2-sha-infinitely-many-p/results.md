@@ -83,3 +83,6 @@
 
 
 **R1082 固定CM椭圆曲线与真实Frobenius图已证明**：原完整好 r 读数已写成同一固定 CM−43 曲线 B 上的真实 Frobenius 图；整 Hom 饱和、两轴刚化、非可分度 r 和全部真实退化保留。单条图存在不推出完整和非零。 [完整证明](results/R1082-fixed-cm-elliptic-curve-and-frobenius-graph.md)。
+
+
+**R1082 固定三维簇上的原导出Chow类已证明**：固定 E×B×B 上的实际投影图周期，其 AJ 指定收缩等于 res b_q；真 unsigned q 范数在 Chow/p 以 2−4+2 消失。只断言 signed 类不变，不把 Chow 不变误作整下降。 [完整证明](results/R1082-fixed-threefold-and-derived-chow-cycle.md)。
