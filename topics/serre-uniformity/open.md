@@ -46,9 +46,11 @@ R1234/36原K4经完整高半成为 $T_N=\sum_{r\le s\le N}A_sB_r$ 的显示unit�
 
 [R1289](results/R1289-original-Fourier-companion-low-pole-and-Cartier-square.md)：在原e=0时，实际旁列n₀的极阶p−2给n(z)=−v/3+δ³[T]≤2N+1/(12v)；真三挠平移及已付三个Cartier零允许第四端换成nθ₀。唯一有界原函数A=u²C_A/(1+X)^N，deg C_A=N−1且0/−1/最高系数皆单位；K₄=−3δu*/α·[z^(N−1)](1−z)^(2/3)C_A(z−1)H²。第四端零恰第二个指定极界原函数存在，尚未排其存在。
 
-[R1294](results/R1294-original-two-Fourier-jets-on-one-Catalan-row.md)/[R1296](results/R1296-original-Racah-half-step-derivative-and-forcing-at-the-marked-zero.md)：原两jet同Catalan行；RG=λ_NG、(R−λ_N)H=F，F(s)=−(G(s+1/2)−G(s−1/2))/(24As)。真中格全unit，e0⇒F(1/4)unit，但H(1/4)仍待；全部递推和相对尺度沿文，不以Gram/forcing替代第四端。
+[R1294](results/R1294-original-two-Fourier-jets-on-one-Catalan-row.md)/[R1296](results/R1296-original-Racah-half-step-derivative-and-forcing-at-the-marked-zero.md)：原两jet同Catalan行，真实半步F=−(G(s+1/2)−G(s−1/2))/(24As)；中格全unit，e0⇒F(1/4)unit，但H(1/4)仍待。尺度沿文。
 
 [R1301](results/R1301-original-Fermat-full-spectrum-central-resonance-and-character-intertwiners.md)：原半步谱Gβ(1/4)恰单位倍q_N(108β)，首高共振为单位倍β^(2k)。真实D₀嵌入/无穷取商给相邻字符全谱运输，d₁明确Saalschütz单位；e0时K₄恰低前缀和，亦等价可逆邻块的一行扰动导数。完整端点/尺度保留，尚未排q_N(0)=q_N′(0)=0。
+
+[R1303](results/R1303-original-Dixon-spectral-Pade-target-Fermat-cubic-and-constant-Wronskian.md)：原q_(2N)是同一Dixon矩反序；A_*³−A_*(−λ)³=λ及常Wronskian锁全部低谱为a·B_-²。原双零恰H_N²(a)=H_N³(a)=0；a_ell与整谱靶导数unit尚不排指定子式，继续实际过量接触。
 
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 

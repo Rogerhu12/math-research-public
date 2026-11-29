@@ -26,3 +26,9 @@
 - 根核六个原标记、d处e=2及三簇1/2,2,−1；每个有理商的étale好约化、全曲线双正则与单商仅Galois左作用分别处理。核特征d的2/3铅笔唯一及单项式分类、三点评价满射；逐列除实际非零u_i后(n−1)v(u_i)−2v_d(n)>0，整评价行列式排所有三条s反线关系。三个双曲商单列正负部和唯一度二映射。甲板幂等元及Δ迹配对付全部相对秩与CM系数独立。亲读McCallum–Tzermias原文§1仅作循环商/CM背景；未将其小p/Q底结果外推固定K/T，未运行数学程序。
 - 上一条R1301实际CLI推送38b3ae1fed7117134c010d9c9b35f100f8877caa：2026-11-29T03:30:26Z先pull fdb702e41028a894fa3030f607846d9e02d7980e，遇fetch-first立即于03:30:39Z pull --rebase至0640f45e8c982919e5c0988ad3e46dcaf5a6307c后推成功；两次README diff均空。R1302候选blob5a351156928b57668ef38387049e3912ba1385e9仅校正增强→增广；H/open完整前态归档。
 - 本push规则：本地真实pull至 8f2841ce54e9be8b7025cd30aa7d833830c542c7（2026-11-29T03:34:31Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1303 原Dixon谱靶的Fermat三次式与常Wronskian
+
+- 根回读原J.19–28，核三对角双端、真实Wilson反序及全部安全阶乘。核三次商E′的无穷极系数、D L(pO)与p次幂核给a单位；k_z顶极唯一−z，三次水平乘积的−z³及J_z的−z²给指定三次式/常Wronskian。消z²后只余modλ^ell；ODE偶/奇递推分母逐一单位，完整原q_(2N)系数付至ell−1，不借末补项跨首p分母。另核原右块正交泛函、两个矩行列式恒等及e/K₄等价；未把整靶导数单位当短谱导数，未运行数学程序。
+- 上一条R1302实际CLI推送493ad23450cc84314fb5c9828a32ca1a39be18ad，2026-11-29T03:34:31Z真实pull至8f2841ce54e9be8b7025cd30aa7d833830c542c7，两README diff空，首次推送成功。R1303完整候选blob0e9e72a33bfaade17d5c82f848bf54f1fe527962全文核通过；H/open完整前态归档。
+- 本push规则：本地真实pull至 299f5da6fe2b4e3991c2b118b93ec0c42c5e8bb1（2026-11-29T03:45:20Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
