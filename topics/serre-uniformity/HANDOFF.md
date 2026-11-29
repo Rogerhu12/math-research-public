@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：8e8c15d2fd2af6b4f284f265c7bf7f4f81b5609f**（2026-11-29T01:11:00Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：a720c445dbd6c9f78f4d45d3f30f766a91043870**（2026-11-29T01:13:48Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 23:26UTC执行环境失联，候选blob保全，既有公开publisher真pull/rebase/push未改边界；23:37重建blob:none/depth256部分clone并恢复CLI。23:56UTC pull因workspace磁盘满失败，保全未推R1252 patch后仅搬本会话副本到/tmp并保持原路径；候选仍存workspace。所有回执沿log。数学程序仅公开Actions，本地只文本/git/metadata；root管main，代理candidate。新代理gpt-6.2-astra/ultra；每结论即推，非快进立即rebase重试。
 
@@ -35,6 +35,8 @@ R1271：p≡1(3)全部原异常曲线模2为S3，L/k₂反圆分三次仅准导�
 [R1276](results/R1276-original-entangled-small-class-numbers-and-good-reduction-support.md)纠缠任意j排h2,4；R119的分歧q≥p²+4与完整小类数表冲突。整j的883、907由完整M({d})空集排，故h≥5。较大变化域未关。
 
 [R1277](results/R1277-original-odd-two-division-discriminant-and-dyadic-inducing-field.md)奇d₂迫k_N=Q√(−m)、m为|d₂|奇因子且3∤m；同一Q8诱导域的二进指数由DFV排3。虚二挠类数1/3的另一Gaussian候选经原可变四次CM参考、R40小理想检验全排，任意j自动纠缠；整j这两类全排。非整j及一般k₂继续。
+
+[R1281](results/R1281-original-square-Cartan-character-and-class-three-exclusion.md)：λ²的真实p外无分歧及一次p惯性取向给μ((α))=α²；同一次二次扭使全部q≤23及p好，纯q³主化迫整数S₃(a,q)≡±Trα。十六域的完整Hasse迹表排尽：p≡1(12)时h(k_N)≠3；p≡1(3)且纠缠时h(k_N)≠3；结合R1277得到虚二挠h(k₂)≠3，均允许非整j。不把此结论扩至全部更高类数或p≡2(3)。
 
 ## O4：同一actual格、完整MW与指定CM盘
 
