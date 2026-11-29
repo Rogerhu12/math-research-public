@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜两邻剩余图的两条真九次曲线无共分量。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-two-original-nine-degree-curves-and-972-Gram-core-envelope.md)以保头专门化、全部模11带余链及垂线排除证明QQ二元互素；全重数参数包络≤81、归一Gram核心≤972。定义未展开的12阶伴随原投影及deg≤72，保持全部旧单位像和原物理条件，未执行数学。
+
 - **2026-11-29｜simple-B 分歧图的原曲率、交叉配对单位及二重值层。** [完整证明](results/R150-appendix-unit211-special-simple-activity-cusp-original-A1-t-units-and-double-value-layer.md)以同一点两jet常数和完整QQ互素来源支付A1/t，含全部曲率重复因子与∞。h0/k1保持w²0，N(V)给完整一阶修正；不等同旧A分歧，不排整个simple-B图。
 
 - **2026-11-29｜两邻剩余图的原 H 九次曲线及真正首一环境。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-original-H-degree-nine-parameter-curve.md)给H9与真实H_AB差的准确原单位倍数、非零九次最高齐次、ν首一9及已付x首一6。归一Gram核心维≤1，固定ν/x的全厚度长度分别≤72/108；不代表物理位置或临界理想长度，未执行消元。

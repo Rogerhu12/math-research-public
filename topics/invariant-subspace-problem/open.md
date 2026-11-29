@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-simple-B-units-3475-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-two-nine-curves-3480-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；三邻m≠0碰撞全闭/互异插值图、degree3m0/degree4旧图保档。新[degree2真H九次曲线与两个首一头](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-original-H-degree-nine-parameter-curve.md)从同点H_AB差逐项乘回16D²，无新分母。最高齐次ν⁴(ν+2x)³(ν²+4νx+2x²)给总9/ν首一9；x6头−32(ν+2)(ν+4)由K/S6原unit支付。可先free6环境后局部化实际旧unit像，不能倒其norm；固定ν核心含a²/δ²/γ³全厚度≤72（固定x≤108），不计位置/s/轨道。继续其余3H、4Ci、11H/16P/五列物理与D2例外，未执行联合。
+1. rankH4余211/1⁴；三邻m≠0全碰撞已闭、互异插值图及degree3m0/degree4旧图保档。新[degree2两条原9次与972核心包络](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-two-original-nine-degree-curves-and-972-Gram-core-envelope.md)给C9=32D²FA、H9=16D²H_AB差，ν1的mod11六次全Euclid返4并保头，再显式排ν+2/ν+4垂线，故QQ两原式无公共曲线。两9次projective CI全长81，实际旧单位局部化和原商后保a²/δ²/γ³，归一Gram核心≤972，不含位置/s/轨道。固定12×12全Sylvester的伴随定义Rν普通源、deg≤72；尚未计算其行列式/分解。继续其余3H、FS/FD、γ³−G及完整11H16P/五列/残余D2，不宣整空、不恢复旧冻尾。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
