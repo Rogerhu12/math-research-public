@@ -43,3 +43,5 @@ Original R851 nonzero phase-floor waves are not C²; microscopic finite-shift kn
 Next free R862. Do not reopen rigid-arc R299/R302/R309/R317/R319. Continue open until genuine completion; no final for phase reports.
 
 R765 最终94全部源/差异/真实8旧donor工件已独审：17377B原元数据逐字嵌入，34新+8旧范围、三个整ZIP先验、全原费与失败保留，科学1800秒/8次及原87绑定不动。先真实推源，随后仅填实际pull和源提交/UTC发原位恢复单。
+
+R765 源已实际推送 da5ee9083f23e2a2bac42979984b29fe5cf1f701（08:20:56 UTC）；最终94单只填写两实际pull和源提交/UTC四字段。继续原1832变量 f980fcab…、phase .65 的 TSQR [109980,117312)；原87科学绑定、1800秒/8次及60000原费不变。全3个原ZIP核真后才继续，未领取新科学结果。
