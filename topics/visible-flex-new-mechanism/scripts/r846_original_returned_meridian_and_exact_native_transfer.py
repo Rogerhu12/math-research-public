@@ -7,7 +7,7 @@ import numpy as np
 import r732_disk_solver as engine
 import r775_two_metric_solver as source
 import r811_completed_native_object_and_nested_payment as native
-import r842_original_three_returned_parent_and_complete_native_transfer as previous
+import r842_original_three_circle_parent_and_complete_native_transfer as previous
 import r805_complete_angular_position as angular
 import r835_positive_triangular_material_map as gauge
 import r841_true_three_latitude_reference_fields as circles
