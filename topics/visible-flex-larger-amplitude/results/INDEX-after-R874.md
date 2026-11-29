@@ -335,3 +335,5 @@
 - 119：[完整85文件交付](../computations/run119-symmetric-tail-physical-extreme-gram-delivery.json)，66科学、独立对称真实弧和同g0全相极值目标；原18/三冻结/207相21网实际启动，几何结论以实返为准。
 
 - 89：[官方终态与完整实返范围](../notes/2026-11-29-run89-official-end-and-returned-scientific-evidence.json)；16阶段，整Gram6.70087，未返后缀未知。
+
+- 91：[官方终态与完整实返范围](../notes/2026-11-29-run91-official-end-and-returned-scientific-evidence.json)；16阶段，中央Gram4.11040，未返后缀未知。

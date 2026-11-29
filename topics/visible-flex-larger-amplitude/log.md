@@ -319,3 +319,9 @@ Root核官方job及7894B完整原note：source1a7d6bfeae9949f7ceeca2f9b27dfa9aa1
 官方cancelled；16/18阶段至65相low-yaw，整Gram6.700874294756672，四袖约2.14–2.20e−6；未返16/17、三冻结/207末相21网和child退出未知。 root已核官方job、固定原公开回证Git/SHA/字节、逐阶段实数和当前原表；原命令/源参闭包/首双README/PID与完整报告、末态/网身份均见notes/2026-11-29-run89-official-end-and-returned-scientific-evidence.json及其固定原回证。只退休本任务runner行，继续新实际输入。
 
 本条公共Actions真实CLI pull于2026-11-29T11:45:22.065091+00:00至d48b480fac7078bbddd4c28f028a982f160783a1后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 run91-official-terminal-evidence — Astra-larger-e4e2a2bf-20261126
+
+官方cancelled；16/18阶段至65相short-gc，中央外/内2.869006321887121/4.110402553099169，八领口约7.55747e−6；skew原周期3.8538269543882264e−40不授全Gram。未返后缀和child退出未知。 root已核官方job、固定原公开回证Git/SHA/字节、逐阶段实数和当前原表；原命令/源参闭包/首双README/PID与完整报告、末态/网身份均见notes/2026-11-29-run91-official-end-and-returned-scientific-evidence.json及其固定原回证。只退休本任务runner行，继续新实际输入。
+
+本条公共Actions真实CLI pull于2026-11-29T11:45:24.762557+00:00至0feda6e6835047538377559cc2bcc7970bf5a51f后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
