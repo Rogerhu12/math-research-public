@@ -34,11 +34,30 @@ def native(v):
     raise TypeError(type(v).__name__)
 
 
+def finite_record(v):
+    bad=[]
+    def visit(x,path):
+        if isinstance(x,np.generic):x=x.item()
+        if isinstance(x,np.ndarray):x=x.tolist()
+        if isinstance(x,dict):return {k:visit(a,path+[str(k)]) for k,a in x.items()}
+        if isinstance(x,(list,tuple)):return [visit(a,path+[str(i)]) for i,a in enumerate(x)]
+        if isinstance(x,float) and not np.isfinite(x):
+            bad.append(dict(path=path,reported_ieee=str(x)));return None
+        return x
+    return visit(v,[]),bad
+
+
 def jj(v):return (json.dumps(v,sort_keys=True,separators=(",",":"),allow_nan=False,default=native)+"\n").encode()
 
 
 def write(p,v):
-    t=jj(v);f=p.with_suffix(".pending");f.write_bytes(t);os.replace(f,p)
+    clean,bad=finite_record(v)
+    if bad:
+        clean["nonfinite_numerical_fields"]=bad
+        clean["finite_numeric_report_complete"]=False
+        if "status" in clean:clean["status"]="numerical_failure"
+        if "success" in clean:clean["success"]=False
+    t=jj(clean);f=p.with_suffix(".pending");f.write_bytes(t);os.replace(f,p)
     return dict(path=p.name,bytes=len(t),sha256=sha(t))
 
 
@@ -88,6 +107,15 @@ def stage(job,family,prm,sp,design,z,parent,num):
           parent=None if parent is None else parent["point"],phase_knots=phases.tolist(),
           phase_rows=[] if actual is None else actual["rows"],phase_columns=[] if actual is None else actual["columns"],
           field_npz_bytes=fn.stat().st_size,field_npz_sha256=sha(fn.read_bytes()),elapsed_seconds=time.monotonic()-start)
+    rec,invalid=finite_record(rec)
+    if invalid:
+        rec["nonfinite_numerical_fields"]=invalid
+        errors.append(dict(where="actual fitted or independently measured numeric field",type="NonFiniteMeasurement",
+                          message="Unrepresentable entries are individually null with original path and IEEE class."))
+        rec["status"]="numerical_failure";rec["error"]=errors
+        rec["score"]=score=1.e8
+        for name in list(rec["extrema"]):
+            if rec["extrema"][name][0] is None:del rec["extrema"][name]
     report=write(out/("stage-%02d-return.json"%num),rec)
     short={k:rec[k] for k in ("stage","level","family","design","status","error","score","extrema",
                  "point_shape","point_sha256","closed_point_sha256","parent")}
@@ -120,7 +148,12 @@ def refine(cur,family,dest,cfg):
                     hard_transverse_metric_relative=actual["hard_transverse_metric_relative"],
                     maximum_curvature=actual["maximum_curvature"],maximum_normal_chord=actual["maximum_normal_chord"],
                     minimum_area=actual["minimum_area"],sampled_sixjet_sha256=sha(raw(a))))
-            if n==len(cfg["director_multipliers"])-1:final=w
+            entry,invalid=finite_record(info[-1])
+            if invalid:
+                entry["success"]=False;entry["nonfinite_numerical_fields"]=invalid
+                entry["exception"]=dict(type="NonFiniteMeasurement",message="Unrepresentable fixed-field measurements are identified individually.")
+                info[-1]=entry;data[-1]=None
+            elif n==len(cfg["director_multipliers"])-1:final=w
         except (ArithmeticError,ValueError,np.linalg.LinAlgError) as e:
             if len(data)==n:data.append(None)
             else:data[-1]=None

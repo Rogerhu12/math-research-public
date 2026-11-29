@@ -43,3 +43,7 @@
 ## Run95：一份实际世界旋转流与完整闭壳联合优化
 
 [全部34科学输入、完整参数与工作流](../computations/run95-shared-rotating-meridian-flow-delivery.json)。以R881同一世界位置/物理相位的ω词联合两lip的真实五弧控制，实际Cartesian有限差分六jet独立读取，保全部四片、全经周期、原18阶段、三冻结17/33/65、207相21整网。9训练offset、17/25/33冻结offset及33末offset不同范围；浮点offset插值估计不冒严格连续法管。首次实际运行前纳入93的维数覆盖、稳定对数费用/正密度真实失败与明确非有限返回修复。旧39031B prepared-only交付身份保留，未曾实际运行，当前47641B为首次实际源。全II/全offset/degree、共同g精化未付；真实run/job待官方返回。
+
+## Run97：原全宽五弧任务的完整预算修复重跑
+
+[完整31科学输入与原18阶段/三冻结/207相21网](../computations/run97-repaired-mixed-type-whole-width-cauchy-delivery.json)。原93真实终态已存；97仅依原真实错误修复：角微分矩阵与5点宽数组分名、两向输运费用稳定log形式/正确零率极限、非正有限密度或逆弧长速度保真实失败、非有限报告明确路径与IEEE类别并保持严格JSON。六端正矩凸包、真实曲率/Gram和全.17预约不放宽。未从旧run补坐标或验证，整个原任务独立开始；发布时actual run未知。
