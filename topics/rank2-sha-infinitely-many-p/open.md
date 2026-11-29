@@ -146,3 +146,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R295§19：原S在单个真实CM7平移盘的完整一阶泛函
 
 两条7核方向逐一补证真λ₇，六个非零实际平移的一阶读数各为(7τ−1)J′/6。该比例非零；未把7²多轨或混合核自动并为一轨。 [同编号全文](results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。
+
+### R295§20：全斜率原权的单个范数一乘积与tame精确回返
+
+原反射权形成固定有界整数，全部短格标签给同一W_N∈K¹；二阶整递推消tame而不增加外幂。全坏且W_N≠1迫既约外分母范数至少N²/4，所需约分上界仍缺。 [同编号全文](results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。
