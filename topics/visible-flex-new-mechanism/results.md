@@ -287,3 +287,5 @@
 - [R874：完整原中央材料自然返回、五个唯一根与指定外支的适用范围](results/R874-complete-original-central-material-and-natural-exterior-return.md)
 
 - [R877：真实两弧C²曲率预算与同一固定角度积分的新材料](results/R877-a-two-arc-curvature-budget-at-the-first-positive-Enneper-latitude.md)
+
+- [R877：实际两弧严格排除原冻结材料、完整新角桥材料区间返回](results/R877-natural-strict-two-arc-budget-and-new-fixed-material-return.md)
