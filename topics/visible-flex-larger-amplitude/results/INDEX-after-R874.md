@@ -325,3 +325,5 @@
 - 87：[官方终态与完整已返范围](../notes/2026-11-29-run87-official-end-and-returned-scientific-evidence.json)，5原阶段实际有限袖套及中央Gram；child退出和未返原后缀未知。
 
 - [R942](R942-the-addressed-trailing-turn-defect-and-symmetric-true-arclength-response.md)：115首真实尾点限制，新独立对称弧模式、实际长度积分/全g0谱导数；不授全Gram或全reach。
+
+- [R943](R943-exact-positive-shoulders-amplify-the-cap-pulse-in-world-position.md)：精确原正K肩必须放大真实帽一阶脉冲；归一化世界位移不一致紧，非全强C²存在性否定。
