@@ -8,11 +8,11 @@
 
 **公开两README已读提交：ae098bc5ac5046b998647bd20c733b7161716b42**（2026-11-29T05:26:01.451086+00:00；公开Actions真实git pull --rebase，两README差异为空，run46229107384/job141240686560）。每次pull立刻检查差异，至少每小时；下次不晚于06:26:01Z。
 
-远端额外规则比对：39116f2d4949becccf2308686ab54f871625450d（2026-11-29 05:42:33 UTC；两README/本课题差异为空，非CLI pull）。
+远端额外规则比对：d454e594dd99e967fa6dc9b8efde7f26009acb1c（2026-11-29 05:45:09 UTC；两README/本课题差异为空，非CLI pull）。
 
 本地CLI自03:51Z不可用，04:45:20Z小时pull受阻已记；既有只读serre-terminal-rule-sync现已恢复真实终端pull，非API替称。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-original-three-isogeny.md)、[最新open前态](open-archive-2026-11-29-before-original-three-isogeny.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-three-Cartan-quotient.md)、[最新open前态](open-archive-2026-11-29-before-three-Cartan-quotient.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -20,13 +20,9 @@ R1003/R1128保full N_ns；整j、变化K、小惯性仍开。R1131–81全部原
 
 [R1292](results/R1292-original-small-class-exponent-branches-and-odd-class-quotient-growth.md)：h>1、固定expCl|3·2^r₀或expCl5有绝对非显式p界；小奇商迫二部指数随logloglogp增。完整常数沿文，h1/变化r/其余类群仍开。
 
-[R1312](results/R1312-original-short-Gaussian-norm-place-and-quadratic-two-division-discriminant.md)：K⊄k(i)有负素位ℓ≤2²⁰D、f1、ℓ1mod4、非p；潜在好p倍非零迹（ℓ|D为2p倍），否则真负一分母。整j/无该分母⇒D≥p²/2²²；R40补K=Q(i)。
+[R1312/14/17/18](results/R1318-original-all-primes-inertia-sign-and-two-division-discriminant.md)：所有p>37有K奇分歧⊆二挠符号域k的奇分歧。k二次非Q(i)、K⊄k(i)时，真实短Gaussian负素位ℓ≤2²⁰D、f1、ℓ1mod4、非p，潜在好给非零p倍迹，否则真负一分母；整j界D≥p²/2²²，全j有效D≫p²/(logp)⁴。D<2⁻²²p²时互异负一分母数≫p²/D、logden(j)≫p³logp/D。原理想/mod16、全二进模式、实际四次范数/结果式及lcm引理沿原文和open。p1mod3的ℓ|D可加强2p迹、R40补K=Q(i)；不移植到全部p。k=Q或Q(i)仅余K=Q(i)、p11mod12，保R21三次差。k=K/实镜像仍开。
 
-[R1314](results/R1314-original-many-negative-Tate-primes-and-superlinear-discriminant.md)：D<2⁻²²p²时同一曲线的ℓ1mod4、−1modp且ℓ<p²/4的互异分母数≫p²/D，log den(j)≫p³logp/D。真实Gaussian基/射影斜率、全二进模式及BT界沿文。
-
-[R1317](results/R1317-original-quartic-norm-resultant-and-near-quadratic-discriminant.md)：p≡1(3)、K⊄k(i)全部j有效D≫p²/(logp)⁴；R40另补K=Q(i)，仍保k=K/实镜像。原mod16理想直线给不可约四次范数F、真负一素余因子H、固定24插值与非零结果式；本原多项式区间lcm统一指数下界付全部变化域，不是仅密度。
-
-[R1318](results/R1318-original-all-primes-inertia-sign-and-two-division-discriminant.md)：所有p>37均有K的奇分歧⊆二挠符号域k的奇分歧；外惯性g²=−1在T₂模4强迫换位。k二次非Q(i)、K⊄k(i)时R1312/14/17的整j二次、全j近二次及分母数量界全推广。k=Q或Q(i)仅余K=Q(i)、p11mod12，保R21三次差特征；不移植旧Gaussian补支或ℓ|D的2p加强。
+[R1320](results/R1320-original-three-Cartan-quotient-and-entangled-discriminant.md)：p1mod3、j=t³∈Q时实际模三射影像D₈，K₃=Q√[−3(t²+12t+144)]。K₃≠K时L=K₃(K*Q√−3)有处处未分歧负号，给ℓ≤128D、ℓ−1mod3的真非零p倍迹；同一模三迹排全部Tate，故任意有理立方j均D≥p²/512，覆盖k=K/实镜像。K₃=K时这两支分别t=12∓3m²，整t迫m∈3Z，仍开。
 
 ## O1：原两jet及真实p进位
 

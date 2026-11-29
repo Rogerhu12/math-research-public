@@ -1,5 +1,7 @@
 # 结论索引
 
+- **[R1320](results/R1320-original-three-Cartan-quotient-and-entangled-discriminant.md)**：原模三D₈商与行列式给有理立方j的D≥p²/512；同一模三迹排全部潜在乘法，无整j限制；重合商域保精确参数。
+
 - **[R1315](results/R1315-original-three-isogeny-Frobenius-correction-full-fourth-row-and-modular-slope.md)**：原真三次同源及Frobenius差；第四Cartier行全部修正为4δ²K₄+16ve，模参数H′(4)确定单位，原J(4)/K₄非零仍待。
 
 - **全部异常素数的惯性符号与二挠判别式界（已证明）**：[R1318](results/R1318-original-all-primes-inertia-sign-and-two-division-discriminant.md)：所有p>37均有K的奇分歧⊆二挠符号域k的奇分歧；外惯性g²=−1在T₂模4强迫换位。k二次非Q(i)、K⊄k(i)时R1312/14/17的整j二次、全j近二次及分母数量界全推广。k=Q或Q(i)仅余K=Q(i)、p11mod12，保R21三次差特征；不移植旧Gaussian补支或ℓ|D的2p加强。
