@@ -20,7 +20,6 @@ jobs:
       OMP_NUM_THREADS: "1"
       MKL_NUM_THREADS: "1"
       NUMEXPR_NUM_THREADS: "1"
-      OPENBLAS_CORETYPE: SkylakeX
     steps:
       - name: Pull public main, inspect its rules, freeze the source
         shell: bash
