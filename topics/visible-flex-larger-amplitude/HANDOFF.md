@@ -44,5 +44,5 @@ root于2026-11-29 01:53:37 UTC启动本次终端同步；最后真实pull/rebase
 <!--run76-conformal-inverse-shell-->76 [实测](notes/run76-conformal-inverse-shell-46212626407-1.json) 双README真pull 6c020de412f350a88027e1a638f7c4cc00d16ecc
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 159f053fa5802494bf6d7c79a103e1b8a5bd630c
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 7261dd7543a2fd3c201a2a699d49c6df9e54d119
-<!--run73-multiaxis-middle-true-cap-chords-->73 [实测](notes/run73-multiaxis-middle-true-cap-chords-46212994496-1.json) 双README真pull 21454c3dff41359d6708b2deb894a371d05e3949
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 000e3b8b781f4d231ace385aace9568ceca2043e
+<!--run73-multiaxis-middle-true-cap-chords-->73 [实测](notes/run73-multiaxis-middle-true-cap-chords-46212994496-1.json) 双README真pull e34c90b52f7cf9e2330f900f264742c8f74434e3
