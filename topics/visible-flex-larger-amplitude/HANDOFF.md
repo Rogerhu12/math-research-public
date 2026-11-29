@@ -42,8 +42,8 @@ root于2026-11-29 00:43:38 UTC启动本次终端同步；最后真实pull/rebase
 <!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull 8b67a226a74fe1bf430e0f225b9546e28856a922
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 22b130caf71f36dff0da5fce294dcb58f9fe8ff6
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 84f95e0c31642f64e36cdf2512c78669ca0bdba3
-<!--run67-longitude-transport-->67 [实测](notes/run67-longitude-transport-46202078993-1.json) 双README真pull 5a089264b5caa0d986a99ae50a89aca7cff47935
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 10f352f800e386da76bb440a72c829470a460d0e
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull ffe7ab57dba25fe11d94a8eb6ba165136debc442
 <!--run68-joint-periodic-quarters-->68 [实测](notes/run68-joint-periodic-quarters-46203673392-1.json) 双README真pull 8dbd0deeb763218aff7b4371a4f22922bae4e6bf
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 22015c0e83390b69b83e967b38d16cec202c1e3d
+<!--run67-longitude-transport-->67 [实测](notes/run67-longitude-transport-46202078993-1.json) 双README真pull fe2b80c0b4760d24bbac86a546d6e69b39e704fe
