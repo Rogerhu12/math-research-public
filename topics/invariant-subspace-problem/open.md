@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-C69-partial-3822-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-two-pair-K-unit-3823-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；三邻γ/n0-μQ、κ0-c1闭，2+2平衡、211pa2且Z0/∞闭。[C175六因子/5整域成功/69未返](notes/2026-11-29-unique-half-C175-whole-fields-first-partial-and-C69-8542.md)：度重数(1,5)(2,14)(3,5)(3,14)(4,4)(69,1)，前5七原返字面VS⁴；原重数DAG给C69·UχV43S168∈I，必要≤276。69无阶段返回，原尾保；接新原零点第二矩。
+1. rankH4余211/1⁴；三邻γ/n0-μQ/κ0-c1、211pa2的Z0/∞闭；单半C69≤276接新B2。[一般2+2全mean行列式K全unit及准确四次余模型](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-full-mean-determinant-unit-and-quartic-remainder.md)：K0 CRT(T²,U)，U0同实际Gram原trace返4g⁴Δ²，余(T,S)^3接平衡全闭；全部4mean普通等价P/Q/R恢复及U·J。U0与J0俱保，不倒一般h/k/S。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
