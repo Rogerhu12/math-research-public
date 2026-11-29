@@ -44,6 +44,8 @@ def main():
     for arg in ("baseline-scripts","from-work","out","early","data"):
         p.add_argument("--"+arg,type=Path,required=True)
     p.add_argument("--manifest",type=Path,action="append",required=True)
+    p.add_argument("--refined-manifest",type=Path,
+        help="Use a genuinely finer whole position donor while the old anchor field still defines every g value")
     p.add_argument("--allow-new-target",action="store_true",
         help="If exact historical reproduction differs, bind an independent replay target and both its actual ancestors")
     p.add_argument("--peak-steps",type=int,default=24)
@@ -129,11 +131,40 @@ def main():
         target=target,target_packet=sha(packet),donor=donor,actual_48_and_96=actual,common=actual_common,
         physical=d,cap=cap,origin=sha(entry),minimax=sha(HERE/"3f95_short_arc_frozen_spectral.py"),
         nested=sha(HERE/"3f95_short_arc_nested_level.py"),signed_jacobian=opt.self_test())
+    if o.refined_manifest:
+        refined=core.GentlePorts(o.refined_manifest,o.data)
+        left,right=port.analytic,refined.analytic
+        same=("case","physical_end","exact_ramp_fpp","input_blob","physical_start","ramp","amplitude","axis","mask")
+        if any(left[k]!=right[k] for k in same) or any(right[k]<=left[k] for k in ("N","M","per")):
+            raise ValueError("The second complete donor must refine all grids of the same physical material profile")
+        if refined.payload_sha==donor:raise ValueError("The spatial donor was not refined")
+        coarse_ports=ports
+        ports=reg.registered(refined,rotation)
+        # The physical Field below uses every new native coefficient. The
+        # entire rotational metric uses the OLD frozen field at every query.
+        old_id=proj.metric_id
+        proj.metric_id=lambda _spatial,*args:old_id(coarse_ports,*args)
+        design.target_frozen=lambda _spatial,*args:metric.target(design,coarse_ports,*args)
+        replacement=proj.Stage(ports,cap,(96,30),o.out/"native-refinement-inlet",common,frozen)
+        if (replacement.common_grid!=proj.grid_sha(*common)
+                or design.arrsha(replacement.fixed[1])!=actual_common or proj.metric_id(ports,*frozen,"frozen")!=target):
+            raise ArithmeticError("Whole physical refinement changed the fixed anchor metric")
+        observations=[design.observe(m,x,q,cap) for m,q in zip((replacement.train,replacement.common),replacement.fixed)]
+        u=common[1];coarse_j=coarse_ports.left(u);fine_j=ports.left(u)
+        delta={str(k):float(np.linalg.norm(fine_j[k]-coarse_j[k],axis=1).max()) for k in arc.api.KEYS}
+        proj.emit("whole_physical_donor_refinement",branch=branch,target=target,common_g=actual_common,
+            metric_source_donor=donor,spatial_donor=refined.payload_sha,prior_resolution=[left[k] for k in ("N","M","per")],
+            new_resolution=[right[k] for k in ("N","M","per")],actual_changed_inlet_six=delta,
+            old_96=actual[1]["observations"],new_96_warm=[proj.compact(a) for a in observations],
+            new_physical_seams=proj.seam(ports,(96,30),x,common[1]))
+        if not all(proj.geo.sample_feasible(a) for a in observations):
+            x,recovered=replacement.run(x,8,o.top)
+            if recovered["target_sha"]!=target:raise ArithmeticError("Feasibility restoration changed the exact anchor")
     stage=proj.Stage(ports,cap,(96,30),o.out/"same-g-peak-96",common,frozen)
     y,row=opt.refine(proj,stage,x,o.peak_steps,o.top)
     if row["target_sha"]!=target or row["common_target_sha"]!=actual_common:
         raise ArithmeticError("Different metric after minimax")
-    proj.emit("genuine_gentle_peak",branch=branch,target=target,selected=row,seams=proj.seam(ports,(96,30),y,common[1]))
+    proj.emit("genuine_gentle_peak",branch=branch,target=target,metric_source_donor=donor,spatial_donor=ports.payload_sha,selected=row,seams=proj.seam(ports,(96,30),y,common[1]))
     if o.nested_steps:
         result=nested.continue_level(proj,ports,cap,(96,30),y,common,frozen,
             o.out/"same-g-nested",o.nested_steps,o.nested_peak_steps,o.top)
