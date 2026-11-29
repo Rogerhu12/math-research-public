@@ -321,3 +321,5 @@
 - [R884：真实静肩 reach≤.073 与全部初相直径下界排除固定静肩的完整插入](notes/2026-11-29-r884-full-insertion-and-the-fixed-whole-shell-radius.md)
 
 - [R884｜全登记锥转移、两完整肩与全插入静肩排除；其余338列物理求解仍开](results/R884-a-full-marked-cone-transfer-and-two-complete-shoulders.md)
+
+- [R892｜完整三分量共同度量、冻结后真三Gram导与全局两速度锥；完整形变求解仍开](results/R892-whole-cap-three-component-metric-fitting-and-frozen-clock-cones.md)
