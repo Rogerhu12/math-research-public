@@ -19,6 +19,7 @@ jobs:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - name: Actual partial main checkout and immutable publication input
+        id: publish
         shell: bash
         run: |
           set -euo pipefail
@@ -36,3 +37,102 @@ jobs:
           git show "$ISP_PIN:topics/invariant-subspace-problem/notes/2026-11-29-native-runner-publication-driver-8542.py" > "$RUNNER_TEMP/isp-native-publisher.py"
           git show "$ISP_PIN:topics/invariant-subspace-problem/notes/native-publish-requests-8542/current.json" > "$RUNNER_TEMP/isp-native-publication-request.json"
           python -u "$RUNNER_TEMP/isp-native-publisher.py" "$PWD" "$RUNNER_TEMP/isp-native-publication-request.json"
+          python - <<'PY'
+          import json,os,re
+          from pathlib import Path
+          spec=json.loads(Path(os.environ['RUNNER_TEMP'],'isp-native-publication-request.json').read_text())
+          result=json.loads(Path(os.environ['RUNNER_TEMP'],'isp-publication-result.json').read_text())
+          m=spec.get('firstRun')
+          with open(os.environ['GITHUB_OUTPUT'],'a') as out:
+              if not m:
+                  out.write('do_math=false\n')
+              else:
+                  for key in ('stem','invocation'):
+                      assert re.fullmatch('[A-Za-z0-9_-]+',m[key])
+                  for key in ('sourceSha256','inputSha256'):
+                      assert re.fullmatch('[0-9a-f]{64}',m[key])
+                  assert re.fullmatch('[0-9a-f]{40}',result['commit'])
+                  out.write('do_math=true\n')
+                  for k,v in {'pin':result['commit'],**m}.items():
+                      if k in ('pin','stem','invocation','sourceSha256','inputSha256'):
+                          out.write(k+'='+v+'\n')
+          PY
+      - name: Exact Python runtime for a registered new first source
+        if: steps.publish.outputs.do_math == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.14'
+      - name: Install pinned arithmetic before mathematical budget
+        if: steps.publish.outputs.do_math == 'true'
+        run: python -m pip install --no-cache-dir --quiet --target "$RUNNER_TEMP/isp-first-deps" python-flint==0.9.0
+      - name: Actual pull rule check and exactly one published first invocation
+        if: steps.publish.outputs.do_math == 'true'
+        shell: bash
+        env:
+          ISP_MATH_PIN: ${{ steps.publish.outputs.pin }}
+          ISP_STEM: ${{ steps.publish.outputs.stem }}
+          ISP_INVOCATION: ${{ steps.publish.outputs.invocation }}
+          ISP_SOURCE_SHA: ${{ steps.publish.outputs.sourceSha256 }}
+          ISP_INPUT_SHA: ${{ steps.publish.outputs.inputSha256 }}
+          OMP_NUM_THREADS: '1'
+          OPENBLAS_NUM_THREADS: '1'
+          MKL_NUM_THREADS: '1'
+          FLINT_NUM_THREADS: '1'
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/isp-native-publisher/public"
+          git pull --rebase origin main
+          python - <<'PY'
+          import datetime,json,subprocess
+          expected={'README.md':'99c5ad8d06e939e6cfbbab1afdeffa5463f15f18','topics/invariant-subspace-problem/README.md':'5fbd905291dd044c88d35bd9c07ac0e586ff795a'}
+          actual={p:subprocess.check_output(['git','rev-parse','HEAD:'+p],text=True).strip() for p in expected}
+          head=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+          for p,sha in expected.items():
+              if actual[p]!=sha:
+                  subprocess.run(['git','diff',sha,actual[p]],check=True)
+                  raise SystemExit('README changed; report diff before any mathematical invocation')
+          print(json.dumps({'kind':'actual-actions-git-pull-rebase-rules-read','after':head,'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'rules':actual,'rulesUnchanged':True}),flush=True)
+          PY
+          git show "$ISP_MATH_PIN:topics/invariant-subspace-problem/notes/2026-11-29-registered-first-local-driver-8542.py" > "$RUNNER_TEMP/isp-registered-first-driver.py"
+          python -u "$RUNNER_TEMP/isp-registered-first-driver.py" "$PWD" "$ISP_MATH_PIN" "$ISP_STEM" "$ISP_SOURCE_SHA" "$ISP_INPUT_SHA" "$ISP_INVOCATION" "$RUNNER_TEMP/isp-first-deps"
+      - name: Return bounded mathematical metadata and execution receipt
+        if: always() && steps.publish.outputs.do_math == 'true'
+        shell: bash
+        env:
+          ISP_INVOCATION: ${{ steps.publish.outputs.invocation }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          root=Path('/tmp/isp-8542-first-runs')/os.environ['ISP_INVOCATION']
+          print(json.dumps({'actionsRunId':os.environ['GITHUB_RUN_ID'],'actionsRunAttempt':os.environ['GITHUB_RUN_ATTEMPT'],'invocation':os.environ['ISP_INVOCATION']}),flush=True)
+          bulk={'allSixteenRaw','samePointOriginalTagProfiles','trueMonicTOriginalTags','geometricOldUnitImageTags','allOriginalBasisColumns','allSixteenOrdinaryMultipliers','allFourteenNumerators','allFourteenDenominators','ordinaryFourteenNumeratorMultipliers','actualFourteenSourceMultipliers','thickMultiplierProfiles','ordinaryNumeratorMultipliers','actualOriginalMultipliers','allTwelveNumerators','allTwelveActualDenominators','allTwelveOrdinaryNumeratorMultipliers','allTwelveOrdinaryNecessaryTags','allEightProjections','allEightOriginalNormalizedDenominators','allTwelveActualNumerators','eightProjectedMultipliers','ordinaryTwelveNumeratorMultipliers','actualTwelveSourceMultipliers'}
+          def compact_item(x):
+              if isinstance(x,list):return [compact_item(v) for v in x]
+              if not isinstance(x,dict):return x
+              out={}
+              for key,value in x.items():
+                  if key in bulk:
+                      out[key+'Count']=len(value)
+                      out[key+'ProfileSha256']=hashlib.sha256(json.dumps(value,sort_keys=True,separators=(',',':')).encode()).hexdigest()
+                  else:out[key]=compact_item(value)
+              return out
+          for name in ['execution.json','first.stdout','first.stderr']:
+              p=root/name
+              if not p.exists():
+                  print(json.dumps({'temporaryFile':name,'exists':False}),flush=True)
+                  continue
+              data=p.read_bytes()
+              print(json.dumps({'temporaryFile':name,'bytes':len(data),'sha256':hashlib.sha256(data).hexdigest()}),flush=True)
+              if name=='first.stdout':
+                  records=[]
+                  for line in data.decode('utf-8',errors='replace').splitlines():
+                      try:item=json.loads(line)
+                      except json.JSONDecodeError:continue
+                      if isinstance(item,dict):records.append(compact_item(item))
+                  compact=json.dumps(records,separators=(',',':'))
+                  if len(compact.encode())<=64000:print(compact,flush=True)
+                  else:print(json.dumps({'returnedRecordCount':len(records),'lastReturnedRecord':records[-1] if records else None}),flush=True)
+              elif len(data)<=65536:print(data.decode('utf-8',errors='replace'),flush=True)
+              else:print('Bounded text return exceeded; raw output remains temporary only.',flush=True)
+          PY
