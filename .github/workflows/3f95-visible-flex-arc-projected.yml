@@ -1,0 +1,94 @@
+name: 3f95 full arc continuous pilots and constrained physical closure
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flexible-closed-surface/ci-requests/3f95-arc-projected.json
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: 3f95-visible-flex-arc-projected
+  cancel-in-progress: false
+jobs:
+  port:
+    if: github.repository == 'Rogerhu12/math-research-public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      NUMEXPR_NUM_THREADS: "1"
+    steps:
+      - name: Pull public main, inspect its rules, freeze the source
+        shell: bash
+        run: |
+          set -euo pipefail
+          topic=topics/visible-flexible-closed-surface
+          git clone --filter=blob:none --sparse --single-branch --branch main "https://github.com/$GITHUB_REPOSITORY.git" "$GITHUB_WORKSPACE"
+          git sparse-checkout set "$topic"
+          git pull --quiet --rebase origin main
+          git diff --exit-code ed4634b41fde5d2ebbf8c514dd2f40276cd287dd HEAD -- README.md "$topic/README.md"
+          git rev-parse HEAD HEAD:README.md "HEAD:$topic/README.md"
+          mkdir "$RUNNER_TEMP/arc-projected-frozen"
+          git archive "$GITHUB_SHA" "$topic" | tar -xC "$RUNNER_TEMP/arc-projected-frozen"
+      - name: Pull private main and check its current rules
+        shell: bash
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          if test -z "$PRIVATE_READ_TOKEN"; then
+            echo "MR_TOKEN is unavailable; private literal pull has not occurred."
+            exit 0
+          fi
+          credential='!f() { printf "username=x-access-token\npassword=%s\n" "$PRIVATE_READ_TOKEN"; }; f'
+          git -c credential.helper="$credential" clone --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research.git "$RUNNER_TEMP/arc-projected-private"
+          git -C "$RUNNER_TEMP/arc-projected-private" -c credential.helper="$credential" pull --quiet --rebase origin main
+          git -C "$RUNNER_TEMP/arc-projected-private" rev-parse HEAD HEAD:README.md
+          expected=1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
+          actual=$(git -C "$RUNNER_TEMP/arc-projected-private" rev-parse HEAD:README.md)
+          if test "$actual" != "$expected"; then
+            echo "PRIVATE RULES CHANGED: the root must read their diff through the private connector before continuing."
+            exit 1
+          fi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12.14"
+      - name: Install the recorded host package versions
+        run: python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24.22.3"
+      - name: Compile the actual scientific consumers
+        shell: bash
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/arc-projected-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -m py_compile "$S/3f95_short_arc_projected_search.py" "$S/3f95_short_geometry_projection.py" "$S/3f95_short_arc_continuous.py" "$S/3f95_short_arc_geometry.py" "$S/3f95_short_arc_witness.py" "$S/3f95_short_r349_early_cuts.py"
+      - name: Reconstruct the same coarse and fine physical fields
+        shell: bash
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/arc-projected-frozen/topics/visible-flexible-closed-surface/scripts"
+          node "$S/3f95_short_arc_field.cjs" 3072 500 48 "$RUNNER_TEMP/arc-coarse"
+          node "$S/3f95_short_arc_field.cjs" 6144 960 128 "$RUNNER_TEMP/arc-fine"
+      - name: Bound the same physical coarse and fine witness
+        continue-on-error: true
+        run: python -u "$RUNNER_TEMP/arc-projected-frozen/topics/visible-flexible-closed-surface/scripts/3f95_short_arc_witness.py" "$RUNNER_TEMP/arc-coarse/manifest.json" "$RUNNER_TEMP/arc-fine/manifest.json"
+      - name: Continuous Gram pilot on ten literal radial spans
+        continue-on-error: true
+        timeout-minutes: 45
+        run: python -u "$RUNNER_TEMP/arc-projected-frozen/topics/visible-flexible-closed-surface/scripts/3f95_short_arc_continuous.py" "$RUNNER_TEMP/arc-fine/manifest.json" "$RUNNER_TEMP/arc-gram-pilot.json" --angles 32768 --spans 0,123,127,128,168,170,255,256,355,383
+      - name: Continuous geometry pilot on ten literal radial spans
+        continue-on-error: true
+        timeout-minutes: 45
+        run: python -u "$RUNNER_TEMP/arc-projected-frozen/topics/visible-flexible-closed-surface/scripts/3f95_short_arc_geometry.py" "$RUNNER_TEMP/arc-fine/manifest.json" "$RUNNER_TEMP/arc-geom-pilot.json" --angles 8192 --spans 0,110,127,128,168,170,255,256,355,383
+      - name: Complete original R21 caps from earlier physical cuts
+        continue-on-error: true
+        timeout-minutes: 30
+        run: python -u "$RUNNER_TEMP/arc-projected-frozen/topics/visible-flexible-closed-surface/scripts/3f95_short_r349_early_cuts.py" --work "$RUNNER_TEMP/early-cap" --out "$RUNNER_TEMP/early-cap.json"
+      - name: Solve with actual geometry constraints and then the one frozen metric
+        timeout-minutes: 150
+        run: python -u "$RUNNER_TEMP/arc-projected-frozen/topics/visible-flexible-closed-surface/scripts/3f95_short_arc_projected_search.py" --manifest "$RUNNER_TEMP/arc-fine/manifest.json" --work "$RUNNER_TEMP/projected"
