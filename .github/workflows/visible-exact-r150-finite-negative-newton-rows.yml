@@ -1,0 +1,37 @@
+name: Exact selected negative Newton row reception
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/visible-exact-r150-finite-negative-newton-rows.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: visible-exact-r150-finite-negative-newton-rows
+  cancel-in-progress: false
+jobs:
+  row-reception:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_finite_negative_newton_row_majorant.py
+            /topics/visible-flex-exact-nearby/notes/2026-11-15-R133-complete-core-residual-restriction-CI-inputs.json
+            /topics/visible-flex-exact-nearby/notes/fixed_negative_Newton_checkpoint_ci/run-46152299586-1/fixed-negative-Newton-trajectory.json
+            /topics/visible-flex-exact-nearby/notes/fixed_negative_Newton_checkpoint_ci/run-46152299586-1/execution.json
+      - name: Restore pinned historical tree and receive the original entries
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch --filter=blob:none --depth=1 --no-tags origin 7c130fb94528de8f003a43e7049fb42768a64eec
+          script=topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_finite_negative_newton_row_majorant.py
+          result="$RUNNER_TEMP/negative-newton-row-reception.json"
+          python3 "$script" > "$result"
+          sha256sum "$script" "$result"
+          cat "$result"

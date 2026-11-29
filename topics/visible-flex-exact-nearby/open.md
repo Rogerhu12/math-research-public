@@ -159,3 +159,5 @@ ASQ28：真实C⁻¹ZB与T_F⁻¹按原序，927自然列只在输出取权；�
 会话Astra-exact-e6d12941-20261129已接手，QUEUE成功a8c8fe7e。完整原H保存于[原件](notes/2026-11-29-handoff-before-Astra-exact-e6d12941.md)，第1–8节的每一未付条件、原球/mean/false/unknown均不撤。
 TCF46140528952/1已全终态，原6956格并集与唯一三段768格缺口已经实际核清；3839403e05192c29首续算完整manifest/workflow已由原生成器确定，保全部原96列、五窗和whole输入。详[接续记录](notes/2026-11-29-takeover-and-TCF-three-gaps.md)。须真全7724格后才能授新全source结果；目前没有物理PDE列或全square逆。
 MSS的流端点、ASQ27R的completed与各小门分别判定，不将执行成功当数学通过。主线程继续原物理逆，三个独立子线程推进负侧尖界、选定tail的真实高阶/D²、其他精确输入；总题仍未完成。
+
+R150-FN已经严格支付同一零根负侧Newton分量的body<4.620e−7与腰<9.657e−7（含原签名trial误差及五读出）。完整PDE响应包括无限尾；输入已知源有限支集只用于A0→H1/3压缩。其独立root/positive/mean/height/world输入仍未由全局matching产生；下一项消费真实逐行源改善此已证界，不重原ASQ27R或CRA。

@@ -5,7 +5,7 @@
 
 ## 规则、接手与环境
 
-公开部分克隆已 pull 到 eac667da6e2c54d30e4364884e53455865cb1e8a，根/topic README 无差异；API发布前读到 e42aeaad092fbc128ce0bb285f930ae190db9933，两 blob 分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。私库根核至945024ce5d27c66ffefb04ffbb533293b4343742，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功 a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
+公开部分克隆已 pull 到 eac667da6e2c54d30e4364884e53455865cb1e8a，根/topic README 无差异；API发布前读到 435b63f56eb3627c8ff82cbcf6f1b60bccf9ed15，两 blob 分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。私库根核至945024ce5d27c66ffefb04ffbb533293b4343742，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功 a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
 每次pull（至少每小时）核两库根及topic规则、只读差异。子代理全部显式gpt-6.2-astra/ultra。新结论有完整证明才进results，逐条推送，禁止force；非快进立即rebase再推。终端不可用时按根#8只传<100KB完整小文本，以新父树非强制快进直至成功。
 本次私库索引85MB，pull/稀疏索引操作出现137；其后系统将executor标unavailable。公开终端已恢复过但现同样不可调用；不等待环境恢复，继续GitHub小文本与公开Actions。详见[接手与TC三段续算](notes/2026-11-29-takeover-and-TCF-three-gaps.md)。不公布令牌，不上传可再算大数据。topic≤200000000B、H<10KB/open<30KB/Markdown<100KB；原不可重跑目标及全部旧false/unknown保持。
 
@@ -20,7 +20,7 @@ Zdef6a71cb8109b095cd242823d181e7c1ef525355b9b90bf8c59f88668b68231d04。
 
 ## 本次实际接续
 
-- **TCF46140528952/1已全终态**：15个assignment成功；4/10/13三个job缺SkylakeX而科学0。聚合success但只6956/7724格，唯一缺格[2976,3232)、[5104,5360)、[6552,6808)。已用原生成器完整核三段续算，原accepted格与signed matrix均不重跑。新的3839403e05192c29 manifest/workflow与生成器原whole SHA完全相同；发布后查新run。新科学结果尚未授予。
+- **TCF46140528952/1已全终态**：15个assignment成功；4/10/13三个job缺SkylakeX而科学0。聚合success但只6956/7724格，唯一缺格[2976,3232)、[5104,5360)、[6552,6808)。已用原生成器完整核三段续算，原accepted格与signed matrix均不重跑。新的3839403e05192c29 manifest/workflow与生成器原whole SHA完全相同；实际新run46254962745/1已启动；仅补上述768格，新科学结果尚未授予。
 - **ASQ27R46152299586/1已终态**：实际completed不意味着小误差门成立。finite_inverse正在处理完整原记录和新的负侧严格接收，保原宽上界。
 - **MSS46154201300/1已终态**：已有双端1424流；三目标未成，须读原actual/execution后继续未付联立行/源，不能把流成功当low193逆。
 - **nonlinear_closure** 正补同选tail的高阶真实响应、紧性与完整D²；未发布新稿仍须完整核读。**constructive_alternative** 检索其他精确输入，须保持同README量化几何门，不能以带边片或微小振幅替代。
@@ -33,3 +33,5 @@ Zdef6a71cb8109b095cd242823d181e7c1ef525355b9b90bf8c59f88668b68231d04。
 4. 同一个解的全B/C/Cmean、height/span/holonomy/位置周期/同world frame/腰反射/两regular caps一起完成后才冻结并验最终族。已有局部帽/外盘/响应或条件界不授全局存在。
 
 正在用：原HANDOFF归档、open.md、TCF完整proof/生成器/3839403e manifest、MSS与ASQ实际终态、R119/SRH/SHL、R144/GF/GA/HL及R147完整相位和世界锚。
+
+- **R150-FN已证明**：[同一选定负侧Newton体和腰](results/R150-finite-selected-negative-newton-body-and-waist.md)。消费原ASQ27R全3073/3550与CRA完整A0源、NRO真流，零根/零独立原子的同一分量全负窗sup<9.657e−7、真根窗sup<1.152e−7、body<4.620e−7；绕原签名trial的完整体/腰误差也成立。独立means/五读出完整保留；原1744/4734宽上界和2e−14 false未改。新逐行Fraction接收首workflow另发；没有用未运行计算证明本条，正侧和全部独立端口仍待。

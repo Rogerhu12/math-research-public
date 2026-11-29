@@ -111,3 +111,5 @@
 2026-11-28 14:53:25 UTC / visible-exact-astra-b0d5a16-20261128：ASQ28。真实C⁻¹ZB与T_F⁻¹按原序，927自然列只在输出取权；两wrong-sign<.000053、全>2240→927尾<6.4e−6、全差dJ<.00243。完整4192×927有限矩阵与原2048双向系数/8192别名公式已证，原k上G_k不改；两纯proof按原SHA恢复，昂贵三target入口尚未发布，任何新numeric gate未授。 根#8执行环境不可用后以小UTF8接续；本次main父2ec2c4873373d7ab0b250b24350a4b80becfc8a0两README无差异。
 
 2026-11-29 10:57 UTC / Astra-exact-e6d12941-20261129：已读两库根及topic/H/open/log/相关notes；公开pull eac667da6后规则无diff，私库QUEUE小文本接手a8c8fe7e（唯一课题外修改）。TCF真终态6956/7724，仅三段768格缺，原生成器确认新3839403e完整manifest/workflow并按原whole SHA恢复；不重旧格。私库终端137后executor不可用，按根#8小文本接续；继续全TCF/ASQ/MSS及非线性闭合，未完成。
+
+2026-11-29 11:03 UTC / Astra-exact-e6d12941-20261129：R150-FN完整证明同一选定零根Newton分量全负窗sup<9.657e−7、根窗<1.152e−7、body<4.620e−7及原签名trial误差/五读出；原失败小门不改。新逐行流式Fraction源和首15min workflow一并发出（共享workflow修改用于本题计算）；TCF46254962745/1已真启动，继续完整逆与非线性。

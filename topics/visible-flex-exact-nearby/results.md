@@ -601,3 +601,5 @@
 - [纯计算](scripts/fourfold_codazzi_true_low193_direct_flow_math.py)
 - [R147 HN2: the true strict second variation and a low-loss world-height Hessian](results/R147-supplement-true-strict-second-variation-and-low-loss-world-height-Hessian.md)
 - [57新exact组合](scripts/fourfold_codazzi_strict_second_variation_saved_bounds.py)
+
+- [R150-FN：同一选定负侧Newton分量的真实体/腰及签名试探误差](results/R150-finite-selected-negative-newton-body-and-waist.md)：全负窗sup<9.657e−7，根窗<1.152e−7，body<4.620e−7，完整mean/五读出与原false门保留。
