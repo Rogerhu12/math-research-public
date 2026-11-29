@@ -6,7 +6,7 @@
 
 根/课题README及H/log/open/notes已读，无AGENTS。公根/题规则blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / 35d9acd0fe2eb3c1d411383c804ee23dc8b44266；私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每次pull核差异、至少每小时真pull；变化只读差异即执行。每条结论即推，非快进即rebase再推，不force。单MD<100KB、H<10KB、open尽量<30KB、题<200MB；大可再生数组不入Git/Release，令牌仅CLI。子代理依根§16用gpt-6.2-astra/ultra。
 
-**16:45:04 UTC两库真实partial/sparse clone后pull --rebase成功**：run46285735178/job141417830453，公HEAD ed7a15af4743c85f2cb2c59028ee91ef1abdcee4，私HEAD b3fdc95b625616e54b901b6015e6462d48228672。以上三README blob全未变，已核读；QUEUE blob53d77c36b4fe8e0dae5e4ad4f91c41c051a3ce35，认领匹配true。认领原提交bcba8eadc56ebae21d4c3a5311c2940dfbe8fb2a：进行中（Astra-held10-f9f458c8-20261129 / 2026-11-29）；在math-research-public。17:29 UTC已触发下一次双库实际pull，待真回执。
+**17:30:27 UTC两库真实partial/sparse clone后pull --rebase成功**：run46289949549/job141431064004，公HEAD a8db802605c5ada3865571c72c180027fcce4ac5，私HEAD 569bd2a9e3fb8340a1bcc6a8d0bf62ff90ff1e50。前次16:45:04为公ed7a15af/私b3fdc95b，完整SHA保log/前版H。以上三README blob全未变，已核读；QUEUE blob53d77c36b4fe8e0dae5e4ad4f91c41c051a3ce35，认领匹配true。认领原提交bcba8eadc56ebae21d4c3a5311c2940dfbe8fb2a：进行中（Astra-held10-f9f458c8-20261129 / 2026-11-29）；在math-research-public。下一次双库真pull不晚于18:20 UTC。
 
 13:26起本地执行器失联，17:07根实际exec仍No usable execution environment。失联期原每小时本地pull存在缺口；以上是远端真实clone/pull，既不更新失联工作树也不抹去旧缺口。根§8允许的小文本connector仅发布已审源码/标量；API读取不冒pull。最后本地公pull为1a397bdfeb254adc879f8eab3cb9b51b8fe112d5，私12:31:04为5f8c42b46764ecf1373acfd361b272fb523bb660，均规则未变。恢复立即保护未推源，再两库pull --rebase/读差异/核QUEUE。
 

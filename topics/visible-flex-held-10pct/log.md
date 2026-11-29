@@ -508,3 +508,10 @@ Slow36+B真实run46276621039/job141389201089，head ec0915db8a59689492225c025684
 run46289401719/prepare141429313784真实成功：289×48初场SHA bd4f7132739ce710f7e50465f62e6837118268ab44421208c74eca87068c21a0；145旧点/9raw节点逐字保留、144对物理段/8非单位换口全核，原6960行norm逐位复现2.5061751991888343e−8，新13872行2.5061751991888412e−8，mean分别.02268424747976404/.02268424747976406。零Newton、未接受；solve141430044877已实际开始。
 
 17:26发布R125遇一次connector ref非快进422。宿主仍无执行器，按根§8小文本后备在最新main重新核双规则/所有待写文件并重建同一改动，非强制推送6dae281e9313731a7731fce9f680e6eb6e10df92成功；这不是本地git rebase。现在独立双库workflow已触发真实partial clone/pull --rebase，原本地同步缺口及执行方式不隐去，实际读取提交号待回执写H。
+
+
+## 2026-11-29 17:37:13 UTC — slow36 δ导数源核查及第二次双库真pull
+
+[原解析δ列源码核读](notes/2026-11-29-f9f458c8-numeric-slow36-delta-column.md)：实际driver v5→OriginalDeltaColumn对原slow36全部缩放六段成立，固定t有aδ=(a−1)/δ、a′δ=0，ExactLift的h′δ=−χs/δ；源未遗漏特定慢上坡项。这是源码/链式法则检查，不冒已执行数值整列差分。
+
+17:30:27 UTC run46289949549/job141431064004两库真实pull后，root已读回公a8db802605c5ada3865571c72c180027fcce4ac5、私569bd2a9e3fb8340a1bcc6a8d0bf62ff90ff1e50；三README blob仍99c5ad8/35d9acd/1cc6a18，QUEUE blob53d77c3、claim_matches=true，无规则差异。17:30前一条connector发布也遇一次422，已核新main并非强制重建3b7a33efcca0e26aa3f59a385903365f0c178afd后成功；该步骤与随后的真正远端pull区分。正在准备通过真实git发布的小入口，让以后非快进走原生pull --rebase循环；未使用用户令牌到文件或connector。
