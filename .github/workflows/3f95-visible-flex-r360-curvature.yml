@@ -1,4 +1,4 @@
-name: 3f95 additional actual R21 curvature cells for smaller complete caps
+name: 3f95 actual signed curvature projection and pointwise lower witness
 on:
   push:
     branches: [main]
@@ -61,7 +61,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "24.22.3"
-      - name: Recheck the additional real tail cells at the smaller curvature threshold
+      - name: Resolve the actual worst cells and one exact physical point
         run: |
           S="$RUNNER_TEMP/r360-curvature-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_short_r349_local_tail_curvature.py" --work "$RUNNER_TEMP/r21-new-curvature" --out "$RUNNER_TEMP/r21-new-curvature.json" --threshold 6.04 --angular 256 --radial 2
+          python -u "$S/3f95_short_r349_projected_tail_curvature.py" --work "$RUNNER_TEMP/r21-new-curvature" --out "$RUNNER_TEMP/r21-projected-28228.json" --rows 28228 28227 28229 --radial 4 --angular 256
+          python -u "$S/3f95_short_r349_actual_point_curvature.py" --work "$RUNNER_TEMP/r21-new-curvature" --out "$RUNNER_TEMP/r21-point.json"
