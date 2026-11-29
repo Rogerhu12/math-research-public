@@ -1,5 +1,7 @@
 # 结论索引
 
+- **五域全部奇异常素数的准确集合（已证明）**：[R1298](results/R1298-original-complete-odd-exceptional-prime-set-in-five-Heegner-fields.md)：五域同一F的全部奇异常素数在原全部p>37范围都整除pg；p>5,000,001时恰为pg的奇素因子，全部同K/同CM表示。无有理同源给不可约，含r阶幺幂元即满GL₂，Tate逐分母迫r|2pg；r自为分母仅在r>37处消费R1/R2。d11原全p模3满；g=1仍允许只异常于原p。
+
 - **原全部辅助分母指数与十一域立方全排（已证明）**：[R1297](results/R1297-original-all-auxiliary-exponents-and-Heegner-eleven-cube-exclusion.md)：五域原F，g=gcd vℓB；p>5,000,001时所有素数r|g同时满足F[r]≅A_d[r]且r惰性。d²层降层、同层清Euler、RC去r与Sturm共同窗对变化r统一，含r=3/d；d11的3∤g对全部原p>37成立。P=rad_odd(pg)给−1分母模P、＋1真实π≡同sℓ(mod2P)及范数下界(d+1)P²−2P+1；r≥5严格辛。保g=1及变化惰性指标，不宣曲线已排。
 
 - **原Racah半步导数及指定零点上的非零强迫（已证明）**：[R1296](results/R1296-original-Racah-half-step-derivative-and-forcing-at-the-marked-zero.md)：同一原谱G,H满足RG=λ_NG、(R−λ_N)H=F，完整恒等F(s)=−(G(s+1/2)−G(s−1/2))/(24As)。真中格全值由带权Lagrange给unit，两有限格以N个平方插值接合；原e=0时指定F(1/4)=−G(3/4)/(6A)必unit。该结论不等同H(1/4)非零，仍追第四端。

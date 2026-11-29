@@ -8,11 +8,11 @@
 
 **公开两README已读提交：10b250895f1d37cce599baec8448ed43222963b4**（2026-11-29T02:26:38Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
-远端额外规则比对：bfa405cfac7a23b40d2148dee9c857a2e236c74b（2026-11-29 02:57:34 UTC；两README差异为空，非CLI pull）。
+远端额外规则比对：11e5ba6a4638d952e3d4152658750f920479ac5e（2026-11-29 03:02:28 UTC；两README差异为空，非CLI pull）。
 
 执行环境11-29约02:30Z再次unavailable，未能创建CLI进程；已授权Git数据接口暂逐条安全快进，非实际pull，恢复即补。历史partial clone在/tmp，原路径仍可用。root管main，代理只写candidate/blob；数学程序仅公开Actions。本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-all-auxiliary-primes.md)、[最新open前态](open-archive-2026-11-29-before-all-auxiliary-primes.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-exceptional-primes.md)、[最新open前态](open-archive-2026-11-29-before-exceptional-primes.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -24,11 +24,7 @@ R1003/R1128保full N_ns；整j、变化K、小惯性等仍未全关。R1131–81
 
 R1234/36/41原e=K₄=0恰T_N=T_m=0及N..5N+3零平台。R1247/48/51保所有carry、二级双极、T_N+D、W_N/p与调和纠正，不跨共振。旧WZ τ1/2无末shift、τ3超时、τ4未试；run/job及全部pins沿前态，不重跑。
 
-R1278原P(V)的二挠Fourier系数同时给e/K₄，全部−8v常数与相对Frob保真；完整式在[原文](results/R1278-original-Fourier-jets-at-the-marked-two-torsion-point.md)。共同零未排。
-
-R1284原Padé双零恰d≥2，而仅付d≤⌊N/2⌋。R1286第二degree3商分离e三挠三级极与K₄二挠简单极；同一向量的对角平方和与全部定权自相关仍须同时控制，原常数沿两文。
-
-[R1289](results/R1289-original-Fourier-companion-low-pole-and-Cartier-square.md)：e=0时真旁列n₀极阶p−2，三个Cartier零转第四端至nθ₀。唯一A=u²C_A/(1+X)^N、deg C_A=N−1，三个边值unit；K₄=0恰第二个指定极界原函数存在，全尺度沿原文，未排存在。
+R1278/84/86原同一P(V)与第二椭圆商保两jet全部相位/留数。Padé共同零仅界d≤⌊N/2⌋，未排d≥2；对角平方和及全非对角自相关仍共同待控。[R1289](results/R1289-original-Fourier-companion-low-pole-and-Cartier-square.md)在e=0给旁列极阶p−2和唯一deg C_A=N−1原函数，三个边值unit；K₄零恰第二指定极界原函数存在，未排存在。
 
 [R1294](results/R1294-original-two-Fourier-jets-on-one-Catalan-row.md)：原e与e=0分支K₄是同一Catalan行μ_r=binom(N+2r+1,r)/(4^r(2r+1))对g_r和H_r的单位倍读数。H由原反序b_r作一次一阶递推；C=2N+1，全部相对Frob及留数尺度保真。Gram det1和各槽unit不排共同零，继续真Racah/Casoratian。
 
@@ -44,7 +40,7 @@ R1271全模2为S3，反圆分三次导子仅1或2且保单位像；纠缠分母�
 
 R1281–83：全部p>37、p≡1(3)、任意j已排h(k_N)=2,3；h=4仅余(D,p)=(1012,43)，纠缠时另排，不宣存在。λ²/λ⁴全相位、8788完整界、十六域及907/67最后q23沿[R1282](results/R1282-original-quartic-Cartan-character-and-all-class-three-quotients.md)与R1283；不扩有限扫描。
 
-R1283算术勘误：D568,q11,a2的S₄为82，差36·13·107，不影响结论。
+R1283勘误：D568,q11,a2的S₄=82，原结论不变。
 
 [R1285](results/R1285-original-fixed-Heegner-full-symplectic-two-p-model-and-Tate-norm.md)虚二挠h1五域−11/19/43/67/163有同一F严格辛F[2p]≅固定A_d[2p]；Δ_F=−d³B^(2p)、N_F=d²radB。完整S3域固定为导子二环类域；分裂分母ℓ≥(d+1)p²−2p+1，非整和惰性分母仍开。
 
@@ -60,6 +56,8 @@ R1288 Gaussian仅x̄=1/2与一quartic twist；除b≠0、Trb=q_p(2)=0外至多�
 
 [R1297](results/R1297-original-all-auxiliary-exponents-and-Heegner-eleven-cube-exclusion.md)：五域原F，g=gcd vℓB；p>5,000,001时所有素数r|g同时满足F[r]≅A_d[r]且r惰性。d²层降层、同层清Euler、RC去r与Sturm共同窗对变化r统一，含r=3/d；d11的3∤g对全部原p>37成立。P=rad_odd(pg)给−1分母模P、＋1真实π≡同sℓ(mod2P)及范数下界(d+1)P²−2P+1；r≥5严格辛。保g=1及变化惰性指标，不宣曲线已排。
 
+[R1298](results/R1298-original-complete-odd-exceptional-prime-set-in-five-Heegner-fields.md)：五域同一F的全部奇异常素数在原全部p>37范围都整除pg；p>5,000,001时恰为pg的奇素因子，全部同K/同CM表示。不可约/幺幂元及逐Tate惯性付必要性；自分母r先界>37才用R1。d11原全p模3满；g=1仍允许只异常于原p。
+
 ## O4：actual格、完整MW和指定CM盘
 
 固定p=6N+5、m=3N+2；R1218–24给Lie=RΛ、B=P(Π·,·)完美、Q=TΠ自伴，Π只full crystal、正方向额外π不删。原v=π^(−m²−2m)enew logH f(E_mP)∈Λ；same even-Hecke、双deck同系数行杀wholeMW及整饱和。全部晶体/PD原尺度沿前态。
@@ -70,7 +68,7 @@ R1257/68实际a1给整A≅Λ*≅Λ、Q∈Aodd；v=xe+qye，R=Aeven/Ann q、I=(xb
 
 [R1273](results/R1273-original-integral-Abel-jets-and-period-ideal-last-CM-column.md)实际z_j∈I，饱和末列恰z₁∉Σ_(j≥2)Wz_j+pI；未饱和由Γ全核图及P°单位末jet表达。须同一r、双deck、跨因子关系，不以I_k替I/pI；非包含仍待。
 
-[R1274](results/R1274-original-primitive-CM-BT-quotient-and-local-point-divisibility.md)真CM商与整前驱给W/(η,b₀,b₁)。p≡2,5(9)充分大时b₀特征零非零，仅此不推模p单位或全局除点；PD全部尺度沿原文。
+[R1274](results/R1274-original-primitive-CM-BT-quotient-and-local-point-divisibility.md)原CM商/前驱给W/(η,b₀,b₁)；部分p的特征零b₀非零不推modp单位或全局除点。
 
 [R1275](results/R1275-original-marked-elliptic-Lame-CM-period-and-bounded-primitive.md)原Fermat→E给(D²+U/4)、全局f₁及C(ω/f₁²)=−Q₀²ω；有界Z₀和原L(TA)同源。此Cartier单位不排两个周期共同零。
 

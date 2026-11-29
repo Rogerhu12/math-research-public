@@ -584,3 +584,9 @@
 - 根亲读原稿逐项核Lemos无有理同源/分裂正规化子、R2的r≥5残余特征排除及FK Theorem5；global_route独立核BMS Th8/(25)在r=3/r=d、DDT有限平坦判据、d²不删、同层Euler清除、Zagier括号与bad-level Sturm。根亦已亲读Sturm原Theorem1，手核共同Q窗、q=p好SS与d11的88窗。半单化、Fp下降、同一CM商及乘性符号/CRT逐项保留。未从FK外推r3辛型；删去未在本篇支付的DG旁述。无数学程序执行。
 - 上一条R1296已安全快进f6fd3afc38565d1462df9cf06e1d35347d9d18f1，真实父8246d29249386b2b9babd101956fcd556e7ffcac于2026-11-29T02:46:52Z比对，两README/课题无新增差异，无ref拒推。R1296最终blob3511e733c144da62ba3d2d3fbf95aa037b8c66be；本篇原候选473b1f9989b75c7e526217801e84961dfc45416f，仅删除旁述并将Lemos链接改为已亲读的出版商开放原文。H/open全文前态归档，精简H已登记接口；索引R1282的过时待运行说明改为已有成功回执。
 - 本push规则：CLI仍不可用；首读main 76c773c1efdd9405f9ff861267181aadf513741b（2026-11-29 02:57:03 UTC）比对两README/课题均无差异。首次ref更新返回GitHub GraphQL UNKNOWN；立即重读得main bfa405cfac7a23b40d2148dee9c857a2e236c74b（2026-11-29 02:57:34 UTC），再次比对确认两README/课题无差异，未假定前次成功。以新head为唯一父重建七个本课题路径，force=false/expected_sha重试；后续拒绝立即同样重建，恢复后补实际pull。总目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1298 原五域的全部奇异常素数
+
+- 根逐式核两条不同固定线的真实transvection给全上下初等群，det满得到GL₂，含r3；自为分母的残余r因原R2先得r>37，才用R1分类，不对小r越界。每个真乘性处未分歧扭与tame惯性保全，gcd确为2pg；反向独立消费R1297。d11全部原p的模3满仅用R1297 §4，不挪用大p门。原g1单异常未排，未混入素数幂/素进结论；未执行数学程序。
+- 上一条R1297最终安全快进2865cbd3b37e61150d10ebc9648558d427cf063d，唯一父bfa405cfac7a23b40d2148dee9c857a2e236c74b于2026-11-29T02:57:34Z比对，两README/课题无差异。首次ref返回UNKNOWN后立即重读新head并重建，第二次success；完整经过在上一条。R1298候选blob1e8734a7681eacabf14bbf9444cf410acf0be332全文读核，只明示同CM断言的大p范围。H/open完整前态归档，H精简已有接口保边界。
+- 本push规则：CLI仍不可用；真实main 11e5ba6a4638d952e3d4152658750f920479ac5e（2026-11-29 03:02:28 UTC）与上一已推比较，两README/本课题无新增差异。七个本课题路径，以此head唯一父和force=false/expected_sha快进；拒绝即读新head重建，恢复补真实pull。总目标OPEN。
