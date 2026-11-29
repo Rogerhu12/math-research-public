@@ -181,7 +181,8 @@ def run(o):
         early_sha=None if o.early is None else arc.hashfile(o.early),source_sha=arc.hashfile(Path(__file__)),
         checks=checks,all_nine_native_checks=right_checks,rows=rows)
     with o.out.open("x") as f:json.dump(result,f);f.write("\n")
-    print(json.dumps(dict(stage="actual_screen",rows=len(rows),checks=checks,unique_nine_tables=len(right_checks),\n        max_nine_comparison={k:max(q["errors"][k] for q in right_checks) for k in right_checks[0]["errors"]})),flush=True)
+    print(json.dumps(dict(stage="actual_screen",rows=len(rows),checks=checks,unique_nine_tables=len(right_checks),
+        max_nine_comparison={k:max(q["errors"][k] for q in right_checks) for k in right_checks[0]["errors"]})),flush=True)
 
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
