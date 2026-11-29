@@ -12,7 +12,7 @@
 - 最新实际pull --rebase：公开10:50:32 UTC/main 72f26fb1f34a4eacf4ac7343b299cad6ae9a6b4a（2026-11-29），私库10:49:59 UTC/main 5b3971e6ada92c79b93ac6153ab834f550081530（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 **10:55 UTC起执行环境不可用**，所有exec均直接失败，未进行本地Git/数学执行。11:49:59起每小时实际pull要求存在客观缺口；API检查绝不计作pull。根README第8条允许仅GitHub集成可用时提交<100KB小文本，故依该备用通道逐条保存证明和H；更新main只用新父提交和expected SHA、force=false。环境恢复立即两库实际pull、只读README差异、核QUEUE并修复tmpfs工作树。
-2026-11-29 13:16:35 UTC备用通道已读公开 2219b6abdc819092710fa7382c04c2821c55cde0、私库 1402627a317b45ccd3da528a13e9edec4e96b6f1；四README同blob、QUEUE保持。这是API快照，不是实际pull。
+2026-11-29 13:17:49 UTC备用通道已读公开 1ab826c8d5ac5beaf886de11332f8f5de14a8a72、私库 3f90b900c3a1329f0c16e1d063ae7742327ccd1c；四README同blob、QUEUE保持。这是API快照，不是实际pull。
 12:23:27至12:30:57 UTC集成API报rate limit exceeded，12:39:02单次探测恢复，期间未推新结论或派新作业；待推全文先冻结，恢复后逐条提交。
 两库blob:none/sparse-index，不加depth1；refs持久存于rank2-git-persistent-20261129-0827，公开工作树与objects在/dev/shm。恢复时先重建丢失临时对象/工作树、实际两库pull并核README；全部磁盘/断连事故和原草稿位置保于前H及恢复记录。
 已推R295至§56及§§58–63（§57待原稿）、R1077至§47、R1078至§37。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
@@ -30,8 +30,8 @@ R1077已推至§47；真实满导子、两七图、D4双CM及全F驯权保全，
 
 ## 原 S 的独立直接门
 
-R295已推至§56及§§58–64，§57原稿仍待取回；[完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。原S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)，X=x³、s6=1；R303原通常全Selmer给2+corankSha≤2ordJ，故J′特征零非零足够。全p-core及物理θ/平滑保全。§§50–56负权周期、原球面和全lower同尺度整除详旧负射线卷，已近93KB不续写。
-[固定半权续卷](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)§§58–59付原theta/热变换、固定代数PF及全部Hasse高尾；§60同一J′严格等价第二留数c′非零；§61完整carry和真实Jacobi配对，裸p²内容不能另当新首判别。§62饱和有限平坦p格、Wr模p非零与[p]=VF下降；§63真Weyl整T表示，在p≡23(144)、p≡1(119)的无穷射线上原−1矩阵元特征零非零（不冒作本位单位）。§64真C半窗π指标、双原函数及全部残数给同一非零h_g的q^m−1物理jet：c′≠0恰3m+O_p(1)，c′=0则≥5m−O_p(1)。无穷p的c′非零仍未证，继续真实Hermitian第二compact类和单C Gaussian。
+R295已推至§56及§§58–65，§57原稿仍待取回；[完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。原S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)，X=x³、s6=1；R303原通常全Selmer给2+corankSha≤2ordJ，故J′特征零非零足够。全p-core及物理θ/平滑保全。§§50–56负权周期、原球面和全lower同尺度整除详旧负射线卷，已近93KB不续写。
+[固定半权续卷](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)§§58–59付原theta/热变换、固定代数PF及全部Hasse高尾；§60同一J′严格等价第二留数c′非零；§61完整carry和真实Jacobi配对，裸p²内容不能另当新首判别。§62饱和有限平坦p格、Wr模p非零与[p]=VF下降；§63真Weyl整T表示，在p≡23(144)、p≡1(119)的无穷射线上原−1矩阵元特征零非零（不冒作本位单位）。§64真C半窗π指标、双原函数及全部残数给同一非零h_g的q^m−1物理jet：c′≠0恰3m+O_p(1)，c′=0则≥5m−O_p(1)。§65真sigma/Miller临界Hermitian覆盖、完整Heis及同一Teich作用给native基赋值m；Π消全部p³残数并保原槽，第二compact类非零⇔c′≠0⇔原J′≠0。非零O值不能代替类非零。无穷p的第二类非零仍未证，继续真实C商Gaussian、17项有理部分及全部框尾。
 
 ## 固定 E±89 的两条真实源
 

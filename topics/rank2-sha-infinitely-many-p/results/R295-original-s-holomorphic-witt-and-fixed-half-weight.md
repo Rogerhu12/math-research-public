@@ -619,3 +619,60 @@ c′≠0 ⇒ v(ρ^(q^m−1)[z^(q^m−1)]h_g(z))=3m+O_p(1)，
 c′=0 ⇒ 此值≥5m−O_p(1)。
 因此也是充要的两种增长情形。此处并非只用h_g(0)猜高阶jet。
 
+
+## 65. 真实 Hermitian 临界覆盖与原 J′ 的第二个 compact 类
+
+本文中的 compact class 是具有正确仿射光滑约化的 Hermitian 曲线在删去无穷点以后的普通 rigid/de Rham 上同调类，称 compact 因特殊完整曲线只删一个点，两种普通 H¹ 相同；并未断言 p³ 个自同构共有一条特征零完整光滑曲线好提升。
+
+### 65.1. sigma 的唯一首壳
+
+源仍为 j=0 的E★（允许固定单位缩放写成E₁₇），t=x^−1/2，dz=Σ c_k t^(6k)dt，c_k=17^k binom(−1/2,k)。记F(t)=log(σ(z(t))/t)。由 ζ'(z)=−x、ζ∼t^−1 得
+[t^(6j)]F=(c_j−Σ_{k=1}^j c_k c_(j−k)/(6k−1))/(6j)。
+令P₀为一条primitive p点的生成元，ρ=t(P₀)，vρ=1/(q−1)。ϖ^(p−1)=−p，vϖ=1/(p−1)。在闭单位X盘，p F(ρX)=βϖ X^d+ε(X)，β=(p[t^d]F)ρ^d/ϖ为单位，ε在某严格邻域收敛且其Gauss赋值严格大于vϖ。证明在m=6j<5q时，6j与6k−1均不可能中p²（最早各为6q、5q），且若二者都中p，则j≡0,k≡(p+1)/6 modp，j−k的首位>p/2，中央二项c_(j−k)带p。故所有系数v≥−1，m<d时整。m=d的唯一共振k=j给 p[t^d]F≡−c_(d/6)/d 不零。m>d时ρ^m已强于ϖ；m≥5q则用 1+m/(q−1)−2⌊log_p m⌋>1/(p−1)，在5q至p³及每个p幂起点核，且余量线性增长。故严格Gauss界可略放大半径，exp(ε)为整dagger单位。
+
+真正的U=z(ρX)/ρ约化为X−X^q。R301(6)–(9)对高度二对数逐项给只有次数1,q可存留，q系数单位；t(P₀)=ρ正规化及z(P₀)=0使其为−1。改用ξ标记的LT参数，可令真Teich u在参数上严格线性：它与t之间为整互逆变换，固定线性单位；在临界缩放后≡同一X。此变换对F添log(t/t_LT)，在p倍后Gauss误差>vϖ，对唯一首壳也无影响。因U′≡1，有唯一整dagger Hensel换元≡X，把真U精确化为U=X−X^q；相应F的非首项照旧严格。可选Hensel等变，因为真CM Teich在LT参数使U(uX)=uU(X)，而规范X−X^q也如此。令Z^p=exp(p²F(ρX))，用Z=1+ϖY，除ϖ^p后约化
+Y^p−Y=c X^(p+1)，c=(p²[t^d]F)ρ^d/ϖ^p 非零。
+在有单位的统一标号下c^p=−c：p-Frob²在原Fp模型为[−p]，所以在原物理参数[p]的t^q首系数为−1，结合[p]t=p t+…和t(P₀)=ρ给ρ^(q−1)/p≡1（也可从实际q次log项p[t^q]z≡−1得出），(ρ^d/ϖ)^(p−1)≡−1而p[t^d]F∈F_p^×；若用统一线性单位，按同一标号重标。模型是y方向有限 étale 的光滑dagger曲线。U方向另外度q。含物理基点的局部支恰Z=exp(pF(ρX))，在U=0,X=0,Z=1的真小盘选取；在整闭盘只用有限覆盖，不把临界指数当作处处收敛。
+
+
+**严格邻域上的真 Teich 作用与唯一标架。** 可将任一整形式局参按
+\((q-1)^{-1}\sum_{a\in\mu_{q-1}}a^{-1}[a]^*t\)
+平均，取得线性项一的整 LT 坐标 \(x\)，令 \(\xi=x(P_0)\)。真实 \(\mathcal O_{K_p}\) 形式自同态和坐标逆变换在 \(|x|<1\) 收敛；因 \(v(\xi)>0\)，可选共同 \(1<R<|\xi|^{-1}\)，使有限个 Teich 自同态都在 \(|X|\le R\) 严格收敛。物理 \(\rho=t(P_0)\) 与 \(\xi\) 同首项，真实 Néron 对数给 \(U(uX)=uU(X)\)。Hensel 唯一的 \(\chi\equiv X\) 满足 \(U(\chi(X))=X-X^q\)；\(u^{-1}\chi(uX)\) 满足同一方程，故 \(\chi(uX)=u\chi(X)\)，在略缩而仍大于一的邻域上成立。把坐标变换引入的 \(\log(t/x)\) 一并保留，写
+\[
+ E(X)=pF(t(\xi\chi(X)))-\beta\varpi X^d .
+\]
+此误差为 even、\(E(0)=0\)，Gauss 赋值严格大于 \(v(\varpi)\)。取 \(W=Z\exp(-E)\)，则精确 \(W^p=\exp(p\beta\varpi X^d)\)，物理 \(O\) 支的 \(W(0)=1\)。现在 \(t_u:(X,W)\mapsto(u^{-1}X,W)\) 字面保持方程和原 \(O\)；回到原 \(Z\) 框自动乘 \(\exp(E(u^{-1}X)-E(X))\)。额外乘非平凡 \(\mu_p\) 会改变原 \(O\) 支，故不存在自由常数。even 性保反演，midpoint 唯一性再给完整的 \(W_P\mapsto W_{uP}\)。中央 \(D\) 基是这个同一 \(W^D\)，不是只从特殊纤维臆定的 Teich 表示。
+
+### 65.2. 完整Heisenberg与真正的正则微分
+
+以真实 odd-p division polynomial ψ_p=σ(pz)/σ(z)^q（其固定首单位不影响比例）。若Q∈E[p]，Kummer方程及[p](P+Q)=[p]P给
+Z(P+Q)^p/Z(P)^p=ψ_p(P)/ψ_p(P+Q)·(t(P)/t(P+Q))^q，
+因为 exp(qF(t))=exp(F([p]t)) [p]t/(ψ_p(P)t^q)。ψ_p(P)/ψ_p(P+Q)的除子为q([−Q]−[O])，p([−Q]−[O])为主除子。所以可取一个真正Miller函数M_Q及常数，使此比为 [M_Q(P)(t(P)/t(P+Q))^p]^p。局部t的零极与M_Q相消，因子/逆在这个闭盘均dagger；乘之给Q在覆盖上的lift，p种选择差中心μ_p。它保持Y的整模型（任何选的Z′满足(Z′)^p=1+ϖ^p·整，Newton多边形给Z′−1∈ϖ），底层t→t⊕Q在X上约化X+a。全部p³个行动在几何特殊纤维仍彼此区分，中心Y↦Y+常数∈Fp。反演P↦−P，Z↦Z给canonical midpoint lift，从半点的lift作§§63–64对称差；中心固定及逆对称使所得lift的p次幂为1。对L_Dp的原截面w=σ(z)^(Dp)f_w(P)，覆盖上的真实函数是
+h_w=Z^D t^(Dp) f_w(P)，
+在原盘即w(ρU)。其平移为同式乘M_Q^D f_w(P+Q)/f_w(P)，所以正是原有限平坦Weyl群的实际表示，中心为D字符；对称规范唯一，不另许每Q独选标量。w→h_w dU为同一Heisenberg的等变映射。
+
+定标 e^{D p F}= e^{η X^d}·dagger单位，η=Dβϖ（Hensel换元后的低壳差也在指数严格收敛区内）。故中央D部分的de Rham就是在X直线上的Dwork算子 ∇=∂_X+dηX^(d−1)。写Z₀表示中央D的formal指数部门，其规范dZ₀/Z₀=dηX^(d−1)dX。H¹有基Z₀X^j dX, 0≤j<p=d−1：关系 X^(j+hd)∼(−dη)^−h∏_{a=0}^{h−1}(j+1+ad)X^j，及X^(d−1)∼0。在任何这类递推的有限连段，分子AP的p阶和≥h/(p−1)−O_p(log(h+j+2))，因为d为单位，故约分和相应primitive只损对数、保留dagger。独立性亦由∇G中从次数d−1起的高项递推得出：如低次非零目标有dagger原函数，则其某余类的无限非零尾比有估值仅O_p(log h)，违背dagger。唯一可能的一次常数G产生X^(d−1)，不在基内。故中央D有维p，在有限Heisenberg下是一次不可约（中心非平凡，标准Schrödinger维p）。
+
+几何teich作用 t_u:X↦u⁻¹X，Z₀固定，保规范U↦u⁻¹U。它与even逆对称作用相容，故严格共轭W_P→W_(uP)（注意pullback方向）；可从LT参数精确施[u⁻¹]与上述even gauge得到，也可直接从模型的U-cover全部deck及midpoint唯一性得。它在H¹与内U_u相差标量，基上权是u^(−j−1)，j=0,…,p−1，迹为−1，因此二者相同。于是指定−1类正是Z₀dX。其原U盘系数 N=q^m 的留数是
+[U^(N−1)dU] Z₀ dX =
+Σ_(h=0)^L binom(N+h−1,h) η^((p−1)(L−h))/((p−1)(L−h))!，
+L=(q^m−1)/(q−1)，因为U=X−X^q。h=0的赋值为m（(p−1)L数位交替p−1与0）。h>0时e=v_p h≤2m−2，二项精确估值2m−e，另项至少ceil(e/2)（(p−1)(L−h)低e位仍如前），总≥m+1。由此指定基的每个读数都恰v=m。整dagger函数的原U盘系数有统一下界，因X(U)∈UO[[U]]、Y(U)由整隐式式及单位导数给整系数；所以任何exact dH对应此槽≥2m−O_p(1)。
+
+### 65.3. 第二compact类的原负端精确比较
+
+第一个等变映射w↦[h_w dU]在全W为零。事实上§64h_g在U_u权−1的全m系数至少3m−O_p(1)（未假设J′=0），若有非零compact分量其系数将是m+O(1)，exact不能抵消。h_g为W内非零，Heisenberg不可约即给全W结论。故可选唯一中央D字符的dagger F_w 满足 dF_w=h_w dU，w↦F_w 严格Heisenberg等变；唯一性因中心非平凡而常数无此字符。
+
+F_w dU/U 可以在U=0全部p³点有simple极，不能舍去非原盘。对中央D的dagger函数及形式定义
+Π=d⁻¹Σ_(u∈T) U_u⁻¹ t_u^*。
+内U为§§63–64完整Weyl和的算子，在高重数表示上如U⊗Id定义；几何t_u共轭同一有限Heisenberg，故U_u⁻¹t_u^*是与其对易的真T表示，Π为投平凡幂等元。U=0纤维为刚才H的正则torsor，选物理O支为标记，t_u固定标记。其中央D函数/留数为W⊗W^∨，t_u^*同时作U_u⊗U_u^∨，内U_u仅第一因子。因W^∨无平凡，Π在整纤维均零，而在compact H¹上是恒等。因此
+ω_(2,w)=Π(F_w dU/U)=(ΠF_w)dU/U
+无任何极，确为整条仿射曲线上的dagger正则微分，在w上仍Heisenberg等变。对应h_g取原O支，(ΠF_w)(O)=0而其一阶导正是h_g(O)：t_u^*使dU乘u^−1，内U_u⁻¹因w权−1给u，原O不动。故ω_(2,h_g)/dU在O的值为§§63–64真的非零矩阵元。
+
+对同一槽N=q^m，几何t_u^*施系数乘u^(−N)=u^−1，恰抵内U_u⁻¹。因此Π在该槽保留完整读数，等于F_w的第N系数，亦即h_w的第N−1系数除N。若第二compact类不零，它在同一权−1基Z₀dX的比例非零，给 h_w 第N−1项恰3m+O_p(1)。若该类为零，则此项≥4m−O_p(1)，与§64的真两端分离共用便知c′=0，且实际≥5m−O_p(1)。所以
+[ω_(2,h_g)]≠0 ⇔ c′≠0 ⇔ J′_p(0)≠0，
+而ω_(2,h_g)(O)≠0是无条件已付的独立事实。正则微分的一个非零值仍不保证其上同调类非零。这里不使用特征零proper good lift或‘所有超奇异斜率相同’替代原单槽。
+
+在标准特殊标记上 q个X各有p个Fq点（c^p=−c），加无穷一点正给p³+1。亦可在上同调用(q−Frob_q^*)/(q+p)实现同一compact投影：紧H¹由Weil界等号特征值均为−p，且此中央D上Frob与全Fq定义的H对易、由不可约为标量；全U=0的puncture留数为q（对数微分的Frob乘q）。两投影相同，因为该几何Frob与H,T都交换，而residue multiplicity无平凡、compact multiplicity平凡。此式在一个真实C商中也成立。对于k=a^(p−1)、C残基a∈Fq×，实际对称平移为 X→X+va, Y→Y−c(va)^pX−c(va)^(p+1)/2。于是
+V=X^p−kX，Y′=Y+(ck/2)X²，
+(Y′)^p−Y′=−cV²/(2k)，U=−V^p−k^pV。
+由此可在真C商读二次Gaussian及全部p个极。真实even degree34目标的有理截面在t_C=x_C^−1/2刚性帧下有 t_C^34 f_C=Σ_(j=0)^17 a_(C,j)t_C^(2j)；这是有理部分的固定有限次数，并非已除去共同theta/同源标架和高阶参数尾。当前仍须证明上述第二compact类在这条原物理线对无穷多个p非零。

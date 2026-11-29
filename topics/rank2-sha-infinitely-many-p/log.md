@@ -236,3 +236,7 @@ source 86535e20039ca1e87086c926286cc2adbd9b7a47，run [46264245823](https://gith
 ### 2026-11-29 13:16:35 UTC — R295 §64
 
 真实有限平坦循环核和对称线性化给半窗准确π指标。原J′消失使真正双Euler原函数整dagger，含零角另一端残数；同一负端单位留数、物理热阶乘及完整有号Cartan向量严格给c′非零时3m+O、零时≥5m−O的q^m−1 jet判据。未用非零首值替代高jet。 [全文](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。单结论推送；API公开2219b6abdc819092710fa7382c04c2821c55cde0、私库1402627a317b45ccd3da528a13e9edec4e96b6f1，四README/QUEUE同，实际pull缺口仍待执行器恢复。
+
+### 2026-11-29 13:17:49 UTC — R295 §65
+
+原sigma首壳和真Miller lift给Hermitian临界覆盖及完整Heisenberg作用；严格邻域上的Teich标架由原O唯一固定。指定compact基的同一高jet赋值恰m，Π在完整p³纤维上消全部残数，保原第二读数；其第二compact类非零严格等价原c′及J′非零。该微分在O非零已付，其类非零仍须独立证明。 [全文](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。未使用特征零proper good lift；主非零仍开放。API公开1ab826c8d5ac5beaf886de11332f8f5de14a8a72、私库3f90b900c3a1329f0c16e1d063ae7742327ccd1c，四README/QUEUE同，实际pull缺口仍待执行器恢复。
