@@ -388,3 +388,7 @@ K=−15的两个父均权一，靶属周期由两固定二次扭的精确L/Ω=4�
 ### 2026-11-29 15:40:04 UTC — R1078 §53
 
 带真实驯平移的两槽符号经规范Miller修边，水平剩余准确为4U(aA−bB−Z₀)([−aA]−[−bB])，其中U是原秩二函数。真高层Hilbert读数保同一剪切和一次p成本；平移的一次行与未平移二次行的Galois权不同，不能混用；原usual坏到该剪切的映射仍未付。 [全文](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。单结论即推；备用API公开21d286b5b83b72bbc9b1f7c9f3e84fe8f94bff7c、私库5065210b1bdab18ec7dbf81d0a113c79fd8e62bf，四README/QUEUE保持；最新实际pull公开14:53:03/私库14:53:10，执行器仍不可用。
+
+### 2026-11-29 15:40:09 UTC — R1078 §54
+
+该实际p-Miller/H90第二槽全局恰Y_ab=a·uℓ·dℓ、Y_B=0，落入真ℓ射线的Kummer限制核。ℓ挠射线在所有p位未分歧，原单位与dℓ的p地Hilbert杯全零；指定一个ℓ位的非零被其它ℓ共轭抵消，不能据它返回原I⁴槽。 [全文](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。单结论即推；备用API公开a843d21ca1e0a791d2580aea9ac0cd0eeff948ce、私库5065210b1bdab18ec7dbf81d0a113c79fd8e62bf，四README/QUEUE保持；最新实际pull公开14:53:03/私库14:53:10，执行器仍不可用。

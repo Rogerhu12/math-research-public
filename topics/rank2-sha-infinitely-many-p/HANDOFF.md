@@ -12,8 +12,8 @@
 - 最新实际pull --rebase：公开14:53:03 UTC/main 4f3f76f19ae94089e63dae8b9ba04980dae3e81b（2026-11-29），私库14:53:10 UTC/main 8a2cd9b843682a141ea566dbbeda788acdd5193b（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 **实际pull曾于14:53恢复；14:57执行器再次断连。** 10:55—14:42不可用期间依根README8用API逐条保存小文本，所有快照均未冒作pull。14:42短暂恢复后重建两库blob:none/稀疏/256历史；满盘阻断index/ref后活动gitdir/index/objects/工作树全置tmpfs，旧持久草稿保留。首两库成功公开14:53:03、私库14:53:10；最新实际提交见上。14:57创建提交进程被执行服务拒绝，API确认尚无该结论，恢复备用提交。完整经过及恢复路径见[恢复记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。恢复后检查残留修改、实际两库pull、只读README差异；API不计pull。
-2026-11-29 15:40:04 UTC备用通道已读公开 21d286b5b83b72bbc9b1f7c9f3e84fe8f94bff7c、私库 5065210b1bdab18ec7dbf81d0a113c79fd8e62bf；四README同blob、QUEUE保持。API不是pull。
-已推R295至§56及§§58–76（§57待原稿）、R1077至§47、R1078至§37及§§41–53（§§38–40待原稿）。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
+2026-11-29 15:40:09 UTC备用通道已读公开 a843d21ca1e0a791d2580aea9ac0cd0eeff948ce、私库 5065210b1bdab18ec7dbf81d0a113c79fd8e62bf；四README同blob、QUEUE保持。API不是pull。
+已推R295至§56及§§58–76（§57待原稿）、R1077至§47、R1078至§37及§§41–54（§§38–40待原稿）。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -34,7 +34,7 @@ R295已推至§56及§§58–76，§57原稿待恢复；[完整续索引](notes/
 
 ## 固定 E±89 的两条真实源
 
-R1078已推§§1–37及§§41–53；§§38–40冻结原稿待执行器，§40另有原字节blob，未假登记。真实f±、1069平滑、负支负号与全部原CM尺度保全；[第二框卷](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)§§41–43真2/3回返和秩零伙伴24/3比；§44单S剪切=(2p/3η̄₂(S))RπV*；§45真三次F上的usual限制无p损失；§46原P的Miller全ℓ轨杯保其余互反素；§47四点Hilbert转置−3/8、π全迹无p损、β偏移保留；§48全4p²同点张量回两native源，非零来自i/j·j/i偏移，原中心仍未付。
+R1078已推§§1–37及§§41–54；§§38–40冻结原稿待执行器，§40另有原字节blob，未假登记。真实f±、1069平滑、负支负号与全部原CM尺度保全；[第二框卷](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)§§41–43真2/3回返和秩零伙伴24/3比；§44单S剪切=(2p/3η̄₂(S))RπV*；§45真三次F上的usual限制无p损失；§46原P的Miller全ℓ轨杯保其余互反素；§47四点Hilbert转置−3/8、π全迹无p损、β偏移保留；§48全4p²同点张量回两native源，非零来自i/j·j/i偏移，原中心仍未付。
 
 §49同一反射素的真实首升层惯性t≤vϖ(p)经CM异块与原秩零X成杯，新增ℓ边界非零，尚非旧H²。
 
@@ -45,6 +45,8 @@ R1078已推§§1–37及§§41–53；§§38–40冻结原稿待执行器，§40
 §52固定三二点F、权e₁²非p幂W及完整ℓ范数/H90给实际Hom块射线Zℓ(W)，所有位和真估价保全。
 
 §53修边后真实水平剩余是原4U成对二点，实际高层Hilbert差保p成本；一次平移权不能代权三母，usual剪切桥仍缺。
+
+§54实际Miller第二槽Y_ab=a uℓ dℓ、Y_B=0；dℓ在p未分歧，原单位杯于各p全零，单ℓ非零由其余ℓ位相消。
 
 ## 固定 389a 的原导数
 

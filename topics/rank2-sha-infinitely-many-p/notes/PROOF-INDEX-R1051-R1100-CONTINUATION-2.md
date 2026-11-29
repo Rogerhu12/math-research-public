@@ -209,3 +209,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1078 §53：相对二点符号中的原秩二函数和真实高层读数
 
 **已证明。** 带真实驯平移的两槽符号经规范Miller修边，水平剩余准确为4U(aA−bB−Z₀)([−aA]−[−bB])，其中U是原秩二函数。真高层Hilbert读数保同一剪切和一次p成本；平移的一次行与未平移二次行的Galois权不同，不能混用；原usual坏到该剪切的映射仍未付。 [完整证明](../results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。
+
+### R1078 §54：同一 Miller 射线的全局根类及原 p 位消失
+
+**已证明。** 该实际p-Miller/H90第二槽全局恰Y_ab=a·uℓ·dℓ、Y_B=0，落入真ℓ射线的Kummer限制核。ℓ挠射线在所有p位未分歧，原单位与dℓ的p地Hilbert杯全零；指定一个ℓ位的非零被其它ℓ共轭抵消，不能据它返回原I⁴槽。 [完整证明](../results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。
