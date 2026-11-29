@@ -129,8 +129,8 @@ function tightWidth(){
  if(ml.lo<=A.hi||mh.hi>=A.lo)throw Error("R351 monotone moment bracket");
  return {A,w:hull(lo,hi),ml,mh}
 }
-function alpha(w,u){
- const amp=Q(1).sub(K).mul(U).div(U.sub(U0).sub(w.div(2)));
+function alpha(w,u,given){
+ const amp=given||Q(1).sub(K).mul(U).div(U.sub(U0).sub(w.div(2)));
  const x=u.sub(U0);
  if(x.hi<=0n)return K.mul(u);
  if(x.lo>=w.hi)return K.mul(u).add(amp.mul(x.sub(w.div(2))));
@@ -152,7 +152,7 @@ function warp(c,e){
  const f=f1.mul(cc).add(p1.mul(ss)),p=f1.mul(mu2).mul(ss).add(p1.mul(cc));
  return [f,p,f.mul(mu2)]
 }
-function signedJump(h,M,c,end,extra=0n){
+function signedJump(h,M,c,end,seed=null,extra=0n){
  const moment=tightWidth(),w=moment.w,roots=Array.from({length:724},(_,j)=>sc(PI.mul(j).div(362)));
  const data=h.map(dyadic),zero=()=>[Q(0),Q(0),Q(0)];let sum=Q(0);
  // Both intended exact midpoint quadrature and the literal binary64 mean nodes
@@ -160,7 +160,10 @@ function signedJump(h,M,c,end,extra=0n){
  for(let j=0;j<181;j++){
   const exact=PI.mul(2*j+1).div(1086),binary=dyadic((j+.5)*Math.PI/543);
   const u=hull(exact,binary),err=u.hi-u.lo+extra;
-  const sc0=sc(alpha(w,u).sub(u)),Z=Array.from({length:3},zero);
+  // Alpha is increasing in u and nonincreasing in the moment width w (R351).
+  let ar=hull(alpha(new I(w.hi),new I(u.lo)),alpha(new I(w.lo),new I(u.hi)));
+  if(seed)ar=hull(ar,alpha(dyadic(seed[0]),u,dyadic(seed[1])));
+  const sc0=sc(ar.sub(u)),Z=Array.from({length:3},zero);
   for(let m=0;m<=M;m++){
    const n=3*m,gap=BigInt(n)*err,[s0,c0]=roots[((2*j+1)*m)%724];
    const sn=widen(s0,gap),co=widen(c0,gap);
@@ -201,8 +204,9 @@ function nativeInput(file){
  }else throw Error("unknown actual complete arc donor");
  if(rec.s[n-1]!==Number(es)||rec.physical_start!==.89)throw Error("wrong material port");
  return {field,manifest:crypto.createHash("sha256").update(fs.readFileSync(file)).digest("hex"),
+  seed_material_width:rec.ramp,seed_amplitude:rec.amplitude,
   consumer:crypto.createHash("sha256").update(fs.readFileSync(__filename)).digest("hex"),
-  ...signedJump(row,M,c,hull(Q(es),dyadic(Number(es))))}
+  ...signedJump(row,M,c,hull(Q(es),dyadic(Number(es))),[rec.ramp,rec.amplitude])}
 }
 if(typeof module!=="undefined")module.exports={signedJump,tightWidth,nativeInput};
 if(typeof require!=="undefined"&&require.main===module)for(const file of process.argv.slice(2))console.log(JSON.stringify(nativeInput(file)));
