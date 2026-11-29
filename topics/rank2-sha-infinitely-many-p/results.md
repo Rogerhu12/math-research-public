@@ -101,3 +101,6 @@
 
 
 **R1081 原第一首导数非零已证明**：固定 η=2+√−7 的完整范数把 C_* 二次jet化成固定代数 G₂*≠0，故只排有限 p；实际λ的全H′norm给 ordλ(j_b)=−mℓ(C_*)/ℓζλ≠0。第二角 e_Bϑ 的 j_v 及整杯非零仍缺。 [完整证明](results/R1081-cm7-fixed-weight-two-coefficient-and-first-slot-nonzero.md)。
+
+
+**R1083：真常权二交叉CM源及整底零已证明**：常权二两条真实CM腿的交叉轴精确给 TpE；LLZ全射线整源、实际split Euler单位及原全局底类精确零均已支付。需完整原导数非零。 [完整证明](results/R1083-constant-weight-cm-cross-axis-and-integral-zero-base.md)。
