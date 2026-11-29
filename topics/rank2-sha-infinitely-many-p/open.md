@@ -107,3 +107,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1081 固定双函数公式 R 已证明**：完整 Weil 互反把 Q 的辅助 Miller 函数化为同一固定 $H$ 上的 $H(\alpha J)-H(J)$；常数由全 $\pi$ 纤维严格消去，投影公式把差分搬至原 $U$。$H$ 的真实第二权为 $e_B^2$，无额外 $\theta$，未知的全相关消失不由此自动得到。 [完整证明](results/R1081-cm7-fixed-miller-function-and-ordinary-euler-difference.md)。
+
+
+**R1081 完整高层返回已证明**：整模型上紧类的 $\pi^k$ 迹为 $p^k$ 倍；真一层Miller式保全部 $\lambda$ 水平剩余，16个原中心及四个有限傅里叶相位精确返回原 $W\cup x$、$W_\delta\cup X_\delta$。这一化简不新增坏 Sha 约束，不能再将其当独立非零入口。 [完整证明](results/R1081-cm7-compact-trace-and-complete-fourier-return.md)。

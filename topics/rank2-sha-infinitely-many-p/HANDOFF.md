@@ -12,8 +12,8 @@
 ## 实际同步与执行器
 
 最新成功实际pull --rebase（2026-11-29）：
-- 公开21:11:51 UTC，main 9bec60d48495c815a8a45a58f8b279cdc308b189。
-- 私库21:11:57 UTC，main a72c60b668904cc751c74d1e78855b186416c74e。
+- 公开21:12:43 UTC，main 5847b35f25571c6771faf6852f5b7563aa6d0759。
+- 私库21:12:37 UTC，main 62dc8dd7d748ccc5e7478910485f3e033340a41c。
 四README依次blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；差异空，QUEUE正确。
 20:53–20:57执行器再次失联，备用API保存惰性扩展c7a5057和split排除2036487，从未计作pull。恢复后确认旧临时树已丢，采用cone+sparse-index重建；21:01:54/58两库实际pull成功，已推文本全在main。后续每条结论按上列最新实际读点继续终端push，非FF实际rebase重推。
 当前工作树为/dev/shm/rank2-public-worktree-20261129-2058、rank2-private-worktree-20261129-2058，.git各在树内，根两链接同步；blob:none/单main/64历史、cone与sparse-index，公开仅本题results/notes及父级文本，私库仅本题父级README。总占用公开62MB、私库28MB。未删除别人文件；[恢复记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)保前史。
@@ -53,3 +53,6 @@
 
 
 [R1081固定H差R](results/R1081-cm7-fixed-miller-function-and-ordinary-euler-difference.md)已付：H独立λ、真实απ差与常数全范数消；helper第一槽真残本征为δπ。原BU截断不自动延伸为本式全域I³约束。
+
+
+[R1081完整返回](results/R1081-cm7-compact-trace-and-complete-fourier-return.md)已证整Pic紧迹、一层Ψπ、全部λ剩余及16点四κ′回返。此Q/R路线只返回原两关系，已关闭把它当独立矛盾的入口；转真实Steinberg/C₂二次角的新bad包含。
