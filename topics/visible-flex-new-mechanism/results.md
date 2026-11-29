@@ -331,3 +331,5 @@
 - [R896：完整同轴硬帽与窄分隔腰的全路径、全时法球和整像预算；共同材料内桥仍未解](results/R896-a-complete-coaxial-hard-cap-and-a-narrow-separating-waist.md)
 
 - [R897：实际斜锥完整同度量环带与可变非圆肩（两侧BVP仍开）](results/R897-an-exact-oblique-cone-annulus-and-a-movable-common-metric-bridge.md)
+
+- [R895：同一固定材料上的完整两肩、短转弯限定排除与精确输入积分](results/R895-a-right-hand-cone-strip-and-two-complete-unit-speed-shoulders.md)
