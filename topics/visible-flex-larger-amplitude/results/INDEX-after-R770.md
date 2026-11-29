@@ -442,3 +442,7 @@
 ## R842 的半帽积分因子勘正
 
 [同一完整证明](R842-all-four-real-six-end-shoulders-on-the-macroscopic-prebent-annulus.md)改为21660B/Gitfc8a095dd82335ae19051b451d4ef15d3ce3324c。旧c434e8c74b7d3a165ca34d3481efdaa8e231285a中4Ysinφ是二倍实际积分；真实半帽缺口2Ysinφ>.1241，∫p²≤∫|p|=.60使cost≤.30A²+1e−8，故A>.64及其后全部余量仍成立。保原提交，不掩盖原因子错误。
+
+## Run80：单静态cell与真实双lip完整闭torus
+
+[完整源参任务](../notes/2026-11-29-run80-one-static-cell-two-true-lips-and-whole-torus.md)：R844单个静态宽cell及真实背景同时求两余Gram，单位速和三分量端根保持两真空间lip/两周期闭体。14科学输入，三族原18stage，三同场三级17/33/65求值及三69相7网全保；有限采样插入充分式不冒连续误差界，条件宏观范围不满足时真实null。
