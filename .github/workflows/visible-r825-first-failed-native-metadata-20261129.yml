@@ -20,12 +20,14 @@ jobs:
           sparse-checkout: |
             /topics/visible-flex-new-mechanism/scripts/r825_restore_true_completed_962_units.py
             /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
             /topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py
       - name: Verify byte receiver and install the original-layout uploader
         run: |
           echo '9eb3793a68d8e0260a176ea3692f1846aa3d942ed709ceebbca5bf2217aa9fe2  topics/visible-flex-new-mechanism/scripts/r825_restore_true_completed_962_units.py' | sha256sum -c -
           echo 'f30e44f1a9bc5917dfb0afd8f9549e4152bb77c80fb34f11215270d5bef947a9  topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py' | sha256sum -c -
           echo '7693f9c57c7218f8a1ccc561345af85be1dedd175cf5eb26c271b7519917a2f2  topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py' | sha256sum -c -
+          echo '6fcf6c8f2a10c5e7eb9fa608e8ecb36352182b81be88dfdc903e2eeff2237f96  topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py' | sha256sum -c -
           python topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py bootstrap --receipt "$RUNNER_TEMP/r825-first-failed-bootstrap.json"
       - name: Verify the completed original archive and every paid payload
         env:

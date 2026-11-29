@@ -1,0 +1,14 @@
+{
+  "run_id": 46222093308,
+  "job_id": 141218867866,
+  "head_sha": "9240fea8d1ae71dc93466b4b79bb23f7a6f82c62",
+  "natural_whole_job_completion": "2026-11-29T03:49:52Z",
+  "conclusion": "failure",
+  "first_full_log_chars": 16488,
+  "artifacts": [],
+  "error": "ModuleNotFoundError: No module named 'r754_ranged_zip'",
+  "stage": "Import of completed_artifact_prefetch_20261128.py before any original artifact download",
+  "new_scientific_evaluations": 0,
+  "original_science_artifact_unchanged": 15294495685,
+  "repair": "Add the existing original ranged-byte transport dependency to sparse checkout and bind its SHA-256. Keep the original receiver and original scientific objects unchanged."
+}
