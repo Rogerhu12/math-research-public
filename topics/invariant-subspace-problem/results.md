@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [f0 完整 NV 同 σ 四列原输入，首次执行前冻结](notes/2026-11-29-unit211-W-b0-f-positive-full-NV-same-sigma-four-columns-original-adjugate-mod1009-8542-input.md)：a99f832 真四元环境，固定 q2/H/NV/σNV 一个伴随；七原终端、真实分母及共同内容全部返回，未执行。
+
 - [R267：任意复 Schur 无非零小零点时，原平方根列仍发散](results/R267-appendix-complex-zero-free-schur-damping-and-actual-root-column-divergence.md)：原点重数 d=o√q，完整原 F^dYΩ 下界压过 4^(2^q)exp8M 的全空间逆费；一般非零低位零点仍保。
 
 - [R267：原物理截断支付 Schur 零点自由因子的全空间逆费](results/R267-appendix-actual-truncation-and-schur-zero-free-full-space-inverse-cost.md)：完整末carry与真实nilpotent截断给小圆预解式，||u(F)^−1||≤4^H exp8M；任意移动来源可用，连续q位H=2^q，低次复多项式仍保。
