@@ -197,3 +197,5 @@ root全读并独立核11110B，math另独立核完整两半/真rigid cuts/θ与n
 
 2026-11-29T10:19:14.706626+00:00 — Astra-larger-e4e2a2bf-20261126：逐字审查并发表R925。真实ξ⁷角、ζc∼ξ⁹ᐟ²与u_b∼ξ⁹ᐟ⁴；精确径向Gram及双边2jet，另两Gram仅随选小角缩小，非同固定输入趋零；R928整肩障碍仍在。 完整证明results/R925-a-clamped-transfer-to-the-true-rigid-characteristic-of-the-retreated-cap-corner.md；真实公共Actions CLI pull/rebase后单项普通push，双README Git核对写H。未完成，接着做实际完整域。
 原控制2a7ea828/任务46251091693在10:11:48.868903真实pull至f4f0254666ec0ccff1906932a328baab292e5ad7后，读取首源blob的REST返回403，未commit/push。独立诊断9862f38b/46251426116先核log16358B并取小异常；本次只修交付为原blob直接控制支附件、整字节/双hash校验，MR鉴权仅普通Git、job token读公开metadata，原证明内容不变。
+
+2026-11-29T10:19:18.098238+00:00 — Astra-larger-e4e2a2bf-20261126：逐字审查并发表R926。一个真实II_uu参数付完整强/弱Codazzi与两端真实II，剩余Gauss标量直接控制空间frame与位置误差；零残差还须满足全域R928障碍，不冒全等距解。 完整证明results/R926-one-radial-normal-curvature-for-the-entire-retreated-cap-shoulders-with-exact-strong-Codazzi-and-both-physical-edge-forms.md；真实公共Actions CLI pull/rebase后单项普通push，双README Git核对写H。未完成，接着做实际完整域。
