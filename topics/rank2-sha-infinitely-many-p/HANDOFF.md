@@ -9,7 +9,7 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-e63-and-original-s.md)保至 R1067§154、R1073§46、R1076§17 及所有旧归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)。
 
-- 最新实际pull --rebase：公开04:02:10 UTC/main 227554827edadb140ce3502c9cbaa46d2318345e（2026-11-29），私库04:02:16 UTC/main 0a09c2b2e91dc190efdb3f8bca6b161510c3ed16（2026-11-29）。
+- 最新实际pull --rebase：公开04:03:09 UTC/main f2be25397e0734a336cb993e5f484fd340e98d54（2026-11-29），私库04:02:35 UTC/main 350a815bac365e9313c415ad27fcec3ab719ebe4（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库 blob:none/sparse，从 depth1 恢复，但**后续 pull 不加 depth1**；public非cone只检出本题/根README/.github的rank2*，private README/QUEUE/题README。.git 指持久目录 /workspace/scratch/0b097461a16b/rank2-git-20261129-0356/{public,private}。03:52再重启丢内存元数据；重新部分克隆后3431/3工作文件逐字全同，接回持久目录并正常pull。02:31环境重启丢旧/dev/shm metadata，工作文件保全，02:38自已推公共d31a9e84/私库f4e2b640恢复；共享磁盘再满，整份逐SHA核后搬/dev/shm，no-tags正常pull。浅更新破界时保清洁旧头分支再对齐已取origin，未丢未推稿，未API写。03:40共享盘瞬时满使pull检出失败，仅核删两件本次0B残片后恢复；改非cone限本题workflow以减无关检出。勿手删packs；磁盘满时仅可删已逐SHA证相同的本会话副本。写文件用临时完整写再原子换。[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 
@@ -41,7 +41,7 @@ R295续登记至§17。每个固定theta基的全部外素分母统一；真实�
 
 ## 固定 E±89 的两条真实源
 
-R1078已登记至§1，见 [两符号原源](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。各两点二下降手证rank≥2，h=89δ、f+=2h、f−=4h；原N3固定Cauchy≠0，N5给同一∞一阶量。两条原usual全Selmer和N4逐12盘原角比较逐项续核；共同父标与raw负支的负号、2⁻¹[g₂]⁻¹及θ−=iθ+不得省。其它研究p角及两行真实Witt余项仍需完整比较，不能只相加权。
+R1078已登记至§2，见 [两符号原源](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。各两点二下降手证rank≥2，h=89δ、f+=2h、f−=4h；原N3固定Cauchy≠0，N5给同一∞一阶量。两条原usual全Selmer、真实1069平滑、两位I^s与N4逐12盘原角已付；共同父标与raw负支的负号、2⁻¹[g₂]⁻¹及θ−=iθ+不得省。其它研究p角及两行真实Witt余项仍需完整比较，不能只相加权。
 新完整交接前态见 [逐字H](notes/2026-11-29-handoff-before-e89-and-full-native.md)。
 
 ## 其他未闭原路线和禁重开边界

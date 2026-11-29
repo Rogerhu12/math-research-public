@@ -681,3 +681,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1078§1：固定E±89的秩二、完整二射线与真实四分点梯度
 
 两处手动Kummer矩阵证各rank≥2；完整二/三/89角色、N3固定非零及12盘N4已付，实际r_A的整HF2行归零，其余完整余项仍保。 [同编号全文](../results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
+
+### R1078§2：两条原usual全Selmer、原负号及未分歧β下降
+
+真根数/通常Selmer/JLK、两物理θ和原1069平滑给两当地I^s；原f−父标负号与2⁻¹[g₂]⁻¹整保，未除β层p次数。 [同编号全文](../results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
