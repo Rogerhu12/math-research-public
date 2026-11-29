@@ -1,8 +1,10 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "source": "869b3b091fbc5e847f53872f3038e4fc49ed3148",
-  "workflow": "59123dc97edc3b14747e42588e7b03be42b688c4",
+  "source": "1e752dc223a35c824db3e20ee2a301c4cfff66a1",
+  "workflow": "0c88429d266dc654f96c65950b86ff29c9232a12",
   "original_search_run": 46310767429,
-  "case": "exact selected quintic before modal correction, 256 radial strips, 8192 complete angular cells",
-  "temporary_only": true
+  "case": "prove a real continuous whole-domain strict decrease on the same actual toroidal crown target",
+  "temporary_only": true,
+  "complete_parent_run": 46311540350,
+  "selected_historical_coeff": "b08d6736c7d859fd42e439d029c605f1335fb1c3bc8657b88c0091763fc28071"
 }
