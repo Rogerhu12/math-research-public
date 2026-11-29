@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R150/W：整个A1零图的r0单位与显式整数Bézout](results/R150-appendix-unit211-W-b0-A1-zero-r0-unit-and-integer-bezout-exclusion.md)：完整r0零面由W恢复ell=m=u/2，已付ξ给t=2；原均值二次与NP/b0四次的整数终端为1580，排除全部该面，未扩到整个W。
+
 - [R150/W：f0实际首一二次、十二原列与二十标量](results/R150-appendix-unit211-W-b0-f-zero-monic-two-twelve-original-columns-twenty-scalars-and-frozen-boundary.md)：唯一120.055秒/−14，36有理原minor成，归一仅前20；原47阶投影未进入，后尾冻结。精确Fitting两侧包含及固定权长2已证，未付f单位。
 
 - [R150/W：整个A1零图的y−1/2单位](results/R150-appendix-unit211-W-b0-A1-zero-centered-y-half-unit.md)：完整中心均值、A1及已付t直接排ξ零面，末端旧单位e²/Q矛盾；不倒r0/θ/未知E0头，商环单位含非约化，只用于A1附加图。
