@@ -85,6 +85,8 @@ def diagnose(proj,stage,x,n=16384):
     # Both observers can have a large complete physical inlet lift. Reuse their
     # already-built fields while limiting extra angular-source cache entries.
     caches=[getattr(ports,k,None) for k in ('_full_lift','_full_left','left_fields','left_tables','native_tables')]
+    if hasattr(ports,'family'):
+        caches.append(getattr(ports.family,'tables',None))
     keep=[set(cache) if isinstance(cache,dict) else set() for cache in caches]
     for a in range(0,n,64):
         stop=min(n,a+64)
@@ -103,16 +105,23 @@ def diagnose(proj,stage,x,n=16384):
     periodic_error=max(float(np.max(abs(a-b[:,probe]))) for a,b in ((sm,mean),(sd,dev),(so,off)))
     if periodic_error>3e-9:
         raise ArithmeticError(('Actual metric period check failed',periodic_error))
+    tail=proj.module('3f95_short_arc_hotspot_fourier_tail')
+    bounds=tail.material_bounds(proj,stage,x,t,n)
     rows=[]
     for i,q in enumerate(t):
-        rows.append(dict(t=float(q),frozen_metric=g[i].tolist(),original=sites[q]['original'],
+        # The raw bound holds for the true angular source. For this literal
+        # observer, division by its frozen positive metric normalizes it.
+        b=bounds[i]
+        den=min(tail.q(z) for z in g[i])
+        b['alias_l1_max_any_signed_rayleigh_on_literal_metric']=tail.rounded_upper(tail.q(b['raw_gram_tail_l1'])/den)
+        rows.append(dict(t=float(q),frozen_metric=g[i].tolist(),complete_angular_tail=b,original=sites[q]['original'],
                          dense=[peak_groups(mean[i],dev[i],off[i],b,stage.space[1]) for b in (0,1)]))
     return dict(period='2*pi/3',period_samples=n,physical_frequency_per_harmonic=3,
                 equivalent_full_circle_samples=3*n,material_nyquist=n//2,physical_nyquist=3*n//2,
                 finite_inlet_mode=donor_modes,finite_gram_product_limit=2*finite_mode,
-                complete_fourier_tail_certified=False,
+                complete_angular_tail_enclosed=True,sample_and_fft_roundoff_enclosed=False,
                 field=proj.design.arrsha(x),periodic_replay_error=periodic_error,angular_band_limit_free_coefficients=stage.space[1],
-                latitudes=rows,interpretation='Signed DFT of the actual sampled function. The true material curve and the implicit receiving-port angular chart have infinite Fourier tails. Agreement between nested DFTs alone does not bound their aliasing.')
+                latitudes=rows,interpretation='The full analytic angular tail is bounded independently of both nested DFTs. Signed bins are floating observations; their point evaluations and FFT roundoff are not interval-certified. For the exact continuous target divide the raw bound by a certified lower bound on min(E,G).')
 
 
 def self_test():
