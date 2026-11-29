@@ -22,6 +22,7 @@ old=project.old
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--work",type=Path,required=True);ap.add_argument("--out",type=Path,required=True)
+    ap.add_argument("--original-weighted-source",action="store_true")
     ap.add_argument("--radius",type=float,default=.5279640630706416)
     ap.add_argument("--source-directory",type=Path,action="append",default=[])
     a=ap.parse_args();a.work.mkdir(parents=True,exist_ok=True)
@@ -46,6 +47,8 @@ def main():
     _,archive,_=f.load_packet(a.work/old.PACKET,geom);data={k:archive[k] for k in archive.files};archive.close()
     if (geom.N!=18552 or len(rows)!=29023 or not np.array_equal(data["span_index"],[r["span_index"] for r in rows])):
         raise ValueError("Different physical span/packet partition")
+    signed=(load("3f95_short_r349_signed_background").SignedBackground(old,a.work,pk,nearby)
+            if a.original_weighted_source else None)
     rad=Fraction.from_float(a.radius);i=bisect.bisect_right(geom.rq,rad)-1
     if not 0<=i<geom.N:raise ValueError("Point outside the physical original tail")
     q=(rad-geom.rq[i])/geom.lq[i]
@@ -61,6 +64,9 @@ def main():
         if not l<=q<=h:continue
         at=(q-l)/(h-l)
         w,wr=[f.restricted(f.poly.target_scalar(data,key,k),at,at) for key in ("w","wr")]
+        signed_values={}
+        if signed is not None:
+            w,wr,signed_values=signed.polynomials(f,rad,rad,w,wr)
         px=f.vector_range((1+Rr,Tr,w+Zr),trig)
         pu=f.vector_range((R.theta()-T,radius+R+T.theta(),Z.theta()),trig)
         xss=f.vector_range((Rrr,Trr,wr+Zrr),trig)
@@ -83,12 +89,13 @@ def main():
             nk=(b11*(j*j)+b12*(2*j*z)+b22*(z*z))/B.dot(v,v)
             lower=float(nk.abs().lo[0]);enclosures.append([j,z,float(nk.lo[0]),float(nk.hi[0])])
             if lower>=point_lower:point_lower=lower;exhibited=[j,z]
-        records.append(dict(row=k,point_lower=point_lower,direction=exhibited,signed_curvatures=enclosures,
+        records.append(dict(row=k,signed_source=signed_values,point_lower=point_lower,direction=exhibited,signed_curvatures=enclosures,
                             reference_radial=[float(kr.lo),float(kr.hi)]))
     if not records:raise ValueError("Exact point was not covered by its original packet")
     lower=max(z["point_lower"] for z in records)
     report=dict(scope="true finite R21 curvature lower witness at one material point",source=old.sha(Path(__file__)),
         manifest_sha=old.EXPECTED[old.MANIFEST],packet_sha=old.PACKET_SHA,old_rows_sha=old.ROWS_SHA,
+        weighted_background=signed.metadata if signed is not None else None,
         source_peak_locator=meta["worstSamples"]["curvature"],radius_numerator=str(rad.numerator),
         radius_denominator=str(rad.denominator),angle="pi",physical_span=i,
         exact_span_coordinate=[str(q.numerator),str(q.denominator)],observations=records,actual_curvature_lower=lower)
