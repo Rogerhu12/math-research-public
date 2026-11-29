@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1325（已证明）**：[R1325](results/R1325-original-virtual-Artin-witness-and-superquadratic-discriminant.md)：原S₃×C₂虚角色全Euler比较与正常域残数、PY/MV次凸性给p1mod3、k≠K的全部j无条件D≫p^(12/5+η)，η绝对正、常数允许无效，含实镜像。全p的U=∏_(q≥5,3∤v_qj>0)q给p²≪εD^(5/6−2δ+ε)U^(1−4δ+ε)；k=Q迫U≫εp^(6−ε)，U1由q7全排。k=K、整j、满模4且p1mod3或U1，原S₄四循环比较给D≫εp^(2−ε)，全dyadic相位均覆盖。任意非CM有理立方j的k=Q/i亦排空；变化D仍无所需上界。
+
 - **R1326（已证明）**：[R1326](results/R1326-original-two-torsion-Fourier-covariance-and-fourth-Green-integral.md)：原三二挠全空间协变给G(a,w)=−(3a²)^m(w−a^p)^m及μ³+v²|(t₄−81vE)。终止Sturm四端完整Dirichlet值固定原相位；Green保z^p首项，e0时K₄精准等于H₁²+5v²z²H₂²−4z(1+v²z³)(H₂′)²的指定有限积分。分部界与尺度全付，积分非零仍开。
 
 - **R1324（已证明）**：[R1324](results/R1324-original-integral-cube-nonsplit-five-and-Fibonacci.md)：X_ns⁺(5)非零整立方j仅20³、255³、(−15)³、(−960)³、(−5280)³、(−640320)³且全CM。故原任意p>37、整立方j实际模5满，五除法域与整p幂塔不交。非整且模5不满时精确5A⁶−Y²=4C^(3p)、den(j)=|C|^(15p)。重合三商两个固定符号覆盖给大p模5/7满，全部有理立方j大p模11满；Faltings无数值阈值，主目标仍开。

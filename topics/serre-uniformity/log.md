@@ -225,3 +225,12 @@
 - e0时H₁/H₂/H₃最高次数按mod3和终止式分别下降；第四Green经H₁/H₃消去，只剩H₁²+H₂ L H₂，最后分部全部边界次数<p，不漏导数为零的p次项。K₄/(6δ²)及左端−8v²h a₄ z_a^p符号核准。候选7a1e2db35debbb11224c0a3612468d2330db78e9通过，未宣有限积分unit；下一步消费原物理两jet，避免把任意新输入单位移槽。
 - 上一结论R1324已真实pull/rebase/push 311ccf17044e569f7fd632fc3de18ec87bd3bc27，父e24bf1959ae064d8b8292e4129503222e5d9407a，2026-11-29T06:17:54Z两README diff空，首次推送成功。全文纸面证明，无数学程序；H/open前态完整归档。
 - 本push规则：本地真实pull至 85a5b75179edcbd3591ba5314cd09551b8b5bdd8（2026-11-29T06:20:49Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1325 原虚Artin全Euler见证与超二次界
+
+- root亲读Petrow–Young arXiv1908.10346 v3 Theorem 1.1全部导子hybrid、Michel–Venkatesh PMIHES111印刷172页Theorem 1.1及t扭Remark、Louboutin2007 Theorem 5与281–282页证明。Brauer–Siegel只用于实际12/6/24次正常域，κ下界配其它整因子在1处上界逐项支付目标残数，不向非置换虚表示偷套类数公式；允许无效常数。改引亲读2007原文，非仅2005摘要。
+- 独立核S₃×C₂虚迹支集及补集在所有正幂下闭，故完整Euler及所有n系数真相同；τ和τχ均不可约二面体尖GL₂，实k的偶型由Maass自守诱导覆盖。q≥5有限惯性/真Tate给Q(s)=D、Q(χ)Q(sχ)≪D、Q(τ),Q(τχ)≪DU²；固定2/3野因子只用固定次数局部different界。删Euler因子的临界线上界与1处下界均为(DU)^ε代价。
+- Mellin平滑支集(1/2,1)、只跨ζ简单极、全部vertical增长及残数绝对值核通；PY的D^(1/6)乘MV的(DU²)^(1/4−δ)后精确平方，得真q≪D^(5/6−2δ+ε)U^(1−4δ+ε)。原mod2三轮换排Tate，R1312同g全分歧好模型保F_q，亲读R15§6前段排q=p；奇非零p倍迹给Hasse。η取2/(5/6−δ)−12/5>0。
+- 平凡k的循环三次Dirichlet比较、U1唯一Q(ζ9)^+及q7逐项核。纠缠整j的S₄四循环全幂比较、D₈稳定直线诱导两真3维表示的整性、Qσ≪D/Qσs≪D²与正常ζ残数核通，凸性给q≪D^(1+ε)，原迹2mod4给p²≤q；不需求K₃重合或二处预排。最后有理立方j的k=Q/i由±27三同源、实际二下降两个像均二阶、模3/9排−1类、5/11挠约束和3除法多项式自含排去。
+- 候选bd05c55d962da2fe8f7d7aaf83fe2207a6d67ce2根审通过，未运行数学程序。R1326已推3f39201dbe2070210a021c7cd781ee934e56e039，父85a5b75179edcbd3591ba5314cd09551b8b5bdd8，2026-11-29T06:20:49Z真实pull/rebase、两README空diff、首次推送成功。H/open前态完整归档；没有从依D下界宣布绝对目标完成。
+- 本push规则：本地真实pull至 f951e86aeee1d53eb2faca99a6e65ea848b4ffe0（2026-11-29T06:24:15Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
