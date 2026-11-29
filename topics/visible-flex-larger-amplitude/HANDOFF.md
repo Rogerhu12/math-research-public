@@ -25,7 +25,6 @@ root于2026-11-29T19:57:59.312944+00:00在公共Actions临时partial sparse clon
 
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) e2007954fc771545c4d93ef45e219ee079f3d55f
 <!--run124-fixed-analytic-guide-complete-spheres-standard-forward-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-standard-forward-46296788551-1.json) 双README真pull 99c6a4779d853fd7422ba8e08dc4919a4c8a7145
-<!--run120-null-moment-straight-intervals-middle-gc-->120 [实测](notes/run120-null-moment-straight-intervals-middle-gc-46272412520-1.json) 双README真pull 0345e2b8aeff7ff1234551e3d2b087bf6c1e264d
 <!--run121-compensated-common-rotation-short-gc-->121 [实测](notes/run121-compensated-common-rotation-short-gc-46285742402-1.json) 双README真pull 6bd5d880ff5f6a26c47194d56ba4ea4c735b6435
 <!--run121-compensated-common-rotation-long-gc-->121 [实测](notes/run121-compensated-common-rotation-long-gc-46285742402-1.json) 双README真pull 6e406bcb9e20c484f9459708bf4f152094616573
 <!--run120-null-moment-straight-intervals-short-gc-->120 [实测](notes/run120-null-moment-straight-intervals-short-gc-46272412520-1.json) 双README真pull 41e48ea4fc4c8646e0319e9c6b67cca8a6d3ed9e
@@ -40,3 +39,4 @@ root于2026-11-29T19:57:59.312944+00:00在公共Actions临时partial sparse clon
 <!--run124-fixed-analytic-guide-complete-spheres-standard-reverse-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-standard-reverse-46296788551-1.json) 双README真pull 15045a4366a97f659df769e95c45b4eb8b3d2385
 <!--run124-fixed-analytic-guide-complete-spheres-enriched-reverse-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-enriched-reverse-46296788551-1.json) 双README真pull 0a68f6e2a64147752ef4cf94595f05c2c8b421b6
 <!--run124-fixed-analytic-guide-complete-spheres-enriched-forward-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-enriched-forward-46296788551-1.json) 双README真pull 367dca5c1c5217846d9c03154a6239b8d7bada73
+<!--run120-null-moment-straight-intervals-middle-gc-->120 [实测](notes/run120-null-moment-straight-intervals-middle-gc-46272412520-1.json) 双README真pull e4869526576aedc090634b86a79482b0d25fe654
