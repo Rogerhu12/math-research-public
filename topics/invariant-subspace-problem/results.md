@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜零叶三点原平方的处处秩二及整个奇线排除。** [完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-leaf-rank-two-square-and-singular-line-exclusion.md)：完整mean普通给Q2B，显示2minor为旧unit；kernel边κ(1/bi+1/bj)上E_i^B恒零，真mean普通逆恢复ri=0，原第三节点式给g³单位矛盾。有限étale二次中Q2B两linear因子由普通证书排交线，完整原商精确直积分裂，保物理条件/厚度，不宣称任一余图空。
+
 - **2026-11-29｜旧增生理想之外的正时间共同幂分母及全部固定奇阶平方源排除。** [完整同源证明](results/R12-appendix-positive-time-common-power-denominators-outside-old-ideal-and-odd-square-exclusion.md)：同一递归Rε保F/全旗quasi/范数逼近S及精确距离||RεS||；真实有界头运输、未来删头预算和原线性N移动尾幂给所有固定t≥0,k≥0的平方分子矛盾。完整保carry/共同域/未知分子范数，范围限于这次实际选择及列明因子，不推广任意F或未知普通旗商。
 
 - **2026-11-29｜unit1⁴零点叶仅其邻点具有半权。** [完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-leaf-unique-half-weight.md)：假定第二half，原mean的准确omit平方值先付b±½，再由四独立原节点grad迫b²=5/4；第五条迫b²=25/16，矛盾。保所有邻边/差值零、两权±½及∞至其实际排除处；故另三活跃点的β均非零，剩余零叶三角仍开。

@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-outside-B-positive-time-root-exclusion-3240-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-zero-leaf-square-kernel-3245-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4孤立零单点余211/1⁴。211零/相等相反/P0零/零mean已闭，现p1、q≠0,±1、u≠0,1、P0≠0。1⁴原三角/(2,3)/L0全闭、MKy≠0、active度≥2/图连通保。零叶邻权½，余三点恰原极式全部简单剩余根，缺边路径已由全P±极式笔排除，故全三角/Gram秩5/C6(s)≠0。新[唯一半权](results/R150-appendix-essential-four-unit-four-reduced-points-zero-leaf-unique-half-weight.md)：另有半权时余权b/−b，原mean付b±½并给两平方值；四原节点grad迫b²5/4，第五条迫25/16，矛盾。故另三权皆非½，保所有邻边零、scales、s=−1/剩余∞。续zero-leaf triangle及其它连通图、L≠0几何零截面，全部原梯度仍须付。
+1. rankH4孤立零单点余211/1⁴。211现p1、q≠0,±1、u≠0,1、P0≠0，旧闭面保档。1⁴三角/(2,3)/L0闭、MKy≠0、active度≥2/连通保。零叶余三点全三角、Gram5/C6≠0及唯一half；原支撑含s=−1/∞。新[三点原平方rank2及整奇线排除](results/R150-appendix-essential-four-unit-four-reduced-points-zero-leaf-rank-two-square-and-singular-line-exclusion.md)：Q2B的2minor=½bcdβc²单位，kernel边κ(1/bi+1/bj)；原完整mean给ri=bi(Ei−EA)/(κ(2bi−1))，原∂C_A普通返g³，故奇线空。添ρ²=−bcd/2后Q2B=L+L−乘旧unit，整个原商精确两因子不交分裂，保全部厚度/物理条件。继续两个原factor图、其它连通图与L≠0几何零截面。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
