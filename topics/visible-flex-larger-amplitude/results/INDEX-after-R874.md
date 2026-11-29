@@ -457,3 +457,5 @@
 - **R984** — [真曲端区间的12个角向斜率与开角片](R984-a-bent-end-interval-realizes-twelve-true-gram-rows-on-an-open-longitude-patch.md)：det∼λ6的真实slope控制与ODE，3真标签局部12观测；不授全周/全相或原大差值。
 
 - **Run122正式源** — [完整87输入请求](../computations/run122-curved-dwell-true-metric-triples-request.json)：六真曲段、四锚精确补偿、同标签3Gram+2斜率与独立straight比较，三家原18/9/207/21全部保；真实执行/数值待job。
+
+- **Run122实际启动** — 源3e32087060e45791e5a1389c9d93758955200e91，[run46287467262](https://github.com/Rogerhu12/math-research-public/actions/runs/46287467262)：三家87/87真实源与九粗进程均实核，原18/9/207/21继续。
