@@ -454,3 +454,7 @@
 ## R841：完整角Gauss与真实有限端点恢复
 
 [完整10600B论证](R841-complete-angular-gauss-and-true-nonlinear-endpoint-restoration.md)：Gauss实际为degree≤2N角多项式，旧N44/40点的G及Gφ有显式非零采样核；不据此断定原失败原因。4N+1点恢复全部角系数，FFT和仍只是浮点、径向未包。真三端C和五控制给Cz Dhat=(I−CcCc+)CD，仅满行秩必零，实际rank/奇值/余量逐轮报。每次有限trial和物理候选再恢复原三方程，不改物理目标或同g冻结/原18及三三级69/7预算。
+
+## R846：真正宏观压缩的有限半径输入与余下全域边值
+
+[完整19737B证明](R846-a-finite-radius-compressed-meridional-cylinder-two-real-caps-and-both-end-lobes.md)：新同一真初闭球g在正宽平台四完整肩/两真帽上全0.. .9准确压缩，实际端距由>.89到<.65且始终>.596；两个实际帽峰1:2以真积分支付轴向偏差和同左端刚姿。完整凸截面r=.205，接两真帽走廊/完整左右头后同域全对r=.201，整初D≤6.067、握≥1.28、整像held>1.25、全E3非全等。仍有边；p变化支持区的真负K肩、全角period及其对偶法球是未付全闭边值问题。
