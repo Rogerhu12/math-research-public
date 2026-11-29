@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R267：任意复 Schur 无非零小零点时，原平方根列仍发散](results/R267-appendix-complex-zero-free-schur-damping-and-actual-root-column-divergence.md)：原点重数 d=o√q，完整原 F^dYΩ 下界压过 4^(2^q)exp8M 的全空间逆费；一般非零低位零点仍保。
+
 - [R267：原物理截断支付 Schur 零点自由因子的全空间逆费](results/R267-appendix-actual-truncation-and-schur-zero-free-full-space-inverse-cost.md)：完整末carry与真实nilpotent截断给小圆预解式，||u(F)^−1||≤4^H exp8M；任意移动来源可用，连续q位H=2^q，低次复多项式仍保。
 
 - [R150/W：A1 十六个原标量、347 次投影、十三个整一次域与七域冻结](results/R150-appendix-unit211-W-b0-A1-zero-sixteen-original-scalars-first-projection-and-frozen-seven-fields.md)：完整普通五原/实际分母返回，13域已闭；余七域无checkpoint并冻结，剩余u必要次数66不作Gram长度或A1单位。

@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Schur-full-inverse-2650-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Schur-zero-free-root-2655-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -129,7 +129,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 [同W首位域与正定来源能量](results/R271-appendix-same-w-first-block-domain-and-positive-schur-source-energy.md)已给Sh∈H iff整个偶块在H，准确费用Γ(u)=sup|〈Ju,JHz〉|²/||Kz||²；原N/Y正则化列的全物理范数不能隐藏该费。W仅付g0∈closure RanK*，续同u的Γ有限性及原1/16输出逆权，不换任意闭包来源。
 
 
-原Haar旧逆/平滑/移根强图零、正根/字符深、复强来源1/2与纯核最优3/4保。全carry Poisson比较付保自身运输/全部零点质量o√q；实际负指数及全部有限复resolvent/Blaschke整逆真空费已付；一个实Blaschke因子仍正根列发散。新[原截断全空间解析单位费](results/R267-appendix-actual-truncation-and-schur-zero-free-full-space-inverse-cost.md)：F_L^H=0，H=2^(maxJ+1−minJ)，完整末carry差≤2η_maxJ严格支付小圆预解式≤4·4^H。故任意移动x都有||g(F)x||≥4^-H exp(−8M(g))||p(F)x||，u(F)逆为真实全算子界；连续q位H=2^q，不能删该指数费。保Ω给deg p=o√q，实际复p(F)YΩ的全交叉仍未付；异块/独立相位/未知闭无限核继续。
+原Haar旧逆/平滑/移根强图零、正根/字符深、复强来源1/2与纯核最优3/4保。实际Poisson付全部零点质量M=o√q；实际复整逆真空及原截断全空间逆费≤4^(2^q)exp8M均已付。新[任意复Schur且0<|z|≤1/2无零点](results/R267-appendix-complex-zero-free-schur-damping-and-actual-root-column-divergence.md)：p=z^d、d=o√q，旧实际F^dYΩ正单项下界严格压过全算子逆费，原odd-root列发散；复单位、外部零点及原点移动重数全允许，平方仍强*趋C。一般非零低位零点的p(F)YΩ全交叉未付，异块/独立相位/未知闭无限核继续。
 
 
 [闭平方根的实际gauge分母](results/R12-appendix-regularized-gauge-square-root-actual-flat-denominator.md)已给明确P=RQ与Y，完整C自伴性把PT有界返回PH入原域；奇幂根的R/Q本身也须平坦。继续支付同一未知根的实际GR=RT+Q接口及全C自伴域。R143只有原二阶乘子的该接口，不能把头像反根直接识别为它，也不能把一般平坦源变成分母。
