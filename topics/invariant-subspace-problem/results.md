@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R150/Phi：原三矩幺模二次化与精确6×30呈示](results/R150-appendix-unit211-Phi-zero-beta-zero-unimodular-moments-and-exact-six-by-thirty-original-presentation.md)：显示旧单位v2−cJv3，原E2/E3/NV双向换首一三次/E2/rW；五seed全六基原倍精确呈示七原商，J^6⊆Fitt⊆J，全部首项零与幂零保留。
+
 - [R150/W：整个A1零图的r0单位与显式整数Bézout](results/R150-appendix-unit211-W-b0-A1-zero-r0-unit-and-integer-bezout-exclusion.md)：完整r0零面由W恢复ell=m=u/2，已付ξ给t=2；原均值二次与NP/b0四次的整数终端为1580，排除全部该面，未扩到整个W。
 
 - [R150/W：f0实际首一二次、十二原列与二十标量](results/R150-appendix-unit211-W-b0-f-zero-monic-two-twelve-original-columns-twenty-scalars-and-frozen-boundary.md)：唯一120.055秒/−14，36有理原minor成，归一仅前20；原47阶投影未进入，后尾冻结。精确Fitting两侧包含及固定权长2已证，未付f单位。

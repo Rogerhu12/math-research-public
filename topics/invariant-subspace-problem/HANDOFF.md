@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 861d690cda9bf60a3de30ce0c0241480874c6d7f（2026-11-29T00:20:02.875708+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** e90e5fcc9860cc73e56a5cc5c97172f54fa3188c（2026-11-29T00:22:11.990220+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE本会话进行中已实际核验；最近真实pull为2026-11-28 23:50:24 UTC/d1cca0770386681191b24c386abbc458990bfa2d，根README diff无变。公私均部分克隆blob:none。
 - **执行环境：** 23:50 UTC本地恢复，旧进程均结束，回终端git；β0原72392B回执已只读找回且SHA2847完全一致，数学不重跑。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-A1-r0-unit-2560-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-Phi-unimodular-thirty-2565-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -38,7 +38,7 @@
 - **一般ell=0全闭，全局付ell。** 全三头/1146覆盖及全部余域源保总证归档，不加W/Q边界，不重放。
 - **旧D≠0图T0=0全闭，仅该图付T0。** 完整QQ4原48×35返1/旧源保档；一般头仍2u⁴Q(Q−1)³M²ell·T0(J−Q)，不传h=k。
 - **h=k错链撤回，整Δ0/ellhalf闭。** 权像维数≤1/8184保。新[完整NV–Loww91及Δ余图恢复](results/R150-appendix-unit211-hk-complete-NV-Loww-original-norm-91-and-Delta-open-two-source-quotient.md)abd714唯一8.428479614秒/0，P(72,19,9)/总91原两源返；AΔ[t]/(NV,L)=AΔ/(P)，t唯一、明列单权纤维≤2且约化，U0另计。权共同分量/原空性开。
-- **Phi错链冻，旧真闭支保。** C37/15列/6fe与H48/λ³/长20160保档。ab032d唯一120.048027736秒/124684KiB/−14：两新原范数N3总59/959、NNV总58/900已返，17除法边9→8；最终Bézout/cover/域未到，此门冻结。H24的非零23余式配既成不可约性可纸证H,N3互素、权长2832/全七原16992，正文接续。不重同Q门，换新原来源。
+- **Phi错链冻，旧真闭支保。** C37/15列/6fe与H48/λ³保档；ab032d120.048秒/−14两新范数全返、17边9→8，最终Bézout/cover未到冻结。不可约H与非零23余式付H,N3互素，长≤16992正文接续。新[三矩幺模与精确6×30原呈示](results/R150-appendix-unit211-Phi-zero-beta-zero-unimodular-moments-and-exact-six-by-thirty-original-presentation.md)：v2−cJv3=2ellδ/((J−Q)(3−2ell))旧单位，三矩真换qλ/E2/rW，五seed×六基全列；J^6⊆Fitt⊆J，保所有头零/幂零，续新原来源。
 
 ### rankH3原ess6
 
