@@ -7,6 +7,12 @@
 
 ## 新增结论
 
+- [R354：原R21帽的全部早接收口与连续放置矩形](results/R354-all-earlier-R21-receiving-cuts-and-continuous-placement-boxes.md)（已证明）：任意s1∈[1.12,1.84]和13合法角点张成的有证矩形，完整原帽保W>.13097、K<8.592、尺寸及共同度量预算；两种实际三重配准均可用，桥另付。
+
+- [R353：实际材料弧长入口的全域连续度量与严格精化](results/R353-actual-material-arc-full-continuous-metric-and-geometry.md)（已证明）：同eb08完整384片、12582912度量盒及3145728几何盒全覆盖，Gram<2.818767e−7、K<8.64/W>.4985965，0未决；准确粗下界给同g实际sup下降>13.37倍。尚缺闭桥。
+
+- [R352：完整准确Smyth帽及同一度量下的自由接收边界](results/R352-complete-Smyth-disk-and-exact-free-receiving-boundaries.md)（已证明）：准确全盘嵌入和几何预算；平方距离Dirichlet问题经正核共轭、Gauss–Codazzi恢复给局部无限维同g真实自由口。邻域未显式包含数值.004，完整闭桥继续。
+
 - [R351：材料弧长曲率入口与整个准确刚动肩](results/R351-material-arclength-inlet-and-whole-rigid-shoulders.md)（已证明）：有向40位计算及严格单调性唯一确定闭合参数，完整二维刚肩位于真圆传播域；新准确中央及双臂全时有边reach≥.115、原握持保持。给定尺寸条件下强比例更高，真实外闭桥仍须完成。
 
 - [R350：实际R346双段袖的全连续度量与轴向几何](results/R350-actual-R346-sleeves-full-continuous-metric-and-geometry.md)（已证明）：实际3072角全谱、88+256径片，5636096闭盒给两段Gram<5.524e−8/<2.248e−7和K<8.84、真W支撑，未决0；任意原节点截短沿用同一对象。原生产M15桥未过，不冒整闭完成。
