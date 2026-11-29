@@ -30,7 +30,6 @@ root于2026-11-29T21:52:25.731088+00:00在公共Actions临时partial sparse clon
 <!--run124-fixed-analytic-guide-complete-spheres-enriched-forward-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-enriched-forward-46296788551-1.json) 双README真pull e962d1af5fd3eb43225f723a85e1ac1bcf627bd0
 
 - **125正式源参。** 9科学输入、10控制及request/delivery全部本条main推送触发3家18训练/9冻结refit/207末相21整网；.130真拱付全角端距，非零词须付曲率/全g，实际run/PID待官方首返。126被R1031真反法球排且未跑；127被R1042真实帽唇符号疑点搁置，129新帽独立prepared；128原4家完整包待刊。
-<!--run123-strong-end-expanded-affine-annuli-short-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-short-gc-46292713295-1.json) 双README真pull 3e2d4523056978c202835bb3d57c93ffd9400908
 <!--run122-curved-dwell-true-metric-triples-middle-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-middle-gc-46287467262-1.json) 双README真pull 8fd9c2a86f1a2a45e9a5c7696bf5cdc0e568bd7e
 <!--run125-two-height-finite-static-spheres-balanced-disk-->125 [实测](notes/run125-two-height-finite-static-spheres-balanced-disk-46314558856-1.json) 双README真pull ef69b78cf75712b4f3abf6bf9a5d0657c2a0a4b1
 <!--run125-two-height-finite-static-spheres-normal-budget-->125 [实测](notes/run125-two-height-finite-static-spheres-normal-budget-46314558856-1.json) 双README真pull 105959aa7aed8521706521bb63b439b57466096a
@@ -42,3 +41,4 @@ root于2026-11-29T21:52:25.731088+00:00在公共Actions临时partial sparse clon
 <!--run121-compensated-common-rotation-middle-gc-->121 [实测](notes/run121-compensated-common-rotation-middle-gc-46285742402-1.json) 双README真pull 62b84c534c350567af969a17c3ec0c366d2edc12
 <!--run123-strong-end-expanded-affine-annuli-long-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-long-gc-46292713295-1.json) 双README真pull 378ccc02d142e8e6807c0e40eabd1c1d7cc8b23e
 <!--run123-strong-end-expanded-affine-annuli-middle-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-middle-gc-46292713295-1.json) 双README真pull 22a466a9cf3a9c56d305845d3f99dbba396382da
+<!--run123-strong-end-expanded-affine-annuli-short-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-short-gc-46292713295-1.json) 双README真pull 522adf5185460ac0656cf8889885f64fce461a0e
