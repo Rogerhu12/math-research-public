@@ -1,0 +1,48 @@
+{
+  "kind": "original_M48_prelaunch_queue_revocation_after_unrecoverable_tool_session",
+  "recorded_utc": "2026-11-29T04:07:40.063523+00:00",
+  "old_tool_session_id": 32244,
+  "old_tool_terminal_observed": false,
+  "old_internal_join_observed": false,
+  "actual_control_request_written": true,
+  "actual_request_write_tool_exit_code": 0,
+  "actual_request_write_tool_chunk": "abfc0e",
+  "last_original_gate_observation": {
+    "utc": "2026-11-29T03:50:59.447039+00:00",
+    "observation": 176,
+    "actual_available_RAM_bytes": 1275224064,
+    "required_RAM_bytes": 2899943876,
+    "allowed": false,
+    "numerical_child_started": false,
+    "actual_observer_invoked": false
+  },
+  "actual_original_gate_snapshot": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-full-J-queue-recovery-20261129-a/last-preexisting-gate-observation.json",
+    "sha256": "c875df445190687c72b4b067275f5984dc74dbf9cf9db8a81c0fda89ab0998fa",
+    "bytes": 1503
+  },
+  "actual_revocation_receipt": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-full-J-queue-recovery-20261129-a/revocation-request-receipt.json",
+    "sha256": "e5083f7297002048f04526836cc3fa254d2295768d772e7fdc8238cc63e4d147",
+    "bytes": 1177
+  },
+  "actual_exact_nonce_request": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-full-J-termination-20261129-a.json",
+    "sha256": "d4ec6c8699b15a9855e375853805d9fbdaa66f7e4290d841632157548c9ef77f",
+    "bytes": 1100
+  },
+  "original_queue_source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/launch_complete_ext4_stage_when_available.py",
+    "sha256": "e9ba2866e8495433b6de8e30925dfa0ae75cff67bd60e056820e2f42c0fcb92f",
+    "bytes": 2739
+  },
+  "original_full_queue_body": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/launch_r87_M40_ext4_one_shot_RHS_when_available_20261129.py",
+    "sha256": "e977b84942046edc54929a90158b91252581577161bc9b8e76ac7ff9f4d20ec7",
+    "bytes": 6538
+  },
+  "source_read_fact": "The original loop checks the exact scope/outdir/nonce/action at every resource observation and again immediately before exec of its original owner; the original owner uses the same termination request.",
+  "boundary": "Writing the request revokes future admission under this existing protocol. It is not a recovered process join or proof of an unobserved child exit.",
+  "new_mathematical_computation_claimed": false,
+  "highest_whole_accepted_lambda": 0.128
+}
