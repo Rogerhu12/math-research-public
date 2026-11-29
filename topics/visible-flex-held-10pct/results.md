@@ -305,3 +305,5 @@ R86 后续实际入口：[当前CLI修复与真实完整构造器](notes/2026-11
 - [R114：旋转参考扰动的全时间预算与长柱交换](results/R114-rotating-reference-time-slabs-and-column-commutation.md)：同一R112桥尾静态预算推出时间弦的支持、曲率和固定g误差；非保护前缀新增一个真实Hessian标量。插柱和线性时间弦交换，真实种子柱五层有理计算已付；未冒新完整场证书。
 
 - [R117：旧严格核到普通G核的整圆同材料三jet和入口运输](results/R117-uniform-material-jets-and-inlet-of-plain-gap-anchor.md)：真实48+48物理参数、三层连续区间；入口界不是全场BVP验收。
+
+- [R118：镜像闭图增柱后的整像最近点界](results/R118-equatorial-distance-after-reflected-column-insertion.md)：利用原reach将必要半柱从.1D降到.07D，并自动支付固定双帽直径。

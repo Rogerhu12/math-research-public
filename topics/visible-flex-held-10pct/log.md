@@ -293,3 +293,12 @@ R7二重固定帽使极点在同半径球交中孤立，帽Hessian又排连续�
 临时完整科学checkpoint只保3天artifact，Git只源码/参数/标量；代码回执区分实际过程返回、finite_actual_dn_candidate_pass与original_nonlinear_DN_accepted，rc0不冒通过。双README在单独工作树每50分钟实际pull/比较，所读头逐项存小文本并回填H；root本机失联的真实pull缺口仍在。R117的连续证书只涵盖具体M48两核，不转移到M24冷场。
 
 发布前API核读public fe2d3660e565fc00ad8bd6b53c8a8b351f9c2b5c：双规则blob同前；此读不计实际pull。
+
+
+## 2026-11-29 14:45 UTC — R118整像最近点界缩短中央柱
+
+[R118](results/R118-equatorial-distance-after-reflected-column-insertion.md)证明：旧镜像C²闭图reach≥r，任意对称面见证点到增全柱2h后的整图距离≥min(到平面核距离,h+r)。完整半片最近法弦与旧q/Jq的Federer判据联用，处理上下半、柱端、多最近点及h=0。固定canonical双帽同场又有Z≥r。对R116 G及D*=2.84/r=.0852，全柱.398已经位移比>.10007042，全柱.402恢复完整缺口.285919412，固定H径自动≥.5724。只改变最后加柱方案，原图、全相位reach及实际全D仍需真场，后续须固定最终柱长，未冒闭族已成。
+
+第四项真实Actions run46273797779/job141380363059，head3c2e914094204d438cc383e35ca646a9aabf8b40：14:37:48 UTC官方step4/5成功，原G Python源码编译、两个实际专项--help（包含原fixed/readback动态代码）、完整物理重建已返回，现step6原全BVP运行。其余三项仍在科学步骤，未有新的内部接受回执。
+
+发布前API核读public df9bb1a07c0ddd1e4b0565f91cdadc80a1e39c0e，双规则blob未变；未替代真实pull。
