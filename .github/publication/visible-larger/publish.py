@@ -276,6 +276,17 @@ def prepare_formats(item):
     if fmt is None:
         return
     table=json.loads(source(fmt["input"]))
+    if table.get("schema")=="remaining-current-json-whitespace-full-reference-census-v3":
+        expected_columns=["relative_path","old_git_blob","old_sha256","old_bytes","new_bytes"]
+        if table.get("selected_columns")!=expected_columns or not table.get("complete_current_tree_scan"):
+            raise ValueError("complete selected census schema differs")
+        table={"schema":"original-zero-reference-record-whitespace-candidates-v1",
+               "columns":["repository_path","old_git_blob","old_sha256","old_bytes","new_bytes","scope_evidence"],
+               "rows":[[table["path_prefix"]+r[0]]+r[1:5]+[{"whole_current_scan":fmt["input"]["git_blob_sha"],
+                        "zero_non_markdown_consumers":True,
+                        "scope":"Existing whole historical record; preserve every token at the same path. No scientific completion or state retirement is claimed.",
+                        "unchanged_exact_json_tokens":True}]
+                       for r in table["selected_rows"]]}
     columns=["repository_path","old_git_blob","old_sha256","old_bytes","new_bytes","terminal_evidence"]
     if table.get("schema")=="original-zero-reference-record-whitespace-candidates-v1":
         columns[-1]="scope_evidence"
@@ -1301,6 +1312,77 @@ def guard_three_zero_reference_formats(repo,item,head,when):
         raise ValueError("zero-reference formatting receipt unexpectedly oversized")
     return {spec["receipt_path"]:data}
 
+
+def guard_remaining_zero_reference_formats(repo,item,head,when):
+    key="remaining_zero_reference_guard"
+    if key not in item:
+        return {}
+    spec=item[key]
+    if file_at(repo,head,spec["receipt_path"]) is not None:
+        raise ValueError("new current-token guard receipt already exists")
+    baseline=json.loads(source(spec["baseline"]))
+    expected_columns=["relative_path","old_git_blob","old_sha256","old_bytes","new_bytes"]
+    if (baseline.get("schema")!="remaining-current-json-whitespace-full-reference-census-v3"
+            or not baseline.get("complete_current_tree_scan")
+            or baseline.get("selected_columns")!=expected_columns
+            or baseline["head"]!=spec["expected_baseline_head"]
+            or baseline["selected_count"]!=spec["expected_count"]
+            or baseline["selected_whitespace_bytes"]!=spec["expected_gross_bytes"]
+            or spec["baseline"]!=item["format_json"]["input"]):
+        raise ValueError("exact whole remaining-census scope differs")
+    if baseline.get("path_prefix")!=TOPIC or baseline.get("selected_non_markdown_reference_files")!=0:
+        raise ValueError("complete zero-reference selected prefix differs")
+    rows=[[TOPIC+r[0]]+r[1:] for r in baseline["selected_rows"]]
+    targets={r[0]:r for r in rows}
+    if len(targets)!=spec["expected_count"] or {r[0] for r in item["_format_rows"]}!=set(targets):
+        raise ValueError("only the complete selected whole JSON group may be formatted")
+    for path,oid,digest,size,newsize,evidence in item["_format_rows"]:
+        c=targets[path]
+        if ([path,oid,digest,size,newsize]!=c[:5]
+                or re.search(r"(?:^|[/_-])(?:run(?:36|46|48|49)|r48)(?:[/_.-]|$)",path,re.I)):
+            raise ValueError("complete before/after token identity or protection differs")
+    four_history_commit(repo,baseline["head"])
+    old,oldlinks=nav_tree(repo,baseline["head"])
+    current,links=nav_tree(repo,head)
+    if oldlinks or links or len(old)!=baseline["tracked_blob_paths"]:
+        raise ValueError("complete baseline tree identity/scope differs")
+    known=baseline["sole_known_nonconsumer"]
+    if current.get(known["path"])!=("100644",known["git_blob_sha"]):
+        raise ValueError("sole known read-only inventory changed")
+    words=[]
+    for c in rows:
+        words.extend(w.encode("ascii") for w in (c[0],c[0][len(TOPIC):],PurePosixPath(c[0]).name,c[1],c[2]))
+    pattern=exact_literal_trie_pattern(words)
+    retain=max(map(len,words))-1
+    scanned={}
+    changed=[]
+    for path,(mode,oid) in current.items():
+        if path.lower().endswith((".md",".markdown")) or path==known["path"]:
+            continue
+        if old.get(path)==(mode,oid):
+            continue
+        if oid not in scanned:
+            scanned[oid]=direct_nav_blob(repo,oid,words,pattern,retain)
+        changed.append([path,mode,oid,scanned[oid][0]])
+        if scanned[oid][2]:
+            raise ValueError("new current non-Markdown consumer of exact old bytes: "+path)
+    for path,c in targets.items():
+        if current.get(path)!=("100644",c[1]):
+            raise ValueError("selected whole original changed")
+    result=dict(schema="remaining-zero-reference-token-format-actual-current-guard-v1",
+        actual_pull_head=head,actual_pull_utc=when,baseline=spec["baseline"],
+        complete_current_non_markdown_literal_reference_count=0,
+        unchanged_path_mode_and_blob_results_inherited=True,
+        changed_non_markdown_paths=len(changed),complete_new_blobs_scanned=len(scanned),
+        changed_rows_sha256=sha((json.dumps(changed,separators=(",",":"))+"\n").encode()),
+        selected_count=len(targets),gross_whitespace_bytes=spec["expected_gross_bytes"],
+        scope="The complete original all-path scan, unchanged exact path/mode/Git identities and complete scans of every changed or new non-Markdown path establish zero current references outside the one exact read-only inventory. All JSON tokens remain at the same paths, including strings, escapes, key order and numeric spelling. No scientific success, deletion, reproducibility or live-state retirement is asserted.")
+    data=(json.dumps(result,separators=(",",":"))+"\n").encode()
+    if len(data)>=4000:
+        raise ValueError("compact current guard exceeds declared bound")
+    return {spec["receipt_path"]:data}
+
+
 def install(repo,item,head,when):
     changes,formatted_names=install_formats(repo,item,head,when)
     changes.update(completed_publication_log(repo,item,head,when))
@@ -1313,6 +1395,7 @@ def install(repo,item,head,when):
     changes.update(capture_whitespace_zero_references(repo,item,head,when))
     changes.update(guard_capacity_navigation_format(repo,item,head,when))
     changes.update(guard_three_zero_reference_formats(repo,item,head,when))
+    changes.update(guard_remaining_zero_reference_formats(repo,item,head,when))
     for f in item.get("files",[]):
         name=path_ok(f["path"])
         if name in changes:
@@ -1429,6 +1512,8 @@ def main():
             paths.add(path_ok(item["six_open_two_json_guard"]["receipt_path"]))
         if "three_zero_reference_guard" in item:
             paths.add(path_ok(item["three_zero_reference_guard"]["receipt_path"]))
+        if "remaining_zero_reference_guard" in item:
+            paths.add(path_ok(item["remaining_zero_reference_guard"]["receipt_path"]))
     with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
         repo=Path(tmp)/"main"
         call(tmp,"clone","--filter=blob:none","--single-branch","--branch","main","--depth=16",
