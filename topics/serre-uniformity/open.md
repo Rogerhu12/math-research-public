@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-[完整前态](open-archive-2026-11-29-before-pure-critical.md)保原公式/source/pins/边界；[HANDOFF](HANDOFF.md)记同步。已登记项不重算。
+[完整前态](open-archive-2026-11-29-before-lame-determinants.md)保原公式/source/pins/边界；[HANDOFF](HANDOFF.md)记同步。已登记项不重算。
 
 ## 原最低型：准确未付入口
 
@@ -10,43 +10,15 @@
 
 ## O0：完整一般 p；原规范来源与实际未付门
 
-R1003保full N_ns；R317整j/固定K/σ1/二三小域及小惯性C³仍开。R1128 good≥floor(p/16)+3、forced Ω(p/logp)，原候选O(p^1.5logp)，惰性CM不推Q-CM。R1112原圆单位/导子/判别式全付，小aux仍过大；R1115原abelian−1整支保留。
+本节R1003–1420的全部公式、来源、运行pins和边界逐字沿[本轮前态](open-archive-2026-11-29-before-lame-determinants.md)。一般D/U、n/B没有上界；固定四M_d真模6p/EDS双向不能代O0全覆盖。B_m=1 iff m1，指标下界/密度不给反向界；旧已登记窗口不重算。
 
-R1131–81全部原规范、中央mixed/carry、共同纤维及source/run/hash沿本次前态与索引；compatible塔、global H¹、cusp密度不补小aux，full47及4513盘已成、不重跑。
+R1378仅排同指标c0；R1379变化r的c0须r²≫p²log max(p,r)、两分母及非单位，全部其它c/Wieferich/变化域保。R1387 c1未歧三除点商dim≫(loglogp)^(1/5)没有变化类群反向界。R1388–93混合3型Frey、负二中心、有限非CM目标与r1/fine6负号保；同指标四域p≡−1(12)，d67/163更−1(24/48)，一般r仅剩原±同余。原K₀ split仅在同指标由R1340排。
 
-R1292–1369原一般域、四固定M_d真模6p/EDS双向、秩1/Sha、全部AH/ψ_p/p²/半点/单位输入均沿[本次逐字前态](open-archive-2026-11-29-before-cyclotomic-Heisenberg.md)与原文，不重算。B_m=1 iff m1、每个指标素因子≫p^.1738−ε、split r≫p logp和密度0均不付上界；d163原r≡±1mod9保留。固定q的h_q有限不付跨q界；一般D/U、n/B无上界，除R1378同指标c0外全部Wieferich支仍保。
+R1400同B_((p+1)/3)实际Fermat线/q≫p/√logp；R1402/08/09原Heis保IA、同Bloch线b及真ρ，Bernoulli/local pth不推b非零，高层未付。R1404全商全位最大p幂为s−1、s=v_p log([p+1]G)−1；R1405/06两端Selmer/Sha核、全c≠0非挠与秩已付，中间全球箭头未付，不能从当地提升得全局。原ρ幂的相邻Frobenius恒等仍保全部f和标签。
 
-R1378四固定M_d同指标B_p=Z^p>1的整c0支已排：真切线全单位与David/Fermat迫h(U)=polylog p，矛盾3pĥ(Q)。全部局部与常数沿原文/逐字前态；c≠0仍开。
+R1411连通真细模6p/双CM尖与原S允许Runge但统一小高度未付。R1412的¼+¾质量预算恰满，R1414半定向逆范数/二元harmonic范围不扩大，R1415权34高度7/6常数不足。R1416同B_((p+1)/3)非标量质量O_d(p√logp)，余≫p²为Frob_A=±I、q1modp/splitH/全射线；R1417同子集轨≫p/logp，两个K位各半，不假与Fermat线标签独立。
 
-R1379原c0的变化大素指标须r²≫p²log max(p,r)、真切线非单位及至少两不同分母；原主相位ℓ>r、ℓ≥2p−1与全部质量界/单位论证沿原文/逐字前态。更大r、c≠0及一般五域仍开。
-
-R1381–91的原c1深同源层、三除点商、两混合3型Frey及负二中心全部沿[完整前态](open-archive-2026-11-29-before-Cartan-Gaussian.md)与原文。R1387在F♯=F(ζp²)给真未歧三除点商dim≥3max(0,p−m−5)≫(loglogp)^(1/5)，全Wieferich/m1保留，无反向变化类群界。R1388/89给固定L有限非CM椭圆目标，联合SL₂²、定向二挠/有限扭/有效S单位与r1存活均保。R1390/91原始同源度2m²锁μ^σμ=−2，惰性a_w=2Q−2b²，Q<p²/8整迹提升，Res端代数Q√−2；密度及此整提升仍不排大指标。[半对数/PF适用范围](notes/2026-11-29-original-half-log-Picard-Fuchs-scope.md)原留数与非齐次边界沿前态，不重做。
-
-[R1393](results/R1393-original-singleton-ordinary-witnesses-and-equal-index-class.md)：原q=(11,11,23,47)有参考普通迹平方判别式−d基本、类数1，故同迹唯一j；真模3排有限惯性、模p Tate迹排乘性，立方双射迫nG=±G。原生成元在四位确切阶(12,12,24,48)已逐步手算，故所有大素指数的原素指标r≡±1模各阶。同指标r=p、p≡5mod6只容负号，四域全部p≡5mod12支已排；d67/163更须p≡−1mod24/48。r≠p只限r；fine模六ε=−1不允许再删负号。
-
-R1396原c1在m=(p+1)/3的B_m：除“完全splitH且q≡1modp”外总质量O(p)，本原质量≫p²。六根真秩二、q=p补一层/固定坏位/David与全部非本原扣除沿原文及[本次逐字前态](open-archive-2026-11-29-before-cyclic-Fermat-slopes.md)；逐q的p^(3/2)界由R1400整线界加强。
-
-[R1400](results/R1400-original-adjacent-primitive-prime-slopes-on-cyclic-Fermat-quotients.md)：原c1、m=(p+1)/3的同一B_m，所有完全splitH且q≡1modp的已标记非零剩余线，每线总e_q logq≪p√logp；本原质量≫p²迫≫p/√logp条不同线和不同本原q。每条μp对角子群真在H下降；同一Fermat商上D=2x*∞、t≈p/√logp的RR核截面在真实P非零，整minor系数及全部非p尾给整线界。零向量O(p)另扣，所有域/属零商/位选择含；无反向个数上界，不排c1。
-
-[R1402](results/R1402-original-rational-Heisenberg-second-lift-and-quadratic-Bernoulli-obstruction.md)：原有理三尖基点锁定真实Heis纤维e_P∈H¹(Q,ε_dω²)，含s_B的IA剪切；原T上第二提升与全部p−2个正属循环商第二提升同零。非零则小域J=Kζp有普通类群ε_dω²商且p位全split；固定K₂消其Kummer对偶类群后只剩一条全单位线，Stickelberger及精确同余迫p|B_(p−2,ε_d)。Bernoulli为unit即全过第二箭头，逆命题/更高层未付。
-
-[R1404](results/R1404-original-all-cyclic-Fermat-quotients-exact-common-local-p-depth.md)：原同指标c1的全部p−2个正属循环商、所有w|p：同一s=v_p(log_E([p+1]Q))−1下，D=[P−B]可除p^(s−1)再过末p−2箭头；全商全位的共同最大p幂恰p^(s−1)。真t−1光滑图、特殊有理纤维及好整微分每次π差分给临界严格深球，wild唯一下降；原双曲位给反向。全体当地p可除恰原第三位消失，不推全局。
-
-[R1405](results/R1405-original-cusp-isogenies-exact-Selmer-groups-and-last-global-lift.md)：全部正属循环商的两外端：φ:J→J/⟨S⟩有Selφ=Hom(ClH,Fp)=0，dual ψ有Selψ=O_H×/p≅Fp²，实际B−O1/O0−O1的Miller类给整基，两个Sha核均零。MU.3的完整有限对数余式给p位ψ全单位/φ全未歧，非p好模型亦精确；已过末p−2全局箭头即真p可除。全部原D在同一未歧p次当地域可p^s除；中间层仍开。
-
-[R1406](results/R1406-original-all-nonzero-scalars-exact-cusp-Selmer-and-cyclic-ranks.md)：四固定域同指标全部c≠0（c0已由R1378排）：原α^cU^p+β^cV^p的每个正属商，Selφ=0、Selψ全单位，P_C−O1及O0−O1给cα、c(α+(b/a)β)整基。满圆分惯性与非零尖Miller排高p挠，P_C−O1真非挠；不同商push/pull正交，完整Jac在H秩≥p−2，在Hζp秩≥(p−1)(p−2)。未假c1基点或中间Selmer界；变化Jac无一致反向秩界。
-
-[R1407](results/R1407-original-Cartier-kernel-Atiyah-lengths-and-etale-towers.md)已确定原Cartier核B的全部Atiyah因子：每个支持点R恰一项F_(b_R)⊗T_R^−1，长度是原Fourier行零阶，含O及全部非约化根。R1403给(ℓ+1)Σ(b_R−ℓ)_+≤p−1−2ℓ、支持≥(p+1)/2。所有p∤n的真étale塔属1+n²，a=1+s_n、p-rank=n²−s_n；角色轨全零/全可逆由Fp模型、反演与F²=−p证明。n2的固定E*:y²=t³+t²+t普通/超奇异分别给(2,3)/(5,0)。R1061已付双盖、B=𝒜∨及FM/原三挠/环境奇异，不重记为新；原d≤1仍待。
-
-[R1408](results/R1408-original-Bloch-symbol-line-and-finite-dilogarithm-at-the-CM-cross-ratios.md)把原任意c的[x]−c0²[α]置于固定Bloch符号线：边界pW全部有限tame消，固定K₂无p后，显式G_d给同一b。对所有w|p，(c−1)L₁(S)=0、−(1−c²)L₂(S)/(1−A)=bdε(p)τB_(p−2,ε)/(p−2)。完整ν边界公式控制未知p倍修正到p³；不是只用模p符号。c²1且Bernoulli unit迫原pre-Bloch类零；c≠±1且Bernoulli零迫固定六次f_d|L₁、f_d²|L₂，实际六根不在Fp故准确重数1/2。尚未排后者所有大p，也未用未知regulator除法。
-
-[R1409](results/R1409-original-Heisenberg-fibre-as-a-cyclotomic-unit-and-adjacent-Frobenius.md)在c1原点上以带B根积盖严格识别原Heis纤维为ρ^b，ρ是显式非零εω^−1圆分单位，b与R1408完全相同；从universal缩回有限Kummer域的Δ核及小域下降都付，故原全部循环商第二提升同过 iff b=0。ρ在p当地pth iff B_(p−2,ε)=0，截断π^(p−2)首项和U_(p−1)/U_p/U_(p+1)全部尾支付；此时固定线有非平凡未歧、p全split扩张，原纤维还需b≠0。每个真实相邻splitH、q1modp位满足同一ρ^[b(q^f−1)/p]=ζ^[f(A_q j−B_q i)]，保s_B实际IA与剩余次数f。不假已知原素数的Chebotarev分布，不排c1或跳高层。
-
-R1411–1417 全文、原公式和各边界沿[完整前态](open-archive-2026-11-29-before-moving-Fourier-rows.md)及[索引](results.md)：真full-level Runge固定曲线有效但统一小高度未付；CM最小度相位的单侧预算恰满。R1415固定权34的真Cartan读数有h≤(7/6+O(logp/√p))h(jF)+O(p logp)，仅半定向质量，常数不足。R1416同B_((p+1)/3)非标量质量O_d(p√logp)，c1留下≫p²本原标量质量、Frob±I/q1modp/splitH/全射线。R1417在同一子集迫≫p/logp个CM轨；两K位各半权、无域次数的短全核保真。R1400另给≫p/√logp条Fermat线及q，未假标签独立，无反向界。
-
-[R1418](results/R1418-original-nonreal-CM-neighbour-and-high-order-scalar-primes.md)：四域全部原大素r,p的B_r=Z^p，不需c1或p惰K₀。ε=δζ₃、β=(r−ε)/√−3的非零三挠纤维给x(βG)正质量≫r²，唯一K₀位半权，q同时split K/K₀且原[r]G=εG、j_r近j_A。R1416权12证明与p模12无关，t=√p、r²≫p使非标量只o(r²)。O₀/(r−ε)=Z/N唯一ann理想和全坏/∞界扣所有小阶，余同一正质量有A[p]标量及ord G>r^(2−η)，ord|r²+δr+1。q≥dp²/4且只导子p环类全split；一般αI非±I，不称全射线，无反向质量界。
-
-[R1420](results/R1420-original-complex-neighbour-primitive-mass-and-two-CM-rays.md)：同指标c1的β=(p+ζ₃)/√−3零纤维，u=(p²−p+1)/3；理想Möbius给半权原始质量φ(u)ĥG+O(τ(u)polylogp)，实际ord G=u。全部六根在−ζQ_i的四读数保持深度，扣不splitH/q≠1及非标量后仍≫p²/loglogp，π_M≡1(β)、π_A=±(1+pθ)。同一q的双CM范数给q≳p³，两模射线同时分裂；原逐Fermat线界给≫p/(√logp loglogp)条线及q。零纤维与R1418非零三挠纤维严格区分；仍无反向质量/个数界。
+R1418一般r的β=(r−δζ₃)/√−3非零三挠纤维余质量≫r²，保同q双CM、A[p]标量及ord G>r^(2−η)，仅环类全split。R1420同指标c1取β=(p+ζ₃)/√−3零纤维，u=(p²−p+1)/3的本原质量≫p²/loglogp；同q双范数/六单位迫q≳p³及两CM射线全split、线/q≫p/(√logp loglogp)。都未给原分母相反质量界；所有坏位/原始扣除在全文，不能用Chebotarev密度替代。
 
 [R1424](results/R1424-original-denominator-adjoint-character-and-CM-marking-readouts.md)：在四域同指标原i的modp²首伴随差上取Tr(JC)，得满反圆分χ:G_K→Fp，导子恰N O_K、N=radZ，p/d全为零。每个原分母真实Tate指数6p v_qZ及同一Weil乘子给非零惯性6v_qZ·N_A(v)；真模六迹把全部小范数理想核扩大至9p²/4。原始理想射线注入及自适应停止/小范数尾给liminf logN·loglogp/log²p≥2，也把旧Gaussian R158最小支撑常数1改2；不把四域height搬给Gaussian。对同一标量邻q，χ(Frob)=−4db/λ·N(k)/(N(h)−N(k))准确读CM双陪集，AC.6等于原radZ全部位的物理惯性权×p次剩余指数和，方向/符号/两K位保全。p²仍标量时q≥dp⁴/4且无轨区分，未证明其质量小。新的相反根基界或同一射线取值约束仍待。
 
@@ -58,6 +30,9 @@ R1411–1417 全文、原公式和各边界沿[完整前态](open-archive-2026-1
 [R1429](results/R1429-original-marked-denominator-ray-array-and-high-character-vanishing.md)：原N的每个D位按Tate连通线组成互不交a_C，乘积(Z⁶)；真主式为(Z^{6(p−1)}U_F,C/U_A,SC)=a_C^(p²−1)，包括p处完全相消。在整个R=Cl_(𝔭^(p+3))(D)/p有[a_C]=[(Z⁶)]+c3 r_C，固定深W的r_C为p+1个不同范数一向量。原t2时全部异，t≥3时全部同，正好原全商当地p可除条件。全高特征ρ^j（含quadratic）均消，不需相应普通类群p部消；pro-p射线自由商另付每个非实高W_j至少一份。所有这些固定h_j给同一N标记的齐次式( DR.4 )，各fℓ/位数保真；原Z的实际大小、不同素因子的相干消去仍需消费，方程数不代上界。
 
 ## O1：原两jet及真实p进位
+
+[R1430](results/R1430-original-Fourier-three-flags-and-complementary-Dixon-Lame-determinants.md)：原双旗互补接同一θ/η Fermat三盖，f±解(D²−2U)f=0及三阶谱±v；Wℓ≍φ^(2r)B_r且B_r∈k[U]≤r，所有pth歧义由全极界消掉。两原标记的B_(m−j)阶恰(j+1)(q−j)，0≤j≤q。每个φ_n=Φ(U^n)有完整实际三旗核U_(2m−2n−1)⊕g+U_(n−1)⊕g−U_(n−1)，其三旗Wr𝔅_n同φ_n成几何常比。原K_S在M=F*O(S−O)平坦帧的全部RR基给a_i∈K(U(S)^p,V(S)^p)、a_(2n)=1/(2n)!，相对Cartier精确锁D^(2n)φ_n=δ^(2n)和比例δ^(2n)/D^(2n)𝔅_n。最高p−1阶全部保；原q≥7及e/K4非同零仍待，不把整族归一代指定端值。
+
 
 [R1428](results/R1428-original-Cartier-polynomial-flags-and-all-Wronskians-nonzero.md)：两原相邻Fourier输出φ、φ−在同一F_*L中的Atiyah块，严格由Miller乘子g±和U_j=kerD^j给实际嵌入；F*U_j的全局差坐标平凡化及adjunction Hom维j，排除抽象分解未对齐导数旗的缺口。Hφ=g+U_(m−1)⊕g−U_(m−1)，共同核换基aU_(m−1)⊕bU_(m−2)；D²Y非零给全p维K=aU_m⊕bU_(m−1)。最长τ段和ℓ=m最后分母槽一起证明全部Wℓ≠0，1≤ℓ≤m。原近顶Π_r∈k[u]≤r及µ3字符给Π0、Π1、Π2/u各为真单位。仍未得q≤4或e/K4非同零；继续消费互补minor/同源原参数。
 

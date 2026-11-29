@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原全 Fourier 幂行的三旗、Dixon–Lamé 互补与准确尺度（已证明）**：[R1430](results/R1430-original-Fourier-three-flags-and-complementary-Dixon-Lame-determinants.md)从同一实际旗得到全部Wr互补及固定Fermat三盖两条Lamé解；原两端整阶为(j+1)(q−j)。全部φ_n的三旗Wr无pth歧义，原平坦RR基/相对Cartier给尺度δ^(2n)/D^(2n)𝔅_n，最高p−1阶也付清；q≤4及指定两槽仍开。
+
 - **原固定P下一p层的完整Picard读取与双项norm源（已证明身份；来源札记）**：[固定P下一p札记](notes/2026-11-29-original-fixed-P-next-p-finite-Picard-reader.md)以真实pP二项有限log、完整整cochain和先投影后除p读取原最高权W/p²。Teich平均后同一norm参数锁真实仿射首p形状为ψ♯与ψ♯^(p+2)两项；节点、原Ω/b-map变形全部保留，两个标量及低位未求。旧RC与regular收缩的精确p亏项已核。
 
 - **原相邻 Fourier 输出的同一导数旗及全部 Wronskian 非零（已证明）**：[R1428](results/R1428-original-Cartier-polynomial-flags-and-all-Wronskians-nonzero.md)由实际Miller乘子、Frobenius拉回平凡与Hom维数，锁两Cartier核块的真实嵌入。常数域完整p维直和排全部1≤ℓ≤m的Wr退化，含顶阶最后槽；原Π0、Π1、Π2/u均unit。三个单位尚非原e/K4，d≤1仍开。
