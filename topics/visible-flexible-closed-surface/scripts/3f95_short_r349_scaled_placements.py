@@ -81,6 +81,8 @@ def main():
     ap.add_argument("--curvature",type=Path)
     ap.add_argument("--out",type=Path,required=True)
     ap.add_argument("--radius",choices=[".113",".115"],default=".113")
+    ap.add_argument("--require-placement",type=float,nargs=2,metavar=("SCALE","HEIGHT"),
+                    help="Choose the lowest-scale certified rectangle containing this warm physical placement")
     args=ap.parse_args()
     old=json.loads(args.wide.read_text())
     if (old["schema"]!="actual-R349-complete-lower-placement-and-later-cut-box-v1" or
@@ -93,7 +95,14 @@ def main():
     boxes=[box for pair in CHOICES if (box:=budget(old,k,radius,pair)) is not None]
     if not boxes:
         raise ValueError("No whole-cap placement rectangle passes")
-    best=boxes[0].copy()
+    valid=boxes
+    if args.require_placement is not None:
+        scale,height=args.require_placement
+        valid=[b for b in boxes if b["lambda_bounds"][0]<=scale<=b["lambda_bounds"][1]
+               and b["height"][0]<=height<=b["height"][1]]
+        if not valid:
+            raise ValueError("This placement falls outside every proved rectangle")
+    best=valid[0].copy()
     best["lambda"]=best.pop("lambda_bounds")
     identities={key:old[key] for key in ("actual_r349_r354_retained","original_prefix","original_meta",
                 "original_bridge","earlier_source_receipt","baseline_reference","upper_size_corner",
