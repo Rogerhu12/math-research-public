@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **首次登记／唯一半权完整五原种子二十列与泛χ普通覆盖** — [2026-11-29-essential-four-unit-four-unique-half-five-original-seeds-whole-quartic-generic-chi-cover-first-8542-input.md](notes/2026-11-29-essential-four-unit-four-unique-half-five-original-seeds-whole-quartic-generic-chi-cover-first-8542-input.md)：源1db903f9/16633B，最终输入08e75cf6/11626B；全3外围、原一矩、完整Nw的20列先成，120s/1GiB，固定1再旧unit四次，末六原完整回纯χcover，不含因式/常数域尾，尚0次数学。
+
 - **已证明／唯一2+2条件商的两真参数及四个完整原节点多项式** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-balanced-two-parameter-four-original-node-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-balanced-two-parameter-four-original-node-model.md)：已付h/k后X=1/A、t=hkZ/(X−16)覆盖全余面；真实行P/N和全τN给4条显式QQ[X,t]来源，两组实际点全部保，交换尺度符号完整；W0全原单位。0执行，未宣四式充分或整面空。
 
 - **已证明／三邻原n与D均值mu同时零整面排空** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-zero-D-mean-face-is-empty.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-zero-D-mean-face-is-empty.md)：真实T差普通unit、T³=c2T+W、完整三mean恢复λ27k/11/c2/W；同一v和原Nw再给两三次，普通组合返G(14443/56232)>0常数。整n0商muunit，不称n0闭，零程序。

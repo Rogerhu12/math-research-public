@@ -1,0 +1,26 @@
+{
+  "number": 3809,
+  "session": "Astra-ISP-8542378f-20261127",
+  "invocation": "ISP-8542-20261129-unique-half-five-original-seed-generic-cover-3809-first",
+  "mathematicalAttempt": 1,
+  "mathematicalInvocationsBeforeRegistration": 0,
+  "sourceBlob": "1db903f94e5f8f41e47493a63b0d8b8f3c9a6d96",
+  "sourceBytes": 16633,
+  "sourceSha256": "e318d55e1f064142f67910f296045aaeaa353997e35d5e6ec9e355d69af820f5",
+  "inputBlob": "08e75cf65667486ad371737dd91a5e83ac7f02d7",
+  "inputBytes": 11626,
+  "inputSha256": "eebbe1d36300d882fa739c3573bb191702dad03a708bed581294639cf9f6a6fe",
+  "innerSeconds": 120,
+  "addressSpaceBytes": 1073741824,
+  "outerSeconds": 135,
+  "python": "3.12.14",
+  "pythonFlint": "0.9.0",
+  "fixedSeedCount": 5,
+  "fixedColumnCount": 20,
+  "targets": [
+    "one",
+    "literalOldUnitProductPower4"
+  ],
+  "fixedEnd": "complete ordinary six original pure parameter sources and exact pure chi cover only; no factorization or chi fields",
+  "rawOutputsTemporaryOnly": true
+}
