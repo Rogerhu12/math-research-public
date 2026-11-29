@@ -231,3 +231,13 @@
 - 实处范围札记已真推bd2ed900302a1b09527f217fb96cd02ce8c0f3fd，父e32591756e12d02e431d5cc9d80763f53a5b9cb6，12:06:06Z真实pull、两README空diff、首次push成，all4同步clean。
 - 12:17Z前后环境短暂unavailable，首次写入返回transport disconnected；12:18:19Z恢复后工作树仍clean，确认无部分修改后重试原文本写入。无结论丢失、无远端替代提交。
 - 本push规则：本地真实pull至 d271fd4f59d123e8a7071cb85bc1705c6a73eacd（2026-11-29T12:19:10Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1376 原Beta共同四次盖与倍二留数
+
+- root全文独核f268160031a62cf58632802ed970244ad11b0d7c，O2全文cross PASS。亲读Vidūnas原arXiv math/0504264v2 §2.1式(2.4)，仅此四面体母函数引用；首个分母零4k−1前全系数约化，x=−2处锁完整末项，不能延长终止比较而漏掉它。
+- 实际Eβ弦切倍二、dz/t的完整拉回常数、Laurent次数界与两个−p−1槽逐算；最高A_k在两分子的零处log导均为零，余下全纯性锁a₊=a₋，最终留数系数−2^(3−10k)/Zβ准确。原Y4上Y=−v₀y/6、ωβ与两角色及v₀^p相位逐核，未把绝对/相对Cartier混用。
+- 立方变换的两个φ′/φ、(1−ψ)/(1−φ)因子、P/Q规范及D₀的log导全核；母函数唯一常数一解给身份。原g_m与真正h_N的Euler式只比较<p全段，清分母后总次数<p给完整1376.5，两CM根在p>37普通且简单。原g仍保缺项b_kφ^k；反演不变及头尾锁完整误差L_N，不能把其两端unit当实际AB配对非零。
+- O1后续的I_N·C_D³混合式经实际反演重新回到已登记R1313.5 C_D²/C_D⁵两槽，已识别重复，不另立结论。继续原互补三挠角色的真实六行，原末门仍OPEN。全文纸面，无数学程序或新窗口。
+- R1375已真推bd18df2a497c43c6a2dba303b95cab3294d0ed80，父d271fd4f59d123e8a7071cb85bc1705c6a73eacd，12:19:10Z最终真实pull、两README空diff。首push非FF即rebase，第二次成；all4同步clean，H/open逐字前态归档。
+- 本次首次写新H归档时工作卷满，仅出现未跟踪部分归档；原四入口未变。核tracked全clean后，将R≤1100的951个旧result仅移出稀疏工作副本，Git对象/历史完整保留，释放约12MB，随后可用43MB；旧文改用git show HEAD:路径。重写完整归档后继续提交。
+- 本push规则：本地真实pull至 eb1ae5bc32b655f4e042dcf87c8ff72986d802ca（2026-11-29T12:24:45Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
