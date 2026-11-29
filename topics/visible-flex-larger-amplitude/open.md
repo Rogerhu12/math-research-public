@@ -114,4 +114,6 @@ R861固定首弧同一真材料点混合l²系数随相变号排精确同g、不
 
 [R863](results/R863-true-feedback-sleeves-pay-the-initial-metric-tolerance-over-four-complete-annuli.md)：每个lip两端全宽.0095真实袖、完整ψ和相，横/混合Gram精确、真初g算子<6.4e−7；中央.881/全.17预约和三端矩保。整D<4.74/held>.9585/握≥1；真实高阶停钟及四rim非C4网络在实际嵌入条件下恢复全E3不等形。固定非零袖误差不冒精确同g或最终精化；中央两Gram、全II/连续法向符号/全reach仍欠。
 
+[R864](results/R864-a-moderate-common-flow-weight-on-both-entire-skew-cores.md)：原中心1.5与真±.1422不变，真实世界经差二阶抵消、五段全纬度界及全部skew付Λ16时两整核每点每相每offset n·X>.000239。全空间单一光滑Λ(y)∈[1,16]在|y|≥.028001恰1，仍>.000085。有限lip共权区间含16不代连续；全reach仍须同一场两lip全II/全偏移符号。
+
 全部几何比例、一个固定g、全域1e−6与同输入空间/频率/时间精化须在同一个闭场上同时成立；未做到即接着真实欠项。根§15保完整源参/run/整身份及必要结论，raw留runner。
