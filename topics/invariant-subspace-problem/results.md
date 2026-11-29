@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **已证明／一般三邻n、D均值mu与内部边和f共同零面普通排空** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-zero-D-mean-zero-internal-sum-face-is-empty.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-zero-D-mean-zero-internal-sum-face-is-empty.md)：真实Nw/ED/PD/Q2恢复全A与D交叉，Mv=η²(u+2)/2，真实D边积W=−α²u Mv/(6η²)返旧unit。n0得(mu,f)=1，合(mu,Q)=1为(mu,fQ)=1，不称整n0闭。零程序。
+
 - **已证明／唯一半权原零点两插值系数单位及准确首一六次—四次模型** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-zero-node-coefficient-units-and-monic-six-quartic-original-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-zero-node-coefficient-units-and-monic-six-quartic-original-model.md)：原Ew直接付β/γ，旧权普通式付j*，完整P/N型及差商给Q6/R4与Ew/Pw/Nw双向；Q6单位常数恢复β逆，完整H恢复Wi逆，准确原参数/尺度基环上≤6生成，不宣全参数有限。零程序。
 
 - **实际成功／唯一半权Aχ整个零头排空、真D四次首项单位** — [2026-11-29-unique-half-Achi-zero-first-success-8542.md](notes/2026-11-29-unique-half-Achi-zero-first-success-8542.md)：run46298823764/job141458812391，首次0.114007122s/0/39412KiB；全部三个外围系数先形成，整个QQ4的索引0逆消回真实D，普通右端c³Θ¹⁰χ²。Aχ整原商unit，四次首项支付；一般四次与完整分支未闭。
