@@ -303,3 +303,7 @@
 ### R1077§17：固定二挠积分、完整逆支方差与裸全母四差
 
 固定Z_S成为三个真定点积分，全[a]拉回严格留下完整逆支方差；原整数Γ生成元的裸四差全log非零。此结论在施原eτ之前，不能将全域四差代作native比较。 [同编号全文](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
+
+### R1077§18：原O盘双差商、真实Γ转置与完整单位矩
+
+固定全log由同一O盘的完整双差商表示；eτ及Γ转置保全实际补项后给原单位轴Cauchy积分。最低p−2矩和全部高项均在，原单槽不同于全Δ母量。 [同编号全文](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。

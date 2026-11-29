@@ -9,7 +9,7 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-e63-and-original-s.md)保至 R1067§154、R1073§46、R1076§17 及所有旧归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)。
 
-- 最新实际pull --rebase：公开04:42:20 UTC/main 9e624ab3b37d179a5ddf5387e9a5dc9573d8ec34（2026-11-29），私库04:42:09 UTC/main b0ec2269ccbd25af8d758011093af3a67a506de2（2026-11-29）。
+- 最新实际pull --rebase：公开04:42:32 UTC/main 578925414d1ad726caf71b4f1ee3e1088399cea7（2026-11-29），私库04:42:38 UTC/main 8d29f8391cd2ece8a77e3056c97f30698e058535（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse，后续pull不加depth1。Git元数据现为持久目录 /workspace/scratch/0b097461a16b/rank2-git-20261129-0356/{public,private}。03:52重启后，重新部分克隆的3431/3选中文件与工作树逐字全同，再正常pull；无未推结论丢失。完整环境及此前研究状态保于 [逐字前态](notes/2026-11-29-handoff-before-full-translates.md)，恢复链见 [环境记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。本地只做文本/哈希/语法，勿手删packs；不入可重算输出。
 
@@ -24,9 +24,9 @@ R1067旧卷与所有公式见上档。§§128–140 [完整双矩与真比较](r
 
 ## 新固定 E63 输入与未闭主桥
 
-R1077已登记至§17，全文见 [E63完整源](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)及 [原O母量续卷](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
+R1077已登记至§18，全文见 [E63完整源](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)及 [原O母量续卷](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
 E63两点由5/11二下降独立；κ=2−δ、D=252、h=D/κ。完整ε63、253平滑、真实θ、usual全Selmer s≥2且坏s≥4保全；JLK两变量及局部整基给两位真实I^s，不借全域自由假设。固定R_h(ξ)=0、R′_h(ξ)≠0，全部π/β纤维与κ²四十二标记已付；固定Cauchy全矩不得代原单槽。
-固定Z_S成为三个真定点积分，全[a]拉回严格留下完整逆支方差；原整数Γ生成元的裸四差全log非零。此结论在施原eτ之前，不能将全域四差代作native比较。 原坏条件与完整非零量的比较仍未闭，主定理未完成。
+固定全log由同一O盘的完整双差商表示；eτ及Γ转置保全实际补项后给原单位轴Cauchy积分。最低p−2矩和全部高项均在，原单槽不同于全Δ母量。 原坏条件与完整非零量的比较仍未闭，主定理未完成。
 
 ## 原 S 的独立直接门
 
