@@ -24,7 +24,7 @@
 
 [R335](results/R335-two-pulse-R329-complete-extended-disk.md)保原M9整∞盘，双脉冲真外接到r=26/25，末m3约−1.30e−5，完整新盘连续Gram<7.759e−8、reach>.1329；固定同脉冲g与非零模式，两级数值2.063e−9→1.044e−9。它是新的外口输入，中央桥继续。
 
-[R337](results/R337-exact-three-sector-disk-optimal-reach.md)给新三扇区**完整有边**平盘的准确同g等距族，强比例held/D>.20181656、δE/D>.10090828，最小reach准确233/1480>.15743243。1034深度格加独立1069156格对穷扫付所有点及外边法锥；真实非圆口正在接桥，不把独立盘比例冒闭面比例。
+[R337](results/R337-exact-three-sector-disk-optimal-reach.md)给新三扇区**完整有边**平盘的准确同g等距族，强比例held/D>.20181656、δE/D>.10090828，最小reach准确233/1480>.15743243。1034深度格加独立1069156格对穷扫付所有点及外边法锥；真实非圆口已有[全相位真芽闭合](notes/2026-11-29-3f95-short-closed-plateau-join.md)：W040原双臂强比例保留，但新桥共同g和定量reach未付；不把独立盘比例冒闭面比例。
 
 **长尾旧固定问题。** a294e03c…同g从M42独立.001675007210降至M54/h2场a5f0b093…的.001330388028，sampledκ8.68813；仍未达容差。R319/321的中央和外核预算、旧1364叶证的准确对象及接口见[接手H](notes/2026-11-29-3f95-handoff-at-takeover.md)，新场不继承旧reach。
 
@@ -48,4 +48,4 @@ root协调共享文件；r262_recovery、short_tail_extension、strong_geometry_
 
 
 
-<!-- 3f95-pulls --> 最新实际pull/rebase 2026-11-29 12:23:22 UTC；公开已读 b0f0a80c5c29793a49dbb7063dcf39b4b3a6fc3d；私已读 ca4afc7b53018354d89b841d01fa4e121ff42cf3。两个根和题README差异为空。
+<!-- 3f95-pulls --> 最新实际pull/rebase 2026-11-29 12:29:02 UTC；公开已读 b3d704078039c9e296ae76714f4bc9eb40d0b548；私已读 5f8c42b46764ecf1373acfd361b272fb523bb660。两个根和题README差异为空。
