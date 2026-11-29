@@ -1,0 +1,126 @@
+{
+  "source_run_sha256": "ab28328112d247e8832ef16cf457609492e6898f6212b25d522bd44342bd56c4",
+  "core_nodes": 2048,
+  "height_full": "71/125",
+  "phase": "7/10",
+  "target_D": "141/50",
+  "required_reach": "423/5000",
+  "permissible_curvature_exact": "5000/423",
+  "protected_K_upper": "11.798523456201",
+  "unlengthened_support_gate": "87/1000",
+  "designs": [
+    {
+      "S_exact_binary": "3242591731706757/9007199254740992",
+      "w": "1/100",
+      "sweep_margin": [
+        "0.004999999",
+        "0.005000000"
+      ],
+      "diagonal": [
+        "0.568088021",
+        "0.568088022"
+      ],
+      "H_over_D": [
+        "0.201449652",
+        "0.201449653"
+      ],
+      "uniform_center_lower_expression": [
+        "0.967454458",
+        "0.967454459"
+      ],
+      "uniform_held_lower_expression": [
+        "0.291749572",
+        "0.291749573"
+      ],
+      "uniform_held_over_D_expression": [
+        "0.103457295",
+        "0.103457296"
+      ],
+      "universal_beta_upper_expression": [
+        "1.474685708",
+        "1.474685709"
+      ],
+      "actual_complete_seed_beta": [
+        "0.394651003",
+        "0.395602846"
+      ]
+    },
+    {
+      "S_exact_binary": "1823957849085051/4503599627370496",
+      "w": "1/10",
+      "sweep_margin": [
+        "0.005000000",
+        "0.005000001"
+      ],
+      "diagonal": [
+        "0.576733835",
+        "0.576733836"
+      ],
+      "H_over_D": [
+        "0.204515544",
+        "0.204515545"
+      ],
+      "uniform_center_lower_expression": [
+        "0.985355754",
+        "0.985355755"
+      ],
+      "uniform_held_lower_expression": [
+        "0.297147961",
+        "0.297147962"
+      ],
+      "uniform_held_over_D_expression": [
+        "0.105371617",
+        "0.105371618"
+      ],
+      "universal_beta_upper_expression": [
+        "1.563798010",
+        "1.563798011"
+      ],
+      "actual_complete_seed_beta": [
+        "0.482454773",
+        "0.483493639"
+      ]
+    },
+    {
+      "S_exact_binary": "8196551321814303/18014398509481984",
+      "w": "1/5",
+      "sweep_margin": [
+        "0.005000000",
+        "0.005000001"
+      ],
+      "diagonal": [
+        "0.602155028",
+        "0.602155029"
+      ],
+      "H_over_D": [
+        "0.213530151",
+        "0.213530152"
+      ],
+      "uniform_center_lower_expression": [
+        "1.004221543",
+        "1.004221544"
+      ],
+      "uniform_held_lower_expression": [
+        "0.302837206",
+        "0.302837207"
+      ],
+      "uniform_held_over_D_expression": [
+        "0.107389080",
+        "0.107389081"
+      ],
+      "universal_beta_upper_expression": [
+        "1.684083390",
+        "1.684083391"
+      ],
+      "actual_complete_seed_beta": [
+        "0.606410445",
+        "0.607566778"
+      ]
+    }
+  ],
+  "S036_fixed_material_H_area": "71/12500",
+  "first_cycle_twice_radius_if_entrance_horizontal_radius_le_1p03": "2.813580456998",
+  "tail_twice_radius_if_cut_z_le_1p022_true_h_le_p0259_perturbation_le_p04": "2.810576657876",
+  "accepted_new_prefix": false,
+  "complete_new_geometry": false
+}

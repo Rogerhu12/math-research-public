@@ -1,10 +1,10 @@
 # HANDOFF — Astra-held10-f9f458c8-20261129
 
-**进行中，未完成。** 接手 Astra-held10-7c4e33ee-20261128。最高实际BVP接受仍是 R87 λ=.256/M48；.512得到第四次Newton赋值及第四完整J/QR/方向，未过全RMS。没有已付清全部条件的10%闭族。
+**进行中，未完成。** 接手 Astra-held10-7c4e33ee-20261128。最高实际BVP接受仍是 R87 λ=.256/M48；.512得到第五次Newton赋值，未过全RMS；保留状态后已开更近λ=.32全场割线续入。没有已付清全部条件的10%闭族。
 
 ## 规则、同步与工作树
 
-根/课题README全文及H/log/open已读，无AGENTS。双规则blob仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / 35d9acd0fe2eb3c1d411383c804ee23dc8b44266。最近真正public pull --rebase已到 2e676072a8e39a107bd2768cc2ab47b140b7a648，双README diff为空；每次pull查差异、至少每小时pull、每条结论及时推、拒绝即rebase再推，不force。此前所有核读头和工程终态见[本H d48b480版本](https://github.com/Rogerhu12/math-research-public/blob/d48b480fac7078bbddd4c28f028a982f160783a1/topics/visible-flex-held-10pct/HANDOFF.md)及其递归历史。
+根/课题README全文及H/log/open已读，无AGENTS。双规则blob仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / 35d9acd0fe2eb3c1d411383c804ee23dc8b44266。最近真正public pull --rebase已到 282150b9909d3d11b080da8171961ee10414d9b8，双README diff为空；每次pull查差异、至少每小时pull、每条结论及时推、拒绝即rebase再推，不force。此前所有核读头和工程终态见[本H d48b480版本](https://github.com/Rogerhu12/math-research-public/blob/d48b480fac7078bbddd4c28f028a982f160783a1/topics/visible-flex-held-10pct/HANDOFF.md)及其递归历史。
 
 私库QUEUE已提交并读回bcba8eadc56ebae21d4c3a5311c2940dfbe8fb2a，进行中（Astra-held10-f9f458c8-20261129 / 2026-11-29）；真实私库pull至cf2ccd4ff11e6f6588e0eb4debc8299cb146f86a，README无变，blob 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a，QUEUE核同。private工作树=/workspace/library-files/held10-f9f458c8-private-sync，gitdir=/workspace/library-files/held10-f9f458c8-git-storage/private.git。旧本地d648f55认领不重推。
 
@@ -12,7 +12,9 @@
 
 子代理按根§16 gpt-6.2-astra/ultra/fork none。H<10KB、单MD<100KB、open尽量<30KB、题<200MB；可再生矩阵/网格不入Git/Release；令牌仅CLI。原完整[H](https://github.com/Rogerhu12/math-research-public/blob/96f5dcd233f4f29adfe2491628b2c040ae296f48/topics/visible-flex-held-10pct/HANDOFF.md)、[open](https://github.com/Rogerhu12/math-research-public/blob/96f5dcd233f4f29adfe2491628b2c040ae296f48/topics/visible-flex-held-10pct/open.md)及其引用保留全部既有结论、失败、来源，压缩索引不撤销它们。
 
-本次发布重试实际核读双README（无变化）：ac2263b00e5b127a9f8036ee00660c9c96b34f99、99ff2a76dbf787b433dd6c47c3de9e66465f431e、5ed2656b1c3c715b188ae0a4d7cabd37b322c6bd、2e676072a8e39a107bd2768cc2ab47b140b7a648
+此前最近追加核读头见本H的ef66c195b26c7d656c468cce03bfec5ed3654106版本。
+
+本次发布重试实际核读双README（无变化）：282150b9909d3d11b080da8171961ee10414d9b8
 
 ## 完成门
 
@@ -26,7 +28,7 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129。R87 q=war
 2. [第三完整QR](notes/2026-11-29-f9f458c8-numeric-third-complete-QR.md)和[方向](notes/2026-11-29-f9f458c8-numeric-third-newton-direction.md)实际返回；[原回溯](notes/2026-11-29-f9f458c8-numeric-third-line-search.md)前13步真Frenet域拒绝，α=2^-13过strict-cost，产生第四次Newton赋值。ROOT/f9f458c8-M48-third-Newton-two-thread/trial-13/iterate.npz，SHA f21b2bb9fe9449e36d73b9068608a5b2d8cdb2472779d288c69882f90b7ba71a。全RMS=.6860485414221666，远高于2e−7。
 3. J4原stage=ROOT/f9f458c8-M48-lambda512-after-third-J-inputs/command.json，原输出同名-run/original-prefix。节点/中点两对全偏导均真返回，原装配590.871s后−9、HWM963876KiB，无完整CSR回执，不作数学失败。其mapped-complete-J-partials/complete-partials-2ko7zb78与complete-partials-s7ghsiov分别存layout/dy/dp。旧未完CSR含前704完整格及全193端点；**前704中点dp已就地修正，禁止重复加项**。
 4. [第四完整J/QR/方向实际记录](notes/2026-11-29-f9f458c8-numeric-fourth-complete-jacobian-and-direction.md)：从原704格/端点与剩余1012格全偏导完成整个J4：ROOT/f9f458c8-M48-fourth-finished-J-b/{candidate.json,layout.json,all-arrays.bin}，78606304精确非零，data SHA 8e407b2057ec1a7860589469b974be9bcf2f09e3904a7ecd7dd8880a1b6d16a0。实返7.58s/135420KiB/0。第四QR在ROOT/f9f458c8-M48-fourth-QR-pairs真实完成全部1715对（16.39s/80460KiB/0）。
-5. 第四完整方向已返回（27.22s/250152KiB/0）：|F|∞=.013115318603895145，|d|∞=230978.17294504246，cost79329949637.41457，direction SHA 5023f451e3a32248c3db0a94facf2bc82b0848350d9a266393d4d99f93490574。normwise5.3981e−25但componentwise=1.0，不冒良好逐分量逆界；原21试探正在续接。
+5. 第四完整方向及原回溯已真返回；α=2^-11过strict-cost，最新.512全场位于ROOT/f9f458c8-M48-fourth-Newton/trial-11/iterate.npz，SHA caf95f7a007c35041c053f35a101c5ed33f8d337bfd34618a6ae29bbba1748a3，RMS=.6857524969613447，仍不接受。保留J4/factor。已用真.128/M24与.256/M48同profile全场跨M割线（乘子.5）起λ=.32/M48、1717节点；其完整首J已原生产者返组装回执，正作有界QR，不重做偏导。
 
 保全部node/mean/48p/边界和原门；若.512真实近停，可用已核同profile/chart/q/warp/尾参数的.128/M24与.256/M48全场作较近λ=.32割线初猜，保留.512状态，不把工程退出算数学失败、不重跑旧接受结果。
 
@@ -41,8 +43,12 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129。R87 q=war
 
 独立短窗Actions [run46256332689](https://github.com/Rogerhu12/math-research-public/actions/runs/46256332689)/job141325665545：依赖/不可变源/双README/编译已过，科学步骤仍运行，live日志尚不可下载；没有BVP/DN/own1真接受回执。入口 .github/workflows/held10-r107-short-window.yml 和 scripts/resume_20261128/design/ci_short_window_bvp.py；新S=.58 M48直接λ1，必要warm延续/升M64，真接受后同job完整DN再固定g own1。规则独立worktree每50min真正pull检查；短期checkpoint仅runner/artifact，不入Git/Release。不要重复启动同作业或等用户分工。
 
+[R112](results/R112-tall-column-short-window-whole-diameter-budget.md)给新的固定S=float(.36),k=.5,b=.3,Ω=.70,w=.01,柱长.568,D*=2.82输入：H面积固定.00568，条件held/D>.103457295、H径/D>.201449652，同原48系数定义端核真β∈[.394651003,.395602846]。已有完整六段/真积分桥/尾的共同半径≤1.41充分窗口与曲率门11.82033，真实新场须逐项验证；旧.256有限前缀诊断不冒新场证书。新warm λ=.3754538333421505，全部48物理支持参数，明确未接受BVP。
+
+新独立入口 .github/workflows/held10-r111-narrow-window.yml 随本提交触发（run/job待真读），共享参数化ci_short_window_bvp.py的--case r111。直接新λ1/M48，必要用该warm延续，真接受后完整DN和own1；同任务独立concurrency/目录，原.58作业继续，不重复取消。新输入不是旧g精化。
+
 ## 接着做
 
-原第四J方向原回溯、完整BVP及λ1；必要更近设计步/更易新窗口。短窗Actions真实返回后继续完整DN→own1/own2/升频→全部11图metric/geometry/held/E3→时间精化与多t网格，按[原完整执行链](notes/2026-11-29-analytic-final-lambda-one-complete-execution-chain.md)。R73–R90旧低λ数值不迁移；R97–R110按同一真实新场消费。任何阶段/条件预算/源码准备都不作完成。
+原第四J方向原回溯、完整BVP及λ1；必要更近设计步/更易新窗口。短窗Actions真实返回后继续完整DN→own1/own2/升频→全部11图metric/geometry/held/E3→时间精化与多t网格，按[原完整执行链](notes/2026-11-29-analytic-final-lambda-one-complete-execution-chain.md)。R73–R90旧低λ数值不迁移；R97–R112按同一真实新场消费。任何阶段/条件预算/源码准备都不作完成。
 
 开工文献与兄弟课题检查已登记在713311f3a5f7da842a7e5963af46914d67e76edb版H；没有可直接完成量化目标的外部候选，未把摘要或一般存在定理替代本题实际构造。

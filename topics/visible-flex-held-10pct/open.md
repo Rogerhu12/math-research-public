@@ -12,6 +12,8 @@
 
 新短窗Actions run46256332689/job141325665545已在真实科学步骤执行，依赖/编译/规则已过；按实际full BVP、DN及own1返回续接。新warm参数λ约.278724只作初猜，其四级核心诊断不算完整g精化。[R109](results/R109-exact-short-window-warm-reparametrization.md)已严格付清同q、同原几何核心的短窗精确换参（整盒正曲率和两端主模符号），其有限截断仍须完整BVP接受。各实际返回后更新本文件和H，不在job启动或短期artifact保存处收尾。
 
+[R112](results/R112-tall-column-short-window-whole-diameter-budget.md)的新S=.36/柱长.568/Ω=.70/D*=2.82路线已备全部48物理warm参数（λ≈.375454）和独立Actions入口；固定正面积H不随网格缩小，端核圆化补偿降至.3956。全图直径/曲率有具体分区充分窗口，仍须新λ1完整场付清。原.58和本地更近R87 λ=.32同时保留并按真实返回推进。
+
 ## O2. 真实非线性尾与闭合
 
 真λ1后按[完整执行链](notes/2026-11-29-analytic-final-lambda-one-complete-execution-chain.md)的stage→DN→own/升频接口执行。必须保全高度全部模/零模、β、物理材料角、真实mean、cut、完整DN及8outer；Robin与旧场响应不能替代新边界。

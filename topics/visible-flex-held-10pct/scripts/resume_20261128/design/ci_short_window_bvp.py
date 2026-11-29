@@ -31,7 +31,17 @@ def main():
     parser.add_argument("--repo", type=Path, required=True)
     parser.add_argument("--work", type=Path, required=True)
     parser.add_argument("--save", type=Path, required=True)
+    parser.add_argument("--case", choices=("r107", "r111"), default="r107")
+    parser.add_argument("--prepared-bootstrap", action="store_true",
+                        help="Use the complete bootstrap from an earlier step of this same job")
     args = parser.parse_args()
+    tall = args.case == "r111"
+    halfwidth = .36 if tall else .58
+    geometry = {"halfwidth": halfwidth, "phase_end": .70 if tall else .61,
+                "held_width": .010 if tall else .54, "target_curvature": .5,
+                "transition": .3}
+    if tall:
+        geometry.update(full_column_length=.568, diameter_budget=2.82)
     repo, work, save = (path.resolve() for path in (args.repo, args.work, args.save))
     if any(path == repo or repo in path.parents for path in (work, save)):
         raise ValueError("Keep generated fields outside the checkout")
@@ -47,8 +57,7 @@ def main():
     env["PYTHONUNBUFFERED"] = "1"
     state = {"source_commit": subprocess.check_output(["git", "-C", repo, "rev-parse", "HEAD"],
                                                       text=True).strip(),
-             "geometry": {"halfwidth": .58, "phase_end": .61, "held_width": .54,
-                          "target_curvature": .5, "transition": .3},
+             "case": args.case, "geometry": geometry,
              "equation": "original portable R53 material, six-ramp profile",
              "accepted_prefixes": [], "attempts": [], "closed_surface_verified": False}
 
@@ -77,8 +86,16 @@ def main():
         return command
 
     save_state("restore original chart, ports and native sources")
-    run("bootstrap", scripts / "resume_20261126/tail_recovery_setup.py",
-        "--repo", repo, "--work", work)
+    if args.prepared_bootstrap:
+        bootstrap = read(work / "recovery-setup.json")
+        for name, expected in bootstrap["generated"].items():
+            if digest(work / name) != expected:
+                raise ValueError(f"Changed same-job bootstrap output: {name}")
+        state["bootstrap_sha256"] = digest(work / "recovery-setup.json")
+        save_state("same-job source, chart, baseline port and native setup returned")
+    else:
+        run("bootstrap", scripts / "resume_20261126/tail_recovery_setup.py",
+            "--repo", repo, "--work", work)
     seed = read(scripts / "geometry_f9f458c8_short_endpoint_seed.json")
     coeff = seed["seed_normal_support_coefficients"]
     if len(coeff) != 48 or coeff[0] != .012 or not all(math.isfinite(x) for x in coeff):
@@ -113,7 +130,7 @@ def main():
         name = f"prefix-{ordinal:03d}-M{modes}-L{target:.10g}"
         out = work / name
         core_file = work / (name + "-core.json")
-        write(core_file, dict(homotopy=target, halfwidth=.58, transition=.3,
+        write(core_file, dict(homotopy=target, halfwidth=halfwidth, transition=.3,
                               target_curvature=.5, curvature_blend=1,
                               quadrature_order=12, integration_cells=64, transition_cells=24))
         options = ["--base-driver", design / ("prefix_resource_driver_v5.py" if raw else
@@ -175,13 +192,24 @@ def main():
     # M the angular resolution is changed through the actual worker's full port.
     for modes in (48, 64):
         baseline, port = port_for(modes)
-        warm_file = topic / "notes/2026-11-29-f9f458c8-math-short-window-warm-seed.json"
-        warm = read(warm_file)["studies"][-1] if warm_file.is_file() else None
-        warm_lambda = warm["new_lambda"] if warm else .256
-        warm_coeff = warm["normal_support_coefficients"][1:] if warm else coeff[1:]
         low_file = topic / "notes/2026-11-28-design-single-gentle-lambda002-m16-actual.json"
         low_coeff = read(low_file)["raw_return"]["legacy_input_controls"] + [0.] * 32
-        if len(warm_coeff) != 47 or len(low_coeff) != 47 or not .002 < warm_lambda < .512:
+        name = "tall-column" if tall else "short-window"
+        warm_file = topic / f"notes/2026-11-29-f9f458c8-math-{name}-warm-seed.json"
+        warm = None
+        if warm_file.is_file():
+            data = read(warm_file)
+            if tall:
+                if (data["halfwidth_binary64"] != halfwidth or data["accepted_prefix"] is not False
+                        or data["source_run_sha256"] != seed["source_run_sha256"]
+                        or data["seed_delta"] != profile["delta"]):
+                    raise ValueError("New-window initial parameters do not match the declared parent")
+                warm = data
+            else:
+                warm = data["studies"][-1]
+        warm_lambda = warm["new_lambda"] if warm else (.002 if tall else .256)
+        warm_coeff = warm["normal_support_coefficients"][1:] if warm else (low_coeff if tall else coeff[1:])
+        if len(warm_coeff) != 47 or len(low_coeff) != 47 or not .002 <= warm_lambda < 1.:
             raise ValueError("The low-lambda and short-window physical guesses changed dimensions")
         targets = deque([1.])
         direct = True
@@ -191,7 +219,9 @@ def main():
             target = targets.popleft()
             controls = work / f"unaccepted-controls-M{modes}-attempt{len(state['attempts']):03d}.json"
             values = list(coeff[1:])
-            if not direct and target == warm_lambda:
+            if not direct and target <= .002:
+                values = list(low_coeff)
+            elif not direct and target == warm_lambda:
                 values = list(warm_coeff)
             elif not direct and target < warm_lambda:
                 weight = max(0., (target - .002) / (warm_lambda - .002))
@@ -255,7 +285,9 @@ def main():
                 emit("finite_metric_requires_higher_resolution", modes=modes, metric=row["metric"])
                 break
             elif direct:
-                targets = deque([warm_lambda, .512, .75, 1.])
+                stops = ([.002, .032, .128, .256, .512, .75, 1.]
+                         if tall and warm is None else sorted({warm_lambda, .512, .75, 1.}))
+                targets = deque(stops)
             else:
                 delta = (target - anchor) / 2.
                 if delta < 1.e-5:

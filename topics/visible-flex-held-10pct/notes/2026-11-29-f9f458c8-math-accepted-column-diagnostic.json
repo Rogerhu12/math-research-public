@@ -1,0 +1,126 @@
+{
+  "run_sha256": "ab28328112d247e8832ef16cf457609492e6898f6212b25d522bd44342bd56c4",
+  "physical_sha256": "80e243a131f258b304dc6f70b624e0274da958f099c4d2d048cd4ec0dd3a5184",
+  "source_frozen_delta": 0.06810713680087467,
+  "scope": "actual .256 source PPoly prefix only, finite GL and grid geometry; no design or reach certificate",
+  "rows": [
+    {
+      "bridge_entrance_max_xy": 1.0127122464764708,
+      "first_cycle_sampled_boosted_twice_radius": 2.571876238262756,
+      "bridge_zones": {
+        "0..0.2": {
+          "sampled_vector_perturbation_max": 0.014239417505586442,
+          "sampled_boosted_diameter_via_radius": 2.762013015191609
+        },
+        "0.2..0.44": {
+          "sampled_vector_perturbation_max": 0.006284136542165109,
+          "sampled_boosted_diameter_via_radius": 2.806249083616978
+        },
+        "0.44..2": {
+          "sampled_vector_perturbation_max": 0.0016146658808409247,
+          "sampled_boosted_diameter_via_radius": 2.7507790270584023
+        }
+      },
+      "radial_count": 98,
+      "angular": 384,
+      "mean_method": "source GL6 at specified radial partition; original all-knot mean not asserted identical",
+      "min_z": -1.077582949581687e-37,
+      "max_z": 0.8827911115235905,
+      "largest_horizontal_radius": 1.0854622635805904,
+      "bridge_inlet_mean": 0.5020809408492969,
+      "cut_mean": 0.8826941808074574,
+      "intrinsic_mesh_or_continuous_source_error_certified": false,
+      "probes": [
+        {
+          "total_length": 0.0,
+          "max_sampled_centered_norm_twice": 2.4091986273685304,
+          "radius_max_at_s": 0.7903386944659514,
+          "finite_sampled_width_lower": 2.401006501535035
+        },
+        {
+          "total_length": 0.3,
+          "max_sampled_centered_norm_twice": 2.6090291833194152,
+          "radius_max_at_s": 0.8055375155133735,
+          "finite_sampled_width_lower": 2.6020053581963163
+        },
+        {
+          "total_length": 0.43,
+          "max_sampled_centered_norm_twice": 2.7028790360553807,
+          "radius_max_at_s": 0.8207363365607957,
+          "finite_sampled_width_lower": 2.6959206049250355
+        },
+        {
+          "total_length": 0.54,
+          "max_sampled_centered_norm_twice": 2.7849397471621025,
+          "radius_max_at_s": 0.8359351576082178,
+          "finite_sampled_width_lower": 2.778320463062702
+        },
+        {
+          "total_length": 0.568,
+          "max_sampled_centered_norm_twice": 2.806249083616978,
+          "radius_max_at_s": 0.8359351576082178,
+          "finite_sampled_width_lower": 2.799563336926713
+        }
+      ]
+    },
+    {
+      "bridge_entrance_max_xy": 1.0127122464764708,
+      "first_cycle_sampled_boosted_twice_radius": 2.571876754560371,
+      "bridge_zones": {
+        "0..0.2": {
+          "sampled_vector_perturbation_max": 0.014239417505586442,
+          "sampled_boosted_diameter_via_radius": 2.767297459094349
+        },
+        "0.2..0.44": {
+          "sampled_vector_perturbation_max": 0.0062841365421627314,
+          "sampled_boosted_diameter_via_radius": 2.806249722955736
+        },
+        "0.44..2": {
+          "sampled_vector_perturbation_max": 0.0016146658808373895,
+          "sampled_boosted_diameter_via_radius": 2.7507797151234037
+        }
+      },
+      "radial_count": 194,
+      "angular": 768,
+      "mean_method": "source GL6 at specified radial partition; original all-knot mean not asserted identical",
+      "min_z": -1.077582949581687e-37,
+      "max_z": 0.8827915199111139,
+      "largest_horizontal_radius": 1.0854622635805904,
+      "bridge_inlet_mean": 0.5020813597323137,
+      "cut_mean": 0.8826945891949809,
+      "intrinsic_mesh_or_continuous_source_error_certified": false,
+      "probes": [
+        {
+          "total_length": 0.0,
+          "max_sampled_centered_norm_twice": 2.409332408327443,
+          "radius_max_at_s": 0.7827392839422403,
+          "finite_sampled_width_lower": 2.4010501070860366
+        },
+        {
+          "total_length": 0.3,
+          "max_sampled_centered_norm_twice": 2.6091852048260193,
+          "radius_max_at_s": 0.8131369260370847,
+          "finite_sampled_width_lower": 2.6020059505863653
+        },
+        {
+          "total_length": 0.43,
+          "max_sampled_centered_norm_twice": 2.702879650819672,
+          "radius_max_at_s": 0.8207363365607957,
+          "finite_sampled_width_lower": 2.6959505188075052
+        },
+        {
+          "total_length": 0.54,
+          "max_sampled_centered_norm_twice": 2.784954219087486,
+          "radius_max_at_s": 0.8283357470845067,
+          "finite_sampled_width_lower": 2.778321092928561
+        },
+        {
+          "total_length": 0.568,
+          "max_sampled_centered_norm_twice": 2.806249722955736,
+          "radius_max_at_s": 0.8359351576082178,
+          "finite_sampled_width_lower": 2.799612109489277
+        }
+      ]
+    }
+  ]
+}

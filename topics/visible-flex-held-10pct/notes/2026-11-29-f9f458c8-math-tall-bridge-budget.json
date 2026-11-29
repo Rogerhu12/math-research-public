@@ -1,0 +1,64 @@
+{
+  "fixed_port": [
+    "5404319552844595/18014398509481984",
+    "2882303761517127/36028797018963968",
+    "-4203359652212477/2251799813685248"
+  ],
+  "z0_upper": "101/200",
+  "column_half": "71/250",
+  "reference_profile": "R59 true integrals",
+  "radius_budget": "141/100",
+  "zone_edges": [
+    "0",
+    "1/5",
+    "11/25",
+    "end"
+  ],
+  "total_length": [
+    "0.930554267",
+    "0.930830273"
+  ],
+  "zone_cover_count": [
+    725,
+    871,
+    712
+  ],
+  "reference_upper_radii": [
+    [
+      "1.382054647",
+      "1.382054648"
+    ],
+    [
+      "1.402450367",
+      "1.402450368"
+    ],
+    [
+      "1.378415498",
+      "1.378415499"
+    ]
+  ],
+  "admissible_C0_perturbations_at_each_zone": [
+    [
+      "0.027945352",
+      "0.027945353"
+    ],
+    [
+      "0.007549632",
+      "0.007549633"
+    ],
+    [
+      "0.031584501",
+      "0.031584502"
+    ]
+  ],
+  "selected_zone_C0": [
+    "279/10000",
+    "3/400",
+    "63/2000"
+  ],
+  "bridge_if_eta1_le_p18_eta2_le_3p8_K_upper": "39005/3362",
+  "bridge_support_lower": "35041/87500",
+  "tail_if_eta1_le_p03_eta2_le_3pz_b_ge_p65_K_upper": "110000/9409",
+  "tail_support_lower": "3888697/7630000",
+  "actual_new_perturbations_measured": false
+}
