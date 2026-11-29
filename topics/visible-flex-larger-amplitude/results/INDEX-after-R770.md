@@ -190,3 +190,7 @@
 ## Run68：两种固定g的完整双quarter联合求解
 
 [全部原责任](../notes/2026-11-28-run68-full-periodic-quarters-and-joint-centre.md)及ffa8完整包保16科学输入，plain/prebent各metric/tube四原进程，三层60逻辑报告+60真OBJ，13/25/49完整相位。R810全域无损覆盖、两端六jet/位置/frame与两独立SE(3)period同时收费，另有真正稠密覆盖。不同g不混拼；全g/全相厚性与收敛尚待实解。
+
+## R811：全域Hamilton特征与准确非平面经线
+
+[完整证明](R811-global-Hamilton-characteristics-and-nonplanar-orthogonal-meridians.md)给V=−G_p，三真实特征直接付全[-1,1]及完整双周期上的g_sv=0、g_vv=a²。严格正扰动有真正非平面/非对跖经线、全reach≥.071和同一宏观握/held/商距；剩余x_s√D=1+aκ0(s)u尚未解。冻结u=0整迹的一阶矛盾明确，释放真实初迹和孤立见证shoot。69准备稿尚未运行，新刚性结论决定其适用范围。
