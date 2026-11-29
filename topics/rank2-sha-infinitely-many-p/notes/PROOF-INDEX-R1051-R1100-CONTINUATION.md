@@ -669,3 +669,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1077§9：κ²四十二真标记与六个高导子Gauss分量
 
 原七纤维全Fourier精确：平凡升角为零，其余六阶七角各带实际Gauss因子；它们不是原E63低导子源。 [同编号全文](../results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。
+
+### R1077§10：全a逆点的原七系数及I⁴真实两格边界
+
+实际全a²迹和真p³点比较给单槽eτ，规范两类核使c6固定非零；I⁴的24/120/154/86与微分框全部保，未预判末两格零。 [同编号全文](../results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。
