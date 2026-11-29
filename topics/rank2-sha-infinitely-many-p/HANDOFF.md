@@ -13,7 +13,7 @@
 - 私库22:30:54 UTC，main 5cdf4f0ab65d0ad6a4c829386650c9323e531057。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。最新API亦未变，QUEUE正确。
 22:13 tmpfs又重置，重建 /dev/shm/rank2-public-worktree-20261129-2214 和 rank2-private-worktree-20261129-2214（各.git，根链接）；blob:none/单main/cone+sparse-index。私库高频更新超浅64共同历史；22:54补1024的fetch报invalid index-pack，随后执行器transport disconnected恢复超时，故本轮暂API备份；恢复立即检查两树/新部分克隆并实际pull，后续pull不再重复截短浅历史。未删除别人文件。根store保所有来源全文、SHA/config及rank2_api_publish_helper；checkpoints与git-recovery-checkpoints保源，v2helper可逐字归档log。
-API读取（非pull）：公开 171c1cf546ed14ce8f69424adfb6adb6a30d6449；私库 382d013de334f91eb595554e99da9e85f2d28f08；2026-11-29 23:07:27 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 e14ac0745647d1105afc938f608a2007c6bfb90a；私库 6445da338d7131c60659050b786879a1b6031fb7；2026-11-29 23:07:30 UTC；四README blob未变、QUEUE保持。
 
 ## R1080：原二阶和剩余严格类
 
@@ -58,3 +58,6 @@ v22软件PASS，生产run46267290603/job141360000052于19:15:07 timeout21000s，
 
 
 [固定good CM背景的全深度本位消失](results/R1083-fixed-good-cm-full-depth-own-prime-zero.md)：B=y²=x³−x的原LLZ双腿norm为pr11*+q^−1prqq*；vertical只在无挠几何H¹除m，四真Frobenius组合D/m整，完整old P1/Pi=0；horizontal有限域杯零。全H¹(L,T)本位0，不杀原全局类。
+
+
+[固定good CM真端点关系与固定inactive非零](results/R1083-fixed-good-cm-endpoints-and-fixed-inactive-nonzero.md)：全GL₂ finite type无Steinberg邻点分量给(q+1)P_end=a_qP_mid；αmid=1/q、αend=a_q²/(q(q+1)²)。CH原§§2–3允许K=i、r=1，取固定η使inactive L(ν η²)非零；该高维CM扩展不冒充原椭圆B，原导数非零仍缺。

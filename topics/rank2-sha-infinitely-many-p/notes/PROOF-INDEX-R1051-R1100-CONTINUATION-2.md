@@ -383,3 +383,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1083：固定good CM背景的全深度本位消失已证明**：B=y²=x³−x的原LLZ双腿norm为pr11*+q^−1prqq*；vertical只在无挠几何H¹除m，四真Frobenius组合D/m整，完整old P1/Pi=0；horizontal有限域杯零。全H¹(L,T)本位0，不杀原全局类。 [完整证明](../results/R1083-fixed-good-cm-full-depth-own-prime-zero.md)。
+
+
+**R1083：固定good CM真端点关系与固定inactive非零已证明**：全GL₂ finite type无Steinberg邻点分量给(q+1)P_end=a_qP_mid；αmid=1/q、αend=a_q²/(q(q+1)²)。CH原§§2–3允许K=i、r=1，取固定η使inactive L(ν η²)非零；该高维CM扩展不冒充原椭圆B，原导数非零仍缺。 [完整证明](../results/R1083-fixed-good-cm-endpoints-and-fixed-inactive-nonzero.md)。
