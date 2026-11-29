@@ -1,0 +1,69 @@
+{
+  "source_run": 46276621039,
+  "source_job": 141389201089,
+  "source_head": "ec0915db8a59689492225c0256845e69e8e6fd73",
+  "artifact": 15319046611,
+  "artifact_zip_sha256": "54ef484fd82c0f27ae151f833a8985a36689a38d7a18191802e431e494abaad9",
+  "records": [
+    {
+      "utc": "2026-11-29T15:08:34.3653429Z",
+      "gauge": 0.1422,
+      "modes": 24,
+      "initial_sha256": "5703a0965c20e4e7520f8d37b0a8c24e660511e736afc0749e13aad3ee3d5a86",
+      "stage": "gauge-000-M24-G0.1422000000",
+      "accepted": false,
+      "rc": 0,
+      "error": "FloatingPointError('Adaptive Frenet domain failure: -815.8795744760221')",
+      "rms": null,
+      "physical_bc": null,
+      "metric": null,
+      "nodes": null,
+      "solver_success": false
+    },
+    {
+      "utc": "2026-11-29T15:39:05.2571270Z",
+      "gauge": 0.03896961394493633,
+      "modes": 24,
+      "initial_sha256": "48e0831c02c6c9d2890c3ef71395a248b6b058aa9d8ebfa7bca33eca10dbbd0d",
+      "stage": "gauge-001-M24-G0.0389696139",
+      "accepted": false,
+      "rc": 0,
+      "error": null,
+      "rms": 55.475100270088284,
+      "physical_bc": null,
+      "metric": null,
+      "nodes": 3727,
+      "solver_success": false
+    },
+    {
+      "utc": "2026-11-29T15:48:52.7301624Z",
+      "gauge": 0.03896961394493633,
+      "modes": 48,
+      "initial_sha256": "c3dd05dbb6e900873c485fdea9cf66f118f45346f83367f2e66592d18230f81e",
+      "stage": "gauge-002-M48-G0.0389696139",
+      "accepted": false,
+      "rc": 0,
+      "error": "FloatingPointError('Adaptive Frenet domain failure: -1.9114449928304663e-05')",
+      "rms": null,
+      "physical_bc": null,
+      "metric": null,
+      "nodes": null,
+      "solver_success": false
+    },
+    {
+      "utc": "2026-11-29T16:23:36.5690099Z",
+      "gauge": 0.03896961394493633,
+      "modes": 64,
+      "initial_sha256": "c8464d2c03f5f3c0a2dc0a623a96f9383b7c5c086136c418871e1c04455c78dc",
+      "stage": "gauge-003-M64-G0.0389696139",
+      "accepted": false,
+      "rc": 0,
+      "error": "FloatingPointError('Adaptive Frenet domain failure: -7.756877289129293e-06')",
+      "rms": null,
+      "physical_bc": null,
+      "metric": null,
+      "nodes": null,
+      "solver_success": false
+    }
+  ]
+}
