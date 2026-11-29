@@ -1,0 +1,44 @@
+name: 3f95 actual public and private rule pulls
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flexible-closed-surface/ci-requests/3f95-rule-pulls.json
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: 3f95-visible-flex-rule-pulls
+  cancel-in-progress: false
+jobs:
+  read:
+    if: github.repository == 'Rogerhu12/math-research-public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Pull the public main and read only actual rule changes
+        shell: bash
+        run: |
+          set -euo pipefail
+          topic=topics/visible-flexible-closed-surface
+          git clone --filter=blob:none --sparse --single-branch --branch main "https://github.com/$GITHUB_REPOSITORY.git" "$GITHUB_WORKSPACE"
+          git sparse-checkout set --no-cone /README.md "/$topic/README.md"
+          git pull --quiet --rebase origin main
+          date -u '+PUBLIC_PULL_TIME %Y-%m-%d %H:%M:%S UTC'
+          git rev-parse HEAD HEAD:README.md "HEAD:$topic/README.md"
+          git diff --exit-code 32d416b150f69a2f56c070fcbdd077c22dc96fc9 HEAD -- README.md "$topic/README.md"
+      - name: Pull the private main and read its actual rule changes and topic claim
+        shell: bash
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          test -n "$PRIVATE_READ_TOKEN"
+          credential='!f() { if test "$1" = get; then printf "username=x-access-token\npassword=%s\n" "$PRIVATE_READ_TOKEN"; fi; }; f'
+          git -c credential.helper="$credential" clone --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research.git "$RUNNER_TEMP/3f95-private-rules"
+          git -C "$RUNNER_TEMP/3f95-private-rules" sparse-checkout set --no-cone /README.md /QUEUE.md
+          git -C "$RUNNER_TEMP/3f95-private-rules" -c credential.helper="$credential" pull --quiet --rebase origin main
+          date -u '+PRIVATE_PULL_TIME %Y-%m-%d %H:%M:%S UTC'
+          git -C "$RUNNER_TEMP/3f95-private-rules" rev-parse HEAD HEAD:README.md
+          git -C "$RUNNER_TEMP/3f95-private-rules" diff --exit-code d6e37e532313d1597a8a391298ad7ec062ec0196 HEAD -- README.md
+          rg 'visible-flexible-closed-surface|Astra-visible-flex-3f95e8ce' "$RUNNER_TEMP/3f95-private-rules/QUEUE.md"
