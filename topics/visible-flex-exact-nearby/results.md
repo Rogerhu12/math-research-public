@@ -63,3 +63,5 @@
 - [R150-H65MEAN：真实高65与独立均值耦合逆](results/R150-finite-actual-coupled-high65-and-independent-mean-inverse.md)：同actual全正侧high65↔独立mean完整含外无限列返回<.003988，逆<1.00401；真正只余128非均值径向Schur，未删端口或低匹配。
 
 - [R150-ROOTMEAN：真根物理C均值由quarter holonomy确定](results/R150-nonlinear-turning-root-curvature-mean-from-quarter-holonomy.md)：真负annulus e_z·X>.397，物理C常数quarter-angle Schur>.537；两真实周期片匹配B/P⊥C即全C匹配，误差完整式(6)保。任意受迫试探外mean仍独立。
+
+- [R150-COLLARINV：全频真根collar逆与低Cauchy端口交换](results/R150-finite-actual-entire-root-collar-inverse-and-low-Cauchy-port-exchange.md)：含独立mean的真实全根collar raw L²逆，原切口I/O与原物理迹可逆；97/65维同解传递距I<.06025、逆<1.0642，原high spill及剩余端匹配保。
