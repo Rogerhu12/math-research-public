@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [线性 Schur 质量与正临界多项式次数窗口](results/R267-appendix-linear-schur-mass-budget-and-positive-critical-polynomial-degree-window.md)：质量≤q/32无须保真空即排除；固定标量界e^0.01可付；实际近压缩且保真空的多项式次数≤q^(2/3)/1000，任意头、速率、相位的原根列仍发散。
+
 - [第一 NV 因子的 N1 八阶原范数首次输入](notes/2026-11-29-unit211-W-b0-f-positive-first-NV-factor-new-N1-eightfold-original-norm-mod1009-8542-input.md)：固定新 N1 乘法 determinant/adjugate，普通三原末端和首次新支持全因式；120秒/1GiB，登记时未执行。
 
 - [整 Hmix 首次边界与完整二次降头纤维排除](results/R150-appendix-unit211-Phi-zero-beta-zero-Hmix-first-execution-boundary-and-whole-quadratic-head-fiber-exclusion.md)：仅三个实际记录；前六个 C3 乘法列的真满秩经完整纸面提升付 (I7,H,3s+1)=1，一般 H 曲线与源尾保留。
