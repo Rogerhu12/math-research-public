@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/open-before-CNP-C7-first-input-3130-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-HN-four-model-3135-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/≤616824、b0≤23088、两NV头/µ0/hatBN及真单位保；e207撤；JN C29/≤174和edaf未返联合/cover/域尾冻。自由ξ20列/六头CNP桥/NP双σ头覆盖保，组合HN未知零面和η真二次重根保。新[CNP+C7唯一首派](notes/2026-11-29-unit211-W-b0-f-zero-full-CNP-C7-four-same-lambda-scalars-and-e-fields-8542-input.md)：fea78684/31507B，十真原含dualE1/完整四NP/两Pjet普通差商，全自由λσt。四必要标量按normCNP→cross→mixed→normC7；所有原标签先回，generic仅从终端十乘子真实pure-e分母给cover，全新整域同序同k及字面旧PAID正幂+φ普通终端，good-k未付全保。120s/1GiB外135、数学登记0次；native不可用故main发布后自动Actions唯一首派，禁止重复dispatch/重跑。旧NS/Nlow/036/096/Gν尾均不续，原几何单位及其它原条件不删；HN0真正新同点44列仅纯证明续。整f0/W/ISP开。
+W旧闭支/≤616824、b0≤23088、两NV头/µ0/hatBN真单位保；e207撤；JN C29/≤174和edaf尾冻。自由ξ20列/六头桥/NP双头覆盖保。新[HN0完整原模型](notes/R150-appendix-unit211-W-b0-f-zero-entire-HN-zero-independent-monic-quadratics-and-complete-four-generator-original-model.md)：纯权独立首一qλ/qη的free4环境、11真余式全44列、13原普通图与双向同构保全重根/原unit像；E2/E3普通恢复σ使固定权规范核心≤2，全权局部化不冒称有限free。没有计算新HN列/子式/rank或判空。CNP/C7源fea786唯一Actions run46236065889已四标量十原全返；首norm单项monic k78后120.057s/−14，联合gcd/puree/全域全尾冻结；正式实录续。旧NS/Nlow/036/096/Gν不续，整f0/W/ISP开。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 
