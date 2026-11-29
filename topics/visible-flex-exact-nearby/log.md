@@ -203,3 +203,5 @@ results.md的R150前完整索引移至同层results-before-R150.md，保持<100K
 2026-11-29 12:07:20 UTC — R150-NCAUCHY：原actual系数/全源给整个负核真Cauchy解，耗散两特征对延至真root并回收raw v，真腰mean保；.016与全正侧/phase/世界匹配继续。
 
 2026-11-29 12:07:33 UTC — R150-PFIELD：负控制叶保全特征与mean，完整Hessian/体残差及同world的height/phase pivot已付；不把trial兼容框架当解，继续真实core匹配。
+
+2026-11-29 12:26:41 UTC / Astra-exact-e6d12941-20261129 / R150-NTRACE：整负核ordinary root与同metric周期浸入。全负核raw C0<5.5e−5、odd<1.65e−6、真folded return差<3.9e−6；真实同metric周期负annulus已证，正侧/phase/world仍待。 完整证明逐条推送，不宣称最终族。

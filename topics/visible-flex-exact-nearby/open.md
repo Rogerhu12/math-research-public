@@ -156,34 +156,14 @@ ASQ28：真实C⁻¹ZB与T_F⁻¹按原序，927自然列只在输出取权；�
 
 ## 9. 2026-11-29 当前实际接续
 
-维护会话Astra-exact-e6d12941-20261129；QUEUE已认领。第1–8节逐字保留。[本次完整H/open与whole SHA](notes/2026-11-29-R150-before-positive-inverse-complete-state.json)保逐条旧scope，全部原条件/失败/unknown有效。
+维护会话Astra-exact-e6d12941-20261129；QUEUE已认领。第1–8节逐字保留。[本次完整H/open与whole SHA](notes/2026-11-29-R150-before-high65-and-negative-annulus-complete-state.json)保全部此前逐条scope、失败/unknown与递归历史；results.md链接每条完整证明。
 
-TCF46254962745/1仅补768真缺格；旧6956不能作全7724。MSS484正权门已排除非奇异。E19346257605746/1全1424终态，33..96的128块positive、九整193 profile未付，完整union和65 Schur正登记。POS46258877786/1原4650格已付j≥193能量，真实边界/双射另接。均非全core成功。
+TCF46254962745/1只补768真缺格，12:18 UTC首shard成功、另两段待终态；旧6956不能作全7724。NRHF已付同选Newton body<1.182196e−8、腰<4.171202e−8及.402/J实际高右端；完整耦合负高及两mean/ν/height/phase/腰/第四Robin/全signed Schur未付。ASQ25-FIX46259882161/1接旧0/4未执行目标；ASQ28原序927×4192首次入口正完成，全部旧成功锁。
 
-FN/NRHF付同选Newton body<1.182196e−8、腰<4.171202e−8及.402/J实际高右端；完整耦合高逆、两mean/ν/height/phase/腰/第四Robin与全signed Schur仍待。ASQ25-FIX实际run46259882161/1接旧0/4未执行目标；ASQ28仍待927×4192原序入口。所有旧成功锁、不存可再生输出。
+E19346257605746/1原1424格hybrid128块逆<228.785，完整原CℱB/七端口与65 Schur保；九整193 profile未付。POS/RFLUX/PINV给actual全M96真实高BVP；后继HANKEL46260398889/1已到j≥65。MEAN46260615919/1支付完整scalar源/端/跳，≥33体积小、≥97体积零，外mean无限列仍保；真余低频径向联立不可用angular fiber逆代替。
 
-CHR/PH2/PH2W/MGC2/KNJ/MIXQ/CS2真实tail/metric/cap D²、两mean/span及tinyheight反馈已付；CPA2付真97 Hessian及receiver；LCF只实际finitecut小载荷可求和，完整affine/ordinarybody/high源未入球。HCE根collar保原ports，不能代全正体或负腰。TRC/HFI仍局部，新闭族输入继续，不重原R739。
+CHR/PH2/PH2W/MGC2/KNJ/MIXQ/CS2/CPA2已成完整tail/metric/cap D²及receiver保持；LCF只finite极小载荷可求和。MCAP/MSRC/PFIELD是同γ全频cap匹配trial和全部新增普通/强源、完整principal/mean/phase保持及真符号pivot，body残差仍在。NCAUCHY已给真负核同metric族，根ordinary补证压到raw C0<5.5e−5；正侧/phase/world完整matching未授。
 
-同态core存在、全部matching/位置period/holonomy/单frame及最后一次冻结仍遵第1、7节和README，未真正完成不停。
+TRC/HFI局部和Laurent闭二形刚性不满足最终验收，继续新输入。同态core、全B/C/Cmean/period/holonomy/单frame/双cap与最终一次冻结仍遵第1、7节和README，未真正完成不停。
 
-**R150-RFLUX**支付真实全M96外Robin raw L²与原root stable通量；low/height/mean/全部jumps在完整能量式中保留。全体lower及剩余Schur须同态联立。
-
-**R150-POS**：46258877786/1全部4650格、3594接口，实际全M96族j≥193强制性已付；低补块及反馈未付。
-
-**R150-PINV**：所有n≥33真实投影BVP指数0，已付n=193真双射及raw L²源延拓；完整低385/mean/负侧匹配未授。
-
-**R150-HANKEL-ENTRY**：真97..192与以下未付块的首个完整Hankel能量入口已发，待实际正门；原mean与补块反馈保留。
-
-**R150-E128**：46257605746/1四shard全1424；原hybrid128块真逆<228.785，原CℱB完整两式Schur与低65保；整193门未付。
-
-**R150-MCAP**：同真实selected γ的全频B/Cmean已精确匹配，cut改动<2.28e−7；新内collar源有完整弱/finite193费用，原body残差仍在。
-
-**R150-MSRC**：同真实全频cap匹配的Poisson collar追加普通源<.00112、H1/3源<.05，包含真mean；旧body残差/逆域/全部匹配未授。
-
-**R150-LAURENT**：闭面A+tB+t^-1C全部period若在开区间成立则B=C=0，完整证据封掉这条新构造；障碍不算最终完成。
-
-**R150-MEAN-ENTRY**：实际positive mean的完整三源/根/端/跳及w'/w=4βSmean量化首发，等待实际；原外mean无限列保。
-
-**R150-NCAUCHY**：已得整个[0,r*]真实全频非线性解及同metric腰形连续族；raw严格段<6.2e−6、全段<.016，真root输出尚未与正侧/phase/world匹配。
-
-**R150-PFIELD**：同matched trial保完整两特征场与原phase/cap，真height/phase有符号pivot同world；实际体残差及点态兼容未解。
+**R150-NTRACE**：全负核raw C0<5.5e−5、odd<1.65e−6、真folded return差<3.9e−6；真实同metric周期负annulus已证，正侧/phase/world仍待。

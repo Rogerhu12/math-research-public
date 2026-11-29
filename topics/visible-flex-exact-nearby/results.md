@@ -51,3 +51,5 @@
 - [R150-NCAUCHY：从真腰到真转点的整负核非线性解](results/R150-nonlinear-exact-full-negative-Codazzi-family-from-the-waist.md)：全频、真实腰/mean与同metric连续族；根端等匹配继续。
 
 - [R150-PFIELD：同cap匹配trial的完整特征与height pivot](results/R150-nonlinear-principal-field-preserving-core-and-matched-height-pivot.md)：隐式mean scalar、完整Hessian与同world有符号列，非core解。
+
+- [R150-NTRACE：整负核ordinary root与同metric周期浸入](results/R150-nonlinear-full-ordinary-turning-trace-return-and-negative-annulus.md)：全负核raw C0<5.5e−5、odd<1.65e−6、真folded return差<3.9e−6；真实同metric周期负annulus已证，正侧/phase/world仍待。
