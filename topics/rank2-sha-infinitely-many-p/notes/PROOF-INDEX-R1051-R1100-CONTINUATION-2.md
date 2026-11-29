@@ -45,3 +45,7 @@
 ### R1078§31：同一四元数剩余符号与完整超奇异母非零
 
 原两水平线的对数角同为实际α=a+bΠ中的b/a在两位的剩余符号；完整原标、微分、范数与终顶条件保全。原权一Miller形式的首Fourier系数在每个Weil分量固定非零，Hasse除法给全部充分大惰性p上的超奇异母非零，尚不能分离指定(+,+)权。 [同编号全文](../results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)。
+
+### R1078§32：真实两角形式的首项与固定第一Cartan后的原邻点非恒
+
+保原Miller与两条完整L权，实际Tate商给各Weil分量首项非零和j=0多数帧非零。固定原驯帧与第一Cartan后，满级Brandt正规谱使第二水平邻点值非恒；一般SL₂轨道能给非零，但未把它偷换成指定第二K-Cartan。 [同编号全文](../results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)。

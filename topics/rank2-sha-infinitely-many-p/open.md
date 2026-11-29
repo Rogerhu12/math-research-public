@@ -57,3 +57,7 @@ R1078§§29–30已付全Miller Gauss号、物理双Cartan角及惰性p的BSS整
 ### R295§53：真实循环同源球面的全Witt整坐标与原周期精确尺度
 
 真实各pⁿ循环核范数含[p]回程微分成本，规范后给全深Frobenius同余；原Fourier标签的Witt坐标整性、实际邻点值及所有λr完整保留。低权参考单位时精确求出每层周期尺度，原坏迫全部r,c的同一二盘高整除，目标上界仍缺。 [同编号全文](results/R295-original-s-negative-rays-and-integral-sphere-readers.md)。
+
+### R1078§32：真实两角形式的首项与固定第一Cartan后的原邻点非恒
+
+保原Miller与两条完整L权，实际Tate商给各Weil分量首项非零和j=0多数帧非零。固定原驯帧与第一Cartan后，满级Brandt正规谱使第二水平邻点值非恒；一般SL₂轨道能给非零，但未把它偷换成指定第二K-Cartan。 [同编号全文](results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)。

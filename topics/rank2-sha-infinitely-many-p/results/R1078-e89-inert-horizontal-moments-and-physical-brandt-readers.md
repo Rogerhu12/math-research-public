@@ -163,3 +163,46 @@ $$
 所以在除有限素之外的每个 $p$，模 $p$ 的该固定 $\mathscr E$ 在各几何 Weil 分量上为非零权一形式。若在该分量所有超奇异点均为零，除以 Hasse 不变量（权 $p-1$，每个超奇异零点恰为简单，cusp 非零）将给紧光滑模曲线上权 $2-p$ 的全纯形式。Hodge 线丛次数正，故此形式必零，矛盾。这样得到真正的原权一函数在超奇异有限模上非零，而出发点因原正秩有 $\mathscr E(E)=0$。这个结论仍没有分离 (AN1) 的 $\mathscr E$ 与其中的指定两处局部对数权，亦未证明 (AF2) 非零。
 
 [Katz，Hasse 不变量与完整级模曲线，§2](https://web.math.princeton.edu/~nmk/old/padicpropMFMS.pdf)。
+
+## 32. 真实两角形式的首项与固定第一Cartan后的原邻点非恒
+
+**状态：本节所列恒等、整性及比较已证明；原指定读数的独立非零或目标估值上界仍未证明。**
+
+采用 AF、AK、AN 的两条物理曲线，$M=3n$。固定足够大、惰性于 $K$ 的研究素 $p$，排除 (AN2) 固定系数的有限异常素。水平素 $\ell_i\equiv-1\bmod Mp$，另取 $\ell_i\equiv3\bmod4$，互异。原研究只准两条实际 $\mathcal O/\ell_i$ 标尺；以下把能证明的换帧结果与此保留条件写明。
+
+### 32.1. 满级曲线上实际两条角的译形
+
+在 $X(MD)$ 上（$D=\ell_1\ell_2$），以每个固定的 $\mathbf F_{\ell_i}$-线性标尺辨认 $\mathbf F_{\ell_i^2}\simeq\mathbf F_{\ell_i}^2$。满级结构再将它送入 $E[\ell_i]$，由此在各条线定义原 $L_i$。$B_{12}$ 是逐线的 $L_1(C_1)L_2(C_2)$ 乘真商曲线上 $\mathscr E$，总和即物理 (AF2) 所用形式的译算子；在出发点须代入指定的两真实标尺。$B_1$ 只保第一条线，定义在 $X(M\ell_1)$。所有同源在该特征均有限 étale，微分逐次按拉回等于原微分规范。它们延至 cusp 的权一性也由以下 Tate 计算。
+
+给 Tate 曲线参数 $q$，阶 $\ell_i$ 的线有 $\mu_{\ell_i}$ 及 $C_j=\langle\zeta_{\ell_i}^j q^{1/\ell_i}\rangle$，$j\in\mathbf F_{\ell_i}$。若均取后一类，真商是参数 $\zeta_D^j q^{1/D}$ 的 Tate 曲线，$j\bmod\ell_i=j_i$，同源由乘法坐标恒等给出，因而微分不变。取 $Q=q^{1/(MD)}$ 及根 $\zeta_D^{\,j M^{-1}}Q$，其 $D$ 次方恰 $q^{1/M}$。原满 $M$ 标的二指标遂为 $(x,Dy)=(x,y)\bmod M$。若含至少一个 $\mu_{\ell_i}$，原商的 Tate 指数为 $\prod_{\mathrm{mult}}\ell_i/\prod_{\mathrm{other}}\ell_i$；在 $Q$ 中首非常数项的可能次数至少 $\prod_{\mathrm{mult}}\ell_i^2>1$，满 $M$ 标只置换常数根与级点，微分也仅乘单位。故在这个 cusp
+$$
+ [Q]B_{12}=c\,\prod_{i=1}^{2}\sum_{j\in\mathbf F_{\ell_i}}
+       L_i(C_j)\zeta_{\ell_i}^{h_i j},\qquad
+ h_i=(M\ell_{3-i})^{-1}\bmod \ell_i,                               \tag{AP1}
+$$
+$c$ 即相应原 (AN2)，含全部驯标而非任取函数。对 $B_1$ 同理 $h=M^{-1}$，原 $M$ 帧在商处为 $(x,-y)$。此时 $y' =1$ 对应原 $y=-1$，首系数为原 $c$ 的一次非零频率共轭乘符号，明确为 $-2\zeta_M^{-2}\sum_{a\bmod n}\varepsilon(\omega+a\delta)\zeta_n^{-a}$，由原 AN2 的同一次局部判别仍非零。每个 Weil 配对分量的本原根选择可以改变 $h_i$ 与固定 $c$ 中的单位加法频率，均保以下论证。
+
+在 $\mathbf F_{\ell^2}$ 写一张仿射线图为 $[B(j+k)]$，$B\ne0,\ k\notin\mathbf F_\ell$；遗漏线为 $[B]$。减 $L(B)$ 后所得函数 $r(j)=L(j+k)$ 满足 $r(-j-\operatorname{Tr}k)=-r(j)$，因 $-j-\operatorname{Tr}k+k=-(j+\bar k)$，且 $L(\bar t)=-L(t)$。$r$ 非恒，因全射影线上各 $p$ 值等重数，去掉一点后仍非恒。$\ell\ne p$ 的加法 Fourier 可逆，其非零频率中必有非零值，且上述反对称使 $\pm h$ 成对非零。$\ell\equiv3\bmod4$ 使两者各在一个平方类。保持满级 Weil 值的 $\operatorname{SL}_2(\mathbf F_\ell)$ 的对角元在 $j$ 上作用全部平方尺度。因此可在同一 Weil 分量选 cusp 使指定的 $h_i$ 分别非零。可在两个素独立选 cusp 而保持原 $M$ 帧，因 $\operatorname{SL}_2(\mathbb Z)\to\operatorname{SL}_2(\mathbb Z/MD)$ 满射与 CRT。该改变只用于计算一个模形式的某个 cusp 展开，不改变其定义。故 $B_1,B_{12}$ 均为各几何分量上的非零权一形式。
+
+再核原椭圆点计重。固定任一满级分量，令 $\mu=[\operatorname{PSL}_2(\mathbb Z):\overline{\Gamma(N)}]$，$N=M\ell_1$ 或 $MD$。$N\ge3$、$p\nmid6N$，满级刚性，$X(N)\to X(1)$ 粗曲线映射次数为 $\mu$。权十二判别式只在 cusp 以各宽度为阶为零，宽度和 $\mu$，故 Hodge 线丛在该分量的次数 $\mu/12$。$p>3$ 时 $j=0$ 的堆稳定群为 $\mu_6$，除泛点所共有的 $\{\pm1\}$ 后粗映射分支指数三，故其上几何点恰 $\mu/3$。非零权一截面不能在多于 $\mu/12$ 个不同点为零；所以两条完整 $L$ 的 $B_{12}$ 在至少四分之三的此纤维满级帧非零。该计数含原驯级与两个水平级的全部帧，未指定实际 CM 帧。
+
+### 32.2. 固定出发点、原驯标与第一条实际水平标
+
+固定出发物理 $E$、全部真 $M$ 标及实际 $E[\ell_1]$ 的 $\mathcal O/\ell_1$ 标尺，并取相应有序满基。对第二水平素 $\ell_2\equiv-1\bmod 4Mp\ell_1$（互素重复因子可用最小公倍数），令
+$$
+ S(D_2)=\sum_{C_1}L_1(C_1)\mathscr E(E/(C_1+D_2),
+                      \text{全原标运输},\omega_{C_1+D_2}).         \tag{AP2}
+$$
+这等于 $B_1$ 在原点的 $\ell_2$-邻顶的值，其中整个 $M\ell_1$ 满基均沿 $\ell_2$ 同源运输。两种求商次序给同一标和微分。对上述同余类任意充分大的 $\ell_2$，该真实 $S(D_2)$ 不是常数，理由如下。
+
+先在目标 Weil 分量中选 $B_1$ 非零的超奇异顶点，由 (AP1) 除 Hasse 不变量的负权论证，或上面 $j=0$ 纤维的计数即得。同一目标分量也有 $B_1$ 零的顶点。具体取出发点的全部满基同时作复共轭，原 Weil 值取逆，正是 $\ell_2$ 的目标分量。对原物理 $\bar\varepsilon$ 在该参数格上用 AF 的 Fourier 证明：$g_{\bar\varepsilon}=-\bar g_\varepsilon=f$ 由加法相位及 $t\mapsto-t$，$G_{\bar\varepsilon}(O)=0$ 亦由非平凡 $\mu_3$ 权（$G_{\bar\varepsilon}(uP)=u^{-2}G_{\bar\varepsilon}(P)$）。故 $\bar\varepsilon$ 的单水平原 $L_1$ 全和同样准确为零。将此特征零恒等式整体复共轭，权转回原 $\varepsilon$，在全量共轭帧上给所需原 $B_1=0$，继而在指定研究素约化。以全基运输作这一步，避免默认每个标记本来在 $\mathbf F_{p^2}$ 有理。
+
+现只用满级 $M\ell_1$ 的几何超奇异点，暂忘微分框架，因为一个权一值是否为零与此框架无关。Codogni–Lido 定义 1.3、定理 1.6 及 §2.2 给出真实邻接算子 $A_{\ell_2}$ 的谱。在每个 Weil 纤维常数的空间，$A_{\ell_2}$ 为 $(\ell_2+1)$ 乘 Weil 值的 $\ell_2$ 次方置换；其正交补上算子正规、谱半径小于 $2\sqrt{\ell_2}$。满级各自同构群相同（实际平凡），故这里可用标准计数内积。若目标顶的 Weil 值等于源的 $\ell_2$ 次幂，令 $d$ 为一个 Weil 纤维大小，按常数投影及其正交补即有
+$$
+ \left|(A_{\ell_2})_{v,w}-(\ell_2+1)/d\right|\le2\sqrt{\ell_2}.
+$$
+$d$ 依 $p,M,\ell_1$ 固定，故两指定顶均可由一条真实 $\ell_2$ 同源到达。对应两个 $D_2$ 在 (AP2) 中一项值零、另一项非零，不需要约定两同源各自诱导的微分框架相同。
+
+最后，$\operatorname{SL}_2(\mathbf F_{\ell_2})$ 作用在原 $L_2$ 权上的线性轨道张成全部质量零的线函数（工作在 $\overline{\mathbf F}_p$）。其各权质量为零，因 $p\mid\ell_2+1$ 且各离散对数等重。反向，对给定非零加法频率按 (AP1) 先用对角改变使其 Fourier 值非零，再在平移子群上按该频率投影。所得向量在无穷线为零，在仿射线为该纯加法特征乘非零常数。所有非零频率给出在此仿射线上的全部点差；变换遗漏线即可张成整条射影线的全部点差。既然 (AP2) 非恒，必有一个真实 $\operatorname{SL}_2$ 换帧的第二 $L_2$ 使双和非零，第一标尺与驯标自始至终已固定。第二个框架若局限于原 CM 标尺上的乘法及共轭，只会把 $L_2$ 变为 $\pm L_2+c$，而常数项被实际未加权分配消去。上述存在的换帧尚不能认作这一组原框架，故不从此结论断言主定理。
+
+[Codogni–Lido，Spectral theory of isogeny graphs，定理 1.6，§2.2](https://arxiv.org/pdf/2308.13913)。
