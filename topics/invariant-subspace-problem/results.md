@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **已证明／整个三邻仿射D列的全部mean普通二次恢复** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-affine-nonneighbor-full-means-quadratic-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-affine-nonneighbor-full-means-quadratic-recovery.md)：完整原4×4矩阵及三个mean的全部误差给(L,BC,BE)，真实三D边积W_D=2(B+L)/9直接支付B；不选根、不除未知线性量，普通恒等式得到2χ²+1与17R−9+5χ及全部参数。原节点与物理条件保留，零数学程序。
+
 - **已证明／唯一单点半权真D节点四次与完整退化首项** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-original-D-node-quartic-and-entire-leading-fiber.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-original-D-node-quartic-and-entire-leading-fiber.md)：正确ρ0送入同三根等方基，完整原PD/ND和tauN含四mean误差给F4=(χNχ³−TχPχ²)/Θ；Θ已付，全部原D-node乘子明列。头9χ⁵dχ³Aχ²保未知二次因子；整Aχ0降二次，二次头有1625普通证书。未作全局有限/排空声明，零程序。
 
 - **已证明／三邻仿射D列整个负半权面排空与1+2d普通单位** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-affine-nonneighbor-negative-half-face-is-empty.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-affine-nonneighbor-negative-half-face-is-empty.md)：把3781唯一首次九标签实际返回完整接回八个原mean/同m节点，Phi原乘子消去后ordinary右端为非零有理常数；含全部厚度，仿射原商付1+2d。由原D节点/mean再恢复f、ell、u、s、F并付u；一般仿射余图仍开，未追加执行。
