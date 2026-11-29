@@ -857,3 +857,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R1078§19：固定辅助分点的定量范数与真实 Weil 非剩余
 
 同一个固定点2(5,6)在无穷层有完整O-ann=(p^j)的辅助素，且vp(Nq−1)仅多固定C_p层；保留分母重数还得计重强化。真实同域Weil值非p^(j−1)幂及一次Kummer配对均付，原Robert源到该非剩余的比较仍缺。 [同编号全文](../results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。
+
+### R1078§20：两条全域单轴三阶类与全部原驯标逐点控制
+
+原整BU截断经同一GKS系数方形和主理想长正合给真全域单轴T³；同一个辅助素的短权重保非零AJ与Weil非幂。正支循环kerε的真Frob将完整原驯和逐点分离，所有f-supported函数受坏条件控制；真正wild Miller商仍待比较。 [同编号全文](../results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。

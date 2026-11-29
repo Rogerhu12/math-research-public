@@ -9,14 +9,14 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-e63-and-original-s.md)保至 R1067§154、R1073§46、R1076§17 及所有旧归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)。
 
-- 最新实际pull --rebase：公开06:20:21 UTC/main f398ee63ee0bad8897a859e32a19961a29b52ed1（2026-11-29），私库06:16:54 UTC/main 5edd028f3a54b2e43aa3928ada9d62885f05c90c（2026-11-29）。
+- 最新实际pull --rebase：公开06:21:20 UTC/main a5f2b179ca817b29c06138d4a7706612587e3c21（2026-11-29），私库06:21:49 UTC/main 48b7b4dcb8fa58e1d9df16f2326d08826c2e553a（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse，后续pull不加depth1。06:09恢复executor后，两缓存失效，已从main重新部分克隆并实际pull。公开Git/工作树在/dev/shm/rank2-public-cache-20261129-0612，私库在/dev/shm/rank2-private-cache-20261129-0612；两个原路径是符号链接。旧私库工作树保留，审稿仍在checkpoints；重启若缓存失效同法恢复。详见 [环境记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。勿手删packs。
 05:46–06:09失联期间仅API读核与更新H，未冒称pull；恢复后四README未变、QUEUE保持。已冻结R295§35现接续发布；全本原辅助素定量稿、全域单轴与全部驯标稿、irregular两枝和annulus全文均已恢复落盘，继续逐式核验。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
-E17:y²=x³+17 rank2，K=Q(δ)，ψ(a)=a/ε(a)、ε(u)=u，ϖ=Ω/(1−ω)、barϖ=−ωϖ，真实θ=17^(1/6)及103²−103[g103]保全。s=2+t、strict余秩s−1；Sha无限时t正偶。strict局部循环/原A_Z≤2足够。BU仅各k截断像零，不是全域I³H¹；CB8/15给局部整自由和全精度基变换。
+E17:y²=x³+17 rank2，K=Q(δ)，ψ(a)=a/ε(a)、ε(u)=u，ϖ=Ω/(1−ω)、barϖ=−ωϖ，真实θ=17^(1/6)及103²−103[g103]保全。s=2+t、strict余秩s−1；Sha无限时t正偶。strict局部循环/原A_Z≤2足够。BU给同一GKS中完整整系数I³截断像零，非多变量I³H¹；R1078§20先取单轴再得全域T³。CB8/15给局部整自由及全精度基变换。
 固定 logM=Σm_nz^n，m1=0；惰性 t≤min(v(m_p)−1,v(m_(p²+p−1))−1,v(m_p²))，普通ap≠1时 t≤v(m_p)−1。rank2使首两∈p；主目标若失败同一个m_p于密度一p∈p³，尚未排除；ap=1仅O(√X)。
 
 R1067旧卷与所有公式见上档。§§128–140 [完整双矩与真比较](results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)91055B勿追加：原全Kronecker/Fay/Witt、六低行、BV八项、固定高槽及倒数原函数均付；跨源母量坏零未付。
@@ -40,8 +40,8 @@ R295续登记至§35。固定 A(8)、B(17δ) 分配使三水平公因子平方�
 
 ## 固定 E±89 的两条真实源
 
-R1078已登记至§19，见 [两符号原源](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)及 [全本原与全域Frob续卷](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。各两点手证rank≥2；h=89δ、f+=2h、f−=4h，原N3=Cauchy≠0、N5同一∞量。两条原usual全Selmer与1069平滑、两位I^s、N4逐12盘原角均付；raw负支的负号、2⁻¹[g₂]⁻¹及θ−=iθ+不得省。
-同一个固定点2(5,6)在无穷层有完整O-ann=(p^j)的辅助素，且vp(Nq−1)仅多固定C_p层；保留分母重数还得计重强化。真实同域Weil值非p^(j−1)幂及一次Kummer配对均付，原Robert源到该非剩余的比较仍缺。 主定理未完成。
+R1078已登记至§20，见 [两符号原源](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)及 [全本原与全域Frob续卷](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。各两点手证rank≥2；h=89δ、f+=2h、f−=4h，原N3=Cauchy≠0、N5同一∞量。两条原usual全Selmer与1069平滑、两位I^s、N4逐12盘原角均付；raw负支的负号、2⁻¹[g₂]⁻¹及θ−=iθ+不得省。
+原整BU截断经同一GKS系数方形和主理想长正合给真全域单轴T³；同一个辅助素的短权重保非零AJ与Weil非幂。正支循环kerε的真Frob将完整原驯和逐点分离，所有f-supported函数受坏条件控制；真正wild Miller商仍待比较。 主定理未完成。
 
 ## 其他未闭原路线和禁重开边界
 
