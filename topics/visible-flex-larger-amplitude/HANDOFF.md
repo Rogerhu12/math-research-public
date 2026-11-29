@@ -40,5 +40,5 @@ root于2026-11-29 07:47:36 UTC实际git pull --rebase至`af5a4ba51c8536fc5b82730
 <!--run100-screened-physical-two-rim-tori-->100 [实测](notes/run100-screened-physical-two-rim-tori-46234388745-1.json) 双README真pull 55de04cea24d3835b637553fce28848218eb82c0
 <!--run105-finite-polynomial-core-torus-->105 [实测](notes/run105-finite-polynomial-core-torus-46235375156-1.json) 双README真pull bd361e689642dad69fa20fb1843cda864bf9a7cc
 <!--run102-physical-cartesian-response-tori-->102 [实测](notes/run102-physical-cartesian-response-tori-46237795502-1.json) 双README真pull 416a2db57e8102a1af2d11bf086d33510a7e788e
-<!--run104-real-marked-area-and-shear-->104 [实测](notes/run104-real-marked-area-and-shear-46239025509-1.json) 双README真pull 64e89434fef3e990a5ca54e41d6699f93d0cc170
 <!--run107-calibrated-physical-rolling-->107 [实测](notes/run107-calibrated-physical-rolling-46239630510-1.json) 双README真pull f982c3bc8a0b038e70fa214c524e9632812d3b13
+<!--run104-real-marked-area-and-shear-->104 [实测](notes/run104-real-marked-area-and-shear-46239025509-1.json) 双README真pull 576c33e496139868d112ab3c42417e32d2330fbf
