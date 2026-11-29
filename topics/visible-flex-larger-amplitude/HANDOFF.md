@@ -39,7 +39,7 @@ R847付两lip整crest/内部正宽真三Gram带并装入一闭嵌入场；只付
 <!--run68-joint-periodic-quarters-->68 [实测](notes/run68-joint-periodic-quarters-46203673392-1.json) 双README真pull 095429ffc4485a504a7e3c8261e9212b61e23845
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull 3bcde54ea79ceb0fc6ded82123362199e6521469
 <!--run81-compressing-caps-active-sectors-->81 [实测](notes/run81-compressing-caps-active-sectors-46219087531-1.json) 双README真pull 48569c9199ed928eeb197d9bdb1a0003d3bb24d8
-<!--run82-entire-periodic-temporal-lips-->82 [实测](notes/run82-entire-periodic-temporal-lips-46219235403-1.json) 双README真pull 56f7e65116afaa82fddbf9ba9546333fbb0810e2
 <!--run79-conformal-spectral-shell-->79 [实测](notes/run79-conformal-spectral-shell-46219071745-1.json) 双README真pull fd9bb18bde594958fc0949573bacb3ce654fbe73
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 4281e23aba70507c085893a9df715f3af6566330
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 4659ed7c75244bef8c67b443d17080f266e22b72
+<!--run82-entire-periodic-temporal-lips-->82 [实测](notes/run82-entire-periodic-temporal-lips-46219235403-1.json) 双README真pull 493eca9e8901c93b93f0e27f45479a28ab778569
