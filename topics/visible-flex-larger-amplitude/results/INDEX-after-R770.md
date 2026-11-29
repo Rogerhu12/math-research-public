@@ -478,3 +478,7 @@
 ## R848：短外连接带的正曲率带与开放缓冲区障碍
 
 [完整证明](R848-a-compulsory-positive-curvature-belt-excludes-the-short-screw-buffer-outer-lip.md)：真实外rim强迫同一个背景度量内有贯穿角区的正K带；C²协变cofactor散度式与二维唯一延拓使共享开放screw缓冲区的精确解在整带重合。两真crest端高度差各>.929迫L>.929，排L≤.929的精确静态类（含原<.72），不排一般1e−6近似。82释放lip开放缓冲区，核心握仍固定。
+
+## R849：有限经度偏转下的整最终像距离
+
+[完整证明](R849-a-full-final-image-envelope-with-finite-longitude-spread.md)：允许每个真实lip点相对源经度偏转≤.15，只要真实纬度不高于源β，整最终像与旧峰点仍隔> .9587；逐区间计入原宽包卷积归一N>.9983与真P差，未把标号位移当held。全初像D≤4.70时held/D>.2039、握>.2127；真椭球D<4.68时进一步>.2048/>.2136。连续包络假设不由有限采样自动给出。
