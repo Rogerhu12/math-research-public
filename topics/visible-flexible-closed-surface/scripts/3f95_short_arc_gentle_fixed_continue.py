@@ -29,10 +29,23 @@ def load(path):
     return obj
 
 
+def selected_field(directory,space,target):
+    states=[json.loads(line) for line in (directory/"steps.jsonl").read_text().splitlines()]
+    if not states or any(r["target_sha"]!=target or tuple(r["space"])!=space for r in states):
+        raise ValueError("A saved level does not use the actual frozen target")
+    feasible=[r for r in states if r["feasible"]]
+    if not feasible:raise ValueError("No accepted feasible frozen state")
+    record=min(feasible,key=lambda r:r["common"]["gram"])
+    return directory/("step-%03d.npz"%record["step"]),record
+
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    for arg in ("baseline-scripts","from-work","out","manifest","early","data"):
+    for arg in ("baseline-scripts","from-work","out","early","data"):
         p.add_argument("--"+arg,type=Path,required=True)
+    p.add_argument("--manifest",type=Path,action="append",required=True)
+    p.add_argument("--allow-new-target",action="store_true",
+        help="If exact historical reproduction differs, bind an independent replay target and both its actual ancestors")
     p.add_argument("--peak-steps",type=int,default=24)
     p.add_argument("--nested-steps",type=int,default=18)
     p.add_argument("--nested-peak-steps",type=int,default=12)
@@ -44,31 +57,28 @@ def main():
     core=load(entry)
     proj,arc,design,reg,placed,metric=core.proj,core.arc,core.design,core.reg,core.placed,core.metric
     sha=arc.hashfile
-    choices=[f.parent for f in o.from_work.rglob("fixed-target.npz") if sha(f)==FIXED]
-    if len(choices)!=1:raise ValueError(("Need one preserved actual fixed target",choices))
-    previous=choices[0]
-    field=previous/"frozen-96/step-003.npz"
-    if sha(field)!=FIELD:
-        raise ValueError("The replay produced a different accepted field archive")
-    with np.load(previous/"fixed-target.npz",allow_pickle=False) as f:
+    choices=list(o.from_work.rglob("fixed-target.npz"))
+    exact=[q for q in choices if sha(q)==FIXED]
+    if len(exact)==1:packet=exact[0]
+    elif o.allow_new_target and len(choices)==1:packet=choices[0]
+    else:raise ValueError(("Need one preserved applicable fixed metric",choices))
+    previous=packet.parent
+    with np.load(packet,allow_pickle=False) as f:
         d=tuple(map(float,f["physical"]))
         rotation=int(f["rotation"])
         frozen=tuple(map(int,f["space"])),f["x"].copy()
         stored_g=f["g"].copy()
-        if str(f["target_sha"])!=TARGET or str(f["donor"])!=DONOR:
-            raise ValueError("Different archived physical metric")
-    with np.load(field,allow_pickle=False) as f:
-        x=f["x"].copy()
-        if tuple(f["space"])!=(96,30) or str(f["target_sha"])!=TARGET or design.arrsha(x)!=COEF:
-            raise ValueError("Different accepted literal bridge")
-    port=core.GentlePorts(o.manifest,o.data)
-    if port.payload_sha!=DONOR:raise ValueError("Different complete donor")
-    screen=json.loads((previous/"gentle07-screen.json").read_text())
-    if screen["early_sha"]!=sha(o.early) or screen["donor_sha"]!=DONOR or screen["source_sha"]!=sha(entry):
-        raise ValueError("Screen differs from the actual generator, donor or retained cap used here")
-    # The cap JSON contains elapsed seconds. A genuine replay changes that one
-    # telemetry-dependent SHA in the screen while the physical metric, full
-    # fixed packet, selected field and all numerical coefficients stay pinned.
+        archived_t=f["t"].copy()
+        target,donor=str(f["target_sha"]),str(f["donor"])
+    candidates=[q for q in o.manifest if json.loads(q.read_text())["payload_sha256"]==donor]
+    if len(candidates)!=1:raise ValueError("Need the complete donor selected by the actual replay")
+    port=core.GentlePorts(candidates[0],o.data)
+    if port.payload_sha!=donor:raise ValueError("Different complete replay donor")
+    screenfile=previous/(port.analytic["case"]+"-screen.json")
+    screen=json.loads(screenfile.read_text())
+    if screen["early_sha"]!=sha(o.early) or screen["donor_sha"]!=donor or screen["source_sha"]!=sha(entry):
+        raise ValueError("Screen differs from the actual physical generator, donor or retained cap used here")
+    # Elapsed seconds in the cap report may change on a byte-identical physical replay.
     _,box=placed.choose(screen,reg.cut_data(port,o.early),None,None,True)
     ports=reg.registered(port,rotation)
     cap=dict(box["cap"],L=d[3])
@@ -81,31 +91,57 @@ def main():
         physical_width=metric.WIDTH,inner_fraction=metric.INNER,germ_source=sha(old/"3f95_short_r349_c2_metric.py"),
         registration=sha(old/"3f95_short_arc_registrations.py")))
     g=design.target_frozen(ports,d,common[0],*frozen)
-    if proj.metric_id(ports,*frozen,"frozen")!=TARGET or design.arrsha(g)!=COMMON or not np.array_equal(stored_g,g):
-        raise ArithmeticError("Could not reconstruct every byte of the frozen common-grid metric")
+    actual_common=design.arrsha(g)
+    if (proj.metric_id(ports,*frozen,"frozen")!=target or not np.array_equal(archived_t,common[0])
+            or not np.array_equal(stored_g,g)):
+        raise ArithmeticError("Could not reconstruct every byte of the actual frozen common-grid metric")
+    o.out.mkdir(parents=True,exist_ok=False)
+    actual=[]
+    for space in ((48,22),(96,30)):
+        field,rec=selected_field(previous/("frozen-"+str(space[0])),space,target)
+        field_sha=sha(field)
+        if field_sha!=rec["field_sha"] or rec["common_target_sha"]!=actual_common:
+            raise ValueError("A selected archive or its metric differs from its actual history")
+        with np.load(field,allow_pickle=False) as f:
+            x=f["x"].copy()
+            if (tuple(f["space"])!=space or str(f["target_sha"])!=target or str(f["donor_sha"])!=donor
+                    or not np.array_equal(f["physical"],d) or design.arrsha(x)!=rec["coefficient_sha"]):
+                raise ValueError("The selected physical coefficient vector differs from its saved provenance")
+        check=proj.Stage(ports,cap,space,o.out/("reobserve-"+str(space[0])),common,frozen)
+        if check.train_grid!=rec["training_grid"] or check.common_grid!=rec["common_grid"] or design.arrsha(check.fixed[0])!=rec["training_target_sha"]:
+            raise ArithmeticError("The independent recovered observer changed")
+        obs=[proj.compact(design.observe(m,x,q,cap)) for m,q in zip((check.train,check.common),check.fixed)]
+        for ref,live in zip((rec["training"],rec["common"]),obs):
+            if any(abs(float(ref[k])-float(live[k]))>3e-12*(1+abs(float(ref[k]))) for k in live):
+                raise ArithmeticError("The actual physical archived observations could not be reproduced")
+        actual.append(dict(space=space,field_sha=field_sha,coefficient_sha=rec["coefficient_sha"],step=rec["step"],observations=obs))
+    history=(target==TARGET and donor==DONOR and sha(packet)==FIXED and actual_common==COMMON
+       and actual[0]["field_sha"]=="bb74ad5c87213bbe3c4cd5d3242dae4076c2c53010e9df5f450315e312b9524b"
+       and actual[1]["field_sha"]==FIELD and actual[1]["coefficient_sha"]==COEF)
+    if not history and not o.allow_new_target:
+        raise ArithmeticError("The recovered physical history differs from the original fa53 packet")
+    branch="original-byte-identified-history" if history else "independent-current-replay"
     opt=load(HERE/"3f95_short_arc_frozen_spectral.py")
     nested=load(HERE/"3f95_short_arc_nested_level.py")
-    # The new nested implementation resolves the minimax helper via the old
-    # module loader. Route this one independent optional solve to current code.
     oldload=proj.module
     proj.module=lambda name:opt if name=="3f95_short_arc_frozen_spectral" else oldload(name)
-    o.out.mkdir(parents=True,exist_ok=False)
-    proj.emit("recovered_gentle_actual",target=TARGET,field=FIELD,coef=COEF,common=COMMON,physical=d,
-        cap=cap,origin=sha(entry),minimax=sha(HERE/"3f95_short_arc_frozen_spectral.py"),
+    proj.emit("recovered_gentle_actual",branch=branch,historical_match=history,
+        target=target,target_packet=sha(packet),donor=donor,actual_48_and_96=actual,common=actual_common,
+        physical=d,cap=cap,origin=sha(entry),minimax=sha(HERE/"3f95_short_arc_frozen_spectral.py"),
         nested=sha(HERE/"3f95_short_arc_nested_level.py"),signed_jacobian=opt.self_test())
     stage=proj.Stage(ports,cap,(96,30),o.out/"same-g-peak-96",common,frozen)
     y,row=opt.refine(proj,stage,x,o.peak_steps,o.top)
-    if row["target_sha"]!=TARGET or row["common_target_sha"]!=COMMON:
+    if row["target_sha"]!=target or row["common_target_sha"]!=actual_common:
         raise ArithmeticError("Different metric after minimax")
-    proj.emit("genuine_gentle_peak",target=TARGET,selected=row,seams=proj.seam(ports,(96,30),y,common[1]))
+    proj.emit("genuine_gentle_peak",branch=branch,target=target,selected=row,seams=proj.seam(ports,(96,30),y,common[1]))
     if o.nested_steps:
         result=nested.continue_level(proj,ports,cap,(96,30),y,common,frozen,
             o.out/"same-g-nested",o.nested_steps,o.nested_peak_steps,o.top)
         if result is not None:
             y,row=result
-            if row["target_sha"]!=TARGET or row["common_target_sha"]!=COMMON:
+            if row["target_sha"]!=target or row["common_target_sha"]!=actual_common:
                 raise ArithmeticError("Different metric after radial insertion")
-            proj.emit("genuine_gentle_nested",target=TARGET,selected=row,seams=proj.seam(ports,(192,42),y,common[1]))
+            proj.emit("genuine_gentle_nested",branch=branch,target=target,selected=row,seams=proj.seam(ports,(192,42),y,common[1]))
 
 
 if __name__=="__main__":
