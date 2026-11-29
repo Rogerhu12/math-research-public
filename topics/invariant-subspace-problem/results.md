@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **已证明／唯一2+2条件商的两真参数及四个完整原节点多项式** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-balanced-two-parameter-four-original-node-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-balanced-two-parameter-four-original-node-model.md)：已付h/k后X=1/A、t=hkZ/(X−16)覆盖全余面；真实行P/N和全τN给4条显式QQ[X,t]来源，两组实际点全部保，交换尺度符号完整；W0全原单位。0执行，未宣四式充分或整面空。
+
 - **已证明／三邻原n与D均值mu同时零整面排空** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-zero-D-mean-face-is-empty.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-zero-D-mean-face-is-empty.md)：真实T差普通unit、T³=c2T+W、完整三mean恢复λ27k/11/c2/W；同一v和原Nw再给两三次，普通组合返G(14443/56232)>0常数。整n0商muunit，不称n0闭，零程序。
 
 - **已证明／真零点四次全系数单位理想与同首一六次商Fitt4** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-zero-node-quartic-coefficient-unit-and-four-layer-common-quotient.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-zero-node-quartic-coefficient-unit-and-four-layer-common-quotient.md)：8ca0V²完整原系数组合付四次非恒零，全部二子式望远镜等于系数理想平方；同商为rank4稳定自由模的商、Fitt4=1、固定参数厚纤维≤4。未知头保，不称原理想1或4自由基，零程序。

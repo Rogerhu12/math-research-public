@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-n-mu-zero-3807-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-balanced-two-parameter-3808-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴，degree2闭。三邻affine闭/γunit；新[n=mu=0整个闭面排空](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-zero-D-mean-face-is-empty.md)同T值基的PD/ND/三mean、同原v与Nw普通返常数，n0付mu但n0未闭。四邻单半Aχ/四次头、零点Q6/R4的Fitt4保；唯一2+2条件h/k、全部物理/算子桥续。
+1. rankH4余211/1⁴，degree2闭。三邻affine闭/γunit、整n=mu0闭/n0下muunit；单半Aχ/真四次头/Fitt4保。唯一2+2新[两实际参数与全部四节点](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-balanced-two-parameter-four-original-node-model.md)只在内部和0混合0商：Y=16+3t²(X−16)，所有原Pi/Ni/τN与四差幂系数双向明列，固定原单位W0；未计算消元/报空。全部余物理/算子桥继续。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
