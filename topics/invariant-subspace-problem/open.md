@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-physical-Hermite17-3210-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-positive-time-ideal-separation-3215-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -129,7 +129,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 [同W首位域与正定来源能量](results/R271-appendix-same-w-first-block-domain-and-positive-schur-source-energy.md)已给Sh∈H iff整个偶块在H，准确费用Γ(u)=sup|〈Ju,JHz〉|²/||Kz||²；原N/Y正则化列的全物理范数不能隐藏该费。W仅付g0∈closure RanK*，续同u的Γ有限性及原1/16输出逆权，不换任意闭包来源。
 
 
-原Haar旧逆/平滑/全旗、外部R、解析右倍数/指定flat排除保；全低阶原系数q最优幂2k+4、QQ乘子费≤2[12(k+1)]^(k+2)与实√L/complex logL窗保。新[实际长尾幂及指数阶来源窗](results/R12-appendix-actual-harmonic-tail-long-power-lower-bound-and-exponential-odd-order-window.md)：原Z与纯Z0同闭域有界差≤24e^(−770·16^(m0+L))/(L+1)，真空半群乘积/Gamma/Duhamel给全部长逆幂定量下界。固定实θ>0，同Y²=C^(2k+1)Qθ,L²在k+1≤16^(L/5)/10有log max(1,||Y||)≥5·16^(m0+L)/(k+1)≥50·16^(m0+4L/5)，阈值仅依固定m0θ；保全部回绕且不要求移动幂趋I。一般flat/实际配对P与Y/普通ISP仍开。
+原Haar旧逆/平滑/全旗、外部R、解析右倍数/指定flat排除、全低系数最优线性及长幂指数窗费用均保。新[正时间共同幂范数源与严格理想分离](results/R12-appendix-positive-time-common-power-norm-sources-and-strict-accretive-ideal-separation.md)：对固定非负a∈ℓ²∖ℓ¹，同一全旗quasi R_n∈F在紧正时间窗范数逼近S_a(t)，且R_nS_a(t)∈F。真实nil-head保全部carry，纯尾移动高频有限柱给精确||S(t+h)−S(t)||→2||S(t)||，标量范数连续；B_a=closure((I+X_a)^−1 C′)恰半群norm连续来源，dist(S(t),B_a)=||S(t)||，于是充分大n实际R_nS_a(t)∈F∖B_a。ℓ¹行S为unit不入closureF，成员二分保。谐和B_a即原B；现固定此新实际族求同P平方分子/真实闭根，未称J等于全flat核或完成普通ISP。
 
 
 [闭平方根的实际gauge分母](results/R12-appendix-regularized-gauge-square-root-actual-flat-denominator.md)已给明确P=RQ与Y，完整C自伴性把PT有界返回PH入原域；奇幂根的R/Q本身也须平坦。继续支付同一未知根的实际GR=RT+Q接口及全C自伴域。R143只有原二阶乘子的该接口，不能把头像反根直接识别为它，也不能把一般平坦源变成分母。

@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜正时间实际共同幂来源超出原增生逆理想。** [完整纯证明](results/R12-appendix-positive-time-common-power-norm-sources-and-strict-accretive-ideal-separation.md)：非负ℓ²∖ℓ¹行的S(t)由同一R_n∈F在正时间紧窗范数逼近；真实有限头/carry和高频尾测试给精确时间跳跃2||S(t)||。B_a恰norm连续来源，dist(S(t),B_a)=||S(t)||；故充分大n真实全旗P_n,t=R_nS(t)∈F∖B_a，谐和时超出既定B。未构同P平方分子。
+
 - **2026-11-29｜unit211真实物理曲线的Hermite余式及完整十七商系数。** [完整纯证明](results/R150-appendix-unit211-physical-curve-Hermite-remainders-and-seventeen-complete-gradient-quotient-coefficients.md)：同K/ν/L定义真实g(z)/U(z)，五jet的P/N余式由现I12逐项普通返回；首一除法给I12+[全部16最高及11H]=I12+[11QP及6QN]。原grad标签、最短首商、全部厚度与五chart含∞均保；不把抽象Gram任取off-node当物理源，不声称17独立或排空。
 
 - **2026-11-29｜unit1⁴全部活跃叶和断图排除。** [完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-no-active-leaves-and-connected-Gram.md)：合法原节点∂C/∂B与mean/highest把任何活跃叶迫成全五点star rank≤2，矛盾；原极式双零排所有孤立顶点。故四活跃度≥2、零点度≥1、图连通。完整保half/零边/∞，零点叶与其余含三角图仍开。
