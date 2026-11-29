@@ -170,3 +170,13 @@
 - R1368已推d2c25514bd690f178b436c5fa1b81feaea9a8ff2，父eac667da6e2c54d30e4364884e53455865cb1e8a，10:52:47Z真实pull、两README空diff、首次推成。H/open逐字前态归档。10:55Z前后环境unavailable导致只读批次挂起，主动终止该批次后继续公开原文核验；未用PAT作connector参数或写文件，未作远端替代提交。10:58:37Z CLI恢复、工作树干净，继续正常真pull/push；根全文稿及全部已提交工作保留。
 - 11:01:11Z工作卷再次满，首次仅新H归档部分落盘，原H/open未改。对575个已跟踪干净旧归档及已关闭computations仅做非cone稀疏检出排除，Git对象/历史全部保留；读取旧文件用git show HEAD:路径，不重跑。
 - 本push规则：本地真实pull至 a4bcbf021764c9b8370056cb8b91c4601004bacb（2026-11-29T11:04:10Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1370 原固定末规范与指定终端双尾
+
+- root全文独核0b3c46e4bb3fc7a4d5c4c8f241fc2304e157d967，O2全文独核PASS。真实A一阶式给平方的唯一z^M核；root补B(z)=B_E(108z)归一。P=z(xA)^3的最高次数恰p、系数(−1)^(3N+1)g_N³，积分必须减该x^p项；另一个Beta项全部分母<p。两项独算成(2k+2m)=−2/3，Ib(1)unit而不偷删高项。
+- J的全阶多项式及−2(i+1)J_i+(2i+1)J_(i−1)递推核清，J_N来自分子N+1项；t反序恰V、两个(3/2)阶乘Wilson符号逐算，得到固定H_N和h。亲读R1358.6的末行及R1296原Newton规范，s=N=−5/6使G1/H−3，Ω末值1/2；据此固定整个原整数臂，并未替换目标s*=1/4。
+- 原p_j完整生成级数的Joukowski留数给Y₀=4I/[x(1+x)]；θ_t=xθ_z、乘4/(1+x)后常项2x²−1，准确给单步1370.4。Lagrange源ℓ_j的2j+k≤3k−2<p保证全段unit；只在e0后以j=N反推p_(N−1)非零。原D_c P_i^a=−iP_(i−1)^(c+1)，参数差1的换基阶乘准确相消、(5/3)_(i−1)=3(2/3)_i/2给原8A_G。
+- 原R1358 ξ/η及1/(j−N)已重读；e0才将前缀换负右尾，1370.7的负1/(4A_G)全核。反序两个真实尾分别给R1296.5原G/(3i+1)及R1236.1分子乘(i!)²/[(5/4)_i(7/4)_i]。同端整末项unit保留，但整个指定配对非零未付。全文纸面。
+- R1369已推71c583e618f93920215c22f3357cc86f4b555cf8，父a4bcbf021764c9b8370056cb8b91c4601004bacb，11:04:10Z最后真实pull，两README空diff；首push因远端并发非FF，立即再pull--rebase，第二次推成。H/open逐字前态归档，所有压缩旧式/尺度保原文及前态。
+- O6新原源范围核查：[Chida–Wakatsuki 2026](https://link.springer.com/article/10.1007/s40993-026-00752-z) Th1.2/1.3是固定权8水平2、权4水平6的prime quadratic twists；不提供原变化p²权2与指定三次Ξ。亲读[Liu–Masri–Young 2015](https://link.springer.com/article/10.1186/s40687-015-0040-y)摘要：大D的未加权CM约化满射及χ平均，不推出给定Ξ周期非零；[Horizontal non-vanishing摘要](https://www.sciencedirect.com/science/article/pii/S0001870819305535)允许非零角色数增长，也不固定本原角色。只作来源范围核验，未把这些结果作完成输入。继续原实际未付门，O0–O6 OPEN。
+- 本push规则：本地真实pull至 d664fb9266b4db442c787616a641958560c3630a（2026-11-29T11:13:56Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

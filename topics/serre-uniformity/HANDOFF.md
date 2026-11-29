@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：a4bcbf021764c9b8370056cb8b91c4601004bacb**（2026-11-29T11:04:10Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：d664fb9266b4db442c787616a641958560c3630a**（2026-11-29T11:13:56Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 CLI正常；11:03Z为腾空间，仅旧归档575个及已关闭computations从工作副本稀疏排除，所有Git对象/历史保留；缺旧文件用git show HEAD:路径。03:51Z中断/04:45:20Z逾期及06:58Z短断回执沿归档。08时满盘修复后运行环境重置清了临时objects；08:26Z新blob:none完整历史partial clone已复原本卷.git/objects，不再依赖临时卷。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-Heegner-natural-quotients.md)、[最新open前态](open-archive-2026-11-29-before-Heegner-natural-quotients.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-Darboux-double-tail.md)、[最新open前态](open-archive-2026-11-29-before-Darboux-double-tail.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -32,11 +32,7 @@ R1361/63原ψ_p(A)/c_p=带号Bp、全部位/号及整K_p已付；原CK_p=T_h(X³
 
 ## O1：原两jet及真实p进位
 
-原双零、全carry/Padé、Dixon整谱、相邻字符及WZ已付边界沿open/归档，不重跑。
-
-R1305/08/09/13/15/19、R1322/23/26的原全d、Pfaffian/Padé、移动分支与三二挠全Cartier/Green读数沿open/原文；保ψ/ψ⁴、zᵖ及相对尺度。整谱、相邻单位、参数斜率均不代原e/K₄，d≥2仍待排。
-
-R1330–59原临界理想/disc、uᵀAu、三挠盖、全Gauss逆、完整primitive/pth、半格Cauchy、Hermite伴随与Darboux两臂沿open/原文及本次逐字前态。e0给ℒ(xG)、ℒ(JF)、a−7b及真实端值单位；这些均不代原ℒ(H)/K₄，全部尺度和缺口保留。
+R1194–1359已付原两jet、完整carry/Padé/Dixon、Pfaffian/全Cartier角色、临界理想/disc、三挠盖及全部primitive、Cauchy互反、Hermite伴随和Darboux两臂，详open/逐字前态/原文。原e0的相邻矩、强迫项与端值单位不代指定K₄；保全部pth项、相对尺度、原uᵀAu与未付d≥2门，不重跑旧WZ/finite窗。
 
 [R1365](results/R1365-original-weighted-trace-and-Hermite-terminal-prefix.md)：两真低槽准许F₁换成商椭圆规范D_E；Tr(XᵖF₂,⊥)=R³M₊、Tr(XᵖH⊥)=R⁵VL，完整Newton除p先求导再约化，最高s^m原pth项保留。原K₄=(3δ²/16)[s^(N−1)]B_E L；共振端l_(N−1)=(2/3)16^k binom(3k,k)单位。低行精确同W†前缀S_j，完整第四权为36V_(j+1)、和为12ℒ(H)；已知54ℒ(xG)用另一权，不代原非零。 R1358两Darboux因子、原ξ/η与真实整数臂双端沿open/原文。
 
@@ -46,7 +42,9 @@ R1362/64原两临界值与全Cartier双角色、真Joukowski回R1313、完整tra
 
 [R1367](results/R1367-original-reciprocal-trace-and-full-ramification-interpolation.md)：倒数探针给Tr(X^(−p)H⊥)=R³VL₋，degL₋=N−1且两端单位；三根迹零逆公式恢复整个原f。判别点V参数锁s^(2k)L≡24L₋ mod(s−108)^m，第一层M±更有mod(s−108)^(m+1)，全部Cauchy插值系数显式。真两微分源xH₊=u^(4k−1)−w^(4k−1)、xH₋=u^(2k)−w^(2k)，给完整乘积及互素；原B_E插值后指定系数非零仍待。
 
-当前：R1369 root/global全文核准，继续真全局h_q界及同p有限log不容。O1继续原K₄指定和；高伴随相消/低伴随回R1365不重复登记。global转O4原I/pI/指定CM末像。10:55Z前后环境unavailable致只读批次挂起，结束该批次后继续远端原文，10:58:37Z本卷Git读写恢复、工作树干净；R1368先前已真推。10:23Z完整保157660对象的本卷重打包沿日志，不依赖临时objects。
+[R1370](results/R1370-original-fixed-terminal-normalization-and-Darboux-double-tail.md)：同一Newton非齐次行无条件有H_N=(−1)^(N+1)g_N²/2、h=−1/[2binom(m,N)]，原整数臂末值固定。实际p_j的y_j满足(2j+1)y_j−2j y_(j−1)=2ℓ_j，ℓ_j全unit；e0迫p_(N−1)unit。原f_j为Σ_(i>j)d_i/[8A_G j!(5/3)_j]，原K₄准确为两同端尾和的带权配对(1370.7)，保j−N及η；两个反序尾仍对应原G格与R1236 Cauchy分子。末项unit不排整和抵消。
+
+当前：R1370 root/O2全文核准，O1继续两真同端尾的原Hermite/Cauchy约束，不以邻行unit结题。R1369已真推，O2继续h_q随q控制及同p有限log；global攻O4原whole-MW共同零点/末像，保I/pI精度。根查O6互补大D输入：已读新prime-twist仅固定高权、旧CM约化及horizontal非零只平均/可换角色，未套原θ/Ξ。11:03Z归档/旧计算稀疏排除已腾空间，全部对象在本卷；此前短断与满盘恢复沿日志。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 
@@ -62,7 +60,7 @@ R1306/10/11原Hurwitz末两像、Bernoulli进程条件下全球p^m饱和及H(−
 
 ## O4：actual格、完整MW与指定CM盘
 
-全部精确式及source/run沿open和[逐字前态](handoff-archive-2026-11-29-before-Heegner-natural-quotients.md)。R1233的59/71/83真rank与末列入像、cross及p47反例不重跑。原A≅Λ*、R=Aeven/Annq、I=(xbar,y)，R/(I,q²)=W/(η,b₀,b₁)，保inactive、原Λ及整条κ-socle。R1273真正末行是z₁∉其余行+pI，Γ/P°单位不代原像；R1307全DU=JV、DV=tJU−A保A与topV1。R1275/79非齐次Lamé与R1316原CM全主部保SS/Frob/λ极界，所有指定像/末period仍待。
+全部精确式及source/run沿open和[逐字前态](handoff-archive-2026-11-29-before-Darboux-double-tail.md)。R1233的59/71/83真rank与末列入像、cross及p47反例不重跑。原A≅Λ*、R=Aeven/Annq、I=(xbar,y)，R/(I,q²)=W/(η,b₀,b₁)，保inactive、原Λ及整条κ-socle。R1273真正末行是z₁∉其余行+pI，Γ/P°单位不代原像；R1307全DU=JV、DV=tJU−A保A与topV1。R1275/79非齐次Lamé与R1316原CM全主部保SS/Frob/λ极界，所有指定像/末period仍待。
 
 ## O3/O5/O6及永久边界
 

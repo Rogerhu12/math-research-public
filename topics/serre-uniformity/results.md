@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原非齐次行固定末值与指定 Darboux 双尾（已证明）**：[R1370](results/R1370-original-fixed-terminal-normalization-and-Darboux-double-tail.md)：同一Newton非齐次行无条件有H_N=(−1)^(N+1)g_N²/2、h=−1/[2binom(m,N)]，原整数臂末值固定。实际p_j的y_j满足(2j+1)y_j−2j y_(j−1)=2ℓ_j，ℓ_j全unit；e0迫p_(N−1)unit。原f_j为Σ_(i>j)d_i/[8A_G j!(5/3)_j]，原K₄准确为两同端尾和的带权配对(1370.7)，保j−N及η；两个反序尾仍对应原G格与R1236 Cauchy分子。末项unit不排整和抵消。
+
 - **固定四曲线解析秩与全扭塔自然类群商的精确长度（已证明）**：[R1369](results/R1369-original-Heegner-analytic-rank-and-exact-natural-CM-class-quotients.md)：一般CCL模曲线X_K(36)经真度2 j映射至M_d，conductor1 Heegner点映入±ζ^iG六非挠点，故四M_d解析秩1、Sha(Q/L)有限。充分大好q、任意𝔮|q/k≥1，h_q=v_q(logG)−1有限，Hom_Δk(Cl(L(M[𝔮^k])),M[𝔮^k])≅O_𝔮/𝔮^min(k,h_q)；Sah全层下降、q两侧及坏位都付，全部映射自动杀q上素类，最大自然可见商由G除点产生。q|B_r时h_q=v_q(B_r)−1，为旧分母商全塔精确上界；惰q的Rubin值非零且v_qℒ_M,q(1)=2h_q。同指标p本位首层非零恰原椭圆Wieferich条件，原Rubin临界两位行因此也适用q=p∤B_p。未得变化q的h_q共同上界。
 
 - **四个实际半点与无未知量的半截对数条件（已证明）**：[R1368](results/R1368-original-four-half-points-and-half-logarithm-condition.md)：原四半点的固定D4域H₂单位秩3；每个δ_S逐坏位为p虚单位，三U_j真单位且饱和只容d₀/d₁₂两个标量。实际奇p倍法完整常数给(c_j−1)ℓ(U_j)=−8r_jτ_R，τ_P=2τ_R。若原[p+1]G不落p²形式群，则同一个p上须ℒ_m((A+ζ)/(A+1))=ℒ_m((A+ζ²)/(A+1))及R1366的h(z)=0；首式全去普通费马商/未知单位，其导数在允许输入为单位。单根不排四个指定A，普通与椭圆Wieferich剩支全保留。
