@@ -151,3 +151,12 @@ $$
 
 例如 $K=\mathbf Q(\sqrt{-43})$ 类数一，$(-43/389)=(2/43)=-1$，可用单一 CM 父，另一 $389$ 方向使两条对数同时变号。下节改用有两个必要父的域，使另一槽有固定、纯粹的非零对偶周期。usual full $\Sha$ 的反推在此只用 $e=1$ 的原 R1079 §1 的 Zhang 模 $p$ 论证。
 
+
+## 4. 两 CM 父及固定对偶
+
+以下 $K=\mathbf Q(\delta)$，$\delta^2=-15$，$\mathcal O=\mathbf Z[(1+\delta)/2]$，$\alpha=(1+\delta)/2$。判别式 $-15$ 的两约化形式 $[1,1,4]$、$[2,1,2]$ 给类数二。取 $\mathfrak a\mid 2$ 使 $\mathfrak a^2=(\alpha)$，令 $\theta=2/\alpha$，则 $\bar{\mathfrak a}=\theta\mathfrak a$，$N\theta=1$，$\theta=4\bmod\delta$。取 $\psi$ 为二元类群的非平凡属特征，对应判别式分解 $-15=5(-3)$。曲线 $E^{(5)},E^{(-3)}$ 的两个中央值均非零。在 Cremona 的 allbsd 原表，$9725{\rm a}1$ 的最小模型为 $[0,-1,1,-58,143]$，其精确 $L/\Omega=4$；$3501{\rm b}1$ 的模型为 $[0,0,1,-21,-27]$，精确 $L/\Omega=2$。表见 John Cremona ecdata 的 allbsd.00000-09999，数据解释见 https://johncremona.github.io/ecdata/ 的 Table FOUR。两模型由原式的二次扭及平移 $x\mapsto x-2,x+1$ 各得。Gross, *Heights and the Special Values of L-series*, Proposition 11.2、Corollary 11.3（印刷页 164–166，https://wstein.org/papers/bib/Gross-Heights_and_the_Special_Values_of_L-series.pdf ），亦可直接用蔡丽、舒捷、田野 *Explicit Gross–Zagier and Waldspurger Formulae* (2014), Theorem 1.10（https://arxiv.org/pdf/1408.1733 ，此处 $F=\mathbf Q,c=1,N=389,(D_K,N)=1$，判别分歧为 $389,\infty$）的本原最优嵌入环类周期公式在 $389$ 惰、其余极大整环境下将 $\left|\sum_i\psi(i)\phi(i)\right|^2$ 与这两个非零中央值之积相连；其固定正因子不影响非零。记这个周期为 $P_\psi$. 在 Hecke 函数格上取质量内积 $\langle u,v\rangle=\sum_j u(j)v(j)/w_j$。有限 Hecke 代数中有投影 $e_f$，可选为固定好 Hecke 算子的有理多项式，避开分母与 $\langle\phi,\phi\rangle$ 的有限素集。定义 $S_\psi(j)=w_j\sum_{b:i_b=j}\psi(b)$，则 $e_f S_\psi=C\phi$，$C=P_\psi/\langle\phi,\phi\rangle$ 是非零固定数。全 parent 始终取 $\sum_i$，两类均权一。于是
+$$
+ e_f\sum_{i=0}^1\mathcal B_i(S_\psi)=C(H_0+H_1)f .
+$$
+这里直接使用 §1.1 的局部已发表途径，而不调用 §1 的三元级数所选 $3\nmid d$ 支撑。对 $K=\mathbf Q(\sqrt{-15})$，$p>5$ 给 $p\nmid D_K$、单位群仅 $\{\pm1\}$；$389$ 惰性，所选 $r$ 亦惰性且 $r\not\equiv\pm1\bmod p$，$N^+=1$。Zhang 的所有假设及 $H^1(\mathbf Q_r,E[p])=0$ 如 §1.1，$3,5$ 只在 $K$ 中分歧、均不整除新层 $389r$，不引入新条件。两个 CM 父按同一环类迹给 $\partial_r c_g(q_1q_2)=u(H_0+H_1)$；不加属权。故该和模 $p$ 非零仍迫 usual full $\Sha(E/\mathbf Q)[p^\infty]=0$。若 $p$ 是原坏素，则上式为零。$P_\psi$ 仅位于对偶槽；此处没有把 $H_0-H_1$ 当作坏条件。
+

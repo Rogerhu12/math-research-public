@@ -252,3 +252,7 @@ source 86535e20039ca1e87086c926286cc2adbd9b7a47，run [46264245823](https://gith
 ### 2026-11-29 13:33:13 UTC — R1079 §3
 
 两条原Cartan边核在四元行列式空间的完整Fourier逐点为q²倍自身，连零矩阵与可逆矩阵都核。真实Hom格及全部靶单位质量给固定权二层389；Sturm65把原Hecke系数恒等延至整形式，保原父类与两条对数。 [全文](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。单结论即推；API公开d7c620e5b3fd57aace5ec368b5276610db6ef7d8、私库bd838fa4b4313a5d7220fbfdd78c0febaed802b7，四README/QUEUE保持，实际pull仍待执行器恢复。v22生产已取得实际run46267290603/job141360000052，13:25:07进入计算、仍运行，未称PASS。
+
+### 2026-11-29 13:41:54 UTC — R1079 §4
+
+K=−15的两个父均权一，靶属周期由两固定二次扭的精确L/Ω=4、2及原Waldspurger公式给非零。原f投影系数固定非零；单独核§1.1的Zhang局部证明适用于D_K=−15，不借三元着色的3∤d支撑，也不把父迹换成属差。 [全文](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。单结论即推；API公开c8dd6b8495bf6509e60fb82aaf51feaf6ab68d93、私库417fd839eb3d66d5d0faad825ed790eac9eebe4f，四README/QUEUE保持，实际pull仍待执行器恢复。

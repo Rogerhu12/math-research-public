@@ -181,3 +181,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1079 §3：真实行列式源核与固定层Shimizu恒等
 
 **已证明。** 两条原Cartan边核在四元行列式空间的完整Fourier逐点为q²倍自身，连零矩阵与可逆矩阵都核。真实Hom格及全部靶单位质量给固定权二层389；Sturm65把原Hecke系数恒等延至整形式，保原父类与两条对数。 [完整证明](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。
+
+### R1079 §4：两CM父的固定属对偶与原全Sha读者
+
+**已证明。** K=−15的两个父均权一，靶属周期由两固定二次扭的精确L/Ω=4、2及原Waldspurger公式给非零。原f投影系数固定非零；单独核§1.1的Zhang局部证明适用于D_K=−15，不借三元着色的3∤d支撑，也不把父迹换成属差。 [完整证明](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。
