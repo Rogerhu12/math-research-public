@@ -111,4 +111,6 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 
 - [R843](results/R843-simultaneous-transverse-arclength-and-parallel-length-invariants-on-a-closed-macro-torus.md)：实际竖移双核的两lip通过完整真弧长重参数给全闭面所有相位精确g_xx、真实双端/两jet；每条整角圈长和每条带面积守恒。整像held>.2039D、握>.2127D、四真rim non-C³排全E3。三维切向词用均匀正定3×3端积分恢复−.40ez且保g_xx；另两Gram及全reach仍欠，角重参数不同时免费保其余行；双Gram式明确引用R811。
 
+- [R842](results/R842-all-four-real-six-end-shoulders-on-the-macroscopic-prebent-annulus.md)：在J=[.45,.9]的原R809 g*，真实中央CK与四真实cap collar之间，完整定长切向球相对ample关系加四矩精确修复支付四全肩的位置/帧/两jet；真实负K角向双曲张开给同一个固定正角宽环带。原0接续、全角闭周及reach均未付；实际有限II必须另满足给出的m²双边界，不以高曲率存在性当厚解。
+
 全部几何比例、一个固定g、全域1e−6与同输入空间/频率/时间精化须在同一个闭场上同时成立；未做到即接着真实欠项。 根§15保完整源参/run/整身份及必要结论，raw留runner。
