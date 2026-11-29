@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **已证明／三邻K4非邻D列与原零点邻值列比例整面为空** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-proportional-nonneighbor-and-zero-columns-is-empty.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-proportional-nonneighbor-and-zero-columns-is-empty.md)：完整ED/H(w)保nf，原mean及真H常数头排整个f0后付n0；完整原三维N/P、同一第五点贡献与普通末端返6102，未倒未知二次头。只付两比例minor单位理想，全部厚度保，零程序。
+
 - **已证明／四邻可约中心三次全排与七半权闭面精确分离** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-reducible-center-exclusion-and-seven-half-partition-separation.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-reducible-center-exclusion-and-seven-half-partition-separation.md)：直接复用两命名族整排，显示线性身份给七h任意两项生成原unit理想，乘积零面真CRT；既刊ordinary-node分类排所有可约几何纤维，余光滑及两种唯一半权节点型。原位置/U_D单位/厚度范围保，无数学程序。
 
 - **已证明／四邻非零矩两半权整个原族为空** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-entire-two-half-weighted-original-trace-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-entire-two-half-weighted-original-trace-exclusion.md)：新完整weighted节点身份普通付3v−1；同m³的AB节点与一次矩给f4/g4，手写mod5链证明固定8阶QQ常数证书非零，adj普通返1。四mean、真实节点分母、全部平方根/厚度/三半权边界全保，无数学程序；旧首次断言失败仍完整冻结。

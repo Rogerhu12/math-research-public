@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-half-partition-separation-3725-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-proportional-D-3730-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴，degree2闭；三邻仅K4、D三等边面闭给两差开覆盖。四邻两等对/twohalf全闭；新[七半权面分离/不可约中心三次](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-reducible-center-exclusion-and-seven-half-partition-separation.md)：两两h生成unit，A/(Πh)精确CRT；余光滑、唯一单点半权和唯一2+2半权三型。各条件商其它六h已付，但不报全图单位或一般四邻已空；两half旧首算失败及整尾仍冻结。
+1. rankH4余211/1⁴，degree2闭。三邻真K4除D常值面外，新[D/U比例整面也闭](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-proportional-nonneighbor-and-zero-columns-is-empty.md)：原ED/Hw保nf，f0整排后付n0，真N/P节点普通返6102；两比例minor只生成unit理想，余图继续，不报各minor单位。四邻两可约族全闭、七半权面分离/真CRT；续光滑、唯一单点半权、唯一2+2半权图。旧失败/冻尾保。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
