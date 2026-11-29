@@ -42,5 +42,5 @@ root于2026-11-29 04:56:40 UTC因02:30终端实际断连/恢复超时按§8从�
 <!--run64-shared-rim-continuation-->64 [实测](notes/run64-shared-rim-continuation-46200361420-1.json) 双README真pull 77dfaad8575fb4215551aeb6db6f3f816d17278f
 <!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull 59d2c90923f89791cb9c7c16b8b19d6f137a5094
 <!--run91-positive-packet-periodic-cauchy-->91 [实测](notes/run91-positive-packet-periodic-cauchy-46226665358-1.json) 双README真pull 93652f429b154cd8e9f8816278f895bb9b498ff9
-<!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull 981dd82a3dcb6f9edda7f8ba9a575101eafafa2a
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 5aeee2ea4f48182e01a015221cbba7a0b1356159
+<!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull 3cc63edda7c08e2986665644bb95cbac72989cce
