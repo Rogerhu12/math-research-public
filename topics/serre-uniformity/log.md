@@ -381,3 +381,11 @@
 - 两特征的完整模4点数在原好位和乘性位皆准确；对每个不合的固定目标只选一个固定位，再取有限最大阈值，未反转随p的无限量词。非空指数4陪集恢复无序特征对，真二邻定向后给指定二次域单位方程。root亲读Koutsianas2015 §1 pp1–2，修正候选不合所链版本的“§6–7”；原r1目标保留。全文纸面，无数学程序。
 - R1388已CLI推92f3a0fea781010c8178373d88ba47265ccd8c95，14:51:43Z真实pull、两README空diff。R1389本地4a0b1f9a在终端再次 unavailable 后未见远端；15:04远端核本篇路径无提交、all4逐字同R1388已推版。按根规8改用小文本API，恢复后立即真实pull；未声称API为git pull。本篇同时修R1388独立公式界定符及cases换行的渲染转义，不改任何数学式。
 - 本push规则：远端main ec0915db8a59689492225c0256845e69e8e6fd73（2026-11-29T15:07:35Z）与已读版compare，两README无差异；首次ref更新返回UNKNOWN；立即重读main确认本篇未发布且新7提交未改本课题/两README，基于新树重建、force=false且expected_sha租约。最后已核真实pull为ec9fbdab1bd3e28535d449cb9357b79d5f11d2bf；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1390 原惰性迹与二同源中心
+
+- root全文纸核ccf60bd0c601b1f0fb39a5de6e9ad08373e43dbb：原σW=−3/W给T^σ=1/T；每个惰性位原曲线对所有r均好，实际几何二同源/Frob复合有整迹，含特殊约化j与变化复合号，得2(2Q±a_w)的真整平方。
+- 对固定目标先用各违反者一个固定位再取有限最大阈值；Ad⁰不可约和PGL₂的内自同构给二次差，Faltings得几何同源。原始Hom核循环、A_g的det/平方/外陪集满性逐式核；辅助ℓ及Chebotarev真见证排n/2非有理平方，未拿原p的Legendre值外推。
+- n=2m²且两二邻唯一二挠迫m奇；核的m、2m子群给真正中心，所有定向角色保留，T_*的3赋值为0。root亲读Smith2013 §3 Prop1及Faltings1983 §1，补Serre1972和Faltings/1984勘误完整书目；原r1仍存。全文纸面，无数学程序；H/open前态逐字归档，缩短入口不撤任何旧门。
+- R1389已通过根规8API发布4f0dcbfcebfad5471aa2ba366fd980190213df39，父/两README已核ec0915db8a59689492225c0256845e69e8e6fd73（15:07:35Z）。首次ref UNKNOWN后立即读新头确认未发布再重建，第二次成功；终端unavailable，最后已核真实pull14:51:43Z，恢复后立即真实pull核整课题。
+- 本push规则：2026-11-29T15:13:24Z远端main e09d0e3dba5f4a5942c10fc10d7bd74a26e96f7b 与前次已核版无本课题/两README差异；终端再次确认 unavailable，按根规8小文本API，force=false且expected_sha租约，冲突立即读新头重建。未把API记为真实git pull；主目标OPEN。

@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-ML-logarithmic-boundary.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-inert-square-traces.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -16,39 +16,21 @@ R1131–81全部原规范、中央mixed/carry、共同纤维及source/run/hash�
 
 R1292与R1312–43原一般域、固定exp类群支、原模3/二进/小域及全部门沿[本次前态](open-archive-2026-11-29-before-ML-logarithmic-boundary.md)和原文。四固定M_d真模6p/EDS双向已付，G=±P₀、B_m1 iff m1，每个指标素因子≫p^.1738−ε；split r≫p logp、同列差/孪生τ及密度0均不付上界。d163仍r≡±1mod9；一般D/U、指标n、分母B均无上界，不重做已登记窗口。
 
-R1346各q|B_r及1≤k≤v_qB_r−1给Cl_(q)(Q(M[qᵏ]))满射自然M[qᵏ]；split单侧度φ(qᵏ)域给循环qᵏ商。第一层所有Rubin导子范数单位的自然χ幂类零；inert保整两角色，首导数自动零，高阶非消失待。
-
-R1349/51/53原惰q三临界值、同A权2/4两AH整格、全部奇μ₃平凡型f_B∧η0及O₃(b+pu)=O₃(b)+2u见各原文/本次逐字前态。保同点B²=S(A³+1)、所有尾/pth/标记尺度与类群界；三个临界值unit而b₁0及横第二位唯一均不代四指定原常数非零。
-
-R1355/57全部原自Hilbert互补奇权、AH整格/尾及同点第二位见原文/本次前态。四点各有固定有限奇权组，可取任意多个不交组而大p上至少一斜率unit；FW.5真正常数i d_i I_k−k I_i d_k、全部高项和原标记不删。斜率不代实际常数，四点排除仍待。
-
-[R1360](results/R1360-original-equal-index-three-fixed-Wieferich-alternatives.md)：原r=p完幂的真U_A/U_−1/U₂及μ₃交叉Hilbert，Steinberg准确给(D_A−D_c)Q_p⁻(θ_c)=0，c−1/2，θ_c=(A−ζc)/(A−ζ²c)。实际2/3/6扭分布锁D₂−D_−1=(3C/2)q_p(3)，消未知D_A得q_p(3)Q_p⁻(θ_−1)Q_p⁻(θ₂)=0。两固定范数一数乘法独立；保全部Wieferich支，未假其有限。
-
-R1361/63原同指标整K_p和完整p²截断沿[本次前态](open-archive-2026-11-29-before-ML-logarithmic-boundary.md)及两原文。ψ_p(A)/c_p=带号B_p，CK_p=T_h(X³)^p−W^(p+1)−Cq₃/4，W=−XYB_n、6T_h′=B_n；真六挠消q₃后有T_h(A³)−T_h(8)=36A²(A³+1)T_h′²−1。实际CM Hasse给同一t²=1+A⁻³上的P_n(t)=0；保完整p次项/全部高导数，四点不容仍待。
-
-R1366/68原三同源三原像与四半点的逐位p虚单位、固定饱和单位格、反标记c=−9b及两个半点标量全见原文/本次前态。非椭圆Wieferich时须原有限log h(z)0和半截log两值相同；除R1378的同指标c0外各支保留，导数unit不代四实际A非零。
-
-R1369四固定M_d解析秩1、Sha(Q/L)有限；h_q=v_q(logG)−1有限，全层自然类群Hom恰O_𝔮/𝔮^min(k,h_q)，惰q有v_qℒ(1)=2h_q。所有Sah/局部/整格沿原文与逐字前态；变化q的共同界仍待。
+R1346–1369的原自然类群商、AH全整格、三临界值、FW.5常数、三普通Wieferich替代、完整ψ_p/p²截断、半点反标记及四固定M_d秩1/Sha有限已登记。全部原式、相位、尾项、run/source和适用门保于[本次逐字前态](open-archive-2026-11-29-before-inert-square-traces.md)及索引，归档不撤条件。尤其固定q的h_q有限不付跨q界，斜率/相邻unit不代四原A的常数非零；除R1378的同指标c0外所有Wieferich支保留。
 
 R1378四固定M_d同指标B_p=Z^p>1的整c0支已排：真切线全单位与David/Fermat迫h(U)=polylog p，矛盾3pĥ(Q)。全部局部与常数沿原文/逐字前态；c≠0仍开。
 
 R1379原c0的变化大素指标须r²≫p²log max(p,r)、真切线非单位及至少两不同分母；原主相位ℓ>r、ℓ≥2p−1与全部质量界/单位论证沿原文/逐字前态。更大r、c≠0及一般五域仍开。
 
-R1381原c1真扭的Z₀/Z₁以d位log行列式独立，半线性trace给rank≥2(p−1)，无E₀因子。末同源的全点连接恰反号单位一维，Z₁−Z₀提升、Z₀不提升；完整尾/norm/对偶见原文/逐字前态，未得总rank上界。
-
-R1383同一c1差Z在T每个p位通过末p−2层，核εω^m；野好域唯一深指数下降保原箭头。各实际κ_m若非零给Cl(Hζp)的εω^m商且p位全裂；m2的根为εω⁻¹全单位二维，固定K₂不消εω²扩张类。全精度及ordinary/S差见原文/逐字前态。
-
-R1384原Z在H_w未歧p次域真有[p]除点，Frob²B−B=(1/2)Tr(H₀(a³/y₀³)^p)S；临界分母/wild精度及奇坐标均付。未歧J[p]=S，f1恒可除、f2 iff原G₂0。若全球末p−2层已过，固定Cl(H)消末ε，Z∈pJ(T)并迫原椭圆第三位0；较早εω^m障碍未排。
-
-R1386原Z_i不p整除时，首失败m、n=p−1−m；同F=Q(J_b[p])H(√[p]u_i)的真实未歧三除点商各长n+1、联合dim≥3n。S3/Δ保首κ，V双差及首两层精确付维数；固定K_{2n}/BEH给n≫(loglogp)^(1/5)。全部域/常数沿原文/逐字前态，增长不代排除。
-
-[R1387](results/R1387-original-all-scalar-one-unramified-division-growth.md)：四域每个同指标c1候选，含任意高椭圆/单位Wieferich，原最深全球p除点Y_i在同F♯=F(ζp²)给未歧三除点商，dim≥3max(0,p−m−5)≫_H(loglogp)^(1/5)。未歧p∞挠仅S、f2最高除数s−1，F♯恰添J_b[λ^p]；原CM Lie逆型及有限相位给j_w≠0时m≤(p+1)/2。其余m≥2用固定K_{2n}，m1亦保；Sah真−I及[F♯:F_i]≤p³只损3维，再V双差损2。无变化类群统一上界，c1尚未排。
+R1381/83/84/86/87原c1的独立点、各深同源层、末未歧p除点及最深全球Y均已付；全部局部尺度、ordinary/S类群差、CM逆型/有限相位和三扭共同域见[本次前态](open-archive-2026-11-29-before-inert-square-traces.md)及原文。R1387对每个c1候选在F♯=F(ζp²)给真未歧三除点商dim≥3max(0,p−m−5)≫_H(loglogp)^(1/5)，包括任意高Wieferich与m1；无相反变化类群界，仍不排c1。
 
 [半对数/PF方法范围札记](notes/2026-11-29-original-half-log-Picard-Fuchs-scope.md)：同一t²=1+A⁻³的t0真实支给tᵖΦ的三次/一次比68/216或60/216，原Legendre齐次式须77/216；原Φ不是其解。更一般，在t1至少一上点的e素于p的有限可分域中，任何齐次解均为P_n乘Lᵖ，因为独立解会使dt/((1−t²)P_n²)精确而留数−e/2非零。原二/三次标记塔满足该假设。只排独立二解法；两个实际必要约束的共同零仍待。
 
 [R1388](results/R1388-original-quartic-Hilbert-double-Frey-and-independent-large-images.md)：四固定M_d的每个奇指标B_r=Z^p>1，在L=Q(√3,√d)得两真Frey y²=x³+2κs x²+κT x，T=W/(3±2√3)、1+T=κs²，κ固定。普通类数为奇，故κ及降后水平只支撑2/3；所有p位已付半稳定和p整除最小∆。大p仅剩固定有限有理迹Hilbert目标；两个3位各列普通/SS互换，排全CM并使两实际项目表示不同。Dimitrov及Goursat给联合SL₂(Fp)²，加入旧CM像仍在核中；同一分母位须付两独立迹门，L素理想比例b(u)²。r=p与r≠p、所有Wieferich均含；密度不排分母，r1真目标仍存。
 
 [R1389](results/R1389-original-Hilbert-target-elliptic-realization-and-oriented-two-torsion.md)：R1388每列在SS的3位有v∆_min≡3(mod6)，惯性含四阶元，而残域F3的一维角色惯性二部至多2，故真模p局部绝对不可约。Varma半单相容给supercuspidal，Blasius QC2无条件实现固定非CM E_f/L，S外好且继承两3位的相反型。全部奇好位的真模4点数恢复两独立特征{χκ,χ_(κT₁)}，换实际二邻可定向；T_f/T₁、(1+T_f)/κ皆平方、T_f为S单位。指定J=L√κ上的V+V̄=1、V V̄=−T_f/4给有效有限目标。r1模型实际幸存，未排大r同余。
+
+[R1390](results/R1390-original-inert-prime-square-traces-and-two-isogeny-center.md)：每列原Frey在L/F惰性好位有2(2Q±a_w)至少一个整平方。有限固定目标逐一传递后，Ad⁰/Faltings给几何同源；辅助ℓ满像及外陪集真矩阵排n/2非有理平方，故原始度n=2m²。两邻唯一二挠迫m奇，沿实际循环核取中心并保两有向二挠，得T_*^σ=T_*^−1、T_*/T₁与(1+T_*)/(1+T₁)平方；非零有限赋值仅2。未把原p上的平方误作有理平方；r1真中心仍存。
 
 ## O1：原两jet及真实p进位
 

@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原惰性整平方迹和实际二同源中心（已证明的必要条件）**：[R1390](results/R1390-original-inert-prime-square-traces-and-two-isogeny-center.md)：每列原Frey在L/F惰性好位有2(2Q±a_w)至少一个整平方。有限固定目标逐一传递后，Ad⁰/Faltings给几何同源；辅助ℓ满像及外陪集真矩阵排n/2非有理平方，故原始度n=2m²。两邻唯一二挠迫m奇，沿实际循环核取中心并保两有向二挠，得T_*^σ=T_*^−1、T_*/T₁与(1+T_*)/(1+T₁)平方；非零有限赋值仅2。未把原p上的平方误作有理平方；r1真中心仍存。
+
 - **固定Hilbert目标的真实椭圆实现与原二挠方向（已证明）**：[R1389](results/R1389-original-Hilbert-target-elliptic-realization-and-oriented-two-torsion.md)：R1388每列在SS的3位有v∆_min≡3(mod6)，惯性含四阶元，而残域F3的一维角色惯性二部至多2，故真模p局部绝对不可约。Varma半单相容给supercuspidal，Blasius QC2无条件实现固定非CM E_f/L，S外好且继承两3位的相反型。全部奇好位的真模4点数恢复两独立特征{χκ,χ_(κT₁)}，换实际二邻可定向；T_f/T₁、(1+T_f)/κ皆平方、T_f为S单位。指定J=L√κ上的V+V̄=1、V V̄=−T_f/4给有效有限目标。r1模型实际幸存，未排大r同余。
 
 - **所有原奇指标的全实双Frey及独立大像（已证明的必要条件）**：[R1388](results/R1388-original-quartic-Hilbert-double-Frey-and-independent-large-images.md)：四固定M_d的每个奇指标B_r=Z^p>1，在L=Q(√3,√d)得两真Frey y²=x³+2κs x²+κT x，T=W/(3±2√3)、1+T=κs²，κ固定。普通类数为奇，故κ及降后水平只支撑2/3；所有p位已付半稳定和p整除最小∆。大p仅剩固定有限有理迹Hilbert目标；两个3位各列普通/SS互换，排全CM并使两实际项目表示不同。Dimitrov及Goursat给联合SL₂(Fp)²，加入旧CM像仍在核中；同一分母位须付两独立迹门，L素理想比例b(u)²。r=p与r≠p、所有Wieferich均含；密度不排分母，r1真目标仍存。
