@@ -1,0 +1,30 @@
+{
+  "schema": "complete-natural-original-failure-v1",
+  "scope": "Exact complete R897 actual113 failure; no scientific replay or inferred zero-cost claim.",
+  "run_id": 46295974566,
+  "job_id": 141449922266,
+  "head_sha": "8b1d8d7a304236364e6cf1b77e1d3eb369ef04b0",
+  "naturally_completed_at": "2026-11-29T18:40:33Z",
+  "conclusion": "failure",
+  "whole": {
+    "artifact_id": 15324566317,
+    "bytes": 5595618551,
+    "sha256": "8d652c403f784720eb1b08fc7836fa139aba63d869ffe4aa96067f13ee7fda4d"
+  },
+  "original_actual_request": {
+    "path": "topics/visible-flex-new-mechanism/computations/request-r897-complete-two-unfilled-wings-and-centered-annulus-20261129.json",
+    "blob": "38e8b98cb513c6493c7b4e678d7bc65bb0d2be53",
+    "bytes": 26498,
+    "sha256": "f378447ebaff78c05d90ad0dce9c2a591089682e6baf6fc9bc924eb9a4d29749"
+  },
+  "first_complete_log": {
+    "path": "topics/visible-flex-new-mechanism/computations/r897-actual113-first-complete-natural-log-20261129.log",
+    "blob": "1ac9afc549b05006b08e120742cbe89560b86e92",
+    "bytes": 399761,
+    "sha256": "58bb69ab2f65b8441ff7031a45a50a8cbb5c7e3a7c11ca666a1bd8d76426e2ce"
+  },
+  "traceback": "2026-11-29T18:37:55.6952257Z Traceback (most recent call last):\n2026-11-29T18:37:55.6958994Z   File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-new-mechanism/scripts/r897_actual_whole_two_wing_immutable_band_and_closed_shell_solver.py\", line 196, in <module>\n2026-11-29T18:37:55.6959986Z     if __name__=='__main__':main()\n2026-11-29T18:37:55.6960399Z                             ^^^^^^\n2026-11-29T18:37:55.6961310Z   File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-new-mechanism/scripts/r897_actual_whole_two_wing_immutable_band_and_closed_shell_solver.py\", line 176, in main\n2026-11-29T18:37:55.6962308Z     try:st=solve(book,root,req,opt)\n2026-11-29T18:37:55.6962672Z            ^^^^^^^^^^^^^^^^^^^^^^^^\n2026-11-29T18:37:55.6963507Z   File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-new-mechanism/scripts/r897_actual_whole_two_wing_immutable_band_and_closed_shell_solver.py\", line 120, in solve\n2026-11-29T18:37:55.6964432Z     run_certificate(W,(labs,q),opt,st,save,opt['first_certificate_seconds'])\n2026-11-29T18:37:55.6965380Z   File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-new-mechanism/scripts/r897_actual_whole_two_wing_immutable_band_and_closed_shell_solver.py\", line 82, in run_certificate\n2026-11-29T18:37:55.6966203Z     compare_registered_points(W,par,opt,rec['points'],save)\n2026-11-29T18:37:55.6967105Z   File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-new-mechanism/scripts/r897_paid_whole_circle_certificate_and_material_trace_debits.py\", line 73, in compare_registered_points\n2026-11-29T18:37:55.6967905Z     pc,token=load_cover(W.book,params,n)\n2026-11-29T18:37:55.6968255Z              ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n2026-11-29T18:37:55.6969055Z   File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-new-mechanism/scripts/r897_paid_whole_circle_certificate_and_material_trace_debits.py\", line 27, in load_cover\n2026-11-29T18:37:55.6969944Z     rows=book.unit('outward_shared_primitive_of_cone_deck_motion',[token,n,j,end],calculate)\n2026-11-29T18:37:55.6970440Z          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n2026-11-29T18:37:55.6971210Z   File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-new-mechanism/scripts/r885_complete_named_scientific_operands.py\", line 66, in unit\n2026-11-29T18:37:55.6972013Z     try:out=call()\n2026-11-29T18:37:55.6972385Z             ^^^^^^\n2026-11-29T18:37:55.6973141Z   File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-new-mechanism/scripts/r897_paid_whole_circle_certificate_and_material_trace_debits.py\", line 25, in calculate\n2026-11-29T18:37:55.6974330Z     z=pc.integrate(Q(k,n),Q(k+1,n),*z);rows.append(encode(z))\n2026-11-29T18:37:55.6974715Z       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n2026-11-29T18:37:55.6975631Z   File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-new-mechanism/scripts/r897_outward_polar_cover_and_two_physical_six_jet_ports.py\", line 125, in integrate\n2026-11-29T18:37:55.6976480Z     slope=integrand(fr,between(delta,nextd))\n2026-11-29T18:37:55.6976780Z           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n2026-11-29T18:37:55.6977576Z   File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-new-mechanism/scripts/r897_outward_polar_cover_and_two_physical_six_jet_ports.py\", line 100, in integrand\n2026-11-29T18:37:55.6978256Z     debt=R*M*M/(fr['sn']*(fr['sn']+fr['d']))+M*fr['g']/fr['sn']\n2026-11-29T18:37:55.6978531Z          ~~~~~^^~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n2026-11-29T18:37:55.6978814Z TypeError: unsupported operand type(s) for /: 'Fraction' and 'I'\n2026-11-29T18:37:55.7465228Z INVERSE_ACTIONS_FINISHED {\"README_completion_claim\":false,\"completed_at\":\"2026-11-29T18:37:55.746212Z\",\"frozen_metric_convergence_claim\":false,\"lane\":\"R897-complete-two-wings-and-moving-oblique-cone\",\"returncode\":1,\"started_at\":\"2026-11-29T18:37:46.821672Z\",\"stdout_only\":true}\n2026-11-29T18:37:55.7612106Z ##[error]Process completed with exit code 1.\n2026-11-29T18:37:55.7690751Z ##[group]Run ./.github/actions/visible-original-upload\n2026-11-29T18:37:55.7691027Z with:",
+  "scientific_terminal_marker_present": false,
+  "paid_costs": "Must recover the complete original checkpoint, all saved NPZ objects and original cost ledger from the whole failed-run artifact. No zero-science or zero-paid-cost claim is made.",
+  "unchanged_parent": "The actual R89698 complete artifact and every original113 source binding remain original data; the successor must retain the failed source and exact attempted primitive."
+}
