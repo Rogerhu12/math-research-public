@@ -429,3 +429,7 @@
 ### R937 补充：真实冻结度量的首个非平面纬圈与整圈方程（2026-11-29）
 
 [完整证明](results/R937-first-nonplanar-latitudes-of-the-actual-frozen-collar.md)：原八角目标有严格 $d_4>0$，一阶解析 Gauss–Codazzi 系统给整周期正宽等距延拓；七阶高度的六次谐波证明所有足够近的纬圈确实非平面。宽度未量化，也未解远端。相同目标的双路线整圈推进、无除零二端边值与完整实体回放源码同步公开运行。
+
+### R935 补充：冻结完整物质图后的有限Cartesian全步（2026-11-29）
+
+[完整证明](results/R935-a-finite-Cartesian-full-step-after-freezing-the-material-chart.md)：极分解给选中点的精确有限Gram修正；固定同M的仿射下界与Schur上界给全格保守凸步，法向二次场改变真实二型。公开入口从明确R937零新增输入开始，第三网不参与优化，重测完整闭壳和连续门。尚未取得实际合格形变，不把选中点下降替代全域完成。
