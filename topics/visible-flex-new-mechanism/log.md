@@ -586,3 +586,7 @@ R806[顶两角模与保帽空间升维](results/R806-top-two-angular-modes-and-c
 ## 2026-11-29 02:52:31 UTC｜R807 完整向量子午方程与有条件帽绕数
 
 R807 [完整向量子午方程与帽绕数](results/R807-integer-meridian-phase-and-complete-vector-isometry-equations.md)及完整残差源已双审发表：保留公因子、整数相位及全部向量分量；帽绕数结论须实际连续自旋提升穿过真帽，不能只凭六迹。尚无合格有限角整壳。
+
+## 2026-11-29 02:55:09 UTC｜R793 共反射与三阶相位桥
+
+R793 [共反射与三阶相位传递](notes/2026-11-29-r793-common-reflection-and-cubic-phase-transfer.md)已双审发表：指定正弦/余弦变换在真实全六迹及二三阶兼容量上可搬运，保留世界频率与相对频率的区别；四阶共振不沿用此结论。旧三阶包围仍不能证明非零根。
