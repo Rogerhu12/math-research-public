@@ -7,6 +7,10 @@
 
 ## 新增结论
 
+- [R358：完整较缓材料供体的连续证与真实同g严格下降](results/R358-whole-gentle-donor-and-strict-same-metric-refinement.md)（已证明）：完整fine 5db6aaf…全部384片，Gram<1.865606e−7、K<8.64/W>.78417996，0未决；同g真实coarse交项下界>3.0825319e−7，实际sup严格下降>1.65倍。闭桥仍另付。
+
+- [R357：原R21完整帽的更大连续放置盒](results/R357-complete-R21-caps-in-a-larger-continuous-placement-box.md)（已证明）：比例[.958,1.015]/高度[−.430,−.175]与真实后截口，双向支撑传播及R25同图球界给W>.13184467、z>.49529、K<8.83357，尺寸/完整度量不丢；真臂距离>.26229。任意新桥不借整帽证。
+
 - [R356：平方距离迹判定完整二jet接缝及定量稳定性](results/R356-squared-distance-traces-and-complete-two-jet-seam-matching.md)（已证明）：同实际f,p,K、h>0及n≠0时，ρ/ρ_s匹配确定整边六项物理迹；全谱ρ的C²、ρ_s的C¹误差给无指数的明确稳定界。近似Gram不替代实际K，闭合、非局部reach仍另付。
 
 - [R355：完整有限Smyth帽的全域度量、孤立reach与严格同g下降](results/R355-complete-finite-Smyth-caps-and-strict-metric-descent.md)（已证明）：两层完整C²实际盘含极点，精确整数连续消费者给Gram<6.067e−9/<5.868e−12，粗点下界大于细全域上界948倍；各自双侧reach≥.59/.63。桥及整个强闭族仍须各自付证。
