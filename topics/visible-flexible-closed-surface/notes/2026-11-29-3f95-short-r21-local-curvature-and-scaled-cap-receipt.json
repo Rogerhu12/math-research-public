@@ -1,0 +1,53 @@
+{
+  "schema": "public-R21-local-curvature-and-scaled-cap-CI-scalar-receipt-v1",
+  "run": 46293421461,
+  "job": 141441917714,
+  "scientific_request_commit": "64df4ed8c7bff00738d65ffe30d034f0d1d93394",
+  "local_curvature": {
+    "schema": "R21-local-second-form-recheck-v1",
+    "code_sha": "e334ed1e081a27811ab5bd350d5253a0d4ed6739449f6bbb9798eb60f52a1c8d",
+    "manifest_sha": "cc23977e25a09c34db91723dd784cab4b18b89e325fc2ca2fb8dd7ee6866a104",
+    "old_rows_sha": "cb88576c24f831803b5fc2cf99bbb3dfa9a5be57e6337821c5d3bf7dc43fbaab",
+    "packet_sha": "47509eb91f8b714dc78bd02a17f5386737582a88fb50c72fcee604a8b9a6ff69",
+    "total": 29023,
+    "processed": 121,
+    "native_spans": 18552,
+    "radial": 2,
+    "angular": 256,
+    "threshold": 6.75,
+    "untouched_upper": 6.740821332730155,
+    "worst": {
+      "row": 26658,
+      "span": 17125,
+      "bound": 5.886530587548836,
+      "direct": 5.886530587548836,
+      "local_perturbative": 7.00161677466155,
+      "local_background": 4.539057714324935
+    },
+    "all_tail_upper": 6.740821332730155,
+    "original_prefix_upper": 5.547266,
+    "original_rectified_cap_upper": 3.333334,
+    "whole_R21_upper": 6.740821332730155
+  },
+  "scaled_rectangle": {
+    "cut_interval": [
+      1.25,
+      1.8715
+    ],
+    "height": [
+      -0.228,
+      -0.175
+    ],
+    "new_W_lower": 0.125611675025,
+    "new_z_lower": 0.570034509636,
+    "max_intrinsic_curvature": 8.426026665914,
+    "full_radius": 0.113,
+    "norm_upper": 1.7780581693322552,
+    "mixed_upper": 3.58771610374078,
+    "original_curvature_upper": 6.740821332732,
+    "lambda": [
+      0.8,
+      1.015
+    ]
+  }
+}
