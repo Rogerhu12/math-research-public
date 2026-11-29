@@ -171,3 +171,5 @@ TC96BLOCK排除两原SC各向同性norm证书（任意B/正对角权均ρ≥1）
 SIGNEDWAIST已付全signed根→腰mean及所有源/ν/跳/两mean，原Qb转真row误差显式；其余真实腰形状与整体负逆仍待。
 
 ROOTCHARTS给真正全positive Dirichlet/Neumann根图及真实96 signed square；允许以整角函数接负核。root mean须同解读取，负腰匹配不能由正根正性替代。
+
+PLANARPHASE：同真负场平腰/fullrotation已联合（|κ|<8.5e−6）；root输出仍需同正body/caps精确匹配。

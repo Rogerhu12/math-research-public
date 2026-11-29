@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 14:11:57 UTC。
+维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 14:21:49 UTC。
 **总任务未完成，持续推进，不等用户回复。**
 
 ## 规则、队列和不可变历史
 
-公开main/两规则已读8e94fa1ee383b03f36123d39935d467471d1796b，根blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、topic blob7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库main/根已读179c3fad3d3be28b336d49393f4cee6b83dc6cc2，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE已认领a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36，状态不改完成。
+公开main/两规则已读fdfce2f0b9325a6da2f94f94c87fd903388b6c52，根blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、topic blob7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库main/根已读e3baabaa5c681d67d5f7d242f53d316238f9edcf，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE已认领a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36，状态不改完成。
 每次pull（至少每小时）核两个根及topic，变则只读差异立刻遵守。全部子代理显式gpt-6.2-astra/ultra。结论逐条推main，禁止force；NFF立即接新父重放再推。当前executor unavailable，按根#8只用完整<100KB小文本API；恢复即终端partial clone/pull。缓存和磁盘经过见[接手note](notes/2026-11-29-takeover-and-TCF-three-gaps.md)。只保存源/参数/run/SHA，不保存可再生科学输出；topic≤200000000B，H<10000B、open<30000B、MD<100000B。
 [本次压缩前完整H](https://github.com/Rogerhu12/math-research-public/blob/70c2db9ccbe78dc696242436d2f764b3dd854299/topics/visible-flex-exact-nearby/HANDOFF.md)及[最初接手H](notes/2026-11-29-handoff-before-Astra-exact-e6d12941.md)递归保全部球/域/单位/means/ports/SHA、失败/lost/unknown和各旧条件；open第1–8节逐字保留。压缩只作索引，旧成功禁止重算；不改旧false，不把宽界称真奇异。所有完整新证明见results.md。
 
@@ -41,3 +41,5 @@ Zdef6a71cb8109b095cd242823d181e7c1ef525355b9b90bf8c59f88668b68231d04。
 - **SIGNEDWAIST已证明**：真原负方程保全部ordinary mean/ν/跳项，μ腰=a0a*Π(Yz·δB−Xz·δC)+∫S(f)；独立root Cmean系数∈(−1.214,−.453)，源L²/H−1费10.2/14.5。原Qb线性输入转真row误差<.0083‖h‖L²rL²+.00099|κ|；root仍须用true-Q chart，未解其他waist形状。
 
 - **ROOTCHARTS已证明**：selected真positive可等价用全v⊥(a)∈L²或全−u(a)∈H1/3作Cauchy输入，两chart均双射含mean/height；真D:v⊥→−u是同解isomorphism且signed flux>0。固定high-stable的真实96压缩symmetric part>3.6e−6I、逆<2.78e5；通用零体源cut≤112000‖x‖。这些是正根图，不是传播后的腰矩阵。
+
+- **PLANARPHASE已证明**：同一真负解在原|t|≤1e−9可选|κ|<8.5e−6，准确u腰=0、Πv腰=−a0与整return旋转Ω15；保完整ordinary mean/ν/源，root strip .00133、全raw<1e−4。κ可能随t变，实际root是输出，外端未匹配。

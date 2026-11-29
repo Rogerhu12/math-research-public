@@ -107,3 +107,5 @@
 - [R150-SIGNEDWAIST：真根到腰的完整有符号物理均值行](results/R150-nonlinear-signed-root-to-waist-physical-mean-with-full-negative-source.md) — 独立root Cmean系数∈(−1.214,−.453)，全ordinary源L²/H−1接收10.2/14.5；原Qb输入到true-Q row另付.0083‖h‖+.00099|κ|，全部ν/mean/跳项保留。
 
 - [R150-ROOTCHARTS：两种完整物理根Cauchy坐标与真signed 96响应](results/R150-finite-actual-two-full-root-Cauchy-charts-and-signed-positive-response.md) — 全even L²↔negative-odd H1/3正根图双射，保independent mean和selected height；真实96压缩下界3.6e−6、逆<2.78e5。完整negative腰传播与其真实Schur另待。
+
+- [R150-PLANARPHASE：同一真解的平面腰与全目标旋转](results/R150-nonlinear-same-planar-waist-and-full-rotation-through-the-true-turning-circle.md) — 保全部mean/源，通过真变型圆，|κ|<8.5e−6、root解析宽.00133、全raw<1e−4；外端/共同固定metric尚未由本结论给出。
