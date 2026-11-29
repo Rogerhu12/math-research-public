@@ -120,6 +120,28 @@ def source_check(family):
     return dict(initial_six=errs,original_relative=obs["gram"],original_K=obs["k"],original_support=obs["support"])
 
 
+def nested_move(x,old,new,length):
+    if new[0]==2*old[0]:
+        return module("3f95_short_arc_nested_level").embed(x,old,new,length)
+    if new[0]!=old[0] or new[1]<old[1]:
+        raise ValueError("A nested native level must retain every original control")
+    old_columns=3*old[1]+2
+    fine=np.zeros((new[0]-1,3*new[1]+2))
+    fine[:,:old_columns]=x.reshape(old[0]-1,old_columns)
+    return fine.ravel(),dict(old=old,new=new,exact_angular_zero_extension=True)
+
+
+def future_common(port):
+    tc,uc=proj.common_grid(port)
+    future_t=[tc]
+    future_u=[uc]
+    for spans,modes in ((24,12),(48,18),(48,22),(96,30)):
+        future_t.extend([(np.arange(3*spans+3)+.5)/(3*spans+3),np.arange(spans+1)/spans])
+        angles=max(65,3*modes+5)
+        future_u.append((np.arange(angles)+.271)*np.pi/(3*angles))
+    return np.unique(np.concatenate(future_t)),np.unique(np.concatenate(future_u))
+
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     for a in ("manifest","data","early","cap-box","out"):
@@ -127,6 +149,7 @@ def main():
     p.add_argument("--placement",type=Path,help="Use the four actual physical scalars from another saved design")
     p.add_argument("--physical",default="1.839999999295373,.9850000000039766,-.224999802504892,.37")
     p.add_argument("--incoming-cut",type=float)
+    p.add_argument("--nested-design",action="store_true",help="Preserve exact knot nesting and include future frozen geometry sites before selection")
     p.add_argument("--rotation",type=int,choices=(0,1),default=1)
     p.add_argument("--endpoint-cache",type=Path);p.add_argument("--endpoint-report",type=Path)
     p.add_argument("--parent-cache",type=Path);p.add_argument("--parent-report",type=Path)
@@ -155,7 +178,7 @@ def main():
     o.out.mkdir(parents=True,exist_ok=False)
     check=source_check(fam)
     proj.D=d
-    common=proj.common_grid(goal)
+    common=future_common(goal) if o.nested_design else proj.common_grid(goal)
     original_id=proj.metric_id
     def mid(p,sp,x,mode):
         return proj.identity(dict(predecessor=original_id(p,sp,x,mode),definition=DEFINITION,
@@ -165,7 +188,8 @@ def main():
     proj.metric_id=mid
     proj.emit("native_continuation_initial",actual_donor=goal.payload_sha,physical=d,incoming=cut,
        receiver_start=fam.begin,source_definition=DEFINITION,cap_certificate=arc.hashfile(o.cap_box),**check)
-    n=0;step=8;sp=(20,12);x=np.zeros((sp[0]-1)*(3*sp[1]+2))
+    n=0;step=8;sp=(24,12) if o.nested_design else (20,12)
+    x=np.zeros((sp[0]-1)*(3*sp[1]+2))
     while n<64:
         k=min(64,n+step);sigma=k/64
         ports=fam.at(sigma)
@@ -181,12 +205,31 @@ def main():
         proj.emit("native_continuation_accepted",progress=sigma,selected=row)
         if step<8 and row["common"]["gram"]<.01:step=min(8,2*step)
     ports=fam.at(1.)
-    for new in ((32,18),(48,22)):
-        warm=design.transfer(x,sp,new)
-        stage=proj.Stage(ports,cap,new,o.out/("true-design-%d"%new[0]),common,None)
+    design_values=[(sp,x.copy())]
+    for new in (((48,18),(48,22)) if o.nested_design else ((32,18),(48,22))):
+        if o.nested_design:
+            warm,info=nested_move(x,sp,new,d[3])
+            proj.emit("native_exact_embedding",**info)
+        else:
+            warm=design.transfer(x,sp,new)
+        stage=proj.Stage(ports,cap,new,o.out/("true-design-%d-m%d"%new),common,None)
         x,row=stage.run(warm,o.design_steps,o.top);sp=new
-    frozen=(sp,x.copy())
+        design_values.append((sp,x.copy()))
     design.target_frozen=lambda *a:metric.target(design,*a)
+    if o.nested_design:
+        # Before choosing the single fixed g, compare the explicit C2-germ
+        # target that each feasible real candidate would actually freeze.
+        tested=[]
+        for space,value in design_values:
+            field=design.Field(ports,d,*common,*space)
+            trial_g=design.target_frozen(ports,d,common[0],space,value)
+            trial=design.observe(field,value,trial_g,cap)
+            proj.emit("genuine_native_germ_candidate",space=space,common=proj.compact(trial),
+                      coefficient=design.arrsha(value),metric=design.arrsha(trial_g))
+            if proj.geo.sample_feasible(trial):tested.append((trial["gram"],space,value))
+        if not tested:raise ArithmeticError("No genuine full-common native germ candidate")
+        _,sp,x=min(tested,key=lambda v:v[0])
+    frozen=(sp,x.copy())
     target=proj.metric_id(ports,*frozen,"frozen")
     g=design.target_frozen(ports,d,common[0],*frozen)
     saved=design.save_field(o.out,"native-continuation-fixed",x=x,space=sp,physical=d,incoming=cut,rotation=phase,
@@ -197,13 +240,21 @@ def main():
        receiver_endpoint_report_sha=arc.hashfile(o.endpoint_report) if o.endpoint_report else "")
     proj.emit("native_continuation_real_freeze",target=target,packet=saved["sha"],physical=d,incoming=cut,
               common_metric=design.arrsha(g),two_jets=proj.seam(ports,sp,x,common[1]))
+    predecessor=None
     for new in ((48,22),(96,30)):
-        warm=x if sp==new else design.transfer(x,sp,new)
+        if o.nested_design:
+            warm,info=nested_move(x,sp,new,d[3]);proj.emit("native_exact_embedding",**info)
+        else:
+            warm=x if sp==new else design.transfer(x,sp,new)
         stage=proj.Stage(ports,cap,new,o.out/("fixed-%d"%new[0]),common,frozen)
         x,row=stage.run(warm,o.fixed_steps,o.top);sp=new
         if row["target_sha"]!=target or row["common_target_sha"]!=design.arrsha(g):
             raise ArithmeticError("A physical successor changed the frozen native-segment metric")
+        peak=max(row["training"]["gram"],row["common"]["gram"])
+        if o.nested_design and new==(96,30) and not peak<predecessor:
+            proj.emit("native_finer_stage_without_gain",target=target,predecessor=predecessor,actual_finer=peak)
         proj.emit("native_continuation_fixed",target=target,selected=row,two_jets=proj.seam(ports,sp,x,common[1]))
+        if new==(48,22):predecessor=peak
     if o.peak_steps:
         mm=module("3f95_short_arc_frozen_spectral")
         stage=proj.Stage(ports,cap,sp,o.out/"same-g-spectrum-96",common,frozen)
@@ -211,6 +262,10 @@ def main():
         if row["target_sha"]!=target or row["common_target_sha"]!=design.arrsha(g):
             raise ArithmeticError("The native segment spectral step changed its frozen target")
         proj.emit("native_continuation_spectrum",target=target,selected=row,two_jets=proj.seam(ports,sp,y,common[1]))
+    if o.nested_design:
+        peak=max(row["training"]["gram"],row["common"]["gram"])
+        if not peak<predecessor:
+            raise ArithmeticError("The actual finer native stage did not improve its frozen predecessor")
 
 
 if __name__=="__main__":
