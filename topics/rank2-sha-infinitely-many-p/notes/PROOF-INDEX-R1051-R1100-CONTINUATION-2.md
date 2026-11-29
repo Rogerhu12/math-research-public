@@ -65,3 +65,7 @@
 ### R1078§33：原双Cartan矩的中心特化与两条剩余测试线
 
 完整CRT和Gauss把原矩等同原始双导子Hecke中心值的最小赋值；BHKO周期比较把它送指定B₃测试值。两个真实局部type分别约化为Aug(k[P¹])/k及原L_i直线；全局同点检测仍未付，另添反圆分角不能替代。 [同编号全文](../results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)。
+
+### R1078§34：原两角在固定判别式三向量上的完整收缩
+
+CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定整Brandt向量的两原Cartan收缩；完整/c因子先保留，研究位才以c≡1化简。全四元数式保同一ab与12重计数。 [同编号全文](../results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)。

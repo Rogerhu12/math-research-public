@@ -251,3 +251,48 @@ $$
 在原 Cartan 上，若 $[u]\in D_q^T$，则每个 $t$ 的 $u(ts)-u(s)$ 与 $s$ 无关，构成 $T\to k^+$ 的加性同态。因 $T$ 循环且 $p\mid q+1$，该同态是原离散对数 $L_i$ 的一倍，余项为常数。反向 $\sum_s L_i(s)=0$，且 $L_i$ 非恒，故 $D_q^T=k[L_i]$。原始整测试向量的约化非零，故恰张成这条指定直线。两个局部向量均已确定；确认其在全球的指定 $x_0$ 同时被检出，等价于 (AQ3) 的原双导子等号，目前未由测试向量各自在本地非零推出。
 
 [BHKO，定理 1.1、1.11，引理 3.2、3.8，式 (3.7)，备注 4.10 及引理 6.1](https://arxiv.org/pdf/2408.13932)。[Vatsal，*Test vectors for some ramified representations*，§1.3、§2，深零不可分裂环面 type](https://arxiv.org/pdf/1806.07856)。
+
+## 34. 原两角在固定判别式三向量上的完整收缩
+
+固定 $E_{89}$ 或 $E_{-89}$，保留其完整物理 $f,\varepsilon,\Pi$。取 (AQ1–3) 的研究惰性素 $p$ 和两水平惰性素 $q_1,q_2$，$q_i\equiv-1\pmod{3np}$，$c=q_1q_2$，$\chi=\chi_1\chi_2$。这里只使用原 $\mathbf F_{q_i^2}^{\times}$ 设定的两不可分裂 Cartan。
+
+取 BHKO 定义 3.10 中原 $\psi$ 自身在 $B=B_{3,\infty}$ 上的向量 $F_\psi$。可取固定的实有理整向量：来自 $E/\mathbf Q$ 的全部好 Hecke 本征值是整数，各处分歧 toric 不变性和层级由有理线性方程给出，强重数一及各局部测试线重数一给一条有理直线。取其本原整数生成元使对全部充分大 $p$ 属 §3.2.3 的原始规范。$\Omega_\psi=8\pi^2(\phi,\phi)/\langle F_\psi,F_\psi\rangle$ 使用同一选择。令 $\mathcal R_f=\mathcal O_K+f\mathcal O_K j$，最大整序 $\mathcal O_B=\mathcal O_K+\mathcal O_K j$，$j^2=-1, ja=\bar a j$。$\mathcal R_f$ 的判别式 $3N(f)$ 等于 CM 新形式的原导子，各素 $q\mid f$ 的局部描述是 $\mathcal O_{K,q}+f\mathcal O_{B,q}$，为最优嵌入的 BHKO 定义 3.6 的局部序。原 R736 §1 的极大性、双边范数欧几里得及 $\mathcal O_B^\times=\mu_6\sqcup\mu_6j$ 在此直接适用。令 $x_0$ 是相对于该原 toric 嵌入的单位类。
+
+令 $T_i=\mathbf F_{q_i^2}^{\times}/\mathbf F_{q_i}^{\times}$，在原 Cartan 上以固定基将其等同于 $\mathbb P^1(\mathbf F_{q_i})$ 的出线。选择初始线只给下面每处乘性特化乘 $\mu_p$ 单位，并在加性首项给常数平移。Cai–Shu–Tian 定理 1.8 对固定 $\pi_\psi$ 取环类特征 $\chi$、合成原始导子 $c$。在 $q_i$ 不分歧的 $\pi_{\psi,q_i}$ 使用朝原格相邻顶的一步 translate；其余位置仍用原测试向量。因为 $\chi$ 在 $f$ 各处分歧度为零，在有理 $2,89$ 的一致化元上平凡，在 $3$ 上同样因 $\chi(\delta)=1$ 平凡，原分歧位置的局部 test 未变。其实际环类群为
+$$
+ \operatorname{Pic}(\mathcal O_c)=(T_1\times T_2)/\operatorname{im}(\mathcal O_K^\times),
+ \qquad |\operatorname{im}(\mathcal O_K^\times)|=3 ,
+$$
+由类数一及 $\mathcal O_c^\times=\{\pm1\}$。用未经稳定化的测试向量记合成导子 toric 和为
+$$
+ Q_\chi=\frac13\sum_{C,D}\chi_1(C)\chi_2(D)F_\psi(x(C,D)),       \tag{AR1}
+$$
+其中 $x(C,D)$ 的两个新位置是原 $x_0$ 沿 $C,D$ 走出的真相邻格，分歧级仍为原 $f$。相同的格可从局部 $\mathbf Z_q+q\mathcal O_{K,q}\subset\mathcal O_{K,q}$ 的 $T_i$ 全轨取得，稳定子为有理标量。射线反互反约定若取逆，须两个特化同步取逆，对以下乘积与两次导数均无影响。每一边缘的总和在特征零准确为 $a_{q_i}(E)F_\psi(x_{\rm other})=0$，因为 $q_i$ 惰性。故 $Q_\chi/\varrho^2$ 整，$\varrho=\zeta_p-1$，在研究位的剩余是 $K_B/3$，其中
+$$
+ K_B=\sum_{C,D}L_1(C)L_2(D)F_\psi(x(C,D)).                        \tag{AR2}
+$$
+$Q_{\chi^{-1}}/\varrho^2$ 有同一个剩余。
+
+Cai–Shu–Tian 定理 1.8、1.10 的导子因子为 $\lVert c^2\rVert^{1/2}=c$；BHKO 修订本印页 21 式 (3.7) 把单素导子 $r^s$ 放在 $|P|^2$ 的分母第一幂。两处基本均是固定未分歧表示、原始一次分歧环类特征，局部格的最优导子为 $q_i$，两处相乘给 $c=q_1q_2$。原 $f$ 各处分歧的两项 $L$ 因子均一，在 $q_i$ 由于 $\chi_i$ 分歧也是一。$[\mathcal O_c^\times:\mathbf Z^\times]=1$，$\Sigma_D=\{3\}$。固定实向量的 $Q_{\chi^{-1}}$ 是 $\overline{Q_\chi}$。因此
+$$
+ \frac{Q_\chi Q_{\chi^{-1}}}{c}
+ =2\sqrt3\frac{L(1,\psi\chi)L(1,\psi\chi^{-1})}{\Omega_\psi}.
+                                                                    \tag{AR3}
+$$
+这里用原 CM 分解，同书式 (1.6)。另一方面把 (AQ2) 同时用于 $\chi$、$\chi^{-1}$，得两值之积乘 $36 f^2 c^2/\Pi^2$，其 $\varrho^4$ 系数为 $\mathcal K^2$。合并得
+$$
+ (K_B/3)^2=\overline{\frac{2\sqrt3\Pi^2}{36 c f^2\Omega_\psi}}\ \mathcal K^2 .
+                                                                    \tag{AR4}
+$$
+这里 $c\equiv1\bmod p$。余系数存在且非零，因固定原 $\psi$ 的各 ramified inert 局部 $\mu_p=0$，BHKO 定理 1.11 给 $v_p(\Omega_\psi/\Pi^2)=0$。$K_B\ne0$ 与原发生在 $E$ 物理研究素上的 $\mathcal K\ne0$ 完全等价。向量 $F_\psi$、其全部有限维整值和判别式三的 $X_f=\mathcal O_B^\times\backslash\widehat{\mathcal O}_B^\times/\widehat{\mathcal R}_f^\times$ 均固定，与 $q_1,q_2,p$ 无关。
+
+其整数四元数式也可逐项固定。出发右理想由 $\alpha=a+bj$、$N(a)+N(b)=c$ 生成，按 R736 (19) 返回的 $f$ 处代表是 $\bar\alpha=\bar a-bj$ 作用于 $x_0$；每个理想的生成元共十二个。出线是 $\operatorname{im}\alpha\bmod q_i=\ker\bar\alpha\bmod q_i$。在原不可分裂表示 $j(z)=u_i\bar z$、$u_i\bar u_i=-1$ 中，出线 $[z]$ 因而满足 $\bar a z=b u_i\bar z$，所以 $2L_i([z])=L_i(ab)+L_i(u_i)$。$a,b$ 均为单位模 $q_i$，否则两范数均被 $q_i^2$ 整除。选择原标尺的乘法基使 $L_i(u_i)=0$ 总可行，因 $p$ 为奇数；不作这项选择，边缘总和仍消掉所有常数。故
+$$
+ 48 K_B=\sum_{N(a)+N(b)=c} L_1(ab)L_2(ab)\ F_\psi((\bar a-bj)x_0).
+                                                                    \tag{AR5}
+$$
+此处两个角的自变量是同一完整 $ab$；$\ell$ 出线用像以及返回标记用左 $\bar\alpha$ 的次序不能互换。所有 $a,b$ 非零，$\gcd(Na,Nb)=1$，因其共有有理素若存在只能是 $c$ 的惰性素，迫该素平方整除 $c$。原 Néron 微分尺度留在 (AR4) 的固定常数。
+
+[Cai–Shu–Tian，*Explicit Gross–Zagier and Waldspurger formulae*，定理 1.8](https://msp.org/ant/2014/8-10/ant-v8-n10-p05-p.pdf)。[BHKO，式 (1.6)、(3.7)，引理 3.2、定理 1.11 与备注 4.10](https://arxiv.org/pdf/2408.13932)。
+
+**状态：本节各显示恒等与局部/行/图非零只按各自范围使用；原双角总周期的独立非零仍未证明。**
