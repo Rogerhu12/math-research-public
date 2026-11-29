@@ -8,21 +8,23 @@
 
 **公开两README已读提交：299f5da6fe2b4e3991c2b118b93ec0c42c5e8bb1**（2026-11-29T03:45:20Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
-远端额外规则比对：5dcc5fbb8dcdf3fd03636382e1fb131c7fa1e8cc（2026-11-29 05:17:22 UTC；两README/本课题差异为空，非CLI pull）。
+远端额外规则比对：d20d930f0f8d722d9b893a09545216bbaacbf395（2026-11-29 05:20:28 UTC；两README/本课题差异为空，非CLI pull）。
 
 11-29T03:51Z后CLI不可用；05:16:10Z仍No usable execution environment，04:45:20Z小时pull已受阻。已授权Git接口逐条安全快进（不是pull），恢复即补真实pull；03:19Z新partial clone serre-live-20261129b保留。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-many-negative-Tate-primes.md)、[最新open前态](open-archive-2026-11-29-before-many-negative-Tate-primes.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-quartic-norm-resultant.md)、[最新open前态](open-archive-2026-11-29-before-quartic-norm-resultant.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
 R1003/R1128保full N_ns；整j、变化K、小惯性仍开。R1131–81全部原来源/CM参考/43格与尺度已付；R1175/76未执行。旧接口沿open/索引/前态，不重做；密度或有限窗不代总目标。
 
-[R1292](results/R1292-original-small-class-exponent-branches-and-odd-class-quotient-growth.md)：h>1且固定r₀的expCl|3·2^r₀或expCl=5有绝对非显式p界；小奇商时二部指数须随logloglogp增长。保h1、变化r及其它类群，完整常数沿文。
+[R1292](results/R1292-original-small-class-exponent-branches-and-odd-class-quotient-growth.md)：h>1、固定expCl|3·2^r₀或expCl5有绝对非显式p界；小奇商迫二部指数随logloglogp增。完整常数沿文，h1/变化r/其余类群仍开。
 
-[R1312](results/R1312-original-short-Gaussian-norm-place-and-quadratic-two-division-discriminant.md)：K⊄k(i)时每个负奇素位f1、ℓ1mod4、非p；有ℓ≤2²⁰D。潜在好给非零p倍迹，ℓ|D为2p倍；否则实际负一分母。整j/无该分母⇒D≥p²/2²²；R40另付K=Q(i)。
+[R1312](results/R1312-original-short-Gaussian-norm-place-and-quadratic-two-division-discriminant.md)：K⊄k(i)有负素位ℓ≤2²⁰D、f1、ℓ1mod4、非p；潜在好p倍非零迹（ℓ|D为2p倍），否则真负一分母。整j/无该分母⇒D≥p²/2²²；R40补K=Q(i)。
 
-[R1314](results/R1314-original-many-negative-Tate-primes-and-superlinear-discriminant.md)：K⊄k(i)的全部j有效D≫p logp；若D<2⁻²²p²，原ℓ≡1(4),−1(p)、ℓ<p²/4的互异分母数≫p²/D，log den(j)≫p³logp/D。Gaussian真理想基、固定mod16射影斜率及行列式给不同素位，Brun–Titchmarsh只作上界。实镜像/纠缠仍保。
+[R1314](results/R1314-original-many-negative-Tate-primes-and-superlinear-discriminant.md)：D<2⁻²²p²时同一曲线的ℓ1mod4、−1modp且ℓ<p²/4的互异分母数≫p²/D，log den(j)≫p³logp/D。真实Gaussian基/射影斜率、全二进模式及BT界沿文。
+
+[R1317](results/R1317-original-quartic-norm-resultant-and-near-quadratic-discriminant.md)：p≡1(3)、K⊄k(i)全部j有效D≫p²/(logp)⁴；R40另补K=Q(i)，仍保k=K/实镜像。原mod16理想直线给不可约四次范数F、真负一素余因子H、固定24插值与非零结果式；本原多项式区间lcm统一指数下界付全部变化域，不是仅密度。
 
 ## O1：原两jet及真实p进位
 
@@ -38,7 +40,7 @@ R1234–1308原双零、全carry/Padé、Dixon整谱与相邻字符已付，完�
 
 R1179–1267全mask/相位、原标记Kummer/Norm及first-lift已付，公式沿归档；保变化域regulator与真实共同纤维，不反除Bernoulli、不扩p1019。
 
-R1271/72/76：全模2=S3，三次导子1/2保单位像、分母2p及±1相位；整j同扭Sturm迫d>707。纠缠任意j排h2/4，整j排h≤4；变化大域保留。R1277奇D₂迫k_N=Q√−m（m奇、3∤m），Q8的dyadic指数排3；虚二挠h1/3的Gaussian替代域排尽，任意j纠缠。
+R1271/72/76原全模2、导子1/2/单位与Tate相位已付；纠缠任意j排h2/4，整j排h≤4，变化大域保留。R1277奇D₂的K形状、dyadic指数与虚二挠h1/3的任意j纠缠沿文。
 
 R1281–83：p>37、p≡1(3)、任意j排h(k_N)=2,3；h4仅(1012,43)，非存在断言。R1282完整8788界/16域survivors=[]；source c348e706987136d14068f26f1a3324dca4fa1938，run46212590954/job141189401610成功，hash见[回执](notes/2026-11-29-original-class-three-trace-check.md)，不重跑；D568的q11,a2,S4=82已纠正。
 

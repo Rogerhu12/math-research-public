@@ -120,3 +120,11 @@
 - 根核普通负理想I与二进完整符号两支分别付Jγ负号；Z[i]自由秩二、两个相容复嵌入的真实余体积和复行列式平方尺度正确。Minkowski后去Gaussian公因子再补基/减倍，逐项给324R⁴D，不需平衡单位或I范数有界。固定mod16两余类的gcd尾和/原始坐标重数统一有效；原理想可逆性给同素位则Gaussian行列式被整除，无互素I假设。核R⁴阈值、每ℓ至多四位、D≥p/2²⁰转换方向与小R回填。亲读Montgomery–Vaughan Theorem2式(1.10)印刷121页，所有原j分母的p整除赋值给高度下界；筛法不作空集断言。全文未执行数学程序。
 - 上一条R1313安全快进96ea25d8a4189c68737fcfd2b1e726b297019988，唯一父32989baab7705174ca36b5e6949f4c44a3f6f419（2026-11-29 05:15:52 UTC），两README/本课题差异空，首次成功。本篇候选ef334c1808178255c02df26a36b90841c7a142b1全文根审通过；H/open完整前态归档。05:16:10Z exec仍无可用执行环境；真实pull仍待恢复，不记API为pull。
 - 本push规则：本次R1314 API第3次安全快进；真实main 5dcc5fbb8dcdf3fd03636382e1fb131c7fa1e8cc（2026-11-29 05:17:22 UTC），对父ea98affb995076a31f1e6483dc80ad4aa650337e比两README/本课题差异为空。唯一父、expected_sha及force=false；拒绝即读新head比较重建。API非pull，恢复补真实pull；主目标OPEN。
+
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1317 原四次范数与近二次判别式界
+
+- 根核原I的Gaussian基中避p全部素位只禁至多四个h；ξ/η避双二次域三个真子域，固定mod16保持二进负号。整基映射O_M→I的行列式确给F∈Z[t]、p单位首项及不可约四次，无整数值多项式偷换。真负Tate因子唯一且一次，前五余因子以24共同插值，全部区间模p再由小绝对值转为真相等。五原方向用I可逆与有界Gaussian行列式排F/H常比例，有限小p单列吸收。
+- 本原变化多项式的区间lcm引理逐处根审：复根实部最大空段给连续整数块；q-adic Gauss乘性精确消负赋值根与leading项，每个整根可另取最大点，其他项由差值阶乘界控制。根可重、根域可分歧，未把分数赋值当整数；全部素数乘积给真实整数lcm下界。Sylvester整Bezout、去content的整除及系数有效界合得D≫p²/log⁴p，不借未证素数密度或域独立性。全文未执行数学程序。
+- 上一条R1314安全快进54157ec20511e2a6109ef7c18c61dfc40b3fc335，唯一父5dcc5fbb8dcdf3fd03636382e1fb131c7fa1e8cc（2026-11-29 05:17:22 UTC）。初父96ea25d8a4189c68737fcfd2b1e726b297019988更新UNKNOWN即读ea98affb995076a31f1e6483dc80ad4aa650337e；再UNKNOWN即读5dcc5fbb8dcdf3fd03636382e1fb131c7fa1e8cc，各次两README/本课题无差异，第三次成功。R1317候选c12a9150644f6b161dd0efe4cc22a48f21b00c75全文核通过，H/open完整前态归档。
+- 本push规则：本次R1317 API第1次安全快进；真实main d20d930f0f8d722d9b893a09545216bbaacbf395（2026-11-29 05:20:28 UTC），对父54157ec20511e2a6109ef7c18c61dfc40b3fc335比两README/本课题差异为空。唯一父、expected_sha及force=false；拒绝即读新head比较重建。API非pull，恢复补真实pull；主目标OPEN。

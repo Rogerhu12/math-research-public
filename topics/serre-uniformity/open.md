@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限素数、条件结论、低权/局部Abel/部分子群均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-many-negative-Tate-primes.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-quartic-norm-resultant.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -22,11 +22,13 @@ R1131–81原完整来源、43格、LT同根塔及全部尺度已付，沿[原�
 
 [R1125](results/R1125-original-full47-rational-point-classification.md)完整47Q恰八CM、4513 whole盘已成，41/47及旧窗口不重跑；真实source/run/hash沿逐字前态。一般p仍须控制实际SS中央值、相对Frobenius与whole深盘。
 
-[R1292](results/R1292-original-small-class-exponent-branches-and-odd-class-quotient-growth.md)：full N且h>1时，预先固定r₀的expCl|3·2^r₀或expCl=5子支有绝对p界，无效但无条件。EV/属论给m·2^{r(ω(D)−1)}≫D^{1/6−ε}；m=D^{o(1)}时liminf r/logloglogp≥1/(3log2)。保h=1、变化r与其余增长类群，不以有限表代全域。
+[R1292](results/R1292-original-small-class-exponent-branches-and-odd-class-quotient-growth.md)：h>1、固定expCl|3·2^r₀或expCl5有绝对非显式p界；小奇商迫二部指数随logloglogp增。完整常数沿文，h1/变化r/其余类群仍开。
 
-[R1312](results/R1312-original-short-Gaussian-norm-place-and-quadratic-two-division-discriminant.md)：K⊄k(i)时每个负奇素位f1、ℓ1mod4、非p；有ℓ≤2²⁰D。潜在好给非零p倍迹，ℓ|D为2p倍；否则实际负一分母。整j/无该分母⇒D≥p²/2²²；R40另付K=Q(i)。
+[R1312](results/R1312-original-short-Gaussian-norm-place-and-quadratic-two-division-discriminant.md)：K⊄k(i)有负素位ℓ≤2²⁰D、f1、ℓ1mod4、非p；潜在好p倍非零迹（ℓ|D为2p倍），否则真负一分母。整j/无该分母⇒D≥p²/2²²；R40补K=Q(i)。
 
-[R1314](results/R1314-original-many-negative-Tate-primes-and-superlinear-discriminant.md)：K⊄k(i)的全部j有效D≫p logp；若D<2⁻²²p²，原ℓ≡1(4),−1(p)、ℓ<p²/4的互异分母数≫p²/D，log den(j)≫p³logp/D。Gaussian真理想基、固定mod16射影斜率及行列式给不同素位，Brun–Titchmarsh只作上界。实镜像/纠缠仍保。
+[R1314](results/R1314-original-many-negative-Tate-primes-and-superlinear-discriminant.md)：D<2⁻²²p²时同一曲线的ℓ1mod4、−1modp且ℓ<p²/4的互异分母数≫p²/D，log den(j)≫p³logp/D。真实Gaussian基/射影斜率、全二进模式及BT界沿文。
+
+[R1317](results/R1317-original-quartic-norm-resultant-and-near-quadratic-discriminant.md)：p≡1(3)、K⊄k(i)全部j有效D≫p²/(logp)⁴；R40另补K=Q(i)，仍保k=K/实镜像。原mod16理想直线给不可约四次范数F、真负一素余因子H、固定24插值与非零结果式；本原多项式区间lcm统一指数下界付全部变化域，不是仅密度。
 
 ## O1：原两jet及真实p进位
 
@@ -44,7 +46,7 @@ R1234/36/38/40的原K₄双和、Cauchy/Hermite网格及char0递推沿原文/归
 
 [R1284](results/R1284-original-Fourier-Pade-common-zero-and-distinct-pole-bound.md)：原公因子c=deg g、d=ord₀g满足3c−d+ε₁+B≤N，d≤⌊N/2⌋；所有额外扣除保于原文，仍允许双零d≥2。
 
-[R1289](results/R1289-original-Fourier-companion-low-pole-and-Cartier-square.md)：e0旁列极阶p−2，唯一有界原函数A=u²C_A/(1+X)^N在0/−1/顶端皆单位。K₄为其指定加权系数，其零等价第二有界原函数存在。保全部三Cartier零和尺度，不把端点单位代两原函数不能共存。
+[R1289](results/R1289-original-Fourier-companion-low-pole-and-Cartier-square.md)：e0原旁列的有界原函数在0/−1/顶端单位；K₄零等价第二有界原函数存在。全三Cartier零/尺度沿文，端点单位未排共存。
 
 [R1294](results/R1294-original-two-Fourier-jets-on-one-Catalan-row.md)/[R1296](results/R1296-original-Racah-half-step-derivative-and-forcing-at-the-marked-zero.md)：原两jet同Catalan行，真实半步F=−(G(s+1/2)−G(s−1/2))/(24As)；中格全unit，e0⇒F(1/4)unit，但H(1/4)仍待。尺度沿文。
 
