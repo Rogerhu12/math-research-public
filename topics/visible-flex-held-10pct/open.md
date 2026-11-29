@@ -6,6 +6,8 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[本次43完整原件的真实保存](notes/2026-11-29-ordinary-binary-FP-durable-recovery.md)：43完整原件892827B及manifest共44create全真成功，原索引expected4→实际5；旧106映射逐字段同，总149件42993781B，所有新原件/上传副本SHA再核同。含真正M40捕获/规则位同、完整条件FP与两旧R102系数报告、真取消/copy/退休/72886起终/phase/run、实际DN bootstrap；代码/compiled binary/巨大CSR不重上传，未付RN/libm/数值接受不由保存补齐。
+
 [原完整材料反演成功残差的条件有理界](notes/2026-11-29-analytic-conditional-elementary-core-forward-error.md)：两原R102全24/32系数以精确RN模型及最终成功残差推角界C0+Cs εsin，U3给1.23712053653e−12+.0699234781658 εsin及1.68365222408e−12+.128954724593 εsin；未证明/假赋libm或当前RN合同。报告11afbe6b真完整落盘，原工具退出码未保留故明确null。给全affine/dot/cumsum/center残差API，未用未捕获数组冒实际计算。root全文审源与推导。
 
 [真实M40对象的完整binary规则证书绑定](notes/2026-11-29-analytic-actual-M40-binary-rule-reference-binding.md)：72886原initial自然真返后fcb02捕获全部实际12gx/gw及40物理列；af6738真实0/.062796s/14208KiB，经冻结reader核完整上下文及全部字节与7f72相同，无新leggauss/core/场/J。故该对象可用已付矩缺陷、ΔK和binary核上界，周围BVP仍未接受，点/累计/中心未付。root全文审源与恒等证明，不重算规则。

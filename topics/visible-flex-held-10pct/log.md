@@ -428,3 +428,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 02:22 UTC — Astra-held10-7c4e33ee-20261128 — 真实λ1后普通盘第五DN的直接owner命令准备
 
 [真实λ1后普通盘第五DN的直接owner命令准备](notes/2026-11-29-tail-real-lambda-one-ordinary-DN-owner-command-preparation.md)：a1bea90仅准备真frontier→原accepted_original→原字节import→be1436原第五命令。baseline复制前路径单句变换逐字可逆、全部port/configSHA/源门保留，复制后仍在新work。compile/help/describe真0/.788396s/14720KiB；无λ1输入、科学copy、实际owner命令、waiter或数值。root全文审源与限定合同。
+
+
+## 2026-11-29 02:24 UTC — Astra-held10-7c4e33ee-20261128 — 普通盘真实执行及binary/FP完整原件保存
+
+[149原件恢复索引](notes/2026-11-29-ordinary-binary-FP-durable-recovery.md)：43完整原件892827B及manifest共44create全真成功，原索引expected4→实际5；旧106映射逐字段同，总149件42993781B，所有新原件/上传副本SHA再核同。含真正M40捕获/规则位同、完整条件FP与两旧R102系数报告、真取消/copy/退休/72886起终/phase/run、实际DN bootstrap；代码/compiled binary/巨大CSR不重上传，未付RN/libm/数值接受不由保存补齐。
