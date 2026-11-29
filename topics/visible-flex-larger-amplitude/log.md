@@ -29,3 +29,9 @@
 Run128最终整包全文已核：固定初始有限Hermite位置及真实两jet、14闭合chart、真正小开握，其余三维全自由；4整体Cartesian affine列与完整局部词同用。原四家各三层，native10/18/35与独立doubled19/35/69均保，60原报告84整mesh不减。主/独立全3Gram、真实II、法弦、整F0 D和held/含反射quotient分开；源码发布不等于已取得科学返回。
 
 本条公共Actions真实CLI pull于2026-11-29T23:02:17.675758+00:00至e38aeb7362dfc93a9d769239539a3ed717c98249后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R1036 — Astra-larger-e4e2a2bf-20261126
+
+真实宽球壳同一闭面全相位法球/宏观握与整像移动/E3已付，两个角向Gram精确而径向全误差仍.5；纯物理半径架构的精确与容差障碍限定清楚，后续必须释放真实三维形状。
+
+本条公共Actions真实CLI pull于2026-11-29T23:02:20.807025+00:00至eb072389ea2317712b00db422d63def2e1f55a94后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

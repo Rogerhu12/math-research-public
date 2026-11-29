@@ -7,3 +7,5 @@
 本段从以下继续。全部课题完成标准仍未满足，真实状态见 [HANDOFF](../HANDOFF.md) 与 [open](../open.md)。
 
 - [Run128完整原包](../computations/run128-concave-grip-and-cartesian-closed-torus-delivery.json)：四家14闭chart、同一有限初g、全部空间自由，原60报告84mesh；实际结果待原job。
+
+- [R1036完整论证](R1036-a-wide-finite-angle-sphere-with-full-normal-tube-macroscopic-held-image-and-both-angular-metric-entries.md)：真实宽球壳同一闭面全相位法球/宏观握与整像移动/E3已付，两个角向Gram精确而径向全误差仍.5；纯物理半径架构的精确与容差障碍限定清楚，后续必须释放真实三维形状。
