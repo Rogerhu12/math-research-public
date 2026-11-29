@@ -35,3 +35,9 @@ R1031完整证明给126真实cap桥与正K锁岛在要求半径下不可同时�
 Run120原完整8358B终态已核官方三job及全部全文：13/18报告、10成功阶段与3原错，9粗worker exit0；三主协调器退出原因未知，未推断谁取消。冻结/终相/整网均未返；long14完整33相g4.794466422601119、II66.94053226437896、反法弦14.908101055630027。全题未完成，继续不同真实输入。
 
 本条公共Actions真实CLI pull于2026-11-29T21:15:25.929030+00:00至8f03aa46ff96a3a25f6445dde2de5364b968604d后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 ten-capacity-current-reference-preparation — Astra-larger-e4e2a2bf-20261126
+
+仅在runner本地对六旧open/四JSON的原大小/SHA/Git、固定公开main同路径与全部当前literal引用作完整只读审计；源/证明/数据/参数全不改。修复只针对误套API大小限制的本地校验，不扩大API取体。全部匹配不豁免，临时整报告待root核后在具体维护条目全文刊。
+
+本条公共Actions真实CLI pull于2026-11-29T21:20:13.019355+00:00至999a83edbb2705aad97fbb46a417611ac0584935后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
