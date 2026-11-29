@@ -490,3 +490,7 @@
 ## R851：全局正弧长密度、真实三向端闭合与整像宏观
 
 [完整证明](R851-positive-arclength-density-closes-both-entire-periodic-lips-with-a-universal-macro-envelope.md)：全周期真三维切向锥和四方向保留窗给全局唯一正密度三向端根，按实际物理l重参数，真单位速/两端/二jet齐；任意大词自动付整初D<4.68、整像held>.9587、握≥1。另有非零yaw的全相真实嵌入基场，预约密度开子类真实|Fll|≤1/.142。余两Gram/全主曲率/全法弦与reach仍欠。逆矩阵的真实协方差与固定物理l的隐式JVP全给，不用局部小词域；初g仍取实际F0。
+
+## R850：两整个真压缩帽及平唇的双向法球
+
+[完整证明](R850-the-two-entire-compressing-cap-disks-and-both-signed-normal-balls.md)：原R846同一个g/全相位再加两整帽disk与全部.006平唇；真实凸腰/任意帽高/两帽/全端头之间全部有向法球对均支付r=.1821>.03D。不是只有帽走廊，也不冒切边conormal；还缺四曲卷肩、两中央非平台段及其所有对。按真实外平行边界估计曲帽对整腰的误差，入凸腰的中心用两整侧段切球的凸包支付。
