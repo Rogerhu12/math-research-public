@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-rho0-correction-3787-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-affine-half-theorem-3788-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴，degree2闭。三邻仿射d=−1/2[首次全原排空](notes/2026-11-29-affine-negative-half-first-success-8542.md)：9源/gcd1/Φ回mean/8原ordinary常数，仿射1+2dunit。四邻唯一单点[已刊三稿ρ0更正](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-rho-zero-recovery-sign-correction.md)已同步；六式0执行，外围零边结论保。唯一2+2块内边unit，交叉/节点/物理/光滑图开。
+1. rankH4余211/1⁴，degree2闭。[三邻仿射负半权全厚度排空](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-affine-nonneighbor-negative-half-face-is-empty.md)：唯一5.744852s全9源返1，Φ消回8原ordinary常数，仿射1+2d及u真unit；新f/ell/u/s/F原恢复已列，一般仿射mean/节点继续。四邻唯一单点三稿ρ0已更正、六式未算；唯一2+2块内边unit，交叉/节点/物理/光滑图开。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

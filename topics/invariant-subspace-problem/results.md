@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **已证明／三邻仿射D列整个负半权面排空与1+2d普通单位** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-affine-nonneighbor-negative-half-face-is-empty.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-affine-nonneighbor-negative-half-face-is-empty.md)：把3781唯一首次九标签实际返回完整接回八个原mean/同m节点，Phi原乘子消去后ordinary右端为非零有理常数；含全部厚度，仿射原商付1+2d。由原D节点/mean再恢复f、ell、u、s、F并付u；一般仿射余图仍开，未追加执行。
+
 - **更正／唯一单点半权三篇已刊ρ0恢复式的负号** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-rho-zero-recovery-sign-correction.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-rho-zero-recovery-sign-correction.md)：由原L0/L2保留未取商误差，3745(32)、3755(6)、3785(10)同步修正为[q−n(n−1)/4]ρ2；加权J6/外围零边结论不变，六式按正确R恢复双向来源。未执行相关六式程序，未重算或改变任何实际返回。
 
 - **实际完成／三邻仿射负半权整面首次完整原返回成功** — [唯一执行与普通返回](notes/2026-11-29-affine-negative-half-first-success-8542.md)及[小回执](notes/2026-11-29-affine-negative-half-first-execution-8542.json)：pin685d0048、源8e2f52e2，5.744851703s/exit0/RSS16768KiB；全9标签先成、联合gcd1，Φ消回3mean后完整8原分子普通返非零常数。整个d=−1/2闭面排空，仅当前仿射付1+2d，原源不重放。
