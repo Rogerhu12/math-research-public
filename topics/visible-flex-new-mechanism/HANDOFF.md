@@ -4,8 +4,8 @@
 
 ## Authorization, current rules and actual synchronization
 
-公开最近成功的终端 pull／双 README 检查为 **2026-11-29 13:39:10 UTC / c2cf039b71ca74b16e69f863b73d7f9da64a40ee**。
-私库最近实际终端 pull 为 **2026-11-29 13:39:13 UTC / f9eb919a7a78ce94054109ddf56ef61da65675b0**；QUEUE 本课题仍为本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-11-29 13:39:15 UTC / 960c209afe53bbd590924c4f3ce96fd796c86856**。
+私库最近实际终端 pull 为 **2026-11-29 13:39:18 UTC / 3ebd3734c9cc458a1bd236c8d021c9f58e2c8291**；QUEUE 本课题仍为本会话进行中。
 
 Unchanged read README blobs: root99c5ad8d06e939e6cfbbab1afdeffa5463f15f18; topicd0432faff569c8e9af7ed4809847e12880976c11; private1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a. Actualpartialclone/pull BOTH at least hourly; EVERYpull checkbothREADME/readONLYchangedtext/recordreadcommit. APIref is notpull. Eachconclusion actualCLIpush; NFF immediatelypull--rebase/retry. ExistingpublicActions publisher performsactualCLI whileexecutorunavailable; oldlocalcheckout/rebase preserved.
 Science ONLYpublicActions; wholejob INCLUDINGupload NATURALLYcomplete beforeFIRSTfulllog. SaveFIRSTliteralONCE; neverlive/repeatedlogs/cancel/paidreplay. Scientificmetadata≥10min unlessnewcompletedjob. No scientificarrays inchat. H<10KB/open<30KB/md<100KB/topic<200MB. PrimaryAPIquota12:19:34–12:59:44 exhausted, workcontinuedoffline withoutaccountrotation; nowrecovered.
