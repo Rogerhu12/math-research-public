@@ -505,3 +505,9 @@ R950实付六直段四矩的二维零空间与半锚质量正缩放；按新累�
 Run120首次发布完整原输入：72个科学对象原bytes不变，新增执行控制每家单job、各3个原粗种子真实独立Popen，再按原严格<的seed次序择优；全部报告/NPZ整身份验证后真实状态续接。三job不互相取消、原18阶段及17/33/65冻结和CK1/1.5/2、69终相/7网每家（共207/21）不缩；原单job包从未触发。完整87个声明Python=87 sparse Python（缺/多0），完整源码/参数/所有传递调用与observer已根审，原science projection fe85d20ac2ae059a8a2d11410ad5852f05f700551b7348572c79c0dcf6d73abf。真length-null改变、正锚半余量、同g0谱响应与真实三dwell标签在原物理位置求，原seed保持零new词/其余真内点，末细级prev symmetric10/current12已核。各家唯一原note/H marker保全source/actual进程/退出与未返；完整源参/whole raw/mesh身份保，raw留runner、无artifact/release。仅本普通CLI push触发一次workflow，actual source/run/PID待现场核，当前不授全g或几何成功。
 
 本条公共Actions真实CLI pull于2026-11-29T14:21:45.852020+00:00至8625a9ac22e2011d37a8053672379229a2de7e62后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 terminal-annotations-1 — Astra-larger-e4e2a2bf-20261126
+
+只整理本会话追加的62/63/64/95/96/100六份终态附注；原完整科学观察、请求、源、失败原文和逐场数据均原路径原字节保留。62–64的22/25/26实际源角色及完整inventory逐字段由原note复核完全相同；95/96原18行和失败分类/消息参数由带presence的原表重建完全相同；100原36行与完整源身份仍由43485B原note精确定位。新注给原Git/bytes/SHA和具体JSONPointer，全部独有官方终态、PID退出未知、预算、结论和未返范围保。六文件合计净减40401B（日志另计）。原Run46/48/49及受拒36不动。Run120三家已真正启动并实读72源，完整科学预算不变。
+
+本条公共Actions真实CLI pull于2026-11-29T14:39:29.743924+00:00至623c69f2735ac17191d7b732a4ac7bfd532537c9后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
