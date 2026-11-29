@@ -1,0 +1,183 @@
+{
+  "schema": "r907-complete-natural-original-v1",
+  "whole_jobs": {
+    "total_count": 1,
+    "jobs": [
+      {
+        "id": 141464336177,
+        "run_id": 46300593075,
+        "workflow_name": "R907 two complete isometric collars and every boundary jet",
+        "head_branch": "main",
+        "run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/46300593075",
+        "run_attempt": 1,
+        "node_id": "CR_kwDOVt5L2s8AAAAg7-53MQ",
+        "head_sha": "80f469262bf703346250bb4935ebf183e035e6f4",
+        "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/jobs/141464336177",
+        "html_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46300593075/job/141464336177",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-11-29T19:23:05Z",
+        "started_at": "2026-11-29T19:23:07Z",
+        "completed_at": "2026-11-29T19:25:19Z",
+        "name": "research",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1,
+            "started_at": "2026-11-29T19:23:07Z",
+            "completed_at": "2026-11-29T19:23:08Z"
+          },
+          {
+            "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2,
+            "started_at": "2026-11-29T19:23:08Z",
+            "completed_at": "2026-11-29T19:23:23Z"
+          },
+          {
+            "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3,
+            "started_at": "2026-11-29T19:23:23Z",
+            "completed_at": "2026-11-29T19:23:31Z"
+          },
+          {
+            "name": "Prepare the original artifact uploader and bind all administrative and scientific modules",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4,
+            "started_at": "2026-11-29T19:23:31Z",
+            "completed_at": "2026-11-29T19:23:32Z"
+          },
+          {
+            "name": "Measure both isometric disks and their whole periodic boundary data",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5,
+            "started_at": "2026-11-29T19:23:32Z",
+            "completed_at": "2026-11-29T19:25:15Z"
+          },
+          {
+            "name": "Preserve all directed enclosures, original expenses, full checkpoint and remaining operand",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6,
+            "started_at": "2026-11-29T19:25:15Z",
+            "completed_at": "2026-11-29T19:25:17Z"
+          },
+          {
+            "name": "Preserve partial administration on failed artifact handling",
+            "status": "completed",
+            "conclusion": "skipped",
+            "number": 7,
+            "started_at": "2026-11-29T19:25:17Z",
+            "completed_at": "2026-11-29T19:25:17Z"
+          },
+          {
+            "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 13,
+            "started_at": "2026-11-29T19:25:17Z",
+            "completed_at": "2026-11-29T19:25:17Z"
+          },
+          {
+            "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 14,
+            "started_at": "2026-11-29T19:25:17Z",
+            "completed_at": "2026-11-29T19:25:17Z"
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 15,
+            "started_at": "2026-11-29T19:25:17Z",
+            "completed_at": "2026-11-29T19:25:17Z"
+          }
+        ],
+        "check_run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/check-runs/141464336177",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "runner_id": 1000014469,
+        "runner_name": "GitHub Actions 1000014469",
+        "runner_group_id": 0,
+        "runner_group_name": "GitHub Actions"
+      }
+    ]
+  },
+  "artifacts": {
+    "artifacts": [
+      {
+        "id": 15325807163,
+        "name": "visible-r907-complete-collar-enclosures-46300593075-1",
+        "size_in_bytes": 918408,
+        "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15325807163",
+        "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15325807163/zip",
+        "expired": false,
+        "created_at": "2026-11-29T19:25:16Z",
+        "expires_at": "2026-12-29T19:25:16Z",
+        "updated_at": "2026-11-29T19:25:16Z",
+        "digest": "sha256:0acc7215a70afebd95ac0f083780d2ad42acb4fdd6c05d03484faf954671e62c",
+        "workflow_run": {
+          "id": 46300593075,
+          "repository_id": 1457408986,
+          "head_repository_id": 1457408986,
+          "head_branch": "main",
+          "head_sha": "80f469262bf703346250bb4935ebf183e035e6f4"
+        }
+      }
+    ]
+  },
+  "actual_request": {
+    "path": "topics/visible-flex-new-mechanism/computations/request-r907-complete-isometric-collar-boundary-traces-20261129.json",
+    "blob": "18943ddb6254d4284f41e5d198720efb6f2f0cde",
+    "bytes": 4695,
+    "sha256": "be094f6fc2b5a83b6a231b59ae3c7add9b7bcf095c60fbedf85dfa069cf3fa98"
+  },
+  "actual_publication": {
+    "run_id": "46300561652",
+    "staged_branch": "astra-8cdb3418-r912-entire-two-wing-seed-and-r907-actual-sixteen",
+    "started_at": "2026-11-29 19:22:49 UTC",
+    "scientific_evaluations": 0,
+    "rounds": [
+      {
+        "before": "14d0de66cac3a760c2664b4baa474d9a9450ee18",
+        "after_actual_pull": "e21623e2a290056a0705281894b4fba09df4080c",
+        "public_utc": "2026-11-29 19:22:57 UTC",
+        "public_readme_blobs": {
+          "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+          "topics/visible-flex-new-mechanism/README.md": "d0432faff569c8e9af7ed4809847e12880976c11"
+        },
+        "private_after_actual_pull": "d41c392f8c61d85176f28385166d51c6f5d0aa27",
+        "private_utc": "2026-11-29 19:22:59 UTC",
+        "private_root_blob": "1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a",
+        "queue_current_session_ongoing": true
+      }
+    ],
+    "pushed": true,
+    "staged_commit": "14d0de66cac3a760c2664b4baa474d9a9450ee18",
+    "pushed_commit": "80f469262bf703346250bb4935ebf183e035e6f4",
+    "completed_at": "2026-11-29 19:23:01 UTC"
+  },
+  "native": {
+    "path": "topics/visible-flex-new-mechanism/computations/r907-actual16-complete-two-collar-boundary-return-20261129.json",
+    "blob": "1909efcbfb2bc4ba27c7971154bcf359b1d03bdd",
+    "bytes": 3718,
+    "sha256": "2709bb93ffbe307ee8b671534e5417c4f8dc16ca71988e689db8d0b7ec7e117e"
+  },
+  "unique_first_complete_log": {
+    "path": "topics/visible-flex-new-mechanism/computations/r907-actual16-first-complete-natural-log-20261129.log",
+    "blob": "05c1be55146d8c261f39c35b8188f8f23cc93897",
+    "bytes": 334243,
+    "sha256": "04ed94855e1015703731496cf0028c4b683dbed1370c06507bec433c1b880400"
+  },
+  "scope": "The full natural job including uploads and post-actions completed before the first and only log request. Both separately named materials and both full angular resolutions are original results; no closed bridge qualification."
+}
