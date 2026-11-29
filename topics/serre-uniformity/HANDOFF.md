@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：774168e2fe47ac5456fb78e4b2cd76ecd4f9b8e6**（2026-11-29T09:45:13Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：8ab3a2ba9e29fbd0e5184f2e59da5fa4507d77c2**（2026-11-29T09:49:39Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 CLI正常；03:51Z中断/04:45:20Z逾期及06:58Z短断回执沿归档。08时满盘修复后运行环境重置清了临时objects；08:26Z新blob:none完整历史partial clone已复原本卷.git/objects，不再依赖临时卷。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-fixed-odd-weights.md)、[最新open前态](open-archive-2026-11-29-before-fixed-odd-weights.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-Darboux-terminal.md)、[最新open前态](open-archive-2026-11-29-before-Darboux-terminal.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -50,7 +50,9 @@ R1350/52：两原卷积精确到同半格Cauchy的ΣA_j/(2j+1)与ΣA_jh(j)，全
 
 [R1356](results/R1356-original-Hermite-quadrature-banded-adjoint-and-forcing-unit.md)：原W†真为两个单点/N双点的Hermite求积，导权及全商配对单位；R†简单谱使次数≤N旗非退化。L=J(R−λN)的准确伴随差为[R†,x²/2−8x/27]，最高(i+3/2)(i+11/6)在0≤i≤N−2全单位。原e0遂ℒ(xG)≠0、ℒ(JF)=−ℒ(xG)/(9A_G)≠0；完整半步测试行已付，未把这些邻矩替换原ℒ(H)。
 
-当前：R1354真实carry及R1356邻矩已核，继续原第四相消。R1358原两一阶Darboux/1/4终端待root核；O1/global共用原primitive与真二挠端桥（R1359）。O2转固定反圆分单位常数（R1360），R1357只付斜率不付实际常数。O4完整Γ/MW/I/pI沿open。
+[R1358](results/R1358-original-Darboux-factors-and-terminal-Green-row.md)：原R−λ=DC为两真实半步一阶因子，C可逆、kerD=P_N^a，CG=单位·∏(x−i²)。指定F(1/4)为该纯积单位倍；H模G用CĤ降次唯一固定，原e=ξγp_N、e0时K₄=ηΣ_(j<N)f_jp_j/(j−N)。全部p_j由同一I_N(t)=Σbinom(N,i)t^i/(2i+1)读取，整数臂首值和末反推端皆付；指定加权和非零仍待。
+
+当前：R1354真实carry及R1356邻矩已核，继续原第四相消。R1358原两一阶Darboux/1/4终端已核；O1/global共用原primitive与真二挠端桥（R1359）。O2转固定反圆分单位常数（R1360），R1357只付斜率不付实际常数。O4完整Γ/MW/I/pI沿open。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 
@@ -66,13 +68,7 @@ R1306/10/11原Hurwitz末两像、Bernoulli进程条件下全球p^m饱和及H(−
 
 ## O4：actual格、完整MW与指定CM盘
 
-完整推导及全部式沿[open](open.md)/前态。R1218–24保全晶体、双deck和实际Hecke格。R1233的59/71/83秩9/11/13、末列入像与cross已有source/run，不重跑；真补列单位不代原L(TA)。
-
-R1268–70：A≅Λ*≅Λ，v=xe+qye，R=Aeven/Annq，I=(xbar,y)，Hom(Msat/M,F/W)=Isat/I；真R/(I,q²)=W/(η,b₀,b₁)，保inactive、原Λ及整条κ-socle。单trace或单个period非零不足。
-
-R1273末行准确是z₁不在其余行+pI；Γ/P°单位仍欠原像。R1274特征零b₀非零不推modp单位。R1275/79同一E的两个输入均非齐次Lamé，保p次乘子与SS节点Frob；R1280的p47=−3反例永久。
-
-R1307规范U,V有DU=JV、DV=tJU−A、topV1，J只反演deg<degA；原残行ε∞⁻¹∂ʰ(ηDV−ξDU)(1)∈I/pI，末行非包含仍待。R1316真CM全主部Kλ、c₁0、λ³单位三角及H̃ω=Kdb/3 exact保全，Q伴随仍须完整SS/Frob/λ极界；不得删A或inactive。
+全部精确式及source/run沿open和[逐字前态](handoff-archive-2026-11-29-before-Darboux-terminal.md)。R1233的59/71/83真rank与末列入像、cross及p47反例不重跑。原A≅Λ*、R=Aeven/Annq、I=(xbar,y)，R/(I,q²)=W/(η,b₀,b₁)，保inactive、原Λ及整条κ-socle。R1273真正末行是z₁∉其余行+pI，Γ/P°单位不代原像；R1307全DU=JV、DV=tJU−A保A与topV1。R1275/79非齐次Lamé与R1316原CM全主部保SS/Frob/λ极界，所有指定像/末period仍待。
 
 ## O3/O5/O6及永久边界
 

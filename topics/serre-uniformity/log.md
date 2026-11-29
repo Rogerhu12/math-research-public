@@ -65,3 +65,11 @@
 - 真实常数FW.5先从H_E+i及H_ip整性支付有理高系数一层p分母；c^(ip)−1在p²，三个a项i(i−1)−i²+i零，ν由互补外积准确消。只证明指定斜率非同时退化，实际B的常数不因此排除。全文纸面。
 - R1356已推fb77d4804c6319ca18d0b0c68fbdc3baa552a26e，父cae5c891b76ec65b157ee6f0f925979a08fe0d92，09:40:45Z真实pull、两README空diff、首次推成。H/open逐字前态归档。主目标OPEN。
 - 本push规则：本地真实pull至 774168e2fe47ac5456fb78e4b2cd76ecd4f9b8e6（2026-11-29T09:45:13Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1358 原Darboux因式与指定终端行
+
+- root全文独核72a6c0a73ec64d886c86deb987abaaaa1c7e7286，亲读R1294.7原ξ/η、R1296全部R/G/H/F；global交叉核亦PASS。DC两移系数吻合原R、常数一上5/12付乘法项；CP_j^a=(j+1/2)P_j^c及DP_j^a=(j−N)P_j^c完整含端点，C全可逆、D只一核。CG的全部N整数根与单位尺度、s*=1/4的35/144及F=−12Ω/(35A_G)逐算。
+- H模G以C像降次唯一固定后，j<N每个真f_j/(j−N)都合法；原e0才可在目标点删齐次项。一般Newton连接的递推、p_j反演和R1294原两尺度完整保留。生成级数卷积先消(7/6)归一，z=4t/(1+t)²的积分/两次留数独算得2·4^(−j)，全j同I_N和3F2只用≤N单位分母，不把顶行p_N扩为其它终止值。
+- 真整数臂F(n)=F(−n)才用j=N−n<N的Saalschütz；F与Ω相邻比和v_n逐因子核，Lagrange首值保Ω最高系数。第二因子在i=N前系数0而后系数(−2/3)(−1/2)unit，向0反推无未付N+1值。两真实边界全付，原1/4指定加权和仍未证明非零。全文纸面。
+- R1357已推d868bf0f5ce963e359138de13e9aa5cd10e9ec08，父774168e2fe47ac5456fb78e4b2cd76ecd4f9b8e6，09:45:13Z真实pull、两README空diff、首次推成。H/open逐字前态归档；旧O4细式留原文和前态，当前未付门保留。主目标OPEN。
+- 本push规则：本地真实pull至 8ab3a2ba9e29fbd0e5184f2e59da5fa4507d77c2（2026-11-29T09:49:39Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

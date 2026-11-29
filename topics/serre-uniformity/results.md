@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1358（已证明）**：[R1358](results/R1358-original-Darboux-factors-and-terminal-Green-row.md)：原R−λ=DC为两真实半步一阶因子，C可逆、kerD=P_N^a，CG=单位·∏(x−i²)。指定F(1/4)为该纯积单位倍；H模G用CĤ降次唯一固定，原e=ξγp_N、e0时K₄=ηΣ_(j<N)f_jp_j/(j−N)。全部p_j由同一I_N(t)=Σbinom(N,i)t^i/(2i+1)读取，整数臂首值和末反推端皆付；指定加权和非零仍待。
+
 - **R1357（已证明）**：[R1357](results/R1357-original-fixed-complementary-weights-at-four-Mordell-points.md)：每个原四Mordell点有与p无关的有限奇权组，使充分大惰p上至少一条实际自配行斜率非零；可取任意固定多个不交组。近顶导数由同一Kronecker h_l及C/W表示，复极与两旋转权排全高权共同零，再有限代数组合下降。FW.5把真实常数写成i d_i I_k−k I_i d_k、I_i=d_(E+i)−d_(ip)−(i−1)d_i/p整，标记ν完全消去；实际原常数非零仍待。
 
 - **R1356（已证明）**：[R1356](results/R1356-original-Hermite-quadrature-banded-adjoint-and-forcing-unit.md)：原W†真为两个单点/N双点的Hermite求积，导权及全商配对单位；R†简单谱使次数≤N旗非退化。L=J(R−λN)的准确伴随差为[R†,x²/2−8x/27]，最高(i+3/2)(i+11/6)在0≤i≤N−2全单位。原e0遂ℒ(xG)≠0、ℒ(JF)=−ℒ(xG)/(9A_G)≠0；完整半步测试行已付，未把这些邻矩替换原ℒ(H)。
