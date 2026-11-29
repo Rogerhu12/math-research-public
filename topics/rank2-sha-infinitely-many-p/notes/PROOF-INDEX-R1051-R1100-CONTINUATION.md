@@ -521,3 +521,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1067 §138：原高槽的两条纯 Kronecker 迹和固定五项序列
 
 原 A_(p,p+2)、A_(p,2p+1) 的真正 Hasse 输入化成完整 KL、L² 迹；全部 Artin–Hasse 补偿用已证真实迹消去。显式有理周期提升把它们写成固定特征零的两条五项整除式，坏条件各增加一位精度。三条二次关系也全部实现于原 F₁–F₄；未对已知零数任取导数。 [同编号全文](../results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)。
+
+### R1067 §139：同一288标记商中的原首行与倒数曲率
+
+完整原1728标记按μ6给同一288点代数和固定泛函；真LT参数的全盘Lagrange/Lucas给 P₁ 与三个倒数母量的精确关系，保同一点 X²、平方根比及实际 q-Frobenius。全函数环的次数/极排除自由标量重造，但原有限商中的关系仍待从坏条件支付。 [同编号全文](../results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)。
