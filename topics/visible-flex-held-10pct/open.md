@@ -10,6 +10,8 @@
 
 [R107](results/R107-actual-circle-center-and-shorter-material-window.md) 给新实际输入S=float(.58)、Ω=61/100；同R87的k=.5、b、w和六坡，完整几何条件下仍满足held10%，具体种子的圆化补偿降至原.594倍以下。继续新窗实际BVP，不能把核积分或较小补偿说成BVP收敛；新设计必须重付全部闭图和固定g精化。
 
+新短窗Actions入口已提交；先看真实bootstrap、full BVP、DN及own1返回再续。新warm参数λ约.278724只作初猜，其四级核心诊断不算完整g精化。各实际返回后更新本文件和H，不在job启动或短期artifact保存处收尾。
+
 ## O2. 真实非线性尾与闭合
 
 真λ1后按[完整执行链](notes/2026-11-29-analytic-final-lambda-one-complete-execution-chain.md)的stage→DN→own/升频接口执行。必须保全高度全部模/零模、β、物理材料角、真实mean、cut、完整DN及8outer；Robin与旧场响应不能替代新边界。

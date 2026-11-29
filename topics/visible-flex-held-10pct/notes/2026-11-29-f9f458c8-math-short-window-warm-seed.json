@@ -1,0 +1,232 @@
+{
+  "scope": "New short-window seed only; sampled diagnostics, no new BVP or finite-gate acceptance.",
+  "studies": [
+    {
+      "normal_intervals": 1024,
+      "output_modes": 48,
+      "old_lambda": 0.256,
+      "new_lambda": 0.27872370480215364,
+      "reference_q": 0.012,
+      "gauge_at_bracket": [
+        0.014864007970833992,
+        0.0019320785102555495
+      ],
+      "unrounded_extracted_primary": 0.011999999999999988,
+      "old_compensation": 1.9017397906689106,
+      "inverse_base_compensation": 1.1156593186999326,
+      "truncated_compensation": 1.1156593186601544,
+      "inverse_base_sampled_curvature": [
+        0.8684837941524594,
+        1.1904248137966968
+      ],
+      "truncated_support_weighted_l1": 0.36720784075190077,
+      "max_sampled_material_inverse_residual": 2.220446049250313e-16,
+      "max_sampled_new_core_curvature_difference": 0.000013422697815235196,
+      "max_sampled_new_core_tangent_angle_difference": 7.81268330030116e-8,
+      "max_sampled_new_core_position_difference": 4.737638653871182e-10,
+      "max_sampled_new_core_second_material_jet_difference": 0.00001342269796076068
+    },
+    {
+      "normal_intervals": 2048,
+      "output_modes": 48,
+      "old_lambda": 0.256,
+      "new_lambda": 0.278723704804331,
+      "reference_q": 0.012,
+      "gauge_at_bracket": [
+        0.0148640079711216,
+        0.0019320785105278132
+      ],
+      "unrounded_extracted_primary": 0.012000000000000005,
+      "old_compensation": 1.901739790668891,
+      "inverse_base_compensation": 1.1156593187028248,
+      "truncated_compensation": 1.1156593186961428,
+      "inverse_base_sampled_curvature": [
+        0.8684837941535718,
+        1.1904261998436518
+      ],
+      "truncated_support_weighted_l1": 0.3672078409282714,
+      "max_sampled_material_inverse_residual": 3.3306690738754696e-16,
+      "max_sampled_new_core_curvature_difference": 0.000013422641221616516,
+      "max_sampled_new_core_tangent_angle_difference": 7.822970848891941e-8,
+      "max_sampled_new_core_position_difference": 4.728100149789489e-10,
+      "max_sampled_new_core_second_material_jet_difference": 0.000013422641368147419
+    },
+    {
+      "normal_intervals": 4096,
+      "output_modes": 48,
+      "old_lambda": 0.256,
+      "new_lambda": 0.27872370480446956,
+      "reference_q": 0.012,
+      "gauge_at_bracket": [
+        0.01486400797113644,
+        0.0019320785105445915
+      ],
+      "unrounded_extracted_primary": 0.011999999999999978,
+      "old_compensation": 1.9017397906688955,
+      "inverse_base_compensation": 1.1156593187030308,
+      "truncated_compensation": 1.115659318698397,
+      "inverse_base_sampled_curvature": [
+        0.8684837941536425,
+        1.1904267142463567
+      ],
+      "truncated_support_weighted_l1": 0.367207840939305,
+      "max_sampled_material_inverse_residual": 4.440892098500626e-16,
+      "max_sampled_new_core_curvature_difference": 0.000013424228898717416,
+      "max_sampled_new_core_tangent_angle_difference": 7.82301226021076e-8,
+      "max_sampled_new_core_position_difference": 4.728260356758939e-10,
+      "max_sampled_new_core_second_material_jet_difference": 0.000013424228940498773
+    },
+    {
+      "normal_intervals": 8192,
+      "output_modes": 48,
+      "old_lambda": 0.256,
+      "new_lambda": 0.27872370480447656,
+      "reference_q": 0.012,
+      "gauge_at_bracket": [
+        0.01486400797113784,
+        0.0019320785105453155
+      ],
+      "unrounded_extracted_primary": 0.011999999999999978,
+      "old_compensation": 1.9017397906688955,
+      "inverse_base_compensation": 1.115659318703064,
+      "truncated_compensation": 1.1156593186985253,
+      "inverse_base_sampled_curvature": [
+        0.8684837941536464,
+        1.1904267584340018
+      ],
+      "truncated_support_weighted_l1": 0.36720784093999803,
+      "max_sampled_material_inverse_residual": 4.440892098500626e-16,
+      "max_sampled_new_core_curvature_difference": 0.000013425425763768928,
+      "max_sampled_new_core_tangent_angle_difference": 7.823935299633433e-8,
+      "max_sampled_new_core_position_difference": 4.728518011727854e-10,
+      "max_sampled_new_core_second_material_jet_difference": 0.00001342542577172255,
+      "normal_support_coefficients": [
+        0.012,
+        -0.0017963012930751808,
+        0.00025313556601790375,
+        0.0004152539591678442,
+        0.00020320374995718067,
+        0.00002511135565864251,
+        -0.00004259108470285026,
+        -0.00003716702701672808,
+        -0.00001167105779475038,
+        0.000004594510559169105,
+        0.000007479529801597261,
+        0.0000039733925026583674,
+        4.2949645591323093e-7,
+        -0.0000010654936630766239,
+        -0.0000010782145842739091,
+        -5.840967501554569e-7,
+        -1.0610063465454864e-7,
+        1.795571874686489e-7,
+        2.4136003395557005e-7,
+        1.4529692488336166e-7,
+        1.6113114751743633e-8,
+        -5.277654004054261e-8,
+        -5.1918469309265595e-8,
+        -2.3434498209309186e-8,
+        -1.8795511619734023e-9,
+        6.455495392675035e-9,
+        7.856918777428624e-9,
+        6.016275844821851e-9,
+        2.147130135205673e-9,
+        -1.2571849024077837e-9,
+        -2.0144715746646234e-9,
+        -7.573456511988172e-10,
+        3.364121149095204e-10,
+        1.6315184878910588e-10,
+        -2.034904038351809e-10,
+        1.586643080253604e-11,
+        -1.4880637489318845e-10,
+        -1.3217346477678394e-10,
+        1.7920616642284304e-10,
+        -9.40267450734456e-11,
+        8.108493693477038e-11,
+        2.1354017572588712e-10,
+        6.032232996631261e-11,
+        -2.6659815452238167e-11,
+        -2.3858795682966943e-10,
+        1.4297647691015948e-10,
+        -1.5020657201036644e-10,
+        1.0987520190412414e-10
+      ]
+    }
+  ],
+  "spectral": [
+    {
+      "normal_intervals": 8192,
+      "output_modes": 32,
+      "old_lambda": 0.256,
+      "new_lambda": 0.27872370480447656,
+      "reference_q": 0.012,
+      "gauge_at_bracket": [
+        0.01486400797113784,
+        0.0019320785105453155
+      ],
+      "unrounded_extracted_primary": 0.011999999999999978,
+      "old_compensation": 1.9017397906688955,
+      "inverse_base_compensation": 1.115659318703064,
+      "truncated_compensation": 1.1156593186152766,
+      "inverse_base_sampled_curvature": [
+        0.8684837941536464,
+        1.1904267584340018
+      ],
+      "truncated_support_weighted_l1": 0.36717464079268397,
+      "max_sampled_material_inverse_residual": 4.440892098500626e-16,
+      "max_sampled_new_core_curvature_difference": 0.00001920188756288077,
+      "max_sampled_new_core_tangent_angle_difference": 1.2693179551881428e-7,
+      "max_sampled_new_core_position_difference": 1.1564040802877815e-9,
+      "max_sampled_new_core_second_material_jet_difference": 0.000019201887573165916
+    },
+    {
+      "normal_intervals": 8192,
+      "output_modes": 64,
+      "old_lambda": 0.256,
+      "new_lambda": 0.27872370480447656,
+      "reference_q": 0.012,
+      "gauge_at_bracket": [
+        0.01486400797113784,
+        0.0019320785105453155
+      ],
+      "unrounded_extracted_primary": 0.011999999999999978,
+      "old_compensation": 1.9017397906688955,
+      "inverse_base_compensation": 1.115659318703064,
+      "truncated_compensation": 1.1156593187027521,
+      "inverse_base_sampled_curvature": [
+        0.8684837941536464,
+        1.1904267584340018
+      ],
+      "truncated_support_weighted_l1": 0.36722243321697956,
+      "max_sampled_material_inverse_residual": 6.661338147750939e-16,
+      "max_sampled_new_core_curvature_difference": 0.0000035398232129946194,
+      "max_sampled_new_core_tangent_angle_difference": 1.7564463550279186e-8,
+      "max_sampled_new_core_position_difference": 8.836926665327263e-11,
+      "max_sampled_new_core_second_material_jet_difference": 0.000003539823216051076
+    },
+    {
+      "normal_intervals": 8192,
+      "output_modes": 96,
+      "old_lambda": 0.256,
+      "new_lambda": 0.27872370480447656,
+      "reference_q": 0.012,
+      "gauge_at_bracket": [
+        0.01486400797113784,
+        0.0019320785105453155
+      ],
+      "unrounded_extracted_primary": 0.011999999999999978,
+      "old_compensation": 1.9017397906688955,
+      "inverse_base_compensation": 1.115659318703064,
+      "truncated_compensation": 1.115659318703016,
+      "inverse_base_sampled_curvature": [
+        0.8684837941536464,
+        1.1904267584340018
+      ],
+      "truncated_support_weighted_l1": 0.36722828694473564,
+      "max_sampled_material_inverse_residual": 8.881784197001252e-16,
+      "max_sampled_new_core_curvature_difference": 8.361860626138196e-8,
+      "max_sampled_new_core_tangent_angle_difference": 2.3046409225457865e-10,
+      "max_sampled_new_core_position_difference": 7.080829422653836e-13,
+      "max_sampled_new_core_second_material_jet_difference": 8.361860634726114e-8
+    }
+  ]
+}
