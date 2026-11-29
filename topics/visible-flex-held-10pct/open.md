@@ -78,6 +78,8 @@
 
 [全物理列weighted有理预算](notes/2026-11-29-analytic-weighted-gauss12-all-columns.md)已真0/.405390s/13436KiB：用已付R102与理想核，不重core/R102/核。原r4/24等分理想GL12下，.128/M24与.256/M32几何phase上界1.197614e−12/1.519023e−9，最高物理列3.445047e−6/.003661722，完整列Frob5.537790e−6/.007216628；上界不冒实际误差或失败。全25/33列保留、未用pscale；报告39d222d7…已保存。真实binary/affine/点值/累加/外层position/center仍未付。
 
+[理想位置全物理列](notes/2026-11-29-analytic-ideal-position-Gauss12-all-columns.md)已实际有理计算0，保原r4/完整25或33列/64外层+24内层/全部接头及精确center。两源几何position界8.592117e−11/2.445444e−8，但最高物理列.0002093044/.04822517，全列Frob .0003414558/.09621814；未收窄的高列照留。真实binary/affine/反演/点值/累加/有限center与实际M40场仍须另付，不能把理想参考的supplied jets当有限位置函数导数。
+
 [R105](results/R105-complete-true-position-Wiener-exponential-tail.md)已付同真核心的完整Wiener指数重建，保无限Taylor余项/正确3j→1mod3平移，并给Γ/Γ′/Γ″尾。真实K97二阶界235.079→8.86452，但K577新.05488大于旧.03056；各K/导数分别取合法min。仍不足当前1e−6与finiteGL/ψ组合，原场未晋级。
 
 [R104](results/R104-original-core-contour-and-complete-window-convolution-tail.md)已用正常角整函数围道与原r4全频率卷积，保同完整32系数，把K97曲率值尾界223.355→3.71763（只是界比）；15项真有理比较均收紧，尚未支付1e−6、Γ指数重建或ψ Gram。继续实际位置指数卷积与真正数值主线，不将材料频率当计算bin。

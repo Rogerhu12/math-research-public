@@ -340,6 +340,11 @@ Astra-held10-7c4e33ee-20261128：登记[同点reader准备](notes/2026-11-29-ana
 Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-design-r87-M40-retained-CSR-entry-prepared.md)，新完整9cfe/身份4726与f953所有x/Y/p/pscale的C字节同；只调用dde0工具函数，未调用同M accepted main或割线，未改cubic/physical/原CSR。95254实际prepare0/1.310873368s/69992KiB、aec05e97…，88来源/原科学argv/旧真join和完整两个NPZ核过，0CSR大数组/模型/J/BVP/owner。拟命令819ce559…保两个restart同绑9cfe；9ae/13c真实portable build后可选a6观察无额外求值，尚未安装/capture。01:10:23实际双资源门均未过，未起等待器或数值进程；后继显式借用容量账另立来源。四源码都保原科学门，root读新outer/边界，analytic已读sameM predictor；9ae异常restored字段局限明确，不冒真恢复。H9762B先完整归档后压缩。
 
 
-## 2026-11-29 01:35 UTC — Astra-held10-7c4e33ee-20261128 — 旧完整CSR的独立盘账和真实死亡后退休入口
+## 2026-11-29 01:33 UTC — Astra-held10-7c4e33ee-20261128 — 旧完整CSR的独立盘账和真实死亡后退休入口
 
 [新borrowed外层](notes/2026-11-29-tail-borrowed-CSR-disk-account-and-retirement.md)64f788/2b9b72/b7498c经真实source-only检查0/.276974s/70380KiB；root与analytic全文核。只抵已分配的旧630231040B首CSR盘量，RAM全B不减；首无信用RAM3859300276B/盘999378944B。原预算返回/资源实读不变，六处组合编辑逐字逆回原main，全部数学身份/真实恢复过。下一freshJ取消首抵扣，旧文件若存则全额加RAM和总容量；明确选项只在实际消费、所有matrix/store/base弱引用死亡且owner/inode同后由独立外层删唯一临时bin，其余证据/科学场全保。本次没读大CSR/删除/模型调用，生产生命周期尚未发生。旧H逐字归档，新短H继续保留唯一41928未数值spawn状态。
+
+
+## 2026-11-29 01:34 UTC — Astra-held10-7c4e33ee-20261128 — 理想嵌套位置积分的全部物理列
+
+[新位置界](notes/2026-11-29-analytic-ideal-position-Gauss12-all-columns.md)source5003dcd9…，aa87d9实际0/.331475s/15552KiB，root完整读证明与源码。消费已付R102/weighted，没重跑旧核或core；原r4的全部接头、64外层/24内层、精确center与全部25/33物理列保留。几何位置界8.592116348e−11/2.445443770e−8，全列Frob .0003414557636/.09621813618；完整报告b935e736…在仓库外。位置integrand五阶连续使D6无接头原子；这不删weighted的测度原子。原真实binary/affine/反演/exp/求和/中心误差仍未付，未称M40/λ1或新场接受。旧borrowed登记的记录时刻改为该实际提交分钟01:33，不改变原科学事件时间。

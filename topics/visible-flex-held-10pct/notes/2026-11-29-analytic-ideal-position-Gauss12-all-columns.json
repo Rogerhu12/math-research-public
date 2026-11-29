@@ -1,0 +1,125 @@
+{
+  "kind": "actual_complete_columns_ideal_nested_position_Gauss12_budget",
+  "source": {
+    "path": "scripts/resume_20261128/analytic/ideal_position_gauss12_parameter_budget.py",
+    "sha256": "5003dcd9bc557728e65bad6dcd408c2b91a6a3f972f81df0895c4d3c28f00f3a",
+    "bytes": 18381
+  },
+  "proof_note": {
+    "path": "notes/2026-11-29-analytic-ideal-position-Gauss12-all-columns.md",
+    "sha256": "1e8affcdd38f3160bc411838f08aaec1ec11770b673a0b466f577e6beb2d8be1"
+  },
+  "actual_execution": {
+    "tool_chunk": "aa87d9",
+    "exit_code": 0,
+    "wall_seconds": 0.455826588,
+    "rational_calculation_seconds": 0.33147510300113936,
+    "maximum_rss_KiB": 15552,
+    "computed_utc": "2026-11-29T01:12:07.285691+00:00"
+  },
+  "complete_scratch_report": {
+    "path": "/tmp/held10-analytic-7c4e33ee17de-20261129/ideal-position-gauss12-all-columns-a/report.json",
+    "sha256": "b935e73677369418c0a4e667832f9255155a5d9844bff863c6cd1034911cc254",
+    "bytes": 1550966
+  },
+  "paid_inner_weighted_report_sha256": "39d222d785a0aff82e0e4d1a2bef60ddd7766db6b22d2b0b1689096f90a6ee13",
+  "paid_ideal_kernel_report_sha256": "864e5d833cf0fd6b22bd45993376e2cac5f8062494696ec8dfe76362cf296c85",
+  "original_reference_definition": {
+    "true_period": "2*pi/3",
+    "outer_equal_panels": 64,
+    "all_original_window_joins_and_sector_midpoint_inserted": true,
+    "inner_equal_transition_panels": 24,
+    "window_r": 4,
+    "source_halfwidth": "exact value of binary64 .675",
+    "source_transition": "exact value of binary64 .3",
+    "target_curvature": "1/2",
+    "ideal_kernel_absolute_upper_exact": "17217/125000000000000",
+    "exact_centre_operator_upper": "3/5",
+    "exact_position_plus_centre_upper": "8/5"
+  },
+  "scalar_results": [
+    {
+      "modes": 24,
+      "lambda_exact": "1152921504606847/9007199254740992",
+      "source_role": "historically_original_accepted_lambda0128_M24",
+      "source_run_sha256": "683d916f31de1406defc42fd7630efdc127aaf093e529ed7ab8b2030c1ec7d9c",
+      "source_raw_sha256": "18d8b8529b37987b1beb2225e79fcfd77c9d95c07a615cb6deb1d551621d3598",
+      "source_physical_sha256": "fc41587afad86727f7d15ff1c501b760bcef8f2db3d5a3980c6e960fd9a03e9b",
+      "source_R102_report_sha256": "7db6e114eadcb833bbb892d1c4b00756033dbd189118ba8ca1d40ead7ddd99fb",
+      "complete_column_count": 25,
+      "original_source_window_changed": false,
+      "position_error_upper": {
+        "geometric_column_maximum_entry_upper": {
+          "upper_exact": "2148029087/25000000000000000000",
+          "display": 8.592116348e-11
+        },
+        "first_q_physical_column_maximum_entry_upper": {
+          "upper_exact": "3889064943/100000000000000000",
+          "display": 3.889064943e-08
+        },
+        "highest_physical_column_maximum_entry_upper": {
+          "upper_exact": "418608681/2000000000000",
+          "display": 0.0002093043405
+        },
+        "full_matrix_Frobenius_upper": {
+          "upper_exact": "853639409/2500000000000",
+          "display": 0.0003414557636
+        }
+      },
+      "geometric_supplied_first_jet_error_upper": {
+        "upper_exact": "598806563/500000000000000000000",
+        "display": 1.197613126e-12
+      },
+      "geometric_supplied_second_jet_error_upper": {
+        "upper_exact": "955372403/200000000000000000000",
+        "display": 4.776862015e-12
+      }
+    },
+    {
+      "modes": 32,
+      "lambda_exact": "1152921504606847/4503599627370496",
+      "source_role": "original_complete_lambda0256_M32_return_metric_failed_not_accepted",
+      "source_run_sha256": "e0d745d22d9079014073a58ebdab8d6aef2b4a192efe20c5cd64e14076a08ea9",
+      "source_raw_sha256": "cadad1a16ffc72a712994e62bc7151436f33a0631b015d3291c0f1d6d0a1cb93",
+      "source_physical_sha256": "b1c79a3701d8352484b8fdb276adf760b7947894fe845ca7413a7969ac0fdcc2",
+      "source_R102_report_sha256": "fe12e619648ca5abdbdb1450bada7fe690707dd4e0ece981666f6f00ccd624cb",
+      "complete_column_count": 33,
+      "original_source_window_changed": false,
+      "position_error_upper": {
+        "geometric_column_maximum_entry_upper": {
+          "upper_exact": "244544377/10000000000000000",
+          "display": 2.44544377e-08
+        },
+        "first_q_physical_column_maximum_entry_upper": {
+          "upper_exact": "2771988703/100000000000000",
+          "display": 2.771988703e-05
+        },
+        "highest_physical_column_maximum_entry_upper": {
+          "upper_exact": "2411258069/50000000000",
+          "display": 0.04822516138
+        },
+        "full_matrix_Frobenius_upper": {
+          "upper_exact": "4810906809/50000000000",
+          "display": 0.09621813618
+        }
+      },
+      "geometric_supplied_first_jet_error_upper": {
+        "upper_exact": "151902291/100000000000000000",
+        "display": 1.51902291e-09
+      },
+      "geometric_supplied_second_jet_error_upper": {
+        "upper_exact": "7365857721/1000000000000000000",
+        "display": 7.365857721e-09
+      }
+    }
+  ],
+  "scope": {
+    "all_geometric_q_and_high_physical_columns_retained": true,
+    "actual_rule_core_field_R102_kernel_or_inner_budget_recomputed": false,
+    "actual_binary_rule_affine_point_inverse_exp_cumsum_centre_error_paid": false,
+    "actual_finite_core_error_or_solver_tolerance_established": false,
+    "actual_M40_or_lambda_one_field_inferred": false,
+    "original_window_or_equations_changed": false,
+    "full_recomputable_coefficient_and_norm_arrays_in_this_public_record": false
+  }
+}
