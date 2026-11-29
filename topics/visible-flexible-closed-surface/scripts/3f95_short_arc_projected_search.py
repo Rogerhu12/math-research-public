@@ -184,7 +184,8 @@ class Stage:
                     continue
                 info=dict(mu=mu,buffered=pay_buffer,**report)
                 attempts.append(info)
-                if not report['optimized']:
+                info['direction_status']='dual_converged' if report['optimized'] else 'approximate_dual'
+                if not np.isfinite(dx).all():
                     mu*=4
                     continue
                 for factor in (1.,.5,.25,.125,.0625,.03125,.015625,.0078125,.00390625):
@@ -200,6 +201,8 @@ class Stage:
                     gyc=self.target(y,True)
                     ac=design.observe(common,y,gyc,self.cap)
                     proposal=(at,ac)
+                    if not all(np.isfinite(list(compact(o).values())).all() for o in proposal):
+                        continue
                     feasible=all(geo.sample_feasible(o) for o in proposal)
                     if not feasible:
                         wall=True
