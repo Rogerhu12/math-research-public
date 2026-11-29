@@ -6,6 +6,8 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[普通盘完整同模后继命令来源](notes/2026-11-29-design-ordinary-complete-same-M-stage-prepared.md)：四源真实compile/help0，root全文及tail独立核；真accepted原父和全PPoly/节点/mean/同设计合同后方能准备，ef490每新J原完整装配，不复用旧同点CSR；原c3单次RHS/已有table观察保持，未运行未来接受场。
+
 [最终全场与误差核完整原件已保存](notes/2026-11-29-full-field-port-kernel-durable-recovery.md)：两个顺序增量11+53原件、12+54create全真成功，索引6→7→8；当前253件76227982B，旧189/200映射不变、全部新原件与副本SHA再核。含M40完整最终run/raw/physical、M48失败/成功端口、partial核；未改变metric拒绝或生成新接受。
 
 [统一全部部分积分核](notes/2026-11-29-analytic-all-partial-lagrange-integral-peano-bound.md)：77101/71b7d2真0/33.15248s/17800KiB；12字面节点的准确积分Lagrange权全矩0..11系数恒等。832完整(τ,v) Bernstein矩形含全部节点/对角、52条带积分给sup_τ∫|K6|≤4.25156984e−10；τ为积分上限非族时间。真实panel误差h^7 C* M6，可消费现有576点/全部41列，零旧点/原闭端核/模型重算。完整source/全阶proof、analytic独立只读一致；position/center责任仍另付。

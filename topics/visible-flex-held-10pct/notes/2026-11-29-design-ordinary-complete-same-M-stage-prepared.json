@@ -1,0 +1,75 @@
+{
+  "kind": "ordinary_complete_same_mode_next_material_stage_source_preparation",
+  "recorded_utc": "2026-11-29T03:10:55.859728+00:00",
+  "sources": [
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_ext4_stage_driver.py",
+      "sha256": "c9ed631a35985d98184fda4d5448f5eab55e4f1adb82b085612eb8998e5035c4",
+      "bytes": 9038
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_ext4_stage_rhs_driver.py",
+      "sha256": "ad313e462c1dfe04014656bedc8529d4b83b3dbb33d48d6c00186b6c7a4246f0",
+      "bytes": 7925
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/launch_complete_ext4_stage_when_available.py",
+      "sha256": "e9ba2866e8495433b6de8e30925dfa0ae75cff67bd60e056820e2f42c0fcb92f",
+      "bytes": 2739
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prepare_complete_same_mode_ext4_stage.py",
+      "sha256": "40ab1676aa142e13992658674ad949bde3550cccc0802aadfcdd8474a354e492",
+      "bytes": 14447
+    }
+  ],
+  "actual_source_only_receipt": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/complete-same-M-ext4-stage-source-preparation-20261129-a/source-only-check.json",
+    "sha256": "5ca983e42c4caf32e6a35489d20f9ef24e5a0daa3dead4d126cc28a2a075e35a",
+    "bytes": 2516
+  },
+  "actual_tool_session": 76325,
+  "actual_final_tool_chunk": "6fa3a5",
+  "actual_returncode": 0,
+  "actual_seconds": 4.850224055000581,
+  "maximum_child_RSS_KiB": 63084,
+  "four_compile_and_four_help_returned": true,
+  "why_needed": "The current recovery reader deliberately permits only its exact lambda/state. Subsequent accepted material stages require a complete fresh-J entry on ordinary disk, and the prior same-mode preparation specifically targeted tmpfs.",
+  "preserved_scientific_contract": [
+    "original accepted_original for every secant anchor",
+    "actual owner join0 and no live descendants, matching immutable first-start/command/outdir",
+    "same-M complete physical/profile/chart/port/mean/source contract",
+    "one accepted source full raw or two accepted saved-cubic full-state secant",
+    "all x/y/p/pscale C-order bytes retained; no new cubic fit",
+    "strict tolerance2e-7, RHS/Jacobian blocks8, original complete parameters/BC/domain/metric gates",
+    "original ef490/eef/c56 and full partial/CSR/postconstructor QR/refinement for every J"
+  ],
+  "ordinary_resource_contract": {
+    "real_owned_ext4_and_fresh_direct_child_required": true,
+    "original_full_pre_J_and_QR_RAM_disk_gates_retained": true,
+    "minimum_external_RAM_margin_MiB": 512,
+    "minimum_dynamic_disk_reserve_MiB": 128,
+    "first_header_baseline_floor_bytes": 189489152,
+    "first_header_baseline_is_schedule_estimate_not_new_runtime_RSS": true,
+    "every_new_J_rechecks_actual_observed_pre_J_RSS_and_disk": true,
+    "additional_complete_RHS_and_existing_tables_capture_disk_bytes": 8388608,
+    "tmpfs_backing_extra_RAM_bytes": 0,
+    "logical_mapped_or_residency_credit_bytes": 0
+  },
+  "optional_observations": {
+    "original13c_observer_body_explicit_reversible_path_labels_only": true,
+    "same_executed_c3_one_shot_matcher": true,
+    "same_fa8_existing_complete_table_capture": true,
+    "extra_model_RHS_integral_Jacobian_calls": 0,
+    "ordinary_metadata_error_does_not_change_scientific_gate": true
+  },
+  "actual_scope": {
+    "no_model_or_RHS_or_Jacobian_called": true,
+    "no_new_accepted_input_preparation_called": true,
+    "no_future_numerical_child_started": true,
+    "current30122_sources_or_process_changed": false,
+    "current_M40_whole_BVP_accepted_by_this_record": false
+  },
+  "highest_whole_BVP_accepted_lambda_at_this_observation": 0.128,
+  "current_actual_job_remains_unique_owner": 30122
+}
