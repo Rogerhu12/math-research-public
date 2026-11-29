@@ -466,3 +466,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R295§45：固定权原形式在指定faithful邻居角色上无穷素非零
 
 固定权25的原A非零值给真实邻居的25/(p+1)首项；全分歧线域与非分歧根单位域不交，用固定正密度进展的全球Galois将ξ⁻²⁵系数送到所需ξ⁻¹，保持每个物理代数值。只主张指定有限周期非零，不转移p估值。 [同编号全文](results/R295-original-s-inert-marked-poles-and-cartier-readers.md)。
+
+### R295§46：相反CM取向的真实周期与两条固定中心因子
+
+逐分支核相反CM标、∞权、p角色和共同Ω/√p归一；Waldspurger给原两支的实际GL1因子。固定辅助正权输入再给另一常数，故同一固定正密度进展上两个中心常数皆非零；对每p的移动因子用辅助7的真实Katz支，除有限深度皆非零。 [同编号全文](results/R295-original-s-inert-marked-poles-and-cartier-readers.md)。
