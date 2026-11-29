@@ -46,6 +46,8 @@ R1386原Z_i不p整除时，首失败m、n=p−1−m；同F=Q(J_b[p])H(√[p]u_i)
 
 [半对数/PF方法范围札记](notes/2026-11-29-original-half-log-Picard-Fuchs-scope.md)：同一t²=1+A⁻³的t0真实支给tᵖΦ的三次/一次比68/216或60/216，原Legendre齐次式须77/216；原Φ不是其解。更一般，在t1至少一上点的e素于p的有限可分域中，任何齐次解均为P_n乘Lᵖ，因为独立解会使dt/((1−t²)P_n²)精确而留数−e/2非零。原二/三次标记塔满足该假设。只排独立二解法；两个实际必要约束的共同零仍待。
 
+[R1388](results/R1388-original-quartic-Hilbert-double-Frey-and-independent-large-images.md)：四固定M_d的每个奇指标B_r=Z^p>1，在L=Q(√3,√d)得两真Frey y²=x³+2κs x²+κT x，T=W/(3±2√3)、1+T=κs²，κ固定。普通类数为奇，故κ及降后水平只支撑2/3；所有p位已付半稳定和p整除最小∆。大p仅剩固定有限有理迹Hilbert目标；两个3位各列普通/SS互换，排全CM并使两实际项目表示不同。Dimitrov及Goursat给联合SL₂(Fp)²，加入旧CM像仍在核中；同一分母位须付两独立迹门，L素理想比例b(u)²。r=p与r≠p、所有Wieferich均含；密度不排分母，r1真目标仍存。
+
 ## O1：原两jet及真实p进位
 
 R1194–1296原Dixon/Hahn、e/K₄尺度、Cauchy/Padé、两次共振和全部已登记窗口沿[逐字前态](open-archive-2026-11-29-before-original-three-isogeny.md)及索引，不重算。WZ run46182457620/job141094852232：τ1/2无末shift、τ3timeout、τ4未试；M₂端值单位未付，char0 Gosper障碍不排有限p/随p证书，R1226有理递推≥4。

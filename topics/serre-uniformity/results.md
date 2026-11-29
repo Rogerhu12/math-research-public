@@ -1,5 +1,7 @@
 # 结论索引
 
+- **所有原奇指标的全实双Frey及独立大像（已证明的必要条件）**：[R1388](results/R1388-original-quartic-Hilbert-double-Frey-and-independent-large-images.md)：四固定M_d的每个奇指标B_r=Z^p>1，在L=Q(√3,√d)得两真Frey y²=x³+2κs x²+κT x，T=W/(3±2√3)、1+T=κs²，κ固定。普通类数为奇，故κ及降后水平只支撑2/3；所有p位已付半稳定和p整除最小∆。大p仅剩固定有限有理迹Hilbert目标；两个3位各列普通/SS互换，排全CM并使两实际项目表示不同。Dimitrov及Goursat给联合SL₂(Fp)²，加入旧CM像仍在核中；同一分母位须付两独立迹门，L素理想比例b(u)²。r=p与r≠p、所有Wieferich均含；密度不排分母，r1真目标仍存。
+
 - **原对数边界与低极Gauss补偿（已证明；共同根仍待）**：[原ML/Gauss边界](notes/2026-11-29-original-ML-logarithmic-boundary-and-Gauss-carry.md)已证明：β_bd=(u/r)db满足Cβ=β=dh/h，(C(fβ)/β)^p=f−∂^(p−1)f；原Kλ的gλ^pβ=r^(4n+2)Kλ(b^p)db/A²。最后安全Gauss C到h=(p−2)/3，κ_E(f₁DC−CDf₁)=−1−αJ、C(Jω/f₁²)=Q₀²ω/α，deg J=m<p。全部实际参数/极界保真；其它CM/SS/∞项未消，未付原I/pI共同根。
 
 - **全部原c1候选的最深除点及共同域类群增长（已证明）**：[R1387](results/R1387-original-all-scalar-one-unramified-division-growth.md)：四域每个同指标c1候选，含任意高椭圆/单位Wieferich，原最深全球p除点Y_i在同F♯=F(ζp²)给未歧三除点商，dim≥3max(0,p−m−5)≫_H(loglogp)^(1/5)。未歧p∞挠仅S、f2最高除数s−1，F♯恰添J_b[λ^p]；原CM Lie逆型及有限相位给j_w≠0时m≤(p+1)/2。其余m≥2用固定K_{2n}，m1亦保；Sah真−I及[F♯:F_i]≤p³只损3维，再V双差损2。无变化类群统一上界，c1尚未排。

@@ -365,3 +365,11 @@
 - R1387已由CLI推1dd52991b1207f70d4c9d8462c998b049ce2a62b，父/已读ac4068a9278b95b4ec91f7a3d0eb62505a20af87，14:40:59Z真实pull后两README空diff、首次push成；all4 clean。H/open旧内容完整留本次前态，压缩入口不撤条件；全文纸面，无数学程序。
 - 本note第一次推前pull在index-pack卷满中止，未形成新FETCH_HEAD或推送；已删除R1387成功发布后留存的旧损坏检出（完整恢复patch仍存），仅稀疏移除已入Git的notes工作副本以腾空间，继续CLI。
 - 本push规则：本地真实pull至 73c6e0a8e781450891741b213933dfdb51ab638c（2026-11-29T14:48:18Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1388 所有奇指标的双Frey
+
+- root全文独核dc681f12a72eed73f1a250bebced87b142b0a870：实际二同源φR=P和奇数倍的两标记固定κ；L/Q√3仅唯一有限分歧、普通Chevalley公式给奇类数，固定平方消去使S={2,3}。同一个真实扭D同时付两列全部非S最小∆（正深2vT、负深−vT），含所有p位；d位奇倍二挠约化保好。
+- root亲读FLHS2015 Th5/§8、FS2015 Th6–7及偶次数辅助位证明、Lemmermeyer2013 Th1、Blasius2004 §1.7.2/§2.2及Dimitrov2005 Prop3.8。有限非模j只排有限r/完幂指数，非Q目标以固定好位非零整数范数排；只在CM专门已证情形用椭圆实现，未套一般Eichler–Shimura或Nowroozi–Siksek不适用终结定理。
+- 两个三进位的相反普通/SS型，在同一有界好域N的真正整Frob迹上区别实际项目表示并排所有CM；Goursat付完整SL₂²及旧可解像核，未由两个满投影直接称独立。同一L素位的三个b(u)计数完整，未把它换成剩余次数二的有理素数密度；r1真目标保留，继续实际目标，不宣完幂排尽。
+- 原ML/Gauss note已CLI推8c6a554e736d4a81341c610832863504f56a24d6，父/已读73c6e0a8e781450891741b213933dfdb51ab638c，14:48:18Z真实pull、两README空diff，腾出旧缓存后首次push成。当前all4 clean；全文纸面，无数学程序。为减少共享卷占用，按Git原文将后续promisor fetch设tree:0，现有对象不删、所需树/文件按需取；仍是真实pull。
+- 本push规则：本地真实pull至 ec9fbdab1bd3e28535d449cb9357b79d5f11d2bf（2026-11-29T14:51:43Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
