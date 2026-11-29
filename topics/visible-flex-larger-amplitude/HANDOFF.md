@@ -40,7 +40,7 @@ root于2026-11-29 08:03:14 UTC实际git pull --rebase至`8470d3ba04aa59a71e896c2
 <!--run94-central-cylinder-free-disks-and-shoulders-->94 [实测](notes/run94-central-cylinder-free-disks-and-shoulders-46230662285-1.json) 双README真pull 417844b961e35288e8216909d80607621293d04c
 <!--run102-physical-cartesian-response-tori-->102 [实测](notes/run102-physical-cartesian-response-tori-46237795502-1.json) 双README真pull 698c877ffa66b20753e3ad99a8e7f7b8924388e0
 <!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull 9063fb65d7cc905f13ec79fddccd51ca1f828cd5
-<!--run109-true-anchor-covariance-torus-->109 [实测](notes/run109-true-anchor-covariance-torus-46240787162-1.json) 双README真pull 078569b3400ab94d60ee5e249677f37704463faf
 <!--run108-retained-four-mass-torus-->108 [实测](notes/run108-retained-four-mass-torus-46240685107-1.json) 双README真pull 7d8866243f0dbd01d549d50112665f2485019a15
 <!--run107-calibrated-physical-rolling-->107 [实测](notes/run107-calibrated-physical-rolling-46239630510-1.json) 双README真pull 6969bdb57e3ecbb3ee012f57ec7ec532249eb3e1
 <!--run104-real-marked-area-and-shear-->104 [实测](notes/run104-real-marked-area-and-shear-46239025509-1.json) 双README真pull 2c767f9e521863990385ff7c7bcfc4ea84b804d5
+<!--run109-true-anchor-covariance-torus-->109 [实测](notes/run109-true-anchor-covariance-torus-46240787162-1.json) 双README真pull 6fe4904bbe78207a110cf2637e15e909fe60c4fc
