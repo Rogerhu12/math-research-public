@@ -173,3 +173,5 @@ ASQ25TIGHT保六actual中心，以旧已成strong源界得三列joint误差.0001
 PELLCLOSED：一smooth闭球的无限Pell真无穷小模已exact匹配两极；尚非有限族，也未给固定开H。
 
 RAW96：真原96低行可用odd primitive实算，M对称部>1/50；C_H x_H与同一全high方程保留，safe高未解项不删。
+
+POSNEIGHBOUR：真无限频邻域内全正三chart及admitted selected height均逆（A¹2e−9/A³1e−7/端9e−10）；不由现有raw球推入球。

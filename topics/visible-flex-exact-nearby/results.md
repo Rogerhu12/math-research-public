@@ -139,3 +139,5 @@
 - [R150-PELLCLOSED：光滑闭嵌入球上的精确Pell弯曲模](results/R150-supplement-smooth-closed-sphere-with-exact-pell-bending-modes.md) — 原度量、两极正则与全局无限多无穷小模均显式；不授有限flex或静开片。
 
 - [R150-RAW96：原全高图上的96真实奇迹坐标](results/R150-finite-actual-raw-odd-waist-coordinates-on-the-original-high-graph.md) — 全selected angle/ordered B下真实M对称部>1/50、逆<50；与Θ两向换基保全x_H及所有独立约束，直接服务全96计算。
+
+- [R150-POSNEIGHBOUR：真实无限频背景的完整正侧一致逆](results/R150-nonlinear-uniform-full-positive-inverse-and-both-root-charts-on-a-true-neighbourhood.md) — 保mean/q′的真实congruence给全正σ>1.6e−5，三个root chart及准入height全逆；严格角范数球和非线性实际入球分开。
