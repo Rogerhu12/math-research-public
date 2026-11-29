@@ -218,3 +218,7 @@
 ## Run58：四个原闭球全预算自然终态与§15退存
 
 [完整结论](../notes/2026-11-28-run58-bour-cap-terminal-conclusions-and-identities.md)保四原worker全48报告/13相、三层指标和原48整SHA；最细全相Gram3139.4633/4080.8894/13781.3277/38404.7831，正材料弦超额1.626/1.711/2.507/2.393，均失败。全部原源、环境、workflow/run/读取/原index及48件path/Git/bytes/SHA保[28549B紧凑整身份](../notes/2026-11-29-run58-original-and-retired-output-identities.json)。依§15退2164641B可重算原报告，不退原index/read、源/活输入/父/唯一状态；60..71冻结输入逐一无这些报告依赖，无重跑。
+
+## Run61：原18stage和三组69相/7网全部自然返回
+
+[完整4218B结论](../notes/2026-11-29-run61-wide-track-tori-terminal-conclusions.md)保原source543a8b49、run46199049676/1、child3038于00:15:39Z自然0；18stage均complete、三终场207相条目无exception及21真网。末Gram1.025099/1.023814/.622938，K27.259/41584.749/22.351，三组均失败且没有目标收敛。整stdout/summary/271件inventory及实际index身份保；旧observer未逐件公开mirror index/21网SHA，未知明确保持，无重跑。
