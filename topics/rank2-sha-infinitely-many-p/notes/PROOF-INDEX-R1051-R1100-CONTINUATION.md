@@ -825,3 +825,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1078§14：原二差闭轨严格零及完整四阶Miller读者非零
 
 旧二阶闭纤维native在秩二已零；新深p−4和5、−8、3真组合保λ²及λ双项，固定四阶系数经89δ的绝对Hecke界严格非零。全坏I⁴逐闭轨杀native，余p角仍须原算术比较。 [同编号全文](../results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
+
+### R1077§26：真实全深层三阶迹及完整相对首格
+
+有限平坦微分迹与全部étale极给每层raw恰β阶k−1；保全部相对Teich后，规范首格严格等于第二层。只在原点比较formal首系数，分点评价用整参数；全k不产生额外独立首格。 [同编号全文](../results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
