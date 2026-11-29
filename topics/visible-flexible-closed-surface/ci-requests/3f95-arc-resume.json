@@ -1,0 +1,9 @@
+{
+  "session": "Astra-visible-flex-3f95e8ce-20261129",
+  "source": "4fd7392b3ebb6a593398e8d8d3810cad1813efda",
+  "historicalArchive": "f920c3fee5dde4d507789152d287bd520b89de10",
+  "request": "recover actual two-parameter fixed target; preserve strict historical byte checks; if different explicitly identify a separate current target; continue same target at 96 and constrained two-grid spectral descent",
+  "steps": 60,
+  "peakSteps": 30,
+  "saveArtifacts": false
+}
