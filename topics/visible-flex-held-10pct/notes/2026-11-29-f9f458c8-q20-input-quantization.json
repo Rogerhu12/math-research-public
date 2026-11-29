@@ -1,0 +1,314 @@
+{
+  "run": 46287096266,
+  "job": 141422113321,
+  "head": "88d4c366f51ddd0037faf4b07ece58fb5f3bd8b0",
+  "artifact": 15320104952,
+  "source_trial_run": 46282373186,
+  "source_trial_artifact": 15318443778,
+  "source_report_sha256": "9ce0ae121ae9ed9effcb679e9921fe109269069e55a34deea85cfd88ea7852fc",
+  "row_count": 6960,
+  "new_nonlinear_trial_evaluations": 0,
+  "definition": "For all rows Q is J applied to exact stored binary update minus ideal alpha times the native direction. D is the earlier finite residual minus (1-alpha) times the original residual.",
+  "remainder_includes_tiny_original_linear_direction_defect": true,
+  "results": [
+    {
+      "alpha": 0,
+      "nonlinear_original_norm": 2.7176662276346852e-8,
+      "original_D_inf_display": 0,
+      "quantization_gain_full_max": {
+        "display": 0,
+        "exact": "0"
+      },
+      "quantization_worst": {
+        "node": 0,
+        "row": 0,
+        "kind": "inlet",
+        "physical_mode": 2
+      },
+      "previous_D_worst": {
+        "node": 0,
+        "row": 0,
+        "kind": "inlet",
+        "physical_mode": 2
+      },
+      "signed_D_at_previous_worst": {
+        "display": 0,
+        "exact": "0"
+      },
+      "signed_quantization_at_previous_worst": {
+        "display": 0,
+        "exact": "0"
+      },
+      "signed_remaining_at_previous_worst": {
+        "display": 0,
+        "exact": "0"
+      },
+      "remaining_full_inf_lower": {
+        "display": 0,
+        "exact": "0"
+      },
+      "remaining_full_inf_upper": {
+        "display": 8e-323,
+        "exact": "1/12650140831706913647030959169932331690597290610258882397306334876714396222999709180747523981339820280949192366519800744461863046086612092304188337496296156870094839017285397585279181733880826021327485479904546566785125467714043293663631459728072472271300628532022423097020838413451906408261645469290375391456731733818343424"
+      }
+    },
+    {
+      "alpha": 1,
+      "nonlinear_original_norm": 3.2686509902753145e-7,
+      "original_D_inf_display": 3.2686509902753145e-7,
+      "quantization_gain_full_max": {
+        "display": 7.438237919542872e-11,
+        "exact": "873237683999496586028676226581481057557238278158182727/11739846095877001011286236812070577351313455345547060578210545664"
+      },
+      "quantization_worst": {
+        "node": 10,
+        "row": 24,
+        "kind": "shooting",
+        "physical_mode": 2,
+        "raw_cell": 0,
+        "raw_segment": 3
+      },
+      "previous_D_worst": {
+        "node": 14,
+        "row": 46,
+        "kind": "shooting",
+        "physical_mode": 46
+      },
+      "signed_D_at_previous_worst": {
+        "display": 3.2686509902753145e-7,
+        "exact": "7329151270317515/22422556865577716023296"
+      },
+      "signed_quantization_at_previous_worst": {
+        "display": 2.2728430717980454e-21,
+        "exact": "541931071258191964386434859860948738495/238437522582441382249642402658883240575666584506874585939968"
+      },
+      "signed_remaining_at_previous_worst": {
+        "display": 3.268650990275291e-7,
+        "exact": "77936904430788423219470691144625263996923540075650625/238437522582441382249642402658883240575666584506874585939968"
+      },
+      "remaining_full_inf_lower": {
+        "display": 3.268650990275291e-7,
+        "exact": "77936904430788423219470691144625263996923540075650625/238437522582441382249642402658883240575666584506874585939968"
+      },
+      "remaining_full_inf_upper": {
+        "display": 3.2693948140672803e-7,
+        "exact": "3838219194380827623643780737810843566875646847217150617927/11739846095877001011286236812070577351313455345547060578210545664"
+      }
+    },
+    {
+      "alpha": 0.5,
+      "nonlinear_original_norm": 1.23999087474542e-7,
+      "original_D_inf_display": 1.2474632817148682e-7,
+      "quantization_gain_full_max": {
+        "display": 6.962024031647388e-10,
+        "exact": "49039854388402475370910140930431405091292440344821285931/70439076575262006067717420872423464107880732073282363469263273984"
+      },
+      "quantization_worst": {
+        "node": 10,
+        "row": 24,
+        "kind": "shooting",
+        "physical_mode": 2,
+        "raw_cell": 0,
+        "raw_segment": 3
+      },
+      "previous_D_worst": {
+        "node": 14,
+        "row": 46,
+        "kind": "shooting",
+        "physical_mode": 46
+      },
+      "signed_D_at_previous_worst": {
+        "display": 1.2474632817148682e-7,
+        "exact": "358032849561239407/2870087278793947650981888"
+      },
+      "signed_quantization_at_previous_worst": {
+        "display": -5.078956550745027e-21,
+        "exact": "-105305549327261400182860047352787219303/20733697615864468021708035013815933963101442131032572690432"
+      },
+      "signed_remaining_at_previous_worst": {
+        "display": 1.247463281714919e-7,
+        "exact": "19829470293644497064344701870397508168743490851594091/158958348388294254833094935105922160383777723004583057293312"
+      },
+      "remaining_full_inf_lower": {
+        "display": 1.247463281714919e-7,
+        "exact": "19829470293644497064344701870397508168743490851594091/158958348388294254833094935105922160383777723004583057293312"
+      },
+      "remaining_full_inf_upper": {
+        "display": 1.25442530574652e-7,
+        "exact": "8836056016942558251421539591901270285754002324794243859499/70439076575262006067717420872423464107880732073282363469263273984"
+      }
+    },
+    {
+      "alpha": 0.25,
+      "nonlinear_original_norm": 1.026924521506148e-7,
+      "original_D_inf_display": 1.0381331319603204e-7,
+      "quantization_gain_full_max": {
+        "display": 3.481012015714249e-10,
+        "exact": "49039854386860630745513400451014645449034611066399933483/140878153150524012135434841744846928215761464146564726938526547968"
+      },
+      "quantization_worst": {
+        "node": 10,
+        "row": 24,
+        "kind": "shooting",
+        "physical_mode": 2,
+        "raw_cell": 0,
+        "raw_segment": 3
+      },
+      "previous_D_worst": {
+        "node": 14,
+        "row": 46,
+        "kind": "shooting",
+        "physical_mode": 46
+      },
+      "signed_D_at_previous_worst": {
+        "display": 1.0381331319603204e-7,
+        "exact": "8636326654300969/83190935617215873941504"
+      },
+      "signed_quantization_at_previous_worst": {
+        "display": -5.1419288654018135e-21,
+        "exact": "-4904115119846209114019850135028319854145/953750090329765528998569610635532962302666338027498343759872"
+      },
+      "signed_remaining_at_previous_worst": {
+        "display": 1.0381331319603717e-7,
+        "exact": "99011956838152707455487956087937922749955830497091137/953750090329765528998569610635532962302666338027498343759872"
+      },
+      "remaining_full_inf_lower": {
+        "display": 1.0381331319603717e-7,
+        "exact": "99011956838152707455487956087937922749955830497091137/953750090329765528998569610635532962302666338027498343759872"
+      },
+      "remaining_full_inf_upper": {
+        "display": 1.0416141439760383e-7,
+        "exact": "14674067689880829915651383290381055506376228863292195783723/140878153150524012135434841744846928215761464146564726938526547968"
+      }
+    },
+    {
+      "alpha": 0.125,
+      "nonlinear_original_norm": 1.0400750786182774e-7,
+      "original_D_inf_display": 1.0531517908148118e-7,
+      "quantization_gain_full_max": {
+        "display": 1.7405060082091846e-10,
+        "exact": "49039854396780151003231997333477922282103245678057931819/281756306301048024270869683489693856431522928293129453877053095936"
+      },
+      "quantization_worst": {
+        "node": 10,
+        "row": 24,
+        "kind": "shooting",
+        "physical_mode": 2,
+        "raw_cell": 0,
+        "raw_segment": 3
+      },
+      "previous_D_worst": {
+        "node": 14,
+        "row": 46,
+        "kind": "shooting",
+        "physical_mode": 46
+      },
+      "signed_D_at_previous_worst": {
+        "display": 1.0531517908148118e-7,
+        "exact": "403018340994220867/3826783038391930201309184"
+      },
+      "signed_quantization_at_previous_worst": {
+        "display": -2.595648679324891e-21,
+        "exact": "-1650400108246967788203647758568055005035/635833393553177019332379740423688641535110892018332229173248"
+      },
+      "signed_remaining_at_previous_worst": {
+        "display": 1.0531517908148379e-7,
+        "exact": "66962907708040400718520085192156862237779728981188459/635833393553177019332379740423688641535110892018332229173248"
+      },
+      "remaining_full_inf_lower": {
+        "display": 1.0531517908148379e-7,
+        "exact": "66962907708040400718520085192156862237779728981188459/635833393553177019332379740423688641535110892018332229173248"
+      },
+      "remaining_full_inf_upper": {
+        "display": 1.0548922968230245e-7,
+        "exact": "29722255709828422166997525845911652473788848566092119196715/281756306301048024270869683489693856431522928293129453877053095936"
+      }
+    },
+    {
+      "alpha": 0.0625,
+      "nonlinear_original_norm": 2.5061751991888343e-8,
+      "original_D_inf_display": 2.1958546168443605e-9,
+      "quantization_gain_full_max": {
+        "display": 8.702530557198803e-11,
+        "exact": "16346619101788909160399707427854874697145290957090035385/187837537534032016180579788993129237621015285528752969251368730624"
+      },
+      "quantization_worst": {
+        "node": 10,
+        "row": 24,
+        "kind": "shooting",
+        "physical_mode": 2,
+        "raw_cell": 0,
+        "raw_segment": 3
+      },
+      "previous_D_worst": {
+        "node": 14,
+        "row": 46,
+        "kind": "shooting",
+        "physical_mode": 46
+      },
+      "signed_D_at_previous_worst": {
+        "display": -2.1958546168443605e-9,
+        "exact": "-16806118405029221/7653566076783860402618368"
+      },
+      "signed_quantization_at_previous_worst": {
+        "display": 1.3582163053279022e-21,
+        "exact": "1727198565191796035695323484883961094293/1271666787106354038664759480847377283070221784036664458346496"
+      },
+      "signed_remaining_at_previous_worst": {
+        "display": -2.1958546168457187e-9,
+        "exact": "-121408495024210848004193902311707218328494809334835/55289860308971914724554760036842490568270512349420193841152"
+      },
+      "remaining_full_inf_lower": {
+        "display": 2.1958546168457187e-9,
+        "exact": "121408495024210848004193902311707218328494809334835/55289860308971914724554760036842490568270512349420193841152"
+      },
+      "remaining_full_inf_upper": {
+        "display": 2.2828799224163562e-9,
+        "exact": "428810543112570438444712526108916898607685434949114107577/187837537534032016180579788993129237621015285528752969251368730624"
+      }
+    },
+    {
+      "alpha": 0.03125,
+      "nonlinear_original_norm": 2.6327364672540423e-8,
+      "original_D_inf_display": 4.3512652788071804e-11,
+      "quantization_gain_full_max": {
+        "display": 4.351265277525885e-11,
+        "exact": "49039857293267919085580679804961401112173294836514079787/1127025225204192097083478733958775425726091713172517815508212383744"
+      },
+      "quantization_worst": {
+        "node": 10,
+        "row": 24,
+        "kind": "shooting",
+        "physical_mode": 2,
+        "raw_cell": 0,
+        "raw_segment": 3
+      },
+      "previous_D_worst": {
+        "node": 10,
+        "row": 24,
+        "kind": "shooting",
+        "physical_mode": 2
+      },
+      "signed_D_at_previous_worst": {
+        "display": 4.3512652788071804e-11,
+        "exact": "65536/1506136624654737"
+      },
+      "signed_quantization_at_previous_worst": {
+        "display": 4.351265277525885e-11,
+        "exact": "49039857293267919085580679804961401112173294836514079787/1127025225204192097083478733958775425726091713172517815508212383744"
+      },
+      "signed_remaining_at_previous_worst": {
+        "display": 1.2812955787453754e-20,
+        "exact": "4813508127295475021282830921208785691120396615/375675075068064032361159577986258475242030571057505938502737461248"
+      },
+      "remaining_full_inf_lower": {
+        "display": 1.2812955787453754e-20,
+        "exact": "4813508127295475021282830921208785691120396615/375675075068064032361159577986258475242030571057505938502737461248"
+      },
+      "remaining_full_inf_upper": {
+        "display": 8.702530556333081e-11,
+        "exact": "98079714600976535385116940706072800895301802657601340459/1127025225204192097083478733958775425726091713172517815508212383744"
+      }
+    }
+  ]
+}
