@@ -185,11 +185,24 @@ def run(o):
         if val<direct0:options.append((val,mode,x,cert))
     if o.baseline is None:raise ValueError("Supply actual complete-grid predecessor peak")
     best=o.baseline;selected=None
-    for val,mode,x,cert in sorted(options,key=lambda q:q[0])[:3]:
+    ordered=sorted(options,key=lambda q:q[0]);trials=[]
+    for label in ("chart","joint"):
+        matches=[j for j,item in enumerate(ordered) if item[1]==label]
+        if matches:trials.append(matches[0])
+    trials+= [j for j in range(len(ordered)) if j not in trials][:3-len(trials)]
+    chart_fallback=None
+    for j in trials:
+        val,mode,x,cert=ordered[j]
         pk,site=observed(sites,angles,x)
         say("actual-joint-canonical",mode=mode,peak=pk,site=site,baseline=o.baseline,grid=[len(sites),len(angles)])
+        if mode=="chart" and pk<o.baseline*(1-1e-8) and (chart_fallback is None or pk<chart_fallback[0]):
+            chart_fallback=(pk,x.copy(),cert,site)
         if pk<best*(1-1e-8):best=pk;selected=(mode,x,cert,site)
     record=dict(field=ids,baseline=o.baseline,selected=selected is not None,full_peak=best,source=st.digest(Path(__file__)))
+    if chart_fallback:
+        pk,point,clock,where=chart_fallback;cf=o.out.with_suffix(".unchanged-physical-chart.npz")
+        with cf.open("xb") as f:np.savez_compressed(f,C=point[:nc].reshape(sp-1,ch),cap=cap,L=L,spans=sp,modes=mo,physicalSHA=ids[5],frozenSHA=ids[2],sourceSHA=record["source"])
+        record["unchanged_physical_alternative"]={"peak":pk,"site":where,"physical_sha":ids[5],"chart_sha":st.digest(cf),"positive_map":clock}
     if selected:
         mode,x,cert,site=selected;C=x[:nc].reshape(sp-1,ch);actual=o.overlay
         if mode=="joint" and np.any(x[nc:]):
