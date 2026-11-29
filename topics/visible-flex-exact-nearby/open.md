@@ -169,3 +169,5 @@ POSNEIGHBOUR在A¹2e−9/A³1e−7/端9e−10真无限尾邻域内全正三chart
 RULED/FLATRIMS/CAPINVERSE/SMOOTHFINITE/COLLISION完整scope见证明，尚无共同闭面。PELLCLOSED、FLATPOLECLOSED为真闭球无穷小模（后者有固定开片），RADIALMOMENT为全算术共振ℓ²右逆；都未付有限template、宏观held/reach。一次metric设计不能混作变幅族的metric。
 
 主联合原CℱB/PH⁻¹次序、negative/ν/height/phase/normalizer/第四Robin/腰、qν−Z≤.005、H1/fullmean/residual0、γA0/H8193、tame/可求和迭代、B/C/Cmean/period/holonomy/单world/两regular caps及最终固定metric闭嵌入geometry必须同解完成。持续解实际未付接口，不能以局部族、无穷小、有限共值或阶段报告收尾。
+
+PRIMITIVE首次真全正signed径向积分与两pin校正已发；同一δ*、原mean、全频变化余项均保。必须实际检查A¹/A³及修后source，不授小球/收缩。

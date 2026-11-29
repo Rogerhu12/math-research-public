@@ -333,3 +333,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-29 15:12:02 UTC，Astra-exact-e6d12941-20261129：审读全部新18020B源/3187B workflow/6568B合同，首发单job共同128真实root输入及整257状态。source SHA256 3d726bdac245e1974f31cfb2674a5bbf80d6d3a3f7cb4471ea962baefde8c60c；只input恢复35c012...及原7728 plan，生成不可信signed trial，完整每32格锚留日志，无输出入git；固定height图与全局selectedheight返回分开，所有物理cross/mean/high原样保。此推送只开启首次新目标，不是逆成立。
 
 - 2026-11-29 15:13:31 UTC，Astra-exact-e6d12941-20261129：完整读取ASQ28 run46269908633/1 job141368259393的全部stdout与5192B actual，核SHA256 5ac93d5d0b4c808f586cae098b48ad8eff9e3a1cb56c44ce4e50dbb574d009ff。双child0，三新target全成但finite1.13033435744e258/full1.19939778668e259、below5.5=false；全部high/mean/nonlocal义务保。旧失败/unknown不改；保存源/参数/run/SHA与实际数值，输出不入git，不重跑成功目标。
+
+- 2026-11-29 15:14:27 UTC，Astra-exact-e6d12941-20261129：全读9958B数学源/12806B owner/3179B workflow及完整证明合同，补已有全正NPG状态/metric常数引用，首发第一次原signed径向moment与两种真实pinned修正。math SHA3231389b9d5f50cabf6770c6c47f28feebf8bb73314deefc62b1b1681423d13a；owner20a41f7297f4d4f41c858d43d3cdacf4adf084a7add65ac29f03f68517b7d6df。全同y四列/577频/独立mean/逐频余项/原根-.9-R零端保；仅恢复已验input，没有旧科学重算。尚未有actual入球结论。

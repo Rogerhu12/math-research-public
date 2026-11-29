@@ -151,3 +151,5 @@
 - [CAYLEY128首次完整共同输入合同](notes/2026-11-29-R150-finite-whole-cayley-waist-contract.md) — 128真实输入共一次proposal，四跨块/mean/整正负完整；真实DF后验及全high Schur待付。
 
 - [ASQ28完整实际接收](notes/2026-11-29-R150-ASQ28-complete-actual-reception-and-false-gate.md) — 46269908633/1三目标实收；whole right界约1.1994e259，below5.5=false，完整high未授。
+
+- [PRIMITIVE首次完整原函数与两pin校正](notes/2026-11-29-R150-first-true-positive-pinned-primitives.md) — 同δ*原源全signed矩和完整修后残差，实际入球待算。
