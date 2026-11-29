@@ -36,7 +36,6 @@ root于2026-11-29 04:54:59 UTC因02:30终端实际断连/恢复超时按§8从�
 <!--run83-global-positive-density-lips-->83 [实测](notes/run83-global-positive-density-lips-46220041059-1.json) 双README真pull 7005e55fbb71694beb77ac5ef86704fcbb17d20f
 <!--run85-fixed-trace-signed-flow-->85 [实测](notes/run85-fixed-trace-signed-flow-46222072957-1.json) 双README真pull afb9d55623e3e4c827257f9b3307cd601cfdb130
 <!--run81-compressing-caps-active-sectors-->81 [实测](notes/run81-compressing-caps-active-sectors-46219087531-1.json) 双README真pull 19aebbeb7f236eaf0e02a783716fc0e7efac2d73
-<!--run64-shared-rim-continuation-->64 [实测](notes/run64-shared-rim-continuation-46200361420-1.json) 双README真pull ea010001e7e81e42b739d3e808aa95dca6152259
 <!--run87-feedback-sleeve-signed-flow-->87 [实测](notes/run87-feedback-sleeve-signed-flow-46224028273-1.json) 双README真pull da93294cbeb590575f66387263706fed43730433
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull d388e73c379fa97fb536552ad21dc7bcb6b8885a
 <!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull b603593c55ca165c19d2cc9f17e1385577fad031
@@ -44,3 +43,4 @@ root于2026-11-29 04:54:59 UTC因02:30终端实际断连/恢复超时按§8从�
 <!--run91-positive-packet-periodic-cauchy-->91 [实测](notes/run91-positive-packet-periodic-cauchy-46226665358-1.json) 双README真pull ac24075d2ebf9b68d3d8932ae4dd9a6b205e765e
 <!--run84-wide-periodic-lip-reach-->84 [实测](notes/run84-wide-periodic-lip-reach-46221177238-1.json) 双README真pull ae611075b602717d0a3dfa7cd6d021d448b622f2
 <!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull a1247770861fd9daf2507d10f86b079b700fab01
+<!--run64-shared-rim-continuation-->64 [实测](notes/run64-shared-rim-continuation-46200361420-1.json) 双README真pull 77dfaad8575fb4215551aeb6db6f3f816d17278f
