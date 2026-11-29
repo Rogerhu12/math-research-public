@@ -34,5 +34,5 @@ root于2026-11-29T10:50:21.012997+00:00在公共Actions临时partial sparse clon
 <!--run91-positive-packet-periodic-cauchy-->91 [实测](notes/run91-positive-packet-periodic-cauchy-46226665358-1.json) 双README真pull 5ae4a7bd30d00f917c8bd68872d90c2f37035aa6
 <!--run100-screened-physical-two-rim-tori-->100 [实测](notes/run100-screened-physical-two-rim-tori-46234388745-1.json) 双README真pull 4adfe5f52223e2e48ceaa8115b779645b492244f
 <!--run102-physical-cartesian-response-tori-->102 [实测](notes/run102-physical-cartesian-response-tori-46237795502-1.json) 双README真pull cdfdfdc3d822355a6b27817d7da5d2e052995d5d
-<!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull d2c25514bd690f178b436c5fa1b81feaea9a8ff2
 <!--run115-nonplanar-arclength-counterdwells-->115 [实测](notes/run115-nonplanar-arclength-counterdwells-46251774404-1.json) 双README真pull 25f6b02347ea9ad7076e418fa978e879adbf4263
+<!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull 3c4a19a94eb628415584c8aa750df7dd2fcba861
