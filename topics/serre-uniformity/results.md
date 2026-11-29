@@ -1,5 +1,7 @@
 # 结论索引
 
+- **全部非超椭圆费马商上的原六点非挠迹（已证明）**：[R1375](results/R1375-original-nonhyperelliptic-Fermat-six-point-traces.md)：p>37时原实际六点在全部非超椭圆商k上的指定Z_k=[Σq_k(σP)−6O]均为非挠有理类。δ本征截面的三尖赋值在半径6六边形，任二det被p整除且≤36，迫全共线；由Bézout取得同一f后原六值至多三种。实际A₂评价模根单位单射及三指数互异却迫六值全异。R1302全部原假设下再合增广注入，原六类为完整正则表示；R1366 TU.5仅消费几何迹，并由[p]Q非挠实际排j0/1728。含R1373立方特例；未证与固定GR二次迹独立，未排c0。
+
 - **原立方商六点指定有理迹与全正则独立（已证明）**：[R1373](results/R1373-original-rational-Fermat-trace-on-cubic-quotients.md)：p1mod3的立方角色k上，原D=Σq_k(σP)给指定Z=[D−6O]∈J_k(Q)非挠。若挠，Tzermias迫δ稳定线性系；两个不同本征截面的三尖赋值(a,b,c)≡j(1,k,k²)，正部≤6，使0<a²+ab+b²≤36且被p整除，矛盾。结合R1302增广注入，原六个[q_k(σP)−O]全部Q线性独立。固定GR二次迹本已给一般rank>0；未证Z与其独立，也未排c0。
 
 - **原Hermite的对称Beta模型与完整第四伴随读数（已证明）**：[R1372](results/R1372-original-Hermite-Beta-model-and-fourth-adjoint-pairing.md)：双c参数移动给完整Beta(2/3,2/3)配对，S(P_i^c)=(7/6)_i(1/6)_i z^i，X+ρXρ=Jβ+1/36；e0时原邻矩准确为ℒ(xG)=−A_Gu_(N+1)/180。SG/A_G的真实Gauss截断保Dg=−2b_Nz^N/9，原f由真正终止Jacobi B的整段方程锁定。D*P=1、(θ*−N)Q=P的唯一相容恰由e0支付；再经X−1/9和2θ*+1得到原K₄=−5κ_HΣv_jK_(j+1)/(j+1/3)/(432A_G)。K_j全有限Saalschütz显式，W的N+1末项保留；指定整和非零仍待。
