@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-zero-degree-two-all-beta-units-3325-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-zero-degree-two-four-mean-source-3330-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；零叶/degree2half/AB0/CD0整面闭，δunit及原三重-单接触保。新[四活跃β全unit](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-no-half-weights.md)：a=±1/2两根均含，全四mean逐步付L/χ/χ±1/Dχ，真CC/CD同参数f4/g6由四步常数证书排空，保T0、零cross、∞及非约化。degree2余a+b0/U=V≠0/m0/AB、CD、β单位及完整H/mean/P；续三jet物理位置、真实四mean联合与degree3/4，未称全degree2空。
+1. rankH4余211/1⁴；零叶/degree2half/AB0/CD0/a²half整面闭，δ/AB/CD/四βunit及原三重-单接触保。新[四mean与w三导数原展示](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-exact-four-mean-and-zero-node-presentation.md)：四mean原理想=(I,B,C,Q)，全两向系数显式；Cw0、Bw3N(w)、Aw−3ag(EA−EB)/4，最后未施H。J/L/T/Z/δ零均未偷删；余12活跃ordinary导数、完整11H/16P、physical/rank全保，续全unit三jet联合及degree3/4。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

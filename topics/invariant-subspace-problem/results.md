@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜零degree2原四mean理想与零节点三导数普通返回。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-exact-four-mean-and-zero-node-presentation.md)：未施H的Aw身份、Bw=3N(w)、Cw=0；原四mean与(I,B,C,Q)两向旧单位矩阵等理想，真实六mean由五独立列精确接回。含新头全零面，不作自由Gram充分性/有限性宣称。
+
 - **2026-11-29｜零degree2四活跃第二普通矩全为单位。** [完整原证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-no-half-weights.md)：在已付AB/CD/δ上整a²=1/4边界无解；四全mean精确单参恢复，两真Ci保全部mixed项，f4/g6同根由普通常数14253552排除。保零cross/χ3/∞及厚度，不称整degree2已闭。
 
 - **2026-11-29｜零degree2的非邻CD0整面排除。** [完整原证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-nonneighbor-edge-nonzero.md)：四mean逐行返原源，未先倒h；h0生active叶，补图付δ并保两factor及交集，真实CC/CD排所有根与零cross。结论再付CD单位，不依另刊接触定理，也不预称全degree2空。
