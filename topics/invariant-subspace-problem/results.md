@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **执行前登记／唯一2+2反向T0整曲线全部八原一元FIRST** — [2026-11-29-unit-four-unique-two-pair-opposite-internal-edges-eight-original-one-variable-first-8542-input.md](notes/2026-11-29-unit-four-unique-two-pair-opposite-internal-edges-eight-original-one-variable-first-8542-input.md)：source46600f98/18868B/SHAa40da635，input4250dce5/11091B/SHA5c0770dc；全64普通乘法商、完整四mean/四P/N以及八式实际分母先成；固定QQ[r]全八序标签返1或字面W^deg(g)普通DAG，保完整d/h/k代数和全部r厚度。仅静态AST，无数学预运行，唯一120s/1GiB/135。
+
 - **执行前登记／λ=−μ全部十二原来源及无新头的八个ρ投影FIRST** — [2026-11-29-three-neighbor-nzero-lambda-minus-mu-whole-twelve-ordinary-projection-first-8542-input.md](notes/2026-11-29-three-neighbor-nzero-lambda-minus-mu-whole-twelve-ordinary-projection-first-8542-input.md)：source808eaf2d/24677B/SHAeb53984a，inputa73c0a03/11325B/SHA4e1f25d4；只用旧Lx线性恢复，真完整四点P/N/mean全部先成。八式普通清幂投影保A=D0；固定QQ(b)[k]全tag及十二原分子/真实den返回。唯一120s/1GiB/135，0预运行，实际回执待。
 
 - **实测／κ0 C51全域FIRST资源中止；已证明必要C41** — [2026-11-29-nzero-kappa-C51-three-complete-fields-resource-abort-and-necessary-C41-8542.md](notes/2026-11-29-nzero-kappa-C51-three-complete-fields-resource-abort-and-necessary-C41-8542.md)：run46314923019/job141509522345，26.848434659秒/−6/RSS1000276KiB，无FINAL；全QQ因子2³·2·2·2³·35乘回，前三域完整14原来源及重数粘合返S，第四仅域内gcd1，第五未到。由实际S=ΣA_i n_i+Bf0³f1f2与旧KoldC51组合，普通必要C41=f3³f4保全部剩余厚度；此运输0新执行、无新系数哈希，旧资源尾冻结。

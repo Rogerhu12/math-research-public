@@ -132,3 +132,9 @@
 - 全部8源作无D逆ρ清幂投影，C的真实原标签回填12实际分子和分母，QQ(b)[k]只消已付支持并保全部b分母及A=D0纤维。
 - 本目标第1次，120秒/1GiB/外135，0数学预执行；D0 C8为另一个完整原输入，不由本次投影预删。
 - 新增课题外workflow invariant-subspace-8542-nzero-lambda-whole-twelve-first.yml，仅触发本题固定源；runner先实际pull和两README差异检查，actual结果待。 前条环境恢复粗记22:17更正为实际回执22:14:55.791530。
+
+2026-11-30 06:17 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- T0反向块内边纯稿已刊3849；本源全64普通乘法商及每个实际四节点、mean、三同点矩与全N零点均先形成，不选根/符号/嵌入。
+- 全部八原分子按固定QQ[r]顺序保完整八标签；最终1或字面W_old^deg(g)由真实短除与完整正幂DAG返回，巨大展开乘子明确未计算。
+- 源46600f98/input4250dce5已读；数学0次，agent仅静态AST。新目标第1次120秒/1GiB/外135，保失败及全部未返回范围。
+- 新增课题外workflow invariant-subspace-8542-two-pair-tzero-eight-first.yml，唯一请求触发本题固定源；实际pull后查两README，actual结果待。

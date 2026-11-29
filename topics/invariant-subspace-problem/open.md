@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-lambda-twelve-first-3851-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Tzero-eight-first-3852-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；单半/U0整闭，2+2全局U单位/J0，T0八元/八一元待FIRST；κ0必要C41保f3³f4与资源尾冻结。新[λ=−μ完整十二来源／八投影FIRST](notes/2026-11-29-three-neighbor-nzero-lambda-minus-mu-whole-twelve-ordinary-projection-first-8542-input.md)：完整四mean、D节点、N(x,0)、五同m节点先成；只除旧4b恢复σ，全部ρ清幂误差由真C=A−3Dρ原组合返回，不倒D；QQ(b)[k]全tag清全部b分母，完整十二实际来源原返，保A=D0及所有b纤维；120s/1GiB/135，actual待。211活动T余图与独立D0 C8继续。
+1. rankH4余211/1⁴；单半/U0整闭，2+2全局U单位/J0；κ0必要C41与冻尾保，λ全12首次已派/D0 C8独立保。新[T0全部八原一元FIRST](notes/2026-11-29-unit-four-unique-two-pair-opposite-internal-edges-eight-original-one-variable-first-8542-input.md)：64普通乘法商、四真mean、同点四P/N、全部8分子/实际den先成；固定QQ[r]八序gcd，唯一1或字面7旧unit乘积的deg(g)幂完整除法DAG，未付g保全根/重数；不泛化为QQ(r)或选d/h/k根，不倒未知Norm，120s/1GiB/135，actual待。211活动T余图继续。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
