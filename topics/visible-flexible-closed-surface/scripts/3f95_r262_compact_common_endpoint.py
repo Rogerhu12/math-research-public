@@ -57,13 +57,13 @@ def endpoint(meta,rawdir):
             raw=(rawdir/name).read_bytes()
         src.check(raw,ids[key],f['bytes'],f['sha256'])
         a=np.frombuffer(gzip.decompress(raw),dtype='<f8').reshape(f['rows'],f['columns'])
-        if previous is not None and previous.tobytes()!=a[0].tobytes():
+        if previous is not None and not np.array_equal(previous,a[0]):
             raise ValueError('Actual original tail adjacency failed')
         previous=a[-1].copy()
         v=a[:,2:2+4*C].reshape(len(a),4,C)
         if pos is None:
             pos=[Q.from_float(float(vv)) for vv in v[0,0]]
-        if not np.isfinite(a).all() or np.any(a[1:,-1]<=0):
+        if not np.isfinite(v).all() or not np.isfinite(a[1:,-1]).all() or np.any(a[1:,-1]<=0):
             raise ValueError('Invalid literal binary64 source')
         (ell,),unit=ref.dyadic_rows(a[1:,-1])
         (F,S),uf=ref.dyadic_rows(v[:,1],v[1:,3])
