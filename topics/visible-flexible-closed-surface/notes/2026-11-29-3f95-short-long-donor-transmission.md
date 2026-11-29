@@ -76,7 +76,7 @@ The actual Cauchy background, including both complete new sleeves, has the stron
 $$ X_{xy}\cdot\nu_{xy}>.1592385138 $$
 for its outward normal. This uses the correlation of the mixed and meridional second-form coefficients. Let $B=(w_+-w_-)/(w_++w_-)$ and let $H$ be their harmonic mean. Then $m=\mu B$, $l=-\mu^2H$, and $H\le Q(1-|B|)$ because $H=\max(w_+,w_-)(1-|B|)$. The Weingarten equation therefore gives $|\nu_s|=\sqrt{l^2+m^2}\le\max(\mu^2Q,\mu)$. With $\phi=\arcsin(f'/k)$ we have $\phi'=\mu^2Q$. From the end of the cubic ramp onwards $\mu Q\ge1$. On the preceding part
 $$
- \int_0^{a+d}\mu\,ds\le \sqrt{.12}a^2/2+\mu_*d <.034912=:\epsilon_0 .
+ \int_0^{a+d}\mu\,ds\le \epsilon_0:=\sqrt{.12}a^2/2+\mu_*d <.034912 .
 $$
 Consequently $\angle(\nu(t),\nu(s))\le\phi(s)-\phi(t)+\epsilon_0$ for $0\le t\le s$. R333 gives $|\nu_z(t)|\le\sin\phi(t)$. Using the Lipschitz bound for cosine gives
 $$
