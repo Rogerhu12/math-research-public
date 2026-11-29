@@ -1,0 +1,34 @@
+{
+  "schema": "R932 initial protected spatial shape certificate v1",
+  "operation": "R932 complete 26 by 26 exact diameter table and whole-body endpoint inertia bound",
+  "seconds": 3600,
+  "upper_corner": [
+    "1/50",
+    "1/250",
+    "3/1000"
+  ],
+  "ordered_count": 676,
+  "domain": {
+    "eta": [
+      "1/200",
+      "1/50"
+    ],
+    "positive_fold": [
+      "1/1000",
+      "1/250"
+    ],
+    "other_fold_ratio": [
+      "1/2",
+      "3/4"
+    ]
+  },
+  "provenance": {
+    "first_official_verification": true,
+    "prior_local_exploratory_scientific_work": true,
+    "prior_official_units_for_this_table": 0,
+    "prior_exploratory_timestamp": "unrecorded",
+    "prior_exploratory_fees": "unrecorded",
+    "original_statement_blob": "5f27ce0fbf3372620037ea19383317e2abc96706"
+  },
+  "complete_bridge_isometry": false
+}

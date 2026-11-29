@@ -387,3 +387,5 @@
 - [R929 — 同一匹配 Enneper 材料上的宽空间过渡、完整嵌入与真实自法球障碍](results/R929-broad-spatial-transitions-on-the-matched-Enneper-material.md)
 
 - [R931 — 正负双模拱及某一真实源点对整个首桥的两法球；90项待首次公开核验](results/R931-alternating-height-arches-and-two-complete-marked-normal-balls.md)
+
+- [R932 — 真有限静帽、完整壳的几何界与所有刚配准的体惯量下界；676项待首证](results/R932-a-visible-fixed-cap-and-an-inertia-bound-for-every-rigid-registration.md)
