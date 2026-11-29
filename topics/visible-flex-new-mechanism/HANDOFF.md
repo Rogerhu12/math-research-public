@@ -38,3 +38,5 @@ R886 final5actualdd202d3c…14178/SHA399917b986ad8588569788cd53e777aa97e34538d83
 R876 fullpositiveC²clock/C³world/fullfiniteallcols, finalreceiver/entryoffline/restactual, rootfullreadpending; waitgenuine105physicalparent. Alllocal/obstacle conclusions are intermediate; keepconstructivewholecap andopenitems moving.
 
 R811 原112保存全部原叶、105新整叶、31785新单元与精确末列钥；完整原生行政源逐项核旧86180对象、所有历史与费用。只接回原件，不重算科学；之后按新39.37GB真实容量续算。
+
+R850 真220终点原文保存；318旧整叶与122新整叶完整保留，0接受、末真实位移列3464:3476未付。新行政源核全部189567旧对象、原文账本和末钥，完整原算子续算另按实盘容量接回。
