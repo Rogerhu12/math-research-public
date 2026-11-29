@@ -79,3 +79,48 @@ def immutable(stage,d,band,geo):
     if not failures:return None
     return dict(worst=max(failures,key=rank),sampled_failures=failures,
                 endpoint_six_jet_difference=discrepancy)
+
+
+def self_test(band,geo):
+    from types import SimpleNamespace
+    u=np.array([0.,.002,.007]);t=np.array([0.,1.]);d=(1.,1.,0.,.25)
+    def local(radius,height):
+        z=np.zeros((3,3,len(u),3));phi=u/radius
+        co,si=np.cos(phi),np.sin(phi)
+        z[0,0]=np.column_stack((1-radius+radius*co,radius*si,np.full(len(u),height)))
+        z[1,0,:,2]=1
+        z[0,1]=np.column_stack((-si,co,np.zeros(len(u))))
+        z[0,2]=np.column_stack((-co/radius,-si/radius,np.zeros(len(u))))
+        return z
+    def fixture(radius):
+        l,r=local(radius,.2),local(radius,.45)
+        port=SimpleNamespace(left=lambda angles:l,right=lambda end,scale,height,angles:r)
+        source={k:np.stack((l[k],r[k])).reshape(-1,3) for k in geo.KEYS}
+        m=SimpleNamespace(t=t,u=u,shape=(2,len(u)),base=source,
+             factors={k:(np.zeros((2,1)),None) for k in geo.KEYS},
+             jets=lambda x,keys:[source[k] for k in keys])
+        return SimpleNamespace(train=m,common=m,ports=port)
+    ok=fixture(.5)
+    if immutable(ok,d,band,geo) is not None:raise AssertionError("Feasible physical ports were rejected")
+    bad=fixture(.10);at=immutable(bad,d,band,geo)
+    if at is None or at["worst"]["criterion"] not in ("abs_k0","abs_k1") or abs(at["worst"]["signed_value"]-10)>1e-11:
+        raise AssertionError(("A genuine unmovable cylinder curvature was lost",at))
+    site=worst_field(band,geo,(bad.train,bad.common),None)
+    if abs(site["signed_value"]-10)>1e-11:raise AssertionError(site)
+    bad.train.factors[2,0][0][0,0]=1.
+    if immutable(bad,d,band,geo) is not None:raise AssertionError("Wrongly excluded a movable endpoint")
+    return dict(feasible_accepted=True,failed_signed_curvature=at["worst"]["signed_value"],
+                true_failed_site=site,movable_endpoint_remains_available=True)
+
+
+if __name__=="__main__":
+    import importlib.util
+    import json
+    from pathlib import Path
+    def load(name):
+        path=Path(__file__).resolve().parent/(name+".py")
+        spec=importlib.util.spec_from_file_location(name,path)
+        value=importlib.util.module_from_spec(spec);spec.loader.exec_module(value)
+        return value
+    print(json.dumps(self_test(load("3f95_short_banded_bridge"),load("3f95_short_geometry_projection")),
+                     allow_nan=False))
