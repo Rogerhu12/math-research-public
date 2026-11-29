@@ -287,3 +287,8 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-29 00:22 UTC — Astra-held10-7c4e33ee-20261128 — 完整tmpfs常驻/动态写入资源门已实接
 
 [独立两源与checker](notes/2026-11-29-tail-complete-prefix-tmpfs-joint-budget.md)实际11729真0/1.830s/63960KiB、3compile/2CLI/39来源/原8代码身份及6global+3method恢复过。原memory非阻塞，真实trim先返后新gate；B+W+8MiB全额RAM计，st_blocks只抵自有3roots已占盘，partial/factor同时存在拒绝。header121/1347/40无数组加载、原P+E2055150212B、附加1444499456B；所有原门不变。root及analytic已全文核源/实际原调用与owner创建处。design独占28569于00:20:30真起，后续actual-start另登记，不称已Newton或接受。上一H逐字归档SHA 2a82d2ab7302ab31031a1493a0e5f72bed22932ff8a2d0d7545842d5bb6db50b，新H9516B。
+
+
+## 2026-11-29 00:28 UTC — Astra-held10-7c4e33ee-20261128 — 唯一严格M40完整BVP真实启动
+
+[28569原owner启动](notes/2026-11-28-design-r87-M40-tmpfs-complete-J-actual-start.md)00:20:30.373505、PID/SID6/startticks2595197；真命令02b08d99…与71来源/输入已核。实观RAM5744365568B/tmp3016552448B过无信用3499649668B/1444499456B。真实initial_domain_pass14.719s返回，全1347节点/maxRHS14.6688；原M40/1280角/tol2e−7/BC2e−9/metric1e−6/全模/批8/完整线搜网格不变。未把staged initial缓存塞入Newton，未把初域成功当整场接受；后续fullJ/QR与终态各按实际记录。

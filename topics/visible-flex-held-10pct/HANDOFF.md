@@ -4,7 +4,7 @@
 
 ## 1. 授权、规则与实际拉取
 
-- 最近实际pull后双README已读锚 `62fa557caafc9d0fd4a2bc184d526ba67e9de1b4`（2026-11-29 00:22 UTC）。
+- 最近实际pull后双README已读锚 `786bfb64c14e45b5c217bea2cc748b2804b87190`（2026-11-29 00:28 UTC）。
 - 私库00:11:46真pull已读 `e0f3178d4e937aafc7d206abd437b733acf607f0`，全部28次pull双README空diff；QUEUE更新本会话/2026-11-29进行中已push `e206633fa2411cbf93c87c35abe7e6f95d762540`。最迟01:11 UTC再pull。
 - 每条结论push前pull/rebase核双README；变化只读diff立即执行并记锚。两库至少每小时pull；NFF立即rebase/push至成功、不force。PAT只CLI。H<10KB、单MD<100KB、课题<200MB；§15所有科学/证书数组不进Git/Release；§12不另设审批或重复门；§16新agent显式gpt-6.2-astra/ultra/forknone。API403后不换端点规避，正常CLI Git。
 - 完成须同一完整g/参数/t域的连通闭C²嵌入连续族：H有内点且径≥.2D、整像held≥.1D不对齐、全E3 δE>0、全时reach≥.03D、全域全时metric≤1e−6；空间/频率/时间精化到机器或求解容差，多个t小网格与严格存在差距说明，然后提高比例。有限pair/λ<1/条件预算不冒完成。
@@ -21,7 +21,7 @@
 
 **[M40完整初猜/六jet新真返](notes/2026-11-28-design-r87-M40-staged-complete-lift-actual.md)，已供当前严格BVP。** [完整入口两阶段](notes/2026-11-28-design-r87-complete-initial-stages-actual.md)：old TTY24603于23:49:13.126220真join0/owned0，完整I97/J97×32；new47574于23:50:47.744079真join0/owned0，完整I121/J121×40。两者都用真实目标M40 port，各自实际原Lift.initial，完整p/pscale/J/原unlifted诊断保留，非截断补零初值。唯一full-transfer51256于23:52:21.463133真join0/owned0，峰244396KiB；原102径向参考×3872角点的全部六jet门过，最大5.551392671943392e−15<原1e−7、rho差0。原1347节点/physical PPoly/系数1全lift保全；initial SHA d63168e59b7a5230d61c626e2f9a0adadc02193ec598491ec1fba5fd77be81d5，transfer054546e2…；out `held10-design-work/R87-strict-lambda256-M40-staged-complete-lift-20261128/complete-transfer`；仍未接受初猜。design独占主数值，root不另启场。
 
-**当前唯一严格M40全J主进程TTY28569**：00:20:30.373505 UTC由原owner_v4真启动，command02b08d9925399db5f1759482be9f74ae93296ca2d61da2681cd690bfaf02fea4，71来源/输入绑定；out `/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40`。启动实观RAM5744365568B/tmp free3016552448B，过无信用RAM3499649668B/盘1444499456B；原全门不变，还未宣称Newton或接受。
+**[当前唯一严格M40全J主进程TTY28569](notes/2026-11-28-design-r87-M40-tmpfs-complete-J-actual-start.md)**：00:20:30.373505 UTC由原owner_v4真启动，command02b08d9925399db5f1759482be9f74ae93296ca2d61da2681cd690bfaf02fea4，71来源/输入绑定；out `/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40`。启动实观RAM5744365568B/tmp free3016552448B，过无信用RAM3499649668B/盘1444499456B；原全门不变；初域14.719s已真返、1347节点/maxRHS14.66882526739651。后续Newton/终态另登记，未晋级接受锚。
 
 23:26环境断开、23:35:40真实恢复，原文件保全。旧39379自身真终态未知、observer原目录未出现；23:40:48原nonce撤销请求52727695…已封未来科学spawn，新两阶段后已完成全lift。原shared-b未知终态及所有失败原记录保全，详上一H。
 
