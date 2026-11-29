@@ -6,6 +6,8 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[统一全部部分积分核](notes/2026-11-29-analytic-all-partial-lagrange-integral-peano-bound.md)：77101/71b7d2真0/33.15248s/17800KiB；12字面节点的准确积分Lagrange权全矩0..11系数恒等。832完整(τ,v) Bernstein矩形含全部节点/对角、52条带积分给sup_τ∫|K6|≤4.25156984e−10；τ为积分上限非族时间。真实panel误差h^7 C* M6，可消费现有576点/全部41列，零旧点/原闭端核/模型重算。完整source/全阶proof、analytic独立只读一致；position/center责任仍另付。
+
 [M40真实终态](notes/2026-11-29-design-r87-strict-M40-inner-converged-metric-failed.md)：30122 cde615工具/child0真join，1498.713s/1741148KiB。1579点原strict RMS1.9916984393790988e−7与physicalBC9.444048874635187e−13过，但原全metric1.2172887152626452e−6失败且accepted_original真拒。两factor/五solve/三Newton，完整新J不省；主bin随M32的96到M40的120，不声称全因或速率。保存run/raw/physical，最高accepted仍.128。唯一1746新M48原完整port已03:19:07真实起动，同λ继续全升模，不拿本场作accepted锚。
 
 [原实际M40累计角和β的严格全列后验界](notes/2026-11-29-analytic-M40-inverse-average-48-original-tables.md)：e0ceaa真实0/263.257s/33012KiB，新48片576点全41列，不重旧288；父24完整D6范围复用，半宽六矩全部重算。原25行omega逐列最大Frob≤7.92583301978e−7、beta≤3.56698294466e−6，geometry分别7.5425342448e−14/3.38129078073e−13。全实际source/rule/p/table字节绑定并付literal网格collar、真π分母，不假libm；只f953初始p及offset坐标，绝对u/position/center/新query未付。root全文审源/证明/实际报告。
@@ -38,7 +40,7 @@
 
 [完整CSR迁移与旧临时副本真实退休](notes/2026-11-29-design-r87-M40-complete-CSR-ext4-relocation-observed.md)：41928真取消join4无数值child；62012于01:53:58.955452真join0，完整630231040B全SHA及三有效数组SHA核同。92950 metadata真0，69695于02:01:52.851494仅退休原tmpfs bin；全新副本、旧candidate/layout/owner/科学状态保留。root与tail均完整读两helper及其真实join/身份链；没有矩阵算术或接受晋级。
 
-**最新实际输入**：30122已真实join0/remaining0，1579点strict RMS/physicalBC过，但全metric1.2172887152626452e−6失败、原accepted_original真拒；最高accepted仍λ=.128。唯一1746于03:19:07实际启动原完整M48 port；继续同λ=.256完整升模/全lift/原BVP门，不使用metric失败场作accepted割线锚。
+**最新实际输入**：30122真join0但全metric1.2172887152626452e−6失败，最高accepted仍λ=.128。M48首port1746真实join1，因N512未满足原N>4M×3，尚无M48 BVP；按原while倍增规则准备新N1024完整port，同λ=.256继续全port/全六jet lift/原严格门，未接受场仅作明确升模初猜。
 
 [完整积分后继来源准备](notes/2026-11-28-design-r87-complete-integral-followup-prepared.md)两新源实际compile/help0：485e只观察原initial现有调用，不添求值；ef4906在原b231/lifetime/full-J首次core前接eef64，原RHS/J批8与全变量/门保持。该记录当时39379为唯一等待器，未spawn不冒升模成功；现真实全lift已由后继完成，39379撤销见最新状态。
 

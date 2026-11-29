@@ -1,0 +1,74 @@
+{
+  "schema": "complete-all-partial-lagrange-C6-reference-execution-receipt-v1",
+  "source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/partial_integral_lagrange_peano.py",
+    "sha256": "9f5e212512fb8b2127dece4c44b7d0e8337781c306e0a3cab6355bf3da33937b",
+    "bytes": 14827
+  },
+  "actual_tool_session": 77101,
+  "actual_terminal_tool_chunk": "71b7d2",
+  "actual_exit_code": 0,
+  "seconds": 33.15247741799976,
+  "maximum_rss_KiB": 17800,
+  "actual_capture": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-recovery-20261129-a/actual-binary-core-rule.json",
+    "sha256": "fcb02c86cfdf385047b7276ddde2f2543e20e1e267a8e7d364d0fbc1799e5768",
+    "bytes": 7453
+  },
+  "paid_literal_rule_binding": {
+    "path": "/tmp/held10-analytic-7c4e33ee17de-20261129/actual-M40-binary-Gauss12-reference-binding-a/report.json",
+    "sha256": "047b79a934de7c638afc470f31f343fc8d2c8729215105a478917a8bae909a15",
+    "bytes": 10883
+  },
+  "partial_endpoint_variable_is_not_surface_family_time": true,
+  "time_cells": 16,
+  "node_interval_subdivisions": 4,
+  "v_slabs": 52,
+  "complete_rectangles": 832,
+  "uniform_L1_kernel_upper": {
+    "upper_exact": "53144623/125000000000000000",
+    "display": 4.25156984e-10
+  },
+  "full_square_kernel_upper": {
+    "upper_exact": "577066577/500000000000000000",
+    "display": 1.154133154e-09
+  },
+  "complete_external_report": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/partial-integral-reference-kernel-20261129-a/report.json",
+    "sha256": "243d33c9c10917850e9bc1b075e22af929be9312db61cca6458275731418cc0e",
+    "bytes": 86696
+  },
+  "complete_reference_operator": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/partial-integral-reference-kernel-20261129-a/exact-reference-operator.json",
+    "sha256": "0b5ab346677dd926375e53e1ed28e74a7865da7ae3369360c948152b475d6096",
+    "bytes": 52432
+  },
+  "complete_rectangle_hulls": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/partial-integral-reference-kernel-20261129-a/complete-kernel-rectangle-hulls.jsonl.gz",
+    "sha256": "2740b3bd783dc34727d7198aeddb647e3cf2a420dbd63be7d157e0943a8479e7",
+    "bytes": 552609,
+    "uncompressed_sha256": "dc6689caa8320c72bb7992aeab41e22570c591616838d257fefc4dbbc5991bdc",
+    "uncompressed_bytes": 2038288,
+    "rows": 832,
+    "full_decompression_hash_verified": true
+  },
+  "new_exact_moment_polynomial_identities_degrees": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "old_ideal_or_binary_closed_kernel_recomputed": false,
+  "old_material_rule_points_recomputed": false,
+  "actual_material_core_field_or_Jacobian_calls": 0,
+  "actual_position_or_center_error_paid": false,
+  "README_completion_claimed": false
+}

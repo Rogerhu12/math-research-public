@@ -503,3 +503,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 03:21 UTC — Astra-held10-7c4e33ee-20261128 — M40严格内层过、完整metric失败的真实终态
 
 [M40真实终态](notes/2026-11-29-design-r87-strict-M40-inner-converged-metric-failed.md)：30122 cde615工具/child0真join，1498.713s/1741148KiB。1579点原strict RMS1.9916984393790988e−7与physicalBC9.444048874635187e−13过，但原全metric1.2172887152626452e−6失败且accepted_original真拒。两factor/五solve/三Newton，完整新J不省；主bin随M32的96到M40的120，不声称全因或速率。保存run/raw/physical，最高accepted仍.128。唯一1746新M48原完整port已03:19:07真实起动，同λ继续全升模，不拿本场作accepted锚。
+
+
+## 2026-11-29 03:24 UTC — Astra-held10-7c4e33ee-20261128 — 全部部分积分的统一严格参考核
+
+[统一全部部分积分核](notes/2026-11-29-analytic-all-partial-lagrange-integral-peano-bound.md)：77101/71b7d2真0/33.15248s/17800KiB；12字面节点的准确积分Lagrange权全矩0..11系数恒等。832完整(τ,v) Bernstein矩形含全部节点/对角、52条带积分给sup_τ∫|K6|≤4.25156984e−10；τ为积分上限非族时间。真实panel误差h^7 C* M6，可消费现有576点/全部41列，零旧点/原闭端核/模型重算。完整source/全阶proof、analytic独立只读一致；position/center责任仍另付。
