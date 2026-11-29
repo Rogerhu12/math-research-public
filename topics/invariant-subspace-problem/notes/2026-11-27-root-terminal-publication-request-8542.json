@@ -1,19 +1,23 @@
 {
-  "message": "ISP: prove original full-NP two-head cover and retain the exact CNP-C7 exceptional head",
-  "parentCommit": "a1129c5f035a90c2c154734a68a370bf44a6f3bf",
+  "message": "ISP: register unique new CNP C7 ten-source input and execute pinned first run",
+  "parentCommit": "87e8ae056dc5527f3ffdc35832b5de4662bd9eb2",
   "rulesGitBlobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
   },
   "allowedPaths": [
-    "topics/invariant-subspace-problem/results/R150-appendix-unit211-W-b0-f-zero-complete-NP-two-sigma-heads-original-cover-and-CNP-C7-exceptional-head.md",
-    "topics/invariant-subspace-problem/notes/HANDOFF-before-NP-two-head-cover-3125-8542.md",
-    "topics/invariant-subspace-problem/notes/open-before-NP-two-head-cover-3125-8542.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-unit211-W-b0-f-zero-full-CNP-C7-four-same-lambda-scalars-and-e-fields-8542.py",
+    "topics/invariant-subspace-problem/notes/2026-11-29-unit211-W-b0-f-zero-full-CNP-C7-four-same-lambda-scalars-and-e-fields-8542-input.md",
+    ".github/workflows/invariant-subspace-8542-w-f0-cnp-c7-first-original.yml",
+    "topics/invariant-subspace-problem/notes/HANDOFF-before-CNP-C7-first-input-3130-8542.md",
+    "topics/invariant-subspace-problem/notes/open-before-CNP-C7-first-input-3130-8542.md",
     "topics/invariant-subspace-problem/HANDOFF.md",
     "topics/invariant-subspace-problem/open.md",
     "topics/invariant-subspace-problem/results.md",
     "topics/invariant-subspace-problem/log.md",
     "topics/invariant-subspace-problem/notes/2026-11-27-root-terminal-publication-request-8542.json"
   ],
-  "dispatchWorkflows": []
+  "dispatchWorkflows": [
+    "invariant-subspace-8542-w-f0-cnp-c7-first-original.yml"
+  ]
 }
