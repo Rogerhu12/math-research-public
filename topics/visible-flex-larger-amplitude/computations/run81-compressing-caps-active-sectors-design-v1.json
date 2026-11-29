@@ -1,0 +1,1070 @@
+{
+ "schema": "r846-original-four-foot-sector-control-and-entire-sphere-v1",
+ "modes": [
+  "standard-forward",
+  "standard-reverse",
+  "enriched-forward",
+  "enriched-reverse"
+ ],
+ "levels": [
+  0,
+  1,
+  2
+ ],
+ "logical_reports": [
+  "center",
+  "stress",
+  "transfer",
+  "stage",
+  "meshes"
+ ],
+ "reports_per_mode": 15,
+ "python_module_roots": [
+  "topics/visible-flex-larger-amplitude/scripts/resume_20261126",
+  "topics/visible-flex-larger-amplitude/scripts/resume_20261128"
+ ],
+ "finite_conclusion_paths": {
+  "center": {
+   "native_cap_amplitude": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "cap_amplitude"
+    ],
+    "reduce": "max"
+   },
+   "native_cap_plateau_half_gap": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "cap_plateau_half_gap"
+    ],
+    "reduce": "max"
+   },
+   "native_cap_longitudinal_offset": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "cap_longitudinal_offset"
+    ],
+    "reduce": "max_abs"
+   },
+   "native_clock_shift": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "clock_shift"
+    ],
+    "reduce": "max"
+   },
+   "native_clock_horizontal_error": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "clock_horizontal_error"
+    ],
+    "reduce": "max_abs"
+   },
+   "native_true_two_caps_closure": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "true_two_caps_closure"
+    ],
+    "reduce": "max"
+   },
+   "native_central_angular_position": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "central_angular_position"
+    ],
+    "reduce": "max"
+   },
+   "native_central_angular_frame": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "central_angular_frame"
+    ],
+    "reduce": "max"
+   },
+   "native_cap_min_projected_graph_speeds_0": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "cap_min_projected_graph_speeds",
+     0
+    ],
+    "reduce": "min"
+   },
+   "native_both_actual_outer_cap_poses_0_position": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "both_actual_outer_cap_poses",
+     0,
+     "position"
+    ],
+    "reduce": "max"
+   },
+   "native_both_actual_outer_cap_poses_0_rotation": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "both_actual_outer_cap_poses",
+     0,
+     "rotation"
+    ],
+    "reduce": "max"
+   },
+   "native_both_actual_outer_cap_poses_0_second_jet": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "both_actual_outer_cap_poses",
+     0,
+     "second_jet"
+    ],
+    "reduce": "max"
+   },
+   "native_cap_min_projected_graph_speeds_1": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "cap_min_projected_graph_speeds",
+     1
+    ],
+    "reduce": "min"
+   },
+   "native_both_actual_outer_cap_poses_1_position": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "both_actual_outer_cap_poses",
+     1,
+     "position"
+    ],
+    "reduce": "max"
+   },
+   "native_both_actual_outer_cap_poses_1_rotation": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "both_actual_outer_cap_poses",
+     1,
+     "rotation"
+    ],
+    "reduce": "max"
+   },
+   "native_both_actual_outer_cap_poses_1_second_jet": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "both_actual_outer_cap_poses",
+     1,
+     "second_jet"
+    ],
+    "reduce": "max"
+   },
+   "doubled_cap_amplitude": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "cap_amplitude"
+    ],
+    "reduce": "max"
+   },
+   "doubled_cap_plateau_half_gap": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "cap_plateau_half_gap"
+    ],
+    "reduce": "max"
+   },
+   "doubled_cap_longitudinal_offset": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "cap_longitudinal_offset"
+    ],
+    "reduce": "max_abs"
+   },
+   "doubled_clock_shift": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "clock_shift"
+    ],
+    "reduce": "max"
+   },
+   "doubled_clock_horizontal_error": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "clock_horizontal_error"
+    ],
+    "reduce": "max_abs"
+   },
+   "doubled_true_two_caps_closure": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "true_two_caps_closure"
+    ],
+    "reduce": "max"
+   },
+   "doubled_central_angular_position": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "central_angular_position"
+    ],
+    "reduce": "max"
+   },
+   "doubled_central_angular_frame": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "central_angular_frame"
+    ],
+    "reduce": "max"
+   },
+   "doubled_cap_min_projected_graph_speeds_0": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "cap_min_projected_graph_speeds",
+     0
+    ],
+    "reduce": "min"
+   },
+   "doubled_both_actual_outer_cap_poses_0_position": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "both_actual_outer_cap_poses",
+     0,
+     "position"
+    ],
+    "reduce": "max"
+   },
+   "doubled_both_actual_outer_cap_poses_0_rotation": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "both_actual_outer_cap_poses",
+     0,
+     "rotation"
+    ],
+    "reduce": "max"
+   },
+   "doubled_both_actual_outer_cap_poses_0_second_jet": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "both_actual_outer_cap_poses",
+     0,
+     "second_jet"
+    ],
+    "reduce": "max"
+   },
+   "doubled_cap_min_projected_graph_speeds_1": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "cap_min_projected_graph_speeds",
+     1
+    ],
+    "reduce": "min"
+   },
+   "doubled_both_actual_outer_cap_poses_1_position": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "both_actual_outer_cap_poses",
+     1,
+     "position"
+    ],
+    "reduce": "max"
+   },
+   "doubled_both_actual_outer_cap_poses_1_rotation": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "both_actual_outer_cap_poses",
+     1,
+     "rotation"
+    ],
+    "reduce": "max"
+   },
+   "doubled_both_actual_outer_cap_poses_1_second_jet": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "both_actual_outer_cap_poses",
+     1,
+     "second_jet"
+    ],
+    "reduce": "max"
+   }
+  },
+  "stress": {
+   "native_strong_codazzi_increment_max_0": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "strong_codazzi_increment_max",
+     0
+    ],
+    "reduce": "max"
+   },
+   "native_strong_codazzi_increment_max_1": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "strong_codazzi_increment_max",
+     1
+    ],
+    "reduce": "max"
+   },
+   "native_active_sites": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "active_sites"
+    ],
+    "reduce": "max"
+   },
+   "native_exactly_prescribed_sites": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "exactly_prescribed_sites"
+    ],
+    "reduce": "max"
+   },
+   "native_actual_gauss_max": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "actual_gauss_max"
+    ],
+    "reduce": "max"
+   },
+   "native_unsolved_sites_raw_gauss": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "unsolved_sites_raw_gauss"
+    ],
+    "reduce": "max"
+   },
+   "native_initial_analytic_vs_spatial_gauss": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "initial_analytic_vs_spatial_gauss"
+    ],
+    "reduce": "max"
+   },
+   "native_raw_max_principal": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "raw_max_principal"
+    ],
+    "reduce": "max"
+   },
+   "native_negative_K_sites": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "negative_K_sites"
+    ],
+    "reduce": "max"
+   },
+   "native_positive_K_sites": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "positive_K_sites"
+    ],
+    "reduce": "max"
+   },
+   "native_zero_K_sites": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "zero_K_sites"
+    ],
+    "reduce": "max"
+   },
+   "doubled_strong_codazzi_increment_max_0": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "strong_codazzi_increment_max",
+     0
+    ],
+    "reduce": "max"
+   },
+   "doubled_strong_codazzi_increment_max_1": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "strong_codazzi_increment_max",
+     1
+    ],
+    "reduce": "max"
+   },
+   "doubled_active_sites": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "active_sites"
+    ],
+    "reduce": "max"
+   },
+   "doubled_exactly_prescribed_sites": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "exactly_prescribed_sites"
+    ],
+    "reduce": "max"
+   },
+   "doubled_actual_gauss_max": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "actual_gauss_max"
+    ],
+    "reduce": "max"
+   },
+   "doubled_unsolved_sites_raw_gauss": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "unsolved_sites_raw_gauss"
+    ],
+    "reduce": "max"
+   },
+   "doubled_initial_analytic_vs_spatial_gauss": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "initial_analytic_vs_spatial_gauss"
+    ],
+    "reduce": "max"
+   },
+   "doubled_raw_max_principal": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "raw_max_principal"
+    ],
+    "reduce": "max"
+   },
+   "doubled_negative_K_sites": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "negative_K_sites"
+    ],
+    "reduce": "max"
+   },
+   "doubled_positive_K_sites": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "positive_K_sites"
+    ],
+    "reduce": "max"
+   },
+   "doubled_zero_K_sites": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "zero_K_sites"
+    ],
+    "reduce": "max"
+   }
+  },
+  "transfer": {
+   "native_lower_upper_raw_end_position_0": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "lower_upper_raw_end_position",
+     0
+    ],
+    "reduce": "max"
+   },
+   "native_lower_upper_raw_end_frame_0": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "lower_upper_raw_end_frame",
+     0
+    ],
+    "reduce": "max"
+   },
+   "native_lower_upper_raw_end_second_jet_0": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "lower_upper_raw_end_second_jet",
+     0
+    ],
+    "reduce": "max"
+   },
+   "native_lower_upper_raw_end_position_1": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "lower_upper_raw_end_position",
+     1
+    ],
+    "reduce": "max"
+   },
+   "native_lower_upper_raw_end_frame_1": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "lower_upper_raw_end_frame",
+     1
+    ],
+    "reduce": "max"
+   },
+   "native_lower_upper_raw_end_second_jet_1": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "lower_upper_raw_end_second_jet",
+     1
+    ],
+    "reduce": "max"
+   },
+   "native_period_rotation": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "period_rotation"
+    ],
+    "reduce": "max"
+   },
+   "native_period_translation": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "period_translation"
+    ],
+    "reduce": "max"
+   },
+   "native_angular_rotation": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "angular_rotation"
+    ],
+    "reduce": "max"
+   },
+   "native_angular_position": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "angular_position"
+    ],
+    "reduce": "max"
+   },
+   "native_sewing_position_first_second_0": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "sewing_position_first_second",
+     0
+    ],
+    "reduce": "max"
+   },
+   "native_sewing_position_first_second_1": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "sewing_position_first_second",
+     1
+    ],
+    "reduce": "max"
+   },
+   "native_sewing_position_first_second_2": {
+    "rows": "rows",
+    "value": [
+     "native",
+     "sewing_position_first_second",
+     2
+    ],
+    "reduce": "max"
+   },
+   "doubled_lower_upper_raw_end_position_0": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "lower_upper_raw_end_position",
+     0
+    ],
+    "reduce": "max"
+   },
+   "doubled_lower_upper_raw_end_frame_0": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "lower_upper_raw_end_frame",
+     0
+    ],
+    "reduce": "max"
+   },
+   "doubled_lower_upper_raw_end_second_jet_0": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "lower_upper_raw_end_second_jet",
+     0
+    ],
+    "reduce": "max"
+   },
+   "doubled_lower_upper_raw_end_position_1": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "lower_upper_raw_end_position",
+     1
+    ],
+    "reduce": "max"
+   },
+   "doubled_lower_upper_raw_end_frame_1": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "lower_upper_raw_end_frame",
+     1
+    ],
+    "reduce": "max"
+   },
+   "doubled_lower_upper_raw_end_second_jet_1": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "lower_upper_raw_end_second_jet",
+     1
+    ],
+    "reduce": "max"
+   },
+   "doubled_period_rotation": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "period_rotation"
+    ],
+    "reduce": "max"
+   },
+   "doubled_period_translation": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "period_translation"
+    ],
+    "reduce": "max"
+   },
+   "doubled_angular_rotation": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "angular_rotation"
+    ],
+    "reduce": "max"
+   },
+   "doubled_angular_position": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "angular_position"
+    ],
+    "reduce": "max"
+   },
+   "doubled_sewing_position_first_second_0": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "sewing_position_first_second",
+     0
+    ],
+    "reduce": "max"
+   },
+   "doubled_sewing_position_first_second_1": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "sewing_position_first_second",
+     1
+    ],
+    "reduce": "max"
+   },
+   "doubled_sewing_position_first_second_2": {
+    "rows": "rows",
+    "value": [
+     "doubled",
+     "sewing_position_first_second",
+     2
+    ],
+    "reduce": "max"
+   }
+  },
+  "stage": {
+   "max_gram": {
+    "rows": "rows",
+    "value": [
+     "metrics",
+     "max_relative_gram"
+    ],
+    "reduce": "max"
+   },
+   "max_curvature": {
+    "rows": "rows",
+    "value": [
+     "metrics",
+     "max_principal_abs"
+    ],
+    "reduce": "max"
+   },
+   "max_tested_inverse_radius": {
+    "rows": "rows",
+    "value": [
+     "pairs",
+     "max_inverse_radius_tested"
+    ],
+    "reduce": "max"
+   },
+   "normal_ball_test_radius": {
+    "rows": "rows",
+    "value": [
+     "pairs",
+     "test_radius"
+    ],
+    "reduce": "max"
+   },
+   "max_fixed_cap_witness_world_y_lower": {
+    "rows": "rows",
+    "value": [
+     "held",
+     "fixed_cap_witness_minus_initial_Y"
+    ],
+    "reduce": "max"
+   },
+   "max_cauchy_sixjet": {
+    "rows": "rows",
+    "value": [
+     "metrics",
+     "max_cauchy_jet_mismatch"
+    ],
+    "reduce": "max"
+   },
+   "maximum_violations": {
+    "rows": "rows",
+    "value": [
+     "pairs",
+     "violations"
+    ],
+    "reduce": "max"
+   },
+   "max_readme_ball_overlap": {
+    "rows": "rows",
+    "value": [
+     "metrics",
+     "max_readme_ball_overlap"
+    ],
+    "reduce": "max"
+   },
+   "max_readme_tangent_ball_intrusion": {
+    "rows": "rows",
+    "value": [
+     "metrics",
+     "max_readme_tangent_ball_intrusion"
+    ],
+    "reduce": "max"
+   },
+   "max_readme_principal_excess": {
+    "rows": "rows",
+    "value": [
+     "metrics",
+     "max_readme_principal_excess"
+    ],
+    "reduce": "max"
+   },
+   "registered_readme_radius": {
+    "rows": "rows",
+    "value": [
+     "readme_reach",
+     "radius"
+    ],
+    "reduce": "max"
+   },
+   "registered_readme_point_count": {
+    "rows": "rows",
+    "value": [
+     "readme_reach",
+     "point_count"
+    ],
+    "reduce": "max"
+   },
+   "registered_readme_degenerate_normals": {
+    "rows": "rows",
+    "value": [
+     "readme_reach",
+     "degenerate_normals"
+    ],
+    "reduce": "max"
+   },
+   "registered_outer_to_inner_max_intrusion": {
+    "rows": "rows",
+    "value": [
+     "readme_reach",
+     "outer_to_inner",
+     "max_intrusion"
+    ],
+    "reduce": "max"
+   },
+   "registered_outer_to_inner_strict_overlaps_above_1e-11": {
+    "rows": "rows",
+    "value": [
+     "readme_reach",
+     "outer_to_inner",
+     "strict_overlaps_above_1e-11"
+    ],
+    "reduce": "max"
+   },
+   "registered_inner_to_outer_max_intrusion": {
+    "rows": "rows",
+    "value": [
+     "readme_reach",
+     "inner_to_outer",
+     "max_intrusion"
+    ],
+    "reduce": "max"
+   },
+   "registered_inner_to_outer_strict_overlaps_above_1e-11": {
+    "rows": "rows",
+    "value": [
+     "readme_reach",
+     "inner_to_outer",
+     "strict_overlaps_above_1e-11"
+    ],
+    "reduce": "max"
+   },
+   "registered_outer_to_surface_max_intrusion": {
+    "rows": "rows",
+    "value": [
+     "readme_reach",
+     "outer_to_surface",
+     "max_intrusion"
+    ],
+    "reduce": "max"
+   },
+   "registered_outer_to_surface_strict_overlaps_above_1e-11": {
+    "rows": "rows",
+    "value": [
+     "readme_reach",
+     "outer_to_surface",
+     "strict_overlaps_above_1e-11"
+    ],
+    "reduce": "max"
+   },
+   "registered_inner_to_surface_max_intrusion": {
+    "rows": "rows",
+    "value": [
+     "readme_reach",
+     "inner_to_surface",
+     "max_intrusion"
+    ],
+    "reduce": "max"
+   },
+   "registered_inner_to_surface_strict_overlaps_above_1e-11": {
+    "rows": "rows",
+    "value": [
+     "readme_reach",
+     "inner_to_surface",
+     "strict_overlaps_above_1e-11"
+    ],
+    "reduce": "max"
+   },
+   "max_readme_intrinsic_chord_arc_deficit": {
+    "rows": "rows",
+    "value": [
+     "metrics",
+     "max_readme_intrinsic_chord_arc_deficit"
+    ],
+    "reduce": "max"
+   },
+   "maximum_actual_chord_arc_violations": {
+    "rows": "rows",
+    "value": [
+     "readme_reach",
+     "intrinsic_chord_arc",
+     "ordered_violations_above_1e-11"
+    ],
+    "reduce": "max"
+   },
+   "whole_image_phase_to_initial_discrete_Hausdorff": {
+    "rows": "rows",
+    "value": [
+     "whole_image",
+     "phase_to_initial_discrete_Hausdorff"
+    ],
+    "reduce": "max"
+   },
+   "whole_image_initial_to_phase_discrete_Hausdorff": {
+    "rows": "rows",
+    "value": [
+     "whole_image",
+     "initial_to_phase_discrete_Hausdorff"
+    ],
+    "reduce": "max"
+   },
+   "whole_image_max_material_displacement": {
+    "rows": "rows",
+    "value": [
+     "whole_image",
+     "max_material_displacement"
+    ],
+    "reduce": "max"
+   },
+   "whole_image_grip_max_displacement": {
+    "rows": "rows",
+    "value": [
+     "whole_image",
+     "grip_max_displacement"
+    ],
+    "reduce": "max"
+   },
+   "whole_image_full_lobe_pose_error": {
+    "rows": "rows",
+    "value": [
+     "whole_image",
+     "full_lobe_pose_error"
+    ],
+    "reduce": "max"
+   },
+   "whole_image_paid_plateau_max_relative_gram": {
+    "rows": "rows",
+    "value": [
+     "whole_image",
+     "paid_plateau_max_relative_gram"
+    ],
+    "reduce": "max"
+   },
+   "whole_image_left_corridor_support_minus_whole_initial_maxY": {
+    "rows": "rows",
+    "value": [
+     "whole_image",
+     "left_corridor_support_minus_whole_initial_maxY"
+    ],
+    "reduce": "max"
+   }
+  },
+  "meshes": {
+   "maximum_non_two_incidence_edges": {
+    "rows": "rows",
+    "value": [
+     "non_two_incidence_edges"
+    ],
+    "reduce": "max"
+   },
+   "minimum_triangle_area": {
+    "rows": "rows",
+    "value": [
+     "minimum_face_area"
+    ],
+    "reduce": "min"
+   }
+  }
+ },
+ "original_level_columns": [
+  "gauss",
+  "angular",
+  "radial_each_subband",
+  "base_Fourier",
+  "base_radial_Chebyshev",
+  "enriched_extra_Fourier",
+  "enriched_extra_radial",
+  "each_cap_angular",
+  "each_cap_radial_steps",
+  "joint_GN_rounds",
+  "joint_subspace_directions",
+  "phase_intervals"
+ ],
+ "original_level_rows": [
+  [
+   14,
+   64,
+   10,
+   3,
+   6,
+   2,
+   2,
+   7,
+   8,
+   6,
+   8,
+   6
+  ],
+  [
+   22,
+   104,
+   17,
+   5,
+   9,
+   3,
+   3,
+   9,
+   12,
+   9,
+   12,
+   12
+  ],
+  [
+   32,
+   152,
+   26,
+   8,
+   12,
+   4,
+   4,
+   13,
+   16,
+   13,
+   16,
+   24
+  ]
+ ],
+ "original_phase_counts_with_midpoints": [
+  13,
+  25,
+  49
+ ],
+ "original_solved_phase_counts": [
+  7,
+  13,
+  25
+ ],
+ "meshes_per_level": 5,
+ "actual_phase_interval": [
+  0,
+  0.9
+ ],
+ "fixed_swing_angle": 0.56,
+ "five_mesh_phase_indices_per_level": "0, N/2, N, 3N/2, 2N on the 2N+1 audit grid at phases .9*h/(2*N).",
+ "original_active_block_description": "Fit the whole R846 reference sphere including both compressing caps, the exact formed plateau sectors, and all remaining angular sectors. The four independent frequency and continuation choices solve the complete three physical levels. Each measured native and doubled field includes both outer cap poses, twenty-four actual cap Cauchy transfers, twenty-four terminal position/frame/second-jet measurements and the full sewn thirteen-chart geometry.",
+ "whole_return": "At every audit phase, read all actual twenty-four cap continuations and all twelve-by-two marked ends on both grids, preserving each report as an original whole SHA and the worst finite outcomes with their material labels. Keep all sixty original logical reports and sixty original five-per-level complete mesh identities.",
+ "boundaries": "The bound original R846 solver uses R846_SOURCE_COMMIT and R846_RULES_COMMIT on its public runner. All four scientific processes start from the new reference metric and the original sources and never require coordinates from a previous job.",
+ "solver_sha256": "56d0078e9755fc762695613d6ab6a36b48c14bcbe9b818cb8bb1b94e7727f875"
+}

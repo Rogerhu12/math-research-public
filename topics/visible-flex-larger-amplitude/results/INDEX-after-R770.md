@@ -462,3 +462,7 @@
 ## Run79：全角谱与三个真实非线性端约束
 
 [完整源参任务](../notes/2026-11-29-run79-complete-angular-spectrum-and-true-endpoint-restoration.md)：15科学输入保原18stage、三冻结独立精化及三69相7网；4N+1完整角谱与五控制对三个真实约束的有限非线性恢复，实际秩亏/失败不抹去。
+
+## Run81：新压缩双帽的全角度闭球求解
+
+[完整源参任务](../notes/2026-11-29-run81-new-compressing-caps-and-all-remaining-angular-sectors.md)：R846新初g，33科学输入/四独立完整分支；全13图册、24真帽CK与24真端位姿/二jet，原60报告60整网及13/25/49相位全部保留。代数Gauss/曲率界不冒缝合物理Gram或全reach。
