@@ -1,0 +1,9 @@
+{
+  "purpose": "Recover only the original R329 M15 physical PVA port, bind every historical array and its complete port SHA before printing 54 physical binary64 parameters in the scientific log",
+  "session": "Astra-visible-flex-3f95e8ce-20261129",
+  "version": 1,
+  "driver": "3f95_r329_m15_port_replay.py",
+  "driver_sha256": "46cf84d50ab85054e3df6131396ae45676bcd7c11370d1124799a2ed2396a3b6",
+  "expected_port": "648b98fba148a52242d23a42d2fd5179c25f5287e8e35c45e3f282e130bfea65",
+  "artifacts": false
+}
