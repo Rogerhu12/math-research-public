@@ -108,6 +108,8 @@ def independent(design,ports,d,space,x):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
+    replay=module(Path(__file__).resolve().parent/"3f95_short_arc_frozen_ports.py")
+    replay.arguments(p)
     for arg in ("baseline-scripts","from-work","data","out"):
         p.add_argument("--"+arg,type=Path,required=True)
     p.add_argument("--manifest",type=Path,required=True,action="append")
@@ -125,7 +127,7 @@ def main():
         recorded=f["g"].copy();check_t=f["t"].copy()
     candidates=[m for m in o.manifest if json.loads(m.read_text())["payload_sha256"]==donor]
     if len(candidates)!=1:raise ValueError("Supply the actual matching complete donor")
-    ports=reg.registered(base.GentlePorts(candidates[0],o.data),rot)
+    ports=replay.actual(base,candidates[0],o.data,found[0],rot,donor,o)
     if not np.array_equal(recorded,metric.target(design,ports,d,check_t,space,x)):
         raise ArithmeticError("Actual frozen metric values differ from the saved packet")
     dif=independent(design,ports,d,space,x)
