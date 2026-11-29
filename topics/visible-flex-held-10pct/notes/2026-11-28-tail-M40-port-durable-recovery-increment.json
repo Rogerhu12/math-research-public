@@ -1,0 +1,90 @@
+{
+  "kind": "actual_exact_M40_port_durable_recovery_increment",
+  "note": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-28-tail-M40-port-durable-recovery-increment.md",
+    "sha256": "e6bf5d818e2fea674a9d33463d2f28ebbd2673ffdc812d5808d3d7fc5704cf5c"
+  },
+  "new_original_file_count": 6,
+  "new_original_file_bytes": 47652,
+  "successful_creates": 7,
+  "successful_identity_preserving_index_replacements": 1,
+  "current_index_version": 1,
+  "all_uploaded_copy_metadata_applied": true,
+  "manifest": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/library-M40-20261128/visible-flex-held-10pct-R87-M40-port-recovery-manifest-20261128.json",
+    "sha256": "77d66616502a05d05ff054933fa6714dc4b6e41f1357d5aaef49adbee801bdbd"
+  },
+  "index": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/library-index-current/visible-flex-held-10pct-R87-library-recovery-index-20261128.json",
+    "sha256": "1b29a416828a005c3a59fee5bb168832308d92d33727c3102f4107c5c2241993"
+  },
+  "previous_index_sha256": "df333db9ae9dcf06ca07de69e0a74b49f64f2912ed102b1e8cec2c40ce0fce01",
+  "previous_51_file_mappings_unchanged": true,
+  "current_original_file_count": 57,
+  "current_original_file_bytes": 30461543,
+  "creation_receipt_sha256": "230a529a33fdf5fc4a60624992361a68af1430cab670277864bfca93dee3954c",
+  "index_replacement_receipt_sha256": "dbe98cf18e531984f033451527929719d4592e9127bf66ee227b5e8f537d606c",
+  "originals": [
+    {
+      "original_path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-M40-bounded-point-cache-port-20261128-a/linear-port.json",
+      "restore_relative_path": "held10-design-work/R87-strict-M40-bounded-point-cache-port-20261128-a/linear-port.json",
+      "bytes": 4876,
+      "sha256": "cae40ae811e5b50276435f88436a1d0a58fb0c5c38638a281634ba86fd41597f",
+      "roles": [
+        "complete_original_M40_linear_port"
+      ]
+    },
+    {
+      "original_path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-complete-lift-20261128/tail-settings.json",
+      "restore_relative_path": "held10-design-work/R87-strict-lambda256-M40-complete-lift-20261128/tail-settings.json",
+      "bytes": 2114,
+      "sha256": "bfc7b918672051618d7b27d6bd69713f08a3af696994e3a09de4b97407e772cc",
+      "roles": [
+        "exact_port_bound_tail_configuration"
+      ]
+    },
+    {
+      "original_path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-M40-bounded-point-cache-port-20261128-a/execution.json",
+      "restore_relative_path": "held10-design-work/R87-strict-M40-bounded-point-cache-port-20261128-a/execution.json",
+      "bytes": 23611,
+      "sha256": "f7f754e249726d0060516a27282d6a5cd666f823b75a5db9fced46beed972e7e",
+      "roles": [
+        "actual_export_and_source_provenance"
+      ]
+    },
+    {
+      "original_path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-M40-bounded-point-cache-port-20261128-a-command.json",
+      "restore_relative_path": "held10-design-work/R87-strict-M40-bounded-point-cache-port-20261128-a-command.json",
+      "bytes": 16200,
+      "sha256": "a3a3f3bd60b0011fc559c58b5325be46347f214fc74d8425d029557b6ba3b6e5",
+      "roles": [
+        "actual_owned_export_command"
+      ]
+    },
+    {
+      "original_path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-M40-bounded-point-cache-port-20261128-a/linear-port.unused_worker_exit.json",
+      "restore_relative_path": "held10-design-work/R87-strict-M40-bounded-point-cache-port-20261128-a/linear-port.unused_worker_exit.json",
+      "bytes": 325,
+      "sha256": "c6e7da08e5efb1535f89e129691bb97853d5dd6c4556b5e033d0ea9794d434d0",
+      "roles": [
+        "actual_original_worker_close_receipt"
+      ]
+    },
+    {
+      "original_path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-M40-bounded-point-cache-port-20261128-a/point-cache-storage.json",
+      "restore_relative_path": "held10-design-work/R87-strict-M40-bounded-point-cache-port-20261128-a/point-cache-storage.json",
+      "bytes": 526,
+      "sha256": "fa017493ab4fb0a4b4648e5b97307a6c3c40878f604b8c1e946d71e745ca3d50",
+      "roles": [
+        "actual_bounded_point_cache_receipt"
+      ]
+    }
+  ],
+  "original_files_written": false,
+  "repository_or_code_uploaded": false,
+  "credentials_uploaded": false,
+  "live_M40_outputs_copied": false,
+  "new_model_BVP_J_native_port_or_audit_executed": false,
+  "private_ids_or_links_in_this_public_record": false,
+  "scientific_acceptance_promoted": false
+}

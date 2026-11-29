@@ -4,7 +4,7 @@
 
 ## 1. 授权、规则与实际拉取
 
-- 最近实际pull后双README已读锚 `b0a6ce4dadf488d3cd14561f4c25a1d1dbeb6027`（2026-11-29 00:02 UTC）。
+- 最近实际pull后双README已读锚 `8b004b715b8e450b0e377c4df32c7d16824cd56f`（2026-11-29 00:03 UTC）。
 - 私库23:36:37真pull `ce516a655af0cd6fbf4b043d518fd91fdfa3150e`，双README空diff，QUEUE仍本会话/2026-11-28进行中；最迟次日00:36 UTC再pull。
 - 每条结论push前pull/rebase核双README；变化只读diff立即执行并记锚。两库至少每小时pull；NFF立即rebase/push至成功、不force。PAT只CLI。H<10KB、单MD<100KB、课题<200MB；§15所有科学/证书数组不进Git/Release；§12不另设审批或重复门；§16新agent显式gpt-6.2-astra/ultra/forknone。API403后不换端点规避，正常CLI Git。
 - 完成须同一完整g/参数/t域的连通闭C²嵌入连续族：H有内点且径≥.2D、整像held≥.1D不对齐、全E3 δE>0、全时reach≥.03D、全域全时metric≤1e−6；空间/频率/时间精化到机器或求解容差，多个t小网格与严格存在差距说明，然后提高比例。有限pair/λ<1/条件预算不冒完成。
@@ -37,7 +37,7 @@ root own显式`--native-memory-manifest`及第4/5来源注册、eef先c56后、�
 
 同场实际顺序：真λ1设计→native4/chord3/8outer完整DN→同g own1→own2→全11图/完整metric/活动矩/embedding/reach→空间谱时间精化4/8/16/32→多个t小网格。每场各自真实mean/全模/零模/真β/同物理θ，canonical帽r=a/2。旧anchor-left分支不拿新kind冒用，原prefix/cut有限比较及whole time/spatial Hessian接口见上一H完整链接。
 
-已真实耐久保存原51项30,413,891B及manifest/index；新补M40六项47,652B，私有同索引version1现57原件30,461,543B，原51映射同。原件未改，源码/PAT/科学数组不进Git；完整索引名visible-flex-held-10pct-R87-library-recovery-index-20261128.json，新SHA1b29a416…；精确ID只私有索引，不公开。
+已真实耐久保存原51项30,413,891B及manifest/index；[新补M40六项](notes/2026-11-28-tail-M40-port-durable-recovery-increment.md)47,652B，七create及一次带版本replace真成功，私有同索引version1现57原件30,461,543B，原51映射同。原件未改，源码/PAT/科学数组不进Git；完整索引名visible-flex-held-10pct-R87-library-recovery-index-20261128.json，新SHA1b29a416…；精确ID只私有索引，不公开。
 
 ## 4. 解析结论与实际未付部分
 

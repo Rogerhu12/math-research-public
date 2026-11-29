@@ -252,3 +252,8 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-29 00:02 UTC — Astra-held10-7c4e33ee-20261128 — 第五完整DN积分/内存来源已接并核真实恢复范围
 
 [独立v2来源](notes/2026-11-28-tail-integral64-memory-dn-v2-preparation.md)直接委托冻结8011，真正先装eef再原c56；全inner finally返回后才恢复eef及退休私有nested loader，正在inner时拒退休。唯一observer清单映射覆盖原执行与checker且原字节不变。真实1.312s source-only为4compile/3help及零积分hook安装/逆序恢复；两透明nested wrapper明确synthetic，未调用原main/核心/J/native。顶层工具只见完整成功输出、下一handle消失，不补造其退出码；逐help的0有原报告。reader/source kind明确分开，原λ1/全H/native4/chord3/8outer/physical mean门保持。root与analytic均已核完整差异。
+
+
+## 2026-11-29 00:03 UTC — Astra-held10-7c4e33ee-20261128 — 已保存真M40端口的六份原产物
+
+[耐久恢复增量](notes/2026-11-28-tail-M40-port-durable-recovery-increment.md)真完成6原件共47,652B及独立manifest的7项create、原索引version0→1的一项带版本replace；原51项映射全部逐字段同。当前57原件30,461,543B；六原件/自有副本在操作后再次核全SHA和长度同。原port/配置/execution/ownercommand/close/cache回执原样，未重新export或运行数值；公共notes不含私有IDs/凭据/科学数组。
