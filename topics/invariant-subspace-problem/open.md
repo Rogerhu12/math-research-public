@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-kappa-C51-fields-first-3848-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-opposite-eight-model-3849-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；单半/U0整闭，2+2余J0/T0整二次；λ=−μ付h/j、D0完整C8；211特殊外部T闭/活动T保。[κ0 C51全QQ域FIRST登记](notes/2026-11-29-three-neighbor-nzero-kappa-zero-C51-all-constant-fields-whole-fourteen-first-8542-input.md)：新目标1/本族4，真实C51/B135仅作必要输入，全因子/重数完整域内14来源及原d_i、普通模子/厚度/全域组合，末Kold·Copen·S^E；旧pair不构造，120s/1GiB/135，actual待。
+1. rankH4余211/1⁴；单半/U0整闭，2+2全局U单位/J0。新[T0完整八元权代数与八个一元原来源](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-opposite-internal-edges-full-eight-weight-algebra-and-eight-univariate-original-sources.md)：QQ[r]先保全部d/h/k根及原64乘法余商；Ce/Co/Oe/Oo、M1/M2/M3、Nhat(V)/d全回同点完整原P/N，7旧单位的实际分子支持。八式尚未生成，不能报T0空性；λ=−μ全12投影及D0 C8、κ0 C51实际回执、211活动T余图继续。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
