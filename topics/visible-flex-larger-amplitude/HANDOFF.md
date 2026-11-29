@@ -37,7 +37,6 @@ root于2026-11-29 06:38:04 UTC实际git pull --rebase至`7bab27cce3db1ee228815af
 <!--run87-feedback-sleeve-signed-flow-->87 [实测](notes/run87-feedback-sleeve-signed-flow-46224028273-1.json) 双README真pull da93294cbeb590575f66387263706fed43730433
 <!--run96-consistent-prefix-rotating-torus-->96 [实测](notes/run96-consistent-prefix-rotating-torus-46230089449-1.json) 双README真pull 1c88ca264c52efae1587456745286ae0985a3b90
 <!--run95-shared-rotating-meridian-flow-->95 [实测](notes/run95-shared-rotating-meridian-flow-46229569475-1.json) 双README真pull bc79f2e1f5bd54e189c4ffcc00e148be07470e51
-<!--run91-positive-packet-periodic-cauchy-->91 [实测](notes/run91-positive-packet-periodic-cauchy-46226665358-1.json) 双README真pull 2be4ed0e16e953a9d6ddd396e1aa2d9a9ea3f317
 <!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull 664bf706e92660464fcc17e2125bc149981660c1
 <!--run97-repaired-mixed-type-whole-width-cauchy-->97 [实测](notes/run97-repaired-mixed-type-whole-width-cauchy-46229612214-1.json) 双README真pull 5f9d9902e75afe962e703c887b77e460474d9aba
 <!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull 99d51eeb443b5a9f0c04798f5dd3402c141ce791
@@ -45,3 +44,4 @@ root于2026-11-29 06:38:04 UTC实际git pull --rebase至`7bab27cce3db1ee228815af
 <!--run98-harmonic-two-rim-registered-torus-->98 [实测](notes/run98-harmonic-two-rim-registered-torus-46230827947-1.json) 双README真pull 731ffc217ba17a76bd3529ee934e265592de3ace
 <!--run99-safe-five-arc-physical-torus-->99 [实测](notes/run99-safe-five-arc-physical-torus-46232275499-1.json) 双README真pull 94bbcdfae795031c8bd007babb3b2c9953d2761f
 <!--run100-screened-physical-two-rim-tori-->100 [实测](notes/run100-screened-physical-two-rim-tori-46234388745-1.json) 双README真pull b016b43e217862c0235237cd2991633fb3c9fd9f
+<!--run91-positive-packet-periodic-cauchy-->91 [实测](notes/run91-positive-packet-periodic-cauchy-46226665358-1.json) 双README真pull 2e0341cd512fb1da445b1d6631670b7a3229033f
