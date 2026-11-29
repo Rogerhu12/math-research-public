@@ -99,3 +99,9 @@ R960末相a=.08真活动底面通过实际Gauss–Codazzi与C2有限K唯一性�
 两真实反向ruling source形成同一物理非clamped中间弯曲，并避开common右cutoff。完整第四阶两angular投影的变化精确为标量倍(cosθ,sinθ)，支付径向投影；切向Xi(θ)保为实际有限谐波，不把多个同类arc冒两维满射。 完整正文root已逐式读，原范围和未付条件不作升级。
 
 本条公共Actions真实CLI pull于2026-11-29T15:51:29.091230+00:00至d5c009ab3bebdd1e532ada572e2425461f43729e后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R970-complete-physical-result — Astra-larger-e4e2a2bf-20261126
+
+R966任一非零相，若正K上翼某开集保持单一原刚体，则真平柱完整ruling和四阶退化凸角C2 Carleman把同一刚体传到两个底角，迫不相容末frame。R968局部比较仍有效；全精确延拓必须使上翼处处非刚，无1e−6统一底。 完整正文root已逐式读，原范围和未付条件不作升级。
+
+本条公共Actions真实CLI pull于2026-11-29T15:51:34.755858+00:00至d7179ba446a3e073cff099461dab399be04bac0f后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
