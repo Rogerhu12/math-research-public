@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-global-NP-2965-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-polar-commutant-2970-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -129,7 +129,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 [同W首位域与正定来源能量](results/R271-appendix-same-w-first-block-domain-and-positive-schur-source-energy.md)已给Sh∈H iff整个偶块在H，准确费用Γ(u)=sup|〈Ju,JHz〉|²/||Kz||²；原N/Y正则化列的全物理范数不能隐藏该费。W仅付g0∈closure RanK*，续同u的Γ有限性及原1/16输出逆权，不换任意闭包来源。
 
 
-原Haar旧逆/平滑/强图、全部Schur/临界窗和精确幂尺度保；保Ω的高次来源仍缺。现成P已构造X/K/完全收缩ρ与实际T_P。新[四次幂界与全射线障碍](results/R12-appendix-quartic-power-decay-ray-growth-and-similarity-obstructions-for-actual-polar-models.md)由完整C dyadic幂给||C^n||≤exp(−(5/4)16^m n⁴)，传C C′/有限矩阵/实际T_P/所有可能有界整数根与相似。自含整函数割域证明：指数或(I−zZ)^−1任一射线多项式右来源界迫Z^(k+1)X=0；单射Z和非零X均有超多项式limsup。非零快幂元任意相似数值域含0内点，闭逆标准预解任意来源爆升、不能C0生成。此扩展原主理想空正锥到相似及实际模型，不排一般复R²=T_P或Y²=CP²；继续实际非解析根/同P双来源。
+原Haar旧逆/平滑/强图、全部Schur/临界窗/精确幂尺度及四次幂全射线/任意相似障碍保。实际P/X/K/ρ/T_P已构造。新[完整外部交换子](results/R12-appendix-polar-half-range-full-commutant-and-bounded-strong-transport.md)：Ξ(R)=XRXᵗ给T′全部K对称，乘积转置迫交换及T′=T″；任何有界R²=T自动与G交换。Ξ(T′)是包含PC′的实际理想；完整双形式费用精确刻画它，并付原/外部无零因子等价。已存在的PW_n收缩强*单位经(ρF_n)*X=XF_n*、稠密及一致界运输，RGρW_n→R强*且范数≤||R||，得T′=多项式SOT/WOT闭包。未把两层逼近合成统一有界多项式列，未称ρ像强闭。继续构造实际根本身；全射线增长只排增生/标准逆入口，不排一般复根。
 
 
 [闭平方根的实际gauge分母](results/R12-appendix-regularized-gauge-square-root-actual-flat-denominator.md)已给明确P=RQ与Y，完整C自伴性把PT有界返回PH入原域；奇幂根的R/Q本身也须平坦。继续支付同一未知根的实际GR=RT+Q接口及全C自伴域。R143只有原二阶乘子的该接口，不能把头像反根直接识别为它，也不能把一般平坦源变成分母。

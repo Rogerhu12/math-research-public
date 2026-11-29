@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [实际半值域模型的完整交换子与有界强拓扑运输](results/R12-appendix-polar-half-range-full-commutant-and-bounded-strong-transport.md)：全部外部交换子对同一K对称并交换，根的额外交换条件消除；同P双形式和真实强单位给严格来源及闭包，根存在仍未付。
+
 - [整个正确 β 图的四个完整 NP 三次与十一原单变量商](results/R150-appendix-unit211-Phi-zero-beta-zero-global-four-complete-singleton-NP-cubics-and-exact-eleven-original-model.md)：全十一原标签和反向理想等式，均值原倍支付六次压为三次；保全部 H/g 和未付头零。
 
 - [实际四次幂衰减、每射线增长和极分解模型的相似障碍](results/R12-appendix-quartic-power-decay-ray-growth-and-similarity-obstructions-for-actual-polar-models.md)：自含割域引理把多项式来源界反推幂核；覆盖全主理想、实际T_P及可能有界根，闭逆预解和所有相似半平面均有明确边界。
