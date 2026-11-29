@@ -44,6 +44,8 @@ R1396原c1在m=(p+1)/3的B_m：除“完全splitH且q≡1modp”外总质量O(p)
 
 [R1406](results/R1406-original-all-nonzero-scalars-exact-cusp-Selmer-and-cyclic-ranks.md)：四固定域同指标全部c≠0（c0已由R1378排）：原α^cU^p+β^cV^p的每个正属商，Selφ=0、Selψ全单位，P_C−O1及O0−O1给cα、c(α+(b/a)β)整基。满圆分惯性与非零尖Miller排高p挠，P_C−O1真非挠；不同商push/pull正交，完整Jac在H秩≥p−2，在Hζp秩≥(p−1)(p−2)。未假c1基点或中间Selmer界；变化Jac无一致反向秩界。
 
+[R1407](results/R1407-original-Cartier-kernel-Atiyah-lengths-and-etale-towers.md)已确定原Cartier核B的全部Atiyah因子：每个支持点R恰一项F_(b_R)⊗T_R^−1，长度是原Fourier行零阶，含O及全部非约化根。R1403给(ℓ+1)Σ(b_R−ℓ)_+≤p−1−2ℓ、支持≥(p+1)/2。所有p∤n的真étale塔属1+n²，a=1+s_n、p-rank=n²−s_n；角色轨全零/全可逆由Fp模型、反演与F²=−p证明。n2的固定E*:y²=t³+t²+t普通/超奇异分别给(2,3)/(5,0)。R1061已付双盖、B=𝒜∨及FM/原三挠/环境奇异，不重记为新；原d≤1仍待。
+
 ## O1：原两jet及真实p进位
 
 R1194–1345的原Dixon/Hahn、Racah、全部Fourier/Cartier/Padé、三挠和相对Picard公式/source/run/hash逐字保于[本次前态](open-archive-2026-11-29-before-rational-Heisenberg.md)及各原文。不重跑旧窗；WZ τ1/2无末shift、τ3timeout、τ4未试和M₂端值未付均保。所有pth差、外参数相位、两指定读数和最高两槽未付门均未撤。R1305原d=ord₀H_p=ord₀q_N=ord₀r_N；R1399/1401已给9(d+1)²≤2p+3，仍须排d≥2。原CM Picard twist/全Cauchy配对与真正指定第四读数沿前态，不用相邻单位替代。

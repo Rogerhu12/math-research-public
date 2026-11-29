@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：b3ccf1ce35edc1b24df1ed1440098b9609f5886c**（2026-11-29 17:51:02 UTC；终端再不可用，远端compare核两README无变化；最后已核真实pull为7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，17:30:15Z）。每次pull检查diff，至少每小时；恢复终端立即真实pull。
+**公开两README已读提交：e68289f18cffcba4ccb59b69444d3e97a05daf9e**（2026-11-29 18:06:41 UTC；终端仍不可用，远端compare核两README无变化；最后已核真实pull为7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，17:30:15Z）。每次pull检查diff，至少每小时；恢复先核R1405本地副本再pull。
 
-CLI目录serre-live-20261129d为depth1/partial、非cone极小检出，旧证按需取。17时恢复后旧clone pull/变基遇共享盘满；4a0唯一本地提交已保完整patch、正文核同远端，仅重建自身干净clone。17:30真实pull成功、两README不变且整课题同origin/main。17:42再次断连，R1405本地publisher回执未知、远端无该文件提交；依根规8小文本API，恢复须先核该本地副本再pull。完整过程见log。root独占main；本地只文本/git/metadata，数学只公开Actions；新代理gpt-6.2-astra/ultra，禁force。
+CLI为serre-live-20261129d，depth1/partial、极小非cone检出。17:30真实pull/整课题核同remote成功；旧clone盘满已保完整自身未推patch后重建。17:42再断连，R1405本地publisher回执未知而远端随后API已推，恢复先保全/核副本。全过程见log。root独占main；本地只文本/git/metadata，数学只公开Actions；新代理gpt-6.2-astra/ultra，禁force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-all-scalar-cyclic-ranks.md)、[最新open前态](open-archive-2026-11-29-before-full-cyclic-Selmer.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-Atiyah-towers.md)、[最新open前态](open-archive-2026-11-29-before-full-cyclic-Selmer.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -20,9 +20,9 @@ R1292–1369原一般域/四固定EDS、真模6p、B_m=1 iff m1、秩1/Sha、AH/
 
 R1378/79：四固定M_d同指标c0整支由真切线全单位+David高度矛盾排除；变化素指标c0须r²≫p²log max(p,r)、至少两分母、ℓ>r和ℓ≥2p−1。全部尺度/局部预算在原文与逐字前态；更大r、c≠0及一般域仍开。
 
-R1381/83/84/86/87原c1独立点、深同源层、末未歧除点及最深全球Y见原文/[逐字前态](handoff-archive-2026-11-29-before-rational-Heisenberg.md)；保任意Wieferich、ordinary/S类群差、CM逆型及相位。R1387在F♯=F(ζp²)给真未歧三除点商dim≥3max(0,p−m−5)≫_H(loglogp)^(1/5)，含m1；无相反变化类群界，不排c1。
+R1381/83/84/86/87原c1独立点、深同源层及最深全球Y见原文/[逐字前态](handoff-archive-2026-11-29-before-rational-Heisenberg.md)。R1387在F♯=F(ζp²)给真未歧三除点商dim≥3max(0,p−m−5)≫_H(loglogp)^(1/5)，含任意Wieferich及m1；无反向变化类群界。
 
-R1388–1391固定L两混合3型Frey给有限非CM椭圆目标与全L负二中心μ^σμ=−2，惰性a_w=2Q−2b²且Q<p²/8整迹提升。全部定向二挠、有限S扭、T_*及Res端代数见原文/逐字前态；r1真实目标仍存。
+R1388–1391两混合3型Frey给固定L的有限非CM椭圆目标，μ^σμ=−2；惰性a_w=2Q−2b²，Q<p²/8整迹提升。定向二挠/有限扭与Res端代数在原文，r1真目标仍存。
 
 R1393原q=(11,11,23,47)的普通同迹唯一j，真模3/模p迹后迫nG=±G；G原确切阶(12,12,24,48)。同指标r=p、p≡5mod6的四域p≡5mod12支全排，d67/163更须p≡−1mod24/48；r≠p只限制r。原手算/有限惯性排除见原文及逐字前态，fine模6负号保留。
 
@@ -32,9 +32,7 @@ R1400的零向量O(p)与三个属零商均已付；完整量词和H下降、非�
 
 R1402原Q三尖Heis类e_P∈H¹(Q,ε_dω²)保实际s_B的IA。原T及全部正属商的第二提升同零；非零给Kζp普通ε_dω²类群商，p位全split，Kummer只在一条全单位线，迫p|B_(p−2,ε_d)。unit时全过第二步，逆命题/高层未付，全部下降与尺度见原文。
 
-R1404原c1全p−2商/全w|p，以s=v_p(log_E([p+1]Q))−1共同可除p^(s−1)再过末p−2箭头，最大共同整p幂恰s−1。所有真实光滑图、整格、临界严格深球/wild下降与反向双曲位在原文；全体当地p可除恰原第三位消失，不推全局。
-
-R1405全正属商两端Selφ=0、Selψ=O_H×/p=Fp²，两实际Miller点给基、两个Sha核零；已过末p−2全局箭头即p可除。p位完整有限log、非p好模型、全未歧像及同未歧p次域中的p^s除点沿原文；中间层仍开。
+R1404原c1全p−2商、全w|p共同最大整p可除幂恰s−1，s=v_p(log_E([p+1]Q))−1；再可过末p−2箭头。真光滑图、好整格、严格临界exp/wild下降与反向双曲位均见原文；当地p可除恰原第三位消失，不推全局。R1405两端Selφ=0、Selψ全单位Fp²，两实际Miller点给基、两Sha核零；已过末p−2全局箭头即p可除。完整有限log与同未歧p次域的p^s除点沿原文，中间层仍开。
 
 R1406四固定域同指标全部c≠0（c0已由R1378排）：原α^cU^p+β^cV^p的每个正属商，Selφ=0、Selψ全单位，P_C−O1及O0−O1给cα、c(α+(b/a)β)整基。满圆分惯性与非零尖Miller排高p挠，P_C−O1真非挠；不同商push/pull正交，完整Jac在H秩≥p−2，在Hζp秩≥(p−1)(p−2)。未假c1基点或中间Selmer界；变化Jac无一致反向秩界。
 
@@ -46,7 +44,7 @@ R1380/82的原三挠交叉、Norm_[2]Ψ、非对角盖和两带权迹完整沿�
 
 R1385原Ψ的A_p及真实六盖μ₆^(p−1)⋊A_p、所有惯性/下跳、两独立三挠拉回见原文/逐字前态；全p条E[3]只diag，完整原Cartier两行保留，群不可约不代指定读数非零。
 
-当前：R1406全c两端Selmer/非挠秩已成；R1407全theta长度/塔、R1408/09固定Bloch/Heis桥待核。O1续真正两点母核与K4，O2优先细模6p×[p]的Runge高度及评价非基点门，global续原I/pI最低行；O0–O6仍OPEN。
+当前：R1407全部theta长度/étale塔已付；R1408/09固定Bloch/Heis桥待核。O1续真(2,2)theta两行与高Laurent槽，O2续细模6p×[p]的Runge小高度分离，global续原I/pI最低行；O0–O6仍OPEN。
 
 R1392：原a/b的光滑(2,2)式J和两条p导链给全平移张量秩2p−2−6d；同一apolar算子f↦𝒟_J(Jf)核维恰2+6d。三项矩阵、原常数及全部边界沿原文/本次逐字前态；e/K₄同零恰核维≥14，仍须≤8。
 
@@ -57,6 +55,8 @@ R1395/98把同一原e/K₄校到H_k、S带权和，并付真Lang H₊核和三Fe
 R1399/1401：原两留数先给d≤⌊(N+1)/3⌋；同一椭圆两点Wronskian进一步给floor((3d+1)²/4)≤3(N−d)+1，故9(d+1)²≤2p+3、原最高D阶≥p+1−√(2p+3)。真实Vandermonde及各点pth消极、全部Y极预算在原文；d≤1仍待。
 
 R1403同原Y的全部实际极阶j_P满足每个1≤ℓ≤m：(ℓ+1)(2(q−ℓ)_++Σ(j_P−ℓ)_+)≤2(m−ℓ)，q=1+3d、m=(p−1)/2。两标记越p清列和每个大极的Vandermonde共同支付；无需假近顶W非零。故floor((j_P+3)²/4)≤p+1，特别6(N−d−T)+2≤√(4p+5)−3，含d0。d≤1仍待。
+
+R1407：原B=𝒜∨沿R1061刚化，新证B=⊕F_(b_R)⊗T_R^−1，每个原Fourier零阶恰Atiyah长度。全支持满足(ℓ+1)Σ(b_R−ℓ)_+≤p−1−2ℓ、支持≥(p+1)/2。所有p∤n的étale塔属n²+1，a=1+s_n、f=n²−s_n，s_n=#(Theta支持∩E[n])；F²=−p/反演保全角色轨。n2由固定E*:y²=t³+t²+t普通/超奇异给(2,3)/(5,0)。旧e0/环境奇异非新增，原三挠长度≤4仍开。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 
