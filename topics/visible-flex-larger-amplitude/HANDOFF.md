@@ -45,4 +45,4 @@ R854另换H=.47/L=.82/r=.143，双真核心并集reach>.1432，D<4.74/held>.9587
 <!--run82-entire-periodic-temporal-lips-->82 [实测](notes/run82-entire-periodic-temporal-lips-46219235403-1.json) 双README真pull 3a5330dce59e734a378387a14adfd38f1934966f
 <!--run83-global-positive-density-lips-->83 [实测](notes/run83-global-positive-density-lips-46220041059-1.json) 双README真pull 38b3ae1fed7117134c010d9c9b35f100f8877caa
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull b9c544be8f9c56787c8b41c433d783b2f4ec039d
-<!--run84-wide-periodic-lip-reach-->84 [实测](notes/run84-wide-periodic-lip-reach-46221177238-1.json) 双README真pull 0fd33a905cf50dd110728745f0d5630b8f9da13e
+<!--run84-wide-periodic-lip-reach-->84 [实测](notes/run84-wide-periodic-lip-reach-46221177238-1.json) 双README真pull 6f878c844e71811888e97577e0c9a889fc9e61fd
