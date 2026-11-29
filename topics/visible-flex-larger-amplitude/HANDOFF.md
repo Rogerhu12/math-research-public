@@ -25,7 +25,6 @@ root于2026-11-29T19:57:59.312944+00:00在公共Actions临时partial sparse clon
 
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) e2007954fc771545c4d93ef45e219ee079f3d55f
 <!--run124-fixed-analytic-guide-complete-spheres-standard-forward-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-standard-forward-46296788551-1.json) 双README真pull 99c6a4779d853fd7422ba8e08dc4919a4c8a7145
-<!--run122-curved-dwell-true-metric-triples-short-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-short-gc-46287467262-1.json) 双README真pull 41f5a15feae054ba3bca02810ffd46e48a4e2345
 <!--run121-compensated-common-rotation-middle-gc-->121 [实测](notes/run121-compensated-common-rotation-middle-gc-46285742402-1.json) 双README真pull 85b2ba6167de74cc32a9b8fbab92b02124216ba0
 <!--run123-strong-end-expanded-affine-annuli-long-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-long-gc-46292713295-1.json) 双README真pull a939760a77f608224b6b48e7699abe3693c5b707
 <!--run123-strong-end-expanded-affine-annuli-middle-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-middle-gc-46292713295-1.json) 双README真pull 0408f4049c60e427ab2aa14209ead22dc58ec6e5
@@ -40,3 +39,4 @@ root于2026-11-29T19:57:59.312944+00:00在公共Actions临时partial sparse clon
 <!--run124-fixed-analytic-guide-complete-spheres-enriched-reverse-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-enriched-reverse-46296788551-1.json) 双README真pull 2985d43ab957e5b13e1aec1054dc952300ecd571
 <!--run124-fixed-analytic-guide-complete-spheres-standard-reverse-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-standard-reverse-46296788551-1.json) 双README真pull 9b619f736f9facb1ad9022adc7c17ca9aa3163fa
 <!--run124-fixed-analytic-guide-complete-spheres-enriched-forward-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-enriched-forward-46296788551-1.json) 双README真pull b793dc393f24e47897334769a4e591863aa2541d
+<!--run122-curved-dwell-true-metric-triples-short-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-short-gc-46287467262-1.json) 双README真pull ae78fce842a326afe0ba54aa4f861a5fcfa59340
