@@ -226,6 +226,10 @@ def refine(proj,stage,x,steps,top):
     if not row['feasible']:
         raise ValueError('Take a feasible frozen field before beginning minimax descent')
     proj.emit('fixed_spectral_physical_rows',target=row['target_sha'],physical=actual_row_check(proj,stage,x))
+    ray_search=os.environ.get('ASTRA_FIXED_STRETCH_LINE','0')=='1'
+    ray=proj.module('3f95_short_arc_stretch_line') if ray_search else None
+    if ray:
+        proj.emit('fixed_spectral_ray_fixture',**ray.self_test())
     damping=.002
     for it in range(1,steps+1):
         old=max(o['gram'] for o in obs)
@@ -273,7 +277,11 @@ def refine(proj,stage,x,steps,top):
             attempts.append(detail)
             if not np.isfinite(dx).all():
                 damping=min(1e5,damping*3);continue
-            for alpha in (1.,.5,.25,.125,.0625,.03125,.015625,.0078125):
+            alphas=(1.,.5,.25,.125,.0625,.03125,.015625,.0078125)
+            if ray:
+                alphas,evidence=ray.proposals(models,x,dx,(gt,gc),[o['gram'] for o in obs])
+                detail['ray']=evidence
+            for alpha in alphas:
                 y=x+alpha*dx
                 trial=[]
                 for m,g in zip(models,(gt,gc)):
