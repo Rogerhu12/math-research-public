@@ -1,55 +1,39 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。** 会话 **Astra-new-mechanism-8cdb3418-20261128**。前完整原文逐字见[截至R853与R847实际148](handoff-through-R853-and-R847-actual148-before-reusable-R796-20261129.md)，连同其全部H/open祖档继续有效；费用、已付对象和结论不得重做。全部原件与未挂ref最终稿见[原字节索引](notes/2026-11-29-unpublished-source-index.md)。
+**进行中，未完成。** 会话 **Astra-new-mechanism-8cdb3418-20261128**。前全文逐字见[截至R847实际154](handoff-through-R847-actual154-before-R846-import-correction-20261129.md)，全部H/open祖档、原费用与已证结论仍有效。[完整原字节与未挂ref索引](notes/2026-11-29-unpublished-source-index.md)。不得重做登记结论或已付对象。
 
-## 已读规则、同步与完成门
+## 已读规则与实际同步
 
 公开最近成功的终端 pull／双 README 检查为 **2026-11-29 06:32:31 UTC / effefe24b060fa74a7d91640babdc1d6b2bffd56**。私库最近实际终端 pull 为 **2026-11-29 06:32:33 UTC / 732160fb12630e248f2b2e2657a64981c8e49114**；QUEUE 唯一本课题行仍为本会话进行中。
 
-已读根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18（授权及全部规矩）、题d0432faff569c8e9af7ed4809847e12880976c11、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a，均未变。至少每小时真实partial clone/pull两库；每次比双README，变则只读diff立即照办并记commit。每结论实际push；NFF立刻真实pull --rebase循环成功。公开CLI publisher实行上述步骤并更新本段，API不称pull。
+已读根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18（授权及全部规则）、题d0432faff569c8e9af7ed4809847e12880976c11、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a，均未变。至少每小时真实partial clone/pull两库；每次比双README，变则只读diff即照办并记commit。每结论实push；NFF立即真实pull --rebase循环成功，API不称pull。CLI publisher更新上段实际记录，必须保留其句式。
 
-科学只公开Actions；根纸证/源审/元数据/哈希/运输。整个作业含上传自然结束才首次整log，不活跃读取、不重复、不cancel。元数据约10分钟。H<10KB/open<30KB/md<100KB/题<200MB；03:38全题117724742B，后新增小源，巨数组仅artifact。executor23:25起无环境；最后真实尝试2026-11-29 05:55:01 UTC，结果见本次日志；失败后至少30分钟再试。04:18根V8重置已从正式原件恢复。三子gpt-6.2-astra/ultra，逐一确认无子代理。根独占refs/H。
+Science only public Actions; root paper/source audit/metadata/hash/I/O. Whole job incl upload naturally completes before FIRST full log; no live/duplicate old logs/cancel. Metadata ~10 min. H<10KB/open<30KB/md<100KB/topic<200MB; full tree03:38 117724742B. Executor unavailable since23:25; last real retry06:25:59: “No usable execution environment is available”; next≥06:55:59. Three children gpt-6.2-astra/ultra confirmed no grandchildren. Root alone writes refs/H.
 
-**无合格非零有限角闭壳。** 完成门：闭连通M、全t连续C²嵌入、固定同一g和时间域、握持开集diam≥.2D，整像不对齐dH≥.3D、全t reach≥.03D，D=diamF0。metric全点全时≤1e−6再同g精化到机器/求解容差，真实多t网格与严格存在差距；再追.5D/严格存在。整壳刚转、同点位移、有限格或小幅存在均不能代替。时长/缺输入/阶段稿不是停止理由，子问题完接open。
+**No qualified finite-angle large shell.** Closed connected M; continuous C² embeddings all t; ONE fixed g/time domain; fixed grip with interior/diam≥.2D; unaligned whole-image dH≥.3D; reach≥.03D all t, D=diam F0. Full space/time metric≤1e−6 then SAME-g refinement to machine/solver tolerance; real multi-t meshes<5MB and strict existence gap, pursue.5D/strict existence and reportδE. Rigid whole-image rotations/point displacement/finite-grid success/small amplitude do not qualify. No stopping for time, partial report or missing input; change input, continue open.
 
-## 实际运行与不可重付前沿
+## Actual science / exact paid frontier
 
-科学元数据最近06:16:04。已终作业的全部原log大小/SHA、全部费用、准确key及损失事件在原档及provider；禁止再取旧log。
+Metadata06:44. Exact old providers/keys/charges/lost objects in linked archives; never replay paid columns, QR, spectra, trials or lost units.
 
-| 线 | 实际源/请求与现行前沿 |
-| --- | --- |
-| R760 paid64 | 84请求93652f42…/run46227161306，36运输片全成，05:41:03进科学、05:58:16进完整上传，尚不可读log。原64接受/74全J谱/121674列/28533成员、三全档保留，从phase1 relative_value/[256,264)续1800秒8迭。 |
-| R765 paid44 | 完整provider18d5b57d…/源码e356a078…；87请求0186d7e5…/run46230233804，35全档分片全成；job141251038220从06:12:56取不可变运输源，未进科学。原24867成员/50572费、44接受/50J谱，1832q e63bf5a0…保；准确next probe_channels/1752q1c0e34f3…，非全Gramfit。 |
-| R809 paid34 | 源150690d8…/103请求ea98affb…/run46228480234，05:43:21进科学。43562成员/43910单位/34接受/13112列/35谱全保，当前i12全部663列已付；next cb37…_work，原2400秒/124,301,667空间。 |
-| R805 paid1 | run46222193173/141219185063，06:05仍接R796，原25.397GB已核；原3250q2ebe…/train1623,6,55、10458成员/20884费及历史失败保。 |
-| R811 真103 | 源e9ee4034…/请求f7d73368…/run46228171997，06:05接R796。原0接受/57594 saved+57594 start/128QR叶/26255列段保；3251qefaef…/next half1/r108:114/角110:165/列2288:2304，1800秒8迭。 |
-| R827 真129 | 完整17053成员索引/五根/34088费源bc79f2e1…；129请求8561c37a…/run46230665764/job141245502635，06:05接R796。原0接受3269q94c0…、735QR叶/735原块，next validation/ref2真1623+6+55；18.829GB全对象及三祖核后续1800秒8迭。 |
-| R836 真139归因 | 完整原件与最终源00918353…；139请求4a113f66…/run46230423045已06:08:32自然成功，首次log39353B已读不得再取；artifact15298875342/267479B/76c910f2…，915原对象读取1431.09秒、新归因.805703秒。原134已terminal/nextnull/0接受，16489成员/14309新费+7996祖费与962前缀全核；只读原带号行/响应/试件，不重原场QR，用真实归因改输入。 |
-| R829 真140新场 | 真R827父接口e11d82f0…、140请求28e6094a…/run46230994758/job141246519692，06:05接R796，独立新678/3270全列/四格两壳。原四档/3269q/17044保存全保，R827旧validation2续算仍独立。 |
+- **R76084 terminal** run46227161306/job141240958936/head93652f42… natural success06:36:14. FIRST980976B cached. Finished finite schedule/phase10/nextnull;72 accepts,83J spectra,137442 columns; all9 nonzero poses failed finite fit. Do not rerun schedule. Artifact15299063096/72944925761B/04145e1137a5eff2181471bc91c63e174fa9983d394be971eb37a224639dd3aa; native publication next.
+- **R809103 partial** run46228480234/job141238736686/headea98affb… natural success06:33:18; FIRST528126B cached.41 accepts/17785 cols/43 spectra/395 trial pairs;59511 units including15601 new. Exact next r809_changed_inner_world_cap_9c0d6bbad5268f2ed532e30e18ba1f5fe091fe8dfcc5460ed4e1f390e0739f20. Artifact15299375787/17154968128B/5ff68ebd7a3dd6733cc0a456331655f8cfd0bc832fc0769a9fb8929beb9e83c7; publish complete native then receive whole metadata before unpaid continuation.
+- **R76587 active** run46230233804/job141251038220/head0186d7e5… science since06:26:12;35 ranges done. Original44 accepts/50J spectra/24867 members/50572 fees; exact probe_channels1752q1c0e34f3… and retained1832qe63bf5…; provider18d5b57d…/sourcee356a078….
+- **R805paid1/R811103/R827129/R829140** still original R796 receive06:44. Runs/jobs:46222193173/141219185063;46228171997/141237800372;46230665764/141245502635;46230994758/141246519692. Exact source/requests and unpaid indices in archive. R8113251qefaef… half1/r108:114/angle110:165/cols2288:2304; R8273269q94c0…735QR leaves+blocks,nextvalidation/ref2/1623+6+55. R829 genuine R827 parent e11d82f0…/14028e6094a…,new678/3270 full cols; no fake parent.
+- **R847154 active** source00249cd4…/requestfa67c5d1…; run46233951429/job141255689239 in science06:44. Original148 run46232872272 failed missing R844 module BEFORE any science; FIRST320022B cached, all13 original objects recovered from artifact15298239484. Corrected154 retains old148 hashes/science/full2400s/six units/19,67,229 outer/56,132,270 scalar. No paid science replay.
+- **R796 reusable cache complete** run46233173449/job141253294035/head7ea18488… success06:34:50; FIRST160966B cached. Artifact15299312031/21533687449B/0d2651a0b276cc4f511396f20c6911a8e597e578322f8a749a7fce67de99518b; receipt b49d887f5c7d39d9bb78da82e34629bd7cf0235feac4760133645e0c81886602. Whole original33.151GB SHA,17745 files/21payloads/501.4066s/0science; official pinned reuse for new inputs, no cancellation of old jobs.
+- **R836139 complete original diagnostic** natural46230423045/job14124477093206:08:32; FIRST39353B. Native689967B actualfa67c5d1… computations/r836-actual139-complete-original-differential-and-trials-20261129.json blob98945419…/SHA31435dd79d4ad3fd2448a5286a37b2fe6ad0de2d9e0d480a8d671d2d8602c354;receipt822f3338…. Pure byte reader46233345066/job14125383595206:24:45 FIRST710327B; no oldlog again. Full14309+7996/962 prefix,90 trials/seven eps/all blocks.915 original objects/1431.09s I/O/.805703s new diagnostic/0 fieldQR. Old134 terminal0accept,nextnull.
+- R8257996/R778/R791/R792/R782/R786 terminal; R799 lost87567 new units and R779 missing new originals cannot be repaid.
 
-R825原7996已全终0接受/nextnull，不原跑；R799新增87567失联、R779新原件缺失及R778/R791/R792/R782/R786终态均按原档不重付。每次续算先全原件/全列谱/全费用，后只付准确未付项。
+## New inputs and current audits
 
-## 已审整实体与下一新机制
+R833–R850/R853 each actual source/paper publication in log/index. R848 d6cb646c… small nonzero SAME-g marked closed flex/reach>.09D/noncongruent images is NOT.3D; no quantitativeε0.
+**R846 import repair** only nonexistent returned-parent spelling→actual r842_original_three_circle_parent_and_complete_native_transfer. New8f4b8209…/2996e64d…; corrected maps R8462a36173f…,R849f6ffe3f3…,R850c045896c…,R852c0006211…. Preserve old hashes. All four new sciences unrun; actualR827/R829 unchanged. First publisher46234987651 ended without push because new H sentence format missed its parser; repair format, no rule bypass.
+**R850** full131 science/paper root+independent read; true fixed world axial X, all physical angular fields/raw957,3851/marked958,3852. Terminal final205:WF562d65dd…/requestf7dfc782…/AST42981ec3…/real cacheprovider946d60ef…. Root reads exact diff and all new I/O; SOURCE then actual REQUEST, no200 draft dispatched.
+**R851** frozen latestmapf0e86756…/18bindings/15files; old17neverdispatch. T=.75 actual Enneper core/nonanalytic C² shoulder/static bottom/three geometric markers. One129-node finite material mark, actualfixedφ inverse/six jets, all-angle core/static formulas; independent g central arclengthL1.52. Root whole sources now read, final full paper/hash checks pending; terminal full18 hashes/sparse/21import edges passes. Initial ideal ray valley fails.068 bottom ball; real geometry rows retain it, no q0reachclaim. Source→real first2400s/four stages; chooseg then freeze literalcoeff/fulltime forever.
+**R852** latestc0006211…/137sources; paper0571d492… root read, six sources pending. KeepX/G, realξu/returnedtransversephase/trueOλ; no full3Gram solution.
+**R853** actual3089b8a9… exact all-core midpoint chord sharp1−T²/3, surface normalballρ3/4=169/640, no unknown shoulder certificate.
+**R854** finite complete10files/8sources map1bf96c56…; analytic all3Gram/cofactor/barrier/actualcap/fullQRresponse, pending root. Soft barrierC∞; separate λ<1 zero-amplitude cap jump repaired by valid same-g polarized upper bound. No numeric parent before naturalR847154.
+**R855** fixed: exact reach–intrinsic-distance rejects oldztop0/Rb1 paper61c642f8…; newztop−.30/Rb1/bottom−.81 and full3D shoulder arclength, all pair intrinsic gates being built. **R856** terminal actual returned transverse full Gram-energy descent paper24d517a8…/finite independent pass, root pending. Continue open; no R299/R302/R309/R317/R319 rigid-arc repeat.
 
-R833—R850与R853各条已审结论/整源逐一真实推送；每条准确commit见前档及本轮日志。R848小非零固定g闭壳全根/双独审已过，R849八件125、R847最终14件148真来源/主程序、R850八件131/200首单均全根及独审通过，按队列实推；R846旧113、R849旧119、R850旧125科学和旧R829140请求逐项不动。仍无一个数值全域大振幅资格。
-
-R848最终d6cb646c…证明两真核小非零倾角、同g标记闭壳、真整像正位移/非全等、全时reach>.09D与握持；没有.3D或可计算ε₀，不能当主任务完成。
-
-R847新14件map e8f2b851…/148草请755c6163…/WF dfd5f293…，根+terminal逐件全文哈希/旧134/sparse通过。真R83614309原费+7996祖费与R792径长；同一Joukowski单标量与真实两帽、所有六迹，外19/67/229及内56/132/270列。只在μ1且全物理/1e−6过后冻结η、继续同g至1e−9。来源097469c2…与实际148请求f30c7dac…已真推，首次科学运行等待自然完成；无连续全时包围。
-
-R850纸7bc825ad…/131科学map6760036d…及200草请03eedac2…，全实Möbius迭代/全部方向/两个同位置实体保轴X，raw957/3851、marked958/3852。真R827母直接启动，后来父无须先跑；先来源，再补原R796真实运输加速后派。旧R79633.151GB/52762条，仅所需17741科学NPZ已21.487GB；其原对象不在后来工件里，不伪造省略。terminal编纯I/O并发强ETag/完整提取，科学源与费用不改。
-
-R851由fixed主推进、finite独核：真Enneper有限核心+物理闭肩/静浅帽/三非轴C²标识。固定物质角反演一套literal Fourier及二维角表导数接口已经修正；原单块解析肩不派（已登记R731障碍），改真非解析外帽。旧q0肩σ0/t.01真曲率>990，须换真实低曲率种并付全像D/dH/reach，不能只Gram优化。现有.588位移/1.952D只适用旧未修种，未授资格。设计选择最终g后固定整个时间域逐层精化。
-
-R852由terminal写保X/G的真圈弧标位移与两径窗整扭转归零，均值项严格含ξ_u；仍须解逐点mixed和径Gram。finite继续R851真实全壳几何。R853中点全弦精确界(1−T²/3)sharp及全部核心双号法球ρ3/4=169/640已全文根+finite通过实推；不授全壳混对。R854由finite按R836真归因做全部物理barrier解析链导：该barrier是C∞，原错误不能说成不可微；有号整方向为0而逐坐标secant相加在外圈出现假约1e−8，水平QR响应误差只1e−12量级，粗层真几何拒绝仍保。下自由R855，持续推进open；原R299/R302/R309/R317/R319刚弧放大不重开。
-
-
-R796全真原字节复用流式I/O：源ffdbc527…/WF5274f836…/note061cdee…根+finite全文通过；8路32MiB、有界原目录后从零到末整33.151GB SHA、17741原NPZ+四根21.523GB逐件CRC/SHA、全母态/费用重核后才rename上传。无本地整ZIP，free门23804949328B；此实际构建0科学。自然全终后用不可变provider/receipt进入新R850，既有长单不改、不cancel。R836139完整689967B归因原文纯读出口正在准备。
-
-R796新纯I/O三件经根+finite全文通过，按原强ETag八路32MiB有界流入，整33.151GB SHA及全部选定17741原NPZ/四根21.523GB、原state/费用全核后才发布；低盘free门23.805GB。0科学且不改现有长单。实际WF本次启动，自然全终后绑定原字节复用给R850；不得把传输源当新数值结论。
-
-R836真139于06:08:32自然成功，首完整log39353B已一次读存，artifact15298875342/267479B/76c910f2…；完整诊断689967B/31435dd7…本次只取原字节。首输出把大误差定位外圈物理barrier行，水平响应仅约1e−12；barrier实际C∞，全原试步/14309+7996费保，改解析链导不等于几何达标。本纯读WF0场/0分解/0旧log，完整原文自然输出后再用。
-
-R847首148自然failure06:19:10，主模块导入前漏已发表R844boundary，0新科学；首log320022B和13原文件工件15298239484/33649138B/531ee506…保。新增154=原148逐项+6，根/finite全恢复器/WF/原源及传递导入核过；完整恢复原输入，六科学与2400s/全列不改。此为源先发，实际154随后单独推。executor06:25:59仍无环境，至少06:55:59再试。
-
-R847完整154恢复来源已实际推；此首154原样继承旧148全部绑定/六科学/2400s及各全列，仅补真实间接module并恢复原13文件。第一次仅import失败0新科学，不能虚报重用原谱。另将真R836139完整689967B/31435dd7…原JSON逐字存库，纯读46233345066/141253835952已自然06:24:45，首次log710327B不再取；915原对象、全部90真试步和14有号尺度、14309+7996原费均保。仍无全壳数值合格。
+R846原导入名拼写已逐字纠正为实际R842 three_circle母源；完整旧新对照仅这一行，8f4b8209…/2996e64d…，R846/R849/R850/R852其余科学绑定不变，旧哈希与完整改版map保留。四条新科学尚未运行，实际R827/R829不改；全150源/991导入边/三动态加载独审闭合。仍无合格大振幅闭壳，继续真实新输入。
