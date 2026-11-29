@@ -467,5 +467,5 @@ function commandLine(argv) {
   }
 }
 
-module.exports = {darbouxRun,physicalDarboux};
+module.exports = {darbouxRun,physicalDarboux,darbouxMeasure,dsolve};
 if(require.main === module) commandLine(process.argv.slice(2));

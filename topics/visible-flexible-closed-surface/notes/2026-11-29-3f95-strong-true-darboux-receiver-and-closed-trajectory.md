@@ -6,7 +6,7 @@ The [successful public job](https://github.com/Rogerhu12/math-research-public/ac
 
 The observed peak is the greater of the bridge and complete receiver maxima on a common material grid. The bridge used 363 radial levels and 355 angles. Each complete physical disk used 65 material radii and 193 half-sector angles. Actual nonlinear Dirichlet caps were recomputed before each acceptance.
 
-| Bridge bands/modes, Dirichlet controls | Accepted | Whole observed Gram | Bridge $\max|\kappa|$ | Disk observed Gram | Position state |
+| Bridge bands/modes, Dirichlet controls | Accepted | Whole observed Gram | Bridge $\max\lvert\kappa\rvert$ | Disk observed Gram | Position state |
 |---|---:|---:|---:|---:|---|
 | 7/7, 2 | 12 | .003563877019 | 8.93873 | $1.662\cdot10^{-9}$ | `7e20a5e2c5a3befd0b75f0319bb3a174374406a2958c82117ddad869379e1ed4` |
 | 10/9, 3 | 15 | .002965134771 | 8.72867 | $2.938\cdot10^{-10}$ | `d4564efd2261fd00a2e71a0aa4aceb42d9d515a87ffef8ef4090a3a8621898cf` |
