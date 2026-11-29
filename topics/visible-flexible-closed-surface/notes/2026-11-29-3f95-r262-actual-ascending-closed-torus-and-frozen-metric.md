@@ -6,11 +6,11 @@ Astra-visible-flex-3f95e8ce-20261129，2026-11-29。上行冠不是旧 R21 实�
 
 上半保留 R358 全 961 模真场到 binary64 材料截口 `0x1.b333333333333p-1`（打印为 .85），位于原第 344 片。原完整 385 结负载 SHA256 为 `5db6aaf166a1e43c03b1afde8d0e62847ca426b552fdb4a8ddf53a554fd67d90`，manifest 为 `7953a3b79fa2f372e34bb7fca033b4b7aaebe7fb72b235f1c3cd17861673531e`。基准曲线是 R351 真矩意下的 $\Gamma$。在此口将全部原 9 端迹以长 $L=$`0x1.a2c71376e98dfp-2` 的五次 Hermite 接到[已证 180° 转冠](2026-11-29-3f95-r262-complete-toroidal-turn-and-ascending-port.md)。转冠 $B=21/20,H=5/4,b=9/20,R=3/5$，物理正向截口为 `0x1.1eb851eb851ecp-4`。保留转冠其后整段和内直筒至 $z=0$。在真实内赤道作 $z$ 反射及材料径向反向，两侧六迹吻合。外中央为 R351/R358 原完整实体，并保留原 R317 两条实臂及第二整臂上的固定 $H$。
 
-初场在桥上没有额外模衰减、样条和中部位置泡。右冠数学半径为准确 $21/20$，原 Python 数值观测的 binary64 `1.05` 比它大约 $4.45\times10^{-17}$。连续计算采用准确有理冠。数值位置表也由原实体求出；真实左缝直接在原二进径结系数上做有理 Hermite 截取。冻结径向对角度量在桥上取这一个初场的 181 角 $|X_s|^2,|X_u|^2$ 算术均值与零交项，两端以原 $.0002$ 物理宽的五次窗混合各自准确度量芽。每个数学参考角和 Python 内的对应 binary64 角都落在消费者指定的闭角胞。
+初场在桥上没有额外模衰减、样条和中部位置泡。右冠数学半径为准确 $21/20$，原 Python 数值观测的 binary64 `1.05` 比它大约 $4.45\times10^{-17}$。内筒和转冠的共同数学半径为准确 $9/20$，Python 的 binary64 `.45` 高约 $1.11\times10^{-17}$。连续计算采用这两个准确有理半径。数值位置表也由原实体求出；真实左缝直接在原二进径结系数上做有理 Hermite 截取。记本条数学目标为 $g_{\mathrm{asc},0}$。它是几何参数、R351 准确矩、原有理 Hermite 和准确端芽所定的连续张量。它在桥上取这一个初场的 181 个准确角 $u_j=(j+1/2)\pi/(3\cdot181)$ 的 $|X_s|^2,|X_u|^2$ 算术均值与零交项，两端以原 $.0002$ 物理宽的五次窗混合各自准确度量芽。每个数学参考角和 Python 内的对应 binary64 角都落在消费者指定的闭角胞。`a1b9…` 只标识后述三份浮点观察参考。这里没有把三份二进表逐字定义为 $g_{\mathrm{asc},0}$，也没有借它们宣称连续恒等。
 
 ## 连续全域结果
 
-公开 Actions [run 46311540350](https://github.com/Rogerhu12/math-research-public/actions/runs/46311540350)，job `141498833491`，冻结源 `869b3b091fbc5e847f53872f3038e4fc49ed3148`。已直接核读最终成功标记及数值。消费者 [3f95_r262_ascending_crown_directed.py](../scripts/3f95_r262_ascending_crown_directed.py) 当次 SHA256 为 `064df527832309f9fc06441bb8216eb3b4242989a4f550f09e9ecc39078ccda5`；8192 角真 $\Gamma,T,T_u$ 点表为 `95f4f9676d8bc1b39d8e18489b418dfafb5d5372bcd1678a5ec020a70177d413`；标量回执含 256 径条的临时细目，SHA256 `c9357eb4949300adfe54984399823c51e1f34c1347972aee3915bdbd463dcddc`。
+公开 Actions [run 46311540350](https://github.com/Rogerhu12/math-research-public/actions/runs/46311540350)，job `141498833491`，冻结源 `869b3b091fbc5e847f53872f3038e4fc49ed3148`。已直接核读最终成功标记及数值。日志同时逐字输出上述完整 manifest 的 SHA256，因而本次确实使用含该 385 径结及原轮廓的文件。后续源码 `7446108c7365850e3cf9d318ebfd74bcca68a6d2` 另将同一全 manifest 身份设为入口硬门。消费者 [3f95_r262_ascending_crown_directed.py](../scripts/3f95_r262_ascending_crown_directed.py) 当次 SHA256 为 `064df527832309f9fc06441bb8216eb3b4242989a4f550f09e9ecc39078ccda5`；8192 角真 $\Gamma,T,T_u$ 点表为 `95f4f9676d8bc1b39d8e18489b418dfafb5d5372bcd1678a5ec020a70177d413`；标量回执含 256 径条的临时细目，SHA256 `c9357eb4949300adfe54984399823c51e1f34c1347972aee3915bdbd463dcddc`。
 
 | 全桥量 | $256\times8192$ 闭盒定向包围 |
 |---|---:|
