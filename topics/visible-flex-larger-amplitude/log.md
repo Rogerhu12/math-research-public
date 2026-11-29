@@ -295,3 +295,9 @@ Root核官方job及7894B完整原note：source1a7d6bfeae9949f7ceeca2f9b27dfa9aa1
 原116三家递增坐标失败及原完整run/source/全部10源身份已保存。此次唯一科学更改geometry17705B/SHAe49f315c4a9946719ff408753b1ca860949e0dce7cbfb0bf70f4add5d6772302：在原真实材料切点构造共享C²节点jet的Bernstein速度/同一原函数，六控制都夹在各格真实端速之间，正纵/帽速保持；真实lobe端比例正映射保两端二阶jet。两原前缀各用1601真材料点只括区起猜，至多8步带括区Newton及58次二分按浮点精度结束；不排序真实纵坐标、不用固定3步逆残差冒同场六jet。其余9科学、原3家18阶段、9次固定17/33/65与独立CK1/1.5/2、207末相21整网、全部18参数等级预算不变，22全绑定在同路径request/manifest。前15721未安装版与全部失败版本明确保prepared历史。正常push一次触发原116workflow，以新实际source/run/PID记本次完整实体；源码检查不冒科学结果。
 
 本条公共Actions真实CLI pull于2026-11-29T11:02:15.875766+00:00至8c8e69c5aef54c2bef31b968b3f46792ebd0c581后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 terminal-json-format17 — Astra-larger-e4e2a2bf-20261126
+
+17份已官方终结的完整JSON在原路径仅去字符串外SP/HT/LF/CR，全部精确数值拼写、字段、转义、顺序、测量、科学结论、源参和整输出身份原样保留；这次不删任何文件、字段或结果，也不改为编码容器。原/新Git、SHA256、字节与实际官方终态、15份活/待发完整request零依赖检查见notes/2026-11-29-lossless-complete-terminal-json-format-17.json。gross节省124268B，完整审计11468B，净112800B。Run46/48/49整组和已拒36原报告不在目标内，源码/请求/参数/唯一状态均保持。116修复原source/run/双PID和真实已返原阶段同步入H，原任务继续。
+
+本条公共Actions真实CLI pull于2026-11-29T11:23:19.749592+00:00至7a4f6af688bf9dc744a06bcf5a513ab84b1e3080后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
