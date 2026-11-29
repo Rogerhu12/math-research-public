@@ -101,3 +101,5 @@
 - [R150-NPFINITE：真实有限支持参数的唯一平均相位根](results/R150-nonlinear-unique-finite-supported-parameter-for-the-genuine-averaged-phase.md) — 原739全窗已实收，真|κ|≤9e−6支上O′>.0295、secant>.0365、唯一|κ(t)|<5.32e−6，光滑依赖原waist参数；全raw差<.237|κ|。尚未同时平腰、fullrotation、外端与共同固定metric。
 
 - [R150-PHASEROT：真负解的完整目标旋转与光滑共轭](results/R150-nonlinear-genuine-full-target-rotation-and-smooth-phase-conjugacy.md) — 真实固定外核支上|κ|<7e−6可使全folded return目标旋转恰成，331点真trapezoid/coboundary付全部非constant误差；Yoccoz给光滑共轭。不授旧strip/导数定量或κ(t)连续，平腰、外端与同fixedmetric族仍待。
+
+- [R150-TC96BLOCK：原两SC范数门对所有对角权与左逆均不可过](results/R150-finite-actual-TC96-negative-column-obstruction-to-both-SC-matrix-gates.md) — 完整TC96已花首负列费给Xi>745/s1而原signed试探‖M‖<.091，故全部原ρ≥1。排除指定预算，实际算子可逆性未由此决定；无需重算旧目标。

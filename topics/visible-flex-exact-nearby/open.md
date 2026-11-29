@@ -165,3 +165,5 @@ NTRACE/NCOLLAR真实同腰负核已到全正root collar，但外body/caps未匹�
 原CℱB/PH⁻¹次序、全部negative/ν/height/phase/normalizer/第四Robin/腰、qν−Z≤.005、H1/fullmean/residual0、全C0/γA0/H8193、tame/可求和迭代、B/C/Cmean/period/holonomy/单world/双regular caps及最终固定metric全部义务继续，达到README真闭嵌入族才结束。
 
 **R150-PHASEROT已证明**：[完整证明](results/R150-nonlinear-genuine-full-target-rotation-and-smooth-phase-conjugacy.md)。同固定外核的真负解可实选|κ|<7e−6，使全两ray物理return的旋转数恰Ω15，且存在光滑degree-one真共轭；331真实平移的全点误差<5.9e−8被两端均值符号6.15e−8夹住，Yoccoz原定理p335已核。未授g′定量/旧strip、κ(t)连续或同fixedmetric/平腰/外帽联合。
+
+TC96BLOCK排除两原SC各向同性norm证书（任意B/正对角权均ρ≥1），不是实际算子奇异；改走真正signed根/腰响应，旧大误差不删。
