@@ -265,3 +265,5 @@
 - [R866（已证明）：一实均曲率场、双侧全部Hopf矩、有界传播与真实外端空间位姿](results/R866-one-real-mean-curvature-field-and-both-marked-Enneper-Hopf-moments.md)
 
 - [R867（已证明）：真Enneper特征缝三阶兼容与精确半径设计单行](results/R867-four-characteristic-marks-and-an-exact-radius-design-equation-at-the-Enneper-seam.md)
+
+- [R868（已证明）：固定角频均曲率无精确根，且固定实体角次数与曲率界给实际Gram正间隙](results/R868-fixed-angular-bandwidth-excludes-an-exact-Enneper-annulus-and-gives-a-positive-Gauss-defect.md)
