@@ -1,0 +1,39 @@
+{
+  "number": 3862,
+  "message": "ISP R150: exclude entire Z minus six genus two by full projective actual Sec incidence",
+  "archiveH": "notes/2026-11-29-HANDOFF-before-Zminus6-entire-3862-8542.md",
+  "archiveOpen": "notes/2026-11-29-open-before-Zminus6-entire-3862-8542.md",
+  "hLines": [
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 22:55本地终端不可用；后续以本题runner真实部分clone/pull及逐条git push，拒推立刻pull --rebase循环；已成数学不重跑。"
+    ],
+    [
+      "- 外均值5",
+      "- 外均值5仅Cat3/dimW4/y∉W；rankH4余211/1⁴。单半/λ=−µ整支闭，2+2全局T/U；κ0必要C41/尾冻。新[Z−6整个pa2闭](results/R150-appendix-unit211-Z-minus-six-active-simple-zero-projective-Sec-incidence-empty-and-entire-genus-two-exclusion.md)：完整P1⁴极式/Sec关联，p11全部两二次位置及两∞中心原K逆Hankel非零，primitive下降；原PN及已付零值节点覆盖长度。0数学执行；Z2整稿待刊，续一般Z/(1,4)与S0。"
+    ]
+  ],
+  "openLines": [
+    [
+      "1. rankH4",
+      "1. rankH4余211/1⁴；单半及λ=−µ全闭，2+2全局T/U，续一般J/S0；κ0必要C41/尾冻，转新真γ原支持。[unit211 Z−6整个pa(C4)=2原图闭](results/R150-appendix-unit211-Z-minus-six-active-simple-zero-projective-Sec-incidence-empty-and-entire-genus-two-exclusion.md)：活动T分歧保完整一次因子，P1_A×P1_C×P1_l×P1_[a:b]闭比例/Sec关联；p11全有限二次位置、∞及碰撞中心Hankel单位，primitive下降不需平坦。先付旧Z/T/S零值节点再用全PN u²/u³长度，完整pa2闭；Z2独立整稿待刊，一般Z/(1,4)及主ISP开。"
+    ]
+  ],
+  "indexEntry": "- **整原图完成／unit211 Z=−6 的完整亏格二类型** — [R150-appendix-unit211-Z-minus-six-active-simple-zero-projective-Sec-incidence-empty-and-entire-genus-two-exclusion.md](results/R150-appendix-unit211-Z-minus-six-active-simple-zero-projective-Sec-incidence-empty-and-entire-genus-two-exclusion.md)：blob710435886724555a0d5658b0b772cef54f6447f3；纯证明0程序。活动简单T完整极式H−βB=l aA²aC，真实K逆中心与全部P1⁴闭比例/Hankel关联；p11覆盖全部两二次代数、两∞/碰撞，D0范数2/10/4及∞值3/8全非零。逐P1 primitive下降付QQ2全图空，再结合全PN u²/u³及准确旧U0节点/双分歧，整个Z−6 pa2闭，全部厚度保；一般迹不改，(1,4)/一般Z仍开。",
+  "logLines": [
+    "新纯稿710435全文与原K逆/两∞/范数已读核；活动T分歧保完整一次因子l，不倒其头，不压成旧a=h0图，一般迹/尺度保。p11两二次全部位置及C3/∞均排，D0范数2/10/4和∞值3/8非零。",
+    "真正闭P1⁴比例+实际中心Hankel关联，铅笔及K逆向量在每剩余点非零；逐P1 primitive下降付整个QQ2空性，不需平坦/不丢降头∞，有限型QQ极大理想覆盖全厚度。",
+    "全PN u²/u³长度先付经过Z与(T,S)的U0节点边界，再用外部/活动T及双分歧排整个Z−6 pa2。数学执行0；λ整支已推e1136e50，继续Z2、S0与一般Z/(1,4)。",
+    "22:55本地终端不可用，待写调用已终止且远端确认未刊本条。启用自有分支isp-8542-native-publisher-20261129-2305的课题外workflow invariant-subspace-8542-native-publisher.yml；只用runner运行时标准token、真实部分clone/pull核两README及git push/NFF重基循环，不用或存用户PAT，不执行数学。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-unit211-Z-minus-six-active-simple-zero-projective-Sec-incidence-empty-and-entire-genus-two-exclusion.md",
+      "blob": "710435886724555a0d5658b0b772cef54f6447f3"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-29-native-runner-publication-driver-8542.py",
+      "blob": "088aa20c46c4e25135180b72c3de7ba9ee883f77"
+    }
+  ]
+}

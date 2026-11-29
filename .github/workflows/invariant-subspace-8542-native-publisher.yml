@@ -1,0 +1,38 @@
+name: ISP 8542 native one-conclusion publisher
+on:
+  push:
+    branches: [isp-8542-native-publisher-20261129-2305]
+    paths:
+      - 'topics/invariant-subspace-problem/notes/native-publish-requests-8542/current.json'
+permissions:
+  contents: write
+concurrency:
+  group: isp-8542-native-one-conclusion-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      ISP_PIN: ${{ github.sha }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - name: Actual partial main checkout and immutable publication input
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/isp-native-publisher/public"
+          cd "$RUNNER_TEMP/isp-native-publisher/public"
+          git init -q
+          git remote add origin https://github.com/Rogerhu12/math-research-public.git
+          git config remote.origin.promisor true
+          git config remote.origin.partialclonefilter blob:none
+          git sparse-checkout init --no-cone
+          git sparse-checkout set --no-cone '/README.md' '/topics/invariant-subspace-problem/README.md' '/topics/invariant-subspace-problem/HANDOFF.md' '/topics/invariant-subspace-problem/open.md' '/topics/invariant-subspace-problem/results.md' '/topics/invariant-subspace-problem/log.md'
+          timeout 120s git fetch --no-tags --filter=blob:none --depth=1 origin main
+          git checkout -b main FETCH_HEAD
+          timeout 120s git fetch --no-tags --filter=blob:none --depth=1 origin "$ISP_PIN"
+          git show "$ISP_PIN:topics/invariant-subspace-problem/notes/2026-11-29-native-runner-publication-driver-8542.py" > "$RUNNER_TEMP/isp-native-publisher.py"
+          git show "$ISP_PIN:topics/invariant-subspace-problem/notes/native-publish-requests-8542/current.json" > "$RUNNER_TEMP/isp-native-publication-request.json"
+          python -u "$RUNNER_TEMP/isp-native-publisher.py" "$PWD" "$RUNNER_TEMP/isp-native-publication-request.json"
