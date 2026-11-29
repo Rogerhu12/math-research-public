@@ -92,3 +92,20 @@ source 86535e20039ca1e87086c926286cc2adbd9b7a47，run [46264245823](https://gith
 ## 2026-11-29 13:33:13 UTC — 原生产实际启动
 
 实际source53100ada5da2c29b1e03ce5fa06b10dc87590a3f，run [46267290603](https://github.com/Rogerhu12/math-research-public/actions/runs/46267290603)，job141360000052，attempt1。13:24:29开始，checkout成功；固定镜像于13:25:07拉取完成，原完整计算步骤自13:25:07运行。13:27 job仍in_progress，完整job日志端点尚BlobNotFound/404，故尚未核读G14/实际native计数/终门，也不作生产PASS声明。按该真实起点21000秒到19:15:07 UTC；仍按实际终态和完整日志核验，不以预计时间替代结果。
+
+
+## 2026-11-29 — v22原生产的真实终态及剩余瓶颈
+
+原source仍为53100ada5da2c29b1e03ce5fa06b10dc87590a3f，run [46267290603](https://github.com/Rogerhu12/math-research-public/actions/runs/46267290603)，job141360000052，attempt1。根在19:20:38 UTC取得终态：failure；计算步骤在19:15:07收到signal15并exit124，准确到达原21000秒上限。主机明确返回pipeline incomplete，**原生产没有PASS**；不是内存退出，也没有用已通过的小型软件替换原返回。
+
+根取得完整解码job日志，保初始BOM，以UTF-8重算为942591 bytes，SHA-256：
+
+\`af5c44ef0f30a6f0390667250e940fc5c445fba657774e2a4ecb873f19c2aa7c\`。
+
+逐条解析全部16对RESULT/SHA，严格对原JSON字节重算，16对均相符。当前G14、实际生产binding、原两hook和两次完整原infinity row包含回执均返回。固定请求112源、前103源与48软件源见证保留；没有改原系数域或厚几何输入。
+
+瓶颈可从真实stage定位：18:06:33之前原2255长的全部商链关闭；18:06:49全部306行、全部2255个依赖边界保留；18:07:10完整306行多项式Hermite边界组装完成。其后的canonical row full polynomial B product在19:09:25最后报告160/306，随后至时限仍未完成。该阶段每行仍需在原域验证完整的rB=h；不能因为已经得到候选H就删除这一核验。原Y/X、另一原右视图、双包含、postideal及最终完整投影返回未全部到达，不声称这些终门已通过。
+
+本次不原样重跑。若继续计算，须在保留同一完整rB=h与后续所有原门的前提下，查清当前actual complete-product binding为何仍耗时，再给新的独立软件对照和实际资源证明；旧native软件PASS不自动给新代码。固定系数素数29的原AJ shadow，即使将来完整通过，也不等于主目标的无穷个系数素数p。
+
+日志与矩阵均不入库，只登记源、参数、run、字节哈希和实际结果。19:20:38本地执行器实际仍“No usable execution environment”；本次小文本使用根README8备用通道，不把API读当成实际pull。

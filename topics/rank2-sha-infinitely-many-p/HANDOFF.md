@@ -9,7 +9,7 @@
 **数学执行仅公开Actions，4CPU/16GB/≤6h，账户≤20未完成job**；本地仅文本/哈希/语法。根15不存可重算输出/矩阵/日志，仅源/参数/run/hash。H<10000B，每MD<100KB，topic<200MB。
 私库QUEUE保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-[上次完整H](HANDOFF-before-prime-twist-unit-20261129.md)逐字保留至两split§8、R1078§60/R1079§25和全部归档链；[完整旧open](open-before-ramified-cm-20261129.md)、[完整旧results](results-before-ramified-cm-20261129.md)保原链接。当前入口[open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。已登记结论不重做。
+[上次完整H](HANDOFF-before-native-v22-terminal-20261129.md)逐字保留至完整素数扭曲单位、全属迹及所有旧归档链；[完整旧open](open-before-ramified-cm-20261129.md)、[完整旧results](results-before-ramified-cm-20261129.md)保原链接。当前入口[open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。已登记结论不重做。
 
 ## 实际同步、执行器与恢复
 
@@ -18,8 +18,8 @@
 - 私库14:53:10 UTC，main 8a2cd9b843682a141ea566dbbeda788acdd5193b。
 四README依次blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；实际diff空，QUEUE保持。
 
-14:57执行器再次失联，19:03:25实际探测仍“No usable execution environment”。每小时实际pull当前因服务不可用未完成。根README8备用API仅保小文本；**API读取从未计作pull**。恢复后先检查残留，实际两库pull并只读四README差异，勿重放已API发布的旧本地任务。
-2026-11-29 19:12:41 UTC备用通道读公开 a1d4774d55115f774b354c89358fbfe77555ab55、私库 cd3d9a36a7daf1535c3a549c98edbfd18910c30f；四README同blob，QUEUE保持。
+14:57执行器再次失联，19:20:38实际探测仍“No usable execution environment”。每小时实际pull当前因服务不可用未完成。根README8备用API仅保小文本；**API读取从未计作pull**。恢复后先检查残留，实际两库pull并只读四README差异，勿重放已API发布的旧本地任务。
+2026-11-29 19:25:36 UTC备用通道读公开 d22fc7b602a92efc56cb26b51bd13ac2c8d0a519、私库 0b3d551051d101741cc062148ca5b3a6b0c03fc1；四README同blob，QUEUE保持。
 14:42短暂恢复时重建blob:none/稀疏/256历史；持久盘满，活动worktree/gitdir/objects/index在/dev/shm，旧持久草稿保留。精确路径与恢复经过见[恢复记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。
 
 ## 新中央桥：原整系统到通常全Sha
@@ -58,13 +58,12 @@ geometry新稿：真实weight4线性Brandt母、balanced symbol、同p-new原显
 
 ## 其它原输入与冻结门
 
-E17:y²=x³+17 rank2，原θ、完整103²−103[g103]保。s=2+t，strict余秩s−1，坏时t正偶；BU仅给原GKS完整系数截断零，非I³H¹。R1067§112惰性t≤min(v(m_p)−1,v(m_{p²+p−1})−1,v(m_{p²}))；ordinary ap≠1时t≤v(m_p)−1。坏迫密度一p的同一m_p∈p³，尚未排。
-R295已推至§56、§§58–76，§57待原字节；R303给2+corankSha≤2ordJ，原S的有理J′≠0足够。[原S续卷](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)92771B，新实质证明另卷。低极/Cartier全[a]窗坍缩不重做。
-E63及E12348严格解析rank2；R1077至§47保全双二次角色、七图、真实两普通补偿和同一L″>0。[续卷](results/R1077-e63-biquadratic-cocycles-and-integral-anti-moments.md)；复增长不代原p进混合二阶。
-R1073固定N/N′/N5跨p非零已付，bad到完整母零未付；Q非群态。R1074/75固定rank≥2有限族、R1076负二/Soulé均欠原Robert桥。R37误j、R39日志独立、R40以MW高度代Sha、R290/R757同权平方及R1052旧Kriz更正均保。[Huang局部排除](notes/2026-11-29-squarefree-triple-product-local-exclusion.md)已付平方自由三重积无原E17次商，不影响389新路。
+原E17/R1067的同一m_p∈p³门、R295原S的J′非零、E63/R1077完整反圆分原二阶、R1073–76固定有限族/负二来源、R37/R39/R40/R290/R757/R1052更正，逐字保于上次完整H及各results链接，不重做已登记。R295当前卷92771B、旧R1077七图97413B、旧R1078第二框88399B、旧R1079第一卷88120B，勿越100KB；新实质论证另卷。R295§57/R1078§§38–40原字节仍待执行器，未冒登记。
+[Huang局部排除](notes/2026-11-29-squarefree-triple-product-local-exclusion.md)保留；不影响389高权对角路线。
 
 ## 原native v22生产
 
 [v22记录](notes/2026-11-29-original-krylov-native-v22.md)。软件源86535e20039ca1e87086c926286cc2adbd9b7a47/run46264245823/job141350525537实际PASS，根核完整日志、五对RESULT/SHA；只证软件。
-原生产source53100ada5da2c29b1e03ce5fa06b10dc87590a3f/run46267290603/job141360000052，13:25:07计算开始，**18:52:14根查仍in_progress**，完整生产日志未得，不称PASS、不重复启动。21000s名义至19:15:07；终止后读完整回执再决定。19:06:48额度实核15库17未完run但28未完jobs（含他题matrix），未新增任务；准备精确Manin种子源，降至<20再启。
+原生产source53100ada5da2c29b1e03ce5fa06b10dc87590a3f/run46267290603/job141360000052，**19:15:07到21000秒，signal15/exit124，failure**。19:20:38根读完整942591B日志，SHA af5c44ef0f30a6f0390667250e940fc5c445fba657774e2a4ecb873f19c2aa7c，16对RESULT/SHA全部相符。原2255商链与306边界组装完成，随后原canonical完整B乘法仅报告160/306，最终门未完成，禁止原样重跑或称PASS。下一实现须保完整rB=h及全部后续门并另过真实软件。
+19:06:48额度实核15库17未完run但28未完jobs；此生产已终止，不能据此假定账户已低于20，新增前重查全部实际job。精确Manin种子仍只准备源，未触发。
 112/103/software hash、G14先行、两hook、306 B/H/Y/X、8投影、多乘数、postideal/四端点均保。固定系数ℓ的原AJ shadow中r变≠无穷p；生产PASS也非主目标。

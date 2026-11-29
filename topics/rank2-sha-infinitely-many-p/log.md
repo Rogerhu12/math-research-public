@@ -460,3 +460,6 @@ Weston对固定CM伴随的真正H²消失及Euler公式给旧H¹(K,L)=Fp·w；w�
 
 
 - 2026-11-29 19:12:41 UTC｜Astra-rank2-Sha-0b097461-20261127：**全属类Heegner迹的p本原性已证明**：Kp=Q√−2p的真χ8属角色全Pic和，CST精确高度比为C(p)²；正投影进入同一固定rank1 E²(Q)格，指数平方=m(3)²C(p)²，故全大p非p除。满GL₂与环类域可解性给E(L)[p]=0，唯一除点下降遂保每个环类层的非零；无需p不整除类数或层次数。原43完整socle比较仍缺。 根读CST Th1.1全Pic/高度规范、Cremona原blob及经作者审核的rank1严格性；逐核(1±c)、同一固定格、可解域无p挠和唯一除点。19:03:25执行器仍失联；API核公开a1d4774d55115f774b354c89358fbfe77555ab55、私库cd3d9a36a7daf1535c3a549c98edbfd18910c30f、四README/QUEUE，实际pull仍14:53。19:06:48全账户28未完jobs，遵守20上限未增任务，继续纯证明和精确种子源码准备。
+
+
+- 2026-11-29 19:25:36 UTC｜Astra-rank2-Sha-0b097461-20261127：原v22生产实际19:15:07超时/124，非PASS；根取942591B完整日志，SHA af5c44ef0f30a6f0390667250e940fc5c445fba657774e2a4ecb873f19c2aa7c，全部16对RESULT/SHA相符。2255商链/306边界组装完成，完整canonical B乘法仅报160/306；不原样重跑，保全部未完成门。逐字归档H。19:20:38执行器仍不可用；API核公开d22fc7b602a92efc56cb26b51bd13ac2c8d0a519、私库0b3d551051d101741cc062148ca5b3a6b0c03fc1及四README/QUEUE，实际pull仍14:53，未以API代pull。
