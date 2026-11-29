@@ -54,4 +54,4 @@ R864付两真整核/全相/全±.1422：原中心Λ16 n·X>.000239；空间光�
 <!--run82-entire-periodic-temporal-lips-->82 [实测](notes/run82-entire-periodic-temporal-lips-46219235403-1.json) 双README真pull c6058fd77d1ecedb8fe66cfa3cc6032389364667
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull d3933dd74d339a8b84e0f47e5af61df63927c8ea
 <!--run64-shared-rim-continuation-->64 [实测](notes/run64-shared-rim-continuation-46200361420-1.json) 双README真pull ea010001e7e81e42b739d3e808aa95dca6152259
-<!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull cdcf4ffb4ed1e5b518b3eb9a17a118b3b6decd31
+<!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 818d1a475a4f655e7a1da653978f28f37da865b8
