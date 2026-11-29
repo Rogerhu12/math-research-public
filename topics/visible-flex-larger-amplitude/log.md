@@ -487,3 +487,9 @@ R949同R945新g的真负肩，两侧完整GC特征控制与六实SE3控制匹配
 上一管理回执77d1444b26b5f31a44fafcd96156bbfa0b0da21e真实log_retrieved=false，原因是当前gh拒绝向终端输出含转义序列的日志。此次按其实际提示加入--allow-escape-sequences，但stdout仍严格捕获到PIPE、不流向终端；人可读节选中ESC显式替为<ESC>，原全bytes/SHA另保。重新读取同一个已完成job，原格式维护失败原因仍须由真实节选确定后再修复；科学输入/预算不变。
 
 本条公共Actions真实CLI pull于2026-11-29T14:02:53.017511+00:00至cb9d635922c3880297730cc2cd108582202984a9后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 completed-129-exact-token-format — Astra-larger-e4e2a2bf-20261126
+
+真实失败run46268708782/job141364480619的完整日志16114B/SHA8e0a525869ec963f02d7973e23c265618157e6e7885cf6e95f55e3cf6424eb31已从公共Actions取回，错误明确为205954B旧DQ完成迁移清单无可得空白节省；其原件保留，此次排除。其余三大终态reader/有限13端口结果＋六worker比较、13已wait4有限诊断、112与独立wait4逐command/双PID/wrapper匹配的已终ownership，共129原件。所有旧Git/SHA/bytes和原结束证据已绑，16当前完整请求零依赖；新14份workflow完整on只self/其他题，原整树及当前实际git grep核本次129路径。已知小件毛节48223B，大件新大小由实际原byte计算，严格只删除字符串外空白、所有数值词/字段/原路径保。此前拒删组、活输入/父/唯一状态不动。
+
+本条公共Actions真实CLI pull于2026-11-29T14:14:27.586123+00:00至241a9173f3d32a5e214bb3aca7c48a911fa5dffa后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
