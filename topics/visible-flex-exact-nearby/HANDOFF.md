@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 13:08:32 UTC。
+维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 13:09:04 UTC。
 **总任务未完成，继续推进，不等用户回复。**
 
 ## 规则、接手与环境
 
-终端恢复后已用partial clone、必要小文本sparse检出，公开pull/规则已读 fb1a95aafbd8f24c602be5f96cf9fb79c3d8a31c；根/topic blob分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库pull/根已读 03608f965b0f2385c83d8b27e8ceb3e2b434d756，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
+终端恢复后已用partial clone、必要小文本sparse检出，公开pull/规则已读 536b4ceabc9e03dfe1b2a305b963376d64c9dff5；根/topic blob分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库pull/根已读 03608f965b0f2385c83d8b27e8ceb3e2b434d756，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
 每次pull（至少每小时）核两库根及topic规则、只读差异。子代理全部显式gpt-6.2-astra/ultra。新结论有完整证明才进results，逐条推送，禁止force；非快进立即rebase再推。终端不可用时按根#8只传<100KB完整小文本，以新父树非强制快进直至成功。
 此前私库索引/稀疏操作137且系统executor不可用，已以GitHub小文本持续推进。11:22 UTC系统恢复后重新partial clone，仅检出必要小文本，恢复终端git；共享磁盘紧张，不下载可再生大载体。详见[接手与TC三段续算](notes/2026-11-29-takeover-and-TCF-three-gaps.md)。不公布令牌，不上传可再算大数据。topic≤200000000B、H<10KB/open<30KB/Markdown<100KB；原不可重跑目标及全部旧false/unknown保持。
 
@@ -51,3 +51,5 @@ GitHub小文本API于12:19 UTC额度耗尽已停止轮询，正常终端git持�
 - **R150-FARHIGH已证明**：[完整证明](results/R150-finite-actual-selected-far-height-high65-and-mean-coupled-inverse.md)；同实际Qb、保独立mean与全physical角，已付正high≥65/mean再实消整个选定非mean远高度函数；单位高度的真实cut全even迹<26，返回<2^-31223190、逆≤1+2^-31223189。余128径向场、其真实Robin/负核/world/span和非线性同态门仍须解。
 
 - **R150-POSWORLD已证明**：[完整证明](results/R150-finite-actual-positive-block-preserves-phase-and-single-world-pivots.md)；同一selected Qb/SCAP/单一world下，strictν与共同竖平移在已解正high65/mean/far块的直接列恰零。故先实消此块保原cP∈(.038736784,.038768096)、cH∈(-.02547,-.02513)与三角pivot；一般P_X/H_X、非mean相位、第四Robin和负waist仍保。
+
+- **R150-FARLOW已证明**：[完整证明](results/R150-finite-actual-selected-height-perturbation-of-low-body-and-Robin-rows.md)；在真实余128径向场范数U=body L²+cut even+outer even上，诱生选定height<2^-31223170 U，额外低ordinary体<2^-31223166 U、真physical Robin<2^-31223186 U；原weighted高根/独立root mean/65:96自由odd全列保。未付的非far反馈不能由此极小数替代。

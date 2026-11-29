@@ -89,3 +89,5 @@
 - [R150-FARHIGH：实际high65、独立mean和整个选定远高度的联合逆](results/R150-finite-actual-selected-far-height-high65-and-mean-coupled-inverse.md) — 同实际Qb、保独立mean与全physical角，已付正high≥65/mean再实消整个选定非mean远高度函数；单位高度的真实cut全even迹<26，返回<2^-31223190、逆≤1+2^-31223189。余128径向场、其真实Robin/负核/world/span和非线性同态门仍须解。
 
 - [R150-POSWORLD：Prove actual positive-block elimination preserves the two world and phase pivots](results/R150-finite-actual-positive-block-preserves-phase-and-single-world-pivots.md) — 同一selected Qb/SCAP/单一world下，strictν与共同竖平移在已解正high65/mean/far块的直接列恰零。故先实消此块保原cP∈(.038736784,.038768096)、cH∈(-.02547,-.02513)与三角pivot；一般P_X/H_X、非mean相位、第四Robin和负waist仍保。
+
+- [R150-FARLOW：Bound the actual selected-height perturbation of every remaining low and root row](results/R150-finite-actual-selected-height-perturbation-of-low-body-and-Robin-rows.md) — 在真实余128径向场范数U=body L²+cut even+outer even上，诱生选定height<2^-31223170 U，额外低ordinary体<2^-31223166 U、真physical Robin<2^-31223186 U；原weighted高根/独立root mean/65:96自由odd全列保。未付的非far反馈不能由此极小数替代。

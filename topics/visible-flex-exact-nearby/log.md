@@ -255,3 +255,7 @@ results.md的R150前完整索引移至同层results-before-R150.md，保持<100K
 2026-11-29 13:08:25 UTC — **R150-POSWORLD**
 
 同一selected Qb/SCAP/单一world下，strictν与共同竖平移在已解正high65/mean/far块的直接列恰零。故先实消此块保原cP∈(.038736784,.038768096)、cH∈(-.02547,-.02513)与三角pivot；一般P_X/H_X、非mean相位、第四Robin和负waist仍保。 同原源/角/mean/δ*全保，严格只消已经证明的完整正high/mean/far块；其余全物理低/负与非线性族仍未完成。
+
+2026-11-29 13:08:58 UTC — **R150-FARLOW**
+
+在真实余128径向场范数U=body L²+cut even+outer even上，诱生选定height<2^-31223170 U，额外低ordinary体<2^-31223166 U、真physical Robin<2^-31223186 U；原weighted高根/独立root mean/65:96自由odd全列保。未付的非far反馈不能由此极小数替代。 同原源/角/mean/δ*全保，严格只消已经证明的完整正high/mean/far块；其余全物理低/负与非线性族仍未完成。
