@@ -17,6 +17,7 @@ def main():
     parser.add_argument("actual_source_record", type=Path)
     parser.add_argument("target_lambda", type=float)
     parser.add_argument("label")
+    parser.add_argument("--halfwidth", type=float, help="Use this original material halfwidth for a new design window")
     args = parser.parse_args()
     if not 0 < args.target_lambda <= 1 or Path(args.label).name != args.label or args.label in (".", ".."):
         parser.error("a positive target at most one and a fresh directory name are required")
@@ -46,6 +47,8 @@ def main():
         np.savez(stream, **values)
     config = json.loads(Path(command[option("--core-config")]).read_text())
     config["homotopy"] = args.target_lambda
+    if args.halfwidth is not None:
+        config["halfwidth"] = args.halfwidth
     core = work / "core-config.json"
     core.write_text(json.dumps(config, indent=2) + "\n")
     stage = work / "command.json"
