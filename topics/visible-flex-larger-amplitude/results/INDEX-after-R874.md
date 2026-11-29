@@ -251,3 +251,7 @@
 ## Run73修后740bde7c — 独立取消与未知后缀
 
 [完整末态](../notes/2026-11-29-run73-corrected-four-family-cancellation-and-actual-coarse-returns.json)，28654B/Git27ea02898c7474eb47d36bf2f25bb453b8d91b9c。run46212994496/1/job141190654608 cancelled07:55:17Z，实际最后01:58:03Z观测；父2780/2804–2807全无退出码，两个plain各5首层报告5网，两个prebent零返回；原60/60只实10/10，余50/50未知。真Gram6157.5713/4940.7797、曲率149429.976/33060128.405、normal球与真实材弦败，完整实际最坏材料标签及报告/mesh整身份保。取消不补未知科学结论。
+
+## R893有限原实体扩展 — 同一真材料路径的正容差障碍
+
+[完整更新](R893-a-real-through-disk-material-path-obstructs-the-entire-prescribed-R885-middle.md)，12053B/Git835a355ff5f5784824e7c9393ce7f3b0efb24e45；保原6230B解析结论。原94/101共同quintic初实体上真材料路径<4.386、指定末弦>4.418，迫相对Gram容差ε>.014。按实际有限构造的理想Gauss节点/权重与Hermite原函数给界，不写全binary64逐操作区间证；不泛化换初g或换指定边界。原解析初g的>.0166范围原封保。
