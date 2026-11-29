@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1335（已证明）**：[R1335](results/R1335-original-four-Mordell-rank-one-and-prime-index-perfect-power-descent.md)：四个M_d:y²=x³+27d³自含二下降给秩1、挠C₂；实际δ=[3d]锁整自由生成元G_d，原P=nG_d、(n,6)=1。三次类[y+3d√3d]若平凡即使原二挠可约，故排3|n；p处及二处真好超奇已核，B_n=Z^p且支集恰原j分母。最大素因子r→∞，B_r=Z_r^p>1，任q|B_r有q≥2p−1、q>r、2r|#M_d(Fq)，形式群单位乘法逐赋值保持完幂；r≫√(p logp)。整起点的一般完幂有限性仍未付。
+
 - **R1334（已证明）**：[R1334](results/R1334-original-Cauchy-pencils-and-unique-Fourier-norm.md)：原Q(x)=K det(B−xA)，A=C01 C11⁻¹C10、B=C02 C22⁻¹C20，K为完整非零尺度；e=−2vKdetB。若e0，kerB恰一维，由f=Π_I0(X−i)/Π_I2(X+j)的残数ξ及C20u=C22ξ唯一规范；K₄=−96v²K(detH)²uᵀAu/(δ²detC22)。两组Cauchy逐元、平方节点F0F1F2=Y^m−1及g=Q2/P0·Σωj/(X−j)均精确付真实输入。唯一待证是这个指定uᵀAu非零，有限域无正定性。
 
 - **R1333（已证明）**：[R1333](results/R1333-original-global-second-order-Fourier-Cartier-and-logarithmic-Pade.md)：原完整G满足全二阶Sturm方程；精确反向C_μ[(μ−w^p)dμ/(hG²)]=(μ′−w)dμ′/h(μ′)，外部w线性、全专门化合法。三极源L′=(v²/c²)(wμ−c)/h及唯一proper R/G给h(GR′−RG′)=μ−w^p−(v²/c²)(wμ−c)G²，分歧点−hRG_μμ=1。只积到p−1的真log矩阵给所有原g_i=(−1)^iD_i/D_m(0)，Cauchy三块与最高w阶迫分母常单位。两Frob图横截不代原B重数界，e/K₄仍待。
