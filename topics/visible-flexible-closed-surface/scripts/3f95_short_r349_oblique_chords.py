@@ -111,7 +111,7 @@ def main():
     u=np.arange(args.angles)*2*np.pi/(3*args.angles)
     left=trace(ports.left(u),u)
     rows=[]
-    def add(slope,family):
+    def add(slope,family,parameter):
         delta=L*float(h@slope)
         if delta>np.pi+1e-10:return
         q=u+delta
@@ -120,7 +120,7 @@ def main():
         upper=lengths[-1]
         if not upper>0:raise ArithmeticError("Invalid trial path length")
         ch,turn,mer=lower_bounds(left,right,args.radius,abs(delta)<1e-16)
-        row=dict(family=family,delta=delta,target_path=upper,quadrature4_8=abs(upper-lengths[0]))
+        row=dict(family=family,path_parameter=float(parameter),delta=delta,target_path=upper,quadrature4_8=abs(upper-lengths[0]))
         for tag,val in (("chord",ch),("reach",turn),("exact_meridian",mer)):
             if val is None:continue
             i=int(np.argmax(val))
@@ -131,19 +131,19 @@ def main():
     for v in np.unique(np.r_[np.linspace(0,.95,73),1-10.**(-np.linspace(1.35,7,41))]):
         momentum=v*np.sqrt(G.min())
         slope=momentum*np.sqrt(E/G)/np.sqrt(G-momentum**2)
-        add(slope,"piecewise_Clairaut")
+        add(slope,"piecewise_Clairaut",momentum)
     base_slope=np.sqrt(E)/G
     for delta in np.linspace(0,np.pi,65)[1:]:
-        add(delta*base_slope/(L*float(h@base_slope)),"normalized_warped_linear")
+        add(delta*base_slope/(L*float(h@base_slope)),"normalized_warped_linear",delta)
     def worst(k):
         return max((r for r in rows if k in r),key=lambda r:r[k]["ratio"])
     result=dict(schema="actual-frozen-two-port-cross-angle-reach-chord-v1",source=arc.hashfile(Path(__file__)),
         target_sha=tid,packet_sha=arc.hashfile(packet),donor_sha=donor,space=space,physical=d,rotation=rot,
-        reach=args.radius,angles=args.angles,spans=len(h),paths=len(rows),maximum_quadrature_change=max(r["quadrature4_8"] for r in rows),
+        reach=args.radius,angles=args.angles,spans=len(h),paths=len(rows),integral_mesh=mesh.tolist(),maximum_quadrature_change=max(r["quadrature4_8"] for r in rows),
         frozen_common_g=design.arrsha(recorded),worst_chord=worst("chord"),worst_reach=worst("reach"),
         meridian_direction_test=worst("exact_meridian"),rows=rows,
         interpretation="Floating path evaluation. Positive lower ratios require directed validation; the meridian-direction test is necessary only for an exact isometry of the prescribed metric.")
-    summary={k:v for k,v in result.items() if k!="rows"}
+    summary={k:v for k,v in result.items() if k not in ("rows","integral_mesh")}
     if args.multi_anchor:
         multi=module(HERE/"3f95_short_arc_multi_anchor_obstruction.py")
         evidence=multi.probe(trace,ports,d,mesh,rule,gm,args.multi_anchor,args.radius)
