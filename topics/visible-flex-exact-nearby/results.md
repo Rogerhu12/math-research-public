@@ -85,3 +85,5 @@
 - [R150-NPTRUE：真实负解、固定外核的原ν相位正枢轴](results/R150-nonlinear-true-off-constraint-phase-pivot-with-fixed-outer-core.md) — 固定真实外核及root collar，在真正负解上取原ν方向；完整off-conjugacy两腿/终端Jacobian/独立mean保，平均缺陷<1.94e−7、真导数.0317<O′(0)<.0458。仅一点导数，未授有限κ根、腰补偿或最终族。
 
 - [R150-MIXEDRIMS：两条真实移动边界的同metric混合曲率延拓](results/R150-supplement-mixed-curvature-continuations-of-both-actual-moving-ruled-rims.md) — 新RULED真实annulus两口均保同一度量、完整位置/标架/二形Cauchy迹与周向period，可经同一变型metric延拓到真正随t变的正曲率小片；解析中心与严格负buffer唯一性粘接。仍有两人工边界，闭合与新边界reach未付。
+
+- [R150-FARHIGH：实际high65、独立mean和整个选定远高度的联合逆](results/R150-finite-actual-selected-far-height-high65-and-mean-coupled-inverse.md) — 同实际Qb、保独立mean与全physical角，已付正high≥65/mean再实消整个选定非mean远高度函数；单位高度的真实cut全even迹<26，返回<2^-31223190、逆≤1+2^-31223189。余128径向场、其真实Robin/负核/world/span和非线性同态门仍须解。

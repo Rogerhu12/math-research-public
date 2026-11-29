@@ -247,3 +247,7 @@ results.md的R150前完整索引移至同层results-before-R150.md，保持<100K
 2026-11-29 13:01:31 UTC — **R150-MIXEDRIMS**
 
 新RULED真实annulus两口均保同一度量、完整位置/标架/二形Cauchy迹与周向period，可经同一变型metric延拓到真正随t变的正曲率小片；解析中心与严格负buffer唯一性粘接。仍有两人工边界，闭合与新边界reach未付。 原有限U/cuts/b0与完整初值先固定，δ-independent常数可极大，无数值δ/reach承诺。引用Nishida/Kato primary DOI，局部正patch不当闭帽。
+
+2026-11-29 13:05:48 UTC — **R150-FARHIGH**
+
+同实际Qb、保独立mean与全physical角，已付正high≥65/mean再实消整个选定非mean远高度函数；单位高度的真实cut全even迹<26，返回<2^-31223190、逆≤1+2^-31223189。余128径向场、其真实Robin/负核/world/span和非线性同态门仍须解。 FHC.1同Qb已入SCAP.3双值域；原long图真正只需rb=2^-60/B1=16rb的零宽operand，未由Sobolev假设推正strip。实际H^1/2↔H^-1/2能量trace含mean原独立列，整函数反馈保原单位。
