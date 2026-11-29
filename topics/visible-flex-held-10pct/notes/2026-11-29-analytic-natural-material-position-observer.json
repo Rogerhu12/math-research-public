@@ -1,0 +1,47 @@
+{
+  "kind": "natural_actual_material_position_observer_prepared_no_capture",
+  "source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/observe_actual_material_position_queries.py",
+    "sha256": "94d1275bf79b7ead9c4348861a7cadfdf316bf710cfe96bbcec1755a76f4f676",
+    "bytes": 18228
+  },
+  "proof_and_scope": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-29-analytic-natural-material-position-observer.md",
+    "sha256": "d29f4533a3c39aa0b4560fad3b868236bf70d1c6475c72873158df4dd4d06e10",
+    "bytes": 9931
+  },
+  "actual_source_only_receipt": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/analytic-natural-material-position-observer-preparation-20261129-a/source-only.json",
+    "sha256": "77d547b47a5a3b8acb4bb804a731727fc9807a0817fe80249da05cc0e207ec8b",
+    "bytes": 3672
+  },
+  "actual_tool": {
+    "chunk_id": "4c25a4",
+    "exit_code": 0
+  },
+  "in_memory_compile_passed": true,
+  "actual_CLI_returncodes": [
+    0,
+    0
+  ],
+  "maximum_child_rss_KiB": 13184,
+  "actual_material_instances_constructed": 0,
+  "actual_integral_or_evaluate_calls": 0,
+  "actual_capture_performed": false,
+  "old_points_or_true_oracle_queries_repeated": 0,
+  "source_only_does_not_claim_installed_hook": true,
+  "original_numeric_errors_propagate": true,
+  "ordinary_metadata_failure_is_nonblocking": true,
+  "observation_maximum_actual_points_default": 11,
+  "all_physical_position_columns_and_xyz_retained_per_selected_point": true,
+  "supplied_angular_jets_captured": false,
+  "finite_function_derivative_consistency_claimed": false,
+  "posterior_required_fixed_literal_material_u_and_all_true_sector_branches": true,
+  "existing_paid_oracle": {
+    "source_sha256": "d1b395d4ffe6b3d6a0d7b3e4df6eedd4d468c4c8092497999abdc4f672b98b13",
+    "query_report_sha256": "e8998ef090f06d5a2045a9e47b848cec1396cfce7b9d842b8fce6947986f2acc",
+    "used_in_this_preparation": false,
+    "initial_M40_coefficient_scope_only": true
+  },
+  "scientific_arrays_recorded_in_repository": false
+}
