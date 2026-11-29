@@ -20,6 +20,13 @@ if q.returncode==0:
         receipt["publication56_original_log"]["body_not_uploaded"]="Whole original exceeds 100KB; kept local."
 else:
     receipt["publication56_original_log"]={"returncode":q.returncode,"diagnostic":q.stderr.decode("utf8",errors="replace")}
+if os.environ.get("CENSUS_LOG_ONLY")=="1":
+    raw=(json.dumps(receipt,ensure_ascii=True,separators=(",",":"))+"\n").encode()
+    meta=put(raw)
+    with open(os.environ["GITHUB_OUTPUT"],"a") as out:
+        for key,value in meta.items(): out.write(str(key)+"="+str(value)+"\n")
+    print(json.dumps(meta),flush=True)
+    raise SystemExit(0)
 old_desc={"path":p.TOPIC+"notes/2026-11-29-whitespace-zero-reference-full.json","bytes":32147,"git_blob_sha":"c39add01ff6f27a7483c95a988e99cbd7aae3bfa","sha256":"4e0e1ec04e3520186ca530f9f440ac95a2bb0924d5bca11a3ae6b7556d0bc2b9"}
 old=json.loads(p.source(old_desc))
 excluded={c["path"] for c in old["candidate_rows"]}
@@ -27,7 +34,7 @@ with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
     repo=Path(tmp)/"main"
     p.call(tmp,"clone","--filter=blob:none","--single-branch","--branch","main","--depth=8","--no-checkout","https://github.com/"+p.REPO+".git",str(repo))
     p.call(repo,"sparse-checkout","init","--no-cone")
-    p.call(repo,"sparse-checkout","set","--no-cone","--stdin",data=("/README.md\n/"+p.TOPIC+"README.md\n").encode())
+    p.call(repo,"sparse-checkout","set","--no-cone","--stdin",data=("/README.md\n/"+p.TOPIC+"README.md\n/"+p.TOPIC+"notes/\n").encode())
     p.call(repo,"checkout","main")
     head,when,reads=p.pull(repo)
     receipt["actual_cli_pull"]={"head":head,"utc":when,"readmes":reads}
