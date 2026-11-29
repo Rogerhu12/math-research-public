@@ -556,3 +556,7 @@ R339已登记：在同一六σS内反复展开σ2=δ^m σ_(2δ^-m)∏Θ_(2δ^-h)
 ### R295§8：原principal对数导数的全共轭有限类与两个真实反导
 
 原整数权B_r、真实互补Fourier、全域非零及两个反导严格付清；双零迫两p位整性，但全共轭复界尚未给非零矛盾。 [同编号全文](../results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md)。
+
+### R295§9：原双反导的全有限平坦函数、真theta迹及全部集中核成本
+
+真实有限平坦X、全有限处单生成商、固定theta提升及相容迹已付；集中核复端达平方根尺度，但3处指数成本及原整行抵消仍保留。 [同编号全文](../results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md)。

@@ -30,3 +30,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 原29/同一shadow/全部厚点2453、64及极小性、原F/P认证、四矩阵/两独立HNF/postideal/正反包含均须通过。v20实G14成功且2255全商链闭，但21000s/124未得原outer终门；不能称PASS或原样重跑。v21用同一accepted Krylov边界求完整H行坐标，所有实际rB/rC及独立污染门保留。先公开软件检查、再经源绑定生产；不在本地执行数学，不以小实例代原生产。
 
 旧路线排除：R37误j、R39日志独立、R40完整正交Sha不能由MW高度消；R290/R757同总权平方不重开。R1052已条件化，详见H内更正。所有其它旧open均在上述完整归档保留。
+
+### R295§9：原双反导的全有限平坦函数、真theta迹及全部集中核成本
+
+真实有限平坦X、全有限处单生成商、固定theta提升及相容迹已付；集中核复端达平方根尺度，但3处指数成本及原整行抵消仍保留。 [同编号全文](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md)。

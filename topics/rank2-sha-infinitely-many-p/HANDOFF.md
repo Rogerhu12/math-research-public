@@ -9,7 +9,7 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-e63-and-original-s.md)保至 R1067§154、R1073§46、R1076§17 及所有旧归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)。
 
-- 最新实际pull --rebase：公开03:02:01 UTC/main ba15ecc101adacfff628bb396cfd5b539d263d83（2026-11-29），私库03:01:47 UTC/main 354a3e0b54b7508062944c92a157262bef36da2b（2026-11-29）。
+- 最新实际pull --rebase：公开03:04:33 UTC/main 144fae5862e59d55eee02a8fa47fc832eb592de4（2026-11-29），私库03:02:49 UTC/main 0c6669c39c97bb652233c794025263edcbfb23b7（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库 blob:none/sparse，从 depth1 恢复，但**后续 pull 不加 depth1**；public检出本题/.github，private README/QUEUE/题README。.git 指 /dev/shm/rank2-0b097461-git-20261129-0242/{public,private}。02:31环境重启丢旧/dev/shm metadata，工作文件保全，02:38自已推公共d31a9e84/私库f4e2b640恢复；共享磁盘再满，整份逐SHA核后搬/dev/shm，no-tags正常pull。浅更新破界时保清洁旧头分支再对齐已取origin，未丢未推稿，未API写。勿手删packs；磁盘满时仅可删已逐SHA证相同的本会话副本。写文件用临时完整写再原子换。[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 
@@ -32,7 +32,7 @@ E63:y²=x³+63 的(1,8)、(−3,6)由5/11二下降独立；κ=2−δ，D=4δ⁴�
 
 [R295](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md) 原固定 S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)、X=x³、s6=1。真正普通Katz平方及AH usual全Selmer给 2+corankSha≤2ordG；原J′_S(0)≠0即足够（有理非零，无需单位）。R300全p-core保真实S，不能换输入。
 §8：原principal整数权B_r、互补Fourier、全共轭及两个实际反导已付。J′=0迫选定位v(B_r)≥r−1、互补v(B_r)=−1+μ′+h′/φ(p^r)，B_r最终非零且生成全野域；复界O_p(rp^(r−1))还不矛盾。
-§9及以后待根审逐条登：全有限平坦X、固定theta提升/真迹、全有限处单坐标；Gaussian集中核的3处指数分母必须保。3处AS/density及Arakelov斜率只排低度捷径，尚未给原J′非零。central_recovery继续真正M=2固定迹门。
+§9：全有限平坦X、固定theta提升/真迹、全有限处单坐标、真实Gaussian及全部3处成本已证；集中整行未证非零。后续3处AS/density及Arakelov斜率稿待审，不能代原J′非零。central_recovery继续真正M=2固定迹门。
 
 ## 其他未闭原路线和禁重开边界
 

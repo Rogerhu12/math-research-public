@@ -103,3 +103,21 @@ R1067§154 非FF后立即实际pull --rebase：公共已读6e4755f66d9a8508d55cb
 逐字根审原S的全相位及有限类五节，沿R295同编号续写；全H/open原文另存归档以保全部未闭问题，压缩入口并记录实际read commits。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
 
 R295§8 非FF后立即实际pull --rebase：公共已读ba15ecc101adacfff628bb396cfd5b539d263d83（2026-11-29 03:02:01 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 03:02:50 UTC：R295§9：原双反导的全有限平坦函数、真theta迹及全部集中核成本
+
+逐字根审九节，固定相位、真分割点相容及全部有限处逐项保留；以原R295继续，不把集中核复界当缺失的算术上界。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R295§9 非FF后立即实际pull --rebase：公共已读199ee345d802c39132a7b3d40f695b3e377657b7（2026-11-29 03:03:09 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R295§9 非FF后立即实际pull --rebase：公共已读036dea38e11c6da8e60823d3bf63063f7d60cfc5（2026-11-29 03:03:23 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R295§9 非FF后立即实际pull --rebase：公共已读2e40e5cee83d7097f1fd04c3af4e686eea81e1fd（2026-11-29 03:03:37 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R295§9 非FF后立即实际pull --rebase：公共已读38929ca5d964f072f7a15842089c55490294c6af（2026-11-29 03:03:53 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R295§9 非FF后立即实际pull --rebase：公共已读34fbcba5298c1bc4d840876086ef196bb738b8bf（2026-11-29 03:04:05 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R295§9 非FF后立即实际pull --rebase：公共已读bba41588b17168f323e3149760a45cc6ddb20a22（2026-11-29 03:04:19 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R295§9 非FF后立即实际pull --rebase：公共已读144fae5862e59d55eee02a8fa47fc832eb592de4（2026-11-29 03:04:33 UTC），根/本题README diff为空；更新本次未发布提交并重推。
