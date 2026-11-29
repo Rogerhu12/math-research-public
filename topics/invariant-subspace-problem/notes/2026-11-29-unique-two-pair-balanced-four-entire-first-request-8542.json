@@ -1,0 +1,31 @@
+{
+  "number": 3816,
+  "session": "Astra-ISP-8542378f-20261127",
+  "invocation": "ISP-8542-20261129-unique-two-pair-balanced-four-originals-entire-3816-first",
+  "mathematicalAttempt": 1,
+  "mathematicalInvocationsBeforeRegistration": 0,
+  "sourceBlob": "a7c53ea58df0bdce063ce6d9d13bcb6c37aa2e08",
+  "sourceBytes": 18795,
+  "sourceSha256": "25233c304e9073ebfc0b8a40a049030f6d5972cc4cf7f00e8dc8d6e9be26b9e1",
+  "inputBlob": "42d0d704f0f73249666277c874c4a89bb9a04208",
+  "inputBytes": 13002,
+  "inputSha256": "c14f79e1c1270d5bedebab2d5a8e249f4e59e8e98a9ff2f24f2a8907ed1b23ac",
+  "innerSeconds": 120,
+  "addressSpaceBytes": 1073741824,
+  "outerSeconds": 135,
+  "python": "3.12.14",
+  "pythonFlint": "0.9.0",
+  "fixedSourceOrder": [
+    "FA0",
+    "FA1",
+    "FB0",
+    "FB1"
+  ],
+  "fixedScope": "unique two-pair half weights, alpha+beta=0 and S=0 only",
+  "fixedTargetOrder": [
+    "one if gcd constant",
+    "literal W0 power gcd degree otherwise"
+  ],
+  "fixedEnd": "generic complete ordinary four-original return; entire QQ factorization of actual terminal pure-t cover; same four originals in every whole constant field; ordinary literal unit with original multiplicities",
+  "rawOutputsTemporaryOnly": true
+}
