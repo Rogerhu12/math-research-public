@@ -1,0 +1,33 @@
+{
+  "source": {
+    "run_id": 46256023315,
+    "job_id": 141324689899,
+    "head_sha": "bf646582e2b76d427dc14df9376ab93fe14a5e9f",
+    "naturally_completed_at": "2026-11-29T11:13:03Z",
+    "expected_conclusion": "success",
+    "artifact_id": 15308132620,
+    "artifact_bytes": 556040715,
+    "artifact_sha256": "59102541b0a212a69e932421b7aaab982ae97d693624cc393994eb512ca040e9"
+  },
+  "literal_request_84": {
+    "bytes": 16833,
+    "sha256": "38b6ecf6c23793e5387d419b57a26000b2c076425a64bade6f4a363cf50219a4"
+  },
+  "identity": "7840dd78c93e5a475c713ec5b162eebb5c91f0fae069f4c5e7598ec63896b881",
+  "actual_header": {
+    "bytes": 843,
+    "sha256": "7215fdf5efab275490191d54b6d440d14d205b4d600ead31b29e7e923fe73702"
+  },
+  "actual_brief": {
+    "bytes": 3307,
+    "sha256": "0877d5ebce18088ea954d8274846ee6ea0f3c23a784cd8a1c269699ad1ad2e20"
+  },
+  "source_units": 3884,
+  "columns": [
+    106,
+    198,
+    506
+  ],
+  "real_signed_attributions": 18,
+  "original_84_science": 2.4072280469999896
+}

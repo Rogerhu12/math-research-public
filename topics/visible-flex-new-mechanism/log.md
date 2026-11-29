@@ -589,3 +589,7 @@ R873 proves the full two-sided anchor configuration certificate and dense-net co
 ## 2026-11-29 11:25:23 UTC｜Three actual original-material and full-image requests
 
 Actual source CLIpush96653f23f63bb7073fd3ac275f1afa35c4db19ef11:22:39. R827138/R829149 fillonly4actualreceipts; R87392 fillonly2actualpulls. Alloriginal129/140/82bindings unchanged, completeoriginalnativecosts retained, literal1.0 preserved. Two exactpending material blocks and the original542-unit wholeimage consumer nowcontinue.
+
+## 2026-11-29 11:29:55 UTC｜R875 C² negative-band uniqueness with its actual R874 application
+
+R875 proves trueC² Cauchy uniqueness on negative bands, including from a simple parabolic circle, with explicitAC/C1metric hypotheses. ActualR87415 completed5490newunits/302fullyclassifiedcells/62outerintervals: its prescribed fullrotationaloutertrace forces curvature blowup atU=-1; differentouterdata remainopen. R86294 independentfinite±sources fullyroot/peerread, preserve original84/3884+18 andalloldgates; actualrequest follows.

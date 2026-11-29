@@ -1,0 +1,27 @@
+# R862 actual finite signed checks and continuation in the physical material
+
+The completed parent had 3,884 scientific units, 810 coordinate columns over three spaces, three full spectra, six whole-space random directions and 18 plus/minus pairs. No trust step was tried. Its R860 donor had 3,904 units and 14 accepted positions. Its earlier R855 donor preserves 33 saved units and one failed input. The present calculation takes these records from the completed original-row attribution. It authenticates the complete official artifact and its native array journal. The original scientific ZIP is retained at its original SHA. All 18 new attribution records are retained individually with their original costs.
+
+## What the new signed observation measures
+
+For the two actual parameter vectors already charged at step size $h$, use their literal binary64 coordinates as real inputs. At each node carry the two endpoints and their finite divided difference with denominator $2h$. Evaluate the affine physical source from its installed basis and evaluate the positive design exponentials by their midpoint and hyperbolic sine. Compare every newly read endpoint with the native field's seven Cartesian jets, the two material functions and the complete original observation vector at the same material labels. The polar decomposition of a product uses the two midpoint factors. The finite divided difference of a vector norm uses the sum of the two vectors dotted with their divided difference, divided by the sum of their norms. Neither operation takes a Jacobian as input.
+
+The complete numerical preparation of the original spatial correction uses two new independent positive-root brackets. If $v_+,v_-$ are endpoint velocities including their signed height bumps, define $n_*=(v_++v_-)/(|v_+|+|v_-|)$. With exactly the original length quadrature, the divided difference of the positive height amplitudes is
+$$
+[a]=\frac{[L]-\sum w\,n_*\cdot [v_{\rm raw}]}{\sum w\,(n_*)_z\chi'}.
+$$
+Both endpoints and the scalar denominator are retained. The raw fallback remains a complete-circle branch. Endpoints whose original branches differ cannot pass this check.
+
+The single-valued material inverse has finite increment
+$$
+[T]=\frac{[\ell]-[S](T_-)}{\int_0^1 v_+(T_-+s(T_+-T_-))\,ds}.
+$$
+The velocity here includes the same positive normalization to the target final length. Accumulate the original piecewise-linear speed without subtracting two almost equal large prefix sums. Split the true endpoint interval at every crossed knot. The divided difference of its slope includes the actual right-endpoint slope jump between the two containing cells, divided by $2h$. An angular branch label alone cannot remove that jump. The world evaluation at the moving inverse is treated in the same way, using all crossed quintic and compact bump pieces. The three-point Gaussian formula integrates through degree five on each subinterval. Add the true first and second radial chain rules. The stored correction then fixes its three deep collar traces and its three inner boundary traces exactly as in the parent. Each side and the finite difference uses the original odd full-angle Fourier expansion and the original two grid labels.
+
+The observed rows include all three ordinary normalized Gram errors, both signed curvature matrices with their diagonal and determinant penalties, and all the selected world and ordered normal-ball constraints. The old world selector is compared by its exact radial and angular hashes. Trial positions, when reached, reselect their actual extrema and pay for both complete physical observations using the original double precision scientific observer, with the true infinite collar included.
+
+## Eligibility, costs and limits
+
+At each seed and each original step size, record both complete new endpoint row vectors, their independently evaluated divided differences, the old discrepancy and the new discrepancy to the held full Jacobian product. Record all actual clock-cell crossings and secant-slope jumps. The spectral step requires at least one genuine size passing at each of the two original seeds with relative tolerance $2\times10^{-6}$. Both endpoint-to-native transfers must additionally pass the original $10^{-10}$ direct tolerance on every jet group, both material terms and the complete row vector of each grid. The original independently summed analytic column agreement still has its own $10^{-10}$ check. The new arithmetic uses extended real and complex precision. These are finite directional and endpoint observations with the recorded tolerances. They do not certify a continuous derivative at a non-differentiable piecewise-linear knot.
+
+A full inherited spectrum can be applied only to an exact key match including both grid identities, the true parameter bytes and the list of active coordinates. At such a key the 810 original columns and three original QR/SVDs remain available from the archived parent. Each actual new state that needs its own derivative uses the original complete column routine, true two-sided observations and full QR/SVD. All new signed preparations and observation arrays have their own unit keys. The three spaces retain their original 5/7/8 iterations, trust radii, damping schedule, design freeze rules and both physical thresholds. A step is still rejected if either complete true observation fails the original score/merit rule. Neither this calculation nor an accepted finite trust step grants continuous shell qualification.

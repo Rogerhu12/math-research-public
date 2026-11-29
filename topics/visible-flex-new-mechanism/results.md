@@ -281,3 +281,5 @@
 - [R872 — Four asymptotic tangencies, all marked material jets, and the first parabolic circle](results/R872-four-asymptotic-tangencies-and-all-material-jets-at-a-deformed-negative-curvature-rim.md)
 
 - [R873 — A bidirectional full-image certificate for every Euclidean alignment, with an actual original-mesh consumer](results/R873-a-bidirectional-anchor-certificate-for-complete-shell-images.md)
+
+- [R875 — C² Cauchy uniqueness on a negative-curvature band and the actual fixed R874 exterior obstruction](results/R875-Cauchy-uniqueness-on-a-full-negative-curvature-band-for-a-C2-immersion.md)
