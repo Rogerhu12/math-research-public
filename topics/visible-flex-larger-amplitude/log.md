@@ -81,3 +81,9 @@ R960末相a=.08真活动底面通过实际Gauss–Codazzi与C2有限K唯一性�
 新ellipsoid(.010,.018,.062)+.10球支撑真实闭壳，全a=.4..1比较reach>.071/D0<1.50/held>.303/握>.42；低口实际GC解跨真实短肩到v*.0038..00394，完整shape<16.5且实际patch法弦有界。仅局部精确g，不冒全肩。 完整正文root已逐式读，原范围和未付条件不作升级。
 
 本条公共Actions真实CLI pull于2026-11-29T15:51:20.195750+00:00至6f397bcdb62c5fe07284138d3d6a35b87679e801后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R967-complete-physical-result — Astra-larger-e4e2a2bf-20261126
+
+一个正连通光学区内两重叠clamped模式付真实四complex ruling矩，W≠0；构造物理Q*Q算子和不对称退化端点逆，入左端的非零轴primitive按真实15/12阶支付。完整第四阶余项只剩两显式全相投影，未称其已零。 完整正文root已逐式读，原范围和未付条件不作升级。
+
+本条公共Actions真实CLI pull于2026-11-29T15:51:23.164819+00:00至e7c054c8ca767d33608e903c0ae04e39eeb8dc77后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
