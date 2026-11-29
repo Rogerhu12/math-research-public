@@ -576,3 +576,7 @@ R339已登记：在同一六σS内反复展开σ2=δ^m σ_(2δ^-m)∏Θ_(2δ^-h)
 ### R295§13：同一单迹的真实反射与一维有理格
 
 完整两种Weil标号及双线Parseval给真反射，正中全迹落K的一维有理格；全核去掉互补位一位损失，格内值尚可非零。 [同编号全文](../results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md)。
+
+### R295§14：整数17原反导及任意预定长度的真回返窗
+
+两个真实陪集范数给同一J′门及准确整数正中；指定密度四分之一射线有任意固定窗的精确平坦回返，不扩成整条增长轨道。 [同编号全文](../results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md)。
