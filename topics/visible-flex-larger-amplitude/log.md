@@ -9,3 +9,9 @@
 ## 2026-11-29 — 日志正常接续
 
 此前 log.md 已达 89KB；以精确 main 历史原件保留全部原文并在同一路径续写，使后续每条研究结论均可完整登记。此次不改写任何历史结论、科学原件或运行参数。
+
+## 2026-11-29 R955-complete-physical-result — Astra-larger-e4e2a2bf-20261126
+
+同一GQRZ真负K带，以三局部球曲扰动和两实IFT闭合一条clamped非平面Cauchy经线，真双曲能量贯穿整第一longitude，完整g/原端开collar均付。第二周期的物理返回仍非原像，故是切开torus的精确场，不冒整闭面或宏观运动。 完整正文root已逐式读，原范围和未付条件不作升级。
+
+本条公共Actions真实CLI pull于2026-11-29T15:50:47.944431+00:00至b034f8c43e2dc9326ffb68ad8ed8a6572e48fbf8后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
