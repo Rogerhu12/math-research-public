@@ -23,6 +23,7 @@ RULES = {"README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
          TOPIC + "README.md": "bff8aea253a9e6a7a4fac28d810ac454c5499fec"}
 MAX_FILE = 100000
 env = dict(os.environ)
+api_token = env["ROOT_PUBLICATION_METADATA_TOKEN"]
 token = env["ROOT_PUBLICATION_TOKEN"]
 auth_kind = env["ROOT_PUBLICATION_AUTH_KIND"]
 env.update(GIT_TERMINAL_PROMPT="0", GIT_CONFIG_COUNT="1",
@@ -54,7 +55,7 @@ def line(cwd, *args):
 
 def api(endpoint, *, post=None):
     url = "https://api.github.com/repos/"+REPO+"/"+endpoint
-    headers = {"Authorization":"Bearer "+token,"Accept":"application/vnd.github+json",
+    headers = {"Authorization":"Bearer "+api_token,"Accept":"application/vnd.github+json",
                "X-GitHub-Api-Version":"2022-11-28","User-Agent":"visible-research-publisher"}
     req = urllib.request.Request(url, headers=headers,
               data=None if post is None else json.dumps(post).encode())
@@ -65,7 +66,12 @@ def api(endpoint, *, post=None):
             break
         except urllib.error.HTTPError as exc:
             if exc.code not in (429,500,502,503,504) or retry==4:
-                raise
+                try:
+                    message=json.loads(exc.read(3000)).get("message","")[:240]
+                except (ValueError,AttributeError):
+                    message=""
+                raise RuntimeError("public metadata "+endpoint+" HTTP "+str(exc.code)+": "+message+
+                                   " remaining="+str(exc.headers.get("X-RateLimit-Remaining"))) from None
         except (urllib.error.URLError,TimeoutError):
             if retry==4:
                 raise
@@ -92,6 +98,13 @@ def source(desc):
     key=desc["git_blob_sha"]
     if not re.fullmatch("[0-9a-f]{40}",key) or not 0<=desc["bytes"]<=MAX_FILE:
         raise ValueError("invalid source identity")
+    if "body" in desc:
+        return identity(desc["body"].encode("utf8"),desc)
+    prepared=Path(os.environ["GITHUB_WORKSPACE"])/CONTROL/"blobs"/key
+    if prepared.is_file():
+        if prepared.is_symlink():
+            raise ValueError("control attachment is not an ordinary blob: "+key)
+        return identity(prepared.read_bytes(),desc)
     if key not in blob_cache:
         obj=api("git/blobs/"+key)
         if obj["encoding"]!="base64" or obj["size"]!=desc["bytes"] or obj["sha"]!=key:
@@ -228,13 +241,12 @@ def install(repo,item,head,when):
     changes={}
     for f in item.get("files",[]):
         name=path_ok(f["path"])
-        data=source(f)
         have=file_at(repo,head,name)
         if have==f["git_blob_sha"]:
             continue
         if "expected_sha" not in f or have!=f["expected_sha"]:
             raise ValueError("upstream whole-file identity changed: "+name+" = "+str(have))
-        changes[name]=data
+        changes[name]=source(f)
     for e in item.get("edits",[]):
         name=path_ok(e["path"])
         if e["op"] in ("remove_marker","handoff_prefix","root_pull_ledger") and name!=HANDOFF:

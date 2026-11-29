@@ -27,6 +27,7 @@ jobs:
             /.github/publication/visible-larger/
       - name: Pull, rebase and publish the prepared research items
         env:
+          ROOT_PUBLICATION_METADATA_TOKEN: ${{ github.token }}
           ROOT_PUBLICATION_TOKEN: ${{ secrets.MR_TOKEN || github.token }}
           ROOT_PUBLICATION_AUTH_KIND: ${{ secrets.MR_TOKEN != '' && 'repository' || 'builtin' }}
           PYTHONUNBUFFERED: '1'
