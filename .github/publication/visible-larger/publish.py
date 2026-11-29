@@ -331,6 +331,36 @@ def install_formats(repo,item,head,when):
         raise ValueError("formatting receipt destination changed")
     desc=fmt["input"]
     audit=dict(fmt["audit"])
+    if audit.get("verify_current_workflow_literal_triggers"):
+        terms=sorted({term for row in canonical for term in
+                      (row[0],row[0][len(TOPIC):],row[0].rsplit("/",1)[-1])})
+        grep=call(repo,"grep","--name-only","--fixed-strings","-f","-",head,
+                  "--",".github/workflows",data=("\n".join(terms)+"\n").encode(),safe=False)
+        if grep.returncode not in (0,1):
+            raise RuntimeError("complete workflow literal search failed")
+        checked=[]
+        for spec in grep.stdout.decode().splitlines():
+            workflow=call(repo,"show",spec).stdout.decode()
+            lines=workflow.splitlines()
+            starts=[i for i,x in enumerate(lines)
+                    if re.match(r"^(?:on|'on'|\"on\")\s*:",x)]
+            if len(starts)!=1:
+                raise ValueError("workflow trigger is not uniquely readable: "+spec)
+            i=starts[0]
+            j=i+1
+            while j<len(lines) and (not lines[j].strip() or
+                  lines[j][0].isspace() or lines[j].startswith("#")):
+                j+=1
+            block="\n".join(lines[i:j])
+            if any(term in block for term in terms):
+                raise ValueError("completed output is named in a workflow trigger: "+spec)
+            checked.append([spec,gitsha(workflow.encode()),sha(block.encode())])
+        audit["actual_workflow_literal_check"]={
+            "tree":line(repo,"rev-parse",head+":.github/workflows"),
+            "whole_workflow_files_with_literal_occurrences":len(checked),
+            "trigger_matches":0,
+            "checked_identity_rows_sha256":sha(json.dumps(checked,separators=(",",":")).encode()),
+            "scope":"Actual git grep across the complete current workflow tree, then complete on blocks of every matching file; broad triggers are covered by the separately identified whole-tree audit."}
     audit.update(schema="original-json-token-preserving-formatting-v1",
         actual_pull_head=head,actual_pull_utc=when,count=len(canonical),
         original_bytes=sum(row[3] for row in canonical),
