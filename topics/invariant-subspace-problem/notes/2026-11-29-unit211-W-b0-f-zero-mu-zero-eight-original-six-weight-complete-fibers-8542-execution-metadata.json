@@ -1,0 +1,421 @@
+{
+  "schema": "isp-8542-small-exact-execution-metadata-v1",
+  "session": "Astra-ISP-8542378f-20261127",
+  "dateUTC": "2026-11-29",
+  "name": "W/b0/f0 entire mu-zero true eight-original exclusion",
+  "paperLeaf": "R150-appendix-unit211-W-b0-f-zero-entire-mu-zero-true-eight-original-exclusion.md",
+  "source": {
+    "leaf": "2026-11-29-unit211-W-b0-f-zero-mu-zero-eight-original-six-weight-complete-fibers-8542.py",
+    "blob": "d27458c58d0818dabab1097d9ec920783d5a8e44",
+    "bytes": 29203,
+    "sha256": "5c5f0d484ad131a412d2df63f783b279f595b108d0ecba88418ba8663637c51a",
+    "commit": "71095b8570023d0ed322dc6c5f5c39519e115c45"
+  },
+  "input": {
+    "leaf": "2026-11-29-unit211-W-b0-f-zero-mu-zero-eight-original-six-weight-complete-fibers-8542-input.md",
+    "blob": "caa7fb411ad362be73c45d697fab1a3398211f48",
+    "bytes": 12883,
+    "sha256": "95fbffefd7573c53260e873e952b197649fd7d80c3ec0d8a99985527ed4488c0"
+  },
+  "execution": {
+    "kind": "local Linux terminal Python",
+    "actionsRun": null,
+    "sourceInvocations": 1,
+    "startedUTC": "2026-11-29T05:29:48.928327+00:00",
+    "finishedUTC": "2026-11-29T05:29:52.622272+00:00",
+    "elapsedSeconds": 3.693898823999916,
+    "lastMathematicalSeconds": 3.6225842549974914,
+    "exitCode": 0,
+    "outerTimeout": false,
+    "maxChildRSSKiB": 38876,
+    "innerSeconds": 120,
+    "outerSeconds": 135,
+    "memoryLimitBytes": 1073741824,
+    "pythonVersion": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "pythonFlintVersion": "0.9.0",
+    "readCommit": "71095b8570023d0ed322dc6c5f5c39519e115c45",
+    "rulesGitBlobsRead": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    },
+    "thisDriverPerformsNoPull": true
+  },
+  "recordIdentity": {
+    "fullReceipt": {
+      "bytes": 176876,
+      "sha256": "27f1c804db4d60dc7360e5ca20dd5aa0d795e5ce3c7b4afbbadbe80f7d505d62"
+    },
+    "stdout": {
+      "bytes": 111924,
+      "sha256": "571f60da9bbfd3a4713f1b4b963e36de3d809c5b9821a6c085b77f4d8790562b"
+    },
+    "stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "mathematicalRecordCount": 49,
+    "unparsedStdoutCount": 0,
+    "fullRecordsRead": true,
+    "stdoutObjectsEqualReceipt": true,
+    "publicCompleteMathRecords": false,
+    "coefficientsIncluded": false
+  },
+  "originalOrder": [
+    "raw_E2",
+    "raw_centered_E3",
+    "raw_complete_NV",
+    "raw_complete_N1",
+    "raw_Pjet_error",
+    "true_dual_E1",
+    "true_EB_even",
+    "true_EB_odd"
+  ],
+  "seedOrder": [
+    "same_point_N1",
+    "same_point_Pjet_error_over_three",
+    "same_point_true_E1",
+    "same_point_EB_even",
+    "same_point_EB_odd",
+    "R_mu"
+  ],
+  "onlyRequiredWeightUnits": [
+    "u",
+    "e",
+    "k",
+    "Q",
+    "Vbar",
+    "delta",
+    "ell",
+    "m",
+    "M",
+    "Phi",
+    "k+2",
+    "k+4",
+    "Q-2",
+    "T0",
+    "Astar",
+    "J-Q",
+    "2u-1",
+    "P02"
+  ],
+  "Dall": {
+    "degrees_e_k": [
+      10,
+      13
+    ],
+    "totalDegree": 18,
+    "terms": 96,
+    "sha256": "882aed59f069fd63ad615690ef18197c8b2570906d5aed93fa1cb369bf82a222"
+  },
+  "generic": {
+    "gcdDegreeSequence": [
+      14,
+      0
+    ],
+    "targetKind": "one",
+    "oldSupportPower": 0,
+    "terminalSeconds": 2.912560183001915,
+    "finalActualPureEDenominator": {
+      "degrees_e_k": [
+        62,
+        0
+      ],
+      "totalDegree": 62,
+      "terms": 51,
+      "sha256": "2452b1ce6ce78fb607412d474a900a313289d0ad6442797ebc4acb5e5237a5d4"
+    },
+    "commonAcrossTargetAndEightOriginals": {
+      "degrees_e_k": [
+        3,
+        4
+      ],
+      "totalDegree": 5,
+      "terms": 13,
+      "sha256": "aaf0dac2e2292748e7d91b8bbda004dd774c66b806afa239ed98cdf0ccbf5900"
+    },
+    "cover": {
+      "bytes": 161,
+      "degree": 40,
+      "sha256": "5265d0d5cfb22972c86db39f753ec86908ae222a1d828870d367f084789296d4",
+      "terms": 41
+    },
+    "removedUnitLayers": [
+      {
+        "layers": 1,
+        "oldUnit": "u"
+      },
+      {
+        "layers": 12,
+        "oldUnit": "e"
+      },
+      {
+        "layers": 1,
+        "oldUnit": "Vbar"
+      },
+      {
+        "layers": 2,
+        "oldUnit": "delta"
+      },
+      {
+        "layers": 3,
+        "oldUnit": "ell"
+      },
+      {
+        "layers": 10,
+        "oldUnit": "J_minus_Q"
+      }
+    ],
+    "allEightOrdinaryReturned": true
+  },
+  "factorization": {
+    "unit": 1,
+    "completeFactorProductReturned": true,
+    "factors": [
+      {
+        "index": 0,
+        "degree": 1,
+        "multiplicity": 2,
+        "sha256": "0902273898c615b9a33636abdae05602410f12cc0d35e663887e9cbb006d4208"
+      },
+      {
+        "index": 1,
+        "degree": 1,
+        "multiplicity": 1,
+        "sha256": "2dcbdbabb5b1267c7975fe6e317b1149269aed144a8544e48d8a8da86ed0ea51"
+      },
+      {
+        "index": 2,
+        "degree": 3,
+        "multiplicity": 1,
+        "sha256": "fc618ac35151ecc073c4a30f38bd3aa0e1127c92b87a52ddc9cfbf3fdc9c8286"
+      },
+      {
+        "index": 3,
+        "degree": 6,
+        "multiplicity": 1,
+        "sha256": "cbf48c8367648ca7d0222374a5c7928819edc53314b3255da439ed5417bc56e9"
+      },
+      {
+        "index": 4,
+        "degree": 9,
+        "multiplicity": 1,
+        "sha256": "f59ac17fe5dd4ff413040b41db8e628ccfc90435b9d5b1fa7eca3d05066cbcf3"
+      },
+      {
+        "index": 5,
+        "degree": 19,
+        "multiplicity": 1,
+        "sha256": "eafbb77267de0580a828f7a97020af9430f78eabb2677336a0774af606aea9a8"
+      }
+    ]
+  },
+  "fields": [
+    {
+      "index": 0,
+      "degree": 1,
+      "multiplicity": 2,
+      "gcdDegreeSequence": [
+        14,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "firstUnitSeed": "R_mu",
+      "targetKind": "one",
+      "oldSupportPower": 0,
+      "seconds": 2.9517550989985466,
+      "ordinaryTargetSHA256": "882aed59f069fd63ad615690ef18197c8b2570906d5aed93fa1cb369bf82a222",
+      "phiMultiplierSHA256": "28a1b87941df6ff4d36ddcf3ef6adfd81b8e549c49182a0b451738f78cb9003d",
+      "fullOrdinaryEightPlusPhi": true,
+      "allKValuesCovered": true,
+      "nonzeroOriginalIndices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "index": 1,
+      "degree": 1,
+      "multiplicity": 1,
+      "gcdDegreeSequence": [
+        14,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "firstUnitSeed": "R_mu",
+      "targetKind": "one",
+      "oldSupportPower": 0,
+      "seconds": 2.990631549997488,
+      "ordinaryTargetSHA256": "882aed59f069fd63ad615690ef18197c8b2570906d5aed93fa1cb369bf82a222",
+      "phiMultiplierSHA256": "f9bccafdaaf55984b7deee51b3cad019b6dc490f3f12e2f230767aac20d0da7a",
+      "fullOrdinaryEightPlusPhi": true,
+      "allKValuesCovered": true,
+      "nonzeroOriginalIndices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "index": 2,
+      "degree": 3,
+      "multiplicity": 1,
+      "gcdDegreeSequence": [
+        14,
+        1,
+        0
+      ],
+      "firstUnitSeed": "same_point_true_E1",
+      "targetKind": "one",
+      "oldSupportPower": 0,
+      "seconds": 3.0543622030018014,
+      "ordinaryTargetSHA256": "882aed59f069fd63ad615690ef18197c8b2570906d5aed93fa1cb369bf82a222",
+      "phiMultiplierSHA256": "cf64b3b7427700733e43150ce2247036ba6742585484f2578f1c2f36362fb256",
+      "fullOrdinaryEightPlusPhi": true,
+      "allKValuesCovered": true,
+      "nonzeroOriginalIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "index": 3,
+      "degree": 6,
+      "multiplicity": 1,
+      "gcdDegreeSequence": [
+        14,
+        1,
+        0
+      ],
+      "firstUnitSeed": "same_point_true_E1",
+      "targetKind": "one",
+      "oldSupportPower": 0,
+      "seconds": 3.158540828000696,
+      "ordinaryTargetSHA256": "882aed59f069fd63ad615690ef18197c8b2570906d5aed93fa1cb369bf82a222",
+      "phiMultiplierSHA256": "095e8749936957d7604a378e29cfd89f905fe6a72a658b18483c6b27de3a96cd",
+      "fullOrdinaryEightPlusPhi": true,
+      "allKValuesCovered": true,
+      "nonzeroOriginalIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "index": 4,
+      "degree": 9,
+      "multiplicity": 1,
+      "gcdDegreeSequence": [
+        14,
+        1,
+        0
+      ],
+      "firstUnitSeed": "same_point_true_E1",
+      "targetKind": "one",
+      "oldSupportPower": 0,
+      "seconds": 3.2942196750009316,
+      "ordinaryTargetSHA256": "882aed59f069fd63ad615690ef18197c8b2570906d5aed93fa1cb369bf82a222",
+      "phiMultiplierSHA256": "eb10cd110e685c694bc1b8a5fd88d7897b24d074476d2646047f79cd231d497f",
+      "fullOrdinaryEightPlusPhi": true,
+      "allKValuesCovered": true,
+      "nonzeroOriginalIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "index": 5,
+      "degree": 19,
+      "multiplicity": 1,
+      "gcdDegreeSequence": [
+        14,
+        1,
+        0
+      ],
+      "firstUnitSeed": "same_point_true_E1",
+      "targetKind": "one",
+      "oldSupportPower": 0,
+      "seconds": 3.6224158799959696,
+      "ordinaryTargetSHA256": "882aed59f069fd63ad615690ef18197c8b2570906d5aed93fa1cb369bf82a222",
+      "phiMultiplierSHA256": "c23f10f86fd31d4c6285e494b46eac03c8be635e9ed7fc097d1702928efbdf3a",
+      "fullOrdinaryEightPlusPhi": true,
+      "allKValuesCovered": true,
+      "nonzeroOriginalIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "outcome": {
+    "namedFp1009Wb0FzeroMuZeroExcluded": true,
+    "closedWholeFields": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "absentWholeFields": [],
+    "retainedWholeFields": [],
+    "allPrimaryMultiplicitiesKept": true,
+    "requiresTUnit": false,
+    "requiresSigmaUnit": false,
+    "requiresDUnit": false,
+    "usesTstarNumerator": false,
+    "allTerminalEBeEBoMultipliersZero": true,
+    "wholeGeneralWExcluded": false,
+    "noDirectQQEmptyClaim": true,
+    "noOrdinaryISPClaim": true
+  },
+  "statistics": {
+    "completePaidPrimaryDivisions": 0,
+    "genericEightMultiplierReturns": 2,
+    "genericPureEDenominatorReturns": 1,
+    "kPolynomialDivisions": 80,
+    "newCoverFactorProducts": 1,
+    "newEightOriginalSeedReturns": 6,
+    "oldDenominatorChecks": 47,
+    "ordinaryExactDivisions": 14757,
+    "positiveSupportReturns": 0,
+    "sameKOriginalReturns": 26,
+    "wholeFieldEightOriginalReturns": 6,
+    "wholeFieldForbiddenReturns": 0,
+    "wholeFieldInverses": 290,
+    "wholeFieldPhiReturns": 6
+  },
+  "noReplay": {
+    "oldFreeFMuZero": false,
+    "oldFRFWN5": false,
+    "oldUOrYProjection": false,
+    "oldFrozenTail": false,
+    "additionalMathExecution": false
+  },
+  "scope": "Unit ideal of the eight true original errors over the characteristic-1009 W/b0/f0/mu0 weight graph localized at the listed 18 old pure-weight units only. No direct characteristic-zero exclusion is asserted here.",
+  "sixSeedOrdinaryReturns": 6
+}
