@@ -399,3 +399,7 @@
 ### R1078§16：原第四槽的完整Cartier转置与四条Hasse迹
 
 对共同raw负源作一次绝对Cartier，全部原T残数与辅助逆点均保，紧曲线读数落在唯一O极的四维主部；Riemann–Roch障碍和四条真Hasse迹都算完，精确返回同一v₄，尚无新的独立非零输入。 [同编号全文](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
+
+### R1078§17：真实π-LT的整CW₁与原native首格
+
+真实π=p/β的Norm迭代给CW₁单位生成元；仅提升modp的T商，原首native格为L+1且系数L!(−a_p)^L(1−a_p)CW₁。v₃/v₄严格区分L=2/3与≥4；仍待独立跨p排除高阶。 [同编号全文](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。

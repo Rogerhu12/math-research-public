@@ -641,3 +641,9 @@ R1077§27非FF后立即实际pull --rebase：公共已读71095b8570023d0ed322dc6
 R1078 section 16非FF后立即实际pull --rebase：公共已读4e2fb01049c01a60289d9a26cfb06a3c3f9518bb（2026-11-29 05:35:19 UTC），根/本题README diff为空；更新本次未发布提交并重推。
 
 R1078 section 16非FF后立即实际pull --rebase：公共已读5d7f51adc984eb9eafb24f6024d7084cba1fc9dd（2026-11-29 05:35:29 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 05:35:48 UTC：R1078§17：真实π-LT的整CW₁与原native首格
+
+根复核CB15–19原文与SV Theorem2.2，手证真实π-LT Norm迭代及CW₁整生成，核全部有限jet和modp提升、p外因子与原变量。原稿SHA b84283451411011879a87ea14f3b9f05c279bf8a70ff160ceaa19c7799d6a745。同编号续登；raw非零、全k同首格及规范单槽都未冒作usual全Sha结论。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R1078 section 17非FF后立即实际pull --rebase：公共已读3a35bc7224495e9185f67c25dcf9538f46e4329a（2026-11-29 05:35:59 UTC），根/本题README diff为空；更新本次未发布提交并重推。
