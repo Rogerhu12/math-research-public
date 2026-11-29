@@ -1,14 +1,14 @@
 {
-  "message": "ISP: exclude the actual zero-to-active-root node pair in the genus-two special-position chart",
-  "parentCommit": "59246edcd0030add4d47515642e34c42f4ff0887",
+  "message": "ISP: exclude zero and infinity double activity in the actual smooth one-four quadric type",
+  "parentCommit": "65db30d8fd804d926197ef345e83157ef7bbed00",
   "rulesGitBlobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
   },
   "allowedPaths": [
-    "topics/invariant-subspace-problem/results/R150-appendix-unit211-Z-zero-infinity-active-simple-root-node-pair-exclusion.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-special-Z-active-node-pair-3415-8542.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-special-Z-active-node-pair-3415-8542.md",
+    "topics/invariant-subspace-problem/results/R150-appendix-unit211-smooth-one-four-type-excludes-zero-infinity-double-activity.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-one-four-A-positions-3420-8542.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-one-four-A-positions-3420-8542.md",
     "topics/invariant-subspace-problem/HANDOFF.md",
     "topics/invariant-subspace-problem/open.md",
     "topics/invariant-subspace-problem/results.md",
