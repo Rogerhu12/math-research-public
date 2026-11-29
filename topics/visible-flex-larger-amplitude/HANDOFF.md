@@ -36,10 +36,10 @@ root于2026-11-29 06:51:23 UTC实际git pull --rebase至`5e16b9609ff03cf7b2772b2
 <!--run95-shared-rotating-meridian-flow-->95 [实测](notes/run95-shared-rotating-meridian-flow-46229569475-1.json) 双README真pull bc79f2e1f5bd54e189c4ffcc00e148be07470e51
 <!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull 664bf706e92660464fcc17e2125bc149981660c1
 <!--run97-repaired-mixed-type-whole-width-cauchy-->97 [实测](notes/run97-repaired-mixed-type-whole-width-cauchy-46229612214-1.json) 双README真pull 5f9d9902e75afe962e703c887b77e460474d9aba
-<!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull 99d51eeb443b5a9f0c04798f5dd3402c141ce791
 <!--run94-central-cylinder-free-disks-and-shoulders-->94 [实测](notes/run94-central-cylinder-free-disks-and-shoulders-46230662285-1.json) 双README真pull 7b8408a4c67c8b199785f921ba72cd639e7cacc1
 <!--run91-positive-packet-periodic-cauchy-->91 [实测](notes/run91-positive-packet-periodic-cauchy-46226665358-1.json) 双README真pull 2e0341cd512fb1da445b1d6631670b7a3229033f
 <!--run98-harmonic-two-rim-registered-torus-->98 [实测](notes/run98-harmonic-two-rim-registered-torus-46230827947-1.json) 双README真pull b06d8f6eb00b0f1345d736ec7978241ab3f0c46c
 <!--run100-screened-physical-two-rim-tori-->100 [实测](notes/run100-screened-physical-two-rim-tori-46234388745-1.json) 双README真pull d221ddc80cc1f3b1f8cb5c96f1ffb6268fd0adad
 <!--run105-finite-polynomial-core-torus-->105 [实测](notes/run105-finite-polynomial-core-torus-46235375156-1.json) 双README真pull 49cd73eb2d47a0465b0d76fbbf1127c999b58acc
 <!--run99-safe-five-arc-physical-torus-->99 [实测](notes/run99-safe-five-arc-physical-torus-46232275499-1.json) 双README真pull aecccfe23a68fd491b84b90d2005b3acae3676fb
+<!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull 53ddfc5903cacf68fa180ad6b27fc5fb01f87c6f
