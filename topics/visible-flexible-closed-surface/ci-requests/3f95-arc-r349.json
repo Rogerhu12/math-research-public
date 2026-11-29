@@ -1,0 +1,23 @@
+{
+  "session": "Astra-visible-flex-3f95e8ce-20261129",
+  "version": 1,
+  "scientific_source_commit": "fe13d2f3e2f4e4c1a0c70396dfb8f085e7029062",
+  "purpose": "Generate the whole finite Gamma-based donor at fixed parameters; solve its actual terminal C2 bridge into the complete R349 cap",
+  "complete_donor_levels": [
+    [
+      3072,
+      500,
+      48
+    ],
+    [
+      6144,
+      960,
+      128
+    ]
+  ],
+  "bridge_driver": "3f95_short_arc_r349.py",
+  "dynamic_metric_derivative": "3f95_short_dynamic_metric.py",
+  "donor_definition": "Exact R317 A* and unique implicit material-curvature moment, plus literal finite binary Fourier PVA; interval consumer must charge numerical evaluation errors",
+  "scope": "Actual complete finite closed candidate; sampled observations do not replace continuous metric or reach proof",
+  "artifacts": false
+}
