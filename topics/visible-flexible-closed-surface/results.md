@@ -7,6 +7,10 @@
 
 ## 新增结论
 
+- [R360：原R21全曲率收紧及低尺度完整帽](results/R360-actual-R21-curvature-and-low-scale-complete-caps.md)（已证明）：真实29,023行中重付121行，完整原图K≤6.740821332731、reach>.1483498；关于轴向偏移中心的四角有理比较给λ≥.8及正高度大盒，全部帽/原臂间隔/尺寸齐全。实际桥另付。
+
+- [R359：真实非圆腰完整闭母面的连续证与严格同g下降](results/R359-actual-closed-Neumann-mother-and-strict-metric-descent.md)（已证明的有限闭面）：独立实际67625449…完整102跨度、极点、真解析warp及腰圆柱，Gram<1.04e−7、reach≥.25/D<2.968；同g粗真点给sup下降>1073。静态无运动臂，不冒课题完成。
+
 - [R358：完整较缓材料供体的连续证与真实同g严格下降](results/R358-whole-gentle-donor-and-strict-same-metric-refinement.md)（已证明）：完整fine 5db6aaf…全部384片，Gram<1.865606e−7、K<8.64/W>.78417996，0未决；同g真实coarse交项下界>3.0825319e−7，实际sup严格下降>1.65倍。闭桥仍另付。
 
 - [R357：原R21完整帽的更大连续放置盒](results/R357-complete-R21-caps-in-a-larger-continuous-placement-box.md)（已证明）：比例[.958,1.015]/高度[−.430,−.175]与真实后截口，双向支撑传播及R25同图球界给W>.13184467、z>.49529、K<8.83357，尺寸/完整度量不丢；真臂距离>.26229。任意新桥不借整帽证。
