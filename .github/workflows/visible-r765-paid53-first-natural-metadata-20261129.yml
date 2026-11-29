@@ -1,0 +1,44 @@
+name: visible-flex R765 paid53 complete native member index and original costs
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/visible-r765-paid53-first-natural-metadata-20261129.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r765-paid53-first-natural-metadata
+  cancel-in-progress: false
+jobs:
+  original_metadata:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/scripts/r765_receive_complete_natural_paid53.py
+      - name: Verify native administrative sources and receive completed records
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'
+          PYTHONUNBUFFERED: '1'
+        working-directory: topics/visible-flex-new-mechanism/scripts
+        run: |
+          echo '6fcf6c8f2a10c5e7eb9fa608e8ecb36352182b81be88dfdc903e2eeff2237f96  r754_ranged_zip.py' | sha256sum -c -
+          echo '3c8a73f502294fca28a0c587e86d30f13b3108f935b69dc60bc76925ab3e34ac  r765_receive_complete_natural_paid53.py' | sha256sum -c -
+          python r765_receive_complete_natural_paid53.py
+      - name: Preserve the full index, native documents, exact cumulative costs and transport receipt
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: r765-paid53-first-natural-metadata-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/r765-paid53-metadata
+          if-no-files-found: error
+          retention-days: 30
