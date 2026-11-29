@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原固定P下一p层的完整Picard读取与双项norm源（已证明身份；来源札记）**：[固定P下一p札记](notes/2026-11-29-original-fixed-P-next-p-finite-Picard-reader.md)以真实pP二项有限log、完整整cochain和先投影后除p读取原最高权W/p²。Teich平均后同一norm参数锁真实仿射首p形状为ψ♯与ψ♯^(p+2)两项；节点、原Ω/b-map变形全部保留，两个标量及低位未求。旧RC与regular收缩的精确p亏项已核。
+
 - **原相邻 Fourier 输出的同一导数旗及全部 Wronskian 非零（已证明）**：[R1428](results/R1428-original-Cartier-polynomial-flags-and-all-Wronskians-nonzero.md)由实际Miller乘子、Frobenius拉回平凡与Hom维数，锁两Cartier核块的真实嵌入。常数域完整p维直和排全部1≤ℓ≤m的Wr退化，含顶阶最后槽；原Π0、Π1、Π2/u均unit。三个单位尚非原e/K4，d≤1仍开。
 
 - **原分母全部带标记理想的高特征消去（已证明）**：[R1429](results/R1429-original-marked-denominator-ray-array-and-high-character-vanishing.md)由真主理想式和原第三位，得到整个p射线模p中的逐线恒等[a_C]=[(Z⁶)]+c3 r_C。深W轨单射，全部其它非平凡特征消失；每个非实高型在射线群的存在亦付，给同一N全部齐次式。未假高型类群零或不同素因子独立，未得p上界。

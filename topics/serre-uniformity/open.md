@@ -116,6 +116,9 @@ R1285五域同一有理扭F真辛F[2p]≅A_d[2p]，Δ_F=−d³B^(2p)、N_F=d²ra
 
 ## O4：同一actual格、完整MW与指定CM盘
 
+[固定P下一p完整读取](notes/2026-11-29-original-fixed-P-next-p-finite-Picard-reader.md)：同一P=(p−1)D0的g^p在M′=a+2e₀+1落立方零理想，二项log给全cochain；先取H¹、dE再除p，权交W读模p²。Bp完整整数五项和两精确截断、不同p提升差p·dE[h]均已付。真Zp平均/norm参数给v=−T♯(Q)^(p−1)、vw=p及完整节点形状；原affine u′=ε(c_sψ♯+p d_s(ψ♯)^(p+2))modp²ε，固定旧c时另有p c0ψ♯。两个标量、原Ω/b-map与整个p²曲线及CM/node运输未求，不得删掉；旧RC primitive和regular收缩的两个p亏项已明列。原Γ∩imQ、I/pI共同根和低位仍开。
+
+
 R1218–1307的实际晶体、双deck、π₀/SS/KS、饱和Hecke整格及whole-MW/原Lie字典全部沿[完整前态](open-archive-2026-11-29-before-CM-norm-phases.md)与各原文。R1233的59/71/83 run/job/source/hash和旧cross不重跑；−6m²、L(r^N)单位与泛型非零不代原指定末CM像。原A≅Λ*、v=xe+qye、R=Aeven/Annq、I=(x₀,y)、R/(I,q²)=W/(η,b₀,b₁)保inactive、κ-socle和全部精度；真正门z₁∉Σ_(j≥2)Wz_j+pI。
 
 R1374完整H̄=C_CM(Lλ−L0)、λ³=3A₁⁶w，I/pI原向量η𝕍−ξ𝕌，L0由整yx₀−x₀y消；没有假嵌入R/p，须每λ≠0指定值及[z₁]非零。R1275/79两真实非齐次Lamé周期、共同H₀、节点Frob和同标记除法全保；不作两齐次解。R1280保原Q权矩及p47反例，不重复恒零猜测。R1307同一a₁=ε∞top、DU=JV、DV=tJU−A、topV1，J只反演deg<degA；非零/非约化块、完整−A及全部残行ε∞⁻¹∂^h(ηDV−ξDU)(1)均保，不能以零谱链替换。
