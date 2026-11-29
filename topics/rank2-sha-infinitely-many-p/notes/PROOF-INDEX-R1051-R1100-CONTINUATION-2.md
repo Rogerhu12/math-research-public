@@ -133,3 +133,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1079 §7：每个固定好Hecke测试的首项非零
 
 **已证明。** 固定好Hecke多项式最高索引后，在主射线类选一个范数素r，以真实Kummer角消全部较小r单位坐标而保β角单位；完整四项母有唯一首格，故同一固定Hecke测试非零。原f多项式在高层未被冒作投影，最终U_M非零仍未付。 [完整证明](../results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。
+
+### R1078 §45：全部原标 Miller 弦与无损单轴转置
+
+**已证明。** 原剪切差精确化为同一全部驯标上的双野Miller弦；固定实三次底的二点商及Res三因子保通常Selmer。全β范数先降真实单π野层，唯一上方素的Hilbert转置不损p；完整M₂多余支及全闭点双对偶角均保留。原坏到该弦之零仍未付。 [完整证明](../results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。

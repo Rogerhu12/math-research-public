@@ -268,3 +268,7 @@ K=−15的两个父均权一，靶属周期由两固定二次扭的精确L/Ω=4�
 ### 2026-11-29 13:43:00 UTC — R1079 §7
 
 固定好Hecke多项式最高索引后，在主射线类选一个范数素r，以真实Kummer角消全部较小r单位坐标而保β角单位；完整四项母有唯一首格，故同一固定Hecke测试非零。原f多项式在高层未被冒作投影，最终U_M非零仍未付。 [全文](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。单结论即推；API公开2db229e4ed7ba1e53810ae0efd19eb482ac08045、私库2b1d3ef900ca290c2ff3dbfe1f167f6c5c43e567，四README/QUEUE保持，实际pull仍待执行器恢复。
+
+### 2026-11-29 13:50:05 UTC — R1078 §45
+
+原剪切差精确化为同一全部驯标上的双野Miller弦；固定实三次底的二点商及Res三因子保通常Selmer。全β范数先降真实单π野层，唯一上方素的Hilbert转置不损p；完整M₂多余支及全闭点双对偶角均保留。原坏到该弦之零仍未付。 [全文](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。单结论即推；备用API公开c7828027e433a5775fe7fb22307aafe52ddb7fba、私库6db7a9a9459a872a5ab4ab7f5ae489df6d1cf2ca，四README/QUEUE保持；实际pull仍待执行器恢复。

@@ -151,3 +151,72 @@ $$
 范数 $\deg\alpha=1+\ell b\bar b$，与 $\ell,p$ 均互素；$\alpha$ 在 $\mathbf F_{\ell^2}$ 定义。在 $\alpha Z$ 的纤维须使用所有 $Z+T,\ T\in\ker\alpha$，在共同分裂域或按闭点范数评值。除 $\langle S_\ell\rangle$ 外的这些点没有从原 $2$、$4$、$\delta$、$89$ 标消去。在 $E[\deg\alpha]$ 内的确 $FT=-b^{-1}T$，但当 $b\notin\mathbf Z$ 时 $F$ 将此核送至 $1+[\bar b]F$ 的核，不能按相同核中的轨道压缩。已证的非零是 (AY3) 的实际秩零一盘差。尚未有原两条通常全 Selmer 坏独立强迫带 $S_\ell$ 的整条剪切（或其余核的全部配对）消失，故不由这个比较宣布主定理完成。
 
 同 §22 的有序 Miller 值也可精确付清这个边界。写 $z_T=F_\pi(\tau_{T,*}W_\beta)$，$T\in E[2]$，此处点除子 $\tau_{T,*}$ 表加 $T$。因 $\deg W_\pi=0$，$\tau_{-T,*}W_\pi-W_\pi=\operatorname{div}G_T$，可由每一原点及 $T$ 的 Miller 弦函数之积取得；$F_\pi(P+T)/F_\pi(P)=c_T G_T(P)^{p^e}$。故 $z_T/z_O=G_T(W_\beta)^{p^e}$。Weil 恒等仍给 $z_T/(Cz_{CT})=\zeta$，$C=F^h$ 在剩余乘法群的 $p$ 初级部分取逆。所以唯一实二点贡献仍严格 $\zeta^{1/2}$，另两点的两个 $p$ 初级值形如 $\zeta^{1/2}d,\zeta^{1/2}d^{-1}$。在 $\bar\eta_2$ 三点和中 $\zeta^{1/2}$ 完全消失，剩反射差的真弦值。它不能替代 (AY4) 的 Kummer 非剩余证明。
+
+## 45. 全部原驯标的野 Miller 弦、固定三次底及无损 Hilbert 转置
+
+### 原全部驯标上逐点可写的野 Miller 弦
+
+以下均在 (AY1)–(AY4) 同一实际惯性素的 $j=k=2$ 小层。两个源和 $S=S_\ell$、$A\in E[\pi^2], B\in E[\beta^2]$、$a\in\Delta$、$v\in(\mathbf Z/p^2)^\times$ 不变，$Z=aA+vB$。一般点用椭圆群的割线/竖线归一函数 $g_{X,Y}$，其除子为 $[X]+[Y]-[X+Y]-[O]$，$O$ 处首项可取一。所有下式使用函数乘法张量的加法记号。Weil 互反在 $X=S+Z,Y=[pv]A$ 给
+$$
+ V_{\bar\epsilon}(S+Z+[pv]A)-V_{\bar\epsilon}(S+Z)
+ =V_{\bar\epsilon}([pv]A)-\sum_T\bar\epsilon(T)g_{S+Z,[pv]A}(T).
+ \tag{AZ1}
+$$
+这里 $T$ 遍正支全部本原 $2\delta89$ 标。$V_{\bar\epsilon}(O)=1$；它的除子无 $O$，故线函数的标量不影响和；所列 $X,Y,X+Y$ 各自有真 $p$ 成分，不碰任一 $T$，且 $X,Y$ 在两轴的 $\beta$ 分量不同，无直线退化。除子的每个权正是 $V$ 的权，不多乘或少除一次 $m_0$。
+
+完整 $\sum_{a,v}v^{-1}V_{\bar\epsilon}([pv]A)$ 在模 $p^2$ 为零。事实上任取 $u\in\mu_3$ 逐 $v$ 重标 $u_\pi v$；$V_{\bar\epsilon}([u]P)=u_\pi^{-1}V_{\bar\epsilon}(P)$，外权也乘 $u_\pi^{-1}$，而该完整和必须在单位 $u_\pi^{-2}-1$ 的核内。因此
+$$
+ -\sum_{a,v,T}v^{-1}\bar\epsilon(T)\,g_{S+aA+vB,[pv]A}(T)
+   = {2p\over 3\bar\eta_2(s)}R_\pi[V_*]\pmod {p^2}.
+ \tag{AZ2}
+$$
+(AY4) 已证明这个具体量对每个充分大指定研究 $p$ 都能在无穷真正辅助 $\ell$ 中取准确 $p$ 阶。等价的一个函数可由上述弦按 $v^{-1}$ 的整提升逐项成积，换提升只差 $p^2$ 次幂；它既保两个本原 $p^2$ 轴，也保额外的非零 $\pi$ 一层点。这里得到的是同一原驯支撑的显式弦非剩余。全域 $I^3$ 直接控制的仍为两个逆 Tate 行；把 $v/a$ 视为与标无关的固定 $\Gamma_\pi$ 幂会遗漏 (AZ2)。
+
+### 实二点商的固定有理母曲线
+
+令 $r^3=-89,\ F=\mathbf Q(r),\ S=(r,0)$；这三个数域嵌入的三点在惯性辅助素处恰有一个度一约化。将 $E=E_{89}$ 的 $x$ 平移后有 $y^2=x(x^2+3rx+3r^2)$。其核 $\{O,S\}$ 的度二同源的靶为 $y^2=x(x^2-6rx-3r^2)$。令 $x=ru,\ X=-89u,\ Y=-89y$，得到同一个固定 $\mathbf Q$ 模型
+$$
+ C:\quad Y^2=X(X^2+6\cdot89X-3\cdot89^2).
+$$
+$C$ 的有理二点 $X=0$ 之商再平移给 $Y^2=x^3+64\cdot89^3$，经 $2$ 缩放是 $E_{89^3}$。所以 $E_F\to C_F$ 的度二同源和 $C/\mathbf Q\to E_{89^3}/\mathbf Q$ 的度二同源都是真的，前者一般不在 $\mathbf Q$ 上。特别 $C/\mathbf Q$ 秩零，而 $C/F$ 有来自 $E(\mathbf Q)$ 的两个独立点。
+
+以 $\xi$ 为 $K(r)/K$ 的三次特征，$\operatorname{Ind}_{G_F}^{G_{\mathbf Q}} 1=1\oplus\operatorname{Ind}_{G_K}^{G_{\mathbf Q}}\xi$。与 $V_l E=\operatorname{Ind}_{G_K}^{G_{\mathbf Q}}\psi_{89,l}$ 张量，Mackey 给
+$$
+ V_l(\operatorname{Res}_{F/\mathbf Q} E_F)
+ \cong V_l E_{89}\oplus V_l E_{89^3}\oplus V_l E_{89^5}.
+$$
+两次非平凡扭正是 §42 的互逆两个，无需指定 $\xi$ 的命名。以 Faltings 同源定理得固定 $\mathbf Q$ 同源；第一分量可取对角 $E\to\operatorname{Res}E_F$，因其迹复合是 $[3]$。后两曲有解析秩零，CM 或 Gross–Zagier–Kolyvagin 的秩零定理给有限通常 Sha。排两个固定 Sha、挠群和同源次数的有限素因子后，Shapiro 的局部直接和与有理点 Kummer 映射相容，故通常 $\operatorname{Sel}_{p^\infty}(E/\mathbf Q)\to\operatorname{Sel}_{p^\infty}(E/F)$ 是同构。这不把秩零 relaxed 读者送入 usual Selmer；若从 (AZ2) 构造通常 $F$-Selmer 类仍须独立支付所有当地条件。
+
+在任一实际奇父标 $h$ 与两野基状态 $Y$，以 $A_{\bar h}$ 表原 $\eta_\delta\theta^{-1}$ 奇父张量，$P(Y)=R_\beta[A_{\bar h},Y]$。任一二点 $S'$ 的真实端点 $Y'=\varphi_{S'}Y$ 采用 $(\varphi_{S'})_*A_{\bar h}$、推前的两框和各奇标。两点完整范数逐项给
+$$
+ R_\beta[A_{\bar h}-\tau_{S'}A_{\bar h},Y]=2P(Y)-P(Y').
+$$
+所以 (AY4) 的大同源数据在有限态比较时只须读末顶点及其一个实际二邻点的奇父值，不由谐函数的实谱排除 $p$ 扭。在原物理 $E$ 的正交两轴，$P(Y)$ 的两个未剪切逆行都因 $[\mu_3]^*A_{\bar h}=A_{\bar h}+$常数而零；(Y7) 还给一步 $p$ 剪切后模 $p^2$ 的该顶点值零。但邻点是上述固定 $C$ 的实际 $F$ 标与正确四盘，并未由这个原顶点的零消去。
+
+### 实际 $\pi$ 单野层的无损转置和对偶角
+
+仍取 (AY4) 的 $M'=K(i,E[f_-],\mu_{1068})$、$M_j=M'(E[p^j])$、$A_1=[\pi]A_2$。令 $L_\pi=M_1(A_2)$；以下全局 Kummer 类取模 $p$，两轴 CM 标独立。完整 $\beta$ 本原范数先给 $R_2=X_2(\beta^2A_2)-X_2(\beta A_2)$，右式本在 $L_\pi^\times/(L_\pi^\times)^p$。对 $L_\pi/M_1$ 的 $p$ 个自同构，在每个 $t\in\Delta$ 的项内恰走一个完整 $\pi$ 纤维。两个真正的 $\pi$ 及 $\beta$ 推前系数同 (AY4)，常数消于 $\sum t^{-1}$。因而已在底域严格有
+$$
+ N_{L_\pi/M_1}R_2=\beta_\pi(\beta_\pi-1)X_1(A_1)
+ \qquad\text{于 }M_1^\times/(M_1^\times)^p .
+ \tag{AZ3}
+$$
+右系数在指定物理研究射线上是单位。取 (AY4) 检出的 $\ell$ 和标定上方素，写 $\mathfrak Q_1$ 在 $M_1$、$\mathfrak Q_2$ 在 $L_\pi$。$\ell$ 在 $M_1/\mathbf Q$ 的实际分解群阶 $2$。其平方在 $\operatorname{Gal}(L_\pi/M_1)$ 是生成元 $1+p$，故 $\mathfrak Q_2$ 是 $\mathfrak Q_1$ 的唯一上方素，且当地非分歧度 $p$。分别有剩余域 $\mathbf F_{\ell^2}$ 及 $\mathbf F_{\ell^{2p}}$。两域均含 $\mu_p$。固定同一 $\zeta_p$ 以将 Hilbert 杯值读入 Brauer 不变量；对每个底域当地 Kummer 测试 $y$，投影公式给
+$$
+ \operatorname {inv}_{\mathfrak Q_2}
+  \bigl(R_2\cup\operatorname {res} y\bigr)
+ =
+ \operatorname {inv}_{\mathfrak Q_1}
+  \bigl(\beta_\pi(\beta_\pi-1)X_1(A_1)\cup y\bigr).
+ \tag{AZ4}
+$$
+这是 $\operatorname {inv}\circ\operatorname {cor}=\operatorname {inv}$，不除任何 $p$。取 $y=\ell$，它在两地都是均匀化子。当地单位于剩余域不成 $p$ 次幂精确等价于对该均匀化子的 $p$ 次 Hilbert 符号非零，故 (AY4) 给 (AZ4) 的两边同时非零。在 $\mathfrak Q_2$ 还含 $\mu_{p^2}$，(AZ2) 是明确的 $p$ 倍 $R_2$ 乘单位，因此其与 $\ell$ 的 $p^2$ 次 Hilbert 符号有准确阶 $p$。这只在该真正剩余域用 (AY3) 的 $F^2$ 标量等式取根；没有声称全域原弦函数即该全域 $p$ 倍。
+
+若先过完整 $M_2$，$\mathfrak Q_2$ 在 $M_2/L_\pi$ 裂成 $p$ 处（完整 $M_2/\mathbf Q$ 的分解群阶仍为 $2p$）。从 $L_\pi$ 限制同一 $R_2,y$ 再取这所有局部不变量的推前，结果是 $p$ 倍上式，在 $p$ 扭中为零。在单处取两条好约化单位的 $p^2$-Hilbert 杯也给零：$\ell\ne p$、含 $\mu_{p^2}$，单位的 Kummer 类均非分歧，且非分歧商的 $p$ 上同调维数一。原弦的非剩余是与均匀化子所测的数。
+
+将这个单处检测升为全局闭点迹时需两套相位。在 $K(E[2])/K$ 的三处 $S_s$ 上，(AY3) 的系数为 $2/(3\bar\eta_2(s))$，常数赋值的三处和为零。另在固定驯标与 $i$ 后，$(d,e)\in\Delta_\pi\times\Delta_\beta$ 对 $X_1$ 作用为 $d$，对 $\mu_p$ 作用为 $de$。若 $y$ 的除子是 $\mathfrak Q_1$ 的全轨组合，测 $X_1$ 的 Hilbert 值在 $(d,e)\mathfrak Q_1$ 的相位因此为 $de/d=e$；轨上系数须取反傅里叶的 $e^{-1}$ 权，即除子本征型为 $\beta$。在三处相应取对偶立方相位。只改变三处赋值而让第二槽在整个 $\Delta_\beta$ 固定，全部闭点求和仍消失。两者合成的是秩零参照的对偶 Tate 分量，不能以原两支 usual Selmer 之一自动替换。
+
+最后，固定实三次标的三个同源满足 $\varphi_{uS}\circ[u]=\varphi_S$（$u=\omega$）。在上面的两个 Weierstrass 换元里 $r\mapsto ur$，源 $x\mapsto ux$，Vélu 商的 $x'\mapsto ux'$，最后 $r^2x'$ 不变，$r^3y'$ 也不变。因此三映射之迹为零，两个不同标的往返是 $[2u^i]$。这些通常 Selmer 上的实际往返保留各 CM 轴。仍须把原通常坏强迫与 (AZ2) 的完整双槽弦对齐，或给能从同一原类产生对偶两相位的真正算术对应。
+
+
+本节的固定秩零输入、两条三次扭和中央值均承 §42；通常 Selmer 的同源不变性及 Shapiro 在排除固定次数后逐处用于完整 Kummer 当地条件。这里新的非零检测保留全闭点及双对偶角，不声称其已经受原坏条件强迫为零。
