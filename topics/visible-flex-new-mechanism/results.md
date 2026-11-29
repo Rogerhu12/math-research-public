@@ -340,7 +340,7 @@
 
 - [R901：新固定深封底、整保护带双序法球净距与完整C²参考闭图（远活动区仍待共同g）](results/R901-a-deeper-marked-stationary-closure-and-clearance-on-the-entire-protected-collar.md)
 
-- [R900：同一真厚闭壳内两片完整展开锥环、八空间幅与单一固定g（四剩余翼未解）](results/R900-two-distinct-developed-annuli-on-one-marked-closed-shell.md)
+- [R900 — 同一标记闭壳的两块完整展开环带及几何种子；指定末翼由R928排除](results/R900-two-distinct-developed-annuli-on-one-marked-closed-shell.md)
 
 - [R905：原硬盘与固定底排除固定 .12 辅助测试；更强精确初段界及适用范围](results/R905-the-held-Enneper-disk-and-the-stationary-bottom-at-radius-0.12.md)
 
