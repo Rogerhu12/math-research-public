@@ -367,3 +367,5 @@
 - [R921｜真实全圈弧长归一与全径零端矩三姿态校正；完整混合行积分严格下降](results/R921-circumferential-arclength-and-global-mixed-metric-correction.md)
 
 - [R925：非特征ambient传播与两个真正非刚体硬端（全桥仍待）](results/R925-a-noncharacteristic-ambient-interface-and-two-nonrigid-circle-ports.md)
+
+- [R923：整个环带的Killing条件、完整周期C²流与固定标记（条件全桥尚未解）](results/R923-a-whole-annulus-Killing-equation-for-the-eccentric-waist-and-two-fixed-disks.md)

@@ -1,0 +1,114 @@
+{
+  "identity": "R925-whole-nonrigid-two-port-phase-and-space-v1",
+  "seconds": 2400,
+  "target": 0.000001,
+  "direction_tol": 0.000002,
+  "seeds": [
+    173,
+    2281
+  ],
+  "signed_scales": [
+    0.0001,
+    0.00001,
+    0.000001
+  ],
+  "proposals": [
+    "direct_whole_shape_peak",
+    "0.002",
+    "bounded_peak",
+    "0.05"
+  ],
+  "steps": [
+    1,
+    0.35,
+    0.1,
+    0.03
+  ],
+  "levels": [
+    {
+      "modes": [
+        1,
+        1
+      ],
+      "work": [
+        2,
+        17
+      ],
+      "independent": [
+        3,
+        23
+      ],
+      "phase_count": 5,
+      "phase_steps": 7,
+      "iterations": 2,
+      "trust": 0.015,
+      "wide_trust": 0.15
+    },
+    {
+      "modes": [
+        2,
+        2
+      ],
+      "work": [
+        3,
+        23
+      ],
+      "independent": [
+        4,
+        31
+      ],
+      "phase_count": 7,
+      "phase_steps": 9,
+      "iterations": 2,
+      "trust": 0.025,
+      "wide_trust": 0.25
+    },
+    {
+      "modes": [
+        3,
+        3
+      ],
+      "work": [
+        4,
+        31
+      ],
+      "independent": [
+        5,
+        43
+      ],
+      "phase_count": 9,
+      "phase_steps": 12,
+      "iterations": 2,
+      "trust": 0.045,
+      "wide_trust": 0.4
+    },
+    {
+      "requires_frozen": true,
+      "work": [
+        6,
+        45
+      ],
+      "independent": [
+        7,
+        55
+      ],
+      "phase_count": 13,
+      "phase_steps": 16,
+      "iterations": 0
+    },
+    {
+      "requires_frozen": true,
+      "work": [
+        8,
+        57
+      ],
+      "independent": [
+        9,
+        69
+      ],
+      "phase_count": 17,
+      "phase_steps": 20,
+      "iterations": 0
+    }
+  ]
+}
