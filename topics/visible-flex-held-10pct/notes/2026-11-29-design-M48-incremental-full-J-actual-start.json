@@ -1,0 +1,131 @@
+{
+  "kind": "actual_strict_M48_complete_incremental_J_production_start",
+  "recorded_utc": "2026-11-29T04:07:40.070969+00:00",
+  "actual_tool_session_id": 71434,
+  "actual_start_tool_chunk": "2269f7",
+  "actual_start_utc": "2026-11-29T04:06:06.905159+00:00",
+  "actual_leader_identity": {
+    "pid": 6,
+    "state": "R",
+    "ppid": 5,
+    "pgid": 6,
+    "sid": 6,
+    "start_ticks": 3948850,
+    "uid": 1000
+  },
+  "actual_original_command_first_start": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-incremental-full-J-observer-20261129-a/first-original-command-started.json",
+    "sha256": "bea920915476f9c60b9875f0fc06d0c876ce1022dd394324a243a3a613a71386",
+    "bytes": 9038
+  },
+  "actual_owned_initial_limits": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-incremental-full-J-observer-20261129-a/first-owned-member-limits.json",
+    "sha256": "04c56e0046b7714e25da78a92605c5f5d26718d18ea5825c08054b2eccaa1678",
+    "bytes": 5188
+  },
+  "actual_prelaunch_gate": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-incremental-full-J-prelaunch-20261129-a/actual-prelaunch-gate.json",
+    "sha256": "d7f060e20dfc7baf33626b8a6de47de806b2b66f19d00041017757c52d2efc90",
+    "bytes": 2455
+  },
+  "actual_prelaunch_values": {
+    "utc": "2026-11-29T04:06:06.794820+00:00",
+    "observation": 1,
+    "actual_available_RAM_bytes": 5171007488,
+    "required_RAM_bytes": 1867210752,
+    "actual_ext4_free_bytes": 18456936448,
+    "required_ext4_free_bytes": 2316234752,
+    "allowed": true
+  },
+  "actual_command_record": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-incremental-full-J-preparation-20261129-a/command.json",
+    "sha256": "62bce07b33dd6d5b73b100e7c4686301769ce6a0203be46d865d03112083bab8",
+    "bytes": 79708
+  },
+  "actual_launch_record": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-incremental-full-J-preparation-20261129-a/launch.json",
+    "sha256": "ade667d595ba3d8f3c92e08e27136449c181e1cc07a59305c4a19c784a8c8f1f",
+    "bytes": 2256
+  },
+  "actual_metadata_preparation": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-incremental-full-J-preparation-20261129-a/metadata-preparation.json",
+    "sha256": "aff5813f8eeb0964a5bfdbbe7bd2afdbb62279ed3fd718c1e31fe703c813fcec",
+    "bytes": 5983
+  },
+  "actual_metadata_preparation_returncode": 0,
+  "full_bound_source_and_input_count": 247,
+  "new_execution_source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_incremental_complete_ext4_driver.py",
+    "sha256": "15a42bd459b9ba1f445fc5044908827697b6cd5edcf151ea2521fd13e217d603",
+    "bytes": 15128
+  },
+  "new_storage_source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/complete_incremental_active_page_factor.py",
+    "sha256": "7633d6864621e97cb2df968e27172f89733e4337ba7c1e7ddb11d5294b2d27fc",
+    "bytes": 15397
+  },
+  "new_phase_budget_source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/incremental_complete_jacobian_memory_budget.py",
+    "sha256": "8593fa9cb7259a6fbfdb7af13ade51138d40a695699b9e1cec2499c69e36c4f3",
+    "bytes": 9749
+  },
+  "literal_source_restoration": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/literal-source-restoration-20261129-b/restoration.json",
+    "sha256": "f67e0c8ca4806a0b06480e68144e986206797aef08fb2baee436bb78a467fc0b",
+    "bytes": 29262
+  },
+  "complete_literal_initializer": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-full-J-preparation-20261129-a/literal-initial.npz",
+    "sha256": "3fdb8bd1ac15f05c4160b296da3463d9349d7a17595feb1c8c0aca195e048175",
+    "bytes": 1564073
+  },
+  "actual_complete_lift": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-staged-complete-lift-20261129-b/complete-transfer/transfer.json",
+    "sha256": "dc557266280b5fc016c996a562abcae48eca210e6981bb83524abbea51ecd729",
+    "bytes": 5495
+  },
+  "actual_complete_lift_owner_terminal": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-staged-complete-lift-20261129-b/complete-transfer-observer/actual-original-command-terminal.json",
+    "sha256": "0279bd58edab6d4b77d5531adff3689b792a2d6dd40ea1a6d76ca60d5bd23e50",
+    "bytes": 10504
+  },
+  "source_inner_converged_but_metric_failed": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-one-shot-RHS-recovery-20261129-c/strict-lambda256-M40/run.json",
+    "sha256": "8d35ee35a8c053e6189cacf53d1b2dd4e71ee915ed1abe6c8d663a4f41e25317",
+    "bytes": 27437
+  },
+  "source_accepted": false,
+  "initializer_accepted": false,
+  "target_lambda": 0.256,
+  "modes": 48,
+  "angular": 1536,
+  "complete_nodes": 1579,
+  "complete_states": 145,
+  "complete_parameters": 48,
+  "strict_requested_tol": 2e-07,
+  "original_metric_gate": 1e-06,
+  "original_physical_BC_gate": 2e-09,
+  "original_complete_scientific_arguments_except_output_path_literal_identical": true,
+  "original_full_warm_RAM_engineering_policy_changed": true,
+  "all_original_mathematical_acceptance_gates_unchanged": true,
+  "old_full_nonlinear_working_allowance_bytes": 1073741824,
+  "old_miscellaneous_allowance_bytes": 67108864,
+  "old_external_RAM_margin_bytes": 536870912,
+  "old_full_complete_disk_capacity_and_128MiB_external_disk_margin_retained": true,
+  "logical_mapped_or_tmpfs_RAM_credit_bytes": 0,
+  "storage_changes_scope": "The same complete original CSR and every QR record are retained. Explicit last-read clean-page callbacks separate original matrix/record/diagnostic work; original full residual/refinement and nonlinear allowance remain.",
+  "storage_peak_estimate_is_not_a_guarantee": true,
+  "actual_new_numerical_process_started": true,
+  "first_complete_J_QR_or_solve_return_claimed_by_this_start_record": false,
+  "new_BVP_accepted": false,
+  "highest_whole_accepted_lambda": 0.128,
+  "old_queue_join_observed": false,
+  "old_exact_nonce_revocation_receipt": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-full-J-queue-recovery-20261129-a/revocation-request-receipt.json",
+    "sha256": "e5083f7297002048f04526836cc3fa254d2295768d772e7fdc8238cc63e4d147",
+    "bytes": 1177
+  },
+  "numerical_root": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-incremental-full-J-20261129-a",
+  "observer_outdir": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-incremental-full-J-observer-20261129-a",
+  "scope": "Immutable actual start only. Later mathematical returns and engineering terminal facts require separate records."
+}
