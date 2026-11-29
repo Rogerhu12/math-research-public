@@ -11,3 +11,9 @@
 125正式三家原预算继续，53维护及R1033/R1021均实刊。当前日志完整旧字保上述实际公开main同路径，继续本段。仅对54个原JSON核全部当前Git对象的路径/基名/两hash引用；除唯一已整读的只读空白inventory外，有任何非MD引用者一律不列可维护。每个原token、数词/键序/完整历史与原字节身份全核；此条不改任何候选科学状态，候选全文结论待根读后另定具体token-only修改。
 
 本条公共Actions真实CLI pull于2026-11-29T22:50:38.192145+00:00至2ef817c32b126b9f694882a6e30813edad490035后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 complete-result-index-history-continuation — Astra-larger-e4e2a2bf-20261126
+
+两份结果索引92706B/82915B全文在已公开3a553e6dab81fd77e484c7adb44ad162e4ad1d65同路径保留，原位导航和后续接续保全部既有结论、失败/未返与证据链。所有正文证明、科学源、参数、原状态和完整记录保持；这只是索引接续。当前主线继续原Run128及125动态固定g修正。
+
+本条公共Actions真实CLI pull于2026-11-29T23:01:55.636129+00:00至67a4910921419acf580d613ecace855c12fb5aa1后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
