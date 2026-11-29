@@ -659,11 +659,182 @@ def capture_historical_handoff_audit(repo,item,head,when):
     return {HISTORICAL_HANDOFF_BINDING:data}
 
 
+
+HISTORICAL_HANDOFF_REVIEW = TOPIC+"notes/2026-11-29-twentysix-historical-handoff-reference-review.json"
+HISTORICAL_HANDOFF_GUARD = TOPIC+"notes/2026-11-29-twentysix-historical-handoff-publication-guard.json"
+
+
+def guard_historical_handoff_navigation(repo,item,head,when):
+    key="historical_handoff_navigation"
+    if key not in item:
+        return {}
+    spec=item[key]
+    if (set(item)!={"id","message",key,"files","edits"}
+            or set(spec)!={"baseline","review","receipt_path"}
+            or spec["receipt_path"]!=HISTORICAL_HANDOFF_GUARD
+            or spec["baseline"]["path"]!=HISTORICAL_HANDOFF_RECEIPT
+            or spec["baseline"]["git_blob_sha"]!="e6a52f0118b8efc73dff9e8fa9bcf126d0ccfa63"
+            or spec["baseline"]["sha256"]!="c20918b29e827ed05f7792589f483188a99655cdd7766e31a1eb4fa0bc720eaf"
+            or spec["review"]["path"]!=HISTORICAL_HANDOFF_REVIEW
+            or spec["review"]["git_blob_sha"]!="95527e76eebdf9a803a21497682691b226d6829a"
+            or spec["review"]["sha256"]!="482ef1e5153b71dc2324f92089254a752db7db11091c63b37bcf1510c4660fba"
+            or any(e["path"] not in (HANDOFF,TOPIC+"log.md")
+                   or e["op"] not in ("root_pull_ledger","replace","append") for e in item["edits"])
+            or file_at(repo,head,HISTORICAL_HANDOFF_GUARD) is not None):
+        raise ValueError("historical navigation is restricted to its reviewed exact payload")
+    originals={TOPIC+r[0]:r for r in HISTORICAL_HANDOFF_INPUTS}
+    files={f["path"]:f for f in item["files"]}
+    if (len(files)!=len(item["files"]) or
+            set(files)!=set(originals)|{HISTORICAL_HANDOFF_RECEIPT,HISTORICAL_HANDOFF_REVIEW}):
+        raise ValueError("historical navigation has an unexpected or missing file")
+    for desc in (spec["baseline"],spec["review"]):
+        entry=files[desc["path"]]
+        if any(entry[k]!=desc[k] for k in ("bytes","git_blob_sha","sha256")) or entry["expected_sha"] is not None:
+            raise ValueError("historical review must be published whole at its original path")
+    baseline=json.loads(source(spec["baseline"]))
+    review=json.loads(source(spec["review"]))
+    if (baseline["schema"]!="twentysix-historical-handoff-current-tracked-literal-references-v1"
+            or baseline["head"]!="94c0dcf27c3c3fde26c6d18f2009ca033fe0310c"
+            or not baseline["complete"] or baseline["gitlinks"]
+            or baseline["matched_file_count"]!=24 or baseline["match_address_count"]!=85
+            or review["schema"]!="twentysix-historical-handoff-root-reference-review-v1"
+            or len(review["rows"])!=9):
+        raise ValueError("historical baseline or root consumer review disagrees")
+    nonmd=[baseline["matched_files"][i] for i in baseline["non_markdown_match_rows"]]
+    for approved,actual in zip(review["rows"],nonmd):
+        if approved[:4]!=[actual[0],actual[3],actual[2],actual[4]]:
+            raise ValueError("a non-Markdown consumer lacks its exact whole-file review")
+    prepared={"id":item["id"],"message":item["message"],
+              "historical_handoff_reference_audit":{"receipt_path":HISTORICAL_HANDOFF_RECEIPT}}
+    current=json.loads(audit_historical_handoff_logs(repo,prepared,head,when)[HISTORICAL_HANDOFF_RECEIPT])
+    for field in ("candidates","literal_set_sha256","gitlinks","matched_files",
+                  "markdown_match_rows","non_markdown_match_rows","match_address_count"):
+        if current[field]!=baseline[field]:
+            raise ValueError("current historical references changed and require root review: "+field)
+    replacements=[]
+    for path,row in originals.items():
+        relative,size,oid,earlier,digest=row
+        entry=files[path]
+        if entry["expected_sha"]!=oid or not 0<entry["bytes"]<1500:
+            raise ValueError("historical navigation identity or size changed: "+path)
+        page=source(entry).decode("utf8")
+        oldurl="https://github.com/"+REPO+"/blob/"+earlier+"/"+path
+        if (not page.startswith("# 历史 HANDOFF 原文导航\n")
+                or oldurl not in page or oid not in page or digest not in page
+                or "git show "+earlier+":"+path not in page):
+            raise ValueError("historical navigation omits the whole immutable original")
+        replacements.append([path,size,oid,digest,earlier,entry["bytes"],entry["git_blob_sha"],entry["sha256"]])
+    result=dict(schema="twentysix-historical-handoff-actual-publication-guard-v1",
+        complete=True,head=head,actual_pull_utc=when,
+        administrative_run=os.environ["GITHUB_RUN_ID"],attempt=os.environ["GITHUB_RUN_ATTEMPT"],
+        baseline=spec["baseline"],root_review=spec["review"],
+        current_reference_audit=current,
+        exact_current_matches_equal_reviewed_baseline=True,
+        replacement_columns=["path","old_bytes","old_git_blob","old_sha256","immutable_public_main",
+                             "navigation_bytes","navigation_git_blob","navigation_sha256"],
+        replacements=replacements,
+        original_bytes=sum(r[1] for r in replacements),navigation_bytes=sum(r[5] for r in replacements),
+        scope="All 26 original same-path public snapshots verified by whole Git/SHA identity. All tracked current references were scanned after this actual pull and equal the individually reviewed baseline, including all nine unchanged non-Markdown historical metadata consumers. Only the named administrative pages become exact-history navigation; proofs, science, live inputs/parents, unique states and Run46/48/49 are untouched. New or changed references block this item for review. No generic non-Markdown exemption.")
+    data=(json.dumps(result,ensure_ascii=True,separators=(",",":"))+"\n").encode("ascii")
+    if len(data)>=40000:
+        raise ValueError("historical navigation guard receipt exceeds bound")
+    emit("historical_handoff_navigation_guard",head=head,files=len(replacements),
+         original_bytes=result["original_bytes"],navigation_bytes=result["navigation_bytes"],
+         full_current_references=current["match_address_count"])
+    return {HISTORICAL_HANDOFF_GUARD:data}
+
+
+
+JSON_WHITESPACE_INVENTORY = TOPIC+"notes/2026-11-29-current-note-json-whitespace-inventory.json"
+
+
+def inventory_current_json_whitespace(repo,item,head,when):
+    key="current_json_whitespace_inventory"
+    if key not in item:
+        return {}
+    if (set(item)!={"id","message",key,"files","edits"} or item["files"]
+            or item[key]!={"receipt_path":JSON_WHITESPACE_INVENTORY}
+            or file_at(repo,head,JSON_WHITESPACE_INVENTORY) is not None
+            or any(e["path"] not in (HANDOFF,TOPIC+"log.md")
+                   or e["op"] not in ("root_pull_ledger","replace","append") for e in item["edits"])):
+        raise ValueError("whitespace inventory authorizes no existing note changes")
+    tracked,_=nav_tree(repo,head)
+    paths={path:oid for path,(mode,oid) in tracked.items()
+           if path.startswith(TOPIC+"notes/") and path.endswith(".json") and mode=="100644"}
+    distinct=sorted(set(paths.values()))
+    packed=call(repo,"cat-file","--batch",data=("".join(x+"\n" for x in distinct)).encode("ascii")).stdout
+    at=0
+    values={}
+    for oid in distinct:
+        end=packed.index(b"\n",at)
+        header=packed[at:end].decode("ascii").split()
+        if len(header)!=3 or header[:2]!=[oid,"blob"]:
+            raise ValueError("whole JSON inventory batch header disagrees")
+        size=int(header[2])
+        raw=packed[end+1:end+1+size]
+        at=end+1+size
+        if at>=len(packed) or packed[at:at+1]!=b"\n" or len(raw)!=size or gitsha(raw)!=oid:
+            raise ValueError("whole JSON inventory object bytes disagree")
+        at+=1
+        if not 0<size<5000000:
+            values[oid]=dict(bytes=size,error="outside permitted single-text formatting bound")
+            continue
+        oldsha=sha(raw)
+        try:
+            after=json_tokens_unchanged(raw)
+        except (ValueError,UnicodeError) as exc:
+            values[oid]=dict(bytes=size,sha256=oldsha,error=type(exc).__name__+": "+str(exc)[:180])
+            continue
+        values[oid]=dict(bytes=size,sha256=oldsha,new_bytes=len(after),
+                         new_git_blob=gitsha(after),new_sha256=sha(after),saved=size-len(after))
+    if at!=len(packed):
+        raise ValueError("extra whole JSON inventory batch data")
+    candidates=[]
+    excluded=[]
+    invalid=[]
+    for path,oid in paths.items():
+        v=values[oid]
+        if "error" in v:
+            invalid.append([path,oid,v["bytes"],v["error"]])
+        elif v["saved"]>0:
+            row=[path,oid,v["sha256"],v["bytes"],v["new_git_blob"],v["new_sha256"],v["new_bytes"],v["saved"]]
+            if re.search(r"(?:^|[/_-])(?:run(?:46|48|49)|r48)(?:[/_.-]|$)",path,re.I):
+                excluded.append(row)
+            else:
+                candidates.append(row)
+    candidates.sort(key=lambda r:(-r[-1],r[0]))
+    canonical=sorted(candidates,key=lambda r:r[0])
+    digest=sha("".join(json.dumps(r,separators=(",",":"))+"\n" for r in canonical).encode("utf8"))
+    result=dict(schema="whole-current-note-json-whitespace-inventory-v1",
+        complete_path_scan=True,head=head,actual_pull_utc=when,
+        administrative_run=os.environ["GITHUB_RUN_ID"],attempt=os.environ["GITHUB_RUN_ATTEMPT"],
+        notes=len(paths),distinct_verified_blobs=len(distinct),
+        total_note_bytes=sum(values[x]["bytes"] for x in paths.values()),
+        positive_saving_paths=len(candidates),total_potential_whitespace_bytes=sum(r[-1] for r in candidates),
+        all_candidate_identity_rows_sha256=digest,
+        candidate_columns=["path","original_git_blob","original_sha256","original_bytes",
+                           "formatted_git_blob","formatted_sha256","formatted_bytes","whitespace_bytes"],
+        largest_candidates=candidates[:64],
+        largest_candidates_scope="Only the 64 largest positive whitespace savings, sorted by saving then path. Full path scan and total counts include every ordinary note JSON; no modification is approved by this inventory.",
+        protected_group_positive_saving_paths=len(excluded),
+        unsupported_paths=len(invalid),first_unsupported_paths=invalid[:16],
+        unchanged="Every existing note, original token, scientific source, live input/parent, unique state, report and original history remains untouched. A later separate root review must establish eligible completed scope and reference safety before any whitespace-only formatting.",
+        method="Validate full UTF-8 JSON with integer and decimal literals retained as strings, then remove only the four ASCII whitespace bytes outside quoted strings. No numeric value, string escape, key order or token spelling is changed or evaluated scientifically.")
+    data=(json.dumps(result,ensure_ascii=False,separators=(",",":"))+"\n").encode("utf8")
+    if len(data)>=35000:
+        raise ValueError("bounded read-only JSON whitespace inventory exceeds size")
+    emit("current_json_whitespace_inventory",head=head,notes=len(paths),candidates=len(candidates),
+         potential_bytes=result["total_potential_whitespace_bytes"],protected=len(excluded))
+    return {JSON_WHITESPACE_INVENTORY:data}
+
+
 def install(repo,item,head,when):
     changes,formatted_names=install_formats(repo,item,head,when)
     changes.update(completed_publication_log(repo,item,head,when))
     changes.update(audit_historical_handoff_logs(repo,item,head,when))
     changes.update(capture_historical_handoff_audit(repo,item,head,when))
+    changes.update(guard_historical_handoff_navigation(repo,item,head,when))
+    changes.update(inventory_current_json_whitespace(repo,item,head,when))
     for f in item.get("files",[]):
         name=path_ok(f["path"])
         if name in changes:
@@ -764,6 +935,10 @@ def main():
             paths.add(path_ok(item["historical_handoff_reference_audit"]["receipt_path"]))
         if "historical_handoff_reference_capture" in item:
             paths.add(path_ok(item["historical_handoff_reference_capture"]["binding_path"]))
+        if "historical_handoff_navigation" in item:
+            paths.add(path_ok(item["historical_handoff_navigation"]["receipt_path"]))
+        if "current_json_whitespace_inventory" in item:
+            paths.add(path_ok(item["current_json_whitespace_inventory"]["receipt_path"]))
     with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
         repo=Path(tmp)/"main"
         call(tmp,"clone","--filter=blob:none","--single-branch","--branch","main","--depth=16",
