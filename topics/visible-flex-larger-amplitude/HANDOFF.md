@@ -44,4 +44,4 @@ R854另换H=.47/L=.82/r=.143，双真核心并集reach>.1432，D<4.74/held>.9587
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull ad991f9a19a7fc59bbe278c3bac1cf2f08790ee9
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull 8a07a0755a98bd71de43b828f0989c5b47d050bd
 <!--run82-entire-periodic-temporal-lips-->82 [实测](notes/run82-entire-periodic-temporal-lips-46219235403-1.json) 双README真pull 3a5330dce59e734a378387a14adfd38f1934966f
-<!--run83-global-positive-density-lips-->83 [实测](notes/run83-global-positive-density-lips-46220041059-1.json) 双README真pull fdb702e41028a894fa3030f607846d9e02d7980e
+<!--run83-global-positive-density-lips-->83 [实测](notes/run83-global-positive-density-lips-46220041059-1.json) 双README真pull 38b3ae1fed7117134c010d9c9b35f100f8877caa
