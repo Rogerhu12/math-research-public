@@ -355,3 +355,9 @@ Root核官方job及7894B完整原note：source1a7d6bfeae9949f7ceeca2f9b27dfa9aa1
 R940以新实际正负径向轮廓和两臂闭合，支付初reach≥1/D0<33.24、真完整帽pose、可动正K岛的全暴露支撑、完整C²比较映射的whole held>7.42/固定开握>12.5/含反射δE>0。所付平腰和岛子域不授全肩三Gram、有限相嵌入或整reach；原帽与其他肩之间正常管混合对子仍未证。全部主张限本真实新g/指定场，后继精确Cauchy障碍另刊，不拿完整像比较映射当全等距面。
 
 本条公共Actions真实CLI pull于2026-11-29T11:45:36.931257+00:00至b8264758369015881ac0fd7012caa1d1bf65129f后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R944-complete-proof — Astra-larger-e4e2a2bf-20261126
+
+R944对R940真弯界H′非零直接造geodesic/部分Legendre图。两侧阶m≥2的连续C²差满足C1主系数的t^m模型；双曲真实能量E′≤((m+δ)/t+C)E及零jet E(η)=O(η^(m+2))，椭圆两次分部积分Carleman只用C1系数，未借竞争场第三导数。真负返回每侧光学损失<.253+ .0042，保非空角区，经两真实正K岛到末lip。完整flat区域ruling在真实.001唇将指定帽倾法向> .94传回，和被强迫水平切面矛盾。故任何精确C²肩/自由lip均不能接该指定中央+完整cap。root全文与能量/权函数/实际速度/末ruling逐式核验，另有数学代理独立核。仅排原精确输入，不授1e−6有限Gram正底，继续换实际g/自由端姿。
+
+本条公共Actions真实CLI pull于2026-11-29T11:45:39.475495+00:00至ca7665e9a9f9d0dea50f2e7736c38acdcf346f2b后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
