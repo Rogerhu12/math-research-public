@@ -47,3 +47,11 @@ Run120原完整8358B终态已核官方三job及全部全文：13/18报告、10�
 51官方46312947036/job141503272899失败且尚无首维护receipt和125正式request入main。全部六旧open/两JSON仍原件；不猜实际失败原因，先取得原整日志大小/身份后整读修复。125/128预算与prepared源参保持，继续正式启动。
 
 本条公共Actions真实CLI pull于2026-11-29T21:39:10.128115+00:00至2fd481cd11dae0a127125b660915b32725f990e3后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 six-historical-open-and-two-preserved-jsons — Astra-larger-e4e2a2bf-20261126
+
+完整审计在999a83edbb2705aad97fbb46a417611ac0584935真实pull后核77240路径/74924对象，22文件86地址全返。六旧open原字在公开8681eb同路径全部保，当前导航保原地址；两JSON仅移除串外空白，原数词/键序/字符串和277条Nelder历史完整当前。Nelder原driver未找回，仍不删、不称可重算；Run36字节输入和retention37均不动。原inventory全文与本次全部消费者决定同刊；本条实际pull按两完整Git树和全部新增对象重建全引用结果，变化即停维护核对。
+
+本条公共Actions真实CLI pull于2026-11-29T21:52:07.773349+00:00至852ed0a981049544ca9c9d571ac6d0e5a8f0cb8a后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+原publication51（run46312947036/job141503272899，控制1ec5bece55c561b919aed85e420dbc850a7203d8）在任何main提交前失败；完整原日志15381B/SHA256 17677a08567f2563b6568588c20e3f2b84a84a3c35b0464beda5960dbcea418f已逐字读取。两JSON全部token比较和完整当前引用相等已通过，唯一异常为行政回执超过自设18000B。仅把该回执限额调至90000B（仍小于100KB）；维护范围、所有字节/引用检查、200MB真实课题上限、125全部科学输入和原预算均不变。publication52诊断在2026-11-29T21:39:10.128115Z真实pull至2fd481cd11dae0a127125b660915b32725f990e3后独立main推送。
