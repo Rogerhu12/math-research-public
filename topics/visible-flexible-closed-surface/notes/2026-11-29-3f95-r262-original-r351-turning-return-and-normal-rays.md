@@ -38,7 +38,7 @@ $j=0$ 时省第二项。冷求解器有真实九导及其一、二阶形状列�
 \]
 因此完整内袖每个法偏移均正横截，虽其 $\rho-r$ 可以小于 $R/2$。低袖到两个真实臂每一点的水平距离都大于 $.88278647-.497>.3857>2r$。$z_h\le1.4$ 的两个尺寸门亦落在 R351 原预算内。
 
-原中央 $\rho>.881965,W_{347}\cdot\nu>.54252$ 给此 $R$ 下 $W_R\cdot\nu=(1-R/\rho)W_{347}\cdot\nu>.148$。真正 [R358](../results/R358-whole-gentle-donor-and-strict-same-metric-refinement.md) g07 外供体为全384片，末口 $1.046$，payload 5db6aaf166a1e43c03b1afde8d0e62847ca426b552fdb4a8ddf53a554fd67d90。原 $W_{347}\cdot\nu>.7841799623$，因此 $W_R\cdot\nu\ge W_{347}\cdot\nu-R>.144$。$|X_s|\le\sqrt{1+1.865606\,10^{-7}}$，从 $s=.4$ 的 $|z|\le.40000331$ 至 $s=1.046$ 积分给 $|z|<1.046004$，从而 $|\lambda|<.256004$。原支撑至多 $\rho+|\lambda|$，故 $\rho>.52817>R/2+r$。原双向曲率和尺寸账保持适用。
+原中央 $\rho>.881965,W_{347}\cdot\nu>.54252$ 给此 $R$ 下 $W_R\cdot\nu=(1-R/\rho)W_{347}\cdot\nu>.148$。真正 [R358](../results/R358-whole-gentle-donor-and-strict-same-metric-refinement.md) g07 外供体为全384片，末口 $1.046$，payload 5db6aaf166a1e43c03b1afde8d0e62847ca426b552fdb4a8ddf53a554fd67d90。原 $W_{347}\cdot\nu>.7841799623$，因此 $W_R\cdot\nu\ge W_{347}\cdot\nu-R>.144$。$|X_s|\le\sqrt{1+1.865606\,10^{-7}}$，在实际生产源 `3f95_short_arc_field.cjs::saveHarmonics` 中 $s=0$ 的非基线 P/V/A 行取零，原位置 $\Gamma+s e_z$ 的高度为零，局部真圆窗亦有 radialCircleZ(0)=0。于是有限场本身有 $z(0)=0$。由场自身 $|X_s|$ 界在全 $[0,1.046]$ 上积分即得 $|z|<1.04600010$，故 $|\lambda|<.25600010$ 且 $\rho>.52817986>.52817>R/2+r$。原双向曲率和尺寸账保持适用。
 
 ## 环面法管的母判据及一般过渡局部门
 
