@@ -43,5 +43,5 @@ R848真正K带+C²散度唯一延拓排L≤.929共享开放screw-buffer的精确
 <!--run81-compressing-caps-active-sectors-->81 [实测](notes/run81-compressing-caps-active-sectors-46219087531-1.json) 双README真pull 48569c9199ed928eeb197d9bdb1a0003d3bb24d8
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 4281e23aba70507c085893a9df715f3af6566330
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 4659ed7c75244bef8c67b443d17080f266e22b72
-<!--run82-entire-periodic-temporal-lips-->82 [实测](notes/run82-entire-periodic-temporal-lips-46219235403-1.json) 双README真pull 493eca9e8901c93b93f0e27f45479a28ab778569
 <!--run79-conformal-spectral-shell-->79 [实测](notes/run79-conformal-spectral-shell-46219071745-1.json) 双README真pull 6ac3a9fdf665a07c99e9906b5f5e27f9f153e842
+<!--run82-entire-periodic-temporal-lips-->82 [实测](notes/run82-entire-periodic-temporal-lips-46219235403-1.json) 双README真pull b00521891bfcb22991ec69a385e073b3fce26e20
