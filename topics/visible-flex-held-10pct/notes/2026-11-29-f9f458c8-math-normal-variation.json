@@ -1,0 +1,119 @@
+{
+  "actual_nonaccepted_raw": "8dfbe697b0efe01112aa8fb0dec80abebb70b61abd389119af34fb0442cae0af",
+  "actual_rho_x_over_sin_x_lower_billionths": "94700880",
+  "actual_rho_lower_billionths": "903693362",
+  "actual_rho_upper_billionths": "1096306638",
+  "actual_halfperiod_negative_variation": 0,
+  "necessary_target_G_01422": [
+    {
+      "range_upper": 6,
+      "negative_variation_exceeds": 0.079,
+      "derivative_lower_billionths": "72970941",
+      "contradiction_gap_lower_billionths": "2604"
+    },
+    {
+      "range_upper": 5,
+      "negative_variation_exceeds": 0.388,
+      "derivative_lower_billionths": "65468647",
+      "contradiction_gap_lower_billionths": "5884"
+    }
+  ],
+  "r119": [
+    {
+      "name": "same_G_M48",
+      "levels": [
+        {
+          "grid": 64,
+          "lower_negative_variation_billionths": "4041819557",
+          "lower_single_drop_billionths": "4018414082",
+          "pair_indices": [
+            15,
+            22
+          ]
+        },
+        {
+          "grid": 256,
+          "lower_negative_variation_billionths": "4076854824",
+          "lower_single_drop_billionths": "4018612858",
+          "pair_indices": [
+            60,
+            237
+          ]
+        },
+        {
+          "grid": 1024,
+          "lower_negative_variation_billionths": "4081339907",
+          "lower_single_drop_billionths": "4018784093",
+          "pair_indices": [
+            241,
+            948
+          ]
+        }
+      ]
+    },
+    {
+      "name": "near_G_M24",
+      "levels": [
+        {
+          "grid": 64,
+          "lower_negative_variation_billionths": "2911216118",
+          "lower_single_drop_billionths": "2810286585",
+          "pair_indices": [
+            16,
+            25
+          ]
+        },
+        {
+          "grid": 256,
+          "lower_negative_variation_billionths": "2973016062",
+          "lower_single_drop_billionths": "2821776656",
+          "pair_indices": [
+            63,
+            230
+          ]
+        },
+        {
+          "grid": 1024,
+          "lower_negative_variation_billionths": "2977249011",
+          "lower_single_drop_billionths": "2822008671",
+          "pair_indices": [
+            251,
+            398
+          ]
+        }
+      ]
+    },
+    {
+      "name": "lower_G_M24",
+      "levels": [
+        {
+          "grid": 64,
+          "lower_negative_variation_billionths": "2874439732",
+          "lower_single_drop_billionths": "2732323421",
+          "pair_indices": [
+            16,
+            25
+          ]
+        },
+        {
+          "grid": 256,
+          "lower_negative_variation_billionths": "2910608222",
+          "lower_single_drop_billionths": "2732542980",
+          "pair_indices": [
+            64,
+            230
+          ]
+        },
+        {
+          "grid": 1024,
+          "lower_negative_variation_billionths": "2912350738",
+          "lower_single_drop_billionths": "2732580884",
+          "pair_indices": [
+            256,
+            398
+          ]
+        }
+      ]
+    }
+  ]
+}
