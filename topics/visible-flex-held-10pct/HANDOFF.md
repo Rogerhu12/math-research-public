@@ -8,7 +8,7 @@
 
 **16:45:04 UTC两库真实partial/sparse clone后pull --rebase成功**：run46285735178/job141417830453，公HEAD ed7a15af4743c85f2cb2c59028ee91ef1abdcee4，私HEAD b3fdc95b625616e54b901b6015e6462d48228672。以上三README blob全未变，已核读；QUEUE blob53d77c36b4fe8e0dae5e4ad4f91c41c051a3ce35，认领匹配true。认领原提交bcba8eadc56ebae21d4c3a5311c2940dfbe8fb2a：进行中（Astra-held10-f9f458c8-20261129 / 2026-11-29）；在math-research-public。下次双库实际pull安排17:35–17:40 UTC。
 
-13:26起本地执行器失联，16:30根实际exec仍No usable execution environment。失联期原每小时本地pull存在缺口；以上是远端真实clone/pull，既不更新失联工作树也不抹去旧缺口。根§8允许的小文本connector仅发布已审源码/标量；API读取不冒pull。最后本地公pull为1a397bdfeb254adc879f8eab3cb9b51b8fe112d5，私12:31:04为5f8c42b46764ecf1373acfd361b272fb523bb660，均规则未变。恢复立即保护未推源，再两库pull --rebase/读差异/核QUEUE。
+13:26起本地执行器失联，17:07根实际exec仍No usable execution environment。失联期原每小时本地pull存在缺口；以上是远端真实clone/pull，既不更新失联工作树也不抹去旧缺口。根§8允许的小文本connector仅发布已审源码/标量；API读取不冒pull。最后本地公pull为1a397bdfeb254adc879f8eab3cb9b51b8fe112d5，私12:31:04为5f8c42b46764ecf1373acfd361b272fb523bb660，均规则未变。恢复立即保护未推源，再两库pull --rebase/读差异/核QUEUE。
 
 公工作树/workspace/library-files/held10-f9f458c8-public-worktree；symlink /workspace/scratch/f9f458c83d56/math-research-public。私/workspace/library-files/held10-f9f458c8-private-sync。gitdir同层held10-f9f458c8-git-storage/{public,private}.git。ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129。旧d648f55不重推，仅迁移/恢复本会话目录。更早规则读头、未列SHA和所有历史均保于[4d6c9418版H](https://github.com/Rogerhu12/math-research-public/blob/4d6c9418abdf0268d680c046c3101489d9429208/topics/visible-flex-held-10pct/HANDOFF.md)及递归历史，不撤销结果。
 
@@ -50,6 +50,6 @@ S36/λ=.3754538333421505/M48：1717×145/48p，RMS1.9916980070261443e−7、phys
 
 [原完整记录](notes/2026-11-29-f9f458c8-q20-native-history.md)：原run46270725167/artifact15314708756；全24高度、145×48状态，20步严格下降至2.5061751991888343e−8，未过1e−9。实际原Jv的6960行精确余量9.3137e−23、逐位重放正确；不能凭1e11图条件数换线性法。七次原有限α大步被node14物理46模动量峰拒，α=1/16下降，基点两F全行一致、原A/D/S域正常。
 
-run46284370372/job141413533584真核18552原RK根：七α所有位置迭代次数/fallback位图完全同，问题段128根均1次更新；未记录内部backtrack，不能扩大结论。run46287096266真核J·输入舍入：α=1/8原46模峰Q仅−2.60e−21，扣除后仍≥1.05315e−7，排除初始更新量化解释；零新非线性试探。下一仅原问题段16+16 RK独立中点诊断。实际规则读头88d4c366→f2d02b38a3a930b1d811c3dd7ef2b4c1e3f75695，双README未变。原长续算独立继续。R11旧tensor未与新重生数组核同，不直接继承旧几何。
+run46284370372/job141413533584真核18552原RK根：七α所有位置迭代次数/fallback位图完全同，问题段128根均1次更新；未记录内部backtrack，不能扩大结论。run46287096266真核J·输入舍入：α=1/8原46模峰Q仅−2.60e−21，扣除后仍≥1.05315e−7，排除初始更新量化解释；零新非线性试探。held10-q20-half-stage.yml只对原问题段作16+16 RK独立中点诊断；复现原端点/全J/原七试探对应行须逐位相同，否则不解释差。实际规则读头88d4c366→f2d02b38a3a930b1d811c3dd7ef2b4c1e3f75695，双README未变。原长续算独立继续。R11旧tensor未与新重生数组核同，不直接继承旧几何。
 
 继续各实际全场→目标幅→同g闭图/全时间/精化/网格；先处理实际返回，不用阶段报告收尾。

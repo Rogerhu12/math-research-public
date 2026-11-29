@@ -267,7 +267,7 @@ function quantizationGains(file, ev, states, target, scales, dn, delta) {
     remainder_includes_tiny_original_linear_direction_defect:true,results};
 }
 
-export function checkDirection(dn, zero, responseFile, iterationFile, output, includeTrials=false, rootStops=false, quantizationFile=null) {
+export function checkDirection(dn, zero, responseFile, iterationFile, output, includeTrials=false, rootStops=false, quantizationFile=null, localSplit=null) {
   const original = packet(responseFile, RESPONSE), saved = packet(iterationFile, ITERATION);
   const r = original.response, prior = saved.checkpoint, next = r.checkpoint;
   const hist = r.history.at(-1), M = original.config.modes, K = 2*M;
@@ -308,6 +308,7 @@ export function checkDirection(dn, zero, responseFile, iterationFile, output, in
     arithmetic:'Exact signed dyadic multiply/accumulate for the saved binary64 Jacobian and direction. Only displayed normalizations round.',
     newton_updates:0, operator_assemblies:1
   };
+  if(localSplit) result.local_split_stage=localSplit(dn,states,ev,scales,cor.delta,{dyadic,add,mul,magnitude});
   if(quantizationFile) result.input_quantization=quantizationGains(quantizationFile,ev,states,target,scales,dn,cor.delta);
   if(includeTrials) result.finite_trial_replay=trialReplays(dn,ev,states,target,scales,cor.delta,r.residual,rootStops);
   fs.writeFileSync(output, JSON.stringify(result,null,2)+'\n', {flag:'wx'});
@@ -320,6 +321,7 @@ function run() {
   options.trials={type:'boolean',default:false};
   options['root-stops']={type:'boolean',default:false};
   options['quantization-report']={type:'string'};
+  options['split-stage-report']={type:'string'};
   const a = parseArgs({options}).values;
   if(a['quantization-report'] && (a.trials||a['root-stops'])) throw Error('Use the exact saved trials for this check');
   if(a['root-stops']) a.trials=true;
@@ -334,7 +336,16 @@ function run() {
   for(const [name,digest] of Object.entries(PINS)) {
     insist(hash(fs.readFileSync(path.join(scripts,name)))===digest, 'Original source differs: '+name);
   }
-  for(const name of fs.readdirSync(scripts)) if(![WORKER,CORE,SPLIT].includes(name)) {
+  const flowFile='78718-tail-fourier-product-flow.mjs', custom=[WORKER,CORE,SPLIT];
+  if(a['split-stage-report']) {
+    custom.push(flowFile);
+    const text=fs.readFileSync(path.join(scripts,flowFile),'utf8');
+    const hook='for(let j=0;j<tangent.length;j++)tangent[j]+=h*(a.dt[j]+2*b.dt[j]+2*c.dt[j]+d.dt[j])/6;';
+    insist(hash(Buffer.from(text))==='717ac5c64bd8d72391912b46125e3c1815b63173f41df34c7a944b18857d574f' &&
+      text.split(hook).length===2,'Different original variational flow');
+    fs.writeFileSync(path.join(tmp,flowFile),text.replace(hook,hook+"globalThis[Symbol.for('held10.q20.complete.stage.midpoint')]?.(n,count,state,tangent);"));
+  }
+  for(const name of fs.readdirSync(scripts)) if(!custom.includes(name)) {
     fs.symlinkSync(path.join(scripts,name),path.join(tmp,name));
   }
   fs.copyFileSync(path.join(scripts,SPLIT),path.join(tmp,SPLIT));
@@ -350,8 +361,12 @@ function run() {
   fs.writeFileSync(path.join(tmp,CORE),exposed);
   const w=fs.readFileSync(path.join(scripts,WORKER),'utf8'), end='let last=null,call=0,';
   insist(w.split(end).length===2,'Ambiguous original worker initialization');
-  const branch=w.slice(0,w.indexOf(end))+'\nimport {checkDirection} from '+JSON.stringify(import.meta.url)+';\n'+
-    'checkDirection(dn,zero,process.argv[3],process.argv[4],process.argv[5],process.argv[6]==="true",process.argv[7]==="true",process.argv[8]||null);\n';
+  const splitURL=new URL('./resume_f9f458c8_q20_split_stage.mjs',import.meta.url).href;
+  const splitImports=a['split-stage-report']?
+    'import {splitStage} from '+JSON.stringify(splitURL)+';import {subdividePhysical,buildStableStageGraphs} from "./950f-tail-subdivision.mjs";':'';
+  const splitCall=a['split-stage-report']?'(...x)=>splitStage(...x,[subdividePhysical,buildStableStageGraphs],process.argv[9])':'null';
+  const branch=w.slice(0,w.indexOf(end))+splitImports+'\nimport {checkDirection} from '+JSON.stringify(import.meta.url)+';\n'+
+    'checkDirection(dn,zero,process.argv[3],process.argv[4],process.argv[5],process.argv[6]==="true",process.argv[7]==="true",process.argv[8]||null,'+splitCall+');\n';
   fs.writeFileSync(path.join(tmp,WORKER),branch);
   let sourceRoot=path.join(source,'repro/source-root');
   if(a.trials) {
@@ -373,7 +388,8 @@ function run() {
     sourceRoot=shadow;
   }
   const args=[path.join(tmp,WORKER),path.join(tmp,'config.json'),path.resolve(a.response),
-              path.resolve(a.iteration),path.resolve(a.output),String(a.trials),String(a['root-stops']),a['quantization-report']?path.resolve(a['quantization-report']):''];
+              path.resolve(a.iteration),path.resolve(a.output),String(a.trials),String(a['root-stops']),a['quantization-report']?path.resolve(a['quantization-report']):'',
+              a['split-stage-report']?path.resolve(a['split-stage-report']):''];
   const child=spawnSync(process.execPath,args,{stdio:'inherit',env:{...process.env,
     VISIBLE_FLEX_SOURCE_ROOT:sourceRoot, CLOSING_TAIL_CACHE:path.join(sourceRoot,'topics/large-amplitude-twist-flex/scripts'),
     VISIBLE_FLEX_TAIL_JACOBIAN_BACKEND:'fourier', VISIBLE_FLEX_TAIL_PREDICTOR_BACKEND:'tangent'}});
