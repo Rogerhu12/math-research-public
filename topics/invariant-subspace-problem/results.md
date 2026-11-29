@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R267：完整 carry 的 Schur Poisson 核比较与零点质量预算](results/R267-appendix-actual-schur-poisson-kernel-comparison-and-zero-mass-budget.md)：完整算子序双向比较支付真实保来源运输；全部 Blaschke 与零点自由质量 o√q，局部单位费明确，实际逆算子费用仍开。
+
 - [R150/W：f=0 新 q2/R6 四个完整原标量与准确冻结边界](results/R150-appendix-unit211-W-b0-f-zero-new-q2-R6-four-original-scalars-and-frozen-projection.md)：同λ首一二元、五原来源、四核全部实际返回；120秒后投影无checkpoint，旧尾全冻，未得f单位。
 
 - [R150/W：A1两均值的幺模线性补式与一般T原值标签](results/R150-appendix-unit211-W-b0-A1-zero-unimodular-linear-mean-and-general-T-value-tags.md)：qη与线性rm精确替换两均值，显示旧单位行列式及两反向标签；一般T的q2保b0余项，四seed给真八列原环境，未执行新消元。
