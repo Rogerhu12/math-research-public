@@ -309,3 +309,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1078 §51：原严格类上全部真实辅助素的评值
 
 **已证明。** 在固定原严格类空间D上，这些同源真实辅助素的归一评价张成整个D∨。联合Kummer像、两不同CM角及反射平方都已核；把所有杯强行共同因子化到固定一线，已等价加入dim D≤1的缺失内容。 [完整证明](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。
+
+### R1078 §52：固定权三 CM 系数的真实椭圆单位射线
+
+**已证明。** 固定E₁的三二点函数F在真β盘二阶首系数6给权e₁²的非p幂W，其系数正是CM跨曲线Hom块。完整ℓ挠范数和Hilbert90给同一全辅助素射线Zℓ(W)，真实ℓ估价为−ind(W^h)，保全部共轭位；不是任择局部同型类。 [完整证明](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。
