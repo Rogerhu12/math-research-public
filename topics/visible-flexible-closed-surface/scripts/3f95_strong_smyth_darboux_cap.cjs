@@ -260,7 +260,7 @@ function physicalGeometry(records,profile,nu,nring){
     maxK,minW,minArea,maxNorm,maxMixed
   };
 }
-function physicalDarboux(solution,nu=84,nr=160,nring=16){
+function physicalDarboux(solution,nu=84,nr=160,nring=16,native=null){
   const {
     M,J,mag,x
   }=solution,k0=solution.frequency||1,warp=diskProfiles(8192),R=1.994,eta=-1.86,xi=.0645,C=.65,hpole=1.86;
@@ -354,6 +354,7 @@ function physicalDarboux(solution,nu=84,nr=160,nring=16){
     rim.push([Array.from(y.slice(12,15)),Array.from(y.slice(15,18)),Array.from(y.slice(21),a=>v.pr*a)]);
     maxAcc=Math.max(maxAcc,Math.hypot(...[0,1,2].map(j=>v.krr*y[9+j]-v.pr*y[21+j])));
   }
+  if(native) return native(records,profile,warp);
   let peak=0,where=null,oldpeak=0,maxNF=0;
   for(let q=1;q<=nring;q++){
     const t=q/nring,a=profile(t).ae*t;
