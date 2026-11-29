@@ -711,3 +711,196 @@ Kummer 单射，即得 (CR1) 的实际全域点可除性，发生在取局部迹
 本节只证明原坏条件杀这些指定双导数。它对其它满足输入的曲线也有
 同样形式，不能由参数化非零或局部函数非恒推得某个双导数非零；
 下一节须保完整父迹去读取原指定周期。
+
+## 24. 分歧反迹、原权二 CM 字典及全周期的二阶赋值
+
+**已证明。** 保持 §23 的固定曲线、实际点、$p,K,q,r$ 和全部取向。
+本节把其全域可除性转成一个完整代数 CM 周期的估价条件，
+不把局部非恒性或特征零非零当作最小赋值非零。
+
+### 24.1. 真全环类群的双对数
+
+令 $h=h_K$。Minkowski 的理想代表界和初等理想计数给
+$h\ll\sqrt p\log p$，故充分大时 $h<p$。
+每个 $T_s$ 的实际指数 $\operatorname{ind}_s$ 唯一延拓为
+$$
+ \ell_s:G_n\longrightarrow\mathbf F_p,\qquad
+ \ell_s(a)=h^{-1}\operatorname{ind}_s(a^h),\quad n=qr .
+\tag{CS1}
+$$
+定义保全部 $G_n$ 元的实际点
+$$
+              T_{qr}=\sum_{a\in G_n}\ell_q(a)\ell_r(a)\phi(y_n^a)
+                         \pmod {pE(H_n)}.
+\tag{CS2}
+$$
+取任意整数代表不会改变该点模 $p$。
+
+在每个父代表 $b$ 上，(CR2) 的权为
+$(\ell_q(a)-\ell_q(b))(\ell_r(a)-\ell_r(b))$。
+它与 (CS2) 的权之差的每一项，至少在一轴无权。
+沿这一轴取 **全部** $T_s$ 迹，(CR3) 给因子 $a_s\equiv0\pmod p$。
+所以
+$$
+                 T_{qr}\equiv P(qr)\pmod {pE(H_n)}.
+\tag{CS3}
+$$
+由 §23，通常坏条件给 $T_{qr}\in pE(H_n)$，而非只给某个
+局部总和可除。
+
+### 24.2. 反迹消掉公共锚，留下原 f 的一阶值
+
+令 $\pi=\sqrt{-p}$、$F_0=\mathbf Q_{p^2}$、$F=F_0(\pi)$，
+$\sigma\in\operatorname{Gal}(F/F_0)$ 为非平凡元，$\sigma\pi=-\pi$。
+§23 的真实局部度界把全部 CM 父子点放在这个固定 $F$ 中。
+原普通条件给
+$$
+                 \#E(\mathbf F_{p^2})=(p+1)^2-a_p(E)^2\in\mathbf Z_p^\times .
+$$
+因此从任意点延拓的原形式对数满足
+$\log_E E(F)\subset\pi\mathcal O_F$。由 (CS3)，
+$$
+       \frac{\log_E T_{qr}-\sigma\log_E T_{qr}}{2\pi}
+                                      \equiv0\pmod\pi .
+\tag{CS4}
+$$
+
+对某个 CM 点 $y$，令 $C$ 为其超奇异约化，保其原 $N$ 线。
+虽然源曲线的全局阶为 $\mathcal O_n$，在 $p$ 可除群上仍有真实整作用
+$$
+                   x=n^{-1}\iota(n\pi),\qquad x^2=-p.
+$$
+所选 Hodge 特征值为 $\pi$。在辛基 $e_1,e_2$ 中，$e_1$
+张 Hodge 线；模 $p$ 的 $x$ 是非零秩一幂零算子，核、像都为该线。
+写 $xe_2=B e_1$，其中 $B\ne0$。张量
+$$
+                         D_x=B e_1^{\otimes2}\in\omega_C^{\otimes2}
+\tag{CS5}
+$$
+与辛基无关：$e'_1=u e_1$ 时 $B'=B/u^2$。
+
+这里只需要平方零增厚。原 CM 的 $p$ 可除群是
+$\mathcal O_{K_p}$ 高一形式模，存在于 $K_p$ 的最大未分歧扩张上的
+规范提升。依据 B. Gross, *On canonical and quasi-canonical liftings*
+(1986), [Proposition 2.1、§3](https://archive.mpim-bonn.mpg.de/id/eprint/3578/1/preprint_1985_30.pdf)
+（合订预印本最后一篇）；明确的基环及唯一性亦见
+S. Wewers, *Canonical and quasi-canonical liftings* (2007),
+[§1.3, Definition 1.2](https://smf.emath.fr/system/files/filepdf/AST_2007__312__R1_67-86.pdf)。
+这里没有附加分歧次数。
+
+在同一晶体基中，模 $\pi^2$ 的 Hodge 线可写为
+$e_1+t e_2$。$x$ 的两个特征值 $\pm\pi$ 给
+$$
+                         t_\pm=\pm\pi/B\pmod{\pi^2}.
+$$
+任何共同的未分歧基点偏移在两式相减时消失。固定
+Kodaira–Spencer 的全局符号使 $dt=\operatorname{KS}(e_1^2)$，
+置 $f_\phi=\operatorname{KS}^{-1}(\phi^*\omega_E)$，即同一原权二形式。
+对数的一阶 Taylor 式遂给
+$$
+ \frac{\log_E\phi(y)-\sigma\log_E\phi(y)}{2\pi}\bmod\pi
+                         =\frac{f_\phi(C,L)}{D_x}.
+\tag{CS6}
+$$
+可先在素于 $p$ 的细模上计算；两边对比例自同构不变，所以式子
+下降到原粗 CM 点。于是 (CS4) 精确为
+$$
+ \boxed{\displaystyle
+       \sum_{a\in G_n}\ell_q(a)\ell_r(a)
+                      \frac{f_\phi(C_a,L_a)}{D_{x_a}}=0 .}
+\tag{CS7}
+$$
+公共锚和二阶导数均已消掉；没有挑一个超奇异顶点代替全和。
+
+### 24.3. 特征零的真实代数周期及代表独立性
+
+固定 $\overline{\mathbf Q}\hookrightarrow\overline{\mathbf Q}_p$。
+对素于 $p$ 的分式理想 $\mathfrak a$，写 $\mathfrak a^h=(z)$，
+定义 $\Xi(\mathfrak a)$ 为
+$$
+       \Xi(\mathfrak a)^h=z/\bar z,\qquad
+                         \Xi(\mathfrak a)\in1+\pi\mathcal O_{K_p}.
+\tag{CS8}
+$$
+$h$ 为 $p$ 单位，且 $z/\bar z\equiv1\pmod\pi$，故 Hensel 唯一性
+给存在、乘法性和
+$\Xi((w))=w/\bar w$。单位 $\{\pm1\}$ 不改变比值。
+这些值落在固定有限个父代表的 $h$ 次根生成的数域中；这是实际
+无限型 $(1,-1)$ 的代数 Hecke 角。需要在 $\mathfrak p=(\pi)$
+延拓时取 $\Xi(\mathfrak p)=-1$；以下仍只用素于 $p$ 的理想。
+
+取最大阶父 $C_*$、同一 $N$ 取向及 $p$ 整且约化非零的代数微分
+$\omega_*$。对每个素于 $pNqr$ 的父代表 $\mathfrak a$，令
+$\beta_{\mathfrak a}:C_*\to C_{\mathfrak a}$ 为实际理想同源，
+$d=N\mathfrak a$。再遍历全部 $q$、$r$ 循环线，令
+$\eta:C_{\mathfrak a}\to C_{\mathfrak a,L}$ 为度 $n=qr$ 的复合。
+这恰有 $h(q+1)(r+1)$ 个原环类终点。定义
+$$
+ \Phi_n(a)=\Xi(\mathfrak a)^{-1}
+        \frac{(\eta\beta_{\mathfrak a})^*
+                    f_\phi(C_{\mathfrak a,L})}
+                    {nd\,\omega_*^{\otimes2}} .
+\tag{CS9}
+$$
+父代表换为 $(w)\mathfrak a$ 并按实际同源输送线时，
+分子乘 $w^2$，范数乘 $w\bar w$，$\Xi$ 乘 $w/\bar w$；
+三项精确抵消。因此 (CS9) 是全 $G_n$ 上的真实代数值。
+所有度数素于 $p$、微分非零、$\Xi\equiv1$，给所选 $p$ 位的整性。
+
+对素于 $p$、度 $m$ 的实际 CM 同源 $\alpha$，若
+$\alpha^*e'_1=u e_1$，极化给
+$\alpha^*e'_2=(m/u)e_2+\cdots$。由 $x\alpha^*=\alpha^*x'$，
+有 $B'=mB/u^2$，从而
+$$
+                    \alpha^*D_{x'}=mD_x .
+\tag{CS10}
+$$
+故所有父子共同满足
+$$
+ \overline{\Phi_n(a)}
+      =\frac{D_{x_*}}{\bar\omega_*^{\otimes2}}\,
+                         \frac{f_\phi(C_a,L_a)}{D_{x_a}},
+\tag{CS11}
+$$
+前面的因子是同一个非零单位。它不是随父点任择的框。
+
+### 24.4. 全 primitive 双角色的准确首二阶
+
+令 $t=\zeta_p-1$、$\chi_s(a)=\zeta_p^{\ell_s(a)}$，并置
+$$
+                   \mathcal P_n(\chi)=\sum_{a\in G_n}\Phi_n(a)\chi(a).
+\tag{CS12}
+$$
+这些是含全部父类的原周期；$\chi_q\chi_r$ 在两轴都本原。
+删除一个轴时，全部惰性邻线都是真实升导子线，且权二 Hecke 规范为
+$$
+                         s^{-1}\sum_\alpha\alpha^* f_\phi=a_s f_\phi .
+$$
+(CS9) 已保这个 $s^{-1}$。另一轴角色从父层膨胀，所以
+$\mathcal P_n(\chi_q)$、$\mathcal P_n(\chi_r)$ 和
+$\mathcal P_n(1)$ 均为 $p$ 的整倍数。另一方面，
+$$
+ \begin{aligned}
+ t^{-2}\bigl(&\mathcal P_n(\chi_q\chi_r)
+      -\mathcal P_n(\chi_q)-\mathcal P_n(\chi_r)+\mathcal P_n(1)\bigr)\\
+       &=\sum_a\Phi_n(a)\,
+             \frac{\chi_q(a)-1}{t}\,\frac{\chi_r(a)-1}{t}
+ \end{aligned}
+\tag{CS13}
+$$
+逐项整，约化正是 (CS7) 乘 (CS11) 的共同单位。
+
+估价始终在所选研究 $p$ 位，规范为 $v_t(t)=1$；
+$v_t(p)=p-1>2$，$v_t(\pi)=(p-1)/2$。故
+$$
+ \boxed{\quad
+  \text{原通常全 }\Sha[p^\infty]\text{ 无限}
+      \ \Longrightarrow\
+           v_t\bigl(\mathcal P_{qr}(\chi_q\chi_r)\bigr)>2 .
+       \quad}
+\tag{CS14}
+$$
+无坏条件时同一完整差商仅给 $v_t\ge2$。
+要用此式完成主目标，仍须在无穷个研究 $p$ 上找到真实 $q,r$
+使指定全周期赋值恰二。本节没有付这个非零门，
+也未把传统中央 $L$ 值公式中的分歧因子或 Gauss 因子预设为单位。

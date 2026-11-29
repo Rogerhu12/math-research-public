@@ -17,3 +17,5 @@
 ## 新增结论
 
 **R1079 §23 已证明**：在实际 K=Q√−p 上直接补齐 p 处有限条件、正负两类联合 Chebotarev 与新素的整有限—奇异计算；原通常坏使每对 q,r 的全父双导数 c(qr)=0，且原 P(qr) 在 E(H_qr) 中可除 p。未证明任何指定周期非零。 [完整证明](results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)。
+
+**R1079 §24 已证明**：真实全环类双对数与P(qr)模p相同；固定Qp²(√−p)上的反迹消公共锚，给同一f389/D_x全CM矩。实际Ξ(a)及全部同源范数将它转为完整本原双角色周期，原坏迫指定p位v_(ζp−1)>2；某个周期恰二仍未证明。 [全文](results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)。

@@ -239,3 +239,5 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 - **R1078 §58**：原两轴完整y乘积比精确为μ₆·(β/π)³，所有固定坏位、两普通位赋值及真实模型倍率均保。原4U双端杯的第二槽平凡分量恰−12u_(1,2)∪κ(β/π)，u系数为d(−1)，严格由[Z→Gm:1↦β/π]的p挠连接返回H²(d)。这只确定真实分量，未消其它角或把原坏自动转到负Tate系数。 [全文](../results/R1078-original-picard-cup-and-tate-shifted-return.md)。
 
 - **R1079 §23 已证明**：在实际 K=Q√−p 上直接补齐 p 处有限条件、正负两类联合 Chebotarev 与新素的整有限—奇异计算；原通常坏使每对 q,r 的全父双导数 c(qr)=0，且原 P(qr) 在 E(H_qr) 中可除 p。未证明任何指定周期非零。 [全文](../results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)。
+
+- **R1079 §24 已证明**：真实全环类双对数与P(qr)模p相同；固定Qp²(√−p)上的反迹消公共锚，给同一f389/D_x全CM矩。实际Ξ(a)及全部同源范数将它转为完整本原双角色周期，原坏迫指定p位v_(ζp−1)>2；某个周期恰二仍未证明。 [全文](../results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)。
