@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-full-NP-replacement-3145-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-quadratic-cost-3150-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -129,7 +129,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 [同W首位域与正定来源能量](results/R271-appendix-same-w-first-block-domain-and-positive-schur-source-energy.md)已给Sh∈H iff整个偶块在H，准确费用Γ(u)=sup|〈Ju,JHz〉|²/||Kz||²；原N/Y正则化列的全物理范数不能隐藏该费。W仅付g0∈closure RanK*，续同u的Γ有限性及原1/16输出逆权，不换任意闭包来源。
 
 
-原Haar旧逆/平滑/强图、全射线/power1、偶×unit/费用、外部R/图核心、解析与真右倍数排除、单一实际共同flat R的全固定odd排除均保档；一般flat未排。新[原奇阶系数的精确二次幂](results/R12-appendix-sharp-quadratic-nilpotence-order-of-complete-odd-head-coefficient-ideal.md)：双权规约给d^(W+1)∈J、q^(2W+2)完整整数源，W=(k+1)(k+2)/2。明确高系数专化及B_n交错和给d^W、q^(2W+1)非零，有限交换矩阵实现原系数模型的最优性；不外推原Haar。实际同Q的新完整乘子费用和移动幂窗口续，固定幂强收敛不够；任意flat/未知根域/普通ISP仍开。
+原Haar旧逆/平滑/强图、全射线/power1、偶×unit/费用、外部R、解析真右倍数与单一真实flat乘积排除保。精确二次指数仅针对偶系数子理想J_even，原完整来源尚有低奇c1,c3,…条件，不把子理想最优性外推全低阶理想。新[同Q的全实际费用与移动窗](results/R12-appendix-quadratic-odd-head-exponent-and-quarter-power-actual-tail-window.md)：N=(k+1)(k+2)+2，整数乘子费≤2(2k+3)^[r(k²+k+2)+1]；完整回绕和任意Δ/βn保。实θ下k=o(L^1/4)真实强*，正临界窗Ω幂norm≥1/2，logmax(1,||Y||)≥770·16^(m0+L−1)/N−A(k+1)^4；复θ实际Γ比给√logL窗口，仅主张真向量下界。未构造Y或外推任意flat；继续全低奇条件、同分母来源/未知闭根/普通ISP。
 
 
 [闭平方根的实际gauge分母](results/R12-appendix-regularized-gauge-square-root-actual-flat-denominator.md)已给明确P=RQ与Y，完整C自伴性把PT有界返回PH入原域；奇幂根的R/Q本身也须平坦。继续支付同一未知根的实际GR=RT+Q接口及全C自伴域。R143只有原二阶乘子的该接口，不能把头像反根直接识别为它，也不能把一般平坦源变成分母。
