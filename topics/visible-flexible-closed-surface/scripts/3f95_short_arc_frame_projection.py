@@ -97,6 +97,8 @@ def refine(proj, stage, x, steps, top):
     row = stage.record(0, x, gt, gc, obs, 'fixed_frame_input', {})
     if not row['feasible']:
         raise ValueError('Require two-grid feasibility at entry')
+    line = proj.module('3f95_short_arc_stretch_line')
+    proj.emit('fixed_frame_ray_fixture', **line.self_test())
     mu = .0001
     for it in range(1, steps+1):
         old = max(o['gram'] for o in obs)
@@ -133,7 +135,8 @@ def refine(proj, stage, x, steps, top):
             if not np.isfinite(dx).all():
                 raise ArithmeticError('Nonfinite frame-projection direction')
             best = None
-            for alpha in (1., 2., 4., .5, .25, .125, .0625, .03125, .015625, .0078125):
+            ranks, ray = line.proposals(models, x, dx, (gt, gc), [o['gram'] for o in obs])
+            for alpha in ranks:
                 y = x+alpha*dx
                 trial = []
                 for m, g in zip(models, (gt, gc)):
@@ -144,9 +147,9 @@ def refine(proj, stage, x, steps, top):
                 if len(trial) != 2 or trial[1]['gram'] >= obs[1]['gram']:
                     continue
                 peak = max(o['gram'] for o in trial)
-                if best is None or (peak, trial[1]['gram']) < (best[0], best[1][1]['gram']):
-                    best = (peak, trial, y, alpha)
-            evidence = dict(rate=rate, grids=info, mu=mu, cuts=len(pool), **rep)
+                best = (peak, trial, y, alpha)
+                break
+            evidence = dict(rate=rate, grids=info, mu=mu, cuts=len(pool), ray=ray, **rep)
             attempts.append(evidence)
             if best is not None:
                 peak, trial, x, alpha = best
