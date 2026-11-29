@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜unit1⁴的原非零二次式、不可约三次式与有理五次曲线。** [完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-original-quadric-and-rational-quintic.md)：非退化原K与四活跃点独立性迫N_B≠0；五物理极式无基点并归一化一条非退化有理五次曲线。完整原H/highest条件迫rankN≥3和不可约T3，两式定义degree6的(2,3)完整交集。保所有零参数/∞/Gram秩4；整个分支仍开。
+
 - **2026-11-29｜原Haar长尾幂下界与指数级奇阶费用窗。** [完整纯证明](results/R12-appendix-actual-harmonic-tail-long-power-lower-bound-and-exponential-odd-order-window.md)：同闭域纯一位尾的真空半群矩经原carry的Duhamel误差转回实际Z；实正长逆幂有显式范数下界。全低阶线性证书由此允许k+1≤16^(L/5)/10，原平方来源的log范数≥5·16^(m0+L)/(k+1)。没有移动幂强趋单位假设，仍须真实同源运输。
 
 - **2026-11-29｜rankH4、unit1⁴的五点原Gram三角覆盖。** [完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-isolated-zero-Gram-triangle-cover.md)：十五独立原节点偏导有三角Jac来源；全二分2+3和C5排除，保第五点三次矩、half/零边/秩4及∞。剩余由十个原三角开图覆盖；不排空整个分支、不借unit211。

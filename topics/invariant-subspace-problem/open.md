@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-haar-long-power-3170-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-unit1111-quadric-3175-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4孤立零单点的单位补空间余211/1⁴。unit211的原零/相等相反/P0零/零mean等已闭，现p1、q≠0,±1、u≠0,1、P0≠0。unit1⁴新[十个原三角开图](results/R150-appendix-essential-four-unit-four-reduced-points-isolated-zero-Gram-triangle-cover.md)：五原点完整15节点偏导/mean排所有二分2+3与C5，保half、零边、Gram秩4和∞；至少一个三角乘积非零，未给显式原幂证书或整个分支排空。
+1. rankH4孤立零单点的单位补空间余211/1⁴。unit211零/相等相反/P0零/零mean已闭，现p1、q≠0,±1、u≠0,1、P0≠0。unit1⁴十原三角开图保；新[原二次式与有理五次曲线](results/R150-appendix-essential-four-unit-four-reduced-points-original-quadric-and-rational-quintic.md)：四活跃点的N_B不能全零（否则G=0给六维中的四维全迷向）；五原极式线性独立且无基点，含∞的双零计数给次数5的有限双有理像。完整H迫N秩≥3，essT3=4迫平移商P三变量本质/T3不可约；原N和T3成degree6的(2,3)完整交集，包含该有理五次曲线。保half、F/m零、Gram秩4，未假交集光滑/约化/不可约，分支未排空。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
