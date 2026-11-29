@@ -295,3 +295,11 @@
 - 原m×(m+1)矩阵在w0分成三方形Cauchy，所有和/差均非零；核Cramer号(−1)^i由g_m=(−1)^m固定。一条真二挠G(a,w)有degree m迫某g_i degree m，故全部D_i degree≤m排D_m任何正次数，分母确是D_m(0)。原e/K₄仍待，全文无数学程序。
 - 上一R1332已推81576294f5aea4dfcd814fbe2f3c943a289d2294，父3043488d6ea860183ffbc32755d5d4e883c8bbe6，2026-11-29T07:08:20Z真实pull/rebase，两README空diff，首次推送成功。H/open完整前态归档，主目标OPEN。
 - 本push规则：本地真实pull至 6b6f0c06bce101f64565ef2a38625f5a9feccccb（2026-11-29T07:12:14Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1334 原两jet的Cauchy一维核范数
+
+- root全文独核838b1616ee4c2d2dce7f6e5f17b2d66bfa3f4976。D₀自然行列1..m同时三类重排无额外号，ρ及c行列总尺度c^mρ^(m(m−1))、Schur的(−1)^Nt和t³=−x逐项核；K的ρ指数被三整除，不含自由立方相位。R1137 T49给e与K₄完整尺度及导数正负，未只比两个多项式的零集。
+- Cauchy插值余项在−t留数给(1−b_j(s)b_j(t))/(s+t)；全节点和介于2,p−1，所需方块行列式单位。f的精确残数ξ在矩形C02核中，任取θᵀξ1的H改变末行不改det；补逆块和Jacobi互补子式给detB=D·ξᵀC22ξ及adjB=−Duuᵀ，D=(detH)²/detC22，特别核维恰一。
+- 平方节点1..m是±的完全集，F0F1F2=Y^m−1；ξ_j=P0(j)/Q₂′(j)的有序号相消，ω_j=F0(j²)/(2jF₂′(j²))及其延拓和全部核。Σω0使g的分子degree<N，实际I2插值唯一恢复C20u=C22ξ，再转I1读取uᵀAu=zᵀC11⁻¹z。z非零不等于范数单位，唯一原标量仍未付；未用有限域正定性。全文纸面，无数学程序。
+- 上一R1333已推efebb0e7f9e52dbdce608c2f49d39a419f704873，父6b6f0c06bce101f64565ef2a38625f5a9feccccb，2026-11-29T07:12:14Z真实pull/rebase、两README空diff，首次推送成功。H/open完整前态归档；两代理继续真正核横截标量而非只报矩阵非零。
+- 本push规则：本地真实pull至 73ac412024361f96a8af6a023aab33c61564357e（2026-11-29T07:17:37Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

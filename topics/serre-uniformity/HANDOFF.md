@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：6b6f0c06bce101f64565ef2a38625f5a9feccccb**（2026-11-29T07:12:14Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：73ac412024361f96a8af6a023aab33c61564357e**（2026-11-29T07:17:37Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 CLI06:16Z恢复、06:56:45Z真实pull；06:58Z短暂中断后恢复，旧备用索引清理及sparse-index已解除满盘，恢复真实pull。03:51Z中断/04:45:20Z逾期与当时Actions回执沿归档保留。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-logarithmic-Pade.md)、[最新open前态](open-archive-2026-11-29-before-logarithmic-Pade.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-Cauchy-kernel-norm.md)、[最新open前态](open-archive-2026-11-29-before-Cauchy-kernel-norm.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -46,9 +46,11 @@ R1322/23同一移动分支、完整第四行及终止Sturm全式沿open/原文�
 
 [R1326](results/R1326-original-two-torsion-Fourier-covariance-and-fourth-Green-integral.md)：原三二挠全空间协变给G(a,w)=−(3a²)^m(w−a^p)^m及μ³+v²|(t₄−81vE)。终止Sturm四端完整Dirichlet值固定原相位；Green保z^p首项，e0时K₄精准等于H₁²+5v²z²H₂²−4z(1+v²z³)(H₂′)²的指定有限积分。分部界与尺度全付，积分非零仍开。
 
-[R1330](results/R1330-original-Fourier-complete-branch-scheme-and-Pade-gcd.md)：同一双参数G的整仿射临界理想精确(G,G_μ)=(μ−w^p,B(w))，B=G(w^p,w)/(w³+v²)^m、degB=2m(m−1)、disc_μG=cB。原三二挠反向行的完整Deuring平方自由、对角因子及自由模resultant长度逐项给scheme等号；允许B非约化。原两Padé输出公因子恰x^d，所有非零共同根排空，R1284的c=d。原B在0的阶1+3d，d≤1仍未付，不能以纤维唯一双根代判别除子单根。
+R1330原完整临界理想(G,G_μ)=(μ−w^p,B)、discG=cB及gcd(P,Q)=x^d已付；原点B阶1+3d仍待≤4。三二挠与全部scheme尺度沿open/原文。
 
-[R1333](results/R1333-original-global-second-order-Fourier-Cartier-and-logarithmic-Pade.md)：原完整G满足全二阶Sturm方程；精确反向C_μ[(μ−w^p)dμ/(hG²)]=(μ′−w)dμ′/h(μ′)，外部w线性、全专门化合法。三极源L′=(v²/c²)(wμ−c)/h及唯一proper R/G给h(GR′−RG′)=μ−w^p−(v²/c²)(wμ−c)G²，分歧点−hRG_μμ=1。只积到p−1的真log矩阵给所有原g_i=(−1)^iD_i/D_m(0)，Cauchy三块与最高w阶迫分母常单位。两Frob图横截不代原B重数界，e/K₄仍待。
+R1333原二阶Sturm、反向C[(μ−w^p)/(hG²)dμ]=(μ′−w)dμ′/h、三极log和全Cramer归一已付；分母D_m常单位，分歧处−hRG_μμ=1。原两Frob图横截不代重数界，完整尺度沿open/原文。
+
+[R1334](results/R1334-original-Cauchy-pencils-and-unique-Fourier-norm.md)：原Q(x)=K det(B−xA)，A=C01 C11⁻¹C10、B=C02 C22⁻¹C20，K为完整非零尺度；e=−2vKdetB。若e0，kerB恰一维，由f=Π_I0(X−i)/Π_I2(X+j)的残数ξ及C20u=C22ξ唯一规范；K₄=−96v²K(detH)²uᵀAu/(δ²detC22)。两组Cauchy逐元、平方节点F0F1F2=Y^m−1及g=Q2/P0·Σωj/(X−j)均精确付真实输入。唯一待证是这个指定uᵀAu非零，有限域无正定性。
 
 当前：O1/global并攻原Cauchy小铅笔ker B上的uᵀAu；O2继续四域真立方素指标。O4的Γ/Jacobi与Z₀完整主部checkpoint保留，原I/pI末行尚未付。
 

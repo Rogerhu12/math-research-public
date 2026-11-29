@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1334（已证明）**：[R1334](results/R1334-original-Cauchy-pencils-and-unique-Fourier-norm.md)：原Q(x)=K det(B−xA)，A=C01 C11⁻¹C10、B=C02 C22⁻¹C20，K为完整非零尺度；e=−2vKdetB。若e0，kerB恰一维，由f=Π_I0(X−i)/Π_I2(X+j)的残数ξ及C20u=C22ξ唯一规范；K₄=−96v²K(detH)²uᵀAu/(δ²detC22)。两组Cauchy逐元、平方节点F0F1F2=Y^m−1及g=Q2/P0·Σωj/(X−j)均精确付真实输入。唯一待证是这个指定uᵀAu非零，有限域无正定性。
+
 - **R1333（已证明）**：[R1333](results/R1333-original-global-second-order-Fourier-Cartier-and-logarithmic-Pade.md)：原完整G满足全二阶Sturm方程；精确反向C_μ[(μ−w^p)dμ/(hG²)]=(μ′−w)dμ′/h(μ′)，外部w线性、全专门化合法。三极源L′=(v²/c²)(wμ−c)/h及唯一proper R/G给h(GR′−RG′)=μ−w^p−(v²/c²)(wμ−c)G²，分歧点−hRG_μμ=1。只积到p−1的真log矩阵给所有原g_i=(−1)^iD_i/D_m(0)，Cauchy三块与最高w阶迫分母常单位。两Frob图横截不代原B重数界，e/K₄仍待。
 
 - **R1332（已证明）**：[R1332](results/R1332-original-Gaussian-cubic-difference-removal-and-variable-sign-witness.md)：只固定K=i、允许k变化，U1即使p11mod12也排尽原三次差ν⁴，E[p]≅有理四次扭A_t[p]；固定U支集大p还迫U1。五处全部整数迹的非四次相位范数≤33，p处e|4以全Ip十二幂唯一方向付p47边界。U1或p7mod12时，真H/k三次导子|2，每个未分歧三轮换q同一扩域上给奇/偶实际迹，p≤4√q，含A_t原坏位并排q=p。τ导子≤4D、ζ_k残数及PY/MV给D≫p^(4+η)，仍无变化D上界。

@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-logarithmic-Pade.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-Cauchy-kernel-norm.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -18,7 +18,7 @@ R1131–81全部原规范、中央mixed/carry、共同纤维及source/run/hash�
 
 R1312/14/17/18：全p有K奇分歧⊆k奇分歧；k二次非i且K⊄k(i)时真实Gaussian负一素位≤2²⁰D、f1、ℓ1mod4、非p，给全j有效D≫p²/(logp)⁴及整j D≥p²/2²²；小D多负一分母与完整常数保于四原文/前态。只在p1mod3可扩ℓ|D与R40补i；纠缠/实镜像条件不外推。
 
-R1320/21：有理立方j的真模3商K₃=Q√[−3(t²+12t+144)]；K₃≠K给任意有理立方j D≥p²/512，排Tate；重合k=K/实镜像分别t=12∓3m²。原S₄/C₄六次域在指定整j相位给有效D≥p^(4/3)/64，保v₂(m)=2和非满mod4整Pell支；不误用实镜像的不同商号。所有条件、三处和二处证明、准确常数沿两原文及本次前态。
+R1320/21实际三商K₃=Q√[−3(t²+12t+144)]给K₃≠K时D≥p²/512，重合支t=12∓3m²；原六次域指定整j有D≥p^(4/3)/64。dyadic v₂(m)=2、非满4 Pell及所有同g/局部条件沿两原文与前态。
 
 [R1324](results/R1324-original-integral-cube-nonsplit-five-and-Fibonacci.md)：X_ns⁺(5)非零整立方j仅六CM，故原实际模5满且与整p塔不交；非整且不满5给5A⁶−Y²=4C^(3p)、den(j)=|C|^(15p)。固定重合三商覆盖大p满5/7、全部立方j大p满11，六点及全常数沿原文/前态。
 
@@ -62,7 +62,9 @@ R1301/03的原Dixon整谱、中央共振、三次靶/常Wronskian及Padé双Hank
 
 [R1330](results/R1330-original-Fourier-complete-branch-scheme-and-Pade-gcd.md)：完整临界理想(G,G_μ)=(μ−w^p,B)，B=G(w^p,w)/h^m、deg2m(m−1)、discG=cB；二挠Deuring行/自由模同长给scheme等号。原gcd(P,Q)=x^d，R1284 c=d；B在0阶1+3d，d≤1仍待，纤维唯一双根不代判别除子单根。
 
-[R1333](results/R1333-original-global-second-order-Fourier-Cartier-and-logarithmic-Pade.md)：原完整G满足全二阶Sturm方程；精确反向C_μ[(μ−w^p)dμ/(hG²)]=(μ′−w)dμ′/h(μ′)，外部w线性、全专门化合法。三极源L′=(v²/c²)(wμ−c)/h及唯一proper R/G给h(GR′−RG′)=μ−w^p−(v²/c²)(wμ−c)G²，分歧点−hRG_μμ=1。只积到p−1的真log矩阵给所有原g_i=(−1)^iD_i/D_m(0)，Cauchy三块与最高w阶迫分母常单位。两Frob图横截不代原B重数界，e/K₄仍待。
+[R1333](results/R1333-original-global-second-order-Fourier-Cartier-and-logarithmic-Pade.md)：原二阶Sturm与反向C[(μ−w^p)dμ/(hG²)]=(μ′−w)dμ′/h，全专门化已付；源三极L′=(v²/c²)(wμ−c)/h、proper R/G和−hRG_μμ=1给真实log矩阵。只积分到p−1，所有g_i=(−1)^iD_i/D_m(0)，分母常单位。完整尺度沿文，e/K₄仍待。
+
+[R1334](results/R1334-original-Cauchy-pencils-and-unique-Fourier-norm.md)：原Q(x)=K det(B−xA)，A=C01 C11⁻¹C10、B=C02 C22⁻¹C20，K为完整非零尺度；e=−2vKdetB。若e0，kerB恰一维，由f=Π_I0(X−i)/Π_I2(X+j)的残数ξ及C20u=C22ξ唯一规范；K₄=−96v²K(detH)²uᵀAu/(δ²detC22)。两组Cauchy逐元、平方节点F0F1F2=Y^m−1及g=Q2/P0·Σωj/(X−j)均精确付真实输入。唯一待证是这个指定uᵀAu非零，有限域无正定性。
 
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 
@@ -72,7 +74,7 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7和bad Bp−7/good Bp−5时Hankel det−T
 
 [R1154](results/R1154-original-Gaussian-first-profile-and-joint-finite-Gauss-moments.md)/[R1161](results/R1161-original-Gaussian-all-row-Bol-Legendre-transport.md)：原Qν/carry/3Bp−3/8、全good同权Bol/Cartier/有限log与实际差Res_G r_s dlog(Y_c/Y_c′)已付；保其它SS/Y根trace、低偶余核及真实尺度。p1019仅否无条件旁零，不扩扫；∞已排，Hecke不自动保Gaussian余核，跨盘unit不代盘内注入。
 
-R1228/31/35的完整Fay高边界、实际gauge整化与carry沿[逐字前态](open-archive-2026-11-29-before-logarithmic-Pade.md)。先减ℓ=Δη^(p+1)/(p+1)!才整，Bhat保principal、全部低卷积及高极mixed binom(2p+1,p)；G_(2p−2)=−a/(3β²)。S_reg=I−4Bhat+4(η^(p+1)−η′^(p+1))的末项为p乘真极，不赋I/S_reg/Blo/Bhat为零。实际Bhat=b(Z)−b(Z′)，b′=Z^mL(1/Z)/24、b₀0、deg m及S_reg−I=4Δ(Z^(m+1)−b(Z))已付；Z,Z′∈Fp不预设互负，范数非零不代整个表达式。
+R1228/31/35的完整Fay高边界、实际gauge整化与carry沿[逐字前态](open-archive-2026-11-29-before-Cauchy-kernel-norm.md)。先减ℓ=Δη^(p+1)/(p+1)!才整，Bhat保principal、全部低卷积及高极mixed binom(2p+1,p)；G_(2p−2)=−a/(3β²)。S_reg=I−4Bhat+4(η^(p+1)−η′^(p+1))的末项为p乘真极，不赋I/S_reg/Blo/Bhat为零。实际Bhat=b(Z)−b(Z′)，b′=Z^mL(1/Z)/24、b₀0、deg m及S_reg−I=4Δ(Z^(m+1)−b(Z))已付；Z,Z′∈Fp不预设互负，范数非零不代整个表达式。
 
 R1237/39原Teich径向平均隔离I、r±1保平方；gauge保权二w(T+U)。四axis全核κ_p=(37−28(2/p))/4单位，d_m=Δ(L_m−2wF_(m−1))/κ_p是原principal差的严格低层二次读取。双向Lamé相邻矩阵det=(s(s−1))²+4在p3mod4单位，中央d_m=−4λ_(m+1)/5与完整t_s递推保所有低forcing；4t_mλ_(m+1)/5+Σ_3^m v_jλ_j=G_(p−3)(Z−Z′)/2非对角unit。全mask仍为同一Bernoulli-prefix加principal末项的低半和条件；真实端非零尚未同全部观测矛盾，恢复不代排除，低偶例外不删。
 
