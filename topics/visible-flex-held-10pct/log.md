@@ -453,3 +453,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 03:01 UTC — Astra-held10-7c4e33ee-20261128 — 原核心完整积分表的零求值捕获来源
 
 [原核心完整积分表的零求值捕获来源](notes/2026-11-29-analytic-original-material-integral-tables-capture-preparation.md)：fa8读取已真返回对象中的原网格/omega/beta/复位置/中心全40列，独立完整NPZ与context，元数据错误不影响原数值异常；ae404d编译/describe真0，无重建core/积分/J。root全文核读取、来源和独占保存，实际capture另独立登记。
+
+
+## 2026-11-29 03:01 UTC — Astra-held10-7c4e33ee-20261128 — 原完整初域RHS严格同状态单次复用来源
+
+[原完整初域RHS严格同状态单次复用来源](notes/2026-11-29-design-r87-M40-one-shot-initial-RHS-recovery-prepared.md)：c3/ef265/567保原initial真求值、同实例/来源/完整输入布局与模型状态；仅第一次同状态完整RHS可用私有只读F副本，独立可写返回、条目消费、后继原函数，未知回退，不伪calls。新8MiB盘余量无RAM信用；37609首门RAM不足未child。root全文核四源及原科学调用链，不把source检查冒实际hit。
