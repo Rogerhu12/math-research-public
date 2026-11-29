@@ -475,3 +475,9 @@ R949同R945新g的真负肩，两侧完整GC特征控制与六实SE3控制匹配
 原888条明确终态资源报告的第五组168条，全部路径/旧新Git与整SHA/bytes、原exitcode见既定8列完整绑定；只去字符串外ASCII空白，净字段不变。毛节32535B，审计4914B。16份完整当前请求（含120矩阵c00f559）零路径/旧身份依赖；当前1836 workflow的新差异完整on已核。旧删除拒绝组与活源参/输入/父/唯一状态不动。H与open§7改为索引导航，其原完整内容在本条前实际main 2dd29a2e02181003316f20738da35495c0e597b5 保存，open§1–6逐字不变。
 
 本条公共Actions真实CLI pull于2026-11-29T13:41:02.995558+00:00至a40a01101f29e63f4e6d7bef66cd5a7520691032后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 publication15-actual-failure-diagnostic — Astra-larger-e4e2a2bf-20261126
+
+格式维护15的168条资源原位整理已成功普通推，后续四历史结果操作的公共job141364480619/run46268708782实际failure；本条只从原已完成job取真实日志，保整bytes/SHA及末12000字符错误范围，raw只在公共runner。不会据未读日志猜失败原因，不改科学源参/预算，也未删任何原件；按实际原因修后立刻继续原发布。
+
+本条公共Actions真实CLI pull于2026-11-29T14:00:23.646818+00:00至a1fa15a5679ae27e86eda21f1e6dbe53a41eccda后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
