@@ -214,3 +214,7 @@
 ## Run70：四族完整带应力、双空间周期及真实闭球
 
 [完整任务](../notes/2026-11-29-run70-complete-global-codazzi-stress-and-physical-spheres.md)保全部21科学输入、六件新源与原十三依赖、四进程三层60逻辑报告+60整网和13/25/49相。八真实signed矩、强Codazzi、Gauss、双周期/两端六jet及物理接合三Gram同收，原传递与双倍传递分别验；离散弱解不冒连续精确解。42538B/1a1514全交付表和42748B/a550请求全保，68等原预算不改。
+
+## Run58：四个原闭球全预算自然终态与§15退存
+
+[完整结论](../notes/2026-11-28-run58-bour-cap-terminal-conclusions-and-identities.md)保四原worker全48报告/13相、三层指标和原48整SHA；最细全相Gram3139.4633/4080.8894/13781.3277/38404.7831，正材料弦超额1.626/1.711/2.507/2.393，均失败。全部原源、环境、workflow/run/读取/原index及48件path/Git/bytes/SHA保[28549B紧凑整身份](../notes/2026-11-29-run58-original-and-retired-output-identities.json)。依§15退2164641B可重算原报告，不退原index/read、源/活输入/父/唯一状态；60..71冻结输入逐一无这些报告依赖，无重跑。
