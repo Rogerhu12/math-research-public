@@ -101,7 +101,7 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 
 ## 7. 当前完整域方向与真实后缀
 
-§1–6保留。[整理前全部open](https://github.com/Rogerhu12/math-research-public/blob/f6e9e9841a79228ed43624d937587b6c6662698a/topics/visible-flex-larger-amplitude/open.md)、[完整续索引](results/INDEX-after-R770.md)、[HANDOFF](HANDOFF.md)保留已登记证明、源参、完整预算和原运行责任；不重做已付结论。
+§1–6保留。[整理前全部open](https://github.com/Rogerhu12/math-research-public/blob/f6e9e9841a79228ed43624d937587b6c6662698a/topics/visible-flex-larger-amplitude/open.md)、[最新索引](results/INDEX-after-R874.md)、[既有完整索引](results/INDEX-after-R770.md)、[HANDOFF](HANDOFF.md)保留已登记证明、源参、完整预算和原运行责任；不重做已付结论。
 
 - **双核/端矩。** R834原共同g，R840/843闭lip宏观/握/四rim全E3，R844换算、R847局部三Gram保。R848共享开buffer精确类排除不扩大到1e−6；R849真实整像包络。R851任意正端矩/同l不借小yaw厚，R854宽双核reach>.1432，R855原H=.47/L=.90/r=.17全部预约/横κ与宏观，R858四真宽窗正四矩保。77/80/83/84/85/86仍各原完整预算。
 - **全管与两类袖。** R857须同一个完整场全II<1/.1422、全相全点全offset同世界n·X>0才给整reach。R864两整核Λ16>.000239、远薄带恰1的光滑权亦正。R863旧四平面袖真初g<6.4e−7；R867全II<6.40/Λ16>.003；R866证其误差底>9.8e−8/a²，不能靠精化消除。87原26输入18/三冻结17,33,65/三69相7网只测这份旧场。
@@ -114,5 +114,7 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 R872用真实Cartesian两源和双向旋转部分积分恢复全Gram；全端矩不是额外独立条件。一般真实速度三Gram/II与保原全端矩的正密度Hermite表示齐备；真实斜率一致才给固定词C²精化。90原PID2814因旧统计Beam.A接口exit1，0完整stage/冻结/网，完整终态已刊。92完整30输入/真实六jet接口修复已刊，独立跑全原预算，同一F0冻结与额外径向改表示仍分记；完整中央方程仍欠。
 
 R873换全相正球面κ新核，固定三窗闭真实周期/变h共同g、双核reach>.1815；H=.50/L=.96候选宏观过线。真正周期双曲GC给共同正宽非直纹精确袖及全Euclidean holonomy，尚无全.96连接/对端闭合。91完整29输入已刊，四真GC袖/整形/中央与原18三冻结三69相7网，数值宽.008/.015/.022未借局部存在保证，失败独立返回；旧R871变号反证不挪用。
+
+R877正同矩修正各完整格误差恰零，单格整像差<.000667；对同一真实R866端和全闭合矩得实际D<4.731334/held>.958033/握≥1。任意角/相/正节点成立，浮点根仅条件费用，未付Gram/全II/reach。
 
 全部几何比例、一个固定g、全域1e−6和同输入空间/频率/时间精化须在同一个闭场上同时成立；未付即继续。根§15保完整源参/run/整身份与必要结论，raw留runner。
