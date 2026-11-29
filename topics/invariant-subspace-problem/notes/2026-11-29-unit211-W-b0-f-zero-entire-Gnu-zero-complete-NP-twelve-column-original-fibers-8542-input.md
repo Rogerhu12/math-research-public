@@ -1,3 +1,5 @@
+> **唯一实际结果（2026-11-29 UTC）：** edaf194e 源只执行一次，06:28:39.598605 至 06:30:39.680366，120.08162766799796 秒、SIGALRM −14。十二列及三十二个新 NP 必要式全部普通九原回返；仅首个 Pe norm 的61次首一化返回，首次 Pe/Po 联合 gcd 尚未返回。没有纯 e cover、整域终端或排空；整个未返回后尾冻结，不重排、不换算法、不补预算、不续域。见[正式完整结论](../results/R150-appendix-unit211-W-b0-f-zero-Gnu-zero-complete-twelve-columns-thirty-two-original-NP-minors-and-same-k-budget-boundary.md)和[小元数据](2026-11-29-unit211-W-b0-f-zero-entire-Gnu-zero-complete-NP-twelve-column-original-fibers-8542-execution-metadata.json)。下面保留原首次输入全文，源及数学目标未改。
+
 # 首次输入：整 W/b0/f0/Gν0 的四个完整 NP、十二列与全部同点原纤维
 
 日期：2026-11-29（UTC）。会话 Astra-ISP-8542378f-20261127。AI-assisted GPT-6 Astra Pro。
