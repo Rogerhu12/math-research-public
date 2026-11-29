@@ -1,0 +1,59 @@
+{
+  "levels": [
+    {
+      "subintervals": 3,
+      "angles": 25
+    },
+    {
+      "subintervals": 6,
+      "angles": 33
+    },
+    {
+      "subintervals": 12,
+      "angles": 49
+    }
+  ],
+  "integration": {
+    "rtol": 2e-8,
+    "atol": 2e-10,
+    "max_step": 0.003,
+    "chart_floor": 0.00001,
+    "chart_residual": 0.025,
+    "seconds_per_shot": 110,
+    "rhs_limit": 45000
+  },
+  "cartesian": {
+    "modes": [
+      1,
+      1
+    ],
+    "scales": [
+      1,
+      2
+    ],
+    "local_modes": 2,
+    "fit_circles": 18,
+    "radial_weight": 0.08,
+    "relative_ridge": 0.002,
+    "trust": 0.1,
+    "grids": [
+      [
+        2,
+        11
+      ],
+      [
+        3,
+        17
+      ]
+    ],
+    "observation_phases": 5,
+    "scales_for_trial": [
+      1,
+      0.5,
+      0.25,
+      0.125,
+      0.0625
+    ]
+  },
+  "outputs": "Finite periodic immersions, independent cross-route and cross-grid discrepancies, full actual marked end traces when reached, closed-shell replay of the fitted actual Cartesian shape."
+}

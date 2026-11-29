@@ -1,0 +1,47 @@
+{
+  "levels": [
+    {
+      "subintervals": 1,
+      "angles": 13
+    },
+    {
+      "subintervals": 2,
+      "angles": 17
+    },
+    {
+      "subintervals": 3,
+      "angles": 21
+    }
+  ],
+  "solver": {
+    "seeds": [
+      23771,
+      43543
+    ],
+    "signed_step": 0.0002,
+    "direction_tolerance": 0.000004,
+    "max_evaluations": 24,
+    "linear_iterations": 90,
+    "tolerance": 1e-8
+  },
+  "independent_grids": [
+    [
+      2,
+      13
+    ],
+    [
+      3,
+      19
+    ]
+  ],
+  "phases": 5,
+  "trial_scales": [
+    1,
+    0.5,
+    0.25,
+    0.125,
+    0.0625,
+    0.03125
+  ],
+  "scope": "Two complete fixed hard rims. The full periodic polynomial Gauss--Codazzi and frame equations use both directional hard traces and remain defined when circumferential normal curvature vanishes. The physical comparison is a single C2 radial-quintic, periodic-trigonometric, registered correction to the real R937 world, with exactly clamped endpoint corrections. At all refinements physical replay uses the original eight-angle material, independent of the interpolants used by collocation. Numerical results do not certify a continuous solution or exclusion."
+}
