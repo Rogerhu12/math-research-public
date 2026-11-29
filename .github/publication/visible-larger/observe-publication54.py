@@ -1,7 +1,8 @@
 import os,sys,json,hashlib,urllib.request,urllib.error,subprocess,tempfile,base64,datetime
 REPO="Rogerhu12/math-research-public"
 API="https://api.github.com/repos/"+REPO
-TOKEN=os.environ["ROOT_OBSERVATION_TOKEN"]
+TOKEN=os.environ["ROOT_OBSERVATION_METADATA_TOKEN"]
+GIT_TOKEN=os.environ["ROOT_OBSERVATION_TOKEN"]
 RUN=46315407518
 TOPIC="topics/visible-flex-larger-amplitude/"
 def now(): return datetime.datetime.now(datetime.timezone.utc).isoformat()
@@ -20,7 +21,7 @@ report["jobs"]=[]
 for j in jobs:
     v={k:j.get(k) for k in ["id","status","conclusion","started_at","completed_at","steps"]}
     try:
-        b=api("/actions/jobs/"+str(j["id"])+"/logs")
+        b=subprocess.check_output(["gh","api","--allow-escape-sequences","repos/"+REPO+"/actions/jobs/"+str(j["id"])+"/logs"],env=dict(os.environ,GH_TOKEN=TOKEN),stderr=subprocess.PIPE)
         v["whole_log"]={"bytes":len(b),"sha256":hashlib.sha256(b).hexdigest()}
         t=b.decode("utf-8")
         if len(b)<100000: v["whole_log"].update(blob(b))
@@ -38,9 +39,10 @@ for j in jobs:
         v["true_pull_events"]=[x for x in events if "readme_after_true_pull" in str(x.get("event",x.get("kind","")))][-4:]
         v["non_fast_forward_events_count"]=sum("non_fast_forward" in str(x.get("event",x.get("kind",""))) for x in events)
     except urllib.error.HTTPError as e: v["log_http_status"]=e.code
+    except subprocess.CalledProcessError as e: v["log_cli_returncode"]=e.returncode; v["log_cli_diagnostic"]=e.stderr.decode("utf-8",errors="replace")
     report["jobs"].append(v)
 env=os.environ.copy()
-env.update({"GIT_TERMINAL_PROMPT":"0","GIT_CONFIG_COUNT":"1","GIT_CONFIG_KEY_0":"http.https://github.com/.extraheader","GIT_CONFIG_VALUE_0":"AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+TOKEN).encode()).decode()})
+env.update({"GIT_TERMINAL_PROMPT":"0","GIT_CONFIG_COUNT":"1","GIT_CONFIG_KEY_0":"http.https://github.com/.extraheader","GIT_CONFIG_VALUE_0":"AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+GIT_TOKEN).encode()).decode()})
 with tempfile.TemporaryDirectory(prefix="visible-larger-readonly-pull-") as work:
     def git(*args): return subprocess.check_output(["git",*args],cwd=work,env=env,stderr=subprocess.PIPE).decode().strip()
     git("clone","--filter=blob:none","--no-checkout","--single-branch","--branch","main","https://github.com/"+REPO+".git",".")

@@ -29,6 +29,7 @@ jobs:
       - name: Inspect actual original log and perform current read-only CLI pull
         id: observe
         env:
+          ROOT_OBSERVATION_METADATA_TOKEN: ${{ github.token }}
           ROOT_OBSERVATION_TOKEN: ${{ secrets.MR_TOKEN || github.token }}
           PYTHONUNBUFFERED: '1'
         run: python3 .github/publication/visible-larger/observe-publication54.py
