@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜完整P/N排两个不同碰撞及三点纤维。** [完整普通证明](results/R150-appendix-unit211-complete-original-PN-two-collision-and-triple-fiber-exclusion.md)：同点平方+立方给第五polar差三次，真五列和两序列Hankel递推支付不同无序对的全开覆盖；外积/固定五次身份返原单位，保跨共享点非约化厚度。单碰撞只给Cat≤2与物理位置dim≤2的必要界，尖点及一般图保留。
+
 - **2026-11-29｜零degree2半权整支排除。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-half-weight-exclusion.md)：两原第三节点付行差，四条完整mean给ω²1，真实Gram两模式恰C5、违旧三角覆盖。原H的AB差倍与CRT差平方全保，NST加有限逆排全部厚度；degree2只余零和m0原分支。
 
 - **2026-11-29｜零degree2的精确两因子与原Gram限制。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-exact-weight-components-and-Gram-restrictions.md)：原零mean和零点第三偏导给准确CRT，half保配对差平方与m普通逆；原H(w)保AB差倍及平方零、两triangle开图。零和分支真m0，原H行差和非零quadric迫真实活动支撑旧rankdrop；未以必要条件宣布排空。

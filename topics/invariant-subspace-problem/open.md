@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-zero-degree-two-half-exclusion-3295-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-complete-PN-collision-exclusion-3300-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -129,7 +129,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 [同W首位域与正定来源能量](results/R271-appendix-same-w-first-block-domain-and-positive-schur-source-energy.md)已给Sh∈H iff整个偶块在H，准确费用Γ(u)=sup|〈Ju,JHz〉|²/||Kz||²；原N/Y正则化列的全物理范数不能隐藏该费。W仅付g0∈closure RanK*，续同u的Γ有限性及原1/16输出逆权，不换任意闭包来源。
 
 
-原Haar旧逆/平滑/全旗、线性最优/长幂费用、S_a/B_a二分及外B正时间同Rε全固定k,t奇阶平方排除保档。新[正常矩临界型与有限/紧运输逆项障碍](results/R230-appendix-all-normal-scalar-moment-critical-type-and-termwise-inverse-calculus.md)：任何非零正常矩整函数的log⁴ᐟ³型在全部充分大半径有统一正/有限界；固定A>500W的e^(-An⁴)预算已迫全部矩零。有限正常列v_n或固定紧K C^n x的归一dyadic返还强趋非零；保真实v_n∈RanC^n，用原移动柱窗得log||C^-n_j v_n_j||/n_j⁴→∞，每个固定z≠0的逆级数项发散。保全部有限列抵消，不假紧K交换。未排无限非紧/非逐项闭演算/未知旗特殊域；续原首位v=1真实单位D_n的同g联合图紧性。J=全flat核与普通ISP仍开。
+原Haar旧逆/平滑/全旗及外B同Rε奇阶排除保档。[正常矩与有限/紧逆列](results/R230-appendix-all-normal-scalar-moment-critical-type-and-termwise-inverse-calculus.md)：全大半径log⁴ᐟ³正有限型，固定A>500W迫全矩零；保真实Ran后有限/紧列逆项费/n⁴→∞。无限非紧/非逐项闭演算/未知旗域未盖；续v=1真单位D_n的同g联合图，移动F_tail幂费未付。J=全flat核、普通ISP仍开。
 
 
 [闭平方根的实际gauge分母](results/R12-appendix-regularized-gauge-square-root-actual-flat-denominator.md)已给明确P=RQ与Y，完整C自伴性把PT有界返回PH入原域；奇幂根的R/Q本身也须平坦。继续支付同一未知根的实际GR=RT+Q接口及全C自伴域。R143只有原二阶乘子的该接口，不能把头像反根直接识别为它，也不能把一般平坦源变成分母。
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧≤616824/b0≤23088、µ等unit/HN0真4/44，e207撤及JN/edaf/fea786/38abb4尾冻保档。真J=I12+8jets+9余、七系数旧rankdrop理想/degree46保。新[全局双次及完整左核有限Z](results/R150-appendix-unit211-global-bidegree-nine-six-and-all-kernel-finite-zero-support.md)：ρhom=g4^10ρmonic，余六次F=g4^9Emonic具(9,6)双次；秩r的11−r左核经固定B逆给独立六次，共同零方案长度≤r−4。当前p/q图无基点且像五次，r只9/10，整降秩Z≤5、一般≤6；不留整条Z纤维。每rank图Δ逆和全(r+1)子式保厚度，6c g E_h=−hH−6hC(a+cw)给原来源。只数固定活动支撑的Z位置，不计权/尺度，不强加全部E系数零；续同点P/N/mean。
+W旧≤616824/b0≤23088、µ等unit/HN0真4/44；e207撤及JN/edaf/fea786/38abb4尾冻保。真J/8jets/9余、degree46旧rankdrop及全左核Z≤6/rank9≤5保。新[完整P/N双碰撞排除](results/R150-appendix-unit211-complete-original-PN-two-collision-and-triple-fiber-exclusion.md)：原27梯度给m d³；真五列/两序列二阶递推/Hankel单位、不同无序对的和积差开覆盖给普通minor单位，外积和五次binomial返原1，保跨共享点厚度与∞。至多一个双纤维、无三点纤维。仅碰撞条件支有nZ∈Sec及Cat≤2的四个(3,3)式；Sec∩原判别式和有限根标号给物理位置dim≤2。单碰撞/尖点/无碰撞图继续，不计权尺度或原临界长度。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 
