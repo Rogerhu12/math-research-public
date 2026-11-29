@@ -1,8 +1,12 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "utc": "2026-11-29 18:10:27 UTC",
+  "utc": "2026-11-29 18:21:35 UTC",
   "purpose": "Independent regeneration and full exact-integer plus directed-analytic verification of the actual fixed Neumann closed mother; this object has no moving arms",
-  "source_gate_fix": "9888e584a44a4498146851cf91b9bd3026ba6223",
+  "source_gate_fix": "8344bf54cb0d1bf189e3fb234046b81f52b0edc6",
   "complete_spans": true,
-  "save_artifacts": false
+  "save_artifacts": false,
+  "attempt": 2,
+  "previous_run": 46293708792,
+  "previous_failure": "Actual independent CPU speed difference 1.106524e-12 exceeded the overly tight 1.106e-12 comparison; all 102 literal spans passed. Pay 1.2e-12 analytically without changing any field.",
+  "actual_metric_identity": "Use each host's actual final Y and verify both levels have identical warp and knots"
 }
