@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原Racah半步导数及指定零点上的非零强迫（已证明）**：[R1296](results/R1296-original-Racah-half-step-derivative-and-forcing-at-the-marked-zero.md)：同一原谱G,H满足RG=λ_NG、(R−λ_N)H=F，完整恒等F(s)=−(G(s+1/2)−G(s−1/2))/(24As)。真中格全值由带权Lagrange给unit，两有限格以N个平方插值接合；原e=0时指定F(1/4)=−G(3/4)/(6A)必unit。该结论不等同H(1/4)非零，仍追第四端。
+
 - **原权一Sturm与异域近线性判别式下界（已证明）**：[R1295](results/R1295-original-weight-one-Sturm-and-nearly-linear-two-division-discriminant.md)：同范围异域k₂≠k_N有有效|D₂|≫p/√loglog(3p)。两真权一θ共级L=2¹⁹·3²·∏_(q|D₂,q>3)q²，除2后模2非零及平方Sturm给三轮换/惰性q≤[SL₂:Γ₀(L)]/12；原二挠未分歧与SS排q=p，真奇迹给p≤2√q。保实/虚域、偶D₂和任意j；增长域仍开。
 
 - **原两个Fourier jet的同一闭式Catalan行（已证明）**：[R1294](results/R1294-original-two-Fourier-jets-on-one-Catalan-row.md)：原e与e=0分支K₄是同一Catalan行μ_r=binom(N+2r+1,r)/(4^r(2r+1))对g_r和H_r的单位倍读数。H由原反序b_r作一次一阶递推；C=2N+1，全部相对Frob及留数尺度保真。Gram det1和各槽unit不排共同零，继续真Racah/Casoratian。

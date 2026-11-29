@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限素数、条件结论、低权/局部Abel/部分子群均不够。
 
-此前逐字状态在[最新open归档](open-archive-2026-11-29-before-catalan-row.md)，沿链保全部旧公式、来源、执行pins和关闭边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+此前逐字状态在[最新open归档](open-archive-2026-11-29-before-racah-forcing.md)，沿链保全部旧公式、来源、执行pins和关闭边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -47,6 +47,8 @@ R1234/36原K4经完整高半成为 $T_N=\sum_{r\le s\le N}A_sB_r$ 的显示unit�
 [R1289](results/R1289-original-Fourier-companion-low-pole-and-Cartier-square.md)：在原e=0时，实际旁列n₀的极阶p−2给n(z)=−v/3+δ³[T]≤2N+1/(12v)；真三挠平移及已付三个Cartier零允许第四端换成nθ₀。唯一有界原函数A=u²C_A/(1+X)^N，deg C_A=N−1且0/−1/最高系数皆单位；K₄=−3δu*/α·[z^(N−1)](1−z)^(2/3)C_A(z−1)H²。第四端零恰第二个指定极界原函数存在，尚未排其存在。
 
 [R1294](results/R1294-original-two-Fourier-jets-on-one-Catalan-row.md)：原e与e=0分支K₄是同一Catalan行μ_r=binom(N+2r+1,r)/(4^r(2r+1))对g_r和H_r的单位倍读数。H由原反序b_r作一次一阶递推；C=2N+1，全部相对Frob及留数尺度保真。Gram det1和各槽unit不排共同零，继续真Racah/Casoratian。
+
+[R1296](results/R1296-original-Racah-half-step-derivative-and-forcing-at-the-marked-zero.md)：同一原谱G,H满足RG=λ_NG、(R−λ_N)H=F，完整恒等F(s)=−(G(s+1/2)−G(s−1/2))/(24As)。真中格全值由带权Lagrange给unit，两有限格以N个平方插值接合；原e=0时指定F(1/4)=−G(3/4)/(6A)必unit。该结论不等同H(1/4)非零，仍追第四端。
 
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 

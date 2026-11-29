@@ -572,3 +572,9 @@
 - 根亲开DLR作者PDF§1、Stubley作者PDF§2.3及Sturm原文公开预览Theorem1，核实/虚诱导、mixed signature、全部Euler因子与同二次角色；逐式核整系数环Z[ζ3]、二进导子17+2、奇处a+dim=2及同级清除。除2后模2非零、经典平方的权/首项两倍、复合指标到真素数逐项核定。亲读R15§6，核q=p处T₂惯性、真实Q_p好二次扭、SS整数迹零与模二三轮换矛盾；核Mertens分段及反演。原出版社PDF403后改用作者公开稿。无数学程序执行。
 - 上一条R1294已由Git数据接口安全快进72f766a36fc24970e2dac3c4cf66d8ca1769c55b，真实父ec9fb1949befd4176273ad9082f7fc0c18309f6c于2026-11-29T02:36:48Z核，两README及本课题差异为空；未发生ref拒推。最后实际CLI pull仍是10b250895f1d37cce599baec8448ed43222963b4（02:26:38Z），环境恢复即补，不把API记录冒作pull。R1295候选初blob e4bb16d16c1c81a05fe24ac1f69777b4e9ab43e5，root只补原始文献链接。
 - 本push规则：CLI仍不可用；读取真实main db31ca654dad751a8eceeed08cbb026dd7459c44（2026-11-29 02:40:37 UTC），与上一条已推提交比较，两README及本课题均无新增差异。以该head为唯一父提交，仅改五个本课题文件，force=false/expected_sha快进，拒绝则立刻读新head重建；恢复后补真实pull。总目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1296 原Racah半步导数及指定零点强迫
+
+- 根手算Newton首项与全低项系数、原H递推的三因子消去及有限Saalschütz；逐项核真中格全部B/D零点、中央权比、配对非退化、Lagrange最高系数与全反射延拓。重新计算半步差常数24A、N个平方插值的次数与互异性；分别核p≡1/3(mod4)指定相邻零的实际整臂及D向左单位传输，末端G(N)=1。原forcing确为指定点单位，不声称H本身非零；无数学程序执行。H/open完整前态另存，压缩已登记接口不撤销。
+- 上一条R1295已Git数据接口安全快进8e9b13336517022e155fcdb8a5d35b33db49070d，真实父db31ca654dad751a8eceeed08cbb026dd7459c44于2026-11-29T02:40:37Z核，两README及本课题无新增差异；无ref拒推。R1295最终blob554747fe6c6e49224178cc3d9d72e0409f230bd0，R1296完整候选blob3511e733c144da62ba3d2d3fbf95aa037b8c66be已逐式读核。CLI环境仍不可用，最后实际pull及补做义务沿H，不冒记API为pull。
+- 本push规则：CLI仍不可用；读真实main 8246d29249386b2b9babd101956fcd556e7ffcac（2026-11-29 02:46:52 UTC）并与上一已推提交比较，两README及课题均无新增差异。以该head为唯一父提交，七个本课题路径，force=false/expected_sha快进；拒绝立即读新head重建，恢复后补真实pull。总目标OPEN。

@@ -8,29 +8,31 @@
 
 **公开两README已读提交：10b250895f1d37cce599baec8448ed43222963b4**（2026-11-29T02:26:38Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
-远端额外规则比对：db31ca654dad751a8eceeed08cbb026dd7459c44（2026-11-29 02:40:37 UTC；两README差异为空，非CLI pull）。
+远端额外规则比对：8246d29249386b2b9babd101956fcd556e7ffcac（2026-11-29 02:46:52 UTC；两README差异为空，非CLI pull）。
 
 执行环境11-29约02:30Z再次unavailable，未能创建CLI进程；已授权Git数据接口暂逐条安全快进，非实际pull，恢复即补。历史partial clone在/tmp，原路径仍可用。root管main，代理只写candidate/blob；数学程序仅公开Actions。本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-catalan-row.md)、[最新open前态](open-archive-2026-11-29-before-catalan-row.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-racah-forcing.md)、[最新open前态](open-archive-2026-11-29-before-racah-forcing.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
-R1003/R1128保full N_ns；整j、固定K、小惯性等仍未全关。R1131–81原proper/class4/Heis/BCH、全CM参考、Brandt及43格真实来源已付，R1177尺度保，R1175/76未执行。不得由必要密度、有限窗或惰性CM推Q-CM。所有旧接口和关闭范围沿open/索引/本H前态，不重做。
+R1003/R1128保full N_ns；整j、变化K、小惯性等仍未全关。R1131–81原来源、全CM参考、43格及R1177尺度已付；R1175/76未执行。旧接口沿open/索引/前态，不重做；密度、有限窗或惰性CM均不代总目标。
 
 [R1292](results/R1292-original-small-class-exponent-branches-and-odd-class-quotient-growth.md)：full N且h>1时，预先固定r₀的expCl|3·2^r₀或expCl=5子支有绝对p界，无效但无条件。EV/属论给m·2^{r(ω(D)−1)}≫D^{1/6−ε}；m=D^{o(1)}时liminf r/logloglogp≥1/(3log2)。保h=1、变化r与其余增长类群，不以有限表代全域。
 
 ## O1：原两jet及真实p进位
 
-R1234/36/41原e=K₄=0恰T_N=T_m=0、N..5N+3零平台。R1247/48/51保全部carry、首二级双极、T_N+D及W_N/p和调和纠正，不能跳共振删抵消。R1249 Hahn/cA单位不代原jet或CM自Gram。旧WZ run46182457620/job141094852232：τ1/2无末shift、τ3求核3510.18秒timeout、τ4未试，不重跑。
+R1234/36/41原e=K₄=0恰T_N=T_m=0及N..5N+3零平台。R1247/48/51保所有carry、二级双极、T_N+D、W_N/p与调和纠正，不跨共振。旧WZ τ1/2无末shift、τ3超时、τ4未试；run/job及全部pins沿前态，不重跑。
 
-[R1278](results/R1278-original-Fourier-jets-at-the-marked-two-torsion-point.md)原P(V)=1/3∫_(−v)^V(w+v)^m(w−v)^N dw及有理二挠x=Ψ给同一P的第p−1、p−4..p−1系数；第四行全部−8v常数保留。共同零仍开。
+R1278原P(V)的二挠Fourier系数同时给e/K₄，全部−8v常数与相对Frob保真；完整式在[原文](results/R1278-original-Fourier-jets-at-the-marked-two-torsion-point.md)。共同零未排。
 
-R1284原Padé给3c−d+ε₁+B≤N、d≤⌊N/2⌋，双零恰d≥2仍开。R1286原P为同一Padé靶的倒数齐次化；第二degree3椭圆商分离K₄二挠简单极与e三挠三级极，e为单位倍Σbinom(4N+3,i)²、K₄是同一向量全部定权非对角自相关。真平移、相对Frob及全部常数沿原文，不删其它项。
+R1284原Padé双零恰d≥2，而仅付d≤⌊N/2⌋。R1286第二degree3商分离e三挠三级极与K₄二挠简单极；同一向量的对角平方和与全部定权自相关仍须同时控制，原常数沿两文。
 
 [R1289](results/R1289-original-Fourier-companion-low-pole-and-Cartier-square.md)：e=0时真旁列n₀极阶p−2，三个Cartier零转第四端至nθ₀。唯一A=u²C_A/(1+X)^N、deg C_A=N−1，三个边值unit；K₄=0恰第二个指定极界原函数存在，全尺度沿原文，未排存在。
 
 [R1294](results/R1294-original-two-Fourier-jets-on-one-Catalan-row.md)：原e与e=0分支K₄是同一Catalan行μ_r=binom(N+2r+1,r)/(4^r(2r+1))对g_r和H_r的单位倍读数。H由原反序b_r作一次一阶递推；C=2N+1，全部相对Frob及留数尺度保真。Gram det1和各槽unit不排共同零，继续真Racah/Casoratian。
+
+[R1296](results/R1296-original-Racah-half-step-derivative-and-forcing-at-the-marked-zero.md)：同一原谱G,H满足RG=λ_NG、(R−λ_N)H=F，完整恒等F(s)=−(G(s+1/2)−G(s−1/2))/(24As)。真中格全值由带权Lagrange给unit，两有限格以N个平方插值接合；原e=0时指定F(1/4)=−G(3/4)/(6A)必unit。该结论不等同H(1/4)非零，仍追第四端。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 
@@ -62,13 +64,13 @@ R1288 Gaussian仅x̄=1/2与一quartic twist；除b≠0、Trb=q_p(2)=0外至多�
 
 固定p=6N+5、m=3N+2；R1218–24给Lie=RΛ、B=P(Π·,·)完美、Q=TΠ自伴，Π只full crystal、正方向额外π不删。原v=π^(−m²−2m)enew logH f(E_mP)∈Λ；same even-Hecke、双deck同系数行杀wholeMW及整饱和。全部晶体/PD原尺度沿前态。
 
-R1233原whole混合jets及p³盘：公开run46199170720/job141147258821，source e7241b4274038dbaf7b244b333615fee30a36bc3，59/71/83秩9/11/13且末列入像；旧cross run46195606859/job141135977211同3p。仅有限证据，不重跑/扩扫。R1253–66 canonical/Jcan、Beta矩、j商端差、A0、Gauss共振已付；G(TA,T∞)=−6m²unit不使T∞任取MW方向，L(TA)仍未证单位。
+R1233公开whole run46199170720/job141147258821（source e7241b4274038dbaf7b244b333615fee30a36bc3）59/71/83秩9/11/13且末列入像；旧cross同3p，不重跑。R1253–66的G(TA,T∞)单位不使T∞任取MW方向，L(TA)仍开；全部canonical/共振尺度沿前态。
 
 R1257/68实际a1给整A≅Λ*≅Λ、Q∈Aodd；v=xe+qye，R=Aeven/Ann q、I=(xbar,y)、M=R(y,−xbar)。Hom(Msat/M,F/W)=Isat/I，保inactive与原Λ。R1269 CM范数ηW及T∞真前驱给R/(I,q²)=W/(η,b₀,b₁)。R1270残socle测试须整条剩余域线，不只一向量trace。
 
-[R1273](results/R1273-original-integral-Abel-jets-and-period-ideal-last-CM-column.md)实际z_j=yX_j−xbarY_j∈I，饱和末列恰z₁∉Σ_(j≥2)Wz_j+pI。ambient提升只改pI；Γ全核图和P°单位末jet给未饱和P°∈im O。须同一r、两deck及跨因子同一关系，实际非包含仍待。
+[R1273](results/R1273-original-integral-Abel-jets-and-period-ideal-last-CM-column.md)实际z_j∈I，饱和末列恰z₁∉Σ_(j≥2)Wz_j+pI；未饱和由Γ全核图及P°单位末jet表达。须同一r、双deck、跨因子关系，不以I_k替I/pI；非包含仍待。
 
-[R1274](results/R1274-original-primitive-CM-BT-quotient-and-local-point-divisibility.md)同一双PD除共同p幂得ψ、i及ψi=[p^s]，原PC及q前驱P′给局部商W/(η,b₀,b₁)。额外p≡2,5(9)充分大时b₀特征零非零，不推模p单位或全局除点。
+[R1274](results/R1274-original-primitive-CM-BT-quotient-and-local-point-divisibility.md)真CM商与整前驱给W/(η,b₀,b₁)。p≡2,5(9)充分大时b₀特征零非零，仅此不推模p单位或全局除点；PD全部尺度沿原文。
 
 [R1275](results/R1275-original-marked-elliptic-Lame-CM-period-and-bounded-primitive.md)原Fermat→E给(D²+U/4)、全局f₁及C(ω/f₁²)=−Q₀²ω；有界Z₀和原L(TA)同源。此Cartier单位不排两个周期共同零。
 
