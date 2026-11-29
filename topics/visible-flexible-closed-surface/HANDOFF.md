@@ -46,4 +46,4 @@ R298/R304/R307各自强几何但metric约.153/.85/.1654，后继.147775/.131014�
 
 root管共享H/open/log/results与正式编号；三个代理均按根规则显式gpt-6.2-astra/ultra，各管唯一源码/notes。只在终端真不可用时按根§8使用小文本接口；正常时终端提交。每结论一推，NFF即pull --rebase重推至成，不强推。H<10KB、每md<100KB、topic<200MB，无根LOG。
 
-<!-- 3f95-pulls --> 最新实际pull/rebase 2026-11-29 13:05:17 UTC；公开已读 8ebc1e7ed86dc73958a0e7e2ff56a1ea9539017a；私已读 8125d0f98b57cf8b350495454b0a7adeb48cf9ea。两个根和题README差异为空。
+<!-- 3f95-pulls --> 最新实际pull/rebase 2026-11-29 13:15:32 UTC；公开已读 b33e34e8f0e9074a02c12b4da2df95f5f7f8d53d；私已读 c33f6ca120bdf26bc6268220e93eb9c5ad2ba221。两个根和题README差异为空。

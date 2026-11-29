@@ -20,7 +20,7 @@
 
 ## 重生
 
-依 R334、R336、R338 生成 COLLAR、H24、LOCAL42；按 R329 的 fine 行生成 PORT、GRID、M15。三帧及程序回执只写指定临时输出目录。可执行源码 SHA-256 为 d201271c0cecc04a917ab6a55f8d41b20b07fe9bca7d8a5462b4af3f2608c4e8。
+依 R334、R336、R338 生成 COLLAR、H24、LOCAL42；按 R329 的 fine 行生成 PORT、GRID、M15。三帧及程序回执只写指定临时输出目录。可执行源码 SHA-256 为 7fefbe0fbf08afd25d8c2d56c0c88700b20cd0e8226a07175d680f571d9c0421。
 
 ~~~sh
 python scripts/3f95_r338_closed_meshes.py "$COLLAR" "$H24" "$LOCAL42" "$PORT" "$GRID" "$M15" "$OUT"
@@ -36,3 +36,5 @@ python scripts/3f95_r338_closed_meshes.py "$COLLAR" "$H24" "$LOCAL42" "$PORT" "$
 | M15 打印口 | 648b98fba148a52242d23a42d2fd5179c25f5287e8e35c45e3f282e130bfea65 |
 | d3fine.json | 8c62f5c6c7931fc5e48f438a3c0e523e14e19244a1fefa3602aae64ea746bdb0 |
 | d3m15.npz | 34ae0c429640bd91ff73333412e9943df421a5d2a3efa675cfc92d4957fc75bd |
+
+**2026-11-29 13:13 UTC 软件更正。** 初版 d201271c… 的 Node 求积命令把被导入的原节点模块路径放在 argv[1]，触发其命令行主分支，将一份缺省 JSON 意外写到了第二个程序路径。该子进程已加载正确的原包函数，初版回执末尾记录该程序的 SHA 却成了所写 JSON 的 e0f16b5e…。修正后的命令通过独立环境值传入两个只读模块路径，用与两模块均无关的 argv[1]，不再给出可作输出的 argv[2]，并在运行前后逐字检查两个原程序。用隔离源码副本和真实慢包源 7c200e062b2b00036050930dc68dad556e3b4b6c9bb51d8b76b7ae52961fde11 再次从头生成，三份 STL 完整文件逐字等于上表。新回执校正了慢包源与网格程序两个身份；其余数值、面表及持稳核对逐项相同。

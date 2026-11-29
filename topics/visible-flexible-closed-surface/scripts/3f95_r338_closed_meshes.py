@@ -77,8 +77,8 @@ def fine_height_grid():
     # remains the original R329 M15 quintic on its original 13161 knots.
     source = """
 import {pathToFileURL} from 'node:url';
-const {d3Samples}=await import(pathToFileURL(process.argv[1]));
-const {pruferPackets}=await import(pathToFileURL(process.argv[2]));
+const {d3Samples}=await import(pathToFileURL(process.env.R338_M15_NODES));
+const {pruferPackets}=await import(pathToFileURL(process.env.R338_M15_PACKETS));
 const pk=pruferPackets({cuff:1,Z:0,shrink:1.5,prefix:0,delta:.018,slope:.000055,levels:46});
 const cuff=Math.exp(-pk.cells.reduce((s,c)=>s+c.xlen,0)/Math.sqrt(72));
 const rows=d3Samples(20,24,0,8192).rows;
@@ -89,8 +89,16 @@ for(let i=0;i<rows.length;i++){
 }
 process.stdout.write(out);
 """
+    modules = (ROOT/'2ecf-prufer-d3-normalized-nodes.mjs', ROOT/'2ecf-slow-prufer-packet-tail.mjs')
+    expected = ('6e2eae62d8f6ef80c7aece733ef7c535259c38b09bf46a16b65d9d82532fe6cf',
+                '7c200e062b2b00036050930dc68dad556e3b4b6c9bb51d8b76b7ae52961fde11')
+    require(tuple(map(digest,modules)) == expected, 'Unexpected M15 sampling source')
+    # Original modules recognize their CLI entry from argv[1] and may then
+    # write argv[2]. Keep both input paths out of argv and pass no output path.
+    env = dict(os.environ, R338_M15_NODES=str(modules[0]), R338_M15_PACKETS=str(modules[1]))
     packed = subprocess.check_output(['node','--input-type=module','-e',source,
-        str(ROOT/'2ecf-prufer-d3-normalized-nodes.mjs'),str(ROOT/'2ecf-slow-prufer-packet-tail.mjs')])
+                                      'r338-mean-quadrature'],env=env)
+    require(tuple(map(digest,modules)) == expected, 'M15 sampling source changed')
     data = np.frombuffer(packed, dtype='<f8')
     return data[0], data[1:].reshape(-1,2).T
 
