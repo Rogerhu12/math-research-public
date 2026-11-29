@@ -1,0 +1,151 @@
+{
+  "scope": "Actual execution receipt; no closed-family completion claim",
+  "target": "q20",
+  "run_id": "46289401719",
+  "attempt": "1",
+  "source_head": "fba141cd19cdacbdb147ee3558ae902ac28fd9fe",
+  "numerical_arrays_in_git": false,
+  "actual_pull_rule_read_heads": [
+    "6dae281e9313731a7731fce9f680e6eb6e10df92",
+    "0405bc7a659281bcc57f9e7820afaf956cb220e4",
+    "3560e4cb6acbf92307e4fad22047328a6fba8ddb",
+    "17cb5e9cf4f2e153529c1f8bcb41c70e82475e24",
+    "f46312748ea1974f82faa422bbe6af7695bb7b22"
+  ],
+  "actual_result": {
+    "target": "q20",
+    "modes": 24,
+    "delta": 0.17150966322614214,
+    "actual_q": 0.20000109659082244,
+    "linear_port_fixed_prefix": "/home/runner/work/_temp/mode-two-highq/fixed-q20-m24/fixed.json.gz",
+    "prefix_sha256": "8281b52b7fb6e6ee690a71421c0da92e4a575ffec6d5c96e0131bee32eac5252",
+    "height_sha256": "ea0b6c1f98184b6f3d6b24bc0471b3fa92e7ff356659fc37e01347888d8f05fc",
+    "stage": "nonlinear_attempt",
+    "true_coupled": false,
+    "subdivision_transfer": {
+      "source_sha256": "d79cf52719adf6c1b1873d559f76f19e99c131c96fd34925b128b33878105205",
+      "target_sha256": "bd4f7132739ce710f7e50465f62e6837118268ab44421208c74eca87068c21a0",
+      "physical_trace_preserved": true,
+      "direction": "parts2_to_parts4",
+      "source_node_count": 145,
+      "target_node_count": 289,
+      "state_components": 48,
+      "common_raw_nodes": 9,
+      "common_nodes_retained_exactly": true,
+      "old_nodes_retained_exactly": true,
+      "unchanged_nominal_RK_steps_per_physical_segment": 64,
+      "source_subspans": 2,
+      "source_steps": 32,
+      "target_subspans": 4,
+      "target_steps": 16,
+      "source_residual": {
+        "weighted_residual": 2.5061751991888343e-08,
+        "worst": {
+          "kind": "shooting",
+          "node": 14,
+          "row": 45
+        },
+        "full_row_count": 6960,
+        "physical_mean_height_to_cut": 0.02268424747976404,
+        "all_native_evaluations_returned": true,
+        "solve_tolerance": 1e-09,
+        "recorded_residual": 2.5061751991888343e-08,
+        "exact_recorded_residual_reproduced": true
+      },
+      "target_residual": {
+        "weighted_residual": 2.5061751991888412e-08,
+        "worst": {
+          "kind": "shooting",
+          "node": 28,
+          "row": 45
+        },
+        "full_row_count": 13872,
+        "physical_mean_height_to_cut": 0.02268424747976406,
+        "all_native_evaluations_returned": true,
+        "solve_tolerance": 1e-09
+      },
+      "port_comparison": {
+        "coarse_subspans": 144,
+        "fine_subspans": 288,
+        "nonunit_outer_port_ratios": 8,
+        "each_new_midpoint_uses_unscaled_physical_momentum": true
+      },
+      "accepted": false,
+      "nonlinear_updates": 0,
+      "source_worker_sha256": "36cf8235d42dfdb2477e6e709dfb721633ac39259b45aeadff2e13491e64864a",
+      "transfer_source_sha256": "b311d06b0e25b57aa2a7893fccd45803b2a216833a700482b4a56c0baf1a70d1"
+    },
+    "first_full_vector_scale": 0.0001,
+    "accepted_tail_scales": [
+      0.0001,
+      0.0003,
+      0.001,
+      0.003
+    ],
+    "last_error": "FloatingPointError(\"Weighted finite DN trial failed {'failed': None, 'residual': 2.2172477196960845e-09, 'lastIteration': None}\")",
+    "coupled_summary_sha256": "f0daead26efb94eb7b6da739cbe5e24ce58adca393d9872a833f1e57754010ae"
+  },
+  "checkpoint_files": [
+    {
+      "path": "fixed-q20-m24/fixed.json.gz",
+      "size": 21545,
+      "sha256": "8281b52b7fb6e6ee690a71421c0da92e4a575ffec6d5c96e0131bee32eac5252"
+    },
+    {
+      "path": "fixed-q20-m24/fixed_coeff_00.npy.gz",
+      "size": 4229584,
+      "sha256": "55ed9bdce05b06a14309948f43b641bc518481eb3d503e3bdfd1890271178186"
+    },
+    {
+      "path": "fixed-q20-m24/fixed_coeff_01.npy.gz",
+      "size": 1357098,
+      "sha256": "2427aac8ca0414393a13815f90d0a3246eb234fb6d07ab50d1734b34770587ad"
+    },
+    {
+      "path": "q20-H.json",
+      "size": 3605,
+      "sha256": "ea0b6c1f98184b6f3d6b24bc0471b3fa92e7ff356659fc37e01347888d8f05fc"
+    },
+    {
+      "path": "q20-actual-coupled/effective-tail-config.json",
+      "size": 2414,
+      "sha256": "13cf71353377788a635a921498d3f7fa1890dd701424f900b6af53c23bccd5c8"
+    },
+    {
+      "path": "q20-actual-coupled/iteration-recovery.json.gz",
+      "size": 145421,
+      "sha256": "d08a72ae30f3af7f6e03fd45f4d8e8efd45aeed33bd08bad61c9fbf23db1ebd0"
+    },
+    {
+      "path": "q20-actual-coupled/response_0004.json.gz",
+      "size": 150068,
+      "sha256": "a6c648dbca397755103aeea5dd53e0e0642dda41d9ae501131589c4c55d2c5b4"
+    },
+    {
+      "path": "q20-actual-coupled/response_0005.json.gz",
+      "size": 150544,
+      "sha256": "8887bc66c742973ff65c2b98da80a60b7ff3d90cb8e9f6bc7f437d140c80d187"
+    },
+    {
+      "path": "q20-actual-coupled/summary.json",
+      "size": 32660,
+      "sha256": "f0daead26efb94eb7b6da739cbe5e24ce58adca393d9872a833f1e57754010ae"
+    },
+    {
+      "path": "q20-actual-coupled/trial-diagnostics.jsonl",
+      "size": 104176,
+      "sha256": "e6e7308f05730145d85fe1b0dd8e2e878043dff3fcc21dfe9aaab7b2c9d829a8"
+    },
+    {
+      "path": "q20-actual-coupled/worker-trace.jsonl",
+      "size": 50613,
+      "sha256": "c858597c7a3be122b105c57e1ceba60da7b8f1e006bb6850d2160ab6ca009a86"
+    },
+    {
+      "path": "result.json",
+      "size": 2660,
+      "sha256": "43eeb3528e6048583be635c325a46dd5a1f202e5104b71347e985fa61b522582"
+    }
+  ],
+  "rules_read_head": "731c78b5f597b287a7cc2487f5533854af72e1d6"
+}
