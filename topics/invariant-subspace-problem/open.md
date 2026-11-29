@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴，degree2闭。三邻γ/n0-μQ单位；单半C175/≤700整χ域未跑，2+2两参4原保。211[完整十五物理jet](notes/R150-appendix-unit211-simple-B-last-four-physical-jets-and-complete-fifteen-jet-gradient-ideal.md)：八Z、七B保全部ε/U尺度；新增P4/5/6,N3与二次P商+常N商旧unit等价，双mixedN恢复。整位置31条件与nil厚度均保，仍须排全临界图与算子桥。
+1. rankH4余211/1⁴，degree2闭。三邻γ/n0-μQ单位；单半C175/≤700整χ域未跑，2+2两参4原保。211[完整十五物理jet](results/R150-appendix-unit211-simple-B-last-four-physical-jets-and-complete-fifteen-jet-gradient-ideal.md)：八Z、七B保全部ε/U尺度；新增P4/5/6,N3与二次P商+常N商旧unit等价，双mixedN恢复。整位置31条件与nil厚度均保，仍须排全临界图与算子桥。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

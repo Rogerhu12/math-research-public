@@ -7,7 +7,7 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** d1269e89cd34fc3e6cd387e806e7665f3459b5a6（2026-11-29T20:03:10.891995+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** 988d80c896147fd7d2be7502bd529423e0dfbe29（2026-11-29T20:04:10.309378+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE本会话进行中；19:44真实部分clone/pull，根README未变且状态相符。私库来源与回执不入公库。
 - **执行环境：** 19:33临时检出丢失后真实部分重克隆/pull；取已刊源与已存纯稿，数学结果不重算，只用自有目录。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5仅Cat3/dimW4/y∉W；rankH3/degree2闭，rankH4余211/1⁴。三邻γ/n0-μQ单位；单半C175/≤700整χ域未跑，Aχ/Fitt4及2+2两参4源保。211[最后4物理jet/完整15项](notes/R150-appendix-unit211-simple-B-last-four-physical-jets-and-complete-fifteen-jet-gradient-ideal.md)：P4/5/6,N3全误差，双mixedN恢复，4剩余系数旧unit三角等价全梯度；全位置31模型保，非空性未决。
+- 外均值5仅Cat3/dimW4/y∉W；rankH3/degree2闭，rankH4余211/1⁴。三邻γ/n0-μQ单位；单半C175/≤700整χ域未跑，Aχ/Fitt4及2+2两参4源保。211[最后4物理jet/完整15项](results/R150-appendix-unit211-simple-B-last-four-physical-jets-and-complete-fifteen-jet-gradient-ideal.md)：P4/5/6,N3全误差，双mixedN恢复，4剩余系数旧unit三角等价全梯度；全位置31模型保，非空性未决。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭
