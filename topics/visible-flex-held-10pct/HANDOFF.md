@@ -5,7 +5,7 @@
 ## 同步、规则与环境
 
 - 公开仓库已部分克隆并实际 pull --rebase main；最近真实终端同步为 96f5dcd233f4f29adfe2491628b2c040ae296f48（2026-11-29 10:45 UTC）。根/课题 README、H/log/open 全文已读，无 AGENTS。随后执行环境被明确标记 unavailable，普通文本命令也无法创建进程。
-- 在终端不可用后依根规则第8条，改用 GitHub connector 保存小文本；这不冒充 terminal pull。API 已核到 38ebcf8c7de4a5a167d28e5899560d0e16e6bc91，根/课题 README 的 blob 仍为 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / 35d9acd0fe2eb3c1d411383c804ee23dc8b44266，无规则变化。恢复终端后继续至少每小时 pull、每次检查双 README，记实际锚；每条结论及时普通快进，禁 force。
+- 在终端不可用后依根规则第8条，改用 GitHub connector 保存小文本；这不冒充 terminal pull。API 已核到 6ad8f3fe76d5ac491af1f80965292f02408cd701，根/课题 README 的 blob 仍为 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / 35d9acd0fe2eb3c1d411383c804ee23dc8b44266，无规则变化。恢复终端后继续至少每小时 pull、每次检查双 README，记实际锚；每条结论及时普通快进，禁 force。
 - 私库 QUEUE 认领已由 connector 实际提交并读回：bcba8eadc56ebae21d4c3a5311c2940dfbe8fb2a，状态“进行中（Astra-held10-f9f458c8-20261129 / 2026-11-29）”；该头 README blob 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a 已核同。私库最后真实 terminal pull=66f5261f34ab157aac5a3543a487183776c34798；此前两次非快进均立即 rebase 重试，之后 Git 被 SIGKILL/环境失联。
 - 新子代理已按根§16明确 gpt-6.2-astra / ultra / fork none。H<10KB、单MD<100KB、open尽量<30KB、题<200MB。可再生矩阵/网格不入Git或Release，保存源码、参数和摘要；令牌只CLI，不进文件或connector。
 - 完整前序 [HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/96f5dcd233f4f29adfe2491628b2c040ae296f48/topics/visible-flex-held-10pct/HANDOFF.md)、[open](https://github.com/Rogerhu12/math-research-public/blob/96f5dcd233f4f29adfe2491628b2c040ae296f48/topics/visible-flex-held-10pct/open.md)、[log](https://github.com/Rogerhu12/math-research-public/blob/96f5dcd233f4f29adfe2491628b2c040ae296f48/topics/visible-flex-held-10pct/log.md) 及其递归来源保留全部旧结论、失败、未知终态。索引压缩不撤销这些记录。
@@ -22,7 +22,7 @@
 - [.256/M48接受](notes/2026-11-29-design-lambda256-M48-strict-accepted.md)：1717×145/48p，RMS1.9916980017373248e−7、BC4.768649745586807e−12、有限metric6.846617353797747e−8；run SHA ab28328112d247e8832ef16cf457609492e6898f6212b25d522bd44342bd56c4。非最终闭族。
 - [.512原终态](notes/2026-11-29-design-lambda512-M48-third-QR-engineering-terminal.md)：最新全Newton/preJ SHA 445dc0a1319fc609374c50c6bfd39b36dc15160795a79b758143e4a48623a883。旧第三CSR已完成、第三QR未完。
 - 本次outer v2解决原argv问题，真实prepare0，10:48:55 UTC启动，完整初始RHS返回；56.612s后真join(-9)，未消费CSR，原因未知。
-- **本次独立流式第三QR已真正返回0**：249013维、78606304非零、1715完整消元对、全部端点和48参数；factor.json SHA 1707df3fbe488ff92417eeb49148c2539a91fb5ba782aefed0d944c4004fe4e6，最终LU SHA 0b03d1ba401610d50b889c655515f580dd96ac60285f8fec8e0e2952efc33c30。源码与说明正独立登记。后续完整残差/方向会话55595在环境失联前已启动，终态未知，不能称solve或BVP接受。
+- **本次独立流式第三QR已真正返回0**：249013维、78606304非零、1715完整消元对、全部端点和48参数；factor.json SHA 1707df3fbe488ff92417eeb49148c2539a91fb5ba782aefed0d944c4004fe4e6，最终LU SHA 0b03d1ba401610d50b889c655515f580dd96ac60285f8fec8e0e2952efc33c30。[源码与真实返回](notes/2026-11-29-f9f458c8-numeric-third-complete-QR.md)已登记；`scripts/resume_f9f458c8_stream_qr.py`按需读取初始边，完整Householder记录逐对落盘。后续完整残差/方向会话55595在环境失联前已启动，终态未知，不能称solve或BVP接受。
 - 原数据/新factor仅在本地，未冒称已远端备份。终端恢复后从精确状态续接；另在检查本仓库Actions的真实科学入口，不等待用户分工。
 
 ## R107 与新的实际设计方向
