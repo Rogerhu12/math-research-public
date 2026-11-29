@@ -265,3 +265,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R295 §73：第一野跳与原 λ 的有限 jet 读数
 
 **已证明。** 实际环类 lower break p+1 给 g_γ=t+c t^(p+2)+…，同一微分作用的 n 次首项为 H(0)c^n n!t^(n(p+1))（n<p）。结合原 Rubin µ=0，λ<p 时目标投影阶=(p+1)λ；<4(p+1) 仍只是旧单位门。全特征零 D⁴ 像及无穷 p 的 b₂ 非零尚未排除。 [完整证明](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
+
+### R1079 §13：有符号双导数在原判别式389上非零
+
+**已证明。** 由两个秩零二次扭的通常 Selmer、真实横向线与全局配对，双q属差的单位直接落到固定 φ389；其精确读数为两条原 Kummer 评价的乘积。原坏只杀无权和，尚不能由此推出主目标。 [完整证明](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。

@@ -336,3 +336,7 @@ K=−15的两个父均权一，靶属周期由两固定二次扭的精确L/Ω=4�
 ### 2026-11-29 14:39:45 UTC — R295 §73
 
 实际环类 lower break p+1 给 g_γ=t+c t^(p+2)+…，同一微分作用的 n 次首项为 H(0)c^n n!t^(n(p+1))（n<p）。结合原 Rubin µ=0，λ<p 时目标投影阶=(p+1)λ；<4(p+1) 仍只是旧单位门。全特征零 D⁴ 像及无穷 p 的 b₂ 非零尚未排除。 [全文](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。单结论即推；备用API公开184fa7a7de3e44edc4ff9552d1bfa1d567c37db7、私库62e71094813b3aea8704dcc62d3fe88a382407ba，四README/QUEUE保持；实际pull仍待执行器恢复。
+
+### 2026-11-29 14:59:15 UTC — R1079 §13：有符号双导数在原判别式389上非零
+
+逐点复核 Zhang(4.10)、Theorem5.2/§8.1 和 Howard1.7.4；保持两父、原有限条件、系数域与 Tate 定向。执行环境恢复并重建两库部分克隆；共享满盘导致的两次失败不计成功，14:53首次两库实际pull完成。 14:57执行器再次断连；依根README8备用通道即推，API读公开336b97ce93351755def5fd9a58c68ee868c20295、私库f5d779f165afc77e647b94e2b292f3612bdde687，四README/QUEUE保持，实际pull14:53两条已入H。

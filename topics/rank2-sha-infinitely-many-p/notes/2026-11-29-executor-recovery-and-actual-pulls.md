@@ -1,0 +1,13 @@
+# 2026-11-29：执行器恢复、临时对象重建与实际两库 pull
+
+10:55 UTC 起旧执行器不可用；最后此前实际 pull 为公开10:50:32、私库10:49:59。14:42:16 首次恢复 pwd；旧公开工作树和两库 Git objects 位于 /dev/shm，均已随环境丢失，持久 refs/配置/草稿仍保留。14:42 的首次 pull 在 cd 即失败，不能计作 pull。
+
+按原 blob:none、单 main、稀疏工作树重建，两库采用256提交历史，没有使用depth1。Git对象、工作树均在 /dev/shm；原持久元数据和所有草稿均保留。共享工作盘耗尽引发私库 index.lock 和随后公开 ref.lock 写失败；这些尝试不登记成功。旧可重建 index 精确移至临时空间，字节与SHA已核；最终把两库活动 Git 元数据完整复制到 /dev/shm，再实际 pull --rebase 成功。没有删其他会话文件、没有在本地执行数学代码、没有将凭据写入配置或文件。
+
+第一次两库完整成功：公开 2026-11-29 14:53:03 UTC/main 4f3f76f19ae94089e63dae8b9ba04980dae3e81b；私库14:53:10 UTC/main 8a2cd9b843682a141ea566dbbeda788acdd5193b。四 README 与已读 blob 相同，差异为空，QUEUE 原认领保持。该点关闭此前每小时实际 pull 的客观缺口；之前API快照仍不计作pull。随后每次结论继续实际两库pull，最新已读提交见HANDOFF。
+
+当前工作树 /dev/shm/rank2-public-worktree-20261129-1444、/dev/shm/rank2-private-worktree-20261129-1444；活动gitdir分别 /dev/shm/rank2-public-git-20261129-1452、/dev/shm/rank2-private-git-20261129-1452；objects分别 /dev/shm/rank2-public-objects-20261129-1444、/dev/shm/rank2-private-objects-20261129-1444。根工作区的 math-research-public、math-research 符号链接指向上述工作树。GIT_INDEX_FILE 分库明确指向 /dev/shm/rank2-public-index-20261129-1444、/dev/shm/rank2-private-index-20261129-1444，以免满盘再阻断引用更新。实际pull见证暂存 /dev/shm/rank2-latest-read-20261129-1452.json，并在可写时更新 checkpoints/rank2-latest-read.json。
+
+旧持久草稿 R295§57、R1078§§38–40 尚须按原哈希逐字取回再发布，不能依据登记号假装已经提交。API期已推正文保在 main；不重新发布。活动临时 Git 若再次丢失，直接从已推 main 按同样部分克隆恢复，未推证明仍须保留持久草稿或原 blob/session 文本。
+
+14:57 UTC 执行器再次断连，创建后续提交进程被执行服务拒绝（transport disconnected/recovery timed out）。根立即经API读取main和本题正文确认尚无§13推送，继续依README8小文本备用通道；最新已证实际pull仍是上述14:53两条，未用API更新时间冒充。恢复后先检查可能残留的工作树修改，再实际两库pull和README差异。若先前提交进程有任何残留，按远端已推正文逐字核对，不重复提交。

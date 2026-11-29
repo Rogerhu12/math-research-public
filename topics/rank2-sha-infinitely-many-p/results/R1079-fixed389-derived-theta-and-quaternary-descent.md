@@ -370,3 +370,35 @@ $
 首先取 $q_1$ 检测 $z_\psi(1)^-$；有限–横向换型说明 $z_\psi(q_1)^+\ne0$。再取 $q_2$ 检测这个正分量，得 $z_\psi(M)^-\ne0$，$M=q_1q_2$。依此前次序选分裂 $r_0=N\beta$ 和其他惯性 $h^2$ 合同。最后选择负 admissible 的 $\ell$，使 $s_\ell=s$。两个非零负类 $z_\psi(1)^-,z_\psi(M)^-$ 的有限定位可同时指定为非零：在共同 Kummer 核的像上，每个选定非零 $k_0$-坐标的零条件是一真仿射超平面，两个此类集合不能覆盖 $p>2$ 的向量空间；不需假定两类线性独立。在 $\ell$ 处正分量的定位自动为零。Zhang §4.2 (4.9) 对导子 $M$ 的每个原 CM 点适用，在同一 $H_\ell$ 完成上逐项施 $D_{q_1}D_{q_2}$ 并取两父之差，就得本段开头的第二个单位。原坏对无权两父的和给零，仍需单独打破这一正槽；不能由两父差的单位推出其和非零。
 
 出处复核：Howard, *The Heegner point Kolyvagin system*, Compositio Math. 140 (2004), Proposition 1.7.4，pp. 1457–1458，给同一实际分子；原文 https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1BF8414258216C1575963BBDA814CB2F/S0010437X04000569a.pdf/the-heegner-point-kolyvagin-system.pdf 。此处使用的是上述逐点范数与约化计算在真实 Shimura 商的实现，不将 Howard 的经典全分裂 Heegner 全局假设直接套到 389 惰性场。Zhang 同文 §4.2 (4.9)、§8.1 (8.1) 给对应的原不定 Shimura 局部图；https://math.mit.edu/~wz2113/math/online/Kconj.pdf 。
+
+## 13. 有符号的两个 Kolyvagin 导数在原判别式 389 上非零
+
+令 $E=389{\rm a}1$，$K=\mathbf Q(\sqrt{-15})$，$H=\mathbf Q(\sqrt{-3},\sqrt5)$，$s$ 为通常的复共轭。取充分大的原普通素 $p$，$V=E[p]$，$V_-=V\otimes\chi_{-3}$。Cremona 3501b1 的秩零代数中央值为 $L(E^{-3},1)/\Omega_{\mathrm{Cremona}}=2$。由解析秩零的 Gross–Zagier–Kolyvagin 秩与有限性定理，避开有限多个 $p$ 后，$S=\mathrm{Sel}_p(E^{-3}/\mathbf Q)=0$。以下所有导数只取模 $p$。
+
+在上一节指定 $s_r=s$ 的一处负 admissible 素数 $r$ 作不定的 $389r$ 升层。沿用该节在真实剩余商上构造的 $z_\psi(n)$。两个父点之差在 $\mathrm{Gal}(H/K)$ 下为负，故其 $s$-负分量属于 $\chi_{-3}$，正分量属于 $\chi_5$。在 $n>1$ 时，父标签换代表的平移由 $(\sigma_q-1)D_q=q+1-N_q$ 在模 $p$ 消去，故这个分解同样成立。由 $P_\psi(\phi_{389})\ne0$ 与 (4.10)，$z_\psi(1)^-\ne0$。取 $q_1$ 的 Frobenius 依前节为固定角根域上的复共轭并检出其有限定位，得到 $z_\psi(q_1)^+\ne0$。
+
+在任一这样的 $q$，$V_-$ 的未分歧 Frobenius 有相异特征值 $1,-1$，$q=-1\bmod p$。$H^1(\mathbf Q_q,V_-)$ 为二维，未分歧直线 $F$ 及从 $K_q$ 上真环类惯性线下降的横向直线 $T$ 互补。这里的下降取相应的二次特征，并使用 $2$ 可逆。两线各向同性。对 $F$，杯积因子化过未分歧商。对 $T$，取 $\mathbf Q_q$ 剩余 Frobenius 的半单特征分解；横向代表在 $K_q$ 上取值于原表示的一个特征直线，Weil 配对在该直线上为零，而次数二限制在标量 $H^2$ 上单射。由非退化局部 Tate 对偶，得到一个分裂对称双曲平面。在奇特征上其各向同性直线恰为 $F,T$。
+
+在 $q_1$ 放松 $S$ 并保留所有其他原局部条件。Poitou–Tate 的局部条件差正合列及 $S=S^\perp=0$ 给放松群到 $H^1/F$ 的同构。其当地像各向同性，因为全域互反及每个其他有限条件均自正交。因此像是 $T$。把 $q_1$ 的有限条件换成横向条件的 $S(q_1)$ 为一维，取非零 $u$。现在选择 $q_2$ 同时检出 $u$ 与 $z_\psi(q_1)^+$ 的有限定位。限制到 $H$ 后，$u$ 为 $s$-负而后一类为 $s$-正。前节的 Sah 与双超平面论证在同一个有限正规扩张上给此次 Frobenius，并保持两个角根条件。可对后一类先选一个非零的真实剩余域坐标。两个指令都只要求非零，毋须相互独立。有限–横向关系给 $z_\psi(q_1q_2)^-\ne0$。
+
+只在 $q_2$ 放松 $S(q_1)$ 时，整个当地像仍各向同性，并且已经包含 $u$ 给出的 $F$。故当地像等于 $F$，而 $S(q_1)$ 的 $q_2$ 严格子群为零。改用 $T$ 后的 $S(q_1q_2)$ 遂为零。
+
+若 $z_\psi(q_1q_2)^-$ 在 $r$ 的奇异投影为零，它在原良约化 $r$ 处满足未分歧有限条件。在 $q_1,q_2$ 两处满足真实横向条件；这是环类惯性导出点的局部条件（Zhang §8.1，逐父同一惯性扩张，见前节的点级公式）。其余各处满足原有限条件：在 $p$ 上有限平坦由 Zhang Theorem 5.2 的有限平坦模型给出，在 $389$ 上原剩余表示分歧，局部条件为该表示规定的未分歧条件；在其余良处有未分歧扩张的有限条件。$3,5$ 与 $\chi_{-3}$ 的下降也无例外：良约化时 $p\ne v$ 的有限条件为未分歧，扩域次数整除 $4$ 的限制与余限制在 $p$ 上分裂，若惯性上某 cocycle 的限制无类则原惯性类也为零；扭曲在 $3$ 加性约化，$p>3$ 的本地 $H^1$ 本来为零。$H$ 中新 $p$ 处均未分歧；有限平坦的无分歧下降同样保持。对非零的剩余域坐标取 $\mathrm{Gal}_\mathbf Q$ 等变 $k_0$-线性投影，便得 $S(q_1q_2)$ 中的非零元，矛盾。因此原 $r$ 的奇异定位非零。该分解群就是 $\langle s\rangle$，正部分当地恒零。
+
+最后 $K[q_1q_2]/K$ 在 $(r)$ 全裂，故 Zhang §4.2 的 (4.10) 可在固定 $r$ 完成逐项施于每个母点；$D_{q_1}D_{q_2}$ 与两父差均交换。我们得到原判别式 $389$ 的本征函数上的确切结论
+$$
+ H_0(\phi_{389})-H_1(\phi_{389})\ne0 \pmod p .
+$$
+对几乎所有原普通 $p$ 均可作这样的 $q_1,q_2$，并保留前稿固定 Kummer 角的 Frobenius 指令。若通常全 $\Sha(E/\mathbf Q)[p^\infty]$ 无限，原无权和 $H_0+H_1$ 仍为零。因而此时固定层的两个单父读数均为单位且互为相反数。属差与无权和的区分在固定层依然存在。
+
+主要原典为 Wei Zhang, *Selmer groups and the indivisibility of Heegner points*, §4.2 (4.10), Theorem 5.2, §8.1, https://math.mit.edu/~wz2113/math/online/Kconj.pdf ，以及 Benjamin Howard, *The Heegner point Kolyvagin system*, Prop. 1.7.4，https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1BF8414258216C1575963BBDA814CB2F/S0010437X04000569a.pdf/the-heegner-point-kolyvagin-system.pdf 。
+
+更精确地，将 $u$ 与 $z_\psi(1)^-$ 作全局 Tate 配对。除 $r,q_1$ 外的局部项均零，在 $q_1$ 是一非零有限向量与非零横向向量的积，故 $u$ 在 $r$ 的有限局部值非零。选定这个 $u$ 和局部对应单位，在每一允许的 $q_2$ 将 $u$ 与 $z_\psi(q_1q_2)^-$ 作同一个全局配对。$q_1$ 两边均横向，其项为零。若用 $\mathrm{fs}_{q_2}$ 表示原惯性生成元与 $F-a_{q_2}$ 给出的有限–横向传送（连同 $\chi_5\to\chi_{-3}$ 的当地型变化），便得到
+$$
+ \langle \operatorname{loc}_r u,\,
+       \operatorname{sing}_r z_\psi(q_1q_2)^-\rangle_r
+   =-\langle\operatorname{loc}_{q_2}u,\,
+                   \mathrm{fs}_{q_2}(\operatorname{loc}_{q_2}z_\psi(q_1)^+)
+            \rangle_{q_2}.
+$$
+式左边由 (4.10) 是固定非零单位乘原 $H_0-H_1$；涉及 $k'$ 时固定任一非零坐标并经双线性延标。右边是两条原未分歧评价经规范局部配对后的乘积。在 $\chi_5$ 扭，$r$ 处 $H^1=0$，其余除 $q_1$ 外均为原有限条件。由 $E^{(5)}$ 的秩零中央值与同一横向替换，$z_\psi(q_1)^+$ 位于一条定义在 $k_0$ 上的一维非零改 Selmer 线中。因而其系数域向量只是固定 $k'$ 标量乘原线生成元。相应 $k_0$ 的两条 Kummer 限制落在 $V\otimes\chi_{-3}$ 与 $V\otimes\chi_5$，它们作为 $\mathrm{Gal}(L/\mathbf Q)$ 模不可同构：在 $\mathrm{SL}_2$ 上的互换必为标量，而 $\chi_{-15}$ 在满像域的行列式域外还有独立作用（$p$ 与 $15$ 互素）。共同核像对两个单模都满，故为直和。可在同一个允许的 Frobenius 陪集中分别指定右边两个真有限评价。在不同 $q_2$ 之间比较数值时须同时固定当地惯性发生元与 Tate 定向；非零、零及每个 $q_2$ 上的上述等式不依这些单位。

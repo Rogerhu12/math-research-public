@@ -169,3 +169,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1078 §48：原双源同点全张量的非零与偏移
 
 **已证明。** 完整4p²同点迹的两对立研究位首格及实际étale范数给非零；全二点与两轴转置准确成为原两个匹配native源。真c反型Kummer读者在同一反射辅助素使数值乘积非零；显式i/j与j/i表说明贡献全在同轴偏移，零中心仍零，且数值乘积不是单位Hilbert杯。 [完整证明](../results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。
+
+### R1079 §13：有符号双导数在原判别式389上非零
+
+**已证明。** 由两个秩零二次扭的通常 Selmer、真实横向线与全局配对，双q属差的单位直接落到固定 φ389；其精确读数为两条原 Kummer 评价的乘积。原坏只杀无权和，尚不能由此推出主目标。 [完整证明](../results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。
