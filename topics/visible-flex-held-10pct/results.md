@@ -289,3 +289,5 @@ R86 后续实际入口：[当前CLI修复与真实完整构造器](notes/2026-11
 [完整证明](results/R94-binary64-core-window-period-budget.md)。实际Q(.675)/Q(.3)给J*=33/20+7/90071992547409920，不能直接冒原有理窗；复用R91已证更强π下界后仍严格β*<897/314，A≤8/9下全λ核心[1/2,3723/314)保持。真实配置/原窗口/证书源全SHA绑定，Fraction源真exit0；仅付参数舍入，未付有限Gauss、最终支持系数或全图。
 
 - [R109：真实M48核的短窗精确换参与原主模保持](results/R109-exact-short-window-warm-reparametrization.md)：全部原物理支持系数的逐格区间积分，严格正母曲率及主模两端符号，保证同q且同准确几何核心；有限截断BVP仍需实际验收。
+
+- [R110：同一材料线性时间弦的首段证书与真实短窗圆柱预算](results/R110-first-time-slab-metric-curvature-and-reach.md)：由端点Jacobian和诱导联络差直接控制全时metric/曲率/支持/reach，首段覆盖全等分网格；真实短核区域五层有理预算及历史完整族的充分大N余量。

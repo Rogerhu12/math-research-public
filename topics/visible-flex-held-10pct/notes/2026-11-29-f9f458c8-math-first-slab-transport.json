@@ -1,0 +1,141 @@
+{
+  "fixed_phase": "61/100",
+  "source_run_sha256": "ab28328112d247e8832ef16cf457609492e6898f6212b25d522bd44342bd56c4",
+  "actual_R107_seed_core_curvature_upper": "2.994675671541",
+  "short_regional_chord_bounds": [
+    {
+      "N": 256,
+      "piece": "R107_seed_cylinder",
+      "metric_upper": "0.000008833808",
+      "support_lower": "0.594893007247",
+      "principal_curvature_upper": "2.994702126163",
+      "metric_1e_minus_6": false
+    },
+    {
+      "N": 256,
+      "piece": "R67_canonical_cap_under_R67_height",
+      "metric_upper": "0.000000354863",
+      "support_lower": "0.099699982310",
+      "principal_curvature_upper": "0.025200008943",
+      "metric_1e_minus_6": true
+    },
+    {
+      "N": 256,
+      "piece": "R58_unperturbed_inner_if_same_placement",
+      "metric_upper": "0.000000354863",
+      "support_lower": "0.086999984563",
+      "principal_curvature_upper": "8.000002838899",
+      "metric_1e_minus_6": true
+    },
+    {
+      "N": 512,
+      "piece": "R107_seed_cylinder",
+      "metric_upper": "0.000002208452",
+      "support_lower": "0.597446503623",
+      "principal_curvature_upper": "2.994682285153",
+      "metric_1e_minus_6": false
+    },
+    {
+      "N": 512,
+      "piece": "R67_canonical_cap_under_R67_height",
+      "metric_upper": "0.000000088716",
+      "support_lower": "0.099699995577",
+      "principal_curvature_upper": "0.025200002236",
+      "metric_1e_minus_6": true
+    },
+    {
+      "N": 512,
+      "piece": "R58_unperturbed_inner_if_same_placement",
+      "metric_upper": "0.000000088716",
+      "support_lower": "0.086999996140",
+      "principal_curvature_upper": "8.000000709725",
+      "metric_1e_minus_6": true
+    },
+    {
+      "N": 1024,
+      "piece": "R107_seed_cylinder",
+      "metric_upper": "0.000000552113",
+      "support_lower": "0.598723251811",
+      "principal_curvature_upper": "2.994677324941",
+      "metric_1e_minus_6": true
+    },
+    {
+      "N": 1024,
+      "piece": "R67_canonical_cap_under_R67_height",
+      "metric_upper": "0.000000022179",
+      "support_lower": "0.099699998894",
+      "principal_curvature_upper": "0.025200000559",
+      "metric_1e_minus_6": true
+    },
+    {
+      "N": 1024,
+      "piece": "R58_unperturbed_inner_if_same_placement",
+      "metric_upper": "0.000000022179",
+      "support_lower": "0.086999999035",
+      "principal_curvature_upper": "8.000000177432",
+      "metric_1e_minus_6": true
+    },
+    {
+      "N": 2048,
+      "piece": "R107_seed_cylinder",
+      "metric_upper": "0.000000138029",
+      "support_lower": "0.599361625905",
+      "principal_curvature_upper": "2.994676084891",
+      "metric_1e_minus_6": true
+    },
+    {
+      "N": 2048,
+      "piece": "R67_canonical_cap_under_R67_height",
+      "metric_upper": "0.000000005545",
+      "support_lower": "0.099699999723",
+      "principal_curvature_upper": "0.025200000140",
+      "metric_1e_minus_6": true
+    },
+    {
+      "N": 2048,
+      "piece": "R58_unperturbed_inner_if_same_placement",
+      "metric_upper": "0.000000005545",
+      "support_lower": "0.086999999758",
+      "principal_curvature_upper": "8.000000044358",
+      "metric_1e_minus_6": true
+    },
+    {
+      "N": 4096,
+      "piece": "R107_seed_cylinder",
+      "metric_upper": "0.000000034508",
+      "support_lower": "0.599680812952",
+      "principal_curvature_upper": "2.994675774879",
+      "metric_1e_minus_6": true
+    },
+    {
+      "N": 4096,
+      "piece": "R67_canonical_cap_under_R67_height",
+      "metric_upper": "0.000000001387",
+      "support_lower": "0.099699999930",
+      "principal_curvature_upper": "0.025200000035",
+      "metric_1e_minus_6": true
+    },
+    {
+      "N": 4096,
+      "piece": "R58_unperturbed_inner_if_same_placement",
+      "metric_upper": "0.000000001387",
+      "support_lower": "0.086999999939",
+      "principal_curvature_upper": "8.000000011090",
+      "metric_1e_minus_6": true
+    }
+  ],
+  "design_diameter_upper": "67251/25000",
+  "required_reach": "201753/2500000",
+  "maximum_focal_curvature_at_design_D": "12.391389471284",
+  "historical_R82_R90_sufficient_d": "1/10000",
+  "historical_R82_R90_sufficient_s": "1",
+  "historical_large_N_geometry": {
+    "metric_upper": "0.000000999629",
+    "support_lower": "0.639915642118",
+    "principal_curvature_upper": "12.300025030776",
+    "metric_1e_minus_6": true
+  },
+  "historical_large_N_reach_over_D_lower": "0.034074035020",
+  "short_prefix_or_perturbed_tail_certified": false,
+  "concrete_whole_time_N_certified": false
+}
