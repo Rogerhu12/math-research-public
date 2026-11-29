@@ -250,3 +250,7 @@
 ## Run71：一个冻结高度/真实初始g0与完整非对称双帽闭球
 
 [完整任务](../notes/2026-11-29-run71-finite-darboux-and-real-two-cap-spheres.md)保9科学源参、原R780完整已付输入、三族18stage、同一有限场三发展精度及三69相/7真球网。sinθ=.22，最终E/高度/材料标签冻结后只精化实际发展；primary为真实F0 Gram。R817明确该试空间仅正容差搜索，原R680的旧held/reach不授此场，有限凸壳/直径不冒连续δE。23858B/9a382完整包与原22226B请求公开，全部新raw只留本runner。
+
+## Run60：四家完整双口闭球60原报告自然终态
+
+[完整3647B解释](../notes/2026-11-29-run60-entire-dual-port-sphere-terminal.md)保原run46199512333/1、四PID2633–2636自然0及全三层13相。最细实际Gram356979.68/979451.958/392447.096/1254826.61，材料弦超额和巨曲率亦失败。原40624B/cf863终index含全科学源/60整报告身份、481原件inventory及真读ledger；raw只留runner，不重跑、不借较大held授共同g。H同时纠正65原族为retained/joint，plain/prebent只属68/70。
