@@ -1,49 +1,49 @@
 # 交接：可见且有厚度的闭曲面等距弯曲
 
-会话 **Astra-visible-flex-3f95e8ce-20261129**，**进行中**；2026-11-29接手2ecf（课题最后a0cca94ef / 11-28 21:42:15 UTC）。私QUEUE已按本会话认领，原提交18f92d18cb489ea34b7b8ee0de678cbb3538e5d2，最近各次pull仍保留。按作者要求持续到题README真正全部完成；不以阶段报告、有限采样、局部完成或困难结束。
+会话 **Astra-visible-flex-3f95e8ce-20261129**，**进行中**。接手2ecf课题最后 a0cca94ef / 2026-11-28 21:42:15 UTC。私QUEUE认领提交18f92d18cb489ea34b7b8ee0de678cbb3538e5d2仍保留。按作者要求持续至全部完成，不停在阶段报告，不以时长、困难或现输入失败结束。
 
-## 当前完成与真实缺口
+## 当前真实状态与完成条件
 
-同一连通闭C²族须有有内固定H、diamH/D≥.2、held/D≥.05、含反射δE>0、全时非局部reach/D≥.03；全部材料/相位对同一g相对Gram≤1e−6，并在固定几何/g/幅度/相位下真精化。继续强目标held/D≥.2、δE/D≥.05。**完整强几何已成，度量尚未达到；原R262实场也仍待当前CI返回。** 数值解与无限维准确等距极限始终分开表述。
+同一连通闭C²族，有内固定H及diamH/D≥.2、held/D≥.05、含反射δE>0、全时非局部reach/D≥.03；全材料/全相位对同一g相对Gram≤1e−6，固定度量/参数/相位的真实加密至容差。继续强目标held/D≥.2和δE/D≥.05。
 
-### 完整R327强族
+**R342已从原源码逐字恢复R262原场及三真STL，并产生有自身全域证的物理h488后继。完整强变化闭族已有几何证明，共同度量仍未达1e−6。** 不把有限数值证据说成无限维准确C²等距极限。
 
-母带是真R327材料曲率.617、半高.350、相位0≤η≤1.035及原两实体臂。完整上外部依次为实际6144连接、升高桥、均值高1.55的R329原M15整∞尾/宏环/平盘，下侧镜射；真两jet按R330有理27/20末口及右Hermite微修正接合。核心身份：
+## 同一完整R327强闭族
 
-- 6144实际场 **acd211cb7d54fd40a1237e1271481f502db052852b727b30f79ac382c28052fd**；[R334](results/R334-actual-finite-6144-collars-and-arms-full-reach.md)付全部3073谱、256径片的自身几何；[R339](results/R339-actual-finite-collar-full-continuous-Gram.md)另对同场4194304闭盒付连续全圈/全相位Gram<1.030e−7。原曲线是真解析定义，不是Cheb观察值。
-- h12固定参考 **fda33efc09ee618d99e9f6aecde3289344d720e0d015d1bb0288bbd50f9b7bb7**；h24桥 **34ed75bd1bc650377de8a2d646637a17e6217adc627c74fd03cf5ae4b8cfc859**；真打印M15口 **648b98fba148a52242d23a42d2fd5179c25f5287e8e35c45e3f282e130bfea65**。[R336](results/R336-closed-R327-raised-bridge-full-reach.md)用362496盒及整个闭母面的有序法偏置证明完整闭族reach≥.115，再付真双臂非局部球。
-- 局部s60/M42 **c22f9b8eef3a729bf8ccbc9e3b5acedb21eb0d621483b57b19572aa47259b7a2**；[R338](results/R338-actual-refined-c22f-closed-full-reach.md)给其自身692114成功叶、完整reach≥.115，不借h24几何。[三帧STL](notes/2026-11-29-3f95-r338-three-closed-stl.md)各4023284B、Euler2、3601持稳顶点逐字同；无限盘显示近似明确，非R262帧。
+真实材料曲率.617、中央半高.350、相位0≤η≤1.035和原两实体臂。上侧为R334实际有限连接、真实升高桥、均值高度1.55的R329原M15完整无限填盘；下侧镜射。真两jet依R330准确27/20右口及微Hermite修正匹配。
 
-**共同g***一次固定为h12在181个固定角的E/G均值+2⁻⁶⁰、F=0，两端宽10⁻⁴内与真实外块芽作**算术**光滑凸接合；全局C¹正定。所有正式独立网读数都用这一同g*。旧优化器仅在窄窗用对数凸接合作代理，后续已改同算术目标，不能说旧优化目标每点逐字相同。全圆615×1447同网五层峰 .00316478→.00125025→.00074788→.00055884→.00047065，见[五层](notes/2026-11-29-3f95-strong-global-metric-h155-five-levels.md)。
+- 有限6144场 **acd211cb7d54fd40a1237e1271481f502db052852b727b30f79ac382c28052fd**：[R334](results/R334-actual-finite-6144-collars-and-arms-full-reach.md)付完整3073谱/256径片几何；[R339](results/R339-actual-finite-collar-full-continuous-Gram.md)付4194304闭盒、全圈全相位Gram<1.030e−7。
+- 固定h12目标源 **fda33efc09ee618d99e9f6aecde3289344d720e0d015d1bb0288bbd50f9b7bb7**；h24位置 **34ed75bd1bc650377de8a2d646637a17e6217adc627c74fd03cf5ae4b8cfc859**；原M15打印口 **648b98fba148a52242d23a42d2fd5179c25f5287e8e35c45e3f282e130bfea65**。[R336](results/R336-closed-R327-raised-bridge-full-reach.md)通过362496闭盒和整个闭母面的有序法偏置，付全时reach≥.115及真双臂非局部球。
+- s60/M42实际 **c22f9b8eef3a729bf8ccbc9e3b5acedb21eb0d621483b57b19572aa47259b7a2**：[R338](results/R338-actual-refined-c22f-closed-full-reach.md)自身692114成功叶、完整reach≥.115。[三帧STL](notes/2026-11-29-3f95-r338-three-closed-stl.md)各4023284B/Euler2/3601持稳顶点；Node误触入口已修，独立重新生成三文件逐字相同，当前mesh源7fefbe0f…；无限盘显示近似仍明确。
 
-后继[小XYZ与残差谱](notes/2026-11-29-3f95-strong-new-xyz-global-metric-spectrum.md)：e599实际峰.000427421；M60独立回升未取。主低模k9/6/0/15仍占62.68%，高频不能单独解主峰。[7b70](notes/2026-11-29-3f95-strong-conditioned-closed-physical-field.md)同g峰.000418293且自身全闭reach≥.115。[两重叠位置](notes/2026-11-29-3f95-strong-overlapping-two-closed-bridges.md)：7b70+e34c放开人工.36夹持，峰.000360373、完整reach≥.115；73c8+e298峰.000346210，实际κ8.707原.115墙不适用，但新实证全闭reach≥.113。
+共同g*固定为h12在181个固定半扇中点的E/G算术均值+2⁻⁶⁰，F=0，两端10⁻⁴宽内算术平滑接真实外块芽。所有发表比较均用同一g*；旧优化曾在端窗用对数代理，不能混称逐点相同。五层同网峰.00316478→.00125025→.00074788→.00055884→.00047065。后继7b70自身全闭reach≥.115；7b70+e34c跨旧.36夹持峰.000360373，另有自身完整法管。73c8+e298峰.000346210；cb4c/99958进一步.000334574/.000332383，各自完整重新付reach≥.113，见[实际下降记录](notes/2026-11-29-3f95-strong-signed-and-normal-closed-refinements.md)。
 
-[R340](results/R340-complete-initial-diameter-and-relative-thickness-budget.md)收紧**整个初相**D≤3.759：原全部两臂<3.758603、非臂对<3.474、混合<3.590。于是完整新场若满足其明确支撑/曲率/大小/真缝条件，r=.113仍给reach/D>.0300611、held/D>.20573、δE/D>.06079、diamH/D>.38828；可用κ<8.845。不把预算自动归给未验新位置。新双有符号与实际法向改形[cb4c/99958](notes/2026-11-29-3f95-strong-signed-and-normal-closed-refinements.md)自身全闭reach≥.113；固定g*独立峰分别.000334574/.000332383，未达标。当前trueXYZ继续入口局部/宽窗多峰；根接手实际算术g*全桥连续界，紧真γ/T/Tu表已完成，先缩全域界再追1e−6。新XYZ均另付几何，不偷换旧证。
+[R340](results/R340-complete-initial-diameter-and-relative-thickness-budget.md)由原整个两臂直径<3.758603和真实非臂/混合界给整初相D≤3.759；在其明确条件下r=.113仍有reach/D>.0300611，held/D>.20573、δE/D>.06079、diamH/D>.38828，可用曲率墙8.845。新场必须自己验证全部条件。
 
-### 新实际输入支线
+根已算7b70+e34c全桥连续粗界.00079952261，8192全圈点架/完整3073谱、102公共径片、2946462成功叶。**R344待登记：独立审读指出径向指数范围的中间乘加需逐步向外扩张，必须修后重新算，当前回执不作最终证书。** 源在root-dev/3f95_strong_fft_bridge_gram.py；后继候选不能借该场证。
 
-[R330](results/R330-exact-physical-two-jet-gluing-of-actual-short-tail.md)已给真实W040有限场到原M9整∞盘的准确两jet；R331付两套精确有边母带/双臂/双连接reach≥.115，R332付原M9/M15完整填盘reach>.1329。R333把同W040精确连接延至.22并付完整有边法管；R335保M9整盘、双脉冲延到r1.04、真实m3约−1.30e−5，连续Gram<7.759e−8、整盘reach>.1329；不能免桥账。
+## 正在推进的两个新真实入口
 
-[R337](results/R337-exact-three-sector-disk-optimal-reach.md)的三扇区平台转角平盘准确同Euclidean g，独立盘强比例与最小reach=233/1480均已证；两个真实开放芽可接W040形成[强闭嵌入](notes/2026-11-29-3f95-short-closed-plateau-join.md)，但该桥共同g和定量reach未付。[R341](results/R341-exact-noncylindrical-belt-and-complete-rigid-arm-donors.md)已付非柱形精确等距母带：保持原A*及完整实体臂刚架、扩常圆弧至法角.585、f=1+s⁴/100从s=0起，全部二维肩足迹和有限传播给真实全时reach≥.115；根与另一代理分别严核，继续真实6jets接原R262内部非圆纬圈。先前W040 stream18→36固定g .001449→.000916及54后继近.00090未达标，不串不同设计的误差。
+**R343预留长负K袖。** 保持R334原quartic真实末口，追加长度.3936，f″从3.072按尺度.015降向.6，准确固定公式在[新袖记录](notes/2026-11-29-3f95-strong-long-negative-true-sleeve.md)。同g的768/64→1536/128→3072/256→6144/512真位置峰2.83078e−4→1.67479e−6→6.01327e−9→4.88871e−10。6144初三jet谱逐字同acd211末行a12c05c1…；新末两结ca48686c…，完整513×3×3073×3流03d71995…可重生。圆比较特征总距离严格在[.82950623829,.82958895366]，超过原.790平台；不据此断言真实混合或闭合。新μ下降，原w±正μ′最大原理不能自动套用。根付实际全域几何，strong代理付低内存全Gram并接真实M15。新H1.55/L.94桥初种的样本几何有余量，非连续证。
 
-## R262原对象、重建与仍在运行的唯一CI
+[R341](results/R341-exact-noncylindrical-belt-and-complete-rigid-arm-donors.md)保原A*和整个真实两臂，常圆弧扩至法角.585，f=1+s⁴/100从中央开始弯曲；有限传播覆盖完整二维刚肩，准确全时有边reach≥.115。short代理继续与原R262真实内部coast六jet匹配。**R345预留**[真实.17平coast出口](notes/2026-11-29-3f95-short-descending-curvature-coast.md)：加速后用h±=b±μq的下降μ方程接正长可展开口；根还需核其完整端正则性/曲率/法管，不先归给闭面。
 
-[R262](results/R262-original-G12-complete-tolerance-and-base-numerical-solution.md)历史场 **5778bee4c19c6f878e2039876a9b250e940b7b4d0d9f949b1982bf6cebf5a5b8** 登记全域全时Gram<2e−9、reach/D>.03109937246、held/D>.05278309846、diamH/D>.935458、含反射δE>0。历史有限固定g精化已登记，未证明无限维C²准确极限。原三STL各4471284B、44714顶点/89424面、Euler2、3458固定点，身份/命令见[原组成](notes/2026-11-28-2ecf-complete-original-G12-base-numerical-composition.md)。
+R337准确平台转角盘的独立强比例与reach=233/1480已付；两个开放芽可接W040得到强闭嵌入，但桥共同g/定量reach未付。R333真W040袖延至.22、R335原M9双脉冲延至r1.04/Gram<7.759e−8/整盘reach>.1329都保留，不能免去真实闭桥账。
 
-历史恢复场 **e3e6640b2fa93677fc3a00334de300fcf1473a2799f7d4561cbe07e695f25d3a** 不同于5778，有自己的几何；旧全尾cross-Gram失败已实复现为gzip误名.json，同字节改.json.gz成功读，不当数学新结果。旧占位小field不是5778。本轮核回原prefix359d…/24原raw，原Fraction流完成4631+8554=13185查询、h488另52半径。两独立准确流的x87有效数值位相同而填充位不同；[规范归档](notes/2026-11-29-3f95-r262-original-cache-x87-padding.md)不能解释不同binary64求解场。
+## 已恢复的R262与本地交付
 
-只有 **Actions46258228511/job141331681792**（冻结源24731b16a）在算，12:50 UTC仍in_progress：原四更新、各自真实三STL/完整连续证，再做同g真实最坏单元h488后继及其三帧/证。原本机首步137退出，没有接受场；不另开重复非线性。入口3f95_r262_reconstruct.py、export_meshes.py、certify.py、ci.py；h488预配只在实际父场/最坏单元/配方身份吻合才复用。输出不同SHA按新场独立付容差/几何，不能借5778。
+[R342](results/R342-original-R262-byte-recovery-and-physical-h488.md)：原场 **5778bee4c19c6f878e2039876a9b250e940b7b4d0d9f949b1982bf6cebf5a5b8**、此前四接受场及三帧35ae84ff…/6d94e6f9…/e90790e3…在Actions46258228511/job141331681792（冻结源24731b16a）逐字重生。作业13:10 UTC真实成功。原R262按同字节沿用全域<2e−9、reach/D>.03109937246、held/D>.05278309846、diamH/D>.935458及含反射δE>0；本次另重算R252一般全域<9.964e−7，不冒重跑原强分块证。三帧各4471284B、44714顶点/89424面、Euler2、3458固定点。
 
-G12完整cache f36fdd62…持久，规范568d2e7d…；52新cache亦持久。h488旧全cache a6d51d4e…移/tmp，已从G12+52新增实重组并逐一核15成员、96058506B规范ZIP及**20dd5e7a5b22c734705e0d46798f8d9e29e2fbe21a757fc24ea8f1cab5648e9b**，不用重跑18552原跨度；新raw身份另列。W=0/X+C三参考STL只是[原网格参考](notes/2026-11-29-3f95-r262-original-mesh-reference.md)，不是5778，不继承其metric。
+真实span187物理二分h488新场 **8682515a518091d429fcd1b44bfdad5da802bc2fb3b77a9a7393a613db274dd0**，10758径联合独立峰5.43849e−10→4.97575e−10；自身全域上界9.963227003e−7、reach/D>.03110569、held/D>.05278308；三新STL亦实际生成。新一般全域上界略回升，不冒全域改善，不能借父<2e−9。全部六帧/五报告精确身份与命令在[重生记录](notes/2026-11-29-3f95-r262-actual-byte-replay-physical-h488.md)。根直接读过终态与科学日志。
 
-## 避免重复、规则与执行
+作业未存二进artifact；为提供可取文件，本地从保留准确cache低内存重播，不能从SHA反解场。13:25本地旧冷步SIGKILL、无接受场；r262代理正改同完整系统的一带低内存路径，先核小fixture再逐阶段核历史SHA。勿原样重开已知1.9GiB峰。原G12准确cache f36fdd62…及52新半径持久；h488可合并重组，规范20dd5e7a…已逐成员核过，不重算18552原跨度。e3e6640…和W=0帧均非5778，不混证。
 
-R298/R304/R307各自强几何但metric约.153/.85/.1654，后继.147775/.131014无继承reach。R308只排其保端同图钟，R324实际e3轴移旧界只适用于旧输入；R314/316/323/325/326尾端/修正障碍均保留，不将小固定Gram残差冒准确解。旧a294/M54长尾和全部旧端点见[接手H](notes/2026-11-29-3f95-handoff-at-takeover.md)、[截至R339](notes/2026-11-29-3f95-handoff-through-r339.md)、open/log与results。完成子问题立即接下一项。
+## 规则、存储与立即接续
 
-两库根授权/全部规矩、题README/H/open和相关log/notes已读；Hu2611.00534v1与Ghomi2019原文已核，沿既有文献记录，不拿定性存在替本题定量。当前三个规则blob仍为公共根99c5ad8d…、私根1cc6a185…、题e2318baa…；每次pull均核差异，有变只读差异并立刻遵从；历史读取提交在H各Git版本/归档。
+两个根授权/全部规矩、题README/H/open及相关log/notes已读；文献Hu2611.00534v1/Ghomi2019已核，不重做已登记结论。旧全部输入/失败见[接手H](notes/2026-11-29-3f95-handoff-at-takeover.md)、[截至R339](notes/2026-11-29-3f95-handoff-through-r339.md)、open/log/results。root独管H/open/log/results/编号；三个代理依根规矩使用gpt-6.2-astra/ultra，各管唯一源/notes。
 
-终端10:54、11:52、12:18 UTC三次重置，每次重新partial/sparse clone并pull两库。当前/tmp/visible-3f95/{public,private}，公共入口/workspace/scratch/3f95e8cefdcd/public；可重生大文件不入Git/Release/artifact。重要源、有限acd211及小接受场在/workspace/scratch/3f95e8cefdcd/{checkpoints,strong-dev/checkpoints}，其他可重算临时量随空间移/tmp；工作目录容量与RAM共享，采用流式<150MB消费者。原始场重生绑定历史源码，首局部步与随后7步命令已补完整。
+执行器10:54、11:52、12:18、13:26 UTC四次失联；/workspace耐久，/tmp与/home可能消失。恢复后重新partial/sparse clone两库main并literal pull，立即检查两根及题README差异。旧本地R342未推提交928525ff已被API正确正文取代，不重放该旧补丁。公开正确R342提交49396c62，独立科学稿2dd29a2e。
 
-root管共享H/open/log/results与正式编号；三个代理均按根规则显式gpt-6.2-astra/ultra，各管唯一源码/notes。只在终端真不可用时按根§8使用小文本接口；正常时终端提交。每结论一推，NFF即pull --rebase重推至成，不强推。H<10KB、每md<100KB、topic<200MB，无根LOG。
+重要原acd211、材料点表、R262准确cache在/workspace/scratch/3f95e8cefdcd/checkpoints；小接受场及源在strong-dev、r262-dev、root-dev。可重算大数组、网格、长回执不入Git/Release/Actions artifact。主机RAM共享，消费者分块，避免并发大RSS。每结论一推；NFF立即pull --rebase重推至成。H<10KB、每md<100KB、topic<200MB，无根LOG。只在终端真正不可用时按根§8用小文本API；13:29 UTC又核三个规则blob，均未变。
 
 <!-- 3f95-pulls --> 最新实际pull/rebase 2026-11-29 13:15:32 UTC；公开已读 b33e34e8f0e9074a02c12b4da2df95f5f7f8d53d；私已读 c33f6ca120bdf26bc6268220e93eb9c5ad2ba221。两个根和题README差异为空。
