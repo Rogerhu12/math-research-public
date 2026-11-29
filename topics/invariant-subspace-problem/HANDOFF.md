@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 21a610b4d10fba6836f498bec40b2334f5269f77（2026-11-28T23:59:15.707215+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** abed10bc2c0a1c2661cd773c410b6945db35a30d（2026-11-29T00:05:25.953790+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE本会话进行中已实际核验；最近真实pull为2026-11-28 23:50:24 UTC/d1cca0770386681191b24c386abbc458990bfa2d，根README diff无变。公私均部分克隆blob:none。
 - **执行环境：** 23:50 UTC本地恢复，旧进程均结束，回终端git；β0原72392B回执已只读找回且SHA2847完全一致，数学不重跑。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-Phi-H48-length-20160-2525-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-f-positive-first-input-2530-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -31,7 +31,7 @@
 - S0/Lt0全闭：615次QQ覆盖与全部退化面；9d0c真163.601秒/0，源/回执/旧失败保总定理与归档。
 - 一般LS保(Pf,Pt)非同时零、Δ0的Φ，四值二次/三一次、六投影/四Gram仅必要。自由f/t低NP/jet原身份已成、η余项全保；新9自由变量原N4三个ell缩放短式全返，6ms/359乘/9零差，无mean/W/Phi假设或逆。原失败保档。
 - Delta0/W对ell首项零整支(u=1/2,Q=2)已闭，W0可付u(Q+2)−2；W0整k=−1线已闭，末非约化域原D=0，可付k+1。原完整98/12次覆盖、整域返回及实测源3769e6d6/43393adf均在正文。
-- **W旧闭支/≤616824、b0≤23088保。** µ/Gram整、旧权/P02/D/σ/K3/U0/λ/dZ/t/f−u的1009unit已付，fu9a1f全九域原返保档。µ7a1f断言失败冻结，µ/G36/funit未付。新[A1零中心均值与六原仿射图](results/R150-appendix-unit211-W-b0-A1-zero-centered-original-means-and-six-polynomial-affine-chart.md)：真mean迫x=f+t/4，η/v/ξ三中心全保θ零；NP/b0与m旧单位恢复λ/T/t/ξ仿射f，六原次数1/2/2/2/3/3，未付头K_A=Phi Z+2κr0(J−Q)全留。f0首一S²/12列已刊，续新同S原minor。
+- **W旧闭支/≤616824、b0≤23088保。** µ/Gram整、旧权/P02/D/σ/K3/U0/λ/dZ/t/f−u的1009unit已付；fu9a1f全九域原返保档。µ7a1f断言失败冻结，µ/G36/funit未付。[A1零中心六原图](results/R150-appendix-unit211-W-b0-A1-zero-centered-original-means-and-six-polynomial-affine-chart.md)及其未付K_A全留。新[f正阶首次输入](notes/2026-11-29-unit211-W-b0-f-positive-pure-weight-head-twelve-columns-original-minors-8542-input.md)：71bf/31196B、SHA7d6f，纯权单位头−Q/δ²、首一S²/12列/36minor，固定(2,4)/(0,6)单投影，全1009原因子及同k六原返回。仅登记，未执行；120s/1GiB一次，μ/G36/S/H新头均不逆。
 - **Q=1−u整个原图已闭，全局付u+Q−1。** 全QQ/模根/三整域返回、准确源和冻结失败保总证及归档。
 - **旧D≠0值图等权b=c全闭，仅该图付ell−u；W另付k+2/Q−2。** 824次覆盖及末m半QQ单位保总定理/归档，旧600秒门不重放。
 
