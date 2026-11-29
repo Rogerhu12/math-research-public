@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜degree2第一原均值因子Δ1整零面闭。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-n-Z-plus-delta-T-plus-four-a-square-exclusion.md)：完整mean付款所有条件分母，真实外围三次返首一H3，真实邻点差返七次整数P；显示mod3余式及两步Euclid，最高次数保留后给QQ普通单位。全部代数根与厚度同排，未宣整个degree2为空。
+
 - **2026-11-29｜degree2第二原均值因子Δ2整零面闭。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-n-Z-plus-two-delta-T-plus-four-a-square-exclusion.md)：四mean误差精确运输，保a两号；四个真三次节点偏导含零点γ³项，显式−1536组合保全厚度返一次Qy，最终完整和式返2γ³。只排Δ2，未把条件参数化外推裸n4α面。
 
 - **2026-11-29｜特殊Z、活动简单零根的整个五坐标分歧关联为空。** [完整证明](results/R150-appendix-unit211-Z-zero-infinity-active-zero-root-entire-five-coordinate-cusp-exclusion.md)：原五行split核付κ，真实支撑定位式保A²厚度；各精确面由旧A整证、原jet及两完整K余式/判别式普通单位闭合，再乘回。无需pa2；节点型及原U图外保留。
