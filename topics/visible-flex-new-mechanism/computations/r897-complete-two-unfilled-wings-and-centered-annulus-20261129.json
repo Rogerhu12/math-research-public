@@ -1,0 +1,103 @@
+{
+  "world_id": "R897-centered-cone-complete-two-wing-and-hard-ends-v1",
+  "seconds": 2350,
+  "levels": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "iterations": [
+    2,
+    2,
+    3
+  ],
+  "work": [
+    [
+      6,
+      18
+    ],
+    [
+      8,
+      24
+    ],
+    [
+      10,
+      30
+    ]
+  ],
+  "independent": [
+    [
+      8,
+      24
+    ],
+    [
+      10,
+      32
+    ],
+    [
+      13,
+      40
+    ]
+  ],
+  "donors": 23,
+  "cut_angles": [
+    5,
+    8
+  ],
+  "return_orders": [
+    11,
+    17
+  ],
+  "periodic_cells": 96,
+  "certified_panels": 192,
+  "certified_sectors": 12,
+  "certificate_point_angles": 8,
+  "first_certificate_seconds": 110,
+  "last_design_level": 1,
+  "freeze_eta": 0.0001,
+  "geometry_slack": 0.00015,
+  "tolerance": 0.0015,
+  "column_step": 0.000003,
+  "check_step": 0.000006,
+  "seeds": [
+    89771,
+    89783
+  ],
+  "dampings": [
+    0.002,
+    0.012,
+    0.075
+  ],
+  "rates": [
+    1,
+    0.5,
+    0.25,
+    0.125
+  ],
+  "trust": [
+    0.09,
+    0.075,
+    0.055
+  ],
+  "weights": {
+    "geometry": 2,
+    "paths": 1.5,
+    "cut": 0.55
+  },
+  "phases": [
+    0,
+    0.7853981633974483,
+    1.5707963267948966,
+    2.356194490192345,
+    3.141592653589793
+  ]
+}
