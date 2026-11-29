@@ -111,6 +111,74 @@ def main():
     require(produced["source_sha256"] == PRODUCER and produced["data_sha256"] == data_sha
             and produced["checkpoint_sha256"] == EXPECTED_RAW[checkpoint.name]
             and produced["fixed_profile"] == old["fixed_profile"], "Producer binding failed")
+    # The original solver recorded all physical coefficients in the completion log.
+    # Reconstruct the original measured core from the actual parameter-coordinate scales,
+    # independently of the current runner's SIMD/power implementation.
+    log_path = SCRIPTS.parent / "notes/2026-11-29-f9f458c8-q20-original-physical-core.json"
+    log_bytes = log_path.read_bytes()
+    require(hashlib.sha1(("blob %d" % len(log_bytes)).encode() + bytes([0]) + log_bytes).hexdigest()
+            == "9f79b776e2be76234d941122f65c69482107c7e6", "Wrong original native completion log")
+    logged = read(log_path)
+    require(logged["job"] == 141370802080 and logged["run"] == 46270725167
+            and logged["checkpoint_sha256"] == EXPECTED_RAW[checkpoint.name], "Wrong native physical core source")
+    expected_physical = np.asarray(logged["source_stdout"]["core"]["coefficients"], dtype=float)
+    from smallcut_c2_representative import load_model, build_mean, SharedJetQuintic
+    from smallcut_center_lift import CenterLift
+    from cartesian_tensor_prefix import CartesianTensor, audit
+    r,obj,flow,sol,_,_ = load_model(args.recovery,checkpoint,port,1536)
+    p = np.asarray(r["parameters"],dtype=float)
+    scales = np.asarray(r["central_correction_scales"],dtype=float)
+    require(p.shape == (24,) and scales.shape == (23,) and np.all(np.isfinite(scales)) and np.all(scales>0), "Invalid native parameter scales")
+    actual_coefficients = np.r_[r["actual_primary_amplitude"],p[1:]*scales]
+    require(actual_coefficients.tobytes() == expected_physical.tobytes()
+            and np.array_equal(logged["source_stdout"]["core"]["frequencies"],2*np.arange(1,25)), "Raw native p*pscale differs from original solver's own printed core")
+    local_scales = obj.pscale.copy()
+    replay_coefficients = obj._core.coefficients.copy()
+    require(replay_coefficients[1:].tobytes() == (p[1:]*local_scales).tobytes(),
+            "Legacy producer does not use the scales of its loaded original model")
+    before = data
+    legacy_data_sha = data_sha
+    finite_metric = produced["maxima"]["metric_l1"]
+    with np.load(before,allow_pickle=False) as replay:
+        require(replay["core_coefficients"].tobytes() == replay_coefficients.tobytes(), "Legacy producer disagrees with its own runtime core")
+    # Only the analytic core of CenterLift depends on these modal corrections.
+    # Rebuild the actual tensor with the native original physical core, then verify
+    # every one of the nine other defining arrays independently and without a tolerance.
+    if replay_coefficients.tobytes() != actual_coefficients.tobytes():
+        obj._core = type(obj._core)(actual_coefficients[0], actual_coefficients[1:], 2)
+        require(obj._core.coefficients.tobytes() == expected_physical.tobytes(), "New core binding failed")
+        sol.mean_spline=build_mean(flow,sol,1536,8)
+        tensor=CartesianTensor(CenterLift(obj,flow,sol),SharedJetQuintic,63)
+        data=work/"native-physical-core.npz"
+        np.savez_compressed(data,knots=tensor.rep.x,jets=tensor.rep.jets,
+            core_frequencies=tensor.core.frequencies,core_coefficients=tensor.core.coefficients,
+            odd=tensor.odd,even=tensor.even,chart_E0=tensor.E0,chart_Epp=tensor.Epp,
+            lift_width=tensor.width,primary_q=r["actual_primary_amplitude"])
+        data_sha=sha(data)
+        native_audit=audit(tensor,1536,2049)
+        finite_metric=native_audit["maxima"]["metric_l1"]
+        (work/"native-finite.json").write_text(json.dumps(native_audit,indent=2,allow_nan=False)+"\n")
+    scale_diff = [dict(harmonic=2*(j+2), stored=float(a).hex(), replay=float(b).hex(),
+                       absolute=float(abs(a-b)), ulps=abs(int(a.view(np.uint64))-int(b.view(np.uint64))))
+                  for j,(a,b) in enumerate(zip(scales,local_scales)) if a.tobytes()!=b.tobytes()]
+    physical_diff = [dict(harmonic=2*(j+1), stored=float(a).hex(), replay=float(b).hex(),
+                         absolute=float(abs(a-b)))
+                     for j,(a,b) in enumerate(zip(actual_coefficients,replay_coefficients)) if a.tobytes()!=b.tobytes()]
+    with np.load(before,allow_pickle=False) as legacy, np.load(data,allow_pickle=False) as selected:
+        vs_legacy = {key: array_record(legacy[key]) == array_record(selected[key])
+                     and legacy[key].tobytes(order="C") == selected[key].tobytes(order="C") for key in FIELDS}
+    require(all(v for k,v in vs_legacy.items() if k != "core_coefficients"), "A noncore defining field changed")
+    replay_info = dict(original_native_source_log_sha256=sha(log_path), legacy_producer_npz_sha256=legacy_data_sha,
+        original_npz_vs_selected_ten_arrays=vs_legacy, stored_scales_vs_current_model=scale_diff,
+        original_physical_vs_current_model=physical_diff, stored_scales=scales.tolist(),
+        replay_scales=local_scales.tolist(), native_physical_coefficients=actual_coefficients.tolist(),
+        current_model_physical_coefficients=replay_coefficients.tolist(),
+        current_model_scales_equal_local_numpy_gauge_power=np.array_equal(local_scales,np.maximum(r["gauge_amplitude"]**np.arange(2,25),1e-9)),
+        original_raw_p_times_stored_scales_equals_original_solver_log=True,
+        nominal_formula="WarpedBVP.__init__ uses maximum(gauge_q**arange(2,M+1),1e-9). This output reports measured bit differences; their CPU/library cause is not assumed.")
+    (work/"scale-comparison.json").write_text(json.dumps(replay_info,indent=2,allow_nan=False)+"\n")
+    print(json.dumps({"event":"native_core_binding","current_model_npz":legacy_data_sha,"selected_npz":data_sha,
+                      "scales":scale_diff,"physical":physical_diff,"nine_other_fields_identical":True}),flush=True)
     with np.load(data, allow_pickle=False) as archive:
         require(tuple(archive.files) == FIELDS, "Incomplete Cartesian tensor")
         fields = {key: array_record(archive[key]) for key in FIELDS}
@@ -121,13 +189,12 @@ def main():
         from scipy.interpolate import CubicSpline
         p = np.asarray(raw["parameters"], dtype=float)
         scales = np.asarray(raw["central_correction_scales"], dtype=float)
-        prescribed_scales = np.maximum(raw["gauge_amplitude"] ** np.arange(2, 25), 1e-9)
         actual_coefficients = np.r_[raw["actual_primary_amplitude"], p[1:] * scales]
         spline = CubicSpline(chart["knots"], chart["values"], bc_type=((1, 0.), (1, chart["final_derivative"])))
         warp = 3 * raw["warp_reference_q"]
         physical_end = raw["meridian_length"]
         source_comparison = dict(
-            source_scales_exact=np.array_equal(scales, prescribed_scales),
+            source_scales_mapped_to_original_log=actual_coefficients.tobytes() == expected_physical.tobytes(),
             core_frequency_bits=np.array_equal(archive["core_frequencies"], 2 * np.arange(1, 25)),
             physical_core_bits=archive["core_coefficients"].tobytes() == actual_coefficients.tobytes(),
             gauge_and_primary=float(archive["primary_q"]) == raw["actual_primary_amplitude"],
@@ -184,9 +251,9 @@ def main():
                   gauge_amplitude=raw["gauge_amplitude"], warp_reference_q=raw["warp_reference_q"],
                   actual_primary_amplitude=raw["actual_primary_amplitude"], raw_parameters=raw["parameters"],
                   reconstructed_data_sha256=data_sha, source_checkpoints=dict(old=OLD_CHECKPOINT, new=EXPECTED_RAW),
-                  producer_sha256=PRODUCER, port_sha256=sha(port), current_tensor_fields=fields,
+                  legacy_producer_sha256=PRODUCER, actual_binding_source_sha256=sha(Path(__file__)), port_sha256=sha(port), current_tensor_fields=fields,
                   radial_jet_Y_D_Q=y_d_q, profile=raw["frozen_profile"], radial_end=radial_end,
-                  finite_metric_l1=produced["maxima"]["metric_l1"], complete_geometry=geometry,
+                  finite_metric_l1=finite_metric, native_and_replay=replay_info, complete_geometry=geometry,
                   interval=cert, original_R115_witness_floor_verified=bounds["witness_lower"] > .3254827175,
                   note="An archive mismatch alone cannot distinguish serialization from different tensor values. "
                        "A strictly new geometric certificate binds to the new tensor without assuming equivalence.")

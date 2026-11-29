@@ -26,3 +26,11 @@
 代码为scripts/geometry_f9f458c8_q20_r11_identity.py（Git blob 9e2b987645deff92fa95d1ebce44ddce5c7d09f6）；工作流held10-q20-tensor-identity.yml（54ab905e9142096f7a0236a2df90245230fe812a）。新大张量仅runner临时再生，上传小JSON三日回执；不入Git。该步不启动BVP、不改正在运行的q20全H求解或原门。
 
 后续真实耦合DN若改变前缀，须对那一实际新代表重新绑定，并支付其真实尾接缝。物理port的cut.radius=.30000000000000004与parameters.rCut=.3等末位差须按原端点图处理，不直接写相等。
+
+## 19:55 UTC 首次原执行及严格核恢复
+
+原run46303463194/job141473396018先真实完成原producer：旧重算对象SHA047746de66132326f44aab0afeba0b346e8bce48c191fddd48ef3c66f3cfeb6f、89态/1648节点，有限5688×1536 metric4.171995019347203e−9。随后真实source_scales_exact=False、physical_core_bits=False；其他频率/主振幅/E0/Epp/中心宽/物理末点均真过。作业因此退出1，没有跑全区间，未继承R11。原小audit在artifact15326409657。
+
+主代理另亲读原成功job141370802080/14:14:25.4160382Z，完整原24物理系数与[原日志小索引](2026-11-29-f9f458c8-q20-original-physical-core.json)逐值核同。新版本ffc61249748e39cbb7093fd3f498d954c87138fa要求原raw参数乘原保存尺度与该原日志24逐位相等，读当前原模型自己的23尺度和旧producer核，逐项报告hex/ULP差。差异的CPU/库原因未由实际数据证明，不猜因。
+
+原Cartesian多项式九个非core字段来自真实保存场和原物理chart；analytic CenterLift核心从原24物理a重建，另九字段必须逐位不变。新producer归属明确为本绑定源，不伪称原脚本独自产生新对象。选中对象才进入原全部几何门；其唯一认证NPZ随小JSON保三日原Actions artifact，给下一连续metric直接消费真实十数组，避免跨机器重新计算造成字节变化。新工作流held10-q20-native-core-geometry.yml的实际结果尚待返回。

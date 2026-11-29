@@ -1,0 +1,92 @@
+name: Held10 actual q20 physical core and complete continuous geometry
+
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-q20-native-core-geometry.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  full-tensor:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 24
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-held-10pct
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15314708756'
+          run-id: 46270725167
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/q20-r11-checkpoint
+      - name: Read project rules and restore the historical geometry modules
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+          test "$(git rev-parse HEAD:$TOPIC/README.md)" = 35d9acd0fe2eb3c1d411383c804ee23dc8b44266
+          python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+          python - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+          scripts = Path(os.environ["TOPIC"]) / "scripts"
+          names = ["prefix_recovery_manifest.json", "smallcut_manifest_patch.json",
+                   "nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json"]
+          heads = {row["revision"] for name in names for row in json.loads((scripts / name).read_text())["files"]}
+          for head in sorted(heads):
+              subprocess.run(["git", "fetch", "--depth=1", "--filter=blob:none", "--no-tags", "origin", head], check=True)
+          PY
+          python "$TOPIC/scripts/recover_prefix.py" --repo "$GITHUB_WORKSPACE" --dest "$RUNNER_TEMP/q20-r11-recovery" --endpoints
+          python "$TOPIC/scripts/nonlinear_tail/adaptive_coupled_seed_deliverable/recover_sources.py" --repo "$GITHUB_WORKSPACE" --output "$RUNNER_TEMP/q20-r11-recovery"
+          python "$TOPIC/scripts/smallcut_prefix_sweep.py" --repo "$GITHUB_WORKSPACE" --recovery "$RUNNER_TEMP/q20-r11-recovery" --output "$RUNNER_TEMP/q20-r11-linear" --radius .30 --curvature 4 --peak-fraction .2 --linear-only
+      - name: Bind the complete reconstructed tensor to the actual open-prefix bounds
+        shell: bash
+        run: |
+          set -euo pipefail
+          python "$TOPIC/scripts/geometry_f9f458c8_q20_r11_identity.py" \
+            --checkpoint "$RUNNER_TEMP/q20-r11-checkpoint/fixed-q20-m24/fixed.json.gz" \
+            --reference-chart "$RUNNER_TEMP/q20-r11-linear/chart.json" \
+            --recovery "$RUNNER_TEMP/q20-r11-recovery" --work "$RUNNER_TEMP/q20-r11-check"
+      - name: Retain the one certified tensor for the cross-run metric calculation
+        if: success()
+        shell: bash
+        run: |
+          set -euo pipefail
+          dir="$RUNNER_TEMP/q20-r11-check"
+          file="$dir/native-physical-core.npz"
+          if [[ ! -f "$file" ]]; then file="$dir/rebuilt.npz"; fi
+          cp "$file" "$dir/certified-tensor.npz"
+          python - "$dir" <<'PY'
+          import hashlib, json, sys
+          from pathlib import Path
+          root=Path(sys.argv[1]); expected=json.loads((root/"identity.json").read_text())["reconstructed_data_sha256"]
+          assert hashlib.sha256((root/"certified-tensor.npz").read_bytes()).hexdigest() == expected
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-q20-r11-identity-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/q20-r11-check/*.json
+            ${{ runner.temp }}/q20-r11-check/certified-tensor.npz
+          retention-days: 3
+          if-no-files-found: warn

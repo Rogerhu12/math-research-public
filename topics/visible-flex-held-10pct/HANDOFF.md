@@ -8,10 +8,10 @@
 
 19:50:26 UTC双库真实partial/sparse clone及pull（run46303110988/job141472277721）：公963aae975ff9664c97213dba827990dd85a295fc；私b87dad7c431d92b7538b1714a86d520148756abf。三README未变，QUEUE6b06f613364ff4429e308359886fefc02b375ba1认领匹配；原认领bcba8eadc56ebae21d4c3a5311c2940dfbe8fb2a为“进行中（Astra-held10-f9f458c8-20261129 / 2026-11-29）；在math-research-public”。距前次53分17秒；下一双库真pull目标≤20:40 UTC，小时界20:50:26。
 
-原生Git发布每次真pull --rebase并核双README。最新19:50 job141472143716读0aadebe224e407e3db0108520a13b8dd62da0456→push 963aae975ff9664c97213dba827990dd85a295fc，两README未变。各次完整实际读头/发布头保log及前版H。
+原生Git发布每次真pull --rebase并核双README。最新19:54 job141473279700读469cd5d8449650d4474113c998f7f8ac0cdb27e6→push 59cf40f61dfd6c4d4d42ca4bb6ef4379f2045c69，两README未变。各次完整实际读头/发布头保log及前版H。
 候选只含本题小文本，独立分支实际git pull --rebase/正常push、遇非快进循环；仅删除本次成功临时分支。使用已有secret，非用户PAT。
 
-13:26本地执行器失联，18:06子代理短暂exec成功后18:07根exec又transport disconnected/环境unavailable。没有完成本地恢复pull；远端pull不更新旧工作树，也不抹去旧本地每小时同步缺口。根§8允许小文本connector建立审定候选，API读取不冒pull。最后本地公pull 1a397bdfeb254adc879f8eab3cb9b51b8fe112d5；私12:31:04为5f8c42b46764ecf1373acfd361b272fb523bb660。稳定恢复后先保护未推源，再两库rebase/规则差异/QUEUE。
+13:26本地执行器失联，18:06子代理短暂exec成功后再失联；根19:55仍No usable execution environment。没有完成本地恢复pull；远端pull不更新旧工作树，也不抹去旧本地每小时同步缺口。根§8允许小文本connector建立审定候选，API读取不冒pull。最后本地公pull 1a397bdfeb254adc879f8eab3cb9b51b8fe112d5；私12:31:04为5f8c42b46764ecf1373acfd361b272fb523bb660。稳定恢复后先保护未推源，再两库rebase/规则差异/QUEUE。
 
 公/workspace/library-files/held10-f9f458c8-public-worktree；symlink /workspace/scratch/f9f458c83d56/math-research-public；私/workspace/library-files/held10-f9f458c8-private-sync；gitdir同层held10-f9f458c8-git-storage/{public,private}.git。
 ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129。
@@ -26,10 +26,9 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129。
 | 分支 | run/job | 已核状态 |
 |---|---|---|
 |S58真锚续算|46285735179 / 141417905752|从原pending完整场原Newton继续|
-|普通22项G旧profile|46273797779 / 141380363059|原Gwarm→目标→真DN/fixed继续|
+|普通22项G旧profile|46273797779 / 141380363059|19:52 exit124，M24/48未接受、M64未返回；保15327106363待读可续状态|
 |q20新4×16|46289401719 / 141430044877|prepare通过，原全H Newton继续|
 |slow36 G=.001三阶|46293277778 / solve141441783304|prepare141441458291成功，真accepted9锚至G=.012465604307187506；只读141458175962自核全部新增全门|
-|slow36 G=.012严格接受|46293783400 / native141444114130|1044点/原RMS1.986307609e−7、metric5.417096144e−9，accepted_gauge真过；继续>.012|
 |S58完整场转S36|46294077287 / solve141444077480|prepare141443971316成功，λ=.04986154854129945原完整Newton已启动|
 |q20原2×32终态|46275715895 / 141386404967|post60 3.297823521e−9，幂fallback2.945687983e−8；均未过1e−9|
 |q20原post60续接|46295604065 / 141448807610|旧两返回prepare141448755985真过；首全6960行norm逐位闸后原64步已启|
@@ -60,6 +59,6 @@ S36最高真接受λ=.3754538333421505/M48：1717×145/48p，RMS1.99169800702614
 
 [results.md](results.md)保R107–R125，不重做。R115是q20条件闭合；R119B核G=.1422/.1047<ρ<4.882；R120/R123仅部分直径；R122原解析Frenet域不替代原Hermite；R124原未解s18+半柱.17有D≤2.782757/见证≥.318067，未付reach；R125给最终核a2/a3必要门，不能硬拒中间设计。所有返回核/场重新核几何。[真实核负变差](notes/2026-11-29-f9f458c8-math-normal-variation.md)已严格付.012真接受核V-=0，R119B>2.977249011；目标ρ窗需要非零负变差，只作真实形态诊断，不是中间拒门。
 
-[q20全记录](notes/2026-11-29-f9f458c8-q20-native-history.md)：原145×48/全24H。原20步2.506175199e−8、精确6960行Jv/逐位更新通过；七α及18552根停分支已测，量化排除大步峰主因；16+16原半核六项逐位同，驱动新4×16。prepare保145旧点/全9物理节点，添144真中点，原/新全行norm=2.5061751991888343e−8/2.5061751991888412e−8，mean/跨口全核；新Newton首值非接受。fine真接受后独立还原旧网格全行。原2×32 post60完整packet470631f2e416e1e8a3c3b92a0d5628b7ed0ac0342946b89c5e9992625c42e1f6保artifact15322870018，可续算不重做60步；[完整q20同源核验](notes/2026-11-29-f9f458c8-q20-tensor-identity-launch.md)现启：比全部十字段，若旧NPZ不可得且整包hash异则不猜相等，立即在真实新Cartesian代表上付原满区间几何；不是新尾闭合/连续metric。
+[q20全记录](notes/2026-11-29-f9f458c8-q20-native-history.md)：原145×48/全24H。原20步2.506175199e−8、精确6960行Jv/逐位更新通过；七α及18552根停分支已测，量化排除大步峰主因；16+16原半核六项逐位同，驱动新4×16。prepare保145旧点/全9物理节点，添144真中点，原/新全行norm=2.5061751991888343e−8/2.5061751991888412e−8，mean/跨口全核；新Newton首值非接受。fine真接受后独立还原旧网格全行。原2×32 post60完整packet470631f2e416e1e8a3c3b92a0d5628b7ed0ac0342946b89c5e9992625c42e1f6保artifact15322870018，可续算不重做60步；[q20十字段核验](notes/2026-11-29-f9f458c8-q20-tensor-identity-launch.md)141473396018真挡：当前重算scale/核未逐位同原raw。已亲读原141370802080全部24物理a；新入口绑定raw尺度/原日志，保另九字段逐位不变后再付真全几何，未冒通过。
 
 继续真实全场→目标幅→同g闭图/全时间/reach/精化/多t网格；不以阶段报告结束。

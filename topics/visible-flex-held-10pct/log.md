@@ -663,3 +663,12 @@ read-g001只做最小branches:[main]过滤并修正slow36为径向物理profile�
 [q20完整张量源核验](notes/2026-11-29-f9f458c8-q20-tensor-identity-launch.md)源和工作流已逐行审定，现启实际原producer/十字段绑定；若不能证明与旧R11相同，则对真实新对象付原完整连续几何，不对旧对象重复求解、不把同参数/压缩格式当同值证据。当前还无该新回执。
 
 下降双共振原三层769→1815→4468及所有真实24a/p/23scale、未接受raw/run SHA保[完整原返回](notes/2026-11-29-f9f458c8-numeric-dual39-G001-original-return.json)，metric/physicalBC保持null。该失败不冒分支或不存在性，也不重新跑该输入。
+
+
+## 2026-11-29 20:02 UTC — q20真实核逐位闸挡住旧重算，改从原成功物理场完整绑定
+
+根亲读identity141473396018原失败：原producer已返1648节点/有限metric4.171995019347203e−9，但重算23尺度与raw保存值不逐位同，物理core也不逐位同；没有开始全区间，没有继承R11。[完整入口记录](notes/2026-11-29-f9f458c8-q20-tensor-identity-launch.md)保存这一次原门失败。根另外亲读141370802080原14:14:25.4160382成功输出，全24a与永久小JSON完全同。新审定源强制原raw×原scale=原日志24、当前模型×当前scale=旧producer24，并对真实所选tensor的另九字段逐位检查；只有原真实核才继续原全区间，记录所有hex差，不猜平台原因。
+
+本次绑定源ffc6124及新workflow e6c4b3d直接消费原场，无BVP重跑/门放宽；成功后保唯一认证NPZ三日，用于下一同对象连续metric。旧plain G于19:52:45 exit124无接受、M64末态另在原artifact15327106363待只读核；没有把超时当solver返回。根19:55再次exec无可用环境，未冒本地pull恢复。
+
+前条native141473279700于19:54:06实际pull469cd5d8449650d4474113c998f7f8ac0cdb27e6→push59cf40f61dfd6c4d4d42ca4bb6ef4379f2045c69，根已自读两README未变。双库最后19:50:26公963aae97/私b87dad7，下一目标20:40前真pull。
