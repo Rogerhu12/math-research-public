@@ -4,7 +4,7 @@
 
 ## 1. 授权、规则与目标
 
-- 最近实际pull后双README已读锚 `96fda08d96b63a73f24c55fabdef5bbe0c346344`（2026-11-29 03:02 UTC）。
+- 最近实际pull后双README已读锚 `199ee345d802c39132a7b3d40f695b3e377657b7`（2026-11-29 03:03 UTC）。
 - 私库02:26:10真pull已读7deab7da19f2705820e13f7c02496403f77cfbd5，双README空diff、QUEUE仍本会话/2026-11-29进行中；最迟03:26 UTC再pull。
 - 每结论单推；每push前pull/rebase核根/课题README，只读变化立即执行并记锚；两库至少每小时pull；NFF立即循环直至成功，不force。PAT仅CLI。H<10KB/单MD<100KB/课题<200MB。§15科学证书数组不进Git/Release；§12不增审批/重复门；§16新agent显式gpt-6.2-astra/ultra/forknone。已见API403不换端点规避，CLI Git正常。
 - 完成：同一完整g/参数/t域的连通闭C²嵌入连续族；D=diamF0，H含内点/径≥.2D/逐点固定，整像δhold≥.1D不对齐，全E3 δE>0，全时reach≥.03D，全域全时metric≤1e−6；空间/频率/时间精化到机器或求解容差，多t小网格、严格存在差距，再提高比例。δhold和δE可在不同t见证；λ<1/有限pair/条件预算不算完成。
@@ -21,7 +21,7 @@
 
 ## 3. 恢复身份与已付设计
 
-环境02:30–02:35失联，旧/tmp视图丢失；普通盘完整矩阵/工作树仍在。旧37609最后门02:29:58第11次RAM不足，未有child/observer；工具join未知。已fsync准确nonce撤销请求6b69134f…，原launcher/owner在起动前检查；不冒请求已消费或旧进程已join。旧a/b命令冻结，c用独立身份。
+环境02:30–02:35失联，旧/tmp视图丢失；普通盘完整矩阵/工作树仍在。[旧37609控制记录](notes/2026-11-29-design-r87-M40-one-shot-waiter-control-after-disconnect.md)最后门02:29:58第11次RAM不足，未有child/observer；工具join未知。已fsync准确nonce撤销请求6b69134f…，原launcher/owner在起动前检查；不冒请求已消费或旧进程已join。旧a/b命令冻结，c用独立身份。
 
 [逐字来源恢复](notes/2026-11-29-literal-saved-input-restoration-after-temporary-view-loss.md)de4b22真0：33件8904453B，先ROOT稳定副本，再原三个owned临时根的新普通文件，全SHA同已保存第5版，明确新inode/mtime；receipt0972ca55…。未重port/lift/field/J/大bin。唯一旧历史prepare命令f18b96a5…/4423B原字节不可得，不属原71科学依赖；c明列unresolved历史ref及7e552原真实准备回执、另真执行新metadata，不造占位/旧字节。
 

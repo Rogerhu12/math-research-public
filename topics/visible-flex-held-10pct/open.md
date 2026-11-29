@@ -6,6 +6,8 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[断线旧候补的准确控制请求及证据边界](notes/2026-11-29-design-r87-M40-one-shot-waiter-control-after-disconnect.md)：37609工具join未知；最后持久第11门02:29:58仍不足且无child/observer，准确nonce请求6b69134f已fsync，原launcher/owner可阻止后续启动。不把新命名空间或目录缺失当join，不假称请求已消费。原矩阵仍在，缺失来源另逐字恢复。
+
 [原完整初域RHS严格同状态单次复用来源](notes/2026-11-29-design-r87-M40-one-shot-initial-RHS-recovery-prepared.md)：c3/ef265/567保原initial真求值、同实例/来源/完整输入布局与模型状态；仅第一次同状态完整RHS可用私有只读F副本，独立可写返回、条目消费、后继原函数，未知回退，不伪calls。新8MiB盘余量无RAM信用；37609首门RAM不足未child。root全文核四源及原科学调用链，不把source检查冒实际hit。
 
 [原核心完整积分表的零求值捕获来源](notes/2026-11-29-analytic-original-material-integral-tables-capture-preparation.md)：fa8读取已真返回对象中的原网格/omega/beta/复位置/中心全40列，独立完整NPZ与context，元数据错误不影响原数值异常；ae404d编译/describe真0，无重建core/积分/J。root全文核读取、来源和独占保存，实际capture另独立登记。

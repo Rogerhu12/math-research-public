@@ -1,0 +1,73 @@
+{
+  "kind": "observed_one_shot_recovery_waiter_control_after_transport_disconnect",
+  "recorded_utc": "2026-11-29T02:41:16.888076+00:00",
+  "actual_tool_session_id": 37609,
+  "actual_command": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-one-shot-RHS-preparation-20261129-a/actual-command.json",
+    "sha256": "1d54d014af9cc5e352a8c806ea6d369b1deb1132fe16360abf827ea9fe590175",
+    "bytes": 44936
+  },
+  "actual_launcher": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/launch_r87_M40_ext4_one_shot_RHS_when_available_20261129.py",
+    "sha256": "e977b84942046edc54929a90158b91252581577161bc9b8e76ac7ff9f4d20ec7",
+    "bytes": 6538
+  },
+  "last_existing_gate_snapshot": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-one-shot-RHS-37609-recovery-observation-20261129-a/last-prelaunch-observed.json",
+    "sha256": "cebae85332a4caad1e3b376a8e8adb8bc4ab03b316212bab96bf329d0a6ee620",
+    "bytes": 1523
+  },
+  "last_observed_gate": {
+    "utc": "2026-11-29T02:29:58.509599+00:00",
+    "observation": 11,
+    "available_RAM_bytes": 1289146368,
+    "required_RAM_bytes": 2229690292,
+    "available_ext4_bytes": 18661900288,
+    "required_ext4_bytes": 1637998592,
+    "allowed": false,
+    "numerical_child_started": false,
+    "actual_observer_invoked": false
+  },
+  "old_tool_poll_result": "write_stdin failed: exec-server transport disconnected; failed to resume exec-server session: recovery timed out after 45s",
+  "old_tool_returncode": null,
+  "old_tool_join_observed": false,
+  "matched_nonce_termination_request": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-one-shot-RHS-termination-20261129-a.json",
+    "sha256": "6b69134f55f3b47e710658e490b3bfc9e0b457bc5629afac7bcdd1cb08738658",
+    "bytes": 762
+  },
+  "actual_recovery_observation": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-one-shot-RHS-37609-recovery-observation-20261129-a/recovery.json",
+    "sha256": "82fe9c7d1022627189191bb9687eca11f0ec0ced9b392f694dc10f7024af746a",
+    "bytes": 1335
+  },
+  "old_control_request_consumption_observed": false,
+  "original_owner_and_numerical_directories_absent_at_actual_observation": true,
+  "old_control_protocol_checks_request_before_exec_and_before_Popen": true,
+  "new_numerical_process_started": false,
+  "missing_tmp_binding_count_at_actual_tool_310d7b": 14,
+  "missing_original_small_inputs_require_literal_restore_not_regeneration": true,
+  "complete_relocated_CSR": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-CSR-relocation-20261129-a/relocation.json",
+    "sha256": "20ea365e29d20675850dab4982474b761c6fb5893bf71632b972a7cef7d25e19",
+    "bytes": 5188
+  },
+  "actual_CSR_stat": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-CSR-relocation-20261129-a/all-arrays.bin",
+    "bytes": 630231040,
+    "st_dev": 65056,
+    "st_ino": 524300
+  },
+  "complete_CSR_read_or_rehashed_during_recovery": false,
+  "source_retirement": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-CSR-relocation-20261129-a/source-retirement.json",
+    "sha256": "95dcbab2418e60c19f519f010ac62dda5d4f6b23288f50395a654682e0ce441e",
+    "bytes": 2380
+  },
+  "mathematical_failure_or_OOM_inferred": false,
+  "highest_accepted_lambda": 0.128,
+  "current_target_lambda": 0.256,
+  "current_target_modes": 40,
+  "current_target_accepted": false,
+  "scope": "A real matched control request is recorded. This is neither an observed old process join nor a numerical stage result."
+}
