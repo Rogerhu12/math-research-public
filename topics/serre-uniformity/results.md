@@ -1,5 +1,7 @@
 # 结论索引
 
+- **真正Cartan逆范数模函数与定向高度（已证明）**：[R1414](results/R1414-original-Cartan-Gaussian-inverse-norm-phase-and-oriented-height.md)以两harmonic theta及有限高斯核得到Q定义U_k；全部T/S/GL₂与物理转置锁原相位，定向值属K、共轭逆，与不同K₀中的f(G)严格非同。原尖深度全付，但一个定向差只计无序范数类一半质量；全部内点/有限坏位计入的高度为O_d(p³)。单二元有界harmonic降权方案不能保全尖精度，一般低权输入仍待。
+
 - **原非核三挠整Fourier行与第三臂整数迹（已证明）**：[R1413](results/R1413-original-nonkernel-three-torsion-Fourier-rows-and-elliptic-traces.md)以双Vélu及两角色精确锁六个非核三挠的完整µ行。Q(4)=(-4b)^−k a_p(y²=z³−9z−9)，p2/5mod9时由真实二挠置换得unit；[3]塔校准为(4,6)。µr另读j=−497664及原唯一双根门，P(4)为同曲线互补deRham系数的显式倍数，尚未付其非零或原Q(0)/Q′(0)。
 
 - **原CM范数相位的最优次数、精确除法迹及高度（已证明）**：[R1412](results/R1412-original-optimal-CM-norm-phase-interpolation-and-division-trace.md)给唯一最小度(p²−1)/4读取f及下一最小度3(p²−1)/4读取g，在全部非零p挠同相位，ψ_p=Tr(ψ_bψ_ā)严格。原G处高度为四分之一/四分之三主项加固定O_d(1)；原各q的e_q深度全保且v(g−f)=e_q。两M侧读取总预算恰满，真正A_d模侧低高度仍待。

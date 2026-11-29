@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-CM-norm-phases.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-Cartan-Gaussian.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -20,13 +20,7 @@ R1378四固定M_d同指标B_p=Z^p>1的整c0支已排：真切线全单位与Davi
 
 R1379原c0的变化大素指标须r²≫p²log max(p,r)、真切线非单位及至少两不同分母；原主相位ℓ>r、ℓ≥2p−1与全部质量界/单位论证沿原文/逐字前态。更大r、c≠0及一般五域仍开。
 
-R1381/83/84/86/87原c1的独立点、各深同源层、末未歧p除点及最深全球Y均已付；全部局部尺度、ordinary/S类群差、CM逆型/有限相位和三扭共同域见[本次前态](open-archive-2026-11-29-before-inert-square-traces.md)及原文。R1387对每个c1候选在F♯=F(ζp²)给真未歧三除点商dim≥3max(0,p−m−5)≫_H(loglogp)^(1/5)，包括任意高Wieferich与m1；无相反变化类群界，仍不排c1。
-
-[半对数/PF方法范围札记](notes/2026-11-29-original-half-log-Picard-Fuchs-scope.md)：同一t²=1+A⁻³的t0真实支给tᵖΦ的三次/一次比68/216或60/216，原Legendre齐次式须77/216；原Φ不是其解。更一般，在t1至少一上点的e素于p的有限可分域中，任何齐次解均为P_n乘Lᵖ，因为独立解会使dt/((1−t²)P_n²)精确而留数−e/2非零。原二/三次标记塔满足该假设。只排独立二解法；两个实际必要约束的共同零仍待。
-
-R1388/89在固定L的两混合3型Frey经Hilbert降层与Varma/Blasius QC2给有限非CM椭圆目标；联合SL₂²、L素理想密度、定向二挠和有效S单位范围在原文及[本次逐字前态](open-archive-2026-11-29-before-cyclic-Fermat-slopes.md)。r1存活，密度不排大指标。
-
-R1390/91：原及固定目标的实际同源经辅助ℓ满像锁原始度2m²，取全L的负二中心μ^σμ=−2。惰性a_w=2Q−2b²、Q<p²/8可整迹提升，Res端代数Q√−2；所有定向二挠、T_*平方类、整化/有限S扭和量词保存在原文及[本次逐字前态](open-archive-2026-11-29-before-Lang-projections.md)。r1实际存活，未排大指标。
+R1381–91的原c1深同源层、三除点商、两混合3型Frey及负二中心全部沿[完整前态](open-archive-2026-11-29-before-Cartan-Gaussian.md)与原文。R1387在F♯=F(ζp²)给真未歧三除点商dim≥3max(0,p−m−5)≫(loglogp)^(1/5)，全Wieferich/m1保留，无反向变化类群界。R1388/89给固定L有限非CM椭圆目标，联合SL₂²、定向二挠/有限扭/有效S单位与r1存活均保。R1390/91原始同源度2m²锁μ^σμ=−2，惰性a_w=2Q−2b²，Q<p²/8整迹提升，Res端代数Q√−2；密度及此整提升仍不排大指标。[半对数/PF适用范围](notes/2026-11-29-original-half-log-Picard-Fuchs-scope.md)原留数与非齐次边界沿前态，不重做。
 
 [R1393](results/R1393-original-singleton-ordinary-witnesses-and-equal-index-class.md)：原q=(11,11,23,47)有参考普通迹平方判别式−d基本、类数1，故同迹唯一j；真模3排有限惯性、模p Tate迹排乘性，立方双射迫nG=±G。原生成元在四位确切阶(12,12,24,48)已逐步手算，故所有大素指数的原素指标r≡±1模各阶。同指标r=p、p≡5mod6只容负号，四域全部p≡5mod12支已排；d67/163更须p≡−1mod24/48。r≠p只限r；fine模六ε=−1不允许再删负号。
 
@@ -52,6 +46,9 @@ R1396原c1在m=(p+1)/3的B_m：除“完全splitH且q≡1modp”外总质量O(p)
 
 
 [R1412](results/R1412-original-optimal-CM-norm-phase-interpolation-and-division-trace.md)：原M的f=−ψ_((p+s)/2)/ψ_((p−s)/2)在全部非零p挠给ζ^((p+1)N(t)/2)，度(p²−1)/4且唯一最小；任何另一读取度≥3(p²−1)/4，ψ_((-1+ps)/2)/ψ_((-1−ps)/2)恰达到。精确ψ_p=Tr(ψ_bψ_ā)，原整G处两高度主项分别(p²+3)ĥG/4、(3p²+1)ĥG/4，误差均O_d(1)，不借变化系数朴素高度或额外域范数。全部q|B_p的原e_q=pv_qZ保留：两比均近同一实际w相位至e_q、v(g−f)=e_q。两个单侧次数/高度总预算恰满，K₀相位尚不读取A_d[p]；真正模侧函数的同标记、非零比较、每个定向位的质量和足够低高度仍须完整支付。
+
+
+[R1414](results/R1414-original-Cartan-Gaussian-inverse-norm-phase-and-oriented-height.md)：A_(p−1)两harmonic theta经原有限高斯核构造真正Q定义Cartan模函数U_k，尖值ζ^(k/(A²+dC²))、误差q_T^((p−3)/(2p))；T/S/GL₂作用、物理标记转置和原Weil乘子均付，定向原值在K且共轭逆。与K₀非实f(G)比较严格非零，原每无序h类只得一半绝对分母质量；各q同时split或同时inert两域。全有限位/内点极和∞估计给h(U)≤((p−1)/12+1/p)h(j)+O(p+logp)=O_d(p³)，仍高于二次资源。单二元格有界harmonic/导数替代的短壳与全尖高斯独立严格排该方案，不排一般低权模形式。
 
 
 ## O1：原两jet及真实p进位
