@@ -1,17 +1,18 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "purpose": "Same actual R21 physical points with certified inverse original weighted background; independent mirror tangent-turning lower bound; actual arm diameter lower bound.",
-  "originalWeightedSource": true,
-  "rows": [
-    28227,
-    28228,
-    28229
-  ],
-  "point": "4755477515419909/9007199254740992",
-  "pointAngle": "pi",
-  "sourceCommits": [
-    "ed5d435a03892a0ca9f80c8a58e6850f829d0383",
-    "d22fc7b602a92efc56cb26b51bd13ac2c8d0a519"
-  ],
-  "scope": "Three rows plus point/subarc witnesses. Whole remaining rows retain their own older upper bounds."
+  "purpose": "Whole original R21 curve using a disjoint 29023-row partition: original bounds, 121 proven rows, three recently proved rows, 203 new actual signed-normal checks.",
+  "selected": 203,
+  "rawCounts": {
+    "0/3": 13,
+    "0/5": 142,
+    "0/7": 48
+  },
+  "threshold": "6.54867",
+  "scale": ".74",
+  "radius": ".113",
+  "source": "60599f811d0ab66c379c6bcba031be9eb507948b",
+  "angular": 256,
+  "radial": 4,
+  "maxBisections": 3,
+  "claim": "No success claim until actual required flag and complete coverage are independently read."
 }
