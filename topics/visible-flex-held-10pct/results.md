@@ -319,3 +319,5 @@ R86 后续实际入口：[当前CLI修复与真实完整构造器](notes/2026-11
 - [R123：下坡5/8的真实输入及完整旋转桥直径](results/R123-faster-descent-and-whole-rotational-bridge-diameter.md)：全δ闭窗整数盒证明旧背景D下界及新背景D上界；另付条件三重首六段界和局部母面曲率。高G非旋转桥与闭尾另付。
 
 - [R124：原s18解析初值的短柱整像距离与全桥尺寸](results/R124-short-column-distance-and-whole-bridge-on-original-seed.md)：真原投影/chart及整数闭盒，半柱.124/.14/.17的连续整纬圈距离和共同球；实际解/闭尾/reach另付。
+
+- [R125：大G所需的实际六次与九次支撑谐波](results/R125-necessary-second-and-third-harmonics-at-large-support-gap.md)：不依赖模数的连续矩对偶及整数积分；给最终几何窗口的物理a2/a3必要值，不拒合法中间设计。

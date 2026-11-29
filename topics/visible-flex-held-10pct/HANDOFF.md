@@ -23,6 +23,7 @@
 |S58接受锚续算|46285735179 / 141417905752|inspect141417830698成功，原完整Newton已启动|
 |S36原短窗|46261793947 / 141342917886|原科学步骤继续，315分钟点17:37 UTC；未见新接受|
 |普通22项G旧profile|46273797779 / 141380363059|原全Gwarm→目标→真DN→首fixed继续|
+|q20新4×16|46289401719 / prepare141429313784|完整节点/两网格全行对比实际执行，solve待prepare真通过|
 |q20原末态续算|46275715895 / 141386404967|同M24完整场/全H/1e−9门，不取消|
 |slow36自身低G共振|46283203558 / 141410022791|prepare成功；原全Newton→G目标→真DN/fixed继续|
 
@@ -38,11 +39,11 @@ S36/λ=.3754538333421505/M48：1717×145/48p，RMS1.9916980070261443e−7、phys
 
 ## 已登记数学与新输入
 
-结果总索引[results.md](results.md)，不重做R107–R124：R107–114短窗换参/圆心帽/插柱/全时间弦；R115双帽全E3与q20条件闭合；R116普通22项G=.142959706；R117旧.256同材料入口运输；R118整像距min(2G,h+r)；R119三完整有理核（B：G=.1422、.1047<ρ<4.882）；R120慢上行六段直径；R121仅排除具体母核预算窗口，非全BVP无解。返回系数与实际场必须重新核几何。
+结果总索引[results.md](results.md)，不重做R107–R125：R107–114短窗换参/圆心帽/插柱/全时间弦；R115双帽全E3与q20条件闭合；R116普通22项G=.142959706；R117旧.256同材料入口运输；R118整像距min(2G,h+r)；R119三完整有理核（B：G=.1422、.1047<ρ<4.882）；R120慢上行六段直径；R121仅排除具体母核预算窗口，非全BVP无解。返回系数与实际场必须重新核几何。
 
-[R124](results/R124-short-column-distance-and-whole-bridge-on-original-seed.md)对原未解s18解析对照给半柱.17时整前缀/原桥D≤2.782756744、前缀距见证≥.318067201；柱gap=.2844。可供同域实际场C0误差消费，未付真实解/reach/闭尾。
+[R123](results/R123-faster-descent-and-whole-rotational-bridge-diameter.md)付down5/8旋转全桥D≤2.803102；[R124](results/R124-short-column-distance-and-whole-bridge-on-original-seed.md)付原未解s18+半柱.17的D≤2.782757/前缀见证距≥.318067。分别是新输入与解析对照，非完整高G解或reach。
 
-[R123](results/R123-faster-descent-and-whole-rotational-bridge-diameter.md)已付新down5/8同δ窗的完整旋转前缀/桥直径≤2.803101626及六段曲率≤10.562915，原down1/2旋转背景D≥2.881653225；新真实profile/零点备好，非高G解，原在跑任务不改。
+[R125](results/R125-necessary-second-and-third-harmonics-at-large-support-gap.md)给最终G=.1422的必要物理a3>.00213167（无需ρmax）；具体ρ窗另强制a2负/a3正。用于读真返回，不作中间设计硬拒。
 
 [R122](results/R122-continuous-frenet-domain-of-original-planar-seed.md)：原s18解析生成式20,858闭盒证全六段m>.25、同真port全桥m>.00407044；不覆盖原Hermite插值/下步Newton，不冒BVP。
 
