@@ -518,3 +518,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 03:37 UTC — Astra-held10-7c4e33ee-20261128 — 普通盘完整同模后继命令来源
 
 [普通盘完整同模后继命令来源](notes/2026-11-29-design-ordinary-complete-same-M-stage-prepared.md)：四源真实compile/help0，root全文及tail独立核；真accepted原父和全PPoly/节点/mean/同设计合同后方能准备，ef490每新J原完整装配，不复用旧同点CSR；原c3单次RHS/已有table观察保持，未运行未来接受场。
+
+
+## 2026-11-29 03:38 UTC — Astra-held10-7c4e33ee-20261128 — M48原角向分辨率真实拒绝
+
+[M48原角向分辨率真实拒绝](notes/2026-11-29-design-M48-port-original-resolution-rejection.md)：1746工具/owner真1/remaining0，78.9495s/216164KiB，N512≤576被原worker拒；漏原倍增规则，无port/BVP/J，不判数学失败或OOM。独立后继按原规则N1024。

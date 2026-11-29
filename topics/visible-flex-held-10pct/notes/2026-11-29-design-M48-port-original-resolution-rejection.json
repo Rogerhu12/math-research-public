@@ -1,0 +1,86 @@
+{
+  "kind": "actual_M48_original_port_configuration_rejection",
+  "recorded_utc": "2026-11-29T03:27:14.952776+00:00",
+  "actual_artifacts": {
+    "command.json": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-bounded-port-preparation-20261129-a/command.json",
+      "sha256": "4d63d232c0d928d7bf3695e4974eaf846d04f63debeeee15d7d9b1998307b424",
+      "bytes": 18239
+    },
+    "launch.json": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-bounded-port-preparation-20261129-a/launch.json",
+      "sha256": "4eebda9d09bfd9f7aa5c22ffe5f1c7d09bc25be6b1b92ab017bd2b8688a94d47",
+      "bytes": 1929
+    },
+    "tail-settings.json": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-bounded-port-preparation-20261129-a/tail-settings.json",
+      "sha256": "6c673d252618a47570feb0847438c46ffd8a2a0d6e35ab8d4f11a3dd60f2efbf",
+      "bytes": 2114
+    },
+    "first-original-command-started.json": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-bounded-point-cache-port-observer-20261129-a/first-original-command-started.json",
+      "sha256": "187bbd780ecfe30292370b31a8b22de9fcfa05bd3eb8150ac7d392eaf6d5312e",
+      "bytes": 6597
+    },
+    "actual-original-command-terminal.json": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-bounded-point-cache-port-observer-20261129-a/actual-original-command-terminal.json",
+      "sha256": "a74b380dcda0e95f81ce8b5331d2a378aa7bf2078870119e1e805fe3168881e1",
+      "bytes": 10493
+    },
+    "execution.json": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-bounded-point-cache-port-20261129-a/execution.json",
+      "sha256": "cbf9ecea6eca92df8609aed02c5b4924a78cafe654b5fe21004cdb583bd88e60",
+      "bytes": 22184
+    },
+    "linear-port.unused_worker_exit.json": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-bounded-point-cache-port-20261129-a/linear-port.unused_worker_exit.json",
+      "sha256": "8418970e86ef512e571465cc4b82ea44e16685717df839d45fa7e2b19ae39283",
+      "bytes": 344
+    },
+    "linear-port.unused_worker_stderr.log": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-bounded-point-cache-port-20261129-a/linear-port.unused_worker_stderr.log",
+      "sha256": "df1bccf04058dc61e77bc5c6d1b81b53b3e680b0a0f28e0dd882011202e04b92",
+      "bytes": 2079
+    }
+  },
+  "owner_returncode": 1,
+  "remaining_live_members": 0,
+  "signals": [],
+  "actual_joined_utc": "2026-11-29T03:20:26.563222+00:00",
+  "actual_seconds": 78.94952231700154,
+  "actual_joined_children_peak_RSS_KiB": 216164,
+  "target_modes": 48,
+  "original_spacing": 3,
+  "quadrature": 512,
+  "no_prefix_BVP_or_full_collocation_Jacobian_called": true,
+  "no_whole_design_accepted": true,
+  "highest_whole_accepted_lambda": 0.128,
+  "scientific_scope": "Complete original linear-worker startup only; no nonlinear tail requests or full prefix BVP.",
+  "entry": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/export_bounded_point_cache_port.py",
+    "sha256": "052f587495fa1a5178a9c13183dcc53f07d986d525b392e964a7265c065a4074"
+  },
+  "original_exporter": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/recovered_q021/export_original_worker_port.py",
+    "sha256": "d877903064fdee3760dde0e407c84b2500b21492b7365d4e6cf389d8a87cdddf"
+  },
+  "cache_entry": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/bounded_tail_point_cache.mjs",
+    "sha256": "7cc1a5109bd654d8b69b3dfec9120097d9d76ff12bae38f99aebbfdbce626946"
+  },
+  "actual_status": "actual_original_worker_did_not_return_complete_port",
+  "actual_exporter_returncode": 1,
+  "exact_original_guard": "N > 4*M*spacing",
+  "actual_guard_values": {
+    "N": 512,
+    "M": 48,
+    "spacing": 3,
+    "required_strict_lower_bound": 576
+  },
+  "cause_observed": "Prepared target configuration omitted the original controller quadrature-doubling rule; original worker explicitly rejected it before ready.",
+  "error_is_mathematical_failure": false,
+  "error_is_proven_OOM": false,
+  "port_returned": false,
+  "tool_actual_exit_code": 1,
+  "tool_actual_session_id": 1746
+}

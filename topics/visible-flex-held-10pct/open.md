@@ -6,6 +6,8 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[M48原角向分辨率真实拒绝](notes/2026-11-29-design-M48-port-original-resolution-rejection.md)：1746工具/owner真1/remaining0，78.9495s/216164KiB，N512≤576被原worker拒；漏原倍增规则，无port/BVP/J，不判数学失败或OOM。独立后继按原规则N1024。
+
 [普通盘完整同模后继命令来源](notes/2026-11-29-design-ordinary-complete-same-M-stage-prepared.md)：四源真实compile/help0，root全文及tail独立核；真accepted原父和全PPoly/节点/mean/同设计合同后方能准备，ef490每新J原完整装配，不复用旧同点CSR；原c3单次RHS/已有table观察保持，未运行未来接受场。
 
 [最终全场与误差核完整原件已保存](notes/2026-11-29-full-field-port-kernel-durable-recovery.md)：两个顺序增量11+53原件、12+54create全真成功，索引6→7→8；当前253件76227982B，旧189/200映射不变、全部新原件与副本SHA再核。含M40完整最终run/raw/physical、M48失败/成功端口、partial核；未改变metric拒绝或生成新接受。
