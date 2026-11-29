@@ -19,3 +19,5 @@
 - [Run132完整原预算交付](../computations/run132-phase-dependent-fixed-initial-spheres-delivery.json)：每家真实重建固定g0，独立相位三维词及完整法球/闭球终场；实际结果待原note。
 
 - [Run121完整官方终态](../notes/2026-11-29-run121-compensated-common-rotation-official-terminal.json)：12/18全部g失败，9冻结/207相/21网未返，三主退出未知。
+
+- [Run122完整官方终态](../notes/2026-11-29-run122-curved-dwell-true-metric-triples-official-terminal.json)：三完整粗阶段仍全g失败，其余后缀与退出未知。

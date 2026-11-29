@@ -71,3 +71,9 @@ Run132的17科学件、10控制、完整request/parameters/delivery已逐文件�
 121官方run46285742402/1与三job均cancelled；12/18完整阶段全部g失败，九粗worker exit0、三主退出未知。六高阶段、九冻结、207相及21网未返；源参/原primary完整保，不猜取消原因。继续实际不同输入。
 
 本条公共Actions真实CLI pull于2026-11-29T23:43:33.301384+00:00至1341f090ed45008361293226010ba5c7e2f35b58后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 run122-official-terminal — Astra-larger-e4e2a2bf-20261126
+
+122官方run46287467262/1于23:08:51Z cancelled；middle三粗均exit0、仅03/04/05完整返，另六粗及三协调器退出未知。stage05真实8/8接受步和两个curved-dwell块确已动，但全relative g仍4.73711865；outer混合−2.531895、inner混合−1.003642如完整原表。0/9冻结、0/207相、0/21网，不将未返推成未起或成功。
+
+本条公共Actions真实CLI pull于2026-11-29T23:43:36.981775+00:00至1bb2e325dbfee7338431218b5bbd0f0beca03852后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
