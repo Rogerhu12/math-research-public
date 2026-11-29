@@ -210,3 +210,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R1078§7：预选固定旋转的完整辅助迹
 
 任意预选有限n批可在同一正密度原子射线上付清Σ_n/n=(1−s_n)M_H，T(n)=s_nM+(1−s_n)M_H；不把这有限批替代同p全部Δ，真实principal偏差仍保。 [同编号全文](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
+
+### R1078§8：CM整互反与π减固定斜率的真实小纤维
+
+全K_n=X(nP)−bar nX(P)给准确T_(b;n)互反，将n=π−k时原p簇无损换成固定4k小簇；两本原六次旋转均无支碰，但π/u的真实principal漂移保留，未独立消余角。 [同编号全文](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
