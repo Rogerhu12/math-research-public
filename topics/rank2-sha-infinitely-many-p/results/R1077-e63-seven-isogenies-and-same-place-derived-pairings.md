@@ -678,3 +678,69 @@ $$
 所写单位是局部解析芽的单位，未计算为固定跨 $p$ 常数。对任一真实原单轴 $t$，先施原来的有限角投影及同处局部化。若所得一变量源在指定无 $t$ 挠模中已可除 $t^2$，则两侧除 $t^2$ 再取 $t=0$ 的读数恰差 $u(0,0)$；或用相同的二阶系数特化，先前已为零的两项消去 $u$ 的导数。这个两变量比较没有把纯 $W$ 的二阶读数与原 $t$ 二阶直接等同。
 
 [Johnson–Leung–Kings，定理 5.4、5.5](https://epub.uni-regensburg.de/13800/1/MP52.pdf)。[Lamplugh，第三节与推论 3.9](https://arxiv.org/pdf/1611.05702)。
+
+## 42. 原普通Rankin切片上的全双二次域Kronecker测度
+
+**状态：本节全域测度及实际双分歧Gauss插值比较已证明；指定横向低阶矩的独立非零未证明。**
+
+沿用 §§35–41 的 $E=E_{63}$、$K=\mathbf Q(\delta)$、$\delta^2=-3$、$K'=\mathbf Q(b)$、$b^2=-7$、$F=KK'$。取 $\delta=1+2\omega$，$\kappa=2-\delta$。令 $a$ 是 $\operatorname{Gal}(F/K')$ 的非平凡元。固定 $\pi\equiv1\bmod252\mathcal O_K$，$p=N\pi>253$，$\beta=\bar\pi$，所有考虑的 $p$ 在 $F$ 全裂。以下只用 $f$ 的权二切片 $H=0$。$W$ 表示 $K'$ 的反圆分变形，$X$ 是圆分变量。有限角保持在 §36.3 的偶角。
+
+### 42.1. 正规全域试函数的标记和单位
+
+取 $\nu=(1+b)/2$ 和 $d=(\delta+b)/2=\omega+\nu$。两二次基判别式 $-3,-7$ 互素，其张量基是 $F$ 的整基。因而
+$$
+\mathcal O_F=\mathcal O_K\oplus\mathcal O_Kd,\qquad
+d^2-\delta d+1=0,\quad N_{F/K}d=1,\quad N_{F/K'}d=-1 .
+$$
+绝对判别式为 $441$。Minkowski 上界为 $(24/256)(4/\pi_{\mathbf R})^2\,21<4$；素数 $2$ 在 $K$ 惰性，$3$ 在 $K'$ 惰性，所以不可能有范数 $2,3$ 的素理想，类数为一。双二次域的三个二次子域为 $K,K',\mathbf Q(\sqrt{21})$，其根单位仅 $\mu_6$（次数 $4$ 的新圆分域若为双二次则含 $\mathbf Q(i)$）。实二次域无范数负一的单位，因为其范数方程模 $3$ 无解；最小大于一的正单位为 $(5+\sqrt{21})/2$，由迹 $t=3,4$ 时 $t^2-4$ 不属 $21\mathbf Q^{\times2}$，$t=5$ 可得。非实单位与其复共轭之比是根单位，模根单位与实单位的商嵌入 $\mu_6/\mu_6^2$。$d/\bar d=-1$，而 $d^2=-(5-\delta b)/2$ 是实基本单位或其倒数的负值。故 $\mathcal O_F^\times=\mu_6\times\langle d\rangle$。
+
+物理中心 Hecke 特征初为 $(\psi_{63}\circ N_{F/K})/N_{F/\mathbf Q}$，于主理想的无穷代数式为 $\overline{N}_{F/K}^{-1}$，驯因子为 $\varepsilon_{63}^{-1}\circ N_{F/K}$。为采用 Colmez–Schneps 中 $k=0,j=1$ 的 $N_{F/K}^{-1}$ 规范，以下用同一 $a$ 共轭整个特征，所得驯因子为 $\eta=\varepsilon_{63}\circ N_{F/K}$。确实曲线定义在 $\mathbf Q$ 上，所以 $\varepsilon_{63}(\bar t)=\overline{\varepsilon_{63}(t)}$。我们的所有有限变形都由 $K'$ 和 $\mathbf Q$ 取范数拉回，将一切理想同时换为 $a$ 共轭不改变相应的 $L$ 级数。
+
+实际驯导子为 $\mathfrak f_0=4\delta^4b\mathcal O_F$。在 $2$，$K'/\mathbf Q$ 分裂，两个 $K$ 的完成保留原导子 $4$。在 $\delta$，$F/K$ 局部未分歧二次，各高主单位商上的局部范数是有限域迹，满射；最后的非平凡导子层仍是 $\delta^4$。在 $\kappa,\bar\kappa$，$F/K$ 为驯分歧二次，单位范数在剩余域是平方。原六次角色变成本原三次角色，所以各自恰一阶。若 $\chi:\mathbf F_7^\times\to\mu_6$ 是 $\kappa$ 归约在 $\mu_6$ 上的逆映射，则 $z=x+dy$ 上的两七分量之积为
+$$
+\chi^2(x_\kappa+y_\kappa)\,\chi^{-2}(x_{\bar\kappa}-y_{\bar\kappa}).
+$$
+两非单位集上延零。两项分别来自 $d\equiv1,-1$，并保留 $\eta_2,\eta_\delta$ 全部因子。
+
+在 Colmez–Schneps II (2) 的广义格和中取完整单位试函数，即在 $\mathfrak f_0$ 支撑各素局部单位上用 $\eta$，其余整数上用格指示函数。对 $d$ 权为一，因为 $N_{F/K}d=1$。加上来自 $K'$ 单边有限 $\theta$ 和圆分 $\chi_X$ 的全部 $p$ 坐标后仍为一：$N_{F/K'}d=-1$，两有限变形在 $-1$ 上皆平凡。故可用同一个 $V=\langle d\rangle$ 与分母 $[\mathcal O_F^\times:V]=6$。单位作用只在全乘积上使用。按该文 II 引理 1 只有一组有向基 $B=(1,d)$ 或其倒序。$\operatorname{Tr}(B\cdot)$ 在 $p$ 处可逆，判别式 $-7$。III 定理 23、公式 (31) 把每一真正驯剩余类写成两份一维 Kronecker 级数的乘积；公式 (32) 保留每次双平移的 Poincaré 相位。非平凡的驯标记或 (32) 的平移不得逐项删去。实际全域有界测度使用 IV 引理 29–30、V 的主定理，因而单位轨的补偿不随所选 $p$ 导子遗漏。
+
+### 42.2. 全分歧 Gauss 插值与原 $f$-主导函数
+
+先用去半范数前的两坐标。令 $\theta$ 为 $K'$ 普通单边射线的一有限角色，$\chi$ 为偶 $p$ 幂 Dirichlet 角色，$\epsilon=\epsilon_{g_\theta,p}$。使全域扭为
+$$
+\xi=(\theta\circ N_{F/K'})(\chi^{-1}\circ N_{F/\mathbf Q}).
+$$
+在 $K'$ 的两个 $p$ 位，$\theta$ 的单位输入为 $1,\epsilon$，故在每一个 $K$ 半边，$\xi$ 的两个单位输入是 $\chi^{-1},\epsilon\chi^{-1}$。有 $\xi^a=\xi$。§35.2 的 $\lambda\iota|_{G_F}=1$ 连同张量诱导给
+$$
+L(f,g_\theta,\chi^{-1},1)
+  =L_F((\bar\psi_{63}\circ N_{F/K})N_{F/\mathbf Q}^{-1}\,\xi,0).
+$$
+在 $2,3,7$，所有 $\theta,\chi$ 都未分歧，§35.2 的不变量和非本原 Euler 比保持原样（均无附加因子）。对每个固定非平凡 $\theta$ 选 $\chi$ 的导子 $p^r$ 严格超过两处的导子，即 $\chi$ 和 $\chi\epsilon^{-1}$ 均本原于同一 $p^r$。对 $\theta=1$ 只需 $\chi$ 非平凡。Loeffler 命题 2.12 对非平凡 $\epsilon$ 给出实际当地因子
+$$
+(\alpha_f\alpha_g)^{-r}G(\chi)
+(\alpha_f\beta_g)^{-r}G(\chi\epsilon^{-1})
+=\beta^{-2r}G(\chi)G(\chi\epsilon^{-1}).
+$$
+这里 $G(\varphi)=\sum_{t\bmod p^r}\varphi(t)e^{2\pi i t/p^r}$，$\beta_g=\epsilon_{g,N}(p)/\alpha_g$，$\epsilon_{g,N}(p)=\chi_{-7}(p)=1$，$\alpha_f^2=\beta^2$。$\theta=1$ 时用同文命题 2.10。权 $2,1$ 与临界整数 $1$ 给出的剩余周期和 $\mathcal E(f)\mathcal E^*(f)$ 均固定。
+
+以下逐项核另一侧的同一局部因子。对 $\Psi=((\bar\psi_{63}\circ N_{F/K})/N_{F/\mathbf Q})\xi$，其主理想式为 $\lambda_\infty(z)\eta(z)\xi_\pi(z)\xi_\beta(z)$，$\lambda_\infty(z)=N_{F/K}(z)^{-1}$。选 $\delta_0=\pi^r c$，使 $\mathcal C=(c)^{-1}$ 整且互素于 $p\mathfrak f_0$，$c\equiv1\bmod\mathfrak f_0$，$c\equiv\pi^{-r}\bmod\beta^r$。可取 $c=1/s$，用 CRT 选整 $s$ 对模 $\mathfrak f_0,\beta^r,\pi$ 的剩余为 $1,\pi^r,1$。因 $\pi\equiv1\bmod252$，$\delta_0$ 在所需的相反半边及驯部同余 $1$。Flórez §5.2.2 的显式局部根数规范（与 Colmez–Schneps IV 引理 29 的自对偶 Fourier 规范相同，换负号只评价偶角色于 $-1$）为
+$$
+\frac{\Psi(\mathcal C^{-1})\,\lambda_\infty(\delta_0)^{-1}}{p^{2r}}
+\sum_{z\in(\mathcal O_F/\pi^r)^\times}
+\xi_\pi(z)^{-1}\exp(2\pi i\,\mathrm{Tr}_{F/\mathbf Q}(z/\delta_0)).
+$$
+加性字符在两份 $\mathbf Q_p$ 上的尺度均为 $\beta^r/c$，因为 $\delta_0^{-1}=s/\pi^r$ 在其它地方整、且 $p^r/\delta_0=\beta^r/c$。$p$ 不整除 $\mathfrak D_F$。两次缩放共给 $\xi_\pi(\beta^r/c)$。以主理想式代入 $\Psi((c))$，所得完整乘子是
+$$
+\frac{\lambda_\infty(\pi^r)^{-1}}{p^{2r}}\,
+\xi_\pi(\beta)^r\xi_\beta(\pi)^{-r}
+G(\chi)G(\chi\epsilon^{-1}).
+$$
+由 $a\beta=\pi$ 和 $\xi^a=\xi$，两个实际相位完全抵消；首因子等于 $\beta^{-2r}$。若改变全域加性 Fourier 的共同符号，由偶性仍得同一个积。这个计算使用真正的两半边和两局部 Gauss 和。
+
+也可直接从 Colmez–Schneps IV 引理 29 检验两种规范。该文的素理想角色以 uniformizer 的逆 idèle 定值。在 $v\mid\pi$ 的分歧单位角色上，将该引理的 Fourier 恒等式取于 $p^{-r}$：自对偶 Haar 的单位剩余类体积为 $p^{-r}$，故 $W_v(\Psi)=\Psi_v(p)^r G(\xi_v^{-1})/p^r$，共同的加性负号按上文处理。对主 idèle $\pi$ 用全域乘积关系及 $\eta(\pi)=1$，有 $\prod_{v\mid\pi}\Psi_v(\pi)=\pi^2\xi_\beta(\pi)^{-1}$。再把 $p=\pi\beta$ 代入，各 $v\mid\pi$ 的 $\beta$ 都是单位，故 $\prod_{v\mid\pi}\Psi_v(p)=\pi^2\xi_\pi(\beta)\xi_\beta(\pi)^{-1}$。这直接给上式，包括 $p^{-2r}$ 及两个相消的相位。
+
+在归一中两侧的无穷及 $p$ 进基本周期都固定，因为 $k=0,j=1,n=2$。可不用辨认一个超越周期比：选 $\theta=1$ 且 $\chi_0$ 充分深使两个有理曲线的圆分中心均非零（Rohrlich），在该点定非零标量，再对比任意 $(\theta,\chi)$ 与 $(1,\chi_0)$ 的两个代数比。上述同一 Galois 诱导及局部计算显示这两个比相等。对固定有限 $\theta$，所有充分深的 $\chi$ 已给两有界函数的相等；对全部有限 $\theta$ 再作一次同样的唯一性。这里可用积分系数的完备离散赋值环上的 Weierstrass，或等价地对有限群环作 Fourier 反演。Colmez–Schneps 的系数在最大未分歧完备化的整数环，值群离散；逐个有限角色只作有限分歧扩张。$f$ 固定普通，Hida 的有界圆分/第二权函数仅有固定 $f$ 的 congruence 分母。于是相应的全二变量有界函数在固定倍数下相等。最后在两边同时施行 $p$ 为奇数时的平方根圆分坐标变换，得到 §§39–41 的原 $(W,X)$ 切片。其坏时 $\operatorname{ord}_{W}|_{X=0}\ge 2s_E$ 约束也作用于这一真正 $F$ 上的测度。
+
+这一比较把全部驯标与未分歧相位固定。单个横向对数矩的非零性尚须另证。
+
+[Colmez–Schneps, Compositio Math. 82 (1992), 143–187，II 引理 1、III 定理 23、IV 引理 29–30 与 V 主定理](https://www.numdam.org/item/CM_1992__82_2_143_0/)。[Loeffler, 命题 2.10、2.12](https://arxiv.org/pdf/1704.04049)。[Flórez, arXiv 版本 §5.2.2，有限 Gauss 和的定标](https://arxiv.org/pdf/2412.11332)。

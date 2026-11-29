@@ -579,3 +579,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R295§51：同一局部signed整基与BFH二次扭见证参考所有负权非零
 
 在初值非零的同一角上，BFH选局部全分裂的正二次扭；原Kato特化的共同局部泛函若杀参考signed基也必杀该扭，与其非零中央值矛盾。得到每个r的参考非零，不改变主曲线、不推出估值单位。 [同编号全文](results/R295-original-s-negative-rays-and-integral-sphere-readers.md)。
+
+### R1077§42：全双二次域母量与原Rankin切片的双Gauss比较
+
+固定F的整迹基、全单位群、驯导子和原两七角；共轭整个无限型及驯角后用CS92完整有界测度。全部深有限角逐项保两p分歧Gauss及互相消去的未分歧相位，以两个变量的有界唯一性识别原Rankin切片；坏时W阶≥8移到同一母。 [同编号全文](results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
