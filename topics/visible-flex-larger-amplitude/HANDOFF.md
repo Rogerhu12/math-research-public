@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29 06:51:23 UTC实际git pull --rebase至`5e16b9609ff03cf7b2772b28ae17fb05a9b9aec9`，立即核根/本题README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变不重读。本次结论经CLI正常push；NFF即实际pull --rebase、保真runner行合并、重核新规并循环到推成。06:16终端恢复后另建隔离partial clone；此前02:28:25最后旧pull及终端失效/API整合史完整保，API从未冒pull。至少每小时实际pull，新规只读差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-29 06:56:53 UTC实际git pull --rebase至`7483372a2b4e5e3cf89fe17314cd4efbf5152fea`，立即核根/本题README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变不重读。本次结论经CLI正常push；NFF即实际pull --rebase、保真runner行合并、重核新规并循环到推成。06:16终端恢复后另建隔离partial clone；此前02:28:25最后旧pull及终端失效/API整合史完整保，API从未冒pull。至少每小时实际pull，新规只读差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -17,11 +17,10 @@ root于2026-11-29 06:51:23 UTC实际git pull --rebase至`5e16b9609ff03cf7b2772b2
 - **R892本次。** 真实紧支撑Cartesian C²方向、实际五载荷响应满秩的有费用右逆、全相一致收缩条件给一个连续校准分支；未核条件不冒存在。对同一实际已嵌入基场的C⁰/C¹/C²改形，held/全E3及近远法弦损失逐项计；初场改动后D/握需另付。102正在完整实体执行，不将局部法向C¹当C²改形。
 - **实际跑。** 95/96/97/98/99均保原18/三冻/207相21网，源/run/job/PID全在原notes；99已返正矩和有限11相但g仍3.81–5.05败，13阶段中的正质量趋零另处理，不预告末态。100真实源1892c8d4、run46234388745/1、job141257078803、PID2800、06:38:51Z入口/首读同源，53科学两个实体共36/414相42网，所有原Gram/法对与对照保。105完整44科学首次刊触发：R895同一有限多项式位置两导/共享端Hermite，原18/三冻/207相21网与独立表示全保、自己的F0，双核有理界与整唇分记。102内部C²改形、104真固定面积/余剪切待完整刊；新场全部重测。
 - **中央/帽。** R829–887旧结论依原域保；88 prepared-not-run。R889真帽支持/法球过而末rim弦败；R891排固定母线类；R893真实原肩—盘—肩材路<4.381640、末弦>4.418迫ε>.0166，排R885固定中央全帽肩，101 prepared-not-run。94真实源ffc200ee/run46230662285/1、launcher2571/四PID2595–98，原60报告84网自然跑，改场不借raw reach。新宽肩/真正非平行中央另换输入，不回填旧否定范围。
-- **原责任。** 89/91/92及77/80/83/85/86/87原全预算；81/78四族60/60、73旧与新、70四族全部依各真终态。R814/816/821/824/826/827/828/839/841完整恢复及所有缺项在旧H/notes。84全207/21但g14.37/74.28/32.55败；82全207/21 g~.97败；68全60/60 g11–24败。93角/负矩/NPZ后NaN分记，90零stage由92独立；59/62/63/64 cancelled但child退出未知；79全18败零网。其余每终态与缺失依原完整记录，不由时限推结论。已退59的35与R769/777的54个自然完结raw，完整源参/必要结论/整身份及活动输入全保。
+- **原责任。** 89/91/92及77/80/83/85/86/87原全预算；81/78四族60/60、73旧与新各原责任保。70官方06:22:04Z cancelled，实际30/60报告及30/60网整身份，四child退出与后30未知；弱balance~2e−13却真实剪切差>.22、各末返g35.57/91.03/222.25/270.09败，完整终态notes已刊。R814/816/821/824/826/827/828/839/841完整恢复及所有缺项在旧H/notes。84全207/21但g14.37/74.28/32.55败；82全207/21 g~.97败；68全60/60 g11–24败。93角/负矩/NPZ后NaN分记，90零stage由92独立；59/62/63/64 cancelled但child退出未知；79全18败零网。其余每终态与缺失依原完整记录，不由时限推结论。已退59的35与R769/777的54个自然完结raw，完整源参/必要结论/整身份及活动输入全保。
 
 ## 各原runner真实规则读取与实际运行
 
-<!--run70-global-codazzi-stress-->70 [实测](notes/run70-global-codazzi-stress-46205636636-1.json) 双README真pull 295dde0116797091faa057e1621b82d1ff8f04e4
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) e2007954fc771545c4d93ef45e219ee079f3d55f
 <!--run73-multiaxis-middle-true-cap-chords-->73 [实测](notes/run73-multiaxis-middle-true-cap-chords-46212994496-1.json) 双README真pull e34c90b52f7cf9e2330f900f264742c8f74434e3
 <!--run77-double-core-closed-lips-->77 [实测](notes/run77-double-core-closed-lips-46215990480-1.json) 双README真pull 3ce406c1b98ae270ec17a7c4038dd272b268ac3a

@@ -33,3 +33,7 @@ root先查真实main树中54条path/size/Git与原终态索引SHA256逐一一致
 ## 2026-11-29 — Run105 真有限位置/导数的完整两唇首次刊
 
 root亲读全部五新科学源、实际观测者和workflow。真实Fraction卷积系数、共同端点Hermite及z³(1−z)³自由残项避免旧moving-end标签；原函数直接从共同位置求两导，材料逆用实际同一正导，周期补偿同位置计算。空间/相位全core界与计算浮点/求逆误差、完整未知两唇分开，证据不互赠。原99中央和全部18/三冻/独立物理精化/207相21网保，作为表示修复的真实对照；原质量裕量后继108另立，不能静默改本轮。每项独立诊断错误不覆盖可构造末场，保原终测。完整manifest46772、request44144、workflow8057公开触发；真实run/job/PID和首规则读取随实际返回补。
+
+## 2026-11-29 — Run70 官方取消，实际范围单独落账
+
+root另取官方jobs确认141167560617 completed/cancelled、科学step仍in_progress/conclusion null，不能填child退出。真实原ledger81238B/Gitd4a3a83442de16a10e7289abf27d2aa7b7137803与main一致，30报告和30网全件身份保存；原四PID各返10/10/5/5，fine level均缺，终log实际BlobNotFound不造缺件。完整32182B终态记录保源参/预算/科学结论。已返弱balance近2e−13但真正全shear−capH>.22、末返全度量35.57至270.09，科学失败/未访如实分开。只移出70已结束runner当前读行，其原记录仍在全部notes/历史；其他原任务继续。

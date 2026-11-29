@@ -131,3 +131,7 @@
 ## Run105 — R895 一致有限多项式双核上的完整实体
 
 [全交付](../computations/run105-finite-polynomial-core-torus-delivery.json)46772B/Git4939a550104902bd5db40137d29d725d7f5543fb；request44144B/08862e9592299d6768a15662e42ea04d345d2599、workflow8057B/edfe5dc8de9d0d6b19f5205d8225cdde46254b9a。44整科学与原99实体全部预算：18拟合、三固定17/33/65、独立1/1.5/2物理代表、207相21整网。实际profile共享端点且剩余项z³(1−z)³保C²，真正原函数和材料逆两导一致；每有限divisor有理Bernstein界/角正性/同phase全双core与完整唇结果分记，自己的F0。尚未收到实际run时无有限成功数据。
+
+## Run70 — 原四支真实取消终态与完整已返范围
+
+[完整终态](../notes/2026-11-29-run70-original-cancelled-four-stress-spheres.json)32182B/Git6aca96fbd73b94ee0bd21566ab3f73b7ae31923c。run46205636636/1、job141167560617、源4a15119d0fd9f49bb54affa5c5ddcb68e9a1df8c，官方06:22:04Z cancelled；21原科学源、实际环境/入口/四PID和30报告/30整网身份全保。原60/60中后30均未返，四child退出码/私有后续未知，终log BlobNotFound不猜因。最后各返g35.5713/91.0279/222.248/270.095；投影弱balance约2e−13并未支付真剪切>.22、Gauss48–68、period及曲率，未达到完整目标。
