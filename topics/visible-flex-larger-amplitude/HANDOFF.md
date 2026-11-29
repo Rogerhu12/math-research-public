@@ -38,8 +38,8 @@ root于2026-11-29 04:54:59 UTC因02:30终端实际断连/恢复超时按§8从�
 <!--run81-compressing-caps-active-sectors-->81 [实测](notes/run81-compressing-caps-active-sectors-46219087531-1.json) 双README真pull 19aebbeb7f236eaf0e02a783716fc0e7efac2d73
 <!--run64-shared-rim-continuation-->64 [实测](notes/run64-shared-rim-continuation-46200361420-1.json) 双README真pull ea010001e7e81e42b739d3e808aa95dca6152259
 <!--run87-feedback-sleeve-signed-flow-->87 [实测](notes/run87-feedback-sleeve-signed-flow-46224028273-1.json) 双README真pull da93294cbeb590575f66387263706fed43730433
-<!--run84-wide-periodic-lip-reach-->84 [实测](notes/run84-wide-periodic-lip-reach-46221177238-1.json) 双README真pull 72e18049a93f690b3b0246ae4a2aa2272979ffc9
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull d388e73c379fa97fb536552ad21dc7bcb6b8885a
 <!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull b603593c55ca165c19d2cc9f17e1385577fad031
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 0255434108e2a9a52a1f123d0924d3370e086b81
 <!--run91-positive-packet-periodic-cauchy-->91 [实测](notes/run91-positive-packet-periodic-cauchy-46226665358-1.json) 双README真pull ac24075d2ebf9b68d3d8932ae4dd9a6b205e765e
+<!--run84-wide-periodic-lip-reach-->84 [实测](notes/run84-wide-periodic-lip-reach-46221177238-1.json) 双README真pull ae611075b602717d0a3dfa7cd6d021d448b622f2
