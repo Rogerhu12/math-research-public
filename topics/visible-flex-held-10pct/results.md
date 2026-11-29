@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R115：二重固定帽的四相位全欧氏判别及q20闭合窗口](results/R115-twofold-fixed-cap-orbits-and-q20-closure-window.md)：已证明不用完整活动矩/插柱的δE=max_t>0判别；R11真前缀允许C0≤.0025变化，最终全图R≤1.6、尾帽|z|≥.321、σ≥.096/K≤125/12时held/D>.10015及reach/D≥.03。高幅完整非线性尾与同g加密仍待实付。
+
 - [R108](results/R108-two-fixed-phase-euclidean-witnesses-by-cap-symmetry.md)：已证明固定canonical帽与非圆赤道给全欧氏群非全等；对R87/R107的准确长圆弧终核，整个相位段任意不同图两两非全等，终点δE严格正，免定性验收的活动矩/尾通量链。完整闭图、度量与reach仍须实际构造。
 
 - [R107](results/R107-actual-circle-center-and-shorter-material-window.md)：已证明由补弧总长度得到真实圆心统一下界；同R87条件held/D>.137517190，并给S=.58、Ω=.61的较短窗条件held/D>.102390884。实际48系数的两条λ1核心积分已区间包围，未接受新BVP或完整闭族。
