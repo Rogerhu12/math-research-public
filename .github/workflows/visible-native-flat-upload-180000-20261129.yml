@@ -1,0 +1,74 @@
+name: Verify native flat upload and round trip of 180000 original byte files
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/visible-native-flat-upload-180000-20261129.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-pinned-flat-upload-round-trip
+  cancel-in-progress: false
+jobs:
+  round-trip:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py
+            /.github/workflows/visible-native-flat-upload-180000-20261129.yml
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the pinned upload action after verifying all three official Git blobs
+        shell: bash
+        run: |
+          echo '7693f9c57c7218f8a1ccc561345af85be1dedd175cf5eb26c271b7519917a2f2  topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py' | sha256sum -c -
+          python topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py bootstrap \
+            --receipt "$RUNNER_TEMP/native-upload-bootstrap.json"
+      - name: Write the original flat fixture and exact per-file manifest
+        shell: bash
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py make-fixture \
+            --receipt "$RUNNER_TEMP/native-upload-bootstrap.json" \
+            --directory "$RUNNER_TEMP/flat-180000"
+      - name: Upload all original paths with the verified action
+        id: uploaded
+        uses: ./.github/actions/visible-original-upload
+        with:
+          name: visible-native-upload-180000-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/flat-180000/
+          include-hidden-files: true
+          compression-level: 1
+          if-no-files-found: error
+          retention-days: 30
+      - name: Verify the returned ZIP and all fixture names and native bytes
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RETURNED_ID: ${{ steps.uploaded.outputs.artifact-id }}
+          RETURNED_DIGEST: ${{ steps.uploaded.outputs.artifact-digest }}
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py verify-fixture \
+            --receipt "$RUNNER_TEMP/native-upload-bootstrap.json" \
+            --directory "$RUNNER_TEMP/flat-180000" \
+            --artifact-id "$RETURNED_ID" --artifact-digest "$RETURNED_DIGEST" \
+            --verification-receipt "$RUNNER_TEMP/native-upload-all-files-verified.json"
+      - name: Preserve the independent verification receipt
+        if: success()
+        uses: ./.github/actions/visible-original-upload
+        with:
+          name: visible-native-upload-180000-byte-receipt-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/native-upload-all-files-verified.json
+          retention-days: 30
+          if-no-files-found: error
