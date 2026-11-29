@@ -135,10 +135,12 @@ def future_common(port):
     tc,uc=proj.common_grid(port)
     future_t=[tc]
     future_u=[uc]
-    for spans,modes in ((24,12),(48,18),(48,22),(96,30)):
-        future_t.extend([(np.arange(3*spans+3)+.5)/(3*spans+3),np.arange(spans+1)/spans])
-        angles=max(65,3*modes+5)
-        future_u.append((np.arange(angles)+.271)*np.pi/(3*angles))
+    # The 96-stage training grid revealed a curvature peak hidden by the
+    # old common observer. Include this exact Cartesian sampling product.
+    spans,modes=96,30
+    future_t.extend([(np.arange(3*spans+3)+.5)/(3*spans+3),np.arange(spans+1)/spans])
+    angles=max(65,3*modes+5)
+    future_u.append((np.arange(angles)+.271)*np.pi/(3*angles))
     return np.unique(np.concatenate(future_t)),np.unique(np.concatenate(future_u))
 
 
@@ -212,7 +214,8 @@ def main():
             proj.emit("native_exact_embedding",**info)
         else:
             warm=design.transfer(x,sp,new)
-        stage=proj.Stage(ports,cap,new,o.out/("true-design-%d-m%d"%new),common,None)
+        label="true-design-%d-m%d"%new if o.nested_design else "true-design-%d"%new[0]
+        stage=proj.Stage(ports,cap,new,o.out/label,common,None)
         x,row=stage.run(warm,o.design_steps,o.top);sp=new
         design_values.append((sp,x.copy()))
     design.target_frozen=lambda *a:metric.target(design,*a)
