@@ -1,0 +1,293 @@
+"""Enclose the full canonical Gram with its actual two-coordinate material composition."""
+import argparse
+import copy
+from fractions import Fraction as Q
+import hashlib
+import importlib.util
+import json
+import math
+import os
+from pathlib import Path
+import subprocess
+
+for key in ("OPENBLAS_NUM_THREADS","OMP_NUM_THREADS","MKL_NUM_THREADS"):
+    os.environ[key]="1"
+import numpy as np
+from mpmath import iv
+
+ROOT=Path(__file__).resolve().parent
+sp=importlib.util.spec_from_file_location("true_raw_jets",ROOT/"3f95_strong_99958_correlated_jets.py")
+raw=importlib.util.module_from_spec(sp)
+sp.loader.exec_module(raw)
+I=raw.I
+M=raw.M
+I2=I.pt(2.)
+iv.dps=45
+
+
+def affine(a,v,b,w):
+    return [I.add(I.mult(a,x),I.mult(b,y)) for x,y in zip(v,w)]
+
+
+def jacobian(clock):
+    a,b=clock[1,0]
+    c,d=clock[0,1]
+    return (I.add(I.pt(1.),a),b),(c,I.add(I.pt(1.),d))
+
+
+def pulled(jets,clock,second):
+    v,u=jets[1,0],jets[0,1]
+    (a,b),(c,d)=jacobian(clock)
+    V=affine(a,v,b,u)
+    U=affine(c,v,d,u)
+    if not second:
+        return V,U
+    A,B,D=jets[2,0],jets[1,1],jets[0,2]
+    H=[]
+    for (p,q),(r,z),key in (((a,b),(a,b),(2,0)),((a,b),(c,d),(1,1)),((c,d),(c,d),(0,2))):
+        cr=I.add(I.mult(p,z),I.mult(q,r))
+        pure=affine(I.mult(p,r),A,I.mult(q,z),D)
+        extra=affine(clock[key][0],v,clock[key][1],u)
+        H.append([I.add(x,I.add(y,I.mult(cr,t))) for x,y,t in zip(pure,extra,B)])
+    return V,U,*H
+
+
+def metric(V,U):
+    return I.normsq(V),I.dot(V,U),I.normsq(U)
+
+
+def normalized_spectral(vals,e,g):
+    q,f,p=I.div(vals[0],e),I.div(vals[1],I.iroot(I.mult(e,g))),I.div(vals[2],g)
+    mid=I.mult(I.add(q,p),I.pt(.5))
+    dif=I.mult(I.sub(q,p),I.pt(.5))
+    rad=I.iroot(I.add(I.square(dif),I.square(f)))
+    md=I.iroot(I.square(mid))
+    return I.add(md,rad)
+
+
+def repair(jets):
+    return {k:[raw.angular.widen(x,2e-12) for x in v] for k,v in jets.items()}
+
+
+def exact_point_lower(physical,target,t):
+    jets=repair(physical.jets(t,t,0.,((1,0),(0,1))))
+    V,U=jets[1,0],jets[0,1]
+    E,F,G=metric(V,U)
+    e,g,_,_,_=target.interval(t,t)
+    vals=I.sub(E,e),F,I.sub(G,g)
+    lam=normalized_spectral(vals,e,g)[0]
+    idx=int(np.argmax(lam))
+    return float(lam[idx]),idx
+
+
+def bounds(physical,target,chart,t0,t1,halfangle):
+    L=physical.L
+    tm=(t0+t1)/2
+    ds=M.qbox(Q(L)*(t1-t0)/2)[1]
+    center_chart=chart.jets(tm,tm,0.)
+    entire_chart=chart.jets(t0,t1,halfangle)
+    h0,h1=entire_chart[0,0]
+    lo_t=I.lo(M.qbox(t0)[0]+I.lo(float(np.min(h0[0]))/L))
+    hi_t=I.hi(M.qbox(t1)[1]+I.hi(float(np.max(h0[1]))/L))
+    # The global positive-map check below and its exact identity boundary prove
+    # that the transformed annular coordinates remain inside their closed domain.
+    left=max(Q(0),min(tm,Q(float(lo_t))))
+    right=min(Q(1),max(tm,Q(float(hi_t))))
+    angle_width=I.hi(halfangle+raw.box_abs(h1))
+    pm=physical.jets(tm,tm,0.,((1,0),(0,1)))
+    pw=physical.jets(left,right,angle_width)
+    # Mean-value transport from the uniform angular table to the real deformed
+    # center (s+A,u+B). The offset retains both sign and component correlation.
+    a,b=center_chart[0,0]
+    for key,d1,d2 in (((1,0),(2,0),(1,1)),((0,1),(1,1),(0,2))):
+        move=affine(a,pw[d1],b,pw[d2])
+        pm[key]=[I.add(x,y) for x,y in zip(pm[key],move)]
+    pm,pw=repair(pm),repair(pw)
+    Vc,Uc=pulled(pm,center_chart,False)
+    center=metric(Vc,Uc)
+    V,U,A,B,D=pulled(pw,entire_chart,True)
+    physical_box=metric(V,U)
+    Es=I.mult(I2,I.dot(V,A))
+    Fs=I.add(I.dot(A,U),I.dot(V,B))
+    Gs=I.mult(I2,I.dot(U,B))
+    Eu=I.mult(I2,I.dot(V,B))
+    Fu=I.add(I.dot(B,U),I.dot(V,D))
+    Gu=I.mult(I2,I.dot(U,D))
+    e,g,ep,gp,edge=target.interval(t0,t1)
+    em,gm,_,_,_=target.interval(tm,tm)
+    values=[]
+    for i,(sg,ug,ref,at,refp) in enumerate(zip((Es,Fs,Gs),(Eu,Fu,Gu),(e,I.pt(0.),g),(em,I.pt(0.),gm),(ep,I.pt(0.),gp))):
+        whole=I.sub(physical_box[i],ref)
+        if edge:
+            spread=I.hi(I.hi(ds*raw.box_abs(sg))+I.hi(halfangle*raw.box_abs(ug)))
+            taylor=I.sub(raw.angular.widen(center[i],spread),ref)
+        else:
+            slope=I.sub(sg,refp)
+            spread=I.hi(I.hi(ds*raw.box_abs(slope))+I.hi(halfangle*raw.box_abs(ug)))
+            taylor=raw.angular.widen(I.sub(center[i],at),spread)
+        l,h=np.maximum(whole[0],taylor[0]),np.minimum(whole[1],taylor[1])
+        if np.any(l>h):
+            raise ArithmeticError("Direct and correlated canonical intervals disagree")
+        values.append((l,h))
+    spectral=normalized_spectral(values,e,g)
+    true_mid=normalized_spectral((I.sub(center[0],em),center[1],I.sub(center[2],gm)),em,gm)
+    return spectral[1],true_mid[0]
+
+
+def framefile(directory,n):
+    path=directory/f"true-half-position-{n}.json"
+    if not path.exists():
+        subprocess.run(["node",str(ROOT/"3f95_r327_position_enclosure.cjs"),"--grid","half",
+                        "--nodes",str(n),"--panels","8192","--out",str(path)],check=True)
+    return path
+
+
+def check_map(F,path,physical):
+    with np.load(path,allow_pickle=False) as v,np.load(physical,allow_pickle=False) as p:
+        if str(v["frozenSHA"])!=F.ids[2] or float(v["L"])!=F.L:
+            raise ValueError("Wrong material chart")
+        if (str(v["physicalSHA"])!=F.ids[5] and ("fixedMaterialChartSHA" not in p
+                                                 or str(p["fixedMaterialChartSHA"])!=M.energy.canon.digest(path))):
+            raise ValueError("Chart and actual finite position identities differ")
+        return F.chart.diffeo(v["C"],int(v["spans"]),int(v["modes"]),float(v["cap"]),F.L)
+
+
+def main(o):
+    F,ids=M.energy.input_field(o)
+    F.ids=ids
+    _,dc=F.ends.incoming_modes(80)
+    incoming=hashlib.sha256(np.ascontiguousarray(dc).view(np.uint8)).hexdigest()
+    disk=None
+    if ids[0]=="acd211cb7d54fd40a1237e1271481f502db052852b727b30f79ac382c28052fd" and incoming!="d8930728430b9e3bef602662c28fb5cec1fef3e61edae5fccffde1f453971e19":
+        raise ValueError("True native boundary matches the historical collar but the regenerated compact lift differs")
+    if ids[1]!="648b98fba148a52242d23a42d2fd5179c25f5287e8e35c45e3f282e130bfea65":
+        sp=importlib.util.spec_from_file_location("current_production",ROOT/"3f95_strong_99958_adaptive_production.py")
+        provider=importlib.util.module_from_spec(sp)
+        sp.loader.exec_module(provider)
+        provider.verify_disk(o.port)
+        disk=M.energy.canon.digest(o.port.parent/"r332-r330-candidate-proof.json")
+    o.work.mkdir(parents=True,exist_ok=True)
+    positive=check_map(F,o.chart,o.physical)
+    if positive["squaredFrobeniusUpper"]>=1:
+        raise ArithmeticError("Global closed annulus contraction not certified")
+    cgfile=framefile(o.work,181)
+    gg=raw.angular.AngularFrame(F,181,json.loads(cgfile.read_text()))
+    additional=set(M.edges(F))
+    with np.load(o.chart,allow_pickle=False) as c:
+        cap=Q(float(c["cap"]))
+        additional.update(cap*Q(v) for v in np.linspace(0,1,int(c["spans"])+1))
+    target=raw.Target(raw.Physical(F,gg,additional,False))
+    # A genuine coarse field for precisely this same g: h24 alone on the two fixed
+    # collars and raised port, with zero local physical increments and identity chart.
+    coarse=copy.copy(F)
+    rg,m,C=coarse.core
+    coarse.core=(rg,m,np.zeros_like(C))
+    coarse.W=np.zeros_like(F.W)
+    coarse_state=raw.Physical(coarse,gg,additional,True)
+    coarse_witness=(-1.,None,None)
+    for i in range(o.coarse_samples+1):
+        t=Q(i,o.coarse_samples)
+        lo,index=exact_point_lower(coarse_state,target,t)
+        if lo>coarse_witness[0]:
+            coarse_witness=lo,str(t),index
+    print(json.dumps(dict(stage="actual-coarse-h24-point-lower",bound=coarse_witness[0],
+                          normalized_t=coarse_witness[1],angle_index=coarse_witness[2],nodes=181,
+                          h24=ids[3],frozen=ids[2])),flush=True)
+    records=[]
+    pending=None
+    passed_upper=0.
+    true_lower=0.
+    previous_count=None
+    base=None
+    for depth in range(o.depth+1):
+        n=o.angles*2**depth
+        file=framefile(o.work,n)
+        frame=raw.angular.AngularFrame(F,n,json.loads(file.read_text()))
+        physical=raw.Physical(F,frame,additional,True)
+        chart=raw.Chart(F,o.chart,frame)
+        half=I.iv_pair(iv.pi/(6*n))[1]
+        pending_next={}
+        total=0
+        pass_count=0
+        current_upper=0.
+        candidate_floor=0.
+        stop=coarse_witness[0] if o.threshold is None else o.threshold
+        if stop<=0:
+            raise ArithmeticError("Need a strictly positive comparison threshold")
+        knots=sorted(additional)
+        for span,(a,b) in enumerate(zip(knots[:-1],knots[1:])):
+            coarse_count=max(1,math.ceil((b-a)*o.radial))
+            count=coarse_count*2**depth
+            for j in range(count):
+                key=(span,j)
+                if pending is None:
+                    use=np.arange(n)
+                else:
+                    parent=(span,j//2)
+                    if parent not in pending:
+                        continue
+                    children=pending[parent]
+                    use=np.sort(np.r_[2*children,2*children+1])
+                l=a+(b-a)*Q(j,count)
+                r=a+(b-a)*Q(j+1,count)
+                if o.pilot_span is not None and span!=o.pilot_span:
+                    continue
+                limit,low=bounds(physical,target,chart,l,r,half)
+                if not np.isfinite(limit).all():
+                    raise ArithmeticError("Nonfinite interval result")
+                candidate_floor=max(candidate_floor,float(low[use].max()))
+                good=use[limit[use]<stop]
+                bad=use[limit[use]>=stop]
+                if len(good):
+                    passed_upper=max(passed_upper,float(limit[good].max()))
+                if len(bad):
+                    pending_next[key]=bad
+                total+=len(use)
+                pass_count+=len(good)
+                current_upper=max(current_upper,float(limit[use].max()))
+        if depth==0:
+            base=n*sum(max(1,math.ceil((b-a)*o.radial)) for i,(a,b) in enumerate(zip(knots[:-1],knots[1:]))
+                       if o.pilot_span is None or i==o.pilot_span)
+            if total!=base:
+                raise ArithmeticError("The initial proof forest has an axial or angular gap")
+        elif total!=4*previous_count:
+            raise ArithmeticError("The unresolved proof forest was not completely subdivided")
+        previous_count=sum(map(len,pending_next.values()))
+        if previous_count!=total-pass_count:
+            raise ArithmeticError("Duplicate or omitted unresolved boxes")
+        true_lower=max(true_lower,candidate_floor)
+        record=dict(depth=depth,checked=total,passed=pass_count,remaining=previous_count,
+                    current_upper=current_upper,passed_upper=passed_upper,true_point_lower=true_lower)
+        records.append(record)
+        print(json.dumps(dict(stage="actual-correlated-chart-Gram-cover",**record)),flush=True)
+        pending=pending_next
+        if not pending or true_lower>=stop:
+            break
+    whole=o.pilot_span is None
+    success=whole and previous_count==0
+    out=dict(schema="R362-whole-actual-canonical-correlated-Gram-v1",identities=ids,
+             chart=M.energy.canon.digest(o.chart),source=M.energy.canon.digest(Path(__file__)),
+             compact_incoming=incoming,current_disk_proof=disk,positive_chart=positive,whole_domain=whole,initial_cells=base,
+             threshold=stop,remaining=previous_count,passed_upper=passed_upper,true_point_lower=true_lower,
+             rigorous_upper=max(passed_upper,records[-1]["current_upper"]) if whole else None,
+             coarse_h24_point_lower=coarse_witness,strict_whole_descent=success and passed_upper<coarse_witness[0],
+             levels=records,bridge_upper_at_most_one_part_per_million=success and passed_upper<=1e-6)
+    result=o.work/"correlated-chart-Gram.json"
+    result.write_text(json.dumps(out,indent=2,allow_nan=False)+"\n")
+    print(json.dumps(dict(stage="actual-correlated-chart-Gram-result",receipt=M.energy.canon.digest(result),**out)),flush=True)
+
+
+if __name__=="__main__":
+    p=argparse.ArgumentParser(description=__doc__)
+    for name in ("collar","port","frozen","seed","core","physical","chart","work"):
+        p.add_argument(name,type=Path)
+    p.add_argument("--angles",type=int,default=256)
+    p.add_argument("--radial",type=int,default=500)
+    p.add_argument("--depth",type=int,default=2)
+    p.add_argument("--coarse-samples",type=int,default=100)
+    p.add_argument("--threshold",type=float)
+    p.add_argument("--pilot-span",type=int)
+    args=p.parse_args()
+    if min(args.angles,args.radial,args.coarse_samples)<1 or args.depth<0:
+        p.error("Positive proof densities and a nonnegative depth are required")
+    main(args)
