@@ -12,8 +12,8 @@
 ## 实际同步与执行器
 
 最新成功实际 pull --rebase（2026-11-29）：
-- 公开22:18:46 UTC，main 3578a3eb94c737e13f82cbc7833261a9d0466cb6。
-- 私库22:18:54 UTC，main d30b1212bb080d22e0fff6fde70172809ea3108a。
+- 公开22:19:42 UTC，main 96647754370f9d52bec9091f9c618d1906edf2e2。
+- 私库22:19:05 UTC，main fa2f927603cdcb558bf1abd95c6eb781d0b92c96。
 四 README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；差异空，QUEUE正确。
 22:13两临时树再次被执行环境重置；重新部分克隆并实际pull。当前 /dev/shm/rank2-public-worktree-20261129-2214、rank2-private-worktree-20261129-2214，.git各在树内，根两链接同步。blob:none/单main/64历史、cone+sparse-index；公开本题 results/notes 及父级文本。未删除别人文件。根8备用API不计pull，CLI可用就用CLI。恢复史见[记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。根checkpoints保发表脚本、来源、哈希；tmpfs亦可能重置。
 
@@ -40,3 +40,6 @@ R1079全Cartan原完整c_b(qr)、固定有限族、原E17同一m_p∈p³、R295�
 
 
 [R1083：常权二的完整有符号谐流](results/R1083-constant-weight-cm-harmonic-edge-current.md)：真实原CM同源在每个尾部给整系数 ζ_e，其反对称 b_e 调和；全部fine flags、双389退化和原π₂合成 p无关完整点 Y_q∈E(Fq²)^−。只留一个全局单位，不准逐边改尺度。
+
+
+[R1083：完整射线深度与原点精确阶](results/R1083-full-ray-depth-and-exact-order-of-the-edge-point.md)：原Γ0几何给固定常数乘(q+1)/m消Y_q；全Cp^a真Kummer/Bockstein保留其实际p阶。最大深度v_p ordY_q=v_p(q+1)给通常全Sha[p∞]=0，未证明出现。

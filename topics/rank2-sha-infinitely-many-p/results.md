@@ -107,3 +107,6 @@
 
 
 **R1083：常权二的完整有符号谐流已证明**：真实原CM同源在每个尾部给整系数 ζ_e，其反对称 b_e 调和；全部fine flags、双389退化和原π₂合成 p无关完整点 Y_q∈E(Fq²)^−。只留一个全局单位，不准逐边改尺度。 [完整证明](results/R1083-constant-weight-cm-harmonic-edge-current.md)。
+
+
+**R1083：完整射线深度与原点精确阶已证明**：原Γ0几何给固定常数乘(q+1)/m消Y_q；全Cp^a真Kummer/Bockstein保留其实际p阶。最大深度v_p ordY_q=v_p(q+1)给通常全Sha[p∞]=0，未证明出现。 [完整证明](results/R1083-full-ray-depth-and-exact-order-of-the-edge-point.md)。
