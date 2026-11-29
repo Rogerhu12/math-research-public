@@ -315,3 +315,5 @@ R86 后续实际入口：[当前CLI修复与真实完整构造器](notes/2026-11
 - [R121：不依赖模数的支持差与曲率半径预算](results/R121-mode-independent-support-density-budget.md)：连续密度对偶、三次根隔离与严格积分；排除具体母核参数窗口，非全问题障碍。
 
 - [R122：原参考窗下平面初值的全前缀连续定义域](results/R122-continuous-frenet-domain-of-original-planar-seed.md)：实际49水平物理系数、真实65图、20,858闭盒证明生成解析式m>.25；同实际port的桥m>.00407044。原Hermite插值、下一Newton步及BVP收敛另付。
+
+- [R123：下坡5/8的真实输入及完整旋转桥直径](results/R123-faster-descent-and-whole-rotational-bridge-diameter.md)：全δ闭窗整数盒证明旧背景D下界及新背景D上界；另付条件三重首六段界和局部母面曲率。高G非旋转桥与闭尾另付。

@@ -1,0 +1,402 @@
+{
+  "scope": "Rotational metric prototype including bridge, general first-cycle bound, and finite true-D3 linear resonance. No full nonlinear field or closing tail.",
+  "absolute_delta_window": [
+    0.0748,
+    0.0752
+  ],
+  "half_column": 0.201,
+  "port_sha256": "55d3f070e91c0a4e3f61969a105c77f3a76b2c2941cde3f9671ce0b0090e4fa2",
+  "interval_rows": [
+    {
+      "original_down_half": {
+        "per_stage_closed_subcells": 400,
+        "scale": "1000000000000",
+        "delta_window": [
+          "74800000000",
+          "75200000000"
+        ],
+        "half_column": [
+          "201000000000",
+          "201000000000"
+        ],
+        "pitch_peak": [
+          "1506932338218",
+          "1506932338232"
+        ],
+        "bridge_lengths": [
+          [
+            "565099626831",
+            "565099626837"
+          ],
+          [
+            "347615333982",
+            "349028132920"
+          ],
+          [
+            "17270909666",
+            "17270909672"
+          ]
+        ],
+        "base_full_prefix_bridge_diameter": [
+          "2880744023170",
+          "2889890534660"
+        ],
+        "prefix_only_diameter": [
+          "2609594626472",
+          "2616338001968"
+        ],
+        "active_upper_cell": 2626,
+        "active_lower_node": 2624,
+        "radial_end": [
+          "298590080386",
+          "301409919154"
+        ],
+        "old_prefix_height": [
+          "637997563961",
+          "641545899136"
+        ],
+        "cut_height": [
+          "1017992233148",
+          "1022954009276"
+        ],
+        "six_stage_meridian_abs_curvature_upper": "6093620910480"
+      },
+      "candidate_down_five_eighths": {
+        "per_stage_closed_subcells": 400,
+        "scale": "1000000000000",
+        "delta_window": [
+          "74800000000",
+          "75200000000"
+        ],
+        "half_column": [
+          "201000000000",
+          "201000000000"
+        ],
+        "pitch_peak": [
+          "1506932338218",
+          "1506932338232"
+        ],
+        "bridge_lengths": [
+          [
+            "565099626831",
+            "565099626837"
+          ],
+          [
+            "347615333982",
+            "349028132920"
+          ],
+          [
+            "17270909666",
+            "17270909672"
+          ]
+        ],
+        "base_full_prefix_bridge_diameter": [
+          "2796482688958",
+          "2805045490720"
+        ],
+        "prefix_only_diameter": [
+          "2540903082730",
+          "2547190060238"
+        ],
+        "active_upper_cell": 2621,
+        "active_lower_node": 2619,
+        "radial_end": [
+          "298590080386",
+          "301409919154"
+        ],
+        "old_prefix_height": [
+          "583517688081",
+          "586795504930"
+        ],
+        "cut_height": [
+          "963512357268",
+          "968203615070"
+        ],
+        "six_stage_meridian_abs_curvature_upper": "10562914733810"
+      }
+    },
+    {
+      "original_down_half": {
+        "per_stage_closed_subcells": 800,
+        "scale": "1000000000000",
+        "delta_window": [
+          "74800000000",
+          "75200000000"
+        ],
+        "half_column": [
+          "201000000000",
+          "201000000000"
+        ],
+        "pitch_peak": [
+          "1506932338218",
+          "1506932338232"
+        ],
+        "bridge_lengths": [
+          [
+            "565099626831",
+            "565099626837"
+          ],
+          [
+            "347968533510",
+            "348674933358"
+          ],
+          [
+            "17270909666",
+            "17270909672"
+          ]
+        ],
+        "base_full_prefix_bridge_diameter": [
+          "2881350202518",
+          "2888596452280"
+        ],
+        "prefix_only_diameter": [
+          "2609876249408",
+          "2616056110420"
+        ],
+        "active_upper_cell": 5252,
+        "active_lower_node": 5250,
+        "radial_end": [
+          "299295038710",
+          "300704960643"
+        ],
+        "old_prefix_height": [
+          "638031524745",
+          "641511757092"
+        ],
+        "cut_height": [
+          "1018379552995",
+          "1022566507482"
+        ],
+        "six_stage_meridian_abs_curvature_upper": "6093620910480"
+      },
+      "candidate_down_five_eighths": {
+        "per_stage_closed_subcells": 800,
+        "scale": "1000000000000",
+        "delta_window": [
+          "74800000000",
+          "75200000000"
+        ],
+        "half_column": [
+          "201000000000",
+          "201000000000"
+        ],
+        "pitch_peak": [
+          "1506932338218",
+          "1506932338232"
+        ],
+        "bridge_lengths": [
+          [
+            "565099626831",
+            "565099626837"
+          ],
+          [
+            "347968533510",
+            "348674933358"
+          ],
+          [
+            "17270909666",
+            "17270909672"
+          ]
+        ],
+        "base_full_prefix_bridge_diameter": [
+          "2797081368552",
+          "2803749727510"
+        ],
+        "prefix_only_diameter": [
+          "2541195799870",
+          "2546897011806"
+        ],
+        "active_upper_cell": 5242,
+        "active_lower_node": 5240,
+        "radial_end": [
+          "299295038710",
+          "300704960643"
+        ],
+        "old_prefix_height": [
+          "583556826085",
+          "586756158342"
+        ],
+        "cut_height": [
+          "963904854335",
+          "967810908732"
+        ],
+        "six_stage_meridian_abs_curvature_upper": "10562914733810"
+      }
+    },
+    {
+      "original_down_half": {
+        "per_stage_closed_subcells": 1600,
+        "scale": "1000000000000",
+        "delta_window": [
+          "74800000000",
+          "75200000000"
+        ],
+        "half_column": [
+          "201000000000",
+          "201000000000"
+        ],
+        "pitch_peak": [
+          "1506932338218",
+          "1506932338232"
+        ],
+        "bridge_lengths": [
+          [
+            "565099626831",
+            "565099626837"
+          ],
+          [
+            "348145133111",
+            "348498333762"
+          ],
+          [
+            "17270909666",
+            "17270909672"
+          ]
+        ],
+        "base_full_prefix_bridge_diameter": [
+          "2881653225406",
+          "2887949520290"
+        ],
+        "prefix_only_diameter": [
+          "2610017057814",
+          "2615915174310"
+        ],
+        "active_upper_cell": 10505,
+        "active_lower_node": 10502,
+        "radial_end": [
+          "299647517300",
+          "300352483324"
+        ],
+        "old_prefix_height": [
+          "638048502343",
+          "641494690225"
+        ],
+        "cut_height": [
+          "1018573209151",
+          "1022372761400"
+        ],
+        "six_stage_meridian_abs_curvature_upper": "6093620910480"
+      },
+      "candidate_down_five_eighths": {
+        "per_stage_closed_subcells": 1600,
+        "scale": "1000000000000",
+        "delta_window": [
+          "74800000000",
+          "75200000000"
+        ],
+        "half_column": [
+          "201000000000",
+          "201000000000"
+        ],
+        "pitch_peak": [
+          "1506932338218",
+          "1506932338232"
+        ],
+        "bridge_lengths": [
+          [
+            "565099626831",
+            "565099626837"
+          ],
+          [
+            "348145133111",
+            "348498333762"
+          ],
+          [
+            "17270909666",
+            "17270909672"
+          ]
+        ],
+        "base_full_prefix_bridge_diameter": [
+          "2797381135590",
+          "2803101625634"
+        ],
+        "prefix_only_diameter": [
+          "2541342151796",
+          "2546750497202"
+        ],
+        "active_upper_cell": 10484,
+        "active_lower_node": 10481,
+        "radial_end": [
+          "299647517300",
+          "300352483324"
+        ],
+        "old_prefix_height": [
+          "583576390607",
+          "586736489065"
+        ],
+        "cut_height": [
+          "964101097415",
+          "967614560240"
+        ],
+        "six_stage_meridian_abs_curvature_upper": "10562914733810"
+      }
+    }
+  ],
+  "actual_linear_resonance": [
+    {
+      "steps": 128,
+      "ray": [
+        0.8961767458548209,
+        0.4436972393300002
+      ],
+      "physical_D3": 21.398688018893054,
+      "root": 0.07483837890309092,
+      "previous_seed_delta": 0.07491260457701587,
+      "previous_determinant": -0.0003865063192271534,
+      "new_determinant": -8.326672684688674e-17,
+      "slope": -5.208373740402116
+    },
+    {
+      "steps": 256,
+      "ray": [
+        0.896176749269593,
+        0.4436972324328664
+      ],
+      "physical_D3": 21.398688018893054,
+      "root": 0.07483837965058046,
+      "previous_seed_delta": 0.07491260457701587,
+      "previous_determinant": -0.00038650241613175096,
+      "new_determinant": -1.1102230246251565e-16,
+      "slope": -5.208373583004411
+    },
+    {
+      "steps": 512,
+      "ray": [
+        0.8961767494837682,
+        0.4436972320002764
+      ],
+      "physical_D3": 21.398688018893054,
+      "root": 0.07483837972811769,
+      "previous_seed_delta": 0.07491260457701587,
+      "previous_determinant": -0.0003865020116109452,
+      "new_determinant": -5.551115123125783e-17,
+      "slope": -5.208373571646829
+    },
+    {
+      "steps": 1024,
+      "ray": [
+        0.8961767494973492,
+        0.4436972319728463
+      ],
+      "physical_D3": 21.398688018893054,
+      "root": 0.07483837973293306,
+      "previous_seed_delta": 0.07491260457701587,
+      "previous_determinant": -0.00038650198652179224,
+      "new_determinant": 1.3877787807814457e-16,
+      "slope": -5.208373570161906
+    }
+  ],
+  "general_first_cycle": {
+    "excursion_ratio_upper": "94/75",
+    "whole_column": "201/500",
+    "radial_boxes": 288,
+    "unordered_box_pairs": 41616,
+    "constant_tau": "1000001/1000000",
+    "s_end_upper": "395317/641250",
+    "diameter_upper_billionths": "2750444963",
+    "active_pair": [
+      103,
+      287
+    ]
+  }
+}
