@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原非核三挠整Fourier行与第三臂整数迹（已证明）**：[R1413](results/R1413-original-nonkernel-three-torsion-Fourier-rows-and-elliptic-traces.md)以双Vélu及两角色精确锁六个非核三挠的完整µ行。Q(4)=(-4b)^−k a_p(y²=z³−9z−9)，p2/5mod9时由真实二挠置换得unit；[3]塔校准为(4,6)。µr另读j=−497664及原唯一双根门，P(4)为同曲线互补deRham系数的显式倍数，尚未付其非零或原Q(0)/Q′(0)。
+
 - **原CM范数相位的最优次数、精确除法迹及高度（已证明）**：[R1412](results/R1412-original-optimal-CM-norm-phase-interpolation-and-division-trace.md)给唯一最小度(p²−1)/4读取f及下一最小度3(p²−1)/4读取g，在全部非零p挠同相位，ψ_p=Tr(ψ_bψ_ā)严格。原G处高度为四分之一/四分之三主项加固定O_d(1)；原各q的e_q深度全保且v(g−f)=e_q。两M侧读取总预算恰满，真正A_d模侧低高度仍待。
 
 - **原同尖Frobenius与有限Hecke余行（已证明身份；来源札记）**：[同尖Fourier札记](notes/2026-11-29-original-cusp-Frobenius-and-finite-Hecke-readout.md)锁Q²=U_p²及ε^(p+1)=1；第三无穷远行只读j≤3p−1全部实际Fourier系数，偶指标不删。CF.12/13在真正I/pI保ε∞(ηa_ev−ξb)，并将同一toral primitive、Bol和留数尺度闭合。原共同零与指定CM行非零未付，不从固定λ值零误推出导数零。

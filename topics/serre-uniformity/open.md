@@ -66,6 +66,9 @@ R1403全实际极型满足(ℓ+1)(2(q−ℓ)_++Σ(j_P−ℓ)_+)≤2(m−ℓ)，�
 
 [R1410](results/R1410-original-genus-five-doubling-Cartier-rows-and-high-pole-chain.md)构造原属五[2]盖XW=−2c，实际π与K²d_u身份锁曲面Cartier负号，消去整个E₂第三类微分后保A/B两条完整原行。静态P(t)单极2p−1，(D+2h)/(D+h)在真q+2阶差给D^(h−2)(P+2^−q t^k)=C_*X^p，C_*=−2^(−q−2)δ^−2D^h(t^k)为单位。高块的D³单Jordan中ord P̄恰d+1，三个归一负槽ℓ0/1/2都准确；ℓ0(P)=0，原d≥2恰ℓ1(P)=ℓ2(P)=0。全部relative/F(-Q)/高负槽及系数公式在原文；共同零是否不可能仍待。
 
+[R1413](results/R1413-original-nonkernel-three-torsion-Fourier-rows-and-elliptic-traces.md)：全部六非核三挠r³=−4b的原移动行G(µ,r^p)=9^−m[X^(p−1)]((X−9µ)(X+3r)²−6r²(X+3r)+4b)^m；双Vélu、源/靶扭线及乘子1锁无隐藏标度，µ不施Frob。µ0读E₃:y²=z³−9z−9的SS；µr读j=−497664的SS及唯一双根。准确Q(4)=(-4b)^−k a_p(E₃)，ζ9实三根使p2/5mod9时迹奇且|a_p|<p，故第三臂unit、[3]塔(a,f)=(4,6)。P(4)的同源deRham读数是−2(-4b)^−3k b_p/(3a₀)，b_p未证unit。原Q(0)、Q′(0)共同零仍待，不能把固定第三臂值移作目标。
+
+
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 
 R1179与R1154/61、R1135及R1127/29原全部good-mask、CM α/isogeny尺度、p进carry、两twist共同z及全Cartier/Bol/Fay沿[逐字前态](open-archive-2026-11-29-before-ML-logarithmic-boundary.md)和原文。保principal、全部低卷积、Euler/Bernoulli零因子、同h的其余SS/Y根trace与共同纤维；不反除零值，不由跨盘单位推盘内注入，真实向量场闭性/高度/像排除仍待。p1019及旧有限窗口永久不扩扫。

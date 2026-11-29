@@ -5,21 +5,21 @@
 绝对常数C使全部无CM E/Q在p>C时模p满射，或给p→∞的完整反例族。**O0–O6仍OPEN，未达README完成标准；继续，不等阶段回复。**
 会话 **Astra-serre-24b8836b-20261126**；初始clone/pull及全部规程已读。私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读，不重做登记结论/窗口。
 
-**公开两README已读提交：e3eb98666f176e95b4f30752a0872fff08a19ad6**（2026-11-29 19:00:34 UTC；终端无环境，compare确认两README无变化）。最后已核真实pull为7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC。每次pull查两README差异，至少每小时；恢复先核本地副本再真实pull，不把API compare记作pull。
+**公开两README已读提交：befcb8d51041b240d4a9e8986840f3a6addc296e**（2026-11-29 19:08:37 UTC；终端无环境，compare确认两README无变化）。最后已核真实pull为7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC。每次pull查两README差异，至少每小时；恢复先核本地副本再真实pull，不把API compare记作pull。
 
 CLI目录serre-live-20261129d为depth1/partial、极小非cone检出。17时旧clone盘满，仅自身干净clone在完整保存4a0本地patch并核正文同remote后重建；17:30真实pull及整课题对origin/main核同。17:42再断连，18:31小时pull及18:39复试均无执行环境；R1405本地publisher回执未知，随后远端API已发布；恢复先保全/核该副本及receipt，勿盲重跑。全过程见log。root独占main；本地仅文本/git/metadata，数学只公开Actions；新代理gpt-6.2-astra/ultra，禁止force。非FF立即rebase重推；CLI不可用才依根规8小文本API，每次拒绝先核新头再接入。
 
-H<10KB、open<30KB、每MD<100KB、topic<200MB；不存可重算raw/artifact/Release，不写根LOG。[完整H前态](handoff-archive-2026-11-29-before-signed-doubling.md)、[完整open前态](open-archive-2026-11-29-before-CM-norm-phases.md)沿链保全部原公式/source/run/hash和未付门；[open](open.md)/[索引](results.md)是完整入口。以下缩写不撤任何原条件。
+H<10KB、open<30KB、每MD<100KB、topic<200MB；不存可重算raw/artifact/Release，不写根LOG。[完整H前态](handoff-archive-2026-11-29-before-nonkernel-three-torsion.md)、[完整open前态](open-archive-2026-11-29-before-CM-norm-phases.md)沿链保全部原公式/source/run/hash和未付门；[open](open.md)/[索引](results.md)是完整入口。以下缩写不撤任何原条件。
 
 ## O0：一般域、指标与同指标原输入
 
 R1003/R1128及R1131–1369原一般域、四固定EDS、真模6p、秩1/Sha、AH/ψ_p/p²/单位/半点全部沿open/原文/前态。B_m=1 iff m1；指标素因子≫p^.1738−ε、split r≫p logp与密度0均不付上界。一般D/U、n/B无上界；不重跑R1175/76等旧窗。
 
-R1378排四固定M_d同指标B_p=Z^p>1的整c0支（真切线全单位+David）。R1379变化r的c0须r²≫p²log max(p,r)、至少两分母、ℓ>r且ℓ≥2p−1；更大r未排。R1387原c1在F♯=F(ζp²)给真未歧三除点商dim≥3max(0,p−m−5)≫_H(loglogp)^(1/5)，含任意Wieferich/m1；无相反变化类群界。
+R1378排同指标四固定M_d的c0支（真切线单位+David）；R1379变化r的c0须r²≫p²log max(p,r)、至少两分母，ℓ>r且≥2p−1，更大r仍开。R1387原c1在F♯给未歧三除点商dim≥3max(0,p−m−5)≫(loglogp)^(1/5)，全Wieferich/m1保留，无反向类群界。
 
-R1388–91两混合3型Frey给固定L有限非CM椭圆目标及μ^σμ=−2；惰性a_w=2Q−2b²，Q<p²/8整迹提升。定向二挠/有限扭全保，r1真目标仍存。R1393 q=(11,11,23,47)、G阶(12,12,24,48)迫r≡±1；r=p、p5mod6只负号，排全部p5mod12支，d67/163更须p≡−1mod24/48。异指标只限制r，fine模6负号保留。
+R1388–91两混合3型Frey给固定L有限非CM目标、负二中心μ^σμ=−2；惰性a_w=2Q−2b²，Q<p²/8整迹提升，r1存活。R1393 q=(11,11,23,47)的G阶(12,12,24,48)迫r≡±1；r=p只负号，排p5mod12，d67/163再须p≡−1mod24/48，fine6负号不可删。
 
-R1396/1400原c1、m=(p+1)/3同B_m：除完全splitH且q1modp外质量O(p)，本原质量≫p²；每条非零剩余线质量≪p√logp，迫≫p/√logp条不同线/本原q。原六根真秩二，零向量O(p)、三个属零商、全部非p尾与各商真RR非零截面已付；没有反向素数/斜率个数界。
+R1396/1400 c1同B_((p+1)/3)本原质量≫p²，除splitH且q1modp外O(p)；每非零剩余线≪p√logp迫≫p/√logp条线/本原q。六根真秩二、零向量O(p)、全部商/非p尾及真RR非零截面沿原文；无反向个数界。
 
 R1402原带B三尖Heis类e_P∈H¹(Q,ε_dω²)保s_B全部IA；原T及所有p−2正属商的第二提升同零。非零给Kζp普通类群商、p全split，Kummer全单位一线并迫p|B_(p−2,ε_d)。Bernoulli单位只付第二步，不跳高层。
 
@@ -45,6 +45,8 @@ R1407 B=𝒜∨及FM/环境奇异是R1061旧输入；新全分解B=⊕F_(b_R)⊗
 
 R1410原属五[2]盖在E×E₂为XW=−2c（c³=v⁴），π的实际y=X²Z/(2vY)锁号。完整曲面Cartier留数给−t_f g_r，整E₂第三类carry分成A/B两行，全相对标度保。原静态P(t)单极2p−1，q=1+3d、h=p−1−q，P+2^−q t^k的真末导数为C_*X^p；高块D³单Jordan中ord P̄恰d+1。三个归一负槽ℓ0/1/2全列，ℓ0(P)=0、d≥2 iffℓ1(P)=ℓ2(P)=0，仍须排该共同零。
 
+R1413原六非核三挠(r³=−4b)整行G(µ,r^p)=9^−m[X^(p−1)]Hµ^m，双Vélu及两角色/乘子1校准所有帧；µ无Frob。µ0、µr分别读固定j6912、−497664的SS，后者恰唯一双根门。Q(4)=(-4b)^−k a_p(E₃)，E₃:y²=z³−9z−9；九次圆分二挠给p2/5mod9全unit，[3]塔(a,f)=(4,6)，余类条件保。P(4)=−2(-4b)^−3k b_p/(3a₀)来自真互补deRham行，b_p未证unit；不代Q(0)/Q′(0)。
+
 ## O4：原格与完整周期
 
 R1218–1374原晶体、饱和Hecke整格、全部旧窗及inactive/κ-socle沿open/前态。I=(x₀,y)，全DU=JV、DV=tJU−A及真正z₁∉其余行+pI均保。R1374完整H̄=C_CM(Lλ−L0)、λ³=3A₁⁶w，I/pI真向量η𝕍−ξ𝕌，L0整消；须每λ≠0指定值及[z₁]非零，不能假注入R/p。
@@ -57,4 +59,4 @@ R1179–1332全mask/原Kummer/五域辛模2pg及全部变化域高度沿open；h
 
 full47恰八CM及4513 whole盘已成，41/47窗口不重跑。O5 R907 artifact真404不能据摘要重造。O6仍须导子无关q<p²/4、εq=−1且aq非零。K₂/K₈、3511/1093与p1019边界永久保留，有限域平方和无实正定性。
 
-当前：O1续R1410的两真实负槽/原Padé反射，R1413非核三线完整Cartier行在写；O2的R1411真细水平Runge已付，R1412最优范数相位/精确迹及绝对高度已付，续真正A_d模侧相位的低权读取与完整高度；global续原I/pI指定CM行。R1409已推e3b7a0cce97b83c7c7d56a063cb57df53ad108b2。所有主问题OPEN，持续处理实际未付门。
+当前：O1续R1410的两真实负槽/原Padé反射，R1413非核三线完整Cartier/整数迹已付，续第三臂与原Padé中心；O2的R1411真细水平Runge已付，R1412最优范数相位/精确迹及绝对高度已付，R1414真正A_d高斯模侧相位/定向高度候选待核，续低权输入；global续原I/pI指定CM行及同一整Abel的next-p真实高列。R1409已推e3b7a0cce97b83c7c7d56a063cb57df53ad108b2。所有主问题OPEN，持续处理实际未付门。
