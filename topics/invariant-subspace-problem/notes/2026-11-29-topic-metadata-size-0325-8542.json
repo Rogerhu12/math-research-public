@@ -1,0 +1,42 @@
+{
+  "schema": "isp-topic-metadata-size-audit-v1",
+  "utc": "2026-11-29T03:25:27Z",
+  "session": "Astra-ISP-8542378f-20261127",
+  "source": "GitHub Git tree metadata only",
+  "topicTree": "77d43b0a10678fbd192988b2d0e67c8170678056",
+  "truncated": false,
+  "entries": 11830,
+  "blobs": 11684,
+  "totalBlobBytes": 148148694,
+  "markdownAtLeast100000Bytes": [],
+  "filesOver5MB": [],
+  "rootDocuments": [
+    {
+      "path": "HANDOFF.md",
+      "bytes": 9675,
+      "blob": "78d4ff6cb92c60572a81b314b91ec1a45be8acd0"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5097,
+      "blob": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    },
+    {
+      "path": "log.md",
+      "bytes": 78787,
+      "blob": "a407efea40e465a409f62617858b93f6129f9637"
+    },
+    {
+      "path": "open.md",
+      "bytes": 30626,
+      "blob": "435ba8dfef7b7a9f745036cc960345755edd9b75"
+    },
+    {
+      "path": "results.md",
+      "bytes": 37790,
+      "blob": "421bbb850a353b47d0480400109805f76899a0f7"
+    }
+  ],
+  "noBlobHydration": true,
+  "noRegenerableDataStored": true
+}
