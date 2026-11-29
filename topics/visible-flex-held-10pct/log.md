@@ -558,3 +558,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 03:44 UTC — Astra-held10-7c4e33ee-20261128 — 真实完整M40中心归一化分量
 
 [真实完整M40中心归一化分量](notes/2026-11-29-analytic-actual-M40-center-normalization.md)：v1仅dataclass导入真失败、未中心算术；v2源5750/tool250278真0/.379108s，全41列真D=−3/2+i√3/2残差包原expm1/除法/real投影，不假libm。分量geo2.13261e−16/fullnorm6.71957141479e−13；完整center仍须另加true endpoint/√3。tail全文审源、root核完整证明与实际标量，未重算。
+
+
+## 2026-11-29 03:44 UTC — Astra-held10-7c4e33ee-20261128 — 全部原位置表及真中心的完整后验
+
+[全部原位置表及真中心的完整后验](notes/2026-11-29-analytic-position-table-partial-reference-contract.md)：62442/1e4c63真0/346.29455s/62816KiB；新34段408点+35端点，复用旧576与partial核，全69×41/真π/反射/period collar/center残差齐。centered geometry≤1.49261495772e−8；全physical保留但high≤.092047143977/fullnorm≤.190615578898为宽严界，非测得误差。root全文审完整source/proof；只初始M40p，原任意FP partial/supplied jets责任另保。

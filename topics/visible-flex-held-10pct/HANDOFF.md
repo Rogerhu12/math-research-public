@@ -4,7 +4,7 @@
 
 ## 1. 授权、规则与完成门
 
-- 最近实际pull后双README已读锚 `56aa928365438ddb36be75c2061e86b5902441ab`（2026-11-29 03:44 UTC）。
+- 最近实际pull后双README已读锚 `a8bbfa77245d5788e0a0d0505c1b8967a7555e4f`（2026-11-29 03:45 UTC）。
 - 私库03:04:42实际pull已读e5ec92007a232a6677bc8bb385f0b8c822f54621、双README空diff；QUEUE仍本会话/2026-11-29进行中；最迟04:04 UTC再pull。
 - 每结论单push；每push前pull/rebase核根/题README，只读差异立刻执行并记锚；两库至少每小时pull，NFF立即循环不force。PAT只CLI。H<10KB/单MD<100KB/课题<200MB。§15科学数组不进Git/Release；§12不加审批/重复门；§16新agent明确gpt-6.2-astra/ultra/forknone。API403不换端点，CLI Git正常。
 - 完成须同完整g/参数/t域闭连通C²嵌入连续族；D=diamF0，H含内点/径≥.2D/逐点固定；不对齐δhold≥.1D、全E3 δE>0、全时reach≥.03D、全域全时metric≤1e−6；同g空间/频率/时间精化至机器或求解容差、多t小网格、明确严格存在差距，再提高比例。两δ可异时；λ<1/有限pair/条件命题不算。
@@ -58,3 +58,5 @@ scratch暂存ENOSPC已实修：64件已成功上传的副本逐SHA移至ROOT/com
 [新实际capture的全物理列逆角平均接口](notes/2026-11-29-analytic-new-capture-inverse-average-api.md)：a126源tail全文审且19类来源链核；完整M由实际全系数决定，只相同字面GL12规则证书可复用，新p的端点/局部范围/全点/各h矩项必须重新支付。trueπβ分母与literal collar保，compile/describe真0，未消费新capture或模型。
 
 [真实完整M40中心归一化分量](notes/2026-11-29-analytic-actual-M40-center-normalization.md)：v1仅dataclass导入真失败、未中心算术；v2源5750/tool250278真0/.379108s，全41列真D=−3/2+i√3/2残差包原expm1/除法/real投影，不假libm。分量geo2.13261e−16/fullnorm6.71957141479e−13；完整center仍须另加true endpoint/√3。tail全文审源、root核完整证明与实际标量，未重算。
+
+[全部原位置表及真中心的完整后验](notes/2026-11-29-analytic-position-table-partial-reference-contract.md)：62442/1e4c63真0/346.29455s/62816KiB；新34段408点+35端点，复用旧576与partial核，全69×41/真π/反射/period collar/center残差齐。centered geometry≤1.49261495772e−8；全physical保留但high≤.092047143977/fullnorm≤.190615578898为宽严界，非测得误差。root全文审完整source/proof；只初始M40p，原任意FP partial/supplied jets责任另保。

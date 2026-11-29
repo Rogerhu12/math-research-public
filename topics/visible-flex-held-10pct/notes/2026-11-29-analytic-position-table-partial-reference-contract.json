@@ -1,0 +1,207 @@
+{
+  "schema": "actual_M40_complete_position_grid_center_scalar_receipt_v1",
+  "source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/actual_material_position_table_posterior.py",
+    "sha256": "7b57f49ce1a5b3b785ac4b1db38da62106efe428d74f8bb917c85d37b96496a8",
+    "bytes": 34186
+  },
+  "proof": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-29-analytic-position-table-partial-reference-contract.md",
+    "sha256": "95749d626c9d3061f06fa1e1782e3f6404adee1eae47a231e07ba86890b209f5",
+    "bytes": 16125
+  },
+  "actual_invocation": {
+    "session": 62442,
+    "initial_tool_chunk": "504f59",
+    "terminal_tool_chunk": "1e4c63",
+    "exit_code": 0,
+    "seconds": 346.2945528269993,
+    "maximum_rss_KiB": 62816,
+    "computed_utc": "2026-11-29T03:36:41.044863+00:00"
+  },
+  "source_compile": {
+    "tool_chunk": "d7a340",
+    "exit_code": 0
+  },
+  "input_actual_capture": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-recovery-20261129-a/actual-binary-core-rule.json",
+    "sha256": "fcb02c86cfdf385047b7276ddde2f2543e20e1e267a8e7d364d0fbc1799e5768",
+    "bytes": 7453
+  },
+  "input_actual_tables": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-one-shot-RHS-recovery-20261129-c/actual-existing-material-integral-tables.json",
+    "sha256": "31e215282d52f5b2d2c7ede866c50ff5f738af0bb238f83714d6625d52b97aeb",
+    "bytes": 7015
+  },
+  "complete_coefficient_C_bytes_sha256": "2ebd67611f83bd6120094a130994247fbe460883eb690c44dab7b668b6b3b411",
+  "paid_inputs": {
+    "paid_inner_576_report": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/analytic-M40-inverse-average-48-actual-table-posterior-20261129-a/report.json",
+      "sha256": "ce5729324c3d686935d40c0f5d9e4faa8468ee402f1f9143788ab3917feb7085",
+      "bytes": 143948
+    },
+    "paid_partial_kernel_report": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/partial-integral-reference-kernel-20261129-a/report.json",
+      "sha256": "243d33c9c10917850e9bc1b075e22af929be9312db61cca6458275731418cc0e",
+      "bytes": 86696
+    },
+    "paid_center_residual_report": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/analytic-M40-center-normalization-residual-20261129-a/report.json",
+      "sha256": "3e7ff1c238ee6e7070de624ca84ec70e5637e74246011abefc0630a7517f991e",
+      "bytes": 35312
+    }
+  },
+  "actual_counts": {
+    "reference_outer_half_panels": 34,
+    "new_outer_reference_points": 408,
+    "new_outer_endpoint_queries": 35,
+    "all_physical_columns": 40,
+    "geometry_and_physical_columns": 41,
+    "original_literal_position_grid_rows": 69
+  },
+  "outward_scalar_summary": {
+    "actual_true_period_endpoint": {
+      "geometry": {
+        "upper_exact": "861761672969/100000000000000000000",
+        "display": 8.61761672969e-09
+      },
+      "first_physical_q": {
+        "upper_exact": "370034186031/50000000000000000",
+        "display": 7.40068372062e-06
+      },
+      "highest_physical_column": {
+        "upper_exact": "531434435319/10000000000000",
+        "display": 0.0531434435319
+      },
+      "maximum_physical_column": {
+        "upper_exact": "531434435319/10000000000000",
+        "display": 0.0531434435319
+      },
+      "complete_41_column_norm": {
+        "upper_exact": "110051956159/1000000000000",
+        "display": 0.110051956159
+      }
+    },
+    "actual_true_center": {
+      "geometry": {
+        "upper_exact": "62192294399/12500000000000000000",
+        "display": 4.97538355192e-09
+      },
+      "first_physical_q": {
+        "upper_exact": "213639336919/50000000000000000",
+        "display": 4.27278673838e-06
+      },
+      "highest_physical_column": {
+        "upper_exact": "30682381429/1000000000000",
+        "display": 0.030682381429
+      },
+      "maximum_physical_column": {
+        "upper_exact": "30682381429/1000000000000",
+        "display": 0.030682381429
+      },
+      "complete_41_column_norm": {
+        "upper_exact": "635385265137/10000000000000",
+        "display": 0.0635385265137
+      }
+    },
+    "complete_actual_position_grid": {
+      "geometry": {
+        "upper_exact": "497538301263/50000000000000000000",
+        "display": 9.95076602526e-09
+      },
+      "first_physical_q": {
+        "upper_exact": "34182293781/4000000000000000",
+        "display": 8.54557344525e-06
+      },
+      "highest_physical_column": {
+        "upper_exact": "613647625481/10000000000000",
+        "display": 0.0613647625481
+      },
+      "maximum_physical_column": {
+        "upper_exact": "613647625481/10000000000000",
+        "display": 0.0613647625481
+      },
+      "complete_41_column_norm": {
+        "upper_exact": "3971157887/31250000000",
+        "display": 0.127077052384
+      }
+    },
+    "complete_actual_centered_grid": {
+      "geometry": {
+        "upper_exact": "37315373943/2500000000000000000",
+        "display": 1.49261495772e-08
+      },
+      "first_physical_q": {
+        "upper_exact": "128183601837/10000000000000000",
+        "display": 1.28183601837e-05
+      },
+      "highest_physical_column": {
+        "upper_exact": "92047143977/1000000000000",
+        "display": 0.092047143977
+      },
+      "maximum_physical_column": {
+        "upper_exact": "92047143977/1000000000000",
+        "display": 0.092047143977
+      },
+      "complete_41_column_norm": {
+        "upper_exact": "95307789449/500000000000",
+        "display": 0.190615578898
+      }
+    }
+  },
+  "external_complete_scientific_artifacts": [
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/analytic-M40-position-grid-center-posterior-20261129-a/input-binding.json",
+      "sha256": "56df3518ed162169571a4b7b301fb378dc1377edef8718d2ed9aa0efe53d1033",
+      "bytes": 9110
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/analytic-M40-position-grid-center-posterior-20261129-a/report.json",
+      "sha256": "5c85de6d6c386cb6232271eb4dc0bf6bf3cea950241f9e4abdb1a1a7ec2531a8",
+      "bytes": 110536
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/analytic-M40-position-grid-center-posterior-20261129-a/new-position-reference-points.jsonl.gz",
+      "sha256": "4686a23ad66d841132649bab9d510f513401540f7b81f7b4d1140a140706fbab",
+      "bytes": 5624910,
+      "uncompressed_sha256": "e116bc1bac36ed36d8e3e29a793c910f2456854016a3175710f47eda1d880230",
+      "uncompressed_bytes": 20984773,
+      "complete_rows": 408,
+      "decompression_full_byte_hash_verified": true
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/analytic-M40-position-grid-center-posterior-20261129-a/complete-position-reference-panels.jsonl.gz",
+      "sha256": "6d77da860600b8b28176e3d4b9194b209c6e157b26938f6aa24b2d9adc611602",
+      "bytes": 2822859,
+      "uncompressed_sha256": "814ed19e88004687d7a9a5b753fd54bb01bc6d9db7b3bd67f8a630ea77a38e4e",
+      "uncompressed_bytes": 10796297,
+      "complete_rows": 34,
+      "decompression_full_byte_hash_verified": true
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/analytic-M40-position-grid-center-posterior-20261129-a/new-outer-reference-endpoints.jsonl.gz",
+      "sha256": "b751399d2b0535ba405a9c4222ea0b41c882e36ced7e496676e42d4486002705",
+      "bytes": 7293,
+      "uncompressed_sha256": "1972bb438292122b4e3d8c285cdae412c71660a168a8c3addf2b39a578b5256e",
+      "uncompressed_bytes": 45781,
+      "complete_rows": 35,
+      "decompression_full_byte_hash_verified": true
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/analytic-M40-position-grid-center-posterior-20261129-a/actual-complete-position-grid-posterior.jsonl.gz",
+      "sha256": "3e321acc1fc2ad5996fa5e5a40c4c2740b25d9ad58f3be770e555235720efd84",
+      "bytes": 892848,
+      "uncompressed_sha256": "23114d0164d4a2757ebb8bb3e81f4b1ea05f7996cedbe5cbdf2584fb08d274ef",
+      "uncompressed_bytes": 3289097,
+      "complete_rows": 69,
+      "decompression_full_byte_hash_verified": true
+    }
+  ],
+  "scientific_array_values_in_this_record": false,
+  "old_576_or_288_points_recomputed": false,
+  "old_kernel_or_R102_recomputed": false,
+  "original_core_field_RHS_J_BVP_calls": 0,
+  "actual_arbitrary_floating_partial_queries_paid": false,
+  "final_Newton_or_lambda1_coefficients_or_acceptance_inferred": false,
+  "complete_physical_column_bounds_are_upper_bounds_not_measured_errors": true
+}
