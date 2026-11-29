@@ -110,4 +110,6 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 - **全周期和原左部。** 68/70保plain/prebent各metric/tube原四族60/60与13–49相，全强Codazzi/Gauss/两端六jet/pose/双period和真实缝后Gram并付；弱平衡不代等距。R811只付双Gram/period，g_ss欠；R812只排指定时间正则精确族，69全输入未跑。R796/799/800与59/62付左帽/领/roll/袖小幅，宏观中央/右头/全管仍欠，R806只排指定解析迹。
 - **全场几何与原后缀。** R820仅原R680 guide同场付握/held/reach/全E(3)，原rr依角，新场几何逐一支付。R798全Bour/link=1及三torus部分、R802 guide、小幅和R804指定帽障碍保。57实际四科学0/60件已完整解释：发布501次超题容量后journal超100KB而exit1，38源/60整身份保且raw未入库，不重跑。43/44等原取消/失存与63/64新零/后缀按各原run全预算分责，同hash不补旧坐标。其余原任务自然持续。
 
+- [R831](results/R831-one-slanted-annulus-through-two-actual-oppositely-signed-cap-bends.md)：plain R808在任意紧J⊂(0,.9]，近共同右入口的两实际帽确实异号弯曲。正端固定x材料线用O(v⁸)与真det −cv⁷保负Cauchy项；分开缓冲和退斜，含真实Christoffel的大内禀转率通过正交传递消去。六空间控制付全端位并贯通四整肩/两帽/全lip/全宽中央，同一材料域C²与片内.1821成立。仍未穿零相、全角或与R830中间域拼接。
+
 全部几何比例、一个固定g、全域1e−6与同输入空间/频率/时间精化须在同一个闭场上同时成立；未做到即接着真实欠项。 根§15保全部源参/run/整身份及必要结论，数值raw留runner。

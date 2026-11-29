@@ -362,3 +362,7 @@
 ## R830：真实两帽与四个完整肩接为一张宏观相位开环带
 
 [完整17123B证明](R830-all-four-entire-shoulders-and-both-actual-caps-on-a-macroscopic-phase-annulus.md)在plain R808任意紧J⊂(0,.9]取两个实际非零曲率正帽弧，真实CK collar、负n凸组合和quadratic-over-positive控制全Gauss主曲率，再用六实空间脉冲付完整SE3端位。核心端点逆邻域独立于后继薄层的CK导数，真正双曲有限传播接全四肩/整lip/两帽/全宽中央，一张同材料环带C²且自身全部pair .1821。全角、零相统一和R809混合g不包含，73源码不替换。
+
+## R831两真异号帽与一条固定斜材料环带
+
+[完整15636B证明](R831-one-slanted-annulus-through-two-actual-oppositely-signed-cap-bends.md)：plain R808在任意紧J⊂(0,.9]，近共同右入口的两实际帽确实异号弯曲。正端固定x材料线用O(v⁸)与真det −cv⁷保负Cauchy项；分开缓冲和退斜，含真实Christoffel的大内禀转率通过正交传递消去。六空间控制付全端位并贯通四整肩/两帽/全lip/全宽中央，同一材料域C²与片内.1821成立。仍未穿零相、全角或与R830中间域拼接。
