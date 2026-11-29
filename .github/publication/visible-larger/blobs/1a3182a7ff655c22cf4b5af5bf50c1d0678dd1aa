@@ -1,0 +1,71 @@
+name: Run 117 complete physical sphere
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-larger-amplitude/computations/run117-aligned-waist-signed-shoulders-request.json'
+      - '.github/workflows/visible-larger-run117-aligned-waist-signed-shoulders.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: visible-larger-run117-aligned-waist-signed-shoulders-${{ github.sha }}
+  cancel-in-progress: false
+
+jobs:
+  finite_amplitude:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Check out the triggering public source commit
+        id: checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flex-larger-amplitude/HANDOFF.md
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/run117_four_signed_shoulder_spheres.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r931_four_lens_caps_and_signed_radial_profile.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r936_aligned_waist_and_two_physical_arm_moments.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r936_true_cartesian_sphere_atlas.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r936_complete_mesh_periods_and_normal_pairs.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r936_true_frame_turns_and_material_routes.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r936_run117_signed_shoulders_and_four_lens_disks.py
+            /topics/visible-flex-larger-amplitude/computations/run117-aligned-waist-signed-shoulders-parameters.json
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run117_original_physical_sphere.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_r936_actual_t_and_complete_lens_spheres.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r734_exact_conclusion.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r738_exact_gap.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/run36_bent_disk_actions.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run48_readme_publications.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_science_output_identities.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/finite_conclusion_tables.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_finite_terminal_receipt.py
+            /topics/visible-flex-larger-amplitude/computations/run117-aligned-waist-signed-shoulders-request.json
+            /topics/visible-flex-larger-amplitude/notes/run117-aligned-waist-signed-shoulders-*.json
+      - name: Select the pinned public numerical Python
+        id: python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: 3.12.14
+      - name: Compute all full signed-shoulder and four-lens sphere continuations
+        if: ${{ always() && steps.checkout.outcome == 'success' }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'
+          PYTHONUNBUFFERED: '1'
+          RUN117_PYTHON_SETUP: ${{ steps.python.outcome }}
+        shell: bash
+        run: >-
+          python -u topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run117_original_physical_sphere.py
+          --request topics/visible-flex-larger-amplitude/computations/run117-aligned-waist-signed-shoulders-request.json
+          --setup-conclusion "$RUN117_PYTHON_SETUP"

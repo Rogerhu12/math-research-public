@@ -1,926 +1,910 @@
 {
-  "base_main": "6c688f577f576d8c19f6228670422b9247fd3381",
+  "base_main": "41c63b45f0ea4a941392b6b55aa05eeb3cf16cd9",
   "items": [
     {
-      "id": "publish-R925-reviewed",
-      "message": "Prove R925: 真刚性特征角的三维夹持转接",
+      "id": "delivery-format39",
+      "message": "Visible larger: preserve exact values while formatting 39 delivery indexes",
       "files": [
         {
-          "path": "topics/visible-flex-larger-amplitude/results/R925-a-clamped-transfer-to-the-true-rigid-characteristic-of-the-retreated-cap-corner.md",
-          "git_blob_sha": "ce23faa501a49e65d674c3aa71a3531b8e7864db",
-          "bytes": 26046,
-          "sha256": "232889780536a0ac5091b0c9aaacf03e723142057993532e3d033c70bf5b3704",
+          "path": "topics/visible-flex-larger-amplitude/computations/run107-calibrated-physical-rolling-delivery.json",
+          "git_blob_sha": "822c9f871458009410f1b2c50e37ec822c84cb96",
+          "sha256": "412e5c8d06f4da3882099b9f3440a7bd22798f7667ff205159ff62266e348607",
+          "bytes": 72240,
+          "expected_sha": "252fa275ba8c112ebbadc4343afc7f2aeea2aff5"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/run104-real-marked-area-and-shear-delivery.json",
+          "git_blob_sha": "537ca521e4a592a6edb6e60a55bafd7ac6d6f0f8",
+          "sha256": "df95edeeaa4c4792115ca0ce441544063020cd38a2865fd6825ce33089f07cf1",
+          "bytes": 61579,
+          "expected_sha": "de822b75f6900b07043a5ff51c5c70a5d040b276"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/run102-physical-cartesian-response-tori-delivery.json",
+          "git_blob_sha": "e207883fe4e3e76b850847369d2b67ae97297b15",
+          "sha256": "44323452fe0961dbe042b48275af4066fc6c1b60ff3bc2a4dff0e4e32a5125ad",
+          "bytes": 52754,
+          "expected_sha": "57c8d72c7f642daae23a995d51f93c1e3cbc2ec6"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/run100-screened-physical-two-rim-tori-delivery.json",
+          "git_blob_sha": "6559f909296748aadb8d0de93abf6e52d713f284",
+          "sha256": "ba1435d95d12a6b629be69c878a0591c6f32a85ad209493a407662c205cfca41",
+          "bytes": 46214,
+          "expected_sha": "7bdb1f4422a6d24693594081660189434645230a"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/run110-continuous-material-dwell-torus-delivery.json",
+          "git_blob_sha": "cc443dd57f33bb9368a872b2693d238205df2c1d",
+          "sha256": "b4d095bdcba4a5f36c5297f1ac7dc01d19c8c6770a8f51346fbd3b8a8719ad37",
+          "bytes": 43500,
+          "expected_sha": "819c30b7d83bde5555ae752390ffa02089bc7ca6"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/run109-true-anchor-covariance-torus-delivery.json",
+          "git_blob_sha": "2c82be6b5ca3527c1fb9552ac4365fc8ee2ab00c",
+          "sha256": "abbb508d9d17936b5deb13b4ed1ed1bb3530d812abb77afd4d8e1b2e6dce71fa",
+          "bytes": 43880,
+          "expected_sha": "9b03b387a646f30ad907284bc6c0b447d4315a32"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/run95-shared-rotating-meridian-flow-delivery.json",
+          "git_blob_sha": "fef1f823546d991fe9718e591cba7bc2a4a64939",
+          "sha256": "79615f31bb0d9ab955bc4c9bf7990ccc98a1575ab1a002306c8878aab12c3aa9",
+          "bytes": 39544,
+          "expected_sha": "5b059be3c05d37ae4dd100387104f2073e2bd542"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/run98-harmonic-two-rim-registered-torus-delivery.json",
+          "git_blob_sha": "f68adf4c1b5947bb3483faf9bb410d1719157624",
+          "sha256": "c14b596b3cc7e051e5c0655b52964ea119ee4cfae5864d9f594a52bf00d36b68",
+          "bytes": 38444,
+          "expected_sha": "9ef79cc4e98a3bb1133d823c6121cd272d9edcb0"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/run108-retained-four-mass-torus-delivery.json",
+          "git_blob_sha": "47577ce7ff5ceec53aeae2f56de373520bd69567",
+          "sha256": "cf8e600e0c8e20b2b7ad8431a86c35f3144cc89b9fa9b9bacdae99943f1efa2c",
+          "bytes": 42043,
+          "expected_sha": "9ec14bfd1a72df4459c3489f682e07fa29b5c6dc"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/run105-finite-polynomial-core-torus-delivery.json",
+          "git_blob_sha": "407a564c278ae7c94cfcb62a86cfc7c9e5bc7450",
+          "sha256": "55e1c93c1c11915d8755fe9364f3339f6820c33a3f58c9c0f72adf139b3c5f85",
+          "bytes": 39059,
+          "expected_sha": "4939a550104902bd5db40137d29d725d7f5543fb"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/run99-safe-five-arc-physical-torus-delivery.json",
+          "git_blob_sha": "ba5e0e4ae0f121cd881fe67434a067d3be4af403",
+          "sha256": "f619d6040bd0435b8cbf8652351aa00f29cc1acaac9517debc9baa9a28d4ee41",
+          "bytes": 38475,
+          "expected_sha": "c3c535c76a37e32ca48226787e868bca39a017df"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/run96-consistent-prefix-rotating-torus-delivery.json",
+          "git_blob_sha": "83067ef4a8dd4572356072483b6e8d1c58133fee",
+          "sha256": "5446173a98e5e776ec9a31568ccaf7ccc9b35ac7978a37ad3e045895476eb142",
+          "bytes": 36724,
+          "expected_sha": "452c78e4211cc37ee7ca106d5aae702a73a3ed10"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/run97-repaired-mixed-type-whole-width-cauchy-delivery.json",
+          "git_blob_sha": "48d82df33e058a21ba358c3ee8a415b4e92a4a04",
+          "sha256": "dd8b3ac41080dbde99ddbb810aae00528bdc4ce18a973bda9d59d8fe5c2ee346",
+          "bytes": 33533,
+          "expected_sha": "45ba65de0b11ef742b905e473710c6702f280fda"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/run92-rotating-gram-physical-moments-return-delivery.json",
+          "git_blob_sha": "accac23fdf221eded727c90ef26070a99c54c44f",
+          "sha256": "fcc427304d13593f99e26a20fc95d9c3ce129190f3326463ff6c97cad8c85e06",
+          "bytes": 32952,
+          "expected_sha": "8eef5f6ac9c4be4a0e096d614750e143e2ea7776"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/run90-rotating-gram-physical-moments-delivery.json",
+          "git_blob_sha": "fa4060e2d971a5bb746decbbf23c19f7505d55cb",
+          "sha256": "bd88873ee28e7542922bea6ec90393609cbe5cd0c9f871d1709f6c3498fc00ef",
+          "bytes": 29900,
+          "expected_sha": "ef754a3e8afc71a3d744ca2db88d03d94664c4a2"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/run93-mixed-type-whole-width-cauchy-delivery.json",
+          "git_blob_sha": "63ada4fc81b950023f9bac92655cb671840c1cc2",
+          "sha256": "ce52e0d1d0a1caeb290d0d93994a996a2fcd7f1d9232e8f1466de501be9f35c6",
+          "bytes": 29058,
+          "expected_sha": "3c3f8e91b46c3ba454317e16019983a653772c73"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/run91-positive-packet-periodic-cauchy-delivery.json",
+          "git_blob_sha": "7d1f4ae8b308a52a112a506f5bd55ef48af1cc19",
+          "sha256": "6bea70708915c05e11a6af437c586df4e7b85a5f72b09065f86ed0f29c596df8",
+          "bytes": 28168,
+          "expected_sha": "b908e1a61dd0907ad7bd8d95beb18b5ecf5c36c6"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-halfwave-demanded-complete-source-delivery.json",
+          "git_blob_sha": "45b80b4d46dd21f0e92382b66b89c44e3e2f624a",
+          "sha256": "ec2c571b0bd2b8ce48f9fb30043a475e62b3b6a3d8c798a2928dd6f4d07a57b9",
+          "bytes": 48272,
+          "expected_sha": "3989acf5902578635c3b7bcaa9c94b55f6a7dca0"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-halfwave-R729-native-horner-complete-source-delivery.json",
+          "git_blob_sha": "31c40804f02559ae2872cc5bf05c5ca2a68e5001",
+          "sha256": "9fe0ff6020e06cda12aecb05e5e6edf69a6ce4e08ac720090b839cb206c3430f",
+          "bytes": 49170,
+          "expected_sha": "d44d4bfda00b5aaeb61b5ebbe0cbfae139092434"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r732-R729-run35-complete-launch-delivery.json",
+          "git_blob_sha": "60e5b3395fbc7083efe72f8893964eba34cbe02f",
+          "sha256": "be1f91252fd53ce6a177309fe589fa96d8be2ec479b02155f646bf5a563442ce",
+          "bytes": 35340,
+          "expected_sha": "f7424d24e7d660f0e2a3ba9ca4059543ca646d08"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r728-demanded-complete-source-delivery.json",
+          "git_blob_sha": "7d032cf5eab8cb569d4bff1b52a60aa884d8d991",
+          "sha256": "185e844205dd1df851919d9fa99d4e13f8ef263438cdffb2e3504684371be45d",
+          "bytes": 34694,
+          "expected_sha": "182b065be81e7f9c0e8fdc84b82d22c2da494fed"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r732-R729-complete-source-delivery.json",
+          "git_blob_sha": "432aabb91fbf78d3edf7b28e49f454d3b1cb4ef4",
+          "sha256": "650a3f8fd6f8ae8dcd3dedd32c477497d1f41cb256a042397c2cf2890bdc0beb",
+          "bytes": 30318,
+          "expected_sha": "069f2d0267355893ac69334d8e845a19c59a0358"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r730-R729-run34-complete-launch-delivery.json",
+          "git_blob_sha": "d6cfa4db129ca309871ec516775957a978088755",
+          "sha256": "ea187fbe85546e2e52d5e74bb03c8aa33268cf5cbddac1f2522d52839b30748d",
+          "bytes": 25619,
+          "expected_sha": "d663234935ba4eb3205beda75a904d131ef9d1df"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-paired-halfwave-bhalf-complete-launch-delivery.json",
+          "git_blob_sha": "9aa1ae27fa2ff895933662bfc6da1cc1026d83c4",
+          "sha256": "bf278bc335f9c1e4dba7c625feacab54a9a3526e71ce6dcaeed49bb5d9a1d9c8",
+          "bytes": 23943,
+          "expected_sha": "6dae3046bad615d108d569c249c9124facfb2e52"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-paired-halfwave-bfiveeighths-complete-launch-delivery.json",
+          "git_blob_sha": "e34b10ef471f8506f7882f25a599f4c6f6dabfbf",
+          "sha256": "19472d42da520b8ed6a283e1d4c73f335a042c70648bcd9278348115ee58808e",
+          "bytes": 23286,
+          "expected_sha": "a78a8f2a0412d31c9e7c07696c1a2d9d6612bebf"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r730-R729-complete-source-delivery.json",
+          "git_blob_sha": "8cc2c7c721eca95d1e8ce0b56deb096419f682eb",
+          "sha256": "8f77c3989fd7f937b037adb42cc26d29fa4eea658b3632403770841297d3e0ca",
+          "bytes": 22694,
+          "expected_sha": "1bf08f8a79cfaf971accb7d10985e3289abcc8de"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-halfwave-R729-run33-complete-launch-delivery.json",
+          "git_blob_sha": "bc9cfd568807391772be51a7ee0e8b45846c4be2",
+          "sha256": "e5950493852a7bbd40819a1ef0f6290ce705d493f8e302b750edac1b776471b5",
+          "bytes": 18043,
+          "expected_sha": "61b5d57237db921586d23ce11c3a093b06e20790"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-halfwave-R729-common-slack-complete-source-delivery.json",
+          "git_blob_sha": "76959bf61574455f45bfdf10a5dfa52ecfbef143",
+          "sha256": "38a8e1d239a718dbba064748ed9e589ed3484128962a765bf0182d148022c731",
+          "bytes": 16109,
+          "expected_sha": "e61d0cadb352470a95a6ecc87b2b923131e09c7b"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r728-demanded-run31-complete-launch-delivery.json",
+          "git_blob_sha": "3ed5cb3b847a604c6158904069f3037dfadf90ce",
+          "sha256": "db232d11d1be14a76f04b38da6c303d738765eb885d70a272d88256d0553a09a",
+          "bytes": 13092,
+          "expected_sha": "6f977ae807765441c82b6cd9d0a4f1589a813aa3"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-paired-halfwave-dk-cache-bhalf-complete-launch-delivery.json",
+          "git_blob_sha": "b38ae5c8594e2f78bfa05a2967b0b191713e45cd",
+          "sha256": "c9fdf972080c6ed0a21c1b2d7ff0c1bd34cfb4667ebf511b2cecf6f9325a02e1",
+          "bytes": 12609,
+          "expected_sha": "0367aef594f659feed6fa95535299eb44fef0f1a"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/run37-complete-disk-arclength-source-and-launch-delivery.json",
+          "git_blob_sha": "49a714cad410f72055a36c68216563bed1a8559b",
+          "sha256": "64a39f6a09c77ca2374f22f4e3dffd57442e5d0c7305962038e97da735fdeb2b",
+          "bytes": 11353,
+          "expected_sha": "516f905e39067427751bf179944040e8b8754e4e"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-R726-spherical-seed-complete-source-delivery.json",
+          "git_blob_sha": "ee1700fa84591154eec7a16cce748b865dd711f6",
+          "sha256": "039f33336934f98ad6dc00a27e95e6c06a5792c2183e641b8f2dc3d5271114d6",
+          "bytes": 11679,
+          "expected_sha": "ef950fc907929731802f6040d2420212d3c0d63d"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-bhalf-complete-launch-delivery.json",
+          "git_blob_sha": "0d92fdea2ecd67a1d951f5bd882bdf1c73965ec8",
+          "sha256": "9971f802e264b7004bdede21baf1476724149f5249d0805ef4cb01cc8c0ecfdc",
+          "bytes": 11341,
+          "expected_sha": "90acd81c445ee211b03c5a3e688a00b680017eb9"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r728-R729-common-slack-complete-source-delivery.json",
+          "git_blob_sha": "0c5556e8fdd1ff99c36eedd3e7a6e1e877f12f43",
+          "sha256": "81456f245a7576e2ef1b523a777bca7d4d3760fd94e9a2ec178211ddec12b5a3",
+          "bytes": 10352,
+          "expected_sha": "eb1e21d6c3abb0a5ef581982e0f0bcf380d2175f"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r726-bhalf-complete-launch-delivery.json",
+          "git_blob_sha": "b99a087aab3b38ca7cfbcfc558bbeed9511a71e6",
+          "sha256": "8c1ba57294fff62bff6738e69dfe619dca33e6491c3bbe2934d0ceebab4cdab3",
+          "bytes": 9846,
+          "expected_sha": "beb0b29dd7a08cae61434b3a4b3c3c0b3e625263"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-r725-bfiveeighths-complete-launch-delivery.json",
+          "git_blob_sha": "502bf8400a89fcd99926e1618e24cb8bf712b223",
+          "sha256": "874813f91764325e29ad45165a2c18a01b0d38a753951f4791cdaced4b9351a2",
+          "bytes": 9176,
+          "expected_sha": "10c2f925cc6fec8f97bde674bf85ff8d112415f5"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/R730-safe-cone-minimal-reference-complete-source-delivery.json",
+          "git_blob_sha": "6abf23709d1aea6898139f6bcc346f07fcef709b",
+          "sha256": "72eaaf3e3f9af661199fec9fdf45bca80e7642524a687d3bf6f23868e95ea1b8",
+          "bytes": 8478,
+          "expected_sha": "1dc015fc0e7039be74be60810cd1036bf3184d4c"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-halfwave-demanded-bhalf-complete-launch-delivery.json",
+          "git_blob_sha": "4676e3dceed79ad928f75c7432af27f291f1bb02",
+          "sha256": "ec6640ef27abdd5a5537f5607ce1a56f0c276b5a6a74e22a2f6462c9e4040cd0",
+          "bytes": 7913,
+          "expected_sha": "c38edf4037a8bc3721a433220520316745ce219b"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/R732-rounded-end-physical-reference-complete-source-delivery.json",
+          "git_blob_sha": "1f41142689eb23ae079dd5b35ec5eb05535815d5",
+          "sha256": "3026152eb52e0d31e3877a52a404072e3b96fb8979f84325c3f0031e701f8131",
+          "bytes": 4860,
+          "expected_sha": "62f424335dec5a2e7ef3e26c5e68deafdbf0fda8"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-lossless-delivery-index-format-39.json",
+          "git_blob_sha": "a0d45c34d7c4a57bce9761aae9e9e1a3ec18e37a",
+          "sha256": "b296b5d7129e2e12864c52e09feae53ef4c1b26614bbbb4a785fe65598eac96f",
+          "bytes": 17825,
           "expected_sha": null
         }
       ],
       "edits": [
         {
           "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "root_pull_ledger",
-          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
-          "op": "append",
-          "text": "\n- [R925：真刚性特征角的三维夹持转接](R925-a-clamped-transfer-to-the-true-rigid-characteristic-of-the-retreated-cap-corner.md)：真实ξ⁷角、ζc∼ξ⁹ᐟ²与u_b∼ξ⁹ᐟ⁴；精确径向Gram及双边2jet，另两Gram仅随选小角缩小，非同固定输入趋零；R928整肩障碍仍在。\n"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/log.md",
-          "op": "append",
-          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：逐字审查并发表R925。真实ξ⁷角、ζc∼ξ⁹ᐟ²与u_b∼ξ⁹ᐟ⁴；精确径向Gram及双边2jet，另两Gram仅随选小角缩小，非同固定输入趋零；R928整肩障碍仍在。 完整证明results/R925-a-clamped-transfer-to-the-true-rigid-characteristic-of-the-retreated-cap-corner.md；真实公共Actions CLI pull/rebase后单项普通push，双README Git核对写H。未完成，接着做实际完整域。\n原控制2a7ea828/任务46251091693在10:11:48.868903真实pull至f4f0254666ec0ccff1906932a328baab292e5ad7后，读取首源blob的REST返回403，未commit/push。独立诊断9862f38b/46251426116先核log16358B并取小异常；本次只修交付为原blob直接控制支附件、整字节/双hash校验，MR鉴权仅普通Git、job token读公开metadata，原证明内容不变。\n"
-        }
-      ]
-    },
-    {
-      "id": "publish-R926-reviewed",
-      "message": "Prove R926: 整退帽肩的单径向曲率与精确Codazzi",
-      "files": [
-        {
-          "path": "topics/visible-flex-larger-amplitude/results/R926-one-radial-normal-curvature-for-the-entire-retreated-cap-shoulders-with-exact-strong-Codazzi-and-both-physical-edge-forms.md",
-          "git_blob_sha": "5e94ed35a3d1cbe2009509db11cd605f91572b55",
-          "bytes": 27019,
-          "sha256": "bee6ae272909d26ce35976aaa34433df1bdc1eb5afc60866b7f25de3280b52fa",
-          "expected_sha": null
-        }
-      ],
-      "edits": [
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "root_pull_ledger",
-          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
-          "op": "append",
-          "text": "\n- [R926：整退帽肩的单径向曲率与精确Codazzi](R926-one-radial-normal-curvature-for-the-entire-retreated-cap-shoulders-with-exact-strong-Codazzi-and-both-physical-edge-forms.md)：一个真实II_uu参数付完整强/弱Codazzi与两端真实II，剩余Gauss标量直接控制空间frame与位置误差；零残差还须满足全域R928障碍，不冒全等距解。\n"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/log.md",
-          "op": "append",
-          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：逐字审查并发表R926。一个真实II_uu参数付完整强/弱Codazzi与两端真实II，剩余Gauss标量直接控制空间frame与位置误差；零残差还须满足全域R928障碍，不冒全等距解。 完整证明results/R926-one-radial-normal-curvature-for-the-entire-retreated-cap-shoulders-with-exact-strong-Codazzi-and-both-physical-edge-forms.md；真实公共Actions CLI pull/rebase后单项普通push，双README Git核对写H。未完成，接着做实际完整域。\n"
-        }
-      ]
-    },
-    {
-      "id": "publish-R930-reviewed",
-      "message": "Prove R930: 带正负曲率的新S形球面与全肩标量兼容式",
-      "files": [
-        {
-          "path": "topics/visible-flex-larger-amplitude/results/R930-a-signed-curvature-S-shaped-sphere-with-exact-Gauss-density-both-rim-frames-and-one-scalar-compatibility-equation.md",
-          "git_blob_sha": "6f35c0d031cd86bcd8a545c307e718611e0876d5",
-          "bytes": 37994,
-          "sha256": "be4f7387651d404dc1ba876d2856cf1a8f48b1bb2f186fd318beb05fbb5f7df0",
-          "expected_sha": null
-        }
-      ],
-      "edits": [
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "root_pull_ledger",
-          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
-          "op": "append",
-          "text": "\n- [R930：带正负曲率的新S形球面与全肩标量兼容式](R930-a-signed-curvature-S-shaped-sphere-with-exact-Gauss-density-both-rim-frames-and-one-scalar-compatibility-equation.md)：实际新固定g、D0<32.70、初reach1、握径>15、whole held>6.73及双rim真实normal/frame/位置；signed Gauss密度与真cap剪切已付，三Gram等价于一个全域混合型兼容式为零，闭合解和全法管未付。\n"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/log.md",
-          "op": "append",
-          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：逐字审查并发表R930。实际新固定g、D0<32.70、初reach1、握径>15、whole held>6.73及双rim真实normal/frame/位置；signed Gauss密度与真cap剪切已付，三Gram等价于一个全域混合型兼容式为零，闭合解和全法管未付。 完整证明results/R930-a-signed-curvature-S-shaped-sphere-with-exact-Gauss-density-both-rim-frames-and-one-scalar-compatibility-equation.md；真实公共Actions CLI pull/rebase后单项普通push，双README Git核对写H。未完成，接着做实际完整域。\n"
-        }
-      ]
-    },
-    {
-      "id": "publish-R931-reviewed",
-      "message": "Prove R931: 四真实球面透镜与两整可展帽",
-      "files": [
-        {
-          "path": "topics/visible-flex-larger-amplitude/results/R931-four-mirrored-spherical-lenses-realize-two-complete-developable-caps-with-common-end-poses-on-a-signed-radial-shoulder.md",
-          "git_blob_sha": "86850ec1abacc6124b322d7705bf96d7fc502e98",
-          "bytes": 34726,
-          "sha256": "d59417efd58bd8f5120ad54ff5f274218ae1683b9e114cbd72ff7ab44c012a69",
-          "expected_sha": null
-        }
-      ],
-      "edits": [
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "root_pull_ledger",
-          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
-          "op": "append",
-          "text": "\n- [R931：四真实球面透镜与两整可展帽](R931-four-mirrored-spherical-lenses-realize-two-complete-developable-caps-with-common-end-poses-on-a-signed-radial-shoulder.md)：真实四lens全SE(3)时钟付两整盘、共同两端pose和隔离子域r1，whole held>7.02、D0<32.9；原指定中央/帽组合现由R935排1e−6+reach完成，不能冒全肩可解。\n"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/log.md",
-          "op": "append",
-          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：逐字审查并发表R931。真实四lens全SE(3)时钟付两整盘、共同两端pose和隔离子域r1，whole held>7.02、D0<32.9；原指定中央/帽组合现由R935排1e−6+reach完成，不能冒全肩可解。 完整证明results/R931-four-mirrored-spherical-lenses-realize-two-complete-developable-caps-with-common-end-poses-on-a-signed-radial-shoulder.md；真实公共Actions CLI pull/rebase后单项普通push，双README Git核对写H。未完成，接着做实际完整域。\n"
-        }
-      ]
-    },
-    {
-      "id": "publish-R933-reviewed",
-      "message": "Prove R933: 旧负Gauss瓣与完整母线强迫整平帽刚性",
-      "files": [
-        {
-          "path": "topics/visible-flex-larger-amplitude/results/R933-negative-Gauss-lobes-and-complete-rulings-force-the-entire-R915-cap-to-be-rigid.md",
-          "git_blob_sha": "70ed875bcb0483b69d768eee2d7043ee19a8227b",
-          "bytes": 11651,
-          "sha256": "1edce26ed75df0c76a57198168274cda20a85a6590fd2182b95e16ebc75ee670",
-          "expected_sha": null
-        }
-      ],
-      "edits": [
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "root_pull_ledger",
-          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
-          "op": "append",
-          "text": "\n- [R933：旧负Gauss瓣与完整母线强迫整平帽刚性](R933-negative-Gauss-lobes-and-complete-rulings-force-the-entire-R915-cap-to-be-rigid.md)：对原R915类初g/刚性正K腔，整闭Gauss degree加真guard扩展的完整可展母线强迫平帽单一刚体；排该旧边界族，不给1e−6正底，也不排新signed输入。\n"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/log.md",
-          "op": "append",
-          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：逐字审查并发表R933。对原R915类初g/刚性正K腔，整闭Gauss degree加真guard扩展的完整可展母线强迫平帽单一刚体；排该旧边界族，不给1e−6正底，也不排新signed输入。 完整证明results/R933-negative-Gauss-lobes-and-complete-rulings-force-the-entire-R915-cap-to-be-rigid.md；真实公共Actions CLI pull/rebase后单项普通push，双README Git核对写H。未完成，接着做实际完整域。\n"
-        }
-      ]
-    },
-    {
-      "id": "publish-R934-reviewed",
-      "message": "Prove R934: 真双侧等距领口、帽端分数迹与正岛逆",
-      "files": [
-        {
-          "path": "topics/visible-flex-larger-amplitude/results/R934-exact-two-sided-shoulder-collars-the-fractional-active-cap-trace-and-a-positive-island-inverse.md",
-          "git_blob_sha": "ae088c56f917782fb5bd74a57ea909b591e22f1c",
-          "bytes": 16306,
-          "sha256": "10770813611a6b9e5168e7297c914612726cb885d426aa378554c1d2f80d7990",
-          "expected_sha": null
-        }
-      ],
-      "edits": [
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "root_pull_ledger",
-          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
-          "op": "append",
-          "text": "\n- [R934：真双侧等距领口、帽端分数迹与正岛逆](R934-exact-two-sided-shoulder-collars-the-fractional-active-cap-trace-and-a-positive-island-inverse.md)：原R930真实mouth/cap各有局部精确全Gram场；活cap自然径宽cτ²ᐟ⁵，Q真迹含7/6幂，正K岛仅付加权Dirichlet逆；两端全接合、零点/变号接口和全法管尚欠。\n"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/log.md",
-          "op": "append",
-          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：逐字审查并发表R934。原R930真实mouth/cap各有局部精确全Gram场；活cap自然径宽cτ²ᐟ⁵，Q真迹含7/6幂，正K岛仅付加权Dirichlet逆；两端全接合、零点/变号接口和全法管尚欠。 完整证明results/R934-exact-two-sided-shoulder-collars-the-fractional-active-cap-trace-and-a-positive-island-inverse.md；真实公共Actions CLI pull/rebase后单项普通push，双README Git核对写H。未完成，接着做实际完整域。\n"
-        }
-      ]
-    },
-    {
-      "id": "publish-R935-reviewed",
-      "message": "Prove R935: R931真实腰在完整相对度量容差内的reach障碍",
-      "files": [
-        {
-          "path": "topics/visible-flex-larger-amplitude/results/R935-the-real-R931-waist-violates-the-reach-bound-through-the-full-relative-metric-tolerance.md",
-          "git_blob_sha": "0d6d43acdeb4f8ccd89feb987d60660fd55ebb9c",
-          "bytes": 9307,
-          "sha256": "660074b0661e9930c403de68b6f6ac81290c459e515b11a7b4e2523c1696e918",
-          "expected_sha": null
-        }
-      ],
-      "edits": [
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "root_pull_ledger",
-          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
-          "op": "append",
-          "text": "\n- [R935：R931真实腰在完整相对度量容差内的reach障碍](R935-the-real-R931-waist-violates-the-reach-bound-through-the-full-relative-metric-tolerance.md)：固定原两端实际pose下，真实诱导度量最短线避开侧墙，reach控制其真实曲率；端投影必要界余>0.081，严格排全relative Gram≤1e−6且reach≥.03D完成，不推广到已换pose的新输入。\n"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/log.md",
-          "op": "append",
-          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：逐字审查并发表R935。固定原两端实际pose下，真实诱导度量最短线避开侧墙，reach控制其真实曲率；端投影必要界余>0.081，严格排全relative Gram≤1e−6且reach≥.03D完成，不推广到已换pose的新输入。 完整证明results/R935-the-real-R931-waist-violates-the-reach-bound-through-the-full-relative-metric-tolerance.md；真实公共Actions CLI pull/rebase后单项普通push，双README Git核对写H。未完成，接着做实际完整域。\n"
-        }
-      ]
-    },
-    {
-      "id": "publish-R937-reviewed",
-      "message": "Prove R937: 真实中央Gram迫初始正交角向伸长",
-      "files": [
-        {
-          "path": "topics/visible-flex-larger-amplitude/results/R937-the-central-Gram-operator-forces-initial-orthogonal-angular-stretch.md",
-          "git_blob_sha": "aeeb12d58477f9f14df3507cae97c88861b068ed",
-          "bytes": 6266,
-          "sha256": "701c3f45a2264badd0014fc14508f89f55efdc4c25f2230aaeb954e21fdea471",
-          "expected_sha": null
-        }
-      ],
-      "edits": [
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "root_pull_ledger",
-          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
-          "op": "append",
-          "text": "\n- [R937：真实中央Gram迫初始正交角向伸长](R937-the-central-Gram-operator-forces-initial-orthogonal-angular-stretch.md)：全物理Gram算子λ>1和中央径向e=0迫n>λ−1、|dF(Y)|>√λ；112原stage08 λ≈5.8556，数值余量若<.001则至少还须改物理导数1.418；极值真实坐标/区间余量未返，不冒全拟合下界。\n"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/log.md",
-          "op": "append",
-          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：逐字审查并发表R937。全物理Gram算子λ>1和中央径向e=0迫n>λ−1、|dF(Y)|>√λ；112原stage08 λ≈5.8556，数值余量若<.001则至少还须改物理导数1.418；极值真实坐标/区间余量未返，不冒全拟合下界。 完整证明results/R937-the-central-Gram-operator-forces-initial-orthogonal-angular-stretch.md；真实公共Actions CLI pull/rebase后单项普通push，双README Git核对写H。未完成，接着做实际完整域。\n"
+          "op": "root_pull_ledger"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "between",
-          "start": "## 当前研究与未付条件\n",
-          "end": "## 各原runner真实规则读取与实际运行",
-          "text": "\n[最新索引](results/INDEX-after-R874.md)、[旧全索引](results/INDEX-after-R770.md)、[本轮前完整H](https://github.com/Rogerhu12/math-research-public/blob/f4f0254666ec0ccff1906932a328baab292e5ad7/topics/visible-flex-larger-amplitude/HANDOFF.md)与[同头open](https://github.com/Rogerhu12/math-research-public/blob/f4f0254666ec0ccff1906932a328baab292e5ad7/topics/visible-flex-larger-amplitude/open.md)保全部原源参/预算/run/结论与未返责任；已登记结论不重做。\n\n- **完整环面仍欠全g。** R834–924原范围保；99/105自然success但整g约5失败。112源264769deeb537a5c2f77418d6025caf72567c2d7，run46245274968/1/job141290903397，09:01:05Z PID2755，首读同源；56科学，原18阶段/三家17,33,65固定与1,1.5,2独立CK/207相21网不缩。原stage00–10已返；08中央实际相对Gram5.8556。R937严格说明它须改变初始正交角向实际导数，具体数值界仍待原极值坐标/区间余量。原observer重复发布有R881缓存引用自环，不能引用其宏观证书；已返实际stage/Gram/整身份保。115准备独立非平面真实弧、真arclength、两端反驻留自由度，未实际启动前不称run。R929平面全held条件不迁移115。108/109原自然success且child exit0，末完整几何未全返；110继续原18/207/21。中央两余Gram、全II/连续法管/同输入精化未付。\n- **完整物理材料图。** R886/888/890/892与100/102/104/107的53/58/64/71科学、两实体36/414/42保。R896面积根、R900同源rolling、R904完整Gram、R909仅C²真实流唯一/六jet全时空界保；真实输入界/ODE残差/修图/period/degree/整法管另付。104/107共享诊断属性错位仅拟修新输入，原已返部分物理Gram照实保，未改原run。\n- **球面换真实正负曲率输入。** R893/894/898/903/914/918各旧限制保，101/103/106/111/113/114仅prepared。R916/920/921真实全腰、退帽与三维夹持只付原子域/单Gram；R925真实特征角任小误差不授同固定输入趋零，R926完整Codazzi后仍需Gauss为零。R928整旧负肩degree障碍和R933完整帽母线刚性阻止旧初g/边界精确完成，无1e−6正底泛化。\n- **新的实际完整域。** R930新S形固定g有D0<32.70、初reach1、whole held>6.73及真两rim；全三Gram归于同一混合型兼容标量为零。R934付真实mouth/cap两局部精确领口、cτ²ᐟ⁵活帽层、7/6生成迹与正K岛Dirichlet逆；整两边兼容/变号接口/全法管仍欠。R931四真lens给整双帽与共同pose、whole held>7.02/D0<32.9，但R935已对其原中央/帽边界严格排全relative Gram≤1e−6且reach≥.03D。另换实际中央两矩和Gauss分布继续，局部腰或帽成功不冒全肩。\n- **原终态与责任。** 77/78/80/81/83/108/109终态已逐条真实CLI刊；各完整已返范围、原输出整身份、未知阶段/末网/child退出依对应2026-11-29终态notes。73旧/修各10/60、70仅30/60后cancelled，未知仍未知。85/86新官方终态待独立发表；87/89/91/92/94/95/96/97/98及上列原任务继续，94保四支60报告84网/13图。其余R814/816/821/824/826/827/828/839/841恢复责任依前open/notes。36旧报告删除被自动审批拒绝后取消，原件全保；44交付索引仅字面JSON空白无损格式化，精确数值和全部字段保。raw留runner，完整源参/run/整身份与必要结论保。\n\n"
+          "op": "replace",
+          "old": "- **原终态与责任。** 77/78/80/81/83/108/109终态已逐条真实CLI刊；各完整已返范围、原输出整身份、未知阶段/末网/child退出依对应2026-11-29终态notes。73旧/修各10/60、70仅30/60后cancelled，未知仍未知。85/86官方终态也已独立发表、未返仍未知；87/89/91/92/94/95/96/97/98及上列原任务继续，94保四支60报告84网/13图。其余R814/816/821/824/826/827/828/839/841恢复责任依前open/notes。36旧报告删除被自动审批拒绝后取消，原件全保；44交付索引仅字面JSON空白无损格式化，精确数值和全部字段保。raw留runner，完整源参/run/整身份与必要结论保。",
+          "text": "- **原终态与责任。** 77/78/80/81/83/108/109终态已逐条真实CLI刊；各完整已返范围、原输出整身份、未知阶段/末网/child退出依对应2026-11-29终态notes。73旧/修各10/60、70仅30/60后cancelled，未知仍未知。85/86官方终态也已独立发表、未返仍未知；87/89/91/92/94/95/96/97/98及上列原任务继续，94保四支60报告84网/13图。其余R814/816/821/824/826/827/828/839/841恢复责任依前open/notes。36旧报告删除被自动审批拒绝后取消，原件全保；44及新增39交付索引仅字面JSON空白无损格式化，精确数值和全部字段保。raw留runner，完整源参/run/整身份与必要结论保。"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/open.md",
           "op": "replace",
-          "old": "## 7. 当前完整域方向与真实后缀\n\n§1–6原字保。[本次前完整open](https://github.com/Rogerhu12/math-research-public/blob/e354e3b14c6fbd34de9fcc354b9a4c40af32fef5/topics/visible-flex-larger-amplitude/open.md)、[同头H](https://github.com/Rogerhu12/math-research-public/blob/e354e3b14c6fbd34de9fcc354b9a4c40af32fef5/topics/visible-flex-larger-amplitude/HANDOFF.md)、[最新索引](results/INDEX-after-R874.md)与[旧全索引](results/INDEX-after-R770.md)保全部原结论、完整源参/run/预算、未返与责任；本节仅缩写导航，不重做或少付。\n\n- **完整环面。** R834–905原范围保；全两唇Gram/II/连续法管/degree仍欠。99与105自然success但整g约4.70/5.11与4.97/5.20失败；105原18阶段7成11错、末网0/7/5；112/160/240/352为不同有限初g，core下降不授同输入精化。R901/902真实四矩余量与有限cov、R905真实连续弧驻留两jet依原CK条件；R910真实出口全相p>.727、两端C²匹配和全宽Bernstein/曲率费用，R922半余量12步实际s>5.859375e−7、真dwells>.0002均保。108/109/110分别源9063fb65/d2f7383a/482004a4、run46240685107/46240787162/46241134473，原18阶段/三项各原17,33,65与独立CK精化/207相21网不改；完整job/PID/首读与终态依原notes。R924真共享9jet/实际径角span的周期张量Hermite、mouth/两匹配界6jet及实际edge−w时钟已付；112完整56科学、原18阶段/每家17,33,65固定与1,1.5,2独立CK/207相21网随本提交实际触发，官方run/PID后续照实记。全部训练/冻结/末态用该场自身F0，.146仅固定比较半径、D0/整法管另证；原浮点余量失败不得改写原run。\n- **完整物理材料图。** R886/888/890/892原费用保；100/102/104/107分别53/58/64/71科学、两实体36阶段414相42网，原source/run/job/PID/README首读在前H及notes，不缩预算。R896面积根、R900全T² rolling共享F0导、R904同一Y全Gram条件，R909实际六jet/仅C²流唯一与全时空界已刊；真实输入界/相对cell质量/ODE残差/修图/period/degree/整法管另付。R906真实ellipse常数不冒107实测，有限cell不授连续极限。\n- **完整闭球面。** R893原解析材路迫ε>.0166；原94/101有限quintic同实体材路<4.386、末弦>4.418迫ε>.014，理想Gauss节点/权重与共同Hermite有界，未冒逐IEEE操作区间全证。R894宽肩原材路、R898退化唯一、R903原肩/帽错配只排各原范围；101/103/106 prepared不冒run。R907真实全斜经和双端2jet/whole held>6.92/D0<33付；R914原flat平台cap母线强迫0相位置跳>.021与导跳>.28，111仅prepared。R915新固定初g消长flat，D0<32.78/whole held>6.89和全斜经付；R918在ξ⁷退化角以真实C²唯一锁原点，原末弦²余>.002排其指定cap精确族，无1e−6稳定阈值，113仅prepared。R916真实.006宽全闭腰片全部3Gram/强C²/自身r1付，可嵌原单Gram整场，不转其余肩。R920真独立帽以同实际半缩短定λ、λ≥.83τ，支撑止X2；ζL<2.97对真实外段∫√k>1.50使整两侧刚端域离开新支撑，锁点到完整任意帽点弦不增。新G<4.64、实际A≤min(1.67G,6.119)重付全闭腰三Gram/r1。真实cap末II三项/两端period分别列，不授余肩全g；R921实原固定X曲线有全相弦余>.048/轴位移>4.606，三参数真凸原函数唯一正ρ，付完整横向g/两端Cartesian2jet/强C²/whole held；正负纵向差均处理，真实r1全腰嵌入同场。它不自动满足原刚端Cauchy锁点，另两Gram/全嵌入/法管仍未付；R928现已证明整上负肩的真实Gauss像degree障碍：新cap normal逸出初球扇而全边界同伦面积零，任意正相单终C²精确浸入均不存在；强Codazzi或局部扇不能补其Gauss方程。114完整prepared无run；换实际Gauss边界/初g继续。此是精确限制，无1e−6正底结论。固定初g/完整角周期/两余Gram/全法管必须在新同一实际实体上同时付。理想guu不授有限primitive，须测全部Gram。\n- **全部原任务。** 73旧/修后均官方cancelled，各仅10/60报告网，未知后缀/退出不补造；70 cancelled仅30/60报告网且子退出未知。77/78/80/81/83/85/86/87/89/91/92/94/95/96/97/98与上列各原完整预算按官方真实终态；94保四支60报告84网/13图。其余原终态、缺项、R814/816/821/824/826/827/828/839/841恢复责任全依前open和notes。36旧报告的可选清理因自动审批拒绝取消，原件全部保留，禁止绕过重试。\n\n继续同一个真实闭连通C²嵌入、全t强C²、固定g的全域1e−6与同输入空间/频率/物理t精化；整D、固定开握/whole held各≥.2D、含反射δE>0、全t reach≥.03D同时支付，然后提高比例。raw留runner，完整源参/实际run/整身份保，未完成不停。\n",
-          "text": "## 7. 当前完整域方向与真实后缀\n\n§1–6原字保。[本轮前完整open](https://github.com/Rogerhu12/math-research-public/blob/f4f0254666ec0ccff1906932a328baab292e5ad7/topics/visible-flex-larger-amplitude/open.md)、[同头H](https://github.com/Rogerhu12/math-research-public/blob/f4f0254666ec0ccff1906932a328baab292e5ad7/topics/visible-flex-larger-amplitude/HANDOFF.md)、[最新索引](results/INDEX-after-R874.md)、[旧全索引](results/INDEX-after-R770.md)保全部原结论、完整源参/run/预算、未返与责任；本节只导航，不重做或少付。\n\n- **完整环面。** R834–924原费用与条件保；99/105整g约5失败，core divisor不同实体不授同输入精化。R910真出口/双C²匹配、R922实际半余量十二步、R924真实9jet周期Hermite/两界6jet均付自身有限范围。112源264769deeb537a5c2f77418d6025caf72567c2d7、run46245274968/1/job141290903397/PID2755，56科学，原18阶段/三家17,33,65固定与独立CK1,1.5,2/207相21网不改。原00–10阶段已返；R937从全Gram谱强迫同初始正交角向伸长，stage08 λ≈5.8556的导数改动数值仍有明确区间/真实极值坐标条件。R881缓存引用自环不授宏观证明，实际stage/整身份保。115新非平面弧/真实arclength与两端反驻留完整输入正在准备，不沿用R929平面D/held结论。108/109自然success且各child exit0，但原三终态整几何未齐、末网分别0/7/5和5/6/0；110原完整预算继续。完整两余Gram、所有相位/频率/网格同场极限、全II/degree/连续法管仍欠；每实体只用自身F0，.146只是比较半径。\n- **完整物理材料图。** R886/888/890/892原条件与100/102/104/107的53/58/64/71科学、两实体36阶段414相42网保；实际source/job/PID/首读依原notes。R896面积根、R900全T² rolling同F0、R904同一Y全Gram、R909仅C²流唯一/六jet界已刊；真实输入/相对cell质量/ODE残差/修图/period/degree/整法管另付。104/107共享诊断属性错位的新修复不改原任务，已返真实局部Gram照实保。R906 ellipse常数不冒107实测。\n- **旧闭球面限制。** R893解析ε>.0166与原94/101有限ε>.014分列；R894/898/903各原范围保，101/103/106 prepared。R907单径向Gram/全held、R914 flat平台刚性、R915新初g、R918 ξ⁷真Cauchy楔弦障碍、R916全闭腰三Gram/r1各保。R920退帽离真实锁点/whole held、R921固定X全相正ρ和双边2jet不授余Gram；R925真实特征角可任小误差仍非同固定输入趋零，R926单真实径向II付完整强/弱Codazzi后Gauss仍欠。R928整负肩degree障碍排原114精确浸入，R933整闭Gauss瓣加真正完整母线强迫原R915类平帽全刚性；无1e−6正底泛化。111/113/114未run。换实际初g/Gauss边界继续，不再仅换旧帽。\n- **新实际全肩问题。** R930真S形signed g给D0<32.70、初reach1、开握>15/whole held>6.73，真实法向密度/cap剪切/两rim全frame和位置；全三Gram等价于其一个混合型标量为零。R934付真两端局部等距领口、cτ²ᐟ⁵活cap径层与7/6分数生成迹、正K岛仅Dirichlet逆；必须继续求整两边/变号接口兼容，再证全嵌入和法管。R931真实四lens双整盘/共同pose及隔离子域r1、D0<32.9/whole held>7.02成立；R935用真诱导度量最短线与端切平面严格排其原中央/帽指定全场1e−6+reach。新中央两物理矩、signed shoulder分布须在同一个实际完整球面上重新支付全量，不把局部腰或自由caps当全肩证书。\n- **全部原任务。** 77/78/80/81/83/108/109官方终态和完整已返范围各有2026-11-29准确notes；自然成功、取消、child退出、阶段数、全相末态/网逐项区别。73旧/修各10/60及70的30/60后cancelled，未知后缀保。85/86新结束待独立发表；87/89/91/92/94/95/96/97/98原任务/完整预算保，94四支60报告84网/13图不缩。其余原终态与R814/816/821/824/826/827/828/839/841恢复责任依原open/notes。36旧报告删除拒绝后取消，原件全保；仅44交付索引无损删字面空白，完整字段/数值保。\n\n持续推进同一真实闭连通C²嵌入、全t强C²、固定g的全域1e−6与同输入空间/频率/物理t精化；整D、固定开握/whole held各≥.2D、含反射δE>0、全t reach≥.03D同时支付，然后提高比例。raw留runner，完整源参/实际run/整身份保，未完成不停。\n"
+          "old": "- **全部原任务。** 77/78/80/81/83/108/109官方终态和完整已返范围各有2026-11-29准确notes；自然成功、取消、child退出、阶段数、全相末态/网逐项区别。73旧/修各10/60及70的30/60后cancelled，未知后缀保。85/86官方终态也已逐项发表、未返仍未知；87/89/91/92/94/95/96/97/98原任务/完整预算保，94四支60报告84网/13图不缩。其余原终态与R814/816/821/824/826/827/828/839/841恢复责任依原open/notes。36旧报告删除拒绝后取消，原件全保；仅44交付索引无损删字面空白，完整字段/数值保。",
+          "text": "- **全部原任务。** 77/78/80/81/83/108/109官方终态和完整已返范围各有2026-11-29准确notes；自然成功、取消、child退出、阶段数、全相末态/网逐项区别。73旧/修各10/60及70的30/60后cancelled，未知后缀保。85/86官方终态也已逐项发表、未返仍未知；87/89/91/92/94/95/96/97/98原任务/完整预算保，94四支60报告84网/13图不缩。其余原终态与R814/816/821/824/826/827/828/839/841恢复责任依原open/notes。36旧报告删除拒绝后取消，原件全保；44及新增39交付索引无损删字面空白，完整字段/数值保。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/log.md",
+          "op": "append",
+          "text": "\n## 2026-11-29 delivery-format39 — Astra-larger-e4e2a2bf-20261126\n\n39份完整交付/角色索引只删除JSON字符串外ASCII空白，全部键、词序、转义和数值原字保；原科学源码、请求、参数、报告不变。净减202769B（原字面空白减220594B，完整身份审计17825B）。每件旧/新整SHA及字节见notes/2026-11-29-lossless-delivery-index-format-39.json。已核相关完整workflow仅请求/自身触发，未改触发路径，不重启旧任务。被拒的36旧报告原件仍全保。\n\n本条公共Actions真实CLI pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。未达全部标准，继续。\n"
         }
       ]
     },
     {
-      "id": "run85-official-terminal",
-      "message": "Record Run85 official cancellation and preserve the exact original returned scope",
+      "id": "R936",
+      "message": "Visible larger R936: match both actual arm moments and the complete flat waist",
       "files": [
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run85-official-end-and-returned-scientific-evidence.json",
-          "bytes": 5048,
-          "sha256": "08cd4c346d849b8cd54aacff469060ff4bad6036da644aed3129e8deb819473d",
-          "git_blob_sha": "1f5c655f9e395beb46ddd50ed687e329219e419e",
+          "path": "topics/visible-flex-larger-amplitude/results/R936-two-actual-central-arm-moments-match-the-whole-four-lens-waist-in-both-radial-directions.md",
+          "git_blob_sha": "8a21ba80eea39503d08a688647b1a99de4829ba8",
+          "sha256": "9df9a3254409ea184492c391aa35edebc8496813a2c92f0cd1ff85199583995c",
+          "bytes": 14066,
+          "expected_sha": null
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r931_four_lens_caps_and_signed_radial_profile.py",
+          "git_blob_sha": "25ed68efeaa0d725bbef0e45160688c928912303",
+          "sha256": "ac328a5c48e27cf5f0e520cf2814b5f2995ea61db81dc591be394c6a3d956967",
+          "bytes": 12616,
+          "expected_sha": null
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r936_aligned_waist_and_two_physical_arm_moments.py",
+          "git_blob_sha": "6a6f1f4301fd5fafb8bce9f266238e22347a0d10",
+          "sha256": "d15dad62f26ccf8b7ff211773e8dec341a07fbee3a51a919e7b2fe17d6ce0403",
+          "bytes": 4648,
           "expected_sha": null
         }
       ],
       "edits": [
         {
           "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "root_pull_ledger",
-          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "remove_marker",
-          "marker": "<!--run85-fixed-trace-signed-flow-->"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
-          "op": "append",
-          "text": "\n- [Run85官方终态及实际已返](../notes/2026-11-29-run85-official-end-and-returned-scientific-evidence.json)：原9/18 coarse各11相；已返Gram7.28084至9.77909/曲率13.0205至18.1667失败；余阶段/冻结/207相21网及child退出未知。 全源参/整报告身份在原准确公开note；旧R881引用自环不授宏观证书。\n"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/log.md",
-          "op": "append",
-          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：独立核官方Run85 cancelled；原9/18 coarse各11相；已返Gram7.28084至9.77909/曲率13.0205至18.1667失败；余阶段/冻结/207相21网及child退出未知。 详notes/2026-11-29-run85-official-end-and-returned-scientific-evidence.json，原note全保，仅去该已结束runner的H行；旧R881引用不能补未知宏观界。\n"
-        }
-      ]
-    },
-    {
-      "id": "run86-official-terminal",
-      "message": "Record Run86 official cancellation and preserve the exact original returned scope",
-      "files": [
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run86-official-end-and-returned-scientific-evidence.json",
-          "bytes": 4198,
-          "sha256": "63e682548fa8bc767b9334b0bdefe137c510383705865ad01f3ce035acccf341",
-          "git_blob_sha": "a6433c20b72b65514c0de13b79334aba7b672a52",
-          "expected_sha": null
-        }
-      ],
-      "edits": [
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "root_pull_ledger",
-          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "remove_marker",
-          "marker": "<!--run86-four-window-fixed-trace-->"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
-          "op": "append",
-          "text": "\n- [Run86官方终态及实际已返](../notes/2026-11-29-run86-official-end-and-returned-scientific-evidence.json)：原5/18 coarse各11相；已返Gram8.46216至9.26760/曲率13.0676至27.8002失败；余阶段/冻结/207相21网及child退出未知。 全源参/整报告身份在原准确公开note；旧R881引用自环不授宏观证书。\n"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/log.md",
-          "op": "append",
-          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：独立核官方Run86 cancelled；原5/18 coarse各11相；已返Gram8.46216至9.26760/曲率13.0676至27.8002失败；余阶段/冻结/207相21网及child退出未知。 详notes/2026-11-29-run86-official-end-and-returned-scientific-evidence.json，原note全保，仅去该已结束runner的H行；旧R881引用不能补未知宏观界。\n"
+          "op": "root_pull_ledger"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
           "op": "replace",
-          "old": "85/86新官方终态待独立发表；",
-          "text": "85/86官方终态也已独立发表、未返仍未知；"
+          "old": "- **新的实际完整域。** R930新S形固定g有D0<32.70、初reach1、whole held>6.73及真两rim；全三Gram归于同一混合型兼容标量为零。R934付真实mouth/cap两局部精确领口、cτ²ᐟ⁵活帽层、7/6生成迹与正K岛Dirichlet逆；整两边兼容/变号接口/全法管仍欠。R931四真lens给整双帽与共同pose、whole held>7.02/D0<32.9，但R935已对其原中央/帽边界严格排全relative Gram≤1e−6且reach≥.03D。另换实际中央两矩和Gauss分布继续，局部腰或帽成功不冒全肩。",
+          "text": "- **新的实际完整域。** R930真S形固定g给D0<32.70、初reach1、whole held>6.73、真两rim；全三Gram等价于一个混合型兼容标量。R934付真实两端精确领口、cτ²ᐟ⁵帽层/7/6迹及正K岛Dirichlet逆，整两边兼容/变号接口/全法管欠。R931四lens整双帽/共同pose与held>7.02、D0<32.9；R935排原中央/帽边界全metric1e−6兼reach。R936已换真实上下两臂矩，支付同一初g整平腰三Gram/r1及微小真实角向作动，完整非平肩仍欠。"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/open.md",
           "op": "replace",
-          "old": "85/86新结束待独立发表；",
-          "text": "85/86官方终态也已逐项发表、未返仍未知；"
+          "old": "- **新实际全肩问题。** R930真S形signed g给D0<32.70、初reach1、开握>15/whole held>6.73，真实法向密度/cap剪切/两rim全frame和位置；全三Gram等价于其一个混合型标量为零。R934付真两端局部等距领口、cτ²ᐟ⁵活cap径层与7/6分数生成迹、正K岛仅Dirichlet逆；必须继续求整两边/变号接口兼容，再证全嵌入和法管。R931真实四lens双整盘/共同pose及隔离子域r1、D0<32.9/whole held>7.02成立；R935用真诱导度量最短线与端切平面严格排其原中央/帽指定全场1e−6+reach。新中央两物理矩、signed shoulder分布须在同一个实际完整球面上重新支付全量，不把局部腰或自由caps当全肩证书。",
+          "text": "- **新实际全肩问题。** R930真S形signed g给D0<32.70、初reach1、开握>15/whole held>6.73和真实两rim；全三Gram等价于一个混合型标量为零。R934付两端局部精确等距领口、cτ²ᐟ⁵帽层/7/6生成迹与正K岛Dirichlet逆，整两边兼容、变号接口、全嵌入/法管另付。R931四真lens整双帽/共同pose及隔离子域r1、D0<32.9/whole held>7.02；R935严格排其原中央/帽指定全场1e−6+reach。R936用真实上下两臂的独立矩及两小角向作动，支付同一初g整平腰三Gram与r1，其他非平肩仍欠。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/log.md",
+          "op": "append",
+          "text": "\n## 2026-11-29 R936 — Astra-larger-e4e2a2bf-20261126\n\nR936以原R931真实初g和实际平行损失确定两独立臂矩；上下两腰完整径向型均精确匹配，微小角向误差由真正两个角向作动的可逆矩方程支付。付整平腰三Gram与局部隔离r1；其他非平肩、全三Gram和整个法管未付。完整数学稿附R938的精确全嵌入排除范围；真实R931/R936生成源码同时保存，数值ODE评估不冒严格误差证明。\n\n本条公共Actions真实CLI pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。未达全部标准，继续。\n"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
+          "op": "append",
+          "text": "\n- [R936](R936-two-actual-central-arm-moments-match-the-whole-four-lens-waist-in-both-radial-directions.md)：真实上下两臂矩、整平腰三Gram/r1；非平肩未付，完整输入受R938精确排除。\n"
         }
       ]
     },
     {
-      "id": "R932-and-full-run115-original-nonplanar-input",
-      "message": "Prove R932 exact nonplanar counterdwells and launch the complete original Run115 physical input",
+      "id": "R938",
+      "message": "Visible larger R938: prove the actual positive Gauss area deficit",
       "files": [
         {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/nonplanar_dwell_arc.py",
-          "git_blob_sha": "47261734a96d7599e138b40f71e8b6caa1aaab0f",
-          "bytes": 5957,
-          "sha256": "37d9aa638f57e4525863a21f97f6c5df1ebeb7b1e28d675efbe59b102fa19535",
+          "path": "topics/visible-flex-larger-amplitude/results/R938-the-exposed-R936-peaks-require-more-positive-Gauss-area-than-the-unlocked-sphere-contains.md",
+          "git_blob_sha": "7e06a8a9985658c564b0251fbaa8c556a81b9ec1",
+          "sha256": "205c80a775920f75ed62dfff6e50c0819c469dab2827b7224b24283632c9835d",
+          "bytes": 11056,
+          "expected_sha": null
+        }
+      ],
+      "edits": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "root_pull_ledger"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "replace",
+          "old": "- **新的实际完整域。** R930真S形固定g给D0<32.70、初reach1、whole held>6.73、真两rim；全三Gram等价于一个混合型兼容标量。R934付真实两端精确领口、cτ²ᐟ⁵帽层/7/6迹及正K岛Dirichlet逆，整两边兼容/变号接口/全法管欠。R931四lens整双帽/共同pose与held>7.02、D0<32.9；R935排原中央/帽边界全metric1e−6兼reach。R936已换真实上下两臂矩，支付同一初g整平腰三Gram/r1及微小真实角向作动，完整非平肩仍欠。",
+          "text": "- **新的实际完整域。** R930真S形固定g给D0<32.70、初reach1、whole held>6.73、真两rim；全三Gram等价于一个混合型兼容标量。R934付真实两端精确领口、cτ²ᐟ⁵帽层/7/6迹及正K岛Dirichlet逆，整两边兼容/变号接口/全法管欠。R931四lens整双帽/共同pose与held>7.02、D0<32.9；R935排原中央/帽边界全metric1e−6兼reach。R936已换真实上下两臂矩，支付同一初g整平腰三Gram/r1及微小真实角向作动，完整非平肩仍欠。 R938两真实暴露峰迫使Gauss面积>.0316，未锁正K总量<.0278，排该指定全场精确C²嵌入；不授有限1e−6正底。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/open.md",
+          "op": "replace",
+          "old": "- **新实际全肩问题。** R930真S形signed g给D0<32.70、初reach1、开握>15/whole held>6.73和真实两rim；全三Gram等价于一个混合型标量为零。R934付两端局部精确等距领口、cτ²ᐟ⁵帽层/7/6生成迹与正K岛Dirichlet逆，整两边兼容、变号接口、全嵌入/法管另付。R931四真lens整双帽/共同pose及隔离子域r1、D0<32.9/whole held>7.02；R935严格排其原中央/帽指定全场1e−6+reach。R936用真实上下两臂的独立矩及两小角向作动，支付同一初g整平腰三Gram与r1，其他非平肩仍欠。",
+          "text": "- **新实际全肩问题。** R930真S形signed g给D0<32.70、初reach1、开握>15/whole held>6.73和真实两rim；全三Gram等价于一个混合型标量为零。R934付两端局部精确等距领口、cτ²ᐟ⁵帽层/7/6生成迹与正K岛Dirichlet逆，整两边兼容、变号接口、全嵌入/法管另付。R931四真lens整双帽/共同pose及隔离子域r1、D0<32.9/whole held>7.02；R935严格排其原中央/帽指定全场1e−6+reach。R936用真实上下两臂的独立矩及两小角向作动，支付同一初g整平腰三Gram与r1，其他非平肩仍欠。 R938利用已锁连通正K尾、两真实暴露峰与全闭面支撑法向，所需正Gauss面积>.0316而未锁总量<.0278；原指定全场精确C²嵌入被排，任意平帽不补正K。C²升级依R874，不把精确刚性偷换1e−6误差底。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/log.md",
+          "op": "append",
+          "text": "\n## 2026-11-29 R938 — Astra-larger-e4e2a2bf-20261126\n\n完整R938已由root与独立数学代理复核：真正连接到锁定区域的正K尾固定，同向两峰强迫支撑法向方向方块面积>.0316，全部未锁正K总量<.0278。C1 Sard与Gauss面积公式排原指定中央/帽姿态的精确闭C²嵌入，包括任意平帽。Ghomi–Spruck原定理C2,1与已登记R874的C²升级区别保；此结论不自动给1e−6有限度量误差下界。换真实初g/正曲率分配继续。\n\n本条公共Actions真实CLI pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。未达全部标准，继续。\n"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
+          "op": "append",
+          "text": "\n- [R938](R938-the-exposed-R936-peaks-require-more-positive-Gauss-area-than-the-unlocked-sphere-contains.md)：两真实暴露峰所需正Gauss面积超过未锁总量；只排指定全场精确嵌入。\n"
+        }
+      ]
+    },
+    {
+      "id": "R939",
+      "message": "Visible larger R939: construct the true quarter-power clamped cap layer",
+      "files": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/results/R939-a-clamped-quarter-power-cap-layer-and-the-necessary-divergence-of-the-normalized-time-gradient.md",
+          "git_blob_sha": "d1b21c62e6c8395b98a7a39cd5e5bd35950ca618",
+          "sha256": "71d1addaca9e75e831cf4f750f7397d920f23ac6e22c0c8df5dffdbbe937bb6f",
+          "bytes": 17753,
+          "expected_sha": null
+        }
+      ],
+      "edits": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "root_pull_ledger"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "replace",
+          "old": "- **新的实际完整域。** R930真S形固定g给D0<32.70、初reach1、whole held>6.73、真两rim；全三Gram等价于一个混合型兼容标量。R934付真实两端精确领口、cτ²ᐟ⁵帽层/7/6迹及正K岛Dirichlet逆，整两边兼容/变号接口/全法管欠。R931四lens整双帽/共同pose与held>7.02、D0<32.9；R935排原中央/帽边界全metric1e−6兼reach。R936已换真实上下两臂矩，支付同一初g整平腰三Gram/r1及微小真实角向作动，完整非平肩仍欠。 R938两真实暴露峰迫使Gauss面积>.0316，未锁正K总量<.0278，排该指定全场精确C²嵌入；不授有限1e−6正底。",
+          "text": "- **新的实际完整域。** R930真S形固定g给D0<32.70、初reach1、whole held>6.73、真两rim；全三Gram等价于一个混合型兼容标量。R934付真实两端精确领口、cτ²ᐟ⁵帽层/7/6迹及正K岛Dirichlet逆，整两边兼容/变号接口/全法管欠。R931四lens整双帽/共同pose与held>7.02、D0<32.9；R935排原中央/帽边界全metric1e−6兼reach。R936已换真实上下两臂矩，支付同一初g整平腰三Gram/r1及微小真实角向作动，完整非平肩仍欠。 R938两真实暴露峰迫使Gauss面积>.0316，未锁正K总量<.0278，排该指定全场精确C²嵌入；不授有限1e−6正底。 R939同固定g真帽四分之一次层精确guu/两rim二阶jet，余Gram O(τ⁷ᐟ⁴)、小相reach>.99；精确解的归一化时间梯度必发散，未排强C²。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/open.md",
+          "op": "replace",
+          "old": "- **新实际全肩问题。** R930真S形signed g给D0<32.70、初reach1、开握>15/whole held>6.73和真实两rim；全三Gram等价于一个混合型标量为零。R934付两端局部精确等距领口、cτ²ᐟ⁵帽层/7/6生成迹与正K岛Dirichlet逆，整两边兼容、变号接口、全嵌入/法管另付。R931四真lens整双帽/共同pose及隔离子域r1、D0<32.9/whole held>7.02；R935严格排其原中央/帽指定全场1e−6+reach。R936用真实上下两臂的独立矩及两小角向作动，支付同一初g整平腰三Gram与r1，其他非平肩仍欠。 R938利用已锁连通正K尾、两真实暴露峰与全闭面支撑法向，所需正Gauss面积>.0316而未锁总量<.0278；原指定全场精确C²嵌入被排，任意平帽不补正K。C²升级依R874，不把精确刚性偷换1e−6误差底。",
+          "text": "- **新实际全肩问题。** R930真S形signed g给D0<32.70、初reach1、开握>15/whole held>6.73和真实两rim；全三Gram等价于一个混合型标量为零。R934付两端局部精确等距领口、cτ²ᐟ⁵帽层/7/6生成迹与正K岛Dirichlet逆，整两边兼容、变号接口、全嵌入/法管另付。R931四真lens整双帽/共同pose及隔离子域r1、D0<32.9/whole held>7.02；R935严格排其原中央/帽指定全场1e−6+reach。R936用真实上下两臂的独立矩及两小角向作动，支付同一初g整平腰三Gram与r1，其他非平肩仍欠。 R938利用已锁连通正K尾、两真实暴露峰与全闭面支撑法向，所需正Gauss面积>.0316而未锁总量<.0278；原指定全场精确C²嵌入被排，任意平帽不补正K。C²升级依R874，不把精确刚性偷换1e−6误差底。 R939构造同固定g真实cτ¹ᐟ⁴帽层，真弧长重参付guu、两rim全部二阶jet，余Gram O(τ⁷ᐟ⁴)、C²差O(τ¹ᐟ²)、小相reach>.99；归一化时间梯度必发散不排强C²连续。固定非零相位的度量精化底未除。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/log.md",
+          "op": "append",
+          "text": "\n## 2026-11-29 R939 — Astra-larger-e4e2a2bf-20261126\n\nR939在原真实正K岛证明：若精确（或L1度量余项o(τ)）并强C²连续，任何p>1的归一化时间梯度均不能有界；通过实际非特征边界的分布Holmgren传播，未排仅强C²连续。建设部分在原帽最后1e−6 easing内取真实四分之一次径层，以长度渐近和简单根IFT、物理弧长重参精确支付guu及两rim二阶接缝；余Gram O(τ⁷ᐟ⁴)、C²差O(τ¹ᐟ²)，真实初法管稳定给小相reach>.99。只得小相局部构造，尚无宏观全域1e−6与同输入趋零证明。\n\n本条公共Actions真实CLI pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。未达全部标准，继续。\n"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
+          "op": "append",
+          "text": "\n- [R939](R939-a-clamped-quarter-power-cap-layer-and-the-necessary-divergence-of-the-normalized-time-gradient.md)：真实四分之一次帽层、两rim二阶jet与小相法管；精确解的归一化时间梯度必要发散。\n"
+        }
+      ]
+    },
+    {
+      "id": "R941",
+      "message": "Visible larger R941: close every true meridian and prove whole-image amplitude",
+      "files": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/results/R941-all-original-meridians-with-their-real-rim-two-jets-the-quarter-power-layer-and-full-image-amplitude.md",
+          "git_blob_sha": "491eb824524bcfb8081e1b05c5401f616e736470",
+          "sha256": "9443978bee39e09c3d2ca6eed50c2689a8c431e39c8313505d8415bbbca8b785",
+          "bytes": 17452,
+          "expected_sha": null
+        }
+      ],
+      "edits": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "root_pull_ledger"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "replace",
+          "old": "- **新的实际完整域。** R930真S形固定g给D0<32.70、初reach1、whole held>6.73、真两rim；全三Gram等价于一个混合型兼容标量。R934付真实两端精确领口、cτ²ᐟ⁵帽层/7/6迹及正K岛Dirichlet逆，整两边兼容/变号接口/全法管欠。R931四lens整双帽/共同pose与held>7.02、D0<32.9；R935排原中央/帽边界全metric1e−6兼reach。R936已换真实上下两臂矩，支付同一初g整平腰三Gram/r1及微小真实角向作动，完整非平肩仍欠。 R938两真实暴露峰迫使Gauss面积>.0316，未锁正K总量<.0278，排该指定全场精确C²嵌入；不授有限1e−6正底。 R939同固定g真帽四分之一次层精确guu/两rim二阶jet，余Gram O(τ⁷ᐟ⁴)、小相reach>.99；精确解的归一化时间梯度必发散，未排强C²。",
+          "text": "- **新的实际完整域。** R930真S形固定g给D0<32.70、初reach1、whole held>6.73、真两rim；全三Gram等价于一个混合型兼容标量。R934付真实两端精确领口、cτ²ᐟ⁵帽层/7/6迹及正K岛Dirichlet逆，整两边兼容/变号接口/全法管欠。R931四lens整双帽/共同pose与held>7.02、D0<32.9；R935排原中央/帽边界全metric1e−6兼reach。R936已换真实上下两臂矩，支付同一初g整平腰三Gram/r1及微小真实角向作动，完整非平肩仍欠。 R938两真实暴露峰迫使Gauss面积>.0316，未锁正K总量<.0278，排该指定全场精确C²嵌入；不授有限1e−6正底。 R939同固定g真帽四分之一次层精确guu/两rim二阶jet，余Gram O(τ⁷ᐟ⁴)、小相reach>.99；精确解的归一化时间梯度必发散，未排强C²。 R941全部原相位真母线凸射击付guu/两rim二阶jet且保R939初层，整像held>6.73、握>15和含反射δE>0；全相浸入/嵌入、余两Gram与reach未付。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/open.md",
+          "op": "replace",
+          "old": "- **新实际全肩问题。** R930真S形signed g给D0<32.70、初reach1、开握>15/whole held>6.73和真实两rim；全三Gram等价于一个混合型标量为零。R934付两端局部精确等距领口、cτ²ᐟ⁵帽层/7/6生成迹与正K岛Dirichlet逆，整两边兼容、变号接口、全嵌入/法管另付。R931四真lens整双帽/共同pose及隔离子域r1、D0<32.9/whole held>7.02；R935严格排其原中央/帽指定全场1e−6+reach。R936用真实上下两臂的独立矩及两小角向作动，支付同一初g整平腰三Gram与r1，其他非平肩仍欠。 R938利用已锁连通正K尾、两真实暴露峰与全闭面支撑法向，所需正Gauss面积>.0316而未锁总量<.0278；原指定全场精确C²嵌入被排，任意平帽不补正K。C²升级依R874，不把精确刚性偷换1e−6误差底。 R939构造同固定g真实cτ¹ᐟ⁴帽层，真弧长重参付guu、两rim全部二阶jet，余Gram O(τ⁷ᐟ⁴)、C²差O(τ¹ᐟ²)、小相reach>.99；归一化时间梯度必发散不排强C²连续。固定非零相位的度量精化底未除。",
+          "text": "- **新实际全肩问题。** R930真S形signed g给D0<32.70、初reach1、开握>15/whole held>6.73和真实两rim；全三Gram等价于一个混合型标量为零。R934付两端局部精确等距领口、cτ²ᐟ⁵帽层/7/6生成迹与正K岛Dirichlet逆，整两边兼容、变号接口、全嵌入/法管另付。R931四真lens整双帽/共同pose及隔离子域r1、D0<32.9/whole held>7.02；R935严格排其原中央/帽指定全场1e−6+reach。R936用真实上下两臂的独立矩及两小角向作动，支付同一初g整平腰三Gram与r1，其他非平肩仍欠。 R938利用已锁连通正K尾、两真实暴露峰与全闭面支撑法向，所需正Gauss面积>.0316而未锁总量<.0278；原指定全场精确C²嵌入被排，任意平帽不补正K。C²升级依R874，不把精确刚性偷换1e−6误差底。 R939构造同固定g真实cτ¹ᐟ⁴帽层，真弧长重参付guu、两rim全部二阶jet，余Gram O(τ⁷ᐟ⁴)、C²差O(τ¹ᐟ²)、小相reach>.99；归一化时间梯度必发散不排强C²连续。固定非零相位的度量精化底未除。 R941以真实端弦余量>.115和三维严格凸射击把所有原母线延至全相，ρ>0、guu与两rim二阶jet均付，字面保留R939初层；完整像极点估计给held>6.73、握>15、含反射δE>0。所得是全局C²映射，尚未证明有限相浸入/嵌入、余两Gram或全reach。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/log.md",
+          "op": "append",
+          "text": "\n## 2026-11-29 R941 — Astra-larger-e4e2a2bf-20261126\n\nR941为每个真实材料母线证明端弦长度余量及实际两端frame、二阶jet，三维严格凸射击唯一且ρ>0；完整强C²场逐字保留R939的小相层。完整像最左支撑包含全部肩/帽，给held>6.73与D0<32.70、固定有内点握径>15；开帽平面方向证明含反射Euclidean quotient非零。此处全局C²映射的有限相浸入、嵌入、余两Gram及全时刻法管仍未付，不称完成构造。\n\n本条公共Actions真实CLI pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。未达全部标准，继续。\n"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
+          "op": "append",
+          "text": "\n- [R941](R941-all-original-meridians-with-their-real-rim-two-jets-the-quarter-power-layer-and-full-image-amplitude.md)：全部原母线/真实两rim二阶jet、同一初帽层与全像宏观位移；余两Gram和有限相嵌入/reach未付。\n"
+        }
+      ]
+    },
+    {
+      "id": "run116-complete-launch",
+      "message": "Visible larger: start the full original signed-area sphere input",
+      "files": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run116_original_signed_area_science.py",
+          "git_blob_sha": "23ba31fc9b9b64c0405fe2d25db979a89b94af97",
+          "sha256": "bd7069fd5161dfe67cddcfe85e8a7430166eb5c9f0f037ffcf84259fea4a9c6f",
+          "bytes": 2193,
           "expected_sha": null
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/nonplanar_dwell_position.py",
-          "git_blob_sha": "4067940dc6163ffd56270329d854cdaf1c98efc2",
-          "bytes": 7193,
-          "sha256": "c7c1bcd915621238cd42426bdf96db0e9bb98601dd56fa666220a05890bffa1c",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r930_s_section_and_true_caps.py",
+          "git_blob_sha": "89b6dc56052ea0cdab56cf4331f5c5237e277433",
+          "sha256": "1c027c098253e76d490fe6219535d88ed252999b2d229d8b4b0d8d5d7e7857fa",
+          "bytes": 12247,
           "expected_sha": null
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/nonplanar_dwell_torus.py",
-          "git_blob_sha": "36809175e1f351bfe5c255ee58fb15204d9c094c",
-          "bytes": 3314,
-          "sha256": "2a5b217a7b0f61faf7267172537d8c490a451ac190e01d786c68c1d2aed0c505",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r930_physical_normal_generator.py",
+          "git_blob_sha": "7dd426bd2531c8519fc17a2ba6d889faa1a8a4d8",
+          "sha256": "9816731e90608b2908573a2f36b8d2a9d1baba8aa0e6b6ba46667161f65dc852",
+          "bytes": 7343,
           "expected_sha": null
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/nonplanar_dwell_inverse.py",
-          "git_blob_sha": "e2c67aea35aa3640230c5c942a4b42ab871ba7d3",
-          "bytes": 4281,
-          "sha256": "542c0feeabd04b6291dcbb567637f3434601a14263c15f8446a85b57de5384c3",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r930_sewn_cartesian_world.py",
+          "git_blob_sha": "5d743b65e3006ba540f2fa13b2c08114ab354a99",
+          "sha256": "d6c317dd046e45128962ab419070a2e40c3a0311594dbce984874c558fc7534a",
+          "bytes": 7454,
           "expected_sha": null
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/nonplanar_dwell_facts.py",
-          "git_blob_sha": "fbda36a0ff87591da9e5d5c4b9d58909359ba8c8",
-          "bytes": 9778,
-          "sha256": "bd31994917127d50d3a2341e0dad88c28b65326d7d4f85db8c7c0693adc1c10f",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r930_all_branch_scalar_inverse.py",
+          "git_blob_sha": "e6dfc483a2fb1e9fb67f0b819e46b67e81b25d2f",
+          "sha256": "acf1dcf1d545508e4d28642ff436e81a32c42d7587f8d260b6d4edae93e0fe8c",
+          "bytes": 7396,
           "expected_sha": null
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/nonplanar_dwell_shell_phase.py",
-          "git_blob_sha": "ccfbc4e8f00aebb95006b844de7ab1925d272a15",
-          "bytes": 22697,
-          "sha256": "f5ac67bbbe414e584239959772217bcd1e046aa20e98b7c293782cb81d149599",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r930_whole_sphere_observations.py",
+          "git_blob_sha": "0569ae821bad454756892ddbbc2dbd1e464cf4f7",
+          "sha256": "000c49eb328fe40cc530e619c2d4a20b05a8b107e56a50cce75cfb12e612663c",
+          "bytes": 12591,
           "expected_sha": null
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/computations/run115-nonplanar-arclength-counterdwells-parameters.json",
-          "git_blob_sha": "8b488c83ddb2e76c0524940f66f27c4a555a1de4",
-          "bytes": 14353,
-          "sha256": "8da64d698efc3400e89a45e556920b127dae3ab721c0f8a7005ae5d825a631db",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r930_run116_signed_area_full_shoulder.py",
+          "git_blob_sha": "c93d0eb502540ed2e456ee620a122b4b13d1e00b",
+          "sha256": "54f7901a8b10ca78ab34b1427dc566abacacbdac8372c9c2583eeee589c89e9b",
+          "bytes": 11168,
           "expected_sha": null
         },
         {
-          "path": ".github/workflows/visible-larger-run115-nonplanar-arclength-counterdwells.yml",
-          "git_blob_sha": "4f475341ad05f89706de658e2cfad2a3678db9cf",
-          "bytes": 10112,
-          "sha256": "d334004da5294a81b577f8c28792ae7c4cf9b9cbef4032c5726df95e5fc312aa",
+          "path": "topics/visible-flex-larger-amplitude/computations/run116-signed-area-full-shoulder-parameters.json",
+          "git_blob_sha": "38d1023fea08229587901669beb43822a1656371",
+          "sha256": "5db2c090796fbf1c2a543407812f81c46466b3e8e468775aaa51408fb5bfb8f2",
+          "bytes": 2650,
           "expected_sha": null
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_nonplanar_dwell_torus.py",
-          "git_blob_sha": "703c6136db1e293e826ff7d1ec0d20e362edd791",
-          "bytes": 5504,
-          "sha256": "77306583ad635b1dd15f3be9973c5c77d2007fa9a096f89ed644dd0b293a5ba6",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r915_mirror_geometry_and_cap_arch.py",
+          "git_blob_sha": "b06fc868c712404d3cfcd120461aa534cbd3109e",
+          "sha256": "f0d515b64035fc161038c22b1d47f64f5da3671d55c2bd70e9c45a70eb7393a1",
+          "bytes": 12262,
           "expected_sha": null
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_prescribed_exit_shoulders.py",
-          "git_blob_sha": "595c4cd8c12ab38513b07fae2ae90e9bfed21646",
-          "bytes": 5816,
-          "sha256": "3a0152a2fca98e29a032fd851722eaa73367d01eac0cc51e3b087fba5f7904ae",
-          "expected_sha": "595c4cd8c12ab38513b07fae2ae90e9bfed21646"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_continuous_material_dwells.py",
-          "git_blob_sha": "e4acb666a13eda9549753b1e721f8e3b13fe4895",
-          "bytes": 3737,
-          "sha256": "a281694e2fd6bc94b6052b4a309bf2b45ba560551f5c6dfae876b02129b5cb3a",
-          "expected_sha": "e4acb666a13eda9549753b1e721f8e3b13fe4895"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_polynomial_core_and_full_torus.py",
-          "git_blob_sha": "d8294476a3e64438c02b9bb54df2d727ed1b309a",
-          "bytes": 3581,
-          "sha256": "d8257d689904d9962234077d385384258f019d430c96c1e66deae5f32c575bfc",
-          "expected_sha": "d8294476a3e64438c02b9bb54df2d727ed1b309a"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_safe_five_arc_torus.py",
-          "git_blob_sha": "729e0fbf8b68b17381936aceffca42517a893d7c",
-          "bytes": 23461,
-          "sha256": "f2d29f0b8a04391c72c1a95b0832184bc2c2d40a65a481f6d96cbd7b2d9ee06c",
-          "expected_sha": "729e0fbf8b68b17381936aceffca42517a893d7c"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_science_output_identities.py",
-          "git_blob_sha": "607936d6bc642ff149dbf1610a28181e138b3f1e",
-          "bytes": 4209,
-          "sha256": "28a158c5fac354a3f3f814f933fcdf9638e1fb9ffa793bdceeef1d5bf19f8eaf",
-          "expected_sha": "607936d6bc642ff149dbf1610a28181e138b3f1e"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_longitude_stage_conclusions.py",
-          "git_blob_sha": "7bb2b786e2a2829621099b44b3ad08381efe59c7",
-          "bytes": 4829,
-          "sha256": "912616e5712c6d45f97fd4369007dec45811af983d00cfbdb08cf04585473932",
-          "expected_sha": "7bb2b786e2a2829621099b44b3ad08381efe59c7"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_macro_lip_torus_conclusions.py",
-          "git_blob_sha": "f32b9e6ef2e85fb6f6ffe3328069f2581dc33911",
-          "bytes": 7905,
-          "sha256": "f792f78a540426351bed632ea134f2f5ee354fa2c204c867a7440d306cc7e918",
-          "expected_sha": "f32b9e6ef2e85fb6f6ffe3328069f2581dc33911"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/finite_conclusion_tables.py",
-          "git_blob_sha": "3e152ea441d6462bf194b86b07d2ee5effdc8aed",
-          "bytes": 4507,
-          "sha256": "348828d2e463c4422cfcfcf1f7adf58e3e21cf40134082110195c5576e498fd4",
-          "expected_sha": "3e152ea441d6462bf194b86b07d2ee5effdc8aed"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_global_positive_density_torus.py",
-          "git_blob_sha": "5e05ecc58a2525c1ae21e51066f443ae7230072b",
-          "bytes": 7205,
-          "sha256": "150709f7735bf87ee833c7a130efc2214a9fd918b262a4d00dd660add478a600",
-          "expected_sha": "5e05ecc58a2525c1ae21e51066f443ae7230072b"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_finite_terminal_receipt.py",
-          "git_blob_sha": "3f057c2a3f148d0407eca8ff22196007ead0f144",
-          "bytes": 7246,
-          "sha256": "cd877f2af8f4a0a07709b7dd77c0380d2a62b6d5c9ab9c3f6bff1deb43a54490",
-          "expected_sha": "3f057c2a3f148d0407eca8ff22196007ead0f144"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/computations/run115-nonplanar-arclength-counterdwells-request.json",
-          "git_blob_sha": "8debdf1b9293d2ae335ffb89399c9173f0f88339",
-          "bytes": 53945,
-          "sha256": "5a33fbe16bada7d32adbf0026c65218f9fe35e66d08ef0f9146cd0917b1c5f31",
-          "expected_sha": null
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/prescribed_exit_cartesian_shoulders.py",
-          "git_blob_sha": "c1f6064cb4d465e1f5af3ea7c1f26d33f482c4c3",
-          "bytes": 4669,
-          "sha256": "fb7f3d0e2371ef4a6830cc42f990b16dbc1cd0321cddb0c615a662aac173a053",
-          "expected_sha": "c1f6064cb4d465e1f5af3ea7c1f26d33f482c4c3"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/prescribed_exit_whole_width_enclosure.py",
-          "git_blob_sha": "c2b29ae2d77e382612f7941709e09e9789dd59aa",
-          "bytes": 6716,
-          "sha256": "cc71972f7d184a86fe64b649849c0fe3b39784c148feb708b1b015de30ace7d5",
-          "expected_sha": "c2b29ae2d77e382612f7941709e09e9789dd59aa"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/continuous_dwell_material_jets.py",
-          "git_blob_sha": "4a42f2876e2c88099174eac24407e9525b3db083",
-          "bytes": 2504,
-          "sha256": "2de911dac8f2282d3f821f8b0b37650c4df98a9ff9ac06be1bebec035f70102d",
-          "expected_sha": "4a42f2876e2c88099174eac24407e9525b3db083"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/continuous_dwell_positive_fibre.py",
-          "git_blob_sha": "4563b123b43e403cda04f1f1d01c93b144c39b41",
-          "bytes": 6384,
-          "sha256": "f79a887eabbd3d3454def019b8c25b56a47d79f8b8f384828f65618048116cda",
-          "expected_sha": "4563b123b43e403cda04f1f1d01c93b144c39b41"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/continuous_dwell_arc_primitives.py",
-          "git_blob_sha": "5f867b040d2cd7501830e63906480cf60417af84",
-          "bytes": 5422,
-          "sha256": "c49d1195b8579ecd92db088a1e0b32e14dca67f37a5082d2eed640844c7c1bc5",
-          "expected_sha": "5f867b040d2cd7501830e63906480cf60417af84"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/continuous_dwell_cartesian_position.py",
-          "git_blob_sha": "78aed94abab6d5eccc81a41efa9a17c3dbad88c6",
-          "bytes": 8772,
-          "sha256": "1ef394f7418bd8fc7b6f97f9b5a9ffa232672b1821bc96e2cb4c781ac6570071",
-          "expected_sha": "78aed94abab6d5eccc81a41efa9a17c3dbad88c6"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/continuous_dwell_material_torus.py",
-          "git_blob_sha": "7e62cf3cf1d0fe7b76b7a9bb66c35c71ae32d0de",
-          "bytes": 5879,
-          "sha256": "808cb874984d6ac317ad31a1226e8db98acb338b5df533d4e8676f36c18535d5",
-          "expected_sha": "7e62cf3cf1d0fe7b76b7a9bb66c35c71ae32d0de"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/continuous_dwell_lip_system.py",
-          "git_blob_sha": "553d016d4ac2423c91f66de85eb6488f8a306eba",
-          "bytes": 4340,
-          "sha256": "bed45db3d88bb1b65b2c57f0781ee741a973faa80985ef6d1723118a6a3ee380",
-          "expected_sha": "553d016d4ac2423c91f66de85eb6488f8a306eba"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/continuous_dwell_rotating_inverse.py",
-          "git_blob_sha": "4823d829c80cc4d9f4e3484161e8c477a72b5ac8",
-          "bytes": 7739,
-          "sha256": "1434de87db87f1062b0ea3a40b3b24b27340bc8e8fb4c081ba94a10161e94d53",
-          "expected_sha": "4823d829c80cc4d9f4e3484161e8c477a72b5ac8"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/positive_polynomial_longitude_profile.py",
-          "git_blob_sha": "e88308f75db0023d177e13fed57cd4496cefdd4e",
-          "bytes": 5585,
-          "sha256": "9a42187abfce75152ec05f599301e639b6b0fcb0fed80b5cb4ed7113a524dd25",
-          "expected_sha": "e88308f75db0023d177e13fed57cd4496cefdd4e"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/full_polynomial_material_director.py",
-          "git_blob_sha": "15413965a3c1f18c9b0293f4fcfd699d5111e597",
-          "bytes": 14925,
-          "sha256": "ace7edd75c221b5ba6da68c7adbed74410d7a15983591bc008e42092130b041b",
-          "expected_sha": "15413965a3c1f18c9b0293f4fcfd699d5111e597"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/safe_polynomial_material_torus.py",
-          "git_blob_sha": "9b1574dc02190f1a21e0e4b457e47c50b4768dec",
-          "bytes": 776,
-          "sha256": "03122890b50b887dc5f6074146e35e8d05ea55b19815da7422bddb2770543c0b",
-          "expected_sha": "9b1574dc02190f1a21e0e4b457e47c50b4768dec"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/safe_five_arc_endpoint_cone.py",
-          "git_blob_sha": "7fa8c100a78130da644b1ca30db0dd0ffe0ab452",
-          "bytes": 3426,
-          "sha256": "a1c9218b08b16daedbe937762d7a94558b77a236ebfa099599f0f337b974fab9",
-          "expected_sha": "7fa8c100a78130da644b1ca30db0dd0ffe0ab452"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/safe_five_arc_endpoint_density.py",
-          "git_blob_sha": "505f8a2791903407652944d8aa83a88f32b1481e",
-          "bytes": 7726,
-          "sha256": "0f58cb064984723cbbcdb5462e703ea4a150317144a4147b36fb9d1245153a5b",
-          "expected_sha": "505f8a2791903407652944d8aa83a88f32b1481e"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/safe_moment_five_arc_world.py",
-          "git_blob_sha": "c8ea081f96dfaccb6a6f518dceec541edac2ea20",
-          "bytes": 5740,
-          "sha256": "60e705bf1f106bd3b49649c70b89e33137d0500f0ee265c95b077f50b688dc51",
-          "expected_sha": "c8ea081f96dfaccb6a6f518dceec541edac2ea20"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/consistent_macro_material_director.py",
-          "git_blob_sha": "44559ea587f78bea1db605bf81aa8fd4933eb9bc",
-          "bytes": 7844,
-          "sha256": "acdc3cd0344bc1840ccd335375ed1fe05b790a3e28eac7a51876d9cefb90b14b",
-          "expected_sha": "44559ea587f78bea1db605bf81aa8fd4933eb9bc"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/consistent_macro_cauchy_position.py",
-          "git_blob_sha": "f64a2c5cf1cc52497b8338426a6825002231b403",
-          "bytes": 9173,
-          "sha256": "8e220a1305f02cca6e3f18e451043dd7eb47dc0058195341beb9c338b959988c",
-          "expected_sha": "f64a2c5cf1cc52497b8338426a6825002231b403"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/consistent_prefix_five_arc_world.py",
-          "git_blob_sha": "a25b1493546eda15419b08e53a4265bd218aa1eb",
-          "bytes": 9418,
-          "sha256": "e745c924932c6b21022c9917c4e2351212f3c3fb2af9dad692d1d5da53f2c16c",
-          "expected_sha": "a25b1493546eda15419b08e53a4265bd218aa1eb"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/consistent_prefix_true_section_metrics.py",
-          "git_blob_sha": "6a04a27bdcb29a171d236ded341d8367245a9eeb",
-          "bytes": 15090,
-          "sha256": "f5b5a8b8f9818230d7381e29b6ef3f8bcd94ee990acda162336627c6593afce5",
-          "expected_sha": "6a04a27bdcb29a171d236ded341d8367245a9eeb"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/consistent_prefix_rotating_facts.py",
-          "git_blob_sha": "bfa093a3ca7c2b933eb4ce70a0cb34655a899c92",
-          "bytes": 16490,
-          "sha256": "4b566df6ffff68b2f2126438ceb416f4b5f5f3420a215793b34d80c7fef205d7",
-          "expected_sha": "bfa093a3ca7c2b933eb4ce70a0cb34655a899c92"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/rotating_meridian_world_flow.py",
-          "git_blob_sha": "51962136f5c0be4a10139639d6d8953a913763a7",
-          "bytes": 4807,
-          "sha256": "1b1ed003e9ed0bfaf03da6c3865a378763496afa2668ba471a0ea749180e48fe",
-          "expected_sha": "51962136f5c0be4a10139639d6d8953a913763a7"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/mixed_type_lip_transport.py",
-          "git_blob_sha": "02e15a342a76e66fc581851a10bb52c89afd3574",
-          "bytes": 10434,
-          "sha256": "aa2f076185a0706e5e3d49770887350a934a9bb045c84463311cf30d840d6a41",
-          "expected_sha": "02e15a342a76e66fc581851a10bb52c89afd3574"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/mixed_type_lip_moment.py",
-          "git_blob_sha": "7e277a670fa0b10b31131cfa87250a7c991762ad",
-          "bytes": 5768,
-          "sha256": "c8d59ec639817253c7136c27be3a0dc4b3ea9c4706d4e3c232e584af7dce8506",
-          "expected_sha": "7e277a670fa0b10b31131cfa87250a7c991762ad"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/mixed_type_lip_world.py",
-          "git_blob_sha": "683977bc895c163773c5386c380297635819d2e1",
-          "bytes": 12376,
-          "sha256": "a30f297cd6610d512dcf233be1d8e5e547c5e814fa5b76886eadb7088b52a714",
-          "expected_sha": "683977bc895c163773c5386c380297635819d2e1"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/mixed_type_lip_waypoints.py",
-          "git_blob_sha": "f9b67b85cd50754752952595564c761c93829a83",
-          "bytes": 5032,
-          "sha256": "4f13f573ab72857d659b96ebe6c5f32da6f18f62a49ad5fa0271acaa65c9e05e",
-          "expected_sha": "f9b67b85cd50754752952595564c761c93829a83"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/positive_macro_director.py",
-          "git_blob_sha": "7d4dc5ac0ae8d7b95ad56ab32d7c01af955dfe19",
-          "bytes": 8553,
-          "sha256": "c13e2ded8048e1ea6aad6c7b313e6c8fc42c23082eaf74a8176e3c919d985cbf",
-          "expected_sha": "7d4dc5ac0ae8d7b95ad56ab32d7c01af955dfe19"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/positive_macro_gc_collar.py",
-          "git_blob_sha": "e5070c93fda78d0cfd736fe6b196f3b954256421",
-          "bytes": 6461,
-          "sha256": "3b4ae2a17c9f26e4290f89aa217e046ae6c978de3cdc21a7e0bf81933c39883e",
-          "expected_sha": "e5070c93fda78d0cfd736fe6b196f3b954256421"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/positive_macro_lip_shape.py",
-          "git_blob_sha": "e658f98ee6f4b8b352a88563557e3429a8fc569a",
-          "bytes": 4735,
-          "sha256": "b0c3feb4418faf65ca543095369dd98a6c4a33824f2867cddffd5237b44584f5",
-          "expected_sha": "e658f98ee6f4b8b352a88563557e3429a8fc569a"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/positive_macro_lip_contacts.py",
-          "git_blob_sha": "3c3c8001e0fab3ae662426af23839052339fa32f",
-          "bytes": 7301,
-          "sha256": "58735a42843cd988c9531df00713d8c1468a7cd60602afcf24a466c9b8e34154",
-          "expected_sha": "3c3c8001e0fab3ae662426af23839052339fa32f"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/positive_macro_lip_flow.py",
-          "git_blob_sha": "c5e85f6a58400ab0cb98af3199e816b320772b5a",
-          "bytes": 5189,
-          "sha256": "1620b1a58923c1b8a3f3ce60ce476278f5e9762317414d04f1fb719cfa32cf0d",
-          "expected_sha": "c5e85f6a58400ab0cb98af3199e816b320772b5a"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/positive_macro_lip_transport.py",
-          "git_blob_sha": "1539e93dd7478a417056787af42d55002d60a6ba",
-          "bytes": 6304,
-          "sha256": "19ea66e86ec5ef5dc7f2d1f4e4ac3266d487cc3610ebc81924e97560e0dcadf2",
-          "expected_sha": "1539e93dd7478a417056787af42d55002d60a6ba"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/density_lip_controls.py",
-          "git_blob_sha": "31ed1247a5e14b7b13bc8536c1ec9f843f98f776",
-          "bytes": 4002,
-          "sha256": "7aae210b3d992bd7683937311690d05cae68d53ba2b4b03da63ad8a0a9761930",
-          "expected_sha": "31ed1247a5e14b7b13bc8536c1ec9f843f98f776"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/density_lip_moment.py",
-          "git_blob_sha": "3b75e1de66d8db6d3b5337d66614e3135f2eb6c2",
-          "bytes": 6763,
-          "sha256": "02e9bd9bd89a8171ef1346668ef83e20a3ccb453bfe74db2300918702d96e591",
-          "expected_sha": "3b75e1de66d8db6d3b5337d66614e3135f2eb6c2"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/density_lip_world.py",
-          "git_blob_sha": "48fc49760daac1c67248bdadde559336ce44a628",
-          "bytes": 7029,
-          "sha256": "90a1b948b3b3d23697ab9bd78c0a7d38a96f68c2b1d6a735dde3bb7893da39b2",
-          "expected_sha": "48fc49760daac1c67248bdadde559336ce44a628"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/density_lip_inverse.py",
-          "git_blob_sha": "fb511977bc8d792fe94d91c1070ea736d6714cd0",
-          "bytes": 5110,
-          "sha256": "ba46d2d1e2bf9cd7b88717fc8b67afae51aa7be2de0af5aa31cbfdc7e520fac7",
-          "expected_sha": "fb511977bc8d792fe94d91c1070ea736d6714cd0"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/periodic_tail_lip_field.py",
-          "git_blob_sha": "9ca815455e17930680d3bdca5fc2f22983be1836",
-          "bytes": 3809,
-          "sha256": "7d1bd46863822b9e905e157ecd9608eb22c98d085a5895b657510a7d2e63676d",
-          "expected_sha": "9ca815455e17930680d3bdca5fc2f22983be1836"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/periodic_tail_lip_inverse.py",
-          "git_blob_sha": "a5ba197be61435cf70fa95897f4871ed6fa42445",
-          "bytes": 9669,
-          "sha256": "b9e19e0fcc20f556f7991935275e0771ce0af314c03fe73c56a661d89000aa07",
-          "expected_sha": "a5ba197be61435cf70fa95897f4871ed6fa42445"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/travelling_cell_unit_tangent.py",
-          "git_blob_sha": "9e676ac7f1fe1f6cc8fbcc4941b11562a623a230",
-          "bytes": 8904,
-          "sha256": "ad8625bfef1663a2f2c44ad7144e4f86be915ee5eacb072281579ae931a1cb06",
-          "expected_sha": "9e676ac7f1fe1f6cc8fbcc4941b11562a623a230"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/travelling_cell_world.py",
-          "git_blob_sha": "74a1e1f98841b1749f1a9ca0b9229902b6efe091",
-          "bytes": 3137,
-          "sha256": "196a0484e01d326418fca0497569513db4959c8ee31d4582e251f8bdf24f0521",
-          "expected_sha": "74a1e1f98841b1749f1a9ca0b9229902b6efe091"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/travelling_cell_static_system.py",
-          "git_blob_sha": "64c9818c266d60e25cd041bd5b7d71195229f0ae",
-          "bytes": 9551,
-          "sha256": "b5beddad09a5e240553b2e6040daf22beaa8f4c0e0c30a93f5ee47156f605089",
-          "expected_sha": "64c9818c266d60e25cd041bd5b7d71195229f0ae"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/ruled_closed_core.py",
-          "git_blob_sha": "07687a7522ff449486a0665befb60348bacbd7d2",
-          "bytes": 5276,
-          "sha256": "bfb3c7f3385761125787da7cc34cb57efc4ab0c3f3dfa7686c9cad92dc27bfa7",
-          "expected_sha": "07687a7522ff449486a0665befb60348bacbd7d2"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/ruled_closed_lip_geometry.py",
-          "git_blob_sha": "388cc7484d1d0afd57f9a03f2d8d3719c62a62c8",
-          "bytes": 6753,
-          "sha256": "156d83b1a980c8d3d486b560800b0f02890b565ce7173afbafa0f1eda7b9ee7d",
-          "expected_sha": "388cc7484d1d0afd57f9a03f2d8d3719c62a62c8"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/ruled_closed_lip_field.py",
-          "git_blob_sha": "492dc27aedea87355ef7a44a5b1a7e5e5cd465c8",
-          "bytes": 4352,
-          "sha256": "2747bc5a4a35465d154d977bbe2500fc66161704469450477cae6f82f9da8dff",
-          "expected_sha": "492dc27aedea87355ef7a44a5b1a7e5e5cd465c8"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/ruled_closed_lip_system.py",
-          "git_blob_sha": "6153a6a76e2cbb243b20e30124421fda3ba5339c",
-          "bytes": 13062,
-          "sha256": "8cc065dc8d236875e80bba5eef524826f73a357a7010f349de8c01c78d4ea428",
-          "expected_sha": "6153a6a76e2cbb243b20e30124421fda3ba5339c"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/macro_lips_whole_torus_terminal.py",
-          "git_blob_sha": "3ca2b689a43180c1cf99469a15dc6d6fd991a6cd",
-          "bytes": 15826,
-          "sha256": "e53cba2cdefff616b5a5aea99558f5f19303e10da5ee0d0ffc0193f37650ce31",
-          "expected_sha": "3ca2b689a43180c1cf99469a15dc6d6fd991a6cd"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_torus_mesh_terminal.py",
-          "git_blob_sha": "f4581c31a17b8ff1ca1619115388b3f831af09ab",
-          "bytes": 8009,
-          "sha256": "fc84a7bab43937b9e0a903927d6e7e79f048e9fc2ad66c63501141eb7a55b64a",
-          "expected_sha": "f4581c31a17b8ff1ca1619115388b3f831af09ab"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_terminal.py",
-          "git_blob_sha": "e86f09bfd360b67abfe8075f0a1b6bf0dace7279",
-          "bytes": 16874,
-          "sha256": "fca64a1a1b16822b39f7c4bc12bb559f394eb88f81da932fbaa13c161914d197",
-          "expected_sha": "e86f09bfd360b67abfe8075f0a1b6bf0dace7279"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_geometry.py",
           "git_blob_sha": "23ce25eeb6c3ca89667537152fe59c59a5c2d1a1",
-          "bytes": 8315,
           "sha256": "eadff92d30352db738e8642f3fcad051661d6a48a3628c22101a58967f1b0050",
+          "bytes": 8315,
           "expected_sha": "23ce25eeb6c3ca89667537152fe59c59a5c2d1a1"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/prescribed_exit_half_surplus.py",
-          "git_blob_sha": "3cf51f523877687c4fa49d82549c09e933557f57",
-          "bytes": 3058,
-          "sha256": "16922c224d9a9a2e9e00698512299d803e63d81dfa809e9a97ded6c0536e9cfb",
-          "expected_sha": "3cf51f523877687c4fa49d82549c09e933557f57"
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run116_original_physical_sphere.py",
+          "git_blob_sha": "e5df323516c9246796a8dce6eab5667a7f5ea6d7",
+          "sha256": "6aafa653183d0ec3b88a84985a49993cc5d4013cd93020c7bcdb654c4bfba189",
+          "bytes": 4483,
+          "expected_sha": null
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/prescribed_exit_dwell_position.py",
-          "git_blob_sha": "f3c251adbed75de647fe54f175ee6f3cc34f5ff8",
-          "bytes": 2338,
-          "sha256": "69283d7d81690e0c46550c1f2ac21b91511a323da2cb420cdb32eb824710b84c",
-          "expected_sha": "f3c251adbed75de647fe54f175ee6f3cc34f5ff8"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/prescribed_exit_native_hermite.py",
-          "git_blob_sha": "a2d086a71fd757711b7fd0597faf660b3b28c7f7",
-          "bytes": 5295,
-          "sha256": "fa612c5eb99e4dbff5d3951629cce25cb372fb82b7900f899b6d7bc67e4d5c7a",
-          "expected_sha": "a2d086a71fd757711b7fd0597faf660b3b28c7f7"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/prescribed_exit_material_torus.py",
-          "git_blob_sha": "90b7efe08aef87deb31cd474475510909294226d",
-          "bytes": 3253,
-          "sha256": "12ddf39753d49e339619d32eb732fce84ce1a12e6e59405afbbf157e9f4fe6fe",
-          "expected_sha": "90b7efe08aef87deb31cd474475510909294226d"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/prescribed_exit_torus_facts.py",
-          "git_blob_sha": "b68a861efba80998d30a263e60300cb449f6ecc0",
-          "bytes": 15424,
-          "sha256": "e0c6eed7fb273994fa21cfe0080cd991af5a119fb2b8f8b795ce798022b9135a",
-          "expected_sha": "b68a861efba80998d30a263e60300cb449f6ecc0"
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r930_run116_finite_receipt.py",
+          "git_blob_sha": "9f9e204a5cb7148d72eeb6bad0c7cc951b47978c",
+          "sha256": "3eeec202041451a5bbda0a6c1f4969d1cf5804f1b07aa5b7b160c88fa91ebd16",
+          "bytes": 8886,
+          "expected_sha": null
         },
         {
           "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r734_exact_conclusion.py",
           "git_blob_sha": "c07d8a51f944dbacddabd127522d673174498839",
-          "bytes": 10589,
           "sha256": "a18fb8ef978c8220c5fa918ed25b348ac35b3d2b24758324bf73d51351a0b4dc",
+          "bytes": 10589,
           "expected_sha": "c07d8a51f944dbacddabd127522d673174498839"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r738_exact_gap.py",
           "git_blob_sha": "71cc2b583ac194b302be055d389f55cc9d0e393d",
-          "bytes": 5864,
           "sha256": "6e5ef1c015a924a947ae999c6572ca6dbf4ee840207b4d3c53fa4f98fc0b62d1",
+          "bytes": 5864,
           "expected_sha": "71cc2b583ac194b302be055d389f55cc9d0e393d"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run36_bent_disk_actions.py",
           "git_blob_sha": "67d3e096ab4a6417860d8aa1a413984002bc4523",
-          "bytes": 18649,
           "sha256": "600a301532ef905527ff2651771cd135e82d9d4f9a4be5d548fcbe63e512db01",
+          "bytes": 18649,
           "expected_sha": "67d3e096ab4a6417860d8aa1a413984002bc4523"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run48_readme_publications.py",
           "git_blob_sha": "856eebd00bb1905274bf02996fd71ca3a183f62e",
-          "bytes": 18248,
           "sha256": "747f42206a5d8540229869f5b3e5855fe24416eddaf688fa2c0096d2288a10c3",
+          "bytes": 18248,
           "expected_sha": "856eebd00bb1905274bf02996fd71ca3a183f62e"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/results/R932-exact-nonplanar-turns-with-two-counterdwells-and-true-arclength.md",
-          "git_blob_sha": "39884d9169b7b58b752182b54a618c94b2494161",
-          "bytes": 13992,
-          "sha256": "8d5b74f701cecd77a4b0e2e621c6333822a0a79dcddf69592a82b154f4d94ed7",
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_science_output_identities.py",
+          "git_blob_sha": "607936d6bc642ff149dbf1610a28181e138b3f1e",
+          "sha256": "28a158c5fac354a3f3f814f933fcdf9638e1fb9ffa793bdceeef1d5bf19f8eaf",
+          "bytes": 4209,
+          "expected_sha": "607936d6bc642ff149dbf1610a28181e138b3f1e"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/finite_conclusion_tables.py",
+          "git_blob_sha": "3e152ea441d6462bf194b86b07d2ee5effdc8aed",
+          "sha256": "348828d2e463c4422cfcfcf1f7adf58e3e21cf40134082110195c5576e498fd4",
+          "bytes": 4507,
+          "expected_sha": "3e152ea441d6462bf194b86b07d2ee5effdc8aed"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_finite_terminal_receipt.py",
+          "git_blob_sha": "3f057c2a3f148d0407eca8ff22196007ead0f144",
+          "sha256": "cd877f2af8f4a0a07709b7dd77c0380d2a62b6d5c9ab9c3f6bff1deb43a54490",
+          "bytes": 7246,
+          "expected_sha": "3f057c2a3f148d0407eca8ff22196007ead0f144"
+        },
+        {
+          "path": ".github/workflows/visible-larger-run116-signed-area-normal-spheres.yml",
+          "git_blob_sha": "e43ebdaf1b8b48ec7b133a2c25204e7cfa4660c3",
+          "sha256": "746a43d07e31993113942fa2841a544081fb4601254906543d0a37044c4432d9",
+          "bytes": 4167,
           "expected_sha": null
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/computations/run115-nonplanar-arclength-counterdwells-delivery.json",
-          "git_blob_sha": "f1cd17d200a744705928ac1bd3925149a499c48f",
-          "bytes": 32310,
-          "sha256": "1a39e8ca8b15aba66428aefe46902afabc7e2bfe9f7e489ed4134c7c21a27521",
+          "path": "topics/visible-flex-larger-amplitude/computations/run116-signed-area-normal-spheres-request.json",
+          "git_blob_sha": "4e2ad8a278b68f33c8820b5db8b635d29c30cb69",
+          "sha256": "9374384ea5d4c521e4b9c707b53fca6ba5d640ca983f4531466c2320871c1b2c",
+          "bytes": 11382,
+          "expected_sha": null
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/run116-signed-area-normal-spheres-delivery.json",
+          "git_blob_sha": "a8a0d1abe9500c380927b1b07240cce4e820a74d",
+          "sha256": "7d1d2870f05e37dde8c2d13daf0b047e3538f4f3117a19398ed2df44fc4504a7",
+          "bytes": 14652,
           "expected_sha": null
         }
       ],
       "edits": [
         {
           "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "root_pull_ledger",
-          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
+          "op": "root_pull_ledger"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
           "op": "replace",
-          "old": "115准备独立非平面真实弧、真arclength、两端反驻留自由度，未实际启动前不称run。",
-          "text": "R932付独立非平面真实弧/真arclength/两端反驻留、κ<1/.17与原端矩，非全Gram证书。115完整60科学、原18/三固定/207相21网随本提交触发；官方run/job/科学PID待原回证。新observer先deepcopy再引用，修缓存自环；所有源参和完整父闭包见115交付。"
+          "old": "- **新的实际完整域。** R930真S形固定g给D0<32.70、初reach1、whole held>6.73、真两rim；全三Gram等价于一个混合型兼容标量。R934付真实两端精确领口、cτ²ᐟ⁵帽层/7/6迹及正K岛Dirichlet逆，整两边兼容/变号接口/全法管欠。R931四lens整双帽/共同pose与held>7.02、D0<32.9；R935排原中央/帽边界全metric1e−6兼reach。R936已换真实上下两臂矩，支付同一初g整平腰三Gram/r1及微小真实角向作动，完整非平肩仍欠。 R938两真实暴露峰迫使Gauss面积>.0316，未锁正K总量<.0278，排该指定全场精确C²嵌入；不授有限1e−6正底。 R939同固定g真帽四分之一次层精确guu/两rim二阶jet，余Gram O(τ⁷ᐟ⁴)、小相reach>.99；精确解的归一化时间梯度必发散，未排强C²。 R941全部原相位真母线凸射击付guu/两rim二阶jet且保R939初层，整像held>6.73、握>15和含反射δE>0；全相浸入/嵌入、余两Gram与reach未付。",
+          "text": "- **新的实际完整域。** R930真S形固定g给D0<32.70、初reach1、whole held>6.73、真两rim；全三Gram等价于一个混合型兼容标量。R934付真实两端精确领口、cτ²ᐟ⁵帽层/7/6迹及正K岛Dirichlet逆，整两边兼容/变号接口/全法管欠。R931四lens整双帽/共同pose与held>7.02、D0<32.9；R935排原中央/帽边界全metric1e−6兼reach。R936已换真实上下两臂矩，支付同一初g整平腰三Gram/r1及微小真实角向作动，完整非平肩仍欠。 R938两真实暴露峰迫使Gauss面积>.0316，未锁正K总量<.0278，排该指定全场精确C²嵌入；不授有限1e−6正底。 R939同固定g真帽四分之一次层精确guu/两rim二阶jet，余Gram O(τ⁷ᐟ⁴)、小相reach>.99；精确解的归一化时间梯度必发散，未排强C²。 R941全部原相位真母线凸射击付guu/两rim二阶jet且保R939初层，整像held>6.73、握>15和含反射δE>0；全相浸入/嵌入、余两Gram与reach未付。 116完整22交付/10科学、原18阶段/三家17,33,65冻结/207相21网随本提交启动；有限canonical剪切不冒已实现R934解析领口，run/PID待实返。"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/open.md",
           "op": "replace",
-          "old": "115新非平面弧/真实arclength与两端反驻留完整输入正在准备，不沿用R929平面D/held结论。",
-          "text": "R932付独立非平面真弧/真arclength/两端反驻留和κ<1/.17；115完整60科学、18阶段/三冻结/207相21网随本提交触发，实际run/PID以原回证为准。新observer深复制修缓存自环。全Gram/厚度另付，不沿用R929平面D/held结论。"
+          "old": "- **新实际全肩问题。** R930真S形signed g给D0<32.70、初reach1、开握>15/whole held>6.73和真实两rim；全三Gram等价于一个混合型标量为零。R934付两端局部精确等距领口、cτ²ᐟ⁵帽层/7/6生成迹与正K岛Dirichlet逆，整两边兼容、变号接口、全嵌入/法管另付。R931四真lens整双帽/共同pose及隔离子域r1、D0<32.9/whole held>7.02；R935严格排其原中央/帽指定全场1e−6+reach。R936用真实上下两臂的独立矩及两小角向作动，支付同一初g整平腰三Gram与r1，其他非平肩仍欠。 R938利用已锁连通正K尾、两真实暴露峰与全闭面支撑法向，所需正Gauss面积>.0316而未锁总量<.0278；原指定全场精确C²嵌入被排，任意平帽不补正K。C²升级依R874，不把精确刚性偷换1e−6误差底。 R939构造同固定g真实cτ¹ᐟ⁴帽层，真弧长重参付guu、两rim全部二阶jet，余Gram O(τ⁷ᐟ⁴)、C²差O(τ¹ᐟ²)、小相reach>.99；归一化时间梯度必发散不排强C²连续。固定非零相位的度量精化底未除。 R941以真实端弦余量>.115和三维严格凸射击把所有原母线延至全相，ρ>0、guu与两rim二阶jet均付，字面保留R939初层；完整像极点估计给held>6.73、握>15、含反射δE>0。所得是全局C²映射，尚未证明有限相浸入/嵌入、余两Gram或全reach。",
+          "text": "- **新实际全肩问题。** R930真S形signed g给D0<32.70、初reach1、开握>15/whole held>6.73和真实两rim；全三Gram等价于一个混合型标量为零。R934付两端局部精确等距领口、cτ²ᐟ⁵帽层/7/6生成迹与正K岛Dirichlet逆，整两边兼容、变号接口、全嵌入/法管另付。R931四真lens整双帽/共同pose及隔离子域r1、D0<32.9/whole held>7.02；R935严格排其原中央/帽指定全场1e−6+reach。R936用真实上下两臂的独立矩及两小角向作动，支付同一初g整平腰三Gram与r1，其他非平肩仍欠。 R938利用已锁连通正K尾、两真实暴露峰与全闭面支撑法向，所需正Gauss面积>.0316而未锁总量<.0278；原指定全场精确C²嵌入被排，任意平帽不补正K。C²升级依R874，不把精确刚性偷换1e−6误差底。 R939构造同固定g真实cτ¹ᐟ⁴帽层，真弧长重参付guu、两rim全部二阶jet，余Gram O(τ⁷ᐟ⁴)、C²差O(τ¹ᐟ²)、小相reach>.99；归一化时间梯度必发散不排强C²连续。固定非零相位的度量精化底未除。 R941以真实端弦余量>.115和三维严格凸射击把所有原母线延至全相，ρ>0、guu与两rim二阶jet均付，字面保留R939初层；完整像极点估计给held>6.73、握>15、含反射δE>0。所得是全局C²映射，尚未证明有限相浸入/嵌入、余两Gram或全reach。 116完整22交付（10科学）实际启动原18阶段、三家17/33/65固定与1/1.5/2独立CK、207末相21整网；单调真实法向图内12符号分支。有限canonical剪切明确区别R934解析领口，原始run/PID待实返。"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
-          "op": "append",
-          "text": "\n- [R932：独立非平面真弧与两个反驻留](R932-exact-nonplanar-turns-with-two-counterdwells-and-true-arclength.md)：完整曲线/弧长/二jet及degree一致平滑幅度界；付原端向量、原总长、严格dwells>2/3和曲率<1/.17，非全二维Gram/整法管证书。[115完整交付](../computations/run115-nonplanar-arclength-counterdwells-delivery.json)保60科学/79完整路径闭包；原18阶段、三家17,33,65固定与1,1.5,2独立CK、207相21网，实际worker与原终态另记。\n"
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "replace",
+          "old": "115完整60科学、原18/三固定/207相21网随本提交触发；官方run/job/科学PID待原回证。",
+          "text": "115源0f094118dc18ba02133a58782113b5373cdddbf3，run46251774404/1/job141311391161，10:20:09Z PID2799；60科学、原18/三固定/207相21网，原预算继续。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/open.md",
+          "op": "replace",
+          "old": "115完整60科学、18阶段/三冻结/207相21网随本提交触发，实际run/PID以原回证为准。",
+          "text": "115源0f094118dc18ba02133a58782113b5373cdddbf3，run46251774404/1/job141311391161/PID2799；60科学、18阶段/三冻结/207相21网已真实启动并继续。"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/log.md",
           "op": "append",
-          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：全文审R932及六新科学模块、物理JVP/transpose父链，发表其真实曲线定理并装完整Run115。最终observer5504/Git703c6136先深复制cached piece防自环；request53945/Git8debdf1b与manifest32310/Gitf1cd17d2精确重绑，旧未跑身份保。原参数14353/Git8b488c83及全部60科学/18阶段/三独立完整固定精化/207相21网不变。全部79闭包逐件核父hash，new12件原字节附件；普通CLI推新workflow触发，run/job/PID未见前不冒运行。全相全部Gram/实际新F0 D/held/整法管仍欠，R929平面条件不迁移。\n"
+          "text": "\n## 2026-11-29 run116-complete-launch — Astra-larger-e4e2a2bf-20261126\n\n116完整有限输入、源码/依赖/参数/observer/整身份回证共22件经root全文复核；在实际有限Cartesian F0上评价全部三Gram、II、法向弦、完整肩帽接缝与整闭mesh。原18阶段（三组粗层和三家三层）、9次17/33/65固定词评价及独立CK1/1.5/2、207末相21整网，完整预算不缩。两导入位置和实际参考六jet一致性已在首次运行前修正，最终全绑定见run116-signed-area-normal-spheres-delivery.json；正常CLI push触发一次公开Actions，无额外dispatch。有限canonical剪切是本次真实模式，不声称已数值实现R934的解析精确领口，单调法向图外分支未排。115真实source/run/job/PID同时登记，其原任务预算不改。\n\n本条公共Actions真实CLI pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。未达全部标准，继续。\n"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
+          "op": "append",
+          "text": "\n- 116：[完整原始交付](../computations/run116-signed-area-normal-spheres-delivery.json)，新有限S形全肩/帽实际三Gram、II/法向弦与完整网；原18/三冻结/207相21网实际启动，结论以原回证为准。\n"
+        }
+      ]
+    },
+    {
+      "id": "run117-complete-prepared",
+      "message": "Visible larger: retain the complete unrun four-lens shoulder input",
+      "files": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run117_four_signed_shoulder_spheres.py",
+          "git_blob_sha": "3a432d0f77b5cd7bdcba7d9a7550b175a85ca5cd",
+          "sha256": "ea49afa210b8ba307f0e7cd6220e90e60842ee251b7cde1bfd4f329c7e9ac651",
+          "bytes": 4980,
+          "expected_sha": null
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r931_four_lens_caps_and_signed_radial_profile.py",
+          "git_blob_sha": "25ed68efeaa0d725bbef0e45160688c928912303",
+          "sha256": "ac328a5c48e27cf5f0e520cf2814b5f2995ea61db81dc591be394c6a3d956967",
+          "bytes": 12616,
+          "expected_sha": "25ed68efeaa0d725bbef0e45160688c928912303"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r936_aligned_waist_and_two_physical_arm_moments.py",
+          "git_blob_sha": "6a6f1f4301fd5fafb8bce9f266238e22347a0d10",
+          "sha256": "d15dad62f26ccf8b7ff211773e8dec341a07fbee3a51a919e7b2fe17d6ce0403",
+          "bytes": 4648,
+          "expected_sha": "6a6f1f4301fd5fafb8bce9f266238e22347a0d10"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r936_true_cartesian_sphere_atlas.py",
+          "git_blob_sha": "5887b6fdf32d109fad02e973dedd22111e8a73a1",
+          "sha256": "b642f567c583f58267925edfb57253a74ace1a2cacc70d620b8a2ca70aefa7f4",
+          "bytes": 10912,
+          "expected_sha": null
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r936_complete_mesh_periods_and_normal_pairs.py",
+          "git_blob_sha": "d018b14f2bb66755727bcc1fcd914ff0f6a698bf",
+          "sha256": "b51b9a16cdd015d0ca60bca27fc4c5807d4eec6e4e6f5b7db1d1ad8c6e26fbdd",
+          "bytes": 10594,
+          "expected_sha": null
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r936_true_frame_turns_and_material_routes.py",
+          "git_blob_sha": "c2bad6dcbc215d8cdfc79de24eecc8809a4487ff",
+          "sha256": "315933cb77b7b70435e772e9771b556ba32f10667b3cb7f5d24315586c4312d1",
+          "bytes": 4834,
+          "expected_sha": null
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r936_run117_signed_shoulders_and_four_lens_disks.py",
+          "git_blob_sha": "91963f1bdec21268ea0ca75f1342cc5a2d4692e6",
+          "sha256": "f23dbf932a8dbec770df7c9a4b56182fba52968bf2ae2e7cc16c4c15078e1274",
+          "bytes": 15057,
+          "expected_sha": null
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/run117-aligned-waist-signed-shoulders-parameters.json",
+          "git_blob_sha": "2a84b6d9f72f961cb39872197dc6172ce0be1033",
+          "sha256": "09b4030a8bb32d0feec8bb78eaf8a81a79c371097e2dd34f810159490e0b7771",
+          "bytes": 1080,
+          "expected_sha": null
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run117_original_physical_sphere.py",
+          "git_blob_sha": "e8d20dccc9c0057f9f236e0ad716c35d1e42e0cf",
+          "sha256": "1b584b591298e212fce38aeb60e56bd87a69f835bbb0cadea8ee7c4a82b1cb85",
+          "bytes": 4111,
+          "expected_sha": null
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_r936_actual_t_and_complete_lens_spheres.py",
+          "git_blob_sha": "d1b2a2715541c56933d68d4d52e8c584c3fb05e9",
+          "sha256": "5248281c77ea11ad0a8ff64d80a377e0e30673b57248caaa4de6ea8e1bd67d6c",
+          "bytes": 9375,
+          "expected_sha": null
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r734_exact_conclusion.py",
+          "git_blob_sha": "c07d8a51f944dbacddabd127522d673174498839",
+          "sha256": "a18fb8ef978c8220c5fa918ed25b348ac35b3d2b24758324bf73d51351a0b4dc",
+          "bytes": 10589,
+          "expected_sha": "c07d8a51f944dbacddabd127522d673174498839"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r738_exact_gap.py",
+          "git_blob_sha": "71cc2b583ac194b302be055d389f55cc9d0e393d",
+          "sha256": "6e5ef1c015a924a947ae999c6572ca6dbf4ee840207b4d3c53fa4f98fc0b62d1",
+          "bytes": 5864,
+          "expected_sha": "71cc2b583ac194b302be055d389f55cc9d0e393d"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run36_bent_disk_actions.py",
+          "git_blob_sha": "67d3e096ab4a6417860d8aa1a413984002bc4523",
+          "sha256": "600a301532ef905527ff2651771cd135e82d9d4f9a4be5d548fcbe63e512db01",
+          "bytes": 18649,
+          "expected_sha": "67d3e096ab4a6417860d8aa1a413984002bc4523"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run48_readme_publications.py",
+          "git_blob_sha": "856eebd00bb1905274bf02996fd71ca3a183f62e",
+          "sha256": "747f42206a5d8540229869f5b3e5855fe24416eddaf688fa2c0096d2288a10c3",
+          "bytes": 18248,
+          "expected_sha": "856eebd00bb1905274bf02996fd71ca3a183f62e"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_science_output_identities.py",
+          "git_blob_sha": "607936d6bc642ff149dbf1610a28181e138b3f1e",
+          "sha256": "28a158c5fac354a3f3f814f933fcdf9638e1fb9ffa793bdceeef1d5bf19f8eaf",
+          "bytes": 4209,
+          "expected_sha": "607936d6bc642ff149dbf1610a28181e138b3f1e"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/finite_conclusion_tables.py",
+          "git_blob_sha": "3e152ea441d6462bf194b86b07d2ee5effdc8aed",
+          "sha256": "348828d2e463c4422cfcfcf1f7adf58e3e21cf40134082110195c5576e498fd4",
+          "bytes": 4507,
+          "expected_sha": "3e152ea441d6462bf194b86b07d2ee5effdc8aed"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_finite_terminal_receipt.py",
+          "git_blob_sha": "3f057c2a3f148d0407eca8ff22196007ead0f144",
+          "sha256": "cd877f2af8f4a0a07709b7dd77c0380d2a62b6d5c9ab9c3f6bff1deb43a54490",
+          "bytes": 7246,
+          "expected_sha": "3f057c2a3f148d0407eca8ff22196007ead0f144"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/prepared-workflows/visible-larger-run117-aligned-waist-signed-shoulders.yml",
+          "git_blob_sha": "1a3182a7ff655c22cf4b5af5bf50c1d0678dd1aa",
+          "sha256": "b55db704bbdf0122c827e471f6c3053ec6904bb964b478dcb4889435e023328e",
+          "bytes": 4071,
+          "expected_sha": null
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/run117-aligned-waist-signed-shoulders-request.json",
+          "git_blob_sha": "c251f133dd192e80f8f2e2ae525cf5f322762cb5",
+          "sha256": "c7cdf0507ed528df168246499c4ac85aa3f16e7fb299a1d48305b243ba2a0374",
+          "bytes": 11254,
+          "expected_sha": null
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/run117-aligned-waist-signed-shoulders-delivery.json",
+          "git_blob_sha": "6a957f30f200629178c0b0d655a4331cdf9f56a2",
+          "sha256": "d2adc6c02b1ddb78dd90ae34cd7d0274695a74f55a91a109b7a5556d28583651",
+          "bytes": 11931,
+          "expected_sha": null
+        }
+      ],
+      "edits": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "root_pull_ledger"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "replace",
+          "old": "- **新的实际完整域。** R930真S形固定g给D0<32.70、初reach1、whole held>6.73、真两rim；全三Gram等价于一个混合型兼容标量。R934付真实两端精确领口、cτ²ᐟ⁵帽层/7/6迹及正K岛Dirichlet逆，整两边兼容/变号接口/全法管欠。R931四lens整双帽/共同pose与held>7.02、D0<32.9；R935排原中央/帽边界全metric1e−6兼reach。R936已换真实上下两臂矩，支付同一初g整平腰三Gram/r1及微小真实角向作动，完整非平肩仍欠。 R938两真实暴露峰迫使Gauss面积>.0316，未锁正K总量<.0278，排该指定全场精确C²嵌入；不授有限1e−6正底。 R939同固定g真帽四分之一次层精确guu/两rim二阶jet，余Gram O(τ⁷ᐟ⁴)、小相reach>.99；精确解的归一化时间梯度必发散，未排强C²。 R941全部原相位真母线凸射击付guu/两rim二阶jet且保R939初层，整像held>6.73、握>15和含反射δE>0；全相浸入/嵌入、余两Gram与reach未付。 116完整22交付/10科学、原18阶段/三家17,33,65冻结/207相21网随本提交启动；有限canonical剪切不冒已实现R934解析领口，run/PID待实返。",
+          "text": "- **新的实际完整域。** R930真S形固定g给D0<32.70、初reach1、whole held>6.73、真两rim；全三Gram等价于一个混合型兼容标量。R934付真实两端精确领口、cτ²ᐟ⁵帽层/7/6迹及正K岛Dirichlet逆，整两边兼容/变号接口/全法管欠。R931四lens整双帽/共同pose与held>7.02、D0<32.9；R935排原中央/帽边界全metric1e−6兼reach。R936已换真实上下两臂矩，支付同一初g整平腰三Gram/r1及微小真实角向作动，完整非平肩仍欠。 R938两真实暴露峰迫使Gauss面积>.0316，未锁正K总量<.0278，排该指定全场精确C²嵌入；不授有限1e−6正底。 R939同固定g真帽四分之一次层精确guu/两rim二阶jet，余Gram O(τ⁷ᐟ⁴)、小相reach>.99；精确解的归一化时间梯度必发散，未排强C²。 R941全部原相位真母线凸射击付guu/两rim二阶jet且保R939初层，整像held>6.73、握>15和含反射δE>0；全相浸入/嵌入、余两Gram与reach未付。 116完整22交付/10科学、原18阶段/三家17,33,65冻结/207相21网随本提交启动；有限canonical剪切不冒已实现R934解析领口，run/PID待实返。 117完整20交付保prepared-workflows，因R938不启动。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/open.md",
+          "op": "replace",
+          "old": "- **新实际全肩问题。** R930真S形signed g给D0<32.70、初reach1、开握>15/whole held>6.73和真实两rim；全三Gram等价于一个混合型标量为零。R934付两端局部精确等距领口、cτ²ᐟ⁵帽层/7/6生成迹与正K岛Dirichlet逆，整两边兼容、变号接口、全嵌入/法管另付。R931四真lens整双帽/共同pose及隔离子域r1、D0<32.9/whole held>7.02；R935严格排其原中央/帽指定全场1e−6+reach。R936用真实上下两臂的独立矩及两小角向作动，支付同一初g整平腰三Gram与r1，其他非平肩仍欠。 R938利用已锁连通正K尾、两真实暴露峰与全闭面支撑法向，所需正Gauss面积>.0316而未锁总量<.0278；原指定全场精确C²嵌入被排，任意平帽不补正K。C²升级依R874，不把精确刚性偷换1e−6误差底。 R939构造同固定g真实cτ¹ᐟ⁴帽层，真弧长重参付guu、两rim全部二阶jet，余Gram O(τ⁷ᐟ⁴)、C²差O(τ¹ᐟ²)、小相reach>.99；归一化时间梯度必发散不排强C²连续。固定非零相位的度量精化底未除。 R941以真实端弦余量>.115和三维严格凸射击把所有原母线延至全相，ρ>0、guu与两rim二阶jet均付，字面保留R939初层；完整像极点估计给held>6.73、握>15、含反射δE>0。所得是全局C²映射，尚未证明有限相浸入/嵌入、余两Gram或全reach。 116完整22交付（10科学）实际启动原18阶段、三家17/33/65固定与1/1.5/2独立CK、207末相21整网；单调真实法向图内12符号分支。有限canonical剪切明确区别R934解析领口，原始run/PID待实返。",
+          "text": "- **新实际全肩问题。** R930真S形signed g给D0<32.70、初reach1、开握>15/whole held>6.73和真实两rim；全三Gram等价于一个混合型标量为零。R934付两端局部精确等距领口、cτ²ᐟ⁵帽层/7/6生成迹与正K岛Dirichlet逆，整两边兼容、变号接口、全嵌入/法管另付。R931四真lens整双帽/共同pose及隔离子域r1、D0<32.9/whole held>7.02；R935严格排其原中央/帽指定全场1e−6+reach。R936用真实上下两臂的独立矩及两小角向作动，支付同一初g整平腰三Gram与r1，其他非平肩仍欠。 R938利用已锁连通正K尾、两真实暴露峰与全闭面支撑法向，所需正Gauss面积>.0316而未锁总量<.0278；原指定全场精确C²嵌入被排，任意平帽不补正K。C²升级依R874，不把精确刚性偷换1e−6误差底。 R939构造同固定g真实cτ¹ᐟ⁴帽层，真弧长重参付guu、两rim全部二阶jet，余Gram O(τ⁷ᐟ⁴)、C²差O(τ¹ᐟ²)、小相reach>.99；归一化时间梯度必发散不排强C²连续。固定非零相位的度量精化底未除。 R941以真实端弦余量>.115和三维严格凸射击把所有原母线延至全相，ρ>0、guu与两rim二阶jet均付，字面保留R939初层；完整像极点估计给held>6.73、握>15、含反射δE>0。所得是全局C²映射，尚未证明有限相浸入/嵌入、余两Gram或全reach。 116完整22交付（10科学）实际启动原18阶段、三家17/33/65固定与1/1.5/2独立CK、207末相21整网；单调真实法向图内12符号分支。有限canonical剪切明确区别R934解析领口，原始run/PID待实返。 117完整20交付、四独立实体60报告84原整网的源码/参数均保prepared-workflows；因R938精确排除原指定场，不注册活动workflow、不运行。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/log.md",
+          "op": "append",
+          "text": "\n## 2026-11-29 run117-complete-prepared — Astra-larger-e4e2a2bf-20261126\n\n117完整20件（8科学）保留真实R931/R936输入、完整Cartesian atlas/六jet、周期/整网/法向对、四独立实体的三层五组60报告84原整网全部原预算，prepared workflow仅在computations/prepared-workflows。R938已经排该原指定场的精确闭嵌入，故此次只保存完整可复现输入，不注册活动workflow，不声称已run/有PID或有限1e−6失败。继续换实际正K分配的118输入。\n\n本条公共Actions真实CLI pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。未达全部标准，继续。\n"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
+          "op": "append",
+          "text": "\n- 117：[完整prepared交付](../computations/run117-aligned-waist-signed-shoulders-delivery.json)，四实体/60报告84整网原预算；R938排指定精确全场，因此从未运行。\n"
+        }
+      ]
+    },
+    {
+      "id": "run87-official-end",
+      "message": "Visible larger: record Run87 official end and every returned scientific scope",
+      "files": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run87-official-end-and-returned-scientific-evidence.json",
+          "git_blob_sha": "c89180dd9ceabf3ee8d11563c69bb2e7035e5ad6",
+          "sha256": "324eb89d7e776de11de9dccbe50f3dfa323dac60c3d1ade2d94c32135a6404c1",
+          "bytes": 5358,
+          "expected_sha": null
+        }
+      ],
+      "edits": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "root_pull_ledger"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "remove_marker",
+          "marker": "<!--run87-feedback-sleeve-signed-flow-->"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "replace",
+          "old": "- **原终态与责任。** 77/78/80/81/83/108/109终态已逐条真实CLI刊；各完整已返范围、原输出整身份、未知阶段/末网/child退出依对应2026-11-29终态notes。73旧/修各10/60、70仅30/60后cancelled，未知仍未知。85/86官方终态也已独立发表、未返仍未知；87/89/91/92/94/95/96/97/98及上列原任务继续，94保四支60报告84网/13图。其余R814/816/821/824/826/827/828/839/841恢复责任依前open/notes。36旧报告删除被自动审批拒绝后取消，原件全保；44及新增39交付索引仅字面JSON空白无损格式化，精确数值和全部字段保。raw留runner，完整源参/run/整身份与必要结论保。",
+          "text": "- **原终态与责任。** 77/78/80/81/83/108/109终态已逐条真实CLI刊；各完整已返范围、原输出整身份、未知阶段/末网/child退出依对应2026-11-29终态notes。73旧/修各10/60、70仅30/60后cancelled，未知仍未知。85/86/87官方终态已独立发表、未返仍未知；89/91/92/94/95/96/97/98及上列原任务继续，94保四支60报告84网/13图。其余R814/816/821/824/826/827/828/839/841恢复责任依前open/notes。36旧报告删除被自动审批拒绝后取消，原件全保；44及新增39交付索引仅字面JSON空白无损格式化，精确数值和全部字段保。raw留runner，完整源参/run/整身份与必要结论保。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/open.md",
+          "op": "replace",
+          "old": "- **全部原任务。** 77/78/80/81/83/108/109官方终态和完整已返范围各有2026-11-29准确notes；自然成功、取消、child退出、阶段数、全相末态/网逐项区别。73旧/修各10/60及70的30/60后cancelled，未知后缀保。85/86官方终态也已逐项发表、未返仍未知；87/89/91/92/94/95/96/97/98原任务/完整预算保，94四支60报告84网/13图不缩。其余原终态与R814/816/821/824/826/827/828/839/841恢复责任依原open/notes。36旧报告删除拒绝后取消，原件全保；44及新增39交付索引无损删字面空白，完整字段/数值保。",
+          "text": "- **全部原任务。** 77/78/80/81/83/108/109官方终态和完整已返范围各有2026-11-29准确notes；自然成功、取消、child退出、阶段数、全相末态/网逐项区别。73旧/修各10/60及70的30/60后cancelled，未知后缀保。85/86/87官方终态已逐项发表、未返仍未知；89/91/92/94/95/96/97/98原任务/完整预算保，94四支60报告84网/13图不缩。其余原终态与R814/816/821/824/826/827/828/839/841恢复责任依原open/notes。36旧报告删除拒绝后取消，原件全保；44及新增39交付索引无损删字面空白，完整字段/数值保。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/log.md",
+          "op": "append",
+          "text": "\n## 2026-11-29 run87-official-end — Astra-larger-e4e2a2bf-20261126\n\n87官方run46224028273/1/job141224906940在10:20:56Z cancelled，最后已返观测04:20:11Z；原PID2759的实际child exit仍未知。完整94240B原观测身份和5个原coarse阶段各11相的实际Gram/曲率/法向弦全部保留；有限Cartesian袖套Gram约6.63e−5，不等同R863理想袖套，中央Gram仍约4.52–5.00和7.97–8.80。其余13阶段/独立冻结/207末相/21网未知，不能由Actions终态补齐。只退已终结87的HANDOFF runner行，其他上游行完整保。\n\n本条公共Actions真实CLI pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。未达全部标准，继续。\n"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
+          "op": "append",
+          "text": "\n- 87：[官方终态与完整已返范围](../notes/2026-11-29-run87-official-end-and-returned-scientific-evidence.json)，5原阶段实际有限袖套及中央Gram；child退出和未返原后缀未知。\n"
         }
       ]
     }
