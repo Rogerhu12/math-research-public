@@ -7,14 +7,14 @@
 固定 E/Q、rank≥2、无穷不同 p 的通常全 Sha[p∞] 有限；固定有限族联合无穷可用鸽巢。有限 p、变曲线或条件接口均非完成。root 独占 refs/H/open/log/index；每结论即推，非FF或 cannot-lock-ref 立即实际 pull --rebase、核 README 差异、再推至成功，禁 force。两库每推前且至少每小时实际 pull；新规则只读 diff 立即执行，已读提交记此。已登记不重做。令牌只在命令行/进程，不入文件、提交或 API。
 根12无额外审批门；根16新代理须 gpt-6.2-astra/ultra。**数学执行仅公开 Actions：4CPU/16GB/6h，账户≤20并发**；本地仅文本、哈希、语法。根15不存可重算输出、log、矩阵，仅源/参数/run/hash。H<10KB、每MD<100KB、topic<200MB。
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
-[此前完整H](notes/2026-11-29-handoff-before-cartan-local-conditions.md)逐字保至R1079§19及全部归档链；[此前完整open](open-before-full-f-and-horizontal-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
+[此前完整H](notes/2026-11-29-handoff-before-original-picard-return.md)逐字保至R1079§20及全部归档链；[此前完整open](open-before-full-f-and-horizontal-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
 
 - 最新实际pull --rebase：公开14:53:03 UTC/main 4f3f76f19ae94089e63dae8b9ba04980dae3e81b（2026-11-29），私库14:53:10 UTC/main 8a2cd9b843682a141ea566dbbeda788acdd5193b（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 **实际pull曾于14:53恢复；14:57执行器再次断连。** 10:55—14:42不可用期间依根README8用API逐条保存小文本，所有快照均未冒作pull。14:42短暂恢复后重建两库blob:none/稀疏/256历史；满盘阻断index/ref后活动gitdir/index/objects/工作树全置tmpfs，旧持久草稿保留。首两库成功公开14:53:03、私库14:53:10；最新实际提交见上。14:57创建提交进程被执行服务拒绝，API确认尚无该结论，恢复备用提交。完整经过及恢复路径见[恢复记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。恢复后检查残留修改、实际两库pull、只读README差异；API不计pull。
-2026-11-29 16:33:48 UTC备用通道已读公开 e87388f4da5d869b79869d1b37a8fd98f4c537fa、私库 bdd7106d8fd79b5e55fc7eff82ece90c3abf8f5f；四README同blob、QUEUE保持。API不是pull。
+2026-11-29 16:48:52 UTC备用通道已读公开 38b3bf256339bd2bcffcc61e9b21f5c22eb22cef、私库 e227ccb4b2e9640445d312fa7fc599f1a1985243；四README同blob、QUEUE保持。API不是pull。
 15:51:06、15:52:50、15:55:57及16:32:54 UTC实际调用执行器均返回“No usable execution environment”。14:53的两库实际pull已超过一小时；当前无法完成新pull，未以API替代。执行器恢复后立即检查残留、实际pull --rebase并只读四README差异。
-已推R295至§56及§§58–76（§57待原稿）、R1077至§47、R1078至§37及§§41–56（§§38–40待原稿）。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
+已推R295至§56及§§58–76（§57待原稿）、R1077至§47、R1078至§37及§§41–57（§§38–40待原稿）。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -29,15 +29,15 @@ R1077至§47，真实满导子/两七图/D4双CM/全F驯权详[双二次余循�
 
 ## 原 S 的独立直接门
 
-R295已推至§56及§§58–76，§57原稿待恢复；[完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。原S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)，X=x³、s6=1；R303给2+corankSha≤2ordJ，原J′特征零非零足够。全p-core/θ/平滑保全。
-[固定半权续卷](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)§§58–68保全Heis/T、所有p极与真框：J′⇔第二compact c′非零，O值不可代类；六阶21/2被全T消去，首相容p+1窗半阶仍乘旧s_d门。§§69–71由同一Kato全野角色、cyclic迹和真有标ST作用得F=C_p A_p^σ(D)H，C_p单位，D=q_ac⋆γ−1，坏⇒F∈D⁴R；水平PF非有界框。§72原Igusa C W=V_IW、C²W=W；§73真实lower d=p+1和µ=0给λ<p时ord F=dλ，<4d仍是旧单位门。
-新二阶全谱：§74真末野差的阶及完整Galois共同相位证明所有同导本原参考读数非零，未假设两塔不交。§75全部物理谱的整余式R_n给b₂≡q²R_n″(q)/2(modpⁿ)，极限是原b₂；不只检测单位。§76原s_d非单位时4d窗/modp³可准确读b₂/p²（先分离b₄、b₃/p），无穷p的真实非零仍缺。
+R295已推至§56及§§58–76，§57原稿待恢复；[完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。原S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)，X=x³、s6=1；R303给2+corankSha≤2ordJ，原J′特征零非零足够。全p-core/θ/光滑保全。[固定半权续卷](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)保原真框、全T和真实ST测度，坏⇒F∈D⁴；Cartier窗未独立消除此门。§§74–76付清全同导参考谱非零、整Lagrange余式及4(p+1)窗模p³对b₂/p²的三角分离；无穷p的原b₂非零仍缺。中央方向现转R1073真双源/独立对角循环输入，禁止重复低窗。
 
 ## 固定 E±89 的两条真实源
 
-R1078已推§§1–37及§§41–56；§§38–40冻结原稿待执行器，§40另有原字节blob，未假登记。真实f±、1069平滑、负支负号与全部原CM尺度保全；[第二框卷](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)§§41–43真2/3回返和秩零伙伴24/3比；§44单S剪切=(2p/3η̄₂(S))RπV*；§45真三次F上的usual限制无p损失；§46原P的Miller全ℓ轨杯保其余互反素；§47四点Hilbert转置−3/8、π全迹无p损、β偏移保留；§48全4p²同点张量回两native源，非零来自i/j·j/i偏移，原中心仍未付。
+R1078已推§§1–37及§§41–57；§§38–40冻结原稿待执行器，§40另有原字节blob，未假登记。真实f±、1069平滑、负支负号与全部原CM尺度保全；[第二框卷](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)§§41–43真2/3回返和秩零伙伴24/3比；§44单S剪切=(2p/3η̄₂(S))RπV*；§45真三次F上的usual限制无p损失；§46原P的Miller全ℓ轨杯保其余互反素；§47四点Hilbert转置−3/8、π全迹无p损、β偏移保留；§48全4p²同点张量回两native源，非零来自i/j·j/i偏移，原中心仍未付。
 
 §§49–51真signed首惯性与秩零X成杯，新增ℓ边界非零；一次p成本经Bockstein/Gysin回旧H²/p，全部归一评价张成D∨，不含秩上界。§§52–54固定三二点F给真实Hom射线Zℓ(W)，K₂修边显原4U，但Miller第二槽全局落ℓ射线根且p地全零。§55同一Zℓ(Xᶜ)在π finite非零、β严格0、ℓ transverse；§56Weston给旧Hom-H¹=Fp w，两signed首差全域为uℓ[Zℓ(W)−locβZℓ/locβw·w]。原usual的I⁴桥及原H²秩上界仍缺。
+
+§57[整Picard续卷](results/R1078-original-picard-cup-and-tate-shifted-return.md)：原b⁰=w∪x在泛纤维零，但整类严格为[Norm C]⊗ζp；局部Hilbert全零不能代Pic/p零。继续原U真实一次负Tate返回、紧曲线类及specified辅助CM迹。
 
 ## 固定 389a 的原导数
 

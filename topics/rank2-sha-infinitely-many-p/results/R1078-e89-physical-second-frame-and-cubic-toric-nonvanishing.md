@@ -616,3 +616,4 @@ $$
 
 这条全域同一性约束的是 $H^1(\operatorname{Hom}(V_+,V_0)_{\rm off})$ 中的首差。$H^2(\mathbf Q,V_0)$ 的维数仍由原 Selmer 问题决定，§51 的全部严格类评价结论没有被这条伴随旧线取代。
 
+§57 起续于[原整 Picard 杯与一次负 Tate 返回](R1078-original-picard-cup-and-tate-shifted-return.md)。

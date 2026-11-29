@@ -416,3 +416,7 @@ Weston对固定CM伴随的真正H²消失及Euler公式给旧H¹(K,L)=Fp·w；w�
 ### 2026-11-29 16:33:48 UTC — R1079 §20
 
 原双负Hecke整块的q类型只有深度零超尖点，Φ²=−q且(τ−1)可逆。真实整恒等m(τ−1)⁻¹T⊂(τ−1)T消掉所有pᵇ层的Frobenius进位，使λ_b局部像恰为原q横截条件；p处由Raynaud/Lang给完整finite-flat Kummer，389处H¹为零，其余为通常条件。因此同一实际同源Selmer群严格等于原仅改q的横截Selmer群，指定父迹非零仍缺。 [全文](results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)。原典已逐命题核：Mercuri–Schoof Prop2.1、Loeffler–Weinstein §1.1/§3、Raynaud Cor3.3.6。单结论即推；备用API公开e87388f4da5d869b79869d1b37a8fd98f4c537fa、私库bdd7106d8fd79b5e55fc7eff82ece90c3abf8f5f，四README/QUEUE保持；实际pull仍公开14:53:03/私库14:53:10，16:32:54再次无执行环境。完整H先逐字归档。
+
+### 2026-11-29 16:48:52 UTC — R1078 §57
+
+原固定b⁰=w∪x的系数为d。全部旧位H²及未分歧位杯均零，故泛纤维杯零；其整限制仍落在Pic(O_M₁,Σ)/p⊗μp。真实N=M₁(√[p]W)、Norm γ=X及div γ=(1−σ)C给b⁰=[Norm C]⊗ζp，精确保留整Picard部分，局部范数不代整单位范数。 [全文](results/R1078-original-picard-cup-and-tate-shifted-return.md)。根已核McCallum–Sharifi Th2.4及原三系数的真实下降。单结论即推；备用API公开38b3bf256339bd2bcffcc61e9b21f5c22eb22cef、私库e227ccb4b2e9640445d312fa7fc599f1a1985243，四README/QUEUE保持；实际pull仍公开14:53:03/私库14:53:10，16:44:16执行器仍不可用。
