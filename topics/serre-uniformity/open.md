@@ -124,6 +124,9 @@ R1423给β=0：原full-G小格W[G]Ω泛纤纯V_m，模p JH只W_hi/η；全部Wei
 [Honda靶参数与Hodge札记](notes/2026-11-29-original-Honda-quotient-target-and-Hodge-frame.md)已由同一实际商同源确定标准Honda靶参数u′=−εψ modεp^(p−1)及norm→Honda导数j′=1 modp^(p−1)。相容源/靶标记使特殊同源真T^p，统一分母与GH c_i索引给带乘子两式φ1(u′)=h′φ0(u)、pφ0(u′)=h′φ1(u)；完整周期尾和F(z)−F(−ψ)单位因子不除d或φ0(u′)，含其零支。原旧eigen参数u′old=F_s(u′)的首p由同一坐标运输a_s,b_s给，未称物理frame为一；真b=B_s(u′)、ωphys=Λ_s(u′)ω_H仍须同步算Ω/节点。一般κ缩放分清target a^p与σa。下一步用原KS把B_s和Λ_s联锁，不把Honda中d1=0搬作全部reader修正零。
 
 
+[物理Hodge–Honda KS联锁](notes/2026-11-29-original-physical-Hodge-Honda-KS-link.md)：同一特征零GM的Wr=C/r与Honda水平基给Λ²/Λ0²=r0 B′/(B′0 r(B))·Δ_H^-1；r0=1−B(0)³使用实际CM提升，不替剩余s或Teich。GH整体Δ整性及tame次数给Δ=1−u^(p+1)+O(u^(2p+2))，故靶的物理微分必须保1+(p/2)ψ^(p+1)，sourceΔ模p²为1。两端真实J=(r0 B′/(B′0 r(B)))^(1/2)及Λ0相位全部保，常数水平矩阵以u0完整消掉。至此b-map与Hodge单位联为一个实际函数；仍须在固定P整cochain同步输运Igusa/Hodge生成元、原Ω和node，不能直接抬modp特征根或删低digits。
+
+
 ## O5：原固定 Y 的有效断点
 
 R805–930 固定源/全jets/两图/Norm/trace/锚/运行 pins 见[逐字前态](open-archive-2026-11-28-before-exact-Lame-conjugation.md)沿链，不重算。R907原四artifact真404，producer_inputs_pending；不能据摘要重造数组。五目标128→672、E2176九NormΦ/两端格仍需原 producer。未付 real Rcal I_Z³、YP/FM128/634、508主部rank507、P1 c/a、原σ/cY、活跃eη、d/N、nonp/Poincaré/splitting。R870的16ni/1959位d*须合法好约化非零；YL1=0非rank0、UE=dY+2period、End⁰G=F、torus≥g+1、μ3qφ*=0均不删Y。
