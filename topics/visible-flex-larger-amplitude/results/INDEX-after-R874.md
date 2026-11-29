@@ -179,3 +179,7 @@
 ## Run104 — 两个真实物理面积目标、两rim图和剩余剪切
 
 [完整全交付](../computations/run104-real-marked-area-and-shear-delivery.json)75322B/Gitde822b75f6900b07043a5ff51c5c70a5d040b276。64科学含新物理root/正密度proxy/双rim生成图/Hamiltonian改剪切、实际新F0及全原共享源；68421B请求、10242Bworkflow、双原实体36stage/414相42网全部保。真面积先下降时求minimum后正坡根，der≤0或不可达真实失败不改冻结目标。独立stage和每个冻结主/替代表示均直接付全geometry，再另测流和面积；单辅助错不能吞已返回物理结果。所有代理与Gauss值仅数值，连续误差/真实全像法厚待付，当前待真实run。
+
+## R901 — 每条真实端矩保留自身基质量的固定比例
+
+[完整证明](R901-retaining-a-quantitative-fraction-of-the-four-true-endpoint-masses.md)10074B/Git4985990b635024d197be5c1c1fb351e5727df33a。实际p≥.72、yaw≤.04、Lc≥.908时四初质量>.0032；十二真实yaw步以s=w−m0/4和真实二导majorant保护，每步及内部w>.0008。宽化真实矩阵给u>w/3>.0002666，六顶点实际scaled距离>.000714；dm0随真实原输入导，非冻结常数冒导。全角/全物理t的CK条件仍须独立付，108新场另全预算。
