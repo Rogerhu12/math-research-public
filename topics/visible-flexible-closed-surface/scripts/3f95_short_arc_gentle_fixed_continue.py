@@ -20,7 +20,6 @@ FIELD="0a7b2abb95ef98e45ab0e13bc1d2ee358b81ae3638e3e1d06626b6e79ebb7e99"
 COEF="b25592a0a0696b91b366f5fe96f115203cae9043a674ad617b28c2d513663328"
 COMMON="9cefbcfbaa1f35a8b952ed44d45c45e00ffebb0d585f2f6e141405725ea8db76"
 DONOR="054da88080ab7476dd41c66f79a1daef557549729fbed2e828a295a6dc4e5d93"
-SCREEN="44b6fdda6f1acff1470ddf7a695289569559281c9116abdf331453c5d4fe8e83"
 
 
 def load(path):
@@ -49,8 +48,8 @@ def main():
     if len(choices)!=1:raise ValueError(("Need one preserved actual fixed target",choices))
     previous=choices[0]
     field=previous/"frozen-96/step-003.npz"
-    if sha(field)!=FIELD or sha(previous/"gentle07-screen.json")!=SCREEN:
-        raise ValueError("The replay produced a different archive or screen")
+    if sha(field)!=FIELD:
+        raise ValueError("The replay produced a different accepted field archive")
     with np.load(previous/"fixed-target.npz",allow_pickle=False) as f:
         d=tuple(map(float,f["physical"]))
         rotation=int(f["rotation"])
@@ -65,7 +64,11 @@ def main():
     port=core.GentlePorts(o.manifest,o.data)
     if port.payload_sha!=DONOR:raise ValueError("Different complete donor")
     screen=json.loads((previous/"gentle07-screen.json").read_text())
-    if screen["early_sha"]!=sha(o.early):raise ValueError("Different actual retained cap")
+    if screen["early_sha"]!=sha(o.early) or screen["donor_sha"]!=DONOR or screen["source_sha"]!=sha(entry):
+        raise ValueError("Screen differs from the actual generator, donor or retained cap used here")
+    # The cap JSON contains elapsed seconds. A genuine replay changes that one
+    # telemetry-dependent SHA in the screen while the physical metric, full
+    # fixed packet, selected field and all numerical coefficients stay pinned.
     _,box=placed.choose(screen,reg.cut_data(port,o.early),None,None,True)
     ports=reg.registered(port,rotation)
     cap=dict(box["cap"],L=d[3])
