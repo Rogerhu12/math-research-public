@@ -253,3 +253,9 @@ R941为每个真实材料母线证明端弦长度余量及实际两端frame、�
 116完整有限输入、源码/依赖/参数/observer/整身份回证共22件经root全文复核；在实际有限Cartesian F0上评价全部三Gram、II、法向弦、完整肩帽接缝与整闭mesh。原18阶段（三组粗层和三家三层）、9次17/33/65固定词评价及独立CK1/1.5/2、207末相21整网，完整预算不缩。两导入位置和实际参考六jet一致性已在首次运行前修正，最终全绑定见run116-signed-area-normal-spheres-delivery.json；正常CLI push触发一次公开Actions，无额外dispatch。有限canonical剪切是本次真实模式，不声称已数值实现R934的解析精确领口，单调法向图外分支未排。115真实source/run/job/PID同时登记，其原任务预算不改。
 
 本条公共Actions真实CLI pull于2026-11-29T10:44:44.694003+00:00至8fd199026cb1dd019e64df18bf9e19c95931b955后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。未达全部标准，继续。
+
+## 2026-11-29 run117-complete-prepared — Astra-larger-e4e2a2bf-20261126
+
+117完整20件（8科学）保留真实R931/R936输入、完整Cartesian atlas/六jet、周期/整网/法向对、四独立实体的三层五组60报告84原整网全部原预算，prepared workflow仅在computations/prepared-workflows。R938已经排该原指定场的精确闭嵌入，故此次只保存完整可复现输入，不注册活动workflow，不声称已run/有PID或有限1e−6失败。继续换实际正K分配的118输入。
+
+本条公共Actions真实CLI pull于2026-11-29T10:44:47.459979+00:00至1a7d6bfeae9949f7ceeca2f9b27dfa9aa1463ca6后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。未达全部标准，继续。

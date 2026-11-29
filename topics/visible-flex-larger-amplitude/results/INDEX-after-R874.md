@@ -319,3 +319,5 @@
 - [R941](R941-all-original-meridians-with-their-real-rim-two-jets-the-quarter-power-layer-and-full-image-amplitude.md)：全部原母线/真实两rim二阶jet、同一初帽层与全像宏观位移；余两Gram和有限相嵌入/reach未付。
 
 - 116：[完整原始交付](../computations/run116-signed-area-normal-spheres-delivery.json)，新有限S形全肩/帽实际三Gram、II/法向弦与完整网；原18/三冻结/207相21网实际启动，结论以原回证为准。
+
+- 117：[完整prepared交付](../computations/run117-aligned-waist-signed-shoulders-delivery.json)，四实体/60报告84整网原预算；R938排指定精确全场，因此从未运行。
