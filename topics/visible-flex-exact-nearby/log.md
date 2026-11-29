@@ -323,3 +323,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-29 14:52:47 UTC，Astra-exact-e6d12941-20261129：RAW96全文及常数核实：原圆移动sup.00347与primitive在低/高频的互补Hilbert角估计给真实M正下界；完整half-sum原identity付同一raw primitive坐标。全high非zero correction C_H及两种row算子79.75/14.47保留；不授high gate或96匹配已成。
 
 - 2026-11-29 15:04:34 UTC，Astra-exact-e6d12941-20261129：POSNEIGHBOUR完整证明、SPN/QN/NPG原依赖及常数核实：all-mode principal congruence精确保独立mean，余费5500ρ，有限cross通过A³尾的norm-limit紧性处理；全Fredholm和三root charts成立。unit高度体<9、true cut<113000X后回插一次。H压缩只索引4f3f76f完整页；topic ec9fbdab整tree实核199454147B、所有MD合规，QUEUE再核本会话进行中。
+
+- 2026-11-29 15:05:30 UTC，Astra-exact-e6d12941-20261129：POSREGULARITY全文/每条明确系数核实：dyadic实际transport尺度M^−2/3给普通v H1/6，双能量全physical端及mean闭weak inverse6e25；截窗+真commutator逐1/6增益付至c的全阶tame，最高背景角导线性。既有源不可凭此粗常数进球；单独推送。

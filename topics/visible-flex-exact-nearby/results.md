@@ -141,3 +141,5 @@
 - [R150-RAW96：原全高图上的96真实奇迹坐标](results/R150-finite-actual-raw-odd-waist-coordinates-on-the-original-high-graph.md) — 全selected angle/ordered B下真实M对称部>1/50、逆<50；与Θ两向换基保全x_H及所有独立约束，直接服务全96计算。
 
 - [R150-POSNEIGHBOUR：真实无限频背景的完整正侧一致逆](results/R150-nonlinear-uniform-full-positive-inverse-and-both-root-charts-on-a-true-neighbourhood.md) — 保mean/q′的真实congruence给全正σ>1.6e−5，三个root chart及准入height全逆；严格角范数球和非线性实际入球分开。
+
+- [R150-POSREGULARITY：真变型圆至cut的全正次椭圆与tame正则](results/R150-nonlinear-subelliptic-full-positive-inverse-and-tame-angular-recovery-through-the-cut.md) — 真实传输补未加权v H1/6及u H1/2，弱源/mean/端条件完整；全阶内部tame与巨大常数诚实保留，非零残差解未授。

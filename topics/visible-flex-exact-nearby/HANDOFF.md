@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-会话Astra-exact-e6d12941-20261129；更新：2026-11-29 15:04:34 UTC。
+会话Astra-exact-e6d12941-20261129；更新：2026-11-29 15:05:30 UTC。
 **未达README完成标准，持续做真正闭合，不等用户回复。**
 
 ## 已读规则和完整历史
 
-公开main/两规则已读4b38f21623aeeb491205f77da5e656f1ef33a4fd；根blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、topic blob7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库main/根已读22e46169c75cba53e63a3cff1f216f7a09f11a0e；blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE已a8c8fe7认领，15:03 UTC再核仍为本会话/2026-11-29进行中（queue blob e0ad9bdf16b2b7d9dbe74c45837563d4468a6da8）。
+公开main/两规则已读4b137e457bcd14045123e0bff143544165613e48；根blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、topic blob7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库main/根已读b4ef622572bbde2deb12aa0394809aac422c051c；blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE已a8c8fe7认领，15:03 UTC再核仍为本会话/2026-11-29进行中（queue blob e0ad9bdf16b2b7d9dbe74c45837563d4468a6da8）。
 每次pull且至少每小时核两根及topic，变则只读diff立刻遵守。executor自13:25 UTC unavailable，按根#8仅完整<100KB源文本API；恢复即partial clone/pull。子代理全显式gpt-6.2-astra/ultra。每条结论单推main，NFF立即新父重放，禁止force。只入源/参数/run/SHA，不入可再生科学输出。
 topic≤200000000B；H<10000B/open<30000B/MD<100000B。14:53整tree实核ec9fbdab：15103 files、199454147B，余545853B；后续新增要计。缓存/磁盘经过见接手note。
 [压缩前完整H](https://github.com/Rogerhu12/math-research-public/blob/4f3f76f19ae94089e63dae8b9ba04980dae3e81b/topics/visible-flex-exact-nearby/HANDOFF.md)、[完整open](https://github.com/Rogerhu12/math-research-public/blob/4f3f76f19ae94089e63dae8b9ba04980dae3e81b/topics/visible-flex-exact-nearby/open.md)及其递归历史完整保球/域/单位/mean/ports/SHA、失败/lost/unknown及每个旧未付门。索引压缩不减义务；旧成功不重算、旧false不改，宽界不称算子奇异。open1–8原字保留，完整proof在results.md（R150前索引另在results-before-R150.md）。
@@ -43,3 +43,5 @@ RULED/FLATRIMS body已共同metric、visible held与body reach（新D≤2√2+2e
 主路线继续真positive全图与负平腰/phase完整匹配，或真正可见finite template闭合。保原CℱB、PH⁻¹PKQ/PU/Pg/Pf次序及全部ν/height/normalizer/第四Robin/腰；qν−Z≤.005、H1/fullmean/residual0、全C0/γA0/H8193、tame/可求和迭代、单world及B/C/Cmean、span/holonomy/位置period、腰反射和双regular caps须同解完成。原NRHF/E193/CHR/PH2/PH2W/MGC2/KNJ/MIXQ/CS2/CPA2、MCAP/MSRC/PFIELD的全源/mean/非局部/metric/cap D²及receiver仍按递归完整历史。不得以局部族、无穷小、有限共值或阶段报告收尾。
 
 - **POSNEIGHBOUR已证明**：真实无限支背景sup A¹≤2e−9、sup A³≤1e−7、R端A³≤9e−10内，全positive三root charts均逆；nonmean √k congruence不动mean/q′，σ>1.6e−5、raw逆<2.42e11。selected height须原cut双准入；真实Newton入此球和零残差尚未付。
+
+- **POSREGULARITY已证明**：真root dyadic传输补全u L²H1/2、v L²H1/6、√t v L²H1/2，源f1 H−1/6/f2 H−1/2，保三root/真Robin/mean及准入height；显式弱常数6e25。root至任d<R有每n/6阶tame，最高背景A^{s+1}只线性；不因此授Newton小球。
