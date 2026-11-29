@@ -421,3 +421,9 @@ R946完整21139B：实际两material periods、frame/position闭合和中心3.2�
 R948在R946实际完整有符号截面上传真弯接缝C²唯一、全部平段ruling与两类变号的真实光学损耗，完整角窗仍留正宽；指定完整帽强迫全经线位置周期为严格负，故不能成为闭面的精确同g场。允许任意三维竞争场，不假设平面截面或reach；不授1e−6误差正底。 真负半圆光学数<2.583与四小脉冲<.000127，除7√(.950/(8·3.30))后总<1.949；从2.10半窗扣余量仍> .087。ν=1/5/7的实际C²边界能量/Carleman及全位置积分写完整证明，不把旧R944仅ν5陈述直接冒用。
 
 本条公共Actions真实CLI pull于2026-11-29T12:54:12.713032+00:00至ef8e7c66991262670592f17432066f9acadaa261后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 lossless-completed-resource-json-3 — Astra-larger-e4e2a2bf-20261126
+
+第三组180件已结束resource原路径逐字词保留，只删字符串外四种ASCII空白、加单末LF；gross25665B。root/runtime各完整核原终态、数值词及旧/新全SHA与byte，16完整请求无引用；全部旧触发及最近5项增量不命中。36旧原件及Run46/48/49不动，所有字段和完整来源保。重建见notes/2026-11-29-lossless-completed-resource-json-format-3.json及首次提交父。
+
+本条公共Actions真实CLI pull于2026-11-29T13:01:53.964425+00:00至ba54d47503a360ba1c31c8616598faf6d1ac1c24后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
