@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-off-diagonal-zeta-cover.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-unit-twist-deep-filtration.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -14,7 +14,7 @@ R1003保full N_ns；R317整j/固定K/σ1/二三小域及小惯性C³仍开。R11
 
 R1131–81全部原规范、中央mixed/carry、共同纤维及source/run/hash沿本次前态与索引；compatible塔、global H¹、cusp密度不补小aux，full47及4513盘已成、不重跑。
 
-R1292与R1312–43原一般域、固定exp类群支、原模3/二进/小域及全部门沿[本次前态](open-archive-2026-11-29-before-off-diagonal-zeta-cover.md)和原文。四固定M_d真模6p/EDS双向已付，G=±P₀、B_m1 iff m1，每个指标素因子≫p^.1738−ε；split r≫p logp、同列差/孪生τ及密度0均不付上界。d163仍r≡±1mod9；一般D/U、指标n、分母B均无上界，不重做已登记窗口。
+R1292与R1312–43原一般域、固定exp类群支、原模3/二进/小域及全部门沿[本次前态](open-archive-2026-11-29-before-unit-twist-deep-filtration.md)和原文。四固定M_d真模6p/EDS双向已付，G=±P₀、B_m1 iff m1，每个指标素因子≫p^.1738−ε；split r≫p logp、同列差/孪生τ及密度0均不付上界。d163仍r≡±1mod9；一般D/U、指标n、分母B均无上界，不重做已登记窗口。
 
 R1346各q|B_r及1≤k≤v_qB_r−1给Cl_(q)(Q(M[qᵏ]))满射自然M[qᵏ]；split单侧度φ(qᵏ)域给循环qᵏ商。第一层所有Rubin导子范数单位的自然χ幂类零；inert保整两角色，首导数自动零，高阶非消失待。
 
@@ -24,17 +24,19 @@ R1355/57全部原自Hilbert互补奇权、AH整格/尾及同点第二位见原�
 
 [R1360](results/R1360-original-equal-index-three-fixed-Wieferich-alternatives.md)：原r=p完幂的真U_A/U_−1/U₂及μ₃交叉Hilbert，Steinberg准确给(D_A−D_c)Q_p⁻(θ_c)=0，c−1/2，θ_c=(A−ζc)/(A−ζ²c)。实际2/3/6扭分布锁D₂−D_−1=(3C/2)q_p(3)，消未知D_A得q_p(3)Q_p⁻(θ_−1)Q_p⁻(θ₂)=0。两固定范数一数乘法独立；保全部Wieferich支，未假其有限。
 
-R1361/63原同指标整K_p和完整p²截断沿[本次前态](open-archive-2026-11-29-before-off-diagonal-zeta-cover.md)及两原文。ψ_p(A)/c_p=带号B_p，CK_p=T_h(X³)^p−W^(p+1)−Cq₃/4，W=−XYB_n、6T_h′=B_n；真六挠消q₃后有T_h(A³)−T_h(8)=36A²(A³+1)T_h′²−1。实际CM Hasse给同一t²=1+A⁻³上的P_n(t)=0；保完整p次项/全部高导数，四点不容仍待。
+R1361/63原同指标整K_p和完整p²截断沿[本次前态](open-archive-2026-11-29-before-unit-twist-deep-filtration.md)及两原文。ψ_p(A)/c_p=带号B_p，CK_p=T_h(X³)^p−W^(p+1)−Cq₃/4，W=−XYB_n、6T_h′=B_n；真六挠消q₃后有T_h(A³)−T_h(8)=36A²(A³+1)T_h′²−1。实际CM Hasse给同一t²=1+A⁻³上的P_n(t)=0；保完整p次项/全部高导数，四点不容仍待。
 
 R1366/68原三同源三原像与四半点的逐位p虚单位、固定饱和单位格、反标记c=−9b及两个半点标量全见原文/本次前态。非椭圆Wieferich时须原有限log h(z)0和半截log两值相同；除R1378的同指标c0外各支保留，导数unit不代四实际A非零。
 
 R1369四固定M_d解析秩1、Sha(Q/L)有限，h_q=v_q(logG)−1有限；全层自然类群Hom恰O_𝔮/𝔮^min(k,h_q)，惰q有v_qℒ(1)=2h_q。Sah/坏位/整格与首层椭圆Wieferich精确对应全见[原文](results/R1369-original-Heegner-analytic-rank-and-exact-natural-CM-class-quotients.md)/本次前态；变化q的共同h_q上界仍待。
 
-R1378四固定M_d、p5mod6且在−d惰的B_p=Z^p>1同指标整c0支已排。真切线p倍赋值锁固定支持、逐原像排所有有限非单位，David及Fermat因式迫h(U)=polylog p，与3pĥ(Q)矛盾；完整证明见[原文](results/R1378-original-equal-index-Fermat-zero-scalar-exclusion.md)/本次前态。无需第二标量，c≠0仍开。
+R1378四固定M_d同指标B_p=Z^p>1的整c0支已排：真切线全单位与David/Fermat迫h(U)=polylog p，矛盾3pĥ(Q)。全部局部与常数沿原文/逐字前态；c≠0仍开。
 
-R1379四固定M_d的原c0及变化大素指标r，B_r=Z^p>1迫真cusp切线非单位，r²≫p²log max(p,r)，原主相位ℓ>r且ℓ≥2p−1。主相位质量≤(1+o)log B_r/p+log2，故含r2mod3在内均须两个不同分母。真S3/Hilbert90三次域单位两方向、固定复对数及闭ℓ进盘的完整排除沿[原文](results/R1379-original-variable-index-Fermat-tangent-unit-exclusion.md)/本次前态；更大r、c≠0及一般五域仍开。
+R1379变化大素指标r的原c0迫切线非单位、r²≫p²log max(p,r)及至少两个不同原分母（含r2mod3）；主相位ℓ>r、ℓ≥2p−1，质量≤(1+o)log B_r/p+log2。三次单位两方向和全部相位见原文/逐字前态；更大r、c≠0和五域仍开。
 
 R1381同指标c1真扭C*:−dz²=1+a³t^p的两原反不变类Z₀/Z₁由d位真实差商log行列式独立；K_p半线性trace给rank≥2(p−1)，无几何E₀因子。末φ=q∨全点连接恰反号单位一维，Z₁−Z₀真提升、Z₀不提升。全部尾、闭点norm、同源对偶见[原文](results/R1381-original-unit-scalar-twisted-hyperelliptic-rank-and-descent.md)/本次前态；无总rank上界，c1仍开。
+
+[R1383](results/R1383-original-unit-twist-deep-local-isogeny-filtration.md)：同一c1差Z在T每个p位（含f2）通过末p−2层；真核逐级εω^m，野好域唯一深指数下降与prime-to-p res-cor保原箭头。实际好基读数≥1+(1/2−k)/(p−1)，k≤p−2；最后一层不外推。任已付前m−1次全球提升的下一非零κ_m给Cl(Hζp)/p的εω^m商且所有p位完全分裂。m2的Kummer根为εω⁻¹全单位两维；固定K₂只消其根的理想类，绝不消εω²扩张类。ordinary/S类群差的Δ平凡型已付；仍无单位同时局部化单射。
 
 [半对数/PF方法范围札记](notes/2026-11-29-original-half-log-Picard-Fuchs-scope.md)：同一t²=1+A⁻³的t0真实支给tᵖΦ的三次/一次比68/216或60/216，原Legendre齐次式须77/216；原Φ不是其解。更一般，在t1至少一上点的e素于p的有限可分域中，任何齐次解均为P_n乘Lᵖ，因为独立解会使dt/((1−t²)P_n²)精确而留数−e/2非零。原二/三次标记塔满足该假设。只排独立二解法；两个实际必要约束的共同零仍待。
 
@@ -54,32 +56,32 @@ R1315/19/22/23/26：真三同源保Ψ的p次差，原相对Picard第四行完整
 
 R1330/33/34：原临界理想(G,G_μ)=(μ−wᵖ,B)、discG=cB、gcd(P,Q)=xᵈ，原二阶Sturm/反向Cartier/三极log及全Cramer归一沿三原文。原点B阶1+3d≤4仍待；e0时kerB=k u且K₄为明确单位倍uᵀAu，指定配对非零未付，全Cauchy残数与常数沿前态。
 
-R1339/41/44/45的原三挠W±与顶像、完整Gauss逆末两槽、固定四椭圆盖的相对半线性、真有限log三挠简单极沿[逐字前态](open-archive-2026-11-29-before-off-diagonal-zeta-cover.md)及各原文。全部ψ/pth/λ尺度保留；全谱及相邻端单位不代原e/K₄，最高两槽和指定CM Picard twist仍待。
+R1339/41/44/45的原三挠W±与顶像、完整Gauss逆末两槽、固定四椭圆盖的相对半线性、真有限log三挠简单极沿[逐字前态](open-archive-2026-11-29-before-unit-twist-deep-filtration.md)及各原文。全部ψ/pth/λ尺度保留；全谱及相邻端单位不代原e/K₄，最高两槽和指定CM Picard twist仍待。
 
-R1347/48/50/52/54/56/58/59的完整原读数、pth补及两端尺度沿[逐字前态](open-archive-2026-11-29-before-off-diagonal-zeta-cover.md)和各原文：同Y=F₀²两卷积、原第二primitive含κ₁Xᵖ、半格Cauchy/Sears与H_j、e0的gap0及a单位、Hermite全求积和真伴随、Darboux两因子/整数臂、I_N互补及三挠加法均已付。e0的ℒ(xG)与ℒ(JF)单位、真端被积值a⁴/9单位只属相邻读数；原ℒ(H)/第四指定系数仍待，不删任何原高项或用端点替代。
+R1347/48/50/52/54/56/58/59的完整原读数、pth补及两端尺度沿[逐字前态](open-archive-2026-11-29-before-unit-twist-deep-filtration.md)和各原文：同Y=F₀²两卷积、原第二primitive含κ₁Xᵖ、半格Cauchy/Sears与H_j、e0的gap0及a单位、Hermite全求积和真伴随、Darboux两因子/整数臂、I_N互补及三挠加法均已付。e0的ℒ(xG)与ℒ(JF)单位、真端被积值a⁴/9单位只属相邻读数；原ℒ(H)/第四指定系数仍待，不删任何原高项或用端点替代。
 
 [R1362](results/R1362-original-two-critical-values-and-complete-Cartier-rows.md)：原F₁=Gᵖ(𝓑−b₄)，𝓑′=(1−z)^N(1−z/4)^M，b₁=−b₄/2、b₄=−4υ(a−7b)单位。d≥2恰两角色ℒ(𝓑ʳ)=ℒ((1−z)^m𝓑ʳ)=0，1≤r≤7、全部槽；原e与e0时K₄的尺度为16κ_e/X*与23040κ₄(1−x/4)/X*。两临界整商U/V及导数单位已付，Joukowski身份锁同一R1313输入；第四指定系数非零仍待。
 
 [R1364](results/R1364-original-trace-zero-primitive-and-fourth-Cartier-row.md)：H_I=π*TrH_b/3使原第四行的整个aω₄贡献与迹部分恒等抵消，余C(F₁ⁿω₂)=n(n−1)C(F₁^(n−2)H⊥ω₁)。H⊥=X²YZ S有六个p−1极，S在[−2N−2,N−1]；S=(T+16)S°且S°(−16)=−1/20736。κ₁新T⁻¹槽逐K_j准确抵消，原K₄=(3δ²/16)[T²ᴺ](T+16)^(m+2)B S°。端导数单位仍不代指定系数非零。
 
-R1365/67完整原加权/倒数迹、Newton除p全高项及s108的m/m+1-jet沿[本次前态](open-archive-2026-11-29-before-off-diagonal-zeta-cover.md)与两原文。原K₄=(3δ²/16)[s^(N−1)]B_E L；L₋全端unit、两个真实微分源互素、所有Cauchy插值系数显式，仍未付指定B_E配对非零。真第四权为36V_(j+1)，不得换成相邻ℒ(xG)的权。
+R1365/67完整原加权/倒数迹、Newton除p全高项及s108的m/m+1-jet沿[本次前态](open-archive-2026-11-29-before-unit-twist-deep-filtration.md)与两原文。原K₄=(3δ²/16)[s^(N−1)]B_E L；L₋全端unit、两个真实微分源互素、所有Cauchy插值系数显式，仍未付指定B_E配对非零。真第四权为36V_(j+1)，不得换成相邻ℒ(xG)的权。
 
 R1370/71原Newton末规范、同一Jacobi配对及完整尾见原文/本次前态。e0给T=G/(s²−1/16)、K₄=−η⟨T,AT⟩_Λ/(12A_G²)，K₄0恰AT∈imL_t；所有内部unit和顶项保留，端值unit不付指定像排除。
 
 
 R1372原Beta(2/3,2/3)完整第四伴随及所有有限Saalschütz权见[原文](results/R1372-original-Hermite-Beta-model-and-fourth-adjoint-pairing.md)/本次前态；必须保g的非齐次−2b_Nz^N/9、W的N+1末项和K₄指定整和，e0的原相邻矩unit不付整和非零。
 
-R1376原Beta共同四次盖与实际[2]的两−p−1槽、完整四面体末项2^(2k)x^(4k−1)、原Y4的v₀/2及v₀^p=−v₀相位见[原文](results/R1376-original-Beta-common-quartic-cover-and-elliptic-doubling.md)/本次前态。原低Gauss截断的反演全误差L_N及其两端unit不代实际AB第四留数非零。
+R1376共同四次盖、[2]两−p−1槽、完整四面体末项与原Y4相位沿原文/逐字前态；低Gauss反演误差L_N两端unit不代第四留数。
 
-R1380同一N的真三挠交叉给κN(q)=−9e、κ²N(F)=72(4ve+δ²K₄)，q奇degreeL、F偶degreeL−1。F′=(8δv²/κ²)C·Norm_[2]Ψ/U；范数在±Q与O全部阶准确，F′/C全简单且与C互素，模C²插值及所有pth/相位沿[原文](results/R1380-original-three-torsion-cross-products-and-doubling-norm.md)/本次前态。临界轨互斥不付两原读数同零排除。
+R1380真三挠交叉给κN(q)=−9e、κ²N(F)=72(4ve+δ²K₄)；F′=(8δv²/κ²)C Norm_[2]Ψ/U，F′/C全简单且与C互素。全部阶/相位/模C²插值沿原文/前态，未排两原读数同零。
 
 [R1382](results/R1382-original-off-diagonal-zeta-cover-and-marked-weighted-trace.md)：原Ψ(P₁)=Ψ(P₂)的整个非对角归一化为D:y²=Λ=16Norm_[2]Ψ(W)，P₁−P₂=Frob(W)，弦斜率−Ψ(W)给反解。D几何不可约、属m，两个∞在Fp(√δ)分裂，投影均以m阶到O；ω_P₂=−δω_W/y。原共值x=V y A(U)，degA=m²−1，2D_*A′+D_*′A=−δ²，D_*=(U³+v²)Λ平方自由。真实F_Q(P₂)/F_Q(P₁)=F_Q(W)^p[Ψ(W+Q)/Ψ(W−Q)]^((p+1)/2)，两标记p+1及其余2(p−2)简单零极全保。带y^p的同一迹给原首读数−2δe、e0时第四−8δ³K₄，完整e项亦保。二重传递/简单差点不代两读数非零。
 
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 
-R1179与R1154/61、R1135及R1127/29原全部good-mask、CM α/isogeny尺度、p进carry、两twist共同z及全Cartier/Bol/Fay沿[逐字前态](open-archive-2026-11-29-before-off-diagonal-zeta-cover.md)和原文。保principal、全部低卷积、Euler/Bernoulli零因子、同h的其余SS/Y根trace与共同纤维；不反除零值，不由跨盘单位推盘内注入，真实向量场闭性/高度/像排除仍待。p1019及旧有限窗口永久不扩扫。
+R1179与R1154/61、R1135及R1127/29原全部good-mask、CM α/isogeny尺度、p进carry、两twist共同z及全Cartier/Bol/Fay沿[逐字前态](open-archive-2026-11-29-before-unit-twist-deep-filtration.md)和原文。保principal、全部低卷积、Euler/Bernoulli零因子、同h的其余SS/Y根trace与共同纤维；不反除零值，不由跨盘单位推盘内注入，真实向量场闭性/高度/像排除仍待。p1019及旧有限窗口永久不扩扫。
 
-R1228/31/35的完整Fay高边界、实际gauge整化与carry沿[逐字前态](open-archive-2026-11-29-before-off-diagonal-zeta-cover.md)。先减ℓ=Δη^(p+1)/(p+1)!才整，Bhat保principal、全部低卷积及高极mixed binom(2p+1,p)；G_(2p−2)=−a/(3β²)。S_reg=I−4Bhat+4(η^(p+1)−η′^(p+1))的末项为p乘真极，不赋I/S_reg/Blo/Bhat为零。实际Bhat=b(Z)−b(Z′)，b′=Z^mL(1/Z)/24、b₀0、deg m及S_reg−I=4Δ(Z^(m+1)−b(Z))已付；Z,Z′∈Fp不预设互负，范数非零不代整个表达式。
+R1228/31/35的完整Fay高边界、实际gauge整化与carry沿[逐字前态](open-archive-2026-11-29-before-unit-twist-deep-filtration.md)。先减ℓ=Δη^(p+1)/(p+1)!才整，Bhat保principal、全部低卷积及高极mixed binom(2p+1,p)；G_(2p−2)=−a/(3β²)。S_reg=I−4Bhat+4(η^(p+1)−η′^(p+1))的末项为p乘真极，不赋I/S_reg/Blo/Bhat为零。实际Bhat=b(Z)−b(Z′)，b′=Z^mL(1/Z)/24、b₀0、deg m及S_reg−I=4Δ(Z^(m+1)−b(Z))已付；Z,Z′∈Fp不预设互负，范数非零不代整个表达式。
 
 R1237/39原Teich径向平均隔离I、r±1保平方；gauge保权二w(T+U)。四axis全核κ_p=(37−28(2/p))/4单位，d_m=Δ(L_m−2wF_(m−1))/κ_p是原principal差的严格低层二次读取。双向Lamé相邻矩阵det=(s(s−1))²+4在p3mod4单位，中央d_m=−4λ_(m+1)/5与完整t_s递推保所有低forcing；4t_mλ_(m+1)/5+Σ_3^m v_jλ_j=G_(p−3)(Z−Z′)/2非对角unit。全mask仍为同一Bernoulli-prefix加principal末项的低半和条件；真实端非零尚未同全部观测矛盾，恢复不代排除，低偶例外不删。
 
@@ -93,9 +95,9 @@ R1237/39原Teich径向平均隔离I、r±1保平方；gauge保权二w(T+U)。四
 
 [R1311](results/R1311-original-Gaussian-divided-point-two-tangent-rows-and-alternating-sum.md)：原W=Z/p^m自动在末次当地像，属末两箭头像 iff H(−1,1,1,1)=H(1,−3)。真整格/三角矩给两切向；两个k同一四重和。单进程r_s全零迫该等式，否则原点迫真实广义不规则分量。既印3511差−1620只证条件非自动，不宣全p非零或无条件排点。
 
-R1375的[全部非双曲六点迹](results/R1375-original-nonhyperelliptic-Fermat-six-point-traces.md)已非挠；三尖det≤36及A₂评价单射全证明沿[本次前态](open-archive-2026-11-29-before-off-diagonal-zeta-cover.md)。完整正则表示仍仅在R1302全部原假设下，R1366 TU.5只用几何迹。
+R1375的[全部非双曲六点迹](results/R1375-original-nonhyperelliptic-Fermat-six-point-traces.md)已非挠；三尖det≤36及A₂评价单射全证明沿[本次前态](open-archive-2026-11-29-before-unit-twist-deep-filtration.md)。完整正则表示仍仅在R1302全部原假设下，R1366 TU.5只用几何迹。
 
-R1377原六点迹Z与固定GR二次迹B的任一aZ+bB挠关系（a≠0），必6|a|+2|b|≥1+√((p−1)/2)。原δ稳定子域、CS最短生成子列和三尖根格纤维排除全见[原文](results/R1377-original-bounded-relations-between-six-point-and-Gross-Rohrlich-traces.md)/本次逐字前态。只排有界系数关系，Z/B无条件独立仍待。
+R1377六点迹Z与GR迹B任一aZ+bB挠关系（a≠0）须6|a|+2|b|≥1+√((p−1)/2)；CS最短生成子列/根格纤维沿原文/逐字前态。仅排有界关系，独立仍待.
 
 [立方Jacobi实处方法范围](notes/2026-11-29-original-cubic-Jacobi-reflex-type-and-fixed-archimedean-sign.md)：实际CM反射型Φ⁻¹及全部共轭保持三阶k稳定；JKP固定δ的全正号要求全奇嵌入集，其模p和1/4迫乘法稳定子平凡，故原立方型无法满足。Norm实处全正不改此障碍，换δ须重付有限Weil数据。Yang原酉化中心为1/2，Zhang2001 ThA只在实际所有中心非零已付后可用；拟议d_twist=1排支已撤，c0仍开。
 
@@ -151,9 +153,9 @@ R1377原六点迹Z与固定GR二次迹B的任一aZ+bB挠关系（a≠0），必6
 
 ## O4：同一actual格、完整MW与指定CM盘
 
-R1218–66实际晶体、双deck、Hecke/MW整格、SS/KS及全Cartier/原π₀尺度沿[本次前态](open-archive-2026-11-29-before-off-diagonal-zeta-cover.md)与原文。原whole MW及整饱和不容任选方向；R1233的59/71/83秩与末列入像、run/job/source/hash及旧cross逐字在前态，不重跑。−6m²与L(r^N)=17/(96A₁)单位不代原指定末CM像。
+R1218–66实际晶体、双deck、Hecke/MW整格、SS/KS及全Cartier/原π₀尺度沿[本次前态](open-archive-2026-11-29-before-unit-twist-deep-filtration.md)与原文。原whole MW及整饱和不容任选方向；R1233的59/71/83秩与末列入像、run/job/source/hash及旧cross逐字在前态，不重跑。−6m²与L(r^N)=17/(96A₁)单位不代原指定末CM像。
 
-R1268–74原整格、CM商、socle、Abel行及全部原常数沿[本次前态](open-archive-2026-11-29-before-off-diagonal-zeta-cover.md)。A≅Λ*、v=xe+qye、R=Aeven/Annq、I=(x₀,y)，R/(I,q²)=W/(η,b₀,b₁)；保inactive、κ-socle及所有未付精度，真正末门仍z₁∉Σ_(j≥2)Wz_j+pI。泛型非零及Γ/P°单位不能代此模p像。
+R1268–74原整格、CM商、socle、Abel行及全部原常数沿[本次前态](open-archive-2026-11-29-before-unit-twist-deep-filtration.md)。A≅Λ*、v=xe+qye、R=Aeven/Annq、I=(x₀,y)，R/(I,q²)=W/(η,b₀,b₁)；保inactive、κ-socle及所有未付精度，真正末门仍z₁∉Σ_(j≥2)Wz_j+pI。泛型非零及Γ/P°单位不能代此模p像。
 
 R1374同一原source CM整零截面、c₁^(p+1)=A₁⁻²及θ=3A₁⁶∈Fp×给全整盘轮廓H̄=C_CM(Lλ−L0)，λ³=θw；完整尺度/精度见[原文](results/R1374-original-source-CM-phase-and-complete-disc-profile.md)/本次前态。原I/pI向量为ε_pol ε∞⁻¹ C_CM Lλ(η𝕍−ξ𝕌)，L0由整yx₀−x₀y杀掉，未假I/pI嵌入R/p。须各λ≠0指定值非零及[z₁]非零；允许各盘不同真饱和行。共同根与更强末列门仍开，inactive与κ-socle全保。
 

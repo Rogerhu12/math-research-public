@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原单位扭的每个p位深同源滤过与首个全局类（已证明）**：[R1383](results/R1383-original-unit-twist-deep-local-isogeny-filtration.md)：同一c1差Z在T每个p位（含f2）通过末p−2层；真核逐级εω^m，野好域唯一深指数下降与prime-to-p res-cor保原箭头。实际好基读数≥1+(1/2−k)/(p−1)，k≤p−2；最后一层不外推。任已付前m−1次全球提升的下一非零κ_m给Cl(Hζp)/p的εω^m商且所有p位完全分裂。m2的Kummer根为εω⁻¹全单位两维；固定K₂只消其根的理想类，绝不消εω²扩张类。ordinary/S类群差的Δ平凡型已付；仍无单位同时局部化单射。
+
 - **原Ψ的完整非对角等值盖、差点多项式及真实标记带权迹（已证明）**：[R1382](results/R1382-original-off-diagonal-zeta-cover-and-marked-weighted-trace.md)：原Ψ(P₁)=Ψ(P₂)的整个非对角归一化为D:y²=Λ=16Norm_[2]Ψ(W)，P₁−P₂=Frob(W)，弦斜率−Ψ(W)给反解。D几何不可约、属m，两个∞在Fp(√δ)分裂，投影均以m阶到O；ω_P₂=−δω_W/y。原共值x=V y A(U)，degA=m²−1，2D_*A′+D_*′A=−δ²，D_*=(U³+v²)Λ平方自由。真实F_Q(P₂)/F_Q(P₁)=F_Q(W)^p[Ψ(W+Q)/Ψ(W−Q)]^((p+1)/2)，两标记p+1及其余2(p−2)简单零极全保。带y^p的同一迹给原首读数−2δe、e0时第四−8δ³K₄，完整e项亦保。二重传递/简单差点不代两读数非零。
 
 - **同指标c1真扭Jacobians的两独立线及准确末同源像（已证明）**：[R1381](results/R1381-original-unit-scalar-twisted-hyperelliptic-rank-and-descent.md)：同指标原c1使T₀=Q(a)上的真扭C*:−dz²=1+a³t^p有固定P₀与原[p]Q所生P₁。选d位唯一约化二挠的原Q，两点归同Weierstrass点；两正则微分的log行列式除实际y₁²−y₀²后首项−1/(3p)单位，完整高项严格正深，故两反不变类Z₀/Z₁在J*(T₀)独立。原K_p半线性迹配对给rank J*(T₀K_p)≥2(p−1)，中心化子排整个几何E₀因子。末φ=q∨的全部点连接由f=(y−1)/(y+1)读取，所有闭点范数在每个有限位均为p虚单位，反不变固定单位格恰1维且Z₀张满；Z₁−Z₀真在φA(T₀)，Z₀不在。仅末像准确，不宣总Selmer或rank上界；c1未排。
