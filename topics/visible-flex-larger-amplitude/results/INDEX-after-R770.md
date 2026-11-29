@@ -502,3 +502,7 @@
 ## R852：真实软卷肩的非线性初起与有限曲率转移
 
 [完整证明](R852-a-nonlinear-startup-law-and-finite-curvature-transfer-on-the-real-curved-roll.md)：原R846正帽真曲口跨e=1e−6软层的弱Codazzi通量与点态Gauss给A≤18e(ρ/3)^(1/3)W^(4/3)，禁按振幅A的Lipschitz初起但不禁用户强空间C²时间连续（原钟仅迫W≳t^(9/8)）。另若指定r=.1821主曲率预算，末相超过38%真角长必须把径向曲率从−1/.205抬至>−7.5e−6且角曲率>1.42；是同原g的真实有限转移，不是无解结论。C²情形的分布Codazzi及真实侧通量一并付，禁止拿振幅参数代替用户允许的物理时间。
+
+## R854：加宽闭布局的两核、异lip与完整横圈法弦
+
+[完整证明](R854-a-wider-closed-layout-pays-both-cores-cross-lip-and-complete-meridian-chords.md)：新H=.47/L=.82/r=.143输入，原宽包β/β′/β″联合估计使两真含边界核心的并集reach>.1432；整初D<4.74、整像held>.9587/握≥1不降目标。保半转序的全词付全部外–内lip、远径向核–lip及明确远经度全对；曲率预约基场的小固定正yaw付完整真实横圈任意正常弦且全相嵌入。近对角全II/中角异ψ法球和两余Gram仍欠。真实primitive及所有半径/经度域均计入，基场小yaw存在邻域不当任意词的数值范围。

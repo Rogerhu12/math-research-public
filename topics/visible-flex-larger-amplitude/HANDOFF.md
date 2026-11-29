@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29 03:23:02 UTC因02:30终端实际断连/恢复超时按§8从真实main `98b6674d804c3658658ca588dcc117be50b62e7f`整合，双README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变。最后真实终端pull为02:28:25至af8b935af5e166ce95ab54c706b2831740cf0173，末CLI推40070c25454cca26c372b4b88edb95a640784f21。API读取不冒pull；每小时实际同步义务保留、终端可用即恢复。新README仅阅差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-29 03:25:10 UTC因02:30终端实际断连/恢复超时按§8从真实main `07ca896dcc618bbf3f12206f8a0507feab957f24`整合，双README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变。最后真实终端pull为02:28:25至af8b935af5e166ce95ab54c706b2831740cf0173，末CLI推40070c25454cca26c372b4b88edb95a640784f21。API读取不冒pull；每小时实际同步义务保留、终端可用即恢复。新README仅阅差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -13,7 +13,7 @@ root于2026-11-29 03:23:02 UTC因02:30终端实际断连/恢复超时按§8从�
 [续索引](results/INDEX-after-R770.md)与[本次整理前完整H](https://github.com/Rogerhu12/math-research-public/blob/e3023ff4ae2b43930acfe972f8552194b1e8f08b/topics/visible-flex-larger-amplitude/HANDOFF.md)保全部既证/源参/预算/终态/分责；不重做。
 
 - **闭双核主线。** R834原环带精确三Gram/周期/厚度与宏观已付，真rim自身非全等。R840反射/竖移非刚lip闭体付宏观/全E3，反射零词长度已排。R843竖移闭场精确横度量/整圈长/带面积；R844单静态cell度量换算真，R847两lip整crest/内部正宽三Gram条带已付。R848真正K带+C²散度唯一延拓排L≤.929共享开放screw-buffer的精确外lip，不排1e−6，原80继续。
-- **R849/R851新全域输入。** 真正双lip三维切向锥+正弧长密度具有全局唯一三向端矩根；固定物理l、真端/两jet及全周期/时间词均保。整初D<4.68、全最终像held>.9587（>.2048D）、开握径≥1（>.2136D）自动同场成立，不用小词根域。R849计原卷积归一与两真P；R851另有真实非平面嵌入基场及|Fll|≤1/.142的开子类，四真rim保时全E3。**余两Gram/混向主曲率/全非局部reach仍欠；[83全源](notes/2026-11-29-run83-global-positive-density-and-two-remaining-physical-gram-rows.md)21输入/原18stage/三冻结17/33/65/三69相7网；真物理l变分和transpose，实际run待返。**
+- **R849/R851新全域输入。** 真正双lip三维切向锥+正弧长密度具有全局唯一三向端矩根；固定物理l、真端/两jet及全周期/时间词均保。整初D<4.68、全最终像held>.9587（>.2048D）、开握径≥1（>.2136D）自动同场成立，不用小词根域。R849计原卷积归一与两真P；R851另有真实非平面嵌入基场及|Fll|≤1/.142的开子类，四真rim保时全E3。**余两Gram/混向主曲率/全非局部reach仍欠；[83全源](notes/2026-11-29-run83-global-positive-density-and-two-remaining-physical-gram-rows.md)21输入/原18stage/三冻结17/33/65/三69相7网；真物理l变分和transpose，run46220041059/1 job141212455910/PID2752已实起。**
 - **原闭体计算。** [77源](notes/2026-11-29-run77-two-full-closed-cores-and-nonrigid-spatial-lips.md)源40070c2/run46215990480/1 job141200136961/PID2694，11输入18stage/三三级69相7网原末续。[80源](notes/2026-11-29-run80-one-static-cell-two-true-lips-and-whole-torus.md)14输入/18/三冻结17/33/65/三69相7网；run46217382329/1 job141204445403/PID2732。[82源](notes/2026-11-29-run82-entire-periodic-time-dependent-lips-with-one-true-initial-metric.md)17输入同预算，释放lip缓冲区但核心握固定；run46219235403/1 job141210052157/PID2893，前三阶段实返、两余Gram仍大。各运行独立不换输入。
 - **四肩与新压缩输入。** R829–833原plain宏观/预载小相开带保；R835/837仅指定场障碍。R838真长/端位/切向，R842全四肩端帧/二jet高κ带已付且积分a1b6c7f勘正。R845原g*全0.. .9同一四肩/帽走廊带界场付握1.28/held>1.26/整D<6.067/全E3/两侧法球r=.1821；边界conormal与整角闭面未付。R846换新真初g，平台全四肩压缩端距>.89→<.65且全相>.596，帽走廊/全端头r=.201、握1.28/held>1.25/全E3；非平台肩与全闭周期欠。[81源](notes/2026-11-29-run81-new-compressing-caps-and-all-remaining-angular-sectors.md)33输入四分支60报告60整网/24真帽CK及端头；run46219087531/1 job141209612203主管2584/worker2608–2611。粗层真帽CK均返，整场Gram/空间周期仍大，细层继续。各域不拼同解。
 - **完整预载域。** [78源](notes/2026-11-29-run78-full-radial-gauss-codazzi-and-true-cap-boundaries.md)30输入四分支60报告60网/13–49相，全帽CK/双SE3/六jet/角周期；run46216698593/1 job141202335668/worker2662–2665。73旧46210785423两plain异常/原栈未刊、两prebent续；新740bde7/run46212994496四族38输入60/60完整预算续。68/70原强Gauss/Codazzi/双period各四分支60/60；59/62原18stage18transfer三末，63/64原零/后缀续。
@@ -22,6 +22,8 @@ root于2026-11-29 03:23:02 UTC因02:30终端实际断连/恢复超时按§8从�
 R850在原R846同场加两整真帽disk/全.006平唇，任意帽高与整腰/全端头各有向正常球r=.1821；真四曲肩/两中央非平台与其全对仍欠。
 
 R852真软层弱Codazzi/Gauss迫W≳A^(3/4)，只排按幅值Lipschitz、不排C²时间连续；若r=.1821末相>38%真角段须径κ>−7.5e−6且角κ>1.42，81全域未排。
+
+R854另换H=.47/L=.82/r=.143，双真核心并集reach>.1432，D<4.74/held>.9587/握≥1；全外–内lip与远径/远角对已付。小正yaw基场所有同ψ整横圈正常弦付，近角全II/其余异ψ与两Gram仍欠；84正做完整新输入，不换83。
 
 ## 真实终态与原责任
 

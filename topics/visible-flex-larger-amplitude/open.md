@@ -114,4 +114,6 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 
 [R852](results/R852-a-nonlinear-startup-law-and-finite-curvature-transfer-on-the-real-curved-roll.md)：原R846正帽真曲口跨e=1e−6软层的弱Codazzi通量与点态Gauss给A≤18e(ρ/3)^(1/3)W^(4/3)，禁按振幅A的Lipschitz初起但不禁用户强空间C²时间连续（原钟仅迫W≳t^(9/8)）。另若指定r=.1821主曲率预算，末相超过38%真角长必须把径向曲率从−1/.205抬至>−7.5e−6且角曲率>1.42；是同原g的真实有限转移，不是无解结论。
 
+[R854](results/R854-a-wider-closed-layout-pays-both-cores-cross-lip-and-complete-meridian-chords.md)：新H=.47/L=.82/r=.143输入，原宽包β/β′/β″联合估计使两真含边界核心的并集reach>.1432；整初D<4.74、整像held>.9587/握≥1不降目标。保半转序的全词付全部外–内lip、远径向核–lip及明确远经度全对；曲率预约基场的小固定正yaw付完整真实横圈任意正常弦且全相嵌入。近对角全II/中角异ψ法球和两余Gram仍欠。原83与宽layout各用自身真实初g，不能合并指标。
+
 全部几何比例、一个固定g、全域1e−6与同输入空间/频率/时间精化须在同一个闭场上同时成立；未做到即接着真实欠项。 根§15保完整源参/run/整身份及必要结论，raw留runner。
