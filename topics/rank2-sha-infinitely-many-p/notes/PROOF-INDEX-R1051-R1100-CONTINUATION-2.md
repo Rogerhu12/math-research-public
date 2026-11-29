@@ -193,3 +193,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1078 §49：同一反射素的真实升层惯性及跨曲线杯
 
 **已证明。** 同一反射辅助素上，带符号升层的首个实际惯性层深t满足1≤t≤vϖ(p)，并非默认原p²层。真实CM标号给(ad V₋)off≅Hom(V₊,V₀)off；已付秩零X降出的原类与该首差杯在ℓ处非零，但其新增ℓ边界尚不在旧H²。 [完整证明](../results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。
+
+### R1078 §50：一次整 Bockstein 返回原坏素集合
+
+**已证明。** 对同一实际杯，闭点整H¹恰Z/p；乘一次p经真实Bockstein/Gysin返回旧H²/p。可在保秩零读数的同一Chebotarev素上同时检测原Mordell严格线，故返回类有非零自由部分。该p成本与紧支撑配对已付，不能据单个非零自由方向推出旧H²秩上界。 [完整证明](../results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。

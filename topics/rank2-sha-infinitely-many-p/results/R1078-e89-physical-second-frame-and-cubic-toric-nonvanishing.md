@@ -403,3 +403,29 @@ $$
 带符号的 Ribet 定理见 Dieulefait–Soto, *Raising the level at your favorite prime*, Theorem 1.8；高阶惯性与 CM 范围见 Dieulefait–Taixés i Ventosa, *Congruences between modular forms and lowering the level mod $\ell^n$*, JTNB 21 (2009), 109–118, Theorem 2 and Corollaries 3–4。BD 的本地条件见 Bertolini–Darmon, *Iwasawa’s main conjecture for elliptic curves over anticyclotomic $\mathbf Z_p$-extensions*, §2 及 Theorems 4.1–4.2。
 
 原始来源：[Dieulefait–Soto, Raising the level at your favorite prime, Thm. 1.8](https://arxiv.org/pdf/1805.10937)；[Dieulefait–Taixés i Ventosa, JTNB 21 (2009), Thm. 2、Cor. 3–4](https://www.numdam.org/article/JTNB_2009__21_1_109_0.pdf)；[Bertolini–Darmon, 2005, §2、Thms. 4.1–4.2](https://www.math.mcgill.ca/darmon/pub/Articles/Research/27.Main-conjecture/pub27.pdf)。这里的剩余不可约性、下层最小性和唯一同余伙伴已在应用前逐一核对；辅助素为反射 Kolyvagin 素，未借用另一种 admissible 素的局部维数。
+
+## 50. 一次整 Bockstein 返回原坏素集合
+
+
+令 $\Sigma$ 包含 $p,\infty$ 及三条固定曲线的坏素，$\ell\notin\Sigma$。取 $T=T_pE_0$、$W=T(-1)$、$\bar T=T/p$。在 $\mathbf Q_\ell$ 的算术 Frobenius 满足 $F^2=-\ell$，令 $s=\sqrt{-\ell}\in1+p\mathbf Z_p$。因 $p>2$，$T$ 是 $F=s,-s$ 两条整本征线的直和。$W$ 上 $F$ 要除以 $\ell$，相应本征值为 $-s^{-1},s^{-1}$。因此
+$$
+ H^0(\kappa(\ell),W)=0,\quad
+ H^1(\kappa(\ell),W)=\mathbf Z/p,\quad
+ \delta_\ell:H^0(\kappa(\ell),\bar W)\xrightarrow{\sim}H^1(\kappa(\ell),W)[p].
+ \tag{BC7}
+$$
+最后的局部系数正合列边映射在负 $F$ 线上是 $(s^{-1}-1)/p$。在 §44 的 $-\ell=1+p\bmod p^2$ 射线上，这个数为 $-1/2\bmod p$。系数模 $p$ 的 $H^1(\kappa(\ell),W)\to H^1(\kappa(\ell),\bar W)$ 也是同构。
+
+记 $A=H^2(G_{\mathbf Q,\Sigma},T)$、$B=H^2(G_{\mathbf Q,\Sigma\cup\{\ell\}},T)$。定位三角及 (BC7) 给短正合列 $0\to A\to B\to H^1(\kappa(\ell),W)\to0$。这里有限 $p$ 系数的全局上同调维数至多二，整系数取逆极限时有限群满足 Mittag–Leffler，故没有 $H^3$ 尾项。于是 $B/pB=H^2(G_{\mathbf Q,\Sigma\cup\{\ell\}},\bar T)$；$A/pA$ 同理。用 $\mathbf F_p$ 线性系数迹保 (BC6) 的非零惯性单位，记其模 $p$ 全域杯为 $\bar y_\ell$，取任一整升 $y_\ell\in B$。记系数约化为 $\mathrm{red}_\ell:H^1(\kappa(\ell),W)\to H^1(\kappa(\ell),\bar W)$。整局部边界是 $r_\ell=\mathrm{red}_\ell^{-1}\partial_\ell(\bar y_\ell)$，是 (BC6) 的非零剩余的唯一整升。因为 $p r_\ell=0$，整 $p y_\ell\in A$。更换整升只使此值改变 $p^2B\subseteq pA$；一般地，具有同一整局部边界的两个整类的 $p$ 倍之差也在 $pA$。因此它定义一个原坏集的真首格
+$$
+  b_\ell=p y_\ell\bmod pA
+   =\pm i_{\ell,*}(\delta_\ell^{-1}r_\ell)\in A/pA.
+ \tag{BC8}
+$$
+式中固定一种定位三角的边映射号即可固定整体正负；非退化性与该选择无关。等式由在 $0\to T\xrightarrow pT\to\bar T\to0$ 的两套定位长列取边得到：先在上层提升 $r_\ell$ 再乘 $p$ 与先在闭点取 Bockstein 逆、再从闭点 Gysin 回旧 $H^2$ 相同至三角符号。也可取闭点零次余链 $w$ 满足 $d w=p\,r_\ell$；将其提升到定位锥以修正 $p y_\ell$，模 $p$ 只剩 $w\bmod p$ 的 Gysin。
+
+这个旧格可以在同一类辅助素中严格非零。令 $P,Q$ 为原两独立有理点，排其在饱和格的固定指数素因子。$p$ 普通非异常，$E_0(\mathbf Q_p)^\wedge_p$ 是秩一无挠格。以适于此格的物理对数为尺度，将 $\log_p(Q)P-\log_p(P)Q$ 在 $\mathbf Z_pP+\mathbf Z_pQ$ 中归一至原始元 $x$。非挠点的局部对数不为零，两点全局独立，所以此元确有非零模 $p$ Kummer 类。在 $p$ 它严格局部零，在每个固定旧坏素的 $p$ 完备群对所有充分大 $p$ 为零；实位用 Tate 修正且 $p$ 为奇。故 $x$ 有 $H^1_c(\mathbf Z[1/\Sigma],T)$ 整提升 $x_c$。这里经 Weil 配对认 $T=T^*(1)$。
+
+在选择 (AZ4)、(BA3) 的反射素时，亦可要求 $\mathrm{res}_\ell x(\mathrm{Fr}_\ell)\ne0\bmod p$。写 $\bar x=aP+bQ\bmod p$，它来自一个实际整 Mordell 点。原两点在 $E(K)$ 张开的饱和 $\mathcal O_K$-格中也仅有固定指数：$E(K)$ 中的 $\mathcal O_K$ 关系与共轭相减，由两点的有理无关性可得所有系数为零。$p$ 充分大时，$\bar x$ 在两个轴分量均非零。$M_1$ 的素于 $p$ 次数、$M_2/M_1$ 的两个 CM 主单位及其剩余角说明这两个 Kummer 平移在所需合成域仍然可变，正如 (BA3)。它们的 $E[2]$ 立方角为平凡，而秩零 $X$ 的线带非平凡立方角，故可互相独立选择。原 $P$ 和 $\bar x$ 若在模 $p$ 成比例，两项非零条件相同；若不成比例，固定的若干非零线性（或取 $P/p$ 半点的仿射）条件只须同时避开有限条真超平面。研究 $p$ 充分大时可保持 (AZ4)、(BA3) 的旧选择。对 $\bar x$，反射平方在剩余不分歧正线上取值为两倍；故这确是同一 $\mathbf Q_\ell$ 的正线。Chebotarev 给无穷这样的 $\ell$。
+
+紧支撑 Artin–Verdier 对偶对 Gysin 的投影公式，将 $\langle b_\ell,\bar x_c\rangle$ 化为 $\langle\delta_\ell^{-1}r_\ell,\mathrm{res}_\ell\bar x(\mathrm{Fr}_\ell)\rangle$。这里 $\bar W^{F=1}$ 是 $\bar T$ 的负线加上 $(-1)$ 扭，$\bar T/(F-1)$ 是正线；两条线在真 Weil 交错配对下正相配。因此该标量非零，且 $\langle p y_\ell,x_c\rangle$ 是 $\mathbf Z_p$ 单位。这样返回旧坏集的元素确有非零自由部分，而单个未经 $p$ 的 (BC6) 没有旧坏集原像。原秩二已经允许旧 $H^2$ 有一个这样的方向。这个结果逐一标明了 $\ell$ 阶成本及真实秩零来源，但没有推出旧 $H^2$ 的秩上界。
