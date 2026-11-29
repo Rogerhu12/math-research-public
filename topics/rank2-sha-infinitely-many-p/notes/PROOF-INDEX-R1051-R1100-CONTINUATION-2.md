@@ -296,3 +296,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1080 全旧类同位消去已证明**：用中心 $-I$ 在余循环核与系数一阶核上的相反作用，构造同一惰性 $q$，使整个固定 $H^1(G_{K,S},V)$ 在 $q$ 为零，同时 $F_q^2-1=pA$ 且 $A$ 可逆。随后任意原底类的唯一除 $p$ 提升仍被这个 $q$ 控制，故真实单位增广面保留本位 $b_q(\tau)=\varepsilon A^{-1}y$。 [完整证明](../results/R1080-one-inert-prime-kills-the-whole-old-cohomology.md)。
+
+
+**R1080 单位 $q$ 面条件桥已证明**：保留 $\operatorname{aug}_q Z_{qS}=Z_S^0$ 的真实无乘子面；原坏只迫双导数的 $c$ 奇部为零，末层用 $A+cA$ 及实际余边界下降。先在原 $T/p^2$ 取局部式，再只在 $V$ 共轭搬运，仍得真实 $y\ne0\Rightarrow\Sha[p^\infty]=0$。 [完整证明](../results/R1080-unit-q-face-and-final-even-descent.md)。
