@@ -435,3 +435,5 @@
 - **R975** — [两条度量等式在固定输入上非线性闭合](R975-two-metric-rows-close-nonlinearly-on-the-whole-ruled-band-with-both-rims-fixed.md)：真整period/双rim逆与有限Sobolev收敛；uu、su精确，ss仍Oε5，未付宏观全g。
 
 - **R976** — [全弯两侧与双端真实frame的任意有限度量阶](R976-a-two-sided-equatorial-strip-across-the-entire-bend-with-both-end-frames-to-all-finite-metric-orders.md)：全x真正宽二维带、退化radial逆和6实height jets；只有预选有限m与初相，右水平费用仍正。
+
+- **R977** — [真全圈超曲方程与三实位置控制](R977-a-single-hyperbolic-normal-map-equation-and-three-terminal-position-controls-on-the-whole-periodic-cylinder.md)：三Gram精确coframe、3周期exact；torsion Oε3待解，不是全闭placement。

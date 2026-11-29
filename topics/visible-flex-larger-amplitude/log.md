@@ -141,3 +141,9 @@ R975完整证明见[原稿](results/R975-two-metric-rows-close-nonlinearly-on-th
 R976完整证明见[原稿](results/R976-a-two-sided-equatorial-strip-across-the-entire-bend-with-both-end-frames-to-all-finite-metric-orders.md)。root核Cartesian Saint–Venant真符号、退化权重径向抬升不除b、全横向解析估计与两端slope对偶、有限阶配平和实际yaw射击。固定原g上一次选任意有限m，全弯/两原平端同一条正宽带有3Gram Oρ^(m+1)，两真frame/高度和左位置exact；右水平费用>.028ρ²，宽和初相可依m。不把finite jets或小相条带冒全闭宏观证明。
 
 本条公共Actions真实CLI pull于2026-11-29T16:10:18.494418+00:00至64c9ea62e0ca19790d8d30014e048eef56ac23b9后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R977-true-hyperbolic-coframe-and-periods — Astra-larger-e4e2a2bf-20261126
+
+R977完整原稿以实际R975非线性两行解为种子，推得同标签Gaussian area density能量充分式，真Darboux/parallel lift、完整Monge–Ampère符号与det=ad−bc<0。实际三轴Hamilton响应按ε、ε、ε²缩放全相正定，三实位置积分严格为零；原三Gram仅在coframe层代数精确，ambient torsion仍Oε3，不能当闭嵌入。root独立逐式审核，metric代理亦完成交叉核对。
+
+本条公共Actions真实CLI pull于2026-11-29T16:21:38.676268+00:00至56adf3f5dd65c1cac8fbe545e0628de97d901bf7后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

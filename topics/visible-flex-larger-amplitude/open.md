@@ -113,7 +113,7 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 
 ## 8. R955–974 后的当前完整问题
 
-所有新原稿与逐项局限见[最新索引](results/INDEX-after-R874.md)。完整闭torus路线已付真四矩、whole ruling与closed-characteristic范围、正闭donor及镜像全三阶；R963/965/967/969的实际common逆与station reserve、两端真实primitive相容，不再重做这些结论。R973在同一冻结初gε上使全部四阶系数严格零、全相三GramOε5，正连通光学区和全E3像不同亦付。继续支付固定正ε剩余非线性纵向/全Gram、统一强C2收敛和同输入真实精化；ε趋0不是固定输入精化，定性正reach或cε held不代三个规范比例。
+所有新原稿与逐项局限见[最新索引](results/INDEX-after-R874.md)。R957/959/961真四矩/whole ruling/闭donor与R963/965/967/969实际common逆和station reserve均已付，不重做。R973同固定初gε上全四阶严格零、全相三GramOε5；R975真双rim/全period有限正则逆已让uu、su在固定正ε非线性精确，纵向仍Oε5。R977全负K圆柱给真保面积Gauss map/平行lift的全三Gram精确coframe、剩一条strictly hyperbolic标量及三Cartesian周期；三周期已严格消，torsion尚Oε3，未是位置场。继续消此真实全圈方程并付同输入精化、宏观三比例；ε趋0不是冻结输入的精化。
 
 非旋转球面路线：R960原末底面由R964强迫法曲率>62，已换R966椭圆支撑。R968同一个闭比较全t reach>.05/D0<1.50/held>.300/开握>.42，原底面加固定正宽完整S1带严格全g；R970排其单一刚冠延遍整翼。R972真正非刚equator、实际完整周期端平柱和跨K=0两入口已有精确g，右横移费用>.028ρ²不能另改刚体掩盖；继续付中弯全部二维域、真实端角、宏观和全法管，局部/有限阶与全域分清。
 
