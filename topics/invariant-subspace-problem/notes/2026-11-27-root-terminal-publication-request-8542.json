@@ -1,14 +1,14 @@
 {
-  "message": "ISP: recover degree-four zero-moment weights by ordinary interpolation and transport the full cubic",
-  "parentCommit": "d2c25514bd690f178b436c5fa1b81feaea9a8ff2",
+  "message": "ISP: exclude the full zero edge-mean boundary of the remaining degree-two component",
+  "parentCommit": "e7c0fc262285dfeea280707abddbd6e94b032234",
   "rulesGitBlobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
   },
   "allowedPaths": [
-    "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-zero-moment-original-interpolation-and-cubic.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-zero-degree-four-original-interpolation-3350-8542.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-zero-degree-four-original-interpolation-3350-8542.md",
+    "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-edge-mean-L-nonzero.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-zero-degree-two-edge-L-unit-3355-8542.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-zero-degree-two-edge-L-unit-3355-8542.md",
     "topics/invariant-subspace-problem/HANDOFF.md",
     "topics/invariant-subspace-problem/open.md",
     "topics/invariant-subspace-problem/results.md",
