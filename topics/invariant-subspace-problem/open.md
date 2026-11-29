@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-triple-half-3570-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Theta-3575-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/全部冻尾保档；a=h0/tunit的r/J_B、整q/A1、真mean首一s²/2×6已付。新[NV两头交集含二重层整闭](results/R150-appendix-unit211-h-zero-a-zero-original-NV-two-linear-heads-common-zero-exclusion.md)给(H1,H2)=1，H1=k+2−2λ、H2=k−1+κw；NV常数及PB/NB付z²，E1/EC单位返还。不是积unit，两单头及全a0仍保；续完整原PN/物理。
+W旧闭支/全部冻尾保档；a=h0/tunit的r/J、q/A1恢复及真mean首一s²/2×6保。新[Θ_B完整原单位](results/R150-appendix-unit211-h-zero-a-zero-complete-means-original-Theta-unit.md)不用NV头条件：Θ0上q付κ/s，E1+cEC给κ(1+2c)=1；PB/Θ的二次Q、一次L保未知D零面，显示纯权R/Xlin与E0/EC普通来源返s²0，再原q²unit返1。Θ现unit；(2X+t)及U尚未付，保共同整零面。3545两NV头交集闭仍正确，整a0与其它PN/物理继续。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 

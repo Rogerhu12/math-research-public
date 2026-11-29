@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜已证明：unit211整个a=h=0、t单位原图上的Θ_B为单位。** [完整PB/NB及四真mean返回](results/R150-appendix-unit211-h-zero-a-zero-complete-means-original-Theta-unit.md)：Θ0先由原q付款κ/s，E1+cEC给κ(1+2c)=1；ρ=−1/c下原Θ/PB给显示二次Q/一次L及精确长除，两个普通身份付纯权R/Xlin而不倒未知D。完整E0−cκEC和J分解返s²0，再用原q=κs的单位矛盾合成1。全过程保同点、厚度、全部ρ根且无需NV头额外零条件；不支付2X+t/U全图单位，无数学执行。
+
 - **2026-11-29｜已证明：四邻三半权整面为空，中心三次不能为三条直线。** [三半权与中心三次分类](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-triple-half-weight-and-three-line-central-cubic-exclusion.md)：(-1/2,1/2,1/2,1/2)原P精确三因子，新的Ew单位身份付三对因子值互素，原自极二阶/六系数递推/真实列左逆返全厚度单位，含所有置换及m0/非0。一般非零权中心三次的几何奇点准确对应half-partitions，Hessian限制秩2；三线只有该型或3565全1/4型，故皆闭。一般双半权/双等权及line+conic等不提前删；无数学执行。
 
 - **2026-11-29｜已证明：零点四邻、四个活动权全1/4的整个物理面为空。** [原五次接触排除](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-quarter-weight-original-cubic-contact-exclusion.md)：准确P=3L1L2L3/64，三条Ew普通身份付L_i(U)两两互素；原最高product给精确CRT，真实自极式在w至少二阶。每分量其它两factor常数unit，原十六最高系数的前六系数递推迫一个五次polar全系数零，原活动列rank左逆返1。涵盖所有活动图、m0及m≠0、∞和非约化厚度；不是仅路径面，无数学执行。
