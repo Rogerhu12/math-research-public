@@ -83,3 +83,7 @@
 ### R1077§1：固定E63的两个秩方向、完整导子和全部七处父盘
 
 两处二下降手证rank≥2；完整导子252的四本原角色、六次周期及3888父标的真实首矩已付，有权父平移尚须原坏桥。 [同编号全文](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。
+
+### R1077§2：E63的usual全Selmer、真实六BU行与当地整源
+
+原root number/通常Selmer奇偶、JLK行列式、253平滑及完整Tate/CM相位给六个截断BU行和两原角的当地I^(s−1)；不加强为全域I幂H¹。 [同编号全文](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。
