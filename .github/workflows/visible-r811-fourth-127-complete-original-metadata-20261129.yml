@@ -1,0 +1,54 @@
+name: Receive the fourth complete R811 native checkpoint and exact unpaid operation
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/visible-r811-fourth-127-complete-original-metadata-20261129.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: r811-127-fourth-complete-native-metadata
+  cancel-in-progress: false
+jobs:
+  receive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/scripts/r850_read_second_complete_native_archive_and_costs.py
+            /topics/visible-flex-new-mechanism/scripts/r811_r850_read_fourth_complete_native_frontier.py
+            /topics/visible-flex-new-mechanism/computations/request-r811-third-complete-material-column-resume-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r811-112-third-complete-material-checkpoint-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r811-actual127-complete-third-material-return-20261129.json
+      - name: Verify the actual request and read the whole native directory and every JSON or JSONL member
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          sha256sum --strict --check - <<'PINS'
+          6fcf6c8f2a10c5e7eb9fa608e8ecb36352182b81be88dfdc903e2eeff2237f96  topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+          87ddf5681af57875a05e10df006f0c1d5fbb10a40280d8d7a9b0029f0220b3a8  topics/visible-flex-new-mechanism/scripts/r850_read_second_complete_native_archive_and_costs.py
+          9574797902f6db53d238d979f9fa9604a73125071fcd1bc0b9c45b0a468a9e03  topics/visible-flex-new-mechanism/scripts/r811_r850_read_fourth_complete_native_frontier.py
+          49966c5f9ff8955f1b92b87bcc6872886200c6399caae4ffb17ff504a075125b  topics/visible-flex-new-mechanism/computations/request-r811-third-complete-material-column-resume-20261129.json
+          5c67aef7161f4f4aca2d67d81aeb7f9830dc12de9c75520e2fb8761b2248b562  topics/visible-flex-new-mechanism/computations/r811-112-third-complete-material-checkpoint-20261129.json
+          bd3a5d73d62650ec7451563aad98898c1fa41849e64c2bc52b2bdd0dd726e033  topics/visible-flex-new-mechanism/computations/r811-actual127-complete-third-material-return-20261129.json
+          PINS
+          python topics/visible-flex-new-mechanism/scripts/r811_r850_read_fourth_complete_native_frontier.py --case r811 --out "$RUNNER_TEMP/r811-127-fourth-metadata"
+      - name: Preserve the real checkpoint documents, prior receipts, all fees and directory
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: visible-r811-127-fourth-complete-native-metadata-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/r811-127-fourth-metadata/
+          retention-days: 30
+          if-no-files-found: warn
