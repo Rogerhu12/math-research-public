@@ -151,3 +151,7 @@
 ## R903 — 非平行中央的真正浅肩全长解与两项物理障碍
 
 [完整证明](R903-nonlinear-R899-shear-through-the-whole-shallow-shoulder-and-two-physical-obstructions.md)13954B/Git63b791e8099ba478654509cc91237f48323cac14。真实S_u=−M/ℓ、V=ℓSξ系统保非零mixed；Γ256和解析宽2−.018u给两侧真实K的完整U21.3解，重建物理场并以真实C²退化/双速保护锥证明唯一。u14角法曲率>.65，D0>60.74需<.549故任意帽均违厚度；真实中经线至U轴高>27.95，定帽15.30而剩材长<3.269，另排这两帽精确闭合。未解外quarter，不给1e−6误差稳定结论。106源/原预算保持prepared而未启，新真g/整帽继续。
+
+## Run102 — 两个原实体的真实 Cartesian 内部改形
+
+[全交付](../computations/run102-physical-cartesian-response-tori-delivery.json)64575B/Git57c8d72c7f642daae23a995d51f93c1e3cbc2ec6，58科学和全保留/共享源、固定参数、workflow与61066B请求一同发布。真实三Cartesian分量C²紧支撑，时间因子固定F0；五响应的物理JVP/VJP、有限奇异值/法应力对照及全部真实Gram/II/法流/端域同场测。原两实体各18stage、3固定场17/33/65及独立1/1.5/2、207相21整网，共36/414/42，不删原科学。阶段各诊断独立返回，None显式守卫；不足不挡真实场测量。实际run/PID待返回，有限响应不代连续右逆。
