@@ -7,12 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 185ed496fa05862351aaba7411ec152c9a067b73（2026-11-29T17:32:51.950289+00:00，本地终端真实pull --rebase成功，两README无差异）。
-- **远端头/规则读取：** fc39417ccc7f9a8419e5f9f23c4b2c7e563e4ce6（2026-11-29 17:41:30 UTC；集成读两README未变，非实际git pull）。
+- **最近实际 pull / 已读规则提交：** f835ec0480fd9fad31d20691a231966cf96f858d（2026-11-29T17:44:27.785501+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE本会话进行中；17:30真部分克隆/pull、根规则和状态相符。旧失败回执保档，私库资料不入公库。
-- **执行环境：** 17:40终端再不可用；根规8小文本集成/CAS非强推。17:32最后真实公库pull，17:30私库pull保；旧失败/冻尾/题量审计与pull回执保档。
+- **执行环境：** 终端再次恢复，部分重克隆与原生pull/推送继续；工作盘满，新增暂稿只写自有临时目录。已刊源/旧失败冻尾及题量/pull回执保档，未重算数学。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-unique-half-edges-3755-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-true-dual-difference-3760-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -32,7 +31,7 @@
 - S0/Lt0全闭：615次QQ覆盖与全部退化面；9d0c真163.601秒/0，源/回执/旧失败保总定理与归档。
 - 一般LS保(Pf,Pt)非同时零、Δ0的Φ，四值二次/三一次、六投影/四Gram仅必要。自由f/t低NP/jet原身份已成、η余项全保；新9自由变量原N4三个ell缩放短式全返，6ms/359乘/9零差，无mean/W/Phi假设或逆。原失败保档。
 - Delta0/W对ell首项零整支(u=1/2,Q=2)已闭，W0可付u(Q+2)−2；W0整k=−1线已闭，末非约化域原D=0，可付k+1。原完整98/12次覆盖、整域返回及实测源3769e6d6/43393adf均在正文。
-- **W旧闭支/冻尾保。** a=h0整v0闭、vunit；新[全图真首一t³及27原列](results/R150-appendix-unit211-h-zero-a-zero-complete-simple-NP-means-global-monic-t-cubic-and-twenty-seven-original-columns.md)：完整PB/NB/EB/PC四首项显示返1，旧c/d/u/T分母，九原理想与三维环境双向。Hcal0另付K/L及非零纯权R、deg≤200，有限系数长≤2400；全图/物理仍开，无新执行。
+- **W旧闭支/冻尾保。** a=h0整v0闭；全图真首一t³/27列保。新[完整N/P/mean原权差二次](results/R150-appendix-unit211-h-zero-a-zero-full-simple-NP-mean-weighted-difference-quadratic-and-true-dual-trace.md)：共享Z全消，原Ψ替NCtarget双向，真谱常数不丢；与weighted dual trace/N1/三矩全接。Hcal0旧K/L、非零R及≤2400核心保；新头/全图/物理仍开，无执行。
 - **Q=1−u整个原图已闭，全局付u+Q−1。** 全QQ/模根/三整域返回、准确源和冻结失败保总证及归档。
 - **旧D≠0值图等权b=c全闭，仅该图付ell−u；W另付k+2/Q−2。** 824次覆盖及末m半QQ单位保总定理/归档，旧600秒门不重放。
 
