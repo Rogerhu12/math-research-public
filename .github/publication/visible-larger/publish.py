@@ -1199,9 +1199,9 @@ def audit_three_legacy_logs(repo,item,head,when):
     return {THREE_LEGACY_RECEIPT:data}
 
 
-THREE_LEGACY_PAGES = [["notes/2026-11-13-root-log-history-through-8ed411c73e21.md","59f13c5fa1b6d7a8cd54f55e93f6b66a50e0cb9c",1561,"06b2a8ed664e9cddff9bb3138e17861dfd892a8f","7c1af3f22ae865eb6d6545f939c63e873e525e456c7d74c391ccf40a0ba407a4"],["notes/2026-11-20-log-through-20261117.md","a5a6e83fe1cc1f6406beef89fa946a6b2f2ee76b",1520,"70dea849cd49d50dbc5fb978e4ab3c40093b9dbf","d20750535c9d34ea65cfdfd9505273dd52307a02bb74c1a47d1291c7dab6d9ca"],["notes/log-through-2026-11-14-pre-resume.md","6157d33b309552a9833475acfef430945a45d4ad",1653,"2cc04c03244fa06f43259efd9eff12de85d92985","d09d27f4219b32b708c9116332659c38cf569796bae989effbd9a758bd6920b4"]]
-THREE_LEGACY_BASE = {"path":"topics/visible-flex-larger-amplitude/notes/2026-11-29-three-early-archived-logs-current-reference-audit.json","git_blob_sha":"c449f3be7bb55f5fad11af5fb877db6d20a6d2f9","bytes":2947,"sha256":"7dad963f59122a08e2d98d96240a0d31a4872ab160890fb3c1fc61386c8d935b"}
-THREE_LEGACY_DELTA = TOPIC+"notes/2026-11-29-three-early-archived-log-navigation-delta.json"
+THREE_LEGACY_PAGES = [["open-checkpoint-before-request79-publication-2026-11-15.md","7e32ede95f89ad76cd2cd8a1edc93b6c4c00b651",1783,"79591d5ddfb2bab4b40a94b96d8e37638c9c99f2","7ae1bc083328e87f308856c2065230d9192e8a327ce0e94bd1629e028ee2f6cb"],["open-checkpoint-through-actual112-2026-11-15.md","bf58135277abf5ffc7c3acb9149547c99c41d41b",1750,"3c2858ed8f175698a8826617d870a768d2b6de48","68dd2a723bb253edf799e65b2665bd6352a8cb786d0c7ed74ef20f16008ceb25"],["open-checkpoint-through-request105-dispatch-2026-11-15.md","fb4f3bde04267c67fdc228d97301c0f2365aa2d3",1780,"e3b9d61ad6a2c4a688cd983d99f522ec33e9562e","d41e94ec1bad9f52af5b574a445b1316f856a3892f468c6ffc2304d763d25bbf"],["open-checkpoint-through-request126-2026-11-15.md","0eff8eab917bf46d71a80056d3df5ce5c361df2d",1753,"a5ac86facfb54c16876ff7881e2f0823eb888142","06fea7db6d192d3405901e0ecba9dd99abb56b4ae7d77d3d50f8ff9a9327574b"],["open-checkpoint-through-request134-2026-11-15.md","4c50aac3199621bc8eb377de92d19944878d84ee",1753,"b3d522504b41582db707a74005c6d09f6fda9f3b","e98383fa0e2f75bd828ed5c46608a571d526471c708a8d70e4199ff9c9b2eab1"],["open-checkpoint-through-request155-2026-11-15.md","2044b4d60015111f60debe16faaf8cfc714786f3",1753,"005edf0b70ac0143d624bfd1434c42939d1525c0","3c3a5c8083c128d163fa5e3dce3af3b2082e6709cb099a84e31cdc089b7cac97"],["open-checkpoint-through-request163-2026-11-15.md","c870a4d57998c8c532a48a5ba35ad70e5448b139",1753,"69c5fbdaae95aed0d0d89e6c45d5d458309885e7","be9784a5d85608637c337bdd881a9c0544573d5bbdb0e04799f7aceb0839346f"],["open-checkpoint-through-request34-2026-11-14.md","170a6072a59148e8e25fb03287df7323adaed05a",1750,"ac56954427b3784c10cf48b95a9f9afa827d3f83","baf8bd1dcf201860d19c09f8ace8dc5bdb3efa67ef18664430fa015cafac6f25"],["open-checkpoint-through-request49-2026-11-14.md","0308bbedd2e36d93f4765ee7acb6177c0d0a1911",1750,"8e166967dde3a8317e518d097f3b6212e36f3491","0706f0c139b2967aec0f9b154ae487fa10421bfa96a86e033b30d9eb6674890c"],["open-checkpoint-through-request67-2026-11-14.md","53e90bfec50338cefcc31f2b5b51b49b0bec6bd5",1750,"b3803dd660dcc17bbcc267ef46f42f915207f110","cd286df1abad195a87cf384c246c4f7832effc8e0ea047a5ed57d458e655452d"],["open-checkpoint-through-request92-2026-11-15.md","8820301ef2f204fe9e28014293c0cf799255694d",1750,"f46ae8212b8c3dd2bb1a7565d4a7238c3a2a243c","494b5dc078347c2839a20bd3b071dafb0046e8948425403dcf55ab6e51072aa6"],["open-checkpoint-through-request97-2026-11-15.md","815d973f1aec65619762a6842ae9580c80d9e017",1750,"fe2d1abc5f63331a435baf65e70d968090d374e6","461c7f91fbcda2baeb8d5ee37bead69180190254e10e22509879ea1b6eac087c"]]
+THREE_LEGACY_BASE = {"path":"topics/visible-flex-larger-amplitude/notes/2026-11-29-twelve-historical-open-current-reference-audit.json","git_blob_sha":"c74811b6b56efdcad95a7440e1c9ff8bf38fb718","bytes":9039,"sha256":"cb379fe87acead65955c6c73bd4004cbecc26a6faac8749025b1d1f369821b0d"}
+THREE_LEGACY_DELTA = TOPIC+"notes/2026-11-29-twelve-historical-open-navigation-delta.json"
 three_legacy_delta_cache = {}
 
 
@@ -1212,39 +1212,43 @@ def three_legacy_delta_guard(repo,item,head,when):
     if (set(item)!={"id","message","files",key}
             or item[key]!={"baseline":THREE_LEGACY_BASE,"receipt_path":THREE_LEGACY_DELTA}
             or file_at(repo,head,THREE_LEGACY_DELTA) is not None):
-        raise ValueError("three-log item requires only the three fixed pages and one new delta receipt")
+        raise ValueError("historical-open item requires only the twelve fixed pages and one new delta receipt")
     expected=sorted((TOPIC+name,old,size,new,digest) for name,old,size,new,digest in THREE_LEGACY_PAGES)
     supplied=sorted((f["path"],f.get("expected_sha"),f["bytes"],f["git_blob_sha"],f["sha256"]) for f in item["files"])
     if supplied!=expected or any(file_at(repo,head,name)!=old for name,old,_,_,_ in expected):
-        raise ValueError("old archives or proposed three reading pages differ from the approved list")
+        raise ValueError("old archives or proposed twelve reading pages differ from the approved list")
     bound=THREE_LEGACY_BASE
     if bound["path"]!=THREE_LEGACY_RECEIPT or file_at(repo,head,bound["path"])!=bound["git_blob_sha"]:
-        raise ValueError("three-log reference audit changed")
+        raise ValueError("historical-open reference audit changed")
     base=json.loads(identity(call(repo,"cat-file","blob",bound["git_blob_sha"]).stdout,bound))
-    start="0a568627953e5ecbaf056887153a5ef109f8de03"
-    original_tree="60cd009246a81498c966b6733215de4a3e31d08d"
+    start="3e82f22c8317fc2efa3e208003817f368bb104dd"
+    original_tree="b4432d351116c1256113e8803e2736807b53f756"
     four_history_commit(repo,start)
-    if (base["schema"]!="three-legacy-administrative-logs-current-tracked-literal-references-v1"
+    if (base["schema"]!="twelve-historical-open-current-tracked-literal-references-v1"
             or base["complete"] is not True or base["head"]!=start or base["tree"]!=original_tree
             or line(repo,"rev-parse",start+"^{tree}")!=original_tree
-            or base["non_markdown_match_rows"] or any(row[5] is not True for row in base["matched_files"])):
-        raise ValueError("unexpected pinned three-log baseline or original reference classification")
+            or base["non_markdown_match_rows"]!=[3]
+            or [base["matched_files"][i][:5] for i in base["non_markdown_match_rows"]]!=[["topics/visible-flex-larger-amplitude/notes/2026-11-29-five-navigation-copies-current-reference-audit.json","100644","71f6b3962a3545189537edc6acd167f89567dc4f",4809,"d658e1a4df2a86c241f93efb3939bef88b99ea087ec645cda87d7104dbea42dc"]]
+            or any(row[5] is not True for i,row in enumerate(base["matched_files"]) if i!=3)):
+        raise ValueError("unexpected pinned historical-open baseline or original reference classification")
+    if file_at(repo,head,"topics/visible-flex-larger-amplitude/notes/2026-11-29-five-navigation-copies-current-reference-audit.json")!="71f6b3962a3545189537edc6acd167f89567dc4f":
+        raise ValueError("previous literal-only historical audit changed; reassess its exact references")
     words=[]
     for i,(relative,size,oid,earlier,digest) in enumerate(THREE_LEGACY_INPUTS,1):
         path=TOPIC+relative
         if base["candidates"][i-1]!=[i,path,size,oid,digest,earlier,THREE_LEGACY_SNAPSHOT]:
-            raise ValueError("three-log original candidate identity differs")
+            raise ValueError("historical-open original candidate identity differs")
         words.extend(v.encode("ascii") for v in (path,relative,PurePosixPath(relative).name,oid,digest))
-    if (len(set(words))!=15 or sha(b"\0".join(words))!=THREE_LEGACY_WORDS_SHA
+    if (len(set(words))!=48 or sha(b"\0".join(words))!=THREE_LEGACY_WORDS_SHA
             or base["literal_set_sha256"]!=THREE_LEGACY_WORDS_SHA):
-        raise ValueError("three-log exact literal bytes differ")
+        raise ValueError("historical-open exact literal bytes differ")
     pattern=re.compile(b"|".join(map(re.escape,words)))
     retain=max(map(len,words))-1
     tree=line(repo,"rev-parse",head+"^{tree}")
     fields=call(repo,"diff-tree","-r","--raw","-z","--no-commit-id","--no-abbrev",
                 "--no-renames",original_tree,tree,"--").stdout.split(b"\0")
     if fields[-1]!=b"" or len(fields)%2!=1:
-        raise ValueError("unexpected three-log raw changed-tree listing")
+        raise ValueError("unexpected historical-open raw changed-tree listing")
     rows=[]
     blockers=[]
     for header,path_bytes in zip(fields[:-1:2],fields[1::2]):
@@ -1267,13 +1271,13 @@ def three_legacy_delta_guard(repo,item,head,when):
     def canonical(value):
         return json.dumps(value,ensure_ascii=True,separators=(",",":")).encode("ascii")+b"\n"
     blocked=bool(blockers)
-    receipt=dict(schema="three-early-archived-log-navigation-delta-v1",baseline=bound,
+    receipt=dict(schema="twelve-historical-open-navigation-delta-v1",baseline=bound,
         baseline_head=start,baseline_tree=original_tree,head=head,tree=tree,actual_pull_utc=when,
         literal_set_sha256=THREE_LEGACY_WORDS_SHA,changed_count=len(rows),blocked=blocked,
         delta_blocker_count=len(blockers),delta_blocker_indices=blockers,
         columns=["path","status","old_mode","old_object","current_mode","current_object","bytes","sha256","markdown","addresses"],
         address_columns=base["address_columns"],all_rows_sha256=sha(canonical(rows)),rows_inline=True,rows=rows,
-        decision="only this receipt" if blocked else "three pinned reading pages and this receipt",
+        decision="only this receipt" if blocked else "twelve pinned reading pages and this receipt",
         scope="Full recursive Git-tree delta with renames disabled. Search current tracked regular and symlink bytes; gitlinks refer to other trees. Only the pinned baseline receipt at its original path and mode may carry a new non-Markdown reference.")
     data=canonical(receipt)
     if len(data)>=30000:
@@ -1284,7 +1288,7 @@ def three_legacy_delta_guard(repo,item,head,when):
             reconstruction="git diff-tree -r --raw -z --no-commit-id --no-abbrev --no-renames BASELINE_TREE TREE --; process rows in Git order with this three_legacy_delta_guard and its pinned literal list. Hash compact ensure_ascii=True JSON array followed by a single LF.")
         data=canonical(receipt)
     if len(data)>=30000:
-        raise ValueError("three-log delta receipt exceeds 29999 bytes")
+        raise ValueError("historical-open delta receipt exceeds 29999 bytes")
     emit("three_legacy_log_replacement_delta",head=head,changed=len(rows),non_md_blockers=len(blockers))
     return {THREE_LEGACY_DELTA:data},blocked
 
