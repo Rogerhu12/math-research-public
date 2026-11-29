@@ -91,3 +91,63 @@ $$
 在 $\mathbf F_7$ 上非零立方是 $\pm1$、各三次；$89\equiv5$ 逐项计点给 $a_7(E_+)=1,a_7(E_-)=-1$。故两个增广都是 $p>3$ 单位。(AX7) 可用于任意平滑后的原整 $q$ 窗，全单位保留。若改在 $\pi_+$ 里读负曲，$7$ 的邻点行还有 $\chi_{-4}(7)=-1$，而 $A_0$ 无该因子。选两个特定非轴 $e=\pm1$，经全局 $g^{-1}$ 运输后恰成物理正 $K$ 的两水平；再由 $\lambda^{-1}$ 或 $\bar\lambda^{-1}$ 搬回基点，$89$ 真实态成 $\sigma(k^{\pm1})v'$，$q$ 核为 $d_q(g(s_q^{\mp1}t))^2$，必须同步保二者。零导子 $A_0=F_-(1)=0$ 给 $h(k)=h(k^{-1})=0$。同样将 $\lambda^{-n}$ 反搬，(AX6) 的两项是负曲真正 $7^3$、$7^6$ 物理路径的基点评价，选择 $n$ 的正负由水平取向决定而 $h$ 偶。若 $\lambda$ 在 $2,3$ 处的因子来自 $\delta$ 搬动须核对应标：$\lambda$ 在这两处均为 $K$ 单位，正原测试中均固定；$\chi_{-4}$ 乘范数七的$n$次符号不许遗漏。$7$ 首次分支的逐支拆分依赖全 $\mathbf F_7^\times$ 的六阶覆盖。再往下走，原共轭 $K_7$ 的路线和中心的交阶已是导子 $7$ 的非极大阶，全球六单位稳住上一支后只余平凡投影；每条后续的七个子支不能由 (AX7) 原样逐一分离。
 
 因此 (AX6) 支付两条已指定路径的固定评价之和非零，而原通常全 Sha 坏在 (AX7) 支付的是首次六支及其完整原 $q$ 窗。要以深度三或六完成反证，仍须证明同一原 $q$ 二次矩能单独控制这两条指定深路径，或证明其线性张成确实包含上面的三次投影；把整球面改为任意子支不能完成这一步。
+
+## 44. 原二挠平移与同一反射射线的实际非零剪切
+
+取 R1078 §§1–2、22–23 的物理 $E=E_{89}$、$K=\mathbf Q(\omega)$、$f=2\cdot89\delta$、$m_0=1068$，$V_\epsilon,V_{\bar\epsilon}$ 用 $m_0^{-1}\sum_t\epsilon(t)\psi_{T_t,m_0}$ 规范，负曲如同时使用则保 $f_-=2f$、$\iota(x,y)=(-x,-iy)$、共同平滑 $1069^2-1069[g_{1069}]$ 和 $2^{-1}[g_2]^{-1}$、原 N4 父标负号。取正支同一个 CRT 基，将 $T_t$ 写成 $S_s+T_e+T_b$，$s\in\mathbf F_4^\times,e\in(\mathcal O/\delta)^\times,b\in(\mathcal O/89)^\times$。令 $\epsilon=\eta_2\eta_\delta\theta$，$\eta_2$ 为非平凡三次、$\eta_\delta$ 二次、$\theta$ 为原六次。$\epsilon_*=\eta_2\eta_\delta\theta^{-1}=\epsilon\theta^{-2}$，该三次扭就是 §42 的 $K(\sqrt[3]{89})/K$ 之一；在物理 $E[2]^\times$ 上作用即三非零二点的轮换。以 $V_*$ 表直接在同一物理标记取此系数的规范张量，$V_*(O)=1$。下文对乘法张量使用加法记号（零表示乘法单位，函数的 $O$ 归一化仍写作值 $1$），$\tau_SV(P)=V(P+S)$。完整恒等为
+$$
+ 2V_*(P)=\sum_{s\ne0}\bar\eta_2(s)\big(V_{\bar\epsilon}(P+S_s)-V_{\bar\epsilon}(S_s)\big). \tag{AY1}
+$$
+在非零二标 $b_2$ 处，$\sum_s\bar\eta_2(s)\bar\eta_2(b_2+s)=2\eta_2(b_2)$，因 $s/b_2$ 等于 $\omega,\omega^2$ 的两项均给一；$b_2=0$ 时权平方和零。$\delta,89$ 部始终依次是 $\eta_\delta,\theta^{-1}$；于是全部除子一致，两个 $O$ 值固定常数。二点自身不在原本原 $f$ 支撑。不以改变物理曲线漏一个周期：三次扭在 $K(\sqrt[3]{89})$ 上同构，且直接在正支格 $\Omega\mathcal O$ 有 $D\log V_*(O)=-(6f/\Omega)L_f(\bar\psi_*,1)\ne0$，其中 $D$ 对偶物理不变微分、$\psi_*((a))=a/\epsilon_*(a)$。用 $m_0^{-1}D\log\psi_{T,m_0}=E_1^*(z-T)-E_1^*(z)$，两周期经 $m_0T$ 为格点给整数倍 $2\pi i$、一个常微分不能同时有两此类周期，故定常；按 $a\bmod f$ 重组 $\sum\epsilon_*(a)\bar a/|a|^{2s}$ 在 $s=1$ 的延拓给式。换初标相应保持同一相位。§42 已核的两原中央有理比之一为 $24$ 或 $3$。除有限 $p$，该固定物理导数为 $p$ 单位。
+
+采用 §1 真实射线 $\pi\equiv1\bmod4,\;\pi\equiv-2^{-1}\bmod89\delta,\;\beta=\bar\pi$。它给无穷度一普通 $p$，在 $\pi,\beta$ 处 $\epsilon_*$ 的值亦一，因 $89$ 部在有理剩余上平凡，$\delta$ 部为一。$a_p\equiv-1\bmod89$ 及 Hasse 排除所有大 $p$ 的 $a_p\equiv1\bmod p$，因此 $\beta_\pi(\beta_\pi-1)$ 是单位。固定 $j=k=2,d=m=1$，在真 (Y3) 两轴取 $a=t\in\Delta,\ v\in(\mathbf Z/p^2)^\times$。记
+$$
+ B(S;\lambda)=\sum_{a,v}v^{-1}V_{\bar\epsilon}(aA+v(B+\lambda A)+S),\quad
+ A(S)=\sum_{a,v}a^{-1}V_{\bar\epsilon}(aA+vB+S).
+$$
+$A,B$ 是两轴 $p^2$ 生成元，所有原乘法类均在 $k^\times/(k^\times)^{p^2}$。对 $u\in\mu_3$ 作 $a\mapsto u_\pi a,v\mapsto u_\beta v$，$u_\beta=u_\pi^{-1}$。故 $B(uS;0)=B(S;0)$、$A(uS)=u^{-2}A(S)$。$[2]_*V_{\bar\epsilon}$ 是常数，因为每一奇父标上三权之和为零；所有常数在各逆 Tate 行消失。于是
+$$
+  B(S;0)=-B(O;0)/3,\qquad
+  3\bar\eta_2(s)A(S_s)=2R_\pi[V_*]. \tag{AY2}
+$$
+第二式由 (AY1)、$\bar\eta_2(u)=u^2$。在 §22 的小层惯性射线上 $F^2=[-\ell]=[1+p]\bmod p^2$，固定当前全部驯标，$k=\mathbf F_{\ell^{2p}}$，$F^2$ 在乘法剩余类上为 $(1+p)^2$。对 $\lambda=p$ 在完整 $v$ 上用 (Y5) $w=v/(1+pv/a)$，$u=(1-pw/a)^{-1}$。$F^2$ 的幂在 $S_s$ 及函数系数固定，故 $V_{\bar\epsilon}(uZ+S_s)=u^2 V_{\bar\epsilon}(Z+S_s)$；不可把这条 $k$ 特殊式当全域解析缩放。得
+$$
+ B(S_s;p)-B(S_s;0)=p A(S_s)={2p\over3\bar\eta_2(s)}R_\pi[V_*]\pmod {p^2}.\tag{AY3}
+$$
+原坏时 $B(O;0)=0$ 来自 (Y3)，每个 $B(S;0)=0$。$p$ 处秩二输入并未给非 CM 剪切加指定 $S$ 的 $B(S;p)=0$。$\mu_3$ 在剪切上同时送 $(S,\lambda)\mapsto(uS,u^2\lambda)$。
+
+这里的秩零行可以在真正指定反射射线上非零。沿 §22 取固定 $M'=K(i,E[f_-],\mu_{1068})$、$M_i=M'(E[p^i])$；固定 $A_1=[\pi]A_2$。定义 $X_i(D)=\sum_{t\in\Delta}t^{-1} V_*(tD)\bmod p$。在 $p$ 的形式 $\pi$ 位，$M'_v$ 未分歧，$M_{1,v}$ 的分歧指数为 $p-1$（$\beta$ 挠为未分歧）。在 $M_{1,v}$ 的 LT 均匀化子 $s(A_1)$ 上，$X_1(A_1)$ 的首项为 $(p-1)(D\log V_*)(O)s(A_1)$，单位尺度由同一物理坐标给出，故非 $p$ 次幂。主单位的 $p$ 幂无此一次项。其在 $M_2$ 仍不成 $p$ 幂：$\operatorname{Gal}(M_2/M_1)\simeq\mathbf F_p^2$，是两 CM 轴的主单位；$\Delta_\pi\times\Delta_\beta$ 上 Kummer restriction 核只能按 $\mu_p$ 的 $ab$ 型（群阿贝尔），而 $X_1(A_1)$ 是 $a$ 型。两因子可由 §22 (X1) 独立取且 $p>3$。这一步不在 $p$ 次扩域上擅除 corestriction。
+
+在 $M_2/\mathbf Q$ 取 $x=\sigma c$，$\sigma$ 固定 $M'$、两 Tate 标签 $(1,1+p)$，$c$ 为真正复共轭。$x^2=\gamma=(1+p,1+p)$，$x$ 在 $M_2$ 上阶 $2p$、在 $\mu_p$ 上为负。设 $R_2=\sum_{t,v} t^{-1} V_*(tA_2+v B_2)$。因 $[\beta]_*V_*=V_*+$常数，全部 primitive $v$ 准确给
+$$
+ R_2=X_2(\beta^2 A_2)-X_2(\beta A_2).
+$$
+$\gamma$ 的 $p$ 次全和在每个 $t$ 上正是一个完整 $\pi$-纤维，$[\pi]_*V_*=V_*+$常数，且两个常数消于 $\Delta$，所以
+$$
+ \sum_{n=0}^{p-1}\gamma^n R_2=\beta_\pi(\beta_\pi-1)X_1(A_1)\ne0
+       \quad\hbox{于 }M_2^\times/(M_2^\times)^p. \tag{AY4}
+$$
+始终用完整 $t$ 和 $v$；权在 $\bmod p$ 中取，故 $t$ 用任意整提升。加 $R_2$ 及所有共轭之 $p$ 根取正规 Kummer 闭包。若 $\tilde x$ 是 $x$ 的任一提升，改变至 $\tau\tilde x$，则其 $2p$ 次幂的差值对 $R_2$ 的配对为
+$$
+ \big\langle\tau,(1-x^{-1})\textstyle\sum_{n=0}^{p-1}\gamma^nR_2\big\rangle .
+$$
+这来自共轭 $x^i\tau x^{-i}$ 在 $\mu_p$ 上的 $(-1)^i$，不能把负号删掉。$X_1$ 与 $x^{-1}X_1$ 是互异的 $a,b$ 两 Tate 角，故括号中的类非零。Kummer 完美配对允许取 $\tau$ 任意改变该值，特别可避开 $\tilde x^{2p}$ 的固定 offset。Chebotarev 给无穷好有理素 $\ell$，选择相应上方素为这个真 Frobenius。在 $M_2$ 的实际剩余域 $k=\mathbf F_{\ell^{2p}}$，$R_2$ 非 $p$ 幂，$v_p(|k^\times|)=2$，且 $\ell\equiv-1\bmod1068$、$-\ell\equiv1+p\bmod p^2$。因此 (AY3) 非零且有准确阶 $p$。立方在 $\mathbf F_\ell$ 上双射，故三个非零二点中唯一的 $S_\ell\in E(\mathbf F_\ell)$ 同样实际给这个非零；其余两点由反射互换。论证没有规定旧 (X5) 的更高层双 MW 读数。
+### 44.1. 二点同源、其余核与原 Miller 反射余
+
+在上述实际 $k$ 中令 $S=S_\ell$，即真实 $E(\mathbf F_\ell)$ 中唯一非零二点。令 $A_{\bar h}$ 是仅奇父标 $89\delta$、权 $\eta_\delta\theta^{-1}$ 的固定乘法张量，取同一 CRT 父坐标；于是 $V_{\bar\epsilon}$ 和 $V_*$ 的原形式分别是 $\sum_{s\ne0}\bar\eta_2(s)\tau_{S_s}A_{\bar h}$、$\sum_{s\ne0}\eta_2(s)\tau_{S_s}A_{\bar h}$，每式除去自己的 $O$ 值。对于 $\{0,S\}$ 的真实度二商 $\varphi_S:E\to E/\langle S\rangle$，每条 $S$ 与 $0$ 的轨在这两个向量上的系数分别是 $\bar\eta_2(s)$、$\eta_2(s)$，另一条双点轨的系数为两者各自的负。因此 $\varphi_{S,*}V_{\bar\epsilon}$ 与 $\varphi_{S,*}V_*$ 的除子准确成比例 $\bar\eta_2(s)/\eta_2(s)$，常数在度零行不见。这个度二同源在 $\mathbf F_\ell$ 上定义，保全部奇父标的推前。
+
+要同时付真正的非 CM 剪切，可以取局部真实的可分同源。写 $F$ 为 $\ell$-Frobenius，$F^2=[-\ell]$、$F u=\bar u F$，$\{A,B\}$ 是两指定 $p^2$ Tate 基。$FB=[k]A$ 的 $k$ 是 $p$ 单位。取 $b\in\mathcal O$ 满足 $b\equiv1\bmod2,\ b\equiv0\bmod89\delta,\ b_\pi\equiv p/k\bmod p^2,\ b_\beta\equiv0\bmod p^2$。令
+$$
+ \alpha=1+[b]F .
+$$
+它给实际 $p^2$-基 $A\mapsto A,\ B\mapsto B+pA$。在全部原奇标上是恒等，在二标上是 $1+F$，$S_\ell$ 到 $O$ 而另外两个非零二点都到 $S_\ell$。故确切有
+$$
+ \operatorname{div}(\alpha_*V_{\bar\epsilon})
+   =\bar\eta_2(s)\operatorname{div}(A_{\bar h}-\tau_S A_{\bar h}),
+ \qquad
+ \operatorname{div}(\alpha_*V_*)
+   =\eta_2(s)\operatorname{div}(A_{\bar h}-\tau_S A_{\bar h}).
+$$
+范数 $\deg\alpha=1+\ell b\bar b$，与 $\ell,p$ 均互素；$\alpha$ 在 $\mathbf F_{\ell^2}$ 定义。在 $\alpha Z$ 的纤维须使用所有 $Z+T,\ T\in\ker\alpha$，在共同分裂域或按闭点范数评值。除 $\langle S_\ell\rangle$ 外的这些点没有从原 $2$、$4$、$\delta$、$89$ 标消去。在 $E[\deg\alpha]$ 内的确 $FT=-b^{-1}T$，但当 $b\notin\mathbf Z$ 时 $F$ 将此核送至 $1+[\bar b]F$ 的核，不能按相同核中的轨道压缩。已证的非零是 (AY3) 的实际秩零一盘差。尚未有原两条通常全 Selmer 坏独立强迫带 $S_\ell$ 的整条剪切（或其余核的全部配对）消失，故不由这个比较宣布主定理完成。
+
+同 §22 的有序 Miller 值也可精确付清这个边界。写 $z_T=F_\pi(\tau_{T,*}W_\beta)$，$T\in E[2]$，此处点除子 $\tau_{T,*}$ 表加 $T$。因 $\deg W_\pi=0$，$\tau_{-T,*}W_\pi-W_\pi=\operatorname{div}G_T$，可由每一原点及 $T$ 的 Miller 弦函数之积取得；$F_\pi(P+T)/F_\pi(P)=c_T G_T(P)^{p^e}$。故 $z_T/z_O=G_T(W_\beta)^{p^e}$。Weil 恒等仍给 $z_T/(Cz_{CT})=\zeta$，$C=F^h$ 在剩余乘法群的 $p$ 初级部分取逆。所以唯一实二点贡献仍严格 $\zeta^{1/2}$，另两点的两个 $p$ 初级值形如 $\zeta^{1/2}d,\zeta^{1/2}d^{-1}$。在 $\bar\eta_2$ 三点和中 $\zeta^{1/2}$ 完全消失，剩反射差的真弦值。它不能替代 (AY4) 的 Kummer 非剩余证明。

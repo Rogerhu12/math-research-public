@@ -244,3 +244,7 @@ source 86535e20039ca1e87086c926286cc2adbd9b7a47，run [46264245823](https://gith
 ### 2026-11-29 13:24:20 UTC — 请求原native v22生产
 
 账户14库实际11未完成job、其他队列空，单作业加一12≤20。给已核生产workflow窄push并同步request哈希；112源与全部原门不变。待实际run/job，未称PASS。详[v22记录](notes/2026-11-29-original-krylov-native-v22.md)；API公开68afcb784d3cebb0e94b8b98013fed3dcd57ee4a、私库3c566641554b2892bfe2c07b48a04391a9f084b5，四README/QUEUE同。
+
+### 2026-11-29 13:24:55 UTC — R1078 §44
+
+三条真实二挠平移的完整父函数恒等恢复固定秩零三次伙伴。保全π/β两轴、全部primitive野标和真实Frobenius缩放，原单S的p阶剪切准确等于该伙伴的π行；LT首项、两轴restriction核及带offset的反射Kummer–Chebotarev证明在原辅助射线上确有阶p非零。原坏尚未强迫这个指定剪切消失，完整同源核与Miller弦余不能省。 [全文](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。逐一推送；API公开53100ada5da2c29b1e03ce5fa06b10dc87590a3f、私库72ef696e6cd90bf91b0be3ce80cb07c11b66ab12，四README/QUEUE同，实际pull仍待执行器恢复。

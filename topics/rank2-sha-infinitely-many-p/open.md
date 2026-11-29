@@ -173,3 +173,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### 原native v22：账户额度已允许，已请求一次真实生产
 
 13:23全账户11未完成job，当前只增加一项。已启动窄push请求，112源与真实软件见证固定；仍须读回实际run/job、完整原306及全部终门，不能把软件PASS或提交请求记为生产完成。见[v22记录](notes/2026-11-29-original-krylov-native-v22.md)。
+
+### R1078 §44：原二挠平移与同一反射射线的实际非零剪切
+
+**已证明。** 三条真实二挠平移的完整父函数恒等恢复固定秩零三次伙伴。保全π/β两轴、全部primitive野标和真实Frobenius缩放，原单S的p阶剪切准确等于该伙伴的π行；LT首项、两轴restriction核及带offset的反射Kummer–Chebotarev证明在原辅助射线上确有阶p非零。原坏尚未强迫这个指定剪切消失，完整同源核与Miller弦余不能省。 [完整证明](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。

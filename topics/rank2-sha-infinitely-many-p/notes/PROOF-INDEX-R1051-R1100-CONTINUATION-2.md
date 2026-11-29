@@ -109,3 +109,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1078 §43：7处首次整球面与不能省略的深路径桥
 
 **已证明。** 原两曲真六单位覆盖给6A_e=(a₇−[s]−[s]⁻¹)A₀，负支运输保χ₋₄(7)=−1。第一次可逐支，后续稳定子不再传递，故原坏至两条深路径的桥仍开放；非零路径不会自行变成原二次矩非零。 [完整证明](../results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。
+
+### R1078 §44：原二挠平移与同一反射射线的实际非零剪切
+
+**已证明。** 三条真实二挠平移的完整父函数恒等恢复固定秩零三次伙伴。保全π/β两轴、全部primitive野标和真实Frobenius缩放，原单S的p阶剪切准确等于该伙伴的π行；LT首项、两轴restriction核及带offset的反射Kummer–Chebotarev证明在原辅助射线上确有阶p非零。原坏尚未强迫这个指定剪切消失，完整同源核与Miller弦余不能省。 [完整证明](../results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。

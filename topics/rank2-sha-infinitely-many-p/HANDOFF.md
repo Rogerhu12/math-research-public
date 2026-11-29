@@ -12,10 +12,10 @@
 - 最新实际pull --rebase：公开10:50:32 UTC/main 72f26fb1f34a4eacf4ac7343b299cad6ae9a6b4a（2026-11-29），私库10:49:59 UTC/main 5b3971e6ada92c79b93ac6153ab834f550081530（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 **10:55 UTC起执行环境不可用**，所有exec均直接失败，未进行本地Git/数学执行。11:49:59起每小时实际pull要求存在客观缺口；API检查绝不计作pull。根README第8条允许仅GitHub集成可用时提交<100KB小文本，故依该备用通道逐条保存证明和H；更新main只用新父提交和expected SHA、force=false。环境恢复立即两库实际pull、只读README差异、核QUEUE并修复tmpfs工作树。
-2026-11-29 13:24:20 UTC备用通道已读公开 68afcb784d3cebb0e94b8b98013fed3dcd57ee4a、私库 3c566641554b2892bfe2c07b48a04391a9f084b5；四README同blob、QUEUE保持。这是API快照，不是实际pull。
+2026-11-29 13:24:55 UTC备用通道已读公开 53100ada5da2c29b1e03ce5fa06b10dc87590a3f、私库 72ef696e6cd90bf91b0be3ce80cb07c11b66ab12；四README同blob、QUEUE保持。这是API快照，不是实际pull。
 12:23:27至12:30:57 UTC集成API报rate limit exceeded，12:39:02单次探测恢复，期间未推新结论或派新作业；待推全文先冻结，恢复后逐条提交。
 两库blob:none/sparse-index，不加depth1；refs持久存于rank2-git-persistent-20261129-0827，公开工作树与objects在/dev/shm。恢复时先重建丢失临时对象/工作树、实际两库pull并核README；全部磁盘/断连事故和原草稿位置保于前H及恢复记录。
-已推R295至§56及§§58–63（§57待原稿）、R1077至§47、R1078至§37。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
+已推R295至§56及§§58–65（§57待原稿）、R1077至§47、R1078至§37及§§41–44（§§38–40待原稿）。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -35,7 +35,7 @@ R295已推至§56及§§58–65，§57原稿仍待取回；[完整续索引](not
 
 ## 固定 E±89 的两条真实源
 
-R1078已登记至§37，完整细节在此前H及[惰性双矩卷](results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)。两曲rank2，h=89δ、f+=2h、f−=4h；原N3/N5非零、1069平滑、负支负号和2⁻¹[g₂]⁻¹/θ−=iθ+均保。§§20–28原全域T³、有限射线Smith、ordinary整CW₁已付。§§29–37保两原Cartan、CST完整1/c、所有实际返回标及12重计数；坏Sha迫同一指定Brandt列的矩半精度整除。完整长行大比例非零、节点除子非零皆不排总和相消，不能换任意SL₂框。§§38–40已根审原稿待恢复，§40另存未挂ref的原字节blob，尚未登记。新卷[原正负曲线的第二框与89处真整重叠](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)开始于§41；§41已付原正负曲的2/3真实运输与q的Möbius核，并保89新标；真六次type给toric重叠v₃(m)=−2。§42同一左Γ标给十四维评价；原三次环类ξ及精确L/Ω=24、3给纯三角全球非零，实际深路径2h(k³)+2h(k⁶)≠0。§43真7首次六支整恒等保负支χ₋₄(7)；后续不能逐一分支。坏Sha至三/六深路径仍是精确未闭门。
+R1078已登记至§37，完整细节在此前H及[惰性双矩卷](results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)。两曲rank2，h=89δ、f+=2h、f−=4h；原N3/N5非零、1069平滑、负支负号和2⁻¹[g₂]⁻¹/θ−=iθ+均保。§§20–28原全域T³、有限射线Smith、ordinary整CW₁已付。§§29–37保两原Cartan、CST完整1/c、所有实际返回标及12重计数；坏Sha迫同一指定Brandt列的矩半精度整除。完整长行大比例非零、节点除子非零皆不排总和相消，不能换任意SL₂框。§§38–40已根审原稿待恢复，§40另存未挂ref的原字节blob，尚未登记。新卷[原正负曲线的第二框与89处真整重叠](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)开始于§41；§41已付原正负曲的2/3真实运输与q的Möbius核，并保89新标；真六次type给toric重叠v₃(m)=−2。§42同一左Γ标给十四维评价；原三次环类ξ及精确L/Ω=24、3给纯三角全球非零，实际深路径2h(k³)+2h(k⁶)≠0。§43真7首次六支整恒等保负支χ₋₄(7)；后续不能逐一分支。坏Sha至三/六深路径仍是精确未闭门。§44真实三二挠平移恢复秩零伙伴，原单S剪切差=(2p/3η̄₂(S))Rπ[V*]；完整两轴/β范数、LT首项及真反射Kummer在同一射线上给阶p非零。原坏→该带标剪切零未付；大核或原Miller反射余不能删。
 
 ## 固定 389a 的原双导数
 
