@@ -1,5 +1,7 @@
 # 结论索引
 
+- **同一原分母排除两个半点标量同时为零（已证明）**：[R1431](results/R1431-original-denominator-excludes-simultaneously-zero-half-point-scalars.md)从H₂中两个真实pth根取得固定单位Fermat点，全部原ℓ经D4位选择有准确深度2p vℓZ。循环商/RR整核迫ω(Z)≫p/√logp，与原完幂支撑上界O(p/logp)矛盾；无完全分裂或非Wieferich假设。仅排这对半点标量同零，其余分支保留。
+
 - **原全 Fourier 幂行的三旗、Dixon–Lamé 互补与准确尺度（已证明）**：[R1430](results/R1430-original-Fourier-three-flags-and-complementary-Dixon-Lame-determinants.md)从同一实际旗得到全部Wr互补及固定Fermat三盖两条Lamé解；原两端整阶为(j+1)(q−j)。全部φ_n的三旗Wr无pth歧义，原平坦RR基/相对Cartier给尺度δ^(2n)/D^(2n)𝔅_n，最高p−1阶也付清；q≤4及指定两槽仍开。
 
 - **原固定P下一p层的完整Picard读取与双项norm源（已证明身份；来源札记）**：[固定P下一p札记](notes/2026-11-29-original-fixed-P-next-p-finite-Picard-reader.md)以真实pP二项有限log、完整整cochain和先投影后除p读取原最高权W/p²。Teich平均后同一norm参数锁真实仿射首p形状为ψ♯与ψ♯^(p+2)两项；节点、原Ω/b-map变形全部保留，两个标量及低位未求。旧RC与regular收缩的精确p亏项已核。

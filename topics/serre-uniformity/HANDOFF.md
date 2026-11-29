@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6仍OPEN，未达README标准；继续，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2已读；初始部分clone/pull及全部规程已读，不重算登记结论/窗口。
 
-**公开两README已读提交：1f028165c849ccbf5ec1c0f1b4348b775c027892**（2026-11-29 23:10:30 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。18:31/19:30/20:28/21:28/22:28小时尝试及20:42/20:59/21:52/22:51复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：3707c32608bcdcb9d3cb80dde83714a382f27637**（2026-11-29 23:15:14 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。18:31/19:30/20:28/21:28/22:28小时尝试及20:42/20:59/21:52/22:51复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI在serre-live-20261129d，depth1/partial/极小非cone检出。17时盘满后只删自身干净clone，4a0补丁已完整备份并核正文同remote；17:30整课题核同origin。17:42又断连，R1405本地publisher/receipt未知，随后API已发布；恢复保全核该副本，勿盲重跑。root独占main；终端可用必git，不可用按根规8小文本API。非FF立即rebase重推；API拒绝立即核新头重建，绝不force。数学只公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra。
 
-H<10KB、open<30KB、每MD<100KB、topic<200MB；不存可重算raw/artifact/Release，不写根LOG。[本轮完整H前态](handoff-archive-2026-11-29-before-lame-determinants.md)、[完整open前态](open-archive-2026-11-29-before-lame-determinants.md)沿链保所有公式/source/run/hash/边界；[open](open.md)、[索引](results.md)为入口。下列压缩不撤任何原条件。
+H<10KB、open<30KB、每MD<100KB、topic<200MB；不存可重算raw/artifact/Release，不写根LOG。[本轮完整H前态](handoff-archive-2026-11-29-before-half-point-zero-exclusion.md)、[完整open前态](open-archive-2026-11-29-before-lame-determinants.md)沿链保所有公式/source/run/hash/边界；[open](open.md)、[索引](results.md)为入口。下列压缩不撤任何原条件。
 
 ## O0：一般域与四固定序列
 
@@ -18,11 +18,13 @@ R1388–1420原混合3型Frey、所有标记/负二中心/有限目标、Heis/Bl
 
 R1424同一原i:F[p]→A_d[p]的modp²首差给反圆分χ，导子恰N O_K、N=radZ；p/d处χ全零，每个原分母惯性准确读6v_qZ·物理N_A(v)及Weil单位。真模六给Norm理想<9p²/4全在核。原始理想射线注入+自适应乘积/小尾计数迫liminf logN·loglogp/log²p≥2（也提高旧Gaussian R158常数1至2）。标量邻q上χ(Frob)=−4db/λ·N(k)/(N(h)−N(k))，AC.6将它写成原所有分母的同一局部p次剩余符号和；p²标量例外q≥dp⁴/4仍保。无相反根基/质量界。
 
-R1426四A原D=Q(A[p])^sc导子(p)、唯一p位；DFG固定同余理想及strict/flat条件给W严格群0、唯一真Robert对偶线。原C_D满sl₂、次数p³、p/d局部0；e类群消后(α_Q)=Q^ẽb^p给C_Q=Σw_l(α)L_vl。同α范数的p-Fermat读原CM S，p位满且与C独立，故真p⁴。邻点C²=−SχI，χ0 iff C0，S0另强制C0；原分母有Σw_l(α°)[v_l,v_Q]v_l+S Jv_Q=(NQ−1)v_Q/(2p)。固定A商判别式U的(5)Robert投影真生成；用F替代的单杯积自动相消。p²scalar余质量无上界，p+1真商阵列继续。
+R1426原全伴随sl₂/p³和独立CM S/p⁴、DFG strict/flat、唯一Robert对偶与同α主化/范数读数沿本轮逐字前态。邻点C²=−SχI、χ0 iff C0、S0另强制C0；原N非齐次tame向量式及固定A正交均保。F代入单杯积自动相消，p²scalar质量待。
 
 R1427原p+1商判别式增广Kummer秩p，和固定A数组/旧四维射线独立；两W(1)同主元读数付新λ补偿。原c1的t=v_p(jF−jA)=s+1，真实Hensel/θ首项为−12(p−1)δp^(t−1)z^(p−1)y；主单位pth图保y^p、κ⁻¹y^(p+2)联动。Abrashkin界给k#=kF−ηkA的p定位在flat⊥、λ=η；定位零 iff s≥2 iff R1404全商全位可p除。原N奇异权−6vℓZ B_C和最小条件唯一决定k#。固定h的导子p+3、真实Robert单位归一给c3=Σ_(ℓ|N)(6vℓZ/fℓ)Tr(B_C h(Frob_l))，没有证明此和非零。η保原±，整组原理想的高特征压缩继续。
 
 R1429同一原N按真实连通线分成互不交a_C，(Z^{6(p−1)}U_F,C/U_A,SC)=a_C^(p²−1)。在全R=Cl_(𝔭^(p+3))(D)/p逐线[a_C]=[(Z⁶)]+c3 r_C；r_C是在固定二维深W中的范数一轨，t2全异、t≥3全同。所有高ρ^j含quadratic精确消失，不需这些普通类群p部为零。每个非实高W_j在R至少一份，给同N全齐次式；未从方程数/像小推出稀疏性。继续消费真实Z大小和标签相干性。
+
+R1431已排原四序列同指标的两个半点标量同时零：同H₂中两真根的固定单位Fermat，D4换实际位使每个原ℓ深度2p vℓZ。循环商/完整RR小核给逐线质量O(p√logp)，原logB_p≫p²迫ω(Z)≫p/√logp；logZ=O(p)和Z≥ω!却给O(p/logp)。无需完全split或当地μp，零标签/位度均付。其它标量、Wieferich及不同指标保，续同Z其它分支。
 
 ## O1：原两系数
 
@@ -50,4 +52,4 @@ R1425：原完整接触核T=Γ(U)+U上，新f=((Q−1)T)(1)统一非零。先减
 
 R1179–1332全mask/原Kummer/五域辛模2pg沿open。h3十六域全8788 run46212590954及[回执](notes/2026-11-29-original-class-three-trace-check.md)已付；h4仅(1012,43)不称存在。R1375全六点迹非挠；R1377有界关系下界不付所有系数。full47八CM、4513 whole盘、41/47窗已成不重跑。O5 R907 artifact404不得据摘要重造。O6仍须导子无关q<p²/4、εq−1且aq非零。K₂/K₈、3511/1093、p1019边界永久保；JKP/Zhang的错误立方CM排支已撤，不恢复。
 
-R1419–1430及三札记已root核推。root续f在Γ∩imQ的原CM商行比较；global续原P下一p位及Hecke/period理想；O1续原Wronskian非零区间/共同乘子；O2续整组原理想高特征和p²scalar质量。主目标全部OPEN。
+R1419–1431及三札记已root核推。root续f在Γ∩imQ的原CM商行比较；global续原P下一p位及Hecke/period理想；O1续原Wronskian非零区间/共同乘子；O2续原Z半点其它标量和p²scalar质量。主目标全部OPEN。

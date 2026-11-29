@@ -29,6 +29,8 @@ R1418一般r的β=(r−δζ₃)/√−3非零三挠纤维余质量≫r²，保�
 
 [R1429](results/R1429-original-marked-denominator-ray-array-and-high-character-vanishing.md)：原N的每个D位按Tate连通线组成互不交a_C，乘积(Z⁶)；真主式为(Z^{6(p−1)}U_F,C/U_A,SC)=a_C^(p²−1)，包括p处完全相消。在整个R=Cl_(𝔭^(p+3))(D)/p有[a_C]=[(Z⁶)]+c3 r_C，固定深W的r_C为p+1个不同范数一向量。原t2时全部异，t≥3时全部同，正好原全商当地p可除条件。全高特征ρ^j（含quadratic）均消，不需相应普通类群p部消；pro-p射线自由商另付每个非实高W_j至少一份。所有这些固定h_j给同一N标记的齐次式( DR.4 )，各fℓ/位数保真；原Z的实际大小、不同素因子的相干消去仍需消费，方程数不代上界。
 
+[R1431](results/R1431-original-denominator-excludes-simultaneously-zero-half-point-scalars.md)：同一原B_p=Z^p的四半点两标量(c₀,c₁₂)不能同零，独立于三同源c和单位对数非零。真U_j类给H₂内两唯一pth根，固定α=−ζ、β=−ζ²，h(u)+h(v)=O(p)。对每个原ℓ由D4四x轨选择固定R的一个实际位，深度准确2vℓB_p=2p vℓZ；每ℓ只一线，零标签恒等处理，不添μp也不要求完全split。R1400原循环商与RR整小核给每线原质量O(p√logp)，David原项总质量≫p²迫ω(Z)≫p/√logp；Z≥ω!及logZ=O(p)给相反O(p/logp)。故双零剩支全部排，τ_R=0的其它标量/普通Wieferich、一般c及不同指标不删除。下一步消费同Z剩余真标量，不能用相邻B_m无上界的支撑替代。
+
 ## O1：原两jet及真实p进位
 
 [R1430](results/R1430-original-Fourier-three-flags-and-complementary-Dixon-Lame-determinants.md)：原双旗互补接同一θ/η Fermat三盖，f±解(D²−2U)f=0及三阶谱±v；Wℓ≍φ^(2r)B_r且B_r∈k[U]≤r，所有pth歧义由全极界消掉。两原标记的B_(m−j)阶恰(j+1)(q−j)，0≤j≤q。每个φ_n=Φ(U^n)有完整实际三旗核U_(2m−2n−1)⊕g+U_(n−1)⊕g−U_(n−1)，其三旗Wr𝔅_n同φ_n成几何常比。原K_S在M=F*O(S−O)平坦帧的全部RR基给a_i∈K(U(S)^p,V(S)^p)、a_(2n)=1/(2n)!，相对Cartier精确锁D^(2n)φ_n=δ^(2n)和比例δ^(2n)/D^(2n)𝔅_n。最高p−1阶全部保；原q≥7及e/K4非同零仍待，不把整族归一代指定端值。
