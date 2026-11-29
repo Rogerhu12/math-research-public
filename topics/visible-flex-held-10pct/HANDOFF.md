@@ -5,7 +5,7 @@
 ## 同步、规则与环境
 
 - 公开仓库已部分克隆并实际 pull --rebase main；最近真实终端同步为 96f5dcd233f4f29adfe2491628b2c040ae296f48（2026-11-29 10:45 UTC）。根/课题 README、H/log/open 全文已读，无 AGENTS。随后执行环境被明确标记 unavailable，普通文本命令也无法创建进程。
-- 在终端不可用后依根规则第8条，改用 GitHub connector 保存小文本；这不冒充 terminal pull。API 已核到 6ad8f3fe76d5ac491af1f80965292f02408cd701，根/课题 README 的 blob 仍为 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / 35d9acd0fe2eb3c1d411383c804ee23dc8b44266，无规则变化。恢复终端后继续至少每小时 pull、每次检查双 README，记实际锚；每条结论及时普通快进，禁 force。
+- 在终端不可用后依根规则第8条，改用 GitHub connector 保存小文本；这不冒充 terminal pull。API 已核到 c6699582034703c04239c3a5a4dd2aedf2453c38，根/课题 README 的 blob 仍为 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / 35d9acd0fe2eb3c1d411383c804ee23dc8b44266，无规则变化。恢复终端后继续至少每小时 pull、每次检查双 README，记实际锚；每条结论及时普通快进，禁 force。
 - 私库 QUEUE 认领已由 connector 实际提交并读回：bcba8eadc56ebae21d4c3a5311c2940dfbe8fb2a，状态“进行中（Astra-held10-f9f458c8-20261129 / 2026-11-29）”；该头 README blob 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a 已核同。私库最后真实 terminal pull=66f5261f34ab157aac5a3543a487183776c34798；此前两次非快进均立即 rebase 重试，之后 Git 被 SIGKILL/环境失联。
 - 新子代理已按根§16明确 gpt-6.2-astra / ultra / fork none。H<10KB、单MD<100KB、open尽量<30KB、题<200MB。可再生矩阵/网格不入Git或Release，保存源码、参数和摘要；令牌只CLI，不进文件或connector。
 - 完整前序 [HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/96f5dcd233f4f29adfe2491628b2c040ae296f48/topics/visible-flex-held-10pct/HANDOFF.md)、[open](https://github.com/Rogerhu12/math-research-public/blob/96f5dcd233f4f29adfe2491628b2c040ae296f48/topics/visible-flex-held-10pct/open.md)、[log](https://github.com/Rogerhu12/math-research-public/blob/96f5dcd233f4f29adfe2491628b2c040ae296f48/topics/visible-flex-held-10pct/log.md) 及其递归来源保留全部旧结论、失败、未知终态。索引压缩不撤销这些记录。
@@ -30,6 +30,12 @@
 [R107](results/R107-actual-circle-center-and-shorter-material-window.md) 用R51完整半扇区长度给真实圆心下界，保原R3换握持。在D≤2.69004等完整几何前提下，原R87条件held/D>.137517190；新的S=float(.58)、Ω=61/100、同k/w/b/六坡设计仍条件held/D>.102390884、H径/D>.200131315。这些比例不是已完成闭图的实测。
 
 已对原接受.256/M48的全部48系数定义的两条明确λ1核心，执行2048区间真实积分包围：原β∈[1.900589177,1.902890405]，短窗β∈[1.125747969,1.127359984]；相应实际圆心距和完整证明见R107。两条核心未作为λ1 BVP接受。短窗必须另求前缀/DN/闭图，并以61/100重付相位证书，不能冒原g精化。
+
+## R108：非全等性可由固定帽和对称群直接证明
+
+[R108](results/R108-two-fixed-phase-euclidean-witnesses-by-cap-symmetry.md) 已给自足证明：对于具有共同canonical帽、C3与上下反射、正支撑和非圆赤道的完整闭图，0/.5/1中有两个指定非全等见证候选；对R87/R107的准确λ1核心，长保护弧更迫使旋转群恰C3，整个0≤α≤Ω<π/3中的任意不同图都不全等，终点自身δE>0。含全E(3)的平移与反射，Hausdorff轨道闭合保证严格正距离。
+
+因此定性δE门无需先算完整三阶活动矩/尾通量或改柱长；这些旧入口只用于定量提高δE。仍须真实构造完整闭图并付metric/reach/held/精化，不能将本定理的前提当作现成解。
 
 ## 接着做
 

@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R108](results/R108-two-fixed-phase-euclidean-witnesses-by-cap-symmetry.md)：已证明固定canonical帽与非圆赤道给全欧氏群非全等；对R87/R107的准确长圆弧终核，整个相位段任意不同图两两非全等，终点δE严格正，免定性验收的活动矩/尾通量链。完整闭图、度量与reach仍须实际构造。
+
 - [R107](results/R107-actual-circle-center-and-shorter-material-window.md)：已证明由补弧总长度得到真实圆心统一下界；同R87条件held/D>.137517190，并给S=.58、Ω=.61的较短窗条件held/D>.102390884。实际48系数的两条λ1核心积分已区间包围，未接受新BVP或完整闭族。
 - [R106](results/R106-material-core-Gauss12-measure-remainder.md)：既有结果补齐索引：带接头导数跳跃的Gauss12 Peano测度余项及材料核心完整参数列传递，范围按原证明；未重算或新增原有限核心接受。
 
