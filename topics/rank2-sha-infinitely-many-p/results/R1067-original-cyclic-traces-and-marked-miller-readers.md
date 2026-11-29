@@ -280,3 +280,42 @@ $$ \langle b,h\rangle=-\langle d(h),Q\rangle-\langle d(h),h\rangle. \tag{S8}$$
 
 
 原典核对范围：Gazaki–Hiranouchi, *Abelian geometric fundamental groups for curves over a p-adic field*, JTNB 35 (2023), 905–946，Def. 2.6（印刷909–910页）将同域Kummer杯及扩域核限制定义为Galois符号，并明确它经Somekawa曲线互反商分解。本文(S5)直接逐项使用该互反，(S6)只使用已核的分解性质，不需要该符号单射。Somekawa DOI页面未能取回正文，故不把其未读页码当额外输入。
+
+## 147. 原六野除子的整主因子与两种Brauer全纤维转移
+
+令 $p>211$ 惰性，$j=k+1$, $n=p^k$, $A_j=(\mathcal O_K/p^j)^\times=\Delta G_j$, $\Delta=\mu_{p^2-1}$，保留 R1067 §100/103–104/114 的原 Tate 基、六次根 $\theta$、平滑及两个主单位坐标。取含 $\theta,E[102],E[p^j]$ 和原射线标记的共同有限数域 $L$。$E=E_1$ 是通过 $\theta^6=17$ 运输的物理曲线，$P_w=[w]P_1^{(j)}$ 其中 $P_1^{(j)}$ 为原 $p^j$ 生成元。外系数取 $\mathscr O=\mathcal O_{K_p}$，外张量均指在 $\mathbf Z$ 上。$U_-=V_-$ 是固定原 $e_-M_\theta/(-\bar\omega)$，单位权 $[v]^*U_-=v^{-1}U_-$，原标 $T_{c,u}=U_c-uQ_6$ 有 $w_{c,u}=-\bar u\bar\chi(c)$。$u\in\mu_6$，$c\in\mathbf F_{289}^\times$，$Q_6$ 如 R298，$\chi(u)=1$。
+
+写 $z_c,z_a$ 为两个固定的野群环坐标，$g\in G_j$ 取两坐标的 $[0,p^k)$ 整数代表，并据此取一个 $\tilde g\in1+p\mathscr O$ 的提升。$d\in\Delta$ 用精确 Teich 提升。对 $r+s\le2$ 取
+$$ \lambda(dg)= (\bar d\,\overline{\tilde g})^{-1} \binom{-z_c(g)}r\binom{-z_a(g)}s. \tag{W1}$$
+这是原两变量有限群环逆 Tate 六行的反嵌入；若原野基在外共轭传输下发生可逆换元，须同步运输六行。负号对应 $[g]^{-1}$。局部或全域都只使用原 BU3 在系数截断中的像。原 $103^2-103[g_{103}]$ 在 $I^3$ 商中为单位，因常项 $103\cdot102$ 为 $p$ 单位；$e_-$ 是对全原实 $M_\theta$ 模式作外系数共轭的对应投影。因此坏 full Sha 的实际输入为
+$$ B_\lambda(U_-)=\sum_{w\in A_j}\lambda(w)U_-(P_w)=0\quad\text{in }(L^\times/(L^\times)^n)\otimes\mathscr O. \tag{W2}$$
+实际 Robert 取值、两个变量与精度 $j=k+1$ 都在场。
+
+**原除子已整主。** 置 $W_\lambda=\sum_w\lambda(w)[P_w]$。度为零由 $\sum_d\bar d^{-1}=0$。验其 Abel–Jacobi 像必须保留 $E[p^j]\otimes\mathscr O$ 的两个分量。在这两个嵌入下，$P_{dg}$ 的 CM 坐标分别是 $d\tilde g,\bar d\overline{\tilde g}\bmod p^j$。第一分量 $\sum_d d/\bar d=0$。第二分量成为 $(p^2-1)\sum_{g}\binom{-z_c(g)}r\binom{-z_a(g)}s$。对于 $0\le l\le2$，$\sum_{t=0}^{p^k-1}\binom{-t}l$ 被 $p^k$ 整除，由一、二次幂和公式及 $p>3$ 直接得；故二重和被 $p^{2k}$ 整除，$2k\ge j$。于是 $W_\lambda$ 在 $\mathrm{Pic}^0(E_L)\otimes\mathscr O$ 中也是零。$\mathscr O$ 对 $\mathbf Z$ 平坦及 $O\in E(L)$，给真正乘法张量
+$$ F_\lambda\in L(E)^\times\otimes\mathscr O,\qquad \mathrm{div}F_\lambda=W_\lambda,\qquad F_\lambda(O)=1. \tag{W3}$$
+此处无 $1/p^j$。O 值规范是张量在 O 处的单位值；可等价地用固定参数取首系数，因度数在 O 为零，两者相等。规范使代表唯一。改变 (W1) 的模 $n$ 提升可能改变 (W3) 的实际代表，本文对上面指定的提升证明全部式子；未以“除子模 $n$ 相同”断言两个代表是 $n$ 次幂。
+
+外部物理 $v\in\mu_6$ 给 $[v]^*F_\lambda=vF_\lambda$，因为 $\lambda(vw)=v\lambda(w)$ 且 $O$ 值同。对原当地惰性 LT 的 $\sigma_d\in\Delta$，在固定所有驯标的未分歧底上 $\sigma_d F_\lambda=\bar d F_\lambda$，因为 $\sigma_d P_w=P_{dw}$ 且 $\lambda(d^{-1}w)=\bar d\lambda(w)$。$U_-$ 被此当地惯性固定。若换用原曲线而非 $E_1$ 写作用，须按 $\iota_\theta^{-1}\sigma\iota_\theta$ 运输。
+
+令 $\mathscr K=\{U_-,F_\lambda\}$ 为具体 Milnor 符号模 $n$（亦用其 norm-residue 在 $H^2(L(E),\mu_n^{\otimes2})\otimes\mathscr O$ 的像）。$P_w$ 与 $T$ 支撑不交。乘法留数依次为 $U_-(P_w)^{\lambda(w)}$ 与 $F_\lambda(T_{c,u})^{-w_{c,u}}$；其它留数一。以下同源推前均为实际有限映射的 corestriction，与此留数按封闭点 norm 交换。
+
+**第一个转移。** $b=17p^j$，置 $\mathcal B_\lambda=[b]_*\mathscr K$。$P_w$ 的像均为 $O$，其留数正是 (W2)。$[b]T_{c,u}=-[b]uQ_6$ 为六个不同小中心。在固定 $u$ 的中心写原 Miller $\psi_{T,102}$，除子 $102([T]-[O])$，在 O 取首系数一。$F_\lambda(O)=1$，Weil 互反给
+$$ 102F_\lambda(T)=\sum_w\lambda(w)\psi_{T,102}(P_w) \tag{W4}$$
+（乘法张量加法记号）。置 $U_u=102^{-1}\sum_c w_{c,u}\psi_{T_{c,u},102}$。$\sum_u U_u$ 与 $U_-$ 同除子；常数在 $B_\lambda$ 中由 $\sum_w\lambda(w)=0$ 消。$[v]^*U_u=v^{-1}U_{u/v}$ 模常数，从 $w_{vc,u}=v^{-1}w_{c,u/v}$、$[v]^{-1}T_{c,u}=T_{c/v,u/v}$ 得。$w\mapsto vw$ 给 $B_\lambda([v]^*U_u)=v^{-1}B_\lambda(U_u)$，故六个 $B_\lambda(U_u)$ 全部等于 $B_\lambda(U_-)/6$。所以每一小标留数分别为零。全域坏时 $\mathcal B_\lambda$ 无分歧。
+
+**第二个转移保留整层野标及完整十七标。** 对每个 $a=dg\in A_j$ 取非零 $\alpha_a\in\mathcal O_K$，使 $\alpha_a\equiv a\bmod p^j,\ \alpha_a\equiv1\bmod102\mathcal O_K$。CRT 给出，每个 $[\alpha_a]$ 均可分且次数素于 $p,17$。置
+$$ \mathcal D_\lambda=\sum_{a\in A_j}[\alpha_a]_*\mathscr K . \tag{W5}$$
+对每一原 primitive $P_t$，其完整留数是 $\sum_{aw=t}\lambda(w)U_-(P_w)=B_\lambda(U_-)$。每一个 $T$ 仍为同一 $T$，留数为 $-|A_j| w_T F_\lambda(T)=0\bmod p^k$，因 $|A_j|=(p^2-1)p^{2k}$。没有压掉任何 $p^j$ 点或原物理 $17$ 标。还可指定 $\alpha_{dg}\bmod102$ 为仅依赖 $d$ 的任一单位：每个固定 $d$，原标被同一个置换搬运，而 $p^{2k}$ 个 $g$ 精确杀该组每个留数。各 $a$ 的 $p^j$ 剩余仍必须是 $a$。故在坏时 (W5) 也在全域无分歧。此处真无分歧充分条件 (W2) 实际又是 (W5) 无分歧的必要条件，从每一个 $P_t$ 即可读回；没有把这一个等价本身冒作新的坏类矛盾。
+
+**从无分歧到严格的当地零。** $L$ 含 $\mu_n$，故两类均在 $\operatorname{Br}(E_L)[n]\otimes\mu_n(L)\otimes\mathscr O$。先沿 $O$ 截面剥下常数。由 $\operatorname{Br}(\bar E)=0$、$O$ 截面及 $\operatorname{Pic}(\bar E)=\mathbf Z\oplus E(\bar L)$，Hochschild–Serre 将余项单射入 $H^1(L,E)[n]\otimes\mu_n(L)\otimes\mathscr O$。在 $[\omega]^*$ 下几何非恒部的 $\operatorname{Pic}^0$ 由 dual $[\bar\omega]$ 作用。两类都来自 $[v]^*U_-=v^{-1}U_-$ 与 $[v]^*F_\lambda=vF_\lambda$ 的乘积，符号严格在 $\mu_6$ 下不变，实际推前与 $[\omega]^*$ 交换。$1-\bar\omega$ 可逆模 $p^k$，故两类已为全球常数。根本不必选择 $H^1(L,E[n])$ 提升。
+
+在原 $p$ 位真分裂驯标记的未分歧底与 LT 塔的合成完备域 $L_v$ 上，$\Delta$ 保该位，$\mathcal B_\lambda,\mathcal D_\lambda$ 两者的外特征均为 $\bar d$。常数 $\operatorname{Br}(L_v)[n]$ 的 local invariant 在域自同构下不变，而紧贴的 $\mu_n(L_v)$ 的真实惯性角为 $N(d)=d\bar d$（Weil 配对）。取 $d\ne1\bmod p$ 即得两类在 $\operatorname{Br}(E_{L_v})[n]\otimes\mu_n(L_v)\otimes\mathscr O$ 完全为零。此处物理 $[v]$ 作用同 Galois $\sigma_d$ 不可合并。若 $L$ 另含冗余扩张，只需先在原射线、驯标及 $p^j$ 分点的合成作上述证明，随后任意限制。
+
+特别对 $X\in E(L_v)$，在所有分母取值有定义处有
+$$ \sum_{a\in A_j}\ \sum_{[\alpha_a]Z=X}^{\rm closed}\operatorname{Cor}_{L_v(Z)/L_v}\{U_-(Z),F_\lambda(Z)\}_n=0. \tag{W6}$$
+在极上用无分歧延拓。第一个转移同样给以 $[17p^j]$ 的单个完整封闭纤维替代上式的零。若 $X=P_t+D$，$D$ 为驯挠点，(W5) 的每个逆像的 $p$ 分量恰 $P_{a^{-1}t}$，另有全部 prime-to-$p$ 根及 $[\alpha_a]$ 核。其所需当地扩张在原 $p^j$ 层之上未分歧，须保全部封闭点 corestriction，不能在更大的野层把 Hilbert 符号限制成零再除次数。对深非挠点，prime-to-$p$ 同源在形式群上的逆同样已在 $L_v$，另有完整驯核。这里得到的是有已知原留数和局部 Tate 角的真全局转移；从 (W6) 取到跨角 $e_\tau\tau_S^*U_-$ 的目标仍需进一步证明。
+
+可核原典：A. Merkurjev 与 A. Suslin，Cohomology of Severi–Brauer varieties and the norm residue homomorphism，https://doi.org/10.1070/IM1983v021n02ABEH001793 。曲线的无分歧 Brauer 及赋值配对见 《The elliptic sieve and Brauer groups》§4.1–4.2 对 Grothendieck purity 的应用，https://doi.org/10.1112/plms.12520，另见 M. Çiperiani 与 D. Krashen，Relative Brauer groups of genus 1 curves，https://web.ma.utexas.edu/users/mirela/BrauerGroups.pdf 。
+
+
+原典已核：Çiperiani–Krashen, *Relative Brauer groups of genus 1 curves*, Lemma 3.2及Theorem 3.5（印刷930–931页），给有理截面归零的无分歧Brauer类与H¹(Pic)的对应及逐点Tate专门化；Merkurjev–Suslin正文引言及§§9–11确证K₂/n到H²(μ_n^{⊗2})为同构。上述μ₆及当地Δ消去是本文在这些标准映射上的直接计算，不引用任何Sha消失结论。可读正文：[Merkurjev–Suslin](https://www.mathnet.ru/links/007ec9e219cd5ce7f872367fe011652e/im1657_eng.pdf)、[Bhakta–Loughran–Rydin Myerson–Nakahara](https://wrap.warwick.ac.uk/id/eprint/175726/2/Proceedings%20of%20London%20Math%20Soc%20-%202023%20-%20Bhakta%20-%20The%20elliptic%20sieve%20and%20Brauer%20groups.pdf)。
