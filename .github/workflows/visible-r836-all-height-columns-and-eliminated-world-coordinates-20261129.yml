@@ -1,0 +1,207 @@
+name: R836 fixed-angle all-height and eliminated horizontal position
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-new-mechanism/computations/request-r836-all-height-columns-and-eliminated-world-coordinates-20261129.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r836-all-height-horizontal-dirichlet
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 115
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+      R836_REQUEST: topics/visible-flex-new-mechanism/computations/request-r836-all-height-columns-and-eliminated-world-coordinates-20261129.json
+      R825_REQUEST: topics/visible-flex-new-mechanism/computations/request-r825-complete-material-design-and-fixed-target-20261129.json
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/workflows/visible-r792-full-closed-ring-shape-and-rigid-pose-20261128.yml
+            /.github/workflows/visible-r799-complete-spatial-stiefel-and-both-material-caps-20261129.yml
+            /.github/workflows/visible-r809-complete-spatial-material-frame-20261129.yml
+            /.github/workflows/visible-r825-all-three-stages-original-7996-metadata-20261129.yml
+            /.github/workflows/visible-r825-complete-material-design-and-fixed-target-20261129.yml
+            /.github/workflows/visible-r825-first-failed-native-metadata-20261129.yml
+            /.github/workflows/visible-r825-original-962-and-expanded-radial-strip-20261129.yml
+            /.github/workflows/visible-r836-all-height-columns-and-eliminated-world-coordinates-20261129.yml
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/computations/r792-registered-actual-closed-ring-fixed-material-20261128.json
+            /topics/visible-flex-new-mechanism/computations/r799-actual-spatial-closed-latitude-full-material-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r809-full-material-frame-options-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r825-first-natural-962-original-checkpoint-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r825-fixed-material-design-and-positive-caps-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r825-original7996-complete-native-receipt-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r825-original7996-native-final-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r836-horizontal-dirichlet-and-whole-finite-position-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r745-thick-true-two-valley-kernel-20261128.json
+            /topics/visible-flex-new-mechanism/computations/request-r792-full-closed-ring-shape-and-rigid-pose-20261128.json
+            /topics/visible-flex-new-mechanism/computations/request-r799-complete-spatial-stiefel-and-both-material-caps-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r809-complete-spatial-material-frame-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r825-complete-material-design-and-fixed-target-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r825-original-962-and-expanded-radial-strip-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r836-all-height-columns-and-eliminated-world-coordinates-20261129.json
+            /topics/visible-flex-new-mechanism/notes/2026-11-28-r792-complete-registered-ring-shape-and-cap-pose-scope.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r799-complete-spatial-material-latitudes-and-both-cap-attachments.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r809-complete-spatial-material-frame-and-two-cap-solve.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r825-complete-material-design-and-fixed-target-refinements.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r825-complete-native-962-and-true-radial-index-recovery.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r836-all-height-columns-and-eliminated-world-coordinates.md
+            /topics/visible-flex-new-mechanism/results/R785-nonlinear-deep-cap-with-all-retained-modes-and-full-angular-remainder.md
+            /topics/visible-flex-new-mechanism/results/R792-closed-ring-shape-registration-with-all-rigid-speeds-and-true-cap-holonomy.md
+            /topics/visible-flex-new-mechanism/results/R799-general-spatial-Stiefel-latitudes-and-exact-common-metric-residuals.md
+            /topics/visible-flex-new-mechanism/results/R809-two-scalar-spatial-frame-and-actual-two-cap-material-development.md
+            /topics/visible-flex-new-mechanism/results/R819-fixed-material-design-homotopy-from-the-true-induced-metric.md
+            /topics/visible-flex-new-mechanism/results/R823-convex-three-component-world-closure-on-the-true-meridians.md
+            /topics/visible-flex-new-mechanism/results/R825-two-native-Cartesian-cap-modes-and-a-deepening-common-metric-domain.md
+            /topics/visible-flex-new-mechanism/results/R836-horizontal-Dirichlet-elimination-and-one-positive-global-isometry-defect.md
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r659_finite_tilt_latitude_system_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r669_true_finite_tilt_reach_continuation_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r683_proper_phase_metric_transport_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r687_darboux_frame_transport_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r703_material_geometry_observer.py
+            /topics/visible-flex-new-mechanism/scripts/r703_real_material_mass_continuation_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r703_transported_lattice_anchor.py
+            /topics/visible-flex-new-mechanism/scripts/r703_weighted_material_field.py
+            /topics/visible-flex-new-mechanism/scripts/r726_closed_spinor_fourier.py
+            /topics/visible-flex-new-mechanism/scripts/r726_paid_half_projection.py
+            /topics/visible-flex-new-mechanism/scripts/r728_closed_spinor_continuation_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r728_full_spinor_geometry.py
+            /topics/visible-flex-new-mechanism/scripts/r728_paid_spinor_hermite.py
+            /topics/visible-flex-new-mechanism/scripts/r728_paid_spinor_input.py
+            /topics/visible-flex-new-mechanism/scripts/r734_true_dyadic_tail.py
+            /topics/visible-flex-new-mechanism/scripts/r735_paid_tail_beta_envelope.py
+            /topics/visible-flex-new-mechanism/scripts/r738_deep_cap_bounds.py
+            /topics/visible-flex-new-mechanism/scripts/r738_macro_spline_space.py
+            /topics/visible-flex-new-mechanism/scripts/r738_negative_tail_and_macro_source.py
+            /topics/visible-flex-new-mechanism/scripts/r738_paid_true_native_input.py
+            /topics/visible-flex-new-mechanism/scripts/r738_real_macro_reference.py
+            /topics/visible-flex-new-mechanism/scripts/r738_whole_material_macro_continuation_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r745_completed_source_and_paid_units.py
+            /topics/visible-flex-new-mechanism/scripts/r745_three_broad_valleys.py
+            /topics/visible-flex-new-mechanism/scripts/r748_deep_height_sector.py
+            /topics/visible-flex-new-mechanism/scripts/r748_single_height_development.py
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/scripts/r758_material_jet_and_angles.py
+            /topics/visible-flex-new-mechanism/scripts/r761_unrestricted_frame_and_solid.py
+            /topics/visible-flex-new-mechanism/scripts/r769_paid_native_relative_curvature_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r772_paid_true_ray.py
+            /topics/visible-flex-new-mechanism/scripts/r773_finite_height_physical_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r773_original_bytes_prepare.py
+            /topics/visible-flex-new-mechanism/scripts/r773_quadratic_height_and_modes.py
+            /topics/visible-flex-new-mechanism/scripts/r773_single_actual_material_surface.py
+            /topics/visible-flex-new-mechanism/scripts/r773_true_double_valley_height_space.py
+            /topics/visible-flex-new-mechanism/scripts/r773_whole_native_cap_bounds.py
+            /topics/visible-flex-new-mechanism/scripts/r785_actual_matched_pose_search.py
+            /topics/visible-flex-new-mechanism/scripts/r785_actual_nonlinear_cap_continuation_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r785_cartesian_two_cap_join.py
+            /topics/visible-flex-new-mechanism/scripts/r785_continuous_cap_and_bridge_bounds.py
+            /topics/visible-flex-new-mechanism/scripts/r785_paid_nonlinear_deep_ports.py
+            /topics/visible-flex-new-mechanism/scripts/r785_receive_paid_cap_inputs.py
+            /topics/visible-flex-new-mechanism/scripts/r785_saved_bridge_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r785_true_all_angle_darboux_force.py
+            /topics/visible-flex-new-mechanism/scripts/r785_true_cap_surface_and_six_jet.py
+            /topics/visible-flex-new-mechanism/scripts/r792_actual_full_shape_solve_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r792_fourier_body_and_anchored_pose.py
+            /topics/visible-flex-new-mechanism/scripts/r792_paid_shape_operator.py
+            /topics/visible-flex-new-mechanism/scripts/r792_receive_completed_shape_inputs.py
+            /topics/visible-flex-new-mechanism/scripts/r792_registered_closed_curve_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r792_same_material_full_observer.py
+            /topics/visible-flex-new-mechanism/scripts/r792_true_registered_deep_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r799_actual_full_stiefel_solve_20261129.py
+            /topics/visible-flex-new-mechanism/scripts/r799_actual_lift_transfer.py
+            /topics/visible-flex-new-mechanism/scripts/r799_actual_positive_attachment.py
+            /topics/visible-flex-new-mechanism/scripts/r799_complete_material_observer.py
+            /topics/visible-flex-new-mechanism/scripts/r799_complete_shape_and_pose.py
+            /topics/visible-flex-new-mechanism/scripts/r799_full_real_operator.py
+            /topics/visible-flex-new-mechanism/scripts/r799_general_spatial_stiefel_ring.py
+            /topics/visible-flex-new-mechanism/scripts/r799_receive_completed_stiefel_input.py
+            /topics/visible-flex-new-mechanism/scripts/r799_same_label_transfer.py
+            /topics/visible-flex-new-mechanism/scripts/r809_accepted_partial_six.py
+            /topics/visible-flex-new-mechanism/scripts/r809_actual_complete_frame_solve_20261129.py
+            /topics/visible-flex-new-mechanism/scripts/r809_completed_parent_ordinary_transfer.py
+            /topics/visible-flex-new-mechanism/scripts/r809_conducted_material_frame.py
+            /topics/visible-flex-new-mechanism/scripts/r809_frame_complete_physical_operator.py
+            /topics/visible-flex-new-mechanism/scripts/r809_one_frame_world_surface.py
+            /topics/visible-flex-new-mechanism/scripts/r809_paid_rational_rings_and_two_true_seams.py
+            /topics/visible-flex-new-mechanism/scripts/r809_receive_actual_parent_frame.py
+            /topics/visible-flex-new-mechanism/scripts/r809_same_surface_full_position_observer.py
+            /topics/visible-flex-new-mechanism/scripts/r809_true_parent_frame_fields.py
+            /topics/visible-flex-new-mechanism/scripts/r819_coincident_world_position_and_six.py
+            /topics/visible-flex-new-mechanism/scripts/r819_true_induced_metric_and_world_curl.py
+            /topics/visible-flex-new-mechanism/scripts/r823_same_position_positive_radial_primitive.py
+            /topics/visible-flex-new-mechanism/scripts/r823_world_displacement_moments.py
+            /topics/visible-flex-new-mechanism/scripts/r825_actual_design_and_full_material_solve_20261129.py
+            /topics/visible-flex-new-mechanism/scripts/r825_complete_cartesian_material_surface.py
+            /topics/visible-flex-new-mechanism/scripts/r825_complete_physical_geometry_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r825_expanded_strip_radial_index_resume.py
+            /topics/visible-flex-new-mechanism/scripts/r825_full_physical_householder.py
+            /topics/visible-flex-new-mechanism/scripts/r825_native_cartesian_caps_and_full_tail.py
+            /topics/visible-flex-new-mechanism/scripts/r825_paid_cap_and_material_carrier.py
+            /topics/visible-flex-new-mechanism/scripts/r825_receive_complete_natural_7996.py
+            /topics/visible-flex-new-mechanism/scripts/r825_receive_natural_material_parent.py
+            /topics/visible-flex-new-mechanism/scripts/r825_reconstruct_accepted_world_surface.py
+            /topics/visible-flex-new-mechanism/scripts/r825_restore_true_completed_962_units.py
+            /topics/visible-flex-new-mechanism/scripts/r836_actual_design_curvature_and_material_harmonic_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r836_actual_height_and_horizontal_material_solve_20261129.py
+            /topics/visible-flex-new-mechanism/scripts/r836_actual_whole_material_physical_observer.py
+            /topics/visible-flex-new-mechanism/scripts/r836_horizontal_dirichlet_full_qr.py
+            /topics/visible-flex-new-mechanism/scripts/r836_material_parent_and_full_height_space.py
+            /topics/visible-flex-new-mechanism/scripts/r836_paid_horizontal_shape_and_complete_responses.py
+            /topics/visible-flex-new-mechanism/scripts/r836_receive_natural_dirichlet_parent.py
+            /topics/visible-flex-new-mechanism/scripts/r836_restore_natural_fixed_target_material.py
+            /topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+            /topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Verify and install the narrow pinned native upload repair
+        shell: bash
+        run: |
+          echo '7693f9c57c7218f8a1ccc561345af85be1dedd175cf5eb26c271b7519917a2f2  topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py' | sha256sum -c -
+          python topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py bootstrap --receipt "$RUNNER_TEMP/r836-upload-bootstrap.json"
+      - name: Recover the complete original terminal R825 archive and precise paid fixed-target initial
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo 'e210c4b7008e87408ad9795ba9be9f423352325a2e4c13dd54057ffad8b5c81e  topics/visible-flex-new-mechanism/scripts/r836_receive_natural_dirichlet_parent.py' | sha256sum -c -
+          python topics/visible-flex-new-mechanism/scripts/r836_receive_natural_dirichlet_parent.py --request "$R836_REQUEST"
+          cp "$RUNNER_TEMP/r836-upload-bootstrap.json" "$RUNNER_TEMP/r836-paid/r836-upload-bootstrap.json"
+      - name: Recover actual R809 material and prior signed cap input for the new physical reader
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/r825_receive_natural_material_parent.py
+          mv r825-sources r836-sources/r809-source
+          cp "$RUNNER_TEMP/r825-paid/transport.json" "$RUNNER_TEMP/r836-paid/r836-ancestor-transport.json"
+      - name: Solve for all height and horizontal material coordinates on the configured stages
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+          --request "$R836_REQUEST" --lane complete-fixed-height-and-horizontal-Dirichlet
+      - name: Preserve all native parent objects and new complete paid rows and geometry
+        if: always()
+        uses: ./.github/actions/visible-original-upload
+        with:
+          name: visible-r836-actual-height-horizontal-shape-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/r836-paid/
+          include-hidden-files: true
+          compression-level: 1
+          retention-days: 30
+          if-no-files-found: error
