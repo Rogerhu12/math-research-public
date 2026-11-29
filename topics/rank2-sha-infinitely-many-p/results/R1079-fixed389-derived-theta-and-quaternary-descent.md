@@ -537,3 +537,7 @@ $$
  \tau(gg')=\tau(g)+\eta(g)\tau(g').
 $$
 这是由 $(z+wj)(v+yj)=(zv-pw\bar y)+(zy+w\bar v)j$ 直接得到。特别地，在本文右置 $j$ 的约定下，$\tau(1+yj)=y\bmod p$。它把 $\tau(g)$ 在左乘时送至 $\tau(g)+y$，在右乘时送至 $\tau(g)+\eta(g)y$。当 $y$ 为单位时两个增量都非零。由此在 $p$ 处实际用到的是保 Hodge 线的二维仿射作用及原函数所在的切线系数；对右手 $O_{K,p}^{\times}$ 不变，并未对整个 $O_{B,p}^{\times}$ 取不变量。把 $\tau$ 在每个固定范数壳改写成 $zw/n$ 后，此局部作用与固定 $\delta_s^*$、$b$ 和 $k_s$ 全部仍在。好位幂等 $e$ 是先在真正 $\mathcal W$ 上消去管常数，然后转置为全部 $m$ 同源。其定义没有用到标量权四、$p$ 处最大阶不变的 Brandt 本征投影，不能从这条谐多项式壳式读出那种局部型。
+
+## 后续全域比较
+
+§18起移至[原Cartan扭体与整Heegner父迹续卷](R1079-original-cartan-torsor-and-integral-heegner-trace.md)，避免单文件超过100KB。原各节保留。

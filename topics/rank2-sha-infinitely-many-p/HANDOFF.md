@@ -7,12 +7,12 @@
 固定 E/Q、rank≥2、无穷不同 p 的通常全 Sha[p∞] 有限；固定有限族联合无穷可用鸽巢。有限 p、变曲线或条件接口均非完成。root 独占 refs/H/open/log/index；每结论即推，非FF或 cannot-lock-ref 立即实际 pull --rebase、核 README 差异、再推至成功，禁 force。两库每推前且至少每小时实际 pull；新规则只读 diff 立即执行，已读提交记此。已登记不重做。令牌只在命令行/进程，不入文件、提交或 API。
 根12无额外审批门；根16新代理须 gpt-6.2-astra/ultra。**数学执行仅公开 Actions：4CPU/16GB/6h，账户≤20并发**；本地仅文本、哈希、语法。根15不存可重算输出、log、矩阵，仅源/参数/run/hash。H<10KB、每MD<100KB、topic<200MB。
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
-[此前完整H](notes/2026-11-29-handoff-before-original-level-raised-cup.md)逐字保至R295§76/R1078§48/R1079§17及全部归档链；[此前完整open](open-before-full-f-and-horizontal-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
+[此前完整H](notes/2026-11-29-handoff-before-global-cartan-torsor.md)逐字保至R295§76/R1078§56/R1079§17及全部归档链；[此前完整open](open-before-full-f-and-horizontal-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
 
 - 最新实际pull --rebase：公开14:53:03 UTC/main 4f3f76f19ae94089e63dae8b9ba04980dae3e81b（2026-11-29），私库14:53:10 UTC/main 8a2cd9b843682a141ea566dbbeda788acdd5193b（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 **实际pull曾于14:53恢复；14:57执行器再次断连。** 10:55—14:42不可用期间依根README8用API逐条保存小文本，所有快照均未冒作pull。14:42短暂恢复后重建两库blob:none/稀疏/256历史；满盘阻断index/ref后活动gitdir/index/objects/工作树全置tmpfs，旧持久草稿保留。首两库成功公开14:53:03、私库14:53:10；最新实际提交见上。14:57创建提交进程被执行服务拒绝，API确认尚无该结论，恢复备用提交。完整经过及恢复路径见[恢复记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。恢复后检查残留修改、实际两库pull、只读README差异；API不计pull。
-2026-11-29 15:59:42 UTC备用通道已读公开 26c7d97bcfcff75d61c8487bb375544be59c9198、私库 1c28cecb12604805f761c69bf9dbc06e6b0bce0c；四README同blob、QUEUE保持。API不是pull。
+2026-11-29 16:13:37 UTC备用通道已读公开 14c9f05974ce929e4ee6d6984dff8fa8f8c753e8、私库 f341d25ecccc687630d013df3b1af3fc726322f0；四README同blob、QUEUE保持。API不是pull。
 15:51:06、15:52:50及15:55:57 UTC再次实际调用执行器均返回“No usable execution environment”。14:53的两库实际pull已超过一小时；当前无法完成新pull，未以API替代。执行器恢复后立即检查残留、实际pull --rebase并只读四README差异。
 已推R295至§56及§§58–76（§57待原稿）、R1077至§47、R1078至§37及§§41–56（§§38–40待原稿）。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
 
@@ -37,29 +37,17 @@ R295已推至§56及§§58–76，§57原稿待恢复；[完整续索引](notes/
 
 R1078已推§§1–37及§§41–56；§§38–40冻结原稿待执行器，§40另有原字节blob，未假登记。真实f±、1069平滑、负支负号与全部原CM尺度保全；[第二框卷](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)§§41–43真2/3回返和秩零伙伴24/3比；§44单S剪切=(2p/3η̄₂(S))RπV*；§45真三次F上的usual限制无p损失；§46原P的Miller全ℓ轨杯保其余互反素；§47四点Hilbert转置−3/8、π全迹无p损、β偏移保留；§48全4p²同点张量回两native源，非零来自i/j·j/i偏移，原中心仍未付。
 
-§49同一反射素的真实首升层惯性t≤vϖ(p)经CM异块与原秩零X成杯，新增ℓ边界非零，尚非旧H²。
-
-§50真闭点H¹=Z/p，一次p·升杯经Bockstein/Gysin回旧H²/p，并与原严格Mordell线配对为单位；不含秩上界。
-
-§51同源辅助素的实际评价张成全部D∨，共同一线因子化本身就含dim D≤1，不能免费假设。
-
-§52固定三二点F、权e₁²非p幂W及完整ℓ范数/H90给实际Hom块射线Zℓ(W)，所有位和真估价保全。
-
-§53修边后真实水平剩余是原4U成对二点，实际高层Hilbert差保p成本；一次平移权不能代权三母，usual剪切桥仍缺。
-
-§54实际Miller第二槽Y_ab=a uℓ dℓ、Y_B=0；dℓ在p未分歧，原单位杯于各p全零，单ℓ非零由其余ℓ位相消。
-
-§55同一Zℓ(Xᶜ)在π真正finite非零、β严格0、ℓ transverse；全共轭互反与未改动类的范数自杯均已付。
-
-§56固定CM伴随H²=0给旧Hom-H¹=Fp w；两signed首差全域等于uℓ[Zℓ(W)−locβZℓ/locβw·w]，原H²秩仍未受界。
+§§49–51真signed首惯性与秩零X成杯，新增ℓ边界非零；一次p成本经Bockstein/Gysin回旧H²/p，全部归一评价张成D∨，不含秩上界。§§52–54固定三二点F给真实Hom射线Zℓ(W)，K₂修边显原4U，但Miller第二槽全局落ℓ射线根且p地全零。§55同一Zℓ(Xᶜ)在π finite非零、β严格0、ℓ transverse；§56Weston给旧Hom-H¹=Fp w，两signed首差全域为uℓ[Zℓ(W)−locβZℓ/locβw·w]。原usual的I⁴桥及原H²秩上界仍缺。
 
 ## 固定 389a 的原导数
 
-[R1079](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)已推§§1–17。§§1–12保两原CM父、真BD–Zhang逐点图、两负升层及原全部Hecke/属角；§13以E^(−3)、E^5秩零扭和PT把H₀−H₁单位接原φ389，坏仍只杀H₀+H₁。§14精确E^(−15)中央比2把原无权和写成指定w=z_(1,r)(q₁)^+的评价，w≠0即原充分门，尚缺无穷p非零。§15真实OF·OK导子(√5)、Pic恰二；最大阶类数一不能并原两父，η₅扭的属差不受原未扭usual控制。
+[R1079](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)已推§§1–18。§§1–12保两原CM父、真BD–Zhang逐点图、两负升层及原全部Hecke/属角；§13以E^(−3)、E^5秩零扭和PT把H₀−H₁单位接原φ389，坏仍只杀H₀+H₁。§14精确E^(−15)中央比2把原无权和写成指定w=z_(1,r)(q₁)^+的评价，w≠0即原充分门，尚缺无穷p非零。§15真实OF·OK导子(√5)、Pic恰二；最大阶类数一不能并原两父，η₅扭的属差不受原未扭usual控制。
 
 §16在真W₂仿射Hecke模消管常数：p-new普通商±1与原a_p≠±1冲突，得eC=0、L=e(k_s t_s)，原父斜率非零。
 
 §17同一四元格的真位移zw/(bn)、真核角及完整Hecke壳已付；保p处仿射晶体型，原全壳无穷p非零仍缺。
+
+§18[全域Cartan续卷](results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)：原F=ΣjP_j下降真E[pᵇ]扭体，给满θ_b:J_Y[pᵇ]→E[pᵇ]、原Hecke及双负角；原c_b(q)全域等于θ_b* Kummer(完整无权父迹)。通常坏杀每层原像；指定父迹非零仍缺。
 
 ## 其他未闭原路线和禁重开边界
 

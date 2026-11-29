@@ -859,3 +859,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1078 §56：带符号升层首差的真实全域椭圆单位公式
 
 **已证明。** Weston对固定CM伴随的真正H²消失及Euler公式给旧H¹(K,L)=Fp·w；w来自原三二点函数。两种带符号升层首差经真实CM异块投影，与同一Zℓ(W)匹配惯性后，其全域旧差被β处ordinary条件唯一定为−locβ(Zℓ)/locβ(w)·w。该一维空间是Hom系数，不能代替原H²秩上界。 [完整证明](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。
+
+### R1079 §18：原各层单素类的全域Cartan扭体
+
+**已证明。** 固定原389a1的每个M=pᵇ|gcd(q+1,a_q)，真实全射影q标架上F=ΣjP_j与其整移位差下降为紧Cartan曲线Y上的E[M]扭体。尖点次数q−1消完整常数项，给满G_Q同态θ_b:J_Y[M]→E[M]及真Hecke/双负号；对完整CM父迹，原c_b(q)=θ_b* Kummer(P_q,K)在全域成立。Zhang原各层定义使通常坏杀所有这些真实像；指定父迹非零仍未证明。 [完整证明](results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)。
