@@ -1,5 +1,7 @@
 # 结论索引
 
+- **固定K₄消类与原Gaussian同角色三盘界（已证明）**：[R1291](results/R1291-original-fixed-K4-Artin-line-and-Gaussian-three-disk-bound.md)：除五个固定K₄(O_H)阶的有限素因子，同χ=ω⁻²的原二商包只有一条全局同态线；p≡7(12)、B_(p−3)good时，raw偶常数与奇三次项皆单位，故Gaussian至多3原粗盘。c=0包必非零；固定域约束全部±1分母，c≠0时与旧单位域同步筛给1/p²及(3p²−2)/p⁴。Fermat三边给同χ有限三重对数行；不假CM对照行非零，whole盘与变化域仍开。
+
 - **零标量的第二全局单位下降与原第三位（已证明）**：[R1290](results/R1290-original-first-case-Fermat-tangents-and-third-digit.md)：固定五域原c=0给Fermat切线第二标量c₁，真实p³提升满足一条迹方程；非零b时至多三个剩余值退化。Gaussian须c₁Trb=4Q₂且v_p(j−1728)≥4；Trb=0、Q₂≠0全排。正分母另受固定圆分Kummer筛，c₁=0仍须ℓ≡1(mod p²)或p在Fℓ为p次幂。不由有限盘或分母密度断言全局空。
 
 - **原Fourier旁列的有界原函数与第四端单平方读数（已证明）**：[R1289](results/R1289-original-Fourier-companion-low-pole-and-Cartier-square.md)：在原e=0时，实际旁列n₀的极阶p−2给n(z)=−v/3+δ³[T]≤2N+1/(12v)；真三挠平移及已付三个Cartier零允许第四端换成nθ₀。唯一有界原函数A=u²C_A/(1+X)^N，deg C_A=N−1且0/−1/最高系数皆单位；K₄=−3δu*/α·[z^(N−1)](1−z)^(2/3)C_A(z−1)H²。第四端零恰第二个指定极界原函数存在，尚未排其存在。

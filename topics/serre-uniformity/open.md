@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限素数、条件结论、低权/局部Abel/部分子群均不够。
 
-此前逐字状态在[最新open归档](open-archive-2026-11-29-before-integral-period-jets.md)，沿链保全部旧公式、来源、执行pins和关闭边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+此前逐字状态在[最新open归档](open-archive-2026-11-29-before-fixed-K4-line.md)，沿链保全部旧公式、来源、执行pins和关闭边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -16,23 +16,11 @@
 
 R1148同一canonical cusp φ_h(Ξ5,9;14)、全global H¹L3/5/9生成及共享γ5的p⁵群已付；p>C_cyc=exp(9^(224·9⁴))只给全局生成，共同cusp密度1/p²。原局部Bernoulli单位仍开；ℓ>p⁸全部affine labels可实现，不把大Chebotarev素数代affine空。原abelian−1整支与全部端点常数沿原文保留。
 
-### 原完整来源已付；继续实际算术值与全部深盘
+### 原完整来源与持续未付门
 
-本段压缩前全部公式、常数、角色、来源及运行pins逐字在[本次open前态](open-archive-2026-11-28-before-principal-CM-auxiliary.md)。归档只缩索引；下列尚开接口和所有原尺度均继续，不重做已登记结论。
+[R1131–81](results.md)的proper修正、全部raw/SV非cusp源、实际prime-to-p商与完整CM参考、原43格及LT同根塔均已付；逐式常数、μ₆/σγ/Π₂/Π₄、principal与全Bernoulli mask、Tate n⁻⁴、PD/normal/gauge、shear与correlation、两个未运行算法及全部pins保在[本次逐字前态](open-archive-2026-11-29-before-fixed-K4-line.md)。这里不新列已付source为缺口，不重跑原窗口。有限非CM Cartan I不自动提升；CM塔不冒充whole盘。原rs h−zab、β₃/β₅七支、共同cusp端点、中央mixed/carry以及所有实际Kummer/Frobenius值须同时满足。原source存在、可计算重建、辅助族与Θ范数均不自动排原共同纤维；大Chebotarev素数不代小aux。
 
-[R1156–60/R1172](results.md)原raw/SV全noncusp、GL₂/rank1下降、整triangle/S/U、ordered/BCH filling和全部三个V_n未平滑算子已付。原raw高/第二/最低中央源均存在，Π₄须Tate n⁻⁴并保λ∞与κ_n X₄γ₅；不得重列source缺口。一般共轭路径J_n/B_n的实际局部值及同源四线/cyclotomic端点仍须读取，不能用v_n单点乘法替实际quotient sum。n2异常43/127已由n5补，所有PD/normal/gauge边界沿原文保留。
-
-[R1147–53/R1155](results.md)原primitive/all-vector全p^n矩塔、D12 jet秩90、Λ°过渡、完整43格和实际Frobenius Taylor均已付；有限非CM Cartan I不自动提升。实际两abelian值及中心满足原rs h−zab障碍，β₃/β₅为零的七支、Har_p(1,3,4)、λ∞=21(1+p⁴)/11及全部原CM底参数不删。原有界高函数窗口是28e+p−1，不改成coefficient12。真正同源组合非零与全部深盘仍开。
-
-[R1170–76](results.md)原三族SS Brandt/Hecke余有限单位理想、affine参考差、同一μ₆外足够辅助族与全部矩阵RHS来源已付。允许ℓ>p，不把大aux替空的affine像；一般参考的shear/Δ/corr必须实读。W A=D重建两abelian，完整43维Frob的pure n+28位后42未知线性求解及原−1 fibre pure算法均合法，**尚未数值运行**。不存在外来未知γ₅输入，但原F₀实际非零和whole盘没有由算法存在性关闭。
-
-[R1163–68/R1174/R1177](results.md)原四次Weil morphism、全部prime-to-p source/trace、全SS Aut相容CM参考、真实PD/SDR/Γ_p、全部normal14/28和exact/Cor/primitive修正已付。syntomic S的physical坐标是−S；中心仍b(S,S)−H，不能翻H⁰号或删原correlation。e=c_BCH−Q_actual(X+ΔX,Y+ΔY)+Q_ref(X,Y)及Q_s的全shear保持；最高权零分类不附送actual矩消失。generic四线退化须用真实S₃/五项/退化适配分解，不能略correction。
-
-[原Gaussian高窗](notes/2026-11-28-original-Gaussian-two-digit-Hurwitz-reduction.md)已付所有低heat/完整三商Fay读取、首p共振forcing及核阶≤2p+15；保σ/CM gauge、odd–odd、全部carry和H_p=0后的低卷积。corr并非原mask新增观测；joint/未平滑指定值继续。原Π₂ η₈槽及完整Tate最低槽不删。
-
-[R1180–81](results.md)同一ζ的LT绝对校准、所有奇r≤p−2的F_r及原未平均(r−1)!B_(p−r)/r、η★=1已付全部坏支；同一CM整Teich全p^n norm和完整global endpoints保root kernel及实restriction单射。只适用于真实CM I∞，不冒充非CM有限I或whole盘。原U_E/σγ/root phase全保，不新增global源。
-
-[R1125](results/R1125-original-full47-rational-point-classification.md)原完整47Q恰八CM、全部4513 whole盘/全维高度与后到q²审计已成；41/47和旧窗口不重跑。真实run/source/hash沿前态。一般p的相对Frobenius、SS实际中央值和小aux affine像继续。
+[R1125](results/R1125-original-full47-rational-point-classification.md)完整47Q恰八CM、4513 whole盘已成，41/47及旧窗口不重跑；真实source/run/hash沿逐字前态。一般p仍须控制实际SS中央值、相对Frobenius与whole深盘。
 
 ## O1：原两jet及真实p进位
 
@@ -117,6 +105,8 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7与bad Bp−7/good Bp−5下Hankel det−T
 [R1288](results/R1288-original-fixed-Heegner-Gaussian-disks-and-denominator-Kummer.md)：同一有序Legendre梯度给实际原Cartan粗盘，p≡7(12)的Gaussian只准x̄=1/2及一种quartic twist；除b≠0且Trb=q_p(2)=0外，每个固定d,p至多一粗盘，未排盘内点。c≠0时固定L=H(A[p],√[p]x_A,√[p](1−x_A))约束−1/＋1分母，比例1/p及(3p−2)/p²。c=0且有全裂q=kp+1、3^φ(k)<q<p²时以真4p迹/CM域排；不假设小q总存在。
 
 [R1290](results/R1290-original-first-case-Fermat-tangents-and-third-digit.md)：固定五域原c=0给Fermat切线第二标量c₁，真实p³提升满足一条迹方程；非零b时至多三个剩余值退化。Gaussian须c₁Trb=4Q₂且v_p(j−1728)≥4；Trb=0、Q₂≠0全排。正分母另受固定圆分Kummer筛，c₁=0仍须ℓ≡1(mod p²)或p在Fℓ为p次幂。不由有限盘或分母密度断言全局空。
+
+[R1291](results/R1291-original-fixed-K4-Artin-line-and-Gaussian-three-disk-bound.md)：除五个固定K₄(O_H)阶的有限素因子，同χ=ω⁻²的原二商包只有一条全局同态线；p≡7(12)、B_(p−3)good时，raw偶常数与奇三次项皆单位，故Gaussian至多3原粗盘。c=0包必非零；固定域约束全部±1分母，c≠0时与旧单位域同步筛给1/p²及(3p²−2)/p⁴。Fermat三边给同χ有限三重对数行；不假CM对照行非零，whole盘与变化域仍开。
 
 ## O4：同一actual格、完整MW与指定CM盘
 

@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：1dfe72e450bdac9511aa0be4ee558a08d2898b98**（2026-11-29T02:03:35Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：94edcfe087187f8d46920d4756bfa85b864f85c3**（2026-11-29T02:10:59Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 会话环境曾失联及磁盘满，已保全候选并将本会话partial clone移至/tmp；原路径仍可用，全部经过沿log。root管main，代理只写candidate；数学程序仅公开Actions，本地只文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，非快进立即rebase重试。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-second-elliptic-quotient.md)、[最新open前态](open-archive-2026-11-29-before-integral-period-jets.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-fixed-K4-line.md)、[最新open前态](open-archive-2026-11-29-before-fixed-K4-line.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -22,9 +22,7 @@ R1234/36/41原e=K₄=0恰T_N=T_m=0、N..5N+3零平台。R1247/48/51保全部carr
 
 [R1278](results/R1278-original-Fourier-jets-at-the-marked-two-torsion-point.md)原P(V)=1/3∫_(−v)^V(w+v)^m(w−v)^N dw及有理二挠x=Ψ给同一P的第p−1、p−4..p−1系数；第四行全部−8v常数保留。共同零仍开。
 
-[R1284](results/R1284-original-Fourier-Pade-common-zero-and-distinct-pole-bound.md)原Padé gcd次数c、零阶d满足3c−d+ε₁+B≤N，d≤⌊N/2⌋，至少⌈N/2⌉不同极点；原双零恰d≥2，尚未排d=2。
-
-[R1286](results/R1286-original-second-elliptic-quotient-and-separated-Fourier-residues.md)：R1278原P完整等于Padé靶的倒数齐次化；同一genus4上第二degree3商给H₊=(δα)⁻¹η^(−p)Ψ₂，无未知p次幂。第四源在二挠点只留K₄简单极、三挠点只留e的三级极；全相对Frob和常数明确。由真三挠平移的安全高阶误差，原e是单位倍Σbinom(4N+3,i)²，K₄为同一c_i向量的全部定权非对角自相关；未删其余项，非同时零仍待。
+R1284原Padé给3c−d+ε₁+B≤N、d≤⌊N/2⌋，双零恰d≥2仍开。R1286原P为同一Padé靶的倒数齐次化；第二degree3椭圆商分离K₄二挠简单极与e三挠三级极，e为单位倍Σbinom(4N+3,i)²、K₄是同一向量全部定权非对角自相关。真平移、相对Frob及全部常数沿原文，不删其它项。
 
 [R1289](results/R1289-original-Fourier-companion-low-pole-and-Cartier-square.md)：在原e=0时，实际旁列n₀的极阶p−2给n(z)=−v/3+δ³[T]≤2N+1/(12v)；真三挠平移及已付三个Cartier零允许第四端换成nθ₀。唯一有界原函数A=u²C_A/(1+X)^N，deg C_A=N−1且0/−1/最高系数皆单位；K₄=−3δu*/α·[z^(N−1)](1−z)^(2/3)C_A(z−1)H²。第四端零恰第二个指定极界原函数存在，尚未排其存在。
 
@@ -44,11 +42,13 @@ R1271全模2为S3，反圆分三次导子仅1或2且保单位像；纠缠分母�
 
 公开Actions已成：run46212590954/job141189401610，source c348e706987136d14068f26f1a3324dca4fa1938，01:45:05Z success。完整p≤8788、16域、survivors=[]；源码及certificate完整SHA256沿[R1282](results/R1282-original-quartic-Cartan-character-and-all-class-three-quotients.md)与[回执](notes/2026-11-29-original-class-three-trace-check.md)。原手动API限额及权限403已记录，以获授权的路径限定push入口完成，不重跑。
 
-[R1287](results/R1287-original-fixed-Legendre-unit-line-and-first-lift.md)：五个固定S3域H中Cl(H)[p]=0；Minkowski给三次域h≤28，实际CM单位用范数/判别式界排全部p>37指数例外。故原有序交比[x_F]=c[x_A]、[1−x_F]=c[1−x_A]，唯一同一c∈Fp贯穿六标记及三p位。真实l(u)=(u^p/σu−1)/p给Tr(z^p l(x))=−Σz^i/i及首提升的精确仿射线；保c=0、b=0和trace退化，不能由模p²同余推出CM。
+R1287五固定S3域Cl(H)[p]=0且实际CM单位模p成Std，全部p>37无指数例外；唯一同一c给[x_F]=c[x_A]及[1−x_F]=c[1−x_A]。l(u)=(u^p/σu−1)/p的迹等式固定首提升；c=0、b=0与trace退化全保，不由模p²同余推CM。
 
 [R1288](results/R1288-original-fixed-Heegner-Gaussian-disks-and-denominator-Kummer.md)：同一有序Legendre梯度给实际原Cartan粗盘，p≡7(12)的Gaussian只准x̄=1/2及一种quartic twist；除b≠0且Trb=q_p(2)=0外，每个固定d,p至多一粗盘，未排盘内点。c≠0时固定L=H(A[p],√[p]x_A,√[p](1−x_A))约束−1/＋1分母，比例1/p及(3p−2)/p²。c=0且有全裂q=kp+1、3^φ(k)<q<p²时以真4p迹/CM域排；不假设小q总存在。
 
 [R1290](results/R1290-original-first-case-Fermat-tangents-and-third-digit.md)：固定五域原c=0给Fermat切线第二标量c₁，真实p³提升满足一条迹方程；非零b时至多三个剩余值退化。Gaussian须c₁Trb=4Q₂且v_p(j−1728)≥4；Trb=0、Q₂≠0全排。正分母另受固定圆分Kummer筛，c₁=0仍须ℓ≡1(mod p²)或p在Fℓ为p次幂。不由有限盘或分母密度断言全局空。
+
+[R1291](results/R1291-original-fixed-K4-Artin-line-and-Gaussian-three-disk-bound.md)：除五个固定K₄(O_H)阶的有限素因子，同χ=ω⁻²的原二商包只有一条全局同态线；p≡7(12)、B_(p−3)good时，raw偶常数与奇三次项皆单位，故Gaussian至多3原粗盘。c=0包必非零；固定域约束全部±1分母，c≠0时与旧单位域同步筛给1/p²及(3p²−2)/p⁴。Fermat三边给同χ有限三重对数行；不假CM对照行非零，whole盘与变化域仍开。
 
 ## O4：actual格、完整MW和指定CM盘
 
