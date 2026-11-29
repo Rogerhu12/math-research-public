@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **已证明／simple-B整位置代数、真实尺度消元及两参数全31物理系数模型** — [R150-appendix-unit211-simple-B-whole-position-algebra-true-scale-recovery-and-two-parameter-full-physical-gradient-model.md](results/R150-appendix-unit211-simple-B-whole-position-algebra-true-scale-recovery-and-two-parameter-full-physical-gradient-model.md)：R6+首一C2完整位置每图≤12，含∞/原重数；原FP旧单位系数消ξ并付S，固定K的四Γ/Ξ使4mean+16P+11N全部普通双向，整平方/立方étale尺度反向重建。0执行，非临界长度或排空。
+
 - **已证明／n=Q0原T基全mean恢复及h、kappa、f单位** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-zero-D-quadratic-moment-original-recovery-and-kappa-unit.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-zero-D-quadratic-moment-original-recovery-and-kappa-unit.md)：Gramdet−W直接付真基，完整D交叉给K/C两式，h0用λ²与3λ+1保nil返1；κ0实际完整N/P和同m给三余系数，显式常数192322。只该面付h/κ/f，零程序，余两参仍开。
 
 - **首次登记／唯一半权完整五原种子二十列与泛χ普通覆盖** — [2026-11-29-essential-four-unit-four-unique-half-five-original-seeds-whole-quartic-generic-chi-cover-first-8542-input.md](notes/2026-11-29-essential-four-unit-four-unique-half-five-original-seeds-whole-quartic-generic-chi-cover-first-8542-input.md)：源1db903f9/16633B，最终输入08e75cf6/11626B；全3外围、原一矩、完整Nw的20列先成，120s/1GiB，固定1再旧unit四次，末六原完整回纯χcover，不含因式/常数域尾，尚0次数学。
