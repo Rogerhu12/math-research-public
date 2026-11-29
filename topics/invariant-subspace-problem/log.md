@@ -174,3 +174,9 @@
 - 完整C8全QQ因子乘回、每域全部12先成后固定序生成，只用原support；未付整f^m保留，域内1须先实际base ordinary12/den返回。
 - 每域原重数和全部乘积粘合用准确差幂/乘积式的完整有限DAG，所有base叶实际展开核对，巨大总乘子明确未展开。数学0预执行，仅AST204与文件hash。
 - 新增课题外workflow invariant-subspace-8542-nzero-lambda-dzero-c8-first.yml，唯一120秒/1GiB/外135；先实际pull查README，actual待；B38另保共同D正幂避免扩大C8余图。
+
+2026-11-30 06:45 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 最终61e6ef50全稿已读，纠正未执行6fcfa5c跳过C8整因子过宽的问题；最终全B38因子皆处理并保真实D正幂。未执行草稿不算运行，源码不加新单位。
+- 各域先成8投影/8真实den与12原num/den；固定序只用旧support或support*D正幂，全部原重数和完整普通有限DAG，未付gcd整因子保留。
+- 源码49369B/SHA7d44785e，最终输入只修两相对链接为14342B/SHA76074dd2；仅静态AST291及hash，数学0预执行。独立C8 run46318506002已全D0成功，另条详刊后与实际D正幂组合。
+- 新增课题外workflow invariant-subspace-8542-nzero-lambda-b38-all-fields-first.yml，唯一120s/1GiB/外135；实际pull逐次查两README，私库22:32:42实际pull状态正确。

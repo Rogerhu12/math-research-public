@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **执行前登记／λ=−µ 的B38所有整常数域、全部十二原来源与真实D正幂FIRST** — [2026-11-29-three-neighbor-nzero-lambda-minus-mu-B38-all-constant-fields-whole-twelve-first-8542-input.md](notes/2026-11-29-three-neighbor-nzero-lambda-minus-mu-B38-all-constant-fields-whole-twelve-first-8542-input.md)：source61e6ef50/49369B/SHA7d44785e，最终input40495db7/14342B/SHA76074dd2（只修两条相对链接）。不跳任何C8共有因子；全因子原重数、全部8投影和12原num/den先成，固定序，ordinary base实际返回，厚化及总glue有限DAG保真实D正幂；独立D0成功随后组合。数学0预执行、AST291，唯一120s/1GiB/135，actual待。
+
 - **执行前登记／λ=−µ的D0整C8、全部QQ域及十二原来源FIRST** — [2026-11-29-three-neighbor-nzero-lambda-minus-mu-Dzero-whole-C8-twelve-originals-first-8542-input.md](notes/2026-11-29-three-neighbor-nzero-lambda-minus-mu-Dzero-whole-C8-twelve-originals-first-8542-input.md)：source d0fd434f/27764B/SHA91d15b66，input5f62069a/10233B/SHA29c5ac79；全部12先成且C8原组合展开回乘，一次完整factor+每个整QQ域固定12标签；base实际num/den身份后，原重数及全glue保明确有限普通DAG。静态AST204节点而数学0次，唯一120s/1GiB/135，不倒D或选根，actual待。
 
 - **已证明／λ=−µ整支的D列常数项α为原单位** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-lambda-minus-mu-constant-D-coefficient-zero-face-is-empty.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-lambda-minus-mu-constant-D-coefficient-zero-face-is-empty.md)：σ0面只用三原mean+完整PD；真付c后两线性恢复，24c²Le=bPe、12c²L0=−bP0及R3=6Pe+(1−12b)P0，固定7阶整数伴随非零mod5返普通常数。全部差幂/清分母回原标签保非约化厚度，不倒D、不迁κ0，0数学执行。
