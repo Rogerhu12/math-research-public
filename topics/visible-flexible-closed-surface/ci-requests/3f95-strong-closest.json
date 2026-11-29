@@ -1,19 +1,22 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "purpose": "Restore the exact four accepted canonical physical fields through 97d, then continue the same complete metric and fixed positive material chart using physical area and capacity directions. Each new field requires actual whole-circle spectral improvement and its own continuous whole geometry. Inspect two-rim energies on the actual parent and selected child.",
-  "parentRun": 46315510425,
-  "parentField": "97d2d135fcd4318f8d0cdaa267ccd8e274b5d06d258370eaee653b74947eb6ad",
-  "parentChart": "f8343af37d7f06d93abc1cd79de263a1a2ba47d225f155ae220bb6f9d6974c23",
-  "metric": "fda33efc09ee618d99e9f6aecde3289344d720e0d015d1bb0288bbd50f9b7bb7",
-  "canonicalGrid": [
+  "requested_at_utc": "2026-11-29T23:44:00Z",
+  "purpose": "Continue the actual complete strong metric. Historical inputs may use their certified canonical lineage; any changed regenerated input is a separate immutable metric and pays its own collar, disk and complete bridge before continuation.",
+  "historical_parent_run": 46315510425,
+  "historical_parent": "97d2d135fcd4318f8d0cdaa267ccd8e274b5d06d258370eaee653b74947eb6ad",
+  "historical_chart": "f8343af37d7f06d93abc1cd79de263a1a2ba47d225f155ae220bb6f9d6974c23",
+  "historical_metric": "fda33efc09ee618d99e9f6aecde3289344d720e0d015d1bb0288bbd50f9b7bb7",
+  "continuation_steps": 20,
+  "step_budget_minutes": 275,
+  "canonical_grid": [
     699,
     1447
   ],
-  "parentPeak": 0.0003226233540504045,
-  "steps": 8,
-  "continuousGeometry": "Every accepted physical field; only explicit unresolved boxes or the verified sharper-diameter rejection permit smaller step fallback.",
-  "no_artifacts": true,
-  "sourceSHA256": "b2f94a9530977753e4733884d5f5c209de2a3014d4745de114cef97803efea00",
-  "physicalIntegrals": "Finite quadrature observations and actual position derivatives; no directed capacity or boundary-energy claim.",
-  "workflowCommit": "c91b5f52a38abb276c01b0f28f047c2524b0ebec"
+  "source_commit": "5172e82e4353216d3f4fa5ee53c4c71bbf0683c6",
+  "source_sha256": "3e980352eee64acb1c9905911fa0e29b431b6353112465d40e2b9e2b7170c1e6",
+  "geometry_source_commit": "66f2559e9c3528553c86e784380098103667626f",
+  "geometry_source_sha256": "11bf99757c4fa8a7d6411d6e4d51e2605d65418576cce4d998c45cad9e2178da",
+  "workflow_commit": "298566cb09f6c20f2d0027bdd70f350a0f68a2b8",
+  "physical_integrals": "Actual quadrature energies and shape derivatives; directed meridian observations are separately identified. No finite quadrature is a directed DN certificate.",
+  "no_artifacts": true
 }
