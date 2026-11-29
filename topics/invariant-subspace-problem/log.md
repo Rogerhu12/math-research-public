@@ -510,3 +510,9 @@
 - 根手推pair Euler递推与全Λ(YE²)五项，逐项核未施H的原EA−EB；w三ordinary导数均有准确原标签，不以受限权重求导替代。
 - 根逐式核原四mean=(I,B,C,Q)双向矩阵及完整EC/ED，所有逆仅旧a/c/d/s与原rank图；Z/δ/T/L/J零全保。五真列与加权和接回原六mean，无数学执行。
 - 本条只整理真正原输入以继续剩余全unit物理三jet；不重做已登记闭支，不称整个degree2或ISP完成。
+
+2026-11-29 18:39 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 根全文核f0f42：完整N第五jet普通标签、Hankel递推和积差覆盖、原五列投影及U²/U³完成环均成立；不以亏格猜未知奇点。
+- 根手核K的A2/−6全部polar系数与两Wronskian四次；cone经权UFD/Veronese真实概形像得权五次、Hilbert 5n−1；低秩quadric由积分非退化排除。
+- 根补(13h)齐次普通插值，B/C/Z任一∞保；整A0/∞primary提升准确。rank9两普通cusp和rank10唯一cusp范围严格区分，16仅marked位置，不替代全部临界长度。
+- 四次全Artin基、二元二次全降头/有序根和线性a/Z恢复均保；不额外执行数学程序，继续未分歧及真实权尺度/完整原梯度。
