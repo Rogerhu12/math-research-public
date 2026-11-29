@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [完整 N1 范数排除 f0 的整个第一 NV 因子](results/R150-appendix-unit211-W-b0-f-zero-entire-first-NV-factor-original-N1-norm-exclusion.md)：唯一2.521秒实际返G110及全因式，无63次因子；与既刊不可约C63原必要式Bézout合成整个Fp1009原商为零，T+uσ在真f0商为单位。
+
 - [几何头整零的六纯权条件与普通正幂提升](results/R150-appendix-unit211-Phi-zero-beta-zero-geometric-head-six-weight-values-positive-H-power-and-ordinary-field-lifts.md)：六个原权式先清实际八源标签，以G=dh−Hζ正幂消H；最终纯s覆盖及全部QQ常数域的原8+φ提升有完整证明，尚无计算排空声明。
 
 - [线性 Schur 质量与正临界多项式次数窗口](results/R267-appendix-linear-schur-mass-budget-and-positive-critical-polynomial-degree-window.md)：质量≤q/32无须保真空即排除；固定标量界e^0.01可付；实际近压缩且保真空的多项式次数≤q^(2/3)/1000，任意头、速率、相位的原根列仍发散。

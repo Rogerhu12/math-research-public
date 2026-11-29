@@ -1,0 +1,290 @@
+{
+  "schema": "isp-8542-compact-exact-execution-metadata-v1",
+  "session": "Astra-ISP-8542378f-20261127",
+  "subject": "W/b0 f=0: complete first NV factor exclusion by new original N1 norm",
+  "scope": "Fp1009, original paid-unit W/b0/f0 chart, T+u*sigma=0; no characteristic-zero claim in this receipt",
+  "formalLeaf": "R150-appendix-unit211-W-b0-f-zero-entire-first-NV-factor-original-N1-norm-exclusion.md",
+  "source": {
+    "basename": "2026-11-29-unit211-W-b0-f-positive-first-NV-factor-new-N1-eightfold-original-norm-mod1009-8542.py",
+    "gitBlob": "3efcd3a3c23e9edf1a86212dc64adee9e3283043",
+    "sha256": "1f837a8a76ec76ebd16b88954cd07af8cff96b3691c5844429307518ba20f6df",
+    "bytes": 24391,
+    "commit": "9f139cde825a94a0249c1a5145998c56b672cd95",
+    "inputGitBlob": "4ff66519443c0146560b6d8d644d04cc645f444b",
+    "inputBytes": 10977,
+    "inputSHA256": "7600a52c18cc19f1df13a8771d31bc0be5106561aef4034ad7b7240b823a0a15",
+    "sourceInvocations": 1,
+    "innerDeadlineSeconds": 120,
+    "innerAddressSpaceMiB": 1024,
+    "outerSeconds": 135
+  },
+  "execution": {
+    "kind": "local Linux terminal Python",
+    "actionsRun": null,
+    "startedUTC": "2026-11-29T04:02:05.376470+00:00",
+    "finishedUTC": "2026-11-29T04:02:07.897554+00:00",
+    "elapsedSeconds": 2.5210655580012826,
+    "mathematicalLastSeconds": 2.468105469997681,
+    "maxChildRSSKiB": 48568,
+    "exitCode": 0,
+    "outerTimeout": false,
+    "pythonVersion": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "pythonFlintVersion": "0.9.0",
+    "readCommit": "9f139cde825a94a0249c1a5145998c56b672cd95",
+    "rulesGitBlobsRead": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    }
+  },
+  "observedOutput": {
+    "records": 5,
+    "stdoutBytes": 11689,
+    "stdoutSHA256": "ec717132daf57f4b247b9f2049f4bf3485d2e59129b3b2780b1f100cd8b6b206",
+    "stderrBytes": 0,
+    "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "unparsedStdoutCount": 0,
+    "completeLocalReceipt": {
+      "bytes": 19816,
+      "sha256": "c5753a24fd6066b04dfcc0d019a0fc9292ec9f8143c9bf6f951db44d76db91be"
+    },
+    "readOnlyReassemblyMatchesDriverBytesAndSHA256": true,
+    "rawStdoutAndReconstructibleCoefficientsOmitted": true
+  },
+  "completedStages": [
+    {
+      "stage": "new_N1_complete_polar_and_original_triangular_recovery",
+      "seconds": 1.196108552001533,
+      "completeRawPolarReturned": true,
+      "threeCompactTraceIdentitiesReturned": true,
+      "ordinaryN0P1E0E2E3Returned": true,
+      "ordinaryQLambdaQInverseReturned": true,
+      "originalNames": [
+        "complete_original_N1",
+        "complete_original_N4_value",
+        "original_b0_Lb"
+      ]
+    },
+    {
+      "stage": "new_complete_N1_eight_basis_multiplication_matrix",
+      "seconds": 1.7425964499998372,
+      "matrix": {
+        "bytes": 5868,
+        "columns": 8,
+        "nonzeroEntries": 64,
+        "rows": 8,
+        "sha256": "81876618b2730b1f92a0be1513a8d873751ebc9bd79afd867d211590376111da"
+      },
+      "allEightOrdinaryColumnsReturned": true
+    },
+    {
+      "stage": "new_N1_nonzero_norm_and_full_first_adjugate_return",
+      "seconds": 1.781976129001123,
+      "norm": {
+        "denominator": {
+          "bytes": 23,
+          "degree": 10,
+          "sha256": "2aaf7d186b55273c338f410081e57b7f6942c2c55d33968e71b1da06df3862e2",
+          "terms": 1
+        },
+        "numerator": {
+          "bytes": 448,
+          "degree": 113,
+          "sha256": "fa7d7ef093028a79dc7b753edf02c2f58866572bd8d0098ae178e6c1f0a48dca",
+          "terms": 114
+        }
+      },
+      "allEightMatrixCoordinatesReturned": true,
+      "firstAdjugateNumeratorDegrees": [
+        106,
+        106,
+        105,
+        104,
+        104,
+        104,
+        103,
+        102
+      ],
+      "firstAdjugateDenominatorDegrees": [
+        11,
+        11,
+        11,
+        11,
+        9,
+        9,
+        9,
+        9
+      ],
+      "finalNormAndAdjugateDenominatorsOnlyOldZetaPowers": true
+    },
+    {
+      "stage": "new_N1_norm_three_complete_originals_pure_zeta_support",
+      "seconds": 2.465003910998348,
+      "terminalPureZetaDenominator": {
+        "bytes": 27,
+        "degree": 12,
+        "sha256": "50d66ec2d9d961aa5dea601710ac6aa2bb38c13c14ce501890c5d841c708ed87",
+        "terms": 1
+      },
+      "simultaneousActualCommon": {
+        "bytes": 55,
+        "degrees_zeta_lambda_inverse_u": [
+          3,
+          0,
+          0
+        ],
+        "sha256": "4c0a6eea77a3d1af59a514a41166f2367cdbaea1aa3a86af548ba220a4fa80db",
+        "terms": 4,
+        "totalDegree": 3,
+        "zero": false
+      },
+      "ordinaryPureZetaTarget": {
+        "bytes": 1663,
+        "degrees_zeta_lambda_inverse_u": [
+          112,
+          0,
+          0
+        ],
+        "sha256": "b80ac1322d651df4fa9d3657ef1657872a03c833a2bfa8a5696f6051f0921f16",
+        "terms": 111,
+        "totalDegree": 112,
+        "zero": false
+      },
+      "removedOldZeta": {
+        "bytes": 7,
+        "degree": 2,
+        "sha256": "7ead7f2ac1f175e1650b7a7b433f7cbdca3ae29ff06e6ff5c5199d17b731658c",
+        "terms": 1
+      },
+      "removedOldZetaGcdLayers": 2,
+      "normalizedNewSupport": {
+        "bytes": 437,
+        "degree": 110,
+        "sha256": "181b86074fff4789e2f9036d677552a386a98fccc65a8ebd1f0a8d6102831b56",
+        "terms": 111
+      },
+      "ordinaryAllOriginalDenominatorsTarget": {
+        "bytes": 118548,
+        "degrees_zeta_lambda_inverse_u": [
+          126,
+          13,
+          12
+        ],
+        "sha256": "38aebea51cd7b93a7177409f5346446dd181dd7319bae9a6e0e825bc7921e384",
+        "terms": 7568,
+        "totalDegree": 143,
+        "zero": false
+      },
+      "fullThreeOriginalAndOrdinaryDenominatorReturns": true
+    },
+    {
+      "stage": "new_N1_support_complete_factorization_and_old_C63_comparison",
+      "seconds": 2.468105469997681,
+      "completeNewFactors": [
+        {
+          "factor": {
+            "bytes": 7,
+            "degree": 1,
+            "sha256": "583222f5a677efbc09c568332540303d066e341bd50a453f1b9db6bc6a04863d",
+            "terms": 2
+          },
+          "multiplicity": 1
+        },
+        {
+          "factor": {
+            "bytes": 7,
+            "degree": 1,
+            "sha256": "c02cbd4631d9e470be6c1dbdcaa0ea5e26531e78aaf6d7bb4cd4e98c4ba46245",
+            "terms": 2
+          },
+          "multiplicity": 8
+        },
+        {
+          "factor": {
+            "bytes": 7,
+            "degree": 1,
+            "sha256": "e8965fe3414f3b3f5178f03092f9d68ff88ebba98fe93652d53b6e41f2b6e65d",
+            "terms": 2
+          },
+          "multiplicity": 1
+        },
+        {
+          "factor": {
+            "bytes": 15,
+            "degree": 3,
+            "sha256": "6f7353c1b77164a4f5c6889e76e07f030252be7a15f072f1766a83e72e6a8588",
+            "terms": 4
+          },
+          "multiplicity": 1
+        },
+        {
+          "factor": {
+            "bytes": 56,
+            "degree": 14,
+            "sha256": "fdb84f76205d12bd9fcf7636711fa7df51359a7817d8a4167c8b9dcad77a790f",
+            "terms": 15
+          },
+          "multiplicity": 1
+        },
+        {
+          "factor": {
+            "bytes": 326,
+            "degree": 83,
+            "sha256": "b7f6b778a2fee7455ff87e7996c7bba38c8d519542689787a75da0897c4e7ff4",
+            "terms": 84
+          },
+          "multiplicity": 1
+        }
+      ],
+      "fullNewFactorProductReturned": true,
+      "oldEstablishedC63Profile": {
+        "bytes": 252,
+        "degree": 63,
+        "multiplicity": 1,
+        "sha256": "d833dd23363a57fb25c36bf1ec3011ea96a46ad090c436c27302ffa756ba92f0",
+        "terms": 64
+      },
+      "oldEstablishedC63Formal": "R150-appendix-unit211-W-b0-f-zero-first-NV-factor-C63-original-cover-and-504-parameter-length.md",
+      "possibleCommonFactorIndices": []
+    }
+  ],
+  "finalStatistics": {
+    "baseInverseReturns": 50921,
+    "coefficientDivisionReturns": 250650,
+    "coefficientInverseReturns": 12,
+    "commonReturns": 1,
+    "factorProductReturns": 1,
+    "monicOrdinaryReturns": 9,
+    "mpolyDivisionReturns": 13347,
+    "newActualDenominatorReturns": 2,
+    "newDeterminantPivots": 8,
+    "newMatrixCoordinateReturns": 8,
+    "newN1ColumnReturns": 8,
+    "newOrdinaryNumeratorReturns": 1,
+    "newPolynomialDenominatorReturns": 1,
+    "oldDenominatorChecks": 329,
+    "paidGcdLayers": 68,
+    "rationalInputIdentities": 25,
+    "rhoOriginalIdentities": 18
+  },
+  "logicalConclusion": {
+    "newNecessaryOriginalIdealElement": "G110(zeta)",
+    "oldNecessaryOriginalIdealElement": "irreducible monic C63(zeta), multiplicity one after all prior closed factors were paid",
+    "reasonCoprime": "Complete irreducible degrees of G110 are 1,1,1,3,14,83, with multiplicities 1,8,1,1,1,1; none has degree 63.",
+    "finalStep": "Abstract ordinary univariate Bezout combines the two fully returned original ideal elements to 1.",
+    "wholeNamedFirstNVFactorExcluded": true,
+    "zeroAndNonreducedComponentsExcluded": true,
+    "firstNVFactorUnitOnlyInCurrentFp1009FZeroOriginalQuotient": true,
+    "noNewComputedBezoutCoefficientsAgainstC63Claim": true
+  },
+  "boundaries": {
+    "noOldC63CoefficientsLoadedOrRegenerated": true,
+    "noOldFourMeanThirtyTwoColumnsOrFrozenFieldTailEntered": true,
+    "noBvSupportOrWithdrawnGenericC124CoverUsed": true,
+    "noSupportNormInverse": true,
+    "noGaussianPivotPaid": true,
+    "noWholeFZeroOrWholeWExclusionClaim": true,
+    "noCharacteristicZeroLiftInThisReceipt": true,
+    "noOrdinaryHilbertISPClaim": true,
+    "readOnlyReceiptPreparationNoMathematicalExecution": true
+  }
+}
