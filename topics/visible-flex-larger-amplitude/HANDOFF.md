@@ -37,4 +37,4 @@ root于2026-11-29T11:23:23.974758+00:00在公共Actions临时partial sparse clon
 <!--run104-real-marked-area-and-shear-->104 [实测](notes/run104-real-marked-area-and-shear-46239025509-1.json) 双README真pull 850355eb0fa9928cd95301f530d3b78d01a84d7b
 <!--run100-screened-physical-two-rim-tori-->100 [实测](notes/run100-screened-physical-two-rim-tori-46234388745-1.json) 双README真pull 149ba08b1001a792a4f59c7b18ab54dd4653748e
 <!--run102-physical-cartesian-response-tori-->102 [实测](notes/run102-physical-cartesian-response-tori-46237795502-1.json) 双README真pull c37d3ab4a34994935f982d1c66d5b310166bcb53
-<!--run116-signed-area-normal-spheres-->116 [实测](notes/run116-signed-area-normal-spheres-46255233533-1.json) 双README真pull e5234135023a6309927a1d31e7263e7598c62c82
+<!--run116-signed-area-normal-spheres-->116 [实测](notes/run116-signed-area-normal-spheres-46255233533-1.json) 双README真pull 24731b16a85b6025b2efaeed656a59794d4f8216
