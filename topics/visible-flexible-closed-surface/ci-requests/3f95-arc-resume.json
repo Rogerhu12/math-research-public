@@ -1,9 +1,13 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "source": "4fd7392b3ebb6a593398e8d8d3810cad1813efda",
+  "revision": 2,
   "historicalArchive": "f920c3fee5dde4d507789152d287bd520b89de10",
-  "request": "recover actual two-parameter fixed target; preserve strict historical byte checks; if different explicitly identify a separate current target; continue same target at 96 and constrained two-grid spectral descent",
+  "request": "archive entire historical topic including native notes; identify actual fixed target; 96 constrained spectral descent; exact nested 192 refinement on all three original/new/common grids; audit true incoming curvature germ",
+  "sourceFromTrigger": true,
+  "historicalIdentityChecksRemain": true,
   "steps": 60,
   "peakSteps": 30,
+  "doubleFinestSteps": 20,
+  "doublePeakSteps": 12,
   "saveArtifacts": false
 }
