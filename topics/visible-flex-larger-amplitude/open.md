@@ -113,7 +113,7 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 
 ## 8. R955–974 后的当前完整问题
 
-所有新原稿与逐项局限见[最新索引](results/INDEX-after-R874.md)。R957/959/961真四矩/whole ruling/闭donor与R963/965/967/969实际common逆和station reserve均已付，不重做。R973同固定初gε上全四阶严格零、全相三GramOε5；R975真双rim/全period有限正则逆已让uu、su在固定正ε非线性精确，纵向仍Oε5。R977全负K圆柱给真保面积Gauss map/平行lift的全三Gram精确coframe、剩一条strictly hyperbolic标量及三Cartesian周期；三周期已严格消，torsion尚Oε3，未是位置场。继续消此真实全圈方程并付同输入精化、宏观三比例；ε趋0不是冻结输入的精化。
+所有新原稿与逐项局限见[最新索引](results/INDEX-after-R874.md)。R957/959/961真四矩/whole ruling/闭donor与R963/965/967/969实际common逆和station reserve均已付，不重做。R973同固定初gε上全四阶严格零、全相三GramOε5；R975真双rim/全period有限正则逆已让uu、su在固定正ε非线性精确，纵向仍Oε5。R977全负K圆柱给真保面积Gauss map/平行lift的全三Gram精确coframe、剩一条strictly hyperbolic标量及三Cartesian周期；R981以真实定向Moser消去三周期并保持torsion Oε5；torsion是实际受约束action的梯度，尚无非平凡critical continuum，未是位置场。继续消此真实全圈方程并付同输入精化、宏观三比例；ε趋0不是冻结输入的精化。
 
 非旋转球面路线：R960被R964的真实曲率>62排，已换R966。R968原底面及正宽完整S1全g、全闭几何三比值已付；R970排单一刚冠全翼。R972非刚equator/完整端平柱，R976全x=.10..90双曲率侧正宽二维带的任意预选有限m与真frame已有，宽与初相依m。R978通过真Neumann控制/物理Cartesian C4图与Fermi flow给同一宏观强C2闭场：全低equator正宽两行exact、两完整periodic端柱和底面三行exact、全t reach>.05/D0<1.50/held>.300/开握>.42及δE>0；晚相xx真实deficit>.45。继续付同场剩余纵向与全部肩，有限阶及局部不能替全g。
 

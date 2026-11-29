@@ -451,3 +451,5 @@
 - **Run121实际启动** — 源ed7a15af4743c85f2cb2c59028ee91ef1abdcee4，[run46285742402](https://github.com/Rogerhu12/math-research-public/actions/runs/46285742402)，三家正式job与79/79完整源投影均实核；首观察尚无stage结论。
 
 - **R980** — [两全equator真容差与实际整像面积障碍](R980-three-row-tolerance-on-both-entire-equators-the-two-end-sectors-and-a-closed-macroscopic-shell.md)：同场reach>.05/宏观、全端和正宽equator tol；整像面积亏迫余处Gram>.0027，不能只换标签。
+
+- **R981** — [真torsion action与不损误差阶的三位移消去](R981-the-true-torsion-action-and-order-preserving-three-translation-correction.md)：完整非对称符号、实际Hamilton泛函与方向Moser，3period exact仍torsion Oε5；无临界连续族或闭等距声明。

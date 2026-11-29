@@ -189,3 +189,9 @@ R979相对4/5与rank12证明不变。root按R942真实source（position c752eba5
 R980完整原稿给真实高equator支持[.10+.282/3.5,.90−.282/1.4]，四原半曲线有限wave实长度射击，保中央与真实端点，完整C2 geodesic与单调全域材料diffeomorphism。两equator正宽全长及全部真实斜端sector三Gram<1e−6；原中央全period、底面和端柱exact。root核真正原g与高mixed、有限频率选择顺序、C2时空范围和同像reach>.05/宏观比例。该实际终像总面积亏>.025/A0<9，故任何单纯relabel都必有Gram>.0027；换实体继续，未称全g。
 
 本条公共Actions真实CLI pull于2026-11-29T16:50:51.097699+00:00至aae6c5afed59d6768d8b02a555c8e2c7a7fe04cb后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R981-true-action-and-order-preserving-translations — Astra-larger-e4e2a2bf-20261126
+
+R981原稿中Dα切向已零，真非对称A的cofactor散度与C−Cᵀ=qJ给Hamilton空间闭1-form；postcomposition bracket的−2+1+1符号及真实生成函数径路给实际action。三实period正则零层的真正临界点等价全torsion零，但未证存在全族。root核定向Moser iVdω=−δω与纯normal lift速度精确抵消，三位移分别εδ/εδ/ε²δ、三控制ε/ε/ε²，故实际period纠正Oδ=Oε5，避免旧Oε3损失；固定原g/双rim，余torsion Oε5仍须解。
+
+本条公共Actions真实CLI pull于2026-11-29T16:50:54.010574+00:00至89ba32cbc4eb063a4717a4b2a41ee9d92ff6b823后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
