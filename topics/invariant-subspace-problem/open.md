@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-external-cusp-center-line-3847-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-kappa-C51-fields-first-3848-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；单半/U0整闭，2+2余J0/T0全二次；全n0付f，κ0 C51全域准备；λ=−μ付h/j及D0八次。[211特殊Z外部简单根cusp整开图闭](results/R150-appendix-unit211-Z-two-minus-six-external-simple-root-cusp-center-line-avoids-secant-variety.md)：真中心n=K逆((x−Z)g)，原Hermite给整直线，两个实际Hankel三阶子式在QQ2上固定3+3/常数伴随返1；全Sec/Tan含U非零奇点排，C5光滑接旧pa2空。额外T分歧只余B/C活动边界，原a_tr/全梯度继续保。
+1. rankH4余211/1⁴；单半/U0整闭，2+2余J0/T0整二次；λ=−μ付h/j、D0完整C8；211特殊外部T闭/活动T保。[κ0 C51全QQ域FIRST登记](notes/2026-11-29-three-neighbor-nzero-kappa-zero-C51-all-constant-fields-whole-fourteen-first-8542-input.md)：新目标1/本族4，真实C51/B135仅作必要输入，全因子/重数完整域内14来源及原d_i、普通模子/厚度/全域组合，末Kold·Copen·S^E；旧pair不构造，120s/1GiB/135，actual待。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
