@@ -1,5 +1,7 @@
 # 结论索引
 
+- **同一曲线的多个负一分母与有效超线性判别式界（已证明）**：[R1314](results/R1314-original-many-negative-Tate-primes-and-superlinear-discriminant.md)：K⊄k(i)的全部j有效D≫p logp；若D<2⁻²²p²，原ℓ≡1(4),−1(p)、ℓ<p²/4的互异分母数≫p²/D，log den(j)≫p³logp/D。Gaussian真理想基、固定mod16射影斜率及行列式给不同素位，Brun–Titchmarsh只作上界。实镜像/纠缠仍保。
+
 - **原三标记Dixon原函数与六权完整Cartier第一层（已证明）**：[R1313](results/R1313-original-three-marked-Dixon-primitive-skew-symbol-and-six-full-Cartier-rows.md)：同一B=βy^A C给三标记S₃、完整斜W/H及原q_N每级尺度。d≥2恰六个实际权的r=0..7全部Cartier输出为零；首非零r=3d+2六行共有[Y(1−Y)]^d和准确单位c，余线性因子/相对Frob沿表。实际V两端各d零，未假S₃不变；d≤1仍待。
 
 - **原二挠域添i的短素位与整j二次判别式下界（已证明）**：[R1312](results/R1312-original-short-Gaussian-norm-place-and-quadratic-two-division-discriminant.md)：p≡1(3)，k=二挠判别式域、D=|disc k|、K=k_N。K⊄k(i)时真素位ℓ≤2²⁰D、ℓ≡1(4)、ℓ≠p，或给非零p倍好迹（ℓ|D时2p倍），或是真负一分母。整j/无该分母⇒D≥p²/2²²；任意j⇒D≥(2p−1)/2²⁰。R40另付K=Q(i)；实k的镜像K及k=K仍保。二进符号/真剩余次数一、全部常数沿文。

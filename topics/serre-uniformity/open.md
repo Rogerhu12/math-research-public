@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限素数、条件结论、低权/局部Abel/部分子群均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-six-full-Cartier-rows.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-many-negative-Tate-primes.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -24,7 +24,9 @@ R1131–81原完整来源、43格、LT同根塔及全部尺度已付，沿[原�
 
 [R1292](results/R1292-original-small-class-exponent-branches-and-odd-class-quotient-growth.md)：full N且h>1时，预先固定r₀的expCl|3·2^r₀或expCl=5子支有绝对p界，无效但无条件。EV/属论给m·2^{r(ω(D)−1)}≫D^{1/6−ε}；m=D^{o(1)}时liminf r/logloglogp≥1/(3log2)。保h=1、变化r与其余增长类群，不以有限表代全域。
 
-[R1312](results/R1312-original-short-Gaussian-norm-place-and-quadratic-two-division-discriminant.md)：p≡1(3)，k=二挠判别式域、D=|disc k|、K=k_N。K⊄k(i)时真素位ℓ≤2²⁰D、ℓ≡1(4)、ℓ≠p，或给非零p倍好迹（ℓ|D时2p倍），或是真负一分母。整j/无该分母⇒D≥p²/2²²；任意j⇒D≥(2p−1)/2²⁰。R40另付K=Q(i)；实k的镜像K及k=K仍保。二进符号/真剩余次数一、全部常数沿文。
+[R1312](results/R1312-original-short-Gaussian-norm-place-and-quadratic-two-division-discriminant.md)：K⊄k(i)时每个负奇素位f1、ℓ1mod4、非p；有ℓ≤2²⁰D。潜在好给非零p倍迹，ℓ|D为2p倍；否则实际负一分母。整j/无该分母⇒D≥p²/2²²；R40另付K=Q(i)。
+
+[R1314](results/R1314-original-many-negative-Tate-primes-and-superlinear-discriminant.md)：K⊄k(i)的全部j有效D≫p logp；若D<2⁻²²p²，原ℓ≡1(4),−1(p)、ℓ<p²/4的互异分母数≫p²/D，log den(j)≫p³logp/D。Gaussian真理想基、固定mod16射影斜率及行列式给不同素位，Brun–Titchmarsh只作上界。实镜像/纠缠仍保。
 
 ## O1：原两jet及真实p进位
 
@@ -34,9 +36,9 @@ R1234/36/38/40的原K₄双和、Cauchy/Hermite网格及char0递推沿原文/归
 
 [R1241](results/R1241-original-second-resonance-and-marked-jet-plateaux.md)原e=K4=0 iff T_N=T_m=0 iff T_j全零于N..5N+3。R1243首跳unit仍容末端抵消。R1247完整模p² prefix carry给S_(qp−1)/p=q b_q(F(−1)−c)，各块末的TN、D、L_q、J_q全项沿前态及原文，双零消这些块末但q=N另有二级分母；不跨共振。
 
-[R1248](results/R1248-original-first-secondary-double-pole-and-next-digit.md)/[R1251](results/R1251-original-secondary-terminal-lift-and-literal-Hahn-sum.md)：原字面T在K*=(p²−1)/6首现二级双极且p²T_K*单位；末端p²T_L=−6h_N(T_N+D)仍可抵消。真三角形给6V_N°−W_N=(p/6)(D₂−6D₁)，W_N≡0时pT_L=G[W_N/(6p)+(D₂−6D₁)/36]。保原W/p及两全调和纠正，不由初jet跨二级分母；逐式前态已归档。
+[R1248](results/R1248-original-first-secondary-double-pole-and-next-digit.md)/[R1251](results/R1251-original-secondary-terminal-lift-and-literal-Hahn-sum.md)：K*=(p²−1)/6首二级双极且p²T_K*单位；实际末端仍可抵消。全部原W/p、D₁/D₂调和纠正及真三角形等式沿原文/归档，不由初jet跨二级分母。
 
-[R1249](results/R1249-original-Hahn-jets-and-actual-CM-input-moments.md)：p≡11(12)的原Hahn/Cauchy权来自实际T_A；L_A(1)、c_A单位，原两jet却是另两点/带权矩。α_A为有SS极的二类Cartier链，不代全纯链或CM自Gram。
+[R1249](results/R1249-original-Hahn-jets-and-actual-CM-input-moments.md)：原Hahn/Cauchy权来自实际T_A，L_A(1)/c_A单位不代原两jet的另点/带权矩；α_A有SS极，不代全纯链或CM自Gram。
 
 [R1278](results/R1278-original-Fourier-jets-at-the-marked-two-torsion-point.md)/[R1286](results/R1286-original-second-elliptic-quotient-and-separated-Fourier-residues.md)：原P(V)=⅓∫_(−v)^V(w+v)^m(w−v)^N dw给同一e/K₄且等于Padé靶倒数齐次化；genus4第二三次商给H₊=(δα)⁻¹η^(−p)Ψ₂。保二/三挠全留数、相对Frob、第三类项及全部高阶误差；e是单位倍Σbinom(4N+3,i)²，K₄是同一向量全部定权非对角自相关，共同零仍开。
 

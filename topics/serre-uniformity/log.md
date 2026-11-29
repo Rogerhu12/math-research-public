@@ -113,3 +113,10 @@
 - 根逐式核有限beta归一、B的两个真实S₃运输、齐次三商及全双边W的Pearson式；W在1单零，实际V的中段消项、两端恰d零与 monomial ideal 除法均保原Gram。J.23每级分部读取核(3j+2)!及3N+2，全r=2/5尺度和R1309修正一致。原u=θ(C_F)/(2γA_F^p)直接核Du=1，全部低阶D链给完整Cartier而非单槽；ε与y=ε⁶的p次因子、相对Frob的反序/反射符号逐行核。第一层0/1零阶、输出次数和指定系数给准确单位c，再核全六行及齐次公共因子；未假V全S₃固定，也未把低秩输出推输入为零。全文未运行数学程序。
 - 上一条R1312安全快进3e07c218f1fe20d763763ac3277caa55477a0815，唯一父e9ee40346e3ebdf9f150b2d949a2dd0783ef6818（2026-11-29 05:12:11 UTC）。初父3aed2fdf94ef328dcdc0529a0b9fd1003509ddf7更新UNKNOWN即读d824f0fdfb88c4cc67c8a711f3006552d86f2c22；再UNKNOWN即读e9ee40346e3ebdf9f150b2d949a2dd0783ef6818，各次两README/本课题差异空，第三次成功。R1313候选e705ddd81cbbbb930acd5d6cf477bee96618670d全文核通过；H/open完整前态归档，压缩仅已付接口，未撤任何结论。
 - 本push规则：本次R1313 API第1次安全快进；真实main 32989baab7705174ca36b5e6949f4c44a3f6f419（2026-11-29 05:15:52 UTC），对父3e07c218f1fe20d763763ac3277caa55477a0815比两README/本课题差异为空。唯一父、expected_sha及force=false；拒绝即读新head比较重建。API非pull，恢复补真实pull；主目标OPEN。
+
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1314 多个实际负一分母与超线性判别式
+
+- 根核普通负理想I与二进完整符号两支分别付Jγ负号；Z[i]自由秩二、两个相容复嵌入的真实余体积和复行列式平方尺度正确。Minkowski后去Gaussian公因子再补基/减倍，逐项给324R⁴D，不需平衡单位或I范数有界。固定mod16两余类的gcd尾和/原始坐标重数统一有效；原理想可逆性给同素位则Gaussian行列式被整除，无互素I假设。核R⁴阈值、每ℓ至多四位、D≥p/2²⁰转换方向与小R回填。亲读Montgomery–Vaughan Theorem2式(1.10)印刷121页，所有原j分母的p整除赋值给高度下界；筛法不作空集断言。全文未执行数学程序。
+- 上一条R1313安全快进96ea25d8a4189c68737fcfd2b1e726b297019988，唯一父32989baab7705174ca36b5e6949f4c44a3f6f419（2026-11-29 05:15:52 UTC），两README/本课题差异空，首次成功。本篇候选ef334c1808178255c02df26a36b90841c7a142b1全文根审通过；H/open完整前态归档。05:16:10Z exec仍无可用执行环境；真实pull仍待恢复，不记API为pull。
+- 本push规则：本次R1314 API第3次安全快进；真实main 5dcc5fbb8dcdf3fd03636382e1fb131c7fa1e8cc（2026-11-29 05:17:22 UTC），对父ea98affb995076a31f1e6483dc80ad4aa650337e比两README/本课题差异为空。唯一父、expected_sha及force=false；拒绝即读新head比较重建。API非pull，恢复补真实pull；主目标OPEN。
