@@ -39,8 +39,8 @@ root于2026-11-29 08:03:14 UTC实际git pull --rebase至`8470d3ba04aa59a71e896c2
 <!--run91-positive-packet-periodic-cauchy-->91 [实测](notes/run91-positive-packet-periodic-cauchy-46226665358-1.json) 双README真pull 44daffbe89f05eb9397074200e74358644c0a634
 <!--run94-central-cylinder-free-disks-and-shoulders-->94 [实测](notes/run94-central-cylinder-free-disks-and-shoulders-46230662285-1.json) 双README真pull 417844b961e35288e8216909d80607621293d04c
 <!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull 9063fb65d7cc905f13ec79fddccd51ca1f828cd5
-<!--run104-real-marked-area-and-shear-->104 [实测](notes/run104-real-marked-area-and-shear-46239025509-1.json) 双README真pull 2c767f9e521863990385ff7c7bcfc4ea84b804d5
 <!--run108-retained-four-mass-torus-->108 [实测](notes/run108-retained-four-mass-torus-46240685107-1.json) 双README真pull 20696d8e15d643d7c353b938148dad717ddf1e87
 <!--run102-physical-cartesian-response-tori-->102 [实测](notes/run102-physical-cartesian-response-tori-46237795502-1.json) 双README真pull 4aa2dd0e3dd080aa5b865736c3c89ba4657b4075
 <!--run109-true-anchor-covariance-torus-->109 [实测](notes/run109-true-anchor-covariance-torus-46240787162-1.json) 双README真pull ff4c27384292fa8271699f500270c46cdc833f6a
 <!--run107-calibrated-physical-rolling-->107 [实测](notes/run107-calibrated-physical-rolling-46239630510-1.json) 双README真pull dd82bacfd9d55e35b13d1c448c2e0d6a5a438b79
+<!--run104-real-marked-area-and-shear-->104 [实测](notes/run104-real-marked-area-and-shear-46239025509-1.json) 双README真pull 8de79cdfaa279f26caefd7cdc23ca34b57c73262
