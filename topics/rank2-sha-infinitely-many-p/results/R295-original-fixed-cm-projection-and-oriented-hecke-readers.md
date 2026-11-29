@@ -194,3 +194,43 @@ Castella §4.1 Thm 4.1.3 对四个 self-dual CM 角色逐一适用：原扩域 K
 公分母64350与十九互素，分子231619·143+907·75≡285=15·19 mod361。故 v19(18!s18)=1。R295 (7) 取 n=0，给 J′19(0)≠0，usual-full Sha(E17/Q)[19∞] 有限。这也给上文原 Hsieh 投影在**本条 irregular ray** 的真非零锚。十九处 F± 的正负相位没有由这个数值指定。
 
 参考 Hsieh, Hida families and p-adic triple product L-functions, American J. Math.143 (2021),411–532, DOI 10.1353/ajm.2021.0011，作者更新本 https://www.math.ntu.edu.tw/~mlhsieh/research/TRIPLE3.pdf ，pp.23,30–33,90；Castella, Generalised Kato classes on CM elliptic curves of rank 2, §3.3 (3.8)–(3.12), https://web.math.ucsb.edu/~castella/Kato-Schoen.pdf 。Lauder–Rotger, Elliptic Stark conjectures at irregular weight one CM forms, §§1–2 原文 https://people.maths.ox.ac.uk/lauder/papers/LR1.pdf 的 (5), Conj.2.1 是关于 g-dominant iterated-integral generalized eigenform 与 regulator 的猜想；这里用的 f-dominant 普通投影和 D 有区别，本稿不以该猜想支付非零。
+
+## 37. 原S全纯边的三组环面代数与实际成分投影
+
+### 37.1. 实际边与不变的局部类型
+
+沿用原三元组 λ₀=ψ/(AB)、λ₁=Aᶜ、λ₂=Bᶜ，χ=χ₋₈∘N、Aᶜ/A=χ、Bᶜ/B=κ=ψ₀/ψ。固定原十九射线上的 p，取正整数 m≡0 mod lcm(12,p−1)；关于任意趋零精度可取 m=2(p−1)pʳ。令 fₘ=θ(λ₀ψ₀ᵐ)、g₊,ₘ=θ(Aᶜψ₀ᵐ)、g₋,ₘ=θ(Aψ₀ᵐ)、h=θ(Bᶜ)。取相容的原 p-stabilizations。权为 (m+2,m+1,1)。这里 ψ₀ᵐ 在所有原坏处的有限导子均消，在选定 p 位也无需引入变动 tame 或 Teichmüller 因子。将 ψ₀ 取 unitary part ψ₀ᵘ=ψ₀/N¹ᐟ²，在 2、3、17 有 (ψ₀ᵘ)ᵐ=1 **作为整个当地角色**：在整单位的相位是 μ₆；2、17 的统一化元是有理数，其单位化取值由有理中心的二次角色给出（至多再乘 μ₆），而 3 处 δ²=−3，故 δ 的单位化取值的十二次方为 1。因此这些地方的三组 unitary local representations 只要 12|m 就可用同一表示模型；古典 V_d 的 d 的权幂仍按真正 adelic normalization 带回，不能由表示不变抹去。
+
+把 ψ₀/barψ₀ 记 η。在 fₘ 一侧固定 (m+1,0) 线，中心自对偶扭为 N⁻ᵐ。四个 GL₁ 角色以 (++),(cc),(+c),(c+) 为序（符号表示是否共轭 g,h）。在 + 支为
+    ψ₀χ ηᵐ,  ψ,  ψχ ηᵐ,  ψ₀，
+在 − 支为
+    ψ₀ηᵐ,    ψχ, ψ ηᵐ,  ψ₀χ。
+这是逐项乘 λ，使用 N^m=ψ₀ᵐ barψ₀ᵐ 的恒等。故 + 支在此边的所有古典点均有 L(E₁₇,1)=0。Hsieh Thm.A、§3.1印刷p.23与§3.7印刷p.30的经典点域、Thm.7.1 的未平衡古典插值允许权一 h；无升阶的边上第一支恒零，由在 p-adic 小圆盘稠密的上述权及解析恒等原理成立。对两支读数作同一 f 家族正规化，s=0 时两者沿所有 f 变化逐项相等（上一稿的共同 test 条件不依 f 固定不变）。因此沿 f,g 同变、h 固定的边，二支差的一阶导与只沿 g 变化的一阶导相同，均取同一非零权参数单位，且边的一阶导就是 − 支的一阶导的相反数。于是 J′ₚ(0)≠0 等价于 − 边在中央的这个一阶导非零。沿边 p-adic 参数修正可乘非零常数，不影响零的阶。固定 p，原边 Hsieh 元素（含 congruence ideal 与其 Euler 正规化）在 J′=0 时于中央至少二阶；此陈述没有把每个普通 p 的该元素自行等同一个无分母有理数列。
+
+在每一个地方选择 unitary automorphic descriptions，若某一项取对偶，统一将相应 torus character 也取逆。以下处处只涉及 B 的同构类、Archimedean K-type 的绝对权及两个合法的环面 functional。整体符号通过四个 GL₁ 的乘积核：坏处由 12|m 不变，好处分歧不增，∞ 的高分量之绝对指数从 1 到 2m+1，局部根号改变因子 (−1)^m=1。零权三 rank-zero 与原 rank-two 四个根号为正。所以三个置换所需的两个 Rankin 符号及 triple 全局符号均为 +。角色 μ₁=χ₁χ₂,μ₂=χ₁χ₂ᶜ 在有理中心相同，分别与主表示的中心角色相抵。这个 self-dual equality 可在原三条 CM 线的有理数上逐项核：η|A_Q^×=1，ρ=ψ^u 或 ψ₀^u 的限制为 η_K；诱导的中心额外乘 η_K，三个额外因子和前述有理限制相抵，A、B 在共轭或未共轭时的限制一致。
+
+### 37.2. 三个所需的 quaternion algebras
+
+在 Cai–Fan–Jiang 原定理中主表示 π 可以取 triple 的任意一个，另两个从 K 诱导。两个 toric characters 正是上述 μ₁,μ₂；在第二个 toric functional 上按源取 πᴮ∨ 与 μ₂⁻¹。对每个 μ，Cai–Shu–Tian §3A 在 Lemma 3.1 前的局部准则为 ε(1/2,π×μ)=μ(−1)η_K(−1)inv(B)。K 当地分裂或 π 为 principal series 时 B 必分裂；在无穷处，holomorphic discrete series 权 k 与角指数 n 给 B 分裂当且仅当 |n|≥k。绝对值容许换取共轭嵌入。权一极限的表示也不转到 Hamilton quaternion，直接从 archimedean local JL 或其 SO₂ 权谱取得该判断。
+
+先付三组共用的十七处根号。E₁ 在 17 好，ε=+1。E₁₇ 的 Q₁₇ 参数由 K₁₇ 未分歧二次扩张诱导，当地 unitary 角色是 ψ₀ᵘκ⁻¹。ψ₀ᵘ(17)=−1（E₁ 的惰性 Frobenius²=−17）；κ(17)=1，因为其余处无分歧、作为理性主 17 的自反角色取 1。余域 F₂₈₉ 上的 κ 非平凡而在 F₁₇× 上平凡；在迹零线 δ 上 κ(δ)=(δ¹⁶)³=−1。以迹合成一个非平凡加性特征，各射影直线的加性和除迹零线为 −1，在唯一迹零线为 16。于是整个 Gauss 和为 17κ(δ)=−17（取逆同式）。与单位化 uniformizer 值 −1 相乘，除以 17 后得 +1。该加性特征可取导子零，未分歧二次诱导常数为 1。这证 ε(E₁₇)=+1。χ₋₈ 在有理 17 当地平凡，ηᵐ 此处平凡，所以每一对包含一个 E₁ 与一个 E₁₇ 时其 Rankin 根号为 +1。
+
+* 主表示 fₘ。固定的两个 toric μ 无穷型绝对指数均 m，因此 |n|<m+2，均需 definite。十七处其 μ(−1)=−1，g 的 A 或 Aᶜ 未分歧，h 的 Bᶜ 在 −1 取 −1。把一个 GL₁ 与两源同时共轭所得另一个配对，两个 toric L 对每对各含一个 E₁ 与一个 E₁₇，故 ε=+1。η_K,17(−1)=1，准则给 B 在 17 分歧。三处 λ₀ 的 finite δ-sign 已由 B 抵消，A 未分歧；从分歧二次域诱导的未分歧角色受 c 不变且可延拓至 Q₃，故 fₘ,₃ 为 principal series。除 2、17 无其它可能有限分歧。由全局偶数个分歧处，两个 B 都是判别式 17 的 definite algebra。
+* 主表示 g₋,ₘ（同法 +）。另二者 fₘ,h 给两个 toric μ 的无穷指数绝对值均 m+1。该值恰为本表示权 m+1，∞ split，两者均只需极端**原始 holomorphic/antiholomorphic K-type**。g 在 17 无分歧，在 3 来自未分歧当地 A 的诱导，为 principal series；除 2 外无可能有限 division。互反律排去仅一个有限分歧，两个 B 都是 M₂(Q)。
+* 主表示 h。另二者 fₘ,g₋,ₘ 给两个 toric μ 绝对指数 2m+1 和 1。∞ split；一个 archimedean functional 涉及 m 次 raising（或其对偶 lowering），另一个在 h 的原权一 K-type。十七处 A 未分歧，λ₀=ψ/(AB) 的 −1 值为 −1，因为 κ(−1)=1 而 B(−1)=−1。每个 toric L 对在此将 h 的两条线相换，仍是一原 E₁、一原 E₁₇。故两个映射均需 B₁₇ division。h 在二处从未分歧 B 字符于未分歧二次扩张诱导，是未分歧 principal series；其余可分歧只剩 3。互反律迫 3，两个 B 均为 indefinite 判别式 51 的代数。
+
+三个排列分别得到一对彼此相同的 B，故各自可应用 Cai–Fan–Jiang Thm.1.1 (=3.2) 的**带相位** seesaw。在源文 Haar 归一下，
+    Pᴵ(φ⊗θχ(Φ))=(Pᵂ_{πᴮ,μ₁}⊗Pᵂ_{πᴮ∨,μ₂⁻¹})(θπ(φ,Φ)).
+右侧的 θπ 是原来的 Schwartz 输入的 Shimizu lift，未随意选两支新的 test vectors，也未用绝对平方强行选相位。源文 §3 的等范数 torus，取 (u,v)↦(uv,u bar v) 配 Hilbert 90，保住 μ 的正确限制，不额外选择 norm-one torus 的平方根。对原 Hsieh 测试还要指出所用的局部成分。CFJ §2.1（作者本 pp.7–8）将两 CM 源的张量在等行列式群 G⁰ 上分解为 ⊕_B πχᴮ，选择的局部 θχ 像正是相应的不可约 πχᴮ。令 pr_B 是到它的等变投影。由局部 Shimizu 的不可约像、两 toric Hom 非零和 CFJ Thm.4.1 的 bilinear pairing，在 π⊗πχᴮ 上存在非零的对角不变三线性形式：在两个 Shimizu lifts 的像中选使两 Waldspurger 双线性配对的乘积非零的测试，然后用该定理两侧的相等。把这个非零形式在其余等变直和项延零，Prasad–Loke 的当地重数一迫 π⊗πχ 上所有对角不变形式都在这些余项上为零。故任何原局部向量在三线性求值时可用 pr_B(v) 代替；这不声称 v=pr_B(v)。在几乎所有地方原球面向量已属所选分量：分裂素只有一个 B；惰性未分歧素，两 CM 球面 Whittaker 向量在 diag(a,1) 上仅支于偶数 valuation（a_q=0 的球面递推），所以两个都属于由同一个未分歧自扭 W↦η_K(det)W 的 + 线，未分歧 split B 给同号对。亦可直接用 CFJ 未分歧归一与当地球面三线性值非零。对原整体向量变动一处时，固定其余各处所得的整体 period 是该处对角不变形式，故逐一作有限多次投影不改变原 I。在 ∞，π=gₘ 的排列中 fₘ 是 Hsieh (3.14) 经 ρ(J∞) 的反全纯向量，与 h 的全纯向量配对，不能把两条都当作未反转的 holomorphic 线。
+
+在这一投影后可抽象选 Schwartz 原像：有限处 smooth 不可约非零像即全所选分量，∞ 在 K-finite 模块逐 K-type 取像；未分歧处取标准 Schwartz，余下有限处对有限和逐项操作。全局取 CFJ §2.2 的实际 theta lift 归一及其非零全局标量。这只给与 I 同值的投影后测试的存在性，未提供原未投影向量的字面原像，亦未计算这些选择对原 physical Schwartz 输入的所有有限处分母或随 m 的矩阵相位。一支单独的 Waldspurger 测试不能仅凭上述存在性替代整个原 Hsieh 测试。
+
+### 37.3. 未平移积分与无升阶环面读数
+
+未平移的 gₘh 从二正定 norm form N(x)+N(y) 以及各自 finite test functions 给出，harmonic factor 是两维第一坐标的 m 次幂。相应 quaternion norm 是 B=(K,−1)：在 3 为 division（−1 的剩余类非平方）、∞ division，在惰性 2 处 −1 为单位 norm，在好处也无分歧。故以 fₘ 作 Shimizu lift 时原三处 principal series 不发生于 B₃×，这个未平移的 fₘ-projection 为零。一般 V_a gₘ V_b h 改为 aN(x)+bN(y)，相应 B=(K,−b/a)。必须保住当初 Hsieh 的 tame U,V、twist、trace 等真实组合；单凭未平移 holomorphic product 无从求所需原一阶。对保留这种二范数表示的每一项，若投影非零，则其 B 是上述唯一 B_f，故 b/a 在 17 的惰性估值为奇数、在 2 的惰性估值为偶数；这是逐项必要条件，未估算可能其余项的和。
+
+第二个排列给更直接的固定 CM 点读取。取 finite component 稳定一给定开紧子群，B=M₂(Q) 的 archimedean 模型中，把 K× 嵌入取 CM elliptic point τ。一条 μ 无穷角权恰 m+1，故沿 K∞× 取这个角色的积分只保 gₘ 的 holomorphic 权 m+1，另一边按对偶取其共轭，没有额外 Shimura–Maass 微分。对这个向量的一支 toric period 分解成有限个 K×A_Q×\A_K×/(K∞×U_T) 类的求和，是 gₘ 在具有相应 level structure 的 CM 点的普通值，乘 μ 的有限标号、微分的自同构标量及 Haar 权。固定 finite level 下，CM 点集、有限标号和 Haar 权分母不随 m 变。两支求和共同作用在 θπ(φ,Φ) 上；预先替换为 rank-one q₁-归一张量，会遗漏 Shimizu 对所给局部测试的作用和全局归一。若用含 p 的稳定化模型则固定的是该 p 的层；要与另一个 p 使用同一整轨迹，仍得逐项删除真实 p-Euler factors。
+
+可以直接分开代数 CM 求值和上述未计算的投影系数。固定 finite level，取完整 level ≥3 以及一个固定大数域，覆盖固定 CM 点、CM endomorphisms、level structure、角色值。选代数 invariant differentials；除固定有限素集之外每个微分都是其良好椭圆模型的整基。θ(Aψ₀ᵐ) 的 q¹-正规化 Fourier 系数是代数整数，所有 m 的共同域可固定（K 类数一）。乘适当固定的模数以取 fine level 后，q-expansion principle 给该 theta 在整 modular curve 的相应 Hodge 幂上有整延拓，离固定坏处成立。用上述微分在 CM 点求值，离同一有限集亦为整。剩余处若改微分为 aω，权 k 值乘 a⁻ᵏ；其成本必须逐同余与复规范合并，不由固定坏集的支持推出固定分母。更重要的是所需 Hsieh 投影除以变化的 fₘ Petersson norm/congruence ideal；上面的有限求和及 q-expansion principle 都没有自动约掉这个分母。这里没有由十九锚、积分分母的固定支撑或一支 toric evaluation 的非零推出无穷多个 p 的结论。
+
+原始引文：Li Cai, Yangyu Fan, Yong Jiang, *Ichino periods for CM forms*, Journal of Number Theory 266 (2025), 195–224, DOI 10.1016/j.jnt.2024.07.011，作者稿 https://arxiv.org/pdf/2310.02801 ，Theorem 1.1 (=3.2), 1.4 (=4.1)，尤其 §2.2, §3 的 Shimizu normalization。Li Cai, Jie Shu, Ye Tian, *Explicit Gross–Zagier and Waldspurger formulae*, Algebra & Number Theory 8 (2014)，§3A, Lemma 3.1 及其前的 epsilon convention，https://msp.org/ant/2014/8-10/ant-v8-n10-p05-p.pdf 。Hsieh 作者稿 https://www.math.ntu.edu.tw/~mlhsieh/research/TRIPLE3.pdf ，§3.1、§3.7、Thm.7.1。

@@ -77,3 +77,7 @@
 ### R295§36：irregular两枝差的真实单权一投影
 
 在含19的新固定ray，两条CM枝于中央同p-stabilization，完整Hsieh差的导数准确只读真实D及共同p-depletion/tame算子；D系数各只有单个取向素log，D13必非零，十九原证书付该ray一锚。跨无穷tame层逐项period虽零，不能交换其q-adic和与普通投影；无穷p的原J′仍缺。 [同编号全文](../results/R295-original-fixed-cm-projection-and-oriented-hecke-readers.md)。
+
+### R295§37：原全纯边三组环面代数及实际成分投影
+
+原同一全纯边的四角色、十七Gauss号及三种排列逐位给B17、M₂(Q)、B51；CFJ真实成分投影保持原Hsieh period，抽象Schwartz原像仍不付整分母。g排列把两支读数降为固定CM点无升阶值；未平移g·h投影零，不能删原tame组合。无穷p的原J′仍缺。 [同编号全文](../results/R295-original-fixed-cm-projection-and-oriented-hecke-readers.md)。
