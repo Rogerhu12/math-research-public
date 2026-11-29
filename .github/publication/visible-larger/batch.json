@@ -1,15 +1,15 @@
 {
-  "base_main": "ad7791f3b89d8bd0dc5df9fbd23ab4b2183c063c",
+  "base_main": "f4f0254666ec0ccff1906932a328baab292e5ad7",
   "items": [
     {
-      "id": "run77-official-terminal",
-      "message": "Record Run77 official end and exactly the original returned scientific scope",
+      "id": "publish-R925-reviewed",
+      "message": "Prove R925: 真刚性特征角的三维夹持转接",
       "files": [
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run77-official-end-and-returned-scientific-evidence.json",
-          "git_blob_sha": "a36c4827576907629f3cec8208f4debbcbd74279",
-          "sha256": "a99419441bb5f4fa9230dad12560e03cd7ecfd814649b4724d53b515821f0fa0",
-          "bytes": 6529,
+          "path": "topics/visible-flex-larger-amplitude/results/R925-a-clamped-transfer-to-the-true-rigid-characteristic-of-the-retreated-cap-corner.md",
+          "git_blob_sha": "ce23faa501a49e65d674c3aa71a3531b8e7864db",
+          "bytes": 26046,
+          "sha256": "232889780536a0ac5091b0c9aaacf03e723142057993532e3d033c70bf5b3704",
           "expected_sha": null
         }
       ],
@@ -20,31 +20,26 @@
           "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "remove_marker",
-          "marker": "<!--run77-double-core-closed-lips-->"
-        },
-        {
           "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
           "op": "append",
-          "text": "\n- [Run77官方终态与完整已返范围](../notes/2026-11-29-run77-official-end-and-returned-scientific-evidence.json)：18阶段全返；首族69相7网完整但全Gram6.50743、曲率29192.4失败；另两族末网及child退出未知。 原完整源参/报告/网身份依准确原note保留，官方结束不补造科学后缀。\n"
+          "text": "\n- [R925：真刚性特征角的三维夹持转接](R925-a-clamped-transfer-to-the-true-rigid-characteristic-of-the-retreated-cap-corner.md)：真实ξ⁷角、ζc∼ξ⁹ᐟ²与u_b∼ξ⁹ᐟ⁴；精确径向Gram及双边2jet，另两Gram仅随选小角缩小，非同固定输入趋零；R928整肩障碍仍在。\n"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/log.md",
           "op": "append",
-          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：Run77官方终态逐项核对。18阶段全返；首族69相7网完整但全Gram6.50743、曲率29192.4失败；另两族末网及child退出未知。 详notes/2026-11-29-run77-official-end-and-returned-scientific-evidence.json；仅移除该已结束runner的H marker，原始完整note/源参/整输出身份全保。此项在公共Actions真实CLI pull/rebase后普通push，非API冒pull。\n"
+          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：逐字审查并发表R925。真实ξ⁷角、ζc∼ξ⁹ᐟ²与u_b∼ξ⁹ᐟ⁴；精确径向Gram及双边2jet，另两Gram仅随选小角缩小，非同固定输入趋零；R928整肩障碍仍在。 完整证明results/R925-a-clamped-transfer-to-the-true-rigid-characteristic-of-the-retreated-cap-corner.md；真实公共Actions CLI pull/rebase后单项普通push，双README Git核对写H。未完成，接着做实际完整域。\n"
         }
       ]
     },
     {
-      "id": "run78-official-terminal",
-      "message": "Record Run78 official end and exactly the original returned scientific scope",
+      "id": "publish-R926-reviewed",
+      "message": "Prove R926: 整退帽肩的单径向曲率与精确Codazzi",
       "files": [
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run78-official-end-and-returned-scientific-evidence.json",
-          "git_blob_sha": "428f3117558444f3e22b26a236810c35c85b49e4",
-          "sha256": "f8b16c0e87d6dda733c19c88090cd1ad5a05b9d776cda93291588f803c12067f",
-          "bytes": 3097,
+          "path": "topics/visible-flex-larger-amplitude/results/R926-one-radial-normal-curvature-for-the-entire-retreated-cap-shoulders-with-exact-strong-Codazzi-and-both-physical-edge-forms.md",
+          "git_blob_sha": "5e94ed35a3d1cbe2009509db11cd605f91572b55",
+          "bytes": 27019,
+          "sha256": "bee6ae272909d26ce35976aaa34433df1bdc1eb5afc60866b7f25de3280b52fa",
           "expected_sha": null
         }
       ],
@@ -55,31 +50,26 @@
           "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "remove_marker",
-          "marker": "<!--run78-prebent-radial-cap-boundary-->"
-        },
-        {
           "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
           "op": "append",
-          "text": "\n- [Run78官方终态与完整已返范围](../notes/2026-11-29-run78-official-end-and-returned-scientific-evidence.json)：四worker最后均0/15，后续60报告60网与child退出未返回。 原完整源参/报告/网身份依准确原note保留，官方结束不补造科学后缀。\n"
+          "text": "\n- [R926：整退帽肩的单径向曲率与精确Codazzi](R926-one-radial-normal-curvature-for-the-entire-retreated-cap-shoulders-with-exact-strong-Codazzi-and-both-physical-edge-forms.md)：一个真实II_uu参数付完整强/弱Codazzi与两端真实II，剩余Gauss标量直接控制空间frame与位置误差；零残差还须满足全域R928障碍，不冒全等距解。\n"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/log.md",
           "op": "append",
-          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：Run78官方终态逐项核对。四worker最后均0/15，后续60报告60网与child退出未返回。 详notes/2026-11-29-run78-official-end-and-returned-scientific-evidence.json；仅移除该已结束runner的H marker，原始完整note/源参/整输出身份全保。此项在公共Actions真实CLI pull/rebase后普通push，非API冒pull。\n"
+          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：逐字审查并发表R926。一个真实II_uu参数付完整强/弱Codazzi与两端真实II，剩余Gauss标量直接控制空间frame与位置误差；零残差还须满足全域R928障碍，不冒全等距解。 完整证明results/R926-one-radial-normal-curvature-for-the-entire-retreated-cap-shoulders-with-exact-strong-Codazzi-and-both-physical-edge-forms.md；真实公共Actions CLI pull/rebase后单项普通push，双README Git核对写H。未完成，接着做实际完整域。\n"
         }
       ]
     },
     {
-      "id": "run80-official-terminal",
-      "message": "Record Run80 official end and exactly the original returned scientific scope",
+      "id": "publish-R930-reviewed",
+      "message": "Prove R930: 带正负曲率的新S形球面与全肩标量兼容式",
       "files": [
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run80-official-end-and-returned-scientific-evidence.json",
-          "git_blob_sha": "290d4a1ba6625c0187e8fac1937ed19a8f846c5c",
-          "sha256": "056df7ba7ced2d47362e0988b6ebe616b6eed24ce84ce13c6fd0c84af79dc6f1",
-          "bytes": 4742,
+          "path": "topics/visible-flex-larger-amplitude/results/R930-a-signed-curvature-S-shaped-sphere-with-exact-Gauss-density-both-rim-frames-and-one-scalar-compatibility-equation.md",
+          "git_blob_sha": "6f35c0d031cd86bcd8a545c307e718611e0876d5",
+          "bytes": 37994,
+          "sha256": "be4f7387651d404dc1ba876d2856cf1a8f48b1bb2f186fd318beb05fbb5f7df0",
           "expected_sha": null
         }
       ],
@@ -90,31 +80,26 @@
           "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "remove_marker",
-          "marker": "<!--run80-travelling-static-cell-->"
-        },
-        {
           "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
           "op": "append",
-          "text": "\n- [Run80官方终态与完整已返范围](../notes/2026-11-29-run80-official-end-and-returned-scientific-evidence.json)：16/18阶段；末已返全Gram2.29383、曲率48.9688失败，另外阶段/冻结/末网及child退出未知。 原完整源参/报告/网身份依准确原note保留，官方结束不补造科学后缀。\n"
+          "text": "\n- [R930：带正负曲率的新S形球面与全肩标量兼容式](R930-a-signed-curvature-S-shaped-sphere-with-exact-Gauss-density-both-rim-frames-and-one-scalar-compatibility-equation.md)：实际新固定g、D0<32.70、初reach1、握径>15、whole held>6.73及双rim真实normal/frame/位置；signed Gauss密度与真cap剪切已付，三Gram等价于一个全域混合型兼容式为零，闭合解和全法管未付。\n"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/log.md",
           "op": "append",
-          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：Run80官方终态逐项核对。16/18阶段；末已返全Gram2.29383、曲率48.9688失败，另外阶段/冻结/末网及child退出未知。 详notes/2026-11-29-run80-official-end-and-returned-scientific-evidence.json；仅移除该已结束runner的H marker，原始完整note/源参/整输出身份全保。此项在公共Actions真实CLI pull/rebase后普通push，非API冒pull。\n"
+          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：逐字审查并发表R930。实际新固定g、D0<32.70、初reach1、握径>15、whole held>6.73及双rim真实normal/frame/位置；signed Gauss密度与真cap剪切已付，三Gram等价于一个全域混合型兼容式为零，闭合解和全法管未付。 完整证明results/R930-a-signed-curvature-S-shaped-sphere-with-exact-Gauss-density-both-rim-frames-and-one-scalar-compatibility-equation.md；真实公共Actions CLI pull/rebase后单项普通push，双README Git核对写H。未完成，接着做实际完整域。\n"
         }
       ]
     },
     {
-      "id": "run81-official-terminal",
-      "message": "Record Run81 official end and exactly the original returned scientific scope",
+      "id": "publish-R931-reviewed",
+      "message": "Prove R931: 四真实球面透镜与两整可展帽",
       "files": [
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run81-official-end-and-returned-scientific-evidence.json",
-          "git_blob_sha": "42409a9496dd4749291d2d9dbe20b65175187014",
-          "sha256": "f3d79514925087e63f7ddc7e68575a9407546eda2903d120ce1edf843827b26d",
-          "bytes": 4422,
+          "path": "topics/visible-flex-larger-amplitude/results/R931-four-mirrored-spherical-lenses-realize-two-complete-developable-caps-with-common-end-poses-on-a-signed-radial-shoulder.md",
+          "git_blob_sha": "86850ec1abacc6124b322d7705bf96d7fc502e98",
+          "bytes": 34726,
+          "sha256": "d59417efd58bd8f5120ad54ff5f274218ae1683b9e114cbd72ff7ab44c012a69",
           "expected_sha": null
         }
       ],
@@ -125,31 +110,26 @@
           "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "remove_marker",
-          "marker": "<!--run81-compressing-caps-active-sectors-->"
-        },
-        {
           "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
           "op": "append",
-          "text": "\n- [Run81官方终态与完整已返范围](../notes/2026-11-29-run81-official-end-and-returned-scientific-evidence.json)：四支各10/15，共40/60报告与40/60网；细层及child退出未知，已返全Gram7.88588至28.78247失败。 原完整源参/报告/网身份依准确原note保留，官方结束不补造科学后缀。\n"
+          "text": "\n- [R931：四真实球面透镜与两整可展帽](R931-four-mirrored-spherical-lenses-realize-two-complete-developable-caps-with-common-end-poses-on-a-signed-radial-shoulder.md)：真实四lens全SE(3)时钟付两整盘、共同两端pose和隔离子域r1，whole held>7.02、D0<32.9；原指定中央/帽组合现由R935排1e−6+reach完成，不能冒全肩可解。\n"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/log.md",
           "op": "append",
-          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：Run81官方终态逐项核对。四支各10/15，共40/60报告与40/60网；细层及child退出未知，已返全Gram7.88588至28.78247失败。 详notes/2026-11-29-run81-official-end-and-returned-scientific-evidence.json；仅移除该已结束runner的H marker，原始完整note/源参/整输出身份全保。此项在公共Actions真实CLI pull/rebase后普通push，非API冒pull。\n"
+          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：逐字审查并发表R931。真实四lens全SE(3)时钟付两整盘、共同两端pose和隔离子域r1，whole held>7.02、D0<32.9；原指定中央/帽组合现由R935排1e−6+reach完成，不能冒全肩可解。 完整证明results/R931-four-mirrored-spherical-lenses-realize-two-complete-developable-caps-with-common-end-poses-on-a-signed-radial-shoulder.md；真实公共Actions CLI pull/rebase后单项普通push，双README Git核对写H。未完成，接着做实际完整域。\n"
         }
       ]
     },
     {
-      "id": "run83-official-terminal",
-      "message": "Record Run83 official end and exactly the original returned scientific scope",
+      "id": "publish-R933-reviewed",
+      "message": "Prove R933: 旧负Gauss瓣与完整母线强迫整平帽刚性",
       "files": [
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run83-official-end-and-returned-scientific-evidence.json",
-          "git_blob_sha": "24ec8caac21a01014a3daf02aa01944d408b1838",
-          "sha256": "78b49f45e36efd81c658b63fb692a0c534daf4ef49794e9ef358573ad1941716",
-          "bytes": 5441,
+          "path": "topics/visible-flex-larger-amplitude/results/R933-negative-Gauss-lobes-and-complete-rulings-force-the-entire-R915-cap-to-be-rigid.md",
+          "git_blob_sha": "70ed875bcb0483b69d768eee2d7043ee19a8227b",
+          "bytes": 11651,
+          "sha256": "1edce26ed75df0c76a57198168274cda20a85a6590fd2182b95e16ebc75ee670",
           "expected_sha": null
         }
       ],
@@ -160,31 +140,26 @@
           "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "remove_marker",
-          "marker": "<!--run83-global-positive-density-lips-->"
-        },
-        {
           "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
           "op": "append",
-          "text": "\n- [Run83官方终态与完整已返范围](../notes/2026-11-29-run83-official-end-and-returned-scientific-evidence.json)：18阶段中10有限、8端点熵失败；自由族3冻结层全Gram9.63274/10.0179/11.8481，末网与child退出未知。 原完整源参/报告/网身份依准确原note保留，官方结束不补造科学后缀。\n"
+          "text": "\n- [R933：旧负Gauss瓣与完整母线强迫整平帽刚性](R933-negative-Gauss-lobes-and-complete-rulings-force-the-entire-R915-cap-to-be-rigid.md)：对原R915类初g/刚性正K腔，整闭Gauss degree加真guard扩展的完整可展母线强迫平帽单一刚体；排该旧边界族，不给1e−6正底，也不排新signed输入。\n"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/log.md",
           "op": "append",
-          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：Run83官方终态逐项核对。18阶段中10有限、8端点熵失败；自由族3冻结层全Gram9.63274/10.0179/11.8481，末网与child退出未知。 详notes/2026-11-29-run83-official-end-and-returned-scientific-evidence.json；仅移除该已结束runner的H marker，原始完整note/源参/整输出身份全保。此项在公共Actions真实CLI pull/rebase后普通push，非API冒pull。\n"
+          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：逐字审查并发表R933。对原R915类初g/刚性正K腔，整闭Gauss degree加真guard扩展的完整可展母线强迫平帽单一刚体；排该旧边界族，不给1e−6正底，也不排新signed输入。 完整证明results/R933-negative-Gauss-lobes-and-complete-rulings-force-the-entire-R915-cap-to-be-rigid.md；真实公共Actions CLI pull/rebase后单项普通push，双README Git核对写H。未完成，接着做实际完整域。\n"
         }
       ]
     },
     {
-      "id": "run108-official-terminal",
-      "message": "Record Run108 official end and exactly the original returned scientific scope",
+      "id": "publish-R934-reviewed",
+      "message": "Prove R934: 真双侧等距领口、帽端分数迹与正岛逆",
       "files": [
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run108-official-end-and-physical-results.json",
-          "git_blob_sha": "c3c08598a4d494b112e204665030e11329405118",
-          "sha256": "b9ad76522d008bf7ec4995b593d1f57499925e7f58cbf891857189d4c2c4e49b",
-          "bytes": 8505,
+          "path": "topics/visible-flex-larger-amplitude/results/R934-exact-two-sided-shoulder-collars-the-fractional-active-cap-trace-and-a-positive-island-inverse.md",
+          "git_blob_sha": "ae088c56f917782fb5bd74a57ea909b591e22f1c",
+          "bytes": 16306,
+          "sha256": "10770813611a6b9e5168e7297c914612726cb885d426aa378554c1d2f80d7990",
           "expected_sha": null
         }
       ],
@@ -195,31 +170,26 @@
           "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "remove_marker",
-          "marker": "<!--run108-retained-four-mass-torus-->"
-        },
-        {
           "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
           "op": "append",
-          "text": "\n- [Run108官方终态与完整已返范围](../notes/2026-11-29-run108-official-end-and-physical-results.json)：自然success且PID2818 exit0；18阶段仅3完整、12保留分数失败、3余量失败；各终态整几何未全返，末网0/7/5。 原完整源参/报告/网身份依准确原note保留，官方结束不补造科学后缀。\n"
+          "text": "\n- [R934：真双侧等距领口、帽端分数迹与正岛逆](R934-exact-two-sided-shoulder-collars-the-fractional-active-cap-trace-and-a-positive-island-inverse.md)：原R930真实mouth/cap各有局部精确全Gram场；活cap自然径宽cτ²ᐟ⁵，Q真迹含7/6幂，正K岛仅付加权Dirichlet逆；两端全接合、零点/变号接口和全法管尚欠。\n"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/log.md",
           "op": "append",
-          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：Run108官方终态逐项核对。自然success且PID2818 exit0；18阶段仅3完整、12保留分数失败、3余量失败；各终态整几何未全返，末网0/7/5。 详notes/2026-11-29-run108-official-end-and-physical-results.json；仅移除该已结束runner的H marker，原始完整note/源参/整输出身份全保。此项在公共Actions真实CLI pull/rebase后普通push，非API冒pull。\n"
+          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：逐字审查并发表R934。原R930真实mouth/cap各有局部精确全Gram场；活cap自然径宽cτ²ᐟ⁵，Q真迹含7/6幂，正K岛仅付加权Dirichlet逆；两端全接合、零点/变号接口和全法管尚欠。 完整证明results/R934-exact-two-sided-shoulder-collars-the-fractional-active-cap-trace-and-a-positive-island-inverse.md；真实公共Actions CLI pull/rebase后单项普通push，双README Git核对写H。未完成，接着做实际完整域。\n"
         }
       ]
     },
     {
-      "id": "run109-official-terminal",
-      "message": "Record Run109 official end and exactly the original returned scientific scope",
+      "id": "publish-R935-reviewed",
+      "message": "Prove R935: R931真实腰在完整相对度量容差内的reach障碍",
       "files": [
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run109-official-end-and-physical-results.json",
-          "git_blob_sha": "19433d6469ad1a2f54ee8f6315714a4030db183b",
-          "sha256": "a957d0f3b19c5249263343c7b55b26c4fe83cbdd6b857eaf2816c2767303239f",
-          "bytes": 8581,
+          "path": "topics/visible-flex-larger-amplitude/results/R935-the-real-R931-waist-violates-the-reach-bound-through-the-full-relative-metric-tolerance.md",
+          "git_blob_sha": "0d6d43acdeb4f8ccd89feb987d60660fd55ebb9c",
+          "bytes": 9307,
+          "sha256": "660074b0661e9930c403de68b6f6ac81290c459e515b11a7b4e2523c1696e918",
           "expected_sha": null
         }
       ],
@@ -230,19 +200,57 @@
           "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "remove_marker",
-          "marker": "<!--run109-true-anchor-covariance-torus-->"
-        },
-        {
           "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
           "op": "append",
-          "text": "\n- [Run109官方终态与完整已返范围](../notes/2026-11-29-run109-official-end-and-physical-results.json)：自然success且PID2577 exit0；18阶段仅2完整、13保留分数失败、3余量失败；各终态整几何未全返，末网5/6/0。 原完整源参/报告/网身份依准确原note保留，官方结束不补造科学后缀。\n"
+          "text": "\n- [R935：R931真实腰在完整相对度量容差内的reach障碍](R935-the-real-R931-waist-violates-the-reach-bound-through-the-full-relative-metric-tolerance.md)：固定原两端实际pose下，真实诱导度量最短线避开侧墙，reach控制其真实曲率；端投影必要界余>0.081，严格排全relative Gram≤1e−6且reach≥.03D完成，不推广到已换pose的新输入。\n"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/log.md",
           "op": "append",
-          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：Run109官方终态逐项核对。自然success且PID2577 exit0；18阶段仅2完整、13保留分数失败、3余量失败；各终态整几何未全返，末网5/6/0。 详notes/2026-11-29-run109-official-end-and-physical-results.json；仅移除该已结束runner的H marker，原始完整note/源参/整输出身份全保。此项在公共Actions真实CLI pull/rebase后普通push，非API冒pull。\n"
+          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：逐字审查并发表R935。固定原两端实际pose下，真实诱导度量最短线避开侧墙，reach控制其真实曲率；端投影必要界余>0.081，严格排全relative Gram≤1e−6且reach≥.03D完成，不推广到已换pose的新输入。 完整证明results/R935-the-real-R931-waist-violates-the-reach-bound-through-the-full-relative-metric-tolerance.md；真实公共Actions CLI pull/rebase后单项普通push，双README Git核对写H。未完成，接着做实际完整域。\n"
+        }
+      ]
+    },
+    {
+      "id": "publish-R937-reviewed",
+      "message": "Prove R937: 真实中央Gram迫初始正交角向伸长",
+      "files": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/results/R937-the-central-Gram-operator-forces-initial-orthogonal-angular-stretch.md",
+          "git_blob_sha": "aeeb12d58477f9f14df3507cae97c88861b068ed",
+          "bytes": 6266,
+          "sha256": "701c3f45a2264badd0014fc14508f89f55efdc4c25f2230aaeb954e21fdea471",
+          "expected_sha": null
+        }
+      ],
+      "edits": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "root_pull_ledger",
+          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
+          "op": "append",
+          "text": "\n- [R937：真实中央Gram迫初始正交角向伸长](R937-the-central-Gram-operator-forces-initial-orthogonal-angular-stretch.md)：全物理Gram算子λ>1和中央径向e=0迫n>λ−1、|dF(Y)|>√λ；112原stage08 λ≈5.8556，数值余量若<.001则至少还须改物理导数1.418；极值真实坐标/区间余量未返，不冒全拟合下界。\n"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/log.md",
+          "op": "append",
+          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：逐字审查并发表R937。全物理Gram算子λ>1和中央径向e=0迫n>λ−1、|dF(Y)|>√λ；112原stage08 λ≈5.8556，数值余量若<.001则至少还须改物理导数1.418；极值真实坐标/区间余量未返，不冒全拟合下界。 完整证明results/R937-the-central-Gram-operator-forces-initial-orthogonal-angular-stretch.md；真实公共Actions CLI pull/rebase后单项普通push，双README Git核对写H。未完成，接着做实际完整域。\n"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "between",
+          "start": "## 当前研究与未付条件\n",
+          "end": "## 各原runner真实规则读取与实际运行",
+          "text": "\n[最新索引](results/INDEX-after-R874.md)、[旧全索引](results/INDEX-after-R770.md)、[本轮前完整H](https://github.com/Rogerhu12/math-research-public/blob/f4f0254666ec0ccff1906932a328baab292e5ad7/topics/visible-flex-larger-amplitude/HANDOFF.md)与[同头open](https://github.com/Rogerhu12/math-research-public/blob/f4f0254666ec0ccff1906932a328baab292e5ad7/topics/visible-flex-larger-amplitude/open.md)保全部原源参/预算/run/结论与未返责任；已登记结论不重做。\n\n- **完整环面仍欠全g。** R834–924原范围保；99/105自然success但整g约5失败。112源264769deeb537a5c2f77418d6025caf72567c2d7，run46245274968/1/job141290903397，09:01:05Z PID2755，首读同源；56科学，原18阶段/三家17,33,65固定与1,1.5,2独立CK/207相21网不缩。原stage00–10已返；08中央实际相对Gram5.8556。R937严格说明它须改变初始正交角向实际导数，具体数值界仍待原极值坐标/区间余量。原observer重复发布有R881缓存引用自环，不能引用其宏观证书；已返实际stage/Gram/整身份保。115准备独立非平面真实弧、真arclength、两端反驻留自由度，未实际启动前不称run。R929平面全held条件不迁移115。108/109原自然success且child exit0，末完整几何未全返；110继续原18/207/21。中央两余Gram、全II/连续法管/同输入精化未付。\n- **完整物理材料图。** R886/888/890/892与100/102/104/107的53/58/64/71科学、两实体36/414/42保。R896面积根、R900同源rolling、R904完整Gram、R909仅C²真实流唯一/六jet全时空界保；真实输入界/ODE残差/修图/period/degree/整法管另付。104/107共享诊断属性错位仅拟修新输入，原已返部分物理Gram照实保，未改原run。\n- **球面换真实正负曲率输入。** R893/894/898/903/914/918各旧限制保，101/103/106/111/113/114仅prepared。R916/920/921真实全腰、退帽与三维夹持只付原子域/单Gram；R925真实特征角任小误差不授同固定输入趋零，R926完整Codazzi后仍需Gauss为零。R928整旧负肩degree障碍和R933完整帽母线刚性阻止旧初g/边界精确完成，无1e−6正底泛化。\n- **新的实际完整域。** R930新S形固定g有D0<32.70、初reach1、whole held>6.73及真两rim；全三Gram归于同一混合型兼容标量为零。R934付真实mouth/cap两局部精确领口、cτ²ᐟ⁵活帽层、7/6生成迹与正K岛Dirichlet逆；整两边兼容/变号接口/全法管仍欠。R931四真lens给整双帽与共同pose、whole held>7.02/D0<32.9，但R935已对其原中央/帽边界严格排全relative Gram≤1e−6且reach≥.03D。另换实际中央两矩和Gauss分布继续，局部腰或帽成功不冒全肩。\n- **原终态与责任。** 77/78/80/81/83/108/109终态已逐条真实CLI刊；各完整已返范围、原输出整身份、未知阶段/末网/child退出依对应2026-11-29终态notes。73旧/修各10/60、70仅30/60后cancelled，未知仍未知。85/86新官方终态待独立发表；87/89/91/92/94/95/96/97/98及上列原任务继续，94保四支60报告84网/13图。其余R814/816/821/824/826/827/828/839/841恢复责任依前open/notes。36旧报告删除被自动审批拒绝后取消，原件全保；44交付索引仅字面JSON空白无损格式化，精确数值和全部字段保。raw留runner，完整源参/run/整身份与必要结论保。\n\n"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/open.md",
+          "op": "replace",
+          "old": "## 7. 当前完整域方向与真实后缀\n\n§1–6原字保。[本次前完整open](https://github.com/Rogerhu12/math-research-public/blob/e354e3b14c6fbd34de9fcc354b9a4c40af32fef5/topics/visible-flex-larger-amplitude/open.md)、[同头H](https://github.com/Rogerhu12/math-research-public/blob/e354e3b14c6fbd34de9fcc354b9a4c40af32fef5/topics/visible-flex-larger-amplitude/HANDOFF.md)、[最新索引](results/INDEX-after-R874.md)与[旧全索引](results/INDEX-after-R770.md)保全部原结论、完整源参/run/预算、未返与责任；本节仅缩写导航，不重做或少付。\n\n- **完整环面。** R834–905原范围保；全两唇Gram/II/连续法管/degree仍欠。99与105自然success但整g约4.70/5.11与4.97/5.20失败；105原18阶段7成11错、末网0/7/5；112/160/240/352为不同有限初g，core下降不授同输入精化。R901/902真实四矩余量与有限cov、R905真实连续弧驻留两jet依原CK条件；R910真实出口全相p>.727、两端C²匹配和全宽Bernstein/曲率费用，R922半余量12步实际s>5.859375e−7、真dwells>.0002均保。108/109/110分别源9063fb65/d2f7383a/482004a4、run46240685107/46240787162/46241134473，原18阶段/三项各原17,33,65与独立CK精化/207相21网不改；完整job/PID/首读与终态依原notes。R924真共享9jet/实际径角span的周期张量Hermite、mouth/两匹配界6jet及实际edge−w时钟已付；112完整56科学、原18阶段/每家17,33,65固定与1,1.5,2独立CK/207相21网随本提交实际触发，官方run/PID后续照实记。全部训练/冻结/末态用该场自身F0，.146仅固定比较半径、D0/整法管另证；原浮点余量失败不得改写原run。\n- **完整物理材料图。** R886/888/890/892原费用保；100/102/104/107分别53/58/64/71科学、两实体36阶段414相42网，原source/run/job/PID/README首读在前H及notes，不缩预算。R896面积根、R900全T² rolling共享F0导、R904同一Y全Gram条件，R909实际六jet/仅C²流唯一与全时空界已刊；真实输入界/相对cell质量/ODE残差/修图/period/degree/整法管另付。R906真实ellipse常数不冒107实测，有限cell不授连续极限。\n- **完整闭球面。** R893原解析材路迫ε>.0166；原94/101有限quintic同实体材路<4.386、末弦>4.418迫ε>.014，理想Gauss节点/权重与共同Hermite有界，未冒逐IEEE操作区间全证。R894宽肩原材路、R898退化唯一、R903原肩/帽错配只排各原范围；101/103/106 prepared不冒run。R907真实全斜经和双端2jet/whole held>6.92/D0<33付；R914原flat平台cap母线强迫0相位置跳>.021与导跳>.28，111仅prepared。R915新固定初g消长flat，D0<32.78/whole held>6.89和全斜经付；R918在ξ⁷退化角以真实C²唯一锁原点，原末弦²余>.002排其指定cap精确族，无1e−6稳定阈值，113仅prepared。R916真实.006宽全闭腰片全部3Gram/强C²/自身r1付，可嵌原单Gram整场，不转其余肩。R920真独立帽以同实际半缩短定λ、λ≥.83τ，支撑止X2；ζL<2.97对真实外段∫√k>1.50使整两侧刚端域离开新支撑，锁点到完整任意帽点弦不增。新G<4.64、实际A≤min(1.67G,6.119)重付全闭腰三Gram/r1。真实cap末II三项/两端period分别列，不授余肩全g；R921实原固定X曲线有全相弦余>.048/轴位移>4.606，三参数真凸原函数唯一正ρ，付完整横向g/两端Cartesian2jet/强C²/whole held；正负纵向差均处理，真实r1全腰嵌入同场。它不自动满足原刚端Cauchy锁点，另两Gram/全嵌入/法管仍未付；R928现已证明整上负肩的真实Gauss像degree障碍：新cap normal逸出初球扇而全边界同伦面积零，任意正相单终C²精确浸入均不存在；强Codazzi或局部扇不能补其Gauss方程。114完整prepared无run；换实际Gauss边界/初g继续。此是精确限制，无1e−6正底结论。固定初g/完整角周期/两余Gram/全法管必须在新同一实际实体上同时付。理想guu不授有限primitive，须测全部Gram。\n- **全部原任务。** 73旧/修后均官方cancelled，各仅10/60报告网，未知后缀/退出不补造；70 cancelled仅30/60报告网且子退出未知。77/78/80/81/83/85/86/87/89/91/92/94/95/96/97/98与上列各原完整预算按官方真实终态；94保四支60报告84网/13图。其余原终态、缺项、R814/816/821/824/826/827/828/839/841恢复责任全依前open和notes。36旧报告的可选清理因自动审批拒绝取消，原件全部保留，禁止绕过重试。\n\n继续同一个真实闭连通C²嵌入、全t强C²、固定g的全域1e−6与同输入空间/频率/物理t精化；整D、固定开握/whole held各≥.2D、含反射δE>0、全t reach≥.03D同时支付，然后提高比例。raw留runner，完整源参/实际run/整身份保，未完成不停。\n",
+          "text": "## 7. 当前完整域方向与真实后缀\n\n§1–6原字保。[本轮前完整open](https://github.com/Rogerhu12/math-research-public/blob/f4f0254666ec0ccff1906932a328baab292e5ad7/topics/visible-flex-larger-amplitude/open.md)、[同头H](https://github.com/Rogerhu12/math-research-public/blob/f4f0254666ec0ccff1906932a328baab292e5ad7/topics/visible-flex-larger-amplitude/HANDOFF.md)、[最新索引](results/INDEX-after-R874.md)、[旧全索引](results/INDEX-after-R770.md)保全部原结论、完整源参/run/预算、未返与责任；本节只导航，不重做或少付。\n\n- **完整环面。** R834–924原费用与条件保；99/105整g约5失败，core divisor不同实体不授同输入精化。R910真出口/双C²匹配、R922实际半余量十二步、R924真实9jet周期Hermite/两界6jet均付自身有限范围。112源264769deeb537a5c2f77418d6025caf72567c2d7、run46245274968/1/job141290903397/PID2755，56科学，原18阶段/三家17,33,65固定与独立CK1,1.5,2/207相21网不改。原00–10阶段已返；R937从全Gram谱强迫同初始正交角向伸长，stage08 λ≈5.8556的导数改动数值仍有明确区间/真实极值坐标条件。R881缓存引用自环不授宏观证明，实际stage/整身份保。115新非平面弧/真实arclength与两端反驻留完整输入正在准备，不沿用R929平面D/held结论。108/109自然success且各child exit0，但原三终态整几何未齐、末网分别0/7/5和5/6/0；110原完整预算继续。完整两余Gram、所有相位/频率/网格同场极限、全II/degree/连续法管仍欠；每实体只用自身F0，.146只是比较半径。\n- **完整物理材料图。** R886/888/890/892原条件与100/102/104/107的53/58/64/71科学、两实体36阶段414相42网保；实际source/job/PID/首读依原notes。R896面积根、R900全T² rolling同F0、R904同一Y全Gram、R909仅C²流唯一/六jet界已刊；真实输入/相对cell质量/ODE残差/修图/period/degree/整法管另付。104/107共享诊断属性错位的新修复不改原任务，已返真实局部Gram照实保。R906 ellipse常数不冒107实测。\n- **旧闭球面限制。** R893解析ε>.0166与原94/101有限ε>.014分列；R894/898/903各原范围保，101/103/106 prepared。R907单径向Gram/全held、R914 flat平台刚性、R915新初g、R918 ξ⁷真Cauchy楔弦障碍、R916全闭腰三Gram/r1各保。R920退帽离真实锁点/whole held、R921固定X全相正ρ和双边2jet不授余Gram；R925真实特征角可任小误差仍非同固定输入趋零，R926单真实径向II付完整强/弱Codazzi后Gauss仍欠。R928整负肩degree障碍排原114精确浸入，R933整闭Gauss瓣加真正完整母线强迫原R915类平帽全刚性；无1e−6正底泛化。111/113/114未run。换实际初g/Gauss边界继续，不再仅换旧帽。\n- **新实际全肩问题。** R930真S形signed g给D0<32.70、初reach1、开握>15/whole held>6.73，真实法向密度/cap剪切/两rim全frame和位置；全三Gram等价于其一个混合型标量为零。R934付真两端局部等距领口、cτ²ᐟ⁵活cap径层与7/6分数生成迹、正K岛仅Dirichlet逆；必须继续求整两边/变号接口兼容，再证全嵌入和法管。R931真实四lens双整盘/共同pose及隔离子域r1、D0<32.9/whole held>7.02成立；R935用真诱导度量最短线与端切平面严格排其原中央/帽指定全场1e−6+reach。新中央两物理矩、signed shoulder分布须在同一个实际完整球面上重新支付全量，不把局部腰或自由caps当全肩证书。\n- **全部原任务。** 77/78/80/81/83/108/109官方终态和完整已返范围各有2026-11-29准确notes；自然成功、取消、child退出、阶段数、全相末态/网逐项区别。73旧/修各10/60及70的30/60后cancelled，未知后缀保。85/86新结束待独立发表；87/89/91/92/94/95/96/97/98原任务/完整预算保，94四支60报告84网/13图不缩。其余原终态与R814/816/821/824/826/827/828/839/841恢复责任依原open/notes。36旧报告删除拒绝后取消，原件全保；仅44交付索引无损删字面空白，完整字段/数值保。\n\n持续推进同一真实闭连通C²嵌入、全t强C²、固定g的全域1e−6与同输入空间/频率/物理t精化；整D、固定开握/whole held各≥.2D、含反射δE>0、全t reach≥.03D同时支付，然后提高比例。raw留runner，完整源参/实际run/整身份保，未完成不停。\n"
         }
       ]
     }
