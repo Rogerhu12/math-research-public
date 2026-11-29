@@ -777,3 +777,20 @@ U₀ 是 V^p−bV 的常数倍。字面 V^p U₀′/U₀=(V^p−bV)′+bV U₀�
  e_Λ H_(17,s) = C_p A_p^σ(q_ac L_γ−1)e_Λ H_(1,s)    (s≥1).
 分支即使在某些导子全零，该线性等式仍有效；没有除任何可能为零的高层 period。
 
+
+## 71. 带实际 tame 标与微分的有界 Serre–Tate 作用
+
+沿 §§69–70 的同一原对象、全部物理标与记号。
+
+在余特征 p 的固定 E★ 的 supersingular 点取带足够 fine prime-to-p 水平的完整形式盘 R=O_L[[t]]，L/K_p 可取一个固定有限未分歧扩张，以容纳所给曲线、F 与 5 的标记、ε 和所有固定框；F_θ 是真整 CM 同构。沿一个 s 的奇偶及所有 tame Frobenius,p^−s 标号周期相同的无限等差类，两个 G_j(t)=Σ_a ε_j(a)g₅(T_{j,a}(t)) 是同一盘内固定有界的权一代数 Eisenstein 截面（以选的整 Néron 框评值）。prime-to-p 5-极与 primitive F 标记不交，故整。固定 tame 标记是 φ_C[a]T_s 的特殊纤维 Frob_p^s([a]T_s)，依 s 的有限上述周期，且有限 étale torsion 在任何幂零形变的提升唯一；两源用 R303(9) 对齐，固定微分尺度可包含在 C_p。
+
+Serre–Tate 的带 mark 对象等价把 (E★,G,ι:G_k≃E★[p∞]) 送到该盘。对 u∈O_(K_p)× 预复合其特征 p mark u^(σ^s)，在对象的形变函子上给 g_u(t)。并不宣称任意 p 进 u 是两个全局椭圆对象之间的代数同源。对真实 E_j/C_s，源的形式 [u] 给 p 群 E_j/C_s→E_j/uC_s 的实际形式同构，特殊端是 Frob^s u Frob^(−s)=u^(σ^s)，故变 mark 后确与后一个特定椭圆形变对象（及前述全部 tame 标签）相同。记 j(u,t) 为普适形式同构拉回不变微分的可逆标量。真同源方块给
+ j(u,t_C) α_C=u α_(uC).
+若保极化，乘子 Nu∈Z_p×；以该固定 similitude 比较极化，canonical 主极化及 de Rham 配对的条件相容。一个真实 prime-to-p 外验是取 a_n∈O_K，a_n≡1 mod F（亦可 mod 5F），a_n≡u mod p^n。其源全局 [a_n] 对 s≤n 确送 C_s 到 uC_s。特殊 [a_n^(σ^s)] 固定所用 tame 标，有限 étale 核唯一提升给相应真实 Hecke 局部分支，其物理导数 a_n α_(uC)/α_C 趋 u α_(uC)/α_C。一般 u 的 formal action 只依上述 Serre–Tate 对象与 p 群。
+
+定义整可逆作用 (u⋆G)(t)=u^−1 j(u,t)G(g_u(t))。rational scalars 的 scalar/微分相抵。于是 H_(j,s)(uC)/α_C=(u⋆G_j)(t_C)。γ 的标记保 t=0，切向模 p 为1，j(γ,0)/u 模 p 为1，故 D=q_ac⋆γ−1 将 (p,t)^l 送入 (p,t)^(l+1)（在固定未分歧底，或取相应极大理想）。从而 A_p^σ(D) 在 R 上收敛并保持 R。将 §70 两侧除同一个 α_C，得有界函数的点值恒等；其有界性是通过 j 与 G 直接取得，而非将水平 PF 误称有界。实有 vα_C=Σ_(i=1)^s(p−1)p^(i−1)/(p^(2i−2)(p²−1))=p(1−p^−s)/(p²−1)，因真实cyclic核中各阶点数量和 Weierstrass 乘积。靶水平 PF 在奇/偶层的非零分量另带 (−p)^⌊s/2⌋，不能作为同一有界框。
+
+对每个保定的层进展得整个形式盘上的真正等式
+                 e_Λ^⋆G_17 = C_p A_p^σ(D) e_Λ^⋆G_1.            (I)
+事实上两侧之差在 O_L[[t]][1/p]，且在每层所有 t_C 为零；真 quasi-canonical 参数 v(t_C)=1/[(p+1)p^(s−1)]，由 Gross Prop.5.3 或 Yu《On the moduli of quasi-canonical liftings》§6, p.302 的二次不分歧情形。该阶也由高度二形式群的首 Newton 斜率 1/(p+1) 与非回返 cyclic 后继的 Hasse 斜率逐次除 p 得出；结合局部环类 ramification degree (p+1)p^(s−1)，t_C 确为该层的 uniformizer。任一非零有界级数在离散有限底上系数有最小估值 µ，首达到它的 i₀ 有限；v(t_C)→0 时最终其值恰 µ+i₀ v(t_C)，不可能全零。也可用整层 e_s 个根的总估值为1、无限层之和发散的 Newton polygon 论证，后者不要求底 Cp 的离散性。故 bad 时 (I) 左边属于 D⁴ R 的算子像，乘子为真正整的有界算子 C_p (A_p^σ/T⁴)(D)。奇层 t=0 处 j(u,0)=ū 而 q_ac ū/u=1，独立核对了 (I) 的 q 及 σ 方向。
+

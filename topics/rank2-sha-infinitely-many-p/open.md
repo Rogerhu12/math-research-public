@@ -253,3 +253,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R295 §70：完整 cyclic 迹与全层 Fourier 反演
 
 **已证明。** 真平滑 ζ 的 cyclic 迹及 primitive 差保所有 p 幂、tame 重标与完整 p+1 商。对所有野角色反演并按层归纳，得到原两曲 H_s 的同一 A_p^σ(q_ac L_γ−1) 卷积恒等；无须除任何可能为零的高层 period。 [完整证明](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
+
+### R295 §71：实际有标形变盘上的整算子恒等
+
+**已证明。** 同一 Serre–Tate 对象、tame 标与 Néron 微分给有界作用 u⋆G=u⁻¹jG∘g_u。全部 quasi-canonical 点将原逐层恒等延为整盘 F=C_p A_p^σ(D)H，D=q_ac⋆γ−1；原通常坏蕴含 F∈D⁴R。未把任意 p 进 u 当全局同源，未把水平 PF 当有界框。 [完整证明](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
