@@ -222,3 +222,7 @@
 ## Run61：原18stage和三组69相/7网全部自然返回
 
 [完整4218B结论](../notes/2026-11-29-run61-wide-track-tori-terminal-conclusions.md)保原source543a8b49、run46199049676/1、child3038于00:15:39Z自然0；18stage均complete、三终场207相条目无exception及21真网。末Gram1.025099/1.023814/.622938，K27.259/41584.749/22.351，三组均失败且没有目标收敛。整stdout/summary/271件inventory及实际index身份保；旧observer未逐件公开mirror index/21网SHA，未知明确保持，无重跑。
+
+## R814：同一个厚材料的双真实核、非零二阶相对倾转和高模横截
+
+[完整15715B证明](R814-two-cap-double-kernel-with-nonzero-integrable-tilt.md)从邻题R759严格双谷根与原真尾出发，在Euler短段以四矩约束保持j2/j3完整端态；真正tilt变分的−2/−8指数独立，故同一材料有非零tilt，并保Δ4/5、打开Δ6。真实二阶场接两完整帽/尾，小幅有限试验有三次Gram余项及严格原厚几何。没有宏观角下界或非线性等距结论，后继继续有限全环方程。
