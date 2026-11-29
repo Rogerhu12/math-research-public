@@ -35,7 +35,6 @@ root于2026-11-29 08:54:40 UTC实际git pull --rebase至`71247ce4818078027fde6a6
 <!--run98-harmonic-two-rim-registered-torus-->98 [实测](notes/run98-harmonic-two-rim-registered-torus-46230827947-1.json) 双README真pull 2461e1c7e65ba474e658c8588611b591bbb653fb
 <!--run107-calibrated-physical-rolling-->107 [实测](notes/run107-calibrated-physical-rolling-46239630510-1.json) 双README真pull dd82bacfd9d55e35b13d1c448c2e0d6a5a438b79
 <!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull c8d47d8855d620a5ae61ad0323893c6700e3a930
-<!--run108-retained-four-mass-torus-->108 [实测](notes/run108-retained-four-mass-torus-46240685107-1.json) 双README真pull 641ec8c91e3062279610ec7dc6f467985d78d263
 <!--run91-positive-packet-periodic-cauchy-->91 [实测](notes/run91-positive-packet-periodic-cauchy-46226665358-1.json) 双README真pull 70481cf18802bba805fd517a85dac000bed5745c
 <!--run94-central-cylinder-free-disks-and-shoulders-->94 [实测](notes/run94-central-cylinder-free-disks-and-shoulders-46230662285-1.json) 双README真pull fc7a7ee8decd3b63dbce2baa06c069e05754473f
 <!--run109-true-anchor-covariance-torus-->109 [实测](notes/run109-true-anchor-covariance-torus-46240787162-1.json) 双README真pull 23ab09a5c869e241f810891bfb97e0f19fef878d
@@ -44,3 +43,4 @@ root于2026-11-29 08:54:40 UTC实际git pull --rebase至`71247ce4818078027fde6a6
 <!--run102-physical-cartesian-response-tori-->102 [实测](notes/run102-physical-cartesian-response-tori-46237795502-1.json) 双README真pull 1bdef1ad98c1b0aea4418a4a660b0514fef20b98
 <!--run104-real-marked-area-and-shear-->104 [实测](notes/run104-real-marked-area-and-shear-46239025509-1.json) 双README真pull dc27009b08757efdccebb63905f04cd3eb39759f
 <!--run110-continuous-material-dwell-torus-->110 [实测](notes/run110-continuous-material-dwell-torus-46241134473-1.json) 双README真pull 16a92fff58766d211b1a92f798d7ac420023e748
+<!--run108-retained-four-mass-torus-->108 [实测](notes/run108-retained-four-mass-torus-46240685107-1.json) 双README真pull 8d84673205078056d06191888948998532822e1f
