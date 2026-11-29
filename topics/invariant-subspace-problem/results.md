@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜零叶三角的三条原头全为单位及完整邻点唯一恢复。** [完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-leaf-unit-heads-and-complete-linear-neighbor-recovery.md)：binary普通身份与原第三node方程逐个付Q_i单位/r_i；完整原六mean、十一H及十六P构成同A的31仿射行，保完整物理Hankel锥和g。最高乘法rank6给至多一个A，gcd(V2,R)=2[w]；原固定K的已刊cubic embedding再给三极式公共除子恰简单[w]，除后四次三列无基点。未关闭剩余两factor图。
+
 - **2026-11-29｜零叶三点原平方的处处秩二及整个奇线排除。** [完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-leaf-rank-two-square-and-singular-line-exclusion.md)：完整mean普通给Q2B，显示2minor为旧unit；kernel边κ(1/bi+1/bj)上E_i^B恒零，真mean普通逆恢复ri=0，原第三节点式给g³单位矛盾。有限étale二次中Q2B两linear因子由普通证书排交线，完整原商精确直积分裂，保物理条件/厚度，不宣称任一余图空。
 
 - **2026-11-29｜旧增生理想之外的正时间共同幂分母及全部固定奇阶平方源排除。** [完整同源证明](results/R12-appendix-positive-time-common-power-denominators-outside-old-ideal-and-odd-square-exclusion.md)：同一递归Rε保F/全旗quasi/范数逼近S及精确距离||RεS||；真实有界头运输、未来删头预算和原线性N移动尾幂给所有固定t≥0,k≥0的平方分子矛盾。完整保carry/共同域/未知分子范数，范围限于这次实际选择及列明因子，不推广任意F或未知普通旗商。

@@ -424,3 +424,8 @@
 - 三点mass½的原Q2B edge矩阵处处rank2，kernel恰(1/b+1/c,1/c+1/d,1/d+1/b)，显示unit minor保全部权；全奇线不预删。
 - 根与geometry各自得同一原排除：kernel上E_i^B≡0，完整mean普通返ri，原∂C_A保第五点g³，给明确unit证书；所有分母均旧unit，无数学执行。
 - 添ρ²=−bcd/2保双根/全厚度，两linear因子交线全闭，Chinese remainder给完整原商不交两图；继续实际两图和全部物理最高/二阶条件。
+
+2026-11-29 17:07 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 三新原Q_i=0整面由binary ordinary身份和实际∂C_i排除，unit目标2x²y²β_i全旧，ri同点唯一恢复；不倒纯参数norm。
+- 完整原mean六向量与四仿射行双向等价，全十一H/十六P均保同一A；真实V2 rank2给最高乘法rank6和完整minor恢复覆盖，仍保A原Hankel锥/gunit/∞。
+- 同物理最高给gcd(V2,R)=2[w]；根追加固定K原cubic embedding的新应用，三极式公共零恰简单w，除后真实quartics无基点。已刊kernel两图继续，旧执行尾全冻。
