@@ -208,3 +208,5 @@
 - [R330：实际W040有限连接与R329完整∞尾的准确两jet接合](results/R330-exact-physical-two-jet-gluing-of-actual-short-tail.md)（已证明）：准确27/20宏端、真二进五次反馈与原端口之差由实际有向区间支付，右Hermite修正位置<2.364e−15、径二导<8.480e−14，得到同一个闭材料面上的C²映射族；未冒全闭嵌入、共同g精度或reach。
 
 - [R333：W040精确负曲率连接延长至11/50及完整母面法管](results/R333-longer-exact-W040-collars-with-complete-mother-reach.md)（已证明）：同实际入口新f，连接K<7.36、support>.1505；未挖孔母面reach≥1/8.65，装原实际双臂后全相位reach≥.115，含两自由边。新的真出口继续接R329，不代完整桥的度量/闭合。
+
+- [R334：实际6144位置场的中央、双臂、双连接及自由边全reach](results/R334-actual-finite-6144-collars-and-arms-full-reach.md)（已证明）：acd211…全部3073角模、256径片、245760连续闭盒及真出口测地凸性，给整个有限有边族reach≥.115，support>.71792；同一有边像强比例满足。采样metric3.60915e−10仍不冒连续界，后接桥和全闭需继续。

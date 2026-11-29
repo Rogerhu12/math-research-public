@@ -24,7 +24,7 @@
 
 新g身份 **a294e03c6543dd925c3bbeaddb230962034e80e25a20d96da81de712386e2e68**；原M42/49c159…独立.001675007210。18:14后继h2/M54场 **a5f0b093126d18154f659e208af44dc0783d570e0f194721fa9c43845dee74d1** 已实际返回：同g独立峰.001330388028、尾.000159404356、sampledκ8.68813、norm1.890966；仍未达容差/完整reach。旧1364叶证属于旧a02+f18f，不能转给新场。
 
-R327另取k=.617、η=1.035，中央reach≥.115；外核条件改2.197，得held/D>.20191、δE/D>.05039。其粗态e900245c…及h1/三剖面任务按原notes接续，不能与R321混g。新的自身6144有限collar按3072→6144真实全角精化到sampled3.60915e−10；h1.55/长度1.23新桥在自身固定g上.00316727→.00125039，sampledK8.03387/support>.36954，继续局部残差步。
+R327另取k=.617、η=1.035，中央reach≥.115；外核条件改2.197，得held/D>.20191、δE/D>.05039。其粗态e900245c…及h1/三剖面任务按原notes接续，不能与R321混g。新的自身6144有限collar按3072→6144真实全角精化到sampled3.60915e−10；[R334](results/R334-actual-finite-6144-collars-and-arms-full-reach.md)现对实际acd211…的全部3073角模/256径片付245760连续闭盒、真外边测地凸性，中央+双臂+双有限collar全时reach≥.115，自身support>.71792，未借精确PDE。全域metric仍另付。h1.55/长度1.23新桥在自身固定g上.00316727→.00125039，sampledK8.03387/support>.36954，继续局部残差步。
 
 ## 不重做与下一步
 
@@ -36,15 +36,10 @@ R298真432、R304真cf81 H65、R307真192有自身完整强几何，度量约.15
 
 两库根含授权/全部规矩与题README/H/open及相关log/notes已读。原始文献核对：Ghomi2019§1.1为历史背景；Hu《Smooth isometric bending of a closed sphere》(Hexagon2611.00534v1，2026-11-16)为相关定性构造，不能直接代本题定量界。原文已重新打开，范围沿[既有文献记录](notes/2026-11-26-6a65-current-literature.md)，不重新登记结论。
 
-本机原partial/sparse工作目录 /tmp/astra-visible-flex-3f95e8ce-20261129/{public-research,private-research}。**约10:54 UTC执行器unavailable**：私库同步rebase被signal9终止，后续exec-server连接失败；本地未推的H/open/log已通过根§8允许的GitHub小文本接口恢复，私QUEUE改用该接口成功。API读取不是literal pull；不虚报同步成功。原令牌只在命令环境使用、未写文件。
-
-最后成功literal pull及规则读取：公开 **83fd6c24446689305eebfb5e3b63be9874470124**（相对07f7f658e根/题无差异）；私 **495a538cfca32c143b345f490276ef72cf37c816**（根完整读）。最新API核对10:57 UTC：公开 **8b721f64e85e485be13fc5e2d0c7adbec74881b4**、私 **15b60e29ebdda042e029e4b4c752a9d6c32c630b**；根blob分别99c5ad8d…/1cc6a185…、题blob e2318baa…均无变。继续至少每小时核规则，实际计算移公开Actions完成真实pull；本机恢复后立即literal pull/rebase并查差异。
+执行器约10:54 UTC失联，私同步被signal9终止，按根§8用小文本接口保存；11:04 UTC新执行器已重新partial/sparse clone及literal pull。新路径/tmp/visible-3f95/{public,private}，公开稳定入口/workspace/scratch/3f95e8cefdcd/public。旧执行器与规则读取提交记录见[截至R333的H](notes/2026-11-29-3f95-handoff-through-r333.md)及各次Git版本；旧/tmp失去，实际数值场单独本地checkpoint，禁止数组入库。
 
 root协调共享文件；r262_recovery、short_tail_extension、strong_geometry_solver均显式gpt-6.2-astra/ultra。失联期间各子代理只可通过GitHub保存自己的唯一小文本脚本/笔记，root负责H/open/log及正式结果编号。每条结论一推；NFF/rejected lease先读新head并重放，不强推。H<10KB、md<100KB、topic<200MB，不写根LOG。
 
-本机恢复后的最新真实pull（2026-11-29 11:04 UTC）：公开33aac38fb02385f46c17dc52ff2c92e3fde2b608、私2cc2f583cf4d5581da82941cdbb233f86963bf03，两个根与题README均无差异。新clone在/tmp/visible-3f95/public与private，公开稳定入口/workspace/scratch/3f95e8cefdcd/public。
 
 
-
-
-<!-- 3f95-pulls --> 最新实际pull/rebase 2026-11-29 11:24:50 UTC；公开已读 d273042230e303882d66e742924f9cbc5e547266；私已读 99ce3d0d60438f9e18e0672ee80f5ffed691e276。两个根和题README差异为空。
+<!-- 3f95-pulls --> 最新实际pull/rebase 2026-11-29 11:32:55 UTC；公开已读 4f7946c4c14a0677bba5c82b8a5ee8d82b285099；私已读 147a65e603305560ee5cf7b69c8efe0a3b05bf09。两个根和题README差异为空。
