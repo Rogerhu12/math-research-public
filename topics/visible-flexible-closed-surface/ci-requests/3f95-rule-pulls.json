@@ -1,0 +1,7 @@
+{
+  "session": "Astra-visible-flex-3f95e8ce-20261129",
+  "purpose": "Perform actual public and private partial/sparse git pulls, check all three rule documents and the existing private topic claim. This run produces only terminal log hashes for HANDOFF; it performs no scientific recomputation.",
+  "requestedAt": "2026-11-29 23:17:08 UTC",
+  "publicReadBaseline": "32d416b150f69a2f56c070fcbdd077c22dc96fc9",
+  "privateReadBaseline": "d6e37e532313d1597a8a391298ad7ec062ec0196"
+}
