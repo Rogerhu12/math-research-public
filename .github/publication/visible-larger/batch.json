@@ -1,134 +1,449 @@
 {
-  "base_main": "ebe966e7406c0501d3f95331f19e9d57d0a27792",
+  "base_main": "fc457fa4f8c781ae6b7dab862973bbbec207b26e",
   "items": [
     {
-      "id": "terminal-json-format17",
-      "message": "Visible larger: preserve complete terminal records while formatting JSON whitespace",
+      "id": "historical-science-json-format62",
+      "message": "Format 62 completed historical JSON records without changing any tokens",
       "files": [
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-28-run50-complete-terminal-identities.json",
-          "bytes": 22930,
-          "git_blob_sha": "52de0552373e91a4aee62abed873bb5a8108d357",
-          "sha256": "ddbc1e4e0063a6e4ec10ab1e5033df5a9c75daad9c4f5fc68ea4bd2ca14981d4",
-          "expected_sha": "50214d1a700a9a6a8c3d4ba0e7783b4ca3a074f3"
+          "path": "topics/visible-flex-larger-amplitude/notes/public-actions-43593855655-1-banddirection/direction-probe/actual-direction-identity.json",
+          "bytes": 55460,
+          "git_blob_sha": "4a4807cb4fa5859a8df52ddf99f63f124c5fb054",
+          "sha256": "dba714821e7adfb4ec0546c84fa6c5216d5346728e40990d4a64c66800a273a2",
+          "expected_sha": "e7b85ec90bc3244c51eaff02b78cb520fe8e4deb"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run105-natural-polynomial-core-and-whole-torus-terminal-conclusions.json",
-          "bytes": 29147,
-          "git_blob_sha": "8ec3c067fa3aafdd3149246576daf5ef949a9b22",
-          "sha256": "9b0fbb25066c18337ae7492ddb68c77efc7f961ce3d961575f3cc9f2b6b22733",
-          "expected_sha": "e51925e2425df1697d95bea930224f30fc1a248f"
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-inner-cell14-whole-canonical-r1.json",
+          "bytes": 25130,
+          "git_blob_sha": "4ebfb89443613a642cc0216586a0fd2d5b7f9263",
+          "sha256": "a179072c7c75f38e5994c6f0fa7aeff4390e9fa10d4fc9546a9ca8a590fd6093",
+          "expected_sha": "341648123cfc9c645d88bd520fc8f3e63000da55"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run51-complete-terminal-identities.json",
-          "bytes": 22584,
-          "git_blob_sha": "23b9fa40a13938a1a4d0e6e5ef53b47bd048b8e5",
-          "sha256": "8979167aa041d785c66326fa88669508130fa684c47953369f37427d490fd90d",
-          "expected_sha": "84371747c1a88365305f4702c900d95089ad3513"
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-nonzero-frontload-global-local-coordinate-r1.json",
+          "bytes": 32940,
+          "git_blob_sha": "d1d099fd181c5fc052e0da6e68212281ec02fb86",
+          "sha256": "4505e19ccd05e413ebbd5fc449afdf0db4cc02898ea716675075398863d9be1f",
+          "expected_sha": "cac5411cd283e08a233cd81b42765beaa3e41532"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run52-original-cancelled-return-identities.json",
-          "bytes": 27756,
-          "git_blob_sha": "1ae6b9deedc64ab62843a4be4c8d6dfd4b832868",
-          "sha256": "f66a08f4f7bca9f124e4ea797f231af4cc8e00d2932add0203244c9c8572380b",
-          "expected_sha": "b30461c564c9605063f2878ba826c1bca6765957"
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-q098-m28-six-control-response-r1.json",
+          "bytes": 32437,
+          "git_blob_sha": "d6658de13c0997d55d2713746e56922ce37ac949",
+          "sha256": "7c65c34963e88c5aba77e293d86abf593aa183a58fbc7beb280e13db2e4dadec",
+          "expected_sha": "174bf7b116259699de13f7b9e23c0ef97acf5304"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run53-original-cancelled-return-identities.json",
-          "bytes": 24349,
-          "git_blob_sha": "6e956166a5d2c4470c6e98e66f0726721a5c75c0",
-          "sha256": "9b6c10f331d54fd533f6fa4473f01fafe786b1a4604b3675981da7c20a7f3553",
-          "expected_sha": "2f226b3489845dc1fe1c5c430f867866e1185799"
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-m28-actual-control-response-r1.json",
+          "bytes": 29397,
+          "git_blob_sha": "718a0f8ad6385f541cbf94a93f8a00a434ac0b22",
+          "sha256": "4217335ab815e5dd35021cc848aced44816e6745a4eb6cd6de4c0a1ffb7c4d8b",
+          "expected_sha": "ee5226bcec7cdab4a70967cbb851f80e39739ff0"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run54-original-and-retired-output-identities.json",
-          "bytes": 37970,
-          "git_blob_sha": "11739b263202ef16839e3c6b0c49c676816f4237",
-          "sha256": "b90dfa20eddbfce15d884c55f04c175acfc7553a81ade1e181020d4b99e259a0",
-          "expected_sha": "e46d7bb15183da6ed75d6f72dfeaa8d1d3053b54"
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-initial-speed-pulse-envelope-r1.json",
+          "bytes": 15374,
+          "git_blob_sha": "087620848606f0880f2860e6700b9212e4337430",
+          "sha256": "bb5faf25133fff76d5db0f37e41187fa833f559c08b698e879ce6bd8d5473824",
+          "expected_sha": "4b036d31fb672b9456d68559ac5f96e4082984dc"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run55-original-and-retired-output-identities.json",
-          "bytes": 22341,
-          "git_blob_sha": "11034d02fde4b1854f196f1ba99738e858964c32",
-          "sha256": "b3a300089e4238360ee612647eee292cadc160074e602f78f17b07ff1abfd6bb",
-          "expected_sha": "fecab1dc2c34ec442806ead4bfefdb5065775180"
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-exact-resume-inner-cut-canonical-endpoint-r1.json",
+          "bytes": 10988,
+          "git_blob_sha": "e286cf1974a87327424f6f64cfcd113c87ce6975",
+          "sha256": "c5cc391429db783cc006b7d899124d402cac338823e00edfdb7cf219ff04a1ce",
+          "expected_sha": "5d6dfcc86b94fde25b9cfd4ae8d31e0a918b3530"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run56-original-and-retired-output-identities.json",
-          "bytes": 33981,
-          "git_blob_sha": "f052824e26b1f6a423fbe98f1f073a3b922a7224",
-          "sha256": "f2ce8028ec2ba73956f5a740128fe2f602fdad73739a1658056e41581ef57be3",
-          "expected_sha": "ed2fcadbca87aef801b5a5c38fc9b080a8b557ec"
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-q095-actual-fixed-control-response.json",
+          "bytes": 20615,
+          "git_blob_sha": "80c76b0f693b461da7727061de1f34e7a434063f",
+          "sha256": "af208cc3319220c679a8f53678822a096cbfddd905f9c90c358c74de4a1152f8",
+          "expected_sha": "f8181f260e3292e3ae76781b2779858edaf09364"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run57-original-scientific-returns-and-publication-failure.json",
-          "bytes": 31761,
-          "git_blob_sha": "a7b284f738ffffddd467706df3dfe444307e8ac4",
-          "sha256": "0be7d9e992b2d7dea031623d8b6c8a6e88a9d5525bf71873e23ae9f4ac54b6a0",
-          "expected_sha": "c9b10e6214b4b54c32c35e7fcb6c9029d8205d7e"
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-angle-q085-control-response.json",
+          "bytes": 10542,
+          "git_blob_sha": "482463b535b5d1b971cc6133cda9e4bf9099bee0",
+          "sha256": "9633ff774f88232146dce8d579b1b542827f3af8825aca5f9a52daf2ce3ed0cb",
+          "expected_sha": "f9acbcd6d0434406a915e20de69417c79028624f"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run58-original-and-retired-output-identities.json",
-          "bytes": 24781,
-          "git_blob_sha": "dfbb91e92a33736b5512c93e1754c726d51f2896",
-          "sha256": "45ebc82c43a3875c08bc90c943d7d4d8c1962145dcc657dfbcfde7978fecf36c",
-          "expected_sha": "9dc8efea211b0806f9de6d9be18ad1aab8903b56"
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-initial-laws-fixed-view-witness-bridge-r1-q106.json",
+          "bytes": 18342,
+          "git_blob_sha": "c76644daa7c3a56d173d14037a3c146a911a03dd",
+          "sha256": "ecc008bc088e1c96fa236fdc03e34393a8872e52b52b9099cc2c3f693ea92d57",
+          "expected_sha": "b0742aac0b5ee7a6295b2939e97dd264c148c986"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run62-original-continuation-host-terminal-and-return-scope.json",
-          "bytes": 14644,
-          "git_blob_sha": "b711325d07e923c30f7a5f02fd4cd52a5cc7b4aa",
-          "sha256": "582843efaefcdbaf974466dcc7f69eb4098ff014990c928855fa9d03edfc6c08",
-          "expected_sha": "0aab852c19a5bb0f5745649e2cb39936103e5af0"
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-q096-fixed-chart-transport-exact.json",
+          "bytes": 11142,
+          "git_blob_sha": "093f48114fc293c2ec38d5b47670931ae681983f",
+          "sha256": "0345046ba6890ddfdc124bfbf2738d86303a50994d4fea21de5f1b7fd03df18d",
+          "expected_sha": "aea628abe09fe0cebd3aa931e279174b622805f5"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run64-original-continuation-host-terminal-and-return-scope.json",
-          "bytes": 11952,
-          "git_blob_sha": "d7e7ec2848861d5963ffd93c1f7ce8664e0f6bf3",
-          "sha256": "1612a44ac1e9e1b2886c44e696b02ea3ce8f05e8f0b880c7582c3909e0bc576a",
-          "expected_sha": "e0052aab6637a21cfbd11b3b6ad13bae10fd60aa"
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-q096-analytic-profile-bounds-r2.json",
+          "bytes": 15876,
+          "git_blob_sha": "b4a2b81f1fd870988ebd88b3966fb6211afc409f",
+          "sha256": "a0d132de87527357a6f497477ba121920bd722f784c1c6d0cd36c22b620e88a4",
+          "expected_sha": "3e532f2d1c6c2e57940d17cc630070a36536ccec"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run70-original-cancelled-four-stress-spheres.json",
-          "bytes": 20541,
-          "git_blob_sha": "be44f51add94668e1ac469fc19a2a572966154c9",
-          "sha256": "026b26b89d2db285f37a84516cc83aeb17eb6d053e5a4b325cdd81034937b140",
-          "expected_sha": "6aca96fbd73b94ee0bd21566ab3f73b7ae31923c"
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-r787-original-and-retired-output-identities.json",
+          "bytes": 17365,
+          "git_blob_sha": "25eada41eefd2b5232d920e12c10b607f42ca520",
+          "sha256": "87cf963ee2255f87c796b0d723c9b34ad466600250216e21c801a95a7bbdfb43",
+          "expected_sha": "d5bf9011cc9eb81e546c9d26e06997b08e169b85"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run73-corrected-four-family-cancellation-and-actual-coarse-returns.json",
-          "bytes": 19881,
-          "git_blob_sha": "e92ce74552af6b4bd0c1cb2f6487c2f5231a7b3b",
-          "sha256": "b279d388ca728cbed2491bb5bfacc2509a833d44df12d237e9b355fce597682d",
-          "expected_sha": "27ea02898c7474eb47d36bf2f25bb453b8d91b9c"
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-initial-law-analytic-profile-actual-A-zero-r2.json",
+          "bytes": 77948,
+          "git_blob_sha": "b023d33e70a301f2fac2dad2e94f001b271bd1b1",
+          "sha256": "6f279564b632a8a9536f58973f65d3e29bb238a15fc5dd0e8186c7c8dbf31337",
+          "expected_sha": "8081a439f5db872e2a5753dbd3da6188229348bc"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run84-natural-terminal-wide-periodic-lips.json",
-          "bytes": 26292,
-          "git_blob_sha": "a4d34109a0d7bdbdaa702785f2676bbcc694f490",
-          "sha256": "da71d11b4f876c23278f8534412f70d6e8c8207d5effe08f2e7895fd1185dd0d",
-          "expected_sha": "cbd4bc8500eaaea628fb4e1a08de8b7955e08cff"
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-inner-cell12-panel-canonical-r1.json",
+          "bytes": 9035,
+          "git_blob_sha": "2c1d697c46fa8c08a650ae709d8ad6998bb8a6f6",
+          "sha256": "dc4d117a127ff07e64f77314116f35916e627fac5c65321375446d0d76f3bfd6",
+          "expected_sha": "531cfded7670ee0ed03f91783e42a97150fe2cbb"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/run37-bent-disk-arclength-46142745238-1.json",
-          "bytes": 37188,
-          "git_blob_sha": "b8157ffcb63cb2246bcc1ac29fa2626f997fa180",
-          "sha256": "5a8358ef5228e18eef3eba3583af26b2282466f79cc38fae00375708b73e8cf1",
-          "expected_sha": "197f2a51e61312558c54663c1a0c3c9c191e734b"
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-root-r92-product-parameter-exact-ledger.json",
+          "bytes": 9495,
+          "git_blob_sha": "5981d51f3e8a562f584b8079c9c01d310b166457",
+          "sha256": "7bfa742f343207b37934467a543cf66aa1b92b4a605c0751f8e8fb8c47b9014a",
+          "expected_sha": "00eb0b20a97f82c0885b9e0f383f25fa67429469"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/run38-bent-disk-killing-46145189191-1.json",
-          "bytes": 52823,
-          "git_blob_sha": "390067724d03d4efd5b8d403ef7e29222877d82e",
-          "sha256": "b0929bc42247a20c216cc34db48cb8932db448e1f2f82b44546bace47a596211",
-          "expected_sha": "ab199e8b47714f681b0b3bfad5a965061f8e412b"
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-q098-analytic-profile-domain-profile.json",
+          "bytes": 15361,
+          "git_blob_sha": "d4ffa6634e36ba3904bda2b36adac0f845668ccf",
+          "sha256": "03a5de298e3a7ec51e2da75461d5dc5fd74360d03d6dd772c1446413d62b6100",
+          "expected_sha": "ee00c513490c885e88291f39d72bdf19ab6f9b54"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-lossless-complete-terminal-json-format-17.json",
-          "bytes": 11468,
-          "git_blob_sha": "6d47d92f2b5ac3f867f4b2a7b47baf03a004ca40",
-          "sha256": "57a2fc2f732936d4c1c960c24448758609d57f593c6f4a005231ab622131d7b2",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-q106-analytic-profile-domain-profile.json",
+          "bytes": 15359,
+          "git_blob_sha": "de9339c5fb36282142dcac208dc73f5712a1f900",
+          "sha256": "0c12bd6dc4f33bc7c90b3a8ec87c137d01a11ccb73156b1f6c481b1d1b952f8b",
+          "expected_sha": "659328cdb964a538a76901de7e5b374a5a31ee35"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-geometry-m28-background-height-r1.json",
+          "bytes": 7668,
+          "git_blob_sha": "4be964ed65f1fa808ebf764da83980bee98cba8b",
+          "sha256": "5e3912c96ba81caba7ab4dbffe255f646654b384d27947f04d070b9b82af60f9",
+          "expected_sha": "d52cbc671cdc1f8cfa75a4a4f8dcb097e5a977c3"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-q096-frontload-background-exact.json",
+          "bytes": 11734,
+          "git_blob_sha": "1444886fe00f70c69d6aaadec29aacdef4b6455e",
+          "sha256": "8193524d5d2923a2535ba82bc8fcce3efc3a2f5c45d4794943d0e769b461927f",
+          "expected_sha": "92a6c9e0f08f8dc43571850b60cc4f7141008a83"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/numerical-m2-tail-linear.json",
+          "bytes": 2616,
+          "git_blob_sha": "bcd884ef990358c9c55f61414b1252ecfd9e5f63",
+          "sha256": "50c65cf27dbae0157600780ed649583ba0e567eb05ac0aaeed6c50a399a5c119",
+          "expected_sha": "65240a3fbabe662d9be5666998d359ed366e2ac1"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-inner-cell12-panel-canonical-98to104-r1.json",
+          "bytes": 7491,
+          "git_blob_sha": "ab05ab1503fb80aa64ba07d0175a0f09fd71e215",
+          "sha256": "d003654ab3ad9e618c452ba8fc703f42dbe3bf32fc6cc3bdd8ea8a07acc7d334",
+          "expected_sha": "879f747fd31792e6e348086bcf4915b656618c3a"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/alternative-segment-resonance-dwell.json",
+          "bytes": 3181,
+          "git_blob_sha": "f5677534a28f2184ab65928cfc62a551994a31c9",
+          "sha256": "22c5921f2690c33242ecdd4c8d825c5f2f5ddd1ebaedacced43bcd986c55abb7",
+          "expected_sha": "2e2580785a0d7911c640b764b545d5829764138c"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-q095-q105-initial-ramp-height-response.json",
+          "bytes": 5588,
+          "git_blob_sha": "4268d73088ff86d3a58f0d0380828d10d4970c4b",
+          "sha256": "10ecbd2dedb63c4892ef8672b470787d48db775f296c0a05459f36e2bef3123a",
+          "expected_sha": "8bc09462af0a9726039e74d7271fd47410eca6e0"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-14-exact-resume-source-cusp-rr-neighborhood-r1/target-rr-stage27to29.json",
+          "bytes": 4070,
+          "git_blob_sha": "58fc6fd6cdfe654a943b7d2a077b5f26d506249f",
+          "sha256": "bed2645e19fbd868cfd2ece24ac429abb6db800e269c7fe42c93b4d5c10786b7",
+          "expected_sha": "a2dd4a33c38884b5a65e7660441810d8f37c489b"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-14-exact-resume-source-cusp-rr-neighborhood-r1/target-rr-stage27.json",
+          "bytes": 4020,
+          "git_blob_sha": "1c03151c20af16fa8077fdd30facf0a85892b472",
+          "sha256": "12c1d8b8bc0b54975a03a1a9bb5066b2c58314efa8e95b00c10b78c0493f7898",
+          "expected_sha": "4bd4fe1a3d4a0853b30e4305e89f8e459324a32a"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-closure-r67-fraction-bounds-r1.json",
+          "bytes": 3045,
+          "git_blob_sha": "a6e33a7340fad95b601f27a681a0fc6ca936a5b6",
+          "sha256": "dc1d43f61f8d3e65887e17b7f4da3b5cb69d6feea393f2054408b54cf5037383",
+          "expected_sha": "43a0c122f87a7fa4dc083f57d34f5250e44bfb25"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-root-q0775-original-collocation.json",
+          "bytes": 4634,
+          "git_blob_sha": "7fa26f66cb0a8452af65f028a9592dae71268a20",
+          "sha256": "755238f3f0abdaa0ce92dd080dd2603312e51d02bf079d7453712c9e82adfaa0",
+          "expected_sha": "4a683798111894ed277c4a81ae254bec51fda94f"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-root-q0775-polished-collocation.json",
+          "bytes": 4594,
+          "git_blob_sha": "41b38a86965b4c4810f5a13c47e97665adb30c80",
+          "sha256": "22e6e044dda42ff3b3a0553a48d9e254878cab88d1b9d3bcd2215a33a6ec304a",
+          "expected_sha": "fb60c3b83f53eb942d1d19d3c29b72019b8b7426"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/alternative-neck-k7-q008-domain-map.json",
+          "bytes": 3825,
+          "git_blob_sha": "e8cc520b93a1d1851601c89a7fa445549a5cfa7a",
+          "sha256": "8b199f793d35c34b0ddcc8b2a70a10f419bf95312b767637e0a4bb6e3dc1fc18",
+          "expected_sha": "ed4e513f16262264673b72242a2ebde35fa48b97"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/alternative-neck-k7-v098-q040-domain-map.json",
+          "bytes": 3758,
+          "git_blob_sha": "404d8028fe979fcb7bc813185fbb9dc299db6057",
+          "sha256": "a17420310b114b31373429009bbf3ba92564006e88abd3e12ff952f5d09fd4c3",
+          "expected_sha": "81f2cd2742a30d3d7cdb56f3092915448544e39c"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-root-q0775-exact-quintic-seam-repair.json",
+          "bytes": 4815,
+          "git_blob_sha": "1c71ddd48007536a5bc27fc21d6b69d54a431015",
+          "sha256": "4063551f35f98f80065e7c371ae44c9e7c3c2ffeec39fd09f20620f126c13b29",
+          "expected_sha": "f1d5991923b900279aacf1975842393c87e5fe2c"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-root-q0775-coarse-exact-quintic-seam-repair.json",
+          "bytes": 4796,
+          "git_blob_sha": "8148dc745d6a4e2d1d5071a4cb334eef4d04505a",
+          "sha256": "39888128f2320e0b0b0b9ec6133eee677b92da8b44a8d2a050fe06ee2e51518c",
+          "expected_sha": "5227b165b8ccf65fcf96e9fd2c7de13a9930f527"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-root-vu032-exact-quintic-seam-repair.json",
+          "bytes": 4770,
+          "git_blob_sha": "628803e25173dcdfa45e2888e3975b8429b6c73a",
+          "sha256": "d8a2e11f41a3e0b8bb2c7e8724de78f3ba7bb3d230f1c260350a483daf267c62",
+          "expected_sha": "121626d4b3bc214ca64f6920035115e925733c17"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-root-q0775-fixed-tol7-chain.json",
+          "bytes": 3484,
+          "git_blob_sha": "c469bd3a30fd36f6ef5ec0a68489eeebee046556",
+          "sha256": "deda7cb63afd0ca7653b6bd42684192013f01b65f30160eda1f40206c6822cbe",
+          "expected_sha": "affa8c712db309cf2c384138316e4dd9597cbff1"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-14-exact-resume-RK48-GW-closed-r1/closed-refined-A-closed-all-phase-finite-pairs.json",
+          "bytes": 5052,
+          "git_blob_sha": "08d3b630407a80c3403d00d002f3874100f03a4e",
+          "sha256": "9dc679996d44046c36d8bf196b6fea07977ef4554cf1599628bc9ff3866f06ba",
+          "expected_sha": "0a62105c48bd67678cce68ba6c97214464ef460a"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-14-root-angular-rhs-comparison.json",
+          "bytes": 4522,
+          "git_blob_sha": "0ff7f86cb7b3bd79025e9abef36a79e77200bf26",
+          "sha256": "21b4c6221da1c9a0c2c64256a7cbc9f2c3d871e276e618f65de2a9b6b1763b99",
+          "expected_sha": "bdced7903d05f5cfab077d5a2ea9b6ae096e2168"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-14-exact-resume-actual-closed-r2/preceding-r1-exact-closed-terminal.json",
+          "bytes": 5736,
+          "git_blob_sha": "ef146a73ef633db75a782168f523db5978b2eceb",
+          "sha256": "6800e455b487f70a53f40fe754cc9d579f214fdcec36f69cd302bb626b5210a8",
+          "expected_sha": "93c9bba67a8b3a6fbcf7ccd4f02c6bf577e2cd14"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-q090-half-vp-tangent-inspection.json",
+          "bytes": 6919,
+          "git_blob_sha": "40299fbd91670dad590f3e2b35358e0c097743f8",
+          "sha256": "438055eacb3a3ee651eb1bdfce8ff25d91d299ef486f3ed6be080c6e0563962e",
+          "expected_sha": "bd44db1f4065b2242c2bb0636587747e712e8521"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-q090-half-freeq4-tangent-inspection.json",
+          "bytes": 6893,
+          "git_blob_sha": "97e8c35c89f18968e92d4d923606c3e79ac5f870",
+          "sha256": "e095e16d625d476f74fd6074650ad46eba519ddb2c98a42eef620a5be0112c42",
+          "expected_sha": "8357fa42bef89856d5c844cc6b835efc7440a954"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-14-exact-resume-RK24-radial4to8-closed-r1/closed/refined-A-closed-all-phase-finite-pairs.json",
+          "bytes": 3868,
+          "git_blob_sha": "877591e207eaed64c2f231325fb0494644c6453d",
+          "sha256": "edbd6ac8e1747cb07679cc9a4a2d678c8c33184b807622f1e0a30883abb6cb34",
+          "expected_sha": "e6d3e6fb74fe0f2b8ad471162ee478b1f45b3e8f"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-closure-rational-nonlinear-constants.json",
+          "bytes": 3145,
+          "git_blob_sha": "60e54ff243810155df35a6b6eeb82e622ec88329",
+          "sha256": "870fd921e11b268b3afc3a719dabfb367a75d838e0d7541eb81f4c0cd3b7081c",
+          "expected_sha": "b1f228953a8110fcccc2b0fc9ec3fa185c579b9c"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-closure-inner-canonical-correlation-constants.json",
+          "bytes": 1920,
+          "git_blob_sha": "492c3b4d62ed2ed7c71a5a338967c3b3eeedfd39",
+          "sha256": "7c5403d9582f126879d3a80438ca1bbecc4349b0c1a3698888891a018ecc3043",
+          "expected_sha": "aacaaf87524be3bba4bb61b7f7a4d09988f28588"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-closure-cell10-true-moments-taylor-r1-comparison.json",
+          "bytes": 2645,
+          "git_blob_sha": "5039524e1ae29588605c3dddaa88f00fb188c0b7",
+          "sha256": "d482d6d6ae88442005a850b584e09f9f815581d6a1184ecbba58fafc333f4ee9",
+          "expected_sha": "6df26fd426cca25e8e176a8840a05b726e5b5332"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-root-r37-normal-ball-arithmetic.json",
+          "bytes": 2769,
+          "git_blob_sha": "a8962769ecc618ad5fdd1058f3f8c863ccfe5082",
+          "sha256": "bd281be46d1a35f8b0b37812c4ef0111d1e05aaa9af7be7e41960f0c81285fea",
+          "expected_sha": "cd24bddbfc987b0158fca763d4ddcc285d1c12fa"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-root-finite-dn4-r1-rejection.json",
+          "bytes": 1905,
+          "git_blob_sha": "4f4225a3356990ffb54e282eafd3c690362868a5",
+          "sha256": "758177df580532ca7042404601356dddaf36096c8c9ea519efc7818846fc7c27",
+          "expected_sha": "6e663ae1a10400fbc227bc68a27475e072ad5983"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-14-exact-resume-RK48-readout-ENOSPC-r1/pipeline-terminal.json",
+          "bytes": 5428,
+          "git_blob_sha": "4046197e53775f14003e6153796b84f712015dce",
+          "sha256": "d63193f2faea05619548dbff0fc814f385998aa5f0219b5ee5ecda860d4862c4",
+          "expected_sha": "4929e2ba0eb00603736ede7c6a142e00b6d50a49"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-closure-r98-mixed-domain-exact-ledger.json",
+          "bytes": 4101,
+          "git_blob_sha": "7d1a157e267fa31d993dd5aad342341f2ff948d2",
+          "sha256": "29f9e46f11a65675f5d78a481b7701d7a440b7544643b48feed2ad12e8167511",
+          "expected_sha": "f7cfffefb24bf4352dd342fde4a0fe1ac41b22e4"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-closure-r70-fraction-bounds-r1.json",
+          "bytes": 1738,
+          "git_blob_sha": "3595f44a7005ca955ef65a07b6116c506b329703",
+          "sha256": "c73a78c28b02a219afe59c796ae9fd99b28f8bbc46fe73c58559dab3f0605609",
+          "expected_sha": "eb3e8deaf6a34f51c515b37604e670782859cfa8"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-14-exact-resume-RK48-GW-closed-r1/finite-collar.json",
+          "bytes": 5073,
+          "git_blob_sha": "5b0c3b370a95e523ee5b2054fe599dc4873567b0",
+          "sha256": "91108081cfda022961db8d72c8d18002468b8403944bb35362d24d5756da7426",
+          "expected_sha": "8baa4941da870e6b7a910a5a9059bf1533ee0834"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-14-exact-resume-actual-closed-r2/refined-A-closed-all-phase-finite-pairs.json",
+          "bytes": 1942,
+          "git_blob_sha": "4da2443219489b8f683a8a79378863f860482af2",
+          "sha256": "27028a09ae0b5893500ef2ff16e2494b2a9572ab62158838b4ef0f9287b095d0",
+          "expected_sha": "58a9e503b41e2b9bc8901cf5c5038910c383f30c"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-14-exact-resume-fixed-finite-collar-bound.json",
+          "bytes": 4220,
+          "git_blob_sha": "2c13391aa35f10bbf2440e532254c8fe27045912",
+          "sha256": "b358711641a83a8c3b2c643dd0a63defee9186d632ca6468607e8cc746a83961",
+          "expected_sha": "6825257b0dbee16b0669447d1fe2048fbfce2832"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-current-gap-preserving-complete-warm-r1-exact-chart-order.json",
+          "bytes": 11671,
+          "git_blob_sha": "a79c4ea186ae475c659a34e68c5645e74d8c1deb",
+          "sha256": "c9bdc5cb27f76cea1eb985ce9e0a1f26630e7b042074d1d03f657119db188264",
+          "expected_sha": "616744a5de8cc1a4e58e7094c4226517c54d9f90"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-eight-fine-q130-exact-chart-warm-r1-exact-chart-order.json",
+          "bytes": 11590,
+          "git_blob_sha": "f28cc16c687e48320c0ad888f3114387885ae51f",
+          "sha256": "35b84eccbef5fb449cef89921f17ac56b513a5682dcd0b41d38a84b2225bd329",
+          "expected_sha": "2362a808aafe45246b1321721be0df739352440d"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-eight-sync-fine-q130-size1035-warm-r1-exact-chart-order.json",
+          "bytes": 11580,
+          "git_blob_sha": "cb3cf2067e0f50618c0b66ebd6fc817f9a373313",
+          "sha256": "ae38569cfed970863b7c3b92e27e21db54a54dba9c5e88cd69da5b168eef8287",
+          "expected_sha": "fccb159b3bde8bc6531da7a18f8608f10f7e3e5d"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-eight-fine-q130-exact-chart-warm-r1-original-chart-probe.json",
+          "bytes": 10358,
+          "git_blob_sha": "afca40d5c66127e7d202bce8d079a055b74731b8",
+          "sha256": "567f34093ca1c671d5883effb2f94a9a8250f18e80715d50199913886f2fd743",
+          "expected_sha": "4a15b79e7e4781f81b4208b54e38b0e3f29c4cd9"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/root-m2-profile-quick.json",
+          "bytes": 12797,
+          "git_blob_sha": "1fb66b58ecf47b62fa1c001539ea82d7ec1f82fa",
+          "sha256": "9c400aa9f60e5a7c64285d3a586e08b0a213a7a4e5a7373e5344747443e25a07",
+          "expected_sha": "6a7b91eb2041ea2d8a583dde0374433108b171a0"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-28-R769-four-complete-branches-and-final-cap-costs.json",
+          "bytes": 7779,
+          "git_blob_sha": "04f2c157be952bebc9f95fbf0aafa894babe3548",
+          "sha256": "c6c57a8e0f3a35129c17ac0a2bbe1a5f438166df72c7ea23af368ab7cff4cc42",
+          "expected_sha": "e4123251771d6ba97a2d369757e5abe28cab3108"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-28-R771-complete-positive-meridians-and-remaining-cap-errors.json",
+          "bytes": 6949,
+          "git_blob_sha": "680b513ba5df19c6f041f1cac6b8909ecdb1e992",
+          "sha256": "9a774831dfa8af8992a85009a39175213abeb4ad43690581ec597f3feac5c549",
+          "expected_sha": "2d03edd1bada8cf1ccf4b657987dadfb5e6c6d59"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/root-m3-profile-reference.json",
+          "bytes": 3459,
+          "git_blob_sha": "a2e92ec3d709b14449c7e1ee10e04b0fab04fcd5",
+          "sha256": "54f55dc3ce7e3be75b3ded246cbea7ea9d52ecdc038c1412582ccff98c2337cd",
+          "expected_sha": "cbc30e6d8f764e86afe782018c684ba322e17719"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/public-actions-43672150224-1-modelresponse/original73-j-chunk-original-transport-receipt.json",
+          "bytes": 4904,
+          "git_blob_sha": "5b112966c5bfade2651ba0c871d2e65a3b86e98c",
+          "sha256": "69ac61a4e9b1b5d2d3419d88f6cc93d8e6ebba27423fee40d322bea03c788ef7",
+          "expected_sha": "28f4a71c80f7a2c3c7b5890f327f4f822aabb943"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/public-actions-43675377211-1-current576native/actual91-complete-fetch-receipt.json",
+          "bytes": 17001,
+          "git_blob_sha": "278366b05532c9ccaedb3200d2e0a6a6b1582923",
+          "sha256": "e3f3d38a604be4d4ce9c8fe912dfac77c2eeabff6636d634a41930c0a962463a",
+          "expected_sha": "167f93cb1ab44aa91ea76e8b9e5ec10f6757fccb"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-lossless-complete-historical-scientific-json-format-62.json",
+          "bytes": 41557,
+          "git_blob_sha": "63e3e2a1dbcc2c6bcd7a96ce4633e3a6789f961e",
+          "sha256": "339847e3d97c10b2ff53128978cda84dbcd46a2cd7968285af14a78c1a594027",
           "expected_sha": null
         }
       ],
@@ -141,661 +456,25 @@
         {
           "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
           "op": "replace",
-          "old": "- **新的实际完整域。** R930真S形固定g给D0<32.70、初reach1、whole held>6.73、真两rim；全三Gram等价于一个混合型兼容标量。R934付真实两端精确领口、cτ²ᐟ⁵帽层/7/6迹及正K岛Dirichlet逆，整两边兼容/变号接口/全法管欠。R931四lens整双帽/共同pose与held>7.02、D0<32.9；R935排原中央/帽边界全metric1e−6兼reach。R936已换真实上下两臂矩，支付同一初g整平腰三Gram/r1及微小真实角向作动，完整非平肩仍欠。 R938两真实暴露峰迫使Gauss面积>.0316，未锁正K总量<.0278，排该指定全场精确C²嵌入；不授有限1e−6正底。 R939同固定g真帽四分之一次层精确guu/两rim二阶jet，余Gram O(τ⁷ᐟ⁴)、小相reach>.99；精确解的归一化时间梯度必发散，未排强C²。 R941全部原相位真母线凸射击付guu/两rim二阶jet且保R939初层，整像held>6.73、握>15和含反射δE>0；全相浸入/嵌入、余两Gram与reach未付。 116源1a7d6bfeae9949f7ceeca2f9b27dfa9aa1463ca6、run46253818970/job141317828016，10:45:13Z真科学PID2933；三家递增坐标错，0/18与0/207/21，exit0不冒科学成功。真正速共jet前缀和浮点括区逆修复随本提交另起原18/三固定/207相21网；新run/PID待实返。 117完整20交付保prepared-workflows，因R938不启动。 R943精确正K岛必有世界位移/τ→∞，排固定有限维位移profile，未排强C²集中分支。",
-          "text": "- **新的实际完整域。** R930固定S形g与R934真两端领口/正K岛Dirichlet逆已付，整标量、变号和两边兼容欠。R931四lens有整帽pose与D/held；R935排旧中帽1e−6+reach，R936换两臂矩只付整平腰/r1，R938再排原指定全场精确嵌入，不授有限误差底；117完整20交付只prepared。R939真τ¹ᐟ⁴帽层付guu/两rim二阶jet/小相reach；R941将guu和真接缝扩至全相并付整held>6.73/握>15/含反射δE>0，仍为C²映射，有限相嵌入/余两Gram/全reach欠。R943精确正K肩必有C0/τ→∞，未排强C²集中解。116原source1a7d6bfeae9949f7ceeca2f9b27dfa9aa1463ca6、run46253818970/job141317828016/科学PID2933三家递增错、0阶段已保。真正速共jet前缀/浮点括区逆修源db4bac3027e797730b23ecc8b96e46d49ff136c3，run46255233533/1/job141322234973，11:02:23Z启动、launcher2733/科学2757，已实际返回原阶段，继续原18/9冻结/207相21网。有限canonical剪切/单调法向图不冒R934解析领口，当前全metric与法管未达。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "replace",
-          "old": "- **原终态与责任。** 77/78/80/81/83/108/109终态已逐条真实CLI刊；各完整已返范围、原输出整身份、未知阶段/末网/child退出依对应2026-11-29终态notes。73旧/修各10/60、70仅30/60后cancelled，未知仍未知。85/86/87官方终态已独立发表、未返仍未知；89/91/92/94/95/96/97/98及上列原任务继续，94保四支60报告84网/13图。其余R814/816/821/824/826/827/828/839/841恢复责任依前open/notes。36旧报告删除被自动审批拒绝后取消，原件全保；44、39及35历史交付/源身份索引仅字面JSON空白无损格式化，精确数值和全部字段保。raw留runner，完整源参/run/整身份与必要结论保。",
-          "text": "- **原终态与责任。** 77/78/80/81/83/108/109终态已逐条真实CLI刊；各完整已返范围、原输出整身份、未知阶段/末网/child退出依对应2026-11-29终态notes。73旧/修各10/60、70仅30/60后cancelled，未知仍未知。85/86/87官方终态已独立发表、未返仍未知；89/91/92/94/95/96/97/98及上列原任务继续，94保四支60报告84网/13图。其余R814/816/821/824/826/827/828/839/841恢复责任依前open/notes。36旧报告删除被自动审批拒绝后取消，原件全保；44、39及35历史交付/源身份索引仅字面JSON空白无损格式化，精确数值和全部字段保。另17份已终态完整JSON只无损删外空白，全部测量/整身份原路径保。raw留runner，完整源参/run/整身份与必要结论保。"
+          "old": "119完整66科学/85交付、原18/三固定/207相21网随本提交启动，实际身份待回证。",
+          "text": "119源f9a0ddfa67c7c80b7aadb8d7dc9c1cc2afac24b2、run46257008692/1/job141327790465、科学PID2813于11:23:52Z真正开始，66/66实绑及首双README同源；原18/三固定/207相21网继续。"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/open.md",
           "op": "replace",
-          "old": "- **全部原任务。** 77/78/80/81/83/108/109官方终态和完整已返范围各有2026-11-29准确notes；自然成功、取消、child退出、阶段数、全相末态/网逐项区别。73旧/修各10/60及70的30/60后cancelled，未知后缀保。85/86/87官方终态已逐项发表、未返仍未知；89/91/92/94/95/96/97/98原任务/完整预算保，94四支60报告84网/13图不缩。其余原终态与R814/816/821/824/826/827/828/839/841恢复责任依原open/notes。36旧报告删除拒绝后取消，原件全保；44、39及35历史交付/源身份索引无损删字面空白，完整字段/数值保。",
-          "text": "- **全部原任务。** 77/78/80/81/83/108/109官方终态和完整已返范围各有2026-11-29准确notes；自然成功、取消、child退出、阶段数、全相末态/网逐项区别。73旧/修各10/60及70的30/60后cancelled，未知后缀保。85/86/87官方终态已逐项发表、未返仍未知；89/91/92/94/95/96/97/98原任务/完整预算保，94四支60报告84网/13图不缩。其余原终态与R814/816/821/824/826/827/828/839/841恢复责任依原open/notes。36旧报告删除拒绝后取消，原件全保；44、39及35历史交付/源身份索引无损删字面空白，完整字段/数值保。 另17已终态完整JSON无损删外空白，全部测量/精确数字/整身份原路径保。"
+          "old": "119完整66科学/85交付、原18/三固定/207相21网随本提交启动，实际身份待回证。",
+          "text": "119源f9a0ddfa67c7c80b7aadb8d7dc9c1cc2afac24b2、run46257008692/1/job141327790465、科学PID2813于11:23:52Z真正开始，66/66实绑及首双README同源；原18/三固定/207相21网继续。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "replace",
+          "old": "- **原终态与责任。** 77/78/80/81/83/108/109终态已逐条真实CLI刊；各完整已返范围、原输出整身份、未知阶段/末网/child退出依对应2026-11-29终态notes。73旧/修各10/60、70仅30/60后cancelled，未知仍未知。85/86/87官方终态已独立发表、未返仍未知；89/91/92/94/95/96/97/98及上列原任务继续，94保四支60报告84网/13图。其余R814/816/821/824/826/827/828/839/841恢复责任依前open/notes。36旧报告删除被自动审批拒绝后取消，原件全保；44、39及35历史交付/源身份索引仅字面JSON空白无损格式化，精确数值和全部字段保。另17份已终态完整JSON只无损删外空白，全部测量/整身份原路径保。raw留runner，完整源参/run/整身份与必要结论保。",
+          "text": "- **原终态与责任。** 77/78/80/81/83/108/109终态已逐条真实CLI刊；各完整已返范围、原输出整身份、未知阶段/末网/child退出依对应2026-11-29终态notes。73旧/修各10/60、70仅30/60后cancelled，未知仍未知。85/86/87官方终态已独立发表、未返仍未知；89/91/92/94/95/96/97/98及上列原任务继续，94保四支60报告84网/13图。其余R814/816/821/824/826/827/828/839/841恢复责任依前open/notes。36旧报告删除被自动审批拒绝后取消，原件全保；44、39及35历史交付/源身份索引仅字面JSON空白无损格式化，精确数值和全部字段保。另17份终态及62份已结束历史科学JSON仅无损删外空白，全部精确测量/整身份原路径保。raw留runner，完整源参/run/整身份与必要结论保。"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/log.md",
           "op": "append",
-          "text": "\n## 2026-11-29 terminal-json-format17 — Astra-larger-e4e2a2bf-20261126\n\n17份已官方终结的完整JSON在原路径仅去字符串外SP/HT/LF/CR，全部精确数值拼写、字段、转义、顺序、测量、科学结论、源参和整输出身份原样保留；这次不删任何文件、字段或结果，也不改为编码容器。原/新Git、SHA256、字节与实际官方终态、15份活/待发完整request零依赖检查见notes/2026-11-29-lossless-complete-terminal-json-format-17.json。gross节省124268B，完整审计11468B，净112800B。Run46/48/49整组和已拒36原报告不在目标内，源码/请求/参数/唯一状态均保持。116修复原source/run/双PID和真实已返原阶段同步入H，原任务继续。\n\n本条公共Actions真实CLI pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。\n"
-        }
-      ]
-    },
-    {
-      "id": "run119-complete-symmetric-extreme-input",
-      "message": "Visible larger: start the full symmetric physical turn and actual metric-extreme input",
-      "files": [
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/prescribed_exit_cartesian_shoulders.py",
-          "bytes": 4669,
-          "git_blob_sha": "c1f6064cb4d465e1f5af3ea7c1f26d33f482c4c3",
-          "sha256": "fb7f3d0e2371ef4a6830cc42f990b16dbc1cd0321cddb0c615a662aac173a053",
-          "expected_sha": "c1f6064cb4d465e1f5af3ea7c1f26d33f482c4c3"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/prescribed_exit_whole_width_enclosure.py",
-          "bytes": 6716,
-          "git_blob_sha": "c2b29ae2d77e382612f7941709e09e9789dd59aa",
-          "sha256": "cc71972f7d184a86fe64b649849c0fe3b39784c148feb708b1b015de30ace7d5",
-          "expected_sha": "c2b29ae2d77e382612f7941709e09e9789dd59aa"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/continuous_dwell_material_jets.py",
-          "bytes": 2504,
-          "git_blob_sha": "4a42f2876e2c88099174eac24407e9525b3db083",
-          "sha256": "2de911dac8f2282d3f821f8b0b37650c4df98a9ff9ac06be1bebec035f70102d",
-          "expected_sha": "4a42f2876e2c88099174eac24407e9525b3db083"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/continuous_dwell_positive_fibre.py",
-          "bytes": 6384,
-          "git_blob_sha": "4563b123b43e403cda04f1f1d01c93b144c39b41",
-          "sha256": "f79a887eabbd3d3454def019b8c25b56a47d79f8b8f384828f65618048116cda",
-          "expected_sha": "4563b123b43e403cda04f1f1d01c93b144c39b41"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/continuous_dwell_arc_primitives.py",
-          "bytes": 5422,
-          "git_blob_sha": "5f867b040d2cd7501830e63906480cf60417af84",
-          "sha256": "c49d1195b8579ecd92db088a1e0b32e14dca67f37a5082d2eed640844c7c1bc5",
-          "expected_sha": "5f867b040d2cd7501830e63906480cf60417af84"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/continuous_dwell_cartesian_position.py",
-          "bytes": 8772,
-          "git_blob_sha": "78aed94abab6d5eccc81a41efa9a17c3dbad88c6",
-          "sha256": "1ef394f7418bd8fc7b6f97f9b5a9ffa232672b1821bc96e2cb4c781ac6570071",
-          "expected_sha": "78aed94abab6d5eccc81a41efa9a17c3dbad88c6"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/continuous_dwell_material_torus.py",
-          "bytes": 5879,
-          "git_blob_sha": "7e62cf3cf1d0fe7b76b7a9bb66c35c71ae32d0de",
-          "sha256": "808cb874984d6ac317ad31a1226e8db98acb338b5df533d4e8676f36c18535d5",
-          "expected_sha": "7e62cf3cf1d0fe7b76b7a9bb66c35c71ae32d0de"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/continuous_dwell_lip_system.py",
-          "bytes": 4340,
-          "git_blob_sha": "553d016d4ac2423c91f66de85eb6488f8a306eba",
-          "sha256": "bed45db3d88bb1b65b2c57f0781ee741a973faa80985ef6d1723118a6a3ee380",
-          "expected_sha": "553d016d4ac2423c91f66de85eb6488f8a306eba"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/continuous_dwell_rotating_inverse.py",
-          "bytes": 7739,
-          "git_blob_sha": "4823d829c80cc4d9f4e3484161e8c477a72b5ac8",
-          "sha256": "1434de87db87f1062b0ea3a40b3b24b27340bc8e8fb4c081ba94a10161e94d53",
-          "expected_sha": "4823d829c80cc4d9f4e3484161e8c477a72b5ac8"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/positive_polynomial_longitude_profile.py",
-          "bytes": 5585,
-          "git_blob_sha": "e88308f75db0023d177e13fed57cd4496cefdd4e",
-          "sha256": "9a42187abfce75152ec05f599301e639b6b0fcb0fed80b5cb4ed7113a524dd25",
-          "expected_sha": "e88308f75db0023d177e13fed57cd4496cefdd4e"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/full_polynomial_material_director.py",
-          "bytes": 14925,
-          "git_blob_sha": "15413965a3c1f18c9b0293f4fcfd699d5111e597",
-          "sha256": "ace7edd75c221b5ba6da68c7adbed74410d7a15983591bc008e42092130b041b",
-          "expected_sha": "15413965a3c1f18c9b0293f4fcfd699d5111e597"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/safe_polynomial_material_torus.py",
-          "bytes": 776,
-          "git_blob_sha": "9b1574dc02190f1a21e0e4b457e47c50b4768dec",
-          "sha256": "03122890b50b887dc5f6074146e35e8d05ea55b19815da7422bddb2770543c0b",
-          "expected_sha": "9b1574dc02190f1a21e0e4b457e47c50b4768dec"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/safe_five_arc_endpoint_cone.py",
-          "bytes": 3426,
-          "git_blob_sha": "7fa8c100a78130da644b1ca30db0dd0ffe0ab452",
-          "sha256": "a1c9218b08b16daedbe937762d7a94558b77a236ebfa099599f0f337b974fab9",
-          "expected_sha": "7fa8c100a78130da644b1ca30db0dd0ffe0ab452"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/safe_five_arc_endpoint_density.py",
-          "bytes": 7726,
-          "git_blob_sha": "505f8a2791903407652944d8aa83a88f32b1481e",
-          "sha256": "0f58cb064984723cbbcdb5462e703ea4a150317144a4147b36fb9d1245153a5b",
-          "expected_sha": "505f8a2791903407652944d8aa83a88f32b1481e"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/safe_moment_five_arc_world.py",
-          "bytes": 5740,
-          "git_blob_sha": "c8ea081f96dfaccb6a6f518dceec541edac2ea20",
-          "sha256": "60e705bf1f106bd3b49649c70b89e33137d0500f0ee265c95b077f50b688dc51",
-          "expected_sha": "c8ea081f96dfaccb6a6f518dceec541edac2ea20"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/consistent_macro_material_director.py",
-          "bytes": 7844,
-          "git_blob_sha": "44559ea587f78bea1db605bf81aa8fd4933eb9bc",
-          "sha256": "acdc3cd0344bc1840ccd335375ed1fe05b790a3e28eac7a51876d9cefb90b14b",
-          "expected_sha": "44559ea587f78bea1db605bf81aa8fd4933eb9bc"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/consistent_macro_cauchy_position.py",
-          "bytes": 9173,
-          "git_blob_sha": "f64a2c5cf1cc52497b8338426a6825002231b403",
-          "sha256": "8e220a1305f02cca6e3f18e451043dd7eb47dc0058195341beb9c338b959988c",
-          "expected_sha": "f64a2c5cf1cc52497b8338426a6825002231b403"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/consistent_prefix_five_arc_world.py",
-          "bytes": 9418,
-          "git_blob_sha": "a25b1493546eda15419b08e53a4265bd218aa1eb",
-          "sha256": "e745c924932c6b21022c9917c4e2351212f3c3fb2af9dad692d1d5da53f2c16c",
-          "expected_sha": "a25b1493546eda15419b08e53a4265bd218aa1eb"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/consistent_prefix_true_section_metrics.py",
-          "bytes": 15090,
-          "git_blob_sha": "6a04a27bdcb29a171d236ded341d8367245a9eeb",
-          "sha256": "f5b5a8b8f9818230d7381e29b6ef3f8bcd94ee990acda162336627c6593afce5",
-          "expected_sha": "6a04a27bdcb29a171d236ded341d8367245a9eeb"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/consistent_prefix_rotating_facts.py",
-          "bytes": 16490,
-          "git_blob_sha": "bfa093a3ca7c2b933eb4ce70a0cb34655a899c92",
-          "sha256": "4b566df6ffff68b2f2126438ceb416f4b5f5f3420a215793b34d80c7fef205d7",
-          "expected_sha": "bfa093a3ca7c2b933eb4ce70a0cb34655a899c92"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/rotating_meridian_world_flow.py",
-          "bytes": 4807,
-          "git_blob_sha": "51962136f5c0be4a10139639d6d8953a913763a7",
-          "sha256": "1b1ed003e9ed0bfaf03da6c3865a378763496afa2668ba471a0ea749180e48fe",
-          "expected_sha": "51962136f5c0be4a10139639d6d8953a913763a7"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/mixed_type_lip_transport.py",
-          "bytes": 10434,
-          "git_blob_sha": "02e15a342a76e66fc581851a10bb52c89afd3574",
-          "sha256": "aa2f076185a0706e5e3d49770887350a934a9bb045c84463311cf30d840d6a41",
-          "expected_sha": "02e15a342a76e66fc581851a10bb52c89afd3574"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/mixed_type_lip_moment.py",
-          "bytes": 5768,
-          "git_blob_sha": "7e277a670fa0b10b31131cfa87250a7c991762ad",
-          "sha256": "c8d59ec639817253c7136c27be3a0dc4b3ea9c4706d4e3c232e584af7dce8506",
-          "expected_sha": "7e277a670fa0b10b31131cfa87250a7c991762ad"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/mixed_type_lip_world.py",
-          "bytes": 12376,
-          "git_blob_sha": "683977bc895c163773c5386c380297635819d2e1",
-          "sha256": "a30f297cd6610d512dcf233be1d8e5e547c5e814fa5b76886eadb7088b52a714",
-          "expected_sha": "683977bc895c163773c5386c380297635819d2e1"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/mixed_type_lip_waypoints.py",
-          "bytes": 5032,
-          "git_blob_sha": "f9b67b85cd50754752952595564c761c93829a83",
-          "sha256": "4f13f573ab72857d659b96ebe6c5f32da6f18f62a49ad5fa0271acaa65c9e05e",
-          "expected_sha": "f9b67b85cd50754752952595564c761c93829a83"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/positive_macro_director.py",
-          "bytes": 8553,
-          "git_blob_sha": "7d4dc5ac0ae8d7b95ad56ab32d7c01af955dfe19",
-          "sha256": "c13e2ded8048e1ea6aad6c7b313e6c8fc42c23082eaf74a8176e3c919d985cbf",
-          "expected_sha": "7d4dc5ac0ae8d7b95ad56ab32d7c01af955dfe19"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/positive_macro_gc_collar.py",
-          "bytes": 6461,
-          "git_blob_sha": "e5070c93fda78d0cfd736fe6b196f3b954256421",
-          "sha256": "3b4ae2a17c9f26e4290f89aa217e046ae6c978de3cdc21a7e0bf81933c39883e",
-          "expected_sha": "e5070c93fda78d0cfd736fe6b196f3b954256421"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/positive_macro_lip_shape.py",
-          "bytes": 4735,
-          "git_blob_sha": "e658f98ee6f4b8b352a88563557e3429a8fc569a",
-          "sha256": "b0c3feb4418faf65ca543095369dd98a6c4a33824f2867cddffd5237b44584f5",
-          "expected_sha": "e658f98ee6f4b8b352a88563557e3429a8fc569a"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/positive_macro_lip_contacts.py",
-          "bytes": 7301,
-          "git_blob_sha": "3c3c8001e0fab3ae662426af23839052339fa32f",
-          "sha256": "58735a42843cd988c9531df00713d8c1468a7cd60602afcf24a466c9b8e34154",
-          "expected_sha": "3c3c8001e0fab3ae662426af23839052339fa32f"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/positive_macro_lip_flow.py",
-          "bytes": 5189,
-          "git_blob_sha": "c5e85f6a58400ab0cb98af3199e816b320772b5a",
-          "sha256": "1620b1a58923c1b8a3f3ce60ce476278f5e9762317414d04f1fb719cfa32cf0d",
-          "expected_sha": "c5e85f6a58400ab0cb98af3199e816b320772b5a"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/positive_macro_lip_transport.py",
-          "bytes": 6304,
-          "git_blob_sha": "1539e93dd7478a417056787af42d55002d60a6ba",
-          "sha256": "19ea66e86ec5ef5dc7f2d1f4e4ac3266d487cc3610ebc81924e97560e0dcadf2",
-          "expected_sha": "1539e93dd7478a417056787af42d55002d60a6ba"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/density_lip_controls.py",
-          "bytes": 4002,
-          "git_blob_sha": "31ed1247a5e14b7b13bc8536c1ec9f843f98f776",
-          "sha256": "7aae210b3d992bd7683937311690d05cae68d53ba2b4b03da63ad8a0a9761930",
-          "expected_sha": "31ed1247a5e14b7b13bc8536c1ec9f843f98f776"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/density_lip_moment.py",
-          "bytes": 6763,
-          "git_blob_sha": "3b75e1de66d8db6d3b5337d66614e3135f2eb6c2",
-          "sha256": "02e9bd9bd89a8171ef1346668ef83e20a3ccb453bfe74db2300918702d96e591",
-          "expected_sha": "3b75e1de66d8db6d3b5337d66614e3135f2eb6c2"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/density_lip_world.py",
-          "bytes": 7029,
-          "git_blob_sha": "48fc49760daac1c67248bdadde559336ce44a628",
-          "sha256": "90a1b948b3b3d23697ab9bd78c0a7d38a96f68c2b1d6a735dde3bb7893da39b2",
-          "expected_sha": "48fc49760daac1c67248bdadde559336ce44a628"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/density_lip_inverse.py",
-          "bytes": 5110,
-          "git_blob_sha": "fb511977bc8d792fe94d91c1070ea736d6714cd0",
-          "sha256": "ba46d2d1e2bf9cd7b88717fc8b67afae51aa7be2de0af5aa31cbfdc7e520fac7",
-          "expected_sha": "fb511977bc8d792fe94d91c1070ea736d6714cd0"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/periodic_tail_lip_field.py",
-          "bytes": 3809,
-          "git_blob_sha": "9ca815455e17930680d3bdca5fc2f22983be1836",
-          "sha256": "7d1bd46863822b9e905e157ecd9608eb22c98d085a5895b657510a7d2e63676d",
-          "expected_sha": "9ca815455e17930680d3bdca5fc2f22983be1836"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/periodic_tail_lip_inverse.py",
-          "bytes": 9669,
-          "git_blob_sha": "a5ba197be61435cf70fa95897f4871ed6fa42445",
-          "sha256": "b9e19e0fcc20f556f7991935275e0771ce0af314c03fe73c56a661d89000aa07",
-          "expected_sha": "a5ba197be61435cf70fa95897f4871ed6fa42445"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/travelling_cell_unit_tangent.py",
-          "bytes": 8904,
-          "git_blob_sha": "9e676ac7f1fe1f6cc8fbcc4941b11562a623a230",
-          "sha256": "ad8625bfef1663a2f2c44ad7144e4f86be915ee5eacb072281579ae931a1cb06",
-          "expected_sha": "9e676ac7f1fe1f6cc8fbcc4941b11562a623a230"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/travelling_cell_world.py",
-          "bytes": 3137,
-          "git_blob_sha": "74a1e1f98841b1749f1a9ca0b9229902b6efe091",
-          "sha256": "196a0484e01d326418fca0497569513db4959c8ee31d4582e251f8bdf24f0521",
-          "expected_sha": "74a1e1f98841b1749f1a9ca0b9229902b6efe091"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/travelling_cell_static_system.py",
-          "bytes": 9551,
-          "git_blob_sha": "64c9818c266d60e25cd041bd5b7d71195229f0ae",
-          "sha256": "b5beddad09a5e240553b2e6040daf22beaa8f4c0e0c30a93f5ee47156f605089",
-          "expected_sha": "64c9818c266d60e25cd041bd5b7d71195229f0ae"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/ruled_closed_core.py",
-          "bytes": 5276,
-          "git_blob_sha": "07687a7522ff449486a0665befb60348bacbd7d2",
-          "sha256": "bfb3c7f3385761125787da7cc34cb57efc4ab0c3f3dfa7686c9cad92dc27bfa7",
-          "expected_sha": "07687a7522ff449486a0665befb60348bacbd7d2"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/ruled_closed_lip_geometry.py",
-          "bytes": 6753,
-          "git_blob_sha": "388cc7484d1d0afd57f9a03f2d8d3719c62a62c8",
-          "sha256": "156d83b1a980c8d3d486b560800b0f02890b565ce7173afbafa0f1eda7b9ee7d",
-          "expected_sha": "388cc7484d1d0afd57f9a03f2d8d3719c62a62c8"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/ruled_closed_lip_field.py",
-          "bytes": 4352,
-          "git_blob_sha": "492dc27aedea87355ef7a44a5b1a7e5e5cd465c8",
-          "sha256": "2747bc5a4a35465d154d977bbe2500fc66161704469450477cae6f82f9da8dff",
-          "expected_sha": "492dc27aedea87355ef7a44a5b1a7e5e5cd465c8"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/ruled_closed_lip_system.py",
-          "bytes": 13062,
-          "git_blob_sha": "6153a6a76e2cbb243b20e30124421fda3ba5339c",
-          "sha256": "8cc065dc8d236875e80bba5eef524826f73a357a7010f349de8c01c78d4ea428",
-          "expected_sha": "6153a6a76e2cbb243b20e30124421fda3ba5339c"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/macro_lips_whole_torus_terminal.py",
-          "bytes": 15826,
-          "git_blob_sha": "3ca2b689a43180c1cf99469a15dc6d6fd991a6cd",
-          "sha256": "e53cba2cdefff616b5a5aea99558f5f19303e10da5ee0d0ffc0193f37650ce31",
-          "expected_sha": "3ca2b689a43180c1cf99469a15dc6d6fd991a6cd"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_torus_mesh_terminal.py",
-          "bytes": 8009,
-          "git_blob_sha": "f4581c31a17b8ff1ca1619115388b3f831af09ab",
-          "sha256": "fc84a7bab43937b9e0a903927d6e7e79f048e9fc2ad66c63501141eb7a55b64a",
-          "expected_sha": "f4581c31a17b8ff1ca1619115388b3f831af09ab"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_terminal.py",
-          "bytes": 16874,
-          "git_blob_sha": "e86f09bfd360b67abfe8075f0a1b6bf0dace7279",
-          "sha256": "fca64a1a1b16822b39f7c4bc12bb559f394eb88f81da932fbaa13c161914d197",
-          "expected_sha": "e86f09bfd360b67abfe8075f0a1b6bf0dace7279"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_geometry.py",
-          "bytes": 8315,
-          "git_blob_sha": "23ce25eeb6c3ca89667537152fe59c59a5c2d1a1",
-          "sha256": "eadff92d30352db738e8642f3fcad051661d6a48a3628c22101a58967f1b0050",
-          "expected_sha": "23ce25eeb6c3ca89667537152fe59c59a5c2d1a1"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/prescribed_exit_half_surplus.py",
-          "bytes": 3058,
-          "git_blob_sha": "3cf51f523877687c4fa49d82549c09e933557f57",
-          "sha256": "16922c224d9a9a2e9e00698512299d803e63d81dfa809e9a97ded6c0536e9cfb",
-          "expected_sha": "3cf51f523877687c4fa49d82549c09e933557f57"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/prescribed_exit_dwell_position.py",
-          "bytes": 2338,
-          "git_blob_sha": "f3c251adbed75de647fe54f175ee6f3cc34f5ff8",
-          "sha256": "69283d7d81690e0c46550c1f2ac21b91511a323da2cb420cdb32eb824710b84c",
-          "expected_sha": "f3c251adbed75de647fe54f175ee6f3cc34f5ff8"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/prescribed_exit_native_hermite.py",
-          "bytes": 5295,
-          "git_blob_sha": "a2d086a71fd757711b7fd0597faf660b3b28c7f7",
-          "sha256": "fa612c5eb99e4dbff5d3951629cce25cb372fb82b7900f899b6d7bc67e4d5c7a",
-          "expected_sha": "a2d086a71fd757711b7fd0597faf660b3b28c7f7"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/prescribed_exit_material_torus.py",
-          "bytes": 3253,
-          "git_blob_sha": "90b7efe08aef87deb31cd474475510909294226d",
-          "sha256": "12ddf39753d49e339619d32eb732fce84ce1a12e6e59405afbbf157e9f4fe6fe",
-          "expected_sha": "90b7efe08aef87deb31cd474475510909294226d"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/prescribed_exit_torus_facts.py",
-          "bytes": 15424,
-          "git_blob_sha": "b68a861efba80998d30a263e60300cb449f6ecc0",
-          "sha256": "e0c6eed7fb273994fa21cfe0080cd991af5a119fb2b8f8b795ce798022b9135a",
-          "expected_sha": "b68a861efba80998d30a263e60300cb449f6ecc0"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/nonplanar_dwell_arc.py",
-          "bytes": 5957,
-          "git_blob_sha": "47261734a96d7599e138b40f71e8b6caa1aaab0f",
-          "sha256": "37d9aa638f57e4525863a21f97f6c5df1ebeb7b1e28d675efbe59b102fa19535",
-          "expected_sha": "47261734a96d7599e138b40f71e8b6caa1aaab0f"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/nonplanar_dwell_position.py",
-          "bytes": 7193,
-          "git_blob_sha": "4067940dc6163ffd56270329d854cdaf1c98efc2",
-          "sha256": "c7c1bcd915621238cd42426bdf96db0e9bb98601dd56fa666220a05890bffa1c",
-          "expected_sha": "4067940dc6163ffd56270329d854cdaf1c98efc2"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/nonplanar_dwell_torus.py",
-          "bytes": 3314,
-          "git_blob_sha": "36809175e1f351bfe5c255ee58fb15204d9c094c",
-          "sha256": "2a5b217a7b0f61faf7267172537d8c490a451ac190e01d786c68c1d2aed0c505",
-          "expected_sha": "36809175e1f351bfe5c255ee58fb15204d9c094c"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/nonplanar_dwell_inverse.py",
-          "bytes": 4281,
-          "git_blob_sha": "e2c67aea35aa3640230c5c942a4b42ab871ba7d3",
-          "sha256": "542c0feeabd04b6291dcbb567637f3434601a14263c15f8446a85b57de5384c3",
-          "expected_sha": "e2c67aea35aa3640230c5c942a4b42ab871ba7d3"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/nonplanar_dwell_facts.py",
-          "bytes": 9778,
-          "git_blob_sha": "fbda36a0ff87591da9e5d5c4b9d58909359ba8c8",
-          "sha256": "bd31994917127d50d3a2341e0dad88c28b65326d7d4f85db8c7c0693adc1c10f",
-          "expected_sha": "fbda36a0ff87591da9e5d5c4b9d58909359ba8c8"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/symmetric_tail_arclength_arc.py",
-          "bytes": 5238,
-          "git_blob_sha": "1a1092df08a1ceedd1b8b0f46a11cd8f9bb3f2ca",
-          "sha256": "40084e36fcec7a5a569529970c7f13754704e13025a67c2cfc1de8f4700f2907",
-          "expected_sha": null
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/symmetric_tail_dwell_position.py",
-          "bytes": 7795,
-          "git_blob_sha": "c752eba57e5d8996dc8be6d77b0ec5be1e2683ac",
-          "sha256": "4dfb88335e811ce5522cf5e2a71ecca44a944b21b5e58ce9a31d1a7cb1844ca4",
-          "expected_sha": null
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/symmetric_tail_dwell_torus.py",
-          "bytes": 3605,
-          "git_blob_sha": "6219d677f136ca2fcb6f20ea769f0cced846a19f",
-          "sha256": "79dcfae99269d2096bbea10df1399c5333d932adfec97670fde33b8e07548269",
-          "expected_sha": null
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/actual_extreme_gram_response.py",
-          "bytes": 7623,
-          "git_blob_sha": "07f1bc0661e92427574fdbd6fddd88db2880b447",
-          "sha256": "e7264ef76c19dbdd1d4cc195eb796a547dc3118fc0e52b2d1652ccf35d9257ba",
-          "expected_sha": null
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/symmetric_extreme_gram_inverse.py",
-          "bytes": 10997,
-          "git_blob_sha": "094832f1b93ee4a3d8f8a6fd7ef18b8c826c082c",
-          "sha256": "1df2bb9c4d0c18b705f0528625f9b202fae740d48680ea46f55dd02e7c7e3661",
-          "expected_sha": null
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/symmetric_tail_gram_facts.py",
-          "bytes": 10670,
-          "git_blob_sha": "6dc5b2c7fc5cfdc44d80144887fc25bf3cea27c7",
-          "sha256": "bcb5656b838e97a305bfa1cca68e4adfdb9134eca91a02d4ea002bce619160f1",
-          "expected_sha": null
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/symmetric_tail_gram_shell_phase.py",
-          "bytes": 22803,
-          "git_blob_sha": "0280ef7ca1bb12f5aff68125f99d36d6b596a388",
-          "sha256": "0bbcafaee8adcb02c76a64291800cc58132e109f8c25f40d89422a5fc51da9c4",
-          "expected_sha": null
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/computations/run119-symmetric-tail-physical-extreme-gram-parameters.json",
-          "bytes": 15819,
-          "git_blob_sha": "18e74f83fb1b5c452d755fa841dc95183a060a55",
-          "sha256": "81c430fcbf955208cf2cc90d103659d2199eddd04f0831cc48454165a2515e21",
-          "expected_sha": null
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r734_exact_conclusion.py",
-          "bytes": 10589,
-          "git_blob_sha": "c07d8a51f944dbacddabd127522d673174498839",
-          "sha256": "a18fb8ef978c8220c5fa918ed25b348ac35b3d2b24758324bf73d51351a0b4dc",
-          "expected_sha": "c07d8a51f944dbacddabd127522d673174498839"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r738_exact_gap.py",
-          "bytes": 5864,
-          "git_blob_sha": "71cc2b583ac194b302be055d389f55cc9d0e393d",
-          "sha256": "6e5ef1c015a924a947ae999c6572ca6dbf4ee840207b4d3c53fa4f98fc0b62d1",
-          "expected_sha": "71cc2b583ac194b302be055d389f55cc9d0e393d"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run36_bent_disk_actions.py",
-          "bytes": 18649,
-          "git_blob_sha": "67d3e096ab4a6417860d8aa1a413984002bc4523",
-          "sha256": "600a301532ef905527ff2651771cd135e82d9d4f9a4be5d548fcbe63e512db01",
-          "expected_sha": "67d3e096ab4a6417860d8aa1a413984002bc4523"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run48_readme_publications.py",
-          "bytes": 18248,
-          "git_blob_sha": "856eebd00bb1905274bf02996fd71ca3a183f62e",
-          "sha256": "747f42206a5d8540229869f5b3e5855fe24416eddaf688fa2c0096d2288a10c3",
-          "expected_sha": "856eebd00bb1905274bf02996fd71ca3a183f62e"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_science_output_identities.py",
-          "bytes": 4209,
-          "git_blob_sha": "607936d6bc642ff149dbf1610a28181e138b3f1e",
-          "sha256": "28a158c5fac354a3f3f814f933fcdf9638e1fb9ffa793bdceeef1d5bf19f8eaf",
-          "expected_sha": "607936d6bc642ff149dbf1610a28181e138b3f1e"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_longitude_stage_conclusions.py",
-          "bytes": 4829,
-          "git_blob_sha": "7bb2b786e2a2829621099b44b3ad08381efe59c7",
-          "sha256": "912616e5712c6d45f97fd4369007dec45811af983d00cfbdb08cf04585473932",
-          "expected_sha": "7bb2b786e2a2829621099b44b3ad08381efe59c7"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_macro_lip_torus_conclusions.py",
-          "bytes": 7905,
-          "git_blob_sha": "f32b9e6ef2e85fb6f6ffe3328069f2581dc33911",
-          "sha256": "f792f78a540426351bed632ea134f2f5ee354fa2c204c867a7440d306cc7e918",
-          "expected_sha": "f32b9e6ef2e85fb6f6ffe3328069f2581dc33911"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/finite_conclusion_tables.py",
-          "bytes": 4507,
-          "git_blob_sha": "3e152ea441d6462bf194b86b07d2ee5effdc8aed",
-          "sha256": "348828d2e463c4422cfcfcf1f7adf58e3e21cf40134082110195c5576e498fd4",
-          "expected_sha": "3e152ea441d6462bf194b86b07d2ee5effdc8aed"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_global_positive_density_torus.py",
-          "bytes": 7205,
-          "git_blob_sha": "5e05ecc58a2525c1ae21e51066f443ae7230072b",
-          "sha256": "150709f7735bf87ee833c7a130efc2214a9fd918b262a4d00dd660add478a600",
-          "expected_sha": "5e05ecc58a2525c1ae21e51066f443ae7230072b"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_finite_terminal_receipt.py",
-          "bytes": 7246,
-          "git_blob_sha": "3f057c2a3f148d0407eca8ff22196007ead0f144",
-          "sha256": "cd877f2af8f4a0a07709b7dd77c0380d2a62b6d5c9ab9c3f6bff1deb43a54490",
-          "expected_sha": "3f057c2a3f148d0407eca8ff22196007ead0f144"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_safe_five_arc_torus.py",
-          "bytes": 23461,
-          "git_blob_sha": "729e0fbf8b68b17381936aceffca42517a893d7c",
-          "sha256": "f2d29f0b8a04391c72c1a95b0832184bc2c2d40a65a481f6d96cbd7b2d9ee06c",
-          "expected_sha": "729e0fbf8b68b17381936aceffca42517a893d7c"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_polynomial_core_and_full_torus.py",
-          "bytes": 3581,
-          "git_blob_sha": "d8294476a3e64438c02b9bb54df2d727ed1b309a",
-          "sha256": "d8257d689904d9962234077d385384258f019d430c96c1e66deae5f32c575bfc",
-          "expected_sha": "d8294476a3e64438c02b9bb54df2d727ed1b309a"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_continuous_material_dwells.py",
-          "bytes": 3737,
-          "git_blob_sha": "e4acb666a13eda9549753b1e721f8e3b13fe4895",
-          "sha256": "a281694e2fd6bc94b6052b4a309bf2b45ba560551f5c6dfae876b02129b5cb3a",
-          "expected_sha": "e4acb666a13eda9549753b1e721f8e3b13fe4895"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_prescribed_exit_shoulders.py",
-          "bytes": 5816,
-          "git_blob_sha": "595c4cd8c12ab38513b07fae2ae90e9bfed21646",
-          "sha256": "3a0152a2fca98e29a032fd851722eaa73367d01eac0cc51e3b087fba5f7904ae",
-          "expected_sha": "595c4cd8c12ab38513b07fae2ae90e9bfed21646"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_symmetric_tail_physical_gram.py",
-          "bytes": 6695,
-          "git_blob_sha": "4c0afc06b395df38e212a1b035c17173d900b072",
-          "sha256": "075f024ef06ee6f6790ab693dc69587766883c59a66582a8f4dd259727491f21",
-          "expected_sha": null
-        },
-        {
-          "path": ".github/workflows/visible-larger-run119-symmetric-tail-physical-extreme-gram.yml",
-          "bytes": 10808,
-          "git_blob_sha": "fd14e9f9e31a8813889ba2a1bc192a58dbd90bb8",
-          "sha256": "4620e9b7ab8ec374be99cb8dd42595d9a0f181c9dd1070d67225630926c832e4",
-          "expected_sha": null
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/results/R942-the-addressed-trailing-turn-defect-and-symmetric-true-arclength-response.md",
-          "bytes": 11605,
-          "git_blob_sha": "c179c73990e9cd22abbd2f2a75fd4c9dde75a18d",
-          "sha256": "b167be0a9fb9620c7be23b68aae79f18910080c5383be4403a19e131a41008e1",
-          "expected_sha": "c179c73990e9cd22abbd2f2a75fd4c9dde75a18d"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/computations/run119-symmetric-tail-physical-extreme-gram-request.json",
-          "bytes": 41967,
-          "git_blob_sha": "e06ed5b4c5e7a872cfa6b9203cc42a74acdf43f5",
-          "sha256": "56d3ce6f7355640d7b29cd7354516bdf5732b58cfa51c085e65777c86641b6f5",
-          "expected_sha": null
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/computations/run119-symmetric-tail-physical-extreme-gram-delivery.json",
-          "bytes": 7251,
-          "git_blob_sha": "c8d2ab95759f327656803409993a276c29e77065",
-          "sha256": "3bc81a314c0c0df0950a574efcdfaef3468832fd658399f864be1f601a215649",
-          "expected_sha": null
-        }
-      ],
-      "edits": [
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "root_pull_ledger",
-          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "replace",
-          "old": "新119完整输入正交付，未冒已run。",
-          "text": "119完整66科学/85交付、原18/三固定/207相21网随本提交启动，实际身份待回证。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/open.md",
-          "op": "replace",
-          "old": "119完整新输入继续，尚未run。",
-          "text": "119完整66科学/85交付、原18/三固定/207相21网随本提交启动，实际身份待回证。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/open.md",
-          "op": "replace",
-          "old": "保单调法向图/有限canonical模式；真正速共jet前缀与括区逆修复随本提交另起原18/9固定/207相21网，实际身份待新回证。",
-          "text": "保单调法向图/有限canonical模式；正前缀/括区逆修复run46255233533、真科学PID2757已进入原18/9固定/207相21网，实际源见H和原note，当前全metric/法管未达。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/log.md",
-          "op": "append",
-          "text": "\n## 2026-11-29 run119-complete-symmetric-extreme-input — Astra-larger-e4e2a2bf-20261126\n\n119完整85交付、66科学（58原源固定+7新物理py及参数）已逐名核65py、参数和workflow实际checkout全一致；8个新科学件、两份控制正文与原物理闭包已全文/精确差异审阅，谱正反求导另获数学代理独立核。新6/8/10/12对称位置模式保原3/4/5/6非平词与零新词旧场，实际C、∫W²缩放保两端≥1/2驻留和真径向κ≤1/.17。每原验证相在完整中央网重搜真实signed广义谱两支，同时保原115首材料点及前接受极值；JVP/VJP都含δg0和实际位置链。原18阶段、三家固定17/33/65及独立CK1/1.5/2、207末相21完整网、所有原II/法弦/接缝预算不缩。相重根只给选定Rayleigh线性模型，整平方和梯度范围明确，实际eigengap/差分另返。正常CLI push一次自动触发独立新run；不用115旧坐标作为状态，原115预算继续，动态极值可移离首标点。当前没有1e−6/完整reach证书，实际source/run/job/PID待新原回证。\n\n本条公共Actions真实CLI pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。\n"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
-          "op": "append",
-          "text": "\n- 119：[完整85文件交付](../computations/run119-symmetric-tail-physical-extreme-gram-delivery.json)，66科学、独立对称真实弧和同g0全相极值目标；原18/三冻结/207相21网实际启动，几何结论以实返为准。\n"
+          "text": "\n## 2026-11-29 historical-science-json-format62 — Astra-larger-e4e2a2bf-20261126\n\n62份已结束历史科学JSON在原路径仅去字符串外SP/HT/LF/CR并保一个末LF；全部精确数字拼写、转义、字段顺序、科学测量与完整源/输出身份无损保留，不删文件/值，不编码归档，不运行科学。root逐件核原Git/SHA/字节及词法不变、全部解析值不变；六个有Actions身份的原run终态独立核实，早期无run/PID者明确不推断。15份活/待发request零依赖及原工作流触发范围见notes/2026-11-29-lossless-complete-historical-scientific-json-format-62.json。gross节省178681B，完整审计41557B，净137124B；不触Run46/48/49及此前拒绝删除36件。119唯一正式run/66绑定/PID同步入H/open。11:37工具缓存重置后从原Git/audit恢复全部已写blob，未重复运行科学或重推已刊结论。\n\n本条公共Actions真实CLI pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。\n"
         }
       ]
     }
