@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [f–µ 的1009赋值分离与剩余 f0 两单位](results/R150-appendix-unit211-W-b0-mu-1009-valuation-separation-and-f-zero-two-units.md)：新真八原模排除与完整整性给min{νf,νµ}=0，支付整个真Fp f0的µ/T及倒数值坐标；旧char0全W非零不重复。
+
 - [整 f0/µ0 真八原全权排除](results/R150-appendix-unit211-W-b0-f-zero-entire-mu-zero-true-eight-original-exclusion.md)：唯一3.69秒完整原返回，C40六整域保双重因子拼接；仅十八纯权单位即可排空，不借t、σ、D的逆。
 
 - [整 JN 原 C76、七整域与 C29 核心长度174](results/R150-appendix-unit211-W-b0-f-zero-JN-original-C76-cover-seven-fields-and-C29-length-174.md)：唯一首派普通九原/φ/真实分母已返范围；七因子保重数成为单位，剩29次核心由原H唯一σ降至≤174。最后域未返尾冻结，不宣空。
