@@ -227,3 +227,7 @@
 ### R1078§4：完整π纤维的固定补偿与真反对角积分
 
 所有π逆像的双极补偿及全母等式C1–C9已付；实际r_A整行HF₂严格消，剩单一固定第三类源。负支native因子有精确单位±12h√3，其余研究p角在同一母量中仍须控制。 [同编号全文](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
+
+### R1078§5：原两普通位的全β范数与二十二项真实父权
+
+全étale平凡角保留，aσ−1作用于真实22步有限父权轨；排O(√X logX)素数即可逆。变父权引入的有限h角未由原两曲线BU支付，不能以β角正确掩去。 [同编号全文](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。

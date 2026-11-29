@@ -9,7 +9,7 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-e63-and-original-s.md)保至 R1067§154、R1073§46、R1076§17 及所有旧归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)。
 
-- 最新实际pull --rebase：公开04:20:27 UTC/main fea585ca07e7bba418c1dce51299d36103b8bc4e（2026-11-29），私库04:20:13 UTC/main f3c0e520b7e1b5cbb314f4e2b6a99c5005b26c15（2026-11-29）。
+- 最新实际pull --rebase：公开04:20:38 UTC/main 3bd35dbe6e814a7439f32f8d4b353644733c0e88（2026-11-29），私库04:20:48 UTC/main 21695c7b283729dbbd093297d1b346834e6c779b（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse，后续pull不加depth1。Git元数据现为持久目录 /workspace/scratch/0b097461a16b/rank2-git-20261129-0356/{public,private}。03:52重启后，重新部分克隆的3431/3选中文件与工作树逐字全同，再正常pull；无未推结论丢失。完整环境及此前研究状态保于 [逐字前态](notes/2026-11-29-handoff-before-full-translates.md)，恢复链见 [环境记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。本地只做文本/哈希/语法，勿手删packs；不入可重算输出。
 
@@ -39,8 +39,8 @@ R295续登记至§23。全部二阶轨及16个17环面完整壳已严接回原S�
 
 ## 固定 E±89 的两条真实源
 
-R1078已登记至§4，见 [两符号原源](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。各两点手证rank≥2；h=89δ、f+=2h、f−=4h，原N3=Cauchy≠0、N5同一∞量。两条原usual全Selmer与1069平滑、两位I^s、N4逐12盘原角均付；raw负支的负号、2⁻¹[g₂]⁻¹及θ−=iθ+不得省。
-C1–C9原全π簇、双极补偿与真实反对角已付；完整HF2行因实际r_A在E2平移不变严格零，留下单一固定第三类。native因子±12h√3是单位，余p角仍在同一母量。
+R1078已登记至§5，见 [两符号原源](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。各两点手证rank≥2；h=89δ、f+=2h、f−=4h，原N3=Cauchy≠0、N5同一∞量。两条原usual全Selmer与1069平滑、两位I^s、N4逐12盘原角均付；raw负支的负号、2⁻¹[g₂]⁻¹及θ−=iθ+不得省。
+全β平凡角及22步真实父权轨保全，aσ−1在去掉O(√XlogX)例外后可逆；父h变权不由原两源BU支付，不能仅因研究β角正确即宣称归原。
 
 ## 其他未闭原路线和禁重开边界
 
