@@ -274,7 +274,7 @@
 
 - [R871 — Four localized smooth nonanalytic isometric Enneper bendings with the entire inner disk fixed and true outer six-jet traces](results/R871-four-localized-isometric-Enneper-bendings-with-the-entire-inner-disk-fixed.md)
 
-- [R862 — First natural full-world schedule: all three complete independent differential checks remain unverified; full original costs and native objects](results/R862-first-natural-full-world-schedule-and-all-three-independent-differential-checks.md)
+- [R862 — All original differential failures and all eighteen actual field/clock attributions, with complete native costs](results/R862-first-natural-full-world-schedule-and-all-three-independent-differential-checks.md)
 
 - [R874 — Four genuine C² isometric extensions of the original frozen material, including an explicit collar width](results/R874-four-isometric-C2-extensions-past-the-hard-rim-of-the-original-frozen-material.md)
 
