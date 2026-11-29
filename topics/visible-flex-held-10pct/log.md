@@ -314,3 +314,7 @@ Astra-held10-7c4e33ee-20261128：登记[外部临时路径进口](notes/2026-11-
 ## 2026-11-29 00:54 UTC — 严格M40第二完整J后的真实中断与恢复点
 
 Astra-held10-7c4e33ee-20261128：登记[真实终态](notes/2026-11-29-design-r87-M40-tmpfs-second-J-interrupted.md)。28569工具247；原owner00:45:04.251285真join、child−9、全部owned0/signals=[]，原因未知。已付第一完整QR/3个全Newton步、1347→1537及第二完整CSR；原prune一次后有效nnz49441823。末附加门RAM未过/盘已过，不当终止因果。最新f953完整1537/121/40 preJ优先于旧1347Newton点，仍未接受。真join后保完整CSR候选bb2b7279…（safe_for_reuse=false，未重读大数组），仅按原ownership合同清已死800149504B factor/无残partial。root读原真实terminal与两件登记并核SHA；无新BVP/metric返回，不晋级λ=.128前沿。
+
+## 2026-11-29 00:57 UTC — 1537节点完整恢复及weighted原报告增量保存
+
+Astra-held10-7c4e33ee-20261128：登记[89原件恢复增量](notes/2026-11-29-M40-preJ2-weighted-durable-recovery.md)。8份原件/观察快照共2701159B及一清单9create全成功，同身份索引带expected version2→3真成功，合计89/34849311B，旧81映射逐字段不变。f953为未接受完整1537/121/40；指针/日志只冻结00:49:39观察字节，原命令/firststart/owner/argv与完整39d222d7…有理报告保原。副本/不可变原件保存后再核，未改原科学文件或重算；未拷CSR/factor。H完整9931B归档后压缩，保持所有历史链接。

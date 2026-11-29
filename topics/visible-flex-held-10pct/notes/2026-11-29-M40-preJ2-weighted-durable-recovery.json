@@ -1,0 +1,110 @@
+{
+  "kind": "actual_durable_M40_preJ2_and_R106_weighted_increment",
+  "recorded_utc": "2026-11-29T00:57:09.370204+00:00",
+  "new_scientific_file_count": 8,
+  "new_scientific_total_bytes": 2701159,
+  "ordered_creates_succeeded": 9,
+  "all_copy_metadata_applied": true,
+  "index_expected_version": 2,
+  "index_result_version": 3,
+  "index_sha256": "9e102ba1ad326d87cd6f6617bb1abad4c6d6fc2948123c317d0d99b78272bb5f",
+  "total_scientific_file_count": 89,
+  "total_scientific_bytes": 34849311,
+  "prior_81_mappings_unchanged": true,
+  "private_manifest_sha256": "a85848bd9414f2920d096bbe2f96d47dd9029b3509cf68a2d67f7e5878360b2b",
+  "files": [
+    {
+      "original_path": "/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40/unaccepted-nodal-before-jac-0002.npz",
+      "restore_relative_path": "held10-recovered-external/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40/unaccepted-nodal-before-jac-0002.npz",
+      "sha256": "f9531b87e243b01da75bcdb2c14fb925cf6dae98dd7f3ca24c3e6822c15e9256",
+      "bytes": 1501712,
+      "roles": [
+        "unaccepted_M40_1537_preJ2"
+      ],
+      "observed_utc": "2026-11-29T00:49:39.613917+00:00",
+      "mutable_live_source_observation": false
+    },
+    {
+      "original_path": "/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40/latest-unaccepted-nodal-checkpoint.json",
+      "restore_relative_path": "held10-recovered-external/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40/latest-unaccepted-nodal-checkpoint.json",
+      "sha256": "d769b7d434fbbe8409a620f8fba6922d4ca93f1362638d1cd5663141f0bc3a93",
+      "bytes": 2901,
+      "roles": [
+        "observed_mutable_preJ_pointer"
+      ],
+      "observed_utc": "2026-11-29T00:49:39.626153+00:00",
+      "mutable_live_source_observation": true
+    },
+    {
+      "original_path": "/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40/nodal-checkpoints.jsonl",
+      "restore_relative_path": "held10-recovered-external/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40/nodal-checkpoints.jsonl",
+      "sha256": "6cf339f618f0d3a43c974a8185aca784a1d90476e2ca11e5cb494256bf115a64",
+      "bytes": 5650,
+      "roles": [
+        "observed_mutable_nodal_journal"
+      ],
+      "observed_utc": "2026-11-29T00:49:39.627136+00:00",
+      "mutable_live_source_observation": true
+    },
+    {
+      "original_path": "/tmp/held10-design-7c4e33ee17de-20261128/M40-complete-J-tmpfs-actual-command-20261129.json",
+      "restore_relative_path": "held10-recovered-external/tmp/held10-design-7c4e33ee17de-20261128/M40-complete-J-tmpfs-actual-command-20261129.json",
+      "sha256": "02b08d9925399db5f1759482be9f74ae93296ca2d61da2681cd690bfaf02fea4",
+      "bytes": 20891,
+      "roles": [
+        "actual_M40_start_command"
+      ],
+      "observed_utc": "2026-11-29T00:49:39.627995+00:00",
+      "mutable_live_source_observation": false
+    },
+    {
+      "original_path": "/tmp/held10-design-7c4e33ee17de-20261128/M40-complete-J-tmpfs-actual-20261129-observer/first-original-command-started.json",
+      "restore_relative_path": "held10-recovered-external/tmp/held10-design-7c4e33ee17de-20261128/M40-complete-J-tmpfs-actual-20261129-observer/first-original-command-started.json",
+      "sha256": "37f2459d69e42e09a15a3f44f30e4d1d02a5c7a06d912b2bd686cbf7b6d6d8af",
+      "bytes": 8326,
+      "roles": [
+        "actual_M40_first_start"
+      ],
+      "observed_utc": "2026-11-29T00:49:39.628897+00:00",
+      "mutable_live_source_observation": false
+    },
+    {
+      "original_path": "/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/tmpfs-joint-budget/owner.json",
+      "restore_relative_path": "held10-recovered-external/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/tmpfs-joint-budget/owner.json",
+      "sha256": "08c6591fd38960c7d58669a7800126ca69ebfbf8b3328d3411ba228ccd259fae",
+      "bytes": 15586,
+      "roles": [
+        "actual_M40_joint_budget_owner"
+      ],
+      "observed_utc": "2026-11-29T00:49:39.629677+00:00",
+      "mutable_live_source_observation": false
+    },
+    {
+      "original_path": "/tmp/held10-design-7c4e33ee17de-20261128/M40-original-scientific-argv-for-tmpfs.json",
+      "restore_relative_path": "held10-recovered-external/tmp/held10-design-7c4e33ee17de-20261128/M40-original-scientific-argv-for-tmpfs.json",
+      "sha256": "5d245391ef279c4491024a0379b63fc79e89811769fa30880c74abd4b8a94cda",
+      "bytes": 17895,
+      "roles": [
+        "actual_M40_original_scientific_argv"
+      ],
+      "observed_utc": "2026-11-29T00:49:39.630609+00:00",
+      "mutable_live_source_observation": false
+    },
+    {
+      "original_path": "/workspace/scratch/7c4e33ee17de/held10-analytic-work/ideal-weighted-gauss12-all-columns-20261129-a/report.json",
+      "restore_relative_path": "held10-analytic-work/ideal-weighted-gauss12-all-columns-20261129-a/report.json",
+      "sha256": "39d222d785a0aff82e0e4d1a2bef60ddd7766db6b22d2b0b1689096f90a6ee13",
+      "bytes": 1128198,
+      "roles": [
+        "R106_actual_weighted_all_columns_report"
+      ],
+      "observed_utc": "2026-11-29T00:49:39.631523+00:00",
+      "mutable_live_source_observation": false
+    }
+  ],
+  "original_scientific_files_written": false,
+  "CSR_or_factor_copied": false,
+  "new_scientific_evaluation": false,
+  "new_acceptance": false,
+  "public_external_identifiers_included": false
+}
