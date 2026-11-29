@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：0d6abfefb847bfc25ff5982f9883226dcf408f03**（2026-11-29T00:33:39Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：5cfca70d5ae65844f7c54088facac272ae99fea5**（2026-11-29T00:34:39Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 23:26UTC执行环境失联，候选blob保全，既有公开publisher真pull/rebase/push未改边界；23:37重建blob:none/depth256部分clone并恢复CLI。23:56UTC pull因workspace磁盘满失败，保全未推R1252 patch后仅搬本会话副本到/tmp并保持原路径；候选仍存workspace。所有回执沿log。数学程序仅公开Actions，本地只文本/git/metadata；root管main，代理candidate。新代理gpt-6.2-astra/ultra；每结论即推，非快进立即rebase重试。
 
@@ -55,6 +55,8 @@ R1257真实最高KS规范及N^(m+1)回返/相位已付；θPodd使N≤12p检测�
 R1261在原基完整确定detG+/detG−及A_C去末列A0的unit，G(TA,T)严格等价指定det[B_C|T]，自Gram严格等价det(AB)；A0单位不付AB可逆。R1262负亚纯源b^m经真Cartier送原正全纯列T∞，G(TA,C_(b²P))=−6m²[B^N]P，故G(TA,T∞)=−6m²单位。Tstar cross是增广逆像最高项，未认作T∞或MW方向。全部公式/原两基/SS相位沿open、索引及H前态保存。
 
 [R1264](results/R1264-original-two-complete-period-rows-and-mixed-CM-contact.md)原L在同一F,G与Y变换下准确成为W=F^−1/2G^−5/2的两行提系数；L(r^N)=17/(96A1)全p单位，L(TA)是另一指定H_N读数。实际paired/even-Hecke族仍位于L=0，前N−1个DT jets消去时e=7Nd/16；末jet再零才给接触≥N+2，尚无度矛盾或指定末列入像证明。
+
+[R1266](results/R1266-original-good-Gauss-resonance-and-complete-period-poles.md)字面F/G在α=(p+1)/3首共振处由原Q双极分解精确给pFα=−Q0²；G至2α仍整。完整两行W与实际CM行H在α的p倍读数分别Q0²/2、−3Q0²/2，在2α首p²倍读数同为3Q0⁴/8。仅处理原字面系数与精确范围，不由这些更高极反推指定H_N或L(TA)非零。
 
 ## O3/O5/O6及永久边界
 
