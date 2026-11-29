@@ -263,3 +263,7 @@
 ## R921 — 同一退帽输入的真三维固定横坐标接头
 
 [完整证明](R921-every-retreated-cap-shoulder-has-a-clamped-three-dimensional-transfer-at-its-original-fixed-abscissa-speed.md)，22155B/Git34b56d87a18892e5bbfd9eeed4815f0788bc6ab0。真实旧弧/新端弦余>.048、完整轴向>4.606，严格凸三参数root对两种纵向差都给ρ>0与强C²时程。两真边全部2jet及完整横向速度、whole held>6.89和指定全闭厚腰同场成立。一般肩两余Gram/全嵌入/法管和必要锁区仍待解，未宣称完成。新的全肩Gauss像边界限制正在独立核对，114尚未运行。
+
+## R924与Run112 — 公共周期C²有限位置和完整公开计算
+
+[完整证明](R924-periodic-tensor-Hermite-Cauchy-field-and-both-true-matching-interfaces.md)；[全部交付](../computations/run112-prescribed-exit-shoulders-delivery.json)，56049B/Gitd3377d71e96831fba5d7fe43c5cd531e3ffc1bc1；request49005B/Git6fc016758969c198b9c20639683bc3886c5aab8b；参数12285B/Gitbbbb49cc02107b248e2b75cd6795d3e819f0c728。56科学（55源码+参数）及完整控制身份保，全部74路径逐项核无覆盖冲突。原ODE节点/公差不动，改公共9jet周期双五次位置；训练、冻结、末态用同场自身F0，完整三处接口/共享节点/周期及径接缝实测。12次半余量真实primitive、原18阶段/三家固定精化/207相/21整网全预算。该普通push触发公开workflow，真实run/job/PID随返回记录，prepared前两版本完整身份保。固定.146曲率比较不冒直径归一法管。
