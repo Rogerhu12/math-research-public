@@ -126,3 +126,9 @@
 - 全部QQ因子与前三域ordinary14/actual den/原重数/累计glue返回；第四在11.013秒仅gcd1，普通模子/厚度未返，QQ35未输入，未返尾冻结。
 - 已返回前三份给S∈(14原分子,Fclosed)，Fclosed次数10；与旧KoldC51纯代数组合得Kold*C41*S∈原ideal，C41=f3³f4次数41保全厚度，0新增程序调用。
 - κ0未闭；继续独立λ全12投影、D0完整C8与T0八一元原来源，不把必要覆盖或域gcd冒充完成。
+
+2026-11-30 06:16 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 全源808eaf及完整input a73c0a已逐段读完；λ=−μ原K3/完整D点的12个原来源先成、同m五节点与全部mean桥保原误差。
+- 全部8源作无D逆ρ清幂投影，C的真实原标签回填12实际分子和分母，QQ(b)[k]只消已付支持并保全部b分母及A=D0纤维。
+- 本目标第1次，120秒/1GiB/外135，0数学预执行；D0 C8为另一个完整原输入，不由本次投影预删。
+- 新增课题外workflow invariant-subspace-8542-nzero-lambda-whole-twelve-first.yml，仅触发本题固定源；runner先实际pull和两README差异检查，actual结果待。 前条环境恢复粗记22:17更正为实际回执22:14:55.791530。
