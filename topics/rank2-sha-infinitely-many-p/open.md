@@ -155,3 +155,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1081：真垂直一位与第二首导数的有限域读数已证明**：实际一轴源给唯一垂直t=Y0/p，π²层整关系支付其读值；第二首导数在指定ν满足 j_v(Frν)=(v_p t_p²)^R。坏s≥4迫真v成为p²次幂；仍须独立违反这个全标号条件。 [完整证明](results/R1081-cm7-vertical-digit-and-second-horizontal-finite-field.md)。
+
+
+**R1083：三次CM的完整裸图流恒零已证明**：真超奇异框架给特征零CM四元数函数；裸389反向调和图流的每个Hecke分量由根数乘积−1及Ichino全三元周期严格杀去。因此三次完整Y_q=0，此本位输入已排除。 [完整证明](results/R1083-cubic-cm-bare-edge-current-is-zero.md)。
