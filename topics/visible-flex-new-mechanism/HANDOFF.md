@@ -36,3 +36,5 @@ R765101 whole102.05GB/76cumulativeaccepted/physicalpeak>214000/finitefalse; R852
 R829149 officialfailure12:07:03 yet13:47uploadstillinprogress; FIRSTattempt12:15BlobNotFound/zeroobtained, no successfulFIRST. Do not replayolderparent. Everyotheropenitem remains inexactarchivechains.
 
 R879106整任务自然完成后FIRST只读一次：114329新单位/1895.071464621942秒/3接受；独立真实目标η40.2564196392、曲率128.844372721，空间检查失败，无合格闭壳。完整原打印与全部官方产物、原父费用留存，见notes/2026-11-29-r879-complete-positive-clock-natural-return.md。继续真正新世界构造。
+
+R805101完整100152128269B原档接收器与WF均已root全文审读、同伴通过。只作原始整ZIP/每文件/全部NPZ语义/28401旧paid及所有费用前缀验证，明确区分接受态q1552b7…与未付trial qb6397d…；保留截断、未登记及失败数据，零科学重算。完整元数据自然完成后再接原位求解。
