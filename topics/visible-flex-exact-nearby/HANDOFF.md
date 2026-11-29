@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-会话Astra-exact-e6d12941-20261129；更新：2026-11-29 15:14:27 UTC。
+会话Astra-exact-e6d12941-20261129；更新：2026-11-29 15:16:38 UTC。
 **未达README完成标准，持续做真正闭合，不等用户回复。**
 
 ## 已读规则和完整历史
 
-公开main/两规则已读d3b05c161d1c40feb79a7728e194b33670ac84bd；根blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、topic blob7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库main/根已读b90ab1638f117212d06fe8c3e335188a13d595b2；blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE已a8c8fe7认领，15:03 UTC再核仍为本会话/2026-11-29进行中（queue blob e0ad9bdf16b2b7d9dbe74c45837563d4468a6da8）。
+公开main/两规则已读0771654270335875d714359f5a1bd3fc46a86544；根blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、topic blob7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库main/根已读71e815f700ba4be39ed409f6abab1c65762de1d8；blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE已a8c8fe7认领，15:03 UTC再核仍为本会话/2026-11-29进行中（queue blob e0ad9bdf16b2b7d9dbe74c45837563d4468a6da8）。
 每次pull且至少每小时核两根及topic，变则只读diff立刻遵守。executor自13:25 UTC unavailable，按根#8仅完整<100KB源文本API；恢复即partial clone/pull。子代理全显式gpt-6.2-astra/ultra。每条结论单推main，NFF立即新父重放，禁止force。只入源/参数/run/SHA，不入可再生科学输出。
 topic≤200000000B；H<10000B/open<30000B/MD<100000B。14:53整tree实核ec9fbdab：15103 files、199454147B，余545853B；后续新增要计。缓存/磁盘经过见接手note。
 [压缩前完整H](https://github.com/Rogerhu12/math-research-public/blob/ea668d53365ab5dcaa1cb61996cb321f0e338e3b/topics/visible-flex-exact-nearby/HANDOFF.md)、[完整open](https://github.com/Rogerhu12/math-research-public/blob/ea668d53365ab5dcaa1cb61996cb321f0e338e3b/topics/visible-flex-exact-nearby/open.md)及其递归历史完整保球/域/单位/mean/ports/SHA、失败/lost/unknown及每个旧未付门。索引压缩不减义务；旧成功不重算、旧false不改，宽界不称算子奇异。open1–8原字保留，完整proof在results.md（R150前索引另在results-before-R150.md）。
@@ -34,7 +34,7 @@ TC46254962745/1全7724原96三目标实收，TCFULL完整身份；TC96BLOCK排�
 ASQ25-FIX46259882161/1 job141336904866已4/4、actual29654B SHAab9d54edec1aab65e9688c8811ba70ba4f87fbc5862734fdc309d0cfd89ee6b5。完整receipt note保原raw39.713/24.740等宽界；ASQ25TIGHT以既有strong源界和原6个完整signed96中心另证joint Θ/recovered误差<.000153534/.000298970，strict真投影>.00142558/.00128068，两mean各联合<.000037836。仅三指定source列，非全正homogeneous/96Schur。
 ASQ28新46269908633/1 job141368259393已3/3完整success；whole5192B SHA5ac93d5d0b4c808f586cae098b48ad8eff9e3a1cb56c44ce4e50dbb574d009ff逐字核实。原927×4192完整上界1.13033435744e258、全right1.19939778668e259，below5.5=false；高bands34.18969/12.34783、∞.015。是预算未过，非奇异，whole high仍未成立。源/输入/完整receipt见ASQ28 note，旧0/3及unknown不改，不可选重跑。
 FIVENEG首次4f0e06d：run46272639401/1 job141376746709，原根u1/v1/u2/v2/mean，3073完整负格→193×5 signed腰及∞误差。source bd7caf54ae1b6ed219fa5e6dba6b5629005ae64ece1e3e4ca7b39e0394819e8a。14:38首159完整行已核全gzip/raw SHA/chain，root累积L1约(6.24e−10,4.23e−10,1.38e−9,3.75e−10,1.21e−8)；全区未收，不授minor。真SkylakeX输入恢复已实过、science Haswell；旧成功不重算。
-CAYLEY128首发同一257×128全状态共同proposal，fixed-height Cayley图/原1..96 even与97..128真实v−M^(1/3)u，正负全段每32格锚/四cross/独立mean/真根区间均保；原>128 stable0只是输入，真全high输出未截。仅生成候选，后验整正负DF/Robin/selectedheight/同原high转换及Schur未授。源码3d726bdac245e1974f31cfb2674a5bbf80d6d3a3f7cb4471ea962baefde8c60c。PRIMITIVE首发完整4656正格及根区间：同一y=δ*/1e−10四signed列、每格577 Fourier矩、2^-160精确卷积/2^-112有向积分，全格泡与真根/.9/R固定的两段弦桥；算实际A¹/A³及完整修后raw上下界。原科学目标不重跑，尚未得到收缩或入球。
+CAYLEY128首轮46277063366/1 job141390575460缺真AVX512，在恢复旧input前0 science拒入；保guard及全source，重新调度首算。同一257×128全状态共同proposal，fixed-height Cayley图/原1..96 even与97..128真实v−M^(1/3)u，正负全段每32格锚/四cross/独立mean/真根区间均保；原>128 stable0只是输入，真全high输出未截。仅生成候选，后验整正负DF/Robin/selectedheight/同原high转换及Schur未授。源码3d726bdac245e1974f31cfb2674a5bbf80d6d3a3f7cb4471ea962baefde8c60c。PRIMITIVE首发完整4656正格及根区间：同一y=δ*/1e−10四signed列、每格577 Fourier矩、2^-160精确卷积/2^-112有向积分，全格泡与真根/.9/R固定的两段弦桥；算实际A¹/A³及完整修后raw上下界。原科学目标不重跑，尚未得到收缩或入球。
 
 ## 独立构造和立即工作
 
