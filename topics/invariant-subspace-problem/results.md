@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [几何头四完整singleton N/P纯权值与十二原双向身份](results/R150-appendix-unit211-Phi-zero-beta-zero-geometric-head-four-complete-singleton-NP-weight-values-and-twelve-original-identities.md)：先真均值短除，再固定3/2反齐次给形式h次≤4；完整十二标签与逆向普通G身份付精确商，未倒H或任意新头。
+
 - [Bv头的1009赋值分离与特征零整支排除](results/R150-appendix-unit211-W-b0-Bv-head-1009-valuation-separation-and-characteristic-zero-exclusion.md)：全原整性/λt及坐标单位逐项支付同点约化，得min{νf,νBv}=0与char0(Iphys,f,Bv)=1；f0内A/Bv两头同时单位，一般f0仍开。
 
 - [完整Bv零支真N1范数、C130与十五整域原排除](results/R150-appendix-unit211-W-b0-f-zero-entire-Bv-factor-true-N1-norm-original-exclusion.md)：唯一新源全完成，十五域ordinary8+W3+φ及全部厚度给特征1009整个f0/Bv0原商为零；f0内Bv单位，未作裸模到特征零跳升。
