@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜已证明：当前a=h=0/t单位图的整T0零面由完整dual N1与原三矩排除。** [T0原极化、两分量与三矩返回](results/R150-appendix-unit211-h-zero-a-zero-complete-dual-N1-three-moments-T0-unit.md)：原E0/N0/P1恢复后，真N1极化给H(H−2νdt)，ν²=B支付ν，因子差原unit。完整E1/EB/EC展开在一支返−8νt²，另一支保x²=3全部厚度，由原V三矩准确返−2；普通乘法合成返1。T0现unit，整a=h0图仍开；不依赖新L/Θ/J或A1逆，无数学执行。
+
 - **2026-11-29｜已证明：整AD零边图四条原mean精确恢复，且D的两个活动邻居等权面为空。** [AD0三变量与等权原Euler返回](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-AD-zero-full-mean-recovery-and-equal-D-neighbor-weights-exclusion.md)：完整Q2/EA差给uZ=h，真实EB排两半权并由原P付μ；A=z0Q+bc u²(st−wZ)保此前纸面发现的必要项，Kunit及J=MK+hZA有双向四mean运输，原D一次来源另有显示矩递推。b=c全厚度上四mean给4b²−8b+1与边恢复，完整原三次常数四项和=(10b−1)/96，整数身份返6。该图b−cunit，异于degree4同名条件；一般原AD0仍开，无数学执行。
 
 - **2026-11-29｜已证明：四邻两半权族的全部三阶自极接触为空，原二阶接触头为单位。** [真实两点secant与六维厚度](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-two-half-weights-third-contact-secant-exclusion.md)：原K曲率及≥4旧证把三阶面精确CRT为w=2/−6；真实余二次首一化付F5/B1头，B1根保q(r)³=0完整六维。普通差商定义F5，K逆系数的Hankel三子式在mod7完整(r−4)^6中为4+nil，乘法det4^6=1给QQ普通伴随Bézout；原两列外积差使该子式恒零，返全厚度单位。两根/∞/尺度保，不是裸模提升或只二维商；一般二阶未闭，无数学执行。
