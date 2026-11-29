@@ -179,3 +179,5 @@ TRC/HFI局部和Laurent闭二形刚性不满足最终验收，继续新输入。
 **R150-ROOTMEAN**：真负annulus e_z·X>.397，物理C常数quarter-angle Schur>.537；两真实周期片匹配B/P⊥C即全C匹配，误差完整式(6)保。任意受迫试探外mean仍独立。
 
 **R150-GAUGE-ENTRY**：首次低频n≤64实际连续partial trace gauge，全部真实反射/有序primitive/mean及原七端口保，等待actual门。
+
+**R150-ASQ28-ENTRY**：原927×4192三target首次入口已发；新完整高natural带/全有向矩阵/含无穷尾local action待实际，全部原mean/其余列保。

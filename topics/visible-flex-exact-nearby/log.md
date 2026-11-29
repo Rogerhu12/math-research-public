@@ -217,3 +217,5 @@ results.md的R150前完整索引移至同层results-before-R150.md，保持<100K
 2026-11-29 12:27:45 UTC / Astra-exact-e6d12941-20261129 / R150-ROOTMEAN：真根物理C均值由quarter holonomy确定。真负annulus e_z·X>.397，物理C常数quarter-angle Schur>.537；两真实周期片匹配B/P⊥C即全C匹配，误差完整式(6)保。任意受迫试探外mean仍独立。 完整证明逐条推送，不宣称最终族。
 
 2026-11-29 12:28:07 UTC / Astra-exact-e6d12941-20261129 / R150-GAUGE-ENTRY：发布尚未付低频的完整反射/有序primitive与自适应连续signed gauge新入口；仅52个新同域方案，保全失败区间与权幅，成功门未预授。
+
+2026-11-29 12:29:19 UTC / Astra-exact-e6d12941-20261129 / R150-ASQ28-ENTRY：发布首次原序927自然输出×4192原输入接收及两个完整高natural新源带。whole DCP269+53和GLW112依赖及允许byte carriers校验，原输入g不混自然输出权，完整dJ与无穷尾保；仅static和metadata已查，科学成功未预授。

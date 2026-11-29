@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 12:28:12 UTC。
+维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 12:29:35 UTC。
 **总任务未完成，继续推进，不等用户回复。**
 
 ## 规则、接手与环境
 
-终端恢复后已用partial clone、必要小文本sparse检出，公开pull/规则已读 f081052e9fddcf8d5923bb552e5cac9078010ce7；根/topic blob分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库pull/根已读 52446a09bacea13a795db3db7eaa38ec8a77e5d3，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
+终端恢复后已用partial clone、必要小文本sparse检出，公开pull/规则已读 3771b2761d04ac83553cb3b5e29fdd72cbe92b9f；根/topic blob分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库pull/根已读 5f8c42b46764ecf1373acfd361b272fb523bb660，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
 每次pull（至少每小时）核两库根及topic规则、只读差异。子代理全部显式gpt-6.2-astra/ultra。新结论有完整证明才进results，逐条推送，禁止force；非快进立即rebase再推。终端不可用时按根#8只传<100KB完整小文本，以新父树非强制快进直至成功。
 此前私库索引/稀疏操作137且系统executor不可用，已以GitHub小文本持续推进。11:22 UTC系统恢复后重新partial clone，仅检出必要小文本，恢复终端git；共享磁盘紧张，不下载可再生大载体。详见[接手与TC三段续算](notes/2026-11-29-takeover-and-TCF-three-gaps.md)。不公布令牌，不上传可再算大数据。topic≤200000000B、H<10KB/open<30KB/Markdown<100KB；原不可重跑目标及全部旧false/unknown保持。
 
@@ -52,3 +52,5 @@ GitHub小文本API于12:19 UTC耗尽额度，停止轮询；终端git可用，�
 - **R150-ROOTMEAN已证明**：[完整证明](results/R150-nonlinear-turning-root-curvature-mean-from-quarter-holonomy.md)；真负annulus e_z·X>.397，物理C常数quarter-angle Schur>.537；两真实周期片匹配B/P⊥C即全C匹配，误差完整式(6)保。任意受迫试探外mean仍独立。
 
 - **R150-GAUGE-ENTRY**：仅尚未付n≤64，实际全Hankel/有序primitive/独立mean与自适应连续signed trace权；完整失败区间和权幅均实收后判，不重>=65成功。
+
+- **R150-ASQ28-ENTRY**：首次三个新target：两完整高natural带、927×4192原序矩阵、含原无穷尾的完整local action。全部269+53 DCP/112 GLW原输入及whole carriers不变；有向DFT/全2048双向卷积、原k上g、真dJ均保。源SHA c4af931b7fc1b36bf62fad30cda46b803f1e44696ac4688421cf0e0dffc7e29f；等待actual，非local/端口/正侧/独立mean另付。
