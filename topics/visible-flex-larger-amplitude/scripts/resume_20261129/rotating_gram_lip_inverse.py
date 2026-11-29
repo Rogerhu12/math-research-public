@@ -74,10 +74,26 @@ class Problem(original.Problem):
         return np.concatenate(parts)
 
     def optimize(self,z):
-        z,report=super().optimize(z)
+        # Use the same parent optimizer. Its density-only report wrapper reads
+        # the unit-trace Beam.A used before the moment representation.
+        z,report=inherited.Problem.optimize(self,z)
         report["unpaid_normal_pairs"]=[max((ch.extra.facts[k] for ch in self.chords),
                   key=lambda fact:fact["maximum_inverse_normal_chord"]) for k in range(4)]
         for i,side in enumerate(report["lips"]):
+            beams=[row[i].b for row in self.tiles]
+            ideal=[]
+            physical=[]
+            for k,b in enumerate(beams):
+                unit,derivative,*_=field.curve.trace_data(b.sg,b.theta)
+                ideal.append(float(np.max(np.linalg.norm(derivative,axis=-1)/b.d.p)))
+                speed,_,_,_,tl,_,_=charts.frame(self.js[k][i])
+                physical.append(float(np.max(np.linalg.norm(tl,axis=-1)/speed)))
+            side.update(minimum_physical_covariance_eigenvalue=min(b.d.physical_minimum_singular for b in beams),
+                minimum_remaining_tetrahedral_margin=min(float(np.min(b.d.remaining_margin)) for b in beams),
+                minimum_curvature_reserve_factor=min(float(np.min(b.d.lam)) for b in beams),
+                maximum_true_transverse_curvature=max(physical),
+                maximum_nodal_ideal_trace_speed_over_allocated_density=max(ideal),
+                maximum_scaled_dual_norm=max(float(np.max(np.linalg.norm(b.d.c,axis=1))) for b in beams))
             shapes=[loc[i].shape.facts for loc in self.locals]
             side["full_second_form"]={k:np.max([s[k] for s in shapes],axis=0).tolist() for k in shapes[0]}
             side["minimum_normalized_sampled_signed_flow"]=min(row[i].flow_min for row in self.locals)
