@@ -1,0 +1,86 @@
+name: Receive the eight-accepted native phase change from the independently reopened R805 capsule
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/visible-r805-131-eight-accepted-original-phase-change-metadata-20261129.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r805-131-eight-accepted-native-phase-change
+  cancel-in-progress: false
+jobs:
+  read-official-capsule:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r805_verify_self_contained_scientific_checkpoint.py
+            /topics/visible-flex-new-mechanism/scripts/visible_independent_nested_checkpoint_capsule.py
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/scripts/r796_fast_verified_reusable_cartesian_archive.py
+            /topics/visible-flex-new-mechanism/scripts/r827_complete_disk_failure_native_checkpoint.py
+            /topics/visible-flex-new-mechanism/scripts/r827_r829_complete_natural_records.py
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r760_completed_paid23_prefetch.py
+            /topics/visible-flex-new-mechanism/scripts/r802_receive_completed_cartesian.py
+            /topics/visible-flex-new-mechanism/scripts/r805_read_entire_seven_accepted_independent_capsule.py
+            /topics/visible-flex-new-mechanism/computations/request-r805-six-accepted-self-contained-full-trial-resume-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r805-actual121-complete-science-and-natural-transfer-failure-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r805-six-accepted-whole-original-and-capsule-provider-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/r805_eight_accepted_whole_phase_change_native_metadata.py
+            /topics/visible-flex-new-mechanism/computations/request-r805-seven-accepted-whole-checkpoint-merge-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r805-actual131-complete-two-half-native-and-exact-unpaid-return-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r805-actual131-whole-150GB-sole-official-independent-reopen-20261129.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Verify the new and inherited readers, both original reports and the complete 131-source request
+        run: |
+          sha256sum -c - <<'PINS'
+          c112de8f3dd2041a75b4d98e975487e851e2e8eae0337008f5628b9678f0984b  topics/visible-flex-new-mechanism/scripts/r805_verify_self_contained_scientific_checkpoint.py
+          32f39a7f38e105e984ce9a94ee9fe54e108451ed23999813a29b403431f37dbd  topics/visible-flex-new-mechanism/scripts/visible_independent_nested_checkpoint_capsule.py
+          6fcf6c8f2a10c5e7eb9fa608e8ecb36352182b81be88dfdc903e2eeff2237f96  topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+          28768bdfa553246a08d7b40f578cc2abf6ccaadf68bce7d484dc22b92d39817a  topics/visible-flex-new-mechanism/scripts/r796_fast_verified_reusable_cartesian_archive.py
+          fbdb8c89f4d8dda4f6fac75028888927a15293635ef72c2213470f3e85a03f74  topics/visible-flex-new-mechanism/scripts/r827_complete_disk_failure_native_checkpoint.py
+          323176b7db3ab561e7fe259ee0543cc3fd00fe4076509399a0679654f189d3e4  topics/visible-flex-new-mechanism/scripts/r827_r829_complete_natural_records.py
+          f30e44f1a9bc5917dfb0afd8f9549e4152bb77c80fb34f11215270d5bef947a9  topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+          76d0f476c75480f24f55f858448416161150389cc5e6c881fa962764a804ef69  topics/visible-flex-new-mechanism/scripts/r760_completed_paid23_prefetch.py
+          3c83afa9798eb94f9b7ae40ca4ab1b73962f53b2845ee1a9793ee8dcb229d89a  topics/visible-flex-new-mechanism/scripts/r802_receive_completed_cartesian.py
+          d6c1a4f76daf939b3e0dba4154284c22ea885f0fe48a84eb934f6e8dc9285cbb  topics/visible-flex-new-mechanism/scripts/r805_read_entire_seven_accepted_independent_capsule.py
+          ab2293af885aa4fdcdb3b0dac82c6e6ea80385203c5c0a5db631518cba6f367a  topics/visible-flex-new-mechanism/computations/request-r805-six-accepted-self-contained-full-trial-resume-20261129.json
+          fc4a89f439c5bdedcc7d07f117626264f13debdf11cbe797e7f3271257d8b249  topics/visible-flex-new-mechanism/computations/r805-actual121-complete-science-and-natural-transfer-failure-20261129.json
+          166f269a725c71e61d311170be5019cade2b1c1886d9270adf4cc4d837f77d1a  topics/visible-flex-new-mechanism/computations/r805-six-accepted-whole-original-and-capsule-provider-20261129.json
+          5aa084239a3c29d813da89b207814e3e4a8e35814b8e0c8ded0557fd7204376c  topics/visible-flex-new-mechanism/scripts/r805_eight_accepted_whole_phase_change_native_metadata.py
+          0b16f0fed31ce7a9b5f7024dc017e9543fa419b11ffd5c3dd8d8318a885a62b2  topics/visible-flex-new-mechanism/computations/request-r805-seven-accepted-whole-checkpoint-merge-20261129.json
+          fc0921fe4714783d99552062778f11c345ae1abbf29236e492f375fea0b0ea1b  topics/visible-flex-new-mechanism/computations/r805-actual131-complete-two-half-native-and-exact-unpaid-return-20261129.json
+          0514126cfc19bd2ea5117b1b6d3db9e367f048092ad027bf7a67672a6171b2c1  topics/visible-flex-new-mechanism/computations/r805-actual131-whole-150GB-sole-official-independent-reopen-20261129.json
+          PINS
+      - name: Install the original native array decoder
+        run: python -m pip install --disable-pip-version-check numpy==2.3.5
+      - name: Read all changed native payloads and verify the complete 40045-entry logical paid index
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python topics/visible-flex-new-mechanism/scripts/r805_eight_accepted_whole_phase_change_native_metadata.py --out r805-eight-accepted-original-metadata
+      - name: Preserve the real reads and every returned native fee document
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: visible-r805-131-eight-accepted-native-metadata-${{ github.run_id }}-${{ github.run_attempt }}
+          path: r805-eight-accepted-original-metadata/
+          retention-days: 30
+          include-hidden-files: true
+          if-no-files-found: warn
