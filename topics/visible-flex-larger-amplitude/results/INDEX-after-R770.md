@@ -438,3 +438,7 @@
 ## R844
 
 [完整11877B证明](R844-one-travelling-cell-and-two-sided-true-metric-tolerance-on-the-closed-torus.md)：R843完整实际世界cell含两个独立P平移常量、固定marker及真开握；两lip只求单个静态cell与共同背景的另两Gram。全相真同g当且仅当两行静态残差为0；a²+ε|b−2fa|≤ε²w²精确等价相对谱界，静态ε给全时2ε/(1−ε)，真实全时τ反迫静态≤τ/(1−τ)。不做时间微分也成立。真3×3端矩阵λmin>.224、有限输入.003有唯一端根；尚无两行零点或reach证。
+
+## R842 的半帽积分因子勘正
+
+[同一完整证明](R842-all-four-real-six-end-shoulders-on-the-macroscopic-prebent-annulus.md)改为21660B/Gitfc8a095dd82335ae19051b451d4ef15d3ce3324c。旧c434e8c74b7d3a165ca34d3481efdaa8e231285a中4Ysinφ是二倍实际积分；真实半帽缺口2Ysinφ>.1241，∫p²≤∫|p|=.60使cost≤.30A²+1e−8，故A>.64及其后全部余量仍成立。保原提交，不掩盖原因子错误。
