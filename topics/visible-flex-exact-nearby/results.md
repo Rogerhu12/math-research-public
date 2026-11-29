@@ -131,3 +131,5 @@
 - [R150-HOLONOMYBRIDGE：全域非平坦holonomy及真实均值余维消元](results/R150-nonlinear-global-off-shell-holonomy-and-removal-of-one-mean-obstruction.md) — 全原body/source/mean/两外行同态，误差1.01e−5||h||+4.9e−8|κ|；负near-waist单scalar被exact两端强制为0，剩余函数匹配仍待。
 
 - [R150-SMOOTHFINITE：光滑变型正则帽的有限谱精确匹配](results/R150-supplement-smooth-sign-changing-cap-with-exact-finite-conical-spectrum.md) — 真实平滑metric与正则极点，有限多个指定模的linear mixed迹在全圆锥终段恰零；非线性及无限谱另待。
+
+- [R150-COLLISION：真实非线性腰碰撞与精确分离简单波](results/R150-supplement-exact-nonlinear-waist-collision-and-separated-simple-waves.md) — 全finite-amplitude Gauss–Codazzi、真实闭平腰与固定开grip、rank-two交互；同metric两边界嵌入族，未封闭。

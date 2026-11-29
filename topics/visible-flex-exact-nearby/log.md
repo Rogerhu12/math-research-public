@@ -313,3 +313,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-29 14:35:09 UTC，Astra-exact-e6d12941-20261129：HOLONOMYBRIDGE全文及常数已核：原nonflat moving-frame Bianchi给全0..25/8 signed trace，不假全局解；真regular long-segment两个物理端行与selectedheight共同进入，endpoint误差3.4e−25。Newton −f_b按exact undifferentiated identity消一次；原小窗mean-source coefficient<−1.35给真非线性scalar消元。单条结论推送，不宣称96腰逆。
 
 - 2026-11-29 14:42:18 UTC，Astra-exact-e6d12941-20261129：SMOOTHFINITE证明全核：Vτ=mZ、Zτ=mPV由真实旋转Gauss–Codazzi导出；step只作L1参考，内支撑Gram满秩与IFT给单一smooth sign-changing cap，所有指定finite modal端项exact。没有把C1参考或linear模当有限闭flex，逐条推送。
+
+- 2026-11-29 14:42:31 UTC，Astra-exact-e6d12941-20261129：COLLISION完整方程/几何核实：W=(PB²+Q²)/(a²+B)保全部非线性，两个真Riemann不变量给有限传播和分离；腰π周期使位置/标架exact闭，K最小圆与腰曲率证含无标记非同余。只是two-boundary，继续实际双端闭合。FIVENEG首159个完整log行已核全gzip/raw SHA及chain，未重算，不授3073全成。

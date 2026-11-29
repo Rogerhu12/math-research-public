@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 14:42:18 UTC。
+维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 14:42:31 UTC。
 **总任务未完成；持续做真正闭合，不等用户回复。**
 
 ## 规则、队列及全部历史
 
-公开main/两规则已读b92ce0a6693e46a0d1b5c1d7fdb8c037697d50e9，根blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、topic blob7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库main/根已读29e0f6aacb1bbd884e3f5e852c77639a1777cfd3，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异；QUEUE认领a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36仍进行中。
+公开main/两规则已读58c4a2b2312807f9fdfd305f8d2d586f139643e3，根blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、topic blob7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库main/根已读f964308f25932c9ab667ffa6e36aa02d7028c123，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异；QUEUE认领a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36仍进行中。
 每次pull且至少每小时核两根/topic，有变只读diff即遵守。当前executor unavailable，根#8准完整<100KB源文本API；恢复即终端partial clone/pull。所有子代理显式gpt-6.2-astra/ultra。逐条结论推main；NFF立刻新父重放，禁止force。只保存源/参数/run/SHA，不入可再生科学输出。topic≤200000000B，H<10000B、open<30000B、MD<100000B。
 [本次压缩前完整H](https://github.com/Rogerhu12/math-research-public/blob/4f0e06dd777e62e3e0f6b8945562553cd0aa4c48/topics/visible-flex-exact-nearby/HANDOFF.md)、[完整open](https://github.com/Rogerhu12/math-research-public/blob/4f0e06dd777e62e3e0f6b8945562553cd0aa4c48/topics/visible-flex-exact-nearby/open.md)及其中递归历史逐项保留所有球/域/单位/mean/ports/SHA、失败/unknown及未付门；首接手note保缓存/磁盘经过。压缩只作索引，旧成功不重算，旧false不改，宽界不是算子奇异。open第1–8节原字保留；完整新证明在results.md。
 
@@ -50,3 +50,5 @@ FIVENEG首发4f0e06d，run46272639401/1：原根u1/v1/u2/v2/mean五新列，全3
 - **HOLONOMYBRIDGE已证明**：原nonflat Qb的真quarter trace贯穿全0..25/8及actual regular端；全signed余项≤1.01e−5||h||+4.9e−8|κ|，末端差<3.4e−25||hR||。完整mean/物理双行/selectedheight/源/跳保；近腰unit mean源pivot<−1.35，真实平腰+regular端迫该relaxed scalar恰0。其余96odd/high/phase/world仍待。
 
 - **SMOOTHFINITE已证明**：真regular旋转cap经光滑K过0到圆锥终段，任意指定有限m≡m0 mod4m0可同时精确付linear mixed迹0；全真实metric由P控制恢复，L1参数IFT付端层。无限谱及有限振幅共缝未由此授予。
+
+- **COLLISION已证明**：真constant负P的全非线性B/Q方程和Riemann不变量已得；紧支π周期零均值f给真实非圆闭平腰、Schwarz、固定开diamond和同metric嵌入annulus，交互后两包准确化简单行波。仍两端未闭，未给闭面可见幅度。

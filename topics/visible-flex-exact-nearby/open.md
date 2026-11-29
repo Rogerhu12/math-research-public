@@ -179,3 +179,5 @@ ADJOINTINTERFACE：全负adjoint与同positive根的uniform tail/mean已界；�
 HOLONOMYBRIDGE：全core真holonomy已连regular外图，近腰mean源pivot>1.35可严格消一余维；不消96odd、高反馈、phase或world。
 
 SMOOTHFINITE：真smooth regular cap已精确付任意指定有限共余谱的linear圆锥迹；无限谱/非线性全缝仍待。
+
+COLLISION：真实非线性平腰波包交互/分离及固定开片已成；两横端未闭，仍需global回流/regular caps。
