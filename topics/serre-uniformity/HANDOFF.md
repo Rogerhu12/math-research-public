@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：93f03035f7731970b0fcd2d25eae5b855bc1eb92**（2026-11-29T08:02:57Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：2d164b6ec5e8b9dfe5a19c0953fa39537af3e4cc**（2026-11-29T08:04:59Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 CLI06:16Z恢复、06:56:45Z真实pull；06:58Z短暂中断后恢复，旧备用索引清理及sparse-index已解除满盘，恢复真实pull。03:51Z中断/04:45:20Z逾期与当时Actions回执沿归档保留。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-three-torsion-Fourier.md)、[最新open前态](open-archive-2026-11-29-before-three-torsion-Fourier.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-Eisenstein-index.md)、[最新open前态](open-archive-2026-11-29-before-Eisenstein-index.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -18,7 +18,7 @@ R1003/R1128、R1131–81旧原输入均沿open/索引；R1175/76未执行，不�
 
 [R1292](results/R1292-original-small-class-exponent-branches-and-odd-class-quotient-growth.md)：h>1、固定expCl|3·2^r₀或expCl5有绝对非显式p界；小奇商迫二部指数随logloglogp增。完整常数沿文，h1/变化r/其余类群仍开。
 
-R1312/14/17/18的全p奇分歧包含、真实短负位、D≫p²/(logp)⁴及多负一分母下界全部保留于open/四原文；指定非纠缠支、q同余及同g条件不得扩用。
+R1312/14/17/18全p奇分歧包含、短负位及D≫p²/(logp)⁴沿open/原文；保指定非纠缠与同g条件。
 
 R1320/21原模3商、两个重合立方参数、六次域和两dyadic近CM相位均已付；D≥p²/512及指定整j的D≥p^(4/3)/64条件沿open/原文，保v₂(m)=2与非满模4Pell支。
 
@@ -34,15 +34,17 @@ R1329的k=K=√−2/√−7、U1全p>37由q11再17/43排空；固定支集有界
 
 R1331固定k/[c]的大p仅余真立方及k=K负19/43/67/163，同一二次扭F[6p]≅A_d[6p]、t=12−3m²、t²+12t+144=3dn²；原ν²有限支集、同向p惯性与有限迹见证全尺度沿原文/前态，阈值依k/[c]。
 
-R1332只固定K=i允许k变化，U1全p排ν⁴三差并给四次扭同模p；固定支集大p迫U1。U1或p7mod12时H/k导子|2，真三轮换同g奇偶迹给p≤4√q，τ导子≤4D及PY/MV给D≫p^(4+η)。五处全相位、p47/e4及原坏位同扩域条件沿原文/前态；无D上界。
+R1332固定K=i允许k变：U1给原四次扭模p同构，固定分母支集大p迫U1；U1或p7mod12给真H/k导子|2及D≫p^(4+η)，全部五位相位/p47/原坏位条件沿原文。无D上界。
 
-R1335四个M_d秩1、挠C₂，δ=[3d]锁整G_d及原P=nG_d、(n,6)=1；B_n=Z^p支集恰原j分母。最大素r→∞，真B_r完幂，每个q有q>r、q≥2p−1及2r|点数，r≫√(p logp)。二/三下降、p处潜在超奇异、二处真好、形式群全位置沿原文/前态。
+R1335四M_d秩1、挠C₂，δ=[3d]锁原P=nG、(n,6)=1，B_n=Zᵖ支集恰原j分母；最大素r→∞且B_r真完幂、q>r与q≥2p−1、r≫√(p logp)。完整下降/局部条件沿原文。
 
-R1336裸B_r=Z^p反造同一辛模6及CM模p的非CM F_r；真X_A(6)的12同源平移、指数6核、全部局部/有限平坦与水平d²形式排除沿原文。四个固定k/[c]已标记真立方核心有界p iff四EDS全指标完幂有限；大分裂素指数已排，惰性仍开。
+R1336裸素指标B_r=Zᵖ反造同一辛模6及CM模p的非CM F_r；真12同源、局部有限平坦、固定水平d²排除全部已付。四个固定k/[c]真立方核心有界p iff四EDS全指标完幂有限；范围不含变化k/[c]。
 
 R1337以固定二倍式首步36/以后4的约分及实侧界给2ĥ(G)>0.9、2ĥ(P₀)<12，(n₀,6)=1迫G=±P₀。d163真q17 Hasse两值和阶9给大指数r≡±1mod9；原尺度/整下降沿文，未排余类。
 
 R1338四整EDS完幂素指标相对密度0，p>P、r≤R时计数≤C R X^−.01（X_*≤X≤min(R,P²/64)）；真CM窄扇区、类数及原j次数均已付。全指标自然密度0，不能代有限性。
+
+[R1340](results/R1340-original-Eisenstein-index-descent-and-positive-Tate-denominators.md)：四条原同模6p分支的整数指标n，令n₋为2mod3素因子部分，J=(Π_(lᵃ∥n,l1mod3)(2a+1)−1)/2。Streng真CM理想原始除子及收缩a∩Z=nZ给J个不同正Tate分母，另有一个不同原始分母，均q>n；正位还q≥(p−1)²。若n≠n₋，CM次数n n₋及形式群保p赋值给n n₋≫p logn、≫p logp；r1mod3故r≫p logp且至少两分母。惰性指标未排。
 
 ## O1：原两jet及真实p进位
 

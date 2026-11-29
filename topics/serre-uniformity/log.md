@@ -345,3 +345,13 @@
 - 顶恒等含两个完整投影与边界三项，未由一个加项单位推出K₄单位。原d≥2仍OPEN。H/open前态逐字归档，完整旧索引另归档以遵守100KB上限；数学全为纸面，无本地数学程序。
 - R1338已推bc0d3e2a42d37afcbf884442d2f60a44d4f1ce83，父dc19f7da20a805d2315e1b4122c21c83b98f2975；07:44:36Z真实pull/rebase，两README空diff，首次推送成功。继续原二jet与四EDS惰性指数，主目标OPEN。
 - 本push规则：本地真实pull至 93f03035f7731970b0fcd2d25eae5b855bc1eb92（2026-11-29T08:02:57Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1340 真CM理想指标的正Tate原始分母
+
+- root全文独核239a9384f6d041e008e350ef71c744aa84a1590f，亲读Streng Main Theorem/原始定义及Th2.9/Cor2.10形式群条款；修PDF定位为第4页（印刷184）。在L=Q√−3上全部CM已定义、O为PID、固定G非挠；原始性为对所有不被a整除的b而非只较小范数。任固定素理想最多原始一次，所以可同时避全部坏位。
+- 所取a|(n)、a∩Z=nZ保证N a≥n，因而全部同时跨过有限例外。G有理给其在F_q的实际阶n，有理二挠迫2n|点数从而q>n。相同有理q只能对应共轭a；split因子指数对max(i,j)=a恰2a+1，唯一自共轭(n)，得到J个非实轨道及额外(n)轨道的真正不同q。
+- 原δ(nG)=3d与好分母的局部平方给K/L分裂符号相同；正位真CM Frobenius λ模惰性p与Tate共同ε强制λ≡ε、q≡1modp及q≥(p−1)²。取一侧split指数得Nα=n n₋；补乘β的Nβ≤n<q，两个整形式群导数乘积单位，故vBα=vB_n∈pZ，数域二次高度归一给p logq≤2NαĥG+O。
+- 仅覆盖原已标记四分支及R1336反造的真素指标点；r2mod3没有一次降阶。H/open前态逐字归档，未执行数学程序，主目标OPEN。
+- R1339已推8470d3ba04aa59a71e896c29c96e5477f5464c3a，父93f03035f7731970b0fcd2d25eae5b855bc1eb92；08:02:57Z真实pull/rebase，两README空diff，首次推成功。
+- 本push规则：本地真实pull至 2d164b6ec5e8b9dfe5a19c0953fa39537af3e4cc（2026-11-29T08:04:59Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
