@@ -42,7 +42,7 @@ root于2026-11-29 05:11:30 UTC因02:30终端实际断连/恢复超时按§8从�
 <!--run64-shared-rim-continuation-->64 [实测](notes/run64-shared-rim-continuation-46200361420-1.json) 双README真pull 77dfaad8575fb4215551aeb6db6f3f816d17278f
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull 9fcacb6a48bd13f7687f87818b2ae4889211fd71
 <!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull d7be859456b979f41028472df399fab0d7bcccdf
-<!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 1ebb410cff6c6f0364a4e2aec97a48e42eea8e88
 <!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull 6b027bea1d6a6f0ad3bcc81b31fabfc844d71cbd
 <!--run91-positive-packet-periodic-cauchy-->91 [实测](notes/run91-positive-packet-periodic-cauchy-46226665358-1.json) 双README真pull c2859c7bb34ca332c4ed80234912d940a0c9c463
 <!--run93-mixed-type-whole-width-cauchy-->93 [实测](notes/run93-mixed-type-whole-width-cauchy-46228062696-1.json) 双README真pull cf901017741d0fc4f3a62ad15dcd639430f26aa8
+<!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull f7d73368a354c1fdfa9600c0050f04db444c16c3
