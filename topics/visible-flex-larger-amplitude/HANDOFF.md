@@ -31,5 +31,5 @@ root于2026-11-29T12:11:05.598981+00:00在公共Actions临时partial sparse clon
 <!--run102-physical-cartesian-response-tori-->102 [实测](notes/run102-physical-cartesian-response-tori-46237795502-1.json) 双README真pull c37d3ab4a34994935f982d1c66d5b310166bcb53
 <!--run115-nonplanar-arclength-counterdwells-->115 [实测](notes/run115-nonplanar-arclength-counterdwells-46251774404-1.json) 双README真pull 23b28c94c5f27e5ced84ba7d3a99aadccf9db260
 <!--run119-symmetric-tail-physical-extreme-gram-->119 [实测](notes/run119-symmetric-tail-physical-extreme-gram-46257008692-1.json) 双README真pull bd2ed900302a1b09527f217fb96cd02ce8c0f3fd
-<!--run116-signed-area-normal-spheres-->116 [实测](notes/run116-signed-area-normal-spheres-46255233533-1.json) 双README真pull 47ac82e40e39886f39d7f3c44da56769a82e9d26
 <!--run118-signed-return-positive-island-spheres-->118 [实测](notes/run118-signed-return-positive-island-spheres-46260937449-1.json) 双README真pull 92274db2fc44164ec872a5cadd8c7d71f9c5261e
+<!--run116-signed-area-normal-spheres-->116 [实测](notes/run116-signed-area-normal-spheres-46255233533-1.json) 双README真pull e5af66713f3e21cc57ed7d83dfd38b11865d3b06
