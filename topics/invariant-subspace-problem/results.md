@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [完整singleton N/P四条中心三次与整Hmix十原值模型](results/R150-appendix-unit211-Phi-zero-beta-zero-complete-singleton-NP-Hmix-four-cubics-and-exact-ten-value-model.md)：真Gram五迹给全N/P偶奇原误差，普通qE短除及L/M回代给四个ζ≤3原值；完整十二源标签与精确理想同构，无新头逆或执行。
+
 - [外部复对称转置交织与真实稳定闭根来源](results/R12-appendix-external-complex-symmetric-transpose-sources-and-dense-range-stable-roots.md)：准亲和双向来源给同一有界平方分母、最小/最大域与原γ桥；更宽稠密像版本另付对称和交换条件。实际非局部X仍待构造。
 
 - [g0整零面六个新纯权原同Q首次输入](notes/2026-11-29-unit211-Phi-zero-beta-zero-geometric-head-six-pure-weight-ordinary-Q-fibers-8542-input.md)：完整普通八源清分母、固定六式Bézout和H正幂消头；泛型最终纯s覆盖与全部QQ常数域事前固定，120秒/1GiB，未执行。

@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-external-transpose-2900-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-full-NP-cubics-2905-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -129,7 +129,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 [同W首位域与正定来源能量](results/R271-appendix-same-w-first-block-domain-and-positive-schur-source-energy.md)已给Sh∈H iff整个偶块在H，准确费用Γ(u)=sup|〈Ju,JHz〉|²/||Kz||²；原N/Y正则化列的全物理范数不能隐藏该费。W仅付g0∈closure RanK*，续同u的Γ有限性及原1/16输出逆权，不换任意闭包来源。
 
 
-原Haar旧逆/平滑/强图、强1/2/纯核3/4、Poisson/混合逆保。全参数相位正F单奇项Schur方案闭；[线性质量/临界窗](results/R267-appendix-linear-schur-mass-budget-and-positive-critical-polynomial-degree-window.md)给M(h)≤q/32原列∞，实际标量e^.01保Ω及D≤q^(2/3)/1000近压缩多项式归入；δ→0平方强*C。新[外部转置来源完整证明](results/R12-appendix-external-complex-symmetric-transpose-sources-and-dense-range-stable-roots.md)：CX=XT准亲和、T复对称、R²=T且R∈T″，G=XᵗX与R交换，P=XXᵗ、Y=XRXᵗ均准亲和，Y²=CP²；Smax=P⁻¹Y真实域稳定，Smin闭来源图同样稳定，PH仅为Smin核心且Sminᵗ=Smax。原γ给有界非零双零因子。只稠密像时另付Rᵗ=R/[R,G]=0可得可闭图，但P可0；用于m0≥1付上一原尾，m0=0不偷换上一尾。紧X/紧T准亲和与廉价C⊕C均排除。未构造实际外部X，继续非局部来源；更高次数、不同平方及普通ISP仍开。
+原Haar旧逆/平滑/强图、强1/2/纯核3/4、Poisson/混合逆保。全参数相位正F单奇项Schur闭；[M≤q/32及D≤q^(2/3)/1000窗口](results/R267-appendix-linear-schur-mass-budget-and-positive-critical-polynomial-degree-window.md)保。新[外部转置来源](results/R12-appendix-external-complex-symmetric-transpose-sources-and-dense-range-stable-roots.md)：准亲和CX=XT及T复对称、R²=T/R∈T″给P=XXᵗ/Y=XRXᵗ、Y²=CP²，真实Smin/Smax域稳定、PH仅最小图核心、Sminᵗ=Smax，原γ付有界双零因子。只稠密像须另付Rᵗ=R/[R,XᵗX]=0，P可0；m0≥1才付上一原尾。紧准亲和或廉价C⊕C不付源。实际非局部X尚缺，继续构造；高次数、不同平方和普通ISP开。
 
 
 [闭平方根的实际gauge分母](results/R12-appendix-regularized-gauge-square-root-actual-flat-denominator.md)已给明确P=RQ与Y，完整C自伴性把PT有界返回PH入原域；奇幂根的R/Q本身也须平坦。继续支付同一未知根的实际GR=RT+Q接口及全C自伴域。R143只有原二阶乘子的该接口，不能把头像反根直接识别为它，也不能把一般平坦源变成分母。
@@ -200,7 +200,7 @@ W旧闭支/≤616824、b0≤23088与旧失败保；e207整Bv撤，仅14条件域
 
 旧firsthead e6d789直接使用错误Rbar。由此而来的H1关闭/首头单位/三生成/旧P6、C6、H42、C5与完整583等原题推论均撤回；旧矩阵本身的精确运算和失败仍保留，不改执行历史，不向新模型转移单位。等单值compact三列也是直接消费者，其后继原结论同样按来源暂挂。旧独立raw Gram链继续逐项分类，不能按日期一并判定。
 
-正确Phi旧闭支/β长≤7821与旧失败保。373436整Hmix120.3386s/−14仅3完整记录，独立C3乘法纸证付s=−1/3整支(I7,H,3s+1)=1，泛H和全部尾冻结。已刊新g0普通六纯权正幂提升。新[完整g=1−hζ零面唯一输入](notes/2026-11-29-unit211-Phi-zero-beta-zero-geometric-head-six-pure-weight-ordinary-Q-fibers-8542-input.md)：source0b9c58eb/31834B/SHA8a43ca59ed41edc72dc6975ce7b2a8660b9eeb9c6ff9f99ac2f9a4183514637d，input25960f。固定6种子Ph/Eh/E2h/(N1−2sE1)h/E3h/NVh，真dual/fullNV；先实际DiNi全八原普通身份与D*，QQ(s)[Q]六式固定gcd、全部WH主分量/正(WH)^r；用Hζ=dh−G正幂消头，不倒H/Q多项式。只最终合并八乘子纯s分母/common/旧W得cover，全部QQ不可约φ、降头、Q整纤维、厚度及原8+φ普通返回。一次120s/1GiB/外135，未执行，不预报cover/整空，不重放C37/H48/W71/ab032d或Hmix尾。
+正确Phi旧闭支/β≤7821与失败边界保。373436仅三记录，纸证(I7,H,3s+1)=1；其泛H/余尾冻。0b9c58整g0唯一120.2015s/−14，49真实记录，前五QQ域ordinary8+φ返回，第六域及全部未返尾冻结，正式稿待刊。新[完整singleton N/P四个三次原值](results/R150-appendix-unit211-Phi-zero-beta-zero-complete-singleton-NP-Hmix-four-cubics-and-exact-ten-value-model.md)从五条完整真Gram迹给N/P各偶奇四原误差，总(ζ,t)≤3；qE首一短除F=QFqE+AF+BFt，再S_F=AF−b0p−(b1+b2ζ)q，完整十二源身份保−b0ζtH/dh，均只旧权逆。整H模型是原六值加四S_F共十值，理想双向、全部降头/重数保；直接t=−p的粗六次与三次差有C4/C3完整标签。没有新非零/互素/单位结果；不续旧Hmix、ab032d、odd八列或g0尾。
 
 ### R271：更多有限联合源已成，同W实际费用未成
 
