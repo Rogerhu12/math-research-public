@@ -1,0 +1,32 @@
+{
+  "session": "Astra-visible-flex-3f95e8ce-20261129",
+  "request": "full 384 literal spans; four disjoint parts cover 0..383",
+  "ranges": [
+    [
+      0,
+      95
+    ],
+    [
+      96,
+      191
+    ],
+    [
+      192,
+      287
+    ],
+    [
+      288,
+      383
+    ]
+  ],
+  "fine": [
+    6144,
+    960,
+    128
+  ],
+  "payload": "eb08b027b0d8f09e4a57ee5a31986a8a41757980844e019daebac9d10f7c2a36",
+  "gramAngles": 32768,
+  "geometryAngles": 8192,
+  "pilotRun": 46280491686,
+  "saveArtifacts": false
+}
