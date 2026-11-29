@@ -409,6 +409,11 @@ def main():
                 older=(anchor[0],anchor[2]) if anchor else None
                 anchor=(lam,runfile,z)
                 prior=(lam,runfile)
+                if mixed and (save/"accepted").is_dir():
+                    previous=save/"previous-accepted"
+                    if previous.is_dir():
+                        shutil.rmtree(previous)
+                    shutil.copytree(save/"accepted",previous)
                 artifact("accepted",[runfile,field,out/"physical.npz",out/"gauge-first-boundary.json",
                                       initial,config,profile_path,chart,port,baseline,command])
                 if scaled_branch:

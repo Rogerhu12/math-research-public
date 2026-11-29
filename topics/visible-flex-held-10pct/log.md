@@ -645,3 +645,10 @@ read-g001只做最小branches:[main]过滤并修正slow36为径向物理profile�
 [完整执行源](notes/2026-11-29-f9f458c8-native-mixed15-complete-continuation.md)已由根和独立子代理完整审查并保存。原首场run46299708489的真实严格返回尚未读取，后继workflow暂不触发；原prepare不冒accepted。首跨.0002→.0003以全部73态/24p的解析三阶与实际真场差预测，其后两真PPoly全场/全p secant。旧首源取事件cb573a校验，mesh扩展保原全部x/断点/尺度；所有原source/input/raw/physical/97BC/RMS/metric门不变，真DN之后才固定真实g。
 
 仅未来mixed15续算配置每12分钟一个原标量快照（<10KB/3日），无数组/矩阵/新假科学值；原G001/G012不加载。后继小回执加真实a9/G，以区分强/弱混合候选。前条实际native job141464168298真pull04ff60b4eea4162a1d88575f704b8ac9d978114d→pushd2afb65bc32fd12cc45eaa0c85007cfa829501dd，于19:22:55.096 UTC，两README未变。
+
+
+## 2026-11-29 19:43:30 UTC — 固定 mixed15 首个943点真接受并启用完整续接
+
+原job141462119995/19:40:02.458 UTC真实accepted=true/status0；根亲读全部回执。G=.0002、943点/RMS1.8649761225984642e−7、physicalBC6.630762320412929e−18、metric4.79742661295854e−10、真实δ=.07297631005278264、自由a9/G=.16543508446061816。完整run/raw/physical SHA及全部24a/p/23scale保[首真锚](notes/2026-11-29-f9f458c8-native-mixed15-strict-anchor.md)；全场15325604419。现直接启动已审全部943点/24p运输→新G=.0003，再全两锚secant、原DN/fixed，不重算首点。下降双共振另真status1/RMS.016921178/4468点，保artifact15326198334，非真分支。
+
+本次同时触发双仓真实规则pull，旧最后18:57:09不冒新同步已完成。前条native141468716331于19:38:21.447真pull a360c5bb89269670341751d0e8b99f3fd8db3920→push 5fcbc49aa567d5bc0ac2f39373db857b16aebb15，双README未变。
