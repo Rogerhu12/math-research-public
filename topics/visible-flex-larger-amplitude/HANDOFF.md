@@ -23,8 +23,8 @@ root于2026-11-29T15:05:24.374295+00:00在公共Actions临时partial sparse clon
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) e2007954fc771545c4d93ef45e219ee079f3d55f
 <!--run112-prescribed-exit-shoulders-->112 [实测](notes/run112-prescribed-exit-shoulders-46245274968-1.json) 双README真pull d278d2e613a550f172cc5173175dd1ffa0324220
 <!--run120-null-moment-straight-intervals-middle-gc-->120 [实测](notes/run120-null-moment-straight-intervals-middle-gc-46272412520-1.json) 双README真pull 915a9b99c4fa99dddcd88d261af3dd85d3ac2b31
-<!--run120-null-moment-straight-intervals-short-gc-->120 [实测](notes/run120-null-moment-straight-intervals-short-gc-46272412520-1.json) 双README真pull b70d81b6970f5ae21fa4e0e1dc030df7aebd8f93
 <!--run118-signed-return-positive-island-spheres-->118 [实测](notes/run118-signed-return-positive-island-spheres-46260937449-1.json) 双README真pull 1dd52991b1207f70d4c9d8462c998b049ce2a62b
 <!--run115-nonplanar-arclength-counterdwells-->115 [实测](notes/run115-nonplanar-arclength-counterdwells-46251774404-1.json) 双README真pull 12d4fadeac90d862f2c501405c87647cff529b60
 <!--run120-null-moment-straight-intervals-long-gc-->120 [实测](notes/run120-null-moment-straight-intervals-long-gc-46272412520-1.json) 双README真pull 4f3f76f19ae94089e63dae8b9ba04980dae3e81b
 <!--run119-symmetric-tail-physical-extreme-gram-->119 [实测](notes/run119-symmetric-tail-physical-extreme-gram-46257008692-1.json) 双README真pull e9a67211f7a8c680d911daed94b1d9556d600831
+<!--run120-null-moment-straight-intervals-short-gc-->120 [实测](notes/run120-null-moment-straight-intervals-short-gc-46272412520-1.json) 双README真pull 6d72938c26aa8ac2ba6077efb67cd929be1e2e5f
