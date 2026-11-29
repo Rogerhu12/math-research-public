@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 59246edcd0030add4d47515642e34c42f4ff0887（2026-11-29 11:41:16 UTC，Actions run46258459705实际pull --rebase成功，两README无差异）。记录：notes/root-terminal-pulls-8542/46258459705-1.json。
+- **最近实际 pull / 已读规则提交：** 65db30d8fd804d926197ef345e83157ef7bbed00（2026-11-29 11:41:52 UTC，Actions run46258509569实际pull --rebase成功，两README无差异）。记录：notes/root-terminal-pulls-8542/46258509569-1.json。
 - 私库QUEUE本会话进行中已复核；2026-11-29 09:29:47 UTC真实pull，根规矩无变、状态相符；私有回执不公开。
 - **执行环境：** 本地10:09断，public Actions实pull/rebase/push接续，无数学重跑。私库实pull09:29；只读Actions两次无runner，小时pull阻塞，10:43 API核规则/状态符但不充pull。题10:43核154164049B无超限[回执](notes/2026-11-29-topic-metadata-size-1043-8542.json)，11:43前核。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-special-Z-active-node-pair-3415-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-one-four-A-positions-3420-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -31,7 +31,7 @@
 - S0/Lt0全闭：615次QQ覆盖与全部退化面；9d0c真163.601秒/0，源/回执/旧失败保总定理与归档。
 - 一般LS保(Pf,Pt)非同时零、Δ0的Φ，四值二次/三一次、六投影/四Gram仅必要。自由f/t低NP/jet原身份已成、η余项全保；新9自由变量原N4三个ell缩放短式全返，6ms/359乘/9零差，无mean/W/Phi假设或逆。原失败保档。
 - Delta0/W对ell首项零整支(u=1/2,Q=2)已闭，W0可付u(Q+2)−2；W0整k=−1线已闭，末非约化域原D=0，可付k+1。原完整98/12次覆盖、整域返回及实测源3769e6d6/43393adf均在正文。
-- **W旧闭支/冻尾保。** 全左核/(9,6)/双碰撞、本U图A分歧闭及两开图保。Z0/∞-pa2外根闭；新[活动T节点配对闭](results/R150-appendix-unit211-Z-zero-infinity-active-simple-root-node-pair-exclusion.md)：原T-polar两切向/亏格迫T分歧，两组原二jet的Q2/Q3 QQ互素。只排node(Z,T)；别处node或cusp、(1,4)/U图外全留。续A浸入。
+- **W旧闭支/冻尾保。** 全左核/(9,6)/双碰撞、本U图A分歧、特殊Z-pa2已闭子支保档；别处node/cusp均留。新[(1,4)排A0/∞](results/R150-appendix-unit211-smooth-one-four-type-excludes-zero-infinity-double-activity.md)：真Segre四截面两独立式gcd≤2或4，原value/jet在0/∞恰3。无需A分歧，只几何型不付总族厚度；续A浸入原图。
 - **Q=1−u整个原图已闭，全局付u+Q−1。** 全QQ/模根/三整域返回、准确源和冻结失败保总证及归档。
 - **旧D≠0值图等权b=c全闭，仅该图付ell−u；W另付k+2/Q−2。** 824次覆盖及末m半QQ单位保总定理/归档，旧600秒门不重放。
 
