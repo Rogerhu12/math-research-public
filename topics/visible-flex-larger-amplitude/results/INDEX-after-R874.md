@@ -231,3 +231,7 @@
 ## R909 — 仅空间C²真诱导rolling与六jet全时空界
 
 [完整证明](R909-a-space-time-enclosure-of-the-actual-rolling-area-from-six-cartesian-jets.md)，26571B/Git779d0dfa835db4b97b8cf25e622bd3aefa0d731a。真实Cartesian平滑用曲率Jacobi统一正反流Lipschitz，经两端Duhamel证明连续Christoffel的该特定诱导ODE唯一；真角导三系统给C¹标签及精确时C²。全六jet联合模数、seed/target不同label、ODE残差、真cell质量、全时间覆盖和实际C²修图计费；R904全Gram界需实际残差而非有限平均。离散项在规定相对精度下无正floor，真实种子/修补/物理误差仍可不消。ellipse常数仅明确该几何，不授107。
+
+## R916 — 完整闭腰正宽片的全三Gram与signed半径一
+
+[完整证明](R916-a-true-complete-closed-waist-with-unit-signed-radius-and-all-three-Grams-on-the-R915-input.md)，16163B/Gitdbbf0afc3b19f8cbcfe818786a3b64d20094728b。真实四肩/双中段/全帽弦闭周，预扣π/2+2φ真实转角的r1长度及向量，余量严格入圆弧凸包；指数正密度重排原物质弧长保两端2jet和0相强C²。上下完整图/帽弦的nested signed offsets付全闭周法管；固定.006纵宽乘积全3Gram，同一全球slant场可嵌且保持其余一Gram。R918全场反证仍在，子片radius不转其他肩；113 prepared无run，R920/921另用不同帽。
