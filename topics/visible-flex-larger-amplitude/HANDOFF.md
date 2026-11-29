@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29 09:08:31 UTC实际git pull --rebase至`3f3133546882da5d03dace9cb99b387d51f355e6`，立即核根/本题README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变不重读。本次结论CLI普通push，NFF即实际pull --rebase/保真runner行/检查新规并循环到推成。本次执行环境重置导致105末态推送会话取消，核远端未刊；新隔离partial clone恢复真实pull。此前06:16/06:58/06:59/07:09断连恢复与API整合史在log，不冒实际pull。至少每小时实际pull，新规只读差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-29 09:54:33 UTC在真实main 6eb77fd71d6f75a1e50d084c0896f911eb0b94fb核双README未变；执行环境自09:12 UTC不可用，本次按根§8仅用小文本集成作普通非强制fast-forward（expected main父提交），不是git pull。最后实际CLI pull 2026-11-29 09:08:31 UTC 至3f3133546882da5d03dace9cb99b387d51f355e6，双README 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec。恢复终端即实际pull --rebase并查差异；NFF不得冒rebase。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 

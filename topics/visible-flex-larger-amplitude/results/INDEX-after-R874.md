@@ -271,3 +271,5 @@
 ## R928 — 真整肩的法向像次数障碍
 
 [完整证明](R928-the-Gauss-map-of-a-whole-nonpositively-curved-shoulder-excludes-the-prescribed-retreated-cap.md)，11110B/Git6d53fca9eec586e06dcccaafce1151e6c8ce6c6d。完整原上肩K≤0、总绝对Gauss面积2β=2.44。实际新cap曲normal在有严格负K的rim足处逸出原球扇；全真实四边的normal同伦只落两个固定大圆及两刚端弧。C¹ normal的正则值所有前像同负号，与真实粘合闭球面积零/degree零冲突，连孤立正相精确浸入也排除。未建立1e−6容差障碍；不排更换真实初g/端边。114仍完整prepared，无run/job/PID，局部正向与R926 Codazzi结论各自保留。
+
+- [44份交付索引的无损JSON格式维护](../notes/2026-11-29-lossless-delivery-index-format.json)：仅删字符串外空白，原数值字面量、字串、顺序、所有完整来源身份保留；净余量依整树记录。原请求/源/参数/报告/证明均未改，无科学执行。

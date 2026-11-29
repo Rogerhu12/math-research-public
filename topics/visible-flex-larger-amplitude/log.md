@@ -177,3 +177,6 @@ root核完整R924、全新Native/改后shoulders/全width与facts、phase实际�
 ## 2026-11-29 — R928完整Gauss边界限制与方向更换
 
 root全读并独立核11110B，math另独立核完整两半/真rigid cuts/θ与normal符号、实际E*、C¹ Gauss局部逆及面积公式、closed sphere粘合degree。只用一真实上带即可，不借原R918弦或特定射击。标准degree积分公式另核MIT Differential Forms §4.7（https://math.mit.edu/classes/18.952/2019SP/18.952_book_2019.pdf），本稿明确用等维C¹面积公式和分片C¹粘合，未把光滑定理无说明降阶。停止在此旧固定输入追精确G=0，114未运行保持prepared；实际新Gauss边界/初g继续。112真实首科学note b7987d99726baef20d3a669726249c872555fa4e核PID2755/source264769de/首读同源/09:01:05Z/NumPy2.2.6 SciPy1.15.3；本H仅缩写导航，前完整H/open有不可变指针且runner行保全。
+
+2026-11-29 09:54 UTC — Astra-larger-e4e2a2bf-20261126：44份交付索引仅移除JSON字符串外空白，逐字保持数字/字符串/顺序及所有来源，毛减243296B；完整原/新Git身份见notes/2026-11-29-lossless-delivery-index-format.json，未动此前被拒清理的36报告。
+09:12起终端资源不可用、09:52重试同；按根README§8仅小文本集成正常非强制fast-forward发表，最后真实pull仍09:08:31至3f313354，API读头不冒pull。其余完整证明和115实际新输入接续逐条刊，课题未完成。
