@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-W-full20-actual-3195-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-unit1111-L0-closed-3200-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4孤立零单点单位余211/1⁴。unit211零/相等相反/P0零/零mean已闭，现p1、q≠0,±1、u≠0,1、P0≠0。unit1⁴十原三角、原(2,3)交集/有理五次与整HKy0排除保；新[完整平移奇异L0谱/投影](results/R150-appendix-essential-four-unit-four-reduced-points-translation-singular-spectrum-and-quadric-projection.md)：d=2F1，原mean/N给χD0=t³+2Ft²+8m³/3，F,m≠0、detG=−16Fm³/(3∏ai)、rankN4及显式两逆，保discriminant0。共同顶点投影基除子b≤2全部保，像双有理degree5−b；光滑Q上b0为(2,3)余line，b1为(1,3)/(2,2)余(2,0)/(1,1)，b2为(1,2)余(2,1)，保残余非约化。全部L0情形与L≠0仍须原H/highest同时排除。
+1. rankH4孤立零单点单位余211/1⁴。unit211零/相等相反/P0零/零mean已闭，现p1、q≠0,±1、u≠0,1、P0≠0。unit1⁴十原三角、原(2,3)交集/有理五次保。新[整个L0参数图已排](results/R150-appendix-essential-four-unit-four-reduced-points-entire-translation-singular-quadric-exclusion.md)：假d=2F1，先得F,m≠0/原谱逆；C=G^−1−aaᵗ/(2F)对称零对角/行和零/rank3，其实际逆修正结合diagG0迫a_i¼。原mean/N/P再给Ui³=8m³且ΣUi/(2m)=2，四cube-root计数矛盾。此前L0的全部重根、b0/1/2基除子和残余分类因此无complete-critical点。现M=H−yyᵗ/4满足MKy≠0，N在平移点p光滑；余非零L参数图、物理曲线的L(Z)=0截面/可能p基点与完整H/highest继续，未排整个1⁴。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
