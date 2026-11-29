@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 65db30d8fd804d926197ef345e83157ef7bbed00（2026-11-29 11:41:52 UTC，Actions run46258509569实际pull --rebase成功，两README无差异）。记录：notes/root-terminal-pulls-8542/46258509569-1.json。
-- 私库QUEUE本会话进行中已复核；2026-11-29 09:29:47 UTC真实pull，根规矩无变、状态相符；私有回执不公开。
-- **执行环境：** 本地10:09断，public Actions实pull/rebase/push接续，无数学重跑。私库实pull09:29；只读Actions两次无runner，小时pull阻塞，10:43 API核规则/状态符但不充pull。题10:43核154164049B无超限[回执](notes/2026-11-29-topic-metadata-size-1043-8542.json)，11:43前核。
+- **最近实际 pull / 已读规则提交：** a08f37c952ab32ff124f93204565ac1e95cb98c6（2026-11-29 11:46:59 UTC，Actions run46258923731实际pull --rebase成功，两README无差异）。记录：notes/root-terminal-pulls-8542/46258923731-1.json。
+- 私库QUEUE本会话进行中；2026-11-29 11:45:49 UTC恢复部分检出后真实pull，根规矩无变、状态相符；私有回执不公开。
+- **执行环境：** 本地11:41恢复，私库11:45真实pull已补；public Actions持续实pull/rebase/push，无数学重跑。前私库runner失败/小时阻塞保历史。题11:42:52核155043525B无超限[回执](notes/2026-11-29-topic-metadata-size-1143-8542.json)，12:42前核。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-one-four-A-positions-3420-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-zero-degree-two-S2-unit-3425-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5仅Cat3/dimW4/y∉W；rankH3闭，rankH4余211/1⁴。degree2旧单位/真平面四次、degree3/4保档。新[两三次头/剩余二次](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-individual-cubic-heads-and-residual-quadratic-divisor.md)：CC/CD直接付wC,wD，D=ℓw³D2避五点，原真首一二次内R³+πδV³/2=0；V0交每几何纤维至多一约化点、像[1:1:1:1]，未排该面/付norm。续原全条件。
+- 外均值5仅Cat3/dimW4/y∉W；rankH3闭，rankH4余211/1⁴。degree2旧单位/真四次/剩余二次、degree3/4保档。新[S2=δT+2αunit](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-delta-T-plus-two-a-square-exclusion.md)：四mean精确Q−C给互素CRT，真CC/CD一支104、另支O3/E4保头QQ互素；全厚度/未知零头保。续完整Ci/H/P及degree3-m≠0。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭

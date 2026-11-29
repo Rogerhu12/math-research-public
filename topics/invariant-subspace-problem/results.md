@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜degree2新头S2=δT+2α为原单位。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-delta-T-plus-two-a-square-exclusion.md)：四原mean的准确Q−C在条件面分成两个互素因子；真外围CC/CD分别给常数104与保头互素O3/E4。全部代入和差商有原标签，CRT保厚度，不倒未付头。
+
 - **2026-11-29｜unit211光滑(1,4)真实五次像排A0/∞。** [完整证明](results/R150-appendix-unit211-smooth-one-four-type-excludes-zero-infinity-double-activity.md)：真Segre四截面的两独立五次式，其gcd只能≤2或4；固定K的原value/jet两式在0/∞准确gcd3。无需A分歧，几何型范围明确，不付未经构造的总族普通单位。
 
 - **2026-11-29｜unit211特殊Z与活动简单根的指定节点配对排除。** [完整证明](results/R150-appendix-unit211-Z-zero-infinity-active-simple-root-node-pair-exclusion.md)：真实T-polar与完成节点环迫T分歧；两组原A二jet给二次/三次QQ互素证书，保关联图厚度及∞降头。只排pa2下node(Z,T)，别处node/cusp与(1,4)保留。
