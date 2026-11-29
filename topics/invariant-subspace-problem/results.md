@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **新纯证明／更正原mean支付整个n0内部均值f** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-internal-mean-unit-from-corrected-kappa-branch.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-internal-mean-unit-from-corrected-kappa-branch.md)：κ0中真Ψ(r0)=−2t(3t+4)(4t+3)=−2G(3−R)，普通差商rQr−Ψ=2G(3−R)给r/λ单位；再准确1=Aκ+Bλ+I及κ(λ+1)∈I回1=λ(B−Aκ)+I，付整个n0的f。旧μ0f0范围不同，0数学执行；同步两正文与完整E0/E1不变更正附录，旧首失败不改。
+
 - **实际失败及数学更正／κ0首试原mean断言与漏掉2bh²** — [2026-11-29-nzero-kappa-zero-Phi-Euler-first-failure-and-missing-mean-term-8542.md](notes/2026-11-29-nzero-kappa-zero-Phi-Euler-first-failure-and-missing-mean-term-8542.md)：run46309587311/job141492732439，0.314631309秒/1/RSS40260，stdout仅START；源401行Phi=6HGsEraw2断言失败，全14/Sylvester/投影未返。真行和−2d²逐项推得E2旧+2bh²，Phi旧末−9RHst²抵消；低真Ψ=6HsE2，两个旧正文已标明确撤回通用错误式，旧源保，E0/E1/R0/c1不受漏项。
 
 - **纯证明／等块内边分量两个同块邻值差原单位** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-equal-internal-edges-same-block-neighbor-difference-units.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-equal-internal-edges-same-block-neighbor-difference-units.md)：完整真P/N两斜率F/G，2δE0=(η+3)G−(1+2Av)F、δEA及EB全普通误差；显式R=8AB(η+1)δ³，AvR−8ABδ³E0=8ABδ³；通过原C_A−C_B/H_A−H_B及原trace回UA−UB，交换付UC−UD，只U0，无新头逆、跨块不外推，0数学执行。

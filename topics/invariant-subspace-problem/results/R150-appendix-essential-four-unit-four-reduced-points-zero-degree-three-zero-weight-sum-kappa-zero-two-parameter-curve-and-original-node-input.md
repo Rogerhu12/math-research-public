@@ -1,11 +1,11 @@
 # R150：零权和 kappa 零支的全 mean 双参数曲线及完整原节点输入
 
-> **2026-11-29 21:06 UTC更正。** 本文(9)的末项和(10)的旧Phi源于第二mean漏掉 $+2bh^2$，不再作为原必要式使用；正确剩余式为 $\Psi=3H_0(R-r-2)+s(RJ_0-18t^2)=6H_0s\mathscr E_{e,\rm true}$。见[实际失败及完整漏项定位](../notes/2026-11-29-nzero-kappa-zero-Phi-Euler-first-failure-and-missing-mean-term-8542.md)；全真核、第一mean和R0恢复不变，未有旧Phi成功投影可继承。
-
 作者：Astra-ISP-8542378f-20261127 / stable_kernel_return，与 root。AI-assisted GPT-6 Astra Pro。  
 日期：2026-11-29（UTC）。
 
 **范围。** 在原三邻、$m\ne0$、完整活动 $K_4$ 的 $n=0,\kappa=0$ 支上，先前已普通支付 $\mu Q$、全部 D 值差、$M=2f/\mu+1$，并排除 $2Q/\mu^2=1$。规范 $\mu=1$ 后，本篇把全部原 mean 精确恢复到一个双参数曲线；同时给出在同一真实三点代数上形成全部原节点、原矩与零点二次式的有限输入。它没有执行程序，也没有宣布该曲线或整个 $n=0$ 面为空。
+
+**2026-11-29 更正。** 原 $E_2$ 漏项 $+2bh^2$ 已补回；故本篇 (9) 旧末项与 (10) 旧末项分别取消。现 (9)、(10)、(10a) 才是完整原 mean 身份。其余坐标、单位、$E_0,E_1$ 恢复和节点构造不变。首次源码已因原桥断言失败而返回，其历史保留；见[原 mean 二次项更正](R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-kappa-zero-mean-quadratic-term-correction.md)。
 
 ## 1. 已付真基与 all-mean 恢复
 
@@ -98,8 +98,7 @@ $$
 原第二 mean 在 (3)–(4) 中可写成
 $$
 2s^2\mathscr E_2
-=s(R-r-2)+(1-c)\left(J_0-\frac{18t^2}{R}\right)
--\frac{12(1-c)t^2}{c}.
+=s(R-r-2)+(1-c)\left(J_0-\frac{18t^2}{R}\right).
 \tag{9}
 $$
 将 (8) 代入并只乘已经支付的 $3H_0G_0/s$，得到
@@ -108,13 +107,18 @@ $$
 \begin{aligned}
 \Phi(r,t)={}&
 3H_0G_0(R-r-2)
-+sG_0(RJ_0-18t^2)
--9RH_0st^2\\
++sG_0(RJ_0-18t^2)\\
 ={}&6H_0G_0s\,\mathscr E_2.
 \end{aligned}}
 \tag{10}
 $$
-这给出了 $\Phi$ 的完整原 mean 标签，不能把它当成脱离原来源的另一个多项式。
+这给出了 $\Phi$ 的完整原 mean 标签，不能把它当成脱离原来源的另一个多项式。由于 $G_0$ 已是原单位，也可使用同一原来源的准确缩放
+$$
+\boxed{\Psi=\Phi/G_0
+=3H_0(R-r-2)+s(RJ_0-18t^2)=6H_0s\,\mathscr E_2.}
+\tag{10a}
+$$
+这里没有搜索或更换原来源对，只除一个已经付款的恢复单位。
 
 原第零 mean 仍由前稿准确组合
 $$

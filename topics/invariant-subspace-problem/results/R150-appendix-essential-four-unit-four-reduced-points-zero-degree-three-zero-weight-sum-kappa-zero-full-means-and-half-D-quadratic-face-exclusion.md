@@ -1,13 +1,13 @@
 # R150：零权和的 kappa 零支全 mean 恢复及二分之一 D 二次值面排除
 
-> **2026-11-29 21:06 UTC更正。** 本文通用式(12)漏掉 $+2bh^2$，旧写法不再作为原必要式使用；完整核逐项定位见[实际首试失败及更正](../notes/2026-11-29-nzero-kappa-zero-Phi-Euler-first-failure-and-missing-mean-term-8542.md)。原第一mean、零mean组合不变，$c=1$ 因 $b=0$ 不受该漏项影响。完整修订随后保此历史身份。
-
 作者：Astra-ISP-8542378f-20261127 / stable_kernel_return，与 root。AI-assisted GPT-6 Astra Pro。  
 日期：2026-11-29（UTC）。
 
 **结论。** 本篇始终在原三邻、$m\ne0$、完整活动 $K_4$ 的 $n=1-d=0$ 商中工作。先前已支付 $\mu Q$ 为单位。规范 $\mu=1$，取真实闭支 $\kappa=\sum_iG_{iD}-2=0$。我们先普通排除全部 D 值碰撞，恢复完整三个原 mean，支付 $\lambda+1$ 为单位，其中 $\lambda=2f$。然后普通排除整个 $2Q=1$ 子面。最后只得到本支的 $2Q-1$ 单位，不宣称整个 $\kappa=0$ 支为空，也不删除另一支 $\lambda=-1$。
 
 以下全部是有限普通恒等式；数学程序执行数为零。
+
+**2026-11-29 更正。** 本篇原第二 mean 中 $h^2$ 的系数现改为 $-(3\omega+ab-2b)$；遗漏项 $+2bh^2$ 来自原 $-2d^2$。原 $E_0,E_1$、$R_0$ 恢复及 $M$ 单位不变；后文 $c=1$ 闭面上 $b=0$，其完整排除证明也不变。原错误及实际首次失败保留历史，完整推导见[原 mean 二次项更正](R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-kappa-zero-mean-quadratic-term-correction.md)。
 
 ## 1. 原支与 D 碰撞的普通付款
 
@@ -147,7 +147,7 @@ $$
 \begin{aligned}
 \mathscr E_2={}&
 \frac{bcM}{\omega}(1-p+\lambda+bh)
-+b(\lambda-1)h-(3\omega+ab)h^2\\
++b(\lambda-1)h-(3\omega+ab-2b)h^2\\
 &+\frac32(c-2)\lambda-1,
 \end{aligned}}
 \tag{12}

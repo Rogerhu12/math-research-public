@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-kappa-mean-correction-3831-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-nzero-f-unit-3832-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；单半/211pa2特殊Z闭，2+2 U0同块Ui差等原单位已付。[三邻κ0首试实际失败/更正](notes/2026-11-29-nzero-kappa-zero-Phi-Euler-first-failure-and-missing-mean-term-8542.md)：0.314631309秒/1，仅START；完整真E2比旧式多2bh²，旧Φ不再用，真Ψ=3H0(R−r−2)+s(RJ0−18t²)=6H0sE2。E0/E1/R0及c1闭支不变；全14来源/投影未返，修订后尝试2另记；λ=−μ/U J继续。
+1. rankH4余211/1⁴；单半/211pa2特殊Z闭、2+2 U0同块Ui差已付。[整个n0的f单位](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-internal-mean-unit-from-corrected-kappa-branch.md)：正确Ψ+2G(3−R)=rQr完整ordinary，κ0先付r/λ；再由κ(λ+1)原关系把1∈(I,κ,λ)回1∈(I,λ)，全n0付f，条件其余单位不外推。κ0E2+2bh²全文已更正、首次失败保；全14/Psi-Euler尝试2准备，λ=−μ与U J继续。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
