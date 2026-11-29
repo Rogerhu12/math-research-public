@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-zero-leaf-active-triangle-3230-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-zero-leaf-unique-half-3235-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4孤立零单点单位余211/1⁴。211零/相等相反/P0零/零mean已闭，现p1、q≠0,±1、u≠0,1、P0≠0。1⁴十原三角/(2,3)/L0整闭、MKy≠0、四active度≥2/图连通保。新[零点叶迫活跃三角](results/R150-appendix-essential-four-unit-four-reduced-points-zero-leaf-forces-active-triangle.md)：aA=½，余三点恰原极式的全部简单剩余根。若缺边，原节点grad迫中点权½、余权b/−b及x≠y；最高真实极式整除迫差极式三零于w。完整各向同性三点分类给两不可约三次族，所需二重根被显示泛函全部排除，保scales/half/∞。故剩余zero-leaf的余三点全配对非零、全Gram秩5、C6(s)≠0；s=−1/剩余∞仍保。继续此三角支、其它连通图及L≠0的几何零截面，全部原梯度仍须付。
+1. rankH4孤立零单点余211/1⁴。211零/相等相反/P0零/零mean已闭，现p1、q≠0,±1、u≠0,1、P0≠0。1⁴原三角/(2,3)/L0全闭、MKy≠0、active度≥2/图连通保。零叶邻权½，余三点恰原极式全部简单剩余根，缺边路径已由全P±极式笔排除，故全三角/Gram秩5/C6(s)≠0。新[唯一半权](results/R150-appendix-essential-four-unit-four-reduced-points-zero-leaf-unique-half-weight.md)：另有半权时余权b/−b，原mean付b±½并给两平方值；四原节点grad迫b²5/4，第五条迫25/16，矛盾。故另三权皆非½，保所有邻边零、scales、s=−1/剩余∞。续zero-leaf triangle及其它连通图、L≠0几何零截面，全部原梯度仍须付。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

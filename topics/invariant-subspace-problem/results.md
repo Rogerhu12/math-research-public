@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜unit1⁴零点叶仅其邻点具有半权。** [完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-leaf-unique-half-weight.md)：假定第二half，原mean的准确omit平方值先付b±½，再由四独立原节点grad迫b²=5/4；第五条迫b²=25/16，矛盾。保所有邻边/差值零、两权±½及∞至其实际排除处；故另三活跃点的β均非零，剩余零叶三角仍开。
+
 - **2026-11-29｜unit1⁴零点叶的全部缺边路径排除。** [完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-leaf-forces-active-triangle.md)：零点邻权½；若余三点缺边，原节点梯度迫第二half及相反两权，真实最高极式整除与完整各向同性三点分类导向两个三次笔。显示泛函对全部共轭根排除所需二重根，故余三点必须成三角、全Gram秩5，零点避开完整C6六根。保全部权/scales/∞；剩余zero-leaf triangle仍开。
 
 - **2026-11-29｜unit211孤立零点的真实六基、八原jet及九系数余模型。** [完整纯证明](results/R150-appendix-unit211-isolated-zero-physical-six-frame-eight-gradient-jets-and-nine-coefficient-model.md)：原u′(Z)补成非退化六基，全部21Gram和固定K来源保留；五P/三N Taylor系数给普通原梯度标签，准确替换17商低8块，完整J=J8+余9系数。全部高jet由固定u5的首一插值决定，保dZ零和∞，未把j自由化或宣称独立/判空。
