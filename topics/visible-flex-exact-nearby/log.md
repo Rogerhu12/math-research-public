@@ -259,3 +259,7 @@ results.md的R150前完整索引移至同层results-before-R150.md，保持<100K
 2026-11-29 13:08:58 UTC — **R150-FARLOW**
 
 在真实余128径向场范数U=body L²+cut even+outer even上，诱生选定height<2^-31223170 U，额外低ordinary体<2^-31223166 U、真physical Robin<2^-31223186 U；原weighted高根/独立root mean/65:96自由odd全列保。未付的非far反馈不能由此极小数替代。 同原源/角/mean/δ*全保，严格只消已经证明的完整正high/mean/far块；其余全物理低/负与非线性族仍未完成。
+
+2026-11-29 13:13:28 UTC — **R150-NPENVELOPE-ENTRY**
+
+首次消费原NP四740×193精确dyadic septic，在原739全径窗求raw moving角七sup/五积与两段完整积分；只还原已签载体、不重算旧norm/残差。science SHA70f8569bc38eb9ef02a203aa9f29f17dc73b22a39965d79d7086c01f6bb7b406，输出全行与SHA仅日志，实际数值待收。 完整Bernstein公式、原basis/mean/角与积分单位见入口note，八个单项式只验新构造，无旧科学重跑。H/open压缩前全文固定到7aeb0fcc8571c69971800b43b70519fbf9fcee99，open第1–8节逐字不变。

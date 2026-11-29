@@ -1,0 +1,53 @@
+name: Whole physical Hermite envelopes of the frozen strict parameter trial
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/visible-exact-r150-nonlinear-nu-trial-envelopes.yml"
+permissions:
+  contents: read
+concurrency:
+  group: visible-exact-r150-nonlinear-nu-trial-envelopes
+  cancel-in-progress: false
+jobs:
+  envelopes:
+    if: github.repository == 'Rogerhu12/math-research-public' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      NUMEXPR_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /.github/workflows/visible-exact-r150-nonlinear-nu-trial-envelopes.yml
+            /topics/visible-flex-exact-nearby/notes/2026-11-27-strict-nu-phase-complete-inputs.json
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_nonlinear_finite_nu_trial_envelopes.py
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_nonlinear_finite_nu_trial_envelopes_ci.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.14'
+      - name: Install pinned original carrier runtime
+        run: python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 python-flint==0.9.0
+      - name: Bound all original septics and publish full scalar rows in the log
+        shell: bash
+        run: |
+          set -uo pipefail
+          script=topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_nonlinear_finite_nu_trial_envelopes_ci.py
+          log="$RUNNER_TEMP/r150-finite-nu-complete.log"
+          printf '%s  %s\n' 897d7d347dc9e4c9a449b79e946df5c0bff734d0f703eb5e48a848f0460e5938 "$script" | sha256sum --check || exit 1
+          python -u "$script" 2>&1 | tee "$log"
+          status=("${PIPESTATUS[@]}")
+          sha256sum "$log" || exit 1
+          if (( status[1] != 0 )); then exit "${status[1]}"; fi
+          exit "${status[0]}"

@@ -156,22 +156,14 @@ ASQ28：真实C⁻¹ZB与T_F⁻¹按原序，927自然列只在输出取权；�
 
 ## 9. 2026-11-29 当前实际接续
 
-维护会话Astra-exact-e6d12941-20261129；QUEUE已认领。第1–8节逐字保留。[压缩前本节全文](https://github.com/Rogerhu12/math-research-public/blob/471f254a6b5a992ff8697eabceb632ee7b3d2588/topics/visible-flex-exact-nearby/open.md)保全部递归历史、原球/域/mean/ports/失败/unknown；各完整证明及实际源/运行/SHA见results.md和HANDOFF，旧成功禁止重算。
+维护会话Astra-exact-e6d12941-20261129；QUEUE已认领。第1–8节逐字保留。[本次压缩前完整open](https://github.com/Rogerhu12/math-research-public/blob/7aeb0fcc8571c69971800b43b70519fbf9fcee99/topics/visible-flex-exact-nearby/open.md)保所有新scope及递归旧原球/域/mean/ports/失败/unknown。每条完整证明、源/运行/SHA见results.md/HANDOFF，旧成功禁止重算。
 
-TC46254962745/1已真实合并7724/7724及原96列三目标；仅原768缺格新算，SC/CFC真positive58/224/32链仍缺。NRHF已付同选Newton body/腰及.402/J高右端；负无限反馈仍待。ASQ25-FIX46259882161/1、ASQ28首次原序927×4192/两新高natural源、GAUGE n≤64和MATRIX全body signed有限/无限high/独立mean入口待实际；任何数值门不预授。
+TC46254962745/1真合并7724/7724和原96列三目标已完整，SC/CFC真positive58/224/32链仍待。H65/MEANACT/H65MEAN及FARHIGH/FARLOW已实消正high≥65、独立mean、整个选定非mean远高度，全部回低体/Robin/三根观察保原单位；余真实128径向Schur。POSWORLD原cP/cH仅在该已解块消元下保持，负waist仍待。ROOTALL/COLLARINV/C129全同解根→body传递保所有高与mean。
 
-H65/MEANACT/H65MEAN给actual全正侧≥65与独立mean真混合逆，返回<.003988，余128非mean径向Schur。ROOTALL/COLLARINV/C129保完整同解high/mean/端口，真129根→body距I<.005483。NTRACE全负核raw<5.5e−5；NCOLLAR同真实腰族到整个正root collar，raw<8e−5、对同129线性解差<1.5e−9。ROOTGRAPH的实际反射mean/标架/位置period与FROOT真根→腰存在均保各原小球；外body/cap条件及实测纠正仍待。
+NTRACE真实全负核raw<5.5e−5；NCOLLAR同腰族到整个positive root collar、raw<8e−5、同129真线性解差<1.5e−9。ROOTGRAPH真实mean/frame/位置period和FROOT两shape→腰各保原小球；外body/cap未匹配。NPTRUE真实固定外核平均缺陷<1.94e−7、正ν导数>.0317，仅一点导数不授有限根/腰。MCAP/MSRC/PFIELD及全部旧tail/metric/cap D²、receiver/源/mean/phase继续，trial残差不删。
 
-MCAP/MSRC/PFIELD等全部原tail/metric/cap D²、receiver、强源/mean/phase和已有符号pivot继续有效，trial残差不删。新RULED精确固定metric/held/reach已证，但仅annulus两边界；LAURENT与有限angular-II旋转球面刚性不算闭族。
+ASQ25-FIX46259882161/1、ASQ28原序927×4192与两新高源、GAUGE≤64和MATRIX全body signed有限/无限high/mean首算等待actual；数值门不预授。RULED显式幅/固定grip/reach已证但两边界；MIXEDRIMS已同metric过两口到moving正K小片，仍须闭合。Hu/R739旧小幅与有限ansatz刚性不重做。
 
-必须继续同态全core、负无限与正有限Schur、ν/height/phase/normalizer/第四Robin/腰、原CℱB及PH⁻¹PKQ/PU/Pg/Pf原序；真实qν−Z≤.005、同态H1/fullmean/residual0、全C0与γA0/H8193、完整tame/可求和迭代尚未一起付。所有B/C/Cmean、period/holonomy/单world/两regular caps闭合后才最后一次冻结ν*/Γ*/η/metric，达README全部定量条件；此前不停。
+全负无限反馈、原CℱB/PH⁻¹原序、ν/height/phase/normalizer/第四Robin/腰、真实qν−Z≤.005、同态H1/fullmean/residual0、全C0/γA0/H8193、完整tame/可求和迭代和全部B/C/Cmean、period/holonomy/单world/双regular cap及最后一次冻结仍必须实际完成，遵README且不停。
 
-**R150-NPTRUE**：固定真实外核及root collar，在真正负解上取原ν方向；完整off-conjugacy两腿/终端Jacobian/独立mean保，平均缺陷<1.94e−7、真导数.0317<O′(0)<.0458。仅一点导数，未授有限κ根、腰补偿或最终族。
-
-**R150-MIXEDRIMS**：新RULED真实annulus两口均保同一度量、完整位置/标架/二形Cauchy迹与周向period，可经同一变型metric延拓到真正随t变的正曲率小片；解析中心与严格负buffer唯一性粘接。仍有两人工边界，闭合与新边界reach未付。
-
-**R150-FARHIGH**：同实际Qb、保独立mean与全physical角，已付正high≥65/mean再实消整个选定非mean远高度函数；单位高度的真实cut全even迹<26，返回<2^-31223190、逆≤1+2^-31223189。余128径向场、其真实Robin/负核/world/span和非线性同态门仍须解。
-
-**R150-POSWORLD**：同一selected Qb/SCAP/单一world下，strictν与共同竖平移在已解正high65/mean/far块的直接列恰零。故先实消此块保原cP∈(.038736784,.038768096)、cH∈(-.02547,-.02513)与三角pivot；一般P_X/H_X、非mean相位、第四Robin和负waist仍保。
-
-**R150-FARLOW**：在真实余128径向场范数U=body L²+cut even+outer even上，诱生选定height<2^-31223170 U，额外低ordinary体<2^-31223166 U、真physical Robin<2^-31223186 U；原weighted高根/独立root mean/65:96自由odd全列保。未付的非far反馈不能由此极小数替代。
+**R150-NPENVELOPE-ENTRY**：首次消费原NP四740×193精确dyadic septic，在原739全径窗求raw moving角七sup/五积与两段完整积分；只还原已签载体、不重算旧norm/残差。science SHA70f8569bc38eb9ef02a203aa9f29f17dc73b22a39965d79d7086c01f6bb7b406，输出全行与SHA仅日志，实际数值待收。
