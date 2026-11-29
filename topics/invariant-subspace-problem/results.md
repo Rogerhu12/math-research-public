@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜已证明：四邻两类可约权族的线因子值为单位，并排除自极四阶及以上接触整面。** [两可约权族的原双向邻值和接触限制](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-two-reducible-weight-families-original-neighbor-quadratics-and-contact-bound.md)：显示gradient/Ew普通常数给(L(U),Q(U))=1，原五次六系数/列左逆再付L(U)。两等权对及两半权分别得完整首一h²模型、误差乘子与四原unit像；仅呈示节点邻值部分。原最高式经monic5真free环境取消物理参数，得F5|R3³与Q10=−x⁶B4/c；≥4接触上R1³=0与原系数单位理想的五次展开返1。保二/三阶、全部根/∞/厚度、其余原mean/H/C和秩；无数学执行。
+
 - **2026-11-29｜已证明：三邻非零矩AB零边轨道的共同邻点c=1/2整面为空。** [四条原mean直接排除](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-AB-zero-common-neighbor-half-weight-exclusion.md)：全原二阶矩身份8Q2=τE先完整推导；c半权时EC=2d(L−Rμs)、ED=−2RQ−2Rμs+L，且Q2=EC/4−dRQ/2。旧d/R/s/t单位给Q/μ的显示原组合，最终1=(2/R)[(1+(1−2μ)/t)μ+2Q/t]返全厚度常数。不是AD0轨道、不需未知节点导数逆；c−1/2现付，c1/其余AB0未闭，无数学执行。
 
 - **2026-11-29｜已证明：整个AD零边图的原二阶矩单位及第四均值精确尺度恢复。** [AD0原ED与全部行和](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-AD-zero-second-moment-units-and-last-mean-scale-recovery.md)：t=1由真D二次和ED返−2eb²；完整矩身份付Q及p2−μ²，原P/B身份再付b+c、b+c−1。未删项ED因式2Q[−R(1−t)+2e(aα(1−t)+c)]支付新分母并唯一恢复e；ax=R/2−cu、ay=t(R/2+bu)、F=μ/2与全部原行和准确成立。μ和x/y不取逆，其余原mean/节点/物理保，不是整AD0空性；无数学执行。
