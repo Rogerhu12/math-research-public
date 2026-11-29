@@ -124,7 +124,22 @@ def refine(proj,stage,x,steps,top,work):
     gsha=[design.arrsha(g) for g in target]
     L=proj.D[3]
     with_gamma=os.environ.get("ASTRA_FIXED_PROPAGATION_GAMMA","0")=="1"
-    cols=[atom_tables(stage.ports,m,L,design.base,with_gamma) for m in models]
+    style=os.environ.get("ASTRA_FIXED_PROPAGATION_STYLE","inlet")
+    if style not in ("inlet","normal","combined"):raise ValueError("Unknown physical correction family")
+    normal=None
+    if style!="inlet":
+        module=proj.module("3f95_short_arc_normal_metric_atoms")
+        normal=module.Atoms(proj,stage,x,work,
+             spans=int(os.environ.get("ASTRA_FIXED_NORMAL_SPANS","36")),
+             n=int(os.environ.get("ASTRA_FIXED_NORMAL_N","512")))
+        proj.emit("fixed_actual_normal_bank",packet=normal.archive,source=normal.source,
+                  high_harmonic_amplitudes=normal.amplitudes,first_new_harmonic=stage.space[1]+1)
+    cols=[]
+    for m in models:
+        radial=atom_tables(stage.ports,m,L,design.base,with_gamma) if style!="normal" else None
+        physical=normal.tables(m,design.base) if normal is not None else None
+        cols.append(radial if physical is None else physical if radial is None else
+                    [np.concatenate((a,b),axis=-1) for a,b in zip(radial,physical)])
     source=proj.arc.hashfile(Path(__file__))
     atom=np.zeros(cols[0][0].shape[-1]);x=x.copy()
     obs=[design.observe(m,x,g,stage.cap) for m,g in zip(models,target)]
@@ -134,11 +149,13 @@ def refine(proj,stage,x,steps,top,work):
               true_donor=stage.ports.payload_sha,space=stage.space,fixture=self_test(design.base))
     def record(step,y,weights,ob,action,extra):
         packet=design.save_field(work,"field-%03d"%step,x=y,propagation=weights,
-            space=stage.space,rates=np.asarray(SPECS),gamma_windows=np.asarray(GAMMA_WAVES if with_gamma else []),
+            space=stage.space,rates=np.asarray(SPECS if style!="normal" else []),
+            gamma_windows=np.asarray(GAMMA_WAVES if with_gamma and style!="normal" else []),
+            physical_bank=style,normal_archive=normal.archive if normal is not None else "",
             target_sha=tid,physical=proj.D,
             train_metric=gsha[0],common_metric=gsha[1],donor=stage.ports.payload_sha,
             incoming=getattr(stage.ports,"incoming_cut",float(stage.ports.analytic["s"][-1])),
-            rotation=float(getattr(stage.ports.raw,"delta",0.)),representation=DEFINITION,
+            rotation=float(getattr(stage.ports.raw,"delta",0.)),representation=DEFINITION if style=="inlet" else "actual-bridge-physical-correction-bank-v1",
             native_base=hasattr(stage.ports,"sigma"),source_sha=source)
         row=dict(step=step,field_sha=packet["sha"],target_sha=tid,common_target_sha=gsha[1],
             training=proj.compact(ob[0]),common=proj.compact(ob[1]),coefficients=weights.tolist(),
