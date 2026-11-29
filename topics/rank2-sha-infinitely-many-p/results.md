@@ -271,3 +271,7 @@
 ### R1076§21：真实射线的负parity与完整Gauss互反
 
 原π/barπ模68及规范theta相位给全偶块真实H_p=−parity；所有有限乘法Fourier保完整Gauss、相位、对面分数赋值。 [同编号全文](results/R1076-original-negative-two-global-traces-and-denominators.md)。
+
+### R1076§22：原负二真零与固定双原函数的完整核迹
+
+实际p分布及已知正四矩锁定负parity；I₀真零等价所有原π核上的双原函数完整迹为零。原函数只是解析对象，尚未证明其该迹代数。 [同编号全文](results/R1076-original-negative-two-global-traces-and-denominators.md)。
