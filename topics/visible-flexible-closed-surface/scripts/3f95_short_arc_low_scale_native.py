@@ -41,13 +41,15 @@ def jetrank(left,right,scale,height_bounds):
     return score,height,terms
 
 
-def candidate_pairs(family,cap,upper_scale,source_count,entrance_count,keep):
+def candidate_pairs(family,cap,upper_scale,source_count,entrance_count,keep,length_range=None):
     s0_values=np.linspace(family.lo,family.end,source_count)
     scales=np.unique(np.linspace(cap["lambda"][0],min(upper_scale,cap["lambda"][1]),5))
     if upper_scale<cap["lambda"][0]:
         raise ValueError("Requested scale lies below the certified cap box")
     ends=cap["cut_by_restriction"] if hasattr(family.original.raw.src,"common_cut_target") else cap["cut_interval"]
-    starts=np.linspace(max(.15,ends[0]-.74/scales[0]),ends[1]-.25/scales[-1],entrance_count)
+    # Keep the historical sampling when no extended physical window was requested.
+    first_length,last_length=(.25,.74) if length_range is None else length_range
+    starts=np.linspace(max(.15,ends[0]-last_length/scales[0]),ends[1]-first_length/scales[-1],entrance_count)
     u=(np.arange(65)+.5)*np.pi/(3*65)
     pools={}
     for phase in (0,1):
@@ -127,6 +129,8 @@ def main():
         p.add_argument("--"+k,type=Path,required=True)
     p.add_argument("--endpoint-report",type=Path);p.add_argument("--endpoint-cache",type=Path)
     p.add_argument("--parent-report",type=Path);p.add_argument("--parent-cache",type=Path)
+    p.add_argument("--length-range",nargs=2,type=float,metavar=("MIN","MAX"),
+                   help="Screen every admissible native interval in this physical length window")
     p.add_argument("--max-scale",type=float,default=.90)
     p.add_argument("--source-count",type=int,default=11)
     p.add_argument("--entrance-count",type=int,default=33)
@@ -139,20 +143,26 @@ def main():
     if (min(a.source_count,a.entrance_count)<3 or min(a.fine_candidates,a.keep_per_scale)<1 or a.solve<0
             or bool(a.endpoint_cache)!=bool(a.endpoint_report)):
         raise ValueError("Invalid physical screen limits")
+    if a.length_range is not None and not (0<a.length_range[0]<a.length_range[1]):
+        raise ValueError("Invalid physical length window")
     a.out.mkdir(parents=True,exist_ok=False)
     box,_=native.receiver.cap_budget(a.cap_box,a.early)
     family=native.inc.IncomingCuts(a.manifest,a.data)
     if a.endpoint_cache:
         native.receiver.install(family.original,a.data,a.endpoint_report,a.endpoint_cache,a.parent_cache,a.parent_report)
-    cases,ends=candidate_pairs(family,box,a.max_scale,a.source_count,a.entrance_count,a.keep_per_scale)
+    cases,ends=candidate_pairs(family,box,a.max_scale,a.source_count,a.entrance_count,a.keep_per_scale,a.length_range)
+    low_L,high_L=(.22,.78) if a.length_range is None else a.length_range
+    native_lengths=[.28,.38,.50,.62,.75]
+    if a.length_range is not None:
+        native_lengths.extend([.78,.84,.90,.98,1.06])
     coarse=[]
     for item in cases:
         # Include endpoints of the true admissible length interval; do not
         # accidentally discard the best jet alignment at a material box face.
-        low=max(.22,item["scale"]*(ends[0]-item["begin"]))
-        high=min(.78,item["scale"]*(ends[1]-item["begin"]))
+        low=max(low_L,item["scale"]*(ends[0]-item["begin"]))
+        high=min(high_L,item["scale"]*(ends[1]-item["begin"]))
         if low>high:continue
-        lengths=np.unique(np.clip(np.r_[low+1e-13,.28,.38,.50,.62,.75,high-1e-13],low,high))
+        lengths=np.unique(np.clip(np.r_[low+1e-13,native_lengths,high-1e-13],low,high))
         for L in lengths:
             row=observe_family(family,item,ends,float(L),*grids(False))
             if row is not None:coarse.append(row)
@@ -177,7 +187,7 @@ def main():
         source_sha=arc.hashfile(Path(__file__)),donor_sha=family.original.payload_sha,
         cap_sha=arc.hashfile(a.cap_box),native_sha=arc.hashfile(HERE/"3f95_short_arc_native_homotopy.py"),
         original_data_sha=arc.hashfile(a.data),endpoint_sha=arc.hashfile(a.endpoint_cache) if a.endpoint_cache else None,
-        low_scale=box["lambda"][0],coarse_cases=len(coarse),independent=fine)
+        length_window=[low_L,high_L],low_scale=box["lambda"][0],coarse_cases=len(coarse),independent=fine)
     (a.out/"physical-screen.json").write_text(json.dumps(report,allow_nan=False)+"\n")
     for r in fine:
         print(json.dumps(dict(stage="physical_low_scale_seed",d=r["physical"],s0=r["source_cut"],
