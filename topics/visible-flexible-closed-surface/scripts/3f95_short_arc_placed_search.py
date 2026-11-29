@@ -22,6 +22,7 @@ reg=mod('3f95_short_arc_registrations')
 joint=mod('3f95_short_arc_placement_schur')
 arc,design,band,geo=proj.arc,proj.design,proj.band,proj.geo
 OPTIONS=proj.OPTIONS
+WIDTH=None
 
 
 def cap_boxes(caps):
@@ -88,14 +89,24 @@ def choose(screen,caps,wanted_cut,wanted_flip,moving_cut=False):
 
 
 def field(ports,d,t,u,space):
+    if WIDTH is not None:
+        WIDTH.trim_length_caches(ports,d[3])
     return design.Field(ports,tuple(d),t,u,*space)
+
+
+def physical_jets(ports,d,model,x,cut_derivative):
+    columns=joint.placement_jets(ports,d,model,design.base.upper.polynomials,cut_derivative)
+    if WIDTH is None:
+        return columns
+    w=WIDTH.length_column(ports,d,model,x,design.base,geo.KEYS)
+    return [np.concatenate((z,dL[...,None]),axis=-1) for z,dL in zip(columns,w)]
 
 
 def native_checks(ports,d,space,x,cut_derivative=None):
     t=np.array([.031,.26,.54,.91,1.])
     m=field(ports,d,t,proj.mid,space)
     g=design.mean_metric(m,x)
-    dj=joint.placement_jets(ports,d,m,design.base.upper.polynomials,cut_derivative)
+    dj=physical_jets(ports,d,m,x,cut_derivative)
     H,B,P,grad,w=joint.assemble(band,m,x,g,OPTIONS,dj)
     old,og,ow=proj.dynamic.normal_system(band,m,x,g,OPTIONS)
     hrel=float(np.max(abs(H-old))/max(1.,np.max(abs(old))))
@@ -135,6 +146,9 @@ def native_checks(ports,d,space,x,cut_derivative=None):
         result['native_cut_all_six_right_jet_rel']=ce
         if max(ce)>3e-4:
             raise ArithmeticError(('Native moving cut derivative disagrees with the actual bridge',h,ce))
+    if WIDTH is not None:
+        nonzero=2e-5*np.sin(1+np.arange(m.nn))
+        result['actual_width_jet_test']=WIDTH.real_check(ports,d,m,nonzero,design,geo.KEYS)
     return result
 
 
@@ -145,10 +159,14 @@ def runlevel(ports,d,box,space,x,work,common,rotation,steps,top,cut_derivative=N
     if cut_derivative is not None:
         lo=np.r_[lo,box['cut_interval'][0]]
         hi=np.r_[hi,box['cut_interval'][1]]
+    if WIDTH is not None:
+        lo=np.r_[lo,box['length_interval'][0]]
+        hi=np.r_[hi,box['length_interval'][1]]
     count=len(lo)
     def physical_parameters(q):
-        return np.array([q[1],q[2],q[0]] if count==3 else [q[1],q[2]])
-    cap=dict(box['cap'],L=d[3])
+        return np.asarray([q[1],q[2],q[0],q[3]][:count])
+    def observe(model,y,g,width):
+        return design.observe(model,y,g,dict(box['cap'],L=width))
     work.mkdir()
     log=work/'steps.jsonl'
     def states(current,y):
@@ -156,7 +174,7 @@ def runlevel(ports,d,box,space,x,work,common,rotation,steps,top,cut_derivative=N
         b=field(ports,current,tc,uc,space)
         mu=field(ports,current,tc,proj.mid,space)
         gt=design.mean_metric(a,y);gc=design.mean_metric(mu,y)
-        obs=design.observe(a,y,gt,cap),design.observe(b,y,gc,cap)
+        obs=observe(a,y,gt,current[3]),observe(b,y,gc,current[3])
         return a,b,gt,gc,obs
     def save(it,current,y,gt,gc,obs,mode,diag):
         target=proj.identity(dict(mode='moving-181',D=current,rotation=rotation,space=space,
@@ -181,7 +199,7 @@ def runlevel(ports,d,box,space,x,work,common,rotation,steps,top,cut_derivative=N
         if it==steps+1:
             proj.emit('placement_recovery_continues',space=space,feasible_descent_steps=descent_steps,
                       requested_feasible_descent_steps=steps,physical=d)
-        ps=[joint.placement_jets(ports,d,q,design.base.upper.polynomials,cut_derivative) for q in (a,b)]
+        ps=[physical_jets(ports,d,q,x,cut_derivative) for q in (a,b)]
         H,B,P,grad,w=joint.assemble(band,a,x,gt,OPTIONS,ps[0])
         geometry=geo.prepare(band,[a,b],x)
         current_loss=band.objective(a,x,gt,w,OPTIONS)[0]
@@ -213,20 +231,21 @@ def runlevel(ports,d,box,space,x,work,common,rotation,steps,top,cut_derivative=N
                 if np.any(params<lo-5e-9) or np.any(params>hi+5e-9):
                     continue
                 params=np.clip(params,lo,hi)
-                nxt=(float(params[2]) if count==3 else d[0],float(params[0]),float(params[1]),d[3])
+                nxt=(float(params[2]) if count>=3 else d[0],float(params[0]),float(params[1]),
+                     float(params[3]) if count==4 else d[3])
                 y=x+alpha*dx[:-count]
                 na=field(ports,nxt,t,proj.mid,space)
                 ng=design.mean_metric(na,y)
                 loss=band.objective(na,y,ng,w,OPTIONS)[0]
                 if not np.isfinite(loss) or not restoration and loss>=current_loss:
                     continue
-                oa=design.observe(na,y,ng,cap)
+                oa=observe(na,y,ng,nxt[3])
                 if not restoration and not geo.sample_feasible(oa):
                     wall=True;continue
                 nb=field(ports,nxt,tc,uc,space)
                 nref=field(ports,nxt,tc,proj.mid,space)
                 ngc=design.mean_metric(nref,y)
-                ob=design.observe(nb,y,ngc,cap)
+                ob=observe(nb,y,ngc,nxt[3])
                 trial=(oa,ob)
                 if not all(np.isfinite(list(proj.compact(o).values())).all() for o in trial):
                     continue
@@ -264,6 +283,7 @@ def main():
     p.add_argument('--cut',type=float)
     p.add_argument('--half-turn',type=int,choices=(0,1))
     p.add_argument('--moving-cut',action='store_true',help='Before freezing, also fit the receiving latitude within a paid cap strip')
+    p.add_argument('--moving-length',action='store_true',help='With --moving-cut also design physical bridge length inside the screened span')
     p.add_argument('--support-reserve',type=float,default=.14,
                    help='Sampled bridge W floor, strictly above the physical .113 reach radius; default .14')
     p.add_argument('--design-steps',type=int,default=80)
@@ -274,6 +294,10 @@ def main():
         p.error('Positive solve counts required')
     if not (.113<o.support_reserve<=.14):
         p.error('The bridge support reserve must lie in (.113,.14]')
+    if o.moving_length and not o.moving_cut:
+        p.error('--moving-length requires --moving-cut')
+    global WIDTH
+    WIDTH=mod('3f95_short_arc_length_column') if o.moving_length else None
     geo.LIMITS['support']=o.support_reserve
     o.work.mkdir(parents=True,exist_ok=True)
     out=Path(tempfile.mkdtemp(prefix='placed-arc-',dir=o.work))
@@ -294,6 +318,11 @@ def main():
             p.error('--moving-cut requires the actual earlier-cap certificate')
         derivative=mod('3f95_short_r349_native_cut_derivative').right_cut_derivative
     seed,box=choose(screen,caps,o.cut,o.half_turn,o.moving_cut)
+    if WIDTH is not None:
+        lengths=[r['design'][3] for r in screen['rows']]
+        box['length_interval']=[min(lengths),max(lengths)]
+        if min(lengths)<=0:
+            raise ValueError('Only positive actual screened bridge lengths are supported')
     d=tuple(seed['design']);rotation=seed['registration_half_sector']
     ports=reg.registered(original,rotation)
     # The end-window sites in the common grid use the selected physical L.
@@ -312,6 +341,14 @@ def main():
     # Only this process's private imported fixed-stage module is configured.
     # Every subsequent level uses the same chosen placement and registration.
     proj.D=d
+    if WIDTH is not None:
+        # The common design grid remains fixed while L moves. On freezing, also
+        # include the new physical endpoint-window nodes in every fixed level.
+        prior_grid=proj.grid_sha(*common)
+        final_grid=proj.common_grid(ports)
+        common=(np.union1d(common[0],final_grid[0]),common[1])
+        proj.emit('frozen_width_observer',design_grid=prior_grid,common_grid=proj.grid_sha(*common),
+                  final_length=d[3],added_physical_end_sites=True)
     original_metric_id=proj.metric_id
     proj.metric_id=lambda *args:proj.identity(dict(base=original_metric_id(*args),
         registration=rotation,registration_source=arc.hashfile(HERE/'3f95_short_arc_registrations.py')))
