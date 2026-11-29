@@ -53,3 +53,7 @@ The two actual slower inputs end at .968 and 1.046 with ramp-end $f''$ of $16/25
 | $49/100$ | $3.130903\,10^{-7}$ | $1.191056\,10^{-8}$ | 3.620163 | .7968219327 |
 
 These are sampled donor suprema. Each slower input has its own positive target and its own two native fields. Their continuous consumers and their closing-bridge refinements must be applied to the selected actual input. Source for the complete slow PVA is `scripts/3f95_short_arc_gentle_donor.cjs`; the three-parameter actual closed assembly and new complete-germ freeze are in `scripts/3f95_short_arc_gentle_r349.py`.
+
+## 公开真实较缓两层的有向复核
+
+公开 run `46287528426`，job `141423459861` 的同一消费者 SHA256 `928974ad6bc3ca769b145fc69916aaddced09c959132d4a2b227bc3dbb166e44` 还分别读了实际 g07 粗细两场。以下为把旧仅一阶匹配规则套到这两个实际末口时的左侧跳跃。粗场 `054da88080ab7476dd41c66f79a1daef557549729fbed2e828a295a6dc4e5d93` 的 $G''$ 跳在 $(-2.43345,-2.43284)10^{-10}$，固有 $K$ 跳在 $(1.00330,1.00356)10^{-10}$。细场 `5db6aaf166a1e43c03b1afde8d0e62847ca426b552fdb4a8ddf53a554fd67d90` 的 $G''$ 跳在 $(-9.132,-2.805)10^{-14}$，固有 $K$ 跳在 $(1.1569,3.7658)10^{-14}$。两组的全向外区间均避开零。实际 fa53 一开始即使用完整端 germ，在它的两缝处 $K$ 连续；这些有向跳属于另一个明确定义的旧法目标。
