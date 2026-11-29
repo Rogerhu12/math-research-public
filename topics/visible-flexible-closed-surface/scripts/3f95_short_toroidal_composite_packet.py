@@ -68,10 +68,19 @@ def main():
         raise ValueError("The native, local or spectral physical inputs differ")
     nf=base/"native-pairs/native-atom-field.npz";lf=base/"local72/local-spectral-selected.npz"
     if sha(nf)!=atom["extended_field"] or sha(lf)!=loc["selected_field"]:raise ValueError("Wrong actual binary input")
-    with np.load(nf) as z:aa=z["atoms"].copy();oldx=z["x"].copy()
+    with np.load(nf) as z:
+        aa=z["atoms"].copy();oldx=z["x"].copy()
+        if (z["shape"].tolist()!=packet["actual"]["shape"] or list(map(int,z["space"]))!=packet["actual"]["space"] or
+            str(z["target_sha"])!=run["target"] or str(z["parent_sha"])!=spectral["child"] or
+            z["windows"].tolist()!=[[.015,.103],[.085,.205],[.185,.315],[.245,.315]] or z["angles"].tolist()!=[0,3,6] or
+            str(z["formula"])!="parent96+projected_harmonic_windows*(native_at_cut_plus_s-parent96)"):
+            raise ValueError("The archived physical inlet or native window convention differs")
     if ar(aa)!=atom["atom_sha"] or ar(oldx)!=spectral["child_coefficient"]:raise ValueError("Wrong native atom or spectral coordinates")
     with np.load(lf) as z:
         y=z["x"].copy();fr=tuple(map(int,z["frequencies"]));n,high=map(int,z["space"]);local=y.reshape(n-1,-1)
+        if (str(z["parent_sha"])!=sha(nf) or str(z["original96"])!=spectral["child"] or str(z["target_sha"])!=run["target"] or
+            float(z["local_end"])!=.25 or str(z["coefficient_sha"])!=ar(y)):
+            raise ValueError("The effective local support, physical parent, or selected field differs")
     if ar(y)!=loc["selected_coefficients"] or fr!=tuple(range(13))+tuple(range(32,high+1)):raise ValueError("Wrong selected local modes")
     provenance=[];extra=[];chain=[]
     for j,(rp,apath) in enumerate(run["ancestors"]):
