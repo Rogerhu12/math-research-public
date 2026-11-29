@@ -44,10 +44,10 @@ R868新真径区[.990499,2.009501]全核/四精确袖全±.1422同Λ16 n·X>.006
 <!--run83-global-positive-density-lips-->83 [实测](notes/run83-global-positive-density-lips-46220041059-1.json) 双README真pull 7005e55fbb71694beb77ac5ef86704fcbb17d20f
 <!--run85-fixed-trace-signed-flow-->85 [实测](notes/run85-fixed-trace-signed-flow-46222072957-1.json) 双README真pull afb9d55623e3e4c827257f9b3307cd601cfdb130
 <!--run81-compressing-caps-active-sectors-->81 [实测](notes/run81-compressing-caps-active-sectors-46219087531-1.json) 双README真pull 19aebbeb7f236eaf0e02a783716fc0e7efac2d73
-<!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull f27a8b560c293c68110e2cf44b406da10ae1ef8c
 <!--run64-shared-rim-continuation-->64 [实测](notes/run64-shared-rim-continuation-46200361420-1.json) 双README真pull ea010001e7e81e42b739d3e808aa95dca6152259
 <!--run87-feedback-sleeve-signed-flow-->87 [实测](notes/run87-feedback-sleeve-signed-flow-46224028273-1.json) 双README真pull da93294cbeb590575f66387263706fed43730433
 <!--run68-joint-periodic-quarters-->68 [实测](notes/run68-joint-periodic-quarters-46203673392-1.json) 双README真pull 5fe43a2b8545aa15a775ebc1d7f57a6846c4c797
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull fbd1f3627ea7a2ee741ffc6c9d0423e768ead6dd
 <!--run84-wide-periodic-lip-reach-->84 [实测](notes/run84-wide-periodic-lip-reach-46221177238-1.json) 双README真pull 72e18049a93f690b3b0246ae4a2aa2272979ffc9
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 7305ac660b63b74699a769d2e7df8b06304baeb0
+<!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull 930d0690fd98b17870a04e28d404dada04c297cd
