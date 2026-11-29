@@ -607,3 +607,5 @@
 - [R150-CHR：同一选定tail的紧Hilbert响应到E2204](results/R150-nonlinear-selected-tail-compact-Hilbert-response.md)：全L²算子范连续、统一相对一阶余项、真实双观测有限余维率和H2207的B迹。
 
 - [R150-PH2：真实principal反项和全无限第一参数的二阶导](results/R150-nonlinear-real-principal-counterterm-Hessian.md)：真实差商、正权mean Hessian与加权全深层C²，固定第二设计参数。
+
+- [R150-NRHF：实际负端逐行积分及两条全频高右端](results/R150-finite-actual-negative-rows-and-two-high-waist-forcings.md)：同一选定Newton体/腰/根窗、原signed trial误差与任意J≥65536的真实.402/J接收。
