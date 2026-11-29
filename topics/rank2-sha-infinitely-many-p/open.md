@@ -58,3 +58,5 @@ R1078§§57–58已确定原整杯的Pic/范数理想类及原β/π一动机返�
 [完整局部证明](notes/2026-11-29-squarefree-triple-product-local-exclusion.md)：导子指数≤1的二维WD表示有完整一维旗；原E17在17有六阶惯性两本征线且Frobenius互换，绝对不可约。因此该类三重积及一维扭都无原E17次商。此排除不影响389高权对角路。
 
 **R1079 §24 已证明**：真实全环类双对数与P(qr)模p相同；固定Qp²(√−p)上的反迹消公共锚，给同一f389/D_x全CM矩。实际Ξ(a)及全部同源范数将它转为完整本原双角色周期，原坏迫指定p位v_(ζp−1)>2；某个周期恰二仍未证明。 [全文](results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)。
+
+**R1079 §25 已证明**：原可除Selmer正槽的整Smith核给满阶严格类，有限系数正合列保负类实际阶；与原高p层合同像无共同V子商后，同一有限—奇异单位给每层c_b(qr)=0及完整双对数点∈pᵇE(H_qr)。q,r随b变，不能据此令固定周期为零。 [全文](results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)。

@@ -12,8 +12,8 @@
 - 最新实际pull --rebase：公开14:53:03 UTC/main 4f3f76f19ae94089e63dae8b9ba04980dae3e81b（2026-11-29），私库14:53:10 UTC/main 8a2cd9b843682a141ea566dbbeda788acdd5193b（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 **14:57执行器再次断连，API不计pull。** 14:42恢复时重建两库blob:none/稀疏/256历史；满盘后活动gitdir/index/objects/工作树在tmpfs，旧草稿保留。[恢复路径](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。恢复后先检查残留，再实际两库pull及四README差异；不得重放已由API发布的旧本地任务。
-2026-11-29 17:35:27 UTC备用通道已读公开 48edeaa3abf0a2c04a0a9ab6f278e1319cd80ad2、私库 8a7d15f5e9cfdae5c1715edb01e5fb024329faf7；四README同blob、QUEUE保持。API不是pull。
-17:15:51 UTC执行器仍返回“No usable execution environment”；每小时实际pull要求当前因服务不可用未完成，最后成功仍为14:53。恢复后立即补做。
+2026-11-29 17:40:09 UTC备用通道已读公开 3f2d1f6bf497f14359a64248d857573f03583317、私库 15cc666bdb9b027ee0d3b1ed6f2502842e83488b；四README同blob、QUEUE保持。API不是pull。
+17:38:32 UTC执行器仍返回“No usable execution environment”；每小时实际pull要求当前因服务不可用未完成，最后成功仍为14:53。恢复后立即补做。
 已推R295至§56及§§58–76（§57待原稿）、R1077至§47、R1078至§37及§§41–58（§§38–40待原稿）。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
@@ -45,7 +45,7 @@ R1078已推§§1–37及§§41–58；§§38–40冻结原稿待执行器，§40
 
 [全域Cartan续卷](results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)§18原F=ΣjP_j下降真E[pᵇ]扭体，给满θ_b:J_Y[pᵇ]→E[pᵇ]及原Hecke/双负角；原c_b(q)=θ_b*Kummer(完整无权父迹)。§19真核商B_b、λ_bπ_b=[pᵇ]把该类接到指定有理父迹P_q^Q=Tr_K/Q(P_q,K)/2；非零恰为该点不在λ_b有理像。§20整q块Φ²=−q及mX⁻¹T⊂XT付清全部pᵇ进位，λ_b的所有局部像恰为原仅改q横截条件（p处完整finite-flat，389处零）。原通常坏仍杀每层指定父迹，满θ或任意MW非零不够；继续真实指定点非整除性/完整半整权父母。
 
-§21真实三元格保两局部标，实际有理整CM除子在自由MW格成权3/2级数后才施δλ；基本D系数=2P_q^Q。§22同型Rankin–Cohen/q部Fourier及Katz小权核给全pᵇ饱和检测，原坏杀全部D与局部标，含p分歧。§23在K=Q√−p直接证明全父双导数c(qr)=0及P(qr)∈pE(H_qr)，未套p∤D_K定理。§24真反迹给f389/D_x完整双矩，并以实际Ξ和全同源范数转为原权二周期；坏迫v_(ζp−1)>2，某个周期恰二/389专有非零仍缺。
+§21真实三元格保两局部标，实际有理整CM除子在自由MW格成权3/2级数后才施δλ；基本D系数=2P_q^Q。§22同型Rankin–Cohen/q部Fourier及Katz小权核给全pᵇ饱和检测，原坏杀全部D与局部标，含p分歧。§23在K=Q√−p直接证明全父双导数c(qr)=0及P(qr)∈pE(H_qr)，未套p∤D_K定理。§24真反迹给f389/D_x完整双矩，并以实际Ξ和全同源范数转为原权二周期；坏迫v_(ζp−1)>2，某个周期恰二/389专有非零仍缺。§25保满阶正类和负类真实阶，将原双导数消失延至所有pᵇ；各层q,r会变，高Taylor仍须真实计算。
 
 ## 其他未闭原路线和禁重开边界
 

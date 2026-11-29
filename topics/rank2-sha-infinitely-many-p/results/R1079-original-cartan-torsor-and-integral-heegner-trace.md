@@ -904,3 +904,104 @@ $$
 要用此式完成主目标，仍须在无穷个研究 $p$ 上找到真实 $q,r$
 使指定全周期赋值恰二。本节没有付这个非零门，
 也未把传统中央 $L$ 值公式中的分歧因子或 Gauss 因子预设为单位。
+
+## 25. 同一分歧双导数的全部 p 幂层
+
+**已证明。** 保持 §§23–24 的原 $K=\mathbf Q(\sqrt{-p})$，
+并取原满 $p$ 进像的研究素 $p$。
+若原通常 $p^\infty$-Selmer 余秩至少三，则对任意 $b\ge1$ 及
+$p^b\mid q+1,a_q,r+1,a_r$ 的两不同好惰性素，
+$$
+ c_b(qr)=0\in H^1(K,E[p^b]),\qquad
+              P_b(qr)\in p^bE(H_{qr}).
+\tag{CT1}
+$$
+$q,r$ 可随 $b$ 改变。这里不从各层不同周期的整除性推出一个固定
+周期趋于零。
+
+令 $V_j=E[p^j]$。环类域上的 $V_j$ 不变量仍为零。
+(CR2)、(CR3) 原样以 $p^b$ 代 $p$，给全域唯一下降及相同共轭号。
+$p$ 处的实际局部度仍至多二，因此每层都在完整有限条件中。
+其它旧位的同一局部论证亦逐层成立。
+
+### 25.1. 保原满阶正类，不假定有限系数 H¹ 自由
+
+原通常 Selmer 最大可除子群的正号部分含
+$(\mathbf Q_p/\mathbf Z_p)^3$。其 $p^b$ 挠通过真正有限系数
+Kummer 图给一个自由 $(\mathbf Z/p^b)^3$ 子模。
+在 $q,r$ 各自的正有限槽都是循环自由 $\mathbf Z/p^b$ 模：
+Frobenius 特征多项式模 $p^b$ 为 $X^2-1$，两根差为单位。
+对这两个实际限制映射作整 Smith 变换，得到满阶
+$$
+ u\in\operatorname{Sel}_{p^b}(E/K)^+,\qquad
+ \operatorname{ord}(u)=p^b,\qquad u_q=u_r=0.
+\tag{CT2}
+$$
+无需从一个已经不本原的严格向量开始。
+
+反设 $z=c_b(qr)\ne0$，其阶为 $p^j$。准确系数列
+$$
+ 0\longrightarrow V_j\longrightarrow V_b
+       \longrightarrow V_{b-j}\longrightarrow0
+$$
+及各层 $H^0=0$，表明 $z$ 唯一来自同阶的
+$z'\in H^1(K,V_j)$。确实，$p^j:V_b\to V_b$
+经 $V_{b-j}$ 分解，后一个嵌入在 $H^1$ 上单射，故
+$p^jz=0$ 先使其商像零，再用正合性取回 $z'$。
+
+而 $z'\bmod p\ne0$。由
+$0\to V_{j-1}\to V_j\to V_1\to0$，
+约化的核来自指数至多 $p^{j-1}$ 的
+$H^1(K,V_{j-1})$；满阶 $p^j$ 元不能落在其中。
+此论证允许 $H^2$ 的有限层项，未假定 $H^1(K,V_j)$ 自由。
+同理 $u\bmod p\ne0$；两类的正负号相反。
+
+### 25.2. 真实高层 Chebotarev 和整配对
+
+照 §23 的 Sah、子直积论证，两条剩余类可同时在新惰性素
+$\ell$ 被非零检测。还可规定真正高层矩阵
+$$
+       F_\ell\equiv
+           \operatorname{diag}(1+p^b,-1-p^b)\pmod {p^{b+1}}.
+\tag{CT3}
+$$
+其相容性不只是一句独立性假设：
+$\mathbf Q(E[p^{b+1}])/\mathbf Q(E[p])$ 的连续合同层都属于
+$\operatorname{ad}V_1$ 的子商，中央 $-I$ 共轭作用恒等；
+两条剩余 Kummer 核的 $V_1$ 上它作用为负，所以无共同非零
+简单子商。两扩张的指定作用因此可以一起实现。
+
+(CR6) 的准确高层式为
+$$
+ a_\ell\equiv0,\quad \ell+1\equiv-2p^b\pmod {p^{b+1}},
+ \qquad F_\ell^2-1\equiv2p^b I\pmod {p^{b+1}}.
+$$
+所以 $E(\mathbf F_{\ell^2})[p^\infty]=V_b$。
+$u_\ell$ 的有限值满阶 $p^b$，$z_\ell$ 的有限值阶为 $p^j$：
+前者由其非零约化，后者由 $z'$ 的非零约化及实际嵌入
+$V_j\hookrightarrow V_b$ 得到。
+
+在原全部父点上作 (CR7)–(CR8) 的相同计算，以 $p^b$ 为除数。
+奇异值是
+$$
+ \left(\frac{a_\ell}{p^b}
+       -\frac{\ell+1}{p^b}F_\ell\right)(\overline P_b)_p.
+\tag{CT4}
+$$
+括号模 $p$ 为 $2F_\ell$，是单位算子；故此奇异值仍恰有阶
+$p^j$。正有限线与正奇异线的整 Tate 配对完美；
+满阶元与非零 $p^j$ 阶元配对不能为零。
+$q,r$ 处由 (CT2) 为零，全部其它处有限条件自正交，
+全局互反矛盾。这证明 (CT1)。
+
+最后，$p\nmid h_K$ 使 (CS1) 唯一延拓到
+$\ell_s:G_n\to\mathbf Z/p^b$。
+(CS3) 的每个父代表偏移仍经真实 $a_q$ 或 $a_r$ 范数消掉，
+所以同样得到
+$$
+       \sum_{a\in G_n}\ell_q(a)\ell_r(a)\phi(y_n^a)
+                                         \in p^bE(H_n).
+\tag{CT5}
+$$
+因此真分歧反迹可在各层读取更高精度；仍必须计算其全部 Taylor
+项及真实同源因子，不能手动给 §24 的矩多乘一个 Hasse 或属角色。
