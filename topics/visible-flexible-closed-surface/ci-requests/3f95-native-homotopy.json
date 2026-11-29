@@ -1,6 +1,6 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "utc": "2026-11-29T18:16:00Z",
+  "utc": "2026-11-29 18:11:41 UTC",
   "purpose": "Begin at the complete genuine R21 segment, continue its actual inlet to fine gentle07, then refine one frozen metric with exact stretch line search and frame projection",
   "physical": [
     1.8348347417912605,
@@ -11,5 +11,11 @@
   "same_old_metric": false,
   "rule_public": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
   "rule_topic": "e2318baaa5a03c730200c26500ea2ddea7de7615",
-  "rule_private": "1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a"
+  "rule_private": "1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a",
+  "attempt": 2,
+  "corrected_geometry_box": "R357 wide-box contains actual h=-0.23924689508073776",
+  "previous_run": 46293421461,
+  "previous_native_solve_started": false,
+  "previous_tail_certificate": "whole_R21_K < 6.740821332731, all 29023 rows paid",
+  "recompute_tail": false
 }
