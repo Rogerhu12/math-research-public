@@ -24,7 +24,7 @@
 
 ## 正在推进的两个新真实入口
 
-[R343](results/R343-actual-long-negative-sleeve-and-fixed-problem-refinement.md)已登记长负K袖的真实四级数与严格比较积分。 保持R334原quartic真实末口，追加长度.3936，f″从3.072按尺度.015降向.6，准确固定公式在[新袖记录](notes/2026-11-29-3f95-strong-long-negative-true-sleeve.md)。同g的768/64→1536/128→3072/256→6144/512真位置峰2.83078e−4→1.67479e−6→6.01327e−9→4.88871e−10。6144初三jet谱逐字同acd211末行a12c05c1…；新末两结ca48686c…，完整513×3×3073×3流03d71995…可重生。圆比较特征总距离严格在[.82950623829,.82958895366]，超过原.790平台；不据此断言真实混合或闭合。新μ下降，原w±正μ′最大原理不能自动套用。根付实际全域几何，strong代理付低内存全Gram并接真实M15。新H1.55/L.94桥初种的样本几何有余量，非连续证。新run46270293321/job141369484460于13:59在入口身份检查失败：该运行环境给0c3d42e0…，非a12c；尚未运行连续消费者。核查NumPy/BLAS后端，保持原身份断言。
+[R343](results/R343-actual-long-negative-sleeve-and-fixed-problem-refinement.md)已登记长负K袖的真实四级数与严格比较积分。 保持R334原quartic真实末口，追加长度.3936，f″从3.072按尺度.015降向.6，准确固定公式在[新袖记录](notes/2026-11-29-3f95-strong-long-negative-true-sleeve.md)。同g的768/64→1536/128→3072/256→6144/512真位置峰2.83078e−4→1.67479e−6→6.01327e−9→4.88871e−10。6144初三jet谱逐字同acd211末行a12c05c1…；新末两结ca48686c…，完整513×3×3073×3流03d71995…可重生。圆比较特征总距离严格在[.82950623829,.82958895366]，超过原.790平台；不据此断言真实混合或闭合。新μ下降，原w±正μ′最大原理不能自动套用。根付实际全域几何，strong代理付低内存全Gram并接真实M15。新H1.55/L.94桥初种的样本几何有余量，非连续证。新run46270293321/job141369484460于13:59在入口身份检查失败：该运行环境给0c3d42e0…，非a12c；尚未运行连续消费者。核查NumPy/BLAS后端，保持原身份断言。原M15端口恢复run46271543955因强制SkylakeX触发SIGILL，未进入科学步骤；已取消不支持的coretype重试。
 
 [R341](results/R341-exact-noncylindrical-belt-and-complete-rigid-arm-donors.md)保原A*和整个真实两臂，常圆弧扩至法角.585，f=1+s⁴/100从中央开始弯曲；有限传播覆盖完整二维刚肩，准确全时有边reach≥.115。short代理继续与原R262真实内部coast六jet匹配。**R345预留**[真实.17平coast出口](notes/2026-11-29-3f95-short-descending-curvature-coast.md)：加速后用h±=b±μq的下降μ方程接正长可展开口；根还需核其完整端正则性/曲率/法管，不先归给闭面。
 
@@ -44,6 +44,6 @@
 
 执行器10:54、11:52、12:18、13:26 UTC四次失联；/workspace耐久，/tmp与/home可能消失。恢复后重新partial/sparse clone两库main并literal pull，立即检查两根及题README差异。旧本地R342未推提交928525ff已被API正确正文取代，不重放该旧补丁。公开正确R342提交49396c62，独立科学稿2dd29a2e。
 
-重要原acd211、材料点表、R262准确cache在/workspace/scratch/3f95e8cefdcd/checkpoints；小接受场及源在strong-dev、r262-dev、root-dev。可重算大数组、网格、长回执不入Git/Release/Actions artifact。主机RAM共享，消费者分块，避免并发大RSS。每结论一推；NFF立即pull --rebase重推至成。H<10KB、每md<100KB、topic<200MB，无根LOG。只在终端真正不可用时按根§8用小文本API；14:09 UTC再核三个规则blob，均未变；公开规则已核至3715e8b576692058bf8ab9255d259d7612a93819、私0f8f18a546122cdd4ea44b7383bcc9a0582b54a8。13:59新公开runner另做literal pull并核公开根/题README无差异；私库API核查不冒literal pull。
+重要原acd211、材料点表、R262准确cache在/workspace/scratch/3f95e8cefdcd/checkpoints；小接受场及源在strong-dev、r262-dev、root-dev。可重算大数组、网格、长回执不入Git/Release/Actions artifact。主机RAM共享，消费者分块，避免并发大RSS。每结论一推；NFF立即pull --rebase重推至成。H<10KB、每md<100KB、topic<200MB，无根LOG。只在终端真正不可用时按根§8用小文本API；14:09 UTC再核三个规则blob，均未变；公开规则已核至3715e8b576692058bf8ab9255d259d7612a93819、私0f8f18a546122cdd4ea44b7383bcc9a0582b54a8。13:59新公开runner另做literal pull并核公开根/题README无差异；随后M15小任务已实际pull两库见末行。
 
-<!-- 3f95-pulls --> 最新实际pull/rebase 2026-11-29 13:15:32 UTC；公开已读 b33e34e8f0e9074a02c12b4da2df95f5f7f8d53d；私已读 c33f6ca120bdf26bc6268220e93eb9c5ad2ba221。两个根和题README差异为空。
+<!-- 3f95-pulls --> 最新两库实际pull/rebase由公开run46271543955执行：2026-11-29 14:12:51 UTC公开9fe90536119819f4eb60b95a9183bdbcad954444；14:13:34 UTC私13159523f80e83c6a62a72cad9ce872c4a20c159。三规则blob仍为99c5ad8d…/1cc6a185…/e2318baa…，无差异，根已读真实日志。
