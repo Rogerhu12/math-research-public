@@ -9,6 +9,8 @@ import math
 import os
 from pathlib import Path
 import subprocess
+import resource
+import time
 
 for key in ("OPENBLAS_NUM_THREADS","OMP_NUM_THREADS","MKL_NUM_THREADS"):
     os.environ[key]="1"
@@ -153,6 +155,7 @@ def check_map(F,path,physical):
 
 
 def main(o):
+    started=time.monotonic()
     F,ids=M.energy.input_field(o)
     F.ids=ids
     _,dc=F.ends.incoming_modes(80)
@@ -180,10 +183,8 @@ def main(o):
     # A genuine coarse field for precisely this same g: h24 alone on the two fixed
     # collars and raised port, with zero local physical increments and identity chart.
     coarse=copy.copy(F)
-    rg,m,C=coarse.core
-    coarse.core=(rg,m,np.zeros_like(C))
-    coarse.W=np.zeros_like(F.W)
-    coarse_state=raw.Physical(coarse,gg,additional,True)
+    coarse.frozen=coarse.seed
+    coarse_state=raw.Physical(coarse,gg,additional,False)
     coarse_witness=(-1.,None,None)
     for i in range(o.coarse_samples+1):
         t=Q(i,o.coarse_samples)
@@ -193,6 +194,8 @@ def main(o):
     print(json.dumps(dict(stage="actual-coarse-h24-point-lower",bound=coarse_witness[0],
                           normalized_t=coarse_witness[1],angle_index=coarse_witness[2],nodes=181,
                           h24=ids[3],frozen=ids[2])),flush=True)
+    del coarse_state
+    actual_rows=None
     records=[]
     pending=None
     passed_upper=0.
@@ -203,7 +206,8 @@ def main(o):
         n=o.angles*2**depth
         file=framefile(o.work,n)
         frame=raw.angular.AngularFrame(F,n,json.loads(file.read_text()))
-        physical=raw.Physical(F,frame,additional,True)
+        physical=raw.Physical(F,frame,additional,True,rows=actual_rows)
+        actual_rows=physical.rows
         chart=raw.Chart(F,o.chart,frame)
         half=I.iv_pair(iv.pi/(6*n))[1]
         pending_next={}
@@ -257,12 +261,14 @@ def main(o):
             raise ArithmeticError("Duplicate or omitted unresolved boxes")
         true_lower=max(true_lower,candidate_floor)
         record=dict(depth=depth,checked=total,passed=pass_count,remaining=previous_count,
-                    current_upper=current_upper,passed_upper=passed_upper,true_point_lower=true_lower)
+                    current_upper=current_upper,passed_upper=passed_upper,true_point_lower=true_lower,
+                    elapsed_seconds=time.monotonic()-started,peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
         records.append(record)
         print(json.dumps(dict(stage="actual-correlated-chart-Gram-cover",**record)),flush=True)
         pending=pending_next
         if not pending or true_lower>=stop:
             break
+        del chart,physical,frame
     whole=o.pilot_span is None
     success=whole and previous_count==0
     out=dict(schema="R362-whole-actual-canonical-correlated-Gram-v1",identities=ids,

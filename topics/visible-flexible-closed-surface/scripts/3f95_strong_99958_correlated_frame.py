@@ -28,20 +28,60 @@ def positive_sum(x):
     return float(I.hi(np.sum(x)*(1+2e-12)+1e-290))
 
 
-def native_fourier(S,b,trig):
-    n=len(S)
+class RationalAngles:
+    """Certified sin/cos midpoints at all integer multiples of pi/(6*n)."""
+    def __init__(self,n):
+        self.n=n
+        self.quarter=3*n
+        self.sin=np.empty(self.quarter+1)
+        for k in range(self.quarter+1):
+            l,h=I.iv_pair(iv.sin(k*iv.pi/(6*n)))
+            if h-l>1e-14:
+                raise ArithmeticError("Insufficient directed trigonometric precision")
+            self.sin[k]=(l+h)/2
+
+    def lookup(self,phase):
+        q=phase%(4*self.quarter)
+        reflected=q%(2*self.quarter)
+        index=np.minimum(reflected,2*self.quarter-reflected)
+        return np.where(q>=2*self.quarter,-self.sin[index],self.sin[index])
+
+    def bands(self,k,indices=None):
+        if indices is None:
+            indices=np.arange(self.n,dtype=np.int64)
+        phase=(2*np.asarray(indices,dtype=np.int64)[:,None]+1)*np.asarray(k,dtype=np.int64)
+        return self.lookup(phase+self.quarter),self.lookup(phase)
+
+
+def native_all(S,angles):
+    """All twelve actual native vectors in one small streamed angular transform."""
+    n=S.shape[1]
     k=np.arange(n,dtype=np.int64)
     multiplier=np.full(n,2.)
     multiplier[[0,-1]]=1.
-    weight=multiplier*(k**b)
-    phase=np.array((1,1j,-1,-1j))[b%4]
-    re=(S*phase).real*weight[:,None]
-    im=(S*phase).imag*weight[:,None]
-    val=trig[0]@re-trig[1]@im
-    bound=(2e-12*((abs(S.real)+abs(S.imag))*weight[:,None]).sum(axis=0)+1e-285)*(1+2e-12)
-    # The precomputed directed trig widths are <1e-14. Each real dot product has
-    # <=3073 product/add rounding pairs. The factor 2e-12 covers both and subtraction.
-    return [widen((val[:,i],val[:,i]),I.hi(bound[i])) for i in range(3)]
+    real=[]
+    imag=[]
+    budget=[]
+    for d in range(3):
+        for b in range(4):
+            weight=multiplier*(k**b)
+            z=S[d]*((1,1j,-1,-1j)[b])*weight[:,None]
+            real.append(z.real)
+            imag.append(z.imag)
+            budget.append((2e-12*((abs(S[d].real)+abs(S[d].imag))*weight[:,None]).sum(axis=0)+1e-285)*(1+2e-12))
+    r=np.concatenate(real,axis=1)
+    i=np.concatenate(imag,axis=1)
+    values=np.empty((angles.n,r.shape[1]))
+    for a in range(0,angles.n,48):
+        ix=np.arange(a,min(angles.n,a+48))
+        co,si=angles.bands(k,ix)
+        values[ix]=co@r-si@i
+    result={}
+    for d in range(3):
+        for b in range(4):
+            j=4*d+b
+            result[d,b]=[widen(I.pt(values[:,3*j+p]),I.hi(budget[j][p])) for p in range(3)]
+    return result
 
 
 def read_material(table,n):
@@ -64,7 +104,8 @@ class AngularFrame:
         self.k=k
         # Basis of b-th global Cartesian derivative, expressed in the local frame at
         # theta_i. The frame is held fixed when Taylor expanding nearby Cartesian vectors.
-        phase=outer.bands(n,k)
+        self.angles=RationalAngles(n)
+        phase=self.angles.bands(k)
         self.basis={}
         def scalar(j):
             i=(j-(comp==1).astype(int))%4
@@ -78,18 +119,18 @@ class AngularFrame:
                     A[:,a%2,comp==i]+=(-1.)**(a//2)*math.comb(b,j)*scalar(j)[:,comp==i]
             A[:,2,comp==2]=scalar(b)[:,comp==2]
             self.basis[b]=A
-        trig=M.inlet.tables(I,n,3072)
-        cs=[widen(I.pt(q[:,1]),2e-14) for q in trig]
+        cs=[widen(I.pt(q[:,0]),2e-14) for q in self.angles.bands([1])]
         S=F.ends.core.spectrum[-1]
         if S.shape!=(3,3073,3):
             raise ValueError("Incomplete native collar spectrum")
+        full=native_all(S,self.angles)
         leak=M.inlet.symmetry_error(S)
         bare_position=float(I.hi(np.max(I.iroot(I.normsq(self.frame[0]))[1])+I.iv_pair(iv.pi/(6*n))[1]+1e-13))
         residual={}
         global_bound={}
         for d in range(3):
             for b in range(4):
-                vec=native_fourier(S[d],b,trig)
+                vec=full[d,b].copy()
                 if d==0 and b<3:
                     vec=[I.add(v,w) for v,w in zip(vec,self.frame[b])]
                 if d==0 and b==3:

@@ -1,5 +1,6 @@
 """Correlated finite-bridge and arithmetic-reference radial and angular jet enclosures."""
 import bisect
+from functools import lru_cache
 from fractions import Fraction as Q
 import importlib.util
 import math
@@ -26,11 +27,21 @@ def vector_union(a,b):
     return [I.union(x,y) for x,y in zip(a,b)]
 
 
+@lru_cache(maxsize=512)
+def exponent_powers(t,L):
+    return M.exponent_table(t,L,np.arange(81))
+
+
+@lru_cache(maxsize=512)
+def native_factors(t0,t1,L,r):
+    return M.inlet_factors(t0,t1,L,r)
+
+
 class Physical:
-    def __init__(self,F,frame,cut,actual=True):
+    def __init__(self,F,frame,cut,actual=True,rows=None):
         self.L=F.L
         self.frame=frame
-        self.rows=list(M.algebra(F,cut,actual))
+        self.rows=[(t,w,coef[:3]) for t,w,coef in M.algebra(F,cut,actual)] if rows is None else rows
         self.ends=[y[0] for y in self.rows]+[Q(1)]
         self.ids=frame.k//3
 
@@ -42,14 +53,14 @@ class Physical:
         if t0<T or t1>T+W or t0>t1:
             raise ValueError("A physical enclosure crossed a radial definition")
         z=((M.qbox((t0-T)/W))[0],(M.qbox((t1-T)/W))[1])
-        e=(M.exponent_table(t1,self.L,self.ids)[0],M.exponent_table(t0,self.L,self.ids)[1])
+        e=exponent_powers(t1,self.L)[0][self.ids],exponent_powers(t0,self.L)[1][self.ids]
         terms={}
         modes={}
         factors={}
         result={}
         for r,b in keys:
             if r not in factors:
-                factors[r]=M.inlet_factors(t0,t1,self.L,r) if T<Q(.095) else None
+                factors[r]=native_factors(t0,t1,self.L,r) if T<Q(.095) else None
             if r not in modes:
                 p,q=C[r]
                 modes[r]=I.add(outer.horner(p,z),I.mult(outer.horner(q,z),e))
@@ -115,6 +126,7 @@ class Target:
             raise ValueError("The registered target uses exactly 181 material angles")
         self.raw=raw
 
+    @lru_cache(maxsize=512)
     def interval(self,t0,t1):
         E,G,Es,Gs=weighted_metric(self.raw.jets(t0,t1,0.,KEYS[:4]))
         edge=False
@@ -143,6 +155,9 @@ class Chart:
             self.cap=Q(float(data["cap"]))
             self.sp=int(data["spans"])
             self.mo=int(data["modes"])
+            if (not 0<=self.mo<=80 or self.sp<2 or not 0<self.cap<=1 or C.shape!=(self.sp-1,2*self.mo+1)
+                or not np.isfinite(C).all()):
+                raise ValueError("Unsupported chart dimensions or closed support")
             if str(data["frozenSHA"])!=F.ids[2] or float(data["L"])!=F.L:
                 raise ValueError("The chart belongs to another frozen problem")
         self.L=Q(F.L)
@@ -150,7 +165,7 @@ class Chart:
         self.zero=not np.any(C)
         self.k=np.r_[np.arange(self.mo+1),np.arange(1,self.mo+1)]*3
         self.radial=np.arange(len(self.k))<=self.mo
-        ph=outer.bands(self.n,self.k)
+        ph=frame.angles.bands(self.k)
         self.tables={}
         for j in range(3):
             i=(j-(~self.radial).astype(int))%4
