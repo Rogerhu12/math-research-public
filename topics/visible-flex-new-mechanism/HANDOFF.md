@@ -4,8 +4,8 @@
 
 ## Rules / actual synchronization
 
-公开最近成功的终端 pull／双 README 检查为 **2026-11-29 10:25:14 UTC / d7d7b5b69f5845ceff5b8ceb89782c4fe40d293d**。
-私库最近实际终端 pull 为 **2026-11-29 10:25:14 UTC / aad69122f5de40134ffbb5610c33380dabf46380**；QUEUE 本课题仍为本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-11-29 10:25:54 UTC / 43f6a1e27ec6d86a3d5c80158a23d5964af2651e**。
+私库最近实际终端 pull 为 **2026-11-29 10:25:55 UTC / 3d56036a352994ac74809443d2667a9fca041dff**；QUEUE 本课题仍为本会话进行中。
 
 Read/unchanged root99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, topicd0432faff569c8e9af7ed4809847e12880976c11, private1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a. BOTH actual partial clone/pull≥hourly. EVERY pull compare both READMEs, read only changes, record commits. API is not pull. Every conclusion actual terminal push; NFF pull --rebase/retry. Preserve above two Chinese formats.
 Executor unavailable again10:14; Actions continue real CLI synchronization. Preserve old detached3eafa33c… unfinished rebase and independent active clone. Last local pulls public09:12:13/8cf58578…, private09:14:02/a276eec8…; disk255MB. No local science.
