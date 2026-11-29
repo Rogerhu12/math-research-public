@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **实际首试成功／唯一单半权原整图排空** — [2026-11-29-unique-half-new-B2-cover-C69-first-success-8542.md](notes/2026-11-29-unique-half-new-B2-cover-C69-first-success-8542.md)：run46307657880/job141486603910，109.383400676秒/0、RSS231228KiB；新Ew原桥B2=Θ39χ12dχ8Hχ8·B2hat，整D四次新4列秩4目标1，完整原D161 Unew=MB B2+MD AD；实际QQ Bézout aD161+bC69=1，结合既有C69 UχV43S168普通DAG给七源中字面旧单位，全nil/重数保，旧69未返不改历史；一般四权/ISP仍开。
+
 - **纯证明／2+2等块内边完整原迹及混合S单位** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-equal-internal-edges-weighted-trace-and-mixed-unit.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-equal-internal-edges-weighted-trace-and-mixed-unit.md)：一般U0真实六边的全部variance/M3/J/三角及逐边立方原trace，显示参数误差；S0先rho8，两真节点偶奇支付r后F4/H6，模5三条完整Euclid及10阶adj普通1；只U0中S、η(1−η)unit，原两A/B根和h/k零全保，零数学执行。
 
 - **FIRST已登记／新原零点第二矩B2完整投影与既有C69的普通Bézout** — [2026-11-29-unique-half-new-zero-second-moment-cover-and-C69-first-8542-input.md](notes/2026-11-29-unique-half-new-zero-second-moment-cover-and-C69-first-8542-input.md)：λ²B2=2D*²Ew/sG²+2τ(E(λW+D*u))完整原桥；固定已付因子正乘、4新B2列及B2/AD末ordinary覆盖，再纯χBezout；120s/1GiB/135，数学0；不执行旧69域或旧20列。

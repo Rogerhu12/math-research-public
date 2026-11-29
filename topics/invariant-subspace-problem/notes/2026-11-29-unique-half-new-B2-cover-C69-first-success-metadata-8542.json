@@ -1,0 +1,486 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "kind": "actual-new-original-zero-second-moment-first-success",
+  "registrationCommit": "4c41ae232e398c0d4f874630de00b6c890dc4754",
+  "actionsRunId": 46307657880,
+  "actionsJobId": 141486603910,
+  "mathematicalAttempt": 1,
+  "actionsAttempt": 1,
+  "runnerPull": {
+    "kind": "actual-actions-git-pull-rebase-rules-read",
+    "after": "4c41ae232e398c0d4f874630de00b6c890dc4754",
+    "utc": "2026-11-29T20:38:48.987653+00:00",
+    "rules": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    },
+    "rulesUnchanged": true
+  },
+  "execution": {
+    "invocation": "ISP-8542-20261129-unique-half-new-B2-cover-C69-3825-first",
+    "kind": "unique-native-first-invocation",
+    "publishedCommit": "4c41ae232e398c0d4f874630de00b6c890dc4754",
+    "sourceSha256": "03ef5ba23aebee39f998c877734918cab60f69c70b85bf3dbd6b284d5e29e25e",
+    "sourceBytes": 20076,
+    "inputSha256": "2ef72546d9a010f27ed6b3ef64d38edafa48aaea7e6ca1873ecbdc98d5d07600",
+    "inputBytes": 8378,
+    "python": "3.12.14",
+    "pythonFlint": "0.9.0",
+    "innerWallLimitSeconds": 120,
+    "addressSpaceLimitBytes": 1073741824,
+    "outerWallLimitSeconds": 135,
+    "attempt": 1,
+    "rawOutputsTemporaryOnly": true,
+    "startUTC": "2026-11-29T20:38:49.791601+00:00",
+    "endUTC": "2026-11-29T20:40:39.175174+00:00",
+    "elapsedSeconds": 109.383400676,
+    "returncode": 0,
+    "externalTimeout": false,
+    "peakRSSKiB": 231228,
+    "stdoutBytes": 7719,
+    "stdoutSha256": "946049cabf48f82bd6e37027a174f7a4a3f86fa71d8bce8efe0de431e8a9a3dc",
+    "stderrBytes": 0,
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "noRestart": true,
+    "unreturnedWorkFrozen": true
+  },
+  "returnedStages": [
+    {
+      "oldFiveSeedMembershipNotRepeated": true,
+      "originalBridge": "lambda^2 B2=2 Dtotal^2 Ew/sG^2+2 tau((lambda W-Dtotal u)(lambda W+Dtotal u))",
+      "rawSecondMoment": {
+        "bytes": 37090,
+        "degrees": [
+          0,
+          0,
+          60,
+          60
+        ],
+        "sha256": "cd2ef0749642a1d8e5c85f0cd9d175d3ee0453ba8b7acb5a45f46e1aa115db15",
+        "terms": 736,
+        "totalDegree": 120
+      },
+      "seconds": 0.06925434000000052,
+      "stage": "new-original-zero-second-moment-defined",
+      "statistics": {
+        "basisColumns": 0,
+        "fieldCoefficientReductions": 0,
+        "finalOrdinaryReturns": 0,
+        "formedColumns": 0,
+        "formedConstantFields": 0,
+        "membershipCoordinates": 0,
+        "normAdjCoordinates": 3,
+        "ordinaryDivisions": 40,
+        "originalBridgeReturns": 1,
+        "rationalGCDs": 0,
+        "rawNodeDefinitions": 4,
+        "thetaNormalReturns": 0,
+        "traceReturns": 31,
+        "univariateExactDivisions": 0,
+        "wholeFieldInverses": 0
+      },
+      "threePhysicalNorm": {
+        "bytes": 3836,
+        "degrees": [
+          0,
+          0,
+          23,
+          23
+        ],
+        "sha256": "9ebf13362d731602dc4eca456b9a8ea53f08078a3d41737cfeb6bef2325954d1",
+        "terms": 126,
+        "totalDegree": 46
+      },
+      "trueDNode": {
+        "bytes": 3139,
+        "degrees": [
+          0,
+          0,
+          23,
+          23
+        ],
+        "sha256": "8ccad80923a9273f5f70fe41c636aa1457b4025e728d253adaa8510c5d10e74d",
+        "terms": 107,
+        "totalDegree": 46
+      },
+      "trueDQuartic": {
+        "bytes": 782,
+        "degrees": [
+          0,
+          0,
+          4,
+          12
+        ],
+        "sha256": "c88929634d94a31201b9eef965e51dcc7c17ee33954ef5c4eea8ef0ac436d3a8",
+        "terms": 41,
+        "totalDegree": 16
+      },
+      "trueRatioDenominator": {
+        "bytes": 6785,
+        "degrees": [
+          0,
+          0,
+          30,
+          30
+        ],
+        "sha256": "c50dbb83befa3ff835ecaf54995d5bcec90c8c1c89783fef1340c9e73eafe067",
+        "terms": 200,
+        "totalDegree": 60
+      }
+    },
+    {
+      "cover": {
+        "bytes": 20059,
+        "degree": 175,
+        "sha256": "709a406d232a052e68d6e856f98fa657264258aa0b1ad1c71e5bf95180f5743d",
+        "terms": 176
+      },
+      "fixedKnownA0Columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "oldExpandedCertificateRegenerated": false,
+      "oldGenericSearchRepeated": false,
+      "seconds": 1.6429932909999962,
+      "sourceSuccessJob": 141469891429,
+      "sourceSuccessRun": 46302352744,
+      "stage": "necessary-old-C175-definition-only",
+      "statistics": {
+        "basisColumns": 0,
+        "fieldCoefficientReductions": 0,
+        "finalOrdinaryReturns": 0,
+        "formedColumns": 0,
+        "formedConstantFields": 0,
+        "membershipCoordinates": 0,
+        "normAdjCoordinates": 3,
+        "ordinaryDivisions": 40,
+        "originalBridgeReturns": 1,
+        "rationalGCDs": 3678,
+        "rawNodeDefinitions": 4,
+        "thetaNormalReturns": 5,
+        "traceReturns": 31,
+        "univariateExactDivisions": 7292,
+        "wholeFieldInverses": 0
+      }
+    },
+    {
+      "C69": {
+        "bytes": 3570,
+        "degree": 69,
+        "sha256": "4ca1e0d8ff669fc55d630f4f3f70ccb47d7c5aad01706a10a2305bd2f13a831c",
+        "terms": 70
+      },
+      "old69FieldRepeated": false,
+      "oldLowFieldsRepeated": false,
+      "seconds": 1.6462369179999996,
+      "sourceJob": 141478854602,
+      "sourceRun": 46305205277,
+      "stage": "necessary-existing-C69-defined",
+      "statistics": {
+        "basisColumns": 0,
+        "fieldCoefficientReductions": 0,
+        "finalOrdinaryReturns": 0,
+        "formedColumns": 0,
+        "formedConstantFields": 0,
+        "membershipCoordinates": 0,
+        "normAdjCoordinates": 3,
+        "ordinaryDivisions": 40,
+        "originalBridgeReturns": 1,
+        "rationalGCDs": 3678,
+        "rawNodeDefinitions": 4,
+        "thetaNormalReturns": 5,
+        "traceReturns": 31,
+        "univariateExactDivisions": 7292,
+        "wholeFieldInverses": 0
+      }
+    },
+    {
+      "exactRawSourceReturned": true,
+      "literalPaidMultiplier": {
+        "bytes": 2773,
+        "degrees": [
+          0,
+          0,
+          47,
+          36
+        ],
+        "sha256": "831d9362268a3c0a5378e9251d4ea839a65ca5ba33fcac1755f72abb828feff8",
+        "terms": 117,
+        "totalDegree": 83
+      },
+      "noUnknownHeadInverted": true,
+      "peeled": [
+        {
+          "label": "theta",
+          "layers": 39
+        },
+        {
+          "label": "chi",
+          "layers": 12
+        },
+        {
+          "label": "one_minus_four_chi",
+          "layers": 8
+        },
+        {
+          "label": "Hchi",
+          "layers": 8
+        },
+        {
+          "label": "closed_Achi",
+          "layers": 0
+        }
+      ],
+      "reducedB2": {
+        "bytes": 11100,
+        "degrees": [
+          0,
+          0,
+          13,
+          24
+        ],
+        "sha256": "87a63a92bbb5ac303240f00d6ed860611887b05f34ca640584a76193a3269bff",
+        "terms": 243,
+        "totalDegree": 37
+      },
+      "seconds": 1.6525144589999954,
+      "stage": "new-B2-paid-factor-ordinary-definition",
+      "statistics": {
+        "basisColumns": 0,
+        "fieldCoefficientReductions": 0,
+        "finalOrdinaryReturns": 0,
+        "formedColumns": 0,
+        "formedConstantFields": 0,
+        "membershipCoordinates": 0,
+        "normAdjCoordinates": 3,
+        "ordinaryDivisions": 112,
+        "originalBridgeReturns": 1,
+        "rationalGCDs": 3678,
+        "rawNodeDefinitions": 4,
+        "thetaNormalReturns": 5,
+        "traceReturns": 31,
+        "univariateExactDivisions": 7292,
+        "wholeFieldInverses": 0
+      }
+    },
+    {
+      "columnCount": 4,
+      "originalRawB2WithPaidMultiplier": true,
+      "seconds": 1.703223915999999,
+      "stage": "all-four-new-B2-columns-before-membership",
+      "statistics": {
+        "basisColumns": 0,
+        "fieldCoefficientReductions": 0,
+        "finalOrdinaryReturns": 0,
+        "formedColumns": 4,
+        "formedConstantFields": 0,
+        "membershipCoordinates": 0,
+        "normAdjCoordinates": 3,
+        "ordinaryDivisions": 112,
+        "originalBridgeReturns": 1,
+        "rationalGCDs": 5019,
+        "rawNodeDefinitions": 4,
+        "thetaNormalReturns": 9,
+        "traceReturns": 31,
+        "univariateExactDivisions": 9974,
+        "wholeFieldInverses": 0
+      },
+      "wholeQuarticDimension": 4
+    },
+    {
+      "actualCommonCancelled": {
+        "bytes": 5,
+        "degree": 0,
+        "sha256": "43de3a417d75f4818c5a553268b80ce3a5805109a3bbc6b605e9fb0b8f50b485",
+        "terms": 1
+      },
+      "completeTwoRawOriginalMultipliers": [
+        {
+          "bytes": 127825,
+          "degrees": [
+            0,
+            0,
+            22,
+            168
+          ],
+          "sha256": "6f8681f79fb724162005a9220186d4d2c6fe840b58bab9c5faf548df1b690d57",
+          "terms": 1043,
+          "totalDegree": 190
+        },
+        {
+          "bytes": 516068,
+          "degrees": [
+            0,
+            0,
+            59,
+            205
+          ],
+          "sha256": "0b44178bc8f3733b3945004c30ad4fac41c77b33722944e01c9a147f0096b4b9",
+          "terms": 3618,
+          "totalDegree": 264
+        }
+      ],
+      "fullRawOriginalPolynomialErrorZero": true,
+      "literalOriginalUnit": {
+        "bytes": 5574,
+        "degrees": [
+          0,
+          0,
+          66,
+          47
+        ],
+        "sha256": "d420833c25521d5bd68bbd8ac23f92df63debaacd4c3ec804575ceac48640e78",
+        "terms": 210,
+        "totalDegree": 113
+      },
+      "newPureChiCover": {
+        "bytes": 18955,
+        "degree": 161,
+        "sha256": "fd61a955315e4f64b6d1f713d97d4180c0e2d7012636030c09a11f5d90f8b23e",
+        "terms": 162
+      },
+      "noOld69FieldOrOldTwentyColumnTargetRepeated": true,
+      "rank": 4,
+      "seconds": 3.294411192999995,
+      "selectedNewColumns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "stage": "new-B2-and-true-D-complete-ordinary-cover",
+      "statistics": {
+        "basisColumns": 4,
+        "fieldCoefficientReductions": 0,
+        "finalOrdinaryReturns": 2,
+        "formedColumns": 4,
+        "formedConstantFields": 0,
+        "membershipCoordinates": 4,
+        "normAdjCoordinates": 3,
+        "ordinaryDivisions": 114,
+        "originalBridgeReturns": 1,
+        "rationalGCDs": 6135,
+        "rawNodeDefinitions": 4,
+        "thetaNormalReturns": 10,
+        "traceReturns": 31,
+        "univariateExactDivisions": 12118,
+        "wholeFieldInverses": 0
+      },
+      "targetOldUnitPower": 0,
+      "zeroSecondMomentOriginalBridgeRetained": true
+    },
+    {
+      "existingC69Multiplier": {
+        "bytes": 1403378,
+        "degree": 160,
+        "sha256": "80ab9434f67f18acdf8d69d1a71e33ab0968df7df4c36ec82e4e612716e5bd34",
+        "terms": 161
+      },
+      "existingC69UnitDAG": "Uchi*Vold^43*Sold^168",
+      "gcd": {
+        "bytes": 5,
+        "degree": 0,
+        "sha256": "43de3a417d75f4818c5a553268b80ce3a5805109a3bbc6b605e9fb0b8f50b485",
+        "terms": 1
+      },
+      "literalNewUnit": {
+        "bytes": 5574,
+        "degrees": [
+          0,
+          0,
+          66,
+          47
+        ],
+        "sha256": "d420833c25521d5bd68bbd8ac23f92df63debaacd4c3ec804575ceac48640e78",
+        "terms": 210,
+        "totalDegree": 113
+      },
+      "newCoverMultiplier": {
+        "bytes": 601132,
+        "degree": 68,
+        "sha256": "6576f9213a53503df4c26d22c8fe5aabd16f62d8d1f88b4df86b70677dcd4026",
+        "terms": 69
+      },
+      "noConstantFieldOrAdditionalCoverFactorization": true,
+      "ordinaryIdentityReturned": true,
+      "seconds": 109.31259088299998,
+      "stage": "new-B2-cover-and-existing-C69-ordinary-parameter-return",
+      "statistics": {
+        "basisColumns": 4,
+        "fieldCoefficientReductions": 0,
+        "finalOrdinaryReturns": 2,
+        "formedColumns": 4,
+        "formedConstantFields": 0,
+        "membershipCoordinates": 4,
+        "normAdjCoordinates": 3,
+        "ordinaryDivisions": 114,
+        "originalBridgeReturns": 1,
+        "rationalGCDs": 6135,
+        "rawNodeDefinitions": 4,
+        "thetaNormalReturns": 10,
+        "traceReturns": 31,
+        "univariateExactDivisions": 12118,
+        "wholeFieldInverses": 0
+      }
+    },
+    {
+      "allOldPrimaryMultiplicitiesAndThetaThicknessPreserved": true,
+      "expandedGlobalMultipliersComputed": false,
+      "finiteOrdinaryProductAndBezoutDAGDefined": true,
+      "globalLiteralUnitDAG": "Uchi*Vold^43*Sold^168*LITERAL",
+      "noGeneralFourWeightOrISPClaim": true,
+      "old69UnreturnedComputationNotClaimedComplete": true,
+      "seconds": 109.31267768199999,
+      "sevenOriginalSources": [
+        "A0",
+        "A1",
+        "A2",
+        "B1",
+        "BN",
+        "AD",
+        "B2"
+      ],
+      "stage": "whole-unique-half-original-chart-excluded-by-new-second-moment",
+      "statistics": {
+        "basisColumns": 4,
+        "fieldCoefficientReductions": 0,
+        "finalOrdinaryReturns": 2,
+        "formedColumns": 4,
+        "formedConstantFields": 0,
+        "membershipCoordinates": 4,
+        "normAdjCoordinates": 3,
+        "ordinaryDivisions": 114,
+        "originalBridgeReturns": 1,
+        "rationalGCDs": 6135,
+        "rawNodeDefinitions": 4,
+        "thetaNormalReturns": 10,
+        "traceReturns": 31,
+        "univariateExactDivisions": 12118,
+        "wholeFieldInverses": 0
+      }
+    }
+  ],
+  "temporaryFileProfiles": [
+    {
+      "temporaryFile": "execution.json",
+      "bytes": 1082,
+      "sha256": "c88e460014a4ab4cb5fe4845b3f4abeab754a04ce8773aff4f2df641d4f7a9a9"
+    },
+    {
+      "temporaryFile": "first.stdout",
+      "bytes": 7719,
+      "sha256": "946049cabf48f82bd6e37027a174f7a4a3f86fa71d8bce8efe0de431e8a9a3dc"
+    },
+    {
+      "temporaryFile": "first.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": "Entire named unique-single-half-weight original chart excluded by a new second-moment ordinary return and ordinary parameter Bezout; no general four-weight or ISP conclusion.",
+  "previousUnreturned69Field": "Remains a failed/unreturned old computation; it is not re-executed or retroactively called completed.",
+  "storedDataPolicy": "Source, input, run/job/UTC and small coefficient profiles only. No regenerable rational coefficients, raw stdout or expanded global multipliers saved."
+}
+

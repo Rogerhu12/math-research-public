@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-two-pair-U0-S-unit-3826-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-unique-half-whole-3827-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；211pa2特殊Z闭、三邻κ0双参全原，单半B2/C69首试3825待实际。[2+2 α=β完整trace与S0整闭](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-equal-internal-edges-weighted-trace-and-mixed-unit.md)：同真Gram保所有方差/循环/边立方，tau(P−2N)/g³=2(1−3η)ρ+16ηv−16(1−η)²；S0两个节点全ordinary F4/H6+mod5头保度返1，U0中S/η(1−η)unit，h/k与1−3η零面保。
+1. rankH4余211/1⁴；[唯一单半权整图已闭](notes/2026-11-29-unique-half-new-B2-cover-C69-first-success-8542.md)：新原Ew二次矩B2/AD返回D161普通覆盖，与既有C69准确QQ Bézout1；字面旧单位有限DAG保全部主重数/Θ厚度，109.383400676s/0，不复跑旧69尾。211pa2特殊Z闭、三邻κ0双参全原保；2+2一般Kunit/U J原模型、U0中S/η(1−η)unit，h/k与1−3η仍保。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
