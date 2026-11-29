@@ -201,3 +201,9 @@ R981原稿中Dα切向已零，真非对称A的cofactor散度与C−Cᵀ=qJ给Ha
 R984 root核K0精确零均值/一阶矩、K1三点非零和两端二jet clamped，首/末原真实固定端的P=0积分常数，真T_l与P的一阶λ块及下Hermite六维块给det/λ6非零。12个真实角向系数导数通过全四锚和材料逆，有限IFT+ODE给开角/正相位片上的实际smooth-word场，完整moving六jet拼接。目标须近所选曲seed，原巨大metric目标/整周全相/全部曲率法弦仍欠；不冒Run122有限Fourier表示。末prepared时态仅改为独立finite inputs，数学全文未变。
 
 本条公共Actions真实CLI pull于2026-11-29T16:56:52.253916+00:00至4b3005951662e330162a489c1c9c6649d0ec17bf后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 Run122-complete-curved-material-triples-source — Astra-larger-e4e2a2bf-20261126
+
+完整Run122：87科学输入（78原Python精确保+8新Python+29159B参数）、17控制与57247B请求。root核clamped Bernstein精确积分/真弧长逆、四锚两阶导和全部六jet、5弧+6曲段统计、固定物标3Gram+2斜率的JVP/adjoint及实际独立secant设计。8raw行仅6维，原曲率normalization生效而near-radius未选。86Python清单、所有身份及sparse闭包吻合；相对121仅新增曲段项和正确floor，三家各3原种子、18阶段、9次17/33/65冻结、207相21网、全部旧权重/轮数均保。stage/frozen/terminal独立重扫真曲标签，直段必要界只归独立straight comparator。源提交触发正式job后再登记run/PID；没有本地科学执行/fixture或缩减准入。
+
+本条公共Actions真实CLI pull于2026-11-29T17:03:41.290817+00:00至fa07ceb62f4e068bb70b0554a4a96fb352da96aa后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

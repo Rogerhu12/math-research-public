@@ -455,3 +455,5 @@
 - **R981** — [真torsion action与不损误差阶的三位移消去](R981-the-true-torsion-action-and-order-preserving-three-translation-correction.md)：完整非对称符号、实际Hamilton泛函与方向Moser，3period exact仍torsion Oε5；无临界连续族或闭等距声明。
 
 - **R984** — [真曲端区间的12个角向斜率与开角片](R984-a-bent-end-interval-realizes-twelve-true-gram-rows-on-an-open-longitude-patch.md)：det∼λ6的真实slope控制与ODE，3真标签局部12观测；不授全周/全相或原大差值。
+
+- **Run122正式源** — [完整87输入请求](../computations/run122-curved-dwell-true-metric-triples-request.json)：六真曲段、四锚精确补偿、同标签3Gram+2斜率与独立straight比较，三家原18/9/207/21全部保；真实执行/数值待job。
