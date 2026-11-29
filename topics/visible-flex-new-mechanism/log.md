@@ -582,3 +582,7 @@ R778[全三级自然终态](notes/2026-11-29-r778-natural-terminal-complete-thre
 ## 2026-11-29 02:42:49 UTC｜R806 顶两角模与真实六迹空间升维
 
 R806[顶两角模与保帽空间升维](results/R806-top-two-angular-modes-and-cap-preserving-spatial-extension.md)旧两审稿及真嵌入源发表：指出指定有限二场输入的最高两频兼容限制，并给保两端原物质六迹的空间扩展。该限制不排除所有输入，扩展也未产生合格非零壳。
+
+## 2026-11-29 02:52:31 UTC｜R807 完整向量子午方程与有条件帽绕数
+
+R807 [完整向量子午方程与帽绕数](results/R807-integer-meridian-phase-and-complete-vector-isometry-equations.md)及完整残差源已双审发表：保留公因子、整数相位及全部向量分量；帽绕数结论须实际连续自旋提升穿过真帽，不能只凭六迹。尚无合格有限角整壳。
