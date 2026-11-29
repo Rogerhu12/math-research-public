@@ -1,7 +1,7 @@
 'use strict';
 // Certified fitted B-spline on the actual clamped mesh. The Python producer
 // converted every span's extraction weights with exact rational arithmetic.
-function fittedSpline(K,field,L,nu) {
+function fittedSpline(K,field,L,nu,centerOnly=false) {
  const {pt,dec,add,sub,mul,div,scale,hull}=K,one=pt(1),zero=pt(0),[n,M]=field.space;
  const keys=[[0,0],[1,0],[0,1],[2,0],[1,1],[0,2]];
  if(n!==field.mesh.length-1||n!==field.bernstein.length||field.mesh[0]!==0||field.mesh[n]!==1)throw Error('mesh dimension');
@@ -38,7 +38,7 @@ function fittedSpline(K,field,L,nu) {
  }));
  const abs=x=>Math.max(-x[0],x[1]);
  return function enc(i,nt){
-  const region=div([i,i+1],pt(nt));
+  const region=div(centerOnly?pt(i+.5):[i,i+1],pt(nt));
   const cb=[null,null,null];
   for(let j=0;j<n;j++){
    const lo=field.mesh[j],hi=field.mesh[j+1];
@@ -58,7 +58,7 @@ function fittedSpline(K,field,L,nu) {
      w=m**b,r=Math.max(c-box[0],box[1]-c)+4e-15*abs(box);
     // Center trig bounds, summation/product roundoff and rigorous angular
     // half-cell variation. k=0 has identically zero positive angle derivative.
-    er[ax]+=w*(r+(1e-9+K.U[1]*m/(2*nu))*abs(box));
+    er[ax]+=w*(r+(1e-9+(centerOnly?0:K.U[1]*m/(2*nu)))*abs(box));
     const weight=c*w;
     for(let j=0;j<nu;j++){
      const [s,z]=trig[k][j];
