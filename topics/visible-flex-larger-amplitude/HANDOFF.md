@@ -50,4 +50,4 @@ R868新真径区[.990499,2.009501]全核/四精确袖全±.1422同Λ16 n·X>.006
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull fbd1f3627ea7a2ee741ffc6c9d0423e768ead6dd
 <!--run84-wide-periodic-lip-reach-->84 [实测](notes/run84-wide-periodic-lip-reach-46221177238-1.json) 双README真pull 72e18049a93f690b3b0246ae4a2aa2272979ffc9
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull 930d0690fd98b17870a04e28d404dada04c297cd
-<!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull bf169edc192df347e411b032935a2b52a977ed11
+<!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 64f9eba50ac744fefaa236b8e53f916d81fd6edf
