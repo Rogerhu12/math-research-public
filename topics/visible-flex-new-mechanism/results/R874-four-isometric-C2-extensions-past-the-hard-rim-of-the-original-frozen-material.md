@@ -134,3 +134,40 @@ Choose $d$ meeting (4) with slack and small enough for the preceding graph bound
 On $\eta=0$, $p_\xi=1/2$ and $y_\xi=-Q(\xi,0)/2$. The zero primitive therefore fixes the *physical* material point $p=y=\xi/2$ at either marked value for all four amplitudes. There $Q=(M+k)/L$ has the prescribed independently varying value. On $\xi=0$, $p=-\eta/2$ and $y_\eta=P(0,\eta)/2$. The same calculation fixes $p=-\eta/2,\ y=\eta/2$ at each of the other two marks, while the value of $P=(M-k)/L$ varies independently there. All four points lie at radius exactly $T+d/4$, inside the fully covered physical disk. The continuous second forms in one and the same Cartesian material chart distinguish the resulting immersions. The entire hard disk stays fixed, so its marked ambient pose cannot absorb any of these four changes. Condition (4) and its contraction constant can be uniform on a small closed amplitude box. The fixed points depend continuously in the supremum norm on the amplitudes, as do the physical frames and their second forms after the uniformly invertible coordinate change. This yields continuity in the $C^2$ topology on the common physical disk.
 
 This construction reaches into the actual R858 shoulder material, whose curvature derivative fails the regular angular compatibility test. It supplies real full-circle position, first derivatives and second derivatives at the cut $r=T+d/2$, using the one integrated frame and $F_{ij}=\Gamma_{ij}^kF_k+b_{ij}n$. The proof uses negativity on a bounded initial collar. Passing through $k=0$ to the positive-curvature portion and matching the full rigid outer cap remain separate equations. No diameter fraction, closed-shell normal tube or complete macroscopic flex follows from this partial disk extension.
+
+## 6. An explicit width for the ten R858 coefficients
+
+The contraction need not absorb a large derivative constant into the thickness. In §3 use the equivalent norm $\sup_{\Lambda_d}e^{-\gamma(|\xi|+|\eta|)}|Z|$. Every directed Volterra integral has norm at most $1/\gamma$ in this norm; the zero axis data of a difference introduce no term. A global Lipschitz constant $C_1$ for the branch sources on the invariant ball now requires only $\gamma>2C_1$. Its supremum-norm invariance still uses the first inequality of (4).
+
+The following conservative numbers give a width before any numerical evaluation. Use $0\le t\le10^{-4}$, the exact underlying reference speed $h=m_{\rm ref}$, and its arclength $l=\int h$. The actual speed is $m=h e^{a}$ and the actual radius $D=U(l)e^b$ for the reference quintic $U$ and the two log-designs $a,b$. The absolute sums of their five frozen native coefficients are below $5.5$ and $.12$ respectively (original first-five sum uses $1.203768298997576,\ 2.0408983531991884,\ 1.4172171893432302,\ .5672628274196324,\ .1128628565397988$; the remainder is in R866 §6). Write $a=t^3A$, $b=t^3B$. For $0\le j\le3$,
+$$
+ |A^{(j)}|\le125\,64^j,\qquad |B^{(j)}|\le2.4\,64^j .
+$$
+Indeed remove $t^3$ from the common window $64Q(.30)t^3(1-t)^3(1-S(t/Q(.82)))$. The two remaining factors have derivatives bounded by $3^j$ and $6^j$ here, the latter by the explicit $S(z)=10z^3-15z^4+6z^5$. Each shifted Chebyshev polynomial through degree four has derivative bounded by $32^j$ on this real interval, directly from its quartic expression. Leibniz's formula gives the claim.
+
+The six barycentric controls of $h$ before its volume bump lie in $(0,2)$ by the endpoint formulas of R858. Its bump amplitude is at most $260$. The first two Bernstein differences give $|h_t|<13,\ |h_{tt}|<130$ on the indicated interval: the polynomial parts are bounded by $5(2)/.819$ and $20(4)/.819^2$; the bump $(z(1-z))^3$ contributes less than $.001$ and $1$ there. Since $h(0)=Q(.60)(1+T^2)$, we have $.936<h<.94$. With subscripts $l$ denoting $h^{-1}\partial_t$, the preceding elementary bounds give
+$$
+ |a|<1.3\,10^{-10},\quad |a_l|<4.1\,10^{-6},\quad |a_{ll}|<.09,\quad
+ |b|<2.5\,10^{-12},\quad |b_l|<8\,10^{-8},\quad |b_{ll}|<.0018,\quad
+ |b_{lll}|<19 .
+$$
+In the last estimate the three terms are $b_{ttt}/h^3$, $-3h_t b_{tt}/h^4$ and $(3h_t^2/h^5-h_{tt}/h^4)b_t$. The radius quintic has controls in $(0,2.5)$; a third difference has absolute value at most $10$, hence $|U'''|\le60(10)/1.519^3<180$. Its initial $U,U',U''$ are the exact Enneper values in R866. Over $0\le l<.94\,10^{-4}$ this gives $1.17<U<1.18$, $1.70<U'<1.73$ and $.76<U''<.81$. In true arclength $\ell$,
+$$
+\begin{aligned}
+ D_\ell &=e^{b-a}(U'+U b_l),\\
+ D_{\ell\ell}&=e^{b-2a}J,\qquad
+ J=U''+(2b_l-a_l)U'+(b_{ll}+b_l^2-a_l b_l)U,\\
+ D_{\ell\ell\ell}&=e^{b-3a}(J_l+(b_l-2a_l)J).
+\end{aligned}
+$$
+Substitution of the displayed bounds gives $D<1.181$, $1.69<D_\ell<1.74$, $.75<D_{\ell\ell}<.84$ and $|D_{\ell\ell\ell}|<205$. For example the leading two contributions in $|J_l|$ are $180$ from $U'''$ and $1.18(19)$ from $U b_{lll}$; all remaining terms together are less than one. The derivative $r_t=rm/D>.59$, so this interval contains all conformal radii from $T$ to $T+10^{-5}$.
+
+Here the size of the characteristic sources follows from real scalar derivatives,
+$$
+ k^2=D^3D_{\ell\ell}/r^4,\qquad
+ r\,\omega_r=D_\ell-1,\qquad
+ r\,(\log k)_r=\tfrac32D_\ell-2+\tfrac12D D_{\ell\ell\ell}/D_{\ell\ell}.
+$$
+In particular $|\nabla\omega|<1.1$, $|\nabla\log k|<225$ throughout that physical radial interval. For evaluating a provisional exterior-label trial in the contraction, clamp its radius into $[T,T+10^{-5}]$ in these two scalar gradient magnitudes and use the trial's unit radial direction. The trial radii are bounded away from zero. This extension is Lipschitz, which suffices in (3). Replace $(k_p-Zk_y)/L$ in each source by $(Q-P)((\log k)_p-Z(\log k)_y)/2$. This avoids extending incompatible $k,k_p$ separately. The equations on the final image always evaluate the true gradients.
+
+Take $b_{\rm ball}=.03$, $d=2^{-30}$ and $\varepsilon\le1/200$. On the ball $|1+PQ|\le.061$, $|Q-P|\le2.06$, $|P|,|Q|\le1.03$, $|X|,|Y|\le.53$. Thus both $|f|$ are bounded by $.061(2.03)(1.1)+1.03(2.03)(225)<471$, while $|c_*|<233$. The six source differences from the base have absolute values less than $260$. Since $\lambda_d<.000054$, the first bound in (4) is below $.0191$. The weighted norm absorbs the finite Lipschitz constant of the extended sources; their finiteness follows from the original smooth one-sided polynomials and the proved strict denominators. Equation (5) puts the actual outer edge within $3(.0191)\sqrt2 d$ of the base edge, so every exterior evaluation lies below $T+10^{-5}$. This proves coverage of the physical disk to $T+2^{-31}$ for the *actual* ten frozen numbers. The four pulse amplitudes must be scaled to keep their actual suprema within $1/200$. At this concrete width we also retain embeddedness. The scalar bounds give $k<2.2$, $|L|,|N|<2.6$, $|M|<.09$, $e^\omega<1.58$ and $e^{-\omega}<1$ there. Along a physical radial unit segment the orthogonal-frame connection has operator norm less than $10$ for each of the two frames. Their common initial value at $T$ gives a frame difference at most $20d$ on the covered disk. The two conformal factors, equal at $T$ and each having radial derivative of absolute value less than $2$, differ by at most $4d$. These bounds leave the horizontal derivative perturbation in operator norm less than $60d$, below the original chord margin $1-(T+d/2)^2$. This is a rigorous conservative lower bound on the extension radius. It gives no upper bound on continuation.

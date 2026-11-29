@@ -276,4 +276,4 @@
 
 - [R862 — First natural full-world schedule: all three complete independent differential checks remain unverified; full original costs and native objects](results/R862-first-natural-full-world-schedule-and-all-three-independent-differential-checks.md)
 
-- [R874 — Four genuine C² isometric extensions across the entire hard rim into the original frozen material, with the full inner disk fixed](results/R874-four-isometric-C2-extensions-past-the-hard-rim-of-the-original-frozen-material.md)
+- [R874 — Four genuine C² isometric extensions of the original frozen material, including an explicit collar width](results/R874-four-isometric-C2-extensions-past-the-hard-rim-of-the-original-frozen-material.md)
