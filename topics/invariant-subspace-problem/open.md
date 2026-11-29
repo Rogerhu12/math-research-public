@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Catalan-2715-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-shrinking-disk-2720-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -129,7 +129,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 [同W首位域与正定来源能量](results/R271-appendix-same-w-first-block-domain-and-positive-schur-source-energy.md)已给Sh∈H iff整个偶块在H，准确费用Γ(u)=sup|〈Ju,JHz〉|²/||Kz||²；原N/Y正则化列的全物理范数不能隐藏该费。W仅付g0∈closure RanK*，续同u的Γ有限性及原1/16输出逆权，不换任意闭包来源。
 
 
-原Haar旧逆/平滑/移根强图零、正根/字符深、复强1/2/纯核3/4保。原Poisson M=o√q，全空间u(F)^−1≤4^(2^q)e8M；无非零小零点的p=z^d原odd-root列发散已成。新[Catalan有限同p恢复](results/R267-appendix-catalan-finite-window-same-polynomial-recovery-and-actual-high-leaf-sources.md)：det T=2^−(d+1)(2d+3)，d+1项X_(d+2…2d+2)正整数A幂恢复C^(vd)Ylo；只一次a_j0^-1，原同Ω柱下界对δ一致。完整高叶混合系数n!α^nXn C^(bS−nv)/βbS保全部carry，α=2/(q+2)，参数全1准确为p(F)Y；系数下界运输回该单列尚未付，不把独立参数当原gauge。一般复低根/异块/未知闭根继续。
+原Haar旧逆/平滑/移根强图零、正根/字符深、复强1/2/纯核3/4保；原Poisson M=o√q。新[极小离零盘完整原逆](results/R267-appendix-shrinking-origin-disks-full-resolvent-cost-and-complex-schur-root-divergence.md)：g=z^d0 p1u，H2^q、A=16^(m0+m+q−d0−3)、T*=A/[q(H+d1)]，任意非零|α|≤1/2且|α|≥e^−T*/2原根列发散，简门e^(−4^q)/2亦足。原lastcarry支付ρ^−H，联合(p1u)^−1费≤A/q+O(H+d1+M)，严压在旧F^d0Y原柱指数内；超快贴0不免费并入d0。Catalan同p有限窗/仅一次a_j0^-1/真实混合n!α^n来源成，但到全1单列运输仍未付；异块/未知闭根继续。
 
 
 [闭平方根的实际gauge分母](results/R12-appendix-regularized-gauge-square-root-actual-flat-denominator.md)已给明确P=RQ与Y，完整C自伴性把PT有界返回PH入原域；奇幂根的R/Q本身也须平坦。继续支付同一未知根的实际GR=RT+Q接口及全C自伴域。R143只有原二阶乘子的该接口，不能把头像反根直接识别为它，也不能把一般平坦源变成分母。
