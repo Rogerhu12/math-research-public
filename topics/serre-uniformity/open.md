@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限素数、条件结论、低权/局部Abel/部分子群均不够。
 
-此前逐字状态在[最新open归档](open-archive-2026-11-28-before-CM-Frobenius-source.md)，沿链保全部旧公式、来源、执行pins和关闭边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+此前逐字状态在[最新open归档](open-archive-2026-11-29-before-integral-period-jets.md)，沿链保全部旧公式、来源、执行pins和关闭边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -92,48 +92,17 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7与bad Bp−7/good Bp−5下Hankel det−T
 
 [R1272](results/R1272-original-entangled-integral-conductor-and-class-number-one-exclusion.md)：p≡1(mod3)、p>37、整j且k₂=k_N=k时h(k)≥3；奇基本判别式绝对值d满足同一有理扭F与F^(k)导子均d²，原惰性见证迹为非零2p倍，故p²≤B(d²)。纸面关闭h=1；完整小导子覆盖给d>707，关闭h=2。固定k₂另有有效但依赖该域的归约；变化域、非整j及不纠缠支仍OPEN。
 
-## O4：同一实际pure模型、完整MW与CM盘
+## O4：同一actual格、完整MW与指定CM盘
 
-固定原p=6n+5=12g−1、m=3n+2、a=m²、e0=m(p+1)、r=1−b³、A=bQ(b³)，P=(p−1)D0。[R1182–1217](results.md)完整原尺度/角色/整角/全CM与SS节点沿本次逐字前态。两deck完整返回S=−3γ²𝒟T，正包含A；完整V=−8·2^mν e_n(S)/A1。原T0=b²r^(n−1)给unit45343；S+=−br^n的全CM-profile零但完整V也unit，二者不可擅认wholeMW法向。
+固定p=12g−1=6N+5、m=3N+2、a=m²、e0=m(p+1)、r=1−b³、A=bQ(b³)。R1218–24原Serre tensor/image与第二PD/Fil主极化已付；D=π^(−2m)f*是原余切同构，df余核(π^(p−1))^(2N)⊕π^p。Lie=RΛ，B=P(Π·,·)完美，Q=TΠ自伴、Dδ自伴且反交换。Π只在full crystal。
 
-R1218/19同一算术Serre tensor/image付fi=p、if=U，BMg=VMH、j=V⁻¹B及实际 $\mathcal D=\pi^{-2m}f^*:H_{-a}\simeq q\Gamma_{all}$；new df余核(π^(p−1))^(2n)⊕(π^p)，正中心多一阶不删。R1220同一μ/p经合法PD与Fil消p给主拟极化；Fil=graph(π²ᵐT)、actual Lie=RM+，B=P(Π·,·)完美对称。Π仅在完整crystal，原Gram=3γ²Bs²1_(t=sp)/2。
+原完整vH=π^(−a−2m)enew logH f(E_mP)∈Λ；B(DδQvH,·)由真实split-Hecke/F0平衡杀whole MW及实际整饱和。vT与SS-Frob相位、DTA=A、Tstar回−br^N都保留。严禁用单deck/任意Serre向量替原两deck完整族。
 
-R1221第二PD给redD=A_aT，2n非零Smithunit；actual CM image识别kerT为饱和CM线，首中心kA。R1222 Q=TΠ自伴、Dδ自伴且反交换；B(·,QDδ·)交替，根CM。全log深a−1+weight a付vH=π^(−a−2m)enew logHf(E_mP)实际整，T0全值unit使λH=B(DδQvH,·)本原。
+R1233实际L=[Y^(N+1)]T/A，原G±给配对族；同c1的前N个DT混合jets含最后标准列才付原p³盘。已付有限run46199170720/job141147258821，source e7241b4274038dbaf7b244b333615fee30a36bc3：59/71/83满秩9/11/13且末列入像；仅有限证据，不重跑扩扫。旧cross run46195606859/job141135977211同3p亦不重跑。
 
-[R1223](results/R1223-original-high-PS-first-PD-and-explicit-pure-Lie-operator.md)实际first-PD给i*ΨT=πhT、vT=−mΣT_s e_sp/(rA′)，Q矩阵保s^p/Bs与所有因子。唯一DTA=A正输入恰CM核；原Wronskian独立付自伴。[R1224](results/R1224-original-pure-model-complete-MW-annihilation.md)同一split-Hecke平衡，P非挠nonCM块一份C且全MW=F0β；P挠块第一槽零、CM/old根、异块正交。实际Serre tensor不添MW复制，故λ杀全MW及整饱和。只准确Pall归一本原，不宣未缩df/Abeljetunit。
+R1253–55原SS主部/规范Jcan与hℓ^-1单位已付，指定Frob分子仍未非零；R1258有限Beta矩、R1259原j商长除端差都保Frob。R1261原G比与A0子式单位精确等价canonical cross/自Gram到增广det/AB，未证明AB单位。R1262真Cartier无穷补列T∞满足G(TA,T∞)=−6m²单位，但非原Tstar/MW方向。
 
-[R1229](results/R1229-original-CM-Cartier-primitive-and-Frobenius-trace.md)Cartier0给唯一全局uHA，全部有限p极及m个∞已付，deg_bHA=p−2。B(vT,vTA)/γ²=−6mΣF_T(s)HA(s^p)；Tstar截断超几何、Fstar含r^(m+1)。实际Q在Fp输入恰原Cartier，一般系数保C∘σ，两B坐标块明确。
-
-[actual CM交叉探针](notes/2026-11-28-actual-CM-cross-Gram-fixed-probe-receipt.md)run46195606859/job141135977211，source2a08c8018247dcbefff3c196114bf4123ee4e41a，0.168秒，59/71/83 actual S+ cross=9/11/76，原Gram与独立过定原函数/trace吻合。只有限证据，不重跑/扩扫或假CM自范数unit。
-
-[R1233](results/R1233-actual-whole-MW-Cartier-period-and-paired-CM-criterion.md)完整原周期L(T)=[Y^(n+1)]T/A及同一κ，实际对偶次序号ε²消掉，给完整 $T_\lambda=d\kappa/\gamma^2(b^2t_--t_+)$。t+=G+⁻¹A_Cᵗℓ−、t−=G−⁻¹B_Cᵗℓ+，G+B_C=A_CᵗG−，Cartier两块及Frob全保。已付odd-Q wholeMW族在输入成对为b²(A_CB_C)^jt−−(B_CA_C)^jt+；同一个n维矩阵迫j<n生成。混合首中心共用原CM单位旗标。仅当其完整D-return的前n jets列空间含最后基向量时，才得H(w)/w全盘unit。全p该条件仍未付；两deck可抵消，不能只读一个分量。下一新有限probe准确读这个完整条件，与旧cross/jet窗口不同。
-
-
-[R1233新完整probe真实回执](notes/2026-11-28-actual-whole-MW-paired-CM-criterion-probe-receipt.md)：public run46199170720/job141147258821，source e7241b4274038dbaf7b244b333615fee30a36bc3，0.222秒success；p59/71/83 whole paired/CM jets秩9/11/13，最后列全入像。仅同一原c1盘的有限执行证据，非全部曲线点分类/一般p；两period与Q独立checks全过，不重跑。继续全p真实cyclicity与jet非退化。
-
-[R1242](results/R1242-original-SS-square-Cauchy-Cartier-matrix.md)原PF使完整SS插值矩阵一阶Cauchy项精确消掉：E_st=−2r_sA′_s/[A′_t(s−t)²]，E_ss=s(s³+7)/(6r_s)。全插值纯代数kerE=kTA；实际字典仅原new，Qeval=diagμ P_F E，Q²=diagμ E^(p)diagμ^(p)E，μ=2rA′/(Bs²A′_sp)，外系数不再Frob。去高K0但未假三对角/平方可逆/全p循环。
-
-[R1244](results/R1244-original-CM-Frobenius-kernel-and-Cartier-cokernel-source.md)原 $W(B)=-\frac13\int_0^{1-B}t^{2n+2}Q(t)^2dt=F_{T_A}$ 给g=W/u^p、dg=db/u。SS仅W_s/u^p，CM阶2n+1/全部∞阶1；主部W_s^(1/p)/u给非零Frobenius核ξ（全局去极反证）。完整Serre值=mΣW(s^p)T_s/(rA′)，actual CM cross/γ²=−6m〈ξ,βT〉；原负至正Cartier像恰该泛函核。只明确同源余核，不宣Tstar或全paired cyclicityunit。
-
-[R1253](results/R1253-original-CM-Serre-pairing-and-low-SS-principal-parts.md)原αS全部SS有限极部准确降为E_s/u，Serre配对P(S,T)=mΣE_sT_s/(rA′)；在原TA取值−m cS hℓ。S=TA、Tstar各cS单位，实际Gram第一槽却是ωS=−Σ2E_s/(3γ²Bs²)e_s，不等同vS/vH。S=Q明确给原Cartier余核方向；不能由此宣canonical指定CM cross或wholeMW jet非零。
-
-[R1254](results/R1254-original-invertible-SS-principal-transport-and-block-determinant.md)原QJ−S=ℒ(QR_S)、ℒh=(6B−2)h−3Brh′给指定N+1维正块同构，且c(QJ_S)=c(S)。真实P(S,T)=mΣJ_ST/(2rA′²)完美，行列式全单位；canonical输入却须Jcan_T=−12mγ² rem_BQ[(Q+3BQ′)Φ_T^p]，零节点重数1、其余3且Frob保留。原CM cross=−m hℓ c(QJcan_T)，未由整块完美冒推指定读数非零。
-
-[R1255](results/R1255-original-CM-primitive-leading-unit-and-Frobenius-trace.md)令P=r^(2N+2)Q²，实际hℓ=[Bℓ]HA满足hℓ^−1=P_(2N)，并由真balanced Saalschütz给Q0² h^0_(2N)(4/3)_N(1/2)_N/[(13/6)_N(−1/3)_N]单位。TA所有节点值及原canonical cross的完整短系数由此确定，零节点权与非零三轨道分别保；Φ_T(λ)^p仍在分子。原函数首项单位不能替指定Frob和非零。
-
-[R1257](results/R1257-original-highest-Hecke-source-and-finite-CM-reachability.md)原KS几何/六层尖点规范为2r^(n+1)T与12r^(n+1)T；完整norm与r0返回给N^(m+1)及准确首系数相位。一次θPodd在fine Γ6单射，weight2p给good指数N≤12p检测；a↦a1a双向证明实际Hecke像A≅T*、commutant=A，故实际Q在A_odd、Q²在A_even。wholeMW空间精确A_even T0并保同一两deck；最后CM jet可达仍是待证条件，无半单/全局inert冒称。
-
-[R1258](results/R1258-original-Radau-Beta-moments-and-Frobenius-reflection-weights.md)原节点权w0=Q0^−2、wλ=[3λ²(1−λ)Q′²]^−1的矩s_j=s0(1/3)_j/(5/3)_j至2N，s_2N=−1/4。Jacobi双极留数付每个端点与共振前单位，故实际P(S,T)=m s0·Beta(J_ST)/2。非零反射权vλ平方在Fp但vλ不必在Fp；canonical读数仍保Φ_T(λ)^p，反射与Frob不混同，未宣指定cross单位。
-
-[R1259](results/R1259-original-j-quotient-division-endpoints-and-reflection-blocks.md)实际x=j/1728=4B(1−B)、Q=Q0(1−2B)R(x)，R为次数(N−1)/2的原Jacobi商。正输入T,U的Z=Ue·Ve^p+(1−x)^(m+1)Uo·Vo^p除R得商H，完整canonical G(T,U)=−12m²[H(0)−H(1)]/Q0；原零槽、中央节点及反射二点重数全保。各反射块det单位，混合槽仅在真实Frob交换支消失；不将局部完美或端差形式当指定非零。
-
-[R1261](results/R1261-original-canonical-Gram-Cartier-minor-and-bordered-determinants.md)保原两单项基，detG+/detG−=6m²Q0^(2−2a)；实际A_C去末列的A0有精确unit χ(discQ)(−1/2)^N(1/2)_N²/(Q0⁴discQ²)。同一canonical G(TA,T)与det[B_C|T]、G(TA,TA)与det(A_CB_C)的外因子全定。实际s²(sp)²=λ^(2a)、s^(p−2)=λ^ℓ各别保，不由A0非零推AB或Tstar增广可逆。
-
-[R1262](results/R1262-original-infinity-Cartier-column-and-canonical-CM-unit.md)把原负输入只增至b^m，其微分在各∞仅二阶无留数极，真实Cartier输出T∞仍为原正块全纯列。SS身份以最小多项式三次短余数合法扩展；原Wronskian余核给G(TA,C_(b²P))=−6m²[B^N]P，所以G(TA,T∞)=−6m²全p单位，增广Cartier同构。Tstar的原cross恰其唯一逆像最高项；尚不把T∞认作Tstar或MW方向。
-
-[R1264](results/R1264-original-two-complete-period-rows-and-mixed-CM-contact.md)原L在同一F,G与Y变换下准确成为W=F^−1/2G^−5/2的两行提系数；L(r^N)=17/(96A1)全p单位，L(TA)是另一指定H_N读数。实际paired/even-Hecke族仍位于L=0，前N−1个DT jets消去时e=7Nd/16；末jet再零才给接触≥N+2，尚无度矛盾或指定末列入像证明。
-
-[R1266](results/R1266-original-good-Gauss-resonance-and-complete-period-poles.md)字面F/G在α=(p+1)/3首共振处由原Q双极分解精确给pFα=−Q0²；G至2α仍整。完整两行W与实际CM行H在α的p倍读数分别Q0²/2、−3Q0²/2，在2α首p²倍读数同为3Q0⁴/8。仅处理原字面系数与精确范围，不由这些更高极反推指定H_N或L(TA)非零。
+R1257同一最高KS/full-six回返及相位给good Hecke检测N≤12p；Q属实际odd Hecke像，全部MW族是Aeven同系数两deck。R1264两完整period行共用W=F^−1/2G^−5/2，L(r^N)=17/(96A1)unit；L(TA)=4/3[X^N]r^−2/3F^1.5G^.5仍未非零。同族L0使前N−1 jets消去后e=7Nd/16，末jet亦零才contact≥N+2。R1266字面Gauss首共振α=(p+1)/3与2α双极已精确付清，不反推较低指定period非零。
 
 [R1268](results/R1268-original-integral-Hecke-regular-module-and-period-ideal-saturation.md)同一W晶体格的a1有限检测整地给A≅Λ*≅Λ，End饱和/commutant皆A且Q∈Aodd。原完整v=xe+qye在R=Aeven/Ann q给I=(xbar,y)；全部even-Hecke行M=R(y,−xbar)，精确Hom(Msat/M,F/W)=Isat/I，新增modp维数=dimRk/Ik−rkAnn I。不得删除inactive块，饱和仍在原Λ*，最后mixed jet继续。
 
@@ -144,6 +113,8 @@ R1221第二PD给redD=A_aT，2n非零Smithunit；actual CM image识别kerT为饱�
 [R1273](results/R1273-original-integral-Abel-jets-and-period-ideal-last-CM-column.md)：原归一Abel向量V(w)=π₀^(−a−2m)log_H f(E_m AJ(x(w)))的真实系数给z_j=yX_j−x₀Y_j∈I。饱和行格对偶准确为I，末一次项可达iff z₁∉Σ_(j≥2)Wz_j+pI；ambient残行的整提升只改pI。显式Γ图、P°=rⁿ+17g₀/(96h)给同一完整profile的单位末jet；原未饱和族准确条件P°∈im O，仍待证明。
 
 [R1274](results/R1274-original-primitive-CM-BT-quotient-and-local-point-divisibility.md)：在原双PD厚化中对整个CM高度二晶体消去共同p幂，得实际本原ψ:H→C和i:C→H，ψi=[p^s]，s=v_pη。深tame固定形式点经原log准确同构W、Λ；原点PC及负部q前驱P′的有限局部商为W/(η,b₀,b₁)=R/(I,λ)。额外p≡2,5(9)充分大行可核b₀特征零非零，仍不提供mod p单位或全局除点。
+
+[R1275](results/R1275-original-marked-elliptic-Lame-CM-period-and-bounded-primitive.md)：原Fermat/good坐标实际给U=γbz、V=v₀(b³−z³)，κ_E=γ/(2v₀)，原PF化(D²+U/4)f=0。全局f₁=zbQ(z³)/Q₀的C(ω/f₁²)=−Q₀²ω；同源部分分式给Σ(Df₁(P))^(−2)=Q₀²/δ，并显式Z₀∈k[U³]、deg g与(D²+U/4)Z₀=−2(Q₀²/δ)(UD+V)f₁。原端点F的有限表达与L(TA)=4/3[t^(m−1)]zf₀⁴保准确相位；两个实际周期共同零仍待排。
 
 ## O5：原固定 Y 的有效断点
 

@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：cb540bae84af0925d12ec1660c728cc3f0c49320**（2026-11-29T00:57:07Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：c43cb4d0648948a0fe22e14bf0ae28bacabb774b**（2026-11-29T00:59:16Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 23:26UTC执行环境失联，候选blob保全，既有公开publisher真pull/rebase/push未改边界；23:37重建blob:none/depth256部分clone并恢复CLI。23:56UTC pull因workspace磁盘满失败，保全未推R1252 patch后仅搬本会话副本到/tmp并保持原路径；候选仍存workspace。所有回执沿log。数学程序仅公开Actions，本地只文本/git/metadata；root管main，代理candidate。新代理gpt-6.2-astra/ultra；每结论即推，非快进立即rebase重试。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H逐字前态](handoff-archive-2026-11-29-before-integral-Hecke-period-ideal.md)、[最新open前态](open-archive-2026-11-28-before-CM-Frobenius-source.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H逐字前态](handoff-archive-2026-11-29-before-marked-Lame-period.md)、[最新open前态](open-archive-2026-11-29-before-integral-period-jets.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支与未付全局门
 
@@ -38,25 +38,19 @@ R1267整j的全标记包/Tate对偶在唯一p位满足有序Hilbert必要式；�
 
 ## O4：同一actual格、完整MW与指定CM盘
 
-固定p=12g−1=6N+5、m=3N+2、a=m²、e0=m(p+1)、r=1−b³、A=bQ(b³)。R1218–24原Serre tensor/image与第二PD/Fil主极化已付；D=π^(−2m)f*是原余切同构，df余核(π^(p−1))^(2N)⊕π^p。Lie=RΛ，B=P(Π·,·)完美，Q=TΠ自伴、Dδ自伴且反交换。Π只在full crystal。
+固定p=12g−1=6N+5、m=3N+2、a=m²、e0=m(p+1)、r=1−b³、A=bQ(b³)。R1218–24的原Serre tensor/image、双PD和主极化给D=π^(−2m)f*、Lie=RΛ、B=P(Π·,·)完美、Q=TΠ自伴且与Dδ反交换；Π只在full crystal。df余核(π^(p−1))^(2N)⊕π^p，正方向额外π不删。v=π^(−a−2m)enew logH f(E_mP)∈Λ，实际B(DδQcv,·)杀wholeMW及其整饱和。
 
-原完整vH=π^(−a−2m)enew logH f(E_mP)∈Λ；B(DδQvH,·)由真实split-Hecke/F0平衡杀whole MW及实际整饱和。vT与SS-Frob相位、DTA=A、Tstar回−br^N都保留。严禁用单deck/任意Serre向量替原两deck完整族。
+R1233原完整L=[Y^(N+1)]T/A、实际SS/Frob字典、同c1前N个DT混合jets与完整p³盘旗标已付。public run46199170720/job141147258821，source e7241b4274038dbaf7b244b333615fee30a36bc3：59/71/83秩9/11/13且末列入像；旧cross run46195606859/job141135977211同3p。均仅有限证据，不重跑/扩扫，不以单deck代全族。
 
-R1233实际L=[Y^(N+1)]T/A，原G±给配对族；同c1的前N个DT混合jets含最后标准列才付原p³盘。已付有限run46199170720/job141147258821，source e7241b4274038dbaf7b244b333615fee30a36bc3：59/71/83满秩9/11/13且末列入像；仅有限证据，不重跑扩扫。旧cross run46195606859/job141135977211同3p亦不重跑。
+R1253–66的canonical主部/Jcan、Beta矩、j商端差、A0增广行列式、T∞与字面Gauss共振沿本次逐字前态。T∞满足G(TA,T∞)=−6m²unit但非任取MW方向。原W=F^−1/2G^−5/2给L(r^N)=17/(96A1)unit；L(TA)=4/3[X^N]r^−2/3F^1.5G^.5未证非零，不能以更高共振或其它泛函替代。
 
-R1253–55原SS主部/规范Jcan与hℓ^-1单位已付，指定Frob分子仍未非零；R1258有限Beta矩、R1259原j商长除端差都保Frob。R1261原G比与A0子式单位精确等价canonical cross/自Gram到增广det/AB，未证明AB单位。R1262真Cartier无穷补列T∞满足G(TA,T∞)=−6m²单位，但非原Tstar/MW方向。
+R1257/68实际a1检测N≤12p给整Hecke A≅Λ*≅Λ、Q∈Aodd；v=xe+qye，R=Aeven/Ann q，I=(xbar,y)。同一even-Hecke行M=R(y,−xbar)，Hom(Msat/M,F/W)=Isat/I，保inactive与原Λ饱和。R1269原CM范数/同余理想ηW、R/(q²)=W/η，T∞给真实负前驱；R/(I,q²)=W/(η,b₀,b₁)，两剩余周期同尺度L(TA)、L(b²B~⁻¹TA)。R1270每个残local socle的双周期测试均须保整条剩余域线，非一向量trace。
 
-R1257同一最高KS/full-six回返及相位给good Hecke检测N≤12p；Q属实际odd Hecke像，全部MW族是Aeven同系数两deck。R1264两完整period行共用W=F^−1/2G^−5/2，L(r^N)=17/(96A1)unit；L(TA)=4/3[X^N]r^−2/3F^1.5G^.5仍未非零。同族L0使前N−1 jets消去后e=7Nd/16，末jet亦零才contact≥N+2。R1266字面Gauss首共振α=(p+1)/3与2α双极已精确付清，不反推较低指定period非零。
+[R1273](results/R1273-original-integral-Abel-jets-and-period-ideal-last-CM-column.md)实际Abel系数c_j=X_je+qY_je给z_j=yX_j−xbarY_j∈I，饱和末列条件恰z₁∉Σ_(j≥2)Wz_j+pI。ambient残行任意整提升只改pI；Γ完整核图与P°显式单位末jet，原未饱和条件P°∈im O。必须同一r、两deck及跨因子同一关系系数；实际非包含继续。
 
-[R1268](results/R1268-original-integral-Hecke-regular-module-and-period-ideal-saturation.md)同一W晶体格的a1有限检测整地给A≅Λ*≅Λ，End饱和/commutant皆A且Q∈Aodd。原完整v=xe+qye在R=Aeven/Ann q给I=(xbar,y)；全部even-Hecke行M=R(y,−xbar)，精确Hom(Msat/M,F/W)=Isat/I，新增modp维数=dimRk/Ik−rkAnn I。不得删除inactive块，饱和仍在原Λ*，最后mixed jet继续。
+[R1274](results/R1274-original-primitive-CM-BT-quotient-and-local-point-divisibility.md)在同一双PD除整个CM晶体共同p幂，得实际ψ:H→C、i:C→H与ψi=[p^s]。深tame固定点准确为W、Λ；原PC与q前驱P′给局部商W/(η,b₀,b₁)。额外p≡2,5(9)充分大行b₀特征零非零，不推模p单位或全局除点。
 
-[R1269](results/R1269-original-integral-CM-congruence-and-terminal-periods.md)原整Frobenius Hecke order中χ-dual a本原且a²=ηa，实际CM范数理想恰χ(Ann kerχ)=ηW；真实Rosati源付η≠0及generic idempotent。R/(q²)=W/η、q²唯一非unit Smith及整fiber product准确。T∞给qw_h=g−(η/ρ)h，R/(I,q²)=W/(η,B(g,v),B(w_h,v))；非unitη时两原读数同尺度为L(TA)、L(b²B~⁻¹TA)，共同非零未付。
-
-[R1270](results/R1270-original-period-ideal-socle-and-two-CM-period-criterion.md)在足够有限unram系数扩张后，每个实际Rk局部Frobenius因子的socle为k线，w=qse是真even-Hecke共同特征向量；I在该因子非unit恰L(U)=L(CσU)=0，两槽共用已定非零尺度。未扩域则须整条κ-socle上双泛函都零，不能只读一个trace。仍保inactive与原混合末jet，未以测试U添whole-MW方向。
-
-[R1273](results/R1273-original-integral-Abel-jets-and-period-ideal-last-CM-column.md)：原归一Abel向量V(w)=π₀^(−a−2m)log_H f(E_m AJ(x(w)))的真实系数给z_j=yX_j−x₀Y_j∈I。饱和行格对偶准确为I，末一次项可达iff z₁∉Σ_(j≥2)Wz_j+pI；ambient残行的整提升只改pI。显式Γ图、P°=rⁿ+17g₀/(96h)给同一完整profile的单位末jet；原未饱和族准确条件P°∈im O，仍待证明。
-
-[R1274](results/R1274-original-primitive-CM-BT-quotient-and-local-point-divisibility.md)：在原双PD厚化中对整个CM高度二晶体消去共同p幂，得实际本原ψ:H→C和i:C→H，ψi=[p^s]，s=v_pη。深tame固定形式点经原log准确同构W、Λ；原点PC及负部q前驱P′的有限局部商为W/(η,b₀,b₁)=R/(I,λ)。额外p≡2,5(9)充分大行可核b₀特征零非零，仍不提供mod p单位或全局除点。
+[R1275](results/R1275-original-marked-elliptic-Lame-CM-period-and-bounded-primitive.md)：原Fermat/good坐标实际给U=γbz、V=v₀(b³−z³)，κ_E=γ/(2v₀)，原PF化(D²+U/4)f=0。全局f₁=zbQ(z³)/Q₀的C(ω/f₁²)=−Q₀²ω；同源部分分式给Σ(Df₁(P))^(−2)=Q₀²/δ，并显式Z₀∈k[U³]、deg g与(D²+U/4)Z₀=−2(Q₀²/δ)(UD+V)f₁。原端点F的有限表达与L(TA)=4/3[t^(m−1)]zf₀⁴保准确相位；两个实际周期共同零仍待排。
 
 ## O3/O5/O6及永久边界
 
