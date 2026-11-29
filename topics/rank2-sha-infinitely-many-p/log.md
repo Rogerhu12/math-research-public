@@ -408,3 +408,7 @@ Weston对固定CM伴随的真正H²消失及Euler公式给旧H¹(K,L)=Fp·w；w�
 ### 2026-11-29 16:13:37 UTC — R1079 §18
 
 固定原389a1的每个M=pᵇ|gcd(q+1,a_q)，真实全射影q标架上F=ΣjP_j与其整移位差下降为紧Cartan曲线Y上的E[M]扭体。尖点次数q−1消完整常数项，给满G_Q同态θ_b:J_Y[M]→E[M]及真Hecke/双负号；对完整CM父迹，原c_b(q)=θ_b* Kummer(P_q,K)在全域成立。Zhang原各层定义使通常坏杀所有这些真实像；指定父迹非零仍未证明。 [全文](results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)。单结论即推；备用API公开14c9f05974ce929e4ee6d6984dff8fa8f8c753e8、私库f341d25ecccc687630d013df3b1af3fc726322f0，四README/QUEUE保持；最新实际pull仍为公开14:53:03/私库14:53:10，16:04:56执行器重试仍无环境，未以API冒称小时pull。
+
+### 2026-11-29 16:26:57 UTC — R1079 §19
+
+同一满θ_b的真核给B_b=J_Y/kerθ_b及λ_bπ_b=[pᵇ]；自然Kummer图把原c_b(q)精确接到指定有理点P_q^Q=Tr_K/Q(P_q,K)/2。原复共轭号为+，二次限制单射，因此c_b(q)非零当且仅当该指定点不在λ_b的有理像。任意MW点或θ满性不能替代它。 [全文](results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)。单结论即推；备用API读公开c309f3805a1edb1f2bfba42cb1ae5c5b9d2f688b、私库5a20d709b709b1b18c1da8831f6ecac48366337b，四README/QUEUE保持；最新实际pull仍公开14:53:03/私库14:53:10，16:23:53执行器重试仍无环境，API未冒称pull。

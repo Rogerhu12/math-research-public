@@ -131,3 +131,75 @@ $$
 $$
 这里的各层量词来自原固定曲线的 Kolyvagin 系统，不借另一条升层 RM 曲线的高精度定理。$\theta_b$ 满及 (CT4) 非零，并不等于指定完整父迹 (CT6) 的像非零。无穷研究 $p$ 上的实际非零仍须继续证明。
 
+## 19. 指定有理 Heegner 点的真实同源整除性
+
+保持 §18 全部原标号和 $M=p^b$。写 $J=J_Y$，令
+$$
+ K_b=\ker(\theta_b:J[M]\to E[M]),\qquad
+ B_b=J/K_b,\qquad \pi_b:J\longrightarrow B_b .
+$$
+这是定义在 $\mathbf Q$ 上的真实阿贝尔簇和同源。因为 $[M]$ 杀掉 $K_b$，它唯一分解为
+$$
+ J\xrightarrow{\pi_b}B_b\xrightarrow{\lambda_b}J,
+ \qquad \lambda_b\pi_b=[M].
+\tag{CT8}
+$$
+§18 的满性给实际 $G_{\mathbf Q}$ 模同构
+$$
+ \ker\lambda_b=J[M]/K_b\xrightarrow[\theta_b]{\ \sim\ }E[M].
+\tag{CT9}
+$$
+不对 Hecke 合同模除任何可能含 $p$ 的指标。
+
+对任意特征零域 $F$ 和 $z\in J(F)$，在代数闭域中取 $[M]R=z$。$\pi_b(R)$ 是 $z$ 的 $\lambda_b$ 原像，所以同一个 cocycle 直接给
+$$
+ \delta_{\lambda_b,F}(z)=
+       \theta_{b*}\operatorname{Kum}_{M,F}(z).
+\tag{CT10}
+$$
+同源余核被 $M$ 杀掉，故此式唯一延伸至 $J(F)\otimes\mathbf Z_{(p)}$，而其核恰为
+$\lambda_b(B_b(F)\otimes\mathbf Z_{(p)})$。这里用 $\mathbf Z_{(p)}$ 只支付前节真实尖点次数和下面的二次迹，不改变 $p$ 整除性。
+
+令 $c$ 是 $K/\mathbf Q$ 的非平凡元，定义具体有理点
+$$
+ \mathcal P_q^{\mathbf Q}
+      =\frac12\operatorname{Tr}_{K/\mathbf Q}\mathcal P_{q,K}
+      \in J(\mathbf Q)\otimes\mathbf Z_{(p)}.
+\tag{CT11}
+$$
+原 $E=389{\rm a}1$ 的根号是 $+1$。在
+[Zhang, §3.7, (3.23)–(3.24)](https://math.mit.edu/~wz2113/math/online/Kconj.pdf)
+中，原单素类的复共轭号是
+$\epsilon(E)(-1)^{\nu(q)+1}=+1$；因此 $c\,c_b(q)=c_b(q)$。
+由 (CT6)、(CT10) 和限制与迹的相容性，
+$$
+ \begin{aligned}
+ \operatorname{res}_{K/\mathbf Q}
+       \delta_{\lambda_b,\mathbf Q}(\mathcal P_q^{\mathbf Q})
+   &=\tfrac12\left(c_b(q)+c\,c_b(q)\right)\\
+   &=c_b(q).
+ \end{aligned}
+\tag{CT12}
+$$
+这个论证直接使用全域类的已知共轭号；无须另行猜测几何 CM 点在正规化子、$W_{389}$ 及尖点常数下的代表。
+
+因为 $[K:\mathbf Q]=2$ 与 $p$ 互素，corestriction 与 restriction 的复合为可逆的 $2$，故
+$$
+ H^1(\mathbf Q,E[M])\longrightarrow H^1(K,E[M])
+$$
+单射。于是得到精确等价
+$$
+ \boxed{\quad
+ c_b(q)\ne0
+ \quad\Longleftrightarrow\quad
+ \mathcal P_q^{\mathbf Q}
+   \notin\lambda_b\bigl(B_b(\mathbf Q)\otimes\mathbf Z_{(p)}\bigr).
+ \quad}
+\tag{CT13}
+$$
+若在 $J\otimes\mathbf Z_{(p)}$ 先施真正交换的双负幂等元
+$e=(1-n_q)(1-W_{389})/4$，则由 (CT3) 有 $\theta_b e=\theta_b$；
+用 $e\mathcal P_q^{\mathbf Q}$ 替换 (CT11) 不改变 (CT12)–(CT13)。
+
+特别地，原通常 $\Sha(E/\mathbf Q)[p^\infty]$ 无限时，(CT7) 使每个允许 $q,b$ 的这个指定点都落入上述实际同源的像。这里既没有把 $B_b$ 的任意 Mordell–Weil 非零点当成 $\mathcal P_q^{\mathbf Q}$，也没有由 $\theta_b$ 满射推出该点的像非零。后者仍是接续要证明的实质。
+

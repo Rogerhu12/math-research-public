@@ -863,3 +863,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1079 §18：原各层单素类的全域Cartan扭体
 
 **已证明。** 固定原389a1的每个M=pᵇ|gcd(q+1,a_q)，真实全射影q标架上F=ΣjP_j与其整移位差下降为紧Cartan曲线Y上的E[M]扭体。尖点次数q−1消完整常数项，给满G_Q同态θ_b:J_Y[M]→E[M]及真Hecke/双负号；对完整CM父迹，原c_b(q)=θ_b* Kummer(P_q,K)在全域成立。Zhang原各层定义使通常坏杀所有这些真实像；指定父迹非零仍未证明。 [完整证明](results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)。
+
+### R1079 §19：指定有理 Heegner 点的真实同源整除性
+
+**已证明。** 同一满θ_b的真核给B_b=J_Y/kerθ_b及λ_bπ_b=[pᵇ]；自然Kummer图把原c_b(q)精确接到指定有理点P_q^Q=Tr_K/Q(P_q,K)/2。原复共轭号为+，二次限制单射，因此c_b(q)非零当且仅当该指定点不在λ_b的有理像。任意MW点或θ满性不能替代它。 [完整证明](results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)。
