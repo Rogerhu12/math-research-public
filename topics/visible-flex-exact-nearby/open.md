@@ -169,3 +169,5 @@ TC已全7724；TC96BLOCK只排除两旧各向同性预算，不称true奇异。A
 FLATRIMS：两完整moving rims已到真flat collars、空间period闭合；intrinsic holonomy非零，仍两口待填，新领圈reach未付。
 
 OPENSHAPE：同κ̄下全解析腰至多余维1，有限真实端口可同时固定且保∞自由；共同偏差是输出，绝不能置零。
+
+CAPINVERSE：真regular球面帽的全高N已逆；其全M及低3个N是同解输出，真实两缝尚须同时匹配。

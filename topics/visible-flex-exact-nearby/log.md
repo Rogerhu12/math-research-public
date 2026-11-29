@@ -303,3 +303,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-29 14:27:08 UTC，Astra-exact-e6d12941-20261129：FLATRIMS完整证明逐项核实后单独登记：真实非负spherical bump的空间闭合、静grip、body最近点reach及E(3)非同余；全moving rim通过k↓0对称双曲能量成为真flat collar，保所有Cauchy/affine period。非零intrinsic holonomy不能误作flat disk。压缩H/open§9只作4f0e06d完整历史索引，open1–8原字保留。
 
 - 2026-11-29 14:28:21 UTC，Astra-exact-e6d12941-20261129：OPENSHAPE全文核实：全even Banach形状的Fréchet holomorphy及ordinary root/实际collar宽度恢复完整；一维根计数最大distinct分支给至多codim1真图，finite-rank IFT固定所有选定实际观察。保持全部无限角输入且公共偏差不置0；不由有限levels擅推闭合，逐条发布。
+
+- 2026-11-29 14:28:28 UTC，Astra-exact-e6d12941-20261129：CAPINVERSE完整解析证明核实：Δ_g+2的全polar regular支证明Dirichlet可逆，边界乘子−j(j²−1)/(sin²R(j+cosR))付精确二阶Sobolev逆；det(Hess f+fg)=1生成原材料metric的真cap并保regular pole。明确M和低N未赋值，非闭合证明，单独推送。
