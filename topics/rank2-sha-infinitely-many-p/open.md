@@ -290,3 +290,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R1078§11：完整étale Gauss伴随与连续逆Tate的实际位损
 
 完整β层Gauss及其伴随为p−Tr，准确恢复原q；连续高层b⁻¹的真卷积为−p^{j−1}Tr模p^j，与有限wild角色区别。恢复首位须支付j−1位及真正原eτ的全球比较。 [同编号全文](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
+
+### R1078§12：真实双Tate权差、移动Miller切向与整局部移权
+
+原乘积与Hilbert杯确差两阶；真实移动y槽的相对K₂切向和二阶极留数实现固定−4M，整exp(pL log)支付当地两权。零厚符号p可除、未移动近似全推前为零，故须保真正深移动闭纤维。 [同编号全文](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。

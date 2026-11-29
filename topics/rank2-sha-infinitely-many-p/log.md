@@ -527,3 +527,9 @@ R1078 section 10 非FF后立即实际pull --rebase：公共已读f1d8c199ed18ddf
 ## 2026-11-29 04:45:13 UTC：R1078§11：完整étale Gauss伴随与连续逆Tate的实际位损
 
 根逐式核完整除点、真实群环、物理普通嵌入和全部进位；新N12明确点上Frob为[π]，不以局部标量β替换。原稿SHA 31766e78214247f80f605f44ed3735e8970fb50b457986070c48d2c6284e9cd2。同编号续登；没有把非定量非零或有限Tate角作为usual全Sha结论。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+## 2026-11-29 04:45:31 UTC：R1078§12：真实双Tate权差、移动Miller切向与整局部移权
+
+根逐式核完整除点、真实群环、物理普通嵌入和全部进位；新N12明确点上Frob为[π]，不以局部标量β替换。原稿SHA 1849f8becd2fcd2c69a2df1b88c06f6047923d8102d447342acd8c7ac6da92a7。同编号续登；没有把非定量非零或有限Tate角作为usual全Sha结论。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R1078 section 12 非FF后立即实际pull --rebase：公共已读6a6be4352f17f6abac5246f0c8e5df0c8ebd58ad（2026-11-29 04:45:43 UTC），根/本题README diff为空；更新本次未发布提交并重推。
