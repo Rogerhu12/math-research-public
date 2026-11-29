@@ -1,0 +1,251 @@
+{
+  "scope": "Exact binary shared-jet endpoint for the certified finite prefix, regardless of full DN.",
+  "run_id": 46307440448,
+  "job_id": 141485911218,
+  "head": "b8fbe7bcbf378841c6517505647be60f43f3ac6b",
+  "short_artifact": 15328566546,
+  "artifact_sha256": "93afc4351955900305aff409f4cd5d6c977810d476b0872b21778542d0b9624e",
+  "tensor_sha256": "e8d758d74170402e3a3f9a0031a30fd47cc7bed3fc6e67c0fa848c306bf6f315",
+  "trace_sha256": "ea0b6c1f98184b6f3d6b24bc0471b3fa92e7ff356659fc37e01347888d8f05fc",
+  "port_sha256": "fd2bdd92b8e76ef9746c60a9d2d66213ae796bb29fc96e1c111bac4ccbbb84c9",
+  "r58_physical_parameter_differences": [
+    "spacing",
+    "valleyControls"
+  ],
+  "cut": {
+    "global_material_meridian_endpoint": "4338845012623405/2251799813685248",
+    "shared_mean_z_s_ss": [
+      {
+        "exact": "5738496955344865/4503599627370496",
+        "display": 1.2742022893130456
+      },
+      {
+        "exact": "5925978151124211/72057594037927936",
+        "display": 0.08223946733504643
+      },
+      {
+        "exact": "492608823349071/281474976710656",
+        "display": 1.7500981050100641
+      }
+    ],
+    "oscillatory_height_l1": {
+      "exact": "411619145376718633511300655/158456325028528675187087900672",
+      "display": 0.00259768201302542
+    },
+    "z_min": {
+      "exact": "201493792962106561353463747025/158456325028528675187087900672",
+      "display": 1.2716046073000202
+    },
+    "z_max": {
+      "exact": "202317031252859998620486348335/158456325028528675187087900672",
+      "display": 1.276799971326071
+    },
+    "radial_projection_min": {
+      "exact": "5940637236385581937586977687/19807040628566084398385987584",
+      "display": 0.2999255339446259
+    },
+    "radial_projection_max": {
+      "exact": "5942791275125876049685136489/19807040628566084398385987584",
+      "display": 0.3000342851094611
+    },
+    "signed_trace_comparison": {
+      "H": {
+        "all_bits_equal": true,
+        "absolute_l1_difference": {
+          "exact": "0",
+          "display": 0
+        },
+        "differing_indices": []
+      },
+      "Hs": {
+        "all_bits_equal": true,
+        "absolute_l1_difference": {
+          "exact": "0",
+          "display": 0
+        },
+        "differing_indices": []
+      }
+    }
+  },
+  "upper_prefix_collars": [
+    {
+      "guaranteed_width": "7/100",
+      "first_original_span": 1581,
+      "exact_s_width": "322314200937739/4503599627370496",
+      "original_spans": 66,
+      "old_collar_z_min": {
+        "exact": "6261582486339577837695367533/4951760157141521099596496896",
+        "display": 1.2645165128422076
+      },
+      "old_collar_z_max": {
+        "exact": "202317031252859998620486348335/158456325028528675187087900672",
+        "display": 1.276799971326071
+      }
+    },
+    {
+      "guaranteed_width": "2/25",
+      "first_original_span": 1577,
+      "exact_s_width": "185950500541003/2251799813685248",
+      "original_spans": 70,
+      "old_collar_z_min": {
+        "exact": "3128137076861497221052143585/2475880078570760549798248448",
+        "display": 1.2634445036074857
+      },
+      "old_collar_z_max": {
+        "exact": "202317031252859998620486348335/158456325028528675187087900672",
+        "display": 1.276799971326071
+      }
+    },
+    {
+      "guaranteed_width": "9/100",
+      "first_original_span": 1574,
+      "exact_s_width": "101691679983361/1125899906842624",
+      "original_spans": 73,
+      "old_collar_z_min": {
+        "exact": "6252542576177252913270275391/4951760157141521099596496896",
+        "display": 1.2626909175234828
+      },
+      "old_collar_z_max": {
+        "exact": "202317031252859998620486348335/158456325028528675187087900672",
+        "display": 1.276799971326071
+      }
+    },
+    {
+      "guaranteed_width": "1/10",
+      "first_original_span": 1569,
+      "exact_s_width": "229338950667237/2251799813685248",
+      "original_spans": 78,
+      "old_collar_z_min": {
+        "exact": "97609186494233815011333565/77371252455336267181195264",
+        "display": 1.261569166798485
+      },
+      "old_collar_z_max": {
+        "exact": "202317031252859998620486348335/158456325028528675187087900672",
+        "display": 1.276799971326071
+      }
+    },
+    {
+      "guaranteed_width": "11/100",
+      "first_original_span": 1566,
+      "exact_s_width": "495868001442675/4503599627370496",
+      "original_spans": 81,
+      "old_collar_z_min": {
+        "exact": "3121504640273640183510851621/2475880078570760549798248448",
+        "display": 1.2607656838030605
+      },
+      "old_collar_z_max": {
+        "exact": "202317031252859998620486348335/158456325028528675187087900672",
+        "display": 1.276799971326071
+      }
+    },
+    {
+      "guaranteed_width": "3/25",
+      "first_original_span": 1562,
+      "exact_s_width": "271177813288963/2251799813685248",
+      "original_spans": 85,
+      "old_collar_z_min": {
+        "exact": "6238036367847750774113154447/4951760157141521099596496896",
+        "display": 1.2597614120811442
+      },
+      "old_collar_z_max": {
+        "exact": "202317031252859998620486348335/158456325028528675187087900672",
+        "display": 1.276799971326071
+      }
+    },
+    {
+      "guaranteed_width": "13/100",
+      "first_original_span": 1557,
+      "exact_s_width": "297520800865605/2251799813685248",
+      "original_spans": 90,
+      "old_collar_z_min": {
+        "exact": "389525010984001160046698349/309485009821345068724781056",
+        "display": 1.258623192150277
+      },
+      "old_collar_z_max": {
+        "exact": "202317031252859998620486348335/158456325028528675187087900672",
+        "display": 1.276799971326071
+      }
+    },
+    {
+      "guaranteed_width": "3/20",
+      "first_original_span": 1550,
+      "exact_s_width": "84743066652801/562949953421312",
+      "original_spans": 97,
+      "old_collar_z_min": {
+        "exact": "3111766293037417406279591423/2475880078570760549798248448",
+        "display": 1.2568323966780055
+      },
+      "old_collar_z_max": {
+        "exact": "202317031252859998620486348335/158456325028528675187087900672",
+        "display": 1.276799971326071
+      }
+    }
+  ],
+  "exact_positive_background_normalization": {
+    "lower": 130.62296317670308,
+    "upper": 189.25812271562003,
+    "lower_exact": "2297943469877461/17592186044416",
+    "upper_exact": "6658928210460203/35184372088832"
+  },
+  "exact_background_height": {
+    "lower": 0.019854925006999147,
+    "upper": 0.02576984452673435,
+    "lower_exact": "178837265725981/9007199254740992",
+    "upper_exact": "1856912995327943/72057594037927936"
+  },
+  "conditional": {
+    "premises": "For every time: actual prefix C0 at most .0025 to R11 in the common frame, complete equivariant C2 disk to axial pole, actual unmarked metric <=1e-6 relative to the q20 true radial g, R7 mark on a flat material cap. Other global gates remain.",
+    "radial_endpoint_lower": {
+      "exact": "147277990870354168164775317951/495176015714152109959649689600",
+      "display": 0.2974255339446259
+    },
+    "marked_meridian_length_squared_upper": {
+      "exact": "853031447439212133756534213919487962281851869/8112963841460668169578900514406400000000000000",
+      "display": 0.10514424372013857
+    },
+    "tail_z_excursion_squared_upper": {
+      "exact": "39946161611371574150212510631316350677166888599225121618685359239/2394524282602951341184917229922358099404279878411878400000000000000",
+      "display": 0.01668229547789274
+    },
+    "marked_tail_abs_z_lower": {
+      "exact": "22483063074464049648803281072909/19807040628566084398385987584000",
+      "display": 1.1351046073000202
+    },
+    "marked_tail_abs_z_upper": {
+      "exact": "27993289952406770347940480847091/19807040628566084398385987584000",
+      "display": 1.413299971326071
+    },
+    "marked_tail_radius_squared_upper": {
+      "exact": "825062961784531477621722778511949857635235330108743607762202281/392318858461667547739736838950479151006397215279002157056000000",
+      "display": 2.103041808950273
+    },
+    "complete_radius_upper": {
+      "exact": "170176259482293831/112589990684262400",
+      "display": 1.5114688121746218
+    },
+    "D_upper": {
+      "exact": "3023/1000",
+      "display": 3.023
+    },
+    "held_distance_lower": {
+      "exact": "144332584722725727/450359962737049600",
+      "display": 0.32048271752566243
+    },
+    "held_to_D_lower": {
+      "exact": "721662923613628635/6807190836770504704",
+      "display": 0.1060147924332327
+    },
+    "fixed_pole_pair_distance_lower": {
+      "exact": "22483063074464049648803281072909/9903520314283042199192993792000",
+      "display": 2.2702092146000403
+    },
+    "sufficient_reach": {
+      "exact": "9069/100000",
+      "display": 0.09069
+    },
+    "sufficient_curvature_upper": {
+      "exact": "100000/9069",
+      "display": 11.026574043444702
+    }
+  }
+}

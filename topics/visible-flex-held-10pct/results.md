@@ -323,3 +323,5 @@ R86 后续实际入口：[当前CLI修复与真实完整构造器](notes/2026-11
 - [R125：大G所需的实际六次与九次支撑谐波](results/R125-necessary-second-and-third-harmonics-at-large-support-gap.md)：不依赖模数的连续矩对偶及整数积分；给最终几何窗口的物理a2/a3必要值，不拒合法中间设计。
 
 - [R126：当前q20完整显示C²前缀的全域全相位连续metric](results/R126-actual-q20-complete-prefix-metric.md)：实际e8d758…整张量同源，1647原跨度/1704完整叶/解析中心/全角频132、零失败，算子误差≤4.6445680702690395e−8；实际全部源/精确有理界与18点交叉核。固定开放前缀，真实非线性尾/闭族和同g精化仍另付。
+
+- [R127：当前q20真实切口/积分、完整经线与条件闭尾支撑](results/R127-actual-q20-complete-meridian-and-slab-support.md)：本轮全24H/Hs与原trace逐位核同、新q20真实正归一/高度积分、BigInt全有理消费；条件e=.0025/.0105分别给10.6014%/10.0191%整像距离预算，护领+材料两区付条件尾支撑。实际完整闭尾、全域metric/K与新前缀支撑仍未付。
