@@ -8,7 +8,7 @@
 
 私库QUEUE认领已提交/读回bcba8eadc56ebae21d4c3a5311c2940dfbe8fb2a：进行中（Astra-held10-f9f458c8-20261129 / 2026-11-29）。12:31:04 UTC真实私库pull至5f8c42b46764ecf1373acfd361b272fb523bb660，README diff为空（blob 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a）、QUEUE核同。私工作树/workspace/library-files/held10-f9f458c8-private-sync，gitdir为同层held10-f9f458c8-git-storage/private.git；旧d648f55不重推。
 
-13:26 UTC起执行器再次失联；13:31:04起私库每小时实际pull存在客观缺口。API规则/QUEUE快照不算pull；恢复即两库pull --rebase。备用核读public 5ecae2b3fefb01a5f167ae132aa1c7b99393c59e、private 2fa3e5f523f9ea8eb18c219b0f91bb9b408a8893，三README同上述blob，QUEUE保持。
+13:26 UTC起执行器再次失联；13:31:04起私库每小时实际pull存在客观缺口。API规则/QUEUE快照不算pull；恢复即两库pull --rebase。备用核读public 498fd984e8ec954c9befd2d8f3f8d5d8c00093dd、private 2fa3e5f523f9ea8eb18c219b0f91bb9b408a8893，三README同上述blob，QUEUE保持。
 
 公工作树/workspace/library-files/held10-f9f458c8-public-worktree，gitdir为同层held10-f9f458c8-git-storage/public.git；/workspace/scratch/f9f458c83d56/math-research-public是其symlink。两次宿主unavailable时使用根§8小文本connector，不冒充pull；只迁移/恢复本会话目录。子代理依根§16用gpt-6.2-astra/ultra/fork none。H<10KB、单MD<100KB、open尽量<30KB、题<200MB；可再生数组不入Git/Release，令牌仅CLI。
 
@@ -33,17 +33,19 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129。
 
 ## 已证入口与并行真输入
 
-[R107](results/R107-actual-circle-center-and-shorter-material-window.md)准确圆心，[R108](results/R108-two-fixed-phase-euclidean-witnesses-by-cap-symmetry.md)完整E(3)定性判别，[R109](results/R109-exact-short-window-warm-reparametrization.md)S=.58同核换参；细节见[45c1版H](https://github.com/Rogerhu12/math-research-public/blob/45c1b85da007ab5f351cb29bbd070f8d50912d15/topics/visible-flex-held-10pct/HANDOFF.md)。各版递归保全部核读提交和源；不重复旧结论。
+[R107–R114细节与完整来源](https://github.com/Rogerhu12/math-research-public/blob/45c1b85da007ab5f351cb29bbd070f8d50912d15/topics/visible-flex-held-10pct/HANDOFF.md)保圆心、帽对称、准确换参和全部时间预算；递归保更早规则读头，不重做旧结论。
 
-[R111](results/R111-reflected-column-reach-and-threefold-diameter.md)任意镜像直柱保绝对reach、完整方向宽度及真三重群；[R112](results/R112-tall-column-short-window-whole-diameter-budget.md)新固定S=float(.36),k=.5,b=.3,Ω=.70,w=.01、柱长.568、D*=2.82。H面积.00568，条件held/D>.103457295、H径/D>.201449652；原48种子β[.394651003,.395602846]及完整六段/桥/尾半径≤1.41与K≤5000/423有充分预算。当前新warm已有限验收；其返回系数的λ1端核须重付，不搬旧β。
+[R111](results/R111-reflected-column-reach-and-threefold-diameter.md)插任意镜像直柱不降绝对reach。[R112](results/R112-tall-column-short-window-whole-diameter-budget.md)固定S=float(.36),k=.5,b=.3,Ω=.70,w=.01、柱长.568、D*=2.82；H面积.00568，条件held/D>.103457295、H径/D>.201449652。全组件R≤1.41/K≤5000/423仍需新真场支付，不搬旧β。
 
-[R113](results/R113-tall-window-exact-warm-anchor-and-uniqueness.md)在[.35,.40]证明S36同核根唯一、λ*∈(.375079,.375827)。[R110](results/R110-first-time-slab-metric-curvature-and-reach.md)及[R114](results/R114-rotating-reference-time-slabs-and-column-commutation.md)给完整时间弦metric/曲率/支持；插柱与时间弦交换，先证未插柱全图reach再插长柱。新前缀需真实环境Hessian B，桥尾需同场静态C0/C1/C2预算；已测warm六jet只作有限诊断。
+R113证明S36同核根在[.35,.40]唯一且在(.375079,.375827)。[R114](results/R114-rotating-reference-time-slabs-and-column-commutation.md)给同场全时间弦及插柱交换；先证未插柱全图reach，前缀需真实Hessian B，桥尾需全C0/C1/C2。已测warm六jet仅有限诊断。
 
 **另一实际输入继续**：[R115](results/R115-twofold-fixed-cap-orbits-and-q20-closure-window.md)由固定二重帽孤立极点、有限对称群及四相位计数给δE=max_t>0，无需活动矩或插柱。复用[R11](results/R11-continuous-prefix-geometry-and-embedding.md)已证q20/M24全前缀：真DN新前缀C0变化≤.0025，最终全部尾/帽|z|≥.321、同球半径≤1.6，加全σ≥.096、K≤125/12，则held/D>.10015、reach/D≥.03、H径/D≥.75。高幅真实非线性尾/接缝/同g加密仍未付。原q22/M32亦有接受前缀；其不同输入不继承R11数值。正在按原恢复链取q20/q22完整场；原场尚未恢复，不能称旧闭族已完成。λ<1无圆弧只阻柱握持，不能排除已固定双帽的H。
 
-真实Actions：S=.58 [46256332689](https://github.com/Rogerhu12/math-research-public/actions/runs/46256332689)/job141325665545准备1–4成功、科学5运行；S=.36 [46261793947](https://github.com/Rogerhu12/math-research-public/actions/runs/46261793947)/job141342917886准备1–5成功、科学6运行（13:48 UTC）。入口held10-r107-short-window.yml / held10-r111-narrow-window.yml，共用ci_short_window_bvp.py；直接各自λ1，必要warm延续/升频，真接受后原DN/own1。独立并发，不重启/取消，不把启动或未下载live日志冒内部接受。规则runner每50min真正pull，短期checkpoint不入Git/Release。
+[R116](results/R116-cap-held-column-and-rational-threefold-core.md)另给λ0/q=.1235的22项准确三重母核：全角.1505<ρ<5.939、h>.8234、|Γ|²<1.231，整数证书真返回。柱ℓ=.572把完整像见证降为两轴支持差.285919412；若最终D≤2.84及未插柱全reach≥.0852，held/D>.100675、reach/D≥.03，双帽H免圆弧。新G=Σ奇a的原维数坐标明确区分实际a1和状态q_sc，保全145+48方程；尚无该高幅全BVP/尾，不冒已成闭族。
+
+真实独立Actions：S58 [46256332689](https://github.com/Rogerhu12/math-research-public/actions/runs/46256332689)/job141325665545科学5运行，S36 [46261793947](https://github.com/Rogerhu12/math-research-public/actions/runs/46261793947)/job141342917886科学6运行（14:03 UTC），各自准备全过。共用ci_short_window_bvp.py：各自λ1→原DN/own1，必要warm/升频。不重启或取消、无内部接受回执。
 
 
 ## 正在执行与下一步
 
-新增独立mode2恢复→原真全尾入口：.github/workflows/held10-f9f458c8-m2-highq.yml 与 scripts/resume_f9f458c8_m2_highq.py，首次q20/M24、固定δ=.17150966322614214；q22/M32保独立选项。不把设计阶重生当固定g精化；因原scratch场失落才沿已发表成功链重建。源与workflow提交后读取真实run/job，不预报验收。只回推小结果/哈希，必要科学checkpoint短期3天。宿主恢复立即两库真正pull、README差异及QUEUE复核，保本地未推A/B/C/D长柱源；接续J6或按q20真实尾返回继续完整同g闭图/全部时间/精化/网格。文献与兄弟题开工检查已记录于713311f版H及递归历史。
+Mode2 [run46270725167](https://github.com/Rogerhu12/math-research-public/actions/runs/46270725167)/job141370802080，head8fb218263113aafd21fec99f85b6d254c581e7a1，14:03:36 UTC真启动；checkout/Python/历史源恢复/py_compile已过，第5步完整原q20科学运行。入口held10-f9f458c8-m2-highq.yml、resume_f9f458c8_m2_highq.py。q20/M24固定δ=.17150966322614214；原场失落才沿成功链重生，不算精化。q22是另一固定g。仅小结果/哈希回推与3天临时checkpoint。宿主恢复立即两库pull/README diff/QUEUE复核，保未推A/B/C/D源；继续真全场→完整同g闭图/全时间/精化/网格。文献开工检查在713311f版H及递归历史。

@@ -1,0 +1,54 @@
+{
+  "scope": "Exact lambda=0 core and cap-held column witness; no prefix or tail BVP accepted.",
+  "q_num": "123500000",
+  "common_denominator": "1000000000",
+  "modes": 22,
+  "integer_normal_support_numerators": [
+    "123500000",
+    "-27892984",
+    "16934251",
+    "-3568411",
+    "2405368",
+    "-2070547",
+    "-2320",
+    "-220289",
+    "226435",
+    "212457",
+    "-18036",
+    "2190",
+    "-83514",
+    "4957",
+    "-3950",
+    "17029",
+    "2883",
+    "-331",
+    "-1514",
+    "-923",
+    "103",
+    "20"
+  ],
+  "pure_rotation_stabilizer": "C3",
+  "phase": "pi/3",
+  "whole_column_length": "143/250",
+  "cap_height_or_sphere_global_tests": "on the same complete marked closed surface",
+  "exact_horizontal_support_gap": "285919412/1000000000",
+  "whole_D_budget": "71/25",
+  "certificate": {
+    "rho_above_0_1505": {
+      "leaves": 8,
+      "maximum_depth": 5
+    },
+    "rho_below_5_939": {
+      "leaves": 2,
+      "maximum_depth": 1
+    },
+    "support_above_0_8234": {
+      "leaves": 1,
+      "maximum_depth": 0
+    },
+    "radius_squared_below_1_231": {
+      "leaves": 2,
+      "maximum_depth": 1
+    }
+  }
+}
