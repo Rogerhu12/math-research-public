@@ -21,8 +21,8 @@
     "whole-darboux-annulus": {}
   },
   "schema": "R796-two-complete-real-annuli-and-three-Cartesian-constraints-v1",
-  "public_rules_read_commit": "19517b9c5a3b1f2a5e99671452315904585dc353",
-  "private_rules_read_commit": "a8483682952ac4e99d5d0db824a34c247e371379",
+  "public_rules_read_commit": "6cbc4c91bff89d1953ec2302873b18f80f413762",
+  "private_rules_read_commit": "b306f49500431c34cdc9cf1fe58a9e3e6de1a000",
   "entry_point": "topics/visible-flex-new-mechanism/scripts/r796_whole_position_solver.py",
   "workflow": ".github/workflows/visible-r796-true-Darboux-full-annulus-20261128.yml",
   "common_parameters": {
@@ -97,9 +97,16 @@
     "topics/visible-flex-new-mechanism/scripts/r796_complete_sparse_position_operator.py": "57b244d33b8080f560654389f496791014bafe6a57b654a6302d85a275e63b7c",
     "topics/visible-flex-new-mechanism/scripts/r796_true_material_and_full_shell.py": "bcfd3db37f871a574cdf3b22424d9cdfa3d28ceb58c6248a80074b3f1bc67909",
     "topics/visible-flex-new-mechanism/scripts/r796_whole_position_solver.py": "c583dae2e08759dc6bd91a17b1f153aba102e6e2959d157875f4ec0b4c48588e",
-    "topics/visible-flex-new-mechanism/scripts/r796_receive_completed_meridian.py": "2358ab64453b65fac86d4ce8f4629e8c537dff603e4c8bd41091b34f714f11cf",
+    "topics/visible-flex-new-mechanism/scripts/r796_receive_completed_meridian.py": "75aa5af1af0aa208432abbcf1ab926aee6e89ec37185b945b5c3f0ae43baf201",
     "topics/visible-flex-new-mechanism/results/R796-a-whole-Cartesian-annulus-from-the-actual-Darboux-meridian.md": "488dc6b45ce40f6c6d89f256b4443735b66c95ff757d60187ea8bff19b7880fb",
     ".github/workflows/visible-r796-true-Darboux-full-annulus-20261128.yml": "5e807a0cdd2d338f0c43b47e3db2298af25c7bcab0da18641dce79cd0b1cb4b9",
     "topics/visible-flex-new-mechanism/computations/r791-completed-meridian-provider-20261128.json": "623e4987d25cbb4f7a384b97001462963424ef50aafce1fc3a187b815f60c622"
+  },
+  "transport_recovery_from": {
+    "run_id": 46207804268,
+    "job_id": 141174410799,
+    "naturally_completed_at": "2026-11-29T00:44:27Z",
+    "scientific_evaluations": 0,
+    "administrative_error": "ValueError: ambiguous completed R791 continuation"
   }
 }
