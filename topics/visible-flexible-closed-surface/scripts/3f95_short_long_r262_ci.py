@@ -126,8 +126,11 @@ def main():
           "3f95_short_long_r262_window.py","3f95_short_long_r262_connector.py",
           "3f95_short_long_r262_ci.py","3f95_short_banded_bridge.py","3f95_short_curvature_bridge.py",
           "6a65-m12-global-common-cut-position-recovered.py","6a65-m12-weak-stress-recovered-v2.py"]
-    emit("input",dict(source_sha={s:sha(HERE/s) for s in srcs},git=subprocess.check_output(
-        ["git","rev-parse","HEAD"],cwd=TOPIC,text=True).strip(),numpy=np.__version__,scipy=scipy.__version__,
+    source_commit=os.environ.get("SCIENTIFIC_COMMIT") or os.environ.get("GITHUB_SHA")
+    if not source_commit:
+        result=subprocess.run(["git","rev-parse","HEAD"],cwd=TOPIC,text=True,capture_output=True)
+        source_commit=result.stdout.strip() if result.returncode==0 else "archive-with-file-hashes"
+    emit("input",dict(source_sha={s:sha(HERE/s) for s in srcs},git=source_commit,numpy=np.__version__,scipy=scipy.__version__,
         node=subprocess.check_output(["node","-p","JSON.stringify(process.versions)"],text=True).strip(),
         data_sha=sha(data),data_blob=recover.PREFIX_BLOB,physical_parent="raw original prefix; C=W=0; distinct from 5778"))
     subprocess.run(["node",str(HERE/srcs[0]),"6144",".2","1.75",str(raw)],check=True)
@@ -141,6 +144,20 @@ def main():
     common=dict(start=.77,end=1.24,shift=-.04,width=.30,decay=1.2,kw=.02,kappa=8.25,
                 weight=4.,damping=.001,inlet_modes=400,ring=proj,data=data)
     setup=api.Setup(SimpleNamespace(**common))
+    uc=np.linspace(0,np.pi/3,769)
+    initial=api.base.angular(setup.modes,uc,0)@setup.left_coef[0]
+    final=setup.point(setup.s1,uc)[0]
+    delta=final-initial
+    dist=np.linalg.norm(delta,axis=1)
+    horizontal=np.linalg.norm(delta[:,:2],axis=1)
+    if horizontal.max()<setup.L:
+        depth=np.sqrt(setup.L**2-horizontal**2)
+        center=setup.height-delta[:,2]
+        shift_interval=[float(np.max(center-depth)),float(np.min(center+depth))]
+    else:shift_interval=None
+    emit("physical_meridian_chords",dict(max_chord=float(dist.max()),material_length=setup.L,
+         worst_u=float(uc[dist.argmax()]),lower_strain_from_sample=max(0.,float((dist.max()/setup.L)**2-1)),
+         necessary_shift_interval_sample=shift_interval))
     emit("fixed_target",dict(source=setup.ring_sha,physical_m12_window=[setup.s0,setup.s1],
             scale=setup.scale,length=setup.L,axial_shift=setup.height,entrance_width=setup.width,
             f0=setup.f,p0=setup.p,fpp0=setup.mu2*setup.f,native_f_at_start=setup.f/setup.scale,
