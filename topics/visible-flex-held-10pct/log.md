@@ -466,3 +466,8 @@ Slow36+B真实run46276621039/job141389201089，head ec0915db8a59689492225c025684
 ## 2026-11-29 17:09:08 UTC — s18真实status1与完整原Newton状态已读回
 
 [只读补充](notes/2026-11-29-f9f458c8-numeric-slow36-native-leaves.md)：原run确为maxNodes status1，415→1243→3727、8次J/QR返回，worst cell922、δ=.06451740702469237、a1=.12383147573071726。完整返回raw与最后J前nodal的不同SHA已登记；没有α/cost则不虚构。open同步S58实际接受/续算与旧slow36失败，不以未执行或图身份描述已执行失败。
+
+
+## 2026-11-29 17:10:22 UTC — slow36真端口受迫二阶母场与完整原生消费接口
+
+[二阶预测](notes/2026-11-29-f9f458c8-math-quadratic-resonance.md)：同实际δ/G/真D3,D6给a2≈8.28192453e−6，三层径向及三G出口呈三阶残差；24物理BC峰6.77146e−8。独立核完整张量与原生model/pscale/lift/taper/97BC消费，源入口精确锁原profile/port；这是正式母场及未运行原生候选，不代填原414格RMS或BVP接受，当前长作业保持。
