@@ -3,6 +3,7 @@
 import argparse
 import gc
 import hashlib
+import io
 import importlib.util
 import json
 import os
@@ -83,6 +84,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     for arg in ("historical-scripts","manifest","data","early","cap-box","out"):
         p.add_argument("--"+arg,type=Path,required=True)
+    p.add_argument("--wide",type=Path,help="Actual source of parent_wide_sha, default next to --cap-box as wide-box.json")
     p.add_argument("--allow-new-target",action="store_true")
     p.add_argument("--steps",type=int,default=20)
     p.add_argument("--peak-steps",type=int,default=12)
@@ -96,9 +98,36 @@ def main():
         raise ValueError("The actual 800de nested native driver must be read unchanged")
     if sha(o.data)!="359d491cd592962d467fdd538013977ee9a92070346de41c227d9ca3e1ef3bd0":
         raise ValueError("The original physical R21 receiver prefix changed")
-    if sha(o.cap_box)!="24f867b020b23dfc2359c7f3a140e4ecec0fa996bb8e09a6ea7b588ddbe60893":
-        raise ValueError("The original complete low-scale receiver geometry certificate changed")
+    cap_history=HERE.parent/"notes"/"2026-11-29-3f95-short-actual-nested-a-cap-receipt.json"
+    old_cap_sha="24f867b020b23dfc2359c7f3a140e4ecec0fa996bb8e09a6ea7b588ddbe60893"
+    if sha(cap_history)!=old_cap_sha:
+        raise ValueError("The original literal 1400-byte A cap receipt changed")
+    old_cap=json.loads(cap_history.read_bytes())
+    current_cap=json.loads(o.cap_box.read_bytes())
+    current_cap_sha=sha(o.cap_box)
+    wide=o.wide or o.cap_box.parent/"wide-box.json"
+    early_sha=sha(o.early)
+    wide_raw=wide.read_bytes()
+    if (current_cap["earlier_source_receipt"]!=early_sha or current_cap["parent_wide_sha"]!=sha(wide)
+            or json.loads(wide_raw)["earlier_source_receipt"]!=early_sha
+            or wide_raw.count(early_sha.encode())!=1):
+        raise ArithmeticError("Current cap, wide proof, and actual early source fail their byte binding")
+    previous_early=old_cap["earlier_source_receipt"]
+    original_wide=wide_raw.replace(early_sha.encode(),previous_early.encode())
+    if hashlib.sha256(original_wide).hexdigest()!=old_cap["parent_wide_sha"]:
+        raise ArithmeticError("The parent wide proof differs beyond its actual early-receipt link")
+    excluded={"earlier_source_receipt","parent_wide_sha"}
+    if {k:v for k,v in old_cap.items() if k not in excluded}!={k:v for k,v in current_cap.items() if k not in excluded}:
+        raise ArithmeticError("A mathematical bound, geometry, or source in the current cap changed")
+    early_data=json.loads(o.early.read_bytes())
+    replay_early=dict(early_data,seconds=4.172971698999959)
+    early_hash_if_timing_only=hashlib.sha256((json.dumps(replay_early)+"\n").encode()).hexdigest()
+    math_report=dict(current_cap_sha=current_cap_sha,original_cap_sha=old_cap_sha,current_wide=sha(wide),
+                     original_wide_except_early_link_rebuilt=True,exact_cap_math_and_all_sources_equal=True,
+                     current_early=early_sha,original_early=previous_early,
+                     early_matches_after_only_original_timings=early_hash_if_timing_only==previous_early)
     native=load(fp)
+    native.receiver.cap_budget(o.cap_box,o.early)
     o.out.mkdir(parents=True,exist_ok=False)
     baseline=o.out/"actual-96"
     captured={}
@@ -136,10 +165,23 @@ def main():
         raise ArithmeticError("Accepted physical field and its recovered frozen metric disagree")
     packet=baseline/"native-continuation-fixed.npz"
     with np.load(packet,allow_pickle=False) as z:
+        stored={k:z[k].copy() for k in z.files}
+        if str(z["cap_certificate"])!=current_cap_sha:
+            raise ArithmeticError("The actual frozen NPZ does not bind the actual current cap receipt")
         if not (str(z["target_sha"])==target and np.array_equal(z["physical"],D)
                 and np.array_equal(z["space"],frozen[0]) and np.array_equal(z["x"],frozen[1])
                 and np.array_equal(z["t"],old.common.t) and np.array_equal(z["g"],g)):
             raise ArithmeticError("The saved literal metric coefficients/domain do not reproduce this stage")
+    def archive_sha(arrays):
+        handle=io.BytesIO()
+        np.savez_compressed(handle,**arrays)
+        return hashlib.sha256(handle.getvalue()).hexdigest()
+    if archive_sha(stored)!=sha(packet):
+        raise ArithmeticError("The raw current NPZ cannot be reproduced with its literal arrays and metadata")
+    historical_metadata=dict(stored,cap_certificate=np.asarray(old_cap_sha,dtype=stored["cap_certificate"].dtype))
+    comparable_packet=archive_sha(historical_metadata)
+    math_report.update(actual_raw_packet=sha(packet),single_metadata_comparison_sha=comparable_packet,
+                       original_packet=HIST["packet"],comparable_to_original_packet=comparable_packet==HIST["packet"])
     own=[f for f in baseline.rglob("step-%03d.npz"%row["step"]) if sha(f)==row["field_sha"]]
     if len(own)!=1:raise ArithmeticError(("The accepted physical field needs one actual archive",own))
     with np.load(own[0],allow_pickle=False) as z:
@@ -150,10 +192,12 @@ def main():
     if actual["coefficient"]!=row["coefficient_sha"]:
         raise ArithmeticError("The recovered 96 coefficient identity changed")
     same={k:v==HIST[k] for k,v in actual.items()}
-    if not all(same.values()) and not o.allow_new_target:
+    physical_parent=(all(same[k] for k in ("target","common","field","coefficient")) and comparable_packet==HIST["packet"])
+    if not physical_parent and not o.allow_new_target:
         raise ArithmeticError(("Historical byte comparison failed. Independent rebounds need explicit permission",actual,same))
     proj.emit("actual_native_96_parent",historical=same,actual=actual,field_file=str(own[0].relative_to(o.out)),
-              classification=("original_target_and_field" if all(same.values()) else
+              cap_source_comparison=math_report,
+              classification=("original_target_and_field" if physical_parent else
               "original_target_new_realization" if same["target"] and same["common"] else "newly_bound_target"),
               old_common=row["common"],old_training=row["training"])
     common=(old.common.t.copy(),old.common.u.copy())
@@ -186,7 +230,7 @@ def main():
     a,b=[dense(proj,hot,st,x0,t,dense_g,o.angles) for st,x0 in ((old,x),(final,y))]
     amax=max(z["peak"] for z in a);bmax=max(z["peak"] for z in b)
     rec=dict(target=target,common_target=actual["common"],same_literal_metric_at_latitudes=proj.design.arrsha(dense_g),
-             physical=D,historical=same,actual_parent=actual,actual_child=child_row,
+             physical=D,historical=same,cap_source_comparison=math_report,actual_parent=actual,actual_child=child_row,
              fixed_latitudes=t.tolist(),angles=o.angles,coarse=a,fine=b,
              old_dense=amax,new_dense=bmax,dense_decreased=bmax<amax,three_grid=messages,
              old_tail=tail.material_bounds(proj,old,x,t,o.angles),
