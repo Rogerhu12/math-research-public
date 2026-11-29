@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **实测／λ=−µ全十二原来源普通返回与必要B38** — [2026-11-29-nzero-lambda-minus-mu-whole-twelve-first-pure-B38-cover-8542.md](notes/2026-11-29-nzero-lambda-minus-mu-whole-twelve-first-pure-B38-cover-8542.md)：run46316842494/job141515561437，0.414665230秒/0/RSS42440；全12/8投影先成，实际L0/Le泛gcd1后八标签回12实际分子/den，普通Kclr B46原返。去已付R8得B38次数38/39项/SHA1921c0b4，保A=D0和所有b分母纤维；0因式/域调用，不能报整λ空性。
+
 - **已证明／唯一2+2反向块内边T0整个原图闭合；全局T单位** — [2026-11-29-unique-two-pair-opposite-internal-edges-entire-Tzero-first-success-8542.md](notes/2026-11-29-unique-two-pair-opposite-internal-edges-entire-Tzero-first-success-8542.md)：唯一run46316964568/job141515951629，0.414575884秒/0/RSS37528；全64普通商、真四mean/P/N及8原分子先成，固定八序gcd2与实际den原返，字面W54²由2次真实短除完整普通DAG返回，保全部根/厚度。巨大展开乘子未算；与旧K/退化及U0证书合并付全局T/U，不迁h/k/r单位，继续一般J图。
 
 - **已证明／Z=2、−6 五坐标cusp与活动简单零根不相容；亏格二cusp整型排除** — [R150-appendix-unit211-Z-two-minus-six-five-coordinate-cusp-active-simple-zero-and-entire-genus-two-exclusion.md](results/R150-appendix-unit211-Z-two-minus-six-five-coordinate-cusp-active-simple-zero-and-entire-genus-two-exclusion.md)：真θ普通unit与两个配对给固定W3；实际五次polar二次余商的A²判别式经3阶及QQ2两阶伴随返回原1，保全部根、重数和∞，不置一般迹为零。完整P/N局部长度及已刊整A分歧/外部T排除覆盖整个pa(C4)=2 cusp型。U≠0节点+活动T尚开；0数学执行。
