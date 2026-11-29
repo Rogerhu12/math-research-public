@@ -366,3 +366,7 @@
 ## R831两真异号帽与一条固定斜材料环带
 
 [完整15636B证明](R831-one-slanted-annulus-through-two-actual-oppositely-signed-cap-bends.md)：plain R808在任意紧J⊂(0,.9]，近共同右入口的两实际帽确实异号弯曲。正端固定x材料线用O(v⁸)与真det −cv⁷保负Cauchy项；分开缓冲和退斜，含真实Christoffel的大内禀转率通过正交传递消去。六空间控制付全端位并贯通四整肩/两帽/全lip/全宽中央，同一材料域C²与片内.1821成立。仍未穿零相、全角或与R830中间域拼接。
+
+## R833原混合g穿零相的四完整肩环带
+
+[完整16245B证明](R833-the-actual-prebent-four-shoulder-annulus-through-zero-phase.md)：原R809全混合g*在真实q_x=.43端口的两正帽肩全K*<0及非零初角II均有全解析界；固定斜材料线以O(v⁴)/det −cv³保持负Cauchy项。六控在实际ε=2^-32下量化rank，真实CK/双曲与同SE3端位贯通四肩/两帽/整lip/全宽中央。统一固定材料域包含0到某正t*，初始准确F*、强C²和片内.1821；没有把R830/831宏观相或不同域拼作它的延拓。
