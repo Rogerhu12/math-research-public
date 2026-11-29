@@ -101,3 +101,8 @@
 ## 2026-11-29 05:01 UTC — Astra-held10-7c4e33ee-20261128 — 真逐stage λ1至第五DN独立入口
 
 [真实逐阶段λ1终态到第五DN的独立入口](notes/2026-11-29-analytic-real-stage-lambda-one-DN-frontier-preparation.md)：facf36/219286要求真实λ1接受、同完整stage argv/所有source/真实owner join，新schema保持旧07397/a1bea原函数与逐字导入，不伪controller状态。四source-only命令真0/0.257863s/14592KiB，无实际场/owner/DN；root全文审。第五仍完整postconstructor映射，未冒继承设计incremental资源。
+
+
+## 2026-11-29 05:09 UTC — Astra-held10-7c4e33ee-20261128 — stage桥与.512两完整步骤原件保存
+
+[stage桥及.512前两步完整原件保存](notes/2026-11-29-stage-frontier-and-complete-lambda512-steps-recovery.md)：13文件4050162B/14create真成功，guard15→actual16，453映射141127894B、旧440不变且新原件/副本全核。两完整Newton、原事件/清单、stage来源所有流和私库0457保；五空流因正式FILE_ZERO_BYTES拒绝改完整ZIP归档、准确还原合同齐，不改原字节或目标接受。

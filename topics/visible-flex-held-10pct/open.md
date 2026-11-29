@@ -6,6 +6,8 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[stage桥及.512前两步完整原件保存](notes/2026-11-29-stage-frontier-and-complete-lambda512-steps-recovery.md)：13文件4050162B/14create真成功，guard15→actual16，453映射141127894B、旧440不变且新原件/副本全核。两完整Newton、原事件/清单、stage来源所有流和私库0457保；五空流因正式FILE_ZERO_BYTES拒绝改完整ZIP归档、准确还原合同齐，不改原字节或目标接受。
+
 [.512完整初始及全闭图pair来源原件保存](notes/2026-11-29-lambda512-complete-initial-and-closed-pair-recovery.md)：29原件6146533B/30create全真成功，guard14→actual15，440件137077732B、旧411映射不变，原件/副本全SHA再核。真实入口/全初猜/自然完整RHS和preJ/全表，以及最终和草稿source-only回执保全；不复制活trace或冒目标接受。
 
 [真接受M48完整终态原件保存](notes/2026-11-29-accepted-M48-complete-final-durable-recovery.md)：61完整原件中13旧映射复用、48新及原清单49件27477517B，50create全真成功；guard13→actual14，411件130931199B、旧362映射不变，原件/副本再核。接受raw/physical/run和全部终态trace完整保全，未冒保存原已释放CSR/factor或完成闭族。

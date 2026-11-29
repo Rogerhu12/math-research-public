@@ -1,0 +1,22 @@
+{
+  "completed_utc": "2026-11-29T05:09:02.185401+00:00",
+  "actual_creates_succeeded": 14,
+  "new_file_mapping_count": 13,
+  "new_file_bytes": 4050162,
+  "all_new_original_and_uploaded_copy_hashes_verified": true,
+  "actual_index_version": 16,
+  "prior_440_mappings_unchanged": true,
+  "total_file_mapping_count": 453,
+  "total_file_bytes": 141127894,
+  "complete_zero_byte_original_streams_preserved_in_exact_archive": 5,
+  "index_sha256": "689a4a2e54d40ea5370e5e218eddb12390ca9e8a1b02765017438fad2bab5de2",
+  "index_replacement_receipt_sha256": "c9da9ee1fc4e79722b27996e78e08fcf79e8ae4b852f04d3c202f486b5f4c854",
+  "manifest_sha256": "8048fdb7062d42d4c5d00b558d0a2c9fed31f0997f7f0e5e05c20687f52283ec",
+  "all_local_metadata_applied": true,
+  "original_zero_byte_prepare_argument_rejection_preserved": true,
+  "completed_receipt": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/library-preservation-stage-frontier-complete-lambda512-steps-20261129-b/completed-saving-receipt.json",
+    "sha256": "0aab22c1253fe3ca24eab085fbb4b138d8a6650e657808e6c7355bc0e3129833",
+    "bytes": 810
+  }
+}
