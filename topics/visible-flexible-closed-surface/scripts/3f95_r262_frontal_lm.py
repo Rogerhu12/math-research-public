@@ -139,6 +139,12 @@ def main():
     for arg in ('scripts','out','grid','initial-field','query-cache'):p.add_argument('--'+arg,type=Path,required=True)
     args,_=p.parse_known_args();s=args.scripts.resolve()
     stream=load(s/'3f95_r262_stream_linear.py')
+    external=load(s/'3f95_r262_external_training.py')
+    def external_class(original,counts):
+        if hashlib.sha256(Path(original.__file__).read_bytes()).hexdigest()!=stream.STREAM_SHA:raise ValueError("Changed original training definition")
+        original.observe=external.observatory(original)
+        return external.class_for(original)
+    stream.stream_class=external_class
     native_check=stream.bounded_band_check
     source_sha=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
     def attach(core,counts):
