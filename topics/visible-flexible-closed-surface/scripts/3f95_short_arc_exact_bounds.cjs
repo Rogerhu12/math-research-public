@@ -76,6 +76,10 @@ function verifyArc(){
  const oldMax=U.div(sin(U).mul(cos(PI.div(6))));
  const support=A.mul(cos(PI.div(6)));
  lt(oldMax,"1.397","old full mother size bound");lt(".7819",support,"bare support");
+ const centralW=support.sub(Q(".020985").mul(2)).sub(Q("1.397").mul(".25")).div(sqrt(Q(1).add(Q(".404").pow(2))));
+ lt(".36",centralW,"complete central formal W support");
+ lt(Q("1.41725").pow(2).add(Q(".4").pow(2)),Q("1.8795").pow(2),"complete central radius budget");
+ lt(Q("2.194").add("1.41725").pow(2).add(Q(".633").pow(2)),Q("3.759").pow(2),"complete central mixed budget");
  const ratio=(a,b)=>Q(a).div(b);
  lt(".22137",ratio(".83213","3.759"),"conditional strong held ratio");
  lt(".06480",ratio(Q("4.24617").sub("3.759"),Q("3.759").mul(2)),"conditional strong Euclidean ratio");
@@ -83,7 +87,7 @@ function verifyArc(){
  return {scaleDigits:40,simpsonPanels:N,distinctChecks:[...new Set(checked)].filter(s=>s!=="trig argument below two"),
   M_low:show(lower.value),M_high:show(upper.value),A:show(A),w:show(W),amplitude:show(bb.amp),highRadius:show(bb.value),
   charTravel:show(T),wholeFootprint:show(foot),propagationReserve:show(margin),availableShoulder:show(xxAvail),
-  bareSupport:show(support),bareRadiusUpper:show(oldMax),quadratureError:show(lower.error)}
+  bareSupport:show(support),centralW:show(centralW),bareRadiusUpper:show(oldMax),quadratureError:show(lower.error)}
 }
 if(typeof module!=="undefined")module.exports={verifyArc};
 if(typeof require!=="undefined"&&require.main===module)console.log(JSON.stringify(verifyArc(),null,2));
