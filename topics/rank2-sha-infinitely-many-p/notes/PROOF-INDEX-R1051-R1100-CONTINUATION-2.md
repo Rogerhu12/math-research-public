@@ -398,3 +398,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1080：原整晶体平面的满射及共轭横截已证明**：原极化给H¹(F,T)完美对称格；两个本原极大各向同性格的generic交为一维，排除残余重合，故Hf¹(T)→Hf¹(B)整满射。显式L≠cL进一步给P⊕cP=H¹(F,V)；真c-eigen二阶全p局部为0，非零全局部值足以给奇部桥，但指定log标度与左二次非零仍缺。 [完整证明](../results/R1080-full-integral-crystalline-plane.md)。
+
+
+**R1081：CM−7原首formal核与完整水平Fourier已证明**：保全部原16标，首formal系数为(p−1)t·DlogU，实际Gauss=40√−7，split/inert变换使用正确q阶Weil对偶框。坏s≥4迫原S0,S1,S2零；惰q时前两恒零，唯有norm-circle二次仍待非零。深λ角色原norm回第一层，不能代替此门。 [完整证明](../results/R1081-cm7-native-formal-coefficient-and-horizontal-fourier.md)。

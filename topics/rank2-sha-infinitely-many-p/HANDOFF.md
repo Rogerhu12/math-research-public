@@ -11,7 +11,7 @@
 最新成功实际 pull --rebase（2026-11-29）：公开22:30:59 UTC，5012ef689d175b8043d2ccf4c61867a2a7460216；私库22:30:54 UTC，5cdf4f0ab65d0ad6a4c829386650c9323e531057。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 本地树 /dev/shm/rank2-public-worktree-20261129-2214、rank2-private-worktree-20261129-2214 各.git，根链接；blob:none/单main/cone+sparse-index。22:54私库补1024历史fetch报invalid index-pack，随后执行器transport disconnected恢复超时；23:17:58再次探针明确“No usable execution environment”。故暂API小文本备份，恢复立即检查两树或新部分克隆并实际pull；后续pull不重复截短浅历史。未删除别人文件。根store保全文、SHA/config及rank2_api_publish_helper；API不冒充真实pull。
-API读取（非pull）：公开 66d15890e5cefacff4ec0f350f8c9c51879c00ae；私库 4d27eb10d0f125d23d54da715666bd76844b1dfc；2026-11-29 23:23:46 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 5a3c1725fe0736319a718e2c4a22aa1adc80e0ff；私库 ccb1375652a3f38a41a71e1017cfe3b7431cc60a；2026-11-29 23:23:50 UTC；四README blob未变、QUEUE保持。
 
 ## R1080：原二阶、晶体与严格类
 
@@ -54,3 +54,6 @@ v22生产run46267290603/job141360000052于19:15:07 timeout21000s，2255商链/30
 
 
 [R1080：原整晶体平面的满射及共轭横截](results/R1080-full-integral-crystalline-plane.md)：原极化给H¹(F,T)完美对称格；两个本原极大各向同性格的generic交为一维，排除残余重合，故Hf¹(T)→Hf¹(B)整满射。显式L≠cL进一步给P⊕cP=H¹(F,V)；真c-eigen二阶全p局部为0，非零全局部值足以给奇部桥，但指定log标度与左二次非零仍缺。
+
+
+[R1081：CM−7原首formal核与完整水平Fourier](results/R1081-cm7-native-formal-coefficient-and-horizontal-fourier.md)：保全部原16标，首formal系数为(p−1)t·DlogU，实际Gauss=40√−7，split/inert变换使用正确q阶Weil对偶框。坏s≥4迫原S0,S1,S2零；惰q时前两恒零，唯有norm-circle二次仍待非零。深λ角色原norm回第一层，不能代替此门。
