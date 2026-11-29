@@ -73,6 +73,8 @@ R1399原两留数给d≤⌊(N+1)/3⌋、d≥1时3T≥2N−1，全部原函数/�
 
 [R1401](results/R1401-original-elliptic-Wronskian-and-square-root-defect-bound.md)：原d满足floor((3d+1)²/4)≤3(N−d)+1，故9(d+1)²≤2p+3、d=O(√p)。同一E₀的dτ=du/t、Y=uP/Q在P±各有s=p−1−3d接触；两组τ^i/τ^iY的普通Wronskian由真实两段指数Vandermonde非零。每点仅用D常数pth主部消τ极，全Y极度6(N−d)+2给ℓ(3d+1−ℓ)≤3(N−d)+1；原最高D阶≥p+1−√(2p+3)。仍未全排d≥2。
 
+[R1403](results/R1403-original-all-pole-Wronskian-and-wrapped-jet-defect-bound.md)：同原Y的全部实际极阶j_P满足每个1≤ℓ≤m：(ℓ+1)(2(q−ℓ)_++Σ(j_P−ℓ)_+)≤2(m−ℓ)，q=1+3d、m=(p−1)/2。两标记越p清列和每个大极的Vandermonde共同支付；无需假近顶W非零。故floor((j_P+3)²/4)≤p+1，特别6(N−d−T)+2≤√(4p+5)−3，含d0。d≤1仍待。
+
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 
 R1179与R1154/61、R1135及R1127/29原全部good-mask、CM α/isogeny尺度、p进carry、两twist共同z及全Cartier/Bol/Fay沿[逐字前态](open-archive-2026-11-29-before-ML-logarithmic-boundary.md)和原文。保principal、全部低卷积、Euler/Bernoulli零因子、同h的其余SS/Y根trace与共同纤维；不反除零值，不由跨盘单位推盘内注入，真实向量场闭性/高度/像排除仍待。p1019及旧有限窗口永久不扩扫。

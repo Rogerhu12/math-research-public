@@ -240,3 +240,5 @@
 - **原退化重数的统一平方根上界（已证明）**：[R1401](results/R1401-original-elliptic-Wronskian-and-square-root-defect-bound.md)：原d满足floor((3d+1)²/4)≤3(N−d)+1，故9(d+1)²≤2p+3、d=O(√p)。同一E₀的dτ=du/t、Y=uP/Q在P±各有s=p−1−3d接触；两组τ^i/τ^iY的普通Wronskian由真实两段指数Vandermonde非零。每点仅用D常数pth主部消τ极，全Y极度6(N−d)+2给ℓ(3d+1−ℓ)≤3(N−d)+1；原最高D阶≥p+1−√(2p+3)。仍未全排d≥2。
 
 - **原有理Heisenberg第二提升与固定二次Bernoulli门（已证明）**：[R1402](results/R1402-original-rational-Heisenberg-second-lift-and-quadratic-Bernoulli-obstruction.md)：原有理三尖基点锁定真实Heis纤维e_P∈H¹(Q,ε_dω²)，含s_B的IA剪切；原T上第二提升与全部p−2个正属循环商第二提升同零。非零则小域J=Kζp有普通类群ε_dω²商且p位全split；固定K₂消其Kummer对偶类群后只剩一条全单位线，Stickelberger及精确同余迫p|B_(p−2,ε_d)。Bernoulli为unit即全过第二箭头，逆命题/更高层未付。
+
+- **原两标记越特征阶消列及全部极型统一界（已证明）**：[R1403](results/R1403-original-all-pole-Wronskian-and-wrapped-jet-defect-bound.md)：同原Y的全部实际极阶j_P满足每个1≤ℓ≤m：(ℓ+1)(2(q−ℓ)_++Σ(j_P−ℓ)_+)≤2(m−ℓ)，q=1+3d、m=(p−1)/2。两标记越p清列和每个大极的Vandermonde共同支付；无需假近顶W非零。故floor((j_P+3)²/4)≤p+1，特别6(N−d−T)+2≤√(4p+5)−3，含d0。d≤1仍待。

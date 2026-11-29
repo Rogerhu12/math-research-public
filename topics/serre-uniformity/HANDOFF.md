@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：a29d167561131583e580faf91cd86169ac4003cb**（2026-11-29 16:56:47 UTC；终端 unavailable，远端compare核两README无变化；最后已核真实pull为ec9fbdab1bd3e28535d449cb9357b79d5f11d2bf，14:51:43Z）。每次pull检查diff，至少每小时；恢复终端立即真实pull。
+**公开两README已读提交：f2d02b38a3a930b1d811c3dd7ef2b4c1e3f75695**（2026-11-29 17:01:07 UTC；终端 unavailable，远端compare核两README无变化；最后已核真实pull为ec9fbdab1bd3e28535d449cb9357b79d5f11d2bf，14:51:43Z）。每次pull检查diff，至少每小时；恢复终端立即真实pull。
 
 CLI目录serre-live-20261129c为浅层partial/cone/sparse-index，仅results和根层；notes/旧史按需取。15:04起终端unavailable（16:53:40再核，整点真实pull仍受阻），按根规8小文本API发布；本地4a0b1f9a须在恢复时先保全，再真实pull核整课题，重复只能处理自身提交。此前满盘/断连恢复全过程沿归档log。root独占main；仅文本/git/metadata本地运行，数学只公开Actions；新代理gpt-6.2-astra/ultra，禁force。
 
@@ -42,7 +42,7 @@ R1380/82原三挠交叉、Norm_[2]Ψ、非对角盖和两带权迹全式见原�
 
 R1385原Ψ群A_p、∞惯性C_p⋊C_m/下跳m+1，全部p条E[3]仅diag；原π^*T/f^*T独立。真实h=η⁻¹六盖完整群μ₆^(p−1)⋊A_p，split由精确Kummer度与∏h_i=1模型给出。全部0/∞惯性及原两Cartier行沿原文/前态，群不可约不代非零。
 
-当前：R1402有理第二障碍/Bernoulli门已成；R1403全部实际极型界及R1404全循环商p局部深度在root核。O1续d≤1，O2续真实更高连接，global续同KS的Hecke primitive及原I/pI；O0–O6仍OPEN。
+当前：R1402有理第二障碍/Bernoulli门已成；R1403全部实际极型界已成；R1404全循环商p局部深度、R1405尖同源Selmer在root核。O1续d≤1，O2续真实更高连接，global续同KS的Hecke primitive及原I/pI；O0–O6仍OPEN。
 
 R1392：原a/b的光滑(2,2)式J和两条p导链给全平移张量秩2p−2−6d；同一apolar算子f↦𝒟_J(Jf)核维恰2+6d。三项矩阵、原常数及全部边界沿原文/本次逐字前态；e/K₄同零恰核维≥14，仍须≤8。
 
@@ -51,6 +51,8 @@ R1395：同一原e/K₄已精确校准为H_k、S=ΣH_jH_(j+k)/j；Dixon全pth差
 R1398原三Lang投影的Fermat/Beta全式和两±Q首项相位见原文；h=p−2−3d时D^(h−1)f₁/₂准确为−(c*/δ)β^p/α^p，D^h皆零，仍读同一原d。规范I_j′及一阶源已付，端点1/2阶零不代最高导阶。
 
 R1399/1401：原两留数先给d≤⌊(N+1)/3⌋；同一椭圆两点Wronskian进一步给floor((3d+1)²/4)≤3(N−d)+1，故9(d+1)²≤2p+3、原最高D阶≥p+1−√(2p+3)。真实Vandermonde及各点pth消极、全部Y极预算在原文；d≤1仍待。
+
+R1403同原Y的全部实际极阶j_P满足每个1≤ℓ≤m：(ℓ+1)(2(q−ℓ)_++Σ(j_P−ℓ)_+)≤2(m−ℓ)，q=1+3d、m=(p−1)/2。两标记越p清列和每个大极的Vandermonde共同支付；无需假近顶W非零。故floor((j_P+3)²/4)≤p+1，特别6(N−d−T)+2≤√(4p+5)−3，含d0。d≤1仍待。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 
