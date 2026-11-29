@@ -71,6 +71,8 @@ jobs:
           S="$RUNNER_TEMP/native-a192-frozen/topics/visible-flexible-closed-surface/scripts"
           python -m py_compile "$S/3f95_short_native_a192_peak_exchange.py" "$S/3f95_short_native_actual_a192.py" "$S/3f95_short_arc_nested_level.py" "$S/3f95_short_arc_hotspot_fourier_tail.py"
       - name: Reconstruct the true fine inlet and complete native receiving cap
+        env:
+          M12_RECOVERY_TOKEN: ${{ github.token }}
         run: |
           S="$RUNNER_TEMP/native-a192-frozen/topics/visible-flexible-closed-surface/scripts"
           node "$S/3f95_short_arc_gentle_donor.cjs" gentle07 6144 960 128 "$RUNNER_TEMP/g07fine"
