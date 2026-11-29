@@ -1,0 +1,39 @@
+{
+  "seconds": 1800,
+  "materials": [
+    "R901-original-short",
+    "R907-changed-long"
+  ],
+  "levels": [
+    {
+      "name": "coarse",
+      "material_bins": 24,
+      "strips": 24,
+      "strip_angles": 40,
+      "rim_parts": 12,
+      "frame_steps": 16
+    },
+    {
+      "name": "fine",
+      "material_bins": 64,
+      "strips": 48,
+      "strip_angles": 96,
+      "rim_parts": 32,
+      "frame_steps": 48
+    }
+  ],
+  "controls": {
+    "four-different-compensated-curves": [
+      "1/16777216",
+      "-1/33554432",
+      "1/67108864",
+      "-1/134217728"
+    ]
+  },
+  "shooting_panels": [
+    8,
+    32,
+    128
+  ],
+  "shooting_iterations": 8
+}

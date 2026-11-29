@@ -355,3 +355,5 @@
 - [R912｜完整偏心圆翼、折平盘与单一固定材料中央环；真实整壳几何合格，公共度量方程仍开](results/R912-two-whole-metric-wings-of-a-displaced-circular-body-and-folded-disk.md)
 
 - [R913｜两完整原merit与14真观测门的有限可行方向；实际两壳验收与全域证明仍须分别完成](results/R913-bounded-simultaneous-descent-of-two-actual-shell-merits-under-all-fourteen-observed-limits.md)
+
+- [R908｜四独立补偿特征缝、整个两材料同距非全等盘与真实全外圈六迹（外桥仍开）](results/R908-four-free-characteristic-seams-and-noncongruent-complete-isometric-disks.md)

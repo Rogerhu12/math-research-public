@@ -1,0 +1,103 @@
+name: R908 four compensated seams in two complete isometric disks
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-new-mechanism/computations/request-r908-four-independent-compensated-characteristics-20261129.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r908-four-prescribed-characteristics
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 100
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/results/R907-entire-nonrotational-isometric-collars-from-four-characteristic-sectors.md
+            /topics/visible-flex-new-mechanism/scripts/r907_true_material_on_two_complete_collars.py
+            /topics/visible-flex-new-mechanism/scripts/r907_directed_characteristic_strips_and_two_full_traces.py
+            /topics/visible-flex-new-mechanism/scripts/r907_periodic_six_jets_at_the_full_isometric_rim.py
+            /topics/visible-flex-new-mechanism/scripts/r907_measure_complete_boundary_worlds_and_four_true_diagonal_seams.py
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r907-two-directed-complete-boundary-jet-tables.md
+            /topics/visible-flex-new-mechanism/computations/r907-true-collar-boundary-enclosure-schedule-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/r871_enneper_interval_equations.py
+            /topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+            /topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py
+            /topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py
+            /topics/visible-flex-new-mechanism/scripts/r885_complete_named_scientific_operands.py
+            /topics/visible-flex-new-mechanism/results/R899-one-sided-characteristics-rule-out-the-entire-protected-R889-family-at-the-old-bottom.md
+            /topics/visible-flex-new-mechanism/results/R901-a-deeper-marked-stationary-closure-and-clearance-on-the-entire-protected-collar.md
+            /topics/visible-flex-new-mechanism/results/R903-four-exact-protected-Enneper-patches-and-their-two-sided-clearance.md
+            /.github/workflows/visible-r907-complete-collar-boundary-traces-20261129.yml
+            /topics/visible-flex-new-mechanism/results/R908-four-free-characteristic-seams-and-noncongruent-complete-isometric-disks.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r908-explicit-compensated-characteristics-and-full-radial-dependence.md
+            /topics/visible-flex-new-mechanism/scripts/r908_compensated_characteristic_on_an_actual_hard_collar.py
+            /topics/visible-flex-new-mechanism/scripts/r908_four_moving_characteristic_charts_and_directed_transport.py
+            /topics/visible-flex-new-mechanism/scripts/r908_true_periodic_boundary_frames_across_deformed_sectors.py
+            /topics/visible-flex-new-mechanism/scripts/r908_receive_the_completed_R907_material_and_characters.py
+            /topics/visible-flex-new-mechanism/scripts/r908_full_periodic_rim_and_four_actual_controls.py
+            /topics/visible-flex-new-mechanism/computations/r908-registered-four-seam-controls-and-both-materials-20261129.json
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r908-all-four-prescribed-seams-and-the-full-R907-source.md
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/computations/r908-natural-R907-complete-source-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r907-actual16-complete-two-collar-boundary-return-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r907-complete-isometric-collar-boundary-traces-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r908-four-independent-compensated-characteristics-20261129.json
+            /.github/workflows/visible-r908-four-independent-compensated-characteristics-20261129.yml
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Prepare the original artifact uploader and bind all administrative and scientific modules
+        run: |
+          mkdir -p r908-complete/state
+          python -m pip install --disable-pip-version-check --no-cache-dir numpy==2.3.5 scipy==1.17.0
+          echo '7693f9c57c7218f8a1ccc561345af85be1dedd175cf5eb26c271b7519917a2f2  topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py' | sha256sum --check --strict
+          python topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py bootstrap --receipt r908-complete/state/native-upload-bootstrap.json
+          echo '59b79ca8f5bd52ff942c5bf55c12d2c3dc508313cfbcead4cb4c3896bdb1662c  topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py' | sha256sum --check --strict
+          python topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py --request topics/visible-flex-new-mechanism/computations/request-r908-four-independent-compensated-characteristics-20261129.json --receipt r908-complete/state/verified-source-bindings.json
+      - name: Receive and authenticate all original R907 scientific operands
+        id: restore
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >-
+          python -u topics/visible-flex-new-mechanism/scripts/r908_receive_the_completed_R907_material_and_characters.py --provider topics/visible-flex-new-mechanism/computations/r908-natural-R907-complete-source-20261129.json
+          --request topics/visible-flex-new-mechanism/computations/request-r907-complete-isometric-collar-boundary-traces-20261129.json --endpoint topics/visible-flex-new-mechanism/computations/r907-actual16-complete-two-collar-boundary-return-20261129.json --out r908-complete/parent
+      - name: Measure every altered sector and its complete true physical boundary
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+          --request topics/visible-flex-new-mechanism/computations/request-r908-four-independent-compensated-characteristics-20261129.json --lane R908-four-compensated-periodic-seams
+      - name: Preserve all directed enclosures, original expenses, full checkpoint and remaining operand
+        if: ${{ always() && hashFiles('r908-complete/state/native-upload-bootstrap.json') != '' }}
+        uses: ./.github/actions/visible-original-upload
+        with:
+          name: visible-r908-complete-seams-${{ github.run_id }}-${{ github.run_attempt }}
+          path: r908-complete/
+          include-hidden-files: true
+          retention-days: 30
+          if-no-files-found: error
+      - name: Preserve partial administration on failed artifact handling
+        if: failure()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: visible-r908-complete-seams-failure-${{ github.run_id }}-${{ github.run_attempt }}
+          path: r908-complete/
+          retention-days: 30
+          if-no-files-found: warn
