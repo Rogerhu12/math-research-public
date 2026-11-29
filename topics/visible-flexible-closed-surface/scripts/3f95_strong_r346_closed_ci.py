@@ -45,7 +45,7 @@ def command(folder,label,argv):
 
 def disk(folder):
     provider=ROOT/"3f95_r329_m15_port_replay.py"
-    if P.digest(provider)!="2419d545e2a713c401b575dd80cf7b670f43b01888652233cc396b6404750911":
+    if P.digest(provider)!="56c3c2b71bdd079c515c8ca41dfb626147857edb7babf5c01341cbde454fa825":
         raise ValueError("Use the complete candidate M15/R330/R332 provider")
     with (folder/"disk.log").open("w") as f,contextlib.redirect_stdout(f):
         d=module("3f95_r329_m15_port_replay").provide_disk(folder/"disk",scripts=ROOT,new_candidate=True)

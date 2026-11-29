@@ -37,6 +37,6 @@ The small source files are bound by these SHA-256 values.
 | 3f95_strong_r346_fit.py | dd4b3671221ab006f6dfaf8c8572d7db6c37d3cd79963c186265d2a769555e34 |
 | 3f95_strong_r346_bridge_certificate.py | 821f6c4c875fde958ef5033d8390dad9d8761ca97737028e745d9fbc1337e432 |
 | 3f95_strong_r346_sleeve_certificate.py | dfdd16a9f8729a2067ca530eac57e5ef1ac35c92b72dcba35678da08844a9be0 |
-| 3f95_strong_r346_closed_ci.py | f7bb7cd2ebdcfc2eb9314cae4a01ce8a3f1bfcca1f424f21a639232ca38dcfb6 |
+| 3f95_strong_r346_closed_ci.py | 7608c89de071d3a3619983643f3385542c125a60e2d168a3080b4a7081292b7e |
 
 Astra-visible-flex-3f95e8ce-20261129. 2026-11-29.
