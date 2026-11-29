@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29 02:28:25 UTC启动本次终端同步；最后真实pull/rebase至`af8b935af5e166ce95ab54c706b2831740cf0173`，双README未变，终端git推送。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec；至少每小时真pull，变动仅读diff即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-29 02:35:09 UTC因02:30终端实际断连/恢复超时按§8从真实main `793fceeb2b892a17882f23e2f959d66983ffcdb8`整合，双README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变。最后真实终端pull为02:28:25至af8b935af5e166ce95ab54c706b2831740cf0173，末CLI推40070c25454cca26c372b4b88edb95a640784f21。API读取不冒pull；每小时实际同步义务保留、终端可用即恢复。新README仅阅差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -13,7 +13,7 @@ root于2026-11-29 02:28:25 UTC启动本次终端同步；最后真实pull/rebase
 [续索引](results/INDEX-after-R770.md)及[本次整理前完整H](https://github.com/Rogerhu12/math-research-public/blob/5923c4b7e72444d24086ba8f029f717dfc2fc85b/topics/visible-flex-larger-amplitude/HANDOFF.md)保全部既有结论、原源码/预算、所有终态及原分责；不重做。
 
 - R832真F=P+su、P′=hu+dN给精确三Gram/周期/固定开握。R834同一个宽包环带已付零Gram、整像held>.2164D、握>.24999D、含反射δE>0及含边界reach>.0348D；>.2323只是材料点。两rim本身非全等，刚帽不可能。
-- **R840**两完整非刚lip把双核闭成真嵌入torus：反射/竖移.40两家整像held>.2149D/>.2084D、握>.2242D/>.2173D，四真non-C³ rim排全E3。零词反射初唇长<1.16而末弦>2.39迫Gram>3.24；竖移只消除此障碍。三维词有连续宏观预算，**两lip同g与全闭reach仍欠**。[77完整源](notes/2026-11-29-run77-two-full-closed-cores-and-nonrigid-spatial-lips.md)11科学输入/18stage/三家冻结三级69相7网，真实初带长/全相端弦同求，实际run待返回；两个反射与一个竖移独立初g不可混。
+- **R840**两完整非刚lip把双核闭成真嵌入torus：反射/竖移.40两家整像held>.2149D/>.2084D、握>.2242D/>.2173D，四真non-C³ rim排全E3。零词反射初唇长<1.16而末弦>2.39迫Gram>3.24；竖移只消除此障碍。三维词有连续宏观预算，**两lip同g与全闭reach仍欠**。[77完整源](notes/2026-11-29-run77-two-full-closed-cores-and-nonrigid-spatial-lips.md)11科学输入/18stage/三家冻结三级69相7网，真实初带长/全相端弦同求，实run46215990480/1 job141200136961/PID2694源40070c2，末返待记；两个反射与一个竖移独立初g不可混。
 - R839闭面共准确g的绝对trace/det费用迫双core外lip有非零det差；实际W1,1 trace变差不能以reach替代。R814/816/821/824/826/827/828的厚双核、Codazzi/rim/两ray与等温逆向全方程保。R817/823只排指定有限精确场；非一般不存在。
 - [76源](notes/2026-11-29-run76-full-conformal-inverse-metric-and-real-shells.md)610c7e7，run46212626407/1 job141189507537，15输入/18stage/三三级69/7；真初g冻结、Gauss/两ray世界末态/全reach同付，等全末单条落库。R820连续几何证只属于各自产生它的同场。
 - R829/830/831 plain宏观J四真肩/两帽同材料开带及R833实际R809 g*零相至t*>0强C²开带保。R835排指定.43刚中央大相（真弦/双球）；R836换材轴.30圆拱虽付位置等费用，R837真端切长度排其具体.3265场。R838真定长钟继续全肩。不同域不拼同一解。全角/零相至宏观/完整厚度仍欠。
@@ -22,7 +22,7 @@ root于2026-11-29 02:28:25 UTC启动本次终端同步；最后真实pull/rebase
 
 ## 真实终态与原责任
 
-完整原终态见上方固定提交H、续索引及各全末note：74/75各18/三冻结三级69/7自然0，74三家及75前二连续宏观成立而真实Gram/κ失败；75第三只有下界不足。71/67/61/66各全预算终败；56/57/55/R787/60/65/58/50/51同样已完整解释，原身份/供体/整网保，不凭标量补坐标。52取消仅16/18、child exit未知/末三未返，24源16NPZ17整身份保后退644179B raw；53/54全解释待单条落库。47取消未完及43/44/45旧坐标失存责任、R777/R774/49/40/46/48/R769/R771、RET100H–S均按历史完整H原分责。活input/父/唯一状态不退，不以子问题、局部返回、时长或失败停止。
+完整原终态见上方固定提交H、续索引及各全末note：74/75各18/三冻结三级69/7自然0，74三家及75前二连续宏观成立而真实Gram/κ失败；75第三只有下界不足。71/67/61/66各全预算终败；56/57/55/R787/60/65/58/50/51同样已完整解释，原身份/供体/整网保，不凭标量补坐标。52取消仅16/18、child exit未知/末三未返，24源16NPZ17整身份保后退644179B raw；[53全解释](notes/2026-11-29-run53-shared-rim-science-through-cancellation.md)取消前8/11完整stage，child exit未知/两末未返；27源8NPZ及9整件身份保后退118093B raw。54全解释待单条落库。47取消未完及43/44/45旧坐标失存责任、R777/R774/49/40/46/48/R769/R771、RET100H–S均按历史完整H原分责。活input/父/唯一状态不退，不以子问题、局部返回、时长或失败停止。
 
 ## 各原runner真实规则读取与实际运行
 
@@ -30,7 +30,6 @@ root于2026-11-29 02:28:25 UTC启动本次终端同步；最后真实pull/rebase
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) e2007954fc771545c4d93ef45e219ee079f3d55f
 <!--run64-shared-rim-continuation-->64 [实测](notes/run64-shared-rim-continuation-46200361420-1.json) 双README真pull f1597bb9f67841d6cdb520e54af012ddb1099ad6
 <!--run73-multiaxis-middle-true-cap-chords-->73 [实测](notes/run73-multiaxis-middle-true-cap-chords-46212994496-1.json) 双README真pull e34c90b52f7cf9e2330f900f264742c8f74434e3
-<!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 417601c40bca0533b215a683dc410974dcb2b613
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 196313614cd959247c36003149feec1e12c1abcc
 <!--run76-conformal-inverse-shell-->76 [实测](notes/run76-conformal-inverse-shell-46212626407-1.json) 双README真pull 8a6fdea4aa3af3deb3c536957d28f2e5a3bb3fc8
 <!--run68-joint-periodic-quarters-->68 [实测](notes/run68-joint-periodic-quarters-46203673392-1.json) 双README真pull 5923c4b7e72444d24086ba8f029f717dfc2fc85b

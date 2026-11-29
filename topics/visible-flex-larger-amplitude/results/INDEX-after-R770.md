@@ -406,3 +406,7 @@
 ## Run77：两真核心、双完整空间lip的全闭torus
 
 [完整源参任务](../notes/2026-11-29-run77-two-full-closed-cores-and-nonrigid-spatial-lips.md)：11完整科学输入，两个反射下核心与一个竖移.40下核心分别求同一全闭场。每族三起点+三精化共18stage，末同一g/词冻结三级求值及69相7整网；真实初带长与所有末弦同求，R840连续宏观证与有限测量口径分开。
+
+## Run53：原共享rim任务的真实取消范围
+
+[完整解释](../notes/2026-11-29-run53-shared-rim-science-through-cancellation.md)与[27源/8NPZ/9原件完整身份](../notes/2026-11-29-run53-original-cancelled-return-identities.json)：实际8/11完整stage，released三层Gram236.48/100.25/336.42，末κ1.951e9；tube三精化及两末未返、child exit未知，原job日志404不补。9件118093B非活输入raw按原身份退，完整科学与规则观察保。
