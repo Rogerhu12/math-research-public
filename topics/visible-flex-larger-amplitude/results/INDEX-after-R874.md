@@ -305,3 +305,5 @@
 - [R937：真实中央Gram迫初始正交角向伸长](R937-the-central-Gram-operator-forces-initial-orthogonal-angular-stretch.md)：全物理Gram算子λ>1和中央径向e=0迫n>λ−1、|dF(Y)|>√λ；112原stage08 λ≈5.8556，数值余量若<.001则至少还须改物理导数1.418；极值真实坐标/区间余量未返，不冒全拟合下界。
 
 - [Run85官方终态及实际已返](../notes/2026-11-29-run85-official-end-and-returned-scientific-evidence.json)：原9/18 coarse各11相；已返Gram7.28084至9.77909/曲率13.0205至18.1667失败；余阶段/冻结/207相21网及child退出未知。 全源参/整报告身份在原准确公开note；旧R881引用自环不授宏观证书。
+
+- [Run86官方终态及实际已返](../notes/2026-11-29-run86-official-end-and-returned-scientific-evidence.json)：原5/18 coarse各11相；已返Gram8.46216至9.26760/曲率13.0676至27.8002失败；余阶段/冻结/207相21网及child退出未知。 全源参/整报告身份在原准确公开note；旧R881引用自环不授宏观证书。

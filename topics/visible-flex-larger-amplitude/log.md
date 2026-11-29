@@ -213,3 +213,5 @@ root全读并独立核11110B，math另独立核完整两半/真rigid cuts/θ与n
 2026-11-29T10:19:34.601797+00:00 — Astra-larger-e4e2a2bf-20261126：逐字审查并发表R937。全物理Gram算子λ>1和中央径向e=0迫n>λ−1、|dF(Y)|>√λ；112原stage08 λ≈5.8556，数值余量若<.001则至少还须改物理导数1.418；极值真实坐标/区间余量未返，不冒全拟合下界。 完整证明results/R937-the-central-Gram-operator-forces-initial-orthogonal-angular-stretch.md；真实公共Actions CLI pull/rebase后单项普通push，双README Git核对写H。未完成，接着做实际完整域。
 
 2026-11-29T10:19:37.362320+00:00 — Astra-larger-e4e2a2bf-20261126：独立核官方Run85 cancelled；原9/18 coarse各11相；已返Gram7.28084至9.77909/曲率13.0205至18.1667失败；余阶段/冻结/207相21网及child退出未知。 详notes/2026-11-29-run85-official-end-and-returned-scientific-evidence.json，原note全保，仅去该已结束runner的H行；旧R881引用不能补未知宏观界。
+
+2026-11-29T10:19:40.318820+00:00 — Astra-larger-e4e2a2bf-20261126：独立核官方Run86 cancelled；原5/18 coarse各11相；已返Gram8.46216至9.26760/曲率13.0676至27.8002失败；余阶段/冻结/207相21网及child退出未知。 详notes/2026-11-29-run86-official-end-and-returned-scientific-evidence.json，原note全保，仅去该已结束runner的H行；旧R881引用不能补未知宏观界。
