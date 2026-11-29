@@ -244,6 +244,7 @@ def main():
     proj.emit("native_continuation_real_freeze",target=target,packet=saved["sha"],physical=d,incoming=cut,
               common_metric=design.arrsha(g),two_jets=proj.seam(ports,sp,x,common[1]))
     predecessor=None
+    predecessor_state=None
     for new in ((48,22),(96,30)):
         if o.nested_design:
             warm,info=nested_move(x,sp,new,d[3]);proj.emit("native_exact_embedding",**info)
@@ -257,7 +258,10 @@ def main():
         if o.nested_design and new==(96,30) and not peak<predecessor:
             proj.emit("native_finer_stage_without_gain",target=target,predecessor=predecessor,actual_finer=peak)
         proj.emit("native_continuation_fixed",target=target,selected=row,two_jets=proj.seam(ports,sp,x,common[1]))
-        if new==(48,22):predecessor=peak
+        if new==(48,22):
+            predecessor=peak
+            if o.nested_design:
+                predecessor_state=(sp,x.copy(),row,stage.train.t.copy(),stage.train.u.copy(),stage.fixed[0].copy())
     if o.peak_steps:
         mm=module("3f95_short_arc_frozen_spectral")
         stage=proj.Stage(ports,cap,sp,o.out/"same-g-spectrum-96",common,frozen)
@@ -266,9 +270,28 @@ def main():
             raise ArithmeticError("The native segment spectral step changed its frozen target")
         proj.emit("native_continuation_spectrum",target=target,selected=row,two_jets=proj.seam(ports,sp,y,common[1]))
     if o.nested_design:
-        peak=max(row["training"]["gram"],row["common"]["gram"])
-        if not peak<predecessor:
-            raise ArithmeticError("The actual finer native stage did not improve its frozen predecessor")
+        coarse_space,coarse_x,coarse_row,coarse_t,coarse_u,coarse_g=predecessor_state
+        final_x=y if o.peak_steps else x
+        coarse_at_fine=design.Field(ports,d,stage.train.t,stage.train.u,*coarse_space)
+        coarse_cross=design.observe(coarse_at_fine,coarse_x,stage.fixed[0],cap)
+        del coarse_at_fine
+        fine_at_coarse=design.Field(ports,d,coarse_t,coarse_u,*sp)
+        fine_cross=design.observe(fine_at_coarse,final_x,coarse_g,cap)
+        del fine_at_coarse
+        old_peak=max(coarse_row["common"]["gram"],coarse_row["training"]["gram"],coarse_cross["gram"])
+        new_peak=max(row["common"]["gram"],row["training"]["gram"],fine_cross["gram"])
+        valid=(bool(coarse_row["feasible"]) and bool(row["feasible"])
+               and proj.geo.sample_feasible(coarse_cross) and proj.geo.sample_feasible(fine_cross))
+        improved=(new_peak<old_peak and row["common"]["gram"]<coarse_row["common"]["gram"])
+        proj.emit("native_same_sites_refinement",target=target,old_coefficient=design.arrsha(coarse_x),
+                  new_coefficient=design.arrsha(final_x),old_grid=coarse_row["training_grid"],
+                  new_grid=row["training_grid"],common_grid=row["common_grid"],
+                  old_at_new=proj.compact(coarse_cross),new_at_old=proj.compact(fine_cross),
+                  old_three_grid_peak=old_peak,new_three_grid_peak=new_peak,
+                  common_old=coarse_row["common"]["gram"],common_new=row["common"]["gram"],
+                  all_sample_geometry_passed=bool(valid),both_comparisons_improved=bool(improved))
+        if not valid or not improved:
+            raise ArithmeticError("The actual finer native stage did not improve a feasible frozen predecessor on the same sites")
 
 
 if __name__=="__main__":
