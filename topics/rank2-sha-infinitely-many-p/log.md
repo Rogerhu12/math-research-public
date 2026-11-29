@@ -21,3 +21,9 @@ R1077§36非FF后立即实际pull --rebase：公共已读250536054e6ab451bae4464
 根核真实bounded Iwasawa环到特征零节点的平坦完成；只用系数短列的核，不假H²控制满射。Kato/Rohrlich给圆分双普通核零，局部W无挠允许反复整除，Krull交完结；两CM扭支完整Euler、Ohta规范及真实f负号保留，得全域BF同式，未删Lp(E63)或提升整p格。根审正文SHA256 a4be99b696c93bcc29be1a372497f7f59a63dedb241fb7f25a997eefec3c056d。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
 
 R1077§37非FF后立即实际pull --rebase：公共已读fb42b774a0c58ac14b612f723488d5164b6bef48（2026-11-29 09:09:49 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 09:15:44 UTC：R295§48：真有向p同源上的原中心、指定角和完整cusp残数恒等
+
+根逐式核Y₀(p)有向同源、权二G内点无零、Riemann–Roch插值与全部简单极；KS物理1/p、中心阶−(m+1)/(p+1)、邻点公共系数及cusp宽度/Fourier换框逐项保留。已知指定角非零仅在三项真实恒等中出现，不从总残数擅推中心非零。根审正文SHA256 4e6478dc35385545e59251eb235dfdc0e0767c1ac604b404adfa41ebe33e1fc6。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R295§48非FF后立即实际pull --rebase：公共已读c662bc47ab4c63f659a257f85b388b454e673922（2026-11-29 09:15:53 UTC），根/本题README diff为空；更新本次未发布提交并重推。

@@ -648,3 +648,63 @@ $$
 Here $D_r=(h^-_{m_r}-h^+_{m_r})/p^{r+1}$ is the original divided form. Only algebraic nonzero is transferred when making this last division; no uniform $p$-adic lower valuation follows from the 19-adic argument. The finite exceptional depths may depend on $p$. This is the genuine signed angular reader on the specified $p+1$ neighbours, in the original growing weights, not the $(p^r-1)$-jet with the full variable amplitude $W/U_C^{p^r}$. The problem of passing its nonvanishing to the original $J_p'(0)$ remains.
 
 Primary references: the split CM/Igusa specialization in the form used in R295 §38 is discussed in F. Castella, “On the $p$-adic variation of Heegner points”, (2.3) and Proposition 2.5, https://web.math.ucsb.edu/~castella/Heegner.pdf . The toric translation and the ideal normalization are in the preceding opposite-torus note and R295 §38.
+
+## 48. A directed cyclic-isogeny residue identity with the original center and the nonzero signed angle
+
+Use the fine modular curve with its full fixed tame level including full level two, the physical $A,\omega_A$, and the inverse-Frobenius CM lift $A_*,\omega_*$. Use the positive-density progression and the nonzero signed angular theorem of the §§45–47. Fix $p$ on this progression. Set $h=p-1,\ d=p+1,\ n=p^r,\ m=(p^2-1)n,\ a=(m-h)/2$, a nonnegative integer. Work on the compactified fine modular curve $Y$ parametrizing directed cyclic $p$-isogenies $Q\to R$ with the prescribed tame level on the source and its transported level on the target. Write $\pi_Q,\pi_R$ for the two degeneracy maps. Work on the component determined by the chosen source determinant, extending the coefficient number field to contain all the finitely many points used below. This field is fixed in $r$ but may depend on $p$. In characteristic zero both projections are étale in the interior. All denominators here are actual modular sections with their indicated frames.
+
+### 48.1. The denominator with fixed interior pole orders
+
+On the fixed full-two cover use $G(E,\omega)=x(T_1)-x(T_2)$ for two of its distinct labeled nonidentity 2-torsion points. The Weierstrass coordinates for a given differential are unique up to translations of $x$, which cancel in this difference. Scaling the differential gives weight two. Two distinct nonzero 2-torsion points have distinct $x$, so $G$ is nowhere zero in the smooth interior; it is meromorphic at the cusps by the Tate formula for torsion coordinates, or by its algebraic extension as a meromorphic section on the compact curve. On a good integral model of a smooth curve of residue characteristic prime to 2 and 3 its Néron value is a unit: the three roots of the smooth Weierstrass cubic remain distinct. Use $H=E_{p-1}$, of weight $h$. On the fixed tame fine curve every zero of characteristic-zero $H$ is simple. Indeed $H$ has unit cusp value, reduces to Hasse with a simple zero in each supersingular disk, and has a unique simple characteristic-zero zero in each such disk by the étale local parameter $H/e^h$. It has no other zeros by its integral model and properness.
+
+Choose a single directed point $y_0=(A\to A/C_0')$ for an arbitrary fixed analytic line $C_0'$ (an algebraic choice after finite extension). Its target is not an $H$-zero: the Néron $H$-value at a conductor-$p$ neighbour of the equianharmonic lift has valuation $1/d$. Also write $Q_i=A_*/C_i$ for the distinct full set in the original disk. The directed reverse edges $y_i=(Q_i\to \langle p\rangle A_*)$ have these $Q_i$ with their transported tame marking as sources; the target marking has the indicated central diamond because the two-step composition is $[p]$. Every $y_i$ lies over a simple $H=0$ on the target. The target zero and all its incoming marked edges on this component are precisely the displayed ones: reversing the isogeny recovers one of the $d$ cyclic quotients of the fixed lift, and conversely. The $y_i$ do not coincide with $y_0$. The $y_i$-source differential for evaluation below is $\omega_i=(\varphi_i^*)^{-1}\omega_*$.
+
+Take a meromorphic section $W_p$ of the source Hodge line $\pi_Q^*\omega$ on this directed curve, with one simple interior pole at $y_0$ and any further section poles supported at one fixed cusp. Impose
+$$
+ \operatorname{Res}_{y_0}\pi_Q^*\operatorname{KS}(W_pD)=D(A,\omega_A)
+$$
+for every source section $D$ of weight one regular at $A$, and interpret this by trivializing any extra weights with $\omega_A$ for the forms below. Prescribe $W_p(y_i,\omega_i)=\xi(\sigma_i)^{-1}$ relative to one reference line and the fixed $p$-adic embedding of roots of unity. At every other directed point whose target is an $H$-zero prescribe $W_p=0$. All these constraints are on finitely many pairwise distinct interior points. Over a finite splitting field they are ordinary algebraic principal-part and value constraints. At the one allowed cusp let the allowable pole order be sufficiently large to make the corresponding $H^1$ vanish by Serre duality. Evaluation onto all the specified jets is then surjective, proving existence of one $W_p$ independent of $r$. There is no requirement that this choice descend to $F$; if desired the desired values on the $y_i$ over $F(\mu_d)$ may be scaled by a single nonzero cyclic eigenvector $b$ with $\sigma(b)=\xi^{-1}(\sigma)b$. Fixing the single source edge already allows splitting the necessary finite data. This construction does not change the branch, toric labeling, or the given $D_r$.
+
+### 48.2. Exact global identity
+
+On an edge $Q\xrightarrow{\varphi}R$, transport the source frame to $\omega_R=(\varphi^*)^{-1}\omega_Q$. Use the meromorphic differential
+$$
+ \mathcal D_r=
+ \frac{W_p(Q\to R,\omega_Q)D_r(Q,\omega_Q)}
+      {H(R,\omega_R)G(R,\omega_R)^a}\,
+                    \pi_Q^*\operatorname{KS}(\omega_Q^2).
+$$
+It is independent of $\omega_Q$, since $D_r$ has weight $m+1$ and $h+2a=m$. The only interior residues are the simple residue at $y_0$ and simple residues at the specified $y_i$. Indeed $G$ has no interior zeros or poles, every target $H$-zero is simple, and every other possible pole from such a zero is removed by the prescribed vanishing of $W_p$. This argument works independently of the number and field of definition of other supersingular points.
+
+Write $R_0=A/C_0'$, $\omega_{R_0}=(\varphi_{C_0'}^*)^{-1}\omega_A$. The exact coefficient of the original Néron-frame value at $y_0$ is
+$$
+     c_{p,m}=\{H(R_0,\omega_{R_0})G(R_0,\omega_{R_0})^a\}^{-1}\ne0,
+ \qquad v_p(c_{p,m})=-\frac{m+1}{d}.
+$$
+Here $v_p(H)=p/d$ and $v_p(G)=2/d$ in the transported frame at $R_0$. Keep $c_{p,m}$ itself, not just its valuation.
+
+For the other residues, parametrize locally by $P$ near $A_*$ and its $p$-neighbour $Q_i(P)$ followed by the returning edge to $\langle p\rangle P$. There is exact transported differential $\omega_R=\omega_P/p$ on this final target. On the first edge $\operatorname{KS}(\omega_{Q_i}^2)=p^{-1}\operatorname{KS}(\omega_P^2)$ after pullback to the parameter curve. These two identities give
+$$
+  b_{p,m}=p^{-m-1}\,G(\langle p\rangle A_*,\omega_*)^{-a}
+       \operatorname{Res}_{A_*}
+                    \frac{\operatorname{KS}(\omega_P^2)}{H(P,\omega_P)}
+       \ne0 ,
+$$
+where the local frame $\omega_P$ takes the stipulated value at $A_*$. The residue is nonzero since $H$ has a simple zero; it is a local-frame expression whose normalization is fixed throughout. The $d$ terms use the same $b_{p,m}$. All section poles on $Y$ and all zeros or poles of $G$ not accounted for in the interior lie at a fixed finite set of cusps. The residue theorem now reads exactly
+$$
+ c_{p,m}D_r(A,\omega_A)
+  + b_{p,m}\sum_{\sigma\in G_p}\xi(\sigma)^{-1}
+                D_r(Q_{\sigma C_0},\omega_{\sigma C_0})
+  + \sum_{z\ {\rm cusp}}\operatorname{Res}_{z}\mathcal D_r=0 . \tag{48.1}
+$$
+For all but finitely many even $r$ the entire middle term is nonzero by the auxiliary-19 signed angular result. All constants in (1) are stated using the physical isogenies.
+
+Each last residue in (1) is a classical cusp Fourier coefficient. Namely choose a cusp parameter $u$, source and target Tate frames $e_Q,e_R$ and let $\varphi^*e_R=\alpha_z e_Q$. Then at that cusp the contribution is the constant coefficient of
+$$
+    w_Q\,W_p(u)D_r(Q(u))\,
+               \alpha_z^{-m} H(R(u),e_R)^{-1}
+                            G(R(u),e_R)^{-a}.
+$$
+Here $\pi_Q^*\operatorname{KS}(e_Q^2)=w_Q\,du/u$; keep the source ramification index in $w_Q$ and the actual source and target Tate parameters (root-of-unity factors included). The canonical and the $p$ other isogeny charts have their usual Tate transports; the formula does not erase a power of $p$ in the canonical chart. The possible cusp pole orders can grow linearly with $m$, even though all interior pole orders are one.
+
+Finally, $R_r(A)=D_r(A)/B_p(A)^n$ has the known nonzero-scalar limit $K_pJ'_p(0)$ on the residue-degree subsequence. Divide (1) by $c_{p,m}B_p(A)^n$ on that subsequence. This gives a characteristic-zero expression for the original high-jet limit whose only possible cancellation is now between the specified nonzero genuine angular sum and the explicit cusp Fourier sum. The identity alone gives no bound preventing such cancellation, and makes no new assertion of nonzero for $J_p'(0)$.

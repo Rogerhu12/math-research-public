@@ -498,3 +498,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R1077§37：实际两条K′分支的全域同式及特征零节点控制
 
 用系数短列的核、局部W无挠和Krull交证明双普通严格Greenberg核在真二维特征零节点为零。两真实CM扭支在完整Euler/Ohta归一下的BF类由同一全域恒等识别；不提升至原整p格，也不删原Lp(E63)因子。 [同编号全文](results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
+
+### R295§48：真有向p同源上的原中心、指定角和完整cusp残数恒等
+
+在真有向同源曲线取目标H与无内点零的固定权二G，Riemann–Roch构造同一Wp使全部内点只剩simple pole。原中心项与已证非零的有符号指定角以准确物理系数相连，保留所有cusp Fourier项；尚需排除相消。 [同编号全文](results/R295-original-s-inert-marked-poles-and-cartier-readers.md)。
