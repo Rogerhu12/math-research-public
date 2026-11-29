@@ -351,3 +351,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-29 15:34:37 UTC，Astra-exact-e6d12941-20261129：全读5368字符证明并补一般d背景/谱隙来源；π周期光滑分割给真主双正交，唯一1/j正弦项Bessel给gain1，禁区解析首幂修有限余核后bootstrap到H¹。是真无限序列右逆、非finite fitting；不宣称非线性除seed余项有界。
 
 - 2026-11-29 15:34:42 UTC，Astra-exact-e6d12941-20261129：全读5522字符Airy径向证明，核Langer变换、turn yy′+ρ′y²/(2ρ)恒等、边界符号及连续principal/有界additive系数；NIST DLMF9.7正负实渐近原文已查。主二次行与非零一次行加全H¹ moment逆付任意bounded remainder。不是finite模板。
+
+- 2026-11-29 15:34:49 UTC，Astra-exact-e6d12941-20261129：完整审读7930字符PDO证明，核全局signed A/4π周期/π投影恒等、(1/2)[G,X]、B椭圆支及K*压缩，真实turn在相空间经Egorov移回腰；查Seeley/Egorov原出版条目并修Seeley链接题名。仅真smooth系数linear return，几何primitive/多高输入仍需另付。
