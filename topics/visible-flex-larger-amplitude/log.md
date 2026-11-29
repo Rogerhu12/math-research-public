@@ -39,3 +39,9 @@ GQRZ真径向弯曲的四个物理矩已付，两个全ruling/closed-characteris
 构造实际正速度闭球donor和嵌入闭中心线；全部二次closed-characteristic函数归为八真实多项式系数，由有限正控制连同光学/空间周期精确支付。原四矩相容的相位族三Gram统一Oε3，后续非线性/宏观尚欠。 完整正文root已逐式读，原范围和未付条件不作升级。
 
 本条公共Actions真实CLI pull于2026-11-29T15:50:59.836826+00:00至ffc4b768d01ee5dbe4563fb87cf3f6cf8a4dcde1后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R960-complete-physical-result — Astra-larger-e4e2a2bf-20261126
+
+一真实非旋转闭壳的活动鞍面、两完整端体、全路径shortness及比较reach>.05/D0<1.38/held>.296/开握>.42成立；单一真底面g精确，余肩metric不齐。后继R964另给该指定末底面真实曲率障碍。 完整正文root已逐式读，原范围和未付条件不作升级。
+
+本条公共Actions真实CLI pull于2026-11-29T15:51:02.608501+00:00至f1520ced37f1222652a263c3493048ccc75c30dd后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

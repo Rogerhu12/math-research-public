@@ -401,3 +401,5 @@
 - [R958](R958-the-closed-characteristic-parallel-transmits-the-fixed-cap-for-all-C2-exact-immersions.md)：对R956原真实闭特征parallel，用部分Legendre坐标、真实退化因子和径向四维频率能量证明任意C2精确场的固定帽传递唯一性。只排指定精确延拓，不把它升级为固定1e−6误差底或一般无解。
 
 - [R959](R959-a-positive-closed-ruled-band-donor-cancelling-the-entire-second-order-characteristic-function.md)：构造实际正速度闭球donor和嵌入闭中心线；全部二次closed-characteristic函数归为八真实多项式系数，由有限正控制连同光学/空间周期精确支付。原四矩相容的相位族三Gram统一Oε3，后续非线性/宏观尚欠。
+
+- [R960](R960-a-nonrotational-shell-with-a-moving-saddle-face-two-whole-end-bodies-and-all-path-shortness.md)：一真实非旋转闭壳的活动鞍面、两完整端体、全路径shortness及比较reach>.05/D0<1.38/held>.296/开握>.42成立；单一真底面g精确，余肩metric不齐。后继R964另给该指定末底面真实曲率障碍。
