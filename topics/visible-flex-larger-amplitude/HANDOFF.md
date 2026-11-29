@@ -41,5 +41,5 @@ root于2026-11-29 06:51:23 UTC实际git pull --rebase至`5e16b9609ff03cf7b2772b2
 <!--run98-harmonic-two-rim-registered-torus-->98 [实测](notes/run98-harmonic-two-rim-registered-torus-46230827947-1.json) 双README真pull b06d8f6eb00b0f1345d736ec7978241ab3f0c46c
 <!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull 53ddfc5903cacf68fa180ad6b27fc5fb01f87c6f
 <!--run99-safe-five-arc-physical-torus-->99 [实测](notes/run99-safe-five-arc-physical-torus-46232275499-1.json) 双README真pull 35192f976686a8dccd4255bc35d3009a86c349a5
-<!--run105-finite-polynomial-core-torus-->105 [实测](notes/run105-finite-polynomial-core-torus-46235375156-1.json) 双README真pull a2049007cabcfee1b420d0d3f15b869c6974d187
 <!--run100-screened-physical-two-rim-tori-->100 [实测](notes/run100-screened-physical-two-rim-tori-46234388745-1.json) 双README真pull e72aec16db80239ca9ae452fbfeda34a8714502f
+<!--run105-finite-polynomial-core-torus-->105 [实测](notes/run105-finite-polynomial-core-torus-46235375156-1.json) 双README真pull 74302c3103d5a39a8cc741876d36203bf63642da
