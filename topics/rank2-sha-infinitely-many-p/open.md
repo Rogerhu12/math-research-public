@@ -514,3 +514,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R1077§39：反圆分首Bockstein零、两个真普通位与完整二阶补偿
 
 利用开复形的反号分解而非假定单切p4稳定，真实首反圆分Bockstein为零。保两局部位后消秩零单位主元，BF系数在(X,Y²)^(s−1)、真f主导读数在(X,Y²)^s，坏时纯反圆分阶至少8；二阶矩阵必须保秩一补偿项。 [同编号全文](results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
+
+### R1077§40：由原完整圆分CM主猜想确定BF行列式倍率的节点单位
+
+两真普通位在W=0分成原E63与秩零E′通常Greenberg复形。Rubin普通CM主猜想和完整Rankin因子给同一圆分阶，迫已证解析的BF倍率及实际大对数因子皆在节点为单位；不预设高度非退化，也不宣称整p格单位。 [同编号全文](results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
