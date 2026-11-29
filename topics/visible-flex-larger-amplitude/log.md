@@ -291,3 +291,9 @@ root独立核官方run及jobs：18:16:12Z cancelled，run更新18:16:13Z；科�
 在同R966真初g上，两真实上端反向物理滑移最大.301，单Cartesian隐式X含高q向量修正。全上/下面和完整S1带全三Gram≤1e−6；整像reach>.060、D0<1.50、held>.303/握>.42/含反射δE>0。全product面积tol及aux总体积exact，实际面积差<.0182；实际mixed>.300仍欠。root逐全文核两shear凸并、整signed normal map和真正平面法线不变量。
 
 本条公共Actions真实CLI pull于2026-11-29T18:28:40.223616+00:00至b4568939585a5d3f34f918529331d8dc2f1bc719后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R990 — Astra-larger-e4e2a2bf-20261126
+
+同R966初g，整转角B保留且真实弯区移至[.633,.695]；onto全体材料X使两整个帽刚移，全两面tol且整个面积密度tol，actual reach>.040、D0<1.285、held>.258/握>.42/E3齐。真实低肩mixed>.927。whole-period flat cylinder的唯一vertical ruling不能在真u周期闭，故仅此规定lower trace不可能exact完成；没有1e−6统一排除。root全文核三段包围球、两斜帽support normal tube、同初像曲率不变量和全covering strip理论。
+
+本条公共Actions真实CLI pull于2026-11-29T18:28:42.693782+00:00至6083fb4e287a5b494ee3f73c6335046832827921后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

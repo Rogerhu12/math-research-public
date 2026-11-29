@@ -483,3 +483,5 @@ Run123实际源bf38a773f8bd3be78e28aed3cd0d2578dcba3237/run46292713295/1，三�
 [118完整官方终态](../notes/2026-11-29-run118-four-island-sphere-original-terminal.json)：cancelled，40/60报告56/84网，初相大Gram及后相大II；第三层/5PID退出未知。
 
 [R988完整原稿](R988-a-sliding-closed-shell-with-the-whole-roof-a-periodic-band-and-normalized-thickness.md)：R988换两真实上端反向滑移与共同弯场，整上/下面及完整S1带三Gram合格、全厚/宏观比齐，整余mixed>.300；高q项真实保留，aux面积/体积不同于全Gram。
+
+[R990完整原稿](R990-moving-the-whole-turn-pays-both-entire-caps-both-faces-area-and-thickness.md)：R990移动整个真转弯，双完整帽exact、双面及全域面积密度tol、全reach/held/grip/E3合格；原flat产品的整个真周期母线排该lower trace的exact闭合，不推固定1e−6；实际mixed>.927仍须换真实输入。
