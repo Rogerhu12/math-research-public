@@ -27,3 +27,9 @@
 GQRZ真径向弯曲的四个物理矩已付，两个全ruling/closed-characteristic范围条件及完整Cartesian逆逐式导出。有限正标量IFT严格闭合guu；残余整纵向函数和固定输入非线性收敛未付。 完整正文root已逐式读，原范围和未付条件不作升级。
 
 本条公共Actions真实CLI pull于2026-11-29T15:50:54.231048+00:00至30321570d8d75a1bf8232b11b7dfa0687b065aeb后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R958-complete-physical-result — Astra-larger-e4e2a2bf-20261126
+
+对R956原真实闭特征parallel，用部分Legendre坐标、真实退化因子和径向四维频率能量证明任意C2精确场的固定帽传递唯一性。只排指定精确延拓，不把它升级为固定1e−6误差底或一般无解。 完整正文root已逐式读，原范围和未付条件不作升级。
+
+本条公共Actions真实CLI pull于2026-11-29T15:50:56.933488+00:00至4cf73e123cc11eba65dad2f6c853ac84fcd4817f后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

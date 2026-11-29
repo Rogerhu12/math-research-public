@@ -397,3 +397,5 @@
 - [R956](R956-dual-paraboloidal-levels-give-four-periodic-exact-collars-and-a-closed-characteristic-upper-shoulder.md)：双抛物层以同一实际gp造四完整S1精确领口和两真实端体；小ε闭比较reach>1.07、D0<32、held>8.9与握>12.2成立，整肩仍欠。原解析闭特征线强制的指定上肩受后继C2唯一性约束。
 
 - [R957](R957-four-physical-moments-an-exact-axial-closure-and-the-remaining-closed-characteristic-equation.md)：GQRZ真径向弯曲的四个物理矩已付，两个全ruling/closed-characteristic范围条件及完整Cartesian逆逐式导出。有限正标量IFT严格闭合guu；残余整纵向函数和固定输入非线性收敛未付。
+
+- [R958](R958-the-closed-characteristic-parallel-transmits-the-fixed-cap-for-all-C2-exact-immersions.md)：对R956原真实闭特征parallel，用部分Legendre坐标、真实退化因子和径向四维频率能量证明任意C2精确场的固定帽传递唯一性。只排指定精确延拓，不把它升级为固定1e−6误差底或一般无解。
