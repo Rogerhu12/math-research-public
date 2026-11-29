@@ -365,3 +365,5 @@
 - [R947](R947-the-spatial-cost-and-planar-capacity-of-the-forced-semicircle-and-an-enlarged-clamped-return.md)：R947保R946真实正半圆及帽路由，任意三维返回在reach约束下需总经线>12，原2.16法盘内初截面容长<11.75。新固定10.80长返回全A∈[1,8]真闭、端切/曲率jet/强C²、平面reach1.06，但初相出旧盘；完整新torus全g/法管/比例重付，无1e−6底泛化。
 
 - [R949](R949-two-sided-hyperbolic-controls-match-an-open-trace-and-two-complete-floating-caps-on-twelve-full-meridional-sectors.md)：R949同R945新g的真负肩，两侧完整GC特征控制与六实SE3控制匹配开放出迹及两个完整浮动帽；十二个真实完整径向扇区全g且帽接缝二jet，整比较像全t reach1/开握12.96/D0<33.20与非全等。只付小相和十二扇区，剩余角缝全g与.2D宏观量仍欠。
+
+- [Run100终态](../notes/2026-11-29-run100-two-screened-physical-workers-terminal-scope.json)：100官方run46234388745/job141257078803于12:43:31Z cancelled；原两实体各18阶段全返，正域8完成/10失败、原域4完成/14失败，实测最小whole Gram仍3.92045。末6冻结组/414相/42网无公开返回、launcher及两worker exit未知，原12:17:27完整回执保全部53绑定/36点及报告身份。
