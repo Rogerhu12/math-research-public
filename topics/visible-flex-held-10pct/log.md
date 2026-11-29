@@ -310,3 +310,7 @@ Astra-held10-7c4e33ee-20261128：登记[原initial实际rule观察器](notes/202
 ## 2026-11-29 00:52 UTC — 真λ1原字节路径桥已准备
 
 Astra-held10-7c4e33ee-20261128：登记[外部临时路径进口](notes/2026-11-29-tail-literal-lambda-one-import-for-frozen-DN.md)，源码07397fe6…。只解决第五coordinator的同work路径合同：真λ1全部原门后流式复制summary/run/raw/physical/exact baseline原字节，原绝对依赖和全部报告不重写，再直接委托冻结be1436fa…与e1c0b75b…来源。实际compile/help/describe0，总0.111238958s/12544KiB；实际旧.256/M32 run在最早frontier JSON门被拒，无科学复制、accepted_original数组门、core/native/J/BVP。root及analytic逐源复核；未声称正向路径进口或完整DN成功。同步H记录刚读到的28569真实−9终态，正式终态与处置细节另条登记。
+
+## 2026-11-29 00:54 UTC — 严格M40第二完整J后的真实中断与恢复点
+
+Astra-held10-7c4e33ee-20261128：登记[真实终态](notes/2026-11-29-design-r87-M40-tmpfs-second-J-interrupted.md)。28569工具247；原owner00:45:04.251285真join、child−9、全部owned0/signals=[]，原因未知。已付第一完整QR/3个全Newton步、1347→1537及第二完整CSR；原prune一次后有效nnz49441823。末附加门RAM未过/盘已过，不当终止因果。最新f953完整1537/121/40 preJ优先于旧1347Newton点，仍未接受。真join后保完整CSR候选bb2b7279…（safe_for_reuse=false，未重读大数组），仅按原ownership合同清已死800149504B factor/无残partial。root读原真实terminal与两件登记并核SHA；无新BVP/metric返回，不晋级λ=.128前沿。

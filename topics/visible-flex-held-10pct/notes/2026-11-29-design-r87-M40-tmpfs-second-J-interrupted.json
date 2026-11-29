@@ -1,0 +1,440 @@
+{
+  "kind": "actual_strict_R87_lambda256_M40_second_full_J_process_interruption",
+  "recorded_utc": "2026-11-29T00:52:51.809559+00:00",
+  "scope": "Actual joined process/resource interruption after complete current-state CSR and during post-QR factor-storage resource gating; not a mathematical rejection or an accepted BVP.",
+  "actual_tool_session": 28569,
+  "actual_tool_poll_chunk": "8b734b",
+  "actual_tool_exit_code": 247,
+  "actual_owner_terminal": {
+    "path": "/tmp/held10-design-7c4e33ee17de-20261128/M40-complete-J-tmpfs-actual-20261129-observer/actual-original-command-terminal.json",
+    "sha256": "7aed2a493f5a0eea4b8e58e492945f5daa7247cc6255859eec7e45b7956df82b",
+    "bytes": 10499
+  },
+  "actual_child_returncode": -9,
+  "actual_child_join_utc": "2026-11-29T00:45:04.251285+00:00",
+  "actual_elapsed_seconds": 1473.879754935002,
+  "owned_session_cleanup": {
+    "leader": {
+      "pid": 6,
+      "state": "R",
+      "ppid": 5,
+      "pgid": 6,
+      "sid": 6,
+      "start_ticks": 2595197,
+      "uid": 1000
+    },
+    "returncode": -9,
+    "initial_live_members": 0,
+    "remaining_live_members": 0,
+    "signals": [],
+    "leader_observed_with_WNOWAIT": true,
+    "leader_reaped_only_after_session_cleanup": true,
+    "all_signals_bound_to_original_owned_session": true
+  },
+  "kernel_joined_children_maxRSS_KiB": 1780476,
+  "maximum_sampled_single_process_RSS_bytes": 1596559360,
+  "one_numerical_leader_launched": true,
+  "reason_for_external_signal_not_established": true,
+  "readable_cgroup_memory_event_or_limit_evidence_available": false,
+  "limits_scope": "Observed RSS/AS/data rlimits were unlimited; memory.max/high/current/events paths were unreadable. This does not prove an unlimited effective memory limit or identify the source of SIGKILL.",
+  "actual_command_record": {
+    "path": "/tmp/held10-design-7c4e33ee17de-20261128/M40-complete-J-tmpfs-actual-command-20261129.json",
+    "sha256": "02b08d9925399db5f1759482be9f74ae93296ca2d61da2681cd690bfaf02fea4",
+    "bytes": 20891
+  },
+  "actual_first_start": {
+    "path": "/tmp/held10-design-7c4e33ee17de-20261128/M40-complete-J-tmpfs-actual-20261129-observer/first-original-command-started.json",
+    "sha256": "37f2459d69e42e09a15a3f44f30e4d1d02a5c7a06d912b2bd686cbf7b6d6d8af",
+    "bytes": 8326
+  },
+  "actual_complete_command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-u",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prefix_tmpfs_complete_jacobian_driver.py",
+    "--tmpfs-root",
+    "/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a",
+    "--",
+    "--base-driver",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_mapped_chord_metric_driver.py",
+    "--rhs-block",
+    "8",
+    "--memory-external-margin-mib",
+    "512",
+    "--storage-disk-margin-mib",
+    "128",
+    "--mmap-disk-margin-mib",
+    "128",
+    "--literal-nodal-restart",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-staged-complete-lift-20261128/complete-transfer/initial.npz",
+    "--source-topic",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/multistage-source",
+    "--short-bridge",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/runtime-source/bundle/topics/visible-flex-larger-amplitude/computations/root_short_bridge.py",
+    "--profile",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-single-gentle-linear-calibration-extended-20261128/linear-root-profile.json",
+    "--chart",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/inputs/reference/chart.json",
+    "--audit-angular",
+    "512",
+    "--nodes",
+    "401",
+    "--max-nodes",
+    "6000",
+    "--tol",
+    "2e-7",
+    "--bc-tol",
+    "1e-7",
+    "--physical-bc-tol",
+    "2e-9",
+    "--port",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-M40-bounded-point-cache-port-20261128-a/linear-port.json",
+    "--amplitude",
+    ".012",
+    "--warp-reference",
+    ".012",
+    "--modes",
+    "40",
+    "--angular",
+    "1280",
+    "--outdir",
+    "/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40",
+    "--core-module",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/material_support_factory.py",
+    "--core-config",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000-core.json",
+    "--raw-restart",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-staged-complete-lift-20261128/complete-transfer/initial.npz",
+    "--material-integral-adapter",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/material_core_integral_row_batches.py",
+    "--material-integral-adapter-sha256",
+    "eef095afe2bf520158455c05806c123d633c64cebdc057634182934f8c38c5d8"
+  ],
+  "actual_bound_source_and_input_hashes": {
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_qr_driver.py": "14c28771e75c5a4ae4830046aa6a358e77d33225209984736ea856f0df9a3324",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_budget_driver.py": "3fa5cdd8df4615d66c244cedeb3966094c928a1ae53239c14a13863f276490f5",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_streamed_jacobian_memory_budget.py": "650469736ff577aa6aecf89519b1148a0d29f32c9a33450c8173c34ab5f9438a",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/observe_owned_original_command_v4.py": "865765c7cc19e3ae0e998eda86fe8cf69a96af47f56164948102c37301d86f9f",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/observe_owned_original_command_v3.py": "b1e97f98bd3a67cda169d9d4609b04f608a28daf21e61ddc716ce607731bb436",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_mapped_jacobian_partials.py": "1ce67cd198331e84d0d7ea434fe1b30027f5c144fb5be90ab6c1af1d38c3e2f3",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/exception_safe_radial_batches.py": "2d2b413a46a23882341a4d5cac7ce2bc2c44c8444129d322d898288597c2c7a7",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/owned_process_session.py": "690b0f0cb313b319e20a721ce861803e3dd3288afda3e09419190b1aeb19c96f",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/actual_process_memory_limits.py": "1e208cfbcf58ff9c9dd9e794b4426eb8c1767d707bcfc0fcf6e78cc734071114",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_mapped_chord_metric_driver.py": "61d4d605393e89f5047b5095f316c0fd6c5ad3ded3af3ed25e6ca3d39fffa375",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_mapped_chord_checkpoint_driver.py": "0ea037f2f8a0fffc437075b89eb7d8bcfd4e57a3e9f01dae3293b8807fb3a139",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_resource_driver_v5.py": "03694026b0e650ade871b0d5ca4863f8f10375d63d39184ee76f6b40673fcf50",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_resource_driver_v4.py": "97110df100af6f411821861e6c8e53a7e05a1a38e61e128010b8405079d1dfba",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_resource_driver_v3.py": "abedbcb1496daad013522364bce10b0398610de1c64546a873a2f3388afcfc7e",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_resource_driver_v2.py": "26e5ff89f368ba4b7c7524c3ea02895f61c9af96bd7e173d2bb0686ed2411d72",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_resource_driver.py": "f405cba45336ba3a6fc65cb6f6bafea192353d46bec0e3697132549ebe5d44fd",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/accepted_newton_nodal_checkpoint.py": "11f14d4b105e2043a00180e222f30ee52ab4a8f4b1ff6aaec9920a7c03900755",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/nodal_jac_checkpoint.py": "dce571f51710714c61b2d0c4513ffe6619b72318d07a5976c0090dd75deaf32f",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/literal_design_nodal_restart.py": "881d6de294bed27939e525795bd99eb1806c759ae9b30acd4a4b0329e278bc05",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/analytic_delta_jac_adapter.py": "c201089799d1a75538002c2242a26710516dd5469ed586691c8ce23ad96834b8",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/material_core_evaluate_cache.py": "da329956d8c5a61728d6baffd3e263522b1296467bd8477392fa6107eb5ef217",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/cached_fourier_tables.py": "c5208f1ebd548dd315e9476dac9495d548e13f8c21ffaec2ce7857e09ae73df6",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_prefactor_memory_budget.py": "aaf7f4810b73c3dff8272bed4939e3d2ab572d253b2bfea77ad9a6df408a9701",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_csr_memory_budget_v2.py": "caed800bbd912fccea3f669755be2bc00e5fb5ffecca56091c475bf2ca99961d",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_csr_memory_budget.py": "92054e63aaa598383cf80d5209027f80370ad398a31510509765b283908fd2c1",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_mapped_memory_budget.py": "fd1282f5d327fae130a7d1502a7d2af62b5a2574124f3388c3fa8f74d173141e",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/mapped_complete_storage_cleanup.py": "1cc2c43d2ac260b20df96e4b69bc3e072f109f8dbb4a9a82a2ffe48a964d7fa0",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/complete_streamed_csr_disk_policy_v2.py": "ef3c5344c1ccaebd22e895d7d5ecc2b1303831974648ce0166e019ba90e56576",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/complete_streamed_csr_assembly.py": "242d00c55b68083611e49eabef7ec86c8a4f5128254a03b26e8a0c3121beaca3",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/complete_mapped_storage_reclamation_v3.py": "2dac1ddb506c7065c8f53c29e407b53ca797a298c2cc59dbb274b95cbfdf9f06",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_factor_mmap.py": "12c18e96f333b588c9e8ac8db423976d2210f36c705b40c467f144d9a06994eb",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_csr_prefactor_mmap.py": "213957953e7f98be6b3a598a67feb4454120b9abded9fdda0423ee5fe5358b99",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/block_qr_v2.py": "b008698a0959f472bea597c6fcd31246f3d61c1c41109212cc9256a322c1ebf8",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000/run.json": "39678d393d3bbfeb50c1f9685a3ce06e2ef975ba9c1463db1ba626e22979a2a1",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000/latest-unaccepted-nodal-checkpoint.json": "48c8001bf248d3d3652c340b484de3f8cd274be08f7ddcd274fcde3be8cc8a0e",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000/unaccepted-nodal-before-jac-0002.npz": "97ec9d07c25d18cd7da7dbade7d5f0902fc1c48b3bbad2ee5b22abe432ed4279",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-reclaimed-mapped-recovery-20261128-command.json": "d4c4cd418b5203c6ed57d3382c104f98e2c660725c9c444a0d7d8cf14f0c4275",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/portable_prefix_continue.py": "6dafa9551d5ae4a4f4d59e1b2d4c177efdc6b823e0a7ade826974e4ecdc5c9ea",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/runtime-source/bundle/topics/visible-flex-larger-amplitude/computations/root_short_bridge.py": "7e00a3336a302ba94c751c09e6f75749d6973c86605269538c8f0b44c60779b4",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/multistage-source/scripts/db6f-prefix-coupled.py": "37defb33c031fd967ab0e06e086da56f2d67e30dd88bbbcb8e5e13201476511a",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/multistage-source/scripts/950f-prefix-adaptive-chart-bvp-v2.py": "958a9e2e428f8d64dfc786bed515bad77a208433fa16af7cbbe6f03b1bcc7ebe",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/multistage-source/scripts/78718-prefix-fourier-jacobian.py": "aaaaafc290401164cbf2eaecd131dd5f866135b69ffe4805b70907fb8e12e462",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-single-gentle-linear-calibration-extended-20261128/linear-root-profile.json": "bf3233a3d686a8b04be011cd857477e5ec49bd8200be3aaa5b36fa3ffc1546fb",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/inputs/reference/chart.json": "dc85dda524e03896b4afa552bd1f859b73cf96f88033565ff910e227034f2f93",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-material-continuation-20261128/port-M32.json": "2be7db12b977a95afe9ad4fa127faf3e92dddd6f2487a9978630e489a69684c6",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000-two-source-mode-secant/initial.npz": "eebe2267f33a00976c8c8a441297b2e088b1da8fc1aa27c26e9d86164a969261",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/material_support_factory.py": "29d3b1e74c26a1195034546e4e47bcf784f106021e9a840ea1736445c5597c53",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000-core.json": "3d2b3e2afcc8d286701f95fda2d9af6ccb417ddc71e11422985acf5bc7294aed",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/material_delta_column.py": "7e4e6c6322a52e08169ba0d07c6a81a1ac9eabfebe2d3de746e5c3873c92db03",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/round_raw_lib/analytic_adaptive_core_jac.py": "da6690d9f11eac38cec0acee31aa07555a8d1ddd81c1b24997db0421ea19e431",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_lifetime_driver.py": "898f87f9001d932a30ed67156af58b15bb08074e380a6a78179d196f387fa50c",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/launch_complete_jacobian_when_available_v2.py": "809e2110dd0b0df8442a3f0cbe34b8cb26f51ded6bdb3625c28e9c34fa914ede",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/material_support_dead_array_release.py": "c56e365b163e2e8fe8c0f2ae9aacbee1b9f187cd17796fab1fd42f110458cd3f",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_transfer/material_flattened_support_core.py": "1d655f2bdad53e1d320c1115a9873abe399a9b7ba930722c415d02dedb9b1f20",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_event_driver.py": "b231215d60dacc791ea0be3b340569ca45ce7f903897c860efa1b5621e272c5a",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_integral_driver.py": "ef4906f66d024aefcabce211d2d4ba5333e64dd3fe99b0e638957401fe89dbad",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/material_core_integral_row_batches.py": "eef095afe2bf520158455c05806c123d633c64cebdc057634182934f8c38c5d8",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-staged-complete-lift-20261128/complete-transfer/initial.npz": "d63168e59b7a5230d61c626e2f9a0adadc02193ec598491ec1fba5fd77be81d5",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-M40-bounded-point-cache-port-20261128-a/linear-port.json": "cae40ae811e5b50276435f88436a1d0a58fb0c5c38638a281634ba86fd41597f",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-staged-complete-lift-20261128/complete-transfer/transfer.json": "054546e2af48662ecc972c904c479cdf83c9d8192d1094c52276df06b6ff22b1",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-staged-complete-lift-20261128/complete-transfer-command-v2.json": "fb1f89f0590981929bff8966a4626d2830c58d749d4a153ee995094bab91e5ec",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-staged-complete-lift-20261128/complete-transfer-staged-initials-execution.json": "ccdd03136ee196e5ce5b15da4d8c836254c8353fee9668bf42cfb873f7e1608d",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/direct_csr_collocation.py": "91c3df497777f96d762d4b41c9fdc40c038e8905413650b6bc3c7cd8f64f33da",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_csr_assembly_driver.py": "c74394153c0741e469eb55f360dff29e6ea8c0ad9752a431166e6d4fe2647ea4",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_csr_prefactor_budget_driver.py": "b2345772eb154fdbacccfc0d13e9430c2cd5294c122660dccec18fd16a7d9383",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/prefix_block_qr_driver_v3.py": "1ab3b18a9ee531b661227373fd1dd5e019df8f3ed9e13c511a9d47b1cc32a4d3",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/check_tmpfs_complete_prefix_source.py": "864b153d8844d92f756c3c3856c20417b403cc818ef3b06704716b639e8d8d6d",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prefix_tmpfs_complete_jacobian_driver.py": "469f271cb36fa10b2d33940a961f6b925d58378b21495a7fa194e87fbfc0e179",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/tmpfs_complete_prefix_budget.py": "ebbf5cd325dd73692f8534869a187adc920f01c16117bbdba5dc454a3db6b8ce",
+    "/tmp/held10-design-7c4e33ee17de-20261128/M40-original-scientific-argv-for-tmpfs.json": "5d245391ef279c4491024a0379b63fc79e89811769fa30880c74abd4b8a94cda",
+    "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/tmpfs-complete-prefix-source-owner-check-20261129.json": "66a865406dcf360c00ce5c5cd25ea213b1f1af2daa342d9e9f7affa22877cb93"
+  },
+  "original_problem": {
+    "lambda": 0.256,
+    "modes": 40,
+    "angular": 1280,
+    "q": 0.012,
+    "warp_reference": 0.012,
+    "strict_rms_tolerance": 2e-07,
+    "bc_tolerance": 1e-07,
+    "physical_bc_tolerance": 2e-09,
+    "metric_gate": 1e-06
+  },
+  "actual_complete_CSR_assemblies": [
+    {
+      "elapsed_seconds": 177.80023511800027,
+      "dimensions": {
+        "n": 121,
+        "nodes": 1347,
+        "parameters": 40
+      },
+      "full_CSR_file_bytes": 552345600,
+      "assembly_complete": true,
+      "complete_intervals_written": 1346,
+      "original_full_width_endpoint_rows_written": true,
+      "complete_original_middle_parameter_update_retained": true,
+      "initial_CSR_hashes": {
+        "data": "f87320f309da2ed2d01e764c57cc64a5d14af665ee0ae249a15ab4dfb957713f",
+        "indices": "3f5b3644b444501341033f8ac94a04283bd296fbd54122f6de9fb85fbd69086d",
+        "indptr": "ccace934817475d7b4d4f50d13eff5d4701fdcff4a289d7cff43c736b8d8a013"
+      },
+      "complete_CSR_logical_array_bytes": 552335480
+    },
+    {
+      "elapsed_seconds": 616.9250202149997,
+      "dimensions": {
+        "n": 121,
+        "nodes": 1537,
+        "parameters": 40
+      },
+      "full_CSR_file_bytes": 630231040,
+      "assembly_complete": true,
+      "complete_intervals_written": 1536,
+      "original_full_width_endpoint_rows_written": true,
+      "complete_original_middle_parameter_update_retained": true,
+      "initial_CSR_hashes": {
+        "data": "db94ab9d9d45bb248b0c0b1a2ddadf80432b29c5114c6acbdcb81a01ba0bbd17",
+        "indices": "99aaac07a4eb775b311372ee6dbc0eb1e396c5b15a48f7ab23a660014e99b007",
+        "indptr": "4ad796659f3dbce82aa4d610438af23879c1decdc54f1068e0a88006e321f1a0"
+      },
+      "complete_CSR_logical_array_bytes": 630225600
+    }
+  ],
+  "CSR_trace": {
+    "path": "/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40-direct-csr.jsonl",
+    "sha256": "9120b3e3967534efdba0c3974faa52cdecfee83ca496a05c298491489e50b1e4",
+    "bytes": 6722
+  },
+  "QR_trace": {
+    "path": "/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40-block-qr.jsonl",
+    "sha256": "9669329eedf570fb613f3c62e2bd3b0b8ac75a5c60c45337815b49d88c4eb1fb",
+    "bytes": 5698
+  },
+  "first_factor_last_solve": {
+    "event": "solve_return",
+    "seconds": 339.7615094030007,
+    "maximum_rss_kib": 1572524,
+    "factor": 1,
+    "stats": {
+      "equations": 163027,
+      "state_size": 121,
+      "nodes": 1347,
+      "parameters": 40,
+      "internal_nodes_eliminated": 1345,
+      "levels": 11,
+      "minimum_relative_R_diagonal": 1.5753039763694327e-05,
+      "solve_calls": 4,
+      "maximum_componentwise_backward_error": 1.0,
+      "maximum_normwise_backward_error": 1.1620817580306575e-25,
+      "refinement_steps": 8,
+      "stored_factor_bytes": 684179980
+    }
+  },
+  "second_factor_start": {
+    "event": "factor_start",
+    "seconds": 616.9701626679998,
+    "maximum_rss_kib": 1572524,
+    "factor": 2,
+    "n": 121,
+    "m": 1537,
+    "k": 40,
+    "matrix_nonzeros": 52456794
+  },
+  "second_complete_original_QR_wrapper_return_observed": false,
+  "second_factor_storage_phase": "The frozen postconstructor mapper was actually entered and its complete backing allocated. The last after-collect-and-trim gate did not return. Exact per-field replacement progress is unconfirmed; the prior before-mapping row is not evidence that no later field was replaced.",
+  "actual_newton_steps": [
+    {
+      "checkpoint_ordinal": 1,
+      "nodes": 1347,
+      "alpha": 1.0,
+      "accepted_bvp": false,
+      "complete_nodal_file": {
+        "path": "/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40/unaccepted-nodal-after-newton-call0001-step0000.npz",
+        "sha256": "8a5c38ed7aff44144f2f909c0d789c60ac0110962b92270592eeaa7dada7df7a",
+        "bytes": 1316272
+      }
+    },
+    {
+      "checkpoint_ordinal": 2,
+      "nodes": 1347,
+      "alpha": 1.0,
+      "accepted_bvp": false,
+      "complete_nodal_file": {
+        "path": "/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40/unaccepted-nodal-after-newton-call0001-step0001.npz",
+        "sha256": "f232c3f76cb7faa6fba05f89a81e7df0ff1c50dfbaa2dd05f9449d9d3ca19df8",
+        "bytes": 1316272
+      }
+    },
+    {
+      "checkpoint_ordinal": 3,
+      "nodes": 1347,
+      "alpha": 1.0,
+      "accepted_bvp": false,
+      "complete_nodal_file": {
+        "path": "/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40/unaccepted-nodal-after-newton-call0001-step0002.npz",
+        "sha256": "449541c9c242f86a4572fe2154ef0d1f5f85afcecde448e1be317006f7327a90",
+        "bytes": 1316272
+      }
+    }
+  ],
+  "first_mesh_stdout_rounded": {
+    "RMS": 2.21e-06,
+    "BC": 1.37e-13,
+    "nodes": 1347,
+    "nodes_added": 190,
+    "scope": "Rounded values printed by the original solver, not substituted for full precision acceptance records."
+  },
+  "original_stdout": {
+    "path": "/tmp/held10-design-7c4e33ee17de-20261128/M40-complete-J-tmpfs-actual-20261129-observer/original.log",
+    "sha256": "e57175e07462be0d3e33aee8ad401718d4dbee40c903e17a3bbcd7fb9d96cffd",
+    "bytes": 1334
+  },
+  "latest_complete_pre_J_state": {
+    "metadata": {
+      "path": "/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40/latest-unaccepted-nodal-checkpoint.json",
+      "sha256": "d769b7d434fbbe8409a620f8fba6922d4ca93f1362638d1cd5663141f0bc3a93",
+      "bytes": 2901
+    },
+    "raw": {
+      "path": "/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40/unaccepted-nodal-before-jac-0002.npz",
+      "sha256": "f9531b87e243b01da75bcdb2c14fb925cf6dae98dd7f3ca24c3e6822c15e9256",
+      "bytes": 1501712
+    },
+    "nodes": 1537,
+    "state_components": 121,
+    "parameters": 40,
+    "checkpoint_ordinal": 2,
+    "accepted_bvp": false,
+    "newer_than_three_1347_node_Newton_checkpoints": true
+  },
+  "last_actual_additional_joint_resource_gate": {
+    "reference": {
+      "path": "/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/tmpfs-joint-budget/latest.json",
+      "sha256": "66199f40cf95ae86cf61ae966eff321aaf717b93ae4dddfdf528b9e74b66059d",
+      "bytes": 2534
+    },
+    "phase": "after_original_collect_and_trim",
+    "allowed": false,
+    "RAM_allowed": false,
+    "tmpfs_disk_allowed": true,
+    "elapsed_seconds": 1468.2097440649995,
+    "wait_attempt": 162,
+    "actual_memory": {
+      "available_bytes": 1962086400,
+      "current_process_anonymous_RSS_bytes": 957501440,
+      "current_process_file_RSS_bytes": 19886080,
+      "current_process_rss_bytes": 977387520,
+      "total_bytes": 10451423232
+    },
+    "actual_tmpfs_disk": {
+      "free_bytes": 963719168,
+      "total_bytes": 5225709568
+    },
+    "requirements": {
+      "actual_st_blocks_used_only_as_already_paid_disk_capacity": true,
+      "additional_complete_tmpfs_residency_charge_bytes": 1629609984,
+      "full_host_capacity_required_without_observed_credit_bytes": 3844276148,
+      "full_tmpfs_capacity_required_bytes": 1629609984,
+      "joint_remaining_RAM_required_bytes": 3669811124,
+      "mapped_logical_or_DONTNEED_RAM_credit_bytes": 0,
+      "observed_owned_allocated_backing_disk_credit_bytes": 1430380544,
+      "original_observed_anonymous_baseline_credit_bytes": 174465024,
+      "original_style_remaining_RAM_required_bytes": 2040201140,
+      "remaining_tmpfs_free_bytes_required": 199229440
+    },
+    "context": {
+      "external_margin_bytes": 536870912,
+      "full_CSR_and_factor_phase_bytes": 1464983552,
+      "full_CSR_backing_bound_bytes": 630231040,
+      "full_factor_backing_bound_bytes": 800149504,
+      "full_partial_and_CSR_phase_bytes": 1126981632,
+      "full_partial_backing_bound_bytes": 478924800,
+      "full_tmpfs_backing_bound_bytes": 1464983552,
+      "joint_journal_and_metadata_allowance_bytes": 8388608,
+      "n": 121,
+      "nodes": 1537,
+      "non_J_baseline_bytes": 174465024,
+      "origin": "actual_original_current_mesh_pre_J_budget",
+      "original_budget_json_sha256": "bcc0650d82c5987f924fbfc16f72deeb528211343679ce0299e51457c8e1dd6e",
+      "parameters": 40,
+      "process_peak_estimate_bytes": 1677795252,
+      "remaining_dynamic_write_reserve_bytes": 156237824
+    }
+  },
+  "last_run_reference": {
+    "path": "/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40/run.json",
+    "sha256": "f44d63236b83cbb3df0e9f0031e088d25b09bbcaceb532d7d4381db2e364ddb5",
+    "bytes": 12162
+  },
+  "last_run_state": {
+    "solver_success_field": false,
+    "raw_return_present": false,
+    "scope": "The run metadata has no completed original solver/audit return; its initial false flag is not a mathematical failure verdict."
+  },
+  "retained_complete_CSR_candidate": {
+    "reference": {
+      "path": "/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40/retained-complete-CSR-candidate.json",
+      "sha256": "bb2b727983a75f516ca82c8e3be6ae3c60223cd897956ba5b38ac03ebd450e83",
+      "bytes": 36593
+    },
+    "actual_backing_file_bytes": 630231040,
+    "safe_for_reuse": false,
+    "full_current_array_hashes_rechecked": false,
+    "postprune_effective_nnz": 49441823,
+    "original_zero_compactions": 1,
+    "postprune_CSR_hashes_from_actual_producer": {
+      "data": "d7eac968814727485b263cbf309665ddf023a180985d4fe7f1e764c0cabb4a69",
+      "indices": "768ba074fc0679162773c9c5ea7ccac7f99673f9023cd0ac01114e35ce26be1e",
+      "indptr": "a788d4b14832eabe8f0f9d30164fd4cb3c9f6a36c8370806df09754b80859f53"
+    },
+    "complete_nodal_identity_bound": true
+  },
+  "actual_post_join_disposition": {
+    "path": "/tmp/held10-design-7c4e33ee17de-20261128/M40-complete-J-tmpfs-actual-postjoin-disposition-20261129.json",
+    "sha256": "01244c8d5a62d3acab5475b9001c0511fc3a76414703eb5f37e64cbfa223622e",
+    "bytes": 4169
+  },
+  "actual_removed_dead_factor_bytes": 800149504,
+  "partial_pair_directories_remaining": 0,
+  "complete_CSR_and_all_scientific_fields_kept": true,
+  "highest_original_gate_accepted_lambda_remains": 0.128,
+  "current_M40_BVP_accepted": false,
+  "new_metric_audit_returned": false,
+  "mathematical_failure_inferred": false,
+  "OOM_inferred": false,
+  "next_source_role": "The exact complete 1537-point f953 state is an unaccepted same-problem restart. A retained CSR is only a candidate pending current three-array and source/state/prune validation.",
+  "no_scientific_arrays_embedded_in_this_record": true
+}
