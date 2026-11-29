@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** d1d25315e447138f0108f59c13a14a28df942e06（2026-11-29T17:52:30.259662+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** 7d934fdd47ba2da6485a45fda6be0eda2a5c9a9a（2026-11-29T17:59:49.876249+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE本会话进行中；17:30真部分克隆/pull、根规则和状态相符。旧失败回执保档，私库资料不入公库。
 - **执行环境：** 终端再次恢复，部分重克隆与原生pull/推送继续；工作盘满，新增暂稿只写自有临时目录。已刊源/旧失败冻尾及题量/pull回执保档，未重算数学。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-global-monic-square-3775-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-two-pair-zero-exclusion-3780-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5仅Cat3/dimW4/y∉W；rankH3/degree2闭，rankH4余211/1⁴。三邻仿射d=−1/2三mean七次恢复/五节点待算；四邻唯一单点半权两参/外围三边保。新[唯一2+2零边厚度归约](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-internal-zero-edge-nilpotent-reduction.md)：完整四mean在x0返y⁴/S⁴，(y,S)⁷=0；共同x=y=S0付Q/R、cA/cB、同块U差/2m−Ui，整零面未闭。余节点/物理及光滑图开。
+- 外均值5仅Cat3/dimW4/y∉W；rankH3/degree2闭，rankH4余211/1⁴。三邻仿射d=−1/2三mean/五节点新源待首算；四邻唯一单点半权两参/外围三边保。新[唯一2+2共同零面及两块内零边全闭](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-common-zero-exclusion-and-internal-edge-units.md)：同块原节点/零mean给F,G，2L²=F(F+L)−(s+t−7)G原unit；七次厚度回填付x/y。其余交叉边/节点/物理/光滑图开。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭
