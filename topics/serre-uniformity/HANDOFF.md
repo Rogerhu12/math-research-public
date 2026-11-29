@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：1662322fe3d40a5e3c8672f20544f905751fec08**（2026-11-29T06:56:45Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：21576db2cf22d4e6ed28dd7f48fabfa6a01f5a5e**（2026-11-29T07:03:36Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
-本地CLI于06:16Z恢复并真实pull；03:51Z后中断及04:45:20Z逾期原记录保留，期间只读Actions真实pull已登记。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
+CLI06:16Z恢复、06:56:45Z真实pull；06:58Z短暂中断后恢复，旧备用索引清理及sparse-index已解除满盘，恢复真实pull。03:51Z中断/04:45:20Z逾期与当时Actions回执沿归档保留。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-Fourier-branch-scheme.md)、[最新open前态](open-archive-2026-11-29-before-Fourier-branch-scheme.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-fixed-cube-four-fields.md)、[最新open前态](open-archive-2026-11-29-before-fixed-cube-four-fields.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -24,13 +24,15 @@ R1320/21原模3商、两个重合立方参数、六次域和两dyadic近CM相位
 
 R1324原X_ns⁺(5)整立方六点全CM，故实际整立方j模5满且与p幂塔不交；非整不满5的精确指数方程、固定覆盖的大p满5/7/11均沿open/原文。不能把依固定曲线的阈值扩成绝对结论。
 
-[R1325](results/R1325-original-virtual-Artin-witness-and-superquadratic-discriminant.md)：原S₃×C₂虚角色全Euler比较与正常域残数、PY/MV次凸性给p1mod3、k≠K的全部j无条件D≫p^(12/5+η)，η绝对正、常数允许无效，含实镜像。全p的U=∏_(q≥5,3∤v_qj>0)q给p²≪εD^(5/6−2δ+ε)U^(1−4δ+ε)；k=Q迫U≫εp^(6−ε)，U1由q7全排。k=K、整j、满模4且p1mod3或U1，原S₄四循环比较给D≫εp^(2−ε)，全dyadic相位均覆盖。任意非CM有理立方j的k=Q/i亦排空；变化D仍无所需上界。
+R1325原S₃×C₂/S₄虚角色全Euler、正常域残数及PY/MV已付：p1mod3异域D≫p^(12/5+η)，全p保U权；纠缠整j指定满4支D≫p^(2−ε)，kQ迫U≫p^(6−ε)。全部条件/常数沿open/原文，变化D/U无上界。
 
 [R1328](results/R1328-original-Gaussian-two-division-cubic-and-all-phase-five-exclusion.md)：k=Q(i)时K=k、p11mod12，U1迫真实二挠三次层为9导子唯一反圆分三商；π=1+2i在q5为三轮换。同g的CM全μ12迹与原奇a比较，非零差/范数≤22<p，故整条U1支排空。一般三轮换q给p≤16q；固定U支集有p界，且1⊕χ_i对τ的固定残数/MV比较给p≪εU^(1−4δ+ε)、U≫p^(1+η_G)。变化U仍未受上界控制。
 
 [R1327](results/R1327-original-fixed-two-division-sign-and-cube-class-genus-two.md)：固定符号k及立方类[c]，原模4不满落在光滑亏格2曲线 −s y²=c²h⁶−10ch³+27；Faltings及固定j射影开像给有限异常p。DD模8判据及整核逐层提升使充分大p的实际完整二进像满；平凡/i/±2四符号支自身p有界。实k≠√2对全p>37、全j二进满；真立方k=√−2由三同源与自含二下降直接排空。固定U支集的−2纠缠支用有限三次域及同g全μ12的非零CM范数闭合。结论依固定k/[c]，不推变化域绝对界。
 
 [R1329](results/R1329-original-negative-two-seven-entangled-cubic-witnesses.md)：全部p>37、全j的k=K=√−2/√−7在U1时均排空。唯一9导子反圆分三商给真三轮换q11，完整μ12奇Hasse迹仅余p71/59，再由q17/43排尽；原参考CM模型/相位与两处支集均付。一般三轮换q给p≤256q²，固定U支集有界，固定正残数/MV更给U≫p^(1/2+η₂)。不把两域偶CM迹扩给剩余四域。
+
+[R1331](results/R1331-original-fixed-cube-class-CM-comparison-and-four-entangled-fields.md)：固定k及[j]=[c]的大异常p迫[c]=1且k=K只余−19/−43/−67/−163四域，同一有理二次扭F[6p]≅固定A_d[6p]（不指定辛乘子），t³=j给t=12−3m²及t²+12t+144=3dn²。原ν²有限支集包含p处e≤2同向惯性，非CM单位相位由真迹范数排去；同一扭在p好，模2/3完整表示固定支集，有限见证与Lemos付同构及真立方。覆盖全p同余类/全分母，阈值仍依k/[c]。
 
 ## O1：原两jet及真实p进位
 
@@ -44,7 +46,7 @@ R1322/23同一移动分支、完整第四行及终止Sturm全式沿open/原文�
 
 [R1330](results/R1330-original-Fourier-complete-branch-scheme-and-Pade-gcd.md)：同一双参数G的整仿射临界理想精确(G,G_μ)=(μ−w^p,B(w))，B=G(w^p,w)/(w³+v²)^m、degB=2m(m−1)、disc_μG=cB。原三二挠反向行的完整Deuring平方自由、对角因子及自由模resultant长度逐项给scheme等号；允许B非约化。原两Padé输出公因子恰x^d，所有非零共同根排空，R1284的c=d。原B在0的阶1+3d，d≤1仍未付，不能以纤维唯一双根代判别除子单根。
 
-当前：O1消费两对角/完整临界概形争取1+3d≤4；O2根审R1331固定类的同一扭比较；O4从原Γ准确Jacobi截断及完整Z₀主部继续I/pI，不假Hecke稳定。
+当前：O1/global并攻原Cauchy小铅笔ker B上的uᵀAu；O2继续四域真立方素指标。O4的Γ/Jacobi与Z₀完整主部checkpoint保留，原I/pI末行尚未付。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 
@@ -56,7 +58,7 @@ R1271/72/76/77及R1281–83原全部小类群排除、任意j/整j范围和dyadi
 
 [R1295](results/R1295-original-weight-one-Sturm-and-nearly-linear-two-division-discriminant.md)及R1293：异域任意j有效|D₂|≫p/√loglog(3p)，保全部有符号D₂；固定域大p仅余五纠缠域。R1312加强其指定支，其余仍开。
 
-R1306/10/11：五K原Hurwitz末两同源、Heisenberg/真实类群及全切向尺度沿open/原文；rank B^K(Q)≤⌈h/2⌉+2Σr_s(s5mod6)。该Bernoulli进程全单位⇒全局p饱和；Gaussian Z当地p^m，条件下全球p^m。W过末两当地像 iff H(−1,1,1,1)=H(1,−3)，不宣全p单位或无条件排点。K₂/K₈例外、3511/1093既印检查及p1019禁扩沿前态。
+R1306/10/11原Hurwitz末两像、Bernoulli进程条件下全球p^m饱和及H(−1,1,1,1)=H(1,−3)准确门沿open/原文；不宣全p单位。K₂/K₈、3511/1093、p1019永久边界不变。
 
 ## O4：actual格、完整MW和指定CM盘
 
