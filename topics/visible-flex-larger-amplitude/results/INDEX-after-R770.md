@@ -386,3 +386,7 @@
 ## Run52：原取消只到16stage与17原件身份退役
 
 [完整结论](../notes/2026-11-29-run52-mild-cap-science-through-cancellation.md)及31460B/b30461身份表保24原源、16原字段NPZ与原独立相数、全部17已刊科学件的path/Git/bytes/整SHA。官方run/job取消，原child无exit，原完整日志404，stage16最后scalar不补坐标/17/三末。hard-head细68相Gram .143641229/κ44.0163；其余只中细已返。确认无活输入/父/唯一状态后按§15退644179B的17raw，原observer/规则ledger/完整源参保留。
+
+## R836：真实预弯中央材轴换向与两帽全宽必要费用
+
+[完整16300B证明](R836-rotation-of-the-true-material-rulings-and-both-real-cap-traces.md)在R833同一开域和真实g*展平坐标，将材轴连续转π/2、从原小相中央经平面到全宽.30圆柱拱；原两帽位置/法向/真实斜端逐一入式，支付全相全宽弦、材料弦弧和两种内外球，近邻真实角开带随之成立。完整圈的Q轴period明确不闭；两肩真实全长/端切/空间六端尚未付。该必要条件场不是完整isometric shoulder，后继真实长度条件另检。
