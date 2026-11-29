@@ -1,0 +1,21 @@
+{
+  "session": "Astra-visible-flex-3f95e8ce-20261129",
+  "purpose": "Observe actual upper annuli joining the complete original fine07 donor to genuine noncircular constant-speed return sleeves. Check complete six jets, independent Cartesian position derivatives, two true shape columns, full-angle metric and toroidal geometry.",
+  "scientificSource": "8e1199e0c93f7a830896d6ed5d4f9709f979eac1",
+  "donor": "5db6aaf166a1e43c03b1afde8d0e62847ca426b552fdb4a8ddf53a554fd67d90",
+  "freeCuff": true,
+  "shapeBox": [
+    [
+      -0.14,
+      0.14
+    ],
+    [
+      -0.02,
+      0.02
+    ]
+  ],
+  "innerMaterialRadius": 0.45,
+  "flowCenterRadius": 0.6,
+  "geometricRadius": 0.115,
+  "status": "Physical input screen only; the complete bridge metric has not yet been frozen or solved. Scientific source is explicitly archived, distinct from the workflow trigger commit."
+}
