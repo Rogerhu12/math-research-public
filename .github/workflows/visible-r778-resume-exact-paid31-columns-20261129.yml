@@ -1,0 +1,138 @@
+name: visible-flex R778 exact paid31 stage-two native columns
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-new-mechanism/computations/request-r778-resume-exact-paid31-columns-20261129.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r778-exact-paid31-column-continuation
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 95
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+      R778_REQUEST: topics/visible-flex-new-mechanism/computations/request-r778-complete-three-period-fixed-material-20261128.json
+      R778_RESUME_REQUEST: topics/visible-flex-new-mechanism/computations/request-r778-resume-exact-paid31-columns-20261129.json
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r778_restore_actual_paid31_columns_20261129.py
+            /topics/visible-flex-new-mechanism/scripts/r778_restore_actual_i14_merge_20261129.py
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r778-original-paid31-and-stage-two-column-pair.md
+            /topics/visible-flex-new-mechanism/computations/r778-original-paid31-state-and-all-fees-20261129.json
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r778-first-natural-paid-merge-and-unchanged-continuation.md
+            /.github/workflows/visible-r778-resume-exact-paid31-columns-20261129.yml
+            /topics/visible-flex-new-mechanism/computations/request-r778-resume-exact-paid31-columns-20261129.json
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/computations/request-r778-complete-three-period-fixed-material-20261128.json
+            /.github/workflows/visible-r773-actual-two-valley-finite-height-20261128.yml
+            /.github/workflows/visible-r778-complete-three-period-fixed-material-20261128.yml
+            /topics/visible-flex-new-mechanism/computations/r745-original-natural-terminal-20261128.json
+            /topics/visible-flex-new-mechanism/computations/r745-three-broad-valleys-20261128.json
+            /topics/visible-flex-new-mechanism/computations/r759-original-strict-double-kernel-terminal-20261128.json
+            /topics/visible-flex-new-mechanism/computations/r773-actual-two-valley-finite-height-20261128.json
+            /topics/visible-flex-new-mechanism/computations/r773-original-natural-full-cost-20261128.json
+            /topics/visible-flex-new-mechanism/computations/r778-first-complete-implicit-period-field-20261128.json
+            /topics/visible-flex-new-mechanism/computations/request-r745-thick-true-two-valley-kernel-20261128.json
+            /topics/visible-flex-new-mechanism/computations/request-r773-actual-two-valley-finite-height-20261128.json
+            /topics/visible-flex-new-mechanism/notes/2026-11-28-r773-first-actual-finite-height-transport-and-solve.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-28-r778-full-low-mode-shooting-and-same-material-physical-corrector.md
+            /topics/visible-flex-new-mechanism/results/R773-exact-finite-tilt-moment-and-full-material-amplitude-equations.md
+            /topics/visible-flex-new-mechanism/results/R778-three-exact-latitude-periods-and-low-mode-radial-shooting.md
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r659_finite_tilt_latitude_system_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r669_true_finite_tilt_reach_continuation_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r683_proper_phase_metric_transport_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r687_darboux_frame_transport_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r689_continuous_native_field_balls_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r703_material_geometry_observer.py
+            /topics/visible-flex-new-mechanism/scripts/r703_real_material_mass_continuation_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r703_transported_lattice_anchor.py
+            /topics/visible-flex-new-mechanism/scripts/r703_weighted_material_field.py
+            /topics/visible-flex-new-mechanism/scripts/r726_closed_spinor_fourier.py
+            /topics/visible-flex-new-mechanism/scripts/r726_paid_half_projection.py
+            /topics/visible-flex-new-mechanism/scripts/r728_closed_spinor_continuation_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r728_full_spinor_geometry.py
+            /topics/visible-flex-new-mechanism/scripts/r728_paid_spinor_hermite.py
+            /topics/visible-flex-new-mechanism/scripts/r728_paid_spinor_input.py
+            /topics/visible-flex-new-mechanism/scripts/r734_true_dyadic_tail.py
+            /topics/visible-flex-new-mechanism/scripts/r735_paid_tail_beta_envelope.py
+            /topics/visible-flex-new-mechanism/scripts/r738_deep_cap_bounds.py
+            /topics/visible-flex-new-mechanism/scripts/r738_macro_spline_space.py
+            /topics/visible-flex-new-mechanism/scripts/r738_negative_tail_and_macro_source.py
+            /topics/visible-flex-new-mechanism/scripts/r738_paid_true_native_input.py
+            /topics/visible-flex-new-mechanism/scripts/r738_real_macro_reference.py
+            /topics/visible-flex-new-mechanism/scripts/r738_whole_material_macro_continuation_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r745_completed_source_and_paid_units.py
+            /topics/visible-flex-new-mechanism/scripts/r745_shooting_and_actual_response.py
+            /topics/visible-flex-new-mechanism/scripts/r745_three_broad_valleys.py
+            /topics/visible-flex-new-mechanism/scripts/r748_deep_height_sector.py
+            /topics/visible-flex-new-mechanism/scripts/r748_single_height_development.py
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/scripts/r758_material_jet_and_angles.py
+            /topics/visible-flex-new-mechanism/scripts/r761_unrestricted_frame_and_solid.py
+            /topics/visible-flex-new-mechanism/scripts/r769_paid_native_relative_curvature_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r773_finite_height_physical_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r773_original_bytes_prepare.py
+            /topics/visible-flex-new-mechanism/scripts/r773_original_profile_modes.py
+            /topics/visible-flex-new-mechanism/scripts/r773_paid_full_height_solve_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r773_quadratic_height_and_modes.py
+            /topics/visible-flex-new-mechanism/scripts/r773_single_actual_material_surface.py
+            /topics/visible-flex-new-mechanism/scripts/r773_true_double_valley_height_space.py
+            /topics/visible-flex-new-mechanism/scripts/r773_whole_native_cap_bounds.py
+            /topics/visible-flex-new-mechanism/scripts/r777_completed_nonzero_height_consumer.py
+            /topics/visible-flex-new-mechanism/scripts/r778_all_gram_three_period_observer.py
+            /topics/visible-flex-new-mechanism/scripts/r778_complete_three_latitude_periods.py
+            /topics/visible-flex-new-mechanism/scripts/r778_low_trace_material_surface.py
+            /topics/visible-flex-new-mechanism/scripts/r778_original_bytes_prepare.py
+            /topics/visible-flex-new-mechanism/scripts/r778_paid_full_period_solve_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Parse the exact original-byte receiver before large archive transfer
+        run: python -m py_compile topics/visible-flex-new-mechanism/scripts/r778_restore_actual_paid31_columns_20261129.py
+      - name: Receive complete original archives and verify every paid input byte
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python topics/visible-flex-new-mechanism/scripts/r778_original_bytes_prepare.py
+      - name: Restore all 59744 original object receipts and the exact unpaid column pair
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python topics/visible-flex-new-mechanism/scripts/r778_restore_actual_paid31_columns_20261129.py restore
+      - name: Pull both current rules and continue the original R778 scientific model
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+          --request topics/visible-flex-new-mechanism/computations/request-r778-resume-exact-paid31-columns-20261129.json
+          --lane full-three-period-correction
+      - name: Preserve full predecessor and remove only byte-identical duplicate extractions
+        if: always()
+        run: |
+          if test -f "$RUNNER_TEMP/r778-paid/r778-paid31-restoration.json"; then
+            python topics/visible-flex-new-mechanism/scripts/r778_restore_actual_paid31_columns_20261129.py bundle
+          fi
+      - name: Preserve the full original archive and every new paid unit
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: visible-r778-paid31-resumed-full-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/r778-paid/
+          retention-days: 30
+          if-no-files-found: error
