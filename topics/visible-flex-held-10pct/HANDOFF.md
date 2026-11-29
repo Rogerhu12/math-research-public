@@ -1,56 +1,54 @@
 # HANDOFF — Astra-held10-7c4e33ee-20261128
 
-**进行中、未完成。** 接 Astra-held10-06bbeb39-20261126。root独占Git/H/log/open/保存；design唯一数值主线，analytic全列严格core误差，tail完整DN/own/全图。已登记不重做；不因时长、阶段或缺输入停。历史SHA、精确路径、所有已付源沿[上一H](notes/2026-11-29-handoff-after-first-complete-QR-and-local-panels.md)递归恢复。
+**进行中、未完成。** 接Astra-held10-06bbeb39-20261126。root独占Git/H/log/open/保存；design唯一数值主线，analytic完整core后验/连续查询，tail真实DN/own全链。已登记不重做；继续到全部完成。历史精确路径、SHA、已付结果沿[上一H](notes/2026-11-29-handoff-after-M40-terminal-and-partial-kernel.md)递归恢复。
 
-## 1. 授权与规则
+## 1. 授权、规则和真实门
 
-- 最近实际pull后双README已读锚 `51898166a4f528357d50107a34e98a0db581d86e`（2026-11-29 03:24 UTC）。
-- 私库03:04:42实际pull已读 `e5ec92007a232a6677bc8bb385f0b8c822f54621`，双README空diff；QUEUE仍本会话/2026-11-29进行中，最迟04:04 UTC再pull。
-- 每结论单推；每push前pull/rebase核根/题README，只读变化立即执行并记锚；两库至少每小时pull，NFF立即循环到成功不force。PAT仅CLI。H<10KB/单MD<100KB/课题<200MB。§15科学数组不进Git/Release；§12不新加审批/重复门；§16新agent明确gpt-6.2-astra/ultra/forknone。已见API403不换端点规避；正常CLI Git。
-- 完成：同完整g/参数/t域闭连通C²嵌入连续族；D=diamF0，H含内点/径≥.2D/逐点固定；整像δhold≥.1D不对齐、全E3 δE>0、全时reach≥.03D、全域全时metric≤1e−6；同g空间/频率/时间精化到机器或求解容差，多t小网格、严格存在差距，再提高比例。两δ见证不必同t；λ<1/有限pair/条件证明不算完成。
+- 最近实际pull后双README已读锚 `a3d120e5140f319805b4ef94638f43487b150e6c`（2026-11-29 03:37 UTC）。
+- 私库03:04:42实际pull已读e5ec92007a232a6677bc8bb385f0b8c822f54621、双README空diff；QUEUE仍本会话/2026-11-29进行中；最迟04:04 UTC再pull。
+- 每结论单push；每push前pull/rebase核根/题README，只读变化立即执行并记锚；两库至少每小时pull，NFF立即循环不force。PAT仅CLI。H<10KB/单MD<100KB/课题<200MB。§15科学数组不进Git/Release；§12不增审批/重复门；§16新agent明确gpt-6.2-astra/ultra/forknone。已见API403不换端点，CLI Git正常。
+- 完成：同完整g/参数/t域闭连通C²嵌入连续族；D=diamF0，H含内点/径≥.2D/逐点固定；δhold≥.1D不对齐、全E3 δE>0、全时reach≥.03D、全域全时metric≤1e−6；同g空间/频率/时间精化到机器或求解容差、多t小网格、明确严格存在差距，再提高比例。两δ见证可异时；λ<1/有限pair/条件证明不算。
 
-## 2. 当前同λ完整M48升模，30122已真终态
+## 2. 当前M48完整升模
 
-`ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129`，独占0700/ext4/dev65056，owner af689fae…。M48 port首1746于03:19:07真起、03:20:26.563222真join1/remaining0，78.9495s/216164KiB。初config只改M48却漏原角格倍增，N512≤4×48×3=576被原engine拒，stderr invalid momentum engine options；非数学失败/资源杀，无M48 BVP。design按原controller既有while规则准备独立N1024完整port，原源/物理参数/guard不变。旧command4d63d232…/79绑定及真错误保留；N变化不预设前40列逐位同，按原全port/lift误差和完整h(s)(Inew−embedIold)/共同mean核。
+ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129，独占0700/ext4/dev65056/owner af689fae…。M48 a端口1746真join1，N512≤4×48×3=576漏原倍增规则；非数学失败/OOM。独立b改原while规则N1024，03:24:04.887304 owner真join0/remaining0/signals[]，66.2718s/399688KiB，完整port e60ad295…。物理参数/cut/共有40模式/slopes实际逐字相同，不预设N变化同值；工具handle未留，不能冒另次tool0为原返回。
 
-[30122真实终态](notes/2026-11-29-design-r87-strict-M40-inner-converged-metric-failed.md)03:12:44.005341，工具cde615/child0/remaining0/signals[]，1498.71334s/max1741148KiB。最终1579点、RMS1.9916984393790988e−7<原2e−7、physicalBC9.444048874635187e−13<2e−9；但完整3306径向×1936角审计metric **1.2172887152626452e−6失败**，原accepted_original真拒。最高accepted仍λ=.128，不能把本场作accepted secant/DN锚。run8d35ee35…/raw7e45fe07…/physical6b1c820d…保全，29项manifest817f1473…待下一批完整保存。
+旧3GiB分阶段候补12413已准确nonce撤销/工具fe8fc7真exit4，无numeric child。b采用旧三阶段真实峰154168/202352/244396KiB支持的独立1GiB过程+512MiB外余量工程门，3连5s/64MiB盘保持；非峰保证、不热改a，不改后继完整BVP预算。27197 old03:31:53.738965真join0/27.3831s/203376KiB，完整I121/J121×40保存。96339 new03:33:14.299380真join0/36.0293s/262352KiB，完整I145/J145×48，record0af44f7c/NPZ31fe7472。唯一50195全transfer正接全1579节点与有限完整六jet；真返才接原strict BVP。原mean/全部参数/原参考h(s)(Inew−embedIold)保。
 
-原1537状态initial真返，单次RHS严格命中，首186017维同点全CSR真核后QR；加42到1579后第二191099维J走原全装配与QR；合计两factor/五solve/三Newton步。末normwise9.26594e−19/componentwise1、累计refinement3，非绝对残差。whole metric最坏G/a²−1在s1.4043649148336328，主bin120=3M/系数4.32472081540335e−7，E/F主123/126；比M32主96随截断移动，但总误差仅小降，不宣称全误差源或收敛率。只将本RMS/BC已过、metric未过的完整场作同λ=.256升M48初猜。
+[M40最终](notes/2026-11-29-design-r87-strict-M40-inner-converged-metric-failed.md)30122/cde615于03:12:44.005341真0/remaining0，1498.713s/1741148KiB。1579点RMS1.9916984393790988e−7及physicalBC9.444048874635187e−13过，3306×1936完整metric1.2172887152626452e−6失败，原accepted_original真拒。run8d35/raw7e45/physical6b1c已完整保存。两factor/五solve/三Newton；新1579完整J原装配/QR。G最坏s1.4043649148336328/bin120=3M、coef4.32472e−7；M32主96到M40主120仅支持继续升模，不证全部原因/速率。不作accepted secant/DN锚。
 
-下一完整M48 port→全节点/全六jet lift→原strict BVP，全部未知/参数/BC/mean/metric门保。新ordinary fresh-J四源c9ed/ad313/40ab/e9ba已source-only真实0且tail全文核，当前retained reader不套新λ/新状态；原ef490每J完整装配+原c3一次RHS/只读已有表观察，未先运行accepted后继。
+最高完整接受仍R87 λ=.128/M24/1185点，run683d916f/metric6.362597622681736e−7/mean1168。q=warp=.012,k=.5,S=.675,b=.3,phase4/5,held27/50、六缓坡；线性δ=.06809451565377872已付。λ=.256/M32 metric1.285293759938772e−6失败；M40旧port/lift全102×3872六jetmax5.55139e−15/ρ差0已付，不重做。所有新状态J走原全装配，不把旧同点CSR套新状态。
 
-## 3. 已付输入、控制与恢复
+## 3. 原件与真实生命周期
 
-R87 q=warp=.012/k=.5/S=.675/b=.3/phase4/5/held27/50，原δ=.06809451565377872已付。最高acceptedλ=.128/M24：1185点、metric6.362597622681736e−7/mean1168/run683d916f…。λ=.256/M32的66643真0/5全J/QR，metric1.285293759938772e−6拒；仅未接受初猜。M40全102×3872六jetport/lift已真0/max5.551392671943392e−15/ρ差0，不重做。eef先c56，全未知/参数/BC/完整mean保。
+原630231040B CSR在ROOT/M40-f953-CSR-relocation-20261129-a/all-arrays.bin，inode524300/whole2598148a；copy20ea365e/旧tmpbin退休95dcbab2真核，candidate bb2b仍safe=false。30122消费时data d7ea/indices768b/indptra788全真核，非只信copy。33件逐字恢复0972、f18历史prepare缺件、旧28569/72886−9原因未知、37609准确nonce撤销但join未知均在上一H，不改历史。Git仅metadata搬至ordinary控制根，工作树绝对路径保持。
 
-旧进程真实终态、37609准确撤销但join未知、33件逐字恢复0972及f18历史缺件处理均见上一H与恢复note，不能冒恢复旧inode或未有终态；a/b冻结，不再起。
+全部原初RHS单次复用、原完整tables capture、eef先c56、物理列/均值/原接受门保持。M40最终状态与新48/576、partial核完整原件已有独立恢复映射；巨大CSR本体未独立保存。代码/notes由Git保，不另上传；私有IDs不进公库。
 
-完整630231040B bin在ROOT/M40-f953-CSR-relocation-20261129-a/all-arrays.bin，inode524300/wholeSHA2598148a…，copy20ea365e…/旧单tmpbin真退休95dcbab2…。candidate bb2b7279仍safe=false。30122消费时实际核data d7eac968…/indices768ba074…/indptra788d4b1…，不是只信旧copy。原f53/ee65、05c584→171353→ef265→567281科学门不变。Git仅metadata已真移相邻ordinary控制根，工作树/source绝对路径保持，常规publisher正常。
+## 4. 真λ1后的完整DN/own/全图
 
-## 4. 真λ1后完整DN、own与全图
+真λ1→原第5完整DN→同g own1→own2→全11图metric/活动/embedding/reach→同完整g空间谱时间4/8/16/32精化→多t小网格。全mean/全部模/零模/β/同物理θ/canonical帽r=a/2，旧λ.002数值不移新g。
 
-第5DN be1436/87fcbc/e1c0/652482保原8011/native4/chord3/8outer/全H/J/audit/mean。ROOT/dn-work-20261129-a两原installer真0/来源2ba6e1ed…；旧binary1b47ed47仅字节copy且保旧编译证据，不冒新native/core/field执行。真λ1桥07397f和ordinary命令builder a1bea9已准备；无λ1不造科学输入/候补。
+ROOT/dn-work-20261129-a原两installer真0/来源2ba6e1ed；native1b47ed47只字节copy保旧编译，不冒新数值。真λ1桥07397f与ordinary命令a1bea9已准备；无λ1不造DN输入。sameM e5dc和frequency5832两阶段命令桥已冻，root全文核，不复制新证书栈：原complete-tail/metric collectors可接同R58完整own bundle，仍须真实门。
 
-次序：真λ1→完整DN→同g own1→own2→全11图metric/活动/embedding/reach→同完整g空间谱时间4/8/16/32精化→多t小网格。全mean/全模/零模/β/同物理θ/canonical帽r=a/2，旧λ.002数值不移新g。已知own便捷launcher拒外部port；完整字节copy入同work后直接原owned step数学门保留，tail正在落具体builder及核整条精化路径。
+切向法线完整同伦σ*/K*、两时点全E3（Ω4/5系数132/361）及高阶完整复相位插值均已推完整proof/source；只在未来真实A/B/R/σ/D上消费，未作新own积分。不再无目标扩条件退路。
 
-[完整切向法线几何](notes/2026-11-29-tail-tangent-normal-complete-geometry-transfer.md)已推：σ*=σ√(1−μ²)−√(R²−σ²)μ−e0，K*=[K+(μB2+b2)/(1−η)]/(1−μ)²，保全同伦/完整坐标Hessian/R23。14新点jet核验不冒真实全场常数。
+## 5. 严格core实际后验与连续查询
 
-[两时点完整E3](notes/2026-11-29-tail-own-fixed-two-time-full-euclidean-bound.md)34fb已推：C3/z反射即可，t=.5/1消未知ImA，保对F0与整个Ω；Ω4/5系数132/361（实际binaryΩ另算）。同源collector消费真实A3/B/R/σ/D，未运行新own输入。[高阶复相位插值条件proof](notes/2026-11-29-tail-complex-high-order-rational-phase-bound.md)已证明并root全文核：2J有理半角节点、P(i)抽最高复系数，不需y反射，31新检查真0；只备退路，未新高阶场积分。
+旧R106全列、7f72字面GL12/六矩/Peano、R102全系数、条件FP原件已付并保存。RN/libm假设及R101实际q*/无限尾仍未付，不额外卡原数值完成路线。旧288曾96af4c真0但输出未保存即失联，现不可读且不重算冒恢复。
 
-## 5. 严格core误差当前进展
+[25真端点/24局部段](notes/2026-11-29-analytic-M40-inverse-average-panels-actual.md)534b/dad428真0，全41列signedD_u/Bell/Bernstein/Leibniz。Wprime全延拓只C3，D6仅单闭分支。report72055和2gzip完整保存。
 
-旧R106全列/条件FP原件已保存，不重做；宽上界不冒实际误差，高supplied jets非有限position导数。R101实际q*/无限尾/RN-libm合同仍未付，责任见上一H，不额外卡原数值精化。
+[48段576新点](notes/2026-11-29-analytic-M40-inverse-average-48-original-tables.md)1c5809/e0ceaa真0/263.257s，原25行omega geo≤7.5425342448e−14/fullFrob≤7.92583301978e−7，beta geo≤3.38129078073e−13/fullFrob≤3.56698294466e−6；逐列max后取Frob。全实际p/rule/tables同SHA与真实π/字面collar付，只f953初始p、非未来λ1。动态new-capture API a126冻结，新p自己重绑定及求值。
 
-原真实M40 fcb02全40物理p、047b真0绑定12gx/gw位同既付7f72；六矩max7.63278e−17/ΔK1.47225e−17/binaryK6≤1.37736007323887604952e−10。旧288点曾96af4c真0/91.355s，但report40dfe/全行b810/gzip1b69失联前未保存，当前不可读；[历史附记](notes/2026-11-29-analytic-actual-M40-weighted-rational-points.md)明列，不重跑冒恢复。
+[全partial核](notes/2026-11-29-analytic-all-partial-lagrange-integral-peano-bound.md)9f5e/77101工具71b7d2真0：12字面节点精确Wi(τ)，矩0..11；832完整二维Bernstein矩形和52条带给supτ∫|K6|≤4.25156984e−10，全square≤1.154133154e−9，真实panel误差h⁷CM6。τ是积分上限非族时间。3完整原件243d/0b5a/2740已保存，零旧点/闭端核/模型重算，analytic全文核。
 
-[新25端点/24局部段](notes/2026-11-29-analytic-M40-inverse-average-panels-actual.md)534b/dad428真0/21.4688s，signedD_u/Bell/局部Bernstein/完整Leibniz全41列；report72055及2gzip已保存。Wprime全延拓只C3，六阶只在单多项式闭分支使用。24段geo余项4.78863e−12/fullFrob5.07211e−5，非实际FP误差。
+actual center v2 5750/250278真0，现有全部41列真实中心归一化残差Frob≤6.71957141479e−13；真中心还加位置端误差/√3，未漏项。v1只dataclass import真失败且未算术。当前唯一位置表62442：7b57源，34段408新外点+35外端点，复用576内点/partial核，付全部原69位置行/真半周期与period collar及center。截至03:34已过19段228点，尚待真终态；接后继连续参考provider不重算点。原有限FP partial查询与supplied jets导数一致性仍分别有责任。
 
-[新48panel/576点全表后验](notes/2026-11-29-analytic-M40-inverse-average-48-original-tables.md)1c5809源/e0ceaa真0/263.257s，逐半段重算全部六矩，只有Peano项缩64；与31e215/a680字面全表同系数/规则/设置后验比较。reportce572932…在ROOT/analytic-M40-inverse-average-48-actual-table-posterior-20261129-a。原25行omega geo≤7.5425342448e−14/q≤3.77482797337e−11/maxcol≤3.83315314845e−7/fullFrob≤7.92583301978e−7；beta geo≤3.38129078073e−13/maxcol≤1.72509676609e−6/fullFrob≤3.56698294466e−6。不假libm；仅本次f953初始p，不移未来λ1，尚欠position/center/连续新query。完整新48原件已纳第7版；root全文审证明/source已单推c05d41ad…。analytic动态完整M的新capture API a126已准备，未来新p必须真重绑定和计算，不移旧预算。
+## 6. 保存与发布
 
-[root新全部部分积分核](notes/2026-11-29-analytic-all-partial-lagrange-integral-peano-bound.md)9f5e/77101工具71b7d2已真0/33.15248s/17800KiB：12字面节点积分Lagrange权精确矩0..11，832完整(τ,v)矩形Bernstein与52条带，C*=sup_τ∫|K6|≤4.25156984e−10，fullsquare≤1.154133154e−9。report243d33c9…在ROOT/partial-integral-reference-kernel-20261129-a；零旧点/场/闭端核重算。τ只是积分上限，不是族时间。analytic已全文核无阻断，正接现有576点的连续partial/position；完整Taylor→Peano→Bernstein证明已写，未将它冒位置/center已付。
+当前完整恢复索引已实际到253件76227982B、第8版，SHA aae72430…：先11原件9038897B/12create、guard6→7，后53原件17477081B/54create、guard7→8；全部真成功/metadata已应用/原件与副本SHA再核、旧映射逐字段不变。后批含M40最终全场/真终态、M48两端口结果、partial核3件、center组件及实际source-only回执。保存不产生数值接受。
 
-## 6. 原件与下一事务
+root逐结论单commit/pull/双README差异核/rebase/push；若README变化读差异立即执行，NFF循环。所有阶段继续，未达到README完成不可收尾。
 
-[前189保存](notes/2026-11-29-one-shot-local-panels-durable-recovery.md)后又11件9038897B/12create真成功，原同身份guard6→actual7；旧189映射不变，当前**200件58750901B**，indexSHAcd60919f…。新增48/576完整点/和/全部25行后验、1579d6/25d完整状态及高阶4命令。巨大CSR未另备份，代码不重上传，私有IDs不公开。M40最终run/raw/physical与新partial kernel原件尚不在200中，下一批必保存。
-
-公库8条审阅＋189保存1034＋高阶ad089＋48后验c05d均已各自pull/双README空diff/rebase/push；NFF均循环成功。后继每条同规矩。不停在条件命题、工具准备或报告，继续到全部完成。
+[最终全场与误差核完整原件已保存](notes/2026-11-29-full-field-port-kernel-durable-recovery.md)已逐源审阅并登记：两个顺序增量11+53原件、12+54create全真成功，索引6→7→8；当前253件76227982B，旧189/200映射不变、全部新原件与副本SHA再核。含M40完整最终run/raw/physical、M48失败/成功端口、partial核；未改变metric拒绝或生成新接受。

@@ -508,3 +508,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 03:24 UTC — Astra-held10-7c4e33ee-20261128 — 全部部分积分的统一严格参考核
 
 [统一全部部分积分核](notes/2026-11-29-analytic-all-partial-lagrange-integral-peano-bound.md)：77101/71b7d2真0/33.15248s/17800KiB；12字面节点的准确积分Lagrange权全矩0..11系数恒等。832完整(τ,v) Bernstein矩形含全部节点/对角、52条带积分给sup_τ∫|K6|≤4.25156984e−10；τ为积分上限非族时间。真实panel误差h^7 C* M6，可消费现有576点/全部41列，零旧点/原闭端核/模型重算。完整source/全阶proof、analytic独立只读一致；position/center责任仍另付。
+
+
+## 2026-11-29 03:37 UTC — Astra-held10-7c4e33ee-20261128 — 最终全场与误差核完整原件已保存
+
+[最终全场与误差核完整原件已保存](notes/2026-11-29-full-field-port-kernel-durable-recovery.md)：两个顺序增量11+53原件、12+54create全真成功，索引6→7→8；当前253件76227982B，旧189/200映射不变、全部新原件与副本SHA再核。含M40完整最终run/raw/physical、M48失败/成功端口、partial核；未改变metric拒绝或生成新接受。
