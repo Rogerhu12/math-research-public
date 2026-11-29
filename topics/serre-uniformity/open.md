@@ -33,6 +33,9 @@ R1418一般r的β=(r−δζ₃)/√−3非零三挠纤维余质量≫r²，保�
 
 ## O1：原两jet及真实p进位
 
+[R1432](results/R1432-original-finite-Pade-Riccati-and-terminal-Dixon-Lame-system.md)：实际两Lamé解的安全J-jet经移动基点归一，w^(−r)B_r=(−1)^(r(r−1)/2)Π_(i<2r)i! H_r。全部H_r非零给唯一(m,m)Padé分式；原PDE残差分子次数≤p−1且被z^p整除，所以ℒR=−1+2UR²在全谱直线上严格成立。有限Jacobi尾的两近邻式及S_r=DlogH_r/(2r)、b_r=S_(r+1)−S_r均精确；末端a_m=0，Db_(m−1)=b²+4a，不使用第p阶或H_(m+1)。两原点b_(m−j)留数−(q+2j²)/(4j²−1)，a的二阶系数−(q−j)(q+j+1)/(4(2j+1)²)，j=q时a至少q阶零。首极体系仍容d≥2，继续原高阶相容与最高z边界；它不替代e/K4非同零。
+
+
 [R1430](results/R1430-original-Fourier-three-flags-and-complementary-Dixon-Lame-determinants.md)：原双旗互补接同一θ/η Fermat三盖，f±解(D²−2U)f=0及三阶谱±v；Wℓ≍φ^(2r)B_r且B_r∈k[U]≤r，所有pth歧义由全极界消掉。两原标记的B_(m−j)阶恰(j+1)(q−j)，0≤j≤q。每个φ_n=Φ(U^n)有完整实际三旗核U_(2m−2n−1)⊕g+U_(n−1)⊕g−U_(n−1)，其三旗Wr𝔅_n同φ_n成几何常比。原K_S在M=F*O(S−O)平坦帧的全部RR基给a_i∈K(U(S)^p,V(S)^p)、a_(2n)=1/(2n)!，相对Cartier精确锁D^(2n)φ_n=δ^(2n)和比例δ^(2n)/D^(2n)𝔅_n。最高p−1阶全部保；原q≥7及e/K4非同零仍待，不把整族归一代指定端值。
 
 

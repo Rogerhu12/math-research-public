@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原有限 Padé 分式、整谱 Riccati 与真正终端近邻系统（已证明）**：[R1432](results/R1432-original-finite-Pade-Riccati-and-terminal-Dixon-Lame-system.md)锁原Lamé Wronskian与Hankel的全部单位。最高安全jet给唯一有限分式，次数小于p迫全谱方程；原有限尾给闭合近邻系统，末端不造越界矩。两三挠点的首极全校准，q≥7仍未排，续真实高阶相容。
+
 - **原 full-p 仿射源、实际群法与商范数的首个 p 修正（已证明身份；来源札记）**：[Honda首p札记](notes/2026-11-29-original-Honda-first-p-affine-source-and-norm.md)从同一marked Honda族及全部log高项界得到真实厚化曲线、level换基和norm的完整首p项。source参数d在norm修正中整相消；目标b-map、物理Hodge/Ω及节点运输仍明确保留。
 
 - **同一原分母排除两个半点标量同时为零（已证明）**：[R1431](results/R1431-original-denominator-excludes-simultaneously-zero-half-point-scalars.md)从H₂中两个真实pth根取得固定单位Fermat点，全部原ℓ经D4位选择有准确深度2p vℓZ。循环商/RR整核迫ω(Z)≫p/√logp，与原完幂支撑上界O(p/logp)矛盾；无完全分裂或非Wieferich假设。仅排这对半点标量同零，其余分支保留。
