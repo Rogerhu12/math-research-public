@@ -214,3 +214,11 @@
 - 曾尝试将JKP 2024的d_twist=1有限位条件接Zhang2001 TheoremA；独立二次迹检验发现矛盾，已在任何提交前停止该排除。root/O2/global已核原立方CM型与固定δ的实处正号失败，并核酉化中心1/2；完整引用范围另写札记。本文结论独立于该尝试，所有c0分支仍OPEN。
 - R1372已真推faaa8864231b55074d7d772e48687950be532f9b，父cb54df193bf2f3c3a58b29638a386a0e998c557b，11:58:01Z真实pull、两README空diff、首次push成；all4同步clean。H/open逐字前态归档。全程纸面，无重跑已登记窗口。
 - 本push规则：本地真实pull至 fe51942804e31260104a5b7834492ded57b5544a（2026-11-29T12:00:51Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：原立方Jacobi反射型的实处范围
+
+- 保存[2026-11-29-original-cubic-Jacobi-reflex-type-and-fixed-archimedean-sign.md](notes/2026-11-29-original-cubic-Jacobi-reflex-type-and-fixed-archimedean-sign.md)，candidate f584f88ec9c53410d14ef99a46199848dfae4bd9，root/O2/global独立纸核。亲读Shu §2.1(2.1)的Φ⁻¹而不是直接Φ、§2.2的L(s,J)=L(s−1/2,φ_un)、§3.3(3.7)的实际epsilon；JKP §2固定δ及§5 Cor5.2的χ_wδ=i等号不能仅由|z|/z推出。
+- 原Φ及反射/补/所有Galois共轭均k稳定；δ_a=2i(−1)^a sin(πa/p)把全正α锁成奇代表集，但其总和1/4排任何非平凡乘法稳定子。因此原立方型的实处假设失败，p7mod24的finite tame/dyadic/rootnumber检查不能补上。未把这个稳定子法外推一般非立方；一般CM型的反射逆指标必须保留。
+- 亲读Yang1997 Th0.3(0.6)/(0.8)：酉中心分子L1/2而非L1。再亲读Yang1999 §1 Lem1.1：ψ方向及δ∈iR>0均有明确假设；1997同号Lemma1.1只是局部体积，不混引。Zhang Annals153(2001) ThA印刷p28及§7.2已读：奇次全实域、平行wt2、trivial中心且实际analytic≤1才给rank公式，无non-CM排除；这里未得到所需中心非消失。此前拟议未扭排支在发表前撤回，原固定二次迹反检保留。
+- R1373已真推016f46c764eed600b0e61b9e7d018f9fbe87b7e4，父fe51942804e31260104a5b7834492ded57b5544a，12:00:51Z真实pull，两README空diff、首次push成，all4clean。H/open逐字归档，短摘要全部沿原文及前态。O0–O6 OPEN，继续原目标，无数学程序。
+- 本push规则：本地真实pull至 e32591756e12d02e431d5cc9d80763f53a5b9cb6（2026-11-29T12:06:06Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

@@ -175,6 +175,8 @@
 
 - **原半对数与同一Legendre齐次方程的方法边界（已纸证；不新增统一性结论）**：[2026-11-29-original-half-log-Picard-Fuchs-scope.md](notes/2026-11-29-original-half-log-Picard-Fuchs-scope.md)保真实t0系数与t1留数，排指定tame代数覆盖上的独立二解法；原同p两个必要约束仍待排。
 
+- **立方CM型与固定虚元的实处引用边界（已纸证；不新增统一性结论）**：[立方Jacobi实处方法范围](notes/2026-11-29-original-cubic-Jacobi-reflex-type-and-fixed-archimedean-sign.md)：实际CM反射型Φ⁻¹及全部共轭保持三阶k稳定；JKP固定δ的全正号要求全奇嵌入集，其模p和1/4迫乘法稳定子平凡，故原立方型无法满足。Norm实处全正不改此障碍，换δ须重付有限Weil数据。Yang原酉化中心为1/2，Zhang2001 ThA只在实际所有中心非零已付后可用；拟议d_twist=1排支已撤，c0仍开。
+
 ## 既往索引
 
 [此前完整结论索引（逐字保存）](results-index-archive-2026-11-29-before-three-torsion-Fourier.md)，继续包含其更早归档入口；所有旧结论、边界与未付条件均有效，不重做已登记窗口。
