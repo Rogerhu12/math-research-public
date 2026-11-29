@@ -113,3 +113,6 @@
 
 
 **R1083：完整点阶的任一大素因子给通常全Sha有限已证明**：对固定E389，任一充分大的 p | ord(Y_q) 即推出通常全 Sha[p∞] 有限；不要求p普通/惰、不要求最大p深度。已付真几何Kummer在p有限、R=O/p^a的两Smith约束与virtual第三下降。仍欠完整Y_q阶的素支撑无界。 [完整证明](results/R1083-any-large-edge-order-prime-gives-full-sha-finiteness.md)。
+
+
+**R1081：真垂直一位与第二首导数的有限域读数已证明**：实际一轴源给唯一垂直t=Y0/p，π²层整关系支付其读值；第二首导数在指定ν满足 j_v(Frν)=(v_p t_p²)^R。坏s≥4迫真v成为p²次幂；仍须独立违反这个全标号条件。 [完整证明](results/R1081-cm7-vertical-digit-and-second-horizontal-finite-field.md)。
