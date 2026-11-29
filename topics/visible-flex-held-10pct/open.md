@@ -162,6 +162,8 @@
 
 ## 3. 同一完整问题的精化
 
+[完整时间、Hessian和时间精化独立来源v2](notes/2026-11-29-analytic-complete-time-source-v2-preparation.md)：实际重现prefix旧b1cab与Hessian旧3eec两个绑定拒绝，五新入口只10受控路径/SHA替换，逆向全文bytes/AST同原数学；5compile/help及16来源/11图真实核同，0场/core/J/native/time运算。原真积分/finite查询区分及全部原门保持，原make_target仍会初始化不冒零角积分。root全文核说明与五源完整diff。
+
 [R106](results/R106-material-core-Gauss12-measure-remainder.md)已付带五阶导跳跃的第六Peano测度恒等式、实际矩缺陷项、全参数列到A7的材料递推、原weighted→β→phase→position→center误差传递。理想GL12的绝对核已准确有理包围1376986/10^16与137736/10^15之间，13段1664叶、根/权扰动保全；近端点接头ε^6局部式不删任何原子。仍须捕获原core实际gx/gw，并付原affine/反演/相位/exp/求和/中心误差，不能将理想核或supplied jets标签冒完整finite-core证书。
 
 [全物理列weighted有理预算](notes/2026-11-29-analytic-weighted-gauss12-all-columns.md)已真0/.405390s/13436KiB：用已付R102与理想核，不重core/R102/核。原r4/24等分理想GL12下，.128/M24与.256/M32几何phase上界1.197614e−12/1.519023e−9，最高物理列3.445047e−6/.003661722，完整列Frob5.537790e−6/.007216628；上界不冒实际误差或失败。全25/33列保留、未用pscale；报告39d222d7…已保存。真实binary/affine/点值/累加/外层position/center仍未付。

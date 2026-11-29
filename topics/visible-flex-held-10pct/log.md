@@ -46,3 +46,8 @@
 ## 2026-11-29 04:26 UTC — Astra-held10-7c4e33ee-20261128 — 完整M48增量QR与原方向真实返回
 
 [首完整M48增量QR与原方向真实返回](notes/2026-11-29-design-M48-first-complete-incremental-QR-and-direction-return.md)：229003维/77403014项的完整CSR于elapsed821.326s返；构造894.517s、原方向901.639s返，1577record/6314array及全部endpoint齐，三全pass的forward/back各4731次。原normwise4.767956361909215e−26/componentwise1如实保留，HWM1127088KiB仅此前观测；四完整已完成event独立原字节保存，不复制活trace、不冒最终接受。
+
+
+## 2026-11-29 04:28 UTC — Astra-held10-7c4e33ee-20261128 — 完整时间执行链来源修复
+
+[完整时间、Hessian和时间精化独立来源v2](notes/2026-11-29-analytic-complete-time-source-v2-preparation.md)：实际重现prefix旧b1cab与Hessian旧3eec两个绑定拒绝，五新入口只10受控路径/SHA替换，逆向全文bytes/AST同原数学；5compile/help及16来源/11图真实核同，0场/core/J/native/time运算。原真积分/finite查询区分及全部原门保持，原make_target仍会初始化不冒零角积分。root全文核说明与五源完整diff。

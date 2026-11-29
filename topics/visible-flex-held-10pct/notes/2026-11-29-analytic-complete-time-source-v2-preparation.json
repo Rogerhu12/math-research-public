@@ -1,0 +1,126 @@
+{
+  "schema": "complete-own-time-source-v2-preparation-record-v1",
+  "status": "five_independent_sources_and_actual_source_only_checks_returned",
+  "utc": "2026-11-29T04:25:01.023264+00:00",
+  "note": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-29-analytic-complete-time-source-v2-preparation.md",
+    "sha256": "804c00a2318965431ed0b7205b53fa6877daf2bbdf751d2b5461a90802b9a6b3",
+    "bytes": 7530
+  },
+  "sources": [
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_prefix_time_bounds_v2.py",
+      "sha256": "0660f44385999865aa210da6ac5d438324fed0435f9ad49f6e91934933fd9118",
+      "bytes": 18209
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_complete_time_bounds_v2.py",
+      "sha256": "7746ffb2ace96fd78e3cf7b0ae8a302503dbb391cbcde231a402a8843a67d560",
+      "bytes": 27046
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_complete_spatial_hessian_v2.py",
+      "sha256": "ec7c33269ed7fb42c5b2333c799a7436515e12d34360b1abf7c107e9f62f605b",
+      "bytes": 20473
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_actual_linear_time_certificate_v2.py",
+      "sha256": "8db737db7f8f5c7a05c60dbea66f9dadd18d4c29bce61987723a9db9fa527391",
+      "bytes": 19257
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_actual_linear_time_refinement_v2.py",
+      "sha256": "9cf0750325827aa472ec70bda6d03f9ac70ac3aedc5a8b9d060c92e09eb5e3bb",
+      "bytes": 16635
+    }
+  ],
+  "predecessors": [
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_prefix_time_bounds.py",
+      "sha256": "3da50e79d875f495eb5aab61361756da4aea8e4881acc381a851d4d2934aa21c",
+      "bytes": 17987
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_complete_time_bounds.py",
+      "sha256": "8ea02d051debad7535e608f3f75fd1adcb6796022b8fc0e2f5dd24e31f75565f",
+      "bytes": 26821
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_complete_spatial_hessian.py",
+      "sha256": "ce42c94743feec1d921b1037b96059f53c91932cab96633e691cd4ff630dafe8",
+      "bytes": 20248
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_actual_linear_time_certificate.py",
+      "sha256": "96102b02f9b58efe4527f1a2d8384db33c1e0b7e85614d468143b1376e29410c",
+      "bytes": 19023
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_actual_linear_time_refinement.py",
+      "sha256": "03322e427db3873a17311e4daadcea9a97c8a3746b0b0cebf304be5a5092c284",
+      "bytes": 16410
+    }
+  ],
+  "exact_reversible_source_replacements": 10,
+  "independent_source_descriptions": 5,
+  "mathematical_report_schemas_unchanged": true,
+  "current_prefix_reader_single_pair_pin_reverse_recovers_old_complete_sha": true,
+  "mathematical_formula_or_scientific_gate_changes": 0,
+  "original_files_modified": false,
+  "actual_tool_chunk_id": "a05e99",
+  "actual_tool_exit_code": 0,
+  "actual_child_returncode": 0,
+  "compile_count": 5,
+  "CLI_help_returncodes": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "exact_inverse_complete_byte_checks": 5,
+  "exact_inverse_complete_AST_checks": 5,
+  "current_source_binding_checks": 16,
+  "complete_eleven_component_names_equal": true,
+  "actual_old_source_rejection_count": 2,
+  "actual_old_source_rejection_checks": [
+    "legacy_prefix_reader_pin",
+    "legacy_final_certificate_hessian_pin"
+  ],
+  "source_only_seconds": 4.74083988500206,
+  "maximum_self_rss_KiB": 64028,
+  "maximum_help_child_rss_KiB": 63456,
+  "outer_child_seconds": 5.00809684900014,
+  "maximum_actual_child_rss_KiB": 64156,
+  "completed_certificates_loaded": false,
+  "positive_certificate_inputs_fabricated": false,
+  "actual_field_loaded": false,
+  "core_factory_constructed": false,
+  "angular_quadrature_executed": false,
+  "native_or_BVP_or_J_called": false,
+  "actual_temporal_refinement_executed": false,
+  "complete_metric_or_geometry_returned": false,
+  "retained_execution_scope_note": "Original make_target still calls model.load_model and obj.initial; source-only checks do not call it and do not certify zero original-core work in a later genuine prefix-time execution.",
+  "external_records": [
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/analytic-complete-time-source-v2-preparation-20261129-a/source-derivation.json",
+      "sha256": "2aee29e7fabb1ba25fca15598d83b1764e0e27e56b0df75b2cc08e445c8ce756",
+      "bytes": 7461
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/analytic-complete-time-source-v2-preparation-20261129-a/check-source-bindings.py",
+      "sha256": "c08afd7f51bb3cbf98cac71281ddc4044d756c6649ac551f7769f2ebab7cc942",
+      "bytes": 5923
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/analytic-complete-time-source-v2-preparation-20261129-a/source-only.json",
+      "sha256": "d7d8de58658a1ed64ea86b1df338967fe8bf3ca3078212d55b34c2f00a5cd155",
+      "bytes": 19993
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/analytic-complete-time-source-v2-preparation-20261129-a/actual-execution.json",
+      "sha256": "25ce91207624fd8224ee024953b61ea53f5382e1de173665229c2354bf45707b",
+      "bytes": 1091
+    }
+  ]
+}
