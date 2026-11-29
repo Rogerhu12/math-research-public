@@ -7,7 +7,7 @@ def put(raw):
     obj=p.api("git/blobs",post={"content":raw.decode("utf8"),"encoding":"utf-8"})
     if obj["sha"]!=p.gitsha(raw): raise ValueError("whole Git identity")
     return dict(bytes=len(raw),git_blob_sha=obj["sha"],sha256=p.sha(raw))
-receipt={"schema":"remaining-current-json-whitespace-full-reference-census-v1","scope":"Read-only whole local Git objects. No existing state changed, no scientific process cancelled or budget changed."}
+receipt={"schema":"remaining-current-json-whitespace-full-reference-census-v2","scope":"Read-only whole local Git objects. No existing state changed, no scientific process cancelled or budget changed."}
 receipt["publication56_original_log"]={}
 q=subprocess.run(["gh","api","--allow-escape-sequences","repos/"+p.REPO+"/actions/jobs/141528781753/logs"],env=dict(os.environ,GH_TOKEN=p.api_token),stdout=subprocess.PIPE,stderr=subprocess.PIPE)
 if q.returncode==0:
@@ -65,8 +65,7 @@ with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
         if p.re.search(r"(?:^|[/_-])(?:run(?:36|46|48|49)|r48)(?:[/_.-]|$)",path,p.re.I): continue
         candidates.append(dict(path=path,**values[oid]))
     candidates.sort(key=lambda x:(-x["whitespace_bytes"],x["path"]))
-    receipt["whole_note_inventory"]={"paths":len(paths),"whole_blobs":len(ids),"positive_unique_remaining_paths":len(candidates),"potential_remaining_whitespace":sum(c["whitespace_bytes"] for c in candidates),"excluded_prior_whole_audit":old_desc,"minimum_saving":250,"scope":"All current note JSONs read completely in the runner. Protected groups, duplicate basenames, and all 54 previously audited candidates excluded. The next highest-saving 512 whole records receive a complete all-current-repository reference scan."}
-    candidates=candidates[:512]
+    receipt["whole_note_inventory"]={"paths":len(paths),"whole_blobs":len(ids),"positive_unique_remaining_paths":len(candidates),"potential_remaining_whitespace":sum(c["whitespace_bytes"] for c in candidates),"excluded_prior_whole_audit":old_desc,"minimum_saving":250,"scope":"All current note JSONs read completely in the runner. Protected groups, duplicate basenames, and all 54 previously audited candidates excluded. Every remaining eligible-size record receives a complete all-current-repository reference scan."}
     if not candidates: raise ValueError("no remaining positive formatting candidates")
     words=[]
     for c in candidates:
@@ -91,9 +90,15 @@ with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
         dest=md if ismd else nonmd
         for i in matches: dest[i].add(path)
     eligible=[dict(c,non_markdown_reference_files=0,markdown_reference_files=len(md[i])) for i,c in enumerate(candidates) if not nonmd[i]]
-    receipt.update(head=head,tree=p.line(repo,"rev-parse",head+"^{tree}"),actual_pull_utc=when,run=os.environ["GITHUB_RUN_ID"],attempt=os.environ["GITHUB_RUN_ATTEMPT"],complete_current_tree_scan=True,tracked_blob_paths=len(tracked),distinct_verified_blobs=len(cache),candidate_count=len(candidates),candidate_whitespace_bytes=sum(c["whitespace_bytes"] for c in candidates),all_candidate_identity_rows_sha256=p.sha((json.dumps(candidates,separators=(",",":"))+"\n").encode()),literal_set_sha256=p.sha(b"\0".join(words)),all_reference_aggregation_sha256=p.sha((json.dumps(refs,separators=(",",":"))+"\n").encode()),sole_known_nonconsumer=known,eligible_count=len(eligible),eligible_whitespace_bytes=sum(c["whitespace_bytes"] for c in eligible),selected_for_whole_root_review=eligible[:128],selected_scope="The first at most 128 complete eligible identities by decreasing exact whitespace saving and path; no raw state excerpt or partial source is returned. Every unselected current file stays unchanged.",candidate_reference_count_histogram=dict(collections.Counter(str(len(x)) for x in nonmd)))
-    receipt["selected_count"]=len(receipt["selected_for_whole_root_review"])
-    receipt["selected_whitespace_bytes"]=sum(c["whitespace_bytes"] for c in receipt["selected_for_whole_root_review"])
+    receipt.update(head=head,tree=p.line(repo,"rev-parse",head+"^{tree}"),actual_pull_utc=when,run=os.environ["GITHUB_RUN_ID"],attempt=os.environ["GITHUB_RUN_ATTEMPT"],complete_current_tree_scan=True,tracked_blob_paths=len(tracked),distinct_verified_blobs=len(cache),candidate_count=len(candidates),candidate_whitespace_bytes=sum(c["whitespace_bytes"] for c in candidates),all_candidate_identity_rows_sha256=p.sha((json.dumps(candidates,separators=(",",":"))+"\n").encode()),literal_set_sha256=p.sha(b"\0".join(words)),all_reference_aggregation_sha256=p.sha((json.dumps(refs,separators=(",",":"))+"\n").encode()),sole_known_nonconsumer=known,eligible_count=len(eligible),eligible_whitespace_bytes=sum(c["whitespace_bytes"] for c in eligible),selected_columns=["path","old_git_blob","old_sha256","old_bytes","new_bytes","new_sha256","new_git_blob","markdown_reference_files"],selected_rows=[],selected_scope="Complete selected identities by decreasing exact whitespace saving and path. A whole selected administrative table is limited to 84000 bytes; no raw state excerpt or partial scientific source is returned. Every unselected file stays unchanged.",candidate_reference_count_histogram=dict(collections.Counter(str(len(x)) for x in nonmd)))
+    for c in eligible:
+        row=[c["path"],c["git_blob_sha"],c["sha256"],c["bytes"],c["formatted_bytes"],c["formatted_sha256"],c["formatted_git_blob"],c["markdown_reference_files"]]
+        receipt["selected_rows"].append(row)
+        if len(json.dumps(receipt,ensure_ascii=True,separators=(",",":")).encode())>84000:
+            receipt["selected_rows"].pop()
+            break
+    receipt["selected_count"]=len(receipt["selected_rows"])
+    receipt["selected_whitespace_bytes"]=sum(c[3]-c[4] for c in receipt["selected_rows"])
 raw=(json.dumps(receipt,ensure_ascii=True,separators=(",",":"))+"\n").encode("ascii")
 if len(raw)>=90000: raise ValueError("whole necessary census exceeds 90KB")
 meta=put(raw)
