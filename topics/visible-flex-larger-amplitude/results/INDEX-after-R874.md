@@ -187,3 +187,7 @@
 ## R902 — 最后混合仍保真实anchor质量
 
 [完整证明](R902-retained-anchor-mass-and-the-unscaled-physical-covariance.md)9835B/Git72aec200507227c351acf77a93484de8fed948ef。实际α改3α/4，c′=u/4+3c/4守全部四矩及所有free words；R901条件下c′>1/15000、四真实有限节点质量>1/75000，anchor scatter diag(2,cos²θ,2sin²θ)给真实未缩放cov>1.06e−8。推完整物理权重JVP/array转置，必要1/β保留。节点质量仅求积测度，不冒连续材料atoms；109新位置/新F0/全Gram另测。
+
+## R905 — 同一连续位置的球面有理弧和真实驻留
+
+[完整证明](R905-rational-tangent-arcs-and-real-material-dwells.md)10850B/Git9ef713b8fce31066004768072058e88daf235d70。停止时钟的rational单位T与正Bernstein密度使原长度/完整三维位移有真实显式原函数；六顶点正纤维固定域C³积分解与平滑四/六分支，不夹负域。真实直线dwells守四质量>.0002，在条件域给连续arclength cov>1.59e−7。显式隐式弧长两导与全部移动接合二jet一致，r=.17不减；只控横向曲率，整全闭Gram/II/法管及全相入射条件另付，110原18/三冻/207/21保持。
