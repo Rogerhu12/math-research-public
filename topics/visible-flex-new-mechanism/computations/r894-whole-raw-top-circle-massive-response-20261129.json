@@ -1,0 +1,129 @@
+{
+  "seconds": 1800,
+  "max_cell_reads": 65536,
+  "cell_batch": 8,
+  "angle_parts": 12,
+  "certify_pairs": 2,
+  "target_eta": "1/1000000",
+  "radial_cuts": [
+    "0",
+    "1/16",
+    "1/4",
+    "1/2",
+    "3/4",
+    "7/8",
+    "31/32",
+    "63/64",
+    "1"
+  ],
+  "tests": [
+    {
+      "degree": 3,
+      "modes": 3,
+      "mass": 1,
+      "radial_order": 8,
+      "angles": 48,
+      "offset": 0.375,
+      "rotation": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "degree": 3,
+      "modes": 3,
+      "mass": 1,
+      "radial_order": 8,
+      "angles": 48,
+      "offset": 0.375,
+      "rotation": [
+        "-1",
+        "0"
+      ]
+    },
+    {
+      "degree": 3,
+      "modes": 3,
+      "mass": 1,
+      "radial_order": 8,
+      "angles": 48,
+      "offset": 0.375,
+      "rotation": [
+        "3/5",
+        "4/5"
+      ]
+    },
+    {
+      "degree": 3,
+      "modes": 3,
+      "mass": 16,
+      "radial_order": 8,
+      "angles": 48,
+      "offset": 0.375,
+      "rotation": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "degree": 3,
+      "modes": 3,
+      "mass": 16,
+      "radial_order": 8,
+      "angles": 48,
+      "offset": 0.375,
+      "rotation": [
+        "-1",
+        "0"
+      ]
+    },
+    {
+      "degree": 3,
+      "modes": 3,
+      "mass": 16,
+      "radial_order": 8,
+      "angles": 48,
+      "offset": 0.375,
+      "rotation": [
+        "3/5",
+        "4/5"
+      ]
+    },
+    {
+      "degree": 3,
+      "modes": 3,
+      "mass": 64,
+      "radial_order": 8,
+      "angles": 48,
+      "offset": 0.375,
+      "rotation": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "degree": 3,
+      "modes": 3,
+      "mass": 64,
+      "radial_order": 8,
+      "angles": 48,
+      "offset": 0.375,
+      "rotation": [
+        "-1",
+        "0"
+      ]
+    },
+    {
+      "degree": 3,
+      "modes": 3,
+      "mass": 64,
+      "radial_order": 8,
+      "angles": 48,
+      "offset": 0.375,
+      "rotation": [
+        "3/5",
+        "4/5"
+      ]
+    }
+  ]
+}
