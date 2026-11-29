@@ -1,0 +1,512 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "number": 3812,
+  "actionsRunId": 46302352744,
+  "jobId": 141469891429,
+  "actionsRunAttempt": 1,
+  "execution": {
+    "invocation": "ISP-8542-20261129-unique-half-five-original-seed-generic-cover-3809-first",
+    "kind": "unique-native-first-invocation",
+    "publishedCommit": "001945851cb97f92adbf3e91533592ae6e6ab5bd",
+    "sourceSha256": "e318d55e1f064142f67910f296045aaeaa353997e35d5e6ec9e355d69af820f5",
+    "sourceBytes": 16633,
+    "inputSha256": "eebbe1d36300d882fa739c3573bb191702dad03a708bed581294639cf9f6a6fe",
+    "inputBytes": 11626,
+    "python": "3.12.14",
+    "pythonFlint": "0.9.0",
+    "innerWallLimitSeconds": 120,
+    "addressSpaceLimitBytes": 1073741824,
+    "outerWallLimitSeconds": 135,
+    "attempt": 1,
+    "rawOutputsTemporaryOnly": true,
+    "startUTC": "2026-11-29T19:42:20.773998+00:00",
+    "endUTC": "2026-11-29T19:42:29.211110+00:00",
+    "elapsedSeconds": 8.436962891000007,
+    "returncode": 0,
+    "externalTimeout": false,
+    "peakRSSKiB": 62140,
+    "stdoutBytes": 6608,
+    "stdoutSha256": "23db9f844eb0721c4ad14f92ec43eb10c5c1185db0264529015eee8710052899",
+    "stderrBytes": 0,
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "noRestart": true,
+    "unreturnedWorkFrozen": true
+  },
+  "actualPull": {
+    "kind": "actual-actions-git-pull-rebase-rules-read",
+    "after": "001945851cb97f92adbf3e91533592ae6e6ab5bd",
+    "utc": "2026-11-29T19:42:19.721756+00:00",
+    "rules": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    },
+    "rulesUnchanged": true
+  },
+  "temporaryFiles": [
+    {
+      "temporaryFile": "execution.json",
+      "bytes": 1102,
+      "sha256": "4c992ea8766bb910a2e61183044447d50cedfa1cd53121da4457253a6da2b404"
+    },
+    {
+      "temporaryFile": "first.stdout",
+      "bytes": 6608,
+      "sha256": "23db9f844eb0721c4ad14f92ec43eb10c5c1185db0264529015eee8710052899"
+    },
+    {
+      "temporaryFile": "first.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "stages": [
+    {
+      "B1ActualDenominator": {
+        "bytes": 6727,
+        "degrees": [
+          0,
+          0,
+          30,
+          30
+        ],
+        "sha256": "d5f217ed70113d7817af13f11c520e3c5b2681da56ffeee1f2ed9a0102e06332",
+        "terms": 200,
+        "totalDegree": 60
+      },
+      "BNActualDenominator": {
+        "bytes": 37924,
+        "degrees": [
+          0,
+          0,
+          60,
+          60
+        ],
+        "sha256": "42fecccf119bb050c9cfc25ca25b7986e001410a4b88ba6d375d40d82905e834",
+        "terms": 752,
+        "totalDegree": 120
+      },
+      "allPhysicalRootEmbeddingsPreserved": true,
+      "correctRzero": true,
+      "etaOrdinaryBridge": {
+        "bytes": 12571,
+        "degrees": [
+          1,
+          0,
+          29,
+          29
+        ],
+        "sha256": "e81e229535d072ca55d528038cb2e19e21e0723b853a673a286c6ce7bc6714fd",
+        "terms": 394,
+        "totalDegree": 58
+      },
+      "fullThreePhysicalRootNorm": {
+        "bytes": 3836,
+        "degrees": [
+          0,
+          0,
+          23,
+          23
+        ],
+        "sha256": "9ebf13362d731602dc4eca456b9a8ea53f08078a3d41737cfeb6bef2325954d1",
+        "terms": 126,
+        "totalDegree": 46
+      },
+      "labels": [
+        "peripheral_A0",
+        "peripheral_A1",
+        "peripheral_A2",
+        "complete_zero_first_moment_numerator",
+        "complete_zero_N_numerator",
+        "true_D_node"
+      ],
+      "noThetaNormInverse": true,
+      "normAdjugateCoordinatesReturned": 3,
+      "seconds": 0.12495239599999763,
+      "seedProfiles": [
+        {
+          "bytes": 4781,
+          "degrees": [
+            0,
+            0,
+            25,
+            25
+          ],
+          "sha256": "24b9903ae9f37931ce7251889e913c9707111a3d5e09b5e21e03b8c5889ea36a",
+          "terms": 159,
+          "totalDegree": 50
+        },
+        {
+          "bytes": 4739,
+          "degrees": [
+            0,
+            0,
+            24,
+            24
+          ],
+          "sha256": "33141a008aceb3eaf0e55897e51fc2bd8e52da7fb9c0eeaf1368dae71c2511d8",
+          "terms": 160,
+          "totalDegree": 48
+        },
+        {
+          "bytes": 4202,
+          "degrees": [
+            0,
+            0,
+            23,
+            23
+          ],
+          "sha256": "061fe61ed185fdb3d3e51e2c19f8718c63df641b4c9d595f67f78650efde79c3",
+          "terms": 144,
+          "totalDegree": 46
+        },
+        {
+          "bytes": 6503,
+          "degrees": [
+            0,
+            0,
+            30,
+            30
+          ],
+          "sha256": "ce104a7d5e7600fb70101c655c24d46896aa30ecc1e5d5677086b6518c10ba38",
+          "terms": 192,
+          "totalDegree": 60
+        },
+        {
+          "bytes": 42927,
+          "degrees": [
+            0,
+            0,
+            63,
+            63
+          ],
+          "sha256": "552b1aa5b2b4c623999defd08cd2d9ee3c4755962cf7cd08d0bc398d2400cb94",
+          "terms": 813,
+          "totalDegree": 126
+        }
+      ],
+      "stage": "complete-five-original-seeds-before-any-membership",
+      "statistics": {
+        "basisColumns": 0,
+        "finalOrdinaryReturns": 0,
+        "formedColumns": 0,
+        "membershipCoordinates": 0,
+        "normAdjCoordinates": 3,
+        "ordinaryDivisions": 50,
+        "originalBridgeReturns": 2,
+        "rationalGCDs": 0,
+        "rawNodeDefinitions": 5,
+        "thetaNormalReturns": 0,
+        "traceReturns": 41,
+        "univariateExactDivisions": 0
+      },
+      "trueDPositiveMultiplier": {
+        "bytes": 478,
+        "degrees": [
+          0,
+          0,
+          19,
+          11
+        ],
+        "sha256": "a564f15635ae6d2296e64543a129ecd9239c40baec40304d750128ec6201218b",
+        "terms": 22,
+        "totalDegree": 30
+      },
+      "trueDQuartic": {
+        "bytes": 782,
+        "degrees": [
+          0,
+          0,
+          4,
+          12
+        ],
+        "sha256": "c88929634d94a31201b9eef965e51dcc7c17ee33954ef5c4eea8ef0ac436d3a8",
+        "terms": 41,
+        "totalDegree": 16
+      }
+    },
+    {
+      "ambientDimension": 4,
+      "closedAchiTargetNotRepeated": true,
+      "columnCount": 20,
+      "eachOrdinaryQuarticQuotientReturned": true,
+      "multiplicationOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "seconds": 6.649787953000015,
+      "seedOrder": [
+        "peripheral_A0",
+        "peripheral_A1",
+        "peripheral_A2",
+        "complete_zero_first_moment_numerator",
+        "complete_zero_N_numerator"
+      ],
+      "stage": "all-twenty-original-columns",
+      "statistics": {
+        "basisColumns": 0,
+        "finalOrdinaryReturns": 0,
+        "formedColumns": 20,
+        "membershipCoordinates": 0,
+        "normAdjCoordinates": 3,
+        "ordinaryDivisions": 50,
+        "originalBridgeReturns": 2,
+        "rationalGCDs": 17116,
+        "rawNodeDefinitions": 5,
+        "thetaNormalReturns": 20,
+        "traceReturns": 41,
+        "univariateExactDivisions": 34232
+      }
+    },
+    {
+      "actualNonzeroColumnMultipliers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "allFourCoordinatesReturned": true,
+      "genericRank": 4,
+      "noThetaDependentInverse": true,
+      "seconds": 7.16784561099999,
+      "selectedColumns": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "stage": "generic-four-coordinate-membership",
+      "statistics": {
+        "basisColumns": 4,
+        "finalOrdinaryReturns": 0,
+        "formedColumns": 20,
+        "membershipCoordinates": 4,
+        "normAdjCoordinates": 3,
+        "ordinaryDivisions": 50,
+        "originalBridgeReturns": 2,
+        "rationalGCDs": 17327,
+        "rawNodeDefinitions": 5,
+        "thetaNormalReturns": 20,
+        "traceReturns": 41,
+        "univariateExactDivisions": 34654
+      },
+      "target": "one"
+    },
+    {
+      "actualCombinedDenominator": {
+        "bytes": 20659,
+        "degree": 177,
+        "sha256": "b1e99a7fb5a5ad9744d04125c730bba758db9a98fd71c5fe8bc32e7454b94d8e",
+        "terms": 178
+      },
+      "actualNonzeroFinalSources": [
+        "peripheral_A0",
+        "true_D_node"
+      ],
+      "allNewChiZeroFibersRetained": true,
+      "commonCancelled": {
+        "bytes": 5,
+        "degree": 0,
+        "sha256": "43de3a417d75f4818c5a553268b80ce3a5805109a3bbc6b605e9fb0b8f50b485",
+        "terms": 1
+      },
+      "completeRawPolynomialReturn": true,
+      "factorizationNotInThisInput": true,
+      "noThetaNormInverse": true,
+      "ordinaryMultipliers": [
+        {
+          "bytes": 219930,
+          "degrees": [
+            0,
+            0,
+            22,
+            237
+          ],
+          "sha256": "143b4d066818d7a21e5c6dc686c23723483d7fc47908060cd4351e2b2419a9c4",
+          "terms": 1505,
+          "totalDegree": 259
+        },
+        {
+          "bytes": 2,
+          "degrees": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "terms": 0,
+          "totalDegree": -1
+        },
+        {
+          "bytes": 2,
+          "degrees": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "terms": 0,
+          "totalDegree": -1
+        },
+        {
+          "bytes": 2,
+          "degrees": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "terms": 0,
+          "totalDegree": -1
+        },
+        {
+          "bytes": 2,
+          "degrees": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "terms": 0,
+          "totalDegree": -1
+        },
+        {
+          "bytes": 708020,
+          "degrees": [
+            0,
+            0,
+            24,
+            239
+          ],
+          "sha256": "a3e814c3804495209bc554dd0154e900204dc4b23af8a133bce2885fc596a751",
+          "terms": 5065,
+          "totalDegree": 263
+        }
+      ],
+      "originalFiveSeedAndDLabelsComposed": true,
+      "originalUnitTarget": {
+        "bytes": 676,
+        "degrees": [
+          0,
+          0,
+          19,
+          13
+        ],
+        "sha256": "696e318d1cc3222c6b7b3a7f619c068082924442209aa133a775e80e36f57792",
+        "terms": 30,
+        "totalDegree": 32
+      },
+      "pureChiCover": {
+        "bytes": 20059,
+        "degree": 175,
+        "sha256": "709a406d232a052e68d6e856f98fa657264258aa0b1ad1c71e5bf95180f5743d",
+        "terms": 176
+      },
+      "pureOldFactor": {
+        "bytes": 19,
+        "degree": 2,
+        "sha256": "5242a1ae31b0efa2e6f63e7a36935c1f9e0f3e050b4f7f212d1ef5fde69139ee",
+        "terms": 3
+      },
+      "removedPureOldLayers": [
+        {
+          "label": "chi",
+          "layers": 0
+        },
+        {
+          "label": "one_minus_four_chi",
+          "layers": 2
+        },
+        {
+          "label": "closed_Achi",
+          "layers": 0
+        }
+      ],
+      "seconds": 8.378753332999992,
+      "selectedColumnsForNecessaryParameterDAG": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "sourceLabels": [
+        "peripheral_A0",
+        "peripheral_A1",
+        "peripheral_A2",
+        "complete_zero_first_moment_numerator",
+        "complete_zero_N_numerator",
+        "true_D_node"
+      ],
+      "stage": "complete-ordinary-six-source-pure-chi-cover",
+      "statistics": {
+        "basisColumns": 4,
+        "finalOrdinaryReturns": 3,
+        "formedColumns": 20,
+        "membershipCoordinates": 4,
+        "normAdjCoordinates": 3,
+        "ordinaryDivisions": 50,
+        "originalBridgeReturns": 2,
+        "rationalGCDs": 18325,
+        "rawNodeDefinitions": 5,
+        "thetaNormalReturns": 21,
+        "traceReturns": 41,
+        "univariateExactDivisions": 36600
+      },
+      "target": "one",
+      "wholeChiFieldsNotInThisInput": true
+    },
+    {
+      "coverIsNonzeroConstant": false,
+      "necessaryPureChiCoverReturned": true,
+      "noConstantFieldOrAdditionalTargetAttempt": true,
+      "seconds": 8.378899923000006,
+      "stage": "completed",
+      "statistics": {
+        "basisColumns": 4,
+        "finalOrdinaryReturns": 3,
+        "formedColumns": 20,
+        "membershipCoordinates": 4,
+        "normAdjCoordinates": 3,
+        "ordinaryDivisions": 50,
+        "originalBridgeReturns": 2,
+        "rationalGCDs": 18325,
+        "rawNodeDefinitions": 5,
+        "thetaNormalReturns": 21,
+        "traceReturns": 41,
+        "univariateExactDivisions": 36600
+      },
+      "wholeNamedOriginalChartExcluded": false
+    }
+  ],
+  "mathematicalInvocations": 1,
+  "rawCoefficientsPersisted": false
+}

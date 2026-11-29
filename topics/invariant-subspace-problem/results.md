@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **实际成功／完整五原种子首次泛χ返回与175次必要覆盖** — [2026-11-29-unique-half-five-seed-generic-success-8542.md](notes/2026-11-29-unique-half-five-seed-generic-success-8542.md)：run46302352744/job141469891429，8.436962891s/0/62140KiB；全20列先形成，固定前4列目标1，六原完整ordinary，实际DEN177仅剥dchi²、C175保全部新零面；必要χΘ包络≤700，整域尚未运行。
+
 - **已证明／simple-B整位置代数、真实尺度消元及两参数全31物理系数模型** — [R150-appendix-unit211-simple-B-whole-position-algebra-true-scale-recovery-and-two-parameter-full-physical-gradient-model.md](results/R150-appendix-unit211-simple-B-whole-position-algebra-true-scale-recovery-and-two-parameter-full-physical-gradient-model.md)：R6+首一C2完整位置每图≤12，含∞/原重数；原FP旧单位系数消ξ并付S，固定K的四Γ/Ξ使4mean+16P+11N全部普通双向，整平方/立方étale尺度反向重建。0执行，非临界长度或排空。
 
 - **已证明／n=Q0原T基全mean恢复及h、kappa、f单位** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-zero-D-quadratic-moment-original-recovery-and-kappa-unit.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-zero-D-quadratic-moment-original-recovery-and-kappa-unit.md)：Gramdet−W直接付真基，完整D交叉给K/C两式，h0用λ²与3λ+1保nil返1；κ0实际完整N/P和同m给三余系数，显式常数192322。只该面付h/κ/f，零程序，余两参仍开。
