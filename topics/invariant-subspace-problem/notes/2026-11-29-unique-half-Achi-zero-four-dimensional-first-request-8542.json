@@ -1,0 +1,20 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "number": 3800,
+  "invocation": "ISP-8542-20261129-unique-half-Achi-zero-four-dimensional-3800-first",
+  "mathematicalAttempt": 1,
+  "mathematicalInvocationsBeforeRegistration": 0,
+  "sourceBlob": "4015f002868bed5868c886c3eda95e063788cdf4",
+  "sourceBytes": 10156,
+  "sourceSha256": "4b09cb3f4aa03446ac0dbc92e03655985ed2b890affba3004bd680d968a8f24e",
+  "inputBlob": "fe891114874fce773dbc7e8346432ec9163955d5",
+  "inputBytes": 9990,
+  "inputSha256": "3f97a3446ab2db7e8b2346aaa2ae1fa7439a2124e3be2bd3ef3892dff0af8960",
+  "innerSeconds": 30,
+  "addressSpaceBytes": 268435456,
+  "outerSeconds": 35,
+  "python": "3.12.14",
+  "pythonFlint": "0.9.0",
+  "scope": "Whole Achi zero original unique-single-half D quartic; all three peripheral coefficients formed before entire QQ degree four inverse; no selected root or other target",
+  "rawOutputTemporaryOnly": true
+}

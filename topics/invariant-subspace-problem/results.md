@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **首次登记／唯一半权真D四次的整个Aχ零头四维原节点返回** — [2026-11-29-essential-four-unit-four-unique-half-D-quartic-leading-zero-four-dimensional-original-node-first-8542-input.md](notes/2026-11-29-essential-four-unit-four-unique-half-D-quartic-leading-zero-four-dimensional-original-node-first-8542-input.md)：源4015f002/10156B，输入fe891114/9990B；固定整个QQ四维域与全部三个原外围系数，30s/256MiB/外35s，第一次调用前0次，完整原D标签目标c³Θ¹⁰χ²，未预报空性或成功。
+
 - **已证明／完整三邻仿射D列排空与一般gamma普通单位** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-entire-affine-nonneighbor-column-is-empty-and-quadratic-coefficient-unit.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-entire-affine-nonneighbor-column-is-empty-and-quadratic-coefficient-unit.md)：把3798实际返回与全部闭面/恢复/分母普通来源合成全厚度定理，明确Theta由实际mean的306倍组合消回，8原返三次旧单位；1∈I+(gamma)付gamma。两次数学调用完整保，不追加运行，不外推仿射n等单位。
 
 - **已完成实际返回／整个三邻仿射D列排空与一般二次系数gamma单位** — [2026-11-29-whole-affine-corrective-success-8542.md](notes/2026-11-29-whole-affine-corrective-success-8542.md)：明确数学第2次、仅改一字符；run46297385171/job141454332799，0.164173073s/0/20576KiB，全部9源先成/gcd1/Theta回mean/8原返三次已付单位。全厚度仿射面闭，gamma真unit；原NameError和其它冻尾保。

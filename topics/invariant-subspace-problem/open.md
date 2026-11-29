@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-whole-affine-success-3798-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-unique-half-Achi-first-3800-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴，degree2闭。三邻完整K4的[整个仿射D面已闭](notes/2026-11-29-whole-affine-corrective-success-8542.md)：3796数学第2次一字符修复后0.164173s/0，全9/gcd1/Theta消回8原ordinary，右端三次旧unit；第1次NameError保。γ现在全图unit，可规范1；不外推仿射nunit，保一般Delta及n0(mu,Q)覆盖。四邻单点四次/未知头、唯一2+2条件trace、其余物理/算子桥继续。
+1. rankH4余211/1⁴，degree2闭；三邻整个affine已闭/γ整图unit，正式定理与两次真实调用完整保，不外推仿射n。一般Delta/n0(mu,Q)覆盖续。新[唯一半权Aχ0整四维FIRST](notes/2026-11-29-essential-four-unit-four-unique-half-D-quartic-leading-zero-four-dimensional-original-node-first-8542-input.md)登记数学第1次，30s/256MiB/外35s，全3外围系数先成、完整QQ4逆与真D ordinary回返，不选根/不添目标；等待实际结果。唯一2+2条件trace/全物理及算子桥继续。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
