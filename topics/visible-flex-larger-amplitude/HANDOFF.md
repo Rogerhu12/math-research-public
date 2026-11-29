@@ -37,7 +37,6 @@ R777全30/21输入及R774/49/40/46/48/R769/R771终态保全；33–35取消、41
 <!--r794-publish-->R794 [每次双README真读](notes/r794-run57-complete-incoming-collars-46188218614-1-reads.json) 741f4de654746fcd32079ae80878b3d5be8b3ccf
 <!--run64-shared-rim-continuation-->64 [实测](notes/run64-shared-rim-continuation-46200361420-1.json) 双README真pull d33fcea2054a965522a10f1c7ea72e2209ca2361
 <!--run68-joint-periodic-quarters-->68 [实测](notes/run68-joint-periodic-quarters-46203673392-1.json) 双README真pull 65e53a161cbd7a0574ab8d398bd8cd2e7d21a82b
-<!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 7d0fb597d0ff3ddc21e28bb57a38795a37c00ba3
 <!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 562a309fc453d354deaf09ac43acf9b2e837f573
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull a79545c4f37b1a7793ae9eda14b9465aff471d3e
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) 4aeb6dba645220833509c0901d20038be01c289a
@@ -49,3 +48,4 @@ R777全30/21输入及R774/49/40/46/48/R769/R771终态保全；33–35取消、41
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 696beff207abec1b56e41d7b8dd0afb473f92ec3
 <!--run67-longitude-transport-->67 [实测](notes/run67-longitude-transport-46202078993-1.json) 双README真pull 831fab4f867426ef470125ee29a5bfead102b20c
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull cac2e46c098f5bf7491bb562823e3de03ef28e83
+<!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 839c669554acf5dcc76b25df625f73b0181091e1
