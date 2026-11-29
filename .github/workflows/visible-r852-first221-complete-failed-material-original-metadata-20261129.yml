@@ -1,0 +1,62 @@
+name: R852 complete first-run native ring records and exact failed operation
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/visible-r852-first221-complete-failed-material-original-metadata-20261129.yml
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+concurrency:
+  group: visible-r852-first221-failed-material-native-metadata
+  cancel-in-progress: false
+jobs:
+  receive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 110
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/workflows/visible-r852-first221-complete-failed-material-original-metadata-20261129.yml
+            /topics/visible-flex-new-mechanism/computations/request-r852-complete-phase-return-from-actual-r850-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/scripts/r852_native_first221_failed_material_checkpoint.py
+            /topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Check every source and install the original NumPy binary reader
+        run: |
+          echo '3fcdabfab74f843f9cf8c251da6934f559b696b78c074552eb6d6ce6e67f3e35  topics/visible-flex-new-mechanism/computations/request-r852-complete-phase-return-from-actual-r850-20261129.json' | sha256sum -c -
+          echo 'f30e44f1a9bc5917dfb0afd8f9549e4152bb77c80fb34f11215270d5bef947a9  topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py' | sha256sum -c -
+          echo '6fcf6c8f2a10c5e7eb9fa608e8ecb36352182b81be88dfdc903e2eeff2237f96  topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py' | sha256sum -c -
+          echo '7693f9c57c7218f8a1ccc561345af85be1dedd175cf5eb26c271b7519917a2f2  topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py' | sha256sum -c -
+          echo '7930a2f0e659e0d6b37977ef982c7656e970d8c69bddbf3a3f8d9f6fc74929c5  topics/visible-flex-new-mechanism/scripts/r852_native_first221_failed_material_checkpoint.py' | sha256sum -c -
+          python -m pip install --disable-pip-version-check --no-cache-dir 'numpy==2.3.5'
+          python topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py bootstrap --receipt "$RUNNER_TEMP/r852-first221-metadata-bootstrap.json"
+      - name: Receive and inventory all original bytes and scientific costs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/r852_native_first221_failed_material_checkpoint.py metadata --original-request topics/visible-flex-new-mechanism/computations/request-r852-complete-phase-return-from-actual-r850-20261129.json --out "$RUNNER_TEMP/r852-first221-native-complete"
+          cp "$RUNNER_TEMP/r852-first221-metadata-bootstrap.json" "$RUNNER_TEMP/r852-first221-native-complete/upload-bootstrap.json"
+      - name: Supply the entire original ZIP, full native journal and receipt
+        id: compact
+        uses: ./.github/actions/visible-original-upload
+        with:
+          name: visible-r852-first221-all-failed-run-native-material-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/r852-first221-native-complete/
+          if-no-files-found: error
+          include-hidden-files: true
+          compression-level: 1
+          retention-days: 30
