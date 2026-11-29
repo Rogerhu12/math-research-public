@@ -48,7 +48,10 @@ def main():
                         help="Resume the physical DN from a recorded nonconverged full-vector response")
     parser.add_argument("--parts4-prepared", type=Path, help="Verified native 145-to-289 node transfer")
     parser.add_argument("--parts4-response", type=Path, help="Original complete native response used for the transfer")
+    parser.add_argument("--full-post60",type=Path,help="Resume the complete original q20 fine-height vector after its measured 60 coarse iterations")
     args = parser.parse_args()
+    if args.full_post60 and (args.tail_recovery or args.parts4_prepared or args.target!="q20" or not args.fixed_checkpoint):
+        parser.error("Use the post60 state on its original M24 q20 fixed field and grid")
     if bool(args.parts4_prepared) != bool(args.parts4_response):
         parser.error("Both parts4 options are required together")
     if args.parts4_prepared and (args.tail_recovery or args.target != "q20" or not args.fixed_checkpoint):
@@ -162,18 +165,24 @@ def main():
               0.045, 0.05, 0.055, 0.06, 0.0625, 0.065, 0.0675, 0.07, 0.075, 0.08,
               0.1, 0.15, 0.20, 0.30, 0.45, 0.6, 0.75, 0.9, 1]
     kind = "full-vector"
-    if args.tail_recovery:
+    recovery_file=args.full_post60 or args.tail_recovery
+    if recovery_file:
         import numpy as np
-        packet = record(args.tail_recovery)
+        if args.full_post60 and digest(recovery_file)!="470631f2e416e1e8a3c3b92a0d5628b7ed0ac0342946b89c5e9992625c42e1f6":
+            raise ValueError("Wrong full-vector post60 packet")
+        packet = record(recovery_file)
         previous = packet["response"]
         settings = packet["config"]
         history = previous["history"]
         cp = previous["checkpoint"]
         requested = np.array(packet["request"]["height"])
-        old_summary = read(args.tail_recovery.parent / "summary.json")
+        old_summary = read(recovery_file.parent / "summary.json")
+        if old_summary["prefix_checkpoint_sha256"]!=digest(checkpoint):
+            raise ValueError("Original fixed field changed")
         saved = np.asarray(old_summary["initial_worker_height"])
         for key, val in tail_cfg.items():
-            if settings.get(key) != val:
+            expected=40 if args.full_post60 and key=="maxIterations" else val
+            if settings.get(key) != expected:
                 raise ValueError("Previous tail changes original parameter " + key)
         state = np.asarray(cp["states"])
         if not (previous["converged"] is False and previous.get("failed") is None
@@ -194,8 +203,8 @@ def main():
                 raw_hash[shard.name] = hashlib.file_digest(stream, "sha256").hexdigest()
         if len(raw_hash) != 2:
             raise ValueError("Expected both coefficient shards of the restored M24 field")
-        summary = dict(previous_response_sha256=digest(args.tail_recovery), previous_iterations=len(history),
-                       source_run="46270725167", original_iteration_limit=settings["maxIterations"],
+        summary = dict(previous_response_sha256=digest(recovery_file), previous_iterations=len(history),
+                       source_run="46275715895" if args.full_post60 else "46270725167", original_iteration_limit=settings["maxIterations"],
                        residual=previous["residual"], solve_tolerance=tail_cfg["solveTolerance"],
                        iterations=[{k:row.get(k) for k in ("iteration","norm","step","minA","minD","chartCondition")}
                                    for row in history], uncompressed_npy_sha256=raw_hash,
@@ -205,8 +214,8 @@ def main():
         outcome["recovery"] = summary
         write(receipt, outcome)
         print(json.dumps(dict(event="verified_full_state_recovery", **summary)), flush=True)
-        tail_cfg["initialCheckpoint"] = str(args.tail_recovery.resolve())
-        tail_cfg["maxIterations"] = 40
+        tail_cfg["initialCheckpoint"] = str(recovery_file.resolve())
+        tail_cfg["maxIterations"] = 64 if args.full_post60 else 40
     if args.parts4_prepared:
         import numpy as np
         directory = args.parts4_prepared.resolve()
@@ -250,6 +259,52 @@ def main():
         print(json.dumps(dict(event="verified_original_and_refined_residual", transfer=transfer)), flush=True)
     coupled = work / (case + "-actual-coupled")
     worker = source / "scripts/78718-prefix-tail-tangent-fourier-worker.mjs"
+
+    if args.full_post60:
+        original=worker.read_text()
+        if digest(worker)!="36cf8235d42dfdb2477e6e709dfb721633ac39259b45aeadff2e13491e64864a":
+            raise ValueError("Wrong original native worker")
+        substitutions={
+            "let tangentPredictor=null;":"let tangentPredictor=null,firstExactState=null;",
+            "const embedded=geometricWarmRemesh(prior,dn,createFastSplitFluxMomentumTailEngine);":
+                """const volatile=new Set(['maxIterations','initialCheckpoint','traceFile','trialDiagnosticFile','trialStatePrefix','iterationCheckpointFile']);
+                 const canonical=v=>Array.isArray(v)?v.map(canonical):v!==null&&typeof v==='object'?
+                   Object.fromEntries(Object.keys(v).sort().map(k=>[k,canonical(v[k])])):v;
+                 const before=JSON.parse(JSON.stringify(old)),after=JSON.parse(JSON.stringify(now));
+                 const keys=[...new Set([...Object.keys(before),...Object.keys(after)])].sort();
+                 const changes=keys.filter(k=>JSON.stringify(canonical(before[k]))!==JSON.stringify(canonical(after[k])))
+                    .map(k=>({key:k,allowed:volatile.has(k),old_present:Object.hasOwn(before,k),new_present:Object.hasOwn(after,k),
+                      old_value:before[k]??null,new_value:after[k]??null}));
+                 const differences={event:'literal_post60_parameter_comparison',allowed_nonphysical_keys:[...volatile].sort(),
+                    serialized_parameter_count:keys.length,changes};
+                 trace(differences);console.error(JSON.stringify(differences));
+                 if(old.maxIterations!==40||now.maxIterations!==64||old.solveTolerance!==1e-9||now.solveTolerance!==1e-9
+                   ||changes.some(c=>!c.allowed)||JSON.stringify(prior.rawNode)!==JSON.stringify(dn.tail.rawNode)
+                   ||prior.states.length!==dn.tail.cells.length+1||!prior.states.every(r=>r.length===2*M&&r.every(Number.isFinite))
+                   ||JSON.stringify(prior.rawStates)!==JSON.stringify(prior.rawNode.map(n=>prior.states[n])))
+                   throw Error('Different literal native grid, geometry or full states');
+                 firstExactState={height:prior.cutHeight,states:prior.states};
+                 const embedded={states:prior.states,diagnostics:{literal_same_grid_restart:true}};""",
+            "let initial,predicted=false;":
+                """let initial,predicted=false;
+                 if(call===1&&firstExactState){
+                   if(JSON.stringify(req.height)!==JSON.stringify(firstExactState.height))
+                     throw Error('First request changes the physical trace');
+                   initial=firstExactState.states;predicted=true;firstExactState=null;
+                 }""",
+            "progress:(row,states)=>{if(states)":
+                "progress:(row,states)=>{if(call===1&&row.iteration===0&&row.norm!==3.2978235210784488e-9)throw Error('The full original post60 initial residual changed: '+row.norm);if(states)",
+        }
+        for anchor,replacement in substitutions.items():
+            if original.count(anchor)!=1:
+                raise ValueError("Unexpected native restart source")
+            original=original.replace(anchor,replacement)
+        worker=source/"scripts/held10-exact-grid-q20-post60.mjs"
+        worker.write_text(original)
+        outcome["literal_post60_restart"]=dict(newton_start_sha256=digest(recovery_file),worker_sha256=digest(worker),
+            physical_trace_scale=scales[0],expected_original_first_residual=3.2978235210784488e-9,
+            additional_iteration_budget=64,original_worker_sha256="36cf8235d42dfdb2477e6e709dfb721633ac39259b45aeadff2e13491e64864a")
+        write(receipt,outcome)
 
     def attempt(directory, settings, warmup_kind, schedule):
         config = work / (directory.name + "-config.json")

@@ -113,3 +113,7 @@ run46287880879/job141424566925正常成功。只取原node14（raw cell0/segment
 held10-q20-parts4.yml的prepare从已核原response构造全部新中点；原scaleFor公式同字面源码，源6960行norm必须逐位复现原记录。所有144旧段的(raw cell, segment, left, right, portRatio)逐项与两新段对照；原跨raw浅端的动量换口仍留在新浅段，内部中点不错误除该比例。9个原raw物理节点及原145节点逐字保留，全部mean由真实flow求和。
 
 solve随后从同一原固定M24完整PPoly及全部24H继续，4×16、maxIterations60、原tol1e−9；只有最终完整H/DP/mean/耦合门真通过才记录接受，再把fine场收缩回原145节点独立重评原6960行和mean。原worker初始化会按既有逻辑做ratio=1几何warm转换，故prepare的首残差不能预报solve iteration0的逐位数值。当前旧2×32长作业不改不取消；新求解实际返回另记。
+
+## 原40步续接结束及新的逐位末态续算
+
+run46275715895/job141386404967于17:51:52自然rc2。首完整H40步返回3.2978235210784488e−9，mode-powers40步2.945687983276784e−8，均未过原1e−9。完整packet固定SHA与[新字面续接入口](2026-11-29-f9f458c8-q20-post60-exact-resume.md)逐一绑定；不把原20→后40的旧geometric warm声称为逐位续算。新首原F/J必须复现3.2978235210784488e−9再作64步。发布前已根据原factory摊入运行字段的源码事实，精确排除六个非科学键并打印全差，其余所有科学设置/全H/全145×48/9物理点不变。原4×16任务继续。

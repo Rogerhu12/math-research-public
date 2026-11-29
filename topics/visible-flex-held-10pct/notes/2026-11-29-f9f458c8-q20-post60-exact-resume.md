@@ -1,0 +1,19 @@
+# 原q20完整2×32返回态的逐位续接
+
+原run46275715895/job141386404967已自然结束，零accepted warm尺度。第一full-vector分支追加40步后真实残差3.2978235210784488e−9，仍高于原1e−9；另一mode-powers尝试40步后2.945687983276784e−8也未过。两份真实完整packet与原固定前缀保于artifact15322870018，第一packet SHA470631f2e416e1e8a3c3b92a0d5628b7ed0ac0342946b89c5e9992625c42e1f6，第二fa9e118d2a8ff05f38bae73e123bd55358f2807a725a805e7ea05402bd0ca48a。
+
+“post60”只是原20步和后40步的历史累计标签。旧20→后40启动含当时原几何warm流程；本次准确复用的是上述固定SHA中最后40步调用返回的原末态，不假称之前整个60步之间都逐位直接续接。
+
+## 字面状态与原方程
+
+新入口验证原fixed完整二片NPY的解压SHA、前缀checkpoint、全部物理H、M24/48状态、145节点、9真物理节点/跨口、原2×32设置及原solveTolerance=1e−9。仅第一调用直接采用该packet中的全部145×48末态，不再运行同网格geometricWarmRemesh或幅值预测。
+
+原worker字节SHA256 36cf8235d42dfdb2477e6e709dfb721633ac39259b45aeadff2e13491e64864a被钉住，首evaluate仍原样生成所有6960残差和原Jacobian。第一progress须有iteration=0、norm逐位等于3.2978235210784488e−9，否则在任何correction之前停止。所有原根、全F/J、边界/mean、线搜和coupling都保持；新增迭代预算64，失败不重跑已失败mode-powers。现有4×16独立任务继续，不取消。
+
+## 参数对象实际审计
+
+原低层factory会把运行配置也摊入parameters，故不能把预算40→64和输出路径变化错当成几何变化。首比较完整记录每个差异key、旧/新原值及许可标志。仅允许maxIterations、initialCheckpoint、traceFile、trialDiagnosticFile、trialStatePrefix、iterationCheckpointFile六个非科学字段；明确核旧预算40、新64、两边solveTolerance均1e−9。其余全部可序列化物理/离散字段，包括160个valleyControls，递归规范排序后须完全相同；未知新科学字段也拒绝。rawNode、rawStates、所有状态和完整H另逐位检查。
+
+独立源审发现并在发布前修正了初版整parameters JSON字符串比较必拒的问题；新版已对仅路径/预算变化、嵌套键排序作正例，对新增未知字段、物理数组重排、改tol或预算作负例。该检查测试不替代真正native首残差；实际prepare/求解结果另回读。
+
+源码resume_f9f458c8_m2_highq.py为Git blob3fb07d5d9e0982f2b408c191122006b1b4b2b8f4，工作流held10-q20-post60.yml为e7170e02426a717e13ab1932849cca758458f1ca。当前只把已审真实末态接续入口落实，尚未声明新的尾场接受。

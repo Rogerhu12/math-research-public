@@ -556,3 +556,9 @@ G=.001发布已实际rebase/push：job141441331945读8812271350a322be655c7837153
 根自读repair141443054379和native141444114130：四区原ODE_flat_6.0局部修复保原p/24a/97BC，4904→1044后完整原Newton status0/solver_success/accepted_gauge均真，RMS1.9863076089257042e−7、physicalBC2.976255002814948e−19、metric5.417096143941253e−9。原完整场和回执见[正式严格锚](notes/2026-11-29-f9f458c8-native-g012-strict-anchor.md)，继续更高G，未完成闭族。
 
 root另自读main的G001只读job141445858871，前5锚全24a/p/scale/全部原门已核至G=.003653150000000001；候选分支提前触发的46294628676读旧main缺新reader，不是main源丢失，正式main job成功。上次原生发布job141445685630真pull bbfa5dd5f25ff0808b75d2a652e60736e5b98077→push123686f64519d62d57abb176509e5294ea26b254，双README未变。
+
+## 2026-11-29 18:27 UTC — 原q20 post60完整末态直接续接
+
+[完整字面续接](notes/2026-11-29-f9f458c8-q20-post60-exact-resume.md)发布：旧full40步末3.2978235210784488e−9，原M24/2×32/全部H及145×48场、物理点和mean不变；首原F/J残差逐位一致才允许新64步。原factory把maxIterations/路径摊入parameters，独立审查发现的误拒已在发布前修正；只允许6非科学字段并列出全差，其余参数逐项相等。失败不重做mode-powers，4×16仍执行。
+
+上次原生G012结论发布job141447316537真实pull53e1033669b2818eae336d06c52c08f55fe84287→pushe486c6efa896271bca9478fbce5b0995adc5c217，双README未变；H记录已付。

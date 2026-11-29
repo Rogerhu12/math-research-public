@@ -8,12 +8,7 @@
 
 18:14:31 UTC双库真实partial/sparse clone及pull（run46294077191/job141443970568）：公1cbe32aafb3d4320e8aca33a73c4884e5b90392e；私742d4cc08640ed670d16a12c8d669d9b72e7d499。三README未变，QUEUE6b06f613364ff4429e308359886fefc02b375ba1认领匹配；原认领bcba8eadc56ebae21d4c3a5311c2940dfbe8fb2a为“进行中（Astra-held10-f9f458c8-20261129 / 2026-11-29）；在math-research-public”。前次17:30完整头保log/前版H；下一双库真pull≤19:05 UTC。
 
-原生Git发布每次真pull --rebase/核双README；最近五次均未变：
-- 17:50 job141436793289，pull d2048412549032433c93b446f3942bbfc921451c→push e78f89a1fed32897f475667a10e8e91ada909426。
-- 18:05 job141441331945，pull 8812271350a322be655c783715399cab216a5c5e→push bd851f27d634874641509d6b2f77e171cb39005c。
-- 18:11 job141442923694，pull 8db8c6ef3a0a6ecffe79f864580153517377ad29→push 4565a555e6096207a65f10d1b0596d5a6601a064。
-- 18:14 job141443832191，pull e96a8593db4bef5df47d3d80c4ecfacd53387db5→push 1cbe32aafb3d4320e8aca33a73c4884e5b90392e。
-- 18:20 job141445685630，pull bbfa5dd5f25ff0808b75d2a652e60736e5b98077→push 123686f64519d62d57abb176509e5294ea26b254。
+原生Git发布每次真pull --rebase并核双README。最新18:25 job141447316537读53e1033669b2818eae336d06c52c08f55fe84287→push e486c6efa896271bca9478fbce5b0995adc5c217，两README未变。17:50、18:05、18:11、18:14、18:20的完整实际读头/发布头已在log及前版H逐条保存。
 候选只含本题小文本，独立分支实际git pull --rebase/正常push、遇非快进循环；仅删除本次成功临时分支。使用已有secret，非用户PAT。
 
 13:26本地执行器失联，18:06子代理短暂exec成功后18:07根exec又transport disconnected/环境unavailable。没有完成本地恢复pull；远端pull不更新旧工作树，也不抹去旧本地每小时同步缺口。根§8允许小文本connector建立审定候选，API读取不冒pull。最后本地公pull 1a397bdfeb254adc879f8eab3cb9b51b8fe112d5；私12:31:04为5f8c42b46764ecf1373acfd361b272fb523bb660。稳定恢复后先保护未推源，再两库rebase/规则差异/QUEUE。
@@ -38,13 +33,14 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129。
 |S58完整场转S36|46294077287 / solve141444077480|prepare141443971316成功，λ=.04986154854129945原完整Newton已启动|
 |S36云端终态|46261793947 / 141342917886|17:37 timeout，零新接受，保artifact15321702704|
 |q20原2×32终态|46275715895 / 141386404967|post60 3.297823521e−9，幂fallback2.945687983e−8；均未过1e−9|
+|q20原post60续接|held10-q20-post60.yml|本提交启动：首场/全H原6960行norm须逐位复现3.2978235210784488e−9，然后原64步|
 |slow36 G=.012终态|46283203558 / 141410022791|4904点/RMS3.524332784e−7，未过2e−7|
 
 [S58完整接受](notes/2026-11-29-f9f458c8-native-s58-accepted-resume.md)：λ=.03484046310055957、M48、1208点、RMS1.986036730732566e−7、metric2.0307854210974214e−9、BC2.090273146715016e−19、δ=.06809649808298174。artifact15318979140保真完整场，后pendingλ=.05226069465 raw8b36bd00b2aa8d379c5d475725c4dd6a799c61cb3a4b2606d11183eded8ce073；不重做旧六阶段。
 
 [G=.012严格原生锚](notes/2026-11-29-f9f458c8-native-g012-strict-anchor.md)已真通过：原完整job141444114130/status0/solver_success及accepted_gauge均真，1044点、RMS1.9863076089257042e−7、BC2.976255002814948e−19、metric5.417096143941253e−9，δ=.0749145709714931。全24p/物理a相对旧4904场不变；raw f3e660801e9ed03ace14929ebe7256dda8d81e31307e4182a19c3700edf37af0，run97697332b97095f68b677fab9642b4fd12b9f6f8291618e35829470ce5317d1f，完整artifact15322504938。下一从此真场到G>.012，不重做这个接受点。
 
-[G=.012完整返回](notes/2026-11-29-f9f458c8-numeric-slow36-g012-4904-return.json)：δ=.0749145709714931/a1=.012000182958401561/a2=8.28545506e−6/a3=−1.83034431e−7。4903格中4096超原容差，最坏2410宽4.46e−8；19J/QR、无domain拒绝，无接受metric。raw8dfbe697b0efe01112aa8fb0dec80abebb70b61abd389119af34fb0442cae0af，artifact15321737291。[局部修复](notes/2026-11-29-f9f458c8-native-4904-local-recovery.md)保原全部p/pscale/24a/97BC及区外场，比较原节点粗化或双向ODE局部C²接合；全格残差真改善且审计可读才下一原Newton。原6000预算及验收门不变，禁止直接重跑原415初值或盲增9000。
+原4904未接受场到1044原严格接受的完整链保于上note与[初始回执](notes/2026-11-29-f9f458c8-numeric-slow36-g012-4904-return.json)。四个局部区保p/区外场及97BC，全部原五点真改善后才原Newton；不要重跑原415初场，也不把prepare冒接受。
 
 [G=.001完整三阶入口](notes/2026-11-29-f9f458c8-native-cubic-launch.md)：原baseδ=.0645，qsc/warp=.012，原M24/73场/24参数/97BC。V8原415点RMS5.64899716e−5，细分45父格至542点预测1.84295248e−7；根已读native prepare真全541格RMS1.8429540833609862e−7、weighted97 6.279440403677999e−12、physical24 1.2558880807356e−13；其本身非Newton接受。随后真accepted小artifact15322782418/15322294327对应G=.001/.0014，完整精度和24a待只读展开，首全场15322129142已保。每真接受即时3日小artifact，首接受另保完整场；继续G=.1422→真DN→同g精化。
 
