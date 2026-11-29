@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-one-four-A-positions-3420-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-zero-degree-two-S2-unit-3425-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；degree2旧闭面/ℒ𝒦TJS6unit、真平面四次及Lproj/C2未付面、degree3/4-m0原结论保档。新[两真外围三次头及物理剩余二次](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-individual-cubic-heads-and-residual-quadratic-divisor.md)：wCΘC=CC+πδZ³/2、wDΘD=CD−πδZ³/2普通付两行差；D=ℓw³D2在五支撑点皆单位，选w为∞得到完整真首一二次环境。原16P给R³+πδV³/2=0；V0例外由N迫共同平移像[1:1:1:1]，R五次零计数和原P各项估值付每几何纤维至多一约化交点。原γi尺度/重根/∞保，V/norm零面未排，不外推总族约化。续完整四Ci/11H/16P及其它degree/m≠0。
+1. rankH4余211/1⁴；degree2旧闭面/单位、真平面四次Lproj/C2未付、D2真首一及V0至多一约化例外、degree3/4-m0保档。新[S2=δT+2α整零面闭](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-delta-T-plus-two-a-square-exclusion.md)：原C+2I+αB/δ付nZ+2α，Q−C精确两互素因子；普通差−16χ²给全厚度CRT。真CC/CD原缩放O/E，一支常数104，另一支先原付D0后给O3/E4，完整mod5欧几里得保头Gauss返QQ普通单位。未用CA/CB、未倒2δ±1或R等新头，旧漏3链撤回保持。续完整四Ci/11H/16P及其它degree/m≠0，不称整图已闭。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

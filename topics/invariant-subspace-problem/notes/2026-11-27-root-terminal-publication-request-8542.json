@@ -1,14 +1,15 @@
 {
-  "message": "ISP: exclude zero and infinity double activity in the actual smooth one-four quadric type",
-  "parentCommit": "65db30d8fd804d926197ef345e83157ef7bbed00",
+  "message": "ISP: exclude the full delta-T plus two-a-square boundary with original cubic certificates",
+  "parentCommit": "3b684420d0faca596239fb521713cc025d044001",
   "rulesGitBlobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
   },
   "allowedPaths": [
-    "topics/invariant-subspace-problem/results/R150-appendix-unit211-smooth-one-four-type-excludes-zero-infinity-double-activity.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-one-four-A-positions-3420-8542.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-one-four-A-positions-3420-8542.md",
+    "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-delta-T-plus-two-a-square-exclusion.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-topic-metadata-size-1143-8542.json",
+    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-zero-degree-two-S2-unit-3425-8542.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-zero-degree-two-S2-unit-3425-8542.md",
     "topics/invariant-subspace-problem/HANDOFF.md",
     "topics/invariant-subspace-problem/open.md",
     "topics/invariant-subspace-problem/results.md",
