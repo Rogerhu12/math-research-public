@@ -1,0 +1,54 @@
+name: Read the complete naturally finished R836 actual139 diagnostic bytes
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/visible-r836-complete-actual139-original-attribution-record-20261129.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r836-actual139-complete-original-byte-read
+  cancel-in-progress: false
+jobs:
+  read_original:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/workflows/visible-r836-complete-actual139-original-attribution-record-20261129.yml
+            /topics/visible-flex-new-mechanism/computations/r836-actual139-complete-diagnostic-provider-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/r836_read_complete_actual139_attribution_original.py
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r836-complete-actual139-original-diagnostic-read.md
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+      - name: Verify all original-byte reader inputs
+        run: |
+          sha256sum --check --strict <<'PINNED'
+          d07b3780123225184045e6727182eaa6865e7c63d248374558efdb7bb05f1e41  topics/visible-flex-new-mechanism/computations/r836-actual139-complete-diagnostic-provider-20261129.json
+          9b7e6940475ffb27a29d5341f7a73625965b11ba22c7cb03a9a999c90082079f  topics/visible-flex-new-mechanism/scripts/r836_read_complete_actual139_attribution_original.py
+          b553e39aae9b1c7c509276f9ac510479752236a9904e51678b936f613c518614  topics/visible-flex-new-mechanism/notes/2026-11-29-r836-complete-actual139-original-diagnostic-read.md
+          f30e44f1a9bc5917dfb0afd8f9549e4152bb77c80fb34f11215270d5bef947a9  topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+          6fcf6c8f2a10c5e7eb9fa608e8ecb36352182b81be88dfdc903e2eeff2237f96  topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+          PINNED
+      - name: Read the literal complete diagnostic without new science
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 topics/visible-flex-new-mechanism/scripts/r836_read_complete_actual139_attribution_original.py
+      - name: Preserve all original bytes and the complete receipt
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: visible-r836-actual139-complete-original-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/r836-139-complete-read/
+          retention-days: 30
+          if-no-files-found: error

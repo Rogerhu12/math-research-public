@@ -1,0 +1,31 @@
+{
+  "schema": "r836-actual139-complete-original-attribution-reader-v1",
+  "run_id": 46230423045,
+  "job_id": 141244770932,
+  "head_sha": "4a113f6687d9f6a99a651063824da021a62de3ab",
+  "expected_conclusion": "success",
+  "naturally_completed_at": "2026-11-29T06:08:32Z",
+  "artifact_id": 15298875342,
+  "artifact_bytes": 267479,
+  "artifact_sha256": "76c910f2c3b661a4e4da187a7d816b318dfb8e40e04b427c0dffbfefbfe445b3",
+  "native": {
+    "name": "actual-differential-and-trials.json",
+    "bytes": 689967,
+    "sha256": "31435dd79d4ad3fd2448a5286a37b2fe6ad0de2d9e0d480a8d671d2d8602c354"
+  },
+  "first_log": {
+    "bytes": 39353,
+    "sha256": "2773954a8f46a149c7fc39acdf2abec3b97df457a9ac55ebbaefaaea10203205",
+    "already_read_once": true
+  },
+  "source_original": {
+    "identity": "3c74d28cd0f54e5ee50e061fff48e8fdfb03f7201d0ab9529defec5914de4d72",
+    "retained_R836_units": 14309,
+    "prior_R825_units": 7996,
+    "prior_962_included": true,
+    "accepted": 0
+  },
+  "original_diagnostic_seconds": 0.8057029960000364,
+  "old_log_reads_in_new_reader": 0,
+  "new_field_or_factor_evaluations": 0
+}
