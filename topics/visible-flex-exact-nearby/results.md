@@ -609,3 +609,5 @@
 - [R150-PH2：真实principal反项和全无限第一参数的二阶导](results/R150-nonlinear-real-principal-counterterm-Hessian.md)：真实差商、正权mean Hessian与加权全深层C²，固定第二设计参数。
 
 - [R150-NRHF：实际负端逐行积分及两条全频高右端](results/R150-finite-actual-negative-rows-and-two-high-waist-forcings.md)：同一选定Newton体/腰/根窗、原signed trial误差与任意J≥65536的真实.402/J接收。
+
+- [R150-PH2W：固定真实输入的完整tail state Hessian](results/R150-nonlinear-fixed-input-tail-state-Hessian.md)：Banach C²、深尾、far chart及实际两L²响应的Z1794源<2^-7000000。

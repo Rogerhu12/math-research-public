@@ -121,3 +121,7 @@
 2026-11-29 11:08 UTC — Astra-exact-e6d12941-20261129 — R150-NRHF
 已核首run46255208926/1原输出whole SHA并保存1363B，逐行积分给body<1.182196e−8及腰<4.171202e−8。
 完整实际raw→高接收.402/J，付Newton和ν-defect两个高右端；保真高逆/其他signed块及全部最终条件。成功新计算不重跑。
+
+2026-11-29 11:11 UTC — Astra-exact-e6d12941-20261129 — R150-PH2W
+已证明固定真实输入的完整ordinary state Hessian，含深尾一致收敛与far chart；两实际响应的Z1794源<2^-7000000。
+保mean四项/独立height与荷，继续真实varyingγ交叉项和第二参数；无core或最终族结论。
