@@ -9,7 +9,7 @@
 **数学执行仅公开Actions，4CPU/16GB/≤6h，账户≤20未完成job**；本地仅文本/哈希/语法。根15不存可重算输出/矩阵/日志，仅源/参数/run/hash。H<10000B，每MD<100KB，topic<200MB。
 私库QUEUE保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-[此前完整H](HANDOFF-before-split-euler-bridge-20261129.md)逐字保存至R1078§60/R1079§25、所有归档链和冻结原稿；[完整旧open](open-before-ramified-cm-20261129.md)、[完整旧results](results-before-ramified-cm-20261129.md)保原链接。当前入口[open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。已登记结论不重做。
+[上次完整H](HANDOFF-before-prime-twist-unit-20261129.md)逐字保留至两split§8、R1078§60/R1079§25和全部归档链；[完整旧open](open-before-ramified-cm-20261129.md)、[完整旧results](results-before-ramified-cm-20261129.md)保原链接。当前入口[open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。已登记结论不重做。
 
 ## 实际同步、执行器与恢复
 
@@ -18,8 +18,8 @@
 - 私库14:53:10 UTC，main 8a2cd9b843682a141ea566dbbeda788acdd5193b。
 四README依次blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；实际diff空，QUEUE保持。
 
-14:57执行器再次失联，18:49:27实际探测仍“No usable execution environment”。每小时实际pull当前因服务不可用未完成。根README8备用API仅保小文本；**API读取从未计作pull**。恢复后先检查残留，实际两库pull并只读四README差异，勿重放已API发布的旧本地任务。
-2026-11-29 18:52:15 UTC备用通道读公开 e536cb59298c130af475dcb3a07a538d8ff77645、私库 a7bb779c6e61995f2d3f35b76ae1ab644257d3b3；四README同blob，QUEUE保持。
+14:57执行器再次失联，18:55:09实际探测仍“No usable execution environment”。每小时实际pull当前因服务不可用未完成。根README8备用API仅保小文本；**API读取从未计作pull**。恢复后先检查残留，实际两库pull并只读四README差异，勿重放已API发布的旧本地任务。
+2026-11-29 18:59:54 UTC备用通道读公开 0a352e3ae388126ebd20e80e95863661bd1c3d7e、私库 343f007e4ebbeb0bfb4864067fd0688fd0afaa17；四README同blob，QUEUE保持。
 14:42短暂恢复时重建blob:none/稀疏/256历史；持久盘满，活动worktree/gitdir/objects/index在/dev/shm，旧持久草稿保留。精确路径与恢复经过见[恢复记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。
 
 ## 新中央桥：原整系统到通常全Sha
@@ -32,18 +32,11 @@
 
 **仍缺**：原底类κ̄对无穷p非零。任意socle向量、单个图项、Qp维一皆不代该完整类。中央代理继续真43 CM eigenquotient/socle与全部Frobenius图迹，尚未审核部分不登记。此前深权全部Det、真实矩、同socle谱及endpoint未闭门保于旧H/代理稿；不将高权格自动视为低权原格。
 
-## 原 E±89：整Picard与已闭的两槽回返
+## 原 E±89：Picard与两槽返回
 
-R1078已推§§1–37、§§41–60；§§38–40原字节冻结待执行器，不能假登记。[第二框卷](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)至§56已近限，不再加。
-§§41–48保原89 type、两第二框、秩零伙伴、真Mordell/Hilbert和−3/8回返。§§49–51原signed首惯性、真X杯在新ℓ非零，一次p成本回旧H²；实际评价张成D∨，共同因子化一线仍未付。§§52–56真F/Hom射线、Miller4U完整边、Zℓ(Xᶜ)在πfinite非零/βstrict零及signed首差唯一旧补偿；其一维Hom空间不代原H²上界。
-
-[Picard续卷](results/R1078-original-picard-cup-and-tate-shifted-return.md)：
-- §57 b⁰=w∪x泛纤维零，整类=[Norm C]⊗ζp；局部零不能抹Pic/p。
-- §58真全轴y积比=μ₆(β/π)³，第二槽平凡部−12u12∪κ(β/π)由实际一动机从d(−1)回d；其它角保全。
-- §59每个原strict P切出的J/M未分歧且Σ全裂，〈b⁰,P〉=0恰同一X是NJ/M全局范数；已付完整除子/Artin/循环Hasse。
-- §60同一两槽[p]推前紧类z₀raw=−(2/3)Uβraw。SS1991勘误唯一反演、N²/整moment、一次p、六真实平移1/6均已付；Uβ按正向两轴全O标签，含D另乘真实dπ(D)≡p−1，JLK原整体单位仍保。正回旧Robert主圆分特化，不再作独立modp²非零门。
-
-当前继续同一X的真正双范数/整Picard障碍；新的split λ旧H²、Heisenberg与完整两框稿尚在核，尤其bad到实际cup的containment未付，不能提前据其满检测得秩界。
+R1078已推§§1–37、41–60；38–40原字节待执行器，未假登记。[第二框卷](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)至56近限勿加；物理type、Miller4U、真实两普通框和所有原式见上次完整H。
+[Picard续卷](results/R1078-original-picard-cup-and-tate-shifted-return.md)§57整杯为[Norm C]⊗ζp，局部零不抹Pic/p；§58全轴乘积μ₆(β/π)³及−12u12杯由实际一动机从d(−1)回d，其它角保；§59每原strict P对应J/M未分歧且Σ全裂，杯零恰同一X为NJ/M全局范数；§60原z₀raw=−(2/3)Uβraw，SS勘误唯一反演、N²/整moment、一次p和六真平移皆付，D另乘dπ(D)≡p−1，JLK原整体单位保留。它正回原Robert主圆分特化，非新非零门。
+新的split λ旧H²/Heisenberg实际检测仍欠bad到cup的containment；未由检测满得秩界。arithmetic正转CM−7实二角色、固定正扭rank2及完整双槽，尚待根核，不能提前登记。
 
 ## 固定389：全Cartan与分歧CM
 
@@ -57,6 +50,11 @@ R1078已推§§1–37、§§41–60；§§38–40原字节冻结待执行器，�
 - §25保可除Sel满阶正类/负类实际阶、完整p^{b+1}像，坏使每层P_b(qr)∈pᵇE(Hqr)；q,r随b变，不令固定周期趋零。
 
 geometry新稿：真实weight4线性Brandt母、balanced symbol、同p-new原显式水平母与完整CM比较仍待根审；Dirichlet Wp carry在ramified CM轨为0，不作同一角。已构造复jet并承认其不付指定p首格，停止继续堆复消项，转真环类代数非零/全迹。裸局部非零也适用于rank4，须保389专有输入。
+
+## 固定389的新素数扭曲输入
+
+[完整单位证明](notes/2026-11-29-prime-twist-moving-p-units.md)已付：模符号整数、无浮点种子0<M₃<4、同一Kohnen线C3=1与公共分母；筛后2整，F=Hθ的真2-adic新旧分解保全部分母，Frob3给正密度p≡3mod8、(p/389)=(−43/p)=−1。AFE初等界|C(p)|≪p^(3/4)给移动p处C(p)²单位，同时可普通/ap≠±1/大像。未借BSD或浮点精确值。
+正在将其接到真实全Pic属迹：固定E²（或43亦裂的E²¹）rank1线上指标与C(p)比，及环类全层p本原；此比较待根核。原43 socle的全部n/迹/其它order仍须保留，单轨非零不代底类。
 
 ## 其它原输入与冻结门
 
