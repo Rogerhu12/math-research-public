@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：b9da94fed2628b8c51411694de5d1f595a1abdb2**（2026-11-29T00:24:05Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：0da6f4f34107e4084f57ce61132d4b4475e358e8**（2026-11-29T00:31:12Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 23:26UTC执行环境失联，候选blob保全，既有公开publisher真pull/rebase/push未改边界；23:37重建blob:none/depth256部分clone并恢复CLI。23:56UTC pull因workspace磁盘满失败，保全未推R1252 patch后仅搬本会话副本到/tmp并保持原路径；候选仍存workspace。所有回执沿log。数学程序仅公开Actions，本地只文本/git/metadata；root管main，代理candidate。新代理gpt-6.2-astra/ultra；每结论即推，非快进立即rebase重试。
 
@@ -37,6 +37,8 @@ R1252实际三商在全部非p位保p倍估值，允许二挠域分歧；L在p�
 [R1256](results/R1256-original-oriented-dual-cross-ratio-and-entangled-Hilbert-determinant.md)真有向交比W以ω^−3 εN运输，Tate逐行权和付全部非p位p倍估值。εN=sgnE[2]时局部Hilbert指数−4Tr(AB)与全部p位给真实交错行列式D=0；但原平移Appell核对称性保全部常数，实际两Gaussian包严格B_j=72(2δβ^(p+1)/Γ)^(p−8)A_j，所以该必要式在整个Gaussian族自动成立，不排任何节点。原全mask及其它SS分量继续。
 
 [R1260](results/R1260-original-oriented-Gaussian-affine-coordinate-and-minus-one-denominator-Frobenius.md)任意偶r的真有向ω^(1−r)εN交比逐Tate行保p倍估值；r2在共同Gaussian有向frame给Z的单位斜率仿射读数。低权有理高度界(5n)!给增长的异χ非零标准族。ℓ≡−1、二挠未分歧且Frob换位时实际交换核交比皆1，d个独立Std的Kummer提升恰保p^−d。扩张依赖E且只为必要筛，不由密度推出无分母或排整j。
+
+[R1263](results/R1263-original-full-p-marked-Kummer-packet-and-all-minus-one-denominators.md)原ψ₂²的完整±p标记权积给真正非范2维模，截断dlog保τ进位；s7在每个Gaussian节点单位，低权高度界给增长非零直和。ℓ≡−1的全部分母处在D/{±I}逐Tate行化p次幂，无二挠未分歧附加条件；d包对应Frob提升平方1的精确比例p^−d。仍只为依赖E的必要筛。
 
 ## O4：同一actual pure、完整MW与指定CM盘
 

@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原全p标记Kummer包与全部负一分母筛（已证明）**：[R1263](results/R1263-original-full-p-marked-Kummer-packet-and-all-minus-one-denominators.md)原ψ₂²的完整±p标记权积给真正非范2维模，截断dlog保τ进位；s7在每个Gaussian节点单位，低权高度界给增长非零直和。ℓ≡−1的全部分母处在D/{±I}逐Tate行化p次幂，无二挠未分歧附加条件；d包对应Frob提升平方1的精确比例p^−d。仍只为依赖E的必要筛。
+
 - **实际无穷Cartier补列与指定CM单位配对（已证明）**：[R1262](results/R1262-original-infinity-Cartier-column-and-canonical-CM-unit.md)把原负输入只增至b^m，其微分在各∞仅二阶无留数极，真实Cartier输出T∞仍为原正块全纯列。SS身份以最小多项式三次短余数合法扩展；原Wronskian余核给G(TA,C_(b²P))=−6m²[B^N]P，所以G(TA,T∞)=−6m²全p单位，增广Cartier同构。Tstar的原cross恰其唯一逆像最高项；尚不把T∞认作Tstar或MW方向。
 
 - **实际Gram比与Cartier指定子式的全尺度（已证明）**：[R1261](results/R1261-original-canonical-Gram-Cartier-minor-and-bordered-determinants.md)保原两单项基，detG+/detG−=6m²Q0^(2−2a)；实际A_C去末列的A0有精确unit χ(discQ)(−1/2)^N(1/2)_N²/(Q0⁴discQ²)。同一canonical G(TA,T)与det[B_C|T]、G(TA,TA)与det(A_CB_C)的外因子全定。实际s²(sp)²=λ^(2a)、s^(p−2)=λ^ℓ各别保，不由A0非零推AB或Tstar增广可逆。

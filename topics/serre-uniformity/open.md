@@ -82,6 +82,8 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7与bad Bp−7/good Bp−5下Hankel det−T
 
 [R1260](results/R1260-original-oriented-Gaussian-affine-coordinate-and-minus-one-denominator-Frobenius.md)任意偶r的真有向ω^(1−r)εN交比逐Tate行保p倍估值；r2在共同Gaussian有向frame给Z的单位斜率仿射读数。低权有理高度界(5n)!给增长的异χ非零标准族。ℓ≡−1、二挠未分歧且Frob换位时实际交换核交比皆1，d个独立Std的Kummer提升恰保p^−d。扩张依赖E且只为必要筛，不由密度推出无分母或排整j。
 
+[R1263](results/R1263-original-full-p-marked-Kummer-packet-and-all-minus-one-denominators.md)原ψ₂²的完整±p标记权积给真正非范2维模，截断dlog保τ进位；s7在每个Gaussian节点单位，低权高度界给增长非零直和。ℓ≡−1的全部分母处在D/{±I}逐Tate行化p次幂，无二挠未分歧附加条件；d包对应Frob提升平方1的精确比例p^−d。仍只为依赖E的必要筛。
+
 ## O4：同一实际pure模型、完整MW与CM盘
 
 固定原p=6n+5=12g−1、m=3n+2、a=m²、e0=m(p+1)、r=1−b³、A=bQ(b³)，P=(p−1)D0。[R1182–1217](results.md)完整原尺度/角色/整角/全CM与SS节点沿本次逐字前态。两deck完整返回S=−3γ²𝒟T，正包含A；完整V=−8·2^mν e_n(S)/A1。原T0=b²r^(n−1)给unit45343；S+=−br^n的全CM-profile零但完整V也unit，二者不可擅认wholeMW法向。
