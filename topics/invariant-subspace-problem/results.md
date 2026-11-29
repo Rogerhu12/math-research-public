@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [整hatBN零七纯权值的唯一首次输入](notes/2026-11-29-unit211-W-b0-f-zero-fixed-T-N1-slope-zero-seven-weight-nine-original-fields-8542-input.md)：实际mP一次恢复λ、分支D_N普通付款与同σ差商；七种子保九原标签，固定120s/1GiB外135，登记时未执行。
+
 - [原dyadic交换代数内的单位乘分母费用尖锐例](results/R12-appendix-actual-dyadic-unit-denominator-half-range-cost-sharpness.md)：全部carry保留的P/Q/Y一致有界，乘前半范围费用≤3、乘后≥1/(2δ)，√condQ阶不能省；平方目标为变动原偶幂。
 
 - [整Gν0的四完整singleton N/P与十二列普通原模型](results/R150-appendix-unit211-W-b0-f-zero-entire-Gnu-zero-four-complete-singleton-NP-and-twelve-column-original-model.md)：完整NV实际一次、四真NP三次及全部ξ/t普通差商；原九条件的六同ν一次和完整2×12模，保零头、重数及单位层次。
