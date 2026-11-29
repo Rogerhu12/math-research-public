@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **整原图完成／λ=−µ 全分支普通单位** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-entire-lambda-minus-mu-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-entire-lambda-minus-mu-exclusion.md)：B38全域首次run46319528001/job141524166730，0.865842359秒/0/RSS49004；四完整域1⁵·1³·6·6⁴及全部12原num/den，384节点/7identity普通DAG返U f1³D²³。f1=b+1/3保持全三重；纯新恒等式2kq*=−8L0+8Le+8LD+(k−12)Lx+(3b+1)R直接付3b+1，独立全D0证书付D，最终1∈I，整个λ支闭。无额外数学执行，不外推κ C41或主ISP。
+
 - **实际完成／λ=−µ 的整个D0面及全分支D单位** — [2026-11-29-nzero-lambda-minus-mu-entire-Dzero-first-success-and-global-D-unit-8542.md](notes/2026-11-29-nzero-lambda-minus-mu-entire-Dzero-first-success-and-global-D-unit-8542.md)：run46318506002/job141520898477，0.364654890秒/0/RSS40960KiB；完整C8全QQ因子1+1+6/全原重数、十二真实num/den均返回，350节点/7身份有限普通DAG给字面KoldS²，cover1。d1原Bezout与Lx有限差还原原图，1∈I+(D)，全λ付D。巨大总乘子未展开；整个λ仍待独立B38实际组合，主ISP未完成。
 
 - **执行前登记／λ=−µ 的B38所有整常数域、全部十二原来源与真实D正幂FIRST** — [2026-11-29-three-neighbor-nzero-lambda-minus-mu-B38-all-constant-fields-whole-twelve-first-8542-input.md](notes/2026-11-29-three-neighbor-nzero-lambda-minus-mu-B38-all-constant-fields-whole-twelve-first-8542-input.md)：source61e6ef50/49369B/SHA7d44785e，最终input40495db7/14342B/SHA76074dd2（只修两条相对链接）。不跳任何C8共有因子；全因子原重数、全部8投影和12原num/den先成，固定序，ordinary base实际返回，厚化及总glue有限DAG保真实D正幂；独立D0成功随后组合。数学0预执行、AST291，唯一120s/1GiB/135，actual待。

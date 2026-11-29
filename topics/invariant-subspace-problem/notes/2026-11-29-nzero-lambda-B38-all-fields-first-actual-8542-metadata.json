@@ -1,0 +1,3076 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "registeredCommit": "c7c138a4089d30f6fb8335f740c7890cf4359e53",
+  "actionsRunId": 46319528001,
+  "actionsJobId": 141524166730,
+  "actionsAttempt": 1,
+  "targetInvocation": 1,
+  "generalProjectionRouteInvocation": 2,
+  "runnerPull": {
+    "kind": "actual-actions-git-pull-rebase-rules-read",
+    "after": "548862702c60719d6d6cd76d27338d827e074c72",
+    "utc": "2026-11-29T22:45:31.073054+00:00",
+    "rules": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    },
+    "rulesUnchanged": true
+  },
+  "execution": {
+    "invocation": "ISP-8542-20261129-nzero-lambda-B38-all-fields-3859-first",
+    "kind": "unique-native-first-invocation",
+    "publishedCommit": "c7c138a4089d30f6fb8335f740c7890cf4359e53",
+    "sourceSha256": "7d44785ec2fc622ef0ef13441553aaac406cf4832ee36befa64549ac01ea85df",
+    "sourceBytes": 49369,
+    "inputSha256": "76074dd2b1cc1690e9b37419204acf8649615a3e6f8cce63e642c4d622fcc1ee",
+    "inputBytes": 14342,
+    "python": "3.12.14",
+    "pythonFlint": "0.9.0",
+    "innerWallLimitSeconds": 120,
+    "addressSpaceLimitBytes": 1073741824,
+    "outerWallLimitSeconds": 135,
+    "attempt": 1,
+    "rawOutputsTemporaryOnly": true,
+    "startUTC": "2026-11-29T22:45:32.258927+00:00",
+    "endUTC": "2026-11-29T22:45:33.124957+00:00",
+    "elapsedSeconds": 0.8658423589999984,
+    "returncode": 0,
+    "externalTimeout": false,
+    "peakRSSKiB": 49004,
+    "stdoutBytes": 103993,
+    "stdoutSha256": "5efa5b21e405688e1e12103b49d103d1d05e1b0166811bc31d6309a34b597924",
+    "stderrBytes": 0,
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "noRestart": true,
+    "unreturnedWorkFrozen": true
+  },
+  "temporaryFileProfiles": [
+    {
+      "temporaryFile": "execution.json",
+      "bytes": 1088,
+      "sha256": "26c831c79c627ecff546d21bf74cff947adf51133e0246845522069938283916"
+    },
+    {
+      "temporaryFile": "first.stdout",
+      "bytes": 103993,
+      "sha256": "5efa5b21e405688e1e12103b49d103d1d05e1b0166811bc31d6309a34b597924"
+    },
+    {
+      "temporaryFile": "first.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "stages": [
+    {
+      "addressSpaceBytes": 1073741824,
+      "dependency": "python-flint",
+      "importedMathematicalInputs": false,
+      "innerSeconds": 120,
+      "mathematicalInvocation": 2,
+      "newTargetInvocation": 1,
+      "outerSeconds": 135,
+      "predecessorJob": "141515561437",
+      "predecessorRun": "46316842494",
+      "python": "3.12.14",
+      "seconds": 0.000012042999998129744,
+      "stage": "START",
+      "target": "B38 all QQ constant fields, all eight projections, all twelve originals"
+    },
+    {
+      "actualSameMCube": {
+        "denominator": {
+          "degrees": [
+            2,
+            0,
+            0
+          ],
+          "sha256": "b537843d985ccc466080530c798ca2746d894e8e41af79c2170683dc9e27ca23",
+          "terms": 1,
+          "totalDegree": 2
+        },
+        "numerator": {
+          "degrees": [
+            5,
+            5,
+            4
+          ],
+          "sha256": "3df13185527d742d9da90af6ab565ded70f730eee9607782137d4db7da112553",
+          "terms": 50,
+          "totalDegree": 11
+        }
+      },
+      "flintVersion": "0.9.0",
+      "fullFourthPoint": true,
+      "originalN": [
+        {
+          "denominator": {
+            "degrees": [
+              2,
+              0,
+              0
+            ],
+            "sha256": "b537843d985ccc466080530c798ca2746d894e8e41af79c2170683dc9e27ca23",
+            "terms": 1,
+            "totalDegree": 2
+          },
+          "numerator": {
+            "degrees": [
+              5,
+              6,
+              5
+            ],
+            "sha256": "df52b87613afc9b9398cb3a7e0f9c0656270db6080d70f52ab9da5fa259db4ea",
+            "terms": 48,
+            "totalDegree": 13
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              1,
+              0,
+              0
+            ],
+            "sha256": "d5ac439ec75e2d8933c0ad5b3da6e09062639b6fe6e3d40626277a59430547fc",
+            "terms": 1,
+            "totalDegree": 1
+          },
+          "numerator": {
+            "degrees": [
+              4,
+              5,
+              4
+            ],
+            "sha256": "1c7eaa26b42a5ae6325c4945cb8596e3bbd347e621c0e2005e8c55bbd4a31982",
+            "terms": 32,
+            "totalDegree": 11
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              2,
+              0,
+              0
+            ],
+            "sha256": "b537843d985ccc466080530c798ca2746d894e8e41af79c2170683dc9e27ca23",
+            "terms": 1,
+            "totalDegree": 2
+          },
+          "numerator": {
+            "degrees": [
+              5,
+              5,
+              4
+            ],
+            "sha256": "e1224b904cc8b945a0d3a4594c46d55f7a0fe805001ee1c5c14067d6792b8df3",
+            "terms": 50,
+            "totalDegree": 11
+          }
+        }
+      ],
+      "originalP": [
+        {
+          "denominator": {
+            "degrees": [
+              2,
+              0,
+              0
+            ],
+            "sha256": "b537843d985ccc466080530c798ca2746d894e8e41af79c2170683dc9e27ca23",
+            "terms": 1,
+            "totalDegree": 2
+          },
+          "numerator": {
+            "degrees": [
+              5,
+              7,
+              5
+            ],
+            "sha256": "7faa508c1542162f44b5daf92886f7e608a1faef24471b98b5a2a29b30d2c37a",
+            "terms": 52,
+            "totalDegree": 13
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              1,
+              0,
+              0
+            ],
+            "sha256": "d5ac439ec75e2d8933c0ad5b3da6e09062639b6fe6e3d40626277a59430547fc",
+            "terms": 1,
+            "totalDegree": 1
+          },
+          "numerator": {
+            "degrees": [
+              4,
+              6,
+              4
+            ],
+            "sha256": "b7645be5614f9e4b6962a7c9d6e30c490ba10259c62375f5c2acba76f02bce85",
+            "terms": 34,
+            "totalDegree": 11
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              2,
+              0,
+              0
+            ],
+            "sha256": "b537843d985ccc466080530c798ca2746d894e8e41af79c2170683dc9e27ca23",
+            "terms": 1,
+            "totalDegree": 2
+          },
+          "numerator": {
+            "degrees": [
+              5,
+              6,
+              4
+            ],
+            "sha256": "7907ec3b57e03c9460a6c2df12581a4ce6233a9fc90f18238da529b2b5388023",
+            "terms": 56,
+            "totalDegree": 11
+          }
+        }
+      ],
+      "sameOriginalMTransport": true,
+      "seconds": 0.2014298409999924,
+      "sources": [
+        {
+          "denominator": {
+            "degrees": [
+              2,
+              0,
+              0
+            ],
+            "sha256": "b537843d985ccc466080530c798ca2746d894e8e41af79c2170683dc9e27ca23",
+            "terms": 1,
+            "totalDegree": 2
+          },
+          "name": "mean_constant",
+          "numerator": {
+            "degrees": [
+              4,
+              4,
+              4
+            ],
+            "sha256": "9fde356ec34826fcbf3dd850f81e8a598fbf07b1ac82f5d5810415fe18828211",
+            "terms": 24,
+            "totalDegree": 10
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "name": "mean_x",
+          "numerator": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0,
+            "totalDegree": -1
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              1,
+              0,
+              0
+            ],
+            "sha256": "d5ac439ec75e2d8933c0ad5b3da6e09062639b6fe6e3d40626277a59430547fc",
+            "terms": 1,
+            "totalDegree": 1
+          },
+          "name": "mean_e",
+          "numerator": {
+            "degrees": [
+              2,
+              3,
+              2
+            ],
+            "sha256": "263be97e2fa61490391e8d85220ab1777f07dca27e871ecb8901e3e1adc6bb72",
+            "terms": 12,
+            "totalDegree": 5
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "name": "mean_D",
+          "numerator": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0,
+            "totalDegree": -1
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              1,
+              0,
+              0
+            ],
+            "sha256": "d5ac439ec75e2d8933c0ad5b3da6e09062639b6fe6e3d40626277a59430547fc",
+            "terms": 1,
+            "totalDegree": 1
+          },
+          "name": "N_D",
+          "numerator": {
+            "degrees": [
+              4,
+              5,
+              4
+            ],
+            "sha256": "04c09493ed983ec1d6efd75e65ff3510ed4d486fdb88379620a6c732190d7a7a",
+            "terms": 23,
+            "totalDegree": 11
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              1,
+              0,
+              0
+            ],
+            "sha256": "d5ac439ec75e2d8933c0ad5b3da6e09062639b6fe6e3d40626277a59430547fc",
+            "terms": 1,
+            "totalDegree": 1
+          },
+          "name": "P_D",
+          "numerator": {
+            "degrees": [
+              4,
+              5,
+              4
+            ],
+            "sha256": "cd24754ee3eeacbb2681d07bb26133bef6bc6c56699c4f24d917895b12654b1d",
+            "terms": 23,
+            "totalDegree": 11
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "name": "N_x_zero",
+          "numerator": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0,
+            "totalDegree": -1
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              2,
+              0,
+              0
+            ],
+            "sha256": "b537843d985ccc466080530c798ca2746d894e8e41af79c2170683dc9e27ca23",
+            "terms": 1,
+            "totalDegree": 2
+          },
+          "name": "H_constant",
+          "numerator": {
+            "degrees": [
+              5,
+              6,
+              5
+            ],
+            "sha256": "df52b87613afc9b9398cb3a7e0f9c0656270db6080d70f52ab9da5fa259db4ea",
+            "terms": 48,
+            "totalDegree": 13
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              2,
+              0,
+              0
+            ],
+            "sha256": "b537843d985ccc466080530c798ca2746d894e8e41af79c2170683dc9e27ca23",
+            "terms": 1,
+            "totalDegree": 2
+          },
+          "name": "H_x_minus_two_H_e",
+          "numerator": {
+            "degrees": [
+              5,
+              5,
+              4
+            ],
+            "sha256": "5534ef489ce2a2f035e547eee8e86dead838c6cd275c058635948ab1cd222e58",
+            "terms": 59,
+            "totalDegree": 12
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              2,
+              0,
+              0
+            ],
+            "sha256": "b537843d985ccc466080530c798ca2746d894e8e41af79c2170683dc9e27ca23",
+            "terms": 1,
+            "totalDegree": 2
+          },
+          "name": "C_constant_minus_w_H_e",
+          "numerator": {
+            "degrees": [
+              5,
+              7,
+              5
+            ],
+            "sha256": "40c92785740be045c1206a152e8ae25eb1ae7de3da6a2ca4550be55f0ab6636e",
+            "terms": 66,
+            "totalDegree": 14
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              2,
+              0,
+              0
+            ],
+            "sha256": "b537843d985ccc466080530c798ca2746d894e8e41af79c2170683dc9e27ca23",
+            "terms": 1,
+            "totalDegree": 2
+          },
+          "name": "C_x_minus_four_H_e",
+          "numerator": {
+            "degrees": [
+              5,
+              6,
+              4
+            ],
+            "sha256": "7a5f0f10de62d1bdd928d6e8553f4be8b010a012eff29d4aeaefb843673e64f7",
+            "terms": 62,
+            "totalDegree": 12
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              2,
+              0,
+              0
+            ],
+            "sha256": "b537843d985ccc466080530c798ca2746d894e8e41af79c2170683dc9e27ca23",
+            "terms": 1,
+            "totalDegree": 2
+          },
+          "name": "C_e_minus_kplus2_H_e",
+          "numerator": {
+            "degrees": [
+              5,
+              6,
+              4
+            ],
+            "sha256": "afdb47efa56676d0f99e675e91f64b469cd584e73cb24c6048cd78dad6546112",
+            "terms": 74,
+            "totalDegree": 12
+          }
+        }
+      ],
+      "stage": "ALL_TWELVE_TRUE_ORIGINALS_READY",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "exactBPolynomialProducts": 0,
+        "exactBivariateProducts": 27662,
+        "ordinaryOriginalReturns": 0,
+        "paidDenominatorReturns": 4,
+        "physicalDefinitionReturns": 26,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 0,
+        "taggedPairReturns": 0
+      }
+    },
+    {
+      "coefficientA": {
+        "degrees": [
+          4,
+          2,
+          0
+        ],
+        "sha256": "a1c04b9a7f8345d1309ff9a2b972c1816573e73c047b382af419fdb609f3a156",
+        "terms": 10,
+        "totalDegree": 6
+      },
+      "newHeadInverted": false,
+      "originalLinearCombination": {
+        "degrees": [
+          4,
+          2,
+          1
+        ],
+        "sha256": "8f646c99c59ce094020073c1d29df036155b59eef790fa777585d8df466be2ef",
+        "terms": 17,
+        "totalDegree": 6
+      },
+      "projections": [
+        {
+          "degrees": [
+            14,
+            6,
+            0
+          ],
+          "name": "L0",
+          "rhoDegree": 3,
+          "sha256": "c425e4476fc8718e6d0897ae0698bc752878e5f4983862a61cc3ccfca46b00ca",
+          "terms": 84,
+          "totalDegree": 20
+        },
+        {
+          "degrees": [
+            9,
+            4,
+            0
+          ],
+          "name": "Le",
+          "rhoDegree": 2,
+          "sha256": "034bf3400605f51f0221dda4acd43d18ecda9f379305be5c307ef675915d984a",
+          "terms": 39,
+          "totalDegree": 13
+        },
+        {
+          "degrees": [
+            14,
+            6,
+            0
+          ],
+          "name": "LD",
+          "rhoDegree": 3,
+          "sha256": "6130cb3caaaad62f74c76d47f8c8ebf0db908fc0f8680a902204dcece35a3c39",
+          "terms": 84,
+          "totalDegree": 20
+        },
+        {
+          "degrees": [
+            22,
+            13,
+            0
+          ],
+          "name": "H_constant",
+          "rhoDegree": 5,
+          "sha256": "7a81f54c9b9b33f05f4ebb4e9cf8c2a95a17d9bd61135febe3fefea96391df1b",
+          "terms": 206,
+          "totalDegree": 35
+        },
+        {
+          "degrees": [
+            19,
+            11,
+            0
+          ],
+          "name": "H_x_minus_two_H_e",
+          "rhoDegree": 4,
+          "sha256": "b629eb29f5a425ea2a5e761f48729e014d11f8badf531c8f6f97a9d34f00440a",
+          "terms": 163,
+          "totalDegree": 30
+        },
+        {
+          "degrees": [
+            23,
+            14,
+            0
+          ],
+          "name": "C_constant_minus_w_H_e",
+          "rhoDegree": 5,
+          "sha256": "f29e8b7d91b813dfe24b58bb4b4e6cef0f5bb87734e9097d92125352ba498124",
+          "terms": 230,
+          "totalDegree": 37
+        },
+        {
+          "degrees": [
+            19,
+            11,
+            0
+          ],
+          "name": "C_x_minus_four_H_e",
+          "rhoDegree": 4,
+          "sha256": "64daac3f012bdf5d48887e3099e31b38a056e39c1ca91bb8c0d0a1244958d1ed",
+          "terms": 163,
+          "totalDegree": 30
+        },
+        {
+          "degrees": [
+            19,
+            11,
+            0
+          ],
+          "name": "C_e_minus_kplus2_H_e",
+          "rhoDegree": 4,
+          "sha256": "0279b751e57ef9e3bf4e58491e5fb9787023625277edabc39e24fded1c209140",
+          "terms": 164,
+          "totalDegree": 30
+        }
+      ],
+      "seconds": 0.2168115549999925,
+      "stage": "ALL_ORIGINAL_NODE_POLYNOMIAL_PROJECTIONS_READY",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "exactBPolynomialProducts": 0,
+        "exactBivariateProducts": 28034,
+        "ordinaryOriginalReturns": 8,
+        "paidDenominatorReturns": 4,
+        "physicalDefinitionReturns": 35,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 0,
+        "taggedPairReturns": 0
+      },
+      "unpaidHeadThreeD": {
+        "degrees": [
+          3,
+          1,
+          0
+        ],
+        "sha256": "dcd1516ce421e99f6434b5a48ed0486b3c21872c75486d798cbf03f2507e4e9b",
+        "terms": 7,
+        "totalDegree": 4
+      },
+      "wholeAEqualsDZeroFiberRetained": true
+    },
+    {
+      "allOriginalSourcesAlreadyFormed": true,
+      "appendedIndex": 0,
+      "appendedName": "L0",
+      "gcd": {
+        "maxDenominatorBDegree": 13,
+        "maxNumeratorBDegree": 12,
+        "nonzeroCoefficients": 7,
+        "sha256": "812984512768c375b5fc77b96f69a952a875467c2552e5494a79f99f8a7ba74d",
+        "tDegree": 6
+      },
+      "processedIndices": [
+        0
+      ],
+      "seconds": 0.22837678900000924,
+      "stage": "FIXED_WHOLE_NODE_TAGGED_GENERATION_STAGE",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "exactBPolynomialProducts": 240,
+        "exactBivariateProducts": 28034,
+        "ordinaryOriginalReturns": 8,
+        "paidDenominatorReturns": 4,
+        "physicalDefinitionReturns": 35,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 1,
+        "taggedPairReturns": 1
+      }
+    },
+    {
+      "allOriginalSourcesAlreadyFormed": true,
+      "appendedIndex": 1,
+      "appendedName": "Le",
+      "gcd": {
+        "maxDenominatorBDegree": 0,
+        "maxNumeratorBDegree": 0,
+        "nonzeroCoefficients": 1,
+        "sha256": "d243fc029f9b671a230eece5c2eaf745d194c898a8d0a89b70c5fde7f3ef456e",
+        "tDegree": 0
+      },
+      "processedIndices": [
+        0,
+        1
+      ],
+      "seconds": 0.40185419900001307,
+      "stage": "FIXED_WHOLE_NODE_TAGGED_GENERATION_STAGE",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "exactBPolynomialProducts": 2048,
+        "exactBivariateProducts": 28034,
+        "ordinaryOriginalReturns": 8,
+        "paidDenominatorReturns": 4,
+        "physicalDefinitionReturns": 35,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "actualOrdinaryTarget": {
+        "degrees": [
+          48,
+          3,
+          1
+        ],
+        "sha256": "0343d4bf86e632f1b41e65626e5586339b8dd83557457edcc87b3c4988f77dce",
+        "terms": 43,
+        "totalDegree": 52
+      },
+      "actualOriginalMultipliersCount": 12,
+      "actualOriginalMultipliersProfileSha256": "cebcbe8c67c81e506f12e88465415fb08be651a261b1f3322c795c6e18880c46",
+      "allTwelveOriginalsReturned": true,
+      "newHeadDInverted": false,
+      "ordinaryNumeratorMultipliersCount": 12,
+      "ordinaryNumeratorMultipliersProfileSha256": "f91fcc927bc4550d0fb05230198e83390ebe8a3a9862572d4fc28a3f1d9e97d5",
+      "originalPaidClearingUnit": {
+        "degrees": [
+          2,
+          3,
+          1
+        ],
+        "sha256": "4f5b131a572749f6e323f56dfe71de9c3e67d45bb66a02c1e59dd7ab95a43c1b",
+        "terms": 1,
+        "totalDegree": 6
+      },
+      "projectedTarget": {
+        "degrees": [
+          46,
+          0,
+          0
+        ],
+        "sha256": "95118ff685f3e7258ceb3e75bb3d805f820dc28ee5482f4c82505cd4df53559f",
+        "terms": 43,
+        "totalDegree": 46
+      },
+      "seconds": 0.46573498200001495,
+      "stage": "ALL_TWELVE_ORIGINAL_NUMERATOR_AND_DENOMINATOR_RETURN",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "exactBPolynomialProducts": 2522,
+        "exactBivariateProducts": 28195,
+        "ordinaryOriginalReturns": 11,
+        "paidDenominatorReturns": 6,
+        "physicalDefinitionReturns": 37,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      },
+      "wholeAEqualsDZeroFiberRetained": true
+    },
+    {
+      "allTwelveActualSourcesRetained": true,
+      "cover": {
+        "degrees": [
+          38,
+          0,
+          0
+        ],
+        "sha256": "1921c0b438a0af88fddcb3baadcfde5c511593d74ecdf6a4c6bb2eb9d87c3693",
+        "terms": 39,
+        "totalDegree": 38
+      },
+      "oldFrozenTargetsReplayed": false,
+      "oldPaidUnit": {
+        "degrees": [
+          10,
+          3,
+          1
+        ],
+        "sha256": "b9ac3cdb578cd9693c4261d2ee80683b7b3b6cbef89d4d68d91d6e8f871d3521",
+        "terms": 5,
+        "totalDegree": 14
+      },
+      "oldSourceUsedOnlyAsNecessaryInput": true,
+      "predecessorJob": "141515561437",
+      "predecessorRun": "46316842494",
+      "predecessorSourceSha256": "eb53984af9a796545bd87ed6eaf0f5011d4ee9023deb7fa2b801325a39700f28",
+      "seconds": 0.46911228799999094,
+      "stage": "B38_ACTUAL_NECESSARY_INPUT_READY",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "exactBPolynomialProducts": 2522,
+        "exactBivariateProducts": 28199,
+        "ordinaryOriginalReturns": 11,
+        "paidDenominatorReturns": 6,
+        "physicalDefinitionReturns": 37,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "completeFactorProductReturned": true,
+      "content": "1",
+      "cover": {
+        "degree": 38,
+        "sha256": "491d62512beb0b54587b3164b19e78a93e31ef0ecbb9252b8fe035353280aa4f",
+        "terms": 39
+      },
+      "factors": [
+        {
+          "degree": 1,
+          "index": 0,
+          "multiplicity": 5,
+          "sha256": "ed4e45b6117666491b9256d0f3e2eed66c490d5c308a15a1c5589b1eccd3a7bb",
+          "terms": 2
+        },
+        {
+          "degree": 1,
+          "index": 1,
+          "multiplicity": 3,
+          "sha256": "39632892fff31f7a7d94bb1731ac044d7d3dff4811b320555231d0d6973bf91e",
+          "terms": 2
+        },
+        {
+          "degree": 6,
+          "index": 2,
+          "multiplicity": 1,
+          "sha256": "f73cfc8b555e85d627a22f64cc857e7a2e7c5edbfbd22644dbdab9f5eefc9999",
+          "terms": 7
+        },
+        {
+          "degree": 6,
+          "index": 3,
+          "multiplicity": 4,
+          "sha256": "5b6e0bae8da40e01c41ebe12dec28c1a02f67807ade3284fb4980872eabd5497",
+          "terms": 7
+        }
+      ],
+      "originalDZeroNecessaryC8Cover": {
+        "degree": 8,
+        "sha256": "c2a0d3e02292a1370f29612d6d8046892e5a36955196c283b230624537af2417",
+        "terms": 9
+      },
+      "seconds": 0.4699894610000115,
+      "selectedComplexRoots": false,
+      "stage": "COMPLETE_QQ_B38_FACTORIZATION_READY",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 0,
+        "constantFieldInverses": 0,
+        "constantFieldKDivisions": 0,
+        "constantFieldPairReturns": 0,
+        "exactBPolynomialProducts": 2522,
+        "exactBivariateProducts": 28205,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 0,
+        "multiplicityDAGReturns": 0,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 2,
+        "originalDZeroComponents": 0,
+        "paidDenominatorReturns": 7,
+        "physicalDefinitionReturns": 37,
+        "productDAGReturns": 0,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "allEightOriginalNormalizedDenominatorsCount": 8,
+      "allEightOriginalNormalizedDenominatorsProfileSha256": "84a785494af95915c84f4d77dfff71d895b90b7ad0880e86b9104c3b054dfad8",
+      "allEightProjectionsCount": 8,
+      "allEightProjectionsProfileSha256": "0b996a04248a2e29b219c09d9d92fc11e5208d16100759e3e2ee04791355e875",
+      "allTwelveActualDenominatorsCount": 12,
+      "allTwelveActualDenominatorsProfileSha256": "051c86d18736827e37bf2008d2e6a2024d0400839fd58426ce62a08c1a697772",
+      "allTwelveActualNumeratorsCount": 12,
+      "allTwelveActualNumeratorsProfileSha256": "c93dadcbf0143c746e68ef6cd3bb4947500f1eaec7ec8d5b82a67db657f9b604",
+      "embeddingSelected": false,
+      "factor": {
+        "degree": 1,
+        "sha256": "ed4e45b6117666491b9256d0f3e2eed66c490d5c308a15a1c5589b1eccd3a7bb",
+        "terms": 2
+      },
+      "fieldIndex": 0,
+      "originalMultiplicity": 5,
+      "paidProjectedSupport": {
+        "kDegree": 1,
+        "maxReducedBDegree": 0,
+        "nonzeroCoefficients": 1,
+        "sha256": "34842375a33401280adc65821279497a64d47995fb40d76cacbaad87f33f1e3b"
+      },
+      "seconds": 0.4838538220000146,
+      "stage": "WHOLE_CONSTANT_FIELD_ALL_ORIGINALS_READY",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 226,
+        "constantFieldInverses": 0,
+        "constantFieldKDivisions": 0,
+        "constantFieldPairReturns": 0,
+        "exactBPolynomialProducts": 2522,
+        "exactBivariateProducts": 28205,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 0,
+        "multiplicityDAGReturns": 0,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 2,
+        "originalDZeroComponents": 0,
+        "paidDenominatorReturns": 7,
+        "physicalDefinitionReturns": 37,
+        "productDAGReturns": 0,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      },
+      "wholeRationalConstantField": true
+    },
+    {
+      "factorDividesOriginalC8": true,
+      "fieldIndex": 0,
+      "newHeadDInverted": false,
+      "noConstantFieldSkipped": true,
+      "originalDHead": {
+        "kDegree": 1,
+        "maxReducedBDegree": 0,
+        "nonzeroCoefficients": 2,
+        "sha256": "e45161874e2265bf33ba28722f3d751d0192e139355ede535f935bd29270a5ba"
+      },
+      "seconds": 0.48399716000000126,
+      "stage": "WHOLE_CONSTANT_FIELD_ORIGINAL_D_GEOMETRY",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 226,
+        "constantFieldInverses": 0,
+        "constantFieldKDivisions": 0,
+        "constantFieldPairReturns": 0,
+        "exactBPolynomialProducts": 2523,
+        "exactBivariateProducts": 28205,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 0,
+        "multiplicityDAGReturns": 0,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 2,
+        "originalDZeroComponents": 0,
+        "paidDenominatorReturns": 7,
+        "physicalDefinitionReturns": 37,
+        "productDAGReturns": 0,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "appendedIndex": 0,
+      "appendedName": "L0",
+      "fieldIndex": 0,
+      "gcd": {
+        "kDegree": 6,
+        "maxReducedBDegree": 0,
+        "nonzeroCoefficients": 7,
+        "sha256": "391578b7053f8d0d2578be8029880e8e573f8c3fb066b46ef260e4784299806b"
+      },
+      "processedIndices": [
+        0
+      ],
+      "seconds": 0.4848289090000151,
+      "stage": "WHOLE_CONSTANT_FIELD_FIXED_EIGHT_SOURCE_STAGE",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 415,
+        "constantFieldInverses": 1,
+        "constantFieldKDivisions": 1,
+        "constantFieldPairReturns": 1,
+        "exactBPolynomialProducts": 2523,
+        "exactBivariateProducts": 28205,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 0,
+        "multiplicityDAGReturns": 0,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 2,
+        "originalDZeroComponents": 0,
+        "paidDenominatorReturns": 7,
+        "physicalDefinitionReturns": 37,
+        "productDAGReturns": 0,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "appendedIndex": 1,
+      "appendedName": "Le",
+      "fieldIndex": 0,
+      "gcd": {
+        "kDegree": 6,
+        "maxReducedBDegree": 0,
+        "nonzeroCoefficients": 7,
+        "sha256": "391578b7053f8d0d2578be8029880e8e573f8c3fb066b46ef260e4784299806b"
+      },
+      "processedIndices": [
+        0,
+        1
+      ],
+      "seconds": 0.485595926000002,
+      "stage": "WHOLE_CONSTANT_FIELD_FIXED_EIGHT_SOURCE_STAGE",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 603,
+        "constantFieldInverses": 2,
+        "constantFieldKDivisions": 1,
+        "constantFieldPairReturns": 2,
+        "exactBPolynomialProducts": 2523,
+        "exactBivariateProducts": 28205,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 0,
+        "multiplicityDAGReturns": 0,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 2,
+        "originalDZeroComponents": 0,
+        "paidDenominatorReturns": 7,
+        "physicalDefinitionReturns": 37,
+        "productDAGReturns": 0,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "appendedIndex": 2,
+      "appendedName": "LD",
+      "fieldIndex": 0,
+      "gcd": {
+        "kDegree": 3,
+        "maxReducedBDegree": 0,
+        "nonzeroCoefficients": 4,
+        "sha256": "207e2bf3e7bede9b37a6c601e68bd39eb272c82b16b10100ab245003f3f4607d"
+      },
+      "processedIndices": [
+        0,
+        1,
+        2
+      ],
+      "seconds": 0.4882290780000176,
+      "stage": "WHOLE_CONSTANT_FIELD_FIXED_EIGHT_SOURCE_STAGE",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 1304,
+        "constantFieldInverses": 6,
+        "constantFieldKDivisions": 5,
+        "constantFieldPairReturns": 3,
+        "exactBPolynomialProducts": 2523,
+        "exactBivariateProducts": 28205,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 0,
+        "multiplicityDAGReturns": 0,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 2,
+        "originalDZeroComponents": 0,
+        "paidDenominatorReturns": 7,
+        "physicalDefinitionReturns": 37,
+        "productDAGReturns": 0,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "appendedIndex": 3,
+      "appendedName": "H_constant",
+      "fieldIndex": 0,
+      "gcd": {
+        "kDegree": 3,
+        "maxReducedBDegree": 0,
+        "nonzeroCoefficients": 4,
+        "sha256": "207e2bf3e7bede9b37a6c601e68bd39eb272c82b16b10100ab245003f3f4607d"
+      },
+      "processedIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "seconds": 0.49008777000000237,
+      "stage": "WHOLE_CONSTANT_FIELD_FIXED_EIGHT_SOURCE_STAGE",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 1816,
+        "constantFieldInverses": 6,
+        "constantFieldKDivisions": 7,
+        "constantFieldPairReturns": 4,
+        "exactBPolynomialProducts": 2523,
+        "exactBivariateProducts": 28205,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 0,
+        "multiplicityDAGReturns": 0,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 2,
+        "originalDZeroComponents": 0,
+        "paidDenominatorReturns": 7,
+        "physicalDefinitionReturns": 37,
+        "productDAGReturns": 0,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "appendedIndex": 4,
+      "appendedName": "H_x_minus_two_H_e",
+      "fieldIndex": 0,
+      "gcd": {
+        "kDegree": 3,
+        "maxReducedBDegree": 0,
+        "nonzeroCoefficients": 4,
+        "sha256": "207e2bf3e7bede9b37a6c601e68bd39eb272c82b16b10100ab245003f3f4607d"
+      },
+      "processedIndices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "seconds": 0.4918286310000042,
+      "stage": "WHOLE_CONSTANT_FIELD_FIXED_EIGHT_SOURCE_STAGE",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 2291,
+        "constantFieldInverses": 6,
+        "constantFieldKDivisions": 9,
+        "constantFieldPairReturns": 5,
+        "exactBPolynomialProducts": 2523,
+        "exactBivariateProducts": 28205,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 0,
+        "multiplicityDAGReturns": 0,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 2,
+        "originalDZeroComponents": 0,
+        "paidDenominatorReturns": 7,
+        "physicalDefinitionReturns": 37,
+        "productDAGReturns": 0,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "appendedIndex": 5,
+      "appendedName": "C_constant_minus_w_H_e",
+      "fieldIndex": 0,
+      "gcd": {
+        "kDegree": 3,
+        "maxReducedBDegree": 0,
+        "nonzeroCoefficients": 4,
+        "sha256": "207e2bf3e7bede9b37a6c601e68bd39eb272c82b16b10100ab245003f3f4607d"
+      },
+      "processedIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "seconds": 0.49382926800001314,
+      "stage": "WHOLE_CONSTANT_FIELD_FIXED_EIGHT_SOURCE_STAGE",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 2832,
+        "constantFieldInverses": 6,
+        "constantFieldKDivisions": 11,
+        "constantFieldPairReturns": 6,
+        "exactBPolynomialProducts": 2523,
+        "exactBivariateProducts": 28205,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 0,
+        "multiplicityDAGReturns": 0,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 2,
+        "originalDZeroComponents": 0,
+        "paidDenominatorReturns": 7,
+        "physicalDefinitionReturns": 37,
+        "productDAGReturns": 0,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "appendedIndex": 6,
+      "appendedName": "C_x_minus_four_H_e",
+      "fieldIndex": 0,
+      "gcd": {
+        "kDegree": 3,
+        "maxReducedBDegree": 0,
+        "nonzeroCoefficients": 4,
+        "sha256": "207e2bf3e7bede9b37a6c601e68bd39eb272c82b16b10100ab245003f3f4607d"
+      },
+      "processedIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "seconds": 0.49560375199999385,
+      "stage": "WHOLE_CONSTANT_FIELD_FIXED_EIGHT_SOURCE_STAGE",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 3307,
+        "constantFieldInverses": 6,
+        "constantFieldKDivisions": 13,
+        "constantFieldPairReturns": 7,
+        "exactBPolynomialProducts": 2523,
+        "exactBivariateProducts": 28205,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 0,
+        "multiplicityDAGReturns": 0,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 2,
+        "originalDZeroComponents": 0,
+        "paidDenominatorReturns": 7,
+        "physicalDefinitionReturns": 37,
+        "productDAGReturns": 0,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "appendedIndex": 7,
+      "appendedName": "C_e_minus_kplus2_H_e",
+      "fieldIndex": 0,
+      "gcd": {
+        "kDegree": 3,
+        "maxReducedBDegree": 0,
+        "nonzeroCoefficients": 4,
+        "sha256": "207e2bf3e7bede9b37a6c601e68bd39eb272c82b16b10100ab245003f3f4607d"
+      },
+      "processedIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "seconds": 0.4974347620000117,
+      "stage": "WHOLE_CONSTANT_FIELD_FIXED_EIGHT_SOURCE_STAGE",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 3782,
+        "constantFieldInverses": 6,
+        "constantFieldKDivisions": 15,
+        "constantFieldPairReturns": 8,
+        "exactBPolynomialProducts": 2523,
+        "exactBivariateProducts": 28205,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 0,
+        "multiplicityDAGReturns": 0,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 2,
+        "originalDZeroComponents": 0,
+        "paidDenominatorReturns": 7,
+        "physicalDefinitionReturns": 37,
+        "productDAGReturns": 0,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "actualOrdinaryTarget": {
+        "degrees": [
+          20,
+          6,
+          1
+        ],
+        "sha256": "f2223a12b0393c83d5bb036046a9fcf466d68fc508621080097411ab72a1830f",
+        "terms": 58,
+        "totalDegree": 27
+      },
+      "actualPaidClearingUnit": {
+        "degrees": [
+          2,
+          0,
+          1
+        ],
+        "sha256": "8e011f7d6c2b5038d34233003a46ad6508dbc3d7fead12035215ba6d23d850bd",
+        "terms": 1,
+        "totalDegree": 3
+      },
+      "actualTwelveSourceMultipliersCount": 12,
+      "actualTwelveSourceMultipliersProfileSha256": "28672aec915e015a52b1c9b6f592f5f4a444e7d070a99df5a3f5ad19f0c6e3ad",
+      "eightProjectedMultipliersCount": 8,
+      "eightProjectedMultipliersProfileSha256": "27a8a2d25610d91aac39568bef33ec490d0db4d3703e978041773bdb22a3290c",
+      "factor": {
+        "degree": 1,
+        "sha256": "ed4e45b6117666491b9256d0f3e2eed66c490d5c308a15a1c5589b1eccd3a7bb",
+        "terms": 2
+      },
+      "fieldIndex": 0,
+      "genericGcd": {
+        "kDegree": 3,
+        "maxReducedBDegree": 0,
+        "nonzeroCoefficients": 4,
+        "sha256": "207e2bf3e7bede9b37a6c601e68bd39eb272c82b16b10100ab245003f3f4607d"
+      },
+      "newHeadDInverted": false,
+      "ordinaryTwelveNumeratorMultipliersCount": 12,
+      "ordinaryTwelveNumeratorMultipliersProfileSha256": "3972c834eba6a0b3988348799f695ad0ebb6c2ea94a5769c0156037f73253344",
+      "originalDPositiveExponent": 3,
+      "originalModulusCofactor": {
+        "degrees": [
+          19,
+          10,
+          1
+        ],
+        "sha256": "fa3a51204c5b1e0e3b65549abc200f04df1265bbfc6f0652b97004840631c05f",
+        "terms": 119,
+        "totalDegree": 26
+      },
+      "originalMultiplicity": 5,
+      "paidSupportExponent": 3,
+      "processedIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "projectedModulusCofactor": {
+        "degrees": [
+          17,
+          10,
+          0
+        ],
+        "sha256": "80b3f113eb2e326def9454f03cc992509e5d39f96046cda165f66205adb8ea37",
+        "terms": 119,
+        "totalDegree": 23
+      },
+      "seconds": 0.5080769570000143,
+      "sourceStatus": "ALL_EIGHT_SOURCES_ORIGINAL_D_POWER_RETURNED",
+      "stage": "WHOLE_CONSTANT_FIELD_ORDINARY_TWELVE_RETURN",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 4513,
+        "constantFieldInverses": 11,
+        "constantFieldKDivisions": 29,
+        "constantFieldPairReturns": 8,
+        "exactBPolynomialProducts": 2523,
+        "exactBivariateProducts": 28358,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 3,
+        "multiplicityDAGReturns": 0,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 4,
+        "originalDZeroComponents": 0,
+        "paidDenominatorReturns": 10,
+        "physicalDefinitionReturns": 39,
+        "productDAGReturns": 0,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      },
+      "truePaidUnit": {
+        "degrees": [
+          11,
+          3,
+          1
+        ],
+        "sha256": "68ed758e57b1ed07642767a9be6c56dffc8049af946f66e26b1d9ac519824aff",
+        "terms": 4,
+        "totalDegree": 15
+      },
+      "wholeOriginalDenominatorReturn": true
+    },
+    {
+      "actualBaseIdentityExpandedAndChecked": true,
+      "allActualOriginalDenominatorsReturned": true,
+      "allOriginalMultiplicitiesReturned": true,
+      "allTwelveOriginalLabelsRetained": true,
+      "componentOriginalDPositiveExponent": 15,
+      "componentTruePaidUnit": {
+        "degrees": [
+          11,
+          3,
+          1
+        ],
+        "sha256": "68ed758e57b1ed07642767a9be6c56dffc8049af946f66e26b1d9ac519824aff",
+        "terms": 4,
+        "totalDegree": 15
+      },
+      "cumulativeAccountedProduct": {
+        "degrees": [
+          5,
+          0,
+          0
+        ],
+        "sha256": "86ec0b3c905cd13298f149fd7ca7ccb55aac3a04e3cb9930b639b3276dc09f6b",
+        "terms": 6,
+        "totalDegree": 5
+      },
+      "cumulativeOriginalDPositiveExponent": 15,
+      "dagIdentityCount": 2,
+      "dagNodeCount": 119,
+      "expandedThickOrGlobalMultipliersComputed": false,
+      "factor": {
+        "degree": 1,
+        "sha256": "ed4e45b6117666491b9256d0f3e2eed66c490d5c308a15a1c5589b1eccd3a7bb",
+        "terms": 2
+      },
+      "fieldIndex": 0,
+      "fullOrdinaryFinitePolynomialDAG": true,
+      "originalDZeroNotExcluded": true,
+      "originalMultiplicity": 5,
+      "seconds": 0.5083862970000155,
+      "stage": "WHOLE_CONSTANT_FIELD_ORIGINAL_MULTIPLICITY_AND_GLUE_DAG_RETURNED",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 4513,
+        "constantFieldInverses": 11,
+        "constantFieldKDivisions": 29,
+        "constantFieldPairReturns": 8,
+        "exactBPolynomialProducts": 2523,
+        "exactBivariateProducts": 28358,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 3,
+        "multiplicityDAGReturns": 1,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 4,
+        "originalDZeroComponents": 1,
+        "paidDenominatorReturns": 10,
+        "physicalDefinitionReturns": 39,
+        "productDAGReturns": 1,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "allEightOriginalNormalizedDenominatorsCount": 8,
+      "allEightOriginalNormalizedDenominatorsProfileSha256": "a622f8512a795c3a8dc3b0fdf8c0e9356701a92cbf39e29d3768c858f6d4eece",
+      "allEightProjectionsCount": 8,
+      "allEightProjectionsProfileSha256": "d56fd245812a272ebc3b5cfc2b66dced70216d93068b21b3fe4e8d462d74cc3a",
+      "allTwelveActualDenominatorsCount": 12,
+      "allTwelveActualDenominatorsProfileSha256": "b7acfc4d281c99dde929388b8977434b1b20c9276751d0daa858b2829b39c844",
+      "allTwelveActualNumeratorsCount": 12,
+      "allTwelveActualNumeratorsProfileSha256": "fbecd34c1c6c8010e62b9ba2ee158e90143d45b3773ca24350eff4a834742392",
+      "embeddingSelected": false,
+      "factor": {
+        "degree": 1,
+        "sha256": "39632892fff31f7a7d94bb1731ac044d7d3dff4811b320555231d0d6973bf91e",
+        "terms": 2
+      },
+      "fieldIndex": 1,
+      "originalMultiplicity": 3,
+      "paidProjectedSupport": {
+        "kDegree": 1,
+        "maxReducedBDegree": 0,
+        "nonzeroCoefficients": 1,
+        "sha256": "748132e7d6ef9b9fe56519371e380134f54ad8eff884c4fbda0fbe7544dfb805"
+      },
+      "seconds": 0.5218203820000156,
+      "stage": "WHOLE_CONSTANT_FIELD_ALL_ORIGINALS_READY",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 4739,
+        "constantFieldInverses": 11,
+        "constantFieldKDivisions": 29,
+        "constantFieldPairReturns": 8,
+        "exactBPolynomialProducts": 2523,
+        "exactBivariateProducts": 28358,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 3,
+        "multiplicityDAGReturns": 1,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 4,
+        "originalDZeroComponents": 1,
+        "paidDenominatorReturns": 10,
+        "physicalDefinitionReturns": 39,
+        "productDAGReturns": 1,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      },
+      "wholeRationalConstantField": true
+    },
+    {
+      "factorDividesOriginalC8": true,
+      "fieldIndex": 1,
+      "newHeadDInverted": false,
+      "noConstantFieldSkipped": true,
+      "originalDHead": {
+        "kDegree": 1,
+        "maxReducedBDegree": 0,
+        "nonzeroCoefficients": 1,
+        "sha256": "aa1bfeeca5d24e33f8d3f0f36c85e374c3da800dcc902e33465c62dc0d300cf1"
+      },
+      "seconds": 0.5219619970000053,
+      "stage": "WHOLE_CONSTANT_FIELD_ORIGINAL_D_GEOMETRY",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 4739,
+        "constantFieldInverses": 11,
+        "constantFieldKDivisions": 29,
+        "constantFieldPairReturns": 8,
+        "exactBPolynomialProducts": 2524,
+        "exactBivariateProducts": 28358,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 3,
+        "multiplicityDAGReturns": 1,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 4,
+        "originalDZeroComponents": 1,
+        "paidDenominatorReturns": 10,
+        "physicalDefinitionReturns": 39,
+        "productDAGReturns": 1,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "appendedIndex": 0,
+      "appendedName": "L0",
+      "fieldIndex": 1,
+      "gcd": {
+        "kDegree": -1,
+        "maxReducedBDegree": -1,
+        "nonzeroCoefficients": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "processedIndices": [
+        0
+      ],
+      "seconds": 0.5220366869999964,
+      "stage": "WHOLE_CONSTANT_FIELD_FIXED_EIGHT_SOURCE_STAGE",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 4741,
+        "constantFieldInverses": 11,
+        "constantFieldKDivisions": 29,
+        "constantFieldPairReturns": 9,
+        "exactBPolynomialProducts": 2524,
+        "exactBivariateProducts": 28358,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 3,
+        "multiplicityDAGReturns": 1,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 4,
+        "originalDZeroComponents": 1,
+        "paidDenominatorReturns": 10,
+        "physicalDefinitionReturns": 39,
+        "productDAGReturns": 1,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "appendedIndex": 1,
+      "appendedName": "Le",
+      "fieldIndex": 1,
+      "gcd": {
+        "kDegree": -1,
+        "maxReducedBDegree": -1,
+        "nonzeroCoefficients": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "processedIndices": [
+        0,
+        1
+      ],
+      "seconds": 0.5220969700000069,
+      "stage": "WHOLE_CONSTANT_FIELD_FIXED_EIGHT_SOURCE_STAGE",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 4743,
+        "constantFieldInverses": 11,
+        "constantFieldKDivisions": 29,
+        "constantFieldPairReturns": 10,
+        "exactBPolynomialProducts": 2524,
+        "exactBivariateProducts": 28358,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 3,
+        "multiplicityDAGReturns": 1,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 4,
+        "originalDZeroComponents": 1,
+        "paidDenominatorReturns": 10,
+        "physicalDefinitionReturns": 39,
+        "productDAGReturns": 1,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "appendedIndex": 2,
+      "appendedName": "LD",
+      "fieldIndex": 1,
+      "gcd": {
+        "kDegree": -1,
+        "maxReducedBDegree": -1,
+        "nonzeroCoefficients": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "processedIndices": [
+        0,
+        1,
+        2
+      ],
+      "seconds": 0.5221607290000065,
+      "stage": "WHOLE_CONSTANT_FIELD_FIXED_EIGHT_SOURCE_STAGE",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 4745,
+        "constantFieldInverses": 11,
+        "constantFieldKDivisions": 29,
+        "constantFieldPairReturns": 11,
+        "exactBPolynomialProducts": 2524,
+        "exactBivariateProducts": 28358,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 3,
+        "multiplicityDAGReturns": 1,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 4,
+        "originalDZeroComponents": 1,
+        "paidDenominatorReturns": 10,
+        "physicalDefinitionReturns": 39,
+        "productDAGReturns": 1,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "appendedIndex": 3,
+      "appendedName": "H_constant",
+      "fieldIndex": 1,
+      "gcd": {
+        "kDegree": 11,
+        "maxReducedBDegree": 0,
+        "nonzeroCoefficients": 4,
+        "sha256": "a579ca683dd82ac8cb2542b7b897dbbe07d6fa6f1500945bce39a66b77a4ad8c"
+      },
+      "processedIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "seconds": 0.5229253720000031,
+      "stage": "WHOLE_CONSTANT_FIELD_FIXED_EIGHT_SOURCE_STAGE",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 4955,
+        "constantFieldInverses": 12,
+        "constantFieldKDivisions": 30,
+        "constantFieldPairReturns": 12,
+        "exactBPolynomialProducts": 2524,
+        "exactBivariateProducts": 28358,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 3,
+        "multiplicityDAGReturns": 1,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 4,
+        "originalDZeroComponents": 1,
+        "paidDenominatorReturns": 10,
+        "physicalDefinitionReturns": 39,
+        "productDAGReturns": 1,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "appendedIndex": 4,
+      "appendedName": "H_x_minus_two_H_e",
+      "fieldIndex": 1,
+      "gcd": {
+        "kDegree": 8,
+        "maxReducedBDegree": 0,
+        "nonzeroCoefficients": 2,
+        "sha256": "6dcb6088f811d6f02bc936eaad9172821acb995706b6f15de8479b07df603b22"
+      },
+      "processedIndices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "seconds": 0.5247237100000177,
+      "stage": "WHOLE_CONSTANT_FIELD_FIXED_EIGHT_SOURCE_STAGE",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 5468,
+        "constantFieldInverses": 14,
+        "constantFieldKDivisions": 32,
+        "constantFieldPairReturns": 13,
+        "exactBPolynomialProducts": 2524,
+        "exactBivariateProducts": 28358,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 3,
+        "multiplicityDAGReturns": 1,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 4,
+        "originalDZeroComponents": 1,
+        "paidDenominatorReturns": 10,
+        "physicalDefinitionReturns": 39,
+        "productDAGReturns": 1,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "appendedIndex": 5,
+      "appendedName": "C_constant_minus_w_H_e",
+      "fieldIndex": 1,
+      "gcd": {
+        "kDegree": 8,
+        "maxReducedBDegree": 0,
+        "nonzeroCoefficients": 2,
+        "sha256": "6dcb6088f811d6f02bc936eaad9172821acb995706b6f15de8479b07df603b22"
+      },
+      "processedIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "seconds": 0.5260020249999968,
+      "stage": "WHOLE_CONSTANT_FIELD_FIXED_EIGHT_SOURCE_STAGE",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 5839,
+        "constantFieldInverses": 14,
+        "constantFieldKDivisions": 34,
+        "constantFieldPairReturns": 14,
+        "exactBPolynomialProducts": 2524,
+        "exactBivariateProducts": 28358,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 3,
+        "multiplicityDAGReturns": 1,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 4,
+        "originalDZeroComponents": 1,
+        "paidDenominatorReturns": 10,
+        "physicalDefinitionReturns": 39,
+        "productDAGReturns": 1,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "appendedIndex": 6,
+      "appendedName": "C_x_minus_four_H_e",
+      "fieldIndex": 1,
+      "gcd": {
+        "kDegree": 8,
+        "maxReducedBDegree": 0,
+        "nonzeroCoefficients": 2,
+        "sha256": "6dcb6088f811d6f02bc936eaad9172821acb995706b6f15de8479b07df603b22"
+      },
+      "processedIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "seconds": 0.5271196079999925,
+      "stage": "WHOLE_CONSTANT_FIELD_FIXED_EIGHT_SOURCE_STAGE",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 6159,
+        "constantFieldInverses": 14,
+        "constantFieldKDivisions": 36,
+        "constantFieldPairReturns": 15,
+        "exactBPolynomialProducts": 2524,
+        "exactBivariateProducts": 28358,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 3,
+        "multiplicityDAGReturns": 1,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 4,
+        "originalDZeroComponents": 1,
+        "paidDenominatorReturns": 10,
+        "physicalDefinitionReturns": 39,
+        "productDAGReturns": 1,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "appendedIndex": 7,
+      "appendedName": "C_e_minus_kplus2_H_e",
+      "fieldIndex": 1,
+      "gcd": {
+        "kDegree": 8,
+        "maxReducedBDegree": 0,
+        "nonzeroCoefficients": 2,
+        "sha256": "6dcb6088f811d6f02bc936eaad9172821acb995706b6f15de8479b07df603b22"
+      },
+      "processedIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "seconds": 0.5281737630000123,
+      "stage": "WHOLE_CONSTANT_FIELD_FIXED_EIGHT_SOURCE_STAGE",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 6452,
+        "constantFieldInverses": 14,
+        "constantFieldKDivisions": 38,
+        "constantFieldPairReturns": 16,
+        "exactBPolynomialProducts": 2524,
+        "exactBivariateProducts": 28358,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 3,
+        "multiplicityDAGReturns": 1,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 4,
+        "originalDZeroComponents": 1,
+        "paidDenominatorReturns": 10,
+        "physicalDefinitionReturns": 39,
+        "productDAGReturns": 1,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "actualOriginalDenominatorsReturned": true,
+      "allProjectedGeneratorsZero": false,
+      "factor": {
+        "degree": 1,
+        "sha256": "39632892fff31f7a7d94bb1731ac044d7d3dff4811b320555231d0d6973bf91e",
+        "terms": 2
+      },
+      "fieldIndex": 1,
+      "fullMultiplicityRetained": 3,
+      "genericGcd": {
+        "kDegree": 8,
+        "maxReducedBDegree": 0,
+        "nonzeroCoefficients": 2,
+        "sha256": "6dcb6088f811d6f02bc936eaad9172821acb995706b6f15de8479b07df603b22"
+      },
+      "noExclusionClaim": true,
+      "noReplacementTarget": true,
+      "ordinaryModulusCofactor": {
+        "degrees": [
+          23,
+          14,
+          1
+        ],
+        "sha256": "09c9c4e6d322c72b162d2b268b7588f7d5441b016ca5415228df18d6ee781bbe",
+        "terms": 206,
+        "totalDegree": 38
+      },
+      "ordinaryTwelveNumeratorMultipliersCount": 12,
+      "ordinaryTwelveNumeratorMultipliersProfileSha256": "46c8eb09f892ad4146c926df281b59680edf8f459b653a68df27ff6aa9587b7d",
+      "originalNecessaryTarget": {
+        "degrees": [
+          2,
+          9,
+          1
+        ],
+        "sha256": "3d1acc5691cdd7f7eb833086fbd00da35f799d736d81d664dd0abd877fc28395",
+        "terms": 2,
+        "totalDegree": 12
+      },
+      "seconds": 0.5459385100000134,
+      "stage": "ENTIRE_OTHER_CONSTANT_FIELD_REMAINS_OPEN",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 7590,
+        "constantFieldInverses": 17,
+        "constantFieldKDivisions": 69,
+        "constantFieldPairReturns": 16,
+        "exactBPolynomialProducts": 2524,
+        "exactBivariateProducts": 28538,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 6,
+        "multiplicityDAGReturns": 1,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 6,
+        "originalDZeroComponents": 1,
+        "paidDenominatorReturns": 12,
+        "physicalDefinitionReturns": 41,
+        "productDAGReturns": 1,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      },
+      "unpaidRemainder": {
+        "kDegree": 2,
+        "maxReducedBDegree": 0,
+        "nonzeroCoefficients": 2,
+        "sha256": "894dd65952832251f62c0010f1b90836a2a0006fd381f89a4610c3295bcbd1af"
+      }
+    },
+    {
+      "allEightOriginalNormalizedDenominatorsCount": 8,
+      "allEightOriginalNormalizedDenominatorsProfileSha256": "a9e0d0d654cbce322e780aac8a36ae4f8397895d99fe941721b85f2888683322",
+      "allEightProjectionsCount": 8,
+      "allEightProjectionsProfileSha256": "91e30ec1a492a341689ea8db6dfb7fd60799ff4deaf295367af608880ba74a63",
+      "allTwelveActualDenominatorsCount": 12,
+      "allTwelveActualDenominatorsProfileSha256": "fe8791b33900cebc471981f43fb05776ae2206de17e804b540386499a40bcf0b",
+      "allTwelveActualNumeratorsCount": 12,
+      "allTwelveActualNumeratorsProfileSha256": "4b04f2b973c51a2a5ab20d4f49582aac556611c07b35ca6e38f63912fe6edf21",
+      "embeddingSelected": false,
+      "factor": {
+        "degree": 6,
+        "sha256": "f73cfc8b555e85d627a22f64cc857e7a2e7c5edbfbd22644dbdab9f5eefc9999",
+        "terms": 7
+      },
+      "fieldIndex": 2,
+      "originalMultiplicity": 1,
+      "paidProjectedSupport": {
+        "kDegree": 1,
+        "maxReducedBDegree": 3,
+        "nonzeroCoefficients": 1,
+        "sha256": "0df3b701011b399cdae38a42d626ed1ab9d9e4a650a08a20a1fedd87e93d7b5e"
+      },
+      "seconds": 0.5632012570000029,
+      "stage": "WHOLE_CONSTANT_FIELD_ALL_ORIGINALS_READY",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 7816,
+        "constantFieldInverses": 17,
+        "constantFieldKDivisions": 69,
+        "constantFieldPairReturns": 16,
+        "exactBPolynomialProducts": 2524,
+        "exactBivariateProducts": 28538,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 6,
+        "multiplicityDAGReturns": 1,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 6,
+        "originalDZeroComponents": 1,
+        "paidDenominatorReturns": 12,
+        "physicalDefinitionReturns": 41,
+        "productDAGReturns": 1,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      },
+      "wholeRationalConstantField": true
+    },
+    {
+      "factorDividesOriginalC8": false,
+      "fieldIndex": 2,
+      "newHeadDInverted": false,
+      "noConstantFieldSkipped": true,
+      "originalDHead": {
+        "kDegree": 1,
+        "maxReducedBDegree": 3,
+        "nonzeroCoefficients": 2,
+        "sha256": "fe2dcf68919586abfce2c58807e85d91ad4a9c05d721387a9b141d56143557d5"
+      },
+      "seconds": 0.563369592000015,
+      "stage": "WHOLE_CONSTANT_FIELD_ORIGINAL_D_GEOMETRY",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 7816,
+        "constantFieldInverses": 17,
+        "constantFieldKDivisions": 69,
+        "constantFieldPairReturns": 16,
+        "exactBPolynomialProducts": 2524,
+        "exactBivariateProducts": 28538,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 6,
+        "multiplicityDAGReturns": 1,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 6,
+        "originalDZeroComponents": 1,
+        "paidDenominatorReturns": 12,
+        "physicalDefinitionReturns": 41,
+        "productDAGReturns": 1,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "appendedIndex": 0,
+      "appendedName": "L0",
+      "fieldIndex": 2,
+      "gcd": {
+        "kDegree": 6,
+        "maxReducedBDegree": 5,
+        "nonzeroCoefficients": 7,
+        "sha256": "e40fbeccecbfccd226f7425dbd293f722c78de7a8ad65205f1a1c945328d371d"
+      },
+      "processedIndices": [
+        0
+      ],
+      "seconds": 0.5647532339999941,
+      "stage": "WHOLE_CONSTANT_FIELD_FIXED_EIGHT_SOURCE_STAGE",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 8010,
+        "constantFieldInverses": 18,
+        "constantFieldKDivisions": 70,
+        "constantFieldPairReturns": 17,
+        "exactBPolynomialProducts": 2524,
+        "exactBivariateProducts": 28538,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 6,
+        "multiplicityDAGReturns": 1,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 6,
+        "originalDZeroComponents": 1,
+        "paidDenominatorReturns": 12,
+        "physicalDefinitionReturns": 41,
+        "productDAGReturns": 1,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "appendedIndex": 1,
+      "appendedName": "Le",
+      "fieldIndex": 2,
+      "gcd": {
+        "kDegree": 1,
+        "maxReducedBDegree": 5,
+        "nonzeroCoefficients": 2,
+        "sha256": "46dee87808190927eb6081df46bf379308159b33e532153579e16356efc70e9f"
+      },
+      "processedIndices": [
+        0,
+        1
+      ],
+      "seconds": 0.5738538120000101,
+      "stage": "WHOLE_CONSTANT_FIELD_FIXED_EIGHT_SOURCE_STAGE",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 8753,
+        "constantFieldInverses": 22,
+        "constantFieldKDivisions": 74,
+        "constantFieldPairReturns": 18,
+        "exactBPolynomialProducts": 2524,
+        "exactBivariateProducts": 28538,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 6,
+        "multiplicityDAGReturns": 1,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 6,
+        "originalDZeroComponents": 1,
+        "paidDenominatorReturns": 12,
+        "physicalDefinitionReturns": 41,
+        "productDAGReturns": 1,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "appendedIndex": 2,
+      "appendedName": "LD",
+      "fieldIndex": 2,
+      "gcd": {
+        "kDegree": 1,
+        "maxReducedBDegree": 5,
+        "nonzeroCoefficients": 2,
+        "sha256": "46dee87808190927eb6081df46bf379308159b33e532153579e16356efc70e9f"
+      },
+      "processedIndices": [
+        0,
+        1,
+        2
+      ],
+      "seconds": 0.5759757959999945,
+      "stage": "WHOLE_CONSTANT_FIELD_FIXED_EIGHT_SOURCE_STAGE",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 9097,
+        "constantFieldInverses": 23,
+        "constantFieldKDivisions": 76,
+        "constantFieldPairReturns": 19,
+        "exactBPolynomialProducts": 2524,
+        "exactBivariateProducts": 28538,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 6,
+        "multiplicityDAGReturns": 1,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 6,
+        "originalDZeroComponents": 1,
+        "paidDenominatorReturns": 12,
+        "physicalDefinitionReturns": 41,
+        "productDAGReturns": 1,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "appendedIndex": 3,
+      "appendedName": "H_constant",
+      "fieldIndex": 2,
+      "gcd": {
+        "kDegree": 0,
+        "maxReducedBDegree": 0,
+        "nonzeroCoefficients": 1,
+        "sha256": "e30a4377882dc2a12a013e1c69b88a2ef335e6f70b5e26480e2c6c3d38612f15"
+      },
+      "processedIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "seconds": 0.5887226140000053,
+      "stage": "WHOLE_CONSTANT_FIELD_FIXED_EIGHT_SOURCE_STAGE",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 10479,
+        "constantFieldInverses": 24,
+        "constantFieldKDivisions": 79,
+        "constantFieldPairReturns": 20,
+        "exactBPolynomialProducts": 2524,
+        "exactBivariateProducts": 28538,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 6,
+        "multiplicityDAGReturns": 1,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 6,
+        "originalDZeroComponents": 1,
+        "paidDenominatorReturns": 12,
+        "physicalDefinitionReturns": 41,
+        "productDAGReturns": 1,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "actualOrdinaryTarget": {
+        "degrees": [
+          2,
+          3,
+          1
+        ],
+        "sha256": "4f5b131a572749f6e323f56dfe71de9c3e67d45bb66a02c1e59dd7ab95a43c1b",
+        "terms": 1,
+        "totalDegree": 6
+      },
+      "actualPaidClearingUnit": {
+        "degrees": [
+          2,
+          3,
+          1
+        ],
+        "sha256": "4f5b131a572749f6e323f56dfe71de9c3e67d45bb66a02c1e59dd7ab95a43c1b",
+        "terms": 1,
+        "totalDegree": 6
+      },
+      "actualTwelveSourceMultipliersCount": 12,
+      "actualTwelveSourceMultipliersProfileSha256": "fb02f13ad3ec4e0bb091a820dacf6a4a91827ed867092a1804698cd8d68cdda1",
+      "eightProjectedMultipliersCount": 8,
+      "eightProjectedMultipliersProfileSha256": "d03e0ff80b0545b029746ee920532f1d9cfd6d05ee12bde8b6649bbfeea5f534",
+      "factor": {
+        "degree": 6,
+        "sha256": "f73cfc8b555e85d627a22f64cc857e7a2e7c5edbfbd22644dbdab9f5eefc9999",
+        "terms": 7
+      },
+      "fieldIndex": 2,
+      "genericGcd": {
+        "kDegree": 0,
+        "maxReducedBDegree": 0,
+        "nonzeroCoefficients": 1,
+        "sha256": "e30a4377882dc2a12a013e1c69b88a2ef335e6f70b5e26480e2c6c3d38612f15"
+      },
+      "newHeadDInverted": false,
+      "ordinaryTwelveNumeratorMultipliersCount": 12,
+      "ordinaryTwelveNumeratorMultipliersProfileSha256": "615dc8a50a34823a1d59bb15456a3e3afe8a95d0f6a2b5ec4c8760b594574fc5",
+      "originalDPositiveExponent": 0,
+      "originalModulusCofactor": {
+        "degrees": [
+          23,
+          23,
+          1
+        ],
+        "sha256": "3af0e26b90ee5f0900399623525aba9d42ece4c764eb515ab0cdd5210ff5d517",
+        "terms": 320,
+        "totalDegree": 40
+      },
+      "originalMultiplicity": 1,
+      "paidSupportExponent": 0,
+      "processedIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "projectedModulusCofactor": {
+        "degrees": [
+          21,
+          20,
+          0
+        ],
+        "sha256": "f32d116fc088d1f4e47625cee3d1a1ccfb36aa0cdee4e56ddc4b679d65bbbfa8",
+        "terms": 320,
+        "totalDegree": 34
+      },
+      "seconds": 0.7032437359999903,
+      "sourceStatus": "ALL_EIGHT_PROJECTED_SOURCES_AND_TWELVE_ORIGINALS_RETURNED",
+      "stage": "WHOLE_CONSTANT_FIELD_ORDINARY_TWELVE_RETURN",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 11155,
+        "constantFieldInverses": 24,
+        "constantFieldKDivisions": 79,
+        "constantFieldPairReturns": 20,
+        "exactBPolynomialProducts": 2524,
+        "exactBivariateProducts": 28711,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 9,
+        "multiplicityDAGReturns": 1,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 8,
+        "originalDZeroComponents": 1,
+        "paidDenominatorReturns": 14,
+        "physicalDefinitionReturns": 43,
+        "productDAGReturns": 1,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      },
+      "truePaidUnit": {
+        "degrees": [
+          2,
+          3,
+          1
+        ],
+        "sha256": "4f5b131a572749f6e323f56dfe71de9c3e67d45bb66a02c1e59dd7ab95a43c1b",
+        "terms": 1,
+        "totalDegree": 6
+      },
+      "wholeOriginalDenominatorReturn": true
+    },
+    {
+      "actualBaseIdentityExpandedAndChecked": true,
+      "allActualOriginalDenominatorsReturned": true,
+      "allOriginalMultiplicitiesReturned": true,
+      "allTwelveOriginalLabelsRetained": true,
+      "componentOriginalDPositiveExponent": 0,
+      "componentTruePaidUnit": {
+        "degrees": [
+          2,
+          3,
+          1
+        ],
+        "sha256": "4f5b131a572749f6e323f56dfe71de9c3e67d45bb66a02c1e59dd7ab95a43c1b",
+        "terms": 1,
+        "totalDegree": 6
+      },
+      "cumulativeAccountedProduct": {
+        "degrees": [
+          11,
+          0,
+          0
+        ],
+        "sha256": "459388a7f17e51139273c2d15722b5f06483647caefe0634a4a1a7c06a47833b",
+        "terms": 12,
+        "totalDegree": 11
+      },
+      "cumulativeOriginalDPositiveExponent": 15,
+      "dagIdentityCount": 4,
+      "dagNodeCount": 210,
+      "expandedThickOrGlobalMultipliersComputed": false,
+      "factor": {
+        "degree": 6,
+        "sha256": "f73cfc8b555e85d627a22f64cc857e7a2e7c5edbfbd22644dbdab9f5eefc9999",
+        "terms": 7
+      },
+      "fieldIndex": 2,
+      "fullOrdinaryFinitePolynomialDAG": true,
+      "originalDZeroNotExcluded": true,
+      "originalMultiplicity": 1,
+      "seconds": 0.7036082190000172,
+      "stage": "WHOLE_CONSTANT_FIELD_ORIGINAL_MULTIPLICITY_AND_GLUE_DAG_RETURNED",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 11155,
+        "constantFieldInverses": 24,
+        "constantFieldKDivisions": 79,
+        "constantFieldPairReturns": 20,
+        "exactBPolynomialProducts": 2524,
+        "exactBivariateProducts": 28711,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 9,
+        "multiplicityDAGReturns": 2,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 8,
+        "originalDZeroComponents": 1,
+        "paidDenominatorReturns": 14,
+        "physicalDefinitionReturns": 43,
+        "productDAGReturns": 2,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "allEightOriginalNormalizedDenominatorsCount": 8,
+      "allEightOriginalNormalizedDenominatorsProfileSha256": "a9e0d0d654cbce322e780aac8a36ae4f8397895d99fe941721b85f2888683322",
+      "allEightProjectionsCount": 8,
+      "allEightProjectionsProfileSha256": "ed4fd9bcba5d0cf843050deaf113790277fc1ba32a28395e8141c8707e569fe1",
+      "allTwelveActualDenominatorsCount": 12,
+      "allTwelveActualDenominatorsProfileSha256": "fe8791b33900cebc471981f43fb05776ae2206de17e804b540386499a40bcf0b",
+      "allTwelveActualNumeratorsCount": 12,
+      "allTwelveActualNumeratorsProfileSha256": "4b04f2b973c51a2a5ab20d4f49582aac556611c07b35ca6e38f63912fe6edf21",
+      "embeddingSelected": false,
+      "factor": {
+        "degree": 6,
+        "sha256": "5b6e0bae8da40e01c41ebe12dec28c1a02f67807ade3284fb4980872eabd5497",
+        "terms": 7
+      },
+      "fieldIndex": 3,
+      "originalMultiplicity": 4,
+      "paidProjectedSupport": {
+        "kDegree": 1,
+        "maxReducedBDegree": 3,
+        "nonzeroCoefficients": 1,
+        "sha256": "0df3b701011b399cdae38a42d626ed1ab9d9e4a650a08a20a1fedd87e93d7b5e"
+      },
+      "seconds": 0.7195853580000175,
+      "stage": "WHOLE_CONSTANT_FIELD_ALL_ORIGINALS_READY",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 11381,
+        "constantFieldInverses": 24,
+        "constantFieldKDivisions": 79,
+        "constantFieldPairReturns": 20,
+        "exactBPolynomialProducts": 2524,
+        "exactBivariateProducts": 28711,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 9,
+        "multiplicityDAGReturns": 2,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 8,
+        "originalDZeroComponents": 1,
+        "paidDenominatorReturns": 14,
+        "physicalDefinitionReturns": 43,
+        "productDAGReturns": 2,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      },
+      "wholeRationalConstantField": true
+    },
+    {
+      "factorDividesOriginalC8": true,
+      "fieldIndex": 3,
+      "newHeadDInverted": false,
+      "noConstantFieldSkipped": true,
+      "originalDHead": {
+        "kDegree": 1,
+        "maxReducedBDegree": 3,
+        "nonzeroCoefficients": 2,
+        "sha256": "fe2dcf68919586abfce2c58807e85d91ad4a9c05d721387a9b141d56143557d5"
+      },
+      "seconds": 0.7197504670000114,
+      "stage": "WHOLE_CONSTANT_FIELD_ORIGINAL_D_GEOMETRY",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 11381,
+        "constantFieldInverses": 24,
+        "constantFieldKDivisions": 79,
+        "constantFieldPairReturns": 20,
+        "exactBPolynomialProducts": 2525,
+        "exactBivariateProducts": 28711,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 9,
+        "multiplicityDAGReturns": 2,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 8,
+        "originalDZeroComponents": 1,
+        "paidDenominatorReturns": 14,
+        "physicalDefinitionReturns": 43,
+        "productDAGReturns": 2,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "appendedIndex": 0,
+      "appendedName": "L0",
+      "fieldIndex": 3,
+      "gcd": {
+        "kDegree": 6,
+        "maxReducedBDegree": 5,
+        "nonzeroCoefficients": 7,
+        "sha256": "2081701a4277450617e63c0ee5f8aa07e025d3ca93b6a174dd3ce41fd57d4968"
+      },
+      "processedIndices": [
+        0
+      ],
+      "seconds": 0.7209345050000024,
+      "stage": "WHOLE_CONSTANT_FIELD_FIXED_EIGHT_SOURCE_STAGE",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 11575,
+        "constantFieldInverses": 25,
+        "constantFieldKDivisions": 80,
+        "constantFieldPairReturns": 21,
+        "exactBPolynomialProducts": 2525,
+        "exactBivariateProducts": 28711,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 9,
+        "multiplicityDAGReturns": 2,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 8,
+        "originalDZeroComponents": 1,
+        "paidDenominatorReturns": 14,
+        "physicalDefinitionReturns": 43,
+        "productDAGReturns": 2,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "appendedIndex": 1,
+      "appendedName": "Le",
+      "fieldIndex": 3,
+      "gcd": {
+        "kDegree": 2,
+        "maxReducedBDegree": 5,
+        "nonzeroCoefficients": 3,
+        "sha256": "a2cb2a2de3393d7825c790d1f67d360a6986f5f9b5c82756660af31855178719"
+      },
+      "processedIndices": [
+        0,
+        1
+      ],
+      "seconds": 0.725420258000014,
+      "stage": "WHOLE_CONSTANT_FIELD_FIXED_EIGHT_SOURCE_STAGE",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 12162,
+        "constantFieldInverses": 28,
+        "constantFieldKDivisions": 83,
+        "constantFieldPairReturns": 22,
+        "exactBPolynomialProducts": 2525,
+        "exactBivariateProducts": 28711,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 9,
+        "multiplicityDAGReturns": 2,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 8,
+        "originalDZeroComponents": 1,
+        "paidDenominatorReturns": 14,
+        "physicalDefinitionReturns": 43,
+        "productDAGReturns": 2,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "appendedIndex": 2,
+      "appendedName": "LD",
+      "fieldIndex": 3,
+      "gcd": {
+        "kDegree": 2,
+        "maxReducedBDegree": 5,
+        "nonzeroCoefficients": 3,
+        "sha256": "a2cb2a2de3393d7825c790d1f67d360a6986f5f9b5c82756660af31855178719"
+      },
+      "processedIndices": [
+        0,
+        1,
+        2
+      ],
+      "seconds": 0.7270559220000052,
+      "stage": "WHOLE_CONSTANT_FIELD_FIXED_EIGHT_SOURCE_STAGE",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 12493,
+        "constantFieldInverses": 29,
+        "constantFieldKDivisions": 85,
+        "constantFieldPairReturns": 23,
+        "exactBPolynomialProducts": 2525,
+        "exactBivariateProducts": 28711,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 9,
+        "multiplicityDAGReturns": 2,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 8,
+        "originalDZeroComponents": 1,
+        "paidDenominatorReturns": 14,
+        "physicalDefinitionReturns": 43,
+        "productDAGReturns": 2,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "appendedIndex": 3,
+      "appendedName": "H_constant",
+      "fieldIndex": 3,
+      "gcd": {
+        "kDegree": 2,
+        "maxReducedBDegree": 5,
+        "nonzeroCoefficients": 3,
+        "sha256": "a2cb2a2de3393d7825c790d1f67d360a6986f5f9b5c82756660af31855178719"
+      },
+      "processedIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "seconds": 0.7291936969999995,
+      "stage": "WHOLE_CONSTANT_FIELD_FIXED_EIGHT_SOURCE_STAGE",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 12944,
+        "constantFieldInverses": 29,
+        "constantFieldKDivisions": 87,
+        "constantFieldPairReturns": 24,
+        "exactBPolynomialProducts": 2525,
+        "exactBivariateProducts": 28711,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 9,
+        "multiplicityDAGReturns": 2,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 8,
+        "originalDZeroComponents": 1,
+        "paidDenominatorReturns": 14,
+        "physicalDefinitionReturns": 43,
+        "productDAGReturns": 2,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "appendedIndex": 4,
+      "appendedName": "H_x_minus_two_H_e",
+      "fieldIndex": 3,
+      "gcd": {
+        "kDegree": 2,
+        "maxReducedBDegree": 5,
+        "nonzeroCoefficients": 3,
+        "sha256": "a2cb2a2de3393d7825c790d1f67d360a6986f5f9b5c82756660af31855178719"
+      },
+      "processedIndices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "seconds": 0.731164978999999,
+      "stage": "WHOLE_CONSTANT_FIELD_FIXED_EIGHT_SOURCE_STAGE",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 13362,
+        "constantFieldInverses": 29,
+        "constantFieldKDivisions": 89,
+        "constantFieldPairReturns": 25,
+        "exactBPolynomialProducts": 2525,
+        "exactBivariateProducts": 28711,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 9,
+        "multiplicityDAGReturns": 2,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 8,
+        "originalDZeroComponents": 1,
+        "paidDenominatorReturns": 14,
+        "physicalDefinitionReturns": 43,
+        "productDAGReturns": 2,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "appendedIndex": 5,
+      "appendedName": "C_constant_minus_w_H_e",
+      "fieldIndex": 3,
+      "gcd": {
+        "kDegree": 2,
+        "maxReducedBDegree": 5,
+        "nonzeroCoefficients": 3,
+        "sha256": "a2cb2a2de3393d7825c790d1f67d360a6986f5f9b5c82756660af31855178719"
+      },
+      "processedIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "seconds": 0.7333704499999953,
+      "stage": "WHOLE_CONSTANT_FIELD_FIXED_EIGHT_SOURCE_STAGE",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 13838,
+        "constantFieldInverses": 29,
+        "constantFieldKDivisions": 91,
+        "constantFieldPairReturns": 26,
+        "exactBPolynomialProducts": 2525,
+        "exactBivariateProducts": 28711,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 9,
+        "multiplicityDAGReturns": 2,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 8,
+        "originalDZeroComponents": 1,
+        "paidDenominatorReturns": 14,
+        "physicalDefinitionReturns": 43,
+        "productDAGReturns": 2,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "appendedIndex": 6,
+      "appendedName": "C_x_minus_four_H_e",
+      "fieldIndex": 3,
+      "gcd": {
+        "kDegree": 2,
+        "maxReducedBDegree": 5,
+        "nonzeroCoefficients": 3,
+        "sha256": "a2cb2a2de3393d7825c790d1f67d360a6986f5f9b5c82756660af31855178719"
+      },
+      "processedIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "seconds": 0.7353406610000093,
+      "stage": "WHOLE_CONSTANT_FIELD_FIXED_EIGHT_SOURCE_STAGE",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 14256,
+        "constantFieldInverses": 29,
+        "constantFieldKDivisions": 93,
+        "constantFieldPairReturns": 27,
+        "exactBPolynomialProducts": 2525,
+        "exactBivariateProducts": 28711,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 9,
+        "multiplicityDAGReturns": 2,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 8,
+        "originalDZeroComponents": 1,
+        "paidDenominatorReturns": 14,
+        "physicalDefinitionReturns": 43,
+        "productDAGReturns": 2,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "appendedIndex": 7,
+      "appendedName": "C_e_minus_kplus2_H_e",
+      "fieldIndex": 3,
+      "gcd": {
+        "kDegree": 2,
+        "maxReducedBDegree": 5,
+        "nonzeroCoefficients": 3,
+        "sha256": "a2cb2a2de3393d7825c790d1f67d360a6986f5f9b5c82756660af31855178719"
+      },
+      "processedIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "seconds": 0.7372702259999926,
+      "stage": "WHOLE_CONSTANT_FIELD_FIXED_EIGHT_SOURCE_STAGE",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 14674,
+        "constantFieldInverses": 29,
+        "constantFieldKDivisions": 95,
+        "constantFieldPairReturns": 28,
+        "exactBPolynomialProducts": 2525,
+        "exactBivariateProducts": 28711,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 9,
+        "multiplicityDAGReturns": 2,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 8,
+        "originalDZeroComponents": 1,
+        "paidDenominatorReturns": 14,
+        "physicalDefinitionReturns": 43,
+        "productDAGReturns": 2,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "actualOrdinaryTarget": {
+        "degrees": [
+          14,
+          5,
+          1
+        ],
+        "sha256": "8259e34ebf6f741e055ce17dce0828fdd490099ce4e1bc8a69204df83a512343",
+        "terms": 30,
+        "totalDegree": 20
+      },
+      "actualPaidClearingUnit": {
+        "degrees": [
+          2,
+          1,
+          1
+        ],
+        "sha256": "9adeac102949356e590f28f137b918ee37ce3c2ea6074a0519787ecdaa5368ca",
+        "terms": 1,
+        "totalDegree": 4
+      },
+      "actualTwelveSourceMultipliersCount": 12,
+      "actualTwelveSourceMultipliersProfileSha256": "a7355569e92e36750a93fe2bbb1e037179be63aad3facf5069c599ab8e2166b3",
+      "eightProjectedMultipliersCount": 8,
+      "eightProjectedMultipliersProfileSha256": "7ffc5275afa839c7b1d58ebf27dcb1101f10fbf1ce7ab5491c35aa5b079b19d2",
+      "factor": {
+        "degree": 6,
+        "sha256": "5b6e0bae8da40e01c41ebe12dec28c1a02f67807ade3284fb4980872eabd5497",
+        "terms": 7
+      },
+      "fieldIndex": 3,
+      "genericGcd": {
+        "kDegree": 2,
+        "maxReducedBDegree": 5,
+        "nonzeroCoefficients": 3,
+        "sha256": "a2cb2a2de3393d7825c790d1f67d360a6986f5f9b5c82756660af31855178719"
+      },
+      "newHeadDInverted": false,
+      "ordinaryTwelveNumeratorMultipliersCount": 12,
+      "ordinaryTwelveNumeratorMultipliersProfileSha256": "1a3bfea7ae978b4a31f35c61cc3ed7ba5e8f730b001443e8518c7d9dc6156b75",
+      "originalDPositiveExponent": 2,
+      "originalModulusCofactor": {
+        "degrees": [
+          15,
+          10,
+          1
+        ],
+        "sha256": "f7b846792a563fc0c337c5ecf98b3df24e9048b3a7cafa6a99f6ee13b3c4ff31",
+        "terms": 91,
+        "totalDegree": 26
+      },
+      "originalMultiplicity": 4,
+      "paidSupportExponent": 2,
+      "processedIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "projectedModulusCofactor": {
+        "degrees": [
+          13,
+          9,
+          0
+        ],
+        "sha256": "6e2040aa5501d7de7e8815d1b2fd7bd4128ad8105747c64e29e5b137c2b28553",
+        "terms": 91,
+        "totalDegree": 22
+      },
+      "seconds": 0.7546935029999986,
+      "sourceStatus": "ALL_EIGHT_SOURCES_ORIGINAL_D_POWER_RETURNED",
+      "stage": "WHOLE_CONSTANT_FIELD_ORDINARY_TWELVE_RETURN",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 15179,
+        "constantFieldInverses": 33,
+        "constantFieldKDivisions": 105,
+        "constantFieldPairReturns": 28,
+        "exactBPolynomialProducts": 2525,
+        "exactBivariateProducts": 28862,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 12,
+        "multiplicityDAGReturns": 2,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 10,
+        "originalDZeroComponents": 1,
+        "paidDenominatorReturns": 16,
+        "physicalDefinitionReturns": 45,
+        "productDAGReturns": 2,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      },
+      "truePaidUnit": {
+        "degrees": [
+          8,
+          3,
+          1
+        ],
+        "sha256": "b21dcf99269cc7874d311802fe2bde68432a1c9d4ea85e336c83680f505656ff",
+        "terms": 3,
+        "totalDegree": 12
+      },
+      "wholeOriginalDenominatorReturn": true
+    },
+    {
+      "actualBaseIdentityExpandedAndChecked": true,
+      "allActualOriginalDenominatorsReturned": true,
+      "allOriginalMultiplicitiesReturned": true,
+      "allTwelveOriginalLabelsRetained": true,
+      "componentOriginalDPositiveExponent": 8,
+      "componentTruePaidUnit": {
+        "degrees": [
+          8,
+          3,
+          1
+        ],
+        "sha256": "b21dcf99269cc7874d311802fe2bde68432a1c9d4ea85e336c83680f505656ff",
+        "terms": 3,
+        "totalDegree": 12
+      },
+      "cumulativeAccountedProduct": {
+        "degrees": [
+          35,
+          0,
+          0
+        ],
+        "sha256": "0c0ccacee595ef67908916cc252c1193d9b603821cca5e9af61a7b22eed6871f",
+        "terms": 36,
+        "totalDegree": 35
+      },
+      "cumulativeOriginalDPositiveExponent": 23,
+      "dagIdentityCount": 6,
+      "dagNodeCount": 310,
+      "expandedThickOrGlobalMultipliersComputed": false,
+      "factor": {
+        "degree": 6,
+        "sha256": "5b6e0bae8da40e01c41ebe12dec28c1a02f67807ade3284fb4980872eabd5497",
+        "terms": 7
+      },
+      "fieldIndex": 3,
+      "fullOrdinaryFinitePolynomialDAG": true,
+      "originalDZeroNotExcluded": true,
+      "originalMultiplicity": 4,
+      "seconds": 0.7551554279999948,
+      "stage": "WHOLE_CONSTANT_FIELD_ORIGINAL_MULTIPLICITY_AND_GLUE_DAG_RETURNED",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 15179,
+        "constantFieldInverses": 33,
+        "constantFieldKDivisions": 105,
+        "constantFieldPairReturns": 28,
+        "exactBPolynomialProducts": 2525,
+        "exactBivariateProducts": 28862,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 12,
+        "multiplicityDAGReturns": 3,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 10,
+        "originalDZeroComponents": 2,
+        "paidDenominatorReturns": 16,
+        "physicalDefinitionReturns": 45,
+        "productDAGReturns": 3,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      }
+    },
+    {
+      "actualTwelveSourceTagCount": 12,
+      "allQQFactorsAccountedFor": true,
+      "allWholeConstantFieldsProcessed": true,
+      "alternateTargetCount": 0,
+      "components": [
+        {
+          "closed": false,
+          "factor": {
+            "degree": 1,
+            "sha256": "ed4e45b6117666491b9256d0f3e2eed66c490d5c308a15a1c5589b1eccd3a7bb",
+            "terms": 2
+          },
+          "factorDividesOriginalC8": true,
+          "index": 0,
+          "multiplicity": 5,
+          "originalDPositiveExponent": 15,
+          "resolvedModuloOriginalDZero": true
+        },
+        {
+          "closed": false,
+          "factor": {
+            "degree": 1,
+            "sha256": "39632892fff31f7a7d94bb1731ac044d7d3dff4811b320555231d0d6973bf91e",
+            "terms": 2
+          },
+          "index": 1,
+          "multiplicity": 3,
+          "resolvedModuloOriginalDZero": false
+        },
+        {
+          "closed": true,
+          "factor": {
+            "degree": 6,
+            "sha256": "f73cfc8b555e85d627a22f64cc857e7a2e7c5edbfbd22644dbdab9f5eefc9999",
+            "terms": 7
+          },
+          "factorDividesOriginalC8": false,
+          "index": 2,
+          "multiplicity": 1,
+          "originalDPositiveExponent": 0,
+          "resolvedModuloOriginalDZero": true
+        },
+        {
+          "closed": false,
+          "factor": {
+            "degree": 6,
+            "sha256": "5b6e0bae8da40e01c41ebe12dec28c1a02f67807ade3284fb4980872eabd5497",
+            "terms": 7
+          },
+          "factorDividesOriginalC8": true,
+          "index": 3,
+          "multiplicity": 4,
+          "originalDPositiveExponent": 8,
+          "resolvedModuloOriginalDZero": true
+        }
+      ],
+      "dagIdentityCount": 7,
+      "dagNodeCount": 384,
+      "dagStructureAndLeafProfilesSha256": "e97e855ab6aa03f51a6e216b260247a0351d3b5bbdf5602a1398348e73290f56",
+      "excludedEntireNZeroFace": false,
+      "excludedNamedLambdaMinusMuFace": false,
+      "expandedThickOrGlobalMultipliersComputed": false,
+      "factorCount": 4,
+      "factorsAccountedForOnlyModuloDZero": {
+        "degrees": [
+          29,
+          0,
+          0
+        ],
+        "sha256": "f37fc755487d0eaf94d1701eed7ee4186d02ced76c17baec764003be4f6434cf",
+        "terms": 30,
+        "totalDegree": 29
+      },
+      "fullOriginalMultiplicityAndGlobalOrdinaryDAG": true,
+      "literalTargetFactors": "OLD_UNIT*OPEN_PRODUCT*PRODUCT(true_paid_unit_i^multiplicity_i)*D^E",
+      "newHeadDInverted": false,
+      "oldPaidUnit": {
+        "degrees": [
+          10,
+          3,
+          1
+        ],
+        "sha256": "b9ac3cdb578cd9693c4261d2ee80683b7b3b6cbef89d4d68d91d6e8f871d3521",
+        "terms": 5,
+        "totalDegree": 14
+      },
+      "ordinaryISPCompleted": false,
+      "ordinaryTwelveNumeratorTagCount": 12,
+      "originalDHead": {
+        "degrees": [
+          3,
+          1,
+          0
+        ],
+        "sha256": "3b44c18fc463febb4d2911b964ba0a3e2b7304461b8d602b57675b38ba1616a8",
+        "terms": 7,
+        "totalDegree": 4
+      },
+      "originalDPositiveExponent": 23,
+      "remainingOriginalMultiplicityBCover": {
+        "degrees": [
+          3,
+          0,
+          0
+        ],
+        "sha256": "e47f357485098ec4c1ad40c836558ef0d84e2b1ad875ac6019defbfa45215e03",
+        "terms": 4,
+        "totalDegree": 3
+      },
+      "seconds": 0.8179855129999964,
+      "selectedComplexRoots": false,
+      "stage": "FINAL",
+      "statistics": {
+        "actualAlgebraInverseReturns": 0,
+        "constantFieldBDivisions": 15179,
+        "constantFieldInverses": 33,
+        "constantFieldKDivisions": 105,
+        "constantFieldPairReturns": 28,
+        "exactBPolynomialProducts": 2525,
+        "exactBivariateProducts": 28862,
+        "factorBackProducts": 1,
+        "modulusOrdinaryReturns": 12,
+        "multiplicityDAGReturns": 3,
+        "ordinaryOriginalReturns": 11,
+        "ordinaryProjectionTransportReturns": 10,
+        "originalDZeroComponents": 2,
+        "paidDenominatorReturns": 16,
+        "physicalDefinitionReturns": 45,
+        "productDAGReturns": 4,
+        "supportDivisions": 0,
+        "taggedEuclideanDivisions": 6,
+        "taggedPairReturns": 2
+      },
+      "status": "ORIGINAL_D_POWER_AND_REMAINING_FULL_MULTIPLICITY_B_FIELDS",
+      "wholeAEqualsDZeroFiberRetained": true,
+      "wholeOriginalDenominatorReturn": true
+    }
+  ]
+}
