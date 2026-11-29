@@ -1,5 +1,7 @@
 # 结论索引
 
+- **[R1315](results/R1315-original-three-isogeny-Frobenius-correction-full-fourth-row-and-modular-slope.md)**：原真三次同源及Frobenius差；第四Cartier行全部修正为4δ²K₄+16ve，模参数H′(4)确定单位，原J(4)/K₄非零仍待。
+
 - **全部异常素数的惯性符号与二挠判别式界（已证明）**：[R1318](results/R1318-original-all-primes-inertia-sign-and-two-division-discriminant.md)：所有p>37均有K的奇分歧⊆二挠符号域k的奇分歧；外惯性g²=−1在T₂模4强迫换位。k二次非Q(i)、K⊄k(i)时R1312/14/17的整j二次、全j近二次及分母数量界全推广。k=Q或Q(i)仅余K=Q(i)、p11mod12，保R21三次差特征；不移植旧Gaussian补支或ℓ|D的2p加强。
 
 - **原四次范数、结果式与任意j的近二次判别式界（已证明）**：[R1317](results/R1317-original-quartic-norm-resultant-and-near-quadratic-discriminant.md)：p≡1(3)、K⊄k(i)全部j有效D≫p²/(logp)⁴；R40另补K=Q(i)，仍保k=K/实镜像。原mod16理想直线给不可约四次范数F、真负一素余因子H、固定24插值与非零结果式；本原多项式区间lcm统一指数下界付全部变化域，不是仅密度。

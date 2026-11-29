@@ -8,11 +8,11 @@
 
 **公开两README已读提交：ae098bc5ac5046b998647bd20c733b7161716b42**（2026-11-29T05:26:01.451086+00:00；公开Actions真实git pull --rebase，两README差异为空，run46229107384/job141240686560）。每次pull立刻检查差异，至少每小时；下次不晚于06:26:01Z。
 
-远端额外规则比对：75a259250ca3598674ec816be35b82e9195d70ed（2026-11-29 05:31:22 UTC；两README/本课题差异为空，非CLI pull）。
+远端额外规则比对：39116f2d4949becccf2308686ab54f871625450d（2026-11-29 05:42:33 UTC；两README/本课题差异为空，非CLI pull）。
 
 本地CLI自03:51Z不可用，04:45:20Z小时pull受阻已记；既有只读serre-terminal-rule-sync现已恢复真实终端pull，非API替称。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-all-primes-inertia-sign.md)、[最新open前态](open-archive-2026-11-29-before-all-primes-inertia-sign.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-original-three-isogeny.md)、[最新open前态](open-archive-2026-11-29-before-original-three-isogeny.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -30,13 +30,15 @@ R1003/R1128保full N_ns；整j、变化K、小惯性仍开。R1131–81全部原
 
 ## O1：原两jet及真实p进位
 
-R1234–1308原双零、全carry/Padé、Dixon整谱与相邻字符已付，完整接口沿R1305/1308及归档。WZ τ1/2无末shift、τ3超时、τ4未试；不重跑。
+原双零、全carry/Padé、Dixon整谱、相邻字符及WZ已付边界沿open/归档，不重跑。
 
 [R1305](results/R1305-original-all-order-Fourier-Pade-Dixon-defect-and-first-coefficient.md)：d=ord₀H_p=ord₀q_N=ord₀r_N≤⌊N/2⌋、a=−δ/Γ与全首项尺度已付；原双零即d≥2亦恰H_N²(a)=H_N³(a)=0，尚未排。[R1308](results/R1308-original-full-Fourier-character-block-and-Dixon-spectral-Gram.md)的完整相对源块给M=Qdiag(a^(3j)(3j+1)!)Qᵗ且中心对称，首主子式全单位不推出中行头两项非零。全部原函数及邻谱边界沿原文/归档。
 
 [R1309](results/R1309-original-reverse-Fourier-block-Toeplitz-cosquare-and-Pfaffian-gates.md)：原反向块准确给MD_b⁻¹M=c₀JT⁻¹；Toeplitz pencil全简单谱6i+5、ker(T−Tᵗ)=kMe_N。原e/K₄双零恰首两指定主Pfaffian同零，v₁=5q_N(0)/6−a³q_N′(0)及共同尺度已核；未从整谱简单推出缺列非零。
 
 [R1313](results/R1313-original-three-marked-Dixon-primitive-skew-symbol-and-six-full-Cartier-rows.md)：同一B=βy^A C给三标记S₃、完整斜W/H及原q_N每级尺度。d≥2恰六个实际权的r=0..7全部Cartier输出为零；首非零r=3d+2六行共有[Y(1−Y)]^d和准确单位c，余线性因子/相对Frob沿表。实际V两端各d零，未假S₃不变；d≤1仍待。
+
+[R1315](results/R1315-original-three-isogeny-Frobenius-correction-full-fourth-row-and-modular-slope.md)：原genus4给真三次同源E₄→E及Ψ=δbφ+χ(Y₄/x)^p，χ²=u₀^p、χ³=4；全部四次修正精确合为δ⁴b^(5−p)J(4)=4δ²K₄+16ve。E(4)=q_N(0)、H(4)=0、H′(4)=binom(m,2k)/12；e=0时E″(4)为单位，J(4)=8q_N′(0)/3仍未排零。模参数斜率不代原K₄。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 

@@ -143,3 +143,11 @@
 - 实际终端恢复：请求提交38760dd3fdd0f6f61fdec417dee67683963e8a50触发既有只读工作流，run46229107384/job141240686560成功。blob:none、shallow=true部分clone后，真实git pull --rebase origin main从04cbba631快进至ae098bc5ac5046b998647bd20c733b7161716b42，完成2026-11-29T05:26:01.451086+00:00。根已读完整job日志和两README精确空diff；root SHA256 539f1ea02feb8a63c5aa734ed560ab6ecbf3ff7f570212e46788413bb072f444，topic SHA256 6ce1403bd2d2587bb9cca70bd0095a1264b1167fe2c4b62f0652ae671e6277a5。已读提交据此更新；旧小时期限受阻记录保留，下次真实pull≤06:26:01Z。未上传artifact、未用PAT，API发布与真实终端pull分别记录。
 - 上一请求维护首次安全快进，唯一父4901d9e3ec0f28a43e8ec3d5177b34ca8496de85（2026-11-29 05:25:21 UTC），两README/本课题差异空。此前R1317已推77cc49af305cccf60e7589cd9b07c5ac350c7c50、父d20d930f0f8d722d9b893a09545216bbaacbf395，首次成功。
 - 本push规则：本次R1318 API第1次安全快进；真实main 75a259250ca3598674ec816be35b82e9195d70ed（2026-11-29 05:31:22 UTC），对父38760dd3fdd0f6f61fdec417dee67683963e8a50比两README/本课题差异为空。唯一父、expected_sha及force=false；拒绝即读新head比较重建。API非pull；最近真实终端pull为05:26:01Z，回执见上。主目标OPEN。
+
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1315 原三次同源及完整第四Cartier行
+
+- 根回读R1061原S_N=−1与β₄全式、R1137原d₀单位列；核genus4两个椭圆商、E₄→E真degree3和不变微分尺度。Ψ−δbφ的p根用三个真实极点及奇角色锁唯一线，首项定χ且χ²=u₀^p、χ³=4，保全部相位。原β₀/β₁/β₃/β₄与ι运输给全部相对Cartier；逐项核目标b^p、s^p、v^p=−v，四次展开中1/t′项真消，余16ve准确，不删Frobenius修正。
+- 模参数H(4)=0由原z商的完整次数和µ₆角色给出；H′(4)的三个角色分离后，原D(F_Q U²/V)分部准确返回d₀，标量化简为binom(m,2k)/12。核E(4)=q_N(0)、e=0时J(4)=8q_N′(0)/3；E″(4)单位是模参数斜率，未偷换原K₄。全文纸核未执行数学程序。候选e587d79c1dbc8586493837c032b8eba402e9f21e仅标题去空格；H/open前态逐字归档，open仅压缩已付接口，未撤未付门。
+- 上一条R1318安全快进e15db2bc5638c3d701f4296fd0004b603bd93150，唯一父75a259250ca3598674ec816be35b82e9195d70ed（2026-11-29 05:31:22 UTC），两README/本课题差异空，首次成功。05:40:48Z本地exec仍无环境；最近真实终端pull为05:26:01Z、下次≤06:26:01Z。
+- 本push规则：本次R1315 API第2次安全快进；真实main 39116f2d4949becccf2308686ab54f871625450d（2026-11-29 05:42:33 UTC），对父efe0b6c44014b2f8db9b31773d4756da1684e1c6比两README/本课题差异为空。唯一父、expected_sha及force=false；拒绝即读新head比较重建。API非pull；最近真实终端pull为05:26:01Z，主目标OPEN。
