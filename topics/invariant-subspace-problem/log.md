@@ -437,3 +437,9 @@
 - 完整九源checkpoint未返，不能宣称NP/Theta回mean/gcd/终端完成；保原source/input失败身份，workflow success不是数学成功。
 - root修正过严自设流程：按持续完成任务与根规12原则，仅修这个一字节实现错误，下一调用明确数学第2次，不冒称首次或parse-only，不改原目标/算法/预算；其它数学失败冻尾保。
 - 18:35:20.528859 runner真实pull读eee9f04f，两README未变已记H；继续修复完成原计算及全D-star/四邻新原条件。
+
+2026-11-30 02:49 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 3796仅修3793源码中的EDRaw改EDraw一个大小写字符；source8bb37de2/21999B/fa6b018c，其余字节与原源相同，无数学预跑。
+- 第1次0.114584s运行期NameError真实保；新input/driver明确数学attempt2，源内历史first/version文案不改变计数，内部retries0不代表总调用0。
+- 全部原定义、3mean/5NP/Theta、付款支持/固定目标/算法和120s/1GiB/外135预算不变；这是实现修复续行，不是独立验证重跑，旧数学冻尾不重开。
+- 终端18:45恢复，真实部分重克隆/pull查两README并原生push；专用corrective workflow/request触发第2次，课题外workflow在此登记，结果未预报。

@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **已登记／完整仿射源码一字符修复与数学第2次调用** — [2026-11-29-r150-affine-D-whole-quadratic-nine-original-casefix-8542-input.md](notes/2026-11-29-r150-affine-D-whole-quadratic-nine-original-casefix-8542-input.md)：仅EDRaw改EDraw，21999B源fa6b018c，原失败及第一次实际调用完整保留。第二次继续相同九原来源、算法、目标、120秒/1GiB预算，外层明确attempt2，尚无结果。
+
 - **执行记录／完整仿射第1次的运行期大小写错误与明确修错续行** — [2026-11-29-whole-affine-first-name-error-and-explicit-repair-8542.md](notes/2026-11-29-whole-affine-first-name-error-and-explicit-repair-8542.md)：0.114583746s/1，stdout0，line477 EDRaw未定义；数学已经开始，不记parse-only。原失败保留，仅修大小写，后续明确第2次，尚无全九源或排空结论。
 
 - **已证明／唯一2+2半权内部和与混合共同零面的原trace二次** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-balanced-internal-sum-mixed-zero-original-trace-quadratic.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-balanced-internal-sum-mixed-zero-original-trace-quadratic.md)：两块内边真unit后只进入Ax+By=S=0；全四mean经旧Delta恢复P=−hkZ/Q=kZ/R=hZ，不反h/k。完整N/P及全循环trace给3ABZ²−16(Ax)²的原节点来源和Z显示逆，厚度保；不排空条件商，零程序。
