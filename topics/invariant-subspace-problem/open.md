@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-entire-Hmix-source-2845-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-all-parameter-Schur-root-2850-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -129,7 +129,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 [同W首位域与正定来源能量](results/R271-appendix-same-w-first-block-domain-and-positive-schur-source-energy.md)已给Sh∈H iff整个偶块在H，准确费用Γ(u)=sup|〈Ju,JHz〉|²/||Kz||²；原N/Y正则化列的全物理范数不能隐藏该费。W仅付g0∈closure RanK*，续同u的Γ有限性及原1/16输出逆权，不换任意闭包来源。
 
 
-原Haar旧逆/平滑/移根强图零、强1/2/纯核3/4、Poisson/混合逆/预选δ保。b7eb付m≤(3−ε)q全δ，f0f1付e≥2^(d+4)任意m，77055最低叶双圆/长T/真实βT与全尾付M/e≥4·8^q；未排Schur有界列仅m/q→3且e<2^(d+4)，准确有限门保原篇。新[原算子近收缩多项式比较](results/R267-appendix-actual-operator-polynomial-contractivity-and-sub-two-thirds-degree-schur-normalization.md)：真实截断误差先从系数A_g吸收，中间占据窗口L的条件数logκ=O(Llogq/q+L³/q²)，完整phase向量付全单位圆。D=o(q^(2/3))给sup盘|g|≤(1+o(1))||g(F)||，无预设系数界；实际近收缩且保Ω可除c→1成Schur，d低零仍o√q，既有四根范围继承。任意高次、不同平方来源及一般闭根继续，普通ISP未完成。
+原Haar旧逆/平滑/移根强图零、强1/2/纯核3/4、Poisson/混合逆与所有旧准确费用保。新[两个实际标量头全接合](results/R267-appendix-two-actual-scalar-heads-and-all-parameter-all-phase-schur-root-obstruction.md)：指定正F+单奇项的整个Schur根方案已闭，任意m/v/δ≤1/2/单位相位，所有g(F)Ω→Ω均||g(F)YΩ||→∞。k=m+d+3+ceil log16((q+2)^2)：大ω短头到T=2^(k+1)−M−1与全原f准确同系数，真βT亏≤320Vk、列增ωT/8+40Vk，最后仍付完整J尾；小ω同时控制t/e与wm/e，全部高叶门的m消去，Qt/Whi≤1601·2^(−3q+11d+17+3ell)。复相位按绝对系数/Catalan/完整word与根盘逐项支付。原算子多项式D=o(q^(2/3))近收缩保Ω可除c→1成Schur，故也全参数发散。转不同平方结构/多独立复项/非同F分母/任意高次与真实闭根，普通ISP未完成。
 
 
 [闭平方根的实际gauge分母](results/R12-appendix-regularized-gauge-square-root-actual-flat-denominator.md)已给明确P=RQ与Y，完整C自伴性把PT有界返回PH入原域；奇幂根的R/Q本身也须平坦。继续支付同一未知根的实际GR=RT+Q接口及全C自伴域。R143只有原二阶乘子的该接口，不能把头像反根直接识别为它，也不能把一般平坦源变成分母。

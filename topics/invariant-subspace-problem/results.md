@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [两个实际标量头接合：全参数、全相位 Schur 根阻碍](results/R267-appendix-two-actual-scalar-heads-and-all-parameter-all-phase-schur-root-obstruction.md)：任意移动 m、奇 v、δ 及单位相位均付同一原根列发散；并合已刊范数比较扩展到实际近收缩、次数 o(q^(2/3)) 的多项式。
+
 - [第一 NV 因子的真 C63 必要覆盖与规范长度 504](results/R150-appendix-unit211-W-b0-f-zero-first-NV-factor-C63-original-cover-and-504-parameter-length.md)：唯一实际全六原 C102、前五整域及四重层已付；63 次域未返全冻，不宣称整图为空。
 
 - [原算子近收缩多项式的标量 Schur 归一化](results/R267-appendix-actual-operator-polynomial-contractivity-and-sub-two-thirds-degree-schur-normalization.md)：真实 carry 与对称占据窗口给次数 o(q^(2/3)) 的一致盘范数比较，扩展已证原根阻尼输入。

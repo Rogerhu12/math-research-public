@@ -255,39 +255,47 @@ d=o(\sqrt q),\qquad\mathcal M(h_q)=o(\sqrt q).
 $$
 注意 D 是总次数，d 是低零点数；二者不能混同。
 
-## 7. 同一原平方根来源的直接推论
+## 7. 同一个原平方根来源的全参数推论
 
-采用已刊的原来源
+[两个实际标量头的完整接合](R267-appendix-two-actual-scalar-heads-and-all-parameter-all-phase-schur-root-obstruction.md)
+现已对这个原来源证明全部参数、全部单位相位和所有同列 Schur 函数的列发散。
+具体地，固定原 C，允许
 $$
-0<\delta\le1/2,\quad v=2r+1<2^m,\quad
-Y=C^{r+1}
-\left(\frac{\delta}{\beta_v}
- +(1-\delta)C^{-v}F\right)^{1/2}.
+m_q\ge1,\quad v_q=2r_q+1<2^{m_q},\quad
+0<\delta_q\le1/2,\quad |\zeta_q|=1
 $$
-对满足 (14) 的多项式，
+任意移动，并令
 $$
-g_q(F_q)Y_q\Omega=c_q\,h_q(F_q)Y_q\Omega.
+Y_q=C^{r_q+1}
+\left(\frac{\delta_q\zeta_q}{\beta_{v_q}}
+ +(1-\delta_q)C^{-v_q}F_q\right)^{1/2}.
 $$
-所以任何已完整证明适用于所有同列 Schur 函数的原列发散范围，
-原封不动适用于这些原算子上近收缩的多项式。
-截至本稿，具体包括：
-
-- [预选统一极小常数族](R267-appendix-prior-universal-small-constant-selection-against-all-schur-dampings.md)：任意 m，预先固定 $\log(1/\delta)=2^m16^{m_0+m}q^4$；
-- [真实高叶全拆分范围](R267-appendix-actual-scalar-high-leaf-transport-and-all-rate-complex-schur-root-columns.md)：固定 $\epsilon>0$，$m\le(3-\epsilon)q$，全部 $\delta$ 速率；
-- [模次数精确系数范围](R267-appendix-exact-second-root-order-coefficient-and-unrestricted-head-schur-range.md)：$2^m-v\ge2^{d+4}$，m 无上界，全部 $\delta$ 速率；
-- [最低叶双圆长截断范围](R267-appendix-lowest-leaf-two-circle-long-truncation-and-near-odd-root-column-cost.md)：$2^m/(2^m-v)\ge4\cdot8^q$，全部 $\delta$ 速率。
-
-在每个相应范围内，
+根在非零常数处取任一解析芽。对满足 (14) 的原算子近收缩多项式，
+(15) 给同一个 Schur 函数 h_q；它保全部原参数和相位，而且
+$$
+g_q(F_q)Y_q\Omega=c_qh_q(F_q)Y_q\Omega.
+$$
+由引用定理及 c_q→1，得到
 $$
 \boxed{\|g_q(F_q)Y_q\Omega\|\longrightarrow\infty.} \tag{16}
 $$
-若同时 $\delta_q\to0$，原平方逼近和 (15) 给
+这里总次数仍仅要求 D_q=o(q^{2/3})。不再限制 m_q/q、最低奇次距离、
+δ_q 的速度或复相位；证明没有给 g_q 预设圆盘最大模。
+
+若再有 δ_q→0，记
+$$
+Z_q=(1-\delta_q)F_q+\delta_q\zeta_q C^{v_q}/\beta_{v_q}.
+$$
+则 ||Z_q||≤1、Z_q→I 强*。原 F_q→I 强*，且 h_q(F_q) 是收缩、
+与循环算子 C 交换并保持 Ω，所以 h_q(F_q)→I 强*。
+因此
 $$
 (g_q(F_q)Y_q)^2
-=c_q^2\,C\,h_q(F_q)^2Z_q\longrightarrow C
-\quad\text{强星},
+=c_q^2C\,h_q(F_q)^2Z_q\longrightarrow C
+\quad\text{强*},
 $$
-且其范数至多为 $c_q^2\|C\|$，所以仍是同一个原平方来源。
+范数至多为 c_q²||C||。平方收敛与 (16) 同时成立。
 
-本稿扩大了允许的阻尼输入；没有把有限次数窗口当作一般交换子的表示，
-没有处理任意高次数或任意有界非 Schur 阻尼，也未完成普通 ISP。
+本稿扩大了允许的阻尼输入；没有把有限次数窗口当作一般交换子的表示。
+任意高次数、不是同一 F_q 函数的有界阻尼、不同平方因子及任意闭稳定根
+均未在这里处理，普通 ISP 未完成。
