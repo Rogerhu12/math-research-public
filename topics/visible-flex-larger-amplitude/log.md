@@ -283,3 +283,9 @@ Root逐值核115原stage00的29306B公开必要结论（Git322a84fb...）及原1
 Root核官方job及7894B完整原note：source1a7d6bfeae9949f7ceeca2f9b27dfa9aa1463ca6，run46253818970/1/job141317828016，launcher PID2909与真science PID2933均exit0；三原family分别记录`x` must be strictly increasing sequence.，未产18阶段/9独立固定/207末相/21整网。完整10科学原冻结、参数、request/manifest、科学534B整身份与双README真实读记录均保。静读修复真实正速积分前缀，不能排序散点改变实体，重用原完整预算，不缩探针。另root先前失败publisher46253588548/job141317101888的有界官方日志14875B/SHA61c811cc...已核：10:42:00.075773Z真实pull至2315279429e5e7e62992135f6dff41463b6218c9后因batch缺root_pull_ledger.text而拒绝写入；修复后46253760270/job141317641607在10:44:54Z成功，八条独立正常CLI提交已逐文件核89绑定，非科学失败。
 
 本条公共Actions真实CLI pull于2026-11-29T10:50:21.012997+00:00至beef7cedbcfa77935b64916ba93a08054ca4a1df后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 delivery-format35 — Astra-larger-e4e2a2bf-20261126
+
+35份历史交付/源角色/依赖索引仅去JSON字符串外ASCII空白，原数值拼写、所有字段/转义/词序及历史完整源参身份逐字保；真正参数、参数binding、请求、科学源、科学报告和被拒36原报告均不动。原/新每件完整Git、SHA256、字节见notes/2026-11-29-lossless-historical-delivery-format-35.json。gross节省133643B，审计13995B，净119648B。已对固定main2dfb4a14547601fff92d532d496816c02aeb27b2的全部1796 workflow完整on事件核匹配，35路径不触任一main科学任务；无更改触发规则。
+
+本条公共Actions真实CLI pull于2026-11-29T11:02:11.384017+00:00至8b80e9eb0dc52c4bef061c79febd6cf052635b01后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
