@@ -1,0 +1,160 @@
+{
+  "source": "GitHub Actions 46293277778, original native 141441458291, head bd851f27d634874641509d6b2f77e171cb39005c",
+  "phase": "Complete finite native solver input",
+  "newton_iterations": 0,
+  "bvp_accepted": false,
+  "chart_sha256": "dc85dda524e03896b4afa552bd1f859b73cf96f88033565ff910e227034f2f93",
+  "physical_port_sha256": "55d3f070e91c0a4e3f61969a105c77f3a76b2c2941cde3f9671ce0b0090e4fa2",
+  "actual_port_cut": {
+    "radius": 0.3,
+    "backgroundSlope": 0.08000000000000027,
+    "backgroundSecond": -1.866666666666673,
+    "E": 1.0064,
+    "Ep": -0.2986666666666687
+  },
+  "source_sha256": {
+    "geometry_f9f458c8_third_resonant_seed.py": "00b6d08b395c176d19e3ea7d41cc550eb9872cff65b65be0f21aa9232852279a",
+    "resume_f9f458c8_slow36_leaves.py": "fc399e1fb8e337cf2f2183caa4027b9b7e313a29d480efd93367b5b6ab34eb32",
+    "resume_f9f458c8_slow36_resonance.py": "e9e8d4426c808a407f9596163e25dcb41f3bea9f8b630d601a1ab87ee73a617f"
+  },
+  "physical_design": {
+    "physical_G": 0.001,
+    "actual_delta": 0.07491260904091242,
+    "design_base_delta": 0.0645,
+    "additive_delta": 0.010412609040912416,
+    "native_q_scale": 0.012,
+    "native_warp_q": 0.012,
+    "physical_coefficients": [
+      0.0010000001058528202,
+      5.751330518260559e-8,
+      -1.0585282018103295e-10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "native_input_415": {
+    "nodes": 415,
+    "raw_sha256": "4060b922736c64c3e7da1ab5f243149806a8809515ad3d707d5600fceb00bcb4",
+    "full": {
+      "cells": 414,
+      "domain_failed_cells": [],
+      "all_evaluated": true,
+      "worst_evaluated": {
+        "cell": 126,
+        "rms": 0.000056489894125692066,
+        "collocation_max": 3.8552998052909814e-8
+      },
+      "full_rms_max": 0.000056489894125692066
+    }
+  },
+  "native_input_542": {
+    "nodes": 542,
+    "raw_sha256": "aa8afd056f9c8549bfc048419cc7fccea3fe62fe5b4249c9b53cb61e86d73aa4",
+    "full": {
+      "cells": 541,
+      "domain_failed_cells": [],
+      "all_evaluated": true,
+      "worst_evaluated": {
+        "cell": 44,
+        "rms": 1.8429540833609862e-7,
+        "collocation_max": 9.907985204309598e-11
+      },
+      "full_rms_max": 1.8429540833609862e-7
+    },
+    "weighted_inlet": 0,
+    "weighted_terminal": 6.279440403677999e-12,
+    "physical_terminal": 1.2558880807356e-13,
+    "minimum_sampled_frenet": {
+      "boundary": {
+        "minimum_returned_margin": 0.006356330920845612,
+        "s": 1.594756772104315,
+        "angle_index": 128,
+        "angular_nodes": 768
+      },
+      "node": {
+        "minimum_returned_margin": 0.004049216223129979,
+        "s": 1.2304752542900894,
+        "angle_index": 128,
+        "angular_nodes": 768
+      },
+      "midpoint": {
+        "minimum_returned_margin": 0.004049194941283071,
+        "s": 1.2296348910172719,
+        "angle_index": 384,
+        "angular_nodes": 768
+      },
+      "right_gauss": {
+        "minimum_returned_margin": 0.0040492088656867474,
+        "s": 1.230184977465739,
+        "angle_index": 384,
+        "angular_nodes": 768
+      },
+      "left_gauss": {
+        "minimum_returned_margin": 0.004049192324875856,
+        "s": 1.229085032870079,
+        "angle_index": 128,
+        "angular_nodes": 768
+      }
+    }
+  },
+  "radial_refinement": {
+    "target": 1.85e-7,
+    "depth_limit": 5,
+    "initial_nodes": 415,
+    "final_nodes": 542,
+    "refined_original_cells": 45,
+    "levels": [
+      {
+        "depth": 0,
+        "tested": 414,
+        "maximum": 0.000056489894125714834,
+        "split": 45
+      },
+      {
+        "depth": 1,
+        "tested": 90,
+        "maximum": 0.00001768668518012984,
+        "split": 37
+      },
+      {
+        "depth": 2,
+        "tested": 74,
+        "maximum": 0.0000029055284024247352,
+        "split": 33
+      },
+      {
+        "depth": 3,
+        "tested": 66,
+        "maximum": 4.1630455627176644e-7,
+        "split": 12
+      },
+      {
+        "depth": 4,
+        "tested": 24,
+        "maximum": 5.5601918489499504e-8,
+        "split": 0
+      }
+    ],
+    "final_max_rms": 1.8429540833387502e-7,
+    "remaining_above_target": 0
+  }
+}

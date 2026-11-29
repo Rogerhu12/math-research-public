@@ -1,0 +1,29 @@
+{
+  "source_run_id": 46293277778,
+  "source_job_id": 141441783304,
+  "source_head": "bd851f27d634874641509d6b2f77e171cb39005c",
+  "precision": "The artifact index contains rounded gate readings and exact run/raw SHA-256. Each small archived acceptance.json contains the full-precision original solver return and every physical control.",
+  "accepted": [
+    {
+      "name": "held10-G001-a0-G0.00100000000-d0.0749126085-r1.832e-7-b1.506e-19-e8.980e-10-M24-n542-46293277778-1-rund8f7cffef348c2104560358b6d5ea5062ea193402055f331e69ab098d8f4ae26-raw3499e8f302b9bd0d485b27da7ab6d193a72d4540b801109224dd8b2d476aee0b",
+      "id": 15322782418,
+      "zip_bytes": 7748,
+      "digest": "sha256:b76452a7902ca546d843dce3491a8b8678661b197645a13a3e4ea0d451b7d7af",
+      "created_at": "2026-11-29T18:08:58Z"
+    },
+    {
+      "name": "held10-G001-a1-G0.00140000000-d0.0749126217-r1.997e-7-b6.832e-17-e1.257e-9-M24-n559-46293277778-1-runcdf3b52e6c552a70d5c87bbab442aed1560a63cce370988665dd40e4815fce16-raw74b2ddc85206e9d70f45a289a8714b0dc309ae31c209968bf0139137cf9f1f49",
+      "id": 15322294327,
+      "zip_bytes": 7771,
+      "digest": "sha256:cdbefba0199296d3a4c19008cf1e80348799be311f5a2ecdd4e896e922995f02",
+      "created_at": "2026-11-29T18:10:38Z"
+    },
+    {
+      "name": "held10-G001-a2-G0.00194000000-d0.0749126467-r1.984e-7-b2.109e-19-e1.742e-9-M24-n578-46293277778-1-run4a65447062a4ebce5c1aaa958871e75d5e63a9c28da1087a2834d56eec44cdb7-raw47cc9ee684ec66346586f67572979f38ef60ac95a2389e8b1e94021478909565",
+      "id": 15322879150,
+      "zip_bytes": 7754,
+      "digest": "sha256:6d5bfd225dc086a3d43a09d8581cae4506b733f28c1798ff53457ae287351a43",
+      "created_at": "2026-11-29T18:13:44Z"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+name: Read accepted G001 native scalar returns
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/held10-slow36-read-g001.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-held-10pct/
+      - name: Read current repository and topic rules
+        run: |
+          git pull --rebase origin main
+          git rev-parse HEAD
+          test "$(git rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+          test "$(git rev-parse HEAD:"$TOPIC"/README.md)" = 35d9acd0fe2eb3c1d411383c804ee23dc8b44266
+          git ls-tree HEAD -- README.md "$TOPIC/README.md"
+      - name: Obtain only the completed native scalar artifacts from the running solve
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 46293277778
+          pattern: held10-G001-a*
+          merge-multiple: false
+          path: ${{ runner.temp }}/held10-G001-read
+      - name: Read stored native return and all physical controls
+        run: |
+          python -u "$TOPIC/scripts/resume_f9f458c8_g001_read.py" "$RUNNER_TEMP/held10-G001-read" "$RUNNER_TEMP/g001-accepted-stages.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: held10-G001-native-scalar-report-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/g001-accepted-stages.json
+          retention-days: 3
+          if-no-files-found: error
