@@ -12,7 +12,7 @@
 
 ## 实际同步和工作区
 
-- 最新实际pull --rebase：公开00:35:53 UTC/main 43e6811541923f1b8ee08910c4b58cbe4687be28（2026-11-29），私库00:32:10 UTC/main 60157539f03e6a03aabedbf3fcc2b980016edca6（2026-11-29）。
+- 最新实际pull --rebase：公开00:40:27 UTC/main d870d1fa7d0a5eb5065f29207c036f6bf55d3b4c（2026-11-29），私库00:38:12 UTC/main 68693166bd03a1c5f6786e943fa60241910857d6（2026-11-29）。
 - 四README blobs依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；真实diff均空，QUEUE认领保持。
 两库blob:none/depth1/sparse；public检出本题和.github/workflows，private检出README/QUEUE/本题README。两.git指工作区rank2-{public,private}-git-metadata-20261128-persistent；packs勿删。磁盘中断/恢复/API备用与真实pull区别见[记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)及log；API不是pull。只清过本会话恢复检出的逐SHA相同副本，独有文件及所有git元数据保留。index.version4只压索引；写文件先临时写全再原子替换。
 
@@ -34,8 +34,8 @@ strict余秩s−1，s=2+t、fullSha无限的t为正偶数；fullSha有限⇔stri
 
 ## 原Prym与负二分支：R1076
 
-[§§1–7](results/R1076-original-shadow-prym-torsion-and-local-readers.md)：原两轴三杯=同一原shadow；循环Prym的m挠Frob平移保原Artin/厚点，new/old正交使读者唯一。临界AS尾严格S^p−S=U^e，全正属饱和迫紧型，但P_special→尾乘积次数p^(g−1)须保。
-§5同一好p：原AJ_p非零⇔正密度惰性r的同一原非零p初级shadow，保v_p(r+1)=a、cZ和两CM线。§6原B/F的诱导极化与真Miller值给原ν虚拟单位，正负轴分别由U₂/U_(p−2)固定数目rec读取；临界尾χ与AJχ²/χ⁻¹无共同野商。§7镜像δ^c=ε/δ给联合核维hδ、像维1；全Hilbert互反迫其恰为一条坐标轴。原数是否落核、与原Robert的非零比例和跨p非零尚未付。
+[§§1–8](results/R1076-original-shadow-prym-torsion-and-local-readers.md)：原两轴三杯=同一原shadow；循环Prym的m挠Frob平移保原Artin/厚点，new/old正交使读者唯一。临界AS尾严格S^p−S=U^e，全正属饱和迫紧型，但P_special→尾乘积次数p^(g−1)须保。
+§5同一好p：原AJ_p非零⇔正密度惰性r的同一原非零p初级shadow，保v_p(r+1)=a、cZ和两CM线。§6原B/F的诱导极化与真Miller值给原ν虚拟单位，正负轴分别由U₂/U_(p−2)固定数目rec读取；临界尾χ与AJχ²/χ⁻¹无共同野商。§7镜像δ^c=ε/δ给联合核维hδ、像维1；全Hilbert互反迫其恰为一条坐标轴。§8在真正全射线F_n及原L_n间取Norm，构造同一103–ν_j Soulé类；其首层严格为|G|/(103²−103)倍原eδu₁的Kummer像，外系数共轭方向已核。原数是否落核、几何/Robert非零比例和跨p非零尚未付。
 后续原103 Soulé/类群指数/整BK对数、真正全层Fourier及无周期高阶行列式已在root逐条复核，继续按同编号发布；有限层非零和高精度必要条件本身不证明原Qp极限非零。
 
 ## 固定有限族及其它已关闭门

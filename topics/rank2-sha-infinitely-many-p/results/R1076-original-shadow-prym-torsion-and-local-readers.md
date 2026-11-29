@@ -257,3 +257,49 @@ $F_*v$ 是 $F_*(Ne)$ 的原 Kummer Frobenius 坐标。$\ker\pi^*$ 是此循环�
 后一个等价于 \(a_{cw}=0\)，两个条件不能同时成立。联合像已是一维，遂必恰为两坐标轴之一。也就是说，对同一个 p 与 j，所有原角色虚拟单位在同一 K 的 p 位同时局部平凡，在其共轭位产生完整的一维目标。
 
 对于固定的原几何 Z，若其 p-adic AJ 已知位于通常 Bloch–Kato 有限子群，则在其 Tate 指数 −1 的位置原特征零有限局部类为零；惯性非平凡还排除整格的局部 p 挠，故 mod p 也为零。若联合轴选中此负位置，原几何数的两处局部化都必为零；若选中正位置，原数仍须证明在联合核外。原 Robert 数若独立证明属于这同一行，则它和原几何数的局部读数必落在这一条同轴线上。这里仍没有指定哪一侧、原 Robert 数的局部饱和性或原几何数自身非零的证明。
+
+## 8. 原103 Robert系统在原负二行的全域Soulé类与整约化
+
+取 R806 的 \(\nu_j=\eta_j\psi_0^{-1}\bar\psi_0^2\)，其中 \(\mathfrak f=(34\delta_K)\)、\(\delta_K^2=-3\)。\(H=H_{34}\) 是有限角色的核域，\(E_0:y^2=x^3+1\)；\(T_j=\mathcal O(1)\nu_{j,p}^{-1}\) 正是 \(V_j\) 的原整格。\(\mathcal O\) 是固定系数域在指定分裂 p 的整数环，删去固定有限坏集。以下使用 R1067 §100 原选择的规范逆值；不由尚待证明的某个局部对数定义全域类。
+
+设 \(F_n=K(\mathfrak f p^n)\) 为全射线域，\(L_n=H(E_0[p^n])\)。H 包含于 conductor 34 的射线域，\(E_0\) 的完整 Hecke 角色 conductor 除 \(\mathfrak f\)，故 CM reciprocity 给 \(L_n\subset F_n\)。对规范 pair \((\mathbb C/\mathfrak f p^n,1)\) 取
+\[
+   U_n={}_{(103)}\theta(1)^{-1},\qquad
+   u_n=N_{F_n/L_n}U_n .
+\]
+这是 R1067 §100 同一 Robert 函数、同一辅助理想与同一逆号。\(\mathfrak f p^n\) 含至少两个不同素因子，故 U_n 及 u_n 是全局单位。对 \(n\ge1\)，从 \(p^{n+1}\) 到 \(p^n\) 没有增加新素因子；真 Robert 分布关系对每个已在 conductor 的素理想给无 Euler 因子的下降，合用 p 的两处分裂素得 \(N_{F_{n+1}/F_n}U_{n+1}=U_n\)。塔的传递性逐式给
+\[
+ N_{L_{n+1}/L_n}u_{n+1}
+ =N_{F_{n+1}/L_n}U_{n+1}
+ =N_{F_n/L_n}U_n=u_n.
+\]
+这里没有把 L_n 与 F_n 当成相同的域。\(103-1=102\) 被 \(34\delta_K\) 整除，故原有限环类角色 \(\eta_j((103))=1\)，且 E0 的真实 \(\psi_0((103))=\bar\psi_0((103))=103\)。因此同一行的准确平滑因子为
+\[
+        b=\mathrm N(103)-\nu_j((103))=103^2-103.
+\]
+在 \(p>211\) 为单位。这重合于原 E17 线的**平滑数**，没有把两个 Tate 表示相认。
+
+对所有 n 选 \(\nu_{j,p}^{-1}\) 的相容整基 \(t_n\bmod p^n\)。它在 \(G_{L_n}\) 上模 \(p^n\) 平凡，因为 \(\eta_j\) 已在 H 平凡，两份 CM 线均由 \(E_0[p^n]\) 决定。用真实 Kummer 边界定义
+\[
+ z_{j,n}=b^{-1}\operatorname{cor}_{L_n/K}
+               (\partial_{p^n}u_n\otimes t_n)
+          \in H^1(K,T_j/p^nT_j).
+\]
+模 \(p^n\) 降一层时，\(t_{n+1}\) 的像是 \(G_{L_n}\)-固定的 \(t_n\)，遂可把它提出较小 corestriction；Kummer 与上式 norm 相容，得到 \(z_{j,n+1}\bmod p^n=z_{j,n}\)。有限各层不变量满足 Mittag–Leffler，故确得 \(z_j\in H^1(K,T_j)\)；p 外固定好处其类不分歧。此构造本身不支付 Katz 局部插值或选择某个非零 syntomic 标量。
+
+现在只取 n=1，记 \(L=L_1,G=\operatorname{Gal}(L/K),\delta=\bar\nu_j\)。\(|G|\) 素于 p。限制核心限制给
+\[
+ \operatorname{res}_{L/K}(z_{j,1})
+   = b^{-1}\sum_{g\in G}\partial_p(gu_1)\otimes\delta(g)^{-1}t_1
+   = \frac{|G|}{b}\,\partial_p(e_\delta u_1)\otimes t_1,	\quad
+ e_\delta=|G|^{-1}\sum_{g\in G}\delta(g)^{-1}g .
+\]
+必要时以上单位作原剩余系数域张量，乘法写按 Kummer 模记号理解。该公式连同正常数的 p-可逆性，说明其精确局部非零等价于**这个指定原 Robert 单位**的 \(\delta\)-投影局部非零。它与§6的原几何 \(C_{j,p}\) 处在同一 \(\mathcal V_L^\delta\)，故两者联合 p 局部化严格落在§7反射定理的同一单轴。原 \(C_{j,p}\) 仍可为虚拟单位；不能由该同轴断言两者均非零、具有固定的非零比例，或取代原 E17 的 \(\varepsilon_{17}\) 与 \(T_{E17}^{-1}(1)\) 整行。
+
+### 8.1. 复共轭和 Hilbert 符号的复核
+
+为免把几何作用与 p-adic 系数共轭混淆，先固定一份 \(\kappa\supset\mathbb F_p\) 和一份模 p 几何单位群，再把 \(a=\sum_i [u_i]\otimes b_i\) 送往 \(a^c=\sum_i[cu_i]\otimes b_i\)。在**同一** κ 中有 \(g(a^c)=\delta(c^{-1}gc)a^c\)，因为 \(c^2=1\)。\(\eta_j\) 为原 anticyclotomic 环类角色，所以该系数是 \(\delta^c(g)=(\epsilon/\delta)(g)\)，没有对任一系数 \(b_i\) 或 \(\eta_j\) 的取值再施 κ 的自同构。取一个原始 \(\zeta_p\in L\)，写 \((x,y)_w=\zeta_p^{H_w(x,y)}\)，最后才将 \(H_w\) 对 \(b_i\) 作 κ 双线性延拓。局部 Hilbert 自然性给
+\[
+ H_{cw}(cx,cy)=-H_w(x,y)
+\]
+因为几何 \(c\zeta_p=\zeta_p^{-1}\)；Hilbert 的交替性给 \(H_{cw}(a^c,a)=-H_{cw}(a,a^c)\)。两式取 \(x=a,y=a^c\) 即得 \(H_{cw}(a,a^c)=H_w(a,a^c)\)。对 \(g\in G\)，左侧的几何系数为 \(\delta(g)\delta^c(g)=\epsilon(g)\)，右侧的目标 µp 也恰乘 \(\epsilon(g)\)，故同一 G 轨道内各 w 值一样。固定坏 ℓ 上则由前稿对每个 ℓ 先取一个固定潜在良好域的 Frobenius、除去其非单位有限集合使 \(\delta|_{D_\ell}\ne1\)，证明几何合成的估值模 p 为零；Robert 数本身为全局单位。该检查对原全部有限标签逐项可作固定有限并集。

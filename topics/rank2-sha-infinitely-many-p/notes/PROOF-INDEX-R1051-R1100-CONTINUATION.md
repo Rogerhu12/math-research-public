@@ -489,3 +489,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1067 §134：原δ参考的真横向Hilbert商及混合有限坐标
 
 原十二标记秩零单位与§78全算子严格同一；完整双项Hilbert卷积给秩一真Λ₂商，原一次/混合有限坐标与PT的singular坐标分别保留，未得跨p非零 [同编号全文](../results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)。
+
+### R1076 §8：指定103 Robert系统的原负二整Soulé类
+
+从真正F_n到L_n的范数及完整103²−103因子构造原ν_j整Soulé类；模p限制精确为|G|/b乘原eδu₁，而非从假设非零局部对数定义全域类 [同编号全文](../results/R1076-original-shadow-prym-torsion-and-local-readers.md)。
