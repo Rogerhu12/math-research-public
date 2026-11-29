@@ -37,3 +37,5 @@
 ## R878：真实空间单位经线与独立全guide半径
 
 [完整证明](R878-all-unit-spatial-meridians-and-the-global-normal-tube-of-a-shallow-closed-guide.md)：对原R875实际β=.04完整角/相，真实三维cap切向随射线变化仍由一个严格单调标量根闭全部原长经线，真g_vv=1、全cap二jet/原刚端/period、共同中央竖切段及横曲率<2.65全付。余g_sv/g_ss与全II仍欠，R879排这份精确完整输入。另一个独立闭guide在β=0以全部真实normal坐标证整reach≥.37，再由C¹正常管紧致稳定给充分小正β的全相reach≥.36；未指定.04落在该邻域，不能把后者借给前述单经线场。
+
+- **Run93 原完整任务真实失败（2026-11-29）**：[终态与全文件身份](../notes/2026-11-29-run93-original-full-width-transport-terminal-and-returned-scope.json)。46228062696/1、141237465228、源914158ca、PID2727/exit1；00/01已各完成4训练相后遇角探针5/29维数错，02另有实际六端矩凸包−.00720927；03仅完整NPZ身份，NaN严格JSON使进程终止。0独立验证/冻结/末相/网，原18/三冻结17,33,65/207相21网完整责任记存。真实训练目标和大曲率独立保留，修复95/97另跑，不回填。
