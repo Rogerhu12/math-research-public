@@ -320,3 +320,7 @@ K=−15的两个父均权一，靶属周期由两固定二次扭的精确L/Ω=4�
 ### 2026-11-29 14:37:50 UTC — R295 §69
 
 保同一 Galois 等式、物理除点、全部有限 Fourier 分母和 Gauss 规范，原全野角色的乘子准确为 A_p^σ(q_ac χ(γ)^−1−1)。共同 C_p 独立层与角色，旧非零负一锚仅用来核 v(C_p)=0；未由逐角色赋值冒造统一标量。 [全文](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。单结论即推；备用API公开b111f1926ddd705b177d227192611e9c04705e19、私库1157d273b92b46fbd0437ec2aec4545d2e9a6f22，四README/QUEUE保持；实际pull仍待执行器恢复。
+
+### 2026-11-29 14:38:04 UTC — R295 §70
+
+真平滑 ζ 的 cyclic 迹及 primitive 差保所有 p 幂、tame 重标与完整 p+1 商。对所有野角色反演并按层归纳，得到原两曲 H_s 的同一 A_p^σ(q_ac L_γ−1) 卷积恒等；无须除任何可能为零的高层 period。 [全文](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。单结论即推；备用API公开a14a960cd51f1c1fa354416f304548be3d75a69c、私库769483c4f4341be790406ef52663c808c3b8e9d1，四README/QUEUE保持；实际pull仍待执行器恢复。

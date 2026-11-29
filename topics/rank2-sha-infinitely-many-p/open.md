@@ -249,3 +249,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R295 §69：同一原 Kato 全野角色与唯一单位乘子
 
 **已证明。** 保同一 Galois 等式、物理除点、全部有限 Fourier 分母和 Gauss 规范，原全野角色的乘子准确为 A_p^σ(q_ac χ(γ)^−1−1)。共同 C_p 独立层与角色，旧非零负一锚仅用来核 v(C_p)=0；未由逐角色赋值冒造统一标量。 [完整证明](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
+
+### R295 §70：完整 cyclic 迹与全层 Fourier 反演
+
+**已证明。** 真平滑 ζ 的 cyclic 迹及 primitive 差保所有 p 幂、tame 重标与完整 p+1 商。对所有野角色反演并按层归纳，得到原两曲 H_s 的同一 A_p^σ(q_ac L_γ−1) 卷积恒等；无须除任何可能为零的高层 period。 [完整证明](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
