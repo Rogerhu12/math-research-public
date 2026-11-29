@@ -1,0 +1,142 @@
+{
+ "schema": "five-terminal-supplement-replacements-v1",
+ "repository": "Rogerhu12/math-research-public",
+ "scope": "Replace the five path-matched supplemental notes only. The five principal receipts, scientific sources, scope, statuses, individual report and mesh hashes, and every original return are untouched.",
+ "old_bytes": 90781,
+ "new_bytes": 22559,
+ "recoverable_repository_bytes": 68222,
+ "pointer_convention": "Every unqualified /pointer in a replacement resolves in that row's pinned_principal_receipt JSON. JSON object keys containing / remain single keys (escape / as ~1 in a longer RFC6901 pointer). copy_from_pinned_receipt maps old logical fields directly. reconstruct_prior_tables gives the checked per-kind, metric, column and row reconstruction. previous_supplement additionally identifies the exact historical complete bytes.",
+ "replacements": [
+  {
+   "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-R810-run68-whole-natural-receipt-and-finite-results.json",
+   "expected_old": {
+    "bytes": 34309,
+    "sha256": "1c433e9de19486e72bd7ca1cf313e0afc6081897fb52dca8e4c4c39af0b86ce5",
+    "git": "87087a75fefe32e475bc153620db82e5ea9c3d05"
+   },
+   "replacement": {
+    "bytes": 4296,
+    "sha256": "6c66d431740502d620dfa79016c716f0bc9a255044a3893ff81cd4be3e689ae0",
+    "git": "ccf73b036bb53053a5fce27648785e57d0a09635"
+   },
+   "pinned_principal_receipt": {
+    "path": "topics/visible-flex-larger-amplitude/notes/run68-joint-periodic-quarters-46203673392-1.json",
+    "bytes": 81572,
+    "sha256": "760c10482b925404353415484d768e1d4420943d373f1e6a0bbe36b033bf4e18",
+    "git": "4a5a4e9a08c3ff84ca8eb8ab6909e95f5e886c01"
+   },
+   "principal_report_identities": "/scientific_documents/original_report_whole_identities",
+   "principal_mesh_identities": "/scientific_documents/actual_mesh_phase_bytes_sha256",
+   "replacement_exact_copy_table": "/copy_from_pinned_receipt",
+   "replacement_field_projection_table": "/reconstruct_prior_tables",
+   "principal_numerical_tables": [
+    "/scientific_documents/actual_level_scientific_conclusions"
+   ]
+  },
+  {
+   "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run70-original-cancelled-four-stress-spheres.json",
+   "expected_old": {
+    "bytes": 20541,
+    "sha256": "026b26b89d2db285f37a84516cc83aeb17eb6d053e5a4b325cdd81034937b140",
+    "git": "be44f51add94668e1ac469fc19a2a572966154c9"
+   },
+   "replacement": {
+    "bytes": 5153,
+    "sha256": "221b03a11c17fd7f9c2289f718f90d783dab2b1fdac185ff3b2403b1b9dadc40",
+    "git": "18a4dc4d9d3bb966ea3e4470d9126fb414c6e7f0"
+   },
+   "pinned_principal_receipt": {
+    "path": "topics/visible-flex-larger-amplitude/notes/run70-global-codazzi-stress-46205636636-1.json",
+    "bytes": 81238,
+    "sha256": "cae4f9b2368f84109c0a871b8e536b479529f153ea06917d7ddd10c4b555aaa1",
+    "git": "d4a3a83442de16a10e7289abf27d2aa7b7137803"
+   },
+   "principal_report_identities": "/scientific_documents/original_report_whole_identities",
+   "principal_mesh_identities": "/scientific_documents/actual_mesh_phase_bytes_sha256",
+   "replacement_exact_copy_table": "/copy_from_pinned_receipt",
+   "replacement_field_projection_table": "/reconstruct_prior_tables",
+   "principal_numerical_tables": [
+    "/scientific_documents/actual_level_scientific_conclusions",
+    "/scientific_documents/original_processes"
+   ]
+  },
+  {
+   "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run73-original-before-guide-interface-repair-terminal.json",
+   "expected_old": {
+    "bytes": 9021,
+    "sha256": "90b4f2c6c47c279fb06cc092be130429d60bcda5658c88fa0f04288eaaca859f",
+    "git": "bf57368960364edfb8bae94c333ae9f171eba140"
+   },
+   "replacement": {
+    "bytes": 4243,
+    "sha256": "a80e7771de1a5cf83c81b82309fe69cf9e93d7580f0ac157660a85aaafb7c9fd",
+    "git": "dd09d8703aa0f7424ebb011f7570db41339664c6"
+   },
+   "pinned_principal_receipt": {
+    "path": "topics/visible-flex-larger-amplitude/notes/run73-multiaxis-middle-true-cap-chords-46210785423-1.json",
+    "bytes": 98242,
+    "sha256": "9411e2da3d16d733ca90e101073f0715d0d418ff5be8ff0feb5373250dfde69c",
+    "git": "fb1923f55ca970ae15c8129e41622ce745293a63"
+   },
+   "principal_report_identities": "/scientific_documents/original_report_whole_identities",
+   "principal_mesh_identities": "/scientific_documents/actual_mesh_phase_bytes_sha256",
+   "replacement_exact_copy_table": "/copy_from_pinned_receipt",
+   "replacement_field_projection_table": "/reconstruct_prior_tables",
+   "principal_numerical_tables": [
+    "/scientific_documents/actual_level_scientific_conclusions"
+   ]
+  },
+  {
+   "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run73-corrected-four-family-cancellation-and-actual-coarse-returns.json",
+   "expected_old": {
+    "bytes": 19881,
+    "sha256": "b279d388ca728cbed2491bb5bfacc2509a833d44df12d237e9b355fce597682d",
+    "git": "e92ce74552af6b4bd0c1cb2f6487c2f5231a7b3b"
+   },
+   "replacement": {
+    "bytes": 4910,
+    "sha256": "6d3f1f65716c41b6d5346d025dc0d82ac074adbd4b59a786ec40ce0f0d85f7e3",
+    "git": "5e0b6aa6e51ec2bcf393b83c2f20191795792f77"
+   },
+   "pinned_principal_receipt": {
+    "path": "topics/visible-flex-larger-amplitude/notes/run73-multiaxis-middle-true-cap-chords-46212994496-1.json",
+    "bytes": 97150,
+    "sha256": "d152d6340737dafb4fcc7a02427ba48b83982888ea27993798619456b42b6a78",
+    "git": "d30b6b1c6bb9055dffd6efdf264f155ce9044fab"
+   },
+   "principal_report_identities": "/scientific_documents/original_report_whole_identities",
+   "principal_mesh_identities": "/scientific_documents/actual_mesh_phase_bytes_sha256",
+   "replacement_exact_copy_table": "/copy_from_pinned_receipt",
+   "replacement_field_projection_table": "/reconstruct_prior_tables",
+   "principal_numerical_tables": [
+    "/scientific_documents/actual_level_scientific_conclusions"
+   ]
+  },
+  {
+   "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run94-four-whole-shoulder-spheres-terminal.json",
+   "expected_old": {
+    "bytes": 7029,
+    "sha256": "d389e2ba489e6476543c43a69648a0332d1414b31a23ce5c1ec121750d66d29f",
+    "git": "124b31237c11af4131d82a90e13fa8878a61b979"
+   },
+   "replacement": {
+    "bytes": 3957,
+    "sha256": "cfc3c089d63d5954de340687e1ea724cfab2d08577e7f0cbaec0d0f999ebb4fb",
+    "git": "8e50f096d05bf570a16c947a27546ff24551f634"
+   },
+   "pinned_principal_receipt": {
+    "path": "topics/visible-flex-larger-amplitude/notes/run94-central-cylinder-free-disks-and-shoulders-46230662285-1.json",
+    "bytes": 40861,
+    "sha256": "f1fad48c3797aaf39beae9a1c2a9f0978991ea7c4bb50565fed89ac02342ac07",
+    "git": "b60b292b96cd3e9d0e026b82718c91278e04a56b"
+   },
+   "principal_report_identities": "/scientific_documents/original_report_whole_identities",
+   "principal_mesh_identities": "/scientific_documents/actual_mesh_phase_bytes_sha256",
+   "replacement_exact_copy_table": "/copy_from_pinned_receipt",
+   "replacement_field_projection_table": "/reconstruct_prior_tables",
+   "principal_numerical_tables": [
+    "/scientific_documents/finite_headlines_by_report_kind"
+   ]
+  }
+ ]
+}

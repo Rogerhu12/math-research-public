@@ -1,0 +1,23 @@
+{
+  "schema": "run73-original-pre-interface-fix-terminal-v1",
+  "run": "46210785423",
+  "attempt": "1",
+  "job": 141183793440,
+  "official_conclusion": "cancelled",
+  "completed_at": "2026-11-29T07:26:22Z",
+  "official_last_scientific_step": "in_progress",
+  "original_source": "084edac41e96896c4fb5451289bd3445dd54b514",
+  "initial_double_readme_commit": "40cbc2d864a6ed0778c8b2e3b48e68ada8838d4a",
+  "observation": {"path":"topics/visible-flex-larger-amplitude/notes/run73-multiaxis-middle-true-cap-chords-46210785423-1.json","bytes":98242,"sha256":"9411e2da3d16d733ca90e101073f0715d0d418ff5be8ff0feb5373250dfde69c","git_blob_sha":"fb1923f55ca970ae15c8129e41622ce745293a63","observed_utc":"2026-11-29T01:28:51Z"},
+  "command_identity_sha256": "83d992d3f746b5e806af8b13ae374ea3d85a58f73a3f23aa767dcd7568883487",
+  "python": "3.12.14 (main, Aug 13 2026, 02:45:55) [GCC 15.2.0]",
+  "source_roles": ["script","parameters","multiaxis","true_width","cap_chords","joint_multiaxis","solver_source","r815_prepared_parent_script","r815_prepared_parent_parameters","macro_center","rectifying_middle","shoulder_stress","physical_sewing","shoulder_joint_fit","r815_parent_solver_source","r813_parent_script","r813_parent_parameters","metric_frames","global_stress","gauss_weingarten","sewn_sphere","joint_fit","r813_parent_solver_source","annular_darboux","sewing","r810_original_joint_fit","full_annulus_diagnostics","prebent_guide","cap_fields","central_shooting","full_metric","material","geometry_mesh","broad_metric","r742","r740","readme_ball_constraints","true_four_shoulder_meridians"],
+  "parent_pid": 3118,
+  "original_supervisor_exit": null,
+  "published_scope": {"requested_reports":60,"retained_reports":10,"requested_meshes":60,"returned_mesh_identities":10,"prebent_phases_per_returned_level":13,"prebent_remaining_levels":[1,2],"later_worker_scientific_progress":null,"returned_terminal_stdout_identity":null},
+  "interpretation": "Both plain workers reported AttributeError and exited 1 before their first report. The retained source reads g.phi although the plain guide exposes its material axis through m/n. The original worker traceback is unavailable. Both prebent workers completed the first of three requested levels. Their stage-zero physical metrics, principal curvatures and two-direction ball intrusion already fail the target. Exit codes for both prebent workers remain unobserved. The two later numerical levels are unreturned in this exact source. The independently launched full-budget interface repair has its own source and attempt.",
+  "previous_supplement": {"bytes":9021,"sha256":"90b4f2c6c47c279fb06cc092be130429d60bcda5658c88fa0f04288eaaca859f","git":"bf57368960364edfb8bae94c333ae9f171eba140"},
+  "copy_from_pinned_receipt": {"request":"/request","actual_numeric_versions":"/actual_numeric_versions","workers":"/scientific_documents/original_processes","original_stage_report_identities":"/scientific_documents/original_report_whole_identities","actual_mesh_phase_bytes_sha256":"/scientific_documents/actual_mesh_phase_bytes_sha256"},
+  "reconstruct_prior_tables": {"selected_finite_measurements":{"pointer":"/scientific_documents/actual_level_scientific_conclusions","kind_metrics":{"center":["doubled_actual_max_abs_principal","doubled_actual_max_relative_gram","doubled_actual_min_relative_area"],"stress":["max_abs_total_minus_cap_H"],"transfer":["doubled_lower_max_absolute_gauss","doubled_lower_period_rotation","doubled_lower_period_translation","doubled_upper_max_absolute_gauss","doubled_upper_period_rotation","doubled_upper_period_translation"],"stage":["max_curvature","max_fixed_cap_witness_world_y_lower","max_gram","max_readme_ball_overlap","max_readme_intrinsic_chord_arc_deficit","max_tested_inverse_radius"]},"decode":"Include each available branch/kind-level.json of a listed kind. Copy the object at each selected metric key, preserving value, phase and finite_phase_count. * selects its entire report object."}},
+  "latest_registered_gram_and_absolute_curvature": {"columns":["maximum relative Gram","maximum absolute principal curvature"],"by_report":{"prebent-metric/stage-0.json":[2523.7365481016504,80789.12323330052],"prebent-tube/stage-0.json":[1951.9749458491583,187895.97462902847]}}
+}
