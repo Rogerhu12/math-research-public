@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：7e015abd62785d40e26c2e0c960648ba06c1d081**（2026-11-29T10:40:59Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：eac667da6e2c54d30e4364884e53455865cb1e8a**（2026-11-29T10:52:47Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 CLI正常；03:51Z中断/04:45:20Z逾期及06:58Z短断回执沿归档。08时满盘修复后运行环境重置清了临时objects；08:26Z新blob:none完整历史partial clone已复原本卷.git/objects，不再依赖临时卷。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-reciprocal-trace.md)、[最新open前态](open-archive-2026-11-29-before-reciprocal-trace.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-four-half-points.md)、[最新open前态](open-archive-2026-11-29-before-four-half-points.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -26,21 +26,15 @@ R1361/63原ψ_p(A)/c_p=带号Bp、全部位/号及整K_p已付；原CK_p=T_h(X³
 
 [R1366](results/R1366-original-three-isogeny-preimage-units-and-elliptic-second-digit.md)：原[√−3]三原像a_i³+3Aa_i²+4=0在同一固定H=Q(A_d[2])；各δ_i=ψ_p(a_i)/c_p逐位为p虚单位，∏δ_i=ψ_p(A)/c_p含全标量。固定饱和Std单位格锁唯一共同b，所有p位K_p(a_i)=−bQ_(p²)(u_i)，u_i=−a_i³/4。实际反标记给c=−9b；h(z)≠0迫c1及[p+1]G_d落p²形式群，L0亦迫后者；h0/L非零及椭圆Wieferich本身仍待。
 
+[R1368](results/R1368-original-four-half-points-and-half-logarithm-condition.md)：原四半点的固定D4域H₂单位秩3；每个δ_S逐坏位为p虚单位，三U_j真单位且饱和只容d₀/d₁₂两个标量。实际奇p倍法完整常数给(c_j−1)ℓ(U_j)=−8r_jτ_R，τ_P=2τ_R。若原[p+1]G不落p²形式群，则同一个p上须ℒ_m((A+ζ)/(A+1))=ℒ_m((A+ζ²)/(A+1))及R1366的h(z)=0；首式全去普通费马商/未知单位，其导数在允许输入为单位。单根不排四个指定A，普通与椭圆Wieferich剩支全保留。
+
 ## O1：原两jet及真实p进位
 
 原双零、全carry/Padé、Dixon整谱、相邻字符及WZ已付边界沿open/归档，不重跑。
 
 R1305/08/09/13/15/19、R1322/23/26的原全d、Pfaffian/Padé、移动分支与三二挠全Cartier/Green读数沿open/原文；保ψ/ψ⁴、zᵖ及相对尺度。整谱、相邻单位、参数斜率均不代原e/K₄，d≥2仍待排。
 
-R1330/33/34：临界理想与discG=cB、全Cramer常单位、原二阶Sturm及完整三极log已付；e0时kerB=k u、K₄为原uᵀAu的明确单位倍。原点B阶≤4及此配对非零仍待；全部尺度/残数沿原文与前态。
-
-R1339/41/44/45的原三挠Φ/W、完整第二Padé、全Gauss逆矩阵末两槽、实际固定盖和有限log极均已付，全部精确式/单位/尺度沿open及逐字前态。最高两槽与K₄仍待，不以边界单位补缺口。
-
-R1347/48/50/52的同一两卷积、完整第二primitive及κ₁Xᵖ、两半格Cauchy全互反和原H_j尺度沿open/原文/逐字前态。原低行及端点皆付，指定第四读数未付；不得删pth项或用邻槽替换。
-
-R1354原有界分解F₂ω₁=dH_b+aω₄+bη₁及gap单位已付，b=4se/(δκ_gap)、a−7b=−9(−27/4)^N/[4binom(m,N)]单位；原第四两项全部尺度沿open/原文。e0的迹消去见R1364，不删余非不变部分。
-
-R1356原Hermite全求积与准确伴随已付：e0时ℒ(xG)和ℒ(JF)单位；完整测试行沿原文，仍不代原ℒ(H)。
+R1330–59原临界理想/disc、uᵀAu、三挠盖、全Gauss逆、完整primitive/pth、半格Cauchy、Hermite伴随与Darboux两臂沿open/原文及本次逐字前态。e0给ℒ(xG)、ℒ(JF)、a−7b及真实端值单位；这些均不代原ℒ(H)/K₄，全部尺度和缺口保留。
 
 [R1365](results/R1365-original-weighted-trace-and-Hermite-terminal-prefix.md)：两真低槽准许F₁换成商椭圆规范D_E；Tr(XᵖF₂,⊥)=R³M₊、Tr(XᵖH⊥)=R⁵VL，完整Newton除p先求导再约化，最高s^m原pth项保留。原K₄=(3δ²/16)[s^(N−1)]B_E L；共振端l_(N−1)=(2/3)16^k binom(3k,k)单位。低行精确同W†前缀S_j，完整第四权为36V_(j+1)、和为12ℒ(H)；已知54ℒ(xG)用另一权，不代原非零。 R1358两Darboux因子、原ξ/η与真实整数臂双端沿open/原文。
 
@@ -52,7 +46,7 @@ R1359同一I_N、完整primitive/pth补与真三挠加法已付：A(−16)=−υ
 
 [R1367](results/R1367-original-reciprocal-trace-and-full-ramification-interpolation.md)：倒数探针给Tr(X^(−p)H⊥)=R³VL₋，degL₋=N−1且两端单位；三根迹零逆公式恢复整个原f。判别点V参数锁s^(2k)L≡24L₋ mod(s−108)^m，第一层M±更有mod(s−108)^(m+1)，全部Cauchy插值系数显式。真两微分源xH₊=u^(4k−1)−w^(4k−1)、xH₋=u^(2k)−w^(2k)，给完整乘积及互素；原B_E插值后指定系数非零仍待。
 
-当前：R1365/67已root与独立代理全文核准，继续双gluing对原K₄的实际限制，不重登记R1313纯平方/五次方回环。R1366固定H全三原像单位线已核；R1368四半点D4/半截有限log全稿b3ee09fc待root/global核，保普通及椭圆Wieferich剩支。10:20Z磁盘满已于10:23Z完整校验157660本地Git对象后在本卷重打包，候选全保留，CLI正常，不依赖临时objects。O4原Γ/MW/I/pI沿open。
+当前：R1368 root/global全文核准；继续四半点有限log与原三同源h(z)的同p必要条件及椭圆Wieferich剩支。O1/global继续真gluing指定K₄：已知单位来自互补低迹，不代目标；纯平方/五次回R1313、低伴随回R1365均不重复登记。R1369固定四曲线解析秩及自然类群全层反向正在付外源/坏位，未当证明。10:23Z满盘修复完整保157660本地对象、本卷pack，不依赖临时objects。O4原Γ/MW/I/pI沿open。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 
@@ -68,7 +62,7 @@ R1306/10/11原Hurwitz末两像、Bernoulli进程条件下全球p^m饱和及H(−
 
 ## O4：actual格、完整MW与指定CM盘
 
-全部精确式及source/run沿open和[逐字前态](handoff-archive-2026-11-29-before-reciprocal-trace.md)。R1233的59/71/83真rank与末列入像、cross及p47反例不重跑。原A≅Λ*、R=Aeven/Annq、I=(xbar,y)，R/(I,q²)=W/(η,b₀,b₁)，保inactive、原Λ及整条κ-socle。R1273真正末行是z₁∉其余行+pI，Γ/P°单位不代原像；R1307全DU=JV、DV=tJU−A保A与topV1。R1275/79非齐次Lamé与R1316原CM全主部保SS/Frob/λ极界，所有指定像/末period仍待。
+全部精确式及source/run沿open和[逐字前态](handoff-archive-2026-11-29-before-four-half-points.md)。R1233的59/71/83真rank与末列入像、cross及p47反例不重跑。原A≅Λ*、R=Aeven/Annq、I=(xbar,y)，R/(I,q²)=W/(η,b₀,b₁)，保inactive、原Λ及整条κ-socle。R1273真正末行是z₁∉其余行+pI，Γ/P°单位不代原像；R1307全DU=JV、DV=tJU−A保A与topV1。R1275/79非齐次Lamé与R1316原CM全主部保SS/Frob/λ极界，所有指定像/末period仍待。
 
 ## O3/O5/O6及永久边界
 

@@ -1,5 +1,7 @@
 # 结论索引
 
+- **四个实际半点与无未知量的半截对数条件（已证明）**：[R1368](results/R1368-original-four-half-points-and-half-logarithm-condition.md)：原四半点的固定D4域H₂单位秩3；每个δ_S逐坏位为p虚单位，三U_j真单位且饱和只容d₀/d₁₂两个标量。实际奇p倍法完整常数给(c_j−1)ℓ(U_j)=−8r_jτ_R，τ_P=2τ_R。若原[p+1]G不落p²形式群，则同一个p上须ℒ_m((A+ζ)/(A+1))=ℒ_m((A+ζ²)/(A+1))及R1366的h(z)=0；首式全去普通费马商/未知单位，其导数在允许输入为单位。单根不排四个指定A，普通与椭圆Wieferich剩支全保留。
+
 - **R1367（已证明）**：[R1367](results/R1367-original-reciprocal-trace-and-full-ramification-interpolation.md)：倒数探针给Tr(X^(−p)H⊥)=R³VL₋，degL₋=N−1且两端单位；三根迹零逆公式恢复整个原f。判别点V参数锁s^(2k)L≡24L₋ mod(s−108)^m，第一层M±更有mod(s−108)^(m+1)，全部Cauchy插值系数显式。真两微分源xH₊=u^(4k−1)−w^(4k−1)、xH₋=u^(2k)−w^(2k)，给完整乘积及互素；原B_E插值后指定系数非零仍待。
 
 - **R1366（已证明）**：[R1366](results/R1366-original-three-isogeny-preimage-units-and-elliptic-second-digit.md)：原[√−3]三原像a_i³+3Aa_i²+4=0在同一固定H=Q(A_d[2])；各δ_i=ψ_p(a_i)/c_p逐位为p虚单位，∏δ_i=ψ_p(A)/c_p含全标量。固定饱和Std单位格锁唯一共同b，所有p位K_p(a_i)=−bQ_(p²)(u_i)，u_i=−a_i³/4。实际反标记给c=−9b；h(z)≠0迫c1及[p+1]G_d落p²形式群，L0亦迫后者；h0/L非零及椭圆Wieferich本身仍待。
