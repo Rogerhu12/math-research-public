@@ -40,6 +40,6 @@ root于2026-11-29 06:51:23 UTC实际git pull --rebase至`5e16b9609ff03cf7b2772b2
 <!--run91-positive-packet-periodic-cauchy-->91 [实测](notes/run91-positive-packet-periodic-cauchy-46226665358-1.json) 双README真pull 2e0341cd512fb1da445b1d6631670b7a3229033f
 <!--run98-harmonic-two-rim-registered-torus-->98 [实测](notes/run98-harmonic-two-rim-registered-torus-46230827947-1.json) 双README真pull b06d8f6eb00b0f1345d736ec7978241ab3f0c46c
 <!--run100-screened-physical-two-rim-tori-->100 [实测](notes/run100-screened-physical-two-rim-tori-46234388745-1.json) 双README真pull d221ddc80cc1f3b1f8cb5c96f1ffb6268fd0adad
-<!--run105-finite-polynomial-core-torus-->105 [实测](notes/run105-finite-polynomial-core-torus-46235375156-1.json) 双README真pull 49cd73eb2d47a0465b0d76fbbf1127c999b58acc
 <!--run99-safe-five-arc-physical-torus-->99 [实测](notes/run99-safe-five-arc-physical-torus-46232275499-1.json) 双README真pull aecccfe23a68fd491b84b90d2005b3acae3676fb
 <!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull 53ddfc5903cacf68fa180ad6b27fc5fb01f87c6f
+<!--run105-finite-polynomial-core-torus-->105 [实测](notes/run105-finite-polynomial-core-torus-46235375156-1.json) 双README真pull 9bfd444987643b7318315f3c3823b63a85b92a71
