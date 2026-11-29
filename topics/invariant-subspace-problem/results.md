@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- 2026-11-29｜[完整 singleton NP 的五原 σ 消去、quartic 与两条协同一次式](results/R150-appendix-unit211-W-b0-f-zero-full-singleton-NP-five-original-sigma-elimination-and-quartic.md)：直接普通恒等式给 CNP，不反演新头；tP 差商回返给六原 ΠNP 且 λ 次数≤4。λ 已付单位时才可替换 FPe；不预称多项式非零、头单位或 f0 排空。
+
 - [整Gν0四完整NP、十二列与原纤维唯一首次输入](notes/2026-11-29-unit211-W-b0-f-zero-entire-Gnu-zero-complete-NP-twelve-column-original-fibers-8542-input.md)：32个真正含新NP的必要子式，完整同k两ν根模与普通九原终端；120s/1GiB外135，登记时未执行。
 
 - [固定T的N1斜率之1009赋值分离与特征零单位](results/R150-appendix-unit211-W-b0-fixed-T-N1-slope-1009-separation-characteristic-zero-units-and-original-transport.md)：C88所用全部原单位逐项保持同点约化，min{νf,νhatBN}=0；真f0的hatBN/AN/zN单位及完整普通消t，不外推CN/JN。
