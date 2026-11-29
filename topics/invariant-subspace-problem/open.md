@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-kappa0-c1-empty-3820-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-both-special-pa2-empty-3821-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；三邻γ/n0-μQ保。[n0的κ0支全mean及c=2Q=1整面排除](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-full-means-and-half-D-quadratic-face-exclusion.md)：全部D差/M=λ+1unit，原四点mean整恢复，c1整二次18M²+M−3与同m原trace45−82M给4992；κ0 c≠1与λ=−1仍保。2+2平衡整闭、211Z∞pa2闭、C175整χ3817待实际终端。
+1. rankH4余211/1⁴；三邻γ/n0-μQ、κ0-c1闭；2+2平衡闭。211[整个pa2且Z0/∞图全闭](results/R150-appendix-unit211-Z-zero-simple-B-node-incidence-original-cusp-incompatibility-and-genus-two-special-zero-exclusion.md)：Z0原R2/R4与A双jet判别式，完整mod7七链余5、free8 adj返回1；接原几何覆盖/外部简单根和B/C交换有限型下降。其它pa、其它Z继续。C175前5整域已返，69域未返，实际边界另记。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
