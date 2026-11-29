@@ -12,8 +12,8 @@ from scipy.sparse import csr_matrix
 
 def frame_residual(v, w, goal):
     """Return A minus its Frobenius-nearest 3x2 frame with prescribed singular-value bounds."""
-    if not 0 < goal < 1:
-        raise ValueError('Stretch defect goal must lie between zero and one')
+    if not np.isfinite(goal) or goal < 0:
+        raise ValueError('Stretch defect goal must be finite and nonnegative')
     dot = lambda a, b: np.einsum('...c,...c->...', a, b)
     gram = np.empty((*v.shape[:-1], 2, 2))
     gram[..., 0, 0] = dot(v, v)
@@ -23,7 +23,7 @@ def frame_residual(v, w, goal):
     if not np.isfinite(values).all() or np.min(values[..., 0]) <= 0:
         raise ValueError('Degenerate physical tangent pair in frozen field')
     sigma = np.sqrt(values)
-    clipped = np.clip(sigma, np.sqrt(1-goal), np.sqrt(1+goal))
+    clipped = np.clip(sigma, np.sqrt(max(0.,1-goal)), np.sqrt(1+goal))
     # A V diag(1-clipped/sigma) V^T. No 3x3 singular frame is needed.
     change = (axes * (1-clipped/sigma)[..., None, :]) @ axes.swapaxes(-2, -1)
     rv = v*change[..., 0, 0, None] + w*change[..., 1, 0, None]
@@ -212,6 +212,10 @@ def self_test():
     U, sigma, vh = np.linalg.svd(A, full_matrices=False)
     nearest = (U*np.clip(sigma, np.sqrt(.97), np.sqrt(1.03))[..., None, :]) @ vh
     projection_error = float(np.max(abs(A-nearest-np.stack([r, s], axis=-1))))
+    for goal in (0.,1.,2.6):
+        rv, rw, _ = frame_residual(v,w,goal)
+        wanted = (U*np.clip(sigma,np.sqrt(max(0.,1-goal)),np.sqrt(1+goal))[...,None,:]) @ vh
+        projection_error = max(projection_error,float(np.max(abs(A-wanted-np.stack([rv,rw],axis=-1)))))
     radial = np.zeros((nt, rc))
     for t in range(nt):
         i = t % (rc-4)
