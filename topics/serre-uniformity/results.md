@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原含Q的Cartier矩与恒零分支反例（已证明）**：[R1280](results/R1280-original-Q-weighted-Cartier-moment-and-parity-counterexample.md)：原含Q余核矩已化为同一Cauchy有限差分；纸核p47给c(S₀)=−3，否定整个p≡23(24)恒零猜测。保Q、全部常数和真实Taylor截断；未证全p单位，未替代实际末CM jet。
+
 - **原全标量高度与有权Fermat分母相位（已证明）**：[R1300](results/R1300-original-archimedean-height-and-weighted-Fermat-cusp-denominators.md)：固定五域全部c有有效2p logB≤h(j(F))≤(2p+C log(2p))logB。c0时主Fermat相位分母满足p logB_pr≤(1+O(logp/p))logB+3log2，故非主部分承载1−(1+o(1))/p权重且非空；再有c₁0则这一部分全部ℓ≡χ_K(ℓ)(modp²)，正负皆保。两个同Std类不要求和1；原c0点次数6且不在费马直线。B未有上界，仍不排实际曲线。
 
 - **五域全部严格辛CM同余层的准确最大值（已证明）**：[R1299](results/R1299-original-exact-full-CM-congruence-modulus-in-five-Heegner-fields.md)：五域在一个绝对但非显式p₀之后，F[m]≅A_d[m] iff m|2pg，且全部同构层可严格辛。DG真实proper方程排固定有限指数；同层唯一新形式+DY强不可约降层付变化r的任意幂（含p|g），Hermite有限域/全迹矩阵刚性单付4挠。d处同一四次好模型与整centralizer付2/3乘子；反向Tate惯性给准确gcd。仍允许g=1，非整原点未排。

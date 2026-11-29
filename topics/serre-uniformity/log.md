@@ -8,3 +8,9 @@
 - 根回读R1290 FD.1–2确有两同Std乘法类而不声称和1；全部三比pth powers经任意坐标置换，在负分母剩余度二亦给p²|ℓ+1。主相位线性因子恰p倍深度，h(D)≤h(T)+log2，完整保+3log2和O(1/logB)。原次数六与离费马直线用真实anharmonic域、首一整多项式及倒数共轭直接证明。亲读Tzermias原文限定低度文献范围；未将固定p有限性外推全p。未执行数学程序。
 - 上一条R1299安全快进36ce549014a38d1390ea7cdcdac28e6c60f13af4，唯一父1034abe7beab04332e0955dd5f5c9134e7ddcd80于2026-11-29T03:08:14Z核，两README/课题无差异，无ref拒推。本篇候选bloba6848af9c8435f83988f9be2cbeff11d0ff22492全文核通过；H/open/log完整前态归档，精简旧Kummer接口。
 - 本push规则：CLI仍不可用；真实main a7072649e64291474cf239cca4fa69e69c027acf（2026-11-29 03:16:19 UTC）与上一已推比较，两README/本课题无新增差异。八个本课题路径，以此head唯一父和force=false/expected_sha快进；拒绝即读新head重建，恢复补真实pull。总目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1280 原含Q的Cartier矩与恒零分支反例
+
+- 根逐项核R1236原Cauchy递推与R1273同一Taylor截断，含Q系数展开、全部分母范围、八个递推值/差分、二项式平方权和22，以及Q₀=5、C₇=4、A₁=−5恢复c(S₀)=−3；未运行数学程序、未重跑有限窗。仅排拟议整分支恒零，保实际O4联合条件。
+- 上一条R1300安全快进4fd60414eb95ede2ab79650dfc7e1218e28ba642，唯一父a7072649e64291474cf239cca4fa69e69c027acf于2026-11-29T03:16:19Z核，两README/课题无差异，首次成功。环境恢复后重新filter=blob:none/sparse部分克隆，2026-11-29T03:19:11Z真实pull --rebase至a8661502f83fe3e3520312a74a6fa65942561327，立即对10b250895f1d37cce599baec8448ed43222963b4比两README差异为空；旧/tmp丢失，工作路径已恢复。R1280正确候选blob85105150fcc886d28635f9e8fa8a2053ed0f8ecf；完整H前态先归档。
+- 本push规则：本地真实pull至 6113bb778053b8006bb27685b8ae5ec27c52fe8c（2026-11-29T03:28:11Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

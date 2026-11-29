@@ -6,13 +6,13 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：10b250895f1d37cce599baec8448ed43222963b4**（2026-11-29T02:26:38Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：6113bb778053b8006bb27685b8ae5ec27c52fe8c**（2026-11-29T03:28:11Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 远端额外规则比对：a7072649e64291474cf239cca4fa69e69c027acf（2026-11-29 03:16:19 UTC；两README差异为空，非CLI pull）。
 
-执行环境11-29约02:30Z再次unavailable，未能创建CLI进程；已授权Git数据接口暂逐条安全快进，非实际pull，恢复即补。历史partial clone在/tmp，原路径仍可用。root管main，代理只写candidate/blob；数学程序仅公开Actions。本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
+11-29约02:30Z执行环境unavailable期间，以已授权Git数据接口安全快进，未冒称pull；03:17Z恢复后新partial clone serre-live-20261129b，03:19:11Z已补真实pull。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-weighted-denominators.md)、[最新open前态](open-archive-2026-11-29-before-weighted-denominators.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-weighted-Cartier.md)、[最新open前态](open-archive-2026-11-29-before-weighted-denominators.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -50,9 +50,7 @@ R1287–90：五固定H无p类，CM单位Std给两Legendre类同一c；c0的两�
 
 [R1293](results/R1293-original-fixed-signed-two-division-field-and-effective-disjoint-discriminant.md)/[R1295](results/R1295-original-weight-one-Sturm-and-nearly-linear-two-division-discriminant.md)：p≡1(3)、任意j、实/虚及偶D₂均保。异域k₂≠k_N的真权一θ/Sturm见证给有效|D₂|≫p/√loglog(3p)，原SS已排q=p；固定任意k₂后大p只余上述五个纠缠域。全部层/常数与旧KW界沿两文；变化D₂和五域自身仍开。
 
-[R1297](results/R1297-original-all-auxiliary-exponents-and-Heegner-eleven-cube-exclusion.md)：五域原F，g=gcd vℓB；p>5,000,001时所有素数r|g同时满足F[r]≅A_d[r]且r惰性。d²层降层、同层清Euler、RC去r与Sturm共同窗对变化r统一，含r=3/d；d11的3∤g对全部原p>37成立。P=rad_odd(pg)给−1分母模P、＋1真实π≡同sℓ(mod2P)及范数下界(d+1)P²−2P+1；r≥5严格辛。保g=1及变化惰性指标，不宣曲线已排。
-
-[R1298](results/R1298-original-complete-odd-exceptional-prime-set-in-five-Heegner-fields.md)：五域同一F的全部奇异常素数在原全部p>37范围都整除pg；p>5,000,001时恰为pg的奇素因子，全部同K/同CM表示。不可约/幺幂元及逐Tate惯性付必要性；自分母r先界>37才用R1。d11原全p模3满；g=1仍允许只异常于原p。
+[R1297](results/R1297-original-all-auxiliary-exponents-and-Heegner-eleven-cube-exclusion.md)/[R1298](results/R1298-original-complete-odd-exceptional-prime-set-in-five-Heegner-fields.md)：五域g=gcd vℓB；原全p>37的奇异常素数均整除pg，p>5,000,001时恰为pg奇素因子且全同K/CM。d11原全p模3满且3∤g。全部r含3/d的同层RC/Sturm、P=rad_odd(pg)的±1相位/范数界及r≥5严格辛沿两文；g=1仍保原p异常。
 
 [R1299](results/R1299-original-exact-full-CM-congruence-modulus-in-five-Heegner-fields.md)：五域在一个绝对但非显式p₀之后，F[m]≅A_d[m] iff m|2pg，且全部同构层可严格辛。DG排固定例外、DY付变化奇幂（含p|g）、全迹刚性付4挠；d处共同好模型付全部严格辛，反向Tate锁gcd。仍允许g=1，非整原点未排。
 
@@ -69,6 +67,8 @@ R1257/68原A≅Λ*≅Λ、Q∈Aodd；v=xe+qye、R=Aeven/Ann q、I=(xbar,y)、M=R
 [R1273](results/R1273-original-integral-Abel-jets-and-period-ideal-last-CM-column.md)：实际z_j∈I，饱和末列恰z₁∉Σ_(j≥2)Wz_j+pI；未饱和由Γ全核图/P°单位末jet表达。保同一r、双deck、跨因子及I/pI。R1274部分p的b₀特征零非零不推modp单位或全局除点。
 
 [R1275/79](results/R1279-original-two-terminal-periods-and-marked-elliptic-Lame-equations.md)：同一Fermat→E的Lamé算子和Cartier单位已付；实际G₊、η∈pW时唯一P_A/G₋皆非齐次。两周期同H₀，首端零只准降一层；保SS节点Φ_A^p和原p次乘子。当前继续真Cartier末前驱与完整CM接触，不用齐次解独立性排除。
+
+[R1280](results/R1280-original-Q-weighted-Cartier-moment-and-parity-counterexample.md)：原含Q余核矩已化为同一Cauchy有限差分；纸核p47给c(S₀)=−3，否定整个p≡23(24)恒零猜测。保Q、全部常数和真实Taylor截断；未证全p单位，未替代实际末CM jet。
 
 ## O3/O5/O6及永久边界
 
