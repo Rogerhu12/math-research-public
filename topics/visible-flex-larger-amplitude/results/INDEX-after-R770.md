@@ -606,3 +606,7 @@
 ## R872：真实中央两源输运及同矩斜率一致表示
 
 [完整证明](R872-two-chart-free-longitudinal-sources-for-the-actual-central-Gram-tensor.md)：真实中央用T=F_l/|F_l|、P=Fψ，实际两Gram误差由两标量源经范数1旋转和双向部分积分精确恢复；全端到端积分只是两硬端数据的恒等式，不能再当独立约束。给一般真实速度的三Gram/全部II及真正空间六jet。正密度/向量的同矩Hermite修正保原全部端矩，限斜率保正；真实斜率一致和固定词精化可给空间C²一致。零斜率插值虽有限C²却不具C²收敛，明确排除此混用。完整中央方程/整reach尚欠，90全原预算新源备。
+
+## R873：新正曲率宏观核及真正周期非直纹精确袖
+
+[完整证明](R873-positive-spherical-curvature-macro-core-with-exact-skew-period-and-nonruled-periodic-collars.md)：改一个移动宽包且全角全相.010<球面κ<4.59；恒定弧长物质角、三个真正固定窗闭三周期，固定小d>0/变h(ψ)的真实双核共同g、K<0及并集reach>.1815成立。新H=.50/L=.96/r=.17完整正端矩候选D<4.80、held>1.04、握≥1、条件全E3；不把候选闭合冒精确中央。真实rim角II统一正，严格双曲周期Gauss–Codazzi给各相共同正宽、非直纹且精确三Gram的真C²袖，平坦连接保持全Euclidean holonomy；无需解析角cutoff。该存在宽度未达全.96或指定对端，91继续同新输入完整连接。
