@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **实际完成／λ=−µ 的整个D0面及全分支D单位** — [2026-11-29-nzero-lambda-minus-mu-entire-Dzero-first-success-and-global-D-unit-8542.md](notes/2026-11-29-nzero-lambda-minus-mu-entire-Dzero-first-success-and-global-D-unit-8542.md)：run46318506002/job141520898477，0.364654890秒/0/RSS40960KiB；完整C8全QQ因子1+1+6/全原重数、十二真实num/den均返回，350节点/7身份有限普通DAG给字面KoldS²，cover1。d1原Bezout与Lx有限差还原原图，1∈I+(D)，全λ付D。巨大总乘子未展开；整个λ仍待独立B38实际组合，主ISP未完成。
+
 - **执行前登记／λ=−µ 的B38所有整常数域、全部十二原来源与真实D正幂FIRST** — [2026-11-29-three-neighbor-nzero-lambda-minus-mu-B38-all-constant-fields-whole-twelve-first-8542-input.md](notes/2026-11-29-three-neighbor-nzero-lambda-minus-mu-B38-all-constant-fields-whole-twelve-first-8542-input.md)：source61e6ef50/49369B/SHA7d44785e，最终input40495db7/14342B/SHA76074dd2（只修两条相对链接）。不跳任何C8共有因子；全因子原重数、全部8投影和12原num/den先成，固定序，ordinary base实际返回，厚化及总glue有限DAG保真实D正幂；独立D0成功随后组合。数学0预执行、AST291，唯一120s/1GiB/135，actual待。
 
 - **执行前登记／λ=−µ的D0整C8、全部QQ域及十二原来源FIRST** — [2026-11-29-three-neighbor-nzero-lambda-minus-mu-Dzero-whole-C8-twelve-originals-first-8542-input.md](notes/2026-11-29-three-neighbor-nzero-lambda-minus-mu-Dzero-whole-C8-twelve-originals-first-8542-input.md)：source d0fd434f/27764B/SHA91d15b66，input5f62069a/10233B/SHA29c5ac79；全部12先成且C8原组合展开回乘，一次完整factor+每个整QQ域固定12标签；base实际num/den身份后，原重数及全glue保明确有限普通DAG。静态AST204节点而数学0次，唯一120s/1GiB/135，不倒D或选根，actual待。

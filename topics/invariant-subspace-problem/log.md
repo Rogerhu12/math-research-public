@@ -180,3 +180,9 @@
 - 各域先成8投影/8真实den与12原num/den；固定序只用旧support或support*D正幂，全部原重数和完整普通有限DAG，未付gcd整因子保留。
 - 源码49369B/SHA7d44785e，最终输入只修两相对链接为14342B/SHA76074dd2；仅静态AST291及hash，数学0预执行。独立C8 run46318506002已全D0成功，另条详刊后与实际D正幂组合。
 - 新增课题外workflow invariant-subspace-8542-nzero-lambda-b38-all-fields-first.yml，唯一120s/1GiB/外135；实际pull逐次查两README，私库22:32:42实际pull状态正确。
+
+2026-11-30 06:49 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 独立D0首次唯一调用实际成功：run46318506002/job141520898477，22:34:17.484305–17.849120 UTC，0.364654890秒/0/RSS40960，预算原120s/1GiB/135；源与输入完全匹配登记。
+- 先全12真来源/den及C8原必要身份；完整QQ因子1+1+6、m全1，域0全12固定序/support¹，域1旧support零普通返，域2固定0/1/2返1，全部ordinary模数与实际den回乘。
+- 最终Kold*S²、cover1，350节点/7identity完整有限普通DAG；全D0厚度闭。d1 Bezout及Lx误差原返给1∈I+(D)，D在整个λ分支单位；不外推d1。
+- 只保存源/输入/run/时刻/SHA/有界元数据，临时系数不入库。B38全域3859保持真实D正幂待实际；继续Z特殊整图和S0，未停在子结论。
