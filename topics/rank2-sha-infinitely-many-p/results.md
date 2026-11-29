@@ -735,3 +735,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R295 §66：全部有限极的真实Gaussian紧投影
 
 **已证明。** 在原Hermitian循环商的规范Dwork芯，q-Frobenius和簇内ODE给完整有限极投影；双正交、Lucas及Wilson精确结算三单项，六阶Hermite窗的全部p管首值为21/2。它只是同一芯的值，原物理框及高尾尚不能删去。 [完整证明](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
+
+### R295 §67：原六阶热壳及完整Cartan相位
+
+**已证明。** 原PF微分恒等与CM靶给t_C e₂*≡−2，真热时间精确匹配六阶Hermite关联分次。保√α、dU及O相位后，该单壳变换为χu⁻⁵，原紧读者须χu，所以完整T平均将六阶芯消去；不能以单C的21/2证明J′。 [完整证明](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。

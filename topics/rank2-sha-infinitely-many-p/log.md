@@ -276,3 +276,7 @@ K=−15的两个父均权一，靶属周期由两固定二次扭的精确L/Ω=4�
 ### 2026-11-29 13:56:01 UTC — R295 §66
 
 在原Hermitian循环商的规范Dwork芯，q-Frobenius和簇内ODE给完整有限极投影；双正交、Lucas及Wilson精确结算三单项，六阶Hermite窗的全部p管首值为21/2。它只是同一芯的值，原物理框及高尾尚不能删去。 [全文](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。单结论即推；备用API公开8378b1d527a9ce8ef4f2b56af4a0331c2ac24785、私库337926e7f4dd4a5bb6eafaf87897f665dc591b18，四README/QUEUE保持；实际pull待执行器恢复。
+
+### 2026-11-29 13:56:53 UTC — R295 §67
+
+原PF微分恒等与CM靶给t_C e₂*≡−2，真热时间精确匹配六阶Hermite关联分次。保√α、dU及O相位后，该单壳变换为χu⁻⁵，原紧读者须χu，所以完整T平均将六阶芯消去；不能以单C的21/2证明J′。 [全文](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。单结论即推；备用API公开45e82e1467af38b88894d16a169483c435264633、私库52266688ce03f265bbb370ceb89191d915c22a37，四README/QUEUE保持；实际pull待执行器恢复。
