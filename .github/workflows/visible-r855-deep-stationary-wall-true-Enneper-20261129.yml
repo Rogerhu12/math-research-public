@@ -1,0 +1,84 @@
+name: visible-flex R855 deep stationary wall and complete true material meridians
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-new-mechanism/computations/request-r855-actual-deep-wall-and-global-material-meridian-20261129.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r855-deep-wall-actual-world-metric
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 345
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py
+            /topics/visible-flex-new-mechanism/README.md
+            /.github/workflows/visible-r855-deep-stationary-wall-true-Enneper-20261129.yml
+            /topics/visible-flex-new-mechanism/computations/request-r855-actual-deep-wall-and-global-material-meridian-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/r855_outer_positive_meridian_material.py
+            /topics/visible-flex-new-mechanism/scripts/r855_balanced_real_azimuthal_rays.py
+            /topics/visible-flex-new-mechanism/scripts/r855_intrinsic_length_design.py
+            /topics/visible-flex-new-mechanism/scripts/r855_balanced_enneper_world_source.py
+            /topics/visible-flex-new-mechanism/scripts/r855_complete_uniform_mark_and_raw_gram.py
+            /topics/visible-flex-new-mechanism/scripts/r855_true_material_lengths_and_all_six.py
+            /topics/visible-flex-new-mechanism/scripts/r855_deep_marked_closed_shell.py
+            /topics/visible-flex-new-mechanism/scripts/r855_all_ring_intrinsic_distance_barrier.py
+            /topics/visible-flex-new-mechanism/scripts/r855_true_opposite_triangle_witness.py
+            /topics/visible-flex-new-mechanism/scripts/r855_deep_wall_physical_inequalities.py
+            /topics/visible-flex-new-mechanism/scripts/r855_actual_balanced_deep_closed_shell.py
+            /topics/visible-flex-new-mechanism/computations/r855-deep-marked-wall-balanced-ring-source-20261129.json
+            /topics/visible-flex-new-mechanism/results/R855-a-deep-marked-stationary-wall-and-the-actual-balanced-Enneper-ring-equations.md
+            /topics/visible-flex-new-mechanism/results/R855-a-zero-height-outer-ring-fails-the-true-intrinsic-distance-reach-gate.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r855-deep-wall-intrinsic-chord-and-full-material-length-input.md
+            /topics/visible-flex-new-mechanism/scripts/r851_native_paid_book.py
+            /topics/visible-flex-new-mechanism/results/R851-a-large-Enneper-core-and-a-true-marked-closed-shell-with-fixed-material-refinement.md
+            /topics/visible-flex-new-mechanism/scripts/r734_true_dyadic_tail.py
+            /topics/visible-flex-new-mechanism/results/R810-full-angular-nonlinear-ports-on-the-two-actual-infinite-caps.md
+            /topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py
+            /topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Prepare the pinned flat artifact uploader
+        run: |
+          echo '7693f9c57c7218f8a1ccc561345af85be1dedd175cf5eb26c271b7519917a2f2  topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py' | sha256sum --check --strict
+          mkdir -p r855-paid-state
+          python topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py bootstrap --receipt r855-paid-state/native-upload-bootstrap.json
+      - name: Verify every bound Python source and transitive local import
+        run: |
+          echo '59b79ca8f5bd52ff942c5bf55c12d2c3dc508313cfbcead4cb4c3896bdb1662c  topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py' | sha256sum --check --strict
+          python topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py --request topics/visible-flex-new-mechanism/computations/request-r855-actual-deep-wall-and-global-material-meridian-20261129.json --receipt r855-paid-state/verified-python-source-bindings.json
+      - name: Pull both rule sets and solve the actual three-Gram closed surface
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+          --request topics/visible-flex-new-mechanism/computations/request-r855-actual-deep-wall-and-global-material-meridian-20261129.json
+          --lane R855-deep-actual-world-meridians
+      - name: Retain every measured native field and exact open operation
+        if: always()
+        uses: ./.github/actions/visible-original-upload
+        with:
+          name: visible-r855-actual-deep-wall-${{ github.run_id }}-${{ github.run_attempt }}
+          path: r855-paid-state/
+          retention-days: 30
+          include-hidden-files: true
+          if-no-files-found: error
