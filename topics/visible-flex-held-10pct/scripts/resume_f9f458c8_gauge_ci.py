@@ -50,6 +50,30 @@ def cold(infile):
           state_scale=model.q,initial_bc_max=float(abs(bc).max()),initial_evaluations=calls,accepted=False))
 
 
+def preserve_linear_solve_history(stage,destination):
+    """Collect the original per-factor solve rows before regenerable factors are retired."""
+    logs=sorted(Path(stage).glob("linear-[0-9]*/linear-solves.jsonl"),
+                key=lambda p:int(p.parent.name[7:]))
+    if not logs:
+        return
+    temporary=destination.with_suffix(".jsonl.next")
+    count=0
+    with temporary.open("w") as out:
+        for log in logs:
+            number=int(log.parent.name[7:])
+            with log.open() as src:
+                for line in src:
+                    if line.endswith("\n"):
+                        row=json.loads(line)
+                        row["jacobian_ordinal"]=number
+                        out.write(json.dumps(row,allow_nan=False)+"\n")
+                        count+=1
+    if count:
+        temporary.replace(destination)
+    else:
+        temporary.unlink()
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--repo",type=Path)
@@ -63,6 +87,9 @@ def main():
     parser.add_argument("--accepted-pair",type=Path,help="The recovered strict G=.001 and G=.012 field directories")
     parser.add_argument("--mixed15-anchor",type=Path,help="First accepted mixed15 complete original solver return")
     parser.add_argument("--mixed15-source-head",help="Exact Git revision of the adopted mixed15 source")
+    parser.add_argument("--plain64-restart",type=Path,help="Original unaccepted M64 pre-J14 complete nodal artifact")
+    parser.add_argument("--plain64-inspect-only",action="store_true")
+    parser.add_argument("--plain64-diagnostic",type=Path,help="Native pre-J14 finite residual receipt from the preceding job")
     parser.add_argument("--slow36",action="store_true",help="Use the slow36 radial profile and the R119-B physical nucleus")
     args=parser.parse_args()
     if args.cold_input:
@@ -135,7 +162,19 @@ def main():
                 not args.mixed15_source_head):
             raise ValueError("The mixed15 continuation requires its distinct accepted physical anchor")
         initialG=.0002
+    resume64=args.plain64_restart is not None
+    if resume64:
+        if args.slow36 or mixed or args.small_cubic or args.accepted_pair or args.original_leaf or args.resonant_input:
+            raise ValueError("The original M64 plain-gauge return has its own fixed physical profile")
+        if args.plain64_inspect_only == bool(args.plain64_diagnostic):
+            raise ValueError("Choose the native diagnostic or supply its successful original return")
+        from resume_f9f458c8_plain64_prej14 import archived,bind,diagnose,G,TARGET
+        folder=args.plain64_restart.resolve()
+        saved_cold,prej14=archived(folder,repo)
+        if initialG!=G or target!=TARGET:
+            raise ValueError("The original plain-gauge continuation endpoints changed")
     scaled_branch=args.small_cubic or args.accepted_pair is not None or mixed
+    live_stages=scaled_branch or resume64
     state.update(start_gauge=initialG,target_gauge=target,bootstrap_sha256=digest(work/"recovery-setup.json"))
     if args.slow36:
         source_profile=scripts/("resume_f9f458c8_gauge/mixed15-profile.json" if mixed else
@@ -153,6 +192,10 @@ def main():
     profile_path=work/"gauge-profile.json"
     write(profile_path,profile)
     chart=work/"inputs/reference/chart.json"
+    if resume64:
+        if digest(profile_path)!=digest(saved_cold/"gauge-profile.json"):
+            raise ValueError("The old M64 physical profile differs")
+        chart=saved_cold/"chart.json"
     if args.original_leaf:
         if args.leaf_chart is None:
             raise ValueError("An adopted leaf requires its saved coordinate chart")
@@ -206,7 +249,7 @@ def main():
         temp.rename(out)
         if previous.exists():
             shutil.rmtree(previous)
-    for modes in (24,48,64):
+    for modes in ((64,) if resume64 else (24,48,64)):
         if modes!=24:
             config=read(work/"m24-tail-settings.json")
             config["modes"]=modes
@@ -214,10 +257,14 @@ def main():
                 config["quadrature"]*=2
             baseline=work/f"gauge-M{modes}-tail.json"
             write(baseline,config)
-            portdir=work/f"gauge-M{modes}-port"
-            run(f"port-M{modes}",design/"export_bounded_point_cache_port.py",
-                "--source-topic",work/"shared-source","--config",baseline,"--baseline-port",port,"--outdir",portdir)
-            port=portdir/"linear-port.json"
+            if resume64:
+                # The original physical 64-mode port was saved alongside its chart and fields.
+                port=saved_cold/"linear-port.json"
+            else:
+                portdir=work/f"gauge-M{modes}-port"
+                run(f"port-M{modes}",design/"export_bounded_point_cache_port.py",
+                    "--source-topic",work/"shared-source","--config",baseline,"--baseline-port",port,"--outdir",portdir)
+                port=portdir/"linear-port.json"
         goal=np.pad(target_coeff,(0,modes-len(target_coeff)))
         direct=args.slow36 and not (args.resonant_input or args.accepted_pair or mixed) and modes==24 and prior is None
         if args.original_leaf and not args.slow36:
@@ -347,6 +394,23 @@ def main():
                     actual_port_cut=read(port)["cut"],
                     record_sha256=digest(folder/"native-leaf.json"))
                 print(json.dumps({"original_full_field":state["complete_initial_leaf"]}),flush=True)
+            elif resume64 and ordinal==0:
+                initial=directory/"initial.npz"
+                shutil.copyfile(prej14,initial)
+                identity=bind(folder,repo,options,initial)
+                state["original_pre_J14_state"]=identity
+                if args.plain64_inspect_only:
+                    phase("evaluate all original M64 endpoint and Lobatto rows before J14")
+                    diagnose(options,initial,identity,save/"plain64-diagnostic.json")
+                    return
+                inspected=read(args.plain64_diagnostic)
+                if (inspected["identity"]!=identity or not inspected["passed_domain_and_finite_rows"]
+                        or inspected["complete_cell_count"]!=3726 or inspected["newton_updates"]!=0):
+                    raise ValueError("The native diagnostic belongs to another state or left cells unpaid")
+                shutil.copyfile(args.plain64_diagnostic,save/"plain64-diagnostic.json")
+                print(json.dumps({"original_pre_J14_field":identity["field_sha256"],
+                                  "original_pre_J14_rms":inspected["full_rms_max"],
+                                  "restart_without_saved_factors":True}),flush=True)
             elif initial is None:
                 high=np.asarray(warm["physical_normal_support_coefficients"])
                 physical=goal.copy() if direct else np.pad(high[:modes],(0,max(0,modes-len(high))))
@@ -379,13 +443,14 @@ def main():
             out=local/"original-prefix"
             runfile=out/"run.json"
             r=read(runfile) if runfile.is_file() else {}
-            if scaled_branch:
+            if live_stages:
                 scalar_dir=save/"stage-returns"/directory.name
                 scalar_dir.mkdir(parents=True)
                 for proof in (runfile,command,config,local/"linear-solves.jsonl",local/"linear-events.jsonl",
                               out/"accepted-newton-nodal-checkpoints.jsonl",out/"gauge-first-boundary.json"):
                     if proof.is_file():
                         shutil.copyfile(proof,scalar_dir/proof.name)
+                preserve_linear_solve_history(local,scalar_dir/"linear-solves.jsonl")
             raw=r.get("raw_return") or {}
             b=r.get("prefix_audit") or {}
             field=(out/raw["file"]) if raw.get("file") else None
@@ -409,14 +474,14 @@ def main():
                 older=(anchor[0],anchor[2]) if anchor else None
                 anchor=(lam,runfile,z)
                 prior=(lam,runfile)
-                if mixed and (save/"accepted").is_dir():
+                if (mixed or resume64) and (save/"accepted").is_dir():
                     previous=save/"previous-accepted"
                     if previous.is_dir():
                         shutil.rmtree(previous)
                     shutil.copytree(save/"accepted",previous)
                 artifact("accepted",[runfile,field,out/"physical.npz",out/"gauge-first-boundary.json",
                                       initial,config,profile_path,chart,port,baseline,command])
-                if scaled_branch:
+                if live_stages:
                     if mixed:
                         row["physical_a9_share"]=checked["odd_support_coordinates"]["physical_normal_support_coefficients"][2]/lam
                         state["accepted"][-1]["physical_a9_share"]=row["physical_a9_share"]
@@ -426,6 +491,8 @@ def main():
                     write(scalar_dir/"acceptance.json",full)
                     if len(state["accepted"])==1:
                         shutil.copytree(save/"accepted",save/"first-accepted")
+                    else:
+                        shutil.copytree(save/"accepted",scalar_dir/"complete-field",copy_function=os.link)
                     print(json.dumps(dict(live_accepted=directory.name,ordinal=ordinal,gauge=lam,
                                           delta=row["physical_delta"],rms=row["rms"],metric=row["metric"],
                                           physical_bc=row["physical_bc"],nodes=row["nodes"],modes=modes,

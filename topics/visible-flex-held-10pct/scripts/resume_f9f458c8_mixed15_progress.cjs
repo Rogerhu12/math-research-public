@@ -48,6 +48,28 @@ async function lastCompleteLine(file) {
   }
 }
 
+async function latestCompleteSolve(dir) {
+  const aggregate = await lastCompleteLine(path.join(dir, "linear-solves.jsonl"));
+  if (aggregate) return aggregate;
+  let entries;
+  try {
+    entries = await fs.readdir(dir, {withFileTypes:true});
+  } catch (error) {
+    if (error.code === "ENOENT") return null;
+    throw error;
+  }
+  const factors = entries.filter(e => e.isDirectory() && /^linear-\d+$/.test(e.name))
+    .map(e => ({name:e.name, ordinal:Number(e.name.slice(7))})).sort((a,b) => b.ordinal-a.ordinal);
+  for (const factor of factors) {
+    const log = await lastCompleteLine(path.join(dir, factor.name, "linear-solves.jsonl"));
+    if (Number.isInteger(log?.row?.solve_call)) {
+      log.row.jacobian_ordinal=factor.ordinal;
+      return log;
+    }
+  }
+  return null;
+}
+
 async function snapshot(work, fields) {
   const rec = await smallJson(path.join(fields, "receipt.json"), 2 * 1024 * 1024);
   if (!rec || typeof rec.row.phase !== "string" || rec.row.phase.length > 200) return null;
@@ -67,7 +89,7 @@ async function snapshot(work, fields) {
   const dir = path.join(work, stage, "solve");
   const [event, solve, pointer] = await Promise.all([
     lastCompleteLine(path.join(dir, "linear-events.jsonl")),
-    lastCompleteLine(path.join(dir, "linear-solves.jsonl")),
+    latestCompleteSolve(dir),
     smallJson(path.join(dir, "original-prefix/latest-unaccepted-nodal-checkpoint.json"), 131072)
   ]);
   if (event && ["assembling", "assembled", "factor_return"].includes(event.row.event)) {
@@ -81,7 +103,7 @@ async function snapshot(work, fields) {
   }
   if (solve && Number.isInteger(solve.row.solve_call)) {
     report.last_returned_linear_solve = {source_modified_utc: solve.mtime,
-      ...numbers(solve.row, ["solve_call", "seconds", "collocation_inf", "weighted_bc_inf",
+      ...numbers(solve.row, ["jacobian_ordinal", "solve_call", "seconds", "collocation_inf", "weighted_bc_inf",
         "squared_direction_norm", "full_direction_inf", "componentwise_backward_error_running_max",
         "normwise_backward_error_running_max"])};
   }
@@ -93,10 +115,11 @@ async function snapshot(work, fields) {
   return report;
 }
 
-function start(core, client, work, fields) {
+function start(core, client, work, fields, family="mixed15") {
+  if (!["mixed15","plain64"].includes(family)) throw Error("Unexpected progress family");
   if (!client) return () => {};
   const suffix = process.env.GITHUB_RUN_ID + "-" + process.env.GITHUB_RUN_ATTEMPT;
-  const dir = path.join(process.env.RUNNER_TEMP, "held10-mixed15-progress-" + suffix);
+  const dir = path.join(process.env.RUNNER_TEMP, "held10-"+family+"-progress-" + suffix);
   let inFlight = false;
   let number = 0;
   async function publish() {
@@ -111,11 +134,11 @@ function start(core, client, work, fields) {
       const file = path.join(dir, "progress.json");
       await fs.writeFile(file, json, "utf8");
       const ordinal = String(++number).padStart(3, "0");
-      const uploaded = await client.uploadArtifact("held10-mixed15-progress-" + ordinal + "-" + suffix,
+      const uploaded = await client.uploadArtifact("held10-"+family+"-progress-" + ordinal + "-" + suffix,
         [file], dir, {retentionDays:3, compressionLevel:1});
-      core.info("Saved mixed15 original scalar progress artifact " + uploaded.id);
+      core.info(family+" original scalar progress artifact " + uploaded.id);
     } catch {
-      core.warning("Mixed15 progress snapshot could not be recorded. The original solve continues.");
+      core.warning(family+" progress snapshot could not be recorded. The original solve continues.");
     } finally {
       inFlight = false;
     }
