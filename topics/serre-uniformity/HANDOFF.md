@@ -6,9 +6,9 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：ae098bc5ac5046b998647bd20c733b7161716b42**（2026-11-29T05:26:01.451086+00:00；公开Actions真实git pull --rebase，两README差异为空，run46229107384/job141240686560）。每次pull立刻检查差异，至少每小时；下次不晚于06:26:01Z。
+**公开两README已读提交：1a95b15a01ea6361f8d6b60788c5ccfb8a82fc8b**（2026-11-29T05:53:08.658125+00:00；公开Actions真实git pull --rebase，两README差异为空，run46231020031/job141246598606）。每次pull立刻检查差异，至少每小时；下次不晚于06:53:08Z。
 
-远端额外规则比对：07b0f306ecf62c0ffc08a48328440d6133f89eae（2026-11-29 05:52:38 UTC；两README/本课题差异为空，非CLI pull）。
+远端额外规则比对：0f130787b674a76b144d00893547e9bf0940df05（2026-11-29 05:57:03 UTC；两README/本课题差异为空，非CLI pull）。
 
 本地CLI自03:51Z不可用，04:45:20Z小时pull受阻已记；既有只读serre-terminal-rule-sync现已恢复真实终端pull，非API替称。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 

@@ -176,3 +176,10 @@
 - 候选5b4bcce4c377f1d6c7ac6db6f983e506f1e9d450通过，只补逐λ系数取p幂的明确约定。H/open前态完整归档，压缩仅旧已付接口，原两deck/整格/SS相位/有限run边界全保。上一条R1319已推097626a48813dc604d2c3610a830581cdee11926，唯一父3f10d58abaf923d797ce861f337965d556bf7ab3（2026-11-29 05:48:47 UTC），两README/本课题差异空，首次成功。
 - 随本条再次更新原terminal-rule-sync-request.json以执行只读公开终端真实pull和两README精确diff；不改工作流/权限，不运行数学，不产artifact。回执读完前不更新真实已读字段。
 - 本push规则：本次R1316 API第2次安全快进；真实main 07b0f306ecf62c0ffc08a48328440d6133f89eae（2026-11-29 05:52:38 UTC），对父d2b2bc75b18eed12616651c94bdf075d4beda205比两README/本课题差异为空。唯一父、expected_sha及force=false；拒绝即读新head比较重建。API非pull；最近已读真实终端pull为05:26:01Z，主目标OPEN。
+
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：第二次公开终端真实pull回执
+
+- R1316提交2b9a6386c38813cdcc6acbd5bda189e8dcea20a9触发既有只读terminal-rule-sync，run46231020031/job141246598606成功。blob:none、depth1、sparse两README后真实git pull --rebase origin main从2b9a6386c快进至1a95b15a01ea6361f8d6b60788c5ccfb8a82fc8b，完成2026-11-29T05:53:08.658125+00:00。根已读完整日志及从ae098bc5ac5046b998647bd20c733b7161716b42起两README精确空diff；root SHA256 539f1ea02feb8a63c5aa734ed560ab6ecbf3ff7f570212e46788413bb072f444，topic SHA256 6ce1403bd2d2587bb9cca70bd0095a1264b1167fe2c4b62f0652ae671e6277a5。已读提交即刻更新，下次真实pull≤06:53:08Z。无数学运行、无artifact、无PAT、工作流只读权限不变。
+- 上一条R1316已推2b9a6386c38813cdcc6acbd5bda189e8dcea20a9，唯一父07b0f306ecf62c0ffc08a48328440d6133f89eae（2026-11-29 05:52:38 UTC）。首父d2b2bc75b18eed12616651c94bdf075d4beda205遇UNKNOWN后即读新head，两README/本课题空diff，第二次安全快进成功。本条只同步已完成pull的真实已读状态。
+- 本push规则：真实pull回执维护API第1次安全快进；唯一父0f130787b674a76b144d00893547e9bf0940df05（2026-11-29 05:57:03 UTC），对2b9a6386c38813cdcc6acbd5bda189e8dcea20a9比两README/本课题无差异；expected_sha/force=false，非API冒称pull。
