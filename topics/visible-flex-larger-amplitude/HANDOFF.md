@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29T11:45:24.762557+00:00在公共Actions临时partial sparse clone真实git pull --rebase至0feda6e6835047538377559cc2bcc7970bf5a51f，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
+root于2026-11-29T11:45:27.247795+00:00在公共Actions临时partial sparse clone真实git pull --rebase至b67fe3f9f293f96def93901602f92f30058816d7，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -16,7 +16,7 @@ root于2026-11-29T11:45:24.762557+00:00在公共Actions临时partial sparse clon
 - **完整物理材料图。** R886/888/890/892与100/102/104/107的53/58/64/71科学、两实体36/414/42保。R896面积根、R900同源rolling、R904完整Gram、R909仅C²真实流唯一/六jet全时空界保；真实输入界/ODE残差/修图/period/degree/整法管另付。104/107共享诊断属性错位仅拟修新输入，原已返部分物理Gram照实保，未改原run。
 - **球面换真实正负曲率输入。** R893/894/898/903/914/918各旧限制保，101/103/106/111/113/114仅prepared。R916/920/921真实全腰、退帽与三维夹持只付原子域/单Gram；R925真实特征角任小误差不授同固定输入趋零，R926完整Codazzi后仍需Gauss为零。R928整旧负肩degree障碍和R933完整帽母线刚性阻止旧初g/边界精确完成，无1e−6正底泛化。
 - **新的实际完整域。** R930固定S形g与R934真两端领口/正K岛Dirichlet逆已付，整标量、变号和两边兼容欠。R931四lens有整帽pose与D/held；R935排旧中帽1e−6+reach，R936换两臂矩只付整平腰/r1，R938再排原指定全场精确嵌入，不授有限误差底；117完整20交付只prepared。R939真τ¹ᐟ⁴帽层付guu/两rim二阶jet/小相reach；R941将guu和真接缝扩至全相并付整held>6.73/握>15/含反射δE>0，仍为C²映射，有限相嵌入/余两Gram/全reach欠。R943精确正K肩必有C0/τ→∞，未排强C²集中解。116原source1a7d6bfeae9949f7ceeca2f9b27dfa9aa1463ca6、run46253818970/job141317828016/科学PID2933三家递增错、0阶段已保。真正速共jet前缀/浮点括区逆修源db4bac3027e797730b23ecc8b96e46d49ff136c3，run46255233533/1/job141322234973，11:02:23Z启动、launcher2733/科学2757，已实际返回原阶段，继续原18/9冻结/207相21网。有限canonical剪切/单调法向图不冒R934解析领口，当前全metric与法管未达。
-- **原终态与责任。** 77/78/80/81/83/108/109终态已逐条真实CLI刊；各完整已返范围、原输出整身份、未知阶段/末网/child退出依对应2026-11-29终态notes。73旧/修各10/60、70仅30/60后cancelled，未知仍未知。85/86/87官方终态已独立发表、未返仍未知；89/91/92/94/95/97已核官方结束，完整已返与未知正逐条归档；96/98及其余原预算继续。其余R814/816/821/824/826/827/828/839/841恢复责任依前open/notes。36旧报告删除被自动审批拒绝后取消，原件全保；44、39及35历史交付/源身份索引仅字面JSON空白无损格式化，精确数值和全部字段保。另17份终态及62份已结束历史科学JSON仅无损删外空白，全部精确测量/整身份原路径保。raw留runner，完整源参/run/整身份与必要结论保。 89：16阶段，整Gram6.70087，未返后缀未知。 91：16阶段，中央Gram4.11040，未返后缀未知。
+- **原终态与责任。** 77/78/80/81/83/108/109终态已逐条真实CLI刊；各完整已返范围、原输出整身份、未知阶段/末网/child退出依对应2026-11-29终态notes。73旧/修各10/60、70仅30/60后cancelled，未知仍未知。85/86/87官方终态已独立发表、未返仍未知；89/91/92/94/95/97已核官方结束，完整已返与未知正逐条归档；96/98及其余原预算继续。其余R814/816/821/824/826/827/828/839/841恢复责任依前open/notes。36旧报告删除被自动审批拒绝后取消，原件全保；44、39及35历史交付/源身份索引仅字面JSON空白无损格式化，精确数值和全部字段保。另17份终态及62份已结束历史科学JSON仅无损删外空白，全部精确测量/整身份原路径保。raw留runner，完整源参/run/整身份与必要结论保。 89：16阶段，整Gram6.70087，未返后缀未知。 91：16阶段，中央Gram4.11040，未返后缀未知。 92：18阶段/仅一组三冻结，Gram不达，余后缀未知。
 
 ## 各原runner真实规则读取与实际运行
 
@@ -28,7 +28,6 @@ root于2026-11-29T11:45:24.762557+00:00在公共Actions临时partial sparse clon
 <!--run107-calibrated-physical-rolling-->107 [实测](notes/run107-calibrated-physical-rolling-46239630510-1.json) 双README真pull dd82bacfd9d55e35b13d1c448c2e0d6a5a438b79
 <!--run110-continuous-material-dwell-torus-->110 [实测](notes/run110-continuous-material-dwell-torus-46241134473-1.json) 双README真pull 40195ccecd73829132a5e992c58a82e576d11543
 <!--run112-prescribed-exit-shoulders-->112 [实测](notes/run112-prescribed-exit-shoulders-46245274968-1.json) 双README真pull d278d2e613a550f172cc5173175dd1ffa0324220
-<!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull 3cdbc187137b7002763351398acba5a81345932a
 <!--run94-central-cylinder-free-disks-and-shoulders-->94 [实测](notes/run94-central-cylinder-free-disks-and-shoulders-46230662285-1.json) 双README真pull 670ac1edeb1fda9f3c5136d65fc8a8766697654c
 <!--run119-symmetric-tail-physical-extreme-gram-->119 [实测](notes/run119-symmetric-tail-physical-extreme-gram-46257008692-1.json) 双README真pull 65cb7a39775d6046f06fe4fbeb49240efc129809
 <!--run104-real-marked-area-and-shear-->104 [实测](notes/run104-real-marked-area-and-shear-46239025509-1.json) 双README真pull 850355eb0fa9928cd95301f530d3b78d01a84d7b
