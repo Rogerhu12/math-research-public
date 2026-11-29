@@ -418,3 +418,7 @@
 ## R838：真实定长移动钟与完整肩的空间数据
 
 [完整12220B证明](R838-moving-soft-turn-full-material-length-and-real-spatial-boundary-equations.md)：原R809实际斜肩的.09/.91移动钟，以真实定长支付两半材质全长、三维端位和末竖切向；中央产品保持原g*，但零相非原F*且整角周期未闭。完整空间Darboux的kg、Gauss、端帧/两jet与四全肩继续，不把比较曲线代完整曲面。
+
+## Run78：预弯原g*的真实径向边界完整求解
+
+[完整任务](../notes/2026-11-29-run78-full-radial-gauss-codazzi-and-true-cap-boundaries.md)：原g*四独立standard/enriched×forward/reverse，以四真帽Cauchy、强径向Gauss/Codazzi、全六jet/双SE3/角周期同求。30科学输入、三层60报告60全13图网，7/13/25求解及13/25/49原生/加倍验证，全部原预算保。
