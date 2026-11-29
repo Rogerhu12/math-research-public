@@ -327,3 +327,5 @@
 - [R893｜新静肩全部法球与条件整壳直径；活动环全Gram、混合接触和宏观运动仍待解](results/R893-a-larger-stationary-shoulder-and-whole-shell-diameter.md)
 
 - [R894：整个真帽面的容量坐标、自由共同材料与两端硬接合](results/R894-capacity-on-the-entire-physical-cap-and-a-free-double-marked-material.md)
+
+- [R896：完整同轴硬帽与窄分隔腰的全路径、全时法球和整像预算；共同材料内桥仍未解](results/R896-a-complete-coaxial-hard-cap-and-a-narrow-separating-waist.md)

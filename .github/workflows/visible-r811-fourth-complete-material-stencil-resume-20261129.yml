@@ -1,0 +1,274 @@
+name: Recover every original R811 annulus column and continue the complete material solve
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-new-mechanism/computations/request-r811-fourth-complete-material-stencil-resume-20261129.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-flex-r811-fourth-complete-annulus-checkpoint
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/workflows/visible-r796-true-Darboux-full-annulus-20261128.yml
+            /.github/workflows/visible-r805-complete-opposite-angular-position-20261129.yml
+            /.github/workflows/visible-r805-recovered-paid1-natural-original-metadata-20261129.yml
+            /.github/workflows/visible-r805-resume-original-warm-energy-20261129.yml
+            /.github/workflows/visible-r811-complete-fixed-material-arc-length-and-two-shells-20261129.yml
+            /.github/workflows/visible-r811-completed-first-material-column-resume-20261129.yml
+            /.github/workflows/visible-r811-first-natural-original-metadata-20261129.yml
+            /.github/workflows/visible-r811-second-complete-material-column-resume-20261129.yml
+            /.github/workflows/visible-r811-second-natural-material-column-original-metadata-20261129.yml
+            /.github/workflows/visible-r811-third-complete-material-column-resume-20261129.yml
+            /.github/workflows/visible-r811-third-natural-material-column-original-metadata-20261129.yml
+            /.github/workflows/visible-verified-native-paid-read-only-donor-cold-read-20261129.yml
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/computations/r750-original-completed-parent-20261128.json
+            /topics/visible-flex-new-mechanism/computations/r791-completed-meridian-provider-20261128.json
+            /topics/visible-flex-new-mechanism/computations/r796-completed-Cartesian-provider-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r796-real-material-cache-provider-for-axial-annuli-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r805-original-failed-first-warm-checkpoint-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r805-paid1-original-angular-provider-for-R811-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r811-112-third-complete-material-checkpoint-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r811-first-complete-original-metadata-receipt-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r811-first-exact-native-terminal-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r811-first-original-full-material-checkpoint-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r811-second-original-full-material-checkpoint-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r805-complete-opposite-angular-position-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r805-resume-original-warm-energy-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r811-complete-fixed-material-arc-length-and-two-shells-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r811-completed-first-material-column-resume-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r811-second-complete-material-column-resume-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r811-third-complete-material-column-resume-20261129.json
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r802-original-whole-ring-and-complete-physical-scope.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r805-original-warm-derivative-recovery.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r805-unrestricted-material-halves-and-full-signed-quadratic-scope.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r811-complete-sources-and-real-parent-contract.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r811-first-exact-original-material-column-continuation.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r811-first-real-angular-parent-and-full-material-solve.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r811-second-exact-native-material-column-continuation.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-third-complete-annulus-source-and-immutable-original-donors.md
+            /topics/visible-flex-new-mechanism/results/R743-an-early-long-reverse-meridian-and-all-forced-sleeve-chords.md
+            /topics/visible-flex-new-mechanism/results/R750-two-rigid-core-disks-and-all-prescribed-annulus-chords.md
+            /topics/visible-flex-new-mechanism/results/R775-a-periodic-two-field-position-on-the-entire-real-annulus.md
+            /topics/visible-flex-new-mechanism/results/R791-an-exact-spatial-unit-meridian-between-the-two-prescribed-rims.md
+            /topics/visible-flex-new-mechanism/results/R796-a-whole-Cartesian-annulus-from-the-actual-Darboux-meridian.md
+            /topics/visible-flex-new-mechanism/results/R802-one-registered-spatial-ring-and-a-moving-centre-on-the-real-annulus.md
+            /topics/visible-flex-new-mechanism/results/R805-a-transverse-centre-bound-on-the-true-long-material-annulus.md
+            /topics/visible-flex-new-mechanism/results/R811-eight-marked-arc-lengths-and-an-exact-full-material-ring-retraction.md
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r688_actual_r664_window_collars.py
+            /topics/visible-flex-new-mechanism/scripts/r688_true_caps_and_reference_sections.py
+            /topics/visible-flex-new-mechanism/scripts/r732_closed_ring.py
+            /topics/visible-flex-new-mechanism/scripts/r732_compensated_pulses.py
+            /topics/visible-flex-new-mechanism/scripts/r732_disk_fields.py
+            /topics/visible-flex-new-mechanism/scripts/r732_disk_qualification.py
+            /topics/visible-flex-new-mechanism/scripts/r732_disk_solver.py
+            /topics/visible-flex-new-mechanism/scripts/r732_physical_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r733_inserted_meridian.py
+            /topics/visible-flex-new-mechanism/scripts/r733_physical_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r740_disk_solver.py
+            /topics/visible-flex-new-mechanism/scripts/r740_material_rotation_space.py
+            /topics/visible-flex-new-mechanism/scripts/r740_weak_material_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r742_native_tsqr.py
+            /topics/visible-flex-new-mechanism/scripts/r743_early_material_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r743_native_disk_solver.py
+            /topics/visible-flex-new-mechanism/scripts/r750_annulus_solver.py
+            /topics/visible-flex-new-mechanism/scripts/r750_relative_boundary.py
+            /topics/visible-flex-new-mechanism/scripts/r750_rigid_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/scripts/r760_completed_paid23_prefetch.py
+            /topics/visible-flex-new-mechanism/scripts/r760_meridian_moments.py
+            /topics/visible-flex-new-mechanism/scripts/r775_all_position_columns.py
+            /topics/visible-flex-new-mechanism/scripts/r775_complete_position_qualification.py
+            /topics/visible-flex-new-mechanism/scripts/r775_periodic_material_controls.py
+            /topics/visible-flex-new-mechanism/scripts/r775_receive_shared_material.py
+            /topics/visible-flex-new-mechanism/scripts/r775_same_position_primitive.py
+            /topics/visible-flex-new-mechanism/scripts/r775_true_annulus_data.py
+            /topics/visible-flex-new-mechanism/scripts/r775_two_metric_solver.py
+            /topics/visible-flex-new-mechanism/scripts/r791_complete_meridian_continuation.py
+            /topics/visible-flex-new-mechanism/scripts/r791_gauss_darboux_terminal_field.py
+            /topics/visible-flex-new-mechanism/scripts/r791_true_spatial_meridian.py
+            /topics/visible-flex-new-mechanism/scripts/r796_complete_cartesian_position.py
+            /topics/visible-flex-new-mechanism/scripts/r796_complete_sparse_position_operator.py
+            /topics/visible-flex-new-mechanism/scripts/r796_completed_meridian_material.py
+            /topics/visible-flex-new-mechanism/scripts/r796_darboux_position_lift.py
+            /topics/visible-flex-new-mechanism/scripts/r796_fast_verified_reusable_cartesian_archive.py
+            /topics/visible-flex-new-mechanism/scripts/r796_receive_completed_meridian.py
+            /topics/visible-flex-new-mechanism/scripts/r796_true_material_and_full_shell.py
+            /topics/visible-flex-new-mechanism/scripts/r796_whole_position_solver.py
+            /topics/visible-flex-new-mechanism/scripts/r802_actual_curvature_and_signed_ball_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r802_complete_two_half_annulus_solver.py
+            /topics/visible-flex-new-mechanism/scripts/r802_native_grid_transfer.py
+            /topics/visible-flex-new-mechanism/scripts/r802_original_cartesian_donor.py
+            /topics/visible-flex-new-mechanism/scripts/r802_receive_completed_cartesian.py
+            /topics/visible-flex-new-mechanism/scripts/r802_registered_position_and_all_six.py
+            /topics/visible-flex-new-mechanism/scripts/r802_two_half_gram_operator.py
+            /topics/visible-flex-new-mechanism/scripts/r802_whole_material_qualification.py
+            /topics/visible-flex-new-mechanism/scripts/r802_whole_ring_physical_seeds.py
+            /topics/visible-flex-new-mechanism/scripts/r805_complete_angular_position.py
+            /topics/visible-flex-new-mechanism/scripts/r805_exact_cartesian_column_inheritance.py
+            /topics/visible-flex-new-mechanism/scripts/r805_exact_warm_derivative_resume.py
+            /topics/visible-flex-new-mechanism/scripts/r805_physical_geometry_and_coupled_corrections.py
+            /topics/visible-flex-new-mechanism/scripts/r805_restore_first_warm_failure.py
+            /topics/visible-flex-new-mechanism/scripts/r805_signed_full_odd_second_variation.py
+            /topics/visible-flex-new-mechanism/scripts/r805_unrestricted_annulus_solver.py
+            /topics/visible-flex-new-mechanism/scripts/r805_whole_paired_gram_derivative.py
+            /topics/visible-flex-new-mechanism/scripts/r811_actual_complete_marked_annulus_solver.py
+            /topics/visible-flex-new-mechanism/scripts/r811_completed_native_object_and_nested_payment.py
+            /topics/visible-flex-new-mechanism/scripts/r811_eight_marked_length_roots.py
+            /topics/visible-flex-new-mechanism/scripts/r811_finite_amplitudes_on_the_three_original_material_grids.py
+            /topics/visible-flex-new-mechanism/scripts/r811_full_original_material_ring_operands.py
+            /topics/visible-flex-new-mechanism/scripts/r811_literal_periodic_displacement.py
+            /topics/visible-flex-new-mechanism/scripts/r811_r850_restore_the_third_complete_annulus_checkpoint.py
+            /topics/visible-flex-new-mechanism/scripts/r811_r850_stage_immutable_ancestors_and_run_original.py
+            /topics/visible-flex-new-mechanism/scripts/r811_read_second_complete_material_column_endpoint.py
+            /topics/visible-flex-new-mechanism/scripts/r811_read_third_complete_material_column_endpoint.py
+            /topics/visible-flex-new-mechanism/scripts/r811_receive_natural_R805_angular_material.py
+            /topics/visible-flex-new-mechanism/scripts/r811_registered_ring_state_and_all_controls.py
+            /topics/visible-flex-new-mechanism/scripts/r811_restore_original_material_column_checkpoint.py
+            /topics/visible-flex-new-mechanism/scripts/r811_restore_second_complete_material_column_endpoint.py
+            /topics/visible-flex-new-mechanism/scripts/r811_shifted_true_angular_displacements.py
+            /topics/visible-flex-new-mechanism/scripts/r811_three_gram_rows_and_nested_full_operator.py
+            /topics/visible-flex-new-mechanism/scripts/r811_whole_material_curvature_and_both_ball_signs.py
+            /topics/visible-flex-new-mechanism/scripts/r827_prepare_immutable_cartesian_and_angular_donors.py
+            /topics/visible-flex-new-mechanism/scripts/r827_restore_first_natural_cartesian_block.py
+            /topics/visible-flex-new-mechanism/scripts/r829_stage_the_exact_completed_r827_parent.py
+            /topics/visible-flex-new-mechanism/scripts/r850_read_second_complete_native_archive_and_costs.py
+            /topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py
+            /topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+            /topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py
+            /topics/visible-flex-new-mechanism/scripts/visible_verified_read_only_paid_zip.py
+            /topics/visible-flex-new-mechanism/scripts/r811_r850_restore_the_fourth_complete_annulus_checkpoint.py
+            /topics/visible-flex-new-mechanism/scripts/r811_r850_read_fourth_complete_native_frontier.py
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-fourth-native-annulus-checkpoints-and-separate-material-frontiers.md
+            /topics/visible-flex-new-mechanism/computations/r811-127-fourth-complete-material-checkpoint-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r811-actual127-complete-fourth-original-metadata-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r811-fourth-complete-material-stencil-resume-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r811-actual127-complete-third-material-return-20261129.json
+            /.github/workflows/visible-r811-fourth-127-complete-original-metadata-20261129.yml
+            /.github/workflows/visible-r811-fourth-complete-material-stencil-resume-20261129.yml
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Verify the complete scientific schedule and every previous and current source
+        run: |
+          python - <<'PY'
+          import ast,hashlib,json,sys
+          from pathlib import Path
+          prior=Path('topics/visible-flex-new-mechanism/computations/request-r811-third-complete-material-column-resume-20261129.json').read_bytes()
+          current=json.loads(Path('topics/visible-flex-new-mechanism/computations/request-r811-fourth-complete-material-stencil-resume-20261129.json').read_bytes())
+          assert hashlib.sha256(prior).hexdigest()=='49966c5f9ff8955f1b92b87bcc6872886200c6399caae4ffb17ff504a075125b'
+          old=json.loads(prior)
+          assert len(old['source_sha256'])==127
+          assert all(current['source_sha256'][k]==v for k,v in old['source_sha256'].items())
+          assert current['entry_point']==old['entry_point'] and current['common_parameters']==old['common_parameters']
+          for path,expected in current['source_sha256'].items():
+              val=Path(path).read_bytes()
+              assert hashlib.sha256(val).hexdigest()==expected,path
+              if path.endswith('.py'):ast.parse(val,filename=path)
+          paths=current['source_sha256']
+          local={Path(k).stem for k in paths if k.endswith('.py')}
+          external=set(sys.stdlib_module_names)|{'numpy','scipy','fuse'}
+          for name in ('r811_r850_restore_the_fourth_complete_annulus_checkpoint','r811_r850_read_fourth_complete_native_frontier','r811_r850_restore_the_third_complete_annulus_checkpoint','r811_r850_stage_immutable_ancestors_and_run_original','r827_prepare_immutable_cartesian_and_angular_donors',
+                       'visible_verified_read_only_paid_zip','r811_read_third_complete_material_column_endpoint'):
+              code=ast.parse(Path('topics/visible-flex-new-mechanism/scripts/'+name+'.py').read_bytes())
+              for node in ast.walk(code):
+                  imports=[x.name for x in node.names] if isinstance(node,ast.Import) else [node.module] if isinstance(node,ast.ImportFrom) else []
+                  assert all(x.split('.')[0] in local|external for x in imports),(name,imports)
+          PY
+      - name: Bootstrap the pinned wide-directory uploader
+        run: python topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py bootstrap --receipt "$RUNNER_TEMP/fourth-annulus-upload-bootstrap.json"
+      - name: Reserve the full live checkpoint, future output and kernel transport space
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/r811_r850_restore_the_fourth_complete_annulus_checkpoint.py --case r811 --provider topics/visible-flex-new-mechanism/computations/r811-127-fourth-complete-material-checkpoint-20261129.json capacity --receipt "$RUNNER_TEMP/fourth-annulus-space.json"
+          sudo -n apt-get update -qq
+          sudo -n apt-get install -y --no-install-recommends libfuse2t64 fuse3
+          python -m pip install --disable-pip-version-check --no-cache-dir fusepy==3.0.1 numpy==2.3.5 scipy==1.17.0
+          if [ ! -c /dev/fuse ]; then sudo -n modprobe fuse; fi
+          test -c /dev/fuse
+          test -r /dev/fuse
+          test -w /dev/fuse
+          python -c 'import fuse,numpy,scipy'
+      - name: Authenticate all external material providers and preserve their original accounting
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r811_r850_stage_immutable_ancestors_and_run_original.py prepare --case r811 --provider topics/visible-flex-new-mechanism/computations/r811-112-third-complete-material-checkpoint-20261129.json --ancestor-state r811-new-ancestor-transport
+          --bootstrap "$RUNNER_TEMP/fourth-annulus-upload-bootstrap.json"
+      - name: Recover the whole original live state and verify each current semantic header
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r811_r850_restore_the_fourth_complete_annulus_checkpoint.py --case r811 --provider topics/visible-flex-new-mechanism/computations/r811-127-fourth-complete-material-checkpoint-20261129.json restore --state r811-paid-state
+          --meridian r811-original-r791 --cartesian r811-original-r796 --angular r811-original-r805
+          --bootstrap "$RUNNER_TEMP/fourth-annulus-upload-bootstrap.json" --ancestor-state r811-new-ancestor-transport
+          --capacity-receipt "$RUNNER_TEMP/fourth-annulus-space.json"
+      - name: Open the original immutable operands and resume the unchanged full annulus solve
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r811_r850_stage_immutable_ancestors_and_run_original.py serve --case r811 --source-run 46272391794
+          --scientific-request topics/visible-flex-new-mechanism/computations/request-r811-complete-fixed-material-arc-length-and-two-shells-20261129.json --lane complete-fixed-material-rings
+      - name: Archive all original arrays, new material columns and their actual complete frontiers
+        if: always() && hashFiles('r811-paid-state/input-identity.json') != ''
+        uses: ./.github/actions/visible-original-upload
+        with:
+          name: r811-fourth-complete-native-material-annulus-${{ github.run_id }}-${{ github.run_attempt }}
+          path: r811-paid-state/
+          include-hidden-files: true
+          retention-days: 30
+          if-no-files-found: error
+      - name: Check for an interrupted checkpoint directory
+        id: interrupted
+        if: always()
+        shell: bash
+        run: |
+          if test -d r811-paid-state.restoring; then
+            echo "available=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Retain any interrupted original-byte restoration under its actual path
+        if: always() && steps.interrupted.outputs.available == 'true'
+        uses: ./.github/actions/visible-original-upload
+        with:
+          name: r811-fourth-interrupted-source-restore-${{ github.run_id }}-${{ github.run_attempt }}
+          path: r811-paid-state.restoring/
+          include-hidden-files: true
+          retention-days: 30
+          if-no-files-found: warn
+      - name: Retain original administrative receipts after any result
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: r811-fourth-administration-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/fourth-annulus-upload-bootstrap.json
+            ${{ runner.temp }}/fourth-annulus-space.json
+            ${{ runner.temp }}/fourth-r811-authenticated-metadata/
+            ${{ runner.temp }}/material-r811-third-donor-status/
+            r811-new-ancestor-transport/
+          include-hidden-files: true
+          retention-days: 30
+          if-no-files-found: warn
