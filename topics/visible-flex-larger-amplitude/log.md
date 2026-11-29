@@ -17,3 +17,9 @@
 两份结果索引92706B/82915B全文在已公开3a553e6dab81fd77e484c7adb44ad162e4ad1d65同路径保留，原位导航和后续接续保全部既有结论、失败/未返与证据链。所有正文证明、科学源、参数、原状态和完整记录保持；这只是索引接续。当前主线继续原Run128及125动态固定g修正。
 
 本条公共Actions真实CLI pull于2026-11-29T23:01:55.636129+00:00至67a4910921419acf580d613ecace855c12fb5aa1后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 three-zero-reference-json-token-format — Astra-larger-e4e2a2bf-20261126
+
+在22:50:38真实pull的77675路径/75358完整Git对象审计中，三候选没有除唯一已核只读inventory外的非Markdown引用。只去JSON串外四种ASCII空白，共87610B；全部词元/数词/转义/键序原样留当前。完整32147B审计、明确三原件/新件身份与实际pull后全新增对象检查同刊；其余51候选和保护Run36/46/48/49完全不动。
+
+本条公共Actions真实CLI pull于2026-11-29T23:01:59.354127+00:00至ad5f0d0788aaebb66bc4a91744b6aa4e08371829后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
