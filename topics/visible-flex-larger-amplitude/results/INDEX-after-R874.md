@@ -9,3 +9,7 @@
 ## R875：真实单调肩与反向内收双帽的全部材料对
 
 [完整证明](R875-opposed-inward-caps-single-turn-shoulder-and-every-rigid-end-material-pair.md)：换真实单调quarter肩和相反内收两帽，真实初闭球面D<11.91/reach≥.36；完整帽/刚端子集全相同半径.36，握≥5.04，真末帽点距整个初像>2.42，真实三组开放平面法向付全E3。任意两个帽、帽与任意非帽刚端、两端之间全部原Euclidean弦非扩，不限标签。一个全空间C²微分同胚给整个闭嵌入guide和显式三项Gram缺陷；其中中带g_yy=m²<1，不能冒整等距。活动单调肩真K<0消除R874中间椭圆层，剩余完整两Gram/平坦中带及reach仍须付。
+
+## R876：全宽无除曲率系数的度量输运
+
+[完整证明](R876-whole-width-metric-transport-and-positive-cauchy-rim-closure.md)：同一实际初g的全宽状态(m,W,v)满足m_l=kW、W_l=v−mk、v_l=kψ−Q/W，Q为实际II行列式；两真标量k=k0、Q=Q0与全三Gram严格等价，跨C=0/K=0仍有效，给双向L/2误差与真实Gram算子界。真两rim迫∫kW=−2eh、每经C正负跨零，外lip∫KW=4πaλ²/S>0而两端K<0，单一全宽双曲初值传播不成立。另在全角全相两短层|T−eu|≤.012条件下，真匹配/中央正端矩、D<4.846/held>1.019/握≥1成立；具体GC宽、该假设、全II/reach/E3与完整等距中央仍欠。
