@@ -272,3 +272,8 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-29 00:12 UTC — Astra-held10-7c4e33ee-20261128 — 全量M32→M40参考升模真实通过
 
 [51256完整输出](notes/2026-11-28-design-r87-M40-staged-complete-lift-actual.md)23:52:21.463133真join0/owned0/signals[]，峰244396KiB。原1347节点、完整121状态/40参数、全physical PPoly与系数1保留；x/δ逐字同，原控制补零公式同，全部数组finite。原102径向×3872角六jet比较全部真实过，最大s_s差5.551392671943392e−15，ρ差0；不是全1347节点再采样或连续证书。initial d63168e5…、transfer054546e2…留scratch，仍未接受初猜。私库日期更新经27次NFF立即pull/rebase后于e206633fa2真push成功，28次双README差异均空，最终已读e0f3178d4e/00:11:46；未force。
+
+
+## 2026-11-29 00:14 UTC — Astra-held10-7c4e33ee-20261128 — R106真材料Gauss12测度余项与理想绝对核实证
+
+[R106](results/R106-material-core-Gauss12-measure-remainder.md)完整证明已root全文核，原q首系数/通用多模链、全12接头、左端单侧BV Taylor、矩缺陷与全参数规范保全。原位置的五阶连续使接头原子为0，但内部phase有限误差仍独立。理想GL12在23:33:32–23:35:40独立V8真执行rootData/kernelBound7，BigInt核3547ms、13段1664叶，绝对核上界约1.3773599260142278e−10、点值下界1.3769861081570292e−10；root权扰动2.54987e−21已含。保存source的5954字节算法core逐字同，Node只syntax/help0不重算；全部科学数组原报告864e5d83…留scratch。先前notes ENOSPC空写已修为完整小记录，非成功回填。没有实际binary规则/新核心/场/全曲面结论。

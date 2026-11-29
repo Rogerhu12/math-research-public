@@ -1,0 +1,106 @@
+{
+  "schema": "R106-material-Gauss12-measure-remainder-and-ideal-kernel-actual-v1",
+  "recorded_utc": "2026-11-29T00:02:20.441479+00:00",
+  "proof": {
+    "path": "results/R106-material-core-Gauss12-measure-remainder.md",
+    "sha256": "a9d0d7fad3f14908ec6b51ec8a45b3970103ce6b88d52c81f59f049070c50b8c"
+  },
+  "source": {
+    "path": "scripts/resume_20261128/analytic/gauss12_peano_sixth_kernel.mjs",
+    "sha256": "f546943a4550f000bc75448751665a3ba010f0bdceb523c2373f7bd153badc13"
+  },
+  "actual_ideal_report": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-analytic-work/ideal-gauss12-peano-sixth-actual-20261128/report.json",
+    "sha256": "864e5d833cf0fd6b22bd45993376e2cac5f8062494696ec8dfe76362cf296c85"
+  },
+  "actual_kernel_runtime": "functions.exec isolated V8 exact native BigInt",
+  "actually_executed_functions": [
+    "rootData()",
+    "kernelBound(data,7)"
+  ],
+  "actual_V8_execution_utc_bracket": [
+    "2026-11-28 23:33:32 UTC",
+    "2026-11-28 23:35:40 UTC"
+  ],
+  "elapsed_kernel_wall_ms": 3547,
+  "actual_algorithm_core_bytes": 5954,
+  "actual_algorithm_core_sha256": "375d1245ca02b7de3b2ba4fab021bb9561a664d0d40202e7e019d34399401a25",
+  "actual_core_contiguous_in_standalone_source": true,
+  "actual_ideal_scalar_certificate": {
+    "exact_rational_upper": [
+      "384429516103707936025974579075420818251532441579471842771925893913582709841398709255572361028404876165867397105803259714058017041",
+      "2791060701295130459709403422289937411917982825039301351480922364853654866355448025572573634740852091753328082968062123264772870253880279040"
+    ],
+    "exact_rational_lower_from_evaluations": [
+      "77374878965000396323781150028865486453170682475313762714868672715229520549837885527535729986977622830928686933237211013719722969244813917",
+      "561914739056878601648687501362769935034747665679694807154648252732566912987557811621655098551428554808768847601853192121180635622271891355132231680"
+    ],
+    "decimal_upper_presentation": 1.3773599260142278e-10,
+    "decimal_lower_presentation": 1.3769861081570292e-10,
+    "exact_node_weight_perturbation": [
+      "3493729505555518139867854411",
+      "1370157784997721485815954530671515330927436759040"
+    ],
+    "decimal_perturbation_presentation": 2.5498738494277342e-21,
+    "pieces": 13,
+    "bisection_depth": 7,
+    "complete_Bernstein_leaves": 1664,
+    "ideal_total_weight_one_enclosed": true
+  },
+  "simpler_exact_bounds": {
+    "strict_lower": [
+      "1376986",
+      "10000000000000000"
+    ],
+    "strict_upper": [
+      "137736",
+      "1000000000000000"
+    ],
+    "compared_to_actual_exact_output": true
+  },
+  "root_isolation": {
+    "positive_roots": 6,
+    "complete_real_roots_by_even_parity_and_degree": 12,
+    "grid_denominator": 128,
+    "bisections_per_positive_root": 64,
+    "outward_weight_bits": 80
+  },
+  "bound_material_sources": [
+    {
+      "path": "scripts/resume_transfer/material_flattened_support_core.py",
+      "sha256": "1d655f2bdad53e1d320c1115a9873abe399a9b7ba930722c415d02dedb9b1f20"
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/shared-source/notes/fixed_metric_mode3_core.py",
+      "sha256": "a529904e265ddc95635c6c6601ea173eb0e1383a75e458d3eaee024fe7078ead"
+    }
+  ],
+  "checks_after_actual_V8_execution": {
+    "source_and_report_SHA_verified": true,
+    "algorithm_core_exact_text_verified": true,
+    "node_syntax_exit_code": 0,
+    "node_help_exit_code": 0,
+    "kernel_reexecuted": false,
+    "source_model_or_Jacobian_calls": 0
+  },
+  "scope": {
+    "conditional_measure_error_identity_proved": true,
+    "complete_physical_support_parameter_chain_proved": true,
+    "nested_integral_error_contract_proved": true,
+    "exact_endpoint_collar_formula_proved": true,
+    "floating_left_collar_moment_defects_retained": true,
+    "ideal_Gauss12_kernel_absolute_bound_paid": true,
+    "actual_binary_Gauss_nodes_or_weights_evaluated": false,
+    "actual_core_floating_error_certificate": false,
+    "new_BVP_accepted": false,
+    "fixed_metric_Cauchy_proved": false,
+    "complete_surface": false,
+    "regenerable_root_weight_polynomial_arrays_saved_in_git": false
+  },
+  "initial_note_write_history": {
+    "first_note_write_failed_ENOSPC": true,
+    "proof_was_complete_before_failure": true,
+    "empty_note_not_treated_as_complete": true,
+    "write_completed_after_parent_confirmed_disk_available": true
+  }
+}
