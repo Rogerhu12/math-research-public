@@ -30,7 +30,6 @@ root于2026-11-29T21:52:25.731088+00:00在公共Actions临时partial sparse clon
 <!--run124-fixed-analytic-guide-complete-spheres-enriched-forward-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-enriched-forward-46296788551-1.json) 双README真pull e962d1af5fd3eb43225f723a85e1ac1bcf627bd0
 
 - **125正式源参。** 9科学输入、10控制及request/delivery全部本条main推送触发3家18训练/9冻结refit/207末相21整网；.130真拱付全角端距，非零词须付曲率/全g，实际run/PID待官方首返。126被R1031真反法球排且未跑；127被R1042真实帽唇符号疑点搁置，129新帽独立prepared；128原4家完整包待刊。
-<!--run121-compensated-common-rotation-middle-gc-->121 [实测](notes/run121-compensated-common-rotation-middle-gc-46285742402-1.json) 双README真pull ba4a3f825612bfd727ed3e5f83ee28c35fc74262
 <!--run123-strong-end-expanded-affine-annuli-long-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-long-gc-46292713295-1.json) 双README真pull af14f8738742f642a553c6f010d62f355cb90177
 <!--run123-strong-end-expanded-affine-annuli-middle-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-middle-gc-46292713295-1.json) 双README真pull 5dc72761b150e68392e136a4316baa8bd1b6494b
 <!--run123-strong-end-expanded-affine-annuli-short-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-short-gc-46292713295-1.json) 双README真pull 3e2d4523056978c202835bb3d57c93ffd9400908
@@ -42,3 +41,4 @@ root于2026-11-29T21:52:25.731088+00:00在公共Actions临时partial sparse clon
 <!--run121-compensated-common-rotation-long-gc-->121 [实测](notes/run121-compensated-common-rotation-long-gc-46285742402-1.json) 双README真pull 0ee0df70ea8857cc76d9c1c9f409aa22783292f1
 <!--run122-curved-dwell-true-metric-triples-long-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-long-gc-46287467262-1.json) 双README真pull e468be1d42a4e394741f0e076f536fc0230fd3b9
 <!--run122-curved-dwell-true-metric-triples-short-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-short-gc-46287467262-1.json) 双README真pull 2678906fdc9f4fba6bfa91a4a6d7501de229d252
+<!--run121-compensated-common-rotation-middle-gc-->121 [实测](notes/run121-compensated-common-rotation-middle-gc-46285742402-1.json) 双README真pull 62b84c534c350567af969a17c3ec0c366d2edc12
