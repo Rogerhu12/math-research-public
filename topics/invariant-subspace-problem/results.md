@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜degree2第二原均值因子Δ2整零面闭。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-n-Z-plus-two-delta-T-plus-four-a-square-exclusion.md)：四mean误差精确运输，保a两号；四个真三次节点偏导含零点γ³项，显式−1536组合保全厚度返一次Qy，最终完整和式返2γ³。只排Δ2，未把条件参数化外推裸n4α面。
+
 - **2026-11-29｜特殊Z、活动简单零根的整个五坐标分歧关联为空。** [完整证明](results/R150-appendix-unit211-Z-zero-infinity-active-zero-root-entire-five-coordinate-cusp-exclusion.md)：原五行split核付κ，真实支撑定位式保A²厚度；各精确面由旧A整证、原jet及两完整K余式/判别式普通单位闭合，再乘回。无需pa2；节点型及原U图外保留。
 
 - **2026-11-29｜三邻非零矩的准确插值/碰撞图与原六次幂界。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-nonzero-moment-interpolation-and-sixth-power-collision.md)：原零节点矩等价于½(ev0+ev1)的三次矩；非1开图普通付差并给四权，vC1闭面理想准确(ε,L,Sx²)。同一16P保S差商及原一jet后，前六系数递推与原五列左逆给x⁶=0；保全部厚度及其它物理条件。

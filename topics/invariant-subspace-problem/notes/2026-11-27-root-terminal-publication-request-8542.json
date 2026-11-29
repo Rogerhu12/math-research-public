@@ -1,14 +1,15 @@
 {
-  "message": "ISP: close the entire actual five-coordinate tangent association at special Z with active simple root",
-  "parentCommit": "faaa8864231b55074d7d772e48687950be532f9b",
+  "message": "ISP: exclude the full second mean factor with all four original activity cubics",
+  "parentCommit": "016f46c764eed600b0e61b9e7d018f9fbe87b7e4",
   "rulesGitBlobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
   },
   "allowedPaths": [
-    "topics/invariant-subspace-problem/results/R150-appendix-unit211-Z-zero-infinity-active-zero-root-entire-five-coordinate-cusp-exclusion.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-special-Z-entire-cusp-3435-8542.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-special-Z-entire-cusp-3435-8542.md",
+    "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-n-Z-plus-two-delta-T-plus-four-a-square-exclusion.md",
+    "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-nonzero-moment-interpolation-and-sixth-power-collision.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-zero-degree-two-Delta2-unit-3440-8542.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-zero-degree-two-Delta2-unit-3440-8542.md",
     "topics/invariant-subspace-problem/HANDOFF.md",
     "topics/invariant-subspace-problem/open.md",
     "topics/invariant-subspace-problem/results.md",
