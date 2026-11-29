@@ -97,3 +97,5 @@ R805完整658/3250实列、328/1624全奇有号二次型、三真实网的精确
 R811[八个真实标记弧与整圈修正](results/R811-eight-marked-arc-lengths-and-an-exact-full-material-ring-retraction.md)经两次全文复核：八独立长度根保所有硬材料标，以同一C²全圈反标精确给周向Gram；完整五导和真六迹、原参考量化根支、τ=0原全J严格恒等均明确。有限实现须实测同一代表，径/混Gram、宏观和reach仍待求。
 
 R812[同一真实材料谱流](results/R812-one-material-flow-for-all-true-axial-and-coupled-high-spectra.md)经两人全文审：保真2/3核的单一径重标流对全部足高轴模给正j²谱斜率；同一参数得任意正幂轴逆界。对同一真实非轴试件，真全径dyadic角壳逆≤C log²J、全高前缀≤CJ²log²J。均保两无限帽；尚未推出全无限非轴逆、非零全壳或宏观资格。
+
+R778[原31步/完整59744件](notes/2026-11-29-r778-original-paid31-and-stage-two-column-pair.md)及全费已收，原9.946GB ZIP含完整不变首代及25122新raw。精确接收器两审通过，当前66对已付列全保，下一仅s02_t0_i0_col_132_134；原62科学身份与2400秒不变，95分钟只保运输余量。先发源、后发实际请求，仍未合格。
