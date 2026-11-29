@@ -168,3 +168,9 @@
 - σ0上24c²Le=bPe、12c²L0=−bP0、R3组合按完整mean返回；固定4+3 Sylvester模5无核，adj字面定义原非零整数证书。
 - 有限差幂与已付c的普通清除回三mean/PD及α，整λ支付α单位，原所有厚度保；0程序。
 - λ旧全12 FIRST结果仍仅必要B38，不改其源/支持/实际回执；继续完整B38正D幂与独立D0 C8整域。
+
+2026-11-30 06:33 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 独立D0原输入已完整写读：仅k=4qb/d1和旧Lx，全部12真四点来源、实际den与16C8=d1²C普通原组合先返；不添α新单位，不复跑泛B38目标。
+- 完整C8全QQ因子乘回、每域全部12先成后固定序生成，只用原support；未付整f^m保留，域内1须先实际base ordinary12/den返回。
+- 每域原重数和全部乘积粘合用准确差幂/乘积式的完整有限DAG，所有base叶实际展开核对，巨大总乘子明确未展开。数学0预执行，仅AST204与文件hash。
+- 新增课题外workflow invariant-subspace-8542-nzero-lambda-dzero-c8-first.yml，唯一120秒/1GiB/外135；先实际pull查README，actual待；B38另保共同D正幂避免扩大C8余图。

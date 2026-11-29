@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **执行前登记／λ=−µ的D0整C8、全部QQ域及十二原来源FIRST** — [2026-11-29-three-neighbor-nzero-lambda-minus-mu-Dzero-whole-C8-twelve-originals-first-8542-input.md](notes/2026-11-29-three-neighbor-nzero-lambda-minus-mu-Dzero-whole-C8-twelve-originals-first-8542-input.md)：source d0fd434f/27764B/SHA91d15b66，input5f62069a/10233B/SHA29c5ac79；全部12先成且C8原组合展开回乘，一次完整factor+每个整QQ域固定12标签；base实际num/den身份后，原重数及全glue保明确有限普通DAG。静态AST204节点而数学0次，唯一120s/1GiB/135，不倒D或选根，actual待。
+
 - **已证明／λ=−µ整支的D列常数项α为原单位** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-lambda-minus-mu-constant-D-coefficient-zero-face-is-empty.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-lambda-minus-mu-constant-D-coefficient-zero-face-is-empty.md)：σ0面只用三原mean+完整PD；真付c后两线性恢复，24c²Le=bPe、12c²L0=−bP0及R3=6Pe+(1−12b)P0，固定7阶整数伴随非零mod5返普通常数。全部差幂/清分母回原标签保非约化厚度，不倒D、不迁κ0，0数学执行。
 
 - **已证明／Z=2、−6 活动简单零根分歧时另一简单活动 U 值为单位** — [R150-appendix-unit211-Z-two-minus-six-active-simple-zero-other-activity-nonzero-U-value.md](results/R150-appendix-unit211-Z-two-minus-six-active-simple-zero-other-activity-nonzero-U-value.md)：完整原F=l·g保一次l；C=S的三个真实读数固定同β，Q3/Q3′经QQ2整域adj返普通1。有限/∞、A−S分母的原支撑回升及全部厚度完整，故新三阶零图h=0时真付k；保持一般a_tr，不借旧W或4Z+B的单位。0数学执行。
