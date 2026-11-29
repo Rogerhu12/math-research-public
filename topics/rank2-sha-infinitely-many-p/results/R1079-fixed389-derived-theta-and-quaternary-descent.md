@@ -458,3 +458,28 @@ $$
                  =\chi_5\big(N_{\mathbf F_{25}/\mathbf F_5}(x)\big).
 $$
 平方源于 $F/\mathbf Q$ 在 $5$ 的分歧指数二。这个局部角色在 $\mathbf F_5^\times$、$\mu_3$ 上平凡，且 $N_{\mathbf F_{25}/\mathbf F_5}(t\bmod\mathfrak b)=3/4=2\bmod5$，给负号。故此角色精确给非极大阶的属差。由此在 $F$ 作环类比较时，两父之和与这个带 $\eta|_{G_F}$ 扭的差保留为不同分量。原有理曲线在 $F$ 上的自然限制可传递通常 Selmer 类，却不能据此将其未扭分量的零传给该差。
+
+## 16. 原单素导数的二阶 Witt Hecke 模与管常数消去
+
+取 R136 的 $E=389{\rm a}1$、$\phi:X_0(389)\to E$ 及 $K=\mathbf Q(\sqrt{-7})$，固定位于 $389$ 上的 Heegner 方向。取除固定有限集合外惰于 $K$ 的好普通素数 $p>5$，规定 $a_p(E)\not\equiv\pm1\pmod p$，$E[p]$ 绝对不可约。R136 已证明固定父点 $x_1$ 有 $\phi(x_1)=O$，且 $\phi^*\omega_E$ 在此处的值为固定非零代数数，在所取 $p$ 为单位。R144 已使用 Zhang 的原 Kolyvagin 系统。下面取辅助素数 $q$ 惰于 $K$、$q+1\equiv a_q(E)\equiv0\pmod p$，与 R139、R144 关于辅助范数一簇的 $p\nmid a_\ell$ 条件不同。
+
+### 原仿射变形模和真 Hecke 作用
+
+令 $k=\overline{\mathbf F}_p$，$\mathcal S$ 为带循环 $389$ 阶子群的超奇异椭圆曲线的几何同构类。其粗模点均在 $\mathbf F_{p^2}$ 上；可选具有标量 $p^2$-Frobenius 的超奇异模型，其所有几何循环 $389$ 阶子群均定义在该域。对每个 $s$ 取带约化识别的 $W_2(k)$ 变形，所得集合是沿着模叠切线的一维仿射空间，因为 $389$ 与 $p$ 互素，循环 $389$ 阶标记唯一提升。取每个仿射直线的所有仿射线性函数中固定于 $\mathrm{Aut}(s)$ 的部分，直和记 $\mathcal W$，管内取常数的子空间记 $\mathcal C=k^{\mathcal S}$。这里沿模叠操作等价于先加固定素于 $p$ 的细水平再取遗忘此水平的甲板不变量。例如可取全三级且 $p>5$，所有相关稳定子阶均为单位。对 $\ell\nmid389p$，每个特定的 $\ell$ 阶循环核唯一提升，所得目标变形是原变形的仿射函数，其线性部由该同源在切线上的同构给出。故真正 $T_\ell$ 保持 $\mathcal C\subset\mathcal W$，逐核一次计数。由互异素数的真双同源交换，生成有限维交换代数 $\mathbb T\subset\mathrm{End}_k\mathcal W$。
+
+写 $u=\#E(\mathbf F_{p^2})$。任一上述几何 $W_2$ 点 $x$ 都有 $[u]\phi(x)\in\ker(E(W_2(k))\to E(k))$。经 $pW_2(k)\simeq k$（送 $p[t]$ 到 $t$）和所定不变微分 $\omega_E$，定义
+$$
+ L(x)=\frac{\log_{\omega_E}([u]\phi(x))}{pu}\in k .
+$$
+在平方零理想上形式对数只是线性项。$L$ 的斜率是 $\phi^*\omega_E$ 的真正切向值 $k_s$。在实际 $\mathbf F_{p^2}$ 有理 CM 管内，这一式恰给 $E(\mathbf Q_{p^2})/p$ 的原有限对数。对每个好 $\ell$，$T_\ell L=a_\ell(E)L$，因为 $T_\ell$ 在固定尖点 $\infty$ 的像为 $(\ell+1)\infty$，而 $\phi$ 从原 Jacobian 商得到。R136 给 $k_{s_0}\ne0$，$s_0$ 是 $x_1$ 的约化。这里的 $L$ 是真实 Hecke 本征函数。
+
+管常数的整数 Hecke 格是带循环 $389$ 阶子群的经典超奇异 Brandt 函数。特征零非 Eisenstein 部分经 JL 为权二、平凡 Nebentypus、$p$-new、级整除 $389p$ 的形式。可用两成分模曲线 $X_0(389p)$ 的 $\mathbf Z$-角色群识别其度零部分，其余一维为 Eisenstein；或直接用有向 Eichler 理想类。参见 Ribet, *Bimodules and abelian surfaces*, §§2–4，及 Kohel, *Hecke module structure of quaternions*, §§3–4。若原远离 $389p$ 的剩余特征 $\mathfrak m_f$ 出现在 $\mathcal C$，则在上述整数格的有限平坦 Hecke 像中，它有一个特征零极小素提升：取联合本征特征的整数阶，无 $p$ 扭，在一个极大理想下取极小素，由整性其特征为零。剩余绝对不可约排除 Eisenstein。所余新形式 $g$ 在 $p$ 是 Steinberg，$a_p(g)=\pm1$。普通局部表示的两个剩余惯性特征为 $\omega$、$1$，前者非平凡。其唯一一维未分歧商的算术 Frobenius 为 $\overline{a_p(g)}$；确实普通特征零上三角表示的对角是 $\chi_{\rm cyc}\eta^{-1},\eta$（此处 $\eta$ 未分歧，$\eta(\mathrm{Frob})=\pm1$），在任意稳定格取子线的饱和交即可逐项约化。对 $f$ 的同一普通序列，该商的 Frobenius 为单位根的约化 $a_p(E)\bmod p$。普通局部表示定理可见 Wiles, *On ordinary $\lambda$-adic representations associated to modular forms*, Thm. 2.2.2。全局 Chebotarev、Brauer–Nesbitt 和绝对不可约给两剩余表示真正同构，故这两个唯一未分歧商同构，与非异常条件矛盾。
+
+现在在实际 $\mathbb T$ 作 Artin 局部分解，令 $e$ 为 $\mathfrak m_f$ 分量的幂等元。于是 $e\mathcal C=0,\ eL=L$。任取各管仿射原点，写 $t_s$ 为相对该原点的切坐标，则
+$$
+                     L=e\big((k_st_s)_{s\in\mathcal S}\big).
+$$
+若某管有额外自同构且 $k_s\ne0$，其切作用必平凡，因为 $k_s$ 是不变余切向量。素于 $p$ 的有限群在斜率为一的仿射群中也只能平凡作用；若 $k_s=0$ 则零函数本身不变。因此任意所选原点均可入式。$e$ 是有限个好 Hecke 算子的多项式。由普通整数 Hecke 乘法律可以写作有限和 $\sum_m c_mT_m$，其中 $p389\nmid m$，$T_m$ 按全部 $m$ 阶有限子群求和（允许非循环）。下取 $q$ 避开这些 $m$ 的支撑。
+
+原始参考：[Ribet, Bimodules and abelian surfaces](https://math.berkeley.edu/~ribet/Articles/bimodules.pdf)，[Kohel, Hecke module structure of quaternions](https://www.i2m.univ-amu.fr/perso/david.kohel/pub/hecke.pdf) §§3–4（尤其四元数 Hecke 格与角色群的比较），及 [Wiles, Invent. Math. 94 (1988), 529–573](https://doi.org/10.1007/BF01394275) 的普通局部表示定理。此处只用普通上三角序列；本段已逐项说明从稳定格约化到唯一未分歧商的推论。
+

@@ -181,3 +181,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1079 §15：实二次基变换保留原两父及确切属导子
 
 **已证明。** 在F=Q(√5)、H=FQ(√−3)，最大阶类数一，但原OF·OK的真实导子为(√5)，其阶类群恰二。原非主父延至最大阶虽主，在实际非最大阶仍非主；模5四阶角色的真实限制精确给属差，不能将原有理未扭Selmer零转给该差。 [完整证明](../results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。
+
+### R1079 §16：原二阶Witt的真Hecke模及管常数消去
+
+**已证明。** 固定389a1/K=Q√−7的原父点给真实W₂仿射Hecke本征函数L。普通非异常条件通过p-new局部未分歧商排除管常数中的原剩余特征，故实际有限Hecke幂等元e满足eC=0、L=e(k_s t_s)；全部同源按真实核计数，未用标量权四投影。 [完整证明](../results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。

@@ -289,3 +289,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R295 §76：原非单位情形的四倍窗三角分离
 
 **已证明。** 真D提高混合整权d=p+1。原s_d非单位时b₂∈p²、b₃∈p；仅用4d射流模p³逐次分离b₄ modp、b₃/p modp及b₂/p² modp，全部高尾和提升误差均已支付。末值非零即原b₂≠0，尚未证明这对无穷p成立。 [完整证明](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
+
+### R1079 §16：原二阶Witt的真Hecke模及管常数消去
+
+**已证明。** 固定389a1/K=Q√−7的原父点给真实W₂仿射Hecke本征函数L。普通非异常条件通过p-new局部未分歧商排除管常数中的原剩余特征，故实际有限Hecke幂等元e满足eC=0、L=e(k_s t_s)；全部同源按真实核计数，未用标量权四投影。 [完整证明](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。

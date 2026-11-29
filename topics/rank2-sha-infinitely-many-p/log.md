@@ -360,3 +360,7 @@ K=−15的两个父均权一，靶属周期由两固定二次扭的精确L/Ω=4�
 ### 2026-11-29 15:17:45 UTC — R295 §76
 
 真D提高混合整权d=p+1。原s_d非单位时b₂∈p²、b₃∈p；仅用4d射流模p³逐次分离b₄ modp、b₃/p modp及b₂/p² modp，全部高尾和提升误差均已支付。末值非零即原b₂≠0，尚未证明这对无穷p成立。 [全文](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。单结论即推；备用API公开b44a82f24ec4ede792db0e3f82f291e0bea6482f、私库823388ea38aa6f0596559f39a7abb9c91f87cd08，四README/QUEUE保持；最新实际pull公开14:53:03/私库14:53:10，14:57执行器再次断连。
+
+### 2026-11-29 15:36:25 UTC — R1079 §16
+
+固定389a1/K=Q√−7的原父点给真实W₂仿射Hecke本征函数L。普通非异常条件通过p-new局部未分歧商排除管常数中的原剩余特征，故实际有限Hecke幂等元e满足eC=0、L=e(k_s t_s)；全部同源按真实核计数，未用标量权四投影。 [全文](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。单结论即推；备用API公开db36f689b6fdeb524bde14c749e99419bfc8e76a、私库044ec3d30e4ca187962df25f99e1cafe2f26f937，四README/QUEUE保持；最新实际pull公开14:53:03/私库14:53:10，执行器仍不可用。
