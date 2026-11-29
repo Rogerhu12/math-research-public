@@ -241,3 +241,12 @@
 - R1375已真推bd18df2a497c43c6a2dba303b95cab3294d0ed80，父d271fd4f59d123e8a7071cb85bc1705c6a73eacd，12:19:10Z最终真实pull、两README空diff。首push非FF即rebase，第二次成；all4同步clean，H/open逐字前态归档。
 - 本次首次写新H归档时工作卷满，仅出现未跟踪部分归档；原四入口未变。核tracked全clean后，将R≤1100的951个旧result仅移出稀疏工作副本，Git对象/历史完整保留，释放约12MB，随后可用43MB；旧文改用git show HEAD:路径。重写完整归档后继续提交。
 - 本push规则：本地真实pull至 eb1ae5bc32b655f4e042dcf87c8ff72986d802ca（2026-11-29T12:24:45Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1374 原source相位及全整盘读数
+
+- root全文独核9e0297163b9e80d29b3a3aecaaa937d25cdaad66，O2全文cross PASS。root重读R378/R1021全部源图及R1197原λ₀；实际j0 CM作用p完备化给同一BT的O_(p²)整作用，从完整framing固定点及非平凡角色严格得u_src(CM)=0，和v_src同零。不能只凭模p相同而漏独立p常数。source最小权p(p−1)、后续差p²−1、varpi²=π₀给pR；非线性误差π₀^(mp)与p皆超过m²，所需整个坐标精度已付。
+- ordinary分量a=b^p只锁d³=c₁^(3p)的残首系数；正文明确在k中，任意W提升差p越界。Cartan Dickson首项及p+1间隙给真正d z_CM/d t_D，粗参数t_D=V³不混V或period。亲读R1208§9与R1209§2真实B_good/τ/c₁，用c₁^(p+1)=A₁⁻²精确得到θ=3A₁⁶，未把γ本身放进Fp或换fine根。
+- 亲读R1209§3/§9、R1213§4及R1214§6–7：全部mixed normal并非前jet已零的条件旗标，positive真实A方向保Ω_A=π₀H_A。Θ完整极支每次差p+1，top primitive先减真常数；其余h与唯一normal N_k+3mh=m²对应。三个下降阶乘/积分分母、−4/3和实际返回−3γ²的全段合并均逐式核清，原全轮廓是同一Lλ−L0。
+- 亲读R1233.6/.14、R1273§§1–5及R1307§§5,7；自然评价固定ε_pol、原ε∞和ambient全部两行后才限制到I/pI。L0(𝕌/𝕍)的对偶和给bar y/bar x₀，ηbar x₀−ξbar y由整乘法为零，即使I/pI→R/pR有核亦成立。非零剩余盘可逐盘选择饱和whole-MW行，[z₁]另控制w∈pZp；这个较弱共同根门尚待排除，不宣O4完成。
+- R1376已真推9e3cda2dc88e537c611a668789e1057c58ee9bbc，父eb1ae5bc32b655f4e042dcf87c8ff72986d802ca，12:24:45Z真实pull、两README空diff、首次push成，all4clean。H/open逐字前态归档，所有旧精度与run保留。全文纸面。
+- 本push规则：本地真实pull至 3e919b858ef80954f75f2d896592723c7097d7d2（2026-11-29T12:32:34Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

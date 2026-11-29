@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原source相位与真实整CM盘的完整Möbius轮廓（已证明）**：[R1374](results/R1374-original-source-CM-phase-and-complete-disc-profile.md)：原j0 CM形式群的O_(p²)作用锁fine参数同一整零截面；源Dickson式模π₀^(m²+1)成立，原z_CM=λ₀t_D+O(t_D^(2n+3))。同一good相位给c₁^(p+1)=A₁⁻²、θ=(β₀³λ₀)⁻¹=3A₁⁶∈Fp×。全部mixed normal与真实A方向归一一起给H̄_ΩT=C_CM(Lλ(T)−L₀(T))，λ³=θw。原整ambient两行在I/pI准确成为ε_pol ε∞⁻¹ C_CM Lλ(η𝕍−ξ𝕌)；L₀由整yx₀−x₀y严格为零，未假I/pI→R/pR单射。对每个非零λ指定值非零及[z₁]非零即可排整个原p³盘，允许各剩余盘选不同原饱和行；这些共同根与更强末列条件仍未排。
+
 - **原Beta两输入的共同四次盖、倍二留数及全截断修正（已证明）**：[R1376](results/R1376-original-Beta-common-quartic-cover-and-elliptic-doubling.md)：原终止B在φ=x(x+2)³/(2x+1)³上满足完整四面体式，必留2^(2k)x^(4k−1)末项。φ是同一Eβ倍二，真A=Z−W的两个−p−1 Cartier槽各为零，原E[AB]准确等于(1376.2)指定留数；原属四盖给ωβ=(v₀/2)ηh、反演−(v₀/2)η⁻¹h，保v₀^p=−v₀。Gauss全输入的立方变换经原方程自证；真正h_N全身份给两个固定CM单根，而原低截断T满足T(x)+T(−x−2)=[x(x+2)]^kL_N，L_N两端准确为−4^kb_k/8b_N。两物理角色权及实际第四留数非零仍待。
 
 - **全部非超椭圆费马商上的原六点非挠迹（已证明）**：[R1375](results/R1375-original-nonhyperelliptic-Fermat-six-point-traces.md)：p>37时原实际六点在全部非超椭圆商k上的指定Z_k=[Σq_k(σP)−6O]均为非挠有理类。δ本征截面的三尖赋值在半径6六边形，任二det被p整除且≤36，迫全共线；由Bézout取得同一f后原六值至多三种。实际A₂评价模根单位单射及三指数互异却迫六值全异。R1302全部原假设下再合增广注入，原六类为完整正则表示；R1366 TU.5仅消费几何迹，并由[p]Q非挠实际排j0/1728。含R1373立方特例；未证与固定GR二次迹独立，未排c0。
