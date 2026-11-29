@@ -1,0 +1,311 @@
+{
+  "schema": "isp-8542-small-actual-seven-original-scalar-v1",
+  "session": "Astra-ISP-8542378f-20261127",
+  "scope": "W/b0 f=0 residue chart at p=1009; only necessary pure-weight support",
+  "source": {
+    "basename": "2026-11-29-unit211-W-b0-f-positive-full-NV-same-sigma-four-columns-original-adjugate-mod1009-8542.py",
+    "gitBlob": "a99f8320b611cdd7ed8ccbf5f9404983a5d64c4b",
+    "sha256": "1c9b677d6dec15cb68ece0e32a17eedb0ed9299a8e36bf210f2091dd6f15053e",
+    "bytes": 21288,
+    "commit": "6576d2cac382fb3527688b91d0fe0fa0266566e4",
+    "inputGitBlob": "4ac0c697b01c009b631b98db98c5fc6e8ddc6914",
+    "supersededDraftNeverPublishedOrExecuted": "6a92a5b2530a9794dfee7c33819e626d61ff8361"
+  },
+  "execution": {
+    "kind": "local Linux terminal Python",
+    "actionsRun": null,
+    "startedUTC": "2026-11-29T01:23:41.806179+00:00",
+    "finishedUTC": "2026-11-29T01:23:46.415305+00:00",
+    "elapsedSeconds": 4.609108472999651,
+    "maxRSSKiB": 45684,
+    "exitCode": 0,
+    "sourceInvocations": 1,
+    "innerSeconds": 120,
+    "memoryGiB": 1,
+    "outerSeconds": 135,
+    "outerTimeout": false,
+    "python": "3.12.14",
+    "pythonFlint": "0.9.0",
+    "readCommit": "6576d2cac382fb3527688b91d0fe0fa0266566e4",
+    "driverPerformsNoPull": true,
+    "rulesGitBlobsRead": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    }
+  },
+  "evidence": {
+    "fullReceiptGitBlob": "030c1ff2ae84fb5c0f512e672f2946dab068fa44",
+    "fullReceiptBytes": 22063,
+    "fullReceiptSHA256": "5f3318dc2de0e9806e199e6230ae7757d429a95475cd0d8a6606ef74128b4399",
+    "stdoutBytes": 13838,
+    "stdoutSHA256": "4b63c247cedf1c2c5c44931d4a7e70971a5461aec6186271028ce49330ef6cae",
+    "mathematicalRecords": 6,
+    "stderrBytes": 0,
+    "unparsedStdoutCount": 0,
+    "review": "Read all six actual records and existing raw stdout; exact source/hash verification; no mathematical re-execution"
+  },
+  "fixedColumns": [
+    "q2",
+    "same_sigma_H",
+    "complete_NV",
+    "sigma_complete_NV"
+  ],
+  "basis": [
+    "1",
+    "lambda",
+    "sigma",
+    "lambda*sigma"
+  ],
+  "originalNames": [
+    "true_E1",
+    "true_EB_even",
+    "true_EB_odd",
+    "original_q2",
+    "original_qSigma",
+    "original_H",
+    "complete_raw_N4_V"
+  ],
+  "checkpointTimes": [
+    {
+      "stage": "new_f0_full_NV_same_sigma_complete_raw_seven_input",
+      "seconds": 0.26238991399804945
+    },
+    {
+      "stage": "new_f0_full_NV_four_same_sigma_original_columns",
+      "seconds": 0.44699156299975584
+    },
+    {
+      "stage": "new_f0_full_NV_four_column_old_denominators",
+      "seconds": 0.6606258499996329
+    },
+    {
+      "stage": "new_f0_full_NV_only_fixed_four_adjugate_coordinates",
+      "seconds": 0.721517641999526
+    },
+    {
+      "stage": "new_f0_full_NV_complete_seven_original_uncancelled_scalar",
+      "seconds": 1.7938757069969142
+    },
+    {
+      "stage": "new_f0_full_NV_same_sigma_original_scalar_complete",
+      "seconds": 4.54218177799703
+    }
+  ],
+  "profiles": {
+    "uncancelled": {
+      "bytes": 200348,
+      "degrees_u_k": [
+        128,
+        149
+      ],
+      "sha256": "0cacf0d28a99449f244ce0725e2b9818b9d69f914c86a07f16d3b361b661153e",
+      "terms": 14008,
+      "totalDegree": 226,
+      "zero": false
+    },
+    "commonAllSeven": {
+      "bytes": 33993,
+      "degrees_u_k": [
+        52,
+        63
+      ],
+      "sha256": "e157f3ac13f828fd9396441678ddc7b3c255e066a7074332451bc835975a1163",
+      "terms": 2487,
+      "totalDegree": 97,
+      "zero": false
+    },
+    "ordinaryTarget": {
+      "bytes": 65478,
+      "degrees_u_k": [
+        76,
+        86
+      ],
+      "sha256": "87f9fcb6d7448be76d550aea50403616d104369c09bb4d45cdbba847541bdc8a",
+      "terms": 4769,
+      "totalDegree": 129,
+      "zero": false
+    },
+    "removedPaid": {
+      "bytes": 2085,
+      "degrees_u_k": [
+        15,
+        15
+      ],
+      "sha256": "a92fe99cec7d9968356bc9d4d1837c86452b1dfa8233c5d35d33d2f8e629ca63",
+      "terms": 165,
+      "totalDegree": 25,
+      "zero": false
+    },
+    "normalized": {
+      "bytes": 43905,
+      "degrees_u_k": [
+        61,
+        71
+      ],
+      "sha256": "f8e2a7a2a0604eb3273b380d6044d89236dbcf65f3f603fa0880f8e614b10c71",
+      "terms": 3226,
+      "totalDegree": 104,
+      "zero": false
+    }
+  },
+  "paidLayers": [
+    {
+      "gcdLayers": 3,
+      "paidSupport": "u"
+    },
+    {
+      "gcdLayers": 2,
+      "paidSupport": "e"
+    },
+    {
+      "gcdLayers": 1,
+      "paidSupport": "k"
+    },
+    {
+      "gcdLayers": 1,
+      "paidSupport": "ell"
+    },
+    {
+      "gcdLayers": 2,
+      "paidSupport": "M"
+    },
+    {
+      "gcdLayers": 1,
+      "paidSupport": "Phi"
+    },
+    {
+      "gcdLayers": 3,
+      "paidSupport": "Ast"
+    }
+  ],
+  "ordinaryMultiplierProfiles": [
+    {
+      "lambdaDegree": 2,
+      "sigmaDegree": 1,
+      "nonzeroCoefficients": 5,
+      "coefficientProfileSHA256": "a107105e26197eb789237c34bca780ae81809d4ff8caef9d9f4f196e6713bfc4"
+    },
+    {
+      "lambdaDegree": 2,
+      "sigmaDegree": 1,
+      "nonzeroCoefficients": 5,
+      "coefficientProfileSHA256": "e695cb6db4626d015b89803bbd6d3d9c6acad7063ec38ff5582b668a3d37e1b3"
+    },
+    {
+      "lambdaDegree": 2,
+      "sigmaDegree": 1,
+      "nonzeroCoefficients": 5,
+      "coefficientProfileSHA256": "44f4502d8725a1ce82d6063a73e0b11cd7eaf1f6eb2e0e635dbe1713ecd0a3c7"
+    },
+    {
+      "lambdaDegree": 0,
+      "sigmaDegree": 0,
+      "nonzeroCoefficients": 1,
+      "coefficientProfileSHA256": "80e08176aaffb573a6945d189c80da394c698d5a0656769076647648a443a6a6"
+    },
+    {
+      "lambdaDegree": 2,
+      "sigmaDegree": 1,
+      "nonzeroCoefficients": 5,
+      "coefficientProfileSHA256": "bf79311c493c7621a6b0c5724e04510ad3bb2e98fc77fb010e244d1aab7a8423"
+    },
+    {
+      "lambdaDegree": 0,
+      "sigmaDegree": 0,
+      "nonzeroCoefficients": 1,
+      "coefficientProfileSHA256": "1150783367fd7341699cd671ec1967147d3381fa019dda9959a9c858633d3910"
+    },
+    {
+      "lambdaDegree": 0,
+      "sigmaDegree": 1,
+      "nonzeroCoefficients": 2,
+      "coefficientProfileSHA256": "4b8e45de53863bc14ac1737aef545d67feb863222f1372baf04f3cb233069d84"
+    }
+  ],
+  "actualRationalMultiplierProfiles": [
+    {
+      "lambdaDegree": 2,
+      "sigmaDegree": 1,
+      "nonzeroCoefficients": 5,
+      "coefficientProfileSHA256": "277525e965866b9ef0b06987ab3ad898a69fc8a2b9b9ffd7087ac4e7ac127233"
+    },
+    {
+      "lambdaDegree": 2,
+      "sigmaDegree": 1,
+      "nonzeroCoefficients": 5,
+      "coefficientProfileSHA256": "7521b34aada47e0a389f1ca7913352088bd44b38c01d24093641f6b23f0078eb"
+    },
+    {
+      "lambdaDegree": 2,
+      "sigmaDegree": 1,
+      "nonzeroCoefficients": 5,
+      "coefficientProfileSHA256": "e959b43822e7ba1330e22eb91fd02ac4f672064679106b1af3b6d47c9afce6a4"
+    },
+    {
+      "lambdaDegree": 0,
+      "sigmaDegree": 0,
+      "nonzeroCoefficients": 1,
+      "coefficientProfileSHA256": "2bae895edd2f7ce990228611bebc4cf6bb106f4301ac03be5802c64d7fc50265"
+    },
+    {
+      "lambdaDegree": 2,
+      "sigmaDegree": 1,
+      "nonzeroCoefficients": 5,
+      "coefficientProfileSHA256": "ee92b14bd85d652e86effd30a9feb6d8933361d950602c7196b3146f64bebb9a"
+    },
+    {
+      "lambdaDegree": 0,
+      "sigmaDegree": 0,
+      "nonzeroCoefficients": 1,
+      "coefficientProfileSHA256": "247efcf4f9061f64578a32d38a6861959afaf5567a317463df50677f904f5813"
+    },
+    {
+      "lambdaDegree": 0,
+      "sigmaDegree": 1,
+      "nonzeroCoefficients": 2,
+      "coefficientProfileSHA256": "9aa622c69b6bf59170b259a16b82cb5ed2eab65bc28b1644595f373d03bf609c"
+    }
+  ],
+  "finalStatistics": {
+    "FpBivariateDivisionReturns": 27471,
+    "actualRationalDenominatorReturn": 1,
+    "baseInverseReturns": 5358,
+    "newColumnDenominatorReturns": 4,
+    "newFourAdjugateCoordinates": 4,
+    "newFourColumnReturns": 4,
+    "newInputIdentities": 0,
+    "newMomentSourceReturns": 2,
+    "newPrimitiveOriginalReturn": 1,
+    "newRawNVReturns": 2,
+    "newSevenOriginalReturn": 1,
+    "newTriangularDivisionReturns": 4,
+    "ordinaryLambdaPolynomialReturns": 7,
+    "ordinaryLambdaSigmaReturns": 63,
+    "ordinaryRhoLambdaReturns": 3,
+    "ordinaryRhoLambdaSigmaReturns": 2,
+    "paidDenominatorProducts": 415,
+    "paidInputRemovals": 13
+  },
+  "conclusions": {
+    "completeSameSigmaRawNV": true,
+    "fullThreeSigmaCoefficientsReturned": true,
+    "sameSigmaE2E3Returned": true,
+    "fourColumnsAndTriangularDivisions": true,
+    "fourAdjugateCoordinates": true,
+    "sevenOrdinaryOriginalTerminalReturned": true,
+    "commonOfAllActualMultipliersCancelledWithNewOriginalReturn": true,
+    "actualOriginalDenominatorsReturned": true,
+    "onlyOldPaidFactorsRemoved": true,
+    "nonzeroNecessaryPureWeightPolynomial": true,
+    "entireNamedResidueChartExcluded": false,
+    "projectionPerformed": false,
+    "factorizationPerformed": false,
+    "newFiniteBound": false,
+    "unknownZeroFacesRetained": true,
+    "BvalueZeroPreserved": true,
+    "muUnitClaim": false,
+    "G36UnitClaim": false,
+    "noOldFrozenTailReplayed": true
+  },
+  "coefficientPayloadStored": false
+}

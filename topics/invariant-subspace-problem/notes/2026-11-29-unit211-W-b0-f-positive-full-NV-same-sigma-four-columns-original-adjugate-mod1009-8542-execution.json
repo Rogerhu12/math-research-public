@@ -1,0 +1,686 @@
+{
+  "schema": "isp-8542-unique-local-exact-execution-v1",
+  "session": "Astra-ISP-8542378f-20261127",
+  "executionKind": "local Linux terminal Python",
+  "actionsRun": null,
+  "sourceBasename": "2026-11-29-unit211-W-b0-f-positive-full-NV-same-sigma-four-columns-original-adjugate-mod1009-8542.py",
+  "sourceBytes": 21288,
+  "sourceSHA256": "1c9b677d6dec15cb68ece0e32a17eedb0ed9299a8e36bf210f2091dd6f15053e",
+  "sourceGitBlob": "a99f8320b611cdd7ed8ccbf5f9404983a5d64c4b",
+  "sourceCommit": "6576d2cac382fb3527688b91d0fe0fa0266566e4",
+  "startedUTC": "2026-11-29T01:23:41.806179+00:00",
+  "finishedUTC": "2026-11-29T01:23:46.415305+00:00",
+  "elapsedSeconds": 4.609108472999651,
+  "sourceExitCode": 0,
+  "outerTimeout": false,
+  "outerSeconds": 135,
+  "maxChildRSSKiB": 45684,
+  "pythonVersion": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "pythonFlintVersion": "0.9.0",
+  "rulesGitBlobsRead": {
+    "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+    "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+  },
+  "readCommit": "6576d2cac382fb3527688b91d0fe0fa0266566e4",
+  "thisDriverPerformsNoPull": true,
+  "stdoutBytes": 13838,
+  "stdoutSHA256": "4b63c247cedf1c2c5c44931d4a7e70971a5461aec6186271028ce49330ef6cae",
+  "stderrBytes": 0,
+  "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr": "",
+  "unparsedStdout": [],
+  "mathematicalRecords": [
+    {
+      "allThreeSigmaCoefficientsReturned": true,
+      "centeredE3ThenUncenteredE3EqualsCenteredPlus3E2": true,
+      "fullNVPaperBlob": "7ddd3cda89ede473f784a024425ce5ffd29d9f6b",
+      "noDOrBvalueInverse": true,
+      "noMuOrG36Inverse": true,
+      "noOldNormOrProjectionTarget": true,
+      "originalNames": [
+        "true_E1",
+        "true_EB_even",
+        "true_EB_odd",
+        "original_q2",
+        "original_qSigma",
+        "original_H",
+        "complete_raw_N4_V"
+      ],
+      "originalProfiles": [
+        {
+          "coefficientProfileSHA256": "cc23606d05ad3ed148aad01d03cf22cb71afa9c4bc94dfec68fdf4b9a434b687",
+          "denominatorTermsSum": 155,
+          "lambdaDegree": 2,
+          "nonzeroCoefficients": 3,
+          "numeratorTermsSum": 289,
+          "sigmaDegree": 0
+        },
+        {
+          "coefficientProfileSHA256": "4f8fe0d56fdd91d23de3fd541d3f8682106eccad53cbae1c466c98d533edc75c",
+          "denominatorTermsSum": 278,
+          "lambdaDegree": 2,
+          "nonzeroCoefficients": 3,
+          "numeratorTermsSum": 437,
+          "sigmaDegree": 0
+        },
+        {
+          "coefficientProfileSHA256": "ab9e7706db19ff61722bee2541430d6ab1b0c3921c2210e81188b960d465d320",
+          "denominatorTermsSum": 278,
+          "lambdaDegree": 2,
+          "nonzeroCoefficients": 3,
+          "numeratorTermsSum": 397,
+          "sigmaDegree": 0
+        },
+        {
+          "coefficientProfileSHA256": "1c1a74fa12dbd021659a1d1c22926f23f94a88dd5cf7bc72bf0047ab5d39f1ec",
+          "denominatorTermsSum": 72,
+          "lambdaDegree": 2,
+          "nonzeroCoefficients": 3,
+          "numeratorTermsSum": 197,
+          "sigmaDegree": 0
+        },
+        {
+          "coefficientProfileSHA256": "2947d994a2492e605464ae12704ec2914a43b9cb79411effd6065818bf440937",
+          "denominatorTermsSum": 109,
+          "lambdaDegree": 2,
+          "nonzeroCoefficients": 4,
+          "numeratorTermsSum": 82,
+          "sigmaDegree": 2
+        },
+        {
+          "coefficientProfileSHA256": "9c91a65517bc5be2c0654612b19dea70eeee73654e5dc4f8b212de5e59d5f383",
+          "denominatorTermsSum": 177,
+          "lambdaDegree": 3,
+          "nonzeroCoefficients": 7,
+          "numeratorTermsSum": 274,
+          "sigmaDegree": 1
+        },
+        {
+          "coefficientProfileSHA256": "8a1e256fc407c465fe6af3fda92b7357bb346ea9568f84e379dcdf61f84500d1",
+          "denominatorTermsSum": 195,
+          "lambdaDegree": 3,
+          "nonzeroCoefficients": 9,
+          "numeratorTermsSum": 332,
+          "sigmaDegree": 2
+        }
+      ],
+      "prime": 1009,
+      "rawNVThreeTermsReturned": true,
+      "sameSigmaE2E3Returned": true,
+      "seconds": 0.26238991399804945,
+      "stage": "new_f0_full_NV_same_sigma_complete_raw_seven_input",
+      "statistics": {
+        "FpBivariateDivisionReturns": 17202,
+        "actualRationalDenominatorReturn": 0,
+        "baseInverseReturns": 3347,
+        "newColumnDenominatorReturns": 0,
+        "newFourAdjugateCoordinates": 0,
+        "newFourColumnReturns": 0,
+        "newInputIdentities": 0,
+        "newMomentSourceReturns": 2,
+        "newPrimitiveOriginalReturn": 0,
+        "newRawNVReturns": 2,
+        "newSevenOriginalReturn": 0,
+        "newTriangularDivisionReturns": 0,
+        "ordinaryLambdaPolynomialReturns": 0,
+        "ordinaryLambdaSigmaReturns": 5,
+        "ordinaryRhoLambdaReturns": 3,
+        "ordinaryRhoLambdaSigmaReturns": 2,
+        "paidDenominatorProducts": 0,
+        "paidInputRemovals": 0
+      },
+      "trueFourGramRowsUsed": true
+    },
+    {
+      "basis": [
+        "1",
+        "lambda",
+        "sigma",
+        "lambda*sigma"
+      ],
+      "complete28ColumnModelIsPaperOnly": true,
+      "completeSevenOriginalReturn": true,
+      "fixedColumns": [
+        "q2",
+        "same_sigma_H",
+        "complete_NV",
+        "sigma_complete_NV"
+      ],
+      "noNewValueHeadInverse": true,
+      "onlyFourColumnsExpanded": true,
+      "seconds": 0.44699156299975584,
+      "stage": "new_f0_full_NV_four_same_sigma_original_columns",
+      "statistics": {
+        "FpBivariateDivisionReturns": 20844,
+        "actualRationalDenominatorReturn": 0,
+        "baseInverseReturns": 4084,
+        "newColumnDenominatorReturns": 0,
+        "newFourAdjugateCoordinates": 0,
+        "newFourColumnReturns": 4,
+        "newInputIdentities": 0,
+        "newMomentSourceReturns": 2,
+        "newPrimitiveOriginalReturn": 0,
+        "newRawNVReturns": 2,
+        "newSevenOriginalReturn": 0,
+        "newTriangularDivisionReturns": 4,
+        "ordinaryLambdaPolynomialReturns": 7,
+        "ordinaryLambdaSigmaReturns": 17,
+        "ordinaryRhoLambdaReturns": 3,
+        "ordinaryRhoLambdaSigmaReturns": 2,
+        "paidDenominatorProducts": 0,
+        "paidInputRemovals": 0
+      }
+    },
+    {
+      "allColumnAndActualTagDenominatorsPaid": true,
+      "columnScales": [
+        {
+          "bytes": 5033,
+          "degrees_u_k": [
+            19,
+            27
+          ],
+          "sha256": "4f65ab63257c426da494bcf275880676621e21267fe36a82dd00c5821fe2dec2",
+          "terms": 385,
+          "totalDegree": 40,
+          "zero": false
+        },
+        {
+          "bytes": 8294,
+          "degrees_u_k": [
+            24,
+            34
+          ],
+          "sha256": "03a303994687da0a089ace0505ce0f986cf1f528d9791b3b644b4846bf2798c9",
+          "terms": 625,
+          "totalDegree": 51,
+          "zero": false
+        },
+        {
+          "bytes": 10519,
+          "degrees_u_k": [
+            27,
+            37
+          ],
+          "sha256": "76fbc00d2f9855ccf6f9da13c5261e7d5be3e766f3ee9d9e40b2b25e444f75d9",
+          "terms": 789,
+          "totalDegree": 54,
+          "zero": false
+        },
+        {
+          "bytes": 14019,
+          "degrees_u_k": [
+            31,
+            43
+          ],
+          "sha256": "47440ef42b17c88376b18299b4585837fb251ba9c00bf7766a3f2508afcab4cd",
+          "terms": 1042,
+          "totalDegree": 63,
+          "zero": false
+        }
+      ],
+      "originalDenominators": [
+        {
+          "bytes": 841,
+          "degrees_u_k": [
+            7,
+            11
+          ],
+          "sha256": "0e029a25ee29d29ecc7bf4c8f5fb758ac824b8520c65a1f5304c9a5610bc55fc",
+          "terms": 70,
+          "totalDegree": 16,
+          "zero": false
+        },
+        {
+          "bytes": 1392,
+          "degrees_u_k": [
+            9,
+            14
+          ],
+          "sha256": "d787bee0d561428e7689486e34a93c0604cb6e48b329c8019d8fad2b5e668c4a",
+          "terms": 114,
+          "totalDegree": 19,
+          "zero": false
+        },
+        {
+          "bytes": 1392,
+          "degrees_u_k": [
+            9,
+            14
+          ],
+          "sha256": "d787bee0d561428e7689486e34a93c0604cb6e48b329c8019d8fad2b5e668c4a",
+          "terms": 114,
+          "totalDegree": 19,
+          "zero": false
+        },
+        {
+          "bytes": 271,
+          "degrees_u_k": [
+            5,
+            7
+          ],
+          "sha256": "1b189a2efbc6699480258adbf301203032b3e5cac6039b997efe9df5f487d412",
+          "terms": 24,
+          "totalDegree": 12,
+          "zero": false
+        },
+        {
+          "bytes": 427,
+          "degrees_u_k": [
+            6,
+            7
+          ],
+          "sha256": "8bf320690bd6470a48e841580cbe5ae3f53a5623517d50314707b5767d5b6147",
+          "terms": 36,
+          "totalDegree": 11,
+          "zero": false
+        },
+        {
+          "bytes": 338,
+          "degrees_u_k": [
+            5,
+            8
+          ],
+          "sha256": "d741d6844f7de4a34cf778e44ecc17144c4d5fe341d76f6f9c4b4250c42ade04",
+          "terms": 30,
+          "totalDegree": 13,
+          "zero": false
+        },
+        {
+          "bytes": 706,
+          "degrees_u_k": [
+            6,
+            10
+          ],
+          "sha256": "3f9f020a075a42eba23bfff3c796dd7beaba6cf8ce6b4b8a318b0ce797dd2c10",
+          "terms": 60,
+          "totalDegree": 14,
+          "zero": false
+        }
+      ],
+      "seconds": 0.6606258499996329,
+      "stage": "new_f0_full_NV_four_column_old_denominators",
+      "statistics": {
+        "FpBivariateDivisionReturns": 24234,
+        "actualRationalDenominatorReturn": 0,
+        "baseInverseReturns": 4725,
+        "newColumnDenominatorReturns": 4,
+        "newFourAdjugateCoordinates": 0,
+        "newFourColumnReturns": 4,
+        "newInputIdentities": 0,
+        "newMomentSourceReturns": 2,
+        "newPrimitiveOriginalReturn": 0,
+        "newRawNVReturns": 2,
+        "newSevenOriginalReturn": 0,
+        "newTriangularDivisionReturns": 4,
+        "ordinaryLambdaPolynomialReturns": 7,
+        "ordinaryLambdaSigmaReturns": 60,
+        "ordinaryRhoLambdaReturns": 3,
+        "ordinaryRhoLambdaSigmaReturns": 2,
+        "paidDenominatorProducts": 402,
+        "paidInputRemovals": 0
+      }
+    },
+    {
+      "allFourCoordinatesReturned": true,
+      "fixedColumns": [
+        "q2",
+        "same_sigma_H",
+        "complete_NV",
+        "sigma_complete_NV"
+      ],
+      "seconds": 0.721517641999526,
+      "sevenOriginalTerminalNotYetReturned": true,
+      "stage": "new_f0_full_NV_only_fixed_four_adjugate_coordinates",
+      "statistics": {
+        "FpBivariateDivisionReturns": 24234,
+        "actualRationalDenominatorReturn": 0,
+        "baseInverseReturns": 4725,
+        "newColumnDenominatorReturns": 4,
+        "newFourAdjugateCoordinates": 4,
+        "newFourColumnReturns": 4,
+        "newInputIdentities": 0,
+        "newMomentSourceReturns": 2,
+        "newPrimitiveOriginalReturn": 0,
+        "newRawNVReturns": 2,
+        "newSevenOriginalReturn": 0,
+        "newTriangularDivisionReturns": 4,
+        "ordinaryLambdaPolynomialReturns": 7,
+        "ordinaryLambdaSigmaReturns": 60,
+        "ordinaryRhoLambdaReturns": 3,
+        "ordinaryRhoLambdaSigmaReturns": 2,
+        "paidDenominatorProducts": 402,
+        "paidInputRemovals": 0
+      },
+      "target": {
+        "bytes": 200348,
+        "degrees_u_k": [
+          128,
+          149
+        ],
+        "sha256": "0cacf0d28a99449f244ce0725e2b9818b9d69f914c86a07f16d3b361b661153e",
+        "terms": 14008,
+        "totalDegree": 226,
+        "zero": false
+      }
+    },
+    {
+      "multipliers": [
+        {
+          "coefficientProfileSHA256": "33d7e140bbb9b78d9ac0cb3f0f97012733dffc508202a0dc39fa31f47eed1e3f",
+          "denominatorTermsSum": 5,
+          "lambdaDegree": 2,
+          "nonzeroCoefficients": 5,
+          "numeratorTermsSum": 56256,
+          "sigmaDegree": 1
+        },
+        {
+          "coefficientProfileSHA256": "b3ebfbd65fd2391d96efdcbfa8e1bdb7dbcb1e1fb6dc06833a2c9e2f32fcfd69",
+          "denominatorTermsSum": 5,
+          "lambdaDegree": 2,
+          "nonzeroCoefficients": 5,
+          "numeratorTermsSum": 54385,
+          "sigmaDegree": 1
+        },
+        {
+          "coefficientProfileSHA256": "101411204abfa1b6f69ea318f7b576f5b7a0fc8e0b1b3cbcd6fc33a8e085badd",
+          "denominatorTermsSum": 5,
+          "lambdaDegree": 2,
+          "nonzeroCoefficients": 5,
+          "numeratorTermsSum": 55041,
+          "sigmaDegree": 1
+        },
+        {
+          "coefficientProfileSHA256": "c83ab7c8cbf7cbeb4491070ec39477ccd104209ffee7d2b66720620c578954c8",
+          "denominatorTermsSum": 1,
+          "lambdaDegree": 0,
+          "nonzeroCoefficients": 1,
+          "numeratorTermsSum": 12160,
+          "sigmaDegree": 0
+        },
+        {
+          "coefficientProfileSHA256": "76d2540bcaeee9059ccd0676f774772b7c6c82f6170f8a16a62ffac30571a1a0",
+          "denominatorTermsSum": 5,
+          "lambdaDegree": 2,
+          "nonzeroCoefficients": 5,
+          "numeratorTermsSum": 59928,
+          "sigmaDegree": 1
+        },
+        {
+          "coefficientProfileSHA256": "46219f88869bd580bd2cded72a3ed9d48ada609603429bcee2ac703cf67a18af",
+          "denominatorTermsSum": 1,
+          "lambdaDegree": 0,
+          "nonzeroCoefficients": 1,
+          "numeratorTermsSum": 11909,
+          "sigmaDegree": 0
+        },
+        {
+          "coefficientProfileSHA256": "d7bf8af477ae6222c31de7133df2af7b2f23afcddf7faab6f3ef7b74f8be62fd",
+          "denominatorTermsSum": 2,
+          "lambdaDegree": 0,
+          "nonzeroCoefficients": 2,
+          "numeratorTermsSum": 22548,
+          "sigmaDegree": 1
+        }
+      ],
+      "noNewDenominatorOrHeadInverse": true,
+      "seconds": 1.7938757069969142,
+      "stage": "new_f0_full_NV_complete_seven_original_uncancelled_scalar",
+      "statistics": {
+        "FpBivariateDivisionReturns": 25514,
+        "actualRationalDenominatorReturn": 0,
+        "baseInverseReturns": 4983,
+        "newColumnDenominatorReturns": 4,
+        "newFourAdjugateCoordinates": 4,
+        "newFourColumnReturns": 4,
+        "newInputIdentities": 0,
+        "newMomentSourceReturns": 2,
+        "newPrimitiveOriginalReturn": 0,
+        "newRawNVReturns": 2,
+        "newSevenOriginalReturn": 1,
+        "newTriangularDivisionReturns": 4,
+        "ordinaryLambdaPolynomialReturns": 7,
+        "ordinaryLambdaSigmaReturns": 61,
+        "ordinaryRhoLambdaReturns": 3,
+        "ordinaryRhoLambdaSigmaReturns": 2,
+        "paidDenominatorProducts": 402,
+        "paidInputRemovals": 0
+      },
+      "target": {
+        "bytes": 200348,
+        "degrees_u_k": [
+          128,
+          149
+        ],
+        "sha256": "0cacf0d28a99449f244ce0725e2b9818b9d69f914c86a07f16d3b361b661153e",
+        "terms": 14008,
+        "totalDegree": 226,
+        "zero": false
+      }
+    },
+    {
+      "BvalueZeroPreserved": true,
+      "actualDenominatorsReturned": true,
+      "actualRationalMultipliers": [
+        {
+          "coefficientProfileSHA256": "277525e965866b9ef0b06987ab3ad898a69fc8a2b9b9ffd7087ac4e7ac127233",
+          "denominatorTermsSum": 5,
+          "lambdaDegree": 2,
+          "nonzeroCoefficients": 5,
+          "numeratorTermsSum": 20808,
+          "sigmaDegree": 1
+        },
+        {
+          "coefficientProfileSHA256": "7521b34aada47e0a389f1ca7913352088bd44b38c01d24093641f6b23f0078eb",
+          "denominatorTermsSum": 5,
+          "lambdaDegree": 2,
+          "nonzeroCoefficients": 5,
+          "numeratorTermsSum": 21038,
+          "sigmaDegree": 1
+        },
+        {
+          "coefficientProfileSHA256": "e959b43822e7ba1330e22eb91fd02ac4f672064679106b1af3b6d47c9afce6a4",
+          "denominatorTermsSum": 5,
+          "lambdaDegree": 2,
+          "nonzeroCoefficients": 5,
+          "numeratorTermsSum": 21435,
+          "sigmaDegree": 1
+        },
+        {
+          "coefficientProfileSHA256": "2bae895edd2f7ce990228611bebc4cf6bb106f4301ac03be5802c64d7fc50265",
+          "denominatorTermsSum": 1,
+          "lambdaDegree": 0,
+          "nonzeroCoefficients": 1,
+          "numeratorTermsSum": 4279,
+          "sigmaDegree": 0
+        },
+        {
+          "coefficientProfileSHA256": "ee92b14bd85d652e86effd30a9feb6d8933361d950602c7196b3146f64bebb9a",
+          "denominatorTermsSum": 5,
+          "lambdaDegree": 2,
+          "nonzeroCoefficients": 5,
+          "numeratorTermsSum": 21424,
+          "sigmaDegree": 1
+        },
+        {
+          "coefficientProfileSHA256": "247efcf4f9061f64578a32d38a6861959afaf5567a317463df50677f904f5813",
+          "denominatorTermsSum": 1,
+          "lambdaDegree": 0,
+          "nonzeroCoefficients": 1,
+          "numeratorTermsSum": 4201,
+          "sigmaDegree": 0
+        },
+        {
+          "coefficientProfileSHA256": "9aa622c69b6bf59170b259a16b82cb5ed2eab65bc28b1644595f373d03bf609c",
+          "denominatorTermsSum": 2,
+          "lambdaDegree": 0,
+          "nonzeroCoefficients": 2,
+          "numeratorTermsSum": 8184,
+          "sigmaDegree": 1
+        }
+      ],
+      "commonAllSeven": {
+        "bytes": 33993,
+        "degrees_u_k": [
+          52,
+          63
+        ],
+        "sha256": "e157f3ac13f828fd9396441678ddc7b3c255e066a7074332451bc835975a1163",
+        "terms": 2487,
+        "totalDegree": 97,
+        "zero": false
+      },
+      "completeSevenOrdinarySourcesReturned": true,
+      "entireNamedResidueChartExcluded": false,
+      "noOldTargetOrFrozenTailReplayed": true,
+      "noProjectionOrFactorizationPerformed": true,
+      "noSeparateNormRootsCombined": true,
+      "normalized": {
+        "bytes": 43905,
+        "degrees_u_k": [
+          61,
+          71
+        ],
+        "sha256": "f8e2a7a2a0604eb3273b380d6044d89236dbcf65f3f603fa0880f8e614b10c71",
+        "terms": 3226,
+        "totalDegree": 104,
+        "zero": false
+      },
+      "ordinaryMultipliers": [
+        {
+          "coefficientProfileSHA256": "a107105e26197eb789237c34bca780ae81809d4ff8caef9d9f4f196e6713bfc4",
+          "denominatorTermsSum": 5,
+          "lambdaDegree": 2,
+          "nonzeroCoefficients": 5,
+          "numeratorTermsSum": 16103,
+          "sigmaDegree": 1
+        },
+        {
+          "coefficientProfileSHA256": "e695cb6db4626d015b89803bbd6d3d9c6acad7063ec38ff5582b668a3d37e1b3",
+          "denominatorTermsSum": 5,
+          "lambdaDegree": 2,
+          "nonzeroCoefficients": 5,
+          "numeratorTermsSum": 15105,
+          "sigmaDegree": 1
+        },
+        {
+          "coefficientProfileSHA256": "44f4502d8725a1ce82d6063a73e0b11cd7eaf1f6eb2e0e635dbe1713ecd0a3c7",
+          "denominatorTermsSum": 5,
+          "lambdaDegree": 2,
+          "nonzeroCoefficients": 5,
+          "numeratorTermsSum": 15433,
+          "sigmaDegree": 1
+        },
+        {
+          "coefficientProfileSHA256": "80e08176aaffb573a6945d189c80da394c698d5a0656769076647648a443a6a6",
+          "denominatorTermsSum": 1,
+          "lambdaDegree": 0,
+          "nonzeroCoefficients": 1,
+          "numeratorTermsSum": 3706,
+          "sigmaDegree": 0
+        },
+        {
+          "coefficientProfileSHA256": "bf79311c493c7621a6b0c5724e04510ad3bb2e98fc77fb010e244d1aab7a8423",
+          "denominatorTermsSum": 5,
+          "lambdaDegree": 2,
+          "nonzeroCoefficients": 5,
+          "numeratorTermsSum": 18157,
+          "sigmaDegree": 1
+        },
+        {
+          "coefficientProfileSHA256": "1150783367fd7341699cd671ec1967147d3381fa019dda9959a9c858633d3910",
+          "denominatorTermsSum": 1,
+          "lambdaDegree": 0,
+          "nonzeroCoefficients": 1,
+          "numeratorTermsSum": 3576,
+          "sigmaDegree": 0
+        },
+        {
+          "coefficientProfileSHA256": "4b8e45de53863bc14ac1737aef545d67feb863222f1372baf04f3cb233069d84",
+          "denominatorTermsSum": 2,
+          "lambdaDegree": 0,
+          "nonzeroCoefficients": 2,
+          "numeratorTermsSum": 6487,
+          "sigmaDegree": 1
+        }
+      ],
+      "ordinaryTarget": {
+        "bytes": 65478,
+        "degrees_u_k": [
+          76,
+          86
+        ],
+        "sha256": "87f9fcb6d7448be76d550aea50403616d104369c09bb4d45cdbba847541bdc8a",
+        "terms": 4769,
+        "totalDegree": 129,
+        "zero": false
+      },
+      "paidLayers": [
+        {
+          "gcdLayers": 3,
+          "paidSupport": "u"
+        },
+        {
+          "gcdLayers": 2,
+          "paidSupport": "e"
+        },
+        {
+          "gcdLayers": 1,
+          "paidSupport": "k"
+        },
+        {
+          "gcdLayers": 1,
+          "paidSupport": "ell"
+        },
+        {
+          "gcdLayers": 2,
+          "paidSupport": "M"
+        },
+        {
+          "gcdLayers": 1,
+          "paidSupport": "Phi"
+        },
+        {
+          "gcdLayers": 3,
+          "paidSupport": "Ast"
+        }
+      ],
+      "removedPaid": {
+        "bytes": 2085,
+        "degrees_u_k": [
+          15,
+          15
+        ],
+        "sha256": "a92fe99cec7d9968356bc9d4d1837c86452b1dfa8233c5d35d33d2f8e629ca63",
+        "terms": 165,
+        "totalDegree": 25,
+        "zero": false
+      },
+      "seconds": 4.54218177799703,
+      "stage": "new_f0_full_NV_same_sigma_original_scalar_complete",
+      "statistics": {
+        "FpBivariateDivisionReturns": 27471,
+        "actualRationalDenominatorReturn": 1,
+        "baseInverseReturns": 5358,
+        "newColumnDenominatorReturns": 4,
+        "newFourAdjugateCoordinates": 4,
+        "newFourColumnReturns": 4,
+        "newInputIdentities": 0,
+        "newMomentSourceReturns": 2,
+        "newPrimitiveOriginalReturn": 1,
+        "newRawNVReturns": 2,
+        "newSevenOriginalReturn": 1,
+        "newTriangularDivisionReturns": 4,
+        "ordinaryLambdaPolynomialReturns": 7,
+        "ordinaryLambdaSigmaReturns": 63,
+        "ordinaryRhoLambdaReturns": 3,
+        "ordinaryRhoLambdaSigmaReturns": 2,
+        "paidDenominatorProducts": 415,
+        "paidInputRemovals": 13
+      },
+      "unknownZeroFacesRetained": true
+    }
+  ],
+  "ordinaryISPClaim": false,
+  "sourceInvocations": 1
+}
