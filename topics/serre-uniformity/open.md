@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限素数、条件结论、低权/局部Abel/部分子群均不够。
 
-此前逐字状态在[最新open归档](open-archive-2026-11-29-before-full-Fourier-Gram.md)，沿链保全部旧公式、来源、执行pins和关闭边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+此前逐字状态在[最新open归档](open-archive-2026-11-29-before-Hurwitz-terminal-descent.md)，沿链保全部旧公式、来源、执行pins和关闭边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -28,7 +28,7 @@ R1148同一canonical cusp φ_h(Ξ5,9;14)、全global H¹L3/5/9生成及共享γ5
 
 原R1194完整Dixon/Hahn、quadric/Hermitian尺度、指定e/K4及所有窗口沿本次逐字前态与[results](results.md)，不重做。R1225/27 J_N=11u_(N+1)/18−U_N/18−M2/9，e=0只给U_N=0；R1226原W任意有理递推≥4。旧WZ run46182457620/job141094852232：τ1/2有限ansatz无末shift、τ3求核3510.18秒timeout、τ4未试；完整回执/curl规范已登记，不重跑。R1230固定char0Gosper障碍不排R1232有限p完整Cauchy/高半/随p证书，M2端值unit未付。
 
-R1234/36的原K₄同T_N双和、R1238完整Cauchy/Hermite权与网格导数、R1240特征零最小递推沿原文及[此前open](open-archive-2026-11-29-before-full-Fourier-Gram.md)。它们均未将首行或网格单位传给指定末端；p共振与完整双和不能删。
+R1234/36的原K₄同T_N双和、R1238完整Cauchy/Hermite权与网格导数、R1240特征零最小递推沿原文及[此前open](open-archive-2026-11-29-before-Hurwitz-terminal-descent.md)。它们均未将首行或网格单位传给指定末端；p共振与完整双和不能删。
 
 [R1241](results/R1241-original-second-resonance-and-marked-jet-plateaux.md)原e=K4=0 iff T_N=T_m=0 iff T_j全零于N..5N+3。R1243首跳unit仍容末端抵消。R1247完整模p² prefix carry给S_(qp−1)/p=q b_q(F(−1)−c)，各块末的TN、D、L_q、J_q全项沿前态及原文，双零消这些块末但q=N另有二级分母；不跨共振。
 
@@ -78,6 +78,8 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7与bad Bp−7/good Bp−5下Hankel det−T
 
 [R1304](results/R1304-original-Hurwitz-Klein-small-quotient-faithful-rank-and-root-numbers.md)：原c0在维h=(p−1)/6的Hurwitz小商B给K二次非挠类，并迫TD四项秩差≥φ(3^v)。真实Res同源底为D₀；全部Hurwitz支自动tame，N_B=p^(2h)，W(B^K)=(−2/p)、Std根数(−1)^h。仍待真正代数上界，未据符号排点。
 
+[R1306](results/R1306-original-Hurwitz-terminal-two-isogenies-and-Heisenberg-descent.md)：真实[p]分解的末核εω²、次末εω⁵；固定K₈例外外次末点群双射，原Z过末两箭头 iff[M(U)]=0。非零类在固定K₂例外外属唯一εω⁻¹单位线；全部分母局部零，Gaussian p处亦零，仅迫εω²类群，不据此排点。
+
 ## O3：固定低权 cohomology 与原 Igusa 投影
 
 完整旧输入、角色、trace、mask及运行 pins 见[本次逐字前态](open-archive-2026-11-28-before-exact-Lame-conjugation.md)。R1076–79 的同一原 primitive / 短障碍优先；低权来源不代近 p 指定系数，跨来源比较必须保 phase/carry/本原标签。已成窗口不重开。
@@ -122,9 +124,9 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7与bad Bp−7/good Bp−5下Hankel det−T
 
 [R1291](results/R1291-original-fixed-K4-Artin-line-and-Gaussian-three-disk-bound.md)：固定K₄有限例外外χ=ω⁻²唯一全局线；good Gaussian至多3粗盘，c0包非零。全部原±1筛、三边、退化及尺度沿文，不假CM行非零；whole与变化域仍开。
 
-[R1293](results/R1293-original-fixed-signed-two-division-field-and-effective-disjoint-discriminant.md)/[R1295](results/R1295-original-weight-one-Sturm-and-nearly-linear-two-division-discriminant.md)：p≡1(3)、任意j、实/虚及偶D₂均保。异域k₂≠k_N有有效|D₂|≫p/√loglog(3p)：两真权一θ在固定共级上除2平方后Sturm给三轮换/惰性q≤指数/12，原SS排q=p，Hasse给p≤2√q。固定任意k₂后大p只余五个纠缠域；全部层/常数及旧KW界沿两文，变化D₂和五域自身仍开。
+[R1295](results/R1295-original-weight-one-Sturm-and-nearly-linear-two-division-discriminant.md)及R1293：全部p≡1(3)、任意j和有符号D₂，异域有效|D₂|≫p/√loglog(3p)。固定域大p仅余五纠缠域；权一/Sturm及排q=p沿文，变化D₂与五域仍开。
 
-[R1297](results/R1297-original-all-auxiliary-exponents-and-Heegner-eleven-cube-exclusion.md)/[R1298](results/R1298-original-complete-odd-exceptional-prime-set-in-five-Heegner-fields.md)/[R1299](results/R1299-original-exact-full-CM-congruence-modulus-in-five-Heegner-fields.md)：五域g=gcd vℓB；原全p奇异常均除pg，大p恰取等且同CM；最终F[m]≅A_d[m] iff m|2pg，全可严格辛。d11全p模3满。全部统一阈值、逐幂假设、相位/范数界沿文；g=1及原非整点未排。
+[R1299](results/R1299-original-exact-full-CM-congruence-modulus-in-five-Heegner-fields.md)及R1297/98：五域g=gcd vℓB，原全p奇异常均除pg，大p恰取等且同CM；最终F[m]≅A_d[m] iff m|2pg且可严格辛。d11全p模3满。全部阈值、逐幂假设、相位/范数界沿文，g1仍未排。
 
 [R1300](results/R1300-original-archimedean-height-and-weighted-Fermat-cusp-denominators.md)：五域全c有有效h(j)=(2p+O(logp))logB。c0主相位分母权≤(1+o(1))/p；再c₁0则非主部分ℓ≡χ_K(ℓ)(modp²)。原次数六、正负相位、+3log2及全部高度尺度沿文，B仍无上界。
 

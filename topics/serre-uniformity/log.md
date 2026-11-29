@@ -61,3 +61,10 @@
 - 根读R1061.46–52、.65–67、.75–77、.95的同一相对变换/互易/平移原式；核f_n与单极f∞的完整函数身份。小于p阶的积分因子只除1至p−1，全部分部导数共用同一第三类单位；在T=−Q只取U^(p−1)dU槽，核源/靶ω首项、K互易负号及2γ/Γ。再核Ψ项确为U^(p+1)，真实斜率与v^(p−1)=−1付H₀；除U后按µ₃角色正确保到X^(2N+1)。以实际t=θ(C)及a³=δ³/(4v²)逐系数运输，确认全阶乘<p、M=QdiagQᵗ与中心反序，没有从整块行列式或其首主子式推出指定中行非零。未运行数学程序。
 - 上一条R1307安全快进5899e0c0edd0570008fce220f508db1fb2da0161，唯一父9440297e566afe20b071e5fd8b0c3af91b3ba588（2026-11-29 04:07:16 UTC）。初父bae26b20ce8aa5dce2a71893028ca40ff834f4dc更新UNKNOWN即读f27a8b560c293c68110e2cf44b406da10ae1ef8c；再UNKNOWN即读9440297e566afe20b071e5fd8b0c3af91b3ba588，各次两README/课题无差异，第三次成功。R1308候选blob1f491b8258eda2a2ac53a398ded9a708a97144fb全文核通过，H/open完整前态归档。
 - 本push规则：本次R1308 API第3次安全快进；真实main 742bbc0f8d638bbdcdd6cee6f7789d7179e08aa8（2026-11-29 04:16:17 UTC），对父97ee2256ba0441aeef0e1341fd0b78ca3bf6cd58比两README/本课题差异为空。唯一父、expected_sha及force=false；拒绝即读新head比较重建。API非pull，恢复补真实pull；主目标OPEN。
+
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1306 原点末两次同源下降
+
+- 根核Lim的ρ不变π²线与全p理想滤过、Galois角色εω^(−1−3j)、末对偶核/极化及生成元尺度；亲读Jordan等修订Theorems2.1/2.5，固定K₈只消ω⁻⁴而固定K₂只消ω⁻¹，核d处H⁰/H²及p位估值。亲读Tzermias Proposition1、(E)及pullback核，核原(U,V)到其坐标的本原2p根重标，投影配对恰2[M(U)]。逐相位核全部分母含U零/极/ζ^t、C*²=(−1)^((p−1)/2)p^p与负相位平方自动。有限log只用p单位分母，核λ^(p−2)层的有限L₂符号和全部高层，Gaussian非零全局类仅迫正权类群；不假类群消失或由提升推总秩零。未运行数学程序。
+- 上一条R1308安全快进c547cca17030ff8673074d121e69c9d0fbb9fa92，唯一父742bbc0f8d638bbdcdd6cee6f7789d7179e08aa8（2026-11-29 04:16:17 UTC）。首父7f8e667ffa70a03bcb3ac4209b0003e0fd995bf5更新UNKNOWN即重读97ee2256ba0441aeef0e1341fd0b78ca3bf6cd58；再UNKNOWN即重读742bbc0f8d638bbdcdd6cee6f7789d7179e08aa8，两README/课题均无差异，第三次成功。R1306更新候选blob691c8e6c114924311a95f663ea4041442961c020仅补Tzermias本原根指数平移，全文核通过；H/open完整前态归档。
+- 本push规则：本次R1306 API第3次安全快进；真实main 4b2a16289d622f538316cbff8aee8eec0513126e（2026-11-29 04:17:29 UTC），对父959fe703dfae9f958c298de010c6fd2070dddee4比两README/本课题差异为空。唯一父、expected_sha及force=false；拒绝即读新head比较重建。API非pull，恢复补真实pull；主目标OPEN。
