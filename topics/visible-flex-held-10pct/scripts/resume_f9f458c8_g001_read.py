@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Read accepted-stage scalar artifacts of the S=.36, G=.001 continuation."""
+"""Read accepted-stage scalar artifacts of the slow36 radial profile continuation from G=.001."""
 import argparse
 import hashlib
 import json

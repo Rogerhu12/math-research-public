@@ -2,6 +2,7 @@ name: Read accepted G001 native scalar returns
 on:
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
       - '.github/workflows/held10-slow36-read-g001.yml'
 permissions:

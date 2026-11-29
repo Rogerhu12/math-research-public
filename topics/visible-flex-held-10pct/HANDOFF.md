@@ -8,7 +8,7 @@
 
 18:14:31 UTC双库真实partial/sparse clone及pull（run46294077191/job141443970568）：公1cbe32aafb3d4320e8aca33a73c4884e5b90392e；私742d4cc08640ed670d16a12c8d669d9b72e7d499。三README未变，QUEUE6b06f613364ff4429e308359886fefc02b375ba1认领匹配；原认领bcba8eadc56ebae21d4c3a5311c2940dfbe8fb2a为“进行中（Astra-held10-f9f458c8-20261129 / 2026-11-29）；在math-research-public”。前次17:30完整头保log/前版H；下一双库真pull≤19:05 UTC。
 
-原生Git发布每次真pull --rebase并核双README。最新18:33 job141449638839读926fbe8c676025bd568d90f3302c92a4751b305c→push 84ccfe385df50165c0c3f31e171bd14d57031c43，两README未变。17:50、18:05、18:11、18:14、18:20、18:25、18:30的完整实际读头/发布头已在log及前版H逐条保存。
+原生Git发布每次真pull --rebase并核双README。最新18:35 job141450199146读eee9f04f750485fc0885c361355afbdba79d84e5→push ec4278782da1107c2f4a70fceac457bebfe03745，两README未变。17:50、18:05、18:11、18:14、18:20、18:25、18:30、18:33的完整实际读头/发布头已在log及前版H逐条保存。
 候选只含本题小文本，独立分支实际git pull --rebase/正常push、遇非快进循环；仅删除本次成功临时分支。使用已有secret，非用户PAT。
 
 13:26本地执行器失联，18:06子代理短暂exec成功后18:07根exec又transport disconnected/环境unavailable。没有完成本地恢复pull；远端pull不更新旧工作树，也不抹去旧本地每小时同步缺口。根§8允许小文本connector建立审定候选，API读取不冒pull。最后本地公pull 1a397bdfeb254adc879f8eab3cb9b51b8fe112d5；私12:31:04为5f8c42b46764ecf1373acfd361b272fb523bb660。稳定恢复后先保护未推源，再两库rebase/规则差异/QUEUE。
@@ -55,7 +55,7 @@ S36最高真接受λ=.3754538333421505/M48：1717×145/48p，RMS1.99169800702614
 
 ## 既有证明与q20精确工作
 
-[完整四母场比较](notes/2026-11-29-f9f458c8-math-complete-resonant-inlet.md)已永久保存原73态/97BC/全414格的独立计算与原生候选生成器；仅one_native有该对照的原生基线，新组合本身未经此比较的Newton。其two_c2最坏材料ψ九次组引出已执行三阶路线，不重做四初场。
+[完整四母场比较](notes/2026-11-29-f9f458c8-math-complete-resonant-inlet.md)已永久保存原73态/97BC/全414格的独立计算与原生候选生成器；仅one_native有该对照的原生基线，新组合本身未经此比较的Newton。其two_c2最坏材料ψ九次组引出已执行[完整三阶场/542点生成](notes/2026-11-29-f9f458c8-math-full-third-order.md)；[五个严格真锚全部24a/p/scale](notes/2026-11-29-f9f458c8-numeric-cubic-five-accepted-controls.json)已永久保存，不重做初场。
 
 [results.md](results.md)保R107–R125，不重做。R115是q20条件闭合；R119B核G=.1422/.1047<ρ<4.882；R120/R123仅部分直径；R122原解析Frenet域不替代原Hermite；R124原未解s18+半柱.17有D≤2.782757/见证≥.318067，未付reach；R125给最终核a2/a3必要门，不能硬拒中间设计。所有返回核/场重新核几何。
 
