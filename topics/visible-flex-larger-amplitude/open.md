@@ -113,4 +113,6 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 
 [R859](results/R859-all-true-two-cap-meridians-at-fixed-material-length-and-finite-spatial-curvature.md)：R856原真帽/原g上，所有上下meridian以同原材料长度恢复全三向端位和完整二jet，g_ww恒1，真实径向曲率<1/.1821；保全上非平台fan/全部刚端，完整角向C²且全相强C²连续。另两Gram和整面II/法球仍未付。
 
+[R860](results/R860-the-returning-cap-bend-has-the-forbidden-sign-on-the-elliptic-roll.md)：R856回弯实际落在原正K左端卷，整凸连通分量接真实刚性端头，故精确同g二型负定；真实负帽在ℓ=2.26的b_ss=−h′x_s²>0，与C²真边界连续矛盾。排R856/R859此数据的精确二维填充，不排1e−6；已付子集/单径向结论保。新输入须移动真实弯区或改原数据，旧81不同数据继续。
+
 全部几何比例、一个固定g、全域1e−6与同输入空间/频率/时间精化须在同一个闭场上同时成立；未做到即接着真实欠项。根§15保完整源参/run/整身份及必要结论，raw留runner。
