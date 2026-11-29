@@ -106,7 +106,48 @@ def native_setup(proj,source,data_path):
     return root,mesh,nodal,increments,knots,rows
 
 
-def native_bounds(proj,ports,design,depth=None):
+def inverse_strip(e):
+    """Return a dyadic width in xi=3u and a positive bound for |1-e cos(x)|."""
+    # For 0 <= a <= 1 the positive series give cosh(a) <= 1+3a²/5,
+    # sinh(a) <= a(1+a²/5). Thus |Im xi|<=a-e sinh(a) maps the
+    # closed strip |Im x|<=a into itself by x=xi+e sin x.
+    for j in range(60):
+        a=Q(1,2**j)
+        gap=1-e*(1+3*a*a/5)
+        bandwidth=a-e*a*(1+a*a/5)
+        if gap < (1-e)/2 or bandwidth<=0:
+            continue
+        strip=Q(1)
+        while strip>bandwidth:
+            strip/=2
+        return strip,gap
+    raise ArithmeticError('Could not resolve a strictly positive native inverse strip')
+
+
+def native_geometric_tail(strip,gap,e,ep,epp,X,scale,height):
+    """Absolute Fourier l1 tail beyond 2048 for each of the six needed vector jets."""
+    # Implicit xi_x formula bounds the first two physical-depth derivatives
+    # of x=3 theta. On |Im x|<=1, both |sin x| and |cos x| are <2.
+    x1=2*ep/gap
+    x2=(2*epp+4*ep*x1+2*e*x1*x1)/gap
+    # Each unwarped component has frequency <=91 in theta; exp(91/3)<1e14.
+    # Include three Cartesian components, their rotating basis and placement.
+    # x1,x2 also dominate the corresponding theta derivatives (division by 3).
+    size=max(max(row) for row in X)*10**14
+    size=16*(1+abs(height)+max(scale,1/scale,1)*size*(1+2*x1+x1*x1+x2))
+    # Cauchy in the xi strip bounds one true u derivative (3*d/dxi plus
+    # the unit-speed frame rotation). Fourier coefficients then move to
+    # |Im xi|=strip/2.  This bound includes the vector Euclidean norm.
+    size*=2+6/strip
+    decay=1/(1+strip/2+strip*strip/8)
+    bound=2*size*decay**2049/(1-decay)
+    # A dyadic upward rounding avoids carrying the analytic powers into
+    # subsequent whole-field sums. The conservative minimum is harmless.
+    grid=2**320
+    return Q(max(1,math.ceil(bound*grid)),grid)
+
+
+def native_bounds(proj,ports,design,depth=None,with_tail=False):
     end,scale,height,L=map(q,design)
     elo,ehi=(end,end) if depth is None else depth
     source=ports.raw.src
@@ -140,8 +181,9 @@ def native_bounds(proj,ports,design,depth=None):
                 bound=abs(warp)*sum(math.comb(j,k)*eb[k]*cb[j-k] for k in range(j+1))/(prefix+Q(root['lo']))**j
                 ej[j]=max(ej[j],bound)
     e,ep,epp=ej
-    if e>Q(1,4) or max(ep,epp)>10**10:
-        raise ValueError('Native complex angular strip could not be verified')
+    if not 0 <= e < 1:
+        raise ValueError(f'Original implicit material map needs a strict real inverse, |e| <= {float(e):.12g}')
+    strip, gap = inverse_strip(e)
     # All Cartesian derivatives of the original unwarped finite Fourier series.
     X=[[Q(0) for j in range(4)] for i in range(3)]
     for cell in cells:
@@ -173,17 +215,13 @@ def native_bounds(proj,ports,design,depth=None):
     real=[X[0][0],X[1][0]+a*X[0][1],X[2][0]+2*a*X[1][1]+a*a*X[0][2]+b*X[0][1]]
     angular=[inv*X[0][1],inv*(X[1][1]+ap*X[0][1]+a*X[0][2]),
              inv*(X[2][1]+2*ap*X[1][1]+2*a*X[1][2]+2*a*ap*X[0][2]+a*a*X[0][3]+bp*X[0][1]+b*X[0][2])]
-    # In |Im xi|<=1/2 the inverse x=xi+e sin(x) maps |Im x|<=1
-    # strictly into itself and has Lipschitz <1/2. Raw max order <=91.
-    # Real coefficient l1 bounds extend by exp(31)<1e14 to that strip.
-    # The checked budgets below leave >40 decimal orders for two physical s
-    # derivatives, cylindrical frame rotation and one u derivative at strip 1/4.
-    if max(max(row) for row in X)>10**30 or not Q(1,10)<scale<10 or abs(height)>10:
-        raise ValueError('Outside the proven native strip-size budgets')
+    if min(scale,L)<=0:
+        raise ValueError('Native placement and bridge length must be positive')
+    tail=native_geometric_tail(strip,gap,e,ep,epp,X,scale,height)
     for i in range(3):
         real[i]*=scale**(1-i);angular[i]*=scale**(1-i)
     real[0]+=abs(height)
-    return real,angular
+    return (real,angular,tail) if with_tail else (real,angular)
 
 
 def real_inlet(ports):
@@ -254,17 +292,12 @@ def material_bounds(proj,stage,x,t_values,n):
     if wrapped:
         b0=d[0]-L/d[1];b1=q(stage.ports.family.begin)
         begin=(min(b0,b1),max(b0,b1))
-        native,native_u=native_bounds(proj,stage.ports,d,begin)
+        native,native_u,base_tail=native_bounds(proj,stage.ports,d,begin,with_tail=True)
     else:
-        native,native_u=native_bounds(proj,stage.ports,d)
+        native,native_u,base_tail=native_bounds(proj,stage.ports,d,with_tail=True)
     left=real_inlet(stage.ports)
     fv,fu=free_bounds(stage,x,L)
     (wg,dg),(wt,dt)=gamma_bounds(K)
-    # At |Im xi|<=1/4, native component norms <=1e100. At 2048
-    # use exp(-1/4)<4/5: geometric tail <=1e100*10*(4/5)^2048<1e-90.
-    if 10**191*10*Q(4,5)**2048 >= 1:
-        raise ArithmeticError('Native geometric-tail comparison failed')
-    eta=Q(1,10**89)
     wk=65 # sqrt(2*2048+1)
     out=[]
     for tf in t_values:
@@ -288,20 +321,21 @@ def material_bounds(proj,stage,x,t_values,n):
         uweight=[abs(hv[idx+i])*L**i for i in range(3)]
         rv=sum(a*b for a,b in zip(vweight,native))
         ru=sum(a*b for a,b in zip(uweight,native_u))
-        nv=sum(vweight);nu=sum(uweight)
+        nv=sum(vweight);nu=sum(uweight);eta=base_tail
         if wrapped:
             # The generic right Hermite field cancels its subtraction in the
             # native bubble. What remains is the whole native segment, minus
             # its original left three jets, plus the actual incoming lift.
             replay=q(float(stage.ports.family.begin)+(float(d[0])-float(stage.ports.family.begin))*float(t))
             point=(min(replay,begin[0]*(1-t)+d[0]*t),max(replay,begin[1]*(1-t)+d[0]*t))
-            current,current_u=native_bounds(proj,stage.ports,d,point)
+            current,current_u,current_tail=native_bounds(proj,stage.ports,d,point,with_tail=True)
+            eta=max(eta,current_tail)
             rv+=current[1];ru+=current_u[0];nv+=1;nu+=1
         vnorm=lv+fv+wk*rv+nv*eta;unorm=lu+fu+wk*ru+nu*eta
         vtail=abs(dv[0])/L*dg+nv*eta;utail=abs(hv[0])*dt+nu*eta
         B=2*(vnorm+unorm)*(vtail+utail)
         out.append(dict(t=float(t),fourier_cut=K,raw_gram_tail_l1=rounded_upper(B),
-                        velocity_l1=rounded_upper(vnorm),angular_l1=rounded_upper(unorm),
+                        native_l1_tail_over_2048=rounded_upper(eta),velocity_l1=rounded_upper(vnorm),angular_l1=rounded_upper(unorm),
                         velocity_tail=rounded_upper(vtail),angular_tail=rounded_upper(utail)))
     return out
 
@@ -318,8 +352,12 @@ def self_test():
             raise ArithmeticError('Polynomial enclosure lost a true sample')
     if 10**191*10*Q(4,5)**2048>=1:
         raise ArithmeticError('Complex strip tail bound failed')
+    for e in (Q(1,4),Q(2,5),Q(3,4),Q(19,20)):
+        width,gap=inverse_strip(e)
+        if min(width,gap)<=0 or native_geometric_tail(width,gap,e,Q(1),Q(2),[[Q(1)]],Q(1),Q(0))<=0:
+            raise ArithmeticError('Adaptive strip self-test failed')
     return dict(gamma_tail=rounded_upper(b[0][1]),tangent_tail=rounded_upper(b[1][1]),
-                native_geometric_tail_below=1e-89)
+                original_quarter_strip_fixture_tail_below=1e-89, actual_native_tail_is_computed_from_the_real_chart=True)
 
 
 if __name__=='__main__':
