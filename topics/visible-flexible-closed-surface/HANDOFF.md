@@ -18,11 +18,13 @@
 
 本轮short_tail_extension从同一Gauss标架重建角导，使768→1536→3072角的局部数值Gram峰约.01147467→.0001783812→1.5770353e−6，sampledκ约6.397→5.15984→5.15707。这是局部数值记录，不是全闭/连续界。正生成同端点六jets的XYZ桥。[R331](results/R331-two-exact-compact-collar-families-full-reach.md)已付W040和自身R327的整个有限母面/双臂/双连接全相位reach≥.115，包含两外边法锥；短测地线判据与15项准确有理式已复核。仍是两个自由端的有边对象，不冒闭面完成；[R330](results/R330-exact-physical-two-jet-gluing-of-actual-short-tail.md)给真实有限6144 W040口至完整R329∞尾的准确两jet接合：按实际binary .57长度的右Hermite修正，全桥位置改动<2.364e−15、径二导<8.480e−14，得到闭材料面上的C²映射。有限collar不继承精确PDE的reach；桥全局g/嵌入/厚度仍未证。
 
+[R333](results/R333-longer-exact-W040-collars-with-complete-mother-reach.md)将同真W040精确连接延长到11/50，新增常f″/f段给K<7.36、support>.1505，完整未挖孔母面reach≥1/8.65、装真双臂后≥.115。新出口f=1.021936676…、f′=.349398607…正接R329；仍有两自由边。
+
 **长尾：固定a294新g的最新M54场。** R319半高.350、平段.235、宽.100三次回窗、末.015真柱；R317/319/321中央双臂条件是外核norm≤1.915、(ρ+2.194)²+(|z|+.233)²≤3.830²、自身reach≥.115、|z|>.348，推出D≤3.830、held/D>.21726、δE/D>.05432、diamH/D>.38108、reach/D>.03002，外核须自己付账。
 
 新g身份 **a294e03c6543dd925c3bbeaddb230962034e80e25a20d96da81de712386e2e68**；原M42/49c159…独立.001675007210。18:14后继h2/M54场 **a5f0b093126d18154f659e208af44dc0783d570e0f194721fa9c43845dee74d1** 已实际返回：同g独立峰.001330388028、尾.000159404356、sampledκ8.68813、norm1.890966；仍未达容差/完整reach。旧1364叶证属于旧a02+f18f，不能转给新场。
 
-R327另取k=.617、η=1.035，中央reach≥.115；外核条件改2.197，得held/D>.20191、δE/D>.05039。其粗态e900245c…及h1/三剖面任务按原notes接续，不能与R321混g。
+R327另取k=.617、η=1.035，中央reach≥.115；外核条件改2.197，得held/D>.20191、δE/D>.05039。其粗态e900245c…及h1/三剖面任务按原notes接续，不能与R321混g。新的自身6144有限collar按3072→6144真实全角精化到sampled3.60915e−10；h1.55/长度1.23新桥在自身固定g上.00316727→.00125039，sampledK8.03387/support>.36954，继续局部残差步。
 
 ## 不重做与下一步
 
@@ -32,7 +34,7 @@ R298真432、R304真cf81 H65、R307真192有自身完整强几何，度量约.15
 
 ## 文献、执行与规则
 
-两库根含授权/全部规矩与题README/H/open及相关log/notes已读。原始文献核对：Ghomi2019§1.1为历史背景；Hu《Smooth isometric bending of a closed sphere》(Hexagon2611.00534v1，2026-11-16)为相关定性构造，不能直接代本题定量界。见本轮文献记录。
+两库根含授权/全部规矩与题README/H/open及相关log/notes已读。原始文献核对：Ghomi2019§1.1为历史背景；Hu《Smooth isometric bending of a closed sphere》(Hexagon2611.00534v1，2026-11-16)为相关定性构造，不能直接代本题定量界。原文已重新打开，范围沿[既有文献记录](notes/2026-11-26-6a65-current-literature.md)，不重新登记结论。
 
 本机原partial/sparse工作目录 /tmp/astra-visible-flex-3f95e8ce-20261129/{public-research,private-research}。**约10:54 UTC执行器unavailable**：私库同步rebase被signal9终止，后续exec-server连接失败；本地未推的H/open/log已通过根§8允许的GitHub小文本接口恢复，私QUEUE改用该接口成功。API读取不是literal pull；不虚报同步成功。原令牌只在命令环境使用、未写文件。
 
@@ -45,6 +47,4 @@ root协调共享文件；r262_recovery、short_tail_extension、strong_geometry_
 
 
 
-
-
-<!-- 3f95-pulls --> 最新实际pull/rebase 2026-11-29 11:22:56 UTC；公开已读 96653f23f63bb7073fd3ac275f1afa35c4db19ef；私已读 b0f9089cef5e090f05127e73e961b92d37f92d0f。两个根和题README差异为空。
+<!-- 3f95-pulls --> 最新实际pull/rebase 2026-11-29 11:24:50 UTC；公开已读 d273042230e303882d66e742924f9cbc5e547266；私已读 99ce3d0d60438f9e18e0672ee80f5ffed691e276。两个根和题README差异为空。
