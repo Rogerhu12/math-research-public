@@ -417,3 +417,5 @@
 - [R966](R966-ellipsoidal-transverse-rounding-and-a-bounded-exact-incoming-shoulder.md)：新ellipsoid(.010,.018,.062)+.10球支撑真实闭壳，全a=.4..1比较reach>.071/D0<1.50/held>.303/握>.42；低口实际GC解跨真实短肩到v*.0038..00394，完整shape<16.5且实际patch法弦有界。仅局部精确g，不冒全肩。
 
 - [R967](R967-two-overlapping-clamped-modes-on-one-optical-interval-and-the-two-remaining-fourth-order-projections.md)：一个正连通光学区内两重叠clamped模式付真实四complex ruling矩，W≠0；构造物理Q*Q算子和不对称退化端点逆，入左端的非零轴primitive按真实15/12阶支付。完整第四阶余项只剩两显式全相投影，未称其已零。
+
+- [R968](R968-both-curved-shoulders-pass-from-the-moving-face-to-one-crown-on-a-whole-periodic-band.md)：在R966同一g全a=.4..1上，真实K=0口、双六位姿射击和负K双曲延拓给固定正x宽的整材料S1环带全g，真实两肩连同单一冠闭周期。通过中心一jet修正/log cutoff付整个闭比较reach>.05、D0<1.5、held>.300/握>.42；其余纵向区的Gram未付。
