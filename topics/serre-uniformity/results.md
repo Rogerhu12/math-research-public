@@ -1,5 +1,7 @@
 # 结论索引
 
+- **虚类数一固定严格辛2p模型与分母范数（已证明）**：[R1285](results/R1285-original-fixed-Heegner-full-symplectic-two-p-model-and-Tate-norm.md)：虚二挠h=1的五域中，同一有理扭F严格辛F[2p]≅A_d[2p]，固定CM参考Δ_A=−d³，且Δ_F=−d³B^(2p)、N_F=d²radB。原分裂分母ℓ=(s+px)²+dp²y²≥(d+1)p²−2p+1，保x≡y(2)、y≠0和同一符号。完整S3域为固定导子二环类域；非整j与惰性分母仍未排，继续消费固定标记。
+
 - **原商域类数二全排与类数四唯一余对（已证明）**：[R1283](results/R1283-original-class-two-exclusion-and-class-four-sole-quotient.md)：全部p>37、p≡1(3)、任意j与任意二挠域下h(k_N)≠2；若h(k_N)=4则仅余(|d_K|,p)=(1012,43)。完整h2/h4表先由R15/R119筛至六域，原平方/四次纯主化的全部S₂/S₄整数迹再排；保q=p/Tate例外及唯一未排对，不宣其由真实曲线实现。纠缠时该对已另被R1276排除。继续未界定的域与非整分支，不延长有限43扫描。
 
 - **原四次 Cartan 签名排尽类数三商域（已证明）**：[R1282](results/R1282-original-quartic-Cartan-character-and-all-class-three-quotients.md)：对全部p>37、p≡1(3)及任意j，原商域h(k_N)≠3。p≡7(12)的λ⁴在p外无分歧、主理想映至α⁴；保四相位得S₃²≡T²或DY²。无范数q排整数零差，首q≤13给完整p≤8788，十六域全部整数迹逐项排尽；907/67须最后q23，不能提前删。公开脚本待限额恢复补执行回执，不把机械核验作纸证登记门。
