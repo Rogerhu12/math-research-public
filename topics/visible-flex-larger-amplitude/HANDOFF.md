@@ -45,5 +45,5 @@ R849付真实全角包络：经度偏≤.15/纬度≤源β含两lip，整像held
 <!--run81-compressing-caps-active-sectors-->81 [实测](notes/run81-compressing-caps-active-sectors-46219087531-1.json) 双README真pull 48569c9199ed928eeb197d9bdb1a0003d3bb24d8
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 4281e23aba70507c085893a9df715f3af6566330
 <!--run79-conformal-spectral-shell-->79 [实测](notes/run79-conformal-spectral-shell-46219071745-1.json) 双README真pull 6ac3a9fdf665a07c99e9906b5f5e27f9f153e842
-<!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull a9fac83c5f0a5ee72343f4fe2986da1e3c372a82
 <!--run82-entire-periodic-temporal-lips-->82 [实测](notes/run82-entire-periodic-temporal-lips-46219235403-1.json) 双README真pull 068f9ce18c0ff3a0c8ed9b46391e96b412d969a6
+<!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull f017cdd41135c22bbcd8720f37fd6d7f1027cbbd
