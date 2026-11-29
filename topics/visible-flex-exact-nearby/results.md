@@ -161,3 +161,5 @@
 - [真regular外端的有限阶tame逆](results/R150-nonlinear-tame-physical-angular-inverse-through-the-regular-endpoint.md) — 真角主项/全边界Galerkin/1⁄6吸收，n≤20和全区sup；保height准入。
 
 - [全局二阶闭弯曲jet与静开握片](results/R150-supplement-arithmetic-flat-pole-sphere-global-second-order-bending.md) — SECONDORDER：真闭C²算术球有全局Y,Z及静开握片，Fε*e=g+O(ε³)，含真polar/mean闭合；仅二阶jet，无exact finite或幅度/reach。
+
+- [全算术矩的连续主径向右逆](results/R150-supplement-continuous-principal-radial-control-for-all-weighted-moments.md) — CONTINUOUSMOMENT：全算术m=d(1+4j)真实moment已有ℓ²_1→compact H¹径向右逆，连续主系数可付bounded R_m/m²全尾；非非线性收敛。
