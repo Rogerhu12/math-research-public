@@ -9,9 +9,9 @@
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
 - **最近实际 pull / 已读规则提交：** eaf857ae6b72e3a5be6a247ec58e3c147b03d415（2026-11-29 05:58:58 UTC，Actions run46231427112实际pull --rebase成功，两README无差异）。记录：notes/root-terminal-pulls-8542/46231427112-1.json。
 - 私库QUEUE本会话进行中已复核；2026-11-29 05:06:50 UTC真实pull、根规矩无变，私有回执不公开。
-- **执行环境：** 05:46本地终端失联，数学首派均未重跑；发布改既有Actions终端真实pull/rebase/push。05:18元数据150032127B，无超限MD/大件，[小回执](notes/2026-11-29-topic-metadata-size-0518-8542.json)。
+- **执行环境：** 05:57本地终端恢复，Git元数据丢失；05:59公库重新blob:none部分克隆及真实pull，两README无变，未重跑数学。05:18目录150032127B无超限，[小回执](notes/2026-11-29-topic-metadata-size-0518-8542.json)。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-unit-denominator-3035-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-Gnu-four-NP-model-3040-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -31,7 +31,7 @@
 - S0/Lt0全闭：615次QQ覆盖与全部退化面；9d0c真163.601秒/0，源/回执/旧失败保总定理与归档。
 - 一般LS保(Pf,Pt)非同时零、Δ0的Φ，四值二次/三一次、六投影/四Gram仅必要。自由f/t低NP/jet原身份已成、η余项全保；新9自由变量原N4三个ell缩放短式全返，6ms/359乘/9零差，无mean/W/Phi假设或逆。原失败保档。
 - Delta0/W对ell首项零整支(u=1/2,Q=2)已闭，W0可付u(Q+2)−2；W0整k=−1线已闭，末非约化域原D=0，可付k+1。原完整98/12次覆盖、整域返回及实测源3769e6d6/43393adf均在正文。
-- **W旧闭支/≤616824、b0≤23088保。** e207撤；两NV头、µ0C40全排及1009 min{νf,νµ}=0保。JN剩C29/核心≤174，尾冻。整固定T斜率零七纯权已证，新源准备。新[倒数µ二维原模型](results/R150-appendix-unit211-W-b0-f-zero-inverse-mu-two-dimensional-original-NV-third-moment-model.md)：qv=−2E2/(5µ²)首一v²，完整NV/µ³二次及E3三次普通降同v两一次，2×4模呈示保零头/重数。n2=(uκ−Mξ−uℓ)/ℓ；其整Gν0与新NP源另做，未知Rµ六次头不倒。
+- **W旧闭支/≤616824、b0≤23088保。** e207撤；两NV头、µ0C40全排及1009 min{νf,νµ}=0保。JN C29/核心≤174尾冻；hatBN七纯权首派未执行。倒数µ原NV/三矩2×4保。新[整Gν0四完整NP/12列](results/R150-appendix-unit211-W-b0-f-zero-entire-Gnu-zero-four-complete-singleton-NP-and-twelve-column-original-model.md)：全部四Gram行同除µ，四真NP普通ξ/t差商回原九条件；六同ν一次×{1,ν}完整模呈示，零头/重根/ν局部化分层保。新NP输入准备，未知Rµ头不倒。
 - **Q=1−u整个原图已闭，全局付u+Q−1。** 全QQ/模根/三整域返回、准确源和冻结失败保总证及归档。
 - **旧D≠0值图等权b=c全闭，仅该图付ell−u；W另付k+2/Q−2。** 824次覆盖及末m半QQ单位保总定理/归档，旧600秒门不重放。
 
