@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **执行记录／整Hcal首次输入在首检查点前超时，全部未返尾冻结** — [2026-11-29-entire-Hcal-first-timeout-and-freeze-8542.md](notes/2026-11-29-entire-Hcal-first-timeout-and-freeze-8542.md)：run46295308303/job141447826339，唯一120.081197155s/−14/435952KiB，stdout0；没有已返投影、因子、有限列或十六原终端，不付Hcal单位。源/输入与原纯定义保，禁止重跑或续尾。
+
 - **已登记／整Hcal真首一t²与十六原普通返回的唯一首次输入** — [2026-11-29-unit211-h-zero-a-zero-entire-Hcal-new-monic-two-whole-QQ-fields-original-sixteen-first-8542-input.md](notes/2026-11-29-unit211-h-zero-a-zero-entire-Hcal-new-monic-two-whole-QQ-fields-original-sixteen-first-8542-input.md)：源42048B/5248269d、输入20599B/0ee2c601；固定完整4+4投影、全部QQ因子及重数，保整u主分量、九原乘全基与字面旧单位目标，终端须回十六原加phi。尚无执行结论，旧冻结尾保留。
 
 - **已证明／整个三邻仿射D列的全部mean普通二次恢复** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-affine-nonneighbor-full-means-quadratic-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-affine-nonneighbor-full-means-quadratic-recovery.md)：完整原4×4矩阵及三个mean的全部误差给(L,BC,BE)，真实三D边积W_D=2(B+L)/9直接支付B；不选根、不除未知线性量，普通恒等式得到2χ²+1与17R−9+5χ及全部参数。原节点与物理条件保留，零数学程序。

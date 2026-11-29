@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Hcal-first-3791-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Hcal-timeout-3792-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/冻尾保。a=h0整v0已闭，vunit；全图真首一t²/九原18列已付。新整Hcal输入3791保16原、固定4+4投影/整QQ因子及重数、完整u主分量/九原全基；只试1后字面旧单位^维数，唯一120s/1GiB/外135。登记时0执行，尚无实际结论；Hcal≠0、物理/尺度及冻尾仍开。旧相反配对S=0已闭不重做。
+W旧闭支/冻尾保。a=h0整v0已闭，vunit；真首一t²/九原18列纯证保。3791整Hcal输入唯一120.081197s/−14、RSS435952KiB、stdout0，首检查点未返；[完整失败边界](notes/2026-11-29-entire-Hcal-first-timeout-and-freeze-8542.md)。固定投影/整因子/九原全基/普通16+phi均无完成标签，全未返尾冻结，不改写或拆标签重跑。Hcal未闭；新条件、物理/尺度及其它图继续。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 

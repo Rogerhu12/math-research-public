@@ -1,0 +1,53 @@
+{
+  "number": 3792,
+  "status": "first-mathematical-invocation-timed-out-before-first-checkpoint",
+  "runId": 46295308303,
+  "jobId": 141447826339,
+  "workflowConclusion": "success",
+  "scientificOutcome": "NOT_RETURNED",
+  "execution": {
+    "invocation": "ISP-8542-20261129-entire-Hcal-monic-two-original-sixteen-3791-first",
+    "kind": "unique-native-first-invocation",
+    "publishedCommit": "18f55305665a2fc629ade899584ceb24bd0966d3",
+    "sourceSha256": "5248269d6a3d174de72a556aacab84bd269826fa8541efe0ca82f138cb034804",
+    "sourceBytes": 42048,
+    "inputSha256": "0ee2c60109e8f771b57955db70a7b905ff35648b6115cf4e3c1010ced8b2b41f",
+    "inputBytes": 20599,
+    "python": "3.12.14",
+    "pythonFlint": "0.9.0",
+    "innerWallLimitSeconds": 120,
+    "addressSpaceLimitBytes": 1073741824,
+    "outerWallLimitSeconds": 135,
+    "attempt": 1,
+    "rawOutputsTemporaryOnly": true,
+    "startUTC": "2026-11-29T18:27:26.744705+00:00",
+    "endUTC": "2026-11-29T18:29:26.826080+00:00",
+    "elapsedSeconds": 120.08119715499998,
+    "returncode": -14,
+    "externalTimeout": false,
+    "peakRSSKiB": 435952,
+    "stdoutBytes": 0,
+    "stdoutSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderrBytes": 0,
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "noRestart": true,
+    "unreturnedWorkFrozen": true
+  },
+  "actualPull": {
+    "kind": "actual-actions-git-pull-rebase-rules-read",
+    "after": "625624bc855dcdc550a684dd0ef8d8a2d7dd9062",
+    "utc": "2026-11-29T18:27:26.021158+00:00",
+    "rules": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    },
+    "rulesUnchanged": true
+  },
+  "completedMathematicalCheckpoints": 0,
+  "canClaimProjection": false,
+  "canClaimFactorization": false,
+  "canClaimWholeFieldReturn": false,
+  "canClaimHcalUnit": false,
+  "allUnreturnedWorkFrozen": true,
+  "noRetry": true
+}
