@@ -37,7 +37,6 @@ root于2026-11-29 01:08:23 UTC启动本次终端同步；最后真实pull/rebase
 <!--r794-publish-->R794 [每次双README真读](notes/r794-run57-complete-incoming-collars-46188218614-1-reads.json) 741f4de654746fcd32079ae80878b3d5be8b3ccf
 <!--run70-global-codazzi-stress-->70 [实测](notes/run70-global-codazzi-stress-46205636636-1.json) 双README真pull 295dde0116797091faa057e1621b82d1ff8f04e4
 <!--run68-joint-periodic-quarters-->68 [实测](notes/run68-joint-periodic-quarters-46203673392-1.json) 双README真pull f60054b5baf04beaa9c38d9e6dfab6014b3d715b
-<!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 543fe5a9ff1d015cfe1c70f861ada42d22b6bc42
 <!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull f040bf308b70b993f2dbb41d5ca1b0b9f6eeb5d2
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 5f30147c7787ee3f72b6b5c4689b8bc55810266b
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull b8d1ed4290064a8c4da086679587c94152ad46b6
@@ -49,3 +48,4 @@ root于2026-11-29 01:08:23 UTC启动本次终端同步；最后真实pull/rebase
 <!--run71-darboux-finite-shell-->71 [实测](notes/run71-darboux-finite-shell-46208926705-1.json) 双README真pull 1611c38cf12dab3db50b9836c46a2c8a9bd4c6e1
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 797792d7fbc793bda206c253fc3a408705c3ba72
 <!--run74-full-angular-codazzi-shell-->74 [实测](notes/run74-full-angular-codazzi-shell-46209779968-1.json) 双README真pull d1bd4997ad122846c8402c8b1dc6cd269f55dbde
+<!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 1c39e55bf4c67f0318bd8b241906500249c56658
