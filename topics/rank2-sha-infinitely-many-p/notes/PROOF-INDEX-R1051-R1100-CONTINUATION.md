@@ -729,3 +729,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1078§8：CM整互反与π减固定斜率的真实小纤维
 
 全K_n=X(nP)−bar nX(P)给准确T_(b;n)互反，将n=π−k时原p簇无损换成固定4k小簇；两本原六次旋转均无支碰，但π/u的真实principal漂移保留，未独立消余角。 [同编号全文](../results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
+
+### R1076§18：每个真实有限负二和的代数非零
+
+原barp惯性全轨与最大项估计给每个固定有限层原和非零；不从有限近似非零推出连续负二积分非零。 [同编号全文](../results/R1076-original-negative-two-global-traces-and-denominators.md)。

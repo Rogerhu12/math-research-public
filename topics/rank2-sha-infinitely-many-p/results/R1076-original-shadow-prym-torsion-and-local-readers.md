@@ -727,3 +727,5 @@ n=pʳ，使用原 Lubin–Tate Tate 基的 P_ξ。w_r(k)=n⁻¹∑_{ξⁿ=1}ξ�
 在 Φ_rΦ_s 中，第二层的 Λ/aˢΛ 代表取 bʳh，h 遍历一套代表；b 在 a 处可逆。最终 theta 的参数是 ρ^{r+s}(z+ℓ+aʳ h)。两层指数中含 z 的系数恰为 overline{ℓ+aʳh}，只多出因子 exp(−imc Im(overline{aʳh}ℓ))=1。ℓ+aʳh 恰遍历 Λ/a^{r+s}Λ，两个正规化平均的乘积是 p^{−r−s}。故 Φ_rΦ_s=Φ_{r+s} 精确成立，进而 H_{p,r}=H_{p,1}ʳ。由第二节的固定有限集合及可逆性，存在固定正整数 R，独立于 p，使每个 H_{p,1}ᴿ=Id（例如取所有实际有限阶的公倍数）。因此 r 为 R 的任意正倍数时，原标记及原截面严格满足
    w_{D,r}(k)=b⁻ʳ A_D(Q_k).
 特别地，在 𝔭̄ 的 primitive 负赋值公式中原 D_j 的首系数 [z⁴]=1，故 h=4。这个固定回返独立于 p；对整权及原 Y-unit 负二和的非零还需进一步论证。
+
+§18起续于[原负二全局迹与外分母](R1076-original-negative-two-global-traces-and-denominators.md)，保持同一R1076。
