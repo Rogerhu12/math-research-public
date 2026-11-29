@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **已证明／三邻原n与D均值mu同时零整面排空** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-zero-D-mean-face-is-empty.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-zero-D-mean-face-is-empty.md)：真实T差普通unit、T³=c2T+W、完整三mean恢复λ27k/11/c2/W；同一v和原Nw再给两三次，普通组合返G(14443/56232)>0常数。整n0商muunit，不称n0闭，零程序。
+
 - **已证明／真零点四次全系数单位理想与同首一六次商Fitt4** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-zero-node-quartic-coefficient-unit-and-four-layer-common-quotient.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-zero-node-quartic-coefficient-unit-and-four-layer-common-quotient.md)：8ca0V²完整原系数组合付四次非恒零，全部二子式望远镜等于系数理想平方；同商为rank4稳定自由模的商、Fitt4=1、固定参数厚纤维≤4。未知头保，不称原理想1或4自由基，零程序。
 
 - **已证明／simple-B真实六列运输三条额外物理高jet并恢复B–A混合P/P/N** — [R150-appendix-unit211-simple-B-six-confluent-columns-three-physical-jets-and-mixed-PN-recovery.md](results/R150-appendix-unit211-simple-B-six-confluent-columns-three-physical-jets-and-mixed-PN-recovery.md)：完整P二/三阶、N二阶保aB³/maB²，用2A+2B+C+Z真Hermite和全部27物理梯度ordinary误差，两个旧支撑unit头恢复三个真正mixed值；两固定射影图覆盖全厚度。旧Theta隐含polar-cover明确去重，零程序，Hcal未闭。
