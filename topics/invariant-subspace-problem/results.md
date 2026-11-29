@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜unit1⁴零点叶的全部缺边路径排除。** [完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-leaf-forces-active-triangle.md)：零点邻权½；若余三点缺边，原节点梯度迫第二half及相反两权，真实最高极式整除与完整各向同性三点分类导向两个三次笔。显示泛函对全部共轭根排除所需二重根，故余三点必须成三角、全Gram秩5，零点避开完整C6六根。保全部权/scales/∞；剩余zero-leaf triangle仍开。
+
 - **2026-11-29｜unit211孤立零点的真实六基、八原jet及九系数余模型。** [完整纯证明](results/R150-appendix-unit211-isolated-zero-physical-six-frame-eight-gradient-jets-and-nine-coefficient-model.md)：原u′(Z)补成非退化六基，全部21Gram和固定K来源保留；五P/三N Taylor系数给普通原梯度标签，准确替换17商低8块，完整J=J8+余9系数。全部高jet由固定u5的首一插值决定，保dZ零和∞，未把j自由化或宣称独立/判空。
 
 - **2026-11-29｜unit211真实完整梯度的十二原式加十七商精确模型。** [完整纯证明](results/R150-appendix-unit211-physical-complete-mean-gradient-and-seventeen-Hermite-quotient-ideal.md)：原六mean=(E0,E1,EB,EC,E2)，真dual交叉、零点项和五列confluent左逆全付；在已付基点图，整个先求后拉回的J_full=I12+[QP11]+[QN6]，双向原来源保全部厚度。无第六mean缺口、无自由off-node输入、无新计算或排空预报。
