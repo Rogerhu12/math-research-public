@@ -415,3 +415,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R295§35：固定四角色三重积及原中心专化判据
 
 固定 A(8)、B(17δ) 分配使三水平公因子平方自由，真正 Hsieh 插值与四Katz因式逐项适用；三辅助中央值按精确模符号数据非零。对角阶等于原 J_p 阶，实际κ非零等价本p全Sha有限；只用DVR零支撑与compact注入，不把两变量非挠当无穷p中心非零。 [同编号全文](results/R295-original-fixed-cm-projection-and-oriented-hecke-readers.md)。
+
+### R1078§19：固定辅助分点的定量范数与真实 Weil 非剩余
+
+同一个固定点2(5,6)在无穷层有完整O-ann=(p^j)的辅助素，且vp(Nq−1)仅多固定C_p层；保留分母重数还得计重强化。真实同域Weil值非p^(j−1)幂及一次Kummer配对均付，原Robert源到该非剩余的比较仍缺。 [同编号全文](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。

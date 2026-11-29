@@ -9,7 +9,7 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-e63-and-original-s.md)保至 R1067§154、R1073§46、R1076§17 及所有旧归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)。
 
-- 最新实际pull --rebase：公开06:14:42 UTC/main 3e21cff3c313574a51be0d8e129b5e8f40cae708（2026-11-29），私库06:12:51 UTC/main 1ef2a2fd20e99052ee794fb0c0f246f51a4a8230（2026-11-29）。
+- 最新实际pull --rebase：公开06:20:21 UTC/main f398ee63ee0bad8897a859e32a19961a29b52ed1（2026-11-29），私库06:16:54 UTC/main 5edd028f3a54b2e43aa3928ada9d62885f05c90c（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse，后续pull不加depth1。06:09恢复executor后，两缓存失效，已从main重新部分克隆并实际pull。公开Git/工作树在/dev/shm/rank2-public-cache-20261129-0612，私库在/dev/shm/rank2-private-cache-20261129-0612；两个原路径是符号链接。旧私库工作树保留，审稿仍在checkpoints；重启若缓存失效同法恢复。详见 [环境记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。勿手删packs。
 05:46–06:09失联期间仅API读核与更新H，未冒称pull；恢复后四README未变、QUEUE保持。已冻结R295§35现接续发布；全本原辅助素定量稿、全域单轴与全部驯标稿、irregular两枝和annulus全文均已恢复落盘，继续逐式核验。
@@ -40,8 +40,8 @@ R295续登记至§35。固定 A(8)、B(17δ) 分配使三水平公因子平方�
 
 ## 固定 E±89 的两条真实源
 
-R1078已登记至§18，见 [两符号原源](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。各两点手证rank≥2；h=89δ、f+=2h、f−=4h，原N3=Cauchy≠0、N5同一∞量。两条原usual全Selmer与1069平滑、两位I^s、N4逐12盘原角均付；raw负支的负号、2⁻¹[g₂]⁻¹及θ−=iθ+不得省。
-Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两轴和Weil配对的μ_(p^j)实际同在辅助剩余域。原六行保两变量与所有Miller外系数，任一真非剩余足够；总范数互反严格消角，仍待真正有权非剩余。 原坏条件与完整非零量的比较仍未闭，主定理未完成。
+R1078已登记至§19，见 [两符号原源](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)及 [全本原与全域Frob续卷](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。各两点手证rank≥2；h=89δ、f+=2h、f−=4h，原N3=Cauchy≠0、N5同一∞量。两条原usual全Selmer与1069平滑、两位I^s、N4逐12盘原角均付；raw负支的负号、2⁻¹[g₂]⁻¹及θ−=iθ+不得省。
+同一个固定点2(5,6)在无穷层有完整O-ann=(p^j)的辅助素，且vp(Nq−1)仅多固定C_p层；保留分母重数还得计重强化。真实同域Weil值非p^(j−1)幂及一次Kummer配对均付，原Robert源到该非剩余的比较仍缺。 主定理未完成。
 
 ## 其他未闭原路线和禁重开边界
 

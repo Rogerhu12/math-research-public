@@ -853,3 +853,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1078§18：固定Mordell点的完整本原除子与两位Kummer检验
 
 Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两轴和Weil配对的μ_(p^j)实际同在辅助剩余域。原六行保两变量与所有Miller外系数，任一真非剩余足够；总范数互反严格消角，仍待真正有权非剩余。 [同编号全文](../results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
+
+### R1078§19：固定辅助分点的定量范数与真实 Weil 非剩余
+
+同一个固定点2(5,6)在无穷层有完整O-ann=(p^j)的辅助素，且vp(Nq−1)仅多固定C_p层；保留分母重数还得计重强化。真实同域Weil值非p^(j−1)幂及一次Kummer配对均付，原Robert源到该非剩余的比较仍缺。 [同编号全文](../results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。

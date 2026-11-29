@@ -667,3 +667,13 @@ R1078 section 18非FF后立即实际pull --rebase：公共已读7b9a48e8bd1fd5e1
 根实际复核Hsieh经典权一插值域、sf/CR/局部符号、Castella四角色分解与单变量重新主猜想、两种control和DVR零支撑；三rank0精确数据已按原始blob及rigor说明交叉核实。原稿SHA 043d1c6b0bf0f5e0302a4eab6618af330738b9f84f271d07b4af9859a32622d0。恢复后根再读冻结完整稿，逐项保持DVR零支撑和compact单射的范围；无穷p中央非零仍未证。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
 
 R295§35 非FF后立即实际pull --rebase：公共已读3e21cff3c313574a51be0d8e129b5e8f40cae708（2026-11-29 06:14:42 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 06:19:15 UTC：R1078§19：固定辅助分点的定量范数与真实 Weil 非剩余
+
+根逐式核完整本原除子、所有固定坏位、倍点首项、有限相位、计重范数与一次配对类型。原稿SHA 10ec9d707b5d9943c1dd7215f0d14f3442ac33872a0ce05fcce2736fa5176fa9。全部以手证核验，无本地数学执行；同编号续登，未将固定驯标控制或真实Weil非剩余冒作wild比较已闭。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R1078§19 非FF后立即实际pull --rebase：公共已读8d425f9b31200bda097e8269e73429be49698fd8（2026-11-29 06:19:38 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1078§19 非FF后立即实际pull --rebase：公共已读591bf72024996579e7853be31eb5903fdfbd3d0a（2026-11-29 06:20:00 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1078§19 非FF后立即实际pull --rebase：公共已读f398ee63ee0bad8897a859e32a19961a29b52ed1（2026-11-29 06:20:21 UTC），根/本题README diff为空；更新本次未发布提交并重推。
