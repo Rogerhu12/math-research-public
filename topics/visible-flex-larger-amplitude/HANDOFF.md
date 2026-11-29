@@ -43,8 +43,8 @@ R777全30/21输入及R774/49/40/46/48/R769/R771终态保全；33–35取消、41
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 217d7f60c529a3616bffa4a0c3e53958687f6927
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 511f867baf33ff3c21d1b792007a56aef6e34933
 <!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull c79822bf23cdbc95b548814d2cf0e5f04a1cac61
-<!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 05d4e9c3ed8eac98af260f987f667bd17d202045
 <!--run61-wide-track-torus-->61 [实测](notes/run61-wide-track-torus-46199049676-1.json) 双README真pull 2c9eca2130ab5438471190f41fa23bf7af5ede24
 <!--run67-longitude-transport-->67 [实测](notes/run67-longitude-transport-46202078993-1.json) 双README真pull 0f35c8ff25110d68db733e2a276138416583e25c
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull a2f75ef00f6a400a7795bb1b790e7cfedc83ff79
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull b693f8b415459d109579e3805c8e731aad2b1c94
+<!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 088c2861a788492a6c9471fdaca94ab64bd94dab
