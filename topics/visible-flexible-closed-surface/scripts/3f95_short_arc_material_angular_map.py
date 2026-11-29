@@ -212,4 +212,10 @@ def refine(proj,stage,x,steps,work,spans=24,modes=22):
     proj.emit("physical_material_warp_selected",target=target,old_peaks=initial,selected=row,
               angular_schur_floor=floor,canonical_material=probe,
               proof="B-spline subpartition and c row-l1 give an all-material global angular diffeomorphism")
+    import os
+    coupled_steps=int(os.environ.get("ASTRA_FIXED_MATERIAL_COUPLED_STEPS","0"))
+    if coupled_steps<0:raise ValueError("Coupled material step count must be nonnegative")
+    if coupled_steps:
+        coupled=proj.module("3f95_short_arc_material_coupled_shape")
+        coupled.refine(proj,stage,x,c,coupled_steps,work/"coupled-shape")
     return c,row,probe
