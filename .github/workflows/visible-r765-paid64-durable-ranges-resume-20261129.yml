@@ -1,0 +1,254 @@
+name: visible-flex resume the exact original R765-paid64 Householder leaf and full paired operators
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-new-mechanism/computations/request-r765-paid64-durable-ranges-resume-20261129.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-flex-r765-complete-original-material-continuation
+  cancel-in-progress: false
+jobs:
+  original_ranges:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 100
+    strategy:
+      max-parallel: 6
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/r750-original-completed-parent-20261128.json
+            /topics/visible-flex-new-mechanism/computations/r760-original-paid9-checkpoint-20261128.json
+            /topics/visible-flex-new-mechanism/computations/r765-original-paid35-exact-checkpoint-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r765-paid44-complete-original-metadata-receipt-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/completed_exact_paid_endpoint_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/completed_r760_paid64_endpoint_prefetch_20261129.py
+            /topics/visible-flex-new-mechanism/scripts/completed_r760_paid64_ranges_to_original_state_20261129.py
+            /topics/visible-flex-new-mechanism/scripts/completed_r760_paid64_transport_ranges_20261129.py
+            /topics/visible-flex-new-mechanism/scripts/completed_r765_paid44_durable_transport_20261129.py
+            /topics/visible-flex-new-mechanism/scripts/completed_r765_paid64_durable_transport_20261129.py
+            /topics/visible-flex-new-mechanism/computations/r765-paid64-complete-original-metadata-receipt-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r765-paid64-durable-ranges-resume-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/scripts/r760_completed_paid23_prefetch.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Recover the previously committed prefix of this same byte range
+        if: github.run_attempt != 1
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          path: range-previous
+          pattern: r76564-partial-${{ github.run_id }}-${{ matrix.part }}-*
+          merge-multiple: false
+      - name: Verify the original provider and acquire the still missing contiguous pages
+        id: acquire
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/completed_r765_paid64_durable_transport_20261129.py segment
+          --metadata topics/visible-flex-new-mechanism/computations/r765-paid64-complete-original-metadata-receipt-20261129.json
+          --index ${{ matrix.part }}
+      - name: Persist complete original range and its byte ledger
+        if: success() && steps.acquire.outputs.already != 'true'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: r76564-full-${{ github.run_id }}-${{ matrix.part }}
+          path: range-current/
+          compression-level: 0
+          retention-days: 30
+          if-no-files-found: error
+      - name: Preserve any completed pages after an interrupted receipt
+        if: failure() && hashFiles('range-current/*.json') != ''
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: r76564-partial-${{ github.run_id }}-${{ matrix.part }}-${{ github.run_attempt }}
+          path: range-current/
+          compression-level: 0
+          retention-days: 30
+          if-no-files-found: error
+  research:
+    needs: original_ranges
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r765_receive_complete_natural_paid53.py
+            /.github/workflows/visible-r765-paid53-first-natural-metadata-20261129.yml
+            /topics/visible-flex-new-mechanism/scripts/completed_r765_paid53_durable_transport_20261129.py
+            /.github/workflows/visible-r765-paid53-durable-ranges-resume-20261129.yml
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r765-paid53-exact-paired-leaf-and-durable-donor-ranges.md
+            /topics/visible-flex-new-mechanism/computations/r765-paid53-complete-original-metadata-receipt-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r765-paid53-durable-ranges-resume-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/r765_receive_complete_natural_paid64.py
+            /.github/workflows/visible-r765-paid64-first-natural-metadata-20261129.yml
+            /.github/workflows/visible-r765-paid64-durable-ranges-resume-20261129.yml
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r765-paid64-exact-paired-leaf-and-durable-donor-ranges.md
+            /.github/workflows/visible-r765-first-paid-unpaired-row-recovery-20261128.yml
+            /.github/workflows/visible-r765-paid12-exact-material-frontier-20261129.yml
+            /.github/workflows/visible-r765-paid23-exact-material-frontier-20261129.yml
+            /.github/workflows/visible-r765-paid35-exact-material-frontier-20261129.yml
+            /.github/workflows/visible-r765-paid35-first-natural-metadata-20261129.yml
+            /.github/workflows/visible-r765-paid44-durable-ranges-resume-20261129.yml
+            /.github/workflows/visible-r765-paid44-first-natural-metadata-20261129.yml
+            /.github/workflows/visible-r765-paired-true-material-two-edge-field-20261128.yml
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/computations/r750-original-completed-parent-20261128.json
+            /topics/visible-flex-new-mechanism/computations/r760-original-paid9-checkpoint-20261128.json
+            /topics/visible-flex-new-mechanism/computations/r765-first-original-row-checkpoint-20261128.json
+            /topics/visible-flex-new-mechanism/computations/r765-original-paid12-exact-checkpoint-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r765-original-paid23-exact-checkpoint-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r765-original-paid35-exact-checkpoint-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r765-paid44-complete-original-metadata-receipt-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r765-scientific-source-closure-20261128.json
+            /topics/visible-flex-new-mechanism/computations/request-r765-paid12-exact-material-frontier-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r765-paid23-exact-material-frontier-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r765-paid35-exact-material-frontier-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r765-paid44-durable-ranges-resume-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r765-paired-true-material-two-edge-field-20261128.json
+            /topics/visible-flex-new-mechanism/notes/2026-11-28-r765-first-paid-physical-rows-and-unpaired-twist-recovery.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r765-original-paid12-and-exact-material-continuation.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r765-original-paid35-and-exact-material-continuation.md
+            /topics/visible-flex-new-mechanism/results/R750-two-rigid-core-disks-and-all-prescribed-annulus-chords.md
+            /topics/visible-flex-new-mechanism/results/R760-true-meridian-shortening-and-the-two-edge-three-curl-field.md
+            /topics/visible-flex-new-mechanism/results/R763-the-forced-axial-slope-on-the-U-and-a-radial-period-preserving-curl-descent.md
+            /topics/visible-flex-new-mechanism/results/R765-paired-true-meridian-rotations-change-the-interior-and-preserve-every-endpoint.md
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/completed_exact_paid_endpoint_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/completed_r760_paid64_endpoint_prefetch_20261129.py
+            /topics/visible-flex-new-mechanism/scripts/completed_r760_paid64_ranges_to_original_state_20261129.py
+            /topics/visible-flex-new-mechanism/scripts/completed_r760_paid64_transport_ranges_20261129.py
+            /topics/visible-flex-new-mechanism/scripts/completed_r765_paid44_durable_transport_20261129.py
+            /topics/visible-flex-new-mechanism/scripts/r688_actual_r664_window_collars.py
+            /topics/visible-flex-new-mechanism/scripts/r688_true_caps_and_reference_sections.py
+            /topics/visible-flex-new-mechanism/scripts/r732_closed_ring.py
+            /topics/visible-flex-new-mechanism/scripts/r732_compensated_pulses.py
+            /topics/visible-flex-new-mechanism/scripts/r732_disk_fields.py
+            /topics/visible-flex-new-mechanism/scripts/r732_disk_qualification.py
+            /topics/visible-flex-new-mechanism/scripts/r732_disk_solver.py
+            /topics/visible-flex-new-mechanism/scripts/r732_physical_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r733_inserted_meridian.py
+            /topics/visible-flex-new-mechanism/scripts/r733_physical_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r740_disk_solver.py
+            /topics/visible-flex-new-mechanism/scripts/r740_material_rotation_space.py
+            /topics/visible-flex-new-mechanism/scripts/r740_weak_material_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r742_native_tsqr.py
+            /topics/visible-flex-new-mechanism/scripts/r743_early_material_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r743_native_disk_solver.py
+            /topics/visible-flex-new-mechanism/scripts/r750_annulus_solver.py
+            /topics/visible-flex-new-mechanism/scripts/r750_relative_boundary.py
+            /topics/visible-flex-new-mechanism/scripts/r750_rigid_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/completed_r765_paid64_durable_transport_20261129.py
+            /topics/visible-flex-new-mechanism/computations/r765-paid64-complete-original-metadata-receipt-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r765-paid64-durable-ranges-resume-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/scripts/r754_tsqr_reuse.py
+            /topics/visible-flex-new-mechanism/scripts/r760_angular_shoulders.py
+            /topics/visible-flex-new-mechanism/scripts/r760_completed_paid23_prefetch.py
+            /topics/visible-flex-new-mechanism/scripts/r760_conserved_quadratures.py
+            /topics/visible-flex-new-mechanism/scripts/r760_full_annulus_frame.py
+            /topics/visible-flex-new-mechanism/scripts/r760_gauss_occurrence_continuation.py
+            /topics/visible-flex-new-mechanism/scripts/r760_meridian_moments.py
+            /topics/visible-flex-new-mechanism/scripts/r760_nested_operator.py
+            /topics/visible-flex-new-mechanism/scripts/r760_original_annulus.py
+            /topics/visible-flex-new-mechanism/scripts/r760_relative_material_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r760_triple_period.py
+            /topics/visible-flex-new-mechanism/scripts/r760_two_boundary_solver.py
+            /topics/visible-flex-new-mechanism/scripts/r763_material_twist.py
+            /topics/visible-flex-new-mechanism/scripts/r763_true_curl_energy.py
+            /topics/visible-flex-new-mechanism/scripts/r765_actual_householders.py
+            /topics/visible-flex-new-mechanism/scripts/r765_augmented_instruments.py
+            /topics/visible-flex-new-mechanism/scripts/r765_circular_radial_hessian.py
+            /topics/visible-flex-new-mechanism/scripts/r765_completed_donors.py
+            /topics/visible-flex-new-mechanism/scripts/r765_implicit_u_hessian.py
+            /topics/visible-flex-new-mechanism/scripts/r765_original_objects.py
+            /topics/visible-flex-new-mechanism/scripts/r765_paid23_original_exact_transport_20261129.py
+            /topics/visible-flex-new-mechanism/scripts/r765_paid35_original_exact_transport_20261129.py
+            /topics/visible-flex-new-mechanism/scripts/r765_paired_continuation.py
+            /topics/visible-flex-new-mechanism/scripts/r765_paired_material.py
+            /topics/visible-flex-new-mechanism/scripts/r765_physical_qualification.py
+            /topics/visible-flex-new-mechanism/scripts/r765_radial_transfer.py
+            /topics/visible-flex-new-mechanism/scripts/r765_receive_complete_natural_paid44.py
+            /topics/visible-flex-new-mechanism/scripts/r765_receive_original_row_checkpoint.py
+            /topics/visible-flex-new-mechanism/scripts/r765_same_representative_u.py
+            /topics/visible-flex-new-mechanism/scripts/r765_seed_displacements.py
+            /topics/visible-flex-new-mechanism/scripts/r765_true_paired_hessian.py
+            /topics/visible-flex-new-mechanism/scripts/r765_unpaired_rows_continuation.py
+            /topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+            /topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Verify and prepare the widely tested native flat-directory uploader
+        run: |
+          echo '7693f9c57c7218f8a1ccc561345af85be1dedd175cf5eb26c271b7519917a2f2  topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py' | sha256sum --check --strict
+          python topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py bootstrap --receipt "$RUNNER_TEMP/r765-range-native-upload-bootstrap.json"
+      - name: Measure the single-copy restore capacity on the disposable hosted runner
+        env:
+          R765_RUNNER_ENVIRONMENT: ${{ runner.environment }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/completed_r765_paid64_durable_transport_20261129.py room
+          --metadata topics/visible-flex-new-mechanism/computations/r765-paid64-complete-original-metadata-receipt-20261129.json
+      - name: Fetch the 41 new contiguous parts of the paid64 checkpoint
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          pattern: r76564-full-${{ github.run_id }}-*
+          merge-multiple: true
+          path: range-full
+      - name: Fetch the eight existing immutable parts of the two original external donors
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          github-token: ${{ github.token }}
+          run-id: 46230233804
+          artifact-ids: '15298751222,15298516266,15297868667,15297822432,15298910987,15298232493,15298106830,15297759435'
+          merge-multiple: false
+          path: donor-parts
+      - name: Verify all three whole ZIP hashes and every original paid object
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/completed_r765_paid64_durable_transport_20261129.py restore
+          --metadata topics/visible-flex-new-mechanism/computations/r765-paid64-complete-original-metadata-receipt-20261129.json
+          --state r765-paid-state
+      - name: Save native upload provenance with the restored original state
+        run: cp "$RUNNER_TEMP/r765-range-native-upload-bootstrap.json" "r765-paid-state/transport/native-upload-bootstrap-${{ github.run_id }}-${{ github.run_attempt }}.json"
+      - name: Pull both current rules and resume the same scientific operator at its unpaid unit
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+          --request topics/visible-flex-new-mechanism/computations/request-r765-paid64-durable-ranges-resume-20261129.json
+          --lane complete-paired-annulus
+      - name: Preserve all original lineage full operators spectra and new real progress
+        if: always() && hashFiles('r765-paid-state/input-identity.json') != ''
+        uses: ./.github/actions/visible-original-upload
+        with:
+          name: visible-r765-paid64-range-restored-paid-${{ github.run_id }}-${{ github.run_attempt }}
+          path: r765-paid-state/
+          include-hidden-files: true
+          retention-days: 30
+          if-no-files-found: error
