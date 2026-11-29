@@ -19,5 +19,10 @@
   "actualParentField": "074ee8edcc950211380eb7cae95e2d60ee6930379ce1c94d0794a5fd306be4a7",
   "exchangeSource": "14fdbec9720d9ccca94e22fc168d0c5a67b27785",
   "exchangeRounds": 2,
-  "exchangeSteps": 12
+  "exchangeSteps": 12,
+  "inputReadRetry": {
+    "failedRun": 46310902428,
+    "reason": "Unauthenticated GitHub public blob rate limit, before the scientific continuation",
+    "method": "Existing fetch_blob with runner read-only github.token via M12_RECOVERY_TOKEN; same full SHA-1, size, SHA-256 checks"
+  }
 }
