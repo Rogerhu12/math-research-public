@@ -104,8 +104,14 @@ function run(jets,budget,box,meta,bridge){
       norm_gate_1p8795:cmp(n2,sq("1.8795"))<0});
   }
   requireTrue(placements.filter(x=>x.norm_gate_1p8795).length===13,"correct placements");
-  return {tail_support:decimal(tail),cut_support:decimal(cut),cap_support:decimal(cap),
-    curvature_upper_display:decimal(k),tail_and_cap_z_lower:decimal(zfloor),whole_upper_z_lower:decimal(prefixZ),last_prefix_width:.186,last_prefix_W_lower:decimal(margin),placements,
+  // The auxiliary high-side field was z-.781. The literal C1 R347 field
+  // is z-.79 throughout this final prefix, tail and cap (all z>.8).
+  const cost=".009";
+  requireTrue(cmp(sub(margin,cost),".130")>0&&cmp(sub(tail,cost),".469")>0&&
+    cmp(sub(cut,cost),".879")>0&&cmp(sub(cap,cost),".706")>0,"literal R347 field");
+  return {tail_support:decimal(sub(tail,cost)),cut_support:decimal(sub(cut,cost)),
+    cap_support:decimal(sub(cap,cost)),literal_R347_offset_cost:.009,
+    curvature_upper_display:decimal(k),tail_and_cap_z_lower:decimal(zfloor),whole_upper_z_lower:decimal(prefixZ),last_prefix_width:.186,last_prefix_W_lower:decimal(sub(margin,cost)),placements,
     compare:"All assertions use exact integers; decimals display the exact rational comparisons."}
 }
 const files=[
