@@ -6,6 +6,7 @@ M12 tail endpoint and the original common-cut quintic. Check its nine jets by
 two independent native algorithms and check the new cut-depth derivative.
 """
 import argparse
+from fractions import Fraction as Q
 import importlib.util
 import json
 import os
@@ -67,6 +68,19 @@ def cap_budget(file,early):
        or box["certificate_sha"]!=arc.hashfile(HERE/"3f95_short_r349_lower_placements.cjs")
        or not box["actual_r349_r354_retained"] or box["cut_interval"][0]!=1.25):
         raise ValueError("A complete upstream receiving-cap certificate is required")
+    meta=json.loads(api.native.META.read_text())
+    bridge=json.loads(api.native.BRIDGE.read_text())
+    if (arc.hashfile(api.native.META)!=box["original_meta"] or arc.hashfile(api.native.BRIDGE)!=box["original_bridge"]
+            or not bridge["unique_root_in_box"]):
+        raise ValueError("Different physical arclength interval")
+    cfg=meta["frozen_profile"]
+    delta,up,down,ramp=[Q.from_float(float(cfg[k])) for k in ("delta","vu","vd","ramp")]
+    prefix=delta*(1/up+1/down)/(1-ramp)
+    tip=(prefix+Q(bridge["exact_L"]["lo"]),prefix+Q(bridge["exact_L"]["hi"]))
+    if not Q("2.02177589510")<tip[0]<=tip[1]<Q("2.02177589511"):
+        raise ArithmeticError("The true native end escaped its rational enclosure")
+    # Pointwise bounds on the region s >= 1.25 transfer to each subset.
+    box=dict(box,true_prefix_end_enclosure=list(map(str,tip)),cut_by_restriction=[1.25,2.02])
     return box,dict(retained_norm_upper=box["norm_upper"],retained_mixed_upper=box["mixed_upper"],
         retained_W_lower=box["new_W_lower"],retained_z_lower=box["new_z_lower"],
         retained_arm_height_gap=box["new_z_lower"]-.463,retained_original_K=box["max_intrinsic_curvature"],
@@ -86,7 +100,7 @@ def main():
     original,src=install(port,args.data,args.endpoint_report,args.endpoint_cache)
     begin=float(src.common_start/src.metric.lam);end=float(src.metric.total)
     cuts=tuple(map(float,args.cuts.split(",")))
-    if not cuts or min(cuts)<capbox["cut_interval"][0] or max(cuts)>=end:
+    if not cuts or min(cuts)<capbox["cut_by_restriction"][0] or max(cuts)>capbox["cut_by_restriction"][1] or max(cuts)>=end:
         raise ValueError("Cuts must lie on the retained open corrected native prefix")
     choices=list(args.from_work.rglob("fixed-target.npz"))
     if len(choices)!=1:raise ValueError("One literal complete-germ warm packet is required")
@@ -139,7 +153,7 @@ def main():
     report=dict(schema="actual-corrected-R21-common-cut-gentle07-warm-entrance-scan-v1",
         donor=port.payload_sha,original_prefix=sha(args.data),source_identity=src.source_identity,
         warm_field_packet=sha(choices[0]),warm_target=target,warm_coeff=design.arrsha(x),
-        complete_cap_certificate=sha(args.cap_box),range_from_subset=[capbox["cut_interval"][0],end],
+        complete_cap_certificate=sha(args.cap_box),range_from_subset=capbox["cut_by_restriction"],true_native_end_interval=capbox["true_prefix_end_enclosure"],
         common_from=begin,angles=list(map(int,(len(t),len(u)))),registration=rot,
         source_sha=sha(__file__),cut_derivative=sha(HERE/"3f95_short_r349_native_cut_derivative.py"),
         tests=checks,checks=checks_summary,cases=costs)
