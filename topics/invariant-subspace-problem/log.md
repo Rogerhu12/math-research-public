@@ -505,3 +505,8 @@
 - 根逐式核13d75的四全mean、χ恢复与新单位来源；Q=ηE²[1/4−η(χ+1)²]、CC/CD所有mixed项、同参f4/g6及四步Euclid常数14253552手核相符。
 - a=±1/2整边界闭，结合c+d1/δunit得到四原β单位；保T0、零cross、物理∞及非约化。继续完整原四mean/物理三jet与degree3/4，无数学执行。
 - 私库只读终端拉取重试亦完成failure、未分配runner；最近实pull09:29，10:29小时要求未能满足。仅有API规则/状态核对，绝不记成实际pull；公库现有终端Actions照常实pull并推。
+
+2026-11-29 18:34 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 根手推pair Euler递推与全Λ(YE²)五项，逐项核未施H的原EA−EB；w三ordinary导数均有准确原标签，不以受限权重求导替代。
+- 根逐式核原四mean=(I,B,C,Q)双向矩阵及完整EC/ED，所有逆仅旧a/c/d/s与原rank图；Z/δ/T/L/J零全保。五真列与加权和接回原六mean，无数学执行。
+- 本条只整理真正原输入以继续剩余全unit物理三jet；不重做已登记闭支，不称整个degree2或ISP完成。
