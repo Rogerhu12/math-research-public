@@ -72,7 +72,8 @@ def transformed(spec,angular,models,lattices,x,c,targets):
         v,u=angular.new_jets(V,U,bs,bu)
         spectral=spec.spectral(v,u,g)
         result.append(dict(V=V,U=U,v=v,u=u,bs=bs,h=1+bu,
-                           peak=max(float(z[0].max()) for z in spectral),spectral=spectral))
+                           peak=max(float(z[0].max()) for z in spectral),spectral=spectral,
+                           area=float(np.linalg.norm(np.cross(v,u),axis=-1).min())))
     return result
 
 
@@ -112,6 +113,7 @@ def refine(proj,stage,x,c,steps,work,top=3):
     if angular.positivity(c)>=.85:raise ValueError("Initial angular chart requires a genuine global inverse margin")
     frames=transformed(spec,angular,models,lattices,x,c,targets)
     shape=[design.observe(m,x,g,stage.cap) for m,g in zip(models,targets)]
+    if min(f["area"] for f in frames)<geo.LIMITS["area"]:raise ValueError("Material area margin failed")
     if not all(geo.sample_feasible(o) for o in shape):raise ValueError("Original physical shape failed a fixed geometry gate")
     def save(step,details):
         jac=angular.positivity(c)
@@ -123,7 +125,8 @@ def refine(proj,stage,x,c,steps,work,top=3):
             checker_sha=source,derivative_norm_upper=jac,material_representation=angular.DEFINITION)
         row=dict(step=step,field_sha=packet["sha"],coefficient_sha=design.arrsha(x),
                  chart_sha=design.arrsha(c),target_sha=target,common_target_sha=target_grid,
-                 sampled_peaks=[f["peak"] for f in frames],derivative_norm_upper=jac,
+                 sampled_peaks=[f["peak"] for f in frames],material_area=[f["area"] for f in frames],
+                 derivative_norm_upper=jac,
                  raw_physical_geometry=[{k:float(o[k]) for k in ("norm","mixed","support","k","area")} for o in shape],
                  details=details)
         with (work/"steps.jsonl").open("ab") as out:out.write(proj.canonical(row)+b"\n")
@@ -153,7 +156,7 @@ def refine(proj,stage,x,c,steps,work,top=3):
                 y=x+alpha*dx;d=c+alpha*dc
                 if np.max(np.sum(abs(d),axis=1))>=.80:continue
                 trial=transformed(spec,angular,models,lattices,y,d,targets)
-                if any(new["peak"]>=prev for new,prev in zip(trial,old)):continue
+                if any(new["peak"]>=prev or new["area"]<geo.LIMITS["area"] for new,prev in zip(trial,old)):continue
                 phys=[design.observe(m,y,g,stage.cap) for m,g in zip(models,targets)]
                 if not all(geo.sample_feasible(o) for o in phys):continue
                 x,c,frames,shape=y,d,trial,phys
