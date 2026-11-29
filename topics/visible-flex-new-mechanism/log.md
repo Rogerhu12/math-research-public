@@ -498,3 +498,7 @@ R782[原12步与完整318列](notes/2026-11-29-r782-original-paid12-and-next-ful
 ## 2026-11-29 01:33:04 UTC｜R786 真两帽三阶自然全完及不定号原区间
 
 R786[原三阶自然全完](notes/2026-11-29-r786-original-natural-cubic-complete-and-inconclusive-compatibility.md)：38874单位/1399.0265169500017科学秒及全部祖费逐原件登记，next=null。真两谷响应Jdet排除0；K2/K3和theta2仍宽且含0，不判原g有限幅存在与否。原排程不重做，继续真实非线性帽与中央匹配；全journal原字节及首次行政尺寸失败均保留。
+
+## 2026-11-29 01:34:26 UTC｜R808 逐真纬选材与真实两硬帽恢复
+
+R808[逐纬选材与两帽恢复](results/R808-selecting-one-real-material-from-each-latitude-and-restoring-both-hard-caps.md)全文审定：真实投影总转角唯一选q[u]，其真实导数是有权平均；完整非零角残差消失后外锚恢复两水平周期及内帽位姿/六迹。两真硬端q=1、q′=0严格保留，仅在真正非零根处冻结g；当前未获该根。
