@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-kappa0-curve-3824-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-new-B2-first-3825-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；211pa2的Z0/∞闭，2+2 Kunit及U J余模型保，单半C69≤276接新B2。[三邻n0κ0的精确双参曲线与全部原节点](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-two-parameter-curve-and-original-node-input.md)：r=λ/M,t=ch/M、原单位sRHG(3−R)，Φ=6HGsE2；恢复同一3点/完整D，三Ni³+M3Pi²、Euler、三矩及N(v,0)齐，未执行/未闭。另一λ−1支继续。
+1. rankH4余211/1⁴；211pa2特殊Z闭，2+2 Kunit/U J、三邻κ0双参全原保。[新真实零点第二矩B2及C69首次输入](notes/2026-11-29-unique-half-new-zero-second-moment-cover-and-C69-first-8542-input.md)：原Ew完整桥，旧单位剥因子正乘，4新列后1/S⁴，末B2/AD原ordinary纯χ覆盖与既有C69完整Bezout；120s/1GiB/135、数学0。既有69域无阶段尾不复跑，未知结论待实际。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

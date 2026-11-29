@@ -1,0 +1,36 @@
+{
+  "number": 3825,
+  "session": "Astra-ISP-8542378f-20261127",
+  "invocation": "ISP-8542-20261129-unique-half-new-B2-cover-C69-3825-first",
+  "mathematicalAttempt": 1,
+  "mathematicalInvocationsBeforeRegistration": 0,
+  "sourceBlob": "e93e22d79d72b587bb7c777eac20ea5b02fd648c",
+  "sourceBytes": 20076,
+  "sourceSha256": "03ef5ba23aebee39f998c877734918cab60f69c70b85bf3dbd6b284d5e29e25e",
+  "inputBlob": "caab2ad741a55f2450ff9c8cd5ad7f5c998a4f51",
+  "inputBytes": 8378,
+  "inputSha256": "2ef72546d9a010f27ed6b3ef64d38edafa48aaea7e6ca1873ecbdc98d5d07600",
+  "innerSeconds": 120,
+  "addressSpaceBytes": 1073741824,
+  "outerSeconds": 135,
+  "python": "3.12.14",
+  "pythonFlint": "0.9.0",
+  "newOriginalSource": "B2=sigma(WB^2)+WD^2-4Dtotal^2, true original zero-node second moment",
+  "originalBridge": "lambda^2 B2=2Dtotal^2 Ew/sG^2+2tau((lambda W-Dtotal u)(lambda W+Dtotal u))",
+  "paidPeelOrder": [
+    "theta",
+    "chi",
+    "one_minus_four_chi",
+    "Hchi",
+    "closed_Achi"
+  ],
+  "fixedNewColumnCount": 4,
+  "fixedTargets": [
+    "one",
+    "literalOldUnitProductPower4"
+  ],
+  "existingC69Sha256": "4ca1e0d8ff669fc55d630f4f3f70ccb47d7c5aad01706a10a2305bd2f13a831c",
+  "fixedEnd": "complete ordinary raw B2/AD generic chi cover; exact QQ[chi] Bezout with already returned C69 only; no constant fields",
+  "old69TailOrOldFiveSeedTargetExecuted": false,
+  "rawOutputsTemporaryOnly": true
+}
