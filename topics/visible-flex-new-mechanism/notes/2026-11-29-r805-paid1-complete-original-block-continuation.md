@@ -1,0 +1,5 @@
+# R805 exact continuation of its original material block
+
+The original R805 execution retains all 10,441 saved units through the completed allocation 46216107431. The full 25,396,964,791-byte ZIP, its true ETag, the 10,458 members, all native SHA and journal receipts, 10,442 started entries and the inherited failed warm observation are authenticated before continuing. The receiver preserves immutable copies of the last native state and terminal, and leaves the pending Cartesian inheritance block absent at the actual material input.
+
+The first accepted 3,250-control state is at phase 1, degree 5 and iteration 1. Its native coarse Cartesian operand has 1,623 values, and the real tile operands have six radial and 55 angular labels. The original R805 entry, warm-derivative execution adapter, R791 and R796 inputs, 1,800-second clock and eight-iteration setting are unchanged. Existing row tiles, complete signed spectra, coefficients and physical observations are read by their original semantic keys. R811 has independent scientific state and charges.
