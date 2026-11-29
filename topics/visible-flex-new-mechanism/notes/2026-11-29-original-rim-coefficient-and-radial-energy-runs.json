@@ -1,0 +1,86 @@
+{
+  "classification": "已执行的局部系数与必要条件数值记录，未完成整壳",
+  "r935": {
+    "run": 46320299868,
+    "job": 141526612410,
+    "completed": "2026-11-29T22:54:12Z",
+    "head": "45f324fe0f20fd3081cf63580e08ee636e2aefd1",
+    "script": "scripts/r935_original_frozen_rim_curvature_coefficient.py",
+    "configs": [
+      "computations/run-r933-direct-positive-area-and-full-frozen-metric.json",
+      "computations/run-r935-physical-area-and-full-frozen-metric.json"
+    ],
+    "summary": {
+      "coefficient_K_per_inward_material_distance": [
+        "333195391154663818352369/1180591620717411303424",
+        "21324505033898484395514813/75557863725914323419136"
+      ],
+      "edge_density_second": [
+        "476709463457890246396049081/37778931862957161709568",
+        "476709463457890246401731309/37778931862957161709568"
+      ],
+      "euclidean_polar_area_second": [
+        "940238338381646432515273855/75557863725914323419136",
+        "940238338381646432516847687/75557863725914323419136"
+      ],
+      "frozen_hxx0": "-134759682884157/1073741824",
+      "harmonics": 3,
+      "positive_linear_K_obstructs_exact_C2_hard_planar_arc": true,
+      "quantitative_nonzero_Gram_floor_established": false,
+      "strictly_negative": false,
+      "strictly_positive": true,
+      "target_angles": 27,
+      "zero_shape": true
+    },
+    "meaning": "Directed sign for the ideal endpoint-calibrated rule: exact hard h,hx and literal fitted hxx. Floating table is its approximation, not literally the same real coefficients. No quantitative strain floor is established.",
+    "artifact": {
+      "id": 15333334621,
+      "name": "r935-rim-coefficient-46320299868-1",
+      "size_in_bytes": 564,
+      "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15333334621",
+      "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15333334621/zip",
+      "expired": false,
+      "created_at": "2026-11-29T22:54:10Z",
+      "expires_at": "2026-12-06T22:54:09Z",
+      "updated_at": "2026-11-29T22:54:10Z",
+      "digest": "sha256:6ed176b33f18bef79f743a30e1c9a013c3b2fbcf32532de383be3830dfa5138b",
+      "workflow_run": {
+        "id": 46320299868,
+        "repository_id": 1457408986,
+        "head_repository_id": 1457408986,
+        "head_branch": "main",
+        "head_sha": "45f324fe0f20fd3081cf63580e08ee636e2aefd1"
+      }
+    }
+  },
+  "r934": {
+    "run": 46319654803,
+    "job": 141524566784,
+    "completed": "2026-11-29T22:49:48Z",
+    "head": "31231b6bb470f545ab9b39a47bac1827d49f519f",
+    "script": "scripts/r934_two_entire_ports_harmonic_energy.py",
+    "config": "computations/r934-full-ring-energy-parameters-20261129.json",
+    "summary_sha256": "d9f7e61631a7bad271079e65c459d355b39f0924a50f7899086afc5d741b837e",
+    "all_four_levels_resolved": true,
+    "strict_exclusions": [],
+    "artifact": {
+      "id": 15333890385,
+      "name": "r934-full-ring-energy-46319654803-1",
+      "size_in_bytes": 38264,
+      "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15333890385",
+      "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15333890385/zip",
+      "expired": false,
+      "created_at": "2026-11-29T22:49:45Z",
+      "expires_at": "2026-12-06T22:49:44Z",
+      "updated_at": "2026-11-29T22:49:45Z",
+      "digest": "sha256:514abfbce2b8157bb7957c9bec8de83aba9928b6694e1207b610d8b02ac57ef1",
+      "workflow_run": {
+        "id": 46319654803,
+        "repository_id": 1457408986,
+        "head_repository_id": 1457408986,
+        "head_branch": "main",
+        "head_sha": "31231b6bb470f545ab9b39a47bac1827d49f519f"
+      }
+    }
+  }
+}

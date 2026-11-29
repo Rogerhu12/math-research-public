@@ -1,0 +1,36 @@
+name: R938 continuous three-moment domain for the matched Enneper meridians
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r938_certify_the_complete_tangent_angle_moment_domain.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r871_enneper_interval_equations.py
+            /topics/visible-flex-new-mechanism/scripts/r938_certify_the_complete_tangent_angle_moment_domain.py
+      - name: Bound the five strict inequalities on the full parameter rectangle
+        run: |
+          python3 topics/visible-flex-new-mechanism/scripts/r938_certify_the_complete_tangent_angle_moment_domain.py --max-depth 26 --output r938-moment-result.json
+      - name: Keep the signed domain result
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: r938-tangent-moment-domain-${{ github.run_id }}
+          path: r938-moment-result.json
+          retention-days: 30
+          if-no-files-found: warn
