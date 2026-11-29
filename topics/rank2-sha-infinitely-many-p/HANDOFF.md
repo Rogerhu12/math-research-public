@@ -12,8 +12,8 @@
 ## 实际同步与执行器
 
 最新成功实际pull --rebase（2026-11-29）：
-- 公开21:10:42 UTC，main 0e626915bf4f14f950f16f34fcd8799f61f6c99e。
-- 私库21:10:38 UTC，main fed02256712e943bfdab16495b4f80143a70c5e7。
+- 公开21:10:59 UTC，main 5f40c131e012ecebd8a34146125cd946e6812c45。
+- 私库21:10:54 UTC，main 673d258ef543e51853847a67c7a010722a2f3a46。
 四README依次blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；差异空，QUEUE正确。
 20:53–20:57执行器再次失联，备用API保存惰性扩展c7a5057和split排除2036487，从未计作pull。恢复后确认旧临时树已丢，采用cone+sparse-index重建；21:01:54/58两库实际pull成功，已推文本全在main。后续每条结论按上列最新实际读点继续终端push，非FF实际rebase重推。
 当前工作树为/dev/shm/rank2-public-worktree-20261129-2058、rank2-private-worktree-20261129-2058，.git各在树内，根两链接同步；blob:none/单main/64历史、cone与sparse-index，公开仅本题results/notes及父级文本，私库仅本题父级README。总占用公开62MB、私库28MB。未删除别人文件；[恢复记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)保前史。
@@ -47,3 +47,6 @@
 
 [v22记录](notes/2026-11-29-original-krylov-native-v22.md)。软件source86535e20039ca1e87086c926286cc2adbd9b7a47/run46264245823/job141350525537实际PASS，仅证软件。原生产source53100ada5da2c29b1e03ce5fa06b10dc87590a3f/run46267290603/job141360000052在19:15:07到21000秒signal15/exit124，failure。完整942591B日志SHA af5c44ef0f30a6f0390667250e940fc5c445fba657774e2a4ecb873f19c2aa7c，16对RESULT/SHA全核；2255商链与306边界完成，原完整B乘法仅160/306，终门未付。禁止原样重跑；下一版保rB=h及全后续门，先过软件。
 19:06:48全账户15库17未完run但28未完jobs，后面一job终止不等于已≤20；新增前实查全账户job。精确Manin种子只准备，未触发。本地禁止数学执行，生产PASS本身也非主目标。
+
+
+[R1081单轴Q](results/R1081-cm7-single-ordinary-axis-and-complete-boundary-elimination.md)已付真正helper CRT、全部新核逐点零、真实π塔闭点转移与整Picard注入；仍欠原坏到这项完整相关的约束。

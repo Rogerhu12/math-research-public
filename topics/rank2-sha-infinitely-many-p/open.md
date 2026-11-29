@@ -101,3 +101,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1081 原两同源全迹已证明**：在78400v1的同一物理 CM−7 输入上，完整保留两个 Miller 边界、16个驯标、同一两槽相关和旧 Picard 类，得到真实两返回公式及其常数消去。该恒等式尚不证明坏 Sha 迫完整读数为零。 [完整证明](results/R1081-cm7-two-isogeny-full-traces-and-miller-return.md)。
+
+
+**R1081 原单普通轴公式 Q 已证明**：选择真实辅助同源及统一指数，逐个杀掉第二除子的全部新核，保第一除子的完整闭点转移，原读数只留下研究 $\pi$ 塔上的两个槽；没有删除任何辅助核或除以 $p$。 [完整证明](results/R1081-cm7-single-ordinary-axis-and-complete-boundary-elimination.md)。
