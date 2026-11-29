@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Hcal-timeout-3792-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-whole-affine-first-3793-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴，degree2闭；三邻仿射负半权闭，新[全mean二次恢复](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-affine-nonneighbor-full-means-quadratic-recovery.md)由真实D边积付B，准确得2χ²+1、17R−9+5χ，所有厚度保；同二次原N/P仍未执行。四邻唯一单点正确ρ0/真实D四次及未知Aχ²整头保，六式未算。唯一2+2块内边unit，交叉/节点/物理/光滑图开。
+1. rankH4余211/1⁴，degree2闭。三邻仿射负半权闭、全mean二次恢复已成；3793新[完整仿射九源首次](notes/2026-11-29-r150-affine-D-whole-quadratic-nine-original-first-8542-input.md)固定3mean+5同m NP+Theta，先全部形成，Theta实际回mean后8原ordinary，唯一120s/1GiB/外135，未预报结果。四邻单点正确ρ0/D四次及未知Aχ²保；唯一2+2块内边unit，交叉/节点/物理/光滑图开。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

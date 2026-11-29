@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **已登记／整个三邻仿射D列二次模型九原来源的唯一首次输入** — [2026-11-29-r150-affine-D-whole-quadratic-nine-original-first-8542-input.md](notes/2026-11-29-r150-affine-D-whole-quadratic-nine-original-first-8542-input.md)：21999B源faf33b89、9073B输入c1da9251；完整4×4 D/H、全部3mean与5同m NP先形成，第九Theta=306L必须实际消回，固定旧单位W^deg(g)及8原ordinary终端。标准库120s/1GiB、外135一次，不重复负半权成功门。
+
 - **执行记录／整Hcal首次输入在首检查点前超时，全部未返尾冻结** — [2026-11-29-entire-Hcal-first-timeout-and-freeze-8542.md](notes/2026-11-29-entire-Hcal-first-timeout-and-freeze-8542.md)：run46295308303/job141447826339，唯一120.081197155s/−14/435952KiB，stdout0；没有已返投影、因子、有限列或十六原终端，不付Hcal单位。源/输入与原纯定义保，禁止重跑或续尾。
 
 - **已登记／整Hcal真首一t²与十六原普通返回的唯一首次输入** — [2026-11-29-unit211-h-zero-a-zero-entire-Hcal-new-monic-two-whole-QQ-fields-original-sixteen-first-8542-input.md](notes/2026-11-29-unit211-h-zero-a-zero-entire-Hcal-new-monic-two-whole-QQ-fields-original-sixteen-first-8542-input.md)：源42048B/5248269d、输入20599B/0ee2c601；固定完整4+4投影、全部QQ因子及重数，保整u主分量、九原乘全基与字面旧单位目标，终端须回十六原加phi。尚无执行结论，旧冻结尾保留。
