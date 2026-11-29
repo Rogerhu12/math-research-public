@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29 03:44:52 UTC因02:30终端实际断连/恢复超时按§8从真实main `785dda01b06bc72aac439b4c4542b486f022dce5`整合，双README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变。最后真实终端pull为02:28:25至af8b935af5e166ce95ab54c706b2831740cf0173，末CLI推40070c25454cca26c372b4b88edb95a640784f21。2026-11-29 03:25:29 UTC实际重试终端仍返No usable execution environment，未执行pull。API读取不冒pull；每小时实际同步义务保留、终端可用即恢复。新README仅阅差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-29 03:47:25 UTC因02:30终端实际断连/恢复超时按§8从真实main `b06f541ee58f50dea4efee5e7b4a57fcc0eff51d`整合，双README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变。最后真实终端pull为02:28:25至af8b935af5e166ce95ab54c706b2831740cf0173，末CLI推40070c25454cca26c372b4b88edb95a640784f21。2026-11-29 03:25:29 UTC实际重试终端仍返No usable execution environment，未执行pull。API读取不冒pull；每小时实际同步义务保留、终端可用即恢复。新README仅阅差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -19,6 +19,8 @@ root于2026-11-29 03:44:52 UTC因02:30终端实际断连/恢复超时按§8从�
 - **全四肩/真帽。** R829–833部分角带，R838真端长，R842宏观高κ四肩端帧/二jet及真实积分勘正保。R845原g*全0.. .9带界场握1.28/held>1.26/整D<6.067/全E3/两侧法球.1821成立，不冒cut-edge reach。R846新初g平台全四肩实际压缩>.89→<.65、全相>.596；R850扩到两整帽disk/全平唇及全部正常球.1821，四曲肩/两中央非平台与其全对欠。R852软层W≳A^(3/4)仅禁按振幅Lipschitz；指定r=.1821末相>38%角段须径κ>−7.5e−6/角κ>1.42，仍容时间C²连续。81源7e7216d/run46219087531/1 job141209612203/主管2584、worker2608–2611，33输入四分支60/60全13图册/24帽CK与端头；已返40/60、真帽闭而全Gram/空间period大，原细末继续。
 - **换真帽输入。** R853同原g全上两曲肩/全中/两整帽扇准确且r=.201/握1.53/held>1.29，但下rim>2.91对材长<1.137排1e−6闭延拓；不启动已排场。R856改两帽共同宏观弯、R859求全长跨帽与真端二jet，随后继续二维肩，不把Guide当同g。
 - **预载与逆度量。** 78源04ee30ed/run46216698593/1 job141202335668/worker2662–2665，30输入四分支60/60全13图册。73旧两plain异常/栈未刊、两prebent续；新740bde7/run46212994496四族38输入60/60续。R814/816/821/824/826/827/828真厚核/二型/rim/世界场、R839 trace/det费用保；R841完整角谱/真端有限恢复。79全末18/18失败、147组三端残差/18均值IVP无界，训练/rank未进、三冻结空/0相0网、原供体前后同（3e1816ba）；需换真实可行输入。
+
+R857把全部闭面reach化为两lip连续全主曲率与真偏移n·X>0：真实经线流degree1，所有偏移沿同流线严格次序；Λ=1200两整core自动。仅条件定理，85/86实际检验未付，不能将九偏移样本冒全界。
 
 ## 真实终态与原责任
 

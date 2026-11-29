@@ -518,3 +518,7 @@
 ## R855：固定切向trace与永不缩减的真实横曲率预约
 
 [完整证明](R855-fixed-tangent-traces-and-arbitrary-positive-density-pay-the-entire-transverse-curvature-cost.md)：固定三段球面切向trace，把任意大自由词放到正残密度；H=.47/L=.90/r=.17保全预约且真实端矩全局可解，所有词真|Fll|≤1/.17。∫|cosϕ|p≤2r+M给更强径界D<4.73、整像held>.9587/握≥1；同物理l及真两jet/完整变分齐。余两Gram、全部II和全reach仍欠。全局可解不等于有限熵算法成功；没有挪用.82的粗椭球界，原密度与世界导数误差须分别求值。
+
+## R857：真实经线流给完整正常管与全局reach的充分条件
+
+[完整证明](R857-a-meridional-flow-tests-the-whole-signed-normal-tube-of-the-wide-double-core-torus.md)：真实宽torus的整个±.1422正常带避中轴/竖轴；空间经线流到参考torus的真实degree为±1。若全主曲率<1/.1422且每点每偏移n·X(F+dn)>0，覆盖度1与同流线偏移单调给全部嵌入和完整reach≥.1422，不先假设嵌入。一个世界定义的Λ=1200使两整核心自动通过，只剩两lip的连续全II和真实偏移单标量；有限采样不冒全包络。偏移经度用真实world角，全部空间非局部接触由同一流线单调一次覆盖。
