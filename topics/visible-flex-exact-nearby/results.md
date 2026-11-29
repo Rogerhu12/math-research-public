@@ -163,3 +163,5 @@
 - [全局二阶闭弯曲jet与静开握片](results/R150-supplement-arithmetic-flat-pole-sphere-global-second-order-bending.md) — SECONDORDER：真闭C²算术球有全局Y,Z及静开握片，Fε*e=g+O(ε³)，含真polar/mean闭合；仅二阶jet，无exact finite或幅度/reach。
 
 - [全算术矩的连续主径向右逆](results/R150-supplement-continuous-principal-radial-control-for-all-weighted-moments.md) — CONTINUOUSMOMENT：全算术m=d(1+4j)真实moment已有ℓ²_1→compact H¹径向右逆，连续主系数可付bounded R_m/m²全尾；非非线性收敛。
+
+- [二次及一次共振尾的全径向控制](results/R150-supplement-continuous-radial-controls-for-quadratic-and-linear-resonance-tails.md) — AIRYRADIAL：真turn Airy+half-line hypervirial给非零线性m矩；连续主/有界additive控制精确支付任意c₂m²+c₁m+O(1)全行。实际非线性商尚另证。
