@@ -34,7 +34,6 @@ root于2026-11-29T23:02:27.342244+00:00在公共Actions临时partial sparse clon
 <!--run121-compensated-common-rotation-short-gc-->121 [实测](notes/run121-compensated-common-rotation-short-gc-46285742402-1.json) 双README真pull 5ab08c22b9cc3738eb05212e7813452dd44f79fb
 <!--run121-compensated-common-rotation-long-gc-->121 [实测](notes/run121-compensated-common-rotation-long-gc-46285742402-1.json) 双README真pull 0ee0df70ea8857cc76d9c1c9f409aa22783292f1
 <!--run121-compensated-common-rotation-middle-gc-->121 [实测](notes/run121-compensated-common-rotation-middle-gc-46285742402-1.json) 双README真pull 62b84c534c350567af969a17c3ec0c366d2edc12
-<!--run123-strong-end-expanded-affine-annuli-long-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-long-gc-46292713295-1.json) 双README真pull 378ccc02d142e8e6807c0e40eabd1c1d7cc8b23e
 <!--run123-strong-end-expanded-affine-annuli-middle-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-middle-gc-46292713295-1.json) 双README真pull 22a466a9cf3a9c56d305845d3f99dbba396382da
 <!--run123-strong-end-expanded-affine-annuli-short-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-short-gc-46292713295-1.json) 双README真pull 522adf5185460ac0656cf8889885f64fce461a0e
 <!--run122-curved-dwell-true-metric-triples-middle-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-middle-gc-46287467262-1.json) 双README真pull 620adc97c7547c1bd71b2e0152d51bb106bc4cb2
@@ -44,3 +43,4 @@ root于2026-11-29T23:02:27.342244+00:00在公共Actions临时partial sparse clon
 
 - **128正式源参。** 原4独立家×3层、60整报告84整网全部预算；14全闭chart、固定同一有限Hermite初g、全自由Cartesian词及4整体affine列，完整源码/参数/request/delivery已本条main发布触发。实际run/PID与初数值待原job；有限法弦/曲率/全Gram各自诊断，未授完成。
 <!--run122-curved-dwell-true-metric-triples-short-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-short-gc-46287467262-1.json) 双README真pull afeffda278bda0444a0f0244ec97ce2b826f5fd2
+<!--run123-strong-end-expanded-affine-annuli-long-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-long-gc-46292713295-1.json) 双README真pull 848b0377f9629b4cb79fa62fc20d1c8c5933478d
