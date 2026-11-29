@@ -396,3 +396,12 @@
 - R1343已推6d971f549550d9c47f11987b9ef3e8004f81b495，父1eea28aba5a71084fd70efc9ac3a9a8aef03ac44，08:18:45Z真实pull/rebase两README空diff、首次推成。随后运行环境重置，临时objects目录丢失，工作树/远端提交仍完整；新blob:none、no-checkout、single-branch完整历史部分克隆的28MB对象已在本卷替回，原HEAD可读且status净。08:26–27Z又真实pull至6cd4c2b286db068ab18f866db9898bbd55b81be4，两README及自R1343以来本课题diff均空。已纠正H中的临时卷路径，不依赖其继续可用。
 - H/open前态逐字归档，全部数学纸面，主目标OPEN。
 - 本push规则：本地真实pull至 4a41f6069340c0b1b60062e0ca618e9909232a3f（2026-11-29T08:28:52Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1345 原log补三挠移位与有限真极
+
+- root全文核1922b550adfe09b48a2a54ff7b05fc2455229c3b，补R1339/R1341准确链接；重算两个全谱端的唯一Cartier槽、v²指数与2次幂。H_+(a)=2^(1−4k)(1−3^m)保可能零；first jet从原R1061.66经源Ψ平移的p次项配零端消去，全部3j+1分母及低于p−1的exact项逐项核。
+- 外部w不能移进Φ；R°按两个Lν实际源分别先减Q取值，再乘目标U(J−Q)。µ0首源为R1341的f_R，第二源F1闭式完整。逐项反射j↔N−j使r↔m−r，解双分母后所得终止3F2由DLMF16.4.3有限Pfaff–Saalschütz原式求出；亲读官方原式，所有Pochhammer分母和分子均为p单位，未用有极Gamma商。
+- C_R=DB(Q)确为2κ(2v)^(1−4k)a0(v²)^(2k)binom(m,k)(5/6)_N(1)_N/((4/3)_N(1/2)_N)≠0。准确清极后R°=U²B(V)+C_R(V+v)/U，Q恰简单极、−Q不添极；3R°ω的唯一有理主部是C_RdV/(V−v)。乘H₁后多项式次数< p−1，故相对Cartier读数为C_RH₁(Q)dV′/[3(V′−vᵖ)]≠0。只付有限端，不宣原e/K₄已闭。
+- R1344已推d27295a38d621b2f937e198563cc7bb3f6360b05，父4a41f6069340c0b1b60062e0ca618e9909232a3f；08:28:43Z首次pull后非快进，立即08:28:52Z再pull/rebase并推成，两次README空diff。H/open前态逐字归档；全部数学纸面，主目标OPEN。
+- 本push规则：本地真实pull至 33d29fb18d2013ab819cbe7434abe8a6e4b6beb0（2026-11-29T08:38:38Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

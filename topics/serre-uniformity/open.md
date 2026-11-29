@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-fixed-three-cover.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-logarithmic-finite-pole.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -42,11 +42,11 @@ R1337规范高度0.9<2ĥG、2ĥP₀<12及(n₀,6)=1迫G=±P₀；真d163/q17的H
 
 R1338四整EDS完幂素指标相对密度0，p>P、r≤R时计数≤C R X^−.01（X_*≤X≤min(R,P²/64)）；真CM窄扇区、类数及原j次数均已付。全指标自然密度0，不能代有限性。
 
-[R1340](results/R1340-original-Eisenstein-index-descent-and-positive-Tate-denominators.md)：四条原同模6p分支的整数指标n，令n₋为2mod3素因子部分，J=(Π_(lᵃ∥n,l1mod3)(2a+1)−1)/2。Streng真CM理想原始除子及收缩a∩Z=nZ给J个不同正Tate分母，另有一个不同原始分母，均q>n；正位还q≥(p−1)²。若n≠n₋，CM次数n n₋及形式群保p赋值给n n₋≫p logn、≫p logp；r1mod3故r≫p logp且至少两分母。惰性指标未排。
+R1340原Eisenstein理想原始除子给J=(Π_(lᵃ∥n,l1mod3)(2a+1)−1)/2个不同正Tate分母另加一位，均q>n，正位q≥(p−1)²。n≠n₋时n n₋≫p logn、p logp；split素r≫p logp且至少两位。真理想收缩/相位/高度及完整条件沿文，惰性指标未排。
 
 R1342同列双真完幂差h=2或h≫min(p_i)^η（η<.1738）；h2迫τ(r+1)≫P^.08及r+1≥exp(c logP loglogP)。真射线/同位CM提升/全高度已付，不排孤立点。
 
-[R1343](results/R1343-original-small-prime-divisors-of-an-actual-Mordell-index.md)：四EDS中(m,6)=1时B_m=1 iff m=1，真模6整点的导子d²全表只余两个同j的CM顶点。原B_n=Zᵖ的每个素因子ℓ≫p^η（任η<.1738）：小a|n用q≥2p−1及形式群使B_(n/a)仍同p完幂，重建真实F后以PT/AO固定射线排整比例。若ℓ²≤c p logp则n≥(2p−1)^(p/2)；ℓ1mod3且ℓ≤c′p logp则n≥(p−1)^p。仍无n上界。
+R1343四EDS的(m,6)=1时B_m1 iff m1，原整模6全表只余同j两CM顶点。B_n=Zᵖ的全部素因子ℓ≫p^η（η<.1738）；ℓ²≤c p logp迫n≥(2p−1)^(p/2)，splitℓ≤c′p logp迫n≥(p−1)^p。完整PT射线/局部及范围沿文，无n上界。
 
 ## O1：原两jet及真实p进位
 
@@ -84,7 +84,9 @@ R1339原三挠W±³=1、ΦW±=P±Φ保常项及真定义域；原顶像次数ℓ
 
 R1341原log补给既约第二Padé QP̂−PS=D_*x²ᴺ⁺¹与−2v²SA₂≡1 modxQ；M/M₁完整Gauss方阵均单位，原d≥2仍恰M⁻¹e₀末两坐标零。三挠有限端倒数全尺度沿文，不代最高槽。
 
-[R1344](results/R1344-original-fixed-three-torsion-cover-and-exact-Petri-reader.md)：原三挠线精确是D:Y²=X³+4,Z²=X³+16经R=Z/X,V=Y(X³−32)/X³的无分歧三盖，η=−(Y+2s)/Z保原有序u/ν。四个素于p椭圆因子全SS；实际primitive F₂=XZ P(X³)/16满足dF₂=dX/Z，给原S_n=−3/8[T²ᴺ⁺¹]P(T)(T+4)ᵐ的准确Petri尺度。完整角色和绝对半线性号已付；SS/exact不代该系数或K₄非零，需固定D上同一Picard微小twist。
+R1344原三挠盖D:Y²=X³+4,Z²=X³+16及η=−(Y+2s)/Z锁原u/ν；四椭圆因子全SS，d(XZP/16)=dX/Z给S_n=−3/8[T²ᴺ⁺¹]P(T)(T+4)ᵐ。半线性号/原尺度沿文；追固定D的Picard twist，SS不代K₄非零.
+
+[R1345](results/R1345-original-logarithmic-three-torsion-transport-and-finite-pole.md)原log补的全部三挠移位保外部w，两个全谱有限端及第一jet闭式已付；Saalschütz有限和给C_R≠0，R°(0,J)=U²B(V)+C_R(V+v)/U恰Q简单极。故C_rel(H₁R°ω)=C_RH₁(Q)dV′/[3(V′−vᵖ)]≠0，全部单位/相对尺度沿文；最高两槽及e/K₄联合非零仍开。
 
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 
@@ -94,7 +96,7 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7和bad Bp−7/good Bp−5时Hankel det−T
 
 [R1154](results/R1154-original-Gaussian-first-profile-and-joint-finite-Gauss-moments.md)/[R1161](results/R1161-original-Gaussian-all-row-Bol-Legendre-transport.md)：原Qν/carry/3Bp−3/8、全good同权Bol/Cartier/有限log与实际差Res_G r_s dlog(Y_c/Y_c′)已付；保其它SS/Y根trace、低偶余核及真实尺度。p1019仅否无条件旁零，不扩扫；∞已排，Hecke不自动保Gaussian余核，跨盘unit不代盘内注入。
 
-R1228/31/35的完整Fay高边界、实际gauge整化与carry沿[逐字前态](open-archive-2026-11-29-before-fixed-three-cover.md)。先减ℓ=Δη^(p+1)/(p+1)!才整，Bhat保principal、全部低卷积及高极mixed binom(2p+1,p)；G_(2p−2)=−a/(3β²)。S_reg=I−4Bhat+4(η^(p+1)−η′^(p+1))的末项为p乘真极，不赋I/S_reg/Blo/Bhat为零。实际Bhat=b(Z)−b(Z′)，b′=Z^mL(1/Z)/24、b₀0、deg m及S_reg−I=4Δ(Z^(m+1)−b(Z))已付；Z,Z′∈Fp不预设互负，范数非零不代整个表达式。
+R1228/31/35的完整Fay高边界、实际gauge整化与carry沿[逐字前态](open-archive-2026-11-29-before-logarithmic-finite-pole.md)。先减ℓ=Δη^(p+1)/(p+1)!才整，Bhat保principal、全部低卷积及高极mixed binom(2p+1,p)；G_(2p−2)=−a/(3β²)。S_reg=I−4Bhat+4(η^(p+1)−η′^(p+1))的末项为p乘真极，不赋I/S_reg/Blo/Bhat为零。实际Bhat=b(Z)−b(Z′)，b′=Z^mL(1/Z)/24、b₀0、deg m及S_reg−I=4Δ(Z^(m+1)−b(Z))已付；Z,Z′∈Fp不预设互负，范数非零不代整个表达式。
 
 R1237/39原Teich径向平均隔离I、r±1保平方；gauge保权二w(T+U)。四axis全核κ_p=(37−28(2/p))/4单位，d_m=Δ(L_m−2wF_(m−1))/κ_p是原principal差的严格低层二次读取。双向Lamé相邻矩阵det=(s(s−1))²+4在p3mod4单位，中央d_m=−4λ_(m+1)/5与完整t_s递推保所有低forcing；4t_mλ_(m+1)/5+Σ_3^m v_jλ_j=G_(p−3)(Z−Z′)/2非对角unit。全mask仍为同一Bernoulli-prefix加principal末项的低半和条件；真实端非零尚未同全部观测矛盾，恢复不代排除，低偶例外不删。
 

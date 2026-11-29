@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：4a41f6069340c0b1b60062e0ca618e9909232a3f**（2026-11-29T08:28:52Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：33d29fb18d2013ab819cbe7434abe8a6e4b6beb0**（2026-11-29T08:38:38Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 CLI正常；03:51Z中断/04:45:20Z逾期及06:58Z短断回执沿归档。08时满盘修复后运行环境重置清了临时objects；08:26Z新blob:none完整历史partial clone已复原本卷.git/objects，不再依赖临时卷。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-fixed-three-cover.md)、[最新open前态](open-archive-2026-11-29-before-fixed-three-cover.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-logarithmic-finite-pole.md)、[最新open前态](open-archive-2026-11-29-before-logarithmic-finite-pole.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -44,11 +44,11 @@ R1337规范高度0.9<2ĥG、2ĥP₀<12及(n₀,6)=1迫G=±P₀；真d163/q17的H
 
 R1338四整EDS完幂素指标相对密度0，p>P、r≤R时计数≤C R X^−.01（X_*≤X≤min(R,P²/64)）；真CM窄扇区、类数及原j次数均已付。全指标自然密度0，不能代有限性。
 
-[R1340](results/R1340-original-Eisenstein-index-descent-and-positive-Tate-denominators.md)：四条原同模6p分支的整数指标n，令n₋为2mod3素因子部分，J=(Π_(lᵃ∥n,l1mod3)(2a+1)−1)/2。Streng真CM理想原始除子及收缩a∩Z=nZ给J个不同正Tate分母，另有一个不同原始分母，均q>n；正位还q≥(p−1)²。若n≠n₋，CM次数n n₋及形式群保p赋值给n n₋≫p logn、≫p logp；r1mod3故r≫p logp且至少两分母。惰性指标未排。
+R1340原Eisenstein理想原始除子给J=(Π_(lᵃ∥n,l1mod3)(2a+1)−1)/2个不同正Tate分母另加一位，均q>n，正位q≥(p−1)²。n≠n₋时n n₋≫p logn、p logp；split素r≫p logp且至少两位。真理想收缩/相位/高度及完整条件沿文，惰性指标未排。
 
 R1342同列双真完幂差h=2或h≫min(p_i)^η（η<.1738）；h2迫τ(r+1)≫P^.08及r+1≥exp(c logP loglogP)。真射线/同位CM提升/全高度已付，不排孤立点。
 
-[R1343](results/R1343-original-small-prime-divisors-of-an-actual-Mordell-index.md)：四EDS中(m,6)=1时B_m=1 iff m=1，真模6整点的导子d²全表只余两个同j的CM顶点。原B_n=Zᵖ的每个素因子ℓ≫p^η（任η<.1738）：小a|n用q≥2p−1及形式群使B_(n/a)仍同p完幂，重建真实F后以PT/AO固定射线排整比例。若ℓ²≤c p logp则n≥(2p−1)^(p/2)；ℓ1mod3且ℓ≤c′p logp则n≥(p−1)^p。仍无n上界。
+R1343四EDS的(m,6)=1时B_m1 iff m1，原整模6全表只余同j两CM顶点。B_n=Zᵖ的全部素因子ℓ≫p^η（η<.1738）；ℓ²≤c p logp迫n≥(2p−1)^(p/2)，splitℓ≤c′p logp迫n≥(p−1)^p。完整PT射线/局部及范围沿文，无n上界。
 
 ## O1：原两jet及真实p进位
 
@@ -70,9 +70,11 @@ R1339原三挠W±³=1、ΦW±=P±Φ保常项及真定义域；原顶像次数ℓ
 
 R1341原log补给既约第二Padé QP̂−PS=D_*x²ᴺ⁺¹与−2v²SA₂≡1 modxQ；M/M₁完整Gauss方阵均单位，原d≥2仍恰M⁻¹e₀末两坐标零。三挠有限端倒数全尺度沿文，不代最高槽。
 
-[R1344](results/R1344-original-fixed-three-torsion-cover-and-exact-Petri-reader.md)：原三挠线精确是D:Y²=X³+4,Z²=X³+16经R=Z/X,V=Y(X³−32)/X³的无分歧三盖，η=−(Y+2s)/Z保原有序u/ν。四个素于p椭圆因子全SS；实际primitive F₂=XZ P(X³)/16满足dF₂=dX/Z，给原S_n=−3/8[T²ᴺ⁺¹]P(T)(T+4)ᵐ的准确Petri尺度。完整角色和绝对半线性号已付；SS/exact不代该系数或K₄非零，需固定D上同一Picard微小twist。
+R1344原三挠盖D:Y²=X³+4,Z²=X³+16及η=−(Y+2s)/Z锁原u/ν；四椭圆因子全SS，d(XZP/16)=dX/Z给S_n=−3/8[T²ᴺ⁺¹]P(T)(T+4)ᵐ。半线性号/原尺度沿文；追固定D的Picard twist，SS不代K₄非零.
 
-当前：O1追原R全族三挠有限端及真正三支Padé下降；global从固定D的同一Picard微小twist追原K₄；O2攻孤立惰性指标的CM Kummer输入。O4全Γ/MW/I/pI checkpoint沿open，不以新辅助端替代。
+[R1345](results/R1345-original-logarithmic-three-torsion-transport-and-finite-pole.md)原log补的全部三挠移位保外部w，两个全谱有限端及第一jet闭式已付；Saalschütz有限和给C_R≠0，R°(0,J)=U²B(V)+C_R(V+v)/U恰Q简单极。故C_rel(H₁R°ω)=C_RH₁(Q)dV′/[3(V′−vᵖ)]≠0，全部单位/相对尺度沿文；最高两槽及e/K₄联合非零仍开。
+
+当前：O1追真三支Padé下降和同一CM三同源的原两jet；global从固定D的Picard微小twist追原K₄；O2审分母Kummer类群商后追椭圆单位高层。O4全Γ/MW/I/pI checkpoint沿open，不以新辅助端替代。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 

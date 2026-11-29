@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1345（已证明）**：[R1345](results/R1345-original-logarithmic-three-torsion-transport-and-finite-pole.md)原log补的全部三挠移位保外部w，两个全谱有限端及第一jet闭式已付；Saalschütz有限和给C_R≠0，R°(0,J)=U²B(V)+C_R(V+v)/U恰Q简单极。故C_rel(H₁R°ω)=C_RH₁(Q)dV′/[3(V′−vᵖ)]≠0，全部单位/相对尺度沿文；最高两槽及e/K₄联合非零仍开。
+
 - **R1344（已证明）**：[R1344](results/R1344-original-fixed-three-torsion-cover-and-exact-Petri-reader.md)：原三挠线精确是D:Y²=X³+4,Z²=X³+16经R=Z/X,V=Y(X³−32)/X³的无分歧三盖，η=−(Y+2s)/Z保原有序u/ν。四个素于p椭圆因子全SS；实际primitive F₂=XZ P(X³)/16满足dF₂=dX/Z，给原S_n=−3/8[T²ᴺ⁺¹]P(T)(T+4)ᵐ的准确Petri尺度。完整角色和绝对半线性号已付；SS/exact不代该系数或K₄非零，需固定D上同一Picard微小twist。
 
 - **R1343（已证明）**：[R1343](results/R1343-original-small-prime-divisors-of-an-actual-Mordell-index.md)：四EDS中(m,6)=1时B_m=1 iff m=1，真模6整点的导子d²全表只余两个同j的CM顶点。原B_n=Zᵖ的每个素因子ℓ≫p^η（任η<.1738）：小a|n用q≥2p−1及形式群使B_(n/a)仍同p完幂，重建真实F后以PT/AO固定射线排整比例。若ℓ²≤c p logp则n≥(2p−1)^(p/2)；ℓ1mod3且ℓ≤c′p logp则n≥(p−1)^p。仍无n上界。
