@@ -373,3 +373,5 @@
 - [R950：两独立直段端矩、真实turn/dwell响应与三标签metric必要界](../results/R950-two-independent-straight-interval-moments-and-a-three-label-metric-bound.md)；原115/119完整观测逐材料核准，未冒120新场数据。
 
 - [Run120完整三家原始科学/控制/预算交付](../computations/run120-null-moment-straight-intervals-delivery.json)：72科学同byte，三job各三原粗种子，再原续接/冻结/全终网；首次正常push触发，结果以各家原note为准。
+
+- [Run102真实终态](notes/2026-11-29-run102-two-domain-cartesian-response-official-terminal.json)：102 run46237795502/job141267570289于13:28:45Z cancelled；36报告，正域7/11、原域4/14完成/失败，17有限Cartesian算子全行秩仍最小whole Gram2.742698248291635，6冻结/414相42网未返、launcher2734和2771/2772退出未知。

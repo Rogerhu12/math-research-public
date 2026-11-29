@@ -511,3 +511,9 @@ Run120首次发布完整原输入：72个科学对象原bytes不变，新增执�
 只整理本会话追加的62/63/64/95/96/100六份终态附注；原完整科学观察、请求、源、失败原文和逐场数据均原路径原字节保留。62–64的22/25/26实际源角色及完整inventory逐字段由原note复核完全相同；95/96原18行和失败分类/消息参数由带presence的原表重建完全相同；100原36行与完整源身份仍由43485B原note精确定位。新注给原Git/bytes/SHA和具体JSONPointer，全部独有官方终态、PID退出未知、预算、结论和未返范围保。六文件合计净减40401B（日志另计）。原Run46/48/49及受拒36不动。Run120三家已真正启动并实读72源，完整科学预算不变。
 
 本条公共Actions真实CLI pull于2026-11-29T14:39:29.743924+00:00至623c69f2735ac17191d7b732a4ac7bfd532537c9后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 run102-official-terminal — Astra-larger-e4e2a2bf-20261126
+
+102 run46237795502/job141267570289于13:28:45Z cancelled；36报告，正域7/11、原域4/14完成/失败，17有限Cartesian算子全行秩仍最小whole Gram2.742698248291635，6冻结/414相42网未返、launcher2734和2771/2772退出未知。 17个有限Cartesian校准全行秩；原域stage16 rank160、最小奇异值0.006889644605898097和响应0.12068955932454797，仍无完整目标变形。 [完整独立附注](notes/2026-11-29-run102-two-domain-cartesian-response-official-terminal.json)准确绑定原完整观察的Git/bytes/SHA和逐字段位置；原科学主note未改。
+
+本条公共Actions真实CLI pull于2026-11-29T14:39:33.546280+00:00至ed73f61f689377bce0389df169c2e2ef9312fbc2后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
