@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **执行前登记／唯一2+2半权整个S0的全8正乘原一元来源FIRST** — [2026-11-29-unit-four-unique-two-pair-S-zero-eight-positive-original-one-variable-first-8542-input.md](notes/2026-11-29-unit-four-unique-two-pair-S-zero-eight-positive-original-one-variable-first-8542-input.md)：source96b6e5e/18807B/SHAf814d683，input4594e94/10573B/SHA933c0e3f，全文已读而数学0预执行（作者静态AST140）。全4真row/mean/PN及16基普通返回、全部8源/den先成，h/k正乘仅必要并保零头/厚度；QQ[t]固定8序，目标1或literal W^deg(g)完整ordinary DAG，未知余scheme不删。唯一120s/1GiB/135；native runner真实pull/push登记后才执行，actual待。
+
 - **纯原输入／唯一2+2半权S0完整weighted trace及八原一元模型** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-S-zero-original-weighted-trace-and-eight-univariate-entry.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-S-zero-original-weighted-trace-and-eight-univariate-entry.md)：blob8e8e47d5b2573d6e47177491a20d3e8d15a09bea，0数学；完整4mean及τ(P−2N)普通标签给r=−8t²/L、d=4t⁵/L；X=−2CX/L,Y=2CY/L，trueTN=2t(t²−2)²Q4(t²)/L²。free4保h/k所有根/厚度，四Si用h/k正乘成pure-t必要式，不声称反向node理想；同点Vi三矩+完整N给另四源。旧7support不加F/h/k/4−t⁶，S0整面首次计算待登记。
 
 - **整原图完成／unit211 Z=2 的完整亏格二类型** — [R150-appendix-unit211-Z-two-active-simple-zero-projective-Sec-incidence-empty-and-entire-genus-two-exclusion.md](results/R150-appendix-unit211-Z-two-active-simple-zero-projective-Sec-incidence-empty-and-entire-genus-two-exclusion.md)：blob a03ddea716049c8be4e2baba8801fc894d1a8e24，纯证明0程序；完整原P1⁴比例/Sec在p13的全部有限位置入首一u²−2u−1、A²−uA+4，C±两根原K逆中心D0范数依次3−u/1且(3−u)(1+u)=2；两∞D0均12，斜率∞B无重根。primitive下降整QQ2并保全部厚度，再全PN/准确旧零值节点与双分歧覆盖整个Z2 pa2；连独立Z−6使两个特殊整图完成。

@@ -210,3 +210,9 @@
 - 真四权、四节点PN、同一点Vi全部还原；free4两个首一平方保h0/k0及幂零。FA1=h(SA−SB)/2、FB1=k(SC−SD)/2仅正乘必要，禁止反称node理想等价。
 - 八QQ[t]源固定FA0/FA1/FB0/FB1/M1/M2/M3/Nzero；7旧support t/L/CX/CY/TN/LN/Pall，全N不除未知头。原全文0数学，准确源码96b6e5/输入4594e94待独立登记唯一FIRST。
 - 上一Z2由runner run46321693581真实pull后推126f0a54；两特殊Z完整pa2已闭。继续源/actual与一般模型，不以已闭子问题收尾。
+
+2026-11-30 07:16 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- S0源码96b6e5e及输入4594e94已全文读核，源与输入保持原字节；作者静态AST140，数学0预执行、无import/试gcd/选根。此前纯模型已推741ad39d。
+- 全4真row/mean/PN、16普通基乘积与8源真实den全部先成；FA1/FB1仅正乘h/k的必要源，剩下同Vi三矩+完整Nzero。7旧support不加F/4−t⁶/未知cross头。
+- 固定QQ[t]全8生成，常数1或唯一字面W^degg；普通基/原源/真实den和正幂DAG全返才闭合，余必要scheme全保，巨大全乘子不展开。120s/1GiB/外135，唯一目标调用。
+- 发布run46322220369/job141532718525于23:14:33真实pull核两README后遇NFF，立刻pull/rebase因runner缺Git提交者身份失败；尚未push且数学0启动。现将session身份补到每个git -c，继续真实pull/rebase/push；不改数学源码/输入/预算。修复/失败完整小回执保，源码登记成功后才唯一调用。

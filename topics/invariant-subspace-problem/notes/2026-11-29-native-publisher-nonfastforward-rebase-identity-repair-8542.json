@@ -1,0 +1,24 @@
+{
+  "kind": "native-publication-only-implementation-failure-and-repair",
+  "session": "Astra-ISP-8542378f-20261127",
+  "runId": 46322220369,
+  "jobId": 141532718525,
+  "branchPin": "2ba9f9c26535c00ea4cf142a3a855032f650c725",
+  "number": 3865,
+  "actualPull": {
+    "utc": "2026-11-29T23:14:33.302042+00:00",
+    "readCommit": "c30aaaff2c71fdc02d4b73c1844b0e2f5bb82716",
+    "bothReadmesUnchanged": true
+  },
+  "pushRejectedUTC": "2026-11-29T23:14:36.7590822Z",
+  "immediatePullRebaseAttemptUTC": "2026-11-29T23:14:37.6167161Z",
+  "fetchedOriginMain": "285ccbb",
+  "pullReturncode": 128,
+  "reason": "Rebase tried to create the unpublished local commit but the clean runner had no Git committer identity. Per-command identity was previously present only on commit, not pull.",
+  "mainPublicationSucceeded": false,
+  "mathematicalSourceStarted": false,
+  "mathematicalInvocations": 0,
+  "repair": "Add session-specific user.name and user.email to every git subprocess's -c options, including pull/rebase; do not change mathematical source, input, target, limits or generation order.",
+  "originalPublisherBlob": "088aa20c46c4e25135180b72c3de7ba9ee883f77",
+  "repairedPublisherBlob": "448dcb869876190c6f73b074f7487ab41229838e"
+}

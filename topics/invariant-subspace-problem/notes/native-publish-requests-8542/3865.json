@@ -1,0 +1,55 @@
+{
+  "number": 3865,
+  "message": "ISP R150: register unique entire Szero positive eight-source univariate first invocation",
+  "archiveH": "notes/2026-11-29-HANDOFF-before-Szero-first-3865-8542.md",
+  "archiveOpen": "notes/2026-11-29-open-before-Szero-first-3865-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5仅Cat3/dimW4/y∉W；rankH4余211/1⁴。单半/λ=−µ及Z2/−6 pa2闭；2+2全局T/U；κ0必要C41冻。新[S0八正乘原式FIRST](notes/2026-11-29-unit-four-unique-two-pair-S-zero-eight-positive-original-one-variable-first-8542-input.md)：96b6e5e/f814d683、全4真row/16基原返/8式先成，保h/k零厚度；固定QQ[t]普通DAG，唯一120s/1GiB，actual待。一般J/κ新二次/一般Z继续。"
+    ]
+  ],
+  "openLines": [
+    [
+      "1. rankH4",
+      "1. rankH4余211/1⁴；单半/λ=−µ及Z2/−6整pa2闭，2+2全局T/U。[S0整面全8正乘原源FIRST](notes/2026-11-29-unit-four-unique-two-pair-S-zero-eight-positive-original-one-variable-first-8542-input.md)：96b6e5e源码18807B/SHAf814d683、input4594e94/10573B/SHA933c0e3f。全4真row/mean/PN、16普通基乘积及8源实际den先成，FA1/FB1仅h/k正乘，不倒h/k或F/4−t⁶；固定QQ[t]全8标签，目标1或字面W^degg，余必要scheme全保。120s/1GiB/135，0预执行，先真实push后唯一调用；κ新原γ/ζ二次、一般J及一般Z/(1,4)继续。"
+    ]
+  ],
+  "indexEntry": "- **执行前登记／唯一2+2半权整个S0的全8正乘原一元来源FIRST** — [2026-11-29-unit-four-unique-two-pair-S-zero-eight-positive-original-one-variable-first-8542-input.md](notes/2026-11-29-unit-four-unique-two-pair-S-zero-eight-positive-original-one-variable-first-8542-input.md)：source96b6e5e/18807B/SHAf814d683，input4594e94/10573B/SHA933c0e3f，全文已读而数学0预执行（作者静态AST140）。全4真row/mean/PN及16基普通返回、全部8源/den先成，h/k正乘仅必要并保零头/厚度；QQ[t]固定8序，目标1或literal W^deg(g)完整ordinary DAG，未知余scheme不删。唯一120s/1GiB/135；native runner真实pull/push登记后才执行，actual待。",
+  "logLines": [
+    "S0源码96b6e5e及输入4594e94已全文读核，源与输入保持原字节；作者静态AST140，数学0预执行、无import/试gcd/选根。此前纯模型已推741ad39d。",
+    "全4真row/mean/PN、16普通基乘积与8源真实den全部先成；FA1/FB1仅正乘h/k的必要源，剩下同Vi三矩+完整Nzero。7旧support不加F/4−t⁶/未知cross头。",
+    "固定QQ[t]全8生成，常数1或唯一字面W^degg；普通基/原源/真实den和正幂DAG全返才闭合，余必要scheme全保，巨大全乘子不展开。120s/1GiB/外135，唯一目标调用。",
+    "发布run46322220369/job141532718525于23:14:33真实pull核两README后遇NFF，立刻pull/rebase因runner缺Git提交者身份失败；尚未push且数学0启动。现将session身份补到每个git -c，继续真实pull/rebase/push；不改数学源码/输入/预算。修复/失败完整小回执保，源码登记成功后才唯一调用。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-29-unit-four-unique-two-pair-S-zero-eight-positive-original-one-variable-first-8542.py",
+      "blob": "96b6e5e57163eb7e4191538d389c3c6178d109a9",
+      "sha256": "f814d683713ad0a985d6d8f89b649b0fed65f7214caab344968ed747555eca6d"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-29-unit-four-unique-two-pair-S-zero-eight-positive-original-one-variable-first-8542-input.md",
+      "blob": "4594e9455507f2a3369746c13ca94ac23d0ca8f9",
+      "sha256": "933c0e3ffad169730a56375e3f707e953b82b7fa1da1c47a52c78118a7dc15db"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-29-two-pair-Szero-positive-eight-first-request-8542.json",
+      "blob": "0e26cfe47e622dfad962d1097d091e80adb537f4"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-29-native-runner-publication-driver-8542.py",
+      "blob": "448dcb869876190c6f73b074f7487ab41229838e"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-29-native-publisher-nonfastforward-rebase-identity-repair-8542.json",
+      "blob": "6f5b2734ffdc46e9f4063e84748c9d3dffa160bd"
+    }
+  ],
+  "firstRun": {
+    "stem": "2026-11-29-unit-four-unique-two-pair-S-zero-eight-positive-original-one-variable-first-8542",
+    "invocation": "ISP-8542-20261129-two-pair-Szero-positive-eight-3865-first",
+    "sourceSha256": "f814d683713ad0a985d6d8f89b649b0fed65f7214caab344968ed747555eca6d",
+    "inputSha256": "933c0e3ffad169730a56375e3f707e953b82b7fa1da1c47a52c78118a7dc15db"
+  }
+}
