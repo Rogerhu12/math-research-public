@@ -326,3 +326,7 @@
 ## R828：真正等温逆设计与非线性全无限rim校准
 
 [完整13734B证明](R828-conformal-inverse-design-and-nonlinear-all-mode-rim-corrector.md)无除w/clip地付完整Codazzi和mean Gauss，最终只选一次g。全无穷rim通过两实IVP与一个有明确不变区间条件的标量自洽、统一两角导gain精确接齐；两反号packet和even/odd角控可恢复真实三末态，正剩余log径预算可平坦续接，指定真实非零尾亦可反向接。条件针对有限大core实际出口，并未默许其接近；完整非零Gauss、两真实位置及全闭球几何仍须同场支付。后继76不改已定74/75。
+
+## Run71修复后独立全部18阶段与三69相7网终态
+
+[8578B完整末记录](../notes/2026-11-29-run71-three-original-finite-darboux-shell-terminals.md)保46208926705/1、source6ac52b2、PID3138自然0、18新stage全complete与三69/7无异常、21网gzip/原PLY全身份、原供体前末同106371761B/SHA。真实F0 Gram .31249372/.30303727/.84373779、κ697.68/603.18/830.05；各冻结场三级求值仍保持约.3/.3/.84误差，未收敛目标。有限D .97809/held比.23988/握比.20550及极小有限云商距不能代连续界，未回R820连续证。首失败三stage不借给本次。
