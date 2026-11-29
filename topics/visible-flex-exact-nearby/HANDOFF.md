@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 11:43:04 UTC。
+维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 11:46:09 UTC。
 **总任务未完成，继续推进，不等用户回复。**
 
 ## 规则、接手与环境
 
-终端恢复后已用partial clone、必要小文本sparse检出，公开pull/规则已读 b537c75b5e693c1d40c5dc401d2359b2c6d74745；根/topic blob分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库pull/根已读 2f5fa376569e1f6b2c1fd759327f134247bd2ffb，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
+终端恢复后已用partial clone、必要小文本sparse检出，公开pull/规则已读 5581e8716bf438baa0a4e85f2a2b6f47588f093c；根/topic blob分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库pull/根已读 1a4c7d42743cf731a89169d4b67aaeff80137978，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
 每次pull（至少每小时）核两库根及topic规则、只读差异。子代理全部显式gpt-6.2-astra/ultra。新结论有完整证明才进results，逐条推送，禁止force；非快进立即rebase再推。终端不可用时按根#8只传<100KB完整小文本，以新父树非强制快进直至成功。
 此前私库索引/稀疏操作137且系统executor不可用，已以GitHub小文本持续推进。11:22 UTC系统恢复后重新partial clone，仅检出必要小文本，恢复终端git；共享磁盘紧张，不下载可再生大载体。详见[接手与TC三段续算](notes/2026-11-29-takeover-and-TCF-three-gaps.md)。不公布令牌，不上传可再算大数据。topic≤200000000B、H<10KB/open<30KB/Markdown<100KB；原不可重跑目标及全部旧false/unknown保持。
 
@@ -48,3 +48,5 @@ Zdef6a71cb8109b095cd242823d181e7c1ef525355b9b90bf8c59f88668b68231d04。
 - **R150-HCE已证明**：[真实无限高频根collar signed energy](results/R150-finite-actual-unbounded-high-signed-root-collar-energy.md)：actual M96全j≥97，drift双副本相消；H≥diag(1.245·4j,4.72+91·4j(r−r*))。完整原D.19解的新半阶能量≤.03064F+4.501G，低193/mean/两高端口保留，未替负侧927/全正体或全耦合逆。
 
 - **R150-LCF已证明**：[真实局部cap反馈及finite193可求和row迭代](results/R150-nonlinear-localized-cap-feedback-and-summable-finite193-cut-iteration.md)：真δ*有限moving圆柱的实际γ A0/H8193已付；真97导数差<.000264，原full/tail cut反馈<.456/.442。独立|b|≤1.4e−17有实际收敛解（含真height替换载荷）；完整Newton仿射/分布源尚不在此入球结论内。
+
+- **R150-POS-ENTRY首次入口**：[实际全正体unbounded signed能量](notes/2026-11-29-R150-finite-unbounded-positive-signed-energy-contract.md)：只读原4650全M96胞元、13原件合计25507783B whole SHA；相同Q的四profile与j≥97至65537各无限尾，全mean/3594 jumps保。新有理行检验不重旧高逆；端点与跨块另接。

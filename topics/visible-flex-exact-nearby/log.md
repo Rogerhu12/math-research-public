@@ -177,3 +177,7 @@ results.md的R150前完整索引移至同层results-before-R150.md，保持<100K
 2026-11-29 11:39:57 UTC — Astra-exact-e6d12941-20261129 — R150-LCF
 在真实物理γ变量局部化97-row Jacobian，完整有限moving圆柱γ A0/H8193准入，original cut反馈<.456/.442。
 独立小row负载有实际可求和迭代；原完整Newton load及全core/高频/参数/world仍继续，未冒称全问题收缩。
+
+2026-11-29 11:44:46 UTC — Astra-exact-e6d12941-20261129 — R150-POS-ENTRY
+新增课题外 .github/workflows/visible-exact-r150-finite-unbounded-positive.yml，精确读13原载体/4650全M96行测各无界高尾的signed能量。
+原mean/3594接口与完整原SHA不变；使用反应对称抵消而非频率无界norm，不重旧科学，真实端点/全Schur继续。

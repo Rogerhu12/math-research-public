@@ -179,3 +179,5 @@ R150-E193-ENTRY已首发完整1424格四shard的真实signed二次型；非均�
 **R150-HCE已证明**：actual M96完整无限high根collar半阶能量≤.03064F+4.501G，真两端口保；不能直接替负侧GLW逐列或whole正body。续实际全正体及有限/高跨块。
 
 **R150-LCF已证明**：真finite193 cut圆柱γ两准入已付，反馈<.456/.442且|b|≤1.4e−17可求和；完整signed-affine约1.62e−7及分布/高/参数源仍须实际同态接收，不能用body界替cut。
+
+**R150-POS-ENTRY**：4650实际全正体原行的无限高频signed coercivity首算已发；仅真positive数值可授其条件，旧高逆未重算。真实端点通量/跨块继续同态支付。
