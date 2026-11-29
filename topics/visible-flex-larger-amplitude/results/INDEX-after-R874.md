@@ -277,3 +277,5 @@
 - [Run77官方终态与完整已返范围](../notes/2026-11-29-run77-official-end-and-returned-scientific-evidence.json)：18阶段全返；首族69相7网完整但全Gram6.50743、曲率29192.4失败；另两族末网及child退出未知。 原完整源参/报告/网身份依准确原note保留，官方结束不补造科学后缀。
 
 - [Run78官方终态与完整已返范围](../notes/2026-11-29-run78-official-end-and-returned-scientific-evidence.json)：四worker最后均0/15，后续60报告60网与child退出未返回。 原完整源参/报告/网身份依准确原note保留，官方结束不补造科学后缀。
+
+- [Run80官方终态与完整已返范围](../notes/2026-11-29-run80-official-end-and-returned-scientific-evidence.json)：16/18阶段；末已返全Gram2.29383、曲率48.9688失败，另外阶段/冻结/末网及child退出未知。 原完整源参/报告/网身份依准确原note保留，官方结束不补造科学后缀。
