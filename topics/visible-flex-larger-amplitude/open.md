@@ -111,4 +111,6 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 - **真实帽数据换向。** R852软层W≳A^.75不排强C²时间，末相.1821曲率通量必要条件保。R853上全fan/两帽原g/厚.201/宏观成立，而真下rim>2.91对材长<1.137排该输入1e−6闭延拓。[R856](results/R856-a-common-large-cap-translation-with-feasible-true-rims-and-the-nonplanar-upper-fan.md)两帽共同大S弯与六实际控制付完整两端SE3，已构造并集全正常球.1821/握>1.30/held>1.31及真rim长度可行。Guide未付两项Gram；接全物理长/真二jetmeridian和二维剩余。
 - **其他完整原方向。** 78真g*四族60/60、73旧异常与新四族60/60、68/70强方程、59/62原18stage18transfer及三末、63/64后缀续。R814/816/821/824/826/827/828厚核二型rim/世界场，R839trace/det和R841全谱/端恢复保。79全18失败/147组三端差、均值IVP无界、三冻结空/0相0网，换可行输入。71/74/75/76真实末失败、52/53缺末、54科学全0而外job取消等按完整历史，不混输入或补坐标。
 
+[R859](results/R859-all-true-two-cap-meridians-at-fixed-material-length-and-finite-spatial-curvature.md)：R856原真帽/原g上，所有上下meridian以同原材料长度恢复全三向端位和完整二jet，g_ww恒1，真实径向曲率<1/.1821；保全上非平台fan/全部刚端，完整角向C²且全相强C²连续。另两Gram和整面II/法球仍未付。
+
 全部几何比例、一个固定g、全域1e−6与同输入空间/频率/时间精化须在同一个闭场上同时成立；未做到即接着真实欠项。根§15保完整源参/run/整身份及必要结论，raw留runner。

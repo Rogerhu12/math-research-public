@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29 04:02:36 UTC因02:30终端实际断连/恢复超时按§8从真实main `ccd380a3cf96607dec243c320981e9be6bd039ca`整合，双README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变。最后真实终端pull为02:28:25至af8b935af5e166ce95ab54c706b2831740cf0173，末CLI推40070c25454cca26c372b4b88edb95a640784f21。2026-11-29 03:25:29 UTC实际重试终端仍返No usable execution environment，未执行pull。API读取不冒pull；每小时实际同步义务保留、终端可用即恢复。新README仅阅差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-29 04:03:22 UTC因02:30终端实际断连/恢复超时按§8从真实main `098fd389cb88eaac7addd74658a1fd2526bbbad1`整合，双README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变。最后真实终端pull为02:28:25至af8b935af5e166ce95ab54c706b2831740cf0173，末CLI推40070c25454cca26c372b4b88edb95a640784f21。2026-11-29 03:25:29 UTC实际重试终端仍返No usable execution environment，未执行pull。API读取不冒pull；每小时实际同步义务保留、终端可用即恢复。新README仅阅差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -18,6 +18,8 @@ root于2026-11-29 04:02:36 UTC因02:30终端实际断连/恢复超时按§8从�
 - **四肩/帽主线。** R829–833部分角带；R838真端长；R842高κ四肩真二jet/积分勘正。R845原g*整0.. .9带界场正常球.1821/握1.28/held>1.26；R846新g平台压缩，R850两整帽及全平lip正常球.1821，曲肩/中央非平台与全对欠。R852软层W≳A^.75只限按幅值Lipschitz；末相曲率通量必要条件不排强C²时间。R853上全fan/两帽同g厚.201宏观好，但下rim>2.91对材长<1.137已排此输入1e−6闭延拓。
 - **R856新真帽。** 共同宏观S弯/六实际rectifying控制匹配两端SE3，保全上非平台小fan和两帽原g；已构造并集正常球.1821、握>1.30/held>1.31及真rim长度可行。中央Guide非同g；R859全物理长/二jet径向曲线正整理，二维Gram仍须继续。
 - **其他原全域。** 81源7e7216d/run46219087531/1 job141209612203/主管2584、worker2608–2611，33输入四分支60/60、全13图册/24真帽CK与端头，已40/60帽好但整Gram/period败，细末续。78源04ee30ed/run46216698593/1 job141202335668/worker2662–2665四族60/60；73新740bde7/run46212994496四族60/60，旧两plain异常/两prebent分责保。68/70四族60/60、59/62原18stage18transfer及三末、63/64原零/后缀续。R814/816/821/824/826/827/828厚核二型rim世界场，R839trace/det与R841全谱端恢复不重做。
+
+R859全真meridian同原l/完整帽二jet/径向g=1和κ<1/.1821成立，角与混合Gram/整面reach仍欠。
 
 ## 真实终态与原责任
 

@@ -538,3 +538,7 @@
 ## R856：共同大帽弯和真实全端位姿
 
 [完整证明](R856-a-common-large-cap-translation-with-feasible-true-rims-and-the-nonplanar-upper-fan.md)：两真帽采用共同大S弯并以六个实际rectifying控制匹配各端完整SE(3)，保原R846固定g、全上非平台小扇、固定握>1.30与整像held>1.31；该已构造并集全双向正常球.1821和所有原rim弦/材长余量成立。中央Guide未付两项Gram，不能当闭同g场。
+
+## R859：全真跨帽径向曲线
+
+[完整证明](R859-all-true-two-cap-meridians-at-fixed-material-length-and-finite-spatial-curvature.md)：R856原真帽/原g上，所有上下meridian以同原材料长度恢复全三向端位和完整二jet，g_ww恒1，真实径向曲率<1/.1821；保全上非平台fan/全部刚端，完整角向C²且全相强C²连续。另两Gram和整面II/法球仍未付。
