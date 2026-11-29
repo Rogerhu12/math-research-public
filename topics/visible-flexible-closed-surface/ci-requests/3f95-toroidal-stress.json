@@ -1,0 +1,17 @@
+{
+  "session": "Astra-visible-flex-3f95e8ce-20261129",
+  "purpose": "Consume the actual three-stage physical torus and continue its fixed complete metric with two real integral-gradient position columns, relinearizing twice. Reconstruct a physical parent once because no regenerable field archive was published by the completed job.",
+  "parent_run": 46322137247,
+  "parent_job": 141532444813,
+  "historical_metric": "62eabbfcd016381b674b153533fcc02f152a2925734613baa148cad80261edc5",
+  "historical_field": "7c7a907bc3642c84e068869517d03c0c87a128c18bc606deb4921ccc88d539d9",
+  "historical_coefficient": "9c28943ce9b990c72607bfac91a53f9616787fc696b7ea1821874d175a766d0f",
+  "source_commit": "d6ccded1eb69e6647086b38bb919b8fe9a69c155",
+  "solver_commit": "3ca0070b19bc5c3f6d90d98818d8e132034aa5cd",
+  "workflow_commit": "190ac44d5ba79b56597967dac3f6fbac208a48a4",
+  "levels": 2,
+  "steps_per_level": 12,
+  "changed_ancestry_policy": "Bind and verify every actual archive, coefficient, complete target and nonlinear integral receipt; changed identities form an independent lineage.",
+  "accepted_geometry_scope": "Final physical samples only until the selected new position obtains its own continuous certificate.",
+  "no_artifacts": true
+}
