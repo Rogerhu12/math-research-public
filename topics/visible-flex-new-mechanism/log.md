@@ -482,3 +482,7 @@ R805[真整周中心约束](results/R805-a-transverse-centre-bound-on-the-true-l
 ## 2026-11-29 01:11:57 UTC｜R760 原50接受全费用与准确未付QR叶
 
 R760原run46201412836自然全结束：新增10接受/12全J/11全谱/21024全列，累计50接受且仍未fit。下一tsqr_leaf [42072,49084)及原1752q已绑定，72源码核齐、31科学/1800秒不变；完整50.8GB原件、祖费与失败全保。[真实费用与续点](notes/2026-11-29-r760-original-paid50-and-next-exact-qr-leaf.md)。此次先发源，原H逐字归档。
+
+## 2026-11-29 01:13:12 UTC｜R789 原指定硬核端点的限定解析补充
+
+R789[指定硬核端补充](results/R789-reconstructed-addendum-on-the-prescribed-core-endpoint.md)已全文审并发表。它补清原限定解析构造与指定端数据的差距；不把局部Cauchy存在当两真帽连接，也不排其它材料或其它表示。
