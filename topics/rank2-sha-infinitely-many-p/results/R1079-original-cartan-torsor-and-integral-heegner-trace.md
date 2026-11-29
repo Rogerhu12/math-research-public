@@ -329,3 +329,127 @@ $$
 
 这些逐位等式连同 (CT10) 证明 (CT14)。§19 的指定点因此确实落在原通常局部条件只于 $q$ 改横截的 Selmer 群中。此识别仍不证明其同源 Kummer 像非零；下一步要排除的正是 (CT13) 对所有允许 $q,b$ 的可整除性。
 
+## 21. 原双局部标的整 Heegner 除子级数
+
+固定 $N=389$，保持 §§18–20，另取 $q\equiv1\pmod4$。该条件与原
+$\rho_{E,M}(\mathrm{Fr}_q)\sim\operatorname{diag}(1,-1)$ 相容：大 $p$ 的满模 $M$ 像的最大交换商为 determinant，而 $\mathbf Q(i)$ 不含在 $\mathbf Q(\mu_M)$ 中。以下只在同一个 $Y,J,\theta_b,\lambda_b$ 上构造级数，保留 $q$ 的 Cartan 方向与 $N$ 的循环方向。
+
+### 21.1. 实际判别格和两处标记
+
+取 $\varepsilon$ 在 $q$ 处为非平方单位，考虑
+$$
+ X=\begin{pmatrix}B&2C\\-2A&-B\end{pmatrix},\qquad
+ Q(X)=\frac{B^2-4AC}{4Nq^2}.
+$$
+定义
+$$
+ \begin{aligned}
+ L^\vee&=\{(A,B,C)\in\mathbf Z^3:
+       N\mid A,\ q\mid B,\ q\mid A+\varepsilon C\},\\
+ L&=\{X\in L^\vee:
+       2N\mid B,\ q^2\mid A-\varepsilon C\}.
+ \end{aligned}
+\tag{CT23}
+$$
+这是签名 $(2,1)$ 的偶格及其真实对偶。其极化为
+$(BB'-2AC'-2A'C)/(2Nq^2)$。在 $q$ 处，$L$ 的一般向量可写为
+$C=qc,\ A=q\varepsilon c+q^2a,\ B=qb$；逐 $a,b,c$ 配对恰给 (CT23) 的三个对偶条件。在 $N$ 处只余 $N\mid A'$，在 $2$ 处为 $A',B',C'$ 整数，故没有隐藏指标。
+
+判别模为
+$$
+ \mathscr D=L^\vee/L\simeq\mathbf Z/(2Nq^2),\quad
+ s=(B\bmod2N,\ A-\varepsilon C\bmod q^2).
+$$
+若 $u\equiv1\pmod{4N}$、$u\varepsilon\equiv1\pmod{q^2}$，则
+$$
+                     Q(s)=\frac{u s^2}{4Nq^2}\pmod{\mathbf Z}.
+\tag{CT24}
+$$
+$q$ 处使用恒等式
+$\varepsilon(B^2-4AC)-(A-\varepsilon C)^2
+ =\varepsilon B^2-(A+\varepsilon C)^2$；
+$2N$ 处由 $N\mid A$ 直接核验。
+
+令 $J_0=\left(\begin{smallmatrix}0&1\\\varepsilon&0\end{smallmatrix}\right)$。
+第二标签为 $-\operatorname{tr}(XJ_0)/2$。若 $g$ 模 $q$ 属于实际 Cartan，则
+$gJ_0g^{-1}=J_0+qU$。平方并取迹给
+$\operatorname{tr}(J_0U)\equiv0\pmod q$；又 $X\bmod q$ 与 $J_0$ 共线，故第二标签模 $q^2$ 不变。这个证明允许任意 determinant。正规化子的另一陪集将此标签改负。$N$ 处上三角群保 $B\bmod2N$ 的本地根，实际 Fricke 将它改负。因此
+$\Gamma_{\rm ns}(q)\cap\Gamma_0(N)$ 固定整个判别模，而
+$n_q,W_N$ 分别只翻 $s_q,s_N$。两处的 adelic 代表在另一处取原 compact 群。
+
+### 21.2. 实际整除子和有理性
+
+对 $D<0$ 及 $s\in\mathscr D$，令 $Z(D,s)$ 为 (CT23) 中
+$B^2-4AC=D$、标签为 $s$ 的全部向量轨道所给的正交 CM 点除子；保正、负向量两支。用真实 orbifold 重数，若有稳定子只除其阶 $2$ 或 $3$。设
+$$
+ Z^\circ(D,s)=[Z(D,s)-\deg Z(D,s)D_0],
+\tag{CT25}
+$$
+其中 $D_0$ 是 §18 的原度一尖点零周期，分母 $q-1$ 素于 $p$。
+
+这些完整无向除子在 $\mathbf Q$ 上定义。CM 的有限 idele 中央化子通过 Shimura 互反置换完整轨道；上面的全 determinant 检验保证两处标签均保留。复共轭由
+$z\mapsto g\bar z$ 表示，可用 CRT 及 $\mathrm{SL}_2(\mathbf Z)$ 的模满性选 determinant 为 $-1$ 的整矩阵 $g$，使其在两处属于指定 compact 群。共轭的 $gXg^{-1}$ 标签不变，交换两种实方向。此处保的是全部轨道，适用于非本原向量。于是
+$$
+       Z^\circ(D,s)\in J(\mathbf Q)\otimes\mathbf Z_{(p)}.
+\tag{CT26}
+$$
+
+当 $D$ 为与 $Nqp$ 互素的基本判别式，且 $s_N,s_q$ 都是单位时，$N$ 在 $K_D$ 分裂、$q$ 惰性。正向量给指定两处方向的完整 $\operatorname{Pic}(\mathcal O_{K_D})$ 父迹，负向量给两方向同时反向的共轭父迹。每个根模 $q$ 唯一提升为 (CT24) 所要求的模 $q^2$ 根。故在同一个 $p$ 整格中
+$$
+ Z^\circ(D,s)=
+     \mathcal P_{q,K_D}+c\mathcal P_{q,K_D}
+       =2\mathcal P_{q}^{\mathbf Q}.
+\tag{CT27}
+$$
+这正是 [Kohen–Sirolli, Proposition 10.2](https://arxiv.org/pdf/1905.05048)
+的正负二次型配对在两处标上的逐点版本；没有各自平均两处方向。
+单位额外的 $D=-4$ 被 $q\equiv1\pmod4$ 排除，$D=-3$ 被
+$389\equiv2\pmod3$ 排除，故此处没有额外单位次数。特别
+$\delta_{\lambda_b}Z^\circ(D,s)=2\delta_{\lambda_b}\mathcal P_q^{\mathbf Q}$，
+保原导出类及其完整父迹。
+
+### 21.3. 先在整 Mordell–Weil 格中成级数，再施实际同源
+
+[Borcherds, Theorem 4.5 与 Example 5.1](https://math.berkeley.edu/~reb/papers/gkz/gkz.pdf)
+给这些真实 Heegner 除子的权 $3/2$ 模性。对本格的 compact 化可逐步用
+[Kohen–Sirolli, Proposition 10.1 的证明](https://arxiv.org/pdf/1905.05048)：
+$\Delta$ 的零极只在尖点，消去常数 Hodge 项；degree-zero 尖点差为挠。
+Borcherds 的有限阶字符条件按其更正保留，取有理系数后才消其主除子关系。
+因此所得级数在
+$$
+        (J(\mathbf Q)\otimes\mathbf Q)\otimes
+             S_{3/2}(\rho_L^\vee)
+$$
+中。此处也使用同一原证明中所引 McGraw 的有理基定理。
+不从含 $p$ 因子的全标覆盖取平均。
+
+令 $e$ 为 §20 的真实双负、原剩余 Hecke 整幂等元，置
+$$
+                  A=e\bigl(J(\mathbf Q)\otimes\mathbf Z_p\bigr).
+$$
+$eJ[p]$ 的所有 Galois 组成因子都是原绝对不可约 $E[p]$，所以它没有有理不变量，$A$ 因而为有限自由 $\mathbf Z_p$ 格。尖点差的挠在 $A$ 中为零。因此在此格中严格有
+$$
+ eZ^\circ(D,s^q)=-eZ^\circ(D,s),\qquad
+ eZ^\circ(D,s^N)=-eZ^\circ(D,s),
+\tag{CT28}
+$$
+其中上标分别翻一处标签；并非只有模 $p$ 的符号。
+
+取 $S_{\rm int}$ 为该权、该 Weil 型中所有 Fourier 系数均在
+$\mathbf Z_p$ 的形式格。它有限自由且满秩：有理形式基的有界分母给下格，有限多个独立 Fourier 坐标给上格。也可直接从素于 $p$ 的 full-level 整模型取得同一格。由 (CT26)，在 $A$ 的任一整基下，每个级数坐标的全部系数本来都整，故
+$$
+ \mathcal H=
+   \sum_{D<0,s}eZ^\circ(D,s)\,
+       Q^{-D/(4Nq^2)}\mathbf e_s
+       \in A\otimes_{\mathbf Z_p}S_{\rm int}.
+\tag{CT29}
+$$
+这里的 $Q=e^{2\pi i\tau}$ 是 Fourier 参数，与二次型 $Q(X)$ 由上下文区分。
+
+最后，(CT10) 在 $J(\mathbf Q)\otimes\mathbf Z_p$ 上连续延伸，给真实有限像
+$C_b=\delta_{\lambda_b}A\subset H^1(\mathbf Q,E[M])$。把 (CT29) 沿
+$A\to C_b$ 推前，得到 $S_{\rm int}\otimes C_b$ 中的整级数，其每个系数逐字就是
+$\delta_{\lambda_b}eZ^\circ(D,s)$。这是先在自由整格中构造再映有限同源商；
+没有将 $\operatorname{Pic}\otimes\mathbf Q$ 直接张量到 $p$ 挠群。
+原母在这个有限商中是否非零，仍须独立证明。
+
