@@ -244,3 +244,8 @@
 - 3070新源edaf194e45e3dba8daa71d1584d54e6b428c7114/39223B/SHA daad10f98a30c39686670c7ad8f0c31b440f95c2308c88e162b9da71112147ba；input06bd473f21494dabe10f7d32ea0d1f0374eb819e/13908B/SHA4c624a1aa865263f8a7c40c8d40a16243f4b171d0472d67374db9f8fd5bae674，root全文读源码952行和input，数学次数0。
 - 九真实原式Gν/Perr/E2/E3/NV/四NP；六同ν一次与全12列先普通回返，再固定32含新NP的必要子式。保完整good-k商的两ν根/12d列/1与ν^(2d)目标，只实际九原终端给pure-e cover。
 - 仅18旧权与真f0已付µ，未用hatBN或t/σ头unit，不接µ0/JN/旧Gν/任何冻结尾；固定120s/1GiB外135一次，所有未返范围冻结。登记时未启动源。
+
+2026-11-29 14:29 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 新完整纯证明 CNP 由 FPe/FNo/FPo/E2/E3c 五原条件直接给出；ell²清分母身份逐项核对。
+- tP 的 ordinary 差商回返给六原 ΠNP、λ次数≤4；另保全部四NP的 Re/Ro 协同一次式。没有新数学执行或旧目标重跑。
+- edaf Gν 首派在06:28真实pull且两README无变后唯一启动，实际结果未返前不登记关闭；HANDOFF/open同步。
