@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1332（已证明）**：[R1332](results/R1332-original-Gaussian-cubic-difference-removal-and-variable-sign-witness.md)：只固定K=i、允许k变化，U1即使p11mod12也排尽原三次差ν⁴，E[p]≅有理四次扭A_t[p]；固定U支集大p还迫U1。五处全部整数迹的非四次相位范数≤33，p处e|4以全Ip十二幂唯一方向付p47边界。U1或p7mod12时，真H/k三次导子|2，每个未分歧三轮换q同一扩域上给奇/偶实际迹，p≤4√q，含A_t原坏位并排q=p。τ导子≤4D、ζ_k残数及PY/MV给D≫p^(4+η)，仍无变化D上界。
+
 - **R1331（已证明）**：[R1331](results/R1331-original-fixed-cube-class-CM-comparison-and-four-entangled-fields.md)：固定k及[j]=[c]的大异常p迫[c]=1且k=K只余−19/−43/−67/−163四域，同一有理二次扭F[6p]≅固定A_d[6p]（不指定辛乘子），t³=j给t=12−3m²及t²+12t+144=3dn²。原ν²有限支集包含p处e≤2同向惯性，非CM单位相位由真迹范数排去；同一扭在p好，模2/3完整表示固定支集，有限见证与Lemos付同构及真立方。覆盖全p同余类/全分母，阈值仍依k/[c]。
 
 - **R1330（已证明）**：[R1330](results/R1330-original-Fourier-complete-branch-scheme-and-Pade-gcd.md)：同一双参数G的整仿射临界理想精确(G,G_μ)=(μ−w^p,B(w))，B=G(w^p,w)/(w³+v²)^m、degB=2m(m−1)、disc_μG=cB。原三二挠反向行的完整Deuring平方自由、对角因子及自由模resultant长度逐项给scheme等号；允许B非约化。原两Padé输出公因子恰x^d，所有非零共同根排空，R1284的c=d。原B在0的阶1+3d，d≤1仍未付，不能以纤维唯一双根代判别除子单根。
