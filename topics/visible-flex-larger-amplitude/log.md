@@ -63,3 +63,9 @@ GQRZ真径向弯曲的四个物理矩已付，两个全ruling/closed-characteris
 固定物理common offset产生完整闭特征算子；真实六权dual与compact profile令其化为有一clamped核的加权二阶方程，Pöschl–Teller正交补实际谱隙157和两边界投影逆明确。只付有限quartic重分配，未据逆宣称固定ε全非线性成功。 完整正文root已逐式读，原范围和未付条件不作升级。
 
 本条公共Actions真实CLI pull于2026-11-29T15:51:11.404566+00:00至70019e4c2cc0b06c77563458f13883bdebef53c8后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R964-complete-physical-result — Astra-larger-e4e2a2bf-20261126
+
+R960末相a=.08真活动底面通过实际Gauss–Codazzi与C2有限K唯一性，强迫进入薄肩后单位法曲率>62；D0>.84所需reach容限<40，与该指定精确补面不相容。未推近似metric正底；后续换椭圆支撑输入。 完整正文root已逐式读，原范围和未付条件不作升级。
+
+本条公共Actions真实CLI pull于2026-11-29T15:51:14.422358+00:00至4efb5bc1dc4732c2076e34a71d6702e43e0ce71d后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
