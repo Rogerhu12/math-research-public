@@ -213,3 +213,7 @@
 ### R295 §71：实际有标形变盘上的整算子恒等
 
 **已证明。** 同一 Serre–Tate 对象、tame 标与 Néron 微分给有界作用 u⋆G=u⁻¹jG∘g_u。全部 quasi-canonical 点将原逐层恒等延为整盘 F=C_p A_p^σ(D)H，D=q_ac⋆γ−1；原通常坏蕴含 F∈D⁴R。未把任意 p 进 u 当全局同源，未把水平 PF 当有界框。 [完整证明](../results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
+
+### R295 §72：原 Igusa 微分的准确 Cartier 轨
+
+**已证明。** 在同一 Igusa/Kodaira–Spencer 框完整保 tame 相位，Tate 展开给 C D_v=D_v+D_(p⁻¹v)−V_I D_(p⁻¹v)。原 ε_j(p)=−1 使 C W_j=V_I W_j、C²W_j=W_j；Cartier 偶次不提供新独立源，也不把一个投影的四次差变成全曲线高零。 [完整证明](../results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。

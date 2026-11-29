@@ -328,3 +328,7 @@ K=−15的两个父均权一，靶属周期由两固定二次扭的精确L/Ω=4�
 ### 2026-11-29 14:38:35 UTC — R295 §71
 
 同一 Serre–Tate 对象、tame 标与 Néron 微分给有界作用 u⋆G=u⁻¹jG∘g_u。全部 quasi-canonical 点将原逐层恒等延为整盘 F=C_p A_p^σ(D)H，D=q_ac⋆γ−1；原通常坏蕴含 F∈D⁴R。未把任意 p 进 u 当全局同源，未把水平 PF 当有界框。 [全文](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。单结论即推；备用API公开9f1585828b72e456dd303af7e849a92c14b72980、私库93dc8de8d6c1c5b93213cf1b09d6b25b9425a808，四README/QUEUE保持；实际pull仍待执行器恢复。
+
+### 2026-11-29 14:39:05 UTC — R295 §72
+
+在同一 Igusa/Kodaira–Spencer 框完整保 tame 相位，Tate 展开给 C D_v=D_v+D_(p⁻¹v)−V_I D_(p⁻¹v)。原 ε_j(p)=−1 使 C W_j=V_I W_j、C²W_j=W_j；Cartier 偶次不提供新独立源，也不把一个投影的四次差变成全曲线高零。 [全文](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。单结论即推；备用API公开64e84fefd1090ff0294391e910f2fb5e3b6f7b8f、私库513a75e439f7121742304e70567fac9fabaa8d91，四README/QUEUE保持；实际pull仍待执行器恢复。

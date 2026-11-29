@@ -794,3 +794,18 @@ Serre–Tate 的带 mark 对象等价把 (E★,G,ι:G_k≃E★[p∞]) 送到该�
                  e_Λ^⋆G_17 = C_p A_p^σ(D) e_Λ^⋆G_1.            (I)
 事实上两侧之差在 O_L[[t]][1/p]，且在每层所有 t_C 为零；真 quasi-canonical 参数 v(t_C)=1/[(p+1)p^(s−1)]，由 Gross Prop.5.3 或 Yu《On the moduli of quasi-canonical liftings》§6, p.302 的二次不分歧情形。该阶也由高度二形式群的首 Newton 斜率 1/(p+1) 与非回返 cyclic 后继的 Hasse 斜率逐次除 p 得出；结合局部环类 ramification degree (p+1)p^(s−1)，t_C 确为该层的 uniformizer。任一非零有界级数在离散有限底上系数有最小估值 µ，首达到它的 i₀ 有限；v(t_C)→0 时最终其值恰 µ+i₀ v(t_C)，不可能全零。也可用整层 e_s 个根的总估值为1、无限层之和发散的 Newton polygon 论证，后者不要求底 Cp 的离散性。故 bad 时 (I) 左边属于 D⁴ R 的算子像，乘子为真正整的有界算子 C_p (A_p^σ/T⁴)(D)。奇层 t=0 处 j(u,0)=ū 而 q_ac ū/u=1，独立核对了 (I) 的 q 及 σ 方向。
 
+
+## 72. 同一 Igusa 微分和准确的 Cartier 轨
+
+沿 §§69–71 的同一原对象、全部物理标与记号。
+
+在固定 tame 模曲线的 Igusa 分支用 a 表示 Hasse 的 (p−1) 次根，使 a e 为 canonical Igusa 微分；β=KS((a e)^2)，在 Tate cusp 为实际 dlog q，在 supersingular 点对 Igusa 局参有阶 p。对不同 tame 标 v=(r,s) mod N，用 D_v=(E_(1,v)/a)β 表示相应权一 Eisenstein 的一形式；此处的 N 是一个固定整 tame level 容纳 F、5，v≠0，p∤N。记 V_I(fβ)=f^pβ。由于 g_u^*(a)=a/j(u,t)，KS 在 similitude Nu 下给 g_u^*β=(Nu)^−1β（可对真实外验 prime-to-p 同源用 de Rham cup product 后代归约）。所以 ⋆ 在这条一形式上为 ū·g_u^*，包括完整 Teich 角；rational scalars 与 Igusa deck 因子相抵。野 γ 用 Nu=1 代表，Igusa 根按此规范提升，β 严格不变；q_ac mod p=1，不能在特征零先删 q_ac。
+
+准确的 Cartier 公式为
+                 C D_v=D_v+D_(p^−1v)−V_I D_(p^−1v).              (II)
+可在 fine Tate cusp 用 x=q^(1/N) 核：E_(1,r,s) 非常数第 n 系数是共同有理规范下的 Σ_(de=n)(1_(d≡r mod N)ζ_N^(es)−1_(d≡−r mod N)ζ_N^(−es))（同时交换 v 的两坐标或共同符号不变）。分解 p|d 或 p|e 并扣交，再对每个系数取 1/p Frob，就得到 (II) 的三个 q 项。r≠0 的恒项有理 Bernoulli 型，仅依 r；r=0 的恒项为 ζ^s 的有理 cotangent 式，按同一 1/p Frob 从 s 到 p^−1s。两种都满足 (II)。a(q)=1，Cβ=β、C V_I=1，由实际 q 展开原则证明全 Igusa 上的微分恒等。对
+ W_j=Σ_b ε_j(b)(25 D_(bT)−5 D_(5bT))
+（标记的共轭改变也按相同式），因为 ε_j(p)=−1，施 C 后前两项按 i=p^−1b 重标正好相消；末项取出 V_I 时再对 barε_j(b) 取 1/p Frob，恢复 ε_j(b)，再重标给 −ε_j(p)V_I W_j=V_I W_j。故
+                       C W_j=V_I W_j，  C²W_j=W_j.               (III)
+这是原 Eisenstein 源的真实 Cartier 轨；其偶次并不产生新的不同模形式。特别可用 F_(p²) 的定基把 W_j 拆为两个 C-fixed 对数型分量。bad 的四次差是物理算子在原一个 Λ 部分的整像，不等于 W_j 在整个未投影 Igusa 曲线上处处有高零。
+

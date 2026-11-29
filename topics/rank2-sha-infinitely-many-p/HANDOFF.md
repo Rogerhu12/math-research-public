@@ -12,10 +12,10 @@
 - 最新实际pull --rebase：公开10:50:32 UTC/main 72f26fb1f34a4eacf4ac7343b299cad6ae9a6b4a（2026-11-29），私库10:49:59 UTC/main 5b3971e6ada92c79b93ac6153ab834f550081530（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 **10:55 UTC起执行环境不可用**，所有exec均直接失败，未进行本地Git/数学执行。11:49:59起每小时实际pull要求存在客观缺口；API检查绝不计作pull。根README第8条允许仅GitHub集成可用时提交<100KB小文本，故依该备用通道逐条保存证明和H；更新main只用新父提交和expected SHA、force=false。环境恢复立即两库实际pull、只读README差异、核QUEUE并修复tmpfs工作树。
-2026-11-29 14:38:35 UTC备用通道已读公开 9f1585828b72e456dd303af7e849a92c14b72980、私库 93dc8de8d6c1c5b93213cf1b09d6b25b9425a808；四README同blob、QUEUE保持。这是API快照，不是实际pull。
+2026-11-29 14:39:05 UTC备用通道已读公开 64e84fefd1090ff0294391e910f2fb5e3b6f7b8f、私库 513a75e439f7121742304e70567fac9fabaa8d91；四README同blob、QUEUE保持。这是API快照，不是实际pull。
 API曾于12:23–12:39限流；全记录及原草稿位置在此前完整H。
 两库blob:none/sparse-index，不加depth1；refs持久存于rank2-git-persistent-20261129-0827，公开工作树与objects在/dev/shm。恢复时先重建丢失临时对象/工作树、实际两库pull并核README；全部磁盘/断连事故和原草稿位置保于前H及恢复记录。
-已推R295至§56及§§58–71（§57待原稿）、R1077至§47、R1078至§37及§§41–48（§§38–40待原稿）。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
+已推R295至§56及§§58–72（§57待原稿）、R1077至§47、R1078至§37及§§41–48（§§38–40待原稿）。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -30,9 +30,9 @@ R1077至§47，真实满导子/两七图/D4双CM/全F驯权详[双二次余循�
 
 ## 原 S 的独立直接门
 
-R295已推至§56及§§58–71，§57原稿待恢复；[完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。原S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)，X=x³、s6=1。R303原通常全Selmer给2+corankSha≤2ordJ，J′特征零非零足够。全p-core/物理θ/平滑保全；旧负权周期及全lower尺度在旧负射线卷，近93KB禁续写。
+R295已推至§56及§§58–72，§57原稿待恢复；[完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。原S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)，X=x³、s6=1。R303原通常全Selmer给2+corankSha≤2ordJ，J′特征零非零足够。全p-core/物理θ/平滑保全；旧负权周期及全lower尺度在旧负射线卷，近93KB禁续写。
 [固定半权续卷](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)§§58–68保真实theta/PF高尾、完整Heis和T相位、全p极Gaussian。J′⇔第二compact读数c′非零；原O值非零不能代替类非零。六阶芯21/2被完整T相位消去；第一相容p+1次H_p芯有唯一半阶−b(2η)^((p−1)/2)，但其s_d单位仍是旧门，原真框及高同相位壳未付。
-新全野盘：保同一 Galois 等式、物理除点、全部有限 Fourier 分母和 Gauss 规范，原全野角色的乘子准确为 A_p^σ(q_ac χ(γ)^−1−1)。共同 C_p 独立层与角色，旧非零负一锚仅用来核 v(C_p)=0；未由逐角色赋值冒造统一标量。真平滑 ζ 的 cyclic 迹及 primitive 差保所有 p 幂、tame 重标与完整 p+1 商。对所有野角色反演并按层归纳，得到原两曲 H_s 的同一 A_p^σ(q_ac L_γ−1) 卷积恒等；无须除任何可能为零的高层 period。同一 Serre–Tate 对象、tame 标与 Néron 微分给有界作用 u⋆G=u⁻¹jG∘g_u。全部 quasi-canonical 点将原逐层恒等延为整盘 F=C_p A_p^σ(D)H，D=q_ac⋆γ−1；原通常坏蕴含 F∈D⁴R。未把任意 p 进 u 当全局同源，未把水平 PF 当有界框。
+新全野盘：保同一 Galois 等式、物理除点、全部有限 Fourier 分母和 Gauss 规范，原全野角色的乘子准确为 A_p^σ(q_ac χ(γ)^−1−1)。共同 C_p 独立层与角色，旧非零负一锚仅用来核 v(C_p)=0；未由逐角色赋值冒造统一标量。真平滑 ζ 的 cyclic 迹及 primitive 差保所有 p 幂、tame 重标与完整 p+1 商。对所有野角色反演并按层归纳，得到原两曲 H_s 的同一 A_p^σ(q_ac L_γ−1) 卷积恒等；无须除任何可能为零的高层 period。同一 Serre–Tate 对象、tame 标与 Néron 微分给有界作用 u⋆G=u⁻¹jG∘g_u。全部 quasi-canonical 点将原逐层恒等延为整盘 F=C_p A_p^σ(D)H，D=q_ac⋆γ−1；原通常坏蕴含 F∈D⁴R。未把任意 p 进 u 当全局同源，未把水平 PF 当有界框。在同一 Igusa/Kodaira–Spencer 框完整保 tame 相位，Tate 展开给 C D_v=D_v+D_(p⁻¹v)−V_I D_(p⁻¹v)。原 ε_j(p)=−1 使 C W_j=V_I W_j、C²W_j=W_j；Cartier 偶次不提供新独立源，也不把一个投影的四次差变成全曲线高零。
 
 ## 固定 E±89 的两条真实源
 
