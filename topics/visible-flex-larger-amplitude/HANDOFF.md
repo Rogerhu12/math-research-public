@@ -33,7 +33,6 @@ root于2026-11-29 08:03:14 UTC实际git pull --rebase至`8470d3ba04aa59a71e896c2
 <!--run95-shared-rotating-meridian-flow-->95 [实测](notes/run95-shared-rotating-meridian-flow-46229569475-1.json) 双README真pull bc79f2e1f5bd54e189c4ffcc00e148be07470e51
 <!--run97-repaired-mixed-type-whole-width-cauchy-->97 [实测](notes/run97-repaired-mixed-type-whole-width-cauchy-46229612214-1.json) 双README真pull 5f9d9902e75afe962e703c887b77e460474d9aba
 <!--run98-harmonic-two-rim-registered-torus-->98 [实测](notes/run98-harmonic-two-rim-registered-torus-46230827947-1.json) 双README真pull 2461e1c7e65ba474e658c8588611b591bbb653fb
-<!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull 0b0419df0a9d286957d179aa96e98951c336cd96
 <!--run105-finite-polynomial-core-torus-->105 [实测](notes/run105-finite-polynomial-core-torus-46235375156-1.json) 双README真pull bd361e689642dad69fa20fb1843cda864bf9a7cc
 <!--run100-screened-physical-two-rim-tori-->100 [实测](notes/run100-screened-physical-two-rim-tori-46234388745-1.json) 双README真pull 7edd7b70926faf43c26b8a20b46daea4d45f2e00
 <!--run91-positive-packet-periodic-cauchy-->91 [实测](notes/run91-positive-packet-periodic-cauchy-46226665358-1.json) 双README真pull 44daffbe89f05eb9397074200e74358644c0a634
@@ -44,3 +43,4 @@ root于2026-11-29 08:03:14 UTC实际git pull --rebase至`8470d3ba04aa59a71e896c2
 <!--run109-true-anchor-covariance-torus-->109 [实测](notes/run109-true-anchor-covariance-torus-46240787162-1.json) 双README真pull ff4c27384292fa8271699f500270c46cdc833f6a
 <!--run107-calibrated-physical-rolling-->107 [实测](notes/run107-calibrated-physical-rolling-46239630510-1.json) 双README真pull dd82bacfd9d55e35b13d1c448c2e0d6a5a438b79
 <!--run104-real-marked-area-and-shear-->104 [实测](notes/run104-real-marked-area-and-shear-46239025509-1.json) 双README真pull 8de79cdfaa279f26caefd7cdc23ca34b57c73262
+<!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull b323625b80d6668175bbbff4ade5c657130741f7
