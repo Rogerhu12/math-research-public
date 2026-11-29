@@ -445,3 +445,9 @@
 - 根从原G4.53及§12.2核γ、同一E/Q及平移边界；独立核∂=κ_ED、全局Jacobi代入、Cartier p次根负号、全部零点和部分分式、μ₃轨道常数消去、Z₀精确极阶及Df₁(Q)=κ_E⁻¹、Z₀(Q)=−κ_E。核R1264原系数提取与有限积分分母；未把C(f₁)替代原Fourier C(U^m)。同时逐字归档H/open前态，压缩活动索引而保全部已付/未付接口。
 - 上一条R1274已真实推送 c93b727f185955e8c7e81958e67062a9611cfc1a；此前真实pull cb540bae84af0925d12ec1660c728cc3f0c49320（2026-11-29T00:57:07Z），两README差异为空。
 - 本push规则：本地真实pull至 c43cb4d0648948a0fe22e14bf0ae28bacabb774b（2026-11-29T00:59:16Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1276 原纠缠二次域的类数至少五与小好约化支集排除
+
+- 根逐项手核Bilu–Parent–Rebolledo §6完整h2/h4列表、七/十八个残d及分歧见证，亲读R119保真实高斯Frob而非迹同余的证明。打开von Känel–Matschke §4.2.5 Algorithm 4.6、全部MW基的已取得范围及Applications完备陈述，并核作者numberOfCurves.txt的883/907与四个附加零行；不从非完备样本推排除。无数学程序执行。
+- 上一条R1275已真实推送 1b098a02a3c53a6745abd1dd57ed11439aa58107；此前真实pull c43cb4d0648948a0fe22e14bf0ae28bacabb774b（2026-11-29T00:59:16Z），两README差异为空。
+- 本push规则：本地真实pull至 2185c6715d8f1ba6eda62efe62a9bb9467816731（2026-11-29T01:00:15Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

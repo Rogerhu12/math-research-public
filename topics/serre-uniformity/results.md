@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原纠缠二次域的类数至少五与小好约化支集排除（已证明）**：[R1276](results/R1276-original-entangled-small-class-numbers-and-good-reduction-support.md)：p≡1(mod3)、p>37、k₂=k_N=k时，对任意j均排h(k)=2,4；原2惰性及3不分歧过滤完整表后，每域有q≡1(4)、q≤137分歧，违反已付R119的q≥p²+4。整j的h3仅余883、907，但作者已完整求得M({883})=M({907})=∅，故h(k)≥5。奇d的同j导子d²扭曲族至少2^ω(d)类；变量大域和非整j仍OPEN。
+
 - **同一标记椭圆的 Lamé 周期与有界原函数（已证明）**：[R1275](results/R1275-original-marked-elliptic-Lame-CM-period-and-bounded-primitive.md)：原Fermat/good坐标实际给U=γbz、V=v₀(b³−z³)，κ_E=γ/(2v₀)，原PF化(D²+U/4)f=0。全局f₁=zbQ(z³)/Q₀的C(ω/f₁²)=−Q₀²ω；同源部分分式给Σ(Df₁(P))^(−2)=Q₀²/δ，并显式Z₀∈k[U³]、deg g与(D²+U/4)Z₀=−2(Q₀²/δ)(UD+V)f₁。原端点F的有限表达与L(TA)=4/3[t^(m−1)]zf₀⁴保准确相位；两个实际周期共同零仍待排。
 
 - **实际本原 CM BT 商与两个局部点的准确除法（已证明）**：[R1274](results/R1274-original-primitive-CM-BT-quotient-and-local-point-divisibility.md)：在原双PD厚化中对整个CM高度二晶体消去共同p幂，得实际本原ψ:H→C和i:C→H，ψi=[p^s]，s=v_pη。深tame固定形式点经原log准确同构W、Λ；原点PC及负部q前驱P′的有限局部商为W/(η,b₀,b₁)=R/(I,λ)。额外p≡2,5(9)充分大行可核b₀特征零非零，仍不提供mod p单位或全局除点。
