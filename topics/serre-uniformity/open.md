@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-full-reciprocal-Cauchy.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-odd-vertical-unit.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -39,6 +39,8 @@ R1346各q|B_r及1≤k≤v_qB_r−1给Cl_(q)(Q(M[qᵏ]))满射自然M[qᵏ]；spl
 [R1349](results/R1349-original-inert-denominator-three-critical-CM-values.md)：原惰分母q上固定平滑(5)，j=q²+q−1的真实代数化临界值必满足q b_(q²)≡σb_q+qσb_j modq²；三值非零而b₁0。原域内ϖ^(q²−1)=q、AH两层完整整格及全部尾界已付；范数相容/首导数零仍容二阶失败。必须独立判这条真全局必要式，未排全部q。
 
 [R1351](results/R1351-original-equal-inert-index-two-global-unit-characters.md)：原r=p惰性完幂给E₀上同A=8/80/440/53360的χ₂/χ₄全局幂类零。固定分裂7与真低临界值付两类群零；两AH整格保权二进位，得到d_(p²−1+2h)=d_(2hp)modp。Lagrange给D_h=−A^hQ_p(A)−2L_h，消同费马商；每个A剩余类唯一第二p进位，四点实际排除仍待。
+
+[R1353](results/R1353-original-odd-vertical-unit-characters-and-common-point-lift.md)：原r=p分支的f_B=(y−B)/(y+B)在各有限位为虚单位；全部(p²−1)/12个奇μ₃平凡型同时有f_B∧η=0，保参考当地为零型。固定有理g*给权三O₃(B)=0、O₃(b+pu)=O₃(b)+2u；同点横纵第二位代回B²=S(A³+1)得到代表无关必要式。四固定点非消失仍待。
 
 ## O1：原两jet及真实p进位
 
@@ -80,7 +82,7 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7和bad Bp−7/good Bp−5时Hankel det−T
 
 [R1154](results/R1154-original-Gaussian-first-profile-and-joint-finite-Gauss-moments.md)/[R1161](results/R1161-original-Gaussian-all-row-Bol-Legendre-transport.md)：原Qν/carry/3Bp−3/8、全good同权Bol/Cartier/有限log与实际差Res_G r_s dlog(Y_c/Y_c′)已付；保其它SS/Y根trace、低偶余核及真实尺度。p1019仅否无条件旁零，不扩扫；∞已排，Hecke不自动保Gaussian余核，跨盘unit不代盘内注入。
 
-R1228/31/35的完整Fay高边界、实际gauge整化与carry沿[逐字前态](open-archive-2026-11-29-before-full-reciprocal-Cauchy.md)。先减ℓ=Δη^(p+1)/(p+1)!才整，Bhat保principal、全部低卷积及高极mixed binom(2p+1,p)；G_(2p−2)=−a/(3β²)。S_reg=I−4Bhat+4(η^(p+1)−η′^(p+1))的末项为p乘真极，不赋I/S_reg/Blo/Bhat为零。实际Bhat=b(Z)−b(Z′)，b′=Z^mL(1/Z)/24、b₀0、deg m及S_reg−I=4Δ(Z^(m+1)−b(Z))已付；Z,Z′∈Fp不预设互负，范数非零不代整个表达式。
+R1228/31/35的完整Fay高边界、实际gauge整化与carry沿[逐字前态](open-archive-2026-11-29-before-odd-vertical-unit.md)。先减ℓ=Δη^(p+1)/(p+1)!才整，Bhat保principal、全部低卷积及高极mixed binom(2p+1,p)；G_(2p−2)=−a/(3β²)。S_reg=I−4Bhat+4(η^(p+1)−η′^(p+1))的末项为p乘真极，不赋I/S_reg/Blo/Bhat为零。实际Bhat=b(Z)−b(Z′)，b′=Z^mL(1/Z)/24、b₀0、deg m及S_reg−I=4Δ(Z^(m+1)−b(Z))已付；Z,Z′∈Fp不预设互负，范数非零不代整个表达式。
 
 R1237/39原Teich径向平均隔离I、r±1保平方；gauge保权二w(T+U)。四axis全核κ_p=(37−28(2/p))/4单位，d_m=Δ(L_m−2wF_(m−1))/κ_p是原principal差的严格低层二次读取。双向Lamé相邻矩阵det=(s(s−1))²+4在p3mod4单位，中央d_m=−4λ_(m+1)/5与完整t_s递推保所有低forcing；4t_mλ_(m+1)/5+Σ_3^m v_jλ_j=G_(p−3)(Z−Z′)/2非对角unit。全mask仍为同一Bernoulli-prefix加principal末项的低半和条件；真实端非零尚未同全部观测矛盾，恢复不代排除，低偶例外不删。
 

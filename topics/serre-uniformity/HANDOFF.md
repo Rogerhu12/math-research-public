@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：44a284a7a19aa8ea952e9e6f59f64fac04f9659d**（2026-11-29T09:17:07Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：724d4a90a92f21697401efc92e06bd0bed1bfe86**（2026-11-29T09:22:07Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 CLI正常；03:51Z中断/04:45:20Z逾期及06:58Z短断回执沿归档。08时满盘修复后运行环境重置清了临时objects；08:26Z新blob:none完整历史partial clone已复原本卷.git/objects，不再依赖临时卷。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-full-reciprocal-Cauchy.md)、[最新open前态](open-archive-2026-11-29-before-full-reciprocal-Cauchy.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-odd-vertical-unit.md)、[最新open前态](open-archive-2026-11-29-before-odd-vertical-unit.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -31,6 +31,8 @@ R1346各q|B_r及1≤k≤v_qB_r−1给Cl_(q)(Q(M[qᵏ]))满射自然M[qᵏ]；spl
 [R1349](results/R1349-original-inert-denominator-three-critical-CM-values.md)：原惰分母q上固定平滑(5)，j=q²+q−1的真实代数化临界值必满足q b_(q²)≡σb_q+qσb_j modq²；三值非零而b₁0。原域内ϖ^(q²−1)=q、AH两层完整整格及全部尾界已付；范数相容/首导数零仍容二阶失败。必须独立判这条真全局必要式，未排全部q。
 
 [R1351](results/R1351-original-equal-inert-index-two-global-unit-characters.md)：原r=p惰性完幂给E₀上同A=8/80/440/53360的χ₂/χ₄全局幂类零。固定分裂7与真低临界值付两类群零；两AH整格保权二进位，得到d_(p²−1+2h)=d_(2hp)modp。Lagrange给D_h=−A^hQ_p(A)−2L_h，消同费马商；每个A剩余类唯一第二p进位，四点实际排除仍待。
+
+[R1353](results/R1353-original-odd-vertical-unit-characters-and-common-point-lift.md)：原r=p分支的f_B=(y−B)/(y+B)在各有限位为虚单位；全部(p²−1)/12个奇μ₃平凡型同时有f_B∧η=0，保参考当地为零型。固定有理g*给权三O₃(B)=0、O₃(b+pu)=O₃(b)+2u；同点横纵第二位代回B²=S(A³+1)得到代表无关必要式。四固定点非消失仍待。
 
 ## O1：原两jet及真实p进位
 
@@ -56,7 +58,7 @@ R1347原CM三挠迹把2δe/v、16ve+4δ²K₄分别化为−9δ²(v²)^N[zᴺ]WY
 
 [R1352](results/R1352-original-full-reciprocal-Cauchy-product-and-derivative-endpoint.md)：全有理𝓑/𝓒=𝓑h(−z)精确含两半原源；负半节点𝓒=−w𝓑′为单位，原e0给𝓑′(1/3)=12A_M及两指定短矩。高半混合保最右极常项，准确回R1294同一H_j，有限Sears付第二W†求积权；其与旧权的差仍待闭合，不把全乘积单位当K₄非零。
 
-当前：O1追共同半格Cauchy两行的真实端点；global追R1348的原R/C伴随，F₂ω₁低极化须保额外aω₄；O2追r=p两全局单位角色及奇函数。R1353待root纸核；R1354/55/56依次留global/O2/O1。O4完整Γ/MW/I/pI checkpoint沿open。
+当前：O1追共同半格Cauchy两行的真实端点；global追R1348的原R/C伴随，F₂ω₁低极化须保额外aω₄；O2追r=p两全局单位角色及奇函数。R1354/55/56依次留global/O2/O1，追真实carry、奇Hilbert互补角色、Hermite伴随。O4完整Γ/MW/I/pI checkpoint沿open。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 
