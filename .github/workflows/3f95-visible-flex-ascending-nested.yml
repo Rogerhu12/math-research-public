@@ -83,4 +83,5 @@ jobs:
         run: |
           set -euo pipefail
           S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_r262_ascending_nested_successor.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --warm "$RUNNER_TEMP/crown-selected/fixed" --steps 16 --out "$RUNNER_TEMP/asc-nested"
+          python -c 'import numpy,scipy.linalg; from threadpoolctl import threadpool_info; print([(v["internal_api"],v["version"],v["architecture"]) for v in threadpool_info()])'
+          python -u "$S/3f95_r262_ascending_nested_successor.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --warm "$RUNNER_TEMP/crown-selected/fixed" --steps 12 --curvature-after-wall --out "$RUNNER_TEMP/asc-nested"
