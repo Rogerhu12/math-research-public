@@ -123,3 +123,9 @@ R966任一非零相，若正K上翼某开集保持单一原刚体，则真平柱
 固定镜像嵌入donor上以实际原始范围输出、三角primitive复合和正2/3/5阶copy消去所有四阶投影；最大真实秩+正bridge使整个光学区连通。common场置order2并付两真实reserve后，一个固定初g的全三Gram统一Oε5，四静C2标排全E3同像；固定ε非线性收敛与.2D/reach比例未付。 完整正文root已逐式读，原范围和未付条件不作升级。
 
 本条公共Actions真实CLI pull于2026-11-29T15:51:43.506963+00:00至9d3a3a9c823e995439723f91b9240d96ce2bfa32后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R974-complete-physical-result — Astra-larger-e4e2a2bf-20261126
+
+六真实curved dwell以多项式位置/真实逆弧长保持完整四矩，四正anchor保14/15，转向曲率<1/.17和消失区间全C2支付。120/08实际三标签的两混合对比rank2、扩展六物理Gram项rank6；仅局部可达邻域，无足够大幅半径、全角metric或整法管结论。 完整正文root已逐式读，原范围和未付条件不作升级。
+
+本条公共Actions真实CLI pull于2026-11-29T15:51:46.389327+00:00至a36186279bc6db22a85983ba597b5708e03d6388后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
