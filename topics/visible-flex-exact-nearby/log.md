@@ -267,3 +267,7 @@ results.md的R150前完整索引移至同层results-before-R150.md，保持<100K
 2026-11-29 13:19:32 UTC — **R150-ROBIN64**
 
 已付high65/mean/far块实消后，真实64外Robin端算子距p*I<2.525e−6、逆<7.00013；物理频率4剩余scalar>.14285461，非far低体→这64行<.006179且真端flux有符号界。保真实trace等式，任意lifting须付径向导数/体残差；正radial及负waist全逆未授。 从同一signed体/端能量与真mean返回推出全部端列，ASQ原第1奇谐波/第四physical行只用一次；一般源、根、jump与mean齐留。
+
+2026-11-29 13:33:50 UTC — **R150-NP-YAML-FIX**
+
+NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0科学目标；只改folded YAML scalar，science70f8569…、owner897d7d…与原输入不变，再执行未启动的739窗新目标。 executor再次unavailable，以原授权GitHub小文本快进；根/topic/私根blob均未变。

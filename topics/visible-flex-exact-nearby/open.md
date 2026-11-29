@@ -169,3 +169,5 @@ ASQ25-FIX46259882161/1、ASQ28原序927×4192与两新高源、GAUGE≤64和MATR
 **R150-NPENVELOPE-ENTRY**：首次消费原NP四740×193精确dyadic septic，在原739全径窗求raw moving角七sup/五积与两段完整积分；只还原已签载体、不重算旧norm/残差。science SHA70f8569bc38eb9ef02a203aa9f29f17dc73b22a39965d79d7086c01f6bb7b406，输出全行与SHA仅日志，实际数值待收。
 
 **R150-ROBIN64**：已付high65/mean/far块实消后，真实64外Robin端算子距p*I<2.525e−6、逆<7.00013；物理频率4剩余scalar>.14285461，非far低体→这64行<.006179且真端flux有符号界。保真实trace等式，任意lifting须付径向导数/体残差；正radial及负waist全逆未授。
+
+**R150-NP-YAML-FIX**：NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0科学目标；只改folded YAML scalar，science70f8569…、owner897d7d…与原输入不变，再执行未启动的739窗新目标。
