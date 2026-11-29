@@ -4,8 +4,8 @@
 
 ## Rules and actual synchronization
 
-公开最近成功的终端 pull／双 README 检查为 **2026-11-29 11:21:14 UTC / bde3662b3f88bd5013d6e9f97bb012f4e57ee1df**。
-私库最近实际终端 pull 为 **2026-11-29 11:22:29 UTC / 496e8ff70d40150f43852d340df82111141682e1**；QUEUE 本课题仍为本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-11-29 11:22:31 UTC / aed76688d5f7cf232ed2e1a7b5880e7fd264de6c**。
+私库最近实际终端 pull 为 **2026-11-29 11:22:33 UTC / b508ff8a460316d46527996a502906f31a36e967**；QUEUE 本课题仍为本会话进行中。
 
 Read unchanged root99c5ad8d06e939e6cfbbab1afdeffa5463f15f18; topicd0432faff569c8e9af7ed4809847e12880976c11; private1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a. Actualpartialclone/pull BOTH≥hourly; EVERYpull comparebothREADME/readONLYdiff/recordcommit. API≠pull. Everyconclusion actualCLIpush; NFF immediately pull--rebase/retry. AuthorizedpublicActions performsrealCLI while executor unavailable10:14. Preserve oldlocaldetachedrebase3eafa33c… andactivepartialclone; local09:12/09:14,255MBfree.
 Science ONLYpublicActions. Wholejob INCLUDINGupload NATURALLYcomplete before FIRSTfulllog, cacheliteralONCE. No live/repeatedlogs,cancel,paidreplay. Commonmetadata11:05; ≥10mininterval. H<10KB/open<30KB/md<100KB/topic<200MB(last123.4MB). No scientificarrays in chat/narrative.
