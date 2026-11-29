@@ -187,3 +187,5 @@ results.md的R150前完整索引移至同层results-before-R150.md，保持<100K
 2026-11-29 12:00:24 UTC — R150-RFLUX：原实际全L² Robin和原root stable通量已证明，完整low/height/mean/jumps保；缩H/open仅搬重复摘要，完整前页及SHA保存，未改旧义务。
 
 2026-11-29 12:04:15 UTC — R150-PINV：所有n≥33真实投影BVP指数0，已付n=193真双射及raw L²源延拓；完整低385/mean/负侧匹配未授。 继续原全core/全matching完成门。
+
+2026-11-29 12:04:36 UTC — R150-HANKEL-ENTRY：新增.github/workflows/visible-exact-r150-finite-hankel-positive.yml以首算全原4650行的9个未付截点；保真Hankel/mean/原序primitive，不重已成j≥193目标。

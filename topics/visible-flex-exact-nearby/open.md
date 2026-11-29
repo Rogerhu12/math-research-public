@@ -171,3 +171,5 @@ CHR/PH2/PH2W/MGC2/KNJ/MIXQ/CS2真实tail/metric/cap D²、两mean/span及tinyhei
 **R150-POS**：46258877786/1全部4650格、3594接口，实际全M96族j≥193强制性已付；低补块及反馈未付。
 
 **R150-PINV**：所有n≥33真实投影BVP指数0，已付n=193真双射及raw L²源延拓；完整低385/mean/负侧匹配未授。
+
+**R150-HANKEL-ENTRY**：真97..192与以下未付块的首个完整Hankel能量入口已发，待实际正门；原mean与补块反馈保留。
