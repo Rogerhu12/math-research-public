@@ -322,6 +322,8 @@ def install_formats(repo,item,head,when):
         after=json_tokens_unchanged(raw)
         if len(after)>=len(raw) or (newbytes is not None and len(after)!=newbytes):
             raise ValueError("formatting exact new byte count differs or no saving: "+name)
+        if evidence.get("new_sha256") and sha(after)!=evidence["new_sha256"]:
+            raise ValueError("prepared formatted whole SHA256 differs: "+name)
         changes[name]=after
         canonical.append([name,oldgit,oldhash,oldbytes,gitsha(after),sha(after),len(after)])
     canonical.sort(key=lambda row:row[0])
