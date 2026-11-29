@@ -111,6 +111,7 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 - **原负握与左部传递。** R803/805/807及67在同宽负K握g；R811真特征付双Gram/周期，g_ss欠；R812仅排特定时间正则精确族，不排强C²连续或1e−6路径。69全包未运行。R796/799/800与59/62付真实左帽/领/roll/袖小幅传递，仍欠宏观中央/右头/全管；R806短弦只排指定解析出射迹。原60/65等全末失败不改写成一般不存在。
 - [R826](results/R826-actual-thickness-forces-zero-two-ray-winding.md)用真实厚帽、短材料经线迫|theta|<.274两ray的principal lift；真实空间反射下1e−6 Gram也成立，不需误差导数。精确potential偶角费0、奇角费theta；近似S角仍须另与真实世界角比较。
 - [R827](results/R827-clamped-rank-one-Codazzi-rigidity-and-finite-tilt-determinant-cost.md)证明两全rim归零的rank-one Codazzi张量为零，并以真实trace变差量化非零odd tilt的even det费用；仅reach不控制该导数。R817有限高度的open-collar特例已有Hu附录A.1，引用已补，不能把其even局部逆直接移作当前厚j2/j3宏观逆。
+- [R828](results/R828-conformal-inverse-design-and-nonlinear-all-mode-rim-corrector.md)正向一次设计单g并冻结：等温mean IVP、全部无穷rim由一个真实标量自洽+二维系统修齐；两ray角/径向终态/正余长也有局部真修正。适用性按实际非小core出口误差及剩余窗口，不把核心缩小或省略非零Gauss、两位置/全reach。76从该全系统继续真实有限解。
 - **原后缀与持续义务。** 43/44等取消且旧坐标失存，63/64新零/后缀各保原全预算，不能把旧同hash当点已恢复。57科学已完成而旧发布原完整末返回未见，不重跑科学或编唯一阻因；其余原活动任务自然继续，不以子问题或局部返回收尾。
 
 全部几何比例、一个固定g、全域1e−6与同输入空间/频率/时间精化须在同一个闭场上同时成立；未做到即接着真实欠项。根§15保全部源参/run/整身份及必要结论，不以保存raw代替解题。

@@ -322,3 +322,7 @@
 ## R787原24完整报告/28源与全13相末解释，退可复算raw
 
 [5151B实际全末解释](../notes/2026-11-29-r787-complete-four-sphere-terminal-conclusions.md)保原46185392774/1与四进程0、每家三层/13图/13相，细全相Gram2657.6163/426.2259/864.1299/497.0029，实际曲率更坏相另列。完整[20486B身份表](../notes/2026-11-29-r787-original-and-retired-output-identities.json)保28原源/依赖环境、24原件path/Git/bytes/SHA、原index和7次规则ledger；定向后继声明输入及55/57/60控制无原data依赖。只退24件1121980B可重算raw，所有活源/恢复父保。
+
+## R828：真正等温逆设计与非线性全无限rim校准
+
+[完整13734B证明](R828-conformal-inverse-design-and-nonlinear-all-mode-rim-corrector.md)无除w/clip地付完整Codazzi和mean Gauss，最终只选一次g。全无穷rim通过两实IVP与一个有明确不变区间条件的标量自洽、统一两角导gain精确接齐；两反号packet和even/odd角控可恢复真实三末态，正剩余log径预算可平坦续接，指定真实非零尾亦可反向接。条件针对有限大core实际出口，并未默许其接近；完整非零Gauss、两真实位置及全闭球几何仍须同场支付。后继76不改已定74/75。
