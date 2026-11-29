@@ -109,3 +109,5 @@
 - [R150-ROOTCHARTS：两种完整物理根Cauchy坐标与真signed 96响应](results/R150-finite-actual-two-full-root-Cauchy-charts-and-signed-positive-response.md) — 全even L²↔negative-odd H1/3正根图双射，保independent mean和selected height；真实96压缩下界3.6e−6、逆<2.78e5。完整negative腰传播与其真实Schur另待。
 
 - [R150-PLANARPHASE：同一真解的平面腰与全目标旋转](results/R150-nonlinear-same-planar-waist-and-full-rotation-through-the-true-turning-circle.md) — 保全部mean/源，通过真变型圆，|κ|<8.5e−6、root解析宽.00133、全raw<1e−4；外端/共同固定metric尚未由本结论给出。
+
+- [R150-PLANARCOLLAR：平腰及精确旋转的同一解通过全根领圈](results/R150-nonlinear-planar-waist-exact-rotation-complete-collar-and-physical-body-port.md) — 全原collar和实际129端口已付，raw<1e−4，线性同输入比较误差<1.83e−9；不能代替外body/cap匹配。

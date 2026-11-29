@@ -173,3 +173,5 @@ SIGNEDWAIST已付全signed根→腰mean及所有源/ν/跳/两mean，原Qb转真
 ROOTCHARTS给真正全positive Dirichlet/Neumann根图及真实96 signed square；允许以整角函数接负核。root mean须同解读取，负腰匹配不能由正根正性替代。
 
 PLANARPHASE：同真负场平腰/fullrotation已联合（|κ|<8.5e−6）；root输出仍需同正body/caps精确匹配。
+
+PLANARCOLLAR：上述同场已到原body cut，全raw<1e−4，129同输入响应差<1.83e−9；body/外帽匹配仍待。
