@@ -1,0 +1,22 @@
+{
+  "schema": "R856-complete230-native-reader-pre-transport-import-failure-v1",
+  "run_id": 46265413745,
+  "job_id": 141354170714,
+  "head_sha": "c828e7f7f8c27ddede0ac5ba948bdcb0650d71d8",
+  "naturally_completed_at": "2026-11-29T13:03:38Z",
+  "conclusion": "failure",
+  "artifact": {
+    "id": 15312106373,
+    "bytes": 1029,
+    "sha256": "8907e6a341af20df1869e78e8e68ef40c32ff2f7e0e102d4222a44e59b4a0351"
+  },
+  "first_full_log": {
+    "bytes": 305760,
+    "sha256": "b35b6bdf6fbc9eddfd57e5e6b840c699a5fc4786b101f4ea13ac9b6eb1c4f04e"
+  },
+  "error": "ModuleNotFoundError: No module named 'r754_ranged_zip'",
+  "failure_stage": "module import before reading the completed original source",
+  "original_scientific_evaluations": 0,
+  "new_scientific_evaluations": 0,
+  "repair": "retain the exact reader and original 230 request; include and verify the original ranged transport dependency before importing"
+}
