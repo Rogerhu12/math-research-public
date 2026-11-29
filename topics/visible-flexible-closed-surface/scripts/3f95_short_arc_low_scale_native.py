@@ -137,6 +137,7 @@ def main():
     p.add_argument("--keep-per-scale",type=int,default=2)
     p.add_argument("--fine-candidates",type=int,default=8)
     p.add_argument("--solve",type=int,default=0,help="Try this many independent actual native homotopies")
+    p.add_argument("--all-selected",action="store_true",help="Finish all selected starts even after a feasible completion")
     p.add_argument("--homotopy-steps",type=int,default=14);p.add_argument("--design-steps",type=int,default=28)
     p.add_argument("--fixed-steps",type=int,default=30);p.add_argument("--peak-steps",type=int,default=18)
     a=p.parse_args()
@@ -194,6 +195,7 @@ def main():
              rotation=r["phase"],loss=r["screen_loss"],k125=r["levels"]["0.125"]["k"],
              g125=r["levels"]["0.125"]["gram"],k1=r["levels"]["1.0"]["k"],
              g1=r["levels"]["1.0"]["gram"],first_gate=r["first_gate"])),flush=True)
+    finished=0
     for j,r in enumerate(fine[:a.solve]):
         cmd=[sys.executable,"-u",str(HERE/"3f95_short_arc_native_homotopy.py"),"--physical",
              ",".join(map(repr,r["physical"])),"--incoming-cut",str(r["source_cut"]),
@@ -203,8 +205,11 @@ def main():
             value=getattr(a,k)
             if value is not None:cmd.extend(["--"+k.replace("_","-"),str(value)])
         result=subprocess.run(cmd,check=False)
-        if result.returncode==0:return
-    if a.solve:raise ArithmeticError("All requested physical continuation starts failed")
+        print(json.dumps(dict(stage="physical_native_exit",index=j,d=r["physical"],code=result.returncode)),flush=True)
+        if result.returncode==0:
+            finished+=1
+            if not a.all_selected:return
+    if a.solve and not finished:raise ArithmeticError("All requested physical continuation starts failed")
 
 
 if __name__=="__main__":
