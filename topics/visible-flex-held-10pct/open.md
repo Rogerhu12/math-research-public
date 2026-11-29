@@ -6,6 +6,8 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[.512工程终态全部原件保存](notes/2026-11-29-lambda512-complete-engineering-terminal-recovery.md)：62sealed原件20537838B全部有准确映射（17旧/45新），连同原清单46新文件8430870B/47create真成功；guard17→actual18，505映射151685401B、旧459不变并全部新原件/副本再核。三完整Newton/preJ、全终态日志/owner/259来源及候选/清理元数据保全；1010999296B大CSR仅本地，未完factor不冒完整，最高接受仍.256。
+
 [.512第三完整状态及有界域观察原件保存](notes/2026-11-29-lambda512-third-step-and-domain-evidence-recovery.md)：6完整原件2126637B/7create全真成功，guard16→actual17，459映射143254531B、旧453不变且原件/副本全核。全1717×145/48p第三Newton445dc、原观察/清单和120完整phase前缀611b/边界回执保全；不冒全BVP接受或把有界前缀当未来全trace。
 
 [.512原Frenet域回溯及原刷新规则](notes/2026-11-29-analytic-lambda512-frenet-domain-backtracking.md)：固定101140B/120记录前缀611b，截止05:14:48.718868；54RHS中27真Frenet异常=16+11，是首失败分块的1−αF²负值，无全域定位。三完整Newton α1/2^-16/2^-11及原refresh规则相符；21α、24轮/8fresh和后续SciPy RMS/BC/网格职责不混。root全文及13原引用核同，零新数学调用；工程终态不据此二分。

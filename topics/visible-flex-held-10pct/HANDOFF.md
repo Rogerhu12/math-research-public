@@ -4,7 +4,7 @@
 
 ## 1. 规则、授权与完成门
 
-- 最近实际pull后双README已读锚 `e15db2bc5638c3d701f4296fd0004b603bd93150`（2026-11-29 05:31 UTC）。
+- 最近实际pull后双README已读锚 `d328bb648fd2c8a26d985a176e75763149d9b0cc`（2026-11-29 05:33 UTC）。
 - 私库04:57:44 UTC真pull，已读c1013114738f8deeb8bbc736d68bf84a70e47d75；根/课题README空diff。QUEUE本会话/2026-11-29进行中；最迟05:57再pull。
 - 两库至少每小时pull；每结论单commit/push，push前pull/rebase后核双README，变更只读diff立即执行并记锚。NFF/fetchfirst/cannotlockref立即循环，不force。PAT只CLI。H<10KB/单MD<100KB/课题<200MB；§15可再生数组不进Git/Release；§12不加审批或重复门；§16新agent明确gpt-6.2-astra/ultra/forknone。已见API/Actions403不换端点规避，CLI Git正常。
 - 完成须同完整g/参数/t域的闭连通C²嵌入连续族；D=diamF0，H有内点/径≥.2D/逐点固定；不对齐δhold≥.1D、全E3含反射δE>0、全时reach≥.03D、全域全时metric≤1e−6。同g空间/频率/时间精化至机器或求解容差，多t小网格及明确严格存在差距，随后提高比例。两δ可异时；λ<1、有限pair、条件预算、源码准备不算完成。
@@ -21,7 +21,7 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129，0700普�
 
 [.512第三完整CSR后的真实工程终态](notes/2026-11-29-design-lambda512-M48-third-QR-engineering-terminal.md)：98651/dfb76c真exit247；owner05:23:33.907548真join child−9，2279.152503s，remaining0/signals[]、WNOWAIT后cleanup再reap，terminal b10a7c5e。kernel1197476KiB/sample1226424320B，不判OOM或数学失败。三完整CSR已返、前两完整QR/五solve已返，第三factor仅start未return。三Newton α1、2^-16、2^-11完整0fdb/08b1/445dc；最新445dc与preJ3同，仍非全BVP接受。
 
-第三完整CSR含1716区间/全部endpoint/参数，postprune1/只读三数组布局齐；1010999296B backing保为候选，retained-complete-CSR-candidate.json/16605a70明确safe=false。真实join后原cleanup仅清未完factor，不动CSR；storage-disposition80e193。62sealed小原件/完整状态清单3503db9a待外存，第三步已保存。design独占核最窄同点完整CSR reader→15a恢复，analytic/tail只读核绑定和真实阶段；尚无新数值owner。工程终止不二分λ，原全节点/模数/mean/β/所有门保持。备用a63c仅source-only、未选未跑。
+第三完整CSR含1716区间/全部endpoint/参数，postprune1/只读三数组布局齐；1010999296B backing保为候选，retained-complete-CSR-candidate.json/16605a70明确safe=false。真实join后原cleanup仅清未完factor，不动CSR；storage-disposition80e193。62sealed小原件/完整状态清单3503db9a已全保存，第三步已保存。design独占核最窄同点完整CSR reader→15a恢复，analytic/tail只读核绑定和真实阶段；尚无新数值owner。工程终止不二分λ，原全节点/模数/mean/β/所有门保持。备用a63c仅source-only、未选未跑。
 
 [真实域回溯解释](notes/2026-11-29-analytic-lambda512-frenet-domain-backtracking.md)：不可变101140B/120完整phase前缀截至05:14:48.718868，54RHS中27异常=16+11，都是首先失败分块的Frenet margin=1−αF²<0，非ρ/metric，未记位置。原21个α、24轮/8fresh及refresh=α≠1完整保持；小步/局部返回不代整个BVP终态，工程−9不触数学二分。
 
@@ -43,7 +43,7 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129，0700普�
 
 ## 5. 保存与恢复
 
-[当前完整保存](notes/2026-11-29-lambda512-third-step-and-domain-evidence-recovery.md)：459文件映射143254531B/实际第17版/index556df8d7。本批6原件2126637B及manifest共7create真成功，guard16→17、旧453映射不变，原件/副本全核；含完整第三Newton445dc、原观察/清单、101140B不可变phase前缀611b/边界回执，以及准确保存助手。v16已保两完整Newton/stage桥全部流/私库0457，五零字节原流保完整ZIP+准确还原合同；v15完整.512入口/全初始/v14全部.256终态及所有更早映射保持。第三QR终态62sealed小原件另批，完整大CSR仅本地候选、未独立备份；私有IDs不进Git。
+[当前完整保存](notes/2026-11-29-lambda512-complete-engineering-terminal-recovery.md)：505文件映射151685401B/实际第18版/index6657d16b。62sealed原件20537838B中17旧映射复用、45新加原清单共46件8430870B，47create真成功；guard17→18、旧459不变，新原件/副本全核。全部.512三Newton/preJ、已结束全trace/owner/259来源command/candidate/cleanup元数据齐。v17第三Newton/120记录有界前缀611b，v16两Newton/stage桥/私库0457，v15完整入口/初始、v14全部.256接受终态及更早映射保持。五空流完整ZIP/准确还原合同保持；1010999296B大CSR只本地候选，未独立备份；私有IDs不进Git。
 
 旧32244最后03:50:59/176次RAM门未过、无child/observer；准确nonce请求d4ec6c86已真fsync/e508回执，但旧工具join未知，不冒关闭/OOM。37609准确撤销同样join未知；28569/72886原−9不判因。旧288点输出失联前未保存，不伪恢复/不重跑。
 

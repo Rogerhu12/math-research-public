@@ -1,0 +1,47 @@
+{
+  "kind": "actual_lambda512_sealed_terminal_complete_originals_preserved",
+  "actual_completion": {
+    "completed_utc": "2026-11-29T05:33:02.892581+00:00",
+    "actual_creates_succeeded": 47,
+    "new_file_mapping_count": 46,
+    "new_file_bytes": 8430870,
+    "all_new_original_and_uploaded_copy_hashes_verified": true,
+    "actual_index_version": 18,
+    "prior_file_mapping_count": 459,
+    "prior_mappings_unchanged": true,
+    "total_file_mapping_count": 505,
+    "total_file_bytes": 151685401,
+    "index_sha256": "6657d16b85deb0d6a107446b6bcf2903941a95603cb6e49e7f0d1e5bab5981cd",
+    "index_replacement_receipt_sha256": "b712f24f959395d631a13c2e63af6ec530acd33c30537015ddec373a69696ab8",
+    "manifest_sha256": "dd2e8edc42fa113f1e66ac2bca3d5622cb2d9aa0bafa37e85b417d0fa528171b",
+    "all_local_metadata_applied": true
+  },
+  "receipts": {
+    "completion": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/library-preservation-lambda512-engineering-terminal-20261129-a/completed-saving-receipt.json",
+      "sha256": "333eeea674bc8053190e2be85b33bf62f753715b83aed66f961273d91286af4d",
+      "bytes": 703
+    },
+    "replacement": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/library-preservation-lambda512-engineering-terminal-20261129-a/index-replace-result.json",
+      "sha256": "b712f24f959395d631a13c2e63af6ec530acd33c30537015ddec373a69696ab8",
+      "bytes": 640
+    },
+    "source_manifest": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-engineering-terminal-preservation-inputs-20261129-a.json",
+      "sha256": "3503db9a4f0f42717d3d2b3347e8a8bf7ff6875563d122ac5f3fc3a7b26b9c9e",
+      "bytes": 19273
+    }
+  },
+  "sealed_original_count": 62,
+  "sealed_original_bytes": 20537838,
+  "prior_exact_file_mappings_reused": 17,
+  "new_originals_plus_source_manifest": 46,
+  "all_sealed_source_originals_accounted_for": true,
+  "actual_owner_joined_returncode": -9,
+  "remaining_owned_live_members": 0,
+  "highest_whole_accepted_lambda": 0.256,
+  "large_complete_CSR_backing_uploaded": false,
+  "partial_factor_not_claimed_complete": true,
+  "private_library_identifiers_excluded": true
+}
