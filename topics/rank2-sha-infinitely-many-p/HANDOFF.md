@@ -7,12 +7,12 @@
 固定 E/Q、rank≥2、无穷不同 p 的通常全 Sha[p∞] 有限；固定有限族联合无穷可用鸽巢。有限 p、变曲线或条件接口均非完成。root 独占 refs/H/open/log/index；每结论即推，非FF或 cannot-lock-ref 立即实际 pull --rebase、核 README 差异、再推至成功，禁 force。两库每推前且至少每小时实际 pull；新规则只读 diff 立即执行，已读提交记此。已登记不重做。令牌只在命令行/进程，不入文件、提交或 API。
 根12无额外审批门；根16新代理须 gpt-6.2-astra/ultra。**数学执行仅公开 Actions：4CPU/16GB/6h，账户≤20并发**；本地仅文本、哈希、语法。根15不存可重算输出、log、矩阵，仅源/参数/run/hash。H<10KB、每MD<100KB、topic<200MB。
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
-[此前完整H](notes/2026-11-29-handoff-before-bounded-biquadratic-kernel.md)保至R295§53/R1077§43/R1078§32及全部归档链；[此前完整open](open-before-full-f-and-horizontal-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
+[此前完整H](notes/2026-11-29-handoff-before-three-variable-full-f-mother.md)保至R295§53/R1077§44/R1078§32及全部归档链；[此前完整open](open-before-full-f-and-horizontal-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
 
-- 最新实际pull --rebase：公开10:24:36 UTC/main 5d77ac398fa0b79c3a76e1e687b14f188a789641（2026-11-29），私库10:24:41 UTC/main 7c3333386fed111bbcc95bd4224945009fbc5d5c（2026-11-29）。
+- 最新实际pull --rebase：公开10:28:35 UTC/main a46a12f8583ff7ba108db1b19bb18fc693933b7e（2026-11-29），私库10:28:39 UTC/main 09f7b0279fd4bbb48032ba945736ac38d3105c29（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse-index，不加depth1；refs持久存于rank2-git-persistent-20261129-0827，公开工作树与objects在/dev/shm。10:08断连丢临时对象，10:12部分裸克隆恢复；盘满pull失败后逐文件hash核并迁已推工作树释放空间，于10:22:47重新实际pull成功，草稿未动。环境事故和一小时pull延误逐字保此前H及[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
-已推R295至§53、R1077至§44、R1078至§32。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
+已推R295至§53、R1077至§45、R1078至§32。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -23,18 +23,15 @@ R1067的原野Weil、native低矩、三差及原I³槽保此前H；不删野极/
 
 ## 新固定 E63 输入与未闭主桥
 
-R1077已登记至§44，全文见 [E63完整源](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)、[原O母量续卷](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)及 [七同源与同处派生类](results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
+R1077已登记至§45，全文见 [E63完整源](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)、[原O母量续卷](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)及 [七同源与同处派生类](results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
 E63两点由5/11二下降独立；κ=2−δ、D=252、h=D/κ。完整ε63、253平滑、真实θ、usual全Selmer s≥2且坏s≥4保全；JLK两变量及局部整基给两位真实I^s，不借全域自由假设。固定R_h(ξ)=0、R′_h(ξ)≠0，全部π/β纤维与κ²四十二标记已付；固定Cauchy全矩不得代原单槽。
-§§27–38的全七线、同处杯、真D4双CM及逐水平BF行列式保此前H。§39真两普通位消E′单位主元，系数在(X,Y²)^(s−1)、f主导在(X,Y²)^s，坏W阶≥8；不可删二阶秩一补偿。§40完整圆分CM主猜想给倍率/大对数节点单位。§41真三变量W=0保H²全部Smith因子，pr_E z=u·Z_Robert且u(0)≠0，识别整个原两变量平面。§42保F完整驯导子、单位和两分歧Gauss，CS有界测度等同原Rankin切片，坏高阶移到同一母。独立原O/T²和完整混合二阶非零未付。新[双二次余循环卷](results/R1077-e63-biquadratic-cocycles-and-integral-anti-moments.md)§43核真迹格g(36bO_F)=252O²、全Fourier常数+9072、原边际+72与Gauss126=+126。§44从真单位d余边界得整有界核，完整四项对偶平滑恢复同一CS母；原各阶矩保两椭圆乘积及有限补项，奇补零、偶补不可删。
+§§27–38的全七线、同处杯、真D4双CM及逐水平BF行列式保此前H。§39真两普通位消E′单位主元，系数在(X,Y²)^(s−1)、f主导在(X,Y²)^s，坏W阶≥8；不可删二阶秩一补偿。§40完整圆分CM主猜想给倍率/大对数节点单位。§41真三变量W=0保H²全部Smith因子，pr_E z=u·Z_Robert且u(0)≠0，识别整个原两变量平面。§42保F完整驯导子、单位和两分歧Gauss，CS有界测度等同原Rankin切片，坏高阶移到同一母。独立原O/T²和完整混合二阶非零未付。新[双二次余循环卷](results/R1077-e63-biquadratic-cocycles-and-integral-anti-moments.md)§43核真迹格g(36bO_F)=252O²、全Fourier常数+9072、原边际+72与Gauss126=+126。§44从真单位d余边界得整有界核，完整四项对偶平滑恢复同一CS母；原各阶矩保两椭圆乘积及有限补项，奇补零、偶补不可删。§45真经典权保两Gauss及有限相位，以固定深角色识别仅依H的解析单位，得到同一三变量母；单列pᵐ薄格精确hᵐ/(1−h)原单边值，仍未付低矩非零。
 
 
 ## 原 S 的独立直接门
 
-R295至§53。[完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。旧§§41–49的原Cartier²、完整Hecke、指定角和负一特化比较逐字保此前H及原卷；四系数精度单位门不比旧s_(p+1)弱。新[负射线卷](results/R295-original-s-negative-rays-and-integral-sphere-readers.md)：§50以高权Kato保原角/CM格/系数Frob实现T_{−p^(2r)}，真实CST周期比v(P17/P1)=2r·ord₀J+c_p。统一整参数/框给完整径向迹；权零极限是权二尖点形式，不能装成有理函数对数。§51 BFH全局扭仅见证同一signed整基的局部指数非零，得初值非零同角的全部r参考非零。§52变权和Ξc一起移，原秩零伴随给不除零两平方式；全范数整权差在同一双盘给21个精度六系数，坏J′零迫v≥2(3+vp(c))。固定Kronecker高度给密度一素的多角低权单位，尚未排这些高整除或付2r+O(1)上界。§53全循环核范数先保[p]回程微分再按真cusp常数归一，得Br≡Br−1(u^Q) modp^(2r−1)。真Witt Wr整且vλr=−(Qʳ−1)/(Q−1)，实际F在邻点等pʳλr^c h；低权参考单位时所有r精确单位刻度。原坏迫同一二盘v≥2(1+2r+vp(c))，未给目标上界；须从原三/四位继续，不能重复已自动消的首两位。
-
-
-[R295](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md) 原固定 S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)、X=x³、s6=1。真正普通Katz平方及AH usual全Selmer给 2+corankSha≤2ordG；原J′_S(0)≠0即足够（有理非零，无需单位）。R300全p-core保真实S，不能换输入。
-§§8–9原principal B_r、全有限平坦X及全部共轭成本保此前H；仍不排原指定J′零。
+R295至§53，[完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。原固定S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)、X=x³、s6=1；普通Katz平方及AH通常全Selmer给2+corankSha≤2ordG，原J′_S(0)的有理非零即可，无需单位；R300全p-core保该S。§§8–49原主部、有限平坦X、全部共轭成本、完整Hecke/Cartier²及指定角保此前H，不能换输入。
+新[负射线卷](results/R295-original-s-negative-rays-and-integral-sphere-readers.md)§50付原负权Kato、CM格/系数Frob和真实CST周期比v(P17/P1)=2r·ord₀J+c_p；统一整框是原径向迹，权零极限是权二尖点形式。§51 BFH只见证同一signed整基，付非零初始角的所有r参考非零。§52同时变权与Ξc，保秩零伴随和不除零两平方；两物理盘21个精度六系数给坏条件v≥2(3+vp(c))。固定Kronecker高度付密度一p的多角低权单位。§53全循环核范数保全部[p]回程、真cusp常数；Br≡Br−1(u^Q) modp^(2r−1)，Witt Wr整，vλr=−(Qʳ−1)/(Q−1)。实际邻点F=pʳλr^c h，低权参考单位付所有r刻度；原坏迫同一二盘v≥2(1+2r+vp(c))。仍需原三/四位独立非零或2r+O(1)上界，已自动消的首两位不重做。
 
 ## 固定 E±89 的两条真实源
 
@@ -51,4 +48,4 @@ R1073固定N/N′/N5非零已付，坏Sha⇒完整数零未付；Q非群态。R1
 [v21](notes/2026-11-29-original-krylov-boundary-v21.md)：新software真实PASS source5ec9fefe/run46219042982/job141209475488，原边界/双图/四拒绝已根核；同99旧源和全部厚门生产source239084a318b5e5a91ddb65ead231a5291b0f8acd/run46220094927/job141212618922，03:22:53启动，09:13:32 timeout21000s/124。全306 B行、B→H反包含和原Y/X行已返回；原域boundary仅96/306，未过终门，非OOM；不得报生产PASS。
 [八项形式检查](notes/2026-11-29-original-transverse-hilbert-coefficient-check.md) run46206747647/job141171077530成功；仅核固定形式恒等，不证原M非零。
 
-[v22](notes/2026-11-29-original-krylov-native-v22.md)保旧45源/所有原数学门，仅把全boundary与rB/rC换为精确FLINT；48源新软件已实现未运行，manual workflow，09:58实际至少22个作业运行，故未启动。v21全日志UTF-8哈希入该笔记。只在新软件PASS后接生产。
+[v22](notes/2026-11-29-original-krylov-native-v22.md)保旧45源/所有原数学门，仅把全boundary与rB/rC换为精确FLINT；48源新软件已实现未运行，manual workflow；10:20实核18个运行作业、无排队，令牌core额度耗尽至10:36:17，尚未启动。v21全日志UTF-8哈希入该笔记。只在新软件PASS后接生产。
