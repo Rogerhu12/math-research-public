@@ -246,3 +246,5 @@
 - **原全部循环商的p局部末层及准确共同除法深度（已证明）**：[R1404](results/R1404-original-all-cyclic-Fermat-quotients-exact-common-local-p-depth.md)：原同指标c1的全部p−2个正属循环商、所有w|p：同一s=v_p(log_E([p+1]Q))−1下，D=[P−B]可除p^(s−1)再过末p−2箭头；全商全位的共同最大p幂恰p^(s−1)。真t−1光滑图、特殊有理纤维及好整微分每次π差分给临界严格深球，wild唯一下降；原双曲位给反向。全体当地p可除恰原第三位消失，不推全局。
 
 - **原全部循环商的两端精确Selmer及最后全局提升（已证明）**：[R1405](results/R1405-original-cusp-isogenies-exact-Selmer-groups-and-last-global-lift.md)：全部正属循环商的两外端：φ:J→J/⟨S⟩有Selφ=Hom(ClH,Fp)=0，dual ψ有Selψ=O_H×/p≅Fp²，实际B−O1/O0−O1的Miller类给整基，两个Sha核均零。MU.3的完整有限对数余式给p位ψ全单位/φ全未歧，非p好模型亦精确；已过末p−2全局箭头即真p可除。全部原D在同一未歧p次当地域可p^s除；中间层仍开。
+
+- **全部非零标量的原循环商两端Selmer、非挠点及秩（已证明）**：[R1406](results/R1406-original-all-nonzero-scalars-exact-cusp-Selmer-and-cyclic-ranks.md)：四固定域同指标全部c≠0（c0已由R1378排）：原α^cU^p+β^cV^p的每个正属商，Selφ=0、Selψ全单位，P_C−O1及O0−O1给cα、c(α+(b/a)β)整基。满圆分惯性与非零尖Miller排高p挠，P_C−O1真非挠；不同商push/pull正交，完整Jac在H秩≥p−2，在Hζp秩≥(p−1)(p−2)。未假c1基点或中间Selmer界；变化Jac无一致反向秩界。

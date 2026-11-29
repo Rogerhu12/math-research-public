@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：b4ff6948be5a97591ec4e703cf0372f5cdba6ee1**（2026-11-29 17:46:44 UTC；终端再不可用，远端compare核两README无变化；最后已核真实pull为7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，17:30:15Z）。每次pull检查diff，至少每小时；恢复终端立即真实pull。
+**公开两README已读提交：b3ccf1ce35edc1b24df1ed1440098b9609f5886c**（2026-11-29 17:51:02 UTC；终端再不可用，远端compare核两README无变化；最后已核真实pull为7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，17:30:15Z）。每次pull检查diff，至少每小时；恢复终端立即真实pull。
 
 CLI目录serre-live-20261129d为depth1/partial、非cone极小检出，旧证按需取。17时恢复后旧clone pull/变基遇共享盘满；4a0唯一本地提交已保完整patch、正文核同远端，仅重建自身干净clone。17:30真实pull成功、两README不变且整课题同origin/main。17:42再次断连，R1405本地publisher回执未知、远端无该文件提交；依根规8小文本API，恢复须先核该本地副本再pull。完整过程见log。root独占main；本地只文本/git/metadata，数学只公开Actions；新代理gpt-6.2-astra/ultra，禁force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-full-cyclic-Selmer.md)、[最新open前态](open-archive-2026-11-29-before-full-cyclic-Selmer.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-all-scalar-cyclic-ranks.md)、[最新open前态](open-archive-2026-11-29-before-full-cyclic-Selmer.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -22,7 +22,7 @@ R1378/79：四固定M_d同指标c0整支由真切线全单位+David高度矛盾�
 
 R1381/83/84/86/87原c1独立点、深同源层、末未歧除点及最深全球Y见原文/[逐字前态](handoff-archive-2026-11-29-before-rational-Heisenberg.md)；保任意Wieferich、ordinary/S类群差、CM逆型及相位。R1387在F♯=F(ζp²)给真未歧三除点商dim≥3max(0,p−m−5)≫_H(loglogp)^(1/5)，含m1；无相反变化类群界，不排c1。
 
-R1388–1391在固定L以两混合3型Frey降层、Varma/Blasius QC2实现有限非CM椭圆目标，再锁全L负二中心μ^σμ=−2、惰性a_w=2Q−2b²和Q<p²/8整迹提升。定向二挠、有限S扭、T_*平方类和全部量词见四原文及[逐字前态](handoff-archive-2026-11-29-before-rational-Heisenberg.md)；r1真实目标仍存，无大指标排除。
+R1388–1391固定L两混合3型Frey给有限非CM椭圆目标与全L负二中心μ^σμ=−2，惰性a_w=2Q−2b²且Q<p²/8整迹提升。全部定向二挠、有限S扭、T_*及Res端代数见原文/逐字前态；r1真实目标仍存。
 
 R1393原q=(11,11,23,47)的普通同迹唯一j，真模3/模p迹后迫nG=±G；G原确切阶(12,12,24,48)。同指标r=p、p≡5mod6的四域p≡5mod12支全排，d67/163更须p≡−1mod24/48；r≠p只限制r。原手算/有限惯性排除见原文及逐字前态，fine模6负号保留。
 
@@ -30,11 +30,13 @@ R1396/1400原c1同B_m、m=(p+1)/3：除完全splitH且q1modp外质量O(p)，本�
 
 R1400的零向量O(p)与三个属零商均已付；完整量词和H下降、非零RR截面统一沿原文，未当所有原素数固定同一斜率。
 
-R1402：原有理三尖基点锁定真实Heis纤维e_P∈H¹(Q,ε_dω²)，含s_B的IA剪切；原T上第二提升与全部p−2个正属循环商第二提升同零。非零则小域J=Kζp有普通类群ε_dω²商且p位全split；固定K₂消其Kummer对偶类群后只剩一条全单位线，Stickelberger及精确同余迫p|B_(p−2,ε_d)。Bernoulli为unit即全过第二箭头，逆命题/更高层未付。
+R1402原Q三尖Heis类e_P∈H¹(Q,ε_dω²)保实际s_B的IA。原T及全部正属商的第二提升同零；非零给Kζp普通ε_dω²类群商，p位全split，Kummer只在一条全单位线，迫p|B_(p−2,ε_d)。unit时全过第二步，逆命题/高层未付，全部下降与尺度见原文。
 
-R1404原同指标c1的全部p−2个正属循环商、所有w|p：同一s=v_p(log_E([p+1]Q))−1下，D=[P−B]可除p^(s−1)再过末p−2箭头；全商全位的共同最大p幂恰p^(s−1)。真t−1光滑图、特殊有理纤维及好整微分每次π差分给临界严格深球，wild唯一下降；原双曲位给反向。全体当地p可除恰原第三位消失，不推全局。
+R1404原c1全p−2商/全w|p，以s=v_p(log_E([p+1]Q))−1共同可除p^(s−1)再过末p−2箭头，最大共同整p幂恰s−1。所有真实光滑图、整格、临界严格深球/wild下降与反向双曲位在原文；全体当地p可除恰原第三位消失，不推全局。
 
-R1405全部正属循环商的两外端：φ:J→J/⟨S⟩有Selφ=Hom(ClH,Fp)=0，dual ψ有Selψ=O_H×/p≅Fp²，实际B−O1/O0−O1的Miller类给整基，两个Sha核均零。MU.3的完整有限对数余式给p位ψ全单位/φ全未歧，非p好模型亦精确；已过末p−2全局箭头即真p可除。全部原D在同一未歧p次当地域可p^s除；中间层仍开。
+R1405全正属商两端Selφ=0、Selψ=O_H×/p=Fp²，两实际Miller点给基、两个Sha核零；已过末p−2全局箭头即p可除。p位完整有限log、非p好模型、全未歧像及同未歧p次域中的p^s除点沿原文；中间层仍开。
+
+R1406四固定域同指标全部c≠0（c0已由R1378排）：原α^cU^p+β^cV^p的每个正属商，Selφ=0、Selψ全单位，P_C−O1及O0−O1给cα、c(α+(b/a)β)整基。满圆分惯性与非零尖Miller排高p挠，P_C−O1真非挠；不同商push/pull正交，完整Jac在H秩≥p−2，在Hζp秩≥(p−1)(p−2)。未假c1基点或中间Selmer界；变化Jac无一致反向秩界。
 
 ## O1：原两jet及真实p进位
 
@@ -44,7 +46,7 @@ R1380/82的原三挠交叉、Norm_[2]Ψ、非对角盖和两带权迹完整沿�
 
 R1385原Ψ的A_p及真实六盖μ₆^(p−1)⋊A_p、所有惯性/下跳、两独立三挠拉回见原文/逐字前态；全p条E[3]只diag，完整原Cartier两行保留，群不可约不代指定读数非零。
 
-当前：R1405全商两端Selmer已核；R1406全c非挠/秩、R1407属2Raynaud、R1408/09原Bloch及Heis桥继续审。O1续d≤1；O2续原高层与完整Fermat点；global续原I/pI最低行。O0–O6仍OPEN。
+当前：R1406全c两端Selmer/非挠秩已成；R1407全theta长度/塔、R1408/09固定Bloch/Heis桥待核。O1续真正两点母核与K4，O2优先细模6p×[p]的Runge高度及评价非基点门，global续原I/pI最低行；O0–O6仍OPEN。
 
 R1392：原a/b的光滑(2,2)式J和两条p导链给全平移张量秩2p−2−6d；同一apolar算子f↦𝒟_J(Jf)核维恰2+6d。三项矩阵、原常数及全部边界沿原文/本次逐字前态；e/K₄同零恰核维≥14，仍须≤8。
 

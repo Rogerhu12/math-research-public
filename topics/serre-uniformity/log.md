@@ -137,3 +137,11 @@
 - 尖O0的真局参am+pn1、tame符号首单位和两实际Miller类α、α+(b/a)β全核；S3三循环迫固定两单位独立，有限指数除外后整基实现Selψ，两个Sha核零。最后实际A→J与φ复合[p]，R1404当地Y经过同一未歧p次域可除，未跳中间层。全文纸面，无数学程序。
 - R1404已推1e7d1d69e699bfe157f73f2462caf215a7e2cdae，父/README核ce4ad42abcd10362366c6ec6527f9ce413362707。17时终端恢复；旧clone pull取得a835dc61后因共享盘满失败，4a0唯一本地提交完整22KBpatch已保、正文同远端且R1388在main，只删自身干净clone重建20MB极小partial。17:30:15核新clone真实pull至7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf、两README blob不变，全课题对origin/main无差；H/open前态逐字保全后缩入口。
 - 本push规则：2026-11-29 17:46:44 UTC读取main b4ff6948be5a97591ec4e703cf0372f5cdba6ee1，与已发布R1404无本课题/两README差异。17:42终端再不可用，R1405本地publisher断连且远端该文件提交列表空，当前根规8小文本API，expected_sha租约/force=false；拒绝即核新头重建。最后已核真实pull仍17:30:15Z的7a8ab48；恢复先保全/核本地副本，主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1406 全部非零标量的真有理非挠点
+
+- root全文纸核01cc7261fa7473f95b63967a919111a413b5ec61，global独立FULL PASS；root回读R1366原TU.5的反向λ标记。c0换jp时u/v乘α^−j/β^−j，原x和P保持；全部p−2非尖线真在H下降，没有c≠1的假B点。
+- R1405的全p位有限log证明仅将C0换为cC0，原孤立jp槽不变；所有闭点范数和非p好模型量词照付。原尖局参/tame单位给两实际类cα、c(α+(b/a)β)，c²b/a非零与固定单位饱和指数使Selψ全实现，两个外层Sha核零。
+- 真圆分DVR滤过的后级ω^−j在当地惯性无不变量，故J(H)[p]=尖线，有理p主挠循环；尖差非零Miller更排p²阶。原P读数独立而非挠；不同商交叉push/pull经P1为零，同商为[p]。每个非零圆分元皆同源，给H与Hζp两准确下界，不把ψφ误当[p]或变Jac秩增长当矛盾。全文无数学程序。
+- R1405已推63555e9a6ea1e6e0953ed113169f03761e43f12c，父/两README核b4ff6948be5a97591ec4e703cf0372f5cdba6ee1（17:46:44Z）；首租约UNKNOWN即核新头只有他课题变化再推成功。17:42断连后的CLI发布回执仍未知，恢复先保全并核同R1405副本；最后已核真实pull为17:30:15Z的7a8ab48。H前态逐字归档后缩入口，未撤任何一般域/指数/标量门。
+- 本push规则：2026-11-29 17:51:02 UTC读取main b3ccf1ce35edc1b24df1ed1440098b9609f5886c，与前次已核版无本课题/两README差异；根规8小文本API，force=false且expected_sha租约，冲突立即读新头重建；主目标OPEN。
