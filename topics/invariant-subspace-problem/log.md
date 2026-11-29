@@ -214,3 +214,9 @@
 - 15:57本地首轮请求在CreateProcess前被拒、无数学进程；此后临时盘又丢，持久重克隆写git配置失败。未重复数学，首次AD0仍同df6a690/source0dc77d35/input02255588/driveraa02b1f。
 - 按根规2/13新建题外workflow .github/workflows/invariant-subspace-8542-ad-zero-onecurve-first.yml 与一次push请求：固定四源/120秒/1GiB/外135秒；run_attempt>1不执行；实际partial pull后读两README，输出只临时日志/回执，不传证书。
 - 继续首轮真实返回、AB0双列一般余图与两等对X=Y；普通ISP未完成。
+
+2026-11-30 00:12 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 已证整个三邻m≠0的AD缺边轨道空：新四来源唯一真实Actions 46281943508/job141405882337，0.114222123秒/0/RSS36416KiB，g=(z−2)(z+1)^4，普通U^5原回乘成；活动Euler明确为原Q_node−C_w，零点三次贡献保。
+- 源0dc77d35/input02255588/pindf6a690；stdout3777B SHA53d8a44b6b6a3e8390c26fb2628bc2749f3d24f0c961f2b6c6eacafb2560b1e8，stderr0。只保源/输入/run/SHA/小回执，不存可重算乘子。
+- 新v0八值/16原源首轮登记，source02d05f19/inputb6aa7447，固定120秒/1GiB/外135；按根规2/13新增题外workflow .github/workflows/invariant-subspace-8542-v-zero-eight-original-first.yml，为稳定执行已登记首次输入，run_attempt>1不执行。
+- 16:05私库实际pull/QUEUE核验相符，根规未变；续AB0一般整图、四邻余图及v0首次真返回，普通ISP未完成。

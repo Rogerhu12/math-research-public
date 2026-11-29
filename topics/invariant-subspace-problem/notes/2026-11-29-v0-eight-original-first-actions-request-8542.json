@@ -1,0 +1,27 @@
+{
+  "kind": "one-first-new-whole-v-zero-original-sixteen-source-request",
+  "session": "Astra-ISP-8542378f-20261127",
+  "invocation": "ISP-8542-20261129-v0-eight-original-3670-first",
+  "sourceCommitPolicy": "immutable event github.sha; exact registered source/input hashes verified before invocation",
+  "sourceSha256": "02d05f193d74a074295ed65a11c145ab6d5318993ba6191d11c910e74a201c86",
+  "inputSha256": "b6aa7447283965520957c4fe55709998019b6562327da64be8f7e1ddd405695e",
+  "sourceBytes": 23197,
+  "inputBytes": 12756,
+  "driverSha256": "aa02b1f370f875000d4c47e005ac4925e7f742ecc5d989fce3bc5b35391360e9",
+  "innerWallSeconds": 120,
+  "addressSpaceBytes": 1073741824,
+  "outerWallSeconds": 135,
+  "sourceOrder": [
+    "E1",
+    "EB",
+    "EC",
+    "F1",
+    "PB",
+    "NB",
+    "PC-k^3P0",
+    "NC-lambda*k^2P0"
+  ],
+  "priorMathematicalExecutions": 0,
+  "noRetryOrBudgetIncrease": true,
+  "rawOutputs": "temporary only; bounded metadata logs, no repository or Release certificate"
+}

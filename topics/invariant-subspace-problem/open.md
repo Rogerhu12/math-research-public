@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-AB0-general-3665-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-AD0-whole-3670-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴，degree2闭；两等对R0全闭仅余X=Y/Runit，αβZ零纤维保；两半权3635全节点保。新[AB0一般四mean及等边面排除](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-AB-zero-general-mean-equal-edge-exclusion-and-two-column-source.md)给三条完整mean误差、原D一/二次普通单位排整个t1，付t−1及dA−2F/dB−2F；W=kV+ellS保一般c第二项及k/ell零面。AD0单曲线3655的固定四原源改Actions唯一首轮（本地CreateProcess被拒而0执行），仍待实际返回；AB0/K4/全物理未闭。
+1. rankH4余211/1⁴，degree2闭。新[整个三邻AD缺边轨道排空](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-AD-zero-entire-original-four-source-unit-exclusion.md)：唯一run46281943508/job141405882337，原四源分子5/22/23/20，g=(z−2)(z+1)^4，全部分母旧单位且字面U^5普通原返回成；包含整参数厚度。三邻只余AB0（整mean、t−1、双漂移/双列已付）及完整K4。四邻两等对R0闭仅余X=Y/Runit，αβZ零面保；两半权3635全节点及全部物理条件继续。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/全部冻尾保档；a=h0/tunit的r/J/Θ/L/U/T0/u与N1乘积单位保。新[整v0两真NV头及完整八值模型](results/R150-appendix-unit211-h-zero-a-zero-entire-v-zero-two-original-NV-head-units-and-complete-one-parameter-model.md)：两个头k+1−2λ、bk−1各自整零面由原三矩/NV返−421和1830934；同一点t*=−V0/V1及全部E1/EB/EC/N1/四NP普通双向运输，PB形式1/k首项3/16证明规范Gram核心有限支持。未称v0空/物理长度；新QQ[k]全八源仍0执行，完整真实系数继续。
+W旧闭支及全部冻尾保；a=h0/tunit真u/T0等单位、3650整v0两NV头单位及八值同点恢复保。新QQ[k]全八值/12原标签/三矩与v共16源首次源码已登记并请求唯一Actions，固定输入顺序与1或S^deg(g)目标；纯k分母只剥14已付权原子。尚未把运行请求写成整v0排空，全部未返回原条件保留。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 

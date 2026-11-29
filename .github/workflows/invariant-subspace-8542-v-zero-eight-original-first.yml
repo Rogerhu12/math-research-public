@@ -1,0 +1,97 @@
+name: ISP 8542 unit211 v-zero complete eight-source original first return
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/invariant-subspace-problem/notes/2026-11-29-v0-eight-original-first-actions-request-8542.json'
+permissions:
+  contents: read
+concurrency:
+  group: isp-8542-v0-eight-original-first
+  cancel-in-progress: false
+jobs:
+  exact:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      ISP_PIN: ${{ github.sha }}
+      ISP_STEM: 2026-11-29-unit211-h-zero-a-zero-v-zero-complete-eight-QQk-original-sixteen-first-8542
+      ISP_INVOCATION: ISP-8542-20261129-v0-eight-original-3670-first
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      FLINT_NUM_THREADS: '1'
+    steps:
+      - name: Exact Python runtime
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.14'
+      - name: Install pinned arithmetic before mathematical budget
+        run: python -m pip install --no-cache-dir --quiet --target "$RUNNER_TEMP/isp-first-deps" python-flint==0.9.0
+      - name: Actual partial checkout pull and registered immutable first invocation
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/isp-v0-first"
+          cd "$RUNNER_TEMP/isp-v0-first"
+          git init -q
+          git remote add origin https://github.com/Rogerhu12/math-research-public.git
+          git config remote.origin.promisor true
+          git config remote.origin.partialclonefilter blob:none
+          git sparse-checkout init --no-cone
+          git sparse-checkout set --no-cone '/README.md' '/topics/invariant-subspace-problem/README.md'
+          timeout 120s git fetch --no-tags --filter=blob:none --depth=1 origin main
+          git checkout -b main FETCH_HEAD
+          git pull --rebase origin main
+          python - <<'PY'
+          import datetime,json,subprocess
+          expected={'README.md':'99c5ad8d06e939e6cfbbab1afdeffa5463f15f18','topics/invariant-subspace-problem/README.md':'5fbd905291dd044c88d35bd9c07ac0e586ff795a'}
+          actual={p:subprocess.check_output(['git','rev-parse','HEAD:'+p],text=True).strip() for p in expected}
+          head=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+          for p,sha in expected.items():
+              if actual[p]!=sha:
+                  subprocess.run(['git','diff',sha,actual[p]],check=True)
+                  raise SystemExit('README changed; report diff before any mathematical invocation')
+          print(json.dumps({'kind':'actual-actions-git-pull-rebase-rules-read','after':head,'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'rules':actual,'rulesUnchanged':True}),flush=True)
+          PY
+          timeout 120s git fetch --no-tags --filter=blob:none --depth=1 origin "$ISP_PIN"
+          git show "$ISP_PIN:topics/invariant-subspace-problem/notes/2026-11-29-registered-first-local-driver-8542.py" > "$RUNNER_TEMP/isp-registered-first-driver.py"
+          python -u "$RUNNER_TEMP/isp-registered-first-driver.py" "$PWD" "$ISP_PIN" "$ISP_STEM" 02d05f193d74a074295ed65a11c145ab6d5318993ba6191d11c910e74a201c86 b6aa7447283965520957c4fe55709998019b6562327da64be8f7e1ddd405695e "$ISP_INVOCATION" "$RUNNER_TEMP/isp-first-deps"
+      - name: Return bounded temporary text and execution receipt
+        if: always()
+        shell: bash
+        run: |
+          python - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          root=Path('/tmp/isp-8542-first-runs')/os.environ['ISP_INVOCATION']
+          print(json.dumps({'actionsRunId':os.environ['GITHUB_RUN_ID'],'actionsRunAttempt':os.environ['GITHUB_RUN_ATTEMPT'],'invocation':os.environ['ISP_INVOCATION']}),flush=True)
+          for name in ['execution.json','first.stdout','first.stderr']:
+              p=root/name
+              if not p.exists():
+                  print(json.dumps({'temporaryFile':name,'exists':False}),flush=True)
+                  continue
+              b=p.read_bytes()
+              print(json.dumps({'temporaryFile':name,'bytes':len(b),'sha256':hashlib.sha256(b).hexdigest()}),flush=True)
+              if name=='first.stdout':
+                  records=[]
+                  for line in b.decode('utf-8',errors='replace').splitlines():
+                      try: item=json.loads(line)
+                      except json.JSONDecodeError: continue
+                      if isinstance(item,dict):
+                          for key in ['allTwelveTags','allOrdinaryMultipliers','allTwelveMultipliers','specializedOriginals']:
+                              if key in item:
+                                  item[key+'Count']=len(item[key])
+                                  del item[key]
+                          records.append(item)
+                  compact=json.dumps(records,separators=(',',':'))
+                  if len(compact.encode())<=64000:
+                      print(compact,flush=True)
+                  else:
+                      print(json.dumps({'returnedRecordCount':len(records),'lastReturnedRecord':records[-1] if records else None}),flush=True)
+              elif len(b)<=65536:
+                  print(b.decode('utf-8',errors='replace'),flush=True)
+              else:
+                  print('Bounded text return exceeded; raw output remains temporary only.',flush=True)
+          PY
