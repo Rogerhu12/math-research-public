@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-会话Astra-exact-e6d12941-20261129；更新：2026-11-29 16:04:08 UTC。
+会话Astra-exact-e6d12941-20261129；更新：2026-11-29 16:04:59 UTC。
 **未达README完成标准，持续做真正闭合，不等用户回复。**
 
 ## 已读规则和完整历史
 
-公开main/两规则已读c3e87d1dbb254a3f1eba1f7fb3f97afd6fd4edb2；根blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、topic blob7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库main/根已读0a60e5998f11af6531fb0c3de51db04437bf19aa；blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE已a8c8fe7认领，15:03 UTC再核仍为本会话/2026-11-29进行中（queue blob e0ad9bdf16b2b7d9dbe74c45837563d4468a6da8）。
+公开main/两规则已读e3642bda4959cb29a0d762da7bd5145d398ea74c；根blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、topic blob7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库main/根已读e8c51029367517bf683b742fae3a96aac2c0fa21；blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE已a8c8fe7认领，15:03 UTC再核仍为本会话/2026-11-29进行中（queue blob e0ad9bdf16b2b7d9dbe74c45837563d4468a6da8）。
 每次pull且至少每小时核两根及topic，变则只读diff立刻遵守。executor自13:25 UTC unavailable，按根#8仅完整<100KB源文本API；恢复即partial clone/pull。子代理全显式gpt-6.2-astra/ultra。每条结论单推main，NFF立即新父重放，禁止force。只入源/参数/run/SHA，不入可再生科学输出。
 topic≤200000000B；H<10000B/open<30000B/MD<100000B。16:02逐子tree实核199682764B，余317236B；其后新增须计。缓存/磁盘经过见接手note。
 [压缩前完整H](https://github.com/Rogerhu12/math-research-public/blob/1f1eae78fe80e5c281313cad70909c788541b682/topics/visible-flex-exact-nearby/HANDOFF.md)、[完整open](https://github.com/Rogerhu12/math-research-public/blob/71bc360f0b2659968cca0b3a78c3d4273364b882/topics/visible-flex-exact-nearby/open.md)及其递归历史完整保球/域/单位/mean/ports/SHA、失败/lost/unknown及每个旧未付门。索引压缩不减义务；旧成功不重算、旧false不改，宽界不称算子奇异。open1–8原字保留，完整proof在results.md（R150前索引另在results-before-R150.md）。
@@ -27,7 +27,7 @@ WEIGHTEDDUAL新一次完整4650消费：KH<2.89、KL<97.24、Kmean<5.261，J≤9
 C129/ROOTGRAPH/WAISTCOER/SIGNEDWAIST/H65/MEANACT/FARHIGH/FARLOW/ROBIN64/POSWORLD完整mean/phase/源及第四Robin一次均保历史原scope；旧SC/CFC未伪填。
 NP739/NPFINITE/PHASEROT已整收。PLANARPHASE/COLLAR同真场全平腰/rotation接原body cut；FIXEDMETRIC一次κ̄已给真非恒定内annulus族。OPENSHAPE全部解析腰仅任意有限实际ports共值，**公共偏差未指定0，外body/caps未接**；全部数值与域保历史。
 HOLONOMYBRIDGE全腰至actual regular端，signed余≤1.01e−5||h||+4.9e−8|κ|，终端3.4e−25||hR||；近腰mean源pivot<−1.35，exact平腰+regular端迫一relaxed scalar0。其余函数/phase/world待。
-POSNEIGHBOUR真∞尾背景sup A¹≤2e−9/A³≤1e−7/端A³≤9e−10内，全positive三root图及admitted height逆，σ>1.6e−5/raw逆2.42e11；实际Newton入球未付。POSREGULARITY全真root u L²H1/2、v L²H1/6、内点全阶tame；ENDPOINTTAME补真R端n=2..20偶数阶及全sup H^{n−1/2}，n6控A³。保SCAP.3/H8193准入，未授实际入球。
+POSNEIGHBOUR真∞尾A1≤2e−9/A3≤1e−7/端A3≤9e−10，正全chart/准入height逆；POSREGULARITY+ENDPOINTTAME真root/全R端tame保。PCONT已证原残差按(1−t)缩放的真实无限维正侧局部族|t|<ε，固定全even根、odd/mean输出；统一Galerkin度/全cut8196阶使原SCAP3/H8193准入，不偷假设。PRIMITIVE严格g_b≠0故非恒定；ε未量化、t=1/负腰/全闭合未付。
 
 ## 正在进行的实际计算
 

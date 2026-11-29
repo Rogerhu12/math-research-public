@@ -175,3 +175,5 @@
 - [PRIMITIVEACTUAL：全4656 signed moment/两修正回执及严格非零正侧残差](notes/2026-11-29-R150-complete-positive-primitive-actual-reception.md)。cellbubble入记录状态球但剩余残差严格非零；两全segment桥超球。
 
 - [POSSECANT：实际正侧有限差分能量、原selected height与全UP唯一性](results/R150-nonlinear-true-positive-secant-energy-and-selected-height-uniqueness.md)。直接两真实物理角/mean比较，无平均图替代。
+
+- [POSCONTINUATION：原残差段的真实无限维正侧局部族与原cut准入](results/R150-nonlinear-actual-selected-positive-residual-continuation-and-true-cut-admission.md)。统一度/端tame/内点8196阶，g_b≠0故非恒定；未授t=1、负腰或closed family。
