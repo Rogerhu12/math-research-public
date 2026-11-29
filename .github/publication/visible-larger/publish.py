@@ -412,8 +412,8 @@ def completed_publication_log(repo,item,head,when):
                                result.stderr.decode(errors="replace")[-1200:])
         raw=result.stdout
         record.update(log_retrieved=True,whole_log_bytes=len(raw),whole_log_sha256=sha(raw),
-            excerpt_kind="last 6000 decoded UTF-8 characters",
-            actual_log_tail=raw.decode("utf8",errors="replace")[-6000:].replace(chr(27),"<ESC>"))
+            excerpt_kind="last 1000 decoded UTF-8 characters",
+            actual_log_tail=raw.decode("utf8",errors="replace")[-1000:].replace(chr(27),"<ESC>"))
     except Exception as error:
         record["diagnostic_failure"]={"step":step,"type":type(error).__name__,"message":str(error)}
     data=(json.dumps(record,ensure_ascii=False,separators=(",",":"))+"\n").encode()
@@ -426,7 +426,7 @@ def completed_publication_log(repo,item,head,when):
     return {dest:data}
 
 
-# These are the only five historical navigation copies eligible for this read-only scan.
+# Whole tracked-byte reference scan for 26 fixed historical HANDOFF snapshots; no replacement handler.
 nav_scan_cache = {}
 
 
