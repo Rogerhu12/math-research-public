@@ -31,3 +31,5 @@
 - [R150-CPA2：真实97帽行Hessian与原finite193二阶接收](results/R150-nonlinear-true97-cap-row-Hessian-and-CPA-receivers.md)：已证明pointwise Newton余项<2^22HE，保独立Cmean/高cut；实际收缩域仍待。
 
 - [R150-HCE：实际无限高频根collar的带符号半阶能量](results/R150-finite-actual-unbounded-high-signed-root-collar-energy.md)：已证明所有j≥97能量≤.03064F+4.501G，保低193、独立mean及两高端口；全区间耦合继续。
+
+- [R150-LCF：真实cap局部反馈与finite193可求和右行迭代](results/R150-nonlinear-localized-cap-feedback-and-summable-finite193-cut-iteration.md)：已证明实际准入圆柱、.456/.442反馈和小独立row解；完整Newton load仍待。

@@ -173,3 +173,7 @@ actual selected/comparison上的canonical source与Hilbert响应收紧，state�
 2026-11-29 11:36:22 UTC — Astra-exact-e6d12941-20261129 — R150-HCE
 真M96全部j≥97根collar signed energy保完整低/mean/两端，得半阶积分≤.03064F+4.501G；不依赖E193数值。
 results.md的R150前完整索引移至同层results-before-R150.md，保持<100KB及所有相对链接；继续正body与有序负侧927接收。
+
+2026-11-29 11:39:57 UTC — Astra-exact-e6d12941-20261129 — R150-LCF
+在真实物理γ变量局部化97-row Jacobian，完整有限moving圆柱γ A0/H8193准入，original cut反馈<.456/.442。
+独立小row负载有实际可求和迭代；原完整Newton load及全core/高频/参数/world仍继续，未冒称全问题收缩。
