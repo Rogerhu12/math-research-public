@@ -624,10 +624,46 @@ def audit_historical_handoff_logs(repo,item,head,when):
     return {HISTORICAL_HANDOFF_RECEIPT:data}
 
 
+
+HISTORICAL_HANDOFF_BINDING = TOPIC+"notes/2026-11-29-twentysix-historical-handoff-reference-binding.json"
+
+
+def capture_historical_handoff_audit(repo,item,head,when):
+    key="historical_handoff_reference_capture"
+    if key not in item:
+        return {}
+    if (set(item)!={"id","message",key,"files","edits"}
+            or item[key]!={"binding_path":HISTORICAL_HANDOFF_BINDING}
+            or file_at(repo,head,HISTORICAL_HANDOFF_BINDING) is not None
+            or len(item["files"])!=1
+            or item["files"][0]["path"]!=TOPIC+"notes/2026-11-29-publication43-actual-diagnostic.json"
+            or item["files"][0]["git_blob_sha"]!="aa63b7415379e70abf48d0cfcceea229af417ee0"
+            or item["files"][0]["expected_sha"]!="8b7826441390919f2b07347a50cb2ca522afb009"
+            or any(e["path"] not in (HANDOFF,TOPIC+"log.md") or e["op"] not in ("root_pull_ledger","replace","append") for e in item["edits"])):
+        raise ValueError("reference capture allows only its fixed diagnostic correction, H/log bookkeeping and one small binding")
+    prepared={"id":item["id"],"message":item["message"],
+              "historical_handoff_reference_audit":{"receipt_path":HISTORICAL_HANDOFF_RECEIPT}}
+    raw=audit_historical_handoff_logs(repo,prepared,head,when)[HISTORICAL_HANDOFF_RECEIPT]
+    result=json.loads(raw)
+    obj=api("git/blobs",post={"content":raw.decode("ascii"),"encoding":"utf-8"})
+    if obj.get("sha")!=gitsha(raw):
+        raise ValueError("temporary complete audit blob identity mismatch")
+    descriptor=dict(schema="twentysix-historical-handoff-reference-binding-v1",
+        full_audit=dict(path=HISTORICAL_HANDOFF_RECEIPT,bytes=len(raw),git_blob_sha=obj["sha"],sha256=sha(raw)),
+        head=head,tree=result["tree"],actual_pull_utc=when,
+        run=os.environ["GITHUB_RUN_ID"],attempt=os.environ["GITHUB_RUN_ATTEMPT"],
+        scope="Read-only full tracked audit held as one temporary complete Git blob for root review; all 26 original paths unchanged. A later separately reviewed navigation item must publish the full audit with its actual current-tree guard.")
+    data=(json.dumps(descriptor,separators=(",",":"))+"\n").encode("ascii")
+    if len(data)>=1200:
+        raise ValueError("bounded reference capture binding too large")
+    return {HISTORICAL_HANDOFF_BINDING:data}
+
+
 def install(repo,item,head,when):
     changes,formatted_names=install_formats(repo,item,head,when)
     changes.update(completed_publication_log(repo,item,head,when))
     changes.update(audit_historical_handoff_logs(repo,item,head,when))
+    changes.update(capture_historical_handoff_audit(repo,item,head,when))
     for f in item.get("files",[]):
         name=path_ok(f["path"])
         if name in changes:
@@ -726,6 +762,8 @@ def main():
             paths.add(path_ok(item["format_json"]["receipt_path"]))
         if "historical_handoff_reference_audit" in item:
             paths.add(path_ok(item["historical_handoff_reference_audit"]["receipt_path"]))
+        if "historical_handoff_reference_capture" in item:
+            paths.add(path_ok(item["historical_handoff_reference_capture"]["binding_path"]))
     with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
         repo=Path(tmp)/"main"
         call(tmp,"clone","--filter=blob:none","--single-branch","--branch","main","--depth=16",
