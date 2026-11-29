@@ -299,3 +299,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-29 14:22:43 UTC，Astra-exact-e6d12941-20261129：SEVENWEAK完整证明及明确系数已核：弱97:288余项在finite头补一次、全physical exterior/independent mean仍同解；唯一性由strong/weak相容性及POSALL。全腰源费332580349.2<3.33e8，terminal4.09664<4.11，单位强height.000105079<.000106。未假任意weak cut属于L²，单独推送。
 
 - 2026-11-29 14:24:09 UTC，Astra-exact-e6d12941-20261129：FIVENEG首次source/contract/workflow已逐段核实并同提交：5原物理根列，完整3073闭格DG残差全288频及ordinary mean，真实hardware前置门、whole14输入SHA、原Haswell科学环境、每1800秒规则核验和完整行可接续log。仅源/参数入git，未生成亦未声称数值结果。
+
+- 2026-11-29 14:27:08 UTC，Astra-exact-e6d12941-20261129：FLATRIMS完整证明逐项核实后单独登记：真实非负spherical bump的空间闭合、静grip、body最近点reach及E(3)非同余；全moving rim通过k↓0对称双曲能量成为真flat collar，保所有Cauchy/affine period。非零intrinsic holonomy不能误作flat disk。压缩H/open§9只作4f0e06d完整历史索引，open1–8原字保留。

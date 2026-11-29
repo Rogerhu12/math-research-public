@@ -156,28 +156,14 @@ ASQ28：真实C⁻¹ZB与T_F⁻¹按原序，927自然列只在输出取权；�
 
 ## 9. 2026-11-29 当前实际接续
 
-Astra-exact-e6d12941-20261129；QUEUE仍进行中。第1–8节逐字保留。[本次压缩前完整open](https://github.com/Rogerhu12/math-research-public/blob/70c2db9ccbe78dc696242436d2f764b3dd854299/topics/visible-flex-exact-nearby/open.md)保全部新旧球/域/means/ports/失败/unknown与递归历史；完整证明见results.md。旧成功不重算，旧false不改。
+Astra-exact-e6d12941-20261129；QUEUE进行中。第1–8节逐字保留。[压缩前完整open](https://github.com/Rogerhu12/math-research-public/blob/4f0e06dd777e62e3e0f6b8945562553cd0aa4c48/topics/visible-flex-exact-nearby/open.md)及递归历史保全部球/域/mean/ports/失败/unknown；完整证明见results.md与当前HANDOFF，旧成功不重算。
 
-POSALL已真正实解所有正角频率+独立mean+96 root-even/无限stable+全真实Robin与selected非mean height，旧low128/low8全部消去。MATRIX原4650全Gram及连续mean固定mask已接，Fraction46270365421/1全4650过，下界1/36864，原无权L²体逆<1.43e11。负侧waist/phase/单world及所有同态非线性接口仍须解。原SC/CFC缺的旧数值单元不伪填。
+POSALL实际全正j≥1/独立mean/真Robin/selected height已逆；Fraction46270365421/1全4650过。ROOTCHARTS给全v⊥L²↔−uH1/3真signed根图和真96响应下界3.6e−6。SEVENWEAK补全7弱端口到PW全腰，保独立height与原域。负腰全图不能由正根正性代替。
 
-NTRACE/NCOLLAR真实同腰负核已到全正root collar，但外body/caps未匹配；WAISTCOER精确Πv=−a iff腰u=0，均值一阶为零。NP739已全收，NPFINITE真有限支有唯一平均phase根|κ(t)|<5.32e−6、O′>.0295，但腰odd自由且ν随t变。ASQ25四目标完整却两负列误差仍宽；ASQ28修复原0/3后46269908633/1待实际。TC全7724格已成。新RULED/MIXEDRIMS及flat/cap方向继续真闭合。
+PLANARPHASE+PLANARCOLLAR已同真场准确平腰、全rotation并到原body cut，raw<1e−4、129误差<1.83e−9；FIXEDMETRIC已有同κ̄的非恒定精确内annulus族。共同外positive body/caps仍未匹配。ROOTGRAPH/WAISTCOER/SIGNEDWAIST的全部mean、quarter period、ν及源条件保留。
 
-原CℱB/PH⁻¹次序、全部negative/ν/height/phase/normalizer/第四Robin/腰、qν−Z≤.005、H1/fullmean/residual0、全C0/γA0/H8193、tame/可求和迭代、B/C/Cmean/period/holonomy/单world/双regular caps及最终固定metric全部义务继续，达到README真闭嵌入族才结束。
+TC已全7724；TC96BLOCK只排除两旧各向同性预算，不称true奇异。ASQ25四目标实收但误差宽；ASQ28修复后46269908633/1待实际；FIVENEG46272639401/1初算五新物理根列及全腰无限误差，未收前不授minor。RULED/MIXEDRIMS/flat与regular cap方向继续真正两口共缝。
 
-**R150-PHASEROT已证明**：[完整证明](results/R150-nonlinear-genuine-full-target-rotation-and-smooth-phase-conjugacy.md)。同固定外核的真负解可实选|κ|<7e−6，使全两ray物理return的旋转数恰Ω15，且存在光滑degree-one真共轭；331真实平移的全点误差<5.9e−8被两端均值符号6.15e−8夹住，Yoccoz原定理p335已核。未授g′定量/旧strip、κ(t)连续或同fixedmetric/平腰/外帽联合。
+主联合仍保原CℱB/PH⁻¹次序、negative/ν/height/phase/normalizer/第四Robin/腰、qν−Z≤.005、H1/fullmean/residual0、γA0/H8193、tame/可求和迭代；全部B/C/Cmean/period/holonomy/单world/两regular caps和最终共同metric及闭嵌入全geometry必须同解完成。有限输出相同的公共偏差尚未知，不能置零。
 
-TC96BLOCK排除两原SC各向同性norm证书（任意B/正对角权均ρ≥1），不是实际算子奇异；改走真正signed根/腰响应，旧大误差不删。
-
-SIGNEDWAIST已付全signed根→腰mean及所有源/ν/跳/两mean，原Qb转真row误差显式；其余真实腰形状与整体负逆仍待。
-
-ROOTCHARTS给真正全positive Dirichlet/Neumann根图及真实96 signed square；允许以整角函数接负核。root mean须同解读取，负腰匹配不能由正根正性替代。
-
-PLANARPHASE：同真负场平腰/fullrotation已联合（|κ|<8.5e−6）；root输出仍需同正body/caps精确匹配。
-
-PLANARCOLLAR：上述同场已到原body cut，全raw<1e−4，129同输入响应差<1.83e−9；body/外帽匹配仍待。
-
-FIXEDMETRIC：同一κ̄上的非恒定精确内annulus族已到body cut；闭面、静H与可见振幅仍须外端同解匹配。
-
-SEVENWEAK：原7弱正输入已完整实解到PW两primitive/两mean；独立height保留，一般弱selected cut与signed腰逆未授。
-
-FIVENEG：原根u1/v1/u2/v2/mean的完整负Cauchy五列首次运行；待实际全收，minor只属原五列，不等于positive-selected腰逆。
+FLATRIMS：两完整moving rims已到真flat collars、空间period闭合；intrinsic holonomy非零，仍两口待填，新领圈reach未付。

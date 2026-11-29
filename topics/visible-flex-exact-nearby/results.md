@@ -117,3 +117,5 @@
 - [R150-SEVENWEAK：原七弱正侧端口的完整解与全物理腰估计](results/R150-finite-actual-seven-weak-positive-ports-and-complete-physical-waist.md) — 真高弱particular加完整强有限余项，ordinary体费<3.33e8、terminal费4.11B∂、强height费<.000106；所有独立mean/jump和域限制保留。
 
 - [FIVENEG首次计算的完整固定输入与范围](notes/2026-11-29-R150-finite-five-physical-negative-root-columns.md) — 3073完整负格、全193×5有符号腰输出与无限误差，保独立mean；无实际结果前不授数值结论。
+
+- [R150-FLATRIMS：两整条移动边界到真实平坦领圈](results/R150-supplement-whole-moving-rims-to-actual-flat-collars.md) — 显式body有D≤2√2+2e−9、held>.1795、reach≥.10；完整空间period及同metric平坦领圈已成，终端两口与新reach仍待。
