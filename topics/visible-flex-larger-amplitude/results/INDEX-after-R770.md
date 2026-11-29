@@ -550,3 +550,7 @@
 ## R861：真实rim两度量系数与反馈方向
 
 [完整证明](R861-two-true-rim-metric-coefficients-and-a-phase-changing-bend-obstruction.md)：R855固定首弧在同材料ψ0(.71)的真实l²混合Gram系数随相变号，任意正密度不能精确同g；条件M3下的有限容差下界不冒无条件1e−6排除。全角行另迫两项独立rim约束，实际首弯Z=C(ψ)E同时支付该混合l²/角l³系数，κ过零也成立；新四完整袖正推进，旧85/86原正容差全预算不改。
+
+## R862：真负K端口与全部刚性凸分量
+
+[完整证明](R862-two-concave-port-cap-bends-and-both-entire-rigid-elliptic-components.md)：原R846初g上两侧大帽弯完整返回支撑限于真负K口，整个正K分量及开collar真实共同刚体，全上.025<x≤.10两非平台卷和中带精确；已造并集正常球.1821/握>1.30/全像support增量>1.235。所有原长径向桥/真二jet/g_uu=1/κ<1/.1821成立，剩二维两Gram及全面reach。真实4套SE3 ODE/六控制源同刊，数值b=2^-16不可借小量存在界。

@@ -101,20 +101,15 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 
 ## 7. 当前完整域方向与真实后缀
 
-§1–6保留。[本次整理前完整open](https://github.com/Rogerhu12/math-research-public/blob/ccd380a3cf96607dec243c320981e9be6bd039ca/topics/visible-flex-larger-amplitude/open.md)、[完整续索引](results/INDEX-after-R770.md)及[HANDOFF](HANDOFF.md)保全部旧证明、源参/预算/责任/实际双README读取；只继续未付项。
+§1–6保留。[本次整理前完整open](https://github.com/Rogerhu12/math-research-public/blob/3bd298cb4abfeb025466107abdb0fcc101493429/topics/visible-flex-larger-amplitude/open.md)、[完整续索引](results/INDEX-after-R770.md)及[HANDOFF](HANDOFF.md)保全部旧证明、源参/预算/责任/实际双README读取；只继续未付项。
 
 - **闭双核的真实同g。** R834原环带、R840/843横度量和闭体宏观/握/四rim全E3、R844两行换算、R847正宽局部三Gram保。R848只排L≤.929共享开buffer精确类、不排1e−6，82释放全lip缓冲，原77/80/82完整后缀继续。
 - **全局端矩。** R849整最终像包络含真P/原归一；R851任意角/时间词正密度根与同l成立，但任意词不借小yaw厚度。R854 H=.47/L=.82付两整核心并集reach>.1432、全交lip及远域对，近角全II/其余异ψ欠。83/84各原预算不改。
 - **全预约R855。** H=.47/L=.90/r=.17，任意正权在三真弧完整r|Ts|不缩，真横κ≤1/.17；整D<4.73/held>.9587/握≥1、双核心/交lip原界保。85真实求两余Gram/全II/所有正常对。R858四真非零宽窗4×4矩/平滑正β直接付全端与长度、scaled cond∞<6.05/余量>.0033；连续矩和真实有限混合/全梯形误差分开，δ可选覆盖和固定δ有别。86独立原完整预算续。
 - **全reach充分式R857。** 真经线流degree1、偏移单调使全主曲率<1/.1422与每点每真实偏移n·X>0推出全部嵌入/reach≥.1422。Λ1200两整核自动；两lip连续全II和同一空间流场符号未付，不能按材料另选权或把九偏移样本当全界。
 - **真四肩及帽。** R829–833部分角，R838真端长、R842高κ四肩端帧/二jet及积分勘正保。R845原g*全0.. .9四肩/帽走廊带界场正常球.1821/握1.28/held>1.26/整D<6.067；R846新g平台真压缩、R850两整帽和全平唇，余四曲肩/两非平台中央及全对欠。81原33输入四族60/60全13图册/24帽CK与端头继续，局部闭帽不代整Gram/period。
-- **真实帽数据换向。** R852软层W≳A^.75不排强C²时间，末相.1821曲率通量必要条件保。R853上全fan/两帽原g/厚.201/宏观成立，而真下rim>2.91对材长<1.137排该输入1e−6闭延拓。[R856](results/R856-a-common-large-cap-translation-with-feasible-true-rims-and-the-nonplanar-upper-fan.md)两帽共同大S弯与六实际控制付完整两端SE3，已构造并集全正常球.1821/握>1.30/held>1.31及真rim长度可行。Guide未付两项Gram；接全物理长/真二jetmeridian和二维剩余。
+- **真实帽数据换向。** R852软层W≳A^.75不排强C²时间，末相.1821曲率通量必要条件保。R853上全fan/两帽原g/厚.201/宏观成立，而真下rim>2.91对材长<1.137排该输入1e−6闭延拓。[R856](results/R856-a-common-large-cap-translation-with-feasible-true-rims-and-the-nonplanar-upper-fan.md)两帽共同大S弯与六实际控制付完整两端SE3，已构造并集全正常球.1821/握>1.30/held>1.31及真rim长度可行。R859全真meridian同原l/g_uu=1/真二jet/径向κ<1/.1821；R860实际正K与返回帽二jet符号冲突排此精确闭延拓、不排1e−6。新R862把两弯全支撑移到真负K口，整个正K分量及开collar真实刚体，全上.025<x≤.10非平台两卷精确；已造并集正常球.1821/握>1.30/held>1.235及原长径向桥成立，剩两Gram/全II正常对。实际b=2^-16需实付控制残差。
 - **其他完整原方向。** 78真g*四族60/60、73旧异常与新四族60/60、68/70强方程、59/62原18stage18transfer及三末、63/64后缀续。R814/816/821/824/826/827/828厚核二型rim/世界场，R839trace/det和R841全谱/端恢复保。79全18失败/147组三端差、均值IVP无界、三冻结空/0相0网，换可行输入。71/74/75/76真实末失败、52/53缺末、54科学全0而外job取消等按完整历史，不混输入或补坐标。
-
-[R859](results/R859-all-true-two-cap-meridians-at-fixed-material-length-and-finite-spatial-curvature.md)：R856原真帽/原g上，所有上下meridian以同原材料长度恢复全三向端位和完整二jet，g_ww恒1，真实径向曲率<1/.1821；保全上非平台fan/全部刚端，完整角向C²且全相强C²连续。另两Gram和整面II/法球仍未付。
-
-[R860](results/R860-the-returning-cap-bend-has-the-forbidden-sign-on-the-elliptic-roll.md)：R856回弯实际落在原正K左端卷，整凸连通分量接真实刚性端头，故精确同g二型负定；真实负帽在ℓ=2.26的b_ss=−h′x_s²>0，与C²真边界连续矛盾。排R856/R859此数据的精确二维填充，不排1e−6；已付子集/单径向结论保。新输入须移动真实弯区或改原数据，旧81不同数据继续。
-
-[R861](results/R861-two-true-rim-metric-coefficients-and-a-phase-changing-bend-obstruction.md)：R855固定首弧在同材料ψ0(.71)的真实l²混合Gram系数随相变号，任意正密度不能精确同g；条件M3下的有限容差下界不冒无条件1e−6排除。全角行另迫两项独立rim约束，实际首弯Z=C(ψ)E同时支付该混合l²/角l³系数，κ过零也成立；新四完整袖正推进，旧85/86原正容差全预算不改。
+R861固定首弧同一真材料点混合l²系数随相变号排精确同g、不排1e−6；实际Z=C E付混合与角向两个独立rim系数，新完整袖及中央余项继续，85/86原预算不改。
 
 全部几何比例、一个固定g、全域1e−6与同输入空间/频率/时间精化须在同一个闭场上同时成立；未做到即接着真实欠项。根§15保完整源参/run/整身份及必要结论，raw留runner。
