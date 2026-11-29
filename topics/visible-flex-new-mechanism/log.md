@@ -542,3 +542,7 @@ R814[真正向材料规范](results/R814-positive-gauge-two-cap-phase-and-comple
 ## 2026-11-29 02:07:02 UTC｜R765 original paid23 state and exact next TSQR scale
 
 R765[原23步及精确缩放接续](notes/2026-11-29-r765-original-paid23-and-exact-tsqr-scale.md)：原27.914GB全档、16079成员/16514 saved+1历史failed、首代465件和两完整外donor全部保。原28增广J/27谱、1832q20623ff9…；下一只付phase.02的tsqr_scale。原46科学/71绑定/1800秒不变，两审后先推源，再最后推请求。
+
+## 2026-11-29 02:10:17 UTC｜R799 natural paid79 and all original columns before the next 190th
+
+R799[原79步及完整列190续点](notes/2026-11-29-r799-natural-paid79-and-exact-complete-column190.md)：90783原单位/27496列/79谱、934q1cdadb36…及原费用全保；独立eta=.3247178275621999、曲率51.5036仍失败。next仅s2_i14列190，原[30,35,48]/2400秒不变；完整原ZIP及每件SHA两审，77旧绑定+2新行政源先推，真实请求最后发。
