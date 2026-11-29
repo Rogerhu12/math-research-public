@@ -353,3 +353,5 @@
 - [R945 深真实返回及跨越中央的精确非刚性双曲波](R945-a-deeper-signed-return-admits-an-exact-nonrigid-hyperbolic-wave-across-the-real-crest.md)：新g及真实GC局部存在；整比较像D0<33.20/held>7.42/握>12.96/初reach≥1.002，余全闭g和有限相法管未付。
 
 - **Run118 实际完整新球面输入已提交启动**：[完整交付](../computations/run118-signed-return-positive-island-spheres-delivery.json)，四实体原三级/60报告84整网；当前无已返科学值，源/run/PID据首回传记录。
+
+- **Run96 官方自然终态**：[完整终态记录](../notes/2026-11-29-run96-consistent-prefix-rotating-torus-official-terminal.json)，18真物理失败/19整输出身份，未返冻结/终网和科学exit保持未知。

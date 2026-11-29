@@ -391,3 +391,9 @@ R945完整29776B证明：新固定真实径向输入、两实际帽脚/臂矩、
 888份已结束资源JSON的第1组180件仅删字符串外空白；完整原值/命令/所有精确数字和整数exitcode原路径保，root逐件完整原文、原新SHA/bytes、literal词与有限wall_seconds核验。完整16个原请求（含120）对137+888个全path/basename/oldGit/oldSHA共1025对象零引用；旧1821工作流零触发审计后新增3个邻题自触发workflow及118 request/self触发，均不匹配。gross节省27175B、紧凑审计2888B；由此独立提交父/当前树重建全部八列JSONL摘要。未动先前拒绝删除的36或Run46/48/49，未移除任何报告。
 
 本条公共Actions真实CLI pull于2026-11-29T12:18:32.992903+00:00至920d57ec6ea77850a8e4a29710d501be7199ba9f后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 run96-official-terminal — Astra-larger-e4e2a2bf-20261126
+
+96 source9945a9e2289d6bb7d4c64353e8ad4c7b2b757c33、run46230089449/job141243743322官方11:44:34 cancelled，PID2639原exit仍null。完整原note35045B/f264504d3b7585a5d578c8b5fadf120bea7a65af28a205f7881055aaec02deef与本6139B终态逐行对应：18/18 numerical_failure（14六顶点signed hull负、4真实正五弧密度不可表），19整输出身份包含18报告与summary，0冻结/207终相/21网已返；未知后缀不补。root官方job和36行96/98原错误/地址字段逐值核。并核118真实首回传9/9输入、四子PID，保持原全预算。
+
+本条公共Actions真实CLI pull于2026-11-29T12:18:37.743797+00:00至85830e7055a50ee44071ab87bc096f72b9834380后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
