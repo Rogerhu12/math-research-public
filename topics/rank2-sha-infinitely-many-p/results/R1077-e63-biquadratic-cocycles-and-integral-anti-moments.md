@@ -348,3 +348,94 @@ $$
  L_F''(\Psi,0)=L''(E_{63},1)L(E_{-21609},1)>0 .
 $$
 将原 Tate 线换作 $E_{12348}$ 的线，第二因子相应换作 $E_{-36}$，也得严格正的同一二阶复读数。D17 保留的有限标及无穷规范中，伽马与周期的非零归一对二阶首项仅乘其中心值。这个等式是复范数变量的二次系数；D22–D27 的反圆分及圆分 $p$ 进导数仍按其各自的单位测度定义。
+
+## 47. 原普通模符号的严格正复极限与整反差分
+
+设 $E=E_{63}$ 或 $E_{12348}$，$N=190512$，$t=2\pi/\sqrt N$。沿用二阶复导数稿的 $E_2(x)$。$p>253$ 为原全裂射线上的好普通素数，$\alpha$ 为原普通单位根。写 $e(x)=\exp(2\pi i x)$，$f(z)=\sum a_n e(nz)$ 为对应的规范权二新形式。用真实正周期归一
+$$
+ M(r)=\frac{1}{\Omega^+}\operatorname{Re}\left(2\pi\int_0^\infty f(r+iu)\,du\right),\qquad r\in\mathbf Q.
+$$
+积分在有理尖点沿垂直线取值。可选固定整数 $D$ 使全部 $DM(r)$ 是整数。确切地，有限级的相对整同调格由有限 Manin 符号生成，尖点差的像在最优椭圆商中为挠点，故正周期的实部以固定有限分母为界；改用同源曲线的实际 Néron 周期仍只改固定有理因子。每个 $a/q$ 的连分数把相对类写成 $O(1+\log q)$ 个有向 Manin 边，故 $|M(a/q)|\ll_E1+\log q$。
+
+### 一个有限层的实际稳定化
+
+设 $m\ge2$、$q=p^m$、$U_q=(\mathbf Z/q)^\times$，$\Delta$ 为整体 Teichmüller 子群的模 $q$ 像。普通模符号测度取
+$$
+ \alpha^m\mu_p(a+q\mathbf Z_p)= M(a/q)-\alpha^{-1}M(a/(q/p)).
+$$
+其分布关系由 $T_p f=a_p f$ 和 $\alpha^2-a_p\alpha+p=0$ 给出。记 $\mu_m^\Delta(a)=(p-1)^{-1}\sum_{d\in\Delta}\mu_p(da+q\mathbf Z_p)$。它的真特征角是平凡 Teich 角，且只在 $\mathbf Z_p^\times$ 积分。对 $E_{63}$，该普通一变量函数是 D6 的原有理椭圆因子，至多乘固定周期非零标量及可能的生成元反向；D14 的 $H=W=0$ 切片与秩零伴因子的原点单位给其增广阶至少 $s_E$。对于 $E_{12348}$ 可直接采用 D14 所用的 Rubin 普通圆分主猜想与控制定理：在 $k[[T]]$ 芽中，通常 Selmer 对偶为有限生成挠模，其模 $T$ 的维数是 $s_E$（$p$ 位通常控制的有限核余核在特征零消失）；Smith 范式遂给特征幂的 $T$ 阶至少 $s_E$。两曲的分裂普通位及其导子均如前。以下复嵌入只用于上述有限层的代数数。
+
+### 每个原单位频率的精确复极限
+
+对固定 $k\ge1$、$p\nmid k$，有
+$$
+ \lim_{m\to\infty}
+ \frac{\alpha^m}{\varphi(q)}
+       \sum_{a\in U_q}e(-ka/q)\mu_m^\Delta(a)
+       =\frac{a_k}{(p-1)k\Omega^+}.                              \tag{1}
+$$
+第二个稳定化项在此每一层准确为零，因为 $a$ 的模 $q/p$ 每个单位类含有全部 $p$ 个提升，对合适单位 $k$ 其加性特征和为零。首项的 Teich 平均在换元后使频率取 $kd$，$d\in\Delta$。
+
+为控制有限频率的高端，取 $Y=q^{3/2}$。对 $b\in U_q$ 取 $v$ 使 $Nbv\equiv1\pmod q$。矩阵
+$$
+ \begin{pmatrix}Nb&(Nbv-1)/q\\Nq&Nv\end{pmatrix}
+ =\begin{pmatrix}-(Nbv-1)/q&b\\-Nv&q\end{pmatrix}
+      \begin{pmatrix}0&-1\\N&0\end{pmatrix}
+$$
+左因子的行列式是 $1$，且在 $\Gamma_0(N)$。于高度 $1/(2\pi Y)$ 拆开定义积分，Fricke 代换 $u\mapsto1/(Nq^2u)$ 将 $b/q$ 换为 $-v/q$。在取实部及除 $\Omega^+$ 前，两个绝对收敛级数因此为
+$$
+ \sum_{n\ge1}\frac{a_n}{n}e(nb/q)e^{-n/Y}
+ + w\sum_{n\ge1}\frac{a_n}{n}e(-nv/q)e^{-4\pi^2 nY/(Nq^2)},
+$$
+其中 $w=+1$ 是已证的原函数方程号。此式保全部 $n$，包括 $p\mid n$。实部的两半取相反相位。
+
+固定 $d$ 后，第一和的单位平均是归一 Ramanujan 和。每一项的值为 $1$（$q\mid \pm n-kd$）、$-1/(p-1)$（$q/p\mid\pm n-kd$ 但 $q\nmid\pm n-kd$），其余为 $0$。对每个模 $q/p$ 的剩余条件，去掉最小正代表 $n_0$，余项由 $|a_n|/n\ll_\epsilon n^{-1/2+\epsilon}$ 给
+$$
+ \ll_{p,\epsilon}\frac{Y^{1/2+\epsilon}}{q}
+ \ll_{p,\epsilon}q^{-1/4+2\epsilon}.
+$$
+此界一致于 $k,d$；最小项本身也有共同界。若 $d$ 是固定 $\mathbf Z_p$ Teich 单位且 $d\notin\{1,-1\}$，则两相位的最小正代表均趋于无穷。否则有固定正 $n$ 沿无穷子列满足 $n=\pm kd$ 于 $\mathbf Z_p$，会使根单位 $d$ 为有理数。$d=1,-1$ 各自只在一个相位给 $n=k$、Ramanujan 值 $1$，各有实部的一半系数。
+
+对偶和的单位平均给归一 Kloosterman 和，频率 $kd$ 为单位，另一频率为 $\pm nN^{-1}$。这里不需要对 $p$ 统一的深层常数。写 $m=2h$ 或 $2h+1$，先按模 $p^{\lceil m/2\rceil}$ 分组，在线性化逆元的剩余和中必须有 $kd\,b^2\equiv\pm nN^{-1}\bmod p^h$。因 $p$ 为奇、$kd$ 为单位，模 $p^h$ 至多两根，若 $p\mid n$ 则无根。故未归一的和绝对值至多 $2p^{\lceil m/2\rceil}$。余下 $n$ 和的有效尺度为 $O_N(q^{1/2})$，总对偶误差 $\ll_{p,E,\epsilon}q^{-1/4+\epsilon}$，一致于 $k,d$。这证明 (1)，并给其左侧在所有 $k\ge1$, $p\nmid k$ 和所有 $m$ 的共同上界。
+
+定义圆上的实际复核
+$$
+ K_{p,t}(x)=\sum_{\substack{k\ge1\\p\nmid k}}e(-kx)
+          \sum_{j\ge0}\frac{a_{p^j}}{p^j}E_2(tkp^j).
+$$
+由指数衰减此级数绝对一致收敛。用 (1) 及其共同界换限；对 $(k,p)=1$ 使用原 Hecke 关系 $a_{kp^j}=a_k a_{p^j}$。上一稿的严格正值给
+$$
+ \lim_{m\to\infty}\frac{\alpha^m}{\varphi(q)}
+          \sum_{a\in U_q}K_{p,t}(a/q)\mu_m^\Delta(a)
+  =\frac{L''(E,1)}{4(p-1)\Omega^+}>0 .                        \tag{2}
+$$
+包含全部 $p$ 次幂的内和恢复真实 $L''$，没有把剔除 $p$ 的复级数作为整函数。
+
+### 原增广整除的有限层整逆像及完整转置
+
+令 $c=1+p$、$Q=p^{m-1}$，由 $c$ 生成 $U_q/\Delta=C_Q$。采用 $([c]h)(a)=h(c^{-1}a)$。置
+$$
+ \Pi_m=1-\frac1p\sum_{j=0}^{p-1}[c]^{jQ/p},\qquad
+ M_m^\Delta(a)=\frac1{p-1}\sum_{d\in\Delta}M(da/q),\qquad
+ h_m=pD(p-1)\Pi_m M_m^\Delta .
+$$
+这里 $h_m$ 是 $C_Q$ 上的整函数，亦按整群环系数理解。$c^{Q/p}$ 生成模 $q$ 的最后阶 $p$ 核。上一稳定化式的旧层部分在该块中严格为零，故 $h_m=pD(p-1)\alpha^m\Pi_m\mu_m^\Delta$。在特征零 primitive 块中 $[c]-1$ 可逆，定义其唯一的 $s$ 重逆像 $b_{m,s}=([c]-1)^{-s}h_m$。具体因 $\Phi_Q([c])=0$、$\Phi_Q(1)=p$，一次逆算子在此块由
+$$
+        -\frac{\Phi_Q([c])-p}{p([c]-1)}
+$$
+表示。故在群环的系数中 $b_{m,s}\in p^{-s}\mathbf Z[C_Q]$。
+
+若该原测度在节点有 $T^s$ 整除，$T=[c]-1$，则 $b_{m,s}$ 实属 $\mathbf Z[C_Q]$。证明如下。对大 $p$，$D\mu^\Delta_p$ 在所选普通嵌入是整有界测度，Amice 级数中前 $s$ 项确切为零使其除 $T^s$ 后仍整。将这一整系数测度特化到 $C_Q$，乘以 $p(p-1)\alpha^m\Pi_m$，得到的系数仍 $p$ 整。该 primitive 块的前像唯一，故它等于先前已在 $\mathbf Q[C_Q]$ 构造的 $b_{m,s}$。已有的非 $p$ 分母排除与此合并给出其整数性。与复嵌入比较的对象由有限层有理系数唯一确定。
+
+一次逆算子的系数绝对值和为 $\Phi'_Q(1)/p=Q(p-1)/(2p)$，因为 $[Z^i](\Phi_Q(Z)-p)/(Z-1)$ 全非负。上面的连分数界因此给真实估计
+$$
+ \|b_{m,s}\|_\infty\ll_E p(p-1)
+       \left(\frac{Q(p-1)}{2p}\right)^s(1+\log q).             \tag{3}
+$$
+对每个单位频率 $k$，$\Pi_m^* e(-ka/q)=e(-ka/q)$，因为 $c^{jQ/p}$ 枚举模 $q$ 全部 $1+p^{m-1}\mathbf F_p$；故 $\Pi_m^*K_{p,t}=K_{p,t}$。式 (2) 的每个有限层读数准确等于
+$$
+ \frac1{pD(p-1)\varphi(q)}\sum_{a\in U_q}
+ b_{m,s}(a)\,([c]^*-1)^s K_{p,t}(a/q),\qquad
+   [c]^*K(x)=K(cx).                                               \tag{4}
+$$
+当坏通常全 $\Sha$ 给 $s=4$ 时，(3)、(4) 给全部整数系数和其真实复界。该核在实圆上被固定扩张映射 $x\mapsto cx$ 搬运，(3) 本身不使 (4) 趋零。式 (2) 给出的复范数二阶非零与留在局部均匀范数中的 $p$ 进二阶系数之间，还缺对这个实际转置和的进一步控制。

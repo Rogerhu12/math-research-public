@@ -9,10 +9,10 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-complex-norm-and-horizontal.md)保至R295§55/R1077§45/R1078§36及全部归档链；[此前完整open](open-before-full-f-and-horizontal-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
 
-- 最新实际pull --rebase：公开10:47:41 UTC/main 83fd6c24446689305eebfb5e3b63be9874470124（2026-11-29），私库10:47:47 UTC/main 16b2dbeb34c0cffdbd6dad56f8aa4b55123babd7（2026-11-29）。
+- 最新实际pull --rebase：公开10:48:43 UTC/main cb810718b1b15c5312c02dba7d9ec69a6dd6bcf5（2026-11-29），私库10:48:26 UTC/main 9b2ec3f2aa0244ed9a658e9020720927e5fb7571（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse-index，不加depth1；refs持久存于rank2-git-persistent-20261129-0827，公开工作树与objects在/dev/shm。10:08断连丢临时对象，10:12部分裸克隆恢复；盘满pull失败后逐文件hash核并迁已推工作树释放空间，于10:22:47重新实际pull成功，草稿未动。环境事故和一小时pull延误逐字保此前H及[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
-已推R295至§55、R1077至§46、R1078至§36。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
+已推R295至§55、R1077至§47、R1078至§36。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -23,9 +23,9 @@ R1067的原野Weil、native低矩、三差及原I³槽保此前H；不删野极/
 
 ## 固定 E63 与完整双二次母
 
-R1077至§46；两有理点由5/11二下降独立，κ=2−δ、D=252、h=D/κ；完整ε63、253平滑、真实θ保全。原usual s≥2、坏s≥4。JLK两变量及局部整基付两位I^s，固定R_h(ξ)=0、R′_h(ξ)≠0及π/β全纤维已付；完整Cauchy矩不可替原单槽。§§27–38全七线、同处杯与真D4双CM保前H。
+R1077至§47；两有理点由5/11二下降独立，κ=2−δ、D=252、h=D/κ；完整ε63、253平滑、真实θ保全。原usual s≥2、坏s≥4。JLK两变量及局部整基付两位I^s，固定R_h(ξ)=0、R′_h(ξ)≠0及π/β全纤维已付；完整Cauchy矩不可替原单槽。§§27–38全七线、同处杯与真D4双CM保前H。
 §39两普通位消E′单位主元后，BF在(X,Y²)^(s−1)、f主导在(X,Y²)^s，坏W阶≥8；保二阶秩一补偿。§40全圆分CM主猜想付倍率/大对数节点单位；§41真三变量W=0保H²全Smith，pr_E z=u Z_Robert且u(0)≠0，识别整个原两变量平面。
-[双二次余循环卷](results/R1077-e63-biquadratic-cocycles-and-integral-anti-moments.md)§42–45付全F驯导子/单位/两Gauss、真实迹格与+9072 Fourier、原边际+72、Gauss126=+126；d余边界得整有界核，四项对偶平滑保同一母。各阶矩保两个椭圆乘积与有限补项，奇补零、偶补不可删；真正经典权识别三变量母，薄格hᵐ/(1−h)保Frob。§46复用§32相同理想界，严格得E63、E12348的L″(1)>0与解析秩二，原F复范数二阶亦非零。尚未付原p进低矩或混合二阶非零。
+[双二次余循环卷](results/R1077-e63-biquadratic-cocycles-and-integral-anti-moments.md)§42–45付全F驯导子/单位/两Gauss、真实迹格与+9072 Fourier、原边际+72、Gauss126=+126；d余边界得整有界核，四项对偶平滑保同一母。各阶矩保两个椭圆乘积与有限补项，奇补零、偶补不可删；真正经典权识别三变量母，薄格hᵐ/(1−h)保Frob。§46复用§32相同理想界，严格得E63、E12348的L″(1)>0与解析秩二，原F复范数二阶亦非零。§47原普通模符号的primitive加性核严格恢复同一复L″；原I^s给有限层唯一整数反差分及完整转置，但其复界随Q^s增长，尚不迫正极限消失。原p进低矩/混合二阶非零未付。
 
 ## 原 S 的独立直接门
 

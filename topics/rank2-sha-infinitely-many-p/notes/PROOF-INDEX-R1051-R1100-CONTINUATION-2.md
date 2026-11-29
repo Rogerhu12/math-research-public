@@ -81,3 +81,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1077§46：两条原曲线的精确复秩二与同一F二阶非零
 
 复用§32相同导子与全部理想范数的严格首项界，对E₂积分核保相同相对界；全Mellin/Gamma转换给两原曲L″(1)>0、解析秩恰二。原F母的复范数二阶亦非零，仍不能直接代p进二阶。 [同编号全文](../results/R1077-e63-biquadratic-cocycles-and-integral-anti-moments.md)。
+
+### R1077§47：原普通测度的严格正复极限与整反差分
+
+真实普通稳定化在原始加性频率恰消旧层；Fricke双截断与素幂Kloosterman手界恢复同一L″>0。原I^s给唯一有限层整数逆差分，明确其复增长与完整转置；现有界尚不迫该极限为零。 [同编号全文](../results/R1077-e63-biquadratic-cocycles-and-integral-anti-moments.md)。
