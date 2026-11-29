@@ -1,0 +1,183 @@
+{
+  "kind": "actual_complete_M40_to_M48_initial_stages_and_finite_sixjet_transfer",
+  "recorded_utc": "2026-11-29T03:38:00.701990+00:00",
+  "previous_unspawned_waiter_cancellation": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-staged-complete-lift-20261129-a/actual-light-waiter-cancellation.json",
+    "sha256": "4ebf26219f09248bd97e36a54c439d6550196d3caf74c2c2cfea5a02c3ef599a",
+    "bytes": 1244
+  },
+  "actual_independent_phase_scheduling_policy": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-staged-complete-lift-20261129-b/complete-stage-scheduling-budget.json",
+    "sha256": "5ab978b8189eafb81d2a8fbb4c7190266af00e98a49819e64d8661fcb6765055",
+    "bytes": 2678
+  },
+  "engineering_RAM_gate_changed_from_bytes": 3221225472,
+  "engineering_RAM_gate_changed_to_bytes": 1610612736,
+  "process_allowance_bytes": 1073741824,
+  "external_margin_bytes": 536870912,
+  "consecutive_fresh_observations": 3,
+  "interval_seconds": 5,
+  "stage_budget_is_not_a_peak_guarantee": true,
+  "old_bound_commands_unchanged": true,
+  "actual_stages": [
+    {
+      "stage": "initial-old",
+      "actual_complete_record": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-staged-complete-lift-20261129-b/initial-old/complete-initial.json",
+        "sha256": "eaf135cb476a371891183a9e0e4996303c3029fb3cc5f58294a2ff798bff68db",
+        "bytes": 56088
+      },
+      "actual_complete_array_package": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-staged-complete-lift-20261129-b/initial-old/complete-initial.npz",
+        "sha256": "88488b5f465b6c08048c8b0462303970e9865fe6d6c49f69e0eb31cd28ee4591",
+        "bytes": 26638
+      },
+      "complete_initial_shape": [
+        121
+      ],
+      "complete_initial_parameter_J_shape": [
+        121,
+        40
+      ],
+      "actual_tool_session_id": 27197,
+      "actual_tool_chunk_id": "917415",
+      "actual_tool_exit_code": 0,
+      "actual_owner_terminal": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-staged-complete-lift-20261129-b/initial-old-observer/actual-original-command-terminal.json",
+        "sha256": "afbd6e04f094d4700b61ab9b6a36ad29e974768d1cec50b7f48b50fdbbad5e54",
+        "bytes": 10493
+      },
+      "actual_first_start": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-staged-complete-lift-20261129-b/initial-old-observer/first-original-command-started.json",
+        "sha256": "c345d4dd04099ca63fa65e60fafbf124faad11b76add85bbfa21880c0172d5a4",
+        "bytes": 6793
+      },
+      "actual_execution": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-staged-complete-lift-20261129-b/initial-old-stage-execution.json",
+        "sha256": "baae5c0f21c7a26536d6ced3384f1da5b1b178b5bedd3c88edd90275fc89c666",
+        "bytes": 57949
+      },
+      "joined_utc": "2026-11-29T03:31:53.738965+00:00",
+      "seconds": 27.383060041000135,
+      "actual_peak_RSS_KiB": 203376,
+      "remaining_live_members": 0,
+      "signals": []
+    },
+    {
+      "stage": "initial-new",
+      "actual_complete_record": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-staged-complete-lift-20261129-b/initial-new/complete-initial.json",
+        "sha256": "0af44f7cc2498f9aaed87809fa9d020c2ba892a5242c3e479868c89527df3d8b",
+        "bytes": 56217
+      },
+      "actual_complete_array_package": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-staged-complete-lift-20261129-b/initial-new/complete-initial.npz",
+        "sha256": "31fe7472275407c701600b665f8f0eb4bfae92ea7514d887b1ad2c8dc0518253",
+        "bytes": 37735
+      },
+      "complete_initial_shape": [
+        145
+      ],
+      "complete_initial_parameter_J_shape": [
+        145,
+        48
+      ],
+      "actual_tool_session_id": 96339,
+      "actual_tool_chunk_id": "57e210",
+      "actual_tool_exit_code": 0,
+      "actual_owner_terminal": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-staged-complete-lift-20261129-b/initial-new-observer/actual-original-command-terminal.json",
+        "sha256": "ae6f18369e5b92f35f14eeb8f148b57941049a2fb3c6cbf79f829df3b928cc65",
+        "bytes": 10492
+      },
+      "actual_first_start": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-staged-complete-lift-20261129-b/initial-new-observer/first-original-command-started.json",
+        "sha256": "fc92ea07f6c242c4b58cfa7517d1c0786765e9d48586ab30e38d860277955c56",
+        "bytes": 6794
+      },
+      "actual_execution": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-staged-complete-lift-20261129-b/initial-new-stage-execution.json",
+        "sha256": "fd0854ee95f5c7e0ac051c75b9b807c15694ae90547e07fb399d499b99bff41a",
+        "bytes": 57951
+      },
+      "joined_utc": "2026-11-29T03:33:14.299380+00:00",
+      "seconds": 36.02933212999778,
+      "actual_peak_RSS_KiB": 262352,
+      "remaining_live_members": 0,
+      "signals": []
+    },
+    {
+      "stage": "complete-transfer",
+      "actual_transfer": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-staged-complete-lift-20261129-b/complete-transfer/transfer.json",
+        "sha256": "dc557266280b5fc016c996a562abcae48eca210e6981bb83524abbea51ecd729",
+        "bytes": 5495
+      },
+      "actual_complete_initializer": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-staged-complete-lift-20261129-b/complete-transfer/initial.npz",
+        "sha256": "3fdb8bd1ac15f05c4160b296da3463d9349d7a17595feb1c8c0aca195e048175",
+        "bytes": 1564073
+      },
+      "source_accepted": false,
+      "output_accepted": false,
+      "actual_tool_session_id": 50195,
+      "actual_tool_chunk_id": "83859d",
+      "actual_tool_exit_code": 0,
+      "actual_owner_terminal": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-staged-complete-lift-20261129-b/complete-transfer-observer/actual-original-command-terminal.json",
+        "sha256": "0279bd58edab6d4b77d5531adff3689b792a2d6dd40ea1a6d76ca60d5bd23e50",
+        "bytes": 10504
+      },
+      "actual_first_start": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-staged-complete-lift-20261129-b/complete-transfer-observer/first-original-command-started.json",
+        "sha256": "2fecb99d7c9b0f700d088cf024466f4f2ec98001a30f722e1f51360a3fa214b2",
+        "bytes": 7874
+      },
+      "actual_execution": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-staged-complete-lift-20261129-b/complete-transfer-staged-initials-execution.json",
+        "sha256": "632e642541c892d4ae2936d25c140469012f37dd6b257752068203c30d482d5b",
+        "bytes": 61891
+      },
+      "joined_utc": "2026-11-29T03:35:13.738965+00:00",
+      "seconds": 58.92241953699704,
+      "actual_peak_RSS_KiB": 326308,
+      "remaining_live_members": 0,
+      "signals": []
+    }
+  ],
+  "original_source_run": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-one-shot-RHS-recovery-20261129-c/strict-lambda256-M40/run.json",
+    "sha256": "8d35ee35a8c053e6189cacf53d1b2dd4e71ee915ed1abe6c8d663a4f41e25317",
+    "bytes": 27437
+  },
+  "source_original_complete_raw_sha256": "7e45fe07a9d5c08ddc0abb442ee1cf0dfee7b6cc531a470a40f5d34d1eb91581",
+  "original_source_role": "strict_inner_converged_but_metric_gate_failed",
+  "source_accepted": false,
+  "output_accepted": false,
+  "highest_whole_accepted_lambda": 0.128,
+  "target_lambda": 0.256,
+  "old_modes": 40,
+  "new_modes": 48,
+  "full_original_nodes": 1579,
+  "new_state_count": 145,
+  "new_parameter_count": 48,
+  "new_scale_count": 47,
+  "original_finite_sixjet_maximum_absolute_errors": {
+    "position": 3.3315978571750234e-16,
+    "psi": 3.394388883480595e-16,
+    "psi_psi": 1.1133411481696098e-15,
+    "s": 4.751527617475582e-16,
+    "s_psi": 9.790051449744585e-16,
+    "s_s": 7.109979548513215e-15,
+    "rho": 0.0
+  },
+  "original_check_angular": 4640,
+  "original_check_radial_count": 102,
+  "original_meridian_two_jets_checked": true,
+  "original_common_mean_scope": "The identical angular frame and s jet preserve its original mean-height reconstruction; the reported raw jets omit that common term.",
+  "original_exact_reference_lift_coefficient": 1,
+  "original_full_reference_gate_threshold": 1e-07,
+  "no_new_BVP_or_full_collocation_Jacobian_called": true,
+  "initial_parameter_Jacobians_were_computed_completely": true,
+  "scope": "Finite reference six-jet checks at all original check samples, not a continuous certificate. Full nodal initial values and complete physical reference are retained. The enlarged initializer is unaccepted; the original BVP and metric gates remain due."
+}

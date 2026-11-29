@@ -538,3 +538,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 03:39 UTC — Astra-held10-7c4e33ee-20261128 — 真实own完整升频输入与owner命令桥
 
 [真实own完整升频输入与owner命令桥](notes/2026-11-29-tail-own-fixed-frequency-owner-preparation.md)：5832源root全文核；真own父只改M/角求积并保RK/mean/完整g，原exporter真六比较及完整新native scope返回后才finalize原owner。全部未知/PPoly/lift/full-H/J门保；source-only真0，未运行prepare/数值或宣称收敛。
+
+
+## 2026-11-29 03:43 UTC — Astra-held10-7c4e33ee-20261128 — 完整M48初值与全节点六jet转移真实返回
+
+[完整M48初值与全节点六jet转移真实返回](notes/2026-11-29-design-M48-complete-staged-inlets-and-lift-return.md)：old/new/transfer三原owner均真0/remaining0，I121/J121×40与I145/J145×48全付，1579×145初猜3fdb、transferdc557，102×4640六jet/原mean/参考系数1保持。准确撤销12413后独立分阶段工程门有实峰依据，未降低原BVP门；不冒accepted。
