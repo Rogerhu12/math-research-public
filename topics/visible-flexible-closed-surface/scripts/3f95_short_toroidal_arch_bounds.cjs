@@ -41,9 +41,11 @@ function integrate(end,n,fn,maxSecond){
  // fn returns pairs. The componentwise midpoint remainder per cell is
  // h^3 max|f''|/24. Symmetric outward enclosure includes exact nodes.
  const step=div(end,pt(n)),width=step[1],rem=div(scale(maxSecond,mul(sq(step),step)),pt(24))[1];
- let sum=[zero,zero];const nodes=[sum],cells=[];
+ let sum=[zero,zero];const nodes=[sum],cells=[],centers=[];
  for(let j=0;j<n;j++){
   const arg=scale(j+.5,step),val=fn(arg);
+  const half=scale(.5,step),quarter=scale(j+.25,step),atq=fn(quarter);
+  centers.push(sum.map((z,k)=>add(z,rise(mul(half,atq[k]),rem/7.99999999999+2e-15))));
   const increment=val.map(v=>rise(mul(step,v),rem));
   const next=sum.map((z,k)=>add(z,increment[k]));
   // On the full cell, integration from the nearest of its two endpoints
@@ -51,7 +53,7 @@ function integrate(end,n,fn,maxSecond){
   cells.push(sum.map((z,k)=>rise(hull(z,next[k]),width*.500000000001+1e-14)));
   sum=next;nodes.push(sum);
  }
- return {nodes,cells,total:sum,step}
+ return {nodes,cells,centers,total:sum,step}
 }
 function smooth(t){const t2=sq(t);return mul(mul(t2,t),add(pt(10),mul(t,sub(scale(6,t),pt(15)))))}
 const S=t=>hull(smooth(pt(t[0])),smooth(pt(t[1])));
@@ -75,13 +77,13 @@ function alpha(x,kind){
  const K=add(k,mul(A,hull(smooth9(pt(y[0])),smooth9(pt(y[1])))));
  return [add(mul(sub(one,tau),x),mul(tau,v)),add(sub(one,tau),mul(tau,K))]
 }
-function angular(n,kind){
+function angular(n,kind,centerOnly=false){
  const b=dec(.45),st=div(U,pt(n)),int=integrate(U,n,x=>sincos(alpha(x,kind)[0]),(kind==='pairs'||(typeof kind==='object'&&'p' in kind))?6:180);
  const [sU,cU]=sincos(U);
  const A=mul(b,add(int.total[0],mul(div(cU,sU),int.total[1])));
  const rows=[];
  for(let j=0;j<n;j++){
-  const x=hull(scale(j,st),scale(j+1,st)),[sx,cx]=sincos(x),[s,c]=int.cells[j];
+  const x=centerOnly?scale(j+.5,st):hull(scale(j,st),scale(j+1,st)),[sx,cx]=sincos(x),[s,c]=(centerOnly?int.centers:int.cells)[j];
   const gx=sub(A,mul(b,s)),gy=mul(b,c);
   const dr=sub(add(mul(gx,cx),mul(gy,sx)),b),dt=sub(mul(gy,cx),mul(gx,sx));
   const [av,ka]=alpha(x,kind),[sn,cs]=sincos(sub(av,x));
@@ -90,7 +92,7 @@ function angular(n,kind){
  }
  return rows
 }
-function radial(n,includeInlet=false){
+function radial(n,includeInlet=false,centerOnly=false){
  const R=dec(1.0482754171890625),b=dec(.45),H=dec(.96),dh=sub(dec(.7266922510173695),H),
  L=dec(1.4679531693636219),frac=dec(.44),st=div(one,pt(n));
  const v=integrate(one,n,x=>sincos(mul(pi,S(x))),98);
@@ -98,9 +100,9 @@ function radial(n,includeInlet=false){
  const rows=[];
  for(let i=0;i<n;i++){
   if(!includeInlet&&(i+1)/n<frac[0])continue;
-  const t=hull(scale(i,st),scale(i+1,st)),w=S(t),x=mul(t,sub(one,t)),
+  const t=centerOnly?scale(i+.5,st):hull(scale(i,st),scale(i+1,st)),w=S(t),x=mul(t,sub(one,t)),
     w1=div(scale(30,sq(x)),L),w2=div(scale(60,mul(x,sub(one,scale(2,t)))),sq(L)),
-    [ss,cc]=sincos(mul(pi,w)),ir=v.cells[i][0],ic=v.cells[i][1];
+    [ss,cc]=sincos(mul(pi,w)),ir=(centerOnly?v.centers:v.cells)[i][0],ic=(centerOnly?v.centers:v.cells)[i][1];
   rows.push({i,r:sub(R,mul(mul(c,L),ir)),z:add(H,add(mul(L,ic),mul(dh,sub(one,w)))),
    v:neg(mul(c,ss)),vz:sub(cc,mul(dh,w1)),a:neg(mul(c,mul(cc,mul(pi,w1)))),
    az:sub(neg(mul(ss,mul(pi,w1))),mul(dh,w2)),w,w1,w2});
@@ -112,7 +114,10 @@ function prove(nt=768,nu=512,kind='pairs',incoming=null){
  if(pair&&typeof kind==='object'&&(Math.abs(kind.p)>.140000000000001||Math.abs(kind.q)>.020000000000001))throw Error('invalid pair sleeve');
  if(!pair&&(!Number.isFinite(Number(kind))||Number(kind)<0||Number(kind)>1))throw Error('invalid turning sleeve');
  const core=dec(pair?.60:.64),reach=dec(.115),K=dec(8.65);
- const meridians=radial(nt,!!incoming),u=angular(nu,kind);
+ const cp=!!incoming?.centerOnly,cache=incoming?.domainCache;
+ function memo(key,make){if(!cache)return make();if(!cache.has(key))cache.set(key,make());return cache.get(key)}
+ const meridians=memo("r"+nt+":"+Boolean(incoming)+":"+cp,()=>radial(nt,!!incoming,cp));
+ const u=memo("u"+nu+":"+JSON.stringify(kind)+":"+cp,()=>angular(nu,kind,cp));
  const out={kind,nt,nu,boxes:0,area:9,minrho:9,z:9,W:9,norm:0,mixed:0,minSylvester:9,maxOffset:0,gram_upper:0};
  for(const {i,r,z,v,vz,a,az,w,w1,w2} of meridians){
   if(incoming?.onlyRows&&!incoming.onlyRows.has(i))continue;
@@ -129,6 +134,7 @@ function prove(nt=768,nu=512,kind='pairs',incoming=null){
    const diff=pos(sub(height,dec(.78))),small=clip(diff,dec(.02)),axial=add(div(sq(small),dec(.04)),pos(sub(diff,dec(.02))));
    const E=dot(V,V),F=dot(V,U),G=dot(U,U);
    gram.push([E,F,G]);
+   if(incoming?.jetCell)incoming.jetCell(i,j,[P,V,U,A,B,D],E,F,G);
    if(incoming?.metricOnly)continue;
    const N=cross(U,V),area2=dot(N,N);
    if(area2[0]<=0&&incoming?.inspect){incoming.inspect(i,j,null);continue}
