@@ -83,3 +83,5 @@ R760原run46201412836自然全结束：新增10接受/12全J/11全谱/21024全�
 R789[指定硬核端补充](results/R789-reconstructed-addendum-on-the-prescribed-core-endpoint.md)已全文审并发表。它补清原限定解析构造与指定端数据的差距；不把局部Cauchy存在当两真帽连接，也不排其它材料或其它表示。
 
 R810[真两无限帽全频端口](results/R810-full-angular-nonlinear-ports-on-the-two-actual-infinite-caps.md)经两次全文纸审：按各频实际深切位给稳定数据，在同一原g上压缩得到含全部混频和真实C²硬端的小幅非零帽。权与深浅传播支付真实角导；两帽到中央的完整匹配映射已明确，非零全壳匹配、宏观位移及reach仍待解。无新科学运行。
+
+R782[原12步与完整318列](notes/2026-11-29-r782-original-paid12-and-next-full-root-svd.md)自然原件和全费用已收，累计12J/12谱/2637列，普通体eta≈.48349仍未fit。完整原318列与已付QR根保留，下一仅s02_i004_model__variant0_QR_SVD；75原科学绑定全部核齐、2400秒保持。此次先发纯接收源，准确请求随后独立发。
