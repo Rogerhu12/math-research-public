@@ -43,9 +43,9 @@ R777全30/21输入及R774/49/40/46/48/R769/R771终态保全；33–35取消、41
 <!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull 2473cb1fefbd1e864061d43cf45a24bd057acd88
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 7d0fb597d0ff3ddc21e28bb57a38795a37c00ba3
 <!--run70-global-codazzi-stress-->70 [实测](notes/run70-global-codazzi-stress-46205636636-1.json) 双README真pull 9ee5f957d1df4c0fd0bd6ddf0727d680894fdb42
-<!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 3ab63c549d2fbc4928d33a0b5cc5fc13335434ba
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull 88ccd57960627b8afb682e06c053d54bf5aa19b5
 <!--run67-longitude-transport-->67 [实测](notes/run67-longitude-transport-46202078993-1.json) 双README真pull 5ab3255d03f0a9c7fc2c6083d945dcff4ff4b2f1
 <!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 562a309fc453d354deaf09ac43acf9b2e837f573
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull eb9bc3077bd0d2de179e15529004dcfa292f752c
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull f2518e9c2faf88e3eb6a9588762afa0fb91a1dbe
+<!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull a79545c4f37b1a7793ae9eda14b9465aff471d3e
