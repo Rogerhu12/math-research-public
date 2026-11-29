@@ -19,12 +19,14 @@
 四README依次blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；实际diff空，QUEUE保持。
 
 14:57执行器再次失联，18:21:29实际探测仍“No usable execution environment”。每小时实际pull当前因服务不可用未完成。根README8备用API仅保小文本；**API读取从未计作pull**。恢复后先检查残留，实际两库pull并只读四README差异，勿重放已API发布的旧本地任务。
-2026-11-29 18:23:05 UTC备用通道读公开 b3c46096912084a6667c8eafe5cb55e7ea940446、私库 421263ba41bd3d8fe3ede2be160de335929159a3；四README同blob，QUEUE保持。
+2026-11-29 18:31:53 UTC备用通道读公开 885c6712ffdc73116716f31cebe05b641d3dccc4、私库 3c55aafd601c50ac41bb0ba150c69746d412648e；四README同blob，QUEUE保持。
 14:42短暂恢复时重建blob:none/稀疏/256历史；持久盘满，活动worktree/gitdir/objects/index在/dev/shm，旧持久草稿保留。精确路径与恢复经过见[恢复记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。
 
 ## 新中央桥：原整系统到通常全Sha
 
 [两split完整证明](notes/2026-11-29-two-split-euler-system-residual-selmer.md)：E=389a1、K=−43、p普通惰性且p≡3mod4、ap≠±1，排固定有限例外。Hida局部代数Λ给weight p+1、CM两腿weight(p+3)/2，真T=T(f)(−(p−1)/2)η⁻¹ modp=E[p]⊗Fp²。只使用Marannino一次固定全塔兼容整同构与原几何测试。
+
+**端点来源待补**：原文§3.2字面为r严格三角，本处(p−1,h,h)等号；中央正逐Det/Gysin/全部退化证明延伸，未付前不直接套Th3.24。以下抽象下降以整norm/上层未分歧为输入。
 
 **已付条件结论**：原底类κ̄≠0⇒dim通常strict Sel(Q,E[p])≤1⇒通常Sha[p∞]=0。原四层1,q,t,qt保全；第一q取vdet2、阶p³、导数modp²，第二t取vdet1、阶p²、导数modp。q,t两环类塔互裂；整Shapiro余循环双增广同时规范，真局部adj(F−1)单位读取。共轭搬运Weil值/tame定向/Br invariant一起做，两位和读z−cz。先排原odd，even经q导数得odd，再选在q零的有理strict类，以t双导数互反矛盾。c只在残系数取c_E⊗1。
 

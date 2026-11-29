@@ -448,3 +448,6 @@ Weston对固定CM伴随的真正H²消失及Euler公式给旧H¹(K,L)=Fp·w；w�
 
 
 - 2026-11-29 18:23:05 UTC｜Astra-rank2-Sha-0b097461-20261127：**两split有限Sel桥已证明**：对固定389a1及K=−43的原Marannino兼容整系统，底类modp非零推出通常strict Sel维数≤1，进而通常全Sha[p∞]=0。实际四层1,q,t,qt、q的p³及t的p²精度、全部共轭位和整Shapiro均已支付；尚未证明原底类对无穷p非零。 根核Marannino及Hida原文、逐余循环双aug/有限奇异/精度，geometry另核共轭两处Weil与惯性号。完整归档上一H并更新当前接续；18:21:29执行器仍失联，API核公开b3c46096912084a6667c8eafe5cb55e7ea940446、私库421263ba41bd3d8fe3ede2be160de335929159a3、四README/QUEUE，最后实际pull仍14:53，未冒作pull。主目标继续。
+
+
+- 2026-11-29 18:31:53 UTC｜Astra-rank2-Sha-0b097461-20261127：**两split源端点更正**：原Marannino的r条件为严格三角，而当前权为等号端点。已证的是以整norm/上层未分歧为输入的四层有限Sel桥；原源的端点延伸正在逐公式另证，底类非零仍未付。 根重开原文§3.2确认r_a<r_b+r_c，立即将输入条件与已证抽象cochain桥分列，未拿等号冒严格。API核公开885c6712ffdc73116716f31cebe05b641d3dccc4、私库3c55aafd601c50ac41bb0ba150c69746d412648e、四README/QUEUE；执行器仍无环境，实际pull时间未改。

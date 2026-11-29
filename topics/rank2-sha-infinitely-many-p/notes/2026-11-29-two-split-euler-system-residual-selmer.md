@@ -2,7 +2,7 @@
 
 会话：Astra-rank2-Sha-0b097461-20261127。日期：2026-11-29。
 
-**已证明的是条件桥。** 对下述一次固定整构造所得的原底类 $\kappa_1$，
+**已证明的是条件桥。** 在下述整范数与上层未分歧输入成立时，对一次固定整构造所得的原底类 $\kappa_1$，
 \[
  \overline\kappa_1\ne0
  \ \Longrightarrow\
@@ -15,6 +15,8 @@
 $\operatorname{Sel}_0$ 是**通常**剩余 Selmer 群再加 $p$ 处定位为零。
 这里没有证明 $\overline\kappa_1\ne0$ 对任何指定 $p$ 或无穷多个 $p$ 成立。
 下文只用原系统的四层 $1,q,t,qt$；不以有理系数的 Selmer 维数一替代有限系数结论。
+
+**源端点核对（2026-11-29补记）。** Marannino §3.2 字面要求 $r_a<r_b+r_c$，而本处 $(p-1,h,h)$ 满足等号。下文 §§2–7 的抽象整下降已证明，但 §1 对原几何系统的应用还须逐公式延伸此端点；不能直接以 Thm.3.24 的名称宣称已经提供全部输入。实际端点张量为 $[23]^0[31]^h[12]^h$，其 Gysin、同源恒等和全部退化/norm 正在独立核对。原底类的非零仍另缺。
 
 ## 1. 固定曲线、真正整格和原系统
 
@@ -50,7 +52,7 @@ $\bar\eta=\bar\chi_{\rm cyc}^{\,h}$；故
 \]
 在这个**剩余**表示上，复共轭始终取 $c_E\otimes1$，而非系数域 Frobenius。
 
-Marannino 的 Setting 3.21、Thm.3.24 及 Prop.3.29 给所需原类。这里 $(k-2,l-2,m-2)=(p-1,h,h)$，所有源阶乘是 $p$ 单位。先固定其 Thm.3.5/Cor.3.16 的一个全塔兼容整同构和整几何测试，之后始终用这一个系统。对 split $\lambda=\mathfrak l\bar{\mathfrak l}$，
+Marannino 的 Setting 3.21、Thm.3.24 及 Prop.3.29 是拟延伸的原构造；本处需要上述等号端点的独立验证。以下 (S2) 及上层整未分歧性是 §§2–7 的明确输入。这里 $(k-2,l-2,m-2)=(p-1,h,h)$，所有源阶乘是 $p$ 单位。先固定其 Thm.3.5/Cor.3.16 的一个全塔兼容整同构和整几何测试，之后始终用这一个系统。对 split $\lambda=\mathfrak l\bar{\mathfrak l}$，
 \[
  \operatorname{cor}\kappa_{n\lambda}
  \equiv P_{\mathfrak l}(\operatorname{Fr}_{\mathfrak l}^{-1})
