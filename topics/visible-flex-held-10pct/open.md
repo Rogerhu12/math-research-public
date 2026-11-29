@@ -48,6 +48,8 @@
 
 ## 2. 完整非线性尾及共同接缝
 
+[第六tmpfs前缀来源](notes/2026-11-29-tail-actual-DN-tmpfs-prefix-source-entry.md)已实际source-only0：61完整依赖、5源/6CLI、真实loader和client类安装恢复；首reader CLI失败另留。保原native4/chord3/8outer/全physical-H/J/audit和512MiB prefix余量，额外前缀门不冒native活动峰。尚无第六真实输入或own registry接纳；现普通ext4主线可以原第五，未用备用不重贴执行。
+
 [真实清单失败与有限hook检查边界](notes/2026-11-28-tail-integral64-original-inventory-and-loader-failures.md)：28182源SHA汇集真缺文件；56084直接hook0未覆盖真实nested链，后续只读确认v1过强portable.module identity。独立v2修正完整私有链退休，旧源/失败/实际范围不回写；新来源正独立发布。
 
 [memory DN第4来源准备](notes/2026-11-28-tail-native-memory-lambda-one-entry-preparation.md)3compile/2help/reader import及真实port准确config解析过，尚无λ1 resolve或全链执行。新第5正接eef64；source_files只读实用暴露冻结8011将observer路径误列design而实际在resume_m3，28182在source-only汇总真失败，无数值；须由第5显式元数据映射修复并记录，旧第4不冒已可执行。

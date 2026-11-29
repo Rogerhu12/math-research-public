@@ -383,3 +383,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 01:55 UTC — Astra-held10-7c4e33ee-20261128 — 完整同点CSR的独立普通盘读取入口
 
 [新relocation reader](notes/2026-11-29-analytic-relocated-postprune-CSR-first-J.md)f53ddc1c…已90774/3f4501 describe真0；root完整读新源/证明及旧ee65 constructor/store对应段。仅两条location替换可逆回原文，完整map/三SHA/attachment codeobject原样；旧candidate/layout/owner继续历史角色，safe=false不回写。新普通adopter保原QR/完整递归门，无tmpfs预算或文件RAM信用；尚无metadata Replay实例/矩阵读取/新BVP。本H另即时记真实41928按nonce取消join4且无child（回执ee6314…root实读），design仅启动62012完整copy，后继终态另登。
+
+
+## 2026-11-29 01:58 UTC — Astra-held10-7c4e33ee-20261128 — 第六DN完整前缀tmpfs来源实际准备
+
+[五新源与独立schema/kind](notes/2026-11-29-tail-actual-DN-tmpfs-prefix-source-entry.md)保原native4/chord3/8outer/全physical-H/J/audit，真实f3/7dc三相位与512MiB prefix最低余量；Node真实调用不得与前缀门重叠，idle RSS不抵RAM，不冒native活动峰保证。原四warm时全部packet新增122126336B。首79699 readerhelp真1/KeyError:main已留原失败；只修未冻新reader CLI后15292真0，5compile/6CLI/61依赖稳定、8代码身份/真实loader与client类hook恢复，15.558292s/父65940KiB，无client实例/core/J/native/生产相位。root全文读五源/证明；该备用不作为当前普通盘第五的执行身份，own registry未虚增已执行来源。旧H逐字归档并压缩已付历史。

@@ -1,0 +1,93 @@
+{
+  "kind": "sixth_actual_DN_tmpfs_prefix_source_preparation_summary",
+  "status": "source_only_actual_checks_returned_no_positive_field",
+  "date_UTC": "2026-11-29",
+  "note": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-29-tail-actual-DN-tmpfs-prefix-source-entry.md",
+    "sha256": "35223171e577a955f186d0a74511afe86a9611515964be361c1c0ec7a6b6ac04",
+    "bytes": 7981
+  },
+  "sources": {
+    "actual_dn_tmpfs_phase_budget.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/actual_dn_tmpfs_phase_budget.py",
+      "sha256": "82bc9b805e45d852977f7adb8f8ee51b2169f9b8a985c50427bc9495496e74d5",
+      "bytes": 16181
+    },
+    "prefix_actual_dn_tmpfs_qr_driver.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prefix_actual_dn_tmpfs_qr_driver.py",
+      "sha256": "030d513778b53c957caa3839af1e5920af70b94e577c34841f8cfcf64dcb0dcb",
+      "bytes": 18216
+    },
+    "continue_original_actual_dn_tmpfs_prefix_qr.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/continue_original_actual_dn_tmpfs_prefix_qr.py",
+      "sha256": "33f6f7e641fb124a3cdbecfb795098741bb96992a7ff3c8860c8d9d7bf348be7",
+      "bytes": 6345
+    },
+    "tmpfs_prefix_qr_actual_coupled_prefix.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/tmpfs_prefix_qr_actual_coupled_prefix.py",
+      "sha256": "894862dba72b58413faf874bdb19e4d1388a08dfe0e5ec59c0086e6667236156",
+      "bytes": 6552
+    },
+    "check_actual_dn_tmpfs_source.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/check_actual_dn_tmpfs_source.py",
+      "sha256": "e4f654b28544b795017ac738780e7d1f0e8d970e9bdd22d7f3efa41774cc6c70",
+      "bytes": 8909
+    }
+  },
+  "actual_small_check_report": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/actual-DN-tmpfs-prefix-source-check-20261129.json",
+    "sha256": "c369e454452433b22aed89b73e221ab546bc6591cd6e725d5e4833f670d29401",
+    "bytes": 29471
+  },
+  "actual_first_CLI_failure": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/actual-DN-tmpfs-prefix-source-check-first-failure-20261129.json",
+    "sha256": "5f1ed9e6bdf050ae118d7ab583fb82674fbdaa7d2c404ba03f25947e778dcb0b",
+    "bytes": 1665
+  },
+  "actual_check": {
+    "tool_session": 15292,
+    "tool_exit_code": 0,
+    "compiled_sources": 5,
+    "CLI_returns_zero": 6,
+    "source_dependency_count": 61,
+    "source_inventory_stable": true,
+    "original_protected_code_identities": {
+      "complete_construct_code_object_original": true,
+      "partial_make_split_jac_method_original": true,
+      "partial_allocate_code_object_original": true,
+      "complete_install_code_object_original": true,
+      "complete_QR_constructor_code_object_original": true,
+      "complete_QR_solve_method_original": true,
+      "original_csr_cleanup_unchanged": true,
+      "original_partial_cleanup_unchanged": true
+    },
+    "actual_seconds": 15.558291624998674,
+    "peak_checker_parent_RSS_KiB": 65940,
+    "real_client_instances": 0,
+    "core_instances": 0,
+    "Jacobian_or_factor_calls": 0,
+    "native_calls": 0,
+    "model_audits": 0,
+    "production_resource_gates": 0
+  },
+  "coordinator_schema": "original-lambda-one-native4-chord3-outer8-integral64-prefix-tmpfs-qr-native-memory-v1",
+  "source_kind": "actual_lambda_one_integral64_tmpfs_prefix_qr_native_memory_final_physical_height",
+  "source_scope": {
+    "fifth_coordinator_reversible_source_edits": 8,
+    "fifth_reader_reversible_identity_edits": 6,
+    "native4_chord3_outer8_and_original_full_H_J_audit_retained": true,
+    "prefix_output_and_three_complete_stores": "fresh owned /tmp root/actual",
+    "native_binary_runtime_source_and_trace": "original ordinary DN work directory",
+    "original_minimum_prefix_disk_spare_bytes": 536870912,
+    "additional_packet_capacity_bytes": 122126336,
+    "native_active_phase_RAM_peak_bound_claimed": false,
+    "own_fixed_registry_modified": false,
+    "fifth_frontier_launcher_modified": false,
+    "new_controller_created": false,
+    "actual_lambda_one_source_available": false,
+    "accepted_actual_DN": false,
+    "continuous_certificate": false,
+    "complete_surface": false,
+    "original_scientific_bytes_modified": false
+  }
+}
