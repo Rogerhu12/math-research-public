@@ -66,6 +66,26 @@ function run(jets,budget,box,meta,bridge){
   const prefz=sub(z,mul(sub(end,q(1.12)),"1.000000013"));
   const prefixZ=add(mul(a,prefz),h);
   requireTrue(cmp(prefixZ,".63")>0,"whole retained prefix old-arm height separation");
+  // The final .186 of the true physical prefix is reached from the actual
+  // cut. Compare N at the cut with .5 er+ez, then transport the normal cone.
+  const k0=q("5.547266"),l=q(".186"),g=q("1.000000013");
+  const err=add(mul(".5",Va),add(mul(Zr,add(1,Va)),mul(Za,add(1,Vr))));
+  const jmax=mul(add(1,Va),add(1,Vr)),je=big(sub(jmax,1),sub(1,J));
+  requireTrue(cmp(add(sq(err),sq(je)),sq(".027"))<0,"cut conormal");
+  const sin035=sub(".035",div(mul(sq(".035"),".035"),6));
+  requireTrue(cmp(div(".027",sub("1.118",".027")),sin035)<0,"cut normal angle");
+  const rlo=mul(a,q(.6)),rhi=mul(A,q(.6)),zlo=sub(add(mul(a,z),h),waist),
+        zhi=sub(add(mul(A,add(field(box.cut_height_upper),V)),H),waist);
+  const axial=sub(div(add(rlo,mul(2,zlo)),"2.237"),mul(A,U));
+  const perp=add(div(big(sub(mul(2,rhi),zlo),sub(zhi,mul(2,rlo))),"2.236"),mul(A,U));
+  requireTrue(cmp(axial,".922")>0&&cmp(perp,".234")<0,"cut normal cone coordinates");
+  const arc=mul(l,g),beta=add(".035",mul(k0,arc)),b2=sq(beta),
+        cosB=sub(add(sub(1,div(b2,2)),div(sq(b2),24)),div(mul(b2,sq(b2)),720)),
+        sinB=mul(beta,add(sub(1,div(b2,6)),div(sq(b2),120)));
+  requireTrue(cmp(beta,"1.067")<0,"original normal turning");
+  const margin=sub(sub(mul(".922",cosB),mul(".234",sinB)),div(mul(A,mul(k0,sq(arc))),2));
+  requireTrue(cmp(margin,".139")>0,"true last prefix W support");
+  const nearz=sub(z,arc),nearr=add(add(c,U),arc),oldR=field(box.prefix_certified_radius_upper);
   const placements=[];
   for(const scale of [.985,1.015,1.045])for(const height of [-.225,-.175,-.125,-.085,-.055]){
     let n2=q(0),m2=q(0);
@@ -76,12 +96,16 @@ function run(jets,budget,box,meta,bridge){
       m2=big(m2,add(sq(add("2.194",rr)),sq(add(".233",zz))));
     }
     requireTrue(cmp(m2,sq("3.487"))<0,"complete tail vs R317 arms");
+    const npre=add(add(sq(mul(scale,oldR)),mul(mul(2,scale),mul(height,nearz))),sq(height));
+    const mpre=add(sq(add("2.194",mul(scale,nearr))),sq(add(add(".233",height),mul(scale,oldR))));
+    requireTrue(cmp(mpre,sq("3.708"))<0,"whole final .186 vs arms");
+    n2=big(n2,npre); m2=big(m2,mpre);
     placements.push({scale,height,norm_squared_upper:decimal(n2),mixed_squared_upper:decimal(m2),
       norm_gate_1p8795:cmp(n2,sq("1.8795"))<0});
   }
   requireTrue(placements.filter(x=>x.norm_gate_1p8795).length===13,"correct placements");
   return {tail_support:decimal(tail),cut_support:decimal(cut),cap_support:decimal(cap),
-    curvature_upper_display:decimal(k),tail_and_cap_z_lower:decimal(zfloor),whole_upper_z_lower:decimal(prefixZ),placements,
+    curvature_upper_display:decimal(k),tail_and_cap_z_lower:decimal(zfloor),whole_upper_z_lower:decimal(prefixZ),last_prefix_width:.186,last_prefix_W_lower:decimal(margin),placements,
     compare:"All assertions use exact integers; decimals display the exact rational comparisons."}
 }
 const files=[
