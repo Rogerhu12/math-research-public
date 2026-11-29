@@ -202,3 +202,7 @@
 ## R813：双真实肩的宏观剪切与全带双帽Codazzi种子
 
 [完整证明](R813-macroscopic-shear-across-both-shoulders-and-a-two-cap-Codazzi-initializer.md)从整个帽到帽带的真实Codazzi通量得两侧shear差>.73与必要max|m|>.32，含R809真实mixed g修正。固定g的Korn–Neumann投影同时解全域Codazzi/两帽traction，八个独立真实剪切矩可指定；零相为真实初始第二形，全相连续、没有切缝。Gauss、第三端分量、真实世界终姿/双period及全厚仍欠，70直接用该种子继续。
+
+## R804：预载双帽/完整中央及特定宏观x帽的两条严格障碍
+
+[完整38540B证明](R804-two-preloaded-regression-caps-common-SE3-and-the-entire-rectifying-middle.md)保新g的小幅双整帽、共同SE(3)、完整rectifying中央和真实Cauchy germs；真正mixed-type卷肩仍欠。宏观x柱帽闭guide有握>1.02/held>1.06及非零商距，但跨帽弦>1.07而材料路<.997排1e−6完成，独立C²母线传播又排整个指定平板柱帽类。旧输入从未运行，65已换R808新g。三原源全字保留；5701B源的r804_two_preloaded_regression_caps_and_four_end_poses.py为描述性恢复命名，不冒失记原名，完整身份不变。
