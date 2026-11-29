@@ -27,3 +27,7 @@ R1077§37非FF后立即实际pull --rebase：公共已读fb42b774a0c58ac14b612f7
 根逐式核Y₀(p)有向同源、权二G内点无零、Riemann–Roch插值与全部简单极；KS物理1/p、中心阶−(m+1)/(p+1)、邻点公共系数及cusp宽度/Fourier换框逐项保留。已知指定角非零仅在三项真实恒等中出现，不从总残数擅推中心非零。根审正文SHA256 4e6478dc35385545e59251eb235dfdc0e0767c1ac604b404adfa41ebe33e1fc6。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
 
 R295§48非FF后立即实际pull --rebase：公共已读c662bc47ab4c63f659a257f85b388b454e673922（2026-11-29 09:15:53 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 09:17:45 UTC：R295§49：原Rubin负一特化、精确参考刻度及四个物理Robert系数
+
+根独立核Λp与原反圆分负一特化、Kato15.9原r=1及有限Teich角、只作用系数的Frobenius、固定平滑30和17处18/17。手推同一180pF有限Fourier常数、严格LT的(q−1)首壳及Cartier参考单位，准确得到vA=vR17。四系数门与原强单位门等价，不宣称更弱或把每p非零提升为界。根审正文SHA256 838d66b686caa445acbaf8f8c03de6782e7182d45252148d8acda9c34c612686。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。

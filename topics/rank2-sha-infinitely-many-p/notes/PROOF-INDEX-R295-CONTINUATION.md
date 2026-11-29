@@ -125,3 +125,7 @@
 ### R295§48：真有向p同源上的原中心、指定角和完整cusp残数恒等
 
 在真有向同源曲线取目标H与无内点零的固定权二G，Riemann–Roch构造同一Wp使全部内点只剩simple pole。原中心项与已证非零的有符号指定角以准确物理系数相连，保留所有cusp Fourier项；尚需排除相消。 [同编号全文](../results/R295-original-s-inert-marked-poles-and-cartier-readers.md)。
+
+### R295§49：原Rubin负一特化、精确参考刻度及四个物理Robert系数
+
+Λp恰是原反圆支的负一特化；Kato原r=1有限角、系数Frobenius与真实周期给A(q⁻¹−1)的相对L值。全首层p分点Fourier恰读四个固定有理dlog的LT系数，参考首系数为单位；该充分门与原s_(p+1)单位等价，未把已证非零提升为估值上界。 [同编号全文](../results/R295-original-s-inert-marked-poles-and-cartier-readers.md)。

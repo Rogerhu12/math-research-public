@@ -9,14 +9,14 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-double-cm-and-finite-coleman.md)保至R295§47/R1077§33/R1078§26及全部归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
 
-- 最新实际pull --rebase：公开09:15:53 UTC/main c662bc47ab4c63f659a257f85b388b454e673922（2026-11-29），私库09:15:43 UTC/main e2c79217683ed6849955c5b8aecafd8daf42097f（2026-11-29）。
+- 最新实际pull --rebase：公开09:17:40 UTC/main 61197e3f268d826969552e7209cfc38e35d51dfd（2026-11-29），私库09:17:45 UTC/main dc0e8e5f01cbad30a45092bff1db1e4ba8aa2512（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse-index，后续pull不加depth1。原路径链接scratch/rank2-git-persistent-20261129-0827的public/private，工作树及refs持久；共享磁盘满使两objects整目录暂移/dev/shm/rank2-private-objects-20261129-0843及rank2-public-objects-20261129-0853。09:11断连重置shm后，09:15以blob:none部分克隆补回完整对象，保原已推refs/index/稿件；未手删pack。[环境旧记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 06:56–07:52曾因executor不可用错过07:48/07:49小时pull；已诚实记入上述完整H及log，恢复后继续实际两库pull。
-已推R295至§48、R1077至§37、R1078至§28。
+已推R295至§49、R1077至§37、R1078至§28。
 现继续双源真野Miller与新辅助射线；原q-log指定极及真实同源归一；七线同处配对与圆分导数。均未冒作完成。
 
-已根审待发布：checkpoints/root-reviewed-20261129-0853中的R295§49。新反圆BF混合行列式及负权中心斜率在各代理原独立稿，须逐式根审。
+已根审待发布：R1077§38真混合行列式。负权中心斜率、反号二阶和惰性双水平BSS稿在各代理原独立稿，继续逐式根审。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -33,9 +33,7 @@ E63两点由5/11二下降独立；κ=2−δ、D=252、h=D/κ。完整ε63、253�
 
 ## 原 S 的独立直接门
 
-R295续登记至§48。§§41–42把原F_p最大极经Cartier²压成固定空间的指定simple pole。§43全Hecke范数给原中心极限K_pJ′，固定cusp残数非零且各SS盘分别收敛。§44保完整循环同源迹、KS的1/p和反向指数分母。§45固定权25指定ξ⁻¹周期在固定正密度进展非零，全球换角不保估值。§46按相反CM型和共同Ω/√p归一用Waldspurger，付两个固定中心L因子非零；辅助7付每p的移动因子除有限深度非零。§47用两支在19的同一完整Euler、Igusa期和Strassmann，付原signed指定角在充分大偶深度非零；§48在真有向同源曲线上以目标H、权二G及同一Wp付原中心/指定角/cusp三项准确残数恒等，全部内点为simple pole；仍缺cusp相消排除。 [完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。
-
-
+R295至§49。[完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。§§41–44付原极的Cartier²、完整Hecke中心极限、各盘残数与反向分母。§§45–47付固定权25忠实角、相反CM型/共同Ω归一、辅助7/19及原signed指定角深层非零；非零不代估值上界。§48真有向同源的原中心/指定角/cusp三项准确残数恒等仍需排相消。§49原Rubin负一特化经Kato原r=1角及系数Frob等同相对L值；同一固定dlog在物理LT首层的四系数精度给原A赋值，参考首系数unit。四项不零等价旧s_(p+1)单位，未得到无穷p独立估值界。\n\n
 [R295](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md) 原固定 S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)、X=x³、s6=1。真正普通Katz平方及AH usual全Selmer给 2+corankSha≤2ordG；原J′_S(0)≠0即足够（有理非零，无需单位）。R300全p-core保真实S，不能换输入。
 §§8–9原principal B_r、全有限平坦X及全部共轭成本均已登记，仍不排除原指定J′为零；详细边界见上述完整H及同编号全文，后续接R295。
 

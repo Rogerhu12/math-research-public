@@ -708,3 +708,117 @@ $$
 Here $\pi_Q^*\operatorname{KS}(e_Q^2)=w_Q\,du/u$; keep the source ramification index in $w_Q$ and the actual source and target Tate parameters (root-of-unity factors included). The canonical and the $p$ other isogeny charts have their usual Tate transports; the formula does not erase a power of $p$ in the canonical chart. The possible cusp pole orders can grow linearly with $m$, even though all interior pole orders are one.
 
 Finally, $R_r(A)=D_r(A)/B_p(A)^n$ has the known nonzero-scalar limit $K_pJ'_p(0)$ on the residue-degree subsequence. Divide (1) by $c_{p,m}B_p(A)^n$ on that subsequence. This gives a characteristic-zero expression for the original high-jet limit whose only possible cancellation is now between the specified nonzero genuine angular sum and the explicit cusp Fourier sum. The identity alone gives no bound preventing such cancellation, and makes no new assertion of nonzero for $J_p'(0)$.
+
+## 49. The literal minus-one specialization of the original Rubin coefficient and its four Robert coefficients
+
+Let $p\ge11,\ p\equiv5\bmod6,\ p\ne17$, subject below to the positive-density progression when a prior nonvanishing is quoted. Fix $K=\mathbf Q(\sqrt{-3})$ and its given $p$-adic embedding, $q_0=p^2,\ d=p+1,\ \mathcal O=\mathbf Z_{p^2}$. We reserve $q_{\rm ac}$ for the anticyclotomic generator of R303 (12), $v_p(q_{\rm ac}-1)=1$. Write $\psi_j$ for the actual CM ideal character of $E_j,\ j=1,17$, and $\psi_j((b))=\varepsilon_j(b)b$ for generators prime to the appropriate conductor. We use one generator $F=34\sqrt{-3}$ of the common tame modulus, extending $\varepsilon_1$ to that modulus when necessary. Write $[x]$ for the Teichmüller lift of a nonzero residue in $\mathbf F_{p^2}$. The character $\Lambda_p((b))=(\bar b/b)[b/\bar b]$ is the one in the §46.
+
+### 49.1. The original one-variable Iwasawa specialization
+
+For each $j$ set
+$$
+ \Theta_j=[\,\psi_j/\bar\psi_j\bmod p\,],\qquad
+ \eta_{\rm pr}=(\psi_j/\bar\psi_j)/\Theta_j .
+$$
+These are equalities of $p$-adic characters. The first is a finite character of the tame ray $pF$, since its value at $(b)$ is $\varepsilon_j(b)^2[b/\bar b]$. The second is independent of $j$ (the two elliptic characters differ by a sixth-order character), and $\eta_{\rm pr}^{-1}=\Lambda_p$ on all prime-to-$pF$ ideals, hence for their $p$-adic realizations. In particular
+$$
+ \bar\psi_j\,\Theta_j=\psi_j\Lambda_p,\qquad
+ \psi_j\,\Theta_j^{-1}=\bar\psi_j\Lambda_p^{-1}.
+$$
+The special point on the original pro-$p$ anticyclotomic branch is $T_*=q_{\rm ac}^{-1}-1$. In R303's convention a specialization at $\chi$ tensors $T_j^{-1}(1)$, of character $\bar\psi_j$, with $\chi^{-1}$. Thus its specialized character here is precisely $\bar\psi_j\Lambda_p^{-1}$.
+
+Since R303 (25) gives $v_p\mathcal A_p(q_{\rm ac}^{dk}-1)=2v_pJ_p(k)$ for every positive integer $k$, continuity gives
+$$
+ v_p\mathcal A_p(T_*)=2v_pJ_p(-1/d).
+$$
+Indeed approximate $-1/d$ by positive $k\in\mathbf Z$ in $\mathbf Z_p$; each nonzero limit makes the valuation eventually constant, and a zero limit has valuations tending to infinity. If $J_p'(0)=0$, R303 (6) gives $T^4\mid\mathcal A_p(T)$ in the integral Iwasawa algebra, hence $v_p\mathcal A_p(T_*)\ge4$. Thus $v_p\mathcal A_p(T_*)<4$ implies the usual full Sha conclusion at $p$.
+
+### 49.2. One finite character on Kato's original weight-two elliptic motive
+
+Use Kato, Astérisque 295 (2004), §15.8 and Proposition 15.9, in particular (15.9.1–2) on pp.258–260, with $r=1$, the original $\psi_j$ and the finite Hecke character $\Theta_j$ on $K'=K(pF)$. In this convention the Betti/étale line $V(\psi_j)$ has arithmetic character $\psi_j^{-1}$ before the Tate twist; Kato §15.8 states the action on prime-to-$pF$ Frobenius explicitly. The class to which $\exp^*$ is applied is obtained from the original smoothed ray-class elliptic units by tensoring with the indicated Betti basis and applying $e_{\Theta_j^{-1}}=|G|^{-1}\sum_{\sigma\in G}\Theta_j(\sigma)\sigma$, $G=\operatorname{Gal}(K'/K)$, followed by finite-character descent. In particular the descended coefficient is $\bar\psi_j\Theta_j$: a $\Theta_j^{-1}$-eigenvector is invariant after tensoring with $\Theta_j$. The finite level has degree prime to $p$, since $|G|$ divides $|(\mathcal O_K/F)^\times|(p^2-1)$, with fixed tame prime divisors 2 and 3. This allows the normalized antisymmetrizing idempotent and descent integrally. Working at a common larger tame level for the reference only adds the Euler factor at 17. The same corestriction, specialization and tensor identities for the original full ray units are those of R303 §4.1. One may use the fixed smoothing ideal $(5)$: it is good and inert, $\psi_j((5))=-5,\ \Theta_j((5))=1$, so Kato's finite smoothing scalar is $25+5=30$, a unit at the primes considered. One need only divide after taking the indicated branch, exactly as in R303.
+
+There is a semilinear identification with the specialization in §49.1. Apply *coefficient* Frobenius $b\mapsto b^\sigma$ of $\mathcal O/\mathbf Z_p$ to the just described finite-character construction. This map is the identity on the input $\mathbf Z_p(1)$ Kummer cocycle of the ray units and on its Galois arguments. It sends scalar character values $\bar\psi_j\mapsto\psi_j,\ \Theta_j\mapsto\Theta_j^{-1}$. Consequently the resulting line has character $\psi_j\Theta_j^{-1}=\bar\psi_j\Lambda_p^{-1}$, not its inverse. On the full ray tower both constructions are the original identical Kummer class tensored with this character relative to the initial $\mathbf Z_p(1)$ twist. The two tensor lines with that character are identified by sending their chosen basis to the chosen basis; the Betti/Tate generators are primitive and coefficient Frobenius preserves primitivity. Functoriality of coefficient change, corestriction and restriction then gives the same localized class, up to the harmless generator units. In particular this operation neither applies complex conjugation to the points of the ray field nor replaces the variable $g$ by $g^{-1}$. Bloch–Kato maps commute with this coefficient change. The integral map $F_\theta$ of R303 (9) identifies the two local character lines for $j=17,1$, also after the coefficient Frobenius, since $\theta$ and its conjugate are both units.
+
+For more detail on the scalar read by $\exp^*$, Kato's Proposition 15.9 gives an actual algebraic element $z_j\in S(\psi_j)\otimes_K K'$ after the local exponential. Its period read is
+$$
+   \sum_{\sigma\in G}\Theta_j(\sigma)
+               \operatorname{per}_{\psi_j}(\sigma z_j)
+      = L_{pF}(\bar\psi_j\Theta_j,1)\,\gamma_j .
+$$
+Use the original Néron differential and the same primitive CM Betti generator as in R303, for which $\operatorname{per}_{\psi_j}(\omega_j)$ evaluates to $\varpi_j$ on that generator. The degree-one maps are precisely the ordinary integration map in Kato §15.8; changing from the canonical CM-pair to the indicated curve at the common tame modulus changes the relative integral generator by a $p$-unit, as in R303 §4.2. In a common completion of $K'$ evaluate this finite sum on these bases. Dividing by $|G|$ is a unit. If one descends from that completion and trivializes the rank-one de Rham line of the finite-character twist, the two local finite characters $\Theta_1,\Theta_{17}$ are identical: $F_\theta$ is defined over $K_p$ and gives equality of the two local elliptic characters. The same finite extension, the same scalar resolvent and the same vector may be used on both lines, so no valuation of a Gauss sum remains in their ratio. Equivalently compare the undescended displayed finite sums in the common completion itself. Restriction of a descended class is identified after multiplying by the same unit group order and the same finite character generator; hence this comparison computes the same ratio. Coefficient Frobenius is isometric and does not change its valuation. The differential factor $\theta^{\pm1}$ in the ratio is a unit. There is no factorial or extra Tate period at $r=1$. The $p$ factor is already absent on both sides since $\Lambda_p$ has conductor $p$. The reference's deletion at the good inert 17 costs $1+1/17=18/17$, since $\psi_1((17))=-17,\Theta_1((17))=1$; this too is a unit here.
+
+Thus if the reference read is nonzero the actual unit-coefficient identity of R303 (16), specialized at $T_*$ and with the same exponential on both sides, gives
+$$
+ \boxed{\quad
+   v_p\mathcal A_p(T_*)=
+     v_p\!\left(
+       {L(\psi_{17}\Lambda_p,1)/\varpi_{17}
+          \over L(\psi_1\Lambda_p,1)/\varpi_1}
+     \right) .\quad}                                                    \tag{49.A}
+$$
+The period quotients are algebraic inside the chosen realization, by precisely the displayed finite-character formula. On the progression in the §46 the numerator is nonzero. This alone forces the local reference exponential and $\mathcal A_p(T_*)$ both to be nonzero by the same class equality. The elementary calculation below also supplies direct nonzero for the reference, with its exact local valuation.
+
+### 49.3. Fixed Robert functions and first-layer additive points
+
+There is an independent explicit formula for the right side of (49.A). It also fixes the conductor scaling. On $E_j=\mathbf C/(\varpi_j\mathcal O_K)$ take the meromorphic logarithmic derivative
+$$
+   g_{5,j}(z)=25\,\zeta_j(z)-5\,\zeta_j(5z)
+             =25E^*_{1,j}(z)-5E^*_{1,j}(5z).
+$$
+The quasi-periods cancel. It is $d\log(\sigma_j(z)^{25}/\sigma_j(5z))/\omega_j$; multiplication by an arbitrary normalization constant has no effect. The indicated function inside the logarithmic derivative is elliptic (including its signs), with divisor supported on $E_j[5]$, and integral good logarithmic differential away from the fixed primes. Its physical rescaling under $F_\theta$ is a $p$-unit and can equivalently be retained on each curve separately.
+
+Write $\alpha_j=\varpi_j/(pF)\bmod\varpi_j\mathcal O_K=P_j+T_j$, where $P_j$ is the primitive $p$-part and $T_j$ the primitive $F$-part. These are actual CRT summands, so the $F$-label changes only through $p^{-1}\bmod F$. The scalar $T_j$ here denotes a point only within this finite-sum calculation. Define the analytic function on the formal disk at the identity
+$$
+     f_j(Z)=\sum_{a\in(\mathcal O_K/F)^\times}
+               \varepsilon_j(a)\,g_{5,j}(Z+[a]T_j).
+$$
+There are only finitely many possible such tame functions as $p$ varies. The translates are regular integrally there outside fixed primes: primitive prime-to-$p$ $F$-torsion is disjoint in reduction from the 5-torsion divisor. All coefficients below are integral over the unramified field of tame definition.
+
+Indeed $\bar\psi_j((b))\Theta_j((b))/N b
+       =\varepsilon_j(b)[b/\bar b]/b$. Decompose the Hecke–Eisenstein series at its center into the nonzero invertible classes modulo $pF$, by Hecke regularization at the value of convergence continuation. The partial sums are the completed $E_1^*$ for this lattice. The complex scaling $\mathcal O_K\to\varpi_j\mathcal O_K$ makes the common factor $(6pF)^{-1}$ in $L_{pF}/\varpi_j$. Smoothing by $25E_1^*(z)-5E_1^*(5z)$ multiplies the full character sum by $30$: multiplication by 5 permutes the labels and its character weight is $\varepsilon_j(5)[5/\bar5]=-1$. These are also exactly the CM-pair calculation in Kato (15.9.1) with $\mathfrak a=(5)$. It follows that
+$$
+  180pF\,{L_{pF}(\psi_j\Lambda_p,1)\over\varpi_j}
+     = \sum_{u\in\mathbf F_{p^2}^{\times}}[u]^{\,1-p} f_j([u]P_j).
+                                                                    \tag{49.B}
+$$
+In $[u]P_j$ the notation is scalar multiplication on $p$-torsion via $\mathcal O_K/p$, independent of the chosen integral lift. The exponent $1-p$ comes from the *residue* character $b/\bar b$, and the tame weight in $f_j$ is $\varepsilon_j$, not $\bar\varepsilon_j$. The factor six divides out the common global units. In particular (B) uses the full first $p$-division fibre and the full original tame ray.
+
+### 49.4. Exact series and reference valuation
+
+Use an integral strictly identified Lubin–Tate coordinate $s$ on the equianharmonic height-two formal group with
+$$
+     [-p]s=-ps+s^{q_0},\qquad [v]s=v s\quad(v\in\mu_{q_0-1}).
+$$
+An isomorphism to this Lubin–Tate group exists for the $\mathcal O$-module of the good CM curve: $[-p]$ reduces to the $q_0$-power Frobenius on $E_j$, since the inert good elliptic curve has trace zero, and an integral starting parameter over $\mathbf Z_p$ has the same reduction. Lubin–Tate's strict isomorphism for two series for the same uniformizer gives the specified coordinate, using $F_\theta$ for compatible coordinates if desired. The Teich linear maps commute with $-ps+s^{q_0}$ and are the unique lifts with the indicated tangent multiplier. Write $\omega_j=\ell'_j(s)ds$ with leading coefficient one (or a fixed unit if changed); $\ell'_j\equiv1\bmod p$. Indeed differentiation of the formal logarithm identity yields $\ell'_j(s)=(1-p s^{q_0-1})\ell'_j(-ps+s^{q_0})$, and reduction forces a power series with constant term one to equal its substitution at $s^{q_0}$, hence to be constant.
+
+Write $f_j(s)=\sum_{\ell\ge0}a_{j,\ell}s^\ell$, and $s_j=s(P_j)$, so $s_j^{q_0-1}=p$. Orthogonality over the full Teich group in (49.B) gives exactly
+$$
+ 180pF\,{L_{pF}(\psi_j\Lambda_p,1)\over\varpi_j}
+   =(q_0-1)s_j^{p-1}\,{\mathcal R}_{j,p},\qquad
+ {\mathcal R}_{j,p}=\sum_{v\ge0}p^v
+                     a_{j,p-1+v(q_0-1)} .                         \tag{49.C}
+$$
+All series converge absolutely $p$-adically; this equality does not require a truncated formal logarithm at its convergence boundary. Both $s_j^{p-1}$ have valuation $1/d$, and the identical conductor factor $p$ on the left must be kept before taking the ratio.
+
+There is an actual unit in the reference $\mathcal R_{1,p}$ outside fixed primes. Modulo $p$ its first coefficient is read by the Cartier operator on the meromorphic differential $f_1\omega_1$ at zero, because $\ell'_1\equiv1$. Cartier fixes logarithmic differentials of rational functions and is inverse-Frobenius-semilinear in scalars; the unit norm characters satisfy $\varepsilon_1^{1/p}=\bar\varepsilon_1$. Hence $a_{1,p-1}$ is, up to the fixed frame unit, the $p$-th power of the residue-field value of
+$\sum_{a}\bar\varepsilon_1(a)g_{5,1}([a]T_1)$ at zero. The same unsupplemented Hecke–Eisenstein sum at modulus $F$, this time with the standard weight $\varepsilon_1^{-1}$, expresses that number as $180F L_F(\bar\psi_1,1)/\varpi_1$ times a sixth root of unity from reindexing $T_1=p^{-1}\varpi_1/F$. In fact $L(\bar\psi_1,1)=L(\psi_1,1)$ by conjugating ideals. R302 gives $L(\psi_1,1)/\varpi_1=(1-\omega)/6$; the only added deletion is $18/17$. All displayed factors are units for our primes. Identically the first-coefficient test for $j=17$ reduces to the ordinary $L(\psi_{17},1)=0$ with its conjugated tame coefficients. It follows, for the chosen normalization, that
+$$
+ v_p(\mathcal R_{1,p})=0,\quad
+ v_p\bigl(L_{pF}(\psi_1\Lambda_p,1)/\varpi_1\bigr)=1/d-1,\quad
+ v_p(\mathcal A_p(T_*))=v_p(\mathcal R_{17,p}).
+$$
+The first equality is stronger than just reference nonzero. All the finite-character and CM periods common to the ratio have been accounted for.
+
+Combining these formulas gives the finite, original sufficient certificate
+$$
+ \boxed{\quad
+ \sum_{v=0}^{3}p^v a_{17,p-1+v(p^2-1)}
+             \not\equiv0\pmod {p^4}
+ \quad\Longrightarrow\quad
+ J'_p(0)\ne0\quad\Longrightarrow\quad
+ \Sha(E_{17}/\mathbf Q)[p^\infty]\ \text{is finite}.
+ \quad}
+$$
+The untouched tail is in $p^4$. R303 additionally implies that the valuation of the full $\mathcal R_{17,p}$ is even when finite and at least two from the known central vanishing and its integral Iwasawa order. Thus a successful certificate has valuation exactly two. In fact R301 (24), evaluated at the unit $-1/d$, identifies this test with the original first-coefficient unit condition $s_{p+1}\in\mathbf Z_p^\times$. The different feature is its expression by four coefficients of finitely many fixed rational logarithmic derivatives on the physical CM curve. On the progression with §46’s opposite-torus nonvanishing, the full $\mathcal R_{17,p}$ is nonzero. That statement provides no uniform upper bound of three on its valuation. Establishing such a bound at infinitely many distinct $p$, or reaching $J'_p(0)\ne0$ by the other original readers, is still required.
+
+Primary source: K. Kato, “$p$-adic Hodge theory and values of zeta functions of modular forms”, Astérisque 295 (2004), §15.8 and Proposition 15.9, in particular (15.9.1)–(15.9.2), pp.257–260, https://archive.numdam.org/item/AST_2004__295__117_0.pdf . The original integral local isomorphism, primitive coefficient and positive-weight valuation identity are R303 (9), (16), (25).
