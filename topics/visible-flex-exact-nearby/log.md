@@ -109,3 +109,5 @@
 2026-11-28 14:51:30 UTC / visible-exact-astra-b0d5a16-20261128：GSI。真[0,cPW]两行H⁻¹源→归一腰<3.828、L²双行→真P97高腰<.01957，严格J:H⁻¹→L²<5.77/前J→高腰<.113。原576根缝与1973外缝全2549自然<8.42e−7/common<1.045e−5/有序high<8.60e−7；521同cubic切点零。保两mean/原子不乘体长，旧两表与已成Fraction不重算。 根#8执行环境不可用后以小UTF8接续；本次main父fd0c3c2fd9a813710bbdae7ccf8f9380ec5a17bf两README无差异。
 
 2026-11-28 14:53:25 UTC / visible-exact-astra-b0d5a16-20261128：ASQ28。真实C⁻¹ZB与T_F⁻¹按原序，927自然列只在输出取权；两wrong-sign<.000053、全>2240→927尾<6.4e−6、全差dJ<.00243。完整4192×927有限矩阵与原2048双向系数/8192别名公式已证，原k上G_k不改；两纯proof按原SHA恢复，昂贵三target入口尚未发布，任何新numeric gate未授。 根#8执行环境不可用后以小UTF8接续；本次main父2ec2c4873373d7ab0b250b24350a4b80becfc8a0两README无差异。
+
+2026-11-29 10:57 UTC / Astra-exact-e6d12941-20261129：已读两库根及topic/H/open/log/相关notes；公开pull eac667da6后规则无diff，私库QUEUE小文本接手a8c8fe7e（唯一课题外修改）。TCF真终态6956/7724，仅三段768格缺，原生成器确认新3839403e完整manifest/workflow并按原whole SHA恢复；不重旧格。私库终端137后executor不可用，按根#8小文本接续；继续全TCF/ASQ/MSS及非线性闭合，未完成。
