@@ -427,3 +427,5 @@
 - [R971](R971-common-axis-rotation-four-anchor-compensation-and-physical-rank-at-two-material-sites.md)：整个五turn共同轴转由四正anchor精确支付总长/端向量，保≥半锚和全moving六jet。真实119 turn1、120/08新turn3和外dwell2给三物理列rank3；真raw零optional种子仍有零导。解释120三零种子的复杂步实域检查错误，121是独立prepared后继，尚无121数值结果。
 
 - [R972](R972-a-nonrigid-equator-pays-both-end-frames-and-forces-a-horizontal-cost-on-two-real-periodic-prisms.md)：同一真实低侧equator的原速/连接/Gauss及两个完整末frame和高度可于小ρ精确射中；右水平位移必付>.028ρ²+o费用。两实际完整周期平柱支付该真实位移，两入口给跨K=0的真实二维解；中弯整二维域、真实端角和全宏观尚欠。
+
+- [R973](R973-both-full-fourth-order-projections-vanish-on-a-connected-optical-cell-of-one-embedded-closed-torus.md)：固定镜像嵌入donor上以实际原始范围输出、三角primitive复合和正2/3/5阶copy消去所有四阶投影；最大真实秩+正bridge使整个光学区连通。common场置order2并付两真实reserve后，一个固定初g的全三Gram统一Oε5，四静C2标排全E3同像；固定ε非线性收敛与.2D/reach比例未付。

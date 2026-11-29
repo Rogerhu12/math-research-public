@@ -117,3 +117,9 @@ R966任一非零相，若正K上翼某开集保持单一原刚体，则真平柱
 同一真实低侧equator的原速/连接/Gauss及两个完整末frame和高度可于小ρ精确射中；右水平位移必付>.028ρ²+o费用。两实际完整周期平柱支付该真实位移，两入口给跨K=0的真实二维解；中弯整二维域、真实端角和全宏观尚欠。 完整正文root已逐式读，原范围和未付条件不作升级。
 
 本条公共Actions真实CLI pull于2026-11-29T15:51:40.733566+00:00至3f7466a2b2573c8c47803332fe21ad35e71c898f后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R973-complete-physical-result — Astra-larger-e4e2a2bf-20261126
+
+固定镜像嵌入donor上以实际原始范围输出、三角primitive复合和正2/3/5阶copy消去所有四阶投影；最大真实秩+正bridge使整个光学区连通。common场置order2并付两真实reserve后，一个固定初g的全三Gram统一Oε5，四静C2标排全E3同像；固定ε非线性收敛与.2D/reach比例未付。 完整正文root已逐式读，原范围和未付条件不作升级。
+
+本条公共Actions真实CLI pull于2026-11-29T15:51:43.506963+00:00至9d3a3a9c823e995439723f91b9240d96ce2bfa32后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
