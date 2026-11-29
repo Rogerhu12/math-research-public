@@ -1,0 +1,42 @@
+{
+  "science": {
+    "run_id": 46290924758,
+    "job_id": 141434115316,
+    "head_sha": "fc39417ccc7f9a8419e5f9f23c4b2c7e563e4ce6",
+    "naturally_completed_at": "2026-11-29T19:08:38Z",
+    "expected_conclusion": "success",
+    "artifact_id": 15324953064,
+    "artifact_bytes": 63117068920,
+    "artifact_sha256": "68dfe55e9dc490b8fac6955ad8d75dc07ef5f6de11549683da245ae41d598cb7"
+  },
+  "previous_request": {
+    "bytes": 37872,
+    "sha256": "818385888c82433d9b3a545eb346dec9686e8d891ae3688221b36e225a1a9bc3"
+  },
+  "original_terminal": {
+    "bytes": 5715,
+    "sha256": "235523e6be7e5415677e90dbf6f5a943825a5356b22c8742c3f5cb333aaa3f79"
+  },
+  "count": 91278,
+  "published_metadata": {
+    "path": "topics/visible-flex-new-mechanism/computations/r827-actual161-complete-material-operand-metadata-20261129.json",
+    "bytes": 3056,
+    "sha256": "fd8a3949b191e2895af2143a7ef7108d362617b683ed9f0c5ae708a52221d44d"
+  },
+  "metadata": {
+    "run_id": 46301891378,
+    "job_id": 141468431573,
+    "head_sha": "15634eef318e244e5e513a20b396bc70973a4834",
+    "naturally_completed_at": "2026-11-29T19:54:29Z",
+    "expected_conclusion": "success",
+    "artifact_id": 15327140815,
+    "artifact_bytes": 94575158,
+    "artifact_sha256": "15fab9ef745b6f479f87cc8d18274b994cc6276fb55eb088427a1c90b33a61d0"
+  },
+  "metadata_member": {
+    "bytes": 10701,
+    "sha256": "5d3e56a8778241226e9af3d8ed0ae03264f975e711419a11e5d2071904a5d512"
+  },
+  "original_exact_frontier": {"key":[1.0,5,1,"validation",2,{"dtype":"<f8","sha256":"09cca1d41da7f007e5fac603b209ce7168beaaa97290ff7422963b1643305729","shape":[1623]},{"dtype":"<f8","sha256":"f8c9b4ebc6dd0d0dfd1543d3983a5f8426fdc859680116fdf3f1253a64f6f19c","shape":[6]},{"dtype":"<f8","sha256":"360c312014ee55f978ae016277dc4450c753557c0d4a1bb911c29fc572829351","shape":[55]}],"kind":"r805_exact_original_Cartesian_block_with_partial_full_label_inheritance","run":"46290924758-1"},
+  "complete_published_marker": {"accepted":1,"all_leaves":1607,"appendices":{"all-file-sha256.json":{"bytes":20080588,"sha256":"3cd4df7da6cff19806ebea132a5ff8da49537f1b8633a12e01d62b0723393d00"},"all-paid-native-headers.json":{"bytes":46619918,"sha256":"b8a629a05b56b128c1222ea85caaab8f21d0044f8f2e15a27c593bb76156470a"},"complete-cost-groups.json":{"bytes":58563,"sha256":"38453a96ba485430cd1a5c6d5dae64bef8e52ff93df978511d0884bfb94bebcf"},"complete-zip-central-directory.json":{"bytes":20685174,"sha256":"c5ba4c2154e191f5086b043f34a5d5532df0174018a5ae64b2fc11ed6eb30710"},"new-deferred-and-failed-transactions.json":{"bytes":3,"sha256":"37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"}},"current":{"dtype":"<f8","sha256":"b07e50bd73644063ba2da890d7047e59fef4e32116bdba5ce32ee071712e27d7","shape":[3269]},"exact_next":{"key":[1.0,5,1,"validation",2,{"dtype":"<f8","sha256":"09cca1d41da7f007e5fac603b209ce7168beaaa97290ff7422963b1643305729","shape":[1623]},{"dtype":"<f8","sha256":"f8c9b4ebc6dd0d0dfd1543d3983a5f8426fdc859680116fdf3f1253a64f6f19c","shape":[6]},{"dtype":"<f8","sha256":"360c312014ee55f978ae016277dc4450c753557c0d4a1bb911c29fc572829351","shape":[55]}],"kind":"r805_exact_original_Cartesian_block_with_partial_full_label_inheritance","run":"46290924758-1"},"expanded_bytes":63728899341,"native_paid":91278,"native_roots":{"continuation.json":{"bytes":231516,"sha256":"fdfb0560765be8f2432232e0c784628e15aa69eb1137cc5b430ded84a81c3196"},"cost.jsonl":{"bytes":81891791,"sha256":"90c126a008dbf4cde006b36d79fdd3b6788f74f769077d9afac247277bfb4b9e"},"input-identity.json":{"bytes":9414,"sha256":"698a8e373696b0b3fdc5d1dacb6313091f295b85021f7139d382ff48810c54de"},"original-parent-costs-and-independent-frontiers.json":{"bytes":883,"sha256":"9496c5f56db95ec5048726077ad2f2eb3639319a34867f96dde40ac21bdea35e"},"terminal.json":{"bytes":5715,"sha256":"235523e6be7e5415677e90dbf6f5a943825a5356b22c8742c3f5cb333aaa3f79"}},"new_leaves":32,"new_paid":30589,"open_at_eof":[],"printed":{"bytes":5715,"sha256":"235523e6be7e5415677e90dbf6f5a943825a5356b22c8742c3f5cb333aaa3f79"},"provider_member":{"bytes":10701,"sha256":"5d3e56a8778241226e9af3d8ed0ae03264f975e711419a11e5d2071904a5d512"},"scientific_evaluations":0,"source":{"artifact_bytes":63117068920,"artifact_id":15324953064,"artifact_sha256":"68dfe55e9dc490b8fac6955ad8d75dc07ef5f6de11549683da245ae41d598cb7","expected_conclusion":"success","head_sha":"fc39417ccc7f9a8419e5f9f23c4b2c7e563e4ce6","job_id":141434115316,"naturally_completed_at":"2026-11-29T19:08:38Z","run_id":46290924758},"source_request":{"bytes":37872,"sha256":"818385888c82433d9b3a545eb346dec9686e8d891ae3688221b36e225a1a9bc3"},"terminal_deferred":[],"total_files":91448,"whole":{"additional_attempts":0,"bytes":63117068920,"directory_bytes":26481904,"directory_ranges":27,"local_zip_bytes":0,"maximum_range":33554432,"ordered_full_zip_passes":1,"receive_hash_and_extract_seconds":1015.684156996,"sha256":"68dfe55e9dc490b8fac6955ad8d75dc07ef5f6de11549683da245ae41d598cb7","strong_etag":"\"0x8DF4E4C2965443C\"","successful_ranges":1882,"workers":8}}
+}
