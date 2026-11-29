@@ -82,11 +82,18 @@ jobs:
           run-id: 46280859629
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/selected-complete-field
+      - name: Restore the exact physical coordinate chart used by the selected field
+        uses: actions/download-artifact@v4
+        with:
+          name: held10-slow36-cartesian-46279038895-1
+          run-id: 46279038895
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/selected-native-input
       - name: Continue the complete original BVP, native design DN and same-metric first refinement
         run: |
           set -euo pipefail
           rules="$RUNNER_TEMP/slow36-leaf-bvp-rules"
-          setsid --wait timeout --kill-after=30s 315m python -u "$TOPIC/scripts/resume_f9f458c8_gauge_ci.py" --repo "$GITHUB_WORKSPACE" --work "$RUNNER_TEMP/slow36-leaf-bvp-physics" --save "$RUNNER_TEMP/slow36-leaf-bvp-fields" --slow36 --original-leaf "$RUNNER_TEMP/selected-complete-field/original-middle60_s18" &
+          setsid --wait timeout --kill-after=30s 315m python -u "$TOPIC/scripts/resume_f9f458c8_gauge_ci.py" --repo "$GITHUB_WORKSPACE" --work "$RUNNER_TEMP/slow36-leaf-bvp-physics" --save "$RUNNER_TEMP/slow36-leaf-bvp-fields" --slow36 --original-leaf "$RUNNER_TEMP/selected-complete-field/original-middle60_s18" --leaf-chart "$RUNNER_TEMP/selected-native-input/chart.json" &
           science=$!
           (
             while sleep 3000; do

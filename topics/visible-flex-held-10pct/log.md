@@ -382,3 +382,8 @@ Slow36+B真实run46276621039/job141389201089，head ec0915db8a59689492225c025684
 - 从正式只读job141396780193登记原q20全部20步的实质结论：连续下降、1/32与1/16小步、A/D正常、cond约1e11；原1e−9验收仍未过，不推断坏方向。
 - 添加课题外.github/workflows/held10-q20-direction.yml，只读既有完整检查点、原J与原Riccati一次、精确dyadic核全部6960行并重放第19步；零Newton更新，当前q20续算保持。
 - 继续真实新场原全Newton、完整尾与固定g精化；此诊断不作收尾。
+
+### 2026-11-29 16:01 UTC — Astra-held10-f9f458c8-20261129
+- 原叶片首接续run46281207002在Newton前由身份门拒绝：端口相同，fresh chart69a3…不同于初场dc85…；不当作科学失败，原可行场保留。
+- 修共同driver和课题外held10-slow36-leaf-bvp.yml，恢复原实际artifact字面chart并以--leaf-chart贯穿原求解/后续DN/首fixed；独立记录fresh/activeSHA，不放宽身份或验收、不重生冷场。
+- q20方向检查真实run46281436958/job141404314802已启动；继续全问题。

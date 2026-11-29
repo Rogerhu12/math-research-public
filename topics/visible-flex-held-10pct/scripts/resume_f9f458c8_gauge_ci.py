@@ -57,6 +57,7 @@ def main():
     parser.add_argument("--save",type=Path)
     parser.add_argument("--cold-input",type=Path)
     parser.add_argument("--original-leaf",type=Path,help="Original-window complete physical initial field and native-leaf.json directory")
+    parser.add_argument("--leaf-chart",type=Path,help="Exact saved coordinate chart of the complete leaf field")
     parser.add_argument("--slow36",action="store_true",help="Use the slow36 radial profile and the R119-B physical nucleus")
     args=parser.parse_args()
     if args.cold_input:
@@ -129,6 +130,17 @@ def main():
     profile_path=work/"gauge-profile.json"
     write(profile_path,profile)
     chart=work/"inputs/reference/chart.json"
+    if args.original_leaf:
+        if args.leaf_chart is None:
+            raise ValueError("An adopted leaf requires its saved coordinate chart")
+        inherited=read(args.original_leaf.resolve()/"native-leaf.json")
+        chart_source=args.leaf_chart.resolve()
+        if digest(chart_source)!=inherited["source_chart_sha256"]:
+            raise ValueError("Saved chart differs from the chart of the actual initial field")
+        state["regenerated_reference_chart_sha256"]=digest(chart)
+        chart=work/"adopted-leaf-chart.json"
+        shutil.copyfile(chart_source,chart)
+        state["active_leaf_chart_sha256"]=digest(chart)
     bridge=work/"runtime-source/bundle/topics/visible-flex-larger-amplitude/computations/root_short_bridge.py"
     port=work/"m24-linear-port.json"
     baseline=work/"m24-tail-settings.json"
@@ -229,6 +241,7 @@ def main():
                 artifact("adopted-initial",[initial,directory/"native-leaf.json",config,profile_path,chart,port,baseline])
                 state["complete_initial_leaf"]=dict(label=leaf["label"],raw_sha256=digest(initial),
                     previous_full_rms=leaf["full"]["full_rms_max"],physical_inlet_modes=inlet,
+                    actual_port_cut=read(port)["cut"],
                     record_sha256=digest(folder/"native-leaf.json"))
                 print(json.dumps({"original_full_field":state["complete_initial_leaf"]}),flush=True)
             elif initial is None:

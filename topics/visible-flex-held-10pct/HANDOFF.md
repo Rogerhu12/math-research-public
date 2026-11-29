@@ -41,7 +41,7 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129。
 
 [Cartesian原生全场对比](notes/2026-11-29-f9f458c8-native-cartesian-full-domain.md) run46279038895/job141396779929真返：首12格峰RMS304.1745→186.2719、入口2.78e−17→0，但未改402格仍92原Frenet失败（12–15、17–86、104–121），全RMS=null；物理出口2.5739e−6未过门，Newton=0。完整原/候选raw和97BC保artifact15317680468，原raw SHA7d848636e35eab5ef8885a8449408e5a508965d6c9201186ffb12ea9a2b5286d；不再把局部改好当全可行。
 
-[原χ全域叶片](notes/2026-11-29-f9f458c8-numeric-slow36-native-leaves.md) run46280859629/job141402470040真success：两支μ=χ[.6+.4W(s;.01,.06或.18)]均全414格原五点域过、97BC入口0/物理2.52355e−16，但全RMS79.0959491540未过2e−7。唯一选原s18完整raw SHAe62cf967d85d70106995ce3f20604ab1b380d4f3277ae0bf4ecba8c88eda981c，artifact15318176381；新held10-slow36-leaf-bvp.yml直接原全Newton→真DN→同g首fixed，不重复Gwarm。实际runner pull双规则读头95fdfd3413434c413a493f5b29f6d5229c045b60、0b8d599b30225f050626bffe48d8cd6a56dc6ab3；本地缺口不混同。
+[原χ全域叶片](notes/2026-11-29-f9f458c8-numeric-slow36-native-leaves.md) run46280859629/job141402470040真success：两支μ=χ[.6+.4W(s;.01,.06或.18)]均全414格原五点域过、97BC入口0/物理2.52355e−16，但全RMS79.0959491540未过2e−7。唯一选原s18完整raw SHAe62cf967d85d70106995ce3f20604ab1b380d4f3277ae0bf4ecba8c88eda981c，artifact15318176381；首续算run46281207002在Newton前因fresh图SHA不同被身份门拦；修为同artifact字面原图dc85…的--leaf-chart，再原全Newton→真DN→同g首fixed，不重复Gwarm。实际runner pull双规则读头95fdfd3413434c413a493f5b29f6d5229c045b60、0b8d599b30225f050626bffe48d8cd6a56dc6ab3；本地缺口不混同。
 
 ## 正在执行与下一步
 
