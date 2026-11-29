@@ -44,3 +44,5 @@ R873 assignedterminal: rational multi-anchor/wholeimage box certificate for allE
 No redoR848/R851tiny3marks conditionalδE or no-markδE0; no reopenR299/R302/R309/R317/R319. Advance realinputs and all unpaid operations until README genuinely met.
 
 R870 gives the full one-sided smooth rim-jet restrictions and constructs a different positive material with an exact inner Enneper collar, preserving the true meridian-length design and the outer material. The two interval kernels compute the enclosed true radius/length, complete physical jets and every design direction with the flat cutoff. Global closed-shell/reach/macroscopic conditions remain to solve.
+
+R871 constructs four independent smooth nonanalytic true isometric bendings on one full larger Enneper disk, with the entire inner disk/open margin fixed. Strict hyperbolic estimates give nonzero real output at two transverse outer crossings; one global frame yields embedded small-amplitude families. Exact dyadic characteristic kernels retain every cell and all true outer six traces. The closed outer extension, uniform tube and macroscopic displacement still require a global solution.

@@ -271,3 +271,5 @@
 - [R869 — A uniform angular analytic strip forces the Enneper continuation; a fixed-strip bounded-H class has a positive Gauss-defect gap](results/R869-a-uniform-angular-strip-forces-the-Enneper-continuation.md)
 
 - [R870 — All one-sided Enneper rim jets; a genuinely compatible positive inner material collar and full world/control jets](results/R870-all-one-sided-Enneper-rim-jets-and-a-compatible-inner-metric-collar.md)
+
+- [R871 — Four localized smooth nonanalytic isometric Enneper bendings with the entire inner disk fixed and true outer six-jet traces](results/R871-four-localized-isometric-Enneper-bendings-with-the-entire-inner-disk-fixed.md)

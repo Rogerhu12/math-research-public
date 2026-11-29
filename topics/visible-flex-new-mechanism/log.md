@@ -529,3 +529,7 @@ R869 proves uniqueness for a genuine uniformly positive angular analytic strip b
 ## 2026-11-29 10:40:52 UTC｜R870：真正相容的内 Enneper 度量和物理全导数
 
 R870 gives the full one-sided smooth rim-jet restrictions and constructs a different positive material with an exact inner Enneper collar, preserving the true meridian-length design and the outer material. The two interval kernels compute the enclosed true radius/length, complete physical jets and every design direction with the flat cutoff. Global closed-shell/reach/macroscopic conditions remain to solve.
+
+## 2026-11-29 10:41:58 UTC｜R871：保持整个内盘的四个真实光滑等距弯曲
+
+R871 constructs four independent smooth nonanalytic true isometric bendings on one full larger Enneper disk, with the entire inner disk/open margin fixed. Strict hyperbolic estimates give nonzero real output at two transverse outer crossings; one global frame yields embedded small-amplitude families. Exact dyadic characteristic kernels retain every cell and all true outer six traces. The closed outer extension, uniform tube and macroscopic displacement still require a global solution.
