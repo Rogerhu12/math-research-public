@@ -259,3 +259,7 @@
 ## R920 — 真退支撑端盖与完整厚腰
 
 [完整证明](R920-a-retreated-independent-cap-preserves-the-rigid-end-wedges-and-the-full-thick-waist.md)，22567B/Git67b839b17d23600d9478bd76180790fd2964e7b7。保R915同初g/中段/两腔，以单一真实缩短根选新帽；整刚端Cauchy楔在帽支撑外，所有锁点到完整帽的真实弦不增。真完整闭腰全部3Gram及自身r1、初D0<32.78/固定握/whole held>6.89与含反射非全等见各自适用条件。余肩两Gram、全域嵌入/法管/实际period未付；有限位置source与理想弧分列。
+
+## R921 — 同一退帽输入的真三维固定横坐标接头
+
+[完整证明](R921-every-retreated-cap-shoulder-has-a-clamped-three-dimensional-transfer-at-its-original-fixed-abscissa-speed.md)，22155B/Git34b56d87a18892e5bbfd9eeed4815f0788bc6ab0。真实旧弧/新端弦余>.048、完整轴向>4.606，严格凸三参数root对两种纵向差都给ρ>0与强C²时程。两真边全部2jet及完整横向速度、whole held>6.89和指定全闭厚腰同场成立。一般肩两余Gram/全嵌入/法管和必要锁区仍待解，未宣称完成。新的全肩Gauss像边界限制正在独立核对，114尚未运行。
