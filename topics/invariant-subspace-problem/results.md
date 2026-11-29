@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **已证明／唯一2+2半权内部和与混合共同零面的原trace二次** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-balanced-internal-sum-mixed-zero-original-trace-quadratic.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-balanced-internal-sum-mixed-zero-original-trace-quadratic.md)：两块内边真unit后只进入Ax+By=S=0；全四mean经旧Delta恢复P=−hkZ/Q=kZ/R=hZ，不反h/k。完整N/P及全循环trace给3ABZ²−16(Ax)²的原节点来源和Z显示逆，厚度保；不排空条件商，零程序。
+
 - **已登记／整个三邻仿射D列二次模型九原来源的唯一首次输入** — [2026-11-29-r150-affine-D-whole-quadratic-nine-original-first-8542-input.md](notes/2026-11-29-r150-affine-D-whole-quadratic-nine-original-first-8542-input.md)：21999B源faf33b89、9073B输入c1da9251；完整4×4 D/H、全部3mean与5同m NP先形成，第九Theta=306L必须实际消回，固定旧单位W^deg(g)及8原ordinary终端。标准库120s/1GiB、外135一次，不重复负半权成功门。
 
 - **执行记录／整Hcal首次输入在首检查点前超时，全部未返尾冻结** — [2026-11-29-entire-Hcal-first-timeout-and-freeze-8542.md](notes/2026-11-29-entire-Hcal-first-timeout-and-freeze-8542.md)：run46295308303/job141447826339，唯一120.081197155s/−14/435952KiB，stdout0；没有已返投影、因子、有限列或十六原终端，不付Hcal单位。源/输入与原纯定义保，禁止重跑或续尾。
