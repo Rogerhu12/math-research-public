@@ -634,3 +634,7 @@
 ## Run91：新正曲率核心及实际周期Cauchy全场
 
 [完整源参交付](../computations/run91-positive-packet-periodic-cauchy-delivery.json)：29完整科学输入换R873全相正球面κ、实际三固定窗/变h精确周期的新核心；四真Cartesian周期Cauchy袖含h′与实际末T/T_l。三支真GC宽.008/.015/.022，各再.004整形匹配，L=.96/H=.50，中央真长.936/.922/.908；原18stage/三冻结17/33/65/三69相7整网全保。四Cauchy端/五实体片的真实F0、全三Gram/II/period/正常弦/九offset及所有整身份分别返回。R873只证共同正宽，不预先保证三数值宽或全对端闭合；每次真实GC失败有独立异常/相位/计数，未知不借宏观候选。实际run/PID发布时尚未知。
+
+## Run90：原接口异常及零完整阶段返回
+
+[完整终态和身份](../notes/2026-11-29-R872-run90-original-interface-return-and-identities.json)：原run46226488319/1 job141232609748在04:51:11Z failure；PID2814真实进入stage0并exit1，旧density统计包装读取新Beam不存在的A字段抛AttributeError。首阶段报告/冻结/整相/整网均0，只返原summary4017B和终态收据；原完整公共日志36807B SHA256 f5468cc155cb6d9d36372fe97b48ea9f1d545cb99b1fa01687625e33ab734dcf。保原源2f1a4f4a、完整请求/manifest/错误源身份及真实首读，不从未返拟合推几何结论。更正统计使用真实六jet后由独立Run92完整重做原预算，旧90不回填。

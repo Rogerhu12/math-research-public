@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29 04:52:09 UTC因02:30终端实际断连/恢复超时按§8从真实main `a2dbe10444916c7481a73b699e598838c13858c0`整合，双README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变。最后真实终端pull为02:28:25至af8b935af5e166ce95ab54c706b2831740cf0173，末CLI推40070c25454cca26c372b4b88edb95a640784f21。2026-11-29 04:07:27 UTC实际重试终端仍返No usable execution environment，未执行pull。API读取不冒pull；每小时实际同步义务保留、终端可用即恢复。新README仅阅差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-29 04:54:09 UTC因02:30终端实际断连/恢复超时按§8从真实main `09ec1fa7bd6b4211f49966715aa9d35d09056dc3`整合，双README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变。最后真实终端pull为02:28:25至af8b935af5e166ce95ab54c706b2831740cf0173，末CLI推40070c25454cca26c372b4b88edb95a640784f21。2026-11-29 04:07:27 UTC实际重试终端仍返No usable execution environment，未执行pull。API读取不冒pull；每小时实际同步义务保留、终端可用即恢复。新README仅阅差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -14,7 +14,7 @@ root于2026-11-29 04:52:09 UTC因02:30终端实际断连/恢复超时按§8从�
 
 - **原双核及端矩。** R834共同g、R840/843真闭lip宏观/握/四rim全E3，R844换算、R847局部三Gram保。R848仅排共享开buffer精确类。R849整像包络、R851正端矩/同l不借小yaw厚、R854宽双核reach>.1432、R855 H=.47/L=.90/r=.17全预约/横κ/宏观、R858四真窗正四矩保。
 - **全管与精确新袖。** R857同一全场II<1/.1422且全相/点/offset同世界n·X>0才给整reach。R864两原整核Λ16>.000239。R863旧四袖连续g<6.4e−7，R867全II<6.40/flow>.003，但R866证固定误差底>9.8e−8/a²；新F=X(r,ψ+ξ)共同ODE四袖三Gram恒等/II<6.05。R868真扩径全offset Λ16>.0064及条件新四rim全E3。中央两Gram/全II/flow/整同场精化仍欠。
-- **真实中央/新核心主线。** R869三高度图和真角输运余式，.12例只付解码域。R872真实两源/范数1旋转/双向部分积分恢复三Gram，一般速度全II；正同矩Hermite须真实斜率一致才给固定词C²精化。89完整27输入已刊，原18/三冻结/三69相7网，发布时run未知；90完整30输入同原预算已刊，真实同矩Hermite/两源/一般速度六jet，冻结同一F0与额外改表示分记，实际run待观察。R871旧变号核所有有限法jet消失/全解析.881路径与对端冲突，C²/flat/分段/1e−6未排。R873真新全相.010<球面κ<4.59、固定三窗闭period/变h同g，双核reach>.1815，H=.50/L=.96候选D<4.80/held>1.04/握≥1；周期双曲GC付共同正宽真非直纹精确袖，未达全.96及对端。91完整29输入已刊，四真GC袖宽.008/.015/.022加各.004整形，L=.96/H=.50/原18三冻结三69相7网，失败独立返回；实际run待观察。
+- **真实中央/新核心主线。** R869三高度图和真角输运余式，.12例只付解码域。R872真实两源/范数1旋转/双向部分积分恢复三Gram，一般速度全II；正同矩Hermite须真实斜率一致才给固定词C²精化。89完整27输入已刊，原18/三冻结/三69相7网，发布时run未知；90原run46226488319/1/PID2814因旧统计读不存在Beam.A exit1，0完整stage/0冻结/0网；原终态cf032695已刊。92独立修真实六jet统计并保全原预算，旧90不回填。R871旧变号核所有有限法jet消失/全解析.881路径与对端冲突，C²/flat/分段/1e−6未排。R873真新全相.010<球面κ<4.59、固定三窗闭period/变h同g，双核reach>.1815，H=.50/L=.96候选D<4.80/held>1.04/握≥1；周期双曲GC付共同正宽真非直纹精确袖，未达全.96及对端。91完整29输入已刊，四真GC袖宽.008/.015/.022加各.004整形，L=.96/H=.50/原18三冻结三69相7网，失败独立返回；实际run待观察。
 - **原活跃闭场。** 77/80/83/84/85/86各原18/三冻结/三69相7网独立续。87源7f8e667f/run46224028273/1 job141224906940/PID2759，26输入同预算；旧袖有限六jetg~6.63e−5与连续界分记，中央约4.52/7.99，须原精化。81源7e7216d四族60/60/13图册24帽真CK，78源04ee30ed四族60/60；73旧异常/prebent及新740bde7、70四族60/60、62原18stage18transfer三末、63/64后缀不改责任。
 - **帽路线。** R829–833局部角、R838端长、R842二jet/积分勘正；R845/846真初g和R850帽几何保。R852不排强C²，R853真下rim长度排该1e−6。R856共同S帽/R859原长经线保，R860正K回帽jet排精确。R862负K口/刚凸分量/上非平台/子集正常球.1821保，但R865真对角<2.89对弦>2.92排该输入1e−6。88完整34输入/四族60报告84网原预算已刊，prepared-not-run、0子进程0返。R870双回转新初g/帽端子集正常球.201/D≤6.49/全帽对材长保；R874两真K>0肩带迫端平移一致，排其非零相精确延拓、不冒1e−6界。R875改单调肩及反向帽内收继续全二维。
 - **旧全域结果。** R814/816/821/824/826/827/828厚核二型rim世界场，R839/841成本和全谱恢复保。
@@ -40,7 +40,6 @@ root于2026-11-29 04:52:09 UTC因02:30终端实际断连/恢复超时按§8从�
 <!--run87-feedback-sleeve-signed-flow-->87 [实测](notes/run87-feedback-sleeve-signed-flow-46224028273-1.json) 双README真pull da93294cbeb590575f66387263706fed43730433
 <!--run84-wide-periodic-lip-reach-->84 [实测](notes/run84-wide-periodic-lip-reach-46221177238-1.json) 双README真pull 72e18049a93f690b3b0246ae4a2aa2272979ffc9
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull d388e73c379fa97fb536552ad21dc7bcb6b8885a
-<!--run90-rotating-gram-physical-moments-->90 [实测](notes/run90-rotating-gram-physical-moments-46226488319-1.json) 双README真pull 46ec104a4e0dfe46028b1225a466dcb909c528c1
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 30ef303d57c9855fe0d6b840e95abb906e70ee1b
 <!--run91-positive-packet-periodic-cauchy-->91 [实测](notes/run91-positive-packet-periodic-cauchy-46226665358-1.json) 双README真pull 161e8d4f04604191a82afc661e28e14c0a810cb5
 <!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull b603593c55ca165c19d2cc9f17e1385577fad031
