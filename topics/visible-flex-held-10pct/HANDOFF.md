@@ -8,9 +8,9 @@
 
 20:36:25.0148716 UTC双仓partial/sparse clone+pull --rebase（46307440374/141485910526）：公b8fbe7bcbf378841c6517505647be60f43f3ac6b；私f90f9f743de79453c9ba13e66eae0c4343d15462。三README未变，QUEUE6b06f613364ff4429e308359886fefc02b375ba1认领匹配。原认领bcba8eadc56ebae21d4c3a5311c2940dfbe8fb2a：“进行中（Astra-held10-f9f458c8-20261129 / 2026-11-29）；在math-research-public”。下一双库真pull目标21:26:25前，小时界21:36:25。
 
-最近原生发布job141490266904真pull 5cb3efeaf43a5100b43a9a5ffc92d063b2f4348f→正常push1e53e1146b215cce52010d735ce4ad85de84cffa；只读141480048824于20:16:54真pull edc854ee3698c2bf16c1767ce438a7c5f5a52d0e。双README均未变。原生发布候选只限本题小文本，源规则闸/实际pull/rebase/非快进循环，成功才删本次独占临时分支，已有secret非用户PAT。
+最近原生发布job141492486545真pull b91bcd5a31a9e2abce1e33efdd62c8faa8a7116c→正常pushe7a051d5a3be4a36fdb45f2b363386723f705b2e；只读141480048824于20:16:54真pull edc854ee3698c2bf16c1767ce438a7c5f5a52d0e。双README均未变。原生发布候选只限本题小文本，源规则闸/实际pull/rebase/非快进循环，成功才删本次独占临时分支，已有secret非用户PAT。
 
-13:26本地执行器失联；18:06仅一次短探测成功，根19:55仍No usable execution environment。没有恢复本地pull，远端pull不更新旧工作树/不抹去旧本地小时缺口。根§8允许小文本connector候选，API读不冒pull。最后本地公pull1a397bdfeb254adc879f8eab3cb9b51b8fe112d5，私12:31:04为5f8c42b46764ecf1373acfd361b272fb523bb660；恢复先保护未推源，再双库rebase/规则差异/QUEUE。
+13:26本地执行器失联；18:06仅一次短探测成功，根21:03左右仍No usable execution environment。没有恢复本地pull，远端pull不更新旧工作树/不抹去旧本地小时缺口。根§8允许小文本connector候选，API读不冒pull。最后本地公pull1a397bdfeb254adc879f8eab3cb9b51b8fe112d5，私12:31:04为5f8c42b46764ecf1373acfd361b272fb523bb660；恢复先保护未推源，再双库rebase/规则差异/QUEUE。
 
 公/workspace/library-files/held10-f9f458c8-public-worktree（symlink /workspace/scratch/f9f458c83d56/math-research-public）；私/workspace/library-files/held10-f9f458c8-private-sync；gitdir同层held10-f9f458c8-git-storage/{public,private}.git。
 ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129。
@@ -25,7 +25,7 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129。
 | 分支 | run / job | 当前已核 |
 |---|---|---|
 |q20全H原2×32 post60续接|46295604065 / 141448807610|原完整末态norm3.2978235210784488e−9，逐位首残差闸后原64步；未接受|
-|q20全H新4×16|46289401719 / 141430044877|原145×48→289×48/全24H/真mean，prepare通过；原Newton继续|
+|q20全H新4×16真返回|46289401719 / 141430044877|四真非零t=.0001/.0003/.001/.003已过；.01末态2.2172477196960845e−9未过；完整原.003/.01保15328869956，直接恢复准备中|
 |mixed15强九次固定上坡|46303111029 / 141472277971|五真锚至.0008632875/1039；根已核首两，后三完整小JSON待根逐日志核，后三full尚未上传|
 |R120 slow36小G三阶|46293277778 / 141441783304|9真锚至.012465604307187506/826，原全门继续|
 |R120 slow36双严格锚|46295922171 / 141449756117|.012/1044、.014/1066真接受；下一.0167|
@@ -37,6 +37,8 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129。
 
 ## 已付的新关键项与下一责任
 
+[q20精细四档真接受与原.01末态](notes/2026-11-29-f9f458c8-q20-parts4-four-accepted.md)已根亲读：原1e−9门下四档全24H同乘，t不是闭族时间；.003原完整packet a6c648db…、.01未过packet8887bc66…均已上传。直接接原289×48/13872行.01，不重做四档。本run五次实际pull全头及最终731c78b5f597b287a7cc2487f5533854af72e1d6保此note与原索引，双README未变。
+
 [R126](results/R126-actual-q20-complete-prefix-metric.md)：当前q20完整显示C²前缀的NPZ e8d758…与R11整包/十数组/原24a/65chart真同（141475995879），原几何K<8、σ>.349674、R<1.508969、W>.3254827175确可继承，无旧证书重算。141478002947实际全1647跨度/1704叶/0失败、中心2049括区/全角频132，连续operator metric≤4.6445680702690395e−8，精确有理报告永久保。认证NPZ15327118284/3.38MB，metric小回执15327424393；实际cut/H/Hs/护领与新背景积分的全尾经线预算本次只读启用。这是固定开放前缀；真DN后若改变前缀须重新绑定，闭尾/全时间/同g精化仍未付。早一次047…尺度/核失配失败保[原记录](notes/2026-11-29-f9f458c8-q20-tensor-identity-launch.md)，不猜跨host原因。
 
 [R127](results/R127-actual-q20-complete-meridian-and-slab-support.md)：根亲读141485911218本次q20实际cut全部24H/Hs逐位同、真λ∈[130.62296,189.25813]、h<.02576985，并独立BigInt复算。完整材料经线L<.305305；在真完整C²尾、实际metric/K及前缀C0条件下，e=.0025给D<3.023、held/D>.10601479、尾σ>.35501；e=.0105给D<3.039、held/D>.1001917，护领+材料半径两区给尾σ>.101945，不需新cut法向门。仍欠真非线性完整场与所有前提；原前缀支撑也须同新场支付。[本次旋转背景K≤8及同g三维Hessian门](notes/2026-11-29-f9f458c8-q20-true-rotational-tail-curvature.md)只属参考场，不冒真尾曲率。
@@ -47,7 +49,7 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129。
 
 [S58新接受/宿主停止边界](notes/2026-11-29-f9f458c8-s58-accepted-05226-runner-stop.json)原日志可证.05226成功，但本次artifact空，不能冒有新字节或下一.06968返回；暂不重复该输入，其他原场继续。
 
-旧下降双共振4468点/status1/RMS.016921178失败见[全原返回](notes/2026-11-29-f9f458c8-numeric-dual39-G001-original-return.json)，不重跑。R107–R125、三阶入口/normal variation/已付根诊断保[results](results.md)及旧H；不得重复或把R125最终充分窗口当中间拒门。q20原6960行Jv/七α/量化/16+16已付诊断保[全记录](notes/2026-11-29-f9f458c8-q20-native-history.md)，不重做；两真全H尾继续。
+旧下降双共振4468点/status1/RMS.016921178失败见[全原返回](notes/2026-11-29-f9f458c8-numeric-dual39-G001-original-return.json)，不重跑。R107–R125、三阶入口/normal variation/已付根诊断保[results](results.md)及旧H；不得重复或把R125最终充分窗口当中间拒门。q20原6960行Jv/七α/量化/16+16已付诊断保[全记录](notes/2026-11-29-f9f458c8-q20-native-history.md)，不重做；coarse原post60继续，fine从新真实末态续接。
 
 ## 本地必须保护的未推/高成本状态
 
