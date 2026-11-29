@@ -1,0 +1,60 @@
+name: Build reusable original R796 Cartesian material bytes
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/visible-r796-verified-material-transport-cache-20261129.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r796-native-cartesian-material-byte-cache
+  cancel-in-progress: false
+jobs:
+  transport:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    env:
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/workflows/visible-r796-verified-material-transport-cache-20261129.yml
+            /topics/visible-flex-new-mechanism/scripts/r796_fast_verified_reusable_cartesian_archive.py
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/scripts/r760_completed_paid23_prefetch.py
+            /topics/visible-flex-new-mechanism/scripts/r802_receive_completed_cartesian.py
+            /topics/visible-flex-new-mechanism/computations/r796-completed-Cartesian-provider-20261129.json
+      - name: Verify the receiver and the original physical source
+        run: |
+          sha256sum --check --strict <<'PINNED'
+          28768bdfa553246a08d7b40f578cc2abf6ccaadf68bce7d484dc22b92d39817a  topics/visible-flex-new-mechanism/scripts/r796_fast_verified_reusable_cartesian_archive.py
+          f30e44f1a9bc5917dfb0afd8f9549e4152bb77c80fb34f11215270d5bef947a9  topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+          6fcf6c8f2a10c5e7eb9fa608e8ecb36352182b81be88dfdc903e2eeff2237f96  topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+          76d0f476c75480f24f55f858448416161150389cc5e6c881fa962764a804ef69  topics/visible-flex-new-mechanism/scripts/r760_completed_paid23_prefetch.py
+          3c83afa9798eb94f9b7ae40ca4ab1b73962f53b2845ee1a9793ee8dcb229d89a  topics/visible-flex-new-mechanism/scripts/r802_receive_completed_cartesian.py
+          c1292044648453588008ba2ad302dfc1af9aec8c3b2fe0efb3087baa8770a7fb  topics/visible-flex-new-mechanism/computations/r796-completed-Cartesian-provider-20261129.json
+          PINNED
+      - name: Receive the original ZIP in parallel and preserve exact selected member bytes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >-
+          python3 topics/visible-flex-new-mechanism/scripts/r796_fast_verified_reusable_cartesian_archive.py prepare
+          --original topics/visible-flex-new-mechanism/computations/r796-completed-Cartesian-provider-20261129.json
+          --cache "$RUNNER_TEMP/r796-ready"
+      - name: Publish immutable Cartesian material payloads and their original SHA-256 inventory
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: visible-r796-reusable-original-cartesian-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/r796-ready/
+          retention-days: 30
+          compression-level: 0
+          include-hidden-files: true
+          if-no-files-found: error
