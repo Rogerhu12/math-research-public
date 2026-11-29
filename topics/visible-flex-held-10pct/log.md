@@ -468,3 +468,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 03:03 UTC — Astra-held10-7c4e33ee-20261128 — 逐字恢复后原完整M40唯一生产子进程真实启动
 
 [逐字恢复后原完整M40唯一生产子进程真实启动](notes/2026-11-29-design-r87-M40-literal-restored-one-shot-recovery-started.md)：83287新metadata真0/2.38024s，原71科学source/四字段全核；f18仅未解历史ref不造占位。c115实际绑定与root0972恢复回执、独立身份，30122于02:47:45真spawn，RAM4983812096/盘18648608768实际满足完整原门。启动不冒任何后继接受。
+
+
+## 2026-11-29 03:03 UTC — Astra-held10-7c4e33ee-20261128 — 一次完整RHS真实命中及同点完整CSR原QR返回
+
+[一次完整RHS真实命中及同点完整CSR原QR返回](notes/2026-11-29-design-r87-M40-first-RHS-memo-retained-CSR-QR-return.md)：30122真initial后严格匹配69027880B模型状态并消费一次F；完整F2f68/全积分表a680保。首同完整1537状态及三有效数组hash/finite/zero-free真核后186017维原QR factor/solve真返，normwise5.4687e−20而componentwise1，未冒绝对残差或BVP通过。首不可变事件分别保存，不复制活trace。

@@ -1,0 +1,257 @@
+{
+  "kind": "actual_same_instance_first_RHS_memo_and_same_state_full_CSR_QR_return",
+  "recorded_utc": "2026-11-29T02:53:12.310930+00:00",
+  "actual_session_id": 30122,
+  "actual_command": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-one-shot-RHS-preparation-20261129-c/actual-command.json",
+    "sha256": "8860176ebb0db97dcec43395726a8c5ca129e3eca47ab9bb0c1404ce7a9b2c3b",
+    "bytes": 48476
+  },
+  "scope": "Immutable extraction of the first original complete domain/memo, same-state three-array validation, factor and direction return; not the BVP terminal.",
+  "actual_memo_observation": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-one-shot-RHS-recovery-20261129-c/first-complete-direction-observation/one-shot-memo-observed.json",
+    "sha256": "dc08ce9fee6e39dfc44dba243cd8afc4d7b80f8f4bb3813a3b97715d358954c2",
+    "bytes": 4720
+  },
+  "actual_memo_events": [
+    {
+      "event": "same_original_portable_domain_and_first_complete_solver_locations_installed",
+      "utc": "2026-11-29T02:47:47.289798+00:00",
+      "original_main_sha256": "5a41dd5f24a501f8b233f71f9d5f82960b31bba54e44818d5ba38e5488d3074b",
+      "executed_main_sha256": "74e5400e36b8fb2a2343eaa0e508bb8b1edf2c7406f325edfeb3406dc0e020b8",
+      "exact_inverse_source_identity": true,
+      "additional_model_evaluations": 0
+    },
+    {
+      "event": "actual_complete_domain_RHS_armed_once",
+      "utc": "2026-11-29T02:48:10.464839+00:00",
+      "input_identities": {
+        "t": {
+          "dtype": "<f8",
+          "shape": [
+            1537
+          ],
+          "strides": [
+            8
+          ],
+          "C_bytes": 12296,
+          "C_bytes_sha256": "6c731b4c57e7aa61bd89bb24544a027c2562cc27507d252ed524f3c32cd86fe1"
+        },
+        "y": {
+          "dtype": "<f8",
+          "shape": [
+            121,
+            1537
+          ],
+          "strides": [
+            12296,
+            8
+          ],
+          "C_bytes": 1487816,
+          "C_bytes_sha256": "53aa2a59f4cd796903744020aaa5c8a4f6074664b3f7cc218ced32f7f3bc1e2a"
+        },
+        "p": {
+          "dtype": "<f8",
+          "shape": [
+            40
+          ],
+          "strides": [
+            8
+          ],
+          "C_bytes": 320,
+          "C_bytes_sha256": "ff7db69c6b86d5351f39299ae9905b0f4c99b6f92ccbdb9f7f14e196efa44fc4"
+        }
+      },
+      "result_C_bytes_sha256": "5e96127649a95a9dbcb8b3f3b231ba47ca88929ee9a2700c25cf71c80ac405a6",
+      "result_bytes": 1487816,
+      "complete_model_context": {
+        "sha256": "cbfbeb68eace3870ae368854097f67a51ebea0b1b424365fb0d588f0235f71fc",
+        "full_state_array_bytes": 69027880,
+        "object_identity": [
+          140082300572048,
+          140082336982432,
+          140082318812288
+        ]
+      },
+      "private_result_readonly": true
+    },
+    {
+      "event": "first_complete_solver_RHS_copied_from_same_actual_domain_return",
+      "utc": "2026-11-29T02:48:10.619229+00:00",
+      "all_input_bytes_layout_and_model_state_matched": true,
+      "full_original_domain_errors_already_evaluated": true,
+      "independent_writable_result_C_bytes_sha256": "5e96127649a95a9dbcb8b3f3b231ba47ca88929ee9a2700c25cf71c80ac405a6",
+      "result_bytes": 1487816,
+      "entry_consumed_and_not_reusable": true,
+      "original_physical_call_counter_not_fabricated": true
+    }
+  ],
+  "cached_hits": 1,
+  "actual_complete_original_F": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-one-shot-RHS-recovery-20261129-c/strict-lambda256-M40/actual-initial-domain-complete-RHS.npz",
+    "sha256": "2f68a79bf181124bd08af06f1d486582f44c0f6a3cb7c84012cde7eb8761f908",
+    "bytes": 1488076
+  },
+  "full_original_first_domain_evaluation_retained": true,
+  "private_complete_F_copied_to_independent_writable_first_solver_result": true,
+  "one_entry_consumed_and_never_reusable": true,
+  "original_physical_counter_not_fabricated": true,
+  "cross_process_cache_replay_not_authorized": true,
+  "actual_existing_tables_capture": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-one-shot-RHS-recovery-20261129-c/actual-existing-material-integral-tables.json",
+    "sha256": "31e215282d52f5b2d2c7ede866c50ff5f738af0bb238f83714d6625d52b97aeb",
+    "bytes": 7015
+  },
+  "complete_existing_tables_NPZ": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-one-shot-RHS-recovery-20261129-c/actual-existing-material-integral-tables.npz",
+    "sha256": "a6809f75febc273c6fcc08eedd59ade6698caf22c21cd7ffec25dbfddf85f018"
+  },
+  "extra_model_calls_for_capture": 0,
+  "actual_same_state_CSR_observation": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-one-shot-RHS-recovery-20261129-c/first-complete-direction-observation/same-state-CSR-consumption-observed.json",
+    "sha256": "d02f0b31af247b1a24f6ef4f1d4ee18fcaeef3bf02fab154b34cfce59b2a68b3",
+    "bytes": 32256
+  },
+  "same_state_full_x_y_p_pscale_h_Cbytes": true,
+  "current_effective_CSR_hashes": {
+    "data": "d7eac968814727485b263cbf309665ddf023a180985d4fe7f1e764c0cabb4a69",
+    "indices": "768ba074fc0679162773c9c5ea7ccac7f99673f9023cd0ac01114e35ce26be1e",
+    "indptr": "a788d4b14832eabe8f0f9d30164fd4cb3c9f6a36c8370806df09754b80859f53"
+  },
+  "all_complete_postprune_data_finite_and_zero_free": true,
+  "full_rows_and_parameter_columns_retained": true,
+  "dimensions": {
+    "n": 121,
+    "nodes": 1537,
+    "parameters": 40,
+    "equations": 186017
+  },
+  "complete_postprune_stored_entries": 49441823,
+  "historical_prune_count": 1,
+  "new_prune_count": 0,
+  "new_full_J_assembly_skipped_only_for_this_verified_same_first_state": true,
+  "subsequent_J_uses_original_complete_assembly": true,
+  "extracted_first_events": {
+    "first-factor-return.json": {
+      "source_trace_path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-one-shot-RHS-recovery-20261129-c/strict-lambda256-M40-block-qr.jsonl",
+      "actual_extracted_event": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-one-shot-RHS-recovery-20261129-c/first-complete-direction-observation/first-factor-return.json",
+        "sha256": "42926a950452b6587a9f10325ce949d8ec254581651a0d593df276e5eab44454",
+        "bytes": 446
+      }
+    },
+    "first-solve-return.json": {
+      "source_trace_path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-one-shot-RHS-recovery-20261129-c/strict-lambda256-M40-block-qr.jsonl",
+      "actual_extracted_event": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-one-shot-RHS-recovery-20261129-c/first-complete-direction-observation/first-solve-return.json",
+        "sha256": "8c833aef12bf0c8caa5dc8af58e4c8233e6a84162348c8902b3065474b0d4392",
+        "bytes": 463
+      }
+    },
+    "first-complete-mapped-solve-return.json": {
+      "source_trace_path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-one-shot-RHS-recovery-20261129-c/strict-lambda256-M40-csr-prefactor-mapped.jsonl",
+      "actual_extracted_event": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-one-shot-RHS-recovery-20261129-c/first-complete-direction-observation/first-complete-mapped-solve-return.json",
+        "sha256": "a9d288bc863db923b4319c057d17a8e7060e36548a7a3cb89ee472e67dbfbc37",
+        "bytes": 9016
+      }
+    },
+    "first-solve-allocator-release.json": {
+      "source_trace_path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-one-shot-RHS-recovery-20261129-c/strict-lambda256-M40-csr-prefactor-mapped.jsonl",
+      "actual_extracted_event": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-one-shot-RHS-recovery-20261129-c/first-complete-direction-observation/first-solve-allocator-release.json",
+        "sha256": "5ddc1150c2b4fe5efa3d8478245eaf0aa8bc979e29352237f535a7d17d845d01",
+        "bytes": 894
+      }
+    }
+  },
+  "actual_first_factor": {
+    "event": "factor_return",
+    "seconds": 128.84480800700112,
+    "maximum_rss_kib": 1741148,
+    "factor": 1,
+    "stats": {
+      "equations": 186017,
+      "state_size": 121,
+      "nodes": 1537,
+      "parameters": 40,
+      "internal_nodes_eliminated": 1535,
+      "levels": 11,
+      "minimum_relative_R_diagonal": 1.626857589790625e-05,
+      "solve_calls": 0,
+      "maximum_componentwise_backward_error": 0.0,
+      "maximum_normwise_backward_error": 0.0,
+      "refinement_steps": 0,
+      "stored_factor_bytes": 780829940
+    }
+  },
+  "actual_first_direction": {
+    "event": "solve_return",
+    "seconds": 133.62787324999954,
+    "maximum_rss_kib": 1741148,
+    "factor": 1,
+    "stats": {
+      "equations": 186017,
+      "state_size": 121,
+      "nodes": 1537,
+      "parameters": 40,
+      "internal_nodes_eliminated": 1535,
+      "levels": 11,
+      "minimum_relative_R_diagonal": 1.626857589790625e-05,
+      "solve_calls": 1,
+      "maximum_componentwise_backward_error": 1.0,
+      "maximum_normwise_backward_error": 5.468729378304105e-20,
+      "refinement_steps": 2,
+      "stored_factor_bytes": 780829940
+    }
+  },
+  "backward_error_is_not_absolute_residual": true,
+  "actual_both_stores_released": {
+    "CSR": {
+      "before": {
+        "RSS_bytes": 776790016,
+        "RssAnon_bytes": 160878592,
+        "RssFile_bytes": 615911424,
+        "MemAvailable_bytes": 5748621312
+      },
+      "after": {
+        "RSS_bytes": 180637696,
+        "RssAnon_bytes": 160878592,
+        "RssFile_bytes": 19759104,
+        "MemAvailable_bytes": 5748387840
+      },
+      "clean_mapped_pages_advised_DONTNEED": true,
+      "error": null,
+      "original_solve_return_or_exception_preserved": true
+    },
+    "factor": {
+      "before": {
+        "current_process_RSS_bytes": 1576939520,
+        "maximum_process_RSS_KiB": 1741148
+      },
+      "after": {
+        "current_process_RSS_bytes": 776790016,
+        "maximum_process_RSS_KiB": 1741148
+      },
+      "clean_mapped_pages_advised_DONTNEED": true,
+      "error": null,
+      "original_solve_return_or_exception_preserved": true
+    }
+  },
+  "actual_after_solve_trim": {
+    "available_bytes": 5789876224,
+    "total_bytes": 10451423232,
+    "current_process_rss_bytes": 139689984,
+    "current_process_anonymous_RSS_bytes": 119930880,
+    "current_process_file_RSS_bytes": 19759104
+  },
+  "factor_component_legacy_complete_CSR_remains_anonymous_flag_not_combined_storage_fact": true,
+  "peak_at_first_return_KiB": 1741148,
+  "peak_is_not_final_BVP_peak": true,
+  "actual_BVP_terminal_inferred": false,
+  "newton_acceptance_or_mesh_RMS_not_inferred_from_linear_return": true,
+  "highest_accepted_lambda": 0.128,
+  "target_lambda": 0.256,
+  "target_modes": 40,
+  "target_accepted": false
+}

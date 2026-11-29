@@ -4,7 +4,7 @@
 
 ## 1. 授权、规则与目标
 
-- 最近实际pull后双README已读锚 `036dea38e11c6da8e60823d3bf63063f7d60cfc5`（2026-11-29 03:03 UTC）。
+- 最近实际pull后双README已读锚 `2e40e5cee83d7097f1fd04c3af4e686eea81e1fd`（2026-11-29 03:03 UTC）。
 - 私库02:26:10真pull已读7deab7da19f2705820e13f7c02496403f77cfbd5，双README空diff、QUEUE仍本会话/2026-11-29进行中；最迟03:26 UTC再pull。
 - 每结论单推；每push前pull/rebase核根/课题README，只读变化立即执行并记锚；两库至少每小时pull；NFF立即循环直至成功，不force。PAT仅CLI。H<10KB/单MD<100KB/课题<200MB。§15科学证书数组不进Git/Release；§12不增审批/重复门；§16新agent显式gpt-6.2-astra/ultra/forknone。已见API403不换端点规避，CLI Git正常。
 - 完成：同一完整g/参数/t域的连通闭C²嵌入连续族；D=diamF0，H含内点/径≥.2D/逐点固定，整像δhold≥.1D不对齐，全E3 δE>0，全时reach≥.03D，全域全时metric≤1e−6；空间/频率/时间精化到机器或求解容差，多t小网格、严格存在差距，再提高比例。δhold和δE可在不同t见证；λ<1/有限pair/条件预算不算完成。
@@ -15,7 +15,7 @@
 
 [原完整初域一次RHS入口](notes/2026-11-29-design-r87-M40-one-shot-initial-RHS-recovery-prepared.md)在1537点initial-domain真实返回22.54206s/maxrhs14.668825252089963；02:48:10.464839才arm，.619229首完整solver RHS真hit。同实例、t/Y/p的dtype/shape/strides/全Cbytes及约69027880B完整模型状态匹配；仅一次，独立可写F副本/entry消费，不伪增物理calls，后继RHS/BC/J原调用。完整F NPZ2f68a79b…/1488076B；Cbytes5e961276…。[同自然返回零额外模型捕获入口](notes/2026-11-29-analytic-original-material-integral-tables-capture-preparation.md)实际捕获全40列复数积分表，JSON31e21528…/NPZa6809f75…；误差尚需独立证。
 
-首preJ实际同x/y/p/pscale/h及71来源真核，186017维/49441823有效项三数组SHA/finite/zero-free真过，才消费原完整CSR；旧prune一次，后继新J仍原装配。首factor elapsed128.844808s/solve133.627873s，normwise5.468729378304105e−20、componentwise1、refinement2；非绝对残差。factor780829940B，首观测HWM1741148KiB，solve后实际trim RSS139689984/Anon119930880，不冒最终峰。
+[首preJ及完整QR返回](notes/2026-11-29-design-r87-M40-first-RHS-memo-retained-CSR-QR-return.md)实际同x/y/p/pscale/h及71来源真核，186017维/49441823有效项三数组SHA/finite/zero-free真过，才消费原完整CSR；旧prune一次，后继新J仍原装配。首factor elapsed128.844808s/solve133.627873s，normwise5.468729378304105e−20、componentwise1、refinement2；非绝对残差。factor780829940B，首观测HWM1741148KiB，solve后实际trim RSS139689984/Anon119930880，不冒最终峰。
 
 02:53:45真实仍活；已2个Newton接受步但整BVP未接受。最新完整1537点 `strict-lambda256-M40/unaccepted-nodal-after-newton-call0001-step0001.npz` SHA c73b25cef2689715de44cf0a8c57a23ca0d19a8bb61932735d39ddd0d408ddb1；alpha1。首mesh RMS9.69e−7/BC6.12e−13，原严格tol2e−7需加42点，继续1579；不得用旧1e−6提前接受。最高accepted仍λ=.128。
 
