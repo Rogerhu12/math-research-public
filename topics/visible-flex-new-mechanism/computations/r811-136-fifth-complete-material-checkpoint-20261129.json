@@ -1,0 +1,84 @@
+{
+  "source": {
+    "artifact_bytes": 64171832312,
+    "artifact_id": 15323372314,
+    "artifact_sha256": "928ec9bba4bf04261715e9f082f2eb9814056296000deb3781e09a0766196df6",
+    "expected_conclusion": "success",
+    "head_sha": "3b53068d5cd85bb7c834c0b3886a265e0ee95ead",
+    "job_id": 141421079862,
+    "naturally_completed_at": "2026-11-29T18:17:38Z",
+    "run_id": 46286772477
+  },
+  "metadata_allocation": {
+    "run_id": 46297324385,
+    "job_id": 141454140686,
+    "head_sha": "b618cf170d3a12c8a6a5d5136f07cb76bb083641",
+    "naturally_completed_at": "2026-11-29T18:50:55Z",
+    "expected_conclusion": "success",
+    "artifact_id": 15325000006,
+    "artifact_bytes": 105033879,
+    "artifact_sha256": "60eaed07251c783e1036b47b403620013b08cb51e788518e3c80d22878ab3928"
+  },
+  "printed_metadata": "topics/visible-flex-new-mechanism/computations/r811-actual136-complete-fifth-original-metadata-20261129.json",
+  "printed_metadata_pin": {
+    "bytes": 3291,
+    "sha256": "a38389be9c57cbe1636c6addfb4086c0ca1609fe2dd3fbc334cfbd069155727f"
+  },
+  "metadata_member": {
+    "bytes": 17644,
+    "sha256": "dc5f3ce6034792b94c6f0897a217778434f8b0338071f35d126a83af27fe2871"
+  },
+  "scientific_request": "topics/visible-flex-new-mechanism/computations/request-r811-fourth-complete-material-stencil-resume-20261129.json",
+  "scientific_request_pin": {
+    "bytes": 32047,
+    "sha256": "3145f3ee688eb5502daa8fae5c17d84c8361f800df794504150af5470eeb3cc4"
+  },
+  "terminal_literal": "topics/visible-flex-new-mechanism/computations/r811-actual136-entire-material-frontier-and-complete-cost-return-20261129.json",
+  "terminal_literal_pin": {
+    "bytes": 4393,
+    "sha256": "821ba17f21a35e9b0b931586a201f46bb4cc58815385d2011229565d8a3a84ce"
+  },
+  "previous_full_checkpoint": "topics/visible-flex-new-mechanism/computations/r811-127-fourth-complete-material-checkpoint-20261129.json",
+  "old_saved": 142357,
+  "new_saved": 30481,
+  "whole_leaves": 534,
+  "previous_leaves": 420,
+  "new_complete_leaves": 114,
+  "archive_members": 172922,
+  "documents": 82,
+  "counts": {
+    "deferred": 1,
+    "saved": 172838,
+    "start": 172839
+  },
+  "complete_source_payload_checks_deferred_to_true_restore": true,
+  "complete_native_index": {
+    "bytes": 36932939,
+    "sha256": "5d41f1f117426d23fcab7839e2a0ae70eb4702c74a622bfefdd79ec75b8867cc"
+  },
+  "unpaid_member": "paid/r811_full_material_column_range-e2b82a95be9e52e2215621963d3ff95d06e1ea6ce7d5bafc9af99aa446e8f0ef.npz",
+  "exact_next": {
+    "key": [
+      1.0,
+      5,
+      1,
+      "train",
+      1,
+      {
+        "dtype": "<f8",
+        "sha256": "efaef3795c48ad33bac4670b4c0ddc1a95cb712a09c5f110f8527140050eefc6",
+        "shape": [
+          3251
+        ]
+      },
+      456,
+      462,
+      110,
+      165,
+      2096,
+      2112
+    ],
+    "kind": "r811_full_material_column_range",
+    "run": "46286772477-1"
+  }
+}
