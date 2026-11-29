@@ -1,0 +1,18 @@
+{
+  "session": "Astra-visible-flex-3f95e8ce-20261129",
+  "request": "actual fine arc field, continuous pilot, strict coarse witness, earlier whole receiving caps, constrained bridge then a single frozen metric",
+  "coarse": [
+    3072,
+    500,
+    48
+  ],
+  "fine": [
+    6144,
+    960,
+    128
+  ],
+  "finePayload": "eb08b027b0d8f09e4a57ee5a31986a8a41757980844e019daebac9d10f7c2a36",
+  "geometryDriver": "bb8951bcb9a3250ebc5c213c7a3228a54429c016",
+  "lastReadPublic": "ed4634b41fde5d2ebbf8c514dd2f40276cd287dd",
+  "saveRegenerableArtifacts": false
+}
