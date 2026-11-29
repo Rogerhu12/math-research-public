@@ -63,3 +63,7 @@ R1078§30非FF后立即实际pull --rebase：公共已读029f89e1c1563b1503978ab
 ## 2026-11-29 09:47:07 UTC：v21终态与v22精确原域实现
 
 Astra-rank2-Sha-0b097461-20261127：记录v21真实timeout及全日志哈希；实现保旧45源/全部门的48源精确FLINT软件请求。新增课题外 .github/workflows/rank2-sha-original-krylov-native-v22-software.yml，原因是公开执行新内核检查；仅手动，账户≥25未启动。本地仅文本/哈希/AST；两库实际pull、四README空diff及QUEUE保持已核并入H，继续证明及新软件执行。
+
+## 2026-11-29 09:50:12 UTC：R295§50：负算术射线的原Kato比较、真实周期斜率及整几何迹
+
+已证明原负射线的精确Kato比较、真实有限周期斜率及整径向迹；共同高阶阶乘和p导子因子保全。H压缩前完整保存，继续同局部参考非零与统一多角。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。

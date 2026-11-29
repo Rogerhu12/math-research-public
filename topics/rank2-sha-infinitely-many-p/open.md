@@ -534,3 +534,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### 原Krylov v22待公开执行
 
 [v22完整源/参数说明](notes/2026-11-29-original-krylov-native-v22.md)保全部旧数学门，使用精确原域多项式卷积和完整右乘。新软件/生产均未PASS；当前实际并发≥25，先保持手动触发。v21在21000秒仅96/306原域boundary终止，不能报告完成。
+
+### R295§50：负算术射线的原Kato比较、真实周期斜率及整几何迹
+
+正权Kato源精确实现原负反圆分专化，共同有限Artin/周期/Tate因子相消；实际反向torus的周期比斜率为2r·ord₀J+c_p。真邻点上统一整坐标和框给完整径向迹；非零不代斜率上界，权零原函数为阿贝尔积分而非单位对数。 [同编号全文](results/R295-original-s-negative-rays-and-integral-sphere-readers.md)。

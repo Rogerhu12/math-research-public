@@ -129,3 +129,7 @@
 ### R295§49：原Rubin负一特化、精确参考刻度及四个物理Robert系数
 
 Λp恰是原反圆支的负一特化；Kato原r=1有限角、系数Frobenius与真实周期给A(q⁻¹−1)的相对L值。全首层p分点Fourier恰读四个固定有理dlog的LT系数，参考首系数为单位；该充分门与原s_(p+1)单位等价，未把已证非零提升为估值上界。 [同编号全文](../results/R295-original-s-inert-marked-poles-and-cartier-readers.md)。
+
+### R295§50：负算术射线的原Kato比较、真实周期斜率及整几何迹
+
+正权Kato源精确实现原负反圆分专化，共同有限Artin/周期/Tate因子相消；实际反向torus的周期比斜率为2r·ord₀J+c_p。真邻点上统一整坐标和框给完整径向迹；非零不代斜率上界，权零原函数为阿贝尔积分而非单位对数。 [同编号全文](../results/R295-original-s-negative-rays-and-integral-sphere-readers.md)。
