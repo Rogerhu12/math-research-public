@@ -78,6 +78,7 @@ def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--work",type=Path,required=True);ap.add_argument("--out",type=Path,required=True)
     ap.add_argument("--source-directory",type=Path,action="append",default=[])
+    ap.add_argument("--original-weighted-source",action="store_true")
     ap.add_argument("--rows",type=int,nargs="+",default=[28228])
     ap.add_argument("--angular",type=int,default=256);ap.add_argument("--radial",type=int,default=4)
     a=ap.parse_args()
@@ -104,6 +105,8 @@ def main():
     _,archive,_=f.load_packet(a.work/old.PACKET,geom);data={k:archive[k] for k in archive.files};archive.close()
     if geom.N!=18552 or not np.array_equal(data["span_index"],[x["span_index"] for x in rows]):
         raise ValueError("Actual normalized radius spans do not match the ledger")
+    signed=(load("3f95_short_r349_signed_background").SignedBackground(old,a.work,pk,nearby)
+            if a.original_weighted_source else None)
     trig=f.base.trigonometry(geom.M,a.angular);results=[]
     for k in sorted(set(a.rows)):
         if k<0 or k>=len(rows):raise ValueError("Invalid literal packet row")
@@ -116,14 +119,20 @@ def main():
             left,right=ua+(ub-ua)*l,ua+(ub-ua)*h
             fields=geom.fields(span,left,right);radius,_,_=geom.interval_radius(span,left,right)
             w,wr=f.restricted(w0,l,h),f.restricted(wr0,l,h)
+            signed_values={}
+            if signed is not None:
+                wl=geom.rq[span]+geom.lq[span]*left;wh=geom.rq[span]+geom.lq[span]*right
+                w,wr,signed_values=signed.polynomials(f,wl,wh,w,wr)
             result=projected(f,fields,radius,w,wr,trig,eps)
             raw,bg=old.ranges(f,fields,radius,w,wr,trig,eps)
             pert=float(((f.I(bg)+f.I(row["covariant_hessian_upper"]))/(1-f.I(eps))).hi)
             result["min_all"]=min(result["bound"],raw,pert,row["principal_curvature_upper"])
+            result["signed_source"]=signed_values
             children.append(result)
         peak=max(children,key=lambda z:z["min_all"])
         results.append(dict(row=k,span=span,old=row["principal_curvature_upper"],new=peak["min_all"],worst=peak))
     report=dict(scope="exact selected R21 packet rows only",source_sha=old.sha(Path(__file__)),old_backend=OLD,
+                weighted_background=signed.metadata if signed is not None else None,
                 manifest_sha=old.EXPECTED[old.MANIFEST],packet_sha=old.PACKET_SHA,old_rows_sha=old.ROWS_SHA,
                 total_original_rows=29023,angular=a.angular,radial=a.radial,selected=results)
     a.out.parent.mkdir(parents=True,exist_ok=True)
