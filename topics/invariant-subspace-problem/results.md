@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **实际完整排空／唯一2+2整h0与k0及全图权差单位** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-entire-one-equal-block-exclusion-and-weight-difference-units.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-entire-one-equal-block-exclusion-and-weight-difference-units.md)、[回执](notes/2026-11-29-two-pair-hzero-first-actual-8542-metadata.json)：run46325247808/job141542415613，.2144928919999991s/0/RSS37948，源5271dbb。全八原、16基/40身份/1162DAG及真实分母回返；g4/SHA45ab1a7e，字面W114⁴/SHA8bbff638以3次正幂普通短除返零。真块交换同时闭k0，全图h/k/H/r±d等普通单位；不重跑、不宣一般图或ISP完成。
+
 - **FIRST登记／κ0 原邻值完整正向二次模块** — [输入](notes/2026-11-29-three-neighbor-nzero-kappa-zero-forward-quadratic-full-module-first-8542-input.md)、[源码](notes/2026-11-29-three-neighbor-nzero-kappa-zero-forward-quadratic-full-module-first-8542.py)、[请求](notes/2026-11-29-nzero-kappa-forward-quadratic-first-request-8542.json)：916b597e/34595B/SHAd24c151e，833c832c/17308B/SHA04ea094a；root全文读/AST266、数学0。家族调用5但新物理目标1，16原源/14整列先成，固定minor Euclid后全ordinary分子及真实分母回返。所有θ/t头/厚度保，旧C51冻结尾不复跑；实际结果待报。
 
 - **FIRST登记／整个h=0单块等权的八正乘原一元来源** — [输入](notes/2026-11-29-unit-four-unique-two-pair-h-zero-eight-positive-original-one-variable-first-8542-input.md)、[源码](notes/2026-11-29-unit-four-unique-two-pair-h-zero-eight-positive-original-one-variable-first-8542.py)、[固定请求](notes/2026-11-29-two-pair-hzero-positive-eight-first-request-8542.json)：源5271dbb/19832B/SHA8dbcaf28，input70f438/10069B/SHA9a386189；root完整静读/AST172、数学0。固定120s/1GiB/外135，先全八源与全普通传输，再唯一QQ[t] gcd/字面已付正幂；结果待真实执行，不预告排空。
