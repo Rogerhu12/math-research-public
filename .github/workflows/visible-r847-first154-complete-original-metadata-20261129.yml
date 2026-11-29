@@ -1,0 +1,65 @@
+name: R847 first 154 complete native material archive and cost
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-new-mechanism/computations/r847-first154-natural-zip-and-stdout-20261129.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r847-first154-completed-native-only
+  cancel-in-progress: false
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 110
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/workflows/visible-r847-first154-complete-original-metadata-20261129.yml
+            /topics/visible-flex-new-mechanism/computations/r847-first148-import-failure-complete-original-input-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r847-first154-natural-zip-and-stdout-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r847-marked-scalar-complete-geometry-controls-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r847-full-import-closure-and-original148-material-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/scripts/r847_complete_first154_native_metadata.py
+            /topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Verify original scientific request and administrative source bytes
+        run: |
+          echo 'be41ff05d554b1d1f74c369463d0cce04e02b700e03c237557901cfc7965da7b  topics/visible-flex-new-mechanism/scripts/r847_complete_first154_native_metadata.py' | sha256sum -c -
+          echo 'f30e44f1a9bc5917dfb0afd8f9549e4152bb77c80fb34f11215270d5bef947a9  topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py' | sha256sum -c -
+          echo '6fcf6c8f2a10c5e7eb9fa608e8ecb36352182b81be88dfdc903e2eeff2237f96  topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py' | sha256sum -c -
+          echo '7693f9c57c7218f8a1ccc561345af85be1dedd175cf5eb26c271b7519917a2f2  topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py' | sha256sum -c -
+          echo '9f72e35e964373eae1063b90dcb39890f649e9d34e3240969ebbed45cbb817fc  topics/visible-flex-new-mechanism/computations/request-r847-full-import-closure-and-original148-material-20261129.json' | sha256sum -c -
+          echo '5e5871d0a2a66c0372e9f21310d8c5bc854f993edfed3455c9e8a87c5b5a1e82  topics/visible-flex-new-mechanism/computations/r847-marked-scalar-complete-geometry-controls-20261129.json' | sha256sum -c -
+          echo '6c916b09e5899589cfab928c001b8370be1712e404b5975c1b369adf4e2c1fcd  topics/visible-flex-new-mechanism/computations/r847-first148-import-failure-complete-original-input-20261129.json' | sha256sum -c -
+          python topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py bootstrap --receipt "$RUNNER_TEMP/r847-first154-meta-bootstrap.json"
+      - name: Preserve the complete finished ZIP, its journal, source, inventory and every paid array
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/r847_complete_first154_native_metadata.py --source-spec topics/visible-flex-new-mechanism/computations/r847-first154-natural-zip-and-stdout-20261129.json --request topics/visible-flex-new-mechanism/computations/request-r847-full-import-closure-and-original148-material-20261129.json --out "$RUNNER_TEMP/r847-first154-natural"
+          cp "$RUNNER_TEMP/r847-first154-meta-bootstrap.json" "$RUNNER_TEMP/r847-first154-natural/upload-bootstrap.json"
+      - name: Upload complete verified original
+        uses: ./.github/actions/visible-original-upload
+        with:
+          name: visible-r847-first154-full-native-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/r847-first154-natural/
+          if-no-files-found: error
+          include-hidden-files: true
+          compression-level: 0
+          retention-days: 30
