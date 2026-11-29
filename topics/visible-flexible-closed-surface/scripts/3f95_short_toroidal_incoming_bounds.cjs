@@ -71,7 +71,7 @@ function prefixProvider(K,raw,cut,domain,kind){
   function endpoint(t){
    if(t<0||t>1.3)throw Error('exp small argument');
    let s=ONE,w=ONE;for(let j=1;j<=22;j++){w=ratio(times(w,pt(-t)),pt(j));s=plus(s,w)}
-   return [s[0]-2e-20,s[1]+2e-20];
+   return mark(s[0]-2e-20,s[1]+2e-20);
   }
   return [endpoint(Math.max(0,x[1]))[0],endpoint(Math.max(0,x[0]))[1]];
  }
