@@ -256,3 +256,7 @@ N_p=−Σ_T barρ(T)^p X(T)^(2p)y(T)S_{n−1}(x(T)³)，p=6n±1。
 ### R1067§142：纯十七Miller、真Wronskian及原同点Cartier角
 
 原反源经真δ下降得到只在E[17]有极的J♯，全部Miller/Weil相位、原点零、三个二点非零和同Q的Cartier角皆付；保原34向量的三个纯2边界及288项补偿。坏到该一次Cartier格零仍缺。 [同编号全文](results/R1067-original-cyclic-traces-and-marked-miller-readers.md)。
+
+### R1067§143：同一十七Gauss的双六挠源与二处降层补项
+
+原固定Gauss核同时给正反六挠源；J₂=F⁺−(2/x([17]P))F⁻只余δ×17极，完整51-Miller范数及二挠交叉投影已付。跨角原坏强迫仍缺。 [同编号全文](results/R1067-original-cyclic-traces-and-marked-miller-readers.md)。
