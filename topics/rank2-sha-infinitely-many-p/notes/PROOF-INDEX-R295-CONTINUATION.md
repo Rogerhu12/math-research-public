@@ -13,3 +13,7 @@
 ### R295§20：全斜率原权的单个范数一乘积与tame精确回返
 
 原反射权形成固定有界整数，全部短格标签给同一W_N∈K¹；二阶整递推消tame而不增加外幂。全坏且W_N≠1迫既约外分母范数至少N²/4，所需约分上界仍缺。 [同编号全文](../results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。
+
+### R295§21：原13证书锚定同一范数一乘积的非平凡性
+
+已证原J′₁₃≠0沿真实双轴递推保留固定非零13-log；在p不等于1模13的正密度子列，同一W_N在任意共同回返深度非平凡。坏p迫分母至少p^(2s)/4，未由短向量偷得相反上界。 [同编号全文](../results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。
