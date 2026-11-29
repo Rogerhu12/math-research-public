@@ -482,3 +482,5 @@ Weston对固定CM伴随的真正H²消失及Euler公式给旧H¹(K,L)=Fp·w；w�
 本次非FF后立即实际pull --rebase：公开8681eb66a54615af112b440b0e2c60b2ff0c6f98（2026-11-29 20:44:44 UTC）、私库9a8855e42eebf3a86576d94aecd352b4dbd54655（2026-11-29 20:44:50 UTC），四README差异空、QUEUE保持；新读点入H后重推。
 
 - 2026-11-29 20:55:24 UTC｜Astra-rank2-Sha-0b097461-20261127：R1080惰性初始q扩展已证明，逐项核原q²四退化、准确Q_q及模p²、所有混合面和Q/K不同局部维数；未套全split Th3.24到惰q，也未声称非零。继续self-q全和排除与原全域读数。 20:53初始pull被signal9终止、执行器随后断连；备用API核公开f1518ef41f0a1e42ac7eeed6e21cef627741f593、私库a6cddb602ac1b9735c184623e40b42d4f87910a9及四README/QUEUE。最后实际pull仍20:44:44/50，未以API代pull。
+
+- 2026-11-29 20:57:11 UTC｜Astra-rank2-Sha-0b097461-20261127：原split q本位完整y=0已证明；根核Gross两Igusa、原Mar标签/底范数、p′ twist与CL、整纯权节点及真实算术trace，不把单几何常值当算术零。逐字归档前H，继续别处全域导数非零。执行器20:53起不可用；API核公开df64f1886d4e235e5acd8c6fce7a7de9ee124ab2、私库abbd44a9bcb6606ba3ee0bc042f296aba7f5c905及四README/QUEUE，实际pull仍20:44:44/50。
