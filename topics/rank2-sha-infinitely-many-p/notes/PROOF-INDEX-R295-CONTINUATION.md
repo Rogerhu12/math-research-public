@@ -173,3 +173,7 @@
 ### R295 §61：全角 p² 内容、真实半周期与 Jacobi 配对
 
 **已证明。** 原全部正权的进位公式给全临界角的整内容，坏Sha迫整个单位盘p²整除。所有低角的Dwork首窗、真实β和边界符号均核；半型Jacobi的精确乘积p与首剩余二项系数有初等证明，端点另按真实零系数处理。 全球同源相位及原第二留数非零仍待证。[同编号全文](../results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
+
+### R295 §62：有限平坦饱和格与本原整 Wronskian
+
+**已证明。** 真实D-theta矩阵单位取出饱和p格，完整有限平坦p-theta作用保持它。特殊Frobenius水平导数是单Jordan块，Wronskian模p为±(F*s)^p非零；真实[p]=VF下降给次数D除子与p−1+D jet界。原坏角到此整格的独立jet比较仍未付。 [完整证明](../results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。

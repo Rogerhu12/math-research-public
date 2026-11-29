@@ -675,3 +675,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1079 §2：原两核的精确 Fourier 与固定层四元下降
 
 **已证明。** 原两惰性对数核的完整有限Fourier保分裂余项；两处全CM轨消去后，四元theta整降至固定权二层及真实判别角色。固定层共同惯性和奇Hecke算子保证原J模p非零便有合适平方类系数，接§1给通常全Sha[p∞]=0。独立证明无穷p上的该原J模p非零仍开放。 [完整证明](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。
+
+### R295 §62：有限平坦饱和格与本原整 Wronskian
+
+**已证明。** 真实D-theta矩阵单位取出饱和p格，完整有限平坦p-theta作用保持它。特殊Frobenius水平导数是单Jordan块，Wronskian模p为±(F*s)^p非零；真实[p]=VF下降给次数D除子与p−1+D jet界。原坏角到此整格的独立jet比较仍未付。 [完整证明](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
