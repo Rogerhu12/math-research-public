@@ -1,0 +1,94 @@
+name: Run 91 positive-curvature packet and periodic Cauchy collars
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-larger-amplitude/computations/run91-positive-packet-periodic-cauchy-request.json'
+      - '.github/workflows/visible-larger-run91-positive-packet-periodic-cauchy.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: visible-larger-run91-positive-packet-periodic-cauchy
+  cancel-in-progress: false
+
+jobs:
+  finite_amplitude:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Check out the triggering public source commit
+        id: checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flex-larger-amplitude/HANDOFF.md
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/positive_macro_director.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/positive_macro_gc_collar.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/positive_macro_lip_shape.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/positive_macro_lip_moment.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/positive_macro_lip_world.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/positive_macro_lip_contacts.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/positive_macro_lip_flow.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/positive_macro_lip_transport.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/positive_macro_lip_inverse.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/positive_macro_lip_facts.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/positive_macro_lip_shell_phase.py
+            /topics/visible-flex-larger-amplitude/computations/run91-positive-spherical-curvature-cauchy-collars-parameters.json
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/density_lip_controls.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/density_lip_moment.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/density_lip_world.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/density_lip_inverse.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/periodic_tail_lip_field.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/periodic_tail_lip_inverse.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/travelling_cell_unit_tangent.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/travelling_cell_world.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/travelling_cell_static_system.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/ruled_closed_core.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/ruled_closed_lip_geometry.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/ruled_closed_lip_field.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/ruled_closed_lip_system.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/macro_lips_whole_torus_terminal.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_torus_mesh_terminal.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_terminal.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_geometry.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_positive_packet_cauchy.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r734_exact_conclusion.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r738_exact_gap.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/run36_bent_disk_actions.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run48_readme_publications.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_science_output_identities.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_longitude_stage_conclusions.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_macro_lip_torus_conclusions.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/finite_conclusion_tables.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_global_positive_density_torus.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_finite_terminal_receipt.py
+            /topics/visible-flex-larger-amplitude/computations/run91-positive-packet-periodic-cauchy-request.json
+            /topics/visible-flex-larger-amplitude/notes/run91-positive-packet-periodic-cauchy-*.json
+      - name: Select the pinned public numerical Python
+        id: python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: 3.12.14
+      - name: Fit both physical periodic Cauchy collars and both full central lips
+        if: ${{ always() && steps.checkout.outcome == 'success' }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'
+          PYTHONUNBUFFERED: '1'
+          RUN91_PYTHON_SETUP: ${{ steps.python.outcome }}
+        shell: bash
+        run: >-
+          python -u topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_positive_packet_cauchy.py
+          --request topics/visible-flex-larger-amplitude/computations/run91-positive-packet-periodic-cauchy-request.json
+          --setup-conclusion "$RUN91_PYTHON_SETUP"
