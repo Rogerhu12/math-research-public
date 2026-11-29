@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **已证明／整个三邻AB缺边轨道排空** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-AB-zero-full-original-mean-D-node-Euler-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-AB-zero-full-original-mean-D-node-Euler-exclusion.md)：全四mean、三个D来源及原Q_node−C_w，完整支付k/ell/QW/B/h等零面；最后两个二次普通返9r²cq²，不逆5r+3/不选根，纯证明覆盖全部厚度。合AD轨道已闭，三邻只余六边全unit的K4。
+
 - **已证明／整个三邻AD缺边轨道排空** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-AD-zero-entire-original-four-source-unit-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-AD-zero-entire-original-four-source-unit-exclusion.md)：完整单曲线恢复后，固定四原源唯一首轮46281943508/job141405882337实际0.114222123秒/0；g=(z−2)(z+1)^4及字面U^5原四源普通回乘成功，全部分母已付；全厚度原商为零。未外推AB0/K4或完整ISP。
 
 - **已证明／AB0整图恢复及等边面排除** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-AB-zero-general-mean-equal-edge-exclusion-and-two-column-source.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-AB-zero-general-mean-equal-edge-exclusion-and-two-column-source.md)：一般c的四mean给三条准确普通误差，原D1/D2使整个t1面先付J再返d1，未删D2最终为已付单位；整图付t−1、两原漂移，W=kV+ellS无丢面恢复。保一般c真实第二项、全部三D/Euler/物理，未称一般AB0排空。

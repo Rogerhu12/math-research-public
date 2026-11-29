@@ -200,7 +200,13 @@ $$
 
 它们是同一原 $D$ 的普通来源，不是对 $c,d$ 等新权参数求导。
 
-原 Euler 还保留完整身份
+完整五点原势在零点普通矩 $(0,0,1)$ 下满足
+$Q_{\rm node}=\Lambda_{\rm act}(\mathcal E^3)+P(U)$。
+这里 $P(U)=\mathcal C_w$ 是原零点的三次节点来源，所以本篇使用的
+$\Lambda_{\rm act}(\mathcal E^3)=Q_{\rm node}-\mathcal C_w$
+是原六次 Euler 与原 $\mathcal C_w$ 的普通差。零点第三矩没有被删除。
+
+因此原 Euler 的该同源差保留完整身份
 
 $$
 \Lambda(\mathcal E^3)

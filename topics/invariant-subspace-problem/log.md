@@ -220,3 +220,9 @@
 - 源0dc77d35/input02255588/pindf6a690；stdout3777B SHA53d8a44b6b6a3e8390c26fb2628bc2749f3d24f0c961f2b6c6eacafb2560b1e8，stderr0。只保源/输入/run/SHA/小回执，不存可重算乘子。
 - 新v0八值/16原源首轮登记，source02d05f19/inputb6aa7447，固定120秒/1GiB/外135；按根规2/13新增题外workflow .github/workflows/invariant-subspace-8542-v-zero-eight-original-first.yml，为稳定执行已登记首次输入，run_attempt>1不执行。
 - 16:05私库实际pull/QUEUE核验相符，根规未变；续AB0一般整图、四邻余图及v0首次真返回，普通ISP未完成。
+
+2026-11-30 00:15 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 纯完整证明：AB0各新头的整个零面先返回单位；保D3及三个完整mean，低二次F1/F2显示普通终端9r²cq²，覆盖特殊权与幂零厚度，没有数学执行。
+- 同步补前一AB0来源稿的原零点第三矩标签：活动Euler准确为Q_node−C_w，全部已刊公式与终端不变；没有把零点三次贡献删掉。
+- 与已刊AD0独立轨道合并，三邻m≠0支仅余完整K4，六条内部边全是原单位；四邻X=Y、两half及unit211实际返回继续。
+- 新v0八值/16原源Actions已触发，实际结果另按其返回登记；普通ISP未完成。
