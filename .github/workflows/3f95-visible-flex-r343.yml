@@ -34,8 +34,28 @@ jobs:
           git archive "$GITHUB_SHA" "$topic/scripts" "$topic/ci-requests/3f95-r343-sleeve.json" | tar -xC "$RUNNER_TEMP/r343-frozen"
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.12.16"
+          python-version: "3.12.14"
       - name: Install pinned numerical runtime
         run: python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
-      - name: Reconstruct once, check both consumers, report short results
-        run: python -u "$RUNNER_TEMP/r343-frozen/topics/visible-flexible-closed-surface/scripts/3f95_strong_long_negative_ci.py"
+      - name: Test at most two supported native numerical backends
+        shell: bash
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/r343-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -u "$S/3f95_strong_r343_trace_probe.py" "$RUNNER_TEMP/trace-default.json"
+          if python -c 'import json,sys;sys.exit(not json.load(open(sys.argv[1]))["matched"])' "$RUNNER_TEMP/trace-default.json"; then
+            echo "R343_MATCHING_CORE=default" >> "$GITHUB_ENV"
+          else
+            python -c 'from pathlib import Path;assert {"avx2","fma"} <= set(Path("/proc/cpuinfo").read_text().split()), "Haswell instructions unavailable"'
+            OPENBLAS_CORETYPE=Haswell python -u "$S/3f95_strong_r343_trace_probe.py" "$RUNNER_TEMP/trace-haswell.json"
+            python -c 'import json,sys;sys.exit(not json.load(open(sys.argv[1]))["matched"])' "$RUNNER_TEMP/trace-haswell.json"
+            echo "R343_MATCHING_CORE=Haswell" >> "$GITHUB_ENV"
+          fi
+      - name: Reconstruct once under the matching backend and check both consumers
+        shell: bash
+        run: |
+          set -euo pipefail
+          if test "$R343_MATCHING_CORE" = Haswell; then
+            export OPENBLAS_CORETYPE=Haswell
+          fi
+          python -u "$RUNNER_TEMP/r343-frozen/topics/visible-flexible-closed-surface/scripts/3f95_strong_long_negative_ci.py"
