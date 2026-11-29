@@ -95,3 +95,7 @@
 ## R889：整个曲帽支持和法球已付，真实标号肩长仍失败
 
 [完整证明](R889-two-curved-exact-disks-inside-every-central-support-bound-and-their-marked-rim-cost.md)及[同材料重建源](../scripts/resume_20261126/r889_full_supported_cylinders_and_actual_marked_rim.py)。同R885真实初态/整周期中央，两全原x,z平盘以第二余弦曲成精确圆柱；真中央conv包含端弦+.54球，整源盘/曲后全像界给距conv<.620<L，所有方向支持均有余量；两整帽自身/互帽有半径.22双符号法球。可是指定末upper-left rim到其中央label的单投影>.676>L<.628320，故硬锁此配准连1e−6肩度量亦不可能。有限源码自有同一C²位置六jet，不借连续表示冒精确；94/101自由帽必须改这些词，不能转移旧guide reach。
+
+## R890：两份完整边界响应恢复整个标号环面度量
+
+[完整证明](R890-zero-screening-harmonic-products-recover-the-entire-marked-annular-metric.md)。全E0定模数、两rim角导数及第一跨圈2×2旋转矩中的相对角；M=∂μEμ|0以两边真实harmonic traces所有正负Fourier与径向指数矩，直接恢复全共形密度，不借未核逆Calderón定理。给Bernstein beta核径向误差、Fejér角尾及真下界归一化的充分全域Gram界，明确输入正则/矩误差/标号误差条件；单μ测M的1+μ/λ代价和实际双Poisson形状导数均付。每相图的存在不冒强C²时间连续，完整物理几何/reach仍独立未付。
