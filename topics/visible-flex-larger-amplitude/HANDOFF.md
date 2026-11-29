@@ -46,6 +46,6 @@ R867在旧R863四全袖另付真实全II<6.40和全相±.1422同Λ16 n·X>.003�
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull f27a8b560c293c68110e2cf44b406da10ae1ef8c
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull d3933dd74d339a8b84e0f47e5af61df63927c8ea
 <!--run64-shared-rim-continuation-->64 [实测](notes/run64-shared-rim-continuation-46200361420-1.json) 双README真pull ea010001e7e81e42b739d3e808aa95dca6152259
-<!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 83a020c2bbba8cb6bb52cecb12b783fb8ffbee62
 <!--run87-feedback-sleeve-signed-flow-->87 [实测](notes/run87-feedback-sleeve-signed-flow-46224028273-1.json) 双README真pull da93294cbeb590575f66387263706fed43730433
 <!--run68-joint-periodic-quarters-->68 [实测](notes/run68-joint-periodic-quarters-46203673392-1.json) 双README真pull 8e132662422dbb3d86e7f992a8ea165de52cbeb6
+<!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull f37e852d97ccf115e7d90cadc8c949225d7656cb
