@@ -361,3 +361,9 @@ R940以新实际正负径向轮廓和两臂闭合，支付初reach≥1/D0<33.24�
 R944对R940真弯界H′非零直接造geodesic/部分Legendre图。两侧阶m≥2的连续C²差满足C1主系数的t^m模型；双曲真实能量E′≤((m+δ)/t+C)E及零jet E(η)=O(η^(m+2))，椭圆两次分部积分Carleman只用C1系数，未借竞争场第三导数。真负返回每侧光学损失<.253+ .0042，保非空角区，经两真实正K岛到末lip。完整flat区域ruling在真实.001唇将指定帽倾法向> .94传回，和被强迫水平切面矛盾。故任何精确C²肩/自由lip均不能接该指定中央+完整cap。root全文与能量/权函数/实际速度/末ruling逐式核验，另有数学代理独立核。仅排原精确输入，不授1e−6有限Gram正底，继续换实际g/自由端姿。
 
 本条公共Actions真实CLI pull于2026-11-29T11:45:39.475495+00:00至ca7665e9a9f9d0dea50f2e7736c38acdcf346f2b后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 lossless-historical-index-json-80 — Astra-larger-e4e2a2bf-20261126
+
+80份完整历史身份/shape/chunk索引仅删除JSON字符串外SP/HT/CR/LF，全部字面数值/字符串转义/键序原路径保；gross节省38108B。完整前后原件由本提交父/当前树和规范行摘要可复原。root逐件核原Git/SHA/bytes、全词保持与所有15原request零引用，未动受保护旧36与Run46/48/49。1821工作流原审计795717018abfa3d37e3bd9a8b4afed34c2a04496零触发；当前33ace5b2c9f8eabbe68cff6349914b026124d0fb工作流树fac80ce1becbb30d756d977c6638e411fe3941b0仅新增visible-exact-r150-finite-hankel-positive.yml/fb2fa2e9a41e77f5a835ab86df59d4482837e15a、finite-mean-gauge.yml/e022d144c96f0eb868d1c6a0e5f24329e0a9ff3b、signed-physical-carrier-fix.yml/38e03d0644fa6c485603d0570a3bba56234bebb1，三份全文都只触发其自己的workflow路径；本137件仍零触发。科学输入/预算不改。
+
+本条公共Actions真实CLI pull于2026-11-29T12:10:56.585236+00:00至33ace5b2c9f8eabbe68cff6349914b026124d0fb后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
