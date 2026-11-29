@@ -4,6 +4,7 @@ import importlib.util
 import json
 import os
 from pathlib import Path
+from types import SimpleNamespace
 for name in ("OPENBLAS_NUM_THREADS","OMP_NUM_THREADS","MKL_NUM_THREADS","NUMEXPR_NUM_THREADS"):
     os.environ[name]="1"
 import numpy as np
@@ -121,6 +122,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     for k in ("manifest","data","screen","out"):p.add_argument("--"+k,type=Path,required=True)
     p.add_argument("--steps",type=int,default=8)
+    p.add_argument("--modal-recovery",action="store_true")
     o=p.parse_args()
     if o.steps<1:raise ValueError("At least one genuine iteration is required")
     sel=json.loads(o.screen.read_text())
@@ -143,8 +145,28 @@ def main():
     ident=source.hashlib.sha256(json.dumps(identity,sort_keys=True,separators=(",",":")).encode()).hexdigest()
     original=[observation(m,m["base"]) for m in models]
     if abs(original[-1]["gram"]-row["fine"]["gram"])>1e-11:raise ArithmeticError("The complete physical baseline changed")
-    previous=None;records=[];x=None
     source.emit("ascending_actual_frozen_seed",target_sha=ident,field=identity,observations=original)
+    modal_state=None
+    if o.modal_recovery:
+        # This trial changes the actual geometry only; all observers still hold
+        # the previously bound arithmetic target and complete donor identity.
+        wave=load("3f95_short_toroidal_true_solve")
+        best=rank(original)
+        selected=None
+        for decay in (.35,.6,.9):
+            ctx=SimpleNamespace(donor=ports,threshold=12.,decay=decay,length=L,fraction=1.)
+            corr=[wave.Modal.correction(ctx,z["t"],z["u"]) for z in models]
+            for amplitude in (.25,.5,.75,1.):
+                new=[[v+amplitude*delta[key] for v,key in zip(z["base"],source.KEY)] for z,delta in zip(models,corr)]
+                obs=[observation(z,jets) for z,jets in zip(models,new)]
+                measure=rank(obs)
+                if better(obs,original) and measure<best:
+                    best=measure;selected=new;modal_state=dict(decay=decay,amplitude=amplitude,threshold=12.,fraction=1.,
+                                                               source_sha=source.inc.core.arc.hashfile(Path(wave.__file__)))
+        if selected is not None:
+            for z,new in zip(models,selected):z["base"]=new
+        source.emit("ascending_actual_modal_trial",target_sha=ident,selected=modal_state,old=rank(original),new=best)
+    previous=None;records=[];x=None
     for n,m in ((4,4),(8,8)):
         for dat in models:dat["ops"]=tensor(dat["t"],dat["u"],n,m,L)
         if x is None:x=np.zeros((n-1)*(3*m+2))
@@ -171,13 +193,13 @@ def main():
             before=rank(obs)
             _,label,alpha,x,obs=min(attempts,key=lambda z:z[0])
             archive=o.out/f"space{n}-{m}-step{step+1:03d}.npz"
-            with archive.open("xb") as f:np.savez_compressed(f,x=x,space=[n,m],target_sha=ident,source=sel["source"],design=list(d),cut=row["s0"])
+            with archive.open("xb") as f:np.savez_compressed(f,x=x,space=[n,m],target_sha=ident,source=sel["source"],design=list(d),cut=row["s0"],modal=json.dumps(modal_state,sort_keys=True))
             item=dict(space=[n,m],step=step+1,strategy=label,alpha=alpha,observations=obs,before=before,
                       acceptance="actual-geometric-violation-recovery" if before[0]>0 else "feasible-frozen-gram-decrease",coefficient=source.digest(x),
                       field=source.inc.core.arc.hashfile(archive))
             records.append(item);source.emit("ascending_same_g_accepted",target_sha=ident,**item)
     final=[observation(z,physical(z,x)) for z in models]
-    report=dict(target_sha=ident,definition=identity,initial=original,final=final,accepted=records,
+    report=dict(target_sha=ident,definition=identity,modal=modal_state,initial=original,final=final,accepted=records,
                 common_peak_improved=max(q["gram"] for q in final)<max(q["gram"] for q in original),
                 sampled_geometry_feasible=rank(final)[0]==0)
     (o.out/"same-g-receipt.json").write_text(json.dumps(report,separators=(",",":"),allow_nan=False)+"\n")
