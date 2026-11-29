@@ -1,11 +1,14 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "purpose": "Recover the actual 57ef five-step physical successor, exactly insert W48 into W96, continue the same g*, evaluate a positive angular material map and certify actual composite geometry.",
-  "originalRun": 46297596440,
-  "actualParent": "57ef95314daf014f84fabdc120358bfaf4d2698c55cdd6729729d7ae9a6baae6",
+  "purpose": "Reproduce actual W96 4fc52, then test full meridional/angular material maps and genuine XYZ normal directions driven by measured Schur and ring residuals.",
+  "parentRun": 46300370528,
+  "parentField": "4fc52b2f4a92dedddfa19cf98fc9f67673baa91afab3e67875cf4967aebb31e7",
   "metric": "fda33efc09ee618d99e9f6aecde3289344d720e0d015d1bb0288bbd50f9b7bb7",
-  "spans": 96,
-  "steps": 5,
-  "cdfDensity": 1536,
-  "sourceCommit": "f191e32daa403e827a739b33428cc2cc7985fba8"
+  "canonicalGrid": [
+    699,
+    1447
+  ],
+  "parentPeak": 0.0003307756883164604,
+  "source": "58221ce368fd0bc29e7072c0667a5416f48f81f7",
+  "continuousGeometry": "Actual selected physical field, all changed supports, original unchanged exterior."
 }
