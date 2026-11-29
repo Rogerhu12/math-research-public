@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-original-small-factors.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-fixed-three-cover.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -72,7 +72,7 @@ R1301/03的原Dixon整谱、中央共振、三次靶/常Wronskian及Padé双Hank
 
 [R1323](results/R1323-original-bivariate-Fourier-equation-and-terminated-Sturm-polynomial.md)：同一G的闭三阶方程、T/E终止行、反序d_i及完整Sturm与ψd_m−2vd_(m−1)=L_mψ^p均沿文；两原jet正是d_m的ψ/ψ⁴，不在截断环除ψ。
 
-R1326原三二挠协变及终止Sturm四端值已付；K₄为保z^p首项的指定第四Green积分。全源、相位、尺度与积分式沿原文/前态，积分非零仍待。
+R1326原三二挠协变、Sturm四端及保zᵖ的第四Green积分全付；K₄的指定完整积分非零仍待，源/相位/尺度沿原文。
 
 R1330原临界理想(G,G_μ)=(μ−wᵖ,B)、discG=cB及gcd(P,Q)=xᵈ已付；原点B阶1+3d仍待≤4，完整尺度沿原文/前态。
 
@@ -82,7 +82,9 @@ R1334原Q=Kdet(B−xA)、e=−2vKdetB，e0时kerB=k u唯一规范，K₄=−96v�
 
 R1339原三挠W±³=1、ΦW±=P±Φ保常项及真定义域；原顶像次数ℓ−d，顶复合须各减1补准确B_Q。边界二阶单位只是一加项，d≥2仍开；全式沿原文。
 
-[R1341](results/R1341-original-logarithmic-second-Pade-and-full-Gauss-matrices.md)：原log补R给整S,T及真既约[N/(N+1)]对，Q P̂−PS=D_*x²ᴺ⁺¹、FS−P̂=O(x²ᴺ⁺²)，S首尾单位；−2v²SA₂≡1 mod xQ保全部重数。完整Gauss矩M=(f_i+j)、M₁=(f_i+j+1)均单位，Mq=P_Ne₀；d≥2仍恰M⁻¹e₀末两坐标零。实际三挠H₁两有限端与R(0,0)倒数尺度已付，全秩/有限端单位不代原两最高槽。
+R1341原log补给既约第二Padé QP̂−PS=D_*x²ᴺ⁺¹与−2v²SA₂≡1 modxQ；M/M₁完整Gauss方阵均单位，原d≥2仍恰M⁻¹e₀末两坐标零。三挠有限端倒数全尺度沿文，不代最高槽。
+
+[R1344](results/R1344-original-fixed-three-torsion-cover-and-exact-Petri-reader.md)：原三挠线精确是D:Y²=X³+4,Z²=X³+16经R=Z/X,V=Y(X³−32)/X³的无分歧三盖，η=−(Y+2s)/Z保原有序u/ν。四个素于p椭圆因子全SS；实际primitive F₂=XZ P(X³)/16满足dF₂=dX/Z，给原S_n=−3/8[T²ᴺ⁺¹]P(T)(T+4)ᵐ的准确Petri尺度。完整角色和绝对半线性号已付；SS/exact不代该系数或K₄非零，需固定D上同一Picard微小twist。
 
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 
@@ -92,7 +94,7 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7和bad Bp−7/good Bp−5时Hankel det−T
 
 [R1154](results/R1154-original-Gaussian-first-profile-and-joint-finite-Gauss-moments.md)/[R1161](results/R1161-original-Gaussian-all-row-Bol-Legendre-transport.md)：原Qν/carry/3Bp−3/8、全good同权Bol/Cartier/有限log与实际差Res_G r_s dlog(Y_c/Y_c′)已付；保其它SS/Y根trace、低偶余核及真实尺度。p1019仅否无条件旁零，不扩扫；∞已排，Hecke不自动保Gaussian余核，跨盘unit不代盘内注入。
 
-R1228/31/35的完整Fay高边界、实际gauge整化与carry沿[逐字前态](open-archive-2026-11-29-before-original-small-factors.md)。先减ℓ=Δη^(p+1)/(p+1)!才整，Bhat保principal、全部低卷积及高极mixed binom(2p+1,p)；G_(2p−2)=−a/(3β²)。S_reg=I−4Bhat+4(η^(p+1)−η′^(p+1))的末项为p乘真极，不赋I/S_reg/Blo/Bhat为零。实际Bhat=b(Z)−b(Z′)，b′=Z^mL(1/Z)/24、b₀0、deg m及S_reg−I=4Δ(Z^(m+1)−b(Z))已付；Z,Z′∈Fp不预设互负，范数非零不代整个表达式。
+R1228/31/35的完整Fay高边界、实际gauge整化与carry沿[逐字前态](open-archive-2026-11-29-before-fixed-three-cover.md)。先减ℓ=Δη^(p+1)/(p+1)!才整，Bhat保principal、全部低卷积及高极mixed binom(2p+1,p)；G_(2p−2)=−a/(3β²)。S_reg=I−4Bhat+4(η^(p+1)−η′^(p+1))的末项为p乘真极，不赋I/S_reg/Blo/Bhat为零。实际Bhat=b(Z)−b(Z′)，b′=Z^mL(1/Z)/24、b₀0、deg m及S_reg−I=4Δ(Z^(m+1)−b(Z))已付；Z,Z′∈Fp不预设互负，范数非零不代整个表达式。
 
 R1237/39原Teich径向平均隔离I、r±1保平方；gauge保权二w(T+U)。四axis全核κ_p=(37−28(2/p))/4单位，d_m=Δ(L_m−2wF_(m−1))/κ_p是原principal差的严格低层二次读取。双向Lamé相邻矩阵det=(s(s−1))²+4在p3mod4单位，中央d_m=−4λ_(m+1)/5与完整t_s递推保所有低forcing；4t_mλ_(m+1)/5+Σ_3^m v_jλ_j=G_(p−3)(Z−Z′)/2非对角unit。全mask仍为同一Bernoulli-prefix加principal末项的低半和条件；真实端非零尚未同全部观测矛盾，恢复不代排除，低偶例外不删。
 
@@ -174,7 +176,7 @@ R1253–66原规范Jcan/SS主部、有限Beta、长除端差、实际KS/full-six
 
 [R1274](results/R1274-original-primitive-CM-BT-quotient-and-local-point-divisibility.md)：在原双PD厚化中对整个CM高度二晶体消去共同p幂，得实际本原ψ:H→C和i:C→H，ψi=[p^s]，s=v_pη。深tame固定形式点经原log准确同构W、Λ；原点PC及负部q前驱P′的有限局部商为W/(η,b₀,b₁)=R/(I,λ)。额外p≡2,5(9)充分大行可核b₀特征零非零，仍不提供mod p单位或全局除点。
 
-[R1275](results/R1275-original-marked-elliptic-Lame-CM-period-and-bounded-primitive.md)：原Fermat/good坐标实际给U=γbz、V=v₀(b³−z³)，κ_E=γ/(2v₀)，原PF化(D²+U/4)f=0。全局f₁=zbQ(z³)/Q₀的C(ω/f₁²)=−Q₀²ω；同源部分分式给Σ(Df₁(P))^(−2)=Q₀²/δ，并显式Z₀∈k[U³]、deg g与(D²+U/4)Z₀=−2(Q₀²/δ)(UD+V)f₁。原端点F的有限表达与L(TA)=4/3[t^(m−1)]zf₀⁴保准确相位；两个实际周期共同零仍待排。
+R1275同一E的真Lamé f₁、Cartier(ω/f₁²)、完整Z₀原函数及period尺度沿原文/前态。与R1279共同保原非齐次G±、SS/Frob和同标记除法，两个实际周期共同零仍未排。
 
 [R1279](results/R1279-original-two-terminal-periods-and-marked-elliptic-Lame-equations.md)：原正核给G₊=JT_A/A₁和L_m G₊=Jf₁/κ_E²；η∈pW时唯一负前驱P_A次数<N，全SS节点真实Φ_A^p插值准确给S₋及G₋的J²S₋强迫。两原周期共享H₀=F^(3/2)G^(1/2)，分别读[X^N]H₀(1−X)^(−2/3)和[X^N]H₀R_A，第一端零时第二端合法降一层。不得把它们当两齐次解，节点Frob、字符与同标记除法全部保留。
 

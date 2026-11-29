@@ -385,3 +385,14 @@
 - R1342已推d86fb2b9fcf48f1f0c9e00aae109805609d85a0b，父d3153dfe0ffa8ba41ea51b65b0e9520f45ba495c；08:10:55Z、08:11:06Z、08:11:18Z前三次pull后推遇两nonFF和一次远端ref竞争，均立即pull/rebase；08:11:29Z第四推成功，四次README diff空。H/open前态逐字归档，主目标OPEN。
 - 本次写入曾遇卷满（36KB可用），尚无commit；候选/完整目标文本均保留。仅清本会话可重建PDF临时，并将本repo Git objects复制到/dev/shm/serre-24b8836b-git-objects-20261129，经diff -qr完全一致后换原路径链接、cat-file/status验证，再删除已验证的旧重复缓存。现全部七文件由完整文本重写，修复中途截断，未触其它课题；恢复时刻2026-11-29 08:18:35 UTC。
 - 本push规则：本地真实pull至 1eea28aba5a71084fd70efc9ac3a9a8aef03ac44（2026-11-29T08:18:45Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1344 固定三挠盖及原Petri的准确椭圆读数
+
+- root全文独核39cbcef828a69ab40b49d880857a835493ee6cf1，再读R1061.3–5的原Kummer线、有序微分和Sn/s尺度；亲开Tong作者原文§1.2.1/Prop1.2.1.1，仅消费C(f dg)配对，不套ordinary或p挠光滑性。真三同源E4→E−108的base change给D，六有限分歧加∞的V4计亏格4；(Y+2s)³=X³(V+6s)和反向函数域锁η的负号，不换抽象同阶线。
+- 三个二次商pull/norm和等于[2]给真二幂核，C′两商短方程逐项代得j0/−12288000。根用E_-的(3,9/2)三挠及Velu的54/(x−3)+81/(x−3)²重新算目标A′=−270、B′=−6831/4，确是E_+的−3扭；故四个因子全SS且同源素于p。该全Cartier零未冒充theta光滑。
+- R=Z/X直接微分给π*h=ω₁/2，deck实际平移(0,2)算出两行矩阵；原u=−(ω₂+2sω₃)/2、ν=−(ω₂−2sω₃)/2且两者乘积h²。F₂导数的正次递推、最高p/2零与常数16逐项核，极阶恰p。与ω₃相乘下降到E4，分子最高2p−3故唯一Cartier槽，1/16系数完整。
+- 原Fuν模exact为−sF₂ω₃，绝对Cartier的(−s)^(1/p)=s给正确正号；与原Sn/(2s)比较即Sn=−6c=−3/8系数。相对版本保−s、目标再Frob untwist，未混用约定。新输入是原线/section刚化和准确数值，不重称旧同形genus4盖为新结论；下一步是固定盖上的微小Picard twist，非虚构连续三挠盖。
+- R1343已推6d971f549550d9c47f11987b9ef3e8004f81b495，父1eea28aba5a71084fd70efc9ac3a9a8aef03ac44，08:18:45Z真实pull/rebase两README空diff、首次推成。随后运行环境重置，临时objects目录丢失，工作树/远端提交仍完整；新blob:none、no-checkout、single-branch完整历史部分克隆的28MB对象已在本卷替回，原HEAD可读且status净。08:26–27Z又真实pull至6cd4c2b286db068ab18f866db9898bbd55b81be4，两README及自R1343以来本课题diff均空。已纠正H中的临时卷路径，不依赖其继续可用。
+- H/open前态逐字归档，全部数学纸面，主目标OPEN。
+- 本push规则：本地真实pull至 4a41f6069340c0b1b60062e0ca618e9909232a3f（2026-11-29T08:28:52Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

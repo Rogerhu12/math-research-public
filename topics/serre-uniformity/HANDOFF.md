@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：1eea28aba5a71084fd70efc9ac3a9a8aef03ac44**（2026-11-29T08:18:45Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：4a41f6069340c0b1b60062e0ca618e9909232a3f**（2026-11-29T08:28:52Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
-CLI已恢复；03:51Z中断/04:45:20Z逾期及06:58Z短断完整回执沿归档。08时再次满盘已清自有PDF临时；git objects逐字节比较后迁至/dev/shm/serre-24b8836b-git-objects-20261129，原.git/objects为符号链接，勿删该缓存。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
+CLI正常；03:51Z中断/04:45:20Z逾期及06:58Z短断回执沿归档。08时满盘修复后运行环境重置清了临时objects；08:26Z新blob:none完整历史partial clone已复原本卷.git/objects，不再依赖临时卷。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-original-small-factors.md)、[最新open前态](open-archive-2026-11-29-before-original-small-factors.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-fixed-three-cover.md)、[最新open前态](open-archive-2026-11-29-before-fixed-three-cover.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -58,7 +58,7 @@ R1305/08/09/13/15/19原全阶d、两Pfaffian/Padé、三次同源及六Cartier�
 
 R1322/23同一移动分支、完整第四行及终止Sturm全式沿open/原文；反序d_i的ψ/ψ⁴是原两jet，截断环不得除ψ。e0较低源单位仍不代K₄。
 
-R1326原三二挠协变及终止Sturm四端值已付；K₄为保z^p首项的指定第四Green积分。全源、相位、尺度与积分式沿原文/前态，积分非零仍待。
+R1326原三二挠协变、Sturm四端及保zᵖ的第四Green积分全付；K₄的指定完整积分非零仍待，源/相位/尺度沿原文。
 
 R1330原临界理想(G,G_μ)=(μ−wᵖ,B)、discG=cB及gcd(P,Q)=xᵈ已付；原点B阶1+3d仍待≤4，完整尺度沿原文/前态。
 
@@ -68,9 +68,11 @@ R1334原Q=Kdet(B−xA)、e=−2vKdetB，e0时kerB=k u唯一规范，K₄=−96v�
 
 R1339原三挠W±³=1、ΦW±=P±Φ保常项及真定义域；原顶像次数ℓ−d，顶复合须各减1补准确B_Q。边界二阶单位只是一加项，d≥2仍开；全式沿原文。
 
-[R1341](results/R1341-original-logarithmic-second-Pade-and-full-Gauss-matrices.md)：原log补R给整S,T及真既约[N/(N+1)]对，Q P̂−PS=D_*x²ᴺ⁺¹、FS−P̂=O(x²ᴺ⁺²)，S首尾单位；−2v²SA₂≡1 mod xQ保全部重数。完整Gauss矩M=(f_i+j)、M₁=(f_i+j+1)均单位，Mq=P_Ne₀；d≥2仍恰M⁻¹e₀末两坐标零。实际三挠H₁两有限端与R(0,0)倒数尺度已付，全秩/有限端单位不代原两最高槽。
+R1341原log补给既约第二Padé QP̂−PS=D_*x²ᴺ⁺¹与−2v²SA₂≡1 modxQ；M/M₁完整Gauss方阵均单位，原d≥2仍恰M⁻¹e₀末两坐标零。三挠有限端倒数全尺度沿文，不代最高槽。
 
-当前：O1追原完整R的第二Padé和三挠边界；global核固定三挠盖的实际Petri；O2攻四EDS惰性指数的同指标下降和增长分离。O4的Γ/Jacobi与Z₀完整主部checkpoint保留，原I/pI末行尚未付。
+[R1344](results/R1344-original-fixed-three-torsion-cover-and-exact-Petri-reader.md)：原三挠线精确是D:Y²=X³+4,Z²=X³+16经R=Z/X,V=Y(X³−32)/X³的无分歧三盖，η=−(Y+2s)/Z保原有序u/ν。四个素于p椭圆因子全SS；实际primitive F₂=XZ P(X³)/16满足dF₂=dX/Z，给原S_n=−3/8[T²ᴺ⁺¹]P(T)(T+4)ᵐ的准确Petri尺度。完整角色和绝对半线性号已付；SS/exact不代该系数或K₄非零，需固定D上同一Picard微小twist。
+
+当前：O1追原R全族三挠有限端及真正三支Padé下降；global从固定D的同一Picard微小twist追原K₄；O2攻孤立惰性指标的CM Kummer输入。O4全Γ/MW/I/pI checkpoint沿open，不以新辅助端替代。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 
