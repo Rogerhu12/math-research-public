@@ -187,3 +187,11 @@ R295§10非FF后立即实际pull --rebase：公共已读b0eba0fa0aaa1e82fd01f558
 根全文核同一原源、全部相位、两个p位及精确量词；原草稿SHA ad44548e996604652fff4abd1a89eb72111bdca20fd9e895c41cc8d867ad8a4e。同编号续登，不把新接口或有限值结论冒充主定理。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
 
 R295§12非FF后立即实际pull --rebase：公共已读ad775e152f864013acc9fcd63ad7ab36de1161ad（2026-11-29 03:30:02 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 03:30:31 UTC：R295§13：同一单迹的真实反射与一维有理格
+
+根全文核同一原源、全部相位、两个p位及精确量词；原草稿SHA 75e549ecee9a495bf4fa66a2bfe7e3f4732c60b93857be25ee60dcd4640ca6f1。同编号续登，不把新接口或有限值结论冒充主定理。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R295§13非FF后立即实际pull --rebase：公共已读38b3ae1fed7117134c010d9c9b35f100f8877caa（2026-11-29 03:30:57 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R295§13非FF后立即实际pull --rebase：公共已读709582938b5407cbc1930095830683d71b69c2fd（2026-11-29 03:31:13 UTC），根/本题README diff为空；更新本次未发布提交并重推。

@@ -78,3 +78,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R295§12：原J′的单一度二全层整迹充要门
 
 同一实际g及六次相位回返给全部好分裂p的单迹整性iff原J′零；有限Euler损失精确保留，未证非整发生无穷p。 [同编号全文](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md)。
+
+### R295§13：同一单迹的真实反射与一维有理格
+
+完整两种Weil标号及双线Parseval给真反射，正中全迹落K的一维有理格；全核去掉互补位一位损失，格内值尚可非零。 [同编号全文](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md)。
