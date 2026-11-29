@@ -4,7 +4,7 @@
 
 ## 已读规则和实际同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-11-29 06:58:05 UTC / 825e724692388b5830cbd5b53721360c9ce64f61**。私库最近实际终端 pull 为 **2026-11-29 06:58:05 UTC / 656dd83d4bb852d666340995bce7923a9e43ecd9**；QUEUE 唯一本课题行仍为本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-11-29 07:01:26 UTC / 4b18c75d178d02f9ea28e84082b18bb0ac5cbad2**。私库最近实际终端 pull 为 **2026-11-29 07:02:36 UTC / 835a09a7a0373023ed18569e88e48e99db05c131**；QUEUE 唯一本课题行仍为本会话进行中。
 
 Read root99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 including authorization/ALL rules, topicd0432faff569c8e9af7ed4809847e12880976c11, private root1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a; unchanged. BOTH actual partial-clone/pull≥hourly; compare BOTH READMEs after EVERY pull, read only changed diff immediately, record commits. Every conclusion actual push; NFF immediate real pull --rebase/retry to success. API is not pull. Preserve the publisher's two Chinese synchronization sentence formats above.
 Science only public Actions. Whole job incl upload must naturally finish before FIRST complete log; no live/repeated old logs, no cancel. Metadata≈10min. H<10KB/open<30KB/md<100KB/topic<200MB; full tree03:38 117724742B. Executor unavailable since23:25; last real retry06:25:59 failed “No usable execution environment is available”, next≥06:55:59. Three children explicitly gpt-6.2-astra/ultra confirmed no grandchildren. Root alone edits refs/H.
