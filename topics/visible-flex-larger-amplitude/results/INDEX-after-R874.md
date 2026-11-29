@@ -239,3 +239,7 @@
 ## R910 — 真全相出口、同位置C²肩及全宽成本
 
 [完整证明](R910-all-phase-physical-exit-rims-and-the-cost-of-returning-the-true-Cauchy-collar.md)，12318B/Git0e35eebe590bbf84b098ee0f950d4ad4d634788b。实际R895同位置/同director新两圆C=P_N+(a+e(w+d))u_N及下移.5/±eu_N，全相真p>.727，R905中央连续正矩/驻留条件在此输入实付。原CK全宽保，真实d=.004/.024/.052的quintic匹配回原六jet，共同材料.004用单调C²钟；原参考长度.960/1/1.056，各实际F0独立。完整Bernstein Gram与曲率PSD成本、前CK/全角/全时缺项明确，不授中央或全唇Gram。
+
+## R922 — 原十二次真四矩步的均匀半余量
+
+[完整证明](R922-uniform-half-surplus-continuation-on-the-true-four-dwell-moments.md)，9820B/Git7d75b7ec97973b051a6c41ce22e076e05c7180f8。真实五弧向量/长度Hessian给A,B，d=(1+A+B)⁻¹，h=d(1+d)/2保证全部短段s新>s旧/2；12次末s>5.859375e−7，wi>.0008及完整连续dwells>.0002/cov>1.59e−7。全q两导、m0/4移动导、实际逆弧长、同位置六jet JVP与其转置写明；浮点评估仍独立测，边界二阶jet参数导可单侧。解决具体保留余量脆点，不授全Gram/II/法管。旧108/109/110原源不动，112采用独立新模块。
