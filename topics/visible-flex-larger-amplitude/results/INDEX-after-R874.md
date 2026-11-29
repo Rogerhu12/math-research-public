@@ -361,3 +361,5 @@
 - [R946 完整厚闭环面、真实整环帽和两侧曲肩](R946-a-closed-thick-torus-with-an-exact-bent-annular-cap-two-incident-shoulders-and-one-remaining-metric-component.md)：全t reach≥1、held>7.32、D0<32.2/握>7.9/δE>1.44，同一场两Gram全付；gss明确大误差，同帧任意s依赖平截面亦不能补。
 
 - [R948](R948-the-R946-annular-cap-forces-a-nonclosing-meridian-through-the-entire-signed-profile.md)：R948在R946实际完整有符号截面上传真弯接缝C²唯一、全部平段ruling与两类变号的真实光学损耗，完整角窗仍留正宽；指定完整帽强迫全经线位置周期为严格负，故不能成为闭面的精确同g场。允许任意三维竞争场，不假设平面截面或reach；不授1e−6误差正底。
+
+- [R947](R947-the-spatial-cost-and-planar-capacity-of-the-forced-semicircle-and-an-enlarged-clamped-return.md)：R947保R946真实正半圆及帽路由，任意三维返回在reach约束下需总经线>12，原2.16法盘内初截面容长<11.75。新固定10.80长返回全A∈[1,8]真闭、端切/曲率jet/强C²、平面reach1.06，但初相出旧盘；完整新torus全g/法管/比例重付，无1e−6底泛化。

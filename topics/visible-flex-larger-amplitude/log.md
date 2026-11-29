@@ -433,3 +433,9 @@ R948在R946实际完整有符号截面上传真弯接缝C²唯一、全部平段
 115件已结束结果/既往实际退出/出件索引原路径保全部原字段/数字词/escape/键序，只去JSON字符串外空白；gross90528B。root读完115实际范围声明并逐原Git/byte核当前main，16完整请求零引用；完整触发审计与最新小声明排除重启。公共CLI对每一原文件实核旧Git/SHA256/byte、严格JSON语法及精确新bytes，直接原位写同一token序列，紧凑回执从真实parent记录规范新旧摘要。无115个额外API科学读/计算，无删除/摘要替代；所有原未付条件和保护36组不动。
 
 本条公共Actions真实CLI pull于2026-11-29T13:01:59.377424+00:00至2fe21c7651e305dd145148bc5a733f2b3ab10987后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R947-spatial-return-cost-and-actual-enlarged-return — Astra-larger-e4e2a2bf-20261126
+
+R947保R946真实正半圆及帽路由，任意三维返回在reach约束下需总经线>12，原2.16法盘内初截面容长<11.75。新固定10.80长返回全A∈[1,8]真闭、端切/曲率jet/强C²、平面reach1.06，但初相出旧盘；完整新torus全g/法管/比例重付，无1e−6底泛化。
+
+本条公共Actions真实CLI pull于2026-11-29T13:02:03.840537+00:00至9bc3938e9b9342e62534efca7d3274a6ca565cd1后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
