@@ -350,3 +350,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1080：正则split首素数的真首导数桥已证明**：对q≡1 modp且Fq−1可逆的真实首层，b_q≠0仍推出通常全Sha[p∞]=0；q处整个H¹=0，单位q面用实际0-cochain校正及virtual第三下降支付。未证明该b_q非零。 [完整证明](../results/R1080-regular-split-first-ring-class-derivative.md)。
+
+
+**R1080：原−43正则split二阶奇部与严格测试已证明**：固定负扭usual Sel外有限p为0使strict负H²维≤1，秩≥3时保留真R₂严格测试；原p²逐坐标FS及X²规范给b_{q,2}−cb_{q,2}≠0⇒通常全Sha[p∞]=0。只有同一全域二阶奇部可用，raw toric二阶不替代。 [完整证明](../results/R1080-odd-second-regular-split-coefficient-and-strict-lifts.md)。
