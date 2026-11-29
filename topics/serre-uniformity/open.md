@@ -32,6 +32,8 @@ R1381/83/84/86/87原c1的独立点、各深同源层、末未歧p除点及最深
 
 [R1390](results/R1390-original-inert-prime-square-traces-and-two-isogeny-center.md)：每列原Frey在L/F惰性好位有2(2Q±a_w)至少一个整平方。有限固定目标逐一传递后，Ad⁰/Faltings给几何同源；辅助ℓ满像及外陪集真矩阵排n/2非有理平方，故原始度n=2m²。两邻唯一二挠迫m奇，沿实际循环核取中心并保两有向二挠，得T_*^σ=T_*^−1、T_*/T₁与(1+T_*)/(1+T₁)平方；非零有限赋值仅2。未把原p上的平方误作有理平方；r1真中心仍存。
 
+[R1391](results/R1391-original-negative-two-isogeny-and-signed-inert-traces.md)：F=Q√d的普通类数奇，取f∈F配合γ=1±√3整化两列并保原有限S扭，真μ:E→E^σ全L定义且μ^σμ=−2，两列h共轭。固定目标经L奇同源中心保同一负号。所有惰性好位有a_w=2Q−2b²、|b|≤√(2Q)，故Q<p²/8时原/目标模p同余迫整迹相等。真Res_(L/F) E的End_F⁰=Q√−2；r1仍实际存活。
+
 ## O1：原两jet及真实p进位
 
 R1194–1296原Dixon/Hahn、e/K₄尺度、Cauchy/Padé、两次共振和全部已登记窗口沿[逐字前态](open-archive-2026-11-29-before-original-three-isogeny.md)及索引，不重算。WZ run46182457620/job141094852232：τ1/2无末shift、τ3timeout、τ4未试；M₂端值单位未付，char0 Gosper障碍不排有限p/随p证书，R1226有理递推≥4。

@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：e09d0e3dba5f4a5942c10fc10d7bd74a26e96f7b**（2026-11-29T15:13:24Z；终端 unavailable，远端compare核两README无变化；最后已核真实pull为ec9fbdab1bd3e28535d449cb9357b79d5f11d2bf，14:51:43Z）。每次pull检查diff，至少每小时；恢复终端立即真实pull。
+**公开两README已读提交：62c12a3ad8cd66603249492cd1ac8dceba215ecb**（2026-11-29T15:17:27Z；终端 unavailable，远端compare核两README无变化；最后已核真实pull为ec9fbdab1bd3e28535d449cb9357b79d5f11d2bf，14:51:43Z）。每次pull检查diff，至少每小时；恢复终端立即真实pull。
 
 CLI检出为serre-live-20261129c，15:04再次 unavailable；R1389本地4a0b1f9a未见远端，现按根规8用小文本API保全，恢复后立即真实pull并核整课题差异（浅层partial clone，cone/sparse-index只检出本课题results及根层文件，notes按需git show）；旧历史按需fetch，不完整克隆。R1387两次非FF后的rebase均遇共享卷满，临时Git卷随断连回收，七文件/恢复patch已在工作卷保全并重取最新main复核。此前根规8 API记录沿log。root管main，代理只交candidate/blob。本地/V8仅文本/git/metadata，数学程序只公开Actions；新代理gpt-6.2-astra/ultra，每结论即推、非FF立即rebase再推、禁止force。
 
@@ -24,11 +24,13 @@ R1379原c0的变化大素指标须r²≫p²log max(p,r)、真切线非单位及�
 
 R1381/83/84/86/87原c1的独立点、各深同源层、末未歧p除点及最深全球Y均已付；全部局部尺度、ordinary/S类群差、CM逆型/有限相位和三扭共同域见[本次前态](handoff-archive-2026-11-29-before-inert-square-traces.md)及原文。R1387对每个c1候选在F♯=F(ζp²)给真未歧三除点商dim≥3max(0,p−m−5)≫_H(loglogp)^(1/5)，包括任意高Wieferich与m1；无相反变化类群界，仍不排c1。
 
-[R1388](results/R1388-original-quartic-Hilbert-double-Frey-and-independent-large-images.md)：四固定M_d的每个奇指标B_r=Z^p>1，在L=Q(√3,√d)得两真Frey y²=x³+2κs x²+κT x，T=W/(3±2√3)、1+T=κs²，κ固定。普通类数为奇，故κ及降后水平只支撑2/3；所有p位已付半稳定和p整除最小∆。大p仅剩固定有限有理迹Hilbert目标；两个3位各列普通/SS互换，排全CM并使两实际项目表示不同。Dimitrov及Goursat给联合SL₂(Fp)²，加入旧CM像仍在核中；同一分母位须付两独立迹门，L素理想比例b(u)²。r=p与r≠p、所有Wieferich均含；密度不排分母，r1真目标仍存。
+[R1388](results/R1388-original-quartic-Hilbert-double-Frey-and-independent-large-images.md)：所有奇指标在固定L上给两实际Frey及有限有理Hilbert目标，降后只支2/3；两3位相反型排CM并给SL₂(Fp)²，仍在旧CM像核。全模型/最小∆及b(u)²仅L素理想密度沿原文与逐字前态；不由密度排分母。
 
-[R1389](results/R1389-original-Hilbert-target-elliptic-realization-and-oriented-two-torsion.md)：R1388每列在SS的3位有v∆_min≡3(mod6)，惯性含四阶元，而残域F3的一维角色惯性二部至多2，故真模p局部绝对不可约。Varma半单相容给supercuspidal，Blasius QC2无条件实现固定非CM E_f/L，S外好且继承两3位的相反型。全部奇好位的真模4点数恢复两独立特征{χκ,χ_(κT₁)}，换实际二邻可定向；T_f/T₁、(1+T_f)/κ皆平方、T_f为S单位。指定J=L√κ上的V+V̄=1、V V̄=−T_f/4给有效有限目标。r1模型实际幸存，未排大r同余。
+[R1389](results/R1389-original-Hilbert-target-elliptic-realization-and-oriented-two-torsion.md)：真实3位四阶惯性给模p局部绝对不可约，Varma及Blasius QC2实现S外好的固定非CM椭圆；模4点数恢复有向{χκ,χ_(κT₁)}。指定二次域单位方程给有效有限目标，所有尺度/量词沿原文及前态；r1保留。
 
 [R1390](results/R1390-original-inert-prime-square-traces-and-two-isogeny-center.md)：每列原Frey在L/F惰性好位有2(2Q±a_w)至少一个整平方。有限固定目标逐一传递后，Ad⁰/Faltings给几何同源；辅助ℓ满像及外陪集真矩阵排n/2非有理平方，故原始度n=2m²。两邻唯一二挠迫m奇，沿实际循环核取中心并保两有向二挠，得T_*^σ=T_*^−1、T_*/T₁与(1+T_*)/(1+T₁)平方；非零有限赋值仅2。未把原p上的平方误作有理平方；r1真中心仍存。
+
+[R1391](results/R1391-original-negative-two-isogeny-and-signed-inert-traces.md)：F=Q√d的普通类数奇，取f∈F配合γ=1±√3整化两列并保原有限S扭，真μ:E→E^σ全L定义且μ^σμ=−2，两列h共轭。固定目标经L奇同源中心保同一负号。所有惰性好位有a_w=2Q−2b²、|b|≤√(2Q)，故Q<p²/8时原/目标模p同余迫整迹相等。真Res_(L/F) E的End_F⁰=Q√−2；r1仍实际存活。
 
 ## O1：原两jet及真实p进位
 
@@ -40,7 +42,7 @@ R1382原Ψ全非对角盖D:y²=16Norm_[2]Ψ属m，两个∞在Fp√δ，ω_P₂=
 
 R1385原Ψ群A_p、∞惯性C_p⋊C_m/下跳m+1，全部p条E[3]仅diag；原π^*T/f^*T独立。真实h=η⁻¹六盖完整群μ₆^(p−1)⋊A_p，split由精确Kummer度与∏h_i=1模型给出。全部0/∞惯性及原两Cartier行沿原文/前态，群不可约不代非零。
 
-当前：R1389已发布4f0dcbfc，R1390登记；R1391原定号二同源/惰性迹候选、R1392原全平移张量候选正核。O1继续原三项式核维≤8；global继续真实∞行及I/pI共同根。主目标OPEN。
+当前：R1390已发布7408c1b9，R1391登记；R1392原全平移张量root已核待独立推，R1393原固定普通位/同指标同余候选正核。O1继续真三项式核维≤8；global继续真实∞行及I/pI共同根。主目标OPEN。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 
