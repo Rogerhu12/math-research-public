@@ -1,0 +1,109 @@
+{
+  "kind": "R897 first published workflow and first actual113 request created zero jobs; retain before one-line YAML scalar repair",
+  "source_publication": {
+    "run_id": "46294002757",
+    "staged_branch": "astra-8cdb3418-r897-true113-parent-complete-sources-and-r856248-whole-native-administration",
+    "started_at": "2026-11-29 18:13:41 UTC",
+    "scientific_evaluations": 0,
+    "rounds": [
+      {
+        "before": "714eb0519be93f8f1b746e869abd0a197cf7cbc6",
+        "after_actual_pull": "ded97c34754948526a81b0babe95b42ff7fd8dae",
+        "public_utc": "2026-11-29 18:13:48 UTC",
+        "public_readme_blobs": {
+          "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+          "topics/visible-flex-new-mechanism/README.md": "d0432faff569c8e9af7ed4809847e12880976c11"
+        },
+        "private_after_actual_pull": "e944ff0e25fff9910d929aa9ac65bae4ae877ce9",
+        "private_utc": "2026-11-29 18:15:02 UTC",
+        "private_root_blob": "1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a",
+        "queue_current_session_ongoing": true
+      },
+      {
+        "before": "ee10b2a0ccde4a3d71ba1c992d0f953469c9af79",
+        "after_actual_pull": "13c0b8f39f38d1d85de4fde12140d77dfee13687",
+        "public_utc": "2026-11-29 18:15:03 UTC",
+        "public_readme_blobs": {
+          "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+          "topics/visible-flex-new-mechanism/README.md": "d0432faff569c8e9af7ed4809847e12880976c11"
+        },
+        "private_after_actual_pull": "ecece99a6dec2bc0261a88e5f0423a3dbbf21071",
+        "private_utc": "2026-11-29 18:15:06 UTC",
+        "private_root_blob": "1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a",
+        "queue_current_session_ongoing": true
+      }
+    ],
+    "pushed": true,
+    "staged_commit": "714eb0519be93f8f1b746e869abd0a197cf7cbc6",
+    "pushed_commit": "7c95623df8f37a94af26f3688638375c0c32e405",
+    "completed_at": "2026-11-29 18:15:08 UTC"
+  },
+  "actual_request_publication": {
+    "run_id": "46294558731",
+    "staged_branch": "astra-8cdb3418-r901-complete165-sources-and-r897-actual113-two-wing-request",
+    "started_at": "2026-11-29 18:19:23 UTC",
+    "scientific_evaluations": 0,
+    "rounds": [
+      {
+        "before": "d5728a92a4e863f18278eda730e469a61e1e6295",
+        "after_actual_pull": "d5728a92a4e863f18278eda730e469a61e1e6295",
+        "public_utc": "2026-11-29 18:19:29 UTC",
+        "public_readme_blobs": {
+          "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+          "topics/visible-flex-new-mechanism/README.md": "d0432faff569c8e9af7ed4809847e12880976c11"
+        },
+        "private_after_actual_pull": "ce1f7f2d10269801b77a4bd88cb8cdf72f8e517d",
+        "private_utc": "2026-11-29 18:19:31 UTC",
+        "private_root_blob": "1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a",
+        "queue_current_session_ongoing": true
+      }
+    ],
+    "pushed": true,
+    "staged_commit": "d5728a92a4e863f18278eda730e469a61e1e6295",
+    "pushed_commit": "d303b610cab6def2f904968a4acee99088b14e12",
+    "completed_at": "2026-11-29 18:19:33 UTC"
+  },
+  "source_push_run": {
+    "run": 46294157155,
+    "head": "7c95623df8f37a94af26f3688638375c0c32e405",
+    "conclusion": "failure",
+    "jobs": {
+      "total_count": 0,
+      "jobs": []
+    }
+  },
+  "actual_request_run": {
+    "run": 46294582508,
+    "head": "d303b610cab6def2f904968a4acee99088b14e12",
+    "conclusion": "failure",
+    "jobs": {
+      "total_count": 0,
+      "jobs": []
+    }
+  },
+  "first_actual_request": {
+    "path": "topics/visible-flex-new-mechanism/computations/request-r897-complete-two-unfilled-wings-and-centered-annulus-20261129.json",
+    "blob": "d2751f84f7615ce3db0d5011e8d6200b030b447f",
+    "bytes": 26498,
+    "sha256": "046d36162180b064f4ad1895be017be68ba3f01b9bad0b2346a954697763d348"
+  },
+  "original_workflow": {
+    "path": ".github/workflows/visible-r897-two-material-wings-and-centered-annulus-20261129.yml",
+    "blob": "b6c60235031979ee17b729f542a75ae2f07d02fe",
+    "bytes": 16507,
+    "sha256": "ebe4f40a972c117479a04858c0e61b1b601b8fc1d6d376717a5e5311efcda82d"
+  },
+  "corrected_workflow": {
+    "path": ".github/workflows/visible-r897-two-material-wings-and-centered-annulus-20261129.yml",
+    "blob": "1547ccc9fd24b9f0eb8bee64c8c6da9d920f5e87",
+    "bytes": 16520,
+    "sha256": "831dc12e5f399ab6b9ddc867678fb721377bce6546c38ea7dc4044a23140d9d0"
+  },
+  "literal_change": {
+    "before": "        run: python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5\n",
+    "after": "        run: >-\n          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5\n"
+  },
+  "new_scientific_evaluations": 0,
+  "original_scientific_input_changes": 0,
+  "successful_or_live_log_reads": 0
+}

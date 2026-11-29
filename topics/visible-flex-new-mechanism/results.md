@@ -343,3 +343,5 @@
 - [R900：同一真厚闭壳内两片完整展开锥环、八空间幅与单一固定g（四剩余翼未解）](results/R900-two-distinct-developed-annuli-on-one-marked-closed-shell.md)
 
 - [R905：原硬盘与固定底排除固定 .12 辅助测试；更强精确初段界及适用范围](results/R905-the-held-Enneper-disk-and-the-stationary-bottom-at-radius-0.12.md)
+
+- [R903：原R889材料的四个真实等距补片、完整延拓及所有相关双侧法球](results/R903-four-exact-protected-Enneper-patches-and-their-two-sided-clearance.md)

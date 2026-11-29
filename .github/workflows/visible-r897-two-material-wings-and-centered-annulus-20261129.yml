@@ -157,7 +157,8 @@ jobs:
           echo '59b79ca8f5bd52ff942c5bf55c12d2c3dc508313cfbcead4cb4c3896bdb1662c  topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py' | sha256sum --check --strict
           python topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py --request topics/visible-flex-new-mechanism/computations/request-r897-complete-two-unfilled-wings-and-centered-annulus-20261129.json --receipt r897-paid-state/verified-python-source-bindings.json
       - name: Install the locked NumPy dependency for the archive receiver
-        run: python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5
       - name: Receive the natural whole R896 and verify the original R892 archive and clock units
         env:
           GH_TOKEN: ${{ github.token }}
