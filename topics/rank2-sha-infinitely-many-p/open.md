@@ -50,3 +50,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R1077§3：纯κ的真实Euler值、有限C角色与原固定根
 
 全部父相位自相关给三个精确Euler因子和固定纯κ非零值；该线与原不变源的Hom_C为零。原CW1另在同一规范直接给R_h(ξ)=0。 [同编号全文](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。
+
+### R1077§4：同一R_h的固定简单根与原六κ盘的非零Jacobi梯度
+
+真实二型Hecke格和在1的Euler非零给R′_h(ξ)≠0；同一七Gauss/Jacobi又使原完整源在六个κ盘有准确非零梯度。 [同编号全文](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。

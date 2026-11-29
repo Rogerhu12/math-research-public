@@ -167,3 +167,48 @@ $$
     eτ V(P)=6 eτ V_h(P−U).                                    (11)
 
 第二式是先取物理 μ₆ 的权一，再取原 p 的完整本原 Δ 投影；同样对 V_− 作外共轭。原平滑 253≡1 mod 252，须同步保留整个可逆算子 253²−253[g_253] 及 (E3) 的原常数。(11) 的右侧整体受原局部坏 ⇒ I³ 的约束，即使 V_h 自身不在此不变角色。定义 R_h(X)=Σ_{b/μ₆} ε_h(b)/(X−x(B_b)^3)，648 个实际不同母点。Dlog V_h(P)=6x(P)²y(P)R_h(x(P)^3)，所以原每个本原 Taylor/Coleman 读子现在只在该同一已知 U 上测试固定的 R_h。此处可直接用§2已付的原整桥，不借另一中央L值规范：s≥2使(E4)在I，第一CW在d⁻¹[d]扭转下的主单位角色为一，故Dlog V(O)=0。由(11)及Dlog V_h(vP)=v⁻¹Dlog V_h(P)，得到−36x_U²y_U R_h((2−6δ)/7)=0，即这个固定根精确为零。原允许的高阶约束不能从 (10) 中绕过有限角色。
+
+## 4. 原固定根的简单性与完整正源的六盘梯度
+
+**状态：已证明(E5)–(E8)；二型非零尚不自动成为原坏零。**
+
+
+在 $E_1$ 上保留上述六次根、原标记和物理微分。令 $\mathfrak h=D/\kappa$，$U\in E[\kappa]$ 为原生成元，$\varepsilon_h$ 是 $\mathfrak h$ 部分，$\varepsilon_h(v)=1$ 对所有六次单位成立。按全部 648 个自由单位轨置
+$$
+ V_h(P)=\sum_{B/\mu_6}\varepsilon_h(B)[x(P)^3-x(B)^3],\qquad
+ R_h(X)=\sum_{B/\mu_6}\frac{\varepsilon_h(B)}{X-x(B)^3},\qquad
+ \xi=x(U)^3=(2-6\delta)/7 .
+$$
+方括号为乘法张量。各 $x(B)^3$ 两两异，且与 $\xi$ 不同。$V_h([v]P)=V_h(P)$，$f_h=D\log V_h=6x^2yR_h(x^3)$；$x_Uy_U\ne0$。原正源 $V^{[1]}(P)=\sum_{v\in\mu_6}v V_h(P-vU)$ 的标记除子是完整 $\varepsilon$，常数不影响正次对数系数。在 (E3) 对 $\Theta$ 的外部乘法嵌入，$e_\tau M=C e_\tau V^{[1]}$（整乘法常数由正规化，或仅在正次层读）。$\theta^6=63$ 在当前惰性域为单位，因 $6\mid p+1$ 使 $\mathbf F_p^\times\subset(\mathbf F_q^\times)^6$，然后 Hensel 提升；运输同时以真实 $[\theta]_{\rm LT}$ 变更野标签。真实第一 CW 在 $d^{-1}[d]$ 扭转上的特征为一。无条件 $s\ge2$，(E4) 的正源在 $I$，故 $D\log V^{[1]}(O)=0$。由 $f_h(vP)=v^{-1}f_h(P)$，
+$$
+ 0=D\log V^{[1]}(O)=-6f_h(U)=-36x_U^2y_U R_h(\xi).           \tag{E5}
+$$
+
+该固定根为简单根。记 $w(t)=T_\kappa(t_\kappa)^2\varepsilon_h(t_h)$ 于 $(\mathcal O_K/D)^\times$，在非单位延零，$w(v)=v^2$。定义实际同一组原标记上的二权张量 $V^{[2]}(P)=\sum_{v\in\mu_6}v^2V_h(P-vU)$。则 $D^2\log V^{[2]}(O)=6D^2\log V_h(U)$，负号因二阶消去。取 $\Lambda_B=\varpi_1\mathcal O_K$。Weierstrass 的部分分式公式给
+$$
+ D^2\log V^{[2]}(O)
+  =-\sum_{t\in(\mathcal O_K/D)^\times}w(t)\wp(T_t)
+  =-(D/\varpi_1)^2
+     \sum_{0\ne\alpha\in\mathcal O_K} w(\alpha)/\alpha^2.      \tag{E6}
+$$
+若换共同 CM 生成元，$D/\varpi_1$ 与标记 t 同时按该单位变化。第一等式可直接从每个 $x^3-x(B)^3$ 的 sigma 除子式取二阶导数；原中心的六重极在 $\sum_B\varepsilon_h(B)=0$ 后消失，各指数线性规范对二阶导数为零。第二等式对 $\wp$ 的子项 $-\lambda^{-2}$ 以 $\sum_t w(t)=0$ 全消。对 $\alpha=D\lambda+t$ 按每个固定基本格块分组，尾项为 $O(|\lambda|^{-3})$，所以不用未规定的二维条件求和。
+
+因类数一且 $w(v)=v^2$，有真实理想酉角色 $\eta((\alpha))=w(\alpha)(\alpha/|\alpha|)^{-2}$ 于 $(D)$ 外。格和是 $6L_D(1,\eta)$。为核这点临界边界的非零，对 $\Re s>1$ 取绝对收敛理想级数。两角色 $\eta^j$，$j=1,2$，按上述格块求和；$w^j$ 在 κ 的权分别是 $v^2,v^4$，因此每块共同首项准确消。对 $s$ 的任一紧集，$|\alpha|^{-2s}(\alpha/|\alpha|)^{-2j}$ 的空间一阶导数为 $O(|\alpha|^{-2\Re s-1})$，给两个 L 函数在 $\Re s>1/2$ 的全纯延拓及 $s=1$ 与格块极限相同。只用去掉 D 处 Euler 因子的 Dedekind zeta 在 1 有简单极。对实 $s>1$，各素理想和各正幂的 Euler 对数逐项应用 $3+4\cos t+\cos(2t)=2(1+\cos t)^2\ge0$，得到
+$$
+     \zeta_{K,D}(s)^3\,|L_D(s,\eta)|^4\,|L_D(s,\eta^2)|\ge1 .
+$$
+若 $L_D(1,\eta)=0$，左边趋零，矛盾。故 (E6) 非零。由 $D(x^3)(U)=6x_U^2y_U$ 和 (E5)，
+$$
+             R_h'(\xi)
+       =\frac{D^2\log V_h(U)}{(6x_U^2y_U)^2}\ne0.              \tag{E7}
+$$
+(E7) 是同一固定有理核的非零梯度，对几乎所有 p 是单位。它由与原源共用标记的二次角证明；(E4)的原角不因首个根简单而自动读取该导数。
+
+### 4.1 原正源在六个 κ 盘的同一个非零梯度
+
+写 $v=T_\kappa(b)\in\mu_6$ 标记 $[v]U$，若 $v,w$ 相加，先在 $\mathbf F_7$ 相加再用 $T_\kappa$ 提升；绝不在复数单位根中作错误加法。$f=D\log V^{[1]}$，$f_h(O)=Df_h(O)=0$，因为 $V_h$ 在 O 正则且物理 $\mu_6$ 不变，正次对数指数为 6 的倍数。由 (E5)–(E7)，$f_h(vU)=0$、$Df_h(vU)=v^{-2}Df_h(U)$。对真正 $f(P)=\sum_a T_\kappa(a)f_h(P-[T_\kappa(a)]U)$ 换标 $a\mapsto ba$，得
+$$
+ f([v]U)=0,\qquad Df([v]U)=v^{-1}J\,Df_h(U),\qquad
+ J=\sum_{a\ne0,1}T_\kappa(a)T_\kappa(1-a)^{-2},\quad J\bar J=7 .       \tag{E8}
+$$
+最后等式由 $G(\chi)G(\chi^{-2})=J G(\chi^{-1})$ 和每个非平凡有限域 Gauss 和的范数 7。这里 $G$ 选同一个非平凡加法角色，变换 $a+b=c$ 及 $c=0$ 的非平凡积特征给该乘积式。因此这六个 κ 中心是**原完整正源微分系数**的简单零，连同 (E7) 的绝对非零尺度；不是单个纯 κ 张量的非零。
