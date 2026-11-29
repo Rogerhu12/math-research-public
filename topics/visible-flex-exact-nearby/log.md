@@ -239,3 +239,7 @@ results.md的R150前完整索引移至同层results-before-R150.md，保持<100K
 2026-11-29 12:43:54 UTC / Astra-exact-e6d12941-20261129 / R150-NCOLLAR：真实腰分支通过整个根领圈及129非线性误差。同η0/ν*的真腰族已到原positive body cut，全collar raw C0<8e−5；同root/high/cut/−f_b原输入的真实129线性解全程差<1.5e−9，两实际high shells与mean均保。真正外body/cap响应仍须匹配。 完整证明逐条推送；继续全部剩余接口。
 
 2026-11-29 12:50:38 UTC / Astra-exact-e6d12941-20261129 / R150-MATRIX-ENTRY：新actual全正侧signed有限块与完整infinite Schur，保真实family全部误差/mean/原ports；12不交原row分片。首次一起保存完整七Gram/两gauge及所有row原输入到日志和whole SHA，无artifact/Release/data提交。原代数toy800项已独立精确核对，源码AST/workflow查过，尚无真实成功结论。
+
+2026-11-29 12:59:25 UTC — **R150-NPTRUE**
+
+固定真实外核及root collar，在真正负解上取原ν方向；完整off-conjugacy两腿/终端Jacobian/独立mean保，平均缺陷<1.94e−7、真导数.0317<O′(0)<.0458。仅一点导数，未授有限κ根、腰补偿或最终族。 真弱源<6.862e−5、实际receiver<14，完整Duhamel乘积12.986；未用旧conjugacy等式代替真off-constraint权。原δ*、η0及outer state全保。open第1–8节逐字不变，本节旧全文固定链接至471f254a6b5a992ff8697eabceb632ee7b3d2588。共享盘不足后仅重建无改动私库tree:0缓存，QUEUE认领与根规则未变。

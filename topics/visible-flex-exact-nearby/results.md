@@ -81,3 +81,5 @@
 - [R150-FROOT：两完整自由解析根形状的真负域shooting](results/R150-nonlinear-free-periodic-root-shooting-to-the-entire-waist.md)：原moving strip .0002上任意两反射形状sup≤1e−14，经真实mean/period校正可解回整个腰且raw C0<1e−4；腰只余真奇u(0)=0，实测外端纠正进入此球尚未付。
 
 - [R150-NCOLLAR：真实腰分支通过整个根领圈及129非线性误差](results/R150-nonlinear-exact-entire-root-collar-and-actual-129-port-quadratic-error.md)：同η0/ν*的真腰族已到原positive body cut，全collar raw C0<8e−5；同root/high/cut/−f_b原输入的真实129线性解全程差<1.5e−9，两实际high shells与mean均保。真正外body/cap响应仍须匹配。
+
+- [R150-NPTRUE：真实负解、固定外核的原ν相位正枢轴](results/R150-nonlinear-true-off-constraint-phase-pivot-with-fixed-outer-core.md) — 固定真实外核及root collar，在真正负解上取原ν方向；完整off-conjugacy两腿/终端Jacobian/独立mean保，平均缺陷<1.94e−7、真导数.0317<O′(0)<.0458。仅一点导数，未授有限κ根、腰补偿或最终族。

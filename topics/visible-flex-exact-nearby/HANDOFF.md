@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 12:50:45 UTC。
+维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 13:00:22 UTC。
 **总任务未完成，继续推进，不等用户回复。**
 
 ## 规则、接手与环境
 
-终端恢复后已用partial clone、必要小文本sparse检出，公开pull/规则已读 06a6ad0bdd5a8a7ff5399f69f2235ea43f369d2f；根/topic blob分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库pull/根已读 5f8c42b46764ecf1373acfd361b272fb523bb660，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
+终端恢复后已用partial clone、必要小文本sparse检出，公开pull/规则已读 b9175e3d9043f807859d886c918f02b143745004；根/topic blob分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库pull/根已读 03608f965b0f2385c83d8b27e8ceb3e2b434d756，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
 每次pull（至少每小时）核两库根及topic规则、只读差异。子代理全部显式gpt-6.2-astra/ultra。新结论有完整证明才进results，逐条推送，禁止force；非快进立即rebase再推。终端不可用时按根#8只传<100KB完整小文本，以新父树非强制快进直至成功。
 此前私库索引/稀疏操作137且系统executor不可用，已以GitHub小文本持续推进。11:22 UTC系统恢复后重新partial clone，仅检出必要小文本，恢复终端git；共享磁盘紧张，不下载可再生大载体。详见[接手与TC三段续算](notes/2026-11-29-takeover-and-TCF-three-gaps.md)。不公布令牌，不上传可再算大数据。topic≤200000000B、H<10KB/open<30KB/Markdown<100KB；原不可重跑目标及全部旧false/unknown保持。
 
@@ -43,3 +43,5 @@ GitHub小文本API于12:19 UTC额度耗尽已停止轮询，正常终端git持�
 - **R150-NCOLLAR已证明**：[完整证明](results/R150-nonlinear-exact-entire-root-collar-and-actual-129-port-quadratic-error.md)；同η0/ν*的真腰族已到原positive body cut，全collar raw C0<8e−5；同root/high/cut/−f_b原输入的真实129线性解全程差<1.5e−9，两实际high shells与mean均保。真正外body/cap响应仍须匹配。
 
 - **R150-MATRIX-ENTRY**：首发真正全body signed有限1..64＋完整无限high Schur＋独立mean。12不交原row分片，保全center cross65..128、actual误差直到256与全infinite tail，n=1若同域含mean通过才授全正逆。首次完整七Gram/两gauge/原row输入只存日志并whole SHA，供后继continuous mean避免重算；当前source SHA 0d873de2ea68080a9196ebe688a4ef95ee6991241d7ee9b662992ecb172678d4。
+
+- **R150-NPTRUE已证明**：[完整证明](results/R150-nonlinear-true-off-constraint-phase-pivot-with-fixed-outer-core.md)；固定真实外核及root collar，在真正负解上取原ν方向；完整off-conjugacy两腿/终端Jacobian/独立mean保，平均缺陷<1.94e−7、真导数.0317<O′(0)<.0458。仅一点导数，未授有限κ根、腰补偿或最终族。
