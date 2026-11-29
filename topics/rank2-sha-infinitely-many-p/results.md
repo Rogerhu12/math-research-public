@@ -182,3 +182,6 @@
 
 
 **R1081：78400v1原norm-circle与有理模符号二阶的精确接口已证明**：同原Cremona blob核78400v1与Néron周期Ω/√2；完整CRT和Gauss给Pq=√2F[NF]⁻¹GqΘq#，不除群阶。固定模符号分母排除后，原S2=−√2FΣbinom(ellq(a),2)M⁺E(a/q) modπ；这只识别原读数，未证明其非零。 [完整证明](results/R1081-cm7-inert-rational-modular-symbol-interface.md)。
+
+
+**R1080：完整R₃测试与不除原regular参数的配对已证明**：保真实regular商与tester全部数组，直接配undivided A_tu与inverse-R₃ strict lift；两地方整adjugate使最高系数非零而所有其它局部零。故d≥3且有两个独立strict R₃ lifts时原全b₂=0，有一条lift线时b₂只能在该线；未供任何原非零值。 [完整证明](results/R1080-full-length-three-tester-pairing.md)。
