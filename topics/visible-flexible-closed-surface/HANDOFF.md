@@ -16,7 +16,7 @@
 
 **短尾：R328接到R329。** [R328](results/R328-exact-W040-hyperbolic-collar.md)的真实W040中央有限精确C²连接宽.16、g=dx²+(1+10x⁴)²du²、K≤7.875、support>.142、norm<1.41，末f=1.0065536/f′=.16384。[R329](results/R329-threefold-infinite-tail-with-full-physical-connector-port.md)是旧H漏记的真实m3慢∞尾/宏环/平盘，端口r=.675/z=.85，固定e=8e−11与同∞g，M9/5933径→M15/13161径独立1.372e−18→1.981e−19、连续上界4.072e−12/4.334e−12；已给六jets，不证明零误差极限。**两个端口之间的真实XYZ连接仍未解，不能将两个局部结果拼称闭解。**
 
-本轮short_tail_extension从同一Gauss标架重建角导，使768→1536→3072角的局部数值Gram峰约.01147467→.0001783812→1.5770353e−6，sampledκ约6.397→5.15984→5.15707。这是局部数值记录，不是全闭/连续界。正生成同端点六jets的XYZ桥。strong_geometry_solver在写完整有限母面的全局法球证明；待证明成文后才登记结果，不把带边reach当作闭曲面完成。预留R330/R331仅作协调，尚未登记。
+本轮short_tail_extension从同一Gauss标架重建角导，使768→1536→3072角的局部数值Gram峰约.01147467→.0001783812→1.5770353e−6，sampledκ约6.397→5.15984→5.15707。这是局部数值记录，不是全闭/连续界。正生成同端点六jets的XYZ桥。[R331](results/R331-two-exact-compact-collar-families-full-reach.md)已付W040和自身R327的整个有限母面/双臂/双连接全相位reach≥.115，包含两外边法锥；短测地线判据与15项准确有理式已复核。仍是两个自由端的有边对象，不冒闭面完成；R330预留给完整数值接合。
 
 **长尾：固定a294新g的最新M54场。** R319半高.350、平段.235、宽.100三次回窗、末.015真柱；R317/319/321中央双臂条件是外核norm≤1.915、(ρ+2.194)²+(|z|+.233)²≤3.830²、自身reach≥.115、|z|>.348，推出D≤3.830、held/D>.21726、δE/D>.05432、diamH/D>.38108、reach/D>.03002，外核须自己付账。
 
@@ -39,3 +39,7 @@ R298真432、R304真cf81 H65、R307真192有自身完整强几何，度量约.15
 最后成功literal pull及规则读取：公开 **83fd6c24446689305eebfb5e3b63be9874470124**（相对07f7f658e根/题无差异）；私 **495a538cfca32c143b345f490276ef72cf37c816**（根完整读）。最新API核对10:57 UTC：公开 **8b721f64e85e485be13fc5e2d0c7adbec74881b4**、私 **15b60e29ebdda042e029e4b4c752a9d6c32c630b**；根blob分别99c5ad8d…/1cc6a185…、题blob e2318baa…均无变。继续至少每小时核规则，实际计算移公开Actions完成真实pull；本机恢复后立即literal pull/rebase并查差异。
 
 root协调共享文件；r262_recovery、short_tail_extension、strong_geometry_solver均显式gpt-6.2-astra/ultra。失联期间各子代理只可通过GitHub保存自己的唯一小文本脚本/笔记，root负责H/open/log及正式结果编号。每条结论一推；NFF/rejected lease先读新head并重放，不强推。H<10KB、md<100KB、topic<200MB，不写根LOG。
+
+本机恢复后的最新真实pull（2026-11-29 11:04 UTC）：公开33aac38fb02385f46c17dc52ff2c92e3fde2b608、私2cc2f583cf4d5581da82941cdbb233f86963bf03，两个根与题README均无差异。新clone在/tmp/visible-3f95/public与private，公开稳定入口/workspace/scratch/3f95e8cefdcd/public。
+
+<!-- 3f95-pulls --> 最新实际pull/rebase 2026-11-29 11:04:59 UTC；公开已读 0267995605f03d6dab414c406e350e5fddb28580；私已读 28a475640027da42cbe7363583312fa3a11451fd。两个根和题README差异为空。
