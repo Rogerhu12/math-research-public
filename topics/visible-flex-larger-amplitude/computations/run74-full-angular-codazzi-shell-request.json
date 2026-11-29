@@ -11,9 +11,9 @@
       "role": "script",
       "name": "codazzi_finite_shell_phase.py",
       "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/codazzi_finite_shell_phase.py",
-      "bytes": 12021,
-      "sha256": "b3cf59a716067bdc32d1475ec552d54b56d252bdd867efe6208fddbb4d028b25",
-      "git_blob_sha": "ade45a891d45b96aa603b57152cb610f77f09b7b"
+      "bytes": 12385,
+      "sha256": "43582dc61c81af723807bfe494b4166714d141d48e6ccaa823ca69d88dac21a5",
+      "git_blob_sha": "1b93cb00c2e7343c0c8901ff7670310cc62768cb"
     },
     "potential": {
       "role": "potential",
@@ -537,5 +537,54 @@
     "global_reach": null,
     "strict_certificate": null,
     "three_complete_continuous_shape_enclosures": null
+  },
+  "previous_entry_revision": {
+    "execution": "original_run_terminated_before_first_report",
+    "workflow_source": "0e7d637cf81871d488669ac4d5233f14851c0309",
+    "original_run74": 46209080987,
+    "attempt": 1,
+    "job": 141178471361,
+    "science_pid": 2654,
+    "science_exit": 1,
+    "finished_utc": "2026-11-29T01:00:49Z",
+    "completed_training_knots_on_first_coarse_start": 4,
+    "complete_stage_report_count": 0,
+    "terminal_shell_count": 0,
+    "first_field_npz": {
+      "bytes": 1034,
+      "sha256": "4b5b1185446a868cced4af604a38dfba54d3fceed7d96db1a662866f9c47390d"
+    },
+    "original_observation": {
+      "git": "290f1d461485eb16301a02b85483355a2c39d80f",
+      "bytes": 13309,
+      "sha256": "4f110d0f4633619848cd9c3f823483ac894dc024d705dbbc9a35711b163cb779"
+    },
+    "triggering_exception": "TypeError: Object of type int64 is not JSON serializable in the first complete stage report.",
+    "original_request": {
+      "role": "Complete unrestricted angular Gauss-Codazzi and two-cap physical shell request",
+      "path": "topics/visible-flex-larger-amplitude/computations/run74-full-angular-codazzi-shell-request.json",
+      "name": "run74-full-angular-codazzi-shell-request.json",
+      "bytes": 25169,
+      "sha256": "33c3446cdc98085cdfdadd781baa0bea6915a3bb66758dc1435c157b60dc4763",
+      "git_blob_sha": "719500842c6b20a68f0240d2dd7e10f2ea6a3d45"
+    },
+    "original_manifest": {
+      "role": "Complete R821 all-angular two-cap shell and continuous registration delivery",
+      "path": "topics/visible-flex-larger-amplitude/computations/run74-complete-full-angular-codazzi-shell-delivery.json",
+      "name": "run74-complete-full-angular-codazzi-shell-delivery.json",
+      "bytes": 26708,
+      "sha256": "9b3d132225aeb8a2914e32527a4e6eb08f47a0b4678d839ed1b2ef2ab87bcce1",
+      "git_blob_sha": "7c49d2b3c084fa04ecc845ba5e5bc0e0a46186f6"
+    },
+    "original_entry": {
+      "role": "script",
+      "name": "codazzi_finite_shell_phase.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/codazzi_finite_shell_phase.py",
+      "bytes": 12021,
+      "sha256": "b3cf59a716067bdc32d1475ec552d54b56d252bdd867efe6208fddbb4d028b25",
+      "git_blob_sha": "ade45a891d45b96aa603b57152cb610f77f09b7b"
+    },
+    "repair": "Serialize NumPy integers, booleans and finite binary floating-point scalars of at most 64 bits to exactly equivalent Python scalars. The existing strict JSON finite-number rule, physical model, source/parameter dependencies, optimization budgets and all terminal calls are unchanged.",
+    "coordinate_recovery": "The published identity of the original 1034-byte field cannot recreate that same coordinates file on a new job. Start this independent run from the full original inputs."
   }
 }

@@ -29,8 +29,19 @@ def words(x):
     return np.ascontiguousarray(x,dtype="<f8").tobytes()
 
 
+def json_scalar(value):
+    if isinstance(value, np.integer):
+        return int(value)
+    if isinstance(value, np.bool_):
+        return bool(value)
+    if isinstance(value, np.floating) and value.dtype.itemsize <= 8:
+        return float(value)
+    raise TypeError(f"Unsupported JSON value {type(value).__name__}")
+
+
 def jj(v):
-    return (json.dumps(v,sort_keys=True,separators=(",",":"),allow_nan=False)+"\n").encode()
+    return (json.dumps(v,sort_keys=True,separators=(",",":"),allow_nan=False,
+                       default=json_scalar)+"\n").encode()
 
 
 def write(path,v):
