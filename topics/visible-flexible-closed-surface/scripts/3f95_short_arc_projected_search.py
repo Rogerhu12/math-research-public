@@ -87,6 +87,15 @@ def compact(obs):
     return {k:obs[k] for k in keys}
 
 
+def finite_diagnostic(value):
+    """Keep failed QP telemetry expressible in strict JSON without changing physical values."""
+    if isinstance(value,dict):return {k:finite_diagnostic(v) for k,v in value.items()}
+    if isinstance(value,(tuple,list)):return [finite_diagnostic(v) for v in value]
+    if isinstance(value,(float,np.floating)) and not np.isfinite(value):
+        return 'undefined' if np.isnan(value) else 'positive infinity' if value>0 else 'negative infinity'
+    return value
+
+
 def support_screen(obs):
     """Sampled support history relative to both design guides and the reach radius."""
     w=min(o['support'] for o in obs)
@@ -238,6 +247,9 @@ class Stage:
             wall=False
             attempts=[]
             for attempt in range(7):
+                if not np.isfinite(mu):
+                    attempts.append(dict(reason='nonfinite damping exhausted restoration',mu=finite_diagnostic(mu)))
+                    break
                 H[0]=diag+mu
                 pay_buffer=wall and attempt>=2
                 if restored:
@@ -287,7 +299,7 @@ class Stage:
                     elif not feasible:
                         continue
                     x,gt,gc,obs=y,gy,gyc,proposal
-                    detail=dict(**info,factor=factor,old_loss=float(loss),new_loss=float(yl))
+                    detail=finite_diagnostic(dict(**info,factor=factor,old_loss=float(loss),new_loss=float(yl)))
                     branch='restore' if restored else 'feasible_descent'
                     item=self.record(it,x,gt,gc,obs,branch,detail)
                     if restored:
@@ -307,7 +319,7 @@ class Stage:
                 mu*=5
             if not got:
                 failures=attempts
-                emit('stage_stalled',space=self.space,iteration=it,attempts=attempts)
+                emit('stage_stalled',space=self.space,iteration=it,attempts=finite_diagnostic(attempts))
                 break
         if best is None:
             failed_recovery('genuine restoration stalled')
