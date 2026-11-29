@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-lambda-B38-actual-3855-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-active-other-U-unit-3856-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；单半闭，唯一2+2的U0/T0整闭、全局T/U单位，续一般J/完整trace和S0。κ0必要C41保原f3³f4及失败尾冻结。新[λ全12首次实际必要B38](notes/2026-11-29-nzero-lambda-minus-mu-whole-twelve-first-pure-B38-cover-8542.md)：run46316842494/job141515561437，0.414665230s/0；全12原来源、全部8ρ投影先成，固定L0/Le gcd1后12实际分子/den返Kclr B46；剥旧R8得B38次数38/39项/SHA1921c0b4，保全部b零纤维及A=D0，无factor/field调用。续全B38常数域及独立D0 C8；211特殊cusp闭，U≠0节点+活动T、一般Z/(1,4)保开。
+1. rankH4余211/1⁴；单半闭、唯一2+2全局T/U单位续一般J/S0；κ0必要C41与冻尾、λ必要B38及D0 C8保。新[Z2/−6活动T分歧的另一活动U(C)单位](results/R150-appendix-unit211-Z-two-minus-six-active-simple-zero-other-activity-nonzero-U-value.md)：在完整一次l的原polar中，C=S给同β和固定Q3二重A；全QQ2 Sylvester/adj普通1排整个闭面，A∞/C∞及A−S分母回旧A−C完整保，真付h0图k单位。仍保一般a_tr、k−1/k−2λ，续C5节点在U≠0与活动T、一般Z/(1,4)；五坐标cusp型已闭。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

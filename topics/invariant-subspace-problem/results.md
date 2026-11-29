@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **已证明／Z=2、−6 活动简单零根分歧时另一简单活动 U 值为单位** — [R150-appendix-unit211-Z-two-minus-six-active-simple-zero-other-activity-nonzero-U-value.md](results/R150-appendix-unit211-Z-two-minus-six-active-simple-zero-other-activity-nonzero-U-value.md)：完整原F=l·g保一次l；C=S的三个真实读数固定同β，Q3/Q3′经QQ2整域adj返普通1。有限/∞、A−S分母的原支撑回升及全部厚度完整，故新三阶零图h=0时真付k；保持一般a_tr，不借旧W或4Z+B的单位。0数学执行。
+
 - **实测／λ=−µ全十二原来源普通返回与必要B38** — [2026-11-29-nzero-lambda-minus-mu-whole-twelve-first-pure-B38-cover-8542.md](notes/2026-11-29-nzero-lambda-minus-mu-whole-twelve-first-pure-B38-cover-8542.md)：run46316842494/job141515561437，0.414665230秒/0/RSS42440；全12/8投影先成，实际L0/Le泛gcd1后八标签回12实际分子/den，普通Kclr B46原返。去已付R8得B38次数38/39项/SHA1921c0b4，保A=D0和所有b分母纤维；0因式/域调用，不能报整λ空性。
 
 - **已证明／唯一2+2反向块内边T0整个原图闭合；全局T单位** — [2026-11-29-unique-two-pair-opposite-internal-edges-entire-Tzero-first-success-8542.md](notes/2026-11-29-unique-two-pair-opposite-internal-edges-entire-Tzero-first-success-8542.md)：唯一run46316964568/job141515951629，0.414575884秒/0/RSS37528；全64普通商、真四mean/P/N及8原分子先成，固定八序gcd2与实际den原返，字面W54²由2次真实短除完整普通DAG返回，保全部根/厚度。巨大展开乘子未算；与旧K/退化及U0证书合并付全局T/U，不迁h/k/r单位，继续一般J图。
