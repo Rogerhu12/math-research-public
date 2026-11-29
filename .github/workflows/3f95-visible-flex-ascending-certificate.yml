@@ -1,0 +1,78 @@
+name: 3f95 whole physical ascending crown certificate
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flexible-closed-surface/ci-requests/3f95-ascending-certificate.json
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: 3f95-visible-flex-ascending-certificate
+  cancel-in-progress: false
+jobs:
+  port:
+    if: github.repository == 'Rogerhu12/math-research-public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      NUMEXPR_NUM_THREADS: "1"
+    steps:
+      - name: Pull public main, inspect its rules, freeze the source
+        shell: bash
+        run: |
+          set -euo pipefail
+          topic=topics/visible-flexible-closed-surface
+          git clone --filter=blob:none --sparse --single-branch --branch main "https://github.com/$GITHUB_REPOSITORY.git" "$GITHUB_WORKSPACE"
+          git sparse-checkout set "$topic"
+          git pull --quiet --rebase origin main
+          git diff --exit-code f2baebf2787adcc47a9191031b42c109897729ac HEAD -- README.md "$topic/README.md"
+          git rev-parse HEAD HEAD:README.md "HEAD:$topic/README.md"
+          mkdir "$RUNNER_TEMP/ascending-certificate-frozen"
+          git archive 869b3b091fbc5e847f53872f3038e4fc49ed3148 "$topic" | tar -xC "$RUNNER_TEMP/ascending-certificate-frozen"
+      - name: Pull private main and check its current rules
+        shell: bash
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          if test -z "$PRIVATE_READ_TOKEN"; then
+            echo "MR_TOKEN is unavailable; private literal pull has not occurred."
+            exit 1
+          fi
+          credential='!f() { printf "username=x-access-token\npassword=%s\n" "$PRIVATE_READ_TOKEN"; }; f'
+          git -c credential.helper="$credential" clone --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research.git "$RUNNER_TEMP/ascending-certificate-private"
+          git -C "$RUNNER_TEMP/ascending-certificate-private" -c credential.helper="$credential" pull --quiet --rebase origin main
+          git -C "$RUNNER_TEMP/ascending-certificate-private" rev-parse HEAD HEAD:README.md
+          expected=1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
+          actual=$(git -C "$RUNNER_TEMP/ascending-certificate-private" rev-parse HEAD:README.md)
+          if test "$actual" != "$expected"; then
+            echo "PRIVATE RULES CHANGED: the root must read their diff through the private connector before continuing."
+            exit 1
+          fi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12.14"
+      - name: Install the recorded host package versions
+        run: python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24.22.3"
+      - name: Reconstruct the exact finite donor and certified full-circle material frames
+        shell: bash
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -m py_compile "$S/3f95_r262_ascending_crown_directed.py"
+          node "$S/3f95_short_arc_gentle_donor.cjs" gentle07 6144 960 128 "$RUNNER_TEMP/g07fine"
+          node -e 'const fs=require("node:fs"),n=8192;fs.writeFileSync(process.argv[1],JSON.stringify(Array.from({length:n},(_,j)=>({pi:[2*j+1,n]}))))' "$RUNNER_TEMP/crown-angles.json"
+          node "$S/3f95_r262_r351_point_frame.cjs" "$RUNNER_TEMP/crown-angles.json" "$RUNNER_TEMP/crown-frame.json"
+      - name: Enclose the full ordered toroidal bridge and the complete fixed target
+        shell: bash
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -u "$S/3f95_r262_ascending_crown_directed.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --frame "$RUNNER_TEMP/crown-frame.json" --angles 8192 --radial 256 --out "$RUNNER_TEMP/crown-directed.json"
