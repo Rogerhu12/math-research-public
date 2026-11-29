@@ -379,3 +379,5 @@
 - [Run104真实终态](notes/2026-11-29-run104-two-domain-marked-area-and-shear-official-terminal.json)：104 run46239025509/job141271408519于13:44:59Z cancelled；原36阶段全数值失败，10独立whole几何已返；正域16内/外面积根64/65及65/65、Gram21.98264833747298/14.616534597983744；6冻结/414相42网未返，2836/2873/2874退出未知。
 
 - [Run107真实终态](notes/2026-11-29-run107-two-domain-calibrated-physical-rolling-official-terminal.json)：107 run46239630510/job141273271570于13:53:00Z cancelled；仅7/36阶段报告全失败，3独立whole场已返，正域01 whole Gram4.371615839306628；每唇11根/22方向/11注册相齐仍最终Gram3.289466379959551/4.327640065391975；29阶段及6冻结/414相42网未返，2594/2624/2625退出未知。
+
+- [Run110真实终态](notes/2026-11-29-run110-continuous-material-dwell-official-terminal.json)：110 run46241134473/job141277950919于14:12:53Z cancelled；17/18阶段，05/12完成、15失败；12的33相Gram5.101467635312367，15的65相Gram5.378441869215159、最大主曲率1944.5340262222358；stage17及三冻结207相21网未返，PID2823退出未知。

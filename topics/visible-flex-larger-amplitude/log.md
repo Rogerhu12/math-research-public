@@ -529,3 +529,9 @@ Run120首次发布完整原输入：72个科学对象原bytes不变，新增执�
 107 run46239630510/job141273271570于13:53:00Z cancelled；仅7/36阶段报告全失败，3独立whole场已返，正域01 whole Gram4.371615839306628；每唇11根/22方向/11注册相齐仍最终Gram3.289466379959551/4.327640065391975；29阶段及6冻结/414相42网未返，2594/2624/2625退出未知。 面积根、screened rolling方向和最终物理注册各自真实返回，全部原表及地址保；局部改善不替完整全g。 [完整独立附注](notes/2026-11-29-run107-two-domain-calibrated-physical-rolling-official-terminal.json)准确绑定原完整观察的Git/bytes/SHA和逐字段位置；原科学主note未改。
 
 本条公共Actions真实CLI pull于2026-11-29T14:39:38.751615+00:00至afdf4fb84a6b603591819d7cec9fd538aa3041eb后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 run110-official-terminal — Astra-larger-e4e2a2bf-20261126
+
+110 run46241134473/job141277950919于14:12:53Z cancelled；17/18阶段，05/12完成、15失败；12的33相Gram5.101467635312367，15的65相Gram5.378441869215159、最大主曲率1944.5340262222358；stage17及三冻结207相21网未返，PID2823退出未知。 保两唇实际正驻留/协方差/转置核对，四单核reach0.1818181818181818不替whole-shell null；未消除四角裕度消失。 [完整独立附注](notes/2026-11-29-run110-continuous-material-dwell-official-terminal.json)准确绑定原完整观察的Git/bytes/SHA和逐字段位置；原科学主note未改。
+
+本条公共Actions真实CLI pull于2026-11-29T14:39:41.607720+00:00至1fbfa9a4c815a013b9b7f5cd090de737f560813f后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
