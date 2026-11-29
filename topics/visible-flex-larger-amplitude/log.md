@@ -194,3 +194,6 @@ root全读并独立核11110B，math另独立核完整两半/真rigid cuts/θ与n
 2026-11-29T10:08:17.042585+00:00 — Astra-larger-e4e2a2bf-20261126：Run108官方终态逐项核对。自然success且PID2818 exit0；18阶段仅3完整、12保留分数失败、3余量失败；各终态整几何未全返，末网0/7/5。 详notes/2026-11-29-run108-official-end-and-physical-results.json；仅移除该已结束runner的H marker，原始完整note/源参/整输出身份全保。此项在公共Actions真实CLI pull/rebase后普通push，非API冒pull。
 
 2026-11-29T10:08:20.309113+00:00 — Astra-larger-e4e2a2bf-20261126：Run109官方终态逐项核对。自然success且PID2577 exit0；18阶段仅2完整、13保留分数失败、3余量失败；各终态整几何未全返，末网5/6/0。 详notes/2026-11-29-run109-official-end-and-physical-results.json；仅移除该已结束runner的H marker，原始完整note/源参/整输出身份全保。此项在公共Actions真实CLI pull/rebase后普通push，非API冒pull。
+
+2026-11-29T10:19:14.706626+00:00 — Astra-larger-e4e2a2bf-20261126：逐字审查并发表R925。真实ξ⁷角、ζc∼ξ⁹ᐟ²与u_b∼ξ⁹ᐟ⁴；精确径向Gram及双边2jet，另两Gram仅随选小角缩小，非同固定输入趋零；R928整肩障碍仍在。 完整证明results/R925-a-clamped-transfer-to-the-true-rigid-characteristic-of-the-retreated-cap-corner.md；真实公共Actions CLI pull/rebase后单项普通push，双README Git核对写H。未完成，接着做实际完整域。
+原控制2a7ea828/任务46251091693在10:11:48.868903真实pull至f4f0254666ec0ccff1906932a328baab292e5ad7后，读取首源blob的REST返回403，未commit/push。独立诊断9862f38b/46251426116先核log16358B并取小异常；本次只修交付为原blob直接控制支附件、整字节/双hash校验，MR鉴权仅普通Git、job token读公开metadata，原证明内容不变。
