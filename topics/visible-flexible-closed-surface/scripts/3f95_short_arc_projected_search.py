@@ -218,10 +218,36 @@ class Stage:
         if best is None:
             end_failure=phase_one_guard.immutable(self,D,band,geo)
             if end_failure is not None:failed_recovery('actual immutable endpoint failed a sampled physical gate',end_failure)
+            # The current source at x=0 has exactly the same genuine two
+            # port jets. A changing sigma can make the previous shape's
+            # correction infeasible even when this raw field is well inside.
+            candidates=[];anchor=None
+            if np.any(x):
+                for factor in (0.,.125,.25,.5,.75,.875):
+                    y=factor*x
+                    tr,co=self.target(y,False),self.target(y,True)
+                    trial=(design.observe(train,y,tr,self.cap),design.observe(common,y,co,self.cap))
+                    feasible=all(geo.sample_feasible(o) for o in trial)
+                    finite=all(np.isfinite(list(compact(o).values())).all() for o in trial)
+                    if not finite:
+                        candidates.append(dict(factor=factor,feasible=False,nonfinite=True))
+                        continue
+                    peak=max(o['gram'] for o in trial)
+                    candidates.append(dict(factor=factor,feasible=feasible,gram=peak,
+                                           relative_violation=max(map(violation,trial))))
+                    if feasible and (anchor is None or peak<anchor[0]):
+                        anchor=(peak,factor,y,tr,co,trial)
+            if candidates:emit('genuine_source_restoration_tests',space=self.space,trials=candidates)
+            if anchor is not None:
+                peak,factor,x,gt,gc,obs=anchor
+                item=self.record(1,x,gt,gc,obs,'true_source_anchor_restoration',
+                                 dict(source_fraction=factor,unchanged_physical_ports=True))
+                nearest=(0.,x.copy(),item);best=(obs[1]['gram'],x.copy(),item)
+                recovery_steps=1
         mu=.002
-        accepted=0
+        accepted=recovery_steps
         failures=[]
-        it=0
+        it=recovery_steps
         descent_steps=0
         while descent_steps<steps:
             if best is None and recovery_steps>=recovery_limit:
