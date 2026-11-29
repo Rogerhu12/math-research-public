@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1363（已证明）**：[R1363](results/R1363-original-equal-index-truncated-primitive-and-Legendre-Hasse-condition.md)：完整p²截断锁C=−2binom(m,n)、W=−XYB_n(X³)，CK_p=T_h(X³)^p−W^(p+1)−Cq₃/4，6T_h′=B_n、T_h系数明确。真六挠(2,3)定标后，原必要式为T_h(A³)−T_h(8)=36A²(A³+1)T_h′(A³)²−1。t²=1+A⁻³的实际CM模型给P_n(t)=0及同一tF_n的n+1阶导数零；尚待证明这两个原约束在四点不容。
+
 - **R1362（已证明）**：[R1362](results/R1362-original-two-critical-values-and-complete-Cartier-rows.md)：原F₁=Gᵖ(𝓑−b₄)，𝓑′=(1−z)^N(1−z/4)^M，b₁=−b₄/2、b₄=−4υ(a−7b)单位。d≥2恰两角色ℒ(𝓑ʳ)=ℒ((1−z)^m𝓑ʳ)=0，1≤r≤7、全部槽；原e与e0时K₄的尺度为16κ_e/X*与23040κ₄(1−x/4)/X*。两临界整商U/V及导数单位已付，Joukowski身份锁同一R1313输入；第四指定系数非零仍待。
 
 - **R1361（已证明）**：[R1361](results/R1361-original-equal-index-division-polynomial-and-supersingular-derivative.md)：原Ψ_p(A)/Ψ_p(2)=带实符号B_p，Ψ_p(2)=(−1)^n2^(E/3)3^(E/4)，全部坏位/号已付。K_p=(Ψ_p/c_p−1)/p整，原完幂迫K_p(A)=0；K_p(−1)=−q₂/3、K_p(0)=−q₃/4。原[p]=−Frob²与zeta加法锁DK_p=−W^p，完整K_p=H_p(X³)^p−W^(p+1)/C，degH_p=(p+1)/6、lc1/C；四点一致非零仍待，全部Wieferich支均须过此行。
