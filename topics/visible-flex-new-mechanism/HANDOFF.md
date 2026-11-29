@@ -4,8 +4,8 @@
 
 ## 授权、规矩和同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-11-29 23:03:31 UTC / 6bf42365be488ac9868a7cb5a54a6c4cc8bea052**。
-私库最近实际终端 pull 为 **2026-11-29 23:03:32 UTC / a695967b0a8ad22617a29c1bdfd3c2f6e1ec38a2**；QUEUE仍为本会话进行中。最新真推 60043e04d304056e38927a4e60213651a0f576b0 / 2026-11-29 23:00:12 UTC。
+公开最近成功的终端 pull／双 README 检查为 **2026-11-29 23:10:15 UTC / 21a5351a404a0c7d3ed9534be47e940c051fd024**。
+私库最近实际终端 pull 为 **2026-11-29 23:10:17 UTC / e99c592b5c36223951b93fb92496e1ac92521f48**；QUEUE仍为本会话进行中。最新真推 60043e04d304056e38927a4e60213651a0f576b0 / 2026-11-29 23:00:12 UTC。
 已读根README blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题README d0432faff569c8e9af7ed4809847e12880976c11、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每次真正部分克隆/pull逐轮核这三份，有变只读差异立即执行，至少每小时；迄今无变。刚才发布6轮非快进已即时rebase再推成功，6轮都核过。每条结论真推；禁止force。当前本地终端23时前仍无可用执行环境，公开Actions publisher实际CLI拉取/推送，API暂存不计pull。
 
 **根12/15优先。** 22:27已纠正旧HANDOFF额外流程：不要求完整逐字源审、双peer、唯一FIRST、所有多代祖档递归恢复、每原子永不重算、禁止取消。已有完整证明直接登记；已登记数学结论引用，不重做。必要中间量可新公开run如实计费重建，不冒旧数组、旧费或零费。数学上同一个固定g仍是完成标准，绝不可偷换。可重现输出只保脚本/参数/run/SHA和简明实际摘要，不在库或Release堆证书、整日志。632850cd已普通删除44旧log共20214383B，旧git历史保留；详细纠偏/删除清单在notes/2026-11-29-stop-extra-audit-and-archive-prerequisites.md及同日deleted-reproducible-action-logs.json。H<10KB/open<30KB/Markdown<100KB/topic<200MB。
