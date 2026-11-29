@@ -1,0 +1,7 @@
+# Complete actual139 R836 diagnostic bytes
+
+The naturally completed diagnostic run 46230423045 / job 141244770932 ended at 2026-11-29T06:08:32Z on 4a113f6687d9f6a99a651063824da021a62de3ab. Its first complete log is already read once (39,353 bytes); it will not be requested again. The original artifact 15298875342 is 267,479 bytes with SHA-256 76c910f2c3b661a4e4da187a7d816b318dfb8e40e04b427c0dffbfefbfe445b3.
+
+The exact diagnostic JSON has 689,967 bytes, SHA-256 31435dd79d4ad3fd2448a5286a37b2fe6ad0de2d9e0d480a8d671d2d8602c354. The reader verifies the original natural provider, full artifact SHA and CRC of all three original members, emits the literal diagnostic JSON, and preserves all three files plus the byte receipt. It evaluates no surface, derivative or factorization, and reads no original job log. Original 14,309 R836 units and 7,996 R825 units (including the first 962) retain their identities and charges.
+
+The first original diagnostic output locates the large signed-direction discrepancies in soft positive/negative form and normal-determinant rows near the outer physical circle. The original horizontal-coordinate response errors are about 3.85e-13 and 1.12e-12. The physical barrier used there is C-infinity; the reported errors are not attributed to a nonsmooth function. The complete stored step scales and actual trial rejections must be read before deciding a new material differential. Rewriting a derivative will not make the failed coarse physical geometries qualified.
