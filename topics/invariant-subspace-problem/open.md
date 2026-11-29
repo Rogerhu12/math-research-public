@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-two-pair-general-trace-3869-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-two-pair-general-N-trace-3870-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；λ=−µ、Z2/−6 pa2、2+2 S0闭，T/U/S/z/η已付；κell/Gγ单位、θ未付及C41冻保。新[2+2一般原weighted trace/ρ二次](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-general-weighted-trace-and-reciprocal-quadratic-model.md)：四mean全误差及同m节点/Pw/Ew给τ(P−2N)=2D²[r+8(3x+η)/L]/t−8d；旧d付ρ=4D²/(Ld)，完整Qρ=Dρ²−2tρ+1+ηD²/4及所有h/k/z根、hkz=H相关。固定合法(t,η)权/Gram纤维≤16，只计该核心；不倒4−D³，非整图空性。续Ntrace付款、整h0/κ正向FIRST、一般Z/(1,4)。
+1. rankH4余211/1⁴；λ=−µ、Z2/−6 pa2、2+2 S0闭；κell/Gγ已付、θ未付/C41冻。新[一般2+2完整Ntrace](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-general-N-trace-and-center-moment-units.md)：全原误差给DL²ρ²TN−2(D−2)²ΨN=−24t[(D−2)³+8DL]Qρ，原TN=−2M³故D−2、ΨN、V、Jc=J△、trD³普通单位。F及4−D³未付，全部权根/相关留；续整h0/κ正向FIRST、一般Z/(1,4)。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

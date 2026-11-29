@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **纯原单位／唯一2+2全图完整N节点迹与中心矩** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-general-N-trace-and-center-moment-units.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-general-N-trace-and-center-moment-units.md)：冻结稿bloba8cecef26631ed85299e03c104ac014e9e7c7ab7，7602B/SHAb20e7dde；仅补发表时序，0数学。完整三阶中心矩的显示Qρ余商及真TN+2M³原标签给D−2、ΨN两条普通逆，继而全图V/Jc/J△/trD³为unit。F/4−D³未付、原全临界条件仍保；非仅S0或h0条件结论。
+
 - **纯原模型／唯一2+2一般完整节点迹与ρ首一二次** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-general-weighted-trace-and-reciprocal-quadratic-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-general-weighted-trace-and-reciprocal-quadratic-model.md)：冻结数学稿blobf10ede4dc11409eac305e6bcadec6b902080f653，14412B/SHA51e26619；发表仅添S0时序说明，0数学。全四mean/所有三角与edge cube给普通trace，真C/H/Pw/Ew标签返回；用旧d付款ρ，保二次判别零、全部三权根及hkz相关。固定合法参数权/Gram纤维≤16，非全基自由16、非临界长度或空性。
 
 - **纯原排空／κ0 原邻值首一二次及整个ell=0面** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-original-neighbor-monic-quadratic-and-zero-constant-face-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-original-neighbor-monic-quadratic-and-zero-constant-face-exclusion.md)：blobd07557165790e228ccbe658acd27931c2c092e8e，10931B/SHA6b5fc312，0数学执行。原三矩、同m全N/P与真四点Nw共同给首一二次Q；F0反向来源和所有D交叉项全列。ell0只得K0²，明确q0²=4δ⁴U0²K0²−B0(B0+2q0)回原理想，故ell、1−2δζ为普通unit；未倒θ/二次判别式，未宣κ整支或C41为空。
