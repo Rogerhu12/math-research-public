@@ -451,7 +451,7 @@ $$
 \widehat\rho_1=\frac{\varphi(n-1)}{c_0}
 -\frac{n\widehat\rho_2}{2},\qquad
 \widehat\rho_0=-\frac{\varphi(n-1)^2}{2c_0}
- +\left[\frac{n(n-1)}4+q_0\right]\widehat\rho_2.
+ +\left[q_0-\frac{n(n-1)}4\right]\widehat\rho_2.
 \tag{32}
 $$
 
@@ -557,4 +557,3 @@ $n(n+2-z)-3$ 为单位。没有支付 $n+2-z$；因此 $k_0=0$ 整面仍在。
 原 $N(w)$、完整物理多项式及 rank 条件。本文不称这些图已空，
 不把一个几何纤维描述冒作全参数原理想的充分条件。没有数学执行、
 pilot、旧失败源修改或尾部续算。
-

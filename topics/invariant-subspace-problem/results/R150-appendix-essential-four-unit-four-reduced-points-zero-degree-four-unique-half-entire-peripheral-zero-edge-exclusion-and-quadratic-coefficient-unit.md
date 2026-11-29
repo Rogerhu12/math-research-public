@@ -65,7 +65,7 @@ $$
 \widehat\rho _1&=\frac{\varphi(n-1)}{c_0}
 -\frac{n\widehat\rho _2}{2},\\
 \widehat\rho _0&=-\frac{\varphi(n-1)^2}{2c_0}
-+\left[\frac{n(n-1)}4+q_0\right]\widehat\rho _2.
++\left[q_0-\frac{n(n-1)}4\right]\widehat\rho _2.
 \end{aligned}
 \tag{6}
 $$

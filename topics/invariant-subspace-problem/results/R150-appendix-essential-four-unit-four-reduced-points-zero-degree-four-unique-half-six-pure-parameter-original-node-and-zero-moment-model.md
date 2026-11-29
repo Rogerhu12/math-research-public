@@ -126,7 +126,8 @@ $$
 r_2=\epsilon,\qquad
 r_1=\frac{n-1-n\epsilon}{2},\qquad
 r_0=-\frac{(n-1)^2}{4}
- +\left[\frac{n(n-1)}4+q\right]\epsilon .
+ +\left[q-\frac{n(n-1)}4\right]\epsilon
+ =\frac{-(n-1)^2+(k+n-1)\epsilon}{4}.
 \tag{10}
 $$
 

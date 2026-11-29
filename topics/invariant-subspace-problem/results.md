@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **更正／唯一单点半权三篇已刊ρ0恢复式的负号** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-rho-zero-recovery-sign-correction.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-rho-zero-recovery-sign-correction.md)：由原L0/L2保留未取商误差，3745(32)、3755(6)、3785(10)同步修正为[q−n(n−1)/4]ρ2；加权J6/外围零边结论不变，六式按正确R恢复双向来源。未执行相关六式程序，未重算或改变任何实际返回。
+
 - **实际完成／三邻仿射负半权整面首次完整原返回成功** — [唯一执行与普通返回](notes/2026-11-29-affine-negative-half-first-success-8542.md)及[小回执](notes/2026-11-29-affine-negative-half-first-execution-8542.json)：pin685d0048、源8e2f52e2，5.744851703s/exit0/RSS16768KiB；全9标签先成、联合gcd1，Φ消回3mean后完整8原分子普通返非零常数。整个d=−1/2闭面排空，仅当前仿射付1+2d，原源不重放。
 
 - **已证明／唯一单点半权全部同三根节点的六个纯参数原式与双向恢复** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-six-pure-parameter-original-node-and-zero-moment-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-six-pure-parameter-original-node-and-zero-moment-model.md)：对称真实核g(X,Y)、原N全部交叉项保；四同尺度节点norm、一矩与Nw为六纯(n,z)式。完整普通来源与反向Ew/Pw/Hi的B1/B1²/B1³定义误差，指定15原等价；范数只反已付Ni/Pi，未倒未知边，六式未计算或判空。
