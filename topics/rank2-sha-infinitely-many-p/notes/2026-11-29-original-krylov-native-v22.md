@@ -1,0 +1,40 @@
+# 原完整Krylov边界 v22：精确原域多项式内核
+
+**状态：源与参数已实现，尚未运行新的公开软件检查，更未得到生产PASS。主目标未完成。** v21真实终态已回读；v22不删任何原数学返回条件。
+
+## v21的实际终态
+
+生产source 239084a318b5e5a91ddb65ead231a5291b0f8acd，run [46220094927](https://github.com/Rogerhu12/math-research-public/actions/runs/46220094927)，job 141212618922。03:22:53启动，09:13:32在21000秒时限终止，exit124/signal15，非OOM。完整306行B乘法、B到H反包含、306行原Y/X均返回；随后原域boundary只返回96/306，终门未完成。完整已解码job日志按UTF-8（含初始BOM）字节数及SHA-256为：
+
+974632；32cc855d5e5a23dfd5df5f9f7c3550df8c588bee17bf797d9bfc32f042e455f0。
+
+日志/矩阵不入库；原run保有输出。前一软件PASS属于[v21原记录](2026-11-29-original-krylov-boundary-v21.md)的run46219042982/job141209475488；不把旧PASS移给新实现。
+
+## 同一公式的本地多项式循环
+
+原v21的original_krylov_boundary_rows.py整个文件及此前45个软件源哈希均保留。新binding仅替换BoundaryPlan和CompleteRowProducts两个实现。对原quotient列度数、链长eta和被接受的NORMAL余式给出的反向多项式W，仍计算
+
+$$r_s=1_{d_s=0}h_s+\sum_i\lfloor x^{-\eta_i}h_iW_{i,s}\rfloor.$$
+
+W未换成pivot约化余式。FLINT执行完整多项式乘法，nmod_poly_shift_right只作上述准确单项式商、保全部剩余系数；每行还由未改外层逐项核完整rB=h。B/C的右乘也保整个原域系数，无取值、随机投影、截断或分式求解。每个原实际常数域分别打包；二次域使用其真正生成元关系z²=u+vz，逐系数回到原域核对，不把两份不同域识别。全链、原Y/X、双包含、两实际不可变右视图及原厚几何门均不变。
+
+## 新软件请求及资源
+
+请求ci/original-krylov-native-v22-software-request.json固定48个源：旧45个完全不变，加新内核、binding和检查器。新增三份小输入在原素域、通常二次域和非二项式二次域直接对照独立旧boundary公式及Sage完整乘法；另核高次完整乘法和另一实际右视图。之后在同一容器原样运行旧v21检查器，保全部8个原图、零链、零主元、非循环二次域和4个负拒绝条件。主机验证完整新旧输出、源/run绑定和真实内核调用计数。
+
+固定镜像、4CPU、16GB、network=none、只读源码和420秒+15秒终止，与旧软件环境相同。本地只做文本/哈希/AST，没有导入或执行数学代码。新增workflow仅手动触发；两库并发检查在2026-11-29 09:36:13 UTC实际查到至少25个运行job（一个大矩阵run分页尚有额外可能），故此刻没有启动新任务。token的REST读取曾遇403 rate limit，改用已连接只读工具取实际job状态；Git实际pull和README核验照常进行。
+
+通过新软件之后才接同一原生产任务；生产最长仍为21000秒、完整返回条件不变。新实现未运行前不把速度估计或旧PASS写成完成。
+
+## 固定文本哈希
+
+| 文件 | SHA-256 |
+|---|---|
+| original_krylov_boundary_native_v22.pyx | 94773c2d3fae5bcab028502f5c79126791bf6b996e5432612b8cfbc885065200 |
+| original_krylov_boundary_native_binding_v22.py | 68584934558ee732d14e9f3493b077ae10297332e778b22ca904c3427bf6e5f3 |
+| check-original-krylov-native-v22.py | 23431a49a35d175821f8afd860438f9e65c9e096f11a6eb2bfb94692493c7e73 |
+| launch-original-krylov-native-v22-software.py | d6d9eb583408c39aab92ff9d7cef5a95950b874b927292ffbb6c3ca715cedcad |
+| original-krylov-native-v22-software-request.json | ab8ad54cdf924e090d1a951d56214d055fe59201d008ed9cfdbec6143a7b110d |
+| rank2-sha-original-krylov-native-v22-software.yml | a82a008078351786b6e0bb1269152c09b2a146cb0d87d6944c126682d19683aa |
+
+源清单SHA-256：f709a798f1acfe1bee79bbb7631fa6502b6be2d7f500f628f653c2dff8dfcdf6。

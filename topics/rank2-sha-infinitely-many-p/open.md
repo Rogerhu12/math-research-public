@@ -530,3 +530,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R1078§30：惰性研究素的有限BSS强迫与原LT-Coleman双矩整零
 
 在p>1136完整核BSS有限层全部条件，明确1069新增局部位零；通常全坏给strict对偶的三个自由商，有限Fitting零杀全部至多两素Kolyvagin分量和实际裸导数。原LT标记/整基变换/一次Coleman读数保全p′标签及平滑，迫同一(+,+)双矩每个有限精度为零，不调用超奇异有限射线µ=0。 [同编号全文](results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)。
+
+### 原Krylov v22待公开执行
+
+[v22完整源/参数说明](notes/2026-11-29-original-krylov-native-v22.md)保全部旧数学门，使用精确原域多项式卷积和完整右乘。新软件/生产均未PASS；当前实际并发≥25，先保持手动触发。v21在21000秒仅96/306原域boundary终止，不能报告完成。

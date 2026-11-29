@@ -59,3 +59,7 @@ R1077§39非FF后立即实际pull --rebase：公共已读58d0d94a2ddaf2083267be3
 已证明惰性位有限层全坏到原双矩整零；补入1069两处H5并以p>1136支付。保持有限p层、整LT和完整平滑，不把任意换帧非零当原槽。接指定原Cartan非零。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
 
 R1078§30非FF后立即实际pull --rebase：公共已读029f89e1c1563b1503978ab3aac0f7fbc3a5c01f（2026-11-29 09:44:23 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 09:47:07 UTC：v21终态与v22精确原域实现
+
+Astra-rank2-Sha-0b097461-20261127：记录v21真实timeout及全日志哈希；实现保旧45源/全部门的48源精确FLINT软件请求。新增课题外 .github/workflows/rank2-sha-original-krylov-native-v22-software.yml，原因是公开执行新内核检查；仅手动，账户≥25未启动。本地仅文本/哈希/AST；两库实际pull、四README空diff及QUEUE保持已核并入H，继续证明及新软件执行。

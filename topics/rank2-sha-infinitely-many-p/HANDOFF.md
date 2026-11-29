@@ -9,7 +9,7 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-three-variable-robert.md)保至R295§49/R1077§39/R1078§28及全部归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
 
-- 最新实际pull --rebase：公开09:44:23 UTC/main 029f89e1c1563b1503978ab3aac0f7fbc3a5c01f（2026-11-29），私库09:44:12 UTC/main 919da2a8e8064a7f1ac23b2474e5af12097d6a93（2026-11-29）。
+- 最新实际pull --rebase：公开09:47:01 UTC/main fb968867e87e3de4d1226b3c9aada742642d62d0（2026-11-29），私库09:47:07 UTC/main 36fa7c9a05d065e609c2f2d82d55a17a20fbbfd7（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse-index，后续pull不加depth1。原路径链接scratch/rank2-git-persistent-20261129-0827的public/private，工作树及refs持久；共享磁盘满使两objects整目录暂移/dev/shm/rank2-private-objects-20261129-0843及rank2-public-objects-20261129-0853。09:11断连重置shm后，09:15以blob:none部分克隆补回完整对象，保原已推refs/index/稿件；未手删pack。[环境旧记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 06:56–07:52曾因executor不可用错过07:48/07:49小时pull；已诚实记入上述完整H及log，恢复后继续实际两库pull。
@@ -48,8 +48,10 @@ R1078已登记至§30，见 [两符号原源](results/R1078-e89-sign-pair-full-s
 
 R1073固定N/N′/N5非零已付，坏Sha⇒完整数零未付；Q非群态。R1076 canonical Soulé到原Robert独立比例未付。R1074/1075各固定输入的实际Robert桥未付。原九阶Jacobi平方角桥未付；不得拼不同射线/权/变曲线。R37误j、R39日志独立、R40把MW高度代Sha块、R290/R757同权平方、R1052旧Kriz均按此前完整H的更正关闭。
 
-## Actions 实际终态及正在运行的后段
+## Actions 终态与待运行的原域加速
 
 [v20完整记录](notes/2026-11-28-original-degree-block-pencil-production-v20.md)：11-29 02:42:11在21000s/124终止，非OOM；全612反代/2255链已闭，未过终门。v18/v19亦超时，详细source/run/log哈希保于 [此前完整H](notes/2026-11-29-handoff-before-e89-and-full-native.md)。
 [v21](notes/2026-11-29-original-krylov-boundary-v21.md)：新software真实PASS source5ec9fefe/run46219042982/job141209475488，原边界/双图/四拒绝已根核；同99旧源和全部厚门生产source239084a318b5e5a91ddb65ead231a5291b0f8acd/run46220094927/job141212618922，03:22:53启动，09:13:32 timeout21000s/124。全306 B行、B→H反包含和原Y/X行已返回；原域boundary仅96/306，未过终门，非OOM；不得报生产PASS。
 [八项形式检查](notes/2026-11-29-original-transverse-hilbert-coefficient-check.md) run46206747647/job141171077530成功；仅核固定形式恒等，不证原M非零。
+
+[v22](notes/2026-11-29-original-krylov-native-v22.md)保旧45源/所有原数学门，仅把全boundary与rB/rC换为精确FLINT；48源新软件已实现未运行，manual workflow，当前账户实际≥25运行故未启动。v21全日志UTF-8哈希入该笔记。只在新软件PASS后接生产。
