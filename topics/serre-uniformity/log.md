@@ -20,3 +20,9 @@
 - 根从RU_n的最高/次项和最左边界核a_n,b_n，逐行锁108β尺度与高字符单Jordan纯幂；核W_t/D_t、L_t分部、Saalschütz全分母和d₁非零，Pn反射与q_N(0)=0时消去二阶分母。另核无穷Laurent原函数的字符/无积分常数、两个越界零系数、X_ell形式像落kerT与真实取商；逐块核U_L相似变换、105/8边界、Toeplitz逆及两个resolvent等价式。没有从大块幂零/邻块可逆推出指定短块非零，未运行数学程序。
 - 上一条R1280实际CLI推送b0eba0fa0aaa1e82fd01f5586218270b8b235ee9；此前真实pull 6113bb778053b8006bb27685b8ae5ec27c52fe8c于2026-11-29T03:28:11Z，两README差异为空，首次推送成功。R1301候选blobd982e1a80d978c57dcb4cc89fbbf6161a422dffe全文核通过；本次H/open完整前态归档后精简旧接口。
 - 本push规则：本地真实pull至 0640f45e8c982919e5c0988ad3e46dcaf5a6307c（2026-11-29T03:30:39Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1302 原零标量在全部Fermat循环商的相对秩
+
+- 根核六个原标记、d处e=2及三簇1/2,2,−1；每个有理商的étale好约化、全曲线双正则与单商仅Galois左作用分别处理。核特征d的2/3铅笔唯一及单项式分类、三点评价满射；逐列除实际非零u_i后(n−1)v(u_i)−2v_d(n)>0，整评价行列式排所有三条s反线关系。三个双曲商单列正负部和唯一度二映射。甲板幂等元及Δ迹配对付全部相对秩与CM系数独立。亲读McCallum–Tzermias原文§1仅作循环商/CM背景；未将其小p/Q底结果外推固定K/T，未运行数学程序。
+- 上一条R1301实际CLI推送38b3ae1fed7117134c010d9c9b35f100f8877caa：2026-11-29T03:30:26Z先pull fdb702e41028a894fa3030f607846d9e02d7980e，遇fetch-first立即于03:30:39Z pull --rebase至0640f45e8c982919e5c0988ad3e46dcaf5a6307c后推成功；两次README diff均空。R1302候选blob5a351156928b57668ef38387049e3912ba1385e9仅校正增强→增广；H/open完整前态归档。
+- 本push规则：本地真实pull至 8f2841ce54e9be8b7025cd30aa7d833830c542c7（2026-11-29T03:34:31Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

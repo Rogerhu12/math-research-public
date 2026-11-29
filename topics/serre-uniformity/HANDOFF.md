@@ -6,13 +6,13 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：0640f45e8c982919e5c0988ad3e46dcaf5a6307c**（2026-11-29T03:30:39Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：8f2841ce54e9be8b7025cd30aa7d833830c542c7**（2026-11-29T03:34:31Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 远端额外规则比对：a7072649e64291474cf239cca4fa69e69c027acf（2026-11-29 03:16:19 UTC；两README差异为空，非CLI pull）。
 
 11-29约02:30Z执行环境unavailable期间，以已授权Git数据接口安全快进，未冒称pull；03:17Z恢复后新partial clone serre-live-20261129b，03:19:11Z已补真实pull。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-full-Fermat-spectrum.md)、[最新open前态](open-archive-2026-11-29-before-full-Fermat-spectrum.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-Fermat-relative-rank.md)、[最新open前态](open-archive-2026-11-29-before-Fermat-relative-rank.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -46,17 +46,19 @@ R1283勘误：D568,q11,a2的S₄=82，原结论不变。
 
 公开Actions run46212590954/job141189401610已success（01:45:05Z）：完整8788界、16域、survivors=[]。source c348e706987136d14068f26f1a3324dca4fa1938及全certificate hash沿[回执](notes/2026-11-29-original-class-three-trace-check.md)。原403/授权push触发经过已登记，不重跑、不存raw。
 
-R1287–90：五固定H无p类，CM单位Std给两Legendre类同一c；c0的两个切线类给同一c₁。Gaussian只一quartic twist；首/第三位保b0与trace退化，c₁Trb=4Q₂、v_p(j−1728)≥4，Trb=0≠Q₂排。全部相位/精确提升沿原文，不把同余当CM。
+R1287–90原固定H无p类、CM单位Std的同c及c0切线同c₁均保；Gaussian单quartic twist与所有零斜率/第三位不反除。
 
-[R1291](results/R1291-original-fixed-K4-Artin-line-and-Gaussian-three-disk-bound.md)：固定K₄有限例外外χ=ω⁻²原包唯一全局线；Gaussian good支至多3粗盘、c0包非零。R1288/90/91全部±1分母筛及Fermat三边已付，精确密度/标记沿文，whole与变化域仍开。
+[R1291](results/R1291-original-fixed-K4-Artin-line-and-Gaussian-three-disk-bound.md)：固定K₄有限例外外χ=ω⁻²唯一全局线，good Gaussian至多3粗盘，c0包非零。全部原±1筛/标记/三边公式沿R1287–91，不把同余或密度当全局排点。
 
-[R1293](results/R1293-original-fixed-signed-two-division-field-and-effective-disjoint-discriminant.md)/[R1295](results/R1295-original-weight-one-Sturm-and-nearly-linear-two-division-discriminant.md)：p≡1(3)、任意j、实/虚及偶D₂均保。异域k₂≠k_N的真权一θ/Sturm见证给有效|D₂|≫p/√loglog(3p)，原SS已排q=p；固定任意k₂后大p只余上述五个纠缠域。全部层/常数与旧KW界沿两文；变化D₂和五域自身仍开。
+[R1293](results/R1293-original-fixed-signed-two-division-field-and-effective-disjoint-discriminant.md)/[R1295](results/R1295-original-weight-one-Sturm-and-nearly-linear-two-division-discriminant.md)：全部p≡1(3)、任意j及有符号D₂，异域k₂≠k_N有效|D₂|≫p/√loglog(3p)。固定k₂大p仅余上述五纠缠域；真权一/Sturm、排q=p和全部常数沿文，变化D₂及五域本身仍开。
 
 [R1297](results/R1297-original-all-auxiliary-exponents-and-Heegner-eleven-cube-exclusion.md)/[R1298](results/R1298-original-complete-odd-exceptional-prime-set-in-five-Heegner-fields.md)：五域g=gcd vℓB；原全p>37的奇异常素数均整除pg，p>5,000,001时恰为pg奇素因子且全同K/CM。d11原全p模3满且3∤g。全部r含3/d的同层RC/Sturm、P=rad_odd(pg)的±1相位/范数界及r≥5严格辛沿两文；g=1仍保原p异常。
 
-[R1299](results/R1299-original-exact-full-CM-congruence-modulus-in-five-Heegner-fields.md)：五域在一个绝对但非显式p₀之后，F[m]≅A_d[m] iff m|2pg，且全部同构层可严格辛。DG排固定例外、DY付变化奇幂（含p|g）、全迹刚性付4挠；d处共同好模型付全部严格辛，反向Tate锁gcd。仍允许g=1，非整原点未排。
+[R1299](results/R1299-original-exact-full-CM-congruence-modulus-in-five-Heegner-fields.md)：五域在绝对非显式p₀后，F[m]≅A_d[m] iff m|2pg，全部可严格辛。DG、DY、4挠全迹和d处整centralizer的完整假设/证明沿文；g=1及原非整点未排。
 
 [R1300](results/R1300-original-archimedean-height-and-weighted-Fermat-cusp-denominators.md)：固定五域全部c有有效2p logB≤h(j(F))≤(2p+C log(2p))logB。c0时主Fermat相位分母满足p logB_pr≤(1+O(logp/p))logB+3log2，故非主部分承载1−(1+o(1))/p权重且非空；再有c₁0则这一部分全部ℓ≡χ_K(ℓ)(modp²)，正负皆保。两个同Std类不要求和1；原c0点次数6且不在费马直线。B未有上界，仍不排实际曲线。
+
+[R1302](results/R1302-original-Fermat-quotients-and-full-relative-Mordell-Weil-rank.md)：原c0六点在每个非双曲p循环商生成sgn⊕Std²秩5，三个双曲商各秩3；H相对Q总增秩≥5p−16，Hζp相对Qζp≥(p−1)(5p−16)。d处三簇微分评价及整Abel对数付独立；每个固定K二次扭必正秩，非双曲商三次域增秩≥2。尚无足够普遍上界，c0未排。
 
 ## O4：actual格、完整MW和指定CM盘
 
