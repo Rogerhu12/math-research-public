@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-kappa-C51-cover-3842-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Uzero-whole-closure-3843-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；单半整闭、全n0付f；211Z2−6三图闭/U非零node-cusp开；λ=−μ付h，U0八原首试。[κ0全14实际必要C51](notes/2026-11-29-nzero-kappa-zero-whole-fourteen-first-pure-r-C51-cover-8542.md)：run46312905743/job141503141079，1.918653804秒/0；完整14先成、固定2/6返gcd1，清全部r分母普通B135，旧84次支持剥后51次/52项。无factor/纤维/排空；接同14源整C51 QQ因子与原重数，旧Ψ/Euler pair不重做。
+1. rankH4余211/1⁴；单半整闭、全n0付f，κ0必要C51接全域；211Z2−6三图闭、U非零node/cusp开；λ=−μ付h。[唯一2+2 U0整闭](notes/2026-11-29-unique-two-pair-equal-internal-edges-eight-original-entire-fields-first-success-8542.md)：46.683522051秒/0，全部八原、D78全QQ(1,13)(1,17)(9,2)(30,1)域完整原返回，W30普通DAG保所有厚度；全图α−β付unit、余原J0。继续T=α+β0/S≠0真二次曲线及一般J，已闭U0不重做。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
