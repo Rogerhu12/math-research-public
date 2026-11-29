@@ -86,6 +86,14 @@ class Target:
             raise ValueError("Actual canonical fixed target does not match the continuing stage")
         t=np.unique(np.r_[np.linspace(0,1,1025),stage.train.t,stage.common.t,
              np.linspace(0,.0001/self.L,25),1-np.linspace(0,.0001/self.L,25)])
+        # Regular, observational and clamped-Hermite grids can name the
+        # same physical node with last-bit differences. A cubic interpolant
+        # must not infer an unbounded derivative from a near-zero interval.
+        # This affects only the proposal table, never a true metric query.
+        t=t[np.r_[True,np.diff(t)>2e-12]]
+        t[0],t[-1]=0.,1.
+        if np.min(np.diff(t))<1e-12:
+            raise ArithmeticError("Insufficient separation of proposal knots")
         sample=self.actual(t)
         self.spline=CubicSpline(t,sample)
 
