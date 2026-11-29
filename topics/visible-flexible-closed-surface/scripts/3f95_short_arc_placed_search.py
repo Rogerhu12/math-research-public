@@ -1,0 +1,272 @@
+#!/usr/bin/env python3
+"""Optimize placement and coefficients together before freezing one R349 bridge metric."""
+import argparse
+import json
+import os
+from pathlib import Path
+from itertools import combinations
+import tempfile
+for k in ('OPENBLAS_NUM_THREADS','OMP_NUM_THREADS','MKL_NUM_THREADS','NUMEXPR_NUM_THREADS'):
+    os.environ[k]='1'
+import numpy as np
+from scipy.linalg import LinAlgError
+import importlib.util
+
+HERE=Path(__file__).resolve().parent
+def mod(name):
+    s=importlib.util.spec_from_file_location(name,HERE/(name+'.py'))
+    m=importlib.util.module_from_spec(s);s.loader.exec_module(m)
+    return m
+proj=mod('3f95_short_arc_projected_search')
+reg=mod('3f95_short_arc_registrations')
+joint=mod('3f95_short_arc_placement_schur')
+arc,design,band,geo=proj.arc,proj.design,proj.band,proj.geo
+OPTIONS=proj.OPTIONS
+
+
+def cap_boxes(caps):
+    boxes=[]
+    for cut in sorted({k[0] for k in caps}):
+        sels=[k for k in caps if k[0]==cut]
+        scales=sorted({k[1] for k in sels});heights=sorted({k[2] for k in sels})
+        for lo,hi in combinations(scales,2):
+            for bot,top in combinations(heights,2):
+                keys=[(cut,p,h) for p,h in ((lo,bot),(lo,top),(hi,bot),(hi,top))]
+                if any(k not in caps for k in keys):
+                    continue
+                ll,lh,hl,hh=[caps[k] for k in keys]
+                corners=(ll,lh,hl,hh)
+                if not all(v['complete_retained_proof'] and v['cap_norm_gate'] for v in corners):
+                    continue
+                # Exact parameter interpolation argument in the accompanying note.
+                # The archived JSON scalars already enclose their quantities.
+                # Use an extra numerical margin for this floating choice of a box.
+                floor=ll['retained_z_lower']-1e-10
+                support=min(c['retained_W_lower'] for c in corners)-1e-10
+                norm=hh['retained_norm_upper']+1e-10
+                mix=hh['retained_mixed_upper']+1e-10
+                curvature=max(ll['retained_original_K'],lh['retained_original_K'])+1e-10
+                if not(floor>0 and support>.115 and norm<1.8795 and mix<3.759 and curvature<1/.115):
+                    continue
+                cap=dict(retained_norm_upper=norm,retained_mixed_upper=mix,retained_W_lower=support,
+                         retained_z_lower=floor,retained_arm_height_gap=floor-.463,
+                         retained_original_K=curvature,complete_retained_proof=True,cap_norm_gate=True)
+                boxes.append(dict(cut=cut,lower=[lo,bot],upper=[hi,top],cap=cap,
+                                  parameter_area=(hi-lo)*(top-bot),corners=keys))
+    return boxes
+
+
+def choose(screen,caps,wanted_cut,wanted_flip):
+    boxes=cap_boxes(caps)
+    order=[]
+    for row in screen['rows']:
+        rot=row['registration_half_sector']
+        d=row['design']
+        if wanted_cut is not None and d[0]!=wanted_cut or wanted_flip is not None and rot!=wanted_flip:
+            continue
+        applicable=[v for v in boxes if v['cut']==d[0] and
+                    all(a<=z<=b for a,z,b in zip(v['lower'],d[1:3],v['upper']))]
+        if not applicable:
+            continue
+        win=max(applicable,key=lambda v:v['parameter_area'])
+        order.append((not geo.sample_feasible(row['observed']),row['score'],row,win))
+    if not order:
+        raise ValueError('No screened physical seed lies in a paid four-corner placement box')
+    _,_,row,box=min(order,key=lambda v:(v[0],v[1]))
+    return row,box
+
+
+def field(ports,d,t,u,space):
+    return design.Field(ports,tuple(d),t,u,*space)
+
+
+def native_checks(ports,d,space,x):
+    t=np.array([.031,.26,.54,.91,1.])
+    m=field(ports,d,t,proj.mid,space)
+    g=design.mean_metric(m,x)
+    dj=joint.placement_jets(ports,d,m,design.base.upper.polynomials)
+    H,B,P,grad,w=joint.assemble(band,m,x,g,OPTIONS,dj)
+    old,og,ow=proj.dynamic.normal_system(band,m,x,g,OPTIONS)
+    hrel=float(np.max(abs(H-old))/max(1.,np.max(abs(old))))
+    grel=float(np.max(abs(grad[:-2]-og))/max(1.,np.max(abs(og))))
+    err=[0.,0.]
+    for axis in range(2):
+        def evaluate(v):
+            p=list(d);p[axis+1]+=v
+            return field(ports,p,t,proj.mid,space).jets(x,geo.KEYS)
+        eps=2e-5
+        plus,minus=evaluate(eps),evaluate(-eps)
+        for k,(a,b) in enumerate(zip(plus,minus)):
+            diff=(a-b).reshape(*m.shape,3)/(2*eps)
+            ref=dj[k][:,:,:,axis]
+            err[axis]=max(err[axis],float(np.max(abs(diff-ref))/max(1.,np.max(abs(ref)))))
+    if max(hrel,grel)>3e-12 or max(err)>2e-7 or not np.array_equal(w,ow):
+        raise ArithmeticError(('Original block or real placement derivative',hrel,grel,err))
+    return dict(Hxx_rel=hrel,gradient_x_rel=grel,true_placement_jet_rel=err,
+                nonzero_border=float(np.linalg.norm(B)),placement_gram=P.tolist())
+
+
+def runlevel(ports,d,box,space,x,work,common,rotation,steps,top):
+    t=np.unique(np.r_[0.,1.,(np.arange(3*space[0]+3)+.5)/(3*space[0]+3),np.arange(space[0]+1)/space[0]])
+    tc,uc=common
+    lo,hi=np.array(box['lower']),np.array(box['upper'])
+    cap=dict(box['cap'],L=d[3])
+    work.mkdir()
+    log=work/'steps.jsonl'
+    def states(current,y):
+        a=field(ports,current,t,proj.mid,space)
+        b=field(ports,current,tc,uc,space)
+        mu=field(ports,current,tc,proj.mid,space)
+        gt=design.mean_metric(a,y);gc=design.mean_metric(mu,y)
+        obs=design.observe(a,y,gt,cap),design.observe(b,y,gc,cap)
+        return a,b,gt,gc,obs
+    def save(it,current,y,gt,gc,obs,mode,diag):
+        target=proj.identity(dict(mode='moving-181',D=current,rotation=rotation,space=space,
+                                  x=design.arrsha(y),donor=ports.payload_sha,angles=design.arrsha(proj.mid)))
+        out=design.save_field(work,'step-%03d'%it,x=y,space=space,physical=current,
+            rotation=rotation,donor=ports.payload_sha,target_sha=target)
+        item=dict(step=it,space=space,physical=current,registration=rotation,field_sha=out['sha'],
+                  coefficient_sha=design.arrsha(y),target_sha=target,branch=mode,feasible=all(map(geo.sample_feasible,obs)),
+                  train_target=design.arrsha(gt),common_target=design.arrsha(gc),train=proj.compact(obs[0]),
+                  common=proj.compact(obs[1]),minimum_z=[o['zmin'] for o in obs],projection=diag)
+        with log.open('ab') as f:f.write(proj.canonical(item)+b'\n')
+        proj.emit('placed_field',**item)
+        return item
+    a,b,gt,gc,obs=states(d,x)
+    item=save(0,d,x,gt,gc,obs,'input',{})
+    best=(obs[1]['gram'],x.copy(),d,item) if item['feasible'] else None
+    damping=.002
+    for it in range(1,steps+1):
+        ps=[joint.placement_jets(ports,d,q,design.base.upper.polynomials) for q in (a,b)]
+        H,B,P,grad,w=joint.assemble(band,a,x,gt,OPTIONS,ps[0])
+        geometry=geo.prepare(band,[a,b],x)
+        current_loss=band.objective(a,x,gt,w,OPTIONS)[0]
+        oldv=max(map(proj.violation,obs))
+        restoration=not all(map(geo.sample_feasible,obs))
+        accepted=False;wall=False;attempts=[]
+        for attempt in range(7):
+            reserve=wall and attempt>=2
+            try:
+                dx,rep=joint.project_system(H,B,P,grad,damping,proj.buffered(geometry) if reserve else geometry,
+                           ps,np.array(d[1:3]),lo,hi,top)
+            except (ValueError,ArithmeticError,LinAlgError) as error:
+                attempts.append(dict(mu=damping,error=str(error)));damping*=5;continue
+            detail=dict(mu=damping,reserve=reserve,**rep)
+            attempts.append(detail)
+            if not rep['optimized']:
+                damping*=4;continue
+            for alpha in (1.,.5,.25,.125,.0625,.03125,.015625,.0078125,.00390625):
+                params=np.asarray(d[1:3])+alpha*dx[-2:]
+                if np.any(params<lo-5e-9) or np.any(params>hi+5e-9):
+                    continue
+                params=np.clip(params,lo,hi)
+                nxt=(d[0],float(params[0]),float(params[1]),d[3])
+                y=x+alpha*dx[:-2]
+                na=field(ports,nxt,t,proj.mid,space)
+                ng=design.mean_metric(na,y)
+                loss=band.objective(na,y,ng,w,OPTIONS)[0]
+                if not np.isfinite(loss) or not restoration and loss>=current_loss:
+                    continue
+                oa=design.observe(na,y,ng,cap)
+                if not restoration and not geo.sample_feasible(oa):
+                    wall=True;continue
+                nb=field(ports,nxt,tc,uc,space)
+                nref=field(ports,nxt,tc,proj.mid,space)
+                ngc=design.mean_metric(nref,y)
+                ob=design.observe(nb,y,ngc,cap)
+                trial=(oa,ob)
+                if not all(np.isfinite(list(proj.compact(o).values())).all() for o in trial):
+                    continue
+                feasible=all(map(geo.sample_feasible,trial))
+                if not feasible:
+                    wall=True
+                    if not restoration or max(map(proj.violation,trial))>=oldv*(1-1e-5):
+                        continue
+                x,d,a,b,gt,gc,obs=y,nxt,na,nb,ng,ngc,trial
+                item=save(it,d,x,gt,gc,obs,'restore' if restoration else 'feasible_descent',
+                          dict(**detail,alpha=alpha,old_loss=float(current_loss),new_loss=float(loss)))
+                if feasible and (best is None or ob['gram']<best[0]):
+                    best=(ob['gram'],x.copy(),d,item)
+                damping=max(1e-9,damping*(.7 if alpha<.25 else .45))
+                accepted=True;break
+            if accepted:break
+            damping*=5
+        if not accepted:
+            proj.emit('placement_stalled',space=space,it=it,attempts=attempts)
+            break
+    if best is None:
+        raise ArithmeticError('No feasible placement and field at this level')
+    proj.emit('placement_selected',space=space,chosen=best[3],acceptance_sha=arc.hashfile(log))
+    return best[1],best[2],best[3]
+
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    for arg in ('--manifest','--screen','--work'):
+        p.add_argument(arg,type=Path,required=True)
+    p.add_argument('--early',type=Path)
+    p.add_argument('--data',type=Path)
+    p.add_argument('--cut',type=float)
+    p.add_argument('--half-turn',type=int,choices=(0,1))
+    p.add_argument('--design-steps',type=int,default=80)
+    p.add_argument('--frozen-steps',type=int,default=60)
+    p.add_argument('--top',type=int,default=3)
+    o=p.parse_args()
+    if min(o.design_steps,o.frozen_steps,o.top)<1:
+        p.error('Positive solve counts required')
+    o.work.mkdir(parents=True,exist_ok=True)
+    out=Path(tempfile.mkdtemp(prefix='placed-arc-',dir=o.work))
+    data=o.data or out/'m12-prefix-data.npz.gz'
+    if o.data is None:
+        rec=mod('2ecf-r262-four-field-reconstruction')
+        rec.fetch_blob(rec.PREFIX_BLOB,3112330,rec.PREFIX_SHA,data)
+    original=arc.ArcPorts(o.manifest,data)
+    screen=json.loads(o.screen.read_text())
+    if ((original.payload_sha,original.manifest_sha)!=(proj.PAYLOAD,proj.MANIFEST)
+        or screen['donor_sha']!=original.payload_sha or screen['schema']!='whole-cap-two-D3-registrations-screen-v1'
+        or screen['early_sha']!=(arc.hashfile(o.early) if o.early else None)):
+        raise ValueError('Actual donor, registration screen or old cap certificate changed')
+    caps=reg.cut_data(original,o.early)
+    seed,box=choose(screen,caps,o.cut,o.half_turn)
+    d=tuple(seed['design']);rotation=seed['registration_half_sector']
+    ports=reg.registered(original,rotation)
+    common=proj.common_grid(ports)
+    x=np.zeros((proj.DYNAMIC[0][0]-1)*(3*proj.DYNAMIC[0][1]+2))
+    proj.emit('real_placed_seed',screen_sha=arc.hashfile(o.screen),early_sha=screen['early_sha'],seed=seed,
+              box=box,common_grid=proj.grid_sha(*common),native=native_checks(ports,d,proj.DYNAMIC[0],x),
+              schur=joint.self_test(),dynamic=proj.dynamic.self_test(),geometry=geo.self_test())
+    prior=proj.DYNAMIC[0]
+    for space in proj.DYNAMIC:
+        if prior!=space:
+            x=design.transfer(x,prior,space)
+        x,d,row=runlevel(ports,d,box,space,x,out/('variable-'+str(space[0])),common,rotation,o.design_steps,o.top)
+        prior=space
+    # Only this process's private imported fixed-stage module is configured.
+    # Every subsequent level uses the same chosen placement and registration.
+    proj.D=d
+    original_metric_id=proj.metric_id
+    proj.metric_id=lambda *args:proj.identity(dict(base=original_metric_id(*args),
+        registration=rotation,registration_source=arc.hashfile(HERE/'3f95_short_arc_registrations.py')))
+    frozen=(prior,x.copy())
+    target=proj.metric_id(ports,*frozen,'frozen')
+    common_g=design.target_frozen(ports,d,common[0],*frozen)
+    packet=design.save_field(out,'fixed-target',x=x,space=prior,physical=d,rotation=rotation,
+                             donor=ports.payload_sha,target_sha=target,t=common[0],g=common_g)
+    proj.emit('freeze_placed_once',physical=d,rotation=rotation,target_sha=target,
+              common_target_sha=design.arrsha(common_g),file_sha=packet['sha'],source=row['field_sha'])
+    final=[]
+    for space in proj.FROZEN:
+        x=design.transfer(x,prior,space)
+        stage=proj.Stage(ports,dict(box['cap'],L=d[3]),space,out/('frozen-'+str(space[0])),common,frozen)
+        x,r=stage.run(x,o.frozen_steps,o.top)
+        if r['target_sha']!=target or r['common_target_sha']!=design.arrsha(common_g):
+            raise ArithmeticError('The frozen target changed')
+        seams=proj.seam(ports,space,x,common[1])
+        proj.emit('fixed_placed',physical=d,rotation=rotation,target=target,selected=r,two_jets=seams)
+        final.append(r);prior=space
+    proj.emit('finished',physical=d,rotation=rotation,box=box,target=target,selected=final,
+              scope='Actual sampled bridge candidates; continuous donor/bridge Gram and reach require separate certificates.')
+
+
+if __name__=='__main__':
+    main()
