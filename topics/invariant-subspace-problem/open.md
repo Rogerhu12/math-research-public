@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-two-equal-pairs-3645-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-v0-full-model-3650-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/全部冻尾保档；a=h0/tunit已有r/J/Θ/L/U/T0及首一s²/2×6。新[完整N1、三mean与原三矩排u0整面](results/R150-appendix-unit211-h-zero-a-zero-complete-N1-means-three-moments-u-unit.md)保真dual交叉，普通正乘消ρ得Q/K，三个原moment自足支付λ和k−2λ后给F6/H5；模5全Euclid仅证原固定QQ11阶det非零，再adj普通返1含全部厚度。u现unit；T0同N1乘积付ps−qr与uA1+BdΔt。整个a=h0图、PC/NC/NV与真实位置仍开。
+W旧闭支/全部冻尾保档；a=h0/tunit的r/J/Θ/L/U/T0/u与N1乘积单位保。新[整v0两真NV头及完整八值模型](results/R150-appendix-unit211-h-zero-a-zero-entire-v-zero-two-original-NV-head-units-and-complete-one-parameter-model.md)：两个头k+1−2λ、bk−1各自整零面由原三矩/NV返−421和1830934；同一点t*=−V0/V1及全部E1/EB/EC/N1/四NP普通双向运输，PB形式1/k首项3/16证明规范Gram核心有限支持。未称v0空/物理长度；新QQ[k]全八源仍0执行，完整真实系数继续。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 

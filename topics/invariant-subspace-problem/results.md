@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜已证明：整v=cp+bq零面上两条真NV头各自为单位，全部八原值同点一参数恢复。** [两NV头、三矩及完整v0模型](results/R150-appendix-unit211-h-zero-a-zero-entire-v-zero-two-original-NV-head-units-and-complete-one-parameter-model.md)：真FN/FP/E0恢复后，4NV=V0+2bc(k+1−2λ)(bk−1)t；两个整头分别以普通整数证书返−421、1830934，不借旧s头共同零。原三矩自足支付w，真t恢复与八条E/N/P全式同点双向，保全部厚度与真实物理条件。PB形式首项3/16仅证明规范Gram有限支持；整个v0仍开，无数学执行。
+
 - **2026-11-29｜已证明：四邻非零矩两对等权族的完整四mean与原节点行列式，两个mean分量的交点为空。** [两等对四mean、真实C4与普通7阶返回](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-two-equal-pairs-full-means-and-four-cycle-intersection-exclusion.md)：全部E未取商差/和双向给四短式；同权交换的节点与零点矩普通排L=T0，进而迫Γ=0。R0整分量付L/T并给真实C4，保所有边为零的可能。交点完整Pi/Ni表由原N四项重展，同点一矩和AB/CD同m³给固定K3/F4；模5完整三步链只证QQ7阶det非零，adj返1含全部厚度。R0和X=Y精确CRT，后者R/Hunit及式35平方关系；两分量一般图仍开，无数学执行。
 
 - **2026-11-29｜已证明：整AD零图中D的两个活动邻居权为1的闭面均为空。** [b1/c1完整四次、Euler分量与原A节点返回](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-AD-zero-unit-neighbor-weight-ordinary-node-exclusion.md)：原P/四mean恢复单参数并付J4，完整Euler精确因式保乘积；高次普通余式与常数7/−392/28的Bezout将全厚度压到Q−。首一二次商上的实际权、边、d/F完全恢复，原NA−PA/2全部交叉项有显示二次倍数来源。真ZA=mPA(vA−1)，由旧同范围六次差闭面单位返1。b−1/c−1与γb/γc现unit，一般AD0仍开，无数学执行。
