@@ -238,3 +238,7 @@
 ## R817：全角谱精确障碍与真实有限倾转的非线性传输量
 
 [完整11083B最终证明](R817-finite-angular-spectrum-rigidity-and-tilt-transfer-bound.md)不除奇异量，以实际外圈零迹和Grönwall最高模下降，排任意正C¹ E上有限物理谱的非径向精确解；复指数sector再排71特定有限warp代数。一般全角高度须由真实高模→2模项或D₂残差支付完整倾转；在注明的E/TV条件下总量>4.8e−5，绝不把D替成Cartesian Gram。71仍为正容差实际闭球搜索，真正全角精确方向另进。
+
+## R818：完整中央的真实椭圆分支与整个肩的有向支持判据
+
+[完整14039B证明](R818-macroscopic-central-inflections-on-the-correct-elliptic-branches-and-full-shoulder-support.md)用真角钟μ及两段正密度同λ在全宏观相位保原姿、宽度、同g，并将所有倾斜拐点线移到真实允许侧；两种实际g的正K边界定号已付。完整肩上Gauss/曲率有向集合的凸包及真实双边traction支持不等式为凸化问题充要，不冒原非线性肩解。单轴输入的后继整肩弦障碍另记，72尚未启动。

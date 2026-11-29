@@ -107,7 +107,7 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 - R796/R799/R800及59/62：完整左帽/领/roll/袖/flare的小幅准确传递已证；全闭中央/右头与宏观全管必须由真实自由场支付。指定解析腰出射迹的短材料弦障碍不能冒一般不可能性。
 - R797/60及R808/65：双真实负曲口完整PDE和全肩三Gram继续；局部全周期领口、宏观帽/guide及Cauchy germ不代整个卷肩贯通。旧R804的特定x柱帽已排，换新g后各条件重付。
 - [R814双核新固定材料](results/R814-two-cap-double-kernel-with-nonzero-integrable-tilt.md)保真正j2/j3核、非零二阶相对tilt及4/5/6横截、厚参考和小幅三次Gram余项；有限宏观角/非线性全g仍欠。 [R816](results/R816-scalar-Darboux-inverse-design-and-two-cap-planar-development.md)化有限全环为单一高度Darboux残差与一个冻结径向E，真外整圈支付全周期，双端发展直接接真实非对称外壳/内握；目标须对实际F0，不能随phase/grid重选g。71继续有限角、余项与完整闭球/全厚。
-- [R815](results/R815-full-phase-common-end-poses-on-the-complete-rectifying-middle.md)已付原R808/809各自全[0,.9]完整中央同g/共同端姿/全宽以及真实mixed shear，两单肩全Codazzi/双端traction有解。72必须把两肩Gauss、第三端II、实际两端空间pose与正常法球同场付完；正K连通分区的II定号也必须保持。
+- [R815](results/R815-full-phase-common-end-poses-on-the-complete-rectifying-middle.md)已付原两g全宏观中央；[R818](results/R818-macroscopic-central-inflections-on-the-correct-elliptic-branches-and-full-shoulder-support.md)再付实际正K边界分支、整肩有向凸包与真实双边traction支持判据。特定单恒轴中央已有完整肩弦障碍，72准备完毕而未启动；新73必须改变中央实际位置并付两肩Gauss/空间pose/全厚。
 - [R817](results/R817-finite-angular-spectrum-rigidity-and-tilt-transfer-bound.md)对任意正C¹径向E排精确D=0的有限物理Fourier高度及71有限warp-sector，保完整外rim和复系数/零点；一般无限谱必须付真实高模→2模二次传输。71按原正容差完整实际Gram运行，精确全角解改用真正无限模相互作用。
 - 原43/44取消而坐标失存；63/64保原后缀预算，旧同点未返与新零场明确区分。其他原活动计算及完整末验证按HANDOFF继续，不以子问题或局部返回收尾。
 
