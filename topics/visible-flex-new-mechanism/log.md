@@ -550,3 +550,7 @@ R799[原79步及完整列190续点](notes/2026-11-29-r799-natural-paid79-and-exa
 ## 2026-11-29 02:12:26 UTC｜R815 complete true turning-circle traces and signed angular return
 
 R815[真转型纬的整角迹](results/R815-true-two-sided-Tricomi-traces-and-monotone-angular-return.md)两审：真Darbox解型集是原K=0；负腔两真实Cauchy迹强收敛，正腔DtN:H^(1/3)→H^(-1/3)且商常数后强制。移动两端的真共动角抵消边项，负腔逐物质角返回参导严格有号；仍未求完整全域近零逆或非零中央解。
+
+## 2026-11-29 02:14:03 UTC｜R816 one material for all actual nonaxis cap angular returns
+
+R816[同一材料的全部真帽腔回返](results/R816-simultaneous-Diophantine-angular-returns-on-all-true-cap-cavities.md)根+finite两审：有限次真实整角归一、完整有补常数KAM和Lipschitz选参，γ_n=γd^18使坏长∑d^5可和；纯I±P*满频逆损两角导并保常模/半周条件。物理径振幅、转点相位与次主项及全域匹配仍开，不冒全壳完成。
