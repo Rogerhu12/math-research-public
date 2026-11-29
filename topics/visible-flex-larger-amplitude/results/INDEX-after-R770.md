@@ -194,3 +194,7 @@
 ## R811：全域Hamilton特征与准确非平面经线
 
 [完整证明](R811-global-Hamilton-characteristics-and-nonplanar-orthogonal-meridians.md)给V=−G_p，三真实特征直接付全[-1,1]及完整双周期上的g_sv=0、g_vv=a²。严格正扰动有真正非平面/非对跖经线、全reach≥.071和同一宏观握/held/商距；剩余x_s√D=1+aκ0(s)u尚未解。冻结u=0整迹的一阶矛盾明确，释放真实初迹和孤立见证shoot。69准备稿尚未运行，新刚性结论决定其适用范围。
+
+## R812：完整负K开握的C²无限小刚性与原69筛选
+
+[完整证明](R812-negative-grip-rigidity-of-the-wide-dent-torus.md)由四维径向椭圆轴正则、真实负带有限差分能量/解析传播及不除κ的monic全环系统，证明同R803 g所有固定负握C²无限小场全零，跨全部有限解析接缝与κ=0。两次时间可微精确族前两阶初始速度也零，排sin²见证律；不冒仅连续族、flat路径或1e−6有限误差反证。[69全部源参/预算的未运行保存](../notes/2026-11-28-run69-prepared-but-not-run-after-R812.md)把工作流完整正文保在非安装路径，未触发run，67原完整任务继续。
