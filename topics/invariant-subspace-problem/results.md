@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜已证明：四邻非零矩两半权族的四条原mean精确正规形，且半权对Gram边为单位。** [全mean/半权对边原节点返回](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-two-half-weights-four-mean-normal-form-and-half-pair-edge-unit.md)：四条完整E的未取商身份与正逆恢复给E↔M/T/Y/Q；CD0付η0，保ρ²=Δ全部两根及四cross零边。完整N二次型、四行坐标和全部Pi/Ni逐项显示，八原H/C同点给R6及HE5，先由R6(1/6)付H，再以保度模5完整Euclid证明固定QQ11阶det非零并adj返1。CD/η真unit，整族仍开；原二阶头结论独立保，无数学执行。
+
 - **2026-11-29｜已证明：当前a=h=0/t单位图的原u=bp+cq零面为空；真N1的两个乘积因子单位。** [u0全mean/N1/三矩普通返回](results/R150-appendix-unit211-h-zero-a-zero-complete-N1-means-three-moments-u-unit.md)：E0/FN/FP恢复z/A1/w，完整N1给Ht=ℓ(ℓ−1)，E1/EB/EC全部系数正乘消ρ得Q/K。原三矩自足付款λ、k−2λ，且不反1+ℓ地给F6/H5；完整模5手链保次数，证明固定QQ11阶Sylvester矩阵det非零，再普遍adj身份返1。整u0厚度排除；[T0稿](results/R150-appendix-unit211-h-zero-a-zero-complete-dual-N1-three-moments-T0-unit.md)同附原尺度N1乘积，支付ps−qr和uA1+BdΔt。全部原P/N/物理仍保，无数学执行。
 
 - **2026-11-29｜已证明：当前a=h=0/t单位图的整T0零面由完整dual N1与原三矩排除。** [T0原极化、两分量与三矩返回](results/R150-appendix-unit211-h-zero-a-zero-complete-dual-N1-three-moments-T0-unit.md)：原E0/N0/P1恢复后，真N1极化给H(H−2νdt)，ν²=B支付ν，因子差原unit。完整E1/EB/EC展开在一支返−8νt²，另一支保x²=3全部厚度，由原V三矩准确返−2；普通乘法合成返1。T0现unit，整a=h0图仍开；不依赖新L/Θ/J或A1逆，无数学执行。
