@@ -39,3 +39,5 @@ R876 finiteowns smoothpositiveC²materialclock/C³Cartesianpreparation/fullconti
 R873bidirectionalcompleteimagecertificate actual96653f23…; R865minimumwidthidealnote11967671…6029 rootpending. SmallE3bound only, currentnativePLmetricfailed. Overallglobalclosedconstructioncontinues.
 
 R87415自然完成5490原单元：302中央区间三列均无未定、62外区间止于指定旋转数据的U=-1圈。原证明和全部原费用冻结，实际返回单独登记。R861/R864完整元数据接收器保留两整档和52170/129203每一原单元；R861准确续未付位置，R864完成失败后换真实输入。
+
+R877完整证明用真实硬盘两条角弧与正常曲率界推出同一有号必要预算；直径下界来自实际静止点对。新材料把首变号圈移至真弧长4/25，并用唯一固定角度积分确定外桥，保留真实外帽，避免旧五次桥的指定外端曲率发散。全部26绑定/完整5490原账接收/实际区间核已root与两peer审读；内侧非轴接合及全局资格仍需完成。

@@ -1,0 +1,24 @@
+{
+  "schema": "R877-actual-marked-hard-shell-arc-budget-and-separate-fixed-two-angle-bridge-v1",
+  "seconds": 180,
+  "new_design_intervals": 256,
+  "angles": [
+    "1/4",
+    "3/8",
+    "1/2",
+    "5/8",
+    "3/4",
+    "7/8",
+    "1"
+  ],
+  "numerical_sources": [
+    "topics/visible-flex-new-mechanism/scripts/r877_two_arc_and_long_negative_material.py",
+    "topics/visible-flex-new-mechanism/scripts/r877_actual_marked_normal_budget_and_changed_material.py",
+    "topics/visible-flex-new-mechanism/scripts/r871_enneper_interval_equations.py",
+    "topics/visible-flex-new-mechanism/scripts/r874_original_shoulder_coefficients.py",
+    "topics/visible-flex-new-mechanism/scripts/r874_certified_first_parabolic_circle.py",
+    "topics/visible-flex-new-mechanism/scripts/r874_whole_central_curvature_and_outer_rotational_collar.py",
+    "topics/visible-flex-new-mechanism/scripts/r874_true_infinite_outer_meridian.py",
+    "topics/visible-flex-new-mechanism/scripts/r874_actual_first_turn_and_complete_central_material.py"
+  ]
+}
