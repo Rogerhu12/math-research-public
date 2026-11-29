@@ -43,4 +43,4 @@ root于2026-11-29 05:47:30 UTC因02:30终端实际断连/恢复超时按§8从�
 <!--run97-repaired-mixed-type-whole-width-cauchy-->97 [实测](notes/run97-repaired-mixed-type-whole-width-cauchy-46229612214-1.json) 双README真pull 4a113f6687d9f6a99a651063824da021a62de3ab
 <!--run96-consistent-prefix-rotating-torus-->96 [实测](notes/run96-consistent-prefix-rotating-torus-46230089449-1.json) 双README真pull 1c88ca264c52efae1587456745286ae0985a3b90
 <!--run95-shared-rotating-meridian-flow-->95 [实测](notes/run95-shared-rotating-meridian-flow-46229569475-1.json) 双README真pull bc79f2e1f5bd54e189c4ffcc00e148be07470e51
-<!--run94-central-cylinder-free-disks-and-shoulders-->94 [实测](notes/run94-central-cylinder-free-disks-and-shoulders-46230662285-1.json) 双README真pull 9ae09d355f14b0a73f3338707bb27dca4ee74d1f
+<!--run94-central-cylinder-free-disks-and-shoulders-->94 [实测](notes/run94-central-cylinder-free-disks-and-shoulders-46230662285-1.json) 双README真pull 7f818ffd6e4f40bc75d6b271f96886f5907734a8
