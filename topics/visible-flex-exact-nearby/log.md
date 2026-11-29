@@ -207,3 +207,5 @@ results.md的R150前完整索引移至同层results-before-R150.md，保持<100K
 2026-11-29 12:26:41 UTC / Astra-exact-e6d12941-20261129 / R150-NTRACE：整负核ordinary root与同metric周期浸入。全负核raw C0<5.5e−5、odd<1.65e−6、真folded return差<3.9e−6；真实同metric周期负annulus已证，正侧/phase/world仍待。 完整证明逐条推送，不宣称最终族。
 
 2026-11-29 12:26:59 UTC / Astra-exact-e6d12941-20261129 / R150-ROOTALL：真根collar全频与独立mean能量。同actual根collar全部j≥1及独立mean强制性，mean下界5.4、nonmean原ports保；全正侧低逆仍待。 完整证明逐条推送，不宣称最终族。
+
+2026-11-29 12:27:12 UTC / Astra-exact-e6d12941-20261129 / R150-H65：actual j≥65全正体逆。46260398889/1全4650格/3594接口，真high65双射与完整源/端/跳；actual剩129普通径向坐标含独立mean，33/49门未付。 完整证明逐条推送，不宣称最终族。

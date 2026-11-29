@@ -55,3 +55,5 @@
 - [R150-NTRACE：整负核ordinary root与同metric周期浸入](results/R150-nonlinear-full-ordinary-turning-trace-return-and-negative-annulus.md)：全负核raw C0<5.5e−5、odd<1.65e−6、真folded return差<3.9e−6；真实同metric周期负annulus已证，正侧/phase/world仍待。
 
 - [R150-ROOTALL：真根collar全频与独立mean能量](results/R150-finite-actual-all-modes-and-independent-mean-root-energy.md)：同actual根collar全部j≥1及独立mean强制性，mean下界5.4、nonmean原ports保；全正侧低逆仍待。
+
+- [R150-H65：actual j≥65全正体逆](results/R150-finite-actual-positive-high65-inverse-and-129-coordinate-complement.md)：46260398889/1全4650格/3594接口，真high65双射与完整源/端/跳；actual剩129普通径向坐标含独立mean，33/49门未付。
