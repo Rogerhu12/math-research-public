@@ -46,7 +46,7 @@ Thus initially $|B_\pm|<8387$. For $H=\max|h_\pm|$ the maximum estimates give $H
 Both $b,q$ compare to the **same** incoming foot without dividing by $\mu$. With $D_0=\partial_s-(b/f)\partial_u$,
 \[
  D_0q=-(B_++B_-)/(2f)+a_1 q(1-h_+h_-),\quad
- D_0b=-\mu(B_+-B_-)/(2f)-a_1 b(1-h_+h_-).
+ D_0b=-\mu(B_+-B_-)/(2f)-a_1 b(1+h_+h_-).
 \]
 Therefore $|q-q_{\rm in}|<.000101$, $|b-b_{\rm in}|<.000201$ along the same $D_0$ characteristic. These bounds self-close $.1598<q<1.67$. Both $h_{\pm,u}$ remain uniformly bounded. In every strictly interior subinterval R328's classical characteristic construction and continuation apply. Thus the solution reaches every $s<s_e$.
 
