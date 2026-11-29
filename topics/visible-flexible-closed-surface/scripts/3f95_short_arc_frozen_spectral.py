@@ -334,6 +334,13 @@ def refine(proj,stage,x,steps,top):
         # The extended field also has six non-spline coordinates. Its own
         # receipt stores both components; this API returns pure spline fields.
         lift.refine(proj,stage,x,propagation_steps,top,stage.work/'same-g-propagating-lift')
+    invariant_modes=int(os.environ.get('ASTRA_FIXED_MATERIAL_ENERGY_MODES','0'))
+    if invariant_modes:
+        invariant=proj.module('3f95_r262_material_energy_invariants')
+        proj.emit('fixed_material_energy_fixture',**invariant.self_test())
+        proj.emit('fixed_material_energy_invariants',target=row['target_sha'],
+                  common_target=row['common_target_sha'],field_sha=row['field_sha'],
+                  **invariant.stage_diagnostic(proj,stage,x,invariant_modes))
     angular_steps=int(os.environ.get('ASTRA_FIXED_MATERIAL_ANGULAR_STEPS','0'))
     if angular_steps<0:
         raise ValueError('ASTRA_FIXED_MATERIAL_ANGULAR_STEPS must be nonnegative')
