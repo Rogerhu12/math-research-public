@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-two-unit-characters.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-full-reciprocal-Cauchy.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -50,27 +50,11 @@ R1301/03的原Dixon整谱、中央共振、三次靶/常Wronskian及Padé双Hank
 
 [R1305](results/R1305-original-all-order-Fourier-Pade-Dixon-defect-and-first-coefficient.md)：d=ord₀H_p=ord₀q_N=ord₀r_N≤⌊N/2⌋，全部首项尺度/最高D阶沿文；仍须排d≥2。
 
-[R1308](results/R1308-original-full-Fourier-character-block-and-Dixon-spectral-Gram.md)：同一单极源完整相对Fourier矩阵M=Qdiag(a^(3j)(3j+1)!)Qᵗ中心对称，首主子式单位，原中行头两项仍待；全部尺度沿原文/前态。
+R1308/09/13：原完整Fourier/Dixon矩阵、cosquare简单谱及两个指定Pfaffian、三标记和六全Cartier行沿原文/前态。首主子式/全谱单位不代中行头两项；原三标记未假S₃稳定。
 
-[R1309](results/R1309-original-reverse-Fourier-block-Toeplitz-cosquare-and-Pfaffian-gates.md)：同一M的MD_b⁻¹M=c₀JT⁻¹锁全简单谱6i+5及ker(T−Tᵗ)=kMe_N；原双零恰首两指定Pfaffian零，v₁=5q_N(0)/6−a³q_N′(0)，其余尺度沿原文/前态。
+R1315/19/22/23/26：真三同源保Ψ的p次差，原相对Picard第四行完整含16ve；同一R的六平移读数首位1+3d、真实移动分支的T/E与第四槽、d_m的ψ/ψ⁴和Green积分沿五原文。外参数不取Frob根号，截断环不除ψ，保zᵖ；相邻/模参数斜率单位仍不付K₄。
 
-[R1313](results/R1313-original-three-marked-Dixon-primitive-skew-symbol-and-six-full-Cartier-rows.md)：原B=βy^A C的三标记S₃、完整斜W/H及六权全部r0..7同时零检d≥2；首r=3d+2有[Y(1−Y)]^d，全部单位尺度/线性因子及未假S₃稳定沿文/前态。
-
-[R1315](results/R1315-original-three-isogeny-Frobenius-correction-full-fourth-row-and-modular-slope.md)：真三同源Ψ=δbφ+χ(Y₄/x)^p的全部修正恰δ⁴b^(5−p)J(4)=4δ²K₄+16ve；e0时E″(4)单位而J(4)=8q_N′(0)/3仍待。原χ²/χ³、H′和全部模参数尺度沿原文/前态。
-
-[R1319](results/R1319-original-single-elliptic-translation-rows-and-full-adjacent-Cartier-forcing.md)：同一R=φ²−9ρ²x^p的六Cartier平移读数首位1+3d；完整Ψ/Y₄、±5/±7/裸±3及A₁四阶修正沿原文/前态，平移参数单位不代原Picard K₄。
-
-[R1322](results/R1322-original-moving-branch-Fourier-Picard-rows-and-fourth-coefficient.md)：真H_λ=1+x³−λx²、μ=u₀λ给原f_μ；完整T/E、第四行5p−1槽和40vE/3、两个μ初阶与e0较低源单位全部沿原文/前态，不移槽代K₄。
-
-[R1323](results/R1323-original-bivariate-Fourier-equation-and-terminated-Sturm-polynomial.md)：同一G的闭三阶方程、T/E终止行、反序d_i及完整Sturm与ψd_m−2vd_(m−1)=L_mψ^p均沿文；两原jet正是d_m的ψ/ψ⁴，不在截断环除ψ。
-
-R1326原三二挠协变、Sturm四端及保zᵖ的第四Green积分全付；K₄的指定完整积分非零仍待，源/相位/尺度沿原文。
-
-R1330原临界理想(G,G_μ)=(μ−wᵖ,B)、discG=cB及gcd(P,Q)=xᵈ已付；原点B阶1+3d仍待≤4，完整尺度沿原文/前态。
-
-R1333原二阶Sturm、反向Cartier、三极log及全Cramer归一已付，D_m常单位、分歧处−hRG_μμ=1；全部尺度沿原文/前态，Frob图横截不代B重数界。
-
-R1334原Q=Kdet(B−xA)、e=−2vKdetB，e0时kerB=k u唯一规范，K₄=−96v²K(detH)²uᵀAu/(δ²detC22)；全Cauchy残数沿原文，指定uᵀAu非零仍待。
+R1330/33/34：原临界理想(G,G_μ)=(μ−wᵖ,B)、discG=cB、gcd(P,Q)=xᵈ，原二阶Sturm/反向Cartier/三极log及全Cramer归一沿三原文。原点B阶1+3d≤4仍待；e0时kerB=k u且K₄为明确单位倍uᵀAu，指定配对非零未付，全Cauchy残数与常数沿前态。
 
 R1339原三挠W±³=1、ΦW±=P±Φ保常数/定义域，原顶像次数ℓ−d；顶复合各减1并补准确B_Q，边界单位不代d≤1。
 
@@ -86,6 +70,8 @@ R1347原CM三挠迹把2δe/v、16ve+4δ²K₄分别化为−9δ²(v²)^N[zᴺ]WY
 
 [R1350](results/R1350-original-common-half-grid-Cauchy-reader-and-endpoint-forcing.md)：R1347两原卷积化为同A_j的ΣA_j/(2j+1)与ΣA_jh(j)，外因子均已付。h为完整正半格Cauchy，P(0)倍二保留；中心双极、单侧L(Δ)及h/B末端强迫皆真单位。双零另迫10C(2/3)+C(1/3)=0，不把指定槽单位当两和联合非零。
 
+[R1352](results/R1352-original-full-reciprocal-Cauchy-product-and-derivative-endpoint.md)：全有理𝓑/𝓒=𝓑h(−z)精确含两半原源；负半节点𝓒=−w𝓑′为单位，原e0给𝓑′(1/3)=12A_M及两指定短矩。高半混合保最右极常项，准确回R1294同一H_j，有限Sears付第二W†求积权；其与旧权的差仍待闭合，不把全乘积单位当K₄非零。
+
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 
 R1179 §§14–15原q_i²低阶Weil收缩、全部奇3≤s≤p−2的c_s=βE_(s−1)Bp−s/(2sC^(s−1))（含m₀=(p−1)/2）、实际CM α≡1mod12/isogeny θ_α及κ=2n单位已付。full ray norm/同根/全嵌入与normal共常数；先K后restrict原局部F不添2。全部Z_p含principal、−βTU^(p−3)/3+βU^(p−2)/6两carry，principal差无mask，低偶R仍乘原1−B_(p+1−2R)^(p−1)；不反除Euler/Bernoulli，完整Fay/邻行/真实共同纤维仍待。逐式沿[前态](open-archive-2026-11-29-before-moving-branch-physical-rows.md)及原文。
@@ -94,7 +80,7 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7和bad Bp−7/good Bp−5时Hankel det−T
 
 [R1154](results/R1154-original-Gaussian-first-profile-and-joint-finite-Gauss-moments.md)/[R1161](results/R1161-original-Gaussian-all-row-Bol-Legendre-transport.md)：原Qν/carry/3Bp−3/8、全good同权Bol/Cartier/有限log与实际差Res_G r_s dlog(Y_c/Y_c′)已付；保其它SS/Y根trace、低偶余核及真实尺度。p1019仅否无条件旁零，不扩扫；∞已排，Hecke不自动保Gaussian余核，跨盘unit不代盘内注入。
 
-R1228/31/35的完整Fay高边界、实际gauge整化与carry沿[逐字前态](open-archive-2026-11-29-before-two-unit-characters.md)。先减ℓ=Δη^(p+1)/(p+1)!才整，Bhat保principal、全部低卷积及高极mixed binom(2p+1,p)；G_(2p−2)=−a/(3β²)。S_reg=I−4Bhat+4(η^(p+1)−η′^(p+1))的末项为p乘真极，不赋I/S_reg/Blo/Bhat为零。实际Bhat=b(Z)−b(Z′)，b′=Z^mL(1/Z)/24、b₀0、deg m及S_reg−I=4Δ(Z^(m+1)−b(Z))已付；Z,Z′∈Fp不预设互负，范数非零不代整个表达式。
+R1228/31/35的完整Fay高边界、实际gauge整化与carry沿[逐字前态](open-archive-2026-11-29-before-full-reciprocal-Cauchy.md)。先减ℓ=Δη^(p+1)/(p+1)!才整，Bhat保principal、全部低卷积及高极mixed binom(2p+1,p)；G_(2p−2)=−a/(3β²)。S_reg=I−4Bhat+4(η^(p+1)−η′^(p+1))的末项为p乘真极，不赋I/S_reg/Blo/Bhat为零。实际Bhat=b(Z)−b(Z′)，b′=Z^mL(1/Z)/24、b₀0、deg m及S_reg−I=4Δ(Z^(m+1)−b(Z))已付；Z,Z′∈Fp不预设互负，范数非零不代整个表达式。
 
 R1237/39原Teich径向平均隔离I、r±1保平方；gauge保权二w(T+U)。四axis全核κ_p=(37−28(2/p))/4单位，d_m=Δ(L_m−2wF_(m−1))/κ_p是原principal差的严格低层二次读取。双向Lamé相邻矩阵det=(s(s−1))²+4在p3mod4单位，中央d_m=−4λ_(m+1)/5与完整t_s递推保所有低forcing；4t_mλ_(m+1)/5+Σ_3^m v_jλ_j=G_(p−3)(Z−Z′)/2非对角unit。全mask仍为同一Bernoulli-prefix加principal末项的低半和条件；真实端非零尚未同全部观测矛盾，恢复不代排除，低偶例外不删。
 

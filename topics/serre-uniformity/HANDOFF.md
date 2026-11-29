@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：1ba5183d276074b698f7708d845cc81f98836452**（2026-11-29T09:12:53Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：44a284a7a19aa8ea952e9e6f59f64fac04f9659d**（2026-11-29T09:17:07Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 CLI正常；03:51Z中断/04:45:20Z逾期及06:58Z短断回执沿归档。08时满盘修复后运行环境重置清了临时objects；08:26Z新blob:none完整历史partial clone已复原本卷.git/objects，不再依赖临时卷。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-two-unit-characters.md)、[最新open前态](open-archive-2026-11-29-before-two-unit-characters.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-full-reciprocal-Cauchy.md)、[最新open前态](open-archive-2026-11-29-before-full-reciprocal-Cauchy.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -20,21 +20,7 @@ R1003/R1128、R1131–81旧原输入均沿open/索引；R1175/76未执行，不�
 
 R1312/14/17/18全p奇分歧包含、短负位及D≫p²/(logp)⁴沿open/原文；保指定非纠缠与同g条件。
 
-R1320/21原模3商、重合cube参数及dyadic相位已付；D≥p²/512、指定整支D≥p^(4/3)/64，保v₂(m)=2与非满4Pell例外，完整条件沿原文。
-
-R1324原X_ns⁺(5)整cube仅六CM；非CM整cube满5，固定覆盖大p满5/7/11。非整指数式与阈值依赖沿文，不扩绝对界。
-
-R1325全Euler/PY/MV给p1mod3异域D≫p^(12/5+η)，全p保U权；指定纠缠整支D≫p^(2−ε)，kQ给U≫p^(6−ε)。原条件沿文，D/U无上界。
-
-R1328的k=i、U1真实三次层由q5全相位排空；固定U支集有界，原p≤16q及U≫p^(1+η_G)沿open/原文。
-
-R1327固定k/[c]的亏格二及模8判据给大p完整二进满；平凡/i/±2符号有界，实k≠√2全j二进满。真cube负二秩零排除，全条件沿文。
-
-R1329的k=K=√−2/√−7、U1全p>37由q11再17/43排空；固定支集有界，原p≤256q²、U≫p^(1/2+η₂)沿open/原文，不扩偶CM迹到四余域。
-
-R1331固定k/[c]大p仅余真cube、k=K负19/43/67/163，同一二次扭F[6p]≅A_d[6p]，t=12−3m²、t²+12t+144=3dn²。ν²/同向p惯性/有限迹全沿原文，阈值依k/[c]。
-
-R1332固定K=i允许k变，U1真四次扭模p同构，固定分母支集大p迫U1；U1或p7mod12给H/k导子|2及D≫p^(4+η)。五位相位、p47和原坏位全部条件沿原文，无D上界。
+R1320–32的一般分支：原模3商/整cube小模满射、固定k/[c]亏格二与二进满、指定纠缠小域全排、Euler有权D/U增长、四Heegner余域与Gaussian变化k全相位沿open及原文。保v₂(m)=2、Pell例外、p47、非整范围、五位相位和阈值依固定数据；各D/U增长无上界，固定分支关闭不扩绝对目标。
 
 R1335–38：四M_d秩1挠C₂、G=±P₀、(n,6)=1的真EDS还原及裸完幂反造非CM同模6p曲线均已付；四固定k/[c]核心有界p iff四EDS完幂有限。素指标相对密度0、全指标自然密度0不代有限性；全高度/局部/计数及d163的r≡±1mod9沿原文与前态。
 
@@ -68,7 +54,9 @@ R1347原CM三挠迹把2δe/v、16ve+4δ²K₄分别化为−9δ²(v²)^N[zᴺ]WY
 
 [R1350](results/R1350-original-common-half-grid-Cauchy-reader-and-endpoint-forcing.md)：R1347两原卷积化为同A_j的ΣA_j/(2j+1)与ΣA_jh(j)，外因子均已付。h为完整正半格Cauchy，P(0)倍二保留；中心双极、单侧L(Δ)及h/B末端强迫皆真单位。双零另迫10C(2/3)+C(1/3)=0，不把指定槽单位当两和联合非零。
 
-当前：O1追共同半格Cauchy两行的真实端点；global追R1348的原R/C伴随，F₂ω₁低极化须保额外aω₄；O2追r=p两全局单位角色及奇函数。R1352/53完整候选待root纸核，R1354留global。O4完整Γ/MW/I/pI checkpoint沿open。
+[R1352](results/R1352-original-full-reciprocal-Cauchy-product-and-derivative-endpoint.md)：全有理𝓑/𝓒=𝓑h(−z)精确含两半原源；负半节点𝓒=−w𝓑′为单位，原e0给𝓑′(1/3)=12A_M及两指定短矩。高半混合保最右极常项，准确回R1294同一H_j，有限Sears付第二W†求积权；其与旧权的差仍待闭合，不把全乘积单位当K₄非零。
+
+当前：O1追共同半格Cauchy两行的真实端点；global追R1348的原R/C伴随，F₂ω₁低极化须保额外aω₄；O2追r=p两全局单位角色及奇函数。R1353待root纸核；R1354/55/56依次留global/O2/O1。O4完整Γ/MW/I/pI checkpoint沿open。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 
