@@ -147,9 +147,32 @@ function calculate() {
   need(peak<dec(".350")[0]&&under(dec(".350"),div(pi,dec("8.65"))),"mixed full mother trial");
   const rho=add(R,dr),z=add(a,add(d,Y));
   need(under(norm(rho,z),dec("1.915"))&&under(norm(add(rho,dec("2.194")),add(z,dec(".233"))),dec("3.830")),"diameter budget");
+  // Duhamel deficit at the low symmetry axis. The inward speed is that of
+  // the circle minus (mu/f)*delta_other on the actual characteristic.
+  const smin=dec(".02"),[fs,ps,cs]=quartic(smin);
+  const muMin=sqrt(div(cs,fs)),weight=sqrt(div(muMin,mu));
+  const Ts=div(mul(sqrt(dec(".12")),sq(smin)),mul(two,sqrt(sub(sq(k),sq(ps)))));
+  const [,ppA,cA]=quartic(a),muA=sqrt(div(cA,f0));
+  const dquart=sub(div(one,mul(two,a)),div(ppA,mul(frac(4),f0)));
+  const dramp=div(sub(div(j,A),div(p1,f0)),frac(4));
+  const lossLimit=frac(174);
+  need(over(weight,dec(".075"))&&under(Ts,dec(".000111")),"early characteristic");
+  need(under(div(muA,mul(weight,dquart)),lossLimit),"quartic weighted speed");
+  need(under(div(mu,mul(weight,dramp)),lossLimit),"ramp weighted speed");
+  need(under(div(mu,p1),lossLimit),"coast weighted speed");
+  const gap=dec(".000025"),patch=dec(".0005");
+  const foot= sub(sub(opt,mul(two,Ts)),mul(lossLimit,gap));
+  need(over(foot,div(add(V,patch),k))&&under(add(opt,Ts),U),"earliest widened feet");
+  const tt=div(patch,dec(".008")),ss=mul(mul(sq(tt),tt),add(frac(10),mul(tt,sub(mul(frac(6),tt),frac(15)))));
+  const after=sub(div(one,k),mul(sub(div(one,k),rmin),ss));
+  const upper=dec("1.585"),slopeMax=div(one,upper);
+  need(under(after,upper)&&under(add(rmin,dec(".2744")),upper),"true incoming subarc");
+  const Qs=div(fs,sqrt(sub(sq(k),sq(ps))));
+  const Ws=div(fs,sqrt(sub(sq(slopeMax),sq(ps))));
+  need(over(mul(weight,sub(Qs,Ws)),gap),"low-axis quantitative curvature defect");
   function display(x){let sc=10n**12n;return [fd(x[0]*sc,S),cd(x[1]*sc,S)].map(String);}
   let entries={mu,f,p,opt,threshold:div(V,k),M,negativeCurvature:mul(sq(mu),M),dr,dz,R,hp,
-    upperTrial:same,mixedTrialUpper:[peak,peak],bareArcChordRatio:stretch};
+    initialWidenedFoot:foot,lowAxisDeficit:gap,upperTrial:same,mixedTrialUpper:[peak,peak],bareArcChordRatio:stretch};
   return Object.fromEntries(Object.entries(entries).map(([key,x])=>[key,display(x)]));
 }
 if(typeof module!=="undefined")module.exports={calculate};
