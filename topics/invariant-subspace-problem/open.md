@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-A1-first-actual-2645-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Schur-full-inverse-2650-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -129,7 +129,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 [同W首位域与正定来源能量](results/R271-appendix-same-w-first-block-domain-and-positive-schur-source-energy.md)已给Sh∈H iff整个偶块在H，准确费用Γ(u)=sup|〈Ju,JHz〉|²/||Kz||²；原N/Y正则化列的全物理范数不能隐藏该费。W仅付g0∈closure RanK*，续同u的Γ有限性及原1/16输出逆权，不换任意闭包来源。
 
 
-原Haar旧逆/平滑/移根强图零、正根/字符深排除保；复强来源1/2、纯复核最优3/4不传真实核。全carry Schur Poisson比较付任意移动保自身运输及全部零点质量o√q。同F正系数收缩保Ω仍根列发散。新[实际负指数与复整逆源费](results/R267-appendix-actual-negative-exponential-vacuum-bound-and-complex-blaschke-inverse-sources.md)：按真尾逐位递推得||e^(−sF)Ω||≤e^(s/2)，原/纯同列差≤2sτe^(s/2)/(q+2)，无qη/块分离；Re a>1/2全有限复预解式及Blaschke整逆源以同一Laplace卷积支付，固定紧参数乘积保Ω。对既有正根列，一个实Blaschke因子(a≥a*>0)仍至少c/(q+2)下界而发散，不迭代到复多因子。一般u(F)逆/移动根全交叉、异块及未知闭核继续，截断全算子费稿接续。
+原Haar旧逆/平滑/移根强图零、正根/字符深、复强来源1/2与纯核最优3/4保。全carry Poisson比较付保自身运输/全部零点质量o√q；实际负指数及全部有限复resolvent/Blaschke整逆真空费已付；一个实Blaschke因子仍正根列发散。新[原截断全空间解析单位费](results/R267-appendix-actual-truncation-and-schur-zero-free-full-space-inverse-cost.md)：F_L^H=0，H=2^(maxJ+1−minJ)，完整末carry差≤2η_maxJ严格支付小圆预解式≤4·4^H。故任意移动x都有||g(F)x||≥4^-H exp(−8M(g))||p(F)x||，u(F)逆为真实全算子界；连续q位H=2^q，不能删该指数费。保Ω给deg p=o√q，实际复p(F)YΩ的全交叉仍未付；异块/独立相位/未知闭无限核继续。
 
 
 [闭平方根的实际gauge分母](results/R12-appendix-regularized-gauge-square-root-actual-flat-denominator.md)已给明确P=RQ与Y，完整C自伴性把PT有界返回PH入原域；奇幂根的R/Q本身也须平坦。继续支付同一未知根的实际GR=RT+Q接口及全C自伴域。R143只有原二阶乘子的该接口，不能把头像反根直接识别为它，也不能把一般平坦源变成分母。

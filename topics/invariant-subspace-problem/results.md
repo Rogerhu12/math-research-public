@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R267：原物理截断支付 Schur 零点自由因子的全空间逆费](results/R267-appendix-actual-truncation-and-schur-zero-free-full-space-inverse-cost.md)：完整末carry与真实nilpotent截断给小圆预解式，||u(F)^−1||≤4^H exp8M；任意移动来源可用，连续q位H=2^q，低次复多项式仍保。
+
 - [R150/W：A1 十六个原标量、347 次投影、十三个整一次域与七域冻结](results/R150-appendix-unit211-W-b0-A1-zero-sixteen-original-scalars-first-projection-and-frozen-seven-fields.md)：完整普通五原/实际分母返回，13域已闭；余七域无checkpoint并冻结，剩余u必要次数66不作Gram长度或A1单位。
 
 - [R150/Phi：完整三均值 W71 原支持及七原长度 15642](results/R150-appendix-unit211-Phi-zero-beta-zero-three-mean-original-W71-global-support-and-length-15642.md)：49.10秒唯一完成全部21列、固定伴随与七原全图末返；W71 QQ不可约，配C37精确双次纯证权2607/七原15642，原支未排空。
