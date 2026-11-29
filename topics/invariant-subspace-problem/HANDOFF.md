@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 713ac642cc03e84bd41b9088cabe1d2b1ba56eec（2026-11-29T01:22:26.804799+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** 2752a4f2ed29725f724b5eb748c789dce58ccf5c（2026-11-29T01:24:03.955714+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE状态按用户授权已更新并复核；私有核验回执保留在私有工作范围。
 - **执行环境：** 23:50 UTC本地恢复，旧进程均结束，回终端git；β0原72392B回执已只读找回且SHA2847完全一致，数学不重跑。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-f0-full-NV-first-2660-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-PDelta-first-2665-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -38,7 +38,7 @@
 - **一般ell=0全闭，全局付ell。** 全三头/1146覆盖及全部余域源保总证归档，不加W/Q边界，不重放。
 - **旧D≠0图T0=0全闭，仅该图付T0。** 完整QQ4原48×35返1/旧源保档；一般头仍2u⁴Q(Q−1)³M²ell·T0(J−Q)，不传h=k。
 - **h=k错链撤回，整Δ0/ellhalf闭。** 权像维数≤1/8184保。新[完整NV–Loww91及Δ余图恢复](results/R150-appendix-unit211-hk-complete-NV-Loww-original-norm-91-and-Delta-open-two-source-quotient.md)abd714唯一8.428479614秒/0，P(72,19,9)/总91原两源返；AΔ[t]/(NV,L)=AΔ/(P)，t唯一、明列单权纤维≤2且约化，U0另计。权共同分量/原空性开。
-- **Phi错链冻，旧真闭支保。** C37/H48/λ³及幺模6×30保；ab032d尾冻。新[完整W71与长15642](results/R150-appendix-unit211-Phi-zero-beta-zero-three-mean-original-W71-global-support-and-length-15642.md)：e202唯一49.102621秒/160448KiB/0，21列/七原末分母全返；W双次69/36总71、QQ单不可约重1含Δt0。与C37双次36/19纯证权长2607/七原15642，非排空。Δt旧单位×PΔ四次曲线、u0原24457及ν双向参数成，头零长≤1152；新整曲线输入准备。
+- **Phi错链冻，旧真闭支保。** C37/H48/λ³/幺模6×30及W71成；ab032d尾冻。W71(u69,Q36)/QQ单不可约，与C37给权长2607/七原15642非空性。PΔ四次曲线/u0原24457/ν双向参数成，头零长≤1152。新[整PΔ原纤维首次](notes/2026-11-29-unit211-Phi-zero-beta-zero-mean-t-head-quartic-entire-rational-curve-original-fibers-8542-input.md)32198cca未执行：Bq与E2固定四阶/全QQ因子/同λ及真qt全部七原理想，正D目标和普通QQ+φ末返回；全部未返整域保。
 
 ### rankH3原ess6
 

@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [整三均值头零四次曲线的同点原纤维首次输入](notes/2026-11-29-unit211-Phi-zero-beta-zero-mean-t-head-quartic-entire-rational-curve-original-fibers-8542-input.md)：32198cca，真 Bq/E2 四阶、全部 QQ 域、完整七原有限理想及普通 QQ+φ 末返回；未执行。
+
 - [f0 完整 NV 同 σ 四列原输入，首次执行前冻结](notes/2026-11-29-unit211-W-b0-f-positive-full-NV-same-sigma-four-columns-original-adjugate-mod1009-8542-input.md)：a99f832 真四元环境，固定 q2/H/NV/σNV 一个伴随；七原终端、真实分母及共同内容全部返回，未执行。
 
 - [R267：任意复 Schur 无非零小零点时，原平方根列仍发散](results/R267-appendix-complex-zero-free-schur-damping-and-actual-root-column-divergence.md)：原点重数 d=o√q，完整原 F^dYΩ 下界压过 4^(2^q)exp8M 的全空间逆费；一般非零低位零点仍保。
