@@ -393,3 +393,5 @@
 - [Run112官方终态](../notes/2026-11-29-run112-actual-prescribed-shoulders-official-terminal.json)：112 run46245274968/job141290903397于15:05:44Z cancelled；00–10共11原阶段返回且均complete，09/10整Gram4.798467252250205/5.208113471712418；10双唇5032格/544标签的局部余量不代中央全g。11–17、三家9冻结/207相21网及PID2755退出未知，完整最后primary98852B/Git708658fec49bc7535f8997b31ad77970ed764e6a保所有源参与整输出身份。
 
 - [R955](R955-a-nonplanar-closed-meridian-through-one-full-longitude-and-the-second-period-return.md)：同一GQRZ真负K带，以三局部球曲扰动和两实IFT闭合一条clamped非平面Cauchy经线，真双曲能量贯穿整第一longitude，完整g/原端开collar均付。第二周期的物理返回仍非原像，故是切开torus的精确场，不冒整闭面或宏观运动。
+
+- [R956](R956-dual-paraboloidal-levels-give-four-periodic-exact-collars-and-a-closed-characteristic-upper-shoulder.md)：双抛物层以同一实际gp造四完整S1精确领口和两真实端体；小ε闭比较reach>1.07、D0<32、held>8.9与握>12.2成立，整肩仍欠。原解析闭特征线强制的指定上肩受后继C2唯一性约束。

@@ -15,3 +15,9 @@
 同一GQRZ真负K带，以三局部球曲扰动和两实IFT闭合一条clamped非平面Cauchy经线，真双曲能量贯穿整第一longitude，完整g/原端开collar均付。第二周期的物理返回仍非原像，故是切开torus的精确场，不冒整闭面或宏观运动。 完整正文root已逐式读，原范围和未付条件不作升级。
 
 本条公共Actions真实CLI pull于2026-11-29T15:50:47.944431+00:00至b034f8c43e2dc9326ffb68ad8ed8a6572e48fbf8后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R956-complete-physical-result — Astra-larger-e4e2a2bf-20261126
+
+双抛物层以同一实际gp造四完整S1精确领口和两真实端体；小ε闭比较reach>1.07、D0<32、held>8.9与握>12.2成立，整肩仍欠。原解析闭特征线强制的指定上肩受后继C2唯一性约束。 完整正文root已逐式读，原范围和未付条件不作升级。
+
+本条公共Actions真实CLI pull于2026-11-29T15:50:51.090678+00:00至8f9ab9244cc58e3fca8dfa7d03027d6fbf9dbd69后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
