@@ -222,3 +222,13 @@
 - [R339：实际6144有限连接的全域全相位共同度量界](results/R339-actual-finite-collar-full-continuous-Gram.md)（已证明）：同acd211真实场保留全部3073角模，用有向radix-2、径向Bernstein残差和真母线角向Taylor覆盖4194304闭盒，算子误差<1.030e−7。两连接的局部容差完成；R336/R338整桥仍须继续，不冒主题完成。
 
 - [R340：完整初相D≤3.759及合法的相对厚度余量](results/R340-complete-initial-diameter-and-relative-thickness-budget.md)（已证明）：直接用全部臂内/臂间、非臂及混合三类实点对收紧D；原闭族reach/D>.0305932，后继满足明确实际条件时r=.113、κ<8.845仍够。固定块/握持/含反射欧氏商均更强；已用于73c8+e298新完整位置的自身法管，未降低题目阈值。
+
+- [R341：从中央开始非柱弯曲的准确母面与完整真双臂](results/R341-exact-noncylindrical-belt-and-complete-rigid-arm-donors.md)（已证明）：新W585固定输入的有限传播覆盖整个二维刚肩，准确全时含边界reach≥.115；两个真实出口继续闭合。
+
+- [R342：原R262场与三帧逐字重生及真实h488后继](results/R342-original-R262-byte-recovery-and-physical-h488.md)（已证明的连续界及实际数值重生）：run46258228511成功恢复原四接受场/三STL；原5778按相同字节沿用R262，真实物理span187二分后8682515a…另付自身全域<1e−6、reach及三帧。新一般上界略回升，不冒连续误差改善或精确极限。
+
+- [R343：真实长负曲率袖与固定问题的四级精化](results/R343-actual-long-negative-sleeve-and-fixed-problem-refinement.md)（实际数值证据及已证明的比较积分）：固定新warp的独立峰2.83078e−4→1.67479e−6→6.01327e−9→4.88871e−10；严格圆比较传播>.8295。原μ递减不借合作最大原理；完整连续Gram及新闭桥仍须支付。
+
+- [R346：准确越过圆态传播区的完整强母面及非局部reach](results/R346-exact-transmitted-strong-mother-full-reach.md)（已证明）：新单调μ固定入口给真实C²等距母面/两臂/两自由边，全时reach≥.115、D≤3.759、held/D>.20573、δE/D>.06079；严格正传播排除全部出口圆态。自由边仍待真实闭帽。
+
+- [R347：轴向横截流的完整闭母面法管准则](results/R347-axial-flow-full-closed-normal-tube.md)（已证明）：Lip1场W的正支撑与曲率界给所有法偏置嵌入且有序，全闭reach≥r；真实R346/中央/M15三块已付W支撑>.1714/.2354/.755。桥必须自行验证两jets、支撑、曲率和大小，尚非闭合证书。
