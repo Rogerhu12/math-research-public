@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29T21:15:22.756186+00:00在公共Actions临时partial sparse clone真实git pull --rebase至c269ed927a879294dcd5983cc07c3178a2339b57，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即pull --rebase保上游runner行重铺重推；至少每小时真pull。本地最后成功pull为14:32:24Z至6d8a0141b86a06a6e6514ee1990d7b8f1df2c455；随后多次exec报环境不可用，公共Actions CLI持续。完整环境/规则历史在此前main H，不冒API快照为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
+root于2026-11-29T21:15:25.929030+00:00在公共Actions临时partial sparse clone真实git pull --rebase至8f03aa46ff96a3a25f6445dde2de5364b968604d，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即pull --rebase保上游runner行重铺重推；至少每小时真pull。本地最后成功pull为14:32:24Z至6d8a0141b86a06a6e6514ee1990d7b8f1df2c455；随后多次exec报环境不可用，公共Actions CLI持续。完整环境/规则历史在此前main H，不冒API快照为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -12,7 +12,7 @@ root于2026-11-29T21:15:22.756186+00:00在公共Actions临时partial sparse clon
 
 完整既有结论、源参/run/预算、失败/未返及70/73、R814/816/821/824/826/827/828/839/841恢复责任保[本次前H](https://github.com/Rogerhu12/math-research-public/blob/a1b99763568df7d19c9fc252f65a5870a2dd1420/topics/visible-flex-larger-amplitude/HANDOFF.md)、[同头open](https://github.com/Rogerhu12/math-research-public/blob/a1b99763568df7d19c9fc252f65a5870a2dd1420/topics/visible-flex-larger-amplitude/open.md)、[完整索引](results/INDEX-after-R874.md)。不重做已登记结论。
 
-- **120/121/122。** 120官方3job于20:26:53–54Z cancelled：13/18有报（3粗原错），0/9冻结、0/207末相、0/21网；完整终态待单独刊。121/122原3家18/9/207/21继续。所有source/PID/72/79/87源身份与未返责任保原note/log。
+- **120/121/122。** 120官方20:26:53–54Z cancelled，13/18报（0/3/6原错但11相独立验证），0/9冻结、0/207末相、0/21网；[完整终态](notes/2026-11-29-run120-null-moment-straight-intervals-official-terminal.json)保72源/3job/9worker退出与3主退出未知。121/122原3家18/9/207/21继续。
 - **123。** 原3家18/9/207/21继续；96源、job/PID、两slice修正保delivery/log/原note，全g未付。
 - **118正式终态。** 18:16:12Z cancelled；40/60报56/84网、第三层/5PID未知；完整身份/9源/全部g及II见[终态](notes/2026-11-29-run118-four-island-sphere-original-terminal.json)/59642B原note。
 - **已终科学。** 各既终run完整失败/未返与退出未知保原终态；116 success全18/9/207/21却全g/II/法弦失败，同初网不充三几何。
@@ -25,10 +25,7 @@ root于2026-11-29T21:15:22.756186+00:00在公共Actions临时partial sparse clon
 
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) e2007954fc771545c4d93ef45e219ee079f3d55f
 <!--run124-fixed-analytic-guide-complete-spheres-standard-forward-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-standard-forward-46296788551-1.json) 双README真pull 99c6a4779d853fd7422ba8e08dc4919a4c8a7145
-<!--run120-null-moment-straight-intervals-short-gc-->120 [实测](notes/run120-null-moment-straight-intervals-short-gc-46272412520-1.json) 双README真pull 41e48ea4fc4c8646e0319e9c6b67cca8a6d3ed9e
-<!--run120-null-moment-straight-intervals-long-gc-->120 [实测](notes/run120-null-moment-straight-intervals-long-gc-46272412520-1.json) 双README真pull 1321b0b13e7fd2d7bcb0a0ddd0f0cb3f4d24b389
 <!--run124-fixed-analytic-guide-complete-spheres-standard-reverse-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-standard-reverse-46296788551-1.json) 双README真pull 15045a4366a97f659df769e95c45b4eb8b3d2385
-<!--run120-null-moment-straight-intervals-middle-gc-->120 [实测](notes/run120-null-moment-straight-intervals-middle-gc-46272412520-1.json) 双README真pull e4869526576aedc090634b86a79482b0d25fe654
 <!--run121-compensated-common-rotation-short-gc-->121 [实测](notes/run121-compensated-common-rotation-short-gc-46285742402-1.json) 双README真pull 10123099c5ac4dcd59f6d67fd3e5b1dfa0915f1b
 <!--run121-compensated-common-rotation-long-gc-->121 [实测](notes/run121-compensated-common-rotation-long-gc-46285742402-1.json) 双README真pull 066615e7194cccc1063f6b621325a08427b6f9e0
 <!--run122-curved-dwell-true-metric-triples-long-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-long-gc-46287467262-1.json) 双README真pull a743326fcdece217637ae0135b60e82c195c9858
