@@ -377,3 +377,5 @@
 - [R914：真实倾斜Enneper整环原稿（中间直径数字见独立R917勘误；原短肩有障碍）](results/R914-a-tilted-isometric-Enneper-annulus-and-positive-cone-amplitudes.md)
 
 - [R917：真实开端的双切向长度障碍、连续误差门与新47/40肩](results/R917-a-two-tangent-length-obstruction-and-a-longer-tilted-ring-connector.md)
+
+- [R920：真实双开领间完整嵌入极坐标肩（种子Gram缺陷>0.99997）](results/R920-an-embedded-polar-connector-between-the-two-Enneper-pieces.md)
