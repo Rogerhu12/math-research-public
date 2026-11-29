@@ -138,6 +138,8 @@
 
 ## 2. 完整非线性尾及共同接缝
 
+[最终λ1到完整同g闭图的执行合同清单](notes/2026-11-29-analytic-final-lambda-one-complete-execution-chain.md)：真实stage→第五DN→own/升频→完整11图/metric/reach/held/全E3→timev2/全pair→多t网格的实际CLI、输入输出角色与40源身份逐项落实。Ft/P_N/有限GL三定义分开，偶数N保E3见证，原mean冻结而审计angular升频；第五/own postconstructor资源未冒incremental继承。root全文核并再核43来源引用，零新数值/条件结论重算。
+
 [真实逐阶段λ1终态到第五DN的独立入口](notes/2026-11-29-analytic-real-stage-lambda-one-DN-frontier-preparation.md)：facf36/219286要求真实λ1接受、同完整stage argv/所有source/真实owner join，新schema保持旧07397/a1bea原函数与逐字导入，不伪controller状态。四source-only命令真0/0.257863s/14592KiB，无实际场/owner/DN；root全文审。第五仍完整postconstructor映射，未冒继承设计incremental资源。
 
 [完整闭图同一物理图册有限C²比较入口](notes/2026-11-29-tail-own-fixed-complete-closed-finite-pair.md)：407dcc/f0983把已付prefix/tail界补成11组件，共同弧长保全部链式项、固定帽绝对高ΔZcut+Δμcut、held平移差≤kΩG0。固定Rc/a/g及额外h/cut/帽严格同，c=Rc逐场保；完整journal只核max/覆盖/hash。2compile/3CLI真0，0实际pair/core/native/J；root全文审源/证明，未付Cauchy或最终场。

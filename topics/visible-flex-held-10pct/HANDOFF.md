@@ -4,7 +4,7 @@
 
 ## 1. 规则、授权与完成门
 
-- 最近实际pull后双README已读锚 `d8cd9f518fcf460dc45c4e184373aff1515eee3e`（2026-11-29 05:10 UTC）。
+- 最近实际pull后双README已读锚 `3e07c218f1fe20d763763ac3277caa55477a0815`（2026-11-29 05:12 UTC）。
 - 私库04:57:44 UTC真pull，已读c1013114738f8deeb8bbc736d68bf84a70e47d75；根/课题README空diff。QUEUE本会话/2026-11-29进行中；最迟05:57再pull。
 - 两库至少每小时pull；每结论单commit/push，push前pull/rebase后核双README，变更只读diff立即执行并记锚。NFF/fetchfirst/cannotlockref立即循环，不force。PAT只CLI。H<10KB/单MD<100KB/课题<200MB；§15可再生数组不进Git/Release；§12不加审批或重复门；§16新agent明确gpt-6.2-astra/ultra/forknone。已见API/Actions403不换端点规避，CLI Git正常。
 - 完成须同完整g/参数/t域的闭连通C²嵌入连续族；D=diamF0，H有内点/径≥.2D/逐点固定；不对齐δhold≥.1D、全E3含反射δE>0、全时reach≥.03D、全域全时metric≤1e−6。同g空间/频率/时间精化至机器或求解容差，多t小网格及明确严格存在差距，随后提高比例。两δ可异时；λ<1、有限pair、条件预算、源码准备不算完成。
@@ -19,9 +19,11 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129，0700普�
 
 [唯一.512后继](notes/2026-11-29-design-lambda512-M48-incremental-actual-start.md)：ee1db实际通过原accepted_original/完整mean/真owner，56765/d902ec真0。98651于04:45:34.757081真start（660997），PID/PGID/SID6/start4185635；command ROOT/M48-lambda512-incremental-full-J-preparation-20261129-a/command.json，a70c83579921752b4fbddda762208bd404c72a86d823e68d8180a264f37be216/259绑定。全1717×145/48p初猜76d66为单accepted raw原分支，无伪secant。numeric=ROOT/M48-lambda512-incremental-full-J-20261129-a/original-prefix。15a/7633/8593、tol2e−7/RHS8/原全部门保持。
 
-初域18.7406s真过，首CSR449.012145655s、完整QR1715records/6866arrays/原方向已返。前两原Newton α1、2^-16真接受，完整0fdb57c3/08b1d470，后者与preJ2逐字同；全部已保存。05:03:38仍live，RHS38/BC4均真返，原第二完整J已按原规则刷新；门RAMextra1744199050/盘2498740224B真过，旧CSR/factor真清。小步和域拒绝不冒数学失败或目标BVP通过，继续等原全验收。当前新增小清单b253e03b及64e73cbd原观察已保存。备用a63c仅source-only、未选未跑。
+初域18.7406s真过，首CSR449.012145655s、完整QR1715records/6866arrays/原方向已返。前两原Newton α1、2^-16真接受，完整0fdb57c3/08b1d470，后者与preJ2逐字同；全部已保存。05:03:38仍live，RHS38/BC4均真返，原第二完整J已按原规则刷新；门RAMextra1744199050/盘2498740224B真过，旧CSR/factor真清。第二完整CSR已elapsed1470.098563149s真返，05:10:11仍第二完整QR constructor；小步和域拒绝不冒数学失败或目标BVP通过，继续等原全验收。当前新增小清单b253e03b及64e73cbd原观察已保存。备用a63c仅source-only、未选未跑。
 
 ## 3. λ1之后的实际完整链
+
+[完整执行接口清单](notes/2026-11-29-analytic-final-lambda-one-complete-execution-chain.md)已全文审：40来源/原pipeline/certifier/README身份齐，真实stage→DN→own/升频→每场11图metric/geometry/held/E3→timev2/完整pair→多t PLY。准确区分总tail summary、两个component summaries及其stage目录，radius/definition非summary文件名；原Ft、理想P_N、有限GL查询分开，P_N偶数N保0/.5/1见证，autoN不冒任意C²tol。不是任何新场或完成结论。
 
 真λ1→原第5全DN→own1→own2→完整11图metric/活动/embedding/reach→同g空间/频率/时间精化→多t小网格。全部模式/零模/β/同物理θ/完整height mean/帽r=a/2保持，不搬旧λ.002结论。
 

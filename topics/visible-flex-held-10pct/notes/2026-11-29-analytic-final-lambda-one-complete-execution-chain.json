@@ -1,0 +1,238 @@
+{
+  "kind": "read_only_actual_final_lambda_one_complete_execution_contract_map",
+  "utc": "2026-11-29T05:10:05.735909+00:00",
+  "note": {
+    "path": "topics/visible-flex-held-10pct/notes/2026-11-29-analytic-final-lambda-one-complete-execution-chain.md",
+    "sha256": "fa9942262ef6ea7a0bb57e8381c01cd448d7a8c4f3418eed0da47186b9c1709e",
+    "bytes": 19663
+  },
+  "sources": [
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/actual_stage_lambda_one_frontier.py",
+      "sha256": "facf36f1d7a5fa3a1725d030c5fbadc4cd8e5042d788f01cabbd3d84ca88efe9",
+      "bytes": 14753
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prepare_secondary_ext4_stage_lambda_one_dn_command.py",
+      "sha256": "219286c2605d8a1bd46d06dadb9fdb842c0c3e651c640ced3b7ea3c250cb0be1",
+      "bytes": 10984
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prepare_secondary_ext4_lambda_one_dn_command.py",
+      "sha256": "a1bea90b385c8a81880d9d5016747b500efee3d203c9511562ebcc39d0c9dbad",
+      "bytes": 14860
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/tail/import_literal_lambda_one_for_dn.py",
+      "sha256": "07397fe60f6ae5b2f6c583a0a1d0b101384534cb82c03cfccdd69882ac02e9ef",
+      "bytes": 16829
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/tail/continue_original_actual_dn_integral_memory_qr.py",
+      "sha256": "be1436fa1fee8e774fa5091ef913316fa71f4560cf8bc5d4f1e25e8ae751881a",
+      "bytes": 39759
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prefix_actual_dn_integral_qr_driver_v2.py",
+      "sha256": "87fcbc52f7c148abf1517bf91eaa94f033cba7d79fd3914e65eba88161c2c0cd",
+      "bytes": 21430
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prefix_actual_dn_full_jacobian_qr_driver.py",
+      "sha256": "8011d60a970ad80c11574e5d59fff5ede452829372263fc086986e7abd7f721b",
+      "bytes": 46170
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/tail/integral_memory_qr_actual_coupled_prefix.py",
+      "sha256": "e1c0b75b55d78f97254ed7b05392f2046ee3be2ffbcd453f5d4daf46dc34c813",
+      "bytes": 24558
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_streamed_jacobian_memory_budget.py",
+      "sha256": "650469736ff577aa6aecf89519b1148a0d29f32c9a33450c8173c34ab5f9438a",
+      "bytes": 8535
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_prefactor_memory_budget.py",
+      "sha256": "aaf7f4810b73c3dff8272bed4939e3d2ab572d253b2bfea77ad9a6df408a9701",
+      "bytes": 3778
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_csr_memory_budget.py",
+      "sha256": "92054e63aaa598383cf80d5209027f80370ad398a31510509765b283908fd2c1",
+      "bytes": 4577
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_csr_memory_budget_v2.py",
+      "sha256": "caed800bbd912fccea3f669755be2bc00e5fb5ffecca56091c475bf2ca99961d",
+      "bytes": 4138
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_incremental_complete_ext4_driver.py",
+      "sha256": "15a42bd459b9ba1f445fc5044908827697b6cd5edcf151ea2521fd13e217d603",
+      "bytes": 15128
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/complete_incremental_active_page_factor.py",
+      "sha256": "7633d6864621e97cb2df968e27172f89733e4337ba7c1e7ddb11d5294b2d27fc",
+      "bytes": 15397
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/design/incremental_complete_jacobian_memory_budget.py",
+      "sha256": "8593fa9cb7259a6fbfdb7af13ade51138d40a695699b9e1cec2499c69e36c4f3",
+      "bytes": 9749
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prepare_same_mode_fixed_actual_command.py",
+      "sha256": "e5dc45e8f7fe687f89f072165e61983afc97f0022744d2fd99b6512d4e07e796",
+      "bytes": 20863
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prepare_frequency_fixed_actual_command.py",
+      "sha256": "5832a9bb493c4030d03205eaa7c10fd5bc83615149cf62e8c0ec7c62ac03ffd6",
+      "bytes": 30398
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_complete_tail_geometry_chunks.py",
+      "sha256": "2490630d29d3eeeeb26604459d83f95be54b2225e371597bcff7ef5795bb88b8",
+      "bytes": 11488
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_complete_tail_geometry_chunks.py",
+      "sha256": "0bc3a31e348a5885b45ae082486aa470d39693684d3960bcd3ead61cc35fd5ee",
+      "bytes": 24184
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_actual_prefix_continuous.py",
+      "sha256": "eb5ceef73221e761bf8de9d80e0e60454c2db19e794909a09f6859bcc157e323",
+      "bytes": 19051
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/geometry/cartesian_prefix_interval_geometry.py",
+      "sha256": "1e4554834e66dc72a8942bc9a844225704d478a07e248084aa4531ef891990dc",
+      "bytes": 17949
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/geometry/cartesian_prefix_curvature_rounding.py",
+      "sha256": "e094c1440e487fdd72137e7e20519b98c43addd4a6d5ead82e05fda88f3dbed5",
+      "bytes": 6413
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/geometry/cartesian_prefix_metric_tables.py",
+      "sha256": "ab8c9fb208cfa984c80768144545c9e558682eefa23169364eed9cb7986b82ba",
+      "bytes": 11427
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/geometry/cartesian_prefix_metric.py",
+      "sha256": "935dc0ec201161396e11d25ace0de29e456e2c713618b1469cb78d1cea004ab3",
+      "bytes": 15800
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/geometry/cartesian_prefix_cut_metric.py",
+      "sha256": "a5b8f4f821f6b284cb124d8f2c90d471271b91f16218c8ff6157f93d609892a7",
+      "bytes": 26696
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_geometry_entry.py",
+      "sha256": "f7d03306323bf11f5ab83e2e22926932c7aff0322621ec94d413383c286fdef0",
+      "bytes": 31535
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/tail/tail_metric_complete_supplement_v2.py",
+      "sha256": "ad10604269a322d33f26f5e9e926d68d06b6ca8f836437ecf0ed585384abd115",
+      "bytes": 22786
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/tail/closed_map_complete_metric.py",
+      "sha256": "4a2a799b49f01d8eb70925b4cf406d7ef39192f1faf80448fbf73cf3216d6fad",
+      "bytes": 12936
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_complete_held_bound.py",
+      "sha256": "d8f9ebfb302b6e0c4f0c142190d58988d03c1b955e324fe4b2b310d409173f81",
+      "bytes": 19780
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_activity_entry.py",
+      "sha256": "f815215818a527121b2428900b2c5f67cc76c8197e40ffd56015a1e28792ff43",
+      "bytes": 17277
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_third_activity_euclidean_bound.py",
+      "sha256": "d43226b398cf3c3d22f98e7872837ade800e61c6af92ea49c93301494925745e",
+      "bytes": 14523
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_prefix_time_bounds_v2.py",
+      "sha256": "0660f44385999865aa210da6ac5d438324fed0435f9ad49f6e91934933fd9118",
+      "bytes": 18209
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_complete_time_bounds_v2.py",
+      "sha256": "7746ffb2ace96fd78e3cf7b0ae8a302503dbb391cbcde231a402a8843a67d560",
+      "bytes": 27046
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_complete_spatial_hessian_v2.py",
+      "sha256": "ec7c33269ed7fb42c5b2333c799a7436515e12d34360b1abf7c107e9f62f605b",
+      "bytes": 20473
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_actual_linear_time_certificate_v2.py",
+      "sha256": "8db737db7f8f5c7a05c60dbea66f9dadd18d4c29bce61987723a9db9fa527391",
+      "bytes": 19257
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_actual_linear_time_refinement_v2.py",
+      "sha256": "9cf0750325827aa472ec70bda6d03f9ac70ac3aedc5a8b9d060c92e09eb5e3bb",
+      "bytes": 16635
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_complete_prefix_c2.py",
+      "sha256": "44d8eec55efe5b41772aa11b798bb709ad34345c185ab7c040c3a331adcf8d69",
+      "bytes": 29769
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_complete_tail_c2.py",
+      "sha256": "9fb2d61fbdb5d339d8958ede8eb43a1ee21ad23230125fcd7e253062c145cce8",
+      "bytes": 40027
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_complete_closed_pair_c2.py",
+      "sha256": "f0983a958728316ec7241022dea41ddca0f1ea8ef4a46d2be84489d9660a49a1",
+      "bytes": 43523
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_actual_export_closed_mesh.py",
+      "sha256": "8e55da7b71b28c571168e1b1b56b9adbd809c514b8ed1ffedf80db56127242dc",
+      "bytes": 10083
+    }
+  ],
+  "original_tail_pipeline": {
+    "path": "topics/visible-flex-held-10pct/scripts/resume_20261126/seam_run_tail_geometry_v2.py",
+    "sha256": "c165678d912761163ef29cfca1eb9c4dfc4bbf3102de6a00b228ca537f727615",
+    "bytes": 29473
+  },
+  "original_tail_certifier": {
+    "path": "topics/visible-flex-held-10pct/scripts/resume_20261126/seam_certify_tail_geometry_v2.py",
+    "sha256": "ee381646dc052b8d7c9833aa693a5568982542cc11e26cfcfdf1c35edb0791ef",
+    "bytes": 21379
+  },
+  "topic_requirements": {
+    "path": "topics/visible-flex-held-10pct/README.md",
+    "sha256": "2f003cc55f9ba86b7fb78f7b101bb9876fab5216ed232d34d172a523bd2d11cd",
+    "bytes": 3505
+  },
+  "actual_sources_read_only": true,
+  "source_gate_or_actual_field_loaded": false,
+  "source_functions_or_model_or_matrix_native_or_numerical_certificate_executed": false,
+  "frozen_scientific_sources_modified": false,
+  "lambda_one_DN_or_own_fixed_positive_input_available": false,
+  "exact_phase_end": "4/5",
+  "exact_held_width": "27/50",
+  "Ft_true_integral_and_ideal_PN_and_finite_GL_query_definitions_separated": true,
+  "ideal_PN_two_time_E3_requires_witness_nodes_retained": true,
+  "current_fifth_DN_resource": "full-partial/direct-CSR/postconstructor-full-factor mapping",
+  "design_incremental_resources_automatically_inherited": false,
+  "new_results_or_README_completion_claimed": false
+}
