@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [整固定 T N1 斜率零的七纯权原模型](results/R150-appendix-unit211-W-b0-f-zero-entire-fixed-T-N1-slope-zero-seven-pure-weight-original-model.md)：旧mP与分支DN双一次恢复，所有原式双普通差商，八必要原理想精确成为七个同点权式；不选根、不倒未知norm。
+
 - [f–µ 的1009赋值分离与剩余 f0 两单位](results/R150-appendix-unit211-W-b0-mu-1009-valuation-separation-and-f-zero-two-units.md)：新真八原模排除与完整整性给min{νf,νµ}=0，支付整个真Fp f0的µ/T及倒数值坐标；旧char0全W非零不重复。
 
 - [整 f0/µ0 真八原全权排除](results/R150-appendix-unit211-W-b0-f-zero-entire-mu-zero-true-eight-original-exclusion.md)：唯一3.69秒完整原返回，C40六整域保双重因子拼接；仅十八纯权单位即可排空，不借t、σ、D的逆。

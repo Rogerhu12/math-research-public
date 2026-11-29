@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** a5db022d6a90eddbb30e38c204c26c304a2c6a04（2026-11-29T05:41:11.003913+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** 278c49d074d86b6359e3f1af7aafac0199649006（2026-11-29T05:42:41.934784+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE本会话进行中已复核；2026-11-29 05:06:50 UTC真实pull、根规矩无变，私有回执不公开。
 - **执行环境：** 03:56终端恢复后公私重新blob:none浅部分克隆，数学未重跑；05:18 UTC元数据150032127B/11822blobs，无MD≥100KB或单件>5MiB，[小回执](notes/2026-11-29-topic-metadata-size-0518-8542.json)。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-mu-valuation-3015-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-hatBN-zero-model-3020-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -31,7 +31,7 @@
 - S0/Lt0全闭：615次QQ覆盖与全部退化面；9d0c真163.601秒/0，源/回执/旧失败保总定理与归档。
 - 一般LS保(Pf,Pt)非同时零、Δ0的Φ，四值二次/三一次、六投影/四Gram仅必要。自由f/t低NP/jet原身份已成、η余项全保；新9自由变量原N4三个ell缩放短式全返，6ms/359乘/9零差，无mean/W/Phi假设或逆。原失败保档。
 - Delta0/W对ell首项零整支(u=1/2,Q=2)已闭，W0可付u(Q+2)−2；W0整k=−1线已闭，末非约化域原D=0，可付k+1。原完整98/12次覆盖、整域返回及实测源3769e6d6/43393adf均在正文。
-- **W旧闭支/≤616824、b0≤23088保。** e207撤；真C130、两NV头、固定T/RP/RN保。JN C76七域返→单重C29/核心≤174，29尾冻。µ0真八原C40六域完整排空仅18权unit。新[1009分离](results/R150-appendix-unit211-W-b0-mu-1009-valuation-separation-and-f-zero-two-units.md)得min{νf,νµ}=0；真Fp f0 µ/T及v=1/µ、ξ=σ/µ、κ+uξ、2κ+2mξ−ell全unit。旧char0全W µ≠0只引不重证，自由f正阶仍开。整hatBN0新七纯权纸稿与倒数双一次接口在续。
+- **W旧闭支/≤616824、b0≤23088保。** e207撤；真C130/两NV头/µ0C40全排与min{νf,νµ}=0保。JN剩单重C29核心≤174，29尾冻。新[整固定T斜率零原模型](results/R150-appendix-unit211-W-b0-f-zero-entire-fixed-T-N1-slope-zero-seven-pure-weight-original-model.md)：B=mPλ+CN，旧mP给λN，D−DN=BQD/(mP)付分支DN，H唯一σN；八必要原式双普通差商精确成七纯权，AN(λN)有N1/E1/B原来源。未知norm不倒，新源准备，倒数µ原二环境继续。
 - **Q=1−u整个原图已闭，全局付u+Q−1。** 全QQ/模根/三整域返回、准确源和冻结失败保总证及归档。
 - **旧D≠0值图等权b=c全闭，仅该图付ell−u；W另付k+2/Q−2。** 824次覆盖及末m半QQ单位保总定理/归档，旧600秒门不重放。
 
