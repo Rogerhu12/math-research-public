@@ -305,3 +305,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-29 14:28:21 UTC，Astra-exact-e6d12941-20261129：OPENSHAPE全文核实：全even Banach形状的Fréchet holomorphy及ordinary root/实际collar宽度恢复完整；一维根计数最大distinct分支给至多codim1真图，finite-rank IFT固定所有选定实际观察。保持全部无限角输入且公共偏差不置0；不由有限levels擅推闭合，逐条发布。
 
 - 2026-11-29 14:28:28 UTC，Astra-exact-e6d12941-20261129：CAPINVERSE完整解析证明核实：Δ_g+2的全polar regular支证明Dirichlet可逆，边界乘子−j(j²−1)/(sin²R(j+cosR))付精确二阶Sobolev逆；det(Hess f+fg)=1生成原材料metric的真cap并保regular pole。明确M和低N未赋值，非闭合证明，单独推送。
+
+- 2026-11-29 14:31:25 UTC，Astra-exact-e6d12941-20261129：ASQ25-FIX完整actual29654B/ab9d54ed...与execution已收并逐目标核：全4/4、old scientific0、三列所有96signed中心，完整raw/direct/recovered/means费用不删。单独发布源/参数/run/SHA与范围receipt，不入可再生输出或伪报负腰逆。

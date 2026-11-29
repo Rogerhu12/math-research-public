@@ -171,3 +171,5 @@ FLATRIMS：两完整moving rims已到真flat collars、空间period闭合；intr
 OPENSHAPE：同κ̄下全解析腰至多余维1，有限真实端口可同时固定且保∞自由；共同偏差是输出，绝不能置零。
 
 CAPINVERSE：真regular球面帽的全高N已逆；其全M及低3个N是同解输出，真实两缝尚须同时匹配。
+
+ASQ25全receipt已记录source/params/run/SHA及四目标宽界；真实剩余是含全high反馈的原96×96物理腰块，五列minor不能代替。

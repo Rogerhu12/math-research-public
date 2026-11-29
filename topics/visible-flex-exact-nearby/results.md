@@ -123,3 +123,5 @@
 - [R150-OPENSHAPE：全解析腰开图及共同有限物理端口](results/R150-nonlinear-open-analytic-waist-shape-chart-and-common-finite-physical-ports.md) — 同一固定metric的真平腰/fullrotation全collar族；任意有限真实mean/world/正linear响应可同时固定，公共偏差未知，整体外端尚未匹配。
 
 - [R150-CAPINVERSE：正则球面帽的非线性高频边界逆](results/R150-supplement-nonlinear-regular-spherical-cap-rim-trace-inverse.md) — 同材料球面metric下全高normal-curvature可给，极点正则及真嵌入已付；全mixed迹和低3个normal迹仍为真实共缝条件。
+
+- [ASQ25四实际目标及全部误差接收记录](notes/2026-11-29-R150-ASQ25-complete-actual-reception-and-full-errors.md) — 46259882161/1全4/4，保三列96真坐标、两全raw宽误差与所有独立means；不授联合腰逆。
