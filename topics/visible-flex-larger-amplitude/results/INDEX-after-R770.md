@@ -278,3 +278,7 @@
 ## R822：真实两腰弦、全角位置目标与有限第二轴完整宽模块
 
 [完整13990B证明](R822-two-real-waist-chords-and-a-finite-second-axis-displacement.md)在原两g全相付等长真实空间directrix/双rigid端姿/过零光滑、真正局部全宽腰场，实际两帽腰弦<.296；全角位置目标<.297但非等距。严格排raw尖钟directrix的全宽延伸：.0025坡上法向转>.81与回归允许<.00008冲突。真正2.66长第二轴模块保末frame，主曲率<4.76、回归>.196，旧D投影改变量>.065；尚须同场全域装配、末姿/两肩/全tube，73继续。
+
+## Run74：完整全角Codazzi势、实际Gauss剩余与真实双帽闭球
+
+[全部原任务](../notes/2026-11-29-run74-full-angular-codazzi-and-real-cap-shells.md)保11科学源参、原R780整输入、三族18stage/同一固定场三求值精度及三69相7网。固定Poisson真角尾、G/Gφ/两Codazzi、有限tilt、真实双端发展、actual F0三Gram与全物理几何同收；R820连续几何测试只在本场全假设实际通过时有效。26708B/7c49完整包和25169B/719500请求公开，原新raw只留runner，75不改本原预算。

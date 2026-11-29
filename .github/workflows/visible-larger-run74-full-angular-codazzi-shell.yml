@@ -1,0 +1,87 @@
+name: Run 74 full-angular Gauss Codazzi fields and true rigid-cap shell
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-larger-amplitude/computations/run74-full-angular-codazzi-shell-request.json'
+      - '.github/workflows/visible-larger-run74-full-angular-codazzi-shell.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: visible-larger-run74-full-angular-codazzi-shell
+  cancel-in-progress: false
+
+jobs:
+  finite_amplitude:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Check out the triggering public source commit
+        id: checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flex-larger-amplitude/HANDOFF.md
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r734_exact_conclusion.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r738_exact_gap.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/run36_bent_disk_actions.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run48_readme_publications.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_science_output_identities.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/observe_darboux_shell_conclusions.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/observe_r821_full_second_form_shell.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/codazzi_finite_shell_phase.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/codazzi_global_potential.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/codazzi_projected_gauss_system.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/codazzi_world_development.py
+            /topics/visible-flex-larger-amplitude/computations/codazzi-full-angular-shell-design-v1.json
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/darboux_two_valley_material.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/darboux_rigid_grip_and_eccentric_cap.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/darboux_closed_sphere_terminal.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_terminal.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_geometry.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261129/r820_global_shape_certificate.py
+            /topics/visible-flex-larger-amplitude/computations/run74-full-angular-codazzi-shell-request.json
+            /topics/visible-flex-larger-amplitude/notes/run74-full-angular-codazzi-shell-*.json
+            /topics/visible-flex-larger-amplitude/computations/run71-r780-paid-kernel-original-input.json
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+      - name: Select the pinned public numerical Python
+        id: python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: 3.12.14
+      - name: Read original R780 kernel archive on this runner
+        id: original_kernel
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          python -u topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py \
+            --parent-metadata topics/visible-flex-larger-amplitude/computations/run71-r780-paid-kernel-original-input.json \
+            --parent-zip "$RUNNER_TEMP/r816-original-r780-46199294994-1.zip" \
+            --state "$RUNNER_TEMP/r816-original-r780-transport"
+      - name: Develop three complete periodic second forms and measure all physical shells
+        if: ${{ always() && steps.checkout.outcome == 'success' }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'
+          PYTHONUNBUFFERED: '1'
+          RUN74_PYTHON_SETUP: ${{ steps.python.outcome == 'success' && steps.original_kernel.outcome || steps.python.outcome }}
+          R816_R780_ARCHIVE: ${{ runner.temp }}/r816-original-r780-46199294994-1.zip
+        shell: bash
+        run: >-
+          python -u topics/visible-flex-larger-amplitude/scripts/resume_20261129/observe_r821_full_second_form_shell.py
+          --request topics/visible-flex-larger-amplitude/computations/run74-full-angular-codazzi-shell-request.json
+          --setup-conclusion "$RUN74_PYTHON_SETUP"
