@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原立方商六点指定有理迹与全正则独立（已证明）**：[R1373](results/R1373-original-rational-Fermat-trace-on-cubic-quotients.md)：p1mod3的立方角色k上，原D=Σq_k(σP)给指定Z=[D−6O]∈J_k(Q)非挠。若挠，Tzermias迫δ稳定线性系；两个不同本征截面的三尖赋值(a,b,c)≡j(1,k,k²)，正部≤6，使0<a²+ab+b²≤36且被p整除，矛盾。结合R1302增广注入，原六个[q_k(σP)−O]全部Q线性独立。固定GR二次迹本已给一般rank>0；未证Z与其独立，也未排c0。
+
 - **原Hermite的对称Beta模型与完整第四伴随读数（已证明）**：[R1372](results/R1372-original-Hermite-Beta-model-and-fourth-adjoint-pairing.md)：双c参数移动给完整Beta(2/3,2/3)配对，S(P_i^c)=(7/6)_i(1/6)_i z^i，X+ρXρ=Jβ+1/36；e0时原邻矩准确为ℒ(xG)=−A_Gu_(N+1)/180。SG/A_G的真实Gauss截断保Dg=−2b_Nz^N/9，原f由真正终止Jacobi B的整段方程锁定。D*P=1、(θ*−N)Q=P的唯一相容恰由e0支付；再经X−1/9和2θ*+1得到原K₄=−5κ_HΣv_jK_(j+1)/(j+1/3)/(432A_G)。K_j全有限Saalschütz显式，W的N+1末项保留；指定整和非零仍待。
 
 - **原Newton商、同一Jacobi核与第四端完整二次配对（已证明）**：[R1371](results/R1371-original-fixed-Newton-quotient-and-Jacobi-quadratic-pairing.md)：C⁻¹P_j^a的完整c-Newton截取为K_jΣ_(i≤j)U_iP_i^c，原G=A_GΣU_iP_i^c。e0时唯一T=G/(s²−1/16)给p_j(s*)=K_jP_(j+1)^c(s*)t_j/A_G及F=−A_(1/4,3/4)T/(12A_G)，故K₄=−η⟨T,AT⟩_Λ/(12A_G²)。同一Λ_j=K_jP_(j+1)^c(s*)/(j−N)全unit；真实L_t=(R−λ)(x−1/16)严格自伴、全内部边unit、核恰FpT，顶−t_(N−1)保留。因此K₄0恰AT∈imL_t；AT(s*)=2G(3/4)unit及A可逆均不代这一指定像排除。

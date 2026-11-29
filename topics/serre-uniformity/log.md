@@ -206,3 +206,11 @@
 - R1371已真推c37d3ab4a34994935f982d1c66d5b310166bcb53，父50495704613adcd3c1ff882cfc7fcf0e33f09282，11:33:48Z真实pull、两README空diff、首次推成；四入口同步clean。本次H/open逐字归档，压缩摘要只留原文及前态入口，无结论撤销。11:53Z前后环境短暂unavailable后恢复，已在途只读批次完成，无数学程序或旧窗重跑。
 - 新原文范围：Ismail–Jang–Kim–Stanton《Discriminants and resultants of orthogonal polynomials》arXiv2611.20962v1，16Nov2026；原论文镜像 https://borowiecki.dev/pdf/2611.20962 的§4 Th4.5/Cor4.6、§6.2–6.4已读。其generalized discriminant及(f,g)-COPS结果要求实际完整三项链及非零内系数，不能自动当原Wilson G,H−hG的第二类身份，也未提供原G′(1/16)unit。只登记引用范围，不作新的非消失证明。
 - 本push规则：本地真实pull至 cb54df193bf2f3c3a58b29638a386a0e998c557b（2026-11-29T11:58:01Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1373 原立方商的指定有理迹
+
+- root全文独核bb87facb2a92e167cc00704106cf79e69d346dd5，global对几何主证明独立PASS。亲读Tzermias MRL14(2007)99–105 §1/§2式(1)，范围为p≥11非双曲，未带Vandiver假设；模型u=1−x完全同一。δ稳定线丛的p次合成按常数缩放线性化，原除子不固定迫至少两个不同本征截面；其各degree6不变零除子只能在三尖。f=y^j g(x)给全部赋值同一角色，0<范数≤36<p排挠，未用可疑gonality下界。
+- 根补§2：亲读R1302§4原左增广表示注入，以原有理尖点为基点，平均任何关系使其平凡分量因Z非挠而零，余下增广关系亦零，故六指定类全独立。保留GR二次点反检：单独rankQ>0是已知输入，不假新迹与旧类独立，不宣rank2或c0排除。
+- 曾尝试将JKP 2024的d_twist=1有限位条件接Zhang2001 TheoremA；独立二次迹检验发现矛盾，已在任何提交前停止该排除。root/O2/global已核原立方CM型与固定δ的实处正号失败，并核酉化中心1/2；完整引用范围另写札记。本文结论独立于该尝试，所有c0分支仍OPEN。
+- R1372已真推faaa8864231b55074d7d772e48687950be532f9b，父cb54df193bf2f3c3a58b29638a386a0e998c557b，11:58:01Z真实pull、两README空diff、首次push成；all4同步clean。H/open逐字前态归档。全程纸面，无重跑已登记窗口。
+- 本push规则：本地真实pull至 fe51942804e31260104a5b7834492ded57b5544a（2026-11-29T12:00:51Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

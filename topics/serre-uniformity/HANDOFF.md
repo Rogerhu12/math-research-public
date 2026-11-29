@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：cb54df193bf2f3c3a58b29638a386a0e998c557b**（2026-11-29T11:58:01Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：fe51942804e31260104a5b7834492ded57b5544a**（2026-11-29T12:00:51Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 CLI正常；11:03Z为腾空间，旧归档575个及已关闭computations从工作副本稀疏排除；11:28Z另核scripts全部已跟踪且干净后仅稀疏其工作副本，所有Git对象/历史保留；缺旧文件用git show HEAD:路径。03:51Z中断/04:45:20Z逾期及06:58Z短断回执沿归档。08时满盘修复后运行环境重置清了临时objects；08:26Z新blob:none完整历史partial clone已复原本卷.git/objects，不再依赖临时卷。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-Hermite-Beta-adjoint.md)、[最新open前态](open-archive-2026-11-29-before-Hermite-Beta-adjoint.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-rational-Fermat-trace.md)、[最新open前态](open-archive-2026-11-29-before-rational-Fermat-trace.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -36,7 +36,7 @@ R1359/62/64–67原I_N、全部pth补、真三挠、两临界值及trace-zero、
 
 [R1372](results/R1372-original-Hermite-Beta-model-and-fourth-adjoint-pairing.md)：双c参数移动给完整Beta(2/3,2/3)配对，S(P_i^c)=(7/6)_i(1/6)_i z^i，X+ρXρ=Jβ+1/36；e0时原邻矩准确为ℒ(xG)=−A_Gu_(N+1)/180。SG/A_G的真实Gauss截断保Dg=−2b_Nz^N/9，原f由真正终止Jacobi B的整段方程锁定。D*P=1、(θ*−N)Q=P的唯一相容恰由e0支付；再经X−1/9和2θ*+1得到原K₄=−5κ_HΣv_jK_(j+1)/(j+1/3)/(432A_G)。K_j全有限Saalschütz显式，W的N+1末项保留；指定整和非零仍待。
 
-当前：R1372 root/O2全文PASS；O1继续真B的倍二与同一末权，O2核原六点迹非挠/JKP引用边界，global续O4实际source与全部phase。JKP拟议rank0排支已暂停：原立方CM型不满足固定δ的实处全正条件，且须核中心1/2归一，不将有限位条件作全部假设。原半对数/PF方法边界沿[札记](notes/2026-11-29-original-half-log-Picard-Fuchs-scope.md)；所有未付目标保留。
+当前：R1372 root/O2全文PASS已推，R1373原迹root/global PASS；O1继续真B/原g的完整forcing与同一末权，O2续一般六点迹及JKP引用边界，global续O4实际source与全部phase。JKP拟议rank0排支已暂停：原立方CM型不满足固定δ的实处全正条件，且须核中心1/2归一，不将有限位条件作全部假设。原半对数/PF方法边界沿[札记](notes/2026-11-29-original-half-log-Picard-Fuchs-scope.md)；所有未付目标保留。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 
@@ -46,13 +46,15 @@ R1271/72/76/77及R1281–83原全部小类群排除、任意j/整j范围和dyadi
 
 [R1285](results/R1285-original-fixed-Heegner-full-symplectic-two-p-model-and-Tate-norm.md)、R1287–91/1297–1300：五域−11/19/43/67/163同一F、严格辛模2pg及全相位已付，g1/B无上界；全c高度(2p+O(logp))logB，c0/c₁0真实分母限制沿文，密度不排点。R1302/04六点及Hurwitz真非挠/秩、Res底D₀与tame根数已付，未得足够上界。
 
+[R1373](results/R1373-original-rational-Fermat-trace-on-cubic-quotients.md)：p1mod3的立方角色k上，原D=Σq_k(σP)给指定Z=[D−6O]∈J_k(Q)非挠。若挠，Tzermias迫δ稳定线性系；两个不同本征截面的三尖赋值(a,b,c)≡j(1,k,k²)，正部≤6，使0<a²+ab+b²≤36且被p整除，矛盾。结合R1302增广注入，原六个[q_k(σP)−O]全部Q线性独立。固定GR二次迹本已给一般rank>0；未证Z与其独立，也未排c0。
+
 R1293/95旧有效异域D界与固定域分支沿open/原文；指定支已由R1325/31/32加强，变化域仍开。
 
 R1306/10/11原Hurwitz末两像、Bernoulli进程条件下全球p^m饱和及H(−1,1,1,1)=H(1,−3)准确门沿open/原文；不宣全p单位。K₂/K₈、3511/1093、p1019永久边界不变。
 
 ## O4：actual格、完整MW与指定CM盘
 
-全部精确式及source/run沿open和[逐字前态](handoff-archive-2026-11-29-before-Hermite-Beta-adjoint.md)。R1233的59/71/83真rank与末列入像、cross及p47反例不重跑。原A≅Λ*、R=Aeven/Annq、I=(xbar,y)，R/(I,q²)=W/(η,b₀,b₁)，保inactive、原Λ及整条κ-socle。R1273真正末行是z₁∉其余行+pI，Γ/P°单位不代原像；R1307全DU=JV、DV=tJU−A保A与topV1。R1275/79非齐次Lamé与R1316原CM全主部保SS/Frob/λ极界，所有指定像/末period仍待。
+全部精确式及source/run沿open和[逐字前态](handoff-archive-2026-11-29-before-rational-Fermat-trace.md)。R1233的59/71/83真rank与末列入像、cross及p47反例不重跑。原A≅Λ*、R=Aeven/Annq、I=(xbar,y)，R/(I,q²)=W/(η,b₀,b₁)，保inactive、原Λ及整条κ-socle。R1273真正末行是z₁∉其余行+pI，Γ/P°单位不代原像；R1307全DU=JV、DV=tJU−A保A与topV1。R1275/79非齐次Lamé与R1316原CM全主部保SS/Frob/λ极界，所有指定像/末period仍待。
 
 ## O3/O5/O6及永久边界
 
