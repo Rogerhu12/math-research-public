@@ -91,3 +91,7 @@
 ## R888：双rim屏蔽能量与真实物理形变导数
 
 [完整证明](R888-screened-boundary-loads-and-an-actual-physical-shape-derivative-on-both-lips.md)。两条独立标号边界的全Dirichlet响应在真实边界固定材料diffeo下不变；零屏蔽丢掉共形因子，正屏蔽及实际面积保内部质量。给1e−6相对Gram必要Loewner界、同连续问题的primal/dual矩阵界（零屏蔽含独立常数径向通量）、Cartesian形状导数及其真实JVP/VJP，明确Ft减同一共享F0导数。有限Newton补偿仅在实际右逆/余项界成立下；不把有限响应闭合冒全Gram/全reach。100据此真正改变物理表面，再用98完整材料检验。
+
+## R889：整个曲帽支持和法球已付，真实标号肩长仍失败
+
+[完整证明](R889-two-curved-exact-disks-inside-every-central-support-bound-and-their-marked-rim-cost.md)及[同材料重建源](../scripts/resume_20261126/r889_full_supported_cylinders_and_actual_marked_rim.py)。同R885真实初态/整周期中央，两全原x,z平盘以第二余弦曲成精确圆柱；真中央conv包含端弦+.54球，整源盘/曲后全像界给距conv<.620<L，所有方向支持均有余量；两整帽自身/互帽有半径.22双符号法球。可是指定末upper-left rim到其中央label的单投影>.676>L<.628320，故硬锁此配准连1e−6肩度量亦不可能。有限源码自有同一C²位置六jet，不借连续表示冒精确；94/101自由帽必须改这些词，不能转移旧guide reach。
