@@ -1,0 +1,88 @@
+{
+  "original": {
+    "artifact_bytes": 150209468360,
+    "artifact_id": 15323352754,
+    "artifact_sha256": "00939bf3aa35a20c9be3acaa0bf9019b0651b0c82837980d4fa77748e2ee5fe4",
+    "expected_conclusion": "success",
+    "head_sha": "7a36768a81ef3517f109d4658058fe40608a927e",
+    "job_id": 141416700984,
+    "naturally_completed_at": "2026-11-29T18:59:17Z",
+    "run_id": 46285375471
+  },
+  "metadata_source": {
+    "run_id": 46301891353,
+    "job_id": 141468431422,
+    "head_sha": "15634eef318e244e5e513a20b396bc70973a4834",
+    "expected_conclusion": "success",
+    "naturally_completed_at": "2026-11-29T20:01:18Z",
+    "artifact_id": 15326993310,
+    "artifact_bytes": 80364112,
+    "artifact_sha256": "353877c43b49761fc4a10e518d079ed613363537c5d94f02d0182c47357703d3"
+  },
+  "metadata_member": {
+    "bytes": 4365,
+    "sha256": "90afc1783f7515a32a1fe7797cc315a9e10e7cf1271d16102a8afe676ae0c408"
+  },
+  "metadata_summary": {
+    "path": "topics/visible-flex-new-mechanism/computations/r805-actual131-eight-accepted-complete-original-metadata-20261129.json",
+    "bytes": 2091,
+    "sha256": "a3959ac8c584aac1dd7da387c7afed2f5fcba61a289a474ab32d55d4d82f913a"
+  },
+  "actual_scientific_request": {
+    "bytes": 26208,
+    "sha256": "0b16f0fed31ce7a9b5f7024dc017e9543fa419b11ffd5c3dd8d8318a885a62b2"
+  },
+  "full_phase_state": {
+    "bytes": 78212,
+    "sha256": "fc0921fe4714783d99552062778f11c345ae1abbf29236e492f375fea0b0ea1b"
+  },
+  "sole_official_reopen": {
+    "bytes": 1351,
+    "sha256": "0514126cfc19bd2ea5117b1b6d3db9e367f048092ad027bf7a67672a6171b2c1"
+  },
+  "accepted": 8,
+  "retained_native_paid": 40045,
+  "original_current": null,
+  "original_exact_next": {
+    "key": [
+      0.85,
+      5,
+      1,
+      {
+        "dtype": "<f8",
+        "sha256": "d8e9c20ef28e548d38ddf11ef7277c0d60eb997da3577e5527b6e2d35fc0c623",
+        "shape": [
+          3250
+        ]
+      },
+      {
+        "dtype": "<f8",
+        "sha256": "2311eb55e71f935d74fcf809a453c1cb57430009813cf5b421d6bb757707c949",
+        "shape": [
+          953
+        ]
+      },
+      {
+        "dtype": "<f8",
+        "sha256": "1ac5b388d1a05ae701ead1ae0261b7f85d31da490246c91094fdae29660fd12c",
+        "shape": [
+          385
+        ]
+      },
+      1624,
+      216,
+      222,
+      220,
+      275
+    ],
+    "kind": "r805_all_supported_odd_quadratic_products",
+    "run": "46285375471-1"
+  },
+  "previous_phase_q": {
+    "dtype": "<f8",
+    "sha256": "faf3e0a812d17850cdfb1a6b61afaae8afa3b049a165d6dac6ea34e4738e4f3b",
+    "shape": [
+      3250
+    ]
+  }
+}
