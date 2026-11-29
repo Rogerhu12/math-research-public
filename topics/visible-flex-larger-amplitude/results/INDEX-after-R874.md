@@ -183,3 +183,7 @@
 ## R901 — 每条真实端矩保留自身基质量的固定比例
 
 [完整证明](R901-retaining-a-quantitative-fraction-of-the-four-true-endpoint-masses.md)10074B/Git4985990b635024d197be5c1c1fb351e5727df33a。实际p≥.72、yaw≤.04、Lc≥.908时四初质量>.0032；十二真实yaw步以s=w−m0/4和真实二导majorant保护，每步及内部w>.0008。宽化真实矩阵给u>w/3>.0002666，六顶点实际scaled距离>.000714；dm0随真实原输入导，非冻结常数冒导。全角/全物理t的CK条件仍须独立付，108新场另全预算。
+
+## R902 — 最后混合仍保真实anchor质量
+
+[完整证明](R902-retained-anchor-mass-and-the-unscaled-physical-covariance.md)9835B/Git72aec200507227c351acf77a93484de8fed948ef。实际α改3α/4，c′=u/4+3c/4守全部四矩及所有free words；R901条件下c′>1/15000、四真实有限节点质量>1/75000，anchor scatter diag(2,cos²θ,2sin²θ)给真实未缩放cov>1.06e−8。推完整物理权重JVP/array转置，必要1/β保留。节点质量仅求积测度，不冒连续材料atoms；109新位置/新F0/全Gram另测。
