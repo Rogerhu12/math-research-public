@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原Fourier字符全块与Dixon谱Gram（已证明）**：[R1308](results/R1308-original-full-Fourier-character-block-and-Dixon-spectral-Gram.md)：真实单极源f∞的完整相对像支付全部µ₃源块；整Fourier与q_n准确复合至mod X^(2N+2)，原矩阵M=Qdiag(a^(3j)(3j+1)!)Qᵗ且中心对称。全部首主子式单位，指定中行头两项仍待；不以整块可逆替代原两jet。
+
 - **原非零Hecke块双态Cartier方程与完整period理想残行（已证明）**：[R1307](results/R1307-original-unit-Hecke-Cartier-system-and-period-ideal-rows.md)：原a₁=ε∞[B^n]P锁规范U,V满足DU=JV、DV=tJU−A、topV=1；J仅反演deg<degA，保非零/非约化Hecke块。全部残行恰ε∞⁻¹∂^h(ηDV−ξDU)(1)∈I/pI；最后行非包含仍待，不能以零谱链或删A替换。
 
 - **原Fourier–Padé与Dixon短谱的全阶重数及首项（已证明）**：[R1305](results/R1305-original-all-order-Fourier-Pade-Dixon-defect-and-first-coefficient.md)：原Fourier–Padé的ord₀H_p=ord₀P=ord₀Q与两短谱ord₀q_N=ord₀r_N全部相等为d；逐阶真实Cartier插入给首项准确尺度，真实三挠平移定a=−δ/Γ、q_(2N)(0)=δ/(2Γ)。故d≤⌊N/2⌋转至原Jordan长度；仍允许d≥2，继续实际双零门。

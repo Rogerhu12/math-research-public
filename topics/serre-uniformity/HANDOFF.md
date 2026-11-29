@@ -8,11 +8,11 @@
 
 **公开两README已读提交：299f5da6fe2b4e3991c2b118b93ec0c42c5e8bb1**（2026-11-29T03:45:20Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
-远端额外规则比对：9440297e566afe20b071e5fd8b0c3af91b3ba588（2026-11-29 04:07:16 UTC；两README/本课题差异为空，非CLI pull）。
+远端额外规则比对：742bbc0f8d638bbdcdd6cee6f7789d7179e08aa8（2026-11-29 04:16:17 UTC；两README/本课题差异为空，非CLI pull）。
 
 11-29T03:51Z执行环境再次unavailable，CLI恢复超时；已授权Git接口逐条安全快进，非pull，恢复即补真实pull。03:19Z曾以新partial clone serre-live-20261129b恢复。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-unit-Hecke-Cartier.md)、[最新open前态](open-archive-2026-11-29-before-unit-Hecke-Cartier.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-full-Fourier-Gram.md)、[最新open前态](open-archive-2026-11-29-before-full-Fourier-Gram.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -24,13 +24,13 @@ R1003/R1128保full N_ns；整j、变化K、小惯性仍开。R1131–81全部原
 
 R1234–89原双零/T_N=T_m、carry/调和纠正、同P(V)、真实Padé与三极界沿原文；WZ τ1/2无末shift、τ3超时、τ4未试，不重跑。[R1289](results/R1289-original-Fourier-companion-low-pole-and-Cartier-square.md)两端原函数条件仍未排。
 
-[R1294](results/R1294-original-two-Fourier-jets-on-one-Catalan-row.md)/[R1296](results/R1296-original-Racah-half-step-derivative-and-forcing-at-the-marked-zero.md)：同Catalan行及真实半步forcing；e0⇒F(1/4)unit，H(1/4)仍待，完整尺度沿文。
-
-[R1301](results/R1301-original-Fermat-full-spectrum-central-resonance-and-character-intertwiners.md)：原半步谱/首高共振与Fermat整谱同源；相邻字符、无穷取商、Saalschütz单位及完整前缀尺度沿文。指定q_N(0)=q_N′(0)=0尚未排。
+[R1301](results/R1301-original-Fermat-full-spectrum-central-resonance-and-character-intertwiners.md)：R1294/96同Catalan及半步forcing与本篇整谱运输、Saalschütz单位已付；完整尺度沿文，不以邻块可逆推原短谱双零排除。
 
 [R1303](results/R1303-original-Dixon-spectral-Pade-target-Fermat-cubic-and-constant-Wronskian.md)：原Dixon整谱三次式/常Wronskian锁低谱；双零恰H_N²(a)=H_N³(a)=0。整靶导数及a_ell单位不排指定子式，全部尺度沿文。
 
-[R1305](results/R1305-original-all-order-Fourier-Pade-Dixon-defect-and-first-coefficient.md)：原Fourier–Padé的ord₀H_p=ord₀P=ord₀Q与两短谱ord₀q_N=ord₀r_N全部相等为d；逐阶真实Cartier插入给首项准确尺度，真实三挠平移定a=−δ/Γ、q_(2N)(0)=δ/(2Γ)。故d≤⌊N/2⌋转至原Jordan长度；仍允许d≥2，继续实际双零门。
+[R1305](results/R1305-original-all-order-Fourier-Pade-Dixon-defect-and-first-coefficient.md)：全阶d=ord₀H_p=ord₀q_N=ord₀r_N≤⌊N/2⌋；首项比例、最高D阶及a=−δ/Γ逐式已付。d≥2仍未排。
+
+[R1308](results/R1308-original-full-Fourier-character-block-and-Dixon-spectral-Gram.md)：真实单极源f∞的完整相对像支付全部µ₃源块；整Fourier与q_n准确复合至mod X^(2N+2)，原矩阵M=Qdiag(a^(3j)(3j+1)!)Qᵗ且中心对称。全部首主子式单位，指定中行头两项仍待；不以整块可逆替代原两jet。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 

@@ -54,3 +54,10 @@
 - 根回读R918/1028原tame坐标、正cubic与Frobenius侧b的运输及两个无分歧cusp层；与R1257同一β_T、KS的1/6和a₁规范合并，逐因子核ε∞及最高系数，无额外6。回读R1242的实际线性Q、根置换/μ、D最高项，核J逆定义域与完整−A；回读R1268同质a₁ lift、e及完美ϑ，Casimir对偶和恰一且Q²搬到外部t。再读R1273.21–26和.41–43，逐行核ηa−ξb仍在I/pI、同一系数及inactive量词。Fitting块可非约化，未从t单位推整个差分算子可逆。未运行数学程序或重跑59/71/83。
 - 上一条R1305安全快进ccd380a3cf96607dec243c320981e9be6bd039ca，唯一父115acbb642f5738265ef528d6ac38999a0a7ef95，比对时间2026-11-29 04:02:26 UTC。先父afb9d55623e3e4c827257f9b3307cd601cfdb130更新UNKNOWN即读227554827edadb140ce3502c9cbaa46d2318345e；再UNKNOWN即读115acbb642f5738265ef528d6ac38999a0a7ef95，各次两README/课题差异空，第三次成功。R1307更新候选blob2b0314d0bc5c06b2639378285ef9fa066eaf8733，只补同一cusp坐标运输后全文核通过，H/open完整前态归档。
 - 本push规则：本次R1307 API第3次安全快进；真实main 9440297e566afe20b071e5fd8b0c3af91b3ba588（2026-11-29 04:07:16 UTC），对父f27a8b560c293c68110e2cf44b406da10ae1ef8c比两README/本课题差异为空。唯一父、expected_sha及force=false；任何拒绝即读新head比较重建。API非pull，恢复补真实pull；主目标OPEN。
+
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1308 原Fourier字符全块运输
+
+- 根读R1061.46–52、.65–67、.75–77、.95的同一相对变换/互易/平移原式；核f_n与单极f∞的完整函数身份。小于p阶的积分因子只除1至p−1，全部分部导数共用同一第三类单位；在T=−Q只取U^(p−1)dU槽，核源/靶ω首项、K互易负号及2γ/Γ。再核Ψ项确为U^(p+1)，真实斜率与v^(p−1)=−1付H₀；除U后按µ₃角色正确保到X^(2N+1)。以实际t=θ(C)及a³=δ³/(4v²)逐系数运输，确认全阶乘<p、M=QdiagQᵗ与中心反序，没有从整块行列式或其首主子式推出指定中行非零。未运行数学程序。
+- 上一条R1307安全快进5899e0c0edd0570008fce220f508db1fb2da0161，唯一父9440297e566afe20b071e5fd8b0c3af91b3ba588（2026-11-29 04:07:16 UTC）。初父bae26b20ce8aa5dce2a71893028ca40ff834f4dc更新UNKNOWN即读f27a8b560c293c68110e2cf44b406da10ae1ef8c；再UNKNOWN即读9440297e566afe20b071e5fd8b0c3af91b3ba588，各次两README/课题无差异，第三次成功。R1308候选blob1f491b8258eda2a2ac53a398ded9a708a97144fb全文核通过，H/open完整前态归档。
+- 本push规则：本次R1308 API第3次安全快进；真实main 742bbc0f8d638bbdcdd6cee6f7789d7179e08aa8（2026-11-29 04:16:17 UTC），对父97ee2256ba0441aeef0e1341fd0b78ca3bf6cd58比两README/本课题差异为空。唯一父、expected_sha及force=false；拒绝即读新head比较重建。API非pull，恢复补真实pull；主目标OPEN。
