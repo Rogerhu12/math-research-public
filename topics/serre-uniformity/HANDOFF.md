@@ -6,13 +6,13 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：1a95b15a01ea6361f8d6b60788c5ccfb8a82fc8b**（2026-11-29T05:53:08.658125+00:00；公开Actions真实git pull --rebase，两README差异为空，run46231020031/job141246598606）。每次pull立刻检查差异，至少每小时；下次不晚于06:53:08Z。
+**公开两README已读提交：e24bf1959ae064d8b8292e4129503222e5d9407a**（2026-11-29T06:17:54Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 远端额外规则比对：ecab3cd5aa8bfe95a8d20e554ceb1cda431ff4c2（2026-11-29 06:08:01 UTC；两README/本课题差异为空，非CLI pull）。
 
-本地CLI自03:51Z不可用，04:45:20Z小时pull受阻已记；既有只读serre-terminal-rule-sync现已恢复真实终端pull，非API替称。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
+本地CLI于06:16Z恢复并真实pull；03:51Z后中断及04:45:20Z逾期原记录保留，期间只读Actions真实pull已登记。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-bivariate-Fourier-equation.md)、[最新open前态](open-archive-2026-11-29-before-bivariate-Fourier-equation.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-integral-cube-five.md)、[最新open前态](open-archive-2026-11-29-before-integral-cube-five.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -26,13 +26,15 @@ R1003/R1128保full N_ns；整j、变化K、小惯性仍开。R1131–81全部原
 
 [R1321](results/R1321-original-projective-four-torsion-sextic-and-entangled-discriminant.md)：p1mod3、整j、k=K=K₃且模四满时，若D奇或v₂(m)≥3（t=12−3m²），原S₄/C₄六次域有非零2p倍真迹且p²≤N𝔩≤2⁹D^(3/2)，故D≥p^(4/3)/64。两个dyadic近CM模型排二处；不把f强降1。剩余偶D相位v₂(m)=2；模四不满迫整Pell (h+1)²−3w²=−2、m=2(h−1)w。实镜像模四满但商号有Q(i)因子，不误套六次域。
 
+[R1324](results/R1324-original-integral-cube-nonsplit-five-and-Fibonacci.md)：X_ns⁺(5)非零整立方j仅20³、255³、(−15)³、(−960)³、(−5280)³、(−640320)³且全CM。故原任意p>37、整立方j实际模5满，五除法域与整p幂塔不交。非整且模5不满时精确5A⁶−Y²=4C^(3p)、den(j)=|C|^(15p)。重合三商两个固定符号覆盖给大p模5/7满，全部有理立方j大p模11满；Faltings无数值阈值，主目标仍开。
+
 ## O1：原两jet及真实p进位
 
 原双零、全carry/Padé、Dixon整谱、相邻字符及WZ已付边界沿open/归档，不重跑。
 
-R1305/08/09/13：d=ord₀H_p=ord₀q_N=ord₀r_N≤⌊N/2⌋、全首项尺度及a=−δ/Γ已付。原双零d≥2亦恰H_N²=H_N³=0、原首两Pfaffian共零；整Fourier/Gram可逆、Toeplitz简单谱不付指定两槽。实际B的三标记S₃、完整W及六个权的全部Cartier已成：d≥2恰r0..7全零，首层r3d2有公共[Y(1−Y)]^d与准确六行单位表。全部相对Frob、原V两端各d零及修正v₁=5q_N(0)/6−a³q_N′(0)沿open/原文。
+R1305/08/09/13：原全阶d、Padé双Hankel、首两Pfaffian、原v₁修正及B三标记六权首层准确尺度均已付；d≥2仍开。整谱/可逆/相邻单位不能排原两槽。完整公式沿open/原文及本次前态，不重算。
 
-R1315/19：真三次同源E₄→E给Ψ=δbφ+χ(Y₄/x)^p，χ²=u₀^p、χ³4，完整第四行δ⁴b^(5−p)J4=4δ²K₄+16ve；e0时J4=8q_N′(0)/3仍待。模参数H′4、E″4单位不代K₄。E₁的R=φ²−9ρ²x^p交错六平移读数准确检d≥2；完整Ψ/Y₄的b♯首三阶单位不代Picard参数。±5/±7插入、±3裸列及raw A₁⁽⁴⁾修正全沿原文。
+R1315/19：Ψ=δbφ+χ(Y₄/x)^p及完整第四行4δ²K₄+16ve已付；e0时J4=8q_N′(0)/3仍待。六平移读数准确检d≥2；Ψ/Y₄首三阶、±5/±7及±3裸列全保，模参数单位不代K₄。完整尺度沿open/原文。
 
 [R1322](results/R1322-original-moving-branch-Fourier-Picard-rows-and-fourth-coefficient.md)：实际H_λ=1+x³−λx²、μ=u₀λ通过g_−/g_+^p=g_Q接原f_μ=(U−μ)^m。完整第一行锁T_μ、E_μ两个槽；同一A=x^pΨ/Y₄∈k[x³]支付一般μ第四行的CT∞第5p−1槽及40vE_μ/3。T_μ首μ²=d₀/(4v²)，E_μ首μ³=−(2e+δd₀/v)/(24v²)，e0时较低实际源给单位；不移槽成Φ(U^m)四阶非零。
 

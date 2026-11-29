@@ -208,3 +208,12 @@
 - 原τ=Ψ/δ真Dτ1，P/V_a修正始τ^p后才化有限递推；逐μ^n共因子n+1皆unit，最高μ^(m+1)因(2m+1)²自动消。逆序全部分母4(i+1)²unit，首系数及指数mod3逐层确定。n0只给ψF≡0模ψ^p，保失去一阶的事实，再由F无ψ^(p−1)槽及deg p才推F=L_mψ^p；Wilson给L_m=(−1)^(m+1)。二阶多项式方程所有内部与最后三槽逐项核，z^m/ z^(m+1)余项完整，z^(m+2)真消。零ψ层hypergeometric=Legendre，原d_m的ψ/ψ⁴尺度分别为e/δ和(16ve+4δ²K₄)/(24δ⁴)乘同号，不移到邻槽。仍未付指定共同零排除。
 - 候选18ac517deb74018fcbcc86dc9d93b9043c3ebad0通过，补线性相对Φ记号。全文纸核，无数学程序。H/open前态完整归档，旧Fay接口压缩后全mask/principal/carry与未付门仍在。上一条R1322已推15c11566788a541e5492d638050e0dbb69b446f6，唯一父535dd1cc6f3d5c20ffdaea75793c2534665e2aba（2026-11-29 06:03:01 UTC），两README/本课题空diff，首次成功。
 - 本push规则：本次R1323 API第1次安全快进；真实main ecab3cd5aa8bfe95a8d20e554ceb1cda431ff4c2（2026-11-29 06:08:01 UTC），对父15c11566788a541e5492d638050e0dbb69b446f6比两README/本课题差异为空。唯一父、expected_sha及force=false；拒绝即读新head比较重建。API非pull；最近真实终端pull为05:53:08Z，主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1324 整立方模五与固定辅助覆盖
+
+- root亲读Zywina Theorems 1.2/1.4、J7和7/11完整清单；BMS Annals Theorem 1；DGJ作者预印本§5与Table 8及同三同源有理点像；BBM Table 1原页图，逐项核六CM判别式。无条件段与文中另有条件的全局猜想明确分开。R52全文读取，只消费已经满五后的全部p幂塔不交。
+- 纸核本原(x,Q)=1、立方指数、5处恰一次及所有分母无抵消；Q±1→正单位φ^n→Fibonacci立方1/8，六个齐次有符号参数手代。非整式仅在模五不满时声明，15与p互素后完整有符号C^p；未把系数五Fermat式误当已解。
+- 固定5/7的t³=j在奇宽cusp处连通，实际亏格一底上的两个有理符号平方覆盖至少亏格二；11层五个cusp给至少亏格六。Faltings只消费固定曲线，有限j经Serre射影开像处理所有二次扭；绝对存在界不声称有效。候选61100818d5ef81d7177768a063240c85b97cd6e8根核通过，修清非整假设并换成亲读主文链接。
+- 本地环境恢复，2026-11-29T06:16:08Z真实git pull --rebase至097469c2c2817f7f569fd8e3e4b6c0939980f685；相对上次已读1a95b15a01ea6361f8d6b60788c5ccfb8a82fc8b两README diff为空，哈希不变，且自R1323以来本课题无他人差异。之前环境中断及Actions pull回执仍保留。
+- 上一结论R1323已推2be4ed0e16e953a9d6ddd396e1aa2d9a9ea3f317，唯一父ecab3cd5aa8bfe95a8d20e554ceb1cda431ff4c2，06:08:01 UTC；全篇未运行数学程序。H/open前态完整归档。
+- 本push规则：本地真实pull至 e24bf1959ae064d8b8292e4129503222e5d9407a（2026-11-29T06:17:54Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

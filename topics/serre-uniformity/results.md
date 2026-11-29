@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1324（已证明）**：[R1324](results/R1324-original-integral-cube-nonsplit-five-and-Fibonacci.md)：X_ns⁺(5)非零整立方j仅20³、255³、(−15)³、(−960)³、(−5280)³、(−640320)³且全CM。故原任意p>37、整立方j实际模5满，五除法域与整p幂塔不交。非整且模5不满时精确5A⁶−Y²=4C^(3p)、den(j)=|C|^(15p)。重合三商两个固定符号覆盖给大p模5/7满，全部有理立方j大p模11满；Faltings无数值阈值，主目标仍开。
+
 - **[R1323](results/R1323-original-bivariate-Fourier-equation-and-terminated-Sturm-polynomial.md)**：原移动分支核的闭双参数方程、T_μ/E_μ全行、保p次余项的终止Sturm多项式；原两个jet精准落在同一最高系数的ψ与ψ⁴。
 
 - **[R1322](results/R1322-original-moving-branch-Fourier-Picard-rows-and-fourth-coefficient.md)**：真实移动U−μ分支接原Fourier核，T_μ/E_μ双行和一般第四Picard行保全部第三类项；同一A多项式给精确系数槽及较低源单位。
