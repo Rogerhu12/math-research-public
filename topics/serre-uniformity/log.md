@@ -217,3 +217,11 @@
 - 本地环境恢复，2026-11-29T06:16:08Z真实git pull --rebase至097469c2c2817f7f569fd8e3e4b6c0939980f685；相对上次已读1a95b15a01ea6361f8d6b60788c5ccfb8a82fc8b两README diff为空，哈希不变，且自R1323以来本课题无他人差异。之前环境中断及Actions pull回执仍保留。
 - 上一结论R1323已推2be4ed0e16e953a9d6ddd396e1aa2d9a9ea3f317，唯一父ecab3cd5aa8bfe95a8d20e554ceb1cda431ff4c2，06:08:01 UTC；全篇未运行数学程序。H/open前态完整归档。
 - 本push规则：本地真实pull至 e24bf1959ae064d8b8292e4129503222e5d9407a（2026-11-29T06:17:54Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1326 实际二挠全边界与第四Green
+
+- root逐式独立核原核两轴相对Frobenius、S的p−1极零抵消和O首项；亲读R1061.58/59，K(S,R)=−(w−a^p)^m，保C_a而不取p根。L_a完整源空间及M_a两坐标协变正确，取f=1的规范Phi(1)=1锁三整行。原D w=−2v、D⁴w=48v²给t₄−81vE准确整除。
+- 终止D在三个1/a及0的完整谱Dirichlet值核通，2m+1=p保模ψ^p的Pell整除。第一Green的完整z^p项8v²h a₁不可删除；x换元逐项1/(3i+2)=1/[3(4k+i)]给e积分全部12vh尺度，a^(p−2)确无三相位。H₁/H规范原函数的两端真实值一致。
+- e0时H₁/H₂/H₃最高次数按mod3和终止式分别下降；第四Green经H₁/H₃消去，只剩H₁²+H₂ L H₂，最后分部全部边界次数<p，不漏导数为零的p次项。K₄/(6δ²)及左端−8v²h a₄ z_a^p符号核准。候选7a1e2db35debbb11224c0a3612468d2330db78e9通过，未宣有限积分unit；下一步消费原物理两jet，避免把任意新输入单位移槽。
+- 上一结论R1324已真实pull/rebase/push 311ccf17044e569f7fd632fc3de18ec87bd3bc27，父e24bf1959ae064d8b8292e4129503222e5d9407a，2026-11-29T06:17:54Z两README diff空，首次推送成功。全文纸面证明，无数学程序；H/open前态完整归档。
+- 本push规则：本地真实pull至 85a5b75179edcbd3591ba5314cd09551b8b5bdd8（2026-11-29T06:20:49Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

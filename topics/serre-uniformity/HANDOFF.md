@@ -6,13 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：e24bf1959ae064d8b8292e4129503222e5d9407a**（2026-11-29T06:17:54Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
-
-远端额外规则比对：ecab3cd5aa8bfe95a8d20e554ceb1cda431ff4c2（2026-11-29 06:08:01 UTC；两README/本课题差异为空，非CLI pull）。
+**公开两README已读提交：85a5b75179edcbd3591ba5314cd09551b8b5bdd8**（2026-11-29T06:20:49Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 本地CLI于06:16Z恢复并真实pull；03:51Z后中断及04:45:20Z逾期原记录保留，期间只读Actions真实pull已登记。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-integral-cube-five.md)、[最新open前态](open-archive-2026-11-29-before-integral-cube-five.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-two-torsion-Green.md)、[最新open前态](open-archive-2026-11-29-before-two-torsion-Green.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -36,9 +34,11 @@ R1305/08/09/13：原全阶d、Padé双Hankel、首两Pfaffian、原v₁修正及
 
 R1315/19：Ψ=δbφ+χ(Y₄/x)^p及完整第四行4δ²K₄+16ve已付；e0时J4=8q_N′(0)/3仍待。六平移读数准确检d≥2；Ψ/Y₄首三阶、±5/±7及±3裸列全保，模参数单位不代K₄。完整尺度沿open/原文。
 
-[R1322](results/R1322-original-moving-branch-Fourier-Picard-rows-and-fourth-coefficient.md)：实际H_λ=1+x³−λx²、μ=u₀λ通过g_−/g_+^p=g_Q接原f_μ=(U−μ)^m。完整第一行锁T_μ、E_μ两个槽；同一A=x^pΨ/Y₄∈k[x³]支付一般μ第四行的CT∞第5p−1槽及40vE_μ/3。T_μ首μ²=d₀/(4v²)，E_μ首μ³=−(2e+δd₀/v)/(24v²)，e0时较低实际源给单位；不移槽成Φ(U^m)四阶非零。
+[R1322](results/R1322-original-moving-branch-Fourier-Picard-rows-and-fourth-coefficient.md)：真移动H_λ=1+x³−λx²、μ=u₀λ连接原f_μ=(U−μ)^m；完整T/E与一般第四行、CT∞的5p−1槽及40vE/3已付。e0仅给较低实际源单位，不能移成原U^m四阶。全部尺度沿open/原文。
 
 [R1323](results/R1323-original-bivariate-Fourier-equation-and-terminated-Sturm-polynomial.md)：同一G(μ,R)=Φ((U−μ)^m)的完整核两次分部消去超界源，给闭三阶μ方程；T_μ终止₂F₁及E_μ强迫全定。原τ=Ψ/δ模τ^p的真实有限递推以c_m=(−1)^m归一，反序d_i给ψd_m−2vd_(m−1)=L_mψ^p及完整终止二阶方程。原两jet恰同一d_m的ψ/ψ⁴系数，零参数层为Legendre；不在截断环除ψ、不以邻槽/Legendre单位排双零。
+
+[R1326](results/R1326-original-two-torsion-Fourier-covariance-and-fourth-Green-integral.md)：原三二挠全空间协变给G(a,w)=−(3a²)^m(w−a^p)^m及μ³+v²|(t₄−81vE)。终止Sturm四端完整Dirichlet值固定原相位；Green保z^p首项，e0时K₄精准等于H₁²+5v²z²H₂²−4z(1+v²z³)(H₂′)²的指定有限积分。分部界与尺度全付，积分非零仍开。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 
@@ -52,7 +52,7 @@ R1281–83：p>37、p≡1(3)、任意j排h(k_N)=2,3；h4仅(1012,43)，非存在
 
 [R1295](results/R1295-original-weight-one-Sturm-and-nearly-linear-two-division-discriminant.md)及R1293：异域任意j有效|D₂|≫p/√loglog(3p)，保全部有符号D₂；固定域大p仅余五纠缠域。R1312加强其指定支，其余仍开。
 
-R1306/10/11：五K原Hurwitz末核εω²/次末εω⁵，保固定K₂/K₈例外及Heisenberg全局类；所有分母/Gaussian局部零只迫真实类群。原2h同源链局部指数前h个1、后h个p；rank B^K(Q)≤⌈h/2⌉+2Σr_s，s5mod6。该广义Bernoulli单进程全单位⇒r_s=0且全局p饱和；Gaussian Z当地总属p^m，条件下全球亦然。首次除点W=Z/p^m自动在末当地像，过末两像 iff H(−1,1,1,1)=H(1,−3)。3511差−1620只证条件非自动，不宣全p单位/无条件排点。整格、切向尺度及准确类群沿open/原文。
+R1306/10/11：五K原Hurwitz末两同源、Heisenberg/真实类群及全切向尺度沿open/原文；rank B^K(Q)≤⌈h/2⌉+2Σr_s(s5mod6)。该Bernoulli进程全单位⇒全局p饱和；Gaussian Z当地p^m，条件下全球p^m。W过末两当地像 iff H(−1,1,1,1)=H(1,−3)，不宣全p单位或无条件排点。K₂/K₈例外、3511/1093既印检查及p1019禁扩沿前态。
 
 ## O4：actual格、完整MW和指定CM盘
 
