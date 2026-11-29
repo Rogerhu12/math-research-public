@@ -277,7 +277,9 @@ def prepare_formats(item):
         return
     table=json.loads(source(fmt["input"]))
     columns=["repository_path","old_git_blob","old_sha256","old_bytes","new_bytes","terminal_evidence"]
-    if table.get("schema")!="original-completed-report-whitespace-candidates-v1" or table.get("columns")!=columns:
+    if table.get("schema")=="original-zero-reference-record-whitespace-candidates-v1":
+        columns[-1]="scope_evidence"
+    if table.get("schema") not in ("original-completed-report-whitespace-candidates-v1","original-zero-reference-record-whitespace-candidates-v1") or table.get("columns")!=columns:
         raise ValueError("unrecognized completed-record table")
     rows=table["rows"]
     seen=set()
@@ -1101,6 +1103,23 @@ def guard_capacity_navigation_format(repo,item,head,when):
 
 
 WHITESPACE_ZERO_BINDING = TOPIC+"notes/2026-11-29-whitespace-zero-reference-binding.json"
+nav_whitespace_cache={}
+def exact_literal_trie_pattern(words):
+    # The accepted language is precisely the finite literal set. A terminal
+    # contributes the empty suffix; every edge consumes its exact byte.
+    root={}
+    for word in words:
+        node=root
+        for value in word:
+            node=node.setdefault(value,{})
+        node[None]=True
+    def expression(node):
+        terms=([b""] if None in node else [])
+        for value in sorted(k for k in node if k is not None):
+            terms.append(re.escape(bytes([value]))+expression(node[value]))
+        return terms[0] if len(terms)==1 else b"(?:"+b"|".join(terms)+b")"
+    return re.compile(expression(root))
+
 def capture_whitespace_zero_references(repo,item,head,when):
     key="whitespace_zero_reference_capture"
     if key not in item:
@@ -1149,11 +1168,11 @@ def capture_whitespace_zero_references(repo,item,head,when):
                     PurePosixPath(name).name,c["git_blob_sha"],c["sha256"]))
     if len(set(words))!=len(words):
         raise ValueError("candidate literals overlap by exact word")
-    pattern=re.compile(b"|".join(map(re.escape,words)))
+    pattern=exact_literal_trie_pattern(words)
     retain=max(map(len,words))-1
     global nav_scan_cache
     prior=nav_scan_cache
-    nav_scan_cache={}
+    nav_scan_cache=nav_whitespace_cache.setdefault(sha(b"\0".join(words)),{})
     try:
         scan_nav_archive(repo,head,tracked,words,pattern,retain)
         cache=nav_scan_cache
@@ -1217,6 +1236,71 @@ def capture_whitespace_zero_references(repo,item,head,when):
     return {WHITESPACE_ZERO_BINDING:packed}
 
 
+def guard_three_zero_reference_formats(repo,item,head,when):
+    key="three_zero_reference_guard"
+    if key not in item:
+        return {}
+    spec=item[key]
+    if file_at(repo,head,spec["receipt_path"]) is not None:
+        raise ValueError("new token guard receipt already exists")
+    baseline=json.loads(source(spec["baseline"]))
+    if (baseline.get("schema")!="complete-current-zero-nonmarkdown-reference-whitespace-v1"
+            or not baseline.get("complete_current_tree_scan")
+            or baseline["head"]!="2ef817c32b126b9f694882a6e30813edad490035"
+            or spec["baseline"]["git_blob_sha"]!="c39add01ff6f27a7483c95a988e99cbd7aae3bfa"
+            or spec["baseline"]["sha256"]!="4e0e1ec04e3520186ca530f9f440ac95a2bb0924d5bca11a3ae6b7556d0bc2b9"
+            or baseline["eligible_count"]!=3 or baseline["eligible_whitespace_bytes"]!=87610):
+        raise ValueError("exact complete zero-reference scope differs")
+    targets={c["path"]:c for c in baseline["eligible"]}
+    if len(item["_format_rows"])!=3 or {r[0] for r in item["_format_rows"]}!=set(targets):
+        raise ValueError("only the three complete eligible JSON records are token-formatted")
+    for path,oid,digest,size,newsize,evidence in item["_format_rows"]:
+        c=targets[path]
+        if ([oid,digest,size,newsize]!=[c["git_blob_sha"],c["sha256"],c["bytes"],c["formatted_bytes"]]
+                or evidence["new_sha256"]!=c["formatted_sha256"] or evidence["new_git_blob"]!=c["formatted_git_blob"]
+                or c["non_markdown_reference_files"]!=0):
+            raise ValueError("complete before/after token identities differ")
+    four_history_commit(repo,baseline["head"])
+    old,oldlinks=nav_tree(repo,baseline["head"])
+    current,links=nav_tree(repo,head)
+    if oldlinks or links or len(old)!=baseline["tracked_blob_paths"]:
+        raise ValueError("complete baseline tree identity/scope differs")
+    known=baseline["sole_known_nonconsumer"]
+    if current.get(known["path"])!=("100644",known["git_blob_sha"]):
+        raise ValueError("known read-only inventory changed")
+    words=[]
+    for c in baseline["eligible"]:
+        words.extend(w.encode("ascii") for w in (c["path"],c["path"][len(TOPIC):],PurePosixPath(c["path"]).name,c["git_blob_sha"],c["sha256"]))
+    pattern=exact_literal_trie_pattern(words)
+    retain=max(map(len,words))-1
+    scanned={}
+    changed=[]
+    for path,(mode,oid) in current.items():
+        if path.lower().endswith((".md",".markdown")) or path==known["path"]:
+            continue
+        if old.get(path)==(mode,oid):
+            continue
+        if oid not in scanned:
+            scanned[oid]=direct_nav_blob(repo,oid,words,pattern,retain)
+        changed.append([path,mode,oid,scanned[oid][0]])
+        if scanned[oid][2]:
+            raise ValueError("new current non-Markdown consumer of exact old bytes: "+path)
+    for path,c in targets.items():
+        if current.get(path)!=("100644",c["git_blob_sha"]):
+            raise ValueError("eligible original changed")
+    result=dict(schema="three-zero-reference-token-format-actual-current-guard-v1",
+        actual_pull_head=head,actual_pull_utc=when,baseline=spec["baseline"],
+        complete_current_non_markdown_literal_reference_count=0,
+        unchanged_path_and_blob_results_inherited=True,
+        changed_non_markdown_paths=len(changed),complete_new_blobs_scanned=len(scanned),
+        changed_rows_sha256=sha((json.dumps(changed,separators=(",",":"))+"\n").encode()),
+        original_token_paths=sorted(targets),gross_whitespace_bytes=87610,
+        scope="The complete original 77675-path scan plus exact same path/mode/Git identities and complete scans of every changed/new non-Markdown path establishes zero current references outside the one exact known read-only inventory. All JSON tokens remain at their current paths, including strings, escapes, key order and numeric spelling. This is no scientific success, deletion, reproducibility claim, or live-state retirement.")
+    data=(json.dumps(result,separators=(",",":"))+"\n").encode()
+    if len(data)>=6000:
+        raise ValueError("zero-reference formatting receipt unexpectedly oversized")
+    return {spec["receipt_path"]:data}
+
 def install(repo,item,head,when):
     changes,formatted_names=install_formats(repo,item,head,when)
     changes.update(completed_publication_log(repo,item,head,when))
@@ -1228,6 +1312,7 @@ def install(repo,item,head,when):
     changes.update(capture_ten_capacity_references(repo,item,head,when))
     changes.update(capture_whitespace_zero_references(repo,item,head,when))
     changes.update(guard_capacity_navigation_format(repo,item,head,when))
+    changes.update(guard_three_zero_reference_formats(repo,item,head,when))
     for f in item.get("files",[]):
         name=path_ok(f["path"])
         if name in changes:
@@ -1342,6 +1427,8 @@ def main():
             paths.add(path_ok(item["whitespace_zero_reference_capture"]["binding_path"]))
         if "six_open_two_json_guard" in item:
             paths.add(path_ok(item["six_open_two_json_guard"]["receipt_path"]))
+        if "three_zero_reference_guard" in item:
+            paths.add(path_ok(item["three_zero_reference_guard"]["receipt_path"]))
     with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
         repo=Path(tmp)/"main"
         call(tmp,"clone","--filter=blob:none","--single-branch","--branch","main","--depth=16",

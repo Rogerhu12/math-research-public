@@ -1,9 +1,9 @@
-name: Visible larger independent publication observation
+name: Visible larger independent current inventory observation
 on:
   push:
     branches: [visible-larger-root-observation]
     paths:
-      - '.github/publication/visible-larger/observe-publication54.py'
+      - '.github/publication/visible-larger/**'
       - '.github/workflows/visible-larger-root-observation.yml'
 permissions:
   contents: write
@@ -11,7 +11,7 @@ permissions:
 jobs:
   observe:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 180
     outputs:
       git_blob_sha: ${{ steps.observe.outputs.git_blob_sha }}
       bytes: ${{ steps.observe.outputs.bytes }}
@@ -25,17 +25,18 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /.github/publication/visible-larger/observe-publication54.py
-      - name: Inspect actual original log and perform current read-only CLI pull
+            /.github/publication/visible-larger/
+      - name: Read whole original terminal log and remaining JSON references
         id: observe
         env:
-          ROOT_OBSERVATION_METADATA_TOKEN: ${{ github.token }}
-          ROOT_OBSERVATION_TOKEN: ${{ secrets.MR_TOKEN || github.token }}
+          ROOT_PUBLICATION_METADATA_TOKEN: ${{ github.token }}
+          ROOT_PUBLICATION_TOKEN: ${{ secrets.MR_TOKEN || github.token }}
+          ROOT_PUBLICATION_AUTH_KIND: ${{ secrets.MR_TOKEN != '' && 'repository' || 'builtin' }}
           PYTHONUNBUFFERED: '1'
-        run: python3 .github/publication/visible-larger/observe-publication54.py
+        run: python3 .github/publication/visible-larger/observe-remaining-jsons.py
   receipt:
     needs: observe
     name: "Report ${{ needs.observe.outputs.git_blob_sha }} bytes ${{ needs.observe.outputs.bytes }} sha256 ${{ needs.observe.outputs.sha256 }}"
     runs-on: ubuntu-latest
     steps:
-      - run: echo 'Independent observation stored as a whole public Git blob.'
+      - run: echo 'Whole read-only current reference census is available.'
