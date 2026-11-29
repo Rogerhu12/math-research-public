@@ -1,0 +1,148 @@
+{
+  "original_geometry_path": "topics/visible-flex-new-mechanism/computations/r932-first-public676-complete-exact-geometry-and-inertia-certificate-20261129.json",
+  "original_geometry_sha256": "8953297fc1bdfeb15004d2afd7158578342ee362c07a27816a3f3aa087e5433e",
+  "seconds": 7200,
+  "seeds": [
+    71,
+    2039
+  ],
+  "direction_tolerance": 0.000003,
+  "quadratic_tolerance": 1e-8,
+  "fd_steps": [
+    0.0001,
+    0.00001,
+    0.000001
+  ],
+  "backtrack": [
+    1,
+    0.5,
+    0.25,
+    0.125,
+    0.0625,
+    0.03125,
+    0.015625
+  ],
+  "proof": {
+    "sectors": 12,
+    "quota": 2200,
+    "depth": 22
+  },
+  "levels": [
+    {
+      "modes": [
+        1,
+        1
+      ],
+      "scales": [
+        1
+      ],
+      "local_modes": 1,
+      "work": [
+        1,
+        9
+      ],
+      "ind": [
+        2,
+        13
+      ],
+      "phases": 3,
+      "steps": 4,
+      "trust": 0.18,
+      "tolerance": "1/25"
+    },
+    {
+      "modes": [
+        2,
+        2
+      ],
+      "scales": [
+        1,
+        2
+      ],
+      "local_modes": 1,
+      "work": [
+        2,
+        13
+      ],
+      "ind": [
+        3,
+        17
+      ],
+      "phases": 5,
+      "steps": 5,
+      "trust": 0.16,
+      "tolerance": "1/1000"
+    },
+    {
+      "modes": [
+        3,
+        3
+      ],
+      "scales": [
+        1,
+        2
+      ],
+      "local_modes": 2,
+      "work": [
+        3,
+        17
+      ],
+      "ind": [
+        4,
+        23
+      ],
+      "phases": 7,
+      "steps": 6,
+      "trust": 0.13,
+      "tolerance": "1/1000000"
+    },
+    {
+      "modes": [
+        4,
+        4
+      ],
+      "scales": [
+        1,
+        2,
+        4
+      ],
+      "local_modes": 2,
+      "work": [
+        4,
+        21
+      ],
+      "ind": [
+        5,
+        27
+      ],
+      "phases": 9,
+      "steps": 7,
+      "trust": 0.11,
+      "tolerance": "1/1000000000"
+    },
+    {
+      "modes": [
+        5,
+        5
+      ],
+      "scales": [
+        1,
+        2,
+        4
+      ],
+      "local_modes": 3,
+      "work": [
+        5,
+        25
+      ],
+      "ind": [
+        6,
+        31
+      ],
+      "phases": 11,
+      "steps": 8,
+      "trust": 0.09,
+      "tolerance": "1/500000000000"
+    }
+  ]
+}

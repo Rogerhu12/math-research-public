@@ -411,3 +411,5 @@
 - **R911（已证明）**：[平面硬弧上的正曲率边界预算](results/R911-a-positive-curvature-boundary-budget-on-a-planar-arc.md)。仅连续二基本形式即得正曲率邻领必须K=o(s)；显式quintic条件族的正线性首项不相容。未证明统一有限误差正下界，不把未刊源的参数范围冒作已验证事实。
 
 - **R934接缝补充（已证明）**：[实际折盘硬弧与原8角目标的正线性曲率不相容](results/R934-flat-hard-arc-excludes-the-original-averaged-terminal-metric.md)。直接用已刊R911；仅排原指定固定g的精确C²实现，不给统一有限应变下界，转R937真开领新材料。
+
+- **R937（已证明）**：[一个固定环带度量的两段真实正宽硬领](results/R937-two-realized-open-hard-collars-of-a-fixed-annular-metric.md)。真非圆柱与整折盘开领逐点实现同一新g，S7连接消除原正线性K接缝，初实体相对原R932位移≤1/65536。中段实际三维修形及全壳reach仍待；首五层真实求解随参数推送启动。
