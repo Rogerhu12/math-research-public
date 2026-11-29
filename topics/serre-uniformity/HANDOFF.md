@@ -6,9 +6,9 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：ec9fbdab1bd3e28535d449cb9357b79d5f11d2bf**（2026-11-29T14:51:43Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：ec0915db8a59689492225c0256845e69e8e6fd73**（2026-11-29T15:07:35Z；终端 unavailable，按根规8以远端compare核两README差异为空；最后已核真实pull为ec9fbdab1bd3e28535d449cb9357b79d5f11d2bf，14:51:43Z）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
-CLI已恢复至serre-live-20261129c（浅层partial clone，cone/sparse-index只检出本课题results及根层文件，notes按需git show）；旧历史按需fetch，不完整克隆。R1387两次非FF后的rebase均遇共享卷满，临时Git卷随断连回收，七文件/恢复patch已在工作卷保全并重取最新main复核。此前根规8 API记录沿log。root管main，代理只交candidate/blob。本地/V8仅文本/git/metadata，数学程序只公开Actions；新代理gpt-6.2-astra/ultra，每结论即推、非FF立即rebase再推、禁止force。
+CLI检出为serre-live-20261129c，15:04再次 unavailable；R1389本地4a0b1f9a未见远端，现按根规8用小文本API保全，恢复后立即真实pull并核整课题差异（浅层partial clone，cone/sparse-index只检出本课题results及根层文件，notes按需git show）；旧历史按需fetch，不完整克隆。R1387两次非FF后的rebase均遇共享卷满，临时Git卷随断连回收，七文件/恢复patch已在工作卷保全并重取最新main复核。此前根规8 API记录沿log。root管main，代理只交candidate/blob。本地/V8仅文本/git/metadata，数学程序只公开Actions；新代理gpt-6.2-astra/ultra，每结论即推、非FF立即rebase再推、禁止force。
 
 H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-ML-logarithmic-boundary.md)、[最新open前态](open-archive-2026-11-29-before-ML-logarithmic-boundary.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
@@ -34,6 +34,8 @@ R1386原Z_i不p整除时，首失败m、n=p−1−m；同F=Q(J_b[p])H(√[p]u_i)
 
 [R1388](results/R1388-original-quartic-Hilbert-double-Frey-and-independent-large-images.md)：四固定M_d的每个奇指标B_r=Z^p>1，在L=Q(√3,√d)得两真Frey y²=x³+2κs x²+κT x，T=W/(3±2√3)、1+T=κs²，κ固定。普通类数为奇，故κ及降后水平只支撑2/3；所有p位已付半稳定和p整除最小∆。大p仅剩固定有限有理迹Hilbert目标；两个3位各列普通/SS互换，排全CM并使两实际项目表示不同。Dimitrov及Goursat给联合SL₂(Fp)²，加入旧CM像仍在核中；同一分母位须付两独立迹门，L素理想比例b(u)²。r=p与r≠p、所有Wieferich均含；密度不排分母，r1真目标仍存。
 
+[R1389](results/R1389-original-Hilbert-target-elliptic-realization-and-oriented-two-torsion.md)：R1388每列在SS的3位有v∆_min≡3(mod6)，惯性含四阶元，而残域F3的一维角色惯性二部至多2，故真模p局部绝对不可约。Varma半单相容给supercuspidal，Blasius QC2无条件实现固定非CM E_f/L，S外好且继承两3位的相反型。全部奇好位的真模4点数恢复两独立特征{χκ,χ_(κT₁)}，换实际二邻可定向；T_f/T₁、(1+T_f)/κ皆平方、T_f为S单位。指定J=L√κ上的V+V̄=1、V V̄=−T_f/4给有效有限目标。r1模型实际幸存，未排大r同余。
+
 ## O1：原两jet及真实p进位
 
 R1194–1376原两jet、全部Cartier角色、Dixon/Padé/primitive、三挠/四次盖、Newton/Jacobi/Beta、Dar-boux两臂见open、原文及[本次前态](handoff-archive-2026-11-29-before-ML-logarithmic-boundary.md)。保全部pth项/末项、源非齐次项、相对尺度、原uᵀAu和未付d≥2。R1370/71的K₄0恰AT∈imL_t；R1372的g含−2b_Nz^N/9、W含N+1末项；R1376保[2]两−p−1槽。相邻矩、端值unit及内部非退化均不付指定K₄，旧WZ/有限窗不重跑。
@@ -44,7 +46,7 @@ R1382原Ψ全非对角盖D:y²=16Norm_[2]Ψ属m，两个∞在Fp√δ，ω_P₂=
 
 R1385原Ψ群A_p、∞惯性C_p⋊C_m/下跳m+1，全部p条E[3]仅diag；原π^*T/f^*T独立。真实h=η⁻¹六盖完整群μ₆^(p−1)⋊A_p，split由精确Kummer度与∏h_i=1模型给出。全部0/∞惯性及原两Cartier行沿原文/前态，群不可约不代非零。
 
-当前：R1387及ML/Gauss note已推；R1388登记。R1389三进超尖点/实际椭圆/有向二挠全稿root核过待单独推；R1390相对二同源中心候选待核。O1仍攻原e/K₄，global继续真实SS/∞项与I/pI共同根；主目标OPEN。
+当前：R1387、ML/Gauss note、R1388已推，R1389登记；R1390实际惰性位整平方迫二同源中心已核待单独登记；R1391定号二同源、R1392原平移张量候选续攻。O1仍攻原e/K₄，global继续实际∞/SS余项与I/pI共同根；主目标OPEN。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 

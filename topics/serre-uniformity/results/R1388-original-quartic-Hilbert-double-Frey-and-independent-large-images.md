@@ -7,43 +7,43 @@
 ## 1　固定全实二同源和两个有向参数
 
 在 $E_0:Y^2=X^3+1$ 上，原点 $P=(A,k D_1)$ 为 $G_d$ 的同一二次扭像（必要时整体取负），其中
-$
+$$
  k=3,9,21,231,\quad A=k^2-1,\quad D_1=\sqrt{A^2-A+1}\in k^+=\mathbf Q(\sqrt{3d}).
-$
+$$
 用选定实嵌入的正根。固定 $c_\pm=3\pm2\sqrt3$，$c_+c_-=-3$，$W_1=2A-1+2D_1$。在
-$
+$$
  E':Y'^2=W(W+c_+)(W+c_-)=W^3+6W^2-3W
-$
+$$
 取实际整点 $R=(W_1,2W_1 k)\in E'(k^+)$。因为 $W_1-3/W_1=4A-2,\ W_1+3/W_1=4D_1$，以 $(0,0)$ 为核的有理二同源为
-$
+$$
  \phi(W,Y')=\big((W-3/W+2)/4,\;Y'(1+3/W^2)/8\big),\qquad \phi R=P.
-$
+$$
 确实标准核商横坐标 $W+6-3/W=4(X+1)$，纵坐标 $Y'(1+3/W^2)=8Y$ 满足所示目标式。$R$ 非挠。非平凡 $\sigma\in\mathrm{Gal}(k^+/\mathbf Q)$ 有 $\sigma R=-R+(0,0)$：横坐标为 $-3/W_1$，而 $\phi(\sigma R)=-P$ 决定正负号。对奇 $r$ 置
-$
+$$
  [r]R=(W,Y'),\quad X=X([r]P)=x([r]G_d)/(3d),\quad t=Y'/(2W).
-$
+$$
 故 $\sigma W=-3/W$，且 $X=(W-3/W+2)/4,\ t^2=X+1$。以上点及 $t,W,W+c_\pm$ 非零，否则某个原非挠点的非零倍为二挠。每个 $T_\pm=W/c_\pm$ 在 $L$。整除类 $W+c_\pm$ 受固定标记控制：$\mathrm{div}(W+c_\pm)=2([(-c_\pm,0)]-[O])$，与有理二挠的 Kummer 配对给 $E'(L)\to L^\times/L^{\times2}$ 的同态，在避开零极的点上正是该函数。因此奇 $r$ 给
-$
+$$
  T_\pm+1=\kappa_\pm s_\pm^2,\qquad
  \kappa_\pm=(W_1+c_\pm)/c_\pm,\quad s_\pm\in L^\times .                \tag{DF.1}
-$
+$$
 这也可由全二挠的标准二下降逐坐标得到。所有标号来自同一个 $[r]R$。改变 $\sqrt3$ 交换两列。
 
 ## 2　奇类数及可仅保留二三的整模型
 
 $L/L_0$，$L_0=\mathbf Q(\sqrt3)$，仅在一个有限素位分歧。在 $d$ 处，$d\equiv7\bmod12$ 使 $(3/d)=-1$，$d$ 在 $L_0$ 惰性，添 $\sqrt d$ 在该唯一奇位分歧。$d/3\equiv1\bmod8$ 是 $\mathbf Q_2$ 平方，$d\equiv1\bmod3$ 是 $\mathbf Q_3$ 平方；其余有限位无分歧。两个无穷位都保持实。$h(L_0)=1$ 由 Minkowski 的 $\sqrt{12}/2<2$。Chevalley 循环二次扩张的**普通**歧义类数式为
-$
+$$
  |\mathrm{Cl}(L)^{\mathrm{Gal}(L/L_0)}|
  =h(L_0)\,2^{t-1}/[\mathcal O_{L_0}^{\times}:\mathcal O_{L_0}^{\times}\cap N(L^\times)] .
-$
+$$
 这里有限及实变复的无穷位合计 $t=1$。故右边是一个正整数且至多一，单位范数指数也就为一，不另设全正单位假定。非零有限 $2$ 群在二次作用下必有非零固定元（在阶二部分用 $(s-1)^2=0$）。所以 $h(L)$ 为奇数。可参 [Lemmermeyer (2013), *The ambiguous class number formula revisited*, Theorem 1](https://arxiv.org/pdf/1309.1071#page=1)。
 
 取 $S=\{\mathfrak q\mid6\}$。$\kappa_\pm$ 在 $S$ 外赋值全偶：$W_1$ 是范数 $-3$ 的代数整数，两个因子 $W_1+c_\pm$ 差为 $4\sqrt3$，且乘积为 $4W_1 k^2$。$S$-理想类群也无二挠，故 (DF.1) 可把两个**固定** $\kappa_\pm$ 各除以一个固定平方，使它们是 $S$-单位，相应替换 $s_\pm$。以下任一列省去下标。取
-$
+$$
  E_T:\quad y^2=x^3+2\kappa s\,x^2+\kappa T x,\qquad
  c_4=16\kappa(T+4),\quad\Delta=64\kappa^3 T^2,\quad
  j=64(T+4)^3/T^2 .                                                       \tag{DF.2}
-$
+$$
 $\pm s$ 只差二次扭。对 $\mathfrak q\notin S$，$v=v_\mathfrak q$ 为整数规范赋值。$v(W)\ne0$ 时 $v(4X-2)=-|v(W)|$，故正好 $|v(W)|=2v(B_r)$ 于 $\mathfrak q\nmid 3d$ 的分母。$d$ 处原 $X$ 总为整：在 $E_0$ 于 $d$ 的好模型 $\bar P$ 非零二挠，故奇 $r$ 仍约化为该点；亦可在原固定光滑整 $E'$ 模型使用 $\bar W_1\ne0$ 且 $\bar P$ 为二挠。于是 $v(W)=0$ 于 $d$。在 $v(W)=0$ 时 $\Delta$ 是单位，$s$ 整，模型好。其余各处 $v(T)=v(W)$ 总为 $2p$ 倍。
 
 选择一个真正的全局二次扭因子 $D$，使 $v(D)\equiv -v(W)/2\bmod2$ 于 $v(W)<0$，在其余 $S$ 外位 $v(D)$ 为偶。这样的元素存在：将指定奇位之积作理想，因为 $\mathrm{Cl}(L)/2=0$，乘一个分式理想平方得到主理想。两列用同一个 $D$。
@@ -65,10 +65,10 @@ Nowroozi–Siksek, *Perfect powers in elliptic divisibility sequences*, BLMS **5
 ## 4　两个三进位交换普通与超奇异
 
 $3$ 在 $L$ 有两个素位，各完成化为 $\mathbf Q_3(\sqrt3)$。对固定 $r$ 比较它们时可以取固定 $\sqrt3$ 而反转 $\sqrt d$ 的自同构，它反转 $k^+$。在 R1361 的三进好模型 $X+1=\sqrt3\,x',\ Y=3^{3/4}y'$，原 $P$ 约化为 $x'=0$ 的非零二挠；奇数 $r$ 保持它，故 $v_3(X+1)>1/2$，这里 $v_3(3)=1$。由 $X\in\mathbf Q$，且 $t\in\mathbf Q$（$\sigma R_r=-R_r+(0,0)$ 或原有理二挠下降给 $X+1$ 有理平方），遂 $v_3(t)\ge1$。前一处有理性也可直接核：在 $E'$，$R_r+(0,0)=(-3/W,3Y'/W^2)$，故 $Y'/(2W)$ 在取负再平移后不变。于是
-$
+$$
  X=-1+t^2,\quad D=(W+3/W)/4,\quad
  D^2=3-3t^2+t^4,\quad D/\sqrt3\equiv \pm1 \pmod{\mathfrak m_v}.
-$
+$$
 $\sigma D=-D$。因 $W=-3+2t^2+2D$，而 $c_\pm=3\pm2\sqrt3$，在任一个 $v\mid3$ 两列中恰一列 $T\equiv1$、另一列 $T\equiv-1$；在另一个 $v$ 交换。由 (DF.2)，前一列 $j$ 是三进单位，后一列 $j$ 有正赋值。两种均潜在好。在特征三，唯一超奇异 $j$ 是零（在特征三短平方完备模型 $y^2=x^3+a_2x^2+a_4x+a_6$，Hasse 不变量是 $a_2$、$c_4\equiv a_2^2$）。故本篇两个真正原像分别潜在普通和潜在超奇异，并在另一位互换。旧 $-1728X^3$ 在两处均正深；旧固定 $A_d$ 的 $j=-1728 A^3$ 亦如此。
 
 这个区别在大 $p$ 的**实际剩余表示**上仍然可见。识别两个上述完成化为固定局部域 $L_3$。每条潜在好的椭圆曲线添全五挠后有好约化：潜在好使五进 Tate 模的惯性像有限，固定五挠后的像在无挠的 $1+5M_2(\mathbf Z_5)$，Néron–Ogg–Shafarevich 判据遂适用。度数至多 $|\mathrm{GL}_2(\mathbf F_5)|=480$。局部数域的有界次数扩张只有有限个，令 $N/L_3$ 为其固定 Galois 复合域，可再含全部二次扩张。全部 $r,p$ 和两个位可共用这个域。记 $Q_N=|\kappa_N|$。对 $G_N$ 同一个算术 Frobenius，迹是真正整数 $a$，$|a|\le2\sqrt{Q_N}$。普通时 $3\nmid a$，超奇异时 $3\mid a$，这由椭圆好纤维的两个 Newton 斜率给出，并在剩余次数再扩后保持。因此异型两曲线有 $a_1^2\ne a_2^2$，对充分大 $p$ 模 $p$ 仍不等（例如 $p>4Q_N$ 即够）。二者行列式相同，故连项目表示也不同：项目共轭保 $\operatorname{tr}^2/\det$。这一比较在真实 $G_N$ 上对全 $G_L$-表示同构取限制，并未在水平的坏素位直接使用非分歧 Hecke 多项式。选择相应三进位亦同时区别每一新表示与旧 $A_d[p]$。
@@ -84,24 +84,24 @@ $\sigma D=-D$。因 $W=-3+2t^2+2D$，而 $c_\pm=3\pm2\sqrt3$，在任一个 $v\m
 Dimitrov (2005), *Galois representations modulo p and cohomology of Hilbert modular varieties*, Proposition 3.8，对非 theta 的 Hilbert 新形式给除有限剩余素数外含 $\mathrm{SL}_2(\mathbf F_{p^a})$ 的像，因而本篇在 $\mathbf F_p$ 上的两实际模表示像都含 $\mathrm{SL}_2(\mathbf F_p)$。每个目标固定，故阈值可对有限集取最大；行列式为圆分特征，固定 $L$ 对大 $p$ 与 $\mathbf Q(\zeta_p)$ 无交，两投影都是 $\mathrm{GL}_2(\mathbf F_p)$。[Dimitrov Proposition 3.8](https://arxiv.org/pdf/math/0411152#page=25)
 
 设新两列的联合像为 $\Gamma$，其交换子群 $D'$ 在两坐标都满射到 $\mathrm{SL}_2(\mathbf F_p)$。若 $D'$ 在两个项目特殊线性群的像为真子群，Goursat 与 $\mathrm{PSL}_2(\mathbf F_p)$ 的单性使其为某自同构的图。素域上的该自同构来自 $\mathrm{PGL}_2(\mathbf F_p)$ 共轭；$\Gamma$ 规范化该图，而 $\mathrm{PSL}_2$ 在 $\mathrm{PGL}_2$ 的中心化子为一，所以两份完整项目表示必共轭，与 §4 的具体 Frobenius 矛盾。故项目交换子像为完整乘积。再在两个 $\mathrm{SL}_2$ 上用 Goursat：$p\ge5$ 时每个非平凡商为自身或 $\mathrm{PSL}_2$，任何真图商都会在项目层给图商。故
-$
+$$
                 [\Gamma,\Gamma]=\mathrm{SL}_2(\mathbf F_p)^2 .
-$
+$$
 该乘积完美。加入旧 $A_d[p]$ 后，该旧像在 Cartan 正规化子中而可解，故取足够深的交换子列，将旧坐标杀掉时新投影仍是上述完整乘积。这给固定的旧像每个元素之上两列所有同一行列式的矩阵对，而非只给两个单坐标分别满射。
 
 ## 6　真分母的同一素位条件
 
 对每个 $\mathfrak q\nmid6p$ 位于 $B_r$ 的有理素因子之上，两条新曲线都在该**同一位**乘性，故同时要求
-$
+$$
  a_{\mathfrak q}(f_\pm)\equiv\pm(1+N\mathfrak q)\pmod p ,
-$
+$$
 两列符号允许不同。固定 $d,p,f_+,f_-$ 及某个旧允许的 Frobenius 共轭类，其行列式 $u\in\mathbf F_p^\times$ 固定。把这个类的全部提升作均匀计数，两条件共同允许的比例为 $b(u)^2$，其中
-$
+$$
  b(u)=
  \begin{cases}
-  2/(p-1),&u\ne\pm1,\$2pt]
-  1/(p-1),&u=-1,\$2pt]
+  2/(p-1),&u\ne\pm1,\\[2pt]
+  1/(p-1),&u=-1,\\[2pt]
   2p/(p^2-1),&u=1 .
  \end{cases}
-$
+$$
 确实当 $u\ne1$ 时每个可取迹给一对互异的 $\pm1,\pm u$ 本征值，一类大小 $p(p+1)$，$u=-1$ 时两个迹重合；当 $u=1$ 时每个迹 $\pm2$ 有 $p^2$ 个矩阵（含中心元）。固定行列式纤维大小 $p(p^2-1)$。§5 的核乘积使二坐标独立计数。切博塔廖夫给固定域、固定共轭类下 $L$ 的非分歧素理想的这个条件比例；没有把剩余次数二的有理素数机械计成该密度。原分母集合不是任意切博塔廖夫样本，故不由比例推出空集。全文纸面，未运行数学程序。

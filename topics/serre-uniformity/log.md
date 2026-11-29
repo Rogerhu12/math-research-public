@@ -373,3 +373,11 @@
 - 两个三进位的相反普通/SS型，在同一有界好域N的真正整Frob迹上区别实际项目表示并排所有CM；Goursat付完整SL₂²及旧可解像核，未由两个满投影直接称独立。同一L素位的三个b(u)计数完整，未把它换成剩余次数二的有理素数密度；r1真目标保留，继续实际目标，不宣完幂排尽。
 - 原ML/Gauss note已CLI推8c6a554e736d4a81341c610832863504f56a24d6，父/已读73c6e0a8e781450891741b213933dfdb51ab638c，14:48:18Z真实pull、两README空diff，腾出旧缓存后首次push成。当前all4 clean；全文纸面，无数学程序。为减少共享卷占用，按Git原文将后续promisor fetch设tree:0，现有对象不删、所需树/文件按需取；仍是真实pull。
 - 本push规则：本地真实pull至 ec9fbdab1bd3e28535d449cb9357b79d5f11d2bf（2026-11-29T14:51:43Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1389 真实固定椭圆及有向二挠
+
+- root全文独核fc2bf59f4795b6841bd8d31f5fd6aa9d080b94b8：原T/T₁平方、3位vκ奇及最小∆mod6给实际有限惯性4元；局部一维角色经U_v/主单位=F3×不能有4阶值，模p及特征零都绝对不可约。未以仅特征零惯性代原剩余表示，也未混WD的N和其半单化。
+- root亲读Varma2024 Th1及Cor9.3的全实/正则代数/所有v∤p范围，以及Blasius2004 QC2和§2.1 Th3；supercuspidal给非CM目标的真椭圆实现。另一3位以固定潜在乘性∆排除后，沿R1388同N的有界整数迹继承普通/SS型。该步不套一般Eichler–Shimura猜想。
+- 两特征的完整模4点数在原好位和乘性位皆准确；对每个不合的固定目标只选一个固定位，再取有限最大阈值，未反转随p的无限量词。非空指数4陪集恢复无序特征对，真二邻定向后给指定二次域单位方程。root亲读Koutsianas2015 §1 pp1–2，修正候选不合所链版本的“§6–7”；原r1目标保留。全文纸面，无数学程序。
+- R1388已CLI推92f3a0fea781010c8178373d88ba47265ccd8c95，14:51:43Z真实pull、两README空diff。R1389本地4a0b1f9a在终端再次 unavailable 后未见远端；15:04远端核本篇路径无提交、all4逐字同R1388已推版。按根规8改用小文本API，恢复后立即真实pull；未声称API为git pull。本篇同时修R1388独立公式界定符及cases换行的渲染转义，不改任何数学式。
+- 本push规则：远端main ec0915db8a59689492225c0256845e69e8e6fd73（2026-11-29T15:07:35Z）与已读版compare，两README无差异；首次ref更新返回UNKNOWN；立即重读main确认本篇未发布且新7提交未改本课题/两README，基于新树重建、force=false且expected_sha租约。最后已核真实pull为ec9fbdab1bd3e28535d449cb9357b79d5f11d2bf；主目标OPEN。
