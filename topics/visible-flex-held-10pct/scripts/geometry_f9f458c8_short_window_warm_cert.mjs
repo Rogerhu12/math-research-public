@@ -1,5 +1,5 @@
 // Directed IEEE-754 interval verification of the short-window inverse gauge.
-function certify(seed,n,lambdaLeft,lambdaRight) {
+function certify(seed,n,lambdaLeft,lambdaRight,halfwidth) {
   if((n & 1) || n<512) throw Error("even normal mesh required");
   const f64=new Float64Array(1), u64=new BigUint64Array(f64.buffer);
   const next=(x,dir)=>{
@@ -64,7 +64,7 @@ function certify(seed,n,lambdaLeft,lambdaRight) {
     if(i<=3*n/2) return neg(quarter[i-n]);
     return neg(quarter[2*n-i]);
   }
-  const one=C(1), zero=C(0), k=C(.5), oldLam=C(.256), S0=C(.675), S=C(.58), b=C(.3);
+  const one=C(1), zero=C(0), k=C(.5), oldLam=C(.256), S0=C(.675), S=C(halfwidth), b=C(.3);
   const m0=add(S0,scale(b,.5)),m=add(S,scale(b,.5));
   function window(u,s) {
     function point(x) {
@@ -114,7 +114,7 @@ function certify(seed,n,lambdaLeft,lambdaRight) {
     const K=add(div(sub(one,mul(oldLam,chiA)),r),mul(oldLam,add(mul(k,chiA),mul(oldBeta,wA))));
     common.push({du,K,w:wB,c:sub(one,wB)});
   }
-  const solve=(lam,needGauge)=>{
+  const solve=(lam,needGauge,needSlope=false)=>{
     let top=zero,bot=zero;
     const chunks=common.map(({du,K,w,c})=>{
       const d=sub(one,mul(lam,c));
@@ -123,8 +123,10 @@ function certify(seed,n,lambdaLeft,lambdaRight) {
       return {du,K,w,c,d};
     });
     const beta=div(top,bot);let min=Infinity,max=0,p=zero,qint=zero;
-    for(const {du,K,w,c,d} of chunks) {
+    for(const chunk of chunks) {
+      const {du,K,w,c,d}=chunk;
       const B=div(sub(K,mul(lam,add(mul(k,c),mul(beta,w)))),d);
+      if(needSlope) chunk.B=B;
       min=Math.min(min,B[0]);max=Math.max(max,B[1]);
       if(needGauge){
         const end=add(p,mul(du,B));
@@ -137,9 +139,32 @@ function certify(seed,n,lambdaLeft,lambdaRight) {
       }
     }
     if(!(min>0))throw Error("base curvature sign unresolved");
-    return {lambda:lam,beta,base_curvature:[min,max],q:needGauge?div(qint,scale(L,4)):null};
+    const result={lambda:lam,beta,base_curvature:[min,max],q:needGauge?div(qint,scale(L,4)):null};
+    if(needSlope) {
+      let integral=zero;
+      for(const {du,B,w,c,d} of chunks)
+        integral=add(integral,mul(du,div(mul(c,sub(B,k)),d)));
+      // The integral of B is constant, which determines the derivative of lambda*beta.
+      const compensationDerivative=div(integral,bot);
+      let angle=zero,angleDerivative=zero,gaugeDerivativeIntegral=zero;
+      for(const {du,B,w,c,d} of chunks) {
+        const curvatureDerivative=div(sub(mul(c,sub(B,k)),mul(w,compensationDerivative)),d);
+        const end=add(angle,mul(du,B));
+        const angleCell=[Math.max(0,angle[0]),Math.min(L[1],end[1])];
+        const sine=trig(scale(angleCell,3),true);
+        const sineCell=[Math.max(0,sine[0]),Math.min(1,sine[1])];
+        // The curvature derivative can change sign within a cell.
+        const derivativeCell=add(angleDerivative,mul([0,du[1]],curvatureDerivative));
+        gaugeDerivativeIntegral=add(gaugeDerivativeIntegral,mul(du,mul(sineCell,derivativeCell)));
+        angle=end;
+        angleDerivative=add(angleDerivative,mul(du,curvatureDerivative));
+      }
+      result.gauge_derivative=div(scale(gaugeDerivativeIntegral,-3),scale(L,4));
+      if(!(result.gauge_derivative[1]<0))throw Error("gauge monotonicity unresolved");
+    }
+    return result;
   };
-  const whole=solve([lambdaLeft,lambdaRight],false);
+  const whole=solve([lambdaLeft,lambdaRight],false,halfwidth===.36);
   const leftGauge=solve(C(lambdaLeft),true),rightGauge=solve(C(lambdaRight),true);
   if(!(leftGauge.q[0]>gauge[1] && rightGauge.q[1]<gauge[0]))throw Error("gauge signs unresolved");
   return {normal_intervals:n,old_beta:oldBeta,whole,left:leftGauge,right:rightGauge,
@@ -154,5 +179,15 @@ const raw = fs.readFileSync(path);
 if(createHash("sha256").update(raw).digest("hex") !== "bca71379843ea1bd2a93c6554078b4d962e2b49775ea0d19d2e1010b73cd1bd7")
   throw Error("The complete accepted M48 input seed differs");
 const seed = JSON.parse(raw.toString("utf8"));
-const brackets = [[2048,.256,.35],[8192,.277,.2805],[32768,.2783,.2791]];
-console.log(JSON.stringify(brackets.map(([n,a,b]) => certify(seed,n,a,b)),null,2));
+const presets = new Map([
+  [.58, [[2048,.256,.35],[8192,.277,.2805],[32768,.2783,.2791]]],
+  [.36, [[2048,.35,.40],[8192,.372,.379],[32768,.3746,.3763]]],
+]);
+const args = process.argv.slice(2);
+if(args.length && (args.length !== 2 || args[0] !== "--halfwidth"))
+  throw Error("Usage: node geometry_f9f458c8_short_window_warm_cert.mjs [--halfwidth .58|.36]");
+const halfwidth = args.length ? Number(args[1]) : .58;
+const brackets = presets.get(halfwidth);
+if(!brackets) throw Error("No registered root brackets for this halfwidth");
+const rows = brackets.map(([n,a,b]) => certify(seed,n,a,b,halfwidth));
+console.log(JSON.stringify(rows,null,2));
