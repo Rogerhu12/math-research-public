@@ -631,3 +631,10 @@ read-g001只做最小branches:[main]过滤并修正slow36为径向物理profile�
 [完整三阶源、物理输入与原执行](notes/2026-11-29-f9f458c8-native-mixed15-cubic-launch.md)已提交：首G=.0002/实际δ=.0729763116021516，m3/9两共振与m15/21/27全部三阶场、零模和真实材料弧长核/全奇支持和同时入原M24。原同网格二/三阶公平对照和原五点细分先真实准备，再仅一次完整73态/24自由/97BC Newton；G从本次真实core/profile反读，所有原RMS/BC/域/独立metric门保留。根已逐段读源并交叉审flow.theta仅依原chart，core更新与lift缓存来自原模型行为。正式job/全部指标后继按真回执补录，源码或独立598点预估不冒接受。
 
 前条native job141460549106于19:10:51.541Z实际pull93ba879f9b15a3beed7883deeb314e4c844503a5→正常push0bcab5b997607d76e253b8148278f14a4b135ed2，双README未变。更早H的完整原参数/读头保在此前提交，当前仅压缩索引，不丢结论。
+
+
+## 2026-11-29 19:21 UTC — 新物理混合五组三阶场与真实全格准备对上
+
+[五组三阶原场/独立原Hermite五点/实际native对照](notes/2026-11-29-f9f458c8-math-mixed15-full-cubic.md)已全部保存源码与小数据。原生prepare141461567686在G=.0002真420→598，全部597格RMS1.7717170992902544e−7，weighted97∞1.259878118632592e−14、physical24∞2.5197562372651838e−16；与独立598点值相差9.36e−14。真raw7b637e53ae9219075475fd8103a3a05b0640af7f558d860fa8eb12a2bf45ac51；全部物理p/scale/源/输入关联保[实际小回执](notes/2026-11-29-f9f458c8-numeric-mixed15-G0002-native-input.json)。根亲读日志。原完整Newton/audit141462119995已实际运行；prepare没有被记为accepted。该物理profile的持续全变量续接代码正在独审，首真场过原门后直接消费，不重算首场。
+
+本包之前native job141461438535于19:13:44.465实际pull b2593b8f94f8716c0456556b490601487a8d2bb0→push cb573a8ddf15638545cea1445b05e8bce65771eb，根/题规则未变。双仓下一真pull仍≤19:47 UTC。
