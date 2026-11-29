@@ -198,7 +198,9 @@ class Stage:
         gt,gc=self.target(x,False),self.target(x,True)
         obs=(design.observe(train,x,gt,self.cap),design.observe(common,x,gc,self.cap))
         item=self.record(0,x,gt,gc,obs,'input',{})
-        best=(obs[1]['gram'],x.copy(),item) if item['feasible'] else None
+        input_peak=max(o['gram'] for o in obs)
+        best=(input_peak,x.copy(),item) if item['feasible'] else None
+        deferred_anchor=None
         recovery_limit=int(os.environ.get('ASTRA_PHASE_I_MAX_STEPS','120'))
         if recovery_limit<1:raise ValueError('Phase-I restoration needs a positive accepted-step budget')
         recovery_steps=0
@@ -238,20 +240,34 @@ class Stage:
                     if feasible and (anchor is None or peak<anchor[0]):
                         anchor=(peak,factor,y,tr,co,trial)
             if candidates:emit('genuine_source_restoration_tests',space=self.space,trials=candidates)
-            if anchor is not None:
+            if anchor is not None and anchor[0]<=input_peak:
                 peak,factor,x,gt,gc,obs=anchor
                 item=self.record(1,x,gt,gc,obs,'true_source_anchor_restoration',
                                  dict(source_fraction=factor,unchanged_physical_ports=True))
-                nearest=(0.,x.copy(),item);best=(obs[1]['gram'],x.copy(),item)
+                nearest=(0.,x.copy(),item);best=(peak,x.copy(),item)
                 recovery_steps=1
+            elif anchor is not None:
+                deferred_anchor=anchor
+                emit('actual_source_anchor_deferred',input_peak=input_peak,anchor_peak=anchor[0],
+                     source_fraction=anchor[1],reason='first restore the near-metric field locally')
         mu=.002
         accepted=recovery_steps
         failures=[]
         it=recovery_steps
         descent_steps=0
+        fallback_reason=None
         while descent_steps<steps:
-            if best is None and recovery_steps>=recovery_limit:
-                failed_recovery('actual interior restoration budget exhausted')
+            if best is None and (recovery_steps>=recovery_limit or fallback_reason is not None):
+                if deferred_anchor is None:
+                    failed_recovery(fallback_reason or 'actual interior restoration budget exhausted')
+                it+=1;accepted+=1;recovery_steps+=1
+                peak,factor,x,gt,gc,obs=deferred_anchor
+                item=self.record(it,x,gt,gc,obs,'deferred_true_source_fallback',
+                                 dict(source_fraction=factor,reason=fallback_reason or 'local budget exhausted',
+                                      input_peak=input_peak,fallback_peak=peak))
+                nearest=(0.,x.copy(),item);best=(peak,x.copy(),item)
+                deferred_anchor=None;fallback_reason=None;mu=.002
+                continue
             it+=1
             if it==steps+1:
                 emit('same_target_recovery_continues',space=self.space,accepted=accepted,
@@ -332,8 +348,9 @@ class Stage:
                         recovery_steps+=1
                         new_gap=max(map(violation,obs))
                         if new_gap<nearest[0]:nearest=(new_gap,x.copy(),item)
-                    if feasible and (best is None or ac['gram']<best[0]):
-                        best=(ac['gram'],x.copy(),item)
+                    union_peak=max(at['gram'],ac['gram'])
+                    if feasible and (best is None or union_peak<best[0]):
+                        best=(union_peak,x.copy(),item)
                     accepted+=1
                     if not restored:
                         descent_steps+=1
@@ -346,6 +363,9 @@ class Stage:
             if not got:
                 failures=attempts
                 emit('stage_stalled',space=self.space,iteration=it,attempts=finite_diagnostic(attempts))
+                if best is None and deferred_anchor is not None:
+                    fallback_reason='local feasibility correction stalled'
+                    continue
                 break
         if best is None:
             failed_recovery('genuine restoration stalled')
