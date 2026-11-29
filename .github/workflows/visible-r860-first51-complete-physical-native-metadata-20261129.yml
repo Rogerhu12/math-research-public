@@ -1,0 +1,68 @@
+name: R860 all original finite shell tensors, physical costs and endpoint
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/visible-r860-first51-complete-physical-native-metadata-20261129.yml
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+concurrency:
+  group: visible-r860-first51-complete-geometric-donor
+  cancel-in-progress: false
+jobs:
+  receive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 110
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/workflows/visible-r860-first51-complete-physical-native-metadata-20261129.yml
+            /topics/visible-flex-new-mechanism/computations/r860-full-positive-spatial-meridian-closed-shell-input-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r860-first-actual-positive-meridian-closed-shell-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/scripts/r860_receive_complete_original_3904_and_meridian_donors.py
+            /topics/visible-flex-new-mechanism/scripts/r860_receive_original_33_meridian_cut.py
+            /topics/visible-flex-new-mechanism/scripts/r851_complete_first_closed_shell_native_metadata.py
+            /topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Check every source and install the original NumPy binary reader
+        run: |
+          echo '4137574f8b9c9fa15a0c5294d8fa48160bb80efbf2ae40d6da5ee590c917d84c  topics/visible-flex-new-mechanism/scripts/r851_complete_first_closed_shell_native_metadata.py' | sha256sum -c -
+          echo '266b20d2dc23b39a90c8ad5c1fce041c2153c6debb684543799d1877075c94dc  topics/visible-flex-new-mechanism/computations/request-r860-first-actual-positive-meridian-closed-shell-20261129.json' | sha256sum -c -
+          echo 'ce80256378401f910f389d0cae7b4c1b0448cfb66a852e78ae42814ee4500198  topics/visible-flex-new-mechanism/computations/r860-full-positive-spatial-meridian-closed-shell-input-20261129.json' | sha256sum -c -
+          echo 'f30e44f1a9bc5917dfb0afd8f9549e4152bb77c80fb34f11215270d5bef947a9  topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py' | sha256sum -c -
+          echo '6fcf6c8f2a10c5e7eb9fa608e8ecb36352182b81be88dfdc903e2eeff2237f96  topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py' | sha256sum -c -
+          echo '7693f9c57c7218f8a1ccc561345af85be1dedd175cf5eb26c271b7519917a2f2  topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py' | sha256sum -c -
+          echo '4357d76d5949a09d0851c34fc98a6215a36cf82f70f487d429d6b143b9814ea9  topics/visible-flex-new-mechanism/scripts/r860_receive_complete_original_3904_and_meridian_donors.py' | sha256sum -c -
+          echo '169d51ae98a3ecb3b6183c9ebe26aad77b636c670ebbf40370609b23071c569b  topics/visible-flex-new-mechanism/scripts/r860_receive_original_33_meridian_cut.py' | sha256sum -c -
+          python -m pip install --disable-pip-version-check --no-cache-dir 'numpy==2.3.5'
+          python topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py bootstrap --receipt "$RUNNER_TEMP/r860-complete-metadata-bootstrap.json"
+      - name: Receive and inventory all original bytes and scientific costs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/r860_receive_complete_original_3904_and_meridian_donors.py --request topics/visible-flex-new-mechanism/computations/request-r860-first-actual-positive-meridian-closed-shell-20261129.json --out "$RUNNER_TEMP/r860-complete-natural"
+          cp "$RUNNER_TEMP/r860-complete-metadata-bootstrap.json" "$RUNNER_TEMP/r860-complete-natural/native-input/upload-bootstrap.json"
+      - name: Supply the directly reusable original physical tensors and whole journal
+        id: compact
+        uses: ./.github/actions/visible-original-upload
+        with:
+          name: visible-r860-original-3904-and-true-meridian-donors-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/r860-complete-natural/native-input/
+          if-no-files-found: error
+          include-hidden-files: true
+          compression-level: 1
+          retention-days: 30
