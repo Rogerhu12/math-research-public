@@ -35,10 +35,10 @@ root于2026-11-29T22:50:38.192145+00:00在公共Actions临时partial sparse clon
 <!--run125-two-height-finite-static-spheres-flux-gate-->125 [实测](notes/run125-two-height-finite-static-spheres-flux-gate-46314558856-1.json) 双README真pull c5dbf1aa44417f5d0ce2c5a557ff366b09e348cc
 <!--run121-compensated-common-rotation-short-gc-->121 [实测](notes/run121-compensated-common-rotation-short-gc-46285742402-1.json) 双README真pull 5ab08c22b9cc3738eb05212e7813452dd44f79fb
 <!--run121-compensated-common-rotation-long-gc-->121 [实测](notes/run121-compensated-common-rotation-long-gc-46285742402-1.json) 双README真pull 0ee0df70ea8857cc76d9c1c9f409aa22783292f1
-<!--run122-curved-dwell-true-metric-triples-long-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-long-gc-46287467262-1.json) 双README真pull e468be1d42a4e394741f0e076f536fc0230fd3b9
 <!--run122-curved-dwell-true-metric-triples-short-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-short-gc-46287467262-1.json) 双README真pull 2678906fdc9f4fba6bfa91a4a6d7501de229d252
 <!--run121-compensated-common-rotation-middle-gc-->121 [实测](notes/run121-compensated-common-rotation-middle-gc-46285742402-1.json) 双README真pull 62b84c534c350567af969a17c3ec0c366d2edc12
 <!--run123-strong-end-expanded-affine-annuli-long-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-long-gc-46292713295-1.json) 双README真pull 378ccc02d142e8e6807c0e40eabd1c1d7cc8b23e
 <!--run123-strong-end-expanded-affine-annuli-middle-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-middle-gc-46292713295-1.json) 双README真pull 22a466a9cf3a9c56d305845d3f99dbba396382da
 <!--run123-strong-end-expanded-affine-annuli-short-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-short-gc-46292713295-1.json) 双README真pull 522adf5185460ac0656cf8889885f64fce461a0e
 <!--run122-curved-dwell-true-metric-triples-middle-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-middle-gc-46287467262-1.json) 双README真pull 620adc97c7547c1bd71b2e0152d51bb106bc4cb2
+<!--run122-curved-dwell-true-metric-triples-long-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-long-gc-46287467262-1.json) 双README真pull c91b5f52a38abb276c01b0f28f047c2524b0ebec
