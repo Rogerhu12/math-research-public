@@ -387,30 +387,40 @@ def completed_publication_log(repo,item,head,when):
     job=spec["job"]
     if type(job) is not int or job<=0:
         raise ValueError("invalid completed publication job")
-    meta=api("actions/jobs/"+str(job))
-    if meta["run_id"]!=spec["run"] or meta["status"]!="completed":
-        raise ValueError("completed publication job identity changed")
     dest=path_ok(spec["path"])
     if not dest.startswith(TOPIC+"notes/") or not dest.endswith(".json") or file_at(repo,head,dest) is not None:
         raise ValueError("diagnostic destination already exists or is outside notes")
-    diagnostic_env=dict(os.environ,GH_TOKEN=api_token)
-    result=subprocess.run(["gh","api","repos/"+REPO+"/actions/jobs/"+str(job)+"/logs"],
-        env=diagnostic_env,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
-    if result.returncode:
-        raise RuntimeError("completed job log retrieval failed: "+
-                           result.stderr.decode(errors="replace")[-1200:])
-    raw=result.stdout
-    text=raw.decode("utf8",errors="replace")
-    record={"schema":"actual-completed-publication-job-diagnostic-v1",
-        "run":spec["run"],"job":job,"conclusion":meta["conclusion"],
-        "source_commit":meta.get("head_sha"),"started_at":meta["started_at"],
-        "completed_at":meta["completed_at"],"whole_log_bytes":len(raw),
-        "whole_log_sha256":sha(raw),"excerpt_kind":"last 12000 decoded UTF-8 characters",
-        "actual_log_tail":text[-12000:],"actual_pull_head":head,"actual_pull_utc":when,
-        "scope":"Administrative failure diagnosis only; no scientific computation or raw scientific artifact."}
+    record={"schema":"actual-completed-publication-job-diagnostic-v2",
+        "requested_run":spec["run"],"requested_job":job,"log_retrieved":False,
+        "actual_pull_head":head,"actual_pull_utc":when,
+        "scope":"Administrative diagnosis only; no scientific computation."}
+    step="read original job metadata"
+    try:
+        meta=api("actions/jobs/"+str(job))
+        record["actual_job_metadata"]={k:meta.get(k) for k in
+            ("id","run_id","status","conclusion","head_sha","started_at","completed_at")}
+        if meta["run_id"]!=spec["run"] or meta["status"]!="completed":
+            raise ValueError("completed publication job identity changed")
+        step="read original completed job log"
+        diagnostic_env=dict(os.environ,GH_TOKEN=api_token)
+        result=subprocess.run(["gh","api","repos/"+REPO+"/actions/jobs/"+str(job)+"/logs"],
+            env=diagnostic_env,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
+        if result.returncode:
+            raise RuntimeError("completed job log retrieval failed: "+
+                               result.stderr.decode(errors="replace")[-1200:])
+        raw=result.stdout
+        record.update(log_retrieved=True,whole_log_bytes=len(raw),whole_log_sha256=sha(raw),
+            excerpt_kind="last 6000 decoded UTF-8 characters",
+            actual_log_tail=raw.decode("utf8",errors="replace")[-6000:])
+    except Exception as error:
+        record["diagnostic_failure"]={"step":step,"type":type(error).__name__,"message":str(error)}
     data=(json.dumps(record,ensure_ascii=False,separators=(",",":"))+"\n").encode()
     if len(data)>=20000:
-        raise ValueError("administrative log excerpt exceeds bounded report")
+        record["actual_log_tail"]=record.get("actual_log_tail","")[-1500:]
+        record["excerpt_kind"]="last 1500 decoded UTF-8 characters"
+        data=(json.dumps(record,ensure_ascii=False,separators=(",",":"))+"\n").encode()
+    if len(data)>=20000:
+        raise ValueError("administrative diagnostic exceeds bounded report")
     return {dest:data}
 
 
