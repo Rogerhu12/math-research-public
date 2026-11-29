@@ -333,3 +333,5 @@
 - 116修复：[同完整交付](../computations/run116-signed-area-normal-spheres-delivery.json)，正速度/共二阶jet物理前缀及真实括区逆，仍原18/9固定/207相21网；旧实际失败与未安装版本完整保。
 
 - 119：[完整85文件交付](../computations/run119-symmetric-tail-physical-extreme-gram-delivery.json)，66科学、独立对称真实弧和同g0全相极值目标；原18/三冻结/207相21网实际启动，几何结论以实返为准。
+
+- 89：[官方终态与完整实返范围](../notes/2026-11-29-run89-official-end-and-returned-scientific-evidence.json)；16阶段，整Gram6.70087，未返后缀未知。
