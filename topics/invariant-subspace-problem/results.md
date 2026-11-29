@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **纯证明／211 Z2,−6 外部简单根分歧的整真中心线避割线簇** — [R150-appendix-unit211-Z-two-minus-six-external-simple-root-cusp-center-line-avoids-secant-variety.md](results/R150-appendix-unit211-Z-two-minus-six-external-simple-root-cusp-center-line-avoids-secant-variety.md)：原Hermite系数γ先付unit、原K逆明列c0/c1；真实Hankel两个3阶子式在mod17/mod11全部QQ2因子有短普通互素式，固定3+3伴随再QQ2常数伴随返1，含∞。故整个中心线避Sec/Tan、C5光滑，结合已闭光滑pa2排该整开图；活动T与(1,4)/一般Z仍开，0执行。
+
 - **纯证明／λ=−μ新ρ线性头D0整个闭面的普通系数单位及完整八次必要覆盖** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-lambda-minus-mu-rho-leading-zero-entire-degree-eight-cover.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-lambda-minus-mu-rho-leading-zero-entire-degree-eight-cover.md)：短QQ身份(12b²−1)q−(3b−1)d1=6正乘得d1·显式−(12b²−1)D=24，故D0真付d1；16C8=d1²C+D·显式原误差回全四来源，次数8/头−5832/常数5，保所有b因子/重数及未解ρ，0程序、不称整面空。
 
 - **纯证明／唯一2+2反向块内权边T0完整原trace、一参数整二次曲线** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-opposite-internal-edges-original-weighted-trace-and-quadratic-curve.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-opposite-internal-edges-original-weighted-trace-and-quadratic-curve.md)：原全mean付S≠0，完整4点G/d/F及universal mean误差给τ(P−2N)/g³=8(rH−d)，先付H/h/k；普通身份(r³+2048)d²−r⁵=−2048(rH−d)(rH+d)保全部厚度；真τN=3H(r−32)(r+16)²/128再付两头与F，二次两根/全部符号仍保，0执行、整曲线未闭。
