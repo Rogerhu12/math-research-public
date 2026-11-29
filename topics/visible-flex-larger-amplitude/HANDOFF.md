@@ -41,6 +41,6 @@ root于2026-11-29 04:52:09 UTC因02:30终端实际断连/恢复超时按§8从�
 <!--run84-wide-periodic-lip-reach-->84 [实测](notes/run84-wide-periodic-lip-reach-46221177238-1.json) 双README真pull 72e18049a93f690b3b0246ae4a2aa2272979ffc9
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull d388e73c379fa97fb536552ad21dc7bcb6b8885a
 <!--run90-rotating-gram-physical-moments-->90 [实测](notes/run90-rotating-gram-physical-moments-46226488319-1.json) 双README真pull 46ec104a4e0dfe46028b1225a466dcb909c528c1
-<!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull 0aa08a0bfa7608727c1104bf40099138e5345118
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 30ef303d57c9855fe0d6b840e95abb906e70ee1b
 <!--run91-positive-packet-periodic-cauchy-->91 [实测](notes/run91-positive-packet-periodic-cauchy-46226665358-1.json) 双README真pull 161e8d4f04604191a82afc661e28e14c0a810cb5
+<!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull b603593c55ca165c19d2cc9f17e1385577fad031
