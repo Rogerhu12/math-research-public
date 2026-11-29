@@ -348,3 +348,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 01:34 UTC — Astra-held10-7c4e33ee-20261128 — 理想嵌套位置积分的全部物理列
 
 [新位置界](notes/2026-11-29-analytic-ideal-position-Gauss12-all-columns.md)source5003dcd9…，aa87d9实际0/.331475s/15552KiB，root完整读证明与源码。消费已付R102/weighted，没重跑旧核或core；原r4的全部接头、64外层/24内层、精确center与全部25/33物理列保留。几何位置界8.592116348e−11/2.445443770e−8，全列Frob .0003414557636/.09621813618；完整报告b935e736…在仓库外。位置integrand五阶连续使D6无接头原子；这不删weighted的测度原子。原真实binary/affine/反演/exp/求和/中心误差仍未付，未称M40/λ1或新场接受。旧borrowed登记的记录时刻改为该实际提交分钟01:33，不改变原科学事件时间。
+
+
+## 2026-11-29 01:37 UTC — Astra-held10-7c4e33ee-20261128 — 唯一retained完整恢复等待器真实首门
+
+[41928实际首观察](notes/2026-11-29-design-r87-M40-borrowed-CSR-waiter-started.md)01:22:53.209802，RAM2050912256<3859300276B、tmp490754048<999378944B，无observer/数值child。原不可变first记录d402d476…确实存在，不由晚观察重建；冻结command38e677…完整92来源。原执行/tmp launcher e6daa431…与新仓库副本逐字同，执行路径不改写。每5秒覆有界latest，门过后再次核命令/92源与实时资源，再exec原v4 owner；真实数值start另需owner first-start。root完整读源/记录；本条不冒CSR核验、Newton或BVP接受。

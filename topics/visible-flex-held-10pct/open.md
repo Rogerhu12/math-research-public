@@ -42,7 +42,7 @@
 
 [同源参考复用与完整J后继控制](notes/2026-11-28-design-complete-J-continuation-control-prepared.md)已就绪；只有真实新accepted right出现才续下一λ，新grid保原PPoly+全lift，全原门不变。当前恢复依两种latest指针的实际事件顺序，不能固定优先旧mesh Newton。
 
-[borrowed完整盘账](notes/2026-11-29-tail-borrowed-CSR-disk-account-and-retirement.md)已付source-only真0，首既有CSR630231040B仅抵盘，不给RAM信用；下次freshJ若旧仍存则全计其额外容量。只有实际消费后全弱引用死、原owner/inode同才独立退休临时bin。当前唯一41928按完整RAM3859300276/盘999378944B自动等待，尚未数值child；不能把准备或轻量waiter当首J核验/全BVP。
+[borrowed完整盘账](notes/2026-11-29-tail-borrowed-CSR-disk-account-and-retirement.md)已付source-only真0，首既有CSR630231040B仅抵盘，不给RAM信用；下次freshJ若旧仍存则全计其额外容量。只有实际消费后全弱引用死、原owner/inode同才独立退休临时bin。[真实首门的唯一41928](notes/2026-11-29-design-r87-M40-borrowed-CSR-waiter-started.md)按完整RAM3859300276/盘999378944B自动等待，尚未数值child；不能把准备或轻量waiter当首J核验/全BVP。
 
 ## 2. 完整非线性尾及共同接缝
 

@@ -4,7 +4,7 @@
 
 ## 1. 授权、规则、拉取
 
-- 最近实际pull后双README已读锚 `dafc571a14645392ce2a8381ab5ec61f5d76bb74`（2026-11-29 01:35 UTC）。
+- 最近实际pull后双README已读锚 `bf51b86052322fc80a64b8fe1355ce0b1bf1f2b9`（2026-11-29 01:37 UTC）。
 - 私库01:01:20真pull已读 `342f797b5d95ca621b35427c97511b00cb775de9`，README空diff，QUEUE仍本会话/2026-11-29进行中（原push e206633f…）；最迟02:01 UTC再pull。
 - 每条结论单推，push前pull/rebase核根/课题README，变化只读diff即执行并记锚；两库至少每小时pull，NFF立即循环rebase/push、不force。PAT仅CLI。H<10KB、单MD<100KB、课题<200MB。§15科学/证书数组不进Git/Release；§12不另设审批或重复门；§16新agent显式gpt-6.2-astra/ultra/forknone。API403不换端点规避，正常CLI Git。
 - 真完成：同一完整g/参数/t域、连通闭C²嵌入连续族，H内点/径≥.2D、整像held≥.1D不对齐，全E3 δE>0，全时reach≥.03D、全域全时metric≤1e−6，空间/频率/时间精化到机器或求解容差，多个t小网格、明确严格存在差距，再提高比例。λ<1/有限pair/条件预算不是完成。
@@ -23,7 +23,7 @@
 
 [同点只读首J](notes/2026-11-29-analytic-retained-postprune-CSR-first-J.md)ee65已compile/help0：原真实preJ全门后才核全部三数组SHA/finite/无零/完整状态/来源，原一次prune与新恒等调用分列；原QR codeobject及后续freshJ保全。新13c可选a6在原initial真返后捕获现存core，不多调数学/不加接受门；尚未实际capture。9ae的finally无条件restored标量不能单独作证，新外层实核返回/身份。
 
-**唯一轻量等待TTY41928**于01:22:53.209802真实首门：RAM2050912256<3859300276B、tmpfree490754048<999378944B，未调用observer/数值child；01:29:18第78次仍未过。冻结新command `/tmp/held10-design-7c4e33ee17de-20261128/M40-retained-J-borrowed-phase2-command-20261129.json` SHA38e677bc69b369569996230b5621b70908f2277a674c81b3e34d13998f17f6b2、92来源；新root `/tmp/held10-M40-retained-J-7c4e33ee17de-20261129-a`。design独占真实门/nonce取消/原v4 owner，不另开候补；活命令不热改。
+**[唯一轻量等待TTY41928](notes/2026-11-29-design-r87-M40-borrowed-CSR-waiter-started.md)**于01:22:53.209802真实首门：RAM2050912256<3859300276B、tmpfree490754048<999378944B，未调用observer/数值child；01:29:18第78次仍未过。冻结新command `/tmp/held10-design-7c4e33ee17de-20261128/M40-retained-J-borrowed-phase2-command-20261129.json` SHA38e677bc69b369569996230b5621b70908f2277a674c81b3e34d13998f17f6b2、92来源；新root `/tmp/held10-M40-retained-J-7c4e33ee17de-20261129-a`。实际/tmp launcher e6daa431…与仓库同字节副本分列，首观察原件d402d476…真实保存。design独占真实门/nonce取消/原v4 owner，不另开候补；活命令不热改。
 
 [借用旧CSR完整账](notes/2026-11-29-tail-borrowed-CSR-disk-account-and-retirement.md)新增64f788/2b9b72/b7498c，source-only真0/.276974s/70380KiB，6处可逆编辑、8数学身份及真实hook恢复过；未读大CSR/捕获生产弱引用/删backing。旧630231040B只抵同一首CSR盘分配，RAM仍全B；首门3859300276/999378944B。下一真实preJ取消抵扣；旧文件若活，额外全计其RAM/容量。显式retire选项只在实际消费后全部matrix/store/base弱引用死且old owner/inode同才由独立外层删唯一临时bin；layout/candidate/owner/科学场全保，不推RSS信用。
 
