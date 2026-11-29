@@ -8,7 +8,7 @@
 
 三STL每份4471284B、44714顶点/89424面、Euler2、固定3458顶点；原脚本/参数/SHA见[组成记录](notes/2026-11-28-2ecf-complete-original-G12-base-numerical-composition.md)。原Actions恢复场 **e3e6640b2fa93677fc3a00334de300fcf1473a2799f7d4561cbe07e695f25d3a** 不同于5778；它有自己的区域几何，18:31全尾cross-Gram退出1，不能冒用5778容差证。
 
-本轮已找到旧scratch的原prefix（359d…，3112330B）并恢复24个已核原raw（共80730280B）；目标目录现有2008B的占位field为349497…，不是原5778。旧两次Actions重算也未匹配5778。本轮r262_recovery已完成原4,631查询/18,552单元准确流，原端141分数与15个共同半径的全部两jet逐项核对相等，正在补8,554个G12查询并恢复四阶段求解及**实际恢复场自己的三帧**；哈希不同就列为新场并独立付误差/几何。新重生入口为scripts/3f95_r262_reconstruct.py、3f95_r262_export_meshes.py、3f95_r262_certify.py。原全尾失败已实复现为gzip原函数误名.json，改同字节.json.gz成功读取；四阶段本地首次原47,628自由度求解实际137/SIGKILL，未出接受场；完整重建迁公开Actions，原准确积分流保留。本轮有界源包再生逐字核原供应器N768/N1536，保存原单带H2核和实际观测，不把软件核对冒接受步。另备同g实际最坏单元径向加密3f95_r262_refine_peak.py，预配h488的52个新半径仅在新场自身峰/全配方身份吻合才使用。原采样剖分已出X+C三参考STL，明确不是5778优化场；[参考记录](notes/2026-11-29-3f95-r262-original-mesh-reference.md)不继承原度量证。根规矩15禁止保存大数组/网格到Git、Release或artifact。
+本轮已找到旧scratch的原prefix（359d…，3112330B）并恢复24个已核原raw（共80730280B）；目标目录现有2008B的占位field为349497…，不是原5778。旧两次Actions重算也未匹配5778。本轮r262_recovery已完成原4,631查询/18,552单元准确流，原端141分数与15个共同半径的全部两jet逐项核对相等，G12的新增8,554个查询也已完成（合计13,185，cache f36fdd62…），正在恢复四阶段求解及**实际恢复场自己的三帧**；哈希不同就列为新场并独立付误差/几何。新重生入口为scripts/3f95_r262_reconstruct.py、3f95_r262_export_meshes.py、3f95_r262_certify.py。原全尾失败已实复现为gzip原函数误名.json，改同字节.json.gz成功读取；四阶段本地首次原47,628自由度求解实际137/SIGKILL，未出接受场；完整重建迁公开Actions的3f95-visible-flex-r262.yml（单一队列）：原四个更新、各自真实三STL/完整连续证、同g h488子场及其三帧/完整证。原准确积分流另有本地checkpoint。本轮有界源包再生逐字核原供应器N768/N1536，保存原单带H2核和实际观测，不把软件核对冒接受步。另备同g实际最坏单元径向加密3f95_r262_refine_peak.py，预配h488的52个新半径仅在新场自身峰/全配方身份吻合才使用。原采样剖分已出X+C三参考STL，明确不是5778优化场；[参考记录](notes/2026-11-29-3f95-r262-original-mesh-reference.md)不继承原度量证。根规矩15禁止保存大数组/网格到Git、Release或artifact。
 
 ## 当前真正未完的完整强族
 
@@ -43,4 +43,5 @@ root协调共享文件；r262_recovery、short_tail_extension、strong_geometry_
 
 
 
-<!-- 3f95-pulls --> 最新实际pull/rebase 2026-11-29 11:36:21 UTC；公开已读 d9765930537fc7bd9e278bbdb9fb54db491094e3；私已读 e55817f5da71b8869f530dddc4f35006c121b8d1。两个根和题README差异为空。
+
+<!-- 3f95-pulls --> 最新实际pull/rebase 2026-11-29 11:38:07 UTC；公开已读 bb85c006e2c095c7a8601474daa2b655bf27b378；私已读 8a71f999720c60f7a0da500ef6b5c6eacd6dd7ee。两个根和题README差异为空。

@@ -1,0 +1,28 @@
+{
+  "scope": "One fresh public job, actual R262-lineage and its explicit locally refined child, same original Q-free geometry and g.",
+  "request_revision": 1,
+  "driver": "3f95_r262_ci.py",
+  "baseline": "3f95_r262_reconstruct.py --scripts S --directory W",
+  "each_field_meshes": "3f95_r262_export_meshes.py --scripts S --work W --field-dir FIELD --out MESH",
+  "each_field_continuous": "3f95_r262_certify.py --scripts S --work W --field-dir FIELD --out CERT",
+  "child": "3f95_r262_refine_peak.py --scripts S --work W --out H488 --no-bounded-packets",
+  "parameters": {
+    "basis": "M48/C2/G12/N768",
+    "old_physical_spans": 487,
+    "new_physical_spans": 488,
+    "child_knot_multiplicity": 3,
+    "child_selected_physical_span": "argmax of actual parent independent G14/N1536",
+    "new_LM_steps": 1,
+    "lambda_step": 1e-13,
+    "Hessian_step_cap": 0.05,
+    "cross_Gram_full_target": "1/1000000",
+    "cross_Gram_radial_depth": 7,
+    "cross_Gram_angular_cells": 128,
+    "cross_Gram_Taylor_degree": 8,
+    "cross_Gram_phase_degree": 18,
+    "mesh_times_exact": ["0","1/4","1/2"]
+  },
+  "outputs": "Run log contains actual scalar conclusions, field and output SHA-256 values. The supervising root records the run and mathematical conclusions in the topic.",
+  "array_retention": "RUNNER_TEMP only. No Actions artifacts, caches, commits or releases of reproducible arrays.",
+  "numerical_step_is_not_exact_existence": true
+}

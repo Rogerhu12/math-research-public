@@ -1,0 +1,46 @@
+name: 3f95 original R262 replay and same-metric physical h488
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/3f95-visible-flex-r262.yml
+      - topics/visible-flexible-closed-surface/ci-requests/3f95-r262-physical-h488.json
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: 3f95-visible-flex-r262
+  cancel-in-progress: false
+jobs:
+  actual:
+    if: github.repository == 'Rogerhu12/math-research-public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 357
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      NUMEXPR_NUM_THREADS: "1"
+      M12_RECOVERY_TOKEN: ${{ github.token }}
+      MR_TOKEN: ${{ secrets.MR_TOKEN }}
+    steps:
+      - name: Partial clone and freeze the triggering scientific source
+        shell: bash
+        run: |
+          set -euo pipefail
+          T=topics/visible-flexible-closed-surface
+          git clone --filter=blob:none --sparse --single-branch --branch main "https://github.com/$GITHUB_REPOSITORY.git" "$GITHUB_WORKSPACE"
+          git sparse-checkout set "$T"
+          mkdir "$RUNNER_TEMP/frozen"
+          git archive "$GITHUB_SHA" "$T" | tar -xC "$RUNNER_TEMP/frozen"
+          if ! git diff --quiet "$GITHUB_SHA" origin/main -- README.md "$T/README.md"; then
+            git diff "$GITHUB_SHA" origin/main -- README.md "$T/README.md"
+            exit 75
+          fi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install the original numerical runtime
+        run: python -m pip install numpy==2.3.5 scipy==1.17.0
+      - name: Rebuild the physical fields and check the resulting surfaces
+        run: python -u "$RUNNER_TEMP/frozen/topics/visible-flexible-closed-surface/scripts/3f95_r262_ci.py"
