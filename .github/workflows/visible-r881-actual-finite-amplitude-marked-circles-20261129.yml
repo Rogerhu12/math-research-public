@@ -1,0 +1,104 @@
+name: visible-flex R881 all-angle finite-amplitude middle Cauchy circles
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-new-mechanism/computations/request-r881-actual-finite-amplitude-marked-circles-20261129.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r881-finite-amplitude-middle-cauchy-circles
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 85
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r871_enneper_interval_equations.py
+            /topics/visible-flex-new-mechanism/scripts/r874_original_shoulder_coefficients.py
+            /topics/visible-flex-new-mechanism/scripts/r874_certified_first_parabolic_circle.py
+            /topics/visible-flex-new-mechanism/scripts/r874_whole_central_curvature_and_outer_rotational_collar.py
+            /topics/visible-flex-new-mechanism/scripts/r874_true_infinite_outer_meridian.py
+            /topics/visible-flex-new-mechanism/scripts/r874_actual_first_turn_and_complete_central_material.py
+            /topics/visible-flex-new-mechanism/results/R874-four-isometric-C2-extensions-past-the-hard-rim-of-the-original-frozen-material.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r874-first-material-turn-and-exterior-realization.md
+            /topics/visible-flex-new-mechanism/computations/r874-actual-central-material-and-exterior-20261129.json
+            /.github/workflows/visible-r874-actual-central-material-and-exterior-20261129.yml
+            /topics/visible-flex-new-mechanism/computations/r851-actual18-complete-natural-field-and-fixed-source-levels-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py
+            /topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+            /topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py
+            /topics/visible-flex-new-mechanism/results/R858-continuous-ordered-normal-balls-across-the-two-Enneper-seams.md
+            /topics/visible-flex-new-mechanism/computations/request-r874-actual-central-material-and-exterior-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/r858_receive_the_completed_Enneper_compact.py
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/results/R877-a-two-arc-curvature-budget-at-the-first-positive-Enneper-latitude.md
+            /topics/visible-flex-new-mechanism/scripts/r877_receive_complete_original_r874_material.py
+            /topics/visible-flex-new-mechanism/scripts/r877_two_arc_and_long_negative_material.py
+            /topics/visible-flex-new-mechanism/scripts/r877_actual_marked_normal_budget_and_changed_material.py
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r877-original-strong-budget-and-new-fixed-turns.md
+            /topics/visible-flex-new-mechanism/computations/r877-actual-two-arc-and-long-negative-shoulder-20261129.json
+            /.github/workflows/visible-r877-actual-two-arc-and-long-negative-shoulder-20261129.yml
+            /topics/visible-flex-new-mechanism/computations/request-r877-actual-two-arc-and-long-negative-shoulder-20261129.json
+            /topics/visible-flex-new-mechanism/results/R881-a-finite-amplitude-periodic-middle-surface-through-the-first-unit-speed-fold.md
+            /topics/visible-flex-new-mechanism/scripts/r881_exact_finite_fourier_middle_cauchy_circles.py
+            /topics/visible-flex-new-mechanism/scripts/r881_middle_circle_physical_tests.py
+            /topics/visible-flex-new-mechanism/scripts/r881_entire_angular_cover_and_normal_pairs.py
+            /topics/visible-flex-new-mechanism/scripts/r881_actual_periodic_middle_rings_and_hard_shell_budget.py
+            /topics/visible-flex-new-mechanism/scripts/r881_receive_complete_original_r877_material.py
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r881-directed-middle-circle-and-closed-body-tests.md
+            /topics/visible-flex-new-mechanism/computations/r881-actual-finite-amplitude-marked-circles-20261129.json
+            /.github/workflows/visible-r881-actual-finite-amplitude-marked-circles-20261129.yml
+            /topics/visible-flex-new-mechanism/computations/request-r881-actual-finite-amplitude-marked-circles-20261129.json
+            /topics/visible-flex-new-mechanism/results/R878-a-genuine-nonaxisymmetric-marked-exterior-across-two-radius-folds.md
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Prepare the pinned flat artifact uploader
+        run: |
+          echo '7693f9c57c7218f8a1ccc561345af85be1dedd175cf5eb26c271b7519917a2f2  topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py' | sha256sum --check --strict
+          mkdir -p r881-paid-state
+          python topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py bootstrap --receipt r881-paid-state/native-upload-bootstrap.json
+      - name: Verify every bound Python source and transitive local import
+        run: |
+          echo '59b79ca8f5bd52ff942c5bf55c12d2c3dc508313cfbcead4cb4c3896bdb1662c  topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py' | sha256sum --check --strict
+          python topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py --request topics/visible-flex-new-mechanism/computations/request-r881-actual-finite-amplitude-marked-circles-20261129.json --receipt r881-paid-state/verified-python-source-bindings.json
+      - name: Restore the complete R877 archive and all 1826 original units with their costs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r881_receive_complete_original_r877_material.py
+          --request topics/visible-flex-new-mechanism/computations/request-r881-actual-finite-amplitude-marked-circles-20261129.json
+      - name: Check both rules and evaluate the full registered Cauchy circle schedule
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+          --request topics/visible-flex-new-mechanism/computations/request-r881-actual-finite-amplitude-marked-circles-20261129.json
+          --lane R881-all-actual-periodic-middle-circles
+      - name: Retain every original and new unit, remaining frontiers and actual Cauchy traces
+        if: always()
+        uses: ./.github/actions/visible-original-upload
+        with:
+          name: visible-r881-full-periodic-cauchy-source-and-known-shell-${{ github.run_id }}-${{ github.run_attempt }}
+          path: r881-paid-state/
+          retention-days: 30
+          include-hidden-files: true
+          if-no-files-found: error

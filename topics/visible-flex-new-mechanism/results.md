@@ -307,3 +307,5 @@
 - [R887 — 固定平行帽的全边界内距强制任意旋转材料相对 Gram 误差>.25521（真空间修形仍开放）](results/R887-boundary-distances-force-a-Gram-error-on-the-fixed-parallel-cap.md)
 
 - [R888 — 偏心非半转对称真闭壳的全局厚度/握持/整像位移与完整真实帽面求解输入（同g待解）](results/R888-a-displaced-asymmetric-oval-cylinder-with-globally-thick-marked-caps.md)
+
+- [R881 — 同一R877材料的有限振幅周期中间曲面、原圈厚度否证与实际全角Cauchy输入（两侧闭壳接合未完）](results/R881-a-finite-amplitude-periodic-middle-surface-through-the-first-unit-speed-fold.md)
