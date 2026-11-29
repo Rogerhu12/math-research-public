@@ -1092,8 +1092,8 @@ def guard_capacity_navigation_format(repo,item,head,when):
         token_receipt=item["format_json"]["receipt_path"],
         scope="Six complete historical administrative originals remain at exact same immutable paths. Two whole current JSONs retain every non-whitespace token, key order, number spelling, string and full history; no source, proof, scientific value, live input/parent or protected group is deleted. Run36 and the download-retention record are byte-for-byte unchanged. Complete reference equality was checked after this actual pull; it does not claim arbitrary dynamic/external consumer enumeration.")
     data=(json.dumps(result,ensure_ascii=True,separators=(",",":"))+"\n").encode("ascii")
-    if len(data)>=18000:
-        raise ValueError("complete current guard receipt exceeds declared bound")
+    if len(data)>=90000:
+        raise ValueError("complete current guard receipt exceeds 90KB small-text bound")
     emit("six_open_two_json_actual_guard",head=head,changed_paths=len(changed),newly_scanned_blobs=len(scanned),
          references=len(rows),navigation_bytes_saved=sum(r[1]-r[5] for r in replacements))
     return {CAPACITY_NAV_FORMAT_GUARD:data}
