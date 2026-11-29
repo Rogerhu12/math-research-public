@@ -65,3 +65,11 @@
 - 循环μp的二维鸽巢短关系与真独立性给逐q的p^(3/2)界。root亲读David1995原Th2.1印刷p10，固定三日志及O(n)周期系数给polylog误差；按每个非本原q实际阶选ℓ，LTE额外仅Σlogℓ，Σℓ⁻²≤3/4严格留出p²本原质量。故≫√p真实q，但无反向ω界，不宣排空c1。
 - R1395已API推5b7ebacd9b119e451a7517a6e8be0acecf83ce78，父/两README核25469374511036b888ec66c221bd7f93f1debf9a（15:55:55Z）；首ref UNKNOWN即读新头重建后成功。H/open前态逐字归档，仅缩短已记录两Hilbert入口；15:57终端仍unavailable，真实pull边界不改。
 - 本push规则：2026-11-29 16:00:41 UTC读取main 8812e9718fa45143b86a94f1e84a5f2c423c4901，与前次已核版无本课题/两README差异；根规8小文本API，force=false且expected_sha租约，冲突立即读新头重建；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1397 原KS的全Bol源
+
+- root全文纸核443bb504db7c00c71b352ebf780e12b96eb7eab2及最终2b170e23e4ecf8d56004d01207ea22f6e18a27ea；亲算rank二连接/Sym²的全部槽。二阶余槽实际带负号，已在最终正文明确取负投影以Tate正θ²固定；三阶正槽×2。Frobenius L^p/L^(2p)平坦因子给真实全局算子，未杜撰全局水平f₀。
+- KS、Lamé gauge及N³共轭逐项校准48、−96、144、216；good模型∆常数及所有cusp次数给完整正则/尖形式。root亲读R913 (913.36–39)原两个修正并手核四权全表，三阶canonical比N^−m正是(N/p)，含真实r₀/full-six，未以改归一消扭。
+- 两原primitive直接微分验证，三阶SS极阶至多m+2<p、CM零≥n、∞零≥1；固定空间唯一不外推Hecke拉回。完整(u³/r)^p及无穷唯一极≤3p−1的另一primitive逐幂核，未删Kλf₁⁴或I/pI残行。全文纸面，无数学程序。
+- R1396已API推55eaa4df291d70d785f45207d9e14e7d2c1b824d，父/两README核8812e9718fa45143b86a94f1e84a5f2c423c4901；前两次UNKNOWN都即读新头确认仅他课题变化后重建，第三次成功。H只缩短已逐字归档的R1392入口，不撤原≤8未付门。
+- 本push规则：2026-11-29 16:06:21 UTC读取main 090e8f4a7ccb5fdee8530969ed41fa9d6cf8ff96，与前次已核版无本课题/两README差异；根规8小文本API，force=false且expected_sha租约，冲突立即读新头重建；主目标OPEN。

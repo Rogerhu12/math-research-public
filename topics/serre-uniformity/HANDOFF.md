@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：8812e9718fa45143b86a94f1e84a5f2c423c4901**（2026-11-29 16:00:41 UTC；终端 unavailable，远端compare核两README无变化；最后已核真实pull为ec9fbdab1bd3e28535d449cb9357b79d5f11d2bf，14:51:43Z）。每次pull检查diff，至少每小时；恢复终端立即真实pull。
+**公开两README已读提交：090e8f4a7ccb5fdee8530969ed41fa9d6cf8ff96**（2026-11-29 16:06:21 UTC；终端 unavailable，远端compare核两README无变化；最后已核真实pull为ec9fbdab1bd3e28535d449cb9357b79d5f11d2bf，14:51:43Z）。每次pull检查diff，至少每小时；恢复终端立即真实pull。
 
 CLI目录serre-live-20261129c为浅层partial/cone/sparse-index，仅results和根层；notes/旧史按需取。15:04起终端unavailable（15:52:17再核，整点真实pull受阻），按根规8小文本API发布；本地4a0b1f9a须在恢复时先保全，再真实pull核整课题，重复只能处理自身提交。此前满盘/断连恢复全过程沿归档log。root独占main；仅文本/git/metadata本地运行，数学只公开Actions；新代理gpt-6.2-astra/ultra，禁force。
 
@@ -40,9 +40,9 @@ R1380/82的真三挠交叉、Norm_[2]Ψ、完整非对角属m盖及e/K₄的两�
 
 R1385原Ψ群A_p、∞惯性C_p⋊C_m/下跳m+1，全部p条E[3]仅diag；原π^*T/f^*T独立。真实h=η⁻¹六盖完整群μ₆^(p−1)⋊A_p，split由精确Kummer度与∏h_i=1模型给出。全部0/∞惯性及原两Cartier行沿原文/前态，群不可约不代非零。
 
-当前：R1395已发5b7ebacd；R1396登记。O1续实际Lang/Fermat末导数与d界；O2续相邻本原质量及未排标量；global续同KS下Bol源与∞行。O0–O6仍OPEN。
+当前：R1396已发55eaa4df；R1397登记。O1续实际Lang/Fermat末导数与d界；O2续相邻本原质量及未排标量；global续同KS下Bol源与∞行。O0–O6仍OPEN。
 
-[R1392](results/R1392-original-translation-tensor-and-bidegree-apolar-corank.md)：原a=(V−v)/U、b=(V+v)/U给光滑(2,2)式J=su w²−u²rw−2vs²r²。真实全平移张量K=(b(P)−b(T))^p F_Q(P+T)在H=L(pO+pQ)两条p链上恰秩2p−2−6d；原R1305常数尺度已付。等价地原apolar矩阵f↦𝒟_J(Jf)的核维恰2+6d，原e/K₄同零 iff该维≥14。三项系数及全部边界保留；仍须证明核维≤8。
+R1392：原a/b的光滑(2,2)式J和两条p导链给全平移张量秩2p−2−6d；同一apolar算子f↦𝒟_J(Jf)核维恰2+6d。三项矩阵、原常数及全部边界沿原文/本次逐字前态；e/K₄同零恰核维≥14，仍须≤8。
 
 [R1395](results/R1395-original-weighted-elliptic-traces-and-Lang-three-torsion-kernel.md)：原e=(va₀c/C)H_k；e0时K₄=−64κva₀⁴c S/(δ²C³)，S=ΣH_jH_(j+k)/j。Dixon三原函数的全部pth差和A=−36γ²/δ已锁，两有限有理点加权和必须保O单位项。实际Lang π=1−F核的H₊³=Vπ−v，全部简单极/χ留数给原两和单Res_O式；同Miller输入χ一阶非零、χ⁻¹一阶零。仍未排原两读数同零。
 
@@ -61,6 +61,8 @@ R1374原source整零及c₁^(p+1)=A₁⁻²、θ=3A₁⁶∈Fp×给完整H̄=C_C
 [原ML/Gauss边界](notes/2026-11-29-original-ML-logarithmic-boundary-and-Gauss-carry.md)：实际β_bd Cartier固定=dlog，完整伴随/SS主部与全局最后安全Gauss补偿C、J及Wronskian已付；仍保其它CM/SS/∞项，未付I/pI共同根。完整原尺度见原文及前态。
 
 [R1394](results/R1394-original-Mobius-raising-infinity-row-and-Hasse-boundary.md)：原R³K−∂λ³K给deg≤3p−2的真∞多项式Eλ，SS处须保Eλ+∂λ³K∈(A³)，exact只消两p共振槽。真实N²/N³逐项付，S_T=N³(T/A)为A⁴倍且deg≤3p−1；同原周期∂λ³Lλ(T)=Res∞KλS_Tdb，最高项t_TKλ(0)/A₁⁶。原I/pI中t_𝕋=η，全部低∞行仍保。β_A=Φ_cusp(12Ha)的原Hecke特征为(N/p)σ₁(N)，deck平凡；不因old边界删实际(T/A)β_A或共同根。
+
+[R1397](results/R1397-original-KS-Bol-sources-and-canonical-quadratic-Hecke-twist.md)：原KS=−ω_E/(2κ_E)，Frobenius Hodge平坦线给真Bol₂/Bol₃；同源输出48z²𝒟T、−96z²ℋ_T及θ₆的144/216全部固定。二阶canonical Hecke不扭，三阶必带(N/p)，不能改作原R内闭合。二/三原Igusa primitive及SS/CM/∞极界完整；S_Tβ_bd与第三输出间必须保(u³/r)^p。剩余Kλf₁⁴、pth补项及原I/pI共同根仍待。
 
 ## O3/O5/O6及永久边界
 

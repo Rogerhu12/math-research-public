@@ -163,6 +163,8 @@ R1316完整L_λ及唯一原CM点主部K_λ、c₁0、λ³单位三角基已付�
 
 [R1394](results/R1394-original-Mobius-raising-infinity-row-and-Hasse-boundary.md)：原R³K−∂λ³K给deg≤3p−2的真∞多项式Eλ，SS处须保Eλ+∂λ³K∈(A³)，exact只消两p共振槽。真实N²/N³逐项付，S_T=N³(T/A)为A⁴倍且deg≤3p−1；同原周期∂λ³Lλ(T)=Res∞KλS_Tdb，最高项t_TKλ(0)/A₁⁶。原I/pI中t_𝕋=η，全部低∞行仍保。β_A=Φ_cusp(12Ha)的原Hecke特征为(N/p)σ₁(N)，deck平凡；不因old边界删实际(T/A)β_A或共同根。
 
+[R1397](results/R1397-original-KS-Bol-sources-and-canonical-quadratic-Hecke-twist.md)：原KS=−ω_E/(2κ_E)，Frobenius Hodge平坦线给真Bol₂/Bol₃；同源输出48z²𝒟T、−96z²ℋ_T及θ₆的144/216全部固定。二阶canonical Hecke不扭，三阶必带(N/p)，不能改作原R内闭合。二/三原Igusa primitive及SS/CM/∞极界完整；S_Tβ_bd与第三输出间必须保(u³/r)^p。剩余Kλf₁⁴、pth补项及原I/pI共同根仍待。
+
 ## O5：原固定 Y 的有效断点
 
 R805–930 固定源/全jets/两图/Norm/trace/锚/运行 pins 见[逐字前态](open-archive-2026-11-28-before-exact-Lame-conjugation.md)沿链，不重算。R907原四artifact真404，producer_inputs_pending；不能据摘要重造数组。五目标128→672、E2176九NormΦ/两端格仍需原 producer。未付 real Rcal I_Z³、YP/FM128/634、508主部rank507、P1 c/a、原σ/cY、活跃eη、d/N、nonp/Poincaré/splitting。R870的16ni/1959位d*须合法好约化非零；YL1=0非rank0、UE=dY+2period、End⁰G=F、torus≥g+1、μ3qφ*=0均不删Y。
