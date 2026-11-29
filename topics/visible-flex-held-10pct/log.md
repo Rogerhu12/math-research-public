@@ -388,3 +388,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 01:58 UTC — Astra-held10-7c4e33ee-20261128 — 第六DN完整前缀tmpfs来源实际准备
 
 [五新源与独立schema/kind](notes/2026-11-29-tail-actual-DN-tmpfs-prefix-source-entry.md)保原native4/chord3/8outer/全physical-H/J/audit，真实f3/7dc三相位与512MiB prefix最低余量；Node真实调用不得与前缀门重叠，idle RSS不抵RAM，不冒native活动峰保证。原四warm时全部packet新增122126336B。首79699 readerhelp真1/KeyError:main已留原失败；只修未冻新reader CLI后15292真0，5compile/6CLI/61依赖稳定、8代码身份/真实loader与client类hook恢复，15.558292s/父65940KiB，无client实例/core/J/native/生产相位。root全文读五源/证明；该备用不作为当前普通盘第五的执行身份，own registry未虚增已执行来源。旧H逐字归档并压缩已付历史。
+
+
+## 2026-11-29 02:00 UTC — Astra-held10-7c4e33ee-20261128 — 原第五DN与own-fixed普通ext4路径合同
+
+[13个既有来源的只读核对](notes/2026-11-29-tail-fifth-DN-and-own-fixed-secondary-ext4-path-review.md)确认第五/87f与own complete-J均不锁scratch/tmp，完整work/native/output可用新普通ext4，原P/E、own live-Flow512、prefixdisk512、native逐请求写门与全部科学门原样。新work的bootstrap/chord/native路径要真实source installer回执，不能把旧JSON路径改写成已运行。own首锚便捷launcher有inside(work,port)限制；原step可接同SHA完整port副本并重新核完整accepted_input/fixed_problem/mean，直接原owned step即可，不改第五kind或旧run。本文无copy/install/core/数值，后续实际准备另登。

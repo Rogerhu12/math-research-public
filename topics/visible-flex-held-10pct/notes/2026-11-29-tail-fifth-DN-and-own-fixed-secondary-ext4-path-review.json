@@ -1,0 +1,122 @@
+{
+  "kind": "source_only_fifth_DN_own_fixed_ordinary_secondary_filesystem_path_review",
+  "status": "source_contracts_read_no_installation_no_numerics",
+  "date_UTC": "2026-11-29",
+  "note": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-29-tail-fifth-DN-and-own-fixed-secondary-ext4-path-review.md",
+    "sha256": "60d78cb646ea5c9c020bb33674553eedf99f205691015662477f588a6232b6e6",
+    "bytes": 6838
+  },
+  "read_sources": {
+    "scripts/resume_20261128/tail/continue_original_actual_dn_integral_memory_qr.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/continue_original_actual_dn_integral_memory_qr.py",
+      "sha256": "be1436fa1fee8e774fa5091ef913316fa71f4560cf8bc5d4f1e25e8ae751881a",
+      "bytes": 39759
+    },
+    "scripts/resume_20261128/tail/prefix_actual_dn_integral_qr_driver_v2.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prefix_actual_dn_integral_qr_driver_v2.py",
+      "sha256": "87fcbc52f7c148abf1517bf91eaa94f033cba7d79fd3914e65eba88161c2c0cd",
+      "bytes": 21430
+    },
+    "scripts/resume_20261128/tail/integral_memory_qr_actual_coupled_prefix.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/integral_memory_qr_actual_coupled_prefix.py",
+      "sha256": "e1c0b75b55d78f97254ed7b05392f2046ee3be2ffbcd453f5d4daf46dc34c813",
+      "bytes": 24558
+    },
+    "scripts/resume_20261128/tail/import_literal_lambda_one_for_dn.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/import_literal_lambda_one_for_dn.py",
+      "sha256": "07397fe60f6ae5b2f6c583a0a1d0b101384534cb82c03cfccdd69882ac02e9ef",
+      "bytes": 16829
+    },
+    "scripts/resume_20261128/analytic/qr_fixed_support_actual_step.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_support_actual_step.py",
+      "sha256": "9db738160112574974d8eb98878c006598eddd1df9659d6f36d41d75d6195bcf",
+      "bytes": 35687
+    },
+    "scripts/resume_20261128/analytic/qr_fixed_support_actual_model.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_support_actual_model.py",
+      "sha256": "b91f99d95856ba918adb1a23f9155376d7994213381dfb0f37517358f68a477c",
+      "bytes": 25163
+    },
+    "scripts/resume_20261128/analytic/qr_fixed_support_actual_acceptance.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_support_actual_acceptance.py",
+      "sha256": "c6725635805af27b9ef31ff7f0be2f2169dc58126d17711488d0803417f5284f",
+      "bytes": 29202
+    },
+    "scripts/resume_20261128/analytic/run_qr_anchor_fixed_actual.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/run_qr_anchor_fixed_actual.py",
+      "sha256": "14d867a8c1a2ccb5975c9ee2b7a8910fb861841b895df1de21eae7a92be43eef",
+      "bytes": 14752
+    },
+    "scripts/resume_20261128/analytic/run_qr_fixed_support_actual_once.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/run_qr_fixed_support_actual_once.py",
+      "sha256": "cc484dc4e637963ee6eac4249e74053707958d24fcc649c8d1d26d3d31f8d4de",
+      "bytes": 8868
+    },
+    "scripts/resume_20261128/analytic/qr_fixed_support_actual_complete_jacobian_resources.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_support_actual_complete_jacobian_resources.py",
+      "sha256": "ac0ff359567eadbec433c4ab8e5e1be4d59d5a9ff6398c0ae565facff564803d",
+      "bytes": 22494
+    },
+    "scripts/resume_20261128/analytic/fixed_support_complete_jacobian_memory_budget.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/fixed_support_complete_jacobian_memory_budget.py",
+      "sha256": "e952080b78630980f744c0785487f7f04552219d120f63911cef70b016208c12",
+      "bytes": 2659
+    },
+    "scripts/resume_m3/install_bounded_chord_tail.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/install_bounded_chord_tail.py",
+      "sha256": "8f9bc468e89bc0523d14e45601e131c723931955d4642781fdaeca4b267fd3a9",
+      "bytes": 7554
+    },
+    "scripts/resume_n4_tail/native_extended/prepare_recovered_native.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_n4_tail/native_extended/prepare_recovered_native.py",
+      "sha256": "08f6f0de7e1737a41864d9d420f48255a523c8aebea36dfa75de1a45940bc99b",
+      "bytes": 7031
+    }
+  },
+  "root_actual_storage_receipt": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-root-preparation/secondary-ext4-execution-root-20261129.json",
+    "sha256": "8387a01a4b9255a5eba3b2dc8be4f33b676ea3d0208e6c2d4a8527827ef2fafa",
+    "bytes": 1150
+  },
+  "old_existing_bootstrap_receipts": {
+    "recovery-setup.json": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/recovery-setup.json",
+      "sha256": "3f5302c7186e823e16ac934824e3d507bfd56fa75958b980239573cdbcf0e8d8",
+      "bytes": 8489
+    },
+    "native-tail24/native-manifest.json": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/native-tail24/native-manifest.json",
+      "sha256": "c1ddc4fee28a7d5c157a771a1276a0c57def8ab9483936725482ab191cfaed53",
+      "bytes": 15145
+    },
+    "chord-install.json": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/chord-install.json",
+      "sha256": "8a9941edc807d18844050c7eae66469a7ff0766f204c8f71728904212e857046",
+      "bytes": 1674
+    }
+  },
+  "conclusion": {
+    "fifth_complete_work_native_prefix_accepts_arbitrary_owned_outside_repo_ordinary_path": true,
+    "own_complete_jacobian_mode_accepts_same": true,
+    "ordinary_disk_resource_body_or_scientific_gate_changes": 0,
+    "fifth_schema_or_kind_changes": 0,
+    "bootstrap_absolute_native_and_chord_bindings_must_be_genuine_at_new_path": true,
+    "convenience_first_anchor_launcher_rejects_parent_port_outside_work": true,
+    "original_owned_step_can_explicitly_use_byte_identical_target_port_copy": true,
+    "original_anchor_refs_preserved": true,
+    "full_fixed_problem_and_mean_unchanged": true
+  },
+  "actual_actions": {
+    "source_reads": true,
+    "new_execution_directory_created": false,
+    "scientific_copy": false,
+    "source_installation": false,
+    "native_binary_invocation": false,
+    "model_or_J_or_BVP_or_audit": false,
+    "live_candidate_or_CSR_changed": false,
+    "positive_lambda_one_available": false,
+    "accepted_DN_claimed": false,
+    "complete_surface": false
+  }
+}

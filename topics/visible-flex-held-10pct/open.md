@@ -48,6 +48,8 @@
 
 ## 2. 完整非线性尾及共同接缝
 
+[普通ext4第五/own路径合同](notes/2026-11-29-tail-fifth-DN-and-own-fixed-secondary-ext4-path-review.md)已核完整work可直接迁新普通盘，所有原科学/资源门保留；bootstrap、chord-install、native-manifest必须由原source installer在新地址真实生成，不能复制旧JSON冒已安装。own便捷launcher对旧work外port会拒，原owned step可显式接同SHA完整port副本并核原固定定义；该路线不需新增第六执行kind。
+
 [第六tmpfs前缀来源](notes/2026-11-29-tail-actual-DN-tmpfs-prefix-source-entry.md)已实际source-only0：61完整依赖、5源/6CLI、真实loader和client类安装恢复；首reader CLI失败另留。保原native4/chord3/8outer/全physical-H/J/audit和512MiB prefix余量，额外前缀门不冒native活动峰。尚无第六真实输入或own registry接纳；现普通ext4主线可以原第五，未用备用不重贴执行。
 
 [真实清单失败与有限hook检查边界](notes/2026-11-28-tail-integral64-original-inventory-and-loader-failures.md)：28182源SHA汇集真缺文件；56084直接hook0未覆盖真实nested链，后续只读确认v1过强portable.module identity。独立v2修正完整私有链退休，旧源/失败/实际范围不回写；新来源正独立发布。
