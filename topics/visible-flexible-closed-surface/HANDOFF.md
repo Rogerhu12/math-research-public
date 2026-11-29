@@ -8,7 +8,7 @@
 
 三STL每份4471284B、44714顶点/89424面、Euler2、固定3458顶点；原脚本/参数/SHA见[组成记录](notes/2026-11-28-2ecf-complete-original-G12-base-numerical-composition.md)。原Actions恢复场 **e3e6640b2fa93677fc3a00334de300fcf1473a2799f7d4561cbe07e695f25d3a** 不同于5778；它有自己的区域几何，18:31全尾cross-Gram退出1，不能冒用5778容差证。
 
-本轮已找到旧scratch的原prefix（359d…，3112330B）并恢复24个已核原raw（共80730280B）；目标目录现有2008B的占位field为349497…，不是原5778。旧两次Actions重算也未匹配5778。本轮r262_recovery已完成原4,631查询/18,552单元准确流，原端141分数与15个共同半径的全部两jet逐项核对相等，G12的新增8,554个查询也已完成（合计13,185，cache f36fdd62…），正在恢复四阶段求解及**实际恢复场自己的三帧**；哈希不同就列为新场并独立付误差/几何。新重生入口为scripts/3f95_r262_reconstruct.py、3f95_r262_export_meshes.py、3f95_r262_certify.py。原全尾失败已实复现为gzip原函数误名.json，改同字节.json.gz成功读取；四阶段本地首次原47,628自由度求解实际137/SIGKILL，未出接受场；完整重建迁公开Actions的3f95-visible-flex-r262.yml（单一队列）：原四个更新、各自真实三STL/完整连续证、同g h488子场及其三帧/完整证。原准确积分流另有本地checkpoint。本轮有界源包再生逐字核原供应器N768/N1536，保存原单带H2核和实际观测，不把软件核对冒接受步。另备同g实际最坏单元径向加密3f95_r262_refine_peak.py，预配h488的52个新半径仅在新场自身峰/全配方身份吻合才使用。原采样剖分已出X+C三参考STL，明确不是5778优化场；[参考记录](notes/2026-11-29-3f95-r262-original-mesh-reference.md)不继承原度量证。根规矩15禁止保存大数组/网格到Git、Release或artifact。
+本轮已找到旧scratch的原prefix（359d…，3112330B）并恢复24个已核原raw（共80730280B）；目标目录现有2008B的占位field为349497…，不是原5778。旧两次Actions重算也未匹配5778。本轮r262_recovery已完成原4,631查询/18,552单元准确流，原端141分数与15个共同半径的全部两jet逐项核对相等，G12的新增8,554个查询也已完成（合计13,185，cache f36fdd62…），正在恢复四阶段求解及**实际恢复场自己的三帧**；哈希不同就列为新场并独立付误差/几何。新重生入口为scripts/3f95_r262_reconstruct.py、3f95_r262_export_meshes.py、3f95_r262_certify.py。原全尾失败已实复现为gzip原函数误名.json，改同字节.json.gz成功读取；四阶段本地首次原47,628自由度求解实际137/SIGKILL，未出接受场；完整重建迁公开Actions的3f95-visible-flex-r262.yml（单一队列，已运行46258228511/job141331681792，源24731b16a）：原四个更新、各自真实三STL/完整连续证、同g h488子场及其三帧/完整证。原准确积分流另有本地checkpoint。本轮有界源包再生逐字核原供应器N768/N1536，保存原单带H2核和实际观测，不把软件核对冒接受步。另备同g实际最坏单元径向加密3f95_r262_refine_peak.py，预配h488的52个新半径仅在新场自身峰/全配方身份吻合才使用。原采样剖分已出X+C三参考STL，明确不是5778优化场；[参考记录](notes/2026-11-29-3f95-r262-original-mesh-reference.md)不继承原度量证。根规矩15禁止保存大数组/网格到Git、Release或artifact。
 
 ## 当前真正未完的完整强族
 
@@ -19,6 +19,8 @@
 本轮short_tail_extension从同一Gauss标架重建角导，使768→1536→3072角的局部数值Gram峰约.01147467→.0001783812→1.5770353e−6，sampledκ约6.397→5.15984→5.15707。这是局部数值记录，不是全闭/连续界。正生成同端点六jets的XYZ桥。[R331](results/R331-two-exact-compact-collar-families-full-reach.md)已付W040和自身R327的整个有限母面/双臂/双连接全相位reach≥.115，包含两外边法锥；短测地线判据与15项准确有理式已复核。仍是两个自由端的有边对象，不冒闭面完成；[R330](results/R330-exact-physical-two-jet-gluing-of-actual-short-tail.md)给真实有限6144 W040口至完整R329∞尾的准确两jet接合：按实际binary .57长度的右Hermite修正，全桥位置改动<2.364e−15、径二导<8.480e−14，得到闭材料面上的C²映射。有限collar不继承精确PDE的reach；桥全局g/嵌入/厚度仍未证。
 
 [R333](results/R333-longer-exact-W040-collars-with-complete-mother-reach.md)将同真W040精确连接延长到11/50，新增常f″/f段给K<7.36、support>.1505，完整未挖孔母面reach≥1/8.65、装真双臂后≥.115。新出口f=1.021936676…、f′=.349398607…正接R329；仍有两自由边。
+
+[R335](results/R335-two-pulse-R329-complete-extended-disk.md)保原M9整∞盘，双脉冲真外接到r=26/25，末m3约−1.30e−5，完整新盘连续Gram<7.759e−8、reach>.1329；固定同脉冲g与非零模式，两级数值2.063e−9→1.044e−9。它是新的外口输入，中央桥继续。
 
 **长尾：固定a294新g的最新M54场。** R319半高.350、平段.235、宽.100三次回窗、末.015真柱；R317/319/321中央双臂条件是外核norm≤1.915、(ρ+2.194)²+(|z|+.233)²≤3.830²、自身reach≥.115、|z|>.348，推出D≤3.830、held/D>.21726、δE/D>.05432、diamH/D>.38108、reach/D>.03002，外核须自己付账。
 
@@ -44,4 +46,7 @@ root协调共享文件；r262_recovery、short_tail_extension、strong_geometry_
 
 
 
-<!-- 3f95-pulls --> 最新实际pull/rebase 2026-11-29 11:38:07 UTC；公开已读 bb85c006e2c095c7a8601474daa2b655bf27b378；私已读 8a71f999720c60f7a0da500ef6b5c6eacd6dd7ee。两个根和题README差异为空。
+
+
+
+<!-- 3f95-pulls --> 最新实际pull/rebase 2026-11-29 11:48:07 UTC；公开已读 5433efae1ef5749e2dd7baec1a9aa29ba002785f；私已读 6d73dd267b91a9f7a460f46643c25e2cb2afb594。两个根和题README差异为空。
