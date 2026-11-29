@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-balanced-complete-3818-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Zinfty-pa2-empty-3819-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；三邻γ/n0-μQ及211整位置31/15jet保。[唯一2+2的α+β=S=0整面全闭](notes/2026-11-29-unique-two-pair-balanced-four-entire-first-success-8542.md)：首次62.355454s/0，D43完整φ2²φ39，全39域四源gcd6,1,0,0、普通回1，原重数DAG返W0²。一般2+2继续；单半C175全χ域3817已发，尚待真实结果。
+1. rankH4余211/1⁴；三邻γ/n0-μQ、2+2平衡整面闭，单半C175全χ域3817已发。211[pa2、Z∞/B−1原物理整图全闭](results/R150-appendix-unit211-Z-infinity-simple-B-node-incidence-original-cusp-incompatibility.md)：真实node中心的M/N/D三原，固定模7链首一free8 adj回1，同原几何覆盖+有限型下降，不需厚化节点节。Z0/B5及其它pa/Z继续，算子桥仍开。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
