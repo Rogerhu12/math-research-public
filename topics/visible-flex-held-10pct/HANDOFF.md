@@ -39,7 +39,7 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129。
 
 [R121](results/R121-mode-independent-support-density-budget.md)真证具体连续母核窗口：ρ∈[.0852,4.8]、a1≤.1238迫G<.142938459；不是全BVP无解。
 
-[R122](results/R122-continuous-frenet-domain-of-original-planar-seed.md)用真实49水平系数/原65图，20,858闭盒真证原s18生成解析式全六段m>.25，原桥严格正；不覆盖原Hermite插值/下一Newton，不冒BVP。
+[R122](results/R122-continuous-frenet-domain-of-original-planar-seed.md)用真实49水平系数/原65图，20,858闭盒真证原s18生成解析式全六段m>.25，同实际port的全桥m>.00407044；不覆盖原Hermite插值/下一Newton，不冒BVP。
 
 [Cartesian原生全场对比](notes/2026-11-29-f9f458c8-native-cartesian-full-domain.md) run46279038895/job141396779929真返：首12格峰RMS304.1745→186.2719、入口2.78e−17→0，但未改402格仍92原Frenet失败（12–15、17–86、104–121），全RMS=null；物理出口2.5739e−6未过门，Newton=0。完整原/候选raw和97BC保artifact15317680468，原raw SHA7d848636e35eab5ef8885a8449408e5a508965d6c9201186ffb12ea9a2b5286d；不再把局部改好当全可行。
 
