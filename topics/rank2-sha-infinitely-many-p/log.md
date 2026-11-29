@@ -647,3 +647,9 @@ R1076 section 11 integral negative-two logarithm非FF后立即实际pull --rebas
 逐项保实际商、线域、微分与完整零极簇，未将倒数点当同源纤维。根实查v20 01:35:42仍主步骤in_progress，未回终门；完整H归档后压缩，保全部已读规则与主桥缺口。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
 
 R1067 section 141 genuine cyclic traces非FF后立即实际pull --rebase：公共已读e659390ee20e2b493c6ac5c6958044639fd51bf3（2026-11-29 01:38:05 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 01:41:36 UTC：R1076§12：原负二p−3格的真实Verschiebung核公式
+
+支付整sigma分布、真实Verschiebung核、参数符号及相对p−7截断；未假定高阶留数或跨p非零。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R1076 section 12 genuine Verschiebung kernel非FF后立即实际pull --rebase：公共已读5ab3d9a39229e94d102708c07835f897b44e30ef（2026-11-29 01:44:25 UTC），根/本题README diff为空；更新本次未发布提交并重推。

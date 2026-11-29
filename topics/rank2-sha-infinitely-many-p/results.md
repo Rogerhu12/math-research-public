@@ -804,3 +804,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1067§141：真实p循环商的双簇、全线迹及互补驯系数
 
 每个真实循环商的倒数差、Jacobian密度及两簇分别核定；第一簇已在(a²)，逆簇/a读取固定非零邻接。原p+1全线迹精确化为n个指定驯系数，尚需原坏条件为该加权和多付一位。 [同编号全文](results/R1067-original-cyclic-traces-and-marked-miller-readers.md)。
+
+### R1076§12：原负二p−3格的真实Verschiebung核公式
+
+原p−3固定格用真实étale核的H_p/W_p及精确短窗L表达；两原δ点留数相等，仍保每点的完整高阶抵消。 [同编号全文](results/R1076-original-shadow-prym-torsion-and-local-readers.md)。
