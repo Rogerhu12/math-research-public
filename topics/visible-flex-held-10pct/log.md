@@ -610,3 +610,10 @@ read-g001只做最小branches:[main]过滤并修正slow36为径向物理profile�
 前条double39真native job141456397911于18:56:53 pull基5e97300559a0e72d8f7f9a5351a1aed62c54a3f1→正常push d94d92578ec93a8bb79a6dc5c17539745a0da8e0；根/题规则未变。其note/log的18:58为整点记录标签，实际push早约67秒，以本实际job时间为准。
 
 18:57:09.6089695 UTC 双仓真partial/sparse clone、pull --rebase（run46298079844/job141456511227）公defa2ae7ba9e56966d449dc1c7fa4ab9ac6717d8，私bf8dbe8ba8458657fda2acc9629ab68336c4d83b；公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题35d9acd0fe2eb3c1d411383c804ee23dc8b44266、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a均未变；QUEUE6b06f613364ff4429e308359886fefc02b375ba1认领匹配。根亲读真实日志。18:57主机再试仍No usable execution environment，未冒本地pull已恢复。下一双库真pull≤19:47 UTC。
+
+
+## 2026-11-29 19:06 UTC — .014与小支末两锚的完整真参数读取
+
+原只读run46298617447/job141458175962实际成功；根亲读三个全部原字段，永久存[完整24a/24p/23scale](notes/2026-11-29-f9f458c8-numeric-cubic-pair-g014-full-controls.json)。.014实际δ=.07491528424922521、RMS1.9941922432126698e−7、physBC3.4269325809991196e−17、metric6.397016599415018e−9；小支真G=.009196743931250004/.012465604307187506。原核a2>0/a3<0只是中间形态，不拒合法续接也不冒目标形态。全部源/物理/run/raw关联真核，无重复求解。
+
+前条native发布job141458060454真pull bd378ca7753ae58e76e396dc0c12181bae9df877→正常push ec75f8b8b0371c385e0f72e73eb8240ef42097b7，19:02:38.702 UTC，双README未变。
