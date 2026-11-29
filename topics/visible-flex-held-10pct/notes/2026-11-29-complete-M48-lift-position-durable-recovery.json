@@ -1,0 +1,33 @@
+{
+  "kind": "actual_complete_M48_stages_and_position_posterior_durable_recovery",
+  "actual_receipt": {
+    "completed_utc": "2026-11-29T03:46:05.314642+00:00",
+    "actual_creates_succeeded": 50,
+    "new_original_count": 49,
+    "new_original_bytes": 13530701,
+    "all_new_original_and_uploaded_copy_hashes_verified": true,
+    "actual_index_version": 9,
+    "prior_253_mappings_unchanged": true,
+    "total_original_count": 302,
+    "total_original_bytes": 89758683,
+    "index_sha256": "0ef2d3aa0d5539cc2876e50d89dfef72dacc5bcf12711d2d1435f693feaefe84",
+    "index_replacement_receipt_sha256": "6bd2319c7950c1b2b9e97495da0965ea5fbae9c54f494c5f142b6d35dbdb7798",
+    "manifest_sha256": "761bb85f8ef1227b0281b8173dc1a46d667c40436227635683a8f7800c46ff55",
+    "all_local_metadata_applied": true
+  },
+  "relocation_receipt": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/completed-recovery-staging-relocation-20261129-a/relocation.json",
+    "sha256": "92fa3f5a6013b93d41e496036749d3f90f475fad0b4740a2e06269786c532c7a",
+    "duplicate_uploaded_copies_moved": 64,
+    "bytes_moved": 26515978,
+    "original_scientific_files_or_live_numeric_tasks_modified": false
+  },
+  "initial_scratch_staging_failed_before_upload": true,
+  "new_full_staging_on_ordinary_ext4": true,
+  "prior_253_mappings_unchanged": true,
+  "all_new_originals_and_uploaded_copies_reverified": true,
+  "all_M48_original_nodes_initials_and_complete_lift_preserved": true,
+  "all_new_408_point_position_data_and_true_center_posterior_preserved": true,
+  "one_prelaunch_gate_snapshot_not_current_state": true,
+  "lambda1_or_BVP_acceptance_or_completion_claimed": false
+}

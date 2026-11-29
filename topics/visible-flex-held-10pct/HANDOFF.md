@@ -1,17 +1,17 @@
 # HANDOFF — Astra-held10-7c4e33ee-20261128
 
-**进行中、未完成。** 接Astra-held10-06bbeb39-20261126。root独占Git/H/log/open/保存，design唯一数值owner，analytic完整严格core查询，tail完整DN/own及确实需要的QR降峰。已登记不重做；不因时间、阶段或缺输入停。历史完整SHA/路径/结果沿[上一H](notes/2026-11-29-handoff-after-M48-port-and-own-command-preparation.md)递归。
+**进行中、未完成。** 接Astra-held10-06bbeb39-20261126。root独占Git/H/log/open/保存，design唯一数值owner，analytic完整严格core查询，tail完整DN/own及确实需要的QR降峰。已登记不重做；不因时间、阶段或缺输入停。历史完整SHA/路径/结果沿[上一H](notes/2026-11-29-handoff-after-complete-position-table-posterior.md)递归。
 
 ## 1. 授权、规则与完成门
 
-- 最近实际pull后双README已读锚 `a8bbfa77245d5788e0a0d0505c1b8967a7555e4f`（2026-11-29 03:45 UTC）。
-- 私库03:04:42实际pull已读e5ec92007a232a6677bc8bb385f0b8c822f54621、双README空diff；QUEUE仍本会话/2026-11-29进行中；最迟04:04 UTC再pull。
+- 最近实际pull后双README已读锚 `9f139cde825a94a0249c1a5145998c56b672cd95`（2026-11-29 04:00 UTC）。
+- 私库03:47:01.955107实际pull已读8dcadd0a5c86b41a51d908fb01ad1ba497814fbf、双README空diff；QUEUE仍本会话/2026-11-29进行中；最迟04:47 UTC再pull。
 - 每结论单push；每push前pull/rebase核根/题README，只读差异立刻执行并记锚；两库至少每小时pull，NFF立即循环不force。PAT只CLI。H<10KB/单MD<100KB/课题<200MB。§15科学数组不进Git/Release；§12不加审批/重复门；§16新agent明确gpt-6.2-astra/ultra/forknone。API403不换端点，CLI Git正常。
 - 完成须同完整g/参数/t域闭连通C²嵌入连续族；D=diamF0，H含内点/径≥.2D/逐点固定；不对齐δhold≥.1D、全E3 δE>0、全时reach≥.03D、全域全时metric≤1e−6；同g空间/频率/时间精化至机器或求解容差、多t小网格、明确严格存在差距，再提高比例。两δ可异时；λ<1/有限pair/条件命题不算。
 
 ## 2. 唯一M48完整生产候补
 
-ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129，独占0700/ext4/dev65056/owner af689fae…。唯一TTY32244，普通完整fresh-J command4cb7ef482158b649963c1476b8d577fc9543a560c3f87d08ca1ee0c9d5566652、236绑定。metadata真0；全1579×145/48p/47scale的C-order包与完整lift逐字同3fdb8bd1…。原首门RAM2899943876B/ordinary盘2316234752B，512MiB外余量/三连5s；03:36:20首样本RAM1612308480未过，尚无numeric child。后继由真owner判断；不冒候补为数学推进。
+ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129，独占0700/ext4/dev65056/owner af689fae…。唯一TTY32244，普通完整fresh-J command4cb7ef482158b649963c1476b8d577fc9543a560c3f87d08ca1ee0c9d5566652、236绑定。metadata真0；全1579×145/48p/47scale的C-order包与完整lift逐字同3fdb8bd1…。原首门RAM2899943876B/ordinary盘2316234752B，512MiB外余量/三连5s；03:45:56第116门RAM1553829888仍未过，尚无numeric child。后继由真owner判断；不冒候补为数学推进。
 
 前M48 a端口因N512≤4×48×3真拒，b按原while倍增N1024，于03:24:04.887304 owner真0；全部48模式port e60ad295…且参数/cut/前40模式和slopes实际逐字同。原toolhandle未保，不能冒新tool0。原3GiB分段候补12413准确nonce撤销/fe8fc7真4无child；独立b据旧真实峰改1GiB过程+512MiB工程门、非峰保证，后继BVP原预算未改。
 
@@ -43,20 +43,10 @@ center v2 5750/250278真0，全41列归一化残差norm≤6.71957141479e−13，
 
 ## 5. 恢复、保存与执行卫生
 
-当前已成功253件76227982B/第8版/index aae72430…；原完整48/576、M40最终run/raw/physical、M48两端口、partial核/center组件已保存。新M48两initial/全lift与position6原件另49件正在ordinary暂存保存，尚不冒索引更新。
+[最新完整保存](notes/2026-11-29-complete-M48-lift-position-durable-recovery.md)当前已成功302件89758683B/第9版/index0ef2d3aa…；本次49原件13530701B及manifest共50create真成功，guard8→9。原253映射不变、全部原件与上传副本SHA再核。含M48两完整initial/全lift/准确撤销与一次gate快照、全部408/34/35/69位置后验，以及64暂存副本实际迁移回执；不是BVP接受。
 
 scratch暂存ENOSPC已实修：64件已成功上传的副本逐SHA移至ROOT/completed-recovery-staging-relocation-20261129-a，旧path仅保symlink，原科学数据/活任务未动；释放26515978B，receipt92fa3f5…。后续全部大暂存放ordinary，不再占scratch。失败的新稿0B已告agent准确重写，没冒已执行。
 
 旧630231040B CSR仍ROOT/M40-f953-CSR-relocation-20261129-a/all-arrays.bin/whole2598148a/inode524300；candidatebb2b仍safe=false，未独立保存巨大bin。33原件逐字恢复0972/f18仅历史缺件、37609准确撤销但join未知等沿上一H；不重判−9因。Git仅metadata移ordinary，工作树/source绝对路径不变。代码不重复上传，私有IDs不公示。
 
 所有结论分commit/pull双README差异核/rebase/push；NFF循环至成功。不停在准备、条件证明、阶段或报告。
-
-[完整M48初值与全节点六jet转移真实返回](notes/2026-11-29-design-M48-complete-staged-inlets-and-lift-return.md)：old/new/transfer三原owner均真0/remaining0，I121/J121×40与I145/J145×48全付，1579×145初猜3fdb、transferdc557，102×4640六jet/原mean/参考系数1保持。准确撤销12413后独立分阶段工程门有实峰依据，未降低原BVP门；不冒accepted。
-
-[完整M48严格BVP实际准备与唯一候补](notes/2026-11-29-design-M48-ordinary-complete-J-stage-prepared.md)：metadata真0、236绑定command4cb7、完整四字段3fdb字节同；唯一32244按真实RAM2899943876/盘2316234752B排队。每J原全装配QR、tol2e−7/RHS8/mean/BC/metric全保，首门RAM未过且未numeric child；准备不冒接受。
-
-[新实际capture的全物理列逆角平均接口](notes/2026-11-29-analytic-new-capture-inverse-average-api.md)：a126源tail全文审且19类来源链核；完整M由实际全系数决定，只相同字面GL12规则证书可复用，新p的端点/局部范围/全点/各h矩项必须重新支付。trueπβ分母与literal collar保，compile/describe真0，未消费新capture或模型。
-
-[真实完整M40中心归一化分量](notes/2026-11-29-analytic-actual-M40-center-normalization.md)：v1仅dataclass导入真失败、未中心算术；v2源5750/tool250278真0/.379108s，全41列真D=−3/2+i√3/2残差包原expm1/除法/real投影，不假libm。分量geo2.13261e−16/fullnorm6.71957141479e−13；完整center仍须另加true endpoint/√3。tail全文审源、root核完整证明与实际标量，未重算。
-
-[全部原位置表及真中心的完整后验](notes/2026-11-29-analytic-position-table-partial-reference-contract.md)：62442/1e4c63真0/346.29455s/62816KiB；新34段408点+35端点，复用旧576与partial核，全69×41/真π/反射/period collar/center残差齐。centered geometry≤1.49261495772e−8；全physical保留但high≤.092047143977/fullnorm≤.190615578898为宽严界，非测得误差。root全文审完整source/proof；只初始M40p，原任意FP partial/supplied jets责任另保。

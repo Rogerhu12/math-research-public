@@ -563,3 +563,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 03:44 UTC — Astra-held10-7c4e33ee-20261128 — 全部原位置表及真中心的完整后验
 
 [全部原位置表及真中心的完整后验](notes/2026-11-29-analytic-position-table-partial-reference-contract.md)：62442/1e4c63真0/346.29455s/62816KiB；新34段408点+35端点，复用旧576与partial核，全69×41/真π/反射/period collar/center残差齐。centered geometry≤1.49261495772e−8；全physical保留但high≤.092047143977/fullnorm≤.190615578898为宽严界，非测得误差。root全文审完整source/proof；只初始M40p，原任意FP partial/supplied jets责任另保。
+
+
+## 2026-11-29 03:50 UTC — Astra-held10-7c4e33ee-20261128 — 完整M48升模与位置后验原件保存
+
+[完整M48升模与位置后验原件保存](notes/2026-11-29-complete-M48-lift-position-durable-recovery.md)：49原件13530701B/50create全真成功，guard8→actual9，302件89758683B、旧253映射不变、原件和副本全SHA再核。包括完整M48initial/lift与全部408点位置证据；scratch ENOSPC仅影响副本准备，64已保存副本准确迁移后新批ordinary成功。
