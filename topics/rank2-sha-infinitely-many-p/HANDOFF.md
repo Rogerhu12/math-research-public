@@ -9,11 +9,11 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-negative-ray-volume.md)保至R295§49/R1077§41/R1078§30、v22源及全部归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
 
-- 最新实际pull --rebase：公开09:50:06 UTC/main 51996ae7abe19236a3d8decae7963eded5e70d53（2026-11-29），私库09:50:12 UTC/main afcc13ed4f4e7f304680c6e9c344bd231fcba23f（2026-11-29）。
+- 最新实际pull --rebase：公开09:51:56 UTC/main 1fa25b52815eece0817e733bbb84ca7b716f5a50（2026-11-29），私库09:52:01 UTC/main 39638ca2e2b980341a6077479c8c617dacf6b13a（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse-index，后续pull不加depth1。原路径链接scratch/rank2-git-persistent-20261129-0827的public/private，工作树及refs持久；共享磁盘满使两objects整目录暂移/dev/shm/rank2-private-objects-20261129-0843及rank2-public-objects-20261129-0853。09:11断连重置shm后，09:15以blob:none部分克隆补回完整对象，保原已推refs/index/稿件；未手删pack。[环境旧记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 06:56–07:52曾因executor不可用错过07:48/07:49小时pull；已诚实记入上述完整H及log，恢复后继续实际两库pull。
-已推R295至§50、R1077至§41、R1078至§30。
+已推R295至§51、R1077至§41、R1078至§30。
 现继续双源真野Miller与新辅助射线；原q-log指定极及真实同源归一；七线同处配对与圆分导数。均未冒作完成。
 
 继续根审：全F测度、惰性双水平BSS与负权中心斜率；原稿均在checkpoints或git-recovery-checkpoints。
@@ -33,7 +33,7 @@ E63两点由5/11二下降独立；κ=2−δ、D=252、h=D/κ。完整ε63、253�
 
 ## 原 S 的独立直接门
 
-R295至§50。[完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。§§41–44付原极的Cartier²、完整Hecke中心极限、各盘残数与反向分母。§§45–47付固定权25忠实角、相反CM型/共同Ω归一、辅助7/19及原signed指定角深层非零；非零不代估值上界。§48真有向同源的原中心/指定角/cusp三项准确残数恒等仍需排相消。§49原Rubin负一特化经Kato原r=1角及系数Frob等同相对L值；同一固定dlog在物理LT首层的四系数精度给原A赋值，参考首系数unit。四项不零等价旧s_(p+1)单位。新[负射线卷](results/R295-original-s-negative-rays-and-integral-sphere-readers.md)§50正权Kato实现a=p^(2r)的原负专化，保全有限Gauss/CM格/系数Frob；CST真实周期比的估值为2r·ord₀J+c_p，参考及目标在足够大r非零。统一整参数/框给完整径向迹；权零极限导为真权二尖点形式，不能伪装成有理函数对数。所需2r+O(1)上界仍未付。
+R295至§51。[完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。§§41–44付原极的Cartier²、完整Hecke中心极限、各盘残数与反向分母。§§45–47付固定权25忠实角、相反CM型/共同Ω归一、辅助7/19及原signed指定角深层非零；非零不代估值上界。§48真有向同源的原中心/指定角/cusp三项准确残数恒等仍需排相消。§49原Rubin负一特化经Kato原r=1角及系数Frob等同相对L值；同一固定dlog在物理LT首层的四系数精度给原A赋值，参考首系数unit。四项不零等价旧s_(p+1)单位。新[负射线卷](results/R295-original-s-negative-rays-and-integral-sphere-readers.md)§50正权Kato实现a=p^(2r)的原负专化，保全有限Gauss/CM格/系数Frob；CST真实周期比的估值为2r·ord₀J+c_p，参考及目标在足够大r非零。统一整参数/框给完整径向迹；权零极限导为真权二尖点形式，不能伪装成有理函数对数。§51以BFH局部全分裂二次扭作共同指数泛函的非零见证，BKO参考signed整基给初值非零同角的全部r参考非零；不改变主曲线，不证参考赋值。所需2r+O(1)上界仍未付。
 
 
 [R295](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md) 原固定 S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)、X=x³、s6=1。真正普通Katz平方及AH usual全Selmer给 2+corankSha≤2ordG；原J′_S(0)≠0即足够（有理非零，无需单位）。R300全p-core保真实S，不能换输入。

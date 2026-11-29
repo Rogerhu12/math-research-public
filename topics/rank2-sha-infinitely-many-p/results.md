@@ -575,3 +575,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R295§50：负算术射线的原Kato比较、真实周期斜率及整几何迹
 
 正权Kato源精确实现原负反圆分专化，共同有限Artin/周期/Tate因子相消；实际反向torus的周期比斜率为2r·ord₀J+c_p。真邻点上统一整坐标和框给完整径向迹；非零不代斜率上界，权零原函数为阿贝尔积分而非单位对数。 [同编号全文](results/R295-original-s-negative-rays-and-integral-sphere-readers.md)。
+
+### R295§51：同一局部signed整基与BFH二次扭见证参考所有负权非零
+
+在初值非零的同一角上，BFH选局部全分裂的正二次扭；原Kato特化的共同局部泛函若杀参考signed基也必杀该扭，与其非零中央值矛盾。得到每个r的参考非零，不改变主曲线、不推出估值单位。 [同编号全文](results/R295-original-s-negative-rays-and-integral-sphere-readers.md)。
