@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **实际部分返回／C175五整域普通闭，69整域未返及必要≤276** — [2026-11-29-unique-half-C175-whole-fields-first-partial-and-C69-8542.md](notes/2026-11-29-unique-half-C175-whole-fields-first-partial-and-C69-8542.md)：run46305205277/job141478854602，120.088617597s/−14/RSS228816；全6QQ因子原重数返回，前5每域20列/字面VS⁴七原完整，4.928255s最后；69阶段全未知，旧重数DAG给C69·UχV43S168∈I，非全图空。
+
 - **纯证明／Z0真实node图排除及两特殊零点pa2整图全闭** — [R150-appendix-unit211-Z-zero-simple-B-node-incidence-original-cusp-incompatibility-and-genus-two-special-zero-exclusion.md](results/R150-appendix-unit211-Z-zero-simple-B-node-incidence-original-cusp-incompatibility-and-genus-two-special-zero-exclusion.md)：原同点Hermite除式精确R2/R4与原D14，手算mod7七链q2、D余5，首一free8 adj普通1；节点无穷远与三次降头全保，接另一Z∞面、外部简单根与B/C覆盖，当前U-atlas整个pa2、Z0/∞全闭；零数学执行。
 
 - **纯证明／n0的κ0支全mean恢复与2Q=1整面排除** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-full-means-and-half-D-quadratic-face-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-full-means-and-half-D-quadratic-face-exclusion.md)：真实D碰撞普通付款、同三点基和完整D交叉、三条mean精确返回；Munit、c1整首一二次18M²+M−3，逐边立方和与矩阵立方分开，原trace=(45−82M)/512，整数4992返1；只本支c−1unit，零数学执行。

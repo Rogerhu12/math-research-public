@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-both-special-pa2-empty-3821-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-C69-partial-3822-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；三邻γ/n0-μQ、κ0-c1闭；2+2平衡闭。211[整个pa2且Z0/∞图全闭](results/R150-appendix-unit211-Z-zero-simple-B-node-incidence-original-cusp-incompatibility-and-genus-two-special-zero-exclusion.md)：Z0原R2/R4与A双jet判别式，完整mod7七链余5、free8 adj返回1；接原几何覆盖/外部简单根和B/C交换有限型下降。其它pa、其它Z继续。C175前5整域已返，69域未返，实际边界另记。
+1. rankH4余211/1⁴；三邻γ/n0-μQ、κ0-c1闭，2+2平衡、211pa2且Z0/∞闭。[C175六因子/5整域成功/69未返](notes/2026-11-29-unique-half-C175-whole-fields-first-partial-and-C69-8542.md)：度重数(1,5)(2,14)(3,5)(3,14)(4,4)(69,1)，前5七原返字面VS⁴；原重数DAG给C69·UχV43S168∈I，必要≤276。69无阶段返回，原尾保；接新原零点第二矩。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
