@@ -85,3 +85,7 @@
 ### R295§38：原移动边伴随值约分与单CM环面字面平方
 
 选定实际Katz生成元后，原f伴随L值与Gamma完全约分，仍保变权tame及两p位成本。固定g环面用真实对偶得到字面平方；最优ω基、代数微分和两枚p-Euler给同一固定代数C及Tₚ²=C·Kψ(W)Kψχ(0)，故原Tₚ′非零等价J′非零。CM值的阶乘增长仍在，未付跨p简单零。 [同编号全文](../results/R295-original-fixed-cm-projection-and-oriented-hecke-readers.md)。
+
+### R295§39：单Gaussian全周期与原S的整截面鉴定
+
+固定有限toric轨全部化为同一Schwartz/Gaussian；两轴真实乘子给与S(z/√34)相同曲率。辅助7处仅用有界测度和真core定十二倍权相位，再以四个实周期类及Bohr频率分离给整截面恰为原S或固定六倍交替。b只可能在34或102的有理平方类；此识别未证无穷p简单零。 [同编号全文](../results/R295-original-fixed-cm-projection-and-oriented-hecke-readers.md)。

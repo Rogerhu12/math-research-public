@@ -9,15 +9,14 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-e63-and-original-s.md)保至 R1067§154、R1073§46、R1076§17 及所有旧归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)。
 
-- 最新实际pull --rebase：公开06:49:23 UTC/main 28b1cf33bef7a3c819a7be11ef43b6bd31d096be（2026-11-29），私库06:48:47 UTC/main b83787e54547b30b71e96ff8671c054ddcebc1bb（2026-11-29）。
+- 最新实际pull --rebase：公开07:56:20 UTC/main 07e7cff8f165d265cc29a5599d9d77b6a1f29b8e（2026-11-29），私库07:55:21 UTC/main 6eb1da85728108c7b0af1a280daec6d51dd239b6（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse，后续pull不加depth1。06:09恢复后重新部分克隆并实际pull；缓存分别在/dev/shm/rank2-public-cache-20261129-0612与rank2-private-cache-20261129-0612，原路径为符号链接。勿手删packs，重启失效时按[环境记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)重建。
-06:56 executor再次unavailable；此前fetch遇signal9后官方低内存repack成功，重试未创建进程。2026-11-29 07:37:40 UTC仅API核公开5d8a8f5b2dbb55c8d95b60f2610d292689772f36、私库215bf980b8616479b5fb4dcad1c8df276e22705e，四README仍为上列blob、QUEUE保持；**非实际pull**。07:33核账户27个running job，未新增Actions。仅用云端小文本更新本H，恢复后先补两库实际pull再逐结论发表。
-已推R295至§38、R1077至§29、R1078至§21。**以下尚未登记/发布**：
-- R295§39已根审，checkpoints/root-reviewed-20261129-0615/r295-section39.json；源SHA0dc0d6fddae2f0f11673be532f656b3482310d6b78ae06ca8e8e2658c32e3149。
+06:56–07:52 executor中断，旧shm缓存随后丢失；07:47实际pull重试仍未能创建进程，故07:48/07:49每小时截止确实逾时，API核对不计pull。07:52恢复后两库重新blob:none部分克隆并实际pull，已读提交见上；中断细节保于5031e9c36f4bcb3042012a22142c5c3a2eeecee1的H。
+已推R295至§39、R1077至§29、R1078至§21。**以下尚未登记/发布**：
 - R1078§22/§23与R295§40完整根稿另保为公开库未挂ref的文本blob：57ef6f05aea30e66d2aef369d94567aa2deb1a0f、1765d36a2dfcebdd710128f3a571800953033959、03ad33079e6c61e6c932ae7c5c8a9ee6f95a8e23；可fetch_blob恢复。它们不是已推结论。
 - R1077§30全稿在geometry_recovery会话store e63linesfull及本会话完整消息。原全49 Mellin非零落二次角；两完成CW乘积非同处Hilbert，真实中心自对偶cup由全局互反零。
-现继续：双源真野Miller及新辅助射线整增广；惰性原q-log指定SS最高极；七线真扩域、同处配对和圆分导数。都不以中间条件作完成。
+R295§41/42完整根审稿待发：源码blob 530922896c00a9f909a6d07f611ac40523e0a092、64065119af03fdd538a285e8f2e853203ab58f11。现继续双源真野Miller与新辅助射线；原q-log指定极及真实同源归一；七线同处配对与圆分导数。均未冒作完成。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -34,7 +33,7 @@ E63两点由5/11二下降独立；κ=2−δ、D=252、h=D/κ。完整ε63、253�
 
 ## 原 S 的独立直接门
 
-R295续登记至§38。选定实际Katz生成元后，原f伴随L值与Gamma完全约分，仍保变权tame及两p位成本。固定g环面用真实对偶得到字面平方；最优ω基、代数微分和两枚p-Euler给同一固定代数C及Tₚ²=C·Kψ(W)Kψχ(0)，故原Tₚ′非零等价J′非零。CM值的阶乘增长仍在，未付跨p简单零。 [完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。
+R295续登记至§39。固定有限toric轨全部化为同一Schwartz/Gaussian；两轴真实乘子给与S(z/√34)相同曲率。辅助7处仅用有界测度和真core定十二倍权相位，再以四个实周期类及Bohr频率分离给整截面恰为原S或固定六倍交替。b只可能在34或102的有理平方类；此识别未证无穷p简单零。 [完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。
 
 
 [R295](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md) 原固定 S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)、X=x³、s6=1。真正普通Katz平方及AH usual全Selmer给 2+corankSha≤2ordG；原J′_S(0)≠0即足够（有理非零，无需单位）。R300全p-core保真实S，不能换输入。

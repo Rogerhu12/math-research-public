@@ -443,3 +443,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R1078§21：固定单点全精度与原Frobenius的Kummer充要门
 
 真全域T³在新辅助ray无短和给固定144标函数的任意j单点p^j幂；取逆消O极。全q条件精确等价数域整一差，保Kummer提升offset与β下降。有限群双射表明全部β参数仍只读原native槽，原T³已付其交；非剩余存在及跨p结论仍缺。 [同编号全文](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。
+
+### R295§39：单Gaussian全周期与原S的整截面鉴定
+
+固定有限toric轨全部化为同一Schwartz/Gaussian；两轴真实乘子给与S(z/√34)相同曲率。辅助7处仅用有界测度和真core定十二倍权相位，再以四个实周期类及Bohr频率分离给整截面恰为原S或固定六倍交替。b只可能在34或102的有理平方类；此识别未证无穷p简单零。 [同编号全文](results/R295-original-fixed-cm-projection-and-oriented-hecke-readers.md)。

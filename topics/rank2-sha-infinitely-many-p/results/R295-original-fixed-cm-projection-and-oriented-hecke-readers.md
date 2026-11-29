@@ -317,3 +317,85 @@ Katz Thm.2.1.1 在两条 ν⁻¹ 上各自的未分歧 modified Euler 与双删�
 跨 p 时 (A) 仍有 Γ(m+1)。古典二元 theta 在固定 CM 点的绝对矩满足 |Σ_z c(z)z^m e^{-cNz}|≪C₁^m Γ(m/2+1)·poly(m)，每个固定变换和有限数目的复共轭可同时取某个 C₁。Tₘ 的自然复上界因而约为 C₁^m√(m!)·poly(m)；若以 m! 去正规化得到小 house，便引入每一个 ℓ≤m 的 v_ℓ(m!)。对每个固定 p，(B) 只使 bad 的原单 period 在零点至少二阶；未由此取得原全局分母抵消、非零简单导数或无穷个好素。先前 small Petersson quotient 与本稿无变动 adjoint 的大 CM 值不能交叉拼接成同一个算术数。
 
 来源：Cai–Shu–Tian, *Explicit Gross–Zagier and Waldspurger formulae*, Algebra & Number Theory 8 (2014), pp.2538–2540, (1-1), Theorems 1.8–1.9，https://msp.org/ant/2014/8-10/ant-v8-n10-p05-p.pdf 。Hsieh, 作者 2025-11-11 本 https://www.math.ntu.edu.tw/~mlhsieh/research/TRIPLE3.pdf ，(2.18), (3.10), (3.14)–(3.15), Prop.3.7。Castella, https://web.math.ucsb.edu/~castella/Kato-Schoen.pdf ，Thm.2.1.1, Lemma3.2.1, (3.11)–(3.12)；其 Hida 求值 (2.3) 见 https://web.math.ucsb.edu/~castella/Heegner.pdf 。
+
+## 39. 单Gaussian的真实周期与原S整个截面的识别
+
+### 39.1. 全有限轨共用同一二元 theta 模型
+
+沿用本卷§38的单 toric 平方，τ=ω、k=m+1、μₘ=ψψ₀ᵐ/A，πₘ=θ(Aψ₀ᵐ)，源微分的晶格是 Ω∞O_K 且 Ω∞=sΩ，s=(1−ω)⁻¹，Ω>0。选定坏位的一个 w∈GL₂(A_f)，其各分量就是前稿选出的 newvector right translates，其他地方取1。所取 test vₘ 对 12|m 有 vₘ=e_μ R(w)vₘ⁰。由于局部 e 的积分相当于在 P 的积分变量中再作 compact torus 变元，归一 vol=1 后 P_μ(vₘ)=P_μ(R(w)vₘ⁰) 字面相等。后一个表达对所有 6|m 都有定义；在部分 m 某个定向局部投影未预先计算也无妨。
+
+K 类数一，A_Q×K×\A_K× 的有限 ideles 可取整单位代表，再除 finite stabilizer 得固定有限多 t_i∈Ô_K×。可以统一采用 full principal level；所有权的 ψ₀ᵐ 在整单位上平凡，包括三处，但此断言在 6|m 时**并不要求**三处 uniformizer 的 unitary 值也相等。toric finite 权 μₘ(t_i) 和 Haar 权因而不随 m。有限章和在所有 m 一律使用相同点、同一有限 translate w。取 b>0 有理数，使 det(w)Ô=bÔ。令 r_i=t_iw，d_i=det(r_i)/b∈Ẑ×。右乘 diag(d_i⁻¹,1) 属于全部原 K₁(N_g)，不改变 primitive 新向量。继而统一在左乘 Q-有理矩阵 diag(b⁻¹,1)，将所有这些有限矩阵同时化为 γ_i∈SL₂(A_f)，且同一 arch point τ 变为 τ/b，经典 adelic factor 从 y^{k/2} 变为 (y/b)^{k/2}。
+
+在类数一及 6|m 下，gₘ 的 q¹ 归一为原二元 theta
+    (1/6) Σ_{x∈O} Φ_A(x)x^m q^{N x}，
+其中只是将有限 ray 角写于主元 x、在 conductor 不互素处取零。ψ₀((x))ᵐ=xᵐ，A((x)) 对全部六单位不变。保持 norm 的正交群作用与 SL₂ 的有限 Weil 表示对易；有限 adelic translate γ_i 只将有限 Schwartz 函数换为 r_f(γ_i)Φ_A，∞ 持原 holomorphic harmonic xᵐ。可直接用 theta kernel 的 SL₂(A_f) equivariance 或用局部傅里叶转换和 Poisson 求和；Weil index 属于固定 norm 二次型，不把无穷多项式的 degree 另附到 finite transform。所有各项的有限 Haar/char 权和为一个固定 Φ∈S(A_{K,f})；包括初 1/6 及任何统一的有限归一。其支撑在一个固定 fractional lattice，且在一个固定更小 lattice 上周期。前稿的代数 CM 数于是满足（所有12|m，右侧也一直定义到6|m）
+\[
+ T_m=b^{-1/2}\frac{2\pi i}{\Omega_\infty}
+       \left(\frac{2\pi i}{\sqrt b\,\Omega_\infty}\right)^m
+       \sum_{x\in K}\Phi(x)x^m e^{2\pi i\tau N x/b}.
+\]
+任取 η∈μ₆，x↦ηx 的正交变换与 r_f(γ_i) 对易，故 Φ 仍分别取 μ₆ 不变值。在这里若将同一 t_i w 错换成各自不相容的实平方根 determinant，便会失去共同 b。
+
+用 + 支 θ(Aᶜψ₀ᵐ) 时，初 finite weight 是 Φ_Aᶜ(x)=Φ_A(bar x)。c 为同一 norm 二次型的正交变换，也与每一个 r_f(γ_i) 对易；μ(t_i) 未动。因而经 x↦bar x 换元，+ 支是同一个 Φ 而将 x^m 换作 bar x^m。对所有正的 6|m，它的 Rankin L 恒含 L(ψ,1)，所以 Waldspurger 给这个原 period 恒零（若局部 Hom 不存在，period 本身亦零）。m=0 不直接套 CST 的离散系列无穷常数：按本节§39.3对7处同一解析求值的有效延拓，本卷§38(B)给 T₇(0)=0，且两枚中心 Euler 与 Ω₇ 都非零，故代数 T₀=0；g₊,₀=g₋,₀，反轴的常数项也为零。这个推论不借§39.3后半的相位定号，其非零输入只用 m=6。非六倍的两个方向和均自动被 μ₆ 对称杀掉。于是
+    Σ_x Φ(x)bar x^m exp(2πi τ Nx/b)=0  对每个 m≥0，
+而 x^m 方向有前稿实际 Tₘ，不曾从一个方向的零直接推出另一方向零。此处陈述的全权延拓只涉及固定 finite lift 和单 toric period，m≡6 mod12 的局部测试是否成为非零 test 已由下文的整个截面鉴定处理。
+
+### 39.2. 曲率与两个椭圆变量
+
+在上述 fractional lattice 上 exp(−πi Nx/b) 是一个有固定有限周期的相位：只要 λ 同时在原周期格且 Tr(x barλ)/b、Nλ/b 均为偶整数，则平移 λ 不变。吸收此相位得 Ψ。置 a=π√3/b，β=2πi/(√b Ω∞)，并定义
+\[
+ H(t,s)=e^{-ts/(2a)}
+          \sum_{x\in K}\Psi(x)e^{-aN x+t x+s\bar x}.
+\]
+Gaussian 衰减使此函数在 C² 局部正规收敛。取固定 lattice L=nO_K，n 为充分可除正整数，使 Ψ(x+λ)=Ψ(x)，并对所有在支撑格中的 x 及 λ∈L 满足
+    Tr(bar(δλ/b)x)∈2Z.
+这么选可行，因为所有 rational denominators 固定。对自由双变量先把 (t,s) 平移 (a barλ,aλ)。以 x−λ 重标给乘子 exp(aNλ+tλ+s barλ)。另作 (a barλ,−aλ) 平移时，项的附加指数 a(barλ x−λ bar x) 属于 2πiZ：等式由上一 trace 条件及 δ=i√3 直接代入。因此合成后是只动 t 的平移，Gaussian 补偿因子 exp(−ts/(2a)) 准确抵掉 s barλ。相同计算交换两轴得
+\[
+ H(t+2a\bar\lambda,s)=e^{aN\lambda+t\lambda}H(t,s),\qquad
+ H(t,s+2a\lambda)=e^{aN\lambda+s\bar\lambda}H(t,s).
+\]
+这给正次数外积线丛的两个字面 multiplier。上一节全轴零给 H(0,s)≡0。定义整函数
+    G(z)=β H(βz,0)，
+其 m 阶导数为上节定义的 Tₘ，并对 6∤m 为零。令 Λ_G=(2a/β)bar L，γ=|β|²/(4a)=π/(√3|Ω∞|²)。则
+\[
+ G(z+\ell)=\exp(2\gamma\bar\ell z+\gamma|\ell|^2)G(z)
+ \quad(\ell\in\Lambda_G).
+\]
+有 (2a/β)=−δΩ∞/√b，故 Λ_G 与 (Ω/√b)O_K 可公度（s,δ∈K×）。由 G(0)=0，其值不能含一个先验任意增添的常量。
+
+原 S₀(z)=S(z/√34) 具有**同一个 γ**。在 Λ_E=Ω∞O_K 上等边晶格的 Weierstrass quasi-period 是 η_ℓ=π barℓ/area(Λ_E)：反全纯系数由 Legendre 关系定出，可能的正则线性系数被 [ω] 的三次旋转迫零。area=√3|Ω∞|²/2，而 S 是 degree 34 的 σ^{34} 乘椭圆函数，故缩放 z/√34 后乘子正是 exp(2γ barℓ z+γ|ℓ|²)；σ 自带的 ± 半字符也由偶次34杀掉。可取 Λ_S=√34·Ω∞O_K 对所有平移，原 S₀(0)=0，且 s₆=1。两个 theta 截面共同的 γ 是下文实周期分离的必需条件。
+
+### 39.3. 在固定七处拉直所有十二倍权的符号
+
+6|m 时 ηᵐ=(ψ/barψ)ᵐ，因 ψ₀/ψ=κ 且 κ²ᵐ=1。故 L(νₘ,1)=L(ψ^{2m+1},m+1)。把 R295(15) 代入上稿(A)，存在一个固定 A≠0 使
+    Tₘ²=A·34⁻ᵐ(m!sₘ)²   （12|m,m>0）。
+它包含固定代数 L(ν_*,1)/Ω∞，A 为固定非零代数数。逐权平方不能在这一行自行定号。
+
+辅助选 p=7 只为比较解析权的相位。它是好 ordinary split，于 A,B,ψ,ν_* 的 tame 导子均无关。在7处 g 是否 irregular 无需假设；单 toric 的 Hida family、canonical Igusa 求值及两个 p-Euler 只用实际 CM branch。对原 S，R295 §§2–4 的 Amice 构造可对 **7S** 使用：原多项式仅固定分母7、普通 sigma 仍在 tZ₇[[t]]，再除7得有界 Q₇-值测度，容许统一的 −1 估值误差。R295(20) 的原正权插值全数仍真，(21) 的误差至多 v₇≥m−1，足以同样取极限、证明整支 (4) 于 Q₇。这里没有调用原 full-Sha 比较在额外七处的推广。
+
+单 Euler 正号也可直接核。R295§19.1 已用与原13算子交换及全格范数给真实 inverse 7-core 在 S 线的 c₇∈μ₆，标号按 R300(22)–(25)。其真正 core 测度给 G₇(t_m)=(1−c₇ eₘ)Mₘ，eₘ=πᵐ/barπ^{m+1}，Mₘ=Ω₇ᵐm!sₘ。另一边真实的完整正权平方及 (4) 给 G₇(t_m)²=(1−eₘ)²Mₘ²。取 m=6，M₆≠0（s₆=1、7∤6!）且 e₆∈7⁶Z₇，两个括号均≡1 mod7，故只能取正，c₇=1。这固定了所有 6|m 的真实单 Euler 号。采用相容的同一 Ω₇ 和普通方向。
+
+于是对 12|m，我们有两个在 p-adic weight m 中解析的函数
+    T₇(m)，  34^{-m/2} Ω₇ G₇(t_m)·(1−ν_*(𝔭)/7)。
+后者的 34^{-m/2} 由 ⟨34⟩^{-m/2} 插补，因为 6|m/2。第一项在上稿 §4 由原 p-depleted CM Igusa 测试定义。二者平方比为 A；二者都非零解析函数：G₇(t₆)≠0，其在稠密的十二倍正权不可能全零。开盘上解析函数环为整环，选 A 的一个根，乘积 (T₇−√A U)(T₇+√A U)=0 强制全盘一项恒零。将两边共同的非零 Euler、相同 Ω₇^{m+1} 消掉（p-adic 根号用一次非零插值权定回同一代数数），得一个固定 c∈Qbar× 满足
+\[
+ T_m=c\,34^{-m/2}m!s_m\qquad(12\mid m).
+\]
+对 m=0 两边为零。此处并不声称同一 p-adic branch 已为 m≡6 mod12 的原复值符号作决定。
+
+### 39.4. 实傅里叶周期分开整截面
+
+令 ζ=exp(πi/6)，ζ²∈μ₆。G 和 S₀ 各自 μ₆ 不变，十二倍系数已全部相等，故作为整函数
+    G(z)+G(ζz)=c(S₀(z)+S₀(ζz))。
+取 G 的真实磁周期格内任意正实周期 a₁，G(ζ·) 的相应正实周期 a₂；在正实数的有理可公度类中有
+    a₁∈(Ω/√b)Q×， a₂∈(√3 Ω/√b)Q×。
+确实 Λ_G 与 ΩO_K/√b 可公度，K∩R=Q，而 ζ=(3+δ)/(2√3)；乘以 ζ⁻¹ 后的格与 √3Λ_G 可公度。相同地 S₀ 与 S₀(ζ·) 的正实许可周期类分别是 b₁∈√34 Ω Q× 与 b₂∈√102 Ω Q×。a₁/a₂、b₁/b₂ 均无理。对任意这四个函数 U 及其真实许可正实周期 a，定义 h_U(t)=exp(−γ t²)U(t)（t∈R）。由 §2 的字面 multiplier 得 h_U(t+a)=h_U(t)，对旋转 ζ 也成立，因为 bar(ζa)ζt=at。四个真实周期函数的实轴恒等式因 γ 相同而保留。
+
+对任何一个这样的连续周期函数，频率 ξ 处的长区间平均 M(h(t)e^{-2πiξt}) 存在；把区间分整周期即见除非 ξ∈a⁻¹Z 否则平均为零，否则为普通 Fourier 系数。h_{S₀} 和 h_{S₀(ζ·)} 都不是常数，因其在0为零且 S 非零；所以均至少有一个非零频率。右边二函数的非零频率格属不同 Q-线，不会互相相消。左边同样只有两条不同的可能 Q-频率线。故每一条右频率线都与左边**唯一**一条线相同，亦即要么 a₁/b₁、a₂/b₂ 有理，要么 a₁/b₂、a₂/b₁ 有理。对每个这样的配对单独取所有非零 Fourier 系数，余下两条不同 Q-线的函数对此频率均无贡献。于是该对的差没有任何非零 Fourier 系数；因其两个周期有理可公度，该差为具共同周期的连续函数，Fourier 唯一性令其为常数。零处两边都为零，所以常数也是零。这一步保住了可能附加的 exp(γz²)，并通过原零点杀掉它。解析恒等定理遂给严格的二选一
+\[
+ G(z)=c\,S(z/\sqrt{34})\quad\hbox{或}\quad
+ G(z)=c\,S(\zeta z/\sqrt{34}).
+\]
+第一种须 b∈34(Q×)²，第二种须 b∈102(Q×)²；其中 b 是原 chosen translate 的 determinant ideal，并非另选复 period 代表。换 ω/δ 取向、双重对偶或重新选择允许的 w 时应重新核这条 b 分类。两式在 m≡6 mod12 时给相反的固定符号，绝不逐 m 自选。由此 fixed toric 原 raw moments 以及全部有限处分母都与 R295 真有理 hₘ=m!sₘ 按固定 c、34^{-m/2} 和至多六倍交替相位关联。这个完整鉴定表明该单截面回到了原 S；它没有证明 J′ₚ 在无穷多个普通素数非零。
+
+来源：R295 主卷 (1),(4),(15),(18)–(21)、其混合导子续卷 §19 的 7-core，以及 R300(22)–(25)；另见上稿使用的 CST Theorems 1.8–1.9 的实际单环面积分及 Katz 插补。
