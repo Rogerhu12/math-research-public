@@ -1,0 +1,392 @@
+{
+  "scope": "Actual R122 analytic nodal generator, axially reflected with the specified new half-column. Prefix, original bridge and column only; nonlinear closing tail and original Hermite/Newton field excluded.",
+  "native_run": 46280859629,
+  "original_raw_sha256": "e62cf967d85d70106995ce3f20604ab1b380d4f3277ae0bf4ecba8c88eda981c",
+  "actual_chart_sha256": "dc85dda524e03896b4afa552bd1f859b73cf96f88033565ff910e227034f2f93",
+  "rows": [
+    {
+      "axis": {
+        "subcells_per_stage": 512,
+        "scale": "1000000000000",
+        "native_chart_e_full_prefix": [
+          0.021658568011783074,
+          0.0965912612519473
+        ],
+        "low_mode_horizontal_norm_upper": "203539944650",
+        "actual_axis_physical_low_projection": [
+          "-172002968975",
+          "-172002968900"
+        ],
+        "core_high_support": [
+          "1112374123751",
+          "1112374123751"
+        ],
+        "core_low_support": [
+          "827974123751",
+          "827974123751"
+        ],
+        "position_allowance_each": "2000000",
+        "complete_prefix_length": [
+          "571761695905",
+          "571761695911"
+        ],
+        "full_old_prefix_height_lower": "285880847952",
+        "rows": [
+          {
+            "half_column": [
+              "124000000000",
+              "124000000000"
+            ],
+            "prefix_distance_lower": "284437812370",
+            "full_prefix_radius_times_two_upper": "2751980665700",
+            "active_stage": 0,
+            "active_subcell": 322,
+            "active_station_lower": "148261890076"
+          },
+          {
+            "half_column": [
+              "125000000000",
+              "125000000000"
+            ],
+            "prefix_distance_lower": "285135007471",
+            "full_prefix_radius_times_two_upper": "2752624493380",
+            "active_stage": 0,
+            "active_subcell": 321,
+            "active_station_lower": "147801449424"
+          },
+          {
+            "half_column": [
+              "130000000000",
+              "130000000000"
+            ],
+            "prefix_distance_lower": "288643010540",
+            "full_prefix_radius_times_two_upper": "2755864022294",
+            "active_stage": 0,
+            "active_subcell": 320,
+            "active_station_lower": "147341008771"
+          },
+          {
+            "half_column": [
+              "140000000000",
+              "140000000000"
+            ],
+            "prefix_distance_lower": "295766484696",
+            "full_prefix_radius_times_two_upper": "2762443314568",
+            "active_stage": 0,
+            "active_subcell": 316,
+            "active_station_lower": "145499246162"
+          },
+          {
+            "half_column": [
+              "170000000000",
+              "170000000000"
+            ],
+            "prefix_distance_lower": "317915001288",
+            "full_prefix_radius_times_two_upper": "2782973585156",
+            "active_stage": 0,
+            "active_subcell": 305,
+            "active_station_lower": "140434398985"
+          }
+        ]
+      },
+      "whole_bridge": [
+        {
+          "half_column": [
+            "124000000000",
+            "124000000000"
+          ],
+          "whole_bridge_twice_sphere_radius_upper": "2666878857716",
+          "bridge_cut_upper_height": "953015210923"
+        },
+        {
+          "half_column": [
+            "125000000000",
+            "125000000000"
+          ],
+          "whole_bridge_twice_sphere_radius_upper": "2668336768832",
+          "bridge_cut_upper_height": "953015210923"
+        },
+        {
+          "half_column": [
+            "130000000000",
+            "130000000000"
+          ],
+          "whole_bridge_twice_sphere_radius_upper": "2675642267328",
+          "bridge_cut_upper_height": "953015210923"
+        },
+        {
+          "half_column": [
+            "140000000000",
+            "140000000000"
+          ],
+          "whole_bridge_twice_sphere_radius_upper": "2690315078082",
+          "bridge_cut_upper_height": "953015210923"
+        },
+        {
+          "half_column": [
+            "170000000000",
+            "170000000000"
+          ],
+          "whole_bridge_twice_sphere_radius_upper": "2734831093930",
+          "bridge_cut_upper_height": "953015210923"
+        }
+      ]
+    },
+    {
+      "axis": {
+        "subcells_per_stage": 1024,
+        "scale": "1000000000000",
+        "native_chart_e_full_prefix": [
+          0.021658568011783074,
+          0.0965912612519473
+        ],
+        "low_mode_horizontal_norm_upper": "203539944650",
+        "actual_axis_physical_low_projection": [
+          "-172002968975",
+          "-172002968900"
+        ],
+        "core_high_support": [
+          "1112374123751",
+          "1112374123751"
+        ],
+        "core_low_support": [
+          "827974123751",
+          "827974123751"
+        ],
+        "position_allowance_each": "2000000",
+        "complete_prefix_length": [
+          "571761695905",
+          "571761695911"
+        ],
+        "full_old_prefix_height_lower": "285880847952",
+        "rows": [
+          {
+            "half_column": [
+              "124000000000",
+              "124000000000"
+            ],
+            "prefix_distance_lower": "284534881409",
+            "full_prefix_radius_times_two_upper": "2751841663824",
+            "active_stage": 0,
+            "active_subcell": 644,
+            "active_station_lower": "148261890076"
+          },
+          {
+            "half_column": [
+              "125000000000",
+              "125000000000"
+            ],
+            "prefix_distance_lower": "285232117106",
+            "full_prefix_radius_times_two_upper": "2752485354506",
+            "active_stage": 0,
+            "active_subcell": 644,
+            "active_station_lower": "148261890076"
+          },
+          {
+            "half_column": [
+              "130000000000",
+              "130000000000"
+            ],
+            "prefix_distance_lower": "288740605840",
+            "full_prefix_radius_times_two_upper": "2755724270408",
+            "active_stage": 0,
+            "active_subcell": 640,
+            "active_station_lower": "147341008771"
+          },
+          {
+            "half_column": [
+              "140000000000",
+              "140000000000"
+            ],
+            "prefix_distance_lower": "295865378704",
+            "full_prefix_radius_times_two_upper": "2762302276384",
+            "active_stage": 0,
+            "active_subcell": 633,
+            "active_station_lower": "145729466488"
+          },
+          {
+            "half_column": [
+              "170000000000",
+              "170000000000"
+            ],
+            "prefix_distance_lower": "318016383774",
+            "full_prefix_radius_times_two_upper": "2782829135906",
+            "active_stage": 0,
+            "active_subcell": 612,
+            "active_station_lower": "140894839638"
+          }
+        ]
+      },
+      "whole_bridge": [
+        {
+          "half_column": [
+            "124000000000",
+            "124000000000"
+          ],
+          "whole_bridge_twice_sphere_radius_upper": "2665926736290",
+          "bridge_cut_upper_height": "952739149180"
+        },
+        {
+          "half_column": [
+            "125000000000",
+            "125000000000"
+          ],
+          "whole_bridge_twice_sphere_radius_upper": "2667385036766",
+          "bridge_cut_upper_height": "952739149180"
+        },
+        {
+          "half_column": [
+            "130000000000",
+            "130000000000"
+          ],
+          "whole_bridge_twice_sphere_radius_upper": "2674688714644",
+          "bridge_cut_upper_height": "952739149180"
+        },
+        {
+          "half_column": [
+            "140000000000",
+            "140000000000"
+          ],
+          "whole_bridge_twice_sphere_radius_upper": "2689360315374",
+          "bridge_cut_upper_height": "952739149180"
+        },
+        {
+          "half_column": [
+            "170000000000",
+            "170000000000"
+          ],
+          "whole_bridge_twice_sphere_radius_upper": "2733871116380",
+          "bridge_cut_upper_height": "952739149180"
+        }
+      ]
+    },
+    {
+      "axis": {
+        "subcells_per_stage": 2048,
+        "scale": "1000000000000",
+        "native_chart_e_full_prefix": [
+          0.021658568011783074,
+          0.0965912612519473
+        ],
+        "low_mode_horizontal_norm_upper": "203539944650",
+        "actual_axis_physical_low_projection": [
+          "-172002968975",
+          "-172002968900"
+        ],
+        "core_high_support": [
+          "1112374123751",
+          "1112374123751"
+        ],
+        "core_low_support": [
+          "827974123751",
+          "827974123751"
+        ],
+        "position_allowance_each": "2000000",
+        "complete_prefix_length": [
+          "571761695905",
+          "571761695911"
+        ],
+        "full_old_prefix_height_lower": "285880847952",
+        "rows": [
+          {
+            "half_column": [
+              "124000000000",
+              "124000000000"
+            ],
+            "prefix_distance_lower": "284583410734",
+            "full_prefix_radius_times_two_upper": "2751772167280",
+            "active_stage": 0,
+            "active_subcell": 1290,
+            "active_station_lower": "148492110402"
+          },
+          {
+            "half_column": [
+              "125000000000",
+              "125000000000"
+            ],
+            "prefix_distance_lower": "285280693784",
+            "full_prefix_radius_times_two_upper": "2752415874214",
+            "active_stage": 0,
+            "active_subcell": 1288,
+            "active_station_lower": "148261890076"
+          },
+          {
+            "half_column": [
+              "130000000000",
+              "130000000000"
+            ],
+            "prefix_distance_lower": "288789508071",
+            "full_prefix_radius_times_two_upper": "2755654416950",
+            "active_stage": 0,
+            "active_subcell": 1281,
+            "active_station_lower": "147456118934"
+          },
+          {
+            "half_column": [
+              "140000000000",
+              "140000000000"
+            ],
+            "prefix_distance_lower": "295914827308",
+            "full_prefix_radius_times_two_upper": "2762231756866",
+            "active_stage": 0,
+            "active_subcell": 1267,
+            "active_station_lower": "145844576651"
+          },
+          {
+            "half_column": [
+              "170000000000",
+              "170000000000"
+            ],
+            "prefix_distance_lower": "318067201147",
+            "full_prefix_radius_times_two_upper": "2782756743468",
+            "active_stage": 0,
+            "active_subcell": 1225,
+            "active_station_lower": "141009949801"
+          }
+        ]
+      },
+      "whole_bridge": [
+        {
+          "half_column": [
+            "124000000000",
+            "124000000000"
+          ],
+          "whole_bridge_twice_sphere_radius_upper": "2665450512092",
+          "bridge_cut_upper_height": "952601119676"
+        },
+        {
+          "half_column": [
+            "125000000000",
+            "125000000000"
+          ],
+          "whole_bridge_twice_sphere_radius_upper": "2666908590942",
+          "bridge_cut_upper_height": "952601119676"
+        },
+        {
+          "half_column": [
+            "130000000000",
+            "130000000000"
+          ],
+          "whole_bridge_twice_sphere_radius_upper": "2674211883602",
+          "bridge_cut_upper_height": "952601119676"
+        },
+        {
+          "half_column": [
+            "140000000000",
+            "140000000000"
+          ],
+          "whole_bridge_twice_sphere_radius_upper": "2688882490854",
+          "bridge_cut_upper_height": "952601119676"
+        },
+        {
+          "half_column": [
+            "170000000000",
+            "170000000000"
+          ],
+          "whole_bridge_twice_sphere_radius_upper": "2733391120158",
+          "bridge_cut_upper_height": "952601119676"
+        }
+      ]
+    }
+  ]
+}

@@ -317,3 +317,5 @@ R86 后续实际入口：[当前CLI修复与真实完整构造器](notes/2026-11
 - [R122：原参考窗下平面初值的全前缀连续定义域](results/R122-continuous-frenet-domain-of-original-planar-seed.md)：实际49水平物理系数、真实65图、20,858闭盒证明生成解析式m>.25；同实际port的桥m>.00407044。原Hermite插值、下一Newton步及BVP收敛另付。
 
 - [R123：下坡5/8的真实输入及完整旋转桥直径](results/R123-faster-descent-and-whole-rotational-bridge-diameter.md)：全δ闭窗整数盒证明旧背景D下界及新背景D上界；另付条件三重首六段界和局部母面曲率。高G非旋转桥与闭尾另付。
+
+- [R124：原s18解析初值的短柱整像距离与全桥尺寸](results/R124-short-column-distance-and-whole-bridge-on-original-seed.md)：真原投影/chart及整数闭盒，半柱.124/.14/.17的连续整纬圈距离和共同球；实际解/闭尾/reach另付。
