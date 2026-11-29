@@ -12,11 +12,11 @@
 ## 实际同步与执行器
 
 最新成功实际pull --rebase（2026-11-29）：
-- 公开20:44:44 UTC，main 8681eb66a54615af112b440b0e2c60b2ff0c6f98。
-- 私库20:44:50 UTC，main 9a8855e42eebf3a86576d94aecd352b4dbd54655。
+- 公开21:09:56 UTC，main 6352022e8af64fb36ef14c56e54d0bfb4849532e。
+- 私库21:09:51 UTC，main a4042879a40f40d1a414dd5bfa4cc87b40bbbab0。
 四README依次blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；差异空，QUEUE正确。
-20:53下一pull的merge被signal9/137终止，之后实际探测transport disconnected，用户环境亦报unavailable。根8备用API只保小文本，**从不计作pull**。R1080第一导数已终端推001f791，惰性扩展备用推c7a5057。恢复先查残留及已推远端，再实际两库pull/只读README差异，不重放旧任务。
-当前薄稀疏工作树曾为/dev/shm/rank2-public-worktree-20261129-2028、rank2-private-worktree-20261129-2028，.git各在树内，根math-research-public/math-research为链接；blob:none/单main/64历史，仅需要文本。持久盘仅11MB空余，未删别人文件。完整时序见[恢复记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。
+20:53–20:57执行器再次失联，备用API保存惰性扩展c7a5057和split排除2036487，从未计作pull。恢复后确认旧临时树已丢，采用cone+sparse-index重建；21:01:54/58两库实际pull成功，已推文本全在main。后续每条结论按上列最新实际读点继续终端push，非FF实际rebase重推。
+当前工作树为/dev/shm/rank2-public-worktree-20261129-2058、rank2-private-worktree-20261129-2058，.git各在树内，根两链接同步；blob:none/单main/64历史、cone与sparse-index，公开仅本题results/notes及父级文本，私库仅本题父级README。总占用公开62MB、私库28MB。未删除别人文件；[恢复记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)保前史。
 
 ## R1080：原系统、首导数及已排除的读数
 
@@ -24,7 +24,7 @@
 [原底类消失](notes/2026-11-29-common-p-marking-and-original-base-vanishing.md)已证κ₁modp=0：共同p标记、真Up、二维全Hecke头、本原G×barG、389全部Q-CM轨、整H¹无挠，加S9两号。此入口关闭，不能继续找底非零。
 [R1080第一导数](results/R1080-first-ring-class-derivative-usual-selmer.md)已证：实际q阶p，b_q≠0⇒usual Sel_p≤3；先p-parity得Sha[p∞]有限，再Cassels得零。八层同时余循环、完整P̃及未下降模p²当地坐标、q处核、c仅残系数，全已付。低q的y经p/det·adj给sing b_q，但非零仍未证。
 [惰性扩展](results/R1080-inert-first-prime-and-mixed-norm-cube.md)已证原q²准确Q_q、两split混合面、Q有限线与K二维区分；F−1=pA整可逆时sing b_q=εA⁻¹y。也仅为条件定理。
-[split自己处消去](results/R1080-split-own-prime-full-trace-vanishing.md)已证原y=0：真实diamond twist上m⁻¹三杯（只除p′）、纯权清整节点、两Igusa原norm与推拉全消；仍未判全域b_q零。惰q同角色全trace排除正在登记，禁止以单尾D或两个分别非零的CM socle冒作原y。
+[split自己处消去](results/R1080-split-own-prime-full-trace-vanishing.md)已证原y=0：真实diamond twist上m⁻¹三杯（只除p′）、纯权清整节点、两Igusa原norm与推拉全消；仍未判全域b_q零。[惰q同角色全trace排除](results/R1080-inert-own-prime-full-trace-vanishing.md)亦已证：完整标签、四Igusa与水平尾的两个点算术杯全消；禁止以单尾D或两个分别非零的CM socle冒作原y。
 下一步是真好素r的全p/q框、原两389退化与指定Poincaré交点；另核保持活跃T的相反驯角色、全未分歧W择q与单位q面的末层c偶下降。完整SS求和的非零仍需证明。
 
 ## 固定CM−7及原Picard路线

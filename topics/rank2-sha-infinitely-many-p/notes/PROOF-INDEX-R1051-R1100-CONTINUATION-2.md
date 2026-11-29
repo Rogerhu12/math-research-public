@@ -278,3 +278,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1080 split 本位完整消去已证明**：在原重复CM角色的真实diamond twist上，用 $m^{-1}$ 三杯保全部标号；原整CM类的节点残数由纯权清零，两Igusa上的完整norm与推拉使原上层 $y=0$。只排除自身辅助位的读数，尚未消去全域 $b_q$。 [完整证明](../results/R1080-split-own-prime-full-trace-vanishing.md)。
+
+
+**R1080 惰性本位完整消去已证明**：原无额外 $q$ 驯角的 $\sum_i b_i\boxtimes c_{-i}$ 经真惯性同移化为完整旧 norm；四Igusa给 $p$ 倍，水平尾保算术常值项后由有限域 $H^2=0$ 消去。纯权清整节点和完整正规化迹均保，故原 $y=0$，尚未判全域导数零。 [完整证明](../results/R1080-inert-own-prime-full-trace-vanishing.md)。
