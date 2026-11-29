@@ -91,12 +91,15 @@ def main():
         raise ValueError("Actual archived parent mathematical definition changed")
     if list(space0)!=info["reference_space"] or list(shape0)!=info["reference_shape"]:
         raise ValueError("Frozen receiver shape or basis differs from its literal reference packet")
+    pfile=o.base_work/"fixed-24"/("step-%03d.npz"%summary["steps"][0])
+    psha=summary["parents"][0];pcoef=summary["coefficients"][0]
     current=o.base_work/"fixed-48"/("step-%03d.npz"%summary["steps"][1])
     wanted=summary["parents"][1];coefficient=summary["coefficients"][1]
     if o.spectral_work:
         advanced=json.loads((o.spectral_work/"actual-torus-spectral-96.json").read_text())
         if advanced["target"]!=target or not advanced["all_five_geometry_and_decrease"]:
             raise ValueError("The 96 field did not pass its original five observations")
+        pfile,psha,pcoef=current,wanted,coefficient
         wanted,coefficient=advanced["child"],advanced["child_coefficient"]
         found=[f for f in (o.spectral_work/"spectral-96").glob("step-*.npz") if sha(f)==wanted]
         if len(found)!=1:raise ValueError("Cannot identify the accepted actual 96 fitted field")
@@ -108,10 +111,16 @@ def main():
     arrsha=lambda a:hashlib.sha256(np.ascontiguousarray(a,dtype="<f8").tobytes()).hexdigest()
     if arrsha(x)!=coefficient or arrsha(ref)!=info["reference_coefficients"]:
         raise ValueError("Physical coefficient SHA-256 differs from the accepted arrays")
+    if sha(pfile)!=psha:raise ValueError("Distinct original physical comparison parent")
+    with np.load(pfile,allow_pickle=False) as z:
+        if str(z["target_sha"])!=target:raise ValueError("Physical parent uses another frozen metric")
+        par=z["x"].copy();pspace=tuple(map(int,z["space"]));pshape=z["shape"].tolist()
+    if arrsha(par)!=pcoef:raise ValueError("Parent spline coefficient identity differs")
     rec=dict(schema="real-torus-fit-and-frozen-reference-bernstein-v1",target=target,kind=summary["kind"],
              donor=summary["donor"],reference_archive=sha(parent),fitted_archive=wanted,fitted_coefficient=coefficient,
              reference_coefficient=arrsha(ref),source=sha(Path(__file__)),phys=info,
-             reference=packet(ref,space0,shape0),actual=packet(x,space,shape))
+             reference=packet(ref,space0,shape0),actual=packet(x,space,shape),
+             parent=packet(par,pspace,pshape),parent_archive=psha,parent_coefficient=pcoef)
     o.out.parent.mkdir(parents=True,exist_ok=True)
     with o.out.open("x") as f:json.dump(rec,f,separators=(",",":"),allow_nan=False)
     print(json.dumps(dict(stage="exact_fitted_toroidal_Bernstein_controls",target=target,field=wanted,
