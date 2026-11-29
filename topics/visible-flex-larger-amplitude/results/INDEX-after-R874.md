@@ -171,3 +171,7 @@
 ## Run99 — 原全任务自然结束，完整度量未通过
 
 [紧凑真实终态与所有整身份](../notes/2026-11-29-run99-actual-three-terminal-returns-and-safe-moment-loss.json)24125B/Git3269f3999571485c6e95196666da032259c30b1e。46232275499/1/job141250501499 07:06:58官方success，PID2561 07:06:52 exit0；18原stage全返、9成9错。三末整网0/5/5，middle/long g4.7013833/5.1064845、K41.19523/18.44830，均无完整69相7网；中长实际几何相数null诚实保留。有限held/D .270859/.270705和握.216543/.216750不能替完整度量。短外真自由质量7.91e−33、协方差4.73e−20；四端矩相位数量单列，不冒闭几何返回。≥100KB原stdout/receipt只收完整字节SHA，未整读或分块绕读。
+
+## R908 — 整正则材料圈的共同纵向收缩限制
+
+[完整短证明](R908-no-continuous-common-longitudinal-contraction-around-a-whole-regular-material-level.md)3991B/Git329ddd5fe8ab9fe517d4693d1cf798d74bd19ac0。任何闭嵌入C²精确等距族，若一整X0正则水平圈邻域始终Xt=f_t(X0)，则0<f′<1不能覆盖非退区间。测地曲率q固定，平面简单圈给∫q/(1−c²a²)^.5=±2π；解析系数使所有正幂矩零，而a_min>0使1由无常数多项式一致逼近，矛盾。含非凸圈、不给1e−6误差底；新真肩释放该全域限制。
