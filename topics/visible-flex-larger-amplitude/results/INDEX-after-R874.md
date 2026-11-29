@@ -374,18 +374,20 @@
 
 - [Run120完整三家原始科学/控制/预算交付](../computations/run120-null-moment-straight-intervals-delivery.json)：72科学同byte，三job各三原粗种子，再原续接/冻结/全终网；首次正常push触发，结果以各家原note为准。
 
-- [Run102真实终态](notes/2026-11-29-run102-two-domain-cartesian-response-official-terminal.json)：102 run46237795502/job141267570289于13:28:45Z cancelled；36报告，正域7/11、原域4/14完成/失败，17有限Cartesian算子全行秩仍最小whole Gram2.742698248291635，6冻结/414相42网未返、launcher2734和2771/2772退出未知。
+- [Run102真实终态](../notes/2026-11-29-run102-two-domain-cartesian-response-official-terminal.json)：102 run46237795502/job141267570289于13:28:45Z cancelled；36报告，正域7/11、原域4/14完成/失败，17有限Cartesian算子全行秩仍最小whole Gram2.742698248291635，6冻结/414相42网未返、launcher2734和2771/2772退出未知。
 
-- [Run104真实终态](notes/2026-11-29-run104-two-domain-marked-area-and-shear-official-terminal.json)：104 run46239025509/job141271408519于13:44:59Z cancelled；原36阶段全数值失败，10独立whole几何已返；正域16内/外面积根64/65及65/65、Gram21.98264833747298/14.616534597983744；6冻结/414相42网未返，2836/2873/2874退出未知。
+- [Run104真实终态](../notes/2026-11-29-run104-two-domain-marked-area-and-shear-official-terminal.json)：104 run46239025509/job141271408519于13:44:59Z cancelled；原36阶段全数值失败，10独立whole几何已返；正域16内/外面积根64/65及65/65、Gram21.98264833747298/14.616534597983744；6冻结/414相42网未返，2836/2873/2874退出未知。
 
-- [Run107真实终态](notes/2026-11-29-run107-two-domain-calibrated-physical-rolling-official-terminal.json)：107 run46239630510/job141273271570于13:53:00Z cancelled；仅7/36阶段报告全失败，3独立whole场已返，正域01 whole Gram4.371615839306628；每唇11根/22方向/11注册相齐仍最终Gram3.289466379959551/4.327640065391975；29阶段及6冻结/414相42网未返，2594/2624/2625退出未知。
+- [Run107真实终态](../notes/2026-11-29-run107-two-domain-calibrated-physical-rolling-official-terminal.json)：107 run46239630510/job141273271570于13:53:00Z cancelled；仅7/36阶段报告全失败，3独立whole场已返，正域01 whole Gram4.371615839306628；每唇11根/22方向/11注册相齐仍最终Gram3.289466379959551/4.327640065391975；29阶段及6冻结/414相42网未返，2594/2624/2625退出未知。
 
-- [Run110真实终态](notes/2026-11-29-run110-continuous-material-dwell-official-terminal.json)：110 run46241134473/job141277950919于14:12:53Z cancelled；17/18阶段，05/12完成、15失败；12的33相Gram5.101467635312367，15的65相Gram5.378441869215159、最大主曲率1944.5340262222358；stage17及三冻结207相21网未返，PID2823退出未知。
+- [Run110真实终态](../notes/2026-11-29-run110-continuous-material-dwell-official-terminal.json)：110 run46241134473/job141277950919于14:12:53Z cancelled；17/18阶段，05/12完成、15失败；12的33相Gram5.101467635312367，15的65相Gram5.378441869215159、最大主曲率1944.5340262222358；stage17及三冻结207相21网未返，PID2823退出未知。
 
-- [R951](results/R951-a-closed-torus-with-an-enlarged-return-opposite-arm-bends-and-an-incompatible-cap-continuation.md)：同一新闭torus以扩大返回与反向长臂达all-t reach>1.057、D0<35.2、whole held>7.22、开握>13.59及δE>.70；完整帽与上侧g精确，余下侧gss>.12。真实正K五阶口的指定下帽分支不连续相容，仅排这组精确边界。
+- [R951](R951-a-closed-torus-with-an-enlarged-return-opposite-arm-bends-and-an-incompatible-cap-continuation.md)：同一新闭torus以扩大返回与反向长臂达all-t reach>1.057、D0<35.2、whole held>7.22、开握>13.59及δE>.70；完整帽与上侧g精确，余下侧gss>.12。真实正K五阶口的指定下帽分支不连续相容，仅排这组精确边界。
 
-- [R952](results/R952-two-compatible-cap-ports-and-a-thick-closed-torus-with-alternating-signed-arm-curvature.md)：在R951式同一闭实体付相容双帽端口与真实gsu=a′；固定N=2^20交替曲率词的全周期、whole法管与宏观比实际核，帽之外gss仍>.10。旧单元光学楔失败不推出其他输入不存在。
+- [R952](R952-two-compatible-cap-ports-and-a-thick-closed-torus-with-alternating-signed-arm-curvature.md)：在R951式同一闭实体付相容双帽端口与真实gsu=a′；固定N=2^20交替曲率词的全周期、whole法管与宏观比实际核，帽之外gss仍>.10。旧单元光学楔失败不推出其他输入不存在。
 
-- [R953](results/R953-two-floating-disks-and-a-middle-annulus-with-macroscopic-closure-and-every-three-level-material-chord.md)：双浮动盘和中环在真同一材料三层弦上完全相容；两5.3脉冲闭球比较reach>1.16、D0<31.7，真标量弧长射击付guu，足够小ε全闭几何reach>1.07、held>8.9、握>12；完整两肩gsu/gss仍欠。
+- [R953](R953-two-floating-disks-and-a-middle-annulus-with-macroscopic-closure-and-every-three-level-material-chord.md)：双浮动盘和中环在真同一材料三层弦上完全相容；两5.3脉冲闭球比较reach>1.16、D0<31.7，真标量弧长射击付guu，足够小ε全闭几何reach>1.07、held>8.9、握>12；完整两肩gsu/gss仍欠。
 
-- [R954](results/R954-each-terminal-shoulder-requires-a-ten-percent-nonaxisymmetric-tangent-component.md)：对R953真输入、ε≤1e−4与目标Gram/reach，逐真实纬圈Fourier均值和曲率约束迫每肩某处非轴对称切向RMS>.10；只是此输入必要非轴对称量，非一般无解或任意构造的容差底。
+- [R954](R954-each-terminal-shoulder-requires-a-ten-percent-nonaxisymmetric-tangent-component.md)：对R953真输入、ε≤1e−4与目标Gram/reach，逐真实纬圈Fourier均值和曲率约束迫每肩某处非轴对称切向RMS>.10；只是此输入必要非轴对称量，非一般无解或任意构造的容差底。
+
+- [Run112官方终态](../notes/2026-11-29-run112-actual-prescribed-shoulders-official-terminal.json)：112 run46245274968/job141290903397于15:05:44Z cancelled；00–10共11原阶段返回且均complete，09/10整Gram4.798467252250205/5.208113471712418；10双唇5032格/544标签的局部余量不代中央全g。11–17、三家9冻结/207相21网及PID2755退出未知，完整最后primary98852B/Git708658fec49bc7535f8997b31ad77970ed764e6a保所有源参与整输出身份。
