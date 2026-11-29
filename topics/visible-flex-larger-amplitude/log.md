@@ -243,3 +243,9 @@ R989全篇10780B/root逐段审：真实mirror选e、四独立零均值rim响应�
 119科学源f9a0ddfa67c7c80b7aadb8d7dc9c1cc2afac24b2/run46257008692/1/job141327790465官方completed/cancelled，11:23:32–17:28:32Z；科学step仍in_progress/null、PID2813 exit与原因未知。原43980B note Git955fee108ccbf57454f956bcf7f7d49e592a137d、66绑定，实00–07均complete、各11验证相；8个真实全Gram 4.509283303871974..5.108123216384853，最大II55.06066216269484/逆弦9.222861769220446。08–17/9冻结/207相21网未返，不补成功。root独立查正式run/check/job、原全部stage与typed extrema，完整5395B终态原位另保，旧主note不改。
 
 本条公共Actions真实CLI pull于2026-11-29T17:34:21.494104+00:00至392978f1995d6e17dcf05261b54b130754abb9d1后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R987-expanded-shoulders-and-strong-end-bends — Astra-larger-e4e2a2bf-20261126
+
+R987全篇33946B/root独立逐段核：固定真实director/弧长与skew，四affine肩全部同初g，扩大半径.926..2.074联合reach>.1815；两实际opposite末段的正交新能量/真二长度交换支付完整4矩、6/7正长、横曲率界与cov>8.4e−9。固定材料mark位置/切rank5k含真实inverse，任意目标ODE仅开角/正相；另真正二维曲patch全宏相exact并留held>1.035，整体central g/全像管/E3未付。
+
+本条公共Actions真实CLI pull于2026-11-29T17:47:51.858025+00:00至c7f3ea1af0b35ed595b86074b55c9dc90d5c301c后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
