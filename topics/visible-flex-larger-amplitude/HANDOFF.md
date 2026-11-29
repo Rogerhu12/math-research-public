@@ -47,4 +47,4 @@ R853同原g的完整上两曲肩/全中/两整帽扇已准确等距且r=.201、�
 <!--run82-entire-periodic-temporal-lips-->82 [实测](notes/run82-entire-periodic-temporal-lips-46219235403-1.json) 双README真pull b1309e6efec141dc7380794e06fbd171b2803fe5
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 714a94ab1ac8a64b709f7f277f06fe136a71ef3e
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 2ce69da58a6b0e36dd8d25c23d65d0853a12c001
-<!--run84-wide-periodic-lip-reach-->84 [实测](notes/run84-wide-periodic-lip-reach-46221177238-1.json) 双README真pull fa55d342cc3aac03c18bbe71c9f72fe3ace1c4e5
+<!--run84-wide-periodic-lip-reach-->84 [实测](notes/run84-wide-periodic-lip-reach-46221177238-1.json) 双README真pull f1d5391f505dd088453a736b333c6383faa36934
