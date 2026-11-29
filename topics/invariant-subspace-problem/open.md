@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-g0-C126-actual-2920-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-actual-polar-model-2925-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -129,7 +129,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 [同W首位域与正定来源能量](results/R271-appendix-same-w-first-block-domain-and-positive-schur-source-energy.md)已给Sh∈H iff整个偶块在H，准确费用Γ(u)=sup|〈Ju,JHz〉|²/||Kz||²；原N/Y正则化列的全物理范数不能隐藏该费。W仅付g0∈closure RanK*，续同u的Γ有限性及原1/16输出逆权，不换任意闭包来源。
 
 
-原Haar旧逆/平滑/强图与强1/2/纯核3/4保。全参数相位Schur闭、M≤q/32及D≤q^(2/3)/1000窗保。新[实际幂精确尺度](results/R267-appendix-exact-positive-head-power-norms-and-sharp-two-thirds-scalar-comparison-scale.md)：||F0^D||=α^D max_r√[(r+D)!/r!·(q−r)!/(q−r−D)!]，最大r=floor((q−D)/2)；完整carry≤D/[50(q+2)]给D~cq^(2/3)时实际norm→e^(−c³/6)。规范化单项式实际norm1、盘norm→e^(c³/6)，超临界且D=o(q)盘norm∞；只排一般norm→标量1+o(1)扩窗。临界例〈gFΩ,Ω〉→0，不保Ω；不能据此关闭保持Ω的高次路线。外部转置条件稿付P=XXᵗ/Y=XRXᵗ同分母与真实最小/最大稳定图、γ桥；稠密非单射须额外Rᵗ/[R,G]，m0≥1上一尾。实际非局部X尚未构造；不同平方/闭根/普通ISP开。
+原Haar旧逆/平滑/强图、强1/2/纯核3/4，全参数Schur/线性质量/正临界窗保。实际D~cq^(2/3)幂范数e^(−c³/6)，一般标量比较不能无损扩窗，单项式例不保Ω。新[实际极分解半值域模型](results/R12-appendix-actual-polar-half-range-model-and-completely-contractive-commutant-source.md)：现成全幂准亲和P=U|P|，B=|P*|、K=UJ、X=√B；XXᵗ=P。由(VBV*)²≤VB²V*≤B²与实际Douglas定义付全部矩阵放大的正常单射完全收缩ρ:C′→B(K)，T_P=ρ(C)是已构造的复对称拟幂零准亲和，双向交织/全多项式范数与全旗准亲和均付。还缺具体T_P的有界根R与[R,XᵗX]=0，或同P二次Y及|[Yh,k]|≤M||√|P|h||||√|P|k||；二者之间完整因子/平方运输已付，形式费不自动。ρ(C′)内部不含根；没有宣称其像强闭。继续实际T_P根、不同平方及高次保Ω，普通ISP未完成。
 
 
 [闭平方根的实际gauge分母](results/R12-appendix-regularized-gauge-square-root-actual-flat-denominator.md)已给明确P=RQ与Y，完整C自伴性把PT有界返回PH入原域；奇幂根的R/Q本身也须平坦。继续支付同一未知根的实际GR=RT+Q接口及全C自伴域。R143只有原二阶乘子的该接口，不能把头像反根直接识别为它，也不能把一般平坦源变成分母。

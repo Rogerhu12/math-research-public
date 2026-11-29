@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [实际极分解半值域模型与完整交换子的完全收缩来源](results/R12-appendix-actual-polar-half-range-model-and-completely-contractive-commutant-source.md)：从现成准亲和P直接给X=√|P*|、外共轭K及真实T_P，XXᵗ=P；所有放大、正常性、全旗与同P双来源费用均证明。具体T_P有界根仍缺。
+
 - [几何头C126原覆盖、五整域闭合与剩余71次支持](results/R150-appendix-unit211-Phi-zero-beta-zero-geometric-head-C126-five-whole-fields-and-degree-71-remainder.md)：唯一首跑49记录，前五整域ordinary8+φ已返；余16+55整域及全尾冻结。既有身份严格给规范核心长度≤781，未称g0排空。
 
 - [实际正行幂精确范数与二分之三标量比较尺度](results/R267-appendix-exact-positive-head-power-norms-and-sharp-two-thirds-scalar-comparison-scale.md)：全物理层公式给D~cq^(2/3)时||F^D||→e^(−c³/6)，一般实际norm1的标量比较须付固定或无界费用；临界单项式不保持Ω，高次保Ω仍开。
