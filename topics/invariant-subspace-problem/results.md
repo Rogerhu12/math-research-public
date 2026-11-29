@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜unit1⁴全部活跃叶和断图排除。** [完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-no-active-leaves-and-connected-Gram.md)：合法原节点∂C/∂B与mean/highest把任何活跃叶迫成全五点star rank≤2，矛盾；原极式双零排所有孤立顶点。故四活跃度≥2、零点度≥1、图连通。完整保half/零边/∞，零点叶与其余含三角图仍开。
+
 - **2026-11-29｜unit1⁴的整平移奇异L=0参数图排除。** [完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-entire-translation-singular-quadric-exclusion.md)：原谱给G逆对角，零对角/行和零的逆修正及原diagG0迫四权¼；原N/P与零点矩迫四三次单位根和2，完整计数矛盾。包含全部重特征根、原零边和此前投影基点情形；故MKy≠0且原N在平移点光滑。余L≠0参数图及其几何零截面仍开。
 
 - **2026-11-29｜完整十二原二十列的实际普通实现与冻结联合尾。** [实录与准确范围](results/R150-appendix-unit211-W-b0-f-zero-complete-twelve-original-twenty-column-actual-model-and-frozen-module-tail.md)及[小元数据](notes/2026-11-29-unit211-W-b0-f-zero-complete-twelve-original-twenty-column-first-execution-metadata-8542.json)：38abb4唯一120.095s/−14；十值、全部20列/12原标签和全局X/W动作返，D0/W总次127/99；止首Ue列k94。无整体模基、预定目标、终端、e覆盖或域，整个未返尾冻结。
