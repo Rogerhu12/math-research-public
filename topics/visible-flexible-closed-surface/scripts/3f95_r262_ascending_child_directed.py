@@ -291,7 +291,7 @@ def go(o):
         prior=dict(field=F.sha(o.parent_field),coefficient=pc,space=p_shape,witness=lower)
         if o.require_parent_decrease:effective=min(effective,math.nextafter(lower,-math.inf))
         print(json.dumps(dict(stage="actual_nested_parent_lower",parent=prior,working_goal=effective)),flush=True)
-    totals=dict(boxes=0,leaves=0,failed=0,maximum_depth=0,gram=0.,W=9.,rho=9.,z=9.,area=9.,sylvester=9.,norm=0.,mixed=0.)
+    totals=dict(boxes=0,leaves=0,failed=0,maximum_depth=0,metric_failed=0,geometry_failed=0,gram=0.,W=9.,rho=9.,z=9.,area=9.,sylvester=9.,norm=0.,mixed=0.)
     first=[]
     usage=dict(evaluations=0,improved=0,saved=0)
     du=F.ivbox(iv.pi/(6*nu))[1]
@@ -316,10 +316,12 @@ def go(o):
                      F.mul(G.vertical_flow(P[2]),nn[2]));ww=F.div(wh,I.iroot(I.normsq(nn)))
             row=dict(gram=gr,W=float(ww[0].min()),rho=float(rho[0].min()),z=m["z"],area=m["area"],
                      sylvester=m["raw_K_Sylvester_min"],norm=m["norm"],mixed=m["mixed"])
-            ok=(gr<effective and row["W"]>.115001 and row["rho"]>.415001 and row["z"]>.348001 and
+            geom_ok=(row["W"]>.115001 and row["rho"]>.415001 and row["z"]>.348001 and
                 row["norm"]<1.879499 and row["mixed"]<3.758999 and row["sylvester"]>0 and row["area"]>0)
+            ok=gr<effective and geom_ok
             if ok or depth==o.max_depth:
                 totals["boxes"]+=nu;totals["leaves"]+=1;totals["maximum_depth"]=max(totals["maximum_depth"],depth)
+                totals["metric_failed"]+=int(not gr<effective);totals["geometry_failed"]+=int(not geom_ok)
                 if not ok:
                     totals["failed"]+=1
                     if len(first)<12:first.append([t,depth,row])
