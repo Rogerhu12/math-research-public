@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-n-mu-f-zero-3803-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-balanced-equal-pairs-3804-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴，degree2闭。三邻整affine闭/γunit；新[n=mu=f=0整面闭](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-zero-D-mean-zero-internal-sum-face-is-empty.md)保原D交叉/真实Norm，n0得(mu,f)=1并合旧覆盖为(mu,fQ)=1；n0未闭。四邻单半Aχ闭/真四次头unit、零点6/4准确≤6生成保。唯一2+2/全物理及算子桥续。
+1. rankH4余211/1⁴，degree2闭。三邻affine闭/γunit、n0(mu,fQ)覆盖；四邻单半Aχ闭/四次头unit/原零点6/4及≤6生成保。唯一2+2新[内部和0/混合0内h0,k0整排](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-balanced-mixed-zero-equal-pair-faces-are-empty.md)由两节点返常数，只在该条件商付h/k。其余原节点/全物理/算子桥开。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

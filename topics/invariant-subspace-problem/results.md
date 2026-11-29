@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **已证明／唯一2+2内部和零、混合零条件内两组等权整面排空** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-balanced-mixed-zero-equal-pair-faces-are-empty.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-balanced-mixed-zero-equal-pair-faces-are-empty.md)：h0真实完整G、两原P/N行及全T_N直接恢复，两个原节点给G327s²+154s+12、H323s³+480s²+174s+8；两有限普通组合返明确正整数。交换两组覆盖k0，条件商h/k普通unit，零程序，不外推整图。
+
 - **已证明／一般三邻n、D均值mu与内部边和f共同零面普通排空** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-zero-D-mean-zero-internal-sum-face-is-empty.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-zero-D-mean-zero-internal-sum-face-is-empty.md)：真实Nw/ED/PD/Q2恢复全A与D交叉，Mv=η²(u+2)/2，真实D边积W=−α²u Mv/(6η²)返旧unit。n0得(mu,f)=1，合(mu,Q)=1为(mu,fQ)=1，不称整n0闭。零程序。
 
 - **已证明／唯一半权原零点两插值系数单位及准确首一六次—四次模型** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-zero-node-coefficient-units-and-monic-six-quartic-original-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-zero-node-coefficient-units-and-monic-six-quartic-original-model.md)：原Ew直接付β/γ，旧权普通式付j*，完整P/N型及差商给Q6/R4与Ew/Pw/Nw双向；Q6单位常数恢复β逆，完整H恢复Wi逆，准确原参数/尺度基环上≤6生成，不宣全参数有限。零程序。
