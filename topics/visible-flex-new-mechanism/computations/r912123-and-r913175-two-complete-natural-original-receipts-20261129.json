@@ -1,0 +1,518 @@
+{
+  "schema": "visible-flex-two-complete-natural-originals-v1",
+  "created_utc": "2026-11-29 21:04:00 UTC",
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "originals": [
+    {
+      "name": "r912Actual123",
+      "official_jobs": {
+        "total_count": 1,
+        "jobs": [
+          {
+            "id": 141476540156,
+            "run_id": 46304464168,
+            "workflow_name": "visible-flex R912 complete fixed connector after actual meridian-length corrections",
+            "head_branch": "main",
+            "run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/46304464168",
+            "run_attempt": 1,
+            "node_id": "CR_kwDOVt5L2s8AAAAg8Kiu_A",
+            "head_sha": "6cb284d2e95550599be60e6bead0788131849e7c",
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/jobs/141476540156",
+            "html_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46304464168/job/141476540156",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-11-29T20:05:03Z",
+            "started_at": "2026-11-29T20:05:05Z",
+            "completed_at": "2026-11-29T20:52:36Z",
+            "name": "research",
+            "steps": [
+              {
+                "name": "Set up job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 1,
+                "started_at": "2026-11-29T20:05:05Z",
+                "completed_at": "2026-11-29T20:05:06Z"
+              },
+              {
+                "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 2,
+                "started_at": "2026-11-29T20:05:06Z",
+                "completed_at": "2026-11-29T20:05:19Z"
+              },
+              {
+                "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 3,
+                "started_at": "2026-11-29T20:05:19Z",
+                "completed_at": "2026-11-29T20:05:25Z"
+              },
+              {
+                "name": "Prepare the pinned flat artifact uploader",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 4,
+                "started_at": "2026-11-29T20:05:25Z",
+                "completed_at": "2026-11-29T20:05:26Z"
+              },
+              {
+                "name": "Verify every bound Python source and transitive local import",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 5,
+                "started_at": "2026-11-29T20:05:26Z",
+                "completed_at": "2026-11-29T20:05:26Z"
+              },
+              {
+                "name": "Install the locked NumPy dependency for the archive receiver",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 6,
+                "started_at": "2026-11-29T20:05:26Z",
+                "completed_at": "2026-11-29T20:05:30Z"
+              },
+              {
+                "name": "Receive the complete R912 parent and all earlier genuine world and metric operands",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 7,
+                "started_at": "2026-11-29T20:05:30Z",
+                "completed_at": "2026-11-29T20:08:30Z"
+              },
+              {
+                "name": "Check both rules and solve the whole fixed-labelled single cap",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 8,
+                "started_at": "2026-11-29T20:08:30Z",
+                "completed_at": "2026-11-29T20:47:57Z"
+              },
+              {
+                "name": "Retain the whole paid state, full operators, grids and fixed-material phase meshes",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 9,
+                "started_at": "2026-11-29T20:47:57Z",
+                "completed_at": "2026-11-29T20:52:33Z"
+              },
+              {
+                "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 17,
+                "started_at": "2026-11-29T20:52:33Z",
+                "completed_at": "2026-11-29T20:52:34Z"
+              },
+              {
+                "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 18,
+                "started_at": "2026-11-29T20:52:34Z",
+                "completed_at": "2026-11-29T20:52:34Z"
+              },
+              {
+                "name": "Complete job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 19,
+                "started_at": "2026-11-29T20:52:34Z",
+                "completed_at": "2026-11-29T20:52:34Z"
+              }
+            ],
+            "check_run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/check-runs/141476540156",
+            "labels": [
+              "ubuntu-24.04"
+            ],
+            "runner_id": 1000014506,
+            "runner_name": "GitHub Actions 1000014506",
+            "runner_group_id": 0,
+            "runner_group_name": "GitHub Actions"
+          }
+        ]
+      },
+      "official_artifacts": {
+        "artifacts": [
+          {
+            "id": 15329470270,
+            "name": "visible-r912-complete-meridional-projection-46304464168-1",
+            "size_in_bytes": 8513618247,
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15329470270",
+            "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15329470270/zip",
+            "expired": false,
+            "created_at": "2026-11-29T20:52:33Z",
+            "expires_at": "2026-12-29T20:48:00Z",
+            "updated_at": "2026-11-29T20:52:33Z",
+            "digest": "sha256:126c86afbb76b3294836db4ce2f48a192c35104bbdf747ebf2913fceb9d019d1",
+            "workflow_run": {
+              "id": 46304464168,
+              "repository_id": 1457408986,
+              "head_repository_id": 1457408986,
+              "head_branch": "main",
+              "head_sha": "6cb284d2e95550599be60e6bead0788131849e7c"
+            }
+          }
+        ]
+      },
+      "native": {
+        "path": "computations/r912-actual123-complete-original-meridian-projection-return-20261129.json",
+        "blob": "01eae53d220f7b221d054abb5c715963059cc80e",
+        "bytes": 14765,
+        "sha256": "5424fbff38a3827d30e1ebab30a5117683f651f47ce4f1616dec8565418ceefd"
+      },
+      "first_log": {
+        "path": "computations/r912-actual123-complete-original-meridian-projection-return-20261129-first-complete-natural-log.log",
+        "blob": "b836f667180f6ac76d67c20fead7eb6769561649",
+        "bytes": 436400,
+        "sha256": "dc2e04d616d4c01d0d711b527099c339b367c9eba507a5c7da23db37156353de"
+      },
+      "actual": {
+        "path": "topics/visible-flex-new-mechanism/computations/request-r912-actual-meridian-projected-entire-original-connector-20261129.json",
+        "blob": "f59a8f71da93343bd0406130c50de23fff04fbd5",
+        "bytes": 29284,
+        "sha256": "8e8244168f5b92a3c253af94578a7f5f3b2db78b9d0b9a9a488e6b5f6ef39a16"
+      },
+      "actual_publication": {
+        "run_id": "46304437629",
+        "staged_branch": "astra-8cdb3418-r912-actual123-and-r913-entire-two-merit175-sources",
+        "started_at": "2026-11-29 20:04:50 UTC",
+        "scientific_evaluations": 0,
+        "rounds": [
+          {
+            "before": "92783ab713296db0e4427d652250a5792e8fe2f4",
+            "after_actual_pull": "40d2d82fa55dde555354f1c307f7134af4d36394",
+            "public_utc": "2026-11-29 20:04:56 UTC",
+            "public_readme_blobs": {
+              "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+              "topics/visible-flex-new-mechanism/README.md": "d0432faff569c8e9af7ed4809847e12880976c11"
+            },
+            "private_after_actual_pull": "10687e5c4a22a44f660c12efe7f0b48d03dd07c3",
+            "private_utc": "2026-11-29 20:04:57 UTC",
+            "private_root_blob": "1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a",
+            "queue_current_session_ongoing": true
+          }
+        ],
+        "pushed": true,
+        "staged_commit": "92783ab713296db0e4427d652250a5792e8fe2f4",
+        "pushed_commit": "6cb284d2e95550599be60e6bead0788131849e7c",
+        "completed_at": "2026-11-29 20:04:59 UTC"
+      },
+      "actual_readme_checks": [
+        {
+          "actual_git_pull": true,
+          "after": "a813f5399def0b33cd8b9598dc01273d9e490c68",
+          "before": "6cb284d2e95550599be60e6bead0788131849e7c",
+          "completed_at": "2026-11-29T20:08:37.827117Z",
+          "git_output_sha256": "bdd43784d04339a2b1b185e67e9d2265384fe3de386b25dc3b7deaf9c17e87a8",
+          "readmes": {
+            "README.md": {
+              "after_pull_blob": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+              "diff": "",
+              "expected_blob": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+              "matches": true,
+              "source_blob": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18"
+            },
+            "topics/visible-flex-new-mechanism/README.md": {
+              "after_pull_blob": "d0432faff569c8e9af7ed4809847e12880976c11",
+              "diff": "",
+              "expected_blob": "d0432faff569c8e9af7ed4809847e12880976c11",
+              "matches": true,
+              "source_blob": "d0432faff569c8e9af7ed4809847e12880976c11"
+            }
+          },
+          "returncode": 0,
+          "started_at": "2026-11-29T20:08:31.033971Z"
+        },
+        {
+          "actual_git_pull": true,
+          "after": "764320325aaf8c1e16eae753adde3a0aee5248bc",
+          "after_pull_root_blob": "1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a",
+          "before": "764320325aaf8c1e16eae753adde3a0aee5248bc",
+          "completed_at": "2026-11-29T20:08:41.641411Z",
+          "expected_root_blob": "1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a",
+          "private_contents_not_published": true,
+          "queue_unique_and_ongoing_for_this_session": true,
+          "repository": "Rogerhu12/math-research",
+          "root_matches": true,
+          "started_at": "2026-11-29T20:08:41.078120Z"
+        }
+      ],
+      "natural_complete_before_unique_first": true,
+      "all_original_operands_and_costs_retained": true,
+      "topic_complete": false
+    },
+    {
+      "name": "r913Actual175",
+      "official_jobs": {
+        "total_count": 1,
+        "jobs": [
+          {
+            "id": 141477358717,
+            "run_id": 46304729396,
+            "workflow_name": "R913 bounded simultaneous directions on both deep physical shells",
+            "head_branch": "main",
+            "run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/46304729396",
+            "run_attempt": 1,
+            "node_id": "CR_kwDOVt5L2s8AAAAg8LUsfQ",
+            "head_sha": "093852f8f826862a49beed3e4f7266e06d008bee",
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/jobs/141477358717",
+            "html_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46304729396/job/141477358717",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-11-29T20:07:46Z",
+            "started_at": "2026-11-29T20:07:48Z",
+            "completed_at": "2026-11-29T20:44:47Z",
+            "name": "research",
+            "steps": [
+              {
+                "name": "Set up job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 1,
+                "started_at": "2026-11-29T20:07:49Z",
+                "completed_at": "2026-11-29T20:07:49Z"
+              },
+              {
+                "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 2,
+                "started_at": "2026-11-29T20:07:49Z",
+                "completed_at": "2026-11-29T20:08:06Z"
+              },
+              {
+                "name": "Preserve the original natural source and exact parent parameters",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 3,
+                "started_at": "2026-11-29T20:08:06Z",
+                "completed_at": "2026-11-29T20:08:06Z"
+              },
+              {
+                "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 4,
+                "started_at": "2026-11-29T20:08:06Z",
+                "completed_at": "2026-11-29T20:08:15Z"
+              },
+              {
+                "name": "Install and check the full original scientific runtime",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 5,
+                "started_at": "2026-11-29T20:08:15Z",
+                "completed_at": "2026-11-29T20:08:26Z"
+              },
+              {
+                "name": "Bootstrap the original uploader",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 6,
+                "started_at": "2026-11-29T20:08:26Z",
+                "completed_at": "2026-11-29T20:08:27Z"
+              },
+              {
+                "name": "Open both original archives and the complete models and fee records",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 7,
+                "started_at": "2026-11-29T20:08:27Z",
+                "completed_at": "2026-11-29T20:15:52Z"
+              },
+              {
+                "name": "Run the measured fourteen-constraint bounded descent and independent validation",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 8,
+                "started_at": "2026-11-29T20:15:52Z",
+                "completed_at": "2026-11-29T20:42:36Z"
+              },
+              {
+                "name": "Archive the whole natural parent, all current operands and exact frontier",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 9,
+                "started_at": "2026-11-29T20:42:36Z",
+                "completed_at": "2026-11-29T20:44:44Z"
+              },
+              {
+                "name": "Preserve an interrupted recovery",
+                "status": "completed",
+                "conclusion": "skipped",
+                "number": 10,
+                "started_at": "2026-11-29T20:44:44Z",
+                "completed_at": "2026-11-29T20:44:44Z"
+              },
+              {
+                "name": "Retain records from a failed final upload",
+                "status": "completed",
+                "conclusion": "skipped",
+                "number": 11,
+                "started_at": "2026-11-29T20:44:44Z",
+                "completed_at": "2026-11-29T20:44:44Z"
+              },
+              {
+                "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 21,
+                "started_at": "2026-11-29T20:44:44Z",
+                "completed_at": "2026-11-29T20:44:44Z"
+              },
+              {
+                "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 22,
+                "started_at": "2026-11-29T20:44:44Z",
+                "completed_at": "2026-11-29T20:44:45Z"
+              },
+              {
+                "name": "Complete job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 23,
+                "started_at": "2026-11-29T20:44:45Z",
+                "completed_at": "2026-11-29T20:44:45Z"
+              }
+            ],
+            "check_run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/check-runs/141477358717",
+            "labels": [
+              "ubuntu-24.04"
+            ],
+            "runner_id": 1000014509,
+            "runner_name": "GitHub Actions 1000014509",
+            "runner_group_id": 0,
+            "runner_group_name": "GitHub Actions"
+          }
+        ]
+      },
+      "official_artifacts": {
+        "artifacts": [
+          {
+            "id": 15328178054,
+            "name": "r913-complete-bounded-material-directions-46304729396-1",
+            "size_in_bytes": 15334252568,
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15328178054",
+            "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15328178054/zip",
+            "expired": false,
+            "created_at": "2026-11-29T20:44:44Z",
+            "expires_at": "2026-12-29T20:42:37Z",
+            "updated_at": "2026-11-29T20:44:44Z",
+            "digest": "sha256:f9decec01130d1bd97c088a124f22a55e81d9a0420fc754b07c4ce40383f037f",
+            "workflow_run": {
+              "id": 46304729396,
+              "repository_id": 1457408986,
+              "head_repository_id": 1457408986,
+              "head_branch": "main",
+              "head_sha": "093852f8f826862a49beed3e4f7266e06d008bee"
+            }
+          }
+        ]
+      },
+      "native": {
+        "path": "computations/r913-actual175-complete-two-merit-and-fourteen-constraint-return-20261129.json",
+        "blob": "5dd573fcf2da223131ea1b1c5020c16a37301fec",
+        "bytes": 379661,
+        "sha256": "ce409edd949fb7c99612dde645b241ec7ba026407551d97040e2f2755b3940d5"
+      },
+      "first_log": {
+        "path": "computations/r913-actual175-complete-two-merit-and-fourteen-constraint-return-20261129-first-complete-natural-log.log",
+        "blob": "19b61856ec104006390c5f6b7d7503790aa8bb77",
+        "bytes": 863068,
+        "sha256": "04ff2e44ad3af4209b996c8962c4e11bce67cf021585901fed9feca0d79b7b19"
+      },
+      "actual": {
+        "path": "topics/visible-flex-new-mechanism/computations/request-r913-complete-deep-shell-and-bounded-two-merit-directions-20261129.json",
+        "blob": "1bac1ad8d845fbc1d611cc6d63572b8ad8d9e6bb",
+        "bytes": 38217,
+        "sha256": "8a98cc3771d6fde14ec94ded0dc1ec60b88309416320f4dc0d9b06c3eafd53a2"
+      },
+      "actual_publication": {
+        "run_id": "46304541793",
+        "staged_branch": "astra-8cdb3418-r913-actual175-and-r894-whole-natural-energy90-sources",
+        "started_at": "2026-11-29 20:05:54 UTC",
+        "scientific_evaluations": 0,
+        "rounds": [
+          {
+            "before": "0fc6b9e1d5d40fa14dc7beba19b059a19b8e5620",
+            "after_actual_pull": "55bd8689c2fd4b820aa5a0ba0daa8c44bff54421",
+            "public_utc": "2026-11-29 20:06:02 UTC",
+            "public_readme_blobs": {
+              "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+              "topics/visible-flex-new-mechanism/README.md": "d0432faff569c8e9af7ed4809847e12880976c11"
+            },
+            "private_after_actual_pull": "584c5f1ee70b178b24f09a7ecea04a98bebbabd5",
+            "private_utc": "2026-11-29 20:07:33 UTC",
+            "private_root_blob": "1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a",
+            "queue_current_session_ongoing": true
+          },
+          {
+            "before": "d3520eb9ed2eec777ec4bf8091f9bd239a6d2728",
+            "after_actual_pull": "d8d333fde1a31360cc2b47c7654689c0186b72fe",
+            "public_utc": "2026-11-29 20:07:35 UTC",
+            "public_readme_blobs": {
+              "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+              "topics/visible-flex-new-mechanism/README.md": "d0432faff569c8e9af7ed4809847e12880976c11"
+            },
+            "private_after_actual_pull": "96d7791b6d28f4c6ba4d6f4553f331d0627507ac",
+            "private_utc": "2026-11-29 20:07:38 UTC",
+            "private_root_blob": "1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a",
+            "queue_current_session_ongoing": true
+          }
+        ],
+        "pushed": true,
+        "staged_commit": "0fc6b9e1d5d40fa14dc7beba19b059a19b8e5620",
+        "pushed_commit": "093852f8f826862a49beed3e4f7266e06d008bee",
+        "completed_at": "2026-11-29 20:07:40 UTC"
+      },
+      "actual_readme_checks": [
+        {
+          "actual_git_pull": true,
+          "after": "5821bc075b89a2898af5a9e739de339edefcd586",
+          "before": "093852f8f826862a49beed3e4f7266e06d008bee",
+          "completed_at": "2026-11-29T20:16:04.275694Z",
+          "git_output_sha256": "d0bf7dc8aeb1742e8eb5d4d567165aed0158801660cf87b9a4553553d964f033",
+          "readmes": {
+            "README.md": {
+              "after_pull_blob": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+              "diff": "",
+              "expected_blob": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+              "matches": true,
+              "source_blob": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18"
+            },
+            "topics/visible-flex-new-mechanism/README.md": {
+              "after_pull_blob": "d0432faff569c8e9af7ed4809847e12880976c11",
+              "diff": "",
+              "expected_blob": "d0432faff569c8e9af7ed4809847e12880976c11",
+              "matches": true,
+              "source_blob": "d0432faff569c8e9af7ed4809847e12880976c11"
+            }
+          },
+          "returncode": 0,
+          "started_at": "2026-11-29T20:15:53.252489Z"
+        },
+        {
+          "actual_git_pull": true,
+          "after": "c076a03d06978062ac2ea04ca6c1b6b47b46962a",
+          "after_pull_root_blob": "1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a",
+          "before": "5e5f7fc30515380cade7b68f01ec70d9ad266821",
+          "completed_at": "2026-11-29T20:16:09.959662Z",
+          "expected_root_blob": "1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a",
+          "private_contents_not_published": true,
+          "queue_unique_and_ongoing_for_this_session": true,
+          "repository": "Rogerhu12/math-research",
+          "root_matches": true,
+          "started_at": "2026-11-29T20:16:08.070471Z"
+        }
+      ],
+      "natural_complete_before_unique_first": true,
+      "all_original_operands_and_costs_retained": true,
+      "topic_complete": false
+    }
+  ]
+}
