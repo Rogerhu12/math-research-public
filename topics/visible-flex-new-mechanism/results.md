@@ -319,3 +319,5 @@
 - [R888：真实弯曲跨帽路径给固定空间种的严格度量误差下界 η>.0665](notes/2026-11-29-r888-true-curved-boundary-path-and-required-spatial-change.md)
 
 - [R884：真实静肩 reach≤.073 与全部初相直径下界排除固定静肩的完整插入](notes/2026-11-29-r884-full-insertion-and-the-fixed-whole-shell-radius.md)
+
+- [R884｜全登记锥转移、两完整肩与全插入静肩排除；其余338列物理求解仍开](results/R884-a-full-marked-cone-transfer-and-two-complete-shoulders.md)
