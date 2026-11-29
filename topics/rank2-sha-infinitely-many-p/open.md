@@ -526,3 +526,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R1078§29：原Miller的全同源Fourier、两个惰性水平角与真有限模
 
 原两支全部tame Gauss恰为f，得全号精确同源Fourier；单惰性水平线在δ下反号，双素原矩只读(+,+)，保另一个(−,−)块。真实级结构、微分及diamond重标定义有限顶点函数，全部未归一惰性Hecke邻接为零；尚未证指定矩非零。 [同编号全文](results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)。
+
+### R1078§30：惰性研究素的有限BSS强迫与原LT-Coleman双矩整零
+
+在p>1136完整核BSS有限层全部条件，明确1069新增局部位零；通常全坏给strict对偶的三个自由商，有限Fitting零杀全部至多两素Kolyvagin分量和实际裸导数。原LT标记/整基变换/一次Coleman读数保全p′标签及平滑，迫同一(+,+)双矩每个有限精度为零，不调用超奇异有限射线µ=0。 [同编号全文](results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)。

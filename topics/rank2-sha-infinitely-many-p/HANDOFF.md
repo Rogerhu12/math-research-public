@@ -9,11 +9,11 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-three-variable-robert.md)保至R295§49/R1077§39/R1078§28及全部归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
 
-- 最新实际pull --rebase：公开09:41:04 UTC/main fb77d4804c6319ca18d0b0c68fbdc3baa552a26e（2026-11-29），私库09:41:11 UTC/main 6ea8546e37fad966236f9978d7e9c0203dd4cf85（2026-11-29）。
+- 最新实际pull --rebase：公开09:44:23 UTC/main 029f89e1c1563b1503978ab3aac0f7fbc3a5c01f（2026-11-29），私库09:44:12 UTC/main 919da2a8e8064a7f1ac23b2474e5af12097d6a93（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse-index，后续pull不加depth1。原路径链接scratch/rank2-git-persistent-20261129-0827的public/private，工作树及refs持久；共享磁盘满使两objects整目录暂移/dev/shm/rank2-private-objects-20261129-0843及rank2-public-objects-20261129-0853。09:11断连重置shm后，09:15以blob:none部分克隆补回完整对象，保原已推refs/index/稿件；未手删pack。[环境旧记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 06:56–07:52曾因executor不可用错过07:48/07:49小时pull；已诚实记入上述完整H及log，恢复后继续实际两库pull。
-已推R295至§49、R1077至§41、R1078至§29。
+已推R295至§49、R1077至§41、R1078至§30。
 现继续双源真野Miller与新辅助射线；原q-log指定极及真实同源归一；七线同处配对与圆分导数。均未冒作完成。
 
 继续根审：全F测度、惰性双水平BSS与负权中心斜率；原稿均在checkpoints或git-recovery-checkpoints。
@@ -41,8 +41,8 @@ R295至§49。[完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。§§41
 
 ## 固定 E±89 的两条真实源
 
-R1078已登记至§29，见 [两符号原源](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)及 [全本原与全域Frob续卷](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。各两点手证rank≥2，§26以GPZ无条件下降补齐rank=2；h=89δ、f+=2h、f−=4h，原N3=Cauchy≠0、N5同一∞量。两条原usual全Selmer与1069平滑、两位I^s、N4逐12盘原角均付；raw负支的负号、2⁻¹[g₂]⁻¹及θ−=iθ+不得省。
-§§20–23全域T³、两相反Tate槽及全β逆权已付；同一惰性辅助位的单野Miller是本原Weil值的唯一平方根，但两坏Robert行至该单值的低阶提取仍缺。§§24–26用真实有限射线整行列式与Smith成本，最少水平素数恰n=s_E−1；原顶系数为p^c单位乘固定Mordell类。单素/至多二素非零等价通常全Sha[p∞]有限。§27在s=2下补偿严格对偶类并选第二真素，以全互反将原顶系数送到单个普通位，杯阶≥p^(b−L−2c)；§28先整降全部p′标至纯p射线域，再用整CW₁给固定G的双离散log有限和；所有CRT/平滑/β全Euler保留。[惰性双矩续卷](results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)§29原全tame Gauss=f给精确全同源Fourier；单惰性线δ反号，双素原矩只取(+,+)，另有(−,−)不可丢。全物理标/微分的惰性未加权Hecke邻接零。指定矩独立无穷p非零仍缺。
+R1078已登记至§30，见 [两符号原源](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)及 [全本原与全域Frob续卷](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。各两点手证rank≥2，§26以GPZ无条件下降补齐rank=2；h=89δ、f+=2h、f−=4h，原N3=Cauchy≠0、N5同一∞量。两条原usual全Selmer与1069平滑、两位I^s、N4逐12盘原角均付；raw负支的负号、2⁻¹[g₂]⁻¹及θ−=iθ+不得省。
+§§20–28付全域T³、原有限射线Smith成本及ordinary整CW₁双水平有限和；最少水平素n=s_E−1，≤2素非零等价全Sha初级有限。[惰性双矩续卷](results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)§29付Gauss=f全号同源Fourier、单线δ反号、双矩原(+,+)槽（另有−,−），真有限标/微分的未加权惰性Hecke零。§30取p>1136，BSS的S明确含1069两位，Hasse给新增局部全零；全坏s≥4迫有限Fitting⁰/¹/²零及所有≤2素裸导数零。原LT标记、全部p′CRT与整CW₁把它送到同一物理(+,+)矩模每个p^b零，无超奇异µ=0。指定矩独立非零仍缺；一般SL₂换帧不等于原K-Cartan。
 
 ## 其他未闭原路线和禁重开边界
 

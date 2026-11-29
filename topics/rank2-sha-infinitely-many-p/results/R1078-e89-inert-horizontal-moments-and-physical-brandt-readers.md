@@ -60,3 +60,47 @@ $$
 左边的非零 $\ell$ 挠点各计一次，$O$ 多计 $\ell$ 次。全 $[\ell]$ Miller 函数范数在标签上就是 $\varepsilon(\ell)^{-1}$，其导数因子为 $\ell$，证明公式。对这里的惰性 $\ell$ 该相邻和处处为零。$(+,+)$ 有权相邻并非此未加权算子。$L_i$ 依原 CM 标尺，跨过第一条同源后第二素处的标尺须同步运输。有限图、既知单边零和原函数的极均不能自行推出 (AF2) 非零。以上几何事实独立于有限层 Selmer 强迫。
 
 [Bannai–Kobayashi，reduced theta 与 Eisenstein–Kronecker 核](https://arxiv.org/abs/math/0610163)。
+
+## 30. 惰性研究素的通常全坏迫两条水平原导数整零
+
+沿§29的(AF1)–(AF3)。每次只固定一条物理 $E=E_{89}$ 或 $E_{-89}$，不假设两支的全 Selmer 余秩相同。设 $p>1136$ 在 $K$ 惰性，$\Phi=K_p$，$\mathcal A=\mathcal O_\Phi$，$A_b=\mathcal A/p^b$。在物理 $E$ 上取 $\rho$ 为原 $\mathcal A$ 一维 Tate 角色，$W=\rho^{-1}(1)$，$V=W^*(1)=\rho$；对偶中的系数对偶用 $\mathcal A$-线性定义，因 $\Phi$ 未分歧，整数的迹对偶确为本格。以下不要求 $\theta_+$ 或 $\theta_-$ 在 $\mathbf Q_p$。所有有限层在同一 $p$ 上作。
+
+### 30.1. 有限层Fitting零
+
+两曲线根数 $+1$，各自秩恰二已由原 §26 鉴定。对 $\mathbf Q$ 上椭圆曲线的通常 $p$-parity 给 $s_E$ 偶（好超奇异处同样适用）。全 $\Sha[p^\infty]$ 无限故 $s_E\ge4$。在 $K/\mathbf Q$，两半差一个二次扭 $\chi_K$，其对应曲线与 $E$ 有有理三同源。因此 $K$ 上通常 $p^\infty$ Selmer 的 $\mathcal A$ 余秩为 $s_E$。这一步用 $p\ne2,3$ 的两项有理分解及度三同源，不要求在 $\mathbf Q_p$ 上分裂 $\mathcal A$。唯一 $p$ 位的有限 Kummer 子群 $\mathcal A$ 余秩一，由 $E(\Phi)$ 形式对数可见。其余坏位有非平凡素于 $p$ 的惯性特征，模 $p$ 时特征仍非平凡，局部余维不变。故对偶的 strict Selmer 至少含 $(\Phi/\mathcal A)^{s_E-1}$。将通常 Selmer 限制到唯一 $p$ 位的零核即得此下界，无须先定其有限余项。
+
+用 Burns–Sakamoto–Sano 的基域 $F=K$，母塔取避固定平滑素并含全 $p$-射线及圆分 $\mathbf Z_p$ 的最大允许阿贝尔 pro-$p$ 扩张。类数一，$\mathcal O^\times=\mu_6$，故他们的 $K(1)=K$、$K_{p^\infty}=K(\mu_{p^\infty})$。这里的秩一 Euler 系统即先在全 $f$ 射线用原 Robert 单位取物理 $\rho^{-1}$ 扭、再取层间真实 corestriction 的 $1069$-平滑源。Kato 15.9.1–2 的平滑是 $1069^2-1069[g_{1069}]$；在含额外水平标记时 $g_{1069}$ 同时移动全部标记。素理想 $\mathfrak l$ 的欧拉因子为 $1-\rho(\mathrm{Fr}_{\mathfrak l})^{-1}[\mathrm{Fr}_{\mathfrak l}]^{-1}$，正是 $\det(1-\mathrm{Fr}_{\mathfrak l}^{-1}X\mid W^*(1))$。其来源是新 $\mathfrak l$ 的全本原标取范数，包含所有 $\mathfrak l$ 分点减零分支、同步移动旧标和逆 Tate 基；这是椭圆单位的 Euler 分配式。到任意有限阿贝尔 $p$-层以原射线的 corestriction 定义，按真实射线最小模去除多余因子。全 $p$-塔的相容 Kummer 类及此加素关系在 §2.2 源与原 JLK §3 所给；不使用在含水平 $p$-挠群环上的 Iwasawa 主猜想。
+
+核 BSS III §3.1。塔含除有限例外外的一切 $K(\mathfrak l)$ 及所需圆分塔。H0 来自 $W$ 的好 Frobenius 数复绝对值为 $\sqrt{N\mathfrak l}$，其任何 $p$ 幂非一。H1 因 $\bar W$ 一维。H2 可取 $\tau=1$。H3 的 $K(W)K(\mu_{p^\infty})/K$ 阿贝尔，$p$ 位物理 LT 惯性包含同时在 $\bar W,\bar V$ 上为 $-1$ 的元素（其行列式一）；Sah 引理杀两个 $H^1$。H4 因 $p>3$。H5 在 $p$ 处两剩余角色是 $\tau,\tau^p$，均非平凡；在原 $f$ 的每个素处由本原导子有非平凡的有限惯性，阶素于 $p$。为同时满足平滑的禁入条件和 BSS II 假设6.4，明确取 $S=S_p\cup S_{\rm ram}(W)\cup\{\mathfrak c,\bar{\mathfrak c}:\mathfrak c\mid1069\}$。在1069的两素，$\rho$、$W$ 均未分歧。由 Hasse 界 $\#E(\mathbf F_{1069})<(\sqrt{1069}+1)^2<1136<p$，两格的 $\mathrm{Fr}-1$ 皆为单位；故两剩余局部 $H^0$、Tate对偶的 $H^2$ 和非$p$处Euler公式给的 $H^1$ 全零。加入这两位不改变原或strict Selmer。母塔在这两处不分歧而在其余允许素包含全部阿贝尔pro-$p$扩张，故确含每个 $\mathfrak q\notin S$ 的 $K(\mathfrak q)$；III的H5在新增两位亦已支付。以上给出有限层 canonical Selmer 的 core rank 一和需要的 cartesian/core-vertex 条件，见 BSS III 定理 3.14 与 §3.7。canonical 在 $p$ 为 relaxed，其对偶在 $p$ 为零。
+
+取 $\mathfrak l_i=(\ell_i)$ 如 (AF2)，$\ell_i\equiv-1\bmod 3n p^b$，避相同固定有限例外。两者是 $K$ 的真素，剩余大小 $\ell_i^2$。物理 $\mathrm{Fr}_{\mathfrak l_i}=[-\ell_i]\equiv1\bmod p^b$，$\mu_{p^b}$ 与 $\mu_6^{1/p^b}$ 的分裂条件同样满足。BSS II §6.3 的 $\mathcal P_b$ 因此确含所用两个素，容许度二素；其全群 $H_i=\mathrm{Gal}(K(\mathfrak l_i)/K)$ 各循环、阶为 $(\ell_i^2-1)_p$，张量 $H_i\otimes A_b$ 自由秩一。取生成元 $\sigma_i$。$\mathcal A$ 自对偶且局部 $p$ 位两角无不变量，$p^\infty$ 的严格可除子群的 $p^b$ 挠提升为有限层的 strict Selmer：全域 $H^0(K,V\otimes\Phi/\mathcal A)=0$，在 $p$ 同为零，故期望的零局部确提升为零；在其余良位标准未分歧条件由非分歧类的长正合或有限 Kummer 条件给出，原导子位仍无不变量。于是有限层对偶 $D_b^\vee$ 有商 $A_b^{s_E-1}$，故当全坏时 $\operatorname{Fitt}_{A_b}^i D_b^\vee=0$，$i=0,1,2$。这里每一个 $b$、每一对已选定的水平素上直接应用，不从整数极限推回。
+
+用 BSS II 接受稿定理 5.4(iii) 与 6.15（arXiv 早稿的前者为 5.2）。Kolyvagin 系统的第 $i$ 理想由所有 $\nu(\mathfrak n)=i$ 分量在 $A_b$-线性泛函下的值生成，包含在上述 Fitting 理想内。$A_b$ 为自内射的主 Artin 局部环，有限模的 $A_b$ 对偶分离每个元素，故 $\kappa_{\mathfrak n}=0$ 对这里 $\nu=0,1,2$ 的各平方自由 $\mathfrak n$。特别不能把三个控制理想零只读成一个 augmentation 数值零。由同书命题 6.13、定理 6.15 前的修正公式，$\kappa'_{\mathfrak n}$ 是
+$$
+ \mathrm{res}\,\kappa'_{\mathfrak n}=
+   \prod_{\mathfrak l_i\mid\mathfrak n}\!
+      \left(\sum_{j=1}^{|H_i|-1}j\,\sigma_i^j\right)
+        c_{K(\mathfrak n)} \pmod {p^b}.                              \tag{AK1}
+$$
+$\mathfrak n=1$ 时无修正；单素时一阶对角行列式为零；两素时除裸 $\kappa'_{\mathfrak n}\otimes(\sigma_1-1)(\sigma_2-1)$ 外，只有 $\kappa'_1$ 乘 $-\bar P_1^{\,2}\bar P_2^{\,1}$。$\kappa'_1=0$，而两个循环的一次张量经所选生成元是 $A_b$ 本身，故右方实际裸导数对两素也严格为零。若将其置入更大水平群，仅作 restriction，未除新层次数。上述证明适用一切合格的两素，纵使选择它们时完全不看 Mordell 点或旧严格 Selmer 的局部值。
+
+### 30.2. LT标记运输及真实一次微分
+
+令 $\varpi=-p$，$\Phi$ 残域大小 $q=p^2$；好超奇异物理曲线满足 $[\varpi]\equiv\mathrm{Fr}_q$，其形式群为 $\Phi$ 上严格 LT 模型。唯一正切一的整坐标变化可如原 CB 的逐阶 LT 构造。$\xi_j=\Pi/p^j$ 为原物理分点，改为 $P_j=(-1)^j\xi_j$ 后 $[\varpi]P_{j+1}=P_j$。在原 $f\mathfrak l_1\mathfrak l_2 p^j$ CRT，$f$ 权先给 $\varepsilon(p)^j=(-1)^j$，两水平分量同时有 $p^{-j}$，原野分量为 $(-1)^j[\alpha w]P_j$，$\alpha=(fl_1l_2)^{-1}\in\mathcal A^\times$。用 $V_f(-P)=-V_f(P)$ 的乘法张量记号，两个 $(-1)^j$ 精确抵消，将水平位换成 $\varpi^{-j}$。好约化与素于 $p$ 挠点的唯一非分歧提升说明在这些标记上算术 $\sigma=\mathrm{Fr}_q$ 正是 $[\varpi]$。原物理 $V_f$ 在 $K$ 定义：每个实际射线元 $a$ 作用为 $[a/\varepsilon(a)]$，其有限权为一，故各整标系数下降，无须 $\theta_\pm$ 分别在 $\Phi$ 有根。于是所读实际 Coleman 系数列为完整纤维和
+$$
+ U_h(Z)=\sum_{u,v\mapsto h}
+ V_f\big([u]R_1+[v]R_2+[\alpha]Z\big),
+ \qquad u_j=(\sigma^{-j}U_h)(P_j).                                  \tag{AK2}
+$$
+原 $\Delta$ 投 $e_\tau$、连续 $\langle w\rangle^{-1}$ 逆 Tate 扭同步进行。核 $p'$ 的所有 $f$、$\ell_i$ 标签、$\mu_6$ 都先在各 $h$ 纤维加总再作半局部非分歧 $p$-扩张上的读者。$\mathcal NU_h=\sigma U_h$ 在实际 $e_\tau$ 上由 $[\varpi]_*V_f=V_f$ 确立，规范常数不贡献；无普通 $\beta$ Euler 或另一独立 $p$-素。导子 $f$ 之外的非零辅助分量使原函数在此盘为整单位。绝对 Dlog 用物理 $\omega$。
+
+为说明 (AK1) 真能在 $p^b$ 上传递，令 $L/\Phi$ 为 $K(\mathfrak l_1\mathfrak l_2)$ 的任一 $p$ 处完成，未分歧且为 $p$ 幂度。中心剩余时 $\mathrm{H}^0(L,\bar W)=\mathrm{H}^2(L,\bar W)=0$，两者均由未分歧扩张仍保留的惯性 $\tau,\tau^p$。在 $L$ 上的原 $\Phi$-LT 竖塔以 $\mathcal A[[\Gamma_p]]$ 表其逆 Tate 扭；当地完美复形模极大理想只有一次（该次维数 $2[L:\Phi]$），以消单位矩阵/Nakayama 得一次自由模及所有系数商的基变换，尤其
+$$
+ H^1_{\rm Iw,tw}(L)/(\Gamma_p-1,p^b)
+        \ \simeq\ H^1(L,W/p^b).                                    \tag{AK3}
+$$
+左边指原 $\Delta$ 所选一支的扭后当地上同调，$L$ 未被当作新的 LT 基域。以 Kummer–Shapiro 将它认作 $\Phi$ 竖塔 norm-coherent units 的原等型；可能的 valuation 商为平凡 $\Delta$ 角，根单位的角为 $\operatorname{Norm}\tau=\tau^{p+1}$，均不进入所选分量。原整 Coleman 映射 $\mathrm{CW}_1=(D\log U)(O)$ 在实际 $\sigma$-扭系数上定义，作用 $[\gamma]^*$ 的导比乘 $\gamma$，故经物理逆 Tate 扭杀 $\Gamma_p-1$。其整性及有限层相容用 CB8 的当地坐标或 Z12 的同一个有限范数紧性证明，此处模 $p$ 为 $\mathcal N U=\sigma U$ 是 $q$ 次 Frobenius。只用它自 (AK3) 到 $\mathcal O_L/p^b$ 的映射，既不要求此映射单射，亦不除未分歧度。
+
+给 (AK1) 的实际局部零施此整映射，固定几何嵌入后按 (AK2) 展开，各 $j$ 加到相应全 $p'$ 陪集的 $L_i(u)$，两次导数的反标签负号相乘为正。$[\alpha]$ 的导为 $\alpha$，纯 Tate、拟同构及 $1/6$ 只作共同 $p$ 单位。$1069$ 的第二项同步移动两个水平标，其在原 $A_b[H_1\times H_2]$ 是可逆因子（增广 $1069^2-1069$ 是单位）。更具体地，换 $u,v\mapsto1069u,1069v$ 后，两个对数平移；其多出的常数、单对数和由完整 $[l_i]$ 分配 $\sum_{U\ne O}G(P+U)=l_iG([l_i]P)-G(P)$、$G(O)=0$、$l_i\equiv1\bmod p^b$ 精确消去，见 Z13。故两素原完整 (AF2) 在每个有限精度严格为零。结论是全坏 $\Longrightarrow$ 所有指定原 $(+,+)$ 水平矩为零；证明不含惰性位有限射线 $\mu=0$ 假设，也没有给出这些矩的反向非零。
+
+[BSS II，命题 6.13、定理 5.4 与 6.15](https://kclpure.kcl.ac.uk/portal/files/345599305/bss-acceptedversion.pdf)。[BSS III，§§3.1、3.4、3.7](https://arxiv.org/abs/1902.07002)。[Dokchitser–Dokchitser，$\mathbf Q$ 上通常 $p$-parity](https://arxiv.org/abs/math/0610290)。
