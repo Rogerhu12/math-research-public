@@ -510,3 +510,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R1077§38：真反圆分BF的逐水平Euler界与完整混合行列式像
 
 在每个真实非零反圆分经典权保全部辅助K射线及p4局部零，用Rubin有理界逐圆分水平DVR控制；一条不被W整除的实际最大子式及全部移动根重数经Weierstrass回到原点。BF类属于原复形行列式像，坏通常Sha给至少三阶系数截断，未偷换成I³H¹或非零。 [同编号全文](results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
+
+### R1077§39：反圆分首Bockstein零、两个真普通位与完整二阶补偿
+
+利用开复形的反号分解而非假定单切p4稳定，真实首反圆分Bockstein为零。保两局部位后消秩零单位主元，BF系数在(X,Y²)^(s−1)、真f主导读数在(X,Y²)^s，坏时纯反圆分阶至少8；二阶矩阵必须保秩一补偿项。 [同编号全文](results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
