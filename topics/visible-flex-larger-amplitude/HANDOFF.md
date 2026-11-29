@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29 00:42:16 UTC启动本次终端同步；最后真实pull/rebase至`3b7633faf093c179e02e993a2f78f41edaa29cbb`，双README未变，终端git推送。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec；至少每小时真pull，变动仅读diff即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-29 00:43:38 UTC启动本次终端同步；最后真实pull/rebase至`34e55ecb6035ffc06ff2ed14b5faccd6572f4bac`，双README未变，终端git推送。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec；至少每小时真pull，变动仅读diff即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -19,7 +19,7 @@ root于2026-11-29 00:42:16 UTC启动本次终端同步；最后真实pull/rebase
 - [65真实终态](notes/2026-11-29-run65-balanced-crowns-whole-sphere-terminal.md)原11输入、retained/joint各metric/tube全60报告+60整网自然0；细49相Gram4.424/6.711/1.466/1.312及全法球失败。68/70各保16/21原输入、plain/prebent各metric/tube四族、三层60报告+60整网与13/25/49相。[68完整双quarter](notes/2026-11-28-run68-full-periodic-quarters-and-joint-centre.md)付真实两端六jet/pose/双period；[70全带应力](notes/2026-11-29-run70-complete-global-codazzi-stress-and-physical-spheres.md)还收八signed矩/强Codazzi/全物理Gram。全Gauss、闭合、全厚未付；离散弱平衡不授实际等距，不同g不混。
 - [R820](results/R820-eccentric-cap-and-inclined-grip-force-positive-whole-shape-distance.md)以真实唯一平面/深截面/两圆柱层排全E(3)含反射，付R680原全场δE>0；原.27倾角场仍欠同g，不能授71。
 - [R814](results/R814-two-cap-double-kernel-with-nonzero-integrable-tilt.md)给同一厚材料的j2/j3双核、非零真实二阶倾转和高模横截；小幅三次Gram余项不授宏观解。[R816](results/R816-scalar-Darboux-inverse-design-and-two-cap-planar-development.md)给单一高度/冻结径向E及双帽真实发展，全Gram对实际g0的界为2ε/(1−ε)。[71完整原任务](notes/2026-11-29-run71-finite-darboux-and-real-two-cap-spheres.md)保9科学源参+原R780整输入、三族18stage/同一场三发展精化/各69相7真球网；实际g0主测，有限角/余项/全厚待原返回。
-- [R817](results/R817-finite-angular-spectrum-rigidity-and-tilt-transfer-bound.md)排精确D=0的有限物理谱及71特定有限warp-sector；对一般全角高度给真实高模到2模传输量下界。正容差Cartesian试验未由此排除；真正全角非线性方向继续，不能随phase/grid重定g。
+- [R817](results/R817-finite-angular-spectrum-rigidity-and-tilt-transfer-bound.md)排精确D=0的有限物理谱及71特定有限warp-sector；对一般全角高度给真实高模到2模传输量下界。正容差Cartesian试验未由此排除；[R823](results/R823-finite-shape-spectrum-rigidity-of-the-full-flat-rim-system.md)又排有限物理shape谱的精确倾转；有实际G₂n余项界，不否正容差。74保真实角尾，不能随phase/grid重定g。
 - [R821](results/R821-full-angular-Codazzi-elimination-and-finite-tilt-cap-closure.md)在真实无限角域消两Codazzi/全rim矩/均值闭合，给真有限tilt与全Cartesian/六jet误差；剩零均值Gauss、正支及全厚继续由74求同场。
 - [R815](results/R815-full-phase-common-end-poses-on-the-complete-rectifying-middle.md)原两g的全[0,.9]完整中央/共同SE3/全宽与实际mixed II已付；[R818](results/R818-macroscopic-central-inflections-on-the-correct-elliptic-branches-and-full-shoulder-support.md)再付正K边界真定号和全肩有向凸化判据。[R819](results/R819-single-core-axis-negative-shoulder-chord-and-relative-Gram-obstruction.md)给实际弦>.370/材料长<.329，逼Gram>.264；[72完整原包未运行](notes/2026-11-29-run72-prepared-but-not-run-after-R819.md)，完整workflow仅保非安装路径。73改多轴，须释放中央真实位置。
 - R798全Bour环带/link=1与三个torus部分接合、R802闭guide及小幅贯通、R804小幅双帽/中央和指定宏观x帽两障碍均已刊；不重试被排帽形或薄参数。

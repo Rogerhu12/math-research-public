@@ -266,3 +266,7 @@
 ## R821：全物理角域的Codazzi消去、真实帽矩与有限倾转
 
 [完整14425B证明](R821-full-angular-Codazzi-elimination-and-finite-tilt-cap-closure.md)在一个固定E上付两线性Codazzi、所有非零角rim矩与高模真反向热核；真实均值原始积分有严格正负packet，单正幅比可付内圈均值闭合。有限tilt为不除w的全积分；真SO(3)曲率仅eG、整Cartesian两端发展/三Gram/六jet有量化费用。剩真实零均值Gauss、有限角/正支/全几何未解，74保持真正全角尾和同一场。
+
+## R823：完整平rim的有限物理第二形谱严格刚性
+
+[完整6984B证明](R823-finite-shape-spectrum-rigidity-of-the-full-flat-rim-system.md)由最高2n的a_n b_n=y_n²与真Codazzi作Z=y_n−in e b_n的正则Volterra，再以running sup能量跨所有复零点，逐模下降仅余原旋转态/零tilt。对真实G₂n同时给定量能量界；有限V的根号mean不解除此障碍。它不同于R817有限height，因为非线性发展本可生无限高度谱；不否正容差搜索，不把G₂n直接当Gram。
