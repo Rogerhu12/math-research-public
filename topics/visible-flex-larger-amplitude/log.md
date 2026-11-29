@@ -225,3 +225,9 @@ R982在同R966固定正ε输入上，以两个真实上半曲线长度射击给�
 R983 root逐式核真光学chart的双asymptotic、正mixed Gauss根与Codazzi符号；t=s+x的严格超曲全尺寸时间、H3.6到CtH3的严格半导余量、实际background延伸和有限速保护下collar。由真实flat GW连接积分得同g0全cut rectangle exact immersion，与R975真场C2差Oε5；两station边未先验周期。真实1D signed-II返回与上pose完整表征C2缝，三actual moment/Vandermonde控制经非线性IFT消三rim投影；其余无限维返回/pose和宏观仍欠，未把cutimmersion冒闭嵌入。
 
 本条公共Actions真实CLI pull于2026-11-29T17:12:45.069343+00:00至0d205508766296f86a7496378b342fe1a1cc4632后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R985-exact-characteristic-returns-and-end-pose — Astra-larger-e4e2a2bf-20261126
+
+R985全篇27937B/root逐段独立审：真实6变量Volterra无未知导数右端，完整有限period×width和同边界近解给Oε5；真实两返回函数A、B同零恰付station/upper rim。预选实际helicoid pocket的两控制直接算corner rotation rank2，同一双层torus两translated bands共用整upper connector且Re=e，全部SE3一致；另付1独立整角投影。A/B仍未零，无闭面/宏观三比例结论。
+
+本条公共Actions真实CLI pull于2026-11-29T17:29:15.489585+00:00至edb0676ba67725426fbf11ec3e3b1507029fa587后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

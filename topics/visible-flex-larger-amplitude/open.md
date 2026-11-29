@@ -113,8 +113,8 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 
 ## 8. R955–974 后的当前完整问题
 
-所有新原稿与逐项局限见[最新索引](results/INDEX-after-R874.md)。R957/959/961真四矩/whole ruling/闭donor与R963/965/967/969实际common逆和station reserve均已付，不重做。R973同固定初gε上全四阶严格零、全相三GramOε5；R975真双rim/全period有限正则逆已让uu、su在固定正ε非线性精确，纵向仍Oε5。R977全负K圆柱给真保面积Gauss map/平行lift的全三Gram精确coframe、剩一条strictly hyperbolic标量及三Cartesian周期；R981以真实定向Moser消去三周期并保持torsion Oε5；torsion是实际受约束action的梯度，尚无非平凡critical continuum，未是位置场。R983已用严格超曲GC在完整cut period×width给全3Gram exact、下collar全固定与3实rim投影exact；余1D station/rim及pose接缝仍Oε5，不称闭surface。继续消此真实接缝与全圈方程并付同输入精化、宏观三比例；ε趋0不是冻结输入的精化。
+R955–984的完整推导、所有已排输入与仍待条件保[本次前全文](https://github.com/Rogerhu12/math-research-public/blob/c6332d10a01c797352958abf1d5cc521a3a1d4c3/topics/visible-flex-larger-amplitude/open.md)和[原稿索引](results/INDEX-after-R874.md)，不重做。R975在一个固定正ε初g上支付uu/su，R977/981支付三Gram coframe与三Cartesian周期，尚欠torsion临界连续族/placement；R983支付整cut period×width三Gram和3真rim投影，未闭合。R985用真实六变量Volterra系统把闭合完整写为两条一维返回函数A(x)、B(σ)，并在真实双层torus的同一固定初g上精确支付全部上端SE3姿态及一个独立整角投影；剩两函数仍Oε5未零，不能把cut immersion说成闭面。
 
-非旋转球面路线：R960被R964的真实曲率>62排，已换R966。R968原底面及正宽完整S1全g、全闭几何三比值已付；R970排单一刚冠全翼。R972非刚equator/完整端平柱，R976全x=.10..90双曲率侧正宽二维带的任意预选有限m与真frame已有，宽与初相依m。R978通过真Neumann控制/物理Cartesian C4图与Fermi flow给同一宏观强C2闭场：全低equator正宽两行exact、两完整periodic端柱和底面三行exact、全t reach>.05/D0<1.50/held>.300/开握>.42及δE>0；晚相xx真实deficit>.45。继续付同场剩余纵向与全部肩，有限阶及局部不能替全g。
+宏观球面R966后，R978/980同场支付底/端/整S1中央带、真实两equator正宽及reach>.05、D0<1.50、held>.300、握>.42和δE；整像面积亏迫余处Gram>.0027。R982更换真实上面并使整面积相同，但高频补面积子族坏reach；仍须同场全三Gram和厚度。有限正宽、有限阶和孤立角片不替全肩/全相。
 
-计算路线：120原9粗阶段全部实际返回、三家选择87683继续原续接/冻结/终网。121正式源ed7a15af4743c85f2cb2c59028ee91ef1abdcee4/run46285742402已于16:45:01Z三家启动，实际79/79源绑定；各3原粗PID和job见H/原三note，完整18阶段、9次17/33/65冻结、207相21网保。其新物理四锚补偿与moving逆均由同位置六jet给全导数，零optional解析导需已核实基；完整初g及全终检仍要付。122正式源3e32087060e45791e5a1389c9d93758955200e91/run46287467262于17:03:50Z三家正式启动，87/87实绑、原18/9/207/21全保，确切job/PID在H及原note；R974曲驻留以同位置六jet训练固定材料三标签与原全场，八raw行仅六维势，四锚cov用更正1.59e−8。R979/R984局部rank12及smooth-word开角解不授原大差值、整角全相或固定Fourier精确表示。所有未返责任继续，全部README标准完成前不断推进。
+计算119/120/121/122的实际源/run/job/PID及逐源identity见H、原note；各原18阶段/9冻结17,33,65/207相21网继续。121正式79输入、122正式87输入；零optional复导仅经真实基域续接，122八raw行仅六维势，完整源/预算冻结不改。四锚cov正确floor121为1.9875e−8、122为1.59e−8，119/120旧大解析字段不授证明。R979/984局部rank12/open-angle smooth-word ODE不授原大差值/整角全相/固定Fourier解。所有未返和70/73既有恢复责任保原全文；继续下一个实际全域问题。
