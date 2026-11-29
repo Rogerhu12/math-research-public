@@ -398,3 +398,7 @@
 ## R839：闭面双精确核心的非零行列式费用
 
 [完整9571B证明](R839-closed-surface-determinant-cost-for-two-exact-isometric-cores.md)：取真实初嵌入二次距离f，用共同Gauss精确消去其非凸Hessian项；闭面Codazzi分部积分及log符号给∫|trB|≤Aε+RA d²+2RV/log(ε/d)，d²=||detB||∞，V是真实trace的W1,1变差。d=0迫B=0；R834每core确切贡献S∫|Δq|，双反射核的绝对费用不抵消，真lip须产生非零det差。只适用共同准确g及所述正则性，不把reach当V界，也不排完整非线性闭合或近似Gram。
+
+## R840：双精确核心的两张完整宏观闭torus
+
+[完整17286B证明](R840-two-closed-double-core-tori-with-nonrigid-lips-and-a-cross-time-length-cost.md)：R834两真精确核用反射或竖移.40的下核及两条完整非刚唇闭成C²嵌入torus。真实整像held>.2149D或>.2084D、握>.2242D或>.2173D；四个真实non-C³圆周的几何不变量排包括反射的全部E3。给所有三维唇词L1改动的全连续宏观预算。反射零词初唇<1.16而末端弦>2.39，真Gram误差必>3.24；竖移消除此特定障碍。两唇整体度量与reach仍须在同一闭场支付。
