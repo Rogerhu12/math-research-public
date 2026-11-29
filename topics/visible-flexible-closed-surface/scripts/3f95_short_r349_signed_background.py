@@ -54,8 +54,9 @@ class SignedBackground:
             raise ValueError("Primitive uses a different normalization interval")
         self.alpha = I(*bound)
         self.source = FrozenSource(archive["parameters"], get("calibrations"))
-        selected = [r for r in archive["profiles"] if r["n"] == 0 and r["segment"] in (3,5,7)]
-        if sorted(r["segment"] for r in selected) != [3,5,7]:
+        needed = {(0,3),(0,5),(0,7),(1,3)}
+        selected = [r for r in archive["profiles"] if (r["n"],r["segment"]) in needed]
+        if sorted((r["n"],r["segment"]) for r in selected) != sorted(needed):
             raise ValueError("Incomplete original raw profiles")
         self.profiles = [ProfilePrimitive(record) for record in selected]
         self.profile = next(p for p in self.profiles if p.j == 7)
@@ -67,13 +68,13 @@ class SignedBackground:
         choices = [p for p in self.profiles if Fraction(p.anchors["left"][1]) < left <= right
                    < Fraction(p.anchors["right"][0])]
         if len(choices) != 1:
-            raise ValueError("Requested physical interval lacks a unique strong raw 0 profile cover")
+            raise ValueError("Requested physical interval lacks a unique strong original profile cover")
         p, = choices
         inv = p.inverse_cover(left, right)
         xl,xr = endpoints(inv)
         if Fraction(float(p.point(xl).hi)) > left or Fraction(float(p.point(xr).lo)) < right:
             raise ArithmeticError("Physical radius enclosure did not bracket the request")
-        evaluated = self.source.evaluate(0,p.j,Jet.variable(inv,0))
+        evaluated = self.source.evaluate(p.n,p.j,Jet.variable(inv,0))
         rx = evaluated["A"].c[0] + self.alpha*evaluated["B"].c[0]
         if rx.lo <= 0:
             raise ArithmeticError("Cannot divide by the physical radial derivative")
@@ -87,7 +88,7 @@ class SignedBackground:
             if l > h:
                 raise ArithmeticError("Disagreement between exact expressions for the weighted derivative")
             return I(l,h)
-        # All three signatures have chi=1, A=abs(wd)/(6 E^(3/2)).
+        # All selected signatures have chi=1, A=abs(wd)/(6 E^(3/2)).
         # Divide in the signed quotient after cancelling the common abs(wd).
         # If wd changes sign, the original separate quotient and R17 still apply.
         radial = overlap(radial,I(-6.,6.))
@@ -96,7 +97,7 @@ class SignedBackground:
             magnitude = I(1)/(I(1)/I(6)+scale/wd.abs())
             radial = overlap(radial,magnitude if wd.lo > 0 else -magnitude)
             wr = overlap(wr,radial*power)
-        return dict(raw=[0,p.j],x=endpoints(inv),radius=[str(left),str(right)],w=endpoints(w),
+        return dict(raw=[p.n,p.j],x=endpoints(inv),radius=[str(left),str(right)],w=endpoints(w),
                     wd=endpoints(wd),rx=endpoints(rx),wr=endpoints(wr),kr=endpoints(radial))
 
     def polynomials(self, f, left, right, old_w, old_wr):
