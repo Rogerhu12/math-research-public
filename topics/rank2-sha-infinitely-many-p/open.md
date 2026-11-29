@@ -250,3 +250,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R1076§26：每个固定外素的有限例外与全分母边界
 
 实际通用向量扩张Frob给每一固定外素只有限例外，并保明确的新split分母例；此逐素有限性不能替代随层全部外素的统一界，也未付到原E17的非零比较。 [同编号全文](results/R1076-original-negative-two-global-traces-and-denominators.md)。
+
+### R295§27：原最短线逐素理想的真实取向边及全包约分
+
+四个真实相邻格的完整ℓ平均与规范因子严格相消，给逐点取向相位。独立取向包有至少两处零和时全部约去，恰一处时只留该素方向；相位及剩余总高度继续计算。 [同编号全文](results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。

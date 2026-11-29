@@ -37,3 +37,7 @@
 ### R295§26：整因子配对后的真实短坐标比支撑下界
 
 原13锚与Hecke递推给无穷共同回返层至少c p^(s/2)个不同完整norm-one比仍有非零净指数。此只排有限个整比的配消，逐素理想约分仍须独立控制。 [同编号全文](../results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。
+
+### R295§27：原最短线逐素理想的真实取向边及全包约分
+
+四个真实相邻格的完整ℓ平均与规范因子严格相消，给逐点取向相位。独立取向包有至少两处零和时全部约去，恰一处时只留该素方向；相位及剩余总高度继续计算。 [同编号全文](../results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。
