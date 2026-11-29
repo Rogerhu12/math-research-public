@@ -1,0 +1,268 @@
+name: R901 deeper marked closure and both complete material states
+on:
+  push:
+    branches: [main]
+    paths: [topics/visible-flex-new-mechanism/computations/request-r901-complete-deeper-stationary-and-active-material-world-20261129.json]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r901-complete-deep-marked-shell
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/workflows/visible-r855-deep-stationary-wall-true-Enneper-20261129.yml
+            /.github/workflows/visible-r860-first-actual-positive-meridian-closed-shell-20261129.yml
+            /.github/workflows/visible-r860-first51-complete-physical-native-metadata-20261129.yml
+            /.github/workflows/visible-r862-complete-paid94-ledger-and-the-original-shell-search-20261129.yml
+            /.github/workflows/visible-r862-first-two-real-axes-and-full-synchronized-shell-20261129.yml
+            /.github/workflows/visible-r862-first75-complete-original-differentials-20261129.yml
+            /.github/workflows/visible-r862-original72-administrative-receipt-recovery-20261129.yml
+            /.github/workflows/visible-r862-real-signed-worlds-and-complete-shape-solver-20261129.yml
+            /.github/workflows/visible-r862-restored-original100-runtime-and-shell-search-20261129.yml
+            /.github/workflows/visible-r862-three-original-differential-components-20261129.yml
+            /.github/workflows/visible-r876-protected-r889-material-and-full-smooth-clock-20261129.yml
+            /.github/workflows/visible-r876-recover-both-ordered-observations-and-resume-20261129.yml
+            /.github/workflows/visible-r876-restore-seventeen-and-resume-the-original-material-column-20261129.yml
+            /.github/workflows/visible-r880-two-arc-curvature-and-true-stationary-chords-20261129.yml
+            /.github/workflows/visible-r901-deeper-stationary-and-active-material-world-20261129.yml
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/computations/r855-deep-marked-wall-balanced-ring-source-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r860-full-positive-spatial-meridian-closed-shell-input-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r862-actual105-complete-finite-world-return-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r862-completed-original94-ledger-failure-provider-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r862-completed-r860-real-world-compact-input-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r862-first75-complete-original-physical-differential-provider-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r862-original100-pre-science-runtime-failure-provider-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r862-original84-completed-clock-attribution-provider-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r862-true-two-axis-synchronized-full-world-input-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r876-actual135-complete-protected-material-natural-return-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r876-actual141-complete-administrative-failure-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r876-actual141-first-natural-administrative-failure-20261129.log
+            /topics/visible-flex-new-mechanism/computations/r876-actual148-entire-protected-material-return-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r876-first135-original-seventeen-and-failed-column-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r876-first135-seventeen-unchanged-and-the-unfinished-material-column-20261129.md
+            /topics/visible-flex-new-mechanism/computations/r876-r889-two-completed-natural-parent-materials-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r876-two-original-ordered-observations-and-paid-resume-20261129.md
+            /topics/visible-flex-new-mechanism/computations/r880-actual84-all-four-material-strict-budgets-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r855-actual-deep-wall-and-global-material-meridian-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r860-first-actual-positive-meridian-closed-shell-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r862-complete-paid94-ledger-and-the-original-shell-search-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r862-first-two-real-axes-and-full-synchronized-shell-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r862-original72-administrative-receipt-recovery-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r862-real-signed-worlds-and-complete-shape-solver-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r862-restored-original100-runtime-and-shell-search-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r862-three-original-differential-components-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r876-both-original-stage-observations-and-the-unfinished-column-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r876-restored-seventeen-on-the-original-protected-material-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r876-smooth-clock-full-shell-on-the-protected-r889-material-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r880-true-four-materials-and-static-chord-curvature-budgets-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r901-complete-deeper-stationary-and-active-material-world-20261129.json
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r855-deep-wall-intrinsic-chord-and-full-material-length-input.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r860-actual-positive-meridian-whole-shell-solver.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r862-actual-synchronized-full-closed-world-scope.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r862-exact-finite-secant-recovery-after-the-original-ledger-failure.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r862-finite-endpoint-curvature-rows-and-full-spectral-solver.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r862-original100-native-runtime-and-complete-physical-continuation.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r862-retained-signed-world-and-clock-derivative-attribution.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r876-true-r889-material-and-two-completed-donors.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r880-four-original-material-centers-and-strict-two-arc-scope.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r901-complete-deeper-stationary-closure-and-all-physical-models.md
+            /topics/visible-flex-new-mechanism/results/R810-full-angular-nonlinear-ports-on-the-two-actual-infinite-caps.md
+            /topics/visible-flex-new-mechanism/results/R851-a-large-Enneper-core-and-a-true-marked-closed-shell-with-fixed-material-refinement.md
+            /topics/visible-flex-new-mechanism/results/R855-a-deep-marked-stationary-wall-and-the-actual-balanced-Enneper-ring-equations.md
+            /topics/visible-flex-new-mechanism/results/R855-a-zero-height-outer-ring-fails-the-true-intrinsic-distance-reach-gate.md
+            /topics/visible-flex-new-mechanism/results/R860-positive-spatial-meridians-with-true-cap-jets-and-a-tapered-stationary-closure.md
+            /topics/visible-flex-new-mechanism/results/R862-marked-meridian-variation-and-full-spatial-directions-for-one-true-length.md
+            /topics/visible-flex-new-mechanism/results/R876-a-smooth-positive-material-clock-with-the-same-complete-physical-center.md
+            /topics/visible-flex-new-mechanism/results/R877-a-two-arc-curvature-budget-at-the-first-positive-Enneper-latitude.md
+            /topics/visible-flex-new-mechanism/results/R880-two-arc-reach-certificates-for-the-actual-R860-and-R862-materials.md
+            /topics/visible-flex-new-mechanism/results/R889-a-protected-radial-material-beyond-the-two-Enneper-curvature-exclusions.md
+            /topics/visible-flex-new-mechanism/results/R898-dimensionless-curvature-inequalities-from-the-complete-R876-material-columns.md
+            /topics/visible-flex-new-mechanism/results/R899-one-sided-characteristics-rule-out-the-entire-protected-R889-family-at-the-old-bottom.md
+            /topics/visible-flex-new-mechanism/results/R901-a-deeper-marked-stationary-closure-and-clearance-on-the-entire-protected-collar.md
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r734_true_dyadic_tail.py
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py
+            /topics/visible-flex-new-mechanism/scripts/r851_complete_first_closed_shell_native_metadata.py
+            /topics/visible-flex-new-mechanism/scripts/r851_enneper_world_source.py
+            /topics/visible-flex-new-mechanism/scripts/r851_marked_closed_shell.py
+            /topics/visible-flex-new-mechanism/scripts/r851_native_paid_book.py
+            /topics/visible-flex-new-mechanism/scripts/r851_physical_ray_fillets.py
+            /topics/visible-flex-new-mechanism/scripts/r851_reference_arclength_material.py
+            /topics/visible-flex-new-mechanism/scripts/r851_true_outer_material_and_full_depth_basis.py
+            /topics/visible-flex-new-mechanism/scripts/r855_actual_balanced_deep_closed_shell.py
+            /topics/visible-flex-new-mechanism/scripts/r855_all_ring_intrinsic_distance_barrier.py
+            /topics/visible-flex-new-mechanism/scripts/r855_balanced_enneper_world_source.py
+            /topics/visible-flex-new-mechanism/scripts/r855_balanced_real_azimuthal_rays.py
+            /topics/visible-flex-new-mechanism/scripts/r855_complete_uniform_mark_and_raw_gram.py
+            /topics/visible-flex-new-mechanism/scripts/r855_deep_marked_closed_shell.py
+            /topics/visible-flex-new-mechanism/scripts/r855_deep_wall_physical_inequalities.py
+            /topics/visible-flex-new-mechanism/scripts/r855_intrinsic_length_design.py
+            /topics/visible-flex-new-mechanism/scripts/r855_outer_positive_meridian_material.py
+            /topics/visible-flex-new-mechanism/scripts/r855_true_material_lengths_and_all_six.py
+            /topics/visible-flex-new-mechanism/scripts/r855_true_opposite_triangle_witness.py
+            /topics/visible-flex-new-mechanism/scripts/r857_complete_finite_shoulder_position_bounds.py
+            /topics/visible-flex-new-mechanism/scripts/r857_literal_shoulder_axis_and_bottom_pairs.py
+            /topics/visible-flex-new-mechanism/scripts/r858_book_and_completed_donor.py
+            /topics/visible-flex-new-mechanism/scripts/r860_actual_cap_clocks_and_full_Cartesian_tensor.py
+            /topics/visible-flex-new-mechanism/scripts/r860_actual_full_spatial_meridian_closed_shell_solver.py
+            /topics/visible-flex-new-mechanism/scripts/r860_all_angle_plane_meridians.py
+            /topics/visible-flex-new-mechanism/scripts/r860_all_physical_gram_curvature_and_geometry_columns.py
+            /topics/visible-flex-new-mechanism/scripts/r860_complete_single_representative_and_observers.py
+            /topics/visible-flex-new-mechanism/scripts/r860_enclosed_material_metric_and_hard_traces.py
+            /topics/visible-flex-new-mechanism/scripts/r860_full_cartesian_trial_and_material_forms.py
+            /topics/visible-flex-new-mechanism/scripts/r860_full_circle_clock_widths.py
+            /topics/visible-flex-new-mechanism/scripts/r860_full_shape_QR_and_actual_world_trials.py
+            /topics/visible-flex-new-mechanism/scripts/r860_marked_shell_and_world_constraints.py
+            /topics/visible-flex-new-mechanism/scripts/r860_receive_complete_original_3904_and_meridian_donors.py
+            /topics/visible-flex-new-mechanism/scripts/r860_receive_original_33_meridian_cut.py
+            /topics/visible-flex-new-mechanism/scripts/r860_shared_exact_hard_seam.py
+            /topics/visible-flex-new-mechanism/scripts/r860_whole_infinite_end_gram_and_curvature.py
+            /topics/visible-flex-new-mechanism/scripts/r860_whole_positive_outer_collar.py
+            /topics/visible-flex-new-mechanism/scripts/r862_actual_completed_world_donor.py
+            /topics/visible-flex-new-mechanism/scripts/r862_actual_same_material_two_axis_and_full_world_solver.py
+            /topics/visible-flex-new-mechanism/scripts/r862_analytic_synchronized_field_differential.py
+            /topics/visible-flex-new-mechanism/scripts/r862_complete_original_and_current_object_names.py
+            /topics/visible-flex-new-mechanism/scripts/r862_complete_physical_observer_and_true_tail.py
+            /topics/visible-flex-new-mechanism/scripts/r862_finite_secant_of_every_physical_row.py
+            /topics/visible-flex-new-mechanism/scripts/r862_full_closed_shape_and_independent_jacobian.py
+            /topics/visible-flex-new-mechanism/scripts/r862_full_true_material_cartesian_and_synchronization.py
+            /topics/visible-flex-new-mechanism/scripts/r862_locate_original_signed_field_and_clock_discrepancies.py
+            /topics/visible-flex-new-mechanism/scripts/r862_raw_central_curvature_and_complete_gram_boxes.py
+            /topics/visible-flex-new-mechanism/scripts/r862_receive_all_3884_native_and_three_differentials.py
+            /topics/visible-flex-new-mechanism/scripts/r862_receive_original_compact_with_true_bootstrap.py
+            /topics/visible-flex-new-mechanism/scripts/r862_receive_the_completed_3904_original_native_compact.py
+            /topics/visible-flex-new-mechanism/scripts/r862_restore_complete_original100_and_native_runtime.py
+            /topics/visible-flex-new-mechanism/scripts/r862_restore_original_fields_for_directional_diagnostics.py
+            /topics/visible-flex-new-mechanism/scripts/r862_restore_the_completed_original_clock_attribution.py
+            /topics/visible-flex-new-mechanism/scripts/r862_restore_the_original94_failure_and_all_native_inputs.py
+            /topics/visible-flex-new-mechanism/scripts/r862_reuse_the_complete_models_with_real_finite_world_validation.py
+            /topics/visible-flex-new-mechanism/scripts/r862_run_complete_saved_direction_diagnostics.py
+            /topics/visible-flex-new-mechanism/scripts/r862_single_synchronized_world_tensor.py
+            /topics/visible-flex-new-mechanism/scripts/r862_true_frozen_length_chord_seed.py
+            /topics/visible-flex-new-mechanism/scripts/r862_true_weighted_material_moments.py
+            /topics/visible-flex-new-mechanism/scripts/r862_two_marked_axis_curvatures_and_same_physical_seed.py
+            /topics/visible-flex-new-mechanism/scripts/r862_two_real_signed_worlds_at_the_original_material_labels.py
+            /topics/visible-flex-new-mechanism/scripts/r862_verify_two_finite_world_secants_and_use_the_actual_spectrum.py
+            /topics/visible-flex-new-mechanism/scripts/r862_whole_positive_root_and_clock_finite_secant.py
+            /topics/visible-flex-new-mechanism/scripts/r876_actual_anchored_world_from_completed_finite_secants.py
+            /topics/visible-flex-new-mechanism/scripts/r876_actual_protected_r889_material_and_all_smooth_clock_trials.py
+            /topics/visible-flex-new-mechanism/scripts/r876_full_linear_corrections_and_both_physical_direction_tests.py
+            /topics/visible-flex-new-mechanism/scripts/r876_independent_smooth_clock_and_full_physical_secants.py
+            /topics/visible-flex-new-mechanism/scripts/r876_positive_C2_speed_and_C3_Cartesian_preparation.py
+            /topics/visible-flex-new-mechanism/scripts/r876_receive_complete_finite_secants_and_all_retained_world_models.py
+            /topics/visible-flex-new-mechanism/scripts/r876_receive_seventeen_with_both_original_stage_observations.py
+            /topics/visible-flex-new-mechanism/scripts/r876_restore_all_seventeen_paid_and_the_actual_failed_column.py
+            /topics/visible-flex-new-mechanism/scripts/r876_resume_the_unfinished_protected_material_column.py
+            /topics/visible-flex-new-mechanism/scripts/r876_retain_the_actual_finite_center_and_search_every_shape_stage.py
+            /topics/visible-flex-new-mechanism/scripts/r876_whole_anchored_material_world.py
+            /topics/visible-flex-new-mechanism/scripts/r880_actual_four_materials_and_all_signed_budget_witnesses.py
+            /topics/visible-flex-new-mechanism/scripts/r880_marked_positive_circle_and_actual_curvature_budget.py
+            /topics/visible-flex-new-mechanism/scripts/r880_receive_only_actual_material_centers_and_static_point_pairs.py
+            /topics/visible-flex-new-mechanism/scripts/r889_actual_two_arc_and_conformal_variation_gate.py
+            /topics/visible-flex-new-mechanism/scripts/r889_full_material_smooth_clock_and_original_complete_physical_trials.py
+            /topics/visible-flex-new-mechanism/scripts/r889_protected_material_and_full_closed_physical_reads.py
+            /topics/visible-flex-new-mechanism/scripts/r889_protected_radius_and_full_material_design.py
+            /topics/visible-flex-new-mechanism/scripts/r889_receive_all_actual_rejected_material_expenses.py
+            /topics/visible-flex-new-mechanism/scripts/r898_complete_transferred_columns_and_real_shell_trials.py
+            /topics/visible-flex-new-mechanism/scripts/r898_gram_and_curvature_rows_in_the_observed_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r898_receive_the_whole_completed_protected_shell.py
+            /topics/visible-flex-new-mechanism/scripts/r901_complete_protected_material_and_stationary_observer.py
+            /topics/visible-flex-new-mechanism/scripts/r901_deeper_stationary_closure_and_actual_world_mesh.py
+            /topics/visible-flex-new-mechanism/scripts/r901_exact_stationary_and_protected_collar_budgets.py
+            /topics/visible-flex-new-mechanism/scripts/r901_full_deep_world_columns_and_physical_trials.py
+            /topics/visible-flex-new-mechanism/scripts/r901_full_shape_levels_on_the_changed_static_world.py
+            /topics/visible-flex-new-mechanism/scripts/r901_real_deep_world_features_and_both_finite_secants.py
+            /topics/visible-flex-new-mechanism/scripts/r901_solve_the_complete_deep_stationary_and_active_shell.py
+            /topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+            /topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py
+      - name: Retain the authoritative parent and the actual original request
+        run: |
+          mkdir -p r901-output/administration
+          cp topics/visible-flex-new-mechanism/computations/r876-actual148-entire-protected-material-return-20261129.json topics/visible-flex-new-mechanism/computations/request-r876-both-original-stage-observations-and-the-unfinished-column-20261129.json r901-output/administration/
+          git rev-parse HEAD >r901-output/administration/checkout-head.txt
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Validate all scientific and original-source bindings
+        run: |
+          python -m pip install --disable-pip-version-check --no-cache-dir numpy==2.3.5 scipy==1.17.0
+          python - <<'PY'
+          import ast,hashlib,importlib,json,re,sys
+          from pathlib import Path
+          req=json.loads(Path('topics/visible-flex-new-mechanism/computations/request-r901-complete-deeper-stationary-and-active-material-world-20261129.json').read_bytes());pins=req['source_sha256']
+          raw=Path('topics/visible-flex-new-mechanism/computations/request-r876-both-original-stage-observations-and-the-unfinished-column-20261129.json').read_bytes();orig=json.loads(raw);assert hashlib.sha256(raw).hexdigest()=='0f8355d2196f2c587aa0d49e927ad15a3e29cca082df26bf60384067ce5b4f77'
+          assert len(orig['source_sha256'])==148 and all(pins[k]==v for k,v in orig['source_sha256'].items()) and len(pins)==165
+          for path,digest in pins.items():
+              raw=Path(path).read_bytes();assert hashlib.sha256(raw).hexdigest()==digest,path
+              if not path.endswith('.py'):continue
+              for node in ast.walk(ast.parse(raw,filename=path)):
+                  mods=[i.name for i in node.names] if isinstance(node,ast.Import) else [node.module] if isinstance(node,ast.ImportFrom) else []
+                  for m in mods:
+                      if m and re.match(r'^(?:r[0-9]+_|visible_|completed_artifact_)',m):
+                          assert 'topics/visible-flex-new-mechanism/scripts/'+m.split('.')[0]+'.py' in pins,(path,m)
+          sys.path.insert(0,'topics/visible-flex-new-mechanism/scripts')
+          for path in req['scope']['r901_scientific_bindings']:importlib.import_module(Path(path).stem)
+          PY
+      - name: Bootstrap the original immutable uploader
+        run: python topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py bootstrap --receipt r901-output/administration/upload-bootstrap.json
+      - name: Receive all original models, exact material centers and both signed worlds
+        id: restore
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -o pipefail
+          python -u topics/visible-flex-new-mechanism/scripts/r898_receive_the_whole_completed_protected_shell.py --out r901-original 2>&1 | tee r901-output/administration/receive.log
+          mkdir -p r901-output/original-148
+          for name in receipt.json all-original-member-hashes.json complete-model-addresses.json whole-receipt.json entire-original148.zip; do
+            ln "r901-original/$name" "r901-output/original-148/$name"
+          done
+      - name: Run complete retained centers, new spectra and independently checked physical trials
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+          --request topics/visible-flex-new-mechanism/computations/request-r901-complete-deeper-stationary-and-active-material-world-20261129.json --lane R901-complete-deep-marked-shell-and-actual-material
+      - name: Archive all original and newly evaluated scientific state
+        id: archive
+        if: always() && steps.restore.outcome == 'success'
+        uses: ./.github/actions/visible-original-upload
+        with:
+          name: r901-deeper-marked-shell-and-complete-physical-state-${{ github.run_id }}-${{ github.run_attempt }}
+          path: r901-output/
+          include-hidden-files: true
+          compression-level: 0
+          retention-days: 30
+          if-no-files-found: error
+      - name: Retain any incomplete administrative receipt and current native expenses
+        if: always() && (steps.restore.outcome != 'success' || steps.archive.outcome != 'success')
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: r901-incomplete-original-transport-and-current-state-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            r901-original.receiving/
+            r901-original/
+            r901-output/
+          include-hidden-files: true
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: warn
