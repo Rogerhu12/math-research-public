@@ -317,3 +317,27 @@ $
 
 原文为 W. Zhang, *Selmer groups and the indivisibility of Heegner points*, §4.2 (4.8)–(4.10), §5.1 Lemma 5.1 与 Theorem 5.2，https://math.mit.edu/~wz2113/math/online/Kconj.pdf 。
 
+
+## 11. 增长的极大判别式上的三个真实本原符号
+
+固定负 admissible 的 $r$，其余设定见两次升层的属周期稿。取好 Hecke 算子 $Q=\sum_{k\le k_*}a_kT_k$，在 $389r$ 及 $p,2,3,5$ 处均无支撑，各 $q_i$ 避开该有限支撑。固定 $q_i$ 与原角后，按双范数一扭集及主射线素理想定理选 $r_0=N\beta\equiv-389\bmod 15Mk_*$，$\beta\equiv1\bmod\delta$，$\lambda_i(\beta)$ 均为单位，且 $r_0$ 避开各固定素。最后选负 admissible 的大素 $\ell\equiv r^{-1}\bmod15Mk_*$，并满足下列额外有限条件。置 $D=389r\ell$。
+
+三素 $389,r,\ell$ 在 $K$ 中均惰，$-D$ 在各处的赋值为一，故不是未分歧二次扩张的范数；$3,5$ 处 $-D\equiv1\bmod15$ 是当地平方，$2$ 处分裂。因此 $B_D=K+jK,j^2=-D$ 恰在三素与无穷处分歧。保持相同 $\delta$ 胶合的 $R_D=\{(Z+jW)/\delta:Z\equiv W\bmod\delta\}$ 为极大环，前稿的闭乘只将 $390$ 换为 $D+1$，仍是 $15$ 的倍数。源、带属号靶及两原 $q$ 的秩一公式、质量均照前稿。令 $\mathcal S_D$ 为两个父对属靶的完整双零锥 theta。可按原格直接定义其每个 $U$ 已施加的系数。
+
+定义 $W_m$ 为目标在各 $v\mid m,\ m\mid D$ 的真实除法四元数均匀元所给的无权局部 Atkin–Lehner（惟一双边极大素理想），其余素取恒等；这在 Brandt 目标类是置换。$W_D$ 可用全局 $j$ 实现，且 $j$ 正规化 $R_D$（共轭对坐标同时取域共轭，对胶合只变共同符号）。将 $j$ 由左侧移走后，两个 CM 靶变为其共轭理想，均在原类，因为类数二。因此 $W_D S_\psi=S_\psi$ 精确成立，$W_{D/m}S_\psi=W_mS_\psi$。真实 $f^{(r\ell)}$ 的局部均匀元本征值为 $(+1,-1,-1)$：$389$ 为原符号，两负 admissible 的 $U$ 值为 $-1$。投该三符号的真算子对靶成为
+$
+ {1\over4}(S_\psi+W_{389}S_\psi-W_rS_\psi-W_{389r}S_\psi).
+$
+
+写 $t=(D+r_0)/(15Mk_*)$。$Q$ 在 $t$ 格所用的各索引 $kt/d^2,\ d\mid(k,t)$，引入固定的 $s=k/(k_*d^2)\le1$。为预选 $\ell$，可对每一 $d\mid k$ 先预留，实际需要的只是其子集。$m=1$ 时所有 $s<1$ 的项在 $D$ 充分大时都低于最小 $W$ 成本；$s=1$ 且仅该格，恰有 $I=\mathcal O,W=\pm1,Z=\pm\beta,\pm\bar\beta$，正胶合，给 $\lambda_1(\beta)\lambda_2(\beta)$。$I=\mathfrak a$ 最小归一 $W$ 范数为二。
+
+对另三个 $m=389,r,389r$，在每个 $v\mid m$ 处极大素理想迫第一坐标被 $v$ 整除，第二坐标任意；原 $I_{ij}$ 态射格相应写 $Z_{\rm old}=m Z$，并在归一范数中除以 $m$。完成两理想类的原变量变换后，各实际项必须满足
+$
+              mNZ+(D/m)NW=N(I)s(D+r_0),\qquad I=\mathcal O,\mathfrak a .
+$
+新胶合有 $mZ$ 而非 $Z$；以下在满足范数等式的必要条件处已全部排除，所以无需忽略这项胶合。因 $I,s,m,r_0$ 均已定，取 $\ell$ 充分大便只需 $NW\le N(I)ms$：最小严格大于该有理数的整数距离为固定正数。若等号成立，则 $mNZ=N(I)s r_0$ 不可能，因 $m$ 同 $2r_0k_*k$ 互素。若严格小，则
+$
+ NZ=A\ell+B,\qquad A={389r\over m^2}(N(I)ms-NW)>0,\quad B={N(I)s r_0\over m}\ne0 .
+$
+这是一组固定有限有理直线，仅依 $NW$ 而不依 $\ell$。对每条择一个不同的 $K$-惰性素 $h$ 同所有分子分母及旧支撑互素，在 $h^2$ 指定 $\ell$ 的单位剩余类使 $v_h(A\ell+B)=1$。未分歧二次域的整范数不可能有该奇阶。故三个非平凡 $m$ 的所有原候选逐项为空。这些合同只扩张前稿 Chebotarev 的阿贝尔圆分因子并不含 $p$ 的导子，依然可同时强迫 $\operatorname{loc}_\ell z\ne0$ 以及上述原同余。因此在实际 $(+,-,-)$ 本原符号块、真正双 $U$ 和给定 $Q$ 全施加后，指定系数为 $a_{k_*}\lambda_1(\beta)\lambda_2(\beta)/4$，在排除 $a_{k_*}$ 分母分子的充分大 $p$ 为单位。同一个提升本征向量的完整属靶周期亦为单位。此处按本原符号对所有同符号的全局剩余本征系取和；其中原 $V$ 的单一本征行上的无权双角读数仍须支付。
+

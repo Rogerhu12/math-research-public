@@ -755,3 +755,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1079 §10：两负admissible升层的真属周期单位
 
 **已证明。** 先从固定属周期经逐点分量图得到真实389r Heegner差；Sah与反射平方Kummer选择在全部CRT条件下检出同一类，再由逐点有限图给原剩余本征行在389rℓ的属周期单位。新增两处有理H¹均零，保原通常正Selmer；不搬用消失Euler因子。 [完整证明](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。
+
+### R1079 §11：全部真实Atkin符号下双零锥首格
+
+**已证明。** 在实际极大判别389rℓ、全部(+,-,-)本原符号中，三个非恒等Atkin壳的范数方程由有限惯性h²合同逐项排空；同一Chebot仍保属周期单位。给任意事先固定好Hecke算子，真双U首格是原单位的1/4；其它同符号本征系仍须分离。 [完整证明](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。

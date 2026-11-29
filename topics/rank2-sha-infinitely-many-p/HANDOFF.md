@@ -12,7 +12,7 @@
 - 最新实际pull --rebase：公开10:50:32 UTC/main 72f26fb1f34a4eacf4ac7343b299cad6ae9a6b4a（2026-11-29），私库10:49:59 UTC/main 5b3971e6ada92c79b93ac6153ab834f550081530（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 **10:55 UTC起执行环境不可用**，所有exec均直接失败，未进行本地Git/数学执行。11:49:59起每小时实际pull要求存在客观缺口；API检查绝不计作pull。根README第8条允许仅GitHub集成可用时提交<100KB小文本，故依该备用通道逐条保存证明和H；更新main只用新父提交和expected SHA、force=false。环境恢复立即两库实际pull、只读README差异、核QUEUE并修复tmpfs工作树。
-2026-11-29 14:06:16 UTC备用通道已读公开 843c9b83de8cc1154eafe69a592b1587964c69c1、私库 d790b79af06ebed5b607a9d83975ac002ede46fc；四README同blob、QUEUE保持。这是API快照，不是实际pull。
+2026-11-29 14:08:29 UTC备用通道已读公开 6c857b1c6b4a023f82d99dc20e9de2cc3f370595、私库 6cba386798d0ca980d6642673d911891297955ad；四README同blob、QUEUE保持。这是API快照，不是实际pull。
 API曾于12:23–12:39限流；全记录及原草稿位置在此前完整H。
 两库blob:none/sparse-index，不加depth1；refs持久存于rank2-git-persistent-20261129-0827，公开工作树与objects在/dev/shm。恢复时先重建丢失临时对象/工作树、实际两库pull并核README；全部磁盘/断连事故和原草稿位置保于前H及恢复记录。
 已推R295至§56及§§58–68（§57待原稿）、R1077至§47、R1078至§37及§§41–45（§§38–40待原稿）。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
@@ -40,7 +40,7 @@ R1078已推§§1–37及§§41–45；§§38–40冻结原稿仍待执行器恢�
 
 ## 固定 389a 的原双导数
 
-[R1079](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)已推§§1–10。原两CM父、两log、完整单位质量、原Hecke树与负admissible升层全保；BD逐点分量图及Zhang给原双导数modp非零⇒通常全Sha[p∞]=0。§§2–3真实秩一源核Fourier=q²、Hom格Shimizu下降至固定层389。§4 K=−15两父无权迹配属对偶，固定二次扭L/Ω=4、2给非零原f测试系数。§5实际极大环/Hom胶合严格成为四项CM乘积，U_M恰回同一双零锥。§§6–7完整母第28格非零及任意固定好Hecke多项式的首格单位均已付，但都在最终U_M前；无穷p的原e_fU_M非零尚未付。新两锥续证：§8已穿过真正第一U并给精确单位首格；仍需第二U。§9真R_k深标已保两U首格，旧平均/2k降层的所有补项仍须付。新本征续证：§10两负升层经真Heegner差/Sah/Chebot及逐点图给同一本征行属周期单位，原usual正槽保留；
+[R1079](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)已推§§1–11。原两CM父、两log、完整单位质量、原Hecke树与负admissible升层全保；BD逐点分量图及Zhang给原双导数modp非零⇒通常全Sha[p∞]=0。§§2–3真实秩一源核Fourier=q²、Hom格Shimizu下降至固定层389。§4 K=−15两父无权迹配属对偶，固定二次扭L/Ω=4、2给非零原f测试系数。§5实际极大环/Hom胶合严格成为四项CM乘积，U_M恰回同一双零锥。§§6–7完整母第28格非零及任意固定好Hecke多项式的首格单位均已付，但都在最终U_M前；无穷p的原e_fU_M非零尚未付。新两锥续证：§8已穿过真正第一U并给精确单位首格；仍需第二U。§9真R_k深标已保两U首格，旧平均/2k降层的所有补项仍须付。新本征续证：§10两负升层经真Heegner差/Sah/Chebot及逐点图给同一本征行属周期单位，原usual正槽保留；§11真(+,-,-)全符号及双U的首格单位已付，原单一本征槽不可由全符号替代；
 
 ## 其他未闭原路线和禁重开边界
 
