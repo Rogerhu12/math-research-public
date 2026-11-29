@@ -1,15 +1,14 @@
 {
-  "message": "ISP: register first whole hatBN-zero seven-weight nine-original input (AI-assisted)",
-  "parentCommit": "133797345b9c83f762cc30fb81c71702618a36bd",
+  "message": "ISP: construct an explicit bounded exterior commutant source and its actual graph core (AI-assisted)",
+  "parentCommit": "86cec96444c3115d989e2f102893aa23c0d7b8a1",
   "rulesGitBlobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
   },
   "allowedPaths": [
-    "topics/invariant-subspace-problem/notes/2026-11-29-unit211-W-b0-f-zero-fixed-T-N1-slope-zero-seven-weight-nine-original-fields-8542.py",
-    "topics/invariant-subspace-problem/notes/2026-11-29-unit211-W-b0-f-zero-fixed-T-N1-slope-zero-seven-weight-nine-original-fields-8542-input.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-hatBN-first-input-3050-8542.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-hatBN-first-input-3050-8542.md",
+    "topics/invariant-subspace-problem/results/R12-appendix-canonical-half-range-explicit-exterior-commutant-source-and-graph-core.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-explicit-exterior-source-3055-8542.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-explicit-exterior-source-3055-8542.md",
     "topics/invariant-subspace-problem/HANDOFF.md",
     "topics/invariant-subspace-problem/open.md",
     "topics/invariant-subspace-problem/results.md",

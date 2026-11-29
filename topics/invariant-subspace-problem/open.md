@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-hatBN-first-input-3050-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-explicit-exterior-source-3055-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -129,7 +129,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 [同W首位域与正定来源能量](results/R271-appendix-same-w-first-block-domain-and-positive-schur-source-energy.md)已给Sh∈H iff整个偶块在H，准确费用Γ(u)=sup|〈Ju,JHz〉|²/||Kz||²；原N/Y正则化列的全物理范数不能隐藏该费。W仅付g0∈closure RanK*，续同u的Γ有限性及原1/16输出逆权，不换任意闭包来源。
 
 
-原Haar旧逆/平滑/强图、临界窗/幂尺度/全相似射线障碍与全部列预解power1保；实际P/X/ρ/TP、完整TP′交换、Ξ双形式费和强单位运输均付。偶×unit无根及任意有界unit乘Q的真实A相似、同YQ运输/√condQ界保。新[原dyadic交换代数的费用尖锐例](results/R12-appendix-actual-dyadic-unit-denominator-half-range-cost-sharpness.md)：N²=ηNnext、δ=η^(1/16)，P=δI+N、Q=δI−N、Y=PN/δ均有界≤2；准确有限块仅作比较，两次正sqrt扰动保全carry，原费≤3；PQ=δ²(I−δ¹⁴Nnext)使乘后同YQ费≥1/(2δ)，比例≥√condQ/12。Cj=δ¹⁴Nnext是真准亲和qnil平方目标但随j变/范数趋零，并非固定C；这不给一般quasi乘数逆界或非可逆极限费用。继续非偶共同flat分母与固定C同P来源，普通ISP开。
+原Haar旧逆/平滑/强图、临界窗/幂尺度/全射线/power1保；偶×unit无根、Qunit同分子相似及√condQ实际费用尖锐保。新[P=C的真实外部来源和图核心](results/R12-appendix-canonical-half-range-explicit-exterior-commutant-source-and-graph-core.md)：T=M√(w(y)w(y−1))U，||T^(2^j−1)||=βtop√(aj/c)。旧同bj给R=ΣbjT^(2^j−1)绝对norm收敛、ΞC(R)=旧W、R²=ρC(Z)；W非C整除使R在ρC像外/范数闭包内，故表示像真不闭。λC+W=X(λI+R)Xᵗ为实际非整除准亲和，RanX⊂Dom(C⁻¹W)、LX=XR且RanX是图核心；图Hilbert运输也实际准亲和。平方目标仍旧Z非原C，含RanC旧域仍被原根兼容论证排；继续共同flat原C来源与普通格。
 
 
 [闭平方根的实际gauge分母](results/R12-appendix-regularized-gauge-square-root-actual-flat-denominator.md)已给明确P=RQ与Y，完整C自伴性把PT有界返回PH入原域；奇幂根的R/Q本身也须平坦。继续支付同一未知根的实际GR=RT+Q接口及全C自伴域。R143只有原二阶乘子的该接口，不能把头像反根直接识别为它，也不能把一般平坦源变成分母。
