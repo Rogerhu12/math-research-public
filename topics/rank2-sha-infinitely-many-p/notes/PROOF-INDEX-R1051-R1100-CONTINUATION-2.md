@@ -233,3 +233,5 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 - **R1078 §57**：原固定b⁰=w∪x的系数为d。全部旧位H²及未分歧位杯均零，故泛纤维杯零；其整限制仍落在Pic(O_M₁,Σ)/p⊗μp。真实N=M₁(√[p]W)、Norm γ=X及div γ=(1−σ)C给b⁰=[Norm C]⊗ζp，精确保留整Picard部分，局部范数不代整单位范数。 [全文](../results/R1078-original-picard-cup-and-tate-shifted-return.md)。
 
 - **R1079 §21**：在同一Y上建立判别群Z/(2·389·q²)的真实三元格，完整保q-Cartan及389两标。原无向CM除子为有理p整点，基本判别式系数恰为2P_q^Q。Borcherds模性先进入自由整MW格及Fourier整形式格，再经实际δλ_b映有限商；两负标在整格成立，无q+1或合同分母。 [全文](../results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)。
+
+- **R1079 §22**：真CM导子全迹先把原坏零扩到p∤D且q标本原的全部系数。用同型Rankin–Cohen实现∂^(p−1)，q部支撑I及其Fourier支撑I迫常值，原负号杀之；Katz权3单射再给整形式可除p。逐层饱和并用自由MW格提升有限λ商角色，原usual坏遂杀所有D、所有标、所有pᵇ层系数，特别包括p分歧CM父。指定系数非零仍待证明。 [全文](../results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)。

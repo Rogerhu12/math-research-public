@@ -424,3 +424,7 @@ Weston对固定CM伴随的真正H²消失及Euler公式给旧H¹(K,L)=Fp·w；w�
 ### 2026-11-29 16:58:04 UTC — R1079 §21
 
 在同一Y上建立判别群Z/(2·389·q²)的真实三元格，完整保q-Cartan及389两标。原无向CM除子为有理p整点，基本判别式系数恰为2P_q^Q。Borcherds模性先进入自由整MW格及Fourier整形式格，再经实际δλ_b映有限商；两负标在整格成立，无q+1或合同分母。 [全文](results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)。根已逐格核对偶/判别形式及正负CM父，亲读Borcherds Th4.5、Kohen–Sirolli Prop9.2/10.1/10.2和McGraw原作者整基陈述。单结论即推；备用API公开34e764228f647aea912a9ae7edd97e655753a61a、私库d8f45df42f790834c399c58dde0b34f339ac9775，四README/QUEUE保持。16:54:24执行器仍无环境，实际pull仍14:53:03/14:53:10、已跨第二小时，未冒称完成；v22同刻实际仍in_progress。
+
+### 2026-11-29 17:01:58 UTC — R1079 §22
+
+真CM导子全迹先把原坏零扩到p∤D且q标本原的全部系数。用同型Rankin–Cohen实现∂^(p−1)，q部支撑I及其Fourier支撑I迫常值，原负号杀之；Katz权3单射再给整形式可除p。逐层饱和并用自由MW格提升有限λ商角色，原usual坏遂杀所有D、所有标、所有pᵇ层系数，特别包括p分歧CM父。指定系数非零仍待证明。 [全文](results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)。根已核真导子递推、全cusp整性、同型微分、有限Fourier及Katz原文§II Cor3；模p平方只在域用，模pᵇ由真实除p迭代。单结论即推；备用API公开1e0d86a17ad843dacfd8bfa90fecb22102aca7bb、私库3a9abc4b55389a55cb2cc1104649afa612a5f0c8，四README/QUEUE保持。实际pull仍14:53:03/14:53:10，16:54:24调用执行器仍不可用；v22未读到终态，不称数学PASS。

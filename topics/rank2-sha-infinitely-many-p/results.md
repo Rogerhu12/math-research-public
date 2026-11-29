@@ -879,3 +879,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1079 §21：原双局部标的整 Heegner 除子级数
 
 **已证明。** 在同一Y上建立判别群Z/(2·389·q²)的真实三元格，完整保q-Cartan及389两标。原无向CM除子为有理p整点，基本判别式系数恰为2P_q^Q。Borcherds模性先进入自由整MW格及Fourier整形式格，再经实际δλ_b映有限商；两负标在整格成立，无q+1或合同分母。 [完整证明](results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)。
+
+### R1079 §22：原通常坏到全部整 Heegner 系数的饱和推广
+
+**已证明。** 真CM导子全迹先把原坏零扩到p∤D且q标本原的全部系数。用同型Rankin–Cohen实现∂^(p−1)，q部支撑I及其Fourier支撑I迫常值，原负号杀之；Katz权3单射再给整形式可除p。逐层饱和并用自由MW格提升有限λ商角色，原usual坏遂杀所有D、所有标、所有pᵇ层系数，特别包括p分歧CM父。指定系数非零仍待证明。 [完整证明](results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)。

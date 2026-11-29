@@ -453,3 +453,98 @@ $\delta_{\lambda_b}eZ^\circ(D,s)$。这是先在自由整格中构造再映有�
 没有将 $\operatorname{Pic}\otimes\mathbf Q$ 直接张量到 $p$ 挠群。
 原母在这个有限商中是否非零，仍须独立证明。
 
+## 22. 原通常坏迫整个整 Heegner 级数消失
+
+继续 §21。假定原通常 $\Sha(E/\mathbf Q)[p^\infty]$ 无限。证明对每个原允许的 $q\equiv1\pmod4$、每层 $M=p^b$ 及全部 $D<0,s$，
+$$
+               \delta_{\lambda_b}eZ^\circ(D,s)=0.
+\tag{CT30}
+$$
+这里包括 $p\mid D$ 和 $q$ 非本原标签。对这些新父点没有套用要求 $p\nmid D$ 的 Zhang 定理；它们由同一个整级数的饱和检测取得。
+
+### 22.1. 先付所有 $p$ 不分歧、$q$ 本原系数
+
+若 $D$ 为与 $pNq$ 互素的基本判别式，$s_N,s_q$ 均为单位，(CT7)、(CT12)、(CT27) 已给该系数为零。推广到所有
+$$
+                         p\nmid D,\qquad q\nmid s_q
+\tag{CT31}
+$$
+无需任何类数除法。
+
+先把 $(A,B,C)$ 按真实公因子分层。因两个标签本原，公因子与 $Nq$ 互素；(CT31) 又使其素于 $p$。每层 primitive 二次型对应某个真阶
+$\mathcal O_c\subset K_D$，$(c,pNq)=1$。以 $\sqrt{D_K}$ 归一两处方向，令 $P_c$ 为该方向的完整父类群和，导子增大时同步乘两标签。对 $\ell\nmid Nq$ 的全部真实 $\ell$ 同源，
+$$
+ \begin{aligned}
+ P_{\ell c}
+   &=(T_\ell-1-\chi_{K_D}(\ell))P_c
+                      &&(\ell\nmid c),\\
+ P_{\ell c}
+   &=T_\ell P_c-[H_c:H_{c/\ell}]P_{c/\ell}
+                      &&(\ell\mid c).
+ \end{aligned}
+\tag{CT32}
+$$
+第一式的 $1+\chi(\ell)$ 条水平支只置换完整父类群，其余每个下降父出现一次；第二式的唯一向上支对每个旧父出现真实域次数次，其余仍为全部下降父。故式中只有整乘子。此计数也包括 $\ell=2$ 和 $\ell\mid D_K$；两个额外单位域已在 §21 排除。degree 及尖点项施 $e$ 后为零。由
+$\theta_bT_\ell=a_\ell(E)\theta_b$，(CT32) 逐导子保持同源 Kummer 像为零。再对所有公因子相加即得 (CT31) 的零。
+
+若 $s_N=0\bmod N$，翻 $N$ 标签不变，而 (CT28) 为负；因 $p$ 奇，原整格系数本身为零。所以此例也已纳入 (CT31)。
+
+### 22.2. 保同一 Weil 型的模 $p$ 检测
+
+先证明一个独立的整形式引理。令
+$g\in S_{\rm int}$ 为权 $3/2$、型 $\rho_L^\vee$ 的形式，且在 $q$ 标签上为奇。若满足 (CT31) 的每个系数均在 $p\mathbf Z_p$，则
+$$
+                              g\in pS_{\rm int}.
+\tag{CT33}
+$$
+
+令 $\partial=Q\,d/dQ$。不能直接把特征零导数称为同型模形式。这里用全 level 的 normalized $E_{p-1}\equiv1\pmod p$：对权 $k$ 的同型形式，以
+$$
+       \mathcal D_k(g)
+         =-\frac{[g,E_{p-1}]_1}{p-1},\qquad
+       [g,E_{p-1}]_1
+         =k g\,\partial E_{p-1}-(p-1)E_{p-1}\partial g.
+$$
+这是同一 Weil 型、权 $k+p+1$ 的真正整形式，模 $p$ 恰为 $\partial g$。
+分母只有 $2$ 及 $p-1$。迭代 $p-1$ 次后，取得真实同型形式的归约
+$$
+                           G=\partial^{p-1}g\bmod p.
+$$
+Fourier 指数的分母为 $4Nq^2$，素于 $p$；因此 $G$ 杀掉 $p\mid D$ 的项，保留其余项。假设遂使 $G$ 在 $q$ 标签上仅支撑
+$$
+                     I=q\mathbf Z/q^2\mathbf Z.
+\tag{CT34}
+$$
+
+须把这项系数消失合法传到另一个 cusp。根据
+[Bruinier–Stein, §2, (2.3)–(2.8)](https://www.mathematik.tu-darmstadt.de/media/algebra/homepages/bruinier/publikationen/weil5.pdf)，
+各坐标的平方是 tame principal level $4Nq^2$ 的整数权标量形式；Weil 矩阵的根单位及所有分母在 $p$ 处都是单位，所以全部 cusp 展开均整。固定一个几何连通的 full-level 特纤维，q 展开原理使在一个 cusp 为零的坐标平方全局为零。在剩余系数域中平方零即自身零，因此
+$\rho_L^\vee(S)G$ 同样只支撑 $I$。
+
+$q$ 部分的 $S$ 矩阵是非退化加法 Fourier 变换，且
+$I=I^\perp$。对一个向量，若它与其 Fourier 变换都支撑 $I$，Fourier 反演即使它在 $I$ 的平移下不变，故在 $I$ 上常值。$2N$ 部分的独立 Fourier 矩阵可逆，可逐该部分解开后应用同一结论。另一方面 $q$ 标签的反号作用仍使 $G$ 为奇，$p\ne2$，所以这个常值只能为零。得到 $G=0$。
+
+于是 $g$ 每个坐标模 $p$ 只含 $p$ 倍指数。其平方为权 $3$ 的 tame scalar 形式，Katz 算子 $\Theta$ 杀它。
+[Katz, A result on modular forms in characteristic p, §II, Corollary (3)](https://web.math.princeton.edu/~nmk/old/modformcharp.pdf)
+在任意素于 $p$ 的 full level 上说明：权 $1\le k\le p-2$ 的 holomorphic 形式中 $\Theta$ 单射。此处 $k=3$、$p>389$，故各坐标平方为零，各坐标也为零。按 $S_{\rm int}$ 的定义，$g/p$ 仍在同一整格，证明 (CT33)。
+
+此处只在一个剩余域上用“平方零推出零”，没有对非约化的 $\mathbf Z/p^b$ 环使用这一断言。
+
+### 22.3. 饱和到全部 $p^b$，并回到真实有限同源商
+
+由 (CT33) 对 $g/p$ 反复应用，若 (CT31) 的全部系数在 $p^a\mathbf Z_p$，则
+$$
+                              g\in p^aS_{\rm int}.
+\tag{CT35}
+$$
+每次仍是同一特征零形式空间、同一 Weil 型及同一整奇性，不调用模 $p^a$ 的 Katz 定理。
+
+现在取任意加性角色
+$\chi:C_b=\delta_{\lambda_b}A\to\mathbf Z/p^a$。因为 $A$ 自由，复合
+$A\to C_b\to\mathbf Z/p^a$ 可按一组整基提升为 $\widetilde\chi:A\to\mathbf Z_p$。
+施于 (CT29) 得真正的整形式
+$g=\widetilde\chi(\mathcal H)$。在 $A$ 中已成立的 (CT28) 保其 $q$ 奇性；
+§22.1 的原坏零使其 (CT31) 系数全部在 $p^a$ 中。(CT35) 因而使全部系数都在 $p^a$ 中。所有有限角色分离 $C_b$ 的点，所以得到 (CT30)。
+
+这一结论提供了原通常坏对真实 $p$ 分歧 CM 父的额外必要零。它没有证明 (CT29) 在有限同源商中非零。下一步仍须在同一原曲线、同一标记、同一 $\lambda_b$ 上找到实际非零系数；这些新父不能仅由形式的非零微分或另一空间的非零形式代替。
+
