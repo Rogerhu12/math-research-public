@@ -548,3 +548,12 @@
 - R351–R354逐条推送：准确材料入口/全刚肩、完整Smyth准确自由口、实际eb08全部384片连续Gram<2.818767e−7及严格下降、原R21所有早口和连续放置盒；完整强闭度量尚待。
 - 消费46280491686/46281592345/46281813367：两参真设计.01380、冻结后48可行.007873，96末.006585仅失内部W=.14；原Smyth联合因处理器字节不同停，改每当场输入自付证明。新三参和非线性自由帽实际求解继续，H/QUEUE/两库规则状态均已核。
 - 共享.github/workflows新增3f95-visible-flex-{arc-projected,smyth-joint,smyth-current,arc-complete,arc-placed,arc-moving}.yml，用于真实闭BVP、连续全域和原R262有界内存小夹具；只脚本/参数/run/hash，无二进artifact。16:22执行器仍不可创建进程，按根§8继续小文本与公开CI。
+
+
+2026-11-29 16:55 UTC｜Astra-visible-flex-3f95e8ce-20261129
+
+- R355逐条推送4adc17ba：两完整有限C² Smyth帽（含极点/边缘）同g全域误差<6.067e−9/<5.868e−12，真实sup严格下降>948，孤立reach≥.59/.63；根和short独立审核源/证，未借尚未执行的CI。闭桥继续。
+- 已读真实run46281590542的本机双袖全域证、同g四层joint cap+bridge峰.0034637→.00252835及logger失败；修正后run46285154188继续。三参run46283533749新g两层.0448235→.0329866，R262低RAM线性核完全一致已实过；独立early-seeds的重名异常未被continue-on-error成功外观掩盖。
+- 新完整gentle07 run46285319298采用实际C²完整端度量germ，冻结fa53fad3…后48/96同g峰.00436430→.00415218、几何五门通过；继续扩有证接收盒、同g谱峰与精确嵌套细化。原target的极小K跳是精确C²极限问题，未当有限精度排除理由，未改原固定g。
+- 共享.github/workflows新增3f95-visible-flex-arc-gentle.yml与3f95-visible-flex-arc-resume.yml，前者完整新输入闭求解，后者实际同g96谱峰/192嵌套和原eb08曲率缝核。resume首轮因只归档旧scripts缺notes停在设计前；补整个旧topic后run46286186875正执行。仅源码/参数/run/身份，不保存可重算artifact。
+- 根直接核最新literal pull 16:43:50公开924a7c0ad1686a2aa7f76ba1c82fa7fd5efc3260、16:44:35私22d2388721d4d72940d529bc061f79f8cb2b7a9f；三README blob无变，16:47 API再次同。H压缩至8502B，旧全文归档。16:36主执行器仍不可用，按根§8继续小文本和真实公开CI。
