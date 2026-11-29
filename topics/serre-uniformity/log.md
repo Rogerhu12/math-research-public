@@ -349,3 +349,9 @@
 - o1原证/root全文核二阶j变换、R根分歧、原Gram的Frob重标、残数端点抵消及反射块行列式。x在Fp且1−x非平方才可认Frob为反射，原B1不是额外SS节点。纯纸面，无窗口扩扫。
 - R1258真推0009fbcdf5977099829661e32a609eee24bfa0c7；非快进/remote ref竞态均立即rebase重试，共4次真实pull/readme空diff：a9d68d564c8bddb6c0c0f7cff93b057ddca8e029/00:11:44、6df3a73ea6e29e09ecef574017620a6667792579/00:11:55、dde13315ab83345460e99542654ee59ae9bb9eea/00:12:06、f40219b422ff0c12f8e446e4a257686ce0ddf261/00:12:16UTC。主目标OPEN。
 - 本push规则：本地真实pull至 269d48c21fd4387c63567c2d47aaf59fa91bf1c7（2026-11-29T00:13:36Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1260 原有向仿射坐标与负一分母的标准系数筛
+
+- o2原证/root全文核权次数、Lucas/Cartier最高项、整数Hurwitz导数与(5n)!分母/正值界、坏点次数及Galois直和。Frob在dual为−g，实际局部归零给提升平方1，全部p′扩张和非纠缠范围保留。R1252来源链接修正；H前态原样归档。纯纸面。
+- R1259真推2c9eca2130ab5438471190f41fa23bf7af5ede24；实际pull 269d48c21fd4387c63567c2d47aaf59fa91bf1c7/2026-11-29 00:13:36UTC，两README空diff。主目标OPEN。
+- 本push规则：本地真实pull至 1e921ef5b30d9315cc4e8c32b7243c52de32ff73（2026-11-29T00:16:03Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

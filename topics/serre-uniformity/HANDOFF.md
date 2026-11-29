@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：269d48c21fd4387c63567c2d47aaf59fa91bf1c7**（2026-11-29T00:13:36Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：1e921ef5b30d9315cc4e8c32b7243c52de32ff73**（2026-11-29T00:16:03Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 23:26UTC执行环境失联，候选blob保全，既有公开publisher真pull/rebase/push未改边界；23:37重建blob:none/depth256部分clone并恢复CLI。23:56UTC pull因workspace磁盘满失败，保全未推R1252 patch后仅搬本会话副本到/tmp并保持原路径；候选仍存workspace。所有回执沿log。数学程序仅公开Actions，本地只文本/git/metadata；root管main，代理candidate。新代理gpt-6.2-astra/ultra；每结论即推，非快进立即rebase重试。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H逐字前态](handoff-archive-2026-11-28-before-SS-principal-transport.md)、[最新open前态](open-archive-2026-11-28-before-CM-Frobenius-source.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H逐字前态](handoff-archive-2026-11-29-before-full-marked-Kummer-source.md)、[最新open前态](open-archive-2026-11-28-before-CM-Frobenius-source.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：完整一般p与未付算术门
 
@@ -36,6 +36,8 @@ R1252实际三商在全部非p位保p倍估值，允许二挠域分歧；L在p�
 
 [R1256](results/R1256-original-oriented-dual-cross-ratio-and-entangled-Hilbert-determinant.md)真有向交比W以ω^−3 εN运输，Tate逐行权和付全部非p位p倍估值。εN=sgnE[2]时局部Hilbert指数−4Tr(AB)与全部p位给真实交错行列式D=0；但原平移Appell核对称性保全部常数，实际两Gaussian包严格B_j=72(2δβ^(p+1)/Γ)^(p−8)A_j，所以该必要式在整个Gaussian族自动成立，不排任何节点。原全mask及其它SS分量继续。
 
+[R1260](results/R1260-original-oriented-Gaussian-affine-coordinate-and-minus-one-denominator-Frobenius.md)任意偶r的真有向ω^(1−r)εN交比逐Tate行保p倍估值；r2在共同Gaussian有向frame给Z的单位斜率仿射读数。低权有理高度界(5n)!给增长的异χ非零标准族。ℓ≡−1、二挠未分歧且Frob换位时实际交换核交比皆1，d个独立Std的Kummer提升恰保p^−d。扩张依赖E且只为必要筛，不由密度推出无分母或排整j。
+
 ## O4：同一actual pure、完整MW与指定CM盘
 
 固定p=6n+5=12g−1、m=3n+2、a=m²、e0=m(p+1)、r=1−b³、A=bQ(b³)，P=(p−1)D0。R1218–24同一Serre-tensor/image与合法PD/Fil主极化已付；D=π^(−2m)f*是原余切同构，new df余核(π^(p−1))^(2n)⊕π^p，实际Lie=RM+。B=P(Π·,·)完美对称，gap Gram=3γ²Bs²1_(t=sp)/2，Π只在full crystal。Q=TΠ自伴、Dδ自伴且反交换。
@@ -48,17 +50,11 @@ R1233原period L=[Y^(n+1)]T/A和真实G±锁两块t+、t−；完整Tλ=dκ/γ²
 
 [paired回执](notes/2026-11-28-actual-whole-MW-paired-CM-criterion-probe-receipt.md)：source e7241b4274038dbaf7b244b333615fee30a36bc3，run46199170720/job141147258821，0.222秒success；59/71/83全CM jet秩9/11/13且末列入像，仅原c1盘有限证据，不重跑/扩扫。旧cross run46195606859/job141135977211亦仅59/71/83，不重跑。一般p实际可达性继续。
 
-[R1253](results/R1253-original-CM-Serre-pairing-and-low-SS-principal-parts.md)原αS全部SS有限极部准确降为E_s/u，Serre配对P(S,T)=mΣE_sT_s/(rA′)；在原TA取值−m cS hℓ。S=TA、Tstar各cS单位，实际Gram第一槽却是ωS=−Σ2E_s/(3γ²Bs²)e_s，不等同vS/vH。S=Q明确给原Cartier余核方向；不能由此宣canonical指定CM cross或wholeMW jet非零。
+R1253–55实际SS主部降E_s/u，P(S,TA)=−m cS hℓ；对偶ωS不是vS。QJ−S=ℒ(QR)给正N+1块同构与完整det单位；原canonical Jcan_T=−12mγ²rem_BQ[(Q+3BQ′)Φ_T^p]，保0权1/其余3。实际hℓ^−1=[B^(2N)]r^(2N+2)Q²并有真Saalschütz阶乘单位；分子Frob和仍待非零，不能用cA单位替换。
 
-[R1254](results/R1254-original-invertible-SS-principal-transport-and-block-determinant.md)原QJ−S=ℒ(QR_S)、ℒh=(6B−2)h−3Brh′给指定N+1维正块同构，且c(QJ_S)=c(S)。真实P(S,T)=mΣJ_ST/(2rA′²)完美，行列式全单位；canonical输入却须Jcan_T=−12mγ² rem_BQ[(Q+3BQ′)Φ_T^p]，零节点重数1、其余3且Frob保留。原CM cross=−m hℓ c(QJcan_T)，未由整块完美冒推指定读数非零。
+R1257同一最高KS规范几何2r^(n+1)T、尖点12r^(n+1)T，full norm及r0回返给N^(m+1)与精确相位。一次θPodd把good指数检测限至N≤12p；实际Hecke像A≅T*、commutant=A，Q∈A_odd/Q²∈A_even。整消去族仍是同一完整MW，两deck同系数；W=A_even T0及同盘最后jet是准确有限待证门。inert只称真实Qp对应，未执行矩阵。
 
-[R1255](results/R1255-original-CM-primitive-leading-unit-and-Frobenius-trace.md)令P=r^(2N+2)Q²，实际hℓ=[Bℓ]HA满足hℓ^−1=P_(2N)，并由真balanced Saalschütz给Q0² h^0_(2N)(4/3)_N(1/2)_N/[(13/6)_N(−1/3)_N]单位。TA所有节点值及原canonical cross的完整短系数由此确定，零节点权与非零三轨道分别保；Φ_T(λ)^p仍在分子。原函数首项单位不能替指定Frob和非零。
-
-[R1257](results/R1257-original-highest-Hecke-source-and-finite-CM-reachability.md)原KS几何/六层尖点规范为2r^(n+1)T与12r^(n+1)T；完整norm与r0返回给N^(m+1)及准确首系数相位。一次θPodd在fine Γ6单射，weight2p给good指数N≤12p检测；a↦a1a双向证明实际Hecke像A≅T*、commutant=A，故实际Q在A_odd、Q²在A_even。wholeMW空间精确A_even T0并保同一两deck；最后CM jet可达仍是待证条件，无半单/全局inert冒称。
-
-[R1258](results/R1258-original-Radau-Beta-moments-and-Frobenius-reflection-weights.md)原节点权w0=Q0^−2、wλ=[3λ²(1−λ)Q′²]^−1的矩s_j=s0(1/3)_j/(5/3)_j至2N，s_2N=−1/4。Jacobi双极留数付每个端点与共振前单位，故实际P(S,T)=m s0·Beta(J_ST)/2。非零反射权vλ平方在Fp但vλ不必在Fp；canonical读数仍保Φ_T(λ)^p，反射与Frob不混同，未宣指定cross单位。
-
-[R1259](results/R1259-original-j-quotient-division-endpoints-and-reflection-blocks.md)实际x=j/1728=4B(1−B)、Q=Q0(1−2B)R(x)，R为次数(N−1)/2的原Jacobi商。正输入T,U的Z=Ue·Ve^p+(1−x)^(m+1)Uo·Vo^p除R得商H，完整canonical G(T,U)=−12m²[H(0)−H(1)]/Q0；原零槽、中央节点及反射二点重数全保。各反射块det单位，混合槽仅在真实Frob交换支消失；不将局部完美或端差形式当指定非零。
+R1258原节点矩s_j=s0(1/3)_j/(5/3)_j至2N，s2N=−1/4；canonical反射权平方Fp，不能令Frob等于反射。R1259实际j商x=4B(1−B)，Q=Q0(1−2B)R(x)，指定正块Gram准确为−12m²[H(0)−H(1)]/Q0，H是保Frob的长除商。全部0/中央/反射二点已计，局部det单位仍不付指定端差。完整公式沿open/索引/本次H前态。
 
 ## O3/O5/O6及永久边界
 
