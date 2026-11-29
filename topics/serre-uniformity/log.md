@@ -338,3 +338,14 @@
 - h_i^(p+1)=F_Q(P_i)，相对Cartier从h_i^-p及真实dx/δ运输给1385.5，外相位/Frob都保。原j1/4同时零恰在实际p维不可约单项空间上两行全零，仍未排此零映射；不把群或三挠独立充作O1完成。全文纸面，无新数学执行。
 - R1384已真实推d6954cd922d6b0794cdff327ecf76589dbb1ed78，父ae1be2f39e9b53e15d805977e08691c098bd04c9，13:49:06Z真实pull、两README空diff、首次push成，四入口同步clean。环境恢复后坚持CLI，每条结论独立commit/push，H/open前态逐字保留。
 - 本push规则：本地真实pull至 55bf32f2f5c27ca39a577a3db87d3aac8c257d3f（2026-11-29T13:53:01Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1386 原三扭同域的非半单除点链
+
+- root全文独核b10ffdb3d3a46c8579739881bc29273a17fad270，O1全文cross PASS。J_b在d好使F_b与H无交，B的S3共轭平凡而三真单位根的V为Std⊗ω，故交域仅HK。全CM秩一整Tate格给B忠实阿贝尔作用；原扭同构的δ^−r_i负号由共轭逐项支付。
+- 首κ限制HK非零后，若过F消失必须经B×V；B由s_i反号消、V由ω与ω^m不同消。因此未以p次基变套素p限制单射。前m−1真全球提升先选原除点商像，得M_i⊂λ^(m−1)，模下一层恰κ；V的δ作用使完整投影是该理想。p位原未歧除点、其余位好etale（含2/d）给ordinary类群商。
+- 两个真实V差算子隔出一坐标λ²尾，轮换得三条独立尾。三坐标零超平面不盖全首层，选全非零首向量；一次V差给恰二维下层，合首1+次2+尾3(n−1)=3n，含n1。没有从三个满投影直接相加，全部对象在同一F上。
+- m↔−n准确且n1..p−3，所有p素位Δ固定，ordinary/S类群的非平凡分量相同；JKPSZ一般F定理给真实p|#K_{2n}(O_H)，n变化时不删这批素因子。root/O1亲读Bayer-Fluckiger–Emery–Houriet原Th1.1印刷p72，card_l定义、71N⁴D³/293N⁵D⁵/528N⁵D⁴及l=max(D+1,2N+2)全核。N2n、D6，p>l二次log给C_H n⁵，p≤l另给n≥(p−2)/4，故速率严付。
+- 只在原Z不p整除（G₂非零充分）时给增长，未假变化域类秩有统一上界。R1387将以真实最深Y及一层圆分域处理全部c1，仍待其原CM主定理及全条件独核。全文纸面，无数学程序。
+- R1385已真实推967c32c3d205806bbc356058f566a47af10ede96，父55bf32f2f5c27ca39a577a3db87d3aac8c257d3f，13:53:01Z真实pull、两README空diff、首次push成，四入口同步clean。H/open前态逐字归档，全部原精度/run/未付门沿链。
+- R1386终端首次至第四次push分别遇远端锁竞争或fetch-first，均立即pull --rebase；真实已读依次45e82e1467af38b88894d16a169483c435264633（13:56:45Z）、09bfcc2c18f1dd697269558b6a8a6ee0bef8e443（13:57:14Z）、5fdb51aa5412a0caa41f9a67e87ebc221b6e5bee（13:57:36Z）、d74f0a546355c0860b25bd28a1e2d5a56f1a90eb（13:58:09Z），每次两README diff空。第五次拉取前本卷index.lock写入报Out of diskspace，随后执行环境unavailable；publisher exit21，四次均未成功推送。现按根规8仅用集成小文本，保留本地未推3c4445f05，恢复须先核API同结论及完整元数据后处理其重复rebase，不改写他人提交。
+- 本push规则：按根规8小文本API在最新main 8fb218263113aafd21fec99f85b6d254c581e7a1（2026-11-29T14:04:19Z）之上建子提交；两README/本课题四入口均未变，expected_sha且force=false。此非真实pull/push；最近真实pull仍13:58:09Z至d74f0a546355c0860b25bd28a1e2d5a56f1a90eb。主目标OPEN。

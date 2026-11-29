@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原三扭共同域上的增长未分歧除点商（已证明）**：[R1386](results/R1386-original-three-unit-twists-growing-unramified-division-group.md)：原c1若Z_i∉pJ_i(T_i)（G₂≠0充分），首失败m∈[2,p−2]、n=p−1−m。共同F=Q(J_b[p])H(√[p]u_i)上三除点真未歧商，每投影恰λ^(m−1)J_i[p]长n+1；S3/Δ分别保首κ跨F非零，V平面双差隔三尾、首两层1+2给dim≥3n。ordinary Cl(Hζp)的ω^−n商迫p|K_{2n}(O_H)，BEH原Th1.1给n≫_H(loglogp)^(1/5)。三满投影未直接相加；这些域增长，未有相反统一界。
+
 - **原Ψ的完整几何群、标记三挠格与物理六盖（已证明）**：[R1385](results/R1385-original-marked-cover-monodromy-and-three-torsion-lattice.md)：原Ψ的∞不同2p付惯性C_p⋊C_m、下跳m+1；Jones原分类及Singer规范化子界锁几何群A_p。全部p条E[3]拉回仅diag关系，π^*T/f^*T真独立，含3|(p−2)。原h=η⁻¹、h⁶=z的全正规闭包群为μ₆^(p−1)⋊A_p，精确平方/立方关系和∏h_i=1比阶付split；0惯性只双标号变号，∞不添。C_rel(h_i x^j dx)=h_i′⁻¹β_j(P_i′)dx′准确锁原j1/4两行；不可约p维单项表示不代Cartier非零。
 
 - **原单位扭最后局部层及原椭圆第三位（已证明）**：[R1384](results/R1384-original-unit-twist-unramified-final-division-and-elliptic-third-digit.md)：同一Z在H_w未分歧p次域真有[p]除点B，Frob²B−B=(1/2)Tr(H₀(a³/y₀³)^p)S。唯一临界积分的p分母、wild b的≥1/p误差及奇坐标全付，非仅对数。当地未歧域J[p]只有S，换除点不改此值；T的f1位恒可除，f2位 iff G₂=log_E([p+1]Q)/p² modp为零。若全球末p−2层都过，末ε类由固定Cl(H)消掉，Z∈pJ(T)且原椭圆第三位消失；G₂非零必迫某较早εω^m类群商。尚未排尽两种去向。
