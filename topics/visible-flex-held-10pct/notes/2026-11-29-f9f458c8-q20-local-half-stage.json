@@ -1,0 +1,163 @@
+{
+  "run": 46287880879,
+  "job": 141424566925,
+  "head": "10e12c03ac55e2873de423027864c35c001bbde3",
+  "scope": "Independent midpoint updating on original stage 14 only; other shooting rows have not been solved.",
+  "stage": 14,
+  "raw_cell": 0,
+  "raw_segment": 1,
+  "raw_interval": [
+    0.5,
+    1
+  ],
+  "raw_midpoint": 0.75,
+  "modes": 24,
+  "native_RK_steps": 32,
+  "half_steps": [
+    16,
+    16
+  ],
+  "original_stage_scales": [
+    0.000004528199297625408,
+    0.000005346881631194642
+  ],
+  "parts4_scales": [
+    0.000004528199297625395,
+    0.000004808899952791582,
+    0.000005346881631194622
+  ],
+  "first_mode_scale_rebuilt": true,
+  "midpoint_direction_arithmetic": "Native binary64 row multiply; exact dyadic dot used to check its rounding.",
+  "midpoint_direction_roundoff_in_original_units": 1.0435875454715753e-25,
+  "local_module_sha256": "e6db633b9905515237ef12b3c4eac559635dd2adb63ae94285e28ceaf8ddabdf",
+  "baseline": {
+    "full_local_vs_global_operator_mismatch": 0,
+    "variational_midpoint_vs_residual_only_mismatch": 0,
+    "once_vs_half_composition_mismatch": 0,
+    "full_state_vs_old_variational_mismatch": 0,
+    "second_half_mean_reset_modal_mismatch": 0,
+    "original_global_residual_mismatch": 0,
+    "old_mean_height": 0.008511602017372335,
+    "separated_mean_height": 0.008511602017372336,
+    "full_flow_state_sha256": "e06bb8f64d4d80fbd7367db8fe732ba2e7522c8bce1b7b432c82e880d89bb783",
+    "midpoint_state_sha256": "b6db52f15bd769083624d5e6d9d691b9f2bdc996aa22127e0ac5d511ef036af8",
+    "full_J_sha256": "22f36cb30bf1527166a08bb0537602fedf74777a79faa018f3f736df870f1919",
+    "first_half_J_sha256": "9171edb5a7e3578990181127cf43c15f6a09178c002a06a1532e27e9ac3b03ad"
+  },
+  "rows": [
+    {
+      "alpha": 0.125,
+      "full_composition_mismatch": 0,
+      "archived_peak_row_reproduced": true,
+      "full_original": {
+        "weighted": 1.0400750786182774e-7,
+        "row": 46,
+        "physical_mode": 46,
+        "coefficient": "momentum",
+        "unscaled": 4.709667240476975e-13,
+        "m46_momentum_signed": 1.0400750786182774e-7
+      },
+      "full_difference_from_linear": {
+        "weighted": 1.0531517908148121e-7,
+        "row": 46,
+        "physical_mode": 46,
+        "coefficient": "momentum",
+        "unscaled": 4.768881199460572e-13,
+        "m46_momentum_signed": 1.0531517908148121e-7
+      },
+      "first_half_from_deep": {
+        "weighted": 1.015591471750529e-10,
+        "row": 46,
+        "physical_mode": 46,
+        "coefficient": "momentum",
+        "unscaled": 4.883877780556652e-16,
+        "m46_momentum_signed": 1.015591471750529e-10
+      },
+      "second_half_to_shallow": {
+        "weighted": 2.3779578647101987e-8,
+        "row": 45,
+        "physical_mode": 44,
+        "coefficient": "momentum",
+        "unscaled": -1.0767867132763506e-13,
+        "m46_momentum_signed": -1.3076693281930306e-9
+      },
+      "independent_half_pair_max": 2.3779578647101987e-8,
+      "first_half_in_original_units": {
+        "weighted": 1.0785474444814657e-10,
+        "row": 46,
+        "physical_mode": 46,
+        "coefficient": "momentum",
+        "unscaled": 4.883877780556652e-16,
+        "m46_momentum_signed": 1.0785474444814657e-10
+      },
+      "second_half_linear_difference": {
+        "weighted": 3.0647475730787778e-12,
+        "row": 24,
+        "physical_mode": 2,
+        "coefficient": "momentum",
+        "unscaled": -1.3877787807814457e-17,
+        "m46_momentum_signed": 1.891460424953075e-15
+      },
+      "original_full_mean_height": 0.008511602017372335,
+      "independent_half_mean_height": 0.008511602017372336
+    },
+    {
+      "alpha": 0.0625,
+      "full_composition_mismatch": 0,
+      "archived_peak_row_reproduced": true,
+      "full_original": {
+        "weighted": 2.5061751991888343e-8,
+        "row": 45,
+        "physical_mode": 44,
+        "coefficient": "momentum",
+        "unscaled": -1.1348460776693096e-13,
+        "m46_momentum_signed": -3.596930923615916e-9
+      },
+      "full_difference_from_linear": {
+        "weighted": 2.195854616844361e-9,
+        "row": 46,
+        "physical_mode": 46,
+        "coefficient": "momentum",
+        "unscaled": -9.943267333682144e-15,
+        "m46_momentum_signed": -2.195854616844361e-9
+      },
+      "first_half_from_deep": {
+        "weighted": 2.1175406227534924e-12,
+        "row": 46,
+        "physical_mode": 46,
+        "coefficient": "momentum",
+        "unscaled": -1.0183041000793525e-17,
+        "m46_momentum_signed": -2.1175406227534924e-12
+      },
+      "second_half_to_shallow": {
+        "weighted": 2.547811991410676e-8,
+        "row": 45,
+        "physical_mode": 44,
+        "coefficient": "momentum",
+        "unscaled": -1.1537000469987383e-13,
+        "m46_momentum_signed": -1.4010753437573472e-9
+      },
+      "independent_half_pair_max": 2.547811991410676e-8,
+      "first_half_in_original_units": {
+        "weighted": 2.2488058346136668e-12,
+        "row": 46,
+        "physical_mode": 46,
+        "coefficient": "momentum",
+        "unscaled": -1.0183041000793525e-17,
+        "m46_momentum_signed": -2.2488058346136668e-12
+      },
+      "second_half_linear_difference": {
+        "weighted": 1.5323737865393889e-12,
+        "row": 24,
+        "physical_mode": 2,
+        "coefficient": "momentum",
+        "unscaled": -6.938893903907228e-18,
+        "m46_momentum_signed": 9.63014212293033e-16
+      },
+      "original_full_mean_height": 0.008511602017372335,
+      "independent_half_mean_height": 0.008511602017372336
+    }
+  ],
+  "full_shooting_updates": 0,
+  "bvp_accepted": false
+}
