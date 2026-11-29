@@ -574,3 +574,45 @@ $$
 $$
 这个真实类在 $\ell$ 处 transverse，在两研究位 finite，于 $\pi$ 非零。所证是指定秩零伴曲来源、完整射线和各研究位的实际性质；尚未将原 $E_{89}$ 的 $I^4$ 或通常坏条件转成对此类的消失。
 
+
+## 56. 两种带符号升层首差与同一个全域 CM 射线类
+
+令 $f_-$ 为 $E_{89^3}$ 的固定权二平凡特征新形式，$\Sigma=S\cup\{p,\infty\}$ 同前，$S$ 固定，排除可变辅助素 $\ell$。Weston, *Unobstructed modular deformation problems*, Proposition 2.2、Theorems 5.4–5.5 及其证明给
+$$
+ H^2(G_{\mathbf Q,\Sigma},\operatorname{ad}V_-)=0
+$$
+于全部充分大的研究 $p$ 满足 $a_p^2\not\equiv1\pmod p$。用的是原证明实际得到的 $H^2$ 消失，而非由环光滑逆推。原文无非 CM 假设；剩余绝对不可约性由 (BC1–2) 核实。$E_{89^3}$ 有有理二点 $(-89,0)$，故奇良 $p$ 的 $a_p$ 为偶；充分大的 $p$ 由 Hasse 界及偶性排除 $a_p\equiv\pm1\bmod p$。此处 $\operatorname{ad}$ 为完整伴随。原始来源：[Weston](https://arxiv.org/pdf/math/0212091)，尤其 pp.10–11 的实际消障碍证明、§2.2 的定义和 Proposition 2.2；其中固定伴随 Selmer 输入为 Diamond–Flach–Guo 的定理。Weston 亦明确说明算术规范适用，本处伴随不因转为该规范而改变。
+
+取
+$$
+ M=(\operatorname{ad}V_-)_{\rm off}
+        =\operatorname{Ind}_K^{\mathbf Q}L,\qquad
+ L=(d/e)\xi=\bar\chi_{\rm cyc}e_1^{-2},
+$$
+其中 $e_1$ 是物理 $E_1:y^2=x^3+1$ 的 $\beta$ 轴。它同时是 $\operatorname{Hom}(V_+,V_0)_{\rm off}$。非对角项是直和分量，投影分母素于 $p$。故 $H^2(M)=0$，$H^0(M)=0$，复共轭交换两线，负特征维一。全局 Euler 公式
+$$
+ h^0-h^1+h^2=-\dim M^{c=-1}
+$$
+及 Shapiro 给
+$$
+          H^1(G_{K,\Sigma_K},L)=\mathbf F_p w.
+\tag{BE3}
+$$
+这里 $w$ 是 (BD1–3) 的固定二次逆 Tate 椭圆单位类。其 $\beta$ 处的 $U^2$ 首项非零，旧集之外无额外支撑。$L$ 在 $\beta$ 处惯性角为 $\bar\chi_{\rm cyc}^{-1}$，其 Cartier 对偶惯性角为 $\bar\chi_{\rm cyc}^2$；对本处充分大 $p$ 二者均非平凡，故 $H^1(K_\beta,L)$ 一维并由 $w_\beta$ 生成。
+
+对 (BC3) 取 $k_\varpi$ 系数，令 $c_{\ell,\varepsilon}$ 为 signed level-raised $g_\varepsilon$ 的真实首差经 (BC4) Shapiro 后的 $\beta\to\pi$ 分量。$K$ 上只新增一素 $(\ell)$。$H^1(I_{(\ell)},L)^{\mathrm{Fr}_{(\ell)}}$ 一维，因 $\mathrm{Fr}_\ell^2$ 在 $L$ 上恒等、$\ell^2\equiv1\bmod p$。(BC2) 给 $c_{\ell,\varepsilon}$ 的惯性非零；(BD3) 及同一次辅助素选择给固定 $Z_\ell(W)$ 同样非零。唯一 $u_{\ell,\varepsilon}\in k_\varpi^\times$ 匹配两者，差在 $(\ell)$ 未分歧，故由 (BE3) 是 $w$ 的倍数。
+
+$K_\beta$ 上 $V_-$ 的 $\beta$ 轴为形式，$\pi$ 轴为 étale。$a_p(g_\varepsilon)\equiv a_p(f_-)\not\equiv0\bmod\varpi$，老形式与两种新形式均为 ordinary，实际有稳定形式线和未分歧商。模 $\varpi^t$ 的同余识别形式线，因在惯性可取一个两剩余本征值相异的元素，以同余算子的特征投影检测。作模 $\varpi^t$ 恒等的局部换基，使两稳定线一致；这只给首差加余边界。因此从形式到 étale 的非对角首差在此处为零。代入 (BE3) 确定旧线系数，即有**全域**等式
+$$
+ c_{\ell,\varepsilon}
+  =u_{\ell,\varepsilon}\left(
+     Z_\ell(W)-
+      \frac{\operatorname{loc}_\beta Z_\ell(W)}
+           {\operatorname{loc}_\beta w}\,w
+                         \right)
+\tag{BE4}
+$$
+于 $H^1(G_{K,\Sigma_K\cup\{(\ell)\}},L)\otimes k_\varpi$。两符号在同一惯性规范下给同一类，分式是在明确的一维空间取系数。这里不是只匹配一个局部惯性边界；旧全域差、整个旧空间和 $\beta$ 位的实际 ordinary 规范都已确定。
+
+这条全域同一性约束的是 $H^1(\operatorname{Hom}(V_+,V_0)_{\rm off})$ 中的首差。$H^2(\mathbf Q,V_0)$ 的维数仍由原 Selmer 问题决定，§51 的全部严格类评价结论没有被这条伴随旧线取代。
+

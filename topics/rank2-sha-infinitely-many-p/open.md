@@ -325,3 +325,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1078 §55：同一派生类的指定普通位非零和共轭位严格零
 
 **已证明。** 从同一秩零原椭圆单位Xᶜ的完整ℓ射线/Hilbert90派生出zℓ，全部共轭Brauer不变量准确相加。原x在β严格零，互反给指定π处非零；实际局部范数线和全域Weil自杯进一步迫未经修正的zℓ在β严格零，ℓ处transverse，两p位finite。仍须把原E89的usual坏接到这个具体类。 [完整证明](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。
+
+### R1078 §56：带符号升层首差的真实全域椭圆单位公式
+
+**已证明。** Weston对固定CM伴随的真正H²消失及Euler公式给旧H¹(K,L)=Fp·w；w来自原三二点函数。两种带符号升层首差经真实CM异块投影，与同一Zℓ(W)匹配惯性后，其全域旧差被β处ordinary条件唯一定为−locβ(Zℓ)/locβ(w)·w。该一维空间是Hom系数，不能代替原H²秩上界。 [完整证明](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。

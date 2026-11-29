@@ -400,3 +400,7 @@ K=−15的两个父均权一，靶属周期由两固定二次扭的精确L/Ω=4�
 ### 2026-11-29 15:59:36 UTC — R1078 §55
 
 从同一秩零原椭圆单位Xᶜ的完整ℓ射线/Hilbert90派生出zℓ，全部共轭Brauer不变量准确相加。原x在β严格零，互反给指定π处非零；实际局部范数线和全域Weil自杯进一步迫未经修正的zℓ在β严格零，ℓ处transverse，两p位finite。仍须把原E89的usual坏接到这个具体类。 [全文](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。单结论即推；备用API公开1147b2326a9090226df604207e90d94271afb0db、私库1c28cecb12604805f761c69bf9dbc06e6b0bce0c，四README/QUEUE保持；最新实际pull公开14:53:03/私库14:53:10，执行器仍不可用。
+
+### 2026-11-29 15:59:42 UTC — R1078 §56
+
+Weston对固定CM伴随的真正H²消失及Euler公式给旧H¹(K,L)=Fp·w；w来自原三二点函数。两种带符号升层首差经真实CM异块投影，与同一Zℓ(W)匹配惯性后，其全域旧差被β处ordinary条件唯一定为−locβ(Zℓ)/locβ(w)·w。该一维空间是Hom系数，不能代替原H²秩上界。 [全文](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。单结论即推；备用API公开26c7d97bcfcff75d61c8487bb375544be59c9198、私库1c28cecb12604805f761c69bf9dbc06e6b0bce0c，四README/QUEUE保持；最新实际pull公开14:53:03/私库14:53:10，执行器仍不可用。
