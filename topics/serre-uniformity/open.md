@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-full-cyclic-Selmer.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-cyclotomic-Heisenberg.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -14,9 +14,7 @@ R1003保full N_ns；R317整j/固定K/σ1/二三小域及小惯性C³仍开。R11
 
 R1131–81全部原规范、中央mixed/carry、共同纤维及source/run/hash沿本次前态与索引；compatible塔、global H¹、cusp密度不补小aux，full47及4513盘已成、不重跑。
 
-R1292与R1312–43原一般域、固定exp类群支、原模3/二进/小域及全部门沿[本次前态](open-archive-2026-11-29-before-ML-logarithmic-boundary.md)和原文。四固定M_d真模6p/EDS双向已付，G=±P₀、B_m1 iff m1，每个指标素因子≫p^.1738−ε；split r≫p logp、同列差/孪生τ及密度0均不付上界。d163仍r≡±1mod9；一般D/U、指标n、分母B均无上界，不重做已登记窗口。
-
-R1346–1369的原自然类群商、AH全整格、三临界值、FW.5常数、三普通Wieferich替代、完整ψ_p/p²截断、半点反标记及四固定M_d秩1/Sha有限已登记。全部原式、相位、尾项、run/source和适用门保于[本次逐字前态](open-archive-2026-11-29-before-inert-square-traces.md)及索引，归档不撤条件。尤其固定q的h_q有限不付跨q界，斜率/相邻unit不代四原A的常数非零；除R1378的同指标c0外所有Wieferich支保留。
+R1292–1369原一般域、四固定M_d真模6p/EDS双向、秩1/Sha、全部AH/ψ_p/p²/半点/单位输入均沿[本次逐字前态](open-archive-2026-11-29-before-cyclotomic-Heisenberg.md)与原文，不重算。B_m=1 iff m1、每个指标素因子≫p^.1738−ε、split r≫p logp和密度0均不付上界；d163原r≡±1mod9保留。固定q的h_q有限不付跨q界；一般D/U、n/B无上界，除R1378同指标c0外全部Wieferich支仍保。
 
 R1378四固定M_d同指标B_p=Z^p>1的整c0支已排：真切线全单位与David/Fermat迫h(U)=polylog p，矛盾3pĥ(Q)。全部局部与常数沿原文/逐字前态；c≠0仍开。
 
@@ -47,6 +45,8 @@ R1396原c1在m=(p+1)/3的B_m：除“完全splitH且q≡1modp”外总质量O(p)
 [R1407](results/R1407-original-Cartier-kernel-Atiyah-lengths-and-etale-towers.md)已确定原Cartier核B的全部Atiyah因子：每个支持点R恰一项F_(b_R)⊗T_R^−1，长度是原Fourier行零阶，含O及全部非约化根。R1403给(ℓ+1)Σ(b_R−ℓ)_+≤p−1−2ℓ、支持≥(p+1)/2。所有p∤n的真étale塔属1+n²，a=1+s_n、p-rank=n²−s_n；角色轨全零/全可逆由Fp模型、反演与F²=−p证明。n2的固定E*:y²=t³+t²+t普通/超奇异分别给(2,3)/(5,0)。R1061已付双盖、B=𝒜∨及FM/原三挠/环境奇异，不重记为新；原d≤1仍待。
 
 [R1408](results/R1408-original-Bloch-symbol-line-and-finite-dilogarithm-at-the-CM-cross-ratios.md)把原任意c的[x]−c0²[α]置于固定Bloch符号线：边界pW全部有限tame消，固定K₂无p后，显式G_d给同一b。对所有w|p，(c−1)L₁(S)=0、−(1−c²)L₂(S)/(1−A)=bdε(p)τB_(p−2,ε)/(p−2)。完整ν边界公式控制未知p倍修正到p³；不是只用模p符号。c²1且Bernoulli unit迫原pre-Bloch类零；c≠±1且Bernoulli零迫固定六次f_d|L₁、f_d²|L₂，实际六根不在Fp故准确重数1/2。尚未排后者所有大p，也未用未知regulator除法。
+
+[R1409](results/R1409-original-Heisenberg-fibre-as-a-cyclotomic-unit-and-adjacent-Frobenius.md)在c1原点上以带B根积盖严格识别原Heis纤维为ρ^b，ρ是显式非零εω^−1圆分单位，b与R1408完全相同；从universal缩回有限Kummer域的Δ核及小域下降都付，故原全部循环商第二提升同过 iff b=0。ρ在p当地pth iff B_(p−2,ε)=0，截断π^(p−2)首项和U_(p−1)/U_p/U_(p+1)全部尾支付；此时固定线有非平凡未歧、p全split扩张，原纤维还需b≠0。每个真实相邻splitH、q1modp位满足同一ρ^[b(q^f−1)/p]=ζ^[f(A_q j−B_q i)]，保s_B实际IA与剩余次数f。不假已知原素数的Chebotarev分布，不排c1或跳高层。
 
 ## O1：原两jet及真实p进位
 

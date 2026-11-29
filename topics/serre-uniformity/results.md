@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原第二提升的圆分单位与逐相邻位Frobenius（已证明）**：[R1409](results/R1409-original-Heisenberg-fibre-as-a-cyclotomic-unit-and-adjacent-Frobenius.md)在c1原点上以带B根积盖严格识别原Heis纤维为ρ^b，ρ是显式非零εω^−1圆分单位，b与R1408完全相同；从universal缩回有限Kummer域的Δ核及小域下降都付，故原全部循环商第二提升同过 iff b=0。ρ在p当地pth iff B_(p−2,ε)=0，截断π^(p−2)首项和U_(p−1)/U_p/U_(p+1)全部尾支付；此时固定线有非平凡未歧、p全split扩张，原纤维还需b≠0。每个真实相邻splitH、q1modp位满足同一ρ^[b(q^f−1)/p]=ζ^[f(A_q j−B_q i)]，保s_B实际IA与剩余次数f。不假已知原素数的Chebotarev分布，不排c1或跳高层。
+
 - **原交比的固定Bloch线与二重对数共同零（已证明必要式）**：[R1408](results/R1408-original-Bloch-symbol-line-and-finite-dilogarithm-at-the-CM-cross-ratios.md)把原任意c的[x]−c0²[α]置于固定Bloch符号线：边界pW全部有限tame消，固定K₂无p后，显式G_d给同一b。对所有w|p，(c−1)L₁(S)=0、−(1−c²)L₂(S)/(1−A)=bdε(p)τB_(p−2,ε)/(p−2)。完整ν边界公式控制未知p倍修正到p³；不是只用模p符号。c²1且Bernoulli unit迫原pre-Bloch类零；c≠±1且Bernoulli零迫固定六次f_d|L₁、f_d²|L₂，实际六根不在Fp故准确重数1/2。尚未排后者所有大p，也未用未知regulator除法。
 
 - **原Cartier核全长度与全部étale塔（已证明）**：[R1407](results/R1407-original-Cartier-kernel-Atiyah-lengths-and-etale-towers.md)已确定原Cartier核B的全部Atiyah因子：每个支持点R恰一项F_(b_R)⊗T_R^−1，长度是原Fourier行零阶，含O及全部非约化根。R1403给(ℓ+1)Σ(b_R−ℓ)_+≤p−1−2ℓ、支持≥(p+1)/2。所有p∤n的真étale塔属1+n²，a=1+s_n、p-rank=n²−s_n；角色轨全零/全可逆由Fp模型、反演与F²=−p证明。n2的固定E*:y²=t³+t²+t普通/超奇异分别给(2,3)/(5,0)。R1061已付双盖、B=𝒜∨及FM/原三挠/环境奇异，不重记为新；原d≤1仍待。
