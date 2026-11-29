@@ -34,6 +34,6 @@ root于2026-11-29T10:44:50.148491+00:00在公共Actions临时partial sparse clon
 <!--run91-positive-packet-periodic-cauchy-->91 [实测](notes/run91-positive-packet-periodic-cauchy-46226665358-1.json) 双README真pull 5ae4a7bd30d00f917c8bd68872d90c2f37035aa6
 <!--run115-nonplanar-arclength-counterdwells-->115 [实测](notes/run115-nonplanar-arclength-counterdwells-46251774404-1.json) 双README真pull f9907ab73b68bc7a0c1ccc867172b9f66e3b6ee8
 <!--run116-signed-area-normal-spheres-->116 [实测](notes/run116-signed-area-normal-spheres-46253818970-1.json) 双README真pull 07f7f658e0261482122bf30276720dd08b962710
-<!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull 6f3eed2b8c62a4e8c14e94baa55dc0a0d2aa82e3
 <!--run100-screened-physical-two-rim-tori-->100 [实测](notes/run100-screened-physical-two-rim-tori-46234388745-1.json) 双README真pull 4adfe5f52223e2e48ceaa8115b779645b492244f
 <!--run102-physical-cartesian-response-tori-->102 [实测](notes/run102-physical-cartesian-response-tori-46237795502-1.json) 双README真pull cdfdfdc3d822355a6b27817d7da5d2e052995d5d
+<!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull 50e7ee4afefe256f747d199366c3182475179e46
