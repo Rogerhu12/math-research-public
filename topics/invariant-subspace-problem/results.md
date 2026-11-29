@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜degree2外围三次中心𝒦整零面排除。** [完整原证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-peripheral-cubic-center-nonzero.md)：已付ℒ后由四mean以正确普通乘子恢复Z1/n4a²；条件h逆来自原C，真CC/CD同δ的两个二次差4δ返回1。保T/半权/两符号/厚度及∞，不宣degree2已空。
+
 - **2026-11-29｜marked rank9双尖点的真实权/尺度支付。** [完整原证明](results/R150-appendix-unit211-marked-rank-nine-two-cusp-original-t-T0-units-and-zero-dual-Gram-row.md)：真六列Gram与固定detK给t显式逆，完整true-dual mean付ωT0；T0整面真实EB−EC为单位，付ω0，原Pjet再付w0/零dual Gram行。含B/C无穷远齐次confluent式，限marked原关联图，不借旧W单位或降H秩。
 
 - **2026-11-29｜degree2新边均值ℒ整零面排除。** [完整原证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-edge-mean-L-nonzero.md)：四mean与真外围CC/CD的普通组合给1312；中间不反演U+6α、19α+4或T，h仅在条件图由πZ付。新增ℒ单位，保全部厚度与∞，不依全图半权排除，不同于旧L0已闭目标。

@@ -1,14 +1,14 @@
 {
-  "message": "ISP: pay the original pair and T0 units in the marked rank-nine two-cusp model",
-  "parentCommit": "7b4be586fa25afce9c665ea8f9857435e6b94960",
+  "message": "ISP: exclude the original degree-two peripheral cubic-center zero boundary",
+  "parentCommit": "e9e78d3d5304e0f70f17952949599ce368d99a1f",
   "rulesGitBlobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
   },
   "allowedPaths": [
-    "topics/invariant-subspace-problem/results/R150-appendix-unit211-marked-rank-nine-two-cusp-original-t-T0-units-and-zero-dual-Gram-row.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-marked-two-cusp-scale-units-3360-8542.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-marked-two-cusp-scale-units-3360-8542.md",
+    "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-peripheral-cubic-center-nonzero.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-zero-degree-two-cubic-center-unit-3365-8542.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-zero-degree-two-cubic-center-unit-3365-8542.md",
     "topics/invariant-subspace-problem/HANDOFF.md",
     "topics/invariant-subspace-problem/open.md",
     "topics/invariant-subspace-problem/results.md",
