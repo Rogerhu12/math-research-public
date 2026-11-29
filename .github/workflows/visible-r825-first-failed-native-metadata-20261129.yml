@@ -1,0 +1,44 @@
+name: Receive complete R825 native failure and all 962 original units
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/visible-r825-first-failed-native-metadata-20261129.yml
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  original:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r825_restore_true_completed_962_units.py
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py
+      - name: Verify byte receiver and install the original-layout uploader
+        run: |
+          echo '9eb3793a68d8e0260a176ea3692f1846aa3d942ed709ceebbca5bf2217aa9fe2  topics/visible-flex-new-mechanism/scripts/r825_restore_true_completed_962_units.py' | sha256sum -c -
+          echo 'f30e44f1a9bc5917dfb0afd8f9549e4152bb77c80fb34f11215270d5bef947a9  topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py' | sha256sum -c -
+          echo '7693f9c57c7218f8a1ccc561345af85be1dedd175cf5eb26c271b7519917a2f2  topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py' | sha256sum -c -
+          python topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py bootstrap --receipt "$RUNNER_TEMP/r825-first-failed-bootstrap.json"
+      - name: Verify the completed original archive and every paid payload
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/r825_restore_true_completed_962_units.py --mode metadata --out "$RUNNER_TEMP/r825-first-failed-native"
+          cp "$RUNNER_TEMP/r825-first-failed-bootstrap.json" "$RUNNER_TEMP/r825-first-failed-native/metadata-upload-bootstrap.json"
+      - name: Preserve the entire original ZIP, exact native documents and complete member index
+        uses: ./.github/actions/visible-original-upload
+        with:
+          name: visible-r825-first-failed-all-originals-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/r825-first-failed-native/
+          include-hidden-files: true
+          compression-level: 1
+          retention-days: 30
+          if-no-files-found: error
