@@ -34,6 +34,6 @@ root于2026-11-29T10:08:20.309113+00:00在公共Actions临时partial sparse clon
 <!--run102-physical-cartesian-response-tori-->102 [实测](notes/run102-physical-cartesian-response-tori-46237795502-1.json) 双README真pull 0bbe287d4c09d47ac9bcca2fa3304b15e72cfd67
 <!--run94-central-cylinder-free-disks-and-shoulders-->94 [实测](notes/run94-central-cylinder-free-disks-and-shoulders-46230662285-1.json) 双README真pull 0cfca75249ab1d7a4383ebf6ec9f1d20514bbf56
 <!--run104-real-marked-area-and-shear-->104 [实测](notes/run104-real-marked-area-and-shear-46239025509-1.json) 双README真pull 0e2aa05abadc83cfa42445a3b6a02196d8f90c5b
-<!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull a872e5505eb8724be77e701034c13c2146ef10f4
 <!--run100-screened-physical-two-rim-tori-->100 [实测](notes/run100-screened-physical-two-rim-tori-46234388745-1.json) 双README真pull 4cb718ee42333435b7e5c913e5dce901eb4cb91a
 <!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull c3d651a861b9a9eb05a7eff060ceb411bde044e7
+<!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull e6670e1cef8f75a6a08b44fec6e12107c4bc68d0
