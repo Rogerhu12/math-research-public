@@ -532,3 +532,45 @@ $$
 $u_\ell\ne0$ 依赖一致的 Weil 与射线定向。这一全局等式只需在被 $p$ 乘过的剪切差里使用，无须将其擅自升成模 $p^2$ 等式。
 
 该 $d_\ell$ 的真实 $p$ 地杯有确定值。$E_1$ 在研究 $p$ 良，$E_1[\ell]$ 在 $p$ 未分歧。因此 $L/M_1$ 在各 $p$ 位未分歧，升到真正单野 $L_\pi$ 后仍然未分歧。当地不分歧扩张对单位的范数满，故任一本地单位同 $d_\ell$ 的 $p$ 次 Hilbert 配对都为一。原 $R_\pi[V_*]$ 的各标在 $p$ 处确为单位：驯除子的极零含非零的 $89$ 部，所取 $p$ 挠自变量或只加 $2\delta$ 标的自变量与它不相交；归一 $O$ 值确定竖常数。于是抽去已付的 $p$ 后，将全 $\beta$ 本原纤维推到 $L_\pi$ 的原 $R_\pi[V_*]\cup d_\ell$ 在每个 $p$ 位均零。其它 $r\nmid p\ell$ 同样以真 $\ell$ 射线的未分歧性和原椭圆单位的无极零给零。后一单位性也可对 $R_\pi[V_*]$ 的 $X_2(\beta^2 A_2)-X_2(\beta A_2)$ 表示核验：潜良后 $r\ne p$ 保留非零 $p$ 挠部，原驯支撑的 $p$ 部全零；同一规范的竖因子在差中消去。因此在指定一处的 (AZ4)、(BD6) 非零与其余 $\ell$ 上方素的完整不变量和相消相容。秩零的裸射线类、(BD1) 的权三固定母、(BD5) 的成对原秩二剩余以及 (BD7) 的实际 $p$ 端各有其明确来源；这些等式仍未给出原 usual 坏迫指定单独剪切杯为零的同源映射。
+
+## 55. 同一秩零椭圆单位派生的指定普通位非零及共轭位严格零
+
+取 $K=\mathbf Q(\omega)$，$\delta=1+2\omega$，$h=89\delta$，$f=2h$，$m_0=1068$。用 (BC1) 的物理轴 $d,e$，$de=\bar\chi_{\rm cyc}$，三次驯角色 $\xi$，以及 $V_0=E_{89}[p]$、$V_+=E_{89^5}[p]$、$V_-=E_{89^3}[p]$。取原普通分裂射线 $p=\pi\beta$、$\pi\equiv1\bmod4$、$\pi\equiv-2^{-1}\bmod h$，保留 (AY4)、(BC1) 的非异常单位根，去掉固定有限例外。$\Sigma=S\cup\{p,\infty\}$，$S$ 含所有旧坏素，独立于辅助素 $\ell$。$M_1=M'(E_{89}[p])$，$M'=K(i,E_{-89}[2f],\mu_{1068})$，$[M_1:K]$ 素于 $p$。取 (AY4)、(BD3) 同时检出 $X,W$ 的实际反射素，$\ell\equiv-1\bmod m_0$，$-\ell\equiv1+p\bmod p^2$，选定 $\mathrm{Fr}_\ell|_{M_1}=c$，$c$ 为物理复共轭。
+
+原 $X=\sum_{a\in\mathbf F_p^\times}a^{-1}V_*(aA_1)$ 下降为 $x\in H^1(K,e\xi^{-1})$，$cx\in H^1(K,d\xi)$；两乘法角分别为 $d\xi,e\xi^{-1}$，两上同调系数相乘为 $\mu_p$。在 $\mathbf Q$ 上这是 (BC5) 的 $z_X$。固定 Weil 配对定向后，交叉乘与 Weil 配对只差固定非零因子。旧坏位 $r\ne p$ 的固定当地椭圆点群对充分大 $p$ 没有 $p$ 挠，故 $V_+^{G_r}=0$；对偶亦然，Euler 公式给 $H^1(\mathbf Q_r,V_+)=0$。其它良位 $r\nmid p$ 两未分歧类的杯为零。全域 Weil 自杯 $z_X\smile z_X$ 各地不变量和为零；唯一有理研究 $p$ 位，两同轴配对为零，两个交叉项因上同调与 Weil 各出一次负号而相同。两轴非异常，局部一阶上同调各一维。$x_\pi\ne0$ 已由 (AY4) 第一 LT 分次付出，故 $(cx)_\pi=0$，即 $x_\beta=0$。
+
+在 (BD2) 改用 $V_*^c$，取 $b^{-1}\bmod p$ 总和零的奇整提升，于真正生成元 $B_1=cA_1$ 求值。全部辅助标 $bB_1+C_\ell$ 都保留；$-\ell$ 固定原驯标及 $B_1$，$H$ 范数准确等于一。按 (BD3) 循环下降并取 $e\xi^{-1}$ 乘法角，得 $z_\ell=Z_\ell(X^c)\in H^1(K,d\xi)$。$G=\operatorname{Gal}(M_1/K)$ 与射线的 $H$ 交换，(BD3) 对所有共轭位等变，而 $|G|$ 是 $p$ 单位，故真角投影保有
+$$
+v_{\mathfrak Q}Z_\ell(X^c)
+ =-\operatorname{ind}_\zeta
+   ((\overline{X^c})^{(\ell^2-1)/p})\pmod p.
+$$
+在选定反射位 $\overline{X^c}=\bar X^\ell$。$(\ell)$ 在 $M_1/K$ 全裂，其中一槽为单位，另一槽有上述估价。因此
+$$
+\operatorname{inv}_{(\ell)}(x\smile z_\ell)
+ =u_\ell\big(\operatorname{ind}_\zeta
+       \bar X^{(\ell^2-1)/p}\big)^2\ne0,
+ \qquad u_\ell\in\mathbf F_p^\times.
+\tag{BE1}
+$$
+这里的 $u_\ell$ 是局部配对单位，不是 (BC8) 的旧 $H^2$ 类 $b_\ell$。
+
+对每个 $g\in G$，两乘法本征角 $d\xi$ 与 $e\xi^{-1}$ 相乘正好是 $\bar\chi_{\rm cyc}$，即所选根基的 Tate 变化。所以每个共轭完备域的 **Brauer 不变量** 都相同。亦可直接因杯来自 $K$，各局部限制次数一，得全和为 $[M_1:K]$ 倍的 (BE1)。分母为单位。在旧坏位可同样于 $K_v$ 用固定当地 $p$ 挠最终为零；其余 $r\nmid p\ell$ 原源未分歧，真 $\ell$ 标不碰驯支撑，(BD2–3) 的 H90 在其它良位给 $p$ 的倍估价。故全域互反与 $x_\beta=0$ 给
+$$
+\operatorname{inv}_\pi(x\smile z_\ell)
+ =-\operatorname{inv}_{(\ell)}(x\smile z_\ell)\ne0.
+\tag{BE2}
+$$
+$d\xi$ 在 $\pi$ 为形式普通线，该一维 $H^1$ 全为 finite。
+
+还可对未改动的同一 $z_\ell$ 付出另一研究位。在 $\mathfrak Q\mid\ell$，$L/M_1$ 为所选全分歧 $p$ 次射线。$Z_\ell=-N_H a$ 本来就是局部范数，整线性组合及共轭仍是范数。$M_{1,\mathfrak Q}$ 含 $\mu_p$，其乘法群模 $p$ 次幂二维，Hilbert 配对交替完美。若 $d_{\ell,\mathfrak Q}$ 是此扩张的 Kummer 根类，范数线为
+$$
+ d_{\ell,\mathfrak Q}^{\perp}
+       =\mathbf F_p d_{\ell,\mathfrak Q}.
+$$
+射线层在 $c$ 下稳定，故 $z_\ell,cz_\ell$ 同属这条线，在 $\ell$ 处总 Weil 自杯为零。将两者按 Shapiro 合成为 $H^1(\mathbf Q,V_+)$，其余旧坏处 $H^1=0$、其它良位均未分歧；全域自杯只剩唯一有理 $p$ 位的两倍完美交叉配对。(BE2) 已证 $z_{\ell,\pi}\ne0$，迫 $(cz_\ell)_\pi=0$，即未经增减的
+$$
+                  z_{\ell,\beta}=0.
+$$
+这个真实类在 $\ell$ 处 transverse，在两研究位 finite，于 $\pi$ 非零。所证是指定秩零伴曲来源、完整射线和各研究位的实际性质；尚未将原 $E_{89}$ 的 $I^4$ 或通常坏条件转成对此类的消失。
+
