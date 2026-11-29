@@ -79,6 +79,7 @@ def main(o):
             if not p.exists():run([*cli,p,"--initial",actual["frozen"],"--frozen",actual["frozen"],"--length",1.23,"--spans",24,"--modes",11,"--steps",13,"--penalty",.017,"--support-weight",.025,"--support-limit",.24,"--curvature-limit",8.0])
             register("seed",p)
     prefix=[collar,port,actual["frozen"],actual["seed"]]
+    if not (work/"intrinsic-curvature.json").exists():py("3f95_strong_99958_target_curvature",*prefix[:3],"--out",work/"intrinsic-curvature.json")
     def produce(k,program,front,*opts):
         if k in actual:return actual[k]
         p=work/(k+".npz")
