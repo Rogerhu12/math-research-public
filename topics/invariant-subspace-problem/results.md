@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜恰三邻、m0的原三矩理想与二重差厚度。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-moment-double-difference-classification.md)：普遍零节点Aw/Bw/Cw普通身份；三非零U通过首一特征式和已付权得到精确(S,L,x²)，无差值逆。N(w)完整gx一次修正保留，非邻行关系仅约化直接成立。不是整个物理方案长度二，也不覆盖degree3的m≠0。
+
 - **2026-11-29｜原解析函数移位根与预选移动行的全空间来源费用。** [完整证明](results/R267-appendix-analytic-image-shifted-roots-and-preselected-moving-row-output-cost.md)：固定φ=z^pV任p≥1的mod p Catalan块，完整tail/解析unit与物理权给超所有固定幂逃逸；固定F及来源之前预选小δ移动族的所有E弱端点≥I/64。保q→∞平方强*到C，明确不覆盖任意既定移动δ。
 
 - **2026-11-29｜unit211原双活动切向与整个rank9的十六有标记位置。** [完整证明](results/R150-appendix-unit211-original-double-activity-tangency-and-entire-rank-nine-sixteen-position-cover.md)：第五jet有完整原N标签；整A0/∞厚度闭，A2/−6分歧排所有双纤维。先证全部局部环为ordinary cusp，再以光滑/cone算术亏格二得到唯一第二cusp；两个四次及全二元二次/线性恢复给marked位置≤16。rank10恰单cusp。保全部∞、厚度与非平坦限制，不称临界长度或排空。
