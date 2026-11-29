@@ -4,8 +4,8 @@
 
 ## 1. 授权和规则
 
-- 最近实际pull后双README已读锚 `79a9d9969aab61f576c637d32f6c3a5c49b1965b`（2026-11-29 01:45 UTC）。
-- 私库01:01:20真pull已读 `342f797b5d95ca621b35427c97511b00cb775de9`，README空diff，QUEUE仍本会话/2026-11-29进行中（原push e206633f…）；最迟02:01 UTC再pull。
+- 最近实际pull后双README已读锚 `48bab1e91a20f1de6cef9071ec68b540dedd1803`（2026-11-29 01:50 UTC）。
+- 私库01:48:58真pull已读 `7e296d37642a8343894750682c5d5c32ae419257`，双README空diff、QUEUE仍本会话/2026-11-29进行中；最迟02:48 UTC再pull。
 - 每条结论单推，push前pull/rebase核根/课题README，变化只读diff立即执行并记锚。两库至少每小时pull；NFF立即循环rebase/push、不force。PAT仅CLI。H<10KB、单MD<100KB、课题<200MB。§15科学/证书数组不进Git/Release；§12不另加审批/重复门；§16新agent显式gpt-6.2-astra/ultra/forknone。已见API403不换端点规避，正常CLI Git。
 - 完成须同一完整g/参数/t域的连通闭C²嵌入连续族：H内点/径≥.2D、整像held≥.1D不对齐、全E3 δE>0、全时reach≥.03D、全域全时metric≤1e−6；空间/频率/时间精化到机器或求解容差，多t小网格、明确严格存在差距，再提高比例。λ<1/有限pair/条件预算均非完成。
 
@@ -23,11 +23,13 @@
 
 ## 3. 接线、资源与已付设计
 
+[独立普通盘实际写测](notes/2026-11-29-secondary-ext4-temporary-execution-root.md)01:47:12真过：`/workspace/library-files/held10-execution-7c4e33ee17de-20261129`独占0700、ext4 dev65056、free19.866GB，owner af689fae…895B写读/fsync成功。仅临时本地执行，不是Library发布；未碰别的文件。design/analytic优先准备原完整P/E普通盘恢复及显式relocation，原41928不热改；迁移/释放前先按nonce真join，若旧已起则不另抢。尚未迁大数组或新spawn。
+
 [借用CSR账](notes/2026-11-29-tail-borrowed-CSR-disk-account-and-retirement.md)64f788/2b9b72/b7498c已source-only真0，六编辑逐字逆回/8数学身份/真实恢复过。旧630MB只抵同一首CSR盘分配，RAM完整B不减；下一真实preJ永久取消抵扣，旧若活则额外全计RAM/容量。显式retire仅在实际消费后所有matrix/store/base弱引用死且old owner/inode同才由独立外层删唯一临时bin，layout/candidate/owner/科学场全保，不推RSS信用。生产弱引用/退休尚未发生。
 
 [原469f/ebbf门](notes/2026-11-29-tail-complete-prefix-tmpfs-joint-budget.md)全付原P−真实baseline+E512MiB+完整B+W+J8MiB；st_blocks只抵已占盘、DONTNEED零RAM信用。[f3eb/7dc postQR相位](notes/2026-11-29-tail-tmpfs-post-QR-phase-source.md)只在原QR/discard真返入mapping、全mapper/替换/trim真返入ready且先过门，下个preJ回full；1537历史mapping2258755584/ready3307331584B是条件预算，不是生产成功。
 
-[当前1537 incremental只读评估](notes/2026-11-29-tail-incremental-factor-current-1537-resource-review.md)已付：主edge/record匿名payload差600314880B不冒RSS；保旧预算只删mapping项首门仍3.848GB，ready无baseline信用仍3.497GB。原Newton trial会用完整factor，不假设非线性与因子不共存。三真实接线缺口是class选择、新construction/records/ready生命周期、ee65同点adoption；旧3ef1/5ec3仅source准备，无实际矩阵验证。design继续最低成本降低峰的真来源评估，不抢41928；tail推进第六DN源码。
+[1537 incremental评估](notes/2026-11-29-tail-incremental-factor-current-1537-resource-review.md)：主要匿名payload差600314880B不是RSS，旧账首仍3.848GB/ready无baseline信用3.497GB；Newton trial仍用完整factor。新分支需class/三相位/同点adoption，不重复昨日source准备。
 
 [R87](results/R87-single-gentle-ramp-half-curvature-held-window.md)q=warp=.012/k=.5/S=.675/b=.3/phase4/5/held27/50、六段单缓坡；原线性根δ=.06809451565377872已恢复，不重搜。[最高accepted .128/M24](notes/2026-11-28-design-single-gentle-r87-strict-lambda128-mapped-input-recovery-actual.md)1185点/metric6.362597622681736e−7、mean1168，run683d916f…。[.256/M32](notes/2026-11-28-design-r87-lambda256-M32-strict-metric-actual-terminal.md)66643真0，RMS/BC过、metric1.285293759938772e−6拒，rawcadad1a1…只未接受初猜；j33单格不冒累计归因。[M40全port/lift](notes/2026-11-28-design-r87-M40-staged-complete-lift-actual.md)均真0，原102径向×3872角六jet最大5.551392671943392e−15、ρ差0，不重port/initial。
 

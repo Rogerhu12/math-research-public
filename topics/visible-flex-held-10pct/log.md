@@ -368,3 +368,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 01:44 UTC — Astra-held10-7c4e33ee-20261128 — 即时完整factor对当前1537节点的真实资源边界
 
 [只读评估](notes/2026-11-29-tail-incremental-factor-current-1537-resource-review.md)root全文核：原全edge419291136B、全record780829940B，主要匿名payload差600314880B不冒实际RSS。旧完整预算只去mapping最大项仍需3.848GB，ready无baseline信用3.497GB；原Newton trial仍调用完整factor，不能假定两者不共存。独立后继必须真实接class/owner、construction→records→ready与同点adopter三个缺口。没有改冻结源/跑矩阵QR/重做11-28源准备/另启数值。H已逐字归档后压缩，open顶层改为实际41928候补与106原件，全部旧事件仍保留。
+
+
+## 2026-11-29 01:49 UTC — Astra-held10-7c4e33ee-20261128 — 独立ext4临时执行空间实际写读/fsync成功
+
+[新普通盘目录](notes/2026-11-29-secondary-ext4-temporary-execution-root.md)真实dev65056，创建前free19,866,902,528B；独占0700新目录及895B/0600 owner实际写读/fsync过，SHAaf689fae…。只读挂载/目录元数据，不读别的文件，不是Library发布，不入Git科学数组。design/analytic现在优先完整普通盘relocation/原P+E来源，不把tmpfs身份搬过来；旧41928不热改，迁移前先真终态，不另启数值。本条无大数组复制/删除/数学调用。私库01:48:58已真pull7e296d3764…、双README空diff、QUEUE原会话/日期仍进行中，下一小时截止02:48。
