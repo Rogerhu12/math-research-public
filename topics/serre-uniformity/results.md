@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原整 Abel 系数、period 理想末列与完整 CM 补正图（已证明）**：[R1273](results/R1273-original-integral-Abel-jets-and-period-ideal-last-CM-column.md)：原归一Abel向量V(w)=π₀^(−a−2m)log_H f(E_m AJ(x(w)))的真实系数给z_j=yX_j−x₀Y_j∈I。饱和行格对偶准确为I，末一次项可达iff z₁∉Σ_(j≥2)Wz_j+pI；ambient残行的整提升只改pI。显式Γ图、P°=rⁿ+17g₀/(96h)给同一完整profile的单位末jet；原未饱和族准确条件P°∈im O，仍待证明。
+
 - **原整 j 纠缠域的准确导子、偶惯性迹与类数至少三（已证明）**：[R1272](results/R1272-original-entangled-integral-conductor-and-class-number-one-exclusion.md)：p≡1(mod3)、p>37、整j且k₂=k_N=k时h(k)≥3；奇基本判别式绝对值d满足同一有理扭F与F^(k)导子均d²，原惰性见证迹为非零2p倍，故p²≤B(d²)。纸面关闭h=1；完整小导子覆盖给d>707，关闭h=2。固定k₂另有有效但依赖该域的归约；变化域、非整j及不纠缠支仍OPEN。
 
 - **所有p一模三异常像的完整S3与准确二导子（已证明）**：[R1271](results/R1271-original-full-two-division-image-and-anticyclotomic-cubic-conductor.md)p≡1(3)的每个原异常候选都须模2全S3，L/k反圆分三次仅准导子1或2（后者2惰性）；保真实单位像及J⊄3Pic O2，三次最大环disc=d_k f²。Gaussian full-p域与L的交准确由εN=sgnE2决定。纠缠时全部分母赋值2p倍，+1全裂、−1未分歧换位，并保j=A³/B^(2p)的Legendre相位。只此全范围C3支已关，变化k的S3继续。

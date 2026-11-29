@@ -427,3 +427,9 @@
 - 逐项复核原有限惯性、模二排四、同一次全局二次扭、Freitas–Kraus Proposition 6/Table 5二处C4赋值九/十五、同层非CM自扭Sturm及2p整除；独立打开Zywina Example 1.3完整N≤500000结论与Watkins文末N=2行最大427。没有本地数学执行，没有将依赖判别式的界写成绝对界。
 - 上一条R1271已真实推送 b4bf1be619b6840498886f688980f9e5189cbfb4；此前真实pull fa35b31891db302cba2eae897b664d147b222920（2026-11-29T00:45:26Z），两README差异为空。
 - 本push规则：本地真实pull至 4088295b743060db87313f9bfa6c176ae5b9fe1a（2026-11-29T00:54:14Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1273 原整 Abel 系数、period 理想末列与完整 CM 补正图
+
+- 根复核R1233.21–22的实际全尾整性及共同单位旗标、π₀^(−a−2m)尺度与正方向额外π₀、Msat对偶和I/pI区别、ambient提升精度、Γ全部核图与P°的−35/96接触项。保留同一even-Hecke参数及跨局部因子同一组关系系数；不把显式目标的存在误作MW可达。
+- 上一条R1272已真实推送 24be6eb9dd302962e7dd3f9e13260ecdfd626909；此前两次真实pull均为 4088295b743060db87313f9bfa6c176ae5b9fe1a（2026-11-29T00:53:57Z、00:54:14Z），两README差异均为空；首次推送认证失败已修正瞬时CLI输入后真实推送成功，凭据未存文件。
+- 本push规则：本地真实pull至 76fc6aceba294a3d3c811f02f8e272d81e324022（2026-11-29T00:55:32Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
