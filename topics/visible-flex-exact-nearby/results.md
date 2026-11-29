@@ -35,3 +35,5 @@
 - [R150-LCF：真实cap局部反馈与finite193可求和右行迭代](results/R150-nonlinear-localized-cap-feedback-and-summable-finite193-cut-iteration.md)：已证明实际准入圆柱、.456/.442反馈和小独立row解；完整Newton load仍待。
 
 - [R150-RFLUX：真实外Robin与root signed通量](results/R150-finite-actual-physical-Robin-and-root-signed-flux.md)：L²行误差与两端实系数已付，完整affine/mean/low/jumps保留。
+
+- [R150-POS：实际全正体无限高能量](results/R150-finite-actual-signed-full-positive-high-energy.md)：同γ=1/64，j≥193全族、真实端点与原低补块源。
