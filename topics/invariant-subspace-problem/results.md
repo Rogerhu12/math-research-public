@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **已证明／λ=−µ整支的D列常数项α为原单位** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-lambda-minus-mu-constant-D-coefficient-zero-face-is-empty.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-lambda-minus-mu-constant-D-coefficient-zero-face-is-empty.md)：σ0面只用三原mean+完整PD；真付c后两线性恢复，24c²Le=bPe、12c²L0=−bP0及R3=6Pe+(1−12b)P0，固定7阶整数伴随非零mod5返普通常数。全部差幂/清分母回原标签保非约化厚度，不倒D、不迁κ0，0数学执行。
+
 - **已证明／Z=2、−6 活动简单零根分歧时另一简单活动 U 值为单位** — [R150-appendix-unit211-Z-two-minus-six-active-simple-zero-other-activity-nonzero-U-value.md](results/R150-appendix-unit211-Z-two-minus-six-active-simple-zero-other-activity-nonzero-U-value.md)：完整原F=l·g保一次l；C=S的三个真实读数固定同β，Q3/Q3′经QQ2整域adj返普通1。有限/∞、A−S分母的原支撑回升及全部厚度完整，故新三阶零图h=0时真付k；保持一般a_tr，不借旧W或4Z+B的单位。0数学执行。
 
 - **实测／λ=−µ全十二原来源普通返回与必要B38** — [2026-11-29-nzero-lambda-minus-mu-whole-twelve-first-pure-B38-cover-8542.md](notes/2026-11-29-nzero-lambda-minus-mu-whole-twelve-first-pure-B38-cover-8542.md)：run46316842494/job141515561437，0.414665230秒/0/RSS42440；全12/8投影先成，实际L0/Le泛gcd1后八标签回12实际分子/den，普通Kclr B46原返。去已付R8得B38次数38/39项/SHA1921c0b4，保A=D0和所有b分母纤维；0因式/域调用，不能报整λ空性。
