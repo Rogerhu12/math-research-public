@@ -431,3 +431,9 @@
 - 同一全4×4 D/H给任意双块X的完整原N二次展开；真各行P与加权N全部保，trD³=−3αDelta Z²/2的两组三角循环不可删。
 - τ(P−2N)=αDelta(3ABZ²−16α²)/(8AB)，再用τC−2τH−2Pw−mEw原同m身份和完整mean差商，得普通二次及Z逆3ABZ/(16α²)，含全厚度。
 - 此面及整个唯一2+2均未排空，S/内部和不因此全局unit；保其它原节点/Nw/物理，0数学执行，继续新原条件。
+
+2026-11-30 02:42 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 3793实际数学第1次run46296069823/job141450226552，0.114583746s/1/RSS19428，stdout0、stderr327B/bd393e99；line477把已赋值EDraw写成EDRaw，运行期NameError。
+- 完整九源checkpoint未返，不能宣称NP/Theta回mean/gcd/终端完成；保原source/input失败身份，workflow success不是数学成功。
+- root修正过严自设流程：按持续完成任务与根规12原则，仅修这个一字节实现错误，下一调用明确数学第2次，不冒称首次或parse-only，不改原目标/算法/预算；其它数学失败冻尾保。
+- 18:35:20.528859 runner真实pull读eee9f04f，两README未变已记H；继续修复完成原计算及全D-star/四邻新原条件。

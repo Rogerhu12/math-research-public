@@ -1,0 +1,50 @@
+{
+  "number": 3795,
+  "status": "runtime-identifier-case-error-after-mathematics-started",
+  "runId": 46296069823,
+  "jobId": 141450226552,
+  "mathematicalAttempt": 1,
+  "execution": {
+    "invocation": "ISP-8542-20261129-whole-affine-quadratic-nine-original-3793-first",
+    "kind": "unique-native-stdlib-first-invocation",
+    "publishedCommit": "8a06d4e86b98aa22ce7c1f966e8a7814e743863a",
+    "sourceSha256": "faf33b894e7d5783e7281133e506734956002e596a03221dae89cc3db655bbd5",
+    "sourceBytes": 21999,
+    "inputSha256": "c1da9251d0d8e6da95495a756d0542a40fd57eafb827f8025716d0fe700bdab8",
+    "inputBytes": 9073,
+    "python": "3.12.14",
+    "dependencies": "standard-library-only",
+    "innerWallLimitSeconds": 120,
+    "addressSpaceLimitBytes": 1073741824,
+    "outerWallLimitSeconds": 135,
+    "attempt": 1,
+    "rawOutputsTemporaryOnly": true,
+    "startUTC": "2026-11-29T18:35:21.640511+00:00",
+    "endUTC": "2026-11-29T18:35:21.755282+00:00",
+    "elapsedSeconds": 0.11458374599999743,
+    "returncode": 1,
+    "externalTimeout": false,
+    "peakRSSKiB": 19428,
+    "stdoutBytes": 0,
+    "stdoutSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderrBytes": 327,
+    "stderrSha256": "bd393e99569f85b31d9b3db9d2d121a2becc5aad6bb17235d1c4c8519270f884",
+    "noRestart": true,
+    "unreturnedWorkFrozen": true
+  },
+  "actualPull": {
+    "kind": "actual-actions-git-pull-rebase-rules-read",
+    "after": "eee9f04f750485fc0885c361355afbdba79d84e5",
+    "utc": "2026-11-29T18:35:20.528859+00:00",
+    "rules": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    },
+    "rulesUnchanged": true
+  },
+  "stderr": "Traceback (most recent call last):\n  File \"/tmp/isp-8542-first-runs/ISP-8542-20261129-whole-affine-quadratic-nine-original-3793-first/2026-11-29-r150-affine-D-whole-quadratic-nine-original-first-8542.py\", line 477, in <module>\n    if EDRaw != Rat(0):\n       ^^^^^\nNameError: name 'EDRaw' is not defined. Did you mean: 'EDraw'?\n",
+  "completedWholeNineCheckpoint": false,
+  "entireAffineExcluded": false,
+  "correctiveDecision": "Preserve failed bytes and receipt; fix only EDRaw to EDraw and record the next invocation honestly as mathematical attempt 2. This is implementation repair, not a verification rerun or a new-first claim.",
+  "otherFrozenMathematicalFailuresUnchanged": true
+}
