@@ -46,4 +46,4 @@ R858四真非零宽窗显式4×4矩/平滑正β付全端与长度，scaled cond�
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 352fbe8b28aa43109fc884bf4953fa21346a95e1
 <!--run83-global-positive-density-lips-->83 [实测](notes/run83-global-positive-density-lips-46220041059-1.json) 双README真pull c19b431c2838588a11897924e03d75d701df8a1b
 <!--run82-entire-periodic-temporal-lips-->82 [实测](notes/run82-entire-periodic-temporal-lips-46219235403-1.json) 双README真pull ab49dabd826c6e107211d9f6b8406b7dcd14d6b4
-<!--run86-four-window-fixed-trace-->86 [实测](notes/run86-four-window-fixed-trace-46222586566-1.json) 双README真pull 986584d780e64497cdc5c186bf0d62ecab603b7b
+<!--run86-four-window-fixed-trace-->86 [实测](notes/run86-four-window-fixed-trace-46222586566-1.json) 双README真pull e8123cdfea7c833ae3ab73db3a1c2ddd5b9b9e54
