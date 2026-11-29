@@ -370,3 +370,7 @@
 ## R833原混合g穿零相的四完整肩环带
 
 [完整16245B证明](R833-the-actual-prebent-four-shoulder-annulus-through-zero-phase.md)：原R809全混合g*在真实q_x=.43端口的两正帽肩全K*<0及非零初角II均有全解析界；固定斜材料线以O(v⁴)/det −cv³保持负Cauchy项。六控在实际ε=2^-32下量化rank，真实CK/双曲与同SE3端位贯通四肩/两帽/整lip/全宽中央。统一固定材料域包含0到某正t*，初始准确F*、强C²和片内.1821；没有把R830/831宏观相或不同域拼作它的延拓。
+
+## R832全周期精确同g直纹环带与真实整像位移
+
+[完整14641B证明](R832-exact-periodic-ruled-annulus-with-fixed-grip-and-macroscopic-motion.md)：F=P+su、P′=hu+dN给完整同g、非零负K和所有角向SE3闭周；三个互离纬度包只平移一个，以积分守恒固定h/d/λ。真实开握>.2498D、含反射全像δE>0。窄宏观ε=1的正射线全覆盖给真实Hausdorff held>.224D（>.274仅材料点），其曲率>72/S而失败厚度；小ε族reach>.039D但未付宏观。两种ε不混为一个场，两条真实非圆rim的完整两jet需非刚闭帽。
