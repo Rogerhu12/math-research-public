@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原全标量高度与有权Fermat分母相位（已证明）**：[R1300](results/R1300-original-archimedean-height-and-weighted-Fermat-cusp-denominators.md)：固定五域全部c有有效2p logB≤h(j(F))≤(2p+C log(2p))logB。c0时主Fermat相位分母满足p logB_pr≤(1+O(logp/p))logB+3log2，故非主部分承载1−(1+o(1))/p权重且非空；再有c₁0则这一部分全部ℓ≡χ_K(ℓ)(modp²)，正负皆保。两个同Std类不要求和1；原c0点次数6且不在费马直线。B未有上界，仍不排实际曲线。
+
 - **五域全部严格辛CM同余层的准确最大值（已证明）**：[R1299](results/R1299-original-exact-full-CM-congruence-modulus-in-five-Heegner-fields.md)：五域在一个绝对但非显式p₀之后，F[m]≅A_d[m] iff m|2pg，且全部同构层可严格辛。DG真实proper方程排固定有限指数；同层唯一新形式+DY强不可约降层付变化r的任意幂（含p|g），Hermite有限域/全迹矩阵刚性单付4挠。d处同一四次好模型与整centralizer付2/3乘子；反向Tate惯性给准确gcd。仍允许g=1，非整原点未排。
 
 - **五域全部奇异常素数的准确集合（已证明）**：[R1298](results/R1298-original-complete-odd-exceptional-prime-set-in-five-Heegner-fields.md)：五域同一F的全部奇异常素数在原全部p>37范围都整除pg；p>5,000,001时恰为pg的奇素因子，全部同K/同CM表示。无有理同源给不可约，含r阶幺幂元即满GL₂，Tate逐分母迫r|2pg；r自为分母仅在r>37处消费R1/R2。d11原全p模3满；g=1仍允许只异常于原p。

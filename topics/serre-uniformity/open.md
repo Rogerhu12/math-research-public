@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限素数、条件结论、低权/局部Abel/部分子群均不够。
 
-此前逐字状态在[最新open归档](open-archive-2026-11-29-before-full-CM-level.md)，沿链保全部旧公式、来源、执行pins和关闭边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+此前逐字状态在[最新open归档](open-archive-2026-11-29-before-weighted-denominators.md)，沿链保全部旧公式、来源、执行pins和关闭边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -106,13 +106,11 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7与bad Bp−7/good Bp−5下Hankel det−T
 
 [R1285](results/R1285-original-fixed-Heegner-full-symplectic-two-p-model-and-Tate-norm.md)：虚二挠h=1的五域中，同一有理扭F严格辛F[2p]≅A_d[2p]，固定CM参考Δ_A=−d³，且Δ_F=−d³B^(2p)、N_F=d²radB。原分裂分母ℓ=(s+px)²+dp²y²≥(d+1)p²−2p+1，保x≡y(2)、y≠0和同一符号。完整S3域为固定导子二环类域；非整j与惰性分母仍未排，继续消费固定标记。
 
-[R1287](results/R1287-original-fixed-Legendre-unit-line-and-first-lift.md)：五固定H的Cl(H)[p]=0，CM单位模p为Std且p>37无指数例外；同一c同时给[x_F]=c[x_A]、[1−x_F]=c[1−x_A]。真实l(u)迹式锁首提升，c=0、b=0/trace退化保全；模p²同余不推CM。
+[R1287](results/R1287-original-fixed-Legendre-unit-line-and-first-lift.md)/[R1288](results/R1288-original-fixed-Heegner-Gaussian-disks-and-denominator-Kummer.md)：五H的Cl(H)[p]=0、CM单位Std给同一c贯穿六标记和p位。Gaussian只x̄=1/2及一quartic twist，除b≠0且Trb=q_p(2)=0外至多一粗盘；b0/trace退化保全。c0小q排除须真实存在，不能把分母密度当空集。
 
-[R1288](results/R1288-original-fixed-Heegner-Gaussian-disks-and-denominator-Kummer.md)：Gaussian仅x̄=1/2及一quartic twist；除b≠0且Trb=q_p(2)=0外至多一粗盘。固定单位Kummer域给−1/＋1分母比例1/p及(3p−2)/p²。c0小q排除须真实全裂q=kp+1且3^φ(k)<q<p²，不假定其存在。
+[R1290](results/R1290-original-first-case-Fermat-tangents-and-third-digit.md)：c0的两个切线乘法类同一c₁，真实第三位给c₁Trb=4Q₂及v_p(j−1728)≥4；Trb=0≠Q₂排。c₁0正分母须ℓ≡1(modp²)或p在Fℓ为p次幂。两切线项不要求和1，全部仿射退化/尺度沿文。
 
-[R1290](results/R1290-original-first-case-Fermat-tangents-and-third-digit.md)：c0给第二标量c₁与真p³迹式，非零b时至多3剩余退化。Gaussian c₁Trb=4Q₂，v_p(j−1728)≥4；Trb=0≠Q₂全排。c₁=0正分母须ℓ≡1(modp²)或p在Fℓ为p次幂。全部原相位沿文，有限盘/密度不排全局点。
-
-[R1291](results/R1291-original-fixed-K4-Artin-line-and-Gaussian-three-disk-bound.md)：固定K₄阶有限例外外，χ=ω⁻²二商包唯一全局线；Gaussian good B_(p−3)支至多3粗盘、c0包非零。Lχ与旧单位域联合约束所有±1分母；原精确密度、Fermat三边及有限三重log沿文，不假CM行非零。whole与变化域仍开。
+[R1291](results/R1291-original-fixed-K4-Artin-line-and-Gaussian-three-disk-bound.md)：固定K₄有限例外外，χ=ω⁻²二商包唯一全局线；Gaussian good支至多3盘，c0包非零。Lχ联合旧单位域筛所有±1分母；精确密度、三边/三重log及标记沿文，不假CM行非零，whole与变化域仍开。
 
 [R1293](results/R1293-original-fixed-signed-two-division-field-and-effective-disjoint-discriminant.md)/[R1295](results/R1295-original-weight-one-Sturm-and-nearly-linear-two-division-discriminant.md)：p≡1(3)、任意j、实/虚及偶D₂均保。异域k₂≠k_N有有效|D₂|≫p/√loglog(3p)：两真权一θ在固定共级上除2平方后Sturm给三轮换/惰性q≤指数/12，原SS排q=p，Hasse给p≤2√q。固定任意k₂后大p只余五个纠缠域；全部层/常数及旧KW界沿两文，变化D₂和五域自身仍开。
 
@@ -121,6 +119,8 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7与bad Bp−7/good Bp−5下Hankel det−T
 [R1298](results/R1298-original-complete-odd-exceptional-prime-set-in-five-Heegner-fields.md)：五域同一F的全部奇异常素数在原全部p>37范围都整除pg；p>5,000,001时恰为pg的奇素因子，全部同K/同CM表示。无有理同源给不可约，含r阶幺幂元即满GL₂，Tate逐分母迫r|2pg；r自为分母仅在r>37处消费R1/R2。d11原全p模3满；g=1仍允许只异常于原p。
 
 [R1299](results/R1299-original-exact-full-CM-congruence-modulus-in-five-Heegner-fields.md)：五域在一个绝对但非显式p₀之后，F[m]≅A_d[m] iff m|2pg，且全部同构层可严格辛。DG真实proper方程排固定有限指数；同层唯一新形式+DY强不可约降层付变化r的任意幂（含p|g），Hermite有限域/全迹矩阵刚性单付4挠。d处同一四次好模型与整centralizer付2/3乘子；反向Tate惯性给准确gcd。仍允许g=1，非整原点未排。
+
+[R1300](results/R1300-original-archimedean-height-and-weighted-Fermat-cusp-denominators.md)：固定五域全部c有有效2p logB≤h(j(F))≤(2p+C log(2p))logB。c0时主Fermat相位分母满足p logB_pr≤(1+O(logp/p))logB+3log2，故非主部分承载1−(1+o(1))/p权重且非空；再有c₁0则这一部分全部ℓ≡χ_K(ℓ)(modp²)，正负皆保。两个同Std类不要求和1；原c0点次数6且不在费马直线。B未有上界，仍不排实际曲线。
 
 ## O4：同一actual格、完整MW与指定CM盘
 
