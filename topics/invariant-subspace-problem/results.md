@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- 2026-11-29｜[完整四 NP 的新 C7、CNP–C7 同 λ 四标量与十原来源](results/R150-appendix-unit211-W-b0-f-zero-new-C7-CNP-same-lambda-four-scalars-and-ten-original-model.md)：C7=BoRe−BeRo 消去同一 σ，保全部四原及零头，次数≤7；与 CNP 在真均值首一 λ² 环境给完整四列和四必要标量。两 Pjet 差商、十原乘子及全 σ 四元环境均准确保留，无计算、非零或排空预记。
+
 - 2026-11-29｜[显式奇阶整数费用与增长次数的真实尾幂](results/R12-appendix-explicit-integer-odd-order-cost-and-growing-actual-tail-powers.md)：完整有限除法给 Ck≤2(2k+3)^[2^(k+1)(k²+k+2)+1]；直接 Gamma 向量界支付移动幂。实 θ、k≤(1/2−ε)log₂L 时，完整原来源必须满足 log||Y_L||≳16^L/2^k−O(k⁴)。没有把未知一般分母冒充纯尾。
 
 - 2026-11-29｜[整 Gν 新输入的十二列、三十二个普通 NP 必要式及唯一资源边界](results/R150-appendix-unit211-W-b0-f-zero-Gnu-zero-complete-twelve-columns-thirty-two-original-NP-minors-and-same-k-budget-boundary.md)：唯一实际运行 120.0816 秒／SIGALRM，十二列与全部三十二式完成九原返回；仅首个 Pe norm 的61次首一化返回，首次联合 gcd 未返。无纯 e cover、整域终端、有限权界或排空；完整未返回尾冻结。
