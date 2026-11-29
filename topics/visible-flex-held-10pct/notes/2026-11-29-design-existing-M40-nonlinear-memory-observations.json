@@ -1,0 +1,120 @@
+{
+  "kind": "existing_M40_nonlinear_phase_memory_observation_and_original_M48_payload_inventory",
+  "utc": "2026-11-29T04:10:07.338191+00:00",
+  "original_scalar_alignment_report": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-existing-RHS-memory-observations-20261129-a/report.json",
+    "sha256": "6fc9c0a9a07c315e241222a7573c809d5a405109665bdab6c9ad78a981398218",
+    "bytes": 65431
+  },
+  "original_source_refs": [
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/exception_safe_radial_batches.py",
+      "sha256": "2d2b413a46a23882341a4d5cac7ce2bc2c44c8444129d322d898288597c2c7a7",
+      "bytes": 5544
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_complete_jacobian_lifetime_driver.py",
+      "sha256": "898f87f9001d932a30ed67156af58b15bb08074e380a6a78179d196f387fa50c",
+      "bytes": 9942
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/material_core_evaluate_cache.py",
+      "sha256": "da329956d8c5a61728d6baffd3e263522b1296467bd8477392fa6107eb5ef217",
+      "bytes": 7790
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/plateau/exact_core_lift.py",
+      "sha256": "28936553078df9d1a2c6486fab1613c20fd7cfdb9b4134d4c95e1d60fa5623f5",
+      "bytes": 3021
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_transfer/material_flattened_support_core.py",
+      "sha256": "1d655f2bdad53e1d320c1115a9873abe399a9b7ba930722c415d02dedb9b1f20",
+      "bytes": 19313
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/multistage-source/scripts/950f-prefix-adaptive-chart-bvp-v2.py",
+      "sha256": "958a9e2e428f8d64dfc786bed515bad77a208433fa16af7cbbe6f03b1bcc7ebe",
+      "bytes": 19011
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/multistage-source/scripts/950f-prefix-warped-bvp.py",
+      "sha256": "eb70e36397ea47638e042e7f2ef465ccef30cd853342adf049c2e3718261ac70",
+      "bytes": 19466
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/multistage-source/notes/fixed_metric_mode3_bvp.py",
+      "sha256": "e2e5cf08339c82fac24ef296dc721cec4e43852d2a6d963721ce69a1d8d7a11c",
+      "bytes": 22225
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/multistage-source/repro/source-root/topics/large-amplitude-twist-flex/scripts/curve_stable_prefix_bvp.py",
+      "sha256": "e621ee2e9e8a706332b3839122a8ec57e1c5c2cfe82a48a759dcdad0548c54b2",
+      "bytes": 36488
+    }
+  ],
+  "actual_completed_M40_observer_samples": 295,
+  "actual_full_RHS_intervals": 29,
+  "actual_BC_intervals": 8,
+  "all_37_original_exception_fields_null": true,
+  "RHS_sample_count": 94,
+  "BC_sample_count": 0,
+  "largest_sampled_full_RHS_whole_process_RSS": {
+    "utc": "2026-11-29T03:07:51.299970+00:00",
+    "identity": {
+      "pid": 5,
+      "state": "R",
+      "ppid": 2,
+      "pgid": 5,
+      "sid": 5,
+      "start_ticks": 3478689,
+      "uid": 1000
+    },
+    "VmRSS_bytes": 364736512,
+    "RssAnon_bytes": 344805376,
+    "RssFile_bytes": 19931136,
+    "VmHWM_bytes": 1782935552
+  },
+  "corresponding_RHS_ordinal": 22,
+  "cumulative_process_HWM_KiB_through_first_five_RHS": 187072,
+  "later_cumulative_HWM_includes_QR_and_is_not_RHS_only": true,
+  "source_derived_array_payload_inventory": {
+    "target_M": 48,
+    "actual_requested_angular_N": 1536,
+    "initial_N_from_original_max2048_128M": 6144,
+    "radial_block": 8,
+    "actual_longdouble_itemsize_bytes": 16,
+    "complete_rhs_output_shape": [
+      145,
+      1579
+    ],
+    "complete_rhs_output_bytes": 1831640,
+    "one_longdouble_frame_vector_shape": [
+      8,
+      1536,
+      3
+    ],
+    "one_longdouble_frame_vector_bytes": 589824,
+    "one_float64_geo_vector_bytes": 294912,
+    "complete_three_production_basis_arrays_bytes": 16035840,
+    "complete_three_initial_basis_arrays_bytes": 64143360,
+    "initial_project_B_squared_temporary_bytes": 21381120,
+    "complete_initial_three_parameter_jets_bytes": 21233664,
+    "one_initial_memo_entry_major_arrays_and_theta_keys_bytes": 22020096,
+    "one_production_memo_entry_major_arrays_and_theta_keys_bytes": 5505024,
+    "all_values_are_array_payloads_not_peak_RSS_guarantees": true
+  },
+  "source_facts": [
+    "The outer split_rhs allocates one complete output then calls every original radial block of at most eight; finally GC preserves the original return or exception.",
+    "The exact-lift geometry core.evaluate receives the static angular vector of length N, not the radial-by-angle product.",
+    "The original full unlifted initial still evaluates N=max(2048,128M), builds all three basis arrays and computes the complete initial parameter Jacobian.",
+    "The per-core memo retains at most two entries and 128 MiB, but a miss computes and clones the complete new entry before eviction; the cap does not bound that transient clone.",
+    "A nonlinear parameter change can overlap previous core/Flow data with newly built initial data until original references and the per-batch collection release them.",
+    "The original material integral row adapter bounds each inner Gauss query while keeping the complete outer output/caches; it does not remove complete basis or memo arrays."
+  ],
+  "conclusion": "No smaller guaranteed nonlinear process upper bound is established by these sparse samples and component payloads. Keep the complete 1 GiB nonlinear allowance; no RAM budget was lowered by this investigation.",
+  "new_core_RHS_J_BVP_or_old_fixture_calls": 0,
+  "resource_budget_changed": false,
+  "current_M48_live_entry_changed": false,
+  "current_live_tool_session_id": 71434
+}

@@ -16,3 +16,8 @@
 ## 2026-11-29 04:16 UTC — Astra-held10-7c4e33ee-20261128 — 完整M48增量QR生产求解真实启动
 
 [完整M48增量QR生产求解真实启动](notes/2026-11-29-design-M48-incremental-full-J-actual-start.md)：71434于04:06:06.905159实际启动PID/PGID/SID6/start3948850，247绑定command62bce；原1579×145/48p/47scale initial3fdb和全部科学参数不变。入口RAM5171007488/盘18456944640B真通过独立完整预算；只实际start，不冒完整J/QR或最终接受。
+
+
+## 2026-11-29 04:16 UTC — Astra-held10-7c4e33ee-20261128 — 已有M40完整非线性调用的内存范围核查
+
+[已有M40完整非线性调用的内存范围核查](notes/2026-11-29-design-existing-M40-nonlinear-memory-observations.md)：只读295进程样本与29RHS/8BC原阶段，94样本落RHS内，最大364736512B而短BC无样本。完整两trace/report均保存；稀疏样本与memo常驻上限都不证明瞬时峰，原1GiB nonlinear不降，也未重算核心/旧样例。

@@ -4,7 +4,7 @@
 
 ## 1. 授权、规则与完成门
 
-- 最近实际pull后双README已读锚 `9bdb99cc5f450a11138826e9ca67d45ecb82b301`（2026-11-29 04:16 UTC）。
+- 最近实际pull后双README已读锚 `2fce68f11dd09c28cd3be5cd3bc7a6e1b3e7d70f`（2026-11-29 04:16 UTC）。
 - 私库03:47:01.955107实际pull已读8dcadd0a5c86b41a51d908fb01ad1ba497814fbf、双README空diff；QUEUE仍本会话/2026-11-29进行中；最迟04:47 UTC再pull。
 - 每结论单push；每push前pull/rebase核根/题README，只读差异立刻执行并记锚；两库至少每小时pull，NFF立即循环不force。PAT只CLI。H<10KB/单MD<100KB/课题<200MB。§15科学数组不进Git/Release；§12不加审批/重复门；§16新agent明确gpt-6.2-astra/ultra/forknone。API403不换端点，CLI Git正常。
 - 完成须同完整g/参数/t域闭连通C²嵌入连续族；D=diamF0，H含内点/径≥.2D/逐点固定；不对齐δhold≥.1D、全E3 δE>0、全时reach≥.03D、全域全时metric≤1e−6；同g空间/频率/时间精化至机器或求解容差、多t小网格、明确严格存在差距，再提高比例。两δ可异时；λ<1/有限pair/条件命题不算。
@@ -18,6 +18,8 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129，独占070
 前M48 a端口因N512≤4×48×3真拒，b按原while倍增N1024，于03:24:04.887304 owner真0；全部48模式port e60ad295…且参数/cut/前40模式和slopes实际逐字同。原toolhandle未保，不能冒新tool0。原3GiB分段候补12413准确nonce撤销/fe8fc7真4无child；独立b据旧真实峰改1GiB过程+512MiB工程门、非峰保证，后继BVP原预算未改。
 
 完整old I121/J121×40：27197真0，27.3831s/203376KiB；完整new I145/J145×48：96339真0，36.0293s/262352KiB；全transfer50195/83859d真0，03:35:13.738965/58.9224s/326308KiB。全部1579旧节点、全物理quintic/参数/scale/共同mean/参考补偿系数1保持；102×4640完整六jet实际门通过，不作连续证书。transfer dc557266…/initial3fdb8bd1…，明确accepted_bvp=false。λ=.256、tol2e−7、RHS8、原BC/metric门均不改。
+
+[已结束M40内存只读核查](notes/2026-11-29-design-existing-M40-nonlinear-memory-observations.md)：29RHS/8BC与295样本，RHS最大样本364736512B，不是瞬时峰；原1GiB nonlinear保持。
 
 M40最终30122/cde615真0：1579点RMS1.9916984393790988e−7/physicalBC9.444048874635187e−13过，3306×1936全metric1.2172887152626452e−6失败且原gate真拒。两factor/五solve/三Newton；第二新mesh完整J原装配QR。最终run8d35/raw7e45/physical6b1c已保存，仅作明确未接受升模初猜，不作accepted割线/DN锚。
 
