@@ -203,3 +203,7 @@
 ### R295§23：十六个真实17环面轨平均的完整非零标量
 
 ρ₁₃与μ₆生成真实18元范数一环面；每个完整壳C_kS=κ_kS，稳定17整格给κ_k≡1，全部κ在K(ζ₁₇)成真实共轭。壳内三个μ₆小轨仍不能逐一消去。 [同编号全文](results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。
+
+### R1077§12：真实未分歧第二槽、全窗BV与第一层正则携带
+
+先核纯F₂的H²为零，再以真exp(u logT)给物理非退化配对；完整正则项与第二层余窗恰回同一原a₂，不以裸固定梯度替代native。 [同编号全文](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。

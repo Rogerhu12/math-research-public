@@ -9,7 +9,7 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-e63-and-original-s.md)保至 R1067§154、R1073§46、R1076§17 及所有旧归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)。
 
-- 最新实际pull --rebase：公开04:11:50 UTC/main 438089a2c3b0cb34efcf04ef064d0f2968c13b9c（2026-11-29），私库04:12:01 UTC/main 7008dea1a124d29ac4aa99c963dedec5c37c0e15（2026-11-29）。
+- 最新实际pull --rebase：公开04:16:48 UTC/main caf03cfc274035f49e5e4be02d5c988412785033（2026-11-29），私库04:15:55 UTC/main a7b7aa30c5f1f0cc8c6370d5fea42914a912ce5f（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse，后续pull不加depth1。Git元数据现为持久目录 /workspace/scratch/0b097461a16b/rank2-git-20261129-0356/{public,private}。03:52重启后，重新部分克隆的3431/3选中文件与工作树逐字全同，再正常pull；无未推结论丢失。完整环境及此前研究状态保于 [逐字前态](notes/2026-11-29-handoff-before-full-translates.md)，恢复链见 [环境记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。本地只做文本/哈希/语法，勿手删packs；不入可重算输出。
 
@@ -24,11 +24,9 @@ R1067旧卷与所有公式见上档。§§128–140 [完整双矩与真比较](r
 
 ## 新固定 E63 输入与未闭主桥
 
-R1077已登记至§11，全文见 [E63完整源](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。
-
-E63:y²=x³+63 的(1,8)、(−3,6)由5/11二下降独立；κ=2−δ，D=4δ⁴κbarκ=252，h=D/κ。新结论按R1077同编号逐节登记，普通全纤维新稿继续核验；不把条件接口当主结论。
-完整ε63含2、δ、κ、barκ；六次运输及全球通常fullSelmer维s≥2、坏s≥4保全，253平滑与真实JLK行列式给原六BU行，CB8给两原角局部I^(s−1)。R_h(X)=Σ648 ε_h(B)/(X−x(B)³)，ξ=(2−6δ)/7：原CW1给R_h(ξ)=0；真实二型Hecke格和的Euler非零给R′_h(ξ)≠0。
-纯κ投影本身与原源有限C角色不同，Hom_C=0；不能偷换。真实双源K2恒等保持C：Xκ_*π_*{V,F2}=−Xκ_*{V_h,WλVκ}。固定中性Cauchy权给Σ ε_h(B)gκ(B)/(x(B)³−ξ)=−6x_U²y_U R′_h(ξ)≠0。但CDκ使单槽native部分仍零，非零可在其余p-Δ角。普通全a逆点投影已给七列真核，I⁴保最后两格；改三阶y极/四权给准确−20κ⁻³J5a_p²(1−a_p)CW1(T⁻²eτV)。前像原Zp整，非零仍缺；辅助未分歧u只作真实物理探针。
+R1077已登记至§12，全文见 [E63完整源](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。
+E63两点由5/11二下降独立；κ=2−δ、D=252、h=D/κ。完整ε63、253平滑、真实θ、usual全Selmer s≥2且坏s≥4保全；JLK两变量及局部整基给两位真实I^s，不借全域自由假设。固定R_h(ξ)=0、R′_h(ξ)≠0，全部π/β纤维与κ²四十二标记已付；固定Cauchy全矩不得代原单槽。
+纯F₂的H²先严格为零，再用真实exp(u logT)读取未分歧配对；完整regular携带只回原a₂。三阶极给−20κ⁻³J5a_p²(1−a_p)CW1(T⁻²eτV)，该中央非零仍缺。
 
 ## 原 S 的独立直接门
 

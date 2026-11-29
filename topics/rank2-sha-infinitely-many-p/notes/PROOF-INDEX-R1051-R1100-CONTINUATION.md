@@ -689,3 +689,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1078§3：完整HF₂行的实际零与普通Witt余项
 
 实际r_A保整个E2平移，完整12点HF2行先重标再ΣT2=0而严格归零；V3其余两行及V4/V5的étale/Fermat项完整保留。 [同编号全文](../results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
+
+### R1077§12：真实未分歧第二槽、全窗BV与第一层正则携带
+
+先核纯F₂的H²为零，再以真exp(u logT)给物理非退化配对；完整正则项与第二层余窗恰回同一原a₂，不以裸固定梯度替代native。 [同编号全文](../results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。
