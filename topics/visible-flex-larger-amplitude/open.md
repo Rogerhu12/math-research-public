@@ -110,6 +110,7 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 - [R815](results/R815-full-phase-common-end-poses-on-the-complete-rectifying-middle.md)已付原两g全宏观中央；[R818](results/R818-macroscopic-central-inflections-on-the-correct-elliptic-branches-and-full-shoulder-support.md)再付实际正K边界分支、整肩有向凸包与真实双边traction支持判据。[R819](results/R819-single-core-axis-negative-shoulder-chord-and-relative-Gram-obstruction.md)排该特定单轴整体组合：实际弦>.370而原整肩长<.329，任何保端接合Gram>.264。72全部源参保未运行；73必须改变中央真实位置/多轴，并真付两肩Gauss/空间pose/全厚。
 - [R817](results/R817-finite-angular-spectrum-rigidity-and-tilt-transfer-bound.md)对任意正C¹径向E排精确D=0的有限物理Fourier高度及71有限warp-sector，保完整外rim和复系数/零点；一般无限谱必须付真实高模→2模二次传输。71按原正容差完整实际Gram运行，精确全角解改用真正无限模相互作用。
 - [R820](results/R820-eccentric-cap-and-inclined-grip-force-positive-whole-shape-distance.md)对R680原实际全场付连续δE>0含反射；其D/握/held/reach已付但g_rr仍依角。R816/71必须在自身真实场证明运动盘水平宽度、深层净空和两个孤立圆柱截层，才能复用配准排除，不授旧几何。
+- [R821](results/R821-full-angular-Codazzi-elimination-and-finite-tilt-cap-closure.md)全部物理角模的Codazzi与真双rim矩、热核、均值费用和有限tilt已显式；正反号真内packet可精确平衡均值闭合。74必须实际解剩余零均值Gauss并同时付正radicand、有限角及整个闭球，线性消去不授非线性逆。
 - 原43/44取消而坐标失存；63/64保原后缀预算，旧同点未返与新零场明确区分。其他原活动计算及完整末验证按HANDOFF继续，不以子问题或局部返回收尾。
 
 全部几何比例、一个固定g、全域1e−6与原输入的空间/频率/时间精化必须在同一个闭场上同时成立；未做到时接着下一个真实欠项。根§15保源参/run/整身份和必要结论，不以保存raw代替解题。

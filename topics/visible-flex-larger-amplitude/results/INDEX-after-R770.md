@@ -262,3 +262,7 @@
 ## R820：原R680完整连续闭面在全部E(3)下严格不全等
 
 [完整9581B证明](R820-eccentric-cap-and-inclined-grip-force-positive-whole-shape-distance.md)从真距离卷积Jensen等号证唯一平面，大环水平直径排入运动盘；最低球点与真深层截盘重心锁全部平面对齐，两个隔离真倾圆柱截层排最后恒等/反射。紧性给原完整面δE>0，和原.3024 held、.201握、reach≥.03/D<1同场；原角变g_rr仍非共度量。R816只能在自身真实几何条件成立后复用，未授当前71。
+
+## R821：全物理角域的Codazzi消去、真实帽矩与有限倾转
+
+[完整14425B证明](R821-full-angular-Codazzi-elimination-and-finite-tilt-cap-closure.md)在一个固定E上付两线性Codazzi、所有非零角rim矩与高模真反向热核；真实均值原始积分有严格正负packet，单正幅比可付内圈均值闭合。有限tilt为不除w的全积分；真SO(3)曲率仅eG、整Cartesian两端发展/三Gram/六jet有量化费用。剩真实零均值Gauss、有限角/正支/全几何未解，74保持真正全角尾和同一场。
