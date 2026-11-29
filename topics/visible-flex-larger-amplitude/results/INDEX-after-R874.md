@@ -329,3 +329,5 @@
 - [R943](R943-exact-positive-shoulders-amplify-the-cap-pulse-in-world-position.md)：精确原正K肩必须放大真实帽一阶脉冲；归一化世界位移不一致紧，非全强C²存在性否定。
 
 - 116：[官方三家错误与完整原身份](../notes/2026-11-29-run116-official-terminal-and-three-original-family-errors.json)，实际0/18、0/9、0/207、0/21；双进程exit0不冒科学成功，继续原预算修复。
+
+- 116修复：[同完整交付](../computations/run116-signed-area-normal-spheres-delivery.json)，正速度/共二阶jet物理前缀及真实括区逆，仍原18/9固定/207相21网；旧实际失败与未安装版本完整保。

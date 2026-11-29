@@ -289,3 +289,9 @@ Root核官方job及7894B完整原note：source1a7d6bfeae9949f7ceeca2f9b27dfa9aa1
 35份历史交付/源角色/依赖索引仅去JSON字符串外ASCII空白，原数值拼写、所有字段/转义/词序及历史完整源参身份逐字保；真正参数、参数binding、请求、科学源、科学报告和被拒36原报告均不动。原/新每件完整Git、SHA256、字节见notes/2026-11-29-lossless-historical-delivery-format-35.json。gross节省133643B，审计13995B，净119648B。已对固定main2dfb4a14547601fff92d532d496816c02aeb27b2的全部1796 workflow完整on事件核匹配，35路径不触任一main科学任务；无更改触发规则。
 
 本条公共Actions真实CLI pull于2026-11-29T11:02:11.384017+00:00至8b80e9eb0dc52c4bef061c79febd6cf052635b01后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 run116-positive-prefix-full-repair — Astra-larger-e4e2a2bf-20261126
+
+原116三家递增坐标失败及原完整run/source/全部10源身份已保存。此次唯一科学更改geometry17705B/SHAe49f315c4a9946719ff408753b1ca860949e0dce7cbfb0bf70f4add5d6772302：在原真实材料切点构造共享C²节点jet的Bernstein速度/同一原函数，六控制都夹在各格真实端速之间，正纵/帽速保持；真实lobe端比例正映射保两端二阶jet。两原前缀各用1601真材料点只括区起猜，至多8步带括区Newton及58次二分按浮点精度结束；不排序真实纵坐标、不用固定3步逆残差冒同场六jet。其余9科学、原3家18阶段、9次固定17/33/65与独立CK1/1.5/2、207末相21整网、全部18参数等级预算不变，22全绑定在同路径request/manifest。前15721未安装版与全部失败版本明确保prepared历史。正常push一次触发原116workflow，以新实际source/run/PID记本次完整实体；源码检查不冒科学结果。
+
+本条公共Actions真实CLI pull于2026-11-29T11:02:15.875766+00:00至8c8e69c5aef54c2bef31b968b3f46792ebd0c581后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

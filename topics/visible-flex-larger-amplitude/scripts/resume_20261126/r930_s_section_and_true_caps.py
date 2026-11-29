@@ -1,8 +1,8 @@
 """The R930 physical S section, stopped radial profile and the actual two cap maps."""
 from functools import lru_cache
-from scipy.interpolate import PchipInterpolator
+from scipy.interpolate import BPoly, PchipInterpolator
 import numpy as np
-from r915_mirror_geometry_and_cap_arch import Integral, step, softclock, turn_angle
+from r915_mirror_geometry_and_cap_arch import step, softclock, turn_angle
 
 B, Z, U, RHO, EASE = .025, 7.6, 6.7, 1.02, 1.e-6
 L = U + RHO*np.pi/2 + EASE
@@ -85,6 +85,69 @@ def radial_complement(u):
     return .008*step((L-u)/L)+(1-2*.008/np.pi)*turn_angle(remain,RHO,EASE,np.pi/2)
 
 
+
+class Integral:
+    """One C2 Bernstein velocity on the real material cells and its primitive."""
+    def __init__(self, cuts, function, rest, density):
+        cuts=np.unique(cuts)
+        cells=[np.linspace(a,b,max(8,int(np.ceil((b-a)/density))+1))
+               for a,b in zip(cuts[:-1],cuts[1:])]
+        self.nodes=np.concatenate([cells[0]]+[cell[1:] for cell in cells[1:]])
+        x=self.nodes; h=np.diff(x); values=function(x)
+        # Work on the actual grid. A short easing cell must not supply a
+        # dimensionless two-jet to an adjacent long cell.
+        first=PchipInterpolator(x,values,axis=0)(x,1)
+        secant=np.diff(values,axis=0)/h[:,None]
+        second=np.zeros_like(values)
+        second[1:-1]=2*np.diff(secant,axis=0)/(h[1:]+h[:-1])[:,None]
+        second[[0,-1]]=second[[1,-2]]
+        fixed=np.isin(x,rest)
+        first[fixed]=0.;second[fixed]=0.
+        # Clamp the common nodal jets, not separately the two one-sided
+        # polynomials. All six controls of every component lie between the
+        # two real physical endpoint speeds, so positive rates stay positive.
+        factor=np.ones_like(values)
+        left=np.minimum(values[:-1],values[1:])
+        right=np.maximum(values[:-1],values[1:])
+        for side,span in ((slice(None,-1),h[:,None]),(slice(1,None),-h[:,None])):
+            for delta in (span*first[side]/5,
+                          2*span*first[side]/5+span**2*second[side]/20):
+                share=np.ones_like(delta)
+                np.divide(right-values[side],delta,out=share,where=delta>0)
+                np.divide(left-values[side],delta,out=share,where=delta<0)
+                factor[side]=np.minimum(factor[side],share)
+        first*=factor;second*=factor
+        h=h[:,None]
+        controls=np.stack((values[:-1],values[:-1]+h*first[:-1]/5,
+                           values[:-1]+2*h*first[:-1]/5+h*h*second[:-1]/20,
+                           values[1:]-2*h*first[1:]/5+h*h*second[1:]/20,
+                           values[1:]-h*first[1:]/5,values[1:]))
+        self.velocity=BPoly(controls,x,extrapolate=False)
+        self.primitive=self.velocity.antiderivative()
+        self.total=self.primitive(x[-1])
+
+    def get(self,x,order=0):
+        x=np.clip(np.asarray(x,dtype=float),self.nodes[0],self.nodes[-1])
+        if order==0:return self.primitive(x)
+        return self.velocity(x,nu=order-1)
+
+
+def closed_prefix_fraction(z,ratio,order):
+    """Rescale one positive cap primitive to its measured same-lobe end."""
+    shoulder=np.minimum(.2,.5*ratio)
+    near=np.minimum(z,1-z)
+    w=np.clip(near/shoulder,0.,1.)
+    if order==0:
+        half=np.where(near<shoulder,shoulder*w**4*(2.5-3*w+w*w),
+                      near-shoulder/2)/(1-shoulder)
+        turn=np.where(z<=.5,half,1-half)
+        return z+(ratio-1)*turn
+    if order==1:
+        return 1+(ratio-1)*step(w)/(1-shoulder)
+    return ((ratio-1)*np.where(z<=.5,1.,-1.)*
+            (30*w*w*(1-w)**2)/(shoulder*(1-shoulder)))
+
+
 class Geometry:
     def __init__(self,level):
         self.level=int(level)
@@ -105,9 +168,12 @@ class Geometry:
         self.side=2*TURN+2*(Z+self.end.total[1])
         self.period=4*self.sh+2*self.side
         self.arcmarks=self.orig.get(self.marks)[:,1]
-        axis=np.unique(np.r_[self.marks,np.linspace(0.,START[-1],1601)])
-        self.invs=PchipInterpolator(self.orig.get(axis)[:,1],axis)
-        self.inve=PchipInterpolator(self.cap_prefix(axis,0.)[:,0],axis)
+        axis=np.linspace(0.,START[-1],1601)
+        self.native_axis=axis
+        self.arc_ordinates=self.orig.get(axis)[:,1]
+        self.cap_ordinates=self.cap_prefix(axis,0.)[:,0]
+        self.invs=PchipInterpolator(self.arc_ordinates,axis)
+        self.inve=PchipInterpolator(self.cap_ordinates,axis)
 
     @lru_cache(maxsize=16)
     def half(self,t):
@@ -115,33 +181,80 @@ class Geometry:
         def vel(v):
             q,dq,dx,ds,large=angular(v); p,_=pulse(q,large)
             qt=rotated(q,p,tau); ex=dx+self.de*np.cos(q)*dq
-            return np.stack((dx,ds,np.cos(qt)*ds,np.sin(qt)*ds,
+            xm=dx if tau==0. else np.cos(qt)*ds
+            return np.stack((dx,ds,xm,np.sin(qt)*ds,
                              np.cos(tau*p)*ex,np.sin(tau*p)*ex),axis=-1)
-        return Integral(self.marks,vel,START,self.h)
+        h=Integral(self.marks,vel,START,self.h)
+        h.lobe_marks=START[[0,4,6,7]]
+        h.lobe_values=h.get(h.lobe_marks)[:,[2,4]]
+        return h
 
     def cap_prefix(self,v,t,order=0):
-        v=np.asarray(v); h=self.half(float(t)); x=np.clip(v/MAIN_END,0.,1.)
-        if order==0: weight=step(x)
-        elif order==1: weight=30*x**2*(1-x)**2/MAIN_END
-        elif order==2: weight=60*x*(1-x)*(1-2*x)/MAIN_END**2
-        else: raise ValueError('unsupported cap jet')
-        # Exact lobe caps and middle have a common end shortening.
-        out=h.get(v,order)[...,4:6].copy()
-        out[...,0]+=(h.total[2]-h.total[4])*weight
-        return out
+        v=np.asarray(v); h=self.half(float(t))
+        row=h.get(v,order)[...,4:6].copy()
+        idx=np.clip(np.searchsorted(h.lobe_marks[1:],v,side='right'),0,2)
+        lo=h.lobe_values[idx];hi=h.lobe_values[idx+1]
+        length=hi[...,1]-lo[...,1]
+        ratio=(hi[...,0]-lo[...,0])/length
+        raw=h.get(v)[...,4] if order else row[...,0]
+        z=np.clip((raw-lo[...,1])/length,0.,1.)
+        if order==0:
+            row[...,0]=lo[...,0]+length*closed_prefix_fraction(z,ratio,0)
+        elif order==1:
+            row[...,0]*=closed_prefix_fraction(z,ratio,1)
+        elif order==2:
+            dx=h.get(v,1)[...,4]
+            row[...,0]=(closed_prefix_fraction(z,ratio,1)*row[...,0]+
+                        closed_prefix_fraction(z,ratio,2)*dx**2/length)
+        else:
+            raise ValueError('unsupported cap jet')
+        return row
 
     def native(self,goal,cap=False,strict=False):
         goal=np.maximum(0.,np.asarray(goal)); bound=self.xe if cap else self.sh
         aim=np.minimum(bound,goal)
         if strict and np.max(goal)>bound+1.e-7:raise ValueError('material label outside long graph')
-        v=(self.inve if cap else self.invs)(aim)
-        for _ in range(3):
+        # Uniform material lookup only supplies adjacent bounds and an initial
+        # guess. Every trial and every derivative uses the actual primitive.
+        shape=aim.shape; target=aim.ravel()
+        ordinate=self.cap_ordinates if cap else self.arc_ordinates
+        cell=np.clip(np.searchsorted(ordinate,target,side='right')-1,0,len(ordinate)-2)
+        low=self.native_axis[cell].copy();high=self.native_axis[cell+1].copy()
+        guess=(self.inve if cap else self.invs)(target)
+        v=np.clip(guess,low,high)
+        active=np.arange(len(target))
+        for iteration in range(66):
+            if not len(active):break
+            a=active; x=v[a]
             if cap:
-                val=self.cap_prefix(v,0.)[...,0]; slope=self.cap_prefix(v,0.,1)[...,0]
+                value=self.cap_prefix(x,0.)[:,0]
+                speed=self.cap_prefix(x,0.,1)[:,0]
             else:
-                val=self.orig.get(v)[...,1];slope=self.orig.get(v,1)[...,1]
-            v=np.clip(v-(val-aim)/slope,0.,START[-1])
-        return v
+                value=self.orig.get(x)[:,1]
+                speed=self.orig.get(x,1)[:,1]
+            residual=value-target[a]
+            low[a]=np.where(residual<0,x,low[a])
+            high[a]=np.where(residual>0,x,high[a])
+            step_x=residual/speed
+            tol=4*np.spacing(np.maximum(1.,abs(x)))
+            resolved=(residual==0)|(high[a]-low[a]<=tol)
+            # An in-bracket Newton step only counts as resolved when its own
+            # material size is at rounding scale as well as its ordinate gap.
+            resolved|=(abs(step_x)<=tol)&(abs(residual)<=4*np.spacing(np.maximum(1.,abs(target[a]))))
+            if np.any(resolved):
+                narrow=resolved&(high[a]-low[a]<=tol)&(residual!=0)
+                v[a[narrow]]=(low[a[narrow]]+high[a[narrow]])/2
+            alive=~resolved; active=a[alive]
+            if len(active):
+                lo,hi=low[active],high[active]; mid=lo+(hi-lo)/2
+                proposed=x[alive]-step_x[alive]
+                good=(proposed>lo)&(proposed<hi)&(iteration<8)
+                v[active]=np.where(good,proposed,mid)
+        # After the eight safeguarded Newton trials the remaining iterations
+        # are bisections of one of 1600 cells, below a binary64 material ulp.
+        v=np.where(target<=ordinate[0],self.native_axis[0],v)
+        v=np.where(target>=ordinate[-1],self.native_axis[-1],v)
+        return v.reshape(shape)
 
     def positive_arm(self,s,t):
         s=np.asarray(s); v=self.native(abs(s)); sign=np.sign(s)
