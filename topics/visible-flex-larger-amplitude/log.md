@@ -43,3 +43,7 @@ root另取官方jobs确认141167560617 completed/cancelled、科学step仍in_pro
 root亲读13290B全证明及7274B几何源；核真实径向长21.3使短路不能触帽、H≥cos(.01u)球面长度比较、可数excursion绝对连续替换，以及同一两帽姿态的全mixed弦平方预算。原guide的normal管/D/grip/held与未知等距肩范围分开；这只是完整必要子集，R898/R903继续给真正Cauchy约束。所有旧否定不扩到新输入。
 
 06:58:30实际git pull再遇No usable execution environment；06:59新环境可用而原临时clone已丢，重新隔离partial clone并真实pull至87e8ae056dc5527f3ffdc35832b5de4662bd9eb2，07:01:18核回执两README原blob未变。中间无新的API main写入；恢复CLI推。另如实记录：子任务在06:59:29–07:00:29窗口对104七个与107八个新.py做了额外本地ast.parse，十五返回exit0、未运行模块/科学输入、无输出文件；已明确停止这类额外准入，不将其作科学/可用性验证或发布门，原Actions全部预算保持。具体范围为104 area_lip_map_jets/positive_density/physical_root/generating_map、area_registered_lip_world、area_corrected_lip_facts/shell_phase；107 rolling_true_lip_geometry/sweep/map、calibrated_rolling_physical_modes、rolling_curvature_response、rolling_registered_lip_world/facts/shell_phase。
+
+## 2026-11-29 — R898 实际退化 C² Cauchy 唯一性
+
+12971B完整稿单独刊。独立数学审核与root逐式核partial Legendre符号、真实首导依赖及O(u)空间Levi项、仅C²可用能量与初E=o(ε²)；三独立高度还原同一物理场。全L传播使用真正reference速度上界及正内向余量、竞争系数在相同截面的连续性，未假设未知三阶导；末u=L只用C²连续。真实材料盘法母线延拓给.03对.0048，范围为指定精确初g/中央，不是任何1e−6候选的反证。R899改变mixed数据而R903进一步做真非线性传输，仍持续改输入。

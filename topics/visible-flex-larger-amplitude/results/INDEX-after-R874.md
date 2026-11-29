@@ -139,3 +139,7 @@
 ## R897 — 真曲长肩使整个中央相对于完整初球面距离凸
 
 [完整证明](R897-a-genuinely-curved-long-shoulder-makes-the-whole-prescribed-middle-intrinsically-distance-convex.md)13290B/Git958488056cafdb280348298dd7b25e87c6c87003；[完整几何源](../scripts/resume_20261126/r897_genuinely_curved_long_shoulders_and_distance_convex_middle.py)7274B/Git28af43c055f6444defd1ba6b026f2673fca966c2。新固定原g全部闭图、真正21.3曲肩、D<67.1/raw reach2.025、开放握与held比例均显式。任何middle→middle原材路的球面比较/可数excursion替换，加所有middle-cap/cap-cap实际3D弦收缩，付整个预设子集全部材路。未知两肩非等距已成；R898精确Cauchy障碍仍适用，后续真正改输入。
+
+## R898 — 退化负曲率口的实际 C² 唯一性与全肩帽障碍
+
+[完整证明](R898-degenerate-hyperbolic-Cauchy-uniqueness-forces-the-scaled-fan-through-the-entire-R897-shoulder.md)12971B/Gitcf322c5bfddd93c2f735e1198147a9bfc1adc8a4。对真实K=−u²A、非零角曲率，用横向geodesic与partial Legendre把实际C²系数化为C¹、Levi项O(u)；能量E′≤(2/u+C)E和同二jet的o(ε²)关闭零端。真实竞争者特征锥逐段贯通全L，fan末jet迫真cap母线<.0048但原域>.03。排R897指定平中央的精确C²完成；不排仅1e−6幅度控制，不将材路必要条件误作充分。
