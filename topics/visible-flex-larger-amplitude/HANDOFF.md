@@ -37,7 +37,6 @@ R777全30/21输入及R774/49/40/46/48/R769/R771终态保全；33–35取消、41
 <!--r794-publish-->R794 [每次双README真读](notes/r794-run57-complete-incoming-collars-46188218614-1-reads.json) 741f4de654746fcd32079ae80878b3d5be8b3ccf
 <!--run64-shared-rim-continuation-->64 [实测](notes/run64-shared-rim-continuation-46200361420-1.json) 双README真pull d33fcea2054a965522a10f1c7ea72e2209ca2361
 <!--run68-joint-periodic-quarters-->68 [实测](notes/run68-joint-periodic-quarters-46203673392-1.json) 双README真pull 65e53a161cbd7a0574ab8d398bd8cd2e7d21a82b
-<!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 562a309fc453d354deaf09ac43acf9b2e837f573
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) 4aeb6dba645220833509c0901d20038be01c289a
 <!--run70-global-codazzi-stress-->70 [实测](notes/run70-global-codazzi-stress-46205636636-1.json) 双README真pull 295dde0116797091faa057e1621b82d1ff8f04e4
 <!--r797-publish-->R797 [全部返回](notes/r797-run60-entire-dual-port-spheres-46199512333-1-index.json) [每次双README真读](notes/r797-run60-entire-dual-port-spheres-46199512333-1-reads.json) 59dba8d4128e13e01237cad9a01da93db1f5c538
@@ -49,3 +48,4 @@ R777全30/21输入及R774/49/40/46/48/R769/R771终态保全；33–35取消、41
 <!--run65-balanced-crowns-negative-waist-->65 [实测](notes/run65-balanced-crowns-negative-waist-46201968538-1.json) 双README真pull d96d1ff22e67d6822270b5118bbe5660108117ea
 <!--run67-longitude-transport-->67 [实测](notes/run67-longitude-transport-46202078993-1.json) 双README真pull 7ecdd3b33379d649459af648e91be4380e8382f5
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 1f3bd30d53090b6f05443bb8d6207ec8f35485c2
+<!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 078907b8a2aca0683eb04a68b858773dad3393aa
