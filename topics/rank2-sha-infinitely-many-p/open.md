@@ -238,3 +238,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R1076§23：三条真实有限Teich投影的共同单位比例
 
 非零共轭、准确对面Gauss赋值及复Parseval给至少1/4−o(1)角同时使三条投影为单位；原射线已满足p≡7 mod12，但未指定负二自身属于这些角。 [同编号全文](results/R1076-original-negative-two-global-traces-and-denominators.md)。
+
+### R1076§24：全étale核的原标签与固定域高精度迹
+
+真核导数给标签s_k=−34F″/(2b²F′)，完整固定域迹保原负二角与两处精度；泛整参数确有非零，T=0及F″的全部外素分母仍独立未闭。 [同编号全文](results/R1076-original-negative-two-global-traces-and-denominators.md)。
