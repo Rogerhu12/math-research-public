@@ -117,3 +117,5 @@ R917三节完整主审：原43/40肩在真实两开领及reach=.12下精确不�
 R920整极坐标肩全文核后公开：两实际开领/全六迹/整图嵌入和指定静体混合对严格；种子在某真实方向相对Gram误差>0.99997，绝不当解。后继R924更换原开领目标、R929更宽空间仍需完整度量；238/248保持未派HOLD。
 
 R924完整原文与实际短过渡有序法球反例主审/双审后公开，原窄258从未派。R856258整5751账/5559点对块、原四费前缀/五祖、两current及真实下一键的0科学metadata读单已全文核并启动；next的第一项1.0与第五项1按原字面保。所有已付科学不重算。
+
+2026-11-29 21:39 UTC：R811145、R852264、R925125 均在上传及 post 全部自然完成后各唯一 FIRST，完整原日志、原生 JSON 和官方 artifact 回执已入 computations；R9252475新单位/422970278513ns/0接受/next=null/连续资格false。R856258 的零科学 metadata 已全验5751原付费对象和所有祖先 frontiers，原下一未付键保留；继续同身份。详见 four-complete-natural-original-receipts-20261129.json。另如实登记 finite_angle_ultra 五次违规的非 Actions JS 科学算术：原码与原输出完整保留于 r931-r932-off-actions-exploratory-numerics-original-calls-and-results-20261129.json，时间/费用未记录，不能作为正式证书或收费；R93190项、R932676格须首次正式公开验证。已向用户说明；HANDOFF/open 保留这项限制，完成标准仍未达。

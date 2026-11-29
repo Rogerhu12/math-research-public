@@ -1,0 +1,628 @@
+{
+  "recorded_utc": "2026-11-29 21:37:45 UTC",
+  "method": "The entire job including upload and all post steps was naturally completed before its unique first log fetch. Exact original decoded logs and literal native JSON are retained, with complete official artifact metadata. This receipt performs no scientific computations.",
+  "runs": [
+    {
+      "prefix": "r811Actual145",
+      "run": 46303822746,
+      "job": 141474546412,
+      "head": "d7b0cf65701d29eab1975af5334437a286a9760a",
+      "first_natural_fetch_utc": "2026-11-29 21:36:02 UTC",
+      "job_status": {
+        "jobs": [
+          {
+            "id": 141474546412,
+            "name": "research",
+            "status": "completed",
+            "conclusion": "success",
+            "run_id": 46303822746,
+            "logs_url": null,
+            "steps": [
+              {
+                "name": "Set up job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 1
+              },
+              {
+                "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 2
+              },
+              {
+                "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 3
+              },
+              {
+                "name": "Verify the complete scientific schedule and every previous and current source",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 4
+              },
+              {
+                "name": "Bootstrap the pinned wide-directory uploader",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 5
+              },
+              {
+                "name": "Reserve the full live checkpoint, future output and kernel transport space",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 6
+              },
+              {
+                "name": "Authenticate all external material providers and preserve their original accounting",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 7
+              },
+              {
+                "name": "Recover the whole original live state and verify each current semantic header",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 8
+              },
+              {
+                "name": "Open the original immutable operands and resume the unchanged full annulus solve",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 9
+              },
+              {
+                "name": "Archive all original arrays, new material columns and their actual complete frontiers",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 10
+              },
+              {
+                "name": "Check for an interrupted checkpoint directory",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 11
+              },
+              {
+                "name": "Retain any interrupted original-byte restoration under its actual path",
+                "status": "completed",
+                "conclusion": "skipped",
+                "number": 12
+              },
+              {
+                "name": "Retain original administrative receipts after any result",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 13
+              },
+              {
+                "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 25
+              },
+              {
+                "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 26
+              },
+              {
+                "name": "Complete job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 27
+              }
+            ]
+          }
+        ]
+      },
+      "native": {
+        "path": "topics/visible-flex-new-mechanism/computations/r811-actual145-complete-original-annulus-return-20261129.json",
+        "blob": "d1e074478a28923841d71bab47fe23f27fea7902",
+        "bytes": 4386,
+        "sha256": "31c7df5314ceacf9479a2fc62311cf578d8b8535956b4ecd58df574b39e671e9"
+      },
+      "first_complete_log": {
+        "path": "topics/visible-flex-new-mechanism/computations/r811-actual145-complete-original-annulus-return-20261129-first-complete-natural-job.log",
+        "blob": "dcd2783d697faa1d9916931993d021a78756ff78",
+        "bytes": 892602,
+        "sha256": "ee5b3ce4cfed5e364d7adf67dcd06d158962a2524d65ac3bf5230500a9ea813e"
+      },
+      "artifacts": {
+        "artifacts": [
+          {
+            "id": 15330346543,
+            "name": "r811-fifth-administration-46303822746-1",
+            "size_in_bytes": 104909875,
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15330346543",
+            "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15330346543/zip",
+            "expired": false,
+            "created_at": "2026-11-29T21:20:07Z",
+            "expires_at": "2026-12-29T21:20:03Z",
+            "updated_at": "2026-11-29T21:20:07Z",
+            "digest": "sha256:0d161b2395c1497d689ca081cac150bc4c2c4800610220df36433c29f4169c74",
+            "workflow_run": {
+              "id": 46303822746,
+              "repository_id": 1457408986,
+              "head_repository_id": 1457408986,
+              "head_branch": "main",
+              "head_sha": "d7b0cf65701d29eab1975af5334437a286a9760a"
+            }
+          },
+          {
+            "id": 15329629330,
+            "name": "r811-fifth-complete-native-material-annulus-46303822746-1",
+            "size_in_bytes": 76255673478,
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15329629330",
+            "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15329629330/zip",
+            "expired": false,
+            "created_at": "2026-11-29T21:20:03Z",
+            "expires_at": "2026-12-29T20:39:22Z",
+            "updated_at": "2026-11-29T21:20:03Z",
+            "digest": "sha256:ec371776c0cc328b4a0ec1bb38398ebf2068229c2cd2e867119a71ce617fb048",
+            "workflow_run": {
+              "id": 46303822746,
+              "repository_id": 1457408986,
+              "head_repository_id": 1457408986,
+              "head_branch": "main",
+              "head_sha": "d7b0cf65701d29eab1975af5334437a286a9760a"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "prefix": "r852Actual264",
+      "run": 46305917202,
+      "job": 141481088273,
+      "head": "75c2c8fe97b8189d68c082e8d85237e861505011",
+      "first_natural_fetch_utc": "2026-11-29 21:36:02 UTC",
+      "job_status": {
+        "jobs": [
+          {
+            "id": 141481088273,
+            "name": "research",
+            "status": "completed",
+            "conclusion": "success",
+            "run_id": 46305917202,
+            "logs_url": null,
+            "steps": [
+              {
+                "name": "Set up job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 1
+              },
+              {
+                "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 2
+              },
+              {
+                "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 3
+              },
+              {
+                "name": "Authenticate the successor and every retained original binding",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 4
+              },
+              {
+                "name": "Verify the original 242 inputs and all additional bound recovery sources",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 5
+              },
+              {
+                "name": "Verify every checked-out Python dependency before receiving original material",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 6
+              },
+              {
+                "name": "Prepare the pinned wide-directory uploader",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 7
+              },
+              {
+                "name": "Install the original scientific runtime and the proven read-only filesystem",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 8
+              },
+              {
+                "name": "Receive the complete original metadata and reserve the measured volume",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 9
+              },
+              {
+                "name": "Authenticate all fixed donors and prepare the proven original kernel reads",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 10
+              },
+              {
+                "name": "Resolve the one completed shared checkpoint",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 11
+              },
+              {
+                "name": "Download the existing verified complete R850 member payloads",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 12
+              },
+              {
+                "name": "Restore every original R850 scientific charge, field and native column",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 13
+              },
+              {
+                "name": "Recover the full R852 archive and five immutable physical inputs",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 14
+              },
+              {
+                "name": "Mount original immutable ancestors and resume the verified validation operation",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 15
+              },
+              {
+                "name": "Preserve all original and newly paid native scientific objects",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 16
+              },
+              {
+                "name": "Detect surviving original restoration files",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 17
+              },
+              {
+                "name": "Preserve the incomplete restoration and all received files",
+                "status": "completed",
+                "conclusion": "skipped",
+                "number": 18
+              },
+              {
+                "name": "Retain original source and read receipts on every exit",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 19
+              },
+              {
+                "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 37
+              },
+              {
+                "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 38
+              },
+              {
+                "name": "Complete job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 39
+              }
+            ]
+          }
+        ]
+      },
+      "native": {
+        "path": "topics/visible-flex-new-mechanism/computations/r852-actual264-complete-original-mixed-material-return-20261129.json",
+        "blob": "e5304f20234bd5f5556b3a31c97b5717da54e5ad",
+        "bytes": 36443,
+        "sha256": "dc5ab66889c35efb3f65e8be2c1a40e754d6c061480de4e33b83b77fc3feb562"
+      },
+      "first_complete_log": {
+        "path": "topics/visible-flex-new-mechanism/computations/r852-actual264-complete-original-mixed-material-return-20261129-first-complete-natural-job.log",
+        "blob": "538c078d065965565eccbe71983e555272056d26",
+        "bytes": 782232,
+        "sha256": "6b5e5a67b250a0ddfb9d32be90c7aa39637ac313f98fdd05a20d0757a03eb02b"
+      },
+      "artifacts": {
+        "artifacts": [
+          {
+            "id": 15330707260,
+            "name": "r852-complete-native-transfer-46305917202-1",
+            "size_in_bytes": 4015015,
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15330707260",
+            "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15330707260/zip",
+            "expired": false,
+            "created_at": "2026-11-29T21:34:31Z",
+            "expires_at": "2026-12-29T21:34:30Z",
+            "updated_at": "2026-11-29T21:34:31Z",
+            "digest": "sha256:ffdea2c32884e9a6352adf9665ab043fbad7b1ee9784a8429299a63e59056cc9",
+            "workflow_run": {
+              "id": 46305917202,
+              "repository_id": 1457408986,
+              "head_repository_id": 1457408986,
+              "head_branch": "main",
+              "head_sha": "75c2c8fe97b8189d68c082e8d85237e861505011"
+            }
+          },
+          {
+            "id": 15330239818,
+            "name": "r852-complete-408-leaf-material-resume-46305917202-1",
+            "size_in_bytes": 46059886495,
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15330239818",
+            "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15330239818/zip",
+            "expired": false,
+            "created_at": "2026-11-29T21:34:29Z",
+            "expires_at": "2026-12-29T21:07:03Z",
+            "updated_at": "2026-11-29T21:34:29Z",
+            "digest": "sha256:39d0a42d51cef4097ad11e11f09e62cfb855de0e9ae735446091959f5d0e651b",
+            "workflow_run": {
+              "id": 46305917202,
+              "repository_id": 1457408986,
+              "head_repository_id": 1457408986,
+              "head_branch": "main",
+              "head_sha": "75c2c8fe97b8189d68c082e8d85237e861505011"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "prefix": "r925Actual125",
+      "run": 46310743007,
+      "job": 141496321293,
+      "head": "27d36440a7dece113d100ac1db5fbb456cbf2fed",
+      "first_natural_fetch_utc": "2026-11-29 21:36:02 UTC",
+      "job_status": {
+        "jobs": [
+          {
+            "id": 141496321293,
+            "name": "research",
+            "status": "completed",
+            "conclusion": "success",
+            "run_id": 46310743007,
+            "logs_url": null,
+            "steps": [
+              {
+                "name": "Set up job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 1
+              },
+              {
+                "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 2
+              },
+              {
+                "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 3
+              },
+              {
+                "name": "Prepare the pinned flat artifact uploader",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 4
+              },
+              {
+                "name": "Verify every bound Python source and transitive local import",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 5
+              },
+              {
+                "name": "Install the locked NumPy dependency for the archive receiver",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 6
+              },
+              {
+                "name": "Receive the complete natural R912 and its original nested scientific ledger",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 7
+              },
+              {
+                "name": "Solve both transports on the entire new spatial body and compare the same material flow",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 8
+              },
+              {
+                "name": "Retain all original and new units, complete phase coordinates, trial arrays and frozen target",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 9
+              },
+              {
+                "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 17
+              },
+              {
+                "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 18
+              },
+              {
+                "name": "Complete job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 19
+              }
+            ]
+          }
+        ]
+      },
+      "native": {
+        "path": "topics/visible-flex-new-mechanism/computations/r925-actual125-complete-nonrigid-ports-and-killing-transport-return-20261129.json",
+        "blob": "b05dd7b9e89f7d53c11745d9d16ea2a2ac81b5c9",
+        "bytes": 54011,
+        "sha256": "01b8c9abcdf26279a792b5fe320c3bad91aafd3f4aafd18a3de34cb4c5479410"
+      },
+      "first_complete_log": {
+        "path": "topics/visible-flex-new-mechanism/computations/r925-actual125-complete-nonrigid-ports-and-killing-transport-return-20261129-first-complete-natural-job.log",
+        "blob": "6d9c1c8e7a644252bab4e57f0caa94474a28b3e9",
+        "bytes": 465442,
+        "sha256": "c35fb20b8a503068a218a534b82fd904ae4160a42485d0ef0b65a53dd15e4e1c"
+      },
+      "artifacts": {
+        "artifacts": [
+          {
+            "id": 15330034858,
+            "name": "visible-r925-two-nonrigid-ends-and-complete-material-flow-46310743007-1",
+            "size_in_bytes": 6469585639,
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15330034858",
+            "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15330034858/zip",
+            "expired": false,
+            "created_at": "2026-11-29T21:29:03Z",
+            "expires_at": "2026-12-29T21:26:21Z",
+            "updated_at": "2026-11-29T21:29:03Z",
+            "digest": "sha256:cd12764ed8079173b3715f215c455227825444a664899e9eb10f4d9d7271da3b",
+            "workflow_run": {
+              "id": 46310743007,
+              "repository_id": 1457408986,
+              "head_repository_id": 1457408986,
+              "head_branch": "main",
+              "head_sha": "27d36440a7dece113d100ac1db5fbb456cbf2fed"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "prefix": "r856Actual258Metadata",
+      "run": 46312403246,
+      "job": 141501572775,
+      "head": "5d3a535805c03d0ec2513a6c4acdc9e1ba3b56f9",
+      "first_natural_fetch_utc": "2026-11-29 21:36:14 UTC",
+      "job_status": {
+        "jobs": [
+          {
+            "id": 141501572775,
+            "name": "inspect",
+            "status": "completed",
+            "conclusion": "success",
+            "run_id": 46312403246,
+            "logs_url": null,
+            "steps": [
+              {
+                "name": "Set up job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 1
+              },
+              {
+                "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 2
+              },
+              {
+                "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 3
+              },
+              {
+                "name": "Verify the exact administrative sources and original 258 request",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 4
+              },
+              {
+                "name": "Prepare the complete native artifact uploader",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 5
+              },
+              {
+                "name": "Retain every paid object and charge from the naturally completed material station",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 6
+              },
+              {
+                "name": "Preserve the complete original ZIP and all native metadata",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 7
+              },
+              {
+                "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 13
+              },
+              {
+                "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 14
+              },
+              {
+                "name": "Complete job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 15
+              }
+            ]
+          }
+        ]
+      },
+      "native": {
+        "path": "topics/visible-flex-new-mechanism/computations/r856-actual258-whole-natural-native-metadata-20261129.json",
+        "blob": "ed0e1712006e56d6466fe1488930b5ab4257a322",
+        "bytes": 2277,
+        "sha256": "1f35474bc49d0780cb93f1009bef976b4f05161fa3a9a1a54adfd6bcea38818e"
+      },
+      "first_complete_log": {
+        "path": "topics/visible-flex-new-mechanism/computations/r856-actual258-whole-natural-native-metadata-20261129-first-complete-natural-job.log",
+        "blob": "05ccd4db43cd39d6926d95481fe80fec940dfef0",
+        "bytes": 337963,
+        "sha256": "e08d6a0b072a28c8445fdd1f51e111fea357ccdbabe5c0828fa45b750bad8fe1"
+      },
+      "artifacts": {
+        "artifacts": [
+          {
+            "id": 15329464718,
+            "name": "visible-r856-complete-258-native-metadata-46312403246-1",
+            "size_in_bytes": 761999798,
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15329464718",
+            "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15329464718/zip",
+            "expired": false,
+            "created_at": "2026-11-29T21:31:17Z",
+            "expires_at": "2026-12-29T21:30:55Z",
+            "updated_at": "2026-11-29T21:31:17Z",
+            "digest": "sha256:21bf4f16bcf5271a84da7c2a4f92cd8fa4cc30fe8ce255201f94d1166bd576e1",
+            "workflow_run": {
+              "id": 46312403246,
+              "repository_id": 1457408986,
+              "head_repository_id": 1457408986,
+              "head_branch": "main",
+              "head_sha": "5d3a535805c03d0ec2513a6c4acdc9e1ba3b56f9"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
