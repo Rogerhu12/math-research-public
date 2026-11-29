@@ -343,3 +343,7 @@
 ### R1077§22：原完整Weil Fourier自对偶与真实双链测度质量
 
 全部K/K*相位和原4、9、7 Gauss真号给常数Gε=252，完整π Fourier精确回同一f；真正β链B_k使每个Amice余类质量等于β⁻ᵏf(uB_k)，两完备域分开核。 [同编号全文](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
+
+### R1077§23：两普通位同一全域整群环的第四次差与三条整数矩
+
+两位各用原坏条件后，同一有限X_k在固定S整群环I⁴中；全部p嵌入及β投影相容均保，等价三条真实binom(m,j)整矩。未把有限原像抬作全域Selmer自由可除。 [同编号全文](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
