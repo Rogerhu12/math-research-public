@@ -9,10 +9,10 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-full-f-and-horizontal.md)保至R295§51/R1077§41/R1078§30及全部归档链；[此前完整open](open-before-full-f-and-horizontal-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
 
-- 最新实际pull --rebase：公开09:57:20 UTC/main 5ea524ac82707571240dfe3a4b1aa2cddaa3b6a8（2026-11-29），私库09:57:26 UTC/main bf4b02c6d61adeda12b0ad1910efb3bf9d5509f3（2026-11-29）。
+- 最新实际pull --rebase：公开09:58:11 UTC/main 3c2447eb0675d90a937ed6a39e3b72ea1762d5e4（2026-11-29），私库09:58:16 UTC/main e6c8020dd1d023d171676016f6b180b04cb0d786（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse-index，不加depth1；持久树与refs在rank2-git-persistent-20261129-0827，objects暂存/dev/shm，09:15已于断连后用部分克隆补齐。环境事故和一小时pull延误逐字保此前H及[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
-已推R295至§51、R1077至§42、R1078至§30。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
+已推R295至§51、R1077至§42、R1078至§31。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -37,8 +37,8 @@ R295至§51。[完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。§§41
 
 ## 固定 E±89 的两条真实源
 
-R1078已登记至§30，见 [两符号原源](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)及 [全本原与全域Frob续卷](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。各两点手证rank≥2，§26以GPZ无条件下降补齐rank=2；h=89δ、f+=2h、f−=4h，原N3=Cauchy≠0、N5同一∞量。两条原usual全Selmer与1069平滑、两位I^s、N4逐12盘原角均付；raw负支的负号、2⁻¹[g₂]⁻¹及θ−=iθ+不得省。
-§§20–28付全域T³、原有限射线Smith成本及ordinary整CW₁双水平有限和；最少水平素n=s_E−1，≤2素非零等价全Sha初级有限。[惰性双矩续卷](results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)§29付Gauss=f全号同源Fourier、单线δ反号、双矩原(+,+)槽（另有−,−），真有限标/微分的未加权惰性Hecke零。§30取p>1136，BSS的S明确含1069两位，Hasse给新增局部全零；全坏s≥4迫有限Fitting⁰/¹/²零及所有≤2素裸导数零。原LT标记、全部p′CRT与整CW₁把它送到同一物理(+,+)矩模每个p^b零，无超奇异µ=0。指定矩独立非零仍缺；一般SL₂换帧不等于原K-Cartan。
+R1078已登记至§31，见 [两符号原源](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)及 [全本原与全域Frob续卷](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。各两点手证rank≥2，§26以GPZ无条件下降补齐rank=2；h=89δ、f+=2h、f−=4h，原N3=Cauchy≠0、N5同一∞量。两条原usual全Selmer与1069平滑、两位I^s、N4逐12盘原角均付；raw负支的负号、2⁻¹[g₂]⁻¹及θ−=iθ+不得省。
+§§20–28付全域T³、原有限射线Smith成本及ordinary整CW₁双水平有限和；最少水平素n=s_E−1，≤2素非零等价全Sha初级有限。[惰性双矩续卷](results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)§29付Gauss=f全号同源Fourier、单线δ反号、双矩原(+,+)槽（另有−,−），真有限标/微分的未加权惰性Hecke零。§30取p>1136，BSS的S明确含1069两位，Hasse给新增局部全零；全坏s≥4迫有限Fitting⁰/¹/²零及所有≤2素裸导数零。原LT标记、全部p′CRT与整CW₁把它送到同一物理(+,+)矩模每个p^b零，无超奇异µ=0。§31把两个角写成同一实际四元数α=a+bΠ的两位b/a剩余，保范数/原标/微分；原权一形式各Weil分量首项固定非零，Hasse除法给超奇异全母非零。指定矩独立非零仍缺；一般SL₂换帧不等于原K-Cartan。
 
 ## 其他未闭原路线和禁重开边界
 
@@ -50,4 +50,4 @@ R1073固定N/N′/N5非零已付，坏Sha⇒完整数零未付；Q非群态。R1
 [v21](notes/2026-11-29-original-krylov-boundary-v21.md)：新software真实PASS source5ec9fefe/run46219042982/job141209475488，原边界/双图/四拒绝已根核；同99旧源和全部厚门生产source239084a318b5e5a91ddb65ead231a5291b0f8acd/run46220094927/job141212618922，03:22:53启动，09:13:32 timeout21000s/124。全306 B行、B→H反包含和原Y/X行已返回；原域boundary仅96/306，未过终门，非OOM；不得报生产PASS。
 [八项形式检查](notes/2026-11-29-original-transverse-hilbert-coefficient-check.md) run46206747647/job141171077530成功；仅核固定形式恒等，不证原M非零。
 
-[v22](notes/2026-11-29-original-krylov-native-v22.md)保旧45源/所有原数学门，仅把全boundary与rB/rC换为精确FLINT；48源新软件已实现未运行，manual workflow，当前账户实际≥25运行故未启动。v21全日志UTF-8哈希入该笔记。只在新软件PASS后接生产。
+[v22](notes/2026-11-29-original-krylov-native-v22.md)保旧45源/所有原数学门，仅把全boundary与rB/rC换为精确FLINT；48源新软件已实现未运行，manual workflow，09:58实际至少22个作业运行，故未启动。v21全日志UTF-8哈希入该笔记。只在新软件PASS后接生产。

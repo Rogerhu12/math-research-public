@@ -104,3 +104,62 @@ $$
 给 (AK1) 的实际局部零施此整映射，固定几何嵌入后按 (AK2) 展开，各 $j$ 加到相应全 $p'$ 陪集的 $L_i(u)$，两次导数的反标签负号相乘为正。$[\alpha]$ 的导为 $\alpha$，纯 Tate、拟同构及 $1/6$ 只作共同 $p$ 单位。$1069$ 的第二项同步移动两个水平标，其在原 $A_b[H_1\times H_2]$ 是可逆因子（增广 $1069^2-1069$ 是单位）。更具体地，换 $u,v\mapsto1069u,1069v$ 后，两个对数平移；其多出的常数、单对数和由完整 $[l_i]$ 分配 $\sum_{U\ne O}G(P+U)=l_iG([l_i]P)-G(P)$、$G(O)=0$、$l_i\equiv1\bmod p^b$ 精确消去，见 Z13。故两素原完整 (AF2) 在每个有限精度严格为零。结论是全坏 $\Longrightarrow$ 所有指定原 $(+,+)$ 水平矩为零；证明不含惰性位有限射线 $\mu=0$ 假设，也没有给出这些矩的反向非零。
 
 [BSS II，命题 6.13、定理 5.4 与 6.15](https://kclpure.kcl.ac.uk/portal/files/345599305/bss-acceptedversion.pdf)。[BSS III，§§3.1、3.4、3.7](https://arxiv.org/abs/1902.07002)。[Dokchitser–Dokchitser，$\mathbf Q$ 上通常 $p$-parity](https://arxiv.org/abs/math/0610290)。
+
+## 31. 原双水平四元数坐标与完整超奇异母的非零
+
+**状态：以下坐标恒等式与母形式非零已证明，尚未给原指定双矩非零。**
+
+沿§§29–30的AF1–3、AK1–3，取特征 $p$ 惰性，原物理曲线和全部原 $f=n\delta$ 标记保持，$n=178$ 或 $356$。本节的四元数式仅在特征 $p$ 使用；它不把特征零的 $p^b$ 读数放到特殊纤维上。
+
+### 31.1. 两个角是同一 $K$ 数的局部剩余符号
+
+设 $\Pi_p$ 是物理曲线 $E/\mathbf F_p$ 的真实 $p$ 次 Frobenius。$\Pi_p^2=-p$，且 $\Pi_p c=\bar c\Pi_p$ 对原 $\mathcal O$ 作用成立，故
+$$
+ \operatorname{End}^0(E)=K+K\Pi_p,\qquad
+ \operatorname{Nrd}(a+b\Pi_p)=N_{K/\mathbf Q}(a)+pN_{K/\mathbf Q}(b).
+$$
+关系由 $\omega$ 在 $p$ 剩余中的共轭和 Frobenius 特征式得出。$K+K\Pi_p$ 四维且为除代数，已是全部几何有理自同态。对每个实际能到达的带级结构、带标定微分终顶 $v=(E_v,T'_t,\omega_v)$，选一次固定可分 $h_v:E_v\to E$，度 $d_v$ 与 $fp$ 互素。例如可取任一先前到达它的同源的对偶。终顶只有有限多个，故以下可一并避 $\ell_i\mid d_v$。令
+$$
+ I_v=h_v\operatorname{Hom}(E,E_v)\subseteq \operatorname{End}(E),\qquad
+ h_v^*\omega_E=c_v\omega_v .
+$$
+取 $\mathcal A_v(\ell_1,\ell_2)$ 为 $I_v$ 中满足以下三件事的 $\alpha=a+b\Pi_p$：$N(a)+pN(b)=d_v\ell_1\ell_2$，$\alpha T_t=h_vT'_t$ 对全部原标记成立，$\alpha^*\omega_E=c_v\omega_E$。此末式等同 $a\bmod p=c_v$，按原 $\mathcal O\hookrightarrow\operatorname{End}(\operatorname{Lie}E)$ 的嵌入。确切地，由 $\omega\alpha-\alpha\omega=(\omega-\bar\omega)b\Pi_p$ 可写出 $a,b\Pi_p$ 的两个有理投影。$\omega-\bar\omega$ 在 $p$ 是单位，故 $a,b$ 在 $K_p$ 均整（后者也由除代数赋值 $v(b)+1/2\ge0$ 得）。Frobenius 的导数为零。在 $\ell_i\nmid 3p$ 这两投影同样整。不同晶格 $I_v$ 无须取相同基。
+
+每个 $\alpha$ 唯一分解为 $h_v\phi$，因 $h_v$ 是同源。对 $f$ 挠点 $h_v$ 单射，且 $c_v\ne0$，所以原标及 $\phi^*\omega_v=\omega_E$ 均由以上条件准确恢复。$\deg\phi=\ell_1\ell_2$，其核唯一地为 $C_1+C_2$。反向从给定的两条线及其终顶，唯一同构至所选 $v$，因固定全部本原 $f$ 标可推出固定 $E[89]$，因此消去所有非平凡曲线自同构。例如标记的加法张成 $\mathcal O/f$，且该模内含 $E[89]$。这给出真的双射，无须除自同构群阶。
+
+固定各原 CRT 基 $R_i$，用 $\Pi_p R_i=[u_i]R_i$ 定义 $u_i\in\mathbf F_{\ell_i^2}^{\times}$，则 $u_i\bar u_i=-p\bmod \ell_i$。$\ell_i$ 惰性且在 $N(\alpha)$ 中指数一。若 $a$ 或 $b$ 在此处零，范数式迫另一项也零，而相应范数有至少二次 $\ell_i$，矛盾。于是对 $\ker\alpha$ 在 $E[\ell_i]$ 的非零点 $[t]R_i$ 有
+$$
+ a t +b u_i\bar t=0,\qquad 2 L_i(C_i)=L_i(b/a)+L_i(u_i).
+$$
+这里 $L_i(\bar t)=-L_i(t)$，且 $L_i(-1)=0$。对上述所有 $\phi$ 加总，每个 $\ker h_v$ 在这些素处为零，所以 $\ker\alpha[\ell_i]=C_i$。过顶计的常数平移不依 $v$：两个 $R_i$ 是原出发曲线的标签。由真实 $[\ell_i]$ 分配和 $G(O)=0$ 得全零或单对数的横纵边和在模 $p$ 严格零（未加权的邻接和亦由 AF 有符号式为零）。故
+$$
+ 4\mathcal K_{\ell_1,\ell_2,1}=
+ \sum_v \mathscr E(v)
+     \sum_{a+b\Pi_p\in\mathcal A_v(\ell_1,\ell_2)}
+       L_1(b/a)L_2(b/a) \quad \text{in }\overline{\mathbf F}_p.      \tag{AN1}
+$$
+所有 $L_i$ 都落原 $\mathbf F_p$。每处 $L_i(b/a)$ 由这一处的 $p$ 次剩余符号确定，例如选择 $\mathbf F_{\ell_i^2}^\times$ 的生成元后先取 $(\ell_i^2-1)/p$ 次方，再在所得 $\mu_p$ 中取相对对数。若只选择 $p$-Sylow 生成元，则此式和 $L_i$ 可差一个固定 $\mathbf F_p^\times$ 倍，须两边同步。两个符号的自变量是同一个 $b/a$，且所有 $a,b$、终顶以及原 $f$ 射线条件都在 (AN1) 中。独立指定两个辅助素的 Frobenius、同时忽略 $\operatorname{Nrd}\alpha=d_v\ell_1\ell_2$，不能证明此和非零。
+
+### 31.2. 原带级函数在每一完整 Weil 分量的超奇异限制非零
+
+用 $M=3n$，$\delta^{-1}=-\delta/3$，故 $T_t$ 在真正 $E[M]$ 上的二坐标是
+$$
+ t=a+b\omega,\quad (x,y)=(2b-a,b-2a)\pmod M .
+$$
+此处 $M=534$ 或 $1068$ 都杀相应标，原 $1068$ 归一与它给同一 $D\log$，因两 Miller 函数相应幂的除子相同。对任意标记的光滑椭圆曲线作同一 $D\log$ 在 $O$ 的读数，得权一模形式 $\mathscr E$。光滑处由逐标 Miller 对数微分及总留数零可见。在任一个 cusp 用 Tate 参数 $q$、点 $w_t=\zeta_M^x q^{y/M}$、$0\le y<M$；真实 Miller 比的乘法表达（差一个不影响 $D\log$ 的常数）是
+$$
+ w^{-y}\big(\theta(w/w_t)/\theta(w)\big)^M,\quad
+ \theta(w)=(1-w)\prod_{k\ge1}(1-q^kw)(1-q^k/w).
+$$
+$w\mapsto qw$ 不变由实际 $\theta(qw)=-w^{-1}\theta(w)$。$\sum_t\varepsilon(t)=0$ 消去统一的分母导数。在 $w=1$ 用 $D\log\theta(1/u)=1-D\log\theta(u)$，$D=w\,d/dw$，得剩余各项在 $q^{1/M}$ 无负幂；$y=0$ 的标记有 $1-\zeta_M^x\ne0$，固定 $p\nmid M$ 时是整单位。故所有 cusp 均整且无极，权一由微分尺度 $a^{-1}$ 给出。
+
+在上述标准 cusp，$Q=q^{1/M}$ 的一次项只来自 $y=\pm1$。$y=1$ 给 $+\zeta_M^x$，$y=-1$ 给 $-\zeta_M^{-x}$；$t\mapsto-t$ 的原权为 $-1$，两束相加给二倍。$y=1$ 即 $t=\omega+a\delta$、$a\bmod n$，$x=3a+2$。于是
+$$
+ [Q]\mathscr E=2\zeta_M^2\sum_{a\bmod n}
+             \varepsilon(\omega+a\delta)\zeta_n^a.                  \tag{AN2}
+$$
+这些 $t$ 在 $2,3,89$ 全部本原，$\delta$ 权沿整个纤维恒定。对 $2$ 或 $4$ 与 $89$ 用 CRT 分离加法特征，局部频率各自素于模数。$89$ 因子是 $\sum_{a\in\mathbf F_{89}}\chi_{89}(\omega+a\delta)\zeta_{89}^{ja}$，$j\ne0$。$\operatorname{Tr}(\omega+a\delta)=-1$，此 $89$ 点在射影化后遍历除迹零线以外的所有 $\mathbf F_{89}$ 线。$\chi_{89}$ 在有理标量上平凡，是射影循环商阶 $90$ 上的六次角，故被加权的 $89$ 个值并非全相同。$\Phi_{89}(X)=1+\cdots+X^{88}$ 在 $\mathbf Q(\mu_{12})$ 仍不可约，故该非零频率和非零。正支二处的两项为 $\omega-\omega^2$。负支四处 $a\mapsto a+2$ 使乘性因子与奇加法频率均变号，因为在 $\mathbf F_4$ 有 $\operatorname{Tr}(1/(\omega+a))=1$。剩余 $2(\varepsilon_4(\omega)+i^j\varepsilon_4(\omega+\delta))$，$j$ 奇，因 $\pm i\notin\mu_6$ 而非零。各因子互乘得 (AN2) 为固定非零代数整数。改变 Weil 配对分量相当于把加法 $\zeta_M$ 换作其它本原根；上述全部局部非零证明仍成立。
+
+所以在除有限素之外的每个 $p$，模 $p$ 的该固定 $\mathscr E$ 在各几何 Weil 分量上为非零权一形式。若在该分量所有超奇异点均为零，除以 Hasse 不变量（权 $p-1$，每个超奇异零点恰为简单，cusp 非零）将给紧光滑模曲线上权 $2-p$ 的全纯形式。Hodge 线丛次数正，故此形式必零，矛盾。这样得到真正的原权一函数在超奇异有限模上非零，而出发点因原正秩有 $\mathscr E(E)=0$。这个结论仍没有分离 (AN1) 的 $\mathscr E$ 与其中的指定两处局部对数权，亦未证明 (AF2) 非零。
+
+[Katz，Hasse 不变量与完整级模曲线，§2](https://web.math.princeton.edu/~nmk/old/padicpropMFMS.pdf)。

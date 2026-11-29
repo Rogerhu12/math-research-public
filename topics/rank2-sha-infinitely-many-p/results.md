@@ -583,3 +583,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R1077§42：全双二次域母量与原Rankin切片的双Gauss比较
 
 固定F的整迹基、全单位群、驯导子和原两七角；共轭整个无限型及驯角后用CS92完整有界测度。全部深有限角逐项保两p分歧Gauss及互相消去的未分歧相位，以两个变量的有界唯一性识别原Rankin切片；坏时W阶≥8移到同一母。 [同编号全文](results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
+
+### R1078§31：同一四元数剩余符号与完整超奇异母非零
+
+原两水平线的对数角同为实际α=a+bΠ中的b/a在两位的剩余符号；完整原标、微分、范数与终顶条件保全。原权一Miller形式的首Fourier系数在每个Weil分量固定非零，Hasse除法给全部充分大惰性p上的超奇异母非零，尚不能分离指定(+,+)权。 [同编号全文](results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)。
