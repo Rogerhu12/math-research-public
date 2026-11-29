@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-special-Z-entire-cusp-3435-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-zero-degree-two-Delta2-unit-3440-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；degree2旧闭面/ℒ𝒦TJS6S2unit、真四次Lproj/C2未付、剩余D2/V0例外及degree3/4-m0保档。新[三邻m≠0原矩与六次幂碰撞](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-nonzero-moment-interpolation-and-sixth-power-collision.md)：v=U/(2m)给ρj=τv^j−½，普遍三次评价身份含完整Ew/Cw标签。三值非1开图先普通付所有差再Lagrange给四权；vC1闭面准确(ε,L,Sx²)，不拆混合厚度。原P−P0=S ES完整差商，原一jet付xD1、乘x²保全部S误差后前六系数递推，五列旧左逆返x⁶。几何仅三值互异非1或全1/非邻权½，不移用零叶唯一半权、不称整图有限或为空。继续完整Ci/H/P及这些余图。
+1. rankH4余211/1⁴；degree2旧unit/真四次/剩余二次V0例外、degree3/4-m0及degree3-m≠0准确插值/碰撞x⁶保档。新[Δ2=nZ+2δT+4α整面闭](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-n-Z-plus-two-delta-T-plus-four-a-square-exclusion.md)：原四mean及S2unit给准确条件参数化n4α/ℒ−δ2，a两号全留，Q−C余式逐项0。真四Ci完整差/和含γ=g/s，FC/FD原缩放给D/S和y/y−6/y−2普通unit；同点清分母F/E，−1536普通Bézout把Qy²降为原一次Qy，最后原CA+CB返回2γ³旧unit。只排Δ2，不反向宣裸n4α面闭；新原均值三因子/Δ1及完整物理约束继续，冻结尾不重做。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
