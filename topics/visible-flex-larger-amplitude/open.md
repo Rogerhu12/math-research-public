@@ -116,4 +116,6 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 
 - [R832](results/R832-exact-periodic-ruled-annulus-with-fixed-grip-and-macroscopic-motion.md)：F=P+su、P′=hu+dN给完整同g、非零负K和所有角向SE3闭周；三个互离纬度包只平移一个，以积分守恒固定h/d/λ。真实开握>.2498D、含反射全像δE>0。窄宏观ε=1的正射线全覆盖给真实Hausdorff held>.224D（>.274仅材料点），其曲率>72/S而失败厚度；小ε族reach>.039D但未付宏观。两种ε不混为一个场，两条真实非圆rim的完整两jet需非刚闭帽。
 
+- [R834](results/R834-one-exact-isometric-annulus-with-simultaneous-thickness-and-macroscopic-motion.md)：采用半宽.80的卷积宽纬度包和固定d=10^-7S，在同一全α族精确固定h/d/λ。完整球面±.14法偏移是全域单射经度图，推出全部角向法弦，再含两边界法锥与真实P二jet扰动给reach>.0348D。旧峰对所有新半射线分三经差区域，实际完整像held>.2164D；.2323只属同材料点。固定开握>.24999D、全E3含反射δE与准确三Gram同付。两rim各自身非全等排任意刚帽，仍欠真实非刚闭面与新增片全接触/整直径。
+
 全部几何比例、一个固定g、全域1e−6与同输入空间/频率/时间精化须在同一个闭场上同时成立；未做到即接着真实欠项。 根§15保全部源参/run/整身份及必要结论，数值raw留runner。
