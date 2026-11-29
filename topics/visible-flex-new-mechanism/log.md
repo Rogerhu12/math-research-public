@@ -534,3 +534,7 @@ R782[原三层自然终态](notes/2026-11-29-r782-natural-terminal-full-schedule
 ## 2026-11-29 01:58:41 UTC｜R796 natural paid16 original Cartesian source and honest failed metric
 
 R796[原16步检查点](notes/2026-11-29-r796-natural-paid16-and-complete-cartesian-source.md)自然全job结束；原33151317187B档/52762成员与四native文书、105510原账行全部绑定。三格metric为112.2058/111.3614/77.2371，未fit；空保留相位不算合格。原1623q19d334ad…及未付完整QR合并保留；真实provider现已填，R805请求仍待本提交后最后发表。
+
+## 2026-11-29 02:03:04 UTC｜R814 true periodic gauge and complete local two-field slice
+
+R814[真正向材料规范](results/R814-positive-gauge-two-cap-phase-and-complete-material-position-difference.md)两审通过：常J/零均z的整圈规范保真两帽材料相位，未解场的世界位置与标记差按两侧有号积分和全部六迹实付；近场两函数切片局部完备。有限源保Hermitian投影原差和实际Γ均值误差，不借连续恒等式置零；尚无同g非零全壳根。
