@@ -68,7 +68,7 @@ jobs:
           S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
           python -m py_compile "$S/3f95_r262_ascending_selected_replay.py" "$S/3f95_r262_ascending_child_directed.py"
           node "$S/3f95_short_arc_gentle_donor.cjs" gentle07 6144 960 128 "$RUNNER_TEMP/g07fine"
-          node -e 'const fs=require("node:fs"),n=2048;fs.writeFileSync(process.argv[1],JSON.stringify(Array.from({length:n},(_,j)=>({pi:[2*j+1,6*n]}))))' "$RUNNER_TEMP/crown-angles.json"
+          node -e 'const fs=require("node:fs"),n=4096;fs.writeFileSync(process.argv[1],JSON.stringify(Array.from({length:n},(_,j)=>({pi:[2*j+1,6*n]}))))' "$RUNNER_TEMP/crown-angles.json"
           node "$S/3f95_r262_r351_point_frame.cjs" "$RUNNER_TEMP/crown-angles.json" "$RUNNER_TEMP/crown-frame.json"
       - name: Replay the single physical placement and actual 8/8 field on the frozen metric
         shell: bash
@@ -82,4 +82,4 @@ jobs:
           set -euo pipefail
           S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
           FIELD=$(python -c 'from pathlib import Path; import sys; print(sorted(Path(sys.argv[1]).glob("space8-8-step*.npz"))[-1])' "$RUNNER_TEMP/crown-selected/fixed")
-          python -u "$S/3f95_r262_ascending_child_directed.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --field "$FIELD" --frame "$RUNNER_TEMP/crown-frame.json" --angles 2048 --max-depth 11 --goal .056 --allow-recomputed-child --out "$RUNNER_TEMP/crown-child-directed.json"
+          python -u "$S/3f95_r262_ascending_child_directed.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --field "$FIELD" --frame "$RUNNER_TEMP/crown-frame.json" --angles 4096 --max-depth 12 --goal .0555 --allow-recomputed-child --out "$RUNNER_TEMP/crown-child-directed.json"
