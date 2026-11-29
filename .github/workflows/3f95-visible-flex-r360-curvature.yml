@@ -1,4 +1,4 @@
-name: 3f95 actual signed curvature projection and pointwise lower witness
+name: 3f95 original weighted background and independent mirror turning
 on:
   push:
     branches: [main]
@@ -61,8 +61,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "24.22.3"
-      - name: Resolve the actual worst cells and one exact physical point
+      - name: Resolve the true original background at the same physical points
         run: |
           S="$RUNNER_TEMP/r360-curvature-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_short_r349_projected_tail_curvature.py" --work "$RUNNER_TEMP/r21-new-curvature" --out "$RUNNER_TEMP/r21-projected-28228.json" --rows 28228 28227 28229 --radial 4 --angular 256
-          python -u "$S/3f95_short_r349_actual_point_curvature.py" --work "$RUNNER_TEMP/r21-new-curvature" --out "$RUNNER_TEMP/r21-point.json"
+          python -u "$S/3f95_short_r349_projected_tail_curvature.py" --work "$RUNNER_TEMP/r21-new-curvature" --out "$RUNNER_TEMP/r21-projected-28228.json" --rows 28228 28227 28229 --radial 4 --angular 256 --original-weighted-source
+          python -u "$S/3f95_short_r349_actual_point_curvature.py" --work "$RUNNER_TEMP/r21-new-curvature" --out "$RUNNER_TEMP/r21-point.json" --original-weighted-source
+          python -u "$S/3f95_r262_mirror_turning_lower.py" --work "$RUNNER_TEMP/r21-new-curvature" --out "$RUNNER_TEMP/mirror-turning.json"
+          node "$S/3f95_short_r317_compact_diameter_lower.cjs"
