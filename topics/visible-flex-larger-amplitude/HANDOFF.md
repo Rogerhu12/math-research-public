@@ -34,7 +34,6 @@ root于2026-11-29T23:02:27.342244+00:00在公共Actions临时partial sparse clon
 <!--run121-compensated-common-rotation-short-gc-->121 [实测](notes/run121-compensated-common-rotation-short-gc-46285742402-1.json) 双README真pull 5ab08c22b9cc3738eb05212e7813452dd44f79fb
 <!--run121-compensated-common-rotation-long-gc-->121 [实测](notes/run121-compensated-common-rotation-long-gc-46285742402-1.json) 双README真pull 0ee0df70ea8857cc76d9c1c9f409aa22783292f1
 <!--run121-compensated-common-rotation-middle-gc-->121 [实测](notes/run121-compensated-common-rotation-middle-gc-46285742402-1.json) 双README真pull 62b84c534c350567af969a17c3ec0c366d2edc12
-<!--run123-strong-end-expanded-affine-annuli-short-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-short-gc-46292713295-1.json) 双README真pull 522adf5185460ac0656cf8889885f64fce461a0e
 <!--run122-curved-dwell-true-metric-triples-middle-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-middle-gc-46287467262-1.json) 双README真pull 620adc97c7547c1bd71b2e0152d51bb106bc4cb2
 <!--run122-curved-dwell-true-metric-triples-long-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-long-gc-46287467262-1.json) 双README真pull c91b5f52a38abb276c01b0f28f047c2524b0ebec
 <!--run125-two-height-finite-static-spheres-flux-gate-->125 [实测](notes/run125-two-height-finite-static-spheres-flux-gate-46314558856-1.json) 双README真pull ce4a0297edb72f142514ead6b7ff590ff2b51ed5
@@ -44,3 +43,4 @@ root于2026-11-29T23:02:27.342244+00:00在公共Actions临时partial sparse clon
 <!--run122-curved-dwell-true-metric-triples-short-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-short-gc-46287467262-1.json) 双README真pull afeffda278bda0444a0f0244ec97ce2b826f5fd2
 <!--run123-strong-end-expanded-affine-annuli-long-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-long-gc-46292713295-1.json) 双README真pull 848b0377f9629b4cb79fa62fc20d1c8c5933478d
 <!--run123-strong-end-expanded-affine-annuli-middle-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-middle-gc-46292713295-1.json) 双README真pull 3636f7578379991aca1f105a06107faaec9bc01d
+<!--run123-strong-end-expanded-affine-annuli-short-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-short-gc-46292713295-1.json) 双README真pull ece6ef0a005176906096e230a65d564b00b7330c
