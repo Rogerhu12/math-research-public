@@ -39,5 +39,5 @@ root于2026-11-29 06:46:34 UTC实际git pull --rebase至`dc186e9cb9064debb5fa3c7
 <!--run94-central-cylinder-free-disks-and-shoulders-->94 [实测](notes/run94-central-cylinder-free-disks-and-shoulders-46230662285-1.json) 双README真pull 7b8408a4c67c8b199785f921ba72cd639e7cacc1
 <!--run91-positive-packet-periodic-cauchy-->91 [实测](notes/run91-positive-packet-periodic-cauchy-46226665358-1.json) 双README真pull 2e0341cd512fb1da445b1d6631670b7a3229033f
 <!--run99-safe-five-arc-physical-torus-->99 [实测](notes/run99-safe-five-arc-physical-torus-46232275499-1.json) 双README真pull 7d8834c3ca25d710d1d7b728fa6c63a446aac495
-<!--run100-screened-physical-two-rim-tori-->100 [实测](notes/run100-screened-physical-two-rim-tori-46234388745-1.json) 双README真pull c1836e05d7bba8cd717526de2c5d20404389a252
 <!--run98-harmonic-two-rim-registered-torus-->98 [实测](notes/run98-harmonic-two-rim-registered-torus-46230827947-1.json) 双README真pull b06d8f6eb00b0f1345d736ec7978241ab3f0c46c
+<!--run100-screened-physical-two-rim-tori-->100 [实测](notes/run100-screened-physical-two-rim-tori-46234388745-1.json) 双README真pull 2833ad15decb8418d099d3c6ef553fd81ae5a208
