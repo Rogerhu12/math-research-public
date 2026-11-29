@@ -20,16 +20,25 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ("candidate", "line_search", "outdir"):
         parser.add_argument(name, type=Path)
-    parser.add_argument("--advance-after-no-step", action="store_true")
+    choice = parser.add_mutually_exclusive_group()
+    choice.add_argument("--advance-after-no-step", action="store_true")
+    choice.add_argument("--accepted-trial", type=int, choices=range(21))
     args = parser.parse_args()
     c = json.loads(args.candidate.read_text())
     state = Path(c["actual_pre_J_checkpoint"]["path"])
+    source = args.line_search / "base"
+    if args.accepted_trial is not None:
+        source = args.line_search / f"trial-{args.accepted_trial:02d}"
+        decision = json.loads((source / "decision.json").read_text())
+        if not decision["accepted"] or decision["backtrack"] != args.accepted_trial:
+            raise ValueError("The chosen trial was not accepted")
+        state = source / "iterate.npz"
     with state.open("rb") as stream:
-        if hashlib.file_digest(stream, "sha256").hexdigest() != c["actual_pre_J_checkpoint"]["sha256"]:
-            raise ValueError("The full base state changed")
+        state_sha256 = hashlib.file_digest(stream, "sha256").hexdigest()
+    if args.accepted_trial is None and state_sha256 != c["actual_pre_J_checkpoint"]["sha256"]:
+        raise ValueError("The full base state changed")
     with np.load(state) as z:
         x,y,p,scales=(z[k] for k in ("x","y","p","pscale"))
-    source = args.line_search / "base"
     sequence = iter(("node", "mid", "plus", "minus"))
     def fun(t, Y, P):
         with np.load(source / (next(sequence) + ".npz")) as z:
@@ -47,7 +56,7 @@ def main():
     insert_two, = np.nonzero(rms>=100*tol)
     count = len(x) + len(insert_one) + 2*len(insert_two)
     worst = int(np.argmax(rms))
-    report = dict(base_state=c["actual_pre_J_checkpoint"]["sha256"], tolerance=tol, mesh_ceiling=ceiling,
+    report = dict(base_state=state_sha256, accepted_trial=args.accepted_trial, tolerance=tol, mesh_ceiling=ceiling,
                   node_count=len(x), max_rms=float(rms[worst]), interval_of_worst=worst,
                   worst_interval=x[worst:worst+2].tolist(), rms_sha256=digest(rms),
                   insert_one=len(insert_one), insert_two=len(insert_two), resulting_node_count=count,
