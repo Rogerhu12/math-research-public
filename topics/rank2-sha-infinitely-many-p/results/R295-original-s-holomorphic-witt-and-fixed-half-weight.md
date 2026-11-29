@@ -279,3 +279,103 @@ $$
  \tag{10}
 $$
 此判据读原整数权、原固定 theta、实际 CM 周期矩阵及原标号的一条具体线，(6) 付清其读数。它没有把同一曲线另一处非零或整个空间非零当作所需结论。由 R303(26)–(27)，(10) 的非零足以保证通常 full Sha 初级有限。是否有无穷多个 p 使此**同一个**第二留数不为零仍待证。
+
+### 61.61. 同一临界角的全正权整性、真半周期及真 Jacobi 配对
+
+**已证明。**
+
+沿固定半权 PF 与临界环面稿，$p=12l-1,\ d=p+1,\ n=6l,\ M=n-1,\ \pi^d=p$，本篇的 D=34 沿用原截面次数。
+
+### 61.1. 全部原正权强迫整条角投影的内容
+
+写 $k=2i+1$，$e(k)$ 为以 p 为基底相加 k 与 pk 的进位次数，$f(k)$ 为相加 $nk$ 与 $nk$ 的进位次数。R303(3),(23) 及 §59(1)，结合 Legendre 的数位和公式，直接给
+$$
+ v_p(p^i C_{nk})=v_p(J_p(k))+\frac{e(k)+f(k)-1}{2}.
+ \tag{1}
+$$
+因为 $2s_p(k)-s_p(dk)=(p-1)e,\ 2s_p(nk)-s_p(dk)=(p-1)f$，而 $M=(p-1)/2$ 为奇数，$e+f=(s_p(k)+s_p(nk)-s_p(dk))/M\equiv-k\equiv1\pmod2$，故两者之和为正奇数。对 $C_{nk}=0$ 直接按同时零解释。真实解析形式的中心式为
+$$
+ {\cal B}_p(T/b)=(1+T)^{-(n+1/2)}
+ \sum_{i\ge0}(p/b)^i C_{n(2i+1)}
+             \left(\frac{T}{(1+T)^d}\right)^i .
+ \tag{2}
+$$
+它在 T=0 是正式恒等，系数逐项有限；两边由原临界坐标 $u=X/(1+bX^d),T=bX^d$ 得出。结合 R301(21)、(1) 及整半负二项式系数，整个 ${\cal B}_p$ 具有 p 因子。若原 usual full Sha 在 p 失败，R303(6),(25),(27) 给同一 $\mathcal A\in T^4O[[T]]$ 及所有整数 $k\ge1$ 的 $vJ_p(k)\ge2(1+v_p(k))$。所以 (2) 整条系数和整个单位闭盘上的值均在 $p^2$，特别含 $T=-1$。前稿已证 ${\cal B}_p$ dagger，因此可在该点求值，不是把右边在 $-1$ 逐项相加。
+
+### 61.2. 任意低角的边界首值
+
+对 $0\le a<d$ 令
+$$
+ X^a{\cal B}_{p,a}(X^d)=P_a[\pi^{-a}
+       \sqrt{h(X)V_\pi(\chi(X))}\, f_0(\pi\chi(X))].
+$$
+这里 $P_a$ 仍是原 $u\mapsto\zeta u$ 角投影。$h=\chi/X\equiv1\bmod\pi^3$，因为 §60(2) 的 Hensel 起步误差除首块 $bX^d$ 外，所有非恒系数的 $\pi$ 阶为正的 3 倍数。固定系数域可先取在当前 p 未分歧；下文除以 $\pi^a$ 并投影后各系数回到未分歧域：$\pi\mapsto\zeta\pi$ 与 $X\mapsto\zeta X$ 的相容性由 §60(2) 的唯一解给出。
+
+记 $A_{<d},V_{<d}$ 为 t 次数小于 d 的截断。单位闭盘上
+$$
+ V_\pi(w)\equiv V_{<d}(\pi w),\qquad
+ A_\pi(w)\equiv A_{<d}(\pi w)+b w^d V_{<d}(\pi w)\pmod{\pi^d}.
+ \tag{3}
+$$
+既有全 j 估计排除 $m\ge2d$。V 在 $d\le m<2d$ 如分母遇 $2p$，分子 $11/12$ 序列早已遇 p，故仍整。A 的 $d+3j$ 块除以 $A_d$，相邻超几何系数比把原参数 i 移 $d/3\equiv1/3\bmod p$，于是恰为 V 的递推；V 的低窗递推分母可逆。这给 (3)。又 $h^p\equiv1\bmod\pi^d$，由 $h-1\in\pi^3$ 与 $3p>d$。因此在真 Hensel 式中 $\chi^d\equiv X^p\chi$，两边 $bX^d\chi V$ 消去，得
+$$
+ \chi V_{<d}(\pi\chi)\equiv X A_{<d}(\pi\chi)\pmod{\pi^d}.
+$$
+低阶段 $\pi\chi$ 是真 $\pi X=B/A$ 逆参至 $t^{d-1}$，平方单位取 $A_{<d}(\pi\chi)^{1/2}$；这里对应的是 $A(\pi\chi)$ 去掉的 $t^pB$ 块。故对所有 a<d，
+$$
+ {\cal B}_{p,a}(T/b)\equiv C_a\pmod p
+ \tag{4}
+$$
+在整个 T 盘成立；模 $\pi^d$ 的误差除 $\pi^a$ 后阶数至少 $d-a>0$，又全部投影系数落在固定未分歧域，故误差被 p 整除。此式不把未经额外标号的 CM 编号乘入 $\mathcal B$。
+
+### 61.3. 半周期及两个固定真实尺度的消去
+
+为付清 PF 的标度，设 $\lambda^6=-68$。在固定物理六次变标下 $\omega_1(0)=\lambda\Omega$：确实取 $X=a x,\ Y=2a^{3/2}y$，$a^3=-1/68,\lambda=a^{-1/2}$，则 $dX/Y=\lambda\,dx/(2y)$。在 $t=0$，
+$$
+ \partial_t(dx/y)=\tfrac12 x\,dx/y-d_x(x^2/y).
+$$
+因 $x=\wp$，e 的导周期为等边格第二类准周期的负半，得
+$\omega'_i(0)=-\pi\bar\omega_i(0)/(2\operatorname{Im}(\tau)|\omega_1(0)|^2)$（本行 π 为圆周率）。故 $L_-'(0)=\pi i/\omega_1(0)$，$L_+(0)=2i\operatorname{Im}(\tau)\omega_1(0)$，以及
+$$
+ \beta=\frac1{4D\lambda^2}.
+ \tag{5}
+$$
+固定 $\beta^3$ 的先前低权论证无需 Legendre 符号；(5) 是本处比较两个实际单位的加强。
+
+$b=p[t^d]A$ 在 $\mathbf F_p$ 中可直接化为
+$$
+ b\equiv-9\left(\frac{(5l-1)!}{(4l-1)!(l-1)!}\right)^2
+ \equiv-9l^2 4^{-2l}\binom{4l}{2l}^2.
+ \tag{6}
+$$
+第一步在 $(2/3)_{4l}$ 末项 $p/3$ 取出 p，以 $1/12,7/12,2/3\equiv l,7l,8l$ 展开；互补阶乘 $(p-1-m)!m!\equiv(-1)^{m+1}$ 给
+$-3((5l-1)!/((4l-1)!(l-1)!))^2/(4l)$，而 $4l\equiv1/3$。第二步用
+$(M-j)!/M!\equiv(-1)^j4^j j!/(2j)!$ 分别在 $j=l,2l$。R301(5) 付 $pc\equiv-4^{-2l}\binom{4l}{2l}$。故若 $X_*^d=-1/b$，有 $(X_*^n pc)^2\equiv16\,4^{-2l}$。
+
+对 $0\le a<M$，R301(16)–(18) 的真 $G=e^{-34cz^d}A_{\mathrm{section}}$ 给 $\alpha_{2a+d}-34c\alpha_{2a}$ 整，因 $2a+d\le2d-4$、起阶6及 $R=p^{-1/(2p)}$ 余项界。由 §59(1)、R303(3)，
+$$
+ C_{a+n}\equiv
+ \frac{-2D\,pc\,17^{d/6}\beta^n}{M!}
+ \frac{(-1)^a C_a}{\binom M a}\pmod p .
+ \tag{7}
+$$
+所用 $(d+2a)!/(p(2a)!)\equiv-(2a+1)$，及
+$(2a+1)a!/(a+n)!\equiv2(-1)^a/(M!\binom M a)$ 在此明确的 $a<M$ 范围成立。端点 $a=M$ 有 $(a+n)!=p!$，不能施用后一单位式，但实际 $C_M=C_{M+n}=0$，因为 $3\nmid M,M+n$。乘上实际边界的 $X_*^n$，令
+$$
+ W=-2D(X_*^n pc)17^{d/6}\beta^n/M! \pmod p.
+$$
+Wilson 给 $M!^2\equiv1$。由 (5),(6)，
+$$
+ W^2=64D^2\big[\beta\,17^{1/3}4^{-1/6}\big]^d
+    =64D^2(8D)^{-d}\equiv1 .
+ \tag{8}
+$$
+括号在选择所需根后与 $(8D)^{-1}$ 差六次根单位，$12\mid d$。这不是把随 p 变化的一般 Hodge 单位误当成小高度数。
+
+### 61.4. 有限域 Jacobi 权和边界
+
+取 $\omega_2:\mathbf F_{p^2}^{\times}\to\mu_{p^2-1}$ 为同一 Teich 标记。对奇 $j=2a+1\bmod2d$，设 $\chi_j=\omega_2^{-(p-1)j/2}$，其在 $\mathbf F_p^\times$ 上为 Legendre 字符 $\eta$，置 $K_j=\sum_{\mathrm{Tr}(x)=1}\chi_j(x)$。迹零非零线的和为零，分迹求和给 $K_j=\tau_{\mathbf F_{p^2}}(\chi_j)/\tau_{\mathbf F_p}(\eta)$，所以 K 是代数整数，各复共轭绝对值均 $\sqrt p$，且 $K_jK_{j+d}=p$：这里 $pj\equiv d-j$ 且 $x\mapsto x^p$ 保迹一集合，故 $K_{j+d}=\overline K_j$。
+
+在低半 $a\le M$，有 $K_j\equiv\binom M a\bmod p$。可直接令 $Y=1/x$，则 $Y^p-Y^{p-1}-1=0$ 的 p 个简单根对应迹一；幂指数 $N=(p-1)j/2=pa+M-a$。其正幂和母式是 $z/(1-z-z^p)$，所以
+$[z^N]=\sum_{r\le(N-1)/p}\binom{N-1-(p-1)r}{r}$。
+$a<M$ 时 Lucas 化为 $\sum_{r=0}^a\binom{M-a-1+r}{r}=\binom{M}{a}$；$a=M$ 时上限 $M-1$、仅 $r=0$ 非零。高半由精确乘积得估值1。因而 (7) 局部配对的逆二项系数正是 $K_j^{-1}$。此配对目前支付真临界半角盘上的整首剩余。把它做成同时适用于所有数域共轭的**古典同源**迹，仍需同一 metaplectic p-line 向量的 Galois 符号；不可只将真实 $\sqrt{\alpha_C/(\pi X_C)}$ 的分支逐 C 自选。且 (7),(8) 本身不证明原第二留数非零。

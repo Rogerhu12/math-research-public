@@ -663,3 +663,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R295 §60：原 J′ 的临界周期环面与第二留数
 
 **已证明。** 原整数权经真实PF临界缩放给有界dagger环面；整个仿射盘Hensel同构保原分支和角。第一常数留数由J(0)=0消失，第二留数非零与同一个J′(0)非零严格等价，原单位槽和两次有界误差均付清。 无穷p的指定第二留数非零仍待证。[同编号全文](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
+
+### R295 §61：全角 p² 内容、真实半周期与 Jacobi 配对
+
+**已证明。** 原全部正权的进位公式给全临界角的整内容，坏Sha迫整个单位盘p²整除。所有低角的Dwork首窗、真实β和边界符号均核；半型Jacobi的精确乘积p与首剩余二项系数有初等证明，端点另按真实零系数处理。 全球同源相位及原第二留数非零仍待证。[同编号全文](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
