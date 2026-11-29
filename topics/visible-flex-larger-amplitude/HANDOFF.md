@@ -26,7 +26,6 @@ root于2026-11-29T21:20:13.019355+00:00在公共Actions临时partial sparse clon
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) e2007954fc771545c4d93ef45e219ee079f3d55f
 <!--run124-fixed-analytic-guide-complete-spheres-standard-forward-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-standard-forward-46296788551-1.json) 双README真pull 99c6a4779d853fd7422ba8e08dc4919a4c8a7145
 <!--run124-fixed-analytic-guide-complete-spheres-standard-reverse-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-standard-reverse-46296788551-1.json) 双README真pull 15045a4366a97f659df769e95c45b4eb8b3d2385
-<!--run121-compensated-common-rotation-long-gc-->121 [实测](notes/run121-compensated-common-rotation-long-gc-46285742402-1.json) 双README真pull 066615e7194cccc1063f6b621325a08427b6f9e0
 <!--run122-curved-dwell-true-metric-triples-long-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-long-gc-46287467262-1.json) 双README真pull a743326fcdece217637ae0135b60e82c195c9858
 <!--run124-fixed-analytic-guide-complete-spheres-enriched-reverse-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-enriched-reverse-46296788551-1.json) 双README真pull 286c486952316d8f3c80a4ef4aa0c11a470a7396
 <!--run122-curved-dwell-true-metric-triples-short-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-short-gc-46287467262-1.json) 双README真pull 191219b91b2a92d1a5a0ff370e790e2fa3be9880
@@ -39,3 +38,4 @@ root于2026-11-29T21:20:13.019355+00:00在公共Actions临时partial sparse clon
 
 - **新输入。** R1031真cap桥/锁岛反法球排126当前reach；全部prepared身份留，未运行。125双高度真实.130拱与128凹握环面包待正式刊/原预算；127另核真实正K帽唇符号，未启动。解析全g/宏观/固定精化尚欠。
 <!--run121-compensated-common-rotation-short-gc-->121 [实测](notes/run121-compensated-common-rotation-short-gc-46285742402-1.json) 双README真pull 63e3f98ca7764b44ecb90093a533b5602e5ab575
+<!--run121-compensated-common-rotation-long-gc-->121 [实测](notes/run121-compensated-common-rotation-long-gc-46285742402-1.json) 双README真pull c5b3d9a54ae03f82337d748c439a4b3a09bfc4ee
