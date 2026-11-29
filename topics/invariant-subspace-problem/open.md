@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-all-kernel-finite-support-3285-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-zero-degree-two-CRT-3290-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；211原p1/q≠0,±1/u≠0,1/P0≠0及旧闭面保档。1⁴新[整零叶全闭](results/R150-appendix-essential-four-unit-four-reduced-points-entire-zero-leaf-exclusion.md)：F0/压缩奇线/非零nilpotent全部覆盖；全mean付新J与d单位，三原Ci在同三根给首一余式P0/P1/P2，正乘新头平方后E6/F7的模5完整Euclid返1，未倒新头或舍根。物理∞与全部邻边零保留。结合已刊连通/无active叶，五点Gram图最小度≥2；续零点degree2/3/4、全部原P/N/means/物理Hankel锥，不重已闭零叶。
+1. rankH4余211/1⁴；211旧闭面保档。1⁴整零叶闭、五点最小度2。新[degree2准确CRT与原H限制](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-exact-weight-components-and-Gram-restrictions.md)：零行两原源给(S,U−V)及(2S−1,(U−V)²)完整两因子，S=a+b。half原m有显式逆，H(w)付AB∈(U−V)、AB²0，点集须CD及ACD/BCD；S0则真m0、dA−dB=aAB、活动原N_B非零rank≥3迫旧12×10rankdrop。两分支保全部P/N/mean及物理∞；续half原四均值和零和原几何，degree3/4仍开。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

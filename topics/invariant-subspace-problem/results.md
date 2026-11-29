@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜零degree2的精确两因子与原Gram限制。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-exact-weight-components-and-Gram-restrictions.md)：原零mean和零点第三偏导给准确CRT，half保配对差平方与m普通逆；原H(w)保AB差倍及平方零、两triangle开图。零和分支真m0，原H行差和非零quadric迫真实活动支撑旧rankdrop；未以必要条件宣布排空。
+
 - **2026-11-29｜几何余六次的(9,6)规范与全部左核有限位置。** [完整证明](results/R150-appendix-unit211-global-bidegree-nine-six-and-all-kernel-finite-zero-support.md)：真实束体积付ρhom与首一基的准确尺度；固定原平方矩阵逆使每个左核产生独立六次，共同零方案长≤r−4。当前unit211无基点五次像令r仅9/10，降秩支Z长≤5、一般≤6；原11H与全秩子式给普通标签，保scheme厚度和全部P/N。
 
 - **2026-11-29｜零点恰有一个邻点的整原支全闭。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-entire-zero-leaf-exclusion.md)：完整原mean与同三根恢复保两isotropic分支；原节点偏导给全部首一余式，两个普通正乘消元身份产生E6/F7，全度保留的mod5 Euclid证书排复公共根。F0/奇线/非零nilpotent三支及∞全覆盖；故剩余五点Gram图最小度≥2，degree2/3/4继续。

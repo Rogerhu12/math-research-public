@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 9e646655cc3f65670677f2abf8da57930551219b（2026-11-29T09:53:46.238758+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** ceaa071feb3b8df668f967b6a13bd688a5a0b9ad（2026-11-29T09:55:16.240155+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE本会话进行中已复核；2026-11-29 09:29:47 UTC真实pull，根规矩无变、状态相符；私有回执不公开。
 - **执行环境：** native稀疏库正常，私库/tmp原径保。09:32读d58c892913a236c7ddd1b6384c34ca6293d7c168双README无变，前缀错未写已修。题09:47核153443443B无超限[回执](notes/2026-11-29-topic-metadata-size-0947-8542.json)；10:47前再核。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-all-kernel-finite-support-3285-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-zero-degree-two-CRT-3290-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5仅Cat3/dimW4/y∉W；rankH3闭，rankH4余211/1⁴。1⁴旧闭支保；新[整零叶全闭](results/R150-appendix-essential-four-unit-four-reduced-points-entire-zero-leaf-exclusion.md)：原全mean/必要节点保三根，同首一除法和不倒新头消元得E6/F7；完整mod5 Euclid1。F0/奇线/非零nilpotent三支全盖，两isotropic/∞不漏。故五点图最小度≥2，续零点degree2及全原P/N；rankH5与inner ess4/5/6/算子桥仍开。
+- 外均值5仅Cat3/dimW4/y∉W；rankH3闭，rankH4余211/1⁴，整零叶已闭/最小度2。新[零degree2准确CRT](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-exact-weight-components-and-Gram-restrictions.md)：(B2,B3)=(S,U−V)∩(2S−1,(U−V)²)，保half厚度；half真m单位、原H(w)付AB∈(U−V)/AB²0、CD与两triangle覆盖。S0真m0，dA−dB=aAB且原非零quadric迫活动支撑旧rankdrop。续两支全mean/P/N；rankH5/inner ess4/5/6/桥开。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭
