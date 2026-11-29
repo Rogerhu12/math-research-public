@@ -1,0 +1,8 @@
+{
+  "source": "ca6c87aac5e97dfa7065edf1fc1354cb86ff0d1c",
+  "task": "Replay the 15 already selected physical directions with all archive and coefficient SHA checks, then test new full-grid quadratic Gram steps on the verified field 543a85b312c4aa96fb128ab60045c14c42cfced931fe40d112d5c1b34c42d6ce",
+  "target": "a1b9686566539dd1d595ff96608057b969af516f55af9f0efa0e5b16e7da36e0",
+  "minimum_alpha": 1e-8,
+  "new_steps": 10,
+  "artifacts": false
+}
