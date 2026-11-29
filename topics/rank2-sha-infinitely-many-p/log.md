@@ -248,3 +248,7 @@ source 86535e20039ca1e87086c926286cc2adbd9b7a47，run [46264245823](https://gith
 ### 2026-11-29 13:24:55 UTC — R1078 §44
 
 三条真实二挠平移的完整父函数恒等恢复固定秩零三次伙伴。保全π/β两轴、全部primitive野标和真实Frobenius缩放，原单S的p阶剪切准确等于该伙伴的π行；LT首项、两轴restriction核及带offset的反射Kummer–Chebotarev证明在原辅助射线上确有阶p非零。原坏尚未强迫这个指定剪切消失，完整同源核与Miller弦余不能省。 [全文](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。逐一推送；API公开53100ada5da2c29b1e03ce5fa06b10dc87590a3f、私库72ef696e6cd90bf91b0be3ce80cb07c11b66ab12，四README/QUEUE同，实际pull仍待执行器恢复。
+
+### 2026-11-29 13:33:13 UTC — R1079 §3
+
+两条原Cartan边核在四元行列式空间的完整Fourier逐点为q²倍自身，连零矩阵与可逆矩阵都核。真实Hom格及全部靶单位质量给固定权二层389；Sturm65把原Hecke系数恒等延至整形式，保原父类与两条对数。 [全文](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。单结论即推；API公开d7c620e5b3fd57aace5ec368b5276610db6ef7d8、私库bd838fa4b4313a5d7220fbfdd78c0febaed802b7，四README/QUEUE保持，实际pull仍待执行器恢复。v22生产已取得实际run46267290603/job141360000052，13:25:07进入计算、仍运行，未称PASS。

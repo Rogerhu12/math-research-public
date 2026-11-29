@@ -88,3 +88,7 @@ source 86535e20039ca1e87086c926286cc2adbd9b7a47，run [46264245823](https://gith
 13:23:18—13:23:27 UTC重新枚举14个非归档owned仓库，逐in_progress/queued/waiting/pending/requested及全部实际job核查：11个未完成job，其他四状态无run，无分页遗漏/错误。本次单作业加入后12≤20。执行器仍不可用，故依根README8的备用通道，仅给已经保存的新生产workflow增加main窄push触发（四个专属文件），同步固定request中的workflow哈希。原112数学源及其清单、实际软件PASS见证、全部原门、容器4CPU/16GB/无网/只读与21000s时限均不变。
 
 本次workflow SHA-256 b2f120671a182cbdd144c6551f210e791d6bfbc5f1196e40d283c08e1bb75112，request SHA-256 c37de834337d59686e798acd5b924169e43d99e71d6c01b9ba64e904036baef3；producer/launcher与上表一致。这是一次实际触发请求，待取得run/job后记实；尚无新的生产PASS。API已读公开68afcb784d3cebb0e94b8b98013fed3dcd57ee4a、私库3c566641554b2892bfe2c07b48a04391a9f084b5，四README/QUEUE保持；实际pull未恢复。
+
+## 2026-11-29 13:33:13 UTC — 原生产实际启动
+
+实际source53100ada5da2c29b1e03ce5fa06b10dc87590a3f，run [46267290603](https://github.com/Rogerhu12/math-research-public/actions/runs/46267290603)，job141360000052，attempt1。13:24:29开始，checkout成功；固定镜像于13:25:07拉取完成，原完整计算步骤自13:25:07运行。13:27 job仍in_progress，完整job日志端点尚BlobNotFound/404，故尚未核读G14/实际native计数/终门，也不作生产PASS声明。按该真实起点21000秒到19:15:07 UTC；仍按实际终态和完整日志核验，不以预计时间替代结果。
