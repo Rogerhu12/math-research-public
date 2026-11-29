@@ -21,3 +21,5 @@
 **R1079 §24 已证明**：真实全环类双对数与P(qr)模p相同；固定Qp²(√−p)上的反迹消公共锚，给同一f389/D_x全CM矩。实际Ξ(a)及全部同源范数将它转为完整本原双角色周期，原坏迫指定p位v_(ζp−1)>2；某个周期恰二仍未证明。 [全文](results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)。
 
 **R1079 §25 已证明**：原可除Selmer正槽的整Smith核给满阶严格类，有限系数正合列保负类实际阶；与原高p层合同像无共同V子商后，同一有限—奇异单位给每层c_b(qr)=0及完整双对数点∈pᵇE(H_qr)。q,r随b变，不能据此令固定周期为零。 [全文](results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)。
+
+**R1078 §59 已证明**：每个原严格P给真实未分歧且Σ分裂的J/M；原Picard杯评价为零恰当且仅当同一X是NJ/M的全局范数。直接用实际理想类、Chebotarev及循环Hasse范数证明，不将处处局部范数或S单位范数混入。 [全文](results/R1078-original-picard-cup-and-tate-shifted-return.md)。

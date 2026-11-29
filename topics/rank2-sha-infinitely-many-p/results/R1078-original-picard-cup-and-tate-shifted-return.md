@@ -175,3 +175,112 @@ $$
 最后，$t$ 在原 $M_1$ 中非 $p$ 幂，其 $\pi$ 估价为 $-(p-1)$ 乘固定 prime-to-$p$ 次数。限制到 $M_2$ 仍非零：原
 $\operatorname{Gal}(M_2/M_1)$ 的 $\Delta$ 共轭作用平凡，故 Kummer 限制核的乘法角是 $\bar\chi_{\rm cyc}$；$t$ 的乘法角为平凡角，两者不同。本节具体第二槽不能通过仅升原第二层消掉。但原通常 Selmer 控制的 native 角与 $d(-1)$ 仍须由真实整对应连接。
 
+
+## 59. 原 Picard 杯的严格评价等价于真实双范数障碍
+
+**已证明。** 继续 §57 的同一个 $M=M_1$、$W,X$、
+$N=M(\sqrt[p]{W})$、$\sigma$、$\gamma$ 和实际 $\Sigma$ 外除子
+$\mathfrak C$：
+$$
+ N_{N/M}\gamma=X,\qquad
+ \operatorname{div}_{\Sigma}(\gamma)=(1-\sigma)\mathfrak C,\qquad
+ \operatorname{res}b^0=[N_{N/M}\mathfrak C]\otimes\zeta_p.
+\tag{BN1}
+$$
+取任一原严格类
+$P\in H^1_c(\mathcal O_{K,\Sigma},e)$，用其在普通 $H^1$ 中的像。
+若该像非零，限制到素于 $p$ 次数的 $M/K$ 后，以原帧得到循环
+$p$ 扩张 $J=J_P/M$。它在所有有限位未分歧，并在每个
+$\Sigma$ 位完全分裂。设 $L=NJ$，则
+$$
+ \boxed{\quad
+      \langle b^0,P\rangle_{\mathrm{AV}}=0
+           \quad\Longleftrightarrow\quad
+                       X\in N_{L/M}(L^\times).
+        \quad}
+\tag{BN2}
+$$
+右端是实际全局范数，不是局部范数，更不是 $\Sigma$ 单位范数。
+若 $P$ 的普通像为零，两端按 $J=M$ 理解，均自动成立。
+
+### 59.1. 真双循环扩张和已经满足的局部范数条件
+
+$W$ 的 Kummer 类在 $\Delta=\operatorname{Gal}(M/K)$ 下属于
+$L_0=(d/e)\xi$ 的原同调角，而 $P$ 属于 $e$；
+两角在充分大的研究 $p$ 上不同。因此 $J\ne N$，
+$\operatorname{Gal}(L/M)\simeq C_p\times C_p$。
+这里暂以 $L_0$ 记同调系数，避免与域 $L$ 混淆。
+
+在 $\Sigma$ 位，$J/M$ 分裂，故 $L/M$ 的当地非平凡部分就是
+$N/M$。§57 已知 $X$ 为这一循环扩张的局部范数。
+在 $\Sigma$ 外，$N/M$ 和 $J/M$ 都未分歧，而 $X$ 为单位；
+未分歧局部扩张的单位范数满射。因此 $X$ 已在每一处是
+$L/M$ 的局部范数。所有分解群都是循环的。
+(BN2) 精确保留从这些局部事实到全局范数的剩余障碍。
+
+Artin–Verdier 对偶在 Picard 部分的类域描述，以及
+restriction/corestriction 的相容性，把
+$\langle b^0,P\rangle$ 的零性等价为
+$$
+            \operatorname{Art}_{L/N}(\mathfrak C)=0.
+\tag{BN3}
+$$
+确实，原 $J/M$ 角色在 $N_{N/M}\mathfrak C$ 上的值等于
+其限制角色在 $\mathfrak C$ 上的值。
+$[M:K]$ 素于 $p$，故下降不会改变零性。
+(BN1) 已经固定原帧和 $\zeta_p$；这一步没有把整 Picard 类
+降到泛纤维 Brauer 群。无须引用更一般的双循环 knot-group 公式；
+下面直接证明 (BN3) 与右端范数等价。
+
+### 59.2. Artin 值零给真正全局双范数
+
+$L/N$ 未分歧且 $\Sigma$ 处全裂，故包含在 $N$ 的
+$\Sigma$-Hilbert 类域中。若 (BN3) 成立，Chebotarev 在这个
+实际类域中给一个素于 $\Sigma$ 的素理想 $\mathfrak D$，它代表
+$\mathfrak C$ 的完整 $\Sigma$ 理想类，并在 $L/N$ 分裂。
+于是可选 $\delta\in N^\times$ 使
+$$
+          \mathfrak C-\mathfrak D=\operatorname{div}_{\Sigma}(\delta).
+$$
+令
+$$
+             \gamma'=\gamma/\delta^{\,1-\sigma}.
+$$
+则 $N_{N/M}\gamma'=X$，且
+$\operatorname{div}_{\Sigma}\gamma'=(1-\sigma)\mathfrak D$。
+
+$L/M$ 阿贝尔，所以 $\mathfrak D$ 的全部 $\sigma$ 共轭也在
+$L/N$ 分裂。$\gamma'$ 在 $\Sigma$ 外的零极只在这些分裂位；
+其它位是未分歧扩张中的单位，因而当地均为范数。
+$\Sigma$ 位本身完全分裂，亦无当地障碍。
+对循环扩张 $L/N$ 用 Hasse 范数定理，得到真正
+$Y\in L^\times$ 满足
+$$
+                N_{L/N}Y=\gamma',\qquad N_{L/M}Y=X.
+\tag{BN4}
+$$
+$Y$ 无须是 $\Sigma$ 单位；本证明没有作这项加强。
+
+### 59.3. 真正双范数迫原 Artin 值零
+
+反过来，若 $X=N_{L/M}Y$，可在 (BN1) 选
+$\gamma'=N_{L/N}Y$。这不改变由原杯决定的 (BN3) 的值。
+在 $L/N$ 不分裂的 $\Sigma$ 外素理想处，未分歧度恰为 $p$，
+故 $\operatorname{ord}_v\gamma'$ 是 $p$ 的倍数。
+
+考察 $\sigma$ 在 $N$ 素理想上的轨道。
+若轨道长一，该素在 $N/M$ 惰性。此处两扩张均未分歧；
+唯一的度 $p$ 未分歧局部扩张已经包含 $J$ 的当地扩张，
+故 $L/N$ 在这里分裂，Artin 值为零。
+在 Artin 值非零的轨道上，轨道长度因此必为 $p$。
+由
+$\operatorname{div}\gamma'=(1-\sigma)\mathfrak C$ 以及每个差为
+$p$ 的倍数，$\mathfrak C$ 的系数模 $p$ 在整条轨道上常值。
+又因 $L/M$ 阿贝尔，这条轨道上的 Artin 元相同，
+所以其完整贡献为 $p$ 倍而归零。逐轨相加即得 (BN3)。
+
+这完成 (BN2)。原问题的剩余任务现在可以具体表述为：
+控制同一原 $X$ 在由全部原严格 $P$ 给出的这些实际双循环域中的
+全局范数性，或其障碍如何张成原严格对偶。
+仅有所有当地 Hilbert 值零、每个域各自的循环范数性，
+都还不能作此结论。
