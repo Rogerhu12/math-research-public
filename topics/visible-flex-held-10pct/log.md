@@ -543,3 +543,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 03:43 UTC — Astra-held10-7c4e33ee-20261128 — 完整M48初值与全节点六jet转移真实返回
 
 [完整M48初值与全节点六jet转移真实返回](notes/2026-11-29-design-M48-complete-staged-inlets-and-lift-return.md)：old/new/transfer三原owner均真0/remaining0，I121/J121×40与I145/J145×48全付，1579×145初猜3fdb、transferdc557，102×4640六jet/原mean/参考系数1保持。准确撤销12413后独立分阶段工程门有实峰依据，未降低原BVP门；不冒accepted。
+
+
+## 2026-11-29 03:43 UTC — Astra-held10-7c4e33ee-20261128 — 完整M48严格BVP实际准备与唯一候补
+
+[完整M48严格BVP实际准备与唯一候补](notes/2026-11-29-design-M48-ordinary-complete-J-stage-prepared.md)：metadata真0、236绑定command4cb7、完整四字段3fdb字节同；唯一32244按真实RAM2899943876/盘2316234752B排队。每J原全装配QR、tol2e−7/RHS8/mean/BC/metric全保，首门RAM未过且未numeric child；准备不冒接受。

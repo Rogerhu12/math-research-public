@@ -1,0 +1,77 @@
+{
+  "kind": "actual_M48_complete_lift_initializer_and_fresh_J_stage_preparation",
+  "recorded_utc": "2026-11-29T03:38:00.719327+00:00",
+  "actual_command": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-full-J-preparation-20261129-a/command.json",
+    "sha256": "4cb7ef482158b649963c1476b8d577fc9543a560c3f87d08ca1ee0c9d5566652",
+    "bytes": 70088
+  },
+  "actual_launch": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-full-J-preparation-20261129-a/launch.json",
+    "sha256": "763294b056d87bda71414a6429a8f3031dc61b40abf3b784b441da666310f66f",
+    "bytes": 1793
+  },
+  "actual_metadata_preparation": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-full-J-preparation-20261129-a/metadata-preparation.json",
+    "sha256": "f7db7beefbb148e63c9765f944cd848fe83fe4a3afe86eb7ef8b02ecf7c7e9c7",
+    "bytes": 5271
+  },
+  "actual_metadata_returncode": 0,
+  "original_complete_initializer": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-full-J-preparation-20261129-a/literal-initial.npz",
+    "sha256": "3fdb8bd1ac15f05c4160b296da3463d9349d7a17595feb1c8c0aca195e048175",
+    "bytes": 1564073
+  },
+  "actual_C_order_storage_identity": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-full-J-preparation-20261129-a/complete-storage-identity.json",
+    "sha256": "11bca49b86647eb11f8598f4f921539812fb3c4db4abc8266cf36844cba6fda3",
+    "bytes": 1688
+  },
+  "all_original_1579_nodes_and_complete_fields_retained": true,
+  "source_role": "complete_unaccepted_M48_lift_of_original_metric_failed_M40_state",
+  "source_accepted": false,
+  "output_accepted": false,
+  "original_fresh_complete_J_entry": true,
+  "no_retained_J_or_tmpfs_branch": true,
+  "exact_source_bindings_count": 236,
+  "actual_tool_session_id": 32244,
+  "actual_initial_tool_chunk_id": "dd880c",
+  "observed_gate_snapshot": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-full-J-preparation-20261129-a/first-observed-prelaunch-gate.json",
+    "sha256": "9fd9ef1005e71f25c5c31503032f3fb543670049ff18ba6db7fd2701445b6391",
+    "bytes": 1503
+  },
+  "observed_gate": {
+    "event": "waiting_for_complete_owned_ordinary_disk_recovery_gate",
+    "utc": "2026-11-29T03:38:00.693567+00:00",
+    "elapsed_seconds": 100.10034600699873,
+    "source_sha256": "e9ba2866e8495433b6de8e30925dfa0ae75cff67bd60e056820e2f42c0fcb92f",
+    "command_record": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-full-J-preparation-20261129-a/command.json",
+    "command_record_sha256": "4cb7ef482158b649963c1476b8d577fc9543a560c3f87d08ca1ee0c9d5566652",
+    "numerical_root": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-full-J-20261129-a",
+    "observer_outdir": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-full-J-observer-20261129-a",
+    "termination_request": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-full-J-termination-20261129-a.json",
+    "control_nonce": "held10-r87-strict-lambda256-M48-original-full-J-ext4-20261129-a",
+    "required_RAM_bytes": 2899943876,
+    "required_ext4_free_bytes": 2316234752,
+    "actual_budget_filesystem_path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129",
+    "logical_mapped_or_mincore_RAM_credit_bytes": 0,
+    "disk_allocation_credit_bytes": 0,
+    "additional_tmpfs_backing_RAM_charge_bytes": 0,
+    "observation": 21,
+    "actual_available_RAM_bytes": 2218905600,
+    "actual_ext4_free_bytes": 18542510080,
+    "allowed": false,
+    "numerical_child_started": false,
+    "actual_observer_invoked": false
+  },
+  "required_prelaunch_RAM_bytes": 2899943876,
+  "required_prelaunch_ext4_disk_bytes": 2316234752,
+  "full_production_RAM_budget_unchanged": true,
+  "external_margin_bytes": 536870912,
+  "logical_mapped_RAM_credit_bytes": 0,
+  "original_tol": 2e-07,
+  "original_metric_gate": 1e-06,
+  "new_BVP_acceptance_not_inferred": true,
+  "scope": "Metadata preparation and actual unique prelaunch owner only; the gate snapshot is an observation, not terminal or mathematical progress."
+}
