@@ -170,3 +170,112 @@ $$
  \tag{4}
 $$
 $V_H\bmod p=V\bmod(p,t^{n+1})$ 是原真实 Weierstrass 族归一化的 Hasse，不是任意模拟多项式。V 的高尾从 $3(m+1)=(p+1)/4=n/2$ 起即可能贡献除 p 后的量，(4) 保留了它。固定 $G$ 中仍有非代数的逆半次周期，不能仅由 (2) 或 (4) 称 (3) 为某固定 proper 曲线的 Hasse–Witt 项。
+
+### 60.60. 同一原 J′ 的临界周期覆盖、单一双负特征及第二留数
+
+**已证明。**
+
+### 60.1. 全部整数权与临界覆盖
+
+用固定物理 PF 稿 (1)，$p\equiv11\bmod12$，排其固定有限坏素；$d=p+1,\ n=d/2,\ \pi^d=p$，在含所用常数的一个 p 进有限扩域 L 工作。若 $N=np^r$，则
+$$
+ D_r=\pi^{N-n}C_N=p^{(p^r-1)/2}C_N,\qquad
+ v_p(D_r)=v_p\big(J_p(p^r)\big).
+ \tag{1}
+$$
+事实上 R303(23) 给 $J_p(p^r)=(p^r)!(34c)^{-p^r}\alpha_{dp^r}$，$v(c)=-1$，R303(3) 的 $\alpha_{dp^r}/s_{dp^r}$ 是单位。由 PF(1)，$s_{dp^r}=K\beta^{-N}C_N\,N!/(2N)!$。$n,p^r,dp^r$ 中实际需要的三数 $np^r,p^r,dp^r$ 的 p 进数位和分别 $n,1,2$，Legendre 公式给总阶乘及 $c^{-p^r}$ 的附加估值为 $(p^r-1)/2$。原 $J_p$ 非恒零，$J_p(0)=0$，故 $vD_r\to\infty$，且 $J'_p(0)\ne0$ 当且仅当 $vD_r=r+O_p(1)$。任何单个有限 $D_r$ 非零均不替代这一斜率。
+
+记 $A_\pi(X)=A(\pi X), V_\pi(X)=V(\pi X)$。它们为在单位闭盘的某严格邻域上收敛的整幂级数，以下写作 dagger。在 A,V 的第 $t^{3j}$ 系数中，每一 $p^e$ 层的两个分子 Pochhammer 的可除因子数各至少 $\lfloor j/p^e\rfloor$，分母中的 $j!$ 恰为此数，另一 Pochhammer 至多再多1。分母的有关整数至多 $3j+1$，因而两个系数皆有
+$$
+ v_p\ \ge-\lfloor\log_p(3j+1)\rfloor .
+$$
+若 $m=3j>d$，则 $m/d>\lfloor\log_p(m+1)\rfloor$：在 $m+1<p^2$ 直接，在更高范围只需查每级起点 $p^e-1$。当 $0<m\le d$，V 的分母 $3j+1$ 序列尚未遇到 p 的倍数；A 仅 $m=d$ 遇到一个，在分母 $3j-1=p$。此时分子的 $1,7\bmod12$ 两条序列第一次 p 倍数分别为 $11p,5p$，均超 $4d$。于是取 $b=p[t^d]A\in\mathbf Z_p^\times$ 得
+$$
+ A_\pi(X)\equiv 1+bX^d,\qquad V_\pi(X)\equiv1
+$$
+模 L 的极大理想。固定 $c_b^2=b$。选择的 $b$ 与 R303 原 sigma 首极 $c$ 不是同一符号。
+
+### 60.2. 保原标号的整个仿射盘 Hensel 同构
+
+以下 $u=v/\pi$ 是 PF 的 $v=B/A$ 经临界缩放；复热稿的 disk 参数已按 PF(1) 付了固定代数尺度。以 X 写精确模型
+$$
+ y_0^2=1+bX^d,\qquad u=X/(1+bX^d).
+$$
+在真 PF 临界盘 $t=\pi w$ 中 $u=wV_\pi(w)/A_\pi(w)$。求两者在同一 u 上的真正变元 $\chi(X)\equiv X$，所需方程是
+$$
+ \chi V_\pi(\chi)(1+bX^d)-X A_\pi(\chi)=0 .
+ \tag{2}
+$$
+在 $\chi=X$ 的剩余解上，左边对 $\chi$ 的导数为 $1+bX^d-dbX^d=1$ 模极大理想。故存在唯一整 dagger 解。具体可选半径 $R>1$ 足够接近1，使初始误差和导数减1的 Gauss 范数仍严格小于1、两被代入级数在稍大半径收敛，并使隐式牛顿法在 $X+\varepsilon L\langle X/R\rangle$ 中收敛。高阶 Taylor 系数范数在 $R\downarrow1$ 时有界，初始严格小误差保证收缩；或先在单位 Gauss 环作有限步牛顿再略放大 R。解的常数为零，写作 $\chi=Xh$，$h\equiv1$。由 (2)
+$$
+ A_\pi(\chi)=(1+bX^d)hV_\pi(\chi),\qquad
+ A_\pi(\chi)^{1/2}=y_0\sqrt{hV_\pi(\chi)} .
+$$
+平方根取真 $X=0,y_0=1$ 分支；$h(0)=V_\pi(0)=1$。整个右方的额外因子是统一 dagger 单位。在 $y_0=0$ 或 $X=0$ 仍是原仿射盘同构，不使用这两处的未经证实的 meromorphic continuation。
+
+因 $f_0$ 在固定 t 盘整，$\pi^{-n}\sqrt{hV_\pi(\chi)}\,f_0(\pi\chi)$ 是原生成函数的同一变元下的 dagger 幂级数，除了显式 $\pi^{-n}$ 外无额外逐系数分母要求。对 $X\mapsto\zeta X,\ \zeta^d=1$ 作真角 n 投影，得到唯一
+$$
+ X^n\mathcal B_p(X^d)
+  =\frac1d\sum_{\zeta^d=1}\zeta^{-n}\pi^{-n}
+     \sqrt{h(\zeta X)V_\pi(\chi(\zeta X))}\,f_0(\pi\chi(\zeta X)).
+ \tag{3}
+$$
+$\mathcal B_p$ dagger。原 $u\mapsto\zeta u$ 与此相同，因 $u=X/(1+bX^d)$。乘 $y_0$ 后，原 $u^{N}$ 系数恰为 $D_r$，因为 $N=np^r\equiv n\bmod d$，在 $u=0,y_0=1$ 真盘上 $w=\chi(X)$。特别 (3) 的 tame 角属于原曲线和该指定参数。
+
+### 60.3. 固定乘法群上的初等微分与有界误差
+
+令 $s=c_b X^n,\ T=s^2,\ y_0^2=1+s^2,\ z=y_0+s$。则 $y_0-s=z^{-1}$，$s=(z-z^{-1})/2,\ y_0=(z+z^{-1})/2$。原角 n 在变换 $s\mapsto-s$ 为负，截面的 $y_0$ 奇性在 $y_0\mapsto-y_0$ 亦为负；在 z 坐标相应的两个变换是 $z\mapsto1/z$ 与 $z\mapsto-1/z$。由
+$$
+ u^n=s/(c_b y_0^d),\qquad d s/y_0=d z/z
+$$
+（此行微分 d 与整数 $d=p+1$ 依位置区分）得真实一形式
+$$
+ \alpha=y_0X^n\mathcal B_p(X^d)\frac{du}{u}
+      =P_p(T)\frac{dz}{z},\qquad
+ P_p(T)=\frac{1-pT}{n c_b}\mathcal B_p(T/b).
+ \tag{4}
+$$
+右侧是 **同一固定乘法群** 的 dagger 一形式，连 $z=\pm1,\pm i$ 也正则。其常数 Laurent 系数泛函为
+$$
+ {\cal C}(P)=[z^0]P\!\left((z-z^{-1})^2/4\right)
+   =\sum_{j\ge0}(-1)^j\binom{2j}{j}P_j/4^j .
+ \tag{5}
+$$
+dagger 衰减保证收敛。对于 $P(T)dz/z$，减去 ${\cal C}(P)dz/z$ 后逐项除非零 Laurent 指数即得 dagger 原函数，因为指数分母损失仅对数级。可选其常数为零，在 $z\mapsto1/z$ 反对称且在 $z\mapsto-z$ 对称。
+
+基准形式 $\eta=dz/z=n c_b X^{n-1}dX/y_0$。在**原** $u=0,X=0,y_0=1$ 的 $u^{N}du/u$ 系数，由换参数取留数得
+$$
+ \eta_N=n c_b b^{l_r}\binom{N-1/2}{l_r},
+ \qquad l_r=(p^r-1)/2 .
+ \tag{6}
+$$
+因为 $N-1/2=l_r+p^{r+1}/2$，二项数为 $\prod_{i=1}^{l_r}(1+p^{r+1}/(2i))\in1+p^2\mathbf Z_p$。所以每个 r 的此具体槽是单位。原盘上 $X=X(u)\in u\mathcal O_L[[u]]$ 由 $X=u(1+bX^d)$ 得，$z^{\pm1}=y_0\pm c_bX^n$ 均有整系数。任一给定 dagger Laurent 函数在该盘的 Taylor 系数统一有下界：其各 Laurent 单项式有整系数，而前系数趋零并有统一下界。于是写 $\alpha={\cal C}(P_p)\eta+dG$ 后
+$$
+ D_r={\cal C}(P_p)\eta_N+N[u^N]G,\qquad
+ v([u^N]G)\ge-O_p(1).
+$$
+由 (1)、(6)，必 ${\cal C}(P_p)=0$。这与原中央值零相符，不涉及尚待证的导数。确定的 G 是奇偶性如上的真正有界原函数。将其写成 $\sum_{j\ge1} g_{2j}(z^{2j}-z^{-2j})$，除以 $z^2-z^{-2}=4s y_0$ 后各项为在 $1+2T$ 的整 Chebyshev 多项式 $U_{j-1}$，系数仍指数衰减。因此
+$$
+ G=s y_0 Q_p(T),\qquad
+ (1+2T)Q_p+2T(1+T)Q'_p=P_p,\qquad Q_p\text{ dagger}.
+ \tag{7}
+$$
+$G$ 和 $Q_p$ 因所定的奇偶性唯一。再次用同一个 $du/u$，得
+$$
+ G\,du/u = \frac{1-pT}{n}Q_p(T)\frac{dz}{z}=c'_p\eta+dH,\qquad
+ c'_p=\frac1n{\cal C}((1-pT)Q_p).
+ \tag{8}
+$$
+同理 H 是有界 dagger 原函数。结合两次原盘系数关系，准确有
+$$
+ D_r=N\big(c'_p\eta_N+N[u^N]H\big),\qquad
+ v([u^N]H)\ge-O_p(1).
+ \tag{9}
+$$
+若 $c'_p\ne0$，对充分大 r 第一项有界且支配，$vD_r=r+v(c'_p)$；若 $c'_p=0$，则 $vD_r\ge2r-O_p(1)$。由 (1)，
+$$
+  J'_p(0)\ne0\quad\Longleftrightarrow\quad
+ {\cal C}((1-pT)Q_p)\ne0 .
+ \tag{10}
+$$
+此判据读原整数权、原固定 theta、实际 CM 周期矩阵及原标号的一条具体线，(6) 付清其读数。它没有把同一曲线另一处非零或整个空间非零当作所需结论。由 R303(26)–(27)，(10) 的非零足以保证通常 full Sha 初级有限。是否有无穷多个 p 使此**同一个**第二留数不为零仍待证。

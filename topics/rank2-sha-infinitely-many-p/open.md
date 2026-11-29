@@ -121,3 +121,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R295 §59：原物理 Picard–Fuchs 局参与 Hasse 全进位
 
 **已证明。** 固定代数族的完整de Rham凭据给真PF解A,B和原物理局参；两个已知低权系数证明尺度固定代数。实际Hasse三项超几何代表保留全部除p后的高尾与对数修正，未将逆半次周期误认作固定曲线Hasse–Witt项。 [同编号全文](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
+
+### R295 §60：原 J′ 的临界周期环面与第二留数
+
+**已证明。** 原整数权经真实PF临界缩放给有界dagger环面；整个仿射盘Hensel同构保原分支和角。第一常数留数由J(0)=0消失，第二留数非零与同一个J′(0)非零严格等价，原单位槽和两次有界误差均付清。 无穷p的指定第二留数非零仍待证。[同编号全文](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
