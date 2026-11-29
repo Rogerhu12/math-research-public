@@ -135,3 +135,5 @@
 - [R150-COLLISION：真实非线性腰碰撞与精确分离简单波](results/R150-supplement-exact-nonlinear-waist-collision-and-separated-simple-waves.md) — 全finite-amplitude Gauss–Codazzi、真实闭平腰与固定开grip、rank-two交互；同metric两边界嵌入族，未封闭。
 
 - [R150-ASQ25TIGHT：三实际signed物理列的紧联合界与真参数投影](results/R150-finite-actual-three-signed-physical-columns-and-strict-parameter-pivot.md) — 真实同source的已成strong界与六actual中心联用，joint误差.000153534/.000298970；strict投影真实非零，完整正/高/finite Schur另待。
+
+- [R150-PELLCLOSED：光滑闭嵌入球上的精确Pell弯曲模](results/R150-supplement-smooth-closed-sphere-with-exact-pell-bending-modes.md) — 原度量、两极正则与全局无限多无穷小模均显式；不授有限flex或静开片。

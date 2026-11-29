@@ -169,3 +169,5 @@ TC已全7724；TC96BLOCK只排除两旧各向同性预算，不称true奇异。A
 OPENSHAPE保∞真实shape与任意有限共值，但偏差未指定。ADJOINTINTERFACE与HOLONOMYBRIDGE已给同解全tail/真实mean余维消元；原含high反馈96×96物理腰块未逆。FLATRIMS/CAPINVERSE/SMOOTHFINITE/COLLISION各完整scope见results.md，仍无共同闭面。
 
 ASQ25TIGHT保六actual中心，以旧已成strong源界得三列joint误差.000153534/.000298970及真strict正投影；不改旧record，不授96联合逆。
+
+PELLCLOSED：一smooth闭球的无限Pell真无穷小模已exact匹配两极；尚非有限族，也未给固定开H。

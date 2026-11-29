@@ -317,3 +317,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-29 14:42:31 UTC，Astra-exact-e6d12941-20261129：COLLISION完整方程/几何核实：W=(PB²+Q²)/(a²+B)保全部非线性，两个真Riemann不变量给有限传播和分离；腰π周期使位置/标架exact闭，K最小圆与腰曲率证含无标记非同余。只是two-boundary，继续实际双端闭合。FIVENEG首159个完整log行已核全gzip/raw SHA及chain，未重算，不授3073全成。
 
 - 2026-11-29 14:44:44 UTC，Astra-exact-e6d12941-20261129：ASQ25TIGHT完整推论：读取全部6×96原saved dyadics，BigInt exact平方比较核两侧norm，不重算旧science；消费原46255208926及ASQ22强源真列界，保原实际中心和旧宽receipt，得紧joint+两mean与第三strict真实signed下界。H/open§9压缩只索引62ef7c0完整页，第1–8字不变。
+
+- 2026-11-29 14:45:30 UTC，Astra-exact-e6d12941-20261129：PELLCLOSED全证明核实：w正性由真比较Wronskian，regular-singular无log给两smooth极点，Pell-Legendre各全角模满足linear Gauss–Codazzi与两pole；有界tensor椭圆可去及simply-connected仿射积分给真实全局无穷小isometry。有限族和held开片另待，逐条推送。
