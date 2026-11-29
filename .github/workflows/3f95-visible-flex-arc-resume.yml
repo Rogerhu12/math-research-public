@@ -29,7 +29,7 @@ jobs:
           git clone --filter=blob:none --sparse --single-branch --branch main "https://github.com/$GITHUB_REPOSITORY.git" "$GITHUB_WORKSPACE"
           git sparse-checkout set "$topic"
           git pull --quiet --rebase origin main
-          git diff --exit-code 56adf3f5dd65c1cac8fbe545e0628de97d901bf7 HEAD -- README.md "$topic/README.md"
+          git diff --exit-code 924a7c0ad1686a2aa7f76ba1c82fa7fd5efc3260 HEAD -- README.md "$topic/README.md"
           git rev-parse HEAD HEAD:README.md "HEAD:$topic/README.md"
           mkdir "$RUNNER_TEMP/arc-resume-frozen"
           git archive "$GITHUB_SHA" "$topic" | tar -xC "$RUNNER_TEMP/arc-resume-frozen"
@@ -78,4 +78,4 @@ jobs:
         run: python -u "$RUNNER_TEMP/arc-resume-frozen/topics/visible-flexible-closed-surface/scripts/3f95_short_arc_registrations.py" --manifest "$RUNNER_TEMP/arc-fine/manifest.json" --work "$RUNNER_TEMP/nativecap" --early "$RUNNER_TEMP/early-cap.json" --out "$RUNNER_TEMP/registrations.json"
       - name: Recover the actual fixed target, refine 96, reduce both spectral peaks with geometry constraints
         run: |
-          python -u "$RUNNER_TEMP/arc-resume-frozen/topics/visible-flexible-closed-surface/scripts/3f95_short_arc_resume_frozen.py" --manifest "$RUNNER_TEMP/arc-fine/manifest.json" --screen "$RUNNER_TEMP/registrations.json" --early "$RUNNER_TEMP/early-cap.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --work "$RUNNER_TEMP/resume" --legacy-scripts "$RUNNER_TEMP/arc-legacy-source/topics/visible-flexible-closed-surface/scripts" --support-reserve .125 --allow-new-target --steps 60 --peak-steps 30
+          python -u "$RUNNER_TEMP/arc-resume-frozen/topics/visible-flexible-closed-surface/scripts/3f95_short_arc_resume_frozen.py" --manifest "$RUNNER_TEMP/arc-fine/manifest.json" --screen "$RUNNER_TEMP/registrations.json" --early "$RUNNER_TEMP/early-cap.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --work "$RUNNER_TEMP/resume" --legacy-scripts "$RUNNER_TEMP/arc-legacy-source/topics/visible-flexible-closed-surface/scripts" --support-reserve .125 --allow-new-target --steps 60 --peak-steps 30 --double-finest-steps 20 --double-peak-steps 12
