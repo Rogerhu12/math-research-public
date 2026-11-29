@@ -11,7 +11,7 @@
 ## 同步、规则与环境
 
 两库已恢复实际命令行git；blob:none/depth1/sparse，public检出本题和.github/workflows，private仅README/QUEUE/本题README。两.git指工作区rank2-{public,private}-git-metadata-20261128-persistent；packs勿删。两次环境中断、API备用发布及真实恢复/rebase记录完整见log和[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)，API不称pull。
-- 最新实际pull --rebase：公开00:26:04 UTC/main 9971f7031f1b0b844c351d8c11628723cc293856（2026-11-29），私库00:23:18 UTC/main 40ffd24e119f446a43e5dc04ed4401ac54a60a5e（2026-11-29）。
+- 最新实际pull --rebase：公开00:30:45 UTC/main a408530cbadfdca32c30769d3044a153af3d0beb（2026-11-29），私库00:27:45 UTC/main 410cb50e505cec0b01bce5352e7ad5e265be71d9（2026-11-29）。
 - 四README blobs依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；每次真实diff均空。QUEUE本题仍上述认领。
 
 ## 原厚点生产：R1071
@@ -42,7 +42,7 @@ v16 transcript预算、v17 X>32000000格软件预算已失败，不重跑。
 [R1070](results/R1070-original-norm-one-wild-trace-and-integral-difference-inverse.md)§§1–23全部原A/B/j、Gauss/Euler/周期；[R1072](results/R1072-original-toric-conductor-cutoff-and-quadratic-moments.md)§§1–13原i≥1000的L非零及λ<p^1999。R1052/full54/六线/ψ4依[更正](notes/2026-11-27-original-psi4-common-factor-digit-and-continuity-audit.md)条件化；R736旧2048及其它旧门见open归档，不重做失败。
 [R1074](results/R1074-fixed-genus-two-quotients-both-rank-two.md)已手证固定C15双商E15/E225均rank≥2（11/23二下降和显式三下降），但两Robert源不得无证互换。
 [R1075](results/R1075-five-rank-two-sources-and-complete-thick-ray-layers.md)手证E204/E612/E1224/E4896双点独立；连E17五固定rank≥2源在共同真实厚射线占五角色，612/4896给两个完整半层，原十七标记不可逐点改权。
-[R1076 §§1–6](results/R1076-original-shadow-prym-torsion-and-local-readers.md)已将同一原shadow保两轴改写为算术三杯及有限Prym m挠点的Frobenius平移；new/old正交保读数唯一。§4的实际临界盘严格化为S^p−S=U^e，全部正属饱和强迫紧型；P_special到全AS尾乘积的次数p^(g−1)须保，临界Kummer平移只给各尾真实平移。§5已证每个好p：原AJ_p非零当且仅当正密度惰性r给同一原非零p初级shadow，保v_p(r+1)精度、两CM角及cZ；§6原B/F经诱导极化与真正Miller函数给同一ν的虚拟单位；每p局部只读固定数目U₂/U_(p−2)实际rec测试，临界尾χ与AJ χ²/χ⁻¹无共同野商。类群像/跨p非零未付。
+[R1076 §§1–7](results/R1076-original-shadow-prym-torsion-and-local-readers.md)已将同一原shadow保两轴改写为算术三杯及有限Prym m挠点的Frobenius平移；new/old正交保读数唯一。§4的实际临界盘严格化为S^p−S=U^e，全部正属饱和强迫紧型；P_special到全AS尾乘积的次数p^(g−1)须保，临界Kummer平移只给各尾真实平移。§5已证每个好p：原AJ_p非零当且仅当正密度惰性r给同一原非零p初级shadow，保v_p(r+1)精度、两CM角及cZ；§6原B/F经诱导极化与真正Miller函数给同一ν的虚拟单位；每p局部只读固定数目U₂/U_(p−2)实际rec测试，临界尾χ与AJ χ²/χ⁻¹无共同野商。§7真镜像δ^c=ε/δ给局部联合核维hδ、像维1；两共轭Hilbert负号相消迫其恰是一条坐标轴。原数是否落核及跨p非零未付。
 当前arithmetic_ultra攻惰性真实深层补偿和反δ方向；central_recovery攻原Prym/Robert同一行的实际非零；geometry_recovery攻真实双变量原测度与固定对数非零的整比较。全部astra/ultra，root独占仓库写入。达到README全部标准才收尾。
 
-[原横向Hilbert八项核验源](notes/2026-11-29-original-transverse-hilbert-coefficient-check.md)源已推a2f75ef00f6a400a7795bb1b790e7cfedc83ff79；手动派发HTTP403后push触发run46205904303/job141168415452；源hash通过，python3入口不存在/127，数学未执行。已按原launcher改sage -python并加清理；重启前核≤20。无PASS。
+[原横向Hilbert八项核验源](notes/2026-11-29-original-transverse-hilbert-coefficient-check.md)源已推a2f75ef00f6a400a7795bb1b790e7cfedc83ff79；手动派发HTTP403后push触发run46205904303/job141168415452；源hash通过，python3入口不存在/127，数学未执行。第二跑46206369748/job141169882952源hash仍通过，但宿主UID覆盖导致sage入口Permission denied/126，数学未执行。改用镜像原用户；重启核≤20。无PASS。

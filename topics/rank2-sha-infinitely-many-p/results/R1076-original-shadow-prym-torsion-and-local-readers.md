@@ -214,3 +214,46 @@ $F_*v$ 是 $F_*(Ne)$ 的原 Kummer Frobenius 坐标。$\ker\pi^*$ 是此循环�
  \to\mathcal V_L^\delta\to\mathrm{Cl}(L)[p]^\delta\to0 .
 \]
 最后一箭把 \((x)=\mathfrak a^p\) 送到 \([\mathfrak a]\)。G 阶与 p 互素；按需先扩标量至原剩余系数域。Dirichlet 对虚二次 K 的有限阿贝尔扩张 L 给单位的有理 G 模恰为正则表示减平凡表示，因为 K 的一个复位在 L 完全分解。非平凡角色逐一在 p 进整数环取 Teichmüller lift 幂等元，p 不整除群阶，每个这样的单位自由部分秩一；µp 仅贡献 cyclotomic 角色。原 \(\delta\ne1,\bar\varepsilon\) 可直接用 p 处的惯性特征核对。因此正合列左项精确一维。此事实没有把原类的 \(\mathrm{Cl}(L)[p]^\delta\) 像证为零，更没有支付原 Robert 单位生成该整线或原 Miller 数本身的跨 p 非零。
+
+## 7. 原负二有限角色的虚拟单位镜像及唯一允许的局部轴
+
+仍取 \(L=H_{34}(E_0[p])\)，\(K=\mathbb Q(\omega)\)，\(p>211\) 分裂，外系数为原选定 \(\kappa=\kappa_\lambda\)。写 \(G=\mathrm{Gal}(L/K)\)，其阶素于 p；c 为真正的复共轭，作用于几何数值并固定外系数。前稿的原完整 Miller 合成 \(C_{j,p}\) 在 \(\mathcal V_L^\delta\) 内，\(\delta=\bar\eta_j\chi^{-1}\bar\chi^2\)；此处 \(\bar\eta_j\) 表示原有限角色的模 p 约化，并非其复共轭。记 \(\epsilon\) 为模 p cyclotomic 角色。原环类角色给 \(\eta_j^c=\eta_j^{-1}\)，两 CM 线给 \(\chi^c=\bar\chi,~\chi\bar\chi=\epsilon\)，从而
+\[
+                 \delta^c=\epsilon/\delta.
+\]
+以下的维数均在 κ 上计算，可先扩标量以分裂所需有限角色。两处分裂 p 的 \(\delta|_I\) 分别为 \(\epsilon^{-1},\epsilon^2\)，与 1、ε 均异。
+
+### 7.1. 联合局部化之像精确一维
+
+写 \(h_\delta=\dim_\kappa(\mathrm{Cl}(L)[p]\otimes\kappa)^\delta\)。前稿给 \(\dim\mathcal V_L^\delta=1+h_\delta\)。任一虚拟单位在 \(\ell\ne p\) 处的 Kummer 扩张不分歧，因为当地估值为 p 的倍数且任一单位开 p 次根均不分歧。故在所有 p 地方也不分歧的虚拟单位，依全局 Kummer 与类域论，准确等同
+\[
+       \operatorname{Hom}(\mathrm{Cl}(L)/p,\mu_p)^\delta .
+\]
+反向任一处处不分歧 Kummer 类确属虚拟单位，因为在任何有限位，若开 p 次根的扩张不分歧，则整数估值必须被 p 除尽。在 L 的复无穷位没有狭义类群修正。
+
+在 \(w\mid p\) 的不分歧 Kummer 子空间（以局部 Galois 同态至 µp 表示）上，\(I(K_{\mathfrak p})\) 的剩余作用只能是 ε：不分歧 Frobenius 的商受惯性共轭恒等，但目标 µp 变以 ε。因此上述全不分歧 δ 子空间准确是普通局部化
+\[
+  \mathrm{loc}_p:\mathcal V_L^\delta\longrightarrow
+  \left(\bigoplus_{w\mid p} L_w^\times/L_w^{\times p}\otimes\kappa\right)^\delta
+\]
+的核。由于群阶素于 p，有限类群 \(\mathrm{Cl}(L)/p\) 与 \(\mathrm{Cl}(L)[p]\) 在任一给定角色上的维数相等（用该角色的整 Teichmüller 幂等元及初等因子），故核维数为 \(h_{\epsilon/\delta}=h_{\delta^c}=h_\delta\)。最后一等号来自实际几何 c 在同一个 L 的类群上交换两分量。维数相减得
+\[
+                 \dim_\kappa\mathrm{im}(\mathrm{loc}_p)=1 .
+\]
+此结论已除净任意大小的相应 p 类群对**局部**比较的多余维数。
+
+### 7.2. 实际像只支撑一个 K 的 p 位
+
+在 \(K_{\mathfrak p}=\mathbb Q_p\) 上，\(D_w=\operatorname{Gal}(L_w/K_{\mathfrak p})\) 阶素于 p。局部 Kummer 对偶、inflation–restriction 与局部 Euler 特征公式给
+\[
+ \dim_\kappa(L_w^\times/L_w^{\times p}\otimes\kappa)^\delta=1 .
+\]
+具体相应于 \(H^1(\mathbb Q_p,\kappa(\epsilon/\delta))\)，其 \(H^0\) 和对偶 \(H^0\) 都由上述不同惯性特征为零，基域次数为1。对镜像 \(\delta^c\) 同样成立。标准 p-Hilbert 配对在这两条线间完美：完整局部 Kummer 配对完美，D_w 等变，目标 µp 的特征 ε，所以两非零特征精确互为对偶。每个 K 的 p 位上方的 δ 坐标由任选一个 w 决定。
+
+取 \(a\in\mathcal V_L^\delta\) 使联合局部化非零。用 Hilbert 符号的对数记法（将目标 \(\mu_p\) 看成加法线，扩外标量至 κ）；全局互反律给所有地方 \(\langle a,a^c\rangle_w\) 之和为零。p 外两 Kummer 类均不分歧，前述配对在那里为零。对于同一 K 位上各 w 的 G 轨道，\(\delta\delta^c=\epsilon\) 及 Hilbert 等变性给所有值**相等**。对几何 c，\(c\) 在 µp 作用为 −1，同时 Hilbert 反对称使交换 \(a,a^c\) 再有一个 −1。于是 \(w\) 和 \(cw\) 处的值也相等。其总个数 \(2[G:D_w]\) 不被 p 整除，所以每一项都为零。因局部两对偶空间各只一维，
+\[
+               a_w=0\quad\text{或}\quad (a^c)_w=0 .
+\]
+后一个等价于 \(a_{cw}=0\)，两个条件不能同时成立。联合像已是一维，遂必恰为两坐标轴之一。也就是说，对同一个 p 与 j，所有原角色虚拟单位在同一 K 的 p 位同时局部平凡，在其共轭位产生完整的一维目标。
+
+对于固定的原几何 Z，若其 p-adic AJ 已知位于通常 Bloch–Kato 有限子群，则在其 Tate 指数 −1 的位置原特征零有限局部类为零；惯性非平凡还排除整格的局部 p 挠，故 mod p 也为零。若联合轴选中此负位置，原几何数的两处局部化都必为零；若选中正位置，原数仍须证明在联合核外。原 Robert 数若独立证明属于这同一行，则它和原几何数的局部读数必落在这一条同轴线上。这里仍没有指定哪一侧、原 Robert 数的局部饱和性或原几何数自身非零的证明。
