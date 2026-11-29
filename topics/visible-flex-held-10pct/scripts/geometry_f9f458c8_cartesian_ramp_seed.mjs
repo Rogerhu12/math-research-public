@@ -1,4 +1,4 @@
-function buildFirstRampCartesian(coeff,delta,upScale,N,stations,visit) {
+export function buildFirstRampCartesian(coeff,delta,upScale,N,stations,visit) {
   if(!Number.isInteger(N)||(N&(N-1))!==0||N<64||!(delta>0&&upScale>0&&upScale<=1))throw Error('Invalid first-ramp settings');
   const period=2*Math.PI/3,du=period/N,eta=.05,peak=.45*upScale;
   const span=(10/57)*delta/.06/upScale;
@@ -178,7 +178,7 @@ function buildFirstRampCartesian(coeff,delta,upScale,N,stations,visit) {
       angular_vs_radial_position_difference:positionDifference,angular_primitive_vs_radial_frame:radialFrameDifference,angular_frame_position_compatibility:compatibility,
       quaternion_norm_defect:frameError,z_range:[zLo,zHi],min_C:minC,min_frenet_margin:minMargin,
       sampled_max_principal_from_form:Kmax};
-    if(visit)visit(s,a,du,{position:[px,py,pz.x],tangent:[tx,ty,tz],vertical_zero:pz.zero,vertical_nyquist:pz.nyquist},metrics);return metrics;
+    if(visit)visit(s,a,du,{position:[px,py,pz.x],tangent:[tx,ty,tz],vertical_zero:pz.zero,vertical_nyquist:pz.nyquist,radial:{position:[sx,sy,sz.x],tangent:[txs,tys,tzs],vertical_zero:sz.zero,vertical_nyquist:sz.nyquist}},metrics);return metrics;
   }
   const records=[station(0)];let steps=0;
   for(let n=1;n<stations.length;n++){
@@ -199,7 +199,7 @@ function buildFirstRampCartesian(coeff,delta,upScale,N,stations,visit) {
   return {N,delta,upScale,steps,initialArcResidual,records};
 }
 
-function sampleCartesian(record,theta,step,N) {
+export function sampleCartesian(record,theta,step,N) {
   const period=2*Math.PI/3;
   const local=theta-period*Math.floor(theta/period),u=local/step;
   const start=Math.min(N-1,Math.floor(u)),end=(start+1)%N,t=u-start;
@@ -245,6 +245,8 @@ function diagnoseFirstRamp(input,grids=[512,1024,2048,4096]){
 }
 
 import fs from 'node:fs';
+import { pathToFileURL } from 'node:url';
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
 const [input,out]=process.argv.slice(2);
 if(input==='--diagnose'){
   console.log(JSON.stringify(diagnoseFirstRamp(JSON.parse(fs.readFileSync(out))),null,2));
@@ -270,4 +272,5 @@ const result=buildFirstRampCartesian(coeff,delta,.8,N,stations,(s,a,step,data)=>
 if(row!==stations.length)throw Error("Missing physical stations");
 fs.writeFileSync(out,dst,{flag:"wx"});
 console.log(JSON.stringify(result));
+}
 }
