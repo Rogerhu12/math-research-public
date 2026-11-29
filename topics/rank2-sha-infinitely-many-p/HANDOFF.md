@@ -12,7 +12,7 @@
 - 最新实际pull --rebase：公开10:50:32 UTC/main 72f26fb1f34a4eacf4ac7343b299cad6ae9a6b4a（2026-11-29），私库10:49:59 UTC/main 5b3971e6ada92c79b93ac6153ab834f550081530（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 **10:55 UTC起执行环境不可用**，所有exec均直接失败，未进行本地Git/数学执行。11:49:59起每小时实际pull要求存在客观缺口；API检查绝不计作pull。根README第8条允许仅GitHub集成可用时提交<100KB小文本，故依该备用通道逐条保存证明和H；更新main只用新父提交和expected SHA、force=false。环境恢复立即两库实际pull、只读README差异、核QUEUE并修复tmpfs工作树。
-2026-11-29 13:17:49 UTC备用通道已读公开 1ab826c8d5ac5beaf886de11332f8f5de14a8a72、私库 3f90b900c3a1329f0c16e1d063ae7742327ccd1c；四README同blob、QUEUE保持。这是API快照，不是实际pull。
+2026-11-29 13:24:20 UTC备用通道已读公开 68afcb784d3cebb0e94b8b98013fed3dcd57ee4a、私库 3c566641554b2892bfe2c07b48a04391a9f084b5；四README同blob、QUEUE保持。这是API快照，不是实际pull。
 12:23:27至12:30:57 UTC集成API报rate limit exceeded，12:39:02单次探测恢复，期间未推新结论或派新作业；待推全文先冻结，恢复后逐条提交。
 两库blob:none/sparse-index，不加depth1；refs持久存于rank2-git-persistent-20261129-0827，公开工作树与objects在/dev/shm。恢复时先重建丢失临时对象/工作树、实际两库pull并核README；全部磁盘/断连事故和原草稿位置保于前H及恢复记录。
 已推R295至§56及§§58–63（§57待原稿）、R1077至§47、R1078至§37。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
@@ -48,5 +48,5 @@ R1073固定N/N′/N5非零已付，坏Sha⇒完整数零未付；Q非群态。R1
 ## Actions 终态与待运行的原域加速
 
 v18/v19/v20均真实超时，详此前H。v21生产source239084a318b5e5a91ddb65ead231a5291b0f8acd/run46220094927/job141212618922于09:13:32超21000s/124，非OOM；全306 B/H/Y/X返回，boundary仅96/306，未PASS。
-[v22记录](notes/2026-11-29-original-krylov-native-v22.md)：software source86535e20039ca1e87086c926286cc2adbd9b7a47/run46264245823/job141350525537真实PASS，根核五对RESULT/SHA及全attached。112源生产已在9fdd30e104f288aa67c2efc793ff6e432c031977保存，旧103/软件48完整保留、G14先行、两底层类替换且原完整门不变。13:02全账户14库22个未完成job，故仅manual workflow，尚无production run；加一≤20后才启21000s/4CPU/16GB。执行器恢复后可CLI，仍断则只给新workflow窄push并同步request哈希；不改已核数学源。
+[v22记录](notes/2026-11-29-original-krylov-native-v22.md)：software source86535e20039ca1e87086c926286cc2adbd9b7a47/run46264245823/job141350525537真实PASS，根核五对RESULT/SHA及全attached。112源生产已在9fdd30e104f288aa67c2efc793ff6e432c031977保存，旧103/软件48完整保留、G14先行、两底层类替换且原完整门不变。13:23:18—27全账户14库11个未完成job、其余队列空，无分页/错误；本次加一12≤20，给新workflow的四个专属文件窄push并同步request哈希，只请求一次原生产。保21000s/4CPU/16GB；待实际run/job读回，不把触发当PASS。执行器仍断，实际pull待恢复。
 [八项形式检查](notes/2026-11-29-original-transverse-hilbert-coefficient-check.md)run46206747647/job141171077530成功，仅形式恒等，不证原M非零。

@@ -82,3 +82,9 @@ source 86535e20039ca1e87086c926286cc2adbd9b7a47，run [46264245823](https://gith
 | .github/workflows/rank2-sha-original-krylov-native-shadow-v22.yml | 1235 | c8aeb97e900dae511e27527d0b167e242e0e4ed81642fdf52235b1867c053c2f |
 
 本次API读取公开 c828e7f7f8c27ddede0ac5ba948bdcb0650d71d8、私库 aa53216561c13fb87b56ccb65ee263f12038b699，四README同blob、QUEUE保持；实际pull缺口如HANDOFF，不能用本记录替代实际pull。旧失联草稿哈希不冒作本次新源哈希。
+
+## 2026-11-29 13:24:20 UTC — 在账户额度内请求同一原生产
+
+13:23:18—13:23:27 UTC重新枚举14个非归档owned仓库，逐in_progress/queued/waiting/pending/requested及全部实际job核查：11个未完成job，其他四状态无run，无分页遗漏/错误。本次单作业加入后12≤20。执行器仍不可用，故依根README8的备用通道，仅给已经保存的新生产workflow增加main窄push触发（四个专属文件），同步固定request中的workflow哈希。原112数学源及其清单、实际软件PASS见证、全部原门、容器4CPU/16GB/无网/只读与21000s时限均不变。
+
+本次workflow SHA-256 b2f120671a182cbdd144c6551f210e791d6bfbc5f1196e40d283c08e1bb75112，request SHA-256 c37de834337d59686e798acd5b924169e43d99e71d6c01b9ba64e904036baef3；producer/launcher与上表一致。这是一次实际触发请求，待取得run/job后记实；尚无新的生产PASS。API已读公开68afcb784d3cebb0e94b8b98013fed3dcd57ee4a、私库3c566641554b2892bfe2c07b48a04391a9f084b5，四README/QUEUE保持；实际pull未恢复。

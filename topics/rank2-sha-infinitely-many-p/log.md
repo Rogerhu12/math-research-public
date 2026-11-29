@@ -240,3 +240,7 @@ source 86535e20039ca1e87086c926286cc2adbd9b7a47，run [46264245823](https://gith
 ### 2026-11-29 13:17:49 UTC — R295 §65
 
 原sigma首壳和真Miller lift给Hermitian临界覆盖及完整Heisenberg作用；严格邻域上的Teich标架由原O唯一固定。指定compact基的同一高jet赋值恰m，Π在完整p³纤维上消全部残数，保原第二读数；其第二compact类非零严格等价原c′及J′非零。该微分在O非零已付，其类非零仍须独立证明。 [全文](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。未使用特征零proper good lift；主非零仍开放。API公开1ab826c8d5ac5beaf886de11332f8f5de14a8a72、私库3f90b900c3a1329f0c16e1d063ae7742327ccd1c，四README/QUEUE同，实际pull缺口仍待执行器恢复。
+
+### 2026-11-29 13:24:20 UTC — 请求原native v22生产
+
+账户14库实际11未完成job、其他队列空，单作业加一12≤20。给已核生产workflow窄push并同步request哈希；112源与全部原门不变。待实际run/job，未称PASS。详[v22记录](notes/2026-11-29-original-krylov-native-v22.md)；API公开68afcb784d3cebb0e94b8b98013fed3dcd57ee4a、私库3c566641554b2892bfe2c07b48a04391a9f084b5，四README/QUEUE同。

@@ -1,5 +1,12 @@
 name: rank2 original full Krylov native shadow v22
 on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/rank2-sha-original-krylov-native-shadow-v22.yml'
+      - 'topics/rank2-sha-infinitely-many-p/scripts/launch-original-krylov-native-shadow-v22.py'
+      - 'topics/rank2-sha-infinitely-many-p/scripts/produce-original-krylov-native-shadow-v22.py'
+      - 'topics/rank2-sha-infinitely-many-p/ci/original-krylov-native-shadow-v22-request.json'
   workflow_dispatch:
 permissions:
   contents: read

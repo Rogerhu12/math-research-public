@@ -169,3 +169,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R295 §65：真Hermitian覆盖、全部残数与原第二compact类
 
 **已证明。** 原sigma首壳和真Miller lift给Hermitian临界覆盖及完整Heisenberg作用；严格邻域上的Teich标架由原O唯一固定。指定compact基的同一高jet赋值恰m，Π在完整p³纤维上消全部残数，保原第二读数；其第二compact类非零严格等价原c′及J′非零。该微分在O非零已付，其类非零仍须独立证明。 [完整证明](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
+
+### 原native v22：账户额度已允许，已请求一次真实生产
+
+13:23全账户11未完成job，当前只增加一项。已启动窄push请求，112源与真实软件见证固定；仍须读回实际run/job、完整原306及全部终门，不能把软件PASS或提交请求记为生产完成。见[v22记录](notes/2026-11-29-original-krylov-native-v22.md)。
