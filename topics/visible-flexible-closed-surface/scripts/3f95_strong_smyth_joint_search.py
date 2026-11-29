@@ -22,19 +22,26 @@ PORT="20c6abdcf8fdd2f01c68d24394bdfe4af2e03e75438372a0c096fabda6590f87"
 CUT="2f1ee3737c666bc1e1987d005b98043a9142bbb27aee2da3df46abf3cb0a948a"
 
 
-def inputs(folder,reuse):
+def inputs(folder,reuse,new_candidate=False):
     if not reuse:
-        S.run(folder)
-    b,ends,physical=D.fields(folder,True)
-    if ends.state_sha!=CUT or ends.port_sha!=PORT:
+        S.run(folder,new_candidate=new_candidate)
+    b,ends,physical=D.fields(folder,True,new_candidate=new_candidate)
+    if not new_candidate and (ends.state_sha!=CUT or ends.port_sha!=PORT):
         raise ValueError("Changed physical inlet or CMC reference rim")
     dest=folder/"smyth-target.npz";seed=folder/"smyth-fixed-17.npz"
-    if physical.digest(dest)!=TARGET or physical.digest(seed)!=SEED:
+    actual_target=physical.digest(dest);ends.parent_sha=physical.digest(seed)
+    if not new_candidate and (actual_target!=TARGET or ends.parent_sha!=SEED):
         raise ValueError("The physical design or its frozen metric differs from the parent")
     tg=S.Target.__new__(S.Target)
-    tg.ends=ends;tg.physical=physical;tg.sha=TARGET
-    with np.load(dest) as z:tg.t=z["t"].copy();tg.pva=z["pva"].copy()
-    with np.load(seed) as z:old=z["x"].copy()
+    tg.ends=ends;tg.physical=physical;tg.sha=actual_target
+    with np.load(dest) as z:
+        if str(z["inlet"])!=ends.state_sha or str(z["outlet"])!=ends.port_sha:
+            raise ValueError("The frozen metric belongs to another physical pair")
+        tg.t=z["t"].copy();tg.pva=z["pva"].copy()
+    with np.load(seed) as z:
+        if (str(z["metric"]),str(z["cutStateSHA"]),str(z["outletSHA"]))!=(actual_target,ends.state_sha,ends.port_sha):
+            raise ValueError("The seed belongs to another frozen problem")
+        old=z["x"].copy()
     b.radial=S.radial
     return b,ends,physical,tg,old
 
@@ -200,13 +207,14 @@ def main():
     ap=argparse.ArgumentParser()
     ap.add_argument("work",type=Path)
     ap.add_argument("--reuse",action="store_true",help="Use reconstituted physical source and frozen seed in WORK")
+    ap.add_argument("--new-physical-input",action="store_true")
     args=ap.parse_args()
     args.work.mkdir(parents=True,exist_ok=True)
-    b,ends,ph,tg,prior=inputs(args.work,args.reuse)
+    b,ends,ph,tg,prior=inputs(args.work,args.reuse,args.new_physical_input)
     S.operator=lambda z,i,j,k,v:z.jac(i,j,k,v)
     disk=F.Disk()
     oldx=np.zeros(0);oldshape=(0,0);oldkeys=[]
-    print(json.dumps(dict(stage="joint-input",target=TARGET,prior=SEED,port=PORT,cut=CUT,
+    print(json.dumps(dict(stage="joint-input",target=tg.sha,prior=ends.parent_sha,port=ends.port_sha,cut=ends.state_sha,
                           frozenSmythMetric="R2 exp(2 lambda) times Euclidean disk")),flush=True)
     for n,m,cd,cm,count in [(7,7,2,6,30),(10,9,3,9,38),(13,12,4,12,44),(16,15,5,15,50)]:
         desc=F.channels(cd,cm)
@@ -217,7 +225,7 @@ def main():
         x,hist=fit(parts,check,x,spherical_columns(n*(3*m+2),desc),count)
         state=args.work/f"joint-{n}-{m}-{cd}-{cm}.npz"
         np.savez(state,x=x,bridgeBands=n,bridgeModes=m,diskBands=cd,diskModes=cm,
-                 target=TARGET,prior=SEED,port=PORT,cut=CUT)
+                 target=tg.sha,prior=ends.parent_sha,port=ends.port_sha,cut=ends.state_sha)
         result=common(b,ends,disk,prior,tg,n,m,desc,x)
         result.update(seam(b,ends,disk,prior,n,m,desc,x))
         print(json.dumps(dict(stage="joint-common",shape=[n,m,cd,cm],accepted=hist,state=ph.digest(state),

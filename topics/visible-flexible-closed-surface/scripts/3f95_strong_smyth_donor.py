@@ -89,10 +89,11 @@ def disk(nu=256, harmonics=80, tol=2e-13):
                            meanHeight=float(jets[0,:,2]@np.r_[.5,np.ones(nu-1),.5]/nu))
 
 
-def fields(folder, reuse=False):
+def fields(folder, reuse=False, new_candidate=False):
     physical = module("3f95_strong_r346_fields")
     if not reuse:physical.generate(folder,3072,256,12)
-    if (physical.digest(folder/"quartic.npy"),physical.digest(folder/"coast.npy")) != (QUARTIC,COAST):
+    identity=(physical.digest(folder/"quartic.npy"),physical.digest(folder/"coast.npy"))
+    if not new_candidate and identity != (QUARTIC,COAST):
         raise ArithmeticError("Different finite source from the R350 continuous coverage")
     b = module("3f95_short_curvature_bridge")
     mat = module("2ecf-r262-material-curvature-k617-cut")
@@ -128,6 +129,7 @@ def fields(folder, reuse=False):
     ends.cs = np.asarray(co[CUT]).copy()
     ends.core = SimpleNamespace(geo=mat.NormalCurve())
     ends.cache = {}
+    ends.source_pair=identity
     ends.state_sha = physical.bytes_sha(ends.cs)
     ends.donor = disk()
     ends.rm,ends.rc = ends.donor.modes,ends.donor.coeff

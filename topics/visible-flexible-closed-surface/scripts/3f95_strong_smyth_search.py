@@ -282,12 +282,13 @@ def step(z,check,x,g,count):
     return x,hist
 
 
-def run(folder,reuse=False):
+def run(folder,reuse=False,new_candidate=False):
     folder.mkdir(parents=True,exist_ok=True)
     print(json.dumps(donor.whole_disk_bounds()),flush=True)
-    b,ends,physical=donor.fields(folder,reuse)
+    b,ends,physical=donor.fields(folder,reuse,new_candidate=new_candidate)
     b.radial=radial
-    print(json.dumps(dict(stage="literal-input",quartic=donor.QUARTIC,coast=donor.COAST,
+    print(json.dumps(dict(stage="literal-input",quartic=ends.source_pair[0],coast=ends.source_pair[1],
+                          identityMode="current-candidate" if new_candidate else "historical-R350",
                           cut=donor.CUT,cutStateSHA=ends.state_sha,donorSHA=ends.port_sha,
                           numericRimCheck=ends.donor.meanHeight)),flush=True)
     x=guide(b,ends)
@@ -337,5 +338,6 @@ if __name__=="__main__":
     parser=argparse.ArgumentParser()
     parser.add_argument("work",type=Path)
     parser.add_argument("--reuse",action="store_true",help="Require the two existing literal R350 spectra")
+    parser.add_argument("--new-physical-input",action="store_true")
     args=parser.parse_args()
-    run(args.work,args.reuse)
+    run(args.work,args.reuse,args.new_physical_input)

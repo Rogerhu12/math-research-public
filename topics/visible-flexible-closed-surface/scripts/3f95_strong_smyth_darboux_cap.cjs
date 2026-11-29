@@ -101,21 +101,25 @@ function scalarDirections(t,ma,bands,forcing,warp){
   }
   return out;
 }
+function controls(amplitude, frequency) {
+  if (Array.isArray(amplitude)) return amplitude.map((v,i)=>[i+1,v]).filter(([,v])=>v!==0);
+  return [[frequency,amplitude]];
+}
 function darbouxGrid(ts,nu,M,J,m0,mag,step,warp){
   const rows=[],n=(M+1)*J,R=1.994,H=1.86,C=.65,e=-1.86,xi=.0645;
   for(const t of ts){
-    const disk=smyth(e*t,xi*t*t,nu,step,0),[l,p]=warp(t),v=[],force=scalarDirections(t,m0,J,true,warp)[0];
-    let y=[];
+    const disk=smyth(e*t,xi*t*t,nu,step,0),[l,p]=warp(t),v=[];
+    const prescribed=controls(mag,m0).map(([m,v])=>[m,v,scalarDirections(t,m,J,true,warp)[0]]);
     for(let m=0;m<=M;m++)v.push(...scalarDirections(t,m,J,false,warp));
     for(let i=0;i<=nu;i++){
       const u=i*Math.PI/(3*nu),O=disk.raw[i],Z=[R*t*O[0],R*t*O[1],R*t*O[2]+H-C],dot=(p)=>Z[0]*O[p]+Z[1]*O[p+1]+Z[2]*O[p+2],
       h=dot(9),gr=[dot(3),dot(6)],z=2*xi*t*Math.exp(-2*l)/R,co=Math.cos(3*u),si=Math.sin(3*u),B0=[h*(e/R+z*co),-h*z*si,h*(e/R-z*co)],K=(e/R)**2-z*z;
       const ang=[];
       for(let m=0;m<=M;m++)ang.push([Math.cos(3*m*u),Math.sin(3*m*u)]);
-      const B=new Float64Array(6*n),base=new Float64Array(6),at=ang[m0];
+      const B=new Float64Array(6*n),base=new Float64Array(6);
       for(let k=0;k<6;k++){
         const typ=k===2||k===4?1:0;
-        base[k]=mag*force[k]*at[typ];
+        for(const [m,v,forcing] of prescribed) base[k]+=v*forcing[k]*ang[m][typ];
         for(let j=0;j<n;j++)B[k*n+j]=v[j][k]*ang[Math.floor(j/J)][typ];
       }
       rows.push({
@@ -260,16 +264,16 @@ function physicalDarboux(solution,nu=84,nr=160,nring=16){
   const {
     M,J,mag,x
   }=solution,k0=solution.frequency||1,warp=diskProfiles(8192),R=1.994,eta=-1.86,xi=.0645,C=.65,hpole=1.86;
-  const times=new Map();
+  const times=new Map(),prescribed=new Map(controls(mag,k0));
   function profile(t){
     if(times.has(t))return times.get(t);
     const [l,p]=warp(t),modes=[];
     for(let m=0;m<=M;m++){
       const cs=scalarDirections(t,m,J,false,warp),v=new Float64Array(6);
       for(let j=0;j<J;j++)for(let d=0;d<6;d++)v[d]+=cs[j][d]*x[m*J+j];
-      if(m===k0){
-        const F=scalarDirections(t,k0,J,true,warp)[0];
-        for(let d=0;d<6;d++)v[d]+=mag*F[d];
+      if(prescribed.has(m)){
+        const F=scalarDirections(t,m,J,true,warp)[0];
+        for(let d=0;d<6;d++)v[d]+=prescribed.get(m)*F[d];
       }
       modes.push(v);
     }
@@ -401,8 +405,31 @@ function physicalDarboux(solution,nu=84,nr=160,nring=16){
 
 // The public invocation writes only short scalar observations and identities.
 // A caller may ask for one temporary physical donor PVA file for a bridge.
+function controlBatch(specPath) {
+  const fs=require('node:fs');
+  const crypto=require('node:crypto');
+  const spec=JSON.parse(fs.readFileSync(specPath,'utf8'));
+  const {modes,bands,angles,steps,rings,cases}=spec;
+  if (![modes,bands,angles,steps,rings].every(Number.isInteger) || modes<1 || bands<2 ||
+      angles<3*modes || steps%rings!==0 || !Array.isArray(cases)) throw new Error('Bad control batch');
+  for (const item of cases) {
+    if (!Array.isArray(item.amplitudes) || item.amplitudes.length>modes
+        || !item.amplitudes.every(Number.isFinite)) throw new Error('Bad fixed boundary controls');
+    const state=darbouxRun(modes,bands,item.amplitudes);
+    const observed=physicalDarboux(state,angles,steps,rings);
+    const {co,...scalars}=observed;
+    const array=Buffer.from(new Float64Array(state.x).buffer);
+    fs.writeFileSync(item.output,JSON.stringify({
+      controls:item.amplitudes,modes,bands,angles,steps,rings,scalarPeak:state.max,
+      stateSHA:crypto.createHash('sha256').update(array).digest('hex'),
+      ...scalars,cylindricalModes:co
+    })+'\n');
+  }
+}
+
 function commandLine(argv) {
   const fs = require('node:fs');
+  if(argv[0]==="--control-batch"){controlBatch(argv[1]);return;}
   const crypto = require('node:crypto');
   function option(name, fallback) {
     const i = argv.indexOf(name);
