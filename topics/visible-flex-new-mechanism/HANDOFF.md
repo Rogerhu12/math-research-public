@@ -18,7 +18,7 @@
 - **R765** 原paid12 run46194697764/job141133141828/head6c3782a0873e7544f9bd470badf792c9d70ea6a7自然22:46:55。12接纳/15全增广J/谱；artifact15284039889/12466134905B/SHA69fc04c5ec72cb592fe3a124c92dfcaae4a50bbe2be62a698f54713c2886b418；identity9b2ffd51…保持。phase.008/degree5/iter0原1832q52ef2226…，next真实U interior_witness_kernel。原.002峰63050.2645/curl90.0718未fit，原465事务及失败仍保。原terminal/continuation/input/source及全部cost统计已纯字节恢复至[元数据原档](computations/original-endpoint-metadata-recovery-20261128.json)；cost.jsonl原9218104B/a59e545f…另按原件取。待根接完整收据/准确恢复，不能重科学。
 - **R779** 原R775的16接纳/16J/12810列/714列前沿与23.465GB原档完整继承，见[原账](notes/2026-11-28-r775-original-16-accepts-and-paid714-position-frontier.md)。run46199832374/job141149311590/head1549bc05e6b56a0d1bc1b76b62dbcfc8e83a2ad9已自然success并上传；00:09根首次全日志，FINAL literal3752B/a7989a62ec41d24d9caa1ba28b2c5d4e8ff5b6665fe5d69fc7bc1b610fb9349c。新增12接纳/12全谱，下一是phase.002/degree5/iter1原1082q04950446…的raw/scaled QR叶[305640,306720)，两网metric .150447509仍未fit。artifact15287211192/15887100457B/91a67145c5b3ea59b360a4e547ec1870d7d4c545e68629587792373e54abc8b6。壁1584.067566/archive757.3233689769597；全部独占费用尚从原账接，不混算为科学时长。
 - **R778** 原17接纳/19全J/18谱/9519列、2340.519048195秒及全部R773祖费见[原账与恢复](notes/2026-11-29-r778-first-natural-paid-merge-and-unchanged-continuation.md)。原artifact15285828846/5829839761B/SHA88691a1f…及34622对象不改；next s01_t0_i14_merge_1cda731dbd2697f5，两原叶已付。66项绑定已核，原62科学项/2400秒和fp保持，行政150分钟只容完整保全；请求在源实际发布后最后发。
-- **R782** run46198092844/job141143802400自然23:24:03/上传23:24:00。artifact15286190164/572025545B/2a79f830b5682e0699755406bdda80d6671efdb472627d5d5ae9b355bf451f45；9接纳/8新全J/9全谱/1545列、2350.221641435科学秒。四真向量通过原3e−4门，旧失败与R772137对象/89列/529.563625147秒仍保。next s02_i001_model_cols_00180_00182，stage2/iter1/trust.0009686922884657596。原75科学绑定不改，新78纯运输绑定和原2400秒；原overlay的1229 kept含父137，全部验证。源/请求3件无ref齐，待根审/发；末metric≈.48864/κ45.006仍未fit。
+- **R782** 原自然9接纳/8新全J/9谱/1545列及2350.221641435秒见[全费及准确续态](notes/2026-11-29-r782-original-paid9-and-exact-next-column-pair.md)，祖R772137对象/89列及旧失败不改。原artifact15286190164/572025545B/2a79f830…，next s02_i001_model_cols_00180_00182。全78绑定已核，原75科学项/2400秒/fp保持；1229 kept按当前与父overlay核全部字节。原末metric≈.48864/κ45.006未fit。
 
 ## 实际二阶及非线性路线
 
@@ -39,3 +39,5 @@ R783原螺旋核心与R787保核全幅不可能、R781真低迹、R784限定多�
 **R792 首请求。** 61项已绑定，源先真实推至 `1e921ef5b30d9315cc4e8c32b7243c52de32ff73`，请求最后独立提交。仍2400科学秒/全部85→319→859列与真双帽、两有号宏观种；只有原工作自然终态和完整上传可给下一结论。
 
 **R778 原位续算源已核。** [首自然完整费用与准确树合并](notes/2026-11-29-r778-first-natural-paid-merge-and-unchanged-continuation.md)保17接纳/19J/18谱/9519列及全部祖费；完整5.83GB父ZIP与34622对象逐SHA验证，successor已存的旧迭代只保原ZIP，当前原列/两叶/树全物化。66绑定全部吻合，科学仍原62项/2400秒/全目标，原fp不变；源先发请求后发，不能重已付树。
+
+**R782 原全费和续源已装订。** [9接纳/8新全J/1545列/2350.221641435秒及全部原费](notes/2026-11-29-r782-original-paid9-and-exact-next-column-pair.md)保留；真实四方向向量通过原3e−4门，旧失败不删。全1145原成员及当前/父件合计1229 kept逐SHA恢复，准确从原180列后的两列继续。78绑定全吻合，原75科学项/原2400秒/原fp保持，源码先推请求后发；非零拟合/连续壳仍未过。
