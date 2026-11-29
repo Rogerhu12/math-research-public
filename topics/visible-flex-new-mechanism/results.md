@@ -301,3 +301,5 @@
 - [R883 — C² Cauchy uniqueness from a parabolic circle and the specified R877 cone](results/R883-Cauchy-uniqueness-from-a-parabolic-circle-into-the-positive-side-and-the-R877-cone.md)
 
 - [R885 — A complete C² marked mirror-cylinder seed with a global tube and the remaining one-cap metric problem](results/R885-a-complete-marked-mirror-cylinder-seed-with-a-global-normal-tube.md)
+
+- [R886 — C² 标定 Enneper 扇区的弱双曲唯一性、全程曲率质量变化与真实静底障碍（严格限定输入）](results/R886-the-Enneper-sector-forced-by-the-marked-metric-for-C2-immersions.md)
