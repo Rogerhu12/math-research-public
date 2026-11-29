@@ -177,3 +177,5 @@ R150-MSS484已从原cell484和实际suffix算法证明原2850正权上界门必�
 R150-HFI给最高谐波复第一积分、真turning circle上零两jet启动和完整m=1固定phase低行；仅最高行新例不是等距浸入。继续完整ODE与旋转领圈/两端闭合，保最终全几何。
 
 R150-MGC2已付严格H8193值域上同选tail→E469/B迹H472的真实C²，含两metric参数、far图和全mean。剩余实际core使用的完整mixed-source数值常数、增广逆与可求和迭代仍独立。
+
+R150-KNJ以实际ordinary ℒ0+小项把完整canonical Hilbert源收紧至2^-56932000（到3938），真实state Hessian项乘低先验后<2^-8755000；其余mixed/metric/fullmean来源继续，不能以一项替完整二阶迭代。

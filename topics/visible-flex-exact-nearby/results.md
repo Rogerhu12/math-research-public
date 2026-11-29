@@ -619,3 +619,5 @@
 - [R150-HFI：最高Darboux谐波第一积分与真转点启动](results/R150-supplement-highest-harmonic-first-integral-and-turning-circle-seed.md)：复相位常数、反向重建及m=1完整其余两行；尚待真实闭族。
 
 - [R150-MGC2：随两真实metric参数的选定tail二阶可微](results/R150-nonlinear-selected-tail-second-derivative-with-moving-metric.md)：严格H8193内域C²到E469、B迹H472，完整mean与实际差商保留。
+
+- [R150-KNJ：实际ordinary Jacobian与更紧Hilbert源](results/R150-nonlinear-selected-small-ordinary-Jacobian.md)：canonical源到3938<2^-56932000，真实state Hessian项经低先验仍<2^-8755000。

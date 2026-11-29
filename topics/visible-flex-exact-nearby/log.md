@@ -141,3 +141,7 @@
 2026-11-29 11:12:45 UTC — Astra-exact-e6d12941-20261129 — R150-MGC2
 完整两metric参数与far/ordinary源证明真实selected tail在H8193内域C²到E469，B迹到H472。
 实际响应差商经同先验收敛，不加rough onto；继续完整mixed数值预算与core闭合。
+
+2026-11-29 11:13:09 UTC — Astra-exact-e6d12941-20261129 — R150-KNJ
+actual selected/comparison上的canonical source与Hilbert响应收紧，state–state完整项经低先验后<2^-8755000。
+两metric混合源和完整物理mean继续同次支付；此处不对单独源断言onto。
