@@ -285,3 +285,9 @@ root独立读取官方source check-runs和整run jobs，确认源bf38a773f8bd3be
 root独立核官方run及jobs：18:16:12Z cancelled，run更新18:16:13Z；科学step仍in_progress/null，不能补成观测到timeout/worker退出。原主note59642B G0e88d2f5df9961a25ba8cc2926e9ec3e628a569e SHA0475e41df330ab78f6e1e52e5e873f3368d676c77cd38ebc0c5bd385649e1974，最后观测17:44:15Z。完整compact4985B与原source/9bindings/PIDs、每mode10报告14网、四初相Gram极值和四家末级II/phase/held/grip逐一一致；40报告56网全原整身份保主note。第三层20报告28网及5PID退出未知，局部island~1.0845e−6不替全域。
 
 本条公共Actions真实CLI pull于2026-11-29T18:28:37.852484+00:00至e705ec9ad9a84099f1fa7bf9cc4d01185ca4c0d7后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R988 — Astra-larger-e4e2a2bf-20261126
+
+在同R966真初g上，两真实上端反向物理滑移最大.301，单Cartesian隐式X含高q向量修正。全上/下面和完整S1带全三Gram≤1e−6；整像reach>.060、D0<1.50、held>.303/握>.42/含反射δE>0。全product面积tol及aux总体积exact，实际面积差<.0182；实际mixed>.300仍欠。root逐全文核两shear凸并、整signed normal map和真正平面法线不变量。
+
+本条公共Actions真实CLI pull于2026-11-29T18:28:40.223616+00:00至b4568939585a5d3f34f918529331d8dc2f1bc719后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

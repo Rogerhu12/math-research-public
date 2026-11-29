@@ -481,3 +481,5 @@ Run123实际源bf38a773f8bd3be78e28aed3cd0d2578dcba3237/run46292713295/1，三�
 [R986：真实全宽平板、两硬端与规范厚度障碍](R986-full-width-developability-and-the-normalized-thickness-of-the-clamped-macroscopic-upper-panel.md)。exact/C1,1及未量化正底；1e−6只迫真短测地线出每个.15平面belt。
 
 [118完整官方终态](../notes/2026-11-29-run118-four-island-sphere-original-terminal.json)：cancelled，40/60报告56/84网，初相大Gram及后相大II；第三层/5PID退出未知。
+
+[R988完整原稿](R988-a-sliding-closed-shell-with-the-whole-roof-a-periodic-band-and-normalized-thickness.md)：R988换两真实上端反向滑移与共同弯场，整上/下面及完整S1带三Gram合格、全厚/宏观比齐，整余mixed>.300；高q项真实保留，aux面积/体积不同于全Gram。
