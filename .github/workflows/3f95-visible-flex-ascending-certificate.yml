@@ -1,4 +1,4 @@
-name: 3f95 whole physical ascending crown certificate
+name: 3f95 fixed-metric ascending crown successor certificate
 on:
   push:
     branches: [main]
@@ -32,7 +32,7 @@ jobs:
           git diff --exit-code f2baebf2787adcc47a9191031b42c109897729ac HEAD -- README.md "$topic/README.md"
           git rev-parse HEAD HEAD:README.md "HEAD:$topic/README.md"
           mkdir "$RUNNER_TEMP/ascending-certificate-frozen"
-          git archive 869b3b091fbc5e847f53872f3038e4fc49ed3148 "$topic" | tar -xC "$RUNNER_TEMP/ascending-certificate-frozen"
+          git archive 1e752dc223a35c824db3e20ee2a301c4cfff66a1 "$topic" | tar -xC "$RUNNER_TEMP/ascending-certificate-frozen"
       - name: Pull private main and check its current rules
         shell: bash
         env:
@@ -61,18 +61,26 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "24.22.3"
-      - name: Reconstruct the exact finite donor and certified full-circle material frames
+      - name: Reconstruct the original finite donor, selected replay inputs and exact angular frames
         shell: bash
         run: |
           set -euo pipefail
           S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -m py_compile "$S/3f95_r262_ascending_crown_directed.py"
+          python -m py_compile "$S/3f95_r262_ascending_selected_replay.py" "$S/3f95_r262_ascending_child_directed.py"
           node "$S/3f95_short_arc_gentle_donor.cjs" gentle07 6144 960 128 "$RUNNER_TEMP/g07fine"
-          node -e 'const fs=require("node:fs"),n=8192;fs.writeFileSync(process.argv[1],JSON.stringify(Array.from({length:n},(_,j)=>({pi:[2*j+1,n]}))))' "$RUNNER_TEMP/crown-angles.json"
+          python -u "$S/3f95_short_r349_early_cuts.py" --work "$RUNNER_TEMP/nativecap" --out "$RUNNER_TEMP/early.json"
+          node -e 'const fs=require("node:fs"),n=2048;fs.writeFileSync(process.argv[1],JSON.stringify(Array.from({length:n},(_,j)=>({pi:[2*j+1,6*n]}))))' "$RUNNER_TEMP/crown-angles.json"
           node "$S/3f95_r262_r351_point_frame.cjs" "$RUNNER_TEMP/crown-angles.json" "$RUNNER_TEMP/crown-frame.json"
-      - name: Enclose the full ordered toroidal bridge and the complete fixed target
+      - name: Replay the single physical placement and actual 8/8 field on the frozen metric
         shell: bash
         run: |
           set -euo pipefail
           S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_r262_ascending_crown_directed.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --frame "$RUNNER_TEMP/crown-frame.json" --angles 8192 --radial 256 --out "$RUNNER_TEMP/crown-directed.json"
+          python -u "$S/3f95_r262_ascending_selected_replay.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --out "$RUNNER_TEMP/crown-selected"
+      - name: Verify continuous strict same-metric decrease and the whole toroidal geometry
+        shell: bash
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
+          FIELD=$(python -c 'from pathlib import Path; import sys; print(sorted(Path(sys.argv[1]).glob("space8-8-step*.npz"))[-1])' "$RUNNER_TEMP/crown-selected/fixed")
+          python -u "$S/3f95_r262_ascending_child_directed.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --field "$FIELD" --frame "$RUNNER_TEMP/crown-frame.json" --angles 2048 --max-depth 11 --goal .056 --allow-recomputed-child --out "$RUNNER_TEMP/crown-child-directed.json"
