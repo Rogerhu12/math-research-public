@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [整个 β0/u0 五原六次域首次输入](notes/2026-11-29-unit211-Phi-zero-beta-zero-entire-u-zero-five-original-sextic-fibers-8542-input.md)：ea15aa9，完整真实 Gram/F2 两项、F6 五原标签、全 QQ 因子/重数、全十列和普通 QQ 原回代；未执行。
+
 - [Bv0 原值图的 μ、2μ+3 与单点移位显式单位](results/R150-appendix-unit211-W-b0-Bv-zero-explicit-mu-and-singleton-shift-units.md)：仅原 q2/E2/H/Bv 即付 μ、Y、Bμ、Rv、1−hB/1−hC；完整显式原逆，不需 f0 或 NV。
 
 - [Bv0/f0 完整 NV 首一二次与三组原伴随首次输入](notes/2026-11-29-unit211-W-b0-f-positive-Bv-zero-full-NV-monic-mu-two-three-original-adjugates-mod1009-8542-input.md)：155b60d，四同点真原条件、三组固定 3×3 全四原末返回；全 uξ 旧单位逆，不计算旧 qλ/F104 或投影。未执行。

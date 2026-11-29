@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Bv-extra-units-2705-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-beta-u0-first-2710-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -200,7 +200,7 @@ W旧闭支/≤616824、b0≤23088/尺度3及旧权/P02/D/σ/K3/U0/λ/dZ/t/f−u�
 
 旧firsthead e6d789直接使用错误Rbar。由此而来的H1关闭/首头单位/三生成/旧P6、C6、H42、C5与完整583等原题推论均撤回；旧矩阵本身的精确运算和失败仍保留，不改执行历史，不向新模型转移单位。等单值compact三列也是直接消费者，其后继原结论同样按来源暂挂。旧独立raw Gram链继续逐项分类，不能按日期一并判定。
 
-正确Phi旧闭支/C37/H48/W71/λ³保，ab032d同Q尾冻。32198整PΔ0以Cν24/整K/free2/14列/普通QQ七原+φ目标1全闭，五原已付Δt，原全βfree3包络给七原长≤7821，不含ρ/独立U0，非全β空。新[整个u0的五原短式与F6](results/R150-appendix-unit211-Phi-zero-beta-zero-entire-u-zero-five-original-short-identities-and-sextic-field-input.md)不施PΔ：旧A/(u)双向Q=4/(1ell)、只ell(1ell)(ell3)(3−2ell)支撑；完整真Gram/N1含F2两项，N1+2E1=QG。L=8Aλ+B及5329A−(2d−1107)d=51264付原商Aunit，λ唯一恢复；F6=4A²G+(4ellA+B−8Aλ)L是完整三原六次，真qt首一。全F6 QQ因子/重数、五原十列及正D/普通QQ+φ末返是未执行的新输入，不再生C37/H48/W71或旧尾。
+正确Phi旧闭支/C37/H48/W71/λ³保、ab032d同Q尾冻。32198整PΔ0以Cν24/整K/free2/14列/普通QQ原1全闭，五原付Δt，全βfree3包络给七原长≤7821（不含ρ/独立U0），非全β空。整u0纯证Q=4/(1−ell)双向全旧支撑、完整N1+2E1=QG、原L=8Aλ+B及51264付A，F6原六次/真qt²成。新[全u0五原首次整域](notes/2026-11-29-unit211-Phi-zero-beta-zero-entire-u-zero-five-original-sextic-fibers-8542-input.md)ea15aa9/0bcfd8未执行：完整QQ六次全部因子/重数，同一整域λ一次/qt²/五原×(1,t)全十列，固定1,Dnum,Dnum²及普通QQ五原+φ末返；不施PΔ，不再生旧C37/H48/W71/域/同Q尾。
 
 ### R271：更多有限联合源已成，同W实际费用未成
 
