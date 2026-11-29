@@ -190,3 +190,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R1078§5：原两普通位的全β范数与二十二项真实父权
 
 全étale平凡角保留，aσ−1作用于真实22步有限父权轨；排O(√X logX)素数即可逆。变父权引入的有限h角未由原两曲线BU支付，不能以β角正确掩去。 [同编号全文](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
+
+### R1078§6：单槽旋转的完整辅助除子与十二盘Fourier矩阵
+
+任意CRT旋转的Σ_n辅助项逐项保留，全部i mod(p−1)有精确叉积矩阵；四层仅三支撑不减少研究p角的行数。原负支只支付i=0的一行。 [同编号全文](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
