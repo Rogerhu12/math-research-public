@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [完整 NV 的固定 T 一次消元、双单位头与真 N1 四次](results/R150-appendix-unit211-W-b0-f-zero-two-NV-unit-heads-fixed-T-N1-and-original-quartic-elimination.md)：保留 +4λL_P 的原倍桥，三次/四次有显示原乘子，全部原式经普通商双向运输；所有未付零头仍保留。
+
 - [实际主理想无非零增生元与尾块正锥费用](results/R12-appendix-actual-principal-ideal-empty-accretive-cone-and-tail-cost.md)：全实际相同对角块与2^L费用、超小回绕给C C′正锥为零，所有有限放大同；不把范数稠密主理想当正锥来源。
 
 - [几何头四完整singleton N/P纯权值与十二原双向身份](results/R150-appendix-unit211-Phi-zero-beta-zero-geometric-head-four-complete-singleton-NP-weight-values-and-twelve-original-identities.md)：先真均值短除，再固定3/2反齐次给形式h次≤4；完整十二标签与逆向普通G身份付精确商，未倒H或任意新头。

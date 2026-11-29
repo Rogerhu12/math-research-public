@@ -112,3 +112,8 @@
 - 2945刊3d96101fff87200eec730cfd432de4a21ca3f571/4721B/SHA51527dafaabc977c323f9cd2ca39d3b41894624a61b56cc84cc67c661a8c11d2；root全文核实际头对角、正块Cauchy/数值域及矩阵放大，无数学执行。
 - Z=CR完整回绕Φ_L界与正块费2^L给ReZ=0，再C/R交换及正常拟幂零得Z0；旋转后同理，非零Z的数值域0为内点。结论覆盖全flat，不只非零jet。
 - 旧范数稠密CB及增生近似单位不能支付实际CP增生；不据本结论排一般复Y²=CP²或外部相似模型。继续已构造T_P的真实根来源。
+
+2026-11-29 12:56 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 2950刊d3fedd2c619ade64c8f2bf3eddf53add24a1f3c2/11953B/SHA79b484c5c94e285a375535525e79fede72f9e78b62fe644a45390bc467f2b362；root全文读并核固定T与Pjet坐标差及ordinary运输，无数学执行。
+- 由f0已付A/Bv得完整NV真实一次头c_v=2bc A Bv/ell²单位；真LN固定T式比Pjet式多4λL_P，δhatB=mPλ+C_N，未倒置hatB或J_N。
+- 同点R_P三次/R_N四次各有完整原倍；其余原式G#及普通商给双向消t，保旧t对应d_v单位。J_N=0真实F_N(e,k)与µ=0均保，整W/普通ISP仍开。
