@@ -40,5 +40,5 @@ root于2026-11-29 07:02:52 UTC实际git pull --rebase至`fd5a578895a1f25dd1097ab
 <!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull 53ddfc5903cacf68fa180ad6b27fc5fb01f87c6f
 <!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull 6d9f9e4d8688ecaed5f6f379d1e80e9969a4a55a
 <!--run100-screened-physical-two-rim-tori-->100 [实测](notes/run100-screened-physical-two-rim-tori-46234388745-1.json) 双README真pull 87e8ae056dc5527f3ffdc35832b5de4662bd9eb2
-<!--run99-safe-five-arc-physical-torus-->99 [实测](notes/run99-safe-five-arc-physical-torus-46232275499-1.json) 双README真pull d484b5b601dd9cb03afb2bf88908e934fe349ddf
 <!--run105-finite-polynomial-core-torus-->105 [实测](notes/run105-finite-polynomial-core-torus-46235375156-1.json) 双README真pull 373b74524b17ff54714c8430b22ef253e68a2345
+<!--run99-safe-five-arc-physical-torus-->99 [实测](notes/run99-safe-five-arc-physical-torus-46232275499-1.json) 双README真pull 56fe9b157a6f23007ee8ac896e653b8c7f214499
