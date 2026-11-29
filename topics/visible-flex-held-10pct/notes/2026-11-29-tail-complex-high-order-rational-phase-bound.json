@@ -1,0 +1,126 @@
+{
+  "schema": "complex-high-order-rational-phase-new-proof-execution-summary-v1",
+  "status": "all_J_conditional_proof_and_new_exact_functional_checks_completed_no_actual_surface",
+  "note": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-29-tail-complex-high-order-rational-phase-bound.md",
+    "sha256": "0ddae55570cf231660ef3626ff74324e4aa75341be2187ef6365b3c9cce42c54",
+    "bytes": 11371
+  },
+  "sources": [
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/complex_high_order_phase_bound.py",
+      "sha256": "db01b9365af311b7e48f56b819a1eff5b23a80cb89bd80d380ea7ba97119c85c",
+      "bytes": 10381
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/check_complex_high_order_phase_bound.py",
+      "sha256": "9e1d83710f68c92d38779e3473984742859e2d4cad9730887af53cecbeab1d3d",
+      "bytes": 4365
+    }
+  ],
+  "unchanged_source_references": [
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/results/R67-universal-threefold-marker-and-euclidean-noncongruence.md",
+      "sha256": "56cba676773b61d6f89e23f8a5ca7c51f2795c2f9892662ac32d04f863e18cc1",
+      "bytes": 8777
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/results/R93-finite-high-order-phase-witness-and-euclidean-bound.md",
+      "sha256": "99a62a0adf22ea3db601e798910c620e4eb38aad1d63af5ee31d6c1ba665851a",
+      "bytes": 11231
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/high_order_phase_witness.py",
+      "sha256": "7c0cac014311c4a615ba4c365649840b79d5c5160a2ff85154c7e3b57970d332",
+      "bytes": 6785
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_activity_entry.py",
+      "sha256": "f815215818a527121b2428900b2c5f67cc76c8197e40ffd56015a1e28792ff43",
+      "bytes": 17277
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_cartesian_third_activity_moment.py",
+      "sha256": "33143db55427c527b7e5bea9916009a0d484f95cc1dfcfd60b0a7039b322e164",
+      "bytes": 17471
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/tail_third_activity_flux_bound.py",
+      "sha256": "2dcaf9cfde8a6923c0ac0e32a81ae7f5356d12025239b467c7ad7ab3a94767f7",
+      "bytes": 7677
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/universal_threefold_marker.py",
+      "sha256": "06c97cc20934e08b217dfa04891145e61e1f926c35a8a1c88eee05cd1c8c1060",
+      "bytes": 4893
+    }
+  ],
+  "execution": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/complex-high-order-phase-source-check-20261129-a/execution.json",
+    "sha256": "926511136834d43d1cf93ca821d218d8a97aceffbb068cb6461315374e76f4c1",
+    "bytes": 2441
+  },
+  "algebra": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/complex-high-order-phase-source-check-20261129-a/algebra.json",
+    "sha256": "ec0197d087d3d433d665c4d24a6e9fdf38416d4e89ee75074aab92e88774c299",
+    "bytes": 10332
+  },
+  "command_receipts": [
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/complex-high-order-phase-source-check-20261129-a/command-1.json",
+      "sha256": "52865fbe0174329ae34640f3c46940693d01c8a7c8404fc5acd1857d26266750",
+      "bytes": 921,
+      "returncode": 0
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/complex-high-order-phase-source-check-20261129-a/command-2.json",
+      "sha256": "4902bd426bb7fe694e2a5cb42acf3b1f19142d5ee18de9ee5b6f972fbc7193d6",
+      "bytes": 1836,
+      "returncode": 0
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/complex-high-order-phase-source-check-20261129-a/command-3.json",
+      "sha256": "df6a9b268fe8c0fb4983b110c9a2f2d61f782988b0e3536ab4b502fb372b97a3",
+      "bytes": 586,
+      "returncode": 0
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/complex-high-order-phase-source-check-20261129-a/command-4.json",
+      "sha256": "e2ccae00ab211b5d889dd79d0b587fc17667a25ca118dc2a57187e0baa4cd360",
+      "bytes": 891,
+      "returncode": 0
+    }
+  ],
+  "in_memory_compile_count": 2,
+  "child_commands_returned_zero": 4,
+  "new_formal_case_count": 4,
+  "new_exact_check_count": 31,
+  "wall_seconds": 0.5504321359985624,
+  "maximum_joined_child_ru_maxrss_KiB": 11392,
+  "tool_chunk": "95006c",
+  "new_scope": {
+    "y_reflection_of_activity_not_required": true,
+    "all_lower_cosine_sine_weights_kept": true,
+    "complex_top_coefficient_extracted": true,
+    "all_positive_J_proof_is_polynomial_not_finite_tests": true,
+    "exact_phase_nodes": "x_k=3*Omega*k/(4J); alpha_k=(2/3)*atan(x_k)",
+    "each_witness_against_original_time_zero": true,
+    "whole_original_time_interval_retained": true,
+    "existing_R93_full_E3_distance_constant_reused_unchanged": true
+  },
+  "source_coverage": {
+    "current_own_activity_entry_only_third_order": true,
+    "no_high_order_field_report_relabelled": true,
+    "complete_11_chart_source_geometry_activity_still_required": true,
+    "mean_physical_height_full_spectrum_and_shared_two_jets_not_dropped": true,
+    "existing_cap_moment_coefficient_J_reused_not_recomputed": true
+  },
+  "not_performed": {
+    "actual_lambda_one_or_own_input": true,
+    "field_construction_BVP_native_full_J_or_integral": true,
+    "old_R93_scalar_suite": true,
+    "old_q006_field_or_old_activity_reused": true,
+    "positive_actual_delta_E_or_completion": true
+  },
+  "git_payload_contains_complete_cases_nodes_or_weights": false
+}

@@ -4,7 +4,7 @@
 
 ## 1. 授权与规则
 
-- 最近实际pull后双README已读锚 `6900b4a39aab1fb504bc35c8b2737463f2ec715a`（2026-11-29 03:07 UTC）。
+- 最近实际pull后双README已读锚 `f494989b31272eefc825c57a5f603cd594beb028`（2026-11-29 03:10 UTC）。
 - 私库03:04:42实际pull已读 `e5ec92007a232a6677bc8bb385f0b8c822f54621`，双README空diff；QUEUE仍本会话/2026-11-29进行中，最迟04:04 UTC再pull。
 - 每结论单推；每push前pull/rebase核根/题README，只读变化立即执行并记锚；两库至少每小时pull，NFF立即循环到成功不force。PAT仅CLI。H<10KB/单MD<100KB/课题<200MB。§15科学数组不进Git/Release；§12不新加审批/重复门；§16新agent明确gpt-6.2-astra/ultra/forknone。已见API403不换端点规避；正常CLI Git。
 - 完成：同完整g/参数/t域闭连通C²嵌入连续族；D=diamF0，H含内点/径≥.2D/逐点固定；整像δhold≥.1D不对齐、全E3 δE>0、全时reach≥.03D、全域全时metric≤1e−6；同g空间/频率/时间精化到机器或求解容差，多t小网格、严格存在差距，再提高比例。两δ见证不必同t；λ<1/有限pair/条件证明不算完成。
@@ -15,7 +15,7 @@
 
 [原initial与完整QR](notes/2026-11-29-design-r87-M40-first-RHS-memo-retained-CSR-QR-return.md)：1537点原全域RHS真返22.54206s/maxrhs14.668825252089963；02:48:10严格同实例/全t/Y/p布局字节/约69027880B状态真匹配一次memo，独立可写F，entry消费，后继原函数、不伪calls。完整F2f68a79b…/1488076B；原core完整40列复积分表JSON31e21528…/NPZa6809f75…，零新模型求值。首186017维/49441823项同x/y/p/pscale/h与71source真核，三有效数组hash/finite/zero-free全过后才复用完整CSR；factor128.8448s/solve133.6279s，normwise5.4687e−20、componentwise1、refinement2，非绝对残差。factor780829940B，首HWM1741148KiB非最终。
 
-已2个Newton接受步但整BVP未过；1537点第二步c73b25ce…仅旧检查点。首mesh RMS9.69e−7/BC6.12e−13未达原tol2e−7，原流程真加42点。03:02:13仍活，最新完整preJ#2 **1579×121** SHA d6c568247c513b5dcb32c5d30000f45614cf7ae6d5c8f0d85a29415398594d39；新J资源门RAM5.80GB/盘18.63GB真过。最新恢复优先此新mesh，不能回退c73或f953重付。后继新J走原完整装配；最高accepted仍λ=.128。
+03:09:28仍活。1537点首RMS9.69e−7未达原2e−7，真加42到1579；preJ#2 d6c568247c513b5dcb32c5d30000f45614cf7ae6d5c8f0d85a29415398594d39。新191099维J原完整装配后QR factor2/solve真返，802194668B因子/normwise9.26594e−19/componentwise1。最新完整第3接受Newton步alpha1为25d81ffa64530940266a98f273c18f8bf50a9ed61e31c6eb54dc6c4d976aa06b（call2/step0），优先于d6/c73。后继最终RMS/metric未返，最高整BVP accepted仍λ=.128。
 
 design正做真accepted后ordinary fresh-J独立接线：当前retained首J只许同λ同状态，不套新.512。后继委托原ef490完整J，复用已真一次RHS/只读表观察，保原accepted_original、实际owner终态、完整PPoly/全x/y/p/pscale。当前活源/command冻结，不起第二候补。
 
@@ -23,7 +23,7 @@ design正做真accepted后ordinary fresh-J独立接线：当前retained首J只�
 
 R87 q=warp=.012/k=.5/S=.675/b=.3/phase4/5/held27/50，原δ=.06809451565377872已付。最高acceptedλ=.128/M24：1185点、metric6.362597622681736e−7/mean1168/run683d916f…。λ=.256/M32的66643真0/5全J/QR，metric1.285293759938772e−6拒；仅未接受初猜。M40全102×3872六jetport/lift已真0/max5.551392671943392e−15/ρ差0，不重做。eef先c56，全未知/参数/BC/完整mean保。
 
-旧28569真−9未知因已付全J/QR/preJ#2 f9531537状态；41928真取消join4无child；72886真−9止于第二RHS前，首initial/RHS已付但无preJ/QR。旧37609工具join未知，最后持久第11门02:29:58不足无child/observer；[准确nonce请求](notes/2026-11-29-design-r87-M40-one-shot-waiter-control-after-disconnect.md)6b69134f已fsync，阻止旧候补后续起动，不冒请求消费/join。a/b冻结，c独立控制身份。
+旧28569/41928/72886真实终态及37609最后门/准确nonce撤销均在上一H；37609 join仍未知，不冒请求已消费。旧a/b已冻结，c独立身份。
 
 环境02:30–02:35失联后/tmp视图消失，repo/ordinary矩阵仍在。[33件逐字恢复](notes/2026-11-29-literal-saved-input-restoration-after-temporary-view-loss.md)de4b22真0/8904453B，receipt0972ca55…：先ROOT稳定copy，再原三个owned临时根新文件，全SHA同第5版，明确新inode/mtime，无科学重算。f953/9cfe/identity4726和候选/来源全恢复。唯一f18b96a5…/4423B旧历史prepare命令原字节不可得，不属71科学绑定；c保unresolved引用与7e552原实回执，新metadata真执行，不造占位。
 
@@ -37,7 +37,7 @@ R87 q=warp=.012/k=.5/S=.675/b=.3/phase4/5/held27/50，原δ=.06809451565377872�
 
 [完整切向法线几何](notes/2026-11-29-tail-tangent-normal-complete-geometry-transfer.md)已推：σ*=σ√(1−μ²)−√(R²−σ²)μ−e0，K*=[K+(μB2+b2)/(1−η)]/(1−μ)²，保全同伦/完整坐标Hessian/R23。14新点jet核验不冒真实全场常数。
 
-[两时点完整E3](notes/2026-11-29-tail-own-fixed-two-time-full-euclidean-bound.md)34fb已推：C3/z反射即可，t=.5/1消未知ImA，保对F0与整个Ω；Ω4/5系数132/361（实际binaryΩ另算）。同源collector消费真实A3/B/R/σ/D，未运行新own输入。高阶新复相位插值条件proof/source已冻并root全文核：2J有理半角节点、P(i)抽最高复系数，不需y反射，31新检查真0；只备退路，未新高阶场积分，待单推。
+[两时点完整E3](notes/2026-11-29-tail-own-fixed-two-time-full-euclidean-bound.md)34fb已推：C3/z反射即可，t=.5/1消未知ImA，保对F0与整个Ω；Ω4/5系数132/361（实际binaryΩ另算）。同源collector消费真实A3/B/R/σ/D，未运行新own输入。[高阶复相位插值条件proof](notes/2026-11-29-tail-complex-high-order-rational-phase-bound.md)已证明并root全文核：2J有理半角节点、P(i)抽最高复系数，不需y反射，31新检查真0；只备退路，未新高阶场积分。
 
 ## 5. 严格core误差当前进展
 
