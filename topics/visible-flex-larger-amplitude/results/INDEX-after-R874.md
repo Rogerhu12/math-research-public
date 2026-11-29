@@ -349,3 +349,5 @@
 - [R940](R940-a-moving-positive-shoulder-island-supports-the-full-four-lens-image-in-the-exposed-Gauss-directions.md)：R940新真正K岛及完整C²比较像付whole held>7.42/握>12.5/δE>0、初r1；有限相全g/嵌入/全管欠。
 
 - [R944](R944-curved-parabolic-Cauchy-uniqueness-transmits-the-R940-crest-through-its-hyperbolic-return-to-an-incompatible-cap.md)：R944真弯抛物C²唯一/双曲能量/椭圆Carleman把R940中央经实返回强迫到不相容完整帽；排指定精确场，无1e−6正底泛化。
+
+- [R945 深真实返回及跨越中央的精确非刚性双曲波](R945-a-deeper-signed-return-admits-an-exact-nonrigid-hyperbolic-wave-across-the-real-crest.md)：新g及真实GC局部存在；整比较像D0<33.20/held>7.42/握>12.96/初reach≥1.002，余全闭g和有限相法管未付。
