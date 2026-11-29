@@ -1,0 +1,105 @@
+{
+  "schema": "paid_complete_true_position_continuous_query_scalar_receipt_v1",
+  "source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/paid_true_material_position_oracle.py",
+    "sha256": "d1b395d4ffe6b3d6a0d7b3e4df6eedd4d468c4c8092497999abdc4f672b98b13",
+    "bytes": 18493
+  },
+  "proof": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-29-analytic-paid-continuous-true-position-oracle.md",
+    "sha256": "7d6ce7290b84b0a70a0b4b69c2f4f462265339f1e3945a13d81c904980fe3447",
+    "bytes": 8344
+  },
+  "source_compile": {
+    "tool_chunk": "af8965",
+    "exit_code": 0
+  },
+  "actual_return": {
+    "session": 43375,
+    "initial_tool_chunk": "c999d7",
+    "terminal_tool_chunk": "080207",
+    "exit_code": 0,
+    "computed_utc": "2026-11-29T03:42:37.205970+00:00",
+    "seconds": 3.475514662997739,
+    "maximum_rss_KiB": 35300
+  },
+  "input_complete_report": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/analytic-M40-position-grid-center-posterior-20261129-a/report.json",
+    "sha256": "5c85de6d6c386cb6232271eb4dc0bf6bf3cea950241f9e4abdb1a1a7ec2531a8",
+    "bytes": 110536
+  },
+  "actual_coefficient_C_bytes_sha256": "2ebd67611f83bd6120094a130994247fbe460883eb690c44dab7b668b6b3b411",
+  "actual_capture": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-recovery-20261129-a/actual-binary-core-rule.json",
+    "sha256": "fcb02c86cfdf385047b7276ddde2f2543e20e1e267a8e7d364d0fbc1799e5768",
+    "bytes": 7453
+  },
+  "actual_tables": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-one-shot-RHS-recovery-20261129-c/actual-existing-material-integral-tables.json",
+    "sha256": "31e215282d52f5b2d2c7ede866c50ff5f738af0bb238f83714d6625d52b97aeb",
+    "bytes": 7015
+  },
+  "exact_material_fraction_interval": [
+    "1/10",
+    "100001/1000000"
+  ],
+  "exact_material_sector": 2,
+  "all_exact_fraction_points_in_interval_covered": true,
+  "outward_enclosure_diameter_summary": {
+    "midpoint": {
+      "geometry": {
+        "upper_exact": "421691193829/10000000000000000000",
+        "display": 4.21691193829e-08
+      },
+      "first_physical_q": {
+        "upper_exact": "185278994377/5000000000000000",
+        "display": 3.70557988754e-05
+      },
+      "highest_physical_column": {
+        "upper_exact": "259856457949/1000000000000",
+        "display": 0.259856457949
+      },
+      "maximum_physical_column": {
+        "upper_exact": "259856457949/1000000000000",
+        "display": 0.259856457949
+      },
+      "complete_41_column_norm": {
+        "upper_exact": "134581051459/250000000000",
+        "display": 0.538324205836
+      }
+    },
+    "continuous_interval": {
+      "geometry": {
+        "upper_exact": "37551138477/12500000000000000",
+        "display": 3.00409107816e-06
+      },
+      "first_physical_q": {
+        "upper_exact": "11116263111/200000000000000",
+        "display": 5.5581315555e-05
+      },
+      "highest_physical_column": {
+        "upper_exact": "260690048307/1000000000000",
+        "display": 0.260690048307
+      },
+      "maximum_physical_column": {
+        "upper_exact": "260690048307/1000000000000",
+        "display": 0.260690048307
+      },
+      "complete_41_column_norm": {
+        "upper_exact": "540941384197/1000000000000",
+        "display": 0.540941384197
+      }
+    }
+  },
+  "full_scientific_report": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/analytic-M40-continuous-position-query-20261129-a/report.json",
+    "sha256": "e8998ef090f06d5a2045a9e47b848cec1396cfce7b9d842b8fce6947986f2acc",
+    "bytes": 69432
+  },
+  "complete_geometric_and_physical_columns": 41,
+  "original_numeric_or_new_reference_point_calls": 0,
+  "original_arbitrary_floating_partial_query_error_paid": false,
+  "enclosure_width_is_not_a_floating_query_error": true,
+  "final_Newton_or_lambda1_parameters_inferred": false,
+  "scientific_array_values_in_this_record": false
+}

@@ -6,6 +6,8 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[完整已付参考上的连续真位置查询](notes/2026-11-29-analytic-paid-continuous-true-position-oracle.md)：d1b395源/43375工具080207真0/3.475515s/35300KiB；完整fraction区间[1/10,100001/1000000]/sector2保41列，点geometry盒径≤4.21691193829e−8、全区间≤3.00409107816e−6含空间变化。精确partial+true中心/旋转/Lipschitz全区间覆盖，零新inverse/phase/点/core/J；root全文审，不冒原浮点partial误差或最终p。
+
 [完整M48升模与位置后验原件保存](notes/2026-11-29-complete-M48-lift-position-durable-recovery.md)：49原件13530701B/50create全真成功，guard8→actual9，302件89758683B、旧253映射不变、原件和副本全SHA再核。包括完整M48initial/lift与全部408点位置证据；scratch ENOSPC仅影响副本准备，64已保存副本准确迁移后新批ordinary成功。
 
 [全部原位置表及真中心的完整后验](notes/2026-11-29-analytic-position-table-partial-reference-contract.md)：62442/1e4c63真0/346.29455s/62816KiB；新34段408点+35端点，复用旧576与partial核，全69×41/真π/反射/period collar/center残差齐。centered geometry≤1.49261495772e−8；全physical保留但high≤.092047143977/fullnorm≤.190615578898为宽严界，非测得误差。root全文审完整source/proof；只初始M40p，原任意FP partial/supplied jets责任另保。
@@ -60,7 +62,7 @@
 
 [完整CSR迁移与旧临时副本真实退休](notes/2026-11-29-design-r87-M40-complete-CSR-ext4-relocation-observed.md)：41928真取消join4无数值child；62012于01:53:58.955452真join0，完整630231040B全SHA及三有效数组SHA核同。92950 metadata真0，69695于02:01:52.851494仅退休原tmpfs bin；全新副本、旧candidate/layout/owner/科学状态保留。root与tail均完整读两helper及其真实join/身份链；没有矩阵算术或接受晋级。
 
-**最新实际输入**：30122完整metric失败，最高accepted仍λ=.128。完整M48端口、旧/新initial及1579点六jet转移均真返回；未接受初猜3fdb/transferdc557。唯一32244按原全BVP RAM2899943876B候补，首观测未numeric spawn；每J原完整装配QR，同λ=.256/strict2e−7/全mean/BC/metric门保持。
+**最新实际输入**：M48全port/两initial/1579点六jet升模已真0，最高accepted仍λ=.128。旧32244最后03:50:59资源门未过、工具join未知；原精确nonce撤销请求已真实fsync，未冒关闭。全3fdb初猜保持，正在独立接完整incremental/page资源来源；每J/参数/BC/metric不改。
 
 [完整积分后继来源准备](notes/2026-11-28-design-r87-complete-integral-followup-prepared.md)两新源实际compile/help0：485e只观察原initial现有调用，不添求值；ef4906在原b231/lifetime/full-J首次core前接eef64，原RHS/J批8与全变量/门保持。该记录当时39379为唯一等待器，未spawn不冒升模成功；现真实全lift已由后继完成，39379撤销见最新状态。
 
