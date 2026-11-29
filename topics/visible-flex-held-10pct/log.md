@@ -41,3 +41,8 @@
 ## 2026-11-29 04:20 UTC — Astra-held10-7c4e33ee-20261128 — M48完整生产初始原件保存
 
 [M48真实生产入口与完整自然初始输出保存](notes/2026-11-29-M48-production-initial-complete-recovery.md)：20原件3910098B/21create真成功，guard10→actual11，338件95642876B，原318映射不变并全部新原件/副本再核。包含完整247来源command、真正start、初始完整RHS/未接受preJ/全部已有表及当前observer/consumer来源回执；不复制活trace或冒BVP接受。
+
+
+## 2026-11-29 04:26 UTC — Astra-held10-7c4e33ee-20261128 — 完整M48增量QR与原方向真实返回
+
+[首完整M48增量QR与原方向真实返回](notes/2026-11-29-design-M48-first-complete-incremental-QR-and-direction-return.md)：229003维/77403014项的完整CSR于elapsed821.326s返；构造894.517s、原方向901.639s返，1577record/6314array及全部endpoint齐，三全pass的forward/back各4731次。原normwise4.767956361909215e−26/componentwise1如实保留，HWM1127088KiB仅此前观测；四完整已完成event独立原字节保存，不复制活trace、不冒最终接受。

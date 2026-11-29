@@ -4,14 +4,14 @@
 
 ## 1. 授权、规则与完成门
 
-- 最近实际pull后双README已读锚 `068eaa52df3ae4c0ef6aab26f63545554848d251`（2026-11-29 04:21 UTC）。
-- 私库03:47:01.955107实际pull已读8dcadd0a5c86b41a51d908fb01ad1ba497814fbf、双README空diff；QUEUE仍本会话/2026-11-29进行中；最迟04:47 UTC再pull。
+- 最近实际pull后双README已读锚 `17b2b0f87d8f4b18568b6988dd1bcf26a1fbda7c`（2026-11-29 04:26 UTC）。
+- 私库04:24:11.346422实际pull已读4601ac1bc44316ecf2e994ffb41b9c93cc391243、双README空diff；QUEUE仍本会话/2026-11-29进行中；最迟05:24 UTC再pull。
 - 每结论单push；每push前pull/rebase核根/题README，只读差异立刻执行并记锚；两库至少每小时pull，NFF立即循环不force。PAT只CLI。H<10KB/单MD<100KB/课题<200MB。§15科学数组不进Git/Release；§12不加审批/重复门；§16新agent明确gpt-6.2-astra/ultra/forknone。API403不换端点，CLI Git正常。
 - 完成须同完整g/参数/t域闭连通C²嵌入连续族；D=diamF0，H含内点/径≥.2D/逐点固定；不对齐δhold≥.1D、全E3 δE>0、全时reach≥.03D、全域全时metric≤1e−6；同g空间/频率/时间精化至机器或求解容差、多t小网格、明确严格存在差距，再提高比例。两δ可异时；λ<1/有限pair/条件命题不算。
 
 ## 2. 唯一M48完整生产求解
 
-ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129，独占0700/ext4/dev65056/owner af689fae…。[真实启动](notes/2026-11-29-design-M48-incremental-full-J-actual-start.md)：TTY71434/04:06:06.905159 UTC，PID/PGID/SID6/start3948850；247绑定command62bce07b33dd6d5b73b100e7c4686301769ce6a0203be46d865d03112083bab8。原1579×145/48p/47scale/C-order initial3fdb完整不变，λ=.256/tol2e−7/RHS8/mean/原BC/metric门保。首工程RAM1867210752/盘2316234752B；实际放行RAM5171007488/盘18456944640B。当前完整partial构造，初域及首pre-J门真通过；首节点完整偏导已返回，尚无完整CSR/QR/最终接受。numeric ROOT/M48-strict-lambda256-incremental-full-J-20261129-a/original-prefix；observer同名incremental-full-J-observer目录。
+ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129，独占0700/ext4/dev65056/owner af689fae…。[真实启动](notes/2026-11-29-design-M48-incremental-full-J-actual-start.md)：TTY71434/04:06:06.905159 UTC，PID/PGID/SID6/start3948850；247绑定command62bce07b33dd6d5b73b100e7c4686301769ce6a0203be46d865d03112083bab8。原1579×145/48p/47scale/C-order initial3fdb完整不变，λ=.256/tol2e−7/RHS8/mean/原BC/metric门保。首工程RAM1867210752/盘2316234752B；实际放行RAM5171007488/盘18456944640B。[首完整CSR/QR/方向真返](notes/2026-11-29-design-M48-first-complete-incremental-QR-and-direction-return.md)：229003维/77403014项/1577records/6314arrays；首solve三完整pass，normwise4.767956361909215e−26/componentwise1照留。首Newton α=1真接受，快照1d207992；原第二solve已返，尚无整体BVP/metric接受。numeric ROOT/M48-strict-lambda256-incremental-full-J-20261129-a/original-prefix；observer同名incremental-full-J-observer目录。
 
 旧32244工具join仍未知，最后03:50:59.447039/176次门RAM1275224064未过，无child/observer。原command4cb7/236绑定和原2899943876B门未改；[精确请求](notes/2026-11-29-design-M48-old-gate-revocation-after-transport-loss.md)d4ec6c86已真实fsync，receipt e5083f72，准确nonce每轮/exec前读取，不冒已消费/已关闭。后继实际启动有自己的来源和预算，旧未接受状态不晋级。
 

@@ -1,0 +1,137 @@
+{
+  "kind": "first_actual_complete_M48_incremental_QR_and_original_direction_return",
+  "recorded_utc": "2026-11-29T04:25:56.959399+00:00",
+  "actual_tool_session_id": 71434,
+  "actual_main_process_terminal_observed": false,
+  "actual_command": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-incremental-full-J-preparation-20261129-a/command.json",
+    "sha256": "62bce07b33dd6d5b73b100e7c4686301769ce6a0203be46d865d03112083bab8",
+    "bytes": 79708
+  },
+  "actual_complete_pre_J_unaccepted_state": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-incremental-full-J-20261129-a/original-prefix/unaccepted-nodal-before-jac-0001.npz",
+    "sha256": "05230c9c71bd062dfe0cb0ddba90d2e4602ad885951f142f2cfd1405f9d80cba",
+    "bytes": 1846000
+  },
+  "completed_event_evidence": [
+    {
+      "snapshot": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-first-complete-incremental-QR-return-evidence-20261129-a/first-complete-CSR-return.json",
+        "sha256": "b0310ed32ba29997ca9b31d3621d1b0b9b3729af43dfe5135ec943c47b8f717b",
+        "bytes": 3540
+      },
+      "actual_source_trace_path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-incremental-full-J-20261129-a/original-prefix-direct-csr.jsonl",
+      "actual_source_line_ordinal": 1,
+      "actual_event": "complete_CSR_assembly_return",
+      "only_this_completed_committed_line_preserved": true,
+      "whole_live_trace_copied": false
+    },
+    {
+      "snapshot": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-first-complete-incremental-QR-return-evidence-20261129-a/first-complete-incremental-QR-return.json",
+        "sha256": "84f935c3c3bb7e19acb73b658b279f16db4e9e41b228be13087b250a9ebbada0",
+        "bytes": 16075
+      },
+      "actual_source_trace_path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-incremental-full-J-20261129-a/original-prefix-csr-prefactor-mapped.jsonl",
+      "actual_source_line_ordinal": 4,
+      "actual_event": "complete_adopted_CSR_and_QR_mapped_return",
+      "only_this_completed_committed_line_preserved": true,
+      "whole_live_trace_copied": false
+    },
+    {
+      "snapshot": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-first-complete-incremental-QR-return-evidence-20261129-a/first-complete-original-solve-return.json",
+        "sha256": "a0c65c0fc6da17898e884e84332bf69c757f02a34fcb353748e4178fe6fcf626",
+        "bytes": 16491
+      },
+      "actual_source_trace_path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-incremental-full-J-20261129-a/original-prefix-csr-prefactor-mapped.jsonl",
+      "actual_source_line_ordinal": 7,
+      "actual_event": "complete_mapped_solve_return_or_exception",
+      "only_this_completed_committed_line_preserved": true,
+      "whole_live_trace_copied": false
+    },
+    {
+      "snapshot": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-first-complete-incremental-QR-return-evidence-20261129-a/first-original-block-QR-solve-return.json",
+        "sha256": "9d423562f9aa282478bcc6ee56ae3cd360acca74047dbf1b0e155d4994ce3382",
+        "bytes": 2470
+      },
+      "actual_source_trace_path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-incremental-full-J-20261129-a/original-prefix-block-qr.jsonl",
+      "actual_source_line_ordinal": 4,
+      "actual_event": "solve_return",
+      "only_this_completed_committed_line_preserved": true,
+      "whole_live_trace_copied": false
+    }
+  ],
+  "full_system": {
+    "equations": 229003,
+    "nodes": 1579,
+    "state_components": 145,
+    "parameters": 48,
+    "complete_intervals": 1578,
+    "original_CSR_stored_entries": 77403014
+  },
+  "complete_CSR_actual_return": {
+    "elapsed_seconds": 821.3256798030052,
+    "planned_file_bytes": 929755136,
+    "logical_array_bytes": 929752184,
+    "complete_intervals_written": 1578,
+    "interval_blocks_written": 99,
+    "original_full_width_endpoint_rows_written": true,
+    "complete_original_middle_parameter_update_retained": true,
+    "anonymous_complete_CSR_created": false,
+    "second_complete_CSR_copy_created": false,
+    "assembly_complete": true
+  },
+  "constructor_elapsed_seconds": 894.5172423869953,
+  "direction_elapsed_seconds": 901.6390325749962,
+  "complete_records_mapped": 1577,
+  "complete_arrays_mapped": 6314,
+  "original_constructor_returned": true,
+  "complete_record_inventory_verified": true,
+  "complete_endpoint_inventory_verified": true,
+  "actual_complete_original_factor_passes_returned": 3,
+  "record_forward_releases": 4731,
+  "record_backward_releases": 4731,
+  "endpoint_pass_releases": 3,
+  "original_QR_summary": {
+    "levels": 11,
+    "internal_nodes_eliminated": 1577,
+    "minimum_relative_R_diagonal": 1.2769995917258898e-05,
+    "solve_calls": 1,
+    "maximum_componentwise_backward_error": 1.0,
+    "maximum_normwise_backward_error": 4.767956361909215e-26,
+    "refinement_steps": 2,
+    "stored_factor_bytes": 1151556940
+  },
+  "first_solve_original_exception": null,
+  "cumulative_process_HWM_KiB_at_first_direction_return": 1127088,
+  "that_HWM_is_not_final_run_peak_or_guarantee": true,
+  "ordinary_page_release_success_is_not_measured_physical_RAM_credit": true,
+  "componentwise_value_one_preserved_not_reported_as_a_small_error": true,
+  "all_original_rows_modes_parameter_columns_refinement_and_full_residual_operations_retained": true,
+  "new_BVP_accepted": false,
+  "complete_RMS_metric_and_physical_BC_acceptance_not_inferred": true,
+  "highest_whole_accepted_lambda": 0.128,
+  "actual_execution_source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_incremental_complete_ext4_driver.py",
+    "sha256": "15a42bd459b9ba1f445fc5044908827697b6cd5edcf151ea2521fd13e217d603",
+    "bytes": 15128
+  },
+  "actual_storage_source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/complete_incremental_active_page_factor.py",
+    "sha256": "7633d6864621e97cb2df968e27172f89733e4337ba7c1e7ddb11d5294b2d27fc",
+    "bytes": 15397
+  },
+  "actual_phase_budget_source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/incremental_complete_jacobian_memory_budget.py",
+    "sha256": "8593fa9cb7259a6fbfdb7af13ade51138d40a695699b9e1cec2499c69e36c4f3",
+    "bytes": 9749
+  },
+  "scope": "This is the first actual complete constructor and direction return of the independent storage branch, not a second matrix comparison, not a new acceptance gate, and not whole-BVP acceptance.",
+  "immutable_full_receipt": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-first-complete-incremental-QR-return-evidence-20261129-a/receipt.json",
+    "sha256": "fab313ae64c530b16d38d8708a6e037840e9db6b7d0b04b155b37c4ef1980e94",
+    "bytes": 6931
+  }
+}
