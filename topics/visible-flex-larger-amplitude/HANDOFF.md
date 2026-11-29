@@ -30,7 +30,6 @@ root于2026-11-29T19:57:59.312944+00:00在公共Actions临时partial sparse clon
 <!--run123-strong-end-expanded-affine-annuli-middle-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-middle-gc-46292713295-1.json) 双README真pull 0408f4049c60e427ab2aa14209ead22dc58ec6e5
 <!--run123-strong-end-expanded-affine-annuli-short-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-short-gc-46292713295-1.json) 双README真pull e3b14a6a80a8e73581414fa8ade1488b493f58cb
 <!--run120-null-moment-straight-intervals-middle-gc-->120 [实测](notes/run120-null-moment-straight-intervals-middle-gc-46272412520-1.json) 双README真pull 0345e2b8aeff7ff1234551e3d2b087bf6c1e264d
-<!--run120-null-moment-straight-intervals-long-gc-->120 [实测](notes/run120-null-moment-straight-intervals-long-gc-46272412520-1.json) 双README真pull 64b8ed95e6e095a3b4cd74d908e568ede1956089
 <!--run121-compensated-common-rotation-short-gc-->121 [实测](notes/run121-compensated-common-rotation-short-gc-46285742402-1.json) 双README真pull 6bd5d880ff5f6a26c47194d56ba4ea4c735b6435
 <!--run121-compensated-common-rotation-long-gc-->121 [实测](notes/run121-compensated-common-rotation-long-gc-46285742402-1.json) 双README真pull 6e406bcb9e20c484f9459708bf4f152094616573
 <!--run120-null-moment-straight-intervals-short-gc-->120 [实测](notes/run120-null-moment-straight-intervals-short-gc-46272412520-1.json) 双README真pull 41e48ea4fc4c8646e0319e9c6b67cca8a6d3ed9e
@@ -40,3 +39,4 @@ root于2026-11-29T19:57:59.312944+00:00在公共Actions临时partial sparse clon
 <!--run124-fixed-analytic-guide-complete-spheres-standard-reverse-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-standard-reverse-46296788551-1.json) 双README真pull b1a1c2dbf7d400e2be5a14abb9580b293af2709d
 <!--run124-fixed-analytic-guide-complete-spheres-enriched-forward-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-enriched-forward-46296788551-1.json) 双README真pull 09288e8c68278fd3c6d696a4bd6248724f0021f5
 <!--run124-fixed-analytic-guide-complete-spheres-enriched-reverse-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-enriched-reverse-46296788551-1.json) 双README真pull 093852f8f826862a49beed3e4f7266e06d008bee
+<!--run120-null-moment-straight-intervals-long-gc-->120 [实测](notes/run120-null-moment-straight-intervals-long-gc-46272412520-1.json) 双README真pull 1321b0b13e7fd2d7bcb0a0ddd0f0cb3f4d24b389
