@@ -123,3 +123,7 @@
 ## R892 — 实际 Cartesian C² 响应校准与整像费用
 
 [完整证明](R892-compact-Cartesian-response-calibration-and-whole-image-costs.md)11515B/Git99477416ce82b32a5352dd70da365359d7719bbe。连续核Gram有实际正下界时可用真C² Cartesian紧支撑方向构造有费用右逆；统一全相收缩条件才给同一个连续校准分支。完整已嵌入基场的近/远法弦、held和含反射全E3损失均显式支付，W0=0的D/握保持与另改初场分清。当前条件未全验、全唇未成功；102实际执行相应内部改形。
+
+## R895 — 同一有限正核位置、两导数与 moving-end Gauss 缺陷
+
+[完整证明](R895-moving-end-gauss-defect-and-a-consistent-finite-positive-core.md)20342B/Gitc7d0ddcdb39ce69d4d49d9e2f2ddfe1d63d01a76。16点有限Gauss真实位置与原导数标签的32次非零项严格证明；真实周期原函数全角0/1/2阶成本、新有理卷积多项式及共同Hermite端jet完整给出。修复后数学有限core双核reach>.1815，实际rounded系数/接缝另核；不是原96/99或未知两唇证书。105完整实体采用新自己的初度量。
