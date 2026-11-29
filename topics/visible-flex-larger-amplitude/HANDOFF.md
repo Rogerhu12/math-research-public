@@ -39,4 +39,4 @@ root于2026-11-29 07:34:14 UTC实际git pull --rebase至`dedecdaa58ef6517c0481fe
 <!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull 0b0419df0a9d286957d179aa96e98951c336cd96
 <!--run100-screened-physical-two-rim-tori-->100 [实测](notes/run100-screened-physical-two-rim-tori-46234388745-1.json) 双README真pull 55de04cea24d3835b637553fce28848218eb82c0
 <!--run105-finite-polynomial-core-torus-->105 [实测](notes/run105-finite-polynomial-core-torus-46235375156-1.json) 双README真pull 0c7553a1f5e8fdf33a1b9833ea8b9d4db31de95f
-<!--run102-physical-cartesian-response-tori-->102 [实测](notes/run102-physical-cartesian-response-tori-46237795502-1.json) 双README真pull 093d1df43fb7084e1dc46c9ba0fde7270e68705f
+<!--run102-physical-cartesian-response-tori-->102 [实测](notes/run102-physical-cartesian-response-tori-46237795502-1.json) 双README真pull 523c338fe6822ced0db3a3ec2a1db135490c4896
