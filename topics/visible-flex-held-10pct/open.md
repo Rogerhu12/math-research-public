@@ -132,6 +132,8 @@
 
 ## 2. 完整非线性尾及共同接缝
 
+[完整闭图同一物理图册有限C²比较入口](notes/2026-11-29-tail-own-fixed-complete-closed-finite-pair.md)：407dcc/f0983把已付prefix/tail界补成11组件，共同弧长保全部链式项、固定帽绝对高ΔZcut+Δμcut、held平移差≤kΩG0。固定Rc/a/g及额外h/cut/帽严格同，c=Rc逐场保；完整journal只核max/覆盖/hash。2compile/3CLI真0，0实际pair/core/native/J；root全文审源/证明，未付Cauchy或最终场。
+
 [真实own完整升频输入与owner命令桥](notes/2026-11-29-tail-own-fixed-frequency-owner-preparation.md)：5832源root全文核；真own父只改M/角求积并保RK/mean/完整g，原exporter真六比较及完整新native scope返回后才finalize原owner。全部未知/PPoly/lift/full-H/J门保；source-only真0，未运行prepare/数值或宣称收敛。
 
 [真实同模own执行命令桥](notes/2026-11-29-tail-same-mode-own-fixed-owner-command-preparation.md)：e5dc源完整读核；只从真DN或真own接受父，经原完整native/full-H/全mean/参数/PPoly合同，必要全字节copy port后交原owner。仅compile/CLI实际0，无λ1/prepare/新数值。

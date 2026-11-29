@@ -4,7 +4,7 @@
 
 ## 1. 规则、授权与完成门
 
-- 最近实际pull后双README已读锚 `b75def689a55c4879f1eabb3a71ed8087b33e7a7`（2026-11-29 04:52 UTC）。
+- 最近实际pull后双README已读锚 `68f1ea217e459f3837ee52ded730d7edc95782de`（2026-11-29 04:52 UTC）。
 - 私库04:24:11.346422 UTC真pull，已读4601ac1bc44316ecf2e994ffb41b9c93cc391243；根/课题README空diff。QUEUE本会话/2026-11-29进行中；最迟05:24再pull。
 - 两库至少每小时pull；每结论单commit/push，push前pull/rebase后核双README，变更只读diff立即执行并记锚。NFF/fetchfirst/cannotlockref立即循环，不force。PAT只CLI。H<10KB/单MD<100KB/课题<200MB；§15可再生数组不进Git/Release；§12不加审批或重复门；§16新agent明确gpt-6.2-astra/ultra/forknone。已见API/Actions403不换端点规避，CLI Git正常。
 - 完成须同完整g/参数/t域的闭连通C²嵌入连续族；D=diamF0，H有内点/径≥.2D/逐点固定；不对齐δhold≥.1D、全E3含反射δE>0、全时reach≥.03D、全域全时metric≤1e−6。同g空间/频率/时间精化至机器或求解容差，多t小网格及明确严格存在差距，随后提高比例。两δ可异时；λ<1、有限pair、条件预算、源码准备不算完成。
@@ -29,7 +29,7 @@ ROOT/dn-work-20261129-a原installer真0；native1b47只旧编译的逐字copy。
 
 [完整时间来源v2](notes/2026-11-29-analytic-complete-time-source-v2-preparation.md)修复两个真实旧pin拒绝，五新入口0660/7746/ec7c/8db7/9cf0的10替换逆向全文同原数学。5compile/help、16来源、11组件真核同，无场/时间运行。后继用v2全链；intervals可继续64/128/256…，标量collector可自动N，但数值采样不冒全域。原make_target初始化成本保留；真积分与有限查询分层，R99允许held frame移动中心c(t)。
 
-[完整held消费](notes/2026-11-29-tail-own-fixed-complete-image-held-bound.md)bca2/d8f9已全文及独立审无具体阻断；只消费真own完整几何/真核心/全C3/同D的整像下界和H径，不以λ标签或材料点位移代付。2compile/3CLI真0，尚无实际场；有限查询E0/E1/center/rigid误差另扣，准确H只属声明真积分图。tail正补prefix+tail现成pair尚未包含的柱/帽/held-frame差，保同g/同atlas/同帽参数；有限pair不冒Cauchy。条件切向法线、两时点全E3与复高阶相位证明已付，未来须真实A/B/R/σ/D，不冒新own积分。
+[完整held消费](notes/2026-11-29-tail-own-fixed-complete-image-held-bound.md)bca2/d8f9已全文及独立审无具体阻断；只消费真own完整几何/真核心/全C3/同D的整像下界和H径，不以λ标签或材料点位移代付。2compile/3CLI真0，尚无实际场；有限查询E0/E1/center/rigid误差另扣，准确H只属声明真积分图。[完整闭图有限pair](notes/2026-11-29-tail-own-fixed-complete-closed-finite-pair.md)407dcc/f0983已全文审：补柱/固定帽绝对高及held圆心差；同完整g、c=Rc、同a/h/cut/帽另核，公共弧长R≥a/2与Cartesian盘R≤a正重叠。原全prefix/tail journal只核覆盖/max，不重算区间；11组件全时空间C²六jet齐，2compile/3CLI真0，尚无实际ownpair，有限pair不冒Cauchy。条件切向法线、两时点全E3与复高阶相位证明已付，未来须真实A/B/R/σ/D，不冒新own积分。
 
 ## 4. 已付核心参考的范围
 

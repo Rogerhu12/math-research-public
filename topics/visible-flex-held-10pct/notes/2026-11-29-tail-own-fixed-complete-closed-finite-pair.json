@@ -1,0 +1,59 @@
+{
+  "kind": "complete_closed_same_physical_atlas_pair_source_preparation",
+  "date": "2026-11-29",
+  "status": "two_sources_and_complete_proof_prepared_with_actual_source_only_zero_returns",
+  "scope": "new conditional exact aggregation of already complete same-field certificates; no actual own pair consumed",
+  "source_references": [
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/complete_closed_pair_c2_bounds.py",
+      "sha256": "407dcc7917117e5ba6c7e941ed61153e5e2dbba7c0c4db31a6490da5a9d08942"
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_complete_closed_pair_c2.py",
+      "sha256": "f0983a958728316ec7241022dea41ddca0f1ea8ef4a46d2be84489d9660a49a1"
+    }
+  ],
+  "proof": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-29-tail-own-fixed-complete-closed-finite-pair.md",
+    "sha256": "9c8c85618943244fb46e04ef62e98f756d640357025a48c2bdfb2b1800c8ffaf"
+  },
+  "actual_execution": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/closed-pair-c2-source-preparation-20261129-c/execution.json",
+    "sha256": "90510bcf195f46146443261bff2543b5bc38838dbe938114f58336580eae2edf"
+  },
+  "actual_command_receipts": [
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/closed-pair-c2-source-preparation-20261129-c/command-1.json",
+      "sha256": "a3faf8305aafdc5167b7386e3c31aedb91a341ae3ffd756648c9986a9d446f0b"
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/closed-pair-c2-source-preparation-20261129-c/command-2.json",
+      "sha256": "571436f4164f0bb473c3419aa9ac8b8f21cf4dc1cc7e7fc86a52ec12eb61ca09"
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/closed-pair-c2-source-preparation-20261129-c/command-3.json",
+      "sha256": "bbedcd132b979c6f308b5af922a540de612783a1038b4eed088c6ad1d5f914a3"
+    }
+  ],
+  "compiled_source_count": 2,
+  "metadata_cli_zero_return_count": 3,
+  "complete_component_count": 11,
+  "actual_own_pair_available": false,
+  "positive_complete_pair_certificate_exists": false,
+  "core_models_quadrature_native_BVP_Jacobian_mean_and_interval_calls": 0,
+  "Cauchy_sequence_proved": false,
+  "C2_limit_proved": false,
+  "readme_completion_claimed": false,
+  "actual_seconds": 0.24060691900376696,
+  "actual_maximum_rss_kib": 13568,
+  "prior_unpublished_source_only_receipts": [
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/closed-pair-c2-source-preparation-20261129-a/execution.json",
+      "sha256": "06a6a25ec42c1ff9df5998dcde0ab1ea3b1ed46b3e6b6d789b3d846306434da6"
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/closed-pair-c2-source-preparation-20261129-b/execution.json",
+      "sha256": "9de4f54488e209ed9541aeb020ac031e02a24b3ec28d26d7c785a84fb2fbb0cc"
+    }
+  ]
+}
