@@ -63,7 +63,7 @@ function prefixProvider(K,raw,cut,domain,kind){
   // One initial phase and <=16 butterfly levels. Each computed unit
   // twiddle differs in complex norm by <5e-11; each product/add costs
   // <2e-14 times its path l1 norm. Their telescoping bound is <2e-9.
-  const delta=(2e-9*norm+rads+U[1]/(2*nu)*variation)*(1+4e-12)+1e-278;
+  const delta=(2e-9*norm+rads+(domain.centerOnly?0:U[1]/(2*nu)*variation))*(1+4e-12)+1e-278;
   const vals=ax===1?imag:real;
   return Array.from({length:nu},(_,j)=>mark(vals[j]-delta,vals[j]+delta));
  }
@@ -75,14 +75,14 @@ function prefixProvider(K,raw,cut,domain,kind){
   }
   return [endpoint(Math.max(0,x[1]))[0],endpoint(Math.max(0,x[0]))[1]];
  }
- const Gamma=angular(nu,1),b=dec(.45),center=sub(pt(1),R0);
+ const Gamma=angular(nu,1,!!domain.centerOnly),b=dec(.45),center=sub(pt(1),R0);
  const g=Gamma.map(([p,q,d])=>[[add(center,div(p[0],b)),div(p[1],b),sub(pt(cut),H0)],
                                   [div(q[0],b),add(center,div(q[1],b)),ZERO],
                                   [sub(div(d[0],b),center),div(d[1],b),ZERO]]);
  const keys=[[0,0],[1,0],[0,1],[2,0],[1,1],[0,2]];
  return function physical(i,nt,nu0){
   if(nu!==nu0)throw Error('inconsistent angular grid');
-  const t=ratio([i,i+1],pt(nt));if(t[0]>=frac[1])return null;
+  const t=ratio(domain.centerOnly?pt(i+.5):[i,i+1],pt(nt));if(t[0]>=frac[1])return null;
   const x=ratio(t,frac);x[0]=Math.max(0,x[0]);x[1]=Math.min(1,x[1]);
   let base=basisValues(x,W);
   // If the box crosses the support window, every continued trace is zero
