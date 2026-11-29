@@ -50,6 +50,6 @@
 
 [实际物理九导接口](../scripts/3f95_r262_toroidal_free_shape_port.py) 提交 b9078181a1ad1674c7266bedf647325cbb37954f。`physical_jets(height,u,p,q,dp,dq)` 返回 $(3,3,N,3)$ 个旋转架中的真实笛卡尔偏导，$dp+dq=0,1,2$。`RightPort(p,q).right(height,1,0,u)` 可直接作原五次 Hermite 右端。原包含减右端及加右端的旋转基线应只减其固有圆端 $B_0$；减去当前变化 $B(p,q)$ 会把新增物理形状列消掉。随后固定同一算术目标，其端邻域可用上列所有候选完全相同的柱度量 germ。
 
-[全盒整数与独立 Fourier 检查](../scripts/3f95_r262_toroidal_free_shape_bounds.cjs) 提交 4145af14dcc8ce0163f25ee960594891568faef6，命令 `node scripts/3f95_r262_toroidal_free_shape_bounds.cjs`。六组整数不等式均已通过。另在非零 $(p,q)=(.113,-.014)$、41 个角处用单独的 Laurent 系数实现，真 Gram 抽查误差 $1.943\cdot10^{-16}$，两参数列对位置、切向、二阶角导的独立中心差分误差 $1.281\cdot10^{-10}$。本地 Python 执行器尚未恢复，实际该 Python 模块的求解器调用需由使用它的真实试验复核。
+[全盒整数与独立 Fourier 检查](../scripts/3f95_r262_toroidal_free_shape_bounds.cjs) 提交 4145af14dcc8ce0163f25ee960594891568faef6，命令 `node scripts/3f95_r262_toroidal_free_shape_bounds.cjs`。六组整数不等式均已通过。另在非零 $(p,q)=(.113,-.014)$、41 个角处用单独的 Laurent 系数实现，真 Gram 抽查误差 $1.943\cdot10^{-16}$，两参数列对位置、切向、二阶角导的独立中心差分误差 $1.281\cdot10^{-10}$。随后真实公共 run 46308272599、job 141488544462 已调用该 Python 模块和完整 g07 供体。180 个实际配置中 8 个独立全角检查，选中 $(p,q)=(-.14,.02)$。两缝六项最大错差 $4.45\cdot10^{-16}$，两真实形状列的三点差分误差分别 $1.360\cdot10^{-10}$、$2.524\cdot10^{-10}$。上桥细网 Gram 峰 $.07514155$，曲率峰 $9.66491$，还未过 $1/.115$；旧圆口同摆放的两数是 $.07542315,9.67784$。这组初始筛按各场角均值观察，并非同一冻结目标的细化下降。完整回执 SHA256 为 `7a179835ec0f57a17b52176a3ed1ce796a0f494660739841ca7465ab288a4106`。
 
 Astra-visible-flex-3f95e8cefdcd；2026-11-29。
