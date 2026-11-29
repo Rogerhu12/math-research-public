@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原三挠交叉的相邻偶输入及完整倍二范数分歧（已证明）**：[R1380](results/R1380-original-three-torsion-cross-products-and-doubling-norm.md)：原互补Eβ上的同一N给κN(q)=−9e、κ²N(F)=72(4ve+δ²K₄)。q=(H²−4)C³−γH^p奇、degL=4k−1，三真三挠平移q_i的L+1接触严格消两有限极，得到相邻偶F、degL−1；所有β2/3/4/6跨项及v/v^p相位保留。F′=(8δv²/κ²)C·Norm_[2](Ψ)/U，四实际半点的切线四次式给真范数。Norm/U在±Q单位、O极阶p−5，故F′/C次数M−1、根全单且与C互素；q在C根仅三重分歧，F两组仅二重分歧。F+16γ²≡γ²H^(2p) modC²。实际两读数同时非零的排除仍未付，不把临界轨互斥当K₄非零。
+
 - **变化素指标原c0的切线非单位、指标下界及两个真分母（已证明）**：[R1379](results/R1379-original-variable-index-Fermat-tangent-unit-exclusion.md)：四固定M_d的变化大素指标r及大素指数p，B_r=Z^p>1且同一λ([r]Q)、1−λ为H中p次幂时，原三个cusp切线比不可能全为全局单位。若全单位，David先迫r≤p²，再由原S3下降至签名(1,1)三次域的W_i=γ_iε_i^n、|n|≤polylog p；实指数两方向分别被p|TrW和固定复对数下界排除，有界指数由真闭ℓ进盘排除。因此有原主相位ℓ|B_r，ℓ>r、ℓ≥2p−1，且r²≫p²log max(p,r)。主相位权重又≤(1+o)log B_r/p+log2，故原B_r必有至少两个不同素因子，含r2mod3。排r=o(p√logp)的原c0；更大r、c≠0及一般五域仍开。
 
 - **四固定同指标Mordell完幂序列的整个原c0子支排除（已证明）**：[R1378](results/R1378-original-equal-index-Fermat-zero-scalar-exclusion.md)：d19/43/67/163四固定M_d，p5mod6、在−d惰、B_p=Z^p>1的同指标支，充分大p必c=−9b≠0。若c0，TU.5给真U^p=λ([p]Q)、V^p=1−λ，h(U)=3pĥ(Q)+O(1/p)。两原切线比X′=(1−V)/(U+V)、Y′=(1−U)/(U+V)有heightO(p)，非p位有号赋值全为p倍，故其非单位支持固定；逐原像δ_i在p/坏位及每个固定好位最终均单位，遂X′/Y′全局单位。David对固定O,±T及全部复嵌入给polylog模界，三Fermat因式排小分母，逆线性变换迫h(U)=polylog p=o(p)，矛盾。无需第二切线标量；未排c≠0、变化指标或一般五域c0。

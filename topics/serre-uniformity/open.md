@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-variable-index-tangent-units.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-three-torsion-doubling-norm.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -14,25 +14,25 @@ R1003保full N_ns；R317整j/固定K/σ1/二三小域及小惯性C³仍开。R11
 
 R1131–81全部原规范、中央mixed/carry、共同纤维及source/run/hash沿本次前态与索引；compatible塔、global H¹、cusp密度不补小aux，full47及4513盘已成、不重跑。
 
-R1292与R1312–43原一般域、固定exp类群支、原模3/二进/小域及全部门沿[本次前态](open-archive-2026-11-29-before-variable-index-tangent-units.md)和原文。四固定M_d真模6p/EDS双向已付，G=±P₀、B_m1 iff m1，每个指标素因子≫p^.1738−ε；split r≫p logp、同列差/孪生τ及密度0均不付上界。d163仍r≡±1mod9；一般D/U、指标n、分母B均无上界，不重做已登记窗口。
+R1292与R1312–43原一般域、固定exp类群支、原模3/二进/小域及全部门沿[本次前态](open-archive-2026-11-29-before-three-torsion-doubling-norm.md)和原文。四固定M_d真模6p/EDS双向已付，G=±P₀、B_m1 iff m1，每个指标素因子≫p^.1738−ε；split r≫p logp、同列差/孪生τ及密度0均不付上界。d163仍r≡±1mod9；一般D/U、指标n、分母B均无上界，不重做已登记窗口。
 
 R1346各q|B_r及1≤k≤v_qB_r−1给Cl_(q)(Q(M[qᵏ]))满射自然M[qᵏ]；split单侧度φ(qᵏ)域给循环qᵏ商。第一层所有Rubin导子范数单位的自然χ幂类零；inert保整两角色，首导数自动零，高阶非消失待。
 
-R1349/51/53完整原源沿[逐字前态](open-archive-2026-11-29-before-variable-index-tangent-units.md)与各原文：原q惰分母真三临界值q b_(q²)≡σb_q+qσb_(q²+q−1)modq²，三值非零而b₁0；原r=p的同A权2/4两AH整格给d_(p²−1+2h)=d_(2hp)modp，Lagrange消同Q_p(A)且横第二位唯一；全部奇μ₃平凡型f_B∧η0、原有理参考g*给O₃(b+pu)=O₃(b)+2u，横纵位在B²=S(A³+1)同点相连。全尺度/尾/类群界保留，实际四点非零与高阶必要行不容仍待。
+R1349/51/53完整原源沿[逐字前态](open-archive-2026-11-29-before-three-torsion-doubling-norm.md)与各原文：原q惰分母真三临界值q b_(q²)≡σb_q+qσb_(q²+q−1)modq²，三值非零而b₁0；原r=p的同A权2/4两AH整格给d_(p²−1+2h)=d_(2hp)modp，Lagrange消同Q_p(A)且横第二位唯一；全部奇μ₃平凡型f_B∧η0、原有理参考g*给O₃(b+pu)=O₃(b)+2u，横纵位在B²=S(A³+1)同点相连。全尺度/尾/类群界保留，实际四点非零与高阶必要行不容仍待。
 
-R1355/57原全部自Hilbert互补奇权、AH整格/尾/尺度及同点第二位沿[逐字前态](open-archive-2026-11-29-before-variable-index-tangent-units.md)与原文：权3斜率多项式首项−8/7、真实C/W三次检验均已付；四点各有不依p的有限奇权组且可取任意多个不交组，使充分大p上至少一条斜率单位。FW.5真实常数为i d_i I_k−k I_i d_k，全部高项和标记消去保留；实际原常数及四点排除仍待，不能用斜率替代。
+R1355/57原全部自Hilbert互补奇权、AH整格/尾/尺度及同点第二位沿[逐字前态](open-archive-2026-11-29-before-three-torsion-doubling-norm.md)与原文：权3斜率多项式首项−8/7、真实C/W三次检验均已付；四点各有不依p的有限奇权组且可取任意多个不交组，使充分大p上至少一条斜率单位。FW.5真实常数为i d_i I_k−k I_i d_k，全部高项和标记消去保留；实际原常数及四点排除仍待，不能用斜率替代。
 
 [R1360](results/R1360-original-equal-index-three-fixed-Wieferich-alternatives.md)：原r=p完幂的真U_A/U_−1/U₂及μ₃交叉Hilbert，Steinberg准确给(D_A−D_c)Q_p⁻(θ_c)=0，c−1/2，θ_c=(A−ζc)/(A−ζ²c)。实际2/3/6扭分布锁D₂−D_−1=(3C/2)q_p(3)，消未知D_A得q_p(3)Q_p⁻(θ_−1)Q_p⁻(θ₂)=0。两固定范数一数乘法独立；保全部Wieferich支，未假其有限。
 
-R1361/63原同指标整K_p和完整p²截断沿[本次前态](open-archive-2026-11-29-before-variable-index-tangent-units.md)及两原文。ψ_p(A)/c_p=带号B_p，CK_p=T_h(X³)^p−W^(p+1)−Cq₃/4，W=−XYB_n、6T_h′=B_n；真六挠消q₃后有T_h(A³)−T_h(8)=36A²(A³+1)T_h′²−1。实际CM Hasse给同一t²=1+A⁻³上的P_n(t)=0；保完整p次项/全部高导数，四点不容仍待。
+R1361/63原同指标整K_p和完整p²截断沿[本次前态](open-archive-2026-11-29-before-three-torsion-doubling-norm.md)及两原文。ψ_p(A)/c_p=带号B_p，CK_p=T_h(X³)^p−W^(p+1)−Cq₃/4，W=−XYB_n、6T_h′=B_n；真六挠消q₃后有T_h(A³)−T_h(8)=36A²(A³+1)T_h′²−1。实际CM Hasse给同一t²=1+A⁻³上的P_n(t)=0；保完整p次项/全部高导数，四点不容仍待。
 
-R1366/68原[√−3]三原像与四半点全局单位、逐坏位p虚单位及c=−9b/两个半点标量沿[本次前态](open-archive-2026-11-29-before-variable-index-tangent-units.md)和两原文。非椭圆Wieferich时，同一p须同时满足原有限log h(z)=0与半截log两值相等；四实际A共同零及除R1378同指标c0外的普通/椭圆Wieferich支保留；导数unit不代固定值非零。
+R1366/68原[√−3]三原像与四半点全局单位、逐坏位p虚单位及c=−9b/两个半点标量沿[本次前态](open-archive-2026-11-29-before-three-torsion-doubling-norm.md)和两原文。非椭圆Wieferich时，同一p须同时满足原有限log h(z)=0与半截log两值相等；四实际A共同零及除R1378同指标c0外的普通/椭圆Wieferich支保留；导数unit不代固定值非零。
 
-R1369四固定M_d解析秩1、Sha(Q/L)有限及全层自然类群商沿原文/[本次前态](open-archive-2026-11-29-before-variable-index-tangent-units.md)。h_q=v_q(logG)−1，Hom_Δk(Cl(L(M[𝔮^k])),M[𝔮^k])≅O_𝔮/𝔮^min(k,h_q)，最大自然商来自G除点；惰q的v_qℒ(1)=2h_q，q=p首层仍恰椭圆Wieferich。Sah/坏位/整格全保，未得变化q的共同h_q上界。
+R1369四固定M_d解析秩1、Sha(Q/L)有限及全层自然类群商沿原文/[本次前态](open-archive-2026-11-29-before-three-torsion-doubling-norm.md)。h_q=v_q(logG)−1，Hom_Δk(Cl(L(M[𝔮^k])),M[𝔮^k])≅O_𝔮/𝔮^min(k,h_q)，最大自然商来自G除点；惰q的v_qℒ(1)=2h_q，q=p首层仍恰椭圆Wieferich。Sah/坏位/整格全保，未得变化q的共同h_q上界。
 
 R1378四固定M_d、p5mod6且在−d惰的B_p=Z^p>1同指标支，充分大p已排整个c=−9b=0。原两切线heightO(p)、非p赋值p倍使支持固定；逐原像在坏位/p及固定好位最终单位，David和三Fermat因式使全单位切线height polylog，与h(U)=3pĥ(Q)+O(1/p)矛盾。无需第二标量；完整证明见[R1378](results/R1378-original-equal-index-Fermat-zero-scalar-exclusion.md)及本次逐字前态，c≠0仍开。
 
-[R1379](results/R1379-original-variable-index-Fermat-tangent-unit-exclusion.md)：四固定M_d的变化大素指标r及大素指数p，B_r=Z^p>1且同一λ([r]Q)、1−λ为H中p次幂时，原三个cusp切线比不可能全为全局单位。若全单位，David先迫r≤p²，再由原S3下降至签名(1,1)三次域的W_i=γ_iε_i^n、|n|≤polylog p；实指数两方向分别被p|TrW和固定复对数下界排除，有界指数由真闭ℓ进盘排除。因此有原主相位ℓ|B_r，ℓ>r、ℓ≥2p−1，且r²≫p²log max(p,r)。主相位权重又≤(1+o)log B_r/p+log2，故原B_r必有至少两个不同素因子，含r2mod3。排r=o(p√logp)的原c0；更大r、c≠0及一般五域仍开。
+R1379四固定M_d的原c0及变化大素指标r，B_r=Z^p>1迫真cusp切线非单位，r²≫p²log max(p,r)，原主相位ℓ>r且ℓ≥2p−1。主相位质量≤(1+o)log B_r/p+log2，故含r2mod3在内均须两个不同分母。真S3/Hilbert90三次域单位两方向、固定复对数及闭ℓ进盘的完整排除沿[原文](results/R1379-original-variable-index-Fermat-tangent-unit-exclusion.md)/本次前态；更大r、c≠0及一般五域仍开。
 
 [半对数/PF方法范围札记](notes/2026-11-29-original-half-log-Picard-Fuchs-scope.md)：同一t²=1+A⁻³的t0真实支给tᵖΦ的三次/一次比68/216或60/216，原Legendre齐次式须77/216；原Φ不是其解。更一般，在t1至少一上点的e素于p的有限可分域中，任何齐次解均为P_n乘Lᵖ，因为独立解会使dt/((1−t²)P_n²)精确而留数−e/2非零。原二/三次标记塔满足该假设。只排独立二解法；两个实际必要约束的共同零仍待。
 
@@ -52,28 +52,30 @@ R1315/19/22/23/26：真三同源保Ψ的p次差，原相对Picard第四行完整
 
 R1330/33/34：原临界理想(G,G_μ)=(μ−wᵖ,B)、discG=cB、gcd(P,Q)=xᵈ，原二阶Sturm/反向Cartier/三极log及全Cramer归一沿三原文。原点B阶1+3d≤4仍待；e0时kerB=k u且K₄为明确单位倍uᵀAu，指定配对非零未付，全Cauchy残数与常数沿前态。
 
-R1339/41/44/45的原三挠W±与顶像、完整Gauss逆末两槽、固定四椭圆盖的相对半线性、真有限log三挠简单极沿[逐字前态](open-archive-2026-11-29-before-variable-index-tangent-units.md)及各原文。全部ψ/pth/λ尺度保留；全谱及相邻端单位不代原e/K₄，最高两槽和指定CM Picard twist仍待。
+R1339/41/44/45的原三挠W±与顶像、完整Gauss逆末两槽、固定四椭圆盖的相对半线性、真有限log三挠简单极沿[逐字前态](open-archive-2026-11-29-before-three-torsion-doubling-norm.md)及各原文。全部ψ/pth/λ尺度保留；全谱及相邻端单位不代原e/K₄，最高两槽和指定CM Picard twist仍待。
 
-R1347/48/50/52/54/56/58/59的完整原读数、pth补及两端尺度沿[逐字前态](open-archive-2026-11-29-before-variable-index-tangent-units.md)和各原文：同Y=F₀²两卷积、原第二primitive含κ₁Xᵖ、半格Cauchy/Sears与H_j、e0的gap0及a单位、Hermite全求积和真伴随、Darboux两因子/整数臂、I_N互补及三挠加法均已付。e0的ℒ(xG)与ℒ(JF)单位、真端被积值a⁴/9单位只属相邻读数；原ℒ(H)/第四指定系数仍待，不删任何原高项或用端点替代。
+R1347/48/50/52/54/56/58/59的完整原读数、pth补及两端尺度沿[逐字前态](open-archive-2026-11-29-before-three-torsion-doubling-norm.md)和各原文：同Y=F₀²两卷积、原第二primitive含κ₁Xᵖ、半格Cauchy/Sears与H_j、e0的gap0及a单位、Hermite全求积和真伴随、Darboux两因子/整数臂、I_N互补及三挠加法均已付。e0的ℒ(xG)与ℒ(JF)单位、真端被积值a⁴/9单位只属相邻读数；原ℒ(H)/第四指定系数仍待，不删任何原高项或用端点替代。
 
 [R1362](results/R1362-original-two-critical-values-and-complete-Cartier-rows.md)：原F₁=Gᵖ(𝓑−b₄)，𝓑′=(1−z)^N(1−z/4)^M，b₁=−b₄/2、b₄=−4υ(a−7b)单位。d≥2恰两角色ℒ(𝓑ʳ)=ℒ((1−z)^m𝓑ʳ)=0，1≤r≤7、全部槽；原e与e0时K₄的尺度为16κ_e/X*与23040κ₄(1−x/4)/X*。两临界整商U/V及导数单位已付，Joukowski身份锁同一R1313输入；第四指定系数非零仍待。
 
 [R1364](results/R1364-original-trace-zero-primitive-and-fourth-Cartier-row.md)：H_I=π*TrH_b/3使原第四行的整个aω₄贡献与迹部分恒等抵消，余C(F₁ⁿω₂)=n(n−1)C(F₁^(n−2)H⊥ω₁)。H⊥=X²YZ S有六个p−1极，S在[−2N−2,N−1]；S=(T+16)S°且S°(−16)=−1/20736。κ₁新T⁻¹槽逐K_j准确抵消，原K₄=(3δ²/16)[T²ᴺ](T+16)^(m+2)B S°。端导数单位仍不代指定系数非零。
 
-R1365/67完整原加权/倒数迹、Newton除p全高项及s108的m/m+1-jet沿[本次前态](open-archive-2026-11-29-before-variable-index-tangent-units.md)与两原文。原K₄=(3δ²/16)[s^(N−1)]B_E L；L₋全端unit、两个真实微分源互素、所有Cauchy插值系数显式，仍未付指定B_E配对非零。真第四权为36V_(j+1)，不得换成相邻ℒ(xG)的权。
+R1365/67完整原加权/倒数迹、Newton除p全高项及s108的m/m+1-jet沿[本次前态](open-archive-2026-11-29-before-three-torsion-doubling-norm.md)与两原文。原K₄=(3δ²/16)[s^(N−1)]B_E L；L₋全端unit、两个真实微分源互素、所有Cauchy插值系数显式，仍未付指定B_E配对非零。真第四权为36V_(j+1)，不得换成相邻ℒ(xG)的权。
 
-R1370/71原固定末规范、完整Newton商及同一Jacobi配对沿[本次前态](open-archive-2026-11-29-before-variable-index-tangent-units.md)与两原文：H_N=(−1)^(N+1)g_N²/2、h=−1/[2binom(m,N)]；e0给T=G/(s²−1/16)及K₄=−η⟨T,AT⟩_Λ/(12A_G²)。所有尾权/内部unit及顶项保留，K₄0恰AT∈imL_t；端值unit不代指定像排除。
+R1370/71原Newton末规范、同一Jacobi配对及完整尾见原文/本次前态。e0给T=G/(s²−1/16)、K₄=−η⟨T,AT⟩_Λ/(12A_G²)，K₄0恰AT∈imL_t；所有内部unit和顶项保留，端值unit不付指定像排除。
 
 
 R1372原Beta(2/3,2/3)完整第四伴随及所有有限Saalschütz权见[原文](results/R1372-original-Hermite-Beta-model-and-fourth-adjoint-pairing.md)/本次前态；必须保g的非齐次−2b_Nz^N/9、W的N+1末项和K₄指定整和，e0的原相邻矩unit不付整和非零。
 
 R1376原Beta共同四次盖与实际[2]的两−p−1槽、完整四面体末项2^(2k)x^(4k−1)、原Y4的v₀/2及v₀^p=−v₀相位见[原文](results/R1376-original-Beta-common-quartic-cover-and-elliptic-doubling.md)/本次前态。原低Gauss截断的反演全误差L_N及其两端unit不代实际AB第四留数非零。
 
+[R1380](results/R1380-original-three-torsion-cross-products-and-doubling-norm.md)：原互补Eβ上的同一N给κN(q)=−9e、κ²N(F)=72(4ve+δ²K₄)。q=(H²−4)C³−γH^p奇、degL=4k−1，三真三挠平移q_i的L+1接触严格消两有限极，得到相邻偶F、degL−1；所有β2/3/4/6跨项及v/v^p相位保留。F′=(8δv²/κ²)C·Norm_[2](Ψ)/U，四实际半点的切线四次式给真范数。Norm/U在±Q单位、O极阶p−5，故F′/C次数M−1、根全单且与C互素；q在C根仅三重分歧，F两组仅二重分歧。F+16γ²≡γ²H^(2p) modC²。实际两读数同时非零的排除仍未付，不把临界轨互斥当K₄非零。
+
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 
-R1179与R1154/61、R1135及R1127/29原全部good-mask、CM α/isogeny尺度、p进carry、两twist共同z及全Cartier/Bol/Fay沿[逐字前态](open-archive-2026-11-29-before-variable-index-tangent-units.md)和原文。保principal、全部低卷积、Euler/Bernoulli零因子、同h的其余SS/Y根trace与共同纤维；不反除零值，不由跨盘单位推盘内注入，真实向量场闭性/高度/像排除仍待。p1019及旧有限窗口永久不扩扫。
+R1179与R1154/61、R1135及R1127/29原全部good-mask、CM α/isogeny尺度、p进carry、两twist共同z及全Cartier/Bol/Fay沿[逐字前态](open-archive-2026-11-29-before-three-torsion-doubling-norm.md)和原文。保principal、全部低卷积、Euler/Bernoulli零因子、同h的其余SS/Y根trace与共同纤维；不反除零值，不由跨盘单位推盘内注入，真实向量场闭性/高度/像排除仍待。p1019及旧有限窗口永久不扩扫。
 
-R1228/31/35的完整Fay高边界、实际gauge整化与carry沿[逐字前态](open-archive-2026-11-29-before-variable-index-tangent-units.md)。先减ℓ=Δη^(p+1)/(p+1)!才整，Bhat保principal、全部低卷积及高极mixed binom(2p+1,p)；G_(2p−2)=−a/(3β²)。S_reg=I−4Bhat+4(η^(p+1)−η′^(p+1))的末项为p乘真极，不赋I/S_reg/Blo/Bhat为零。实际Bhat=b(Z)−b(Z′)，b′=Z^mL(1/Z)/24、b₀0、deg m及S_reg−I=4Δ(Z^(m+1)−b(Z))已付；Z,Z′∈Fp不预设互负，范数非零不代整个表达式。
+R1228/31/35的完整Fay高边界、实际gauge整化与carry沿[逐字前态](open-archive-2026-11-29-before-three-torsion-doubling-norm.md)。先减ℓ=Δη^(p+1)/(p+1)!才整，Bhat保principal、全部低卷积及高极mixed binom(2p+1,p)；G_(2p−2)=−a/(3β²)。S_reg=I−4Bhat+4(η^(p+1)−η′^(p+1))的末项为p乘真极，不赋I/S_reg/Blo/Bhat为零。实际Bhat=b(Z)−b(Z′)，b′=Z^mL(1/Z)/24、b₀0、deg m及S_reg−I=4Δ(Z^(m+1)−b(Z))已付；Z,Z′∈Fp不预设互负，范数非零不代整个表达式。
 
 R1237/39原Teich径向平均隔离I、r±1保平方；gauge保权二w(T+U)。四axis全核κ_p=(37−28(2/p))/4单位，d_m=Δ(L_m−2wF_(m−1))/κ_p是原principal差的严格低层二次读取。双向Lamé相邻矩阵det=(s(s−1))²+4在p3mod4单位，中央d_m=−4λ_(m+1)/5与完整t_s递推保所有低forcing；4t_mλ_(m+1)/5+Σ_3^m v_jλ_j=G_(p−3)(Z−Z′)/2非对角unit。全mask仍为同一Bernoulli-prefix加principal末项的低半和条件；真实端非零尚未同全部观测矛盾，恢复不代排除，低偶例外不删。
 
@@ -87,9 +89,9 @@ R1237/39原Teich径向平均隔离I、r±1保平方；gauge保权二w(T+U)。四
 
 [R1311](results/R1311-original-Gaussian-divided-point-two-tangent-rows-and-alternating-sum.md)：原W=Z/p^m自动在末次当地像，属末两箭头像 iff H(−1,1,1,1)=H(1,−3)。真整格/三角矩给两切向；两个k同一四重和。单进程r_s全零迫该等式，否则原点迫真实广义不规则分量。既印3511差−1620只证条件非自动，不宣全p非零或无条件排点。
 
-R1375的[全部非双曲六点迹](results/R1375-original-nonhyperelliptic-Fermat-six-point-traces.md)已非挠；三尖det≤36及A₂评价单射全证明沿[本次前态](open-archive-2026-11-29-before-variable-index-tangent-units.md)。完整正则表示仍仅在R1302全部原假设下，R1366 TU.5只用几何迹。
+R1375的[全部非双曲六点迹](results/R1375-original-nonhyperelliptic-Fermat-six-point-traces.md)已非挠；三尖det≤36及A₂评价单射全证明沿[本次前态](open-archive-2026-11-29-before-three-torsion-doubling-norm.md)。完整正则表示仍仅在R1302全部原假设下，R1366 TU.5只用几何迹。
 
-[R1377](results/R1377-original-bounded-relations-between-six-point-and-Gross-Rohrlich-traces.md)：原非双曲商上Z=[D₆−6O]及固定GR二次迹B若aZ+bB为挠、a≠0，则6|a|+2|b|≥1+√((p−1)/2)。真主函数的所有δ平移生成稳定子域；正属时循环RH迫原C，最短生成子列的CS归纳给g≤(degf−1)²；属零时三尖单项式及根格评价锁原点唯一纤维，dt/t的唯一可能临界值有理而原x度6，迫deg1矛盾。只排有界系数关系，未证Z/B无条件独立。
+R1377原六点迹Z与固定GR二次迹B的任一aZ+bB挠关系（a≠0），必6|a|+2|b|≥1+√((p−1)/2)。原δ稳定子域、CS最短生成子列和三尖根格纤维排除全见[原文](results/R1377-original-bounded-relations-between-six-point-and-Gross-Rohrlich-traces.md)/本次逐字前态。只排有界系数关系，Z/B无条件独立仍待。
 
 [立方Jacobi实处方法范围](notes/2026-11-29-original-cubic-Jacobi-reflex-type-and-fixed-archimedean-sign.md)：实际CM反射型Φ⁻¹及全部共轭保持三阶k稳定；JKP固定δ的全正号要求全奇嵌入集，其模p和1/4迫乘法稳定子平凡，故原立方型无法满足。Norm实处全正不改此障碍，换δ须重付有限Weil数据。Yang原酉化中心为1/2，Zhang2001 ThA只在实际所有中心非零已付后可用；拟议d_twist=1排支已撤，c0仍开。
 
@@ -145,9 +147,9 @@ R1375的[全部非双曲六点迹](results/R1375-original-nonhyperelliptic-Ferma
 
 ## O4：同一actual格、完整MW与指定CM盘
 
-R1218–66实际晶体、双deck、Hecke/MW整格、SS/KS及全Cartier/原π₀尺度沿[本次前态](open-archive-2026-11-29-before-variable-index-tangent-units.md)与原文。原whole MW及整饱和不容任选方向；R1233的59/71/83秩与末列入像、run/job/source/hash及旧cross逐字在前态，不重跑。−6m²与L(r^N)=17/(96A₁)单位不代原指定末CM像。
+R1218–66实际晶体、双deck、Hecke/MW整格、SS/KS及全Cartier/原π₀尺度沿[本次前态](open-archive-2026-11-29-before-three-torsion-doubling-norm.md)与原文。原whole MW及整饱和不容任选方向；R1233的59/71/83秩与末列入像、run/job/source/hash及旧cross逐字在前态，不重跑。−6m²与L(r^N)=17/(96A₁)单位不代原指定末CM像。
 
-R1268–74原整格、CM商、socle、Abel行及全部原常数沿[本次前态](open-archive-2026-11-29-before-variable-index-tangent-units.md)。A≅Λ*、v=xe+qye、R=Aeven/Annq、I=(x₀,y)，R/(I,q²)=W/(η,b₀,b₁)；保inactive、κ-socle及所有未付精度，真正末门仍z₁∉Σ_(j≥2)Wz_j+pI。泛型非零及Γ/P°单位不能代此模p像。
+R1268–74原整格、CM商、socle、Abel行及全部原常数沿[本次前态](open-archive-2026-11-29-before-three-torsion-doubling-norm.md)。A≅Λ*、v=xe+qye、R=Aeven/Annq、I=(x₀,y)，R/(I,q²)=W/(η,b₀,b₁)；保inactive、κ-socle及所有未付精度，真正末门仍z₁∉Σ_(j≥2)Wz_j+pI。泛型非零及Γ/P°单位不能代此模p像。
 
 [R1374](results/R1374-original-source-CM-phase-and-complete-disc-profile.md)：原j0 CM形式群的O_(p²)作用锁fine参数同一整零截面；源Dickson式模π₀^(m²+1)成立，原z_CM=λ₀t_D+O(t_D^(2n+3))。同一good相位给c₁^(p+1)=A₁⁻²、θ=(β₀³λ₀)⁻¹=3A₁⁶∈Fp×。全部mixed normal与真实A方向归一一起给H̄_ΩT=C_CM(Lλ(T)−L₀(T))，λ³=θw。原整ambient两行在I/pI准确成为ε_pol ε∞⁻¹ C_CM Lλ(η𝕍−ξ𝕌)；L₀由整yx₀−x₀y严格为零，未假I/pI→R/pR单射。对每个非零λ指定值非零及[z₁]非零即可排整个原p³盘，允许各剩余盘选不同原饱和行；这些共同根与更强末列条件仍未排。
 
