@@ -385,3 +385,5 @@
 - [R951](results/R951-a-closed-torus-with-an-enlarged-return-opposite-arm-bends-and-an-incompatible-cap-continuation.md)：同一新闭torus以扩大返回与反向长臂达all-t reach>1.057、D0<35.2、whole held>7.22、开握>13.59及δE>.70；完整帽与上侧g精确，余下侧gss>.12。真实正K五阶口的指定下帽分支不连续相容，仅排这组精确边界。
 
 - [R952](results/R952-two-compatible-cap-ports-and-a-thick-closed-torus-with-alternating-signed-arm-curvature.md)：在R951式同一闭实体付相容双帽端口与真实gsu=a′；固定N=2^20交替曲率词的全周期、whole法管与宏观比实际核，帽之外gss仍>.10。旧单元光学楔失败不推出其他输入不存在。
+
+- [R953](results/R953-two-floating-disks-and-a-middle-annulus-with-macroscopic-closure-and-every-three-level-material-chord.md)：双浮动盘和中环在真同一材料三层弦上完全相容；两5.3脉冲闭球比较reach>1.16、D0<31.7，真标量弧长射击付guu，足够小ε全闭几何reach>1.07、held>8.9、握>12；完整两肩gsu/gss仍欠。
