@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-sharp-quadratic-3137-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-CNP-C7-actual-3140-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/≤616824、b0≤23088、两NV头/µ0/hatBN真单位保；e207撤；JN C29/≤174和edaf尾冻。自由ξ20列/六头桥/NP双头覆盖保。新[HN0完整原模型](notes/R150-appendix-unit211-W-b0-f-zero-entire-HN-zero-independent-monic-quadratics-and-complete-four-generator-original-model.md)：纯权独立首一qλ/qη的free4环境、11真余式全44列、13原普通图与双向同构保全重根/原unit像；E2/E3普通恢复σ使固定权规范核心≤2，全权局部化不冒称有限free。没有计算新HN列/子式/rank或判空。CNP/C7源fea786唯一Actions run46236065889已四标量十原全返；首norm单项monic k78后120.057s/−14，联合gcd/puree/全域全尾冻结；正式实录续。旧NS/Nlow/036/096/Gν不续，整f0/W/ISP开。
+W旧闭支/≤616824、b0≤23088与两NV头/µ0/hatBN真单位保；e207撤；JN C29/≤174及edaf尾冻。自由ξ20列/六头/NP双头保。[HN0完整44列原模型](results/R150-appendix-unit211-W-b0-f-zero-entire-HN-zero-independent-monic-quadratics-and-complete-four-generator-original-model.md)及13原返回/双向商保重根unit像，固定权核心≤2；没有新HN运算。[CNP/C7真实首执行](results/R150-appendix-unit211-W-b0-f-zero-CNP-C7-four-ten-original-weight-scalars-and-frozen-same-k-tail.md)：源fea786，run46236065889，四新纯权式总次111/134/145/146、k次78/92/99/102全十原普通返回，末40.990s仅首norm单项monic。120.057323563s/−14、RSS367832KiB、stdout8182B/d87b021a…；未返任何两输入gcd、primary、pure-e、因式或整域目标，整个尾冻结；不重排/另算三式/换算法续。新Ue原NP替代纯稿续。整f0/W/ISP开。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 

@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** de828b294c36cfdf454b9b3ecc4d95cf57428222（2026-11-29T07:16:51.693447+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** 754cceb5d211193edd98246eb9e3c976174523ad（2026-11-29T07:20:33.807984+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE本会话进行中已复核；2026-11-29 06:52:30 UTC真实pull，根规矩无变、状态相符；私有回执不公开。
 - **执行环境：** 07:08 native认证实际pull，两稀疏库正常；后续本地终端提交/push，逐pull比规矩。私库06:52实pull/状态符。07:14元数据151851894B无超限，[回执](notes/2026-11-29-topic-metadata-size-0714-8542.json)；08:14前再核，旧数学不重跑。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-sharp-quadratic-3137-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-CNP-C7-actual-3140-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -31,7 +31,7 @@
 - S0/Lt0全闭：615次QQ覆盖与全部退化面；9d0c真163.601秒/0，源/回执/旧失败保总定理与归档。
 - 一般LS保(Pf,Pt)非同时零、Δ0的Φ，四值二次/三一次、六投影/四Gram仅必要。自由f/t低NP/jet原身份已成、η余项全保；新9自由变量原N4三个ell缩放短式全返，6ms/359乘/9零差，无mean/W/Phi假设或逆。原失败保档。
 - Delta0/W对ell首项零整支(u=1/2,Q=2)已闭，W0可付u(Q+2)−2；W0整k=−1线已闭，末非约化域原D=0，可付k+1。原完整98/12次覆盖、整域返回及实测源3769e6d6/43393adf均在正文。
-- **W旧闭支/≤616824、b0≤23088保。** e207撤；两NV头/µ0/hatBN真单位、JN C29/≤174及edaf尾冻保。自由ξ/六头桥/NP双头保。新[HN0完整模型](notes/R150-appendix-unit211-W-b0-f-zero-entire-HN-zero-independent-monic-quadratics-and-complete-four-generator-original-model.md)：独立首一λ、η二次真free4，11原式×4全44列、13原普通返回/双向原商；二三矩恢复将固定权核心≤2。CNP/C7唯一run46236065889四标量十原全返，首norm单项monic后120.057s/−14全尾冻，无jointgcd/cover/域；正式实录续，整f0/W/ISP开。
+- **W旧闭支/≤616824、b0≤23088保。** e207撤；两NV头/µ0/hatBN真单位，JN C29/≤174、edaf尾冻保。自由ξ/六头/NP双头保；[HN0模型](results/R150-appendix-unit211-W-b0-f-zero-entire-HN-zero-independent-monic-quadratics-and-complete-four-generator-original-model.md)独立二次free4、全44列/13原返，固定权核心≤2。[CNP/C7实录](results/R150-appendix-unit211-W-b0-f-zero-CNP-C7-four-ten-original-weight-scalars-and-frozen-same-k-tail.md)唯一run46236065889：四标量总111/134/145/146普通十原全返；末首norm单项monic k78，120.057s/−14，全联合/cover/整域尾冻；无有限/空性。新Ue付完整NP替代纯稿续，整f0/W/ISP开。
 - **Q=1−u整个原图已闭，全局付u+Q−1。** 全QQ/模根/三整域返回、准确源和冻结失败保总证及归档。
 - **旧D≠0值图等权b=c全闭，仅该图付ell−u；W另付k+2/Q−2。** 824次覆盖及末m半QQ单位保总定理/归档，旧600秒门不重放。
 

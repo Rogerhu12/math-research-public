@@ -1,0 +1,238 @@
+{
+  "schema": "isp-small-actual-metadata-v1",
+  "scope": "Fp1009 current W/b0/f=0: four necessary ten-original pure-weight scalars; same-k tail frozen",
+  "source": {
+    "path": "notes/2026-11-29-unit211-W-b0-f-zero-full-CNP-C7-four-same-lambda-scalars-and-e-fields-8542.py",
+    "blob": "fea78684c789476b64258cdbe2dd69425d8d4ed4",
+    "bytes": 31507,
+    "sha256": "620b8d66d93682e8f14b9ed24f9401f2f13ec35d87b7d1ef54c5b6790a21a692",
+    "commit": "412189dbf10ea544792d5676c6fa4ebd54a81b27"
+  },
+  "input": {
+    "path": "notes/2026-11-29-unit211-W-b0-f-zero-full-CNP-C7-four-same-lambda-scalars-and-e-fields-8542-input.md",
+    "blob": "fc14c403bed64386138fe3cf8088dd097f3dd357",
+    "bytes": 13825,
+    "sha256": "68032cdeeea96d82549f7e76cb1048c08e792db25dc37a920b96787beec4799f"
+  },
+  "execution": {
+    "platform": "GitHub Actions",
+    "workflow": "invariant-subspace-8542-w-f0-cnp-c7-first-original.yml",
+    "run_id": 46236065889,
+    "attempt": 1,
+    "job_id": 141262253830,
+    "job_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46236065889/job/141262253830",
+    "conclusion": "failure",
+    "source_exit_code": -14,
+    "elapsed_seconds": 120.05732356300001,
+    "rss_kib": 367832,
+    "budget_seconds": 120,
+    "memory_bytes": 1073741824,
+    "outer_seconds": 135,
+    "stop_reason": null,
+    "outer_timeout_field_present": false,
+    "observed_stop": "inner SIGALRM; no Python exception traceback in source logs",
+    "python": "3.12.14",
+    "python_flint": "0.9.0",
+    "rules_read": {
+      "after": "d484b5b601dd9cb03afb2bf88908e934fe349ddf",
+      "before": "412189dbf10ea544792d5676c6fa4ebd54a81b27",
+      "rules_git_blobs": {
+        "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+        "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+      },
+      "rules_unchanged": true,
+      "utc": "2026-11-29T07:01:28.915194+00:00"
+    },
+    "stdout_bytes": 8182,
+    "stdout_sha256": "d87b021a128f2b98ed128d581ff05805c403dc571aecd4cf1491ee816333ccf3",
+    "math_records": 6,
+    "full_log_read_and_stdout_reassembly_hash_matched": true,
+    "source_start_end_utc_not_in_receipt": true,
+    "rerun": false
+  },
+  "true_original_order": [
+    "true_dual_E1",
+    "true_EB_even",
+    "true_EB_odd",
+    "raw_E2",
+    "raw_centered_E3",
+    "complete_Ne",
+    "complete_No",
+    "complete_Pe",
+    "complete_Po",
+    "raw_Pjet_error"
+  ],
+  "definitions": {
+    "seconds": 26.503380814000025,
+    "CNP_lambda_degree": 4,
+    "C7_lambda_degree": 7,
+    "true_dual_cross": true,
+    "free_sigma": true,
+    "Pjet_ordinary_differences": true,
+    "two_monic_divisions": true,
+    "four_columns_and_four_rational_ten_original_returns": true
+  },
+  "scalar_profiles": [
+    {
+      "index": 0,
+      "name": "new_norm_CNP",
+      "seconds": 27.38173111399999,
+      "degrees_e_k": [
+        67,
+        78
+      ],
+      "total_degree": 111,
+      "terms": 3858,
+      "bytes": 75678,
+      "sha256": "733fda5a5d977f9372922a127bee3ed58fd161d3c2465c25eee98405b571a461",
+      "primitive_total_degree": 146,
+      "common_total_degree": 5,
+      "paid_gcd_layers": {
+        "e": 2,
+        "u": 1,
+        "k": 1,
+        "Vbar": 1,
+        "delta": 3,
+        "ell": 2,
+        "M": 2,
+        "Phi": 3,
+        "Ast": 3
+      },
+      "ordinary_ten_original_and_all_sigma_t_coordinates_returned": true
+    },
+    {
+      "index": 1,
+      "name": "new_cross_CNP_C7",
+      "seconds": 30.653910664000023,
+      "degrees_e_k": [
+        82,
+        92
+      ],
+      "total_degree": 134,
+      "terms": 5631,
+      "bytes": 110777,
+      "sha256": "ddbef873561b3020ee872faaa9791fc8edeb7e233b7db58409e1741a47132944",
+      "primitive_total_degree": 174,
+      "common_total_degree": 2,
+      "paid_gcd_layers": {
+        "e": 2,
+        "u": 2,
+        "k": 1,
+        "Vbar": 2,
+        "delta": 3,
+        "ell": 3,
+        "M": 2,
+        "Phi": 3,
+        "Ast": 3
+      },
+      "ordinary_ten_original_and_all_sigma_t_coordinates_returned": true
+    },
+    {
+      "index": 2,
+      "name": "new_mixed_CNP_C7",
+      "seconds": 34.494647058,
+      "degrees_e_k": [
+        89,
+        99
+      ],
+      "total_degree": 145,
+      "terms": 6580,
+      "bytes": 129578,
+      "sha256": "ade26395dc9d9d93100316e32a0ca4258ae2129f6d689b0bc705a4c9954787fd",
+      "primitive_total_degree": 185,
+      "common_total_degree": 2,
+      "paid_gcd_layers": {
+        "e": 2,
+        "u": 2,
+        "k": 1,
+        "Vbar": 2,
+        "delta": 3,
+        "ell": 3,
+        "M": 2,
+        "Phi": 3,
+        "Ast": 3
+      },
+      "ordinary_ten_original_and_all_sigma_t_coordinates_returned": true
+    },
+    {
+      "index": 3,
+      "name": "new_norm_C7",
+      "seconds": 40.77237530100001,
+      "degrees_e_k": [
+        90,
+        102
+      ],
+      "total_degree": 146,
+      "terms": 6794,
+      "bytes": 133924,
+      "sha256": "d6c38b21740550aee2e7c22d4e2abd78f2a85fd23d664adf0c441b9e81f00036",
+      "primitive_total_degree": 201,
+      "common_total_degree": 2,
+      "paid_gcd_layers": {
+        "e": 2,
+        "u": 2,
+        "k": 1,
+        "Vbar": 2,
+        "delta": 6,
+        "ell": 3,
+        "M": 2,
+        "Phi": 6,
+        "Ast": 6
+      },
+      "ordinary_ten_original_and_all_sigma_t_coordinates_returned": true
+    }
+  ],
+  "last_complete_record": {
+    "seconds": 40.990059264000024,
+    "stage": "new_CNP_C7_same_k_step",
+    "scope": "generic_Fp1009(e)",
+    "index": 0,
+    "name": "new_norm_CNP",
+    "meaning": "first scalar alone made monic in k, not a two-input gcd",
+    "k_degree": 78,
+    "nonzero_k_coefficients": 79,
+    "bytes": 23590,
+    "sha256": "6ed36eb5f2e1f0d9127510e1614ed157abf5d67951d7897adbabda39111be5de",
+    "nonzero_multiplier_indices": [
+      0
+    ],
+    "first_multiplier_k_degree": 0,
+    "first_multiplier_sha256": "d8f499a6fbe8a8d38806f6fdd8b44e86a8be12fbf52bde56c55f698b6a5dbe8e",
+    "cumulative_stats_as_reported": {
+      "FpPolynomialDivisions": 1790,
+      "baseFractionInverses": 1,
+      "newCNP_C7MonicDivisions": 2,
+      "newFourColumnReturns": 4,
+      "newFourCompleteTenOriginalReturns": 4,
+      "newFourSameKBezoutReturns": 1,
+      "oldPaidDenominatorDivisions": 2492,
+      "ordinaryDifferenceQuotients": 5,
+      "ordinaryExactDivisions": 18122,
+      "ordinaryTenNumeratorReturns": 4,
+      "rationalIdentities": 34,
+      "rhoIdentities": 8
+    },
+    "counter_semantics": "FpPolynomialDivisions includes coefficient arithmetic, not completed joint-gcd steps. Missing counters do not certify internal progress."
+  },
+  "frozen_no_checkpoint": [
+    "two-input and later same-k gcd",
+    "joint old-weight primary and positive-target stage",
+    "terminal pure-e cover",
+    "cover factorization",
+    "all whole constant-field targets and ordinary ten-original plus phi returns"
+  ],
+  "conclusions": {
+    "four_nonzero_pure_weight_scalars_in_true_localized_ideal": true,
+    "new_joint_gcd": false,
+    "new_pure_e_cover": false,
+    "new_coprimality": false,
+    "new_finite_length": false,
+    "empty_graph": false,
+    "new_unit": false,
+    "characteristic_zero_lift": false,
+    "ordinary_ISP_claim": false
+  },
+  "freeze_policy": "No rerun, reordering, separate continuation using the remaining three scalars, budget increase, algorithm replacement or whole-field continuation.",
+  "data_policy": "Metadata and small profiles only; no coefficients, raw stdout or full execution receipt."
+}
+
