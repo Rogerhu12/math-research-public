@@ -312,7 +312,14 @@ def refine(proj,stage,x,steps,top):
     if frame_steps:
         frame=proj.module('3f95_short_arc_frame_projection')
         proj.emit('fixed_frame_fixture',**frame.self_test())
-        return frame.refine(proj,stage,x,frame_steps,top)
+        x,row=frame.refine(proj,stage,x,frame_steps,top)
+    hotspot_n=int(os.environ.get('ASTRA_FIXED_HOTSPOT_SPECTRUM','0'))
+    if hotspot_n:
+        hot=proj.module('3f95_short_arc_hotspot_spectrum')
+        proj.emit('fixed_hotspot_angular_fixture',**hot.self_test())
+        actual=hot.diagnose(proj,stage,x,hotspot_n)
+        proj.emit('fixed_hotspot_angular_spectrum',target=row['target_sha'],
+                  common_target=row['common_target_sha'],field_sha=row['field_sha'],**actual)
     return x,row
 
 
