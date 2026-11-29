@@ -554,3 +554,7 @@
 ## R862：真负K端口与全部刚性凸分量
 
 [完整证明](R862-two-concave-port-cap-bends-and-both-entire-rigid-elliptic-components.md)：原R846初g上两侧大帽弯完整返回支撑限于真负K口，整个正K分量及开collar真实共同刚体，全上.025<x≤.10两非平台卷和中带精确；已造并集正常球.1821/握>1.30/全像support增量>1.235。所有原长径向桥/真二jet/g_uu=1/κ<1/.1821成立，剩二维两Gram及全面reach。真实4套SE3 ODE/六控制源同刊，数值b=2^-16不可借小量存在界。
+
+## R863：四个完整反馈袖的真实度量容差
+
+[完整证明](R863-true-feedback-sleeves-pay-the-initial-metric-tolerance-over-four-complete-annuli.md)：每个lip两端全宽.0095真实袖、完整ψ和相，横/混合Gram精确、真初g算子<6.4e−7；中央.881/全.17预约和三端矩保。整D<4.74/held>.9585/握≥1；真实高阶停钟及四rim非C4网络在实际嵌入条件下恢复全E3不等形。固定非零袖误差不冒精确同g或最终精化；中央两Gram、全II/连续法向符号/全reach仍欠。
