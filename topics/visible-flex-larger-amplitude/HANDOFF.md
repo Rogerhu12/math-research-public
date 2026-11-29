@@ -41,9 +41,9 @@ root于2026-11-29 00:35:49 UTC启动本次终端同步；最后真实pull/rebase
 <!--run65-balanced-crowns-negative-waist-->65 [实测](notes/run65-balanced-crowns-negative-waist-46201968538-1.json) 双README真pull 49a44793b8fcac7d4786550c09019356307673ef
 <!--run68-joint-periodic-quarters-->68 [实测](notes/run68-joint-periodic-quarters-46203673392-1.json) 双README真pull 687acb621df7f70467c91f6923e1d012bdaa5041
 <!--run71-darboux-finite-shell-->71 [实测](notes/run71-darboux-finite-shell-46207270813-1.json) 双README真pull caf17df95ae6050a074116e8d77de5e208be8c92
-<!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull d31f2db88b2c3848070f28feedcc71c7a8b9d383
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 9ab4b930ac4f4f10417d4cb95fffab60e5f53425
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull f5c32402a2dfc9d4f01e9d19b5594e4a34adf620
 <!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull 8b67a226a74fe1bf430e0f225b9546e28856a922
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 22b130caf71f36dff0da5fce294dcb58f9fe8ff6
 <!--run67-longitude-transport-->67 [实测](notes/run67-longitude-transport-46202078993-1.json) 双README真pull b556ab8a60b914c23fd982006885fb1eaf2296b6
+<!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 2e9cad6f6e57b908c61a34945113d220ac190572
