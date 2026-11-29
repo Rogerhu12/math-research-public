@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [整个奇均值 t 头曲线的原排除与二次头单位](results/R150-appendix-unit211-Phi-zero-beta-zero-entire-odd-mean-t-head-curve-original-exclusion-and-quadratic-head-unit.md)：a418 唯一实际35.670秒；109次支持31²·47的两个整QQ域均E2/E3原回1，完整厚度排除，支付Q+2s²及真t²头。
+
 - [固定五阶交叉/范数目标的普遍平方因式](results/R150-appendix-unit211-Phi-zero-beta-zero-cross-norm-fixed-five-determinant-universal-square-factor.md)：104f62b；D5=RG²S6，精确列次序与正号、RG 的十项普通系数式及全部零头上的恒等式。
 
 - [低头奇零点的定量阻碍与极小常数下的实际根列](results/R267-appendix-quantitative-odd-head-obstruction-and-ultrasmall-constant-root-column-divergence.md)：34e13c7；统一任意复低根的有限真 Taylor 下界、完整原列截断费用及移动充分区间 t/(e·A)→∞。

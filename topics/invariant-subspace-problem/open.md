@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-beta-five-square-2760-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-beta-odd-curve-actual-2765-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -200,7 +200,7 @@ W旧闭支/≤616824、b0≤23088/旧unit保；µ/G36/f/A1全W未付，旧f0/A1�
 
 旧firsthead e6d789直接使用错误Rbar。由此而来的H1关闭/首头单位/三生成/旧P6、C6、H42、C5与完整583等原题推论均撤回；旧矩阵本身的精确运算和失败仍保留，不改执行历史，不向新模型转移单位。等单值compact三列也是直接消费者，其后继原结论同样按来源暂挂。旧独立raw Gram链继续逐项分类，不能按日期一并判定。
 
-正确Phi旧闭支/C37/H48/W71/λ³保、ab032d同Q尾冻；整PΔ/u0原1付Δt、u，全β七原长≤7821，非全β空。真EBo首一λ²/精确12列、完整NV无t已证；整Q+2s²的a418固定首次已返回，实际整域结论另登记。新[固定五阶普遍因式](results/R150-appendix-unit211-Phi-zero-beta-zero-cross-norm-fixed-five-determinant-universal-square-factor.md)：列[C,tC,t²C,N,tN]行升次的D5=RG²S6，S6列[F,λF,λ²F,G,λG,λ²G]，RG明列10项普通系数；全部g3/ell_i费用与正号已付，任意降头/重根/非约化系数环均成立。纯源接口，不执行六阶、不反RG、不删任一零面，不续旧投影/失败尾。
+正确Phi旧闭支/C37/H48/W71/λ³保、ab032d同Q尾冻；整PΔ/u0原1付Δt、u，全β七原长≤7821，非全β空。新[整Q+2s²曲线关闭/二次头单位](results/R150-appendix-unit211-Phi-zero-beta-zero-entire-odd-mean-t-head-curve-original-exclusion-and-quadratic-head-unit.md)：a418唯一35.670s/33244KiB/0，固定5阶普通7原必要C109完整QQ为31²/47；两个完整Kφ仅原E2/E3同λgcd回1，普通QQ原分子+φ全返，φ在原商成单位后保31²乘积排整厚曲线。没有进入E1有限列或D正目标、无D逆；(I7,Q+2s²)=1，EBo t²头与b2同原商已付。真λ²精确12列及普遍D5=RG²S6保；下一用新双向头原结构，不宣自由4，不续旧投影/失败尾。
 
 ### R271：更多有限联合源已成，同W实际费用未成
 

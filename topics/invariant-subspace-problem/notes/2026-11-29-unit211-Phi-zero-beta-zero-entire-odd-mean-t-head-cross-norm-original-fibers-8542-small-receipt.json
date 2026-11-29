@@ -1,0 +1,603 @@
+{
+  "schema": "isp-8542-local-unique-original-curve-result-small-v1",
+  "session": "Astra-ISP-8542378f-20261127",
+  "createdFromActualReceiptOnly": true,
+  "source": {
+    "basename": "2026-11-29-unit211-Phi-zero-beta-zero-entire-odd-mean-t-head-cross-norm-original-fibers-8542.py",
+    "gitBlob": "a41813af9703f3ac96b7719980e30be161d73cba",
+    "bytes": 27383,
+    "sha256": "fd76efd4fe8859eec7b94798a4d90c360d8d363fd176d835cd52e7d573027c21",
+    "sourceCommit": "10b250895f1d37cce599baec8448ed43222963b4",
+    "inputGitBlob": "1fcd4a533ed2345a192371905b1a0db5e4fc89e3",
+    "inputBytes": 12714,
+    "inputSHA256": "31f2ee7b95d0875cb776a12445812ebbda07e9133380312cb95bc338b7ae04ab"
+  },
+  "execution": {
+    "kind": "local Linux terminal Python",
+    "actionsRun": null,
+    "sourceInvocations": 1,
+    "startedUTC": "2026-11-29T02:27:01.783571+00:00",
+    "finishedUTC": "2026-11-29T02:27:37.453887+00:00",
+    "elapsedSeconds": 35.67029602400726,
+    "maxChildRSSKiB": 33244,
+    "sourceExitCode": 0,
+    "innerSeconds": 120,
+    "memoryBytes": 1073741824,
+    "outerSeconds": 135,
+    "outerTimeout": false,
+    "pythonVersion": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "pythonFlintVersion": "0.9.0",
+    "readCommit": "10b250895f1d37cce599baec8448ed43222963b4",
+    "thisDriverPerformsNoPull": true,
+    "rulesGitBlobsRead": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    }
+  },
+  "log": {
+    "mathematicalRecordCount": 12,
+    "stdoutBytes": 28339,
+    "stdoutSHA256": "c21b2c490baa98112ebf723d767da05e656469f03f42d8aa0bfbaf2e38cf8f22",
+    "stderrBytes": 0,
+    "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "unparsedStdout": [],
+    "recordsReserializedReadOnly": {
+      "bytes": 28339,
+      "sha256": "c21b2c490baa98112ebf723d767da05e656469f03f42d8aa0bfbaf2e38cf8f22",
+      "matchesOriginalStdout": true
+    },
+    "fullReceipt": {
+      "gitBlob": "1edc17ff7659c464e0f1363fd639d0e7c6900a7d",
+      "bytes": 47930,
+      "sha256": "480a3423ef674cc13305dfb9a42d3ce5587e104b0f33ff09f114271485fc1276",
+      "sourcePathAtExecution": "/workspace/scratch/8542378f2b73/staging/beta-odd-curve-first-2750-execution.json",
+      "fetchedByteForByte": true,
+      "allTwelveRecordsRead": true,
+      "fullReproducibleRecordsCommittedToMain": false,
+      "repositoryPolicy": "Root rule 15: only source, parameters, execution identity, hashes and compact profiles are committed; full reproducible mathematical records are not copied into main."
+    }
+  },
+  "newOriginalPair": {
+    "time": 0.7779806769976858,
+    "completeNVIdentityReturned": true,
+    "trueEBoLambdaHead": {
+      "denominator": {
+        "degrees": [
+          0,
+          0,
+          0
+        ],
+        "sha256": "6d6e9acb07675d304e0af78dbf898882a60a543d09cdfdff01f22c333f45ccfd",
+        "terms": 1,
+        "totalDegree": 0
+      },
+      "numerator": {
+        "degrees": [
+          1,
+          0,
+          0
+        ],
+        "sha256": "b1e397945c3ef34a80d907849cfc0a749b290250133cbb437b1bea21d23ca795",
+        "terms": 2,
+        "totalDegree": 1
+      }
+    },
+    "trueMonicLambdaQuadratic": {
+      "denominator": {
+        "degrees": [
+          6,
+          0,
+          0
+        ],
+        "sha256": "a15a45d8a11959a6e7d1289a9a8eb151f8945b7e4b5f949dcc2101524ec3ad99",
+        "terms": 5,
+        "totalDegree": 6
+      },
+      "numerator": {
+        "degrees": [
+          6,
+          2,
+          1
+        ],
+        "sha256": "88d6636c2affe39ea3bcd4b6682993a58de910276b0f10c2d9e73783225fd531",
+        "terms": 29,
+        "totalDegree": 8
+      }
+    },
+    "qa": {
+      "denominator": {
+        "degrees": [
+          5,
+          0,
+          0
+        ],
+        "sha256": "82c854a3440287c7794987afcc28d710b48cf2854a8369f1df53c6ac01b23c70",
+        "terms": 4,
+        "totalDegree": 5
+      },
+      "numerator": {
+        "degrees": [
+          5,
+          0,
+          1
+        ],
+        "sha256": "4dee3ec4adc0d3ddc390dae223233e9819fcdd3c1d0794ac43c4f7269e1783e2",
+        "terms": 11,
+        "totalDegree": 5
+      }
+    },
+    "qb": {
+      "denominator": {
+        "degrees": [
+          5,
+          0,
+          0
+        ],
+        "sha256": "5fb7c05c1150682dd829bcee2f1690150d713ec8a2a21955cc6d93d1d94b6bef",
+        "terms": 5,
+        "totalDegree": 5
+      },
+      "numerator": {
+        "degrees": [
+          5,
+          0,
+          1
+        ],
+        "sha256": "8574ef8d4bd9fbbd7b748b52f10d1e003b15469ad7e0296c467e9cc07e068db9",
+        "terms": 11,
+        "totalDegree": 5
+      }
+    },
+    "completeE3Remainder": {
+      "denominator": {
+        "degrees": [
+          20,
+          0,
+          0
+        ],
+        "sha256": "26c6a5bfdf89bed437afcdf5a28808c5a20f93ee9a0a241c1356fc044c327848",
+        "terms": 15,
+        "totalDegree": 20
+      },
+      "numerator": {
+        "degrees": [
+          20,
+          1,
+          2
+        ],
+        "sha256": "cc2925c53a22745a3d3bc109bf28c33118d985bb53f82cdfbd5bf3df7ad0982a",
+        "terms": 116,
+        "totalDegree": 21
+      }
+    },
+    "completeNVRemainder": {
+      "denominator": {
+        "degrees": [
+          19,
+          0,
+          0
+        ],
+        "sha256": "6be72b272d247686cf9934ce8c67458b42d726d16beee342520b9188073fcf68",
+        "terms": 14,
+        "totalDegree": 19
+      },
+      "numerator": {
+        "degrees": [
+          20,
+          1,
+          2
+        ],
+        "sha256": "d487c7ea39c8d892fd5f5008558595f6642a32487ae1cdca2533b705858c5314",
+        "terms": 115,
+        "totalDegree": 21
+      }
+    },
+    "cross": {
+      "denominator": {
+        "degrees": [
+          25,
+          0,
+          0
+        ],
+        "sha256": "81dbebd08db8301645aea526a8247f258a37e04f6b5770f2c00a4c2473279aae",
+        "terms": 20,
+        "totalDegree": 25
+      },
+      "numerator": {
+        "degrees": [
+          26,
+          0,
+          2
+        ],
+        "sha256": "10751753581c8736ea5008c19c7dea1e8fbba2b083c3ed0279d04d7733e2a24e",
+        "terms": 78,
+        "totalDegree": 26
+      }
+    },
+    "completeNVNorm": {
+      "denominator": {
+        "degrees": [
+          28,
+          0,
+          0
+        ],
+        "sha256": "232f620a6d51cbf57e1ec01eac631a82208846af21c7c8f9971c2b9b75a5fcea",
+        "terms": 22,
+        "totalDegree": 28
+      },
+      "numerator": {
+        "degrees": [
+          30,
+          0,
+          3
+        ],
+        "sha256": "1f7dc75fe547df56a27917719130151a15cd3373a414c785d05184876e038176",
+        "terms": 118,
+        "totalDegree": 30
+      }
+    },
+    "parameterPaidSupport": {
+      "degrees": [
+        11,
+        0,
+        0
+      ],
+      "sha256": "50b6c5327264677f72b0aa428544a6775e2ccb8a182edc5df44b7f06ad8c7dd0",
+      "terms": 11,
+      "totalDegree": 11
+    },
+    "originalTagsFullyReturned": true
+  },
+  "fixedProjection": {
+    "time": 1.2255334360015695,
+    "fixedColumns": [
+      "C",
+      "t_C",
+      "t2_C",
+      "NVnorm",
+      "t_NVnorm"
+    ],
+    "fixedCapacity": [
+      2,
+      3
+    ],
+    "target": {
+      "denominator": {
+        "degrees": [
+          108,
+          0,
+          0
+        ],
+        "sha256": "23c47189415204db128b9a55c70eb25668be3d74fc0923e23e9eaadbaae4bcf7",
+        "terms": 80,
+        "totalDegree": 108
+      },
+      "numerator": {
+        "degrees": [
+          109,
+          0,
+          0
+        ],
+        "sha256": "789f77a5790d08ff33f48b75dbd04976be6b52993a9277faa70cc7ebc761363f",
+        "terms": 110,
+        "totalDegree": 109
+      }
+    },
+    "actualTerminalDenLCM": {
+      "degrees": [
+        132,
+        0,
+        0
+      ],
+      "sha256": "85c74fd90545a7bad0dbd39a0164cdd953cb61e70dc3a91e5190edda74379d2f",
+      "terms": 98,
+      "totalDegree": 132
+    },
+    "commonAllSeven": {
+      "degrees": [
+        0,
+        0,
+        0
+      ],
+      "sha256": "6d6e9acb07675d304e0af78dbf898882a60a543d09cdfdff01f22c333f45ccfd",
+      "terms": 1,
+      "totalDegree": 0
+    },
+    "parameterPaidRemoved": {
+      "degrees": [
+        24,
+        0,
+        0
+      ],
+      "sha256": "c848554f4eb07246c8dc6761fd970e14574c64d72d729f012a5a4a9127dfba4b",
+      "terms": 19,
+      "totalDegree": 24
+    },
+    "support": {
+      "degrees": [
+        109,
+        0,
+        0
+      ],
+      "sha256": "789f77a5790d08ff33f48b75dbd04976be6b52993a9277faa70cc7ebc761363f",
+      "terms": 110,
+      "totalDegree": 109
+    },
+    "ordinarySevenNumeratorReturn": true,
+    "nonzeroOriginalSlots": [
+      3,
+      4,
+      6
+    ],
+    "nonzeroOriginalLabels": [
+      "E3",
+      "complete_NV",
+      "EBo"
+    ],
+    "noHeadInverse": true
+  },
+  "QQFactorization": {
+    "time": 1.2556806659995345,
+    "support": {
+      "degree": 109,
+      "sha256": "3fdff342629653f8b0de650acf457a83260e4fee3599db13d15c69a136cda17f",
+      "terms": 110
+    },
+    "factorConstant": "1/2117524921331676009197469696",
+    "completeFactors": [
+      {
+        "multiplicity": 2,
+        "profile": {
+          "degree": 31,
+          "sha256": "970d5331030467a7eba76d87af21e9edf3a375c0e3e739d90f728a8de7398950",
+          "terms": 32
+        }
+      },
+      {
+        "multiplicity": 1,
+        "profile": {
+          "degree": 47,
+          "sha256": "06799148232b2ee757ddcc8de881acf1307dca41bb03d4e9f02eca8551f6e6ed",
+          "terms": 48
+        }
+      }
+    ],
+    "allPrimaryMultiplicitiesRetained": true
+  },
+  "fullNumberFields": [
+    {
+      "index": 0,
+      "factor": {
+        "degree": 31,
+        "sha256": "cb57ced7e08e9eb7c8d3de3f97b1d447e339923191d6fce2abffb4c8a318566a",
+        "terms": 32
+      },
+      "multiplicity": 2,
+      "wholeFieldDegree": 31,
+      "actualProcessedSources": [
+        "E2",
+        "E3"
+      ],
+      "actualGcdDegrees": [
+        2,
+        0
+      ],
+      "NVThirdGcdStageEntered": false,
+      "finiteAlgebraStageEntered": false,
+      "targetPower": 0,
+      "seconds": 7.935439050997957,
+      "nonzeroOriginalSlots": [
+        0,
+        3
+      ],
+      "activeLiftedQQTags": [
+        {
+          "degrees": [
+            30,
+            2,
+            0
+          ],
+          "sha256": "0936b6fb1ac3d8dd60581bbd9a632e139225422df1a42666d0141e54a0c7e564",
+          "terms": 93,
+          "totalDegree": 32
+        },
+        {
+          "degrees": [
+            30,
+            1,
+            0
+          ],
+          "sha256": "be7be23c6b5918bb04636a881ab427c35c5d2d1d6d5db107a0eddddba69853af",
+          "terms": 62,
+          "totalDegree": 31
+        }
+      ],
+      "allOtherFiveTagsZero": true,
+      "liftedQQFieldMultiplier": {
+        "degrees": [
+          13,
+          4,
+          0
+        ],
+        "sha256": "bebb95230ed440c533f1c8f1ed9d7092cb93d8d77fa512871399475c4460dd90",
+        "terms": 69,
+        "totalDegree": 17
+      },
+      "completeQQOriginalSevenPlusFieldIdentityReturned": true,
+      "noDInverse": true,
+      "allComplexEmbeddingsRetained": true,
+      "primaryArgument": "In the original quotient, the returned identity 1 = original E2/E3 terms + phi*Xi makes phi a unit. Keep the actual phi^multiplicity in C_s; no reduction of the squared component is used."
+    },
+    {
+      "index": 1,
+      "factor": {
+        "degree": 47,
+        "sha256": "abfcd9a67974e3ccfd21a7016e232f74c1f04f37d827f3d2c77f7e5474f3525a",
+        "terms": 48
+      },
+      "multiplicity": 1,
+      "wholeFieldDegree": 47,
+      "actualProcessedSources": [
+        "E2",
+        "E3"
+      ],
+      "actualGcdDegrees": [
+        2,
+        0
+      ],
+      "NVThirdGcdStageEntered": false,
+      "finiteAlgebraStageEntered": false,
+      "targetPower": 0,
+      "seconds": 35.45593913800258,
+      "nonzeroOriginalSlots": [
+        0,
+        3
+      ],
+      "activeLiftedQQTags": [
+        {
+          "degrees": [
+            46,
+            2,
+            0
+          ],
+          "sha256": "81a7ce5c8ac48d965a46d63cf14f7205c4e6c1e7b215d04c0870a98da37fd2d0",
+          "terms": 141,
+          "totalDegree": 48
+        },
+        {
+          "degrees": [
+            46,
+            1,
+            0
+          ],
+          "sha256": "88e7f590171a16f1e97ca2d056c3edf3a5e1f02b37c52129a5dff66a28ce640a",
+          "terms": 94,
+          "totalDegree": 47
+        }
+      ],
+      "allOtherFiveTagsZero": true,
+      "liftedQQFieldMultiplier": {
+        "degrees": [
+          13,
+          4,
+          0
+        ],
+        "sha256": "221e71ec7475f1cc63a31c4b45115d7857836980dc41b83539a1aa2eae1bf53e",
+        "terms": 69,
+        "totalDegree": 17
+      },
+      "completeQQOriginalSevenPlusFieldIdentityReturned": true,
+      "noDInverse": true,
+      "allComplexEmbeddingsRetained": true,
+      "primaryArgument": "In the original quotient, the returned identity 1 = original E2/E3 terms + phi*Xi makes phi a unit. Keep the actual phi^multiplicity in C_s; no reduction of the squared component is used."
+    }
+  ],
+  "outcome": {
+    "entireQPlusTwoSsquareZeroExcluded": true,
+    "allNonforbiddenComponentsReturnedOne": true,
+    "allPrimaryMultiplicitiesRetained": true,
+    "retained": [],
+    "wholeBetaZeroExcluded": false,
+    "ordinaryISPClaim": false,
+    "finalMathematicalSeconds": 35.45641726900067,
+    "finalStatistics": {
+      "exactPolynomialProducts": 10986,
+      "newAdjugateCoordinates": 5,
+      "newCoordinateReturns": 8,
+      "newFieldBasisReturns": 0,
+      "newFieldInverses": 26,
+      "newFieldLambdaDivisions": 10,
+      "newFieldLambdaTagReturns": 14,
+      "newFieldLiftedQQSevenReturns": 2,
+      "newFieldMonicSteps": 0,
+      "newFieldOrdinarySevenReturns": 2,
+      "newFieldOriginalColumns": 0,
+      "newFieldTargetReturns": 0,
+      "newLambdaMonicSteps": 4,
+      "newLambdaRemainderReturns": 3,
+      "newProjectionFactorProducts": 3,
+      "newSmallScalarReturns": 2,
+      "newTerminalCommonProducts": 8,
+      "newTerminalDenProducts": 8,
+      "newTerminalOrdinaryReturns": 3,
+      "newTerminalPaidProducts": 6,
+      "paidDenominatorChecks": 35
+    },
+    "newPaidCoefficients": [
+      "Q+2(u-1)^2",
+      "[t^2]EBo",
+      "[t^2]b in qB=lambda^2-a lambda-b"
+    ],
+    "coefficientUnitScope": "Current beta-zero seven-original quotient only; no D inverse.",
+    "noExtraMathematicalExecutionForReceipt": true
+  },
+  "notes": [
+    "Full mathematical execution was root's one 120-second/1GiB invocation. This record was produced by reading JSON only.",
+    "No actual polynomial coefficients or factor payloads are copied into this small receipt.",
+    "The existing whole-u-zero result supplies u in the original quotient, not in an unrelated bare weight ring.",
+    "Two complete domains returned 1 before the planned true E1 t-quadratic finite algebra or positive D targets.",
+    "All source/metadata blobs are preserved; subsequent local terminal unavailability did not alter the completed mathematical run."
+  ],
+  "checkpoints": [
+    {
+      "index": 0,
+      "stage": "new_entire_odd_mean_head_curve_original_pair",
+      "seconds": 0.7779806769976858
+    },
+    {
+      "index": 1,
+      "stage": "new_fixed_cross_NVnorm_projection_complete_original",
+      "seconds": 1.2255334360015695
+    },
+    {
+      "index": 2,
+      "stage": "new_parameter_support_complete_QQ_factors",
+      "seconds": 1.2556806659995345
+    },
+    {
+      "index": 3,
+      "stage": "new_whole_QQ_field_same_lambda_gcd_checkpoint",
+      "seconds": 1.3123269549978431
+    },
+    {
+      "index": 4,
+      "stage": "new_whole_QQ_field_same_lambda_gcd_checkpoint",
+      "seconds": 7.449453162000282
+    },
+    {
+      "index": 5,
+      "stage": "new_whole_QQ_field_same_lambda_original_gcd",
+      "seconds": 7.604184682000778
+    },
+    {
+      "index": 6,
+      "stage": "new_whole_QQ_field_original_target_return",
+      "seconds": 7.935439050997957
+    },
+    {
+      "index": 7,
+      "stage": "new_whole_QQ_field_same_lambda_gcd_checkpoint",
+      "seconds": 9.939694617998612
+    },
+    {
+      "index": 8,
+      "stage": "new_whole_QQ_field_same_lambda_gcd_checkpoint",
+      "seconds": 35.26838814400253
+    },
+    {
+      "index": 9,
+      "stage": "new_whole_QQ_field_same_lambda_original_gcd",
+      "seconds": 35.32200581399957
+    },
+    {
+      "index": 10,
+      "stage": "new_whole_QQ_field_original_target_return",
+      "seconds": 35.45593913800258
+    },
+    {
+      "index": 11,
+      "stage": "new_entire_odd_mean_head_curve_original_fiber_outcome",
+      "seconds": 35.45641726900067
+    }
+  ]
+}
