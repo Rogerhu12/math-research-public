@@ -269,3 +269,5 @@
 - [R868（已证明）：固定角频均曲率无精确根，且固定实体角次数与曲率界给实际Gram正间隙](results/R868-fixed-angular-bandwidth-excludes-an-exact-Enneper-annulus-and-gives-a-positive-Gauss-defect.md)
 
 - [R869 — A uniform angular analytic strip forces the Enneper continuation; a fixed-strip bounded-H class has a positive Gauss-defect gap](results/R869-a-uniform-angular-strip-forces-the-Enneper-continuation.md)
+
+- [R870 — All one-sided Enneper rim jets; a genuinely compatible positive inner material collar and full world/control jets](results/R870-all-one-sided-Enneper-rim-jets-and-a-compatible-inner-metric-collar.md)

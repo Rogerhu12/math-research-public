@@ -525,3 +525,7 @@ Actual source CLI push d5fac894ebf9909271daaeb7ff86bd29502f5451 at10:33:36; publ
 ## 2026-11-29 10:37:25 UTC｜R869：固定正解析角带的真实 Enneper 唯一延拓
 
 R869 proves uniqueness for a genuine uniformly positive angular analytic strip by the two complex boundary lines and a width-controlled Volterra argument. The fixed-strip bounded-H class has a positive L1 Gauss-defect gap. This supplies no numerical1e−6 floor and leaves nonanalytic angular inputs open; R871 pursues that genuine class.
+
+## 2026-11-29 10:40:52 UTC｜R870：真正相容的内 Enneper 度量和物理全导数
+
+R870 gives the full one-sided smooth rim-jet restrictions and constructs a different positive material with an exact inner Enneper collar, preserving the true meridian-length design and the outer material. The two interval kernels compute the enclosed true radius/length, complete physical jets and every design direction with the flat cutoff. Global closed-shell/reach/macroscopic conditions remain to solve.
