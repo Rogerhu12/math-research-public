@@ -48,3 +48,5 @@ R809109 full215010B2528c273…/17.184GB15302876775/b143a4e7…:9new/1accept→42
 R848§4/R851 have three true fixed downward marks of depth .000025. Under full embedding/unique-feature hypotheses:0<δE≤.000025. Without them the complete images are globally rotated and δE=0. Do not call the existing marked pattern macroscopic aligned-image change or replay this registered proof. δhold and δE are distinct WHOLE-image measures. All full-shell qualification and same-g refinement are still open.
 
 R862七节全文及独立审查已完成：原直弦h≤1/3严格有κ>18.5，换成同硬二迹的真实双轴肩；理想全角长<1.44<1.52。有限输入另以实际有理单元判三Gram及两有号曲率形式，未运行的门不借理想结论。正钟只自动解决第一Gram，全壳reach/整像/同g收敛仍须实际推进。
+
+R863四节已全文与双独审：有限频率角剪切和正径钟在严格长度余量下保完整原像及两硬二迹；固定同一世界提高频率时，两个真实材料点给混合Gram正下界。三Gram都保留，原曲率/reach失败不会因重标而改善，不能以频率极限冒充同g精确解。
