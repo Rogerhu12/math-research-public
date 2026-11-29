@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：a89a46d8f1f98ae511ec64b004670695b7ddce31**（2026-11-29T06:30:45Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：811495a94347198a92848652839995c5800d185a**（2026-11-29T06:44:27Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 本地CLI于06:16Z恢复并真实pull；03:51Z后中断及04:45:20Z逾期原记录保留，期间只读Actions真实pull已登记。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-Gaussian-cubic-exclusion.md)、[最新open前态](open-archive-2026-11-29-before-Gaussian-cubic-exclusion.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-fixed-sign-cube-class.md)、[最新open前态](open-archive-2026-11-29-before-fixed-sign-cube-class.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -18,11 +18,9 @@ R1003/R1128与R1131–81完整旧输入沿open/索引；R1175/76未执行。整j
 
 [R1292](results/R1292-original-small-class-exponent-branches-and-odd-class-quotient-growth.md)：h>1、固定expCl|3·2^r₀或expCl5有绝对非显式p界；小奇商迫二部指数随logloglogp增。完整常数沿文，h1/变化r/其余类群仍开。
 
-R1312/14/17/18：所有p的K奇分歧⊆k奇分歧；k二次非Q(i)、K⊄k(i)时全j有效D≫p²/(logp)⁴、整j D≥p²/2²²，短负位/多负一分母与原常数沿open/四原文。p1mod3才加ℓ|D的2p迹/R40补i；k=Q/i仅余K=i、p11mod12。纠缠/镜像不可借旧限制号排除。
+R1312/14/17/18的全p奇分歧包含、真实短负位、D≫p²/(logp)⁴及多负一分母下界全部保留于open/四原文；指定非纠缠支、q同余及同g条件不得扩用。
 
-[R1320](results/R1320-original-three-Cartan-quotient-and-entangled-discriminant.md)：p1mod3、j=t³∈Q的实际模3射影D₈及K₃=Q√[−3(t²+12t+144)]。K₃≠K给D≥p²/512，真模3迹排Tate；重合k=K/实镜像分别t=12∓3m²，整t迫m∈3Z。完整局部3与双二次界沿原文。
-
-[R1321](results/R1321-original-projective-four-torsion-sextic-and-entangled-discriminant.md)：原S₄/C₄六次域及两dyadic近CM模型给指定重合支有效D≥p^(4/3)/64，保v₂(m)=2和模4不满Pell (h+1)²−3w²=−2、m=2(h−1)w。实镜像模4满但符号含i；全部条件/尺度沿open/原文。
+R1320/21原模3商、两个重合立方参数、六次域和两dyadic近CM相位均已付；D≥p²/512及指定整j的D≥p^(4/3)/64条件沿open/原文，保v₂(m)=2与非满模4Pell支。
 
 [R1324](results/R1324-original-integral-cube-nonsplit-five-and-Fibonacci.md)：X_ns⁺(5)非零整立方j仅20³、255³、(−15)³、(−960)³、(−5280)³、(−640320)³且全CM。故原任意p>37、整立方j实际模5满，五除法域与整p幂塔不交。非整且模5不满时精确5A⁶−Y²=4C^(3p)、den(j)=|C|^(15p)。重合三商两个固定符号覆盖给大p模5/7满，全部有理立方j大p模11满；Faltings无数值阈值，主目标仍开。
 
@@ -30,13 +28,13 @@ R1312/14/17/18：所有p的K奇分歧⊆k奇分歧；k二次非Q(i)、K⊄k(i)�
 
 [R1328](results/R1328-original-Gaussian-two-division-cubic-and-all-phase-five-exclusion.md)：k=Q(i)时K=k、p11mod12，U1迫真实二挠三次层为9导子唯一反圆分三商；π=1+2i在q5为三轮换。同g的CM全μ12迹与原奇a比较，非零差/范数≤22<p，故整条U1支排空。一般三轮换q给p≤16q；固定U支集有p界，且1⊕χ_i对τ的固定残数/MV比较给p≪εU^(1−4δ+ε)、U≫p^(1+η_G)。变化U仍未受上界控制。
 
+[R1327](results/R1327-original-fixed-two-division-sign-and-cube-class-genus-two.md)：固定符号k及立方类[c]，原模4不满落在光滑亏格2曲线 −s y²=c²h⁶−10ch³+27；Faltings及固定j射影开像给有限异常p。DD模8判据及整核逐层提升使充分大p的实际完整二进像满；平凡/i/±2四符号支自身p有界。实k≠√2对全p>37、全j二进满；真立方k=√−2由三同源与自含二下降直接排空。固定U支集的−2纠缠支用有限三次域及同g全μ12的非零CM范数闭合。结论依固定k/[c]，不推变化域绝对界。
+
 ## O1：原两jet及真实p进位
 
 原双零、全carry/Padé、Dixon整谱、相邻字符及WZ已付边界沿open/归档，不重跑。
 
-R1305/08/09/13：原全阶d、Padé双Hankel、首两Pfaffian、原v₁修正及B三标记六权首层准确尺度均已付；d≥2仍开。整谱/可逆/相邻单位不能排原两槽。完整公式沿open/原文及本次前态，不重算。
-
-R1315/19：Ψ=δbφ+χ(Y₄/x)^p及完整第四行4δ²K₄+16ve已付；e0时J4=8q_N′(0)/3仍待。六平移读数准确检d≥2；Ψ/Y₄首三阶、±5/±7及±3裸列全保，模参数单位不代K₄。完整尺度沿open/原文。
+R1305/08/09/13/15/19原全阶d、两Pfaffian/Padé、三次同源及六Cartier读数准确尺度沿open/原文；d≥2仍未排，不能以整谱/相邻单位/模参数斜率代原e/K₄。
 
 [R1322](results/R1322-original-moving-branch-Fourier-Picard-rows-and-fourth-coefficient.md)：真移动H_λ=1+x³−λx²、μ=u₀λ连接原f_μ=(U−μ)^m；完整T/E与一般第四行、CT∞的5p−1槽及40vE/3已付。e0仅给较低实际源单位，不能移成原U^m四阶。全部尺度沿open/原文。
 
