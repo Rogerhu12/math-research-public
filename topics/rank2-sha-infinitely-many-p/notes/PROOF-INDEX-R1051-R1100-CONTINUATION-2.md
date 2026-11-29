@@ -121,3 +121,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1079 §4：两CM父的固定属对偶与原全Sha读者
 
 **已证明。** K=−15的两个父均权一，靶属周期由两固定二次扭的精确L/Ω=4、2及原Waldspurger公式给非零。原f投影系数固定非零；单独核§1.1的Zhang局部证明适用于D_K=−15，不借三元着色的3∤d支撑，也不把父迹换成属差。 [完整证明](../results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。
+
+### R1079 §5：实际极大整环与四项CM乘积
+
+**已证明。** 在B=(−15,−389)逐乘法核极大整环及两父Hom理想，保δ胶合、质量和全部非单位消去。两条真实q对数精确成为四个固定二元CM theta乘积，并由U_M返回同一两处rankone母，不替换原零锥。 [完整证明](../results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。

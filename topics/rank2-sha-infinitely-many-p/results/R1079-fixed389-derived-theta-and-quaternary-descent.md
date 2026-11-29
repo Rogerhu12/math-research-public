@@ -160,3 +160,50 @@ $$
 $$
 这里直接使用 §1.1 的局部已发表途径，而不调用 §1 的三元级数所选 $3\nmid d$ 支撑。对 $K=\mathbf Q(\sqrt{-15})$，$p>5$ 给 $p\nmid D_K$、单位群仅 $\{\pm1\}$；$389$ 惰性，所选 $r$ 亦惰性且 $r\not\equiv\pm1\bmod p$，$N^+=1$。Zhang 的所有假设及 $H^1(\mathbf Q_r,E[p])=0$ 如 §1.1，$3,5$ 只在 $K$ 中分歧、均不整除新层 $389r$，不引入新条件。两个 CM 父按同一环类迹给 $\partial_r c_g(q_1q_2)=u(H_0+H_1)$；不加属权。故该和模 $p$ 非零仍迫 usual full $\Sha(E/\mathbf Q)[p^\infty]=0$。若 $p$ 是原坏素，则上式为零。$P_\psi$ 仅位于对偶槽；此处没有把 $H_0-H_1$ 当作坏条件。
 
+
+## 5. 实际四张 CM 乘积
+
+取 $B=K+jK,\ j^2=-389,\ ju=\bar u j$。此 Hilbert 代数仅在 $389,\infty$ 分歧；在 $3,5$，$-389$ 局部是平方，在 $2$，$K$ 分裂。可固定父极大环
+$$
+ R=\{Z/\delta+jW/\delta:\ Z,W\in\mathcal O,\quad Z\equiv W\bmod\delta\}.
+$$
+原子环 $\mathcal O+j\mathcal O$ 的约化判别为 $15\cdot389$，在所写 $R$ 中指数 $15$。乘法公式 $(z+jw)(u+jv)=(zu-389\bar wv)+j(\bar z v+wu)$ 给
+\[
+ Z_{\rm new}=(ZU+389\bar W V)/\delta,\qquad
+ W_{\rm new}=(WU-\bar ZV)/\delta .
+\]
+两个分子模 $\delta$ 都为零。若 $Z=W+\delta A,U=V+\delta B$，其差为 $\delta(A-\bar A)V+\delta^2AB+390\bar W V$；因 $A-\bar A\in\delta\mathcal O$、$390\in15\mathbf Z=(\delta^2)$，被 $\delta^2$ 整除，故新坐标仍胶合。故 $R$ 是判别 $389$ 的极大环，且 $R\cap K=\mathcal O$。两个父和靶分别以 $i,j=0,1$ 的 $\mathfrak a^i,\mathfrak a^j$ 标记。真实态射格 $\mathfrak a^jR\mathfrak a^{-i}$ 中有
+$$
+ Z\in\mathfrak a^{j-i},\qquad W\in\bar{\mathfrak a}^{\,j}\mathfrak a^{-i},\qquad
+ Z\equiv W\bmod\delta,\qquad Q_{ij}={N Z+389N W\over15\cdot 2^{j-i}} .
+$$
+这里 $\mathfrak a^jR\mathfrak a^{-i}$ 指这些局部平移的全局交格；它不要求 $\mathfrak a$ 全局主。在 $2$ 处选其局部生成元 $\lambda$，左乘 $\lambda^j$ 对 $j$-坐标乘 $\bar\lambda^j$，右乘 $\lambda^{-i}$ 同乘两坐标，给上述两理想。在其余处 $\mathfrak a$ 为单位理想，特别在 $3,5$ 处原胶合完全保持；范数理想比恰为 $2^{j-i}$。
+
+在 $q$ 的分裂矩阵表示，$\gamma=z+jw$ 给 $\left(\begin{smallmatrix}z&-389\bar w\\w&\bar z\end{smallmatrix}\right)$。行列式为零秩一时，$z,w$ 都非零，$r=-v_2/v_1=-z/(389\bar w)$ 满足 $Nr=-1/389$。若 $L_N(t/\bar t)=L_*(t)$，置 $\lambda_q(y)=L_N(y/\bar y)$。则
+$$
+ h(v)=-L_N(r/r_o)=-\tfrac12\lambda_q(ZW)+\tfrac12\lambda_q(r_o).
+$$
+因为 $K_q^\times$ 的 $t$ 对该直线比的作用为 $\bar t/t$，且 $\lambda_q(\delta)=0$。起点自由且不同选择逐 $a_q\phi=0$ 在投影后等同。对下列精确未投影稿，明确选取 $\lambda_q(r_o)=0$ 的起点：固定范数的 $r$ 是范数一群的扭集，$\lambda_q$ 在该群上为满同态的二倍，所以可选。另以开头的 Chebotarev 真选素使 $\lambda_q(\theta)=\lambda_q(\alpha)=0$。
+
+在 $i=j$ 两格，将 $(1,1)$ 的 $W$ 换成 $\theta W'$，两者均用单位理想 $\mathcal O$ 的 $Z,W'$。在 $i\ne j$ 两格，$(0,1)$ 的 $W$ 换成 $\theta W'$，$(1,0)$ 将两坐标均乘 $\alpha$，两者均用 $\mathfrak a$ 的坐标。归一的范数每次恰不变，对数的固定平移由真实选素为零。两组的靶符号各给同一胶合差
+$$
+ {\bf1}_{Z\equiv W\bmod\delta}-{\bf1}_{Z\equiv4W\bmod\delta}.
+$$
+若两坐标在 $5$ 上的分歧素理想中为零，胶合差已零；若两坐标在 $3$ 上的分歧素理想中为零，变换 $Z\mapsto-Z$ 将两个可能条件互换，范数和实际两对数不变。其余非单位格两项都无。对单位，$(\mathcal O/\delta)^\times=(\mathbf Z/15)^\times$ 阶八，符号偶性只保留 $\eta(-1)=1$ 且 $\eta(4)=-1$ 的两个角色
+$\eta=\chi_{-3}\chi_{5,4}^{\pm1}$，每条的系数为 $1/4$。
+
+对于 $I=\mathcal O,\mathfrak a$ 与 $S\subset\{1,2\}$，令
+$$
+ T_{\eta,I,S}(\tau)=\sum_{\substack{Z\in I\\(Z,15M)=1}}\eta(Z\bmod\delta)
+ \prod_{r\in S}\lambda_{q_r}(Z)\,q_\tau^{NZ/N(I)} .
+$$
+这里互素是对所列各素均为单位，$N\mathfrak a=2$。记 $T^{(389)}(\tau)=T(389\tau)$，定义 $U_n(\sum b(m)Q^m)=\sum b(nm)Q^m$。在 $\mathcal O$ 上共轭保持 $\eta$、翻转每条 $\lambda$，故两单角 $T_{\eta,\mathcal O,\{r\}}=0$；在 $\mathfrak a$ 上 $Z\mapsto\theta^{-1}\bar Z$ 保持格及范数，乘 $\eta(\theta^{-1})=-1$，翻转每条 $\lambda$，故 $T_{\eta,\mathfrak a,\varnothing}=T_{\eta,\mathfrak a,\{1,2\}}=0$。把两个 $(-1/2)$、胶合 $1/4$ 与两靶完整计数合起来，若
+$$
+ \mathcal D={1\over16}U_{15}\sum_\eta\Big[
+ T_{\eta,\mathcal O,12}T_{\bar\eta,\mathcal O,\varnothing}^{(389)}
+ +T_{\eta,\mathcal O,\varnothing}T_{\bar\eta,\mathcal O,12}^{(389)}
+ +T_{\eta,\mathfrak a,1}T_{\bar\eta,\mathfrak a,2}^{(389)}
+ +T_{\eta,\mathfrak a,2}T_{\bar\eta,\mathfrak a,1}^{(389)}\Big],
+$$
+则逐系数 $U_M\mathcal D=\sum_i\mathcal B_i(S_\psi)$。在 $q\mid M$ 处，$M\mid Q_{ij}$ 与两坐标均单位恰是需要的秩一条件，即使 $q^2$ 整除原次数也成立。
+
