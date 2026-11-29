@@ -61,3 +61,5 @@
 - [R150-MEANACT：actual独立均值全三源及端跳](results/R150-finite-actual-positive-mean-sources-and-selected-trace-weight.md)：46260615919/1完整mean体/根/终端/跳列已付；fulltrace权比值太宽，外mean无限列独立保。
 
 - [R150-H65MEAN：真实高65与独立均值耦合逆](results/R150-finite-actual-coupled-high65-and-independent-mean-inverse.md)：同actual全正侧high65↔独立mean完整含外无限列返回<.003988，逆<1.00401；真正只余128非均值径向Schur，未删端口或低匹配。
+
+- [R150-ROOTMEAN：真根物理C均值由quarter holonomy确定](results/R150-nonlinear-turning-root-curvature-mean-from-quarter-holonomy.md)：真负annulus e_z·X>.397，物理C常数quarter-angle Schur>.537；两真实周期片匹配B/P⊥C即全C匹配，误差完整式(6)保。任意受迫试探外mean仍独立。
