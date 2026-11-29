@@ -113,4 +113,6 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 
 [R857](results/R857-a-meridional-flow-tests-the-whole-signed-normal-tube-of-the-wide-double-core-torus.md)：真实宽torus的整个±.1422正常带避中轴/竖轴；空间经线流到参考torus的真实degree为±1。若全主曲率<1/.1422且每点每偏移n·X(F+dn)>0，覆盖度1与同流线偏移单调给全部嵌入和完整reach≥.1422，不先假设嵌入。一个世界定义的Λ=1200使两整核心自动通过，只剩两lip的连续全II和真实偏移单标量；有限采样不冒全包络。不同材料像同一点时必须用同一个空间流场，不准按材料另选Λ。
 
+[R858](results/R858-four-real-moment-windows-for-the-complete-curvature-reserved-lips.md)：R855同一三真弧用四个真实非零宽窗的完整4×4矩直接付长度和三向端位；scaled cond∞<6.05、四真余量>.0033，平滑正β无需熵迭代且全.17预约不缩。δ可选时真实覆盖任意严格正可行残密度，固定δ范围另限；.020宽窗正种子与解析预约/实际有限矩、真物理l正反变分均全给。连续矩和实际混合积分/全梯形误差分开。86独立实现，固定首弧的精确同g障碍未排正容差，原完整18/三冻结/三69相7网继续。
+
 全部几何比例、一个固定g、全域1e−6与同输入空间/频率/时间精化须在同一个闭场上同时成立；未做到即接着真实欠项。 根§15保完整源参/run/整身份及必要结论，raw留runner。
