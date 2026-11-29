@@ -1,0 +1,407 @@
+{
+  "classification": "实际计算记录，未达完成标准",
+  "collected_utc": "2026-11-29 22:44:34 UTC",
+  "r929": {
+    "run": 46313807835,
+    "job": 141505971425,
+    "finished": "2026-11-29T22:34:12Z",
+    "script": "scripts/r929_complete_immediate_physical_joint_world.py",
+    "request": "computations/request-r929-immediate-joint-search-on-the-broad-shoulders-20261129.json",
+    "terminal_sha256": "6ed3499ae03cf03255a3d6c77a6e18b74adbb78a94ee9ff188f3c8b7c6ae00d5",
+    "terminal_bytes": 27461,
+    "source_identity": "8fe2db82bdc27d7cdc6d98d66a3c5ae58479aed7e71ad5cdee606179a0468a08",
+    "new_units": 5348,
+    "new_exclusive_seconds": 2648.7327414939773,
+    "completed": false,
+    "continuous_isometry": false,
+    "ticket_cursor": 0,
+    "checkpoint_kind": "actual complete physical column block",
+    "unfinished_columns": [
+      48,
+      72
+    ],
+    "next_kind": "R929_all_original_and_current_shoulder_columns_on_frozen_rows",
+    "whole_artifact": {
+      "id": 15333176800,
+      "bytes": 2385711438,
+      "sha256": "101d01839b598a4d3384c76341ea79b3db0404455f600dfafd5a5621b574ee1e"
+    },
+    "interpretation": "Full physical operator remains unfinished. Next runs should take actual low dimensional spatial steps before demanding every global column."
+  },
+  "r856": {
+    "run": 46314357190,
+    "job": 141507710678,
+    "finished": "2026-11-29T22:34:11Z",
+    "request": "computations/request-r856-full5751-ordered-shell-pair-continuation-20261129.json",
+    "terminal_sha256": "f8933a6c2c09d940cfc8652f68870429d16d335bab04c896fb9be8da0f6ef0f3",
+    "terminal_bytes": 101220,
+    "input_identity": "f48b072a49f6e4a89eb4157a7fae35fcc72591bf225ee075c0d4ff9608e54f3f",
+    "accepted": 0,
+    "error": null,
+    "continuous": false,
+    "wall": 1584.5929914780002,
+    "next": {
+      "key": [
+        1,
+        5,
+        1,
+        {
+          "dtype": "<f8",
+          "sha256": "5dcdd96a7249446bbe3c90aa4cad8bb5dfd9e49d7827ae16d65e3c44ca5a1fb4",
+          "shape": [
+            3852
+          ]
+        },
+        2,
+        111616,
+        111872
+      ],
+      "kind": "r856_every_ordered_normal_ball_pair_at_its_real_material_points",
+      "run": "46314357190-1"
+    },
+    "current_q": {
+      "dtype": "<f8",
+      "sha256": "5dcdd96a7249446bbe3c90aa4cad8bb5dfd9e49d7827ae16d65e3c44ca5a1fb4",
+      "shape": [
+        3852
+      ]
+    },
+    "finite_geometry": {
+      "bad_pairs": 15640422556,
+      "checked_pairs": 47070741006,
+      "continuous_bounds": false,
+      "curvature": 23890385.864339568,
+      "degree": 5,
+      "forced": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "hard": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "lower_full_support": 1.057864903277565,
+      "lower_held": 0.67,
+      "metric": 0.9998636065978225,
+      "phase": 1,
+      "q": {
+        "dtype": "<f8",
+        "sha256": "5dcdd96a7249446bbe3c90aa4cad8bb5dfd9e49d7827ae16d65e3c44ca5a1fb4",
+        "shape": [
+          3852
+        ]
+      },
+      "refinement": 1,
+      "tested_radius": 0.09615384615384615,
+      "weld": [
+        [
+          4.965068306494546e-16,
+          8.903441835098303e-16,
+          1.1909050386352223e-15,
+          3.260050390038485e-14,
+          1.006609436982008e-14,
+          4.413603350467291e-13
+        ],
+        [
+          6.77599954797753e-16,
+          8.968100940422724e-16,
+          1.1909050386352223e-15,
+          3.229069877577004e-14,
+          1.0005721400334663e-14,
+          4.413603350467291e-13
+        ]
+      ],
+      "worst_pair": {
+        "bad": 3457876,
+        "pairs": 9677425,
+        "witness": [
+          110815,
+          566327
+        ],
+        "worst": 0.009245558565829204
+      }
+    },
+    "whole_artifact": {
+      "id": 15332443858,
+      "bytes": 1334509522,
+      "sha256": "826e33bdc8111c29dbdba1d3bea9219741a44fb6e314cef980a7978fbe413231"
+    },
+    "interpretation": "The sampled current shape violates the desired curvature and normal ball conditions. Exhaustive enumeration alone cannot repair this shape; continue with actual spatial correction or a different input."
+  },
+  "r850_inspection": {
+    "inspection_run": 46319164605,
+    "inspection_job": 141523012475,
+    "finished": "2026-11-29T22:41:28Z",
+    "script": "scripts/r850_receive_only_finalized_265_administrative_archive.py",
+    "summary": {
+      "artifact_id": 15332171508,
+      "current_native_archive_finalized": false,
+      "current_q_and_frontier_recovered": false,
+      "current_run_ledger_rows": 0,
+      "files_by_source": {
+        "fourth-annulus-upload-bootstrap.json": 1,
+        "material-python-closure.json": 1,
+        "material-r850-third-donor-status": 4,
+        "r827-received-donor-administration": 9,
+        "r850-latest-complete-metadata-preflight": 2,
+        "r850-new-ancestor-administration": 18
+      },
+      "finalized_files": 35,
+      "full_sha256": "487de3e6ca3aba85307a8e9143683db3deac8b596e52ed125468ecea75812d07",
+      "log_requests": 0,
+      "native_filename_candidates": [
+        "math-research-public/math-research-public/r850-new-ancestor-administration/administrative-input/r829-genuine-r827-byte-receipt-46305917399/continuation.json",
+        "math-research-public/math-research-public/r850-new-ancestor-administration/administrative-input/r829-genuine-r827-byte-receipt-46305917399/cost.jsonl",
+        "math-research-public/math-research-public/r850-new-ancestor-administration/administrative-input/r829-genuine-r827-byte-receipt-46305917399/input-identity.json",
+        "math-research-public/math-research-public/r850-new-ancestor-administration/administrative-input/r829-genuine-r827-byte-receipt-46305917399/terminal.json"
+      ],
+      "new_original_paid_total": null,
+      "physical_arrays": [],
+      "run_id": 46305917399,
+      "science_replayed": 0,
+      "source_paths": {
+        "fourth-annulus-space.json": "${{ runner.temp }}/fourth-annulus-space.json",
+        "fourth-annulus-upload-bootstrap.json": "${{ runner.temp }}/fourth-annulus-upload-bootstrap.json",
+        "fourth-r850-authenticated-metadata": "${{ runner.temp }}/fourth-r850-authenticated-metadata/",
+        "material-python-closure.json": "${{ runner.temp }}/material-python-closure.json",
+        "material-r850-third-donor-status": "${{ runner.temp }}/material-r850-third-donor-status/",
+        "r827-received-donor-administration": "r827-received-donor-administration/",
+        "r850-246-source-recovery": "${{ runner.temp }}/r850-246-source-recovery/",
+        "r850-latest-complete-metadata": "r850-latest-complete-metadata/",
+        "r850-latest-complete-metadata-preflight": "r850-latest-complete-metadata-preflight/",
+        "r850-new-ancestor-administration": "r850-new-ancestor-administration/"
+      }
+    },
+    "terminal_sha256": "bb1bcd0d8972c2ad261156b3126da212a91785cc1321aeb6d01ba56fcab9c73f"
+  },
+  "metadata": [
+    {
+      "name": "r811145meta",
+      "run": 46316038264,
+      "job": 141513011798,
+      "finished": "2026-11-29T22:27:38Z",
+      "terminal_sha256": "881f442f9c9eb27a4850758a260466db081b0a23310cfa11620965e7a76935af",
+      "native_paid": 199427,
+      "new_paid": 26589,
+      "current": {
+        "dtype": "<f8",
+        "sha256": "efaef3795c48ad33bac4670b4c0ddc1a95cb712a09c5f110f8527140050eefc6",
+        "shape": [
+          3251
+        ]
+      },
+      "exact_next": {
+        "key": [
+          1,
+          5,
+          1,
+          "train",
+          1,
+          {
+            "dtype": "<f8",
+            "sha256": "efaef3795c48ad33bac4670b4c0ddc1a95cb712a09c5f110f8527140050eefc6",
+            "shape": [
+              3251
+            ]
+          },
+          540,
+          546,
+          110,
+          165,
+          64,
+          80
+        ],
+        "kind": "r811_full_material_column_range",
+        "run": "46303822746-1"
+      },
+      "scientific_evaluations": 0,
+      "artifact": {
+        "id": 15332234057,
+        "name": "r811-145-complete-material-metadata-46316038264-1",
+        "size_in_bytes": 175887600,
+        "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15332234057",
+        "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15332234057/zip",
+        "expired": false,
+        "created_at": "2026-11-29T22:27:34Z",
+        "expires_at": "2026-12-29T22:27:22Z",
+        "updated_at": "2026-11-29T22:27:34Z",
+        "digest": "sha256:c8ad8afc3cfb4326af593999a2c6fbc2e479e650b3e1290f64301c45cb179f42",
+        "workflow_run": {
+          "id": 46316038264,
+          "repository_id": 1457408986,
+          "head_repository_id": 1457408986,
+          "head_branch": "main",
+          "head_sha": "8bdaec1589a4e6ac232db6ba9b858df62791fc98"
+        }
+      }
+    },
+    {
+      "name": "r852264meta",
+      "run": 46316038301,
+      "job": 141513012162,
+      "finished": "2026-11-29T22:25:28Z",
+      "terminal_sha256": "4cb8e2119ff979fac5f7dcf1ee8be4fb0e4439348c76008114f9c8ecb4c20298",
+      "native_paid": 401591,
+      "new_paid": 109356,
+      "current": {
+        "dtype": "<f8",
+        "sha256": "51755b7d9532c51e3d2b4386d2c18bf3fd7a455963a3ed2334fbcdb10bf3f2c6",
+        "shape": [
+          3854
+        ]
+      },
+      "exact_next": {
+        "key": [
+          1,
+          5,
+          1,
+          2,
+          {
+            "dtype": "<f8",
+            "sha256": "63c506b89a4b74d225b51a7080ef420638a0a5e5ad52a4eceb9d709bfa225134",
+            "shape": [
+              3536
+            ]
+          },
+          "0x1.66e7d16832c65p-2",
+          {
+            "dtype": "<f8",
+            "sha256": "5754e4f61defcaf506b6fd8fa848848b0b5df136edbd771967e2857b5127a3f6",
+            "shape": [
+              55
+            ]
+          },
+          [
+            3428,
+            3440
+          ],
+          false
+        ],
+        "kind": "r835_literal_displacement_with_true_old_and_new_material_columns",
+        "run": "46305917202-1"
+      },
+      "scientific_evaluations": 0,
+      "artifact": {
+        "id": 15333040193,
+        "name": "r852-264-complete-material-metadata-46316038301-1",
+        "size_in_bytes": 591019290,
+        "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15333040193",
+        "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15333040193/zip",
+        "expired": false,
+        "created_at": "2026-11-29T22:25:25Z",
+        "expires_at": "2026-12-29T22:24:43Z",
+        "updated_at": "2026-11-29T22:25:25Z",
+        "digest": "sha256:7a2a0582579a9ac5aebead9a8da11a32378c685806918f4b34dae5a58ccc9cd6",
+        "workflow_run": {
+          "id": 46316038301,
+          "repository_id": 1457408986,
+          "head_repository_id": 1457408986,
+          "head_branch": "main",
+          "head_sha": "8bdaec1589a4e6ac232db6ba9b858df62791fc98"
+        }
+      }
+    },
+    {
+      "name": "r827171meta",
+      "run": 46316038385,
+      "job": 141513012930,
+      "finished": "2026-11-29T22:19:16Z",
+      "terminal_sha256": "28fe795146f96fef56fc1ca3a8235f624bf54731d8d7aad6c96be90fa9ea8d32",
+      "native_paid": 126417,
+      "new_paid": 35139,
+      "current": {
+        "dtype": "<f8",
+        "sha256": "b07e50bd73644063ba2da890d7047e59fef4e32116bdba5ce32ee071712e27d7",
+        "shape": [
+          3269
+        ]
+      },
+      "exact_next": {
+        "key": [
+          1,
+          5,
+          1,
+          2,
+          {
+            "dtype": "<f8",
+            "sha256": "b07e50bd73644063ba2da890d7047e59fef4e32116bdba5ce32ee071712e27d7",
+            "shape": [
+              3269
+            ]
+          },
+          57,
+          64,
+          [
+            108,
+            120
+          ],
+          {
+            "dtype": "<f8",
+            "sha256": "087e6da221045a514d7e02189a5836d82e5f036d96444fc05530f74b6a270be2",
+            "shape": [
+              6
+            ]
+          },
+          {
+            "dtype": "<f8",
+            "sha256": "64328e4b5d63e66572faf1188482e6132177f3544ce914e51947cd69bcabfed4",
+            "shape": [
+              55
+            ]
+          },
+          false
+        ],
+        "kind": "r827_same_finite_position_primitive_and_literal_means",
+        "run": "46305917427-1"
+      },
+      "scientific_evaluations": 0,
+      "artifact": {
+        "id": 15331269635,
+        "name": "r827-171-complete-material-metadata-46316038385-1",
+        "size_in_bytes": 207238994,
+        "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15331269635",
+        "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15331269635/zip",
+        "expired": false,
+        "created_at": "2026-11-29T22:19:14Z",
+        "expires_at": "2026-12-29T22:18:59Z",
+        "updated_at": "2026-11-29T22:19:14Z",
+        "digest": "sha256:94b0281628a849be64dbfbdb781a2e77ab6390768f7619fe4029ad9b5b2e830c",
+        "workflow_run": {
+          "id": 46316038385,
+          "repository_id": 1457408986,
+          "head_repository_id": 1457408986,
+          "head_branch": "main",
+          "head_sha": "8bdaec1589a4e6ac232db6ba9b858df62791fc98"
+        }
+      }
+    }
+  ]
+}

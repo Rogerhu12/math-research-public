@@ -401,3 +401,5 @@
 - [R935：真实闭壳面积射击、全几何余量与正材料密度整面积校准（逐点g仍待解）](results/R935-a-physical-area-correction-on-the-complete-marked-sphere-and-a-calibrated-material-density.md)
 
 - **R934补充（已证明）**：[两整个标记边界的Dirichlet下界与H1预算](results/R934-dirichlet-energy-of-the-two-full-marked-boundaries.md)。明确径向权、完整实Fourier边界与调和能量分解；仅必要条件。全角Haar目标的径向测试自动满足，不据此声称排除或存在。
+
+- **R934角权补充（已证明）**：[同一固定材料上两真实圈的角依赖能量测试](results/R934-angularly-varying-energy-tests-on-the-two-marked-circles.md)。径向Haar自动通过与其适用范围明确；真边界DN力给非均匀端标签的一阶改进、测试上界仅二阶变化，仍仅必要条件。
