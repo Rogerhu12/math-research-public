@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/open-before-C7-CNP-new-model-3110-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/open-before-six-head-CNP-bridge-3115-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/≤616824、b0≤23088、两NV头、µ0C40/1009分离、hatBN C88及真单位保；e207撤；JN C29/≤174、edaf整Gν0未返联合/cover/域尾冻。edaf仅12列/32九原及Pe首seed61首一已返。自由ξ20列/旧unit cubic头、六头固定二次、CNP五源quartic保。新[C7+CNP同λ四标量十原模型](results/R150-appendix-unit211-W-b0-f-zero-new-C7-CNP-same-lambda-four-scalars-and-ten-original-model.md)：C7=BoRe−BeRo=a0(δNo²−Ne²)+2λ[(γNe−δNo)Po−(γNo−Ne)Pe]，全四NP原普通标签/清ell⁴，≤7；非旧NS/PS/Nlow重命名，不倒Be/Bo。CNP≤4/C7≤7同Pjet普通差商后进真三均值首一λ²，四个norm/cross/mixed全十原回返，所有降头保。真qσ²保1,λ,σ,λσ四元，仅环境自由；原N1/NV/q2/几何单位仍保。新首派拟只四必要标量及全部新整域同k，good-k未付则留，不续任何旧尾；当前准备未执行。整f0/W/ISP开。
+W旧闭支/≤616824、b0≤23088、两NV头、µ0C40/1009分离、hatBN C88/真单位保；e207撤；JN C29/≤174及edaf未返联合/cover/域尾冻。自由ξ20列/旧unit cubic头、六头固定二次、CNP+C7同λ四标量十原模型保；新首次源准备未执行。新[六头常数理想的σ-free四次精确替换](results/R150-appendix-unit211-W-b0-f-zero-Gnu-zero-six-heads-sigma-free-quartic-and-exact-constant-ideal-replacement.md)：µ⁻⁴ΠNP按固定q*=ν²+4ν/5+22/175得完整R0/R1，保q−q*=2A3/7误差；六头零后R0=3ellM Pe常数+mM Po常数+3mMκ/ell No常数+4Pδell²B3，以旧unit3ellM替Pe；R1−3R0=3mM(1−3κ/ell)No常数，不倒后因子/不删No。普通Fµ有限幂身份消µ³给九原+全六头来源，常数理想和Fitt平方全厚度不变，未知空性不预记。下一完整f0新N双头普通覆盖/CNP+C7首派续，不设六头补算源，不续edaf尾；整W/ISP开。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 

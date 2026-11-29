@@ -1,14 +1,14 @@
 {
-  "message": "ISP: prove new full-NP C7 and same-lambda CNP-C7 ten-source model",
-  "parentCommit": "ed278f25d4bce5e1182f00010393df882d40f37a",
+  "message": "ISP: prove exact sigma-free quartic replacement in six-head Gnu constant ideal",
+  "parentCommit": "8843adab72f1790ce4c4e9fc157dec3d72c0456e",
   "rulesGitBlobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
   },
   "allowedPaths": [
-    "topics/invariant-subspace-problem/results/R150-appendix-unit211-W-b0-f-zero-new-C7-CNP-same-lambda-four-scalars-and-ten-original-model.md",
-    "topics/invariant-subspace-problem/notes/HANDOFF-before-C7-CNP-new-model-3110-8542.md",
-    "topics/invariant-subspace-problem/notes/open-before-C7-CNP-new-model-3110-8542.md",
+    "topics/invariant-subspace-problem/results/R150-appendix-unit211-W-b0-f-zero-Gnu-zero-six-heads-sigma-free-quartic-and-exact-constant-ideal-replacement.md",
+    "topics/invariant-subspace-problem/notes/HANDOFF-before-six-head-CNP-bridge-3115-8542.md",
+    "topics/invariant-subspace-problem/notes/open-before-six-head-CNP-bridge-3115-8542.md",
     "topics/invariant-subspace-problem/HANDOFF.md",
     "topics/invariant-subspace-problem/open.md",
     "topics/invariant-subspace-problem/results.md",
