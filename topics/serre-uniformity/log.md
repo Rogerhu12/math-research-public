@@ -160,3 +160,13 @@
 - 两共轭方向的等比恰s(ℓ(1+s)−ℓ(1−s))在Fp，和方向由固定六次根杀log；w^p/σw的负号及偶二项系数−1/j锁完整半截log，无q_p(2)遗漏。末多项式展开用Σbinom(i−1,j−1)=binom(m,j)，m非6倍数给准确次数；形式导数先保ζ²常系数，再用r₁^p=r₂，得到(ζ−ζ²)/((A+1)r₁r₂)单位。单根不排实际输入，原h0及椭圆Wieferich分支仍OPEN。全文纸面。
 - R1367已推ce707d1a4cd96c249301b600df36bf5fe9936d1b，父7e015abd62785d40e26c2e0c960648ba06c1d081，10:40:59Z真实pull、两README空diff、首次推成。H/open逐字前态归档，压缩旧摘要均由原文/前态保全。继续真实K₄指定行与R1369固定曲线解析秩/全层自然类群，主目标OPEN。
 - 本push规则：本地真实pull至 eac667da6e2c54d30e4364884e53455865cb1e8a（2026-11-29T10:52:47Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1369 固定四曲线解析秩与自然类群全层反向
+
+- root全文独核c1ba64794b85ae4095a538cde21e3a2efc92bf43，global全文独核PASS。亲读Cai–Chen–Liu正式§1条件(*)、§2.2 Theorem2.14及§3开首；不是三处须分裂的特殊Theorem1.2。2/3在四K均惰、N指数2，真阶O_K+6M₂全付；范数一水平C₃×C₂确含交换子C₃×V₄。root重读R1336§1真j商，几何度2、全部尖点映O、两映射均同源及真实六点非挠逐核，类数1的Heegner和无额外项。L(E₀,1)/Ω=1/6及真三同源把非零GZ导数送到M_d，不用数表或有限数值证。
+- 解析秩一的Gross–Zagier–Kolyvagin及−3扭三同源/二次和差给Sha(Q)、Sha(L)有限，O G在rank2群指数固定。中心−1的Sah论证同时杀H¹/H²、适用q|#Δ_k的全部高层。q处Frobenius值因D共轭不动：惰/连通侧的真实惯性首层负一升为全层负一，split另一侧由Hasse及有理二挠给a_q−1unit；再当地H¹零付本底严格条件。坏位先杀prime-to-q惯性，再固定好扩域及res/cores，统一阈值与k无关。
+- Sha的q部零后严格Selmer核准确为𝔮^max(k−h_q,0)/𝔮^k；本地特殊纤维群阶素于q，log整格为qO，G非挠付h_q有限。G原始性→模𝔮 Kummer像非零、全单位稳定→完整O模、Nakayama→全Vk；π^(k−s)G给全部映射的共同核/最大自然商。只断言自然可见商，不把高层全类群半单化。root重读R1346§4，首层单位逆否只需自然商非零，故q=p新入口确实能用R1349，未假p|B_p。
+- 亲读Burungale–Kobayashi–Ota Th1.1(a,c)、Lemmas2.2–2.3、(3.1)/(3.15)、Lemma3.15证明及Remark3.17(i)；根补明确H_f¹(Φ,T)=Ov_(−,0)原整格身份。任意P=nG的n²在log²/实高度中准确抵消；固定c_G非零只排固定分子分母，不能把非零值说成unit。v(log v−0)=1及v(1+1/q)=−1给准确2h_q；分母q处h=e−1、本征p处h≥1恰τ=0。没有变化q的共同h上界，主目标OPEN。全文纸面。
+- R1368已推d2c25514bd690f178b436c5fa1b81feaea9a8ff2，父eac667da6e2c54d30e4364884e53455865cb1e8a，10:52:47Z真实pull、两README空diff、首次推成。H/open逐字前态归档。10:55Z前后环境unavailable导致只读批次挂起，主动终止该批次后继续公开原文核验；未用PAT作connector参数或写文件，未作远端替代提交。10:58:37Z CLI恢复、工作树干净，继续正常真pull/push；根全文稿及全部已提交工作保留。
+- 11:01:11Z工作卷再次满，首次仅新H归档部分落盘，原H/open未改。对575个已跟踪干净旧归档及已关闭computations仅做非cone稀疏检出排除，Git对象/历史全部保留；读取旧文件用git show HEAD:路径，不重跑。
+- 本push规则：本地真实pull至 a4bcbf021764c9b8370056cb8b91c4601004bacb（2026-11-29T11:04:10Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

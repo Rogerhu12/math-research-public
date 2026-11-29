@@ -1,5 +1,7 @@
 # 结论索引
 
+- **固定四曲线解析秩与全扭塔自然类群商的精确长度（已证明）**：[R1369](results/R1369-original-Heegner-analytic-rank-and-exact-natural-CM-class-quotients.md)：一般CCL模曲线X_K(36)经真度2 j映射至M_d，conductor1 Heegner点映入±ζ^iG六非挠点，故四M_d解析秩1、Sha(Q/L)有限。充分大好q、任意𝔮|q/k≥1，h_q=v_q(logG)−1有限，Hom_Δk(Cl(L(M[𝔮^k])),M[𝔮^k])≅O_𝔮/𝔮^min(k,h_q)；Sah全层下降、q两侧及坏位都付，全部映射自动杀q上素类，最大自然可见商由G除点产生。q|B_r时h_q=v_q(B_r)−1，为旧分母商全塔精确上界；惰q的Rubin值非零且v_qℒ_M,q(1)=2h_q。同指标p本位首层非零恰原椭圆Wieferich条件，原Rubin临界两位行因此也适用q=p∤B_p。未得变化q的h_q共同上界。
+
 - **四个实际半点与无未知量的半截对数条件（已证明）**：[R1368](results/R1368-original-four-half-points-and-half-logarithm-condition.md)：原四半点的固定D4域H₂单位秩3；每个δ_S逐坏位为p虚单位，三U_j真单位且饱和只容d₀/d₁₂两个标量。实际奇p倍法完整常数给(c_j−1)ℓ(U_j)=−8r_jτ_R，τ_P=2τ_R。若原[p+1]G不落p²形式群，则同一个p上须ℒ_m((A+ζ)/(A+1))=ℒ_m((A+ζ²)/(A+1))及R1366的h(z)=0；首式全去普通费马商/未知单位，其导数在允许输入为单位。单根不排四个指定A，普通与椭圆Wieferich剩支全保留。
 
 - **R1367（已证明）**：[R1367](results/R1367-original-reciprocal-trace-and-full-ramification-interpolation.md)：倒数探针给Tr(X^(−p)H⊥)=R³VL₋，degL₋=N−1且两端单位；三根迹零逆公式恢复整个原f。判别点V参数锁s^(2k)L≡24L₋ mod(s−108)^m，第一层M±更有mod(s−108)^(m+1)，全部Cauchy插值系数显式。真两微分源xH₊=u^(4k−1)−w^(4k−1)、xH₋=u^(2k)−w^(2k)，给完整乘积及互素；原B_E插值后指定系数非零仍待。

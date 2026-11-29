@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：eac667da6e2c54d30e4364884e53455865cb1e8a**（2026-11-29T10:52:47Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：a4bcbf021764c9b8370056cb8b91c4601004bacb**（2026-11-29T11:04:10Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
-CLI正常；03:51Z中断/04:45:20Z逾期及06:58Z短断回执沿归档。08时满盘修复后运行环境重置清了临时objects；08:26Z新blob:none完整历史partial clone已复原本卷.git/objects，不再依赖临时卷。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
+CLI正常；11:03Z为腾空间，仅旧归档575个及已关闭computations从工作副本稀疏排除，所有Git对象/历史保留；缺旧文件用git show HEAD:路径。03:51Z中断/04:45:20Z逾期及06:58Z短断回执沿归档。08时满盘修复后运行环境重置清了临时objects；08:26Z新blob:none完整历史partial clone已复原本卷.git/objects，不再依赖临时卷。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-four-half-points.md)、[最新open前态](open-archive-2026-11-29-before-four-half-points.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-Heegner-natural-quotients.md)、[最新open前态](open-archive-2026-11-29-before-Heegner-natural-quotients.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -20,13 +20,15 @@ R1292及R1312–43的一般分支与四EDS完整结论沿open/索引/本次前�
 
 R1346/49原全部q类群自然商及inert q b_(q²)≡σb_q+qσb_(q²+q−1)modq²已付。R1351/53/55/57原r=p的全局偶单位/奇外积/自Hilbert、完整AH尾和同点横纵第二位沿open/原文；四点固定有限奇权组至少一条斜率单位且可取多组，FW.5原常数仍保全部高项。首导数、规范塔或斜率不代实际非零。
 
-[R1360](results/R1360-original-equal-index-three-fixed-Wieferich-alternatives.md)：原r=p完幂的真U_A/U_−1/U₂及μ₃交叉Hilbert，Steinberg准确给(D_A−D_c)Q_p⁻(θ_c)=0，c−1/2，θ_c=(A−ζc)/(A−ζ²c)。实际2/3/6扭分布锁D₂−D_−1=(3C/2)q_p(3)，消未知D_A得q_p(3)Q_p⁻(θ_−1)Q_p⁻(θ₂)=0。两固定范数一数乘法独立；保全部Wieferich支，未假其有限。
+R1360原Steinberg、μ₃ Hilbert与真2/3/6扭分布给q_p(3)Q⁻(θ_−1)Q⁻(θ₂)=0；两θ乘法独立不付联合非零，准确标量/域/阈值沿open/原文。
 
 R1361/63原ψ_p(A)/c_p=带号Bp、全部位/号及整K_p已付；原CK_p=T_h(X³)^p−W^(p+1)−Cq₃/4，W=−XYB_n、6T_h′=B_n、系数全显式。真Q六挠消q₃，原必要式T_h(A³)−T_h(8)=36A²(A³+1)T_h′²−1；t²=1+A⁻³的同CM Hasse为P_n(t)=0。完整pth与高导数条件保留，四点实际排除仍待。
 
 [R1366](results/R1366-original-three-isogeny-preimage-units-and-elliptic-second-digit.md)：原[√−3]三原像a_i³+3Aa_i²+4=0在同一固定H=Q(A_d[2])；各δ_i=ψ_p(a_i)/c_p逐位为p虚单位，∏δ_i=ψ_p(A)/c_p含全标量。固定饱和Std单位格锁唯一共同b，所有p位K_p(a_i)=−bQ_(p²)(u_i)，u_i=−a_i³/4。实际反标记给c=−9b；h(z)≠0迫c1及[p+1]G_d落p²形式群，L0亦迫后者；h0/L非零及椭圆Wieferich本身仍待。
 
 [R1368](results/R1368-original-four-half-points-and-half-logarithm-condition.md)：原四半点的固定D4域H₂单位秩3；每个δ_S逐坏位为p虚单位，三U_j真单位且饱和只容d₀/d₁₂两个标量。实际奇p倍法完整常数给(c_j−1)ℓ(U_j)=−8r_jτ_R，τ_P=2τ_R。若原[p+1]G不落p²形式群，则同一个p上须ℒ_m((A+ζ)/(A+1))=ℒ_m((A+ζ²)/(A+1))及R1366的h(z)=0；首式全去普通费马商/未知单位，其导数在允许输入为单位。单根不排四个指定A，普通与椭圆Wieferich剩支全保留。
+
+[R1369](results/R1369-original-Heegner-analytic-rank-and-exact-natural-CM-class-quotients.md)：一般CCL模曲线X_K(36)经真度2 j映射至M_d，conductor1 Heegner点映入±ζ^iG六非挠点，故四M_d解析秩1、Sha(Q/L)有限。充分大好q、任意𝔮|q/k≥1，h_q=v_q(logG)−1有限，Hom_Δk(Cl(L(M[𝔮^k])),M[𝔮^k])≅O_𝔮/𝔮^min(k,h_q)；Sah全层下降、q两侧及坏位都付，全部映射自动杀q上素类，最大自然可见商由G除点产生。q|B_r时h_q=v_q(B_r)−1，为旧分母商全塔精确上界；惰q的Rubin值非零且v_qℒ_M,q(1)=2h_q。同指标p本位首层非零恰原椭圆Wieferich条件，原Rubin临界两位行因此也适用q=p∤B_p。未得变化q的h_q共同上界。
 
 ## O1：原两jet及真实p进位
 
@@ -40,13 +42,11 @@ R1330–59原临界理想/disc、uᵀAu、三挠盖、全Gauss逆、完整primit
 
 R1359同一I_N、完整primitive/pth补与真三挠加法已付：A(−16)=−υ(a−7b)/3、B(−16)=3A²/2、υ³2；原被积多项式端值a⁴/9为单位，中央槽不因此非零。
 
-[R1362](results/R1362-original-two-critical-values-and-complete-Cartier-rows.md)：原F₁=Gᵖ(𝓑−b₄)，𝓑′=(1−z)^N(1−z/4)^M，b₁=−b₄/2、b₄=−4υ(a−7b)单位。d≥2恰两角色ℒ(𝓑ʳ)=ℒ((1−z)^m𝓑ʳ)=0，1≤r≤7、全部槽；原e与e0时K₄的尺度为16κ_e/X*与23040κ₄(1−x/4)/X*。两临界整商U/V及导数单位已付，Joukowski身份锁同一R1313输入；第四指定系数非零仍待。
-
-[R1364](results/R1364-original-trace-zero-primitive-and-fourth-Cartier-row.md)：H_I=π*TrH_b/3使原第四行的整个aω₄贡献与迹部分恒等抵消，余C(F₁ⁿω₂)=n(n−1)C(F₁^(n−2)H⊥ω₁)。H⊥=X²YZ S有六个p−1极，S在[−2N−2,N−1]；S=(T+16)S°且S°(−16)=−1/20736。κ₁新T⁻¹槽逐K_j准确抵消，原K₄=(3δ²/16)[T²ᴺ](T+16)^(m+2)B S°。端导数单位仍不代指定系数非零。
+R1362/64原两临界值与全Cartier双角色、真Joukowski回R1313、完整trace-zero H⊥及六个p−1极、T⁻¹ carry逐项相消沿open/原文/逐字前态。原第四K₄=(3δ²/16)[T²ᴺ](T+16)^(m+2)B S°，S°(−16)=−1/20736；所有pth补、相对尺度及实际端单位均保留，指定非零仍待。
 
 [R1367](results/R1367-original-reciprocal-trace-and-full-ramification-interpolation.md)：倒数探针给Tr(X^(−p)H⊥)=R³VL₋，degL₋=N−1且两端单位；三根迹零逆公式恢复整个原f。判别点V参数锁s^(2k)L≡24L₋ mod(s−108)^m，第一层M±更有mod(s−108)^(m+1)，全部Cauchy插值系数显式。真两微分源xH₊=u^(4k−1)−w^(4k−1)、xH₋=u^(2k)−w^(2k)，给完整乘积及互素；原B_E插值后指定系数非零仍待。
 
-当前：R1368 root/global全文核准；继续四半点有限log与原三同源h(z)的同p必要条件及椭圆Wieferich剩支。O1/global继续真gluing指定K₄：已知单位来自互补低迹，不代目标；纯平方/五次回R1313、低伴随回R1365均不重复登记。R1369固定四曲线解析秩及自然类群全层反向正在付外源/坏位，未当证明。10:23Z满盘修复完整保157660本地对象、本卷pack，不依赖临时objects。O4原Γ/MW/I/pI沿open。
+当前：R1369 root/global全文核准，继续真全局h_q界及同p有限log不容。O1继续原K₄指定和；高伴随相消/低伴随回R1365不重复登记。global转O4原I/pI/指定CM末像。10:55Z前后环境unavailable致只读批次挂起，结束该批次后继续远端原文，10:58:37Z本卷Git读写恢复、工作树干净；R1368先前已真推。10:23Z完整保157660对象的本卷重打包沿日志，不依赖临时objects。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 
@@ -62,7 +62,7 @@ R1306/10/11原Hurwitz末两像、Bernoulli进程条件下全球p^m饱和及H(−
 
 ## O4：actual格、完整MW与指定CM盘
 
-全部精确式及source/run沿open和[逐字前态](handoff-archive-2026-11-29-before-four-half-points.md)。R1233的59/71/83真rank与末列入像、cross及p47反例不重跑。原A≅Λ*、R=Aeven/Annq、I=(xbar,y)，R/(I,q²)=W/(η,b₀,b₁)，保inactive、原Λ及整条κ-socle。R1273真正末行是z₁∉其余行+pI，Γ/P°单位不代原像；R1307全DU=JV、DV=tJU−A保A与topV1。R1275/79非齐次Lamé与R1316原CM全主部保SS/Frob/λ极界，所有指定像/末period仍待。
+全部精确式及source/run沿open和[逐字前态](handoff-archive-2026-11-29-before-Heegner-natural-quotients.md)。R1233的59/71/83真rank与末列入像、cross及p47反例不重跑。原A≅Λ*、R=Aeven/Annq、I=(xbar,y)，R/(I,q²)=W/(η,b₀,b₁)，保inactive、原Λ及整条κ-socle。R1273真正末行是z₁∉其余行+pI，Γ/P°单位不代原像；R1307全DU=JV、DV=tJU−A保A与topV1。R1275/79非齐次Lamé与R1316原CM全主部保SS/Frob/λ极界，所有指定像/末period仍待。
 
 ## O3/O5/O6及永久边界
 
