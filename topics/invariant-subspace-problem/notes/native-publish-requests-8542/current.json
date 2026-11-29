@@ -20,7 +20,7 @@
     "S0源码96b6e5e及输入4594e94已全文读核，源与输入保持原字节；作者静态AST140，数学0预执行、无import/试gcd/选根。此前纯模型已推741ad39d。",
     "全4真row/mean/PN、16普通基乘积与8源真实den全部先成；FA1/FB1仅正乘h/k的必要源，剩下同Vi三矩+完整Nzero。7旧support不加F/4−t⁶/未知cross头。",
     "固定QQ[t]全8生成，常数1或唯一字面W^degg；普通基/原源/真实den和正幂DAG全返才闭合，余必要scheme全保，巨大全乘子不展开。120s/1GiB/外135，唯一目标调用。",
-    "自有分支课题外workflow invariant-subspace-8542-native-publisher.yml扩展为先真实partial pull/规则检查/逐条git push，再从返回发布commit唯一运行准确源；数学前再实际pull核两README。无用户PAT存储，无旧数学重跑，actual待。"
+    "发布run46322220369/job141532718525于23:14:33真实pull核两README后遇NFF，立刻pull/rebase因runner缺Git提交者身份失败；尚未push且数学0启动。现将session身份补到每个git -c，继续真实pull/rebase/push；不改数学源码/输入/预算。修复/失败完整小回执保，源码登记成功后才唯一调用。"
   ],
   "files": [
     {
@@ -35,7 +35,15 @@
     },
     {
       "path": "topics/invariant-subspace-problem/notes/2026-11-29-two-pair-Szero-positive-eight-first-request-8542.json",
-      "blob": "f9ea6cea0051fa506ee2a118012b7de944b6dbb3"
+      "blob": "0e26cfe47e622dfad962d1097d091e80adb537f4"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-29-native-runner-publication-driver-8542.py",
+      "blob": "448dcb869876190c6f73b074f7487ab41229838e"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-29-native-publisher-nonfastforward-rebase-identity-repair-8542.json",
+      "blob": "6f5b2734ffdc46e9f4063e84748c9d3dffa160bd"
     }
   ],
   "firstRun": {
