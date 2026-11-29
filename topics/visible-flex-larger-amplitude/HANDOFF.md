@@ -37,10 +37,10 @@ root于2026-11-29 08:39:28 UTC实际git pull --rebase至`fa7c4644ffd493120ca390d
 <!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull b323625b80d6668175bbbff4ade5c657130741f7
 <!--run100-screened-physical-two-rim-tori-->100 [实测](notes/run100-screened-physical-two-rim-tori-46234388745-1.json) 双README真pull e64d795365f89259d7348693649e9fc7e1ecaad1
 <!--run110-continuous-material-dwell-torus-->110 [实测](notes/run110-continuous-material-dwell-torus-46241134473-1.json) 双README真pull 2f0c0ec7641c5db5d94156c37565dcf0a2bcb771
-<!--run104-real-marked-area-and-shear-->104 [实测](notes/run104-real-marked-area-and-shear-46239025509-1.json) 双README真pull 24fcd2b52439077aad93e57f59b65c29040cf831
 <!--run102-physical-cartesian-response-tori-->102 [实测](notes/run102-physical-cartesian-response-tori-46237795502-1.json) 双README真pull efcdd49f35fa68ff2c43fa8cd9245776f54cf5d0
 <!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull c8d47d8855d620a5ae61ad0323893c6700e3a930
 <!--run108-retained-four-mass-torus-->108 [实测](notes/run108-retained-four-mass-torus-46240685107-1.json) 双README真pull 641ec8c91e3062279610ec7dc6f467985d78d263
 <!--run91-positive-packet-periodic-cauchy-->91 [实测](notes/run91-positive-packet-periodic-cauchy-46226665358-1.json) 双README真pull 70481cf18802bba805fd517a85dac000bed5745c
 <!--run94-central-cylinder-free-disks-and-shoulders-->94 [实测](notes/run94-central-cylinder-free-disks-and-shoulders-46230662285-1.json) 双README真pull fc7a7ee8decd3b63dbce2baa06c069e05754473f
 <!--run109-true-anchor-covariance-torus-->109 [实测](notes/run109-true-anchor-covariance-torus-46240787162-1.json) 双README真pull 23ab09a5c869e241f810891bfb97e0f19fef878d
+<!--run104-real-marked-area-and-shear-->104 [实测](notes/run104-real-marked-area-and-shear-46239025509-1.json) 双README真pull 113cc2cfb7664f80626bc52da0f624948438d8cb
