@@ -77,3 +77,7 @@
 ## Run94：完整周期中央与自由两帽四肩联立
 
 [首次实际完整交付](../computations/run94-central-cylinder-free-disks-and-shoulders-delivery.json)，8科学输入：R885连续参考、新固定同一C²位置代表、两自由rectifying disk、四肩、整13图/双Darboux period/跨两真帽闭路、完整solver/launcher/参数。实际原F0、period、几何primitive始终固定，真实六jet用Cartesian多项式与完整链式导数；帽ODE仅定节点，实际帽及导数用同一有限C²多项式。四独立原worker、三层10/18/35非线性相、native+doubled19/35/69完整核查，60逻辑报告84整网不缩。原五源prepared身份留存无实际run；发布时真实run待官方观察。没有强加已排scaled fan或旧帽姿态，也未移用raw guide reach。
+
+## Run98：两真边调和配准与实际存储映射的全域可逆保证
+
+[完整42科学输入](../computations/run98-harmonic-two-rim-registered-torus-delivery.json)。96真实C²物理位置不变，实际调和measure/两rim通量/模数/扭转/Green及同一F0全Gram共同返回，含全部过渡。实际map以径五次B样条×周期Fourier存储；从每个真实IEEE系数/结点作精确有理导控制，真实二进制缩放向下取整至位移∞导≤49/50，固定开collar且全平面提升为恒等加收缩，保证整个材料diffeomorphism与同一图像。缩放后的真实Gram才是结果；浮点det/算子数另记。原18阶段、三固定17/33/65、单固定物理场只加密材料、另完整物理表示加密、207相21整网不缩。原物理reach/嵌入失败不因配准消失。
