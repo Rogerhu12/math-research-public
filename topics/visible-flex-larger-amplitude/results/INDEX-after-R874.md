@@ -223,3 +223,7 @@
 ## Run105自然末态 — 全原预算与不同有限初度量
 
 [完整末态](../notes/2026-11-29-run105-natural-polynomial-core-and-whole-torus-terminal-conclusions.json)，40667B/Gite51925e2425df1697d95bea930224f30fc1a248f。官方run46235375156/1/job141260114627 success07:39:10Z，科学2748 exit0；18stage7成11错、三末整网0/7/5，全部未齐69真几何相，未发布的精确相数留null。中长整g4.97116/5.19814、曲率23.1189/12.6034及逆normal弦13.6311/10.0633失败。原112/160/240/352 core是四个实际有限donor/各自F0，误差7.9497e−7至4.9963e−9；352末整sheet另测3.7315e−9。core连续r≥.181818只限两sheet。完整原源参/run/所有末网与stdout/receipt/summary整身份保，不把端矩69相替成完整几何69相。
+
+## R918 — 新初g的真实右刚肩锁楔与末帽弦矛盾
+
+[完整证明](R918-a-rigid-shoulder-characteristic-wedge-forces-an-overlong-terminal-cap-chord.md)，19555B/Gitd6ea810a1fe4b1cbf5afd0d4754ea214372434c6。原全径刚collar经flat guard真母线传初值，再ξ⁷退化partial-Legendre自举Vξ=O(ξ⁸)、能量O(ξ⁹)消7/ξ，以实际ζ特征两侧内锥锁真ψ=1.05、u=L−.47。S<1.327，两边ζ>1.42/1.35；真cap足E处ψ>.55与正f位移、G下界给末平方弦超过.47²+.002。仅精确C²、保原g/整径刚collar/指定帽，无近等距稳定断言。同步更新R915末范围14174B/Git588cd095044223cb5484d0fb2af3061ec9b0d509；113全部prepared无run。

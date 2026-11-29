@@ -129,3 +129,7 @@ root通读13502B，核整平台严格θ0变化、所有cap真实E_L原像、中�
 ## 2026-11-29 — Run105自然返回完整保留
 
 root独立核官方source8843adab、attempt1/completed-success；完整40667B末态记录保原18、三冻、三末域、全mesh identities及原两端独立观测。真实stage7成11错、整网0/7/5、整g4.97/5.20未过。更正早期coarse~8e−7与末352~4e−9的范围：原物理donor/初g不同且探针网亦不同，不构成同一输入收敛。104295B stdout/1316849B receipt只保完整身份不取内容。自然结束后仅移HANDOFF活runner行，原note/全部source与预算不动。
+
+## 2026-11-29 — R918新初g上的全精确肩障碍
+
+root完整核19555B：Legendre各项符号、m=7低阶系数/方程自举与能量、严格侧界全内锥延拓、真实softened ζ两侧容量、actual E而非mouth ψ、正f/G及末有理平方弦>.002；metric另独立复核。R915同路径仅范围末段更新，原结论保。R920真实换帽/R921完整三维转移继续。105末态已恢复CLI实推62b99eb6，实际pull08:29:15；本次执行环境与V8先后重置后重建独立partial clone，所有API只准备对象，未冒pull或绕过删除拒绝。
