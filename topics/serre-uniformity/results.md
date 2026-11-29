@@ -1,5 +1,7 @@
 # 结论索引
 
+- **固定任意有符号二挠域的最终五域与有效异域界（已证明）**：[R1293](results/R1293-original-fixed-signed-two-division-field-and-effective-disjoint-discriminant.md)：p≡1(3)且任意j，异域k_N≠k₂有p≤(C₀|D₂|²⁴)³¹⁰。固定任意实或虚k₂后，大p仅余k_N=k₂为−11/19/43/67/163五个类数一域；不要求D₂奇。关键是原三轮换二挠与惰性相位迫真局部好扭的a_q为非零奇数且p|a_q；q=p单列。变化D₂及五域本身仍开。
+
 - **变化商域的小类群指数子支统一关闭（已证明）**：[R1292](results/R1292-original-small-class-exponent-branches-and-odd-class-quotient-growth.md)：full N且h>1时，预先固定r₀的expCl|3·2^r₀或expCl=5子支有绝对p界，无效但无条件。EV/属论给m·2^{r(ω(D)−1)}≫D^{1/6−ε}；m=D^{o(1)}时liminf r/logloglogp≥1/(3log2)。保h=1、变化r与其余增长类群，不以有限表代全域。
 
 - **固定K₄消类与原Gaussian同角色三盘界（已证明）**：[R1291](results/R1291-original-fixed-K4-Artin-line-and-Gaussian-three-disk-bound.md)：除五个固定K₄(O_H)阶的有限素因子，同χ=ω⁻²的原二商包只有一条全局同态线；p≡7(12)、B_(p−3)good时，raw偶常数与奇三次项皆单位，故Gaussian至多3原粗盘。c=0包必非零；固定域约束全部±1分母，c≠0时与旧单位域同步筛给1/p²及(3p²−2)/p⁴。Fermat三边给同χ有限三重对数行；不假CM对照行非零，whole盘与变化域仍开。

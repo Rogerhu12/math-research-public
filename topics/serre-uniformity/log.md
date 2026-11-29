@@ -554,3 +554,9 @@
 - 根亲读Heath–Brown原作者上传全文Theorems1/2及证明，确认固定r与无条件非有效边界；全读R63十二次幂及全部同余类(63.4)，在有限域集上取最大值。亲开Ellenberg–Venkatesh作者PDF§3.3 Proposition2，核平方自由radicand到基本判别式，逐式合Siegel、精确2-rank与奇余商，手核Stirling反演和两个liminf常数；未使用HB可疑OCR变r尾句或EKN条件全表。修正qquad排版及r₀=2范围，保h=1例外。无数学程序执行。
 - 上一条R1291已真实推送045251de9d8f5600320043fc89d7bf20e376a332；此前真实pull ccfbea67bc07b1fabfecfd1f73c51dbcf10c39f6（2026-11-29T02:10:20Z）、292f9b1069e7189734a9aa4575ae4a09236206fe（02:10:34Z）、9868a91ccc751d22ead468346c7cc035127fd0ad（02:10:46Z）、94edcfe087187f8d46920d4756bfa85b864f85c3（02:10:59Z），两README差异均为空；三次并发非快进/锁ref拒推均立即rebase并推至成功。
 - 本push规则：本地真实pull至 4bf7950d6adf6ee70126c69b9c81393bf1413171（2026-11-29T02:17:09Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1293 固定任意有符号二挠域的最终五域与有效异域界
+
+- 根亲读候选全证，并核R1271导子判别式D_H≤16D₂³、R1277奇处惯性论证不依赖D₂奇以及D_N≤8D₂；逐式核Tate的μ₂固定点、阶四二挠换位、真实Q_q二次好扭与Hasse。亲开Kadiri–Wong修订PDF Theorem1，确认任意Galois数域、任意共轭类、无判别式阈值的310指数；核加√6避2/3、两次判别式常数及q=p单列。以R63和真实导子二三次商完成固定域剩余集合，未把五域本身称为关闭。同步改正H中R1290压缩句的Fℓ记号；无数学程序执行。
+- 上一条R1292已真实推送9d9d2010e55681fdcc74611b83c674b8f0306a6f；此前真实pull 8ad662f6b1953233e167072e51fe2e38f195ae1f（2026-11-29T02:16:55Z）、4bf7950d6adf6ee70126c69b9c81393bf1413171（02:17:09Z），两README差异均为空；一次并发ref拒推后立即rebase重推成功。
+- 本push规则：本地真实pull至 10b250895f1d37cce599baec8448ed43222963b4（2026-11-29T02:26:38Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

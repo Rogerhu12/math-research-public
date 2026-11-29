@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：4bf7950d6adf6ee70126c69b9c81393bf1413171**（2026-11-29T02:17:09Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：10b250895f1d37cce599baec8448ed43222963b4**（2026-11-29T02:26:38Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 会话环境曾失联及磁盘满，已保全候选并将本会话partial clone移至/tmp；原路径仍可用，全部经过沿log。root管main，代理只写candidate；数学程序仅公开Actions，本地只文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，非快进立即rebase重试。
 
@@ -46,9 +46,11 @@ R1271全模2为S3，反圆分三次导子仅1或2且保单位像；纠缠分母�
 
 R1287五固定S3域Cl(H)[p]=0且实际CM单位模p成Std，全部p>37无指数例外；唯一同一c给[x_F]=c[x_A]及[1−x_F]=c[1−x_A]。l(u)=(u^p/σu−1)/p的迹等式固定首提升；c=0、b=0与trace退化全保，不由模p²同余推CM。
 
-R1288固定五域Gaussian仅x̄=1/2与一quartic twist；除b≠0、Trb=q_p(2)=0外至多一原粗盘。c≠0固定单位Kummer给分母两相位筛；c=0的小q排除不假存在性。R1290原c=0的Fermat切线给唯一c₁及真实p³迹方程；Gaussian c₁Trb=4Q₂、v_p(j−1728)≥4，Trb=0且Q₂≠0全排。c₁=0正分母仍须ℓ≡1(mod p²)或p为Fp次幂；完整原公式沿两文及本H前态，不能由密度排空。
+R1288固定五域Gaussian仅x̄=1/2与一quartic twist；除b≠0、Trb=q_p(2)=0外至多一原粗盘。c≠0固定单位Kummer给分母两相位筛；c=0的小q排除不假存在性。R1290原c=0的Fermat切线给唯一c₁及真实p³迹方程；Gaussian c₁Trb=4Q₂、v_p(j−1728)≥4，Trb=0且Q₂≠0全排。c₁=0正分母仍须ℓ≡1(mod p²)或p在Fℓ为p次幂；完整原公式沿两文及本H前态，不能由密度排空。
 
 [R1291](results/R1291-original-fixed-K4-Artin-line-and-Gaussian-three-disk-bound.md)：除五个固定K₄(O_H)阶的有限素因子，同χ=ω⁻²的原二商包只有一条全局同态线；p≡7(12)、B_(p−3)good时，raw偶常数与奇三次项皆单位，故Gaussian至多3原粗盘。c=0包必非零；固定域约束全部±1分母，c≠0时与旧单位域同步筛给1/p²及(3p²−2)/p⁴。Fermat三边给同χ有限三重对数行；不假CM对照行非零，whole盘与变化域仍开。
+
+[R1293](results/R1293-original-fixed-signed-two-division-field-and-effective-disjoint-discriminant.md)：p≡1(3)且任意j，异域k_N≠k₂有p≤(C₀|D₂|²⁴)³¹⁰。固定任意实或虚k₂后，大p仅余k_N=k₂为−11/19/43/67/163五个类数一域；不要求D₂奇。关键是原三轮换二挠与惰性相位迫真局部好扭的a_q为非零奇数且p|a_q；q=p单列。变化D₂及五域本身仍开。
 
 ## O4：actual格、完整MW和指定CM盘
 
