@@ -357,3 +357,5 @@
 - **Run96 官方自然终态**：[完整终态记录](../notes/2026-11-29-run96-consistent-prefix-rotating-torus-official-terminal.json)，18真物理失败/19整输出身份，未返冻结/终网和科学exit保持未知。
 
 - **Run98 官方自然终态**：[完整终态记录](../notes/2026-11-29-run98-harmonic-two-rim-registered-torus-official-terminal.json)，18真阶段失败，真实lip/phase与两rim原报告完整保，未返后缀未知。
+
+- [R946 完整厚闭环面、真实整环帽和两侧曲肩](R946-a-closed-thick-torus-with-an-exact-bent-annular-cap-two-incident-shoulders-and-one-remaining-metric-component.md)：全t reach≥1、held>7.32、D0<32.2/握>7.9/δE>1.44，同一场两Gram全付；gss明确大误差，同帧任意s依赖平截面亦不能补。

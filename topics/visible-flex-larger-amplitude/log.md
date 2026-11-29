@@ -403,3 +403,9 @@ R945完整29776B证明：新固定真实径向输入、两实际帽脚/臂矩、
 98 source0aa59b415be0886efc0738f207ecf7873f2cbab7、run46230827947/job141246010903官方11:55:04 cancelled；PID2579原exit仍null。42原输入实绑、原note86186B/6cab52ab45d3016ca629c4c5a608457d86945e26b28a7709779ae7305912c1c0保19完整报告身份。18原阶段全 numerical_failure（14负hull、4正五弧密度不可表），实际lip1/phase.5或.875字段与原两同标签Gram-row错误不同，逐项完整保留。0固定/最终69相/网身份已返，另固定base与完整重离散比较未返，不用96状态反填。
 
 本条公共Actions真实CLI pull于2026-11-29T12:18:40.753086+00:00至2c6953a72eeb04b872eb71f738a45fa1836cd6eb后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R946-complete-thick-torus-and-unpaid-longitudinal-metric — Astra-larger-e4e2a2bf-20261126
+
+R946完整21139B：实际两material periods、frame/position闭合和中心3.2法盘/真实2.16闭profile的组合证明全t reach≥1；完整初/末D和最左支撑给held>7.32、固定开握>7.9及含反射Hausdorff下界>1.44。同一C²强连续场全guu=1/gsu=0，完整annular cap和两侧.10真实曲肩三Gram等于原g，但另一纵向因子W0−Wt>.63，不能由重采样趋零。即s依赖同帧平profile亦因单位速度/mixed迫κV=0、直段端点迫V=0，最后非零m的补坐标周期矛盾。root完整审阅真实中心/截面法管、宏观界、两端jets和限制。
+
+本条公共Actions真实CLI pull于2026-11-29T12:18:43.722383+00:00至7148210a31c6acef5960849d8a693b116c5bda95后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
