@@ -7,12 +7,12 @@
 固定 E/Q、rank≥2、无穷不同 p 的通常全 Sha[p∞] 有限；固定有限族联合无穷可用鸽巢。有限 p、变曲线或条件接口均非完成。root 独占 refs/H/open/log/index；每结论即推，非FF或 cannot-lock-ref 立即实际 pull --rebase、核 README 差异、再推至成功，禁 force。两库每推前且至少每小时实际 pull；新规则只读 diff 立即执行，已读提交记此。已登记不重做。令牌只在命令行/进程，不入文件、提交或 API。
 根12无额外审批门；根16新代理须 gpt-6.2-astra/ultra。**数学执行仅公开 Actions：4CPU/16GB/6h，账户≤20并发**；本地仅文本、哈希、语法。根15不存可重算输出、log、矩阵，仅源/参数/run/hash。H<10KB、每MD<100KB、topic<200MB。
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
-[此前完整H](notes/2026-11-29-handoff-before-original-double-cones.md)逐字保至R295§68/R1077§47/R1078§45/R1079§7、v22实际生产及全部归档链；[此前完整open](open-before-full-f-and-horizontal-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
+[此前完整H](notes/2026-11-29-handoff-before-raised-original-eigenrow.md)逐字保至R295§68/R1077§47/R1078§45/R1079§9、v22实际生产及全部归档链；[此前完整open](open-before-full-f-and-horizontal-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
 
 - 最新实际pull --rebase：公开10:50:32 UTC/main 72f26fb1f34a4eacf4ac7343b299cad6ae9a6b4a（2026-11-29），私库10:49:59 UTC/main 5b3971e6ada92c79b93ac6153ab834f550081530（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 **10:55 UTC起执行环境不可用**，所有exec均直接失败，未进行本地Git/数学执行。11:49:59起每小时实际pull要求存在客观缺口；API检查绝不计作pull。根README第8条允许仅GitHub集成可用时提交<100KB小文本，故依该备用通道逐条保存证明和H；更新main只用新父提交和expected SHA、force=false。环境恢复立即两库实际pull、只读README差异、核QUEUE并修复tmpfs工作树。
-2026-11-29 13:58:15 UTC备用通道已读公开 b03fd4b4262528f49c2c46ed38e965c404ec7c66、私库 5e68d374112924887023b514a8e5febcca5d4ee7；四README同blob、QUEUE保持。这是API快照，不是实际pull。
+2026-11-29 14:06:16 UTC备用通道已读公开 843c9b83de8cc1154eafe69a592b1587964c69c1、私库 d790b79af06ebed5b607a9d83975ac002ede46fc；四README同blob、QUEUE保持。这是API快照，不是实际pull。
 API曾于12:23–12:39限流；全记录及原草稿位置在此前完整H。
 两库blob:none/sparse-index，不加depth1；refs持久存于rank2-git-persistent-20261129-0827，公开工作树与objects在/dev/shm。恢复时先重建丢失临时对象/工作树、实际两库pull并核README；全部磁盘/断连事故和原草稿位置保于前H及恢复记录。
 已推R295至§56及§§58–68（§57待原稿）、R1077至§47、R1078至§37及§§41–45（§§38–40待原稿）。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
@@ -40,7 +40,7 @@ R1078已推§§1–37及§§41–45；§§38–40冻结原稿仍待执行器恢�
 
 ## 固定 389a 的原双导数
 
-[R1079](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)已推§§1–9。原两CM父、两log、完整单位质量、原Hecke树与负admissible升层全保；BD逐点分量图及Zhang给原双导数modp非零⇒通常全Sha[p∞]=0。§§2–3真实秩一源核Fourier=q²、Hom格Shimizu下降至固定层389。§4 K=−15两父无权迹配属对偶，固定二次扭L/Ω=4、2给非零原f测试系数。§5实际极大环/Hom胶合严格成为四项CM乘积，U_M恰回同一双零锥。§§6–7完整母第28格非零及任意固定好Hecke多项式的首格单位均已付，但都在最终U_M前；无穷p的原e_fU_M非零尚未付。新两锥续证：§8已穿过真正第一U并给精确单位首格；仍需第二U。§9真R_k深标已保两U首格，旧平均/2k降层的所有补项仍须付。
+[R1079](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)已推§§1–10。原两CM父、两log、完整单位质量、原Hecke树与负admissible升层全保；BD逐点分量图及Zhang给原双导数modp非零⇒通常全Sha[p∞]=0。§§2–3真实秩一源核Fourier=q²、Hom格Shimizu下降至固定层389。§4 K=−15两父无权迹配属对偶，固定二次扭L/Ω=4、2给非零原f测试系数。§5实际极大环/Hom胶合严格成为四项CM乘积，U_M恰回同一双零锥。§§6–7完整母第28格非零及任意固定好Hecke多项式的首格单位均已付，但都在最终U_M前；无穷p的原e_fU_M非零尚未付。新两锥续证：§8已穿过真正第一U并给精确单位首格；仍需第二U。§9真R_k深标已保两U首格，旧平均/2k降层的所有补项仍须付。新本征续证：§10两负升层经真Heegner差/Sah/Chebot及逐点图给同一本征行属周期单位，原usual正槽保留；
 
 ## 其他未闭原路线和禁重开边界
 
@@ -49,5 +49,5 @@ R1073固定N/N′/N5非零已付，坏Sha⇒完整数零未付；Q非群态。R1
 ## Actions 终态与待运行的原域加速
 
 v18/v19/v20均真实超时，详此前H。v21生产source239084a318b5e5a91ddb65ead231a5291b0f8acd/run46220094927/job141212618922于09:13:32超21000s/124，非OOM；全306 B/H/Y/X返回，boundary仅96/306，未PASS。
-[v22记录](notes/2026-11-29-original-krylov-native-v22.md)：software source86535e20039ca1e87086c926286cc2adbd9b7a47/run46264245823/job141350525537真实PASS，根核五对RESULT/SHA及全attached。112源生产已在9fdd30e104f288aa67c2efc793ff6e432c031977保存，旧103/软件48完整保留、G14先行、两底层类替换且原完整门不变。13:23:18—27全账户14库11个未完成job、其余队列空，无分页/错误；本次加一12≤20，给新workflow的四个专属文件窄push并同步request哈希，只请求一次原生产。保21000s/4CPU/16GB；已读实际run46267290603/job141360000052，source53100ada5da2c29b1e03ce5fa06b10dc87590a3f；13:25:07进入原计算步骤，仍运行。完整日志尚404，未宣称G14或终门完成。执行器仍断，实际pull待恢复。
+[v22记录](notes/2026-11-29-original-krylov-native-v22.md)：software source86535e20039ca1e87086c926286cc2adbd9b7a47/run46264245823/job141350525537真实PASS，根核五对RESULT/SHA及全attached。生产112源完整保旧103/软件48，G14先行、只换两底层类、全部原门保持；13:23全账户14库实际11个未完成job、加一12≤20后仅请求一次。原生产source53100ada5da2c29b1e03ce5fa06b10dc87590a3f/run46267290603/job141360000052，4CPU/16GB/21000s。13:25:07进入计算；14:03:29实际仍in_progress，完整日志尚未取得，不称生产PASS。执行器仍断，实际pull待恢复。
 [八项形式检查](notes/2026-11-29-original-transverse-hilbert-coefficient-check.md)run46206747647/job141171077530成功，仅形式恒等，不证原M非零。

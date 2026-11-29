@@ -292,3 +292,7 @@ K=−15的两个父均权一，靶属周期由两固定二次扭的精确L/Ω=4�
 ### 2026-11-29 13:58:15 UTC — R1079 §9
 
 实际389局部子环R_k使两个原U后的指定首格为单位；同时算出真正旧平均逐单位壳为389^(−2k)倍完整原壳，及U_389^(2a)逐格回R_(k−a)。其余局部陪集仍在，深标首格不等于原本征读数。 [全文](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。单结论即推；备用API公开b03fd4b4262528f49c2c46ed38e965c404ec7c66、私库5e68d374112924887023b514a8e5febcca5d4ee7，四README/QUEUE保持；实际pull待执行器恢复。
+
+### 2026-11-29 14:06:16 UTC — R1079 §10
+
+先从固定属周期经逐点分量图得到真实389r Heegner差；Sah与反射平方Kummer选择在全部CRT条件下检出同一类，再由逐点有限图给原剩余本征行在389rℓ的属周期单位。新增两处有理H¹均零，保原通常正Selmer；不搬用消失Euler因子。 [全文](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。逐点原文4.8–4.10及8.1、Howard1.7.4已实读；不以属差/符号块替代原无权槽。单结论即推；备用API公开843c9b83de8cc1154eafe69a592b1587964c69c1、私库d790b79af06ebed5b607a9d83975ac002ede46fc，四README/QUEUE保持；实际pull待执行器恢复。

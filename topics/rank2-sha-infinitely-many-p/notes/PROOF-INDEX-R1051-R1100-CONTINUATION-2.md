@@ -145,3 +145,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1079 §9：真实双零锥的深389首格与完整旧投影
 
 **已证明。** 实际389局部子环R_k使两个原U后的指定首格为单位；同时算出真正旧平均逐单位壳为389^(−2k)倍完整原壳，及U_389^(2a)逐格回R_(k−a)。其余局部陪集仍在，深标首格不等于原本征读数。 [完整证明](../results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。
+
+### R1079 §10：两负admissible升层的真属周期单位
+
+**已证明。** 先从固定属周期经逐点分量图得到真实389r Heegner差；Sah与反射平方Kummer选择在全部CRT条件下检出同一类，再由逐点有限图给原剩余本征行在389rℓ的属周期单位。新增两处有理H¹均零，保原通常正Selmer；不搬用消失Euler因子。 [完整证明](../results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。

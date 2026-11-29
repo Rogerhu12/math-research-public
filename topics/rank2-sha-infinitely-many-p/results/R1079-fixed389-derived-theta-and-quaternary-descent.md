@@ -299,3 +299,21 @@ $
 
 最后，普通 $U_\ell$ 在这批核中真正需要的尺度也可以逐点复核。在 $0\le a\le k$ 时，$U_{\ell^{2a}}U_M\mathcal D_k$ 的壳条件迫 $\ell^a\mid Z$，因为 $K_\ell$ 未分歧且另一项已被 $\ell^{2k+1}$ 整除。换 $Z=\ell^a Z'$ 后，所得全系数正是 $U_M\mathcal D_{k-a}$，其中较浅格的胶合须用真正 $\ell^{k-a}\bmod\delta$，而不擅作一。此等式同时保留两真实 $q$ 零锥，因为有理单位 $\ell$ 不改两角且齐次行列式按原整式除以 $\ell^{2a}$。相应奇步 $U_\ell^{2a+1}$ 在 $a<k$ 时仅含 $\ell$ 倍指数（范数的两项阶的奇偶不同）。所以已得未平均真实双零锥的首个特指单位，而当地旧投影或 $2k$ 次降层才回到原通常全 $\Sha$ 读者；上述首格本身没有支付其余 $\ell$ 标记补项。
 
+
+## 10. 两次负的 admissible 升层上实际属对偶周期的单位
+
+令 $K=\mathbf Q(\sqrt{-15})$, $H=K[1]=\mathbf Q(\sqrt{-3},\sqrt5)$, $V=E_{389}[p]$。原两父的真属差记为 $D_\psi=x_0-x_1$。取 $p$ 为足够大的原普通素，避开初始 Gross 周期 $P_\psi$ 的固定分子分母；由§4 的两 rank-zero 扭及 Gross 定理，$P_\psi$ 在 $\mathbf F_p$ 非零。以下不把该周期原样搬到任何提高的等级。
+
+取负 admissible 的素 $r$ 惰于 $K$，在 $V$ 上 Frobenius 共轭于 $g=\operatorname{diag}(-1,-t)$, $t=r\bmod p\notin\{0,1,-1\}$。用同一原剩余系统的模 $p$ 互反，在不定判别式 $389r$ 的 Shimura 曲线取两带同一方向的 CM 点，真差 $D_\psi$ 自带零次数。将它用真实的 $r$-升层商及 Kummer 送到 $z\in H^1(H,V)$（取原剩余域结构，若写系数扩张则逐分量取）。$(r)$ 在 $K$ 为主理想，故在 $H/K$ 全裂。选定同一 $r$ 上方素和特定分支，Zhang §4.2、式 (4.10) 的逐点特化给 $\operatorname{loc}_r z=u_r P_\psi\ne0$ ，$u_r$ 为单位；这只用两点的线性差。原 BD §5.14–5.18 的两个分支任一所取相应端点均给同一单位归一。因 $H_r=K_r$、$H^1(\mathbf Q_r,V)=0$，非平凡 $\operatorname{Gal}(K_r/\mathbf Q_r)$ 在整个 $H^1(K_r,V)$ 上作用为负一。令 $s=\operatorname{Fr}_r|_H$，它阶二且生成所选位的分解群。则 $z_-=(1-s)z/2$ 的该处限制仍非零。
+
+先定辅助 $q_1,q_2$，使之满足原两条模 $p$ Kolyvagin 合同与角归一，且按需要将任一预定有限算子之好素略去。令 $b$ 为尚需在 $\ell$ 上规定的固定互素模数，素因子仅来自 $15,M=q_1q_2$ 与预定有限算子（均与 $p,389,r$ 互素；若有限算子依赖 $p,r$，其导子须仍避开这三个素）。选择 $\ell$ 的模 $b$ 可逆类，使 $\ell\equiv r^{-1}\bmod 15$，同时满足稀疏壳所需 $\ell$ 在 $15Mm_*$ 的值。特别先令 $r_0=N\beta\equiv-389\bmod15Mm_*$，则可直接取 $\ell\equiv r^{-1}\bmod15Mm_*$。令 $L=H\mathbf Q(\mu_b,E[p])$。$\mathbf Q(E[p])$ 的最大阿贝尔子域为 $\mathbf Q(\mu_p)$，其同 $\mathbf Q(\mu_{\mathrm{lcm}(b,15)})$ 交为 $\mathbf Q$。故可取 $\operatorname{Gal}(L/\mathbf Q)$ 中一元 $x$ 同时满足模 $b$ 的条件、$x|_H=s,\ x|_V=g$。在 $L/H$ 的群中可取中心标量 $-I$ 且在圆分因子上恒等；Sah 引理给 $H^1(L/H,V)=0$。所以 $z_-|_{G_L}$ 非零。其像为 $V$ 的一个加法子群，受 $\operatorname{Gal}(L/H)$ 的全 $\mathrm{GL}_2(\mathbf F_p)$ 作用，故满 $V$。若商的系数曾扩张，取一个使 $r$-定位非零的 $k_0$-线性坐标，所得同论证已足。
+
+取含这些 cocycle 及其 $\operatorname{Gal}(H/\mathbf Q)$ 共轭的有限正规域；在其内任意提升 $x$，可用 $yx$ 改提升，$y$ 在 $L$ 上恒等。置 $v=z_-(y)\in V$。因 $x|_H=s,\ sz_-=-z_-$，在 $G_L$ 的同态上精确有 $z_-(xyx^{-1})=-g v$。由 $(yx)^2=y(xyx^{-1})x^2$，且前两因子在 $V$ 上恒等，平方在 $V/(g^2-1)V$ 中的评价增量为 $(1-g)v$。该商是 $g$ 的 $-1$ 线，这个增量在那里为 $2v$，可任意指定。按 Chebotarev 取这样提升的 Frobenius，以使 $\ell$ 任意大且 $\operatorname{loc}_\ell z_-\ne0$。它仍为负 admissible，且在 $H/K$ 全裂，$s$-正部分的当地限制为零。Zhang §4.2、式 (4.9) 的逐点有限 Kummer 式在 $\ell$ 的两 CM 约化给
+$
+        P_\psi(\bar\phi_{389r\ell})
+            =u_\ell\operatorname{loc}_{\ell}z\in\mathbf F_p^\times .
+$
+其中 $\bar\phi_{389r\ell}$ 是原 $V$ 的同余本征行，(4.8) 说明该行的唯一性；这里的数量是对偶点差的真实读数。每个新增 $v=r,\ell$ 均有 $H^1(\mathbf Q_v,V)=0$，Zhang Theorem 5.2 的当地条件比较因此逐步保留原全体有理正槽。此推导无需把原两个 rank-zero 扭的 Euler 因子直接当作单位。通常 $\Sha$ 坏仍只强迫同一 $\bar\phi_{389r\ell}$ 的两父无权双对数读数为零。完整增长 Brandt 空间的单位系数与上述真实对偶单位尚不足以推出该无权读数非零。
+
+原文为 W. Zhang, *Selmer groups and the indivisibility of Heegner points*, §4.2 (4.8)–(4.10), §5.1 Lemma 5.1 与 Theorem 5.2，https://math.mit.edu/~wz2113/math/online/Kconj.pdf 。
+
