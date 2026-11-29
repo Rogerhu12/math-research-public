@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-cyclotomic-Heisenberg.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-signed-doubling.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -50,21 +50,15 @@ R1396原c1在m=(p+1)/3的B_m：除“完全splitH且q≡1modp”外总质量O(p)
 
 ## O1：原两jet及真实p进位
 
-R1194–1345的原Dixon/Hahn、Racah、全部Fourier/Cartier/Padé、三挠和相对Picard公式/source/run/hash逐字保于[本次前态](open-archive-2026-11-29-before-rational-Heisenberg.md)及各原文。不重跑旧窗；WZ τ1/2无末shift、τ3timeout、τ4未试和M₂端值未付均保。所有pth差、外参数相位、两指定读数和最高两槽未付门均未撤。R1305原d=ord₀H_p=ord₀q_N=ord₀r_N；R1399/1401已给9(d+1)²≤2p+3，仍须排d≥2。原CM Picard twist/全Cauchy配对与真正指定第四读数沿前态，不用相邻单位替代。
+R1194–1385全部Dixon/Hahn/Racah、Fourier/Cartier/Padé、三挠和相对Picard原式/source/run/hash逐字保于[本次完整前态](open-archive-2026-11-29-before-signed-doubling.md)及原文；不重跑旧窗。AT像、g/W末项、两个−p−1槽、两迹O单位与非对角盖、真六盖惯性均保。R1305同一d=ord₀H_p=ord₀q_N=ord₀r_N；相邻单位、几何简单或群不可约不付e/K₄非同零。
 
-R1347–1385的原完整两读数、所有有限Cartier行、四阶伴随、SS/∞/三挠尺度和末pth项沿[本次逐字前态](open-archive-2026-11-29-before-full-cyclic-Selmer.md)及原文。R1370/71的K₄0恰AT∈imL_t、R1372的g/W末项、R1376两个−p−1槽、R1380/82的两迹O单位和非对角盖以及R1385的A_p/完整六盖均保；未将相邻unit、几何简单或群不可约当作原e/K₄非同零。旧窗口/source/run/hash不重算。
+R1392原光滑(2,2)apolar矩阵的核维恰2+6d，e/K₄同零 iff≥14，仍须≤8。R1395的原H_k/S带权和保O单位项、Lang真H₊³=Vπ−v；R1398全部三投影降β³−α³=2v，h=p−2−3d下两非平凡f_j的D^(h−1)末值恰−(c*/δ)β^p/α^p且D^h零。全部原尺度/相位在原文及前态，端点低阶不付最高阶。
 
-[R1392](results/R1392-original-translation-tensor-and-bidegree-apolar-corank.md)：原a=(V−v)/U、b=(V+v)/U给光滑(2,2)式J=su w²−u²rw−2vs²r²。真实全平移张量K=(b(P)−b(T))^p F_Q(P+T)在H=L(pO+pQ)两条p链上恰秩2p−2−6d；原R1305常数尺度已付。等价地原apolar矩阵f↦𝒟_J(Jf)的核维恰2+6d，原e/K₄同零 iff该维≥14。三项系数及全部边界保留；仍须证明核维≤8。
+R1399给d≤⌊(N+1)/3⌋及d≥1时3T≥2N−1；R1401更给floor((3d+1)²/4)≤3(N−d)+1，即9(d+1)²≤2p+3。原最高D阶≥p+1−√(2p+3)，仍须排d≥2。
 
-[R1395](results/R1395-original-weighted-elliptic-traces-and-Lang-three-torsion-kernel.md)：原e=(va₀c/C)H_k；e0时K₄=−64κva₀⁴c S/(δ²C³)，S=ΣH_jH_(j+k)/j。Dixon三原函数的全部pth差和A=−36γ²/δ已锁，两有限有理点加权和必须保O单位项。实际Lang π=1−F核的H₊³=Vπ−v，全部简单极/χ留数给原两和单Res_O式；同Miller输入χ一阶非零、χ⁻¹一阶零。仍未排原两读数同零。
+R1403全实际极型满足(ℓ+1)(2(q−ℓ)_++Σ(j_P−ℓ)_+)≤2(m−ℓ)，每个1≤ℓ≤m，q=1+3d、m=(p−1)/2；两标记越p清列和各大极Vandermonde支付，无近顶W非零假设。故floor((j_P+3)²/4)≤p+1及6(N−d−T)+2≤√(4p+5)−3，含d0。
 
-[R1398](results/R1398-original-Lang-projections-Fermat-polynomials-and-terminal-derivatives.md)：原三投影全部降到β³−α³=2v，两个非平凡f_j=C_vα^(3k)I_j(β/α)为显式截断Beta多项式；两真±Q的阶3−j/j和γ相位全部单位。原h=p−2−3d下D^(h−1)f₁=−(c*/δ)β^p、f₂=−(c*/δ)α^p，D^h两者零；这是同一原d的确切末值。规范I_j′和一阶源已付，仍须d≤1，不由端点一/二阶零推最高导阶。
-
-R1399原两留数给d≤⌊(N+1)/3⌋、d≥1时3T≥2N−1，全部原函数/重根预算见[原文](results/R1399-original-Pade-two-residues-and-uniform-defect-bound.md)及逐字前态；现由下述R1401真次线性界进一步加强。
-
-[R1401](results/R1401-original-elliptic-Wronskian-and-square-root-defect-bound.md)：原d满足floor((3d+1)²/4)≤3(N−d)+1，故9(d+1)²≤2p+3、d=O(√p)。同一E₀的dτ=du/t、Y=uP/Q在P±各有s=p−1−3d接触；两组τ^i/τ^iY的普通Wronskian由真实两段指数Vandermonde非零。每点仅用D常数pth主部消τ极，全Y极度6(N−d)+2给ℓ(3d+1−ℓ)≤3(N−d)+1；原最高D阶≥p+1−√(2p+3)。仍未全排d≥2。
-
-[R1403](results/R1403-original-all-pole-Wronskian-and-wrapped-jet-defect-bound.md)：同原Y的全部实际极阶j_P满足每个1≤ℓ≤m：(ℓ+1)(2(q−ℓ)_++Σ(j_P−ℓ)_+)≤2(m−ℓ)，q=1+3d、m=(p−1)/2。两标记越p清列和每个大极的Vandermonde共同支付；无需假近顶W非零。故floor((j_P+3)²/4)≤p+1，特别6(N−d−T)+2≤√(4p+5)−3，含d0。d≤1仍待。
+[R1410](results/R1410-original-genus-five-doubling-Cartier-rows-and-high-pole-chain.md)构造原属五[2]盖XW=−2c，实际π与K²d_u身份锁曲面Cartier负号，消去整个E₂第三类微分后保A/B两条完整原行。静态P(t)单极2p−1，(D+2h)/(D+h)在真q+2阶差给D^(h−2)(P+2^−q t^k)=C_*X^p，C_*=−2^(−q−2)δ^−2D^h(t^k)为单位。高块的D³单Jordan中ord P̄恰d+1，三个归一负槽ℓ0/1/2都准确；ℓ0(P)=0，原d≥2恰ℓ1(P)=ℓ2(P)=0。全部relative/F(-Q)/高负槽及系数公式在原文；共同零是否不可能仍待。
 
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 
