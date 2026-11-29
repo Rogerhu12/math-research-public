@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-three-Cartan-quotient.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-single-elliptic-translation.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -53,6 +53,8 @@ R1241：原双零 iff T_N=T_m=0 iff T_N..T_(5N+3)全零。R1247/48/51的完整p�
 [R1313](results/R1313-original-three-marked-Dixon-primitive-skew-symbol-and-six-full-Cartier-rows.md)：同一B=βy^A C给三标记S₃、完整斜W/H及原q_N每级尺度。d≥2恰六个实际权的r=0..7全部Cartier输出为零；首非零r=3d+2六行共有[Y(1−Y)]^d和准确单位c，余线性因子/相对Frob沿表。实际V两端各d零，未假S₃不变；d≤1仍待。
 
 [R1315](results/R1315-original-three-isogeny-Frobenius-correction-full-fourth-row-and-modular-slope.md)：原genus4给真三次同源E₄→E及Ψ=δbφ+χ(Y₄/x)^p，χ²=u₀^p、χ³=4；全部四次修正精确合为δ⁴b^(5−p)J(4)=4δ²K₄+16ve。E(4)=q_N(0)、H(4)=0、H′(4)=binom(m,2k)/12；e=0时E″(4)为单位，J(4)=8q_N′(0)/3仍未排零。模参数斜率不代原K₄。
+
+[R1319](results/R1319-original-single-elliptic-translation-rows-and-full-adjacent-Cartier-forcing.md)：同一E₁上R=φ²−9ρ²x^p实际deg m，A_n(T)=C(R(x+T)^nω₁)的交错值/导数首非零位恰1+3d；d≥2 iff n1..3六读数全零。完整Ψ/Y₄给有界b♯∈k[T³]、deg≤3N，e0时精确三重零且首单位；±5/±7原列首插入单位、±3裸列及A₁⁽⁴⁾修正全保。此平移单位不代原Picard K₄。
 
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 

@@ -1,5 +1,7 @@
 # 结论索引
 
+- **[R1319](results/R1319-original-single-elliptic-translation-rows-and-full-adjacent-Cartier-forcing.md)**：原两标记降到同一E₁的六平移读数，完整Ψ/Y₄的有界族首三阶单位；±3裸列修正保全，未据平移参数关闭原两jet。
+
 - **[R1320](results/R1320-original-three-Cartan-quotient-and-entangled-discriminant.md)**：原模三D₈商与行列式给有理立方j的D≥p²/512；同一模三迹排全部潜在乘法，无整j限制；重合商域保精确参数。
 
 - **[R1315](results/R1315-original-three-isogeny-Frobenius-correction-full-fourth-row-and-modular-slope.md)**：原真三次同源及Frobenius差；第四Cartier行全部修正为4δ²K₄+16ve，模参数H′(4)确定单位，原J(4)/K₄非零仍待。
