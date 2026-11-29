@@ -4,7 +4,7 @@
 
 ## 1. 授权、规则和真实门
 
-- 最近实际pull后双README已读锚 `12ce01405f3f8140d5cb336ab68db619a20ffe6a`（2026-11-29 03:39 UTC）。
+- 最近实际pull后双README已读锚 `e1326dafc1b4af8fda183e494d09f94ddbf3b4b6`（2026-11-29 03:39 UTC）。
 - 私库03:04:42实际pull已读e5ec92007a232a6677bc8bb385f0b8c822f54621、双README空diff；QUEUE仍本会话/2026-11-29进行中；最迟04:04 UTC再pull。
 - 每结论单push；每push前pull/rebase核根/题README，只读变化立即执行并记锚；两库至少每小时pull，NFF立即循环不force。PAT仅CLI。H<10KB/单MD<100KB/课题<200MB。§15科学数组不进Git/Release；§12不增审批/重复门；§16新agent明确gpt-6.2-astra/ultra/forknone。已见API403不换端点，CLI Git正常。
 - 完成：同完整g/参数/t域闭连通C²嵌入连续族；D=diamF0，H含内点/径≥.2D/逐点固定；δhold≥.1D不对齐、全E3 δE>0、全时reach≥.03D、全域全时metric≤1e−6；同g空间/频率/时间精化到机器或求解容差、多t小网格、明确严格存在差距，再提高比例。两δ见证可异时；λ<1/有限pair/条件证明不算。
@@ -60,3 +60,5 @@ root逐结论单commit/pull/双README差异核/rebase/push；若README变化读�
 [完整M48端口与共有模式真实返回](notes/2026-11-29-design-M48-complete-port-original-resolution-return.md)已逐源审阅并登记：独立b于03:24:04.887304 owner真join0/remaining0，66.2718s/399688KiB；N1024完整48模式，参数/cut/前40模式与slopes实际逐字同。port e60ad295，未留原tool handle不虚填；未表示λ=.256接受。
 
 [真实同模own执行命令桥](notes/2026-11-29-tail-same-mode-own-fixed-owner-command-preparation.md)已逐源审阅并登记：e5dc源完整读核；只从真DN或真own接受父，经原完整native/full-H/全mean/参数/PPoly合同，必要全字节copy port后交原owner。仅compile/CLI实际0，无λ1/prepare/新数值。
+
+[真实own完整升频输入与owner命令桥](notes/2026-11-29-tail-own-fixed-frequency-owner-preparation.md)已逐源审阅并登记：5832源root全文核；真own父只改M/角求积并保RK/mean/完整g，原exporter真六比较及完整新native scope返回后才finalize原owner。全部未知/PPoly/lift/full-H/J门保；source-only真0，未运行prepare/数值或宣称收敛。

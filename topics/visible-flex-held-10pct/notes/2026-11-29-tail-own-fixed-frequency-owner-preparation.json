@@ -1,0 +1,73 @@
+{
+  "kind": "true-own-fixed-frequency-input-and-owner-source-preparation",
+  "source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prepare_frequency_fixed_actual_command.py",
+    "sha256": "5832a9bb493c4030d03205eaa7c10fd5bc83615149cf62e8c0ec7c62ac03ffd6"
+  },
+  "note": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-29-tail-own-fixed-frequency-owner-preparation.md",
+    "sha256": "5a4316426213ee94ffe7b550fa9a5ad0a26433e7a4ad79e1ed97aca631b2d346"
+  },
+  "actual_final_source_only_receipt": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/frequency-own-command-source-check-20261129-a/final-execution.json",
+    "sha256": "aa6f2ff4f1ea894a150c30983b441e200530f21321bcfacaca8edfc2863ea0ca"
+  },
+  "actual_candidate_source_only_receipt": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/frequency-own-command-source-check-20261129-a/execution.json",
+    "sha256": "fcf7482582b92b6ebe57e375ebe41450537b34e3af02de9ef791e46878019a89"
+  },
+  "all_new_external_small_receipts": [
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/frequency-own-command-source-check-20261129-a/execution.json",
+      "sha256": "fcf7482582b92b6ebe57e375ebe41450537b34e3af02de9ef791e46878019a89"
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/frequency-own-command-source-check-20261129-a/command-1.json",
+      "sha256": "6bd36c307bf266bc1e3ec606621c86f1d98911dcd5512018e9c2acd8c7185552"
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/frequency-own-command-source-check-20261129-a/command-2.json",
+      "sha256": "8c051330a98c3d62d968c31a5960c84890bf08b0ef86595d91ee640269c0fc48"
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/frequency-own-command-source-check-20261129-a/command-3.json",
+      "sha256": "c4e8be62cb03a5b0f86707f9dc3d4035a73fc034235604b7c42eff740c859df9"
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/frequency-own-command-source-check-20261129-a/command-4.json",
+      "sha256": "bf369b16e8b92b275f617922775865f5afe6766001fc59ef717092ac41532f4b"
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/frequency-own-command-source-check-20261129-a/final-execution.json",
+      "sha256": "aa6f2ff4f1ea894a150c30983b441e200530f21321bcfacaca8edfc2863ea0ca"
+    }
+  ],
+  "actual_final_compile_count": 1,
+  "actual_final_child_returncode": 0,
+  "actual_final_seconds": 0.5540697560063563,
+  "actual_final_children_ru_maxrss_KiB": 13568,
+  "earlier_candidate_source_sha256": "079687383cad2be3b0a5038a35bd1d79f8242460da7f2bbc24fd7d051b24e7e0",
+  "earlier_candidate_compile_count": 1,
+  "earlier_candidate_child_count": 4,
+  "earlier_candidate_all_returncodes_zero": true,
+  "earlier_candidate_seconds": 0.8605561590011348,
+  "earlier_candidate_children_ru_maxrss_KiB": 14592,
+  "requires_genuine_own_parent": true,
+  "requires_actual_complete_new_port_return_before_owner_command": true,
+  "requires_actual_complete_memory_native_preparation_before_owner_command": true,
+  "source_mean_nodes_frozen": true,
+  "allowed_baseline_changes": [
+    "modes",
+    "quadrature"
+  ],
+  "native_RK_steps_kept_equal_to_parent": true,
+  "original_complete_unknowns_PPoly_nodes_parameters_and_lift_unchanged": true,
+  "full_geometry_cap_cylinder_time_contract_is_separate_and_must_remain_identical": true,
+  "existing_whole_metric_pipeline_not_duplicated": true,
+  "original_same_mode_and_numeric_sources_modified": false,
+  "actual_own_parent_or_prepare_or_finalize_called": false,
+  "actual_port_native_installer_or_solver_called": false,
+  "original_scientific_fixture_repeated": false,
+  "actual_frequency_refinement_accepted": false,
+  "readme_completion_claimed": false
+}
