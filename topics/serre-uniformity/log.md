@@ -189,3 +189,12 @@
 - R1370真实已推c6699582034703c04239c3a5a4dd2aedf2453c38，父d664fb9266b4db442c787616a641958560c3630a，11:13:56Z最后真实pull，两README空diff、首次推成，all4同步clean。H/open逐字前态归档并缩短旧摘要。新文献搜索定位到Reynolds/Nowroozi及2608.19354/2609.35460均已有R1335和Nov13/27范围登记，不重做；继续原实际未付门。
 - 11:27Z git add因工作卷满失败，无提交；全部7个新/改文本仍完整。核scripts无未提交/未跟踪项后仅稀疏其工作副本；11:28Z恢复约75MB空间，历史/对象不删，继续原提交。
 - 本push规则：本地真实pull至 f41d7a4a3f03e253b74f74743d8dd95fd1cae787（2026-11-29T11:28:58Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1371 同一原Newton商与指定Jacobi二次型
+
+- root全文独核d2de8f1b883add3635fb057044140bd78ca0e96f，O2全文cross PASS。A_(u,v)P_i^c两带公式由最高项及s=i−1/6的真实下降比−2is核定；i0另含、C的逆全段保(1/2)_(j+1)，U相邻比与K端常数逐项消去。CG=γP_N^a后在s=c取值锁γK_N=A_G，未冒认自由尺度。
+- e0才合法定义T=G/(x−1/16)，原Newton乘法含顶−t_(N−1)；在同一s*处telescoping恰t_jP_(j+1)^c，给全部实际p_j。两半步因子(s±1/4)(s±3/4)把原F固定为−AT/(12A_G)，再用R1358原末行给−η/(12A_G²)二次型。a_i两因子的整数分子<2p且1mod3，排等于p，故Λ没有内零。
+- 完整三对角L_t保j=N−1第二项的顶输入、j0底边；相邻权比恰对称化原上下边。C可逆及D唯一PN核给ker=FpT；非退化配对下im=(FpT)^⊥允许T自零，不误用特征零正性或简单谱。原AT(s*)=T(3/4)=2G(3/4)unit只属指定强迫值；K₄0仍恰AT入原像，实际排除继续。全文纸面。
+- PF方法札记已真推1e03b3aac3cdf5792dc9b2f5be026e816986b59f，父f41d7a4a3f03e253b74f74743d8dd95fd1cae787，11:28:58Z真实pull、两README空diff、首次推成，all4同步clean。H/open逐字前态归档，压缩旧摘要保原文/前态；无数学程序、无重跑旧窗。O0–O6仍OPEN。
+- 本push规则：本地真实pull至 50495704613adcd3c1ff882cfc7fcf0e33f09282（2026-11-29T11:33:48Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
