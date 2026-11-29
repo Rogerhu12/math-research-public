@@ -38,7 +38,6 @@ R858四真非零宽窗显式4×4矩/平滑正β付全端与长度，scaled cond�
 <!--run80-travelling-static-cell-->80 [实测](notes/run80-travelling-static-cell-46217382329-1.json) 双README真pull f247beca30e34059a6ee2b9918e23ef0f46e3222
 <!--run81-compressing-caps-active-sectors-->81 [实测](notes/run81-compressing-caps-active-sectors-46219087531-1.json) 双README真pull 0b6ea4110651abc6c94433f2f898b519d42ebad8
 <!--run64-shared-rim-continuation-->64 [实测](notes/run64-shared-rim-continuation-46200361420-1.json) 双README真pull c83817de132b3cdafbe67ea880dc13892b65cd01
-<!--run83-global-positive-density-lips-->83 [实测](notes/run83-global-positive-density-lips-46220041059-1.json) 双README真pull a6e981fa8973fba13e7afbddff9e885daaebd625
 <!--run68-joint-periodic-quarters-->68 [实测](notes/run68-joint-periodic-quarters-46203673392-1.json) 双README真pull 69c325fca1cb1c93b5cd82e62f80ad47d0f41d40
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull 918c2af215cbd6a228a1591e59ac4e8fbe670253
 <!--run84-wide-periodic-lip-reach-->84 [实测](notes/run84-wide-periodic-lip-reach-46221177238-1.json) 双README真pull 3dacbc9dcc6bffe767d913c1bb9b38dd5a222b0c
@@ -46,3 +45,4 @@ R858四真非零宽窗显式4×4矩/平滑正β付全端与长度，scaled cond�
 <!--run82-entire-periodic-temporal-lips-->82 [实测](notes/run82-entire-periodic-temporal-lips-46219235403-1.json) 双README真pull f7866e88b64fa481b0ad0eaa7b43651d88ad9a30
 <!--run85-fixed-trace-signed-flow-->85 [实测](notes/run85-fixed-trace-signed-flow-46222072957-1.json) 双README真pull e26392ee46be116ebeb87148b5d55ac6952a4959
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 352fbe8b28aa43109fc884bf4953fa21346a95e1
+<!--run83-global-positive-density-lips-->83 [实测](notes/run83-global-positive-density-lips-46220041059-1.json) 双README真pull c19b431c2838588a11897924e03d75d701df8a1b
