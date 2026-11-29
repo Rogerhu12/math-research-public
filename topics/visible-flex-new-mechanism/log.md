@@ -418,3 +418,7 @@ R761末段原费用用语定点更正为wall880.705914869秒和原累计science 
 ## 2026-11-29 00:33:04 UTC｜R791 原九相位全费与真实端失败
 
 **R791 自然全排程已装订。** [全部九相位、320全J/全谱/18真轨线及1811原事务](notes/2026-11-29-r791-original-complete-nine-phase-endpoint-schedule.md)保全；原科学2.4339541579998922秒、壁与档费分列。双步幅全方向门通过，但九非零端框fit全false，index9/next null；R796消费其真q/轨线继续整个环带，不重原排程。R779五原件与R765原cost已纯接并完整保同一新元数据档，零旧科学/日志回放。
+
+## 2026-11-29 00:37:19 UTC｜R786 recovered physical cubic compatibility
+
+R786新恢复证明已逐式审毕：完整三项Gram三阶强迫、两真实帽Fredholm投影及两谷矩阵的物理归一相容，见[新恢复三阶证明](results/R786-third-order-physical-compatibility-on-the-true-two-valley-material-recovered.md)。这是新文本，非遗失旧稿的字节恢复；不声称三阶数值已算、非零解或完成。实际有号三阶包经独立源审后进入绑定核验。
