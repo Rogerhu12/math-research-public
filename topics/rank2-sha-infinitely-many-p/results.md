@@ -223,3 +223,7 @@
 ### R1077§16：全二κ逆点收回原O槽的真实母量及固定八层全对数
 
 真实κ范数及q_S两支把所有第一槽收回同一原O盘；保28→4除点、O重数和准确1/4号。固定level8张量本原非零，Baker–Brumer付全log非零；原eτ T⁴到该母量仍待局部比较。 [同编号全文](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
+
+### R1078§4：完整π纤维的固定补偿与真反对角积分
+
+所有π逆像的双极补偿及全母等式C1–C9已付；实际r_A整行HF₂严格消，剩单一固定第三类源。负支native因子有精确单位±12h√3，其余研究p角在同一母量中仍须控制。 [同编号全文](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
