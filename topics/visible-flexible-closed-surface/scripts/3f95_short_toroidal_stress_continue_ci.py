@@ -25,15 +25,19 @@ def main():
     o=p.parse_args()
     if not 1<=o.levels<=4 or o.steps<1:p.error("Positive actual search with one to four separate relinearizations")
     start=o.from_work/"complete-chart-continuation.json";old=read(start);bundle=o.from_work/"archive"
-    target=old["target"];fields=old["fields"];chain=old["ancestors"]
-    if len(fields)!=4 or len(chain)!=3 or sha(bundle/"base-pairs/complete-frozen-metric.npz")!=old["reference"]:
+    target=old["target"];fields=list(old["fields"]);recorded=old["ancestors"];chain=[]
+    if len(fields)!=4 or len(recorded)!=3 or sha(bundle/"base-pairs/complete-frozen-metric.npz")!=old["reference"]:
         raise ValueError("The complete physical archive and frozen reference are required")
     if sha(bundle/"local72/local-spectral-selected.npz")!=fields[0]:
         raise ValueError("Physical starting local torus changed")
-    for j,(r,a) in enumerate(chain):
+    for j,(r,a) in enumerate(recorded):
+        local=o.from_work/("stage-%d-audit"%(j+1))
+        if (local/"result.json").is_file() and (local/"selected.npz").is_file():
+            r,a=local/"result.json",local/"selected.npz"
         z=read(r)
         if (not z["unchanged_six_grids_decrease"] or z["target"]!=target or z["parent"]!=fields[j] or
             z["field"]!=fields[j+1] or sha(a)!=z["field"]):raise ValueError("Inconsistent actual physical ancestry")
+        chain.append([str(Path(r).resolve()),str(Path(a).resolve())])
     if not z["final_integrals"]["strict_with_floor"] or z["final_integrals"]["checked_position_coefficient"]!=z["coefficient"]:
         raise ValueError("Initial three-integral check is missing")
     origin=(target,z["field"],z["coefficient"]);historical=origin==HISTORICAL
