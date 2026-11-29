@@ -279,3 +279,5 @@
 - [R874 — Four genuine C² isometric extensions of the original frozen material, including an explicit collar width](results/R874-four-isometric-C2-extensions-past-the-hard-rim-of-the-original-frozen-material.md)
 
 - [R872 — Four asymptotic tangencies, all marked material jets, and the first parabolic circle](results/R872-four-asymptotic-tangencies-and-all-material-jets-at-a-deformed-negative-curvature-rim.md)
+
+- [R873 — A bidirectional full-image certificate for every Euclidean alignment, with an actual original-mesh consumer](results/R873-a-bidirectional-anchor-certificate-for-complete-shell-images.md)

@@ -1,0 +1,29 @@
+{
+  "seconds": 1200,
+  "tests": [
+    {
+      "threshold": [
+        1,
+        2048
+      ],
+      "subdivision": 8,
+      "block_size": 128
+    },
+    {
+      "threshold": [
+        1,
+        128
+      ],
+      "subdivision": 8,
+      "block_size": 128
+    },
+    {
+      "threshold": [
+        1,
+        32
+      ],
+      "subdivision": 8,
+      "block_size": 128
+    }
+  ]
+}
