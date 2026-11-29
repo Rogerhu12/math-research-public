@@ -6,6 +6,8 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[新实际capture的全物理列逆角平均接口](notes/2026-11-29-analytic-new-capture-inverse-average-api.md)：a126源tail全文审且19类来源链核；完整M由实际全系数决定，只相同字面GL12规则证书可复用，新p的端点/局部范围/全点/各h矩项必须重新支付。trueπβ分母与literal collar保，compile/describe真0，未消费新capture或模型。
+
 [完整M48严格BVP实际准备与唯一候补](notes/2026-11-29-design-M48-ordinary-complete-J-stage-prepared.md)：metadata真0、236绑定command4cb7、完整四字段3fdb字节同；唯一32244按真实RAM2899943876/盘2316234752B排队。每J原全装配QR、tol2e−7/RHS8/mean/BC/metric全保，首门RAM未过且未numeric child；准备不冒接受。
 
 [完整M48初值与全节点六jet转移真实返回](notes/2026-11-29-design-M48-complete-staged-inlets-and-lift-return.md)：old/new/transfer三原owner均真0/remaining0，I121/J121×40与I145/J145×48全付，1579×145初猜3fdb、transferdc557，102×4640六jet/原mean/参考系数1保持。准确撤销12413后独立分阶段工程门有实峰依据，未降低原BVP门；不冒accepted。

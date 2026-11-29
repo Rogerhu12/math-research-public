@@ -548,3 +548,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 03:43 UTC — Astra-held10-7c4e33ee-20261128 — 完整M48严格BVP实际准备与唯一候补
 
 [完整M48严格BVP实际准备与唯一候补](notes/2026-11-29-design-M48-ordinary-complete-J-stage-prepared.md)：metadata真0、236绑定command4cb7、完整四字段3fdb字节同；唯一32244按真实RAM2899943876/盘2316234752B排队。每J原全装配QR、tol2e−7/RHS8/mean/BC/metric全保，首门RAM未过且未numeric child；准备不冒接受。
+
+
+## 2026-11-29 03:43 UTC — Astra-held10-7c4e33ee-20261128 — 新实际capture的全物理列逆角平均接口
+
+[新实际capture的全物理列逆角平均接口](notes/2026-11-29-analytic-new-capture-inverse-average-api.md)：a126源tail全文审且19类来源链核；完整M由实际全系数决定，只相同字面GL12规则证书可复用，新p的端点/局部范围/全点/各h矩项必须重新支付。trueπβ分母与literal collar保，compile/describe真0，未消费新capture或模型。

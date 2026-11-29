@@ -4,7 +4,7 @@
 
 ## 1. 授权、规则与完成门
 
-- 最近实际pull后双README已读锚 `f82aefa8da855dcdf2560e4baaf05d11b5789de9`（2026-11-29 03:43 UTC）。
+- 最近实际pull后双README已读锚 `1aebf1140385c97f6e79265eff6b38ccbd0db750`（2026-11-29 03:44 UTC）。
 - 私库03:04:42实际pull已读e5ec92007a232a6677bc8bb385f0b8c822f54621、双README空diff；QUEUE仍本会话/2026-11-29进行中；最迟04:04 UTC再pull。
 - 每结论单push；每push前pull/rebase核根/题README，只读差异立刻执行并记锚；两库至少每小时pull，NFF立即循环不force。PAT只CLI。H<10KB/单MD<100KB/课题<200MB。§15科学数组不进Git/Release；§12不加审批/重复门；§16新agent明确gpt-6.2-astra/ultra/forknone。API403不换端点，CLI Git正常。
 - 完成须同完整g/参数/t域闭连通C²嵌入连续族；D=diamF0，H含内点/径≥.2D/逐点固定；不对齐δhold≥.1D、全E3 δE>0、全时reach≥.03D、全域全时metric≤1e−6；同g空间/频率/时间精化至机器或求解容差、多t小网格、明确严格存在差距，再提高比例。两δ可异时；λ<1/有限pair/条件命题不算。
@@ -54,3 +54,5 @@ scratch暂存ENOSPC已实修：64件已成功上传的副本逐SHA移至ROOT/com
 [完整M48初值与全节点六jet转移真实返回](notes/2026-11-29-design-M48-complete-staged-inlets-and-lift-return.md)：old/new/transfer三原owner均真0/remaining0，I121/J121×40与I145/J145×48全付，1579×145初猜3fdb、transferdc557，102×4640六jet/原mean/参考系数1保持。准确撤销12413后独立分阶段工程门有实峰依据，未降低原BVP门；不冒accepted。
 
 [完整M48严格BVP实际准备与唯一候补](notes/2026-11-29-design-M48-ordinary-complete-J-stage-prepared.md)：metadata真0、236绑定command4cb7、完整四字段3fdb字节同；唯一32244按真实RAM2899943876/盘2316234752B排队。每J原全装配QR、tol2e−7/RHS8/mean/BC/metric全保，首门RAM未过且未numeric child；准备不冒接受。
+
+[新实际capture的全物理列逆角平均接口](notes/2026-11-29-analytic-new-capture-inverse-average-api.md)：a126源tail全文审且19类来源链核；完整M由实际全系数决定，只相同字面GL12规则证书可复用，新p的端点/局部范围/全点/各h矩项必须重新支付。trueπβ分母与literal collar保，compile/describe真0，未消费新capture或模型。

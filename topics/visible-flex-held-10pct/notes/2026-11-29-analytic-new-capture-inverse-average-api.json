@@ -1,0 +1,30 @@
+{
+  "schema": "new_actual_capture_complete_inverse_average_API_preparation_v1",
+  "source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/parameterized_actual_material_inverse_average.py",
+    "sha256": "a1264558e08537db1a0b8c2a519bd32559a33e348f89643cbb24d8fc13d752e2",
+    "bytes": 23572
+  },
+  "note": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-29-analytic-new-capture-inverse-average-api.md",
+    "sha256": "d6957be8d73b82a381fbb123b3431fcd0917bc49e51ec81836649b490d00b28d",
+    "bytes": 5705
+  },
+  "API": "ActualInverseAverageProblem(new_actual_capture, paid_binary_reference)",
+  "source_only_execution": {
+    "compile_tool": "5ad3f7",
+    "compile_exit_code": 0,
+    "describe_tool": "510e56",
+    "describe_exit_code": 0,
+    "describe_seconds": 0.185976737
+  },
+  "physical_dimension": "complete_dimension_from_new_actual_capture_not_fixed_at_40",
+  "paid_binary_reference_sha256": "7f7216d7c76e681b7d452f463424e0f4a988db9942e62c87c1d71eda1e3bfda3",
+  "new_capture_and_rule_bytes_must_match": true,
+  "new_parameters_require_their_own_actual_interval_calculation": true,
+  "new_actual_problem_constructed": false,
+  "old_576_points_or_25_endpoints_or_24_ranges_recomputed": false,
+  "original_core_field_Jacobian_or_BVP_calls": 0,
+  "new_accepted_field_or_lambda_one_input_claimed": false,
+  "old_executed_M40_sources_or_notes_modified": false
+}
