@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-signed-doubling.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-CM-norm-phases.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -49,6 +49,9 @@ R1396原c1在m=(p+1)/3的B_m：除“完全splitH且q≡1modp”外总质量O(p)
 [R1409](results/R1409-original-Heisenberg-fibre-as-a-cyclotomic-unit-and-adjacent-Frobenius.md)在c1原点上以带B根积盖严格识别原Heis纤维为ρ^b，ρ是显式非零εω^−1圆分单位，b与R1408完全相同；从universal缩回有限Kummer域的Δ核及小域下降都付，故原全部循环商第二提升同过 iff b=0。ρ在p当地pth iff B_(p−2,ε)=0，截断π^(p−2)首项和U_(p−1)/U_p/U_(p+1)全部尾支付；此时固定线有非平凡未歧、p全split扩张，原纤维还需b≠0。每个真实相邻splitH、q1modp位满足同一ρ^[b(q^f−1)/p]=ζ^[f(A_q j−B_q i)]，保s_B实际IA与剩余次数f。不假已知原素数的Chebotarev分布，不排c1或跳高层。
 
 [R1411](results/R1411-original-full-level-Runge-cover-and-two-CM-cusp-orbits.md)：四原M_d同指标B_p=Z^p在真细模6p的[p]拉回Y上给有理点，完整SL₂及M[p]覆盖连通；两不同CM域的惯性与共轭生成范数积核，p在K₀普通/超奇异及各向同性轴全部保留。h=N_A(v)N₀(w)只变号，尖轨≥(p−1)/2+1、每轨O(p³)，原|S|≪p/logp；Levin Th1.3对固定Y有效控制全部可变S有理点。全张积经Kodaira/RR确能消实际k≪p/logp轨的高jets且在原P*非零，仍缺该非零截面的统一小高度。异指标平移扭子有满Kummer平移，不保增长尖轨；同余闭包及CDT只限制全展开统一分母，不能删有限jets；单分离乘积的平均阶预算已付。原所有大p排除仍待。
+
+
+[R1412](results/R1412-original-optimal-CM-norm-phase-interpolation-and-division-trace.md)：原M的f=−ψ_((p+s)/2)/ψ_((p−s)/2)在全部非零p挠给ζ^((p+1)N(t)/2)，度(p²−1)/4且唯一最小；任何另一读取度≥3(p²−1)/4，ψ_((-1+ps)/2)/ψ_((-1−ps)/2)恰达到。精确ψ_p=Tr(ψ_bψ_ā)，原整G处两高度主项分别(p²+3)ĥG/4、(3p²+1)ĥG/4，误差均O_d(1)，不借变化系数朴素高度或额外域范数。全部q|B_p的原e_q=pv_qZ保留：两比均近同一实际w相位至e_q、v(g−f)=e_q。两个单侧次数/高度总预算恰满，K₀相位尚不读取A_d[p]；真正模侧函数的同标记、非零比较、每个定向位的质量和足够低高度仍须完整支付。
 
 
 ## O1：原两jet及真实p进位
@@ -127,19 +130,9 @@ R1271/72/76/77及R1281–83的全二挠/导子、小类群排除见[本次完整
 
 ## O4：同一actual格、完整MW与指定CM盘
 
-R1218–66实际晶体、双deck、Hecke/MW整格、SS/KS及全Cartier/原π₀尺度沿[本次前态](open-archive-2026-11-29-before-ML-logarithmic-boundary.md)与原文。原whole MW及整饱和不容任选方向；R1233的59/71/83秩与末列入像、run/job/source/hash及旧cross逐字在前态，不重跑。−6m²与L(r^N)=17/(96A₁)单位不代原指定末CM像。
+R1218–1307的实际晶体、双deck、π₀/SS/KS、饱和Hecke整格及whole-MW/原Lie字典全部沿[完整前态](open-archive-2026-11-29-before-CM-norm-phases.md)与各原文。R1233的59/71/83 run/job/source/hash和旧cross不重跑；−6m²、L(r^N)单位与泛型非零不代原指定末CM像。原A≅Λ*、v=xe+qye、R=Aeven/Annq、I=(x₀,y)、R/(I,q²)=W/(η,b₀,b₁)保inactive、κ-socle和全部精度；真正门z₁∉Σ_(j≥2)Wz_j+pI。
 
-R1268–74原整格、CM商、socle、Abel行及全部原常数沿[本次前态](open-archive-2026-11-29-before-ML-logarithmic-boundary.md)。A≅Λ*、v=xe+qye、R=Aeven/Annq、I=(x₀,y)，R/(I,q²)=W/(η,b₀,b₁)；保inactive、κ-socle及所有未付精度，真正末门仍z₁∉Σ_(j≥2)Wz_j+pI。泛型非零及Γ/P°单位不能代此模p像。
-
-R1374原source整零及c₁^(p+1)=A₁⁻²、θ=3A₁⁶∈Fp×给完整H̄=C_CM(Lλ−L0)、λ³=θw。I/pI原向量保η𝕍−ξ𝕌，L0由整yx₀−x₀y消，未假嵌入R/p。须每λ≠0指定值非零及[z₁]非零；完整精度/原尺度沿原文与前态，inactive/κ-socle仍保。
-
-R1275同一E的真Lamé f₁、Cartier(ω/f₁²)、完整Z₀原函数及period尺度沿原文/前态。与R1279共同保原非齐次G±、SS/Frob和同标记除法，两个实际周期共同零仍未排。
-
-[R1279](results/R1279-original-two-terminal-periods-and-marked-elliptic-Lame-equations.md)：原正核给G₊=JT_A/A₁和L_m G₊=Jf₁/κ_E²；η∈pW时唯一负前驱P_A次数<N，全SS节点真实Φ_A^p插值准确给S₋及G₋的J²S₋强迫。两原周期共享H₀=F^(3/2)G^(1/2)，分别读[X^N]H₀(1−X)^(−2/3)和[X^N]H₀R_A，第一端零时第二端合法降一层。不得把它们当两齐次解，节点Frob、字符与同标记除法全部保留。
-
-[R1280](results/R1280-original-Q-weighted-Cartier-moment-and-parity-counterexample.md)：原含Q余核矩已化为同一Cauchy有限差分；纸核p47给c(S₀)=−3，否定整个p≡23(24)恒零猜测。保Q、全部常数和真实Taylor截断；未证全p单位，未替代实际末CM jet。
-
-[R1307](results/R1307-original-unit-Hecke-Cartier-system-and-period-ideal-rows.md)：原a₁=ε∞[B^n]P锁规范U,V满足DU=JV、DV=tJU−A、topV=1；J仅反演deg<degA，保非零/非约化Hecke块。全部残行恰ε∞⁻¹∂^h(ηDV−ξDU)(1)∈I/pI；最后行非包含仍待，不能以零谱链或删A替换。
+R1374完整H̄=C_CM(Lλ−L0)、λ³=3A₁⁶w，I/pI原向量η𝕍−ξ𝕌，L0由整yx₀−x₀y消；没有假嵌入R/p，须每λ≠0指定值及[z₁]非零。R1275/79两真实非齐次Lamé周期、共同H₀、节点Frob和同标记除法全保；不作两齐次解。R1280保原Q权矩及p47反例，不重复恒零猜测。R1307同一a₁=ε∞top、DU=JV、DV=tJU−A、topV1，J只反演deg<degA；非零/非约化块、完整−A及全部残行ε∞⁻¹∂^h(ηDV−ξDU)(1)均保，不能以零谱链替换。
 
 R1316完整L_λ及唯一原CM点主部K_λ、c₁0、λ³单位三角基已付；H̃ω=Kdb/3 exact，原Q伴随保全部SS Frobenius/external λ和极界。全式沿原文/前态，Γ/active/原I/pI末行仍待。
 

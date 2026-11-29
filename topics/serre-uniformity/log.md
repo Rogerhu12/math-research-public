@@ -193,3 +193,11 @@
 - ∂²(T/A)逐式是原有界primitive，∂³、N³及Bol含真实p次乘子；全导数常数与12⁴复核。没有从固定λ共同根推出导数共同根，后续改查同一整Abel向量可提供的额外p层。
 - R1411已推86138266b644fb33934964f12b0742fd05acb76f（父bf5b2bd9475700ebe2af89afcb93e215c62e6bed）；多次并发拒绝都先比较新头再无force接入。此札无新R编号、全文纸证，未重跑既有窗。
 - 本push规则：2026-11-29 18:52:45 UTC读取main 104bb98b019a4affcc916b760f49aa8778966415，租约拒绝后立即核新头，新增租约拒绝后立即核新头，新增1个提交/2文件均非本课题及两README；终端无环境，最后真实pull17:30:15Z/7a8ab48未改，根规8小文本API、force=false/expected_sha；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1412 最优CM范数相位与原除法迹
+
+- root全文纸核d405351ba0db302b5fc97d37080836ddde0e7b13；亲读DLMF23.2.6/14–17、Silverman2004 Definition1/Lemma7、Naskręcki–Verzobio Lemmas3.2/3.3与(3.2)。实际微分使sigma首项规范匹配，两个拟周期的负号、O例外、同一非零p挠相位逐项付。
+- h−f的p²−1个真零锁唯一最小及下一次数，第二比达到；原迹右边O首系数bā+a b̄=p锁ψ_p，非模p函数提升。共轭范数一与μ₆因子化保原点值，不换CM域。
+- 局部高度倍二的全部奇性抵消给精确无常数log比；好位Bézout两核排共同formal，固定差sG/和−G在所有坏位及∞给与p无关的min高度界。因此绝对O_d(1)不需要David或额外扩域范数。
+- 原每q≥2p−1及q≡±1modp逐项排q|nn′，整étale核和实际p挠提升保e_q；ψ_p在w的真简单零给v(g−f)=e_q。完整open前态保留后缩O4旧入口；同尖札记已推aa05bf87716504a3518cdfffb5152a80f1bc8ed2，全文无数学程序。
+- 本push规则：2026-11-29 19:00:34 UTC读取main e3eb98666f176e95b4f30752a0872fff08a19ad6，租约拒绝后立即核新头，新增3个提交/9文件均非本课题及两README；18:53终端仍无执行环境，最后真实pull17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha；主目标OPEN。
