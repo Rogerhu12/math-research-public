@@ -9,10 +9,10 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-fixed-brandt-input.md)保至R295§55/R1077§45/R1078§32及全部归档链；[此前完整open](open-before-full-f-and-horizontal-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
 
-- 最新实际pull --rebase：公开10:40:19 UTC/main bc21f1b2861089333d44e95e37ebd67a8d32ff47（2026-11-29），私库10:40:03 UTC/main bd41ff2ba575ad40e88c9d670bb38558602fb40a（2026-11-29）。
+- 最新实际pull --rebase：公开10:40:30 UTC/main e052233a349d39865631f9303a9e6eb69cfe2319（2026-11-29），私库10:40:35 UTC/main 16eba0c3a7fe7eca8f5336ffa7694b0a2b973326（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse-index，不加depth1；refs持久存于rank2-git-persistent-20261129-0827，公开工作树与objects在/dev/shm。10:08断连丢临时对象，10:12部分裸克隆恢复；盘满pull失败后逐文件hash核并迁已推工作树释放空间，于10:22:47重新实际pull成功，草稿未动。环境事故和一小时pull延误逐字保此前H及[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
-已推R295至§55、R1077至§45、R1078至§35。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
+已推R295至§55、R1077至§45、R1078至§36。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -35,9 +35,9 @@ R295至§55，[完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。原固
 
 ## 固定 E±89 的两条真实源
 
-R1078已登记至§35，原两符号全源及§§20–28全域T³、有限射线Smith、ordinary整CW₁与最小水平素保此前H。两曲rank=2；h=89δ、f+=2h、f−=4h，原N3/N5非零、1069平滑和两位I^s；负支负号、2⁻¹[g₂]⁻¹、θ−=iθ+保全。
+R1078已登记至§36，原两符号全源及§§20–28全域T³、有限射线Smith、ordinary整CW₁与最小水平素保此前H。两曲rank=2；h=89δ、f+=2h、f−=4h，原N3/N5非零、1069平滑和两位I^s；负支负号、2⁻¹[g₂]⁻¹、θ−=iθ+保全。
 [惰性双矩卷](results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)§29全Gauss=f、两原Cartan角(+,+)与δ反号；§30 p>1136时BSS付全坏Fitt⁰/¹/²和所有≤2素裸导数零，整CW₁给同一双矩每pᵇ零。§31原α=a+bΠ保b/a角、全范数/标/微分；§32满级正规谱给固定第一角后第二邻点非恒，但一般SL₂换帧不付原第二Cartan。§33原双矩非零恰BHKO双导子最小赋值等号，局部type剩余为Aug(k[P¹])/k中的原L_i，全球指定x₀仍待检测。
-§34把同一判据送固定B₃,∞本原整向量Fψ、固定有限标，保原两个Cartan。CST完整因子为/c，先保1/c再于研究位c≡1化简；原四元数式以同一ab、真实返回标和12重计数表达。§35完整物理行保初始相位常数；真Kummer覆盖及固定满级Brandt谱给1−O_f(1/p)原长行非零，但未排其总和相消。原总和独立非零仍未付，不添第三角。
+§34把同一判据送固定B₃,∞本原整向量Fψ、固定有限标，保原两个Cartan。CST完整因子为/c，先保1/c再于研究位c≡1化简；原四元数式以同一ab、真实返回标和12重计数表达。§35完整物理行保初始相位常数；真Kummer覆盖及固定满级Brandt谱给1−O_f(1/p)原长行非零，但未排其总和相消。§36真未合并Brandt图上h=F(w)−F(v)、原除子Z皆模p非零，精确配对log h(Z)=2K_B；平行边能检测Z却不付该h。最后只余固定有限端点乘积W_vw的原F列投影，仍未证明非零。
 
 ## 其他未闭原路线和禁重开边界
 

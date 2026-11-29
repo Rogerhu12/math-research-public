@@ -73,3 +73,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1078§35：两个原Cartan的完整长行非零占比
 
 保持物理初始线与有限标；两原角中心化的常数逐行保留。真Kummer覆盖和满级Brandt计数给1−O_f(1/p)完整原行非零；总和中的相消仍未排除。 [同编号全文](../results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)。
+
+### R1078§36：原双角总和的节点环面与有限端点乘积
+
+真未合并Brandt图给原h=F(w)−F(v)与真实除子Z，离散对数配对恰2K_B。二者各自非零且Z非p可除；平行双边检测与指定h的配对不同，剩下固定有限端点乘积的F投影。 [同编号全文](../results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)。

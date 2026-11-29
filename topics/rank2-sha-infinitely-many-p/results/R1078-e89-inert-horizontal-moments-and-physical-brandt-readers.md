@@ -339,3 +339,55 @@ $$
 [BHKO，引理 3.11 与 3.13、命题 5.12](https://arxiv.org/pdf/2408.13932)。
 
 **状态：本节各显示恒等与局部/行/图非零只按各自范围使用；原双角总周期的独立非零仍未证明。**
+
+## 36. 原双角总和的节点环面与有限端点乘积
+
+取 (AR1–5) 的 $l=q_1,r=q_2,M=3n$，先固定充分大的 $p$，再取 $l,r$ 如 (AS1–4)。两素均为 $-1\bmod Mp$。在 $M$ 主同余层上保留从 $x_0$ 出发、减范数模 $M$ 为 $+1,-1$ 的两部分。顶点为 $\Gamma\backslash(\mathcal O_B/M)^\times$ 中这两个纤维；$\Gamma=\mu_6\sqcup\mu_6j$ 由左作用。一个顶点选代表 $g_v$ 后，由 $D=\operatorname{im}\eta\subset\mathbf F_r^2$ 给出的 $r$ 出边到 $\bar\eta g_v$ 的类，其中 $N\eta=r$。每个 $D$ 共十二个右生成元，给同一终点；不可把十二个生成元的选择误作十二条边。反边在未重选框的终点由 $\bar\eta$ 给出，双步返回 $r g_v=-g_v\bmod M$，即原顶点。重选代表 $ug_v$ 时所有半边同步变换 $D\mapsto uD$。这是未合并平行边的真 $r$-Brandt 图 $\mathscr G$。$M>2$，实际顶点的标记稳定子平凡（$\Gamma$ 的缩约单射），每顶有 $r+1$ 条可区分的半边。把忘去主级后的原测试向量拉回，仍记 $F$。
+
+固定每条无向边的方向为负范数顶 $v$ 到正顶 $w$，置 $h(v,w)=F(w)-F(v)\bmod p$，反向取负。BHKO 命题 5.12 在此曲线的正根数上给 $F(v)=0$ 对所有这些负顶成立。即使不用该条，任一顶从顶向外的流量也是真 $T_rF-(r+1)F=0\bmod p$。故 $h\in H_1(\mathscr G,\mathbf F_p)$。该类有整提升 $\widetilde h\in H_1(\mathscr G,\mathbf Z)$，因为图的 $H_0$ 无挠。$\widetilde h$ 在每条边即使增加整 $p$ 倍，也不影响下面的剩余离散对数。选减范数为一的真标记 $g$ 且 $F(g)\ne0\bmod p$，如 (AS3) 前部所证；到它的边给 $h(e)\ne0$。
+
+在 $k=\mathbf F_{r^2}$ 上把每个顶换作一条 $\mathbf P^1$、每个其上的 $\mathbf F_r$ 半边点与反边半点粘合为一节点，记所得分裂节点曲线为 $X_0$。对任一逐分量次数零线丛，归一化上各条直线的限制可平凡化；节点处的过渡量模顶点标量就是 $H^1(\mathscr G,k^\times)$。因此 $\operatorname{Pic}^0(X_0)(k)=H^1(\mathscr G,k^\times)$，整图循环的特征由有向边过渡量乘其流量次幂得到。这里直接用其构造，不需要把切换判别式 $3r$ 的特征零新形式与原 $E$ 先作识别。
+
+令原第二个不可分裂 Cartan 在 $k$ 上的两个特征点为 $\tau^+,\tau^-$，方向按物理坐标 $z/\bar z$ 的零、极排列，两者互为 $r$ 次 Frobenius 共轭。对每个 $l$ 处原出线 $C$，选 $N\beta=l,\ \operatorname{im}\beta=C$，$v=v(C)=[\bar\beta]$。为使所有 $C$ 在同一顶的局部框相同，从十二个右生成元中选 $\bar\beta\equiv g_v\bmod M$ 的唯一者。置
+$$
+ t_C^\pm=\beta^{-1}\tau^\pm\in\mathbf P^1(k)\setminus\mathbf P^1(\mathbf F_r),
+ \quad Z=\sum_C [L_1(C)]\,([t_C^+]-[t_C^-])_{v(C)} .
+ \tag{AT1}
+$$
+$[L_1(C)]$ 是任意整提升，处处在光滑轨，每分量次数零。若重选 $g_v'=ug_v$，代表改为 $\beta\bar u$，局部特征点及半边同随 $u$ 变换；故保全真实相对框。(AT1) 的 $p$ 商与提升无关。于每个负顶取
+$$
+ u_v(X)=\prod_{C:v(C)=v}\left(\frac{X-t_C^+}{X-t_C^-}\right)^{[L_1(C)]},
+ \qquad u_w=1\quad(w\text{ 正}).
+ \tag{AT2}
+$$
+在 $\infty$ 的比值取一。$u_v$ 是 (AT1) 在该分量的精确主除子的函数。取由目标平凡化框在来源框的坐标为节点过渡量的约定，于负向正的节点 $e=(v,w,D)$ 它为 $u_v(D)$：$\mathcal O(Z)$ 的来源框是 $1/u_v$，目标框是一。故用这个约定有 $\widetilde h([Z])=\prod_e u_v(D)^{\widetilde h(e)}$。用相反过渡约定同时将特征取逆。
+
+把物理 $L_2$ 延展到 $k^\times$，杀 $\mathbf F_r^\times$。各 $(D-t_C^+)/(D-t_C^-)$ 与 $z(\beta D)/\overline{z(\beta D)}$ 都是几何次数一的有理函数、有相同零极，因此仅差一个常数。在 $\mathbf F_r$ 半边处其值均属范数一群。前者的 $L_2$ 值就是 $2L_2(\beta D)$ 加仅依 $C$ 的常数。每顶 $h$ 总和零使这样所有常数整齐消去。又 $\beta$ 置换 $r+1$ 出线，$\sum_D L_2(\beta D)=0$。由 (AS1) 的两步真实次序得
+$$
+ L_2(\widetilde h([Z]))=
+ \sum_e h(e)L_2(u_v(D))=2\sum_{C,D}L_1(C)L_2(\beta D)
+                                      F(\bar\eta\bar\beta x_0)=2K_B .
+ \tag{AT3}
+$$
+中间 $D$ 是 $\beta$ 后第二因子的线，原出发第二线是 $\beta D$。这里每个 $l$ 线一次、每个 $r$ 线一次；若在两处都用生成元写，应同时除 $12^2$。
+
+对 $p\gg_M1$、$l\gg_{M,p}1$，至少一个 $C$ 有 $L_1(C)\ne0$。在其负顶，任意两不同 $C,C'$ 的 $(t_C^+,t_C^-)$ 无共同点，对 $r$ 充分大成立。确实先在特征零看两个特征线，重合迫 $\beta'\beta^{-1}\in K^\times\sqcup K^\times j$；范数一、可能的分母仅是惰性 $l$，所以 $\beta'\beta^{-1}\in\Gamma$。同时 $\bar\beta'\equiv\bar\beta\equiv g_v\bmod M$ 及 $l\nmid M$ 迫 $\beta'=\beta$。约化只删有限多个 $r$。因而 (AT2) 的 Kummer 覆盖几何连通，支点至多 $2(l+1)$；如在 (AS2) 的覆盖上作所有常数扭，对每个 $a\in\mathbf F_p$ 有
+$$
+ \#\{D\in\mathbf P^1(\mathbf F_r):L_2(u_v(D))=a\}
+         =(r+1)/p+O(l\sqrt r).
+ \tag{AT4}
+$$
+于是 $r$ 充分大时原同一个 $v$ 的节点取遍 $p$ 个数值。如果 $[Z]\in p\,\operatorname{Pic}^0(X_0)(k)$，全部边的 $L_2$ 胶合量应是顶点余边界。对固定 $v$，这种余边界取值至多正顶个数，仅依 $M$。取 $p$ 大于该数便矛盾。甚至存在两个同起讫的真实平行边，其双边整循环的特征已在 $Z$ 上测出非零。
+
+把相同 $(v,w)$ 的所有半边合成端点乘积
+$$
+ W_{vw}=\prod_{D:\,v\to w}u_v(D),\quad
+ 2K_B=\sum_{v-,w+}F(w)L_2(W_{vw}),\qquad
+ \prod_w W_{vw}=(-1)^{\sum_{C:v(C)=v}[L_1(C)]}.
+ \tag{AT5}
+$$
+最后一式由 $\prod_{D\in\mathbf P^1(\mathbf F_r)}(D-t)/(D-\bar t)=(t^r-t)/(\bar t^r-\bar t)=-1$。所以每行原始对数总和恰零。具体计算 $W_{vw}$ 可置 $P_{vw}(X)=\prod_{D:\,v\to w,\ D\ne\infty}(X-D)\in\mathbf F_r[X]$，按 $C$ 将 $P_{vw}(t_C^+)/P_{vw}(t_C^-)$ 乘起即可。所需端点乘积数至多为此固定主级顶点数的平方。已证 $h\bmod p$ 与 $[Z]\bmod p$ 各自非零。平行双边上 $h$ 的两个值相同，(AT4) 的双边检测没有排除 (AT5) 的固定 $F$ 列投影为零。
+
+[BHKO 修订本，命题 5.12 与印页 21 式 (3.7)](https://arxiv.org/pdf/2408.13932)。
+
+**状态：本节各显示恒等与局部/行/图非零只按各自范围使用；原双角总周期的独立非零仍未证明。**
