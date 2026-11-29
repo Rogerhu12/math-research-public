@@ -267,3 +267,7 @@
 ## R924与Run112 — 公共周期C²有限位置和完整公开计算
 
 [完整证明](R924-periodic-tensor-Hermite-Cauchy-field-and-both-true-matching-interfaces.md)；[全部交付](../computations/run112-prescribed-exit-shoulders-delivery.json)，56049B/Gitd3377d71e96831fba5d7fe43c5cd531e3ffc1bc1；request49005B/Git6fc016758969c198b9c20639683bc3886c5aab8b；参数12285B/Gitbbbb49cc02107b248e2b75cd6795d3e819f0c728。56科学（55源码+参数）及完整控制身份保，全部74路径逐项核无覆盖冲突。原ODE节点/公差不动，改公共9jet周期双五次位置；训练、冻结、末态用同场自身F0，完整三处接口/共享节点/周期及径接缝实测。12次半余量真实primitive、原18阶段/三家固定精化/207相/21整网全预算。该普通push触发公开workflow，真实run/job/PID随返回记录，prepared前两版本完整身份保。固定.146曲率比较不冒直径归一法管。
+
+## R928 — 真整肩的法向像次数障碍
+
+[完整证明](R928-the-Gauss-map-of-a-whole-nonpositively-curved-shoulder-excludes-the-prescribed-retreated-cap.md)，11110B/Git6d53fca9eec586e06dcccaafce1151e6c8ce6c6d。完整原上肩K≤0、总绝对Gauss面积2β=2.44。实际新cap曲normal在有严格负K的rim足处逸出原球扇；全真实四边的normal同伦只落两个固定大圆及两刚端弧。C¹ normal的正则值所有前像同负号，与真实粘合闭球面积零/degree零冲突，连孤立正相精确浸入也排除。未建立1e−6容差障碍；不排更换真实初g/端边。114仍完整prepared，无run/job/PID，局部正向与R926 Codazzi结论各自保留。

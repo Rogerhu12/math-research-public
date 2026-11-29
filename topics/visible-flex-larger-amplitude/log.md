@@ -173,3 +173,7 @@ root核全22155B，实际原弧两段差给初平方余>2.02，完整变弦预�
 ## 2026-11-29 — R924完整接缝证明与Run112原预算启动
 
 root核完整R924、全新Native/改后shoulders/全width与facts、phase实际构造/冻结/末态F0绑定及workflow/参数；与既有R922六模块审核合并，未宣称未读全源。原初残差Y,V,A全0从真实rhs与零initial state可见。56科学与全部manifest路径身份一致，旧实际run108/109/110完全不改。子代理此前对6份新源作静态AST解析的事实保留，已明确停止后续本地AST/导入/fixture/数值检查，全部实际执行留公开Actions，不拿解析作科学返回。新表只修结构C²接缝，整g/II/reach/degree仍各自待真实返回。R928新全肩Gauss像障碍经独立核对，114仍完整prepared不触发。
+
+## 2026-11-29 — R928完整Gauss边界限制与方向更换
+
+root全读并独立核11110B，math另独立核完整两半/真rigid cuts/θ与normal符号、实际E*、C¹ Gauss局部逆及面积公式、closed sphere粘合degree。只用一真实上带即可，不借原R918弦或特定射击。标准degree积分公式另核MIT Differential Forms §4.7（https://math.mit.edu/classes/18.952/2019SP/18.952_book_2019.pdf），本稿明确用等维C¹面积公式和分片C¹粘合，未把光滑定理无说明降阶。停止在此旧固定输入追精确G=0，114未运行保持prepared；实际新Gauss边界/初g继续。112真实首科学note b7987d99726baef20d3a669726249c872555fa4e核PID2755/source264769de/首读同源/09:01:05Z/NumPy2.2.6 SciPy1.15.3；本H仅缩写导航，前完整H/open有不可变指针且runner行保全。
