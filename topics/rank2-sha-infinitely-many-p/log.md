@@ -224,3 +224,7 @@ source 86535e20039ca1e87086c926286cc2adbd9b7a47，run [46264245823](https://gith
 ### 2026-11-29 13:07:10 UTC — R1078 §41
 
 原2、3局部型和全局回返给负曲的精确Möbius核，89处新标不可删。固定89真六次type的角色和把原toric重叠降至CM曲线的模三迹，给v₃(m)=−2及非零；未把一个投影当成整个原负槽。 全文[原正负曲线的第二框与89处真整重叠](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)；单结论即推。API已读公开b4354950eb7dc7c0f8e2cba6fed3303a222122c3、私库b7f75dcdc9f76390b985e2bb14b261e96dbfee0f，四README/QUEUE同；实际pull仍因执行器中断待补。
+
+### 2026-11-29 13:07:51 UTC — R1078 §42
+
+同一像格的逆元由左Γ消去，给十四维原评价。89三进整格迫实际纯三角非零，Cremona精确24/3中央比及原Waldspurger测试线给该角全球非零；同一C₁₅商上2h(k³)+2h(k⁶)≠0，保商与内嵌子群的区别。 全文[同一左标的真实三次周期与两条指定深路径](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)；单结论即推。API已读公开b6c52a93aeea189706956a4c97982d6803f61ffe、私库e5ae9596c507a2b08aab3d82e0d9dd1f3465f54b，四README/QUEUE同；实际pull仍因执行器中断待补。

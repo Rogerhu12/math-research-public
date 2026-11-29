@@ -687,3 +687,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1078 §41：原正负曲线的第二框与89处真整重叠
 
 **已证明。** 原2、3局部型和全局回返给负曲的精确Möbius核，89处新标不可删。固定89真六次type的角色和把原toric重叠降至CM曲线的模三迹，给v₃(m)=−2及非零；未把一个投影当成整个原负槽。 [完整证明](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。
+
+### R1078 §42：同一左标的真实三次周期与两条指定深路径
+
+**已证明。** 同一像格的逆元由左Γ消去，给十四维原评价。89三进整格迫实际纯三角非零，Cremona精确24/3中央比及原Waldspurger测试线给该角全球非零；同一C₁₅商上2h(k³)+2h(k⁶)≠0，保商与内嵌子群的区别。 [完整证明](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。
