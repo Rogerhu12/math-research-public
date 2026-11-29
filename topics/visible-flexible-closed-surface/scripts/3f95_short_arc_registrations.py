@@ -88,6 +88,52 @@ def verify_ports(ports,d):
     return errs
 
 
+def native_nine(ports,d):
+    """Compare all nine physical vectors with a separately rotated old chart.
+
+    Its six direct jets come from CommonCutSource.point. The three higher
+    slots use fourth-order angular differences of those physical vectors,
+    after expressing their two displaced bases in the center basis. Two
+    step sizes and extrapolation quantify this diagnostic's numerical error.
+    """
+    end,scale,shift,_=d
+    u=np.linspace(0,np.pi/3,45)
+    delta=ports.raw.delta
+    src=ports.raw.source();src.scale=scale;src.height=shift
+    def rotate(v,angle):
+        co,si=np.cos(angle),np.sin(angle)
+        a=np.empty_like(v)
+        a[...,0]=co*v[...,0]-si*v[...,1]
+        a[...,1]=si*v[...,0]+co*v[...,1]
+        a[...,2]=v[...,2]
+        return a
+    def at(off):
+        v=np.asarray(u,dtype=api.joint.LD)+off+delta
+        q=src.point(end,v)
+        # Explicit original-world conversion, ambient -delta rotation and
+        # final return to the unshifted frame at this center angle u.
+        return rotate(rotate(rotate(q,v),-delta),-u)
+    zero=at(0.)
+    E=ports.right(end,scale,shift,u)
+    errors={str(k):float(np.linalg.norm(E[k]-q,axis=1).max()) for k,q in zip(api.KEYS,zero)}
+    def high(h):
+        m2,m1,p1,p2=[at(x*h) for x in (-2,-1,1,2)]
+        d1=(m2-8*m1+8*p1-p2)/(12*h)
+        d2=(-p2+16*p1-30*zero+16*m1-m2)/(12*h*h)
+        return {(1,2):d1[4],(2,1):d1[3],(2,2):d2[3]}
+    h1=high(.0012);h2=high(.0006)
+    convergence={}
+    for key in h2:
+        q=(16*h2[key]-h1[key])/15
+        err=float(np.linalg.norm(q-E[key],axis=1).max())
+        ref=float(np.linalg.norm(E[key],axis=1).max())
+        errors[str(key)]=err
+        convergence[str(key)]=float(np.linalg.norm(h2[key]-h1[key],axis=1).max())
+        if err>3e-5*(1+ref):raise ArithmeticError(f"Registered native high derivative {key}: {err} versus scale {ref}")
+    if max(errors[str(k)] for k in api.KEYS)>1e-9:raise ArithmeticError("Registered literal original six jets")
+    return dict(errors=errors,two_step_change=convergence,approximate_only=["(1, 2)","(2, 1)","(2, 2)"])
+
+
 def run(o):
     o.work.mkdir(parents=True,exist_ok=True)
     dpath=o.data or o.work/"m12-prefix-data.npz.gz"
@@ -99,11 +145,13 @@ def run(o):
         raise ValueError("Different complete incoming finite donor")
     caps=cut_data(ports,o.early)
     u=np.linspace(0,np.pi/3,53);t=np.unique(np.r_[np.linspace(0,1,37),.007,.021,.979,.993])
-    rows=[];checks=[]
+    rows=[];checks=[];right_checks=[]
     for flip in (0,1):
         cfg=registered(ports,flip)
         for key in sorted(caps):
             end,scale,shift=key
+            right_checks.append(dict(registration=flip,cut=end,scale=scale,height=shift,
+                                    **native_nine(cfg,(*key,1.))))
             for L in (.34,.44,.54,.65,.73,.83,.95,1.08,1.24):
                 d=tuple((*key,L));cap=dict(caps[key],L=L)
                 fld=design.Field(cfg,d,t,u,4,2,False)
@@ -131,9 +179,9 @@ def run(o):
         if tuple(q["design"])==BASE:print(json.dumps(dict(stage="same_historical_placement",**q)),flush=True)
     result=dict(schema="whole-cap-two-D3-registrations-screen-v1",donor_sha=ports.payload_sha,
         early_sha=None if o.early is None else arc.hashfile(o.early),source_sha=arc.hashfile(Path(__file__)),
-        checks=checks,rows=rows)
+        checks=checks,all_nine_native_checks=right_checks,rows=rows)
     with o.out.open("x") as f:json.dump(result,f);f.write("\n")
-    print(json.dumps(dict(stage="actual_screen",rows=len(rows),checks=checks)),flush=True)
+    print(json.dumps(dict(stage="actual_screen",rows=len(rows),checks=checks,unique_nine_tables=len(right_checks),\n        max_nine_comparison={k:max(q["errors"][k] for q in right_checks) for k in right_checks[0]["errors"]})),flush=True)
 
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
