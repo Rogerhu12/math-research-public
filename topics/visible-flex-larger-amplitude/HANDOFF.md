@@ -26,7 +26,6 @@ root于2026-11-29T19:34:13.274182+00:00在公共Actions临时partial sparse clon
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) e2007954fc771545c4d93ef45e219ee079f3d55f
 <!--run122-curved-dwell-true-metric-triples-long-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-long-gc-46287467262-1.json) 双README真pull cdd841a567955ecb0fa011fcbec069ebc10730c3
 <!--run120-null-moment-straight-intervals-short-gc-->120 [实测](notes/run120-null-moment-straight-intervals-short-gc-46272412520-1.json) 双README真pull ec4278782da1107c2f4a70fceac457bebfe03745
-<!--run120-null-moment-straight-intervals-middle-gc-->120 [实测](notes/run120-null-moment-straight-intervals-middle-gc-46272412520-1.json) 双README真pull 62510535b8a11487f38e1ebbab34d5ed2d6c1fc5
 <!--run124-fixed-analytic-guide-complete-spheres-standard-reverse-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-standard-reverse-46296788551-1.json) 双README真pull c5ba0d5596343340211c1233c01ced959f326590
 <!--run124-fixed-analytic-guide-complete-spheres-enriched-reverse-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-enriched-reverse-46296788551-1.json) 双README真pull 420bb3123fb8d05621e76ea80355fa8eeb35125b
 <!--run120-null-moment-straight-intervals-long-gc-->120 [实测](notes/run120-null-moment-straight-intervals-long-gc-46272412520-1.json) 双README真pull df0b3e2fb42ad8d676832653298ae83347aa8cb0
@@ -40,3 +39,4 @@ root于2026-11-29T19:34:13.274182+00:00在公共Actions临时partial sparse clon
 <!--run123-strong-end-expanded-affine-annuli-long-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-long-gc-46292713295-1.json) 双README真pull a939760a77f608224b6b48e7699abe3693c5b707
 <!--run123-strong-end-expanded-affine-annuli-middle-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-middle-gc-46292713295-1.json) 双README真pull 0408f4049c60e427ab2aa14209ead22dc58ec6e5
 <!--run123-strong-end-expanded-affine-annuli-short-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-short-gc-46292713295-1.json) 双README真pull e3b14a6a80a8e73581414fa8ade1488b493f58cb
+<!--run120-null-moment-straight-intervals-middle-gc-->120 [实测](notes/run120-null-moment-straight-intervals-middle-gc-46272412520-1.json) 双README真pull 0345e2b8aeff7ff1234551e3d2b087bf6c1e264d
