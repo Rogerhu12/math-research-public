@@ -147,3 +147,9 @@ R976完整证明见[原稿](results/R976-a-two-sided-equatorial-strip-across-the
 R977完整原稿以实际R975非线性两行解为种子，推得同标签Gaussian area density能量充分式，真Darboux/parallel lift、完整Monge–Ampère符号与det=ad−bc<0。实际三轴Hamilton响应按ε、ε、ε²缩放全相正定，三实位置积分严格为零；原三Gram仅在coframe层代数精确，ambient torsion仍Oε3，不能当闭嵌入。root独立逐式审核，metric代理亦完成交叉核对。
 
 本条公共Actions真实CLI pull于2026-11-29T16:21:38.676268+00:00至56adf3f5dd65c1cac8fbe545e0628de97d901bf7后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R978-whole-equatorial-strip-two-rows — Astra-larger-e4e2a2bf-20261126
+
+R978原稿付整低equator两行、完整端periods及同一实际闭面几何。root核Neumann退化能量及四真height jets、实际有限clock下Cartesian C4增益、aligned图插值/Fermi真流、两端6pose射击和rectifying cylinder、全壳C2拼接与近远两符号法弦。早相任意选有限m三Gram；宏观终相xx真实缺口>.45明确保留。
+
+本条公共Actions真实CLI pull于2026-11-29T16:21:42.471826+00:00至2419a8536e7f5dbcc281938cb142228991f21d8f后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
