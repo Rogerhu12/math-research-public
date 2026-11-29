@@ -489,3 +489,17 @@ R1076§4非FF后立即实际pull --rebase：公共已读0009fbcdf5977099829661e3
 根会话手算核对八项后提交独立卷积源及仅手动派发工作流。源5879B/SHA256 14c034e61dbf6866b8f18471f1cf3e960a038e941c2bc6dea0fb902969a5001c；本地只作文本/AST/哈希。单容器4CPU/16GB/300s。派发前须再次核账户并发；此提交没有数学运行回执。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
 
 R1067 transverse Hilbert check source非FF后立即实际pull --rebase：公共已读af908800e209b3790037acaae8e34d38fd7cf1e1（2026-11-29 00:15:16 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 00:19:11 UTC：R1076 §5：每个系数素的原 AJ 与真正惰性 shadow 双向检测
+
+独立复核原AJ同p双向命题：固定5/7 Frobenius的真剩余次数、两CM角、cZ、完整cyclotomic commutator、p惯性和原整收缩全部保留。另记Actions手动dispatch实际HTTP403、无启动；原核验源改用本库既有push触发并在推送前再次核账户配额，不改变数学核验源或其哈希。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R1076§5 and public formal check非FF后立即实际pull --rebase：公共已读3ab63c549d2fbc4928d33a0b5cc5fc13335434ba（2026-11-29 00:19:33 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1076§5 and public formal check非FF后立即实际pull --rebase：公共已读12909eb1ca8de10ea908554d3b3a8e09c1171a59（2026-11-29 00:19:44 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1076§5 and public formal check非FF后立即实际pull --rebase：公共已读9f7a371ec7e2cbdd56ee6343c591b9afe3b870b9（2026-11-29 00:19:57 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1076§5 and public formal check非FF后立即实际pull --rebase：公共已读861d690cda9bf60a3de30ce0c0241480874c6d7f（2026-11-29 00:20:07 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1076§5 and public formal check非FF后立即实际pull --rebase：公共已读502364db9d92f709a82db41672edbecdf025fdef（2026-11-29 00:20:17 UTC），根/本题README diff为空；更新本次未发布提交并重推。

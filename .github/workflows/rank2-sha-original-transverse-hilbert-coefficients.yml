@@ -1,5 +1,9 @@
 name: Rank2 original transverse Hilbert coefficient verification
 on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/rank2-sha-original-transverse-hilbert-coefficients.yml'
   workflow_dispatch:
 permissions:
   contents: read

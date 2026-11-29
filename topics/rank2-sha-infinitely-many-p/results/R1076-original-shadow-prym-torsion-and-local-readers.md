@@ -79,3 +79,57 @@ $F_*v$ 是 $F_*(Ne)$ 的原 Kummer Frobenius 坐标。$\ker\pi^*$ 是此循环�
 ### 4.4. 尾上确能看到的 Kummer 平移
 
 在固定 R、形式参数和 \(\beta,\gamma_R\) 且剩余域作用平凡的子群上，若改变 Q_R，差为 \([\varpi]\)-核点。其 s_E 参数为 0 或 \(\beta\zeta\)，其中 \(\zeta^{p-1}=1\)。根据原形式群加法线性首项，缩放 \(s/\beta\) 后所有二次及以上项在特殊纤维消失。因此尾的几何作用为 \(S\mapsto S+c_R,\ U\mapsto U\)，其中 \(c_R\in\mathbf F_p\) 是 \(gQ_R-Q_R\) 的真实 \(\varpi\)-Kummer 坐标（采用反变坐标作用时取负）。这是固定临界值 A(R) 的局部 Kummer 角色，且说明原 A 的临界值得以何种形式进入尾；\(B,F\) 尚须经§3的原 \(e_*\) 平移和推前进入。p-rank 零只使几何特殊纤维的 p-阶点退化到原点，不能从中读出所需非零。
+
+## 5. 同一系数素上的原最高 AJ 与真正惰性 shadow 双向检测
+
+取 R859(1)–(6) 的同一个 \(H=H_{34}\)、\(E=E_0:y^2=x^3+1\)、\(\Pi\) 和原完整整倍循环 \(Z=\widetilde{\mathcal Z}\)，包含原 Artin 投影时保其全部有限系数；Galois 固定外部系数。取 E 的 CM 域 \(K=\mathbb Q(\omega)\)。系数素 \(p\) 在 K 分裂，\(\mathcal O\) 为原系数域在任一所选 p 处的整数环。令
+\[
+ T=\Pi H^3_{\rm et}(E^3_{\bar H},\mathcal O)(2)=T_+\oplus T_-,
+ \qquad T_m=T/p^a T,\qquad m=p^a .
+\]
+两条 CM 线各为自由一维，\(G_H\) 作用由 \(E[p^a]\) 决定。若 Z 已选单侧，则把它纳回同一两线格并保持其余坐标为零；无需先假设 Z 来自实域。
+
+### 5.1. 两枚固定 Frobenius
+
+取真实算术 Frobenius，故在 R859(21) 给出的几何 Frobenius 值上取逆。5 在 K 惰性，\((5)\) 为 \(\mathcal O_{34}\) 中与 conductor 互素的主理想，故在 \(H/K\) **完全分裂**。H 上每个 5 位的剩余域准确为 \(\mathbb F_{25}\)。因 \(E/\mathbb F_5\) 的五次 Frobenius 平方为 \([-5]\)，在 \(H^3(2)\) 上几何 Frobenius 为 \(-5^3/25^2=-1/5\)，故所取算术 \(d_5\in G_H\) 在两条线上**均为 \(-5\)**。没有额外的剩余次数幂。原 Artin 角色通过 \(\operatorname{Gal}(H/K)\)，在 \(G_H\) 平凡；外部固有系数也没有任何 \(d_5\) 因子。
+
+固定 K 上一个 7 位及一个 H 上方位，剩余次数 \(f=[k_7:\mathbb F_7]\) 固定。\(7=\pi\bar\pi\)，取 E 的真 CM 七次 Frobenius 根 \(\pi\)。算术 Frobenius \(d_7\in G_H\) 于两条线的两值（次序依嵌入）是
+\[
+ b_+=(7^2/\pi^3)^f,\qquad b_-=(7^2/\bar\pi^3)^f.
+\]
+两值之比不是 1，因为 \((\pi),(\bar\pi)\) 是不同的素理想。对每个分裂 p 选择的 K 嵌入把两值都送进 \(\mathbb Z_p\)（\(p\ne7\)）。可明确排除下述固定有限集合：\(2,3,5,7,17\)，R859 原分母 D 的素因子、固定系数域和固定几何数据的坏素，以及 \(N_{K/\mathbb Q}(7^{3f}(b_+-b_-))\) 的素因子。最后的范数是非零整数。其余分裂 p 上 \(b_+-b_-\) 是单位。
+
+### 5.2. 固定 m 的双向命题
+
+若原 \(a_Z=AJ_p(Z)\) 在 \(H^1(H,T_m)\) 的约化非零，则存在正 Dirichlet 密度的一组**有理素数 r**，在 K 惰性，\(v_p(r+1)=a\)，且至少一个 H 上方位 \(\mathfrak r\) 的原完整 \(\mathscr S_{\mathfrak r}(Z)\) 在 \(E(\mathbb F_{r^2})/p^a\) 的所选系数分量非零。反之，一次这样的非零即迫使所用同一个 \(a_Z\bmod p^a\) 非零。
+
+置 \(L=H(E[p^a])\)。\(L/\mathbb Q\) 正规且 \(\operatorname{Gal}(L/H)\) 阿贝尔，因为 H 包含 K，CM 自同态全部在 K 上。该有限群中 \(d_5\) 中心，其在 \(T_m\) 上的标量减一等于 \(-6\)，为单位。Sah 的 cocycle 恒等式给 \(H^1(\operatorname{Gal}(L/H),T_m)=0\)：若 d 中心，则 \((d-1)a(g)=(g-1)a(d)\)，用 \((d-1)^{-1}\) 得 coboundary。由 inflation–restriction，原非零约化的限制
+\[
+ z_Z:G_L\longrightarrow T_m
+\]
+是非零加法同态，且限制消除了所有 coboundary 选择。取一个真复共轭 \(c\in G_{\mathbb Q}\)（特别 \(c^2=1\)），同时取原几何共轭 cZ 的同态 \(z_{cZ}\)。两行 \(z=(z_Z,z_{cZ})\) 在 \(g\in G_H\) 的共轭下同以 \(\rho_m(g)\) 作用。这只用各行分别为 H 上的类。
+
+取 \(x\in G_L\) 使第一行非零，选择第一行一个非零的 CM 符号。可取 \(b_{\rm opp}\in\mathbb Z_p\) 为 \(d_7\) 在相反符号的特征值；取整数 \(B\equiv b_{\rm opp}\pmod {p^a}\)。令 \(h_0=d_7x d_7^{-1}x^{-B}\)，则
+\[
+ z(h_0)=(\rho_m(d_7)-b_{\rm opp})z(x).
+\]
+两行都只含同一个所选符号，第一行仍非零。再取 \(h=[d_5,h_0]\)，则 \(z(h)=-6z(h_0)\)。并且 \(h\) 为实际 Galois commutator，其**整个** cyclotomic 角色为 1。由循环类的 Galois 自然性，在 \(G_L\) 上严格有 \(z_Z(chc)=c\,z_{cZ}(h)\)。c 交换两条 CM 线但固定外部系数，所以
+\[
+ w=z_Z((ch)^2)=c\,z_{cZ}(h)+z_Z(h)\ne0.
+\]
+此式不要求 \(cZ=\pm Z\)。
+
+在所选 p 的分解群考虑惯性。H 在 p 不分歧，故该惯性子群包含于 \(G_H\)。\(T_pE\) 的两条整 CM 直和线上惯性作用分别为 \(\chi_{\rm cyc}\) 和 1：普通 étale 商不分歧、整 CM 分裂给两直和，再用 Weil determinant 判定连通线。因此在 \(\mathbb Q_p\) 的惯性中选 \(u\) 使 \(\chi_{\rm cyc}(u)\equiv1+p^a\pmod {p^{a+1}}\)，则 u 在 H 和 \(E[p^a]\) **两条线**上均为恒等，所以 \(u\in G_L\)。对 \(j=0,1\) 取 \(t_j=c h^j u\)。在 \(G_L\) 内 z 为同态，故
+\[
+ z_Z(t_j^2)=z_Z((cu)^2)+j w .
+\]
+二者不可能同时为零。取非零的 j；\(t_j\) 在 K 的限制为非平凡，在 H 的限制恰是 c，而
+\[
+ \chi_{\rm cyc}(t_j)\equiv-1-p^a\pmod {p^{a+1}} .
+\]
+
+将 L、\(\mu_{p^{a+1}}\) 与两行限制同态的有限核所定扩张的 \(\mathbb Q\)-正规闭包合成。对这个真正的有限 Galois 商中 \(t_j\) 的共轭类用 Chebotarev。所得惰性有理 r 有正密度，去除固定坏位仍然如此。可选正规闭包上的位使算术 Frobenius 恰为 \(t_j\) 的像；在其下 H 位，剩余域正是 \(\mathbb F_{r^2}\)，算术 Frobenius 是 \(t_j^2\) 的像。其在 \(T_m\) 恒等，原类在此位的 Frobenius 坐标是前述非零 \(z_Z(t_j^2)\)，且上述 cyclotomic 同余准确给 \(v_p(r+1)=a\)。R859(16)–(19) 的真实整收缩同构连同 Kummer 顺序保持 mod \(p^a\)，从而读取同一个完整 \(\mathscr S_{\mathfrak r}(Z)\)。反向立即由该相容和 restriction 给出。
+
+### 5.3. 每个 p 的精确量词
+
+因有限各层 \(H^0(H,T_m)\) 满足 Mittag–Leffler，整连续上同调类若在每个 \(H^1(H,T_m)\) 约化皆零即为零。R859(20) 又保证整 \(H^1(H,T)\) 无挠。因此对以上每个 p，原有理 \(AJ_p(Z)\ne0\) 当且仅当有正密度的惰性有理 r 满足 \(p\mid r+1\) 并在某一 H 位给原非零 p 初级 shadow。r 的集合可依 p 而变。命题没有给出满足左侧的无穷不同 p，也没有把这份原循环的非零等同于 usual-full-Sha 的 Robert 条件。

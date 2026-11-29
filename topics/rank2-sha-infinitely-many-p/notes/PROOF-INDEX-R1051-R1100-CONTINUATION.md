@@ -473,3 +473,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1067：原横向 Hilbert 八项的独立形式核验源
 
 固定原完整卷积、旧零和两个嵌入的 p=11,17,23 独立核验源已静态复核；仅公开 Actions 执行，未取得运行结论 [同编号全文](../notes/2026-11-29-original-transverse-hilbert-coefficient-check.md)。
+
+### R1076 §5：每个系数素的原 AJ 与真正惰性 shadow 双向检测
+
+固定d₅和d₇给真实两线分离、Sah单射与commutator；原AJ模pᵃ非零推出正密度惰性r且v_p(r+1)=a的同一原shadow非零，反向也成立；未给无穷不同p [同编号全文](../results/R1076-original-shadow-prym-torsion-and-local-readers.md)。
