@@ -30,6 +30,8 @@
 
 [原生全414格Cartesian比较](notes/2026-11-29-f9f458c8-native-cartesian-full-domain.md)已真返：入口和首12格局部改善，但未改后缀92格仍原Frenet域失败，全RMS=null、物理出口2.5739e−6未过门。局部N4096 Gram不冒全域收敛。改用原高模ExactLift保留的全域平滑低模初值μ=χ[.6+.4W(s;.01,.06或.18)]，[真实415节点/414格/97BC](notes/2026-11-29-f9f458c8-numeric-slow36-native-leaves.md)已全部通过定义域，物理BC2.52355e−16，但全RMS79.09595未收敛。选原s18完整raw（artifact15318176381）直接原完整Newton；只改变初值，不改变原g和方程。备份窄窗须两个原安装器同比值参数，单独标明表示改变。
 
+[全前缀解析初值公式及三层有限角/径扫描](notes/2026-11-29-f9f458c8-math-global-planar-seed.md)已给原χ不变的低模衰减来源；[短参考窗解析正域备份](notes/2026-11-29-f9f458c8-math-short-lift-planar-domain.md)须明确改变有限表示。当前只选已真通过原414格的原χs18进Newton。另有[旧22核/实际chart/normal图的全三分量比较](notes/2026-11-29-f9f458c8-math-cartesian-core-comparison.md)，仅为必要时新输入依据，原M96投影仍未过完整metric，不能凭局部Cauchy更易宣布原模型解出。
+
 ## O2. 真实非线性尾与闭合
 
 另接既有二重q20/M24全前缀的实际高幅非线性尾，不重跑R11几何。[R115](results/R115-twofold-fixed-cap-orbits-and-q20-closure-window.md)以固定双帽和四相位有限群排除全刚体族，免圆弧λ1与活动矩；允许新前缀全C0变化≤.0025，最终尾/帽|z|≥.321、同球R≤1.6、全σ≥.096、K≤125/12时held/D>.10015。该窗口是已证充分门，不是已返回尾；q20/M24完整固定场已实际重建并保artifact15314708756；首t=.0001全H真DN残差2.5061751991888343e−8未过原1e−9门，零warm被验收。续用该完整场/response/iteration，必要改真实求解路径/迭代，不再重复设计恢复。[原20步真实记录](notes/2026-11-29-f9f458c8-q20-native-history.md)显示严格下降而后期小步、图cond约1e11；先核全部6960原线性行及已保存更新重放，不能以cond推断方向失败。新gzip/数组未核同R11定义，几何数值不自动继承。原r.30/w.08高幅端口在旧低模继续中有正A根失败，必须保全实际g/全部24或32模，不能换g冒同g精化。
