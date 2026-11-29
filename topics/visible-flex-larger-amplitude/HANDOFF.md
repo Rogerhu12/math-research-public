@@ -4,32 +4,24 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29 03:16:59 UTC因02:30终端实际断连/恢复超时按§8从真实main `e8512da3cea9ae22a0e11f3541e6b7368b537d95`整合，双README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变。最后真实终端pull为02:28:25至af8b935af5e166ce95ab54c706b2831740cf0173，末CLI推40070c25454cca26c372b4b88edb95a640784f21。API读取不冒pull；每小时实际同步义务保留、终端可用即恢复。新README仅阅差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-29 03:18:22 UTC因02:30终端实际断连/恢复超时按§8从真实main `e3023ff4ae2b43930acfe972f8552194b1e8f08b`整合，双README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变。最后真实终端pull为02:28:25至af8b935af5e166ce95ab54c706b2831740cf0173，末CLI推40070c25454cca26c372b4b88edb95a640784f21。API读取不冒pull；每小时实际同步义务保留、终端可用即恢复。新README仅阅差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
 ## 当前研究与未付条件
 
-[续索引](results/INDEX-after-R770.md)及[本次整理前完整H](https://github.com/Rogerhu12/math-research-public/blob/7b64bca21228d058d8b7dba1fa1258072ca0df89/topics/visible-flex-larger-amplitude/HANDOFF.md)保原全证明/源参/预算/终态/分责；不重做。
+[续索引](results/INDEX-after-R770.md)与[本次整理前完整H](https://github.com/Rogerhu12/math-research-public/blob/e3023ff4ae2b43930acfe972f8552194b1e8f08b/topics/visible-flex-larger-amplitude/HANDOFF.md)保全部既证/源参/预算/终态/分责；不重做。
 
-- **完整闭双核。** R834同一环带已付准确三Gram/周期、握>.24999D、整像held>.2164D、全E3与含边界reach>.0348D；两rim自身非全等。R840两非刚lip闭成反射/竖移torus，各宏观与δE已付但两lip度量/全reach欠。反射零词初长<1.16对末弦>2.39迫Gram>3.24。77源40070c2/run46215990480/1 job141200136961/PID2694，11输入18stage/三三级69/7原末继续。
-- R843真竖移闭场精确g_xx、整角圈长/带面积，held>.2039D、握>.2127D、四真non-C³ rim付全E3；真3×3端积分允许非平面词。R844全时间两余Gram严格化成一个静态cell，静态ε→真初g误差2ε/(1−ε)，真全时τ→静态τ/(1−τ)，含两个P真实平移。**[80全源](notes/2026-11-29-run80-one-static-cell-two-true-lips-and-whole-torus.md)**14输入18stage/三冻结三级17/33/65及三69相7网，完整两空间lip/真端根/背景词同求，实run待返。两余行/全reach未付。
-- R839准确共g闭面trace/det费用迫lip非零det，W1,1变差不能由reach替代。R814/816/821/824/826/827/828完整厚核/二型/rim/世界末态保；R817/823仅指定有限精确场障碍。[76全末](notes/2026-11-29-run76-full-conformal-shell-terminal-conclusions.md)18/三三级69/7自然0，g0 Gram .034731/.037810/.035232、κ148/120/192败；三组9求值/六隐窗/21网身份齐，held下界.07077/.07387/.07310不足。R841付全4N+1角谱及真实三端条件投影/有限恢复；[79全末](notes/2026-11-29-run79-complete-endpoint-restoration-failure-and-shell-outcomes.md)原18/18真恢复失败、129结点+18反馈/147组三端残差，18均unbounded mean IVP；PID2706自然0/官方success，Gauss训练与rank未进、三冻结空/0相0网、原供体前后同。
-- **全四肩。** R829/830/831 plain宏观J开带、R833原g*零至小t*开带保；R835/837排指定中央/近拉直场，R836材轴换向不付肩。R838真定长/端位/切向比较；R842在J=[.45,.9]付真实四肩端帧/两jet与开环带，允许大κ，半帽积分已a1b6c7f真实勘正。**R845**原g*/F*全0.. .9四肩/真帽/长走廊同一带界场，握1.28/整像held>1.26相对整D<6.067、全E3、全点两侧法球r=.1821同时成立；不是切边conormal reach，剩余全角/压缩.43肩与闭完成继续。R846另换新初g：完整正宽平台四肩真压缩端距.89→<.65/全相>.596，配两真帽走廊/完整端头后r=.201、整D≤6.067/握1.28/held>1.25/全E3同时付；变p支持全肩与全角闭合欠，81直接求此全域。[81全源](notes/2026-11-29-run81-new-compressing-caps-and-all-remaining-angular-sectors.md)33输入/四分支/60报告60整网/24真帽转移和端头；run46219087531/1 job141209612203主管2584于03:10:09Z起，四worker待记。各域不拼同一解。
-- **[78全源](notes/2026-11-29-run78-full-radial-gauss-codazzi-and-true-cap-boundaries.md)**30输入四独立三层60报告60网/13–49相、四真帽CK/双SE3/六jet/角period。源04ee30ed/run46216698593/1 job141202335668，原worker2662–2665均实起。73旧46210785423/1两plain AttributeError0报告/栈未刊、两prebent续；真g.m/g.n修复后740bde7/run46212994496/1四族38输入60/60原预算全续。
-- 68/70各两g四族60/60原强Gauss/Codazzi/双period同付；59/62原18stage18transfer三末，63/64完整零/后缀续。R811双Gram与R812特定时间族障碍保，69/72准备未跑；Bour/guide/局部帽结论见历史，不代闭完成。
+- **闭双核主线。** R834原环带精确三Gram/周期/厚度与宏观已付，真rim自身非全等。R840反射/竖移非刚lip闭体付宏观/全E3，反射零词长度已排。R843竖移闭场精确横度量/整圈长/带面积；R844单静态cell度量换算真，R847两lip整crest/内部正宽三Gram条带已付。R848真正K带+C²散度唯一延拓排L≤.929共享开放screw-buffer的精确外lip，不排1e−6，原80继续。
+- **R849/R851新全域输入。** 真正双lip三维切向锥+正弧长密度具有全局唯一三向端矩根；固定物理l、真端/两jet及全周期/时间词均保。整初D<4.68、全最终像held>.9587（>.2048D）、开握径≥1（>.2136D）自动同场成立，不用小词根域。R849计原卷积归一与两真P；R851另有真实非平面嵌入基场及|Fll|≤1/.142的开子类，四真rim保时全E3。**余两Gram/混向主曲率/全非局部reach仍欠；83全源已备，直接求。**
+- **原闭体计算。** [77源](notes/2026-11-29-run77-double-core-and-two-true-lips.md)源40070c2/run46215990480/1 job141200136961/PID2694，11输入18stage/三三级69相7网原末续。[80源](notes/2026-11-29-run80-one-static-cell-two-true-lips-and-whole-torus.md)14输入/18/三冻结17/33/65/三69相7网；run46217382329/1 job141204445403/PID2732。[82源](notes/2026-11-29-run82-entire-periodic-time-dependent-lips-with-one-true-initial-metric.md)17输入同预算，释放lip缓冲区但核心握固定；run46219235403/1 job141210052157/PID2893，前三阶段实返、两余Gram仍大。各运行独立不换输入。
+- **四肩与新压缩输入。** R829–833原plain宏观/预载小相开带保；R835/837仅指定场障碍。R838真长/端位/切向，R842全四肩端帧/二jet高κ带已付且积分a1b6c7f勘正。R845原g*全0.. .9同一四肩/帽走廊带界场付握1.28/held>1.26/整D<6.067/全E3/两侧法球r=.1821；边界conormal与整角闭面未付。R846换新真初g，平台全四肩压缩端距>.89→<.65且全相>.596，帽走廊/全端头r=.201、握1.28/held>1.25/全E3；非平台肩与全闭周期欠。[81源](notes/2026-11-29-run81-new-compressing-caps-and-all-remaining-angular-sectors.md)33输入四分支60报告60整网/24真帽CK及端头；run46219087531/1 job141209612203主管2584/worker2608–2611。粗层真帽CK均返，整场Gram/空间周期仍大，细层继续。各域不拼同解。
+- **完整预载域。** [78源](notes/2026-11-29-run78-full-radial-gauss-codazzi-and-true-cap-boundaries.md)30输入四分支60报告60网/13–49相，全帽CK/双SE3/六jet/角周期；run46216698593/1 job141202335668/worker2662–2665。73旧46210785423两plain异常/原栈未刊、两prebent续；新740bde7/run46212994496四族38输入60/60完整预算续。68/70原强Gauss/Codazzi/双period各四分支60/60；59/62原18stage18transfer三末，63/64原零/后缀续。
+- **逆度量闭壳。** R814/816/821/824/826/827/828完整厚核/二型/rim/两ray/世界场保；R839真trace/det费用不由reach替代，R817/823仅特定有限精确场。R841全4N+1谱与三个真实有限端恢复。76完整18/三三级69/7自然0但Gram .0347–.0378/κ119–192败；[79全末](notes/2026-11-29-run79-complete-endpoint-restoration-failure-and-shell-outcomes.md)18/18恢复失败，129结点+18反馈147组三端残差、18真均值IVP无界；PID2706自然0/官方success，Gauss/rank未进、三冻结空/0相0网、供体前后同，需换真可行输入。
 
 ## 真实终态与原责任
 
-74/75各18/三三级69/7自然0，74三家与75前二各自连续宏观真，真实Gram/κ败；75第三仅下界不足。71/67/61/66及56/57/55/R787/60/65/58/50/51全末解释/全部原身份保。52/53取消仅16/18及8/11、child exit未知/原末未返；54全部科学18/三71相7网自然0，外job取消在postcheckout。三者全源/NPZ/网/原件身份保后退原非活raw，原规则观察仍保。47及43/44/45旧取消失存、R777/R774/49/40/46/48/R769/R771、RET100H–S原分责见固定完整H；活input/父/唯一状态不退。每次失败或子问题完继续真正欠项。
-
-[82全源](notes/2026-11-29-run82-entire-periodic-time-dependent-lips-with-one-true-initial-metric.md)17输入，释放全周lip缓冲区/真时间词，保核心开握；原18stage/三冻结/三69相7网全部保，实run待返。同g和全reach未付。
-
-R847付两lip整crest/内部正宽真三Gram带并装入一闭嵌入场；只付部分角域，全reach欠。
-
-R848真正K带+C²散度唯一延拓排L≤.929共享开放screw-buffer的精确外lip；不排1e−6，80原预算继续，82释放lip缓冲区。
-
-R849付真实全角包络：经度偏≤.15/纬度≤源β含两lip，整像held>.9587；D≤4.70时>.2039D，D<4.68时>.2048D，连续假设须同一场付。
+71/74/75/76全末Gram/κ败；74三家、75前二各自身连续宏观真，别组下界不足不冒失败上界。52/53取消缺末、child exit未知；54科学18/三71相7网自然0但外job在postcheckout取消。其原件完整身份保后退非活raw，全部旧终态/失存/责任按固定历史；活input/父/唯一状态不退，hash不补坐标。R811/812及69/72未跑原范围保。每子问题/失败后接真欠项。
 
 ## 各原runner真实规则读取与实际运行
 

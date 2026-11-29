@@ -486,3 +486,7 @@
 ## Run79：全部原端恢复失败与真实空终端
 
 [完整终态](../notes/2026-11-29-run79-complete-endpoint-restoration-failure-and-shell-outcomes.md)：run46219071745/1、job141209563048、PID2706自然exit0，官方03:12:58Z success；原18件均numerical_failure，129结点入口+18世界反馈共147组端恢复失败，18个unbounded conformal mean IVP。真正Gauss训练/控制rank/同场验证/终端相位/21网均未进入或未产出，三冻结列表空、三R820 false；原R780供体前后全hash同。逐18阶段三项带符号极值、原发生结点、三套失败索引和完整日志身份保留；不将退出0冒成几何成功。
+
+## R851：全局正弧长密度、真实三向端闭合与整像宏观
+
+[完整证明](R851-positive-arclength-density-closes-both-entire-periodic-lips-with-a-universal-macro-envelope.md)：全周期真三维切向锥和四方向保留窗给全局唯一正密度三向端根，按实际物理l重参数，真单位速/两端/二jet齐；任意大词自动付整初D<4.68、整像held>.9587、握≥1。另有非零yaw的全相真实嵌入基场，预约密度开子类真实|Fll|≤1/.142。余两Gram/全主曲率/全法弦与reach仍欠。逆矩阵的真实协方差与固定物理l的隐式JVP全给，不用局部小词域；初g仍取实际F0。
