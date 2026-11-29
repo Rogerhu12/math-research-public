@@ -1,0 +1,786 @@
+{
+  "schema": "isp-8542-unique-local-exact-execution-v1",
+  "session": "Astra-ISP-8542378f-20261127",
+  "executionKind": "local Linux terminal Python",
+  "actionsRun": null,
+  "sourceBasename": "2026-11-29-unit211-W-b0-f-positive-Bv-zero-full-NV-monic-mu-two-three-original-adjugates-mod1009-8542.py",
+  "sourceBytes": 15282,
+  "sourceSHA256": "135f84593c40809d0b13abaeb8771df1b03d8ed16b51e81ef8a18212a48ef6d9",
+  "sourceGitBlob": "155b60d201a690ad404914deb6335bf9ba683161",
+  "sourceCommit": "2f665847a5295c02bce13c042601ca177c21920a",
+  "startedUTC": "2026-11-29T01:52:49.106430+00:00",
+  "finishedUTC": "2026-11-29T01:52:50.006415+00:00",
+  "elapsedSeconds": 0.899957263001852,
+  "sourceExitCode": 0,
+  "outerTimeout": false,
+  "outerSeconds": 135,
+  "maxChildRSSKiB": 27416,
+  "pythonVersion": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "pythonFlintVersion": "0.9.0",
+  "rulesGitBlobsRead": {
+    "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+    "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+  },
+  "readCommit": "2f665847a5295c02bce13c042601ca177c21920a",
+  "thisDriverPerformsNoPull": true,
+  "stdoutBytes": 14424,
+  "stdoutSHA256": "3799b46aa4d37097aa268d6a7b9fec8bcd44890f989144b168945c5788fcd6dd",
+  "stderrBytes": 0,
+  "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr": "",
+  "unparsedStdout": [],
+  "mathematicalRecords": [
+    {
+      "JunitOnlyOnEntireBvZeroByPaper": true,
+      "headOldUnit": true,
+      "monicMuTwo": {
+        "coefficientProfileSHA256": "7a4fd9b07506ef7bdb048d7dd77bdf8413dec4c78e0895431a80942efc9d9746",
+        "denominatorTermsSum": 49,
+        "muDegree": 2,
+        "nonzeroCoefficients": 3,
+        "numeratorTermsSum": 66
+      },
+      "noOldQlambdaOrFourColumnOrProjection": true,
+      "originalNames": [
+        "original_q2",
+        "true_centered_E2",
+        "same_sigma_H",
+        "complete_raw_N4_V"
+      ],
+      "originalProfiles": [
+        {
+          "coefficientProfileSHA256": "3440844770b38fd7db47a75c7014545c10c742e2a43a0d12d1b00f7ab272007b",
+          "denominatorTermsSum": 46,
+          "muDegree": 2,
+          "nonzeroCoefficients": 3,
+          "numeratorTermsSum": 120
+        },
+        {
+          "coefficientProfileSHA256": "8bd81da12e56a25b4bc9311ccdcf4363962628a700b148d93d3671f35981f084",
+          "denominatorTermsSum": 27,
+          "muDegree": 2,
+          "nonzeroCoefficients": 3,
+          "numeratorTermsSum": 44
+        },
+        {
+          "coefficientProfileSHA256": "308aa1af51505a2431e5594964b57194a1d63f74adc01dd9645121aab39812a3",
+          "denominatorTermsSum": 42,
+          "muDegree": 3,
+          "nonzeroCoefficients": 4,
+          "numeratorTermsSum": 67
+        },
+        {
+          "coefficientProfileSHA256": "979e3a63a2ed85658592f5a1e54ca9eaaf8b3a758cb6246dd1aa9a0de2184057",
+          "denominatorTermsSum": 57,
+          "muDegree": 3,
+          "nonzeroCoefficients": 3,
+          "numeratorTermsSum": 107
+        }
+      ],
+      "rowProfiles": {
+        "E_sigma": {
+          "coefficientProfileSHA256": "8bd81da12e56a25b4bc9311ccdcf4363962628a700b148d93d3671f35981f084",
+          "denominatorTermsSum": 27,
+          "muDegree": 2,
+          "nonzeroCoefficients": 3,
+          "numeratorTermsSum": 44
+        },
+        "N2": {
+          "coefficientProfileSHA256": "9d5c2cc3955bf7f45cc121c5779014aceddef61fc463b602edcd88a9871d1742",
+          "denominatorTermsSum": 54,
+          "muDegree": 2,
+          "nonzeroCoefficients": 3,
+          "numeratorTermsSum": 122
+        },
+        "QB": {
+          "coefficientProfileSHA256": "e3f9e54078735ff5fc8a1966308eb37cf3c3e2d6301e19337e80b5f44a336bd4",
+          "denominatorTermsSum": 11,
+          "muDegree": 2,
+          "nonzeroCoefficients": 3,
+          "numeratorTermsSum": 19
+        },
+        "RH": {
+          "coefficientProfileSHA256": "fb0a3468ec7a43976657b58423ed4a9445a60654851d8e2833cacf2aae1dce73",
+          "denominatorTermsSum": 11,
+          "muDegree": 2,
+          "nonzeroCoefficients": 3,
+          "numeratorTermsSum": 16
+        }
+      },
+      "seconds": 0.5726795919981669,
+      "stage": "new_Bvzero_f0_four_same_mu_quadratics_complete_original",
+      "statistics": {
+        "FpBivariateDivisionReturns": 9810,
+        "actualOriginalDenominatorReturns": 0,
+        "baseInverseReturns": 2014,
+        "newAdjugateCoordinates": 0,
+        "newFourOriginalRowReturns": 4,
+        "newInputIdentities": 7,
+        "newPrimitiveFourOriginalReturns": 0,
+        "newRawValueReturns": 4,
+        "newRowDenominatorReturns": 0,
+        "newUncancelledFourOriginalReturns": 0,
+        "ordinaryMuPolynomialReturns": 16,
+        "ordinaryRhoMuReturns": 2,
+        "paidDenominatorProducts": 0,
+        "paidInputRemovals": 0
+      }
+    },
+    {
+      "allActualFourOriginalTagsPaid": true,
+      "originalDenominators": [
+        {
+          "bytes": 314,
+          "degrees_u_xi": [
+            4,
+            6
+          ],
+          "sha256": "977d6443c60a4fb4f360148ff60907c9da7127d020f68e02394bd6ab83d6f0db",
+          "terms": 27,
+          "totalDegree": 8,
+          "zero": false
+        },
+        {
+          "bytes": 288,
+          "degrees_u_xi": [
+            4,
+            6
+          ],
+          "sha256": "ab0735524b4ead220358b433f46c236405c3f2a603133dd03a50dfc7ec1a4fa9",
+          "terms": 25,
+          "totalDegree": 7,
+          "zero": false
+        },
+        {
+          "bytes": 209,
+          "degrees_u_xi": [
+            3,
+            5
+          ],
+          "sha256": "60fb20614845d6097e66260da526f688425a95bad6f65dbbf2167979e76634ae",
+          "terms": 18,
+          "totalDegree": 5,
+          "zero": false
+        },
+        {
+          "bytes": 288,
+          "degrees_u_xi": [
+            4,
+            6
+          ],
+          "sha256": "ab0735524b4ead220358b433f46c236405c3f2a603133dd03a50dfc7ec1a4fa9",
+          "terms": 25,
+          "totalDegree": 7,
+          "zero": false
+        }
+      ],
+      "rowScales": [
+        {
+          "bytes": 1463,
+          "degrees_u_xi": [
+            10,
+            13
+          ],
+          "sha256": "35e2711c1defa2b828dd708b4d49bc94797541e50a4f02fcf2b6c941954aeb75",
+          "terms": 121,
+          "totalDegree": 16,
+          "zero": false
+        },
+        {
+          "bytes": 604,
+          "degrees_u_xi": [
+            9,
+            8
+          ],
+          "sha256": "c953f9d2e814e93a100e1a0feeac344c8d38a75cc9972e0bf685619d5bfd422f",
+          "terms": 51,
+          "totalDegree": 13,
+          "zero": false
+        },
+        {
+          "bytes": 1276,
+          "degrees_u_xi": [
+            11,
+            13
+          ],
+          "sha256": "580ea6a1c646fbb12977f336fffb64b50a5eec0ec5b2ff6d663f25e7b2bf0e2e",
+          "terms": 105,
+          "totalDegree": 18,
+          "zero": false
+        },
+        {
+          "bytes": 288,
+          "degrees_u_xi": [
+            4,
+            6
+          ],
+          "sha256": "ab0735524b4ead220358b433f46c236405c3f2a603133dd03a50dfc7ec1a4fa9",
+          "terms": 25,
+          "totalDegree": 7,
+          "zero": false
+        }
+      ],
+      "seconds": 0.5963250149980013,
+      "stage": "new_Bvzero_four_quadratics_old_unit_row_denominators",
+      "statistics": {
+        "FpBivariateDivisionReturns": 10803,
+        "actualOriginalDenominatorReturns": 0,
+        "baseInverseReturns": 2219,
+        "newAdjugateCoordinates": 0,
+        "newFourOriginalRowReturns": 4,
+        "newInputIdentities": 7,
+        "newPrimitiveFourOriginalReturns": 0,
+        "newRawValueReturns": 4,
+        "newRowDenominatorReturns": 4,
+        "newUncancelledFourOriginalReturns": 0,
+        "ordinaryMuPolynomialReturns": 44,
+        "ordinaryRhoMuReturns": 2,
+        "paidDenominatorProducts": 115,
+        "paidInputRemovals": 0
+      }
+    },
+    {
+      "fourOriginalTerminalNotYetReturned": true,
+      "label": "N2_QB_RH",
+      "rowIds": [
+        0,
+        1,
+        2
+      ],
+      "seconds": 0.6056731389980996,
+      "stage": "new_Bvzero_fixed_three_adjugate_coordinates",
+      "statistics": {
+        "FpBivariateDivisionReturns": 10803,
+        "actualOriginalDenominatorReturns": 0,
+        "baseInverseReturns": 2219,
+        "newAdjugateCoordinates": 3,
+        "newFourOriginalRowReturns": 4,
+        "newInputIdentities": 7,
+        "newPrimitiveFourOriginalReturns": 0,
+        "newRawValueReturns": 4,
+        "newRowDenominatorReturns": 4,
+        "newUncancelledFourOriginalReturns": 0,
+        "ordinaryMuPolynomialReturns": 44,
+        "ordinaryRhoMuReturns": 2,
+        "paidDenominatorProducts": 115,
+        "paidInputRemovals": 0
+      },
+      "target": {
+        "bytes": 12793,
+        "degrees_u_xi": [
+          36,
+          40
+        ],
+        "sha256": "ab78484a4fdb7d9d5f19bbd8b0303b51532bd6be7e980467f89e9eb350fa4fde",
+        "terms": 941,
+        "totalDegree": 58,
+        "zero": false
+      }
+    },
+    {
+      "actualMultipliers": [
+        {
+          "coefficientProfileSHA256": "9310ede822b8e39eff66d70926b7f1e022c7d65955e220e0c722e4b68a9bddba",
+          "denominatorTermsSum": 2,
+          "muDegree": 1,
+          "nonzeroCoefficients": 2,
+          "numeratorTermsSum": 506
+        },
+        {
+          "coefficientProfileSHA256": "85da24ebf9f5819b3b756026a95f62a43b86ab06a8cf4dfbc5445540e7c88a01",
+          "denominatorTermsSum": 2,
+          "muDegree": 1,
+          "nonzeroCoefficients": 2,
+          "numeratorTermsSum": 617
+        },
+        {
+          "coefficientProfileSHA256": "2ca00afdbe4150c66ae0e13988fd486f25cfcfe45fa553f95fbc39a576166f96",
+          "denominatorTermsSum": 1,
+          "muDegree": 0,
+          "nonzeroCoefficients": 1,
+          "numeratorTermsSum": 302
+        },
+        {
+          "coefficientProfileSHA256": "9b43b98e8d0dd1dd282578e5c2bb33d1d26bde77272ac1c99e4b8d14ac4ff065",
+          "denominatorTermsSum": 1,
+          "muDegree": 0,
+          "nonzeroCoefficients": 1,
+          "numeratorTermsSum": 284
+        }
+      ],
+      "allActualDenominatorsReturned": true,
+      "allFourOrdinaryOriginalsReturned": true,
+      "commonAllFour": {
+        "bytes": 2239,
+        "degrees_u_xi": [
+          17,
+          17
+        ],
+        "sha256": "16bfd8c5aa26ed51a0abd8cc186a077ac8e4082b028c613eb1f6d0cc7e423f2a",
+        "terms": 174,
+        "totalDegree": 27,
+        "zero": false
+      },
+      "entireBvZeroF0GraphExcluded": false,
+      "label": "N2_QB_RH",
+      "noProjectionOrFactorization": true,
+      "normalized": {
+        "bytes": 1055,
+        "degrees_u_xi": [
+          8,
+          11
+        ],
+        "sha256": "1d804daf709c32e5acbbede85ebd14758b42219811eb395e4abd934ac3cc9aa1",
+        "terms": 88,
+        "totalDegree": 14,
+        "zero": false
+      },
+      "ordinaryTarget": {
+        "bytes": 4334,
+        "degrees_u_xi": [
+          19,
+          23
+        ],
+        "sha256": "b0b90f983b3a0595769e6c9a2d00a3ea646e5ec95c6a6d87dff82fa1eecb7c31",
+        "terms": 335,
+        "totalDegree": 31,
+        "zero": false
+      },
+      "paidLayers": [
+        {
+          "gcdLayers": 3,
+          "paidSupport": "u"
+        },
+        {
+          "gcdLayers": 1,
+          "paidSupport": "e"
+        },
+        {
+          "gcdLayers": 1,
+          "paidSupport": "Bw"
+        },
+        {
+          "gcdLayers": 2,
+          "paidSupport": "xi_plus_two"
+        },
+        {
+          "gcdLayers": 1,
+          "paidSupport": "u_minus_xi"
+        },
+        {
+          "gcdLayers": 2,
+          "paidSupport": "Nw"
+        },
+        {
+          "gcdLayers": 1,
+          "paidSupport": "M"
+        }
+      ],
+      "removedPaid": {
+        "bytes": 1148,
+        "degrees_u_xi": [
+          11,
+          12
+        ],
+        "sha256": "4dda6b59680ff421ecf9b7d5fdb62a62bc68ff6c242ac753ff4218cc0ebda81e",
+        "terms": 95,
+        "totalDegree": 17,
+        "zero": false
+      },
+      "rowIds": [
+        0,
+        1,
+        2
+      ],
+      "seconds": 0.6724634880010854,
+      "stage": "new_Bvzero_full_NV_same_mu_four_original_scalar_complete",
+      "statistics": {
+        "FpBivariateDivisionReturns": 11498,
+        "actualOriginalDenominatorReturns": 1,
+        "baseInverseReturns": 2357,
+        "newAdjugateCoordinates": 3,
+        "newFourOriginalRowReturns": 4,
+        "newInputIdentities": 7,
+        "newPrimitiveFourOriginalReturns": 1,
+        "newRawValueReturns": 4,
+        "newRowDenominatorReturns": 4,
+        "newUncancelledFourOriginalReturns": 1,
+        "ordinaryMuPolynomialReturns": 47,
+        "ordinaryRhoMuReturns": 2,
+        "paidDenominatorProducts": 126,
+        "paidInputRemovals": 11
+      },
+      "unknownZeroFacesRetained": true
+    },
+    {
+      "fourOriginalTerminalNotYetReturned": true,
+      "label": "N2_QB_Esigma",
+      "rowIds": [
+        0,
+        1,
+        3
+      ],
+      "seconds": 0.6745838770002592,
+      "stage": "new_Bvzero_fixed_three_adjugate_coordinates",
+      "statistics": {
+        "FpBivariateDivisionReturns": 11498,
+        "actualOriginalDenominatorReturns": 1,
+        "baseInverseReturns": 2357,
+        "newAdjugateCoordinates": 6,
+        "newFourOriginalRowReturns": 4,
+        "newInputIdentities": 7,
+        "newPrimitiveFourOriginalReturns": 1,
+        "newRawValueReturns": 4,
+        "newRowDenominatorReturns": 4,
+        "newUncancelledFourOriginalReturns": 1,
+        "ordinaryMuPolynomialReturns": 47,
+        "ordinaryRhoMuReturns": 2,
+        "paidDenominatorProducts": 126,
+        "paidInputRemovals": 11
+      },
+      "target": {
+        "bytes": 9031,
+        "degrees_u_xi": [
+          30,
+          33
+        ],
+        "sha256": "7d49f748cc889853a9c5e210adc9867068e6288b9202a54a493bce1efefdafff",
+        "terms": 675,
+        "totalDegree": 47,
+        "zero": false
+      }
+    },
+    {
+      "actualMultipliers": [
+        {
+          "coefficientProfileSHA256": "fa07092d516e05ed9b1701f3e077e85559dcb521859826a7d87a1c33a05921bc",
+          "denominatorTermsSum": 2,
+          "muDegree": 1,
+          "nonzeroCoefficients": 2,
+          "numeratorTermsSum": 532
+        },
+        {
+          "coefficientProfileSHA256": "5053a39615fe89f84cad9c946fdd59a82f3f7842bd48122b7c840430995f1a8d",
+          "denominatorTermsSum": 2,
+          "muDegree": 1,
+          "nonzeroCoefficients": 2,
+          "numeratorTermsSum": 667
+        },
+        {
+          "coefficientProfileSHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "denominatorTermsSum": 0,
+          "muDegree": -1,
+          "nonzeroCoefficients": 0,
+          "numeratorTermsSum": 0
+        },
+        {
+          "coefficientProfileSHA256": "8441e03b440333942f6637a034a56315a70d7a7a438a4522a062faa60cd17053",
+          "denominatorTermsSum": 1,
+          "muDegree": 0,
+          "nonzeroCoefficients": 1,
+          "numeratorTermsSum": 307
+        }
+      ],
+      "allActualDenominatorsReturned": true,
+      "allFourOrdinaryOriginalsReturned": true,
+      "commonAllFour": {
+        "bytes": 719,
+        "degrees_u_xi": [
+          9,
+          10
+        ],
+        "sha256": "9dd48230065e6546427c5ddb660b3e103f160ec8985d3ba1150a33420f713db6",
+        "terms": 60,
+        "totalDegree": 15,
+        "zero": false
+      },
+      "entireBvZeroF0GraphExcluded": false,
+      "label": "N2_QB_Esigma",
+      "noProjectionOrFactorization": true,
+      "normalized": {
+        "bytes": 1575,
+        "degrees_u_xi": [
+          11,
+          13
+        ],
+        "sha256": "61b45525a1f2536f36dbce918625d05b8e58943818de1b6edcfd84d0c8d2a6ce",
+        "terms": 129,
+        "totalDegree": 17,
+        "zero": false
+      },
+      "ordinaryTarget": {
+        "bytes": 4723,
+        "degrees_u_xi": [
+          21,
+          23
+        ],
+        "sha256": "afc933d71b779ed888425ee07e8436a70c76ab55f710ad75436f34d5e78465b4",
+        "terms": 364,
+        "totalDegree": 32,
+        "zero": false
+      },
+      "paidLayers": [
+        {
+          "gcdLayers": 3,
+          "paidSupport": "u"
+        },
+        {
+          "gcdLayers": 1,
+          "paidSupport": "e"
+        },
+        {
+          "gcdLayers": 1,
+          "paidSupport": "Bw"
+        },
+        {
+          "gcdLayers": 2,
+          "paidSupport": "xi_plus_two"
+        },
+        {
+          "gcdLayers": 1,
+          "paidSupport": "u_minus_xi"
+        },
+        {
+          "gcdLayers": 1,
+          "paidSupport": "Nw"
+        },
+        {
+          "gcdLayers": 1,
+          "paidSupport": "M"
+        }
+      ],
+      "removedPaid": {
+        "bytes": 853,
+        "degrees_u_xi": [
+          10,
+          10
+        ],
+        "sha256": "aeca4dba42f3f4b36820134af8c9b624b963db2636751de5e435399581136400",
+        "terms": 72,
+        "totalDegree": 15,
+        "zero": false
+      },
+      "rowIds": [
+        0,
+        1,
+        3
+      ],
+      "seconds": 0.709745178999583,
+      "stage": "new_Bvzero_full_NV_same_mu_four_original_scalar_complete",
+      "statistics": {
+        "FpBivariateDivisionReturns": 12046,
+        "actualOriginalDenominatorReturns": 2,
+        "baseInverseReturns": 2466,
+        "newAdjugateCoordinates": 6,
+        "newFourOriginalRowReturns": 4,
+        "newInputIdentities": 7,
+        "newPrimitiveFourOriginalReturns": 2,
+        "newRawValueReturns": 4,
+        "newRowDenominatorReturns": 4,
+        "newUncancelledFourOriginalReturns": 2,
+        "ordinaryMuPolynomialReturns": 50,
+        "ordinaryRhoMuReturns": 2,
+        "paidDenominatorProducts": 136,
+        "paidInputRemovals": 21
+      },
+      "unknownZeroFacesRetained": true
+    },
+    {
+      "fourOriginalTerminalNotYetReturned": true,
+      "label": "N2_RH_Esigma",
+      "rowIds": [
+        0,
+        2,
+        3
+      ],
+      "seconds": 0.7116980850005348,
+      "stage": "new_Bvzero_fixed_three_adjugate_coordinates",
+      "statistics": {
+        "FpBivariateDivisionReturns": 12046,
+        "actualOriginalDenominatorReturns": 2,
+        "baseInverseReturns": 2466,
+        "newAdjugateCoordinates": 9,
+        "newFourOriginalRowReturns": 4,
+        "newInputIdentities": 7,
+        "newPrimitiveFourOriginalReturns": 2,
+        "newRawValueReturns": 4,
+        "newRowDenominatorReturns": 4,
+        "newUncancelledFourOriginalReturns": 2,
+        "ordinaryMuPolynomialReturns": 50,
+        "ordinaryRhoMuReturns": 2,
+        "paidDenominatorProducts": 136,
+        "paidInputRemovals": 21
+      },
+      "target": {
+        "bytes": 11223,
+        "degrees_u_xi": [
+          32,
+          37
+        ],
+        "sha256": "62da653d874a6e9e62f92315a8b78c254ba3a29c86f76b7b1c1a4ece6cbf7def",
+        "terms": 834,
+        "totalDegree": 52,
+        "zero": false
+      }
+    },
+    {
+      "actualMultipliers": [
+        {
+          "coefficientProfileSHA256": "d94a95799df80e02130a7c5afe7f394cf522de286ff659669701fcaa104acf56",
+          "denominatorTermsSum": 2,
+          "muDegree": 1,
+          "nonzeroCoefficients": 2,
+          "numeratorTermsSum": 774
+        },
+        {
+          "coefficientProfileSHA256": "3efda8969c45e72ed83dcafcb93e79862707f030b8358550aadfe999b5092b93",
+          "denominatorTermsSum": 2,
+          "muDegree": 1,
+          "nonzeroCoefficients": 2,
+          "numeratorTermsSum": 916
+        },
+        {
+          "coefficientProfileSHA256": "c554cb86cdf1ccc964ca5d21386bba6dfb1a8cac53e758b68395354712c032b4",
+          "denominatorTermsSum": 1,
+          "muDegree": 0,
+          "nonzeroCoefficients": 1,
+          "numeratorTermsSum": 448
+        },
+        {
+          "coefficientProfileSHA256": "15dc5a15875a428cc592081021b835727b5a03973bf86f19058b4be8a653a0e5",
+          "denominatorTermsSum": 1,
+          "muDegree": 0,
+          "nonzeroCoefficients": 1,
+          "numeratorTermsSum": 429
+        }
+      ],
+      "allActualDenominatorsReturned": true,
+      "allFourOrdinaryOriginalsReturned": true,
+      "commonAllFour": {
+        "bytes": 719,
+        "degrees_u_xi": [
+          9,
+          10
+        ],
+        "sha256": "9dd48230065e6546427c5ddb660b3e103f160ec8985d3ba1150a33420f713db6",
+        "terms": 60,
+        "totalDegree": 15,
+        "zero": false
+      },
+      "entireBvZeroF0GraphExcluded": false,
+      "label": "N2_RH_Esigma",
+      "noProjectionOrFactorization": true,
+      "normalized": {
+        "bytes": 2121,
+        "degrees_u_xi": [
+          12,
+          15
+        ],
+        "sha256": "63d137633076dfdd73b54f30d7dcbf48a95a8fd5f19d0ec611c79cae40ccb575",
+        "terms": 172,
+        "totalDegree": 20,
+        "zero": false
+      },
+      "ordinaryTarget": {
+        "bytes": 6368,
+        "degrees_u_xi": [
+          23,
+          27
+        ],
+        "sha256": "75a07e254adcbd7604c98919e18eda917c151feb824566344609a3d534246634",
+        "terms": 486,
+        "totalDegree": 37,
+        "zero": false
+      },
+      "paidLayers": [
+        {
+          "gcdLayers": 3,
+          "paidSupport": "u"
+        },
+        {
+          "gcdLayers": 1,
+          "paidSupport": "e"
+        },
+        {
+          "gcdLayers": 1,
+          "paidSupport": "Bw"
+        },
+        {
+          "gcdLayers": 2,
+          "paidSupport": "xi_plus_two"
+        },
+        {
+          "gcdLayers": 1,
+          "paidSupport": "u_minus_xi"
+        },
+        {
+          "gcdLayers": 2,
+          "paidSupport": "Nw"
+        },
+        {
+          "gcdLayers": 1,
+          "paidSupport": "M"
+        }
+      ],
+      "removedPaid": {
+        "bytes": 1148,
+        "degrees_u_xi": [
+          11,
+          12
+        ],
+        "sha256": "4dda6b59680ff421ecf9b7d5fdb62a62bc68ff6c242ac753ff4218cc0ebda81e",
+        "terms": 95,
+        "totalDegree": 17,
+        "zero": false
+      },
+      "rowIds": [
+        0,
+        2,
+        3
+      ],
+      "seconds": 0.7571315579989459,
+      "stage": "new_Bvzero_full_NV_same_mu_four_original_scalar_complete",
+      "statistics": {
+        "FpBivariateDivisionReturns": 12720,
+        "actualOriginalDenominatorReturns": 3,
+        "baseInverseReturns": 2602,
+        "newAdjugateCoordinates": 9,
+        "newFourOriginalRowReturns": 4,
+        "newInputIdentities": 7,
+        "newPrimitiveFourOriginalReturns": 3,
+        "newRawValueReturns": 4,
+        "newRowDenominatorReturns": 4,
+        "newUncancelledFourOriginalReturns": 3,
+        "ordinaryMuPolynomialReturns": 53,
+        "ordinaryRhoMuReturns": 2,
+        "paidDenominatorProducts": 136,
+        "paidInputRemovals": 32
+      },
+      "unknownZeroFacesRetained": true
+    },
+    {
+      "noOldTailReplayed": true,
+      "seconds": 0.7683831309986999,
+      "stage": "new_Bvzero_full_NV_three_fixed_targets_finished",
+      "statistics": {
+        "FpBivariateDivisionReturns": 12720,
+        "actualOriginalDenominatorReturns": 3,
+        "baseInverseReturns": 2602,
+        "newAdjugateCoordinates": 9,
+        "newFourOriginalRowReturns": 4,
+        "newInputIdentities": 7,
+        "newPrimitiveFourOriginalReturns": 3,
+        "newRawValueReturns": 4,
+        "newRowDenominatorReturns": 4,
+        "newUncancelledFourOriginalReturns": 3,
+        "ordinaryMuPolynomialReturns": 53,
+        "ordinaryRhoMuReturns": 2,
+        "paidDenominatorProducts": 136,
+        "paidInputRemovals": 32
+      },
+      "threeTargetsOnly": true
+    }
+  ],
+  "ordinaryISPClaim": false,
+  "sourceInvocations": 1
+}

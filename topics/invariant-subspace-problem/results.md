@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [f0/Bv0 的完整 NV 三条同点原权关系](results/R150-appendix-unit211-W-b0-f-zero-Bv-zero-full-NV-three-original-weight-relations.md)：155b 唯一 0.900 秒，C14/C17/C20 全四原与实际分母返回；不是因子或有限/空结论。
+
 - [整个 β0/u0 原理想排除与 u 单位](results/R150-appendix-unit211-Phi-zero-beta-zero-entire-u-zero-original-exclusion-and-u-unit.md)：唯一 ea15 实算 0.833 秒；QQ 六次整体域、全十列及普通 QQ 目标一，末 EBo 标签零，实际四原加 u 为单位理想。
 
 - [极小离零盘的原完整预解式与复 Schur 根列发散](results/R267-appendix-shrinking-origin-disks-full-resolvent-cost-and-complex-schur-root-divergence.md)：非零小根可低至 e^(−T*)/2，T*=16^(m0+m+q−d0−3)/[q(2^q+d1)]；实际联合逆完整支付，只留下更快贴近原点的零点。

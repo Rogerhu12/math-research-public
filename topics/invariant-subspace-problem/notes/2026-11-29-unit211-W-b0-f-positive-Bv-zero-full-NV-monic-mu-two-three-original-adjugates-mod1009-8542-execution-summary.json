@@ -1,0 +1,385 @@
+{
+  "schema": "isp-8542-W-b0-f0-Bv0-full-NV-three-fixed-original-scalars-execution-summary-v1",
+  "session": "Astra-ISP-8542378f-20261127",
+  "scope": "Current W/b0 1009 integral residue graph with f=0 and Bv=0; J is paid only on the entire Bv0 original-value graph.",
+  "source": {
+    "basename": "2026-11-29-unit211-W-b0-f-positive-Bv-zero-full-NV-monic-mu-two-three-original-adjugates-mod1009-8542.py",
+    "gitBlob": "155b60d201a690ad404914deb6335bf9ba683161",
+    "bytes": 15282,
+    "sha256": "135f84593c40809d0b13abaeb8771df1b03d8ed16b51e81ef8a18212a48ef6d9",
+    "commit": "2f665847a5295c02bce13c042601ca177c21920a",
+    "inputGitBlob": "7684974b4f5702f39cd220b9a49290388c0f5997",
+    "inputBytes": 10151,
+    "inputSHA256": "5720a7f8a3993ad8d06dafdcb578ee392cee923efc364206a2025f200c8ef1e4"
+  },
+  "execution": {
+    "kind": "local Linux terminal Python",
+    "actionsRun": null,
+    "startedUTC": "2026-11-29T01:52:49.106430+00:00",
+    "finishedUTC": "2026-11-29T01:52:50.006415+00:00",
+    "elapsedSeconds": 0.899957263001852,
+    "maximumChildRSSKiB": 27416,
+    "exitCode": 0,
+    "sourceInvocations": 1,
+    "sourceDeadlineSeconds": 120,
+    "addressSpaceBytes": 1073741824,
+    "outerSeconds": 135,
+    "outerTimeout": false,
+    "pythonVersion": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "pythonFlintVersion": "0.9.0",
+    "readCommit": "2f665847a5295c02bce13c042601ca177c21920a",
+    "driverPerformsNoPull": true,
+    "rulesRead": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    },
+    "lastMathematicalSeconds": 0.7683831309986999
+  },
+  "evidence": {
+    "stdoutBytes": 14424,
+    "stdoutSHA256": "3799b46aa4d37097aa268d6a7b9fec8bcd44890f989144b168945c5788fcd6dd",
+    "stderrBytes": 0,
+    "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "mathematicalRecordCount": 9,
+    "unparsedStdoutCount": 0,
+    "completeDriverReceiptBytes": 23375,
+    "completeDriverReceiptSHA256": "dfcb535e77b2c85cae050411d1af9ed2eb5c04eebab902851043df3e0bdf937e",
+    "fullCoefficientsStoredHere": false,
+    "stdoutStoredHere": false,
+    "allNineRecordsReadAndExistingBytesIndependentlyHashed": true
+  },
+  "predeclared": {
+    "field": "Fp1009",
+    "weightVariables": [
+      "u",
+      "xi"
+    ],
+    "geometricVariable": "mu",
+    "originals": [
+      "original_q2",
+      "true_centered_E2",
+      "same_sigma_H",
+      "complete_raw_N4_V"
+    ],
+    "originalMuDegrees": [
+      2,
+      2,
+      3,
+      3
+    ],
+    "rows": [
+      "N2",
+      "QB",
+      "RH",
+      "E_sigma"
+    ],
+    "rowMuDegrees": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "triples": [
+      [
+        "N2",
+        "QB",
+        "RH"
+      ],
+      [
+        "N2",
+        "QB",
+        "E_sigma"
+      ],
+      [
+        "N2",
+        "RH",
+        "E_sigma"
+      ]
+    ],
+    "monicHead": "4*m*ell*P02/Q (old unit)",
+    "monicMuTwoCoefficientProfileSHA256": "7a4fd9b07506ef7bdb048d7dd77bdf8413dec4c78e0895431a80942efc9d9746",
+    "fourRowsAndTheirActualOriginalTagDenominatorsReturned": true
+  },
+  "targets": [
+    {
+      "label": "N2_QB_RH",
+      "rowIds": [
+        0,
+        1,
+        2
+      ],
+      "seconds": 0.6724634880010854,
+      "normalized": {
+        "bytes": 1055,
+        "degrees_u_xi": [
+          8,
+          11
+        ],
+        "sha256": "1d804daf709c32e5acbbede85ebd14758b42219811eb395e4abd934ac3cc9aa1",
+        "terms": 88,
+        "totalDegree": 14,
+        "zero": false
+      },
+      "rawAdjugateDegrees": [
+        36,
+        40,
+        58
+      ],
+      "commonAllFourDegrees": [
+        17,
+        17,
+        27
+      ],
+      "primitiveOriginalTargetDegrees": [
+        19,
+        23,
+        31
+      ],
+      "primitiveOriginalTargetSHA256": "b0b90f983b3a0595769e6c9a2d00a3ea646e5ec95c6a6d87dff82fa1eecb7c31",
+      "paidLayers": [
+        [
+          "u",
+          3
+        ],
+        [
+          "e",
+          1
+        ],
+        [
+          "Bw",
+          1
+        ],
+        [
+          "xi_plus_two",
+          2
+        ],
+        [
+          "u_minus_xi",
+          1
+        ],
+        [
+          "Nw",
+          2
+        ],
+        [
+          "M",
+          1
+        ]
+      ],
+      "finalMultiplierMuDegrees": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "fourOriginalAndActualDenominatorReturns": true,
+      "unknownZerosRetained": true,
+      "graphExcluded": false
+    },
+    {
+      "label": "N2_QB_Esigma",
+      "rowIds": [
+        0,
+        1,
+        3
+      ],
+      "seconds": 0.709745178999583,
+      "normalized": {
+        "bytes": 1575,
+        "degrees_u_xi": [
+          11,
+          13
+        ],
+        "sha256": "61b45525a1f2536f36dbce918625d05b8e58943818de1b6edcfd84d0c8d2a6ce",
+        "terms": 129,
+        "totalDegree": 17,
+        "zero": false
+      },
+      "rawAdjugateDegrees": [
+        30,
+        33,
+        47
+      ],
+      "commonAllFourDegrees": [
+        9,
+        10,
+        15
+      ],
+      "primitiveOriginalTargetDegrees": [
+        21,
+        23,
+        32
+      ],
+      "primitiveOriginalTargetSHA256": "afc933d71b779ed888425ee07e8436a70c76ab55f710ad75436f34d5e78465b4",
+      "paidLayers": [
+        [
+          "u",
+          3
+        ],
+        [
+          "e",
+          1
+        ],
+        [
+          "Bw",
+          1
+        ],
+        [
+          "xi_plus_two",
+          2
+        ],
+        [
+          "u_minus_xi",
+          1
+        ],
+        [
+          "Nw",
+          1
+        ],
+        [
+          "M",
+          1
+        ]
+      ],
+      "finalMultiplierMuDegrees": [
+        1,
+        1,
+        -1,
+        0
+      ],
+      "fourOriginalAndActualDenominatorReturns": true,
+      "unknownZerosRetained": true,
+      "graphExcluded": false
+    },
+    {
+      "label": "N2_RH_Esigma",
+      "rowIds": [
+        0,
+        2,
+        3
+      ],
+      "seconds": 0.7571315579989459,
+      "normalized": {
+        "bytes": 2121,
+        "degrees_u_xi": [
+          12,
+          15
+        ],
+        "sha256": "63d137633076dfdd73b54f30d7dcbf48a95a8fd5f19d0ec611c79cae40ccb575",
+        "terms": 172,
+        "totalDegree": 20,
+        "zero": false
+      },
+      "rawAdjugateDegrees": [
+        32,
+        37,
+        52
+      ],
+      "commonAllFourDegrees": [
+        9,
+        10,
+        15
+      ],
+      "primitiveOriginalTargetDegrees": [
+        23,
+        27,
+        37
+      ],
+      "primitiveOriginalTargetSHA256": "75a07e254adcbd7604c98919e18eda917c151feb824566344609a3d534246634",
+      "paidLayers": [
+        [
+          "u",
+          3
+        ],
+        [
+          "e",
+          1
+        ],
+        [
+          "Bw",
+          1
+        ],
+        [
+          "xi_plus_two",
+          2
+        ],
+        [
+          "u_minus_xi",
+          1
+        ],
+        [
+          "Nw",
+          2
+        ],
+        [
+          "M",
+          1
+        ]
+      ],
+      "finalMultiplierMuDegrees": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "fourOriginalAndActualDenominatorReturns": true,
+      "unknownZerosRetained": true,
+      "graphExcluded": false
+    }
+  ],
+  "finalStatistics": {
+    "FpBivariateDivisionReturns": 12720,
+    "actualOriginalDenominatorReturns": 3,
+    "baseInverseReturns": 2602,
+    "newAdjugateCoordinates": 9,
+    "newFourOriginalRowReturns": 4,
+    "newInputIdentities": 7,
+    "newPrimitiveFourOriginalReturns": 3,
+    "newRawValueReturns": 4,
+    "newRowDenominatorReturns": 4,
+    "newUncancelledFourOriginalReturns": 3,
+    "ordinaryMuPolynomialReturns": 53,
+    "ordinaryRhoMuReturns": 2,
+    "paidDenominatorProducts": 136,
+    "paidInputRemovals": 32
+  },
+  "conclusions": {
+    "threeNewNonzeroNecessaryWeightPolynomials": true,
+    "normalizedTotalDegrees": [
+      14,
+      17,
+      20
+    ],
+    "normalizedBidegrees": [
+      [
+        8,
+        11
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        15
+      ]
+    ],
+    "normalizedTerms": [
+      88,
+      129,
+      172
+    ],
+    "newCompleteNVMonicMuQuadraticWithFourOriginalTags": true,
+    "projectionPerformed": false,
+    "factorizationPerformed": false,
+    "jointGcdPerformed": false,
+    "finiteWeightSupportProved": false,
+    "emptyNamedGraphProved": false,
+    "wholeWEmptyProved": false,
+    "unknownWeightZeroSetsRetained": true,
+    "oldTargetsReplayed": false,
+    "globalMuOrJOrG36UnitClaim": false,
+    "allThreePredeclaredTargetsCompleted": true,
+    "unreturnedContinuationTask": false
+  }
+}
