@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [g0整零面六个新纯权原同Q首次输入](notes/2026-11-29-unit211-Phi-zero-beta-zero-geometric-head-six-pure-weight-ordinary-Q-fibers-8542-input.md)：完整普通八源清分母、固定六式Bézout和H正幂消头；泛型最终纯s覆盖与全部QQ常数域事前固定，120秒/1GiB，未执行。
+
 - [第一 NV 头的1009赋值分离与特征零整支排除](results/R150-appendix-unit211-W-b0-first-NV-head-1009-valuation-separation-and-characteristic-zero-exclusion.md)：全部原整性和18单位支付同点约化，min{ν(f),ν(T+uσ)}=0；特征零f0第一头整支排除，Bv0上另付µ+2σ单位，未恢复Bv单位。
 
 - [整个 f0 的真 N1−2eE1 一次式与普通原运输](results/R150-appendix-unit211-W-b0-f-zero-true-N1-minus-two-e-E1-linear-t-and-original-transport.md)：真实二次头相消，斜率保额外−λΦ及纯权λ仿射表达；(E1,N1)=(qt,LN)双向和必要范数有完整证明，未知头零完整保留。
