@@ -243,3 +243,7 @@ results.md的R150前完整索引移至同层results-before-R150.md，保持<100K
 2026-11-29 12:59:25 UTC — **R150-NPTRUE**
 
 固定真实外核及root collar，在真正负解上取原ν方向；完整off-conjugacy两腿/终端Jacobian/独立mean保，平均缺陷<1.94e−7、真导数.0317<O′(0)<.0458。仅一点导数，未授有限κ根、腰补偿或最终族。 真弱源<6.862e−5、实际receiver<14，完整Duhamel乘积12.986；未用旧conjugacy等式代替真off-constraint权。原δ*、η0及outer state全保。open第1–8节逐字不变，本节旧全文固定链接至471f254a6b5a992ff8697eabceb632ee7b3d2588。共享盘不足后仅重建无改动私库tree:0缓存，QUEUE认领与根规则未变。
+
+2026-11-29 13:01:31 UTC — **R150-MIXEDRIMS**
+
+新RULED真实annulus两口均保同一度量、完整位置/标架/二形Cauchy迹与周向period，可经同一变型metric延拓到真正随t变的正曲率小片；解析中心与严格负buffer唯一性粘接。仍有两人工边界，闭合与新边界reach未付。 原有限U/cuts/b0与完整初值先固定，δ-independent常数可极大，无数值δ/reach承诺。引用Nishida/Kato primary DOI，局部正patch不当闭帽。

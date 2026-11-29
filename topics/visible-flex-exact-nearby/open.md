@@ -167,3 +167,5 @@ MCAP/MSRC/PFIELD等全部原tail/metric/cap D²、receiver、强源/mean/phase�
 必须继续同态全core、负无限与正有限Schur、ν/height/phase/normalizer/第四Robin/腰、原CℱB及PH⁻¹PKQ/PU/Pg/Pf原序；真实qν−Z≤.005、同态H1/fullmean/residual0、全C0与γA0/H8193、完整tame/可求和迭代尚未一起付。所有B/C/Cmean、period/holonomy/单world/两regular caps闭合后才最后一次冻结ν*/Γ*/η/metric，达README全部定量条件；此前不停。
 
 **R150-NPTRUE**：固定真实外核及root collar，在真正负解上取原ν方向；完整off-conjugacy两腿/终端Jacobian/独立mean保，平均缺陷<1.94e−7、真导数.0317<O′(0)<.0458。仅一点导数，未授有限κ根、腰补偿或最终族。
+
+**R150-MIXEDRIMS**：新RULED真实annulus两口均保同一度量、完整位置/标架/二形Cauchy迹与周向period，可经同一变型metric延拓到真正随t变的正曲率小片；解析中心与严格负buffer唯一性粘接。仍有两人工边界，闭合与新边界reach未付。
