@@ -353,3 +353,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1079 §22：原通常坏到全部整 Heegner 系数的饱和推广
 
 **已证明。** 真CM导子全迹先把原坏零扩到p∤D且q标本原的全部系数。用同型Rankin–Cohen实现∂^(p−1)，q部支撑I及其Fourier支撑I迫常值，原负号杀之；Katz权3单射再给整形式可除p。逐层饱和并用自由MW格提升有限λ商角色，原usual坏遂杀所有D、所有标、所有pᵇ层系数，特别包括p分歧CM父。指定系数非零仍待证明。 [完整证明](results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)。
+
+### R1078 §58：原两轴乘积比与一次负 Tate 整返回
+
+**已证明。** 原两轴完整y乘积比精确为μ₆·(β/π)³，所有固定坏位、两普通位赋值及真实模型倍率均保。原4U双端杯的第二槽平凡分量恰−12u_(1,2)∪κ(β/π)，u系数为d(−1)，严格由[Z→Gm:1↦β/π]的p挠连接返回H²(d)。这只确定真实分量，未消其它角或把原坏自动转到负Tate系数。 [完整证明](results/R1078-original-picard-cup-and-tate-shifted-return.md)。

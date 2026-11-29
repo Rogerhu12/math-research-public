@@ -75,3 +75,103 @@ $$
 
 所以，要使后续实际相对符号返回原 $b^0$，必须控制 (BP6) 的整理想类或等价的整 étale 杯。泛纤维符号为零以及所有 Hilbert 值为零，已经在本节发生，二者都不能替代所需的原整比较。
 
+## 58. 原两轴乘积比与一次负 Tate 的实际返回
+
+保持 §57 的原射线、未光滑原函数及全部 Tate 帧。$A\in E_1[\pi]$、
+$B\in E_1[\beta]$ 是真实非零轴标，$E_1:y^2=x^3+1$；$p=\pi\beta$。
+本节确定 (BD5) 在未平移二次行的一项具体整杯分量，不删除其它分量。
+
+### 58.1. 两个全轴乘积的确切值
+
+定义
+$$
+     Y_A=\prod_{a\in\mathbf F_p^\times}y(aA),\qquad
+     Y_B=\prod_{b\in\mathbf F_p^\times}y(bB).
+$$
+Galois 分别置换完整两轴标签，故 $Y_A,Y_B\in K^\times$。有
+$$
+                   \frac{Y_A}{Y_B}
+                      \in\mu_6\left(\frac{\beta}{\pi}\right)^3.
+\tag{BP7}
+$$
+
+为核所有固定坏位，取任意 $v\nmid p$，在同一个有限扩张上使 $E_1$ 好约化。不能把原 $y$ 随意改成新模型坐标；在该光滑整模型上，它的除子是
+$$
+          \sum_{S\in E_1[2]\setminus\{O\}}[S]-3[O]
+                    +m_v[\text{特殊纤维}].
+$$
+每个非零 $p$ 点的约化保持真实阶 $p$，与 $O$ 及二挠闭包均不相交。即使剩余特征为二、二挠支相碰，此分离仍成立。故每个 $y(aA)$、$y(bB)$ 都有相同估价 $m_v$，两个各含 $p-1$ 项的积之比估价严格为零，再按扩张指数下降。
+
+在 $\pi$ 处，$E_1[\pi]$ 是形式轴，
+$v_\pi(t(aA))=1/(p-1)$；$t=-x/y$ 及原 $y$ 的 $O$ 首项是单位，故
+$v_\pi(Y_A)=-3$。另一轴有限 étale，非零约化仍为阶 $p$，所以
+$v_\pi(Y_B)=0$。$\beta$ 处交换两式。$K$ 的类数为一、单位为 $\mu_6$，因而得到 (BP7)，没有剩余的其它素理想因子。
+
+### 58.2. 真实两点剩余中的固定 Tate 位移
+
+在 (BD5) 的同一构造取 $Z_0=O$：三个 $S_s$ 均非 $O$，所以相同的 prime-to-$p$ Miller 修边合法。两真实端点仍给原
+$4U(aA-bB)([-aA]-[-bB])$，其中 $U=V_{\bar\epsilon}$ 为秩二原函数。
+其 $a^{-1}b^{-2}$ 行在两端 $y$ 测试下的具体杯为
+$$
+ 4\sum_{a,b}a^{-1}b^{-2}
+       \left\{U(aA-bB),\frac{y(-aA)}{y(-bB)}\right\}.
+\tag{BP8}
+$$
+乘法张量仍用加法记号，所有权在指定模 $p$ 研究嵌入下理解。
+
+只对第二槽施两轴的平凡 Teich 分量，完整均值是
+$$
+ \frac1{p-1}\bigl([Y_A]-[Y_B]\bigr)
+           =-3[\beta/\pi]\quad\text{于 }M_1^\times/(M_1^\times)^p.
+\tag{BP9}
+$$
+这里 $p-1\equiv-1\pmod p$，$\mu_6$ 是 $p$ 次幂；两负点的符号也在完整比中相消。没有选择一个标记代替全乘积。
+
+记原第一槽乘法张量
+$$
+              U_{1,2}=\sum_{a,b}a^{-1}b^{-2}U(aA-bB).
+$$
+它在原物理帧下的乘法角为 $de^2$。经 Kummer 及真帧下降，其同调系数是
+$$
+       \bar\chi_{\rm cyc}/(de^2)=e^{-1}=d(-1).
+$$
+将下降类记作 $u_{1,2}\in H^1(G_{K,\Sigma},d(-1))$。于是 (BP8) 的这个准确分量下降为
+$$
+                   -12\,u_{1,2}\smile\kappa(\beta/\pi)
+                       \in H^2(G_{K,\Sigma},d).
+\tag{BP10}
+$$
+(BP10) 是第二槽平凡分量的等式，其余 Teich 分量及完整 Miller 补偿都仍在原式中。它们没有被本节宣布为零。
+
+### 58.3. 实际一维环面扩张及连接映射
+
+置 $t=\beta/\pi$。由 $u^p=t^n$ 的对 $(u,n)$、模去
+$(u,n)\sim(ut^k,n+pk)$，得到实际扩张
+$$
+       0\longrightarrow\mu_p
+        \longrightarrow\mathcal M_t[p]
+        \longrightarrow\mathbf Z/p\longrightarrow0.
+$$
+这是一动机 $[\mathbf Z\to\mathbf G_m,\ 1\mapsto t]$ 的 $p$ 挠，扩张类为
+$\kappa(t)$。张量 $d(-1)$ 后成为
+$$
+ 0\longrightarrow d\longrightarrow
+     \mathcal M_t[p]\otimes d(-1)
+       \longrightarrow d(-1)\longrightarrow0.
+\tag{BP11}
+$$
+按上述 cocycle 规范，其连接映射是
+$u\mapsto\kappa(t)\smile u$。一次杯的反交换性因此将 (BP10) 精确写成
+$12\,\partial_t(u_{1,2})$。这付清了 degree、Tate 扭和原有限角色，尚未把原通常坏条件转移到 $u_{1,2}$。
+
+在最小 $\Sigma$ 下，且只新增原反射惰性素时，
+$$
+       H^1(G_{K,\Sigma},\mu_p)^{c=-}
+                       =\mathbf F_p\,\kappa(\beta/\pi).
+\tag{BP12}
+$$
+确实，类数一使该群来自 $\Sigma$ 单位；$2,89$ 及新增惰性素的理想共轭固定，$3$ 分歧，单位 $\mu_6$ 无模 $p$ 商。唯一反向的素理想对为 $\pi,\beta$。若另留一个分裂光滑素，必须保它增加的反向单位，不能使用 (BP12) 的一维结论。
+
+最后，$t$ 在原 $M_1$ 中非 $p$ 幂，其 $\pi$ 估价为 $-(p-1)$ 乘固定 prime-to-$p$ 次数。限制到 $M_2$ 仍非零：原
+$\operatorname{Gal}(M_2/M_1)$ 的 $\Delta$ 共轭作用平凡，故 Kummer 限制核的乘法角是 $\bar\chi_{\rm cyc}$；$t$ 的乘法角为平凡角，两者不同。本节具体第二槽不能通过仅升原第二层消掉。但原通常 Selmer 控制的 native 角与 $d(-1)$ 仍须由真实整对应连接。
+

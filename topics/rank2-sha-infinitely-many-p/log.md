@@ -428,3 +428,7 @@ Weston对固定CM伴随的真正H²消失及Euler公式给旧H¹(K,L)=Fp·w；w�
 ### 2026-11-29 17:01:58 UTC — R1079 §22
 
 真CM导子全迹先把原坏零扩到p∤D且q标本原的全部系数。用同型Rankin–Cohen实现∂^(p−1)，q部支撑I及其Fourier支撑I迫常值，原负号杀之；Katz权3单射再给整形式可除p。逐层饱和并用自由MW格提升有限λ商角色，原usual坏遂杀所有D、所有标、所有pᵇ层系数，特别包括p分歧CM父。指定系数非零仍待证明。 [全文](results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)。根已核真导子递推、全cusp整性、同型微分、有限Fourier及Katz原文§II Cor3；模p平方只在域用，模pᵇ由真实除p迭代。单结论即推；备用API公开1e0d86a17ad843dacfd8bfa90fecb22102aca7bb、私库3a9abc4b55389a55cb2cc1104649afa612a5f0c8，四README/QUEUE保持。实际pull仍14:53:03/14:53:10，16:54:24调用执行器仍不可用；v22未读到终态，不称数学PASS。
+
+### 2026-11-29 17:08:15 UTC — R1078 §58
+
+原两轴完整y乘积比精确为μ₆·(β/π)³，所有固定坏位、两普通位赋值及真实模型倍率均保。原4U双端杯的第二槽平凡分量恰−12u_(1,2)∪κ(β/π)，u系数为d(−1)，严格由[Z→Gm:1↦β/π]的p挠连接返回H²(d)。这只确定真实分量，未消其它角或把原坏自动转到负Tate系数。 [全文](results/R1078-original-picard-cup-and-tate-shifted-return.md)。根核两轴真实估价、第二槽投影、两Tate帧及实际有限群扩张；其余完整修边未被删除。单结论即推；备用API公开10e12c03ac55e2873de423027864c35c001bbde3、私库13588f247158a881b85f287e34d29f0861ada1a3，四README/QUEUE保持。17:07:00执行器再次无环境；实际pull仍14:53:03/14:53:10，继续等待恢复后实际同步。
