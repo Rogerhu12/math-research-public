@@ -966,6 +966,139 @@ def capture_ten_capacity_references(repo,item,head,when):
     emit("complete_ten_capacity_reference_audit",head=head,files=len(rows),addresses=addresses,bytes=len(data))
     return {CAPACITY_REVIEW_BINDING:packed}
 
+
+CAPACITY_NAV_FORMAT_GUARD = TOPIC+"notes/2026-11-29-six-open-two-json-actual-publication-guard.json"
+
+
+def guard_capacity_navigation_format(repo,item,head,when):
+    key="six_open_two_json_guard"
+    if key not in item:
+        return {}
+    spec=item[key]
+    if (set(item)!={"id","message",key,"files","edits","format_json","_format_rows"}
+            or set(spec)!={"baseline","review","receipt_path"}
+            or spec["receipt_path"]!=CAPACITY_NAV_FORMAT_GUARD
+            or file_at(repo,head,CAPACITY_NAV_FORMAT_GUARD) is not None
+            or spec["baseline"]["path"]!=CAPACITY_REVIEW_FULL
+            or spec["baseline"]["git_blob_sha"]!="25c8230bb341380d438fe50cd0d3644a4c6d88c0"
+            or spec["baseline"]["sha256"]!="1de879d68c99b972d26d446f4613a6df7ec3605cbdaf42b3e50c061a4396970e"
+            or spec["review"]["git_blob_sha"]!="e2cf0d434b234cda493104af87ba7cdbcc757446"
+            or spec["review"]["sha256"]!="58b793f16928362dfe21ea5c72aee287387081665d7fac2f84d86e55e36e69b6"):
+        raise ValueError("capacity maintenance is limited to the exact reviewed baseline and decisions")
+    baseline=json.loads(source(spec["baseline"]))
+    review=json.loads(source(spec["review"]))
+    prepared=json.loads(source(CAPACITY_REVIEW_INPUT))
+    originals=prepared["candidates"]
+    if (baseline["schema"]!="ten-capacity-candidate-complete-current-reference-audit-v1"
+            or not baseline["complete"] or baseline["gitlinks"]
+            or baseline["matched_file_count"]!=22 or baseline["match_address_count"]!=86
+            or baseline["head"]!="999a83edbb2705aad97fbb46a417611ac0584935"
+            or review["schema"]!="six-historical-open-and-two-whitespace-only-root-review-v1"
+            or review["navigation"]["candidate_indices"]!=list(range(6))
+            or review["formatting"]["candidate_indices"]!=[6,7]):
+        raise ValueError("capacity review scope differs")
+    for old,checked in zip(originals,baseline["candidates"]):
+        if any(checked[k]!=v for k,v in old.items()):
+            raise ValueError("original candidate identity is not the reviewed identity")
+    files={f["path"]:f for f in item["files"]}
+    required={c["path"] for c in originals[:6]}|{spec["baseline"]["path"],spec["review"]["path"],
+        JSON_WHITESPACE_INVENTORY,item["format_json"]["input"]["path"]}
+    if len(files)!=len(item["files"]) or set(files)!=required:
+        raise ValueError("unexpected file in six-page/two-token maintenance")
+    for desc in (spec["baseline"],spec["review"],item["format_json"]["input"]):
+        entry=files[desc["path"]]
+        if any(entry[k]!=desc[k] for k in ("bytes","git_blob_sha","sha256")) or entry["expected_sha"] is not None:
+            raise ValueError("complete baseline, review and token table must be published as originals")
+    expected_format={c["path"]:c for c in originals[6:8]}
+    if len(item["_format_rows"])!=2 or {r[0] for r in item["_format_rows"]}!=set(expected_format):
+        raise ValueError("only the two reviewed JSON objects may be formatted")
+    for name,oid,digest,size,after_size,evidence in item["_format_rows"]:
+        c=expected_format[name]
+        if ([oid,digest,size,after_size]!=[c["git_blob_sha"],c["sha256"],c["bytes"],c["formatted_bytes"]]
+                or evidence.get("new_sha256")!=c["formatted_sha256"]
+                or evidence.get("new_git_blob")!=c["formatted_git_blob"]):
+            raise ValueError("token formatting identities differ from complete local audit")
+    # Complete previous scan plus equality of each unchanged blob proves its
+    # current literal result. Scan every new object completely; this is an exact
+    # incremental reconstruction of the full current scan, not an indexed search.
+    four_history_commit(repo,baseline["head"])
+    oldtree,oldlinks=nav_tree(repo,baseline["head"])
+    tree,links=nav_tree(repo,head)
+    if oldlinks or links or len(oldtree)!=baseline["tracked_blob_paths"]:
+        raise ValueError("complete Git tree scope changed")
+    words=[]
+    for c in originals:
+        path=c["path"]
+        words.extend(w.encode("ascii") for w in (path,path[len(TOPIC):],
+                    PurePosixPath(path).name,c["git_blob_sha"],c["sha256"]))
+    if sha(b"\0".join(words))!=baseline["literal_set_sha256"]:
+        raise ValueError("literal identity differs")
+    pattern=re.compile(b"|".join(map(re.escape,words)))
+    retain=max(map(len,words))-1
+    known={oid:None for _,oid in oldtree.values()}
+    for row in baseline["matched_files"]:
+        path,mode,oid,size,digest,markdown,hits=row
+        if oldtree.get(path)!=(mode,oid):
+            raise ValueError("complete baseline match not in its real tree")
+        known[oid]=(size,digest,hits)
+    rows=[];scanned=[];changed=[]
+    for path,(mode,oid) in tree.items():
+        if oldtree.get(path)!=(mode,oid):
+            changed.append([path,mode,oid])
+        if oid not in known:
+            known[oid]=direct_nav_blob(repo,oid,words,pattern,retain)
+            scanned.append([oid,known[oid][0],known[oid][1]])
+        result=known[oid]
+        if result is None or not result[2]:
+            continue
+        size,digest,hits=result
+        rows.append([path,mode,oid,size,digest,path.lower().endswith((".md",".markdown")),hits])
+    if rows!=baseline["matched_files"]:
+        raise ValueError("actual complete current references changed; re-review the changed consumers")
+    public=prepared["public_main"]
+    four_history_commit(repo,public)
+    replacements=[]
+    for c in originals:
+        path=c["path"]
+        if (tree.get(path)!=("100644",c["git_blob_sha"])
+                or file_at(repo,public,path)!=c["git_blob_sha"]):
+            raise ValueError("current/immutable original candidate changed")
+    for c in originals[:6]:
+        entry=files[c["path"]]
+        raw=call(repo,"cat-file","blob",c["git_blob_sha"]).stdout
+        identity(raw,c)
+        if entry["expected_sha"]!=c["git_blob_sha"] or not 0<entry["bytes"]<1500:
+            raise ValueError("historical navigation source changed")
+        page=source(entry).decode("utf8")
+        url="https://github.com/"+REPO+"/blob/"+public+"/"+c["path"]
+        if (not page.startswith("# 历史 open 原文导航\n") or url not in page
+                or c["git_blob_sha"] not in page or c["sha256"] not in page
+                or "git show "+public+":"+c["path"] not in page):
+            raise ValueError("historical navigation omits complete exact original")
+        replacements.append([c["path"],c["bytes"],c["git_blob_sha"],c["sha256"],
+                             public,entry["bytes"],entry["git_blob_sha"],entry["sha256"]])
+    result=dict(schema="six-open-two-json-actual-publication-guard-v1",complete=True,
+        head=head,actual_pull_utc=when,run=os.environ["GITHUB_RUN_ID"],attempt=os.environ["GITHUB_RUN_ATTEMPT"],
+        baseline=spec["baseline"],root_review=spec["review"],
+        complete_current_reference_rows_equal_baseline=True,matched_files=len(rows),
+        matched_addresses=sum(len(r[-1]) for r in rows),current_tracked_paths=len(tree),
+        current_distinct_blobs=len({oid for _,oid in tree.values()}),
+        unchanged_blob_scan_inherited_only_by_exact_git_identity=True,
+        newly_scanned_columns=["git_blob","bytes","sha256"],newly_scanned=scanned,
+        changed_tree_path_columns=["path","mode","git_blob"],changed_tree_paths=changed,
+        deleted_tree_paths=sorted(set(oldtree)-set(tree)),
+        navigation_columns=["path","old_bytes","old_git","old_sha256","immutable_main","new_bytes","new_git","new_sha256"],
+        navigation=replacements,token_only_paths=sorted(expected_format),
+        token_receipt=item["format_json"]["receipt_path"],
+        scope="Six complete historical administrative originals remain at exact same immutable paths. Two whole current JSONs retain every non-whitespace token, key order, number spelling, string and full history; no source, proof, scientific value, live input/parent or protected group is deleted. Run36 and the download-retention record are byte-for-byte unchanged. Complete reference equality was checked after this actual pull; it does not claim arbitrary dynamic/external consumer enumeration.")
+    data=(json.dumps(result,ensure_ascii=True,separators=(",",":"))+"\n").encode("ascii")
+    if len(data)>=18000:
+        raise ValueError("complete current guard receipt exceeds declared bound")
+    emit("six_open_two_json_actual_guard",head=head,changed_paths=len(changed),newly_scanned_blobs=len(scanned),
+         references=len(rows),navigation_bytes_saved=sum(r[1]-r[5] for r in replacements))
+    return {CAPACITY_NAV_FORMAT_GUARD:data}
+
+
 def install(repo,item,head,when):
     changes,formatted_names=install_formats(repo,item,head,when)
     changes.update(completed_publication_log(repo,item,head,when))
@@ -975,6 +1108,7 @@ def install(repo,item,head,when):
     changes.update(inventory_current_json_whitespace(repo,item,head,when))
     changes.update(capture_current_json_whitespace(repo,item,head,when))
     changes.update(capture_ten_capacity_references(repo,item,head,when))
+    changes.update(guard_capacity_navigation_format(repo,item,head,when))
     for f in item.get("files",[]):
         name=path_ok(f["path"])
         if name in changes:
@@ -1085,6 +1219,8 @@ def main():
         if "ten_capacity_reference_capture" in item:
             paths.add(path_ok(item["ten_capacity_reference_capture"]["binding_path"]))
             paths.add(TOPIC+"notes/")
+        if "six_open_two_json_guard" in item:
+            paths.add(path_ok(item["six_open_two_json_guard"]["receipt_path"]))
     with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
         repo=Path(tmp)/"main"
         call(tmp,"clone","--filter=blob:none","--single-branch","--branch","main","--depth=16",
