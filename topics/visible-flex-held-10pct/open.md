@@ -6,7 +6,7 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
-**最新实际输入**：[严格M40第二J后终态](notes/2026-11-29-design-r87-M40-tmpfs-second-J-interrupted.md)28569真child−9/tool247/owned0，原因未知；最高accepted仍λ=.128。已付全lift、首全QR/3全步及1347→1537；第二完整CSR630231040B保留且candidate仍safe_for_reuse=false。完整f953→9cfe只改四字段C存储顺序。当前[唯一41928](notes/2026-11-29-design-r87-M40-borrowed-CSR-waiter-started.md)真实首门未过，原v4 owner/数值child尚未启动；严格同点first-J reader将在真实门后核全部三数组。独立[borrowed盘账](notes/2026-11-29-tail-borrowed-CSR-disk-account-and-retirement.md)只抵已有同一CSR盘分配、不抵RAM，原科学/RAM门与全部接受阈值保留；未来freshJ取消抵扣。完整恢复/真实终态/理想报告[106原件](notes/2026-11-29-retained-position-high-jets-durable-recovery.md)已保存，不包括大CSR。旧39379原nonce已撤未来spawn、自身终态未知；下列旧等待与工程来源均是历史，不是当前owner。
+**最新实际输入**：[严格M40第二J后终态](notes/2026-11-29-design-r87-M40-tmpfs-second-J-interrupted.md)28569真child−9/tool247/owned0，原因未知；最高accepted仍λ=.128。已付全lift、首全QR/3全步及1347→1537；第二完整CSR630231040B保留且candidate仍safe_for_reuse=false。完整f953→9cfe只改四字段C存储顺序。旧[41928候补](notes/2026-11-29-design-r87-M40-borrowed-CSR-waiter-started.md)已按nonce真join4，确认从未启动数值child。design已改接真实独立ext4，唯一62012仅作完整字节迁移；[普通盘同点reader](notes/2026-11-29-analytic-relocated-postprune-CSR-first-J.md)已source describe0，仍须真实preJ后核全部三数组。独立[borrowed盘账](notes/2026-11-29-tail-borrowed-CSR-disk-account-and-retirement.md)只抵已有同一CSR盘分配、不抵RAM，原科学/RAM门与全部接受阈值保留；未来freshJ取消抵扣。完整恢复/真实终态/理想报告[106原件](notes/2026-11-29-retained-position-high-jets-durable-recovery.md)已保存，不包括大CSR。旧39379原nonce已撤未来spawn、自身终态未知；下列旧等待与工程来源均是历史，不是当前owner。
 
 [完整积分后继来源准备](notes/2026-11-28-design-r87-complete-integral-followup-prepared.md)两新源实际compile/help0：485e只观察原initial现有调用，不添求值；ef4906在原b231/lifetime/full-J首次core前接eef64，原RHS/J批8与全变量/门保持。该记录当时39379为唯一等待器，未spawn不冒升模成功；现真实全lift已由后继完成，39379撤销见最新状态。
 

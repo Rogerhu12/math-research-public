@@ -1,0 +1,70 @@
+{
+  "schema": "actual_relocated_complete_postprune_CSR_source_preparation_v1",
+  "source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/relocated_postprune_csr_restart.py",
+    "sha256": "f53ddc1c75cf66c3914986e99064b92f0eacb53e2bfe343209eb677bb365f5b4",
+    "bytes": 18255
+  },
+  "note": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-29-analytic-relocated-postprune-CSR-first-J.md",
+    "sha256": "9dd3266cc935c58b3257cdb7755b63bacce57ad4be92585e39a4c2d11f0c89b3",
+    "bytes": 7847
+  },
+  "predecessor": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/retained_postprune_csr_restart.py",
+    "sha256": "ee65a76ed23a5697191f24399113488e801165274f304be01905266a1cc9b657",
+    "bytes": 42159
+  },
+  "actual_source_only_execution": {
+    "session_id": 90774,
+    "initial_tool_chunk": "9e1982",
+    "final_tool_chunk": "3f4501",
+    "exit_code": 0,
+    "command": [
+      "python",
+      "-B",
+      "topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/relocated_postprune_csr_restart.py",
+      "--describe"
+    ],
+    "source_compiled_and_imported": true,
+    "frozen_predecessor_and_dependency_hashes_checked": true,
+    "constructor_exact_location_edits": 2,
+    "inverse_edits_recover_original_constructor": true,
+    "complete_load_hash_attachment_code_object_original": true,
+    "Replay_metadata_constructor_called": false,
+    "adoption_installed": false,
+    "large_CSR_read": false,
+    "core_field_Jacobian_QR_or_BVP_called": false
+  },
+  "API": "Replay(candidate_path,storage_identity_path,delegated_actual_argv,outdir,relocation_record=path); install_budget_event(event_module); install_adoption(actual_assembly)",
+  "required_relocation_kind": "complete_postprune_CSR_literal_ext4_relocation_v1",
+  "preserved_historical_input": {
+    "candidate_sha256": "bb2b727983a75f516ca82c8e3be6ae3c60223cd897956ba5b38ac03ebd450e83",
+    "original_complete_nodal_sha256": "f9531b87e243b01da75bcdb2c14fb925cf6dae98dd7f3ca24c3e6822c15e9256",
+    "complete_C_order_copy_sha256": "9cfe33b527756f93cda3afa5e2400d38b217901eab1fc93b8b7564e265878601",
+    "storage_identity_sha256": "4726ccc3836cc5bef1991005ca943339bd87024b3165b8ef556b042e72367b3e",
+    "dimensions": {
+      "n": 121,
+      "nodes": 1537,
+      "parameters": 40
+    },
+    "backing_bytes": 630231040,
+    "historical_original_prune_count": 1,
+    "original_candidate_safe_for_reuse": false,
+    "accepted_BVP": false
+  },
+  "scope": {
+    "explicit_copy_receipt_and_actual_ext4_owner_required": true,
+    "source_root_and_destination_root_roles_separate": true,
+    "original_candidate_layout_owner_not_rewritten": true,
+    "actual_full_three_postprune_hashes_remain_first_consumption_gate": true,
+    "original_scientific_state_source_budget_and_recursive_QR_gates_preserved": true,
+    "ordinary_adoption_requires_no_tmpfs_wrappers": true,
+    "new_RAM_or_disk_credit_applied": false,
+    "new_full_CSR_created_by_reader": false,
+    "new_prune_executed_by_reader": false,
+    "old_or_new_backing_written_copied_or_deleted_by_reader": false,
+    "copy_or_actual_first_J_replay_asserted": false
+  },
+  "remaining": "The separate migration/owner records and actual first same-state consumption must be bound when they really occur; no matrix or model validation is inferred from this source-only run."
+}

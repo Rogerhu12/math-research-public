@@ -378,3 +378,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 01:52 UTC — Astra-held10-7c4e33ee-20261128 — 当前build独立binary GL12位形与六矩缺陷真实返回
 
 [独立reference](notes/2026-11-29-analytic-independent-binary-Gauss12-reference.md)source9c1e3696…，21857/b840fc真0，1.109852733s/27940KiB。原实际command解释器、完整绑定的当前NumPy2.3.5仅原leggauss(12)一次；未造core/场/J、未重理想核。全部12节点/权按精确有理消费已付理想区间，六矩max缺陷≤7.632783294298e−17、核差≤1.4722464835247e−17、reference核≤1.37736007323887604952e−10。root全文读源/证明；完整位形和报告7f7216d7…只在外部。独立schema/当前build不是旧对象capture；真正core全节点/权逐位同之前不移用，原affine/点算术/libm/累加责任仍保。
+
+
+## 2026-11-29 01:55 UTC — Astra-held10-7c4e33ee-20261128 — 完整同点CSR的独立普通盘读取入口
+
+[新relocation reader](notes/2026-11-29-analytic-relocated-postprune-CSR-first-J.md)f53ddc1c…已90774/3f4501 describe真0；root完整读新源/证明及旧ee65 constructor/store对应段。仅两条location替换可逆回原文，完整map/三SHA/attachment codeobject原样；旧candidate/layout/owner继续历史角色，safe=false不回写。新普通adopter保原QR/完整递归门，无tmpfs预算或文件RAM信用；尚无metadata Replay实例/矩阵读取/新BVP。本H另即时记真实41928按nonce取消join4且无child（回执ee6314…root实读），design仅启动62012完整copy，后继终态另登。
