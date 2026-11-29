@@ -65,3 +65,7 @@ R1078§§29–30已付全Miller Gauss号、物理双Cartan角及惰性p的BSS整
 ### R1077§43：全双二次迹格、两七图与完整Gauss相位
 
 真g=(Trz,Trdz)把原36b导子格精确送252O²；完整Fourier常数+9072、边际+72及导子126的+126 Gauss均逐处核定。两个实际单极的固定权三导非零，但尚须原平滑及四单位投影。 [同编号全文](results/R1077-e63-biquadratic-cocycles-and-integral-anti-moments.md)。
+
+### R1077§44：原单位余边界的有界核与完整反圆分各阶矩
+
+未平滑双核的单极确实不被四单位操作消去；用原单位d的真实余边界得到整有界核，通过有限有向端点与原四项对偶平滑恢复同一CS母。全反圆分矩含两个真实椭圆乘积及明确有限补项，奇补零而偶阶不得删。 [同编号全文](results/R1077-e63-biquadratic-cocycles-and-integral-anti-moments.md)。
