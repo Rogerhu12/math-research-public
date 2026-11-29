@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-zero-degree-three-double-difference-3345-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-zero-degree-four-original-interpolation-3350-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；零叶及degree2half/AB0/CD0/半权闭，δ/AB/CD/βunit与3:1物理germ保，四mean精确=(I,B,C,Q)，全12活跃ordinary/11H/16P仍在。新[degree3-m0精确二重差](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-moment-double-difference-classification.md)：原三矩理想=(S,L,x²)，U=(g+x,g−ax/b,g,0)、a_D=1；全N(w)保gx修正，只约化d_D=3F/2、全商先平方零。Aw/Bw/Cw全ordinary来源已显式。继续degree2全unit原均值/三jet、degree3余m与二重差物理、degree4完整原条件；未宣整分支空。
+1. rankH4余211/1⁴；零叶及degree2half/AB0/CD0/半权闭，四mean/3:1germ保；degree3-m0原理想(S,L,x²)及N(w)一次修正保。新[degree4-m0普通插值/完整三次](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-zero-moment-original-interpolation-and-cubic.md)：Q_i原组合直接付六个U差，四权λ_i与原三矩精确等理想，p4=−e4单位；Π显式全部系数与原16最高等价、R双根给六阶接触。全部G/mean/11H/活跃ordinary/physical/rank仍在。继续degree2原全unit、三邻二重差物理、degree3/4的m≠0及四邻完整相容，不称整体排空。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

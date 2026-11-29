@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜四邻m0原插值单位证书与完整最高三次式。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-zero-moment-original-interpolation-and-cubic.md)：三原幂矩的显示组合付每个U差，四权Lagrange式和原矩精确等理想；第四矩为原单位。原N(w)保六边，中心三次Π完整展开、全部16最高运输且保六阶物理接触。保非约化和∞，不把输入坐标化当整分支排空。
+
 - **2026-11-29｜恰三邻、m0的原三矩理想与二重差厚度。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-moment-double-difference-classification.md)：普遍零节点Aw/Bw/Cw普通身份；三非零U通过首一特征式和已付权得到精确(S,L,x²)，无差值逆。N(w)完整gx一次修正保留，非邻行关系仅约化直接成立。不是整个物理方案长度二，也不覆盖degree3的m≠0。
 
 - **2026-11-29｜原解析函数移位根与预选移动行的全空间来源费用。** [完整证明](results/R267-appendix-analytic-image-shifted-roots-and-preselected-moving-row-output-cost.md)：固定φ=z^pV任p≥1的mod p Catalan块，完整tail/解析unit与物理权给超所有固定幂逃逸；固定F及来源之前预选小δ移动族的所有E弱端点≥I/64。保q→∞平方强*到C，明确不覆盖任意既定移动δ。
