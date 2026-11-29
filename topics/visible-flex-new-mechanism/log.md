@@ -606,3 +606,7 @@ R799 原run46214638171于02:59:57自然结束：科学返回109接受/109谱/554
 ## 2026-11-29 03:09:13 UTC｜R818 单真腔物理高角图域逆
 
 R818 [单真腔物理回返与高角图域逆](results/R818-true-physical-monodromy-and-the-high-angular-inverse-of-each-individual-cavity.md)已根与finite全文审并发表：两真转点Maslov负号、实际次主相移和C¹拼缝反射全部保留；在指定图域获得每个真腔的高角逆。各腔阈值尚不一致，不能据此宣称全无穷帽或全域非线性已解。
+
+## 2026-11-29 03:12:16 UTC｜R820 真材料流与深帽双侧交换界
+
+R820 [真实Volterra材料流与深帽交换](results/R820-an-exact-Volterra-material-flow-and-two-sided-deep-cap-commutator-bounds.md)已根与finite全文审并发表：精确保留正坡流、两低核再解及世界帽高度强权，得到受迫图域的深区双侧界；正肩结论保实际角压缩/源分离条件，未给全域逆。同时R809首轮5.806GB已自然上传完成，27接受/28谱/8060列；仅触发其原metadata/全费用接收，尚未声称拟合。
