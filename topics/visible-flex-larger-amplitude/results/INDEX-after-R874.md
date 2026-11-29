@@ -147,3 +147,7 @@
 ## R899 / prepared106 — 真非平行中央与全部预设子集
 
 [完整证明](R899-a-genuinely-nonparallel-periodic-rectifying-middle-with-a-fixed-grip-complete-signed-balls-and-all-material-path-bounds.md)17725B/Git9545005ccc2742182f4a5aef74078754f98bf156；[全prepared交付](../computations/run106-nonparallel-middle-and-long-shoulders-delivery.json)82405B/Gitdf4f5f4510de3296d0b22a02be1cb2516099330d。真η=.025λsinπP的完整空间frame/implicit两jet/period、开放grip/held、middle及两真帽全部±2.025法球与所有原材路付。未知两肩未闭；R903进一步给真实Cauchy阻碍。十一科学/60报告84网完整保存，request78381B/9c5fdfbf7b9e4810afad02fe816aca3c91e8dd6f，workflow4722B只在prepared-workflows，未安装或启动。三旧物理草稿及原未启源控全身份保，不给有限1e−6反证。
+
+## R903 — 非平行中央的真正浅肩全长解与两项物理障碍
+
+[完整证明](R903-nonlinear-R899-shear-through-the-whole-shallow-shoulder-and-two-physical-obstructions.md)13954B/Git63b791e8099ba478654509cc91237f48323cac14。真实S_u=−M/ℓ、V=ℓSξ系统保非零mixed；Γ256和解析宽2−.018u给两侧真实K的完整U21.3解，重建物理场并以真实C²退化/双速保护锥证明唯一。u14角法曲率>.65，D0>60.74需<.549故任意帽均违厚度；真实中经线至U轴高>27.95，定帽15.30而剩材长<3.269，另排这两帽精确闭合。未解外quarter，不给1e−6误差稳定结论。106源/原预算保持prepared而未启，新真g/整帽继续。
