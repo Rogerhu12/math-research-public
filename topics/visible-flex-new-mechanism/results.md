@@ -311,3 +311,5 @@
 - [R881 — 同一R877材料的有限振幅周期中间曲面、原圈厚度否证与实际全角Cauchy输入（两侧闭壳接合未完）](results/R881-a-finite-amplitude-periodic-middle-surface-through-the-first-unit-speed-fold.md)
 
 - [R889：真实弧长保护的新径向材料避开实际四个两弧预算与 Enneper 小变差排除；完整空间求解待执行](results/R889-a-protected-radial-material-beyond-the-two-Enneper-curvature-exclusions.md)
+
+- [R890：整帽面展开、六个硬端迹与共同度量的完整曲率源（严格条件定理；未解零点）](results/R890-whole-cap-support-development-and-registered-hard-disks.md)
