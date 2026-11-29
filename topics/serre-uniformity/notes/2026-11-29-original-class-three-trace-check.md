@@ -8,6 +8,8 @@
 
 源码 SHA-256：`b9b17dfa0198a90ffcbccab55ca5dfbf3239bcd1ad957ef10a2c6f42b4d6397f`。
 
-工作流 `.github/workflows/serre-original-class-three-trace-check.yml` 仅手动触发、权限 contents:read，按输入完整提交号作 blob:none 稀疏检出、核脚本摘要、运行上限五分钟。源码已真实推送 `ab72100a05c6636a7bd054c7e4ab3adc781b8eb5`。2026-11-29T01:20:19Z dispatch在读取workflow时被GitHub用户core限额403阻止，尚未创建run；01:21:11Z rate_limit返回remaining=0、reset=2026-11-29T01:35:51Z。到reset后再执行同一源提交；期间继续纸面证明。
+工作流 `.github/workflows/serre-original-class-three-trace-check.yml` 支持手动触发及仅限本workflow/源码路径的main push触发，权限 contents:read，按输入完整提交号作 blob:none 稀疏检出、核脚本摘要、运行上限五分钟。源码已真实推送 `ab72100a05c6636a7bd054c7e4ab3adc781b8eb5`。2026-11-29T01:20:19Z dispatch在读取workflow时被GitHub用户core限额403阻止，尚未创建run；01:21:11Z rate_limit返回remaining=0、reset=2026-11-29T01:35:51Z。到reset后再执行同一源提交；期间继续纸面证明。
 
 2026-11-29T01:38:14Z：超过API所示reset后再次向同一源码dispatch，仍返回用户core限额403，未创建run。继续纸证；按根规则2/13准备仅限本源码及本workflow路径的push入口，保持只读与源码摘要检查。
+
+2026-11-29T01:41Z：API读取恢复后，固定源码的POST dispatch明确返回 `Resource not accessible by personal access token`（HTTP403），此令牌不能手动dispatch。按已授权的仓库workflow写入和根规则2/13，新增main上仅匹配本workflow或本源码的push触发；push时source_commit严格取github.sha，手动入口仍按输入提交。源码与摘要未变，不增加权限、外部上传或输出保存。新入口推送后只执行这一完整证明表。
