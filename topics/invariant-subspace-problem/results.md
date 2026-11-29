@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [先于所有 Schur 选择的统一极小常数与原平方族](results/R267-appendix-prior-universal-small-constant-selection-against-all-schur-dampings.md)：同一预选δ覆盖所有保持原循环列的Schur阻尼；任意m增长，根列发散而平方强星趋原C。
+
 - [正确 Phi / beta 的完整中心两均值与全部新头零接口](results/R150-appendix-unit211-Phi-zero-beta-zero-centered-true-E1-odd-mean-linear-t-and-all-head-fibers.md)：全系数、几何头双向理想、普通四次范数及整 Hmix 曲线和降头二次均保留。
 
 - [f=0 第一 NV 头的完整极化、首一四次与原 u 二次](results/R150-appendix-unit211-W-b0-f-zero-first-NV-factor-entire-polarization-monic-four-and-original-u-quadratic.md)：五原乘子与 b0 三乘子全部显示；保留未知二次头，未宣整支排除。

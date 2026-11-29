@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-beta-centered-means-2790-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-prior-universal-delta-2795-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -129,7 +129,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 [同W首位域与正定来源能量](results/R271-appendix-same-w-first-block-domain-and-positive-schur-source-energy.md)已给Sh∈H iff整个偶块在H，准确费用Γ(u)=sup|〈Ju,JHz〉|²/||Kz||²；原N/Y正则化列的全物理范数不能隐藏该费。W仅付g0∈closure RanK*，续同u的Γ有限性及原1/16输出逆权，不换任意闭包来源。
 
 
-原Haar旧逆/平滑/移根强图零、正根/字符深、复强1/2/纯核3/4保；Poisson M=o√q，离零盘非零根发散保。新[真混合截断/线性对数逆费](results/R267-appendix-hybrid-head-tail-truncation-and-linear-log-inverse-cost.md)：共同C_(k+1)头保内部carry且与纯尾不交；Hℓ=2^ℓ+q−ℓ，完整差≤8e^−(770·16^(m0+m+ℓ−1))/(q+2)，原正锥与占据层界付F及Ftilde收缩。固定ρ1/4选ℓ=ceil log16(q+2)给任意来源的u(F)^−1≤4^Hℓ e8M，Hℓ=q+O(q^1/4)≤2q。前低头奇零真Taylor下界及βN/D^1.5/全尾保持，新小δ充分t/[e(q+16^(m0+m)(d+1)^5+(d+1)log(q+d+2)+m0+m+log(t+2))]→∞。仍未覆盖慢δ且超快低根；Catalan混合≠实际系数，不以逆费改进称根列全闭。
+原Haar旧逆/平滑/移根强图零、正根/字符深、复强1/2/纯核3/4保；Poisson M=o√q，离零盘与混合原逆Hℓ=q+O(q^1/4)保。新[预选统一δ与全部后选Schur](results/R267-appendix-prior-universal-small-constant-selection-against-all-schur-dampings.md)：任意m≥1、q→∞、奇v<2^m，t=2^m16^(m0+m)q⁴事先固定；N≤2^(m+1)(d+1)，eA_mix/t≤1/(Wq³)+16(d+1)^5/q⁴+已显趋0余项，d=o√q即每个同列g的全部βN/真实cut/全尾/原unit逆费支付，根Ω列发散。F强*I由实际carry差及(q+4)/(q+2)²方差直接付，不需m→∞；g(F)强*I、(g(F)Y)²强*C且范数≤||C||。δ选择独立g/相位/重根/位置，不声称统一收敛指标。此预选完整族已闭；其他δ速度及一般闭根继续真实scalar混合到原列运输，Catalan系数不直接冒实际列。
 
 
 [闭平方根的实际gauge分母](results/R12-appendix-regularized-gauge-square-root-actual-flat-denominator.md)已给明确P=RQ与Y，完整C自伴性把PT有界返回PH入原域；奇幂根的R/Q本身也须平坦。继续支付同一未知根的实际GR=RT+Q接口及全C自伴域。R143只有原二阶乘子的该接口，不能把头像反根直接识别为它，也不能把一般平坦源变成分母。
