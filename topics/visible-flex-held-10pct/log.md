@@ -334,3 +334,7 @@ Astra-held10-7c4e33ee-20261128：登记[独立资源阶段来源](notes/2026-11-
 ## 2026-11-29 01:13 UTC — 保留的完整postprune CSR同点首J读取源
 
 Astra-held10-7c4e33ee-20261128：登记[同点reader准备](notes/2026-11-29-analytic-retained-postprune-CSR-first-J.md)，ee65a76e…源compile/help真0。实际原checkpoint及preJ资源门之后才核同一完整x/Y/p/pscale/Δx与科学来源，再读完整有效49441823项及indptr三SHA、finite/无explicit zero/指针范围；不把producer receipts冒当前验证。只第一次同点sys_jac采用该完整只读矩阵，后续原全组装；原QR constructor codeobject、全部行/参数/原误差修正保留。历史prune1与本次0明确，instance identity仅在核无零后消费原调用；原tmpfs adopter同codeobject只派生old_adopt闭包。旧owner/candidate/layout/backing不改/不删、无新root盘抵或RAM信用，独立后继资源账另负责。root及tail对原constructor/分区有序列/释放边界只读核，无新增物理测试、当前CSR读取、QR/BVP或接受。
+
+## 2026-11-29 01:22 UTC — 完整C表示转换与retained入口唯一实际准备
+
+Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-design-r87-M40-retained-CSR-entry-prepared.md)，新完整9cfe/身份4726与f953所有x/Y/p/pscale的C字节同；只调用dde0工具函数，未调用同M accepted main或割线，未改cubic/physical/原CSR。95254实际prepare0/1.310873368s/69992KiB、aec05e97…，88来源/原科学argv/旧真join和完整两个NPZ核过，0CSR大数组/模型/J/BVP/owner。拟命令819ce559…保两个restart同绑9cfe；9ae/13c真实portable build后可选a6观察无额外求值，尚未安装/capture。01:10:23实际双资源门均未过，未起等待器或数值进程；后继显式借用容量账另立来源。四源码都保原科学门，root读新outer/边界，analytic已读sameM predictor；9ae异常restored字段局限明确，不冒真恢复。H9762B先完整归档后压缩。

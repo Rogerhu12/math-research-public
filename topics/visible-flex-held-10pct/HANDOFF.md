@@ -1,10 +1,10 @@
 # HANDOFF — Astra-held10-7c4e33ee-20261128
 
-**进行中、未完成。** 接Astra-held10-06bbeb39-20261126；时长、阶段、缺输入都不是停止理由。root独占Git/H/log/open/results；design唯一主算；analytic解析/同点CSR；tail完整DN/资源。历史完整原件见[上一H](notes/2026-11-29-handoff-before-weighted-full-columns.md)及递归链接，不重做已登记结论。
+**进行中、未完成。** 接Astra-held10-06bbeb39-20261126；时长、阶段、缺输入都不是停止理由。root独占Git/H/log/open/results；design唯一主算；analytic解析/同点CSR；tail完整DN/资源。历史完整原件见[上一H](notes/2026-11-29-handoff-before-retained-CSR-prepare.md)及递归链接，不重做已登记结论。
 
 ## 1. 授权、规则、拉取
 
-- 最近实际pull后双README已读锚 `0a536069bdc25ec642184d3576e38e9e3f582e38`（2026-11-29 01:14 UTC）。
+- 最近实际pull后双README已读锚 `744c387fe442de9d05830daf65fd88217077bd06`（2026-11-29 01:22 UTC）。
 - 私库01:01:20真pull已读 `342f797b5d95ca621b35427c97511b00cb775de9`，双README空diff，QUEUE仍本会话/2026-11-29进行中（原push e206633f…）。最迟02:01 UTC再pull。
 - 每条结论push前pull/rebase核根与课题README；变化只读diff立即执行并记锚。两库至少每小时pull，NFF立即rebase/push至成功、不force。PAT只CLI。H<10KB、单MD<100KB、课题<200MB；§15科学/证书数组全不进Git/Release；§12不另设审批或重复门；§16新agent显式gpt-6.2-astra/ultra/forknone。API403不换端点规避，正常CLI Git。
 - 真完成须同一完整g/参数/t域的连通闭C²嵌入连续族：H有内点/径≥.2D，整像held≥.1D不对齐，全E3 δE>0，全时reach≥.03D，全域全时metric≤1e−6；空间/频率/时间精化到机器或求解容差，多个t小网格、严格存在差距，再提高比例。有限pair/λ<1/条件预算均非完成。
@@ -17,13 +17,13 @@
 
 **[λ=.256/M32原完整返、metric失败](notes/2026-11-28-design-r87-lambda256-M32-strict-metric-actual-terminal.md)**：66643真0，1347点/5全J/21步，RMS1.9939392853265362e−7/BC7.009221141426285e−17过，metric1.285293759938772e−6拒；1835.855s/1052684KiB，run e0d745d2…/raw cadad1a1…/physical b1c79a37…只作未接受初猜。[首遗漏j33单格诊断](notes/2026-11-28-design-r87-strict-M32-single-section-cutoff-actual.md)不是累计归因。保strict2e−7升M40，不重松tol平台。
 
-**[M40全port](notes/2026-11-28-design-r87-M40-bounded-point-cache-port-actual.md)** cae40ae811e5b50276435f88436a1d0a58fb0c5c38638a281634ba86fd41597f已真返，全40/前32/cut/参数保原；39.8MB packed缓存无逐出，64MiB只界packed副本。**[完整M40 lift/六jet](notes/2026-11-28-design-r87-M40-staged-complete-lift-actual.md)** 两原initial和transfer均真join0，102径向×3872角最大5.551392671943392e−15、ρ差0；initial d63168e5…/transfer054546e2…仍未接受，完整路径见原记录，不重initial/port。
+**[全M40 port](notes/2026-11-28-design-r87-M40-bounded-point-cache-port-actual.md)** cae40ae8…与[完整lift/六jet](notes/2026-11-28-design-r87-M40-staged-complete-lift-actual.md)均已真join0；全40模/原cut与参数保原，102径向×3872角六jet最大5.551392671943392e−15、ρ差0。原initial d63168e5…/transfer054546e2…保全且仍未接受，不重port/initial。完整路径/SHA与packed缓存责任见原记录。
 
 **[28569真实终态](notes/2026-11-29-design-r87-M40-tmpfs-second-J-interrupted.md)**：原[启动](notes/2026-11-28-design-r87-M40-tmpfs-complete-J-actual-start.md)00:20:30.373505，owner于00:45:04.251285真join，child−9/tool247/owned0/signals=[]，1473.880s/1780476KiB，原因未知。首完整CSR/QR后3全步；1347点RMS2.21e−6/BC1.37e−13按原规则加190点。最新**1537/121/40 preJ #2** raw `f9531b87e243b01da75bcdb2c14fb925cf6dae98dd7f3ca24c3e6822c15e9256`，out `/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40`，仍未接受。
 
 第二完整CSR630231040B已付/一次原prune/有效nnz49441823；候选bb2b7279…当前safe_for_reuse=false，需真实三数组/同点/来源/一次prune合同。mapping确进、精确逐字段进度未知；末附加门MemAvail1962086400<3669811124B、盘过，不推终止因果。真join后01244c8d…仅清死factor800149504B、partials0，保完整CSR/科学场。design已把完整四字段逐C字节不变存为9cfe33b5… C-order restart（identity4726ccc3…），原f953不动，无新数值。[同点首J reader](notes/2026-11-29-analytic-retained-postprune-CSR-first-J.md)ee65已compile/help0：实际原preJ门后才读全部3数组SHA/finite/无零，原一次prune与新恒等调用分列，原QR codeobject与后续freshJ全保；当前尚未大数组核或新spawn。借用旧root盘账/后续存活容量另由独立资源层承担。
 
-全科学链ef490→b231→898f→14c→原3fa、eef先c56；完整partials→direct CSR→同CSR全QR/factors、全部未知/BC/批8/线搜/网格/原门保原。43全字段/17点全J、70项eef完整参数位同、5次真实全J已付，不重。normwise backward不是绝对残差或逆界。23:26断开后23:35:40恢复原文件；旧39379自身终态未知，但原nonce撤销52727695…封未来spawn；旧shared-b未知、所有失败及归因限制见上一H。
+全科学链ef490→b231→898f→14c→原3fa，eef先c56；完整partials→CSR→全QR/所有未知/原BC/批8/线搜/网格/门不减。43全字段/17点全J、70项eef位同及真实完整J已付，不重。normwise backward不冒绝对残差/逆界。23:35:40环境恢复原件；旧39379自身终态未知但nonce52727695…封未来spawn，旧shared-b未知及全部失败归因限制见上一H。
 
 ## 3. 资源、DN与后继接线
 
@@ -31,7 +31,7 @@
 
 [完整native memory](notes/2026-11-28-tail-complete-native-memory-source-preparation.md)保staged manifest/完整H/J/audit，typedCOO完整位同已付，无生产native。第[5 DN v2](notes/2026-11-28-tail-integral64-memory-dn-v2-preparation.md)直接原8011、eef先c56后、inner结束才退私有loader；native4/chord3/8outer/真mean不变。[λ1原字节路径桥](notes/2026-11-29-tail-literal-lambda-one-import-for-frozen-DN.md)真λ1原全门后才复制五原件并直接委托第五coordinator；原summary/run/绝对依赖不改，compile/help/describe真0，无实际进口/native。第六DN只源草稿，不能冒已执行。
 
-[own接线](notes/2026-11-29-fixed-actual-integral-native-memory-preparation.md)已推：第4/5来源、显式native sidecar、eef/c56逆序恢复、停monitor/真worker close0/全回执读回。22模型函数、全部科学正文同，六源+七下游pin已准备；无own场，等真λ1完整DN。same-M后继准备器v1/v2已只读核，只有真accepted+ownedjoin0才执行：单锚完整raw、双真sameM锚原全PPoly割线；v2四字段C-order逐位同，不改raw/cubic/physical原件。
+[own接线](notes/2026-11-29-fixed-actual-integral-native-memory-preparation.md)已推：第4/5来源、显式native sidecar、eef/c56逆序恢复、停monitor/真worker close0/全回执读回。22模型函数、全部科学正文同，六源+七下游pin已准备；无own场，等真λ1完整DN。[实际retained入口准备](notes/2026-11-29-design-r87-M40-retained-CSR-entry-prepared.md)95254真0/1.310873s/69992KiB：完整9cfe四字段/88源/原argv实核，0CSR/core/owner。f1eba/dde0同M工具仅调用C表示copy，没有把未接受f953送accepted predictor；9ae/13c接ee65与可选a6实际rule观察，后者尚未capture。01:10:23原预门RAM2449113088<3859300276、盘1004335104<1629609984，未spawn；独立borrowed账接续。9ae异常finally的无条件restored标量不能单独作恢复证明，新外层会实核返回/身份，不改冻结源。
 
 实际顺序：真λ1设计→native4/chord3/8outer完整DN→同g own1→own2→全11图/完整metric/活动矩/embedding/reach→空间谱时间4/8/16/32精化→多个t小网格；每场真mean/全模/零模/真β/同物理θ/canonical帽r=a/2。旧anchor-left不拿新kind冒用，完整时间与Hessian接口见上一H。
 
