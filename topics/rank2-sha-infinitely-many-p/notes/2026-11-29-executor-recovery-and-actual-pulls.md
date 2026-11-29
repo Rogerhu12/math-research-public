@@ -15,3 +15,11 @@
 ## 15:53小时边界后的实际重试
 
 15:51:06、15:52:50及15:55:57 UTC再次实际调用执行器均返回“No usable execution environment”。14:53的两库实际pull已超过一小时；当前无法完成新pull，未以API替代。执行器恢复后立即检查残留、实际pull --rebase并只读四README差异。 原v22生产于15:51:07的API作业状态仍为in_progress。备用提交只更新小文本，未声称实际Git同步或生产通过。
+
+## 19:59恢复与薄稀疏重建
+
+19:59执行器返回，旧临时Git已丢。19:59–20:09在/dev/shm以blob:none、稀疏、256历史重建，两库实际pull成功；20:19再次分别pull到b4142bd02811d38e426abe387c1bdc9d767c76e8（20:19:05）及a8fab9597eff96a9c63dc71461017b6c69a5ccef（20:19:35）。第一导数提交36ac6f0经rebase为8bb103d后仍遭非FF，立即pull/retry时signal9；20:24执行服务又失联。20:24:50远端新证明路径404，确认未推。
+
+20:28恢复后原2000临时树亦丢；本次仅稀疏检出所需README/H/open/log/index及结果文本，64历史、blob:none、单main，小缓存/单线程，未完整克隆或删除别会话文件。当前public/private工作树为/dev/shm/rank2-public-worktree-20261129-2028、/dev/shm/rank2-private-worktree-20261129-2028，.git在各树内部；根math-research-public、math-research链接同步。20:28:44公开实际pull到4a91909a896f1d774dfc7a0e931000e7febcdba6，20:29:49私库到e6a4a546c7a71cdaeb167eb06892bed5e03c3d62。
+
+本次发表前再实际pull：公开2026-11-29 20:40:48 UTC/4444328fd00f31cfbb0b6a5b9626b68c7ae10312；私库2026-11-29 20:40:42 UTC/96555f1d5ab179a3cfa001a275b8c09aaf33caee。每次四README差异空，QUEUE正确。所有API快照仍不充作pull；既有原证明由持久草稿哈希还原，依根8直接终端push。

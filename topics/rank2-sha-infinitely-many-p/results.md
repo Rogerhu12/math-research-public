@@ -28,10 +28,10 @@
 **R1078 §60 已证明**：原两槽符号经全部Miller修边及真实[p]推前得到紧类；SS勘误要求的唯一反演、N²及整moment的一次p成本完整核准。在明定正向两轴/全标签规范下，z₀raw=−(2/3)Uβraw，含辅助D时另乘其实际单位dπ(D)。这是原Robert源的主圆分特化，非独立跨p非零输入。 [全文](results/R1078-original-picard-cup-and-tate-shifted-return.md)。
 
 
-**两split有限Sel桥已证明**：对固定389a1及K=−43的原Marannino兼容整系统，底类modp非零推出通常strict Sel维数≤1，进而通常全Sha[p∞]=0。实际四层1,q,t,qt、q的p³及t的p²精度、全部共轭位和整Shapiro均已支付；尚未证明原底类对无穷p非零。 [完整证明](notes/2026-11-29-two-split-euler-system-residual-selmer.md)。
+**两split有限Sel桥已证明**：对固定389a1及K=−43的原Marannino兼容整系统，底类modp非零推出通常strict Sel维数≤1，进而通常全Sha[p∞]=0。实际四层1,q,t,qt、q的p³及t的p²精度、全部共轭位和整Shapiro均已支付；该原底类后来已证明恒零；本条条件桥保留，转第一环类导数。 [完整证明](notes/2026-11-29-two-split-euler-system-residual-selmer.md)。
 
 
-**两split源端点已补齐**：§8直接构造等号端点的原整对角类；Det/三腿Scholl分母为p单位，有限系数Cartan–Leray/Poincaré给不除群阶的整商，全部八个退化和四个二次退化给同一完整norm，局部有理零再给原整上层未分歧。由此原底类modp非零⇒通常全Sha[p∞]=0的桥有实际原源；无穷p的完整底类非零仍缺。
+**两split源端点已补齐**：§8直接构造等号端点的原整对角类；Det/三腿Scholl分母为p单位，有限系数Cartan–Leray/Poincaré给不除群阶的整商，全部八个退化和四个二次退化给同一完整norm，局部有理零再给原整上层未分歧。由此原底类modp非零⇒通常全Sha[p∞]=0的桥有实际原源；该原底类已证明恒零，非零研究转真实第一环类导数。
 
 
 **固定389素数扭曲单位已证明**：由真模符号整数及手证0<M₃<4给筛后半整权形式2整；固定权二F的真2-adic表示和Frob₃共轭类给正密度p≡3mod8、(p/389)=(−43/p)=−1且C(p)≠0；固定分母与|C(p)|=O(p^{3/4})遂给C(p)²=√(p/3)L(E^−p,1)/L(E^−3,1)为p单位。可同时普通、ap≠±1及大像；尚未将其识别为原完整底类。 [完整证明](notes/2026-11-29-prime-twist-moving-p-units.md)。
@@ -47,3 +47,6 @@
 
 
 **原43底层非零入口已排除**：共同p标记三φ的完整有限域张量恰原Det，真U_p/二维Hecke头把原底有理读数识别为本原权二G×barG收缩；全部Q-CM轨在389的Atkin–Lehner/完整邻边归纳下为零，整H¹无挠返回x+cx=0。原(S9)另给x−cx=0，故原κ₁modp恒零。条件Selmer桥保留，研究转真实环类D_qκ_q/N_q，未把野导数一并判零。 [全文](notes/2026-11-29-common-p-marking-and-original-base-vanishing.md)。
+
+
+**R1080 已证明（条件定理）**：对固定389a1的原兼容整系统，阶p的真实第一环类导数 $b_q\ne0$ 推出通常全 $\Sha[p^\infty]=0$。q/t/u八层同时余循环、完整P̃范数、两次真实finite–singular、q处核与p-parity先于Cassels均已支付。最低q层保留原上层unram读数；其非零未证。 [全文](results/R1080-first-ring-class-derivative-usual-selmer.md)。

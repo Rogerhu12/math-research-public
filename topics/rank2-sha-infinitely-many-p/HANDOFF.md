@@ -14,13 +14,11 @@
 ## 实际同步、执行器与恢复
 
 最新成功实际pull --rebase（2026-11-29）：
-- 公开14:53:03 UTC，main 4f3f76f19ae94089e63dae8b9ba04980dae3e81b。
-- 私库14:53:10 UTC，main 8a2cd9b843682a141ea566dbbeda788acdd5193b。
+- 公开20:44:44 UTC，main 8681eb66a54615af112b440b0e2c60b2ff0c6f98。
+- 私库20:44:50 UTC，main 9a8855e42eebf3a86576d94aecd352b4dbd54655。
 四README依次blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；实际diff空，QUEUE保持。
 
-14:57执行器再次失联，19:51:11实际探测仍“No usable execution environment”。每小时实际pull当前因服务不可用未完成。根README8备用API仅保小文本；**API读取从未计作pull**。恢复后先检查残留，实际两库pull并只读四README差异，勿重放已API发布的旧本地任务。
-2026-11-29 19:54:50 UTC备用通道读公开 ac1399065f8e7c43c286205adf024e9495278562、私库 17fdd8f32aab7f8a43390dfa7f55315896e2bd93；四README同blob，QUEUE保持。
-14:42短暂恢复时重建blob:none/稀疏/256历史；持久盘满，活动worktree/gitdir/objects/index在/dev/shm，旧持久草稿保留。精确路径与恢复经过见[恢复记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。
+14:57–19:59及20:24前后执行器失联，期间API仅保小文本，从未计作pull。20:08/20:19两次实际两库pull成功；此前第一导数提交因非FF及进程signal9未推，20:24远端404已核。20:28重建仅所需文本的blob:none稀疏/64历史，两库再次实际pull成功。当前worktree及其内.git在/dev/shm/rank2-public-worktree-20261129-2028与rank2-private-worktree-20261129-2028；根两个符号链接指向它们。持久盘仅11MB空余，未删除别人文件。详[恢复记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。
 
 ## 新中央桥：原整系统到通常全Sha
 
@@ -30,7 +28,7 @@
 
 **已付条件结论**：原底类κ̄≠0⇒dim通常strict Sel(Q,E[p])≤1⇒通常Sha[p∞]=0。原四层1,q,t,qt保全；第一q取vdet2、阶p³、导数modp²，第二t取vdet1、阶p²、导数modp。q,t两环类塔互裂；整Shapiro余循环双增广同时规范，真局部adj(F−1)单位读取。共轭搬运Weil值/tame定向/Br invariant一起做，两位和读z−cz。先排原odd，even经q导数得odd，再选在q零的有理strict类，以t双导数互反矛盾。c只在残系数取c_E⊗1。
 
-**此底非零入口现已排除**：[共同p标记与完整CM轨证明](notes/2026-11-29-common-p-marking-and-original-base-vanishing.md)给原κ̄₁=0。三φ纯幂和=Det，full-Hecke二维头/本原G×barG读到Q-Chow点，389所有CM全轨消；整无挠给x+cx=0，原S9给x−cx=0。前述条件桥仍真，但不再追此底非零。转真p次环类q的一阶导数D_qκ_q=N_qb_q（充分深模p³）；非零b̄_q的有限Sha桥正在逐式核，原野非半单方向不被本节收缩杀掉。
+**此底非零入口现已排除**：[共同p标记与完整CM轨证明](notes/2026-11-29-common-p-marking-and-original-base-vanishing.md)给原κ̄₁=0。三φ纯幂和=Det，full-Hecke二维头/本原G×barG读到Q-Chow点，389所有CM全轨消；整无挠给x+cx=0，原S9给x−cx=0。前述条件桥仍真，但不再追此底非零。[R1080第一环类导数](results/R1080-first-ring-class-derivative-usual-selmer.md)已付：实际q只取阶p，b_q≠0⇒usual Sel_p维数≤3，先p-parity得Sha[p∞]有限再Cassels得零。八个原层、准确P̃范数、当地未下降模p²坐标与所有q误差全保。低q的一维原unram值y经p/det·adj给sing b_q，但y或全域b_q非零尚未证；单尾/单socle非零不能替代完整原读数。
 
 ## 原 E±89：Picard与两槽返回
 
