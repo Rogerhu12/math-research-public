@@ -49,3 +49,5 @@
 - [R150-LAURENT：闭面三项实Laurent二形族刚性](results/R150-supplement-closed-laurent-second-form-rigidity.md)：全period延拓与nullity完备证明；仅排除新构造。
 
 - [R150-NCAUCHY：从真腰到真转点的整负核非线性解](results/R150-nonlinear-exact-full-negative-Codazzi-family-from-the-waist.md)：全频、真实腰/mean与同metric连续族；根端等匹配继续。
+
+- [R150-PFIELD：同cap匹配trial的完整特征与height pivot](results/R150-nonlinear-principal-field-preserving-core-and-matched-height-pivot.md)：隐式mean scalar、完整Hessian与同world有符号列，非core解。

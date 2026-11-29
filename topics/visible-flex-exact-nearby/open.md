@@ -185,3 +185,5 @@ CHR/PH2/PH2W/MGC2/KNJ/MIXQ/CS2真实tail/metric/cap D²、两mean/span及tinyhei
 **R150-MEAN-ENTRY**：实际positive mean的完整三源/根/端/跳及w'/w=4βSmean量化首发，等待实际；原外mean无限列保。
 
 **R150-NCAUCHY**：已得整个[0,r*]真实全频非线性解及同metric腰形连续族；raw严格段<6.2e−6、全段<.016，真root输出尚未与正侧/phase/world匹配。
+
+**R150-PFIELD**：同matched trial保完整两特征场与原phase/cap，真height/phase有符号pivot同world；实际体残差及点态兼容未解。

@@ -201,3 +201,5 @@ results.md的R150前完整索引移至同层results-before-R150.md，保持<100K
 2026-11-29 12:06:55 UTC — R150-MEAN-ENTRY：新增.github/workflows/visible-exact-r150-finite-mean-gauge.yml首收真修复+δ族正区独立mean及有符号径向权，原旧全域mean计算不重跑。
 
 2026-11-29 12:07:20 UTC — R150-NCAUCHY：原actual系数/全源给整个负核真Cauchy解，耗散两特征对延至真root并回收raw v，真腰mean保；.016与全正侧/phase/世界匹配继续。
+
+2026-11-29 12:07:33 UTC — R150-PFIELD：负控制叶保全特征与mean，完整Hessian/体残差及同world的height/phase pivot已付；不把trial兼容框架当解，继续真实core匹配。
