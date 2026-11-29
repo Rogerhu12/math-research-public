@@ -1,6 +1,6 @@
 # log — visible-flex-larger-amplitude
 
-完整前篇（含全部原更正、来源、失败和规则核查）已原字存入[截至 ret71 的记录](notes/2026-11-28-log-archive-through-ret71.md)，95481 B，SHA256 `d7d4e24c279cdba6d3c1fc6929402323dc53711423a25560f322e730046c6c49`，Git blob `16886cc06e2e1d60afcbd17eb5206a4325756d2b`；前篇内更早历史链保留。
+完整前篇（含全部原更正、来源、失败和规则核查）已原字存入[截至 ret71 的记录](../notes/2026-11-28-log-archive-through-ret71.md)，95481 B，SHA256 `d7d4e24c279cdba6d3c1fc6929402323dc53711423a25560f322e730046c6c49`，Git blob `16886cc06e2e1d60afcbd17eb5206a4325756d2b`；前篇内更早历史链保留。
 
 ## 2026-11-28 05:33 UTC — 旧 Hermite v=.25 完整保源退役
 

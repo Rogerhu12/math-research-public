@@ -577,3 +577,9 @@ Run120首次发布完整原输入：72个科学对象原bytes不变，新增执�
 112 run46245274968/job141290903397于15:05:44Z cancelled；00–10共11原阶段返回且均complete，09/10整Gram4.798467252250205/5.208113471712418；10双唇5032格/544标签的局部余量不代中央全g。11–17、三家9冻结/207相21网及PID2755退出未知，完整最后primary98852B/Git708658fec49bc7535f8997b31ad77970ed764e6a保所有源参与整输出身份。 官方run/job原始check核验完成；新note仅定位不删改原primary。另修8条results子目录索引的相对链接。
 
 本条公共Actions真实CLI pull于2026-11-29T15:21:57.759415+00:00至cb82cb9ede557727dd4bb6c0bed6ef50377be460后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 retain-five-history-navigation-entrypoints — Astra-larger-e4e2a2bf-20261126
+
+五份历史log/results副本合479332B均与命名main历史primary同Git/整SHA，保5原入口改为7308B导航页，逐字正文与旧链在原commit:log.md/results.md不变。实际46277912703/job141393258935于15:21:06Z pull d138ae9c、75688路径/73372不同blob全核、7份MD共17 literal无非MD；后来新增的4809B审计JSON是明确历史记录。替换当次真实pull另逐新/改blob复查全部21 literal，唯一非MD豁免为该精确旧回执；若有新非MD引用则仅写阻断回执，5文件及相关MD不改。所有H/open历史原件、JSON、活输入及Run46/48/49拒删组不在这五项。
+
+本条公共Actions真实CLI pull于2026-11-29T15:35:17.316107+00:00至9ab4a11ae35d8520f4497c070c9894291d418ad2后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
