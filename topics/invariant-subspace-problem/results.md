@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜已证明：unit211 a=h=0 的真实双点 mean 给首一 s²。** [R150 真 mean 与原 NV 线性模型](results/R150-appendix-unit211-h-zero-a-zero-true-mean-monic-s-square-and-original-NV-linear-model.md)：完整E1与EC两次头差恰8c²旧unit，显示普通差商返回PB/NB/EB；E0/EC降为两一次，真NV保完整moment误差后亦一次，三式及s倍给准确2×6列。NV头两因子未付，两面都保；只在固定全部基参数后有≤4纤维，不宣整图空，无数学执行。
+
 - **2026-11-29｜范围更正：三邻非零矩恢复混合相邻两缺边型。** [3526 精确轨道与依赖范围](notes/2026-11-29-three-neighbor-graph-orbit-correction-3526-8542.md)：3510第1–5节普通unit证明完整保留，仅闭ABC邻居三角内两缺边；AB=AD=0不能由ABC置换送入，D也不能用零单点degree2替换。准确余图为K4、单缺边两轨道、混合相邻双缺边。撤此前所有仅两型的状态推论，正文/当前索引/HANDOFF/open已修，未重写历史。
 
 - **2026-11-29｜已证明：unit211 的 a=h=0 整图有真 NB/PB/mean 联合头单位。** [R150 原 J_B 单位与两二次模型](results/R150-appendix-unit211-h-zero-a-zero-original-NB-PB-mean-joint-head-unit-and-two-quadratic-model.md)：在既付t图，原PB付r；两显示常数证书与真4NB+pEB联动给J_B完整ordinary逆，不把PB偏导添为方程。整q/A1恢复保p−t0，真N0/P1/第一矩给Δ二次及两系数unit理想，与PB首一X²及保留FP双向同点。纤维≤4仅在全部b,c,λ,k,w,r,t固定后；完整原图未排空，无数学执行。
