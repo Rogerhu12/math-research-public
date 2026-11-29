@@ -62,6 +62,52 @@ def spectral_cuts(geo,models,tables,dx,goal,top):
     return choices
 
 
+def actual_row_check(proj,stage,x):
+    """Evaluate the assembled active coefficient rows on a true independent field probe."""
+    design=proj.design
+    shape=stage.space
+    direction=np.cos((np.arange(len(x))+.41)*1.162377)
+    evidence=[]
+    for grid,(model,g) in enumerate(zip((stage.train,stage.common),stage.fixed)):
+        tab=field_tables(model,x,g)
+        spread=abs(tab[0][0]-tab[1][0])
+        for branch in (0,1):
+            val,p,q=tab[branch]
+            ok=(spread>3e-6)&(val>1e-6)
+            if not ok.any():
+                # At tiny Gram defects use the independent synthetic test as
+                # a branch derivative check. A near-double zero has no unique
+                # active absolute-eigenvalue gradient.
+                continue
+            i,j=np.unravel_index(np.argmax(np.where(ok,val,-np.inf)),val.shape)
+            rv,av=model.factors[1,0]
+            ru,au=model.factors[0,1]
+            row=(rv[i,:,None]*(p[i,j]@av[j])[None,:]+ru[i,:,None]*(q[i,j]@au[j])[None,:]).ravel()
+            speed=max(1.,np.linalg.norm((rv[i]@direction.reshape(rv.shape[1],av.shape[2]))@av[j].T),
+                          np.linalg.norm((ru[i]@direction.reshape(ru.shape[1],au.shape[2]))@au[j].T))
+            h=min(8e-6,.015*float(min(spread[i,j],val[i,j])))/speed
+            site=design.Field(stage.ports,proj.D,model.t[i:i+1],model.u[j:j+1],*shape)
+            values=[]
+            for alpha in (-2.,-1.,1.,2.):
+                # Compute the frozen eigenvalues by the independent closed
+                # 2x2 formula at the original physical (t,u), with literal g.
+                V,U=[z[0] for z in site.jets(x+alpha*h*direction,[(1,0),(0,1)])]
+                E=V@V/g[i,0]-1.
+                G=U@U/g[i,1]-1.
+                F=(V@U)/np.sqrt(g[i,0]*g[i,1])
+                half=(E+G)/2
+                rad=np.hypot((E-G)/2,F)
+                values.append(abs(half+(1 if branch else -1)*rad))
+            fd=(8*(values[2]-values[1])-(values[3]-values[0]))/(12*h)
+            analytic=float(row@direction)
+            error=abs(fd-analytic)/max(1.,abs(analytic))
+            evidence.append(dict(grid=grid,branch=branch,t=float(model.t[i]),u=float(model.u[j]),
+                                 perturbation=float(h),analytic=analytic,finite_difference=float(fd),relative_error=float(error)))
+            if error>2e-5:
+                raise ArithmeticError(('Actual spectral coefficient row disagrees with physical field',evidence[-1]))
+    return evidence
+
+
 def refine(proj,stage,x,steps,top):
     if stage.frozen is None or steps<1 or top<1:
         raise ValueError('Require a fixed target and positive search counts')
@@ -72,6 +118,7 @@ def refine(proj,stage,x,steps,top):
     row=stage.record(0,x,gt,gc,obs,'fixed_peak_input',{})
     if not row['feasible']:
         raise ValueError('Take a feasible frozen field before beginning minimax descent')
+    proj.emit('fixed_spectral_physical_rows',target=row['target_sha'],physical=actual_row_check(proj,stage,x))
     damping=.002
     for it in range(1,steps+1):
         old=max(o['gram'] for o in obs)
