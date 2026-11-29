@@ -367,3 +367,8 @@
 - 2665首次前冻结32198cca59718f6f1443ea7d5857091b50cf5eb2（24616B/SHA88681247e8b07769453bc2d69db9d8ba22aa0288dee682ba8e7daef2c7e25b50）与2fd26e3ff75d21527cbf2077fc1472fdbfbe0ffd：整PΔ有理ν图及真七原，新Bq/E2固定2+2四阶目标。
 - 全部QQ不可约因子和重数、整个Kφ的同λgcd、真qt自由≤4及全部七原基倍；固定1,N_D,…,N_D^dim，成功需普通QQ七原分子+φ末身份、CRT primary提升。u0使用已刊24457而不重门；不倒D、不续旧同Q。
 - 未执行；绝对120秒/1GiB/外135，全参数/原式/域同一时钟，全部未返域保留。普通ISP继续。
+
+2026-11-29 09:25 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 2670首次前冻结53760785fbcd38eb0ea946ea7cbf465e47b60d43（31760B/SHA24ee6fee1fa323f6fb5f560ed0df20d1677fdde5f521264418c7b32156dfce3c）与05acb4eb16166c596c620f20b88639c3baed6213：同η完整真Gram N1/NS/PS、六原与十五新必要核。
+- 只必要用已证A1 r0/Dm和首一mean系数；不生rmean/q2/R6/oldnormLb/旧35或七域尾。每新代表含N/P，非完整Fitting断言；唯一pair crossLbN1/crossLbPS及全部新整域普通六原/实分母末返回固定。
+- 未执行；绝对120秒/1GiB/外135。f0新NV和β新PΔ两次首算已完，实际结论另文独立登记，不复跑。

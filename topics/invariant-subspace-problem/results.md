@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [A1 完整加权 N/P 原条件与十五新子式首次输入](notes/2026-11-29-unit211-W-b0-A1-positive-full-weighted-NP-fifteen-new-minors-mod1009-8542-input.md)：53760785，六原、真二元八列、每代表含新 N/P；固定 cross(Lb,N1)/cross(Lb,PS)，旧 norm(Lb) 及七域不生成。未执行。
+
 - [整三均值头零四次曲线的同点原纤维首次输入](notes/2026-11-29-unit211-Phi-zero-beta-zero-mean-t-head-quartic-entire-rational-curve-original-fibers-8542-input.md)：32198cca，真 Bq/E2 四阶、全部 QQ 域、完整七原有限理想及普通 QQ+φ 末返回；未执行。
 
 - [f0 完整 NV 同 σ 四列原输入，首次执行前冻结](notes/2026-11-29-unit211-W-b0-f-positive-full-NV-same-sigma-four-columns-original-adjugate-mod1009-8542-input.md)：a99f832 真四元环境，固定 q2/H/NV/σNV 一个伴随；七原终端、真实分母及共同内容全部返回，未执行。
