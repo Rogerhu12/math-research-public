@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：3d707e42cfe4685829386be57611bce002a0bbe0**（2026-11-29T00:20:29Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：b9da94fed2628b8c51411694de5d1f595a1abdb2**（2026-11-29T00:24:05Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 23:26UTC执行环境失联，候选blob保全，既有公开publisher真pull/rebase/push未改边界；23:37重建blob:none/depth256部分clone并恢复CLI。23:56UTC pull因workspace磁盘满失败，保全未推R1252 patch后仅搬本会话副本到/tmp并保持原路径；候选仍存workspace。所有回执沿log。数学程序仅公开Actions，本地只文本/git/metadata；root管main，代理candidate。新代理gpt-6.2-astra/ultra；每结论即推，非快进立即rebase重试。
 
@@ -57,6 +57,8 @@ R1257同一最高KS规范几何2r^(n+1)T、尖点12r^(n+1)T，full norm及r0回�
 R1258原节点矩s_j=s0(1/3)_j/(5/3)_j至2N，s2N=−1/4；canonical反射权平方Fp，不能令Frob等于反射。R1259实际j商x=4B(1−B)，Q=Q0(1−2B)R(x)，指定正块Gram准确为−12m²[H(0)−H(1)]/Q0，H是保Frob的长除商。全部0/中央/反射二点已计，局部det单位仍不付指定端差。完整公式沿open/索引/本次H前态。
 
 [R1261](results/R1261-original-canonical-Gram-Cartier-minor-and-bordered-determinants.md)保原两单项基，detG+/detG−=6m²Q0^(2−2a)；实际A_C去末列的A0有精确unit χ(discQ)(−1/2)^N(1/2)_N²/(Q0⁴discQ²)。同一canonical G(TA,T)与det[B_C|T]、G(TA,TA)与det(A_CB_C)的外因子全定。实际s²(sp)²=λ^(2a)、s^(p−2)=λ^ℓ各别保，不由A0非零推AB或Tstar增广可逆。
+
+[R1262](results/R1262-original-infinity-Cartier-column-and-canonical-CM-unit.md)把原负输入只增至b^m，其微分在各∞仅二阶无留数极，真实Cartier输出T∞仍为原正块全纯列。SS身份以最小多项式三次短余数合法扩展；原Wronskian余核给G(TA,C_(b²P))=−6m²[B^N]P，所以G(TA,T∞)=−6m²全p单位，增广Cartier同构。Tstar的原cross恰其唯一逆像最高项；尚不把T∞认作Tstar或MW方向。
 
 ## O3/O5/O6及永久边界
 

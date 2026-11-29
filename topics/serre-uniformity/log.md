@@ -361,3 +361,9 @@
 - o1原证/root全文核Frob置换的Vandermonde判别式号、所有SS立方相位、L的三角主元、TA最高−1及两个末列/Cauchy–Binet符号。仅建立实际指定读数等价，不假其非零。纯纸面。
 - R1260真推2473cb1fefbd1e864061d43cf45a24bd057acd88，实际pull 1e921ef5b30d9315cc4e8c32b7243c52de32ff73/2026-11-29 00:16:03UTC，两README空diff。主目标OPEN。
 - 本push规则：本地真实pull至 3d707e42cfe4685829386be57611bce002a0bbe0（2026-11-29T00:20:29Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1262 实际无穷Cartier补列与指定CM单位配对
+
+- o1原证/root全文核∞的三次幂支撑、Cartier提系数与度界、SS短替身3m>p−1以及全部Frob相位。rem_BQ的唯一高项补X和实际hℓ^-1给准确−6m²，不将亚纯源当原Lie输入。公式提系数括号补清；纯纸面。
+- R1261真推5ab3255d03f0a9c7fc2c6083d945dcff4ff4b2f1；remote ref竞态立即重试，两次实际pull/readme空diff为502364db9d92f709a82db41672edbecdf025fdef/00:20:18、3d707e42cfe4685829386be57611bce002a0bbe0/00:20:29UTC。主目标OPEN。
+- 本push规则：本地真实pull至 b9da94fed2628b8c51411694de5d1f595a1abdb2（2026-11-29T00:24:05Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
