@@ -66,6 +66,8 @@ def main():
         parser.add_argument('--'+name,type=Path,required=True)
     parser.add_argument('--origin-repo',type=Path)
     parser.add_argument('--coupling-summary',type=Path)
+    parser.add_argument('--native-memory-manifest',type=Path,
+        help='Explicit separate complete-memory sidecar beside the original staged native manifest')
     parser.add_argument('--modes',type=int,required=True)
     parser.add_argument('--angular',type=int)
     parser.add_argument('--tol',type=float,required=True)
@@ -105,8 +107,10 @@ def main():
     begin = time.monotonic()
     lock,done = threading.RLock(),threading.Event()
     tail = monitor = None
+    tail_closed = False
     execution_lifetime_restore = None
     native_write_resources = None
+    native_memory_resources = None
     record = dict(schema='original-r53-fixed-support-qr-anchor-actual-dn-run-v1',scope=__doc__,
         model_kind=model.KIND,anchor_source_kind=None,resource_mode=args.resource_mode,
         repository=str(repo),command=[sys.executable,*sys.argv],
@@ -201,6 +205,17 @@ def main():
             if args.resource_mode == 'complete-jacobian':
                 raise ValueError('The explicit complete-J prefix requires a separately prepared staged-write native provider')
             record['native_resource_profile'] = 'original-native-provider-without-staged-write-receipts'
+        memory_sidecar = native/'native-complete-memory.json'
+        if args.native_memory_manifest is not None:
+            if (args.native_memory_manifest.resolve() != memory_sidecar
+                    or native_write_resources is None):
+                raise ValueError('Select the separate complete-memory sidecar of this actual staged native source')
+            native_memory_resources = module('_fixed_actual_native_complete_memory',
+                HERE.parent/'tail/native_complete_memory.py')
+            record.update(native_memory_profile=native_memory_resources.SCHEMA,
+                native_memory_preparation=native_memory_resources.verify_prepared_native(manifest_path))
+        elif memory_sidecar.exists():
+            raise ValueError('The complete-memory native source requires explicit --native-memory-manifest')
         expected_native = dict(M=obj.M,spacing=3,quadrature=cfg['quadrature'],steps=cfg['steps'],
                                projectionFloor=.05,orientation=1,cuspAwareFlow=True)
         if (manifest['fixed_scope'] != expected_native
@@ -208,9 +223,17 @@ def main():
             raise ValueError('The independently prepared full native scope differs from this actual problem')
         with gzip.open(checked(context['final_packet']),'rt') as stream:
             parent_packet = json.load(stream)
-        for name,expected in parent_packet['source_sha256'].items():
-            if sha(native/'scripts'/name) != expected:
-                raise ValueError('The original complete-state worker source changed: '+name)
+        if native_memory_resources is not None:
+            parent_sources = native_memory_resources.verify_parent_packet_sources(
+                parent_packet['source_sha256'],manifest_path)
+            record['native_memory_parent_sources'] = parent_sources
+            parent_source_bytes_preserved = (
+                parent_sources['parent_source_sha256'] == parent_sources['actual_source_sha256'])
+        else:
+            for name,expected in parent_packet['source_sha256'].items():
+                if sha(native/'scripts'/name) != expected:
+                    raise ValueError('The original complete-state worker source changed: '+name)
+            parent_source_bytes_preserved = True
         mean_nodes = record['mean_nodes']
         audit_angular = sorted(set(max(16*(3*obj.M+1),int(n)) for n in
             (args.audit_angular or [16*(3*obj.M+1),32*(3*obj.M+1)])))
@@ -226,12 +249,16 @@ def main():
                 'native_request_write_budget.py','native_request_write_budget.mjs',
                 'parallel_native_write_budget.py','prepare_native_request_write_budget.py',
                 'check_native_request_write_budget.py'))
+        if native_memory_resources is not None:
+            paths.extend([memory_sidecar,*native_memory_resources.source_files()])
         record.update(source_hashes={**source['source_hashes'],**execution_resources.sources(),
                 **{str(p.resolve()):sha(p) for p in paths}},
             native_manifest=ref(manifest_path),native_workers=manifest['execution_provider']['workers'],
             tail_resolution={k:cfg[k] for k in ('modes','quadrature','steps','depth','shootingParts')},
             actual_tail_RK_refined=cfg['steps']>source_cfg['steps'],actual_audit_angular=audit_angular,
-            actual_complete_state_warm_start=True,complete_parent_packet_sources_preserved=True,
+            actual_complete_state_warm_start=True,
+            complete_parent_packet_sources_preserved=parent_source_bytes_preserved,
+            complete_parent_packet_source_compatibility_checked=True,
             raw_and_final_physical_heights_have_separate_bindings=True,
             warm_height_arithmetic='numpy: H * factor**np.arange(1,M+1)',
             tail_integration_scope='Original complete native discretization; no integration-error or limit bound inferred')
@@ -257,6 +284,10 @@ def main():
             VISIBLE_FLEX_NATIVE_RUN_DIR=str(Path(cfg['traceFile']).parent/'native-runs'),
             VISIBLE_FLEX_SPARSE_PYTHON=sys.executable,
             VISIBLE_FLEX_SPARSE_LINEAR_HELPER=str(scripts/'nonlinear_tail/m3_sparse_shooting_deliverable/sparse_shooting_linear.py'))
+        if native_memory_resources is not None:
+            memory_environment = native_memory_resources.execution_environment(manifest_path,cfg['traceFile'])
+            os.environ.update(memory_environment)
+            record['native_memory_environment'] = memory_environment
         record['native_run_directory'] = str(Path(cfg['traceFile']).parent/'native-runs')
         for key in ('LD_PRELOAD','LD_LIBRARY_PATH'):
             os.environ.pop(key,None)
@@ -477,12 +508,36 @@ def main():
             execution_lifetime_restore()
             execution_lifetime_restore = None
         save()
+        if native_memory_resources is not None:
+            # A successful response is not a worker terminal. Stop the small
+            # observer and actually close the original worker before reading
+            # its complete source/lifetime/request receipts.
+            done.set()
+            if monitor is not None:
+                monitor.join(timeout=2)
+                if monitor.is_alive():
+                    raise RuntimeError('The actual worker observer has not stopped before final readback')
+            tail.close()
+            tail_closed = True
+            record['native_memory_worker_close'] = dict(returncode=tail.proc.poll(),
+                calls=tail.calls,client_exit=ref(tail.exit_path),
+                closed_before_complete_memory_readback=True)
+            save()
+            if record['native_memory_worker_close']['returncode'] != 0:
+                raise RuntimeError('The complete-memory worker has no actual normal terminal')
         if native_write_resources is not None:
             receipts = native_write_resources.verify_complete_run_receipts(
                 record['native_run_directory'],manifest_path)
             receipt_path = out/'native-write-budget-execution.json'
             write(receipt_path,receipts)
             record['native_write_budget_execution'] = ref(receipt_path)
+            save()
+        if native_memory_resources is not None:
+            receipts = native_memory_resources.verify_complete_execution(
+                record['native_run_directory'],manifest_path,cfg['traceFile'])
+            receipt_path = out/'native-complete-memory-execution.json'
+            write(receipt_path,receipts)
+            record['native_memory_execution'] = ref(receipt_path)
             save()
         if accepted:
             gate = module('_fixed_actual_final_readback_gate',HERE/'qr_fixed_support_actual_acceptance.py')
@@ -502,7 +557,7 @@ def main():
         if monitor is not None:
             monitor.join(timeout=2)
         try:
-            if tail is not None:
+            if tail is not None and not tail_closed:
                 tail.close()
         finally:
             if execution_lifetime_restore is not None:

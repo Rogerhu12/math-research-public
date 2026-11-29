@@ -95,6 +95,15 @@ def resolve(args, out):
     if manifest.name != 'native-manifest.json':
         raise ValueError('The actual native directory has no original manifest filename')
     native = manifest.parent
+    memory_preparation = None
+    memory_sidecar = native/'native-complete-memory.json'
+    if memory_sidecar.exists():
+        memory = model.module('_first_fixed_actual_native_memory',
+            HERE.parent/'tail/native_complete_memory.py')
+        memory_preparation = memory.verify_prepared_native(manifest)
+        if (summary['native'].get('memory_resource_schema') != memory.SCHEMA
+                or summary['native'].get('prepared_memory_contract') != memory_preparation):
+            raise ValueError('The genuine accepted anchor must declare this complete-memory native source')
     baseline, runtime, port_record = (model.load(p) for p in
                                      (baseline_path,runtime_path,port))
     keys = set(model.RUNTIME_CONFIG_KEYS)
@@ -127,12 +136,21 @@ def resolve(args, out):
         '--physical-bc-tol',str(gates['physical_bc_tol']),
         '--radial-refine',str(args.radial_refine),'--max-nodes',str(args.max_nodes),
         '--verbose',str(args.verbose),'--resource-mode',args.resource_mode]
+    if memory_preparation is not None:
+        command.extend(['--native-memory-manifest',str(memory_sidecar)])
     sources = [Path(__file__),OWNER,HERE/'qr_fixed_support_actual_model.py',
         HERE/'qr_fixed_support_actual_step.py',HERE/'qr_fixed_support_actual_acceptance.py',
         HERE/{'factor-only':'qr_fixed_support_actual_resources.py',
               'prefactor':'qr_fixed_support_actual_prefactor_resources.py',
               'complete-jacobian':'qr_fixed_support_actual_complete_jacobian_resources.py'}[args.resource_mode],
         model.checked(context['anchor_gate'])]
+    if args.resource_mode == 'complete-jacobian':
+        complete_resources = model.module('_first_fixed_actual_complete_resources',
+            HERE/'qr_fixed_support_actual_complete_jacobian_resources.py')
+        sources.extend(Path(name) for name in complete_resources.sources()
+                       if Path(name) not in sources)
+    if memory_preparation is not None:
+        sources.extend([memory_sidecar,*memory.source_files()])
     result = dict(schema='first-fixed-g-from-actual-QR-inner-return-resolution-v1',
         source=model.ref(__file__),actual_inner_summary=summary_ref,resource_mode=args.resource_mode,
         actual_source_role=context['role'],required_anchor_source_kind=context['anchor_source_kind'],
@@ -142,6 +160,7 @@ def resolve(args, out):
         final_physical_packet=context['final_packet'],source_port=model.ref(port),
         reused_baseline=model.ref(baseline_path),original_runtime=model.ref(runtime_path),
         native_manifest=model.ref(manifest),native_source=str(native),
+        native_memory_preparation=memory_preparation,
         modes=M,source_angular=source['angular'],target_angular=angular,
         source_mean_nodes=context['mean_nodes'],source_gates=context['gates'],target_gates=gates,
         source_frozen_profile=source['frozen_profile'],source_core_settings=source['core_settings'],

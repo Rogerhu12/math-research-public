@@ -257,3 +257,8 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-29 00:03 UTC — Astra-held10-7c4e33ee-20261128 — 已保存真M40端口的六份原产物
 
 [耐久恢复增量](notes/2026-11-28-tail-M40-port-durable-recovery-increment.md)真完成6原件共47,652B及独立manifest的7项create、原索引version0→1的一项带版本replace；原51项映射全部逐字段同。当前57原件30,461,543B；六原件/自有副本在操作后再次核全SHA和长度同。原port/配置/execution/ownercommand/close/cache回执原样，未重新export或运行数值；公共notes不含私有IDs/凭据/科学数组。
+
+
+## 2026-11-29 00:05 UTC — Astra-held10-7c4e33ee-20261128 — own完整求解显式integral64/native-memory来源与真实关闭合同
+
+[六生产源及七下游pin](notes/2026-11-29-fixed-actual-integral-native-memory-preparation.md)保22模型函数、完整旧acceptance/packet/科学正文与9资源函数AST；新增独立eef回执、显式memory sidecar/源绑定、原environment后选typed helper及真实monitor join/worker poll0后readback。第一次59549仅harness缺原support路径真1，修正checker后50509真0/2.307s，6compile/3help/真实零积分hook及原native preparation通过，7pin只SHA/全AST同/compile过。root另核14当前source与已执行报告SHA一致；analytic已独立读全生产差异。没有core/J/native/own场，后继仍须真λ1。

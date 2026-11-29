@@ -4,7 +4,7 @@
 
 ## 1. 授权、规则与实际拉取
 
-- 最近实际pull后双README已读锚 `8b004b715b8e450b0e377c4df32c7d16824cd56f`（2026-11-29 00:03 UTC）。
+- 最近实际pull后双README已读锚 `b94deac022178368e26a0ed9f14f8c940062d697`（2026-11-29 00:05 UTC）。
 - 私库23:36:37真pull `ce516a655af0cd6fbf4b043d518fd91fdfa3150e`，双README空diff，QUEUE仍本会话/2026-11-28进行中；最迟次日00:36 UTC再pull。
 - 每条结论push前pull/rebase核双README；变化只读diff立即执行并记锚。两库至少每小时pull；NFF立即rebase/push至成功、不force。PAT只CLI。H<10KB、单MD<100KB、课题<200MB；§15所有科学/证书数组不进Git/Release；§12不另设审批或重复门；§16新agent显式gpt-6.2-astra/ultra/forknone。API403后不换端点规避，正常CLI Git。
 - 完成须同一完整g/参数/t域的连通闭C²嵌入连续族：H有内点且径≥.2D、整像held≥.1D不对齐、全E3 δE>0、全时reach≥.03D、全域全时metric≤1e−6；空间/频率/时间精化到机器或求解容差，多个t小网格与严格存在差距说明，然后提高比例。有限pair/λ<1/条件预算不冒完成。
@@ -33,7 +33,7 @@ M40 n121/m1347/k40原预算：RAM2055150212B（含外512MiB）、完整backing12
 
 已发布typed完整COO小64维对照原CSC/全correction/4列tangent同；native memory独立sidecar保原staged manifest，原worker/cache两可逆转换与完整request/terminal/linear receipts；未运行新生产native。第4memory provider已准备但其冻结8011 source_files observer路径缺口刚实发现；[具体失败与v1恢复缺陷](notes/2026-11-28-tail-integral64-original-inventory-and-loader-failures.md)保28182真exit1、56084有限source-only0，后者不冒实际nested内层通过。[第5独立v2](notes/2026-11-28-tail-integral64-memory-dn-v2-preparation.md)已修完整私有loader退休与正确observer路径，source-only真1.312s/67096KiB，4compile/3help过且积分0；顶层工具退出码未见不补造。旧原源不贴新身份；后继实际选第5，全部λ1/full-H/8outer门原样。
 
-root own显式`--native-memory-manifest`及第4/5来源注册、eef先c56后、先停monitor/真close0再全request读回已接。真实新source-only2.307s/22个模型函数AST同、完整旧科学正文同、13compile/3help及真实零积分hook准备过；无own场。七下游只同步SHA、完整AST无其他改变。当前新准备待独立条发布。
+[root own显式接线](notes/2026-11-29-fixed-actual-integral-native-memory-preparation.md)：`--native-memory-manifest`及第4/5来源注册、eef先c56后、先停monitor/真close0再全request读回已接。真实新source-only2.307s/22个模型函数AST同、完整旧科学正文同、13compile/3help及真实零积分hook准备过；无own场。七下游只同步SHA、完整AST无其他改变。新准备已独立登记，仍待真实λ1完整DN输入。
 
 同场实际顺序：真λ1设计→native4/chord3/8outer完整DN→同g own1→own2→全11图/完整metric/活动矩/embedding/reach→空间谱时间精化4/8/16/32→多个t小网格。每场各自真实mean/全模/零模/真β/同物理θ，canonical帽r=a/2。旧anchor-left分支不拿新kind冒用，原prefix/cut有限比较及whole time/spatial Hessian接口见上一H完整链接。
 

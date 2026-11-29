@@ -37,9 +37,9 @@ REVIEWED = {
     ANALYTIC/'qr_fixed_actual_cartesian_prefix.py':
         '3e341d44b6c4a3976b266f7791e5a542447e39a3bfe6260bd7a6a92779224a0b',
     ANALYTIC/'qr_fixed_support_actual_model.py':
-        '09e3beec5ab82426103a1d6873c60dd02db8d294b69edcf36628031c41519d1c',
+        'b91f99d95856ba918adb1a23f9155376d7994213381dfb0f37517358f68a477c',
     ANALYTIC/'qr_fixed_support_actual_acceptance.py':
-        '3e663f65ae01a87b5260a6cdfe649be5b1a9d3a74e07ba2b55f3ea230a535cc3',
+        'c6725635805af27b9ef31ff7f0be2f2169dc58126d17711488d0803417f5284f',
 }
 ORIGINAL_SHA = 'c165678d912761163ef29cfca1eb9c4dfc4bbf3102de6a00b228ca537f727615'
 

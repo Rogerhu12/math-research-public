@@ -1,0 +1,110 @@
+{
+  "kind": "fixed-actual-explicit-integral64-native-memory-source-preparation",
+  "status": "source_preparation_only",
+  "recorded_utc": "2026-11-29T00:04:52.883904+00:00",
+  "source_hashes": {
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_support_actual_model.py": "b91f99d95856ba918adb1a23f9155376d7994213381dfb0f37517358f68a477c",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_support_actual_step.py": "9db738160112574974d8eb98878c006598eddd1df9659d6f36d41d75d6195bcf",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_support_actual_acceptance.py": "c6725635805af27b9ef31ff7f0be2f2169dc58126d17711488d0803417f5284f",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_support_actual_complete_jacobian_resources.py": "ac0ff359567eadbec433c4ab8e5e1be4d59d5a9ff6398c0ae565facff564803d",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/run_qr_fixed_support_actual_once.py": "cc484dc4e637963ee6eac4249e74053707958d24fcc649c8d1d26d3d31f8d4de",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/run_qr_anchor_fixed_actual.py": "14d867a8c1a2ccb5975c9ee2b7a8910fb861841b895df1de21eae7a92be43eef",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/check_fixed_native_memory_source_integration.py": "dd2215f0f941f4b4f55fa2553d79ba822147351b0c7318b0ff55fde569508096",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_complete_tail_geometry_chunks.py": "2490630d29d3eeeeb26604459d83f95be54b2225e371597bcff7ef5795bb88b8",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_complete_tail_c2.py": "9fb2d61fbdb5d339d8958ede8eb43a1ee21ad23230125fcd7e253062c145cce8",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_prefix_time_bounds.py": "3da50e79d875f495eb5aab61361756da4aea8e4881acc381a851d4d2934aa21c",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_complete_prefix_c2.py": "44d8eec55efe5b41772aa11b798bb709ad34345c185ab7c040c3a331adcf8d69",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_complete_time_bounds.py": "8ea02d051debad7535e608f3f75fd1adcb6796022b8fc0e2f5dd24e31f75565f",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_complete_spatial_hessian.py": "ce42c94743feec1d921b1037b96059f53c91932cab96633e691cd4ff630dafe8",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_actual_linear_time_certificate.py": "96102b02f9b58efe4527f1a2d8384db33c1e0b7e85614d468143b1376e29410c"
+  },
+  "source_integration_report": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-root-preparation/fixed-native-memory-source-integration-20261128.json",
+    "sha256": "5ea55d0be169743f8cbc5d199591f8c68ac1d4420f386c1bdf6d8c4f14b42085",
+    "tool_session": 50509,
+    "actual_tool_exit_code": 0,
+    "seconds": 2.3070992849970935,
+    "maximum_self_RSS_KiB": 68272,
+    "maximum_child_RSS_KiB": 64256
+  },
+  "first_source_check_failure": {
+    "tool_session": 59549,
+    "actual_tool_exit_code": 1,
+    "error": "ModuleNotFoundError: fixed_metric_mode3_core",
+    "scope": "source-check harness import path missing; before core/factory/integral call",
+    "resolution": "checker explicitly binds original --support-source; six production sources unchanged by this harness fix"
+  },
+  "consumer_pin_report": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-root-preparation/fixed-native-memory-consumer-pin-update-20261128.json",
+    "sha256": "430c78d54eca181cb843ad295aaaece9486a3089c774b38d7b8b22c5ef43ff7b",
+    "consumer_count": 7,
+    "only_SHA_constants_changed": true,
+    "normalized_complete_AST_unchanged": true,
+    "actual_compile_count": 7
+  },
+  "actual_original_support_source": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/runtime-source/bundle/topics/visible-flexible-closed-surface/notes/fixed_metric_mode3_core.py",
+    "sha256": "a529904e265ddc95635c6c6601ea173eb0e1383a75e458d3eaee024fe7078ead"
+  },
+  "verified_scopes": {
+    "unchanged_model_functions": 22,
+    "complete_original_acceptance_prefix_AST_unchanged": true,
+    "complete_original_packet_gate_AST_unchanged": true,
+    "original_complete_tail_outer_physical_metric_body_unchanged": true,
+    "unchanged_complete_resource_functions": [
+      "_reserve",
+      "_new_registry",
+      "_partials_gone",
+      "_old_storage_gone",
+      "_observe_gate",
+      "_install_full_storage",
+      "derive_solve",
+      "solve",
+      "cleanup_joined_child"
+    ],
+    "production_compile_count": 6,
+    "help_checks": [
+      {
+        "source": "qr_fixed_support_actual_step.py",
+        "returncode": 0,
+        "stdout_sha256": "513d25912caa4907da9730a463d4d3351afcdf3fe62a143c8145c3518409d4eb"
+      },
+      {
+        "source": "run_qr_fixed_support_actual_once.py",
+        "returncode": 0,
+        "stdout_sha256": "d20c801b9feddf1918e4f4946717697f4ee795624a8216f3abca136b52847336"
+      },
+      {
+        "source": "run_qr_anchor_fixed_actual.py",
+        "returncode": 0,
+        "stdout_sha256": "717d58169369cc12c7e7f33b930bb2b9e21477d7353081c360a75168881e1007"
+      }
+    ],
+    "actual_integral_hooks_installed_and_restored": true,
+    "actual_integral_call_count": 0
+  },
+  "actual_native_preparation": {
+    "schema": "original-native-full-shooting-typed-coo-response-lifetime-v1",
+    "native_manifest": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/native-complete-memory-M40-20261128-a/native-manifest.json",
+      "sha256": "fdd27d0d6e894eb0dcdda79115729af6730b3b59df9aa845cab118db75b8a4c7"
+    },
+    "memory_manifest": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/native-complete-memory-M40-20261128-a/native-complete-memory.json",
+      "sha256": "35ff081d06a98c736e9f0fac35d67f442a786580643994bc8645bb809e151458"
+    },
+    "verifier": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/native_complete_memory.py",
+      "sha256": "bcc23f6d18f55a7410fb098fd5085b7fed503cc79cd897bb5daebba1940befb6"
+    },
+    "source_preparation_only": true
+  },
+  "source_kind_registration": "fourth native-memory and fifth integral64-native-memory providers are distinct explicit ANCHOR_VARIANTS",
+  "native_close_contract": "join monitor and require original worker process actual poll==0 before complete execution readback",
+  "numerical_scope": {
+    "core_or_integral_evaluated": false,
+    "BVP_Jacobian_native_or_audit_executed": false,
+    "accepted_field_constructed": false,
+    "lambda_one_or_fixed_metric_family_proved": false
+  }
+}

@@ -38,7 +38,7 @@ import rational_time_jet_bounds as bounds
 PREFIX_READER = ANALYTIC/'qr_fixed_complete_prefix_c2.py'
 PREFIX_READER_SHA = 'b1cab1a0fa04841d9043737ba62ce984843e2cd0a89121e8be0f8a940f240da1'
 PAIR_GATE = HERE/'qr_fixed_complete_tail_c2.py'
-PAIR_GATE_SHA = 'c4e720431e71029db56fa9140bb64e8d59ff8e597cc511ee8bdf006fec3d25d1'
+PAIR_GATE_SHA = '9fb2d61fbdb5d339d8958ede8eb43a1ee21ad23230125fcd7e253062c145cce8'
 PAIR_ALGEBRA = ANALYTIC/'prefix_physical_theta_c2_bounds.py'
 PAIR_ALGEBRA_SHA = 'f45298d263a09cca3b015b8f61fdfed2033167180867d667574cdd018cae560c'
 SCHEMA = 'genuine-own-fixed-prefix-cut-cylinder-rational-R98-time-bounds-v1'

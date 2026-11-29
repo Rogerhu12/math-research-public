@@ -30,7 +30,7 @@ REQUIRED_COMPONENTS = (
     'upper_cartesian_marker_disk', 'lower_cartesian_marker_disk')
 PINS = {
     'qr_fixed_complete_time_bounds.py':
-        'e0d16942580b19de4f96af3cc178eaab3c5c2fee950192bbb645d7fa039affd3',
+        '8ea02d051debad7535e608f3f75fd1adcb6796022b8fc0e2f5dd24e31f75565f',
     'qr_fixed_complete_spatial_hessian.py':
         '3eec20c045dc95715777f144f873267ae187c208e74b2a54d43f7545b450ceea',
     'qr_fixed_geometry_entry.py':

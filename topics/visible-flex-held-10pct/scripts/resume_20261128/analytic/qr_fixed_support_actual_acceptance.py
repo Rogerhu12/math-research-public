@@ -366,4 +366,46 @@ def accepted_actual_input(path,*,repo=None,seen=None):
             or record.get('native_resource_profile','original-native-provider-without-staged-write-receipts')
                 != 'original-native-provider-without-staged-write-receipts'):
         raise ValueError('An old native manifest cannot claim a new staged-write execution')
+    memory_selected = record.get('native_memory_profile') is not None
+    memory_options = record['command'].count('--native-memory-manifest')
+    if memory_selected:
+        memory = module('_accepted_fixed_native_complete_memory',
+            local_scripts.parent/'tail/native_complete_memory.py')
+        prepared_memory = memory.verify_prepared_native(native_manifest_path)
+        if (record['native_memory_profile'] != memory.SCHEMA or memory_options != 1
+                or 'staged_write_budget_schema' not in native_manifest
+                or not same_path(model.option(record,'--native-memory-manifest'),
+                                 checked(prepared_memory['manifest']))
+                or record['native_memory_preparation'] != prepared_memory
+                or record['native_memory_environment'] != memory.execution_environment(
+                    native_manifest_path,cfg['traceFile'])):
+            raise ValueError('The actual fixed native memory source/environment was not explicitly selected')
+        for source in [checked(prepared_memory['manifest']),*memory.source_files()]:
+            if record['source_hashes'].get(str(source.resolve())) != sha(source):
+                raise ValueError('An actual fixed complete-memory dependency was not bound')
+        with gzip.open(checked(parent['final_packet']),'rt') as stream:
+            parent_packet = __import__('json').load(stream)
+        parent_sources = memory.verify_parent_packet_sources(
+            parent_packet['source_sha256'],native_manifest_path)
+        preserved = parent_sources['parent_source_sha256'] == parent_sources['actual_source_sha256']
+        if (record['native_memory_parent_sources'] != parent_sources
+                or record['complete_parent_packet_sources_preserved'] is not preserved
+                or record['complete_parent_packet_source_compatibility_checked'] is not True):
+            raise ValueError('The complete predecessor source transition differs from its declared exact storage changes')
+        closed = record['native_memory_worker_close']
+        exit_path = checked(closed['client_exit'])
+        exits = load(exit_path)['events']
+        if (type(closed['returncode']) is not int or closed['returncode'] != 0
+                or closed['calls'] != record['tail_calls']
+                or closed['closed_before_complete_memory_readback'] is not True
+                or exit_path != path.parent/'tail_worker_exit.json'
+                or not exits or exits[-1]['reason'] != 'close'
+                or type(exits[-1]['returncode']) is not int or exits[-1]['returncode'] != 0
+                or exits[-1]['calls'] != record['tail_calls']):
+            raise ValueError('The complete-memory worker did not actually return normally before readback')
+        if load(checked(record['native_memory_execution'])) != memory.verify_complete_execution(
+                directory,native_manifest_path,cfg['traceFile']):
+            raise ValueError('The complete actual fixed memory/native/linear request receipts differ')
+    elif memory_options or (native_manifest_path.parent/'native-complete-memory.json').exists():
+        raise ValueError('A complete-memory native source cannot claim the legacy execution profile')
     return record

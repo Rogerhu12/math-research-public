@@ -78,6 +78,16 @@ def main():
         cleanup = complete_resources.cleanup_joined_child
         sources.extend(Path(name) for name in complete_resources.sources()
                        if Path(name) not in sources)
+    memory_preparation = None
+    if '--native-memory-manifest' in values:
+        sys.path.insert(0,str(HERE.parent/'tail'))
+        import native_complete_memory as memory
+        manifest = Path(option('--native-source')).resolve()/'native-manifest.json'
+        memory_preparation = memory.verify_prepared_native(manifest)
+        if (Path(option('--native-memory-manifest')).resolve()
+                != Path(memory_preparation['manifest']['path'])):
+            raise ValueError('The owner must bind the same explicit complete-memory sidecar as its actual child')
+        sources.extend([manifest,Path(memory_preparation['manifest']['path']),*memory.source_files()])
     inherited = None
     if os.environ.get('GITHUB_ACTIONS') == 'true' and not args.inherit_owned_session:
         raise ValueError('Under CI v3 explicitly inherit its owned session; do not create an escaping nested session')
@@ -88,6 +98,7 @@ def main():
             raise ValueError('An existing outer-owned session leader is required')
     record = dict(status='starting_one_original_support_actual_fixed_DN_child',argv=command,
         resource_mode=resource_mode,
+        native_memory_preparation=memory_preparation,
         source_hashes={str(p.resolve()):sha(p) for p in sources},output=str(out),
         console=str(args.console.resolve()),actual_child_terminal_observed=False,
         inherited_outer_owned_session=inherited,

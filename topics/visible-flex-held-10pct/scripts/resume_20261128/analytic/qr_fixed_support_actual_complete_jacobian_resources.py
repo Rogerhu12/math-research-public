@@ -28,6 +28,7 @@ import fixed_support_complete_jacobian_memory_budget as full_budget
 import complete_streamed_csr_disk_policy_v2 as assembly
 import complete_factor_mmap as allocator
 import material_support_dead_array_release as dead_arrays
+import material_core_integral_row_batches as integral_rows
 from mapped_complete_storage_cleanup import cleanup_joined_child as cleanup_factor
 
 EXPECTED_PREVIOUS = '0bc28e69fc0b24652d82a15f30955d3e3e0ac4e7f767514de18e766a618d3c94'
@@ -35,6 +36,7 @@ EXPECTED_ASSEMBLY = 'ef3c5344c1ccaebd22e895d7d5ecc2b1303831974648ce0166e019ba90e
 EXPECTED_DESIGN_BUDGET = '650469736ff577aa6aecf89519b1148a0d29f32c9a33450c8173c34ab5f9438a'
 EXPECTED_FIXED_BUDGET = '6704876722de9619da5fee87eddf90dd15afc10895209cec8f3d273344dd79d7'
 EXPECTED_DEAD_ARRAYS = 'c56e365b163e2e8fe8c0f2ae9aacbee1b9f187cd17796fab1fd42f110458cd3f'
+EXPECTED_INTEGRAL_ROWS = 'eef095afe2bf520158455c05806c123d633c64cebdc057634182934f8c38c5d8'
 PROFILE = 'original-fixed-support-complete-partials-direct-CSR-postconstructor-QR-v1'
 
 
@@ -47,7 +49,8 @@ def sources():
         (Path(assembly.__file__),EXPECTED_ASSEMBLY),
         (Path(full_budget.complete.__file__),EXPECTED_DESIGN_BUDGET),
         (Path(full_budget.fixed.__file__),EXPECTED_FIXED_BUDGET),
-        (Path(dead_arrays.__file__),EXPECTED_DEAD_ARRAYS))
+        (Path(dead_arrays.__file__),EXPECTED_DEAD_ARRAYS),
+        (Path(integral_rows.__file__),EXPECTED_INTEGRAL_ROWS))
     for path,digest in pins:
         if sha(path) != digest:
             raise ValueError('The explicit original full fixed-resource dependency changed: '+str(path))
@@ -62,11 +65,12 @@ def sources():
 
 
 def install_model_lifetime(model, record):
-    """Release the two proven-dead locals before original core construction."""
+    """Bound independent integrals and release dead locals before the core."""
     sources()
     original_loader = model.module
     loaders, restorers, installed = [], [], set()
     receipt = dict(source_sha256=sha(__file__),adapter_sha256=sha(dead_arrays.__file__),
+        integral_adapter_sha256=sha(integral_rows.__file__),integral_installations=[],
         installations=[],source_hashes={},owned_hooks_restored=False,
         installed_before_original_model_prepare=True,
         added_model_or_quadrature_evaluations=0,
@@ -86,6 +90,10 @@ def install_model_lifetime(model, record):
                 material = sys.modules[actual.MaterialFlattenedSupportCore.__module__]
                 if id(material) in installed:
                     raise RuntimeError('The original fixed model loaded its material provider twice')
+                integral_installation, restore_integrals = integral_rows.install(
+                    material,position_rows=64,weighted_rows=64)
+                restorers.append(restore_integrals)
+                receipt['integral_installations'].append(integral_installation)
                 installation, restore = dead_arrays.install(material)
                 installed.add(id(material))
                 restorers.append(restore)
@@ -336,6 +344,8 @@ def verify_record(record):
     lifetime = record['complete_fixed_model_lifetime']
     if (lifetime['source_sha256'] != sha(__file__)
             or lifetime['adapter_sha256'] != sha(dead_arrays.__file__)
+            or lifetime['integral_adapter_sha256'] != sha(integral_rows.__file__)
+            or len(lifetime['integral_installations']) != 1
             or len(lifetime['installations']) != 1
             or lifetime['owned_hooks_restored'] is not True
             or lifetime['installed_before_original_model_prepare'] is not True
@@ -348,6 +358,20 @@ def verify_record(record):
             or installation['original_arithmetic_text_recovered_exactly'] is not True
             or installation['installed_before_new_core_construction'] is not True):
         raise ValueError('The declared core adapter changed its original arithmetic')
+    integral = lifetime['integral_installations'][0]
+    if (integral['kind'] != 'complete_original_material_integrals_independent_row_batches'
+            or integral['adapter_sha256'] != EXPECTED_INTEGRAL_ROWS
+            or integral['material_source_sha256'] != integral_rows.MATERIAL_SHA256
+            or integral['original_support_source_sha256'] != integral_rows.SUPPORT_SHA256
+            or integral['row_limits'] != dict(position=64,weighted=64)
+            or any(integral[key] is not False for key in (
+                'quadrature_nodes_and_weights_changed','original_parameter_columns_removed',
+                'constructor_cumulative_sum_or_center_changed','evaluate_or_complete_parameter_cache_changed',
+                'mean_height_or_profile_changed'))
+            or set(integral['statistics']) != {'position','weighted'}
+            or any(not 0 <= row['max_original_rows'] <= 64
+                   for row in integral['statistics'].values())):
+        raise ValueError('The actual complete integral rows lost their original nodes or columns')
     for name,digest in lifetime['source_hashes'].items():
         if sha(name) != digest:
             raise ValueError('An actual core-loader source changed: '+name)
