@@ -75,7 +75,7 @@ def alpha_candidates(tables,initial,budget=18):
         _,lo,hi=min(options)
         test(.5*(lo+hi))
     rows=sorted((p for a,p in proposals.items() if a>0 and p['merit']<1.),
-                key=lambda p:(p['merit'],p['union'],p['common']))
+                key=lambda p:(p['union'],p['common'],p['merit']))
     return rows,dict(probes=len(proposals),smallest_merit=min(p['merit'] for p in proposals.values()),
                      maximum_alpha=4.)
 
