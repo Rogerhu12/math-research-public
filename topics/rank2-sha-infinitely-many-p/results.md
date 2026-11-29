@@ -315,3 +315,7 @@
 ### R1077§20：原二挠自相关、全层携带与真实β对偶
 
 原f精确是同一q的ε全平移；任意层Γ转置保留真实非零扭点携带，全β Fourier的两种递推带物理切向常数。曲线点上的Frob是[π]，与共轭局部标量β分清。 [同编号全文](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
+
+### R1077§21：同一原eτ单槽在充分深层的真实全对数非零
+
+对每个研究p，全部充分深层P_k(e₀f)及P_k(e₀f×)严格非零：原Hecke高矩、真实末核谱及单位比的Baker–Brumer付清。尚缺由原I⁴坏条件强迫为零的比较或充分定量界。 [同编号全文](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
