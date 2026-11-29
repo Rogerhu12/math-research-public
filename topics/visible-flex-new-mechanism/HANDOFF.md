@@ -1,39 +1,46 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。** Session **Astra-new-mechanism-8cdb3418-20261128**. Live children finite_angle_ultra/fixed_metric_cont/terminal_bvp_cont are all gpt-6.2-astra/ultra; all explicitly confirmed no own subagents. Root owns refs. [Exact previous HANDOFF](handoff-through-R856238-and-complete-R805-native-metadata-20261129.md) retains every preceding source, request, native, FIRST, artifact, cost and its complete archive chain. [Exact previous open](open-through-R886-and-complete-natural-frontiers-20261129.md) keeps every unresolved task. Archiving closes nothing; do not repeat registered conclusions or paid science.
+**进行中，未完成。** Session **Astra-new-mechanism-8cdb3418-20261128**。三位当前子代理 finite_angle_ultra / fixed_metric_cont / terminal_bvp_cont 均 gpt-6.2-astra、ultra，均明确没有自己的子代理。Root 独占 refs。[上份 HANDOFF 全文](handoff-through-R890-full-support-source-and-nested-recovery-20261129.md) 保存此前全部源、工单、原生印本、FIRST、费用和逐级归档；[上份 open 全文](open-through-R886-and-complete-natural-frontiers-20261129.md) 保存所有未解决问题。归档不关闭问题，不重做已登记证明或已付数学。
 
-## Rules and actual synchronization
+## 授权、规则与实际同步
 
 公开最近成功的终端 pull／双 README 检查为 **2026-11-29 14:43:21 UTC / 3868e6c3d864aaafa5754fd2091999e1bee8343b**。
 私库最近实际终端 pull 为 **2026-11-29 14:43:23 UTC / 9dee5d8192e1a3356f90dce4d100f39df626220b**；QUEUE 本课题仍为本会话进行中。
 
-Rules read unchanged: public root99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, topicd0432faff569c8e9af7ed4809847e12880976c11, private1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a. Actual partial-clone/pull BOTH ≥hourly; compare both README EVERYpull, immediately read ONLY changes and record readcommit. APIref is notpull. Each conclusion actualCLIpush; NFF immediate pull--rebase/retry. Publisher performs actualCLI while root executor unavailable. Serialize publications; exact failed publisher receipts remain retained.
+已读规则 blob：根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、课题d0432faff569c8e9af7ed4809847e12880976c11、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。双库实际部分clone/pull至少每小时；每次实际pull比对双README，只读新差异并记读过提交。API读ref不算pull。每个结论真实CLI push；NFF立即pull--rebase并循环推至成功。根无执行宿主时用既有公开publisher真正执行。串行发布，失败回执原样保留。
 
-Science ONLYpublicActions. Entire job INCLUDINGupload NATURALLYcomplete BEFORE FIRSTfulllog; save literalONCE, neverlive/reread/cancel/replay. Scientificmetadata ≥10min unlessnewjob completes. Noarraysinchat. H<10KB/open<30KB/md<100KB/topic<200MB. Retain all arrays, fullspectra, failedunits, literal1.0, exactidentities, fees/journals and unpaidkeys. Noquotaaccountrotation.
+数学仅公开Actions；整个job包括所有upload自然结束后才FIRST完整日志一次，缓存后绝不重取、活读、取消或重跑付费单位。科学状态查询至少10分钟间隔，已知自然完成除外。全数组/完整谱/失败单位/真实恒等/费用/未付键及1.0字面均保留，不在聊天输出数组。H<10KB/open<30KB/md<100KB/topic<200MB。
 
-Completion requires closedconnectedM/alltimeC²embedding andtimecontinuity; fixedpointwise grip interior/diam≥.2D; unalignedwholeHausdorff≥.3D; alltime reach≥.03D; D=wholeF0diam. ONEfixedg/params/time fullspace-time relativeGram≤1e−6 THENsamegrefine tomachine/solver; actualmeshes<5MB/honeststrictgap. Then pursue.5D/maxδE. Spatial-only/conditional/local/obstacle results do not complete goal.
+真正完成须闭连通M、全时C²嵌入与时间连续，点点固定含内点握持区diam≥.2D，未对齐整像Hausdorff≥.3D，全时reach≥.03D；D=完整F0直径。一次选定同g/参数/时间区间，全时空三Gram相对误差≤1e−6后还须同g继续到机器/求解极限，给<5MB实体网格及严格误差。再追.5D及最大δE。空间种、条件定理、局部障碍都不算完成。
 
-## Constructive main work and actual new results
+## 主构造和实际数学结果
 
-[Two full spatial returns](notes/2026-11-29-r885-r888-complete-spatial-and-fixed-material-natural-returns.md) gives all R88516/R88826 exact request/run/job/FIRST/whole/native/fee pins. Their complete raw terminals and R88137 were actually placed onmain781fc96ff33251a48f2e524a4f5e57a5ce7b03ea/14:21:34.
-R88516:9376new/8accepts/indη54.05695; actualindgeometryviolation .14467. Full5918×451 matrix/2directionchecks passed but noqualification. R887 strictfixedseedη>.25521 alreadypublished.
-R88826:12120new/12accepts/indη2.51630; sampledgeometrynear1e−15 yettruepathcriteriondeficit .11555. Full5975×451/2directions passed, continuousfalse. Actual frozenstage0g stayssame throughlater2stages. Originalspatialseedreach.081/D<2.67/grip.60/unaligned.84, registeredmotiontiny; fixedgunsolved. Newstrictcurvedpathproof2794eafc…/6487 root+peerspassed: fixedseedη>.0665, no exclusionofchangedwholeworld; separatepushpending.
-R890 primary: paper0ec42d70… root+bothpeers fullproof passed; conditional whole radial development, signedGaussresidual, sixhardendfunctions, positiveJac/inverse/fullphasegeometry. FINAL12file/40bindingmap6bb44226… (NOTold9a0…) rootall7Python/config/scope/WF/request audited; trueR88826sourcepins unchanged, all40sparse. Sharedsingleknot0/1/2FourierHermite removes independentcellrounding; exacttube enclosesbinary .10q, fullmetricroundoffstillunproved. BothR885/R888 entireZIPs/fees/oldactual451q/fullindgrid reused; newshape/newg charged, nooldJ. Sourcepublicationthiscommit; actual2fieldrequest MUST follow actualsourcepush. 2350s/fullJ/2directions/wholepaths/allmixedballs/5meshes; nozero/qualification. R891 newclosedshape has all-pathseparator >.811 vs oldmaxchord<.79954, D<2.779/hold≥.84/reach≥.085; newpaper135a34ca… underrootreview, sameg remainsunsolved.
-R889 proof/source actuallypublished82b7dc716ce6ca46f21484b643fa5d82d116875d/14:26:24. ProtectednegativeK newD escapes ONLY fouractualR880budgets/R886TV≤.14class. R876135 full19map18224a… root+peersallread; actualrequest1f40bf…/28985/b0b9e21b… pushedf21557a3/14:29:42. Run46273120371 appearsfailed; confirmWHOLEjob beforeFIRST. Actualold105+84allpins/wholecosts retained; old810J nevernewgJ; oldworldjets reused only trueq/label/control/geometry identity.
-R879106 actual fullreturnnote atnotes/2026-11-29-r879-complete-positive-clock-natural-return.md (actual498fd984…/14:13:41). 114329new/1895.071464622s/3accepts butindη40.25642 andcurvature128.84437/physicalfalse. Entire823841731B source nowbindsR884126.
-R884 latest20file/126binding mapa3a081e9… holds trueR879106whole/114329new/3accepts/current346q andall106pins. Root3proofs fullread, all20cached/sourceauditpending. γ cone selfreach.081 andoutgoingcircleE3gap>.0805 do not provewholeδE. Truepairedshoulders/all338cols/4grids unsolved. Newfullinsertfixed-radiusnote16c33ee6… correctsD=diamF0: everyphaseD>2.9674, henceτ=.068 insufficientfor.03D; doesNOTexcludeactuallargerreach orpartialinsertion. Awaitrootproofaudit.
-R88137 actualrun46270506279/job141370123129 naturallysuccess14:03:09; all3600finiteFourierCauchycirclesstrictcurvaturefail,5041new/13594060186ns,0qualifyingmiddlecircle. Fullnative onmain; actualresultnote pending. GeneralnonaxisCauchydata open.
+R88516/R88826整自然结果见 [完整报告](notes/2026-11-29-r885-r888-complete-spatial-and-fixed-material-natural-returns.md)，原生及R88137实际main781fc96f/14:21:34。R8859376新/8接受/独立η54.05695、几何违约.14467；R88812120新/12接受/独立η2.51630，采样几何近1e−15但路径缺口.11555。完整5918×451与5975×451及两方向均存，均未合格。R885印本确为无LF，R888确为一LF，报告已在f21557a3修正字句。R887固定种η>.25521已推；R888严格弯曲路η>.0665证明2794eafc…6487B根+双审通过，独立推送待办。
 
-## Whole original reception and unpaid continuations
+R890主构造 [整帽面展开定理](results/R890-whole-cap-support-development-and-registered-hard-disks.md) 已实际推68fb62cd/14:43:25。条件证明含全径Gauss源、六硬端函数、正Jac及全局单值逆；并未解到零点。最终12文件/40绑定map6bb44226…根+双审全过；七实际Python以共用结点0/1/2 Fourier-Hermite保证同一C²实体，浮点完整包络仍未证。继承真实R885/R888整个ZIP、所有费用、451q及旧独立全场，不把旧J当新gJ。本次按真实双pull填2字段发40项原工单；2350s、完整谱/2方向/56与112路/全部有序法球/5相网格。固定g后继续细化，待真实全job返回。
 
-[Earlier natural original receipts](notes/2026-11-29-natural-returns-after-the-first-clock-recovery.md), [full native receivers](notes/2026-11-29-complete-native-checkpoints-and-actual-donor-mount.md), and exactHarchive contain all complete pins. Every successfulFIRSTtherealreadyreadONCE.
-R811127/R850233 sourceb992abf…/14:18:39; actualrequests781fc96f…/14:21:34. Finalmap59323cd5… rootallread; old112/220literalpins retained, all127/233sparse/original1800/8/1.0. Complete39.37GB/30.42GB physicallyrestored, exactoldfees/105+122newleaves/currentunpaidkeys preserved. Runs46272391794/job141375978436 and46272391951/job141375979054 stillscienceactive14:37; noFIRST.
-Actualimmutablekernel run46269427427/141366757869 success13:49:50, nativef03e71d…/769/ed22d16…, official2025B original4reads/3evictions/reopen/readonly-deny. Allcontinuations bindactualWF3e1f726…/7324; onlyduplicatedimmutablecacheevicted.
-R827148 fullmap0e7797… rootallread, source82b7dc…/14:26:24 thenactual4fieldrequest53bf425…/31496/0efa50e9… pushedf21557a3/14:29:42. Run46273120289 active14:43; noFIRST. Whole45.878GB/38349paid/178leaves/fullQR+2checks/current3269vsunpaid3268 retained, complete4949Bmetadatafa9ef627… onmain; original1800/8/1.0 unchanged.
-R805101 full100152128269B metadata run46271886658/job141374413455 naturallysuccess14:30:55; FIRST28874/6dab1cad… ONCE, official15314693484/23841604/90606de7…, native1f73585f…/4788/0c789dd6… actuallymainac4068a9/14:40:26. All35006=28401old+6605new paid/4oldfee-prefixes/6accepts; unique6606thstart unpaidtrialqb6397d… versusacceptedq1552b7… verified. Fullselfcontainedcontinuationdraft awaitingactualcapsulepilot. Priorpilot46272839730/job141377383326 naturallyfailed14:27:19; FIRST36891/9099f89b… ONCE, complete1698Bfailureartifact15314538631/b0ac3458…. OriginalFUSEsorted list+tuple error found; correctedfd60d15c… andWF63ec42ec… root+finitefullread. Newpilot firstauthenticatesactualfailure, thenwhole49175076B R791officialupload and independentreopen; notyetproved. Allold+newscience must be selfcontained; noexpiredlink dependence.
-R856230 truewholemetadata nativeb33dbb…/2124 main. Entire1431=5old+1426newobjects,1239paidnormalchunks/0accept; savedvsprintedcurrents bothretained. Full238/5filemap31e07127… rootallread;4sourcespushedf21557a3, exact4fieldrequest31fa03c5…/46701/32c73dd7… actualac4068a9/14:40:26. Run46274126506 active14:43; noFIRST; nextnormal317184:317440 only, unchanged1800/8/1.0.
-R852229 whole11127436783B/78452=1670+76782paid/274newleaves/73oldrings/0accept,3854currentvs3270validationnext retained. Metadata2sourcesf7d58df9…/74d1e112… root+terminalallread, actualac4068a9/14:40:26; run46274126513 active14:43/noFIRST. Finite242sourcepackage waitsactualmetadata; no replay. R765101 whole102050883558B/76cumulativeaccepts butphysicalpeak>214000/finitefalse; nativealreadyonmain, fullmetadata+continuation stillpending. R87392 sixbidirectionalfrontiersunfinished,542old+83426new retained.
-R88084 all4exactbudgetsexclude2actualg,578new/14.610598882s; R862105 finitefields57new/20.236484901s/0accept. Allnativealreadymain5fdb51…; separateactualresultnotepending. NewR889g needed, no unchangedexcludedgsolve.
-R829149 officialfailure12:07:03 but14:18stilluploadinprogress+postpending. 12:15FIRSTattemptBlobNotFound obtained0bytes, never successfulFIRST; noolderrestart. Allotherunresolved tasks remaininexactarchives.
+R891新种paper135a34ca…10505B根+双独审全过，本次独立发布。真实截面和有限多项式横向终止保持两硬端C²；任意入口到顶rim全路径>.811（开放形变内>.804），超过旧最远全rim弦<.800，真正移除旧短路门。完整闭壳reach≥.084、D<2.779、握持.60、未对齐位移≥.84；严格正margin形变也保门。仍无共同g，最佳刚配准变化小。fixed继续实际新输入包与真入口兼容，待R890真实自然费用再继承。
 
-R890 整帽面展开定理已根+双独审：误差由全径 Gauss 源及六端函数控制，正Jac/degree-one 给全局物质逆；未获共同g零点。最终6bb442…包七Python/40绑定全读，全场、完整谱、独立方向、旧路径和整像几何均保留；本次先推全部源，实际工单待真实pull。另发布嵌套封包零数学修复：仅统一排序端点类型，先从原1698B失败包确认真实异常，再整包上传49MB及从新官方档独立受领。
+R889负曲率材料证明及源82b7dc71/14:26:24；仅逃离真实R880四个必要预算和R886小TV类。R876135实际requestf21557a3/14:29:42，run46273120371/job141378288811于14:35:23全自然失败；FIRST464559B/3f735836…一次，whole15315486360/5261138528B/cce6359f…；真native3492a948…33308B/cdab1795…本次入库。17新/0.8148458709999886s、0接受/stage0；world.py:133 correction导数UnboundLocalError局部v未赋值。旧105+84全受领和新g预算门通过；有限代理按整个真档修失败节点，保17单位及失败费，旧810归一列不得用于新g。next:null不是完成。
+
+R879106实报告 [完整正时钟自然结果](notes/2026-11-29-r879-complete-positive-clock-natural-return.md)，114329新/1895.071464622s/3接受，但独立η40.25642、曲率128.84437、物理false，整个823841731B现是R884真实祖源。R88420文件/126绑定mapa3a081e9…保全部106原源和真实346q，根3证明全读、全源待审。γ锥自reach≥.081/外圈E3差>.0805不算整壳运动；双肩/338列/4网待解。补记16c33ee6…根已读：全插入任意相位D>2.9674，固定τ=.068不足.03D；不排除更大实际reach或部分插入。待根对原端整数比对后独立推。
+
+R88137实际3600个调度中圈全被严格曲率门排除，5041新/13594060186ns，真native已main，短结果报告待推。R88084四预算排2个实际g，578新/14.610598882s；R862105有限场57新/20.236484901s/0接受。均完整native已main；独立实际结论报告待推。新R889已换g，不能无改动重算被排源。
+
+## 全原包与真实未付前沿
+
+R811127/R850233源b992abf3/14:18:39、原请求781fc96f/14:21:34。全部旧112/220绑定、原1800/8/1.0、当前39.37/30.42GB实体和105/122新叶都保留。run46272391794/job141375978436与46272391951/job141375979054在14:37数学步骤进行中，无FIRST。原只读内核run46269427427/141366757869真自然成功，2025B官方/4读3回收只回收可重获重复缓存，实际WF3e1f726…全审。
+
+R827148全源82b7dc71、4字段真request53bf4251…31496/0efa50e9…实际f21557a3。run46273120289于14:43进行中，无FIRST；整45.878GB/38349paid/178叶/fullQR及2检查/当前3269vs下一3268分清。原metadata4949Bfa9ef627已main，1800/8/1.0不变。
+
+R856238全5文件root+peer过；4源f21557a3后真4字段request31fa03c5…46701/32c73dd7…实际ac4068a9/14:40:26。run46274126506于14:43进行中，无FIRST。全1431=5旧+1426新/1239旧法球块原样保留，保存current和内存current不强等；下一正常对317184:317440，旧230全源不变。
+
+R852229全11127436783B/78452=1670+76782paid/274新叶/73原圈/0接受，3854当前vs3270真实下一验证键。完整元数据2源f7d58df9…/74d1e112…已实推ac4068a9；run46274126513于14:43进行中，无FIRST。242续接包经双审但只在真metadata自然返回后填实际provider与整档，不猜、不重付。
+
+R805101整100152128269B元数据46271886658/job141374413455于14:30:55自然成功；FIRST28874/6dab1cad…只一次，官方15314693484/23841604/90606de7…，原生1f73585f…4788含一LF/0c789dd6…实际ac4068a9。35006=28401旧+6605新，6606th start唯一外层未付，四旧费用前缀/六接受者/已接受q1552b7…与试探qb6397d…分别实核。全科学恢复5源root待全审，双审已过，带原首键门/512MiB封包余量。100GB原祖+所有新量及真实R791/R796须从新官方档独立完整恢复。
+
+嵌套小pilot46272839730/job141377383326于14:27:19自然失败，FIRST36891/9099f89b…一次，1698B失败档15314538631/b0ac3458…全留。排序混tuple/list已查；只一行修复fd60d15c…和新WF63ec42ec…root+finite全审，实际68fb62cd已推。新pilot先实读原失败包确认异常，再同49175076B原R791整上传/只从新官方档独立复读；未先宣成功。元数据/封包全0数学。
+
+R765101全102050883558B/76累计接受但几何峰>214000/finitefalse，真109476Bnative已main；全metadata+续接仍需做。R87392六双向前沿未完，542旧+83426新保留。R829149官方failure12:07:03但14:18仍upload in_progress/post pending，12:15唯一FIRST尝试BlobNotFound得0B，从未成功读；不能取消、猜完成或旧起点重跑。其他全部未解任务在上引原open和逐级HANDOFF中。
+
+R891 真实新闭壳及严格全路径>.811、开放形变>.804证明已全审，reach=.084/D<2.779/握持.60/未对齐≥.84，仍须共同g。R890全源实际68fb62cd推送后只以真实双pull填2项行政字段，发布完整40项2350s求解。R876实际135真自然17新单位后的局部v未赋值异常及33308B完整终态同时入库，按整个原档修复续接，绝不重付旧算子。

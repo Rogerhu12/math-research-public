@@ -313,3 +313,5 @@
 - [R889：真实弧长保护的新径向材料避开实际四个两弧预算与 Enneper 小变差排除；完整空间求解待执行](results/R889-a-protected-radial-material-beyond-the-two-Enneper-curvature-exclusions.md)
 
 - [R890：整帽面展开、六个硬端迹与共同度量的完整曲率源（严格条件定理；未解零点）](results/R890-whole-cap-support-development-and-registered-hard-disks.md)
+
+- [R891：真实闭壳的任意跨帽路径下界与全相位厚度、握持和宏观位移（同g仍待解）](results/R891-a-closed-support-cap-with-a-separator-for-every-boundary-path.md)
