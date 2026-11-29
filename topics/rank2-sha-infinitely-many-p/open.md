@@ -430,3 +430,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R295§42：两次Cartier与原标号极的固定空间读者
 
 以固定第三类微分乘原F_p，再经绝对Cartier²，原最大极等价固定H⁰(ω³(A))的指定simple pole；固定数目真实p²n系数读数保全部物理平均，非零仍缺。 [同编号全文](results/R295-original-s-inert-marked-poles-and-cartier-readers.md)。
+
+### R1078§24：完整辅助射线的整增广和真实剩余增阶
+
+在原单π轴保任意有限p射线群，BH整det与真实开复形给整J³必要零、全部精确水平矩；同一双MW标记可杀旧对偶类，使新辅助位的modp H²逐位增加一。未派生本位Norm不隔离单野值。 [同编号全文](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。

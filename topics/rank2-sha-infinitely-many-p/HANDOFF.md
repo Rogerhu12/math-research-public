@@ -9,14 +9,16 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-e63-and-original-s.md)保至 R1067§154、R1073§46、R1076§17 及所有旧归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)。
 
-- 最新实际pull --rebase：公开08:11:17 UTC/main 3146cf76843053c631ff3e82eec524b34451fb77（2026-11-29），私库08:10:21 UTC/main eebae2d3f540fb632f4a0a4f4d4b6006807b9325（2026-11-29）。
+- 最新实际pull --rebase：公开08:16:12 UTC/main f3937757685c1126a53d3ad554321386f4bc5a0e（2026-11-29），私库08:16:20 UTC/main 6ec51e4bc859938ef6709dc9ec1a0b5eabee1457（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse，后续pull不加depth1。06:09恢复后重新部分克隆并实际pull；缓存分别在/dev/shm/rank2-public-cache-20261129-0612与rank2-private-cache-20261129-0612，原路径为符号链接。勿手删packs，重启失效时按[环境记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)重建。
 06:56–07:52 executor中断，旧shm缓存随后丢失；07:47实际pull重试仍未能创建进程，故07:48/07:49每小时截止确实逾时，API核对不计pull。07:52恢复后两库重新blob:none部分克隆并实际pull，已读提交见上；中断细节保于5031e9c36f4bcb3042012a22142c5c3a2eeecee1的H。
-已推R295至§42、R1077至§30、R1078至§23。**以下尚未登记/发布**：
+已推R295至§42、R1077至§30、R1078至§24。**以下尚未登记/发布**：
 现继续双源真野Miller与新辅助射线；原q-log指定极及真实同源归一；七线同处配对与圆分导数。均未冒作完成。
 
-后续完整稿尚待逐篇根审/发布：R1078§24/25在checkpoints/e89-original-auxiliary-ray-augmentation-and-forced-codimension.md、e89-complete-horizontal-robert-derivative-and-wild-miller-value.md（前稿整Smith，后稿真实r变量混合导数，未界r≤2）；R1077§31–33在checkpoints/e63-ring-class-seven-and-opposite-rankzero-derivative.md、e63-six-sextic-twists-three-rank-one-derivatives-and-matched-local-symbols.md、e63-seven-orbits-akatz-and-one-place-cup-section33.md；R295§43/44在git-recovery-checkpoints/original-s-inert-hecke-norm-and-individual-disk-residues.md、original-s-inert-full-hecke-trace-and-ramified-leading-angle.md。\n\n## 原 E17 的真实全 Sha 输入与现有充分门
+后续完整稿尚待逐篇根审/发布：R1078§25在checkpoints/e89-complete-horizontal-robert-derivative-and-wild-miller-value.md（真实r变量混合导数，未界r≤2）；R1077§31–33在checkpoints/e63-ring-class-seven-and-opposite-rankzero-derivative.md、e63-six-sextic-twists-three-rank-one-derivatives-and-matched-local-symbols.md、e63-seven-orbits-akatz-and-one-place-cup-section33.md；R295§43/44在git-recovery-checkpoints/original-s-inert-hecke-norm-and-individual-disk-residues.md、original-s-inert-full-hecke-trace-and-ramified-leading-angle.md。
+
+## 原 E17 的真实全 Sha 输入与现有充分门
 
 E17:y²=x³+17 rank2，K=Q(δ)，ψ(a)=a/ε(a)、ε(u)=u，ϖ=Ω/(1−ω)、barϖ=−ωϖ，真实θ=17^(1/6)及103²−103[g103]保全。s=2+t、strict余秩s−1；Sha无限时t正偶。strict局部循环/原A_Z≤2足够。BU给同一GKS中完整整系数I³截断像零，非多变量I³H¹；R1078§20先取单轴再得全域T³。CB8/15给局部整自由及全精度基变换。
 固定 logM=Σm_nz^n，m1=0；惰性 t≤min(v(m_p)−1,v(m_(p²+p−1))−1,v(m_p²))，普通ap≠1时 t≤v(m_p)−1。rank2使首两∈p；主目标若失败同一个m_p于密度一p∈p³，尚未排除；ap=1仅O(√X)。
@@ -40,8 +42,8 @@ R295续登记至§42。以固定第三类微分乘原F_p，再经绝对Cartier²
 
 ## 固定 E±89 的两条真实源
 
-R1078已登记至§23，见 [两符号原源](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)及 [全本原与全域Frob续卷](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。各两点手证rank≥2；h=89δ、f+=2h、f−=4h，原N3=Cauchy≠0、N5同一∞量。两条原usual全Selmer与1069平滑、两位I^s、N4逐12盘原角均付；raw负支的负号、2⁻¹[g₂]⁻¹及θ−=iθ+不得省。
-§§20–21全域T³和全部β本原标签已付。§22在同一实际惰性辅助位，以固定Mordell点P、Q构造两个本原Tate分点；单个有序野Miller值的p部分精确为原始p^e Weil值的唯一平方根。原两坏Robert行仍为p^(j−1)次幂，但由完整行提取此单值的桥未付。§23保两相反Tate槽、O极和全部β逆权，真实野剪切后的整行恰为Rβ+λRπ；两坏皆迫零，尚未隔离单个Miller值。
+R1078已登记至§24，见 [两符号原源](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)及 [全本原与全域Frob续卷](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。各两点手证rank≥2；h=89δ、f+=2h、f−=4h，原N3=Cauchy≠0、N5同一∞量。两条原usual全Selmer与1069平滑、两位I^s、N4逐12盘原角均付；raw负支的负号、2⁻¹[g₂]⁻¹及θ−=iθ+不得省。
+§§20–21全域T³和全部β本原标签已付。§22在同一实际惰性辅助位，以固定Mordell点P、Q构造两个本原Tate分点；单个有序野Miller值的p部分精确为原始p^e Weil值的唯一平方根。原两坏Robert行仍为p^(j−1)次幂，但由完整行提取此单值的桥未付。§23保两相反Tate槽、O极和全部β逆权，真实野剪切后的整行恰为Rβ+λRπ；两坏皆迫零，尚未在固定低阶隔离单个Miller值。§24在真实有限射线整环给J³系数截断零、准确水平矩；另选消旧对偶类的辅助位，使残余H²逐位增加一，双MW标记仍保。
 
 ## 其他未闭原路线和禁重开边界
 

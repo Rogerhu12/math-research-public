@@ -462,3 +462,67 @@ $$
 $p^2(p-1)B$，与 $\pi^3$ 轴基的相应 Weil 值有准确的 $p$ 阶，能在 $|k^{*\times}|_p=p^3$ 中由 $p^3$ 次幂条件检测。此时 $p^2\lambda=0\bmod p^3$，故剪切没有改变该 Abel–Jacobi 像。
 
 (Y8) 仍保全部 $v$ 的整包。它尚未将 §22 的单个 $z=F_\pi(W_\beta)$ 识别为一条原 Robert 行；仅凭改变基而保持 Weil 配对，也没有产生矛盾。接续必须给同一野 Miller 函数与这些完整行之间的实际比较。
+
+## 24. 原 Robert 源、有限辅助射线的完整增广与消旧上同调
+
+采用 R1078 §§2,19–23 的 $K=\mathbb Q(\omega)$、$p=\pi\beta$ 和真实物理曲线 $E_\pm:y^2=x^3\pm89$。$\lambda_i=(\ell_i)$ 是 §22 型的互异辅助素，$p^{d_i}\Vert\ell_i+1$。每个商保留全部 $p^{d_i}$ 阶，不取非整的平凡角色投影。下文给出完整原源的必要条件与一个已付的辅助层增阶，原野 Miller 值的非消另须比较。
+
+### 24.1. 有限射线因子上的整行列式
+
+固定真实 $\pi$-Tate 分量 $W=T_\pi(E)^{-1}(1)$。取复位、两处 $p$、原导子 $f$、全部 $\lambda_i$ 入 $\Sigma$。$H_i$ 为 $(\mathcal O_K/\lambda_i)^\times$ 的 $p$-Sylow，$\Gamma_\pi$ 为在 $\pi$ 外不分歧的 $\mathbb Z_p$ 扩张。类数一、CRT 和单位阶 $6$ 素于 $p$ 给真实射线的这部分为 $\Gamma_\pi\times\prod_i H_i$。保原有限驯角色并以真正 $T_\pi^{-1}$ 连续扭转为中心，记
+$$
+ R=\mathbb Z_p[[T]][\textstyle\prod H_i],\qquad X_i=[\tau_i]-1,\qquad J=(T,X_1,\ldots,X_n).
+$$
+$R/J=\mathbb Z_p$。Bullach–Hofer, *The equivariant Tamagawa number conjecture for abelian extensions of imaginary quadratic fields*, Doc. Math. 28 (2023), 369–418，Ex. 2.3(c)、Prop. 3.2(a,c)、Th. 5.5 与 Prop. 5.6(a)，对这一条 $\mathbb Z_p$ 轴及任意有限阿贝尔 $p$ 扩张给真实范数相容椭圆单位的整行列式基。每个 $\Sigma$ 中的有限位都不在 $\Gamma_\pi$ 完全分裂。$\pi$ 分歧；其余素理想某个幂的生成元若在 $K_\pi$ 只剩有限阶因子，作为代数数就是单位根，与其非一范数矛盾。选择 $\Sigma$ 外平滑素 $t$，以标记的同余条件杀有限层单位的挠。若有例外，排固定 $N_{K/\mathbb Q}(N(t)-\psi(t))$ 的素因子，使真实平滑因子在这一个原 $R$ 局部块为单位。比较已固定的 $1069^2-1069[g_{1069}]$ 用 Johnson-Leung–Kings Prop. 3.3(3) 的两边相乘恒等。原 $f$ 中已经分歧的素可加厚来取得所需无挠标记，再范数回去不引 Euler 缺因（同文 Prop. 3.3(2)）。$\pi$ 专化保原 $\beta$ 本原范数及其 Euler；原普通射线上的中心 $1-\psi_\pi(\beta)^{-1}$ 为单位。这里没有除 $p^{d_i}$。这一整行列式论证同样适用于任意有限组互异良辅助素的实际射线 $p$ 因子；下文选惰性素是为保§22的物理标记，下一节可另选分裂辅助素。
+
+D. Burns, *On derivatives of $p$-adic $L$-series at $s=0$*, J. reine angew. Math. 762 (2020), 53–104, Lem. 4.1(i,iii) 的紧支持/Artin–Verdier 图给
+$$
+ R\!\varprojlim_L R\Gamma_{\acute et,t}(\mathcal O_{L,\Sigma},\mathbb Z_p(1))
+       \longrightarrow D_\infty[-1]\longrightarrow Y_\infty[-2].
+$$
+这里先在每个真实有限射线层 $L$ 以残域限制的 mapping fibre 构造平滑项，再用 Artin–Verdier 对偶给有限层三角，取范数逆极限后才施原驯投影及 Tate 自同构。Burns 该处有限层的证明只用这两个构造，故此处不将圆分轴假定挪给原 $\pi$ 轴。三角与范数、Shapiro 相容。固定唯一复位的选点将 $Y_\infty$ 的原块定为自由秩一；剔除这条明确的自由因子回到开集 $G_{K,\Sigma}$ 的行列式，平滑三角只乘前述真单位。这一步使用开集复形，在含有限 $p$ 群环时不假设本原 $j_*$ 复形的任意增广专化无 Tor。
+
+来源：[Bullach–Hofer](https://doi.org/10.4171/DM/907)；[Burns](https://nms.kcl.ac.uk/david.burns/web_page/burns-dpals.pdf)；[Johnson-Leung–Kings](https://epub.uni-regensburg.de/13800/1/MP52.pdf)。
+
+### 24.2. 全部整水平一次、二次矩
+
+剩余原角色含 $-1$，故 $H^0(G_{K,\Sigma},\bar W)=0$，且 $p$ 上同调维数为二。完美性、向剩余域的基变换和 Euler 特征给开复形的极小自由模型
+$$
+ R^{b+1}\overset{D}{\longrightarrow}R^b
+$$
+（次数一、二）。将 Y1 的行列式基投到核，得到全部带号最高子式组成的向量，差一个整单位。可先在总商环核，再由自由模到总商环单射回整式。专化 $J=0$ 是上述真正 $W$ 的 $G_{K,\Sigma}$ 复形。每一新增 $\lambda_i$ 在 $W,W(-1)$ 的 Frobenius 特征值分别为 $-\ell_i,(-\ell_i)^{-1}$，均非 $\mathbb Q_p$ 中的一；局部化长正合表明加 $\lambda_i$ 不改 $H^2\otimes\mathbb Q_p$。原严格控制给后者维数至少 $s_E-1$，$s_E$ 为通常 Selmer 的 corank。对增广矩阵在 $\mathbb Z_p$ 上作 Smith 化，以整基提升回 $R$，末 $s_E-1$ 行遂全在 $J$。故原类在 $H^1(G_{K,\Sigma},W_R/J^{s_E-1}W_R)$ 的像为零；全 Sha 坏时尤其给 $J^3$。此处是系数截断中的消失。
+
+在 $T=0$ 和一次循环 $H_i$ 上，截断 $\mathbb Z_p[H_i]/(X_i^3)$ 以 $1,X_i,X_i^2$ 分解为 $\mathbb Z_p,\mathbb Z/p^{d_i},\mathbb Z/p^{d_i}$。因为 $p>3$，二项展开及乘 $X_i$ 给后两条的准确阶。多素时混合项 $X_i X_l$ 阶 $p^{\min(d_i,d_l)}$。在实际 Tate 与射线标签同时分裂到所需精度的域上逐项读 Kummer 后，真标签 $[\tau_i^{a_i}]$ 给 $1,a_i,\binom{a_i}2,a_i a_l$；如原行动逆转，先把 $a_i$ 换实际 $-a_i$。这些全是物理 $f\prod\lambda_i\pi^j$ 的完整平滑源，保留每个原 $f,\pi$ 标记。
+
+### 24.3. 本辅助素处的未派生行
+
+加 $\lambda_i$ 前的 $f,p$ 分点层在该处不分歧；剥去 CRT 可分的素于 $p$ 因子后，$H_i$ 在其本位全分歧。Johnson-Leung–Kings Prop. 3.3(1) 给此处真 Robert 为单位。任一上层单位具有同下层单位相同的剩余值，其比位于可唯一 $p$ 除的主单位群。在真正的当地 $p$ 进单位中均从下层提升，Shapiro 推回带
+$$
+ N_i=\sum_{a=0}^{p^{d_i}-1}[\tau_i]^a.
+$$
+可保全部其他因子并在其分裂域读。非平凡 $H_i$ 特征值上 $N_i=0$；在整三次截断中 $N_i=p^{d_i}$ 因 $p>3$，在 $\mathbb F_p[H_i]$ 中 $N_i=X_i^{p^{d_i}-1}$。因此这一项自身的未除水平一二阶读数还不给 §22 的野 Miller 非幂。
+
+### 24.4. 在标记辅助素分裂旧上同调后增加实际剩余余维
+
+设 $\Sigma_0$ 为旧集合，$M'=K(i,E[f_-],\mu_{1068})$，$L_0=M'E[p]$。将两物理源、两轴、共轭的全部有限类
+$$
+ H^1(G_{K,\Sigma_0},\bar W^\vee(1))
+$$
+在 $L_0$ 的核所切出的域、以及两原 Mordell 点的模 $p$ Kummer 域并成正规域 $D/\mathbb Q$。$D/L_0$ 是初等阿贝尔 $p$ 扩张，是有限多个残余 Tate 空间的加法子商。在 $M'$ 上取作用于模 $p$ 分点为 $-I$ 的中心同态，其在这些子商上为 $-1$，在 $M'E[p^\infty]/L_0$ 上则由 CM 交换性平凡。故
+$$
+ D\cap M'E[p^\infty]=L_0.
+$$
+取 $\sigma$ 在 $D$ 平凡而有 §22 指定两轴标签 $(1,c^m)$，$g=\sigma\cdot\mathrm{conj}$。$g^2$ 在 $D$ 平凡。物理 $P,Q$ 在 $i$ 共轭下符号相反，$p$ 奇允许将其 $p^d$ 除点先选在对应正负共轭挠子；所得初位移在 $pE[p^d]$。在保 $D$ 下可分别加任意 $p$ 倍两点 Kummer 位移，这是因为 §22 的全 Kummer 像以及取 $p$ 次幂杀 $D/L_0$。具体取 $g^2$ 位移为 $-pT_+,-p\delta T_+$：正支解 $(1+g)v=-pT_+$ 用 $v=-pT_+/2$；负支解 $(g-1)w=-p\delta T_+$ 用 $w=p\delta T_+/2$。$T_+$ 在 $E[p^d]$ 的 $g$ 正线本原。Chebotarev 给相应的任意多个互异 $\lambda_i=(\ell_i)$，全部在 $D/K$ 分裂。对 $d\ge e+1$，物理标记变为
+$$
+ [(\ell_i+1)/p^{e+1}]\bar P=[p^{d-e}]T_+,\qquad
+ [(\ell_i+1)/p^{e+1}]\bar Q=\delta[p^{d-e}]T_+.
+$$
+所以同一个完整野函数仍读出本原 $p^e$ Weil 值。
+
+令 $\Sigma_+=\Sigma_0\cup\{\lambda_1,\ldots,\lambda_n\}$。开曲线局部化给准确 Gysin 列
+$$
+ \bigoplus_i H^0(k_i,\bar W(-1))\longrightarrow H^2(G_{K,\Sigma_0},\bar W)
+ \longrightarrow H^2(G_{K,\Sigma_+},\bar W)
+ \longrightarrow\bigoplus_i H^1(k_i,\bar W(-1))\longrightarrow0.
+$$
+第一个箭头的 Artin–Verdier 对偶，是 $H^1_c(\mathcal O_{K,\Sigma_0},\bar W^\vee(1))$ 到各 $H^1(k_i,\bar W^\vee(1))$ 的限制。它通过忘紧支持至普通 $H^1$；旧边界的 $H^0$ 项先被杀。每个 $\lambda_i$ 在 $D$ 分裂，故整个限制为零。最右各维一，得到真正 $h^2_{\rm new}=h^2_{\rm old}+n$。在模 $p$ 增广上复形的矩阵经过基变换至少有 $n+s_E-1$ 行落入全部原自变量的增广理想，所以原 Robert 坐标在模 $p$ 属于该总次幂。对每一不同新增素取一次读数以后，仍有原剩余阶的约束。这是模 $p$ 增阶；Y2 的整三阶来自另一条整 Smith 论证。因此坏时原类在模 $p$ 的总增广 $J^{n+3}$ 系数截断中为零；取每个新增变量的一次项后仍保原三阶必要零。这个构造本身尚未把原全源低阶项识别为§22的单 Miller 值。

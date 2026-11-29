@@ -767,3 +767,7 @@ R295§42非FF后立即实际pull --rebase：公共已读d860dac5b23f260ee1204d48
 R295§42非FF后立即实际pull --rebase：公共已读fad816e98b56b8b529286b0f77054e8720f89184（2026-11-29 08:11:05 UTC），根/本题README diff为空；更新本次未发布提交并重推。
 
 R295§42非FF后立即实际pull --rebase：公共已读3146cf76843053c631ff3e82eec524b34451fb77（2026-11-29 08:11:17 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 08:16:20 UTC：R1078§24：完整辅助射线的整增广和真实剩余增阶
+
+根核BH Ex2.3(c)/Prop3.2/Th5.5/Prop5.6(a)原文、Burns Lem4.1的有限层AV三角、整Smith、全原平滑和βEuler、Gysin对偶及p倍Kummer兼容。 根审正文SHA256 51378ad9d9e0d375bc539e0a309f865b70f4c1a449edd2653b82db017b0e35f0。逐有限层补明AV三角再取逆极限；不同精度的整Smith与modp Gysin增阶分别证明，未由本位Norm偷取单值。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。

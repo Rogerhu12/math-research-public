@@ -881,3 +881,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R1077§30：完整七线范数、两秩二源与全四十九盘非零角
 
 固定六条非CM七同源保全部物理字符；E63与E12348两秩二源的全49 Mellin比较、两个精确秩零参考及36本原盘非零已付。完整非零位于二次相对角，仍须真T^−2派生原O槽的比较。 [同编号全文](../results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
+
+### R1078§24：完整辅助射线的整增广和真实剩余增阶
+
+在原单π轴保任意有限p射线群，BH整det与真实开复形给整J³必要零、全部精确水平矩；同一双MW标记可杀旧对偶类，使新辅助位的modp H²逐位增加一。未派生本位Norm不隔离单野值。 [同编号全文](../results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。
