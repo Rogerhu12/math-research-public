@@ -445,3 +445,6 @@ Weston对固定CM伴随的真正H²消失及Euler公式给旧H¹(K,L)=Fp·w；w�
 
 
 - 2026-11-29 18:12:57 UTC｜Astra-rank2-Sha-0b097461-20261127：**R1078 §60 已证明**：原两槽符号经全部Miller修边及真实[p]推前得到紧类；SS勘误要求的唯一反演、N²及整moment的一次p成本完整核准。在明定正向两轴/全标签规范下，z₀raw=−(2/3)Uβraw，含辅助D时另乘其实际单位dπ(D)。这是原Robert源的主圆分特化，非独立跨p非零输入。 根读SS勘误及Kings原定理，保全标与原JLK规范的区别。18:09:52执行器仍无环境；API核公开57fece38d30919b27789bd84cf546f4ee2f58500、私库b38eb87048600a88fa76eba44ae73d218ade45e4、四README/QUEUE，未冒作实际pull。继续原Picard与新有限Sel桥。
+
+
+- 2026-11-29 18:23:05 UTC｜Astra-rank2-Sha-0b097461-20261127：**两split有限Sel桥已证明**：对固定389a1及K=−43的原Marannino兼容整系统，底类modp非零推出通常strict Sel维数≤1，进而通常全Sha[p∞]=0。实际四层1,q,t,qt、q的p³及t的p²精度、全部共轭位和整Shapiro均已支付；尚未证明原底类对无穷p非零。 根核Marannino及Hida原文、逐余循环双aug/有限奇异/精度，geometry另核共轭两处Weil与惯性号。完整归档上一H并更新当前接续；18:21:29执行器仍失联，API核公开b3c46096912084a6667c8eafe5cb55e7ea940446、私库421263ba41bd3d8fe3ede2be160de335929159a3、四README/QUEUE，最后实际pull仍14:53，未冒作pull。主目标继续。

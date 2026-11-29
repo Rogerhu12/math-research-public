@@ -2,71 +2,69 @@
 
 会话：Astra-rank2-Sha-0b097461-20261127。**主目标未完成，持续研究，不等用户回复。**
 
-## 目标和不变规则
+## 目标与规则
 
-固定 E/Q、rank≥2，无穷不同 p 的通常全 Sha[p∞] 有限；固定有限族联合无穷可用鸽巢。有限p、变曲线、条件接口或阶段报告均非完成。root独占 refs/H/open/log/index，每条完整结论单独提交立即推；非FF/cannot-lock立即实际pull --rebase、核README差异再推至成功，禁force。
-两库每推前且至少每小时实际pull；四README有变只读diff并立刻执行，记已读提交。令牌仅命令行/进程，不入文件、提交或API。根12不增额外批准门，根16新代理明确gpt-6.2-astra/ultra。
-**数学执行仅公开Actions，4CPU/16GB/≤6h，账户≤20个未完成job**；本地仅文本/哈希/语法。根15不存可重算输出、矩阵、日志，仅源/参数/run/hash。H<10000B，每MD<100KB，topic<200MB。
+固定一条E/Q、rank≥2，对无穷不同p证明通常全Sha[p∞]有限；固定有限族联合无穷可鸽巢。条件桥、有限p、变曲线或阶段报告均非完成。root独占refs/H/open/log/index，每条完整结论单独提交立即推；非FF/cannot-lock实际pull --rebase、只读README差异再推，禁force。
+两库每推前且至少每小时实际pull；四README变更只读diff并立刻执行，记读到的提交。令牌仅命令行/进程，不入文件/提交/API。根12不加批准门；根16新代理明确gpt-6.2-astra/ultra。
+**数学执行仅公开Actions，4CPU/16GB/≤6h，账户≤20未完成job**；本地仅文本/哈希/语法。根15不存可重算输出/矩阵/日志，仅源/参数/run/hash。H<10000B，每MD<100KB，topic<200MB。
 私库QUEUE保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-[此前完整H](HANDOFF-before-picard-double-norm-20261129.md)逐字保至R1079§25/R1078§58、全部归档链、冻结原稿与旧路线；[此前完整open](open-before-ramified-cm-20261129.md)、[此前完整results](results-before-ramified-cm-20261129.md)保原公式及相对链接。当前入口[open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
+[此前完整H](HANDOFF-before-split-euler-bridge-20261129.md)逐字保存至R1078§60/R1079§25、所有归档链和冻结原稿；[完整旧open](open-before-ramified-cm-20261129.md)、[完整旧results](results-before-ramified-cm-20261129.md)保原链接。当前入口[open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。已登记结论不重做。
 
-## 同步与当前执行器失联
+## 实际同步、执行器与恢复
 
 最新成功实际pull --rebase（2026-11-29）：
 - 公开14:53:03 UTC，main 4f3f76f19ae94089e63dae8b9ba04980dae3e81b。
 - 私库14:53:10 UTC，main 8a2cd9b843682a141ea566dbbeda788acdd5193b。
-四README依次blob 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；实际diff空，QUEUE保持。
+四README依次blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；实际diff空，QUEUE保持。
 
-14:57执行器再次失联，18:09:52实际探测仍“No usable execution environment”。每小时实际pull要求当前因服务不可用未能完成。根README8备用API只保存小文本，**API读取从未计作pull**。恢复后先检查残留，实际两库pull并只读四README差异，再继续终端发布；不要重放已经API发布的旧本地任务。
-2026-11-29 18:12:57 UTC备用通道已读公开 57fece38d30919b27789bd84cf546f4ee2f58500、私库 b38eb87048600a88fa76eba44ae73d218ade45e4；四README同blob，QUEUE保持。
-14:42短暂恢复时重建blob:none/稀疏/256历史；持久盘满，活动工作树/gitdir/objects/index在/dev/shm，旧持久草稿保留。精确路径和恢复经过见[恢复记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。两次实际pull均确成功，不用API覆盖其时间。
+14:57执行器再次失联，18:21:29实际探测仍“No usable execution environment”。每小时实际pull当前因服务不可用未完成。根README8备用API仅保小文本；**API读取从未计作pull**。恢复后先检查残留，实际两库pull并只读四README差异，勿重放已API发布的旧本地任务。
+2026-11-29 18:23:05 UTC备用通道读公开 b3c46096912084a6667c8eafe5cb55e7ea940446、私库 421263ba41bd3d8fe3ede2be160de335929159a3；四README同blob，QUEUE保持。
+14:42短暂恢复时重建blob:none/稀疏/256历史；持久盘满，活动worktree/gitdir/objects/index在/dev/shm，旧持久草稿保留。精确路径与恢复经过见[恢复记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。
 
-## 原 E17 与固定 S
+## 新中央桥：原整系统到通常全Sha
 
-E17:y²=x³+17 rank2；K=Q(δ)，原θ=17^(1/6)、原完整103²−103[g103]保留。s=2+t，strict余秩s−1，Sha无限时t正偶。BU只给同一GKS的完整整系数I³截断像零，不能写成多变量I³H¹；CB8/15给当地自由/全精度基变换。
-原logM=Σm_nz^n,m1=0。R1067§112：惰性t≤min(v(m_p)−1,v(m_(p²+p−1))−1,v(m_p²))；ordinary ap≠1时t≤v(m_p)−1。rank2已经迫首两∈p，主目标失败则同一m_p在密度一p∈p³，尚未排除。native其它角不能从原单槽零中拆出。
-R295已推至§56、§§58–76（§57待原字节）。原S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)，s6=1；R303给2+corankSha≤2ordJ，原J′有理非零足够。固定半权/完整径向/真实ST测度、原B₂窗都保，坏⇒F∈D⁴；原b₂/p²跨p不消仍缺。[续卷](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)已92771B，新实质证明另开卷。原S低极/Cartier窗的全[a] trace已坍缩，不重复。
+[两split完整证明](notes/2026-11-29-two-split-euler-system-residual-selmer.md)：E=389a1、K=−43、p普通惰性且p≡3mod4、ap≠±1，排固定有限例外。Hida局部代数Λ给weight p+1、CM两腿weight(p+3)/2，真T=T(f)(−(p−1)/2)η⁻¹ modp=E[p]⊗Fp²。只使用Marannino一次固定全塔兼容整同构与原几何测试。
 
-## 固定 E63 与完整双二次源
+**已付条件结论**：原底类κ̄≠0⇒dim通常strict Sel(Q,E[p])≤1⇒通常Sha[p∞]=0。原四层1,q,t,qt保全；第一q取vdet2、阶p³、导数modp²，第二t取vdet1、阶p²、导数modp。q,t两环类塔互裂；整Shapiro余循环双增广同时规范，真局部adj(F−1)单位读取。共轭搬运Weil值/tame定向/Br invariant一起做，两位和读z−cz。先排原odd，even经q导数得odd，再选在q零的有理strict类，以t双导数互反矛盾。c只在残系数取c_E⊗1。
 
-R1077至§47：[双二次余循环卷](results/R1077-e63-biquadratic-cocycles-and-integral-anti-moments.md)。全导子、两七图、全部CM相位、F母、两普通补偿及全矩保留。§46两原曲E63/E12348严格解析秩二，§47原普通加性核/整反差分保同一L″>0。复界随Q^s增长，原p进混合二阶非零仍缺。
+**仍缺**：原底类κ̄对无穷p非零。任意socle向量、单个图项、Qp维一皆不代该完整类。中央代理继续真43 CM eigenquotient/socle与全部Frobenius图迹，尚未审核部分不登记。此前深权全部Det、真实矩、同socle谱及endpoint未闭门保于旧H/代理稿；不将高权格自动视为低权原格。
 
-## 原 E±89：真实整杯与当前独立前沿
+## 原 E±89：整Picard与已闭的两槽回返
 
-R1078已推§§1–37、§§41–60；§§38–40冻结原稿待执行器（§40另有blob及原加条），不假登记。[第二框卷](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)至§56，近文件上限，勿再加长。
-§§41–48付原89 type、两第二框、秩零伙伴、真Mordell Hilbert/同点双张量及−3/8回返；零中心仍零，所有偏移/共轭/prime-to-p因子保全。
-§§49–51原signed升层首惯性与秩零X杯在新增ℓ非零；一次p成本回旧H²自由方向。全部真实辅助评价张成D∨，把它们强行共同因子化到一线已等价加入dimD≤1，未付。
-§§52–56原三二点F给W/Hom射线；Miller真4U端点及完整ℓ轨保。Zℓ(Xᶜ)在π有限非零、β严格0；Weston原H¹(K,L)=Fp w，signed首差精确为uℓ[Zℓ(W)−locβZℓ/locβw·w]，不是原H²秩界。
+R1078已推§§1–37、§§41–60；§§38–40原字节冻结待执行器，不能假登记。[第二框卷](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)至§56已近限，不再加。
+§§41–48保原89 type、两第二框、秩零伙伴、真Mordell/Hilbert和−3/8回返。§§49–51原signed首惯性、真X杯在新ℓ非零，一次p成本回旧H²；实际评价张成D∨，共同因子化一线仍未付。§§52–56真F/Hom射线、Miller4U完整边、Zℓ(Xᶜ)在πfinite非零/βstrict零及signed首差唯一旧补偿；其一维Hom空间不代原H²上界。
 
-[整Picard续卷](results/R1078-original-picard-cup-and-tate-shifted-return.md)：
-- §57 b⁰=w∪x泛纤维零，整类=[Norm C]⊗ζp。局部Hilbert零不能代Pic/p零。
-- §58真实全轴y积比=μ₆(β/π)³，端杯第二槽平凡部分−12u_(1,2)∪κ(β/π)，实际一动机将d(−1)返回d；其它角未删，原坏到负Tate类未付。
-- §59 对每个原严格P所切J/M，原杯评价零⇔X∈Norm_(NJ/M)(NJ)×。已付全部局部分解、整除子和循环Hasse论证；继续同一X的真正全局范数障碍/整Picard生成性。
+[Picard续卷](results/R1078-original-picard-cup-and-tate-shifted-return.md)：
+- §57 b⁰=w∪x泛纤维零，整类=[Norm C]⊗ζp；局部零不能抹Pic/p。
+- §58真全轴y积比=μ₆(β/π)³，第二槽平凡部−12u12∪κ(β/π)由实际一动机从d(−1)回d；其它角保全。
+- §59每个原strict P切出的J/M未分歧且Σ全裂，〈b⁰,P〉=0恰同一X是NJ/M全局范数；已付完整除子/Artin/循环Hasse。
+- §60同一两槽[p]推前紧类z₀raw=−(2/3)Uβraw。SS1991勘误唯一反演、N²/整moment、一次p、六真实平移1/6均已付；Uβ按正向两轴全O标签，含D另乘真实dπ(D)≡p−1，JLK原整体单位仍保。正回旧Robert主圆分特化，不再作独立modp²非零门。
 
-**§60真实Eisenstein返回已付**：原[p]推前紧类z₀raw=−(2/3)Uβraw，Uβ按正向(A,B)、完整O标签定义。SS1991勘误的唯一反演、Kings的N²/整moment、一次p及原六平移1/6均核准；含D时另乘实际dπ(D)≡p−1，不把它设1。§2.2 JLK整体单位仍保。此处正回旧I³的原β主圆分特化，不再将其模p²必要零作新非零门；继续§59 Picard/双范数。
+当前继续同一X的真正双范数/整Picard障碍；新的split λ旧H²、Heisenberg与完整两框稿尚在核，尤其bad到实际cup的containment未付，不能提前据其满检测得秩界。
 
-## 固定 389a1：全 Cartan 与真分歧 CM
+## 固定389：全Cartan与分歧CM
 
-[R1079原卷](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)§§1–17保原两父、全Hecke、属差/无权和、两负升层、真实p仿射晶体型。§13指定属差单位仅H₀−H₁；§14 H₀+H₁是指定w=z_(1,r)(q₁)^+的评价，w非零仍缺。§15实际OF·OK导子√5、类数二不能合父。§16杀管常数，§17完整四元壳及p型保全。
+[R1079原卷](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)§§1–17保全两父/Hecke/属差、真实p仿射晶体及四元壳。§13指定H₀−H₁单位，§14 H₀+H₁是指定w的评价，w非零未付；§15真实OF·OK导子√5与类数二不可并父。
 
-[全Cartan续卷](results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)：
-- §§18–20 原F=ΣjP_j下降紧Y上的E[pᵇ]扭体，满θ_b及双负Hecke；真B_b/λ_b和所有局部像精确等于原改q横截条件。指定有理父迹的λ非整除性仍缺，任意MW或满θ不代替。
-- §§21–22 真三元格/全无向CM除子在自由MW格成权3/2级数；同型Rankin–Cohen、q Fourier与Katz小权核给全pᵇ饱和，原坏杀全部D/标，包括p分歧。
-- §23 K=Q√−p直接付p有限条件、正负联合Chebot及新ℓ真实奇异读数；原坏杀c(qr)，P(qr)∈pE(H_qr)在局部迹前成立。
-- §24 真全环类双对数=原P模p；Qp²(√−p)反迹消锚得f389/D_x全矩。实际Ξ(a)、全部同源和原norm使坏⇒指定p位v_(ζp−1)(完整χqχr周期)>2。某个周期恰二仍缺，不将原L归一中的Gauss/分歧因子视为单位。
-- §25 保满阶正类和负类实际阶，完整双导数点∈pᵇE(H_qr)对所有b；q,r随b变，不能令固定周期趋零。
+[Cartan续卷](results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)：
+- §§18–20每层满θ_b、真核商B_b/λ_b及全部局部像等于原改q横截条件；原c_b(q)=δλ(指定有理全父迹)，指定迹非整除仍缺。
+- §§21–22真三元格/双负标CM除子先在自由MW格成weight3/2级数；RC、q Fourier及Katz小权核付p饱和，坏杀全部D/标/层，包括p分歧。
+- §23 K=Q√−p直接付p有限、正负联合Cheb及新ℓ真奇异读数，坏⇒c(qr)=0、P(qr)∈pE(Hqr)，在local trace之前。
+- §24完整环类双log=P模p；Qp²(√−p)反迹消公共锚给f389/𝒟_x全矩，真Ξ及全部同源范数给坏⇒指定v_(ζp−1)(完整χqχr周期)>2。周期恰二尚缺。
+- §25保可除Sel满阶正类/负类实际阶、完整p^{b+1}像，坏使每层P_b(qr)∈pᵇE(Hqr)；q,r随b变，不令固定周期趋零。
 
-局部字典本身非零同样适用于rank4；必须补389专有非零。当前研究真高Taylor/临界权与秩零扭的完整周期，不能手插一个Hasse或genus角。
+geometry新稿：真实weight4线性Brandt母、balanced symbol、同p-new原显式水平母与完整CM比较仍待根审；Dirichlet Wp carry在ramified CM轨为0，不作同一角。已构造复jet并承认其不付指定p首格，停止继续堆复消项，转真环类代数非零/全迹。裸局部非零也适用于rank4，须保389专有输入。
 
-## 中央新路及其它未闭门
+## 其它原输入与冻结门
 
-中央代理研究Marannino真实惰性高权对角类，固定389、K=−43，保持所有整Det/CM腿/socle和真实辅助Frobenius图。已识别多项自动补消；原全局底类非零及ES的整残余Sel界仍未付，不能用Cor3.34的Qp维一代模p上界。[Huang局部排除](notes/2026-11-29-squarefree-triple-product-local-exclusion.md)已证平方自由三重积无原E17次商。
-R1073固定N/N′/N5跨p非零已付，但原坏到完整母零未付；Q非群态。R1076原负二/Soulé回Robert桥未付，R1074/1075固定有限族同样欠真Robert桥。原九阶Jacobi不拼不同射线/权。R37误j、R39日志独立、R40用MW高度代Sha、R290/R757同权平方、R1052旧Kriz均照此前更正关闭。
+E17:y²=x³+17 rank2，原θ、完整103²−103[g103]保。s=2+t，strict余秩s−1，坏时t正偶；BU仅给原GKS完整系数截断零，非I³H¹。R1067§112惰性t≤min(v(m_p)−1,v(m_{p²+p−1})−1,v(m_{p²}))；ordinary ap≠1时t≤v(m_p)−1。坏迫密度一p的同一m_p∈p³，尚未排。
+R295已推至§56、§§58–76，§57待原字节；R303给2+corankSha≤2ordJ，原S的有理J′≠0足够。[原S续卷](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)92771B，新实质证明另卷。低极/Cartier全[a]窗坍缩不重做。
+E63及E12348严格解析rank2；R1077至§47保全双二次角色、七图、真实两普通补偿和同一L″>0。[续卷](results/R1077-e63-biquadratic-cocycles-and-integral-anti-moments.md)；复增长不代原p进混合二阶。
+R1073固定N/N′/N5跨p非零已付，bad到完整母零未付；Q非群态。R1074/75固定rank≥2有限族、R1076负二/Soulé均欠原Robert桥。R37误j、R39日志独立、R40以MW高度代Sha、R290/R757同权平方及R1052旧Kriz更正均保。[Huang局部排除](notes/2026-11-29-squarefree-triple-product-local-exclusion.md)已付平方自由三重积无原E17次商，不影响389新路。
 
-## 原 native 生产
+## 原native v22生产
 
-[v22记录](notes/2026-11-29-original-krylov-native-v22.md)。v21原生产run46220094927/job141212618922于09:13:32超21000s/124，306父返回、boundary96/306，非OOM且未PASS。
-v22 software源86535e20039ca1e87086c926286cc2adbd9b7a47/run46264245823/job141350525537真实PASS，根核五对RESULT/SHA及完整attached；只证软件。
-原生产source53100ada5da2c29b1e03ce5fa06b10dc87590a3f/run46267290603/job141360000052，13:25:07开始计算，17:51:45根核仍in_progress，完整生产日志尚未取得，不称PASS、不重复启动。13:23账户14库共11未完成job，加一12≤20后只启动一次；新启动前需刷新全账户额度。
-保112/103/software全部hash、G14先行、两底层hook、306 B/H/Y/X、8投影、多乘数、postideal和四端点。全部原域shadow只给固定系数ℓ的AJ门，r变并非p变；即使生产PASS也不完成主目标。
+[v22记录](notes/2026-11-29-original-krylov-native-v22.md)。软件源86535e20039ca1e87086c926286cc2adbd9b7a47/run46264245823/job141350525537实际PASS，根核完整日志、五对RESULT/SHA；只证软件。
+原生产source53100ada5da2c29b1e03ce5fa06b10dc87590a3f/run46267290603/job141360000052，13:25:07计算开始，**17:51:45根查仍in_progress**，完整生产日志未得，不称PASS、不重复启动。21000s名义至19:15:07；终止后读完整回执再决定。13:23额度14库11未完成，加一12≤20；新启动前重新核全账户。
+112/103/software hash、G14先行、两hook、306 B/H/Y/X、8投影、多乘数、postideal/四端点均保。固定系数ℓ的原AJ shadow中r变≠无穷p；生产PASS也非主目标。

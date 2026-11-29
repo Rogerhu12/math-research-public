@@ -248,3 +248,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 - **R1078 §60 已证明**：原两槽符号经全部Miller修边及真实[p]推前得到紧类；SS勘误要求的唯一反演、N²及整moment的一次p成本完整核准。在明定正向两轴/全标签规范下，z₀raw=−(2/3)Uβraw，含辅助D时另乘其实际单位dπ(D)。这是原Robert源的主圆分特化，非独立跨p非零输入。 [全文](../results/R1078-original-picard-cup-and-tate-shifted-return.md)。
+
+
+- **两split有限Sel桥已证明**：对固定389a1及K=−43的原Marannino兼容整系统，底类modp非零推出通常strict Sel维数≤1，进而通常全Sha[p∞]=0。实际四层1,q,t,qt、q的p³及t的p²精度、全部共轭位和整Shapiro均已支付；尚未证明原底类对无穷p非零。 [完整证明](2026-11-29-two-split-euler-system-residual-selmer.md)。

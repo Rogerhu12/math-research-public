@@ -51,7 +51,7 @@ R1079§§18–22已给满Cartan扭体、实际核商λ、所有局部条件及�
 
 R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返回及两槽紧类的真实Eisenstein比较。两槽z₀raw精确回原β Robert主圆分特化（−2/3，含D另乘真单位），因此其modp²零不是新非零门。继续§59同一X的完整全局双范数障碍、整Picard生成性及真正旧H²读数。
 
-中央方向停止已坍缩的低极/Cartier窗；Marannino的真实高权惰性对角类尝试跨权残余匹配原389。必须保全部整projector和Selmer局部条件；Qp维一或首q读数不能代模p本原性。
+中央方向的两split有限Sel桥已付：指定原Marannino底类modp非零⇒固定389通常全Sha[p∞]=0。继续原43 CM格、全部三腿/标记和完整Frobenius迹的非零；任意socle向量或单项图非零仍不代原底类。
 
 ## 新排除：平方自由三重积的原17局部型
 
@@ -64,3 +64,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 **R1078 §59 已证明**：每个原严格P给真实未分歧且Σ分裂的J/M；原Picard杯评价为零恰当且仅当同一X是NJ/M的全局范数。直接用实际理想类、Chebotarev及循环Hasse范数证明，不将处处局部范数或S单位范数混入。 [全文](results/R1078-original-picard-cup-and-tate-shifted-return.md)。
 
 **R1078 §60 已证明**：原两槽符号经全部Miller修边及真实[p]推前得到紧类；SS勘误要求的唯一反演、N²及整moment的一次p成本完整核准。在明定正向两轴/全标签规范下，z₀raw=−(2/3)Uβraw，含辅助D时另乘其实际单位dπ(D)。这是原Robert源的主圆分特化，非独立跨p非零输入。 [全文](results/R1078-original-picard-cup-and-tate-shifted-return.md)。
+
+
+**两split有限Sel桥已证明**：对固定389a1及K=−43的原Marannino兼容整系统，底类modp非零推出通常strict Sel维数≤1，进而通常全Sha[p∞]=0。实际四层1,q,t,qt、q的p³及t的p²精度、全部共轭位和整Shapiro均已支付；尚未证明原底类对无穷p非零。 [完整证明](notes/2026-11-29-two-split-euler-system-residual-selmer.md)。
