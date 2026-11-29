@@ -494,3 +494,7 @@
 ## R850：两整个真压缩帽及平唇的双向法球
 
 [完整证明](R850-the-two-entire-compressing-cap-disks-and-both-signed-normal-balls.md)：原R846同一个g/全相位再加两整帽disk与全部.006平唇；真实凸腰/任意帽高/两帽/全端头之间全部有向法球对均支付r=.1821>.03D。不是只有帽走廊，也不冒切边conormal；还缺四曲卷肩、两中央非平台段及其所有对。按真实外平行边界估计曲帽对整腰的误差，入凸腰的中心用两整侧段切球的凸包支付。
+
+## Run83：全局正密度与真实物理弧长的完整闭 torus
+
+[完整源参任务](../notes/2026-11-29-run83-global-positive-density-and-two-remaining-physical-gram-rows.md)：21科学输入，三族原18stage/三冻结17/33/65/三69相7网；大词全局三向端矩、固定物理l的原JVP/transpose、同F0两余Gram。预约曲率缩因真实返回、不剪真实目标；R851全宏观与实际有限积分/端根及未付全reach分列。
