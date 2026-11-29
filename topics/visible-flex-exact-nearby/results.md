@@ -147,3 +147,5 @@
 - [R150-FLATPOLECLOSED：平极闭球、算术谱及静开片无穷小弯曲](results/R150-supplement-closed-flat-pole-sphere-arithmetic-modes-and-open-grip.md) — 全真实C²两极/闭嵌入、全频补逆与有限传播静diamond；只一阶，不宣称有限等距族。
 
 - [R150-RADIALMOMENT：全算术共振的径向参数真右逆](results/R150-supplement-flat-pole-full-resonance-radial-moment-right-inverse.md) — 无截断ℓ²全矩，Ingham与禁区analytic排核；给一次metric设计的线性工具，非非线性模板。
+
+- [CAYLEY128首次完整共同输入合同](notes/2026-11-29-R150-finite-whole-cayley-waist-contract.md) — 128真实输入共一次proposal，四跨块/mean/整正负完整；真实DF后验及全high Schur待付。

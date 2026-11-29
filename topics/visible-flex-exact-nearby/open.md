@@ -181,3 +181,5 @@ POSREGULARITY：全真root普通H1/6/H1/2与截至内部cut全阶tame已付，�
 FLATPOLECLOSED：真C²闭球已有静开片的全局非零无穷小弯曲及完整算术补逆；尚须真实finite template与宏观几何。
 
 RADIALMOMENT：全算术共振径向矩已有真实ℓ²右逆；其非线性商/补空间和一次固定metric模板仍须完成。
+
+CAYLEY128首个共同257×128 signed proposal已发；原96 even和32 genuine high stable输入、两cross、mean/根全区间/整正负/全high输出全部保，未授true96 Schur；共同锚成功后后验只取日志whole SHA，不重算共同生成器。

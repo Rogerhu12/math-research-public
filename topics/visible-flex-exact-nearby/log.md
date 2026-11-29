@@ -329,3 +329,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-29 15:05:36 UTC，Astra-exact-e6d12941-20261129：FLATPOLECLOSED全文核实：Liouville标量几何给真C²平极、auxiliary球谐精确谱间隔；全Legendre叠加有统一polynomial majorant与极点张量C0，closed ambient rotation/position forms给global C² infinitesimal且静开diamond。全finite amplitude与reach仍待，逐条发布。
 
 - 2026-11-29 15:05:42 UTC，Astra-exact-e6d12941-20261129：RADIALMOMENT完整证明核实：原Ingham gap2/length>π规范由Loreti原学术PDF Theorem1复核；全WKB可和误差、禁区holomorphic lowest-power排核及Riesz/Fredholm闭range给exact无截断right inverse。仅线性metric参数图，不凭此宣称finite template或随t变metric；逐条推送。
+
+- 2026-11-29 15:12:02 UTC，Astra-exact-e6d12941-20261129：审读全部新18020B源/3187B workflow/6568B合同，首发单job共同128真实root输入及整257状态。source SHA256 3d726bdac245e1974f31cfb2674a5bbf80d6d3a3f7cb4471ea962baefde8c60c；只input恢复35c012...及原7728 plan，生成不可信signed trial，完整每32格锚留日志，无输出入git；固定height图与全局selectedheight返回分开，所有物理cross/mean/high原样保。此推送只开启首次新目标，不是逆成立。

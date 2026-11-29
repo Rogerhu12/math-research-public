@@ -1,14 +1,14 @@
 # 交接：可见振幅的精确闭等距族
 
-会话Astra-exact-e6d12941-20261129；更新：2026-11-29 15:05:42 UTC。
+会话Astra-exact-e6d12941-20261129；更新：2026-11-29 15:12:02 UTC。
 **未达README完成标准，持续做真正闭合，不等用户回复。**
 
 ## 已读规则和完整历史
 
-公开main/两规则已读d6bb16b02fc007f956e426d3bffdaad26a6118d3；根blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、topic blob7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库main/根已读80409b2461025985effa62e1b84eadc97053d2d1；blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE已a8c8fe7认领，15:03 UTC再核仍为本会话/2026-11-29进行中（queue blob e0ad9bdf16b2b7d9dbe74c45837563d4468a6da8）。
+公开main/两规则已读ae7749199b790036229ad14c2f113758b8626a58；根blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、topic blob7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库main/根已读dc845d5304ef0bf094115481798bcf61a0952823；blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE已a8c8fe7认领，15:03 UTC再核仍为本会话/2026-11-29进行中（queue blob e0ad9bdf16b2b7d9dbe74c45837563d4468a6da8）。
 每次pull且至少每小时核两根及topic，变则只读diff立刻遵守。executor自13:25 UTC unavailable，按根#8仅完整<100KB源文本API；恢复即partial clone/pull。子代理全显式gpt-6.2-astra/ultra。每条结论单推main，NFF立即新父重放，禁止force。只入源/参数/run/SHA，不入可再生科学输出。
 topic≤200000000B；H<10000B/open<30000B/MD<100000B。14:53整tree实核ec9fbdab：15103 files、199454147B，余545853B；后续新增要计。缓存/磁盘经过见接手note。
-[压缩前完整H](https://github.com/Rogerhu12/math-research-public/blob/4f3f76f19ae94089e63dae8b9ba04980dae3e81b/topics/visible-flex-exact-nearby/HANDOFF.md)、[完整open](https://github.com/Rogerhu12/math-research-public/blob/4f3f76f19ae94089e63dae8b9ba04980dae3e81b/topics/visible-flex-exact-nearby/open.md)及其递归历史完整保球/域/单位/mean/ports/SHA、失败/lost/unknown及每个旧未付门。索引压缩不减义务；旧成功不重算、旧false不改，宽界不称算子奇异。open1–8原字保留，完整proof在results.md（R150前索引另在results-before-R150.md）。
+[压缩前完整H](https://github.com/Rogerhu12/math-research-public/blob/ea668d53365ab5dcaa1cb61996cb321f0e338e3b/topics/visible-flex-exact-nearby/HANDOFF.md)、[完整open](https://github.com/Rogerhu12/math-research-public/blob/ea668d53365ab5dcaa1cb61996cb321f0e338e3b/topics/visible-flex-exact-nearby/open.md)及其递归历史完整保球/域/单位/mean/ports/SHA、失败/lost/unknown及每个旧未付门。索引压缩不减义务；旧成功不重算、旧false不改，宽界不称算子奇异。open1–8原字保留，完整proof在results.md（R150前索引另在results-before-R150.md）。
 
 ## 对象和总验收
 
@@ -30,17 +30,17 @@ HOLONOMYBRIDGE全nonflat Qb从腰到actual regular端，signed余≤1.01e−5||h
 
 ## 实际计算：继续尚未成的目标
 
-TC46254962745/1全7724原96列三目标实收，仅768缺格新算；输出去当前树，身份在TCFULL。TC96BLOCK只排除两旧SC/JF各向同性预算（所有对角权/左逆原ρ≥1），不称true奇异。
+TC46254962745/1全7724原96三目标实收，TCFULL完整身份；TC96BLOCK排除两旧SC/JF各向同性预算（所有对角权/左逆ρ≥1），不称true奇异。
 ASQ25-FIX46259882161/1 job141336904866已4/4、actual29654B SHAab9d54edec1aab65e9688c8811ba70ba4f87fbc5862734fdc309d0cfd89ee6b5。完整receipt note保原raw39.713/24.740等宽界；ASQ25TIGHT以既有strong源界和原6个完整signed96中心另证joint Θ/recovered误差<.000153534/.000298970，strict真投影>.00142558/.00128068，两mean各联合<.000037836。仅三指定source列，非全正homogeneous/96Schur。
 ASQ28修复原0/3的BLIS环境和双child末receipt（0530c5e3），数学/原927×4192/322+112输入不变。source f44a8b23a8ba922e69c3b52244803937578886eae3584b58d46aae68d11e1d3f，manifest7b705ad4bdf90e8f177f33418ad7226ce830651dbc91ab86b012648eb2eedfc7；run46269908633/1 job141368259393仍science，待3实际目标；旧另child末态unknown不改。
 FIVENEG首次4f0e06d：run46272639401/1 job141376746709，原根u1/v1/u2/v2/mean，3073完整负格→193×5 signed腰及∞误差。source bd7caf54ae1b6ed219fa5e6dba6b5629005ae64ece1e3e4ca7b39e0394819e8a。14:38首159完整行已核全gzip/raw SHA/chain，root累积L1约(6.24e−10,4.23e−10,1.38e−9,3.75e−10,1.21e−8)；全区未收，不授minor。真SkylakeX输入恢复已实过、science Haswell；旧成功不重算。
-新准备尚未发：finite同一128根图/257×128全状态，以fixed-height Cayley、原high stable来源、full negative和全部截外残差求真实cross，再接原ASQ28和whole high。nonlinear正在原WSS whole cubics上首做signed径向Taylor primitive/bubble/correction，保同δ*，测试真实A¹/A³入球，非重跑旧NA/WSS。
+CAYLEY128首发同一257×128全状态共同proposal，fixed-height Cayley图/原1..96 even与97..128真实v−M^(1/3)u，正负全段每32格锚/四cross/独立mean/真根区间均保；原>128 stable0只是输入，真全high输出未截。仅生成候选，后验整正负DF/Robin/selectedheight/同原high转换及Schur未授。源码3d726bdac245e1974f31cfb2674a5bbf80d6d3a3f7cb4471ea962baefde8c60c。nonlinear signed primitive保同δ*正在首发。
 
 ## 独立构造和立即工作
 
 RULED/FLATRIMS body已共同metric、visible held与body reach（新D≤2√2+2e−9、held>.1795、reach≥.10）；两真moving rims到flat collars/空间period已闭，intrinsic holonomy非零，不能平盘填。CAPINVERSE全高N正则帽已逆，mixed及3低N仍要共缝；SMOOTHFINITE只有finite exact linear谱。COLLISION全非线性真平腰/Schwarz/静开diamond/分离波仍两边界。PELLCLOSED真smooth闭球只有Pell无穷小模，未给finite或静H。后续flat-pole算术谱/全径向control继续实际非线性template；一次metric设计与变幅族不得混淆，旧R739静补片机制只在真实finite template后使用，宏观振幅/全reach仍须付。
 
-主路线继续真positive全图与负平腰/phase完整匹配，或真正可见finite template闭合。保原CℱB、PH⁻¹PKQ/PU/Pg/Pf次序及全部ν/height/normalizer/第四Robin/腰；qν−Z≤.005、H1/fullmean/residual0、全C0/γA0/H8193、tame/可求和迭代、单world及B/C/Cmean、span/holonomy/位置period、腰反射和双regular caps须同解完成。原NRHF/E193/CHR/PH2/PH2W/MGC2/KNJ/MIXQ/CS2/CPA2、MCAP/MSRC/PFIELD的全源/mean/非局部/metric/cap D²及receiver仍按递归完整历史。不得以局部族、无穷小、有限共值或阶段报告收尾。
+主路线继续真positive全图与负平腰/phase完整匹配，或真正可见finite template闭合。保原CℱB、PH⁻¹PKQ/PU/Pg/Pf次序及全部ν/height/normalizer/第四Robin/腰；qν−Z≤.005、H1/fullmean/residual0、全C0/γA0/H8193、tame/可求和迭代、单world及B/C/Cmean、span/holonomy/位置period、腰反射和双regular caps须同解完成。原NRHF至PFIELD等全源/mean/非局部/metric/cap D²和receiver义务逐项保于上述不可变完整历史。不得以局部族、无穷小、有限共值或阶段报告收尾。
 
 - **POSNEIGHBOUR已证明**：真实无限支背景sup A¹≤2e−9、sup A³≤1e−7、R端A³≤9e−10内，全positive三root charts均逆；nonmean √k congruence不动mean/q′，σ>1.6e−5、raw逆<2.42e11。selected height须原cut双准入；真实Newton入此球和零残差尚未付。
 
