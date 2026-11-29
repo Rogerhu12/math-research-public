@@ -289,7 +289,7 @@ function waistBounds(z){
  const axes=[1n,-1n].map(s=>{let v=0n;for(let j=0;j<G.a[0].length;j++)v+=G.a[0][j]*(s<0n&&(j-G.m)%2!==0?-1n:1n);return floor(absolute(v-G.den)*UNIT,G.den);});
  return {minimumWarpOverT:Number(fm)/Number(UNIT),gram:Number(e)/Number(UNIT),K:Number(curv)/Number(UNIT),W:Number(support)/Number(UNIT),
   norm:Number(sqrtUpper(W[1]))/Number(UNIT),radii:radii.map(q=>q.map(v=>Number(v)/Number(UNIT))),axisLower:axes.map(v=>Number(v)/Number(UNIT)),
-  gates:{warp:fm>rr(99,100)[1],gram:e<rr(2,10000000)[0],K:curv<rr(2)[0],W:support>rr(9,10)[1],coarseWitness:axes.some(a=>a>rr(11164,100000000)[1]),noncircular:radii[0][0]-radii[1][1]>rr(1,25)[1]||radii[1][0]-radii[0][1]>rr(1,25)[1]}};
+  gates:{warp:fm>rr(99,100)[1],gram:e<rr(85341,1000000000000)[0],norm:sqrtUpper(W[1])<rr(1484,1000)[0],K:curv<rr(2)[0],W:support>rr(9,10)[1],coarseWitness:axes.some(a=>a>rr(11164,100000000)[1]),noncircular:radii[0][0]-radii[1][1]>rr(1,25)[1]||radii[1][0]-radii[0][1]>rr(1,25)[1]}};
 }
 
 function replay(){const ch=waistTrace(r327Meridian(768),128);let p=null,d;
@@ -307,7 +307,7 @@ function main(argv){
   expected={fine:'20c7647bf53efcf89f3b87f278737d4748d1695ee397433a17e78feb469fca7f',coarse:'89600ce521ebdd7ce5d154d924857c430b1231c72da4093fd02153c740c83c69',knots:'e3e32026e25599728bcf4621394b48689959538fe1916ea1b168fe5aadbbe095',metricProxy:'293f3edebf0cf0363a84e0780266c34c50e030326166d85e050898700bd658e7'},
   same=Object.keys(expected).every(k=>identity[k]===expected[k]),transfer=referenceMismatch(fine,p),waist=waistBounds(fine),witness=waistBounds(coarse);
  console.log(JSON.stringify({stage:'actual-input',identity,historicalEqual:same,Y:p.Y,S:fine.S,spans:fine.ks.length-1,transfer,waist,witness}));
- let ok=Object.values(transfer.gates).every(Boolean)&&waist.gates.warp&&waist.gates.gram&&waist.gates.K&&waist.gates.W&&waist.gates.noncircular&&witness.gates.coarseWitness;
+ let ok=Object.values(transfer.gates).every(Boolean)&&waist.gates.warp&&waist.gates.gram&&waist.gates.norm&&waist.gates.K&&waist.gates.W&&waist.gates.noncircular&&witness.gates.coarseWitness;
  const first=Number(get('--start')||0),stop=Math.min(fine.ks.length-1,Number(get('--stop')||fine.ks.length-1));if(first<0||stop<=first||!Number.isInteger(first)||!Number.isInteger(stop))throw Error('Bad span interval');
  for(let j=first;j<stop;j+=12){const q=certifyLiteral(fine,{start:j,end:Math.min(j+12,stop)});
   ok=ok&&Object.values(q.gates).every(Boolean);console.log(JSON.stringify({stage:'full-span-block',begin:j,...q}));}
