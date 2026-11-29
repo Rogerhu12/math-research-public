@@ -48,3 +48,4 @@ R777全30/21输入及R774/49/40/46/48/R769/R771终态保全；33–35取消、41
 <!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull 2473cb1fefbd1e864061d43cf45a24bd057acd88
 <!--run67-longitude-transport-->67 [实测](notes/run67-longitude-transport-46202078993-1.json) 双README真pull f668bd60199f70f4e7e63acd17297433ef643df0
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull 4617833e870a5e9b15acc1dc0a3d22e2315a4ccb
+<!--run70-global-codazzi-stress-->70 [实测](notes/run70-global-codazzi-stress-46205636636-1.json) 双README真pull 4a15119d0fd9f49bb54affa5c5ddcb68e9a1df8c
