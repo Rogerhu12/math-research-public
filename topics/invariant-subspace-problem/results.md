@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **已证明／n=Q0原T基全mean恢复及h、kappa、f单位** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-zero-D-quadratic-moment-original-recovery-and-kappa-unit.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-zero-D-quadratic-moment-original-recovery-and-kappa-unit.md)：Gramdet−W直接付真基，完整D交叉给K/C两式，h0用λ²与3λ+1保nil返1；κ0实际完整N/P和同m给三余系数，显式常数192322。只该面付h/κ/f，零程序，余两参仍开。
+
 - **首次登记／唯一半权完整五原种子二十列与泛χ普通覆盖** — [2026-11-29-essential-four-unit-four-unique-half-five-original-seeds-whole-quartic-generic-chi-cover-first-8542-input.md](notes/2026-11-29-essential-four-unit-four-unique-half-five-original-seeds-whole-quartic-generic-chi-cover-first-8542-input.md)：源1db903f9/16633B，最终输入08e75cf6/11626B；全3外围、原一矩、完整Nw的20列先成，120s/1GiB，固定1再旧unit四次，末六原完整回纯χcover，不含因式/常数域尾，尚0次数学。
 
 - **已证明／唯一2+2条件商的两真参数及四个完整原节点多项式** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-balanced-two-parameter-four-original-node-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-balanced-two-parameter-four-original-node-model.md)：已付h/k后X=1/A、t=hkZ/(X−16)覆盖全余面；真实行P/N和全τN给4条显式QQ[X,t]来源，两组实际点全部保，交换尺度符号完整；W0全原单位。0执行，未宣四式充分或整面空。
