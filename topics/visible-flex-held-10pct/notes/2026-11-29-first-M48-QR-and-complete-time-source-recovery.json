@@ -1,0 +1,21 @@
+{
+  "schema": "held10_complete_original_recovery_increment_v12",
+  "completion_receipt": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/library-preservation-first-M48-QR-time-sources-20261129-a/completed-saving-receipt.json",
+    "sha256": "3bdcc32feb05a987567d1ef6f46a7cfccdbbafb43082106bbc5530c3f216beb6",
+    "bytes": 671
+  },
+  "completed_utc": "2026-11-29T04:34:48.363133+00:00",
+  "actual_creates_succeeded": 14,
+  "new_original_count": 13,
+  "new_original_bytes": 1931933,
+  "all_new_original_and_uploaded_copy_hashes_verified": true,
+  "actual_index_version": 12,
+  "prior_338_mappings_unchanged": true,
+  "total_original_count": 351,
+  "total_original_bytes": 97574809,
+  "index_sha256": "cc2a63dc4d758f8d73d004f6dd9609cffd6df33eb7301e5cebbfdcba99ec90c5",
+  "index_replacement_receipt_sha256": "9daa4c9fad0341eb86bde45467ae4591b53e9cd9664a2bd1545080018e6b630c",
+  "manifest_sha256": "68a059e94653a07841bbceec48ec4db5b19ae7be6297cd1144abd1e9a00c099f",
+  "all_local_metadata_applied": true
+}
