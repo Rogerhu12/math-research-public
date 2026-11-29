@@ -445,3 +445,7 @@
 ### R937 补充：四个真实空间标记圆给严格刚体商正号（2026-11-29）
 
 [完整证明](results/R937-four-physical-circles-and-strict-Euclidean-noncongruence.md)：四个不同 $C^{2,\gamma}$ 阈值圈确为原stationary cap中的Euclidean圆，其四非共面圆心逐一固定，排除一切非恒等环境刚体。对其余部分 $C^{2,1}$ 的真实嵌入且已证明正 held Hausdorff 的候选，严格 $\delta_E>0$；不以网格观测代替这些前提，量化惯量界另列。
+
+### R939：短分离纬圈、reach 和两侧大圆盘（2026-11-29）
+
+[完整证明](results/R939-short-separating-latitudes-reach-and-two-large-caps.md)：圈长 $L$、reach $\tau$、两侧集合直径 $h$ 必有 $L/(3\sqrt3)\ge\tau$ 或 $(1/2+2/(3\sqrt3))L\ge h$。三弧填盘、最近点投影与二点补球面的拓扑给出全C²、容差稳定的门；在R937真实两圆盘下，若同一目标某纬的 $G\le.003$，则 $10^{-6}$ 也不可能。原浮点峰提示该问题，具体解析目标的单点有向上包另付，未把浮点观测作严格排除。

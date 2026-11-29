@@ -1,0 +1,72 @@
+{
+  "schema": "R931-recovered-failed-physical-state-and-canonical-material-labels",
+  "shared_scientific_request": "topics/visible-flex-new-mechanism/computations/request-r929-immediate-joint-search-on-the-broad-shoulders-20261129.json",
+  "shared_request_sha256": "1d8d79c07444e3b5851d846e21385cc8c2497d9d0d0598a02d4a09c2cad626d9",
+  "public_controls": {
+    "whole": {
+      "run_id": 46314024208,
+      "job_id": 141506646962,
+      "head_sha": "853fc1e46945cd070cf5de6f4ec563fbdcda1908",
+      "naturally_completed_at": "2026-11-29T21:47:27Z",
+      "expected_conclusion": "success",
+      "artifact_id": 15331396002,
+      "artifact_bytes": 20845,
+      "artifact_sha256": "055f1776b239d2f9dd6827df79e0fbc8ac3721a3bdef5489485637f47f862e0f"
+    },
+    "request_path": "topics/visible-flex-new-mechanism/computations/request-r931-first-public-ninety-exact-controls-20261129.json",
+    "input_path": "topics/visible-flex-new-mechanism/computations/r931-public-ninety-controls-exact-rational-inputs-20261129.json",
+    "endpoint_path": "topics/visible-flex-new-mechanism/computations/r931-first-public90-complete-exact-certificate-20261129.json"
+  },
+  "source_sha256": {
+    "topics/visible-flex-new-mechanism/scripts/r931_alternating_two_mode_spatial_bridge_and_positive_clock.py": "1f6962a45254fcb6cbca7af644b9e685fcf7366135ceef28955e80621102efd0",
+    "topics/visible-flex-new-mechanism/scripts/r931_all_sampled_forward_and_reverse_marked_sphere_contacts.py": "386bcd742f50d5bae54ffd221f1d0142524c1467167422d3393eba715d27204b",
+    "topics/visible-flex-new-mechanism/scripts/r931_registered_alternating_bridge_and_two_remaining_shoulders.py": "a12ec73af75e2770368ba0ce94d3396055547bbfdaac650d9ccd36eacfb1fee4",
+    "topics/visible-flex-new-mechanism/scripts/r931_two_grid_signed_arch_physical_variations.py": "69b335e2eae8ce66e55fdd204b2ac43f3ced593a7c0c023af02ca4341ba821ca",
+    "topics/visible-flex-new-mechanism/scripts/r931_receive_official_control_table_and_first_public_costs.py": "fe55d71f08726dc0515c354e3e04f80016a79ef7fbbf37c4ff5133236dd85336",
+    "topics/visible-flex-new-mechanism/computations/r931-whole-alternating-arches-and-complete-joint-search-schedule-20261129.json": "a597b9fb6595db2174a4139c704d620e81f902b2f3f7b02016a2c047cc6116eb",
+    "topics/visible-flex-new-mechanism/scripts/r931_direct_registered_world_from_selected_checkpoints.py": "10f31813471ceffad8005c622da60b69b4e46e1606003473665e0629d3f1b711",
+    "topics/visible-flex-new-mechanism/scripts/r931_first_complete_operator_with_minimal_continuation.py": "b2119b61e6c017c7c7a9f1ebd5b8694b84ce7b24d040bc06f34e660090c49568",
+    "topics/visible-flex-new-mechanism/notes/2026-11-29-r931-direct-whole-bridge-seed-and-minimal-continuation.md": "2601b92dcfd1723b7c3c059b6762e766bafbd28840d89b9f61d16661ce2e66bc",
+    "topics/visible-flex-new-mechanism/computations/r893-completed-r884-and-original-r879-active-provider-20261129.json": "810909abedf56f30f70ef3d965ad7098f0084ddf2a59d7b99df9e49a8a21db1b",
+    "topics/visible-flex-new-mechanism/computations/r895-complete-R893-finite-material-and-stationary-world-provider-20261129.json": "31514fc46767ad3a88e16be2a5b541ed322a6abec57be237cda733da3e9569e2",
+    "topics/visible-flex-new-mechanism/computations/r893-actual144-entire-static-shell-and-moving-material-return-20261129.json": "c3944080e31694ef922e611c03c07957cc5d50802008353c97d834de7ab48c5c",
+    "topics/visible-flex-new-mechanism/computations/r879-completed-R861-R864-and-R877-true-material-provider-20261129.json": "d791b5111e2a44ee40ea7c82cb3c0e244f1297f1c0e40d0f6c3dc8e0fb6e02ff",
+    "topics/visible-flex-new-mechanism/computations/r879-actual106-whole-positive-clock-original-return-20261129.json": "997c4c9a79392f8b1c62f0741df4251d116716c046f8af23e482f2cd828dc9ec",
+    "topics/visible-flex-new-mechanism/computations/r857-actual29-complete-native-two-axes-and-whole-position-20261129.json": "1cfd65968e2176cead2f425fbe06351b7d49d5c8457012e0d4856a6889e7f8b3",
+    "topics/visible-flex-new-mechanism/computations/request-r931-first-public-ninety-exact-controls-20261129.json": "80148085c842244890abdaffd6c8a998ecc4d9d5909c81180739bf5e0c65d868",
+    "topics/visible-flex-new-mechanism/computations/r931-public-ninety-controls-exact-rational-inputs-20261129.json": "53a59f0468fd2f1a6616eeca20a2bcf546dd62a5548121de51828069ea62cf2e",
+    "topics/visible-flex-new-mechanism/computations/r931-first-public90-complete-exact-certificate-20261129.json": "5532177e5904e4df796fce6a691826654f8f0cd09e6ad5e547fa7d1f3447ffbc",
+    ".github/workflows/visible-r931-direct-signed-arch-physical-solve-20261129.yml": "4605be0b2d1ac379545f56833ff57c6cfa1336c7a883503e409dfd24745395bd",
+    "topics/visible-flex-new-mechanism/computations/request-r931-direct-signed-arch-physical-solve-20261129.json": "cfe9bcfedb8fa35cdefb9e649961f9b888ae401041cce5bce0b866df66a1711d",
+    ".github/workflows/visible-r931-bounded-coordinate-whole-shell-descent-20261129.yml": "d19afcb2e38e848643eb9ef3da99558d84d015d43f1eaadde9a0ef16d83e465b",
+    "topics/visible-flex-new-mechanism/scripts/r931_bounded_registered_coordinates_before_full_shell_linearization.py": "e0e92de096736c58091978da3a7c6f252fab7f5074d16efa86dbe3b9553284be",
+    "topics/visible-flex-new-mechanism/scripts/r931_all_sampled_marked_contacts_with_declared_material_identity.py": "dedca4a8c2cecc9ab0e1656c584154189cd455120692b59c979caf4b6c177289",
+    "topics/visible-flex-new-mechanism/scripts/r931_resume_bounded_search_with_declared_material_point_identities.py": "4dfb437d99cbb96891de36385c13fdab477ddc99f5b2703ccfadbc1e5f41c6f8",
+    ".github/workflows/visible-r931-bounded-search-with-true-material-point-identities-20261129.yml": "de16f7b3a8e16b19848f8687c97c2cd413d40fd4bd5785f3f1ec8d3144947969",
+    "topics/visible-flex-new-mechanism/computations/request-r931-bounded-coordinate-whole-shell-descent-20261129.json": "e83994ea1e24fa8c81f53adb276da4261400aa1d0bd1ba6e0a2e81291aa8cb96"
+  },
+  "config": "topics/visible-flex-new-mechanism/computations/r931-whole-alternating-arches-and-complete-joint-search-schedule-20261129.json",
+  "scientific_seconds": 2400,
+  "entry_point": "topics/visible-flex-new-mechanism/scripts/r931_resume_bounded_search_with_declared_material_point_identities.py",
+  "workflow": ".github/workflows/visible-r931-bounded-search-with-true-material-point-identities-20261129.yml",
+  "public_rules_read_commit": "57456d4b2376a58181b886d5140299674275f9ce",
+  "private_rules_read_commit": "d258ded3586df400063acb747598db122eaf98a4",
+  "schedule": {
+    "initial_dimension": 8,
+    "expanded_dimension": 16,
+    "phase_and_grid_validation": "same two physical models x two grids, all original shell gates, opposite surface triangles and reference diameter",
+    "acceptance": "negative analytic slope; actual sufficient decrease with fixed rows; original four-grid good() plus finite outputs",
+    "frozen_trailing_material_coordinates": 10,
+    "declared_identity": "Exact material marks determine all aliases. Distinct represented-point coincidences at complete insertion prevent trial acceptance and are saved by original labels. Partial insertions use their own complete physical geometry."
+  },
+  "starting_state": {
+    "run_id": 46320860082,
+    "head_sha": "60043e04d304056e38927a4e60213651a0f576b0",
+    "artifact_id": 15334398178,
+    "artifact_bytes": 32298,
+    "artifact_sha256": "ad5d6172936dc405bb2699fca10d2fa95f137832dc216223eff9a5db083e7059",
+    "q": "981be25a3c2473f3f00de066cc9caed059e577130e9ca452c0bf734161de63cd",
+    "previous_accepted": 0,
+    "original_method": "R931-bounded-coordinate-step-v1"
+  }
+}
