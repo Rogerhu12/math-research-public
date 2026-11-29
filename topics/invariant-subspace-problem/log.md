@@ -198,3 +198,9 @@
 - 真正闭P1⁴比例+实际中心Hankel关联，铅笔及K逆向量在每剩余点非零；逐P1 primitive下降付整个QQ2空性，不需平坦/不丢降头∞，有限型QQ极大理想覆盖全厚度。
 - 全PN u²/u³长度先付经过Z与(T,S)的U0节点边界，再用外部/活动T及双分歧排整个Z−6 pa2。数学执行0；λ整支已推e1136e50，继续Z2、S0与一般Z/(1,4)。
 - 22:55本地终端不可用，待写调用已终止且远端确认未刊本条。启用自有分支isp-8542-native-publisher-20261129-2305的课题外workflow invariant-subspace-8542-native-publisher.yml；只用runner运行时标准token、真实部分clone/pull核两README及git push/NFF重基循环，不用或存用户PAT，不执行数学。
+
+2026-11-30 07:08 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- Z2完整原稿a03ddea已全文读，根逐项手核Wronskian两层恢复、C±、两D0范数与两∞中心；一般a_tr、尺度和一次因子l保，未借Z−6结论替本支付款。
+- p13闭P1⁴比例/Sec所有有限与∞/碰撞：完整两首一二次、真实K逆中心，D+两层范数2/D−范数1，两∞D0=12；β∞B全无重根。未执行程序或选单嵌入。
+- primitive逐P1下降给QQ2整关联空；先付经过Z及(T,S)原U0节点，再完整PN u²/u³局部长度与已付外部/双分歧排整个Z2 pa2，全厚度消失。一般Z/(1,4)留开。
+- 前条Z−6已由原生runner run46321479488实际pull后推faa4b3e8；新发布继续相同真实partial pull/README检查/逐条git push，不重跑任何已成数学。

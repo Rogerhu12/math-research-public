@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Zminus6-entire-3862-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Ztwo-entire-3863-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；单半及λ=−µ全闭，2+2全局T/U，续一般J/S0；κ0必要C41/尾冻，转新真γ原支持。[unit211 Z−6整个pa(C4)=2原图闭](results/R150-appendix-unit211-Z-minus-six-active-simple-zero-projective-Sec-incidence-empty-and-entire-genus-two-exclusion.md)：活动T分歧保完整一次因子，P1_A×P1_C×P1_l×P1_[a:b]闭比例/Sec关联；p11全有限二次位置、∞及碰撞中心Hankel单位，primitive下降不需平坦。先付旧Z/T/S零值节点再用全PN u²/u³长度，完整pa2闭；Z2独立整稿待刊，一般Z/(1,4)及主ISP开。
+1. rankH4余211/1⁴；单半/λ=−µ全闭，2+2全局T/U，续一般J/S0；κ0必要C41/冻尾，转真γ原支持。[unit211 Z=2整个pa(C4)=2原图闭](results/R150-appendix-unit211-Z-two-active-simple-zero-projective-Sec-incidence-empty-and-entire-genus-two-exclusion.md)：完整P1⁴比例/Sec，p13全u²−2u−1、A²−uA+4及C±，D0两层范数2/1，两∞D0均12；primitive下降保QQ2整域与厚度，先付旧U0节点再用原PN长度。与Z−6独立整图合并，特殊两pa2完成；一般Z/(1,4)及主ISP仍开。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

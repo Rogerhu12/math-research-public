@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **整原图完成／unit211 Z=2 的完整亏格二类型** — [R150-appendix-unit211-Z-two-active-simple-zero-projective-Sec-incidence-empty-and-entire-genus-two-exclusion.md](results/R150-appendix-unit211-Z-two-active-simple-zero-projective-Sec-incidence-empty-and-entire-genus-two-exclusion.md)：blob a03ddea716049c8be4e2baba8801fc894d1a8e24，纯证明0程序；完整原P1⁴比例/Sec在p13的全部有限位置入首一u²−2u−1、A²−uA+4，C±两根原K逆中心D0范数依次3−u/1且(3−u)(1+u)=2；两∞D0均12，斜率∞B无重根。primitive下降整QQ2并保全部厚度，再全PN/准确旧零值节点与双分歧覆盖整个Z2 pa2；连独立Z−6使两个特殊整图完成。
+
 - **整原图完成／unit211 Z=−6 的完整亏格二类型** — [R150-appendix-unit211-Z-minus-six-active-simple-zero-projective-Sec-incidence-empty-and-entire-genus-two-exclusion.md](results/R150-appendix-unit211-Z-minus-six-active-simple-zero-projective-Sec-incidence-empty-and-entire-genus-two-exclusion.md)：blob710435886724555a0d5658b0b772cef54f6447f3；纯证明0程序。活动简单T完整极式H−βB=l aA²aC，真实K逆中心与全部P1⁴闭比例/Hankel关联；p11覆盖全部两二次代数、两∞/碰撞，D0范数2/10/4及∞值3/8全非零。逐P1 primitive下降付QQ2全图空，再结合全PN u²/u³及准确旧U0节点/双分歧，整个Z−6 pa2闭，全部厚度保；一般迹不改，(1,4)/一般Z仍开。
 
 - **整原图完成／λ=−µ 全分支普通单位** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-entire-lambda-minus-mu-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-entire-lambda-minus-mu-exclusion.md)：B38全域首次run46319528001/job141524166730，0.865842359秒/0/RSS49004；四完整域1⁵·1³·6·6⁴及全部12原num/den，384节点/7identity普通DAG返U f1³D²³。f1=b+1/3保持全三重；纯新恒等式2kq*=−8L0+8Le+8LD+(k−12)Lx+(3b+1)R直接付3b+1，独立全D0证书付D，最终1∈I，整个λ支闭。无额外数学执行，不外推κ C41或主ISP。
