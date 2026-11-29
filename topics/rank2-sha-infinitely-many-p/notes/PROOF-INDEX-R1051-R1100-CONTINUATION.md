@@ -877,3 +877,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R1078§23：两个相反Tate原类与同一有极父函数的真实野剪切
 
 同一两变量BU保不同逆Tate扭后专化一轴，给带a⁻¹和v⁻¹的两条真原行；六单位重排把它们归到同一个有O极父函数。完整剪切精确为两行的整组合，单个野Miller比较仍未付。 [同编号全文](../results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。
+
+### R1077§30：完整七线范数、两秩二源与全四十九盘非零角
+
+固定六条非CM七同源保全部物理字符；E63与E12348两秩二源的全49 Mellin比较、两个精确秩零参考及36本原盘非零已付。完整非零位于二次相对角，仍须真T^−2派生原O槽的比较。 [同编号全文](../results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。

@@ -416,3 +416,202 @@ Igusa 变量 t 上 ∫到 ζ 的幂为 (ζ^z−1)/z，z=0 时值0。在任一固
 (K7) 一级非原角的实际独立居民。对三个 S 作平均，所有 ℜ_(S,k) 相等。此时 B(s)=(2/3)log(−s³y(P(s)))；常数规范在 O 为0。令 Q 为真非零 β 点。对每个 d∈Δ，s(dQ)=d s_Q，log d=0 且 β(dQ)=O；因此 b(dQ) 的所有非平凡 Δ 角严格等于(2/3)log y(dQ) 的对应角。这里即使 s 的值只在当地代数完备域，log s 的整个常数被非平凡角消掉。g 的 d 亦仅取实际 β 点上的整数 d modp，投影所用 τ(d)^i 是与 β 嵌入相配的全域 μ_(p−1) 代数数。对全部充分大研究 p，e₆g(Q)≠0：固定物理 D⁶g(O) 为原 primitive ε 的一条绝对收敛 weight7 Hecke 格和（N13 同一 ζ^(6) 计算），非零，排除有限个 p 后其除6!为单位。p>7 时真 LT 物理对数为 z=s+O(s^p)：在 2 至 p−1 次由 z(βs+s^p)=βz(s) 逐次比较，首导数为一。因此 c₆=D⁶g(O)/6! 是固定数。O 中 e₆g=c₆s⁶+O(s^(p+5))，其余系数整，故首项实际占优。对 e₋₆log y(Q)，τ⁶ 是 conductor β 的非平凡字符且在 µ₆ 上平凡。对第二乘法槽单独投影。在任一相配固定复嵌入，log|y(Q)| 的 Green 差由 div y=Σ_(S∈E2×)[S]−3[O] 得 G(2Q)−4G(Q) 加常数（按 G 的符号可整体反号）。其非平凡字符投影为非零复数，因为 2 置换乘 χ(2)−4≠0，完整一次 Gauss 和与 Hecke L(1,χ) 皆非零。p 激点的共同 β 赋值在非平凡乘法角消，需时可先取一个 Q 的比转成 β 单位。由 Brumer 对数线性独立，将这组固定 p 的代数乘法张量送到局部 p 进对数仍非零。因此 Σ_(Q∈Eβ)g(Q)b(Q) 的 i=6 与 −6 对角项为非零代数数乘 e₋₆log y(Q)，严格非零。将所有 i≠0 项合计所得的总和也非零：把单位乘法槽按 Δ 独立分解，i=6 项在自己的等型，固定代数系数不作同步 Galois 动作，然后才用 Brumer。此结论关于 Qp 数值，不宣称它们的首个 Witt 商为单位。它们给确实存活在 J_k 的 regular 来源，未排除其与 K6 中另一部分抵消，也未据原 usual bad 宣称消去它们。
 
 原典范围：Cartier的对数微分恒等只在所写良特殊纤维使用；Brumer的实际代数单位对数独立性沿本卷(L4)所核 Theorem 1, https://doi.org/10.1112/S0025579300003703 。所有高次迹、Dwork余项和相对角均保于(K5)–(K7)，非原角的非零不提供原eτ单槽的坏消失，也未删除完整反对角质量。
+
+## 30. 两个分裂七标的斜线范数和全四十九点配对
+
+取 $K=\mathbf Q(\omega)$、$\delta=1+2\omega$、$\kappa=2-\delta$、$\bar\kappa=2+\delta$、$D=252$、$\mathfrak h_0=4\delta^4\mathcal O_K=36\mathcal O_K$。在 $E_1\colon y^2=x^3+1$ 的实际复晶格 $\Lambda_1=\varpi_1\mathcal O_K$ 上标记 $T_t=\varpi_1t/D$。取两七坐标的原 CRT 生成点，
+$$
+ T_t=B_b+xU+y\bar U,\qquad
+ b\in(\mathcal O_K/\mathfrak h_0)^\times,\quad x,y\in\mathbf F_7^\times .
+$$
+$U,\bar U$ 分别生成 $E_1[\kappa],E_1[\bar\kappa]$。两坐标各用本剩余域的普通整数 $0,\ldots,6$ 乘标。下面使用的角色是归约双射的逆映射，
+$$
+ \chi=(\operatorname{red}_\kappa\colon\mu_6\xrightarrow{\sim}\mathbf F_7^\times)^{-1},
+ \qquad \chi(\operatorname{red}_\kappa u)=u.
+$$
+所有有限域乘法角色在 $0$ 处延为 $0$。§1 的完整正源权为 $\eta(b)\chi(x/y)$，$\eta=\varepsilon_2\varepsilon_\delta$，其局部相位仍取原值。对 $u\in\mu_6$ 有 $\eta(u)=u^{-1}$、$\chi((u\bmod\kappa)/(u\bmod\bar\kappa))=u^2$。令 $\psi_{B,D}$ 的除子是 $D([B]-[O])$，$O$ 处切向首项为 $1$。乘法张量使用加法记号，置
+$$
+ H=D^{-1}\sum_b\eta(b)\psi_{B_b,D}.
+$$
+$\sum_b\eta(b)=0$ 使 $H$ 在 $O$ 正规、乘法首值为 $1$。平移产生的几何常数在以下指明处取 $O$ 归一对数，或由非平凡 $\Delta$ 投影消去。
+
+### 30.1 两个完整物理字符
+
+以 $\varepsilon_1$ 记 $E_1$ 的模 $2\delta$ 六次单位角色，$\chi_b=(b/\cdot)_6$。R374(4) 的真主标 $\pi_0=a/\varepsilon_1(a)$ 给
+$$
+ \chi_{-28}(a)=\chi\!\left(\frac{\pi_0\bmod\kappa}{\pi_0\bmod\bar\kappa}\right)
+ =\chi(a_\kappa/a_{\bar\kappa})\varepsilon_1(a)^{-2},\qquad
+ \bar\eta=\varepsilon_{63}^{-1}\chi(a_\kappa/a_{\bar\kappa})
+ =\varepsilon_1\chi_{-4/9}.
+$$
+最后用了 $-28/63=-4/9$。$H$ 的外系数共轭因而属于物理曲线 $E_{-4/9}\simeq E_{-324}$，其有理三同源靶 $E_{8748}\simeq E_{12}$。固定 $P=(-2,2)\in E_{12}(\mathbf Q)$ 有 $2P=(13,-47)$。求 $3P$ 的加法斜率为 $-49/15$，所以 $x(3P)=(49/15)^2-11$ 非整数。Nagell–Lutz 定理给 $P$ 非挠。Cremona 原始 allgens 的 3888p1、3888p2 两行还记载 $E_{12},E_{-324}$ 的秩均为 $1$，所列点分别为 $(-2,2),(10,26)$。$H$ 的物理 $\mu_6$ 权为 $-1$，用此父源时须同时运输外系数与原 Tate 槽。
+
+令 $\nu(x)=(x/7)$。把原七权改为 $\chi(x/y)\nu(x/y)$，保留全部 $\mathfrak h_0$ 标及两七支。附加理想角色为 $\nu(Na)$，由二次互反是 $\mathbf Q(\sqrt{-7})$ 的二次角色在 $K$ 的基变换。完整正源 $V'$ 因此属于 $E'=E_{63}^{(-7)}=E_{-21609}$。两七支均为本原三次角色，$2,3$ 处惯性不变，导子仍是 $D\mathcal O_K$。Cremona 原始 allbsd 的 190512du1 给 $t=c_p=\operatorname{Reg}=1,S_{\rm an}=4$。按作者 Table FOUR 的精确秩零有理因子规范，
+$$
+ L(E',1)/\Omega_{E'}^+=4 .
+$$
+所用为解析有理因子，无需识别实际 Sha 的阶。原行 blob 为 ab8e53d92dafb1ef5dbc398a4dadfb5ed6935f3d。[原始记录](https://github.com/JohnCremona/ecdata/blob/master/allbsd/allbsd.190000-199999)；[Cremona 数据说明](https://johncremona.github.io/ecdata/)。
+
+### 30.2 六条七同源与两条三元轨
+
+写 $G=E_1[7]$，对于 $l\in\mathbf F_7^\times$ 令
+$$
+ C_l=\{(lt,t):t\in\mathbf F_7\},\qquad
+ N_{C_l}=\sum_{R\in C_l}\tau_{-R}^* .
+$$
+$N_{C_l}$ 是 $\phi_{C_l}\colon E_1\to E_1/C_l$ 的完整推前再拉回。六个 $C_l$ 均为可分七同源的核，均不受全 $\mathcal O_K$ 作用保持。将 $w(x,y)=\chi(x/y)$ 在两轴上延零。有限卷积给
+$$
+ N_{C_l}w=\chi(l)(7\mathbf 1_{C_l}-\mathbf 1_G).
+$$
+当 $x\ne ly$，$t\mapsto(x+lt)/(y+t)$ 将 $t\ne-y$ 双射到 $\mathbf F_7\setminus\{l\}$，分子为零的一项按 $\chi(0)=0$ 计；当 $x=ly$，六项均为 $\chi(l)$。所以对于 $V=w*H$，
+$$
+ N_{C_l}V=\chi(l)(7N_{C_l}H-N_GH).
+$$
+又有 $\sum_{l\ne0}\chi(l)\mathbf 1_{C_l}=w$，其原点项因 $\sum_l\chi(l)=0$ 消失。对 $\chi\nu$ 同理，故按原规范
+$$
+ V=\sum_{l\ne0}\chi(l)N_{C_l}H,\qquad
+ V'=\sum_{l\ne0}\chi(l)\nu(l)N_{C_l}H .
+$$
+
+在同一普通形式盘及同一微分嵌入取 $e_\tau$。以 $u_\kappa=\operatorname{red}_\kappa u$ 记单位的七标，$[u]$ 在两七坐标上分别乘 $u_\kappa,u_\kappa^{-1}$。由 $H(uP)=u^{-1}H(P)$ 及 $e_\tau F(u^{-1}P)=u^{-1}e_\tau F(P)$ 得
+$$
+ e_\tau N_{C_{u_\kappa^2l}}H=u^{-2}e_\tau N_{C_l}H .
+$$
+同时 $\chi(u_\kappa^2 l)=u^2\chi(l)$。平方类及非平方类各构成一条三元轨，代表取 $+1,-1$。写 $A_+=e_\tau N_{C_1}H$、$A_-=e_\tau N_{C_{-1}}H$。$\chi(-1)=\nu(-1)=-1$，故
+$$
+ e_\tau V=3(A_+-A_-),\qquad e_\tau V'=3(A_++A_-).
+$$
+$p>253$ 时可先乘后除 $D,2,3$。两个等式指同一 $e_\tau$，并未将父曲线的反型单盘替换为其原正型。
+
+### 30.3 普通位及固定首值
+
+取度一素理想的生成元 $\pi\equiv1\pmod{36}$、$\pi\equiv2\pmod7$，CRT 射线给无穷多个这样的素理想。$p=N\pi\equiv4\pmod7$、$a_p\equiv4\pmod7$，故足够大时非异常，因为 Hasse 界使 $a_p\equiv1\pmod p$ 蕴含 $a_p=1$。$\varepsilon_1,\varepsilon_{63},\varepsilon',\bar\eta$ 在 $\pi,\bar\pi$ 均为 $1$。相应六次 Kummer 角色平凡，可在 $\mathbf Q_p$ 中取
+$$
+ \theta_{63}^6=63,\qquad \theta'=\sqrt{-7}\,\theta_{63},\qquad
+ \theta_0^6=-4/9 .
+$$
+每条曲线用 $\theta_b^{-1}\varpi_1$ 作 Betti $\mathcal O_K$ 生成元，$\omega_b=\theta_b^{-1}\omega_1$，并在 $E_1$ 上统一真实形式参数。若改 Betti 生成元，须同时运输 $T_t$ 和有限角色。
+
+令 $X(z)=\zeta(z)-\bar z/A_\Lambda$，其中 $A_\Lambda$ 是 $\Lambda$ 的余体积除以圆周率。真 sigma 除子比的拟周期修正给
+$$
+ D_1\log\psi_{T,D}(z)=D\bigl(X(z-T)-X(z)\bigr).
+$$
+于是上述正型 $b$ 的原归一 $V_b$ 满足
+$$
+ D_1\log V_b(O)=-\sum_t\varepsilon_b(t)X(T_t)
+ =-\frac{6D}{\varpi_1}L(\bar\psi_b,1)
+ =-\frac{6D}{\varpi_1}L(E_b/\mathbf Q,1).
+$$
+为核尺度，在绝对收敛半平面将一权 Kronecker–Eisenstein 和 $\sum_{\lambda\in\Lambda}(\bar z+\bar\lambda)/|z+\lambda|^{2+2s}$ 按 $\alpha=D\lambda'+t$ 拆开，再延拓至 $s=0$ 取 $X(z)$。每个理想的六个生成元所给权相同，非互素项为零，故 $\sum_{\alpha\ne0}\varepsilon_b(\alpha)\bar\alpha/|\alpha|^{2+2s}=6L(\bar\psi_b,1+s)$。两 Hecke $L$ 在实轴的值由理想共轭相同。
+
+原秩至少二的普通当地源给 $D_1\log V(O)=0$。$e_\tau$ 保留完整一次系数，故
+$$
+ \operatorname{CW}_1(A_+)=\operatorname{CW}_1(A_-)
+ =-\frac{D}{\varpi_1}L(E',1)\ne0.
+$$
+原通常全 Sha 的坏条件给 $A_+-A_-$ 的四阶 native $\Gamma$ 整除。固定非零值来自 $A_++A_-$；$E_{12}$ 的秩一来源也带其原对偶几何型。
+
+### 30.4 真实相关纤维和固定十三次同源
+
+固定上述 $p$ 及一个 $\pi^j$ 生成点 $A$。取辅助良素理想 $\mathfrak q$ 在 $D$ 级全分裂，物理 CM 主标模 $49\mathcal O_K$ 为 $1+7v$，其中 $v\in\mathbf Z_7^\times$ 两支相同。两 $p$ 轴的标按单点定向，使 $\pi$ 位 Teichmüller 部分遍历全 $\Delta$，$\beta$ 位 Teichmüller 部分为 $1$；CRT 能同时满足。先到使 $A,\mu_{p^j}$ 和 $D$ 标固定的共同剩余域 $k$。$D$ 标初已逐点固定，扩域次数仅为 $p-1$ 的因子乘 $p$ 幂，因 $p\equiv4\pmod7$ 为七单位。该域的 Frobenius 在 $E_1[49]$ 上为 $1+7v'$，$v'\not\equiv0\pmod7$。
+
+若 $7Z$ 的两个七坐标均非零，则 $Z$ 的完整轨道为 $Z+C$，$C=\langle7Z\rangle$ 是上述一条斜线。进一步的七次扩域不增加 $p$ 初级根，Frobenius 在已有 $p^j$ 次幂商上作用平凡。按原乘法规范取实际范数，在相应乘法模 $p^j$ 商中有
+$$
+ 7[V(A+Z)]=[(\phi_C)_*V(\phi_C A+\phi_CZ)].
+$$
+$\phi_CZ$ 是七点，对偶同源将其送至 $7Z$。若 $7Z$ 仅一支非零，$C$ 为该 CM 七核；$[\kappa]_*V$ 或 $[\bar\kappa]_*V$ 的除子因相应七支本原角色完整求和而消去。原点归一与奇性使该常数的有限根单位部分在上述 $p$ 初级商中为零。两支深度不等的更高层，可取使浅支固定而深支恰经最后一个七核的 Frobenius 幂，仍给同一单支消去。对于两支等深，这里给出的相关轨公式取上述 $49$ 层；尚待证明的额外坏时消失须作用于完整斜线相关和。
+
+取 $d=4+\omega=(7+\delta)/2$。$Nd=13$，并且 $d_\kappa\equiv1,d_{\bar\kappa}\equiv-1\pmod7$，故 $dC_l=C_{-l}$。$d$ 与 $36\cdot7$ 互素，原除子给 $[d]_*H=\eta(d)^{-1}H$，原点归一或非平凡投影消去可能的乘法常数。真推前与相应平移交换，故
+$$
+ [d]_*N_{C_l}H=\eta(d)^{-1}N_{C_{-l}}H.
+$$
+模 $(d)$ 有 $\omega\equiv-4$，$\chi_{63}(d)\equiv63^2\equiv4\equiv-\omega\pmod d$；模 $2,\delta$ 的限制给 $\varepsilon_1(d)=-\omega$。于是 $\varepsilon_{63}(d)=\omega^2,\eta(d)=-\omega^2$。互换标量是 $-\omega$，原差和参考和的规范特征依次为 $\omega,-\omega$。$\bar d$ 给共轭互换，复合为 $[13]$ 的全部 $169$ 点迹。在形式盘应用 $e_\tau$ 时须先在每个真实 $d$ 逆像盘上取值和旋转。
+
+### 30.5 两条秩至少二的原曲线与两个秩零参考
+
+$E_{12348}\colon y^2=x^3+12348$ 上的点 $P=(42,294)$、$Q=(-14,98)$ 给两个独立方向。在 $5,11$ 的良约化上分别取二挠点 $(3,0)$，标准的 $x-3$ 二同源下降同态在 $P,Q$ 上的平方类，于 $5$ 分别为方类 $4$、非方类 $3$，于 $11$ 分别为非方类 $6$、方类 $5$。故 $P,Q$ 在 $E_{12348}(\mathbf Q)/2$ 中独立。$12348=2^2 3^2 7^3$ 不是立方，故 $E_{12348}(\mathbf Q)[2]=0$。$E_{63}$ 两点的独立性见 R1077 的 $5,11$ 二下降。
+
+由 $12348=(-28)^3(-9/16)$ 及 R374 的同一 $\chi_{-28}$，
+$$
+ \varepsilon_{12348}=\varepsilon_1\chi_{-9/16}\chi_{-28}^3
+ =\varepsilon_{-9/16}\nu(xy).
+$$
+保留 $h_0$ 的全部标记，$\nu$ 在两个 $7$ 支均非平凡。去掉两支后的父曲线 $E_{-9/16}$ 以坐标伸缩 $2$ 得 $E_{-36}$。Cremona 的 allbsd 记录 3888l1 中，$r=0,t=1,c_p=2,\mathrm{Reg}=1,S_{\rm an}=1$。按前述官方精确有理因子规范，$L(E_{-36},1)/\Omega_{-36}^+=2$。原行所在 blob 为 6520c43b8d6ec6d2e76e8a9ea8789f066d544c76。记 $J$ 为 $h_0$ 各标的 $\bar\varepsilon_{-9/16}$ 乘法张量，归一同 $H$。
+
+令
+$$
+ L_k=\sum_{l\in\mathbf F_7^\times}\chi(l)^kN_{C_l},\qquad k\in\mathbf Z/6.
+$$
+$L_1H,L_4H,L_3J$ 依次给出 $E_{63}$ 正源、$E_{-21609}$ 正源和 $E_{12348}$ 外系数共轭源。原点归一可能留下的乘法常数由各自的非平凡 $p$ 轴投影消去。以 $N_G$ 表示对 $G$ 的完整求和。每个非零点恰在一条 $\mathbf F_7$ 直线上，故
+$$
+ L_0J=N_GJ+7J-N_{E[\kappa]}J-N_{E[\bar\kappa]}J .
+$$
+因 $(h_0,7)=1$，后两项分别为 $\varepsilon_J(\kappa)^{-1}[\kappa]^*J$、$\varepsilon_J(\bar\kappa)^{-1}[\bar\kappa]^*J$。又 $N_GJ=[7]^*J$，因为 $\varepsilon_J(7)=1$：在 $2$ 处为 $1$，$7\equiv4^2\pmod9$，且 $\delta$ 处 $4$ 的角色为 $1$，二次与立方部分均适用。常数规范同前。
+
+取加法 Fourier 角色 $e_7(\xi_1x+\xi_2y)$。当 $\xi_1\xi_2\ne0$ 时，恰有 $l=-\xi_2/\xi_1$ 满足 $\xi|_{C_l}=0$，故 $L_k$ 的乘子为 $7\chi(l)^k$。在非零轴频上乘子全为零，在零频上只有 $L_0$ 的乘子 $42$。整群环嵌入复 Fourier 代数，给出 $\mathcal O_K[G]$ 中的恒等式
+$$
+ L_1L_3=L_4L_0=7L_4,\qquad L_1L_0=L_4L_3=7L_1.
+$$
+每个 $L_k$ 在 $S\mapsto-S$ 转置下固定。取真正的 $\pi$ 轴生成点 $A$ 和 $\beta$ 轴生成点 $B$。$e_\pi,e_\beta$ 在固定驯中心 $S$ 处分别按权 $d^{-1}/(p-1)$ 对整条轴的 Teichmüller 标记求和，因而与上述纯驯算子交换。对任意外系数双线性配对 $b$，包括纯张量，遂有
+$$
+ \begin{aligned}
+ &\sum_{S\in G} b\big(e_\pi(L_1H)(A+S),e_\beta(L_3J)(B+S)\big)\\
+ &\hspace{1em}=\sum_{S\in G} b\big(e_\pi(L_4H)(A+S),e_\beta(L_0J)(B+S)\big).
+ \end{aligned}
+$$
+以 $S$ 重新编号，将第一槽的 $L_1$ 转到第二槽，用整恒等后再转回即得。在同一全分点域的 Hilbert 配对也满足这个双线性恒等式。向 $K$ 下降时，两条 CM 曲线的 Tate 因子带有固定的有限扭转。下节的两个形式轴 CW 乘积在两个完备化中分别评价。
+
+### 30.6 三十六个双本原中心的一阶读数
+
+定义 $Q=\sum_{x,y\ne0}\nu(xy)\tau_{(x,y)}$。取上述 $e_7$，Gauss 和满足 $G(\nu)^2=\nu(-1)7=-7$。$Q$ 在两坐标均非零的频上乘 $-7\nu(\xi_1\xi_2)=7\nu(l)$，在轴频、零频上均为零。因此
+$$
+ QL_1=7L_4,\qquad QL_3=7L_0-6N_G .
+$$
+第二式在零频的两项满足 $7\cdot42=6\cdot49$。在原点 $O$ 取 $e_\pi$ 的 $\mathrm{CW}_1$，$E_{63}$ 的全部 $36$ 个双本原中心按 $\nu(xy)$ 加权的和为 $7\mathrm{CW}_1(E_{-21609})\ne0$。在另一真实形式 $\beta$ 位取 $e_\beta$ 的 $\mathrm{CW}_1$，$E_{12348}$ 的相应和为
+$$
+ \mathrm{CW}_1\!\left(
+  \big(49+[7]^*-7\varepsilon_J(\kappa)^{-1}[\kappa]^*
+                  -7\varepsilon_J(\bar\kappa)^{-1}[\bar\kappa]^*\big)J\right)
+ =7(8-s_\kappa-s_{\bar\kappa})\mathrm{CW}_1(J).
+$$
+$s_\kappa,s_{\bar\kappa}$ 分别为对应同源在物理微分上的 $\kappa,\bar\kappa$ 标乘其原有限单位逆。复嵌入下两者绝对值均为 $\sqrt7$，而 $2\sqrt7<8$。
+
+外系数固定用 $\iota_\pi$，$\beta$ 槽在几何嵌入 $\iota_\beta$ 读取。对 $J=\sum_t\bar\eta_t\otimes\psi_T$，这给 $\iota_\beta(\sum_t\eta_t D\log\psi_T)$，即 $E_{-36}$ 的正源，固定尺度为 $-6\cdot36\,L(E_{-36},1)/\varpi_1$。若几何与系数都取第一复嵌入，$J$ 在 $E_1$ 原点的一阶反型导数为零。两个研究轴的 $\theta$ 可在上述射线同时选定，因为新增的 $h_0$ 角色在 $\pi\equiv1\pmod{36}$ 上取 $1$，而 $\nu$ 在 $\pi$ 的两个 $7$ 标之比 $1$ 上也取 $1$。
+
+单坐标轴的消失可在每个原源单独验证。写 $g=D\log V$ 为相应几何和外系数嵌入下的原始读数。原源的 $\mu_6$ 型与对应形式轴匹配，给 $g([u]S)=g(S)$；两条曲线的秩至少二，故各自 $g(O)=0$。固定另一支的全部标记后，$\kappa$ 处本原非平凡角色的和为零，因而 $[\kappa]_*V$ 是常数，对数微分给 $\sum_{S\in E[\kappa]}g(S)=0$。$\mu_6$ 在其六个非零点上传递，故 $0=g(O)+6g(S)$。把 $\kappa$ 换成 $\bar\kappa$ 给另一坐标轴的同一结论，第二原源按其共轭轴的嵌入作此计算。
+
+对物理 $E_b$ 的原正源，乘固定 $D$ 去分母后，$D\log$ 在 $K$ 有理，因为 $G_K$ 在满导子上以 $a/\varepsilon_b(a)$ 乘标，保持权及原点归一。所有 $36$ 个双本原中心在 $\mathrm{Gal}(\bar K/K)$ 下同轨。给定 $(x,y)\in(\mathbf F_7^\times)^2$，可在与 $7$ 互素的 $h_0$ 因子调整有限角色，其在 $\mu_6$ 上满射，再由完整 CRT 和 CM 主标实现所需乘法。共轭轴由相应外嵌入运输。于是两条原曲线在各自每个双本原中心的固定 $\mathrm{CW}_1$ 均非零，排除有限个 $p$ 后为单位。
+
+### 30.7 完整四十九盘的 Mellin 分解
+
+在两个原槽写 $M(S)=e_\pi V(A+S)$、$N(S)=e_\beta(L_3J)(B+S)$。两者在 $\mu_6$ 作用 $(x,y)\mapsto(ux,u^{-1}y)$ 下不变。第一槽的物理型 $u$ 与 $\pi$ 的 Tate 权相合，第二槽的外系数型 $u^{-1}$ 与 $\beta$ 的 Tate 权相合。两者沿各坐标轴的全部平移和均为零。记 $M_o=M(0)$，$M_r=M(r,1)$，$r\in\mathbf F_7^\times$。任一非零单轴值为 $-M_o/6$，且 $\sum_r M_r=M_o/6$。$N$ 同理。令
+$$
+ M[k]=\sum_{r\in\mathbf F_7^\times}\chi(r)^kM_r,\qquad
+ N[k]=\sum_{r\in\mathbf F_7^\times}\chi(r)^kN_r,\qquad k\in\mathbf Z/6 .
+$$
+对每个 $t\in\mathbf F_7^\times$，用一个固定 CM 元素在 $G$ 上实现 $(t,1)$ 的乘标，避开有限个研究素数。则
+$$
+ \mathcal B_t=\sum_{S\in G}b\big(M(S),N((t,1)S)\big)
+  =\frac{49}{36}\,b(M_o,N_o)
+    +\sum_{k=1}^5\chi(t)^k b\big(M[k],N[-k]\big).
+$$
+每个 $r=xy$ 的本原轨有六个点，式子由有限字符正交给出。$O$ 和十二个单轴点合给 $4/3$，双本原部分的 $k=0$ 项再给 $1/36$。
+
+把 $T_k(x,y)=\chi^k(xy)$ 在任一坐标为零时延零。$M[k]$、$N[k]$ 为 $\tfrac16 T_k$ 分别卷积 $L_1H$、$L_3J$ 后在 $O$ 的相应轴读数。令 $\chi^0$ 在 $\mathbf F_7^\times$ 上为平凡角色，在 $0$ 处延零。对 $\ell=1,3$，沿两条长 $7$ 加法卷积逐项算得
+$$
+ \begin{aligned}
+ (T_k L_\ell)(x,y)&=K_{k,\ell}(x)K_{k,-\ell}(y),\\
+ K_{k,\ell}(x)&=J(\chi^k,\chi^\ell)\chi^{k+\ell}(x)
+   +6\chi^\ell(-1)\mathbf1_{k+\ell\equiv0\bmod6}\mathbf1_{x=0}.
+ \end{aligned}
+$$
+这里 $J(\chi^k,\chi^\ell)$ 是 Jacobi 和。$x=0$ 的校正保留了非本原边界。各相对角对应真有限 Dirichlet 扭转 $\chi^k(xy)=\chi^k(Nt)$ 及这些边界；$k=3$ 的两项是 $Q$ 所读的两个参考。
+
+对 $b$ 取两处真实 $\mathrm{CW}_1$ 的数值乘积，先在两个物理嵌入分别评价，再于同一 $\mathbf C_p$ 中相乘。有限 Mellin 正交给
+$$
+ \sum_{t\in\mathbf F_7^\times}\nu(t)\mathcal B_t
+ =6b\big(M[3],N[3]\big)
+ =\frac16b\!\left(\sum_{S\in G}\nu(xy)M(S),
+                   \sum_{S\in G}\nu(xy)N(S)\right)\ne0 .
+$$
+故六个相对 CM 乘标中至少一个给完整 $49$ 盘的非零双读数，固定加权和在排除有限个研究素数后为单位。非零分量位于 $k=3$。两个 usual 坏条件只在原 $O$ 盘给出 $T_\pi^4,T_\beta^4$；秩至少二本身已给 $O$ 盘 $\mathrm{CW}_1=0$。从坏条件获得矛盾，仍需把真正的 $T^{-2}$ 派生原槽与这条带全部补偿的配对联系起来。

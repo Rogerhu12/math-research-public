@@ -9,12 +9,11 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-e63-and-original-s.md)保至 R1067§154、R1073§46、R1076§17 及所有旧归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)。
 
-- 最新实际pull --rebase：公开08:02:38 UTC/main 7945edb78e4f1ec2e433846fe2949a9d2dc34306（2026-11-29），私库08:01:06 UTC/main 7a8673bc8835f3f21b42a47180714ef1d832fc82（2026-11-29）。
+- 最新实际pull --rebase：公开08:07:10 UTC/main 151e7d6294be394ef766b64c0956338114a928e5（2026-11-29），私库08:07:00 UTC/main ab90f53a853b910f0e1d51dd1f43a71590f7f3c9（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse，后续pull不加depth1。06:09恢复后重新部分克隆并实际pull；缓存分别在/dev/shm/rank2-public-cache-20261129-0612与rank2-private-cache-20261129-0612，原路径为符号链接。勿手删packs，重启失效时按[环境记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)重建。
 06:56–07:52 executor中断，旧shm缓存随后丢失；07:47实际pull重试仍未能创建进程，故07:48/07:49每小时截止确实逾时，API核对不计pull。07:52恢复后两库重新blob:none部分克隆并实际pull，已读提交见上；中断细节保于5031e9c36f4bcb3042012a22142c5c3a2eeecee1的H。
-已推R295至§40、R1077至§29、R1078至§23。**以下尚未登记/发布**：
-- R1077§30全稿在geometry_recovery会话store e63linesfull及本会话完整消息。原全49 Mellin非零落二次角；两完成CW乘积非同处Hilbert，真实中心自对偶cup由全局互反零。
+已推R295至§40、R1077至§30、R1078至§23。**以下尚未登记/发布**：
 R295§41/42完整根审稿待发：源码blob 530922896c00a9f909a6d07f611ac40523e0a092、64065119af03fdd538a285e8f2e853203ab58f11。现继续双源真野Miller与新辅助射线；原q-log指定极及真实同源归一；七线同处配对与圆分导数。均未冒作完成。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
@@ -26,9 +25,9 @@ R1067旧卷细节保于[上一份完整H](https://github.com/Rogerhu12/math-rese
 
 ## 新固定 E63 输入与未闭主桥
 
-R1077已登记至§29，全文见 [E63完整源](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)及 [原O母量续卷](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
+R1077已登记至§30，全文见 [E63完整源](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)及 [原O母量续卷](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
 E63两点由5/11二下降独立；κ=2−δ、D=252、h=D/κ。完整ε63、253平滑、真实θ、usual全Selmer s≥2且坏s≥4保全；JLK两变量及局部整基给两位真实I^s，不借全域自由假设。固定R_h(ξ)=0、R′_h(ξ)≠0，全部π/β纤维与κ²四十二标记已付；固定Cauchy全矩不得代原单槽。
-实际β核碰撞与Cartier给固定全log首Witt读者，原native首位仍由rank2消。全β^k管保精确卷积与全部负矩，归一后反对角质量不能删；固定六角与互补真实Hecke单位log、独立乘法等型证明非原角总和非零，未移作原坏控制。 主定理未完成。
+§§27–29原固定Cauchy全矩、两补充Hecke log与完整β管已付，不能代原单槽。§30六条真实非CM七线、两个rank≥2固定源E63/E12348、秩零E−21609/E−36及全49 Mellin比较已付；两处CW的完整非零在二次相对角，保全部轴及零频。它们不等于同处Hilbert；真正T^−2原O槽到该角的桥仍缺。
 
 ## 原 S 的独立直接门
 
