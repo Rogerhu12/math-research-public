@@ -36,7 +36,12 @@ def vector_poly(power,t,step):
 def native_data(src,end):
     lam=src.metric.lam
     s=LD(end)*lam
-    if s<0 or s>=src.common_start:raise ValueError("Cut is outside the genuine pre-common native field")
+    if s<0 or s>=src.end:raise ValueError("Cut is outside the open original native prefix")
+    if s>=src.common_start:
+        identity=getattr(src,"source_identity",{})
+        if (identity.get("data_sha256")!=api.joint.ad.base.DATA_SHA or not identity.get("endpoint_cache_sha256")
+                or not hasattr(src,"common_cut_target")):
+            raise ValueError("Cut after the common correction requires the recovered physical CommonCutSource")
     cell=min(max(int(np.searchsorted(src.mesh,s,side="right"))-1,0),len(src.h)-1)
     h=src.h[cell]
     c=vector_poly(src.power[cell],(s-src.mesh[cell])/h,lam/h)
@@ -124,8 +129,9 @@ def native_four_by_three(src,end,v):
 
 def right_cut_derivative(ports,end,scale,shift,u):
     """Derivative in native physical cut at fixed cap scale/shift and u."""
-    if end<1.12-1e-13 or end>1.84+1e-13 or not scale>0:
-        raise ValueError("Use an earlier certified cut and positive scale")
+    if not scale>0:raise ValueError("The physical receiving-cap scale must be positive")
+    # native_data checks the actual chart. The placement solver enforces its
+    # own retained-cap certificate, including the larger R349 placement box.
     raw=ports.raw
     delta=getattr(raw,"delta",LD(0))
     uu=np.ascontiguousarray(u)
