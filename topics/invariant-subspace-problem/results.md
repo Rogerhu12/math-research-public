@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- 2026-11-29｜[非解析因子的实际解析右倍数、全旗来源及平方分子排除](results/R12-appendix-nonanalytic-quadratic-divisors-actual-analytic-multiples-and-all-flag-source.md)：PλQλ=C² 是有界原身份；一般 FG=f(C) 运输原强*单位与范数稠密乘子像，付全普通旗及固定放大。FPθ 的平方分子仍被排除；CA 与 PλA 不可比，两个非解析因子乘积的主理想恰为 C²A。
+
 - 2026-11-29｜[自由 ξ 的完整 singleton NP、二十列原呈示与单位三次头](results/R150-appendix-unit211-W-b0-f-zero-free-xi-full-singleton-NP-twenty-column-original-model-and-unit-cubic-heads.md)：十二个明确原条件给同一二次环境的十行／二十列，µ 清幂和全部基倍有普通原回返。N 偶、奇余式的 ξ³ 头为旧单位，给真实相对首一三次；不将联立二变量商误称全权有限或自由。
 
 - 2026-11-29｜[Gν 图六个首项全零的完整固定二次代数](results/R150-appendix-unit211-W-b0-f-zero-Gnu-zero-all-six-linear-heads-fixed-quadratic-algebra-and-original-unit.md)：九原条件先普通支付 µ 单位，精确商 S[z]/(z²−42) 保所有纯权厚度及二次分量；完整十二列的 annihilator 为 c、Fitting 理想为 c²。较大条件模型的 ξ0 单位有显式来源，未知 c 不删除。
