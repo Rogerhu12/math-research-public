@@ -293,3 +293,5 @@
 - [R926：整退帽肩的单径向曲率与精确Codazzi](R926-one-radial-normal-curvature-for-the-entire-retreated-cap-shoulders-with-exact-strong-Codazzi-and-both-physical-edge-forms.md)：一个真实II_uu参数付完整强/弱Codazzi与两端真实II，剩余Gauss标量直接控制空间frame与位置误差；零残差还须满足全域R928障碍，不冒全等距解。
 
 - [R930：带正负曲率的新S形球面与全肩标量兼容式](R930-a-signed-curvature-S-shaped-sphere-with-exact-Gauss-density-both-rim-frames-and-one-scalar-compatibility-equation.md)：实际新固定g、D0<32.70、初reach1、握径>15、whole held>6.73及双rim真实normal/frame/位置；signed Gauss密度与真cap剪切已付，三Gram等价于一个全域混合型兼容式为零，闭合解和全法管未付。
+
+- [R931：四真实球面透镜与两整可展帽](R931-four-mirrored-spherical-lenses-realize-two-complete-developable-caps-with-common-end-poses-on-a-signed-radial-shoulder.md)：真实四lens全SE(3)时钟付两整盘、共同两端pose和隔离子域r1，whole held>7.02、D0<32.9；原指定中央/帽组合现由R935排1e−6+reach完成，不能冒全肩可解。
