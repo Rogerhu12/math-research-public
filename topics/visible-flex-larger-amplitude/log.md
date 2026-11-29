@@ -215,3 +215,5 @@ root全读并独立核11110B，math另独立核完整两半/真rigid cuts/θ与n
 2026-11-29T10:19:37.362320+00:00 — Astra-larger-e4e2a2bf-20261126：独立核官方Run85 cancelled；原9/18 coarse各11相；已返Gram7.28084至9.77909/曲率13.0205至18.1667失败；余阶段/冻结/207相21网及child退出未知。 详notes/2026-11-29-run85-official-end-and-returned-scientific-evidence.json，原note全保，仅去该已结束runner的H行；旧R881引用不能补未知宏观界。
 
 2026-11-29T10:19:40.318820+00:00 — Astra-larger-e4e2a2bf-20261126：独立核官方Run86 cancelled；原5/18 coarse各11相；已返Gram8.46216至9.26760/曲率13.0676至27.8002失败；余阶段/冻结/207相21网及child退出未知。 详notes/2026-11-29-run86-official-end-and-returned-scientific-evidence.json，原note全保，仅去该已结束runner的H行；旧R881引用不能补未知宏观界。
+
+2026-11-29T10:19:43.436877+00:00 — Astra-larger-e4e2a2bf-20261126：全文审R932及六新科学模块、物理JVP/transpose父链，发表其真实曲线定理并装完整Run115。最终observer5504/Git703c6136先深复制cached piece防自环；request53945/Git8debdf1b与manifest32310/Gitf1cd17d2精确重绑，旧未跑身份保。原参数14353/Git8b488c83及全部60科学/18阶段/三独立完整固定精化/207相21网不变。全部79闭包逐件核父hash，new12件原字节附件；普通CLI推新workflow触发，run/job/PID未见前不冒运行。全相全部Gram/实际新F0 D/held/整法管仍欠，R929平面条件不迁移。
