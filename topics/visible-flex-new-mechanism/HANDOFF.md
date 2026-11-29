@@ -4,8 +4,8 @@
 
 ## Rules / actual synchronization
 
-公开最近成功的终端 pull／双 README 检查为 **2026-11-29 11:42:10 UTC / 8fb0b382a39b72ccc13db521817e33bd19c838a1**。
-私库最近实际终端 pull 为 **2026-11-29 11:42:10 UTC / c57c6c1e7a8d4e48b003c402b7ec8d3541e140bf**；QUEUE 本课题仍为本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-11-29 11:43:36 UTC / 6707468cc5805d87bb8e7b7729c1918f42460b79**。
+私库最近实际终端 pull 为 **2026-11-29 11:43:37 UTC / 845451dfe2953a3bc5d2a0e48e35a6a9f8e692d7**；QUEUE 本课题仍为本会话进行中。
 
 Read unchanged root99c5ad8d06e939e6cfbbab1afdeffa5463f15f18; topicd0432faff569c8e9af7ed4809847e12880976c11; private1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a. Actualpartialclone/pull BOTH≥hourly; EVERYpull comparebothREADME/readONLYdiff/recordcommit. API≠pull. Eachconclusion actualCLIpush; NFF immediately pull--rebase/retrytosuccess. ExistingpublicActions publisher doesrealCLI whileexecutorunavailable10:14. Preserve olddetachedrebase3eafa33c… andactivepartialclone, local09:12/14,255MBfree.
 Science ONLYpublicActions. Wholejob INCLUDINGupload NATURALLYcomplete beforeFIRSTfulllog, cacheliteralONCE; neverlive/repeatedlogs/cancel/paidreplay. Lastcommonmetadata11:30; ≥10minbetweenpolls. H<10KB/open<30KB/md<100KB/topic<200MB(last123.4MB+smallnewfiles). No scientificarraysinchat.
