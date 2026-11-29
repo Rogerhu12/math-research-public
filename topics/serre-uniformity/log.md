@@ -415,3 +415,9 @@
 - global原证/root全文核原Λ和M/Isat的平坦基变换、非半单socle维一、关联型的共同尺度、实际自然deck与high-PS标签、Cartier∘coeff-Frob及原κ。有限12p真实Hecke生成全偶部，未缩成无比较的split-prime order。纯纸面。
 - R1269真推98a8190dd2877654a7073a76d0badee2b325001d；实际pull 3ee2f72900523251ed41c255092615222a1b011c/2026-11-29 00:40:41UTC，两README空diff。主目标OPEN。
 - 本push规则：本地真实pull至 dbf0239e33a6eaa2d27950fce670cf9d45622b90（2026-11-29T00:44:20Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1271 所有p一模三异常像的完整S3与准确二导子
+
+- o2原证/root全文核q=3野惯性到p表示的忠实、q=p潜在SS与非零j、C3只在2分歧的排除、实际ring/ray区别与局部J三倍门、奇分歧位分裂、signed三次域判别式。亲读R37/R40并明确新全p1mod3范围不需CM参考；全部Tate分母相位原标记保留。纯纸面。
+- R1270真推d88811b510657c16632bd4b39a3d5b934846a33c；非快进立即循环rebase，4次真实pull/两README空diff：34e55ecb6035ffc06ff2ed14b5faccd6572f4bac/00:43:51、fe2b80c0b4760d24bbac86a546d6e69b39e704fe/00:44:01、fc64f4a18c8a2f170e706c81ee571a0512c299fe/00:44:10、dbf0239e33a6eaa2d27950fce670cf9d45622b90/00:44:20UTC。主目标OPEN。
+- 本push规则：本地真实pull至 fa35b31891db302cba2eae897b664d147b222920（2026-11-29T00:45:26Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

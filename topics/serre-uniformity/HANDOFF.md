@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：dbf0239e33a6eaa2d27950fce670cf9d45622b90**（2026-11-29T00:44:20Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：fa35b31891db302cba2eae897b664d147b222920**（2026-11-29T00:45:26Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 23:26UTC执行环境失联，候选blob保全，既有公开publisher真pull/rebase/push未改边界；23:37重建blob:none/depth256部分clone并恢复CLI。23:56UTC pull因workspace磁盘满失败，保全未推R1252 patch后仅搬本会话副本到/tmp并保持原路径；候选仍存workspace。所有回执沿log。数学程序仅公开Actions，本地只文本/git/metadata；root管main，代理candidate。新代理gpt-6.2-astra/ultra；每结论即推，非快进立即rebase重试。
 
@@ -31,6 +31,8 @@ R1245/46真实三2商trace、odd仿射读数与跨twist方差全尺度已付。R
 R1260真有向r2仿射Z读数及低权高度给增长异χ Std族；负一分母在二挠未分歧换位片上的Frob提升平方1比例p^−d。R1263改用原ψ₂²完整±p标记非范2维模，s7每点unit并有增长非零直和，全部负一分母无二层附加条件。R1265全部正一分母保实际圆单位C_s及同尖点v0相位，独立3d包的准确允许比例由原gcd和给出。都只为依赖E的必要筛。
 
 R1267整j的全标记包/Tate对偶在唯一p位满足有序Hilbert必要式；整AH四层与BV唯一负次保p!进位，Appell两末端及同a真CM标定使s5、增长s≡3(4)族在整个Gaussian first-lift盘恒自动。原mask、其它SS和真正全局算术继续。
+
+[R1271](results/R1271-original-full-two-division-image-and-anticyclotomic-cubic-conductor.md)p≡1(3)的每个原异常候选都须模2全S3，L/k反圆分三次仅准导子1或2（后者2惰性）；保真实单位像及J⊄3Pic O2，三次最大环disc=d_k f²。Gaussian full-p域与L的交准确由εN=sgnE2决定。纠缠时全部分母赋值2p倍，+1全裂、−1未分歧换位，并保j=A³/B^(2p)的Legendre相位。只此全范围C3支已关，变化k的S3继续。
 
 ## O4：同一actual格、完整MW与指定CM盘
 

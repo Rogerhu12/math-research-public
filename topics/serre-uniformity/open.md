@@ -88,6 +88,8 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7与bad Bp−7/good Bp−5下Hankel det−T
 
 [R1267](results/R1267-original-integral-j-full-marked-Hilbert-pair-and-Gaussian-cancellation.md)整j使原全标记包与Tate对偶包在唯一p位满足逐有序Hilbert必要式；四个真实单位层须用整Artin–Hasse坐标，BV公式独核全部非临界项与p!进位。Appell最后两端点和同a真CM标定给s5及增长s≡3(mod4)族在全部Gaussian first lifts上恒自动，非中心非零radical不能由此排去。
 
+[R1271](results/R1271-original-full-two-division-image-and-anticyclotomic-cubic-conductor.md)p≡1(3)的每个原异常候选都须模2全S3，L/k反圆分三次仅准导子1或2（后者2惰性）；保真实单位像及J⊄3Pic O2，三次最大环disc=d_k f²。Gaussian full-p域与L的交准确由εN=sgnE2决定。纠缠时全部分母赋值2p倍，+1全裂、−1未分歧换位，并保j=A³/B^(2p)的Legendre相位。只此全范围C3支已关，变化k的S3继续。
+
 ## O4：同一实际pure模型、完整MW与CM盘
 
 固定原p=6n+5=12g−1、m=3n+2、a=m²、e0=m(p+1)、r=1−b³、A=bQ(b³)，P=(p−1)D0。[R1182–1217](results.md)完整原尺度/角色/整角/全CM与SS节点沿本次逐字前态。两deck完整返回S=−3γ²𝒟T，正包含A；完整V=−8·2^mν e_n(S)/A1。原T0=b²r^(n−1)给unit45343；S+=−br^n的全CM-profile零但完整V也unit，二者不可擅认wholeMW法向。
