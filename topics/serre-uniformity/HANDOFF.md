@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：d0c1249ef97c816163231c4a4051b9e96711b141**（2026-11-29T10:32:08Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：6e2bf4d8b3406733dd5566c43ad07d5d7c087516**（2026-11-29T10:36:01Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 CLI正常；03:51Z中断/04:45:20Z逾期及06:58Z短断回执沿归档。08时满盘修复后运行环境重置清了临时objects；08:26Z新blob:none完整历史partial clone已复原本卷.git/objects，不再依赖临时卷。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-three-isogeny-units.md)、[最新open前态](open-archive-2026-11-29-before-three-isogeny-units.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-weighted-trace.md)、[最新open前态](open-archive-2026-11-29-before-weighted-trace.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -44,7 +44,7 @@ R1354原有界分解F₂ω₁=dH_b+aω₄+bη₁及gap单位已付，b=4se/(δκ
 
 R1356原Hermite全求积与准确伴随已付：e0时ℒ(xG)和ℒ(JF)单位；完整测试行沿原文，仍不代原ℒ(H)。
 
-R1358原R−λ=DC、C可逆/kerD一维及F(1/4)单位已付；H模G的真实终端和p_j全部原ξ/η、整数臂双端沿open/原文。指定加权和仍待，R1365正核其物理trace同源身份。
+[R1365](results/R1365-original-weighted-trace-and-Hermite-terminal-prefix.md)：两真低槽准许F₁换成商椭圆规范D_E；Tr(XᵖF₂,⊥)=R³M₊、Tr(XᵖH⊥)=R⁵VL，完整Newton除p先求导再约化，最高s^m原pth项保留。原K₄=(3δ²/16)[s^(N−1)]B_E L；共振端l_(N−1)=(2/3)16^k binom(3k,k)单位。低行精确同W†前缀S_j，完整第四权为36V_(j+1)、和为12ℒ(H)；已知54ℒ(xG)用另一权，不代原非零。 R1358两Darboux因子、原ξ/η与真实整数臂双端沿open/原文。
 
 R1359同一I_N、完整primitive/pth补与真三挠加法已付：A(−16)=−υ(a−7b)/3、B(−16)=3A²/2、υ³2；原被积多项式端值a⁴/9为单位，中央槽不因此非零。
 
@@ -52,7 +52,7 @@ R1359同一I_N、完整primitive/pth补与真三挠加法已付：A(−16)=−υ
 
 [R1364](results/R1364-original-trace-zero-primitive-and-fourth-Cartier-row.md)：H_I=π*TrH_b/3使原第四行的整个aω₄贡献与迹部分恒等抵消，余C(F₁ⁿω₂)=n(n−1)C(F₁^(n−2)H⊥ω₁)。H⊥=X²YZ S有六个p−1极，S在[−2N−2,N−1]；S=(T+16)S°且S°(−16)=−1/20736。κ₁新T⁻¹槽逐K_j准确抵消，原K₄=(3δ²/16)[T²ᴺ](T+16)^(m+2)B S°。端导数单位仍不代指定系数非零。
 
-当前：R1364 root/global全文已核，O1/global继续非平凡加权迹、判别点全gluing与原K₄（R1365全稿ac494b13待root/O2核）；已确认普通W†重现只属同源。R1363原Hp全系数/CM Hasse已核，O2追三同源全原像固定数域的同标记单位线（R1366已root/global核）和真实p²权，保全部普通/椭圆Wieferich支。10:20Z磁盘满，10:23Z已完整校验157660本地Git对象并在本卷重打包，候选全保留，CLI恢复；不使用临时objects。O4原Γ/MW/I/pI沿open。
+当前：R1364 root/global全文已核，O1/global继续非平凡加权迹、判别点全gluing与原K₄（R1365已root/O2核，R1367全稿a306a80d待root核）；已确认普通W†重现只属同源。R1363原Hp全系数/CM Hasse已核，O2追三同源全原像固定数域的同标记单位线（R1366已root/global核）和真实p²权，保全部普通/椭圆Wieferich支。10:20Z磁盘满，10:23Z已完整校验157660本地Git对象并在本卷重打包，候选全保留，CLI恢复；不使用临时objects。O4原Γ/MW/I/pI沿open。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 
@@ -68,7 +68,7 @@ R1306/10/11原Hurwitz末两像、Bernoulli进程条件下全球p^m饱和及H(−
 
 ## O4：actual格、完整MW与指定CM盘
 
-全部精确式及source/run沿open和[逐字前态](handoff-archive-2026-11-29-before-three-isogeny-units.md)。R1233的59/71/83真rank与末列入像、cross及p47反例不重跑。原A≅Λ*、R=Aeven/Annq、I=(xbar,y)，R/(I,q²)=W/(η,b₀,b₁)，保inactive、原Λ及整条κ-socle。R1273真正末行是z₁∉其余行+pI，Γ/P°单位不代原像；R1307全DU=JV、DV=tJU−A保A与topV1。R1275/79非齐次Lamé与R1316原CM全主部保SS/Frob/λ极界，所有指定像/末period仍待。
+全部精确式及source/run沿open和[逐字前态](handoff-archive-2026-11-29-before-weighted-trace.md)。R1233的59/71/83真rank与末列入像、cross及p47反例不重跑。原A≅Λ*、R=Aeven/Annq、I=(xbar,y)，R/(I,q²)=W/(η,b₀,b₁)，保inactive、原Λ及整条κ-socle。R1273真正末行是z₁∉其余行+pI，Γ/P°单位不代原像；R1307全DU=JV、DV=tJU−A保A与topV1。R1275/79非齐次Lamé与R1316原CM全主部保SS/Frob/λ极界，所有指定像/末period仍待。
 
 ## O3/O5/O6及永久边界
 
