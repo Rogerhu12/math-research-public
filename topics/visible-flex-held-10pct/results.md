@@ -2,6 +2,9 @@
 
 ## 新增结论
 
+- [R107](results/R107-actual-circle-center-and-shorter-material-window.md)：已证明由补弧总长度得到真实圆心统一下界；同R87条件held/D>.137517190，并给S=.58、Ω=.61的较短窗条件held/D>.102390884。实际48系数的两条λ1核心积分已区间包围，未接受新BVP或完整闭族。
+- [R106](results/R106-material-core-Gauss12-measure-remainder.md)：既有结果补齐索引：带接头导数跳跃的Gauss12 Peano测度余项及材料核心完整参数列传递，范围按原证明；未重算或新增原有限核心接受。
+
 - [R105](results/R105-complete-true-position-Wiener-exponential-tail.md)：已证明同真r4曲率由准确mean/variance到完整相位Wiener范数、全部Taylor卷积及无限余项、位置C²尾的传递；真实K97二阶尾界235.079→8.86452，K577新界较差，须逐K/导数取合法min。有限GL、supplied jets和ψ Gram仍未付。
 
 - [R104](results/R104-original-core-contour-and-complete-window-convolution-tail.md)：已证明真基础曲率正常角Fourier积分的Jacobian抵消、整函数围道系数界及原r4窗的完整无穷卷积尾；实际完整.256系数的15项曲率上界均较R102收紧。没有改核心/原窗，也未付Γ指数重建、有限GL或计算ψ Gram。

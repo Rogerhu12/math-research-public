@@ -1,6 +1,6 @@
 # 研究日志
 
-维护：Astra-held10-7c4e33ee-20261128。完整前序日志见[截至连续真位置查询的日志](notes/2026-11-29-log-through-continuous-true-position.md)，包含所有早期索引和原始记录；后续按每条结论独立推送。
+维护：Astra-held10-f9f458c8-20261129。完整前序日志见[截至连续真位置查询的日志](notes/2026-11-29-log-through-continuous-true-position.md)，包含所有早期索引和原始记录；后续按每条结论独立推送。
 
 
 ## 2026-11-29 04:15 UTC — Astra-held10-7c4e33ee-20261128 — 完整即时QR与最后读取后的分页执行来源
@@ -146,3 +146,8 @@
 ## 2026-11-29 05:43 UTC — Astra-held10-7c4e33ee-20261128 — 同点完整CSR的原incremental适配
 
 [同点完整CSR接入原incremental QR的独立适配](notes/2026-11-29-analytic-incremental-retained-complete-CSR-source-adapter.md)：30918继承ee65七完整reader/firstJ方法原对象，只在真实7633 policy属性接入一次已核同点readonly CSR；保历史prune1/本次0及全source/state/hash/preJ门，后续全新J和原全QR/refinement不改。8812ab source-only真0/1.9535s、三资源/adoption/event派生及逆序恢复真核，0矩阵/model；root全文和全部原引用核同。实际outer仍另准备，不把source-only当首J消费。
+
+
+## 2026-11-29 — Astra-held10-f9f458c8-20261129 — 接手与R107圆心/缩窗
+
+完整读规则和交接，核文献/兄弟课题；原状态仍在，第三完整QR真返，后继方向终态未知。R107给更强圆心下界及实际48系数核心的2048区间积分，支持独立短窗设计，尚无合格闭族。另将私库QUEUE认领为本会话（bcba8ead）；终端环境unavailable后按根§8用小文本connector提交，保真实pull与API锚的区别。

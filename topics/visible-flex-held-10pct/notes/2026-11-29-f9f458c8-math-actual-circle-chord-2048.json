@@ -1,0 +1,112 @@
+{
+  "run_sha256": "ab28328112d247e8832ef16cf457609492e6898f6212b25d522bd44342bd56c4",
+  "normal_intervals": 2048,
+  "support_weighted_l1": [
+    "0.464471911",
+    "0.464471912"
+  ],
+  "profile_ratio": [
+    "1.135118946",
+    "1.135118947"
+  ],
+  "R87": {
+    "sector_sweep_margin_each_side": [
+      "0.005000000",
+      "0.005000001"
+    ],
+    "window_ratio": [
+      "3.712912206",
+      "3.712912207"
+    ],
+    "uniform_compensation_upper": [
+      "2.856456103",
+      "2.856456104"
+    ],
+    "uniform_signed_center_lower": [
+      "1.075039133",
+      "1.075039134"
+    ],
+    "uniform_held_lower": [
+      "0.369926744",
+      "0.369926745"
+    ],
+    "uniform_held_ratio_lower_at_D_bound": [
+      "0.137517190",
+      "0.137517191"
+    ],
+    "H_diameter_lower": [
+      "0.538361244",
+      "0.538361245"
+    ],
+    "H_diameter_ratio_lower_at_D_bound": [
+      "0.200131315",
+      "0.200131316"
+    ],
+    "actual_seed_beta": [
+      "1.900589177",
+      "1.902890405"
+    ],
+    "actual_seed_center_distance": [
+      "1.127602049",
+      "1.127961020"
+    ],
+    "actual_seed_held_lower_at_phase": [
+      "0.388013925",
+      "0.388137450"
+    ],
+    "actual_seed_held_ratio_lower_at_D_bound": [
+      "0.144240950",
+      "0.144286870"
+    ]
+  },
+  "short": {
+    "sector_sweep_margin_each_side": [
+      "0.004999999",
+      "0.005000000"
+    ],
+    "window_ratio": [
+      "2.301404904",
+      "2.301404905"
+    ],
+    "uniform_compensation_upper": [
+      "2.150702452",
+      "2.150702453"
+    ],
+    "uniform_signed_center_lower": [
+      "1.046825298",
+      "1.046825299"
+    ],
+    "uniform_held_lower": [
+      "0.275435573",
+      "0.275435574"
+    ],
+    "uniform_held_ratio_lower_at_D_bound": [
+      "0.102390884",
+      "0.102390885"
+    ],
+    "H_diameter_lower": [
+      "0.538361244",
+      "0.538361245"
+    ],
+    "H_diameter_ratio_lower_at_D_bound": [
+      "0.200131315",
+      "0.200131316"
+    ],
+    "actual_seed_beta": [
+      "1.125747969",
+      "1.127359984"
+    ],
+    "actual_seed_center_distance": [
+      "1.114629660",
+      "1.115003269"
+    ],
+    "actual_seed_held_lower_at_phase": [
+      "0.293275927",
+      "0.293374229"
+    ],
+    "actual_seed_held_ratio_lower_at_D_bound": [
+      "0.109022887",
+      "0.109059430"
+    ]
+  }
+}
