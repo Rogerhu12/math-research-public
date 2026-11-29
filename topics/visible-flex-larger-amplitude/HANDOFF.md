@@ -33,7 +33,6 @@ root于2026-11-29 08:01:55 UTC实际git pull --rebase至`d9c279ee649ebc52336ef29
 <!--run95-shared-rotating-meridian-flow-->95 [实测](notes/run95-shared-rotating-meridian-flow-46229569475-1.json) 双README真pull bc79f2e1f5bd54e189c4ffcc00e148be07470e51
 <!--run97-repaired-mixed-type-whole-width-cauchy-->97 [实测](notes/run97-repaired-mixed-type-whole-width-cauchy-46229612214-1.json) 双README真pull 5f9d9902e75afe962e703c887b77e460474d9aba
 <!--run98-harmonic-two-rim-registered-torus-->98 [实测](notes/run98-harmonic-two-rim-registered-torus-46230827947-1.json) 双README真pull 2461e1c7e65ba474e658c8588611b591bbb653fb
-<!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull 2c6ef735efc6cb8ecfa18ae1678e2651cba38c37
 <!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull 0b0419df0a9d286957d179aa96e98951c336cd96
 <!--run105-finite-polynomial-core-torus-->105 [实测](notes/run105-finite-polynomial-core-torus-46235375156-1.json) 双README真pull bd361e689642dad69fa20fb1843cda864bf9a7cc
 <!--run100-screened-physical-two-rim-tori-->100 [实测](notes/run100-screened-physical-two-rim-tori-46234388745-1.json) 双README真pull 7edd7b70926faf43c26b8a20b46daea4d45f2e00
@@ -42,3 +41,4 @@ root于2026-11-29 08:01:55 UTC实际git pull --rebase至`d9c279ee649ebc52336ef29
 <!--run102-physical-cartesian-response-tori-->102 [实测](notes/run102-physical-cartesian-response-tori-46237795502-1.json) 双README真pull 698c877ffa66b20753e3ad99a8e7f7b8924388e0
 <!--run104-real-marked-area-and-shear-->104 [实测](notes/run104-real-marked-area-and-shear-46239025509-1.json) 双README真pull 3c176305e94ed08f937e6974eb9da63b9656d0bc
 <!--run107-calibrated-physical-rolling-->107 [实测](notes/run107-calibrated-physical-rolling-46239630510-1.json) 双README真pull b50baa44d8dbe405a30cead200ae98afc9ce1981
+<!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull 9063fb65d7cc905f13ec79fddccd51ca1f828cd5
