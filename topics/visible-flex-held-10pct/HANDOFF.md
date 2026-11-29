@@ -30,12 +30,12 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129。
 
 旧详细状态由[992607版H](https://github.com/Rogerhu12/math-research-public/blob/9926077508046703ae7858e02a53273cba4c0fea/topics/visible-flex-held-10pct/HANDOFF.md)及递归历史完整保留，不撤销结论。
 - R107–R114已付短窗准确换参、圆心/帽对称、插柱reach、完整时间弦公式；当前S36/λ.375只是有限前缀，真实λ1/闭图仍欠。
-- [R115](results/R115-twofold-fixed-cap-orbits-and-q20-closure-window.md)给二重固定帽的全E3见证与q20条件闭合窗口。R11的具体Cartesian tensor几何不能直接搬给新重生场。
-- [R116](results/R116-cap-held-column-and-rational-threefold-core.md)给普通λ0三重22项核，G=.142959706、D*=2.84窗口；G为奇系数和，状态q_sc/warp仍.012，真a1与qarg分别守原域。设计δ自由，真DN后才冻结g。
-- [R117](results/R117-uniform-material-jets-and-inlet-of-plain-gap-anchor.md)已真证旧.256/M48至普通48核的同材料整圆三jet/入口差；不是M24或全径向验收。
-- [R118](results/R118-equatorial-distance-after-reflected-column-insertion.md)证整像距≥min(平面核心距,h+r)，同场帽Z≥r。D*=2.84/r=.0852时全柱.398或.402过定量门；选定柱后固定整个g，仍需未插柱全reach/新完整D。
-- [R119](results/R119-three-compact-normal-radius-gap-cores.md)真BigInt全角核A同G/M48有.0935<ρ<4.872，B G=.1422/M24有.1047<ρ<4.882，C G=.141/M24有.1197<ρ<4.668；全物理参数和原8192正性门已付，径向/尾未付。
-- [R120](results/R120-slower-positive-ramp-and-certified-first-cycle-diameter.md)另改真实上行峰速.45→.36、参考段长×1.25，位移不变，峰加速度×.64；原下行/短桥不变，δ仍自由。δ≤.069/.075时，六段+镜像+全柱.402的连续直径上界2.747205757/2.807597477；桥尾和跨组件点对另付。B核配新profile独立原全BVP已真运行，见下。
+- [R115](results/R115-twofold-fixed-cap-orbits-and-q20-closure-window.md)：固定双帽/全E3及q20条件闭合窗口；R11旧tensor未同新数组核同。
+- [R116](results/R116-cap-held-column-and-rational-threefold-core.md)：普通22项核G=.142959706，完整有理几何门；q_sc/warp=.012，设计δ自由、真DN后冻结g。
+- [R117](results/R117-uniform-material-jets-and-inlet-of-plain-gap-anchor.md)：旧.256/M48同材料整圆核及入口运输，非完整BVP。
+- [R118](results/R118-equatorial-distance-after-reflected-column-insertion.md)：整像距≥min(2G,h+r)，选柱.398/.402可支付held及H；同g精化后固定柱。
+- [R119](results/R119-three-compact-normal-radius-gap-cores.md)：A/B/C完整有理核及全角正性；B为G=.1422/M24、.1047<ρ<4.882。最终返回系数必须重新验几何。
+- [R120](results/R120-slower-positive-ramp-and-certified-first-cycle-diameter.md)：新上行峰速.36、长度×1.25，非自由δ吸收；δ≤.069/.075时六段+镜像+柱.402直径≤2.747205757/2.807597477，桥尾及交叉点对另付。
 
 [R121](results/R121-mode-independent-support-density-budget.md)真证具体连续母核窗口：ρ∈[.0852,4.8]、a1≤.1238迫G<.142938459；不是全BVP无解。
 
@@ -50,6 +50,8 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129。
 Slow36+B原run46276621039/job141389201089保持原直接cold→必要Gwarm；普通G旧profile run46273797779/job141380363059保持原完整目标/真DN/首fixed。S58 run46256332689/job141325665545、S36 run46261793947/job141342917886也继续原科学步骤，未收到新整体验收回执，不取消。各原head/初始化/来源在[本H a026版](https://github.com/Rogerhu12/math-research-public/blob/a0262645b05fa6480b50bff8a5014d54f94e13cc/topics/visible-flex-held-10pct/HANDOFF.md)及原workflow保留。
 
 原s18精确chart续算run46281569432/job141404721777于16:06:56 UTC真返：rc0/error=null，但solver_success=false，3727节点、全RMS163.6330，BC/metric=null，未接受。artifact15318353752保存原输出/可用最新完整状态，先只读实际status/message；换slow36自身小幅共振δ≈.074912604577的完整原flow初值继续，保base=.0645，不只改旧p0。
+
+[slow36真实小幅线性共振](notes/2026-11-29-f9f458c8-math-slow36-linear-resonance.md)δ≈.074912604577，前缀20点与真实cut反向两种ray核到2.2e−11；新held10-slow36-resonant-bvp.yml先实际保base=.0645/p0≈.0104126，G=.012且23高模0，调用原flow(p0)/chart/backward_line完整初场，原全414格/97BC真返回后进唯一全Newton→G目标→DN/fixed。只是新的设计初值，未冒验收。
 
 Mode2原run46270725167真failed验收，完整q20/M24固定场恢复、首−.0001全H尾残差2.5061751991888343e−8未过1e−9，artifact15314708756保全部场/response/iteration。[真实history](notes/2026-11-29-f9f458c8-q20-native-history.md)由只读job141396780193确认20步严格下降、minA>.998847/minD>.999999、cond约1.0568e11；这不证明原方向错。原Jv run46281436958真success：全6960行余量9.3137e−23（相对3.427e−15），更新逐位重放，原方向无此线性失败；新held10-q20-direction-trials.yml只重放同方向有限α的原非线性评价，零Newton更新。现有续算run46275715895/job141386404967仍从同末态、全H继续，不重恢复/不取消；真实固定SHA和原9文件清单保[原回执](notes/2026-11-29-f9f458c8-mode2-run-46270725167-attempt-1.json)。R11旧tensor几何尚未同本重生数组核同，不能直接继承。
 

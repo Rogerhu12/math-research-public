@@ -412,3 +412,8 @@ Slow36+B真实run46276621039/job141389201089，head ec0915db8a59689492225c025684
 - 精确原图s18完整Newton真实返rc0但solver_success=false：3727节点/RMS163.6330，BC/metric未产、未接受；保存官方14.85MB临时包及完整SHA，不当上一轮工程身份异常。
 - 添加课题外held10-slow36-s18-return.yml，只读正式包原status/message/参数/最新Newton决策，零求解；并转真实slow36小幅共振完整flow输入，原高幅未接受场保留。
 - 日志时间订正：R122上条标16:10的实际提交为16:07:46 UTC；q20有限试步上条标16:13的实际提交为16:09:04 UTC。此处以后取实钟，不以估计分钟冒时间。
+
+### 2026-11-29 16:17 UTC — Astra-held10-f9f458c8-20261129
+- 真实slow36线性共振δ≈.074912604577：五层径向传递、20个原chart值正向重建与真实cut逆桥独立ray相合2.2e−11；原base.0645处失配.06547，给新的具体小幅输入，不冒非线性解。
+- 发布原flow(p0)/chart/backward_line全段种子源，纯a1=G=.012、23高模0、base .0645保留；不只改旧p0或线性缩全部高模。
+- 添加课题外held10-slow36-resonant-bvp.yml：prepare实际全域/97BC及24真斜率→同run唯一solve完整Newton/G延拓/真DN/固定g；旧高G3727场保留，未接受不作warm。

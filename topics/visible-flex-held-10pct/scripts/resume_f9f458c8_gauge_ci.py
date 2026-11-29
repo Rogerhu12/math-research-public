@@ -58,6 +58,7 @@ def main():
     parser.add_argument("--cold-input",type=Path)
     parser.add_argument("--original-leaf",type=Path,help="Original-window complete physical initial field and native-leaf.json directory")
     parser.add_argument("--leaf-chart",type=Path,help="Exact saved coordinate chart of the complete leaf field")
+    parser.add_argument("--resonant-input",type=Path,help="Complete native small-positive-G seed and its exact chart")
     parser.add_argument("--slow36",action="store_true",help="Use the slow36 radial profile and the R119-B physical nucleus")
     args=parser.parse_args()
     if args.cold_input:
@@ -114,6 +115,10 @@ def main():
     target=sum(numerators[::2])/den
     target_coeff=np.asarray(numerators,dtype=float)/den
     initialG=max((r for r in warm["levels"] if r["mode_count"]==48),key=lambda r:r["nodes"])["odd_sum"]
+    if args.resonant_input:
+        if not args.slow36 or args.original_leaf:
+            raise ValueError("The resonance seed belongs to the slow36 low-G branch")
+        initialG=.012
     state.update(start_gauge=initialG,target_gauge=target,bootstrap_sha256=digest(work/"recovery-setup.json"))
     if args.slow36:
         source_profile=scripts/"geometry_f9f458c8_cap_slow36_profile.json"
@@ -122,7 +127,7 @@ def main():
                 profile["delta"]!=.0645 or profile["vu"]!=.36):
             raise ValueError("The slow36 radial profile or the R119-B nucleus changed")
         state.update(case="slow36_near_G_M24",profile_sha256=digest(source_profile),
-                     target_coefficients_sha256=digest(cores_path),direct_target_first=True)
+                     target_coefficients_sha256=digest(cores_path),direct_target_first=not bool(args.resonant_input))
     else:
         original_profile=read(topic/"notes/2026-11-28-design-single-gentle-linear-root-observed.json")
         profile=original_profile["actual_linear_seed_profile"]["parameters"].copy()
@@ -141,6 +146,14 @@ def main():
         chart=work/"adopted-leaf-chart.json"
         shutil.copyfile(chart_source,chart)
         state["active_leaf_chart_sha256"]=digest(chart)
+    elif args.resonant_input:
+        resonance=read(args.resonant_input/"native-resonance.json")
+        saved_chart=args.resonant_input/"chart.json"
+        if digest(saved_chart)!=resonance["chart_sha256"]:
+            raise ValueError("The physical coordinate chart of the resonance seed changed")
+        state["regenerated_reference_chart_sha256"]=digest(chart)
+        chart=work/"resonant-reference-chart.json"
+        shutil.copyfile(saved_chart,chart)
     bridge=work/"runtime-source/bundle/topics/visible-flex-larger-amplitude/computations/root_short_bridge.py"
     port=work/"m24-linear-port.json"
     baseline=work/"m24-tail-settings.json"
@@ -177,7 +190,7 @@ def main():
                 "--source-topic",work/"shared-source","--config",baseline,"--baseline-port",port,"--outdir",portdir)
             port=portdir/"linear-port.json"
         goal=np.pad(target_coeff,(0,modes-len(target_coeff)))
-        direct=args.slow36 and modes==24 and prior is None
+        direct=args.slow36 and not args.resonant_input and modes==24 and prior is None
         if args.original_leaf and not args.slow36:
             raise ValueError("The recovered leaf belongs to the slow36 physical input")
         if prior is not None:
@@ -219,6 +232,27 @@ def main():
                     p[0]+=ratio*(p[0]-old["p"][0])
                 initial=directory/"initial.npz"
                 np.savez_compressed(initial,x=x,y=y,p=p,pscale=scale)
+            elif args.resonant_input and modes==24 and initial is None:
+                source=args.resonant_input/"unaccepted-resonant.npz"
+                if (lam!=.012 or resonance["finite_native_initial_field"] is not True or
+                        resonance["detail"]["design_base_delta"]!=profile["delta"] or
+                        resonance["detail"]["physical_positive_gauge"]!=lam or
+                        resonance["physical_port_sha256"]!=digest(port) or
+                        resonance["raw_sha256"]!=digest(source)):
+                    raise ValueError("The saved complete resonance input differs")
+                with np.load(source,allow_pickle=False) as z:
+                    if (z["p"].shape!=(24,) or z["p"][0]!=resonance["detail"]["additive_delta"] or
+                            np.any(z["p"][1:]!=0) or z["y"].shape!=(73,len(z["x"]))):
+                        raise ValueError("The complete resonance field or physical controls changed")
+                initial=directory/"initial.npz"
+                shutil.copyfile(source,initial)
+                artifact("adopted-resonance",[initial,args.resonant_input/"native-resonance.json",
+                                              config,profile_path,chart,port,baseline])
+                state["complete_resonance_seed"]={"raw_sha256":digest(initial),"gauge":lam,
+                        "physical_delta":resonance["detail"]["actual_delta"],
+                        "full_rms":resonance["full"]["full_rms_max"]}
+                state["direct_target_first"]=False
+                print(json.dumps(state["complete_resonance_seed"]),flush=True)
             elif direct and args.original_leaf:
                 folder=args.original_leaf.resolve()
                 leaf=read(folder/"native-leaf.json")
@@ -384,6 +418,9 @@ def main():
                 lam,initial,prior=initialG,None,None
                 continue
             if anchor is None:
+                if args.resonant_input and prior is None:
+                    phase("native low-G resonance field returned without passing")
+                    raise SystemExit(2)
                 break
             step=(lam-anchor[0])/2
             if step<1e-5:
