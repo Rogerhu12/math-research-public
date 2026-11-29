@@ -65,3 +65,7 @@
 ## Run96：真实同一个 C² Cartesian 位置和全部二阶导数
 
 [完整37科学输入与完整预算](../computations/run96-consistent-prefix-rotating-torus-delivery.json)。弧长/位置前缀改值、一阶、二阶同节点的五次表示；逆导用实际多项式导数；四GC用真实径五次×周期C²角表示，匹配速度立方精确积分，中央以真双边二jet夹紧的五次×角周期位置连接，JVP/反传作用于真实位置节点。原五弧未闭积分的端误差单列，不能因夹紧位置掩盖端矩不可行。保18原阶段、三固定17/33/65、另外原1/1.5/2改变表示及各自F0偏差、207末相21整网、33offset全域返回；中央负hull也不遮四真实袖结果。整个同g/容差/精化/reach仍需实际结果。
+
+## R885：整圈精确中央先行的真实新闭面输入
+
+[完整构造](R885-central-first-exact-periodic-cylinder-and-the-complete-single-turn-geometry.md)、[连续公式重构源](../scripts/resume_20261126/r885_central_first_periodic_cylinder_and_closed_guide.py)。两条相同单位速长图平移2Z，固定两真端弧严格闭合空间/材料周期，中央γt+yey整圈三Gram精确；右开放握>1.37，D<6.86、中央真实末点距整初像>2.46、无标全E3正位移。完整raw13图guide全相reach≥.22，肩径/混Gram精确，仅角项与两实际帽Gram未解。缩放fan在全长肩局部精确，但其两真rim弦扩张排同帽，不能作94预设。94将两帽曲率/斜母线/姿态与四肩共同自由求g。原6904B代码是连续公式数值重构；有限位置与标签导数一致性另在94修复，不当作完成证书。
