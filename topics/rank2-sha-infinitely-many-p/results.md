@@ -104,3 +104,6 @@
 
 
 **R1083：真常权二交叉CM源及整底零已证明**：常权二两条真实CM腿的交叉轴精确给 TpE；LLZ全射线整源、实际split Euler单位及原全局底类精确零均已支付。需完整原导数非零。 [完整证明](results/R1083-constant-weight-cm-cross-axis-and-integral-zero-base.md)。
+
+
+**R1083：常权二的完整有符号谐流已证明**：真实原CM同源在每个尾部给整系数 ζ_e，其反对称 b_e 调和；全部fine flags、双389退化和原π₂合成 p无关完整点 Y_q∈E(Fq²)^−。只留一个全局单位，不准逐边改尺度。 [完整证明](results/R1083-constant-weight-cm-harmonic-edge-current.md)。

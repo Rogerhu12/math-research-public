@@ -12,8 +12,8 @@
 ## 实际同步与执行器
 
 最新成功实际 pull --rebase（2026-11-29）：
-- 公开22:15:52 UTC，main 4338f30e0a11907ac26d3d6624b0863909704207。
-- 私库22:15:47 UTC，main 873da06b4b302777b04b608cf470d5ff7ba0c588。
+- 公开22:18:46 UTC，main 3578a3eb94c737e13f82cbc7833261a9d0466cb6。
+- 私库22:18:54 UTC，main d30b1212bb080d22e0fff6fde70172809ea3108a。
 四 README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；差异空，QUEUE正确。
 22:13两临时树再次被执行环境重置；重新部分克隆并实际pull。当前 /dev/shm/rank2-public-worktree-20261129-2214、rank2-private-worktree-20261129-2214，.git各在树内，根两链接同步。blob:none/单main/64历史、cone+sparse-index；公开本题 results/notes 及父级文本。未删除别人文件。根8备用API不计pull，CLI可用就用CLI。恢复史见[记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。根checkpoints保发表脚本、来源、哈希；tmpfs亦可能重置。
 
@@ -37,3 +37,6 @@ R1079全Cartan原完整c_b(qr)、固定有限族、原E17同一m_p∈p³、R295�
 
 
 [R1083：真常权二交叉CM源及整底零](results/R1083-constant-weight-cm-cross-axis-and-integral-zero-base.md)：常权二两条真实CM腿的交叉轴精确给 TpE；LLZ全射线整源、实际split Euler单位及原全局底类精确零均已支付。需完整原导数非零。
+
+
+[R1083：常权二的完整有符号谐流](results/R1083-constant-weight-cm-harmonic-edge-current.md)：真实原CM同源在每个尾部给整系数 ζ_e，其反对称 b_e 调和；全部fine flags、双389退化和原π₂合成 p无关完整点 Y_q∈E(Fq²)^−。只留一个全局单位，不准逐边改尺度。
