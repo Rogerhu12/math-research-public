@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29 08:38:57 UTC实际git pull --rebase至`07e824cdb67c36ddb2764161b88d28eac34bd01b`，立即核根/本题README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变不重读。本次结论CLI普通push，NFF即实际pull --rebase/保真runner行/检查新规并循环到推成。本次执行环境重置导致105末态推送会话取消，核远端未刊；新隔离partial clone恢复真实pull。此前06:16/06:58/06:59/07:09断连恢复与API整合史在log，不冒实际pull。至少每小时实际pull，新规只读差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-29 08:39:28 UTC实际git pull --rebase至`fa7c4644ffd493120ca390dad2cca47a27fc6fed`，立即核根/本题README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变不重读。本次结论CLI普通push，NFF即实际pull --rebase/保真runner行/检查新规并循环到推成。本次执行环境重置导致105末态推送会话取消，核远端未刊；新隔离partial clone恢复真实pull。此前06:16/06:58/06:59/07:09断连恢复与API整合史在log，不冒实际pull。至少每小时实际pull，新规只读差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -15,13 +15,12 @@ root于2026-11-29 08:38:57 UTC实际git pull --rebase至`07e824cdb67c36ddb276416
 - **完整环面。** R834–905原已付范围保；全两唇Gram/II/连续法管仍欠。99自然success但整g4.70/5.11败；105自然success，18stage7成11错，末整网0/7/5，整g4.971/5.198败；112/160/240/352各自不同初g，core约8e−7至数e−9不授同输入精化。R901保真四质量、R902实际有限未缩放cov、R905连续实驻留两jet条件式已刊。108源9063fb65/run46240685107/1/job141276556960/PID2818，首读a781f2c1；109源d2f7383a/run46240787162/1/job141276873395/PID2577、首读同源，各原18/207/21。110源482004a4/run46241134473/1/job141277950919/PID2823、首读0c39b1d0，全49科学18/207/21。R910真新出口全相p>.727及实C²匹配/宽度成本已付；R922真h=d(1+d)/2令12步每次余量≥1/2、末s>5.859375e−7；112同位置全算待刊。
 - **全物理与材料图。** R886/888/890/892原费用保。100/102/104/107分别53/58/64/71科学、两实体36/414/42各原预算继续。R896真实面积根，R900真实rolling/共享F0导，R904同一Y曲率面积与剪切全Gram已刊；R909真六jet→全时空界及仅C² rolling唯一已证；实际输入界/修图/period/degree/整法管另付。所有实际source/run/job/PID/首读见本次前完整H及原note，不以代理或有限cell授全g。
 - **闭球面。** R893/894真实材路、R898退化唯一、R903真实肩/帽错配分别只排其原范围，101/103/106 prepared不冒run。R907镜像全帽/中央/真全斜经线、两端2jet与held>6.92/D0<33已证；R914原固定平台在正时cap母线强迫y常值，0相位置跳>.021、导跳>.28，排该原精确连续族；111仅prepared。R915新初g长平台θ0由.08至.16，全斜经/两jet/held>6.89/D0<32.78付；R918原刚肩ξ⁷退化C²唯一锁点，末弦²余>.002排新指定边；113仅prepared；R920真退帽续。R916真.006宽整闭腰带全3Gram/强C²/自身signed r1已付，可嵌原全场单Gram；不转剩肩。guu不授其余Gram或法厚。R908整圈共同纵缩精确限制保，精确反证不泛化1e−6。
-- **原任务。** 73原旧cancelled、修后末态另刊；77/78/80/81/83/85/86/87/89/91/92/94/95/96/97/98及上列各原完整预算按实际终态；70 cancelled仅30/60报告网、退出未知，其余原终态/缺项依notes，责任不丢。94仍60/84完整原算；已登记原恢复继续。36旧报告的可选清理遭自动审批拒绝已取消，所有文件保留；不绕过重试删除。raw留runner，源参/整身份与必要结论保。
+- **原任务。** 73旧/修后均官方cancelled，各只10/60报告网，后缀/退出依原notes未知；77/78/80/81/83/85/86/87/89/91/92/94/95/96/97/98及上列各原完整预算按实际终态；70 cancelled仅30/60报告网、退出未知，其余原终态/缺项依notes，责任不丢。94仍60/84完整原算；已登记原恢复继续。36旧报告的可选清理遭自动审批拒绝已取消，所有文件保留；不绕过重试删除。raw留runner，源参/整身份与必要结论保。
 
 
 ## 各原runner真实规则读取与实际运行
 
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) e2007954fc771545c4d93ef45e219ee079f3d55f
-<!--run73-multiaxis-middle-true-cap-chords-->73 [实测](notes/run73-multiaxis-middle-true-cap-chords-46212994496-1.json) 双README真pull e34c90b52f7cf9e2330f900f264742c8f74434e3
 <!--run77-double-core-closed-lips-->77 [实测](notes/run77-double-core-closed-lips-46215990480-1.json) 双README真pull 3ce406c1b98ae270ec17a7c4038dd272b268ac3a
 <!--run78-prebent-radial-cap-boundary-->78 [实测](notes/run78-prebent-radial-cap-boundary-46216698593-1.json) 双README真pull b267851aeae3be1201b6e63872e4b03abdd562a8
 <!--run80-travelling-static-cell-->80 [实测](notes/run80-travelling-static-cell-46217382329-1.json) 双README真pull f247beca30e34059a6ee2b9918e23ef0f46e3222

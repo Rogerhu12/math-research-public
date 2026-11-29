@@ -247,3 +247,7 @@
 ## Run73原084eda任务 — 官方取消与实际首层
 
 [完整末态](../notes/2026-11-29-run73-original-before-guide-interface-repair-terminal.json)，9021B/Gitbf57368960364edfb8bae94c333ae9f171eba140。run46210785423/1/job141183793440 cancelled07:26:22Z；父3118退出未知，3143/3144 plain exit1/AttributeError且0报告，3145/3146 prebent仅各5报告5整网。原60报告60网只实返10/10，晚两层/后科学状态/两prebent退出未知。实stage粗Gram2523.74/1951.97及法球失败。源084edac41e96896c4fb5451289bd3445dd54b514、首读40cbc2d8、完整source角色/命令/请求/每报告与网整身份全保；修后任务独立。
+
+## Run73修后740bde7c — 独立取消与未知后缀
+
+[完整末态](../notes/2026-11-29-run73-corrected-four-family-cancellation-and-actual-coarse-returns.json)，28654B/Git27ea02898c7474eb47d36bf2f25bb453b8d91b9c。run46212994496/1/job141190654608 cancelled07:55:17Z，实际最后01:58:03Z观测；父2780/2804–2807全无退出码，两个plain各5首层报告5网，两个prebent零返回；原60/60只实10/10，余50/50未知。真Gram6157.5713/4940.7797、曲率149429.976/33060128.405、normal球与真实材弦败，完整实际最坏材料标签及报告/mesh整身份保。取消不补未知科学结论。
