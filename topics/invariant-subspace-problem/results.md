@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **已证明／四邻非零矩两半权整个原族为空** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-entire-two-half-weighted-original-trace-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-entire-two-half-weighted-original-trace-exclusion.md)：新完整weighted节点身份普通付3v−1；同m³的AB节点与一次矩给f4/g4，手写mod5链证明固定8阶QQ常数证书非零，adj普通返1。四mean、真实节点分母、全部平方根/厚度/三半权边界全保，无数学程序；旧首次断言失败仍完整冻结。
+
 - **已证明／真NV头零面的完整规范八值核心有限** — [R150-appendix-unit211-h-zero-a-zero-true-NV-head-zero-nonzero-weight-support-and-PB-four-coefficient-finite-core.md](results/R150-appendix-unit211-h-zero-a-zero-true-NV-head-zero-nonzero-weight-support-and-PB-four-coefficient-finite-core.md)：固定普通8阶S与adj把必要权R返原H/J，手算特化证R非零且deg≤200；真实PB四系数显示普通单位覆盖，全部降头与Artin厚度保，规范系数核心长度≤12degR≤2400。未计原物理位置/尺度，未证头零面空，零执行。
 
 - **已证明／四邻非零矩两对等权整个原族为空** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-entire-two-equal-pairs-original-weighted-node-unit-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-entire-two-equal-pairs-original-weighted-node-unit-exclusion.md)：完整原N/P行对展开保全部mean误差，原weighted节点差精确返4a²b²d²R³旧单位；同差为八原节点与Ew/Pw组合。合已闭R0分量，所有活动边型/平方头/碰撞/厚度与标签置换全排。七式模型及奇斜率单位作为支持定义保留，无七式执行；两half不同族仍开。
