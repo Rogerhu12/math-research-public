@@ -554,3 +554,7 @@ R815[真转型纬的整角迹](results/R815-true-two-sided-Tricomi-traces-and-mo
 ## 2026-11-29 02:14:03 UTC｜R816 one material for all actual nonaxis cap angular returns
 
 R816[同一材料的全部真帽腔回返](results/R816-simultaneous-Diophantine-angular-returns-on-all-true-cap-cavities.md)根+finite两审：有限次真实整角归一、完整有补常数KAM和Lipschitz选参，γ_n=γd^18使坏长∑d^5可和；纯I±P*满频逆损两角导并保常模/半周条件。物理径振幅、转点相位与次主项及全域匹配仍开，不冒全壳完成。
+
+## 2026-11-29 02:20:45 UTC｜R809 全物质标架与两真实帽逐容差资格
+
+R809 全14源已复核：由 R799 真接纳 934 参数和已付投影/两率原件恢复缺存六迹，保同一实际物质面，124/301/667 全列与全部三Gram/双帽/整圈位姿均留账；90原件绑定匹配。内/外真深帽界约 1.9387e−9/1.4106e−8，逐当次 tol 检查，现帽不能授全域 1e−9；先发完整源，正式实际请求后发。未有新的科学或合格壳。
