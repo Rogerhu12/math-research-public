@@ -435,3 +435,26 @@ $$
 
 原表与周期约定来源：John Cremona, [ecdata Table FOUR](https://johncremona.github.io/ecdata/)，原数据 [allbsd.80000-89999](https://github.com/JohnCremona/ecdata/blob/master/allbsd/allbsd.80000-89999) 的 blob 如上。这里 Ω_Cremona 指该原表的实周期，不将它与另一最小正周期规范混用。原表的精确秩零有理因子给 L 值非零；未假设实际 Sha 的数值等于表内解析 S。
 
+
+## 15. 实二次基变换中的两父、确切导子与属特征
+
+令 $F=\mathbf Q(\sqrt5)$，$K'=\mathbf Q(\sqrt{-3})$，$\omega=(-1+\sqrt{-3})/2$，$H=FK'=FK$。$F$、$K'$ 的判别式互素，故 $\mathcal O_H=\mathcal O_F[\omega]$。然而
+$$
+ (1+\sqrt{-15})/2=(1+\sqrt5)/2+\sqrt5\,\omega,\qquad
+ \mathcal O_F\mathcal O_K=\mathcal O_F+\sqrt5\,\mathcal O_H .
+$$
+真导子是 $\mathfrak b=(\sqrt5)$。$H$ 的判别式为 $5\cdot(-3)\cdot(-15)=225$；Minkowski 界为 $22.5/\pi^2<3$，而 $2$ 惰于 $F$ 故 $H$ 无范数二理想。于是 $H$ 的类数为一。$H$ 的单位根恰为 $\mu_6$，由次数至多四的圆分域及它的三个二次子域直接得出。对 $u\in\mathcal O_H^\times$，$u/\bar u$ 的所有共轭绝对值为一，故为单位根。若不在 $\mu_6$ 的平方中，乘适当单位根可使 $u/\bar u=-1$。此时 $u=t\sqrt{-3}$，$t\in F$，其相对范数 $3t^2$ 在 $3$ 上有奇赋值，矛盾，因为 $3$ 在 $F$ 未分歧。因此 $\mathcal O_H^\times=\mu_6\mathcal O_F^\times$。
+
+$\mathfrak b$ 在 $H/F$ 惰性，局部商 $\mathbf F_{25}^\times/\mathbf F_5^\times$ 阶六。由阶的导子类群正合列及 $h(H)=1$，
+$$
+ \operatorname{Pic}(\mathcal O_F+\mathfrak b\mathcal O_H)
+ \simeq(\mathbf F_{25}^\times/\mathbf F_5^\times)/\operatorname{im}(\mu_6).
+$$
+根单位的像有阶三，因为 $\omega$ 在 $\mathbf F_5$ 没有值。故此阶恰有两父。取 $\mathfrak a^2=((1+\sqrt{-15})/2)$ 为原 $K$ 的二次理想类。若 $t=(\sqrt5+\sqrt{-3})/2$，则 $t^2=(1+\sqrt{-15})/2$ 且 $N_{H/F}t=2$。由理想分解唯一性，$\mathfrak a\mathcal O_H=(t)$。但 $t\bmod\mathfrak b=\sqrt{-3}/2$ 在六阶局部商中有阶二，不能由三阶单位像消去。因而 $\mathfrak a$ 在这个实际的非极大阶上仍非主，两原父分别给两类。只有来自 $K'$ 的极大阶才在此直接给 $H/F$ 的单个父点。
+
+取模 $5$ 的本原四阶 Dirichlet 角色 $\eta$，$\eta^2=\chi_5$。在 $G_F$ 上 $\eta$ 限制为二次并在 $G_H$ 上等于 $\eta\circ N_{H/\mathbf Q}$ 的类域角色。它在 $\mathbb A_F^\times$ 上平凡，因为 $a\in\mathbb A_F^\times$ 的值是 $\chi_5(N_{F/\mathbf Q}a)=1$。它在 $\mathfrak b$ 以外不分歧，在 $\mathfrak b$ 的单位上的值为
+$$
+ \eta\big(N_{\mathbf F_{25}/\mathbf F_5}(x)^2\big)
+                 =\chi_5\big(N_{\mathbf F_{25}/\mathbf F_5}(x)\big).
+$$
+平方源于 $F/\mathbf Q$ 在 $5$ 的分歧指数二。这个局部角色在 $\mathbf F_5^\times$、$\mu_3$ 上平凡，且 $N_{\mathbf F_{25}/\mathbf F_5}(t\bmod\mathfrak b)=3/4=2\bmod5$，给负号。故此角色精确给非极大阶的属差。由此在 $F$ 作环类比较时，两父之和与这个带 $\eta|_{G_F}$ 扭的差保留为不同分量。原有理曲线在 $F$ 上的自然限制可传递通常 Selmer 类，却不能据此将其未扭分量的零传给该差。
