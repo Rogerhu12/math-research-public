@@ -4,7 +4,7 @@
 
 ## 授权、硬规则与实际同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-11-29 02:30:21 UTC / cadbfa0080a8dfdf3bdcbaf63d6a25c76ce294b3**。私库最近实际终端 pull 为 **2026-11-29 02:30:22 UTC / 0eb9fb3670768094a3c5978617f972b2a90bfdc0**；QUEUE 唯一本课题行仍为本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-11-29 02:31:53 UTC / b9e35b620ce54b9fc47a6c686e59af79d1d3d4c9**。私库最近实际终端 pull 为 **2026-11-29 02:31:54 UTC / 8db2f2009ff7aa4dc5707f66bc224446eb154757**；QUEUE 唯一本课题行仍为本会话进行中。
 
 根README blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题README blobd0432faff569c8e9af7ed4809847e12880976c11、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a未变，根16已读。至少每小时真实pull，随后比双README；有变只读差异立即执行。每结论实际push，NFF立刻pull --rebase循环至成功。API读取不冒充pull；公开CLI publisher真partial clone、两库pull、rebase、push，自动更新上段，QUEUE只本会话进行中。
 
