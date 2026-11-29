@@ -361,3 +361,5 @@
 - [R922｜原硬圈与正K整回转的精确符号冲突；新的完整同号折翼、整壳几何及固定小弯全回转误差界](results/R922-opposite-curvature-on-the-frozen-rim-and-a-single-sign-whole-folded-wing.md)
 
 - [R919｜用真实空间偏移、内禀长度和第二型同时控制完整闭曲面的嵌入与双序法球](results/R919-intrinsic-reach-control-for-a-complete-spatially-corrected-shell.md)
+
+- [R927｜有限解析材料的全曲率层C² Cauchy传播；完整原中央与末圈的固定材料矛盾](results/R927-propagation-across-all-curvature-layers-of-the-two-rim-frozen-material.md)
