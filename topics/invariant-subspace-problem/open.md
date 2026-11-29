@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-kappa-neighbor-quadratic-3868-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-two-pair-general-trace-3869-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；单半/λ=−µ、Z2/−6整pa2、2+2 S0闭，后者T/U/S/z/η单位。κ0必要C41仍冻；新[原邻值首一二次与整ell0排除](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-original-neighbor-monic-quadratic-and-zero-constant-face-exclusion.md)：原前两矩恢复v=A+x/2+ζe，完整第三矩T及同m全N/P给Q=ζ−2δζ²−ell，F0有反向普通标签。ell0保K0²并用完整四点Nw返回旧unit平方，故ell与1−2δζ普通单位；θ=1−2δell未付，双根/全部零头留。下一步完整正向二次模块FIRST、整h0/一般trace及一般Z/(1,4)。
+1. rankH4余211/1⁴；λ=−µ、Z2/−6 pa2、2+2 S0闭，T/U/S/z/η已付；κell/Gγ单位、θ未付及C41冻保。新[2+2一般原weighted trace/ρ二次](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-general-weighted-trace-and-reciprocal-quadratic-model.md)：四mean全误差及同m节点/Pw/Ew给τ(P−2N)=2D²[r+8(3x+η)/L]/t−8d；旧d付ρ=4D²/(Ld)，完整Qρ=Dρ²−2tρ+1+ηD²/4及所有h/k/z根、hkz=H相关。固定合法(t,η)权/Gram纤维≤16，只计该核心；不倒4−D³，非整图空性。续Ntrace付款、整h0/κ正向FIRST、一般Z/(1,4)。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
