@@ -487,3 +487,5 @@ Run123实际源bf38a773f8bd3be78e28aed3cd0d2578dcba3237/run46292713295/1，三�
 [R990完整原稿](R990-moving-the-whole-turn-pays-both-entire-caps-both-faces-area-and-thickness.md)：R990移动整个真转弯，双完整帽exact、双面及全域面积密度tol、全reach/held/grip/E3合格；原flat产品的整个真周期母线排该lower trace的exact闭合，不推固定1e−6；实际mixed>.927仍须换真实输入。
 
 [R1005完整稿](R1005-zero-phase-one-sided-normal-and-fixed-cartesian-primitive.md)：真实直边旧跨段normal stencil假二导定位；同Cartesian primitive+独立g*，整初实数Gram条件界与IEEE/非零相责任分清。
+
+[Run124完整请求](../computations/run124-fixed-analytic-guide-complete-spheres-request.json)：四独立球面原三层60报告84网、独立g*及修正真导数；实际科学返回另记。

@@ -1,0 +1,85 @@
+name: Run124 complete corrected signed-return spheres
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-larger-amplitude/computations/run124-fixed-analytic-guide-complete-spheres-request.json'
+      - '.github/workflows/visible-larger-run124-fixed-analytic-guide-complete-spheres.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: visible-larger-run124-fixed-analytic-guide-complete-spheres-${{ github.sha }}
+  cancel-in-progress: false
+
+jobs:
+  finite_amplitude:
+    name: Run124 ${{ matrix.family }} complete physical family
+    strategy:
+      fail-fast: false
+      matrix:
+        family: [standard-forward, standard-reverse, enriched-forward, enriched-reverse]
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Check out the triggering public source commit
+        id: checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flex-larger-amplitude/HANDOFF.md
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r931_four_lens_caps_and_signed_radial_profile.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r945_signed_return_and_moving_island_geometry.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r945_true_cartesian_island_and_free_shoulders.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r945_complete_closed_sphere_mesh_and_normal_pairs.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r945_true_island_frontier_turns_and_material_routes.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r945_run118_joint_island_four_true_shoulders.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r945_signed_hyperbolic_wave_and_frame.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r1005_fixed_analytic_tangents_and_cartesian_primitives.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r1005_vectorized_section_clocks.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r1005_full_periodic_cartesian_shoulder_atlas.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r1005_full_shoulder_fit_directions.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r1005_complete_material_paths.cpp
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r1005_material_route_quadrature.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r1005_run124_fixed_guide_full_sphere.py
+            /topics/visible-flex-larger-amplitude/computations/run124-fixed-analytic-guide-complete-spheres-parameters.json
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run124_fixed_guide_sphere.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_r945_true_island_and_complete_closed_sphere.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r734_exact_conclusion.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r738_exact_gap.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/run36_bent_disk_actions.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run48_readme_publications.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_science_output_identities.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/finite_conclusion_tables.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_finite_terminal_receipt.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/run124_one_complete_sphere.py
+            /topics/visible-flex-larger-amplitude/computations/run124-fixed-analytic-guide-complete-spheres-request.json
+            /topics/visible-flex-larger-amplitude/notes/run124-fixed-analytic-guide-complete-spheres-*.json
+      - name: Select the pinned public numerical Python
+        id: python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: 3.12.14
+      - name: Fit the complete independent R1005 physical mode
+        if: ${{ always() && steps.checkout.outcome == 'success' }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'
+          PYTHONUNBUFFERED: '1'
+          RUN124_PYTHON_SETUP: ${{ steps.python.outcome }}
+        shell: bash
+        run: >-
+          python -u topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run124_fixed_guide_sphere.py
+          --request topics/visible-flex-larger-amplitude/computations/run124-fixed-analytic-guide-complete-spheres-request.json
+          --family ${{ matrix.family }}
+          --setup-conclusion "$RUN124_PYTHON_SETUP"

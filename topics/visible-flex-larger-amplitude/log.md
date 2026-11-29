@@ -303,3 +303,9 @@ root独立核官方run及jobs：18:16:12Z cancelled，run更新18:16:13Z；科�
 完整17743B R1005根逐段复核，旧端法向stencil在真实直段注入假二导和逆向切向，初相原g目标不能用F0自身Gram替换。修复使用解析共享速度两jet和其同多项式积分，四端校正真导数全部计入；实数Hermite理论明确独立于IEEE数值和全时几何。原Run118全部实际返回保留。第41次官方publish run46295419375/job141448179351成功18:28:46Z，四项各普通main结论已实刊。
 
 本条公共Actions真实CLI pull于2026-11-29T18:42:43.715059+00:00至c69d60bc2cca6e0cbc22756d693dfdb8be56fed9后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 Run124-full-fixed-analytic-guide-spheres — Astra-larger-e4e2a2bf-20261126
+
+根完整读并核13新交付文本与15继承科学/控制整身份，科学输入15、完整四作业原60报告84整网不缩。独立analytic g*、全13图、两真周期、完整原法球/II和全原优化保；全原route节点/点对/方向，极值另Python同节点真实积分。所有科学仅公共Actions，未经本地AST/编译/探针。四套公共worker分别保真实PID、冻结输入、逐相完整原报告身份；首actual run仍待返回，绝不把此准备当成功。root静读确认初场real-Hermite条件界与实际浮点观察分列；现移动网取整、零相独立primitive与42次cap逆不自动定义严格全时C²家庭，R1014后继真表示另研究，不改本次预算。
+
+本条公共Actions真实CLI pull于2026-11-29T18:42:46.252410+00:00至1f0145f217239e67499bd0e1c8bc69892bd90901后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
