@@ -363,3 +363,5 @@
 - [R919｜用真实空间偏移、内禀长度和第二型同时控制完整闭曲面的嵌入与双序法球](results/R919-intrinsic-reach-control-for-a-complete-spatially-corrected-shell.md)
 
 - [R927｜有限解析材料的全曲率层C² Cauchy传播；完整原中央与末圈的固定材料矛盾](results/R927-propagation-across-all-curvature-layers-of-the-two-rim-frozen-material.md)
+
+- [R921｜真实全圈弧长归一与全径零端矩三姿态校正；完整混合行积分严格下降](results/R921-circumferential-arclength-and-global-mixed-metric-correction.md)
