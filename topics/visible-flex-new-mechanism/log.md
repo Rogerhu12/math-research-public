@@ -21,3 +21,7 @@ R896四节证明root逐式及双审通过：两完整时钟、真分隔腰和同
 ## 2026-11-29 16:55:50 UTC｜Resume two complete material fields and retain the original ETag failure
 
 R811136/R850242 六源已实际 c03a8d73 推送；现各请求只补四实际管理字段，反向逐字还原模板，1.0/127与233旧绑定和全部原费用不变。R827 原零科学 ETag 失败/FIRST 已存 d837d352；新两源从已认证中央目录取真实强 ETag、写回原 OrderedOriginal 同一 spec，再走原 If-Match/完整 SHA 守卫；root 对旧 R754/R796 实际字段及新全源/WF与双审核过。全部科学仍待自然终态。
+
+## 2026-11-29 16:57:21 UTC｜Preserve complete R894 material return and authenticate R852 original state
+
+R89486 run46284761538/job141414761216 全步自然16:50:16成功，FIRST378686B/cf266d66…一次；whole15319623430/2860642363/cf82f7f6…；新增16284、复用8759、科学927588767742ns、I/O28158396389ns；frozen=null/next=null/continuous=false，完整9979B原印本保全。R852242两metadata源已root全文及同级核，按1670+76782+108932=187384全对象、408叶、完整费用/失败/未付栈读实际22.736GB，零科学重付。

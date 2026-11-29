@@ -1,0 +1,84 @@
+name: R852 authenticate every original transverse material operand and cost
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-new-mechanism/scripts/r852_complete_natural242_three_native_material_returns.py
+      - .github/workflows/visible-r852-complete-natural242-native-material-metadata-20261129.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r852-material-original242-metadata
+  cancel-in-progress: false
+jobs:
+  metadata:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /.github/workflows/visible-r852-complete-natural242-native-material-metadata-20261129.yml
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r802_receive_completed_cartesian.py
+            /topics/visible-flex-new-mechanism/scripts/r760_completed_paid23_prefetch.py
+            /topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py
+            /topics/visible-flex-new-mechanism/scripts/r796_fast_verified_reusable_cartesian_archive.py
+            /topics/visible-flex-new-mechanism/scripts/r852_native_first221_failed_material_checkpoint.py
+            /topics/visible-flex-new-mechanism/computations/request-r852-original229-complete-material-column-resume-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r852-actual242-complete-return-and-original-validation-frontier-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/r852_complete_natural242_three_native_material_returns.py
+            /topics/visible-flex-new-mechanism/scripts/r852_complete_natural229_all_operands_and_costs.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Validate the original file bindings and load the native header reader
+        run: |
+          sha256sum --check --strict <<'PINS'
+          6fcf6c8f2a10c5e7eb9fa608e8ecb36352182b81be88dfdc903e2eeff2237f96  topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+          f30e44f1a9bc5917dfb0afd8f9549e4152bb77c80fb34f11215270d5bef947a9  topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+          3c83afa9798eb94f9b7ae40ca4ab1b73962f53b2845ee1a9793ee8dcb229d89a  topics/visible-flex-new-mechanism/scripts/r802_receive_completed_cartesian.py
+          76d0f476c75480f24f55f858448416161150389cc5e6c881fa962764a804ef69  topics/visible-flex-new-mechanism/scripts/r760_completed_paid23_prefetch.py
+          7693f9c57c7218f8a1ccc561345af85be1dedd175cf5eb26c271b7519917a2f2  topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py
+          28768bdfa553246a08d7b40f578cc2abf6ccaadf68bce7d484dc22b92d39817a  topics/visible-flex-new-mechanism/scripts/r796_fast_verified_reusable_cartesian_archive.py
+          7930a2f0e659e0d6b37977ef982c7656e970d8c69bddbf3a3f8d9f6fc74929c5  topics/visible-flex-new-mechanism/scripts/r852_native_first221_failed_material_checkpoint.py
+          2805f8828986d7c0db352ca9af9a33f31fa6b8b24b8327d814d40f37eb7eeaf4  topics/visible-flex-new-mechanism/computations/request-r852-original229-complete-material-column-resume-20261129.json
+          e825090790498820b9101c3d96cd37149ec5d8c1b39e9faf48e89078902e5388  topics/visible-flex-new-mechanism/computations/r852-actual242-complete-return-and-original-validation-frontier-20261129.json
+          9fde8c08a90b19371cc584eaa2a8cf45459152dc32f79f564e9a698549076439  topics/visible-flex-new-mechanism/scripts/r852_complete_natural242_three_native_material_returns.py
+          09052e62b1c38bea19a1e9759b16cb0a8f892895e181e6245a5e2c71d473f214  topics/visible-flex-new-mechanism/scripts/r852_complete_natural229_all_operands_and_costs.py
+          PINS
+          python -m pip install --disable-pip-version-check --no-cache-dir numpy==2.3.5
+          PYTHONPATH=topics/visible-flex-new-mechanism/scripts python -c 'import r852_complete_natural242_three_native_material_returns'
+      - name: Prepare the original wide-directory uploader
+        run: |
+          mkdir -p r852-242-original-native-metadata
+          python topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py bootstrap --receipt r852-242-original-native-metadata/upload-bootstrap.json
+      - name: Read the whole completed ZIP and verify every native charge and member
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r852_complete_natural242_three_native_material_returns.py
+          --request topics/visible-flex-new-mechanism/computations/request-r852-original229-complete-material-column-resume-20261129.json
+          --printed topics/visible-flex-new-mechanism/computations/r852-actual242-complete-return-and-original-validation-frontier-20261129.json
+          --out r852-242-original-native-metadata/original242
+      - name: Preserve the authenticated source documents, complete costs and original operand index
+        if: always()
+        uses: ./.github/actions/visible-original-upload
+        with:
+          name: r852-242-original-native-metadata-${{ github.run_id }}-${{ github.run_attempt }}
+          path: r852-242-original-native-metadata/
+          include-hidden-files: true
+          retention-days: 30
+          if-no-files-found: error
