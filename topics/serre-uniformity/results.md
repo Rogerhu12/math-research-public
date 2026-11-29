@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原分母全部带标记理想的高特征消去（已证明）**：[R1429](results/R1429-original-marked-denominator-ray-array-and-high-character-vanishing.md)由真主理想式和原第三位，得到整个p射线模p中的逐线恒等[a_C]=[(Z⁶)]+c3 r_C。深W轨单射，全部其它非平凡特征消失；每个非实高型在射线群的存在亦付，给同一N全部齐次式。未假高型类群零或不同素因子独立，未得p上界。
+
 - **原两组同源判别式、同主元互反与精确第三位（已证明）**：[R1427](results/R1427-original-isogeny-discriminant-array-and-flat-third-digit.md)给完整增广Kummer秩p、原W(1)及同α双读数。c1的Hensel真根位移与Kato归一给临界主单位，finite-flat正交使λ=η；原差类定位零恰R1404全商全位当地p可除。固定射线h导子p+3，将原第三位明确写成原分母带标记求值和；所有号、fℓ及原±保，尚未排该和为零或大p。
 
 - **原四CM的完整伴随射线与同主元跨处约束（已证明）**：[R1426](results/R1426-original-full-adjoint-ray-and-same-generator-local-constraints.md)付strict/flat W群、原满三维射线C和独立CM模p²方向S。同一类群主化元α在原分母给C、在p给S；真实邻矩阵满足C²=−SχI及χ0 iff C0，S0须C0。模p³的原Tate关系另给每个真分母的明确非齐次向量方程。固定A商判别式的(5)Robert投影真生成对偶，原F替代的单配对自动相消。所有固定有限例外和p²scalar质量保留，未用群大小代素因子质量。

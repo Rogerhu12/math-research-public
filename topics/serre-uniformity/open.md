@@ -55,6 +55,8 @@ R1411–1417 全文、原公式和各边界沿[完整前态](open-archive-2026-1
 
 [R1427](results/R1427-original-isogeny-discriminant-array-and-flat-third-digit.md)：原p+1判别式阵列的增广Kummer群秩p，与固定A及旧四维群独立；旧标量盲点仍须同一T排列。新的W(1)类与旧伴随用同一α、不同权重在同N上读取。原c1真t=s+1与Hensel/θ首项、y^p和y^(p+2)的pth图精确给k#=kF−ηkA：p定位属于原flat⊥，且零 iff s≥2 iff R1404全部原循环商/当地位可p除；原η=±保。最小dual Selmer零使原N的奇异权−6vℓZ B_C唯一决定k#。固定A,p的h经Robert实际单位与深类归一，导子指数p+3；原第三位 c3=Σ_(ℓ|N)(6vℓZ/fℓ)Tr(B_C h(Frob_l))，h各值由固定射线主化元和两槽截断读取。尚未证明此和非零，不能从方程/排列数推EDS质量上界。
 
+[R1429](results/R1429-original-marked-denominator-ray-array-and-high-character-vanishing.md)：原N的每个D位按Tate连通线组成互不交a_C，乘积(Z⁶)；真主式为(Z^{6(p−1)}U_F,C/U_A,SC)=a_C^(p²−1)，包括p处完全相消。在整个R=Cl_(𝔭^(p+3))(D)/p有[a_C]=[(Z⁶)]+c3 r_C，固定深W的r_C为p+1个不同范数一向量。原t2时全部异，t≥3时全部同，正好原全商当地p可除条件。全高特征ρ^j（含quadratic）均消，不需相应普通类群p部消；pro-p射线自由商另付每个非实高W_j至少一份。所有这些固定h_j给同一N标记的齐次式( DR.4 )，各fℓ/位数保真；原Z的实际大小、不同素因子的相干消去仍需消费，方程数不代上界。
+
 ## O1：原两jet及真实p进位
 
 R1194–1385全部Dixon/Hahn/Racah、Fourier/Cartier/Padé、三挠和相对Picard原式/source/run/hash逐字保于[本次完整前态](open-archive-2026-11-29-before-signed-doubling.md)及原文；不重跑旧窗。AT像、g/W末项、两个−p−1槽、两迹O单位与非对角盖、真六盖惯性均保。R1305同一d=ord₀H_p=ord₀q_N=ord₀r_N；相邻单位、几何简单或群不可约不付e/K₄非同零。
