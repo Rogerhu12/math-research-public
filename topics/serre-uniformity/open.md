@@ -122,6 +122,8 @@ R1257同一最高KS/full-six回返及相位给good Hecke检测N≤12p；Q属实�
 
 [R1275](results/R1275-original-marked-elliptic-Lame-CM-period-and-bounded-primitive.md)：原Fermat/good坐标实际给U=γbz、V=v₀(b³−z³)，κ_E=γ/(2v₀)，原PF化(D²+U/4)f=0。全局f₁=zbQ(z³)/Q₀的C(ω/f₁²)=−Q₀²ω；同源部分分式给Σ(Df₁(P))^(−2)=Q₀²/δ，并显式Z₀∈k[U³]、deg g与(D²+U/4)Z₀=−2(Q₀²/δ)(UD+V)f₁。原端点F的有限表达与L(TA)=4/3[t^(m−1)]zf₀⁴保准确相位；两个实际周期共同零仍待排。
 
+[R1279](results/R1279-original-two-terminal-periods-and-marked-elliptic-Lame-equations.md)：原正核给G₊=JT_A/A₁和L_m G₊=Jf₁/κ_E²；η∈pW时唯一负前驱P_A次数<N，全SS节点真实Φ_A^p插值准确给S₋及G₋的J²S₋强迫。两原周期共享H₀=F^(3/2)G^(1/2)，分别读[X^N]H₀(1−X)^(−2/3)和[X^N]H₀R_A，第一端零时第二端合法降一层。不得把它们当两齐次解，节点Frob、字符与同标记除法全部保留。
+
 ## O5：原固定 Y 的有效断点
 
 R805–930 固定源/全jets/两图/Norm/trace/锚/运行 pins 见[逐字前态](open-archive-2026-11-28-before-exact-Lame-conjugation.md)沿链，不重算。R907原四artifact真404，producer_inputs_pending；不能据摘要重造数组。五目标128→672、E2176九NormΦ/两端格仍需原 producer。未付 real Rcal I_Z³、YP/FM128/634、508主部rank507、P1 c/a、原σ/cY、活跃eη、d/N、nonp/Poincaré/splitting。R870的16ni/1959位d*须合法好约化非零；YL1=0非rank0、UE=dY+2period、End⁰G=F、torus≥g+1、μ3qφ*=0均不删Y。

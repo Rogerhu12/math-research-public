@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：d4c1946f2fdba26b252db5b5e5b7f6a5ba5e962f**（2026-11-29T01:07:45Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：8e8c15d2fd2af6b4f284f265c7bf7f4f81b5609f**（2026-11-29T01:11:00Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 23:26UTC执行环境失联，候选blob保全，既有公开publisher真pull/rebase/push未改边界；23:37重建blob:none/depth256部分clone并恢复CLI。23:56UTC pull因workspace磁盘满失败，保全未推R1252 patch后仅搬本会话副本到/tmp并保持原路径；候选仍存workspace。所有回执沿log。数学程序仅公开Actions，本地只文本/git/metadata；root管main，代理candidate。新代理gpt-6.2-astra/ultra；每结论即推，非快进立即rebase重试。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H逐字前态](handoff-archive-2026-11-29-before-marked-Lame-period.md)、[最新open前态](open-archive-2026-11-29-before-integral-period-jets.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H逐字前态](handoff-archive-2026-11-29-before-class-three-signatures.md)、[最新open前态](open-archive-2026-11-29-before-integral-period-jets.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支与未付全局门
 
@@ -26,21 +26,15 @@ R1249实际TA的Hahn/cA单位使用不同泛函，不能换两原jet、canonical
 
 ## O2/O3：原全mask与真正标记Kummer
 
-R1179所有奇3..p−2 c_s含principal，高forced c_sΔc_s=0，低偶保Bernoulli mask不得反除。R1237principal κ=(37−28χ2)/4单位；R1239末G_(p−3)(Z−Z′)/2单位仍未与全mask矛盾。Z,Z′∈Fp不预设互负；p1019旧窗不扩扫。
+R1179全部奇3..p−2 c_s含principal，高forced c_sΔc_s=0，低偶保Bernoulli mask不反除；R1237principal κ=(37−28χ2)/4单位、R1239末G_(p−3)(Z−Z′)/2单位仍不排全mask。Z,Z′∈Fp不预设互负；p1019旧窗不扩扫。R1245/46真实三2商/方差与R1250/52交比Std/相对Norm零专化皆保尺度，变动相对类群/regulator仍待。
 
-R1245/46真实三2商trace、odd仿射读数与跨twist方差全尺度已付。R1250真交比Std几何单射，R1252专化为FH/F相对Norm零Kummer类：普通单位复维1/全实2、p半局部维2，变动类群/regulator/专化不能删。R1256原有向包的纠缠Hilbert determinant在整个Gaussian族自动，不能排节点。
+R1263原ψ₂²完整±p标记给s7每Gaussian节点unit及增长非范2维包，全部−1分母Frob提升平方1比例p^−d；R1265全部+1分母保圆单位C_s、同尖点v0和独立3d包的精确gcd比例。皆依赖E的必要筛。R1256/67真正有向Hilbert、整AH四层/BV及Appell末两端已核，但增长族在整个Gaussian first-lift盘自动；不能由此排点。完整源及全部mask沿本次H前态/open。
 
-R1260真有向r2仿射Z读数及低权高度给增长异χ Std族；负一分母在二挠未分歧换位片上的Frob提升平方1比例p^−d。R1263改用原ψ₂²完整±p标记非范2维模，s7每点unit并有增长非零直和，全部负一分母无二层附加条件。R1265全部正一分母保实际圆单位C_s及同尖点v0相位，独立3d包的准确允许比例由原gcd和给出。都只为依赖E的必要筛。
+R1271：p≡1(3)全部原异常曲线模2为S3，L/k₂反圆分三次仅准导子1或2；保单位像与J⊄3Pic O₂。纠缠时分母赋值2p倍、+1全裂/−1换位及j=A³/B^(2p)相位。R1272：整j纠缠奇d有同一扭F、F^(k)导子d²及非零2p倍迹，p²≤B(d²)，完整小导子覆盖d>707；固定k₂归约界仍依赖域。
 
-R1267整j的全标记包/Tate对偶在唯一p位满足有序Hilbert必要式；整AH四层与BV唯一负次保p!进位，Appell两末端及同a真CM标定使s5、增长s≡3(4)族在整个Gaussian first-lift盘恒自动。原mask、其它SS和真正全局算术继续。
+[R1276](results/R1276-original-entangled-small-class-numbers-and-good-reduction-support.md)纠缠任意j排h2,4；R119的分歧q≥p²+4与完整小类数表冲突。整j的883、907由完整M({d})空集排，故h≥5。较大变化域未关。
 
-[R1271](results/R1271-original-full-two-division-image-and-anticyclotomic-cubic-conductor.md)p≡1(3)的每个原异常候选都须模2全S3，L/k反圆分三次仅准导子1或2（后者2惰性）；保真实单位像及J⊄3Pic O2，三次最大环disc=d_k f²。Gaussian full-p域与L的交准确由εN=sgnE2决定。纠缠时全部分母赋值2p倍，+1全裂、−1未分歧换位，并保j=A³/B^(2p)的Legendre相位。只此全范围C3支已关，变化k的S3继续。
-
-[R1272](results/R1272-original-entangled-integral-conductor-and-class-number-one-exclusion.md)：p≡1(mod3)、p>37、整j且k₂=k_N=k时h(k)≥3；奇基本判别式绝对值d满足同一有理扭F与F^(k)导子均d²，原惰性见证迹为非零2p倍，故p²≤B(d²)。纸面关闭h=1；完整小导子覆盖给d>707，关闭h=2。固定k₂另有有效但依赖该域的归约；变化域、非整j及不纠缠支仍OPEN。
-
-[R1276](results/R1276-original-entangled-small-class-numbers-and-good-reduction-support.md)：p≡1(mod3)、p>37、k₂=k_N=k时，对任意j均排h(k)=2,4；原2惰性及3不分歧过滤完整表后，每域有q≡1(4)、q≤137分歧，违反已付R119的q≥p²+4。整j的h3仅余883、907，但作者已完整求得M({883})=M({907})=∅，故h(k)≥5。奇d的同j导子d²扭曲族至少2^ω(d)类；变量大域和非整j仍OPEN。
-
-[R1277](results/R1277-original-odd-two-division-discriminant-and-dyadic-inducing-field.md)：p≡1(mod3)、p>37且二挠基本判别式d₂奇时，实际k_N=Q√(−m)，m为|d₂|的正奇平方自由因子且3∤m。Q8处整个Weil射影像的素于p忠实约化恢复同一诱导域，DFV排二进指数3。虚二挠类数1或3的素判别式仅余k_N=k₂或Gaussian；原变量四次CM归约与小理想迹检验排后者，故任意j自动纠缠，整j这两类全排。
+[R1277](results/R1277-original-odd-two-division-discriminant-and-dyadic-inducing-field.md)奇d₂迫k_N=Q√(−m)、m为|d₂|奇因子且3∤m；同一Q8诱导域的二进指数由DFV排3。虚二挠类数1/3的另一Gaussian候选经原可变四次CM参考、R40小理想检验全排，任意j自动纠缠；整j这两类全排。非整j及一般k₂继续。
 
 ## O4：同一actual格、完整MW与指定CM盘
 
@@ -57,6 +51,8 @@ R1257/68实际a1检测N≤12p给整Hecke A≅Λ*≅Λ、Q∈Aodd；v=xe+qye，R=
 [R1274](results/R1274-original-primitive-CM-BT-quotient-and-local-point-divisibility.md)在同一双PD除整个CM晶体共同p幂，得实际ψ:H→C、i:C→H与ψi=[p^s]。深tame固定点准确为W、Λ；原PC与q前驱P′给局部商W/(η,b₀,b₁)。额外p≡2,5(9)充分大行b₀特征零非零，不推模p单位或全局除点。
 
 [R1275](results/R1275-original-marked-elliptic-Lame-CM-period-and-bounded-primitive.md)：原Fermat/good坐标实际给U=γbz、V=v₀(b³−z³)，κ_E=γ/(2v₀)，原PF化(D²+U/4)f=0。全局f₁=zbQ(z³)/Q₀的C(ω/f₁²)=−Q₀²ω；同源部分分式给Σ(Df₁(P))^(−2)=Q₀²/δ，并显式Z₀∈k[U³]、deg g与(D²+U/4)Z₀=−2(Q₀²/δ)(UD+V)f₁。原端点F的有限表达与L(TA)=4/3[t^(m−1)]zf₀⁴保准确相位；两个实际周期共同零仍待排。
+
+[R1279](results/R1279-original-two-terminal-periods-and-marked-elliptic-Lame-equations.md)：原正核给G₊=JT_A/A₁和L_m G₊=Jf₁/κ_E²；η∈pW时唯一负前驱P_A次数<N，全SS节点真实Φ_A^p插值准确给S₋及G₋的J²S₋强迫。两原周期共享H₀=F^(3/2)G^(1/2)，分别读[X^N]H₀(1−X)^(−2/3)和[X^N]H₀R_A，第一端零时第二端合法降一层。不得把它们当两齐次解，节点Frob、字符与同标记除法全部保留。
 
 ## O3/O5/O6及永久边界
 

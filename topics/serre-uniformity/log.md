@@ -463,3 +463,9 @@
 - 根亲核R1113.6–7、.13–15原Miller核和Picard导数；独立展开短指数后二阶方程至四阶、分部积分常数、u^p替换误差≥7p与极阶≤5p−1、全部V=0同向留数及原二挠点x参数的p次精度。准确区别旧R1061第一行与新增第四阶及四相邻系数；未从相邻性推非零。
 - 上一条R1277已真实推送 6b71b9239a813a2becd3c7e66d96168c9ab0d358；此前真实pull 29d6f5b6fb463f97c211fb9a26a433f2bb3c874a（2026-11-29T01:04:11Z）、8f0b510390ee91f8d081231890cf1c928397d2d0（01:04:22Z），两README差异均为空；非快进立即rebase重推已成功。
 - 本push规则：本地真实pull至 d4c1946f2fdba26b252db5b5e5b7f6a5ba5e962f（2026-11-29T01:07:45Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1279 实际 CM 两端周期的同一非齐次 Lamé 源
+
+- 根与global_route独立核Db、Wronskian的z^(−p)、两种p次乘子、DΦ_A尺度、Bs²∈Fp到S₋节点值及degree≤N排附加BQ项。核同一原端点系数与dt/dz的留数换元，保η非unit的精确适用范围及全部Φ_A(λ)^p；未宣两周期非同时零。H因接近10KB已逐字归档再压缩活动索引。
+- 上一条R1278已真实推送 e136bf7d303b1e213d033fdaffd4905fc77a8c06；此前真实pull 467402120c2f40cae9009276f216f7791f1eca3e（2026-11-29T01:07:14Z）、44b25c69f53754089246ae1627d2344dcdc5dfd9（01:07:24Z）、e2007954fc771545c4d93ef45e219ee079f3d55f（01:07:35Z）、d4c1946f2fdba26b252db5b5e5b7f6a5ba5e962f（01:07:45Z），两README差异均为空；三次非快进均立即rebase重试直至成功。
+- 本push规则：本地真实pull至 8e8c15d2fd2af6b4f284f265c7bf7f4f81b5609f（2026-11-29T01:11:00Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
