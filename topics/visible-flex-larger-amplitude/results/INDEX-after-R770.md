@@ -522,3 +522,7 @@
 ## R857：真实经线流给完整正常管与全局reach的充分条件
 
 [完整证明](R857-a-meridional-flow-tests-the-whole-signed-normal-tube-of-the-wide-double-core-torus.md)：真实宽torus的整个±.1422正常带避中轴/竖轴；空间经线流到参考torus的真实degree为±1。若全主曲率<1/.1422且每点每偏移n·X(F+dn)>0，覆盖度1与同流线偏移单调给全部嵌入和完整reach≥.1422，不先假设嵌入。一个世界定义的Λ=1200使两整核心自动通过，只剩两lip的连续全II和真实偏移单标量；有限采样不冒全包络。偏移经度用真实world角，全部空间非局部接触由同一流线单调一次覆盖。
+
+## Run85：完整固定trace预约与四片真实正常流
+
+[完整源参任务](../notes/2026-11-29-run85-full-reserved-density-and-signed-normal-flow.md)：26科学输入、三yaw .02/.06/.12、H=.47/L=.90/r=.17，指数三向端矩与真物理l。原18stage/三冻结17/33/65/三69相7网，九真偏移全四片流向/Λ范围/材料地址和原全II/法弦并求；原完整正容差运行不因精确局部障碍取消。
