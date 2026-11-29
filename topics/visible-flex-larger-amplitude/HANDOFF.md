@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29 00:25:12 UTC启动本次终端同步；最后真实pull/rebase至`f0e5503619a5bbfa0668a1f5b114044583f57dbf`，双README未变，终端git推送。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec；至少每小时真pull，变动仅读diff即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-29 00:25:26 UTC启动本次终端同步；最后真实pull/rebase至`795856771a76f83b8028448bad1652c177c5ce54`，双README未变，终端git推送。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec；至少每小时真pull，变动仅读diff即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -19,6 +19,7 @@ root于2026-11-29 00:25:12 UTC启动本次终端同步；最后真实pull/rebase
 - R808/65使用原多项式负腰g；R809另预弯g含真实mixed/elliptic片。65原11源/四族三层60报告+60整网，13/25/49相完整继续。R810给两个真实quarter的无损Darboux边值、两端六jet/世界pose和双annuli周期；[68原完整任务](notes/2026-11-28-run68-full-periodic-quarters-and-joint-centre.md)16源，plain/prebent各metric/tube四族60报告+60网，实际run46203673392/1、PID2824–2827。局部Cauchy germs不冒整quarter，两个g不混拼。
 - [R813全带Codazzi种子](results/R813-macroscopic-shear-across-both-shoulders-and-a-two-cap-Codazzi-initializer.md)在两种各自g同时付双帽traction和八真实shear泛函；全带强迫末shear>.32，种子不授Gauss/空间终姿/全厚。[70完整原任务](notes/2026-11-29-run70-complete-global-codazzi-stress-and-physical-spheres.md)保21科学输入、四族三层60报告/60整网及13/25/49相，联立真实余方程；68原预算不改。
 - [R814双核新固定材料](results/R814-two-cap-double-kernel-with-nonzero-integrable-tilt.md)保真正j2/j3核、非零二阶相对tilt及4/5/6横截、厚参考和小幅三次Gram余项；有限宏观角/非线性全g仍欠。 [R816](results/R816-scalar-Darboux-inverse-design-and-two-cap-planar-development.md)给有限高度的径向逆设计、外整圈自动全周期、双端真实Cartesian发展及全Gram界；真实g0误差≤2ε/(1−ε)。71用非对称外壳/内握闭球，angular余项和全厚仍欠。
+- [R815全相完整中央](results/R815-full-phase-common-end-poses-on-the-complete-rectifying-middle.md)在原两g各自真两帽不变下，以两实根付[0,.9]整中央三Gram/共同SE3/全宽不折及实际shear；两肩各真Codazzi双traction可解。Gauss/空间接合/全厚仍欠，72继续。
 - R798有限全Bour环带与三个闭torus接合各已明确，link=1和薄厚度障碍保持；R802宽凹两turn/闭guide、R804小幅双帽/中央和特定宏观x帽两障碍已登记，旧R804输入没有运行。不再重复薄参数或被排帽形。
 
 ## 原运行的真实责任

@@ -230,3 +230,7 @@
 ## R816：有限高度逆设计、真实双帽发展及实际初始g0误差
 
 [完整9784B证明](R816-scalar-Darboux-inverse-design-and-two-cap-planar-development.md)给2ED=2EA+2B−E′C和单一真实高度的径向线性ODE；未消掉的全角残差/另一端E/两jet均收费。外完整平圈使D=0的整个annulus Euclidean holonomy真平凡；两端径向发展+固定C²拼接在同一物理闭球上给2Q+Q²全Gram界。对实际g0=F0*e用2ε/(1−ε)，设计阈值≤1e−6/(2+1e−6)，不随时间或精化改g。有限非对称外壳/内握的reach、宏观held和E(3)商仍须同场支付。
+
+## R815：原两固定g的全宏观相位完整中央与两肩边界
+
+[完整18558B证明](R815-full-phase-common-end-poses-on-the-complete-rectifying-middle.md)将真中心锚置near-tip a=2.9999，以统一严格单调的axis根h和正密度根λ支付原完整[0,.9]内的共同三维端姿；全宽1+χη′>.397，整个中央真三Gram准确、末mixed II>.039。各肩分别无Killing，故对真实帽/完整中央两边traction可构造全域Codazzi及所需通量。Gauss/第三端II/物理端姿双周期与全厚尚未解，run72直接继续两肩有限系统。
