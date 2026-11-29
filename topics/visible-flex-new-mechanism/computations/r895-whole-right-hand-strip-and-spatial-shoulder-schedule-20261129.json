@@ -1,0 +1,207 @@
+{
+  "completed_source_directory": "completed-r851-natural-input",
+  "completed_r858_directory": "completed-r858-shared-Enneper-input",
+  "parent": {
+    "kind": "R851",
+    "parent_identity": "88b9cfebb4fa9bc0e8a0dea84a6456b08b765a426f452a69f56dec0c351863a4",
+    "q_identity": {
+      "dtype": "<f8",
+      "sha256": "fb8f5f9469f51572798428c4836af95aaaa9c368a300a3f7e37b1f058213e76f",
+      "shape": [
+        346
+      ]
+    },
+    "net_key": [
+      97,
+      97,
+      4,
+      12
+    ],
+    "completed_parent": {
+      "run_id": 46235399877,
+      "job_id": 141260189708,
+      "head_sha": "da01bafbb5de8a7138458e0ea3bde3c150f195a6",
+      "naturally_completed_at": "2026-11-29T07:09:50Z",
+      "expected_conclusion": "success",
+      "artifact_id": 15300347526,
+      "artifact_bytes": 5438952107,
+      "artifact_sha256": "475d5834b3252d40cb222f5c29675b06642ff7342ac7d7039f57f622fcadf54b"
+    }
+  },
+  "degree": [
+    6,
+    7,
+    3
+  ],
+  "design_degree": 4,
+  "frozen_material_identity": "R877-a1over25-w6over25-fixed-two-angle-shoulder-v1",
+  "original_peak_radii": [
+    0.7884615384615384,
+    0.7870063867460947
+  ],
+  "science_seconds": 2400,
+  "radius": 0.12,
+  "slope_order": 2,
+  "slope_depth": 22,
+  "levels": [
+    {
+      "iterations": 2,
+      "work": {
+        "radial_basis": 5,
+        "band": 3,
+        "radial_quadrature": 3,
+        "angular_quadrature": 21,
+        "material_r": 8,
+        "material_phi": 11,
+        "shell_r": 27,
+        "shell_angles": 41,
+        "rim_order": 22,
+        "offset": 0,
+        "tail_rings": 5,
+        "degree_depth": 7
+      },
+      "independent": {
+        "radial_basis": 7,
+        "band": 4,
+        "radial_quadrature": 4,
+        "angular_quadrature": 29,
+        "material_r": 10,
+        "material_phi": 15,
+        "shell_r": 33,
+        "shell_angles": 49,
+        "rim_order": 26,
+        "offset": 0.31,
+        "tail_rings": 7,
+        "degree_depth": 7
+      }
+    },
+    {
+      "iterations": 3,
+      "work": {
+        "radial_basis": 8,
+        "band": 4,
+        "radial_quadrature": 4,
+        "angular_quadrature": 31,
+        "material_r": 11,
+        "material_phi": 15,
+        "shell_r": 33,
+        "shell_angles": 49,
+        "rim_order": 26,
+        "offset": 0,
+        "tail_rings": 5,
+        "degree_depth": 8
+      },
+      "independent": {
+        "radial_basis": 10,
+        "band": 5,
+        "radial_quadrature": 5,
+        "angular_quadrature": 39,
+        "material_r": 14,
+        "material_phi": 19,
+        "shell_r": 39,
+        "shell_angles": 65,
+        "rim_order": 30,
+        "offset": 0.31,
+        "tail_rings": 7,
+        "degree_depth": 8
+      }
+    }
+  ],
+  "column_block": 24,
+  "geometry_weight": 3,
+  "trust": 0.02,
+  "damping": 0.02,
+  "check_step": 0.000002,
+  "check_seeds": [
+    864,
+    3269
+  ],
+  "operator_tolerance": 0.00035,
+  "backtracks": 6,
+  "geometry_relative_slack": 0.001,
+  "peak_slack": 0.003,
+  "snapshot_angles": 16,
+  "phases": [
+    0,
+    0.7853981633974483,
+    1.5707963267948966
+  ],
+  "completed_r857_valley": "topics/visible-flex-new-mechanism/computations/r857-actual29-complete-native-two-axes-and-whole-position-20261129.json",
+  "stationary_mass_quadrature": 128,
+  "valley_lift_margin": 5e-7,
+  "completed_r859_directory": "completed-r859-for-normal-geodesics",
+  "completed_r859_original_configuration": "topics/visible-flex-new-mechanism/computations/r859-closed-Enneper-frozen-metric-second-clock-20261129.json",
+  "Gram_weight": 1,
+  "reference_cells": 128,
+  "independent_slack": 0.002,
+  "original_outer_material_identity": "R858-section-6-binary-root-lift-real-arithmetic-R851-ten-native-design-coefficients-v1",
+  "cone_input": "log_transverse_speed",
+  "cone_half_order": 64,
+  "stationary_meridian_radius": 0.125,
+  "active_material_identity": "R877-a1over25-w6over25-fixed-two-angle-shoulder-v1",
+  "stationary_metric_identity": "R893-parallel-1over8",
+  "shoulder_constructions": [
+    [
+      "independent_outgoing",
+      1
+    ],
+    [
+      "independent_outgoing",
+      -1
+    ],
+    [
+      "outgoing",
+      1
+    ],
+    [
+      "outgoing",
+      -1
+    ],
+    [
+      "rounded",
+      1
+    ],
+    [
+      "rounded",
+      -1
+    ],
+    [
+      "hodograph",
+      1
+    ]
+  ],
+  "cone_radial_cells": 4,
+  "angular_control_nodes": 65,
+  "positive_length_nodes": 24,
+  "warm_right_strip_amplitude_insertion": [
+    [
+      0.15,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0.075,
+      1
+    ],
+    [
+      0.075,
+      0.5
+    ],
+    [
+      -0.15,
+      1
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "meridian_certificate_angles": 9,
+  "meridian_certificate": {
+    "tolerance": "0.001",
+    "depth": 4
+  }
+}

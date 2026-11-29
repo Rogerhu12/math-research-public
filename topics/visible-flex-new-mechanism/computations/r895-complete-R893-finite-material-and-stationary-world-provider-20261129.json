@@ -1,0 +1,67 @@
+{
+  "original": {
+    "run_id": 46285206376,
+    "job_id": 141416162905,
+    "head_sha": "3ddf1e546f707635a566551c1b4088912fd494c7",
+    "naturally_completed_at": "2026-11-29T17:23:25Z",
+    "expected_conclusion": "success",
+    "artifact_id": 15320989259,
+    "artifact_bytes": 1731909549,
+    "artifact_sha256": "c6b41107fc6149a84c83222bf33ca5de6c063152846e738fc18ced0261dd50fd"
+  },
+  "request_pin": {
+    "bytes": 50717,
+    "sha256": "45659823cde8e399b56cf72f000d401e05c2501ccc66c03f14982b3d23274959"
+  },
+  "identity": "6be5c83cda5c2df55935ab6724768e82bb443052174b0b254690d3c0eb92c4d3",
+  "paid": 22596,
+  "exclusive_seconds": 2351.0922435799907,
+  "open_eof": [],
+  "exact_next": ["R893_all_selected_Gram_and_physical_rows_on_actual_shape_block",[0,0,{"dtype":"<f8","sha256":"ba682b0a60359a45e68f8b7970a3fb37de2d8bdc6ebef2954c2942acaed5ef4a","shape":[346]},0.0,0.0,0,0.0078125,[240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263]]],
+  "native_final": {
+    "bytes": 5944,
+    "sha256": "c3944080e31694ef922e611c03c07957cc5d50802008353c97d834de7ab48c5c"
+  },
+  "printed": {
+    "bytes": 5944,
+    "sha256": "c3944080e31694ef922e611c03c07957cc5d50802008353c97d834de7ab48c5c"
+  },
+  "original_candidate_fields": [
+    {
+      "dtype": "<f8",
+      "sha256": "bfd67588c27be5c3ea237facefd20ed5da29445ba2a9fa517bcbdb07e522b3fe",
+      "shape": [
+        346
+      ]
+    },
+    {
+      "dtype": "<f8",
+      "sha256": "7487e9ef7e088adc5b096d3d96b2a3cc6b7e11fb16922be1cce5299ec5e3903c",
+      "shape": [
+        346
+      ]
+    },
+    {
+      "dtype": "<f8",
+      "sha256": "ba682b0a60359a45e68f8b7970a3fb37de2d8bdc6ebef2954c2942acaed5ef4a",
+      "shape": [
+        346
+      ]
+    }
+  ],
+  "embedded_R884": {
+    "artifact_bytes": 979384092,
+    "artifact_id": 15317953707,
+    "artifact_sha256": "a3ebb8babb726ffd51c73b7bba9fd7c8f69112a4cc16e85ded31c55387fb24ef",
+    "expected_conclusion": "success",
+    "head_sha": "d138ae9c754e49e5280faab4e47762804c905650",
+    "job_id": 141393258246,
+    "naturally_completed_at": "2026-11-29T16:08:48Z",
+    "run_id": 46277912280
+  },
+  "original_R884_active_reads": 3969,
+  "clock_limit": true,
+  "complete_continuous_shell": false,
+  "native_final_pin_source": "The original driver writes plain(final)+LF and prints plain(final). The receiver authenticates the member against the bound bytes.",
+  "open_eof_source": "The original paid engine raises ClockStop before start and only outside its stack. The whole original ledger is parsed and checked at receipt."
+}
