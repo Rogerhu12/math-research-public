@@ -65,3 +65,5 @@ R795已审发表[同一W的全域物理加权逆](results/R795-a-global-weighted
 R792自然完整run46205694782已结束且首次读全日志：16296单位/30接受/14178列/30全谱，1153.744403832002科学秒。两真深帽通过，但85/319/859层末η约.234/.125/.106、末κ61.80，全部未合格。原件1.809GB/完整SHA及每层原观测见[自然结果](notes/2026-11-29-r792-original-three-shape-levels-and-true-deep-caps.md)。next=null；R799继承859实参数、真实母场与全部费用，不重原排程。
 
 R797已审发表[保四个准确数据而开真实二阶帽倾角](results/R797-opening-the-physical-second-order-cap-tilt-with-four-exact-data.md)。两低核、H/S及两帽实际幅的保值扰动给β非零材料选择，并可与R795同一次基材选择相容；没有把原R793未分离的theta2改作数值正证，也没有得到有限幅壳。
+
+R798已审发表[原长子午全周的真实变形能量门](results/R798-a-whole-circle-deformation-energy-on-the-actual-long-meridian.md)：原硬端与reach输入迫精确实体E_S>1.12、相应sup梯度>.647；1e−6近等距下仍E_S>.82。全部全周/两角弯预算均保，只对这张原材料及原硬边值成立，R802据此放开真实中心位移，未宣称新壳合格。
