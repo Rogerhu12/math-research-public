@@ -1,0 +1,22 @@
+# Three movable receiving parameters and a single fixed bridge metric
+
+[Run 46283533749, job 141410874218](https://github.com/Rogerhu12/math-research-public/actions/runs/46283533749/job/141410874218) completed the actual three-parameter solve. The complete fine donor was `eb08b027b0d8f09e4a57ee5a31986a8a41757980844e019daebac9d10f7c2a36`. The physical receiving latitude was allowed to move inside [1.12,1.84], with scale in [.985,1.045] and height in [−.225,−.125]. The early retained-cap interval proof covers this whole parameter box by its four corners and inclusion of all later suffixes. The new bridge search used norm ≤1.873, mixed ≤3.754, support ≥.125, absolute curvature ≤8.78 and area ≥.14 on both numerical grids. All four levels used the unrotated registration and L=.65.
+
+The six independent physical finite-difference checks for the receiving latitude column gave relative errors ≤5.443e−10. Both the two- and three-column bordered multi-right-hand-side inverse fixtures agreed with the independent dense solve to 8.882e−16. The screened initial placement was (1.8,1.045,−.125,.65) with bare sampled Gram peak .3092035324782081.
+
+| Basis (radial, angular) | Accepted steps | Steps ending feasible on both grids | Selected common-grid Gram | Selected actual field SHA-256 |
+|---|---:|---:|---:|---|
+| 12,10, moving | 80 | 80 | .07763982341346054 | `6268442a87859ae390720cf733e00b93f12d3361524561bcd5a91671ec90cde9` |
+| 24,14, moving | 80 | 80 | .0681932320323666 | `64324c26c6bed1b4d5e874021e1eb68f8d8fcccdd8beda1aed604b7adb4b8eea` |
+| 48,22, frozen | 44 | 44 | .044823469304738205 | `2356dc652f3f348c19b4dfe6dbadf34539834fed81d0f82ee1eb8a68cac626b7` |
+| 96,30, frozen | 66 | 61 | .032986561813065876 | `3da6c911a47a87b283d005e4811e35a8830a0fd7afe202d81e8583680608dde3` |
+
+The 24,14 field froze the actual geometry at (1.8288338090755178,.9953497573762143,−.1595185410023957,.65). Its target is `30db6347264a2d0c44bbbe2e283e984dade3a357ecc2e44f001dedebb204fcc6`, fixed-target packet `a690d035764a3e518ba0abe99c6f60c495107946dd7edc834a6f7da8842211ec`, common sample metric `0e27594b761176f0191163c1edaad8ad7acdfe97df7c925edc0be0e11f011072`, and common grid `df8761914cc062223f833b0f1bfb59f408c9a3dbba7f6b1cc2714760c79b7429`. Both finer levels used this one target. At 48,22 there were one feasibility recovery and 43 descent steps, then a line-search stall. At 96,30 there were six feasibility recovery steps and 60 feasible descent steps. The first five recovering states missed a sampled solver gate. The sixth restored both grids. End two-jet discrepancies at both selected fine levels were below 9.327e−15 on the left and 2.485e−16 on the right.
+
+The final training/common Gram peaks were .03314038242776872 and .032986561813065876. The maxima of the two observed norms, mixed bounds and absolute curvatures were 1.8431797501083593, 3.7465895596521737 and 8.776483439940312. The smaller support and area were .42945071830225073 and .20560099208696692. The common-grid fixed-target peak fell with refinement on this branch. The [prior two-placement branch](2026-11-29-3f95-r262-arc-two-placement-frozen-run.md) reached a smaller absolute defect against its own separately identified frozen metric.
+
+The independent R262 bounded-memory fixture passed in this same job. The fixture had 121 unknowns, nonzero coupled modes and independently computed dense Jacobian, H² and lambda-retry checks. The historical and single-band directions, factor and scale bytes, all four recomputed derivative arrays, forward and transpose actions, normal residual and assembled band agreed in the fixture. It verified 164 recomputed blocks and avoided 49,152 derivative-array bytes on this small instance. This only validates the replay algorithm on its checked fixture. The historical four large R262 fields and three meshes were byte-rebuilt earlier in [run 46258228511](https://github.com/Rogerhu12/math-research-public/actions/runs/46258228511).
+
+The optional diagnostic for preconditioned earlier seeds stopped after writing its first coarse archive. Its logger received the name `tag` twice. GitHub allowed the independent main solve to continue. There was no completed fine early-seed output from this run. The one-word logger argument correction is commit `61f4c42b8c4557e9dc0a8557bd8b22971cd5d2a9`.
+
+All Gram and geometry figures in the table are finite observations. This bridge still needs a substantially smaller defect and separate continuous certificates for the closed family.
