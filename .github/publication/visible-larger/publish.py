@@ -455,7 +455,7 @@ def nav_tree(repo,head):
     return entries,links
 
 
-def scan_nav_blob(stream,size,expected,words,pattern,retain):
+def scan_nav_blob(stream,size,expected,words,pattern,retain,keep_digest=False):
     # Search *bytes*, including NUL-containing files. Positions are offsets in this
     # precise Git object. The delayed suffix retains matches spanning read blocks.
     gh=hashlib.sha1(("blob "+str(size)+"\0").encode("ascii"))
@@ -500,7 +500,7 @@ def scan_nav_blob(stream,size,expected,words,pattern,retain):
             break
     if read!=size or gh.hexdigest()!=expected:
         return None
-    return (size,sh.hexdigest(),hits) if hits else (size,None,[])
+    return (size,sh.hexdigest(),hits) if hits or keep_digest else (size,None,[])
 
 
 def scan_nav_archive(repo,head,entries,words,pattern,retain):
@@ -543,12 +543,12 @@ def scan_nav_archive(repo,head,entries,words,pattern,retain):
     return n
 
 
-def direct_nav_blob(repo,oid,words,pattern,retain):
+def direct_nav_blob(repo,oid,words,pattern,retain,keep_digest=False):
     size=int(line(repo,"cat-file","-s",oid))
     proc=subprocess.Popen(["git","cat-file","blob",oid],cwd=repo,env=env,stdout=subprocess.PIPE)
     try:
         with proc.stdout:
-            result=scan_nav_blob(proc.stdout,size,oid,words,pattern,retain)
+            result=scan_nav_blob(proc.stdout,size,oid,words,pattern,retain,keep_digest=keep_digest)
         if proc.wait()!=0 or result is None:
             raise ValueError("Git blob read or integrity check failed: "+oid)
         return result
@@ -628,10 +628,91 @@ def administrative_nav_audit(repo,item,head,when):
     return {dest:body}
 
 
+NAV_RECEIPT = TOPIC+"notes/2026-11-29-five-navigation-copies-current-reference-audit.json"
+NAV_RECEIPT_GIT = "71f6b3962a3545189537edc6acd167f89567dc4f"
+nav_delta_cache = {}
+
+
+def nav_replacement_delta(repo,item,head,when):
+    cfg=item.get("guard_five_navigation_replacements")
+    if cfg is None:
+        return {},False
+    names={TOPIC+row[0]:row[2] for row in NAV_COPIES}
+    files=item.get("files",[])
+    if (set(cfg)!={"receipt_path"} or set(item)-{"id","message","files","edits","guard_five_navigation_replacements"}
+            or len(files)!=5 or {f["path"]:f.get("expected_sha") for f in files}!=names
+            or any(not x["path"].endswith(".md") or x["path"] in names for x in item.get("edits",[]))):
+        raise ValueError("delta guard is solely for the five exact historical-copy replacements")
+    dest=path_ok(cfg["receipt_path"])
+    if (not dest.startswith(TOPIC+"notes/") or not dest.endswith(".json")
+            or file_at(repo,head,dest) is not None):
+        raise ValueError("delta guard requires a new separate receipt")
+    if file_at(repo,head,NAV_RECEIPT)!=NAV_RECEIPT_GIT:
+        raise ValueError("fixed full-tree reference receipt has changed")
+    before=call(repo,"cat-file","blob",NAV_RECEIPT_GIT).stdout
+    identity(before,{"bytes":4809,"sha256":"d658e1a4df2a86c241f93efb3939bef88b99ea087ec645cda87d7104dbea42dc",
+                     "git_blob_sha":NAV_RECEIPT_GIT,"path":NAV_RECEIPT})
+    original=json.loads(before)
+    base=original["head"]
+    if not original["complete"] or original["non_markdown_matched_files"]!=0:
+        raise ValueError("the fixed full-tree receipt did not certify the baseline")
+    if call(repo,"cat-file","-e",base+"^{commit}",safe=False).returncode:
+        call(repo,"fetch","--no-tags","--depth=1","--filter=blob:none","origin",base)
+    if line(repo,"rev-parse",base+"^{tree}")!=original["tree"]:
+        raise ValueError("original reference-audit tree mismatch")
+    words=[]
+    for aliases in original["literal_aliases_by_zero_based_id"]:
+        idx,kind=aliases[0]
+        _,full,_,oid,digest,_,_=original["candidates"][idx-1]
+        value={"repository_path":full,"topic_relative":full[len(TOPIC):],
+               "basename":PurePosixPath(full).name,"git_blob":oid,"sha256":digest}[kind]
+        words.append(value.encode("ascii"))
+    pattern=re.compile(b"|".join(re.escape(w) for w in words))
+    retain=max(map(len,words))-1
+    fields=call(repo,"diff-tree","-r","--raw","-z","--no-commit-id","--no-abbrev",
+                "--no-renames",original["tree"],head+"^{tree}","--").stdout.split(b"\0")
+    if fields[-1]!=b"" or len(fields)%2!=1:
+        raise ValueError("unexpected raw changed-tree listing")
+    rows=[]
+    rejected=[]
+    for header,path_bytes in zip(fields[:-1:2],fields[1::2]):
+        old_mode,new_mode,old_oid,oid,status=header.decode("ascii").removeprefix(":").split()
+        path=os.fsdecode(path_bytes)
+        row=[path,status,old_oid,None if new_mode=="000000" else oid,new_mode,None,None,None,[]]
+        if new_mode in ("100644","100755","120000"):
+            if oid not in nav_delta_cache:
+                nav_delta_cache[oid]=direct_nav_blob(repo,oid,words,pattern,retain,keep_digest=True)
+            size,digest,hits=nav_delta_cache[oid]
+            row[5:]=[size,digest,path.lower().endswith((".md",".markdown")),hits]
+            if hits and not row[7] and (path,oid)!=(NAV_RECEIPT,NAV_RECEIPT_GIT):
+                rejected.append(len(rows))
+        elif new_mode not in ("000000","160000"):
+            raise ValueError("unexpected changed tracked mode "+new_mode)
+        rows.append(row)
+    blocked=bool(rejected)
+    receipt={"schema":"five-nav-identity-references-delta-v1","actual_pull_utc":when,"head":head,
+        "tree":line(repo,"rev-parse",head+"^{tree}"),"baseline_head":base,"baseline_tree":original["tree"],
+        "baseline_receipt":[NAV_RECEIPT,NAV_RECEIPT_GIT,4809,sha(before)],"word_count":len(words),
+        "columns":["path","delta_status","old_object","current_object","current_mode","current_bytes",
+                   "current_sha256","markdown","addresses"],"rows":rows,"blocked_non_md_row_indices":rejected,
+        "decision":"record only; all five replacements and associated edits suppressed" if blocked else
+                   "the five expected-original-Git replacements may proceed together at this exact head",
+        "scope":"All newly present or modified tracked blob bytes relative to the full baseline tree, including symlink targets. For literal IDs and address units see the immutable baseline receipt. Deletions and gitlinks have no tracked file body to scan. The exact baseline receipt itself is the sole non-Markdown match exception."}
+    data=(json.dumps(receipt,ensure_ascii=True,separators=(",",":"))+"\n").encode("ascii")
+    if len(data)>=30000:
+        raise ValueError("complete navigation delta receipt exceeds 29999 bytes; no replacement applied")
+    emit("five_navigation_delta",changed=len(rows),blocked_non_md=len(rejected),head=head)
+    return {dest:data},blocked
+
+
 def install(repo,item,head,when):
     changes,formatted_names=install_formats(repo,item,head,when)
     changes.update(completed_publication_log(repo,item,head,when))
     changes.update(administrative_nav_audit(repo,item,head,when))
+    delta_receipt,blocked=nav_replacement_delta(repo,item,head,when)
+    changes.update(delta_receipt)
+    if blocked:
+        item={**item,"files":[],"edits":[]}
     for f in item.get("files",[]):
         name=path_ok(f["path"])
         if name in changes:
@@ -730,6 +811,8 @@ def main():
             paths.add(path_ok(item["format_json"]["receipt_path"]))
         if "administrative_nav_reference_audit" in item:
             paths.add(path_ok(item["administrative_nav_reference_audit"]["receipt_path"]))
+        if "guard_five_navigation_replacements" in item:
+            paths.add(path_ok(item["guard_five_navigation_replacements"]["receipt_path"]))
     with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
         repo=Path(tmp)/"main"
         call(tmp,"clone","--filter=blob:none","--single-branch","--branch","main","--depth=16",
