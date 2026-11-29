@@ -239,3 +239,7 @@
 ### R295§24：四个真实Hermitian类及两类精确非零支撑
 
 真实整格det17经最短基与完整相位归到四类，分别有实际1/13/7/13参考；原S与g的2因子线精确相同。积类和H₃恒零，H₂/H₄恰承载固定共同非零模长A₀，13位单位。 [同编号全文](results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。
+
+### R295§25：全部非零读数的六个真实算术相位
+
+完整平均e_W e_C e_W=e_W/N给整逆B e_W，包括潜在好模型的2/7位；同类传递在原源上标量为有限位单位。13双位与其它轴整性补齐，所有非零d_N/A₀严格属于μ₆。 [同编号全文](results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。
