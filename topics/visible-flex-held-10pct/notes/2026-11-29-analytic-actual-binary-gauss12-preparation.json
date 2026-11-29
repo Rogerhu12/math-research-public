@@ -1,0 +1,50 @@
+{
+  "schema": "actual_binary_Gauss12_rule_source_preparation_v1",
+  "recorded_utc": "2026-11-29T00:09:45.611725+00:00",
+  "source": {
+    "path": "scripts/resume_20261128/analytic/actual_binary_gauss12_rule.py",
+    "sha256": "db07ca7878830cf2259dbf2859a3ea47b6808210f3dc4140f0b231d0f3df8287"
+  },
+  "note": {
+    "path": "notes/2026-11-29-analytic-actual-binary-gauss12-preparation.md",
+    "sha256": "6b928e5b95aec97ae09707d1b45ee8af99164c01d7b131127f940c4db091514f"
+  },
+  "actual_checks": {
+    "py_compile_exit_code": 0,
+    "py_compile_tool_chunk": "e6894a",
+    "help_exit_code": 0,
+    "help_tool_chunk": "ca4be5",
+    "R102_reports_read_only_tool_chunk": "0aa4f4",
+    "both_R102_base_prefix_lengths": [
+      7,
+      9,
+      11
+    ],
+    "r4_r6_r8_base_prefixes_exactly_equal": true,
+    "final_source_compile_exit_code": 0,
+    "final_source_help_exit_code": 0,
+    "final_source_change": "Capture implementation identity uses full SHA and retains the actual source ref; permits identical bytes in another frozen tree."
+  },
+  "capture_API": "capture_actual_core_rule(core, output, context_refs=...)",
+  "capture_requires_live_already_constructed_original_core": true,
+  "R102_base_A7_reuse_only_after_complete_support_equality": true,
+  "R102_material_window_bounds_only_from_matching_r4_case": true,
+  "actual_rule_capture_performed": false,
+  "actual_moment_or_kernel_perturbation_positive_run": false,
+  "leggauss_or_ideal_kernel_called": false,
+  "model_factory_evaluate_or_summary_called": false,
+  "BVP_Jacobian_or_native_called": false,
+  "scientific_arrays_written_to_git": false,
+  "actual_finite_core_error_certificate": false,
+  "field_accepted": false,
+  "complete_surface": false,
+  "root_readonly_paid_ideal_report_parse": {
+    "actual_tool_chunk": "73720b",
+    "actual_exit_code": 0,
+    "function": "read_ideal",
+    "complete_ordered_node_interval_count": 12,
+    "actual_binary_capture_read": false,
+    "quadrature_or_kernel_recomputed": false,
+    "actual_core_or_field_called": false
+  }
+}

@@ -277,3 +277,8 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-29 00:14 UTC — Astra-held10-7c4e33ee-20261128 — R106真材料Gauss12测度余项与理想绝对核实证
 
 [R106](results/R106-material-core-Gauss12-measure-remainder.md)完整证明已root全文核，原q首系数/通用多模链、全12接头、左端单侧BV Taylor、矩缺陷与全参数规范保全。原位置的五阶连续使接头原子为0，但内部phase有限误差仍独立。理想GL12在23:33:32–23:35:40独立V8真执行rootData/kernelBound7，BigInt核3547ms、13段1664叶，绝对核上界约1.3773599260142278e−10、点值下界1.3769861081570292e−10；root权扰动2.54987e−21已含。保存source的5954字节算法core逐字同，Node只syntax/help0不重算；全部科学数组原报告864e5d83…留scratch。先前notes ENOSPC空写已修为完整小记录，非成功回填。没有实际binary规则/新核心/场/全曲面结论。
+
+
+## 2026-11-29 00:19 UTC — Astra-held10-7c4e33ee-20261128 — 原实际Gauss12位形捕获与已付A7复用入口
+
+[新独立入口](notes/2026-11-29-analytic-actual-binary-gauss12-preparation.md)只读已存在真实core的原gx/gw/全系数/标量settings，实际class/source/字节/命令引用绑定后在仓库外独占保存；不调用summary或factory。准确六矩缺陷和理想→binary全核扰动公式实现，未造假capture也未leggauss。原R102两报告各r4/r6/r8的base前缀7/9/11已只读核同，可在完整支持逐字同或仅尾加0时合法取未乘窗A7；原r4材料列另要求全settings同。compile/help真0；root全文读源并真read_ideal返回12完整区间/exit0，无核心或新科学结果。
