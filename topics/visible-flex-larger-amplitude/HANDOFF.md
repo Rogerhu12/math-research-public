@@ -43,3 +43,4 @@ root于2026-11-29 04:15:48 UTC因02:30终端实际断连/恢复超时按§8从�
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull d3933dd74d339a8b84e0f47e5af61df63927c8ea
 <!--run64-shared-rim-continuation-->64 [实测](notes/run64-shared-rim-continuation-46200361420-1.json) 双README真pull ea010001e7e81e42b739d3e808aa95dca6152259
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 9163e441815ebcec6609d4c40d64d5324400a26b
+<!--run87-feedback-sleeve-signed-flow-->87 [实测](notes/run87-feedback-sleeve-signed-flow-46224028273-1.json) 双README真pull 97ee2256ba0441aeef0e1341fd0b78ca3bf6cd58
