@@ -1,0 +1,14 @@
+{
+  "schema": "r796-verified-reusable-snapshot-v1",
+  "snapshot_provider": {
+    "run_id": 46233173449,
+    "job_id": 141253294035,
+    "head_sha": "7ea184882180f6fe32af0438f212919fe835c318",
+    "artifact_id": 15299312031,
+    "artifact_bytes": 21533687449,
+    "artifact_sha256": "0d2651a0b276cc4f511396f20c6911a8e597e578322f8a749a7fce67de99518b",
+    "naturally_completed_at": "2026-11-29T06:34:50Z",
+    "expected_conclusion": "success"
+  },
+  "snapshot_receipt_sha256": "b49d887f5c7d39d9bb78da82e34629bd7cf0235feac4760133645e0c81886602"
+}
