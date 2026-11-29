@@ -46,12 +46,12 @@ def placement_jets(ports,d,model,polynomials,cut_derivative=None):
     return fields
 
 
-def assemble(band,model,x,target,opts,placement):
+def assemble(band,model,x,target,opts,placement,*,fixed_metric=False):
     """Banded Hxx, the physical border, Hpp and the full gradient."""
     xyz,metric,op,supp,dirs=band.arrays(model,x,target)
     P,V,U,A,B,D,n,area=xyz
     E,F,G=geo.product(V,V),geo.product(V,U),geo.product(U,U)
-    if not np.allclose(target,np.stack((E.mean(1),G.mean(1)),axis=1),rtol=3e-14,atol=0):
+    if not fixed_metric and not np.allclose(target,np.stack((E.mean(1),G.mean(1)),axis=1),rtol=3e-14,atol=0):
         raise ValueError('Moving 181-point E,G means must use the training angles')
     w=1+opts.peak_weight*(op/max(op.max(),1e-18))**2
     nr,ch=model.factors[0,0][0].shape[1],model.factors[0,0][1].shape[2]
@@ -74,7 +74,11 @@ def assemble(band,model,x,target,opts,placement):
         dE=2*dot(V[i],1)
         dF=dot(U[i],1)+dot(V[i],2)
         dG=2*dot(U[i],2)
-        blocks=dynamic.metric_blocks(E[i],F[i],G[i],*target[i],dE,dF,dG)
+        if fixed_metric:
+            e,g=target[i]
+            blocks=(dE/e,np.sqrt(2/(e*g))*dF,dG/g)
+        else:
+            blocks=dynamic.metric_blocks(E[i],F[i],G[i],*target[i],dE,dF,dG)
         jac=[val*w[i,:,None] for val in blocks]
         res=[metric[i,:,k]*w[i] for k in range(3)]
         active_sup=supp[i]<opts.support
