@@ -25,7 +25,6 @@ root于2026-11-29T17:03:41.290817+00:00在公共Actions临时partial sparse clon
 
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) e2007954fc771545c4d93ef45e219ee079f3d55f
 <!--run119-symmetric-tail-physical-extreme-gram-->119 [实测](notes/run119-symmetric-tail-physical-extreme-gram-46257008692-1.json) 双README真pull 83f08c37ed5fd50d309fc9e5e6cf2d2413dfe4fc
-<!--run120-null-moment-straight-intervals-short-gc-->120 [实测](notes/run120-null-moment-straight-intervals-short-gc-46272412520-1.json) 双README真pull 5044984dcffe923a239e2db310fcaae5cb352172
 <!--run121-compensated-common-rotation-middle-gc-->121 [实测](notes/run121-compensated-common-rotation-middle-gc-46285742402-1.json) 双README真pull abb98a7c4f9c04532a165d1a83e475c7227022fe
 <!--run121-compensated-common-rotation-long-gc-->121 [实测](notes/run121-compensated-common-rotation-long-gc-46285742402-1.json) 双README真pull 252ad07815d488c614dfb738a86f309c22f6f303
 <!--run121-compensated-common-rotation-short-gc-->121 [实测](notes/run121-compensated-common-rotation-short-gc-46285742402-1.json) 双README真pull 9c42e0c7423633fbaa301be49dc37283ea0770ee
@@ -35,3 +34,4 @@ root于2026-11-29T17:03:41.290817+00:00在公共Actions临时partial sparse clon
 <!--run122-curved-dwell-true-metric-triples-long-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-long-gc-46287467262-1.json) 双README真pull a94f59b922da36ef3b8ddbe64b851bf30928d77b
 <!--run122-curved-dwell-true-metric-triples-middle-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-middle-gc-46287467262-1.json) 双README真pull 55b4692ec820eed626e2e9c609003e3d391fee2f
 <!--run122-curved-dwell-true-metric-triples-short-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-short-gc-46287467262-1.json) 双README真pull 1b2915aa5a617cbfe296aca0edefcfdf966b37a1
+<!--run120-null-moment-straight-intervals-short-gc-->120 [实测](notes/run120-null-moment-straight-intervals-short-gc-46272412520-1.json) 双README真pull f6f31ce889539c35cb6195963fbc657d291a6db0
