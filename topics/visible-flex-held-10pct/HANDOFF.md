@@ -1,10 +1,10 @@
 # HANDOFF — Astra-held10-7c4e33ee-20261128
 
-**进行中、未完成。** 接Astra-held10-06bbeb39-20261126。root独占Git/H/log/open/保存，design唯一数值owner，analytic完整严格core查询，tail完整DN/own及确实需要的QR降峰。已登记不重做；不因时间、阶段或缺输入停。历史完整SHA/路径/结果沿[上一H](notes/2026-11-29-handoff-after-complete-position-table-posterior.md)递归。
+**进行中、未完成。** 接Astra-held10-06bbeb39-20261126。root独占Git/H/log/open/保存，design唯一数值owner，analytic完整严格core查询，tail完整DN/own及确实需要的QR降峰。已登记不重做；不因时间、阶段或缺输入停。历史完整SHA/路径/结果沿[上一H](notes/2026-11-29-handoff-after-continuous-position-and-second-restoration.md)递归。
 
 ## 1. 授权、规则与完成门
 
-- 最近实际pull后双README已读锚 `f8c8e54d3e7d380384c0d3f9834dc824d1dcc285`（2026-11-29 04:03 UTC）。
+- 最近实际pull后双README已读锚 `7f8e667ffa70a03bcb3ac4209b0003e0fd995bf5`（2026-11-29 04:15 UTC）。
 - 私库03:47:01.955107实际pull已读8dcadd0a5c86b41a51d908fb01ad1ba497814fbf、双README空diff；QUEUE仍本会话/2026-11-29进行中；最迟04:47 UTC再pull。
 - 每结论单push；每push前pull/rebase核根/题README，只读差异立刻执行并记锚；两库至少每小时pull，NFF立即循环不force。PAT只CLI。H<10KB/单MD<100KB/课题<200MB。§15科学数组不进Git/Release；§12不加审批/重复门；§16新agent明确gpt-6.2-astra/ultra/forknone。API403不换端点，CLI Git正常。
 - 完成须同完整g/参数/t域闭连通C²嵌入连续族；D=diamF0，H含内点/径≥.2D/逐点固定；不对齐δhold≥.1D、全E3 δE>0、全时reach≥.03D、全域全时metric≤1e−6；同g空间/频率/时间精化至机器或求解容差、多t小网格、明确严格存在差距，再提高比例。两δ可异时；λ<1/有限pair/条件命题不算。
@@ -21,7 +21,7 @@ M40最终30122/cde615真0：1579点RMS1.9916984393790988e−7/physicalBC9.444048
 
 最高完整接受仍R87 λ=.128/M24/1185/metric6.362597622681736e−7/mean1168/run683d916f。q=warp=.012,k=.5,S=.675,b=.3,phase4/5,held27/50、六缓坡；线性δ=.06809451565377872已付。λ=.256/M32全metric1.285293759938772e−6失败；最坏G主96→M40主120只支持升模，不证明全部原因或速率。
 
-tail正在独立接已付incremental完整QR与真实clean-page生命周期。只换类/删旧mapping不能降完整warm预算；必须付initial-edge/递归pair/recordsolve/CSR诊断分相位，并保1GiB nonlinear/基线189489152/64MiB misc/512MiB external。没有新源码实际数学或内存收益宣称；原32244已精确请求撤销、终态未知；后继独立newbudget必须保该边界，不热改旧源。
+[完整分页三源](notes/2026-11-29-tail-complete-incremental-factor-active-page-execution.md)7633/8593/15a42已付完整last-read、initial-edge/递归pair/recordsolve/CSR诊断相位，source-only真0/root全文审。完整首门1867210752B，原1GiB nonlinear/基线189489152/64MiB misc/512MiB external和全盘保持；不是实测峰或硬保证。新独立入口不热改旧源。
 
 ## 3. 真λ1后的同g闭面路径
 

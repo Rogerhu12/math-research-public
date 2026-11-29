@@ -1,0 +1,93 @@
+{
+  "kind": "complete_incremental_factor_active_page_and_full_Newton_source_preparation",
+  "status": "source_inverses_actual_module_install_restore_and_integer_budget_checked_no_matrix",
+  "sources": [
+    {
+      "path": "scripts/resume_20261128/analytic/complete_incremental_active_page_factor.py",
+      "sha256": "7633d6864621e97cb2df968e27172f89733e4337ba7c1e7ddb11d5294b2d27fc"
+    },
+    {
+      "path": "scripts/resume_20261128/design/incremental_complete_jacobian_memory_budget.py",
+      "sha256": "8593fa9cb7259a6fbfdb7af13ade51138d40a695699b9e1cec2499c69e36c4f3"
+    },
+    {
+      "path": "scripts/resume_20261128/design/prefix_incremental_complete_ext4_driver.py",
+      "sha256": "15a42bd459b9ba1f445fc5044908827697b6cd5edcf151ea2521fd13e217d603"
+    }
+  ],
+  "schema": "ordinary-ext4-original-full-J-incremental-active-pages-v1",
+  "real_source_only_checks": {
+    "first_two": {
+      "returncode": 0,
+      "seconds": 0.6244129440019606,
+      "maxrss_KiB": 61780
+    },
+    "outer": {
+      "returncode": 0,
+      "seconds": 2.107818712000153,
+      "maxrss_KiB": 62892
+    },
+    "complete_source_inverses": true,
+    "three_actual_module_selections_and_reverse_restore": true,
+    "help_returncode": 0,
+    "describe_returncode": 0
+  },
+  "actual_existing_header_integer_estimate": {
+    "nodes": 1579,
+    "states": 145,
+    "parameters": 48,
+    "old_full_warm_first_RAM_gate_bytes": 2899943876,
+    "new_first_RAM_gate_bytes": 1867210752,
+    "unchanged_nonlinear_allowance_bytes": 1073741824,
+    "baseline_bytes": 189489152,
+    "miscellaneous_bytes": 67108864,
+    "external_bytes": 536870912,
+    "complete_backing_phase_bytes": 2135879680,
+    "remaining_write_reserve_bytes": 171966464,
+    "original_internal_complete_disk_formula_bytes": 2307846144,
+    "any_additional_outer_owner_metadata_reserve_must_still_be_paid": true,
+    "estimate_is_not_a_memory_guarantee": true,
+    "observed_RSS_improvement": false
+  },
+  "actual_receipts": [
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/incremental-complete-storage-source-preparation-20261129-a/first-two-source-only.json",
+      "sha256": "b31243269624e818654443180f931967b32b7bc3e3e3125265ee16fe197d5a3e",
+      "bytes": 17954
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/incremental-complete-storage-source-preparation-20261129-a/outer-source-only.json",
+      "sha256": "d671b3198b1714ebcce6bdc6ad24ad82b4acd159e953ce1775345a764488f4b1",
+      "bytes": 14781
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/incremental-complete-storage-source-preparation-20261129-a/outer-command-1.json",
+      "sha256": "7bb436e615c515bc0c39ee5f70283efe934413ef32c80536041e02dbef182051",
+      "bytes": 1500
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/incremental-complete-storage-source-preparation-20261129-a/outer-command-2.json",
+      "sha256": "693b42fadf23eb6ceec2c1986d6688f431c07249a94af6df80164be50a6b808b",
+      "bytes": 11359
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/incremental-complete-storage-source-preparation-20261129-a/additional-source-dependencies.json",
+      "sha256": "5e791e3c19a9113527f4bcef5d5ff1764d058404e2b02e2374c361f2a6b221f7",
+      "bytes": 4547
+    }
+  ],
+  "scope": {
+    "all_original_rows_states_parameters_and_records_retained": true,
+    "all_original_QR_floating_statements_retained": true,
+    "original_full_residual_refinement_and_backward_error_gates_retained": true,
+    "original_scientific_inputs_or_mean_changed": false,
+    "all_complete_original_partial_CSR_assembly_and_disk_capacities_retained": true,
+    "original_nonlinear_miscellaneous_external_allowances_retained": true,
+    "only_ordinary_ext4": true,
+    "successful_advice_is_not_measured_RSS_credit": true,
+    "actual_matrix_core_QR_J_native_BVP_calls": 0,
+    "actual_source_preparation_does_not_prove_numerical_factor_or_reclamation": true,
+    "old_waiter_or_numerical_process_changed": false,
+    "accepted_design_or_DN_or_own_input_inferred": false
+  }
+}

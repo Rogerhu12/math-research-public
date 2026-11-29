@@ -6,6 +6,8 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[完整即时QR与最后读取后的分页执行来源](notes/2026-11-29-tail-complete-incremental-factor-active-page-execution.md)：三新源7633/8593/15a42保原全CSR、全部record/endpoint、所有refinement和非线性门；last-read页生命周期接到每次pre-J/QR。当前1579×145完整首门1867210752B，原1GiB nonlinear、基线/misc/external及全盘保持；只是明确相位调度公式，非RSS硬保证。五source-only回执实际返回，无矩阵夹具重算；root全文和独立审阅通过。
+
 [完整已付参考上的连续真位置查询](notes/2026-11-29-analytic-paid-continuous-true-position-oracle.md)：d1b395源/43375工具080207真0/3.475515s/35300KiB；完整fraction区间[1/10,100001/1000000]/sector2保41列，点geometry盒径≤4.21691193829e−8、全区间≤3.00409107816e−6含空间变化。精确partial+true中心/旋转/Lipschitz全区间覆盖，零新inverse/phase/点/core/J；root全文审，不冒原浮点partial误差或最终p。
 
 [完整M48升模与位置后验原件保存](notes/2026-11-29-complete-M48-lift-position-durable-recovery.md)：49原件13530701B/50create全真成功，guard8→actual9，302件89758683B、旧253映射不变、原件和副本全SHA再核。包括完整M48initial/lift与全部408点位置证据；scratch ENOSPC仅影响副本准备，64已保存副本准确迁移后新批ordinary成功。
