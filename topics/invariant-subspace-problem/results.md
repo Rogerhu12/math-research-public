@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜任意移动正锥保持偶交换阻尼的可变奇阶原根列费用。** [完整推论](results/R267-appendix-moving-positive-even-commutant-damping-variable-odd-column-cost.md)：原正项身份逐n代移动p_n，借既刊移动逆费覆盖所有r_n；P_nΩ→Ω和一致界付强*I，平方仍回原C而根列发散。固定有限dyadic相位含精确Uω条件；不覆盖复抵消来源，旧固定P范围另存原稿。
+
 - **2026-11-29｜degree2外围三次总头S6及h+2πZ为原单位。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-peripheral-cubic-sum-head-unit.md)：只用旧ℒ/权/δ，原I+αB/δ与真CC+CD在S6零面给已付单位；QK/QT显式差商完整返回，保所有厚度，不依新K/T或h单位，不作代理模型排空。
 
 - **2026-11-29｜degree2的T整零面由正确原尺度排除，附付J。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-difference-mean-T-nonzero.md)：Γ明确保原C因子3和I/B误差，四真Ci两差给精确CRT；平方零分量以27常数提升，另一分量两新整数多项式以完整mod5两步及最高degree付款。T及J单位，不依ℒ/𝒦排除作T证；旧错误链继续撤回。

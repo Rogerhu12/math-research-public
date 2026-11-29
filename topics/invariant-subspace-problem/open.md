@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-zero-degree-two-peripheral-sum-head-3390-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-moving-positive-even-damping-3395-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -129,7 +129,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 [同W首位域与正定来源能量](results/R271-appendix-same-w-first-block-domain-and-positive-schur-source-energy.md)已给Sh∈H iff整个偶块在H，准确费用Γ(u)=sup|〈Ju,JHz〉|²/||Kz||²；原N/Y正则化列的全物理范数不能隐藏该费。W仅付g0∈closure RanK*，续同u的Γ有限性及原1/16输出逆权，不换任意闭包来源。
 
 
-原Haar旧逆/平滑/全旗、外B排除、正常矩/有限紧列及r0真两行E接口保档。新[任固定解析输入/预选移动来源费](results/R267-appendix-analytic-image-shifted-roots-and-preselected-moving-row-output-cost.md)：φ=z^pV全部p≥1，mod p Catalan真块/全原Q尾及解析unit给ε=o(|λ|^a)任固定a；固定F与先选δ_n的合法移动族皆E弱端点≥I/64，全部固定多项式费非零强输出排除，q_n→∞仍Y²→C强*。不称任意δ_n；慢δ与p同阶的完整多高叶联合未付。一般端点非零核、二次矩充分性与同C超不变仍开。
+原Haar旧逆/平滑/全旗、外B/正常矩/有限紧列、固定φ及预选δ费用、r0真两行E接口保档。新[全移动正偶交换阻尼](results/R267-appendix-moving-positive-even-commutant-damping-variable-odd-column-cost.md)：任r_n，P_n正锥保持/偶/C′/一致有界、P_nΩ→Ω，代入既刊逐n正项和移动逆费得真空根列全发散；Ω循环及原全C′的J对称性付P_n强*I，阻尼平方仍强*C。固定D相位需更强Uω交换和真次数条件；D增长未付。旧任意固定P不算本趋Ω定理特例，带符号最小来源/一般慢δ联合复两行及端点非零核仍开。
 
 
 [闭平方根的实际gauge分母](results/R12-appendix-regularized-gauge-square-root-actual-flat-denominator.md)已给明确P=RQ与Y，完整C自伴性把PT有界返回PH入原域；奇幂根的R/Q本身也须平坦。继续支付同一未知根的实际GR=RT+Q接口及全C自伴域。R143只有原二阶乘子的该接口，不能把头像反根直接识别为它，也不能把一般平坦源变成分母。
