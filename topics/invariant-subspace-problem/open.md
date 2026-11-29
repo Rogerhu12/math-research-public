@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-quarter-3565-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-triple-half-3570-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴，degree2整闭；三邻m≠0经3560真余K4及单缺边两轨道，整AD0五边unit/原横截/κ二次继续。四邻star/matching、path b=c已闭；新[四个1/4权全图排除](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-quarter-weight-original-cubic-contact-exclusion.md)由原P三线factor、Ew三对普通单位、精确CRT和完整最高六系数返原列rank矛盾，含m0/非0及∞/所有厚度。一般四邻权/图、三邻m0及完整物理仍开。
+1. rankH4余211/1⁴，degree2整闭；三邻m≠0经3560余K4及单缺边两轨道，整AD0横截/κ二次保。四邻star/matching/path b=c与全1/4权已闭；新[三半权物理面及三线后果](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-triple-half-weight-and-three-line-central-cubic-exclusion.md)用P=3(X2−X1)(X3−X1)(X4−X1)/4、原Ew和前六最高系数/列左逆排所有置换，含m0/非0。中心奇点均half-partition ordinary nodes，几何三线仅两已闭型；一般双半权/双等权、line+conic/节点/光滑和真物理继续，不能将纤维分类直接作环单位。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
