@@ -1,0 +1,40 @@
+name: Visible larger independent publication observation
+on:
+  push:
+    branches: [visible-larger-root-observation]
+    paths:
+      - '.github/publication/visible-larger/observe-publication54.py'
+      - '.github/workflows/visible-larger-root-observation.yml'
+permissions:
+  contents: write
+  actions: read
+jobs:
+  observe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      git_blob_sha: ${{ steps.observe.outputs.git_blob_sha }}
+      bytes: ${{ steps.observe.outputs.bytes }}
+      sha256: ${{ steps.observe.outputs.sha256 }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/publication/visible-larger/observe-publication54.py
+      - name: Inspect actual original log and perform current read-only CLI pull
+        id: observe
+        env:
+          ROOT_OBSERVATION_TOKEN: ${{ secrets.MR_TOKEN || github.token }}
+          PYTHONUNBUFFERED: '1'
+        run: python3 .github/publication/visible-larger/observe-publication54.py
+  receipt:
+    needs: observe
+    name: "Report ${{ needs.observe.outputs.git_blob_sha }} bytes ${{ needs.observe.outputs.bytes }} sha256 ${{ needs.observe.outputs.sha256 }}"
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo 'Independent observation stored as a whole public Git blob.'
