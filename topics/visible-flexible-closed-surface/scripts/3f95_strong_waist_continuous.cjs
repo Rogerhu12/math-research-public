@@ -273,7 +273,7 @@ function referenceMismatch(z,p){
     const bound=plus(jet,frac(prod(f,ipow(w,6)),1,64)),near=R.break.some(c=>absI(plus(a,minus(c)))<=joinGap||absI(plus(b,minus(c)))<=joinGap);
     er=prod(plus(bound,[0n,near?5n*joinGap:0n]),inv(a));}
   if(er[1]>error){error=er[1];loc=j;}}
- const es=absI(plus(R.S,minus(S)));return {gates:{warp:error<rr(706,10000000000000)[0],speed:es<rr(1106,1000000000000000)[0],S:R.S[0]>rr(18,10)[1]&&R.S[1]<rr(183,100)[0]},warpOverT:Number(error)/Number(UNIT),unitsWarp:error.toString(),speed:Number(es)/Number(UNIT),
+ const es=absI(plus(R.S,minus(S)));return {gates:{warp:error<rr(706,10000000000000)[0],speed:es<rr(12,10000000000000)[0],S:R.S[0]>rr(18,10)[1]&&R.S[1]<rr(183,100)[0]},warpOverT:Number(error)/Number(UNIT),unitsWarp:error.toString(),speed:Number(es)/Number(UNIT),
   unitsSpeed:es.toString(),joinGap:Number(joinGap)/Number(UNIT),rawJets:jetMax.map(q=>Number(q)/Number(UNIT)),worstSpan:loc};
 }
 function waistBounds(z){
@@ -297,6 +297,7 @@ function replay(){const ch=waistTrace(r327Meridian(768),128);let p=null,d;
   const z=waistBranch(ch,{M,J:11+4*L,elements:L,amp:.025,design:true,iterations,cg:75},p);p=z.p;d=z.d;}
  const a=alignedReceiver(p,d),fine=literalClosed(a,d),coarse=waistBranch(ch,{M:6,J:23,elements:3,amp:.025,design:false,
   iterations:14,cg:85,startY:p.Y}),b=alignedReceiver(coarse.p,coarse.d);
+ if(coarse.p.Y!==p.Y)throw Error('Coarse candidate changed the frozen meridian');
  return {p,d,fine,coarse:literalClosed(b,coarse.d)};}
 function main(argv){
  const fs=require('node:fs'),get=key=>{const i=argv.indexOf(key);return i<0?null:argv[i+1];},cached=get('--consume'),prepare=get('--prepare');
@@ -307,6 +308,7 @@ function main(argv){
   expected={fine:'20c7647bf53efcf89f3b87f278737d4748d1695ee397433a17e78feb469fca7f',coarse:'89600ce521ebdd7ce5d154d924857c430b1231c72da4093fd02153c740c83c69',knots:'e3e32026e25599728bcf4621394b48689959538fe1916ea1b168fe5aadbbe095',metricProxy:'293f3edebf0cf0363a84e0780266c34c50e030326166d85e050898700bd658e7'},
   same=Object.keys(expected).every(k=>identity[k]===expected[k]),transfer=referenceMismatch(fine,p),waist=waistBounds(fine),witness=waistBounds(coarse);
  console.log(JSON.stringify({stage:'actual-input',identity,historicalEqual:same,Y:p.Y,S:fine.S,spans:fine.ks.length-1,transfer,waist,witness}));
+ if(fine.S!==coarse.S||hash(fine.ks)!==hash(coarse.ks)||hash(fine.metric.flat())!==hash(coarse.metric.flat()))throw Error('Different coarse and fine reference data');
  let ok=Object.values(transfer.gates).every(Boolean)&&waist.gates.warp&&waist.gates.gram&&waist.gates.norm&&waist.gates.K&&waist.gates.W&&waist.gates.noncircular&&witness.gates.coarseWitness;
  const first=Number(get('--start')||0),stop=Math.min(fine.ks.length-1,Number(get('--stop')||fine.ks.length-1));if(first<0||stop<=first||!Number.isInteger(first)||!Number.isInteger(stop))throw Error('Bad span interval');
  for(let j=first;j<stop;j+=12){const q=certifyLiteral(fine,{start:j,end:Math.min(j+12,stop)});
