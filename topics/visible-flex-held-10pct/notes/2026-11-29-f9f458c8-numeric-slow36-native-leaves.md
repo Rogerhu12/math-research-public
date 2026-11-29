@@ -35,3 +35,11 @@
 run46281207002/job141403559329在2026-11-29 15:57:33 UTC、Newton之前被身份门拒绝。此次fresh bootstrap的端口SHA55d3f070e91c0a4e3f61969a105c77f3a76b2c2941cde3f9671ce0b0090e4fa2与原场一致；新生成chart SHA69a3e8eb38463644119f22beec88824429ec8c480e812e7fc97a9fdbdcdde3f5不同于原场dc85dda524e03896b4afa552bd1f859b73cf96f88033565ff910e227034f2f93。这是文件身份失败，没有Newton科学返回；尚不能凭哈希差判断内容中哪一项不同。
 
 修复从run46279038895的实际artifact同时恢复字面的原chart.json，--leaf-chart先核原初场回执中的完整SHA，再作为adopted-leaf-chart.json贯穿BVP、真DN和首固定g记录；fresh与active的两SHA分别保留。原端口及所有物理/数值验收不变，不以近似图代替，不再生成旧冷场。新的workflow只接同一份原s18 raw。
+
+## 精确原图接续的真实完整返回
+
+run46281569432/job141404721777，source8812e9718fa45143b86a94f1e84a5f2c423c4901，于16:06:56 UTC完成原求解：rc=0、error=null、solver_success=false、accepted=false，原415初网自适应到3727节点，最大原RMS=163.63302192375988；完整物理BC和metric验收没有产出，记null。该次确实使用原完整s18 raw和字面chart，不能再归为上一轮的身份异常，也不能称收敛。
+
+实际参数核中cut给r=.3、w=.08000000000000027、w_r=−1.866666666666673、E=1.0064、E′=−.2986666666666687。原阶段输出、原求解run及可用最新完整Newton指针保3天artifact15318353752（14,852,804字节；ZIP SHA-256 17c9e10a8c4a061d50a6c2defa99c67b4faf9073664c2c7fcabb86cb88ddeb90）。receipt SHA-256为44e5a5ccc1a40375c4f10094ae5447db024087c7a4e6556c7bdaedbd013aae1f。只读原run.status/message/迭代与标量后再决定如何利用具体未接受场，不能由一个RMS数字猜测网格容量、Jacobian奇异或定义域错误。
+
+已有独立的slow36自身小幅共振线性根约.074912604577，可保原base=.0645而取加性p0≈.010412604577；下一新初值必须实际调用这一p0的原flow、chart和全段backward_line，不能只改旧场参数。高幅失败场保存，不冒已验收warm。

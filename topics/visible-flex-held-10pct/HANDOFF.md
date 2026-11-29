@@ -8,7 +8,7 @@
 
 私库QUEUE认领已提交/读回bcba8eadc56ebae21d4c3a5311c2940dfbe8fb2a：进行中（Astra-held10-f9f458c8-20261129 / 2026-11-29）。12:31:04 UTC真实私库pull至5f8c42b46764ecf1373acfd361b272fb523bb660，README diff为空（blob 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a）、QUEUE核同。私工作树/workspace/library-files/held10-f9f458c8-private-sync，gitdir为同层held10-f9f458c8-git-storage/private.git；旧d648f55不重推。
 
-13:26 UTC起执行器再次失联；私库13:31:04起、公库最后真pull满一小时后，每小时实际pull有客观缺口。API规则/QUEUE快照不算pull；恢复即两库pull --rebase。16:10 UTC备用核读public 01c62c9a286a88e7baf1d3e6bb77bcb2395d9081、private 5065210b1bdab18ec7dbf81d0a113c79fd8e62bf，三README同上述blob，QUEUE保持；15:40实际exec仍No usable execution environment。
+13:26 UTC起执行器再次失联；私库13:31:04起、公库最后真pull满一小时后，每小时实际pull有客观缺口。API规则/QUEUE快照不算pull；恢复即两库pull --rebase。16:13 UTC备用核读public ce4ff43e250c63e731248e6918a01686c016a2f9；私库15:50 UTC核读5065210b1bdab18ec7dbf81d0a113c79fd8e62bf，三README同上述blob、QUEUE保持。15:53实际exec仍No usable execution environment。
 
 公工作树/workspace/library-files/held10-f9f458c8-public-worktree，gitdir为同层held10-f9f458c8-git-storage/public.git；/workspace/scratch/f9f458c83d56/math-research-public是其symlink。两次宿主unavailable时使用根§8小文本connector，不冒充pull；只迁移/恢复本会话目录。子代理依根§16用gpt-6.2-astra/ultra/fork none。H<10KB、单MD<100KB、open尽量<30KB、题<200MB；可再生数组不入Git/Release，令牌仅CLI。
 
@@ -49,7 +49,7 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129。
 
 Slow36+B原run46276621039/job141389201089保持原直接cold→必要Gwarm；普通G旧profile run46273797779/job141380363059保持原完整目标/真DN/首fixed。S58 run46256332689/job141325665545、S36 run46261793947/job141342917886也继续原科学步骤，未收到新整体验收回执，不取消。各原head/初始化/来源在[本H a026版](https://github.com/Rogerhu12/math-research-public/blob/a0262645b05fa6480b50bff8a5014d54f94e13cc/topics/visible-flex-held-10pct/HANDOFF.md)及原workflow保留。
 
-原s18精确chart续算run46281569432/job141404721777，head8812e9718fa45143b86a94f1e84a5f2c423c4901：16:02 UTC恢复原源与两个正式artifact已成功，科学step8运行；无新Newton接受数字。此前首接续仅图身份失败，完整原初值/参数均未换。
+原s18精确chart续算run46281569432/job141404721777于16:06:56 UTC真返：rc0/error=null，但solver_success=false，3727节点、全RMS163.6330，BC/metric=null，未接受。artifact15318353752保存原输出/可用最新完整状态，先只读实际status/message；换slow36自身小幅共振δ≈.074912604577的完整原flow初值继续，保base=.0645，不只改旧p0。
 
 Mode2原run46270725167真failed验收，完整q20/M24固定场恢复、首−.0001全H尾残差2.5061751991888343e−8未过1e−9，artifact15314708756保全部场/response/iteration。[真实history](notes/2026-11-29-f9f458c8-q20-native-history.md)由只读job141396780193确认20步严格下降、minA>.998847/minD>.999999、cond约1.0568e11；这不证明原方向错。原Jv run46281436958真success：全6960行余量9.3137e−23（相对3.427e−15），更新逐位重放，原方向无此线性失败；新held10-q20-direction-trials.yml只重放同方向有限α的原非线性评价，零Newton更新。现有续算run46275715895/job141386404967仍从同末态、全H继续，不重恢复/不取消；真实固定SHA和原9文件清单保[原回执](notes/2026-11-29-f9f458c8-mode2-run-46270725167-attempt-1.json)。R11旧tensor几何尚未同本重生数组核同，不能直接继承。
 
