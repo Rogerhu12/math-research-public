@@ -1,0 +1,222 @@
+{
+  "scope": "Complete finite original native evaluations of four unaccepted slow36 R119-B initial fields",
+  "source_head": "95fdfd3413434c413a493f5b29f6d5229c045b60",
+  "workflow_run": 46280859629,
+  "job": 141402470040,
+  "artifact_id": 15318176381,
+  "artifact_sha256": "sha256:f31e0d94642bf281ed00cf1946ca20bcd7852f808842376c8fdc3c5ede9a2efd",
+  "original_cold_sha256": "7d848636e35eab5ef8885a8449408e5a508965d6c9201186ffb12ea9a2b5286d",
+  "settings": {
+    "q_scale": 0.012,
+    "warp_reference": 0.012,
+    "gauge": 0.1422,
+    "delta": 0.0645,
+    "modes": 24,
+    "angular": 768,
+    "nodes": 415,
+    "state_rows": 73,
+    "controls": 24,
+    "bc_rows": 97,
+    "cells": 414
+  },
+  "selected_initial_field": "original-middle60_s18",
+  "selection": "The two feasible original-window fields tied at the same maximum RMS in cell 101. The longer transition has the smaller maximum radial derivative of its low Fourier multiplier.",
+  "original_BVP_accepted": false,
+  "physical_inlet_modes": [
+    -0.03325198798991091,
+    0.1399668796429815,
+    -0.00257641069270589,
+    -0.004455659585982124,
+    0.0012574476940814617,
+    0.004304926033959087,
+    0.0036826694413910604,
+    0.001475797357055034,
+    -0.00015321640335131572,
+    -0.0003915115677376353,
+    0.00022856010570570604,
+    0.0007593066399689813,
+    0.0007146720256822961,
+    0.000279450617283188,
+    -0.0000813886441719774,
+    -0.00010913331334104335,
+    0.00009119526536670964,
+    0.00025153889552005047,
+    0.00022248068830537377,
+    0.00006978909831775473,
+    -0.00004592469937807593,
+    -0.00004009084432858947,
+    0.000040197463527870616,
+    0.00009447981108205482,
+    0.00007450959218978616,
+    -0.048156420349252375,
+    0.0065933004693103404,
+    0.0004826457250036725,
+    -0.0016351427803474308,
+    -0.0010850308636612387,
+    -0.000019664680068867072,
+    0.00045150221014112006,
+    0.000284173968086855,
+    -0.000059110621758537554,
+    -0.0001945206665700463,
+    -0.00008154643546471714,
+    0.00008634421771535868,
+    0.00013619731950648836,
+    0.00005991270365473487,
+    -0.000033046875724495146,
+    -0.00005155000374030433,
+    -6.988923501506622e-7,
+    0.000050696763226484654,
+    0.00005220719309802169,
+    0.000014405649341550288,
+    -0.000017127102598553667,
+    -0.000014328029032161995,
+    0.000010707766893061126,
+    0.000027257700111263844,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "results": [
+    {
+      "label": "original-full",
+      "raw_sha256": "b92d04c67b1ac25ef600b4df55dc2a32524c8246a0f93413418e20fdcfd74890",
+      "original_reference": true,
+      "reference_window": [
+        0.5,
+        0.9
+      ],
+      "physical_window": [
+        0.2858808479532164,
+        0.5145855263157895
+      ],
+      "domain_failed_cells": 58,
+      "maximum_rms": null,
+      "largest_evaluated_rms": {
+        "cell": 101,
+        "rms": 131.06887725970125,
+        "collocation_max": 0.005301149328374052
+      },
+      "weighted_bc": 1.2617754830368794e-14,
+      "physical_bc": 2.523550966073759e-16,
+      "inlet": 0,
+      "minimum_returned_frenet_margin": {
+        "boundary": 0.006359300476947367,
+        "node": 0.004073067033400617,
+        "midpoint": 0.004073067033399776,
+        "right_gauss": 0.004073067033400314,
+        "left_gauss": 0.004073067033399931
+      }
+    },
+    {
+      "label": "original-middle60_s06",
+      "raw_sha256": "3d5c3a61777b5dbea4fde5b6c1415db48eaae6d04b08f68aa512ac870ef26902",
+      "original_reference": true,
+      "reference_window": [
+        0.5,
+        0.9
+      ],
+      "physical_window": [
+        0.2858808479532164,
+        0.5145855263157895
+      ],
+      "domain_failed_cells": 0,
+      "maximum_rms": 79.09594915402305,
+      "largest_evaluated_rms": {
+        "cell": 101,
+        "rms": 79.09594915402305,
+        "collocation_max": 0.003180689580673807
+      },
+      "weighted_bc": 1.2617754830368794e-14,
+      "physical_bc": 2.523550966073759e-16,
+      "inlet": 0,
+      "minimum_returned_frenet_margin": {
+        "boundary": 0.006359300476947367,
+        "node": 0.004073067033400617,
+        "midpoint": 0.004073067033399776,
+        "right_gauss": 0.004073067033400314,
+        "left_gauss": 0.004073067033399931
+      }
+    },
+    {
+      "label": "original-middle60_s18",
+      "raw_sha256": "e62cf967d85d70106995ce3f20604ab1b380d4f3277ae0bf4ecba8c88eda981c",
+      "original_reference": true,
+      "reference_window": [
+        0.5,
+        0.9
+      ],
+      "physical_window": [
+        0.2858808479532164,
+        0.5145855263157895
+      ],
+      "domain_failed_cells": 0,
+      "maximum_rms": 79.09594915402305,
+      "largest_evaluated_rms": {
+        "cell": 101,
+        "rms": 79.09594915402305,
+        "collocation_max": 0.003180689580673807
+      },
+      "weighted_bc": 1.2617754830368794e-14,
+      "physical_bc": 2.523550966073759e-16,
+      "inlet": 0,
+      "minimum_returned_frenet_margin": {
+        "boundary": 0.006359300476947367,
+        "node": 0.004073067033400617,
+        "midpoint": 0.004073067033399776,
+        "right_gauss": 0.004073067033400314,
+        "left_gauss": 0.004073067033399931
+      }
+    },
+    {
+      "label": "short-full",
+      "raw_sha256": "f2f622b463130267bb441788a2e22d1da75e097747738a7968f9b89428093d32",
+      "original_reference": false,
+      "reference_window": [
+        0.017489804006801588,
+        0.06995921602720635
+      ],
+      "physical_window": [
+        0.009999999999999998,
+        0.039999999999999994
+      ],
+      "domain_failed_cells": 0,
+      "maximum_rms": 646.1973067258215,
+      "largest_evaluated_rms": {
+        "cell": 8,
+        "rms": 646.1973067258215,
+        "collocation_max": 2.472512537163754
+      },
+      "weighted_bc": 1.2617754830368794e-14,
+      "physical_bc": 2.523550966073759e-16,
+      "inlet": 0,
+      "minimum_returned_frenet_margin": {
+        "boundary": 0.006359300476947367,
+        "node": 0.004073067033400617,
+        "midpoint": 0.004073067033399776,
+        "right_gauss": 0.004073067033400314,
+        "left_gauss": 0.004073067033399931
+      }
+    }
+  ]
+}

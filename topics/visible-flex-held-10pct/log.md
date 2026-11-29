@@ -372,3 +372,8 @@ Slow36+B真实run46276621039/job141389201089，head ec0915db8a59689492225c025684
 - 原生run46279038895真返：首段局部改善而92后缀格仍Frenet失败，全RMS=null，97BC物理出口2.5739e−6未过；记录真实完整raw/源码/端口/chart哈希和临时artifact。
 - 同原场接全前缀低模初值，添加课题外.github/workflows/held10-slow36-leaves.yml以实际检查全部414格/97BC；原χ三候选优先，窄参考窗隔离；不重复已有长BVP，不把诊断称验收。
 - 公库5850bf0/私库5065210 API规则、QUEUE无变；宿主15:40仍失联，真实本地pull缺口照记，恢复即pull/rebase。继续真实原Newton与完整闭图。
+
+### 2026-11-29 15:57 UTC — Astra-held10-f9f458c8-20261129
+- 原χ全域初值run46280859629真实success：s06/s18全414格五点域与97BC过、RMS79.09595仍不接受；选择s18完整raw e62cf967…，保原全部g/控制/参考窗。
+- 添加课题外.github/workflows/held10-slow36-leaf-bvp.yml并扩展共同driver的--original-leaf，立即从同一完整场进入原Newton/真实DN/同g首fixed；失败保最新完整状态，不重复另跑Gwarm。
+- 原生runner真pull核双README至95fdfd34、0b8d599b，无变；宿主15:53仍无环境。继续全部原方程，不把初猜通过冒BVP。

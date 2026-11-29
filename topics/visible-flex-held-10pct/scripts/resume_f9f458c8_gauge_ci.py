@@ -56,6 +56,7 @@ def main():
     parser.add_argument("--work",type=Path)
     parser.add_argument("--save",type=Path)
     parser.add_argument("--cold-input",type=Path)
+    parser.add_argument("--original-leaf",type=Path,help="Original-window complete physical initial field and native-leaf.json directory")
     parser.add_argument("--slow36",action="store_true",help="Use the slow36 radial profile and the R119-B physical nucleus")
     args=parser.parse_args()
     if args.cold_input:
@@ -165,6 +166,8 @@ def main():
             port=portdir/"linear-port.json"
         goal=np.pad(target_coeff,(0,modes-len(target_coeff)))
         direct=args.slow36 and modes==24 and prior is None
+        if args.original_leaf and not args.slow36:
+            raise ValueError("The recovered leaf belongs to the slow36 physical input")
         if prior is not None:
             lam,source_run=prior
             lifted=work/f"gauge-M{modes}-lift"
@@ -204,6 +207,30 @@ def main():
                     p[0]+=ratio*(p[0]-old["p"][0])
                 initial=directory/"initial.npz"
                 np.savez_compressed(initial,x=x,y=y,p=p,pscale=scale)
+            elif direct and args.original_leaf:
+                folder=args.original_leaf.resolve()
+                leaf=read(folder/"native-leaf.json")
+                source=folder/"unaccepted-leaf.npz"
+                if (leaf["unchanged_original_lift"] is not True or leaf["reference_window"]!=[.5,.9]
+                        or leaf["finite_native_initial_field"] is not True or not leaf["full"]["all_evaluated"]
+                        or leaf["source_chart_sha256"]!=digest(chart) or leaf["source_port_sha256"]!=digest(port)
+                        or leaf["raw_sha256"]!=digest(source) or lam!=.1422 or modes!=24):
+                    raise ValueError("Original native field, reference, physical port or chart differs")
+                with np.load(source,allow_pickle=False) as data:
+                    p,scale=data["p"],data["pscale"]
+                    if (p.shape!=(modes,) or scale.shape!=(modes-1,) or
+                            data["y"].shape!=(3*modes+1,len(data["x"])) or
+                            p[0]!=0. or not np.allclose(p[1:]*scale,goal[1:],rtol=1e-15,atol=0)):
+                        raise ValueError("The raw leaf does not carry the complete R119-B controls")
+                    inlet=(.012*data["y"][:,0]).tolist()
+                initial=directory/"initial.npz"
+                shutil.copyfile(source,initial)
+                shutil.copyfile(folder/"native-leaf.json",directory/"native-leaf.json")
+                artifact("adopted-initial",[initial,directory/"native-leaf.json",config,profile_path,chart,port,baseline])
+                state["complete_initial_leaf"]=dict(label=leaf["label"],raw_sha256=digest(initial),
+                    previous_full_rms=leaf["full"]["full_rms_max"],physical_inlet_modes=inlet,
+                    record_sha256=digest(folder/"native-leaf.json"))
+                print(json.dumps({"original_full_field":state["complete_initial_leaf"]}),flush=True)
             elif initial is None:
                 high=np.asarray(warm["physical_normal_support_coefficients"])
                 physical=goal.copy() if direct else np.pad(high[:modes],(0,max(0,modes-len(high))))
@@ -336,6 +363,9 @@ def main():
                 continue
             if finite and isinstance(row["metric"],(int,float)) and row["metric"]>1e-6:
                 break
+            if direct and args.original_leaf:
+                phase("complete adopted original field returned without passing this target")
+                raise SystemExit(2)
             if direct:
                 direct=False
                 lam,initial,prior=initialG,None,None
