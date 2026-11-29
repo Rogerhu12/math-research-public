@@ -1,0 +1,277 @@
+"""Enclose the actual 8/8 modal-spline child and test strict decrease on the same continuous target."""
+import argparse
+from bisect import bisect_right
+from fractions import Fraction as Q
+import hashlib
+import importlib.util
+import json
+import math
+from pathlib import Path
+import sys
+
+HERE=Path(__file__).resolve().parent
+def load(name):
+    sp=importlib.util.spec_from_file_location(name,HERE/(name+".py"));m=importlib.util.module_from_spec(sp);sp.loader.exec_module(m);return m
+base=load("3f95_r262_ascending_crown_directed")
+import numpy as np
+from mpmath import iv
+F,I,G,L=base.F,base.I,base.G,base.L
+core=base.core
+nested=load("3f95_short_arc_nested_level")
+PARENT=base.PARENT
+COEF="b08d6736c7d859fd42e439d029c605f1335fb1c3bc8657b88c0091763fc28071"
+ARCHIVE="ef4ace5203db8b066a7314ee1041829638e2a5d7a8d18d8b93d64557a033714b"
+DEG=5
+def bpair(x):return x[...,0],x[...,1]
+def midpoint(a,b):return F.mul(F.pt(.5),F.add(a,b))
+def split(z):
+    cur=z;left=[];right=[]
+    while cur[0].shape[0]>1:
+        left.append((cur[0][0],cur[1][0]));right.append((cur[0][-1],cur[1][-1]))
+        cur=midpoint((cur[0][:-1],cur[1][:-1]),(cur[0][1:],cur[1][1:]))
+    c=(cur[0][0],cur[1][0])
+    return F.stk([*left,c]),F.stk([c,*right[::-1]])
+def subcells(z,depth):
+    if depth==0:return [z]
+    a,b=split(z);return subcells(a,depth-1)+subcells(b,depth-1)
+def bern(q,n=5):
+    return [sum(Q(math.comb(i,j),math.comb(n,j))*q[j] for j in range(i+1)) for i in range(n+1)]
+
+def exact_radial_tables(native):
+    """Exact multipliers are combined before conversion, preserving high-mode cancellations at zero."""
+    lo,hi=native;nm=961
+    qlo=np.zeros((3,3,nm));qhi=qlo.copy()
+    for axis in range(3):
+        v=(lo[:,0:3*nm:3,axis,int(axis==1)],hi[:,0:3*nm:3,axis,int(axis==1)])
+        factors=np.full(nm,-2. if axis==1 else 2.);factors[0]=0. if axis==1 else 1.
+        qlo[:,axis],qhi[:,axis]=F.mul(v,F.pt(factors))
+    # Pull the exact unit circle out of Gamma before interval evaluation.
+    qlo[0,0,0],qhi[0,0,0]=F.add((qlo[0,0,0],qhi[0,0,0]),F.pt(1.))
+    weights=np.empty((3,6,3,nm,2));rate=Q(.9)
+    for m in range(nm):
+        d=rate*max(0,3*m-12)
+        for j in range(3):
+            poly=[sum(Q(core.HERMITE[k][n])*L**k*math.comb(k,j)*d**(k-j) for k in range(j,3)) for n in range(6)]
+            for a in range(3):
+                weights[a,:,j,m,:]=[base.box(v) for v in bern(poly)]
+                poly=[(n+1)*poly[n+1]/L-d*poly[n] if n<5 else -d*poly[n] for n in range(6)]
+    answer=[]
+    for i in range(6):
+        v=F.pt(np.zeros((3,3,nm)))
+        for j in range(3):
+            w=bpair(weights[:,i,j]);w=(w[0][:,None,:],w[1][:,None,:])
+            v=F.add(v,F.mul(w,(qlo[j][None,:,:],qhi[j][None,:,:])))
+        answer.append(v)
+    return F.stk(answer)
+
+def spline_value(knots,p,ctrl,t):
+    k=len(ctrl)-1 if t==knots[-1] else bisect_right(knots,t)-1
+    rows=[list(r) for r in ctrl[k-p:k+1]]
+    for lev in range(1,p+1):
+        for j in range(p,lev-1,-1):
+            pos=k-p+j;v=(t-knots[pos])/(knots[pos+p-lev+1]-knots[pos])
+            rows[j]=[(1-v)*b+v*c for b,c in zip(rows[j-1],rows[j])]
+    return rows[p]
+def solve_small(A,Y):
+    M=[a+y for a,y in zip(A,Y)];n=len(A)
+    for i in range(n):
+        j=next(j for j in range(i,n) if M[j][i]);M[i],M[j]=M[j],M[i]
+        d=M[i][i];M[i]=[v/d for v in M[i]]
+        for j in range(n):
+            if j!=i:
+                d=M[j][i];M[j]=[x-d*y for x,y in zip(M[j],M[i])]
+    return [row[n:] for row in M]
+
+def spline_tables(x):
+    shape=(8,8);n,m=shape;desc=[(axis,k) for k in range(m+1) for axis in range(3) if k or axis!=1]
+    width=len(desc);zero=[Q(0)]*width
+    ctrl=[list(zero) for _ in range(3)]+[list(map(nested.rational,v)) for v in x.reshape(n-1,width)]+[list(zero) for _ in range(3)]
+    knots=nested.knot_vector(n)
+    result=np.zeros((n,6,3,3,m+1,2))
+    for a in range(3):
+        p=5-a;points=[Q(j,p) for j in range(p+1)]
+        A=[[math.comb(p,k)*s**k*(1-s)**(p-k) for k in range(p+1)] for s in points]
+        for seg in range(n):
+            Y=[spline_value(knots,p,ctrl,(seg+s)/n) for s in points]
+            controls=solve_small(A,Y)
+            while len(controls)<6:
+                deg=len(controls)
+                controls=[controls[0]]+[[(Q(i,deg)*ll+(1-Q(i,deg))*rr) for ll,rr in zip(controls[i-1],controls[i])]
+                                        for i in range(1,deg)]+[controls[-1]]
+            for i,y in enumerate(controls):
+                for (ax,k),v in zip(desc,y):result[seg,i,a,ax,k]=base.box(v/L**a)
+        if a<2:knots,ctrl=nested.lower_derivative(knots,ctrl,p)
+    return [bpair(z) for z in result]
+
+def power_vector(baseval,nu):
+    index=np.maximum(0,np.arange(nu)-4);ans=F.pt(np.ones(nu));b=baseval
+    while np.any(index):
+        prod=F.mul(ans,b)
+        ans=(np.where(index&1,prod[0],ans[0]),np.where(index&1,prod[1],ans[1]))
+        b=F.mul(b,b);index>>=1
+    return ans
+
+def angles(c,df,phase,nu):
+    """All positive frequencies at the half-cell phase, with the true angular derivative factor three."""
+    nm=c[0].shape[-1];v=np.zeros((3,nm+1,3,2,2))
+    for ax in range(3):
+        fac=np.full(nm,-.5 if ax==1 else .5);fac[0]=0. if ax==1 else 1.
+        low,high=F.mul((c[0][:,ax,:],c[1][:,ax,:]),F.pt(fac))
+        v[:,:nm,ax,int(ax==1),0]=low;v[:,:nm,ax,int(ax==1),1]=high
+    center,r=F.physical_spectra(bpair(v),df,phase)
+    p=[F.mul(F.pt(float(3**b)),(F.lo(center[b,:,:,:nu]-r[b,:,:,:nu]),F.hi(center[b,:,:,:nu]+r[b,:,:,:nu]))) for b in range(5)]
+    def d(a,ax,b):return p[b][0][a,ax],p[b][1][a,ax]
+    freqs=3*np.arange(nm,dtype=np.int64)
+    mag=F.hi(np.sum(np.maximum(abs(c[0]),abs(c[1])),axis=1)*(1+1e-12))
+    delta=F.ivbox(iv.pi/(6*nu))[1];ab=core.upper(Q(delta)**2/2);ac=core.upper(Q(delta)**3/6)
+    out={}
+    for a in range(3):
+        for b in range(3):
+            def derivative(j):
+                z=[d(a,ax,j+b) for ax in range(3)]
+                if b==1:z[0],z[1]=F.sub(z[0],d(a,1,j)),F.add(z[1],d(a,0,j))
+                if b==2:z[0],z[1]=F.sub(F.sub(z[0],F.mul(F.pt(2.),d(a,1,j+1))),d(a,0,j)),F.sub(F.add(z[1],F.mul(F.pt(2.),d(a,0,j+1))),d(a,1,j))
+                return z
+            vals,sl,acc=[derivative(j) for j in range(3)]
+            wt=F.hi(((freqs+1)**b*freqs**3).astype(float))
+            bd=F.hi(float(np.sum(F.hi(mag[a]*wt)))*(1+2e-12)+1e-280)
+            out[a,b]=[base.grow(q,F.hi(F.hi(F.hi(delta*base.mag(d1))+F.hi(ab*base.mag(d2)))+F.hi(ac*bd)))
+                      for q,d1,d2 in zip(vals,sl,acc)]
+    return out
+
+def true_frame(path,nu):
+    tab=json.loads(path.read_text());delta=F.ivbox(iv.pi/(6*nu))[1]
+    if tab["tau"]!=1 or tab["kernel_blob"]!="2d4d847c4b9566bc7816ad15f932be2bdaab72d5" or len(tab["rows"])!=nu:
+        raise ValueError("Unrecognized frame table")
+    out={}
+    for b,lim in enumerate((2.11,4.63,153.)):
+        v=[]
+        for ax in range(3):
+            bounds=np.empty((2,nu))
+            for k,row in enumerate(tab["rows"]):
+                if row["query"]!={"pi":[2*k+1,6*nu]}:raise ValueError("Wrong frame grid")
+                lo,hi=row["jets"][b][ax];bounds[:,k]=float(lo),float(hi)
+            v.append(base.grow((F.lo(bounds[0]),F.hi(bounds[1])),F.hi(delta*lim)) if ax<2 else F.pt(np.zeros(nu)))
+        out[b]=v
+    return out
+
+def physical(c,spl,right,gamma,df,phase,nu,l,h):
+    bound=(np.min(c[0],axis=0),np.max(c[1],axis=0));nm=bound[0].shape[-1]
+    k=base.exact_iv(3*Q(.9)*L);e=iv.exp(-k*iv.mpf([base.exact_iv(l).a,base.exact_iv(l+h).b]))
+    coeff=F.mul(bound,power_vector(F.ivbox(e),nm))
+    rr=(np.min(spl[0],axis=0),np.max(spl[1],axis=0))
+    c0=F.add((coeff[0][:,:,:9],coeff[1][:,:,:9]),rr)
+    coeff[0][:,:,:9],coeff[1][:,:,:9]=c0
+    for a in range(3):
+        wr=[base.chart_range([Q(v)*L**(j-a) for v in core.derivative(core.HERMITE[j+3],a)],l,h) for j in range(3)]
+        for ax in (0,2):
+            z=(coeff[0][a,ax,0],coeff[1][a,ax,0])
+            for j in range(3):z=F.add(z,F.mul(wr[j],right[j,0][ax]))
+            coeff[0][a,ax,0],coeff[1][a,ax,0]=z
+    jets=angles(coeff,df,phase,nu)
+    for a,b in base.PAIRS:
+        wt=base.chart_range([Q(v)/L**a for v in core.derivative(core.HERMITE[0],a)],l,h)
+        const=[(1.,0.,0.),(0.,1.,0.),(-1.,0.,0.)][b]
+        jets[a,b]=[F.add(z,F.mul(wt,F.sub(g,F.pt(x)))) for z,g,x in zip(jets[a,b],gamma[b],const)]
+    return jets
+
+def relative(jets,target,lower=False):
+    V,U=jets[1,0],jets[0,1];e,g=target
+    x=F.sub(F.div(I.normsq(V),e),F.pt(1.));z=F.sub(F.div(I.normsq(U),g),F.pt(1.))
+    y=F.div(I.dot(V,U),I.iroot(F.mul(e,g)))
+    if not lower:
+        row=F.hi(np.maximum(base.mag(x),base.mag(z))+base.mag(y))
+        av=F.mul(F.pt(.5),F.add(x,z));di=F.mul(F.pt(.5),F.sub(x,z))
+        spectral=F.hi(base.mag(av)+I.iroot(F.add(I.square(di),I.square(y)))[1])
+        return float(np.max(np.minimum(row,spectral)))
+    # A point in each angular cell and every real ray direction in the
+    # list are valid witnesses. Interval endpoints only lower the result.
+    ans=0.
+    for q in range(-10,11):
+        for p in (1,3,7):
+            v=F.div(F.add(F.add(F.mul(F.pt(p*p),x),F.mul(F.pt(2*p*q),y)),F.mul(F.pt(q*q),z)),F.pt(p*p+q*q))
+            ans=max(ans,float(np.max(np.maximum(v[0],-v[1]))))
+    return ans
+
+def go(o):
+    nu=o.angles
+    if nu<512 or nu&(nu-1) or not 5<=o.max_depth<=14:raise ValueError("Bad angular or radial grid")
+    with np.load(o.field,allow_pickle=False) as z:
+        x=z["x"].copy();md=json.loads(str(z["modal"]))
+        coeff=hashlib.sha256(np.asarray(x,dtype="<f8").tobytes()).hexdigest()
+        observer=str(z["target_sha"])
+        historical=(observer==PARENT and coeff==COEF)
+        if (tuple(z["space"])!=(8,8) or tuple(z["design"])!=(1.05,1.25,.07,float(L),0.) or float(z["cut"])!=float(base.CUT)
+            or md["amplitude"]!=1 or md["decay"]!=.9 or md["fraction"]!=1 or md["threshold"]!=12
+            or not np.isfinite(x).all() or x.shape!=(7*26,)):raise ValueError("The actual fixed physical parameters differ")
+        if not historical and not o.allow_recomputed_child:raise ValueError("The historical field or numerical metric bytes differ")
+        if not historical:print(json.dumps(dict(stage="independent_recomputed_crown_child",coefficient=coeff,observer=observer)),flush=True)
+    raw,_,idx=base.coefficients(o.manifest);right=base.crown();gamma=true_frame(o.frame,nu)
+    df=F.DirectedDFT(2*nu);phase=df.phase(962,1,2*nu)
+    l0,h0=raw;rs=np.zeros((3,3,961,2))
+    for ax in range(3):
+        fac=np.full(961,-2. if ax==1 else 2.);fac[0]=0. if ax==1 else 1.
+        lo,hi=F.mul((l0[:,::3,ax,int(ax==1)],h0[:,::3,ax,int(ax==1)]),F.pt(fac))
+        rs[:,ax,:,0],rs[:,ax,:,1]=lo,hi
+    left=angles(bpair(rs),df,phase,nu)
+    for b in range(3):
+        left[0,b]=[F.add(z,g) for z,g in zip(left[0,b],gamma[b])]
+    ids=[]
+    for j,v in enumerate((np.arange(181)+.5)*np.pi/(3*181)):
+        k=(2*j+1)*nu//362
+        # A reference exactly at a dyadic cell boundary is admitted on
+        # either side; both closed cells are enclosed before averaging.
+        if not F.ivbox(iv.pi*k/(3*nu))[1]<v<F.ivbox(iv.pi*(k+1)/(3*nu))[0]:
+            if (2*j+1)*nu%362!=0:raise ArithmeticError("Reference direction")
+            # A literal floating midpoint and its mathematical pi-multiple
+            # are enclosed by the union of adjacent cells.
+            for a in range(3):
+              for b in range(3):
+                for q in left[a,b]:
+                    lo=min(q[0][k-1],q[0][k]);hi=max(q[1][k-1],q[1][k]);q[0][k],q[1][k]=lo,hi
+        ids.append(k)
+    parent=base.physical(left,right,Q(.5059230769230769),Q(0))
+    witness=relative(parent,base.metric_boxes(parent,ids,Q(.5059230769230769),Q(0)),lower=True)
+    effective=min(o.goal,.99*witness)
+    print(json.dumps(dict(stage="ascending_parent_directed_lower",witness=witness,working_goal=effective)),flush=True)
+    cv=exact_radial_tables(raw);sv=spline_tables(x)
+    totals=dict(boxes=0,leaves=0,failed=0,maximum_depth=0,gram=0.,W=9.,rho=9.,z=9.,area=9.,sylvester=9.,norm=0.,mixed=0.)
+    first=[]
+    def visit(t,depth,c,sp):
+        l=Q(t,2**depth);h=Q(1,2**depth)
+        if depth>=6:
+            j=physical(c,sp,right,gamma,df,phase,nu,l,h)
+            old=base.physical(left,right,l,h)
+            gr=relative(j,base.metric_boxes(old,ids,l,h));m=G.raw_measure(j,8.69)
+            P=j[0,0];nn=I.cross(j[0,1],j[1,0]);rho=I.iroot(I.add(I.square(P[0]),I.square(P[1])))
+            wh=F.add(F.mul(F.sub(F.pt(1.),F.div(base.box(base.R),rho)),I.add(F.mul(P[0],nn[0]),F.mul(P[1],nn[1]))),
+                     F.mul(G.vertical_flow(P[2]),nn[2]));ww=F.div(wh,I.iroot(I.normsq(nn)))
+            row=dict(gram=gr,W=float(ww[0].min()),rho=float(rho[0].min()),z=m["z"],area=m["area"],
+                     sylvester=m["raw_K_Sylvester_min"],norm=m["norm"],mixed=m["mixed"])
+            ok=(gr<effective and row["W"]>.115001 and row["rho"]>.415001 and row["z"]>.348001 and
+                row["norm"]<1.879499 and row["mixed"]<3.758999 and row["sylvester"]>0 and row["area"]>0)
+            if ok or depth==o.max_depth:
+                totals["boxes"]+=nu;totals["leaves"]+=1;totals["maximum_depth"]=max(totals["maximum_depth"],depth)
+                if not ok:
+                    totals["failed"]+=1
+                    if len(first)<12:first.append([t,depth,row])
+                for k,v in row.items():totals[k]=(max if k in ("gram","norm","mixed") else min)(totals[k],v)
+                return
+        ca,cb=split(c);sa,sb=split(sp)
+        visit(2*t,depth+1,ca,sa);visit(2*t+1,depth+1,cb,sb)
+    for t,(cv0,sv0) in enumerate(zip(subcells(cv,3),sv)):
+        visit(t,3,cv0,sv0)
+        print(json.dumps(dict(stage="directed_crown_child_segment",segment=t,leaves=totals["leaves"],failures=totals["failed"],peak=totals["gram"])),flush=True)
+    out=dict(source=F.sha(Path(__file__)),kernel=F.sha(Path(base.__file__)),historical_numerical_parent=PARENT,observer_target=observer,historical_coefficients_and_target=historical,coefficient=coeff,field=F.sha(o.field),
+             numerical_archive_equal=F.sha(o.field)==ARCHIVE,halfsector_angular=nu,source_span=idx,frame=F.sha(o.frame),
+             parent_lower=witness,goal=effective,failed_examples=first,summary=totals,
+             strict_same_target_decrease=(not totals["failed"] and totals["gram"]<witness))
+    o.out.write_text(json.dumps(out,allow_nan=False)+"\n")
+    print(json.dumps(dict(out,receipt=F.sha(o.out)),allow_nan=False),flush=True)
+    if not out["strict_same_target_decrease"]:raise ArithmeticError("The strict continuous target comparison was not proved")
+if __name__=="__main__":
+    p=argparse.ArgumentParser(description=__doc__)
+    for k in ("manifest","frame","field","out"):p.add_argument("--"+k,type=Path,required=True)
+    p.add_argument("--angles",type=int,default=2048);p.add_argument("--max-depth",type=int,default=11)
+    p.add_argument("--goal",type=float,default=.056);p.add_argument("--allow-recomputed-child",action="store_true")
+    go(p.parse_args())
