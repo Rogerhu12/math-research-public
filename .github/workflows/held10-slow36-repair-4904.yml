@@ -1,0 +1,258 @@
+name: Held10 recover the original G=.012 field on its tight residual band
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/held10-slow36-repair-4904.yml
+      - topics/visible-flex-held-10pct/ci/slow36-repair-4904-start.json
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: held10-f9f458c8-slow36-repair-4904
+  cancel-in-progress: false
+
+jobs:
+  repair:
+    outputs:
+      improved: ${{ steps.decision.outputs.improved }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 140
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: 22dbd1d98d8af6a4a7bbc97aafb6eff8e7a4bbec
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-held-10pct
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read both rule files and recover immutable numerical sources
+        run: |
+          python -m pip install numpy==2.3.5 scipy==1.17.0
+          python - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+          topic = Path(os.environ["TOPIC"])
+          manifest = topic/"scripts/nonlinear_tail/m3_coupled_seed_deliverable/m3_source_recovery_manifest.json"
+          revisions = {r["revision"] for r in json.loads(manifest.read_text())["files"]}
+          for rev in sorted(revisions | {os.environ["RULES_READ"]}):
+              subprocess.run(["git","fetch","--depth=1","--filter=blob:none","--no-tags","origin",rev],check=True)
+          PY
+          rules="$RUNNER_TEMP/slow36-repair-4904-rules"
+          git worktree add --detach --no-checkout "$rules" HEAD
+          git -C "$rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+          git -C "$rules" checkout --detach HEAD
+          git -C "$rules" pull --rebase origin main
+          git -C "$rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git -C "$rules" rev-parse HEAD >> "$RUNNER_TEMP/slow36-repair-4904-rule-heads.txt"
+          git -C "$rules" rev-parse HEAD
+          python -m py_compile "$TOPIC/scripts/resume_f9f458c8_slow36_local_residual.py"
+      - name: Recover the original prefix implementation
+        run: |
+          work="$RUNNER_TEMP/slow36-repair-4904-physics"
+          mkdir "$work"
+          python "$TOPIC/scripts/nonlinear_tail/m3_coupled_seed_deliverable/recover_m3_source.py" --repo "$GITHUB_WORKSPACE" --dest "$work/recovered-source"
+          python "$TOPIC/scripts/nonlinear_tail/m3_sparse_shooting_deliverable/make_sparse_source.py" --source-recovery "$work/recovered-source" --dest "$work/runtime-source"
+          python "$TOPIC/scripts/resume_m3/multistage_flat_profile.py" --source-topic "$work/runtime-source/bundle/topics/visible-flexible-closed-surface" --dest "$work/multistage-source"
+      - uses: actions/download-artifact@v4
+        with:
+          name: held10-slow36-resonant-bvp-46283203558-1
+          run-id: 46283203558
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/actual-4904
+      - name: Evaluate every original cell and all 97 boundaries on both full fields
+        run: |
+          out="$RUNNER_TEMP/local-4904-return"
+          python -u "$TOPIC/scripts/resume_f9f458c8_slow36_local_residual.py" --repo "$GITHUB_WORKSPACE" --work "$RUNNER_TEMP/slow36-repair-4904-physics" --original "$RUNNER_TEMP/actual-4904" --out "$out"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: held10-4904-preaudit-complete-field-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/local-4904-return
+          retention-days: 3
+          compression-level: 1
+      - name: Evaluate both complete original physical audits and read the improvement
+        id: decision
+        timeout-minutes: 70
+        run: |
+          out="$RUNNER_TEMP/local-4904-return"
+          python -u "$TOPIC/scripts/resume_f9f458c8_slow36_local_residual.py" --repo "$GITHUB_WORKSPACE" --work "$RUNNER_TEMP/slow36-repair-4904-physics" --original "$RUNNER_TEMP/actual-4904" --out "$out" --audit-only
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          r=json.loads((Path(os.environ["RUNNER_TEMP"])/"local-4904-return/field-comparison.json").read_text())
+          g=r["whole_field"]
+          improved=r["improved_for_original_newton"] is True
+          print(json.dumps({"real_improvement":improved,"original_rms":r["original_full_rms"],
+              "recovered_rms":g["full"]["full_rms_max"],"retained_nodes":r["nodes"],
+              "weighted_terminal":g["boundary"].get("weighted_terminal_inf"),
+              "physical_terminal":g["boundary"].get("physical_terminal_inf"),"field_sha256":r["raw_sha256"]}))
+          with open(os.environ["GITHUB_OUTPUT"],"a") as f:
+              print("improved="+str(improved).lower(),file=f)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-4904-local-field-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/local-4904-return
+          retention-days: 3
+          if-no-files-found: warn
+          compression-level: 1
+  native:
+    needs: repair
+    if: needs.repair.outputs.improved == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: 22dbd1d98d8af6a4a7bbc97aafb6eff8e7a4bbec
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-held-10pct
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read both rule files and recover immutable numerical sources
+        run: |
+          python -m pip install numpy==2.3.5 scipy==1.17.0
+          python - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+          topic = Path(os.environ["TOPIC"])
+          manifest = topic/"scripts/nonlinear_tail/m3_coupled_seed_deliverable/m3_source_recovery_manifest.json"
+          revisions = {r["revision"] for r in json.loads(manifest.read_text())["files"]}
+          for rev in sorted(revisions | {os.environ["RULES_READ"]}):
+              subprocess.run(["git","fetch","--depth=1","--filter=blob:none","--no-tags","origin",rev],check=True)
+          PY
+          rules="$RUNNER_TEMP/slow36-repair-4904-rules"
+          git worktree add --detach --no-checkout "$rules" HEAD
+          git -C "$rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+          git -C "$rules" checkout --detach HEAD
+          git -C "$rules" pull --rebase origin main
+          git -C "$rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git -C "$rules" rev-parse HEAD >> "$RUNNER_TEMP/slow36-repair-4904-rule-heads.txt"
+          git -C "$rules" rev-parse HEAD
+          python -m py_compile "$TOPIC/scripts/resume_f9f458c8_slow36_local_residual.py"
+      - name: Recover the original prefix implementation
+        run: |
+          work="$RUNNER_TEMP/slow36-repair-4904-physics"
+          mkdir "$work"
+          python "$TOPIC/scripts/nonlinear_tail/m3_coupled_seed_deliverable/recover_m3_source.py" --repo "$GITHUB_WORKSPACE" --dest "$work/recovered-source"
+          python "$TOPIC/scripts/nonlinear_tail/m3_sparse_shooting_deliverable/make_sparse_source.py" --source-recovery "$work/recovered-source" --dest "$work/runtime-source"
+          python "$TOPIC/scripts/resume_m3/multistage_flat_profile.py" --source-topic "$work/runtime-source/bundle/topics/visible-flexible-closed-surface" --dest "$work/multistage-source"
+      - uses: actions/download-artifact@v4
+        with:
+          name: held10-4904-local-field-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/local-4904-return
+      - name: Apply the original complete M24 solver to the improved full field
+        run: |
+          set -euo pipefail
+          main="$RUNNER_TEMP/slow36-repair-4904-physics"
+          dir="$RUNNER_TEMP/local-4904-return"
+          # The two jobs use the same checkout and temporary directory layout.
+          python - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          d=Path(os.environ["RUNNER_TEMP"])/"local-4904-return"
+          state=json.loads((d/"field-comparison.json").read_text())
+          raw=hashlib.sha256((d/"initial.npz").read_bytes()).hexdigest()
+          if raw!=state["raw_sha256"]: raise ValueError("The recovered scientific field differs")
+          PY
+          setsid --wait timeout --kill-after=30s 298m python -u "$TOPIC/scripts/resume_f9f458c8_gauge_run.py" "$dir/command.json" "$dir/initial.npz" "$main/returned" &
+          science=$!
+          (
+            while sleep 3000; do
+              rules="$RUNNER_TEMP/slow36-repair-4904-rules"
+              if ! git -C "$rules" pull --rebase origin main || ! git -C "$rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"; then
+                kill -TERM -- "-$science" 2>/dev/null || true
+                exit 1
+              fi
+              git -C "$rules" rev-parse HEAD
+            done
+          ) &
+          watcher=$!
+          trap 'kill "$watcher" 2>/dev/null || true' EXIT
+          wait "$science"
+      - name: Read the complete original gates and preserve the actual field
+        if: always()
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,shutil,sys
+          from pathlib import Path
+          temp=Path(os.environ["RUNNER_TEMP"])
+          repo=Path(os.environ["GITHUB_WORKSPACE"])
+          out=temp/"slow36-repair-4904-physics/returned"
+          d=out/"original-prefix"
+          keep=temp/"actual-4904-continuation"
+          keep.mkdir()
+          proof_files=[out/"linear-events.jsonl",out/"linear-solves.jsonl",
+                 d/"accepted-newton-nodal-checkpoints.jsonl",d/"latest-unaccepted-nodal-checkpoint.json",
+                 d/"latest-unaccepted-newton-nodal.json",d/"gauge-first-boundary.json",d/"run.json",d/"physical.npz"]
+          for p in (temp/"local-4904-return").glob("*"):
+              if p.is_file() and p.name!="cell-residuals.json": proof_files.append(p)
+          for p in (d/"latest-unaccepted-nodal-checkpoint.json",d/"latest-unaccepted-newton-nodal.json"):
+              if p.is_file(): proof_files.append(d/json.loads(p.read_text())["file"])
+          if (d/"run.json").is_file():
+              rec=json.loads((d/"run.json").read_text())
+              raw=rec.get("raw_return") or {}
+              if raw.get("file"): proof_files.append(d/raw["file"])
+              audit=rec.get("prefix_audit") or {}
+              result=dict(solver_success=rec.get("solver_success"),status=raw.get("status"),message=raw.get("message"),
+                  error=rec.get("error"),nodes=raw.get("nodes"),rms=raw.get("rms"),physical_bc=audit.get("physical_bc_max"),
+                  metric=audit.get("metric_l1"),physical_coefficients=(raw.get("core_summary") or {}).get("coefficients"),
+                  parameters=raw.get("parameters"),delta=(rec.get("frozen_profile") or {}).get("delta"),
+                  run_sha256=hashlib.sha256((d/"run.json").read_bytes()).hexdigest(),raw_sha256=raw.get("sha256"),
+                  accepted=False)
+              if rec.get("solver_success") and not rec.get("error") and audit.get("metric_l1",2.)<=1e-6:
+                  sys.path.insert(0,str(repo/os.environ["TOPIC"]/"scripts"))
+                  from resume_f9f458c8_gauge.accepted import accepted_gauge
+                  try:
+                      accepted_gauge(d/"run.json",repo,.012)
+                      result["accepted"]=True
+                  except (ValueError,KeyError,OSError,ArithmeticError) as exc:
+                      result["acceptance_error"]=repr(exc)
+              (keep/"native-return.json").write_text(json.dumps(result,indent=2)+"\n")
+              print(json.dumps({"actual_native_return":result}))
+          for p in proof_files:
+              if p.is_file(): shutil.copyfile(p,keep/p.name)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-G012-repaired-native-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/actual-4904-continuation
+          retention-days: 3
+          if-no-files-found: warn
+          compression-level: 1
+      - name: Report the original scientific acceptance
+        if: always()
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          p=Path(os.environ["RUNNER_TEMP"])/"actual-4904-continuation/native-return.json"
+          if not p.is_file() or json.loads(p.read_text()).get("accepted") is not True:
+              raise SystemExit("The original repaired-field BVP did not return an accepted finite prefix")
+          PY
