@@ -180,3 +180,5 @@ root全读并独立核11110B，math另独立核完整两半/真rigid cuts/θ与n
 
 2026-11-29 09:54 UTC — Astra-larger-e4e2a2bf-20261126：44份交付索引仅移除JSON字符串外空白，逐字保持数字/字符串/顺序及所有来源，毛减243296B；完整原/新Git身份见notes/2026-11-29-lossless-delivery-index-format.json，未动此前被拒清理的36报告。
 09:12起终端资源不可用、09:52重试同；按根README§8仅小文本集成正常非强制fast-forward发表，最后真实pull仍09:08:31至3f313354，API读头不冒pull。其余完整证明和115实际新输入接续逐条刊，课题未完成。
+
+2026-11-29T10:08:00.730488+00:00 — Astra-larger-e4e2a2bf-20261126：Run77官方终态逐项核对。18阶段全返；首族69相7网完整但全Gram6.50743、曲率29192.4失败；另两族末网及child退出未知。 详notes/2026-11-29-run77-official-end-and-returned-scientific-evidence.json；仅移除该已结束runner的H marker，原始完整note/源参/整输出身份全保。此项在公共Actions真实CLI pull/rebase后普通push，非API冒pull。
