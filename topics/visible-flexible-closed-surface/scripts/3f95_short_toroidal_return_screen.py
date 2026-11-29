@@ -167,8 +167,12 @@ def physical_observation(ports, t, train_u, test_u):
     mean = design.Field(ports, ports.d, t, train_u, 4, 2, False)
     g = design.mean_metric(mean, None)
     check = design.Field(ports, ports.d, t, test_u, 4, 2, False)
-    obs = design.observe(check, None, g, {"L": ports.length})
-    P, V, U = (x.reshape(len(t), len(test_u), 3) for x in check.jets(None, ((0,0),(1,0),(0,1))))
+    return observe_field(ports,check,None,g)
+
+
+def observe_field(ports,check,x,g,reach=.115):
+    obs = design.observe(check, x, g, {"L": ports.length})
+    P,V,U,A0,B0,D0=(v.reshape(*check.shape,3) for v in check.jets(x,KEYS))
     normal = np.cross(U, V)
     normal /= np.linalg.norm(normal, axis=2)[:, :, None]
     rho = np.linalg.norm(P[:, :, :2], axis=2)
@@ -179,7 +183,17 @@ def physical_observation(ports, t, train_u, test_u):
     # Along the normal segment v in [-r,r], the derivative of W(p+vn).n
     # is B + Lambda' n_z^2 - R J^2/rho_v^3. It is always at most 1.
     # The local lower derivative gate and the full DW gate can be used pointwise.
-    reach=.115
+    inner=lambda a,b:np.einsum("...c,...c->...",a,b)
+    e,g0,f=inner(V,V),inner(U,U),inner(V,U)
+    den=e*g0-f*f
+    l,m,n=inner(normal,A0),inner(normal,B0),inner(normal,D0)
+    tr=(l*g0+n*e-2*m*f)/den
+    curv=abs(tr)/2+np.sqrt(np.maximum(0.,tr*tr/4-(l*n-m*m)/den))
+    ik,jk=np.unravel_index(curv.argmax(),curv.shape)
+    if abs(float(curv[ik,jk])-obs["k"])>1e-8*max(1.,obs["k"]):
+        raise ArithmeticError("Explicit toroidal normal curvature differs from the physical evaluator")
+    obs["curvature_peak"]=dict(t=float(check.t[ik]),u=float(check.u[jk]),meridian_normal=float((l/e)[ik,jk]),
+                               angular_normal=float((n/g0)[ik,jk]),mixed_normal=float((m/np.sqrt(e*g0))[ik,jk]))
     planar=P[:,:,:2];nh=normal[:,:,:2]
     A=np.sum(planar*nh,axis=2)
     B=np.sum(nh*nh,axis=2)
@@ -194,7 +208,7 @@ def physical_observation(ports, t, train_u, test_u):
     obs["minimum_radius"] = float(rho.min())
     obs["low_height_maximum_radius"] = float(rho[near].max()) if near.any() else 0.
     obs["geometry_violations"] = {key: float(max(value, 0.)) for key, value in {
-        "curvature": .115*obs["k"]-1, "support": 1-obs["support"]/.115,
+        "curvature": reach*obs["k"]-1, "support": 1-obs["support"]/reach,
         "tube_offset": obs["normal_segment_excess"],
         "normal_axis": float(1.e-10-rho_v.min()),
         "initial_size": obs["norm"]/1.879-1, "mixed_diameter": obs["mixed"]/3.759-1,
