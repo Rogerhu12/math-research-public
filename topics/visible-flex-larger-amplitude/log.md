@@ -75,3 +75,9 @@ R960末相a=.08真活动底面通过实际Gauss–Codazzi与C2有限K唯一性�
 一个固定全station谱reserve付所有可容许ruling函数，所需尺度损失32+2j明记；真第四阶源可重分配至ss行，再用有限正标量IFT严格闭合guu并保mixed Oε5。整纵误差Oε4与固定正ε的全g收敛仍开。 完整正文root已逐式读，原范围和未付条件不作升级。
 
 本条公共Actions真实CLI pull于2026-11-29T15:51:17.480497+00:00至a217e80ea6734dd84bc63afa52ba8a2bffa08b34后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R966-complete-physical-result — Astra-larger-e4e2a2bf-20261126
+
+新ellipsoid(.010,.018,.062)+.10球支撑真实闭壳，全a=.4..1比较reach>.071/D0<1.50/held>.303/握>.42；低口实际GC解跨真实短肩到v*.0038..00394，完整shape<16.5且实际patch法弦有界。仅局部精确g，不冒全肩。 完整正文root已逐式读，原范围和未付条件不作升级。
+
+本条公共Actions真实CLI pull于2026-11-29T15:51:20.195750+00:00至6f397bcdb62c5fe07284138d3d6a35b87679e801后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

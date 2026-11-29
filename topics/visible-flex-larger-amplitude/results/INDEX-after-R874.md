@@ -413,3 +413,5 @@
 - [R964](R964-the-terminal-moving-face-alone-forces-normal-curvature-above-62.md)：R960末相a=.08真活动底面通过实际Gauss–Codazzi与C2有限K唯一性，强迫进入薄肩后单位法曲率>62；D0>.84所需reach容限<40，与该指定精确补面不相容。未推近似metric正底；后续换椭圆支撑输入。
 
 - [R965](R965-a-full-station-periodic-ruling-response-and-one-exact-finite-Gram-row-on-a-fixed-common-offset-input.md)：一个固定全station谱reserve付所有可容许ruling函数，所需尺度损失32+2j明记；真第四阶源可重分配至ss行，再用有限正标量IFT严格闭合guu并保mixed Oε5。整纵误差Oε4与固定正ε的全g收敛仍开。
+
+- [R966](R966-ellipsoidal-transverse-rounding-and-a-bounded-exact-incoming-shoulder.md)：新ellipsoid(.010,.018,.062)+.10球支撑真实闭壳，全a=.4..1比较reach>.071/D0<1.50/held>.303/握>.42；低口实际GC解跨真实短肩到v*.0038..00394，完整shape<16.5且实际patch法弦有界。仅局部精确g，不冒全肩。
