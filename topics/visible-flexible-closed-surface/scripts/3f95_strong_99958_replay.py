@@ -144,16 +144,22 @@ def main(o):
     if o.spans:command.extend(["--spans",o.spans])
     emit("new-actual-solve",inputs={k:str(v) for k,v in actual.items() if k in expected},command=list(map(str,command)))
     accepted=frame(command)
-    if o.material or o.cdf:
+    selected_physical=Path(accepted[-1]["state"]) if accepted else actual["overlay"]
+    if o.material or o.cdf or o.schur:
         old=Path(accepted[-1]["state"]) if accepted else actual["overlay"]
         if accepted:peak=accepted[-1]["peak"]
         else:peak=json.loads((stage/"initial-global.json").read_text())["allKnots"]["wholeAndSeam"][-1]["peak"]
         if o.material:py("3f95_strong_99958_material",*prefix,actual["core"],old,work/"new-material.json","--baseline",peak)
         if o.cdf:py("3f95_strong_99958_angular_cdf",*prefix,actual["core"],old,work/"new-cdf.json","--baseline",peak,"--density",o.density)
+        if o.schur:
+            joint=work/"new-joint-schur.json"
+            py("3f95_strong_99958_joint_schur",*prefix,actual["core"],old,joint,"--baseline",peak)
+            result=json.loads(joint.read_text())
+            if result["selected"]:selected_physical=Path(result["physical"])
     if o.geometry:
         fr=work/"frenet.json"
         if not fr.exists():run(["node",S/"3f95_strong_material_frenet.cjs",fr])
-        out=work/"new-field-geometry.json";sel=Path(accepted[-1]["state"]) if accepted else actual["overlay"]
+        out=work/"new-field-geometry.json";sel=selected_physical
         py("3f95_strong_rebudgeted_bridge_geometry",collar,port,actual["seed"],fr,actual["core"],sel,out)
         q=json.loads(out.read_text());exterior=all(digest(actual[k])==expected[k] for k in ("collar","port","seed"))
         if q["checkedAxis"]!=[0,.72]:raise ArithmeticError("Certificate missed part of an actual overlay support")
@@ -164,5 +170,6 @@ if __name__=="__main__":
     p.add_argument("--legacy-source",type=Path,help="Archived efc44bdf original curvature solver when this script runs from a git archive")
     p.add_argument("--resume-five",action="store_true",help="First regenerate the actual W48 five-step successor of run 46297596440 before further refinement")
     p.add_argument("--frame-source",type=Path,help="Archived 5af frame script for worktrees lacking its Git commit")
+    p.add_argument("--schur",action="store_true",help="Solve both material coordinates and Schur-driven XYZ directions on the actual selected physical field")
     p.add_argument("--cdf",action="store_true");p.add_argument("--density",type=int,default=1536);p.add_argument("--spans",type=int);p.add_argument("--new-literal",action="store_true");p.add_argument("--material",action="store_true");p.add_argument("--geometry",action="store_true");p.add_argument("--steps",type=int,default=5)
     main(p.parse_args())
