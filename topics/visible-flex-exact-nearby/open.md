@@ -164,7 +164,7 @@ TC全7724已收，TC96BLOCK仅排除旧预算。ASQ25TIGHT保六actual中心/旧
 
 PLANARPHASE/COLLAR在同真场全平腰/rotation/原body cut，FIXEDMETRIC一次κ̄给非恒定内annulus族；OPENSHAPE全解析shape只授任意有限真实端口共值，**公共偏差未指定为0，外body/caps未接**。ROOTGRAPH/WAISTCOER/SIGNEDWAIST完整mean/period/ν/源仍保。
 
-POSNEIGHBOUR在A¹2e−9/A³1e−7/端9e−10真无限尾邻域内全正三chart及准入height均逆。POSREGULARITY真root H1/6/H1/2与内部cut全阶tame已付，不能由旧raw球推入球。正在同δ*原signed源上做真实径向校正/全残差检球。
+POSNEIGHBOUR在A¹2e−9/A³1e−7/端9e−10真无限尾邻域内全正三chart及准入height均逆。POSREGULARITY真root H1/6/H1/2与内部cut全阶tame已付，不能由旧raw球推入球。PRIMITIVE全4656已收：cellbubble A1<1.859821e−9/A3<5.487866e−8/端0；余rawL2>1.372586e−10，非exact。真正侧signed积分证明g_b≠0；继续真实残差延拓，whole桥超球。
 
 RULED/FLATRIMS/CAPINVERSE/SMOOTHFINITE/COLLISION完整scope见证明，尚无共同闭面。PELLCLOSED、FLATPOLECLOSED为真闭球无穷小模（后者有固定开片），RADIALMOMENT为全算术共振ℓ²右逆；都未付有限template、宏观held/reach。一次metric设计不能混作变幅族的metric。
 
