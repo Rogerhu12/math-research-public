@@ -209,3 +209,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1080：原普通商晶体线的共轭与全局互反限制已证明**：原HT(1,−p)晶体线由DDR/CEGM局部配方明确为L₁，真单位上两半线性类型给L∩cL=0；原regular二阶的商局部非零⇒奇部非零⇒通常全Sha[p∞]=0。usual有理Sel有非零p局部值时互反迫该商0且bq2 even，不能隐去此限制。 [完整证明](results/R1080-ordinary-crystalline-lines-and-global-reciprocity.md)。
+
+
+**R1080：原tester评值秩与二阶严格归属已证明**：全纯tester及regular混合面保实际p²数组与0-cochain修正；strict维d≥4迫全bq2=0，d=3仅迫bq2∈W。纯btu在秩d−1时可留Wtu单线，不能取消真实q-augmentation。 [完整证明](results/R1080-regular-second-coefficient-and-tester-evaluation-ranks.md)。
