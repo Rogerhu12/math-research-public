@@ -88,7 +88,8 @@ class Field(base.Field):
         right=ports.right(end,scale,shift,u)
         z={}
         for a,b in api.KEYS:
-            h=base.upper.polynomials(t,a)[:,3:]*(-L)**np.arange(3)/L**a
+            # The original native s increases toward the receiving cap.
+            h=base.upper.polynomials(t,a)[:,3:]*L**np.arange(3)/L**a
             z[a,b]=left[a,b]+np.einsum("tr,ruc->tuc",h,right[:,b])
         self.base={k:v.reshape(-1,3) for k,v in z.items()}
         self.factors={}
@@ -307,6 +308,7 @@ def independent(ports,d,case,space,x,frozen,packet):
         z=z.reshape(2,len(u),3)
         lj.append(float(np.linalg.norm(z[0]-A[a,b],axis=-1).max()))
         rj.append(float(np.linalg.norm(z[1]-old,axis=-1).max()))
+    if max(lj+rj)>5e-9:raise ArithmeticError(f"Physical Hermite seam mismatch: {lj}, {rj}")
     return dict(**obs,angle_sites=len(u),radial_sites=len(t),left_sixjet=lj,right_sixjet=rj,
                 target_grid_sha=arrsha(gm),field_coef_sha=arrsha(x))
 
@@ -335,6 +337,15 @@ def main():
     old=retained(ports,ends)
     t=np.unique(np.r_[np.linspace(0,1,25),.004,.012,.03,.97,.988,.996])
     u=np.linspace(0,np.pi/3,37)
+    # Test the signed physical endpoint maps before any expensive solve.
+    tt=np.array([0.,1.])
+    dcheck=(ends[0],1.015,-.125,.59)
+    test=Field(ports,dcheck,tt,u,4,2,False)
+    left,right=ports.left(u),ports.right(*dcheck[:3],u)
+    for a,b in api.KEYS:
+        q=test.base[a,b].reshape(2,len(u),3)
+        if max(abs(q[0]-left[a,b]).max(),abs(q[1]-right[a,b]).max())>5e-9:
+            raise ArithmeticError(f"Signed physical Hermite endpoint jets disagree at {(a,b)}")
     choices=[]
     for end in old:
         for scale in (.985,1.015,1.045):
