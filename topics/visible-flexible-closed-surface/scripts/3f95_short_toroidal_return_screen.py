@@ -25,6 +25,7 @@ def module(name):
 inc = module("3f95_short_arc_incoming_cut")
 cuff = module("3f95_r262_toroidal_return_port")
 free = module("3f95_r262_toroidal_free_shape_port")
+turning = module("3f95_r262_r351_turning_return_port")
 design = inc.design
 KEYS = tuple(inc.core.arc.api.KEYS)
 GAUSS_X, GAUSS_W = np.polynomial.legendre.leggauss(36)
@@ -62,7 +63,7 @@ def cylindrical(radial, vertical, u, angular_derivative):
 
 class ReturnPorts:
     """Every six-jet is a derivative of the one physical position formula."""
-    def __init__(self, donor, inlet_radius, inlet_height, cuff_height, fraction, family, shape=None):
+    def __init__(self, donor, inlet_radius, inlet_height, cuff_height, fraction, family, shape=None, tau=None):
         self.donor = donor
         self.inlet_radius, self.inlet_height = inlet_radius, inlet_height
         self.height, self.fraction = cuff_height, fraction
@@ -72,10 +73,16 @@ class ReturnPorts:
             raise ValueError("The initial certified cuff is on its true straight inner cylinder")
         self.length = (inlet_radius - self.inner) / SIN_INTEGRAL
         self.d = (cuff_height, 1., 0., self.length)
+        self.tau=tau
+        if tau is not None and (shape is not None or family!="wide"):
+            raise ValueError("The exact R351 turning sleeve uses one shape coordinate and its own toroidal core")
         self.shape_parameters = None if shape is None else tuple(map(float,shape))
         if shape is not None and family != "wide":
             raise ValueError("The exact noncircular receiver uses the original wide material radius")
         self.receiver = cuff.RightPort(family) if shape is None else free.RightPort(*self.shape_parameters)
+        if tau is not None:
+            self.receiver=turning.RightPort(donor,tau)
+            self.center=turning.CORE_RADIUS
 
     def __getattr__(self, name):
         return getattr(self.donor, name)
@@ -91,15 +98,20 @@ class ReturnPorts:
         return self.receiver.right(end, scale, shift, u)
 
     def direct_right(self, u):
+        if self.tau is not None:
+            return self.receiver.physical_jets(self.height,u)
         if self.shape_parameters is None:
             return cuff.physical_jets(self.height, u, self.family)
         return free.physical_jets(self.height, u, *self.shape_parameters)
 
     def shape_column(self, t, u, dp, dq):
         """Actual full bridge derivatives with respect to the isometric cuff shape."""
-        if self.shape_parameters is None or dp+dq not in (1,2):
+        if self.tau is not None and dq==0 and dp in (1,2):
+            edge=self.receiver.parameter_jets(self.height,u,dp)
+        elif self.shape_parameters is not None and dp+dq in (1,2):
+            edge=self.receiver.parameter_jets(self.height,u,dp,dq)
+        else:
             raise ValueError("Require a genuine first or second free-cuff variation")
-        edge=self.receiver.parameter_jets(self.height,u,dp,dq)
         out={}
         for a,b in KEYS:
             w=design.base.upper.polynomials(t,a)[:,3:]*self.length**(np.arange(3)-a)
@@ -164,12 +176,27 @@ def physical_observation(ports, t, train_u, test_u):
     w = np.sum(normal[:, :, :2]*P[:, :, :2], axis=2)*(1-ports.center/rho)
     w += normal[:, :, 2]*design.r347_axial(z)
     near = z <= .348
+    # Along the normal segment v in [-r,r], the derivative of W(p+vn).n
+    # is B + Lambda' n_z^2 - R J^2/rho_v^3. It is always at most 1.
+    # The local lower derivative gate and the full DW gate can be used pointwise.
+    reach=.115
+    planar=P[:,:,:2];nh=normal[:,:,:2]
+    A=np.sum(planar*nh,axis=2)
+    B=np.sum(nh*nh,axis=2)
+    v=np.clip(np.divide(-A,B,out=np.zeros_like(A),where=B>0.),-reach,reach)
+    rho_v=np.linalg.norm(planar+v[:,:,None]*nh,axis=2)
+    J=planar[:,:,0]*nh[:,:,1]-planar[:,:,1]*nh[:,:,0]
+    ratio=np.divide(ports.center*J**2,(1+B)*rho_v**3,out=np.full_like(J,np.inf),where=rho_v>0)
+    offset_violation=np.minimum((ports.center/2+reach)/rho-1,ratio-1)
+    obs["normal_segment_excess"]=float(max(0.,np.max(offset_violation)))
+    obs["minimum_offset_radius"]=float(rho_v.min())
     obs["support"] = float(w.min())
     obs["minimum_radius"] = float(rho.min())
     obs["low_height_maximum_radius"] = float(rho[near].max()) if near.any() else 0.
     obs["geometry_violations"] = {key: float(max(value, 0.)) for key, value in {
         "curvature": .115*obs["k"]-1, "support": 1-obs["support"]/.115,
-        "tube_radius": (ports.center/2+.115)/obs["minimum_radius"]-1,
+        "tube_offset": obs["normal_segment_excess"],
+        "normal_axis": float(1.e-10-rho_v.min()),
         "initial_size": obs["norm"]/1.879-1, "mixed_diameter": obs["mixed"]/3.759-1,
         "low_return_clearance": obs["low_height_maximum_radius"]/.65-1,
         "upper_half_height": -obs["zmin"], "immersion": .015-obs["area"],
@@ -234,6 +261,7 @@ def main():
     p.add_argument("--out", type=Path, required=True)
     p.add_argument("--family", choices=tuple(cuff.FAMILIES), default="wide")
     p.add_argument("--free-cuff",action="store_true",help="Test the two exact isometric shape coordinates of the inner sleeve")
+    p.add_argument("--turning-cuff",action="store_true",help="Also screen the exact arc-turn interpolation ending at the whole R351 curve")
     p.add_argument("--expected-donor", default="5db6aaf166a1e43c03b1afde8d0e62847ca426b552fdb4a8ddf53a554fd67d90")
     o = p.parse_args()
     o.out.mkdir(parents=True, exist_ok=False)
@@ -257,7 +285,7 @@ def main():
                                fraction=fraction, physical_length=field.length, coarse=obs)
                     row["loss"] = max(obs["geometry_violations"].values())
                     rows.append(row)
-    if o.free_cuff:
+    if o.free_cuff or o.turning_cuff:
         if o.family!="wide":
             raise ValueError("Only the proved wide free-cuff family is registered")
         # Select base placements first, then compare all 15 genuine cuff
@@ -265,18 +293,27 @@ def main():
         parents=sorted(rows,key=lambda x:(x["loss"],x["coarse"]["gram"]))[:12]
         shaped=[]
         for row in parents:
-            for pp in (-.14,-.07,0.,.07,.14):
-                for qq in (-.02,0.,.02):
-                    trial=ReturnPorts(donors[row["cut"]],row["inlet_radius"],row["inlet_height"],
-                             row["cuff_height"],row["fraction"],o.family,(pp,qq))
-                    obs=physical_observation(trial,*grid(37,59,trial))
-                    shaped.append(dict(row,shape=[pp,qq],coarse=obs,loss=max(obs["geometry_violations"].values())))
+            inputs=[]
+            if o.free_cuff:
+                inputs.extend(((pp,qq),None) for pp in (-.14,-.07,0.,.07,.14) for qq in (-.02,0.,.02))
+            if o.turning_cuff:
+                inputs.extend((None,tau) for tau in (0.,.2,.4,.6,.8,1.))
+            for shape,tau in inputs:
+                trial=ReturnPorts(donors[row["cut"]],row["inlet_radius"],row["inlet_height"],
+                                  row["cuff_height"],row["fraction"],o.family,shape,tau)
+                obs=physical_observation(trial,*grid(37,59,trial))
+                shaped.append(dict(row,shape=shape,tau=tau,coarse=obs,loss=max(obs["geometry_violations"].values())))
         rows=shaped
     def physical(row):
         return ReturnPorts(donors[row["cut"]],row["inlet_radius"],row["inlet_height"],
-                           row["cuff_height"],row["fraction"],o.family,row.get("shape"))
+                           row["cuff_height"],row["fraction"],o.family,row.get("shape"),row.get("tau"))
     final = []
-    for r in sorted(rows, key=lambda x: (x["loss"],x["coarse"]["gram"]))[:8]:
+    order=sorted(rows, key=lambda x: (x["loss"],x["coarse"]["gram"]))
+    choices=order[:8]
+    if o.turning_cuff:
+        for group in ([r for r in order if r.get("tau")==1.], [r for r in order if r.get("shape") is not None]):
+            if group and group[0] not in choices:choices.append(group[0])
+    for r in choices:
         field = physical(r)
         obs = physical_observation(field, *grid(139, 631, field, full=True))
         row = dict(r, fine=obs, seams=seam(field, axes))
@@ -285,7 +322,7 @@ def main():
     picked=final[0]
     field=physical(picked)
     picked["position_stencil_six_relative"]=position_derivative_check(field)
-    if o.free_cuff:
+    if picked.get("shape") is not None:
         p0,q0=picked["shape"]
         e=2.**-16
         tcheck=np.array([0.,.17,.53,.88,1.])
@@ -304,7 +341,22 @@ def main():
         if max(error)>3e-7:raise ArithmeticError(("Free-cuff physical columns or reference cancellation",error))
         picked["actual_shape_two_column_fd"]=error
         picked["zero_shape_same_placement"]=physical_observation(physical(dict(picked,shape=[0.,0.])),*grid(139,631,field,full=True))
-    rec = dict(input=source.original.payload_sha,free_cuff=o.free_cuff,free_source=inc.core.arc.hashfile(Path(free.__file__)),manifest=inc.core.arc.hashfile(o.manifest),
+    if picked.get("tau") is not None:
+        tcheck=np.array([0.,.17,.53,.88,1.]); ucheck=np.linspace(0.,2*np.pi/3,21,endpoint=False)
+        tau=picked["tau"];h=2.**-16;direction=1 if tau<.5 else -1
+        samples=[]
+        for k in (0.,1.,2.):
+            a=physical(dict(picked,tau=tau+k*h*direction))
+            m=design.Field(a,a.d,tcheck,ucheck,4,2,False)
+            samples.append(m.jets(None,KEYS))
+        column=field.shape_column(tcheck,ucheck,1,0)
+        err=max(float(np.max(abs(direction*(-3*j0+4*j1-j2)/(2*h)-column[key].reshape(-1,3))))
+                for key,j0,j1,j2 in zip(KEYS,*samples))
+        if err>3e-7:raise ArithmeticError(("Actual whole-curve variation",err))
+        picked["actual_turning_column_fd"]=err
+        picked["zero_turning_same_placement"]=physical_observation(physical(dict(picked,tau=0.)),*grid(139,631,field,full=True))
+    rec = dict(input=source.original.payload_sha,free_cuff=o.free_cuff,turning_cuff=o.turning_cuff,
+               turning_source=inc.core.arc.hashfile(Path(turning.__file__)),free_source=inc.core.arc.hashfile(Path(free.__file__)),manifest=inc.core.arc.hashfile(o.manifest),
                source_sha=inc.core.arc.hashfile(Path(__file__)),cuff_sha=inc.core.arc.hashfile(Path(cuff.__file__)),
                family=o.family, sampled_coarse=rows, independent_full_angles=final,
                metric="candidate-specific 181-angle induced means; no frozen bridge metric")
