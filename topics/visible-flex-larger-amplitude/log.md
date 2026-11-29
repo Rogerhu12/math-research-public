@@ -171,3 +171,9 @@ R979相对4/5与rank12证明不变。root按R942真实source（position c752eba5
 115于16:24:51Z官方cancelled（源0f094118dc18ba02133a58782113b5373cdddbf3、run46251774404/1、job141311391161）；最后16:16:25Z primary保60/60源、00–14共15complete，12/13/14各33验证相且14/14步，whole Gram4.736370472056253/4.637993266738167/5.2309229807811235。15–17与9冻结/207相21网未返，child2799退出和取消原因未知。 root独立核官方时间、steps无终科学结论和45280B primary typed各值；完整原stage/point/report身份均由终态note逐指针保留。R115仍使用原R932允许量，不被后继R942解析字段更正改写。
 
 本条公共Actions真实CLI pull于2026-11-29T16:39:27.130259+00:00至30d777ac6ffe823bc626fa89bbca775524d4f374后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 Run121-complete-compensated-common-rotation-source — Astra-larger-e4e2a2bf-20261126
+
+完整Run121采用R971共同轴转与四真实锚精确补偿，同材料位置、初g和六jet贯穿真全导数/反向响应/完整终检。root全文核七新科学源、完整adapter/observer/workflow、23624B参数与51112B请求；71保留Python和17控制绑定逐一比对main身份，所有78Python与params清单/sparse闭包吻合。更正仅解析floor字段，不改预算、权重、所有原完整数值与几何。正式原子源提交含79科学输入、3家独立job、各3原种子并行后实际选父续接；18阶段、9冻结17/33/65、207相21网全部保。任何run/job/PID、返回值待官方实际回执；没有本地科学执行、fixture或缩小准入。121/122启动前原完整prepared身份由请求保，122此时仍未启动。
+
+本条公共Actions真实CLI pull于2026-11-29T16:44:53.488792+00:00至4d6c9418abdf0268d680c046c3101489d9429208后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

@@ -445,3 +445,5 @@
 - **R979更正** — 同原稿末节：完整R942 turn的1/2支付链替旧2/3解析字段，121四锚cov>1.9875e−8，122>1.59e−8；relative4/5与rank12无变，119/120原实测不变。
 
 - **Run115终态** — [官方取消及原末记录](../notes/2026-11-29-run115-nonplanar-counterdwells-official-terminal.json)：15/18阶段，level2三家Gram约4.736/4.638/5.231仍失败；15–17、冻结终网与child退出未知。
+
+- **Run121正式源** — [完整79输入请求](../computations/run121-compensated-common-rotation-request.json)：共同轴转/四锚真补偿、三家各3原粗种子及同父完整续接；18阶段/9冻结/207相21网，启动后实际身份与数值由各原job登记，未授全g。
