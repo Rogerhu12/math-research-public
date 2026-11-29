@@ -17,14 +17,18 @@ def check():
         return fa*ch+va*sh/mu,fa*mu*sh+va*ch
     def finalv(z):
         f,v=state(z);return v+mu**2*f*eps/2
-    lo=I('.037');hi=I('.040')
-    assert finalv(lo)<I('.17')<finalv(hi)
-    for _ in range(41):
-        mid=(lo+hi)/2
-        if finalv(mid)<I('.17'):lo=mid
-        elif finalv(mid)>I('.17'):hi=mid
-        else:raise ArithmeticError('Insufficient precision')
-    t=I([lo.a,hi.b]);f,v=state(t);fb=f+v*eps+mu**2*f*eps**2/3
+    native=I(6124895493223875)/36028797018963968
+    def bracket(target):
+        lo=I('.037');hi=I('.040')
+        assert finalv(lo)<target<finalv(hi)
+        for _ in range(41):
+            mid=(lo+hi)/2
+            if finalv(mid)<target:lo=mid
+            elif finalv(mid)>target:hi=mid
+            else:raise ArithmeticError('Insufficient precision')
+        return I([lo.a,hi.b])
+    t=I([bracket(I('.17')).a,bracket(native).b])
+    f,v=state(t);fb=f+v*eps+mu**2*f*eps**2/3
     minr=I('.16');maxr=1/I('.63');M=I(prior['M'][1])
     rv=(maxr-minr)*I('1.875')/I('.008')+I('.0173')*I('1.875')/I('.015')+I('.2744')*I('1.875')/I('.030')
     Aw=2*maxr*rv/minr*iv.exp(iv.ln(f)*(2+4*mu**2*M*M))
@@ -53,7 +57,7 @@ def check():
     chord=I('1.098166')*factor*(oldc+2*iv.sqrt(olde**2+(oldz+end_length)**2))
     assert chord<I('.35739') and I(prior['dr'][1])+end_length<olde
     assert I(prior['support'][0])-(1+I('1.5')*I('7.149'))*end_length>I('.4478')
-    vals=dict(accelerationCoastLength=t,flatBeginning=a+d+t+eps,flatBeginningRadius=fb,flatSlope=I('.17'),
+    vals=dict(accelerationCoastLength=t,flatBeginning=a+d+t+eps,flatBeginningRadius=fb,flatSlope=I('.17'),nativeDyadicSlope=native,
               initialWeightedDerivative=Aw,descendingWeightedDerivative=Ah0,db=db,dq=dq,flatUpper=kp,negativeUpper=kn,
               coastLength=ell,coastUpper=coastK,angularDerivativeB=bu,completeShortGeodesic=chord)
     return {n:[math.nextafter(float(x.a),-math.inf),math.nextafter(float(x.b),math.inf)] for n,x in vals.items()}
