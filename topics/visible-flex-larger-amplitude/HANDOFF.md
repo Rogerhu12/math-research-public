@@ -45,3 +45,4 @@ root于2026-11-29 05:32:37 UTC因02:30终端实际断连/恢复超时按§8从�
 <!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull 1dd9e0602aa3e87d50d5fbb097f715632ee8ea70
 <!--run91-positive-packet-periodic-cauchy-->91 [实测](notes/run91-positive-packet-periodic-cauchy-46226665358-1.json) 双README真pull 5cd0816bf865358b5878b1750855179ff9d877c6
 <!--run95-shared-rotating-meridian-flow-->95 [实测](notes/run95-shared-rotating-meridian-flow-46229569475-1.json) 双README真pull 0266ab6e724453746527af09da284b00677bb7d7
+<!--run97-repaired-mixed-type-whole-width-cauchy-->97 [实测](notes/run97-repaired-mixed-type-whole-width-cauchy-46229612214-1.json) 双README真pull f7d6dd7e5a6a022a77ffa6a2242d909eba65b79a
