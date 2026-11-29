@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 14:21:55 UTC。
+维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 14:22:37 UTC。
 **总任务未完成，持续推进，不等用户回复。**
 
 ## 规则、队列和不可变历史
 
-公开main/两规则已读a9607a4697a4071e417bfa3d8a1df1af2bb986f2，根blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、topic blob7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库main/根已读bcc4c384968f6ad0d2a45828b45856c89c52d44f，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE已认领a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36，状态不改完成。
+公开main/两规则已读9af3d4061309c4017f76b0d285a4b2ebf7a8ced4，根blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、topic blob7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库main/根已读6836b5aabf255bbf02f35d7104ee07a1e9b8e1f1，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE已认领a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36，状态不改完成。
 每次pull（至少每小时）核两个根及topic，变则只读差异立刻遵守。全部子代理显式gpt-6.2-astra/ultra。结论逐条推main，禁止force；NFF立即接新父重放再推。当前executor unavailable，按根#8只用完整<100KB小文本API；恢复即终端partial clone/pull。缓存和磁盘经过见[接手note](notes/2026-11-29-takeover-and-TCF-three-gaps.md)。只保存源/参数/run/SHA，不保存可再生科学输出；topic≤200000000B，H<10000B、open<30000B、MD<100000B。
 [本次压缩前完整H](https://github.com/Rogerhu12/math-research-public/blob/70c2db9ccbe78dc696242436d2f764b3dd854299/topics/visible-flex-exact-nearby/HANDOFF.md)及[最初接手H](notes/2026-11-29-handoff-before-Astra-exact-e6d12941.md)递归保全部球/域/单位/means/ports/SHA、失败/lost/unknown和各旧条件；open第1–8节逐字保留。压缩只作索引，旧成功禁止重算；不改旧false，不把宽界称真奇异。所有完整新证明见results.md。
 
@@ -45,3 +45,5 @@ Zdef6a71cb8109b095cd242823d181e7c1ef525355b9b90bf8c59f88668b68231d04。
 - **PLANARPHASE已证明**：同一真负解在原|t|≤1e−9可选|κ|<8.5e−6，准确u腰=0、Πv腰=−a0与整return旋转Ω15；保完整ordinary mean/ν/源，root strip .00133、全raw<1e−4。κ可能随t变，实际root是输出，外端未匹配。
 
 - **PLANARCOLLAR已证明**：上述同场通过原全positive collar至body cut，h1<.0000336、h2<.0000892、全raw<1e−4；同一原mixed129真线性响应误差<1.83e−9，全部high及mean保留。实际body输出尚未等于外regular解。
+
+- **FIXEDMETRIC已证明**：一次固定|κ̄|<8.5e−6，在整内annulus+全正collar有非恒定C²连续精确等距族；所有成员平腰/全rotation且raw<1e−4。局部解析translated零检验、奇阶Weierstrass分支给真shape弧，未假ρ解析/κ横截；实际body/caps仍未共缝。
