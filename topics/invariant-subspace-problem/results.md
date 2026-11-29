@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **实测／κ0 C51全域FIRST资源中止；已证明必要C41** — [2026-11-29-nzero-kappa-C51-three-complete-fields-resource-abort-and-necessary-C41-8542.md](notes/2026-11-29-nzero-kappa-C51-three-complete-fields-resource-abort-and-necessary-C41-8542.md)：run46314923019/job141509522345，26.848434659秒/−6/RSS1000276KiB，无FINAL；全QQ因子2³·2·2·2³·35乘回，前三域完整14原来源及重数粘合返S，第四仅域内gcd1，第五未到。由实际S=ΣA_i n_i+Bf0³f1f2与旧KoldC51组合，普通必要C41=f3³f4保全部剩余厚度；此运输0新执行、无新系数哈希，旧资源尾冻结。
+
 - **已证明／唯一2+2反向块内边的完整八元权代数与八个一元原来源** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-opposite-internal-edges-full-eight-weight-algebra-and-eight-univariate-original-sources.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-opposite-internal-edges-full-eight-weight-algebra-and-eight-univariate-original-sources.md)：固定单一r、保d/h/k全部符号与关系，真自由秩8及64个普通乘法商；完整同点四节点拆四标量、三个正乘矩与完整零点N组成八个QQ[r]有理原来源。r/U/W4等7旧unit真实分子，不倒Norm、不选根，不以尚未执行的gcd声称空性。0数学执行。
 
 - **执行前登记／κ0完整C51全QQ因子与全十四原来源常数域FIRST** — [2026-11-29-three-neighbor-nzero-kappa-zero-C51-all-constant-fields-whole-fourteen-first-8542-input.md](notes/2026-11-29-three-neighbor-nzero-kappa-zero-C51-all-constant-fields-whole-fourteen-first-8542-input.md)：最终源be5f0ef8/40969B/SHA c90cf922、input2a89d136/16999B/SHA2464f1bd；目标1/本族4，120s/1GiB/外135贯穿必要前缀+全部新域，保原重数、所有实际分母和全14标签；终端字面Kold·Copen·S^E，未执行草稿只静态去多余支持幂，无新增数学调用，实际回执待。

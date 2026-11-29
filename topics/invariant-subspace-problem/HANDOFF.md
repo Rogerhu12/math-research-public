@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** e195a3b3908fc6ef17f15c57438a5d6ba67fbe3e（2026-11-29T22:09:10.924489+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** b6183d858cc2e2e8d83764a23ccf682d6ff89171（2026-11-29T22:15:31.136278+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE本会话进行中；21:33真实部分clone/pull，根README未变且状态相符。私库来源与回执不入公库。
-- **执行环境：** 21:40临时终端目录重置，21:40:51真实部分重clone/pull恢复；已push结论/原blob与run全保，数学不重跑。
+- **执行环境：** 22:13终端不可用，22:17部分重clone/pull恢复；已push结论、精确源与run全保，数学不重跑。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-opposite-eight-model-3849-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-kappa-C41-actual-3850-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [旧compact E1错链](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)撤回及逐页标记保；W原链/十三单位、Haar/R271独立。新[三篇已刊ρ0负号更正](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-rho-zero-recovery-sign-correction.md)：3745/3755/3785同步修订；完整L0/L2误差保，J6/外围零边结论不变，六式按正确R恢复，0执行。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5仅Cat3/dimW4/y∉W；rankH4余211/1⁴。单半/U0整闭；λ=−μ付h/j、D0 C8；κ0 C51域实际待登记；211外部T闭/活动T保。新[反向T0完整八元权代数及八个一元原来源](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-opposite-internal-edges-full-eight-weight-algebra-and-eight-univariate-original-sources.md)：保d/h/k全部根及64原乘法余商，四节点+三同点矩+全N零点，7旧unit支持，无新增逆；尚无联合gcd，0数学执行。
+- 外均值5仅Cat3/dimW4/y∉W；rankH4余211/1⁴。单半/U0整闭；T0全八元/八一元待FIRST，λ=−μ付h/j及D0 C8。[κ0 C51实际中止→必要C41](notes/2026-11-29-nzero-kappa-C51-three-complete-fields-resource-abort-and-necessary-C41-8542.md)：26.848435s/−6/RSS1000276，前三域全原厚度+glue成；第四仅gcd1，第五未到，尾冻；C41=f3³f4保全重数。211外部T闭/活动T保。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭

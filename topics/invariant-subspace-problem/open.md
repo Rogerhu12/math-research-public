@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-opposite-eight-model-3849-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-kappa-C41-actual-3850-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；单半/U0整闭，2+2全局U单位/J0。新[T0完整八元权代数与八个一元原来源](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-opposite-internal-edges-full-eight-weight-algebra-and-eight-univariate-original-sources.md)：QQ[r]先保全部d/h/k根及原64乘法余商；Ce/Co/Oe/Oo、M1/M2/M3、Nhat(V)/d全回同点完整原P/N，7旧单位的实际分子支持。八式尚未生成，不能报T0空性；λ=−μ全12投影及D0 C8、κ0 C51实际回执、211活动T余图继续。
+1. rankH4余211/1⁴；单半/U0整闭，2+2全局U单位/J0，T0完整八元/八一元待首次。λ=−μ全12投影与D0 C8继续。[κ0 C51实际失败及必要C41](notes/2026-11-29-nzero-kappa-C51-three-complete-fields-resource-abort-and-necessary-C41-8542.md)：run46314923019/26.848435s/−6/RSS1000276；前三整QQ2域完整ordinary14/真实den/原3,1,1重数与glue，得S∈(n_i,f0³f1f2)，与旧Kold C51推出Kold C41 S∈(n_i)。余f3³f4次数41；第四仅域gcd1未原返，第五未输入；所有未返尾冻结，不报κ0空性。211活动T余图继续。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
