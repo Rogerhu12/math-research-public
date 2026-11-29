@@ -32,7 +32,7 @@
 
 [全前缀解析初值公式及三层有限角/径扫描](notes/2026-11-29-f9f458c8-math-global-planar-seed.md)已给原χ不变的低模衰减来源；[短参考窗解析正域备份](notes/2026-11-29-f9f458c8-math-short-lift-planar-domain.md)须明确改变有限表示。当前只选已真通过原414格的原χs18进Newton。[R122](results/R122-continuous-frenet-domain-of-original-planar-seed.md)另真证其生成解析式的全六段m>.25及桥严格正，但原Hermite插值与Newton新场必须分别付域，不能转移该界。另有[旧22核/实际chart/normal图的全三分量比较](notes/2026-11-29-f9f458c8-math-cartesian-core-comparison.md)，仅为必要时新输入依据，原M96投影仍未过完整metric，不能凭局部Cauchy更易宣布原模型解出。
 
-[slow36本身的小幅线性共振](notes/2026-11-29-f9f458c8-math-slow36-linear-resonance.md)有限五层给δ≈.074912604577，独立真实cut反向桥ray与20个旧参考点正向ray差<2.2e−11。新初场保base=.0645而用原flow(p0)/chart(p0)，G=.012、23高模0及正确G/q_sc全段尺度。先真全域/全97BC，再原Newton及真实全场连续到G=.1422，不能用旧shape只改p0，也不将B高模全线性缩小造成首阶非共振。当前所有高幅/闭合/固定g门仍未完成。
+[slow36小幅线性锚与本轮实际端口](notes/2026-11-29-f9f458c8-math-slow36-linear-resonance.md)：旧chart两种射线校准只相互核验旧参考，不能当作本轮D3=21.398688018893054。真实port逆桥的有限根.0749125953185946，与已执行近根差9.26e−9；原prepare始终使用真flow/port。run46283203558/job141409831471的新G=.012完整场真全414格域过，但RMS=.81324、物理BC2.1584e−6（主m6）未过。完整raw保artifact15318877776，同run solve job141410022791继续原完整Newton/G目标/真实DN/同g首fixed；不为解释修正重跑prepare，不只改旧p0，不能将设计G/δ变化冒固定g精化。
 
 ## O2. 真实非线性尾与闭合
 

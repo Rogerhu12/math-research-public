@@ -51,8 +51,8 @@ Slow36+B原run46276621039/job141389201089保持原直接cold→必要Gwarm；普
 
 原s18精确chart续算run46281569432/job141404721777于16:06:56 UTC真返：rc0/error=null，但solver_success=false，3727节点、全RMS163.6330，BC/metric=null，未接受。artifact15318353752保存原输出/可用最新完整状态，先只读实际status/message；换slow36自身小幅共振δ≈.074912604577的完整原flow初值继续，保base=.0645，不只改旧p0。
 
-[slow36真实小幅线性共振](notes/2026-11-29-f9f458c8-math-slow36-linear-resonance.md)δ≈.074912604577，前缀20点与真实cut反向两种ray核到2.2e−11；新held10-slow36-resonant-bvp.yml先实际保base=.0645/p0≈.0104126，G=.012且23高模0，调用原flow(p0)/chart/backward_line完整初场，原全414格/97BC真返回后进唯一全Newton→G目标→DN/fixed。只是新的设计初值，未冒验收。
+[slow36小幅线性锚](notes/2026-11-29-f9f458c8-math-slow36-linear-resonance.md)：旧chart射线与真实port不同，真D3=21.398688018893054的有限根.0749125953185946。已执行prepare run46283203558/job141409831471取旧近根.074912604577（base=.0645,p0=.010412604577）、G=.012/23高模0，真flow/port全414格域过，RMS=.81324125、物理BC2.1583943e−6未过。raw88935ac060391bc5dbb9ef52dae6d5b8dc27e6a6bb66378e421e06db46fed135保artifact15318877776；同run solve/job141410022791已启动，完整Newton→G目标→真DN/fixed仍按原门。
 
-Mode2原run46270725167真failed验收，完整q20/M24固定场恢复、首−.0001全H尾残差2.5061751991888343e−8未过1e−9，artifact15314708756保全部场/response/iteration。[真实history](notes/2026-11-29-f9f458c8-q20-native-history.md)由只读job141396780193确认20步严格下降、minA>.998847/minD>.999999、cond约1.0568e11；这不证明原方向错。原Jv run46281436958真success：全6960行余量9.3137e−23（相对3.427e−15），更新逐位重放，原方向无此线性失败；新held10-q20-direction-trials.yml只重放同方向有限α的原非线性评价，零Newton更新。现有续算run46275715895/job141386404967仍从同末态、全H继续，不重恢复/不取消；真实固定SHA和原9文件清单保[原回执](notes/2026-11-29-f9f458c8-mode2-run-46270725167-attempt-1.json)。R11旧tensor几何尚未同本重生数组核同，不能直接继承。
+Mode2原run46270725167的全q20/M24场/response/iteration保artifact15314708756，首t=.0001全H未到1e−9；实际续算run46275715895/job141386404967仍从同末态继续。[原20步/Jv记录](notes/2026-11-29-f9f458c8-q20-native-history.md)：全6960线性行9.3137e−23、更新逐位重放；实际较大α因node14物理46模动量残差拒绝，原A/D/S域正常。继续核原inner root停止路径，零新Newton重复。R11旧tensor与重生数组未核同，具体旧几何不直接继承。
 
 宿主恢复立即两库pull/README差异/QUEUE核读；保未推A/B/C/D源与完整J6、实际场。继续真全场→同g闭图/全时间/精化/网格。文献开工检查在713311f版H及递归历史。

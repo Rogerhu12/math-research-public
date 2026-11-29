@@ -57,7 +57,7 @@ function assessSlowResonance(chart,slow,steps) {
     roots.push({delta,residual:residual(delta),central_derivative:(residual(delta+h)-residual(delta-h))/(2*h),terminal});
   }
   return {steps,fast_reference_prefix:fast.end,reference_end:L,chart_interior_samples:observed.length,inferred_reference_inlet_height:inletG,
-    max_all_interior_chart_error:discord,bridge_common_linear_ray:ray,slow_samples:sample,slow_roots:roots};
+    max_all_interior_chart_error:discord,reference_chart_bridge_entrance_ray:ray,slow_samples:sample,slow_roots_for_reference_chart_direction:roots};
 }
 function realBridge(cut,profiles=64){
   const w=cut.backgroundSlope,ps=cut.backgroundSecond/(1+w*w)**1.5,pt=Math.atan2(1,w),peak=pt+.2*(Math.PI/2-pt),eps=peak-pt,L1=1.5*peak/4,L3=2*eps/(-ps);
@@ -95,10 +95,27 @@ function independentlyRecoverCutRay(chart){
   });
 }
 
+function directActualRoot(slow,cut,D,steps){
+ const phi=realBridge(cut),c=-cut.backgroundSlope*(cut.radius*D-9)/8,initial=[c,1],F0=initial[0],G0=initial[1];
+ const at=(s,f,g)=>{const [a,v]=phi.at(s),b=Math.sqrt(1-v*v);return [(-8*v*f-9*b*g)/a,(8*v*v*f/b+9*v*g)/a];};
+ let F=F0,G=G0;
+ for(const [s0,s1] of [[phi.L,phi.L1+phi.L2],[phi.L1+phi.L2,phi.L1],[phi.L1,0]]){
+   const n=Math.max(1,Math.ceil(steps*(s0-s1)/phi.L)),h=(s1-s0)/n;
+   for(let i=0;i<n;i++){const s=s0+i*h,[a,b]=at(s,F,G),[c,d]=at(s+h/2,F+h*a/2,G+h*b/2),[e,z]=at(s+h/2,F+h*c/2,G+h*d/2),[x,y]=at(s+h,F+h*e,G+h*z);
+    F+=h*(a+2*c+2*e+x)/6;G+=h*(b+2*d+2*z+y)/6;
+   }
+ }
+ const ray=[F,G],norm=Math.hypot(F,G);ray[0]/=norm;ray[1]/=norm;
+ const residual=d=>{const v=meridianStages(slow,d),y=propagate(v,v.end,1,0,steps);return y[0]*ray[1]-y[1]*ray[0];};
+ let lo=.074,hi=.076;for(let i=0;i<52;i++){const m=(lo+hi)/2;if(residual(m)>0)lo=m;else hi=m;}
+ const root=(lo+hi)/2,h=1e-5;
+ return {steps,ray,physical_D3:D,root,previous_seed_delta:.07491260457701587,
+   previous_determinant:residual(.07491260457701587),new_determinant:residual(root),slope:(residual(root+h)-residual(root-h))/(2*h)};
+}
 function runSlowResonance(chart,cfg){
   if(chart.values.length!==65||chart.reference_profile.delta!==.06105743211811398||cfg.delta!==.0645)throw Error('The original reference and slow36 inputs are required');
-  return {scope:'Finite linear m3 bridge-ray calculation for the changed slow36 design. No nonlinear solution asserted.',design_base_delta:cfg.delta,
-    normalized_first_mode_inlet:[1,0],direct_terminal_ray_reference_job:141404721777,direct_terminal_ray:independentlyRecoverCutRay(chart),levels:[32,64,128,256,512].map(n=>assessSlowResonance(chart,cfg,n))};
+  return {scope:'Finite m3 transfer on slow36. The reference-chart-inferred D3 and the directly recorded native low-G D3 are distinct. No nonlinear solution asserted.',design_base_delta:cfg.delta,
+    normalized_first_mode_inlet:[1,0],reference_chart_terminal_reconstruction:independentlyRecoverCutRay(chart),actual_low_g_port_job:141409831471,actual_low_g_port_sha256:'55d3f070e91c0a4e3f61969a105c77f3a76b2c2941cde3f9671ce0b0090e4fa2',actual_low_g_port_D3:21.398688018893054,actual_low_g_roots:[128,256,512,1024].map(n=>directActualRoot(cfg,{radius:.3,backgroundSlope:.08000000000000027,backgroundSecond:-1.866666666666673},21.398688018893054,n)),levels:[32,64,128,256,512].map(n=>assessSlowResonance(chart,cfg,n))};
 }
 const [chartPath,profilePath]=process.argv.slice(2);if(!profilePath)throw Error('Usage: node geometry_f9f458c8_slow36_linear_resonance.mjs ORIGINAL_CHART_JSON SLOW36_PROFILE_JSON');
 const c=fs.readFileSync(chartPath);if(createHash('sha256').update(c).digest('hex')!=='dc85dda524e03896b4afa552bd1f859b73cf96f88033565ff910e227034f2f93')throw Error('Different numerical angle chart');
