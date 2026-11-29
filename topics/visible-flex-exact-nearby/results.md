@@ -65,3 +65,5 @@
 - [R150-ROOTMEAN：真根物理C均值由quarter holonomy确定](results/R150-nonlinear-turning-root-curvature-mean-from-quarter-holonomy.md)：真负annulus e_z·X>.397，物理C常数quarter-angle Schur>.537；两真实周期片匹配B/P⊥C即全C匹配，误差完整式(6)保。任意受迫试探外mean仍独立。
 
 - [R150-COLLARINV：全频真根collar逆与低Cauchy端口交换](results/R150-finite-actual-entire-root-collar-inverse-and-low-Cauchy-port-exchange.md)：含独立mean的真实全根collar raw L²逆，原切口I/O与原物理迹可逆；97/65维同解传递距I<.06025、逆<1.0642，原high spill及剩余端匹配保。
+
+- [R150-ROOTGRAPH：完整周期根数据的非线性图](results/R150-nonlinear-root-data-graph-with-exact-frame-and-position-periods.md)：任意真实反射(B,P⊥C)输入L¹<.003有唯一Cmean，D<3.226、D²<206；两真实镜面给同world标架与位置period精确闭合，尚待腰/正外端径向选择。
