@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29 04:18:29 UTC因02:30终端实际断连/恢复超时按§8从真实main `2e088c795a3d4cf687116edca6ff6602573c0ec9`整合，双README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变。最后真实终端pull为02:28:25至af8b935af5e166ce95ab54c706b2831740cf0173，末CLI推40070c25454cca26c372b4b88edb95a640784f21。2026-11-29 04:07:27 UTC实际重试终端仍返No usable execution environment，未执行pull。API读取不冒pull；每小时实际同步义务保留、终端可用即恢复。新README仅阅差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-29 04:21:18 UTC因02:30终端实际断连/恢复超时按§8从真实main `0dcef04c931b04cd0a4b2c0603e511ad4fc68fcb`整合，双README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变。最后真实终端pull为02:28:25至af8b935af5e166ce95ab54c706b2831740cf0173，末CLI推40070c25454cca26c372b4b88edb95a640784f21。2026-11-29 04:07:27 UTC实际重试终端仍返No usable execution environment，未执行pull。API读取不冒pull；每小时实际同步义务保留、终端可用即恢复。新README仅阅差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -27,7 +27,7 @@ R867在旧R863四全袖另付真实全II<6.40和全相±.1422同Λ16 n·X>.003�
 
 ## 真实终态与原责任
 
-82源91757a2/run46219235403/1 job141210052157/PID2893于04:09:19Z exit0、04:09:25Z官方success；原18/三冻结/三69相7网全返，三末g=.976957/.967977/.979429及κ60.880/63.300/54.402败，完整终态81aa4f8a待刊。79全18失败/147组三端差/18均值IVP无界、三冻结空/0相0网，供体前后同（3e1816ba）。71/74/75/76真末败；52/53取消缺末child未知，54科学全0外job取消。活input/父/唯一状态不退，hash不补坐标；每失败/子问题完接真欠项。
+82源91757a2/run46219235403/1 job141210052157/PID2893于04:09:19Z exit0、04:09:25Z官方success；原18/三冻结/三69相7网全返，三末g=.976957/.967977/.979429及κ60.880/63.300/54.402败，[完整终态](notes/2026-11-29-R848-run82-natural-terminal-results-and-identities.json)已刊；三原连续simple-root证书false，有限宏观不代连续。79全18失败/147组三端差/18均值IVP无界、三冻结空/0相0网，供体前后同（3e1816ba）。71/74/75/76真末败；52/53取消缺末child未知，54科学全0外job取消。活input/父/唯一状态不退，hash不补坐标；每失败/子问题完接真欠项。
 
 
 ## 各原runner真实规则读取与实际运行
@@ -44,7 +44,6 @@ R867在旧R863四全袖另付真实全II<6.40和全相±.1422同Λ16 n·X>.003�
 <!--run85-fixed-trace-signed-flow-->85 [实测](notes/run85-fixed-trace-signed-flow-46222072957-1.json) 双README真pull afb9d55623e3e4c827257f9b3307cd601cfdb130
 <!--run81-compressing-caps-active-sectors-->81 [实测](notes/run81-compressing-caps-active-sectors-46219087531-1.json) 双README真pull 19aebbeb7f236eaf0e02a783716fc0e7efac2d73
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull f27a8b560c293c68110e2cf44b406da10ae1ef8c
-<!--run82-entire-periodic-temporal-lips-->82 [实测](notes/run82-entire-periodic-temporal-lips-46219235403-1.json) 双README真pull c6058fd77d1ecedb8fe66cfa3cc6032389364667
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull d3933dd74d339a8b84e0f47e5af61df63927c8ea
 <!--run64-shared-rim-continuation-->64 [实测](notes/run64-shared-rim-continuation-46200361420-1.json) 双README真pull ea010001e7e81e42b739d3e808aa95dca6152259
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 83a020c2bbba8cb6bb52cecb12b783fb8ffbee62
