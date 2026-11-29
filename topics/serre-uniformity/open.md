@@ -46,6 +46,8 @@ R1396原c1在m=(p+1)/3的B_m：除“完全splitH且q≡1modp”外总质量O(p)
 
 [R1407](results/R1407-original-Cartier-kernel-Atiyah-lengths-and-etale-towers.md)已确定原Cartier核B的全部Atiyah因子：每个支持点R恰一项F_(b_R)⊗T_R^−1，长度是原Fourier行零阶，含O及全部非约化根。R1403给(ℓ+1)Σ(b_R−ℓ)_+≤p−1−2ℓ、支持≥(p+1)/2。所有p∤n的真étale塔属1+n²，a=1+s_n、p-rank=n²−s_n；角色轨全零/全可逆由Fp模型、反演与F²=−p证明。n2的固定E*:y²=t³+t²+t普通/超奇异分别给(2,3)/(5,0)。R1061已付双盖、B=𝒜∨及FM/原三挠/环境奇异，不重记为新；原d≤1仍待。
 
+[R1408](results/R1408-original-Bloch-symbol-line-and-finite-dilogarithm-at-the-CM-cross-ratios.md)把原任意c的[x]−c0²[α]置于固定Bloch符号线：边界pW全部有限tame消，固定K₂无p后，显式G_d给同一b。对所有w|p，(c−1)L₁(S)=0、−(1−c²)L₂(S)/(1−A)=bdε(p)τB_(p−2,ε)/(p−2)。完整ν边界公式控制未知p倍修正到p³；不是只用模p符号。c²1且Bernoulli unit迫原pre-Bloch类零；c≠±1且Bernoulli零迫固定六次f_d|L₁、f_d²|L₂，实际六根不在Fp故准确重数1/2。尚未排后者所有大p，也未用未知regulator除法。
+
 ## O1：原两jet及真实p进位
 
 R1194–1345的原Dixon/Hahn、Racah、全部Fourier/Cartier/Padé、三挠和相对Picard公式/source/run/hash逐字保于[本次前态](open-archive-2026-11-29-before-rational-Heisenberg.md)及各原文。不重跑旧窗；WZ τ1/2无末shift、τ3timeout、τ4未试和M₂端值未付均保。所有pth差、外参数相位、两指定读数和最高两槽未付门均未撤。R1305原d=ord₀H_p=ord₀q_N=ord₀r_N；R1399/1401已给9(d+1)²≤2p+3，仍须排d≥2。原CM Picard twist/全Cauchy配对与真正指定第四读数沿前态，不用相邻单位替代。

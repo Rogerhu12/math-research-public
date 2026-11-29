@@ -153,3 +153,11 @@
 - étale基变换逐角色给a数；Fp原行、反演和F²=−p使p角色轨全零或全可逆，稳定Cartier秩给p-rank。n2从原R1330系数换到固定四次，再用s=(z−1)/(z+2)给27s(s²+s+1)/(1−s)^4；保原三挠厚度，d≤1仍待。
 - R1406已推142d212034cbc35284b20458b310d9f7ae403ef4，父/README核b3ccf1ce35edc1b24df1ed1440098b9609f5886c（17:51:02Z）。17:57终端仍无环境；最后真实pull17:30:15Z的7a8ab48，恢复先核R1405副本。H前态逐字归档，全文无数学程序。
 - 本push规则：2026-11-29 18:06:41 UTC读取main e68289f18cffcba4ccb59b69444d3e97a05daf9e，与前次已核版无本课题/两README差异；根规8小文本API，force=false且expected_sha租约，冲突立即核新头重建；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1408 原Bloch线和真实有限二阶数
+
+- root全文纸核最终25a038b1d1d30665781a891663570621fd21daf5。逐有限位核W的正/负赋值tame符号，固定K₂而非整个K₂(H)除p；H×外积无p挠给真Bloch/p注入及代表无关。CGZ §6 pp414–415正合列/连接原文亲读，补入可读来源。
+- 亲读Neumann–Yang §2 Borel格/转移，固定奇一维ε重数1；G_d边界零、Gauss和给非零L(2,ε)调节子，固定有限指数除外后唯一b。未把单个ζ符号当作K中元素。
+- 亲读Besser Prop2.1/Cor2.2与deJeu §2实际D_p、§3五项符号/微分；任意参数D≡−ν∂ modp²逐赋值核，原W在p全单位使pE₀和pBloch修正真入p³。两原Fermat式使积分一阶项零，全部高阶分母估计保留。
+- Gauss分块j+pn先消j项再除dp，和R1402的B1同余严格同角色；原λ的j式及换位Frob给六个非Fp根，L₁′/L₂′锁准确重数1/2。R1407已推387a7583619645471e69f8faa9f58d1edb15003c（父e68289f18cffcba4ccb59b69444d3e97a05daf9e）；租约拒绝即核新头重建直至成功。H前态逐字保全，全文无数学程序。
+- 本push规则：2026-11-29 18:13:30 UTC读取main 277268f6f3ec25567937c976f1d93127e16cb881，无本课题/两README差异；18:10终端仍无环境，最后真实pull17:30:15Z的7a8ab48，根规8小文本API、force=false/expected_sha，拒绝即核新头重建；主目标OPEN。
