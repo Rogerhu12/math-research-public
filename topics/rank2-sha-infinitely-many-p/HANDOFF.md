@@ -9,7 +9,7 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-e63-and-original-s.md)保至 R1067§154、R1073§46、R1076§17 及所有旧归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)。
 
-- 最新实际pull --rebase：公开03:45:00 UTC/main ccc0d16324f3ce0864242be294bf1c3fc0db4983（2026-11-29），私库03:42:42 UTC/main 7aa757cd74f461414f015aa30df0d213e2956352（2026-11-29）。
+- 最新实际pull --rebase：公开03:45:54 UTC/main 3652aa2443ffe8e448d911d9ca782b59e9ce26fd（2026-11-29），私库03:45:28 UTC/main 45bf3895d36e0a6ee8efd98dbb27906ca39439d6（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库 blob:none/sparse，从 depth1 恢复，但**后续 pull 不加 depth1**；public非cone只检出本题/根README/.github的rank2*，private README/QUEUE/题README。.git 指 /dev/shm/rank2-0b097461-git-20261129-0242/{public,private}。02:31环境重启丢旧/dev/shm metadata，工作文件保全，02:38自已推公共d31a9e84/私库f4e2b640恢复；共享磁盘再满，整份逐SHA核后搬/dev/shm，no-tags正常pull。浅更新破界时保清洁旧头分支再对齐已取origin，未丢未推稿，未API写。03:40共享盘瞬时满使pull检出失败，仅核删两件本次0B残片后恢复；改非cone限本题workflow以减无关检出。勿手删packs；磁盘满时仅可删已逐SHA证相同的本会话副本。写文件用临时完整写再原子换。[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 
@@ -20,7 +20,7 @@ E17:y²=x³+17 rank2，K=Q(δ)，ψ(a)=a/ε(a)、ε(u)=u，ϖ=Ω/(1−ω)、bar�
 
 R1067旧卷与所有公式见上档。§§128–140 [完整双矩与真比较](results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)91055B勿追加：原全Kronecker/Fay/Witt、六低行、BV八项、固定高槽及倒数原函数均付；跨源母量坏零未付。
 §§141–151 [真循环与Miller](results/R1067-original-cyclic-traces-and-marked-miller-readers.md)90888B勿追加：全p+1循环迹、十七Miller/Gauss/Jacobi、Somekawa/Brauer、Wiles补偿、整弦C=pC1、48留数及固定M8非零；深点非零尚非原第一槽投影。
-§§152–154 [野Weil根与深配对](results/R1067-original-wild-weil-roots-and-drift-pairings.md)：十二整Miller归单x；F2真实IΓ²零；单转移保额外逐点野极。双近邻可整消野极，真正native部分由CB8逐盘为零，其他p-Δ角仍无原坏约束。§155已付完整native低矩全零及首共振回旧A_(p,1)；§156真[p]纤维/漂移接续，不假设逆深位移属底域。
+§§152–156 [野Weil根与深配对](results/R1067-original-wild-weil-roots-and-drift-pairings.md)：十二整Miller归单x；F2真实IΓ²零；单转移保额外逐点野极。双近邻可整消野极，真正native部分由CB8逐盘为零，其他p-Δ角仍无原坏约束。§§155–156已付完整native低矩/首共振旧零、真q次[p]纤维及含一次漂移三差；不将未投影M8代原单槽。
 
 ## 新固定 E63 输入与未闭主桥
 

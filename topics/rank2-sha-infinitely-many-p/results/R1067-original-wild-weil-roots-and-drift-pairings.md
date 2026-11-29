@@ -180,3 +180,30 @@ $$
    =-2c A_{p,1}/\bar\omega.
 $$
 最后等式按原 $I_T=-\omega\varepsilon_T-\bar\omega\bar\varepsilon_T$、$L_{q+p-1}(-T)=-L_{q+p-1}(T)$ 与单位权，原 ε 项为零。$A_{p,1}^p=A_{1,p+1}$ 为已登记必要零。整个证明给同一已付行的几何识别。
+
+## 156. 真实第二层纤维、一次漂移与单槽原角零
+
+**状态：Eisenstein全纤维、真实三差与全角野残数已证明；未投影固定矩不被替换。**
+
+沿 §150 第一惰性层 $L_1=\Phi(E[p])$，$e=p^2-1$、$q=p^2$、$v_\pi(p)=e$、$N=e+p$。在底层取 $P_0=P_a+D$，$P_a=[a]Q_1\ne O$，$D\in\widehat E(\mathfrak m_{L_1})$。以下用 $[p]$；若写 LT $[-p]$，所有分点同时取反。取 $v_\pi(D)>1$。则 $[p]Z=P_0$ 的任一形式根在 $v_\pi$ 下估值恰 $1/q$。Weierstrass 预备给 q 次因子：常项恰一次素元，除最高项外各项在极大理想，因 $[p](s)\equiv-s^q\bmod p$。该因子 Eisenstein，因此 $L'=L_1(Z)$ 次数 q。所有根即 $Z+E[p]$ 均在 $L'$，它是实际纤维的分裂域，Galois 群恰 $E[p]$。没有在 $D$ 上先选 $[p]$ 除根，也没有合成变换后除野次数。
+
+用 $\sigma_bZ=Z+[b]P_a$ 标记 $\mathrm{Gal}(L'/L_1)$，$b\in\mathcal O/p$。对任意实际 $g_i=1+pb_i$ 有
+$$
+ [g_I]Z=\sigma_{B_I}Z+[B_I]D,\qquad
+ B_I=(\prod_{i\in I}g_i-1)/p,\quad
+ \sigma_{B_I}=\prod_{i\in I}\sigma_{b_i}.                       \tag{D1}
+$$
+这由 $[p]Z=P_a+D$ 逐点相加即得。另对 $\sigma\in\mathrm{Gal}(L_1/\Phi)$，整个方程须送到 $\sigma(P_a)+\sigma(D)$，纤维上的 $[b]D$ 也一起送到 $[b]\sigma(D)$。若 $D$ 的选择含真实 Hensel 参数 $\xi$，这里是同时作用于 $a$ 和 $\xi$；一个固定 $\xi$ 的总和不足以投影单独第一因子。
+
+以下另取 $2v_\pi(D)>N+1$ 并 $e+v_\pi(D)>N+1$，包括 $v_\pi(D)=e$。记 $L=\log_E D$；$D$ 位于指数互逆盘。任一真实范数单位 Coleman 级数 $f$ 及其逆在形式盘系数整。写 $l_f=(Df)/f$，$D$ 在这个表达式表示原不变导数。在 $L'^{\times}/L'^{\times p}$ 的外部整系数张量，Bockstein 所需三差为
+$$
+ \Big(\prod_{i=1}^3(\star_{g_i}-1)f\Big)(Z)
+ =\Big(\prod_i(\sigma_i-1)\Big)f(Z)+
+ \sum_i \exp\Big(b_i L\,\sigma_i\prod_{j\ne i}(\sigma_j-1)
+                                    l_f(Z)\Big),                    \tag{D2}
+$$
+左侧 $\star_g=\bar g^{-1}[g]^*$（另嵌入取 $g^{-1}$），右侧是乘法张量的加法记号。确实模 p 时真实 Tate 外系数 $g_I^{-1}$ 或 $\bar g_I^{-1}$ 为一。(D1)的深位移以物理不变对数 $B_I L$ 的一次项给 $\exp(B_I L\,\sigma_I l_f(Z))$。在严格整群参数，两个以上位移因子的估值至少 $2v_\pi(D)$：可先对 $f(Z+T)/f(Z)$ 用整参数 Taylor，且深处 $s(T)=\log_E T+O(s(T)^2)$ 达此界（不变微分整，积分第 $n$ 项至多损 $v_p(n)e$，在该深度所有 $n\ge2$ 均达界）。指数和单位乘法的高项同理。丢弃的每个单位深度严格大于 $N+1=pe/(p-1)$，在 $L'$ 为 p 次幂；此估计用同一 $v_\pi$，毋需除相对分歧次数。$B_I-\sum_{i\in I}b_i\in p\mathcal O$ 的误差也严格过界。展开三个真差的包含排除便得 (D2)。
+
+固定 $W=\sum_d\bar d^{-1}[P_d]$ 的整外系数。用规范 Weil 函数 $g_{P_d}$，$\mathrm{div}g_{P_d}=[p]^*([P_d]-[O])$；设 $F^{\rm div}_2=\sum_d\bar d^{-1}g_{P_d}$，常数按原规范。对任意 $A\in E[p]$，$\tau_A^*g_{P_d}/g_{P_d}$ 是固定 $p$ 次单位根（由 Weil 配对，若换约定全体反演）；所以对每个素于 p 的固定中心 $S$，$I_{\mathrm{Gal}(L'/L_1)}^2 F_2^{\rm div}(S+Z)=0$。$\sigma_i$ 在 $\mu_p$ 平凡且 $b_iL\in L_1$。Hilbert 配对把 (D2) 的前三差或每个指数项里的两差逐个转置到第二因子，得零。确切地，$x\mapsto\exp(b_i L x)$ 在此整盘是 Galois 等变的加法同态，故外部两差可移出指数。对 $I^3$ 的一般元素由连续性及拓扑生成的所有三差得到相同零。这里须已知第一因子本身属于该真实扭转下的 $I^3$；没有对非该角的 $U(S+Z)$ 作此假设。
+
+完整物理投影可用实际整数 CM $\alpha_a\equiv a\bmod p^h,\ \alpha_a\equiv1\bmod2\delta$ 替代 Teich 作用于所需有限窗口。因为 $[\alpha_a-a]Z=[p^{h-1}\lambda](P_a+D)$，$h$ 足够大后余项严格超过 $N+1$。该替代必须在函数域保全全部 $[\alpha_a]^{-1}T$。若 $U^\sharp=\sum_a\bar a^{-1}[\alpha_a]^*U$ 且 $[p]_*U=-U$，$[p]_*$ 后在每个野 $P_t$ 的残数为 $-\lambda_t\bar t\sum_b\bar b^{-1}U(P_b)$：利用 $([p],[\alpha_a])$ 互素的范数基变换、$[\alpha_a]P_t=P_{at}$ 及重标。原底层 $p^3$ 整除使这部分逐点模 p 为零。其余驯残数仍是完整逆像，不能以未投影情形的八次固定矩替换。本稿的原投影零与未经单因子投影的八次非零同时成立。

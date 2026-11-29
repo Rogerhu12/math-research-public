@@ -102,3 +102,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R1067§155：完整native低矩与首混合极的原源识别
 
 保全部CM逆点、严格框与外系数；6m<p+1低矩全零，首混合极精确回原A_(p,1)，不把未投影M8移入原角。 [同编号全文](results/R1067-original-wild-weil-roots-and-drift-pairings.md)。
+
+### R1067§156：真[p]纤维的一次漂移及完整单槽配对
+
+真正q次分裂纤维与漂移三差逐项付全；指数两差可移到真Weil因子，原I³槽为零，全部驯逆点及野残数保留。 [同编号全文](results/R1067-original-wild-weil-roots-and-drift-pairings.md)。
