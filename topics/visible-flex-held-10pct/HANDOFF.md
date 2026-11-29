@@ -4,7 +4,7 @@
 
 ## 1. 授权与规则
 
-- 最近实际pull后双README已读锚 `0150e9bb89aba1133ffa3b1869be1ae4d9f0ca97`（2026-11-29 02:22 UTC）。
+- 最近实际pull后双README已读锚 `9ce188636990b16f1651de97c41514033cdbff43`（2026-11-29 02:22 UTC）。
 - 私库01:48:58真pull已读 `7e296d37642a8343894750682c5d5c32ae419257`，双README空diff、QUEUE仍本会话/2026-11-29进行中；最迟02:48 UTC再pull。
 - 每条结论单推；push前pull/rebase核根/课题README，变化只读diff立即执行并记锚。两库至少每小时pull；NFF立即循环rebase/push，不force。PAT仅CLI。H<10KB、单MD<100KB、课题<200MB。§15科学/证书数组不进Git/Release；§12不另加审批/重复门；§16新agent显式gpt-6.2-astra/ultra/forknone。已见API403不换端点规避，正常CLI Git。
 - 完成须同一完整g/参数/t域的连通闭C²嵌入连续族：H内点/径≥.2D、整像held≥.1D不对齐、全E3 δE>0、全时reach≥.03D、全域全时metric≤1e−6；空间/频率/时间精化到机器或求解容差、多t小网格、明确严格存在差距，再提高比例。λ<1/有限pair/条件预算不算完成。
@@ -27,7 +27,7 @@ design正核并准备一次性严格同输入完整RHS memo：初域与solve首�
 
 [R87](results/R87-single-gentle-ramp-half-curvature-held-window.md) q=warp=.012/k=.5/S=.675/b=.3/phase4/5/held27/50，原δ=.06809451565377872已恢复，不重搜。accepted .128/M24：1185点、metric6.362597622681736e−7、mean1168、run683d916f…。.256/M32的66643真0/5全J/QR，但metric1.285293759938772e−6拒（RMS/BC过），rawcadad1a1…只作未接受初猜。M40全port/lift真0、全102×3872六jet最大5.551392671943392e−15、ρ差0；不重port/initial。原eef先c56、全未知/全参数/BC不减；已付全字段/J/位同验证不重复。
 
-[第5 DN v2](notes/2026-11-28-tail-integral64-memory-dn-v2-preparation.md)、[λ1字节桥](notes/2026-11-29-tail-literal-lambda-one-import-for-frozen-DN.md)、[own接线](notes/2026-11-29-fixed-actual-integral-native-memory-preparation.md)均保原8011/native4/chord3/8outer/完整H/J/audit/mean。native typedCOO位同已付，无新生产native/own。[普通盘第五/own路径](notes/2026-11-29-tail-fifth-DN-and-own-fixed-secondary-ext4-path-review.md)已只读核：原work可普通ext4，own旧port需全字节copy后直接原owned step，所有accepted/fixed-g门保。[真实新bootstrap](notes/2026-11-29-tail-secondary-ext4-DN-source-bootstrap-actual.md)已在根下dn-work-20261129-a完成（51a125真0）：两原installer新回执，旧native binary1b47ed47…及原编译证据字节copy，无重新编译/核心/场调用；来源准备2ba6e1ed…。tail第五真λ1命令builder已source-only过，不拿.256冒λ1、无候补命令。
+[第5 DN v2](notes/2026-11-28-tail-integral64-memory-dn-v2-preparation.md)、[λ1字节桥](notes/2026-11-29-tail-literal-lambda-one-import-for-frozen-DN.md)、[own接线](notes/2026-11-29-fixed-actual-integral-native-memory-preparation.md)均保原8011/native4/chord3/8outer/完整H/J/audit/mean。native typedCOO位同已付，无新生产native/own。[普通盘第五/own路径](notes/2026-11-29-tail-fifth-DN-and-own-fixed-secondary-ext4-path-review.md)已只读核：原work可普通ext4，own旧port需全字节copy后直接原owned step，所有accepted/fixed-g门保。[真实新bootstrap](notes/2026-11-29-tail-secondary-ext4-DN-source-bootstrap-actual.md)已在根下dn-work-20261129-a完成（51a125真0）：两原installer新回执，旧native binary1b47ed47…及原编译证据字节copy，无重新编译/核心/场调用；来源准备2ba6e1ed…。[tail第五真λ1命令builder](notes/2026-11-29-tail-real-lambda-one-ordinary-DN-owner-command-preparation.md)已source-only过，不拿.256冒λ1、无候补命令。
 
 顺序：真λ1设计→完整DN→同g own1→own2→全11图metric/活动矩/embedding/reach→空间谱时间4/8/16/32精化→多t小网格。每场真mean/全模/零模/β/同物理θ/canonical帽r=a/2；旧λ.002闭图不迁新g。tail继续R99法线/全同伦几何界，不能替代新场常数。
 

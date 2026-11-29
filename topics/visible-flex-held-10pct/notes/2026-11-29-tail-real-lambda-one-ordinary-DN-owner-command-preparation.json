@@ -1,0 +1,92 @@
+{
+  "schema": "real-lambda-one-ordinary-fifth-DN-owner-command-source-only-small-receipt-v1",
+  "status": "new_source_compile_help_describe_returned_without_lambda_one_input",
+  "source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prepare_secondary_ext4_lambda_one_dn_command.py",
+    "sha256": "a1bea90b385c8a81880d9d5016747b500efee3d203c9511562ebcc39d0c9dbad",
+    "bytes": 14860
+  },
+  "note": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-29-tail-real-lambda-one-ordinary-DN-owner-command-preparation.md",
+    "sha256": "bd337860f6241da9554905c179316a5bcdcc2d5b611664dc16db5c9e0fb4c34c",
+    "bytes": 5902
+  },
+  "actual_source_only_report": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/command-source-only-check-20261129-a/summary.json",
+    "sha256": "346dcd7095f50eb205e2741d00f715ed8c2ce1a307b0f0b5d05acfbc9c992567",
+    "bytes": 9058
+  },
+  "in_memory_compile_returned": true,
+  "AST_has_no_subprocess_import": true,
+  "actual_CLI_returncodes": {
+    "help": 0,
+    "describe": 0
+  },
+  "actual_source_check_seconds": 0.7883955809993495,
+  "kernel_joined_child_maxRSS_KiB": 14720,
+  "peak_is_not_concurrent_aggregate": true,
+  "baseline_transform": {
+    "original_source": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/run_lambda_one_actual_dn_integral_memory_qr.py",
+      "sha256": "652482163cb4475d69dd412c645a4f1548558eb80979642af1030cba214723c5",
+      "bytes": 14511
+    },
+    "original_function_sha256": "f648e2e9b4d6eaca569878c4243e33207ba3ea70028cba655465a6dc24ce54b8",
+    "executed_function_sha256": "bebf53b7dd1843e1d9d4da5dd90caab43a1049d46a12613bd09e1f0286ecc596",
+    "exact_location_edit": {
+      "before": "    if (work not in config.parents or sha(config) != port['source']['config_sha256']\n",
+      "after": "    if (sha(config) != port['source']['config_sha256']\n"
+    },
+    "inverse_recovers_complete_original_function": true,
+    "all_port_receipt_source_config_SHA_and_mode_checks_preserved": true,
+    "actual_baseline_copied_inside_work_before_coordinator": true,
+    "original_work_ancestry_not_claimed": true
+  },
+  "frozen_coordinator_schema": "original-lambda-one-native4-chord3-outer8-integral64-prefix-full-jacobian-qr-native-memory-v1",
+  "unchanged_final_source_kind": "actual_lambda_one_integral64_full_jacobian_qr_native_memory_final_physical_height",
+  "exact_sources": [
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/import_literal_lambda_one_for_dn.py",
+      "sha256": "07397fe60f6ae5b2f6c583a0a1d0b101384534cb82c03cfccdd69882ac02e9ef",
+      "bytes": 16829
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/run_lambda_one_actual_dn_integral_memory_qr.py",
+      "sha256": "652482163cb4475d69dd412c645a4f1548558eb80979642af1030cba214723c5",
+      "bytes": 14511
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prepare_secondary_ext4_dn_work.py",
+      "sha256": "d8928fe483713fa3038e2bc477363892808e1a15b5153c66cdb0d176a1d01588",
+      "bytes": 15325
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/observe_owned_original_command_v4.py",
+      "sha256": "865765c7cc19e3ae0e998eda86fe8cf69a96af47f56164948102c37301d86f9f",
+      "bytes": 4672
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/observe_owned_original_command_v3.py",
+      "sha256": "b1e97f98bd3a67cda169d9d4609b04f608a28daf21e61ddc716ce607731bb436",
+      "bytes": 9532
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/owned_process_session.py",
+      "sha256": "690b0f0cb313b319e20a721ce861803e3dd3288afda3e09419190b1aeb19c96f",
+      "bytes": 7487
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/actual_process_memory_limits.py",
+      "sha256": "1e208cfbcf58ff9c9dd9e794b4426eb8c1767d707bcfc0fcf6e78cc734071114",
+      "bytes": 3773
+    }
+  ],
+  "actual_lambda_one_input_used": false,
+  "literal_scientific_import_called": false,
+  "owner_command_for_real_field_created": false,
+  "owner_or_waiter_started": false,
+  "core_or_model_or_native_or_J_BVP_audit_called": false,
+  "accepted_actual_DN": false,
+  "complete_surface": false,
+  "source_only_check_does_not_pay_future_input_or_numerical_gates": true
+}
