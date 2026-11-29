@@ -42,16 +42,18 @@ R1396原c1在m=(p+1)/3的B_m：除“完全splitH且q≡1modp”外总质量O(p)
 
 [R1409](results/R1409-original-Heisenberg-fibre-as-a-cyclotomic-unit-and-adjacent-Frobenius.md)在c1原点上以带B根积盖严格识别原Heis纤维为ρ^b，ρ是显式非零εω^−1圆分单位，b与R1408完全相同；从universal缩回有限Kummer域的Δ核及小域下降都付，故原全部循环商第二提升同过 iff b=0。ρ在p当地pth iff B_(p−2,ε)=0，截断π^(p−2)首项和U_(p−1)/U_p/U_(p+1)全部尾支付；此时固定线有非平凡未歧、p全split扩张，原纤维还需b≠0。每个真实相邻splitH、q1modp位满足同一ρ^[b(q^f−1)/p]=ζ^[f(A_q j−B_q i)]，保s_B实际IA与剩余次数f。不假已知原素数的Chebotarev分布，不排c1或跳高层。
 
-[R1411](results/R1411-original-full-level-Runge-cover-and-two-CM-cusp-orbits.md)：四原M_d同指标B_p=Z^p在真细模6p的[p]拉回Y上给有理点，完整SL₂及M[p]覆盖连通；两不同CM域的惯性与共轭生成范数积核，p在K₀普通/超奇异及各向同性轴全部保留。h=N_A(v)N₀(w)只变号，尖轨≥(p−1)/2+1、每轨O(p³)，原|S|≪p/logp；Levin Th1.3对固定Y有效控制全部可变S有理点。全张积经Kodaira/RR确能消实际k≪p/logp轨的高jets且在原P*非零，仍缺该非零截面的统一小高度。异指标平移扭子有满Kummer平移，不保增长尖轨；同余闭包及CDT只限制全展开统一分母，不能删有限jets；单分离乘积的平均阶预算已付。原所有大p排除仍待。
+[R1411](results/R1411-original-full-level-Runge-cover-and-two-CM-cusp-orbits.md)：真细模6p沿[p]连通拉回Y、两CM惯性完整范数积核给≥(p−1)/2+1有理尖轨及每轨O(p³)，原|S|≪p/logp。全部普通轴/异指标Kummer、Levin变化S、tensor/Kodaira/RR及CDT界限沿[完整前态](open-archive-2026-11-29-before-adjacent-CM-mass.md)与原文；原点非零的统一小高度仍待。
 
 
-[R1412](results/R1412-original-optimal-CM-norm-phase-interpolation-and-division-trace.md)：原M的f=−ψ_((p+s)/2)/ψ_((p−s)/2)在全部非零p挠给ζ^((p+1)N(t)/2)，度(p²−1)/4且唯一最小；任何另一读取度≥3(p²−1)/4，ψ_((-1+ps)/2)/ψ_((-1−ps)/2)恰达到。精确ψ_p=Tr(ψ_bψ_ā)，原整G处两高度主项分别(p²+3)ĥG/4、(3p²+1)ĥG/4，误差均O_d(1)，不借变化系数朴素高度或额外域范数。全部q|B_p的原e_q=pv_qZ保留：两比均近同一实际w相位至e_q、v(g−f)=e_q。两个单侧次数/高度总预算恰满，K₀相位尚不读取A_d[p]；真正模侧函数的同标记、非零比较、每个定向位的质量和足够低高度仍须完整支付。
+[R1412](results/R1412-original-optimal-CM-norm-phase-interpolation-and-division-trace.md)：同一M非零p挠的范数相位由f唯一最小度(p²−1)/4读取，g达下一最小3(p²−1)/4；ψ_p真迹、原G精确高度、全部好/坏位及v(g−f)=e_q沿[完整前态](open-archive-2026-11-29-before-adjacent-CM-mass.md)与原文。单侧两费用恰满原预算，不排原点。
 
 
 [R1414](results/R1414-original-Cartan-Gaussian-inverse-norm-phase-and-oriented-height.md)：A_(p−1)两harmonic theta经原有限高斯核构造真正Q定义Cartan模函数U_k，尖值ζ^(k/(A²+dC²))、误差q_T^((p−3)/(2p))；T/S/GL₂作用、物理标记转置和原Weil乘子均付，定向原值在K且共轭逆。与K₀非实f(G)比较严格非零，原每无序h类只得一半绝对分母质量；各q同时split或同时inert两域。全有限位/内点极和∞估计给h(U)≤((p−1)/12+1/p)h(j)+O(p+logp)=O_d(p³)，仍高于二次资源。单二元格有界harmonic/导数替代的短壳与全尖高斯独立严格排该方案，不排一般低权模形式。
 
 
 [R1415](results/R1415-original-fixed-weight-Cartan-phase-and-quadratic-height.md)：原Weil表示以权15/14完整尖jets实现ν≤5/6、差O(logp/√p)的单槽；有理迹稳定协变空间，仅≤p行整数系统，log|共同首b|≪p logp。权34核保全部Cartan/反射/物理标记相位，至多两核覆盖每非零类。各原q误差≥e_q−2v_q(b)，总损失O(p logp)，绝对定向权仍1/2；真实分母总质量保证专化两截面非共同零。全位h(W_S(R))≤(7/6+O(logp/√p))h(jF)+O(p logp)，模侧改进为O_d(p²)，首整数坏位与内点极全计。当前常数仍不足排原点。
+
+[R1416](results/R1416-original-adjacent-Mordell-mass-and-scalar-CM-Frobenius.md)：同一邻项m=(p+1)/3在splitK、非标量A[p] Frobenius位的总e_q logq≪_d p√logp；不另需c1。真实[p]G≈−G及étale j盘锁深度，TπT⁻¹=±π只落两个K定义CM点，trace0亦保。完整权12/O(j∞)、全位Taylor清分母、≤2t行短全核和原点RR分离均付；任意minor素因子不丢局部估值。c1下同一本原分母尚余≫p²质量、≥√p个q，其A[p] Frob=±I、q1modp且splitH；全split于K的模p射线域，q≥dp²/4。未给该变化分裂集质量的反向界。
 
 ## O1：原两jet及真实p进位
 

@@ -1,5 +1,7 @@
 # 结论索引
 
+- **相邻分母的非标量CM质量上界（已证明）**：[R1416](results/R1416-original-adjacent-Mordell-mass-and-scalar-CM-Frobenius.md)在同一B_((p+1)/3)将splitK且非标量A[p] Frobenius的总质量界为O_d(p√logp)。真标记锁两个CM点，整权12生成系与高jets全核避开原非CM点，所有有限位含Cramer素因子完整。c1原本原质量≫p²因此集中于Frob=±I、q1modp且splitH的至少≫√p个q；这些q在K的模p射线域全split且q≥dp²/4。标量余支仍待。
+
 - **固定权的原Cartan相位与二次高度（已证明）**：[R1415](results/R1415-original-fixed-weight-Cartan-phase-and-quadratic-height.md)以权15/14全尖第一层满射、有理协变迹及≤p行Cramer系统构造共同首项，log|b|≪p logp。权34单核在每真尖读ζ^(2v j_*²/Q)，至多两核覆盖所有类；每q只失2v_q(b)，半定向总损失O(p logp)。完整有限位及∞给h(W_S)≤(7/6+O(logp/√p))h(jF)+O(p logp)=O_d(p²)，比R1414降一阶；常数仍不足排原点。
 
 - **真正Cartan逆范数模函数与定向高度（已证明）**：[R1414](results/R1414-original-Cartan-Gaussian-inverse-norm-phase-and-oriented-height.md)以两harmonic theta及有限高斯核得到Q定义U_k；全部T/S/GL₂与物理转置锁原相位，定向值属K、共轭逆，与不同K₀中的f(G)严格非同。原尖深度全付，但一个定向差只计无序范数类一半质量；全部内点/有限坏位计入的高度为O_d(p³)。单二元有界harmonic降权方案不能保全尖精度，一般低权输入仍待。

@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞的完整反例族。**O0–O6仍OPEN，未达README标准；继续，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读；初始clone/pull及规程已读，不重做登记结论/窗口。
 
-**公开两README已读提交：dce16b3d46ebb57de6daf6c323d38417b172860a**（2026-11-29 19:36:10 UTC；终端无环境，compare确认无变化）。最后成功真实pull是 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。18:31、19:30小时pull及18:39/18:53/19:09复试均无执行环境；API compare绝不记作pull。恢复先核本地再真实pull，每pull查两README差异、至少每小时。
+**公开两README已读提交：8e2d854dcce9851bc56e32ff204c23cbb2a301bd**（2026-11-29 19:39:02 UTC；终端无环境，compare确认无变化）。最后成功真实pull是 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。18:31、19:30小时pull及18:39/18:53/19:09复试均无执行环境；API compare绝不记作pull。恢复先核本地再真实pull，每pull查两README差异、至少每小时。
 
 CLI目录serre-live-20261129d为depth1/partial、极小非cone检出。17时旧clone盘满后，仅自身干净clone在完整保存4a0补丁并核正文同remote后重建；17:30整课题对origin核同。17:42又断连，R1405本地publisher/receipt未知，随后API已发布；恢复先保全并核该副本，勿盲重跑。root独占main。终端可用必git；不可用依根规8只小文本API。非FF立即rebase/无force重推；API拒绝立即核新头接入。数学只公开Actions，本地/V8仅文本、git、metadata；新代理gpt-6.2-astra/ultra。
 
@@ -30,6 +30,8 @@ R1414根格harmonic theta与真有限高斯核给标准Q定义Cartan函数U_k，
 
 R1415同一ρ权15/14全尖q<1 jets由Serre对偶满射；Galois协变保原有理迹，仅≤p行整方程Cramer给共同首b、log|b|≪p logp。选ν≤5/6、差O(logp/√p)，权34核保全部物理逆范数相位。各q至多失2v_q(b)，总O(p logp)，仍只半定向质量。至少一真实好分母保N/D坐标非零；全位高度h(W_S)≤(7/6+O(logp/√p))h(jF)+O(p logp)，至多两核覆盖所有类，改成O_d(p²)但常数仍不足，未排原点。
 
+R1416同一m=(p+1)/3邻项使原R在j=j(A)盘深≥e_q。splitK且A[p] Frob非标量时真标记TπT⁻¹=±π迫T∈N(C)，即落两个K定义CM点之一（含trace0）。完整O(j∞)权12生成系、p^h h!L_d^h全位Taylor和≤2t行短全核，t≈p/√logp给非标量质量≪_d p√logp；全有限位不丢minor因子。c1结合R1396余本原质量≫p²、≥√p个q满足Frob=±I、q1modp、splitH，且模p射线全split、q≥dp²/4。标量余支仍开。
+
 ## O1：原两系数
 
 R1194–1385全部Dixon/Padé/Cartier、AT、g/W末项、两−p−1槽、两迹O单位和真六盖沿原文/前态。R1392原apolar余秩恰2+6d，目标d≤1即≤8；R1399/1401只给9(d+1)²≤2p+3。R1403全极型：(ℓ+1)Σ(b_R−ℓ)_+≤p−1−2ℓ，仍不排d≥2。
@@ -52,4 +54,4 @@ global下一p层note候选93d8021381fc9ad7200a2ab815dff7cad4dbcbe0待根核：�
 
 R1179–1332全mask/原Kummer/五域辛模2pg沿open；h3完整8788/16域run46212590954及[回执](notes/2026-11-29-original-class-three-trace-check.md)已付，h4仅(1012,43)不称存在。R1375全六点迹非挠；R1377有界关系下界不付所有系数。full47八CM和4513 whole盘已成，41/47窗不重跑。O5 R907 artifact404不能据摘要重造。O6仍需导子无关q<p²/4、εq−1且aq非零。K₂/K₈、3511/1093、p1019边界永久保留；有限域平方和不可作实正定。
 
-当前：O1续R1413第三臂与原Padé中心/完整投影；O2续R1416相邻CM点质量（根核中，未登记）及原标量Frob轨分布；global续next-p原低列。R1414已推04ff60b4eea4162a1d88575f704b8ac9d978114d。主问题全部OPEN。
+当前：O1续R1413第三臂与原Padé中心/完整投影；O2续原标量Frob余支的CM标记轨分布与高rank根；global续next-p原低列。R1415已推f374ef35ae79dac869082d22e5dfa37cf116a55d。主问题全部OPEN。
