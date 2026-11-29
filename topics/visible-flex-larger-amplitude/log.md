@@ -765,3 +765,7 @@ R873每个真实lip的Gauss图用n=eT×E、Jac=eKsW，全C²下degree/area公式
 ## 2026-11-29 — Run98 真双rim配准首次完整启动
 
 46525B交付Git9ef79cc4e98a3bb1133d823c6121cd272d9edcb0、44864B请求、7806Bworkflow及42完整科学源刊行。根静读实际map/世界及workflow：有限map所有二jet是同一径五次×周期Fourier函数的导数；用真实存储系数的有理Bernstein/B样条导控制与向下二进制缩放保证∞导≤49/50，双端全二jet零并开collar恒等。全平面Banach逆及角等变给整环degree1；原物理图像保持但reach仍独立欠项。原18/三同场冻/另材料与物理精化/207相21网完整保。另94实际46230662285/1 job141245491034，源ffc200ee，首实际规则读8561c37ab1541bdca113341a9206b68152e17fbc；launcher2571及四原PID2595–98真05:47:59Z运行，不混prepared旧源。
+
+## 2026-11-29 — Run84 原18/三冻/207相21网自然完整返回
+
+32967B终态Gitcbd4bc8500eaaea628fb4e1a08de8b7955e08cff单独刊，原46221177238/1 job141215999674/PID2535于05:41:44Z exit0，官方05:41:54Z success。原18stage及三家17/33/65固定审计、207相21whole mesh齐；真实三末g14.3719468/74.2848401/32.5452437与κ2151.727/3029.543/674.107及ordered inverse chord84.4706/34.3133/25.6270均失败，极值在真实lip。两核约1e−15只属局部。全21压缩/原PLY身份与三index/原报告/冻结/receipt原整体身份保留，不取大stdout、不上传raw；连续完整g/reach继续欠项。
