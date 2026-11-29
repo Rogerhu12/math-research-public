@@ -278,3 +278,25 @@ $$
  \tag{BA5}
 $$
 在该 $\ell$ 位，$C_0$ 的估价严格小于 $P'-T_0$，在新域归一化后 $t(P'-C_0-T_0)$ 的估价恰一，$F(-C_0)$ 是单位。上层杯的余数域不变、单素的 $\operatorname{inv}\circ\operatorname{cor}=\operatorname{inv}$；因此 (BA5) 连同 (BA3) 未在实际 $p\mid(\ell+1)$ 的辅助层丢因子。新层的函数由原 $P'$、真二点和 $\beta$ 一层给定。把它与原 $V_{\bar\epsilon}$ 的已付单辅助有限—奇异类等同，仍需给出逐角比较；(BA5) 本身只证明了这个完整 $\ell$ 范数。
+
+## 47. 同域二点转置和完整一轴辅助迹
+
+
+在 (BA1) 的同一固定原标、两个对立研究位上取 $A=A_1$、$B=cA$（其它原基只重标单位）。$C_2=E[2]$，$H=C_2\oplus\langle A\rangle\oplus\langle B\rangle$。写 $T=S+iA+jB$，$i,j\in\mathbf F_p$。函数乘法在 $W=M_1^\times/(M_1^\times)^p$ 里用加法记。$A_\eta=\sum_{s\ne0}\eta(s)\tau_{S_s}$，$B_\pi=\sum_{a\ne0}a^{-1}\tau_{aA}$，$B_\beta=\sum_{b\ne0}b^{-1}\tau_{bB}$。各逆权用和零整提升，故对常数为零。取实二点为 $s=1$ 固定标签，则 $cA_{\bar\eta}c^{-1}=A_\eta$。用 $U=V_{\bar\epsilon}$，$\bar U=cU$，$V=V_*$、$\bar V=cV$；对 $c$ 始终在同一物理域内作用，外 $\mathbf F_p$ 系数不动。故 (AY1) 是 $2V=A_{\bar\eta}U+$常数及其真共轭，不混两研究嵌入。评值均不撞原 $f$ 本原标，因为所有 $H$ 的点阶只含 $2,p$。
+
+先在任一有 Hilbert 配对的同一局部域取 (BA2) 的第二槽 $Y_T=F([-\ell]P'+T)/F(P'+T)$，$T\in C_2$。$X_T=(B_\pi V)(T)$ 的三个非零二点值按 $\mu_3$ 等同，真 $N_2V$ 为常数，故 $X_S=-X_0/3$；又 $\sum_T Y_T=0$。原 $y$ 有 $\mathrm{div}\,y=\sum_{T\in C_2}[T]-4[O]$，故 $-4Y_T=(A_\eta B_\beta W_0)(T)$，$W_0(T)=y([-\ell]P'+T)/y(P'+T)$，常数在比中消去。直接将群上同时平移的四项重标，$A_{\bar\eta}^\#A_\eta=4-N_2$（逆为恒等，原三非平凡频 Gauss 积为4），$N_2 U$ 为常数。因此在同一个双线性配对内严格有
+$$
+ \{X_0,Y_0\}=-\frac38\sum_{T\in C_2}
+ \{(B_\pi U)(T),(B_\beta W_0)(T)\}.
+ \tag{BB1}
+$$
+两边在 (BA3) 的所选 $\ell$ 位非零。写 $F^+$ 的无权全部 $\pi$ 标时只须将同一未动的素外标算子加至 $W_0$。另外 $\sum_v v^{-1}[\tau_{vB}]=-\log[\tau_B]$ 于 $\mathbf F_p[\langle\tau_B\rangle]$；令 $J=[\tau_B]-1$，$J^p=0$，真 Teich 一次本征线唯一，$J$ 的系数是 $\sum v^{-1}v=-1$。这是平移群的一次增广等式。
+
+在 (BA3) 原选约化 $P'=S_{s_0}+v_0B$（$a_0=0$）时，还可对两槽同时沿全 $\langle A\rangle$ 平移而不损失。若 $i\ne0$，$P'+T+iA$ 的约化带非零 $\pi$ 成分，与 $F$ 的全部 $S_s+vB$ 支撑互异；$[-\ell]$ 对 $2p$ 标恒等。因此 $Y_{T+iA}$ 是单位，而首槽的全部原标评值也是单位，故它们在此 $\ell$ 位的 Hilbert 符号为一。于是
+$
+ \sum_{T\in C_2,\ i\in\mathbf F_p}
+ \{(B_\pi V)(T+iA),Y_{T+iA}\}_{\ell}
+ =\frac43\{X_0,Y_0\}_{\ell}\ne0 .
+$
+在这条完整和中可将 $B_\pi$ 以负号真转到另一槽。对应再加 $\beta$ 移位时，$P'$ 的非零 $\beta$ 成分使检测位置移到 $j=-v_0$；没有把该位当成 $j=0$。
+

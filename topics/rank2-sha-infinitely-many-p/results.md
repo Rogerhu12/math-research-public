@@ -767,3 +767,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1078 §46：原 Mordell 双角测试及完整辅助范数
 
 **已证明。** 原P及真两点×β一层整Miller除子构造正确双对偶角的Y；在同一原反射ℓ主轨Hilbert非零，两p位为p次幂、固定坏位无贡献。真实[-ℓ]使新支撑仅为原始E[ℓ]，完整单轨范数在唯一全分歧素不损p。互反迫其它良素返还，不能删作矛盾；与原usual类的逐角桥尚缺。 [完整证明](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。
+
+### R1078 §47：同域二点转置及无损一轴迹
+
+**已证明。** 在同一个实际Hilbert双槽与同一点四项和中，二点平移卷积A_barη^#A_η=4−N₂给精确−3/8回返原2primitive源；真实全π平移只留原检测支，未除p。β一次增广确为−logτ_B，下一轴检测仍在原非零偏移。 [完整证明](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。

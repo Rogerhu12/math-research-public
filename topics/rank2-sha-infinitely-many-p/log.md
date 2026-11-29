@@ -308,3 +308,7 @@ K=−15的两个父均权一，靶属周期由两固定二次扭的精确L/Ω=4�
 ### 2026-11-29 14:12:55 UTC — R1078 §46
 
 原P及真两点×β一层整Miller除子构造正确双对偶角的Y；在同一原反射ℓ主轨Hilbert非零，两p位为p次幂、固定坏位无贡献。真实[-ℓ]使新支撑仅为原始E[ℓ]，完整单轨范数在唯一全分歧素不损p。互反迫其它良素返还，不能删作矛盾；与原usual类的逐角桥尚缺。 [全文](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。单结论即推；备用API公开a094a2896600a4c14e4f30fe5feccfdede3a204f、私库681ba5414d3d736f6285982fd405db6f9e1e98b8，四README/QUEUE保持；实际pull待执行器恢复。
+
+### 2026-11-29 14:26:34 UTC — R1078 §47
+
+在同一个实际Hilbert双槽与同一点四项和中，二点平移卷积A_barη^#A_η=4−N₂给精确−3/8回返原2primitive源；真实全π平移只留原检测支，未除p。β一次增广确为−logτ_B，下一轴检测仍在原非零偏移。 [全文](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。单结论即推；备用API公开82b7dc716ce6ca46f21484b643fa5d82d116875d、私库35c0fd048bf1ea66569e77155b68b62fad62ce81，四README/QUEUE保持；实际pull待执行器恢复。
