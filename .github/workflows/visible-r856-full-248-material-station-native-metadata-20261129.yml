@@ -1,0 +1,72 @@
+name: visible-flex R856 full natural 248 native metadata
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-new-mechanism/scripts/r856_complete_natural_248_native_state.py
+      - .github/workflows/visible-r856-full-248-material-station-native-metadata-20261129.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r856-complete-natural248-native-metadata
+  cancel-in-progress: false
+jobs:
+  inspect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/computations/r856-actual248-complete-native-and-original-pair-frontier-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r856-actual238-whole-natural-native-metadata-20261129.json
+            /topics/visible-flex-new-mechanism/README.md
+            /.github/workflows/visible-r856-full-248-material-station-native-metadata-20261129.yml
+            /topics/visible-flex-new-mechanism/scripts/r856_complete_natural_248_native_state.py
+            /topics/visible-flex-new-mechanism/computations/request-r856-full2608-ordered-shell-pair-continuation-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Verify the exact administrative sources and original 248 request
+        run: |
+          echo '2276b214a5158811465b30a537dbda47002a0cf99ec3c6362d95e7dc71373eab  topics/visible-flex-new-mechanism/scripts/r856_complete_natural_248_native_state.py' | sha256sum --check --strict
+          echo '8c2d5fab00eb619128e6271338d8a84392b168397296371667dc7bbfd7ab014c  topics/visible-flex-new-mechanism/computations/request-r856-full2608-ordered-shell-pair-continuation-20261129.json' | sha256sum --check --strict
+          echo 'f30e44f1a9bc5917dfb0afd8f9549e4152bb77c80fb34f11215270d5bef947a9  topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py' | sha256sum --check --strict
+          echo '6fcf6c8f2a10c5e7eb9fa608e8ecb36352182b81be88dfdc903e2eeff2237f96  topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py' | sha256sum --check --strict
+          echo '7693f9c57c7218f8a1ccc561345af85be1dedd175cf5eb26c271b7519917a2f2  topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py' | sha256sum --check --strict
+          echo '776f6f706b8cf5a81c06b20ee554d84bf266b523d5d05f7bb78451cee59e8b35  topics/visible-flex-new-mechanism/computations/r856-actual248-complete-native-and-original-pair-frontier-20261129.json' | sha256sum --check --strict
+          echo '317a3c08da2c80236d31d80dcf1629dfc9c1004b0ba3053af8c125d2b96550b8  topics/visible-flex-new-mechanism/computations/r856-actual238-whole-natural-native-metadata-20261129.json' | sha256sum --check --strict
+          PYTHONPATH=topics/visible-flex-new-mechanism/scripts python -c 'import r856_complete_natural_248_native_state'
+      - name: Prepare the complete native artifact uploader
+        run: |
+          mkdir -p r856-native248-complete
+          python topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py bootstrap --receipt r856-native248-complete/upload-bootstrap.json
+      - name: Retain every paid object and charge from the naturally completed material station
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r856_complete_natural_248_native_state.py
+          --original-request topics/visible-flex-new-mechanism/computations/request-r856-full2608-ordered-shell-pair-continuation-20261129.json
+          --out r856-native248-complete/complete-native
+      - name: Preserve the complete original ZIP and all native metadata
+        if: always()
+        uses: ./.github/actions/visible-original-upload
+        with:
+          name: visible-r856-complete-248-native-metadata-${{ github.run_id }}-${{ github.run_attempt }}
+          path: r856-native248-complete/
+          retention-days: 30
+          include-hidden-files: true
+          if-no-files-found: error
