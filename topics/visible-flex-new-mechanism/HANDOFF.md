@@ -51,3 +51,5 @@ R851 nonzero log-floor waves are not C². R855 corrected them before its first r
 Continue open until actual completion; no final for phase reports.
 
 R85523 已自然失败并完整上传，AST通过，真射线σ=.8233139368028423无正中间直段；33已付单元/3.711745961s、失败键[145,81,4,12,19]、38件436322B全原档全部保留。完整native和receipt现实际登记，尚未形成全net/J/网格。R860将用真正改变的几何输入，不重试本无根种；短转平面阻碍仍不冒称一般空间壳不可能。
+
+R856 已全文独立复核：真源面积下完整三Gram能量沿闭合横移为精确四次式，包含径向项、真实返回成本和全部角标签；构造非平面满相位输入证明统一正步长下降。未知实际父场的正方差/四格下降须另验，未宣称L∞或全壳资格。
