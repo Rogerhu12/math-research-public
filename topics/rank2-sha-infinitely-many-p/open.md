@@ -86,3 +86,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R295§14：整数17原反导及任意预定长度的真回返窗
 
 两个真实陪集范数给同一J′门及准确整数正中；指定密度四分之一射线有任意固定窗的精确平坦回返，不扩成整条增长轨道。 [同编号全文](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md)。
+
+### R295§15：固定正定CM曲面的全部斜率有限值与原导数卷积
+
+保O刚性化的真实曲面商、固定det68和全有限整性给全部p,s,v同一有限值集；原乘法卷积与二阶球递推精确回读J′，未由有限值声称非零。 [同编号全文](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md)。
