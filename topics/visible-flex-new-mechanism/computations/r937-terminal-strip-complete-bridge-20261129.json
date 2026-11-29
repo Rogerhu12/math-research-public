@@ -1,0 +1,60 @@
+{
+  "terminal_speed_intervals": 48,
+  "levels": [
+    {
+      "sub": 1,
+      "angles": 13
+    },
+    {
+      "sub": 2,
+      "angles": 17
+    },
+    {
+      "sub": 3,
+      "angles": 21
+    }
+  ],
+  "solver": {
+    "seeds": [
+      23771,
+      43543
+    ],
+    "signed_step": 0.0002,
+    "direction_tolerance": 0.000004,
+    "max_evaluations": 24,
+    "linear_iterations": 90,
+    "tolerance": 1e-8
+  },
+  "grids": [
+    [
+      2,
+      13
+    ],
+    [
+      3,
+      19
+    ]
+  ],
+  "phases": 5,
+  "trial_scales": [
+    1,
+    0.25,
+    0.125,
+    0.0625
+  ],
+  "smooth_proposals": [
+    [
+      "bending-filter",
+      12,
+      0.002,
+      4
+    ],
+    [
+      "broader-shape",
+      9,
+      0.008,
+      3
+    ]
+  ],
+  "scope": "The complete upper w<=2/1024 strip remains one unchanged embedded folded physical sheet. At w=2/1024 its entire six traces constrain both ends of the remaining R937 bridge. Cubic speed Hermite integration and the original corrected log-factor surrogate are finite. Each candidate undergoes two-grid, five-phase, signed normal and curvature and original frozen metric replay. A nonzero completed rigid-quotient or reach statement requires its own continuous hypotheses."
+}

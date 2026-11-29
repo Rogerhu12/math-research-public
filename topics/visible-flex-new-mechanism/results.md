@@ -441,3 +441,7 @@
 ### R938 补充：有限横向斜率、四个真矩与显式同经线球门（2026-11-29）
 
 [完整证明](results/R938-finite-slopes-and-four-exact-physical-moments.md)：给出 $\|t\|_\infty+\|t_\theta\|_\infty\le1/80$ 的全子午线双序 .12 法球门；四矩一次线性修正保真实长度/三位移和两开端，显式正性幅度与平滑归一化覆盖整个参数箱。新整壳入口从非零八列参数实际求形，原共同R924目标不变；其余Gram及混角/跨片球仍待解。
+
+### R937 补充：四个真实空间标记圆给严格刚体商正号（2026-11-29）
+
+[完整证明](results/R937-four-physical-circles-and-strict-Euclidean-noncongruence.md)：四个不同 $C^{2,\gamma}$ 阈值圈确为原stationary cap中的Euclidean圆，其四非共面圆心逐一固定，排除一切非恒等环境刚体。对其余部分 $C^{2,1}$ 的真实嵌入且已证明正 held Hausdorff 的候选，严格 $\delta_E>0$；不以网格观测代替这些前提，量化惯量界另列。

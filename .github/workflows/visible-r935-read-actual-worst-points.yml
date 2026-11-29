@@ -1,0 +1,42 @@
+name: R935 read actual worst points and trial decisions
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r935-read-actual-worst-points.yml'
+      - 'topics/visible-flex-new-mechanism/scripts/r935_read_original_full_step_worst_points.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  read-result:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r935_read_original_full_step_worst_points.py
+      - name: Read the completed Cartesian solve
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl --fail --location --retry 3 --silent --show-error \
+            --header "Authorization: Bearer ${GH_TOKEN}" \
+            --header 'Accept: application/vnd.github+json' \
+            "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/artifacts/15334903950/zip" --output original.zip
+          python3 topics/visible-flex-new-mechanism/scripts/r935_read_original_full_step_worst_points.py original.zip r935-actual-worst
+          sha256sum r935-actual-worst/* >> "$GITHUB_STEP_SUMMARY"
+      - name: Compact observations and reusable fixed-material state
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: r935-actual-worst-and-registered-state
+          path: r935-actual-worst/
+          retention-days: 7
+          if-no-files-found: warn

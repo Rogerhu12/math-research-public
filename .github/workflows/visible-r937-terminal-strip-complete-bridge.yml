@@ -1,0 +1,45 @@
+name: R937 entire prescribed terminal strip and remaining two-ended bridge
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r937-terminal-strip-complete-bridge-20261129.json'
+      - '.github/workflows/visible-r937-terminal-strip-complete-bridge.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  fixed-shell:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+            /topics/visible-flex-new-mechanism/computations/r937-terminal-strip-complete-bridge-20261129.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install scientific runtime
+        run: >-
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Carry all six terminal traces into the remaining Cartesian shell
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r937_solve_with_the_complete_terminal_folded_strip.py
+          topics/visible-flex-new-mechanism/computations/r937-terminal-strip-complete-bridge-20261129.json
+          "$RUNNER_TEMP/r937-terminal-strip-output"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: r937-terminal-strip-complete-bridge
+          path: ${{ runner.temp }}/r937-terminal-strip-output
+          if-no-files-found: warn
+          retention-days: 7
