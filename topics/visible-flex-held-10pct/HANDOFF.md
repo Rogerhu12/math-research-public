@@ -1,10 +1,10 @@
 # HANDOFF — Astra-held10-7c4e33ee-20261128
 
-**进行中、未完成。** 接 Astra-held10-06bbeb39-20261126。所有已登记结论不重做；不停在阶段、时限或缺输入。root独占Git/H/log/open/保存；design独占实际数值；analytic核完整时间/核心；tail补同g整闭图消费。完整旧SHA/路径/事实沿[上一H](notes/2026-11-29-handoff-after-accepted-M48-and-stage-DN-bridge.md)递归，原记录未删除。
+**进行中、未完成。** 接 Astra-held10-06bbeb39-20261126。所有已登记结论不重做；不停在阶段、时限或缺输入。root独占Git/H/log/open/保存；design独占实际数值；analytic核完整时间/核心；tail补同g整闭图消费。完整旧SHA/路径/事实沿[上一H](notes/2026-11-29-handoff-after-lambda512-third-QR-terminal.md)递归，原记录未删除。
 
 ## 1. 规则、授权与完成门
 
-- 最近实际pull后双README已读锚 `1a6d253453d430157de966ae1c585f0a59fac10b`（2026-11-29 05:29 UTC）。
+- 最近实际pull后双README已读锚 `02d262ddae5b22ff63818c560ef886daa649a47a`（2026-11-29 05:30 UTC）。
 - 私库04:57:44 UTC真pull，已读c1013114738f8deeb8bbc736d68bf84a70e47d75；根/课题README空diff。QUEUE本会话/2026-11-29进行中；最迟05:57再pull。
 - 两库至少每小时pull；每结论单commit/push，push前pull/rebase后核双README，变更只读diff立即执行并记锚。NFF/fetchfirst/cannotlockref立即循环，不force。PAT只CLI。H<10KB/单MD<100KB/课题<200MB；§15可再生数组不进Git/Release；§12不加审批或重复门；§16新agent明确gpt-6.2-astra/ultra/forknone。已见API/Actions403不换端点规避，CLI Git正常。
 - 完成须同完整g/参数/t域的闭连通C²嵌入连续族；D=diamF0，H有内点/径≥.2D/逐点固定；不对齐δhold≥.1D、全E3含反射δE>0、全时reach≥.03D、全域全时metric≤1e−6。同g空间/频率/时间精化至机器或求解容差，多t小网格及明确严格存在差距，随后提高比例。两δ可异时；λ<1、有限pair、条件预算、源码准备不算完成。
@@ -23,19 +23,17 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129，0700普�
 
 第三完整CSR含1716区间/全部endpoint/参数，postprune1/只读三数组布局齐；1010999296B backing保为候选，retained-complete-CSR-candidate.json/16605a70明确safe=false。真实join后原cleanup仅清未完factor，不动CSR；storage-disposition80e193。62sealed小原件/完整状态清单3503db9a待外存，第三步已保存。design独占核最窄同点完整CSR reader→15a恢复，analytic/tail只读核绑定和真实阶段；尚无新数值owner。工程终止不二分λ，原全节点/模数/mean/β/所有门保持。备用a63c仅source-only、未选未跑。
 
+[真实域回溯解释](notes/2026-11-29-analytic-lambda512-frenet-domain-backtracking.md)：不可变101140B/120完整phase前缀截至05:14:48.718868，54RHS中27异常=16+11，都是首先失败分块的Frenet margin=1−αF²<0，非ρ/metric，未记位置。原21个α、24轮/8fresh及refresh=α≠1完整保持；小步/局部返回不代整个BVP终态，工程−9不触数学二分。
+
 ## 3. λ1之后的实际完整链
 
-[完整执行接口清单](notes/2026-11-29-analytic-final-lambda-one-complete-execution-chain.md)已全文审：40来源/原pipeline/certifier/README身份齐，真实stage→DN→own/升频→每场11图metric/geometry/held/E3→timev2/完整pair→多t PLY。准确区分总tail summary、两个component summaries及其stage目录，radius/definition非summary文件名；原Ft、理想P_N、有限GL查询分开，P_N偶数N保0/.5/1见证，autoN不冒任意C²tol。不是任何新场或完成结论。
+[完整执行接口清单](notes/2026-11-29-analytic-final-lambda-one-complete-execution-chain.md)已全文审、40来源/原pipeline/certifier/README身份齐；后继照此准确CLI：真实stage λ1→第五完整DN→own1→own2/升频→每场11图metric/geometry/held/全E3→timev2/完整pair→多t PLY。同g全部模式/零模/β/物理θ/height mean/帽r=a/2保持，不搬旧λ.002结论。ROOT/dn-work-20261129-a原installer真0；native1b47仅已编译源的逐字copy。
 
-真λ1→原第5全DN→own1→own2→完整11图metric/活动/embedding/reach→同g空间/频率/时间精化→多t小网格。全部模式/零模/β/同物理θ/完整height mean/帽r=a/2保持，不搬旧λ.002结论。
+真实stage→DN新schema facf36/219286只接ee1db/15a同Mkind，核完整command/owner真join/原accepted_original，不伪旧controller；原a1bea/07397代码与copy主体保持。第五DN及同Mown e5dc/频率own5832仍完整postconstructor factor映射，不能继承7633/8593资源数值；其真实预算/每phase/原native全请求门另付。最后λ1若用其他kind，需显式新adapter。
 
-ROOT/dn-work-20261129-a原installer真0；native1b47只旧编译的逐字copy。λ1桥07397、ordinary准备a1bea、sameM own e5dc、频率own5832均已推；只有真实accepted父/真实port/native完整scope才交原owner。原complete-tail/metric/closed-map全链可用，不另造证书栈。
+准确区分总tail summary、两个component summaries及stage目录；radius输出radius-identity.json、definition输出definition.json。所有Ω/w用Fraction4/5、27/50；原mean冻结而metric audit angular随M增长。原Ft、理想P_N、有限GL查询三定义分开；P_N取偶数N保0/.5/1 E3见证，autoN不冒任意C²tol。时间v2五源0660/7746/ec7c/8db7/9cf0的10来源修正可逆同原数学，实际source-only全过，无time场。intervals继续32/64/128/256…/1024；真积分/finite查询及初始化成本保留。
 
-[真实逐stage λ1→第五DN准备](notes/2026-11-29-analytic-real-stage-lambda-one-DN-frontier-preparation.md)facf36/219286已全文审且4source-only命令真0。新schema核原accepted_original、完整command inventory、first-start/terminal同leader和真实join；原a1bea/07397函数codeobject与copy主体用独立globals保留，不造旧controller汇总。只接当前ee1db/15a同Mkind；其他最终入口需新版本。第五实际仍be1436/87fcbc完整postconstructor factor映射，不自动继承7633/8593即时释放；预算另按真实M48核，未造λ1/DN。
-
-[完整时间来源v2](notes/2026-11-29-analytic-complete-time-source-v2-preparation.md)修复两个真实旧pin拒绝，五新入口0660/7746/ec7c/8db7/9cf0的10替换逆向全文同原数学。5compile/help、16来源、11组件真核同，无场/时间运行。后继用v2全链；intervals可继续64/128/256…，标量collector可自动N，但数值采样不冒全域。原make_target初始化成本保留；真积分与有限查询分层，R99允许held frame移动中心c(t)。
-
-[完整held消费](notes/2026-11-29-tail-own-fixed-complete-image-held-bound.md)bca2/d8f9已全文及独立审无具体阻断；只消费真own完整几何/真核心/全C3/同D的整像下界和H径，不以λ标签或材料点位移代付。2compile/3CLI真0，尚无实际场；有限查询E0/E1/center/rigid误差另扣，准确H只属声明真积分图。[完整闭图有限pair](notes/2026-11-29-tail-own-fixed-complete-closed-finite-pair.md)407dcc/f0983已全文审：补柱/固定帽绝对高及held圆心差；同完整g、c=Rc、同a/h/cut/帽另核，公共弧长R≥a/2与Cartesian盘R≤a正重叠。原全prefix/tail journal只核覆盖/max，不重算区间；11组件全时空间C²六jet齐，2compile/3CLI真0，尚无实际ownpair，有限pair不冒Cauchy。条件切向法线、两时点全E3与复高阶相位证明已付，未来须真实A/B/R/σ/D，不冒新own积分。
+完整held bca2/d8f9消费真own的同D/11图/真圆弧/全C3：δhold≥(√3/k−2π/3)sin(kΩ/2)、diamH≥(2/k)sin(kw/2)，有限查询误差另扣。完整pair407dcc/f0983补柱、固定帽绝对高及held中心差，共同弧长R≥a/2与Cartesian盘R≤a正重叠，11图六jet全时C²齐；只核已付完整journal，不重算。两套各2compile/3CLI真0，尚无实际ownpair，不冒Cauchy。完整E3原链须实际A3/B3/R/σ/D，含反射；条件高阶法没有实际own producer，不能冒回退实现。
 
 ## 4. 已付核心参考的范围
 

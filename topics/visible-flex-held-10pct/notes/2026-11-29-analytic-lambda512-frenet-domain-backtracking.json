@@ -1,0 +1,171 @@
+{
+  "kind": "bounded_actual_lambda512_M48_Frenet_domain_backtracking_observation",
+  "evidence_class": "completed original execution event prefix plus read-only original source interpretation",
+  "observation_receipt": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/analytic-lambda512-domain-backtracking-observations-20261129-a/observation.json",
+    "sha256": "f761a7b24c560c327427527508b2d8e2bdfb84f48f4d63f24ea549686870b77b",
+    "bytes": 2129
+  },
+  "immutable_completed_phase_prefix": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/analytic-lambda512-domain-backtracking-observations-20261129-a/completed-phase-prefix.jsonl",
+    "sha256": "611b997799adfa0665a2f7ee3c443c98db2b4c2c734a558bf2ce3e4c5c937746",
+    "bytes": 101140,
+    "complete_records": 120,
+    "last_event": "original_complete_BC_return_or_exception",
+    "last_ordinal": 5,
+    "cutoff_utc": "2026-11-29T05:14:48.718868+00:00",
+    "whole_live_or_future_trace_claimed": false
+  },
+  "actual_stage_command": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-preparation-20261129-a/command.json",
+    "sha256": "a70c83579921752b4fbddda762208bd404c72a86d823e68d8180a264f37be216"
+  },
+  "actual_input": {
+    "lambda": 0.512,
+    "modes": 48,
+    "angular": 1536,
+    "nodes": 1717,
+    "state_components": 145,
+    "parameters": 48,
+    "tol": 2e-7,
+    "bc_tol": 1e-7,
+    "physical_bc_tol": 2e-9,
+    "max_nodes": 6000
+  },
+  "completed_RHS_returns": 54,
+  "completed_RHS_exception_returns": 27,
+  "completed_RHS_normal_returns": 27,
+  "observed_exception_type": "builtins.FloatingPointError",
+  "observed_exception_message_prefix": "Adaptive Frenet domain failure",
+  "chronological_exception_group_counts": [
+    16,
+    11
+  ],
+  "printed_negative_scalar": "minimum real part of 1 - (profile_derivative / (profile * trial_curve_curvature))**2 in the first failing radial RHS block",
+  "full_trial_global_minimum_claimed": false,
+  "s_or_psi_location_or_argmin_recorded": false,
+  "other_two_frame_nondegeneracy_values_inferred": false,
+  "three_complete_Newton_step_checkpoints": [
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-20261129-a/original-prefix/unaccepted-nodal-after-newton-call0001-step0000.npz",
+      "sha256": "0fdb57c3c0f6cb794215a0ca3a6d05b86c7ea1167aa939e0edf74c89923fdc76",
+      "hash_source": "original complete checkpoint metadata; numerical arrays not reread by this observation",
+      "original_Newton_call": 1,
+      "local_Newton_iteration": 0,
+      "local_factor_count": 1,
+      "alpha_exact": "1",
+      "nodes": 1717,
+      "state_components": 145,
+      "parameters": 48,
+      "original_Newton_step_accepted": true,
+      "accepted_bvp": false,
+      "raw_RMS_metric_and_physical_BC_still_unpaid": true,
+      "recorded_pre_J_hash_equal_to_checkpoint": false,
+      "corresponding_pre_J_ordinal": null
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-20261129-a/original-prefix/unaccepted-nodal-after-newton-call0001-step0001.npz",
+      "sha256": "08b1d470e73f9af79810835c0418a5bf2ab6648ebb502d813a40d639a84d75e1",
+      "hash_source": "original complete checkpoint metadata; numerical arrays not reread by this observation",
+      "original_Newton_call": 1,
+      "local_Newton_iteration": 1,
+      "local_factor_count": 1,
+      "alpha_exact": "1/65536",
+      "nodes": 1717,
+      "state_components": 145,
+      "parameters": 48,
+      "original_Newton_step_accepted": true,
+      "accepted_bvp": false,
+      "raw_RMS_metric_and_physical_BC_still_unpaid": true,
+      "recorded_pre_J_hash_equal_to_checkpoint": true,
+      "corresponding_pre_J_ordinal": 2
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-20261129-a/original-prefix/unaccepted-nodal-after-newton-call0001-step0002.npz",
+      "sha256": "445dc0a1319fc609374c50c6bfd39b36dc15160795a79b758143e4a48623a883",
+      "hash_source": "original complete checkpoint metadata; numerical arrays not reread by this observation",
+      "original_Newton_call": 1,
+      "local_Newton_iteration": 2,
+      "local_factor_count": 2,
+      "alpha_exact": "1/2048",
+      "nodes": 1717,
+      "state_components": 145,
+      "parameters": 48,
+      "original_Newton_step_accepted": true,
+      "accepted_bvp": false,
+      "raw_RMS_metric_and_physical_BC_still_unpaid": true,
+      "recorded_pre_J_hash_equal_to_checkpoint": true,
+      "corresponding_pre_J_ordinal": 3
+    }
+  ],
+  "original_Newton_rules": {
+    "trial_alphas": "2**(-back), back=0,...,20",
+    "maximum_trial_count_per_direction": 21,
+    "minimum_trial_alpha_exact": "1/1048576",
+    "domain_FloatingPointError_rejected_without_clipping": true,
+    "merit": "newcost < (1 - 0.4 * alpha) * cost",
+    "refresh": "alpha != 1",
+    "maximum_loop_iterations_per_Newton_call": 24,
+    "maximum_fresh_factors_per_Newton_call": 8,
+    "local_return_is_not_whole_BVP_terminal": true,
+    "original_SciPy_RMS_BC_and_mesh_logic_retained": true
+  },
+  "conditional_after_actual_terminal": {
+    "accepted": "continue from actual accepted target",
+    "nonengineering_solver_domain_or_BC_failure": "original step reduction from true last accepted lambda; current 0.256 to 0.512 midpoint 0.384",
+    "metric_only_failure": "same lambda; original complete mode lift; failed field is initializer only",
+    "process_resource_or_missing_terminal": "no mathematical failure or lambda bisection inferred"
+  },
+  "sources": [
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/multistage-source/repro/source-root/topics/large-amplitude-twist-flex/scripts/f6curve_domain_newton.py",
+      "sha256": "6cb269210e609e1f49c20004be0ce3f9f68e43e47ab57eaf16bb9e56fa3be654",
+      "bytes": 2576,
+      "scope": "solve_newton: complete original 21-alpha trial, merit, refresh and local budgets"
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/multistage-source/scripts/950f-prefix-adaptive-chart-bvp-v2.py",
+      "sha256": "958a9e2e428f8d64dfc786bed515bad77a208433fa16af7cbbe6f03b1bcc7ebe",
+      "bytes": 19011,
+      "scope": "Flow.frame: Frenet margin and nondegeneracy checks"
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/portable_prefix_continue.py",
+      "sha256": "6dafa9551d5ae4a4f4d59e1b2d4c177efdc6b823e0a7ade826974e4ecdc5c9ea",
+      "bytes": 14904,
+      "scope": "install_rms_domain_guard; traced_fun sparse counts; raw and final status"
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/accepted_newton_nodal_checkpoint.py",
+      "sha256": "11f14d4b105e2043a00180e222f30ee52ab4a8f4b1ff6aaec9920a7c03900755",
+      "bytes": 6178,
+      "scope": "expected_released_source/install/checkpoint: exact original tuple and whole state"
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261126/material_design_lifted_secant_continue.py",
+      "sha256": "519c596e3bbff4c5f61038b78b91e9c996655abba8a6a2b96acf16b6853fb373",
+      "bytes": 19777,
+      "scope": "original_finite_checks; accepted/metric_only_failure/lambda-bisection branches"
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/run_design_stage_control_v4.py",
+      "sha256": "a0cb7e4042bfae7b785d1f6b3747f335a80fc41a29d7c9319f402861d6e34caa",
+      "bytes": 22733,
+      "scope": "engineering process/resource guard before original continuation decision"
+    },
+    {
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/scipy/integrate/_bvp.py",
+      "sha256": "59afffb3607b272ae77f346d86428e43eca359fe90f2605da60a9571e60970d2",
+      "bytes": 41294,
+      "scope": "solve_bvp: unchanged post-Newton RMS/BC/mesh and terminal status branches"
+    }
+  ],
+  "observation_only": true,
+  "core_RHS_Jacobian_domain_or_new_audit_called": false,
+  "scientific_arrays_read_or_recomputed": false,
+  "live_process_or_source_modified": false,
+  "new_candidate_or_fallback_source_created": false,
+  "lambda512_whole_BVP_acceptance_or_terminal_claimed": false,
+  "nonexistence_claimed": false
+}
+
