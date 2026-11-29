@@ -581,3 +581,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1067§145：选择性非CM自同源的有限精度提升及完整核轨
 
 四元自同源γ_n真正提升至W_n并给固定非零完整核和；其全CM核轨总和为零，不能逐核拆零。 [同编号全文](../results/R1067-original-cyclic-traces-and-marked-miller-readers.md)。
+
+### R1067§146：原十七卷积的相对Miller符号与深层Tate补偿
+
+水平边界B[O]−B[−Z]给真实Somekawa零及E[n](1)杯；深位移的Q补偿项完整保留，未凭极化强迫目标为零。 [同编号全文](../results/R1067-original-cyclic-traces-and-marked-miller-readers.md)。

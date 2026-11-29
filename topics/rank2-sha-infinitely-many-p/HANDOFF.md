@@ -12,7 +12,7 @@
 
 ## 实际同步和环境
 
-- 最新实际pull --rebase：公开02:09:41 UTC/main 6a903b398fc6ca24fcbd90f92f0899551f699c39（2026-11-29），私库02:09:29 UTC/main fecbdf9171bfd854956ae652278afa320e1f62bd（2026-11-29）。
+- 最新实际pull --rebase：公开02:11:11 UTC/main 045251de9d8f5600320043fc89d7bf20e376a332（2026-11-29），私库02:10:03 UTC/main c1a85ed500c19cba64e9e60f6dabb27f4c27842a（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；本次diff全空，QUEUE保持。
 两库blob:none/depth1/sparse；public检出本题及.github/workflows，private检出README/QUEUE/本题README。.git指工作区rank2-{public,private}-git-metadata-20261128-persistent。两metadata已于02:05逐字节核验后整体迁至/dev/shm/rank2-0b097461-git-20261129，原路径以符号链接保留；勿手删packs。写文件先全写临时再原子换。磁盘曾反复暂满，失败index-pack不算pull完成；只清过本会话逐SHA相同的恢复检出副本，独有备份全保。API不等于pull。[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 
@@ -29,7 +29,7 @@ R1067前卷[§§74–97](results/R1067-original-signed-kummer-specialization-and
 - §134原hδ=(y−1)/(y+1)、2δ十二标记、参考与局部商0→Λ₂r→P→Λ₂→0。§§135–137完整BV、LT、Lucas八项；给定五低零，三单槽/三二次关系⇔j2,k1六当地行零，非全域/高k。
 - §138两高槽清分母为固定5+5项序列；坏各只多一位。§139同一1728点/μ6的288代数给P₁及T_p=V^−dP₁(1/V)，N′/N5/N保实际q-Frob、平方根及不同权。
 - §140惰性/普通中间原函数K_mid/K_+及完整补偿均付；导数值不替代全标记原函数值。
-[§§141–145](results/R1067-original-cyclic-traces-and-marked-miller-readers.md)：§141真正p循环两簇、p+1全线转移及互补驯系数已付，逆簇额外位仍缺；§142真34/17 Weil谱、纯17 Miller J♯及交替积已付，J♯(O)=0而三个2点值非零。§§143–145续证固定Gauss双源、真实小卷积、选择性核及相对/野Miller读者（逐条见正文）；尚未得到原坏全Sha对指定跨角的强迫。
+[§§141–146](results/R1067-original-cyclic-traces-and-marked-miller-readers.md)：§141真正p循环两簇、p+1全线转移及互补驯系数已付，逆簇额外位仍缺；§142真34/17 Weil谱、纯17 Miller J♯及交替积已付，J♯(O)=0而三个2点值非零。§§143–146续证固定Gauss双源、真实小卷积、选择性核及相对/野Miller读者（逐条见正文）；尚未得到原坏全Sha对指定跨角的强迫。
 
 ## R1073原倒数与邻接
 

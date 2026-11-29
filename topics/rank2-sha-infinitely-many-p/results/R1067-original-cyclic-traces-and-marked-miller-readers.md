@@ -247,3 +247,36 @@ $$ \sum_{A\in C_n} f_{\bar\rho}(A)=-108 J_{\bar\chi_{17}}(Q)\pmod {p^n}. $$
 $C_n$不在任何$\mathcal O_K$理想核族中。若它$\mathcal O_K$稳定，因$D_n$与$p$互素、$E[D_n]$是一个秩一$\mathcal O_K/D_n$模，它是某理想的核。类数一给$[a]$具有同一核，两个可分到$E$的映射只差$E$的一个单位自同构；$p>3$此自同构在$\mu_6$。这会使$\gamma_n\in\mathcal O_K$，与非零的$\mathrm{Fr}$反线性项矛盾。
 
 取$C_n$在群$(\mathcal O_K/D_n)^\times$下的完整轨。把所有核和再相加后，核点的重数只依其实际$\mathcal O_K$消理想；每一此类本原挠点和由理想Möbius反演成为若干原CM理想核的全和。每个相应的$d$与原导子互素，真CM分布把核和在$O$处化为一个单位相位乘$d f_{\bar\rho}(O)=0$。在此反角色，即使只按物理$\mu_3$重标，非平凡权也使完整轨总和零。故旧无权CM范数不能把这一零拆成每个非CM核的零。CM互反在与固定导子互素的$D_n$处用CRT给同样的完整自由重标；若改用带核角色的迹，仍需给出原全域Kummer类对该独立标记的控制。原首层的$p+1$个分支或模$p^n$自同源提升自身均不提供这个控制。
+
+## 146. 原十七卷积的相对Miller符号与深层Tate补偿
+
+沿 R1067 §114 与本卷§144的(K1)。设 $K=\mathbf Q(\sqrt{-3})$，$\mathscr R=\mathcal O_K[1/102]$，$E=E_1$，原曲线通过 $\theta^6=17$ 运输。先在含 $\theta,E[102]$ 的数域 $F$ 上写所有标记，可对任意扩域变基。乘法群、Milnor 符号及 Somekawa 群外张量 $\mathscr R$，所有 $a$ 次幂都指这个双线性记号。$U=V_-$ 是原向量，$\mathrm{div}(U)=\sum_T w_T[T]$，$w_T=\bar\kappa\bar\eta(s)\lambda(e)\bar\chi(c)$，各角在零标号延成零。设 $A=U_a\ (a\in\mathbf F_{289}^\times)$，$v_A=\chi(a)^2$，$\psi_{A,m}$ 的除子为 $m[A]-m[O]$（$[m]A=O$），在 $O$ 取一个固定参数使最高 Laurent 系数为一。令
+$$ V=\frac1{17}\sum_A v_A\psi_{A,17},\qquad B(Z)=\sum_A v_A U(A+Z)=\bar\kappa J V_*(Z),\qquad J=\sum_a\chi(a)^2\bar\chi(1+a). \tag{S1}$$
+$\sum v_A=0$，所以 $V$ 在 $O$ 正则可逆，归一给 $V(O)=1$。真 $J\bar J=289$，零十七标从完整 Jacobi 和消去。$V_*$ 的物理权为 $\bar\eta\lambda\chi$，$U$ 保原 Robert 代表。给 $V$ 再乘一个常数不会改变 (S1) 的 $B$。
+
+取独立变量 $P,Z\in E$，先将 $Z$ 视为 $F(E_Z)$ 上的一般点。在 $E_P$ 上取
+$$ C(Z)=\{U(P+Z),V(P)\},\qquad b_T(Z)=V(T-Z)^{-w_T},\quad d_A(Z)=U(A+Z)^{v_A}. \tag{S2}$$
+采用 $\partial_x\{f,g\}=(-1)^{v_x(f)v_x(g)}f^{v_x(g)}/g^{v_x(f)}(x)$。$P=T-Z$ 与 $P=A$ 是不交的两组水平截面，留数分别为 $b_T,d_A$，其余为一。乘积互反给 $\prod_T b_T\prod_A d_A=1$，其中 $\prod_A d_A=B$。所得完整纠正是
+$$ \Xi=C-\frac1{102}\sum_T\{b_T,\psi_{T,102}(P+Z)\}-\frac1{17}\sum_A\{d_A,\psi_{A,17}(P)\}. \tag{S3}$$
+第一类纠正在 $T-Z$ 消去 $b_T$，在 $-Z$ 留 $b_T$；第二类在 $A$ 消去 $d_A$，在 $O$ 留 $d_A$。因而在乘法余因子的加法记号下
+$$ \partial\Xi=B[O]-B[-Z]. \tag{S4}$$
+所有 102 与 17 都对应标记本身的实际 Miller 函数。$p>211$ 时可对任意 $p^k$ 精度减模，不需除 $p$。这也证明，在 $Z=O$ 的专门化，两张支撑 $T$ 与 $A$ 互不相交（原 $T$ 有非零 $2$ 与 $\delta$ 分量）。$V(T-Z),U(A+Z)$ 于 $Z=O$ 都是单位；(S3) 中另四种有理函数 $U(P+Z),V(P),\psi_{T,102}(P+Z),\psi_{A,17}(P)$ 在整条纤维的一般点均为单位且有非零专门化。故没有 $Z=O$ 的垂直留数，可直接对这些单位逐项专门化；最后在共同点 $P=O$ 的因子为 $\prod_T b_T(O)\prod_A d_A(O)=1$。所得 $\Xi(O)$ 属 $\ker\partial_E$。若记两除子的 diamond 为 $\sum_{T,A}w_T v_A[T-A]$，$\Xi(O)$ 这个具体代表的 diamond 恰是 $\mathrm{div}(B)$；纠正在这个纤维的第一项都为常数，其 diamond 是零。此处不需把 diamond 升格成某个未经证明的实现函子。
+
+直接由 Somekawa 的曲线互反关系可将 $\sum_P t_P[P]$ 送入 $\sum_P\{t_P,P\}_{k(P)/k}\in K(k;\mathbf G_m,E)$；它消去 $\partial\{g,h\}$。的确取曲线 $E_P$，两个系数分别为 $g(P)$ 及恒等 $P\in E(k(E))$，试函数为 $h(P)$。恒等映射处处良好，曲线互反给正是 $\sum_P\{\partial_P\{g,h\},P\}=0$；若采用相反局部符号约定，整条关系同时变号。于是对 $k=F(E_Z)$，以及逐项可专门化的任意域上的 $Z$，
+$$ \{B(Z),Z\}=0\ \text{in }K(k;\mathbf G_m,E)\otimes\mathscr R. \tag{S5}$$
+无需援用 $SK_1(E)$ 的结构同构或 Galois 符号的单射。$S5$ 对位于 $O,S_s$ 等驯中心上方的非零形式参数都适用，条件是 (S2) 各实际值是单位；若极截面在专门化相遇，可先逐项检查相遇，而非沿用一般留数表。对本文所用 $Z=S_s+Q+h$，非零的形式分量同任一驯点不同，故交集条件成立。
+
+对 $n=p^k$ 的 Somekawa Galois 符号是 Kummer 杯与核限制，对同域两坐标有
+$$ \kappa_{\mathbf G_m,n}(B(Z))\cup \kappa_{E,n}(Z)=0\ \text{in }H^2(G_k,\mu_n\otimes_{\mathbf Z/n}E[n])\otimes\mathscr R. \tag{S6}$$
+模为 $E[n](1)$。在标记域 $F/K$ 上最初得到 $G_F$ 的等式，下降需实际投影或核限制，目标 $G_K$ 模仍为 $E[n](1)$。对原 $E_{17}$ 的比较沿 $\iota_\theta:E_1\to E_{17}$，$(x,y)\mapsto(\theta^2x,\theta^3y)$；在 $G_K$ 上须用 $\iota_\theta^{-1}\sigma\iota_\theta$ 运输几何表示。$\mathscr R$ 是外系数，在 $G_K$ 上取常值；外共轭同时改变 $w,v,J$。仅在确实已含 $E[n]$ 的局部域 $L$ 上可把 $H^2(L,\mu_n\otimes E[n])$ 用 local invariant 识别为 $E[n]$。在此之下，杯积给局部 Artin 作用在 $Z$ 的 $n$ 分点上的差，若反取互反映射，全部局部符号同时变号。Somekawa 原命题 1.5 的杯积归一亦见 Gazaki–Hiranouchi Def. 2.6，原始文献见下。
+
+在惰性 LT 塔取 $Q=P_j$，$L$ 同时含 $E[p^k],Q$，令 $h$ 是 $\widehat E(\mathfrak m_L)$ 中实际深非挠点。任取固定 $S\in E[2\delta]$。记 $B_S(X)=B(S+X)$；$S$ 在 $E(L)/p^k$ 中为零，因为在 $E[2\delta]$ 上 $p^k$ 可逆。故 (S6) 给 $\langle B_S(X),X\rangle=0$。其所有实际 Teich 角也逐项成立：令 $\Delta=\mu_{p^2-1}\subset\mathcal O_{K_p}^\times$，取
+$$ B_{S,\nu}(X)=|\Delta|^{-1}\sum_{a\in\Delta}\nu(a)^{-1} B(S+[a]X). \tag{S7}$$
+这是模 $p^k$ 单位 Kummer 类及其 $p$ 进外系数中的等式。对每个 $a$，$\kappa_E([a]X)=[a]\kappa_E(X)$：对任一形式分点 $Y$ 满足 $[p^k]Y=X$，$[a]Y$ 是 $[a]X$ 的分点，且 $[a]$ 在本 CM 完备底上与 Galois 交换。用目标 $E[p^k]$ 上的 $[a]^{-1}$ 去掉该因子，再乘外 $\nu(a)^{-1}$ 求和，给 $\langle B_{S,\nu}(X),X\rangle=0$。此法也用于相应好约化的 $p$ 进 CM 曲线。$S$ 在每一项均保持固定，$[a]$ 只作用形式变量及椭圆 Kummer 因子。记 $b=B_{S,\nu}(Q)$，$d(h)=B_{S,\nu}(Q+h)/B_{S,\nu}(Q)$，从两次 (S6) 严格相减得
+$$ \langle b,h\rangle=-\langle d(h),Q\rangle-\langle d(h),h\rangle. \tag{S8}$$
+适用全 Tate 及全部野层。若取 $H\subset\Delta$ 的中心 $(a-1)Q+h$，则原 (S6) 在该中心的第二个 Kummer 因子是 $(a-1)\kappa_E(Q)+\kappa_E(h)$，需随同 $a$ 平移；对 $a=1$ 直接保留深点。对于真正互补的角，$d(h)$ 在 torsion $Q$ 的配对通过 Artin 的 norm 作用于 $p^k$ 分点计算。这保留 $d(h)$ 的完整值。其一阶展开所见的是 $D\log B_{S,\nu}(Q)\log_E h$，和 Wiles 的线性项来自同一组系数；单由左边配对的极化并未消去右侧第一项。
+
+主来源：M. Somekawa, On Milnor K-groups attached to semi-Abelian varieties, K-Theory 4 (1990), 105–119, https://doi.org/10.1007/BF00533151 。E. Gazaki 与 T. Hiranouchi, Def. 2.6 的 Galois 符号及同一命题编号，https://numdam.org/item/10.5802/jtnb.1269.pdf 。
+
+
+原典核对范围：Gazaki–Hiranouchi, *Abelian geometric fundamental groups for curves over a p-adic field*, JTNB 35 (2023), 905–946，Def. 2.6（印刷909–910页）将同域Kummer杯及扩域核限制定义为Galois符号，并明确它经Somekawa曲线互反商分解。本文(S5)直接逐项使用该互反，(S6)只使用已核的分解性质，不需要该符号单射。Somekawa DOI页面未能取回正文，故不把其未读页码当额外输入。
