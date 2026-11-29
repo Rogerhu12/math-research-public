@@ -383,3 +383,5 @@
 - [R924：两真实等距开领间的整嵌入单位速肩（短过渡法球反例另文）](results/R924-an-embedded-unit-speed-connector-with-two-isometric-open-collars.md)
 
 - [R915 — 完整 R910 锥族的高度指标障碍与定性正间隙](results/R915-a-height-index-obstruction-for-the-entire-R910-cone-family.md)
+
+- [R929 — 同一匹配 Enneper 材料上的宽空间过渡、完整嵌入与真实自法球障碍](results/R929-broad-spatial-transitions-on-the-matched-Enneper-material.md)

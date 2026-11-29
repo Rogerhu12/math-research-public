@@ -1,0 +1,358 @@
+name: R920 embedded polar first connector and the remaining two material bridges
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-new-mechanism/computations/request-r920-complete-polar-first-connector-and-registered-remaining-world-20261129.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r920-embedded-polar-first-connector
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 345
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/results/R920-an-embedded-polar-connector-between-the-two-Enneper-pieces.md
+            /topics/visible-flex-new-mechanism/scripts/r920_true_polar_first_shoulder_and_all_material_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r920_entire_polar_shoulder_and_true_remaining_world.py
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r920-full-polar-connector-positive-disks-and-all-mixed-returns.md
+            /topics/visible-flex-new-mechanism/computations/r920-predecessor-R917-230-design-template-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/r917_actual_two_Enneper_rings_and_positive_amplitude_world.py
+            /topics/visible-flex-new-mechanism/computations/r917-three-real-shoulders-and-tilted-ring-schedule-20261129.json
+            /.github/workflows/visible-r917-two-Enneper-components-positive-cone-and-three-bridges-20261129.yml
+            /topics/visible-flex-new-mechanism/scripts/r917_tilted_annulus_and_exact_three_connector_material.py
+            /topics/visible-flex-new-mechanism/scripts/r917_directed_tilted_ring_and_complete_connector_bounds.py
+            /topics/visible-flex-new-mechanism/scripts/r917_two_Enneper_fields_and_three_registered_shoulders.py
+            /topics/visible-flex-new-mechanism/scripts/r917_three_registered_shoulders_all_true_rows_and_variations.py
+            /topics/visible-flex-new-mechanism/scripts/r917_positive_tilted_annulus_family_and_all_shoulder_controls.py
+            /topics/visible-flex-new-mechanism/scripts/r917_whole_four_grid_and_positive_phase_observations.py
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r917-three-complete-shoulders-and-two-Enneper-components.md
+            /topics/visible-flex-new-mechanism/results/R917-a-two-tangent-length-obstruction-and-a-longer-tilted-ring-connector.md
+            /topics/visible-flex-new-mechanism/computations/r917-unexecuted-R914-217-design-template-20261129.json
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r917-corrected-R914-stationary-and-active-diameter-text.md
+            /topics/visible-flex-new-mechanism/scripts/r914_actual_two_Enneper_rings_and_positive_amplitude_world.py
+            /topics/visible-flex-new-mechanism/computations/r914-three-real-shoulders-and-tilted-ring-schedule-20261129.json
+            /.github/workflows/visible-r914-two-Enneper-components-positive-cone-and-three-bridges-20261129.yml
+            /topics/visible-flex-new-mechanism/results/R914-a-tilted-isometric-Enneper-annulus-and-positive-cone-amplitudes.md
+            /topics/visible-flex-new-mechanism/results/R915-a-height-index-obstruction-for-the-entire-R910-cone-family.md
+            /topics/visible-flex-new-mechanism/scripts/r914_tilted_annulus_and_exact_three_connector_material.py
+            /topics/visible-flex-new-mechanism/scripts/r914_directed_tilted_ring_and_complete_connector_bounds.py
+            /topics/visible-flex-new-mechanism/scripts/r914_two_Enneper_fields_and_three_registered_shoulders.py
+            /topics/visible-flex-new-mechanism/scripts/r914_three_registered_shoulders_all_true_rows_and_variations.py
+            /topics/visible-flex-new-mechanism/scripts/r914_positive_tilted_annulus_family_and_all_shoulder_controls.py
+            /topics/visible-flex-new-mechanism/scripts/r914_whole_four_grid_and_positive_phase_observations.py
+            /topics/visible-flex-new-mechanism/scripts/r920_actual_complete_polar_cap_and_two_material_bridges.py
+            /topics/visible-flex-new-mechanism/computations/r920-four-grid-positive-log-phase-and-polar-disk-schedule-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r914-predecessor-R910-204-design-template-20261129.json
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r914-three-complete-shoulders-and-two-Enneper-components.md
+            /.github/workflows/visible-r920-entire-polar-connector-and-two-remaining-shoulders-20261129.yml
+            /topics/visible-flex-new-mechanism/scripts/r910_positive_clock_with_a_prescribed_exact_rational_mass.py
+            /topics/visible-flex-new-mechanism/computations/r910-unexecuted-199-source-template-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/r910_short_cone_material_with_the_exact_central_mass.py
+            /topics/visible-flex-new-mechanism/scripts/r910_complete_short_cone_with_its_true_rational_mass.py
+            /.github/workflows/visible-r910-complete-exact-central-mass-and-wider-stationary-shell-20261129.yml
+            /topics/visible-flex-new-mechanism/results/R910-a-short-flat-component-and-a-wider-complete-fixed-material.md
+            /topics/visible-flex-new-mechanism/scripts/r910_fixed_short_cone_and_complete_active_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r910_directed_core_cone_and_stationary_clearance.py
+            /topics/visible-flex-new-mechanism/scripts/r910_complete_short_cone_and_two_spatial_shoulders.py
+            /topics/visible-flex-new-mechanism/scripts/r910_widened_infinite_tail_with_released_controls.py
+            /topics/visible-flex-new-mechanism/scripts/r910_short_cone_material_and_both_registered_shoulder_families.py
+            /topics/visible-flex-new-mechanism/scripts/r910_all_new_material_and_warm_spatial_columns.py
+            /topics/visible-flex-new-mechanism/scripts/r910_entire_wider_stationary_shell_and_hard_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r910_complete_wider_stationary_partner_intervals.py
+            /topics/visible-flex-new-mechanism/scripts/r910_changed_closed_shell_and_all_mixed_contacts.py
+            /topics/visible-flex-new-mechanism/scripts/r910_four_registered_grids_and_complete_closed_shell.py
+            /topics/visible-flex-new-mechanism/scripts/r910_actual_complete_short_cone_and_wider_stationary_shell.py
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r910-complete-short-cone-active-bridges-and-wider-shell.md
+            /.github/workflows/visible-r910-complete-short-cone-and-wider-stationary-shell-20261129.yml
+            /topics/visible-flex-new-mechanism/results/R902-an-exact-outgoing-annulus-with-two-sided-clearance-to-the-marked-shell.md
+            /topics/visible-flex-new-mechanism/scripts/r902_registered_two_ramp_meridian_and_exact_primitive.py
+            /topics/visible-flex-new-mechanism/scripts/r902_complete_old_infinite_exterior.py
+            /topics/visible-flex-new-mechanism/scripts/r902_entire_circular_band_six_and_directed_reach.py
+            /topics/visible-flex-new-mechanism/scripts/r906_actual_R902_registered_target_cone_and_complete_shoulders.py
+            /topics/visible-flex-new-mechanism/scripts/r906_actual_R902_registered_worlds_on_the_new_stationary_body.py
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r906-two-ramp-R902-material-and-deeper-marked-shell.md
+            /.github/workflows/visible-r906-registered-R902-and-stationary-equatorial-band-20261129.yml
+            /topics/visible-flex-new-mechanism/results/R905-the-held-Enneper-disk-and-the-stationary-bottom-at-radius-0.12.md
+            /topics/visible-flex-new-mechanism/results/R906-a-stationary-equatorial-band-with-entire-active-bottom-clearance.md
+            /topics/visible-flex-new-mechanism/scripts/r906_equatorial_stationary_shell_and_all_hard_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r906_all_stationary_material_partner_intervals.py
+            /topics/visible-flex-new-mechanism/scripts/r906_whole_changed_closed_shell_and_ordered_contacts.py
+            /topics/visible-flex-new-mechanism/scripts/r906_exact_hard_data_and_new_stationary_clearance.py
+            /topics/visible-flex-new-mechanism/scripts/r906_four_material_grids_and_full_closed_shell_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r906_actual_R895_fields_on_the_new_stationary_body.py
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r906-actual-complete-R895-fields-on-the-deeper-world.md
+            /topics/visible-flex-new-mechanism/computations/r906-unexecuted-166-binding-R895-template-20261129.json
+            /.github/workflows/visible-r906-registered-R895-with-new-stationary-band-20261129.yml
+            /topics/visible-flex-new-mechanism/results/R895-a-right-hand-cone-strip-and-two-complete-unit-speed-shoulders.md
+            /topics/visible-flex-new-mechanism/scripts/r895_unit_speed_spatial_shoulders.py
+            /topics/visible-flex-new-mechanism/scripts/r895_refined_primitives_of_the_fixed_R877_material.py
+            /topics/visible-flex-new-mechanism/scripts/r895_refined_target_read_and_outgoing_cone.py
+            /topics/visible-flex-new-mechanism/scripts/r895_complete_positive_material_clock.py
+            /topics/visible-flex-new-mechanism/scripts/r895_single_positive_length_and_complete_rounded_shoulder.py
+            /topics/visible-flex-new-mechanism/scripts/r895_exact_meridian_length_and_unit_speed_bounds.py
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r895-an-entire-outgoing-shoulder-and-independent-interior-port-traces.md
+            /topics/visible-flex-new-mechanism/scripts/r895_rotational_outgoing_wing_and_released_material_cauchy_traces.py
+            /topics/visible-flex-new-mechanism/scripts/r895_continuous_all_angle_bounds_for_the_released_exterior.py
+            /topics/visible-flex-new-mechanism/scripts/r895_registered_shoulder_and_right_cone_world.py
+            /topics/visible-flex-new-mechanism/scripts/r895_two_registered_worlds_and_all_shape_columns.py
+            /topics/visible-flex-new-mechanism/scripts/r895_whole_right_strip_and_two_shoulder_physical_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r895_actual_retained_R893_originals_and_older_material_operands.py
+            /topics/visible-flex-new-mechanism/scripts/r895_actual_right_hand_cone_with_two_complete_spatial_shoulders.py
+            /topics/visible-flex-new-mechanism/scripts/r895_reopen_complete_R893_and_embedded_R884_originals.py
+            /topics/visible-flex-new-mechanism/computations/r895-whole-right-hand-strip-and-spatial-shoulder-schedule-20261129.json
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r895-complete-right-strip-and-all-shoulder-columns.md
+            /topics/visible-flex-new-mechanism/computations/request-r920-complete-polar-first-connector-and-registered-remaining-world-20261129.json
+            /.github/workflows/visible-r895-entire-right-strip-and-two-actual-shoulders-20261129.yml
+            /topics/visible-flex-new-mechanism/computations/r895-complete-R893-finite-material-and-stationary-world-provider-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r893-actual144-entire-static-shell-and-moving-material-return-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/r893_complete_directed_vertices_and_opposite_triangles.py
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r893-inner-material-distance-and-full-image-witnesses.md
+            /.github/workflows/visible-r859-completed-Enneper-material-clocks-20261129.yml
+            /.github/workflows/visible-r861-closed-Enneper-true-normal-geodesics-20261129.yml
+            /.github/workflows/visible-r864-actual-physical-harmonic-shell-20261129.yml
+            /.github/workflows/visible-r874-actual-central-material-and-exterior-20261129.yml
+            /.github/workflows/visible-r877-actual-two-arc-and-long-negative-shoulder-20261129.yml
+            /.github/workflows/visible-r879-positive-clock-and-complete-native-recovery-20261129.yml
+            /.github/workflows/visible-r879-two-completed-worlds-and-full-new-material-20261129.yml
+            /.github/workflows/visible-r884-full-cone-and-two-registered-shoulders-20261129.yml
+            /.github/workflows/visible-r893-complete-static-shoulder-and-active-material-20261129.yml
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/computations/r851-actual18-complete-natural-field-and-fixed-source-levels-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r857-actual29-complete-native-two-axes-and-whole-position-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r859-closed-Enneper-frozen-metric-second-clock-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r861-complete-normal-ray-realized-shell-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r864-actual-physical-harmonic-shell-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r874-actual-central-material-and-exterior-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r877-actual-two-arc-and-long-negative-shoulder-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r879-actual106-whole-positive-clock-original-return-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r879-completed-R861-R864-and-R877-true-material-provider-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r879-original-clock-failure-and-ancestor-receipts-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r879-registered-long-material-physical-harmonic-schedule-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r884-actual128-complete-four-grid-material-return-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r884-complete-positive-clock-and-two-retained-worlds-provider-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r884-marked-log-slope-full-cone-and-shoulder-schedule-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r893-complete-stationary-and-active-material-schedule-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r893-completed-r884-and-original-r879-active-provider-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r861-frozen-Enneper-normal-geodesics-and-physical-shell-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r864-actual-physical-harmonic-shell-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r874-actual-central-material-and-exterior-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r877-actual-two-arc-and-long-negative-shoulder-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r879-positive-clock-and-complete-native-recovery-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r879-two-completed-worlds-and-full-new-material-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r884-fully-marked-cone-and-two-actual-shoulders-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r893-complete-stationary-and-active-material-20261129.json
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r859-two-ended-clock-and-physical-closed-shell.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r861-complete-normal-ray-and-hard-mark-shooting.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r864-physical-harmonic-coordinate-and-marked-shell-continuation.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r874-first-material-turn-and-exterior-realization.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r877-original-strong-budget-and-new-fixed-turns.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r879-positive-clock-and-original-first-measurement.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r879-two-actual-worlds-on-one-registered-long-material.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r884-full-cone-and-two-real-shoulders.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r884-full-insertion-and-the-fixed-whole-shell-radius.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r884-logarithmic-vertical-speed-and-separated-marked-end-circle.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r884-uniform-whole-image-upper-bound-for-the-small-oval.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r893-full-marked-static-shoulder-and-continuous-partner-domain.md
+            /topics/visible-flex-new-mechanism/results/R851-a-large-Enneper-core-and-a-true-marked-closed-shell-with-fixed-material-refinement.md
+            /topics/visible-flex-new-mechanism/results/R858-continuous-ordered-normal-balls-across-the-two-Enneper-seams.md
+            /topics/visible-flex-new-mechanism/results/R859-a-positive-material-clock-on-all-characteristics-of-the-frozen-Enneper-shell.md
+            /topics/visible-flex-new-mechanism/results/R861-true-normal-geodesics-from-the-hard-Enneper-circle-and-one-scalar-circumference-equation.md
+            /topics/visible-flex-new-mechanism/results/R864-the-physical-harmonic-coordinate-and-one-marked-shell-eikonal-equation.md
+            /topics/visible-flex-new-mechanism/results/R874-four-isometric-C2-extensions-past-the-hard-rim-of-the-original-frozen-material.md
+            /topics/visible-flex-new-mechanism/results/R877-a-two-arc-curvature-budget-at-the-first-positive-Enneper-latitude.md
+            /topics/visible-flex-new-mechanism/results/R879-a-registered-extended-material-on-two-retained-nonaxisymmetric-Enneper-shells.md
+            /topics/visible-flex-new-mechanism/results/R884-a-full-marked-cone-transfer-and-two-complete-shoulders.md
+            /topics/visible-flex-new-mechanism/results/R893-a-larger-stationary-shoulder-and-whole-shell-diameter.md
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r734_true_dyadic_tail.py
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py
+            /topics/visible-flex-new-mechanism/scripts/r851_enneper_world_source.py
+            /topics/visible-flex-new-mechanism/scripts/r851_geometry_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r851_marked_closed_shell.py
+            /topics/visible-flex-new-mechanism/scripts/r851_native_paid_book.py
+            /topics/visible-flex-new-mechanism/scripts/r851_physical_ray_fillets.py
+            /topics/visible-flex-new-mechanism/scripts/r851_reference_arclength_material.py
+            /topics/visible-flex-new-mechanism/scripts/r851_true_outer_material_and_full_depth_basis.py
+            /topics/visible-flex-new-mechanism/scripts/r855_true_opposite_triangle_witness.py
+            /topics/visible-flex-new-mechanism/scripts/r857_complete_finite_shoulder_position_bounds.py
+            /topics/visible-flex-new-mechanism/scripts/r857_literal_shoulder_axis_and_bottom_pairs.py
+            /topics/visible-flex-new-mechanism/scripts/r858_book_and_completed_donor.py
+            /topics/visible-flex-new-mechanism/scripts/r858_continuous_ordered_normal_ball_blocks.py
+            /topics/visible-flex-new-mechanism/scripts/r858_frozen_metric_and_all_material_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r858_full_depth_trial_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r858_outer_positive_material_graph.py
+            /topics/visible-flex-new-mechanism/scripts/r858_receive_the_completed_Enneper_compact.py
+            /topics/visible-flex-new-mechanism/scripts/r858_shared_paid_Fourier_meridian_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r859_actual_frozen_Enneper_material_clock_continuation.py
+            /topics/visible-flex-new-mechanism/scripts/r859_canonical_numerical_Enneper_world.py
+            /topics/visible-flex-new-mechanism/scripts/r859_complete_existing_shell_geometry.py
+            /topics/visible-flex-new-mechanism/scripts/r859_completed_r858_scientific_operands.py
+            /topics/visible-flex-new-mechanism/scripts/r859_exact_completed_valley_on_both_real_bottom_planes.py
+            /topics/visible-flex-new-mechanism/scripts/r859_genuine_clock_Gram_and_shell_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py
+            /topics/visible-flex-new-mechanism/scripts/r859_positive_meridian_clocks.py
+            /topics/visible-flex-new-mechanism/scripts/r859_receive_original_r858_shared_operands.py
+            /topics/visible-flex-new-mechanism/scripts/r859_true_material_flow_measurement.py
+            /topics/visible-flex-new-mechanism/scripts/r859_two_ended_periodic_angular_transport.py
+            /topics/visible-flex-new-mechanism/scripts/r861_actual_complete_geodesic_Enneper_continuation.py
+            /topics/visible-flex-new-mechanism/scripts/r861_complete_normal_geodesic_shell_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r861_fixed_arclength_reference_and_error.py
+            /topics/visible-flex-new-mechanism/scripts/r861_full_hard_shell_chart.py
+            /topics/visible-flex-new-mechanism/scripts/r861_normal_ray_shoot.py
+            /topics/visible-flex-new-mechanism/scripts/r861_r864_complete_native_geometry_checkpoint.py
+            /topics/visible-flex-new-mechanism/scripts/r861_r864_restore_all_geometry_native_and_fees.py
+            /topics/visible-flex-new-mechanism/scripts/r861_read_completed_normal_geodesic_parent.py
+            /topics/visible-flex-new-mechanism/scripts/r861_true_spatial_normal_geodesic_connection.py
+            /topics/visible-flex-new-mechanism/scripts/r864_actual_fixed_label_inverse_and_six.py
+            /topics/visible-flex-new-mechanism/scripts/r864_actual_marked_harmonic_Enneper_continuation.py
+            /topics/visible-flex-new-mechanism/scripts/r864_clamped_physical_harmonic_pair.py
+            /topics/visible-flex-new-mechanism/scripts/r864_complete_physical_harmonic_shell_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r864_fixed_conformal_clock_and_radius.py
+            /topics/visible-flex-new-mechanism/scripts/r864_physical_elliptic_factor_and_shape_responses.py
+            /topics/visible-flex-new-mechanism/scripts/r864_physical_harmonic_Gram_and_twist.py
+            /topics/visible-flex-new-mechanism/scripts/r871_enneper_interval_equations.py
+            /topics/visible-flex-new-mechanism/scripts/r874_actual_first_turn_and_complete_central_material.py
+            /topics/visible-flex-new-mechanism/scripts/r874_certified_first_parabolic_circle.py
+            /topics/visible-flex-new-mechanism/scripts/r874_original_shoulder_coefficients.py
+            /topics/visible-flex-new-mechanism/scripts/r874_true_infinite_outer_meridian.py
+            /topics/visible-flex-new-mechanism/scripts/r874_whole_central_curvature_and_outer_rotational_collar.py
+            /topics/visible-flex-new-mechanism/scripts/r877_actual_marked_normal_budget_and_changed_material.py
+            /topics/visible-flex-new-mechanism/scripts/r877_receive_complete_original_r874_material.py
+            /topics/visible-flex-new-mechanism/scripts/r877_two_arc_and_long_negative_material.py
+            /topics/visible-flex-new-mechanism/scripts/r879_actual_recovered_positive_clock.py
+            /topics/visible-flex-new-mechanism/scripts/r879_actual_registered_long_material_closed_shell.py
+            /topics/visible-flex-new-mechanism/scripts/r879_positive_common_weight_Bernstein_clock.py
+            /topics/visible-flex-new-mechanism/scripts/r879_receive_two_geometric_endpoints_and_true_R877_material.py
+            /topics/visible-flex-new-mechanism/scripts/r879_registered_full_arclength_material.py
+            /topics/visible-flex-new-mechanism/scripts/r879_restore_complete_first_clock_failure.py
+            /topics/visible-flex-new-mechanism/scripts/r879_same_stiffness_new_radial_harmonic_load.py
+            /topics/visible-flex-new-mechanism/scripts/r879_true_conformal_material_reference.py
+            /topics/visible-flex-new-mechanism/scripts/r879_true_material_rows_and_complete_opposite_image.py
+            /topics/visible-flex-new-mechanism/scripts/r879_two_completed_physical_geometry_ledgers.py
+            /topics/visible-flex-new-mechanism/scripts/r884_actual_whole_transferred_cone_and_paired_shoulders.py
+            /topics/visible-flex-new-mechanism/scripts/r884_calibrated_periodic_source_and_whole_angle_port.py
+            /topics/visible-flex-new-mechanism/scripts/r884_certified_focus_and_both_marked_port_observers.py
+            /topics/visible-flex-new-mechanism/scripts/r884_complete_nonrotational_cone_and_all_six_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r884_exact_full_insertion_and_static_meridian_gate.py
+            /topics/visible-flex-new-mechanism/scripts/r884_four_actual_grids_and_all_closed_shape_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r884_inherited_and_new_material_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r884_log_transverse_speed_closed_port.py
+            /topics/visible-flex-new-mechanism/scripts/r884_receive_all_original_R879_operands_and_fees.py
+            /topics/visible-flex-new-mechanism/scripts/r884_two_full_shoulders_one_registered_position.py
+            /topics/visible-flex-new-mechanism/scripts/r884_verified_parent_operands_and_true_seam_height.py
+            /topics/visible-flex-new-mechanism/scripts/r884_whole_changed_shell_and_all_mixed_observations.py
+            /topics/visible-flex-new-mechanism/scripts/r893_actual_larger_static_shoulder_and_complete_active_world.py
+            /topics/visible-flex-new-mechanism/scripts/r893_complete_stationary_partner_intervals.py
+            /topics/visible-flex-new-mechanism/scripts/r893_exact_active_operands_on_the_new_closed_shell.py
+            /topics/visible-flex-new-mechanism/scripts/r893_four_charts_on_one_new_static_world.py
+            /topics/visible-flex-new-mechanism/scripts/r893_moving_and_stationary_ordered_geometry.py
+            /topics/visible-flex-new-mechanism/scripts/r893_receive_full_r884_native_and_all_retained_active_operands.py
+            /topics/visible-flex-new-mechanism/scripts/r893_stationary_full_marked_surface.py
+            /topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+            /topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Prepare the pinned flat artifact uploader
+        run: |
+          echo '7693f9c57c7218f8a1ccc561345af85be1dedd175cf5eb26c271b7519917a2f2  topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py' | sha256sum --check --strict
+          mkdir -p r920-polar-three-shoulder-state
+          python topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py bootstrap --receipt r920-polar-three-shoulder-state/native-upload-bootstrap.json
+      - name: Verify every bound Python source and transitive local import
+        run: |
+          echo '59b79ca8f5bd52ff942c5bf55c12d2c3dc508313cfbcead4cb4c3896bdb1662c  topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py' | sha256sum --check --strict
+          python topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py --request topics/visible-flex-new-mechanism/computations/request-r920-complete-polar-first-connector-and-registered-remaining-world-20261129.json --receipt r920-polar-three-shoulder-state/verified-python-source-bindings.json
+      - name: Install the scientific request's exact runtime for the native receivers
+        run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.17.0
+      - name: Receive the verified compact from the completed R851 metadata job
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r858_receive_the_completed_Enneper_compact.py
+          --request topics/visible-flex-new-mechanism/computations/request-r864-actual-physical-harmonic-shell-20261129.json
+      - name: Receive the completed R858 and R859 parent operands and both full cost ledgers
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r861_read_completed_normal_geodesic_parent.py
+          --request topics/visible-flex-new-mechanism/computations/request-r864-actual-physical-harmonic-shell-20261129.json
+      - name: Receive the complete R893 world and reopen its original R884 and R879 material sources
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r895_reopen_complete_R893_and_embedded_R884_originals.py
+          --provider topics/visible-flex-new-mechanism/computations/r895-complete-R893-finite-material-and-stationary-world-provider-20261129.json
+          --endpoint topics/visible-flex-new-mechanism/computations/r893-actual144-entire-static-shell-and-moving-material-return-20261129.json
+          --request topics/visible-flex-new-mechanism/computations/request-r893-complete-stationary-and-active-material-20261129.json
+          --out r920-polar-three-shoulder-state
+      - name: Pay the complete new fixed metric and measure the four full chart/grid combinations
+        id: science
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+          --request topics/visible-flex-new-mechanism/computations/request-r920-complete-polar-first-connector-and-registered-remaining-world-20261129.json
+          --lane R920-embedded-first-connector-and-two-bridges
+      - name: Preserve the native state, full ancestor archive, new operands and cost ledger
+        id: archive
+        if: ${{ always() && hashFiles('r920-polar-three-shoulder-state/native-upload-bootstrap.json') != '' }}
+        uses: ./.github/actions/visible-original-upload
+        with:
+          name: visible-r920-positive-tilted-three-bridges-${{ github.run_id }}-${{ github.run_attempt }}
+          path: r920-polar-three-shoulder-state/
+          retention-days: 30
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Preserve partial reception and administration on failure
+        if: ${{ failure() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: visible-r920-incomplete-receipt-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            r920-polar-three-shoulder-state/native-upload-bootstrap.json
+            r920-polar-three-shoulder-state/verified-python-source-bindings.json
+            r920-polar-three-shoulder-state/previous-natural/*/whole-transfer.json
+            r920-polar-three-shoulder-state/previous-natural/*/original-directory.json
+            r920-polar-three-shoulder-state/previous-natural/*/original-member-sha256.json
+            r920-polar-three-shoulder-state/previous-natural/*/complete-R893-receipt.json
+            r895-parent-r893.receiving/*.json
+            r895-parent-r893.receiving/*.jsonl
+            r895-original-administrative/previous-natural/*/*.json
+            r893-parent-r884.receiving/*.json
+            r893-parent-r884.receiving/*.jsonl
+            r920-polar-three-shoulder-state/*.json
+            r920-polar-three-shoulder-state/*.jsonl
+          retention-days: 30
+          include-hidden-files: true
+          if-no-files-found: warn
+      - name: Retain every generated scientific operand if the full native upload failed
+        if: ${{ always() && steps.science.outcome != 'skipped' && steps.archive.outcome == 'failure' }}
+        uses: ./.github/actions/visible-original-upload
+        with:
+          name: visible-r920-incomplete-scientific-operands-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            r920-polar-three-shoulder-state/units/
+            r920-polar-three-shoulder-state/*.json
+            r920-polar-three-shoulder-state/*.jsonl
+          retention-days: 30
+          include-hidden-files: true
+          if-no-files-found: warn
