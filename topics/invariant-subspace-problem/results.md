@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜degree2完整剩余四mean的两参数恢复及四真三次等价。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-three-mean-factors-and-two-parameter-four-original-cubics.md)：原Q−C三因子和已付Δ1/Δ2给准确双向恢复；所有新分母有原乘法来源，保两平方环境与全部旧单位像。四真Ci化为三个纯参数式及γ³−G，保物理输入，未执行联合消元。
+
 - **2026-11-29｜degree2第一原均值因子Δ1整零面闭。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-n-Z-plus-delta-T-plus-four-a-square-exclusion.md)：完整mean付款所有条件分母，真实外围三次返首一H3，真实邻点差返七次整数P；显示mod3余式及两步Euclid，最高次数保留后给QQ普通单位。全部代数根与厚度同排，未宣整个degree2为空。
 
 - **2026-11-29｜degree2第二原均值因子Δ2整零面闭。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-n-Z-plus-two-delta-T-plus-four-a-square-exclusion.md)：四mean误差精确运输，保a两号；四个真三次节点偏导含零点γ³项，显式−1536组合保全厚度返一次Qy，最终完整和式返2γ³。只排Δ2，未把条件参数化外推裸n4α面。
