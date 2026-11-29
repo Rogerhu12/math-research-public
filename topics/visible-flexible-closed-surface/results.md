@@ -7,6 +7,8 @@
 
 ## 新增结论
 
+- [R356：平方距离迹判定完整二jet接缝及定量稳定性](results/R356-squared-distance-traces-and-complete-two-jet-seam-matching.md)（已证明）：同实际f,p,K、h>0及n≠0时，ρ/ρ_s匹配确定整边六项物理迹；全谱ρ的C²、ρ_s的C¹误差给无指数的明确稳定界。近似Gram不替代实际K，闭合、非局部reach仍另付。
+
 - [R355：完整有限Smyth帽的全域度量、孤立reach与严格同g下降](results/R355-complete-finite-Smyth-caps-and-strict-metric-descent.md)（已证明）：两层完整C²实际盘含极点，精确整数连续消费者给Gram<6.067e−9/<5.868e−12，粗点下界大于细全域上界948倍；各自双侧reach≥.59/.63。桥及整个强闭族仍须各自付证。
 
 - [R354：原R21帽的全部早接收口与连续放置矩形](results/R354-all-earlier-R21-receiving-cuts-and-continuous-placement-boxes.md)（已证明）：任意s1∈[1.12,1.84]和13合法角点张成的有证矩形，完整原帽保W>.13097、K<8.592、尺寸及共同度量预算；两种实际三重配准均可用，桥另付。
