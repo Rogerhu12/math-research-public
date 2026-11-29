@@ -194,6 +194,71 @@ def proposals(small,states,target,span):
         if lp.success:yield lp.x[:-1]
 
 
+def fixed_material_sites(model,pointwise):
+    """Keep a fixed list of original material nodes for all subsequent charts."""
+    count=min(36,pointwise.size)
+    hot=np.argpartition(pointwise.ravel(),pointwise.size-count)[-count:]
+    ti=np.unique([np.argmin(abs(model.t-z)) for z in
+                  (0.,.04,.085,.115,.145,.18,.24,.34,.48,.65,.82,1.)])
+    ui=np.unique(np.rint(np.linspace(0,len(model.u)-1,9)).astype(int))
+    extra=(ti[:,None]*len(model.u)+ui[None,:]).ravel()
+    ids=np.unique(np.r_[hot,extra])
+    return np.unravel_index(ids,pointwise.shape)
+
+
+def fixed_material_probe(proj,stage,field,x,c,spans,modes,target,sites):
+    """Invert the true chart and independently re-evaluate the physical field."""
+    model=stage.common
+    it,iu=sites
+    T,W=model.t[it],model.u[iu]
+    L=proj.D[3];operator=proj.design.base.radial
+    def pairs(t,w):
+        basis=Basis(t,w,spans,modes,L,operator)
+        aa,bb=basis.split(c)
+        def paired(r,c,f):return np.einsum("ij,ij->i",r@c,f)
+        return (paired(basis.R,aa,basis.cos),paired(basis.Rt,aa,basis.cos),
+                L*paired(basis.R,aa,basis.cos_u),paired(basis.R,bb,basis.sin),
+                paired(basis.Rt,bb,basis.sin)/L,paired(basis.R,bb,basis.sin_u))
+    t,w=T.copy(),W.copy()
+    for _ in range(240):
+        a,_,_,b,_,_=pairs(t,w)
+        next_t=np.clip(T-a,0.,1.);next_w=np.clip(W-b,0.,np.pi/3)
+        delta=max(np.max(abs(next_t-t)),np.max(abs(next_w-w)))
+        t,w=next_t,next_w
+        if delta<1e-14:break
+    a,As,Aw,b,Bs,Bw=pairs(t,w)
+    error=float(max(np.max(abs(t+a-T)),np.max(abs(w+b-W))))
+    k=rational_jacobian(Basis(T,W,spans,modes,L,operator),c)
+    if error/max(1-k,1e-16)>4e-12:raise ArithmeticError(("Material inverse precision",error,k))
+    V0,U0=field[1][it,iu],field[2][it,iu]
+    if np.any(c):
+        vv=[];uu=[]
+        for start in range(0,len(t),6):
+            tx=t[start:start+6];wx=w[start:start+6];z=np.arange(len(tx))
+            keys=[set(cache) for cache in target.caches]
+            phys=proj.design.Field(stage.ports,proj.D,tx,wx,*stage.space)
+            V,U=[v.reshape(len(tx),len(wx),3)[z,z] for v in phys.jets(x,((1,0),(0,1)))]
+            vv.append(V);uu.append(U)
+            for cache,prior in zip(target.caches,keys):
+                for key in tuple(cache):
+                    if key not in prior:del cache[key]
+        V,U=np.concatenate(vv),np.concatenate(uu)
+    else:V,U=V0,U0
+    sx,pu=1+As,1+Bw
+    det=sx*pu-Aw*Bs
+    vn=(pu[:,None]*V-Bs[:,None]*U)/det[:,None]
+    un=(sx[:,None]*U-Aw[:,None]*V)/det[:,None]
+    g=stage.fixed[1][it];e,gg=g.T
+    def peak(v,u):
+        dot=lambda p,q:np.einsum("ij,ij->i",p,q)
+        a=dot(v,v)/e-1;b=dot(v,u)/np.sqrt(e*gg);d=dot(u,u)/gg-1
+        p=abs(a+d)/2+np.hypot((a-d)/2,b);j=np.argmax(p)
+        return dict(value=float(p[j]),t=float(T[j]),u=float(W[j]))
+    return dict(count=len(t),material_nodes_sha=proj.design.arrsha(np.column_stack((T,W))),
+                same_material_original=peak(V0,U0),same_material_current=peak(vn,un),
+                inverse_residual=error,posterior_coordinate_error=error/(1-k))
+
+
 def refine(proj,stage,x,steps,work,spans=12,modes=10):
     if stage.frozen is None or min(steps,spans,modes)<1:raise ValueError("Need a true frozen source")
     work=Path(work);work.mkdir(parents=True,exist_ok=False)
@@ -214,6 +279,7 @@ def refine(proj,stage,x,steps,work,spans=12,modes=10):
     common=design.arrsha(stage.fixed[1])
     obs=[state(t,c,target,actual=True) for t in small]
     large_obs=[state(t,c,target) for t in large]
+    canonical_sites=fixed_material_sites(stage.common,large_obs[1]["pointwise"])
     def save(i,method,cap):
         cert=rational_jacobian(small[0][0],c)
         if cert>=1:raise ArithmeticError("The global material map's bi-Lipschitz proof failed")
@@ -228,7 +294,9 @@ def refine(proj,stage,x,steps,work,spans=12,modes=10):
         row=dict(step=i,method=method,field_sha=frame["sha"],target_sha=tid,common_target_sha=common,
                  true_peaks=[o["peak"] for o in obs],true_shapes=[list(t[1].shape[:2]) for t in small],
                  full_grid_interpolated=[o["peak"] for o in large_obs],map_derivative_upper=cert,
-                 extra_exact_sites=cap)
+                 extra_exact_sites=cap,
+                 native_grid_convention="X and Y compared at corresponding physical sites",
+                 fixed_material=fixed_material_probe(proj,stage,large[1],x,c,spans,modes,target,canonical_sites))
         with (work/"steps.jsonl").open("ab") as fd:fd.write(proj.canonical(row)+b"\n")
         proj.emit("physical_two_coordinate_field",**row)
         return row
