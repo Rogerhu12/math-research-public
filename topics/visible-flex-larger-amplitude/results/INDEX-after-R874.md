@@ -155,3 +155,7 @@
 ## Run102 — 两个原实体的真实 Cartesian 内部改形
 
 [全交付](../computations/run102-physical-cartesian-response-tori-delivery.json)64575B/Git57c8d72c7f642daae23a995d51f93c1e3cbc2ec6，58科学和全保留/共享源、固定参数、workflow与61066B请求一同发布。真实三Cartesian分量C²紧支撑，时间因子固定F0；五响应的物理JVP/VJP、有限奇异值/法应力对照及全部真实Gram/II/法流/端域同场测。原两实体各18stage、3固定场17/33/65及独立1/1.5/2、207相21整网，共36/414/42，不删原科学。阶段各诊断独立返回，None显式守卫；不足不挡真实场测量。实际run/PID待返回，有限响应不代连续右逆。
+
+## R896 — 真实物理面积校准与两端固定的生成映射
+
+[完整证明](R896-global-weighted-area-calibration-and-a-two-rim-generating-map.md)11724B/Git125c03433fbb3a1acc30814a327078ee64086170。实际F_t+sΣχe_t面积为凸强制函数，固定目标超过所有原相位面积给唯一正坡根；同样改F0，新的g/D必须重付。两列/角CDF与显式生成函数同时固定两开放collar，Jac严格正；连续正密度的光滑代理给κ±²实际面积误差。真面积保持仍留剪切，完整λ±=r exp(±h)另测，未声称全g或法厚已完成。
