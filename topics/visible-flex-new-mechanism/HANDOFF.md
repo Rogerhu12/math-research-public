@@ -1,6 +1,6 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。** 会话 **Astra-new-mechanism-8cdb3418-20261128**。完整旧结论、原件、费用、失败与待办逐字存于[截至 R820 与上传失败的原交接](handoff-through-R820-and-original-upload-failure-before-complete-solvers-20261129.md)、[截至 R806 的原交接](handoff-through-R806-before-current-frontiers-index-20261129.md)、[截至 R778 完整终态](handoff-through-R778-terminal-before-extended-controls-20261129.md)、[截至 R809 源与原续点](handoff-through-R809-sources-before-original-warm-repair-20261129.md)、[截至 R814 交接](handoff-through-R814-before-paid23-and-paid79-20261129.md)及原归档链。旧 open 仍有效；不重做已登记科学。
+**进行中，未完成。** 会话 **Astra-new-mechanism-8cdb3418-20261128**。完整旧结论、原件、费用、失败与待办逐字存于[截至真实父求解器前交接](handoff-through-native-upload-verification-before-real-parent-solvers-20261129.md)、[截至 R820 与上传失败的原交接](handoff-through-R820-and-original-upload-failure-before-complete-solvers-20261129.md)、[截至 R806 的原交接](handoff-through-R806-before-current-frontiers-index-20261129.md)、[截至 R778 完整终态](handoff-through-R778-terminal-before-extended-controls-20261129.md)、[截至 R809 源与原续点](handoff-through-R809-sources-before-original-warm-repair-20261129.md)、[截至 R814 交接](handoff-through-R814-before-paid23-and-paid79-20261129.md)及原归档链。旧 open 仍有效；不重做已登记科学。
 
 ## 授权、硬规则与实际同步
 
@@ -26,22 +26,12 @@ H<10KB/open<30KB/单md<100KB/题<200MB（02:20整棵题树4057件/115226136B，�
 | R779 | run46207695853/job141174072759于02:25:40自然failure；原两donor已完整恢复，科学step失败，上传未收尾，artifact空。02:28首次log Azure BlobNotFound，未得新科学原件；不冒称恢复，也不盲重付失联新科学。原12接受/12谱/1082列和未付Householder[305640,306720)保。 |
 | 已终态旧排程 | R791/R792/R782全层失败，R786三阶包围含0且无next，均不重跑；原件、所有祖费、失效或退役对象和结论边界见旧交接与已发原件记录。 |
 
-## 现有论证与未完目标
+## 现有论证、实际源与未完目标
 
-已实际发表 R794/795/797/798/800/801/802/803/804/805/806/808/810/811纸/812/813/814/815/816及R789硬端补稿。保留各原条件：周向Gram不足三Gram、局部帽不足中央匹配、选材曲线不足固定g运动、有限角压缩不足全无限角逆。仍需真正非零中央根、宏观有限角闭壳和整族连续法管。
+R811十科学源已实推3e62d82e…；R818、R820、R819、R823完整限定结论及各源已实际发表。R825完整新输入17件与110来源已根及独立全文/哈希审过，真实父为R809原27接受667q，待源码/真实请求依次推。R817七源、R822/R824/R826/R828全文亦已根与独立审过，待逐结论实际推；R821/R827完整新源与R829/R830最终稿的根审仍待。精确最终blob、已审边界和实际状态见[可恢复索引](notes/2026-11-29-unpublished-source-index.md)。
 
-R818单真腔高角图域逆已双审发表；R820强权真材料流也已双审发表；R817七源已全审待真推；R822真光学条带与R824新角谱门亦已独审并根读。R819/823/825完整实际设计输入正组装，必须保同一真实实体六迹转入差、全三Gram、真实两帽以及所有物理门。R826半无限单腔逆已根+terminal全审；R828全帽先验与有限核/闭值域已terminal审、根待读，余核与硬端经典迹/中央仍开。未发表精确blob/源审边界见[可恢复字节索引](notes/2026-11-29-unpublished-source-index.md)。
+R828只给同一真帽先验、有限核/闭值域和附有限对偶项的弱存在。经典硬端全角正则、中央真正非零根、宏观有限角闭壳与整族连续法管仍未完成。弱图中允许的低迹不自动满足经典硬盘。任何已发表限定结论都不授本题完成门。
 
-旧已审R807与R793相位桥均已实际发表；原适用边界不变。完成门仍未过。
+180000原平目录文件及44隐藏文件真实上传/全部ZIP逐字回读通过（run46219561528，ad150191…）。后继使用已验固定helper并保原路径与所有物件；这不恢复R799失联paid109数组。R765/R805原metadata作业均03:27:05自然全完，全native/所有祖费用/原成员索引已接，逐点续工单和R811真父绑定继续。
 
-行政上传修复及原三blob校验已实推67efa405…，180000原文件全ZIP逐字往返已自然完整成功，原收据本提交保留；科学对象原路径与字节不变，无第二份庞大容器。R799失联新原件仍不得冒称取回或重付。
-
-R811 [十个完整科学源与真实父件合同](notes/2026-11-29-r811-complete-sources-and-real-parent-contract.md)已完成根全文/哈希及独立审查并发表：同一C²位置全部六迹、两实际位置各两格、659/3251完整列/全谱及真实物理门均保留；τ=0准确继承原q/J，图不可用时不捏造新方向。真实R805自然原件齐备后再触发正式请求。
-
-行政上传[180000 件原字节实际往返](notes/2026-11-29-native-flat-upload-180000-returned-all-original-bytes.md)已自然全成功：180001成员、180000文件及44点文件逐名/长度/SHA和独立原字节全一致，官方ZIP 41791008B/cb9d62e5…；科学评估零。旧R799失联新数组仍未恢复。R765 paid35与R805首接受均已全作业成功返回，原费接收/准确续接继续；完成门未过。
-
-R765 paid35和R805首接受的完整作业/上传均自然结束后，只接其原terminal/continuation/identity、所有祖cost及整个ZIP成员索引。两纯metadata源已根全文/哈希核验，原provider、完成时刻和强ETag均单独检查；不取旧日志、不运行科学、不把provider digest冒作整个ZIP重新哈希。原科学准确续接和R811真实父绑定随后进行。
-
-R819 [真实诱导度量的设计路径](results/R819-fixed-material-design-homotopy-from-the-true-induced-metric.md)及两完整源已根与独立审查并发表：保全部Cholesky系数一阶导、三世界curl、同一位置六迹和两帽实际过渡。λ改变材料，仅用于选材；λ=1之后须固定同一个g再精化，不能把设计曲线当物理等距族。有限角资格仍未过。
-
-R823 [真实子午线上的三世界闭合](results/R823-convex-three-component-world-closure-on-the-true-meridians.md)与两完整源已根/terminal审并发表：真正径权凸势、同一周期三维偏置及唯一物质原函数保全部径/角导和非零位移余项；全圈图失败回到完整未消元空间。已修正冻结非零偏置时随真实X变化的导数，完整新物理列仍保留；未授非零等距根。
+R809[原27接受完整原位续源](notes/2026-11-29-r809-original-paid27-full-material-continuation.md)已根与finite审并发表，保27076原成员、27361单位、8060列、28谱、264真双网格及2374.814870222006原科学秒。97绑定全核、原90科学项不变；next为原零混合未付work，不能换成末接受667q。全部原native与费用索引同推，2400秒真实请求随后最后发；独立eta=.1498332641/curvature64.1301324，未过门。
