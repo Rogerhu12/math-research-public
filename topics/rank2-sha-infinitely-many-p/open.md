@@ -174,3 +174,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R1077§14：同一固定非零全对数返回原U盘的完整π迹
 
 用真正O正规化乘性原函数A_q及完整π范数，固定全log精确成为原U盘的Σ_{P∈E[π]}∫qf_hω；十八个联合边界以真推前整合。带q的积分与原T⁴单槽尚需比较。 [同编号全文](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。
+
+### R1077§15：二阶与七阶联合平移的三个确切有限角色
+
+真实4层加性Fourier与7层Jacobi展开只留原源及两个导子2κ的相逆三次角色；完整常数与下降核均核。后两者对应K上63d²、63d⁴，不能借原Q曲线的坏条件删除。 [同编号全文](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。
