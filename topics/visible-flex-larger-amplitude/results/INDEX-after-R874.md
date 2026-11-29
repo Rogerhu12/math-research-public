@@ -53,3 +53,7 @@
 - **Run64 原host终态**：[完整记录](../notes/2026-11-29-run64-original-continuation-host-terminal-and-return-scope.json)，46200361420/1 job141150940058于05:16:18Z cancelled；原PID3466退出未知，科学step仍in_progress/null。最先tube design3的完整stage也未返回，其后tube/released及两末全缺，仅summary/checkpoint/events三件整身份，不含可恢复场坐标。原Run44 released标量身份不补本次结果；全部源参/预算责任保留。
 
 - **Run62 原host终态**：[完整记录](../notes/2026-11-29-run62-original-continuation-host-terminal-and-return-scope.json)，46201508355/1 job141154525712于05:30:14Z cancelled；PID2540退出未知，原科学step仍in_progress/null。0–15的16stage与16独立transfer加summary，共33完整文件身份；16/17及其transfer和三末均未返回。transfer的整身份不提供未公开数值极值、坐标或mesh；完整原源参/预算/真规则读已保，不以其他run填缺。
+
+## R880：真实强负K肩的角预算与局部全经门
+
+[证明](R880-strong-concave-shoulder-exhausts-the-protected-cone-and-a-complete-local-gate.md)及[完整重构源](../scripts/resume_20261126/r880_strong_concave_single_turn_and_opposed_caps.py)。改变固定初g/角截面后，半肩累积特征角>1而全径宽<1.954，R879原保护锥确在中缝前耗尽；新初面D<12.07/reach.364，全部帽/刚端子集全相reach.364、原弦非扩、握5.04、whole-image held>2.44、开放平面标识保。正宽局部全经门三Gram真精确，但它把非零曲率送进平中央的闭方向直母线，发展性迫周期直线不可能；不能据局部精确冻结完整中央。R884另排全部斜母线，该具体输入未完成。
