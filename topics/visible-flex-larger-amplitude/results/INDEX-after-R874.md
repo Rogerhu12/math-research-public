@@ -119,3 +119,7 @@
 ## Run100：双真实物理模型以完整边界响应改变形状
 
 [完整交付](../computations/run100-screened-physical-two-rim-tori-delivery.json)56942B/Git7bdb1f4422a6d24693594081660189434645230a；53科学完整源闭包，两原96/99模型各保18阶段、三固定17/33/65与两组独立三层、207相21网，共36/414相42整网。真正E_0/E_1/E_4、μ0导数M与面积进入物理LSMR，实际Cartesian JVP/VJP同时对Ft和共享F0；M用两个全周期零边Poisson伴随。保全原Gram/II/法对及98材料diffeo和全过渡。独立primal/dual、同标号canonical harmonic products与真实注册前后不变量差分别返；未借有限矩匹配冒全域证明。末网实返与宏观证书独立，所有eq.rel对照错保存在且不拦真实终态。旧55482B包未启动，完整身份已留。
+
+## R892 — 实际 Cartesian C² 响应校准与整像费用
+
+[完整证明](R892-compact-Cartesian-response-calibration-and-whole-image-costs.md)11515B/Git99477416ce82b32a5352dd70da365359d7719bbe。连续核Gram有实际正下界时可用真C² Cartesian紧支撑方向构造有费用右逆；统一全相收缩条件才给同一个连续校准分支。完整已嵌入基场的近/远法弦、held和含反射全E3损失均显式支付，W0=0的D/握保持与另改初场分清。当前条件未全验、全唇未成功；102实际执行相应内部改形。
