@@ -398,3 +398,7 @@ R761末段原费用用语定点更正为wall880.705914869秒和原累计science 
 ## 2026-11-29 00:13:55 UTC｜R785 重构真非线性帽与完整普通接合
 
 **R785 可恢复版已装订。** [真半无穷非线性投影帽与全部未投影余项](results/R785-nonlinear-deep-cap-with-all-retained-modes-and-full-angular-remainder.md)明确是新内容身份；原逐字稿失存不冒恢复。R734真实整胞常数、低模真实有号幅与高模稳定入口、连续六项位置导数、两阶普通补偿及全角深尾界均保；两代理交审且根核正文与全部SHA。九依赖随正文发布，原受限八姿态求解不派；由R792继续真正全形状、全部三Gram和整壳。
+
+## 2026-11-29 00:15:38 UTC｜R792 全闭圈形状与真双帽源先发布
+
+**R792 全形状首包已装订。** [七速度、完整三Gram及真帽有序姿态](results/R792-closed-ring-shape-registration-with-all-rigid-speeds-and-true-cap-holonomy.md)和[真实范围](notes/2026-11-28-r792-complete-registered-ring-shape-and-cap-pose-scope.md)已根核；另一代理逐源交审，61路径SHA全部吻合。完整85/319/859列、原两有号目标、所有三Gram/双深帽、两尺度全方向及全部QR/SVD均保留；固定原E与单一Hermite实体/相位，连续误差另闭。源先发，2400秒请求随后最后推；未执行前无新拟合或整壳结果。

@@ -1,0 +1,25 @@
+{
+  "run_id": "46205389102",
+  "staged_branch": "astra-8cdb3418-r785-recovered-cap-sources",
+  "started_at": "2026-11-29 00:14:10 UTC",
+  "scientific_evaluations": 0,
+  "rounds": [
+    {
+      "before": "a454f9c19a1f3841f7cda1d0fe4f5386ca095b3a",
+      "after_actual_pull": "c37583818ff17844723913f526f4e15137169db9",
+      "public_utc": "2026-11-29 00:14:17 UTC",
+      "public_readme_blobs": {
+        "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+        "topics/visible-flex-new-mechanism/README.md": "d0432faff569c8e9af7ed4809847e12880976c11"
+      },
+      "private_after_actual_pull": "31dc2c243c1036bc59d9ac28ba68866907625656",
+      "private_utc": "2026-11-29 00:14:18 UTC",
+      "private_root_blob": "1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a",
+      "queue_current_session_ongoing": true
+    }
+  ],
+  "pushed": true,
+  "staged_commit": "a454f9c19a1f3841f7cda1d0fe4f5386ca095b3a",
+  "pushed_commit": "0f35c8ff25110d68db733e2a276138416583e25c",
+  "completed_at": "2026-11-29 00:14:20 UTC"
+}

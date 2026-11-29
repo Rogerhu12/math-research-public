@@ -37,3 +37,5 @@ R728的paid27完整TSQR根、R710原237/736因子、R711/R643原固定g、R717�
 闭连通M、全t C²嵌入连续族、同一个固定g、固定握持开集直径≥.2D、不做对齐的整像dH≥.3D、全t reach≥.03D；D=diam F0(M)。全点全时相对metric≤1e−6后，同g/同参数时间范围自然加密至机器或求解容差，交付实际多t网格并诚实说明严格存在差距；之后追.5D或严格存在。足够小局部IFT、有限阶形式校正、有限格metric、单个刚帽或单一姿态均不能替代这些门。单一合格有限角壳可用已证材料共轭构族，不能把整壳刚旋当见证。子问题完成继续下个实际未完项，时长/阶段论文/输入缺口均不收尾。
 
 **R785 可恢复版已装订。** [真半无穷非线性投影帽与全部未投影余项](results/R785-nonlinear-deep-cap-with-all-retained-modes-and-full-angular-remainder.md)明确是新内容身份；原逐字稿失存不冒恢复。R734真实整胞常数、低模真实有号幅与高模稳定入口、连续六项位置导数、两阶普通补偿及全角深尾界均保；两代理交审且根核正文与全部SHA。九依赖随正文发布，原受限八姿态求解不派；由R792继续真正全形状、全部三Gram和整壳。
+
+**R792 全形状首包已装订。** [七速度、完整三Gram及真帽有序姿态](results/R792-closed-ring-shape-registration-with-all-rigid-speeds-and-true-cap-holonomy.md)和[真实范围](notes/2026-11-28-r792-complete-registered-ring-shape-and-cap-pose-scope.md)已根核；另一代理逐源交审，61路径SHA全部吻合。完整85/319/859列、原两有号目标、所有三Gram/双深帽、两尺度全方向及全部QR/SVD均保留；固定原E与单一Hermite实体/相位，连续误差另闭。源先发，2400秒请求随后最后推；未执行前无新拟合或整壳结果。
