@@ -1,22 +1,24 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "utc": "2026-11-29 18:22:40 UTC",
-  "purpose": "Select actual five physical coordinates within the newly certified complete R21 cap at scales .8 through .9, and continue the true native segment before freezing each target",
-  "cap_box": {
-    "lambda": [
-      0.8,
-      0.9
-    ],
-    "height": [
-      -0.228,
-      0.1
-    ],
-    "radius": 0.115
-  },
-  "curvature_certificate_run": 46293421461,
-  "curvature_certificate_job": 141441917714,
-  "full_original_tail_recomputed": false,
-  "actual_whole_fine_donor": "5db6aaf166a1e43c03b1afde8d0e62847ca426b552fdb4a8ddf53a554fd67d90",
-  "all_angle_spectrum_samples": 16384,
-  "independent_physical_starts": 2
+  "purpose": "New physical receiving caps with whole certified curvature at scales .74-.80, and longer native bridges beyond the prior artificial .78 bound. Solve both selected independent actual starts.",
+  "capCurvatureRun": 46302148370,
+  "capReceipt": "2582d610f7216057188d39c5039c11524dfe020e2d814644513b3d1941566734",
+  "scale": [
+    0.74,
+    0.8
+  ],
+  "heights": [
+    -0.14,
+    0.165
+  ],
+  "radius": 0.113,
+  "physicalLength": [
+    0.75,
+    1.06
+  ],
+  "fineCandidates": 8,
+  "solve": 2,
+  "allSelected": true,
+  "source": "dbd348c5fc04cff90fd8508dde19f8411d1fe404",
+  "guards": "Immutable endpoint six jets, actual native warm-backtracking, finite diagnostics and real geometric acceptance remain active."
 }
