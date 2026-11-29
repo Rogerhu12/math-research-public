@@ -169,3 +169,5 @@ CHR/PH2/PH2W/MGC2/KNJ/MIXQ/CS2/CPA2已成完整tail/metric/cap D²及receiver保
 TRC/HFI局部、Laurent闭二形与有限angular-II旋转球面刚性仅封掉对应新构造，不是最终族。同态全core/两侧B/C/Cmean/ν/height/phase/normalizer/Robin/腰，原CℱB和PH⁻¹各列、qν−Z≤.005、全C0与γA0/H8193、完整tame/可求和迭代、全部period/holonomy/单world/双cap及最后一次冻结仍遵第1、7节和README，未真完成不停。
 
 **R150-C129**：全同解low/high/mean径向返回<.00545226，真实129传递距I<.005483、逆<1.00552；保所有high切口/根端/ordinary列，真正余body/外帽条件仍待。
+
+**R150-AROOT**：完整负核解析strip>.0014，ordinary root strip .00056；同真实解延至r*+1.8e−7，raw C0<7.44e−5。点态signed Dini与完整角向majorant已付，长正侧BVP仍待。

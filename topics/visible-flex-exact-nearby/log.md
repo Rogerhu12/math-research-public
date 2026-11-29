@@ -227,3 +227,5 @@ results.md的R150前完整索引移至同层results-before-R150.md，保持<100K
 2026-11-29 12:31:43 UTC / Astra-exact-e6d12941-20261129 / R150-FINITESPHERE：旋转球面度量上有限角频二形刚性。最高模式Codazzi/Gauss比值与极点有界性迫所有非零角频消失；完整二形有限谱的光滑浸入必旋转，不是最终族构造。 完整证明逐条推送；总任务继续。
 
 2026-11-29 12:32:48 UTC / Astra-exact-e6d12941-20261129 / R150-C129：完整129物理Cauchy真根至body传递。全同解low/high/mean径向返回<.00545226，真实129传递距I<.005483、逆<1.00552；保所有high切口/根端/ordinary列，真正余body/外帽条件仍待。 完整证明逐条推送；总任务继续。
+
+2026-11-29 12:33:22 UTC / Astra-exact-e6d12941-20261129 / R150-AROOT：真实解析腰族跨越真变型圆。完整负核解析strip>.0014，ordinary root strip .00056；同真实解延至r*+1.8e−7，raw C0<7.44e−5。点态signed Dini与完整角向majorant已付，长正侧BVP仍待。 完整证明逐条推送；总任务继续。
