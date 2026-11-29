@@ -115,6 +115,11 @@ def main(o):
         except json.JSONDecodeError:continue
         if q.get("stage")=="accepted-full-field":accepted.append(q)
     if proc.wait():raise subprocess.CalledProcessError(proc.returncode,command)
+    if o.material:
+        old=Path(accepted[-1]["state"]) if accepted else actual["overlay"]
+        if accepted:peak=accepted[-1]["peak"]
+        else:peak=json.loads((stage/"initial-global.json").read_text())["allKnots"]["wholeAndSeam"][-1]["peak"]
+        py("3f95_strong_99958_material",*prefix,actual["core"],old,work/"new-material.json","--baseline",peak)
     if o.geometry and accepted:
         fr=work/"frenet.json"
         if not fr.exists():run(["node",S/"3f95_strong_material_frenet.cjs",fr])
@@ -125,5 +130,5 @@ if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("work",type=Path)
     p.add_argument("--checkpoint",type=Path,action="append",default=[])
     p.add_argument("--legacy-source",type=Path,help="Archived efc44bdf original curvature solver when this script runs from a git archive")
-    p.add_argument("--new-literal",action="store_true");p.add_argument("--geometry",action="store_true");p.add_argument("--steps",type=int,default=5)
+    p.add_argument("--new-literal",action="store_true");p.add_argument("--material",action="store_true");p.add_argument("--geometry",action="store_true");p.add_argument("--steps",type=int,default=5)
     main(p.parse_args())
