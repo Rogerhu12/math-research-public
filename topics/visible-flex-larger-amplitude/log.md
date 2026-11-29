@@ -41,3 +41,9 @@ Run120原完整8358B终态已核官方三job及全部全文：13/18报告、10�
 仅在runner本地对六旧open/四JSON的原大小/SHA/Git、固定公开main同路径与全部当前literal引用作完整只读审计；源/证明/数据/参数全不改。修复只针对误套API大小限制的本地校验，不扩大API取体。全部匹配不豁免，临时整报告待root核后在具体维护条目全文刊。
 
 本条公共Actions真实CLI pull于2026-11-29T21:20:13.019355+00:00至999a83edbb2705aad97fbb46a417611ac0584935后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 publication51-original-failure-diagnostic — Astra-larger-e4e2a2bf-20261126
+
+51官方46312947036/job141503272899失败且尚无首维护receipt和125正式request入main。全部六旧open/两JSON仍原件；不猜实际失败原因，先取得原整日志大小/身份后整读修复。125/128预算与prepared源参保持，继续正式启动。
+
+本条公共Actions真实CLI pull于2026-11-29T21:39:10.128115+00:00至2fd481cd11dae0a127125b660915b32725f990e3后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
