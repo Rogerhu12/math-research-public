@@ -1,14 +1,14 @@
 {
-  "message": "ISP: exclude the full degree-two T-zero boundary using the corrected original C scaling",
-  "parentCommit": "713311f3a5f7da842a7e5963af46914d67e76edb",
+  "message": "ISP: pay the degree-two peripheral cubic sum head by an explicit original unit certificate",
+  "parentCommit": "fab1d5d0812df1b7702c9f7c3a03ce9e15666303",
   "rulesGitBlobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
   },
   "allowedPaths": [
-    "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-difference-mean-T-nonzero.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-zero-degree-two-T-unit-corrected-source-3385-8542.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-zero-degree-two-T-unit-corrected-source-3385-8542.md",
+    "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-peripheral-cubic-sum-head-unit.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-zero-degree-two-peripheral-sum-head-3390-8542.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-zero-degree-two-peripheral-sum-head-3390-8542.md",
     "topics/invariant-subspace-problem/HANDOFF.md",
     "topics/invariant-subspace-problem/open.md",
     "topics/invariant-subspace-problem/results.md",

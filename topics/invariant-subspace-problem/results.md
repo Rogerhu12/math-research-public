@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜degree2外围三次总头S6及h+2πZ为原单位。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-peripheral-cubic-sum-head-unit.md)：只用旧ℒ/权/δ，原I+αB/δ与真CC+CD在S6零面给已付单位；QK/QT显式差商完整返回，保所有厚度，不依新K/T或h单位，不作代理模型排空。
+
 - **2026-11-29｜degree2的T整零面由正确原尺度排除，附付J。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-difference-mean-T-nonzero.md)：Γ明确保原C因子3和I/B误差，四真Ci两差给精确CRT；平方零分量以27常数提升，另一分量两新整数多项式以完整mod5两步及最高degree付款。T及J单位，不依ℒ/𝒦排除作T证；旧错误链继续撤回。
 
 - **2026-11-29｜三邻m0的真实最高式、平方零jet与两种接触阶。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-moment-physical-contact-orders.md)：原P全展开为𝒵ℋ+𝒟²ℬ，ℋ0/ℬ0明确付款，六阶有限几何级数保x²修正；仅在几何剩余域上由非零真五次式得接触(1,2)/(2,4)。保∞/特殊更高R自接触与全部16系数，不宣分支排空或有限长度。
