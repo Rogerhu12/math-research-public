@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜已证明：unit211同一a=h=0、t单位图的L=2X+t整面为空，且U=A1+2cs为单位。** [完整原N1和普通整数返回](results/R150-appendix-unit211-h-zero-a-zero-complete-original-N1-L-unit-and-U-recovery.md)：真4mean给S2/R2/V2普通来源及完整η恢复，PB/EB为同点小式；FN/FP所有误差与真正N(g0,ε)=E0/2保留。新增完整N1给(η+3)p+2ηt，不反η+3的正幂消头再以显示F/G/H/K/J整数链返−115245567。全η根/重根及零头厚度保，结合Θ/J付U；PC/NC/NV与原物理仍保，整a0未闭，无数学执行。
+
 - **2026-11-29｜已证明：三邻非零矩AB零边轨道的共同邻点c=1整面为空。** [完整四mean与原D三来源](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-AB-zero-common-neighbor-unit-weight-exclusion.md)：真Q2/EC/ED先给H/M恢复；t1面以2d²−1、3d²−1普通返1。原两点矩基W=kV+ℓS给D1−kD2=−HJ，先排完整H0，再付d+1/k/ℓ/μ/d−1并恢复s=(d−2)(d+1)μ及Q=(4−d²)μ²/2；尚未删去的原EC准确为−d³R(d−2)μ²/[4(d−1)]，全因子已付。保全部厚度、未选根、不套AD0；与3585合付本图γ(c)，一般AB0未闭，无数学执行。
 
 - **2026-11-29｜已证明：四邻两类可约权族的线因子值为单位，并排除自极四阶及以上接触整面。** [两可约权族的原双向邻值和接触限制](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-two-reducible-weight-families-original-neighbor-quadratics-and-contact-bound.md)：显示gradient/Ew普通常数给(L(U),Q(U))=1，原五次六系数/列左逆再付L(U)。两等权对及两半权分别得完整首一h²模型、误差乘子与四原unit像；仅呈示节点邻值部分。原最高式经monic5真free环境取消物理参数，得F5|R3³与Q10=−x⁶B4/c；≥4接触上R1³=0与原系数单位理想的五次展开返1。保二/三阶、全部根/∞/厚度、其余原mean/H/C和秩；无数学执行。
