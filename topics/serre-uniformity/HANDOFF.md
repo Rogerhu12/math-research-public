@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：15f764d79b7e08c9f842a738128d9426f138df08**（2026-11-29T09:37:51Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：cae5c891b76ec65b157ee6f0f925979a08fe0d92**（2026-11-29T09:40:45Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 CLI正常；03:51Z中断/04:45:20Z逾期及06:58Z短断回执沿归档。08时满盘修复后运行环境重置清了临时objects；08:26Z新blob:none完整历史partial clone已复原本卷.git/objects，不再依赖临时卷。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-fixed-cover-carry.md)、[最新open前态](open-archive-2026-11-29-before-fixed-cover-carry.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-Hermite-adjoint.md)、[最新open前态](open-archive-2026-11-29-before-Hermite-adjoint.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -42,13 +42,13 @@ R1347原CM三挠迹把2δe/v、16ve+4δ²K₄分别化为−9δ²(v²)^N[zᴺ]WY
 
 [R1348](results/R1348-original-fixed-cover-second-Picard-primitive-and-fourth-reader.md)：原e0恰存在唯一G=YX²R、极p−4、6T(T+4)R′+(7T+16)R=P/8。原F₁²先保κ₁Xᵖ，第二原函数J₂=κ₁XᵖF₂+ZC，3(T+16)C′+3C/2=B。原H=δF₁/2+(2Y/X)ᵖ和全部低行给K₄=−δ²[T²ᴺ⁺¹](T+16)^(m+1)AC/128；只付准确二次读数，非零仍待。
 
-[R1350](results/R1350-original-common-half-grid-Cauchy-reader-and-endpoint-forcing.md)：R1347两原卷积化为同A_j的ΣA_j/(2j+1)与ΣA_jh(j)，外因子均已付。h为完整正半格Cauchy，P(0)倍二保留；中心双极、单侧L(Δ)及h/B末端强迫皆真单位。双零另迫10C(2/3)+C(1/3)=0，不把指定槽单位当两和联合非零。
-
-[R1352](results/R1352-original-full-reciprocal-Cauchy-product-and-derivative-endpoint.md)：全有理𝓑/𝓒=𝓑h(−z)精确含两半原源；负半节点𝓒=−w𝓑′为单位，原e0给𝓑′(1/3)=12A_M及两指定短矩。高半混合保最右极常项，准确回R1294同一H_j，有限Sears付第二W†求积权；其与旧权的差仍待闭合，不把全乘积单位当K₄非零。
+R1350/52：两原卷积精确到同半格Cauchy的ΣA_j/(2j+1)与ΣA_jh(j)，全互反𝓑/𝓒、真实两端、最右极常项及原H_j全部尺度沿open/原文。e0给𝓑′(1/3)=12A_M及第二W†求积权；全谱/指定邻槽单位不代两原读数联合非零。
 
 [R1354](results/R1354-original-fixed-cover-de-Rham-carry-and-fourth-Picard-row.md)：同一C′上α=F₂ω₁=dH_b+aω₄+bX⁴dX/W为唯一有界分解；gap总残数−1给κ_gap单位，b=4se/(δκ_gap)。真三盖迹锁a−7b=−9(−27/4)^N/[4 binom(m,N)]单位；e0时b0而a非零。完整第四行K₄=δ²[T²ᴺ](T+16)^mB(12(T+16)R_b−aA)/64保两项，指定相消仍待。
 
-当前：R1354准确carry已核；R1356待核Hermite全商伴随与真强迫矩。O1继续原一阶Darboux及1/4终端（R1358）；O2继续四固定点有限奇权斜率与真实常数（R1357）；global追R/C余项相消。O4完整Γ/MW/I/pI checkpoint沿open。
+[R1356](results/R1356-original-Hermite-quadrature-banded-adjoint-and-forcing-unit.md)：原W†真为两个单点/N双点的Hermite求积，导权及全商配对单位；R†简单谱使次数≤N旗非退化。L=J(R−λN)的准确伴随差为[R†,x²/2−8x/27]，最高(i+3/2)(i+11/6)在0≤i≤N−2全单位。原e0遂ℒ(xG)≠0、ℒ(JF)=−ℒ(xG)/(9A_G)≠0；完整半步测试行已付，未把这些邻矩替换原ℒ(H)。
+
+当前：R1354准确carry已核；R1356真实Hermite邻矩已核。O1继续原一阶Darboux及1/4终端（R1358）；O2继续四固定点有限奇权斜率与真实常数（R1357）；global追R/C余项相消。O4完整Γ/MW/I/pI checkpoint沿open。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 

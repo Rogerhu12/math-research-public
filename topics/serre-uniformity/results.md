@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1356（已证明）**：[R1356](results/R1356-original-Hermite-quadrature-banded-adjoint-and-forcing-unit.md)：原W†真为两个单点/N双点的Hermite求积，导权及全商配对单位；R†简单谱使次数≤N旗非退化。L=J(R−λN)的准确伴随差为[R†,x²/2−8x/27]，最高(i+3/2)(i+11/6)在0≤i≤N−2全单位。原e0遂ℒ(xG)≠0、ℒ(JF)=−ℒ(xG)/(9A_G)≠0；完整半步测试行已付，未把这些邻矩替换原ℒ(H)。
+
 - **R1354（已证明）**：[R1354](results/R1354-original-fixed-cover-de-Rham-carry-and-fourth-Picard-row.md)：同一C′上α=F₂ω₁=dH_b+aω₄+bX⁴dX/W为唯一有界分解；gap总残数−1给κ_gap单位，b=4se/(δκ_gap)。真三盖迹锁a−7b=−9(−27/4)^N/[4 binom(m,N)]单位；e0时b0而a非零。完整第四行K₄=δ²[T²ᴺ](T+16)^mB(12(T+16)R_b−aA)/64保两项，指定相消仍待。
 
 - **R1355（已证明）**：[R1355](results/R1355-original-vertical-self-Hilbert-complementary-odd-characters.md)：原f_B全部共轭的Hilbert自配给互补奇权j3/kp−2之R(B)=0；完整AH格、低低配对及两临界符号已付。实标记使R∈Fp，第二位斜率−6bS^nK_n((b²−S)/S)，degK_n=n−1、首项−8/7，至多2n−1例外；同点横位消元保S。原四SS点斜率等价含C=D^(p−1)x、W=D^(p−2)x的准确三次式，尚未排其零及实际常数项。
