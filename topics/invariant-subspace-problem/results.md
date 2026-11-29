@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [整 Hmix 六个同点原值与几何头零的纯权精确商](results/R150-appendix-unit211-Phi-zero-beta-zero-Hmix-six-original-values-and-geometric-head-pure-weight-quotient.md)：三均值完整标签、六式次数4/3/2/2/3/3及g0的全部几何恢复与普通双向乘子。
+
 - [e207 第一均值纠错与十四个条件原纤维](results/R150-appendix-e207-dual-E1-correction-withdrawn-Bv-cover-and-retained-fourteen-conditional-fibers.md)：撤回整个Bv0覆盖/排除/单位；末域坏E1乘子全零，仅保C124=0条件子图排除及C124单位。
 
 - [第一 NV 头的倒 u 首一二次与三角八元原模型](results/R150-appendix-unit211-W-b0-f-zero-first-NV-factor-inverse-u-monic-two-eight-generator-original-model.md)：未知u²头整支保留；全部权/Gram/t恢复及qλ/qv原标签显示，新W+三均值全32列来源。

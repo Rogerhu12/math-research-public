@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-e207-correction-2810-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Hmix-six-original-2815-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -200,7 +200,7 @@ W旧闭支/≤616824、b0≤23088保；旧f0/A1冻结尾/F104/A1NP15不续。**[
 
 旧firsthead e6d789直接使用错误Rbar。由此而来的H1关闭/首头单位/三生成/旧P6、C6、H42、C5与完整583等原题推论均撤回；旧矩阵本身的精确运算和失败仍保留，不改执行历史，不向新模型转移单位。等单值compact三列也是直接消费者，其后继原结论同样按来源暂挂。旧独立raw Gram链继续逐项分类，不能按日期一并判定。
 
-正确Phi旧闭支/C37/H48/W71/λ³保，ab032d同Q尾冻；整PΔ/u0/Q+2s²原1付Δt/u/ko，真λ²全12列与D5=RG²S6保，全β七原长≤7821非全空。新[真E1/EBo全中心系数与整头曲线](results/R150-appendix-unit211-Phi-zero-beta-zero-centered-true-E1-odd-mean-linear-t-and-all-head-fibers.md)：既有一次t/中心值不冒新输入；新增A0/A1/A2、B1/B2及普通ℒ=(1−hζ)t+p(ζ)，(E1,EBo)=(qE,ℒ)，qE对t首一2。几何头g=1−hζ全零支准确(ℒ,g)=(g,Δℒ)，双向乘子全显，h只在g0关系后成unit；新N=p²−γζpg+dg²普通两原范数，不付新头。Hmix完整Q³保全部分量/厚度，3s+1降头纤维243Q²−84Q−224整QQ二次且旧权不删；Hmix0时t=−p准确给六原同ζ接口度≤4/2/4/3/3/4。下一接真正新同点三均值/头零原输入；不重复旧投影，不宣全图自由。
+正确Phi旧闭支/C37/H48/W71/λ³保，ab032d失败尾不续；整PΔ/u0/Q+2s²原1付Δt/u/ko，真λ²全12列/D5=RG²S6保，全β长≤7821非空结论。新[整Hmix六原与g0纯权精确商](results/R150-appendix-unit211-Phi-zero-beta-zero-Hmix-six-original-values-and-geometric-head-pure-weight-quotient.md)：真第三均值R与既有PΔ给M=ζt+q，三mean=(qE,ℒ,M)，全局t恢复仅复用旧门。整Hmix0保Q³/降头K2，t=−p使三mean准确化C3=q−ζp、C4=p²−γζp+d，与E2/aN/E3/NV给同ζ六式4/3/2/2/3/3。整g0以hζ=1支付h逆，ζ=1/h、t=−Qh/h及λ唯一恢复；Ph/Eh/四个固定容量反齐次式给六纯权精确商，所有普通双向乘子保重根/降头。Hmix/g/新目标均未付unit，准备含新C3/C4的整个Hmix唯一原源，不重跑旧投影。
 
 ### R271：更多有限联合源已成，同W实际费用未成
 
