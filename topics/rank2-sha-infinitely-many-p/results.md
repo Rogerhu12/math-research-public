@@ -355,3 +355,7 @@
 ### R295§30：原曲面真相位的固定同余模与完整四元theta系数
 
 任意split格链的正指标投影严格复合，已刊Prasad–Rapinchuk定理给固定同余模；原A与正归一的跨N相位恰消。完整四元theta权及每轴四项删除、6s_a重数保留，未付总外分母高度或原J′非零。 [同编号全文](results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。
+
+### R1077§24：全域共轭整差与每层真实三阶极读者
+
+同一代数数C₀有全域S整数Galois第四差原像；真实全LT不同及三阶极b_k给每层Tr(C₀b_k)∈β^k，两差仅到β^(k−1)。这是有限原数的真实转置，不假定全塔自由原像。 [同编号全文](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。

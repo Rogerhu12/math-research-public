@@ -813,3 +813,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1078§13：真实深移动K₂母量与原第二除层非零闭纤维
 
 非零代数深点给真正有限K₂剩余的固定4M首格；全Faddeev两专化差及顶单位Hilbert配对给实际非零，逆像严格是24条原F₂/F₁轨。该非零未经native投影，不能当作坏条件的矛盾。 [同编号全文](../results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
+
+### R1077§24：全域共轭整差与每层真实三阶极读者
+
+同一代数数C₀有全域S整数Galois第四差原像；真实全LT不同及三阶极b_k给每层Tr(C₀b_k)∈β^k，两差仅到β^(k−1)。这是有限原数的真实转置，不假定全塔自由原像。 [同编号全文](../results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
