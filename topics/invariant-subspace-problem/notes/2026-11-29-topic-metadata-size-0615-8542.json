@@ -1,0 +1,17 @@
+{
+  "schema": "isp-topic-metadata-size-audit-v1",
+  "session": "Astra-ISP-8542378f-20261127",
+  "readUTC": "2026-11-29 06:15:13 UTC",
+  "method": "GitHub recursive tree metadata only; no file bodies fetched",
+  "repository": "Rogerhu12/math-research-public",
+  "topic": "topics/invariant-subspace-problem",
+  "treeSHA": "b7fd9927bfaca37aff18b47d4981bc37ef9a794f",
+  "truncated": false,
+  "entries": 12029,
+  "blobs": 11883,
+  "totalBlobBytes": 150892765,
+  "largeMarkdown": [],
+  "itemsAbove5MiB": [],
+  "topicBelow200MillionBytes": true,
+  "markdownBelow100000Bytes": true
+}

@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [整固定T–N1斜率零支的C88九域普通原排除](results/R150-appendix-unit211-W-b0-f-zero-entire-fixed-T-N1-slope-zero-C88-nine-original-exclusion.md)：唯一20.522秒执行完成，九整域普通九原+φ，三个正S幂及全部原重数保；特征1009真f0中hatBN成为单位。
+
 - [规范P=C的显式外部交换子与真实图核心](results/R12-appendix-canonical-half-range-explicit-exterior-commutant-source-and-graph-core.md)：原相邻dyadic窗给精确幂范数，旧同bj的一次除商R绝对norm收敛、ΞC(R)=W并在ρC像外；像不norm闭，实际RanX图核心及非整除准亲和族。
 
 - [整hatBN零七纯权值的唯一首次输入](notes/2026-11-29-unit211-W-b0-f-zero-fixed-T-N1-slope-zero-seven-weight-nine-original-fields-8542-input.md)：实际mP一次恢复λ、分支D_N普通付款与同σ差商；七种子保九原标签，固定120s/1GiB外135，登记时未执行。
