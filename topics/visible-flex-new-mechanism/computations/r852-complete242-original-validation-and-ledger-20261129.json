@@ -1,0 +1,32 @@
+{
+  "schema": "R852-complete242-native-and-validation-column",
+  "completed_metadata": {
+    "run_id": 46287018353,
+    "job_id": 141421863521,
+    "head_sha": "837482369da7b4477227b2e64acd593076ea091a",
+    "naturally_completed_at": "2026-11-29T17:05:25Z",
+    "expected_conclusion": "success",
+    "artifact_id": 15320856797,
+    "artifact_bytes": 101945975,
+    "artifact_sha256": "c16276cc7045b2c1203f67357c70d72b6e899666ffa5347323d266292cf31da9"
+  },
+  "provider_member": {
+    "bytes": 26492,
+    "sha256": "b60918e8167d558820de206e50d71a60150ee458a182894e8e654e67c86c9a28"
+  },
+  "original": {
+    "artifact_bytes": 22736520144,
+    "artifact_id": 15318690852,
+    "artifact_sha256": "1457400c35dedef82af1c1eef7ff003b2506dd91bec74cd69af267b0e2079f7d",
+    "expected_conclusion": "success",
+    "head_sha": "e09d0e3dba5f4a5942c10fc10d7bd74a26e96f7b",
+    "job_id": 141390920885,
+    "naturally_completed_at": "2026-11-29T16:01:39Z",
+    "run_id": 46277173121
+  },
+  "true_printed_metadata": {
+    "path": "topics/visible-flex-new-mechanism/computations/r852-actual242-complete-native-material-metadata-20261129.json",
+    "bytes": 4039,
+    "sha256": "54ba94d6f00dd37d0afba7a03caba1bf268c5d5433a14346e312317383250bb5"
+  }
+}
