@@ -905,3 +905,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R1077§33：原Robert整生成、共同七标商与同一普通位全49杯非零
 
 由Rubin单轨生成性质核原Robert至Katz的整单位比较，明确36/252标与两个真实7-Euler及L₀中心单位；两轴Kummer均在同一普通位读取。共同有限商E[7]/μ₆和真实径向二次幂等给全49对应迹的非零杯，仍未将原T⁻²的O槽送入该分量。 [同编号全文](../results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
+
+### R1077§34：真实两半范数、同处非零与反变Bockstein的全域障碍
+
+完整十八标半范数的同处派生杯和非零；用两个CM特征的真实全局局部化证明反对角局部值无松弛类原像。另一个虚二次域给真实反变变量及混合Bockstein，未以局部可除代全域可除。 [同编号全文](../results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。

@@ -7,16 +7,16 @@
 固定 E/Q、rank≥2、无穷不同 p 的通常全 Sha[p∞] 有限；固定有限族联合无穷可用鸽巢。有限 p、变曲线或条件接口均非完成。root 独占 refs/H/open/log/index；每结论即推，非FF或 cannot-lock-ref 立即实际 pull --rebase、核 README 差异、再推至成功，禁 force。两库每推前且至少每小时实际 pull；新规则只读 diff 立即执行，已读提交记此。已登记不重做。令牌只在命令行/进程，不入文件、提交或 API。
 根12无额外审批门；根16新代理须 gpt-6.2-astra/ultra。**数学执行仅公开 Actions：4CPU/16GB/6h，账户≤20并发**；本地仅文本、哈希、语法。根15不存可重算输出、log、矩阵，仅源/参数/run/hash。H<10KB、每MD<100KB、topic<200MB。
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
-[此前完整H](notes/2026-11-29-handoff-before-horizontal-certificates.md)保至R1078§25及全部此前归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)。
+[此前完整H](notes/2026-11-29-handoff-before-double-cm-and-finite-coleman.md)保至R295§47/R1077§33/R1078§26及全部归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)。
 
-- 最新实际pull --rebase：公开08:53:51 UTC/main 41c31761ba8ab0531b202b3cad1469baf4e3678e（2026-11-29），私库08:53:56 UTC/main 56f1a0109bd34ca15fa4088a1cd244c54d670cb4（2026-11-29）。
+- 最新实际pull --rebase：公开08:55:42 UTC/main 0836d529aeabfc661497b83fa7be67a41afef488（2026-11-29），私库08:55:48 UTC/main a975d4b6074109c02a4b8f74ed3c90e310601702（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse-index，后续pull不加depth1。原路径链接scratch/rank2-git-persistent-20261129-0827的public/private，工作树及refs持久；共享磁盘满使两objects整目录暂移/dev/shm/rank2-private-objects-20261129-0843及rank2-public-objects-20261129-0853。shm重置须补对象/部分重克隆，未手删pack。[环境旧记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 06:56–07:52曾因executor不可用错过07:48/07:49小时pull；已诚实记入上述完整H及log，恢复后继续实际两库pull。
-已推R295至§47、R1077至§33、R1078至§26。
+已推R295至§47、R1077至§34、R1078至§26。
 现继续双源真野Miller与新辅助射线；原q-log指定极及真实同源归一；七线同处配对与圆分导数。均未冒作完成。
 
-后续完整稿尚待逐篇根审/发布：R1077§34稿在checkpoints/e63-two-half-norms-and-global-antivariant-bockstein.md；双CM/D4真实BF混合正在审；R295§48根审稿在checkpoints/root-reviewed-20261129-0853/r295-48.json；m=−1新稿在git-recovery-checkpoints/original-s-inert-minus-one-rubin-specialization-and-four-robert-coefficients.md。
+已根审待发布：checkpoints/root-reviewed-20261129-0853中的R1077§35/36、R1078§27/28、R295§48。R295负一特化及新反圆BF在各代理原独立稿，须逐式根审。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -27,9 +27,9 @@ R1067旧卷细节保于[上一份完整H](https://github.com/Rogerhu12/math-rese
 
 ## 新固定 E63 输入与未闭主桥
 
-R1077已登记至§33，全文见 [E63完整源](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)、[原O母量续卷](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)及 [七同源与同处派生类](results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
+R1077已登记至§34，全文见 [E63完整源](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)、[原O母量续卷](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)及 [七同源与同处派生类](results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
 E63两点由5/11二下降独立；κ=2−δ、D=252、h=D/κ。完整ε63、253平滑、真实θ、usual全Selmer s≥2且坏s≥4保全；JLK两变量及局部整基给两位真实I^s，不借全域自由假设。固定R_h(ξ)=0、R′_h(ξ)≠0，全部π/β纤维与κ²四十二标记已付；固定Cauchy全矩不得代原单槽。
-§§27–30付原固定Cauchy全矩、β管、真实六七线、E63/E12348及两rank0参考，全49 Mellin非零原在二次角。§§31–33付真实六线域、同曲反射互反、秩零对向一次T导数、三个L′(1)>0及固定六次域全Sha分解；原Robert整生成、36/252标与7-Euler全保后，Y=E[7]/μ₆真实对应迹在同一普通位的49杯非零。仍缺原O的T⁻²槽至该二次径向分量的比较。
+§§27–30付原固定Cauchy全矩、β管、真实六七线、E63/E12348及两rank0参考，全49 Mellin非零原在二次角。§§31–33付真实六线域、同曲反射互反、秩零对向一次T导数、三个L′(1)>0及固定六次域全Sha分解；原Robert整生成、36/252标与7-Euler全保后，Y=E[7]/μ₆真实对应迹在同一普通位的49杯非零。§34两半真实范数同处派生杯非零，但反对角局部值无全域松弛原像；K′真反圆方向只给混合Bockstein，尚缺原O/T²比较。
 
 ## 原 S 的独立直接门
 
@@ -42,7 +42,7 @@ R295续登记至§47。§§41–42把原F_p最大极经Cartier²压成固定空�
 ## 固定 E±89 的两条真实源
 
 R1078已登记至§26，见 [两符号原源](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)及 [全本原与全域Frob续卷](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。各两点手证rank≥2，§26以GPZ无条件下降补齐rank=2；h=89δ、f+=2h、f−=4h，原N3=Cauchy≠0、N5同一∞量。两条原usual全Selmer与1069平滑、两位I^s、N4逐12盘原角均付；raw负支的负号、2⁻¹[g₂]⁻¹及θ−=iθ+不得省。
-§§20–21全域T³和全部β本原标签已付。§22在同一实际惰性辅助位，以固定Mordell点P、Q构造两个本原Tate分点；单个有序野Miller值的p部分精确为原始p^e Weil值的唯一平方根。原两坏Robert行仍为p^(j−1)次幂，固定低阶提取此值仍缺。§23保两相反Tate槽、O极和全部β逆权，真实野剪切后的整行恰为Rβ+λRπ；两坏皆迫零，尚未在固定低阶隔离单个Miller值。§24在真实有限射线整环给J³系数截断零、准确水平矩；另选消旧对偶类的辅助位，使残余H²逐位增加一，双MW标记仍保。§25用实际r个辅助射线顶导数，得到单位乘原Kummer点并以原野Weil值本原幂检测；r=旧残余H²维数。§26进一步只需n=s_E−1个辅助素，有限旧挠付固定p^c成本；最少水平素数恰n，单素/至多二素非零证书等价通常全Sha[p∞]有限。独立非零仍须证于无穷p。
+§§20–23全域T³、两相反Tate槽及全β逆权已付；同一惰性辅助位的单野Miller是本原Weil值的唯一平方根，但两坏Robert行至该单值的低阶提取仍缺。§§24–26用真实有限射线整行列式与Smith成本，最少水平素数恰n=s_E−1；原顶系数为p^c单位乘固定Mordell类。单素/至多二素非零等价通常全Sha[p∞]有限，独立非零仍须证于无穷p。
 
 ## 其他未闭原路线和禁重开边界
 

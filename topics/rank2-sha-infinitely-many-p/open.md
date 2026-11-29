@@ -474,3 +474,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R295§47：原有符号指定邻居周期在全部充分大偶深度非零
 
 固定m=24的真实signed非零锚，借两支在19字面相同的完整depletion因子与共同Igusa周期，组成一个实际19-adic解析函数。Strassmann给同一进展每p的原D_r指定ξ⁻¹全邻居和除有限偶r外非零；未据此断言原高jet或J′非零。 [同编号全文](results/R295-original-s-inert-marked-poles-and-cartier-readers.md)。
+
+### R1077§34：真实两半范数、同处非零与反变Bockstein的全域障碍
+
+完整十八标半范数的同处派生杯和非零；用两个CM特征的真实全局局部化证明反对角局部值无松弛类原像。另一个虚二次域给真实反变变量及混合Bockstein，未以局部可除代全域可除。 [同编号全文](results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
