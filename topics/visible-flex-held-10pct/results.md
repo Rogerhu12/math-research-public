@@ -321,3 +321,5 @@ R86 后续实际入口：[当前CLI修复与真实完整构造器](notes/2026-11
 - [R124：原s18解析初值的短柱整像距离与全桥尺寸](results/R124-short-column-distance-and-whole-bridge-on-original-seed.md)：真原投影/chart及整数闭盒，半柱.124/.14/.17的连续整纬圈距离和共同球；实际解/闭尾/reach另付。
 
 - [R125：大G所需的实际六次与九次支撑谐波](results/R125-necessary-second-and-third-harmonics-at-large-support-gap.md)：不依赖模数的连续矩对偶及整数积分；给最终几何窗口的物理a2/a3必要值，不拒合法中间设计。
+
+- [R126：当前q20完整显示C²前缀的全域全相位连续metric](results/R126-actual-q20-complete-prefix-metric.md)：实际e8d758…整张量同源，1647原跨度/1704完整叶/解析中心/全角频132、零失败，算子误差≤4.6445680702690395e−8；实际全部源/精确有理界与18点交叉核。固定开放前缀，真实非线性尾/闭族和同g精化仍另付。
