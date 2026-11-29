@@ -102,6 +102,12 @@ class Field(base.Field):
         return super().jets(x,keys)
 
 
+def r347_axial(z):
+    t=np.maximum(np.abs(z)-.78,0.)
+    inner=np.minimum(t,.02)
+    return np.sign(z)*(inner**2/.04+np.maximum(t-.02,0.))
+
+
 def mean_metric(field,x):
     v,u=[a.reshape(field.shape+(3,)) for a in field.jets(x,[(1,0),(0,1)])]
     return np.stack(((v*v).sum(axis=2).mean(axis=1),(u*u).sum(axis=2).mean(axis=1)),axis=1)
@@ -113,7 +119,7 @@ def observe(model,x,target,cap):
     rho=np.linalg.norm(P[:,:,:2],axis=2)
     z=P[:,:,2]
     k=np.maximum(abs(dirs[0][-1]),abs(dirs[1][-1]))
-    supp=-(P[:,:,0]*n[:,:,0]+P[:,:,1]*n[:,:,1]+np.maximum(z-.781,0)*n[:,:,2])
+    supp=-(P[:,:,0]*n[:,:,0]+P[:,:,1]*n[:,:,1]+r347_axial(z)*n[:,:,2])
     E=target[:,0]
     # The material length for a target with variable E is integral sqrt(E) ds.
     # This displayed composite trapezoid is a numerical meridian diagnostic.
@@ -169,7 +175,7 @@ def cap_bounds(data,design):
     # at 1e-14, so inflate the separate floating copy used by the optimizer.
     norm=float(np.sqrt(bound["norm_squared_upper"]+2e-14))
     mix=float(np.sqrt(bound["mixed_squared_upper"]+2e-14))
-    supp=.139
+    supp=.130
     zmin=.63064
     if vals is not None:
         p,n=vals
@@ -179,7 +185,7 @@ def cap_bounds(data,design):
         norm=max(norm,float(np.linalg.norm(rim,axis=2).max())+scale*cover)
         mix=max(mix,float(np.hypot(2.194+rho,.233+abs(rim[:,:,2])).max())+scale*cover)
         W=rim.copy()
-        W[:,:,2]=np.maximum(rim[:,:,2]-.781,0.)
+        W[:,:,2]=r347_axial(rim[:,:,2])
         direct=(n*W).sum(axis=2)
         supp=min(supp,float((direct-cover*(scale+5.547266*np.linalg.norm(W,axis=2))).min()))
     return dict(L=L,retained_norm_upper=norm,retained_mixed_upper=mix,retained_W_lower=supp,
