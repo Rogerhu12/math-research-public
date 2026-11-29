@@ -93,7 +93,10 @@ def integrate(t,u,V,U,g,L,modes):
     if r<=0:
         raise ArithmeticError('Numerical energy bracket lost positivity')
     q=min(1.,A[0,0]/G[0,0],B[0,0]/G[0,0])
+    lengths=(1+edges/edge0)**2
+    free_metric_axis=(lengths.max()-lengths.min())/(lengths.max()+lengths.min())
     return dict(radial=len(t),angles=len(u),modes=modes,conformal_length=float(H),
+                any_rotational_metric_axis_epsilon_lower_observed=float(free_metric_axis),
                 area_ratio=float(1+area_delta/area0),
                 meridian_length_ratios=(1+edges/edge0).tolist(),
                 scalar_capacity_interval=[float(G[0,0]/B[0,0]),float(A[0,0]/G[0,0])],
