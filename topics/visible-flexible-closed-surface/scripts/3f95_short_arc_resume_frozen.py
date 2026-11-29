@@ -62,11 +62,15 @@ def main():
     p.add_argument('--support-reserve',type=float,default=.125)
     p.add_argument('--allow-new-target',action='store_true',help='If original bytes differ, bind and verify this actual two-parameter replay as a separate metric')
     p.add_argument('--peak-steps',type=int,default=0)
+    p.add_argument('--double-finest-steps',type=int,default=0,help='Optional actual same-metric 192/42 descent after the feasible 96/30 selection')
+    p.add_argument('--double-peak-steps',type=int,default=0)
     p.add_argument('--steps',type=int,default=60)
     p.add_argument('--top',type=int,default=3)
     a=p.parse_args()
     if not (.113<a.support_reserve<=.14) or min(a.steps,a.top)<1 or a.peak_steps<0:
         p.error('Support reserve must be in (.113,.14] and step counts positive')
+    if min(a.double_finest_steps,a.double_peak_steps)<0 or (a.double_peak_steps and not a.double_finest_steps):
+        p.error('192/42 peak steps need a positive actual 192/42 stage')
     a.work.mkdir(parents=True,exist_ok=True)
     out=Path(tempfile.mkdtemp(prefix='resume-65eafe-',dir=a.work))
     current=driver(HERE)
@@ -172,6 +176,11 @@ def main():
         if r['target_sha']!=identified or r['common_target_sha']!=sample:
             raise ValueError('The minimax search changed the verified frozen target')
         proj.emit('resume_spectral_selected',original_archive_bytes=old_packet,real=r,two_jets=proj.seam(ports,final,x,common[1]))
+    if a.double_finest_steps:
+        nested=current.mod('3f95_short_arc_nested_level')
+        proj.emit('rational_nested_fixture',**nested.self_test())
+        nested.continue_level(proj,ports,cap,final,x,common,frozen,out/'same-target-successor',
+                              a.double_finest_steps,a.double_peak_steps,a.top)
 
 
 if __name__=='__main__':
