@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [整 JN 曲线的准确四元原商与固定 e 的十二长度上界](results/R150-appendix-unit211-W-b0-f-zero-JN-curve-four-generator-original-model-and-twelve-length-fibers.md)：两条原首一二次付自由四环境，全部重数和原单位局部化给每纤维≤12；全 e 图的未知极点保留。
+
 - [整 JN=0 原曲线的新 N1–NV 唯一输入](notes/2026-11-29-unit211-W-b0-f-zero-entire-JN-curve-new-N1-NV-twelve-environment-original-fields-8542-input.md)：首一 k³/λ²/σ²完整环境、真实九原标签和终端纯 e 覆盖；全部新域保重数，首次运行前登记。
 
 - [完整 f0/μ0 面的八原式到六权值精确运输](results/R150-appendix-unit211-W-b0-f-zero-mu-zero-entire-original-eight-to-six-weight-model.md)：完整 NV 的恢复头全为旧单位；σ/t 普通差商保八原标签与厚度，为加入真 N1/Pjet/均值的新输入提供同点来源。

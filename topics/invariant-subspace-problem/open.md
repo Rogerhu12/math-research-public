@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-JN-first-2990-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-JN-twelve-2995-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/≤616824、b0≤23088保；e207旧整Bv撤。正确C130及提升付f0两NV头，固定T完整消NV/RP/RN保；新µ0面八原→六权已证，真N1/Pjet/三均值同点源另在准备。新[整JN原曲线唯一输入](notes/2026-11-29-unit211-W-b0-f-zero-entire-JN-curve-new-N1-NV-twelve-environment-original-fields-8542-input.md)已冻结且未执行：F_N/e²首一k³完整保根/厚度，真均值λ²/E2σ²给至多12环境；新增RN与完整NV/H/q2/三均值固定84原列，只泛域目标1。最终九原乘子/实际JN分母返回后才付新pure-e cover，所有新因子整域处理。各域旧权坏k-primary保正三次原返回，1或Sred^12按完整DAG付费；不倒未知权norm、µ或CN。源b431bf固定120s1GiB外135一次，不复用旧minor/投影/已冻域。整f0/W及普通ISP开。
+W旧闭支/≤616824、b0≤23088保；e207撤，真C130与提升、两NV头、固定T完整NV/RP/RN、µ0八原→六权同点模型均保。新[整JN准确原商和固定e长度≤12](results/R150-appendix-unit211-W-b0-f-zero-JN-curve-four-generator-original-model-and-twelve-length-fibers.md)：JN旧单位倍的k³，真三均值头det=−Q/δ²给首一λ²，E2给首一σ²；权环B真free4。七个RN/NV/H/q2/真均值各乘四基作4×28呈示，再施原几何局部化；RN/N1双向靠已付cv。固定e时完整k代数≤3，全部局部化/商不增长度，规范(k,λ,σ)核心≤12，ρ/尺度另计；全e原图未称有限/空。b431bf/9b0de首次源已刊，唯一执行中，所有未知norm零面必须经终端实际分母cover保留。µ0真N1/Pjet同点八原新源独立准备；整f0/W开。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 
