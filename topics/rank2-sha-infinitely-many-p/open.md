@@ -206,3 +206,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1083：真faithful椭圆对数检测与整首导本原判据已证明**：选辅助ℓ全裂L而生成Q(µp^b)的Frob，使Φp^b不可约，单个有理点的faithful log检测真实点。原integral Kummer饱和，M0=kerN为O[ζp]自由，bq=0当且仅当X∈(s−1)M0；复/ℓlog非零不足以去除此整可除性。 [完整证明](results/R1083-faithful-log-test-and-integral-first-derivative.md)。
+
+
+**R1080：原普通商晶体线的共轭与全局互反限制已证明**：原HT(1,−p)晶体线由DDR/CEGM局部配方明确为L₁，真单位上两半线性类型给L∩cL=0；原regular二阶的商局部非零⇒奇部非零⇒通常全Sha[p∞]=0。usual有理Sel有非零p局部值时互反迫该商0且bq2 even，不能隐去此限制。 [完整证明](results/R1080-ordinary-crystalline-lines-and-global-reciprocity.md)。
