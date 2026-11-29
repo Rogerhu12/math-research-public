@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **纯原排空／κ0 原邻值首一二次及整个ell=0面** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-original-neighbor-monic-quadratic-and-zero-constant-face-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-original-neighbor-monic-quadratic-and-zero-constant-face-exclusion.md)：blobd07557165790e228ccbe658acd27931c2c092e8e，10931B/SHA6b5fc312，0数学执行。原三矩、同m全N/P与真四点Nw共同给首一二次Q；F0反向来源和所有D交叉项全列。ell0只得K0²，明确q0²=4δ⁴U0²K0²−B0(B0+2q0)回原理想，故ell、1−2δζ为普通unit；未倒θ/二次判别式，未宣κ整支或C41为空。
+
 - **纯原单位／κ0 真非仿射列的完整Cramer运输** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-original-nonaffine-cramer-unit-and-parameter-source.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-original-nonaffine-cramer-unit-and-parameter-source.md)：blobb7e9e0497869996192264deee6bb729eef247880，11566B/SHA6a3a9b0a，0数学。完整四点原N/P六系数及真K3矩阵，三余子式给Gγ−2detN ζ的原C−2vH标签；两原评价基将已付γ运为Gγ普通单位，所有分母旧支撑。固定r,t有限表达与B^84清分母界，不展开可再生系数；新支持不同于旧C51冻结尾，C41没有因此宣闭。
 
 - **实际整图完成／唯一2+2半权整个S0、全图S/z/η单位** — [2026-11-29-unique-two-pair-entire-Szero-first-success-and-S-unit-8542.md](notes/2026-11-29-unique-two-pair-entire-Szero-first-success-and-S-unit-8542.md)：run46322446511/job141533465311，0.264529910秒/0/RSS37500；16基普通返、33原身份、1111节点DAG及全部8真源/实际den先成，固定g39→g4，字面W_old^4经3个小整除ordinary DAG返回，W次数128。仅正乘h/k奇项而完整覆盖零头/厚度；原恢复给1∈I+(S)，全图付S/z/η。巨大总乘子未展开，原发布失败数学0次如实保，继续一般图。
