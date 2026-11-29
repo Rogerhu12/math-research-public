@@ -276,3 +276,7 @@ N_p=−Σ_T barρ(T)^p X(T)^(2p)y(T)S_{n−1}(x(T)³)，p=6n±1。
 ### R1067§147：原六野除子的整主因子与两种Brauer全纤维转移
 
 六逆Tate除子整主，无1/p^j；实际BU使两真实转移无分歧，μ₆及当地Δ角使其当地为零。仍须从完整纤维推出指定跨角读数。 [同编号全文](results/R1067-original-cyclic-traces-and-marked-miller-readers.md)。
+
+### R1067§148：真实互补Wiles双回路、首进位及不拆野权的完整迹
+
+固定三阶驯角的真位移保全部极；最高野位正交只支付首格进位，完整π^k微分迹另精确消归一分母。原正项被测试驯和消去，低极补偿仍在。 [同编号全文](results/R1067-original-cyclic-traces-and-marked-miller-readers.md)。
