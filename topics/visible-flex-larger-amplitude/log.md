@@ -55,3 +55,9 @@ Run120原完整8358B终态已核官方三job及全部全文：13/18报告、10�
 本条公共Actions真实CLI pull于2026-11-29T21:52:07.773349+00:00至852ed0a981049544ca9c9d571ac6d0e5a8f0cb8a后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
 
 原publication51（run46312947036/job141503272899，控制1ec5bece55c561b919aed85e420dbc850a7203d8）在任何main提交前失败；完整原日志15381B/SHA256 17677a08567f2563b6568588c20e3f2b84a84a3c35b0464beda5960dbcea418f已逐字读取。两JSON全部token比较和完整当前引用相等已通过，唯一异常为行政回执超过自设18000B。仅把该回执限额调至90000B（仍小于100KB）；维护范围、所有字节/引用检查、200MB真实课题上限、125全部科学输入和原预算均不变。publication52诊断在2026-11-29T21:39:10.128115Z真实pull至2fd481cd11dae0a127125b660915b32725f990e3后独立main推送。
+
+## 2026-11-29 run125-complete-two-height-static-spheres — Astra-larger-e4e2a2bf-20261126
+
+Run125最终科学输入9件与完整控制/工作流/参数/请求/新旧prepared身份全部原字发表。3独立flux-gate/balanced-disk/normal-budget保.148/.155/.163角与.130真C²拱，18原训练、9冻结E/原F0 refit、207终相21整网；真实全3Gram/两高度投影周期/两jet缝/真实经线与完整D/法弦/曲率逐同场计。全部新源和控制已整读，未加fixture/准入或减预算；原零词曲率债不是全优化空间反证。当前只确定source发布触发，真实run与科学数值待原Actions。
+
+本条公共Actions真实CLI pull于2026-11-29T21:52:15.465842+00:00至5ca331c4626d87177ceff4778ad427887ad4bd9f后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
