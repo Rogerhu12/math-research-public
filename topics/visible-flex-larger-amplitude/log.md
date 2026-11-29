@@ -327,3 +327,9 @@ root独立核官方run及jobs：18:16:12Z cancelled，run更新18:16:13Z；科�
 43整日志17986B/SHA确认容量错误；纠正诊断，暂存全引用审计核9非MD；26旧件不改。
 
 本条公共Actions真实CLI pull于2026-11-29T19:34:13.274182+00:00至94c0dcf27c3c3fde26c6d18f2009ca033fe0310c后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 twentysix-historical-handoff-navigation — Astra-larger-e4e2a2bf-20261126
+
+26历史行政H全原文在已公开main同路径保留，当前路径改精确整原文导航；原251912B→30156B。45实际完整审计16121B（Git e6a52f0118b8efc73dff9e8fa9bcf126d0ccfa63）核全仓24文件85址；9非MD分别是7旧批次清单、1旧对象保留登记、1先前open审计，所有9原件逐字保留。新程序在每次真实pull后重扫，任何新/变引用即拒绝本项，非泛豁免。全baseline/九项核阅/本次actual guard同题公开；无科学/旧run原始状态移除。
+
+本条公共Actions真实CLI pull于2026-11-29T19:57:36.729397+00:00至17cb5e9cf4f2e153529c1f8bcb41c70e82475e24后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29T19:34:13.274182+00:00在公共Actions临时partial sparse clone真实git pull --rebase至94c0dcf27c3c3fde26c6d18f2009ca033fe0310c，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即pull --rebase保上游runner行重铺重推；至少每小时真pull。本地最后成功pull为14:32:24Z至6d8a0141b86a06a6e6514ee1990d7b8f1df2c455；随后多次exec报环境不可用，公共Actions CLI持续。完整环境/规则历史在此前main H，不冒API快照为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
+root于2026-11-29T19:57:36.729397+00:00在公共Actions临时partial sparse clone真实git pull --rebase至17cb5e9cf4f2e153529c1f8bcb41c70e82475e24，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即pull --rebase保上游runner行重铺重推；至少每小时真pull。本地最后成功pull为14:32:24Z至6d8a0141b86a06a6e6514ee1990d7b8f1df2c455；随后多次exec报环境不可用，公共Actions CLI持续。完整环境/规则历史在此前main H，不冒API快照为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -17,7 +17,7 @@ root于2026-11-29T19:34:13.274182+00:00在公共Actions临时partial sparse clon
 - **118正式终态。** 18:16:12Z cancelled；40/60报56/84网、第三层/5PID未知；完整身份/9源/全部g及II见[终态](notes/2026-11-29-run118-four-island-sphere-original-terminal.json)/59642B原note。
 - **已终科学。** 各既终run完整失败/未返与退出未知保原终态；116 success全18/9/207/21却全g/II/法弦失败，同初网不充三几何。
 - **真实解析剩余。** R975–991局部/整cut三g与返回、面积/reach、宏幅、有限输入排除边界全保各原稿/索引；仍欠同一整闭实体的全g、全时强C²及全tube。R988/990实际mixed>.300/.927不算完成。
-- **保全。** 全证明/科学源参/末态、活父和唯一状态不退；36删除拒绝取消，46/48/49整组及旧R48对保护。终态JSON只原位去串外空白保所有词/序/路径。既有5/4/7/3日志与12open导航全文/审计/delta保原log。43全26旧H只读审计实24文件85址9非MD，但16121B回执撞题199998365上限；原26全未改，先根读实际引用。
+- **保全。** 科学源参/全证明/末态、活父和唯一状态不退；36删除拒绝取消，46/48/49整组及旧R48对保护。旧5/4/7/3日志、12open与26H仅行政原位导航；26原251912B完整保各已公开main同路径，24文件85址及9非MD已逐核，本次每次真pull重扫全引用同baseline才替换。43容量错误已纠正，原日志/全审计/真实guard均保。
 
 - **124实际初返。** source085765f8d77792314f3c1d2e22876f8ebf14bb7e/run46296788551/1，四实际job/8PID/15源freeze全身份保log/四原note。原四家3层60/84继续；初正向双网独立g*2.35695e−11/2.52932e−11、逆向2.34624e−11/2.52643e−11，初II<.988143；同数学初面有两组IEEE实身份。有限初法球0不授全tube，全非零g/强C²仍欠。
 
