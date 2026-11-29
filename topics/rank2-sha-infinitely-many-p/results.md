@@ -95,3 +95,7 @@
 ### R1077§4：同一R_h的固定简单根与原六κ盘的非零Jacobi梯度
 
 真实二型Hecke格和在1的Euler非零给R′_h(ξ)≠0；同一七Gauss/Jacobi又使原完整源在六个κ盘有准确非零梯度。 [同编号全文](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。
+
+### R1077§5：保完整C角色的两源Weil转移及全驯野留数
+
+全κ平移与真实Weil互反精确给Xκ_*π_*{V,F₂}=−Xκ_*{V_h,WλVκ}；两个有限C角色互补，648驯点及所有野点均保。 [同编号全文](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。
