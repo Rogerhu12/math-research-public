@@ -125,3 +125,5 @@ R86284 root full-source review complete: all75 original bindings retained, all84
 R86284 source actualCLIpushb4ead707cf887492ebc9afff2759195c37d1019311:09:38. Actual request fills only the two real rule-pull commits; all84 source bindings and original3884 native objects retained. The18 fullsigned diagnostics charge new work and keep both failed original derivative checks unchanged.
 
 R872 fullfive sections root/peer verified: four distinct null tangencies on any negative-curvature disk; nonminimal marked identity and all one-sided smooth jets; at a first transverse K=0 circle, the stated angular traces imply maxκ²≥−Dℓℓℓ/Dℓ and Dℓ>0. These are conditional port budgets, not an obstruction for everyC² extension or a completed shell.
+
+R874 full-material source is ready: true central signs, physical outer six jets and all infinite dyadic cells share the original frozen10-coefficient metric. The exact outer graph has an explicit outer-to-outer normal-ball bound; inner matching/globalmixedpairs remain open. R850213 metadata reader receives all original fees and318fullleaves with no scientific evaluation.

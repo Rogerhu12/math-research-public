@@ -1,0 +1,76 @@
+name: visible-flex R874 signed material and complete exterior of the frozen Enneper shell
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-new-mechanism/computations/request-r874-actual-central-material-and-exterior-20261129.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r874-original-fixed-material-and-connected-exterior
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 85
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r871_enneper_interval_equations.py
+            /topics/visible-flex-new-mechanism/scripts/r874_original_shoulder_coefficients.py
+            /topics/visible-flex-new-mechanism/scripts/r874_certified_first_parabolic_circle.py
+            /topics/visible-flex-new-mechanism/scripts/r874_whole_central_curvature_and_outer_rotational_collar.py
+            /topics/visible-flex-new-mechanism/scripts/r874_true_infinite_outer_meridian.py
+            /topics/visible-flex-new-mechanism/scripts/r874_actual_first_turn_and_complete_central_material.py
+            /topics/visible-flex-new-mechanism/results/R874-four-isometric-C2-extensions-past-the-hard-rim-of-the-original-frozen-material.md
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r874-first-material-turn-and-exterior-realization.md
+            /topics/visible-flex-new-mechanism/computations/r874-actual-central-material-and-exterior-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r874-actual-central-material-and-exterior-20261129.json
+            /.github/workflows/visible-r874-actual-central-material-and-exterior-20261129.yml
+            /topics/visible-flex-new-mechanism/computations/r851-actual18-complete-natural-field-and-fixed-source-levels-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+            /topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py
+            /topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py
+            /topics/visible-flex-new-mechanism/results/R858-continuous-ordered-normal-balls-across-the-two-Enneper-seams.md
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Prepare the pinned flat artifact uploader
+        run: |
+          echo '7693f9c57c7218f8a1ccc561345af85be1dedd175cf5eb26c271b7519917a2f2  topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py' | sha256sum --check --strict
+          mkdir -p r874-paid-state
+          python topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py bootstrap --receipt r874-paid-state/native-upload-bootstrap.json
+      - name: Verify every bound Python source and transitive local import
+        run: |
+          echo '59b79ca8f5bd52ff942c5bf55c12d2c3dc508313cfbcead4cb4c3896bdb1662c  topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py' | sha256sum --check --strict
+          python topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py --request topics/visible-flex-new-mechanism/computations/request-r874-actual-central-material-and-exterior-20261129.json --receipt r874-paid-state/verified-python-source-bindings.json
+      - name: Verify both rule sets and enclose material turns, two collars and true exterior six jets
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+          --request topics/visible-flex-new-mechanism/computations/request-r874-actual-central-material-and-exterior-20261129.json
+          --lane R874-first-turn-and-complete-exterior
+      - name: Retain each paid interval, original-cost receipt, unresolved frontier and exterior development
+        if: always()
+        uses: ./.github/actions/visible-original-upload
+        with:
+          name: visible-r874-true-material-exterior-${{ github.run_id }}-${{ github.run_attempt }}
+          path: r874-paid-state/
+          retention-days: 30
+          include-hidden-files: true
+          if-no-files-found: error
