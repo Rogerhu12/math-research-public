@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1329（已证明）**：[R1329](results/R1329-original-negative-two-seven-entangled-cubic-witnesses.md)：全部p>37、全j的k=K=√−2/√−7在U1时均排空。唯一9导子反圆分三商给真三轮换q11，完整μ12奇Hasse迹仅余p71/59，再由q17/43排尽；原参考CM模型/相位与两处支集均付。一般三轮换q给p≤256q²，固定U支集有界，固定正残数/MV更给U≫p^(1/2+η₂)。不把两域偶CM迹扩给剩余四域。
+
 - **固定二挠符号与立方类的原四挠亏格二和完整二进像（已证明）**：[R1327](results/R1327-original-fixed-two-division-sign-and-cube-class-genus-two.md)：固定符号k及立方类[c]，原模4不满落在光滑亏格2曲线 −s y²=c²h⁶−10ch³+27；Faltings及固定j射影开像给有限异常p。DD模8判据及整核逐层提升使充分大p的实际完整二进像满；平凡/i/±2四符号支自身p有界。实k≠√2对全p>37、全j二进满；真立方k=√−2由三同源与自含二下降直接排空。固定U支集的−2纠缠支用有限三次域及同g全μ12的非零CM范数闭合。结论依固定k/[c]，不推变化域绝对界。
 
 - **R1328（已证明）**：[R1328](results/R1328-original-Gaussian-two-division-cubic-and-all-phase-five-exclusion.md)：k=Q(i)时K=k、p11mod12，U1迫真实二挠三次层为9导子唯一反圆分三商；π=1+2i在q5为三轮换。同g的CM全μ12迹与原奇a比较，非零差/范数≤22<p，故整条U1支排空。一般三轮换q给p≤16q；固定U支集有p界，且1⊕χ_i对τ的固定残数/MV比较给p≪εU^(1−4δ+ε)、U≫p^(1+η_G)。变化U仍未受上界控制。

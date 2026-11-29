@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：811495a94347198a92848652839995c5800d185a**（2026-11-29T06:44:27Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：09ffd3e2c95e29b3635b5710b3d190c5f28f94c8**（2026-11-29T06:49:41Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 本地CLI于06:16Z恢复并真实pull；03:51Z后中断及04:45:20Z逾期原记录保留，期间只读Actions真实pull已登记。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-fixed-sign-cube-class.md)、[最新open前态](open-archive-2026-11-29-before-fixed-sign-cube-class.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-negative-two-seven.md)、[最新open前态](open-archive-2026-11-29-before-negative-two-seven.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -30,6 +30,8 @@ R1320/21原模3商、两个重合立方参数、六次域和两dyadic近CM相位
 
 [R1327](results/R1327-original-fixed-two-division-sign-and-cube-class-genus-two.md)：固定符号k及立方类[c]，原模4不满落在光滑亏格2曲线 −s y²=c²h⁶−10ch³+27；Faltings及固定j射影开像给有限异常p。DD模8判据及整核逐层提升使充分大p的实际完整二进像满；平凡/i/±2四符号支自身p有界。实k≠√2对全p>37、全j二进满；真立方k=√−2由三同源与自含二下降直接排空。固定U支集的−2纠缠支用有限三次域及同g全μ12的非零CM范数闭合。结论依固定k/[c]，不推变化域绝对界。
 
+[R1329](results/R1329-original-negative-two-seven-entangled-cubic-witnesses.md)：全部p>37、全j的k=K=√−2/√−7在U1时均排空。唯一9导子反圆分三商给真三轮换q11，完整μ12奇Hasse迹仅余p71/59，再由q17/43排尽；原参考CM模型/相位与两处支集均付。一般三轮换q给p≤256q²，固定U支集有界，固定正残数/MV更给U≫p^(1/2+η₂)。不把两域偶CM迹扩给剩余四域。
+
 ## O1：原两jet及真实p进位
 
 原双零、全carry/Padé、Dixon整谱、相邻字符及WZ已付边界沿open/归档，不重跑。
@@ -46,9 +48,7 @@ R1305/08/09/13/15/19原全阶d、两Pfaffian/Padé、三次同源及六Cartier�
 
 R1179–1267全mask/相位、原标记Kummer/Norm及first-lift已付，公式沿归档；保变化域regulator与真实共同纤维，不反除Bernoulli、不扩p1019。
 
-R1271/72/76原全模2、导子1/2/单位与Tate相位已付；纠缠任意j排h2/4，整j排h≤4，变化大域保留。R1277奇D₂的K形状、dyadic指数与虚二挠h1/3的任意j纠缠沿文。
-
-R1281–83：p>37、p≡1(3)、任意j排h(k_N)=2,3；h4仅(1012,43)，非存在断言。R1282完整8788界/16域survivors=[]；run46212590954/job141189401610成功，source/hash见[回执](notes/2026-11-29-original-class-three-trace-check.md)，不重跑；D568正确值沿回执。
+R1271/72/76/77及R1281–83原全部小类群排除、任意j/整j范围和dyadic限制沿open/原文。h3完整8788/16域run46212590954、source/hash[回执](notes/2026-11-29-original-class-three-trace-check.md)已成，h4仅(1012,43)不称存在；不得重跑。
 
 [R1285](results/R1285-original-fixed-Heegner-full-symplectic-two-p-model-and-Tate-norm.md)、R1287–91/1297–1300：五域−11/19/43/67/163同一F、严格辛模2pg及全相位已付，g1/B无上界；全c高度(2p+O(logp))logB，c0/c₁0真实分母限制沿文，密度不排点。R1302/04六点及Hurwitz真非挠/秩、Res底D₀与tame根数已付，未得足够上界。
 
@@ -58,7 +58,7 @@ R1306/10/11：五K原Hurwitz末两同源、Heisenberg/真实类群及全切向�
 
 ## O4：actual格、完整MW和指定CM盘
 
-R1218–24原Λ上B=P(Π·,·)完美、Q=TΠ自伴；Π仅full crystal，正方向额外π、same even-Hecke双deck及整饱和全保。R1233 source e7241b4274038dbaf7b244b333615fee30a36bc3、run46199170720/job141147258821：59/71/83秩9/11/13末列入像；cross同3p，不重跑。G(TA,T∞)单位不准任取MW，L(TA)仍开。
+R1218–24原完整晶体/Hecke格及双deck全保。R1233已存source/run：59/71/83秩9/11/13末列入像，cross同三p；见open/前态，不重跑，不把G(TA,T∞)单位代L(TA)。
 
 R1257/68原A≅Λ*≅Λ、v=xe+qye、R=Aeven/Ann q、I=(xbar,y)，Hom(Msat/M,F/W)=Isat/I。R1269/70真实η及前驱给R/(I,q²)=W/(η,b₀,b₁)；保inactive、原Λ及整条剩余域socle，单trace不够。
 
