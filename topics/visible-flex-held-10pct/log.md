@@ -284,3 +284,12 @@ R7二重固定帽使极点在同半径球交中孤立，帽Hessian又排连续�
 本次API核读public 6d8a0141b86a06a6e6514ee1990d7b8f1df2c455、private 2fb42ba1e29869b215851b1e8109dbb8b54909e7：两公规则和私规则blob未变，私QUEUE认领未变。宿主14:30仍不可达；API快照不是git pull，实际每小时pull缺口已记H，恢复即两库pull --rebase。
 
 发布前再次核读双README于 508eb20cfd1dcb3947c34259870d664d99b9189b，blob未变；此为API核读。
+
+
+## 2026-11-29 14:36 UTC — 发布独立普通G全BVP／真DN／首层固定g计算
+
+独立workflow仅自身与ci/plain-gauge-start.json触发，未取消其他工作。原bootstrap、历史源码与完整物理端口实际恢复后，先M24冷全BVP，再由真实原门决定升M48/64；向R116的完整22项物理向量作预测，全部控制量自由纠正。原状态尺度/warp=.012，真实a1与qarg都守1e−7至.124原域。真DN仍固定G/δ自由，完整原模式/mean/8outer/节点/物理边界与metric均在；通过才冻结最终δ/g，并立即跑radial2/tol1e−7的首个真实fixed层。无任何执行验收声称，Python/runtime结果须从实际job读回。
+
+临时完整科学checkpoint只保3天artifact，Git只源码/参数/标量；代码回执区分实际过程返回、finite_actual_dn_candidate_pass与original_nonlinear_DN_accepted，rc0不冒通过。双README在单独工作树每50分钟实际pull/比较，所读头逐项存小文本并回填H；root本机失联的真实pull缺口仍在。R117的连续证书只涵盖具体M48两核，不转移到M24冷场。
+
+发布前API核读public fe2d3660e565fc00ad8bd6b53c8a8b351f9c2b5c：双规则blob同前；此读不计实际pull。

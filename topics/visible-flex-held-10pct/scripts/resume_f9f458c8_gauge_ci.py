@@ -1,0 +1,312 @@
+#!/usr/bin/env python3
+"""Continue the full portable plain-support design at fixed signed odd sum."""
+import argparse
+import json
+import math
+import os
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+
+
+def read(p):
+    return json.loads(p.read_text())
+
+
+def write(p,v):
+    tmp=p.with_suffix(".tmp")
+    tmp.write_text(json.dumps(v,indent=2,allow_nan=False)+"\n")
+    tmp.replace(p)
+
+
+def cold(infile):
+    import numpy as np
+    from resume_f9f458c8_newton import make_model
+    cfg=read(infile)
+    model=make_model(cfg["options"])
+    coeff=np.asarray(cfg["physical"],dtype=float)
+    before=model.initial
+    calls=0
+    def first_with_controls(p):
+        nonlocal calls
+        if calls==0:
+            p[1:]=coeff[1:]/model.pscale
+        calls+=1
+        return before(p)
+    model.initial=first_with_controls
+    # The original backward-line profile, mesh, angular projection and inlet
+    # taper run with the prescribed physical controls before the first core call.
+    x,y,p=model.seed(401)
+    model.initial=before
+    if not calls or not np.array_equal(p[1:],coeff[1:]/model.pscale):
+        raise ValueError("The complete original seed did not receive its physical controls")
+    summary=model._core.summary()
+    bc=model.bc(y[:,0],y[:,-1],p)
+    np.savez_compressed(cfg["output"],x=x,y=y,p=p,pscale=model.pscale)
+    write(infile.with_name("cold-seed-result.json"),dict(nodes=len(x),angular=model.nt,
+          modes=model.M,physical_a1=summary["coefficients"][0],gauge=summary["gauge_current"],
+          maximum_control_roundoff=float(np.max(abs(np.asarray(summary["coefficients"])[1:]-coeff[1:]))),
+          state_scale=model.q,initial_bc_max=float(abs(bc).max()),initial_evaluations=calls,accepted=False))
+
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--repo",type=Path)
+    parser.add_argument("--work",type=Path)
+    parser.add_argument("--save",type=Path)
+    parser.add_argument("--cold-input",type=Path)
+    args=parser.parse_args()
+    if args.cold_input:
+        return cold(args.cold_input)
+    import numpy as np
+    from scipy.interpolate import PPoly
+    from resume_f9f458c8_gauge.accepted import accepted_gauge,digest
+    repo,work,save=[p.resolve() for p in (args.repo,args.work,args.save)]
+    topic=repo/"topics/visible-flex-held-10pct"
+    scripts=topic/"scripts"
+    design=scripts/"resume_20261128/design"
+    if repo in work.parents or repo in save.parents:
+        raise ValueError("Keep generated states outside Git")
+    save.mkdir(exist_ok=True)
+    state={"source_commit":subprocess.check_output(["git","-C",repo,"rev-parse","HEAD"],text=True).strip(),
+           "attempts":[],"accepted":[],"closed_surface":False}
+    def phase(name):
+        state["phase"]=name
+        write(save/"receipt.json",state)
+        print(json.dumps({"phase":name,"accepted":len(state["accepted"])}),flush=True)
+    def run(label,script,*opts,required=True):
+        cmd=[sys.executable,"-u",str(script),*map(str,opts)]
+        log=work/(label+".log")
+        print(json.dumps({"launch":label}),flush=True)
+        env={k:v for k,v in os.environ.items() if not any(q in k.upper() for q in ("TOKEN","SECRET","PASSWORD"))}
+        with log.open("wb") as stream:
+            ret=subprocess.run(cmd,cwd=repo,env=env,stdout=stream,stderr=subprocess.STDOUT)
+        with log.open("rb") as stream:
+            stream.seek(max(0,log.stat().st_size-4096))
+            tail=stream.read()
+        (save/(label+"-tail.txt")).write_bytes(tail)
+        print(json.dumps({"returned":label,"rc":ret.returncode}),flush=True)
+        if required and ret.returncode:
+            raise RuntimeError(label+" "+tail.decode(errors="replace"))
+        return ret.returncode
+    bootstrap=read(work/"recovery-setup.json")
+    for name,expected in bootstrap["generated"].items():
+        if digest(work/name)!=expected:
+            raise ValueError("Changed native bootstrap "+name)
+    warm=read(topic/"notes/2026-11-29-f9f458c8-math-plain-gap-warm.json")
+    aim=read(topic/"notes/2026-11-29-f9f458c8-math-cap-held-q1235.json")
+    numerators=list(map(int,aim["integer_normal_support_numerators"]))
+    den=int(aim["common_denominator"])
+    target=sum(numerators[::2])/den
+    target_coeff=np.asarray(numerators,dtype=float)/den
+    initialG=max((r for r in warm["levels"] if r["mode_count"]==48),key=lambda r:r["nodes"])["odd_sum"]
+    state.update(start_gauge=initialG,target_gauge=target,bootstrap_sha256=digest(work/"recovery-setup.json"))
+    original_profile=read(topic/"notes/2026-11-28-design-single-gentle-linear-root-observed.json")
+    profile=original_profile["actual_linear_seed_profile"]["parameters"].copy()
+    profile["delta"]=warm["seed_frozen_delta"]
+    profile_path=work/"gauge-profile.json"
+    write(profile_path,profile)
+    chart=work/"inputs/reference/chart.json"
+    bridge=work/"runtime-source/bundle/topics/visible-flex-larger-amplitude/computations/root_short_bridge.py"
+    port=work/"m24-linear-port.json"
+    baseline=work/"m24-tail-settings.json"
+    factory=scripts/"resume_f9f458c8_gauge/material_support_factory.py"
+    prior=None
+    accepted_path=None
+    strictG=None
+    def artifact(label,paths):
+        out=save/label
+        temp=save/(label+".next")
+        temp.mkdir()
+        manifest={}
+        for path in paths:
+            if path and path.is_file():
+                shutil.copyfile(path,temp/path.name)
+                manifest[path.name]=digest(path)
+        write(temp/"manifest.json",manifest)
+        previous=save/(label+".previous")
+        if out.exists():
+            out.rename(previous)
+        temp.rename(out)
+        if previous.exists():
+            shutil.rmtree(previous)
+    for modes in (24,48,64):
+        if modes!=24:
+            config=read(work/"m24-tail-settings.json")
+            config["modes"]=modes
+            while config["quadrature"]<=4*modes*config["spacing"]:
+                config["quadrature"]*=2
+            baseline=work/f"gauge-M{modes}-tail.json"
+            write(baseline,config)
+            portdir=work/f"gauge-M{modes}-port"
+            run(f"port-M{modes}",design/"export_bounded_point_cache_port.py",
+                "--source-topic",work/"shared-source","--config",baseline,"--baseline-port",port,"--outdir",portdir)
+            port=portdir/"linear-port.json"
+        goal=np.pad(target_coeff,(0,modes-len(target_coeff)))
+        if prior is not None:
+            lam,source_run=prior
+            lifted=work/f"gauge-M{modes}-lift"
+            run(f"lift-M{modes}",scripts/"resume_m3/prepare_lifted_mode_restart.py",
+                "--source-run",source_run,"--port",port,"--modes",modes,"--angular",32*modes,
+                "--check-angular",32*(3*modes+1),"--outdir",lifted)
+            initial=lifted/"initial.npz"
+        else:
+            lam=initialG
+            initial=None
+        anchor=None
+        older=None
+        step=.002
+        while True:
+            ordinal=len(state["attempts"])
+            directory=work/f"gauge-{ordinal:03d}-M{modes}-G{lam:.10f}"
+            directory.mkdir()
+            config=directory/"core.json"
+            write(config,dict(homotopy=0.,gauge_design=lam,q_scale=.012))
+            keyval={"source-topic":work/"multistage-source","short-bridge":bridge,"profile":profile_path,
+                    "chart":chart,"port":port,"core-module":factory,"core-config":config,
+                    "amplitude":.012,"warp-reference":.012,"modes":modes,"angular":32*modes,
+                    "audit-angular":16*(3*modes+1),"nodes":401,"max-nodes":6000,"tol":"2e-7",
+                    "bc-tol":"1e-7","physical-bc-tol":"2e-9","rhs-block":8}
+            options=[y for key,value in keyval.items() for y in ("--"+key,str(value))]
+            if anchor is not None:
+                anchorG,anchor_run,z=anchor
+                weight=(lam-anchorG)/(target-anchorG)
+                x,y,p,scale=[z[k].copy() for k in ("x","y","p","pscale")]
+                coeff=p[1:]*scale
+                p[1:]=(coeff+weight*(goal[1:]-coeff))/scale
+                if older:
+                    oldG,old=older
+                    ratio=(lam-anchorG)/(anchorG-oldG)
+                    spline=PPoly.construct_fast(old["cubic_c"],old["cubic_x"],axis=1,extrapolate=False)
+                    y+=ratio*(y-spline(x))
+                    p[0]+=ratio*(p[0]-old["p"][0])
+                initial=directory/"initial.npz"
+                np.savez_compressed(initial,x=x,y=y,p=p,pscale=scale)
+            elif initial is None:
+                high=np.asarray(warm["physical_normal_support_coefficients"])
+                physical=np.pad(high[:modes],(0,max(0,modes-len(high))))
+                initial=directory/"initial.npz"
+                request=directory/"cold-input.json"
+                write(request,dict(options=options,physical=physical.tolist(),output=str(initial)))
+                run(f"cold-M{modes}",Path(__file__),"--cold-input",request)
+                artifact("cold-seed",[initial,request,directory/"cold-seed-result.json",profile_path,chart,port,config])
+            command=directory/"command.json"
+            write(command,dict(kind="new_plain_gauge_scientific_options",command=options,raw_sha256=digest(initial)))
+            local=directory/"solve"
+            row=dict(gauge=lam,modes=modes,initial_sha256=digest(initial),stage=directory.name,accepted=False)
+            state["attempts"].append(row)
+            phase("full original BVP "+directory.name)
+            rc=run(f"solve-{ordinal:03d}",scripts/"resume_f9f458c8_gauge_run.py",command,initial,local,required=False)
+            out=local/"original-prefix"
+            runfile=out/"run.json"
+            r=read(runfile) if runfile.is_file() else {}
+            raw=r.get("raw_return") or {}
+            b=r.get("prefix_audit") or {}
+            field=(out/raw["file"]) if raw.get("file") else None
+            row.update(rc=rc,error=r.get("error"),rms=raw.get("rms"),physical_bc=b.get("physical_bc_max"),
+                       metric=b.get("metric_l1"),nodes=raw.get("nodes"),solver_success=r.get("solver_success"))
+            if (r.get("solver_success") is True and not r.get("error") and field and field.is_file()
+                    and (out/"physical.npz").is_file()):
+                prior=(lam,runfile)
+            from material_design_continue import original_finite_checks
+            finite=bool(r and original_finite_checks(r)["solver_and_boundary_pass"])
+            if rc==0 and finite and isinstance(row["metric"],(int,float)) and 0<=row["metric"]<=1e-6:
+                checked,z=accepted_gauge(runfile,repo,lam)
+                row.update(accepted=True,run_sha256=digest(runfile),raw_sha256=digest(field),
+                           physical_delta=checked["frozen_profile"]["delta"],
+                           physical_a1=checked["odd_support_coordinates"]["physical_a1"],
+                           actual_sum=checked["odd_support_coordinates"]["signed_odd_support_sum"],
+                           maximum_target_coefficient_distance=float(np.max(abs(np.asarray(
+                               checked["odd_support_coordinates"]["physical_normal_support_coefficients"])-goal))))
+                state["accepted"].append(dict(row))
+                strictG,accepted_path=lam,runfile
+                older=(anchor[0],anchor[2]) if anchor else None
+                anchor=(lam,runfile,z)
+                prior=(lam,runfile)
+                artifact("accepted",[runfile,field,out/"physical.npz",out/"gauge-first-boundary.json",
+                                      initial,config,profile_path,chart,port,baseline,command])
+            else:
+                artifact("last-unaccepted",[runfile,field,out/"gauge-first-boundary.json",config,command])
+            print(json.dumps(row,allow_nan=False),flush=True)
+            phase("returned "+directory.name)
+            # All complete fields, checksums and real logs survive. Retire only
+            # this completed invocation's regenerable large Jacobian workspace.
+            for tmp in local.glob("linear-[0-9][0-9][0-9]"):
+                if tmp.is_dir():
+                    shutil.rmtree(tmp)
+            if (rc not in (0,-9,137) or
+                    (row["error"] and not row["error"].startswith(("FloatingPointError(","MemoryError(")))):
+                raise RuntimeError("Original process or provider error at "+directory.name+": "+str(row["error"]))
+            if row["accepted"] and lam==target:
+                phase("accepted target G; attach the actual nonlinear tail and solve its design delta")
+                dn=work/"plain-gauge-actual-dn"
+                dn_rc=run("actual-nonlinear-dn",scripts/"resume_f9f458c8_gauge/continue_plain_actual_dn.py",
+                    "--repo",repo,"--work",work,"--source-run",runfile,"--tail-config",baseline,"--outdir",dn,required=False)
+                summary=read(dn/"summary.json")
+                files=[dn/"summary.json",dn/"plain-gauge-frozen-design.json",baseline,port]
+                manifest=(summary.get("native") or {}).get("manifest")
+                native_path=manifest.get("path") if isinstance(manifest,dict) else manifest
+                if native_path:
+                    files.append(Path(native_path))
+                result=summary.get("result") or {}
+                for key in ("run","raw","physical","full_height_packet","full_height_binding","frozen_design"):
+                    item=result.get(key)
+                    where=item.get("path") if isinstance(item,dict) else item
+                    if where:
+                        files.append(Path(where))
+                artifact("actual-dn",files)
+                state["actual_dn"]=summary.get("status")
+                phase("actual nonlinear DN returned")
+                if (dn_rc or state["actual_dn"]!="original_finite_true_dn_gates_passed" or
+                        result.get("accepted") is not True):
+                    raise RuntimeError("Full actual nonlinear DN did not pass")
+                phase("freeze the returned nonlinear-DN metric and launch the first fixed-metric solve")
+                fixed=work/"plain-gauge-first-fixed"
+                fixed_rc=run("first-fixed-metric",scripts/"resume_f9f458c8_gauge/first_fixed_actual.py",
+                    "--repo",repo,"--work",work,"--coupling-summary",dn/"summary.json",
+                    "--outdir",fixed,"--tol","1e-7","--radial-refine",2,required=False)
+                fixed_files=sorted(fixed.rglob("run.json"))
+                preserve=[fixed/"summary.json",fixed/"actual-process.json"]
+                for result_file in fixed_files:
+                    result_record=read(result_file)
+                    result_raw=result_record.get("raw_return") or {}
+                    preserve.append(result_file)
+                    preserve.append(result_file.parent/"physical.npz")
+                    if result_raw.get("file"):
+                        preserve.append(result_file.parent/result_raw["file"])
+                artifact("first-fixed-metric",preserve)
+                returned=fixed/"fixed-actual/run.json"
+                observed=read(returned) if returned.is_file() else {}
+                passed=(fixed_rc==0 and observed.get("finite_actual_dn_candidate_pass") is True and
+                        (observed.get("result") or {}).get("original_nonlinear_DN_accepted") is True)
+                state["first_fixed_metric"]={"run_sha256":digest(returned) if returned.is_file() else None,
+                    "process_returncode":fixed_rc,"accepted":passed}
+                phase("first fixed-metric solve returned")
+                if not passed:
+                    raise RuntimeError("The full same-metric fixed nonlinear DN gate did not pass")
+                return
+            if row["accepted"]:
+                step=min(.012,1.35*step) if older else step
+                lam=min(target,lam+step)
+                continue
+            if finite and isinstance(row["metric"],(int,float)) and row["metric"]>1e-6:
+                break
+            if anchor is None:
+                break
+            step=(lam-anchor[0])/2
+            if step<1e-5:
+                prior=(anchor[0],anchor[1])
+                break
+            lam=anchor[0]+step
+        if prior is None and accepted_path is not None:
+            prior=(strictG,accepted_path)
+    phase("no accepted target at the returned resolutions")
+    raise SystemExit(2)
+
+
+if __name__=="__main__":
+    if "--cold-input" not in sys.argv:
+        from pathlib import Path
+        sys.path.insert(0,str(Path(__file__).resolve().parent/"resume_20261126"))
+    main()
