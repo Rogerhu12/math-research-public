@@ -129,7 +129,7 @@ def physical(left,right,l,h):
         ans[a,b]=line
     return ans
 
-def metric_range(jets,ids,l,h):
+def metric_boxes(jets,ids,l,h):
     V,U=jets[1,0],jets[0,1];E,Fg,Gg=I.normsq(V),I.dot(V,U),I.normsq(U)
     def avg(x):
         # All terms nonnegative, pairwise or sequential accumulation each
@@ -155,6 +155,11 @@ def metric_range(jets,ids,l,h):
         rp=chart_range([0,0,-30*w,60*w,-30*w],y0,dy)
         zp=chart_range([-1,0,6,-4],y0,dy)
         e=hull(e,F.add(I.square(rp),I.square(zp)));g=hull(g,I.square(rr))
+    return e,g
+
+def metric_range(jets,ids,l,h):
+    e,g=metric_boxes(jets,ids,l,h)
+    V,U=jets[1,0],jets[0,1];E,Fg,Gg=I.normsq(V),I.dot(V,U),I.normsq(U)
     re=F.sub(F.div(E,e),scalar(1));rg=F.sub(F.div(Gg,g),scalar(1));fg=F.div(Fg,I.iroot(F.mul(e,g)))
     return float(np.max(F.hi(np.maximum(mag(re),mag(rg))+mag(fg))))
 
