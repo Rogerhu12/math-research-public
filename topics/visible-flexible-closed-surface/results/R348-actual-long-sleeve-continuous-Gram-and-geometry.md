@@ -78,7 +78,7 @@ have positive diagonals and positive determinant on the full cell. This proves b
 All $512\times8192=4{,}194{,}304$ whole-circle cells passed; no cell remained unresolved. The final radial span also has outward-rim numerator
 $$
  (X_{uu}\cdot X_y)|X_u|^2
- -(X_{uu}\cdot X_u)(X_y\cdot X_u)<-.5919216238846282 .
+ -(X_{uu}\cdot X_u)(X_y\cdot X_u)<-.5919216238 .
 $$
 This is a local boundary quantity; it is not used here to claim a global tube for an unclosed surface.
 
