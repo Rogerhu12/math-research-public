@@ -7,7 +7,11 @@
 
 ## 新增结论
 
-- [R360：原R21全曲率收紧及低尺度完整帽](results/R360-actual-R21-curvature-and-low-scale-complete-caps.md)（已证明）：真实29,023行中重付121行，完整原图K≤6.740821332731、reach>.1483498；关于轴向偏移中心的四角有理比较给λ≥.8及正高度大盒，全部帽/原臂间隔/尺寸齐全。实际桥另付。
+- [R362：原g*的实际五步强闭族与完整几何](results/R362-actual-strong-fixed-metric-successor-and-complete-geometry.md)（有限几何已证、度量数值改进）：真57ef全[0,.72]复合连续证497837叶/0未决，余域三原父逐字同；全闭reach≥.113、D≤3.759、held/D>.2057、δE/D>.0607。同完整651×1447网五步降到.000331644418，未达1e−6。
+
+- [R361：任意属窄平圆缝强制单图并阻断旧换帽强商](results/R361-narrow-planar-cuffs-force-graph-caps-and-block-strong-quotient.md)（已证明）：a<2r的平圆缝及真实内侧领迫使整个内侧为原圆盘上的单图并分离闭面，无属假设；原R262任何固定替换帽仍δE/D<.0351，换宽肩/不同运动律开放。
+
+- [R360：原R21全曲率收紧及低尺度完整帽](results/R360-actual-R21-curvature-and-low-scale-complete-caps.md)（已证明）：真实29,023行中重付121行，补充2851行后完整原图K≤6.725371610404、reach>.14869066；关于轴向偏移中心的四角有理比较给λ≥.8及正高度大盒，全部帽/原臂间隔/尺寸齐全。实际桥另付。
 
 - [R359：真实非圆腰完整闭母面的连续证与严格同g下降](results/R359-actual-closed-Neumann-mother-and-strict-metric-descent.md)（已证明的有限闭面）：独立实际67625449…完整102跨度、极点、真解析warp及腰圆柱，Gram<1.04e−7、reach≥.25/D<2.968；同g粗真点给sup下降>1073。静态无运动臂，不冒课题完成。
 
