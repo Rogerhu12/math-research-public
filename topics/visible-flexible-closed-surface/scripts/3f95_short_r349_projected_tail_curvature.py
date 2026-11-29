@@ -63,7 +63,9 @@ def projected(f,fields,radius,w,wr,trig,eps):
     # Absolute entry majorant is another valid, often sharper positive
     # matrix comparison when one diagonal component has uncertain sign.
     av,bv,pv=l.abs().hi,m.abs().hi,p.abs().hi
-    major=((I(av)+I(pv))+((I(av)-I(pv)).square()+4*I(bv).square()).sqrt())/2
+    agap=(I(av)-I(pv)).square()+4*I(bv).square()
+    agap=I(np.maximum(0.,agap.lo),agap.hi)
+    major=(I(av)+I(pv)+agap.sqrt())/2
     value=min(value,float((I(major.hi.max())/(1-I(eps))).hi))
     return dict(bound=value,reference_radial=[float(kr.lo),float(kr.hi)],
                 reference_angular=[float(kt.lo),float(kt.hi)],
