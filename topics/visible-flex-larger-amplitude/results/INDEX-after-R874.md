@@ -57,3 +57,7 @@
 ## R880：真实强负K肩的角预算与局部全经门
 
 [证明](R880-strong-concave-shoulder-exhausts-the-protected-cone-and-a-complete-local-gate.md)及[完整重构源](../scripts/resume_20261126/r880_strong_concave_single_turn_and_opposed_caps.py)。改变固定初g/角截面后，半肩累积特征角>1而全径宽<1.954，R879原保护锥确在中缝前耗尽；新初面D<12.07/reach.364，全部帽/刚端子集全相reach.364、原弦非扩、握5.04、whole-image held>2.44、开放平面标识保。正宽局部全经门三Gram真精确，但它把非零曲率送进平中央的闭方向直母线，发展性迫周期直线不可能；不能据局部精确冻结完整中央。R884另排全部斜母线，该具体输入未完成。
+
+## R884：全部斜母线都违背真实 R880 帽长
+
+[完整证明](R884-all-slanted-straight-rulings-fail-the-real-R880-terminal-cap-length.md)。真实两刚端的竖直母线形成屏障；flat middle发展性给中点一条跨全轴宽的直材料线，若中点落在affine空区则在相邻两真实母线间插值，仍跨完整宽，不假设未知场对称。其长度2√(w²+B²)须≤真帽rim弦+2L，L用实际曲肩.596904而非多加平唇。完整soft ramp连续界最紧仍>.0018，平台/尾亦严格排，故该全部精确C²扩张不存在。近等距不保证直母线，未推出1e−6排除；R880正子集仍保。
