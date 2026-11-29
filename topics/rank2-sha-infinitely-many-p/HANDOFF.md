@@ -12,7 +12,7 @@
 - 最新实际pull --rebase：公开14:53:03 UTC/main 4f3f76f19ae94089e63dae8b9ba04980dae3e81b（2026-11-29），私库14:53:10 UTC/main 8a2cd9b843682a141ea566dbbeda788acdd5193b（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 **14:57执行器再次断连，API不计pull。** 14:42恢复时重建两库blob:none/稀疏/256历史；满盘后活动gitdir/index/objects/工作树在tmpfs，旧草稿保留。[恢复路径](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。恢复后先检查残留，再实际两库pull及四README差异；不得重放已由API发布的旧本地任务。
-2026-11-29 17:26:28 UTC备用通道已读公开 a3012979e5aa8c15f566836cdb6f76384729ec11、私库 f25d692aea1e6c20c6f0ff7fa9e1df5c2871d0fd；四README同blob、QUEUE保持。API不是pull。
+2026-11-29 17:29:29 UTC备用通道已读公开 a169e71744d012db3f7de8e06762e2be716ad991、私库 191255be3592a67ab159b9e5ff4b04f4f92c8f9e；四README同blob、QUEUE保持。API不是pull。
 17:15:51 UTC执行器仍返回“No usable execution environment”；每小时实际pull要求当前因服务不可用未完成，最后成功仍为14:53。恢复后立即补做。
 已推R295至§56及§§58–76（§57待原稿）、R1077至§47、R1078至§37及§§41–58（§§38–40待原稿）。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
 
@@ -29,7 +29,7 @@ R1077至§47，真实满导子/两七图/D4双CM/全F驯权详[双二次余循�
 
 ## 原 S 的独立直接门
 
-R295已推至§56及§§58–76，§57原稿待恢复；[完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。原S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)，X=x³、s6=1；R303给2+corankSha≤2ordJ，原J′特征零非零足够。全p-core/θ/光滑保全。[固定半权续卷](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)保原真框、全T和真实ST测度，坏⇒F∈D⁴；Cartier窗未独立消除此门。§§74–76付清全同导参考谱非零、整Lagrange余式及4(p+1)窗模p³对b₂/p²的三角分离；无穷p的原b₂非零仍缺。中央方向现转R1073真双源/独立对角循环输入，禁止重复低窗。
+R295已推至§56及§§58–76，§57原稿待恢复；[完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。原S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)，X=x³、s6=1；R303给2+corankSha≤2ordJ，原J′特征零非零足够。全p-core/θ/光滑保全。[固定半权续卷](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)保原真框、全T和真实ST测度，坏⇒F∈D⁴；Cartier窗未独立消除此门。§§74–76付清全同导参考谱非零、整Lagrange余式及4(p+1)窗模p³对b₂/p²的三角分离；无穷p的原b₂非零仍缺。中央方向现转独立对角周期，禁止重复低窗。Huang平方自由三重积由真实17局部不可约性排除，见[短证明](notes/2026-11-29-squarefree-triple-product-local-exclusion.md)；389高权对角路另核整残余类。
 
 ## 固定 E±89 的两条真实源
 
