@@ -397,3 +397,5 @@
 - [R933：双正面积坐标、真实边缘二jet、冻结度量与完整物理μ/ν缺陷（完整条件构造）](results/R933-two-positive-area-coordinates-and-the-complete-fixed-metric-defect.md)
 
 - [R934：全端测地散射、1e−6闭壳最短路必要门及同一固定g的全时二维修形](results/R934-boundary-scattering-and-full-time-correction-on-one-frozen-annular-metric.md)
+
+- [R935：真实闭壳面积射击、全几何余量与正材料密度整面积校准（逐点g仍待解）](results/R935-a-physical-area-correction-on-the-complete-marked-sphere-and-a-calibrated-material-density.md)
