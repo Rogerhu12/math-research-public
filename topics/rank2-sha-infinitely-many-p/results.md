@@ -367,3 +367,7 @@
 ### R1078§14：原二差闭轨严格零及完整四阶Miller读者非零
 
 旧二阶闭纤维native在秩二已零；新深p−4和5、−8、3真组合保λ²及λ双项，固定四阶系数经89δ的绝对Hecke界严格非零。全坏I⁴逐闭轨杀native，余p角仍须原算术比较。 [同编号全文](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
+
+### R295§31：原J′的常权二CM乘积和完整普通投影
+
+两种真实单位图及全部格重数给原J′的精确普通theta读数；同总正权差商在全q范数一致收敛，Hida权二控制保留p-new。固定tame层与非零显式比例已付，原读数非零仍待证。 [同编号全文](results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。

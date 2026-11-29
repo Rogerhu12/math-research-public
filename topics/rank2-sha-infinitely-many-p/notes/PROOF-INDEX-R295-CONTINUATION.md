@@ -53,3 +53,7 @@
 ### R295§30：原曲面真相位的固定同余模与完整四元theta系数
 
 任意split格链的正指标投影严格复合，已刊Prasad–Rapinchuk定理给固定同余模；原A与正归一的跨N相位恰消。完整四元theta权及每轴四项删除、6s_a重数保留，未付总外分母高度或原J′非零。 [同编号全文](../results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。
+
+### R295§31：原J′的常权二CM乘积和完整普通投影
+
+两种真实单位图及全部格重数给原J′的精确普通theta读数；同总正权差商在全q范数一致收敛，Hida权二控制保留p-new。固定tame层与非零显式比例已付，原读数非零仍待证。 [同编号全文](../results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。
