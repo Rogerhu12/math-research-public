@@ -97,12 +97,12 @@ function main(argv){
   // additional matrix-free levels use the previous converged position seed.
   const prior=M>20?previous:null,p=modalCap(d,beta,M,J,prior,{iter,cg}),n=M>20?120:104,nr=M>20?288:240,
         rings=M>20?48:40,physical=mouth.ellRim(p,n,nr,rings),tr=mouth.weightedTraces(inlet.coeff,physical.co,d.C);
-  const common=mouth.ellRim(p,144,384,64);
+  const common=mouth.ellRim(p,144,384,64,null,144),rim35=common.co.slice(0,36);
   console.log(JSON.stringify({stage:'full-fixed-Dirichlet-scalar',N,K,M,J,leftSHA:left,
-   fixedDirichletSHA:hash(beta),stateSHA:hash(p.x),rimSHA:hash(common.co.flat(3)),
+   fixedDirichletSHA:hash(beta),stateSHA:hash(p.x),rimSHA:hash(rim35.flat(3)),completeRimSHA:hash(common.co.flat(3)),
    accepted:p.hist.length,scalarMax:p.err,scalarRMS:p.rms,minimumSquaredSupport:p.mH,
    curvatureFromForms:p.fieldCurvature,physicalGram:physical.gram,physicalSample:[rings+1,n+1],
-   commonGram:common.gram,commonMaterialSample:[65,145],commonRim35:mouth.weightedTraces(inlet.coeff,common.co,d.C),
+   commonGram:common.gram,commonMaterialSample:[65,145],commonRim35:mouth.weightedTraces(inlet.coeff,rim35,d.C),completeRim:mouth.weightedTraces(inlet.coeff,common.co,d.C,512),
    originalSampleRim35:tr,finalNewton:p.hist.at(-1)||null}));previous=p;
  }
 }

@@ -60,10 +60,10 @@ function ellsolve(M,J,amount,d){
  fieldCurvature=Math.max(fieldCurvature,Math.abs(l+q)*.5+Math.hypot((l-q)/2,m));}
  return {M,J,amount,d,x,err:v.max,mH:v.mH,fieldCurvature,hist};
 }
-function ellRim(state,nu=64,nr=128,records=24,native=null){
+function ellRim(state,nu=64,nr=128,records=24,native=null,rimModes=35){
  const rings=Array.from({length:records+1},()=>[]);
- const {M,J,amount,d,x}=state,cache=new Map(),PVA=[],degree=Math.min(nu-1,35);
- function row(t){if(cache.has(t))return cache.get(t);const g=ellgeom(t,d),s=[];for(let m=0;m<=M;m++){const cs=ellipseDirs(t,m,J,false,g),a=new Float64Array(6);for(let j=0;j<J;j++)for(let k=0;k<6;k++)a[k]+=cs[j][k]*x[m*J+j];if(m>0&&m<=amount.length){const v=ellipseDirs(t,m,J,true,g)[0];for(let k=0;k<6;k++)a[k]+=amount[m-1]*v[k];}s.push(a);}
+ const {M,J,amount,d,x}=state,cache=new Map(),PVA=[],degree=Math.min(nu,rimModes);
+ function row(t){if(cache.has(t))return cache.get(t);const g=ellgeom(t,d),s=[];for(let m=0;m<=M;m++){if(state.prepareMode){s.push(state.prepareMode(t,m,g));continue;}const cs=ellipseDirs(t,m,J,false,g),a=new Float64Array(6);for(let j=0;j<J;j++)for(let k=0;k<6;k++)a[k]+=cs[j][k]*x[m*J+j];if(m>0&&m<=amount.length){const v=ellipseDirs(t,m,J,true,g)[0];for(let k=0;k<6;k++)a[k]+=amount[m-1]*v[k];}s.push(a);}
  const r={g,s};cache.set(t,r);return r;}
  const top=d.C+Math.sqrt((d.h-d.C)**2+2*row(0).s[0][0]),h=1/nr;
  let minH=2,maxAbsK=0;
@@ -76,7 +76,7 @@ function ellRim(state,nu=64,nr=128,records=24,native=null){
    for(let h0=0;h0<12;h0++)y[h0]+=h*(a[h0]+2*b[h0]+2*c1[h0]+e[h0])/6;
    if((i+1)*records%nr===0)rings[(i+1)*records/nr].push([...y,form((i+1)/nr)[1]]);
   }const kr=form(1)[1];PVA.push([Array.from(y.slice(0,3)),Array.from(y.slice(3,6)),Array.from(y.slice(9,12),v=>v*kr)]);
- }const co=Array.from({length:degree+1},()=>Array.from({length:3},()=>[0,0,0]));for(let m=0;m<=degree;m++)for(let i=0;i<=nu;i++){const u=i*Math.PI/(3*nu),w=(m?2:1)*(i===0||i===nu?.5:1)/nu;for(let c=0;c<3;c++)for(let a=0;a<3;a++)co[m][c][a]+=w*PVA[i][a][c]*(c===1?Math.sin(3*m*u):Math.cos(3*m*u));}
+ }const co=Array.from({length:degree+1},()=>Array.from({length:3},()=>[0,0,0]));for(let m=0;m<=degree;m++)for(let i=0;i<=nu;i++){const u=i*Math.PI/(3*nu),w=(m===0||m===nu?1:2)*(i===0||i===nu?.5:1)/nu;for(let c=0;c<3;c++)for(let a=0;a<3;a++)co[m][c][a]+=w*PVA[i][a][c]*(c===1?(m===nu?0:Math.sin(3*m*u)):Math.cos(3*m*u));}
  if(native)return native(rings,state.d);
  let gram=0,where=null;
  for(let i=1;i<rings.length;i++){const rs=rings[i],t=i/records,rad=ellgeom(t,d).B;
@@ -113,7 +113,7 @@ function capDesign(ch,op){
  const err=pred.map((x,j)=>x-(data[j]?.[1]||0)),ks=Array.from({length:101},(_,i)=>ellgeom(i/100,d)),maxK=Math.max(...ks.map(g=>Math.max(Math.abs(g.kr),Math.abs(g.kt))));
  return {d,beta,s,e,pred,err,maxK,rimK:g1.K,minK:Math.min(...ks.map(g=>g.K)),minSupport:Math.min(...ks.map(g=>g.ht))};
 }
-function weightedTraces(inlet,capRim,C,n=256){
+function weightedTraces(inlet,capRim,C,n=256,allModes=false){
  const left=inlet.map(q=>({m:q.f/3,c:q.comp,p:q.c[0],v:-q.c[1]})),right=[];
  for(let m=0;m<capRim.length;m++)for(let c=0;c<3;c++){if(!m&&c===1)continue;right.push({m,c,p:capRim[m][c][0],v:capRim[m][c][1]});}
  const degree=2*Math.max(...left.map(q=>q.m),...right.map(q=>q.m));if(n<=degree)throw Error('Angular trace degree aliases');
@@ -122,11 +122,12 @@ function weightedTraces(inlet,capRim,C,n=256){
  const raw=[],spatial=[0,0];
  for(let j=0;j<=n;j++){const u=Math.PI*j/(3*n),a=sample(left,u),b=sample(right,u);
  raw.push([b[0]-a[0],b[1]-a[1]]);for(let k=0;k<2;k++)spatial[k]=Math.max(spatial[k],Math.hypot(...a[k+2].map((x,i)=>x-b[k+2][i])));}
- const sums=[[0,0,0],[0,0]],low=[];
+ const sums=[[0,0,0],[0,0]],low=[],all=[];
  for(let m=0;m<=degree;m++){const co=[0,0];for(let j=0;j<=n;j++){const w=(m?2:1)*(j===0||j===n?.5:1)*Math.cos(m*Math.PI*j/n)/n;co[0]+=w*raw[j][0];co[1]+=w*raw[j][1];}
   for(let a=0;a<2;a++)for(let b=0;b<sums[a].length;b++)sums[a][b]+=Math.abs(co[a])*(3*m)**b;
-  if(m<=8)low.push(co);}
- return {degree,halfSector:n,coefficientL1Derivatives:sums,lowPhysicalCoefficients:low,physicalPositionVelocityMax:spatial};
+  if(m<=8)low.push(co);if(allModes)all.push(co);}
+ return {all,degree,halfSector:n,coefficientL1Derivatives:sums,lowPhysicalCoefficients:low,physicalPositionVelocityMax:spatial};
 }
+
 
 module.exports={weightedTraces,customEllipse,ellgeom,ellipseDirs,ellsolve,ellRim,boundaryData,capDesign};

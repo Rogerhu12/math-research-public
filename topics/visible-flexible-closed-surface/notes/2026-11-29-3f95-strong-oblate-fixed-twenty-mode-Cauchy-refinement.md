@@ -22,3 +22,15 @@ node scripts/3f95_strong_oblate_modal_complete.cjs --controls 20
 ~~~
 
 The optional `--deep` adds the larger 28/19 and 36/22 matrix-free spaces on the same twenty prescribed coefficients. The driver prints identities and compact physical observables. It writes no array to the repository.
+
+
+### Common-grid continuation and complete angular trace
+
+The same binary trace of twenty prescribed Dirichlet coefficients and the same metric were used at orders 28/19 and 36/22. On the same 65-radius, 145-angle grid, the physical relative Gram peak was $.0000137029049055618$ and then $.00000318213010244115$. The corresponding curvature of the reconstructed second form had sampled maxima $5.470138$ and $5.470795$. Scalar residual RMS values were $.00050255223$ and $.00010240050$. The actual parameter vectors have SHA-256
+`d5b3dcd70cc3aa0ed35255440a2cf529f0c6079c2267051132b6fd1cba5b8e03` and
+`3f788fa9c69aeefb80f9ae9a8cc3e3369418a262ff3e6855064f3f8050836b9e`.
+
+The angular export can now keep every mode resolved by the 145 physical rim samples. In the rotating frame this uses a DCT-I for the even components, including the cosine Nyquist mode with unit weight, and a sine transform for the odd component. The 145-mode position and two-jet array hashes for these two levels are
+`10e29e97be72a9ffc488a14dbe68e3c4a25d37becc9b5cda1af463e7abd1332e` and
+`58bad8acd8b040e722c53cd6c8112cc5b0e97310ae627a30e98f0908384b5177`.
+At every earlier level, the first 36 rows retain the former rim hash. The products defining $\rho$ and $\rho_s$ have degree at most 288, so a separate 513-point cosine analysis recovers every coefficient of the finite comparison. On 36/22 the physical coefficient absolute sums are $(.00003654474,.003313064,.323921218)$ and $(.063016802,1.162492106)$, and the sampled position and radial-velocity discrepancies are $.000844226$ and $.033911251$. The true incoming 65-mode model has $\sum_{m=21}^{35}(3m)^2|\rho_m|>.18250$ and $\sum_{m=36}^{65}(3m)^2|\rho_m|>.14132$. Increasing the trial spaces for the frozen twenty-mode prescription cannot remove this Dirichlet discrepancy. The full historical 6144-angle sleeve still has analytic baseline and higher Fourier modes beyond the finite 65-mode incoming comparison here.
