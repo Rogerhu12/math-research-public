@@ -1,5 +1,5 @@
 {
-  "base_main": "41c63b45f0ea4a941392b6b55aa05eeb3cf16cd9",
+  "base_main": "495e79841bc6f1240b5d2edfa3d575e725a87ed3",
   "items": [
     {
       "id": "delivery-format39",
@@ -289,7 +289,8 @@
       "edits": [
         {
           "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "root_pull_ledger"
+          "op": "root_pull_ledger",
+          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
@@ -339,7 +340,8 @@
       "edits": [
         {
           "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "root_pull_ledger"
+          "op": "root_pull_ledger",
+          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
@@ -380,7 +382,8 @@
       "edits": [
         {
           "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "root_pull_ledger"
+          "op": "root_pull_ledger",
+          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
@@ -421,7 +424,8 @@
       "edits": [
         {
           "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "root_pull_ledger"
+          "op": "root_pull_ledger",
+          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
@@ -462,7 +466,8 @@
       "edits": [
         {
           "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "root_pull_ledger"
+          "op": "root_pull_ledger",
+          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
@@ -650,7 +655,8 @@
       "edits": [
         {
           "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "root_pull_ledger"
+          "op": "root_pull_ledger",
+          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
@@ -836,7 +842,8 @@
       "edits": [
         {
           "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "root_pull_ledger"
+          "op": "root_pull_ledger",
+          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
@@ -877,7 +884,8 @@
       "edits": [
         {
           "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "root_pull_ledger"
+          "op": "root_pull_ledger",
+          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",

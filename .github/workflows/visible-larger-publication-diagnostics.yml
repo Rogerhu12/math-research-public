@@ -33,7 +33,7 @@ jobs:
             headers={'Authorization':'Bearer '+token,'User-Agent':'root-publication-diagnosis','Accept':'application/vnd.github+json'}
             return opener.open(urllib.request.Request(api+endpoint,data=None if body is None else json.dumps(body).encode(),headers=headers,method=method),timeout=40)
           results=[]
-          for job in (141309260019,141308284189):
+          for job in (141317101888,141311211123):
             row={'job':job}
             results.append(row)
             try:
@@ -58,7 +58,7 @@ jobs:
                   try:event=json.loads(clean)
                   except ValueError:continue
                   if event.get('event') in ('publication_credential_kind','readme_after_true_pull','published','non_fast_forward','upstream_conflict_rebuild'):
-                    if event['event']=='published' and job==141308284189 and selected:continue
+                    if event['event']=='published' and job==141311211123 and selected:continue
                     selected.append({k:v for k,v in event.items() if k in ('event','kind','utc','head','item','commit','source','parent','attempt')})
                 elif re.match(r'^(?:[a-zA-Z_][a-zA-Z_0-9]*\.)*[a-zA-Z_][a-zA-Z_0-9]*(?:Error|Exception):',clean):
                   selected.append(clean[:650])
