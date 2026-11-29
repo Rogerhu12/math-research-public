@@ -129,3 +129,5 @@ R804[真非轴全径有限角块](results/R804-real-nonaxisymmetric-full-radial-
 R778[全三级自然终态](notes/2026-11-29-r778-natural-terminal-complete-three-stages.md)：31接受/33完整J/33谱/17321列，原64877对象与累计5425.763955426999科学秒全保，pending=null。末层原cmp误差.0027731647083047714、独立cross误差.00277497298715646，宏观余量−.2742161529185738；全三级未过。原11.202GB及全ledger/原费登记，旧排程不重跑。
 
 R806[顶两角模与保帽空间升维](results/R806-top-two-angular-modes-and-cap-preserving-spatial-extension.md)旧两审稿及真嵌入源发表：指出指定有限二场输入的最高两频兼容限制，并给保两端原物质六迹的空间扩展。该限制不排除所有输入，扩展也未产生合格非零壳。
+
+R807 [完整向量子午方程与帽绕数](results/R807-integer-meridian-phase-and-complete-vector-isometry-equations.md)及完整残差源已双审发表：保留公因子、整数相位及全部向量分量；帽绕数结论须实际连续自旋提升穿过真帽，不能只凭六迹。尚无合格有限角整壳。
