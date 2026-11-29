@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限素数、条件结论、低权/局部Abel/部分子群均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-short-Gaussian-norm-place.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-six-full-Cartier-rows.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -28,9 +28,9 @@ R1131–81原完整来源、43格、LT同根塔及全部尺度已付，沿[原�
 
 ## O1：原两jet及真实p进位
 
-原R1194完整Dixon/Hahn、quadric/Hermitian尺度、指定e/K4及所有窗口沿本次逐字前态与[results](results.md)，不重做。R1225/27 J_N=11u_(N+1)/18−U_N/18−M2/9，e=0只给U_N=0；R1226原W任意有理递推≥4。旧WZ run46182457620/job141094852232：τ1/2有限ansatz无末shift、τ3求核3510.18秒timeout、τ4未试；完整回执/curl规范已登记，不重跑。R1230固定char0Gosper障碍不排R1232有限p完整Cauchy/高半/随p证书，M2端值unit未付。
+R1194–1232原Dixon/Hahn、e/K4尺度及全部窗口已付，沿前态/索引。J_N=11u_(N+1)/18−U_N/18−M2/9，e0只给U_N0，M2端值unit未付。WZ run46182457620/job141094852232：τ1/2无末shift、τ3timeout、τ4未试，不重跑；char0 Gosper障碍不排有限p/随p证书，R1226有理递推≥4。
 
-R1234/36的原K₄同T_N双和、R1238完整Cauchy/Hermite权与网格导数、R1240特征零最小递推沿原文及[此前open](open-archive-2026-11-29-before-short-Gaussian-norm-place.md)。它们均未将首行或网格单位传给指定末端；p共振与完整双和不能删。
+R1234/36/38/40的原K₄双和、Cauchy/Hermite网格及char0递推沿原文/归档；首行和网格单位未传给指定末端，p共振及完整双和保留。
 
 [R1241](results/R1241-original-second-resonance-and-marked-jet-plateaux.md)原e=K4=0 iff T_N=T_m=0 iff T_j全零于N..5N+3。R1243首跳unit仍容末端抵消。R1247完整模p² prefix carry给S_(qp−1)/p=q b_q(F(−1)−c)，各块末的TN、D、L_q、J_q全项沿前态及原文，双零消这些块末但q=N另有二级分母；不跨共振。
 
@@ -55,6 +55,8 @@ R1234/36的原K₄同T_N双和、R1238完整Cauchy/Hermite权与网格导数、R
 [R1308](results/R1308-original-full-Fourier-character-block-and-Dixon-spectral-Gram.md)：真实单极源f∞的完整相对像支付全部µ₃源块；整Fourier与q_n准确复合至mod X^(2N+2)，原矩阵M=Qdiag(a^(3j)(3j+1)!)Qᵗ且中心对称。全部首主子式单位，指定中行头两项仍待；不以整块可逆替代原两jet。
 
 [R1309](results/R1309-original-reverse-Fourier-block-Toeplitz-cosquare-and-Pfaffian-gates.md)：原反向块准确给MD_b⁻¹M=c₀JT⁻¹；Toeplitz pencil全简单谱6i+5、ker(T−Tᵗ)=kMe_N。原e/K₄双零恰首两指定主Pfaffian同零，v₁=5q_N(0)/6−a³q_N′(0)及共同尺度已核；未从整谱简单推出缺列非零。
+
+[R1313](results/R1313-original-three-marked-Dixon-primitive-skew-symbol-and-six-full-Cartier-rows.md)：同一B=βy^A C给三标记S₃、完整斜W/H及原q_N每级尺度。d≥2恰六个实际权的r=0..7全部Cartier输出为零；首非零r=3d+2六行共有[Y(1−Y)]^d和准确单位c，余线性因子/相对Frob沿表。实际V两端各d零，未假S₃不变；d≤1仍待。
 
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 

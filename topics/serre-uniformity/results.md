@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原三标记Dixon原函数与六权完整Cartier第一层（已证明）**：[R1313](results/R1313-original-three-marked-Dixon-primitive-skew-symbol-and-six-full-Cartier-rows.md)：同一B=βy^A C给三标记S₃、完整斜W/H及原q_N每级尺度。d≥2恰六个实际权的r=0..7全部Cartier输出为零；首非零r=3d+2六行共有[Y(1−Y)]^d和准确单位c，余线性因子/相对Frob沿表。实际V两端各d零，未假S₃不变；d≤1仍待。
+
 - **原二挠域添i的短素位与整j二次判别式下界（已证明）**：[R1312](results/R1312-original-short-Gaussian-norm-place-and-quadratic-two-division-discriminant.md)：p≡1(3)，k=二挠判别式域、D=|disc k|、K=k_N。K⊄k(i)时真素位ℓ≤2²⁰D、ℓ≡1(4)、ℓ≠p，或给非零p倍好迹（ℓ|D时2p倍），或是真负一分母。整j/无该分母⇒D≥p²/2²²；任意j⇒D≥(2p−1)/2²⁰。R40另付K=Q(i)；实k的镜像K及k=K仍保。二进符号/真剩余次数一、全部常数沿文。
 
 - **Gaussian原除点的两切向同源条件与四重调和同余（已证明）**：[R1311](results/R1311-original-Gaussian-divided-point-two-tangent-rows-and-alternating-sum.md)：原W=Z/p^m自动在末次当地像，属末两箭头像 iff H(−1,1,1,1)=H(1,−3)。真整格/三角矩给两切向；两个k同一四重和。单进程r_s全零迫该等式，否则原点迫真实广义不规则分量。既印3511差−1620只证条件非自动，不宣全p非零或无条件排点。

@@ -8,11 +8,11 @@
 
 **公开两README已读提交：299f5da6fe2b4e3991c2b118b93ec0c42c5e8bb1**（2026-11-29T03:45:20Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
-远端额外规则比对：e9ee40346e3ebdf9f150b2d949a2dd0783ef6818（2026-11-29 05:12:11 UTC；两README/本课题差异为空，非CLI pull）。
+远端额外规则比对：32989baab7705174ca36b5e6949f4c44a3f6f419（2026-11-29 05:15:52 UTC；两README/本课题差异为空，非CLI pull）。
 
 11-29T03:51Z后CLI不可用；05:07:27Z仍No usable execution environment，04:45:20Z小时pull已受阻。已授权Git接口逐条安全快进（不是pull），恢复即补真实pull；03:19Z新partial clone serre-live-20261129b保留。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-short-Gaussian-norm-place.md)、[最新open前态](open-archive-2026-11-29-before-short-Gaussian-norm-place.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-six-full-Cartier-rows.md)、[最新open前态](open-archive-2026-11-29-before-six-full-Cartier-rows.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -30,6 +30,8 @@ R1234–1308原双零、全carry/Padé、Dixon整谱与相邻字符已付，完�
 
 [R1309](results/R1309-original-reverse-Fourier-block-Toeplitz-cosquare-and-Pfaffian-gates.md)：原反向块准确给MD_b⁻¹M=c₀JT⁻¹；Toeplitz pencil全简单谱6i+5、ker(T−Tᵗ)=kMe_N。原e/K₄双零恰首两指定主Pfaffian同零，v₁=5q_N(0)/6−a³q_N′(0)及共同尺度已核；未从整谱简单推出缺列非零。
 
+[R1313](results/R1313-original-three-marked-Dixon-primitive-skew-symbol-and-six-full-Cartier-rows.md)：同一B=βy^A C给三标记S₃、完整斜W/H及原q_N每级尺度。d≥2恰六个实际权的r=0..7全部Cartier输出为零；首非零r=3d+2六行共有[Y(1−Y)]^d和准确单位c，余线性因子/相对Frob沿表。实际V两端各d零，未假S₃不变；d≤1仍待。
+
 ## O2/O3：全mask、标记Kummer与变化二次域
 
 R1179–1267全mask/相位、原标记Kummer/Norm及first-lift已付，公式沿归档；保变化域regulator与真实共同纤维，不反除Bernoulli、不扩p1019。
@@ -42,15 +44,15 @@ R1281–83：p>37、p≡1(3)、任意j排h(k_N)=2,3；h4仅(1012,43)，非存在
 
 [R1291](results/R1291-original-fixed-K4-Artin-line-and-Gaussian-three-disk-bound.md)：固定K₄例外外χ=ω⁻²唯一线，good Gaussian≤3粗盘、c0包非零。全部±1筛/标记沿R1287–91，不以密度排点。
 
-[R1295](results/R1295-original-weight-one-Sturm-and-nearly-linear-two-division-discriminant.md)及R1293：全部p≡1(3)、任意j和有符号D₂，异域有效|D₂|≫p/√loglog(3p)。固定域大p仅余五纠缠域；权一/Sturm及排q=p沿文，变化D₂与五域仍开。
+[R1295](results/R1295-original-weight-one-Sturm-and-nearly-linear-two-division-discriminant.md)及R1293：异域任意j有效|D₂|≫p/√loglog(3p)，保全部有符号D₂；固定域大p仅余五纠缠域。R1312加强其指定支，其余仍开。
 
-[R1299](results/R1299-original-exact-full-CM-congruence-modulus-in-five-Heegner-fields.md)及R1297/98：五域g=gcd vℓB，原全p奇异常均除pg，大p恰取等且同CM；最终F[m]≅A_d[m] iff m|2pg且可严格辛。d11全p模3满。全部阈值、逐幂假设、相位/范数界沿文，g1仍未排。
+[R1299](results/R1299-original-exact-full-CM-congruence-modulus-in-five-Heegner-fields.md)及R1297/98：五域大p的奇异常集恰primes(pg)，F[m]≅A_d[m] iff m|2pg且可严格辛；d11模3满。逐幂阈值/相位沿文，g=gcd vℓB，g1仍开。
 
-[R1300](results/R1300-original-archimedean-height-and-weighted-Fermat-cusp-denominators.md)：五域全c有有效h(j)=(2p+O(logp))logB。c0主相位分母权≤(1+o(1))/p；再c₁0则非主部分ℓ≡χ_K(ℓ)(modp²)。原次数六、正负相位、+3log2及全部高度尺度沿文，B仍无上界。
+[R1300](results/R1300-original-archimedean-height-and-weighted-Fermat-cusp-denominators.md)：五域h(j)=(2p+O(logp))logB有效；c0主分母权≤(1+o(1))/p，再c₁0则非主ℓ≡χ_Kℓ(modp²)。原六次点及全尺度沿文，B无上界。
 
 [R1302](results/R1302-original-Fermat-quotients-and-full-relative-Mordell-Weil-rank.md)：原c0完整六点/CM角色给H/Q增秩≥5p−16、添ζp再乘p−1；各K扭正秩，无普遍上界。
 
-[R1304](results/R1304-original-Hurwitz-Klein-small-quotient-faithful-rank-and-root-numbers.md)：原c0在维h=(p−1)/6的Hurwitz小商B给K二次非挠类，并迫TD四项秩差≥φ(3^v)。真实Res同源底为D₀；全部Hurwitz支自动tame，N_B=p^(2h)，W(B^K)=(−2/p)、Std根数(−1)^h。R1310给单进程上界，未据符号排点。
+[R1304](results/R1304-original-Hurwitz-Klein-small-quotient-faithful-rank-and-root-numbers.md)：原c0给维h小商K非挠类及四项增秩≥φ(3^v)；Res底D₀、tame导子p^(2h)、根数(−2/p)沿文。R1310上界未排点。
 
 [R1306](results/R1306-original-Hurwitz-terminal-two-isogenies-and-Heisenberg-descent.md)：真实[p]分解的末核εω²、次末εω⁵；固定K₈例外外次末点群双射，原Z过末两箭头 iff[M(U)]=0。非零类在固定K₂例外外属唯一εω⁻¹单位线；全部分母局部零，Gaussian p处亦零，仅迫εω²类群，不据此排点。
 
@@ -64,11 +66,11 @@ R1218–24原Λ上B=P(Π·,·)完美、Q=TΠ自伴；Π仅full crystal，正方�
 
 R1257/68原A≅Λ*≅Λ、v=xe+qye、R=Aeven/Ann q、I=(xbar,y)，Hom(Msat/M,F/W)=Isat/I。R1269/70真实η及前驱给R/(I,q²)=W/(η,b₀,b₁)；保inactive、原Λ及整条剩余域socle，单trace不够。
 
-[R1273](results/R1273-original-integral-Abel-jets-and-period-ideal-last-CM-column.md)：实际z_j∈I，饱和末列恰z₁∉Σ_(j≥2)Wz_j+pI；未饱和由Γ全核图/P°单位末jet表达。保同一r、双deck、跨因子及I/pI。R1274部分p的b₀特征零非零不推modp单位或全局除点。
+[R1273](results/R1273-original-integral-Abel-jets-and-period-ideal-last-CM-column.md)：原z_j∈I，目标末行不在其余行+pI；Γ全核/P°单位保同一r、inactive、双deck、跨因子和I/pI。R1274特征零b₀非零不推modp单位。
 
-[R1275/79](results/R1279-original-two-terminal-periods-and-marked-elliptic-Lame-equations.md)：同一Fermat→E的Lamé算子和Cartier单位已付；实际G₊、η∈pW时唯一P_A/G₋皆非齐次。两周期同H₀，首端零只准降一层；保SS节点Φ_A^p和原p次乘子。完整非齐次源继续沿原文；当前保非零Hecke块及I/pI的全部接触行。
+[R1275/79](results/R1279-original-two-terminal-periods-and-marked-elliptic-Lame-equations.md)：同一E上G₊、G₋都是非齐次Lamé输入，保原p次乘子与SS节点Φ_A^p。首端零仅准降一层；L(TA)、Lb²PA与完整I/pI行仍待。
 
-[R1280](results/R1280-original-Q-weighted-Cartier-moment-and-parity-counterexample.md)：原含Q余核矩已化为同一Cauchy有限差分；纸核p47给c(S₀)=−3，否定整个p≡23(24)恒零猜测。保Q、全部常数和真实Taylor截断；未证全p单位，未替代实际末CM jet。
+[R1280](results/R1280-original-Q-weighted-Cartier-moment-and-parity-counterexample.md)：原含Q矩的真实Cauchy差分，纸核p47为−3否定23mod24恒零；全p单位及实际末CM行未付。
 
 [R1307](results/R1307-original-unit-Hecke-Cartier-system-and-period-ideal-rows.md)：原a₁=ε∞[B^n]P锁规范U,V满足DU=JV、DV=tJU−A、topV=1；J仅反演deg<degA，保非零/非约化Hecke块。全部残行恰ε∞⁻¹∂^h(ηDV−ξDU)(1)∈I/pI；最后行非包含仍待，不能以零谱链或删A替换。
 

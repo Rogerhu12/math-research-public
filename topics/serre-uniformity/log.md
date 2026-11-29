@@ -106,3 +106,10 @@
 - 根逐项核二挠全S3及奇处三次未分歧、K奇分歧支集、4O_M的四角色投影、mod16局部平方与两次Gaussian取整，范数常数9·2^16D不借泛用射线Minkowski。亲读Milne Theorem4.3核普通类群适用域；二进完整分解群非平凡的支保单位/一致化元。核每个负素位f=1及ℓ≡1(4)，任意Frobenius在G/I₀的闭截面给同剩余域好约化；p处真实超奇异与mod2/全二挠排零迹，ℓ|D的分解群保证偶迹。Tate支保实际负一分母。回读R24.1及R40.7/.12核Gaussian补支的实虚/非整j范围。未执行数学程序。
 - 上一状态已安全快进4da88be20099dcf94d28b528f53781d18e1d8bb3，唯一父e4042f6b793c89ef060c80dd1878e9ffd6bf68e1（2026-11-29 04:46:31 UTC），两README/本课题无差异，首次成功。05:07:27Z exec仍无可用执行环境；03:45:20Z之后未伪记实际pull。R1312候选2698c3be43659c9eecf718d5b7dead011fad17e6经根全文核通过，H/open完整前态归档。
 - 本push规则：本次R1312 API第3次安全快进；真实main e9ee40346e3ebdf9f150b2d949a2dd0783ef6818（2026-11-29 05:12:11 UTC），对父d824f0fdfb88c4cc67c8a711f3006552d86f2c22比两README/本课题差异为空。唯一父、expected_sha及force=false；拒绝即读新head比较重建。API非pull，恢复补真实pull；主目标OPEN。
+
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1313 原三标记符号与六权全部Cartier层
+
+- 根逐式核有限beta归一、B的两个真实S₃运输、齐次三商及全双边W的Pearson式；W在1单零，实际V的中段消项、两端恰d零与 monomial ideal 除法均保原Gram。J.23每级分部读取核(3j+2)!及3N+2，全r=2/5尺度和R1309修正一致。原u=θ(C_F)/(2γA_F^p)直接核Du=1，全部低阶D链给完整Cartier而非单槽；ε与y=ε⁶的p次因子、相对Frob的反序/反射符号逐行核。第一层0/1零阶、输出次数和指定系数给准确单位c，再核全六行及齐次公共因子；未假V全S₃固定，也未把低秩输出推输入为零。全文未运行数学程序。
+- 上一条R1312安全快进3e07c218f1fe20d763763ac3277caa55477a0815，唯一父e9ee40346e3ebdf9f150b2d949a2dd0783ef6818（2026-11-29 05:12:11 UTC）。初父3aed2fdf94ef328dcdc0529a0b9fd1003509ddf7更新UNKNOWN即读d824f0fdfb88c4cc67c8a711f3006552d86f2c22；再UNKNOWN即读e9ee40346e3ebdf9f150b2d949a2dd0783ef6818，各次两README/本课题差异空，第三次成功。R1313候选e705ddd81cbbbb930acd5d6cf477bee96618670d全文核通过；H/open完整前态归档，压缩仅已付接口，未撤任何结论。
+- 本push规则：本次R1313 API第1次安全快进；真实main 32989baab7705174ca36b5e6949f4c44a3f6f419（2026-11-29 05:15:52 UTC），对父3e07c218f1fe20d763763ac3277caa55477a0815比两README/本课题差异为空。唯一父、expected_sha及force=false；拒绝即读新head比较重建。API非pull，恢复补真实pull；主目标OPEN。
