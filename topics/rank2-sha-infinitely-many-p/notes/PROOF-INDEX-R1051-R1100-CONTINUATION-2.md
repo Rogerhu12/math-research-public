@@ -359,3 +359,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1082：mixed普通首格的真旧迹和单边属符号已证明**：K−3真实mixed两q旧迹为½ind(β/α)(Tq−2)P0；admissible q杀此首格，P0左trivial toric另由L(E,1)=0消。右属单位不足。仅模形式恒等式，不扩充原Selmer源。 [完整证明](../results/R1082-mixed-ordinary-first-coefficient-and-one-sided-genus.md)。
+
+
+**R1082：本原角色的全四元数箭头与split周期已证明**：真实q列角色、两M/M∨迹、全p/3质量和固定Hecke投影给原mixed读数=已付右属单位×完整Θ_q(ρ)。反射使归一Θ实且首个可能为½Σind²φ；非零未证。K−3全局源条件仍单独保留。 [完整证明](../results/R1082-faithful-quaternion-arrows-and-split-toric-element.md)。

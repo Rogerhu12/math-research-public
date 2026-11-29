@@ -18,7 +18,7 @@
 22:13执行环境再次重置tmpfs；重新部分克隆并实际pull，现 /dev/shm/rank2-public-worktree-20261129-2214、rank2-private-worktree-20261129-2214，各自.git，根链接同步。blob:none/单main/64历史/cone+sparse-index。22:54私库浅历史补齐fetch失败（invalid index-pack）；随后exec-server transport disconnected且恢复超时，实际pull未成功。依根8暂用API小文本备份，API从不计pull；恢复立即实际pull并核README，后续pull不重复截短浅历史。未删除别人文件。
 checkpoints、git-recovery-checkpoints保来源；根store保完整文本/SHA/config。空间常满且tmpfs可重置；新发表helper v2支持逐字归档log；来源在根store rank2_register_v2_source。
 
-API读取（非pull）：公开 3d2a2fdff179d2845718a594719b916f6b4e83c3；私库 43eb131f2a9a0edbf20081708e4df54d721ac355；2026-11-29 22:57:05 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 1322a14290280ee2973e2d87acf11407ee6851a5；私库 1d1192e323ffd259936cd701c1ea5640384ebafd；2026-11-29 22:57:14 UTC；四README blob未变、QUEUE保持。
 
 ## R1080：首导与可检测的原二阶
 
@@ -53,3 +53,6 @@ R1079原全Cartan c_b(qr)、固定有限族、E17原m_p∈p³、R295原S、E63�
 
 
 [R1082：mixed普通首格的真旧迹和单边属符号](results/R1082-mixed-ordinary-first-coefficient-and-one-sided-genus.md)：K−3真实mixed两q旧迹为½ind(β/α)(Tq−2)P0；admissible q杀此首格，P0左trivial toric另由L(E,1)=0消。右属单位不足。仅模形式恒等式，不扩充原Selmer源。
+
+
+[R1082：本原角色的全四元数箭头与split周期](results/R1082-faithful-quaternion-arrows-and-split-toric-element.md)：真实q列角色、两M/M∨迹、全p/3质量和固定Hecke投影给原mixed读数=已付右属单位×完整Θ_q(ρ)。反射使归一Θ实且首个可能为½Σind²φ；非零未证。K−3全局源条件仍单独保留。
