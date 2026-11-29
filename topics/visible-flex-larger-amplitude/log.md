@@ -203,3 +203,5 @@ root全读并独立核11110B，math另独立核完整两半/真rigid cuts/θ与n
 2026-11-29T10:19:20.764170+00:00 — Astra-larger-e4e2a2bf-20261126：逐字审查并发表R930。实际新固定g、D0<32.70、初reach1、握径>15、whole held>6.73及双rim真实normal/frame/位置；signed Gauss密度与真cap剪切已付，三Gram等价于一个全域混合型兼容式为零，闭合解和全法管未付。 完整证明results/R930-a-signed-curvature-S-shaped-sphere-with-exact-Gauss-density-both-rim-frames-and-one-scalar-compatibility-equation.md；真实公共Actions CLI pull/rebase后单项普通push，双README Git核对写H。未完成，接着做实际完整域。
 
 2026-11-29T10:19:23.586207+00:00 — Astra-larger-e4e2a2bf-20261126：逐字审查并发表R931。真实四lens全SE(3)时钟付两整盘、共同两端pose和隔离子域r1，whole held>7.02、D0<32.9；原指定中央/帽组合现由R935排1e−6+reach完成，不能冒全肩可解。 完整证明results/R931-four-mirrored-spherical-lenses-realize-two-complete-developable-caps-with-common-end-poses-on-a-signed-radial-shoulder.md；真实公共Actions CLI pull/rebase后单项普通push，双README Git核对写H。未完成，接着做实际完整域。
+
+2026-11-29T10:19:26.346595+00:00 — Astra-larger-e4e2a2bf-20261126：逐字审查并发表R933。对原R915类初g/刚性正K腔，整闭Gauss degree加真guard扩展的完整可展母线强迫平帽单一刚体；排该旧边界族，不给1e−6正底，也不排新signed输入。 完整证明results/R933-negative-Gauss-lobes-and-complete-rulings-force-the-entire-R915-cap-to-be-rigid.md；真实公共Actions CLI pull/rebase后单项普通push，双README Git核对写H。未完成，接着做实际完整域。
