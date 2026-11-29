@@ -282,3 +282,7 @@
 ## Run74：完整全角Codazzi势、实际Gauss剩余与真实双帽闭球
 
 [全部原任务](../notes/2026-11-29-run74-full-angular-codazzi-and-real-cap-shells.md)保11科学源参、原R780整输入、三族18stage/同一固定场三求值精度及三69相7网。固定Poisson真角尾、G/Gφ/两Codazzi、有限tilt、真实双端发展、actual F0三Gram与全物理几何同收；R820连续几何测试只在本场全假设实际通过时有效。26708B/7c49完整包和25169B/719500请求公开，原新raw只留runner，75不改本原预算。
+
+## R824：完整奇核、真实两对向圆周与有限偶扇区费用
+
+[完整11056B证明](R824-full-odd-kernel-and-finite-angle-two-ray-closure.md)将全Gauss严格等价于[P,Q]=0和detP+detQ=H，保无限角谱/真实两rim。给定even的整奇核可按真实tilt功能约束求解；单向幅平方与多向秩一矩阵只支付各自剩余方程。推得两实经线的绕数、角及复位置积分，原旋转even投影.145不够真实sin倾角.22的>.1476；另给一阶奇模真正强制Volterra系统。尚无有限非线性闭球解，所有完整even/odd残差与实际g0、全reach仍须支付。

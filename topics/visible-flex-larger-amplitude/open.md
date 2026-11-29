@@ -113,6 +113,7 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 - [R821](results/R821-full-angular-Codazzi-elimination-and-finite-tilt-cap-closure.md)全部物理角模的Codazzi与真双rim矩、热核、均值费用和有限tilt已显式；正反号真内packet可精确平衡均值闭合。74必须实际解剩余零均值Gauss并同时付正radicand、有限角及整个闭球，线性消去不授非线性逆。
 - [R823](results/R823-finite-shape-spectrum-rigidity-of-the-full-flat-rim-system.md)最高shape模通过无除法Volterra/反向sup能量迫零，有限V即使精确Codazzi和均值闭合仍不能给精确倾帽；实际最高G₂n界不冒Gram。74用固定真实无限角尾并收费完整G/Gφ/两端实发展，目标正容差仍以actual F0判断。
 - [R822](results/R822-two-real-waist-chords-and-a-finite-second-axis-displacement.md)给原两g全相等长空间directrix和真正局部全宽腰场，两实际腰弦<.296；但其raw尖钟又被完整幅宽回归严格排除。独立2.66长双轴模块有真位移/末frame不变、全宽局部主曲率<4.76和不折> .196。73必须把真正多轴完整拼入原零相和所有端姿/全角/两肩，不能把1D或单模块冒全闭球。
+- [R824](results/R824-full-odd-kernel-and-finite-angle-two-ray-closure.md)精确分解全奇线性核与偶Gauss，真实两对向经线须同时支付角和两分量位置；原even场跨径投影.145小于sin倾角.22所需>.1476，原j3高度核的有限tilt功能又为0。必须在实际改动even上重求有非零tilt的真奇核、完整偶Gauss及同一闭球，不把单小奇异值或任意幅缩核当有限解。
 - 原43/44取消而坐标失存；63/64保原后缀预算，旧同点未返与新零场明确区分。其他原活动计算及完整末验证按HANDOFF继续，不以子问题或局部返回收尾。
 
 全部几何比例、一个固定g、全域1e−6与原输入的空间/频率/时间精化必须在同一个闭场上同时成立；未做到时接着下一个真实欠项。根§15保源参/run/整身份和必要结论，不以保存raw代替解题。
