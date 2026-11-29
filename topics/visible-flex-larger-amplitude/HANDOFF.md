@@ -48,4 +48,4 @@ R777全30/21输入及R774/49/40/46/48/R769/R771终态保全；33–35取消、41
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull a17351d6ec92a3d4a35a6bed9d69b1913f36575d
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull fc9fff55a25a305e48be8074c9dba83fcacc44ba
 <!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull 1b39864aa71886d6df8a60357f27e186169abdc0
-<!--run65-balanced-crowns-negative-waist-->65 [实测](notes/run65-balanced-crowns-negative-waist-46201968538-1.json) 双README真pull 1bdfcbae4814471112b2023ec80e0ec0a80e918f
+<!--run65-balanced-crowns-negative-waist-->65 [实测](notes/run65-balanced-crowns-negative-waist-46201968538-1.json) 双README真pull d96d1ff22e67d6822270b5118bbe5660108117ea
