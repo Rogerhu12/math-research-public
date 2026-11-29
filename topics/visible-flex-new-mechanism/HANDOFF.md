@@ -4,7 +4,7 @@
 
 ## 规则、同步与实际前沿
 
-公开最近成功的终端 pull／双 README 检查为 **2026-11-29 00:00:34 UTC / 45803ac87911bff804fcd930cd74b3b5fa129bc9**。私库最近实际终端 pull 为 **2026-11-29 00:00:36 UTC / 924bcc60d10fc188a638a6ad689b6012a59b79c4**；QUEUE 唯一本课题行仍为本会话进行中。此次实际命令为 Actions run46202154336 中的 git pull --rebase --no-autostash origin main，零科学、零仓库写；完整收据见 computations/actual-rules-sync-during-executor-outage-20261128.json。原 artifact15285897494/755B/SHA916bf3eac143882d4146a9682d302635e3c3121400dc587d4f9499a818d7f20e。
+公开最近成功的终端 pull／双 README 检查为 **2026-11-29 00:00:39 UTC / 30078659a235b01a8377cb2406b3d2ba065653c5**。私库最近实际终端 pull 为 **2026-11-29 00:00:41 UTC / aaa4a72727cb361cd6d67a16da965892dbb4b792**；QUEUE 唯一本课题行仍为本会话进行中。此次实际命令为 Actions run46202154336 中的 git pull --rebase --no-autostash origin main，零科学、零仓库写；完整收据见 computations/actual-rules-sync-during-executor-outage-20261128.json。原 artifact15285897494/755B/SHA916bf3eac143882d4146a9682d302635e3c3121400dc587d4f9499a818d7f20e。
 
 公开根 blob **99c5ad8d06e939e6cfbbab1afdeffa5463f15f18**、课题 **d0432faff569c8e9af7ed4809847e12880976c11**、私根 **1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a** 全未变，根16已读。至少每小时实际 pull；每次比双 README，有变只读差异立刻执行。NFF立即实际 pull/rebase 重推；每条结论即推。
 
