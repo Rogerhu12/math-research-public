@@ -109,3 +109,7 @@
 ### R295§44：完整循环同源迹、实际faithful首角与反向偶层成本
 
 保逆Frobenius标A*及全部p+1真邻居，KS搬运为1/p，原邻居残数成为同一中心的完整高jet；其实际首振幅为ξ^(−p^r)，不可用无权T_p=0消除。给反向两层的准确指数分母和所有diamond标。 [同编号全文](../results/R295-original-s-inert-marked-poles-and-cartier-readers.md)。
+
+### R295§45：固定权原形式在指定faithful邻居角色上无穷素非零
+
+固定权25的原A非零值给真实邻居的25/(p+1)首项；全分歧线域与非分歧根单位域不交，用固定正密度进展的全球Galois将ξ⁻²⁵系数送到所需ξ⁻¹，保持每个物理代数值。只主张指定有限周期非零，不转移p估值。 [同编号全文](../results/R295-original-s-inert-marked-poles-and-cartier-readers.md)。
