@@ -46,3 +46,5 @@ R830 正处理实际对偶空间到 L² 的回收、真端口和经典两阶迹�
 R765 paid35和R805首接受的完整作业/上传均自然结束后，只接其原terminal/continuation/identity、所有祖cost及整个ZIP成员索引。两纯metadata源已根全文/哈希核验，原provider、完成时刻和强ETag均单独检查；不取旧日志、不运行科学、不把provider digest冒作整个ZIP重新哈希。原科学准确续接和R811真实父绑定随后进行。
 
 R819 [真实诱导度量的设计路径](results/R819-fixed-material-design-homotopy-from-the-true-induced-metric.md)及两完整源已根与独立审查并发表：保全部Cholesky系数一阶导、三世界curl、同一位置六迹和两帽实际过渡。λ改变材料，仅用于选材；λ=1之后须固定同一个g再精化，不能把设计曲线当物理等距族。有限角资格仍未过。
+
+R823 [真实子午线上的三世界闭合](results/R823-convex-three-component-world-closure-on-the-true-meridians.md)与两完整源已根/terminal审并发表：真正径权凸势、同一周期三维偏置及唯一物质原函数保全部径/角导和非零位移余项；全圈图失败回到完整未消元空间。已修正冻结非零偏置时随真实X变化的导数，完整新物理列仍保留；未授非零等距根。
