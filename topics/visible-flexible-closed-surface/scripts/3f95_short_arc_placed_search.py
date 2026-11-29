@@ -166,7 +166,7 @@ def runlevel(ports,d,box,space,x,work,common,rotation,steps,top,cut_derivative=N
         item=dict(step=it,space=space,physical=current,registration=rotation,field_sha=out['sha'],
                   coefficient_sha=design.arrsha(y),target_sha=target,branch=mode,feasible=all(map(geo.sample_feasible,obs)),
                   train_target=design.arrsha(gt),common_target=design.arrsha(gc),train=proj.compact(obs[0]),
-                  common=proj.compact(obs[1]),minimum_z=[o['zmin'] for o in obs],projection=diag)
+                  common=proj.compact(obs[1]),support_screen=proj.support_screen(obs),minimum_z=[o['zmin'] for o in obs],projection=diag)
         with log.open('ab') as f:f.write(proj.canonical(item)+b'\n')
         proj.emit('placed_field',**item)
         return item
@@ -174,7 +174,13 @@ def runlevel(ports,d,box,space,x,work,common,rotation,steps,top,cut_derivative=N
     item=save(0,d,x,gt,gc,obs,'input',{})
     best=(obs[1]['gram'],x.copy(),d,item) if item['feasible'] else None
     damping=.002
-    for it in range(1,steps+1):
+    it=0
+    descent_steps=0
+    while descent_steps<steps:
+        it+=1
+        if it==steps+1:
+            proj.emit('placement_recovery_continues',space=space,feasible_descent_steps=descent_steps,
+                      requested_feasible_descent_steps=steps,physical=d)
         ps=[joint.placement_jets(ports,d,q,design.base.upper.polynomials,cut_derivative) for q in (a,b)]
         H,B,P,grad,w=joint.assemble(band,a,x,gt,OPTIONS,ps[0])
         geometry=geo.prepare(band,[a,b],x)
@@ -184,12 +190,20 @@ def runlevel(ports,d,box,space,x,work,common,rotation,steps,top,cut_derivative=N
         accepted=False;wall=False;attempts=[]
         for attempt in range(7):
             reserve=wall and attempt>=2
+            if restoration:
+                weight=(1.,.65,.35,.15,.05,.015,0.)[attempt]
+                constraints=proj.restoration_halfspaces(geometry,weight)
+                current_gradient=np.zeros_like(grad)
+            else:
+                weight=0.
+                constraints=proj.buffered(geometry) if reserve else geometry
+                current_gradient=grad
             try:
-                dx,rep=joint.project_system(H,B,P,grad,damping,proj.buffered(geometry) if reserve else geometry,
+                dx,rep=joint.project_system(H,B,P,current_gradient,damping,constraints,
                            ps,physical_parameters(d),lo,hi,top)
             except (ValueError,ArithmeticError,LinAlgError) as error:
                 attempts.append(dict(mu=damping,error=str(error)));damping*=5;continue
-            detail=dict(mu=damping,reserve=reserve,**rep)
+            detail=dict(mu=damping,reserve=reserve,phase_one=restoration,recovery_interior_weight=weight,**rep)
             attempts.append(detail)
             detail['direction_status']='dual_converged' if rep['optimized'] else 'approximate_dual'
             if not np.isfinite(dx).all():
@@ -219,7 +233,7 @@ def runlevel(ports,d,box,space,x,work,common,rotation,steps,top,cut_derivative=N
                 feasible=all(map(geo.sample_feasible,trial))
                 if not feasible:
                     wall=True
-                    if not restoration or max(map(proj.violation,trial))>=oldv*(1-1e-5):
+                    if not restoration or max(map(proj.violation,trial))>=oldv*(.8 if attempt<3 else .99999):
                         continue
                 x,d,a,b,gt,gc,obs=y,nxt,na,nb,ng,ngc,trial
                 item=save(it,d,x,gt,gc,obs,'restore' if restoration else 'feasible_descent',
@@ -227,6 +241,8 @@ def runlevel(ports,d,box,space,x,work,common,rotation,steps,top,cut_derivative=N
                 if feasible and (best is None or ob['gram']<best[0]):
                     best=(ob['gram'],x.copy(),d,item)
                 damping=max(1e-9,damping*(.7 if alpha<.25 else .45))
+                if not restoration:
+                    descent_steps+=1
                 accepted=True;break
             if accepted:break
             damping*=5
@@ -235,7 +251,7 @@ def runlevel(ports,d,box,space,x,work,common,rotation,steps,top,cut_derivative=N
             break
     if best is None:
         raise ArithmeticError('No feasible placement and field at this level')
-    proj.emit('placement_selected',space=space,chosen=best[3],acceptance_sha=arc.hashfile(log))
+    proj.emit('placement_selected',space=space,chosen=best[3],feasible_descent_steps=descent_steps,requested_feasible_descent_steps=steps,acceptance_sha=arc.hashfile(log))
     return best[1],best[2],best[3]
 
 
@@ -248,12 +264,17 @@ def main():
     p.add_argument('--cut',type=float)
     p.add_argument('--half-turn',type=int,choices=(0,1))
     p.add_argument('--moving-cut',action='store_true',help='Before freezing, also fit the receiving latitude within a paid cap strip')
+    p.add_argument('--support-reserve',type=float,default=.14,
+                   help='Sampled bridge W floor, strictly above the physical .113 reach radius; default .14')
     p.add_argument('--design-steps',type=int,default=80)
     p.add_argument('--frozen-steps',type=int,default=60)
     p.add_argument('--top',type=int,default=3)
     o=p.parse_args()
     if min(o.design_steps,o.frozen_steps,o.top)<1:
         p.error('Positive solve counts required')
+    if not (.113<o.support_reserve<=.14):
+        p.error('The bridge support reserve must lie in (.113,.14]')
+    geo.LIMITS['support']=o.support_reserve
     o.work.mkdir(parents=True,exist_ok=True)
     out=Path(tempfile.mkdtemp(prefix='placed-arc-',dir=o.work))
     data=o.data or out/'m12-prefix-data.npz.gz'
@@ -279,7 +300,7 @@ def main():
     proj.D=d
     common=proj.common_grid(ports)
     x=np.zeros((proj.DYNAMIC[0][0]-1)*(3*proj.DYNAMIC[0][1]+2))
-    proj.emit('real_placed_seed',screen_sha=arc.hashfile(o.screen),early_sha=screen['early_sha'],seed=seed,
+    proj.emit('real_placed_seed',bridge_trial_limits=geo.LIMITS,continuous_support_radius=.113,screen_sha=arc.hashfile(o.screen),early_sha=screen['early_sha'],seed=seed,
               box=box,common_grid=proj.grid_sha(*common),native=native_checks(ports,d,proj.DYNAMIC[0],x,derivative),
               schur=joint.self_test(),dynamic=proj.dynamic.self_test(),geometry=geo.self_test())
     prior=proj.DYNAMIC[0]
