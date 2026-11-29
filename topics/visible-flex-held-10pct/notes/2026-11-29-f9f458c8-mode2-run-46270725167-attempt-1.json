@@ -1,0 +1,73 @@
+{
+  "scope": "Actual execution receipt; no closed-family completion claim",
+  "target": "q20",
+  "run_id": "46270725167",
+  "attempt": "1",
+  "source_head": "8fb218263113aafd21fec99f85b6d254c581e7a1",
+  "numerical_arrays_in_git": false,
+  "actual_pull_rule_read_heads": [
+    "8fb218263113aafd21fec99f85b6d254c581e7a1"
+  ],
+  "actual_result": {
+    "target": "q20",
+    "modes": 24,
+    "delta": 0.17150966322614214,
+    "actual_q": 0.20000109659082244,
+    "linear_port_fixed_prefix": "/home/runner/work/_temp/mode-two-highq/fixed-q20-m24/fixed.json.gz",
+    "prefix_sha256": "8281b52b7fb6e6ee690a71421c0da92e4a575ffec6d5c96e0131bee32eac5252",
+    "height_sha256": "ea0b6c1f98184b6f3d6b24bc0471b3fa92e7ff356659fc37e01347888d8f05fc",
+    "stage": "nonlinear_attempt",
+    "true_coupled": false,
+    "accepted_tail_scales": [],
+    "last_error": "FloatingPointError(\"Weighted finite DN trial failed {'failed': None, 'residual': 2.5061751991888343e-08, 'lastIteration': None}\")",
+    "coupled_summary_sha256": "39364a338f7febea6cec17a0abf941da172e7bdc40793b6aadeb6d10637bb101"
+  },
+  "checkpoint_files": [
+    {
+      "path": "fixed-q20-m24/fixed.json.gz",
+      "size": 21545,
+      "sha256": "8281b52b7fb6e6ee690a71421c0da92e4a575ffec6d5c96e0131bee32eac5252"
+    },
+    {
+      "path": "fixed-q20-m24/fixed_coeff_00.npy.gz",
+      "size": 4229584,
+      "sha256": "55ed9bdce05b06a14309948f43b641bc518481eb3d503e3bdfd1890271178186"
+    },
+    {
+      "path": "fixed-q20-m24/fixed_coeff_01.npy.gz",
+      "size": 1357098,
+      "sha256": "2427aac8ca0414393a13815f90d0a3246eb234fb6d07ab50d1734b34770587ad"
+    },
+    {
+      "path": "q20-H.json",
+      "size": 3605,
+      "sha256": "ea0b6c1f98184b6f3d6b24bc0471b3fa92e7ff356659fc37e01347888d8f05fc"
+    },
+    {
+      "path": "q20-actual-coupled/effective-tail-config.json",
+      "size": 2327,
+      "sha256": "6ad97cdec531287565a7a22cfc55b267b712f9d8f4366f801342031c573881ea"
+    },
+    {
+      "path": "q20-actual-coupled/iteration-recovery.json.gz",
+      "size": 76189,
+      "sha256": "611eaa8b7d3f12e60f7e9fb189c36a9af630c7ce7683110e2a8f68bc782381f0"
+    },
+    {
+      "path": "q20-actual-coupled/response_0001.json.gz",
+      "size": 79885,
+      "sha256": "d79cf52719adf6c1b1873d559f76f19e99c131c96fd34925b128b33878105205"
+    },
+    {
+      "path": "q20-actual-coupled/summary.json",
+      "size": 19444,
+      "sha256": "39364a338f7febea6cec17a0abf941da172e7bdc40793b6aadeb6d10637bb101"
+    },
+    {
+      "path": "result.json",
+      "size": 712,
+      "sha256": "7aafe63f980eae2549a455bf27b83d8ab78581fdda647fea7ee8146305e1e9cf"
+    }
+  ],
+  "rules_read_head": "68fb62cd03eeb135362f5ae23ea1f8b9288affba"
+}
