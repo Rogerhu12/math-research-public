@@ -88,6 +88,32 @@ def choose(screen,caps,wanted_cut,wanted_flip,moving_cut=False):
     return row,box
 
 
+def initial_field(path,screen_path,early_path,donor):
+    """Read the actual fine endpoint-preserving field and its producer receipt."""
+    if early_path is None:
+        raise ValueError('A preconditioned earlier-cap field needs its matching cap certificate')
+    summary=json.loads((path.parent/'early-seeds.json').read_text())
+    sha=arc.hashfile(path)
+    rec=next((r for r in summary['states'] if r['field_sha']==sha and r['tag']=='fine'),None)
+    source=arc.hashfile(HERE/'3f95_short_r349_early_seeds.py')
+    ids=(donor.payload_sha,arc.hashfile(screen_path),arc.hashfile(early_path),source)
+    if (summary['schema']!='actual-earlier-R349-geometry-seeds-v1' or rec is None or
+        (summary['donor'],summary['screen'],summary['cap'],summary['source'])!=ids):
+        raise ValueError('The genuine fine earlier-seed receipt or its physical inputs differ')
+    with np.load(path,allow_pickle=False) as f:
+        if tuple(str(f[k]) for k in ('donor','screen_sha','early_sha','design_source'))!=ids:
+            raise ValueError('Earlier seed physical identity differs inside its packet')
+        space=tuple(map(int,f['space']))
+        physical=tuple(map(float,f['physical']))
+        rot=int(f['rotation'])
+        x=f['x'].copy()
+    if (space!=(12,8) or tuple(rec['design'])!=physical or rec['registration']!=rot or
+        design.arrsha(x)!=rec['coef_sha'] or x.shape!=((space[0]-1)*(3*space[1]+2),)
+        or not np.all(np.isfinite(x))):
+        raise ValueError('The earlier seed representation or coefficient identity differs')
+    return dict(physical=physical,rotation=rot,space=space,x=x,archive=sha,coefficient=rec['coef_sha'])
+
+
 def field(ports,d,t,u,space):
     if WIDTH is not None:
         WIDTH.trim_length_caches(ports,d[3])
@@ -283,6 +309,7 @@ def main():
     p.add_argument('--cut',type=float)
     p.add_argument('--half-turn',type=int,choices=(0,1))
     p.add_argument('--moving-cut',action='store_true',help='Before freezing, also fit the receiving latitude within a paid cap strip')
+    p.add_argument('--initial-seed',type=Path,help='Use the actual earlier fine seed NPZ with its sibling early-seeds.json')
     p.add_argument('--moving-length',action='store_true',help='With --moving-cut also design physical bridge length inside the screened span')
     p.add_argument('--support-reserve',type=float,default=.14,
                    help='Sampled bridge W floor, strictly above the physical .113 reach radius; default .14')
@@ -317,7 +344,15 @@ def main():
         if o.early is None:
             p.error('--moving-cut requires the actual earlier-cap certificate')
         derivative=mod('3f95_short_r349_native_cut_derivative').right_cut_derivative
-    seed,box=choose(screen,caps,o.cut,o.half_turn,o.moving_cut)
+    warm=initial_field(o.initial_seed,o.screen,o.early,original) if o.initial_seed else None
+    selection=screen
+    if warm is not None:
+        rows=[r for r in screen['rows'] if tuple(r['design'])==warm['physical']
+              and r['registration_half_sector']==warm['rotation']]
+        if len(rows)!=1:
+            raise ValueError('The actual earlier seed has no unique source registration')
+        selection=dict(screen,rows=rows)
+    seed,box=choose(selection,caps,o.cut,o.half_turn,o.moving_cut)
     if WIDTH is not None:
         lengths=[r['design'][3] for r in screen['rows']]
         box['length_interval']=[min(lengths),max(lengths)]
@@ -328,8 +363,14 @@ def main():
     # The end-window sites in the common grid use the selected physical L.
     proj.D=d
     common=proj.common_grid(ports)
-    x=np.zeros((proj.DYNAMIC[0][0]-1)*(3*proj.DYNAMIC[0][1]+2))
-    proj.emit('real_placed_seed',bridge_trial_limits=geo.LIMITS,continuous_support_radius=.113,screen_sha=arc.hashfile(o.screen),early_sha=screen['early_sha'],seed=seed,
+    if warm is None:
+        x=np.zeros((proj.DYNAMIC[0][0]-1)*(3*proj.DYNAMIC[0][1]+2))
+        warm_receipt=None
+    else:
+        x=design.transfer(warm['x'],warm['space'],proj.DYNAMIC[0])
+        warm_receipt={k:v for k,v in warm.items() if k!='x'}
+        warm_receipt['transferred_coefficient']=design.arrsha(x)
+    proj.emit('real_placed_seed',initial_field=warm_receipt,bridge_trial_limits=geo.LIMITS,continuous_support_radius=.113,screen_sha=arc.hashfile(o.screen),early_sha=screen['early_sha'],seed=seed,
               box=box,common_grid=proj.grid_sha(*common),native=native_checks(ports,d,proj.DYNAMIC[0],x,derivative),
               schur=joint.self_test(),dynamic=proj.dynamic.self_test(),geometry=geo.self_test())
     prior=proj.DYNAMIC[0]
