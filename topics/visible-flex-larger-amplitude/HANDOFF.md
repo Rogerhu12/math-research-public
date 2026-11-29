@@ -44,4 +44,4 @@ root于2026-11-29 09:00:24 UTC实际git pull --rebase至`534b969dfbf61394456b5e5
 <!--run110-continuous-material-dwell-torus-->110 [实测](notes/run110-continuous-material-dwell-torus-46241134473-1.json) 双README真pull 16a92fff58766d211b1a92f798d7ac420023e748
 <!--run108-retained-four-mass-torus-->108 [实测](notes/run108-retained-four-mass-torus-46240685107-1.json) 双README真pull 8d84673205078056d06191888948998532822e1f
 <!--run104-real-marked-area-and-shear-->104 [实测](notes/run104-real-marked-area-and-shear-46239025509-1.json) 双README真pull 746ec009b9e2a382004e01d16770338c59096fa3
-<!--run112-prescribed-exit-shoulders-->112 [实测](notes/run112-prescribed-exit-shoulders-46245274968-1.json) 双README真pull 264769deeb537a5c2f77418d6025caf72567c2d7
+<!--run112-prescribed-exit-shoulders-->112 [实测](notes/run112-prescribed-exit-shoulders-46245274968-1.json) 双README真pull e186cd94876d1fd8f547706e271492f84bdd28e4
