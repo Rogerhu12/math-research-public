@@ -104,6 +104,8 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7与bad Bp−7/good Bp−5下Hankel det−T
 
 [R1282](results/R1282-original-quartic-Cartan-character-and-all-class-three-quotients.md)：对全部p>37、p≡1(3)及任意j，原商域h(k_N)≠3。p≡7(12)的λ⁴在p外无分歧、主理想映至α⁴；保四相位得S₃²≡T²或DY²。无范数q排整数零差，首q≤13给完整p≤8788，十六域全部整数迹逐项排尽；907/67须最后q23，不能提前删。公开脚本待限额恢复补执行回执，不把机械核验作纸证登记门。
 
+[R1283](results/R1283-original-class-two-exclusion-and-class-four-sole-quotient.md)：全部p>37、p≡1(3)、任意j与任意二挠域下h(k_N)≠2；若h(k_N)=4则仅余(|d_K|,p)=(1012,43)。完整h2/h4表先由R15/R119筛至六域，原平方/四次纯主化的全部S₂/S₄整数迹再排；保q=p/Tate例外及唯一未排对，不宣其由真实曲线实现。纠缠时该对已另被R1276排除。继续未界定的域与非整分支，不延长有限43扫描。
+
 ## O4：同一actual格、完整MW与指定CM盘
 
 固定p=12g−1=6N+5、m=3N+2、a=m²、e0=m(p+1)、r=1−b³、A=bQ(b³)。R1218–24原Serre tensor/image与第二PD/Fil主极化已付；D=π^(−2m)f*是原余切同构，df余核(π^(p−1))^(2N)⊕π^p。Lie=RΛ，B=P(Π·,·)完美，Q=TΠ自伴、Dδ自伴且反交换。Π只在full crystal。

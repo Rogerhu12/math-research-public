@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：65b2886bc66e1af125d7833d12acf31251c569bc**（2026-11-29T01:27:26Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：7972b341b9bce61ccf28b4559edbb2fa80bf3d95**（2026-11-29T01:30:16Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 会话环境曾失联及磁盘满，已保全候选并将本会话partial clone移至/tmp；原路径仍可用，全部经过沿log。root管main，代理只写candidate；数学程序仅公开Actions，本地只文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，非快进立即rebase重试。
 
@@ -43,6 +43,8 @@ R1271：p≡1(3)全部原异常曲线模2为S3，L/k₂反圆分三次仅准导�
 公开Actions待执行：源码ab72100a05c6636a7bd054c7e4ab3adc781b8eb5；01:20Z dispatch被API限额403阻止，reset 01:35:51Z，未创建run。原类数三完整范围p≤8788、十六域及所有整数Hasse迹；见[核验请求](notes/2026-11-29-original-class-three-trace-check.md)。只为新的完整有限证明表，不重跑旧窗口。
 
 [R1282](results/R1282-original-quartic-Cartan-character-and-all-class-three-quotients.md)：对全部p>37、p≡1(3)及任意j，原商域h(k_N)≠3。p≡7(12)的λ⁴在p外无分歧、主理想映至α⁴；保四相位得S₃²≡T²或DY²。无范数q排整数零差，首q≤13给完整p≤8788，十六域全部整数迹逐项排尽；907/67须最后q23，不能提前删。公开脚本待限额恢复补执行回执，不把机械核验作纸证登记门。
+
+[R1283](results/R1283-original-class-two-exclusion-and-class-four-sole-quotient.md)：全部p>37、p≡1(3)、任意j与任意二挠域下h(k_N)≠2；若h(k_N)=4则仅余(|d_K|,p)=(1012,43)。完整h2/h4表先由R15/R119筛至六域，原平方/四次纯主化的全部S₂/S₄整数迹再排；保q=p/Tate例外及唯一未排对，不宣其由真实曲线实现。纠缠时该对已另被R1276排除。继续未界定的域与非整分支，不延长有限43扫描。
 
 ## O4：同一actual格、完整MW与指定CM盘
 
