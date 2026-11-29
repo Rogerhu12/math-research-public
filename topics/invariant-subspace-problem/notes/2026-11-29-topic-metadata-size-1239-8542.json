@@ -1,0 +1,20 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "kind": "native-git-ls-tree-size-audit",
+  "utc": "2026-11-29T12:39:47.931145+00:00",
+  "commit": "b58b76596b84e12c93319e45a90bb040860117d9",
+  "topicTree": "a4fdb63bf7d05efdb19fa2b3d3bcc93228e8fb6f",
+  "blobs": 12235,
+  "totalBytes": 155574766,
+  "markdownAtLeast100000": [],
+  "filesOver5MiB": [],
+  "metadataBytes": {
+    "HANDOFF.md": 9788,
+    "README.md": 5097,
+    "log.md": 81462,
+    "open.md": 30387,
+    "results.md": 89279
+  },
+  "mathematicsExecuted": false,
+  "source": "actual local git ls-tree -r -l HEAD; Git may lazily fetch required blob metadata; no API request"
+}

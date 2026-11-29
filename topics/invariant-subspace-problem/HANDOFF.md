@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** e74d1a5d2b92d8e33262cde53f12768aab8dc9b5（2026-11-29T12:37:09.046742+00:00，本地终端真实pull --rebase成功，两README无差异）。
-- 私库QUEUE本会话进行中；2026-11-29 11:45:49 UTC恢复部分检出后真实pull，根规矩无变、状态相符；私有回执不公开。
-- **执行环境：** 本地11:41恢复，私库11:45真实pull已补；public Actions持续实pull/rebase/push，无数学重跑。前私库runner失败/小时阻塞保历史。题11:42:52核155043525B无超限[回执](notes/2026-11-29-topic-metadata-size-1143-8542.json)，12:42前核。
+- **最近实际 pull / 已读规则提交：** a90618c4ead6fbb92528db57a979f9b4fa2c2a9c（2026-11-29T12:42:24.184713+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- 私库QUEUE本会话进行中；2026-11-29 12:37:43 UTC恢复部分检出后真实pull，根规则无变、状态相符；私有回执不公开。
+- **执行环境：** 本地终端真实pull/rebase/push持续；API限流后停用。题12:39:47核155574766B、无MD≥100KB/单件>5MiB[回执](notes/2026-11-29-topic-metadata-size-1239-8542.json)，13:39前复核。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-H-nine-monic-3470-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-simple-B-units-3475-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -31,7 +31,7 @@
 - S0/Lt0全闭：615次QQ覆盖与全部退化面；9d0c真163.601秒/0，源/回执/旧失败保总定理与归档。
 - 一般LS保(Pf,Pt)非同时零、Δ0的Φ，四值二次/三一次、六投影/四Gram仅必要。自由f/t低NP/jet原身份已成、η余项全保；新9自由变量原N4三个ell缩放短式全返，6ms/359乘/9零差，无mean/W/Phi假设或逆。原失败保档。
 - Delta0/W对ell首项零整支(u=1/2,Q=2)已闭，W0可付u(Q+2)−2；W0整k=−1线已闭，末非约化域原D=0，可付k+1。原完整98/12次覆盖、整域返回及实测源3769e6d6/43393adf均在正文。
-- **W旧闭支/冻尾保。** 特殊Z活动T全C5分歧闭，pa2仅余别处node。新[两真14次中心/同点cusp](results/R150-appendix-unit211-special-Z-remaining-node-two-degree-fourteen-centers-and-same-point-simple-cusp.md)：实际割线单位规范化+B配对付Π(Σ)，真A两jet判别式头2458080/1373；全14厚度保，T分歧仍含两系数式/三共r一次式。只是必要中心环境，未联合执行/排空/计临界长度。
+- **W旧闭支/冻尾保。** 特殊Z剩余pa2真14次node环境保。新[simple-B分歧A1/t原unit](results/R150-appendix-unit211-special-simple-activity-cusp-original-A1-t-units-and-double-value-layer.md)：同Fβ(A)/Fβ′(A)的8普通常数付曲率四原因子含0∞双重；t0真polar两多项式QQ互素、全部∞返原1。h0/kunit；k1的moment恰(b−1/2,λ−1/2−w,w²)，NV给dB=2f+w(4u−4f−p)，未删厚度，续全原约束。
 - **Q=1−u整个原图已闭，全局付u+Q−1。** 全QQ/模根/三整域返回、准确源和冻结失败保总证及归档。
 - **旧D≠0值图等权b=c全闭，仅该图付ell−u；W另付k+2/Q−2。** 824次覆盖及末m半QQ单位保总定理/归档，旧600秒门不重放。
 
