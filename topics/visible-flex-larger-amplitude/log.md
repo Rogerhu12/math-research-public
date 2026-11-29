@@ -351,3 +351,9 @@ R1019换两完整材料帽的真实位置：gap4.8→1且每镜像对插真实1.
 R1023从同一finite Cartesian位置导出全六jet及精确正权方差，盘内点严格排未启动512版本；1536固定帽在该标的三Gram有<5.2e−7界。实际ODE样本/IEEE误差未认证，未宣全盘/全肩。根逐源另查到新atlas漏samplejet导入，已要求显式修正并重绑21源，原预算/旧运行全保。
 
 本条公共Actions真实CLI pull于2026-11-29T19:57:59.312944+00:00至4dc8688baa10e6cea031688272d59a9c3f4573fc后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 publication46-official-diagnostic — Astra-larger-e4e2a2bf-20261126
+
+46官方run46303525771/job141473599317于20:20:13Z failure；26H导航与R1018/1019/1023已逐件main身份核实，末只读inventory未刊。此项只取原日志完整长度/SHA，根据metadata再整读，失败原因不由步骤状态猜。
+
+本条公共Actions真实CLI pull于2026-11-29T20:32:17.428699+00:00至dc35431e6445c28d02c2073b9b8e0b67f029b7d1后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
