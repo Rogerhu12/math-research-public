@@ -33,24 +33,44 @@ api=native.api
 MANIFEST=NOTES/"2026-11-09-db6f-tail-inc-flat17-m12-critical-r01-s64-q512-manifest.json"
 
 
-def install(port,data,report,cache):
+def install(port,data,report,cache,parent_cache=None,parent_report=None):
     rec=json.loads(report.read_text())
     meta=json.loads(MANIFEST.read_text())
-    rows=rec["source_blocks"]
-    if (len(rows)!=24 or len(meta["files"])!=len(rows)
-            or rec["manifest_sha256"]!=arc.hashfile(MANIFEST)
-            or rec["script_sha256"]!=arc.hashfile(HERE/"6a65-m12-stream-tail-exact-endpoint.py")
-            or rec["endpoint_cache_sha256"]!=arc.hashfile(cache)
-            or arc.hashfile(data)!=api.joint.ad.base.DATA_SHA
-            or rec["integrated_spans"]!=18552 or not rec["exact_radial_normalization_checked"]
-            or rec["source_commit"]!=recover.SOURCE_COMMIT):
+    if (rec["manifest_sha256"]!=arc.hashfile(MANIFEST) or rec["endpoint_cache_sha256"]!=arc.hashfile(cache)
+            or arc.hashfile(data)!=api.joint.ad.base.DATA_SHA):
         raise ValueError("Different original integrated common-cut data")
-    for row,source in zip(rows,meta["files"]):
-        name=Path(source["path"]).name
-        key=name.split("-raw")[1].split(".f64")[0].replace("-part","-")
-        if (row["file"]!=name or row["git_blob"]!=recover.BLOBS[key]
-                or any(row[k]!=source[k] for k in ("sha256","bytes","rows"))):
-            raise ValueError("Different original integrated tail source block")
+    if rec["schema"]=="3f95-original-R21-compact-common-cut-endpoint-v1":
+        if rec["script_sha256"]!=arc.hashfile(HERE/"3f95_r262_compact_common_endpoint.py"):
+            raise ValueError("Different compact endpoint producer")
+        source=rec["source"]
+        if "existing_cache_sha256" in source:
+            if parent_cache is None or parent_report is None:
+                raise ValueError("Supply both parents of the compact endpoint cache")
+            parent=json.loads(parent_report.read_text())
+            if (arc.hashfile(parent_cache)!=source["existing_cache_sha256"]
+                    or arc.hashfile(parent_report)!=source["existing_report_sha256"]
+                    or parent["manifest_sha256"]!=rec["manifest_sha256"]
+                    or parent["endpoint_cache_sha256"]!=source["existing_cache_sha256"]):
+                raise ValueError("The compact endpoint has a different full-cache source")
+            with np.load(parent_cache,allow_pickle=False) as prior,np.load(cache,allow_pickle=False) as actual:
+                if any(not np.array_equal(actual[k],prior[k]) for k in rec["components"]):
+                    raise ArithmeticError("The compact endpoint changed an original native component")
+        elif (source["original_source_pieces"]!=24 or source["original_integrated_spans"]!=18552
+                or source["compressed_bytes"]!=sum(f["bytes"] for f in meta["files"])):
+            raise ValueError("The compact endpoint did not integrate the original 24 pieces")
+    else:
+        rows=rec["source_blocks"]
+        if (len(rows)!=24 or len(meta["files"])!=len(rows)
+                or rec["script_sha256"]!=arc.hashfile(HERE/"6a65-m12-stream-tail-exact-endpoint.py")
+                or rec["integrated_spans"]!=18552 or not rec["exact_radial_normalization_checked"]
+                or rec["source_commit"]!=recover.SOURCE_COMMIT):
+            raise ValueError("Different original integrated common-cut data")
+        for row,source in zip(rows,meta["files"]):
+            name=Path(source["path"]).name
+            key=name.split("-raw")[1].split(".f64")[0].replace("-part","-")
+            if (row["file"]!=name or row["git_blob"]!=recover.BLOBS[key]
+                    or any(row[k]!=source[k] for k in ("sha256","bytes","rows"))):
+                raise ValueError("Different original integrated tail source block")
     original=port.raw.src
     src=api.joint.CommonCutSource(data,api.native.META,api.native.BRIDGE,report,cache)
     if (not np.array_equal(original.mesh,src.mesh) or original.metric.total!=src.metric.total
@@ -91,13 +111,15 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     for arg in ("manifest","data","early","cap-box","endpoint-report","endpoint-cache","from-work","out"):
         p.add_argument("--"+arg,type=Path,required=True)
+    p.add_argument("--parent-cache",type=Path)
+    p.add_argument("--parent-report",type=Path)
     p.add_argument("--cuts",default="1.84,1.87,1.89,1.92,1.95,1.98,2.005")
     args=p.parse_args()
     sha=arc.hashfile
     capbox,cap=cap_budget(args.cap_box,args.early)
     port=gentle.GentlePorts(args.manifest,args.data)
     if port.analytic["case"]!="gentle07":raise ValueError("Expected the currently selected complete donor")
-    original,src=install(port,args.data,args.endpoint_report,args.endpoint_cache)
+    original,src=install(port,args.data,args.endpoint_report,args.endpoint_cache,args.parent_cache,args.parent_report)
     begin=float(src.common_start/src.metric.lam);end=float(src.metric.total)
     cuts=tuple(map(float,args.cuts.split(",")))
     if not cuts or min(cuts)<capbox["cut_by_restriction"][0] or max(cuts)>capbox["cut_by_restriction"][1] or max(cuts)>=end:
