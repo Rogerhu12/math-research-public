@@ -435,3 +435,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R295§37：原全纯边三组环面代数及实际成分投影
 
 原同一全纯边的四角色、十七Gauss号及三种排列逐位给B17、M₂(Q)、B51；CFJ真实成分投影保持原Hsieh period，抽象Schwartz原像仍不付整分母。g排列把两支读数降为固定CM点无升阶值；未平移g·h投影零，不能删原tame组合。无穷p的原J′仍缺。 [同编号全文](results/R295-original-fixed-cm-projection-and-oriented-hecke-readers.md)。
+
+### R295§38：原移动边伴随值约分与单CM环面字面平方
+
+选定实际Katz生成元后，原f伴随L值与Gamma完全约分，仍保变权tame及两p位成本。固定g环面用真实对偶得到字面平方；最优ω基、代数微分和两枚p-Euler给同一固定代数C及Tₚ²=C·Kψ(W)Kψχ(0)，故原Tₚ′非零等价J′非零。CM值的阶乘增长仍在，未付跨p简单零。 [同编号全文](results/R295-original-fixed-cm-projection-and-oriented-hecke-readers.md)。

@@ -234,3 +234,86 @@ Castella §4.1 Thm 4.1.3 对四个 self-dual CM 角色逐一适用：原扩域 K
 可以直接分开代数 CM 求值和上述未计算的投影系数。固定 finite level，取完整 level ≥3 以及一个固定大数域，覆盖固定 CM 点、CM endomorphisms、level structure、角色值。选代数 invariant differentials；除固定有限素集之外每个微分都是其良好椭圆模型的整基。θ(Aψ₀ᵐ) 的 q¹-正规化 Fourier 系数是代数整数，所有 m 的共同域可固定（K 类数一）。乘适当固定的模数以取 fine level 后，q-expansion principle 给该 theta 在整 modular curve 的相应 Hodge 幂上有整延拓，离固定坏处成立。用上述微分在 CM 点求值，离同一有限集亦为整。剩余处若改微分为 aω，权 k 值乘 a⁻ᵏ；其成本必须逐同余与复规范合并，不由固定坏集的支持推出固定分母。更重要的是所需 Hsieh 投影除以变化的 fₘ Petersson norm/congruence ideal；上面的有限求和及 q-expansion principle 都没有自动约掉这个分母。这里没有由十九锚、积分分母的固定支撑或一支 toric evaluation 的非零推出无穷多个 p 的结论。
 
 原始引文：Li Cai, Yangyu Fan, Yong Jiang, *Ichino periods for CM forms*, Journal of Number Theory 266 (2025), 195–224, DOI 10.1016/j.jnt.2024.07.011，作者稿 https://arxiv.org/pdf/2310.02801 ，Theorem 1.1 (=3.2), 1.4 (=4.1)，尤其 §2.2, §3 的 Shimizu normalization。Li Cai, Jie Shu, Ye Tian, *Explicit Gross–Zagier and Waldspurger formulae*, Algebra & Number Theory 8 (2014)，§3A, Lemma 3.1 及其前的 epsilon convention，https://msp.org/ant/2014/8-10/ant-v8-n10-p05-p.pdf 。Hsieh 作者稿 https://www.math.ntu.edu.tw/~mlhsieh/research/TRIPLE3.pdf ，§3.1、§3.7、Thm.7.1。
+
+## 38. 原移动边的伴随值约分与同一CM环面的字面平方
+
+### 38.1. 选定 f 的 Katz 生成元后相邻权的精确比
+
+记 λ=λₘ=λ₀ψ₀ᵐ，fₘ=θ(λ)，k=m+2，m>0 且 12|m。在一个目标 ordinary p 上再限制 2(p−1)|m（例如取合适固定倍数乘 pʳ），以便所有含二分之一的 tame 解析幂均以同一取向回到中心。令 rₘ=λ(𝔭)/λ(bar𝔭)，其中 λ(bar𝔭) 是实际普通根。使用 Castella Lemma 3.2.1 的 Katz congruence ideal generator；采用 Katz functional equation 反射后的那个生成元，把它的实际取值**定义为**
+    η♯(m)=L_{p,c}(Ξₘ)，  Ξₘ=λᶜλ⁻¹N⁻¹。
+其中 c 是固定 primitive adjoint tame conductor；用同一个 c 的插补删除规则。解释如下。λₘᶜλₘ⁻¹ 在 anticyclotomic 群中变化，Castella §3.2 的 (c−1) 自变量与该比值一致；它经 (χᶜ)⁻¹N⁻¹ 的反射就是 Ξₘ。Katz–de Shalit 的函数方程使选择的反射读数同样生成 p 反转后的理想。这里只选这条真实解析函数，未将函数方程的 p-adic 单位作为一个在所有有限处均可抛去的常数。即使只在原中心的局部解析环工作也足够：该读数在0不消，因为下述组分是非零的 adjoint 值、普通根的比例 r₀≠1,p，以及非零周期；更换为它不改变原中央零的阶。12|m 时所有坏处 unitary λₘ 的局部类型固定，c 可固定。目标 p 避有限 tame 特征阶，因此 reduction 不改变 conductor。
+
+按 Castella Theorem 2.1.1，Ξₘ 的无穷型 (k,2−k) 给 Γ(k)(2π/√3)^{k−2}(Ωₚ/Ω∞)^{2k−2}。Ξₘ(𝔭)=rₘ⁻¹/p，Ξₘ(bar𝔭)=rₘ/p。未分歧当地 ε=1，Katz 对 𝔭 的修正 L(0,Ξ𝔭)/L(1,Ξ𝔭⁻¹) 与 p 两处删除合起来，恰留下
+    (1−rₘ)(1−rₘ/p)=Eₚ(fₘ,Ad)
+（Hsieh §3.7 (3.10)）。保留的复 L 值是 L(1,λᶜλ⁻¹)，若使用非 primitive c 只多 Σ_{ℓ|c} 的固定 Euler 乘积，因为这些 ℓ 的单位化角色与 m 无关。下取 primitive 正规化。反过来 Hsieh (2.18) 用完整 L(1,π_f,Ad)，其中 \(Ad\,π_f=\eta_K\boxplus AI_K(\lambda/\lambda^c)\)；在 s=1 的两个无穷因子为 Γ_R(2)Γ_C(k)=2^{1−k}π^{−k−1}Γ(k)。源式另有 2^{-k}，故存在非零常数 D（此处尚可是实/复数）使
+    ‖fₘ°‖²=D·2^{1−2k}π^{−k−1}Γ(k)L(1,λᶜλ⁻¹)。
+确实 tame level index、B_{π_q}、L(1,η_K) 均不随 m 变；伪本征根 w(fₘ) 的有限 ε 由各 bad unitary type 决定，无穷 i^k 亦因 12|m 固定。两个共轭 Hecke L 值由理想换 a↦bar a 相等。Hsieh、Castella 的自守向量和算术新形式一律取 q¹=1。将上述两式**先作同一 m 的比再除 m=0 的比**，所有固定因子包括 D 消掉，得到
+\[
+ \frac{\eta^\sharp(m)/(E_p(f_m,\mathrm{Ad})\,\|f_m^\circ\|^2)}
+      {\eta^\sharp(0)/(E_p(f_0,\mathrm{Ad})\,\|f_0^\circ\|^2)}
+ =\left[\left(\frac{\Omega_p}{\Omega_\infty}\right)^2
+          \frac{8\pi^2}{\sqrt3}\right]^m .
+\]
+跨数域使用此式时，左右两侧是同一插补周期规范下的代数周期比；没有单独给 Ωₚ 或 π 赋外素估值。它同时对 conjugate CM type 使用其共轭周期及对应的普通根。除去这个分式，Hsieh Prop.3.7 (印刷 p.33) 在 n=1（原三者均 p 未分歧）还有 d_F^{−κ/2} 的相对因子 (d_fd_g)^{−m/2}，以及 [ω_{f,p}^{−1}α_{f,p}²|·|ₚ](p)⁻¹ 的相对因子 (ψ₀(𝔭)/ψ₀(bar𝔭))^m，连同 I(ρ(t₁)φ_F^*) 的原始 p 稳定/平移向量本身。前一因子支于固定 tame 素但阶随 m，后一因子复模 1 而两个 p 位的阶相反、绝对值 m。不得把它们单个当作全局整单位。特别，采用 Katz 生成元消去了原 adjoint L 及两个 Γ(k)；这不意味着同时保留未乘 η 的 Petersson 投影的小复范数。
+
+### 38.2. 无 Shimizu 原像假设的原单 Rankin 对
+
+改记 k=m+1，gₘ=θ(Aψ₀ᵐ)（− 支），以 μₘ=ψψ₀ᵐ/A 作为 ideal character，作 unitary period 时取 μ=μₘ/N^{k/2}。领域 K=Q(δ)。取反的普通 branch 与权角必须同时对偶，下面的 ν 以 Hecke 理想值记。两个真正的 GL₁ 因子为
+    νₘ=ψηᵐ，   ν_* = ψχ，     η=ψ₀/barψ₀，   χ=Aᶜ/A。
+这是在 gₘ 主、fₘ 和 h 的 CM 线中取 h 的 B 线时所得的同一个原 Rankin 对： (λ₀ψ₀ᵐ)B=ψψ₀ᵐ/A。选另一 g 支 θ(Aᶜψ₀ᵐ) 时改为 ψχηᵐ 和 ψ，其中 L(ψ,1)=0，因此对那一支所有 finite translates 单 toric functional 均为零。下只用 − 支，ν_* 是固定 rank-zero E₋₁₃₆ 的 Hecke 角色。按先前判别式稿，− 支的 B=M₂(Q) 于所有地方，toric 无穷角的绝对值恰等于 g 的权 k；保留原 holomorphic 或在完全对偶的描述下相应 antiholomorphic 极端 K-type，无 raising。Cai–Shu–Tian Theorem 1.8 的两条假设正是此处的中心相消及逐位 Tunnell–Saito 符号。此定理允许 2 惰性且 2|N_g，不引用另有经典 Heegner hypothesis 的 Hida–BDP 变族定理。
+
+下面固定 toric 向量而非使用任意未说明的平方根。取 τ=ω=(−1+δ)/2，y=Im τ=√3/2，最优基 (1,ω)，乘 a+bω 的矩阵取 ((a−b,−b),(b,a))。则 j=((-1,−1),(0,1)) 在 GL₂(Q) 实现 c，j²=1。在 ∞，j=g_τ diag(−1,1)g_τ⁻¹，其中 g_τ 将 i 送到 τ 的上三角实矩阵。这给真实的反全纯极端线和固定反射相位。在所有有限处 j 为整可逆。在 2,3,17 各选择一个有限 right translate of the newvector 后，取 μ⁻¹-isotypic projection
+    e_μ v = vol(T_ℓ)⁻¹ ∫_{Q_ℓ×\K_ℓ×} μ(t)π(t)v dt .
+被积的乘积由中心相消下降到 compact T_ℓ。由于局部 toric Hom 非零且新向量的 translates 生成不可约空间，可选择使投影非零的 translate；这只涉及固定有限数据，且有限平均的分母是开稳定子指数。所有其余有限处取 q¹-normalized 新向量，∞ 用 g_τ 对应的极端权线。目标 p 的未稳定向量仍是球面。12|m 确保上述所有 bad types、有限 torus 角色和对应光滑向量的矩阵/有限平均可以逐项固定。若要在 p-adic 权中插补这些归一，限制 2(p−1)|m，以实现 tame determinant 的各个半幂。有限当地代数系数（允许邻顶点归一 √ℓ）可在一次固定扩域中选择，θ group 当地模型来自固定有限 Artin 角色再作未分歧固定扭。
+
+17 处还能明确取球面顶点的一个邻点 v₁。这里 q=17，g 在当地由惰性未分歧 AI 生成，两个 Satake 根互为相反数；可作一个未分歧 unitary 扭以正规化中心，邻点向量的相对统一相位对下述范数没有影响。F_{q²}×/F_q× 正则作用于 q+1 个邻点，μ 在该商上为非平凡的 κ 的幂。中心球面归一为 Φ(0)=1，0-adjacency 给 qΦ(2)+Φ(0)=0。在右移各邻点时选同一 determinant 规范（由 torus 整单位传递），两个不同邻点相距2，对应 matrix coefficient 是 −1/q；整单位中心不引入相位。于是
+    ‖e_μv₁‖²/‖v₀‖²=(1−Φ(2))/(q+1)=1/17。
+这证明已选投影确不消。其余固定坏处只需上述存在性及固定分母，各处的数值没有填成 1。
+
+在一切 12|m，g 的 unitary central character ω_g 固定。令 v 为以上选定的全球向量，并取
+    ṽ(x)=ω_g⁻¹(det x) v(xj)
+作为反中心表示 πᵛ 的向量。由于 μ μᶜ=ω_g⁻¹∘N 及左 GL₂(Q) 不变，在相同 Haar 归一下逐项换元得
+    P_{μ^{-1}}(ṽ)=∫ v(tj)ω_g⁻¹(Nt)μ⁻¹(t)dt
+                  =∫ v(j^{-1}tj)μᶜ(t)dt=P_μ(v).
+CST 的 P⁰ 乘的类数/体积也完全相同。这是同一个 period 的字面平方。有限 compact T 上选的 μ⁻¹ 线维数一，且与 πᵛ 的 μ 线完美配对（compact 投影的对偶是相反角色投影），所以 ṽ 的相应非零线和 v 的 pairing 非退化。好处球面与其对偶同样，无穷极端 K-type 两线对偶亦非退化。可用 CST Theorem 1.9 的变式把挑选的向量代入；在每个非标准坏处 β⁰ 由相应 toric eigenspace 上的常数或球面明确给出，既非零也不随 m 变。这里比较独立的单 Rankin Torus 与 Katz 原 GL₁ 分支，全程不需要先算出 Hsieh 三元组所有测试的 Shimizu preimage。
+
+### 38.3. 同一代数 CM 取值的周期规范
+
+将以上 P⁰ 写成 finite ideles 上的求和，保留局部向量及整个有限平均。K 类数一，可取代表于 Ô_K×；原 toric 在 ∞ 的选择使被积的一维 angular character 相消。故在原 τ chart 的各 finite adelic translates 的同一 holomorphic gₘ 值上，只需固定个数的有限标号及固定 Haar 权。当地紧单位上的 μₘ 与 m 无关。各右平移是实际 unitary automorphic right translation；换为古典 q 操作时保其 det 的 k/2 幂。在固定全 level 的 adelic 模型，这些取值用一个固定数域的 CM data（包括固定的 determinant 平方根）及 invariant differential 表示。选与 Katz 同一 CM 周期对：C/(Ω∞O_K) 上取代数微分 dz，换到 C/O_K 即 Ω∞dz。q-expansion 规定用 2πi dz，故记这个有限和用代数微分求值为 Tₘ，单位化 adelic period 与它满足
+    Tₘ=(2πi/(√y Ω∞))^k P⁰_μ(v)
+（若给 torus Haar 额外固定归一，在所有 m 同乘一个常数）。在 adelic finite translates 上此等式在**同一 τ chart**施行，若改写到别的 CM 点必须运输微分与 isogeny 的 determinant 因子。每个 Tₘ 在固定数域中：gₘ 的归一 theta q 系数在固定域，所有 primitive finite types、上面有限平均及 CM 点对应固定层的代数数据；有限 slash 改坐标至多带固定代数数的整数/二分权幂。对所有复共轭采用其共轭 τ、测试及微分，同一个配对等式共轭成立。
+
+CST p.2539, Theorem 1.8/1.9 在 B=M₂ 上用 C∞=4^{k−1}π^{k+1}/Γ(k)。其两个 Petersson pairing 是同一自守表示在新向量及本稿所选向量上的配对之比；按 restricted tensor factoring，所有未变同球面位的因子完全相消。坏位类型/向量已固定；∞ 的新标准组合与两极端权 lines 的配对比固定：在 Whittaker 模型，把正/负半轴两个离散系列最小权向量相加即给源 p.2539 的 U₁,∞-不变的 normalized Whittaker，两个半轴支撑不交且各 Mellin 是 Γ_C(s+(k−1)/2) 的一半。固定 g_τ 和 j 互相共轭，极端线的 norm 不因这个 unitary translation 改变，反射的固定 i^k 等相位在 12|m 固定。有限处若用实际 contragredient 新向量与 det twist 再作 j 的模型相比较，其正规化常数只含那几个固定 ramified Whittaker values/epsilon；好处 W(1)=1。全局因此仅有一个与 m 无关的非零常数，绝不留一枚变动的 adjoint L-value。这也直接由原 Waldspurger 的 ||gₘ||²/L(1,Ad gₘ) 与 Hsieh (2.18) 作同一消去得到。被删掉的 tame L 因子取返回 primitive，仍只涉及 2,3,17 的固定 unitary parameters。由 (2πi)^{2k}/y^k 与 C∞⁻¹ 的乘积，及 y=√3/2、k=m+1 为奇数，存在一个固定非零 C 使
+\[
+ T_m^2=C\,\Omega_\infty^{-2m-2}\Gamma(m+1)
+              (2\pi/\sqrt3)^m L(\nu_m,1)L(\nu_*,1). \tag{A}
+\]
+此处用 νₘ 为理想指数 (m+1,−m) 的 arithmetic ideal character，复 L(s) 若按 Castella 用 inverse 型，则两个同值写作 L(νₘ⁻¹,0), L(ν_*⁻¹,0)；因为 ν·νᶜ=N，换理想为共轭即可。公式也解释了选择最优 τ 的作用：若换用 τ=δ、而把其 differential 错当同一个，右边会人为出现变权的 2 的幂。
+
+(A) 的常数可证明是固定代数数，无需把任一给定 p 的 local unit 当作全球单位。Katz algebraicity 使其右侧除 C 的量在 Qbar。由原十九锚 J′₁₉≠0，Katz 的目标分支在所有足够靠近中央的非中央 weight 上非零，固定 ν_* rank-zero 的分支在0非零。于是取某个 36·19ʳ 的正古典权，两边都非零；任何一次如此便将同一个 C 定成非零代数数之比。固定 C 和其逆在所有有限处的分母/分子由同一个有限集和有界次数支付；这个论证并未把变动的 Tₘ 自身的分母同样当成有界。若改 invariant differential，则 Tₘ 与 Ω∞ 必须按权成对改动。(A) 仅需 m>0 的离散系列，m=0 的 identity 由下面解析极限取，未把 CST 离散系列的 arch 公式直接套权一极限。
+
+### 38.4. p-depletion 的字面平方及原特殊化
+
+对每个目标 p，在 GL₂(Zₚ) 中选基把 O_{K,p}² 的分裂 torus 对角化，第一坐标对应 𝔭（即 ordinary canonical direction）。p 未稳定的新球面值与这一选择相容。在固定 finite toric 代表中可令 p component 为单位 1，两条 classical vectors 的当地 stabilizers 在 torus 上均包含整对角单位；选上述固定 Igusa 取向插补。算术根记为
+    β=A(𝔭)ψ₀(𝔭)^m， α=A(bar𝔭)ψ₀(bar𝔭)^m .
+此处古典 V f(q)=f(qᵖ)，单位化 adelic 对应 p^{-k/2}R(diag(p⁻¹,1))，因右移回 Q-有理 diag(p,1) 后在 ∞ 出现 p^{k/2}。在 μ 的 period 上该算子为 p^{-k/2}μ(𝔭)，其中 μ(𝔭)=ψ(𝔭)ψ₀(𝔭)^m A(𝔭)⁻¹p^{-k/2}。因此 (1−αV)(1−βV)（于原 α-stabilized ordinary form 上也等于 1−VU）给
+\[
+ E_m=(1-\nu_m(\mathfrak p)/p)(1-\nu_*(\mathfrak p)/p).
+\]
+Katz Thm.2.1.1 在两条 ν⁻¹ 上各自的未分歧 modified Euler 与双删除相乘精确是 (1−ν(𝔭)/p)(1−ν(bar𝔭)⁻¹)=(1−ν(𝔭)/p)²。固定 primitive tame 删项若需要，可全部并入先前的 C，不能移入 κ 变动的 p 支。于是原单 toric 读数的 p-depleted 取值在上述权等于
+    Tₚ(m)=Ωₚ^{m+1} Eₘ Tₘ .
+这个等式左边以相容 canonical Igusa differential 求值；正规化改变时左右同变。Tₚ 是固定 p 的解析权函数：在该 CM Hida branch 上取其 α-stabilized q-series，施 1−VU，再取有限多个固定 tame 模操作与固定 ordinary CM Igusa 点的求值。Katz–Hida 的 q expansion/Igusa realization 见 Castella *On the p-adic variation of Heegner points*, Prop.2.5 及式 (2.3)；这里只用该处关于 p-adic modular form 在固定 ordinary Igusa 点的 specialization，未使用该文 §2.5 限制 D_K<−3 且满足 Heegner hypothesis 的专门选点或其 Theorem 2.11。此处所选 K-CM elliptic curve 的 ordinary p-divisible group 给其 Igusa 结构，有限 translate 的分析取值随同一 branch 变化；其 determinant 的半幂在 2(p−1)|m 的权上取同一解析延拓。
+
+由 (A) 与上述两枚 Euler，先在正的插值权、再由解析恒等原理，
+\[
+ T_p(m)^2=C\,
+  {\mathcal L}_{p,\psi}^{-}(W(m))\,{\mathcal L}_{p,\psi\chi}^{-}(0).
+ \tag{B}
+\]
+其中 W(m) 的字符为 η⁻ᵐ 在 anticyclotomic 群上的限制，或同时将 Artin 约定反转所得的反演；原 ψ 固定，绝不另挑 Teich 角。由于 p split、K 类数一、η 的 ordinary CM Galois character 在 anticyclotomic Lie 代数非零，W′(0)≠0；例如在 1+pO_{K,p} 的 norm-one 元 (u,u⁻¹) 上正是 u 的 ±2 次幂。固定 ν_* 在中心非零：复 rank-zero 已有精确中央证书，且两个 unramified Euler 不能为零（复绝对值 p^{-1/2}）。结合 R295 的原 Kψ=unit·Jₚ² 得在每个指定 p，
+    ord₀ Tₚ = ord₀ Jₚ，   Tₚ′(0)≠0 ⇔ Jₚ′(0)≠0。
+这才是回到原 usual-full Sha 充分门的比较；既不用原 Hsieh 物理 Schwartz 向量的未知 integral preimage，也不把单个位的 adjoint 单位看作跨 p 固定的阶。
+
+跨 p 时 (A) 仍有 Γ(m+1)。古典二元 theta 在固定 CM 点的绝对矩满足 |Σ_z c(z)z^m e^{-cNz}|≪C₁^m Γ(m/2+1)·poly(m)，每个固定变换和有限数目的复共轭可同时取某个 C₁。Tₘ 的自然复上界因而约为 C₁^m√(m!)·poly(m)；若以 m! 去正规化得到小 house，便引入每一个 ℓ≤m 的 v_ℓ(m!)。对每个固定 p，(B) 只使 bad 的原单 period 在零点至少二阶；未由此取得原全局分母抵消、非零简单导数或无穷个好素。先前 small Petersson quotient 与本稿无变动 adjoint 的大 CM 值不能交叉拼接成同一个算术数。
+
+来源：Cai–Shu–Tian, *Explicit Gross–Zagier and Waldspurger formulae*, Algebra & Number Theory 8 (2014), pp.2538–2540, (1-1), Theorems 1.8–1.9，https://msp.org/ant/2014/8-10/ant-v8-n10-p05-p.pdf 。Hsieh, 作者 2025-11-11 本 https://www.math.ntu.edu.tw/~mlhsieh/research/TRIPLE3.pdf ，(2.18), (3.10), (3.14)–(3.15), Prop.3.7。Castella, https://web.math.ucsb.edu/~castella/Kato-Schoen.pdf ，Thm.2.1.1, Lemma3.2.1, (3.11)–(3.12)；其 Hida 求值 (2.3) 见 https://web.math.ucsb.edu/~castella/Heegner.pdf 。

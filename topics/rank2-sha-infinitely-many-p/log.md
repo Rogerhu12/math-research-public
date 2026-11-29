@@ -699,3 +699,11 @@ R295§36 非FF后立即实际pull --rebase：公共已读de4fd6c6c15e7c51ffe7c28
 根手核四角色、12倍权的全部坏处单位化类型、十七Gauss和、三组局部符号和全局偶性，实读CFJ局部像/全局归一与CST局部准则；补核实际成分投影、几乎处处球面及反全纯f向量。固定层CM整值未与未知原Shimizu系数或Petersson分母混同。 原稿SHA 7233e254a175c32b7f08878176a1f28783a48a9e7c1761282d5e87c5abe61639。主命题与跨p非零均未完成。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
 
 R295§37非FF后立即实际pull --rebase：公共已读9361dcd21e8a1be92fb2ff3f8552486c4297bd22（2026-11-29 06:42:17 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 06:43:30 UTC：R295§38：原移动边伴随值约分与单CM环面字面平方
+
+根全文手核反射角色无穷型、p双删除、Petersson归一的8π²/√3权比、j对偶换元、17邻点投影、代数CM微分与CST无穷常数、十九锚固定代数C及实际p-depletion两个Euler。实读Castella Heegner.pdf Prop2.5/(2.3)确认只用Igusa求值，不借其专门Heegner选点假设。 原稿SHA d4239a2dfbc0699d5275fe0078d47467b103da97c95dea8e7dbb26c8d533cb4f。固定代数C不付变动CM矩分母；主命题未完成。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R295§38非FF后立即实际pull --rebase：公共已读b103d73d2b67a64089fe7e1cf29551a2165619ac（2026-11-29 06:43:42 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R295§38非FF后立即实际pull --rebase：公共已读d1ee72fe3a7a48835c0f95801d7de8e7de663cee（2026-11-29 06:43:52 UTC），根/本题README diff为空；更新本次未发布提交并重推。
