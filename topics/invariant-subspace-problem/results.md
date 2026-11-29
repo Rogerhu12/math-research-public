@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜unit211特殊Z的两个真实中心线及亏格二外根排除。** [完整证明](results/R150-appendix-unit211-Z-zero-infinity-two-original-center-lines-and-genus-two-external-root-exclusion.md)：完整P/N与自足导子界迫另一个非活动简单根T分歧；逐行K逆得到两中心线，Hankel三阶子式以保头Gauss和Sylvester伴随返回QQ普通单位。仅pa2、Z0/∞、T非活动，保(1,4)/活动T/原U图外。
+
 - **2026-11-29｜degree2真实平面四次及完整一次基点除法。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-unique-smooth-projection-and-original-plane-quartic.md)：原N逐项展开，偏导和为旧单位；完整三等向分类排w第二原像，V一阶在原商环付基点理想(ℓw)。真四次投影几何双有理，保恢复头Lproj和二阶C2零面；实际代表γw与几何/相对范围分清。
 
 - **2026-11-29｜任意移动正锥保持偶交换阻尼的可变奇阶原根列费用。** [完整推论](results/R267-appendix-moving-positive-even-commutant-damping-variable-odd-column-cost.md)：原正项身份逐n代移动p_n，借既刊移动逆费覆盖所有r_n；P_nΩ→Ω和一致界付强*I，平方仍回原C而根列发散。固定有限dyadic相位含精确Uω条件；不覆盖复抵消来源，旧固定P范围另存原稿。
