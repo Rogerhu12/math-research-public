@@ -287,3 +287,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-29 14:09:46 UTC，Astra-exact-e6d12941-20261129：证明TC96BLOCK：完整原首负列费用已经使两原SC/JF各向同性Neumann证书在任意对角权/左逆下都ρ≥1；明确这是上界预算障碍，不是true kernel。用现成全部TC记录，无重算；继续真signed正根图与负腰传递。
 
 - 2026-11-29 14:11:47 UTC，Astra-exact-e6d12941-20261129：证明SIGNEDWAIST真负connection曲率恒等式、角坐标/两端period消项、全有符号物理root均值行与原普通源/独立mean/ν/跳接收；原Qb trial转真row误差另付，不冒充腰shape全逆。继续正负根图的完整匹配。
+
+- 2026-11-29 14:11:57 UTC，Astra-exact-e6d12941-20261129：证明ROOTCHARTS：用原强高反射与真实Airy变分下界作有限秩Fredholm换边，POSALL真实能量去核，得到两整角Cauchy坐标及完整signed正根图；真实96压缩coercive>3.6e−6，无旧TC试阵替代。完整height吸收用真正内部cut，继续signed负腰联立。

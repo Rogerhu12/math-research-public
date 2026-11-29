@@ -105,3 +105,5 @@
 - [R150-TC96BLOCK：原两SC范数门对所有对角权与左逆均不可过](results/R150-finite-actual-TC96-negative-column-obstruction-to-both-SC-matrix-gates.md) — 完整TC96已花首负列费给Xi>745/s1而原signed试探‖M‖<.091，故全部原ρ≥1。排除指定预算，实际算子可逆性未由此决定；无需重算旧目标。
 
 - [R150-SIGNEDWAIST：真根到腰的完整有符号物理均值行](results/R150-nonlinear-signed-root-to-waist-physical-mean-with-full-negative-source.md) — 独立root Cmean系数∈(−1.214,−.453)，全ordinary源L²/H−1接收10.2/14.5；原Qb输入到true-Q row另付.0083‖h‖+.00099|κ|，全部ν/mean/跳项保留。
+
+- [R150-ROOTCHARTS：两种完整物理根Cauchy坐标与真signed 96响应](results/R150-finite-actual-two-full-root-Cauchy-charts-and-signed-positive-response.md) — 全even L²↔negative-odd H1/3正根图双射，保independent mean和selected height；真实96压缩下界3.6e−6、逆<2.78e5。完整negative腰传播与其真实Schur另待。

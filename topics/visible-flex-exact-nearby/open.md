@@ -169,3 +169,5 @@ NTRACE/NCOLLAR真实同腰负核已到全正root collar，但外body/caps未匹�
 TC96BLOCK排除两原SC各向同性norm证书（任意B/正对角权均ρ≥1），不是实际算子奇异；改走真正signed根/腰响应，旧大误差不删。
 
 SIGNEDWAIST已付全signed根→腰mean及所有源/ν/跳/两mean，原Qb转真row误差显式；其余真实腰形状与整体负逆仍待。
+
+ROOTCHARTS给真正全positive Dirichlet/Neumann根图及真实96 signed square；允许以整角函数接负核。root mean须同解读取，负腰匹配不能由正根正性替代。
