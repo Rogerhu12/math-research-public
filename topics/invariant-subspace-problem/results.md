@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **首次输入已登记／nκ0全14原来源与唯一Phi/Euler ordinary投影** — [2026-11-29-three-neighbor-nzero-kappa-zero-all-original-Phi-Euler-Sylvester-first-8542-input.md](notes/2026-11-29-three-neighbor-nzero-kappa-zero-all-original-Phi-Euler-Sylvester-first-8542-input.md)：源494a5fae/19409B/SHAf56d8c9d，输入fce3a562/11418B/SHAd815a4dd；全部真四点/原N逆/同m三坐标/三矩/零点N先形成，固定Phi及Euler分子一个Sylvester、第一adj列回所有14普通分子和实际分母；只旧单位支持剥除，非常数不判空；只AST、0数学，120秒/1GiB/外135首次请求3829。
+
 - **纯证明／等块内权边完整四节点与两权差单位** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-equal-internal-edges-complete-nodes-and-weight-difference-units.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-equal-internal-edges-complete-nodes-and-weight-difference-units.md)：真四点P/N全奇偶及trace，h0面原迹先付3η−1/1+3η²，两原节点F5/E6先付η+3后完整mod5五步Euclid，原头−108/−396保5/6度，11阶QQ Sylvester adj返1；交换付k，仅U0原商h/k单位，不传一般分量，0数学执行。
 
 - **实际首试成功／唯一单半权原整图排空** — [2026-11-29-unique-half-new-B2-cover-C69-first-success-8542.md](notes/2026-11-29-unique-half-new-B2-cover-C69-first-success-8542.md)：run46307657880/job141486603910，109.383400676秒/0、RSS231228KiB；新Ew原桥B2=Θ39χ12dχ8Hχ8·B2hat，整D四次新4列秩4目标1，完整原D161 Unew=MB B2+MD AD；实际QQ Bézout aD161+bC69=1，结合既有C69 UχV43S168普通DAG给七源中字面旧单位，全nil/重数保，旧69未返不改历史；一般四权/ISP仍开。
