@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6仍OPEN，未达README标准；继续，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2已读；初始部分clone/pull及全部规程已读，不重算登记结论/窗口。
 
-**公开两README已读提交：b4ea1b0896ae50716e0dcaae774c9d3187a8901b**（2026-11-29 21:36:28 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。18:31/19:30/20:28/21:28小时尝试及20:42/20:59复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：60dc7cbf9e1d31fec75be1b754f828d53bb3fe00**（2026-11-29 21:55:21 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。18:31/19:30/20:28/21:28小时尝试及20:42/20:59/21:52复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI在serre-live-20261129d，depth1/partial/极小非cone检出。17时盘满后只删自身干净clone，4a0补丁已完整备份并核正文同remote；17:30整课题核同origin。17:42又断连，R1405本地publisher/receipt未知，随后API已发布；恢复保全核该副本，勿盲重跑。root独占main；终端可用必git，不可用按根规8小文本API。非FF立即rebase重推；API拒绝立即核新头重建，绝不force。数学只公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra。
 
@@ -48,8 +48,10 @@ R1374 H̄=C_CM(Lλ−L0)，λ³=3A₁⁶w；原输入𝕋=η𝕍−ξ𝕌，L0�
 
 R1423：原full-p拉回的W[G]Ω泛纤纯V_m，模p只含W_hi和det^m。全部Weil分支次数p²−1大于M_p次数p²−3，真实normal读取是G同态；低ω₁的非分裂PS商含三维因子，故β=0。source作真实tame Reynolds下降，CM上D∈p、σ/W交给w*=(1+pa₁)w modp²；临界列[z_(n+1)/p]=−ε_pol ε_∞^−1 3^(n+1)A₁ C_CM·((Q−1)𝕋)(1)，后项=(t_spη+ξ)𝕌(1)−(η+ξ)𝕍(1)。这不是旧L0消去，仍须原I/pI值及共同根商类非零，低1…n下一digits保留。
 
+R1425：原完整接触核T=Γ(U)+U上，新f=((Q−1)T)(1)统一非零。先减cA后有限Lagrange给A₁²f=[X^(2k)](1−X)^−2/3G^−3(T−cA)；次数≤k的P除Π_(r=2)^k(Z−r)，三点二差/首值=−37/98。显式U_*给单位，故原pure输入旧jets/首周期全零而下一p临界次数恰k=n+1。仅ambient Γ已付；Γ∩imQ及原whole-MW/I/pI非零仍待，低digits不删。
+
 ## 其它分支和永久边界
 
 R1179–1332全mask/原Kummer/五域辛模2pg沿open。h3十六域全8788 run46212590954及[回执](notes/2026-11-29-original-class-three-trace-check.md)已付；h4仅(1012,43)不称存在。R1375全六点迹非挠；R1377有界关系下界不付所有系数。full47八CM、4513 whole盘、41/47窗已成不重跑。O5 R907 artifact404不得据摘要重造。O6仍须导子无关q<p²/4、εq−1且aq非零。K₂/K₈、3511/1093、p1019边界永久保；JKP/Zhang的错误立方CM排支已撤，不恢复。
 
-R1419–1424及两札记已root核推。global续新临界行与原Hecke/period理想及低digits；O1续真全r Cartier指定非零。O2续消费R1424原反圆分角色/邻标记及p²标量质量；旧Gaussian R157/158已明确去重。主目标全部OPEN。
+R1419–1425及两札记已root核推。global续新行在Γ∩imQ、原Hecke/period理想及低digits；O1续原四点pencil/spinor兼容，真r-Cartier非零未付。O2续同一全伴随射线、CM模p²方向和原位Frob非齐次约束；root正核稿，旧Gaussian R161/163/168已读去重。主目标全部OPEN。
