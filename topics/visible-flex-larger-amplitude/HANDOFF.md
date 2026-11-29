@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29 02:08:20 UTC启动本次终端同步；最后真实pull/rebase至`892576a04b0536be29d9b4352fd7f047cd6d8f58`，双README未变，终端git推送。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec；至少每小时真pull，变动仅读diff即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-29 02:08:38 UTC启动本次终端同步；最后真实pull/rebase至`93b556876bf1653e43363d05d107f3eb735b703a`，双README未变，终端git推送。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec；至少每小时真pull，变动仅读diff即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -15,7 +15,7 @@ root于2026-11-29 02:08:20 UTC启动本次终端同步；最后真实pull/rebase
 - R814厚双核/二阶tilt、R816单高度/冻结E/两端发展已付，actual g0换算2ε/(1−ε)。R817有限height/warp与R823有限shape仅排指定精确解；R817 open-collar特例已补Hu附录A.1归属。R821全角Codazzi/两rim/mean/世界误差、R824整奇核/偶Gauss/两ray角位置、R826真实厚度迫主支、R827 rank-one刚性与有限det费全部保；真实trace变差不能由reach代替。
 - R828正向等温mean IVP/全无限rim标量校准/两角与径向末态，实际有限core条件仍付。[76全任务](notes/2026-11-29-run76-full-conformal-inverse-metric-and-real-shells.md)15输入/18stage/三族同场三级69相7网；run46212626407/1 job141189507537/PID2797，源610c7e7，原R780整供体前读真。一次选g后物理相与求值冻结，完整Gauss/两ray世界位置/全reach继续。
 - R815/818局部中央结论保；R819弦>.370/长<.329/Gram>.264排指定单轴，72全29未跑。R822有限双轴模块付位移但raw尖钟不铺全宽；R825双球/弦弧排73两旧未跑腰，真四肩meridian付原长/端位法向/两jet/Gauss/截线reach≥.185，整初面D<6.067。
-- R829紧支腰钟贯通两原g全相负肩/负帽片/全宽中央，R830在plain宏观紧J接四整肩与两真实帽；R831两异号帽用固定材料斜线O(v⁸)/真负det，宏观J一张同材料开环带。R833在实际R809 g*以固定.43端口和ε=2^-32贯通零相至某t*>0的四肩/两帽环带，初始准确F*，强C²/片内.1821；全角/宏观延拓/整面仍欠。各域不能拼作同一解。
+- R829紧支腰钟贯通两原g全相负肩/负帽片/全宽中央，R830在plain宏观紧J接四整肩与两真实帽；R831两异号帽用固定材料斜线O(v⁸)/真负det，宏观J一张同材料开环带。R833在实际R809 g*以固定.43端口和ε=2^-32贯通零相至某t*>0的四肩/两帽环带，初始准确F*，强C²/片内.1821；R835证明该特定刚中央续至末相会使真弦<.281对要求>.2837、内外球中心<.240对2r=.3598；同真实正帽下中央须|Δp|+.1799|Δν|>.119。R833小相仍真，继续换中央位姿与全角/整面。各域不能拼作同一解。
 - [73原任务](notes/2026-11-29-run73-true-four-shoulder-waist-and-full-multiaxis-spheres.md)38输入/四族三层60报告60网/13–49相。旧46210785423/1 plain两实返AttributeError0报告，具体栈未刊；源码phi缺失另定位，旧两prebent继续。[最小修复](notes/2026-11-29-run73-plain-failure-and-complete-independent-restart.md)按真实g.m/g.n，新run46212994496/1 job141190654608源740bde7独立四族全重建，全部原预算/两g/13图/世界period/真实全球费用保，不补旧坐标。
 - R832以F=P+su、P′=hu+dN付精确三Gram/全周期/固定开握。R834宽包单一实际全族已同时零Gram/全周期、真开握>.24999D、真整像held>.2164D、含反射δE>0及包含两边界reach>.0348D；>.2323仅材料点。真实两rim自身也非全等，必须非刚闭帽并重付整D/全contacts。
 - 68/70保各16/21科学输入、两g各metric/tube四族、全部60/60与13–49相，强Codazzi/Gauss/两端六jet/pose/双period/缝后Gram同收；弱平衡不代等距。R811只付双Gram/period，g_ss欠；R812只排指定时间正则族，69全输入未跑。

@@ -118,4 +118,6 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 
 - [R834](results/R834-one-exact-isometric-annulus-with-simultaneous-thickness-and-macroscopic-motion.md)：采用半宽.80的卷积宽纬度包和固定d=10^-7S，在同一全α族精确固定h/d/λ。完整球面±.14法偏移是全域单射经度图，推出全部角向法弦，再含两边界法锥与真实P二jet扰动给reach>.0348D。旧峰对所有新半射线分三经差区域，实际完整像held>.2164D；.2323只属同材料点。固定开握>.24999D、全E3含反射δE与准确三Gram同付。两rim各自身非全等排任意刚帽，仍欠真实非刚闭面与新增片全接触/整直径。
 
+- [R835](results/R835-final-phase-rigid-center-obstruction-at-the-actual-prebent-rising-port.md)：原R833指定q_x=.43上中央点与其真实固定斜材料端口，完整原cap lobe、prebend和材料偏移都计入；末相欧弦<.281却由原g*与reach要求>.2837。更强地真实内外球中心距<.240而2r=.3598，完全不依赖Gram，迫同正帽的中央位姿修正|Δp|+.1799|Δν|>.119。只排这条已知中央刚运动的宏观延拓，不否定原已证小相，也不排新中央。
+
 全部几何比例、一个固定g、全域1e−6与同输入空间/频率/时间精化须在同一个闭场上同时成立；未做到即接着真实欠项。 根§15保全部源参/run/整身份及必要结论，数值raw留runner。
