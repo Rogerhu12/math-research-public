@@ -188,3 +188,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082：原−43全mixed普通比较已证明**：真43 Eichler的两个端点迹都保两项，同号由(43/p)=1与ρ(−1)=1支付；原全q/p箭头及质量给unit×S1Θq，S1已在原Frob3为单位。只剩左完整二阶及原primitive局部log的实际比较，未声称非零。 [完整证明](results/R1082-original-minus-fortythree-mixed-ordinary-toric-factor.md)。
+
+
+**R1081：普通Frob真两轨与唯一混合单点已证明**：实际辅助CRT使gcd(p−1,q−1)=2；普通ν的真两轨和同负号把完整v_p精确化为U(β(A+C))_p的单位次幂。坏迫同一单值p²幂；全16标仍保留。一般局部幂不推K^ab全域根，指定mixed非幂仍缺。 [完整证明](results/R1081-cm7-ordinary-single-mixed-point.md)。

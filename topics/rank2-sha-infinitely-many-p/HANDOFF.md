@@ -18,7 +18,7 @@
 22:13执行环境再次重置tmpfs；重新部分克隆并实际pull，现 /dev/shm/rank2-public-worktree-20261129-2214、rank2-private-worktree-20261129-2214，各自.git，根链接同步。blob:none/单main/64历史/cone+sparse-index。22:54私库浅历史补齐fetch失败（invalid index-pack）；随后exec-server transport disconnected且恢复超时，实际pull未成功。依根8暂用API小文本备份，API从不计pull；恢复立即实际pull并核README，后续pull不重复截短浅历史。未删除别人文件。
 checkpoints、git-recovery-checkpoints保来源；根store保完整文本/SHA/config。空间常满且tmpfs可重置；新发表helper v2支持逐字归档log；来源在根store rank2_register_v2_source。
 
-API读取（非pull）：公开 cdeae0c7c810c73928a1f4ffa1adb2c8748518a1；私库 21dc267c59e88eda57540dadd0fb87f4dab8b480；2026-11-29 22:57:44 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 846b095e7774476de134b55214c6dc4893c83614；私库 21dc267c59e88eda57540dadd0fb87f4dab8b480；2026-11-29 22:57:47 UTC；四README blob未变、QUEUE保持。
 
 ## R1080：首导与可检测的原二阶
 
@@ -65,3 +65,6 @@ R1079原全Cartan c_b(qr)、固定有限族、E17原m_p∈p³、R295原S、E63�
 
 
 [R1082：原−43全mixed普通比较](results/R1082-original-minus-fortythree-mixed-ordinary-toric-factor.md)：真43 Eichler的两个端点迹都保两项，同号由(43/p)=1与ρ(−1)=1支付；原全q/p箭头及质量给unit×S1Θq，S1已在原Frob3为单位。只剩左完整二阶及原primitive局部log的实际比较，未声称非零。
+
+
+[R1081：普通Frob真两轨与唯一混合单点](results/R1081-cm7-ordinary-single-mixed-point.md)：实际辅助CRT使gcd(p−1,q−1)=2；普通ν的真两轨和同负号把完整v_p精确化为U(β(A+C))_p的单位次幂。坏迫同一单值p²幂；全16标仍保留。一般局部幂不推K^ab全域根，指定mixed非幂仍缺。
