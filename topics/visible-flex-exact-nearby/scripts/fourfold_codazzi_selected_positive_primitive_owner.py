@@ -220,7 +220,7 @@ def main():
         n=min(4,len(os.sched_getaffinity(0)))
         emit("R150_PRIMITIVE_INPUT",{"original_materializer_event":READER,"reader_sha256":READER_SHA,"historical_checkout":ns["OLD"],
              "original_manifest_sha256":ns["MAN_SHA"],"original_identity":ident,"full_plan":7728,"positive_cells":len(plan),
-             "common_delta":str(helper.DELTA),"workers":n,"math_sha256":sha((tree/MATH).read_bytes()),"owner_sha256":sha((tree/OWN).read_bytes())})
+             "actual_delta_bound":str(helper.DELTA),"moment_delta_scale":str(M.DELTA),"workers":n,"math_sha256":sha((tree/MATH).read_bytes()),"owner_sha256":sha((tree/OWN).read_bytes())})
         answer=consume(plan,dest,n,halt,(*helper.ROOT,helper.OUTER))
         emit("R150_PRIMITIVE_TERMINAL",{"actual_sha256":sha(canonical(answer)),"actual":answer})
     finally:

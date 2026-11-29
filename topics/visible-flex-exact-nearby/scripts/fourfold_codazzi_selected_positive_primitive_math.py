@@ -159,7 +159,8 @@ def cubic(saved,off,piece,lo,hi,alpha,direction_scale):
     return out
 
 def sources(helper,base,direction,offsets,row,piece,lo,hi,read):
-    assert F(helper.DELTA)==DELTA and lo>=helper.ROOT[0]>helper.CONTROL[1]
+    assert F(helper.DELTA)==F(4684129926501,50000000000000000000000) and 0<helper.DELTA<=DELTA
+    assert lo>=helper.ROOT[0]>helper.CONTROL[1]
     beta,K,gamma,s=[scalar(row,n,lo,hi,read) for n in ("beta","K","gamma","s")]
     (u,w),(ur,wr)=cubic(base,offsets["base"],piece,lo,hi,F(helper.ALPHA),F(1))
     (a,b),(ar,br)=cubic(direction,offsets["direction"],piece,lo,hi,F(1),DELTA)
