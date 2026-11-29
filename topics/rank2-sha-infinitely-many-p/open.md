@@ -245,3 +245,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1078 §48：原双源同点全张量的非零与偏移
 
 **已证明。** 完整4p²同点迹的两对立研究位首格及实际étale范数给非零；全二点与两轴转置准确成为原两个匹配native源。真c反型Kummer读者在同一反射辅助素使数值乘积非零；显式i/j与j/i表说明贡献全在同轴偏移，零中心仍零，且数值乘积不是单位Hilbert杯。 [完整证明](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。
+
+### R295 §69：同一原 Kato 全野角色与唯一单位乘子
+
+**已证明。** 保同一 Galois 等式、物理除点、全部有限 Fourier 分母和 Gauss 规范，原全野角色的乘子准确为 A_p^σ(q_ac χ(γ)^−1−1)。共同 C_p 独立层与角色，旧非零负一锚仅用来核 v(C_p)=0；未由逐角色赋值冒造统一标量。 [完整证明](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。

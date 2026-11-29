@@ -7,15 +7,15 @@
 固定 E/Q、rank≥2、无穷不同 p 的通常全 Sha[p∞] 有限；固定有限族联合无穷可用鸽巢。有限 p、变曲线或条件接口均非完成。root 独占 refs/H/open/log/index；每结论即推，非FF或 cannot-lock-ref 立即实际 pull --rebase、核 README 差异、再推至成功，禁 force。两库每推前且至少每小时实际 pull；新规则只读 diff 立即执行，已读提交记此。已登记不重做。令牌只在命令行/进程，不入文件、提交或 API。
 根12无额外审批门；根16新代理须 gpt-6.2-astra/ultra。**数学执行仅公开 Actions：4CPU/16GB/6h，账户≤20并发**；本地仅文本、哈希、语法。根15不存可重算输出、log、矩阵，仅源/参数/run/hash。H<10KB、每MD<100KB、topic<200MB。
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
-[此前完整H](notes/2026-11-29-handoff-before-original-mordell-miller.md)逐字保至R295§68/R1077§47/R1078§45/R1079§12、v22实际生产及全部归档链；[此前完整open](open-before-full-f-and-horizontal-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
+[此前完整H](notes/2026-11-29-handoff-before-full-wild-eisenstein-action.md)逐字保至R295§68/R1077§47/R1078§48/R1079§12、v22实际生产及全部归档链；[此前完整open](open-before-full-f-and-horizontal-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
 
 - 最新实际pull --rebase：公开10:50:32 UTC/main 72f26fb1f34a4eacf4ac7343b299cad6ae9a6b4a（2026-11-29），私库10:49:59 UTC/main 5b3971e6ada92c79b93ac6153ab834f550081530（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 **10:55 UTC起执行环境不可用**，所有exec均直接失败，未进行本地Git/数学执行。11:49:59起每小时实际pull要求存在客观缺口；API检查绝不计作pull。根README第8条允许仅GitHub集成可用时提交<100KB小文本，故依该备用通道逐条保存证明和H；更新main只用新父提交和expected SHA、force=false。环境恢复立即两库实际pull、只读README差异、核QUEUE并修复tmpfs工作树。
-2026-11-29 14:27:27 UTC备用通道已读公开 398dd155615a1cec8094b44a85989191dae5812c、私库 c0f7cf968e6eac0db9cd8100c03e8af251e548bd；四README同blob、QUEUE保持。这是API快照，不是实际pull。
+2026-11-29 14:37:50 UTC备用通道已读公开 b111f1926ddd705b177d227192611e9c04705e19、私库 1157d273b92b46fbd0437ec2aec4545d2e9a6f22；四README同blob、QUEUE保持。这是API快照，不是实际pull。
 API曾于12:23–12:39限流；全记录及原草稿位置在此前完整H。
 两库blob:none/sparse-index，不加depth1；refs持久存于rank2-git-persistent-20261129-0827，公开工作树与objects在/dev/shm。恢复时先重建丢失临时对象/工作树、实际两库pull并核README；全部磁盘/断连事故和原草稿位置保于前H及恢复记录。
-已推R295至§56及§§58–68（§57待原稿）、R1077至§47、R1078至§37及§§41–48（§§38–40待原稿）。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
+已推R295至§56及§§58–69（§57待原稿）、R1077至§47、R1078至§37及§§41–48（§§38–40待原稿）。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -30,8 +30,9 @@ R1077至§47，真实满导子/两七图/D4双CM/全F驯权详[双二次余循�
 
 ## 原 S 的独立直接门
 
-R295已推至§56及§§58–68，§57原稿仍待取回；[完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。原S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)，X=x³、s6=1；R303原通常全Selmer给2+corankSha≤2ordJ，故J′特征零非零足够。全p-core及物理θ/平滑保全。§§50–56负权周期、原球面和全lower同尺度整除详旧负射线卷，已近93KB不续写。
-[固定半权续卷](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)已推§§58–68。§§58–61原theta/热PF、全部Hasse高尾、carry/Jacobi给J′⇔第二留数c′非零；裸p²内容自动。§§62–63饱和Heis格与真Weyl T给原−1矩阵元在p≡23(144)、p≡1(119)射线特征零非零，不冒作单位。§64同一h_g物理q^m−1 jet在c′非零时恰3m+O_p(1)，零时≥5m−O_p(1)。§65真sigma/Miller临界Hermitian、全Heis及Teich作用给native基赋值m；Π消全部p³残数，第二compact非零⇔J′，非零O值不能代替类非零。§66真循环商Gaussian保全部p管，六阶芯首值21/2；§67原√α/dU/Cartan相位使该单壳全T平均为零；§68第一相容p+1次H_p芯有唯一半阶−b(2η)^((p−1)/2)。其s_d单位门仍是旧门，真实17次有理部分、sigma/U框与全部高同相位壳未付。无穷p原J′非零继续研究。
+R295已推至§56及§§58–69，§57原稿待恢复；[完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。原S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)，X=x³、s6=1。R303原通常全Selmer给2+corankSha≤2ordJ，J′特征零非零足够。全p-core/物理θ/平滑保全；旧负权周期及全lower尺度在旧负射线卷，近93KB禁续写。
+[固定半权续卷](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)§§58–68保真实theta/PF高尾、完整Heis和T相位、全p极Gaussian。J′⇔第二compact读数c′非零；原O值非零不能代替类非零。六阶芯21/2被完整T相位消去；第一相容p+1次H_p芯有唯一半阶−b(2η)^((p−1)/2)，但其s_d单位仍是旧门，原真框及高同相位壳未付。
+新全野盘：保同一 Galois 等式、物理除点、全部有限 Fourier 分母和 Gauss 规范，原全野角色的乘子准确为 A_p^σ(q_ac χ(γ)^−1−1)。共同 C_p 独立层与角色，旧非零负一锚仅用来核 v(C_p)=0；未由逐角色赋值冒造统一标量。
 
 ## 固定 E±89 的两条真实源
 
@@ -49,5 +50,5 @@ R1073固定N/N′/N5非零已付，坏Sha⇒完整数零未付；Q非群态。R1
 ## Actions 终态与待运行的原域加速
 
 v18/v19/v20均真实超时，详此前H。v21生产source239084a318b5e5a91ddb65ead231a5291b0f8acd/run46220094927/job141212618922于09:13:32超21000s/124，非OOM；全306 B/H/Y/X返回，boundary仅96/306，未PASS。
-[v22记录](notes/2026-11-29-original-krylov-native-v22.md)：software source86535e20039ca1e87086c926286cc2adbd9b7a47/run46264245823/job141350525537真实PASS，根核五对RESULT/SHA及全attached。生产112源完整保旧103/软件48，G14先行、只换两底层类、全部原门保持；13:23全账户14库实际11个未完成job、加一12≤20后仅请求一次。原生产source53100ada5da2c29b1e03ce5fa06b10dc87590a3f/run46267290603/job141360000052，4CPU/16GB/21000s。13:25:07进入计算；14:03:29实际仍in_progress，完整日志尚未取得，不称生产PASS。执行器仍断，实际pull待恢复。
+[v22记录](notes/2026-11-29-original-krylov-native-v22.md)：software source86535e20039ca1e87086c926286cc2adbd9b7a47/run46264245823/job141350525537真实PASS，根核五对RESULT/SHA及全attached。生产112源完整保旧103/软件48，G14先行、只换两底层类、全部原门保持；13:23全账户14库实际11个未完成job、加一12≤20后仅请求一次。原生产source53100ada5da2c29b1e03ce5fa06b10dc87590a3f/run46267290603/job141360000052，4CPU/16GB/21000s。13:25:07进入计算；14:34:42实际仍in_progress，完整日志尚未取得，不称生产PASS。执行器仍断，实际pull待恢复。
 [八项形式检查](notes/2026-11-29-original-transverse-hilbert-coefficient-check.md)run46206747647/job141171077530成功，仅形式恒等，不证原M非零。

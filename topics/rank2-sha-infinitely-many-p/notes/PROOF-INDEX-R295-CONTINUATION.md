@@ -201,3 +201,7 @@
 ### R295 §68：第一相位相容Hermite窗的完整半阶
 
 **已证明。** 原有标Teich作用使偶m壳相对原读者差u⁻ᵐ，首正相容为p+1。保所有p极，H_p的第二紧读数首项为−b(2η)^((p−1)/2)、估值恰1/2；Dwork数位界统一支付所有较低项。所乘s_(p+1)单位性是旧充分门，真框与所有更高同相位项未付。 [完整证明](../results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
+
+### R295 §69：同一原 Kato 全野角色与唯一单位乘子
+
+**已证明。** 保同一 Galois 等式、物理除点、全部有限 Fourier 分母和 Gauss 规范，原全野角色的乘子准确为 A_p^σ(q_ac χ(γ)^−1−1)。共同 C_p 独立层与角色，旧非零负一锚仅用来核 v(C_p)=0；未由逐角色赋值冒造统一标量。 [完整证明](../results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
