@@ -8,11 +8,11 @@
 
 私库QUEUE认领已提交/读回bcba8eadc56ebae21d4c3a5311c2940dfbe8fb2a：进行中（Astra-held10-f9f458c8-20261129 / 2026-11-29）。12:31:04 UTC真实私库pull至5f8c42b46764ecf1373acfd361b272fb523bb660，README diff为空（blob 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a）、QUEUE核同。私工作树/workspace/library-files/held10-f9f458c8-private-sync，gitdir为同层held10-f9f458c8-git-storage/private.git；旧d648f55不重推。
 
-13:26 UTC起执行器再次失联；私库13:31:04起、公库最后真pull满一小时后，每小时实际pull有客观缺口。API规则/QUEUE快照不算pull；恢复即两库pull --rebase。14:54 UTC备用核读public 113a3f0594bc0a35c093815184fc7cb8b4ea0022、private 2fb42ba1e29869b215851b1e8109dbb8b54909e7，三README同上述blob，QUEUE保持。
+13:26 UTC起执行器再次失联；私库13:31:04起、公库最后真pull满一小时后，每小时实际pull有客观缺口。API规则/QUEUE快照不算pull；恢复即两库pull --rebase。14:58 UTC备用核读public 12a1c7b201e73f5e7e192a3d7c7dcddbcab5053b、private 2fb42ba1e29869b215851b1e8109dbb8b54909e7，三README同上述blob，QUEUE保持。
 
 公工作树/workspace/library-files/held10-f9f458c8-public-worktree，gitdir为同层held10-f9f458c8-git-storage/public.git；/workspace/scratch/f9f458c83d56/math-research-public是其symlink。两次宿主unavailable时使用根§8小文本connector，不冒充pull；只迁移/恢复本会话目录。子代理依根§16用gpt-6.2-astra/ultra/fork none。H<10KB、单MD<100KB、open尽量<30KB、题<200MB；可再生数组不入Git/Release，令牌仅CLI。
 
-本次发布及重试核读头见log；此前471f254a6b5a992ff8697eabceb632ee7b3d2588、1a397bdfeb254adc879f8eab3cb9b51b8fe112d5双规则未变。
+更早完整规则读头保于本H递归历史及log。
 
 ## 完成门
 
@@ -55,6 +55,6 @@ R113付S36同核唯一根(.375079,.375827)；[R114](results/R114-rotating-refere
 普通G [run46273797779](https://github.com/Rogerhu12/math-research-public/actions/runs/46273797779)/job141380363059，head3c2e914094204d438cc383e35ca646a9aabf8b40。14:37:48 UTC：全部G源py_compile、DN与fixed原CLI --help、物理chart/port/native重建均真过，科学step6运行。M24冷→原门决定升频→完整目标预测/自由校正→真DN的δ自由→冻结实际g→径向2倍/tol1e−7首层fixed。M24不继承R117；还无BVP返回。
 
 
-Mode2 [run46270725167](https://github.com/Rogerhu12/math-research-public/actions/runs/46270725167) 14:44:43 UTC真实failed。[实际回执](notes/2026-11-29-f9f458c8-mode2-run-46270725167-attempt-1.json)：q20/M24完整固定场恢复（q=.20000109659082244、δ=.17150966322614214），fixed SHA8281b52b7fb6e6ee690a71421c0da92e4a575ffec6d5c96e0131bee32eac5252；全H首t=.0001真DN残差2.5061751991888343e−8未过原1e−9门，accepted scales为空。完整场/response/iteration在3天artifact15314708756，按此续不重跑恢复链。runner实际规则读头8fb218263113aafd21fec99f85b6d254c581e7a1、68fb62cd03eeb135362f5ae23ea1f8b9288affba；本地pull缺口仍未用API冒补。
+Mode2 [run46270725167](https://github.com/Rogerhu12/math-research-public/actions/runs/46270725167) 14:44:43 UTC真实failed。[实际回执](notes/2026-11-29-f9f458c8-mode2-run-46270725167-attempt-1.json)：q20/M24完整固定场恢复（q=.20000109659082244、δ=.17150966322614214），fixed SHA8281b52b7fb6e6ee690a71421c0da92e4a575ffec6d5c96e0131bee32eac5252；全H首t=.0001真DN残差2.5061751991888343e−8未过原1e−9门，accepted scales为空。完整场/response/iteration在3天artifact15314708756，新held10-f9f458c8-m2-q20-resume.yml从该完整末态续同一−.0001H，真实Newton预算20→40；若仍首warm失败再换原mode-powers路径，最终全部H不变、门不松。发布待run核验，不重跑恢复链。runner实际规则读头8fb218263113aafd21fec99f85b6d254c581e7a1、68fb62cd03eeb135362f5ae23ea1f8b9288affba；本地pull缺口仍未用API冒补。
 
 宿主恢复立即两库pull/README差异/QUEUE核读；保未推A/B/C/D源与完整J6、实际场。继续真全场→同g闭图/全时间/精化/网格。文献开工检查在713311f版H及递归历史。

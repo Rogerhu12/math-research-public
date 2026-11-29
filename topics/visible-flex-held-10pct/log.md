@@ -311,3 +311,12 @@ R7二重固定帽使极点在同半径球交中孤立，帽Hessian又排连续�
 官方q20小回执在1cb882d644ec863a96441f15732628a3bcb0e24a成功推送：run46270725167于14:44:43 UTC科学failed，但固定M24完整场真实恢复，q=.20000109659082244、δ=.17150966322614214，fixed SHA8281b52b7fb6e6ee690a71421c0da92e4a575ffec6d5c96e0131bee32eac5252；全physical H首t=.0001 DN残差2.5061751991888343e−8，原1e−9门未过、tail_calls=1、accepted scales为空。两完整系数shard/原response/iteration已保3天artifact15314708756（5,776,199B）。必须续此真实状态，不能重建同一成功设计；新gzip字节差异未证明底层同R11具体Cartesian tensor。源码回执/rules读头见该小JSON。
 
 发布前API核读public 113a3f0594bc0a35c093815184fc7cb8b4ea0022，双README blob同前；没有以API补作pull。
+
+
+## 2026-11-29 14:58 UTC — 从真实q20末次完整Newton态继续
+
+新增独立q20续算workflow，按原run/attempt和9个字节哈希取artifact15314708756；直接使用本次已恢复fixed M24字段，原physical H/full response.checkpoint作为同一−.0001H的原生initialCheckpoint，增加实际Newton上限20→40，原solveTolerance1e−9及完整H/J/mean/固定g门均不变。原worker实际支持gzip外包的response.checkpoint；来包history和effective配置会实际读回。原2327B effective配置重建SHA与6ad97cdec531287565a7a22cfc55b267b712f9d8f4366f801342031c573881ea相同，明确原预算20；前缀日志的4不用于尾迭代计数。
+
+若同一完整首warm追加Newton仍明确失败，保本次response并从原mode-powers路径继续；t=1每项准确为原H，不删高模或放宽门。新两块解压NPY哈希将记录，R11具体Cartesian tensor同一性尚未借用。发布的是执行入口，新的数值返回尚无。
+
+发布前API核读public 12a1c7b201e73f5e7e192a3d7c7dcddbcab5053b，双README blob未变；终端尚未恢复，未计作pull。

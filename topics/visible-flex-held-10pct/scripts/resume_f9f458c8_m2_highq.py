@@ -44,7 +44,11 @@ def main():
     parser.add_argument("--work", type=Path, required=True)
     parser.add_argument("--target", choices=["q20", "q22"], default="q20")
     parser.add_argument("--fixed-checkpoint", type=Path, help="Use an existing fixed field with all referenced coefficient shards")
+    parser.add_argument("--tail-recovery", type=Path,
+                        help="Resume the physical DN from a recorded nonconverged full-vector response")
     args = parser.parse_args()
+    if args.tail_recovery and (args.target != "q20" or not args.fixed_checkpoint):
+        parser.error("--tail-recovery requires the original q20 fixed checkpoint")
     work, repo = args.work.resolve(), args.repo.resolve()
     if work.is_relative_to(repo):
         raise ValueError("Numerical fields must be outside the checkout")
@@ -148,20 +152,85 @@ def main():
     tail_cfg = read(TAIL / "smallcut_original_m8_config.json")
     tail_cfg.pop("valleyControlsPadTo")
     tail_cfg.update(physical["parameters"], modes=modes, quadrature=16*modes, linearSteps=2048)
-    config = work / (case + "-tail-config.json")
-    write(config, tail_cfg)
+    scales = [0.0001, 0.0003, 0.001, 0.003, 0.01, 0.02, 0.03, 0.04,
+              0.045, 0.05, 0.055, 0.06, 0.0625, 0.065, 0.0675, 0.07, 0.075, 0.08,
+              0.1, 0.15, 0.20, 0.30, 0.45, 0.6, 0.75, 0.9, 1]
+    kind = "full-vector"
+    if args.tail_recovery:
+        import numpy as np
+        packet = record(args.tail_recovery)
+        previous = packet["response"]
+        settings = packet["config"]
+        history = previous["history"]
+        cp = previous["checkpoint"]
+        requested = np.array(packet["request"]["height"])
+        old_summary = read(args.tail_recovery.parent / "summary.json")
+        saved = np.asarray(old_summary["initial_worker_height"])
+        for key, val in tail_cfg.items():
+            if settings.get(key) != val:
+                raise ValueError("Previous tail changes original parameter " + key)
+        state = np.asarray(cp["states"])
+        if not (previous["converged"] is False and previous.get("failed") is None
+                and np.isfinite(previous["residual"]) and previous["residual"] >= tail_cfg["solveTolerance"]
+                and saved.shape == requested.shape == (modes,)
+                and np.array_equal(requested, saved * scales[0])
+                and np.array_equal(requested, cp["cutHeight"])
+                and cp["parameters"]["modes"] == modes and cp["parameters"]["spacing"] == 2
+                and state.ndim == 2 and state.shape[1] == 2*modes and np.isfinite(state).all()
+                and len(history) == settings["maxIterations"]
+                and len(cp["rawStates"]) == len(cp["rawNode"])
+                and np.array_equal(state[cp["rawNode"]], np.asarray(cp["rawStates"]))):
+            raise ValueError("Incomplete or inconsistent old full-vector Newton return")
+        old_stage = args.fixed_checkpoint.parent
+        raw_hash = {}
+        for shard in sorted(old_stage.glob("fixed_coeff_*.npy.gz")):
+            with gzip.open(shard, "rb") as stream:
+                raw_hash[shard.name] = hashlib.file_digest(stream, "sha256").hexdigest()
+        if len(raw_hash) != 2:
+            raise ValueError("Expected both coefficient shards of the restored M24 field")
+        summary = dict(previous_response_sha256=digest(args.tail_recovery), previous_iterations=len(history),
+                       source_run="46270725167", original_iteration_limit=settings["maxIterations"],
+                       residual=previous["residual"], solve_tolerance=tail_cfg["solveTolerance"],
+                       iterations=[{k:row.get(k) for k in ("iteration","norm","step","minA","minD","chartCondition")}
+                                   for row in history], uncompressed_npy_sha256=raw_hash,
+                       old_r11_uncompressed_hash_identity_verified=False,
+                       old_field_used_as="full original q20 M24 fixed prefix",
+                       old_tail_used_as="initial guess only")
+        outcome["recovery"] = summary
+        write(receipt, outcome)
+        print(json.dumps(dict(event="verified_full_state_recovery", **summary)), flush=True)
+        tail_cfg["initialCheckpoint"] = str(args.tail_recovery.resolve())
+        tail_cfg["maxIterations"] = 40
     coupled = work / (case + "-actual-coupled")
     worker = source / "scripts/78718-prefix-tail-tangent-fourier-worker.mjs"
-    run(sys.executable, "-u", COUPLING / "couple_smallcut.py", "--source-topic", source,
-        "--prefix-driver", driver, "--coupler-source", COUPLING / "db6f-prefix-coupled.py",
-        "--worker", worker, "--profile", profile, "--chart", chart, "--port", port,
-        "--tail-config", config, "--restart", checkpoint, "--out", coupled, "--amplitude", gauge,
-        "--warp-reference", gauge, "--modes", modes, "--angular", 32*modes, "--audit-angular", 64*modes,
-        "--nodes", len(r["mesh"]), "--max-nodes", 7000, "--fixed", "--tol", "2e-8", "--bc-tol", "1e-8",
-        "--physical-bc-tol", "1e-10", "--inner-verbose", 1, "--warmup-kind", "full-vector",
-        "--warmup-scales", 0.0001, 0.0003, 0.001, 0.003, 0.01, 0.02, 0.03, 0.04,
-        0.045, 0.05, 0.055, 0.06, 0.0625, 0.065, 0.0675, 0.07, 0.075, 0.08, 0.1,
-        0.15, 0.20, 0.30, 0.45, 0.6, 0.75, 0.9, 1)
+
+    def attempt(directory, settings, warmup_kind, schedule):
+        config = work / (directory.name + "-config.json")
+        write(config, settings)
+        run(sys.executable, "-u", COUPLING / "couple_smallcut.py", "--source-topic", source,
+            "--prefix-driver", driver, "--coupler-source", COUPLING / "db6f-prefix-coupled.py",
+            "--worker", worker, "--profile", profile, "--chart", chart, "--port", port,
+            "--tail-config", config, "--restart", checkpoint, "--out", directory, "--amplitude", gauge,
+            "--warp-reference", gauge, "--modes", modes, "--angular", 32*modes, "--audit-angular", 64*modes,
+            "--nodes", len(r["mesh"]), "--max-nodes", 7000, "--fixed", "--tol", "2e-8", "--bc-tol", "1e-8",
+            "--physical-bc-tol", "1e-10", "--inner-verbose", 1,
+            "--warmup-kind", warmup_kind, "--warmup-scales", *schedule)
+
+    attempt(coupled, tail_cfg, kind, scales)
+    if args.tail_recovery:
+        first = read(coupled / "summary.json")
+        if (not first.get("solver_success") and not first.get("warmups") and first.get("tail_calls") == 1
+                and "Weighted finite DN trial failed" in first.get("error","")):
+            snapshot = work / (case + "-first-recovery-attempt")
+            coupled.rename(snapshot)
+            outcome["first_recovery_attempt"] = dict(error=first["error"], summary_sha256=digest(snapshot/"summary.json"))
+            write(receipt, outcome)
+            tail_cfg.pop("initialCheckpoint")
+            # At scale 1 all physical Fourier coefficients equal the original trace exactly.
+            # Keep successive first-mode ratios below the worker's geometric warm-start limit of four.
+            alternative = [0.0001, 0.0003, 0.0009, 0.0027, 0.0081, 0.0243, 0.05, 0.1, 0.18,
+                           0.30, 0.45, 0.60, 0.75, 0.9, 1]
+            attempt(coupled, tail_cfg, "mode-powers", alternative)
     result = read(coupled / "summary.json")
     seam = result.get("tail_seam", {})
     ok = (result.get("solver_success") is True and seam.get("tail_converged") is True
