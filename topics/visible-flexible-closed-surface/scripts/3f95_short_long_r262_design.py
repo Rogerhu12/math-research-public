@@ -128,61 +128,63 @@ def observe(model,x,target,cap):
 
 def retained(ports,ends):
     raw=ports.raw
-    # Original source tables are genuine on this range, C vanishes, and R249/R253
-    # bound the remaining original W. Sampling radii by equal physical length and
-    # angles by true material length also gives an explicit position cover.
+    cut=float(raw.src.metric.total)
+    last=cut-.186
     edge=float(raw.src.common_start/raw.src.metric.lam)
-    if edge<=float(api.joint.ad.base.ld(raw.src.metric.prefix)):raise ValueError("Final corrected prefix was expected inside the terminal decreasing arc")
-    last=np.nextafter(edge,0.)
-    u=np.linspace(0,np.pi/3,81)
+    if max(ends)>=edge or not last<1.84 or edge<=last:
+        raise ValueError(f"1.84 port and precursor must precede original common correction: {edge}")
+    script=HERE/"3f95_short_long_r262_retained.cjs"
+    report=json.loads(subprocess.check_output(["node",str(script)],text=True))
+    emit("rigorous_R21_cap",source_sha=sha(script),cut=cut,pre_common_end=edge,**report)
+    certified={(r["scale"],r["height"]):r for r in report["placements"]}
+    u=np.linspace(0,np.pi/3,115)
     keep={}
     for end in ends:
-        if end>=last:continue
-        s=np.linspace(end,last,47)
+        if end>=last:
+            keep[end]=(None,0.,certified)
+            continue
+        s=np.linspace(end,last,1+max(12,int(np.ceil((last-end)/.009))))
         ref=copy.copy(raw)
         ref.scale,ref.height=1.,0.
-        p=np.stack([ref.point(si,u)[0] for si in s])
-        f=np.asarray(raw.src.metric.profile(np.array([last],dtype=api.joint.LD))[0],float)[0]
-        # f is decreasing from the common correction to the true .6 cut.
-        # At each circle D3 equivariance and the material 2pi/3 arc give
-        # rho<=2pi*f/(3sqrt(3))*sqrt(1+2e-9). The true remaining tail has
-        # f=r<=.6; the interior cap is the inherited flat disk.
-        rhotop=max(f,.6)*2*np.pi/(3*np.sqrt(3))*1.000000002
-        cover=((last-end)/92+1.074*np.pi/(6*80))*1.000000002+2.27e-7
-        # R262 full-domain ||P|| bound and final tail meridian length. The
-        # manifest's numerical tail length is rounded up by 0.0002 here; this
-        # particular remaining-height transfer is a diagnostic, not a directed
-        # proof of that integral.
-        zlower=float(p[-1,:,2].min())-1.074*np.pi/(6*80)-2.27e-7-(
-               float(raw.src.metric.total)-last+.457+.151)*1.000000002
-        keep[end]=(p,cover,rhotop,zlower)
+        p=[]
+        n=[]
+        for si in s:
+            x=ref.point(si,u)
+            nn=-np.cross(x[1],x[2])
+            nn/=np.linalg.norm(nn,axis=1)[:,None]
+            p.append(x[0])
+            n.append(nn)
+        p,n=np.stack(p),np.stack(n)
+        # Sampled precursor evaluation, exact old speed/normal cover widths.
+        cover=((last-end)/(2*(len(s)-1))+1.074*np.pi/(6*(len(u)-1)))*1.000000013
+        keep[end]=((p,n),cover,certified)
     return keep
 
 
 def cap_bounds(data,design):
-    p,cover,rhomax,zlow=data
-    _,scale,shift,L=design
-    R=1.893511
-    zfloor=scale*zlow+shift
-    # Cap and shoulder points have nonnegative height on this upper half.
-    rim=scale*p.copy()
-    rim[:,:,2]+=shift
-    rho=np.linalg.norm(rim[:,:,:2],axis=2)
-    bound0=float(np.linalg.norm(rim,axis=2).max())+scale*cover
-    mix0=float(np.hypot(2.194+rho,.233+abs(rim[:,:,2])).max())+scale*cover
-    # On the part after the true common-start use ||X||<=R, rho<=rhomax,
-    # z>=zlow. Mixed squared distance is bounded by scale^2 R^2+2 scale
-    # times the maximum of 2.194*rho + (.233+shift)*sqrt(R^2-rho^2).
-    assert -.233<=shift<=0 and 0<=rhomax<R and zfloor>0
-    b=.233+shift
-    at=min(rhomax,R*2.194/np.hypot(2.194,b))
-    extra=2.194*at+b*np.sqrt(R*R-at*at)
-    mix1=np.sqrt(scale**2*R**2+2*scale*extra+2.194**2+b*b)
-    upper=np.sqrt(scale**2*R**2+2*scale*shift*zlow+shift*shift)
-    minheight=min(float(rim[:,:,2].min())-scale*cover,zfloor)
-    return dict(L=L,retained_norm_upper=float(max(bound0,upper)),retained_mixed_upper=float(max(mix0,mix1)),
-          retained_z_lower=float(minheight),retained_arm_height_gap=float(minheight-.463),
-          retained_original_K=8.490841/scale,unshifted_final_z_lower=float(zlow),final_rho_upper=float(rhomax))
+    vals,cover,certified=data
+    end,scale,shift,L=design
+    bound=certified[scale,shift]
+    # Exact comparisons are in the Node checker. Its square displays truncate
+    # at 1e-14, so inflate the separate floating copy used by the optimizer.
+    norm=float(np.sqrt(bound["norm_squared_upper"]+2e-14))
+    mix=float(np.sqrt(bound["mixed_squared_upper"]+2e-14))
+    supp=.139
+    zmin=.63064
+    if vals is not None:
+        p,n=vals
+        rim=scale*p.copy()
+        rim[:,:,2]+=shift
+        rho=np.linalg.norm(rim[:,:,:2],axis=2)
+        norm=max(norm,float(np.linalg.norm(rim,axis=2).max())+scale*cover)
+        mix=max(mix,float(np.hypot(2.194+rho,.233+abs(rim[:,:,2])).max())+scale*cover)
+        W=rim.copy()
+        W[:,:,2]=np.maximum(rim[:,:,2]-.781,0.)
+        direct=(n*W).sum(axis=2)
+        supp=min(supp,float((direct-cover*(scale+5.547266*np.linalg.norm(W,axis=2))).min()))
+    return dict(L=L,retained_norm_upper=norm,retained_mixed_upper=mix,retained_W_lower=supp,
+          retained_z_lower=zmin,retained_arm_height_gap=zmin-.463,retained_original_K=8.46256/scale,
+          complete_retained_proof=vals is None,cap_norm_gate=bound["norm_gate_1p8795"])
 
 
 def score(o,cap):
@@ -225,7 +227,20 @@ def transfer(x,old,new):
     z=np.zeros((sn-1,3*mn+2))
     z[:,:samp.shape[1]]=np.linalg.lstsq(base.radial(tt,sn,0),samp,rcond=None)[0]
     return z.ravel()
-def solve_stage(ports,d,case,space,x,steps,frozen=None):
+def save_field(directory,stem,**arrays):
+    directory.mkdir(parents=True,exist_ok=True)
+    path=directory/(stem+".npz")
+    with path.open("xb") as handle:np.savez_compressed(handle,**arrays)
+    return dict(file=str(path),sha=sha(path))
+
+
+def solve_stage(ports,d,case,space,x,steps,directory,frozen=None):
+    saved=[]
+    def save(step,y):
+        ref=arrsha(frozen[1]) if frozen is not None else "variable"
+        saved.append(save_field(directory,f"step-{step:03}",x=y,design=d,space=space,
+            metric_source=ref,driver_sha=sha(Path(__file__))))
+    save(0,x)
     sp,mo=space
     t=np.r_[0,(np.arange(3*sp+3)+.5)/(3*sp+3),1]
     u=np.linspace(0,np.pi/3,max(41,3*mo+2))
@@ -274,6 +289,7 @@ def solve_stage(ports,d,case,space,x,steps,frozen=None):
                 if obs["area"]<max(.04,.85*min(testobs["area"],.4)):continue
                 x,testobs=y,obs
                 history.append(obs)
+                save(i,x)
                 if score(obs,case)<best[0]:best=(score(obs,case),x.copy(),obs,i)
                 mu=max(1e-9,mu*.45)
                 accepted=True
@@ -282,7 +298,7 @@ def solve_stage(ports,d,case,space,x,steps,frozen=None):
             mu*=6
         if not accepted:break
     return best[1],dict(first=history[0],best=best[2],last=history[-1],accepted=len(history)-1,
-                        chosen=best[3],coefficient_sha=arrsha(best[1]))
+                        chosen=best[3],coefficient_sha=arrsha(best[1]),saved_states=saved)
 
 
 def independent(ports,d,case,space,x,frozen,packet):
@@ -332,8 +348,8 @@ def main():
     ports=Ports(api.Setup(opts))
     current=os.environ.get("SCIENTIFIC_COMMIT",os.environ.get("GITHUB_SHA","local source hashes"))
     emit("source",commit=current,driver_sha=sha(Path(__file__)),raw_sha=sha(data),
-         projected_rim_sha=sha(proj),body="new W585-to-raw-R262 designs; 5778 correction assessed by R249 budgets")
-    ends=[1.12,1.27,1.42,1.57,1.70]
+         projected_rim_sha=sha(proj),body="actual R21 closed complement; 5778 is a separately identified correction")
+    ends=[1.12,1.27,1.42,1.57,1.70,1.84]
     old=retained(ports,ends)
     t=np.unique(np.r_[np.linspace(0,1,25),.004,.012,.03,.97,.988,.996])
     u=np.linspace(0,np.pi/3,37)
@@ -359,34 +375,43 @@ def main():
     choices.sort(key=lambda z:z[0])
     passed=[r for r in choices if r[2]["retained_norm_upper"]<=1.8795 and
             r[2]["retained_mixed_upper"]<=3.759 and r[2]["retained_arm_height_gap"]>0 and
-            r[2]["retained_original_K"]<1/.115]
+            r[2]["retained_original_K"]<1/.115 and r[2]["retained_W_lower"]>.115]
     ranked=passed if passed else choices
     # Choose physically different parameter triples, not two identical copies
     # of the best candidate that happen to use adjacent interpolation lengths.
-    picks=[ranked[0],next((r for r in ranked[1:] if r[1][:3]!=ranked[0][1][:3]),ranked[1])]
+    solid=next(r for r in ranked if r[2]["complete_retained_proof"])
+    other=next(r for r in ranked if r[1][:3]!=solid[1][:3])
+    picks=[solid,other]
     emit("actual_physical_screen",examined=len(choices),passed_retained_geometry=len(passed),
         top=[dict(score=z[0],physical=z[1],retained=z[2],seed=z[3]) for z in ranked[:4]])
     space=(12,9)
     fits=[]
-    for _,d,cap,oldobs in picks:
-        x,r=solve_stage(ports,d,cap,space,np.zeros((space[0]-1)*(3*space[1]+2)),32)
-        emit("variable_metric_design",design=d,retained=cap,**r)
-        fits.append((score(r["best"],cap),d,cap,x))
-    _,d,cap,x=min(fits,key=lambda z:z[0])
-    frozen=(space,x.copy())
-    freezehash=arrsha(np.r_[d,space,x])
-    emit("freeze",physical=d,space=space,control_sha=arrsha(x),frozen_sha=freezehash,
-        metric="181 fixed half-sector midpoint means of E and G for this exact finite field; F=0; both endpoint value/slope anchored at physical width .0001")
-    # The 12, 24 and 48 radial knot spaces are literally nested.
-    stages=((24,12,34),(48,20,40))
-    last=space
-    for ns,nm,nsteps in stages:
-        nsps=(ns,nm)
-        seed=transfer(x,last,nsps)
-        x,r=solve_stage(ports,d,cap,nsps,seed,nsteps,frozen)
-        obs=independent(ports,d,cap,nsps,x,frozen,ring)
-        emit("same_frozen_level",physical=d,space=nsps,frozen_sha=freezehash,retained=cap,
-             solver=r,independent=obs)
-        last=nsps
-    emit("scope",status="physical finite experiment; retained cap uses original R249/R262 and a separate numerical height bound; exact W585-to-inlet C2 still open; no whole continuous metric certificate")
+    for branch,(_,d,cap,oldobs) in enumerate(picks):
+        directory=work/f"candidate-{branch}"
+        x,r=solve_stage(ports,d,cap,space,np.zeros((space[0]-1)*(3*space[1]+2)),32,directory/"design")
+        emit("variable_metric_design",branch=branch,design=d,retained=cap,**r)
+        fits.append((branch,d,cap,x,directory))
+    # Retain both physical choices. At least one has a proved complete receiving
+    # cap. The physical candidate and frozen radial metric stay fixed per branch.
+    for branch,d,cap,x,directory in fits:
+        frozen=(space,x.copy())
+        freezehash=arrsha(np.r_[d,space,x])
+        probes=np.unique(np.r_[np.linspace(0,1,257),1e-5,1e-4,.9999,.99999])
+        receipt=save_field(directory,"frozen-metric",x=x,space=space,design=d,
+            projected_rim_sha=sha(proj),data_sha=sha(data),frozen_sha=freezehash,
+            angles=(np.arange(181)+.5)*np.pi/(3*181),t=probes,
+            sampled_g=target_frozen(ports,d,probes,*frozen),anchor_width=.0001)
+        emit("freeze",branch=branch,physical=d,space=space,control_sha=arrsha(x),frozen_sha=freezehash,
+            saved_metric=receipt,metric="181 fixed angular midpoint means; F=0; two endpoint values/slopes anchored at physical width .0001")
+        last=space
+        # The 12, 24 and 48 radial knot spaces are literally nested.
+        for ns,nm,nsteps in ((24,12,34),(48,20,40)):
+            nsps=(ns,nm)
+            seed=transfer(x,last,nsps)
+            x,r=solve_stage(ports,d,cap,nsps,seed,nsteps,directory/f"level-{ns}-{nm}",frozen)
+            obs=independent(ports,d,cap,nsps,x,frozen,ring)
+            emit("same_frozen_level",branch=branch,physical=d,space=nsps,frozen_sha=freezehash,retained=cap,
+                solver=r,independent=obs)
+            last=nsps
+    emit("scope",status="actual R21 receiving cap; whole truncated tail and caps are certified by the separate exact checker. W585-to-finite inlet and bridge continuous metric remain open.")
 if __name__=="__main__":main()
