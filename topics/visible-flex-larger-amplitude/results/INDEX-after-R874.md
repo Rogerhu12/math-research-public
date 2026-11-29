@@ -199,3 +199,7 @@
 ## Run108 — 真端四质量余量的新完整环面
 
 [完整全交付](../computations/run108-retained-four-mass-torus-delivery.json)50120B/Git9ec14bfd1a72df4459c3489f682e07fa29b5c6dc，46科学及全部原共享源、47327B请求和8355Bworkflow同刊。原m0的1/4余量实际进入每步和复数方向JVP，原六角域仍真实失败/回落；重新构造位置、同场F0、全Gram/II/normal与全部终网。三族原18stage/三冻17,33,65/独立1,1.5,2/207相21网，待真run。R901全相p条件未凭有限phase授证，105immutable原任务不改。
+
+## Run109 — 最后实际自由混合守住四anchor
+
+[完整全交付](../computations/run109-true-anchor-covariance-torus-delivery.json)52095B/Git9b03b387a646f30ad907284bc6c0b447d4315a32，47科学、49420B请求、8502Bworkflow。实际density源11894B/Gitb9463a0abe164ed607393e66f1a51fbe26b5db12改变真实density与位置，最后α′=.75α；实际有限未缩放cov和自身四anchor下界独立测，JVP/VJP带正确1/β，真实waypoint变化全链同源。原三族18/三冻17,33,65/独立1,1.5,2/207相21网保，待真run；有限节点质量不当连续材料原子。
