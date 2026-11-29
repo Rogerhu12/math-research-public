@@ -1,0 +1,194 @@
+{
+  "identity": "R935-after-registration-real-point-polar-and-whole-finite-step",
+  "output": "r935-postregistered",
+  "initial": "explicit R937/R935 world with zero additional raw coefficients and one genuine clamped disk-selected target",
+  "seconds": 4920,
+  "cache_mb": 1800,
+  "base_rule": {
+    "degrees": [
+      1,
+      2,
+      2
+    ],
+    "harmonics": 3,
+    "angle_count": 23,
+    "radial_order": 2,
+    "edge_exponents": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "delta": 0.015625,
+    "edge_window": 0.0009765625,
+    "angle_offset": 0,
+    "target_angles": 27,
+    "winding": 0,
+    "physical_area_rule": [
+      4,
+      96,
+      0
+    ],
+    "calibration_window": 0.015625,
+    "strict_physical": {
+      "amplitude_width": "1/100000",
+      "difference_width": "1/100000000",
+      "reference_width": "1/4",
+      "derivative_width": "1/100",
+      "max_depth": 26
+    },
+    "area_windows": []
+  },
+  "disk_angles": 31,
+  "disk_radial_nodes": 20,
+  "direction_seeds": [
+    1953,
+    3768
+  ],
+  "signed_step": 0.0001,
+  "direction_tolerance": 0.00005,
+  "directed_cells": 128,
+  "fractions": [
+    1,
+    0.5,
+    0.25,
+    0.1,
+    0.04,
+    0.02,
+    0.008
+  ],
+  "max_physical_trials": 8,
+  "levels": [
+    {
+      "work": [
+        2,
+        11
+      ],
+      "ind": [
+        3,
+        15
+      ],
+      "holdout": [
+        4,
+        19
+      ],
+      "global_modes": [
+        1,
+        1
+      ],
+      "iterations": 4,
+      "phase_count": 3,
+      "polar_points": 3,
+      "width_y": 0.16,
+      "width_phi": 0.84,
+      "cartesian_width": 0.025,
+      "local_width": 0.12,
+      "single_tangent_width": 0.65,
+      "cut_iterations": 12,
+      "cuts_per_sign": 24,
+      "cut_tolerance": 1e-8,
+      "subproblem_seconds": 150,
+      "goal": 0.000001
+    },
+    {
+      "work": [
+        3,
+        13
+      ],
+      "ind": [
+        4,
+        17
+      ],
+      "holdout": [
+        5,
+        23
+      ],
+      "global_modes": [
+        2,
+        2
+      ],
+      "iterations": 5,
+      "phase_count": 3,
+      "polar_points": 3,
+      "width_y": 0.095,
+      "width_phi": 0.6,
+      "cartesian_width": 0.025,
+      "local_width": 0.12,
+      "single_tangent_width": 0.6,
+      "cut_iterations": 12,
+      "cuts_per_sign": 24,
+      "cut_tolerance": 1e-8,
+      "subproblem_seconds": 150,
+      "goal": 2.5e-7
+    },
+    {
+      "work": [
+        4,
+        17
+      ],
+      "ind": [
+        5,
+        21
+      ],
+      "holdout": [
+        6,
+        27
+      ],
+      "global_modes": [
+        3,
+        3
+      ],
+      "iterations": 5,
+      "phase_count": 5,
+      "polar_points": 4,
+      "width_y": 0.06,
+      "width_phi": 0.46,
+      "cartesian_width": 0.025,
+      "local_width": 0.12,
+      "single_tangent_width": 0.55,
+      "cut_iterations": 12,
+      "cuts_per_sign": 24,
+      "cut_tolerance": 1e-8,
+      "subproblem_seconds": 150,
+      "goal": 5e-8
+    },
+    {
+      "work": [
+        5,
+        21
+      ],
+      "ind": [
+        6,
+        25
+      ],
+      "holdout": [
+        7,
+        31
+      ],
+      "global_modes": [
+        4,
+        4
+      ],
+      "iterations": 4,
+      "phase_count": 5,
+      "polar_points": 4,
+      "width_y": 0.045,
+      "width_phi": 0.35,
+      "cartesian_width": 0.025,
+      "local_width": 0.12,
+      "single_tangent_width": 0.5,
+      "cut_iterations": 12,
+      "cuts_per_sign": 24,
+      "cut_tolerance": 1e-8,
+      "subproblem_seconds": 150,
+      "goal": 1e-8
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "run_id": 46315828376,
+  "job_id": 141512357300,
+  "head_sha": "99112c291224c1b9d8e231802e441702a58556cb",
+  "completed_at": "2026-11-29T23:02:01Z",
+  "status": "numerical evidence; not a qualifying common-metric shell",
+  "accepted_count": 3,
+  "checked_error": null,
+  "new_units": 50732,
+  "exclusive_scientific_ns": 2068567236685,
+  "archive_io_ns": 320123274139,
+  "wall_ns": 2400171782999,
+  "identity": "15e715a0897bb15b60daf09ae3d9992eb699ed2a13453a74d1f2a078b7c538c5",
+  "native_terminal_sha256": "922015a07a16e669c11db1c8f6c4efd78f065c2d0528f1c7a0b3cc67f2895188",
+  "current_dimension": 84,
+  "current_level": 2,
+  "frozen_metric": null,
+  "independent_grid_relative_gram_errors": [
+    0.9016261385626281,
+    0.9016261385626281
+  ],
+  "whole_continuous_tolerance_certificates": [],
+  "temporary_artifact": {
+    "id": 15333618484,
+    "bytes": 14171928233,
+    "sha256": "d08dd0592ed2c0952d4cd3badd4b284ecabe543c4f1863f8ea77e9bc50ae43ab"
+  },
+  "next_use": "The old physical ports differ from R937. New R935/R937 searches use their explicitly registered new input, rather than treating this incomplete old state as a qualifying warm start."
+}
