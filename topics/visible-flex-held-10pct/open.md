@@ -6,11 +6,13 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[M40普通盘首J前真实工程终态](notes/2026-11-29-design-r87-M40-relocated-ext4-before-J-terminal.md)：72886于02:05:28.195385真join，child−9/tool247/remaining0/signals[]。原initial_domain与首1537点完整RHS真返，最后第二RHS begin，无preJ/复用矩阵核验/QR。kernel208676KiB，shared MemAvailable下降不定因；owner无时间/RAM自动杀分支。旧大矩阵与完整状态保全，真实core capture独立保留。root全文核终态及原phase证据。
+
 [完整普通盘M40恢复真实起动](notes/2026-11-29-design-r87-M40-relocated-ext4-original-recovery-started.md)：唯一72886于02:03:46.610154真实起动；实际第三门RAM2298941440≥2229690292、普通盘free19233705984≥1629609984。9cfe完整同f953、105绑定、原全部未知/参数/门保留。05c584与171353只改普通盘入口/四条observer位置；root全文、analytic/tail独立审查。起动不是接受，后续终态独立记录。
 
 [完整CSR迁移与旧临时副本真实退休](notes/2026-11-29-design-r87-M40-complete-CSR-ext4-relocation-observed.md)：41928真取消join4无数值child；62012于01:53:58.955452真join0，完整630231040B全SHA及三有效数组SHA核同。92950 metadata真0，69695于02:01:52.851494仅退休原tmpfs bin；全新副本、旧candidate/layout/owner/科学状态保留。root与tail均完整读两helper及其真实join/身份链；没有矩阵算术或接受晋级。
 
-**最新实际输入**：[严格M40第二J后终态](notes/2026-11-29-design-r87-M40-tmpfs-second-J-interrupted.md)28569真child−9/tool247/owned0，原因未知；最高accepted仍λ=.128。已付全lift、首全QR/3全步及1347→1537；第二完整CSR630231040B保留且candidate仍safe_for_reuse=false。完整f953→9cfe只改四字段C存储顺序。旧[41928候补](notes/2026-11-29-design-r87-M40-borrowed-CSR-waiter-started.md)已按nonce真join4，确认从未启动数值child。design已改接真实独立ext4，唯一62012仅作完整字节迁移；[普通盘同点reader](notes/2026-11-29-analytic-relocated-postprune-CSR-first-J.md)已source describe0，仍须真实preJ后核全部三数组。独立[borrowed盘账](notes/2026-11-29-tail-borrowed-CSR-disk-account-and-retirement.md)只抵已有同一CSR盘分配、不抵RAM，原科学/RAM门与全部接受阈值保留；未来freshJ取消抵扣。完整恢复/真实终态/理想报告[106原件](notes/2026-11-29-retained-position-high-jets-durable-recovery.md)已保存，不包括大CSR。旧39379原nonce已撤未来spawn、自身终态未知；下列旧等待与工程来源均是历史，不是当前owner。
+**最新实际输入**：[72886真实首J前终态](notes/2026-11-29-design-r87-M40-relocated-ext4-before-J-terminal.md) child−9/owned0、原因未知，原初域与首完整RHS真返但未preJ/复用CSR/QR。当前无活数值；全1537节点f953/9cfe和已迁普通ext4完整CSR保留，最高accepted仍λ=.128。design正准备严格同对象/全输入身份的一次完整RHS memo，后继所有原门保留。旧41928取消join4、62012完整copy真0及旧tmpfs单bin退休均真实完成；各历史状态不可再当活owner。
 
 [完整积分后继来源准备](notes/2026-11-28-design-r87-complete-integral-followup-prepared.md)两新源实际compile/help0：485e只观察原initial现有调用，不添求值；ef4906在原b231/lifetime/full-J首次core前接eef64，原RHS/J批8与全变量/门保持。该记录当时39379为唯一等待器，未spawn不冒升模成功；现真实全lift已由后继完成，39379撤销见最新状态。
 

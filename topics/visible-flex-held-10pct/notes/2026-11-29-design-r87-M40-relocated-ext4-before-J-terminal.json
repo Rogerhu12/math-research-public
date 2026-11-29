@@ -1,0 +1,168 @@
+{
+  "kind": "actual_ordinary_ext4_M40_recovery_interrupted_before_first_J",
+  "recorded_utc": "2026-11-29T02:08:49.000929+00:00",
+  "tool_session": 72886,
+  "actual_tool_terminal_chunk": "a9ca57",
+  "actual_tool_exit_code": 247,
+  "actual_owner_child_returncode": -9,
+  "actual_owner_terminal": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-observer-20261129-a/actual-original-command-terminal.json",
+    "sha256": "27174ff8f03a9171f11eca19487dc21dbaab5e65865f2cc65dce9811676affeb",
+    "bytes": 10506
+  },
+  "actual_join_utc": "2026-11-29T02:05:28.195385+00:00",
+  "elapsed_seconds": 101.59549866599991,
+  "owned_session_cleanup": {
+    "leader": {
+      "pid": 6,
+      "state": "R",
+      "ppid": 5,
+      "pgid": 6,
+      "sid": 6,
+      "start_ticks": 3214820,
+      "uid": 1000
+    },
+    "returncode": -9,
+    "initial_live_members": 0,
+    "remaining_live_members": 0,
+    "signals": [],
+    "leader_observed_with_WNOWAIT": true,
+    "leader_reaped_only_after_session_cleanup": true,
+    "all_signals_bound_to_original_owned_session": true
+  },
+  "kernel_joined_child_peak_KiB": 208676,
+  "maximum_sampled_RSS_bytes": 213704704,
+  "initial_domain_actual": {
+    "event": "initial_domain_pass",
+    "elapsed_seconds": 91.21641850599917,
+    "nodes": 1537,
+    "max_rhs": 14.668825252089963,
+    "original_log": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-observer-20261129-a/original.log",
+      "sha256": "5280af385881c5a2c294292ccc0aee889b08f186fb36e22b56f1d199ff2aab59",
+      "bytes": 1307
+    }
+  },
+  "actual_RHS_phase_events": [
+    {
+      "event": "original_complete_RHS_begin",
+      "utc": "2026-11-29T02:04:16.011267+00:00",
+      "elapsed_seconds": 26.356512296999426,
+      "ordinal": 1,
+      "dimensions": {
+        "radial_nodes": 1537,
+        "state_components": 121,
+        "parameters": 40,
+        "original_radial_block": 8
+      },
+      "memory": {
+        "available_bytes": 2438582272,
+        "total_bytes": 10451423232,
+        "current_process_rss_bytes": 169459712,
+        "current_process_anonymous_RSS_bytes": 150355968,
+        "current_process_file_RSS_bytes": 19103744
+      }
+    },
+    {
+      "event": "original_complete_RHS_return_or_exception",
+      "utc": "2026-11-29T02:05:21.874844+00:00",
+      "elapsed_seconds": 92.22009137199711,
+      "ordinal": 1,
+      "dimensions": {
+        "radial_nodes": 1537,
+        "state_components": 121,
+        "parameters": 40,
+        "original_radial_block": 8
+      }
+    },
+    {
+      "event": "original_complete_RHS_begin",
+      "utc": "2026-11-29T02:05:22.065543+00:00",
+      "elapsed_seconds": 92.41079263899883,
+      "ordinal": 2,
+      "dimensions": {
+        "radial_nodes": 1537,
+        "state_components": 121,
+        "parameters": 40,
+        "original_radial_block": 8
+      },
+      "memory": {
+        "available_bytes": 1127436288,
+        "total_bytes": 10451423232,
+        "current_process_rss_bytes": 123195392,
+        "current_process_anonymous_RSS_bytes": 103997440,
+        "current_process_file_RSS_bytes": 19197952
+      }
+    }
+  ],
+  "phase_event_archive": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-recovery-20261129-a/strict-lambda256-M40-execution-phases/events.jsonl",
+    "sha256": "5e2bbc83251d27a4126008b1b26ccba545eea74d70595b28dabd9e61809b3cf0",
+    "bytes": 7347
+  },
+  "last_phase": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-recovery-20261129-a/strict-lambda256-M40-execution-phases/latest.json",
+    "sha256": "7ebda99bd49b0253af27982a9a1d031a70371c5208de5e45745d374706c37224",
+    "bytes": 450
+  },
+  "last_phase_event": "original_complete_RHS_begin",
+  "last_phase_ordinal": 2,
+  "no_new_pre_J_checkpoint": true,
+  "no_current_full_partial_or_CSR_or_factor_directory": {
+    "complete-jacobian-storage": false,
+    "complete-jacobian-partial-storage": false,
+    "mapped-factor-storage": false,
+    "latest-unaccepted-nodal-checkpoint.json": false
+  },
+  "first_same_state_CSR_current_hash_and_QR_not_reached": true,
+  "newton_step_or_complete_BVP_return": false,
+  "actual_run_reference": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-recovery-20261129-a/strict-lambda256-M40/run.json",
+    "sha256": "90c95c335b95365c5c21733d9f076e5d67d0ce0fff9b025063458694bf7dfc5d",
+    "bytes": 12133
+  },
+  "actual_run_is_incomplete_not_accepted": true,
+  "actual_complete_initial_core_rule_capture": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-recovery-20261129-a/actual-binary-core-rule.json",
+    "sha256": "fcb02c86cfdf385047b7276ddde2f2543e20e1e267a8e7d364d0fbc1799e5768",
+    "bytes": 7453
+  },
+  "actual_core_rule_initial_context": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-recovery-20261129-a/actual-binary-core-rule-initial-context.json",
+    "sha256": "82b32590520e4aa5e01b65b8d65e7dbce1fcea06d2a6799815ae718224298ebe",
+    "bytes": 11967
+  },
+  "capture_did_not_add_model_calls": true,
+  "command": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-preparation-20261129-a/actual-command.json",
+    "sha256": "97a5ef41982a1ebf2ab4a9525d8e91a394397078070d25030acf0789f7090f40",
+    "bytes": 40194
+  },
+  "first_start": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-observer-20261129-a/first-original-command-started.json",
+    "sha256": "843108e632240e99b1ff84be34309a3e5a900bf296a1519053210dd228c6d5f7",
+    "bytes": 9738
+  },
+  "unchanged_complete_state_input": {
+    "path": "/tmp/held10-design-7c4e33ee17de-20261128/M40-complete-J-f953-C-order-restart-20261129/initial.npz",
+    "sha256": "9cfe33b527756f93cda3afa5e2400d38b217901eab1fc93b8b7564e265878601",
+    "bytes": 1419883
+  },
+  "unchanged_relocated_matrix_receipt": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-CSR-relocation-20261129-a/relocation.json",
+    "sha256": "20ea365e29d20675850dab4982474b761c6fb5893bf71632b972a7cef7d25e19",
+    "bytes": 5188
+  },
+  "relocated_matrix_preserved": true,
+  "highest_accepted_lambda": 0.128,
+  "current_unaccepted_lambda": 0.256,
+  "current_modes": 40,
+  "OOM_or_mathematical_failure_inferred": false,
+  "actual_cgroup_memory_events_readable": false,
+  "rlimit_AS_data_CPU_RSS_unlimited_in_actual_receipts": true,
+  "unreadable_cgroup_is_not_unlimited_memory_claim": true,
+  "owner_generated_termination_signals": [],
+  "owner_source_has_no_elapsed_or_RAM_automatic_termination_gate": true,
+  "no_new_same_layout_restart_started_by_this_record": true,
+  "storage_mapper_not_reached_cannot_be_called_failed": true
+}
