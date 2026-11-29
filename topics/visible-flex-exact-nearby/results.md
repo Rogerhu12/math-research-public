@@ -167,3 +167,5 @@
 - [二次及一次共振尾的全径向控制](results/R150-supplement-continuous-radial-controls-for-quadratic-and-linear-resonance-tails.md) — AIRYRADIAL：真turn Airy+half-line hypervirial给非零线性m矩；连续主/有界additive控制精确支付任意c₂m²+c₁m+O(1)全行。实际非线性商尚另证。
 
 - [算术共振压缩与反奇偶二次返回](results/R150-supplement-arithmetic-resonant-compression-and-opposite-parity-return.md) — PDORETURN：真算术K*PK保PDO阶；4π半周期反交换与[A,X]=G使两次低高返回降到二阶，包含turn经Egorov回腰。实际非光滑三次项另审。
+
+- [4656个原正侧有符号矩与两校正的完整接收](notes/2026-11-29-R150-first-positive-primitive-log-receipt.md) — 只读全日志双链/全预算/原同δ非零积分见证，未重做producer。

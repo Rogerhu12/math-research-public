@@ -1,0 +1,34 @@
+name: R150 complete read-only positive primitive log receipt
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/visible-exact-r150-positive-primitive-receipt.yml']
+permissions:
+  actions: read
+  contents: read
+concurrency:
+  group: R150-first-positive-primitive-full-log-receipt
+  cancel-in-progress: false
+jobs:
+  receive:
+    if: github.repository == 'Rogerhu12/math-research-public' && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_selected_positive_primitive_receipt.py
+            /topics/visible-flex-exact-nearby/notes/2026-11-29-R150-first-positive-primitive-log-receipt.md
+            /.github/workflows/visible-exact-r150-positive-primitive-receipt.yml
+      - name: Verify the full existing signed source log
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 -u topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_selected_positive_primitive_receipt.py
