@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **已证明／唯一2+2半权的块内零边普通厚度归约及共同零面原节点单位** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-internal-zero-edge-nilpotent-reduction.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-internal-zero-edge-nilpotent-reduction.md)：可逆双块坐标保四真mean，显示M0–M4及64BΔy⁴普通来源，x0中y⁴/S⁴和(y,S)⁷=0；交换给两块内边同单位开集。共同x=y=S0保原N/P，完整Fi返回付Q/R/cA/cB、同块U差和2m−Ui。整个共同零面未闭，零程序。
+
 - **已证明／三邻仿射D列负半权整面全部mean的真单参数恢复** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-affine-nonneighbor-half-negative-weight-all-means-univariate-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-affine-nonneighbor-half-negative-weight-all-means-univariate-recovery.md)：保d=−1/2，实际内部矩阵和全部D贡献给三完整mean；显示普通消元，b=1/3与T=0整面先返22/−486/19058130后付款，七次Φ与全mean双向。真行核/完整N/P、五节点同m来源及真实单位全部保；八源未执行，本面未排空。
 
 - **已证明／unit211完整两简单点N/P/mean原权差的普通二次降阶与true-dual返回** — [R150-appendix-unit211-h-zero-a-zero-full-simple-NP-mean-weighted-difference-quadratic-and-true-dual-trace.md](results/R150-appendix-unit211-h-zero-a-zero-full-simple-NP-mean-weighted-difference-quadratic-and-true-dual-trace.md)：共享完整三次Z逐项相消，原Gram总次≤2且恢复前t一次；真实C谱常数保，六原理想以Ψ双向替NCtarget。weighted dual trace、三矩和真N1完整普通桥，同点恢复保持Ψ≤2；所有新头仍保，零程序。
