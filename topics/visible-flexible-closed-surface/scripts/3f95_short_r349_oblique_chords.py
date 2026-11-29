@@ -82,6 +82,7 @@ def main():
     p.add_argument("--radius",type=float,default=.113)
     p.add_argument("--spans",type=int,default=192)
     p.add_argument("--angles",type=int,default=151)
+    p.add_argument("--multi-anchor",type=int,default=0)
     args=p.parse_args()
     if not 0<args.radius<1 or args.spans<32 or args.angles<17:raise ValueError("Invalid sampling parameters")
     base=module(args.baseline_scripts/"3f95_short_arc_gentle_r349.py")
@@ -142,8 +143,19 @@ def main():
         frozen_common_g=design.arrsha(recorded),worst_chord=worst("chord"),worst_reach=worst("reach"),
         meridian_direction_test=worst("exact_meridian"),rows=rows,
         interpretation="Floating path evaluation. Positive lower ratios require directed validation; the meridian-direction test is necessary only for an exact isometry of the prescribed metric.")
+    summary={k:v for k,v in result.items() if k!="rows"}
+    if args.multi_anchor:
+        multi=module(HERE/"3f95_short_arc_multi_anchor_obstruction.py")
+        evidence=multi.probe(trace,ports,d,mesh,rule,gm,args.multi_anchor,args.radius)
+        result["multi_anchor"]=evidence
+        summary["multi_anchor"]={k:v for k,v in evidence.items() if isinstance(v,(float,int,str,bool))}
+        winner=evidence.get("worst",{})
+        if isinstance(winner,dict):
+            summary["multi_anchor"]["worst"]={k:v for k,v in winner.items() if k in ("t","u","necessary_relative")}
+            if isinstance(winner.get("with_normals"),dict):
+                summary["multi_anchor"]["with_normals_lower"]=winner["with_normals"].get("lower")
     with args.out.open("x") as fp:json.dump(result,fp);fp.write("\n")
-    print(json.dumps({k:v for k,v in result.items() if k!="rows"}),flush=True)
+    print(json.dumps(summary),flush=True)
 
 
 if __name__=="__main__":
