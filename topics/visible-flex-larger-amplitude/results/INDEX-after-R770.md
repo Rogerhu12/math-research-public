@@ -298,3 +298,7 @@
 ## Run55原全相末态与36件可复算raw退存
 
 [完整四家末态](../notes/2026-11-29-run55-full-rectifying-spheres-terminal-conclusions.md)按每家细13相取实际极值，signed-rolls-gram峰178.8464在.825而非末.9。其他三家Gram2810.6404/427.1499/176.3700，全数未达度量/厚。完整[26119B身份表](../notes/2026-11-29-run55-original-and-retired-output-identities.json)保32原冻结源/工作流、真实3.12.16及依赖、run/job/四PID0、36原件path/Git/bytes/全SHA，原index和209次读ledger不退；已定活输入与后继无原数值依赖。仅退36件1844044B可重算raw，不退科学源或活恢复父。
+
+## Run75：13科学输入的整奇核、完整偶Gauss与真实两ray闭球
+
+[完整任务](../notes/2026-11-29-run75-full-parity-kernel-and-physical-shells.md)及32271B/f10867交付表保13完整科学源参、三家各三粗起点与全部后续层共18stage；每训练knot两次实约束奇SVD，完整odd/even Gauss含mean、正m和实际两ray角/位置不丢。每末场冻结E/全部系数，三求值精化后各69相7网和实际R820连续全域条件。原R780整供体前/末复核，旧8918包未安装运行，首次entry包含74已观察到的严格scalar最小修复，预算完整。末结论依本run实返。
