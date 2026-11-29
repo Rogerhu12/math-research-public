@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29 01:16:41 UTC启动本次终端同步；最后真实pull/rebase至`40e89275d248b72a06dcc96e866cf293570862b1`，双README未变，终端git推送。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec；至少每小时真pull，变动仅读diff即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-29 01:20:52 UTC启动本次终端同步；最后真实pull/rebase至`0f2e457640c65b6b4c8b3b2e030b4f9397b2ef4e`，双README未变，终端git推送。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec；至少每小时真pull，变动仅读diff即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -16,7 +16,7 @@ root于2026-11-29 01:16:41 UTC启动本次终端同步；最后真实pull/rebase
 - [R821](results/R821-full-angular-Codazzi-elimination-and-finite-tilt-cap-closure.md)/[R824](results/R824-full-odd-kernel-and-finite-angle-two-ray-closure.md)付全角Codazzi/双rim矩/mean/世界误差及整奇核、偶Gauss和两ray角/两位置；旧even跨径.145不够目标>.1476。[75原全任务](notes/2026-11-29-run75-full-parity-kernel-and-physical-shells.md)13科学绑定、实际受限奇SVD和完整偶Gauss、正mean/两ray/三族18stage/同场三级/3×69相7网。真Gauss/正支/全厚待解。[R826](results/R826-actual-thickness-forces-zero-two-ray-winding.md)用真帽D>.983和短经线/reach迫两实ray零绕数；真空间反射时覆盖1e−6 Gram且无需误差导数。
 - [71原任务](notes/2026-11-29-run71-finite-darboux-and-real-two-cap-spheres.md)9科学源参/原R780供体/三族18+同场三级/3×69相7网；[首跑](notes/2026-11-29-run71-first-three-stages-and-broadcast-failure.md)3stage后广播异常。修复run46208926705/1重新建点，第一家69/7已返：D.97809、grip/D.20550、held/D.23988，但Gram.31249、κ697.68/法弦277.68；其余原终场自然继续。
 - [74原任务](notes/2026-11-29-run74-full-angular-codazzi-and-real-cap-shells.md)11科学源参/真实无限角尾/三族18+同场三级/3×69相7网。[首跑](notes/2026-11-29-run74-first-actual-gauss-sweep-and-json-failure.md)0完整stage后np.int64编码异常；仅修scalar/保非有限拒绝。修复run46209779968/1真PID2834，已17/18，前两家细θ.215009/.187743；未把中间角授整Gram/reach。
-- R815/818原中央/端pose/全宽/正K分支仍真，R819排特定单轴整合（弦>.370/长<.329/Gram>.264）。[72全29输入未运行](notes/2026-11-29-run72-prepared-but-not-run-after-R819.md)。R822给有限双轴全宽位移，raw尖钟不能铺全宽。[R825](results/R825-two-reach-obstructions-and-an-exact-macroscopic-four-shoulder-waist.md)再排73两旧未跑腰；新全四肩meridian付长度/端位法向/两jet/Gauss与截线reach≥.185，整初面D<6.067。全13图角向/完整中央/世界period/整面reach待解。
+- R815/818原中央/端pose/全宽/正K分支仍真，R819排特定单轴整合（弦>.370/长<.329/Gram>.264）。[72全29输入未运行](notes/2026-11-29-run72-prepared-but-not-run-after-R819.md)。R822给有限双轴全宽位移，raw尖钟不能铺全宽。[R825](results/R825-two-reach-obstructions-and-an-exact-macroscopic-four-shoulder-waist.md)再排73两旧未跑腰；新全四肩meridian付长度/端位法向/两jet/Gauss与截线reach≥.185，整初面D<6.067。[73首发第三版](notes/2026-11-29-run73-true-four-shoulder-waist-and-full-multiaxis-spheres.md)38科学绑定、四原族/三层/60报告60整网/13–49相，真四肩六jet及.1821内外球/表面/弦弧全费；两旧包未运行。全13图/period/整面reach待解。
 - [R820](results/R820-eccentric-cap-and-inclined-grip-force-positive-whole-shape-distance.md)原R680同场含反射δE>0、.3024 held/.201握/reach≥.03/D<1仍rr依角；新闭球须自己付实际净空/宽度/隔离截层。
 - 68/70各16/21输入、plain/prebent各metric/tube四族、三层60报告/60整网、13/25/49相；真强Codazzi/Gauss/两端六jet/pose/双period/缝后Gram同付，弱平衡不授全g。
 - 67原18stage已齐，三69/7仍等原终态。R811特征付双Gram/周期但g_ss欠，R812只排指定时间正则精确族；[69全输入未运行](notes/2026-11-28-run69-prepared-but-not-run-after-R812.md)，不排仅连续或1e−6。

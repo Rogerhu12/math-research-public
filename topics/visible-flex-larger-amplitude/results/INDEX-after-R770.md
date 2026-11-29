@@ -306,3 +306,7 @@
 ## R826：真实厚度迫零绕数及真反射的正Gram扩展
 
 [完整证明](R826-actual-thickness-forces-zero-two-ray-winding.md)由实际帽D>.983、材料经线长<.1752及reach≥.03D将两ray总转角压在6下，任何|theta|<.274的非principal lift却>6。真实空间反射使固定曲线仍为实际诱导metric测地线，允许1e−6 Gram仅将长放至<.175201，无需Gram导数；近似shape积分不自动等于真实角。精确偶/奇潜势角费因此固定，不授reach或非线性存在。
+
+## Run73首发：完整真实四肩腰与多轴双肩闭球
+
+[完整任务说明](../notes/2026-11-29-run73-true-four-shoulder-waist-and-full-multiaxis-spheres.md)与81888B/d9a4交付表保38科学输入、四原进程、三层60报告/60整OBJ、13/25/49相全预算。第三版真四肩curve/六jet进入原GN及native/doubled全场；两内外球/表面切球/全材料弦弧均给最坏真labels，.1821与更强.1971分别收费。原b354与3af两套全身份保且均未执行；原两g与固定宏观帽运动不改，所有真实终结论另按本次run。
