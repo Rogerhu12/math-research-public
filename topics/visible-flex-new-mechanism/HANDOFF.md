@@ -6,8 +6,8 @@
 
 ## 真实同步、规矩与完成门
 
-公开最近成功的终端 pull／双 README 检查为 **2026-11-29 18:48:33 UTC / 1ce23457a0fc9a3c61cf4f5012d346cbe2d2b35b**。
-私库最近实际终端 pull 为 **2026-11-29 18:48:34 UTC / 6b4aedfe56da0ecdefed41049aecf43287c4558b**；QUEUE仍为本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-11-29 18:57:20 UTC / 0b95a37cca0456b2340af1bb907dae32ad3ceb80**。
+私库最近实际终端 pull 为 **2026-11-29 18:58:38 UTC / b85e036eefe1c5cca2717bd9368f1ecb339a7579**；QUEUE仍为本会话进行中。
 最近真实推 **b618cf170d3a12c8a6a5d5136f07cb76bb083641 / 2026-11-29 18:48:36 UTC**。后续实际收据附下。
 
 已全文读根 **99c5ad8d06e939e6cfbbab1afdeffa5463f15f18**、课题 **d0432faff569c8e9af7ed4809847e12880976c11**、私根 **1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a**。两库至少每小时真部分clone/pull；每次查两README差异、立即遵新规并记提交，均未变。API ref不算pull；18:24本地主机仍不可用，公开publisher真CLI。每结论立即推，NFF pull --rebase循环至成功；上两锚点必保，历史失败/恢复在档。
