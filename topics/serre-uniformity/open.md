@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限素数、条件结论、低权/局部Abel/部分子群均不够。
 
-此前逐字状态在[最新open归档](open-archive-2026-11-29-before-Hurwitz-terminal-descent.md)，沿链保全部旧公式、来源、执行pins和关闭边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+此前逐字状态在[最新open归档](open-archive-2026-11-29-before-reverse-Fourier-Toeplitz.md)，沿链保全部旧公式、来源、执行pins和关闭边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -28,15 +28,13 @@ R1148同一canonical cusp φ_h(Ξ5,9;14)、全global H¹L3/5/9生成及共享γ5
 
 原R1194完整Dixon/Hahn、quadric/Hermitian尺度、指定e/K4及所有窗口沿本次逐字前态与[results](results.md)，不重做。R1225/27 J_N=11u_(N+1)/18−U_N/18−M2/9，e=0只给U_N=0；R1226原W任意有理递推≥4。旧WZ run46182457620/job141094852232：τ1/2有限ansatz无末shift、τ3求核3510.18秒timeout、τ4未试；完整回执/curl规范已登记，不重跑。R1230固定char0Gosper障碍不排R1232有限p完整Cauchy/高半/随p证书，M2端值unit未付。
 
-R1234/36的原K₄同T_N双和、R1238完整Cauchy/Hermite权与网格导数、R1240特征零最小递推沿原文及[此前open](open-archive-2026-11-29-before-Hurwitz-terminal-descent.md)。它们均未将首行或网格单位传给指定末端；p共振与完整双和不能删。
+R1234/36的原K₄同T_N双和、R1238完整Cauchy/Hermite权与网格导数、R1240特征零最小递推沿原文及[此前open](open-archive-2026-11-29-before-reverse-Fourier-Toeplitz.md)。它们均未将首行或网格单位传给指定末端；p共振与完整双和不能删。
 
 [R1241](results/R1241-original-second-resonance-and-marked-jet-plateaux.md)原e=K4=0 iff T_N=T_m=0 iff T_j全零于N..5N+3。R1243首跳unit仍容末端抵消。R1247完整模p² prefix carry给S_(qp−1)/p=q b_q(F(−1)−c)，各块末的TN、D、L_q、J_q全项沿前态及原文，双零消这些块末但q=N另有二级分母；不跨共振。
 
-[R1248](results/R1248-original-first-secondary-double-pole-and-next-digit.md)原字面T在K*=(p²−1)/6首次二级双极，p²T_K*单位；完整末端p²T_L=−6h_N(T_N+D)可抵消。原模p²源V_N°与W_N只已付一次同余，双零不控制下一位，全部尺度沿前态及原文。
+[R1248](results/R1248-original-first-secondary-double-pole-and-next-digit.md)/[R1251](results/R1251-original-secondary-terminal-lift-and-literal-Hahn-sum.md)：原字面T在K*=(p²−1)/6首现二级双极且p²T_K*单位；末端p²T_L=−6h_N(T_N+D)仍可抵消。真三角形给6V_N°−W_N=(p/6)(D₂−6D₁)，W_N≡0时pT_L=G[W_N/(6p)+(D₂−6D₁)/36]。保原W/p及两全调和纠正，不由初jet跨二级分母；逐式前态已归档。
 
-[R1249](results/R1249-original-Hahn-jets-and-actual-CM-input-moments.md)：p≡11(12)原Hahn/Cauchy权来自实际T_A；L_A(1)与c_A明确单位，但两jet变成另两点/带权矩，不可互换。α_A是有SS极的二类Cartier链，不代全纯链或CM自Gram；完整尺度沿文。
-
-[R1251](results/R1251-original-secondary-terminal-lift-and-literal-Hahn-sum.md)在固定τ=p/6保持原三角形，只改一个下参数，真Q有限证书给Wtilde=6V(τ)。逐项合法modp²得到6V_N°−W_N=(p/6)(D₂−6D₁)；W_N≡0时pT_L=G[W_N/(6p)+(D₂−6D₁)/36]。两条全调和纠正和原W/p均保留，不能由一次jet零推出端点整。
+[R1249](results/R1249-original-Hahn-jets-and-actual-CM-input-moments.md)：p≡11(12)的原Hahn/Cauchy权来自实际T_A；L_A(1)、c_A单位，原两jet却是另两点/带权矩。α_A为有SS极的二类Cartier链，不代全纯链或CM自Gram。
 
 [R1278](results/R1278-original-Fourier-jets-at-the-marked-two-torsion-point.md)：原P(V)=⅓∫_(−v)^V(w+v)^m(w−v)^N dw同源给e/K₄；第四阶行经完整三二挠留数成为原有理二挠点的指定高系数。全部−8v尺度、第三类项与四系数组合沿文；共同零仍未排。
 
@@ -55,6 +53,8 @@ R1234/36的原K₄同T_N双和、R1238完整Cauchy/Hermite权与网格导数、R
 [R1305](results/R1305-original-all-order-Fourier-Pade-Dixon-defect-and-first-coefficient.md)：全阶d=ord₀H_p=ord₀q_N=ord₀r_N≤⌊N/2⌋；首项比例、最高D阶及a=−δ/Γ逐式已付。d≥2仍未排。
 
 [R1308](results/R1308-original-full-Fourier-character-block-and-Dixon-spectral-Gram.md)：真实单极源f∞的完整相对像支付全部µ₃源块；整Fourier与q_n准确复合至mod X^(2N+2)，原矩阵M=Qdiag(a^(3j)(3j+1)!)Qᵗ且中心对称。全部首主子式单位，指定中行头两项仍待；不以整块可逆替代原两jet。
+
+[R1309](results/R1309-original-reverse-Fourier-block-Toeplitz-cosquare-and-Pfaffian-gates.md)：原反向块准确给MD_b⁻¹M=c₀JT⁻¹；Toeplitz pencil全简单谱6i+5、ker(T−Tᵗ)=kMe_N。原e/K₄双零恰首两指定主Pfaffian同零，v₁=5q_N(0)/6−a³q_N′(0)及共同尺度已核；未从整谱简单推出缺列非零。
 
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 

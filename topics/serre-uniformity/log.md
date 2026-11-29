@@ -68,3 +68,10 @@
 - 根核Lim的ρ不变π²线与全p理想滤过、Galois角色εω^(−1−3j)、末对偶核/极化及生成元尺度；亲读Jordan等修订Theorems2.1/2.5，固定K₈只消ω⁻⁴而固定K₂只消ω⁻¹，核d处H⁰/H²及p位估值。亲读Tzermias Proposition1、(E)及pullback核，核原(U,V)到其坐标的本原2p根重标，投影配对恰2[M(U)]。逐相位核全部分母含U零/极/ζ^t、C*²=(−1)^((p−1)/2)p^p与负相位平方自动。有限log只用p单位分母，核λ^(p−2)层的有限L₂符号和全部高层，Gaussian非零全局类仅迫正权类群；不假类群消失或由提升推总秩零。未运行数学程序。
 - 上一条R1308安全快进c547cca17030ff8673074d121e69c9d0fbb9fa92，唯一父742bbc0f8d638bbdcdd6cee6f7789d7179e08aa8（2026-11-29 04:16:17 UTC）。首父7f8e667ffa70a03bcb3ac4209b0003e0fd995bf5更新UNKNOWN即重读97ee2256ba0441aeef0e1341fd0b78ca3bf6cd58；再UNKNOWN即重读742bbc0f8d638bbdcdd6cee6f7789d7179e08aa8，两README/课题均无差异，第三次成功。R1306更新候选blob691c8e6c114924311a95f663ea4041442961c020仅补Tzermias本原根指数平移，全文核通过；H/open完整前态归档。
 - 本push规则：本次R1306 API第3次安全快进；真实main 4b2a16289d622f538316cbff8aee8eec0513126e（2026-11-29 04:17:29 UTC），对父959fe703dfae9f958c298de010c6fd2070dddee4比两README/本课题差异为空。唯一父、expected_sha及force=false；拒绝即读新head比较重建。API非pull，恢复补真实pull；主目标OPEN。
+
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1309 原反向Fourier块与指定Pfaffian
+
+- 根回读R1061.59的F/V相对双向平方，核原1/U、D与D₀的尺度及输出次数使mod U^p系数决定整函数；逐矩阵核J、D_b反序和T上三角方向，得到真实cosquare全简单谱。Pfaffian仅用秩2N、外幂与adjugate给共同尺度，保指定两缺列而不以全Gram范数代替。根在未引用的初候选中查出一阶Gram权差四倍，已改v₁=5q_N(0)/6−a³q_N′(0)及K₄=3δ²Γv₁/(2a³v_E²)后全文通过；坏blob未发布。未运行数学程序。
+- 上一条R1306安全快进6c6c3bc247d2c63295f47019d2e4936e15140ec5，唯一父4b2a16289d622f538316cbff8aee8eec0513126e（2026-11-29 04:17:29 UTC）。初父abfdcf87ccf6b11447ee9949fb321408e1dfe124更新UNKNOWN即读959fe703dfae9f958c298de010c6fd2070dddee4；再UNKNOWN即读4b2a16289d622f538316cbff8aee8eec0513126e，各次两README/课题差异为空，第三次成功。R1309修正候选blob44a44e000d4c2f52a4464720e4bfef63349a6b03全文核通过；H/open完整前态归档后压缩旧接口，保全部未付门。04:29:51Z CLI仍No usable execution environment；上一真实pull为03:45:20Z，恢复即补。
+- 本push规则：本次R1309 API第1次安全快进；真实main fdcb8b142a4e6ee7c8c3c0f8493ffec9fcdf4658（2026-11-29 04:31:34 UTC），对父6c6c3bc247d2c63295f47019d2e4936e15140ec5比两README/本课题差异为空。唯一父、expected_sha及force=false；拒绝即读新head比较重建。API非pull，恢复补真实pull；主目标OPEN。

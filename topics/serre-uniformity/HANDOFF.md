@@ -8,11 +8,11 @@
 
 **公开两README已读提交：299f5da6fe2b4e3991c2b118b93ec0c42c5e8bb1**（2026-11-29T03:45:20Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
-远端额外规则比对：4b2a16289d622f538316cbff8aee8eec0513126e（2026-11-29 04:17:29 UTC；两README/本课题差异为空，非CLI pull）。
+远端额外规则比对：fdcb8b142a4e6ee7c8c3c0f8493ffec9fcdf4658（2026-11-29 04:31:34 UTC；两README/本课题差异为空，非CLI pull）。
 
 11-29T03:51Z执行环境再次unavailable，CLI恢复超时；已授权Git接口逐条安全快进，非pull，恢复即补真实pull。03:19Z曾以新partial clone serre-live-20261129b恢复。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-Hurwitz-terminal-descent.md)、[最新open前态](open-archive-2026-11-29-before-Hurwitz-terminal-descent.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-reverse-Fourier-Toeplitz.md)、[最新open前态](open-archive-2026-11-29-before-reverse-Fourier-Toeplitz.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -32,19 +32,17 @@ R1234–89原双零/T_N=T_m、carry/调和纠正、同P(V)、真实Padé与三�
 
 [R1308](results/R1308-original-full-Fourier-character-block-and-Dixon-spectral-Gram.md)：真实单极源f∞的完整相对像支付全部µ₃源块；整Fourier与q_n准确复合至mod X^(2N+2)，原矩阵M=Qdiag(a^(3j)(3j+1)!)Qᵗ且中心对称。全部首主子式单位，指定中行头两项仍待；不以整块可逆替代原两jet。
 
+[R1309](results/R1309-original-reverse-Fourier-block-Toeplitz-cosquare-and-Pfaffian-gates.md)：原反向块准确给MD_b⁻¹M=c₀JT⁻¹；Toeplitz pencil全简单谱6i+5、ker(T−Tᵗ)=kMe_N。原e/K₄双零恰首两指定主Pfaffian同零，v₁=5q_N(0)/6−a³q_N′(0)及共同尺度已核；未从整谱简单推出缺列非零。
+
 ## O2/O3：全mask、标记Kummer与变化二次域
 
 R1179全部奇mask含principal，Bernoulli不反除；R1237/39已付单位仍不排全mask。Z,Z′∈Fp不能预设互负，p1019旧窗不扩扫。R1245/46/1250/52真实三商、Std与相对Norm保标记；变化域regulator仍待。R1263/65完整±p标记增长筛依赖E；R1256/67有向Hilbert/整AH四层在Gaussian first-lift盘自动，不能排点。
 
-R1271全模2为S3，反圆分三次导子仅1或2且保单位像；纠缠分母赋值2p倍及±1相位已付。R1272整j纠缠奇d同一扭导子d²，非零2p倍迹给p²≤Sturm界；小导子给d>707。R1276纠缠任意j排h2/4，整j排全部h≤4；变量大域与非整j仍开。
+R1271/72/76：全模2=S3，三次导子1/2保单位像、分母2p及±1相位；整j同扭Sturm迫d>707。纠缠任意j排h2/4，整j排h≤4；变化大域保留。R1277奇D₂迫k_N=Q√−m（m奇、3∤m），Q8的dyadic指数排3；虚二挠h1/3的Gaussian替代域排尽，任意j纠缠。
 
-[R1277](results/R1277-original-odd-two-division-discriminant-and-dyadic-inducing-field.md)奇二挠判别式迫k_N=Q√−m且m为其奇因子、3∤m；同一Q8诱导域的二进指数由DFV排3。虚二挠h1/3的Gaussian替代域全部排，任意j自动纠缠；其整j全排。
+R1281–83：p>37、p≡1(3)、任意j排h(k_N)=2,3；h4仅(1012,43)，非存在断言。R1282完整8788界/16域survivors=[]；source c348e706987136d14068f26f1a3324dca4fa1938，run46212590954/job141189401610成功，hash见[回执](notes/2026-11-29-original-class-three-trace-check.md)，不重跑；D568的q11,a2,S4=82已纠正。
 
-R1281–83：全部p>37、p≡1(3)、任意j已排h(k_N)=2,3；h=4仅余(D,p)=(1012,43)，纠缠时另排，不宣存在。λ²/λ⁴全相位、8788完整界、十六域及907/67最后q23沿[R1282](results/R1282-original-quartic-Cartan-character-and-all-class-three-quotients.md)与R1283；不扩有限扫描。
-
-[R1285](results/R1285-original-fixed-Heegner-full-symplectic-two-p-model-and-Tate-norm.md)虚二挠h1五域−11/19/43/67/163有同一F严格辛F[2p]≅固定A_d[2p]；Δ_F=−d³B^(2p)、N_F=d²radB。完整S3域固定为导子二环类域；分裂分母ℓ≥(d+1)p²−2p+1，非整和惰性分母仍开。
-
-R1282公开run46212590954/job141189401610已success：完整8788界、16域、survivors=[]。source c348e706987136d14068f26f1a3324dca4fa1938及hash沿[回执](notes/2026-11-29-original-class-three-trace-check.md)，不重跑、不存raw。
+[R1285](results/R1285-original-fixed-Heegner-full-symplectic-two-p-model-and-Tate-norm.md)：五域−11/19/43/67/163的H固定为导子二环类域；同一F严格辛F[2p]≅A_d[2p]、Δ=−d³B^(2p)、N=d²radB。分裂分母下界、非整j与惰性分母沿文保留。
 
 [R1291](results/R1291-original-fixed-K4-Artin-line-and-Gaussian-three-disk-bound.md)：固定K₄有限例外外χ=ω⁻²唯一全局线，good Gaussian至多3粗盘，c0包非零。全部原±1筛/标记/三边公式沿R1287–91，不把同余或密度当全局排点。
 
