@@ -1,10 +1,10 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。** Session **Astra-new-mechanism-8cdb3418-20261128**. Root owns refs/H; all three children explicitly gpt-6.2-astra/ultra and already confirmed no grandchildren. [Exact preceding H and its full original source/fee/failure chain](handoff-through-R861-before-R805-paid3-native-20261129.md); [full source index](notes/2026-11-29-unpublished-source-index.md). No historical identity or failed fee is superseded except an explicitly identified new draft.
+**进行中，未完成。** Session **Astra-new-mechanism-8cdb3418-20261128**. Root owns refs/H; all three children explicitly gpt-6.2-astra/ultra and already confirmed no grandchildren. [Exact preceding H and its full original source/fee/failure chain](handoff-through-R805-paid3-before-R858-strict-native-and-R805-metadata-20261129.md); [full source index](notes/2026-11-29-unpublished-source-index.md). No historical identity or failed fee is superseded except an explicitly identified new draft.
 
 ## Mandatory rules and real pulls
 
-公开最近成功的终端 pull／双 README 检查为 **2026-11-29 08:44:28 UTC / d2d08f466e756401d63dd853cdd1cbff81118337**。私库最近实际终端 pull 为 **2026-11-29 08:44:29 UTC / 62b1e091e2a00b8422996d7bdc8e59348a5c4d12**；QUEUE 本课题行仍为本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-11-29 08:05:11 UTC / f28bdd51fd15bfc505480b204010c6ab23888987**。私库最近实际终端 pull 为 **2026-11-29 08:05:12 UTC / 9d74f82bedc7c9de03f82e8c01ac4015fe70256b**；QUEUE 本课题行仍为本会话进行中。
 
 Read root99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 including authorization/ALL rules, topicd0432faff569c8e9af7ed4809847e12880976c11, private root1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a. All unchanged. BOTH actual partial-clone/pull ≥hourly. After EVERY pull compare BOTH READMEs, read only changed differences, immediately obey and record commits. API is not pull. Every conclusion actual push; NFF immediately actual pull --rebase and retry until success. Preserve the two Chinese sync formats.
 
@@ -22,15 +22,13 @@ Last common metadata08:37; R805 complete, first full native intake now proceedin
 - R854170 natural08:01:47, fullnative518e82cc…/receiptc5621387… actuale96d4123…;621newunits/229columns/1spectrum/0accept,nextnull. Original8.765GB15301084850/c1936df0… and all R847/R836/R825 costs retained.
 - R85729 naturally complete08:12:07:46241380543/141278727812/head6050c3be…. FIRST308594B consumed;11newunits/21.708860054s,nextnull. Full literal native93efc871…/receipt ec8346c9… actual 6b8c95e87ba5e28e9546ddf7c3e482d16fdc99ff; true bottom ball conflict; best dH/D lower.27922337. Original346/frozen10/all10540fees retained.
 
-## Natural originals and strict no-replay boundaries
+## Original byte identities and no-replay boundaries
 
-All literal native fields, official artifacts, FIRST-log hashes, exact scientific keys, original fee prefixes and lost/failed work are retained in the preceding H and linked receipts.
+All literal native fields, official full artifacts, FIRST-log hashes, exact keys, and complete successful/failed/lost fees are preserved in the exact preceding H, each linked native/receipt, and the source index. A compact printed footer is never a full checkpoint or a full archive. Scientific identity and numeric phase1.0 lexemes remain those of the original files.
 
-- R765 paid53 original53accept/62J/61spectra,1832qf980fcab… exact TSQR[109980,117312),phase.65. Full metadata46240376908/141275612690 natural07:58:27,FIRST32381 consumed;29591members/60000costevents/onefailure. Actual94 source da5ee9083f23e2a2bac42979984b29fe5cf1f701; finalrequest d8f2b8e8… actual c28f6e36382eefbd060b15448b0b7dfac5601087 at08:26:39; only4actualfields changed. Fully reviewed94 retains old87/1800s/8 and restores34newmain+8old donor ranges with3wholeZIP hashes. Original native/provider and every fee in linked receipts.
-- R850205 original203leaves/0accept,3851qcc109f74… and next3536q63c506b8… displacement [3404,3416),phase1.0 preserved. Actual native d9c279ee…; FIRSTmetadata191611B consumed. Full14.699MBmetadata ZIP verified before11.0977GB original in new shared builder. Nine original literal metadata documents remain pinned in43e7cd89…; never replace rawnumeric keys.
-- R854170 natural08:01:47 (46240078186/141274660686): FIRST448249B consumed, fullnative518e82cc…53528B/SHAc5371283…, receiptc5621387….621newunits/229columns/1spectrum/73.108390418s,0accept,nextnull/all trials exhausted. Original229 field η.577/.570 andκ167/158 unchanged. Complete8.765GB original15301084850/c1936df0… retained; close this table, continue changed inputs.
-- R85118 original10540units/346qfb8f5f94…/frozen10 retained. Scientific and metadata FIRST logs consumed once. Real45.322MBcompact and5.494GB fullmetadata original bound in R857/R858. Fullsharedreceiver8c19d75a… alreadyactual. TWO marked metric meshes and ONE true shell mesh; exact9304Bcompactprovider is c74be859… SHA.
-- R85523 original33 paid units/one failed ray[145,81,4,12,19] retained, no same rootless seed. R847154 exhausted ten schedules. R76084/R836139/R8257996/R799109/R779/R778 and ALL earlier terminal/lost science stay closed. Full actual identities in previous H; never repay original saved or lost work.
+R765 paid53 metadata17377B/60000events/onefailure, native88fede5f… and source0e3f7d3c…/WF17b528dc… are actual. R850 full9-document metadata43e7cd89… preserves every literal;14.699MB officialmetadata must validate before whole11.0977GB original. R851 actual346 fb8f5f94…/frozen10 95ac895c…/10540fees,45.322MBcompact15300882619/c3557f55… and5.494GBfullmetadata15301131640/b539c1c3… remain public. Its TWO original marked tables and ONE actual shell must not be conflated. R858413 newunits cannot be renamed R851 paid units.
+
+R854170621newunits/229columns/1spectrum/0accept,nextnull and8.765GB original; R847154 ten schedules, R76084 all9nonzero phases, R836139/R825, originalR85533units/one failed ray, and R799/R779/R778 terminal/lost work remain closed as registered. Do not repeat identical paid or lost science. Original source and failed-cost chains are in the exact archives.
 
 ## Current actual mechanisms and next reviews
 
@@ -42,4 +40,4 @@ Original R851 nonzero phase-floor waves are not C²; microscopic finite-shift kn
 
 Next free R862. Do not reopen rigid-arc R299/R302/R309/R317/R319. Continue open until genuine completion; no final for phase reports.
 
-R805 原恢复分配自然于08:27:47结束（46222193173/141219185063）；首次670979B日志已一次封存。原4102B字面输出、55,891,259,231B原ZIP和完整费用收据入库：累计3接受、2新完整谱、2570新QR叶，当前3250变量4c5001fd…，next是真增广合并884/885/886。三个实际metric读数仍约.99998，0几何检查、finite_fit=false。保全部祖账，先全元数据后继续原未付项，绝不将空checks授资格。
+R858 actual25 已自然08:37:26结束，FIRST306821B一次封存。6791B字面compact和真实4.069MB全状态工件收据入库；413新单元/7.90974023秒，原峰真g径Gram差[868.6912472841808,868.6912472858946]，原壳真曲率峰负minor[-.9041212812839748,-.9041212808105684]。本实体严格否证，190法球对/全Gram未付栈完整保留，继续真实改形。另启动已全文审的R805paid3纯原元数据WF，核41762费用行及两原前缀，0科学/0旧日志，不冒55.89GB整档已核。

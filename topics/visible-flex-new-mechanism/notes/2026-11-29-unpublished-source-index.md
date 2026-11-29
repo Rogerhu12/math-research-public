@@ -402,3 +402,12 @@ R858 latest complete seventeen-file map `0074437a9d0e7d9d47b3f28e50da17b57332953
   }
 }
 ```
+
+
+## 2026-11-29 08:46 UTC — complete original results and corrected continuous sources
+
+R765 actual94 request is c28f6e36382eefbd060b15448b0b7dfac5601087; run46242627796 restores true ranges before science. R805paid3 full original ZIP15303010242/55891259231B/5ac00b401fd063d9f56c922ba0c0adffa58b6683e23af4b2da3726aac56999d6; native1343cee65e8a7afdf7d3f9c612845cf38d3675c2 and receiptdb00739974f0d9bbc6536100e7ebab0f28ee4dc3. First metadata WF c6d2bbdfee4d777d0c46abbbab421dcf1024c194 (14930B/369ef13de2da3a631da034b30b049b3d65d1e0da2bed9ffaab4ad77cbada4f51), full-root read, original bytes only.
+
+R858 actual25 request4d73177a335f7346be1e825552fa8de499f0893d/6bbeb41887a4de2396c3bbbcb400cd58d484c992/SHA d394b0b83ae09a81a960214f126eecd36089ab9f33752f8215291332b1a680c3; naturally complete46243401562/141285033511 at08:37:26. Printed compact23b22dfdbe89df634e8feaaeb8f64253b82df215,6791B/SHA512110b9196b1a0e29cfbf199df1aa08daa0e4ac21a621e3ad132cfcd57a7011; real full state15302484359/4069457B/0f0893871de34f7ab01adc0fe620f79b9095314a0e2c81777ab202ff56c2a35d. Original413new/2reuse/7.90974023s strict point exclusion, all190pairs/fullGram frontier retained. No repeat point table.
+
+R861 full paper7553a7c9c8de7f533510c7a223944854b43fc850/17358B/9f428eccb0b2f384ade428a0f3263fd2ec8c99319e35e21accc2b3f31cbd64e9 is actually c8d47d8855d620a5ae61ad0323893c6700e3a930 at08:40. R860 draft49 fda7d4d0f546927cd7cd8c5837f72017db4838f1 has a known exact cap/target rounding defect and MUST NOT run. Corrected51 map69029bb0dcf1e77d5307c15c21cbe8d5f9d7ffea/20067B/0c396ad791ae5ea2ae4e4f906a4cdbecedea17873ce82cdcd22c7a5f9f186239 is under root full review; two new exact seam/whole-real-g sources and all affected consumer differences remain unpaid. R859 true source final16map70449c9db3a264b5c6e26b808477495209a59006, actual-parent draft40 request33d5b733f5cb0ba71498b94c923de14fbcd928b0/15656B/6861c0037d5b3bee2319ac373e05440c65c6f564163aff79cfd6d823ea3fba2d awaits root full review and only actual two pull fields. No source draft is a numerical result.
