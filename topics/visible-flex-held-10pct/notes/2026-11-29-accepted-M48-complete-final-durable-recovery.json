@@ -1,0 +1,24 @@
+{
+  "completed_utc": "2026-11-29T04:52:50.101513+00:00",
+  "actual_creates_succeeded": 50,
+  "new_original_count": 49,
+  "new_original_bytes": 27477517,
+  "all_new_original_and_uploaded_copy_hashes_verified": true,
+  "actual_index_version": 14,
+  "prior_362_mappings_unchanged": true,
+  "total_original_count": 411,
+  "total_original_bytes": 130931199,
+  "index_sha256": "0695574e45195a98055afb56306e609b3cbcbb68a3e7dced1b11768b98e41be9",
+  "index_replacement_receipt_sha256": "5add3ea8c7d5d9d649ca81b1c1a79e394735352eea3586296053f788e1022f7a",
+  "manifest_sha256": "4eae952bec8416d96534c0c0c20708c92e6025c3c691172c00ed526aa401d5cb",
+  "all_local_metadata_applied": true,
+  "local_request_schema_rejected_before_upload_then_corrected": true,
+  "completed_receipt": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/library-preservation-M48-accepted-final-20261129-a/completed-saving-receipt.json",
+    "sha256": "1235a96e5ac2419aafdfc43934fbe5e49abfc82a452832fb64007ffee8d4656f",
+    "bytes": 743
+  },
+  "complete_final_original_count": 61,
+  "prior_exact_original_references_reused": 13,
+  "new_final_originals_plus_complete_manifest": 49
+}
