@@ -73,3 +73,7 @@ R1078§§29–30已付全Miller Gauss号、物理双Cartan角及惰性p的BSS整
 ### R1077§45：同一母的第一权延拓与保实际Frobenius的一处薄格
 
 原边际∂t=∂z/126非零，未去p仿射零质量由两非零项准确互消；真Hida经典权的全Gauss比较与固定深角色给仅依H的解析单位，识别三变量母。单未分歧列pᵐ薄格精确为hᵐ/(1−h)原单边L，补项在该域全消，仍未给独立原低矩非零。 [同编号全文](results/R1077-e63-biquadratic-cocycles-and-integral-anti-moments.md)。
+
+### R295§54：真实满级邻点的共同Hasse框与首判别位
+
+满级三次对称与Katz联络消去至p−1的非恒范数系数；DR真实源纤维给物理微分α_C=c₀w_C⁰(1+pO_L)。任意匹配权k的原toric周期与完整径向迹相同mod p^(vp(k)+2)，仅首判别位可直接删框。 [同编号全文](results/R295-original-s-negative-rays-and-integral-sphere-readers.md)。

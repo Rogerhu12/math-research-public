@@ -145,3 +145,7 @@
 ### R295§53：真实循环同源球面的全Witt整坐标与原周期精确尺度
 
 真实各pⁿ循环核范数含[p]回程微分成本，规范后给全深Frobenius同余；原Fourier标签的Witt坐标整性、实际邻点值及所有λr完整保留。低权参考单位时精确求出每层周期尺度，原坏迫全部r,c的同一二盘高整除，目标上界仍缺。 [同编号全文](../results/R295-original-s-negative-rays-and-integral-sphere-readers.md)。
+
+### R295§54：真实满级邻点的共同Hasse框与首判别位
+
+满级三次对称与Katz联络消去至p−1的非恒范数系数；DR真实源纤维给物理微分α_C=c₀w_C⁰(1+pO_L)。任意匹配权k的原toric周期与完整径向迹相同mod p^(vp(k)+2)，仅首判别位可直接删框。 [同编号全文](../results/R295-original-s-negative-rays-and-integral-sphere-readers.md)。

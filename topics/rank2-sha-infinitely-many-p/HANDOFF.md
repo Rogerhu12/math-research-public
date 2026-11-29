@@ -9,10 +9,10 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-three-variable-full-f-mother.md)保至R295§53/R1077§44/R1078§32及全部归档链；[此前完整open](open-before-full-f-and-horizontal-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
 
-- 最新实际pull --rebase：公开10:28:35 UTC/main a46a12f8583ff7ba108db1b19bb18fc693933b7e（2026-11-29），私库10:28:39 UTC/main 09f7b0279fd4bbb48032ba945736ac38d3105c29（2026-11-29）。
+- 最新实际pull --rebase：公开10:30:38 UTC/main 2443f724fd6774daaf433a74bb7f4c31006f9cc1（2026-11-29），私库10:30:43 UTC/main e282e04616e48170208248fed738f2e428bb6f00（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse-index，不加depth1；refs持久存于rank2-git-persistent-20261129-0827，公开工作树与objects在/dev/shm。10:08断连丢临时对象，10:12部分裸克隆恢复；盘满pull失败后逐文件hash核并迁已推工作树释放空间，于10:22:47重新实际pull成功，草稿未动。环境事故和一小时pull延误逐字保此前H及[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
-已推R295至§53、R1077至§45、R1078至§32。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
+已推R295至§54、R1077至§45、R1078至§32。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -30,8 +30,8 @@ E63两点由5/11二下降独立；κ=2−δ、D=252、h=D/κ。完整ε63、253�
 
 ## 原 S 的独立直接门
 
-R295至§53，[完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。原固定S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)、X=x³、s6=1；普通Katz平方及AH通常全Selmer给2+corankSha≤2ordG，原J′_S(0)的有理非零即可，无需单位；R300全p-core保该S。§§8–49原主部、有限平坦X、全部共轭成本、完整Hecke/Cartier²及指定角保此前H，不能换输入。
-新[负射线卷](results/R295-original-s-negative-rays-and-integral-sphere-readers.md)§50付原负权Kato、CM格/系数Frob和真实CST周期比v(P17/P1)=2r·ord₀J+c_p；统一整框是原径向迹，权零极限是权二尖点形式。§51 BFH只见证同一signed整基，付非零初始角的所有r参考非零。§52同时变权与Ξc，保秩零伴随和不除零两平方；两物理盘21个精度六系数给坏条件v≥2(3+vp(c))。固定Kronecker高度付密度一p的多角低权单位。§53全循环核范数保全部[p]回程、真cusp常数；Br≡Br−1(u^Q) modp^(2r−1)，Witt Wr整，vλr=−(Qʳ−1)/(Q−1)。实际邻点F=pʳλr^c h，低权参考单位付所有r刻度；原坏迫同一二盘v≥2(1+2r+vp(c))。仍需原三/四位独立非零或2r+O(1)上界，已自动消的首两位不重做。
+R295至§54，[完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。原固定S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)、X=x³、s6=1；普通Katz平方及AH通常全Selmer给2+corankSha≤2ordG，原J′_S(0)的有理非零即可，无需单位；R300全p-core保该S。§§8–49原主部、有限平坦X、全部共轭成本、完整Hecke/Cartier²及指定角保此前H，不能换输入。
+新[负射线卷](results/R295-original-s-negative-rays-and-integral-sphere-readers.md)§50付原负权Kato、CM格/系数Frob和真实CST周期比v(P17/P1)=2r·ord₀J+c_p；统一整框是原径向迹，权零极限是权二尖点形式。§51 BFH只见证同一signed整基，付非零初始角的所有r参考非零。§52同时变权与Ξc，保秩零伴随和不除零两平方；两物理盘21个精度六系数给坏条件v≥2(3+vp(c))。固定Kronecker高度付密度一p的多角低权单位。§53全循环核范数保全部[p]回程、真cusp常数；Br≡Br−1(u^Q) modp^(2r−1)，Witt Wr整，vλr=−(Qʳ−1)/(Q−1)。实际邻点F=pʳλr^c h，低权参考单位付所有r刻度；原坏迫同一二盘v≥2(1+2r+vp(c))。§54以真满级三次作用及DR源纤维付共同Hasse框，实际α_C=c₀w_C⁰(1+pO_L)；匹配k的原周期与无权径向迹同modp^(vp(k)+2)。仍需原三/四位独立非零或2r+O(1)上界，已自动消的首两位不重做。
 
 ## 固定 E±89 的两条真实源
 

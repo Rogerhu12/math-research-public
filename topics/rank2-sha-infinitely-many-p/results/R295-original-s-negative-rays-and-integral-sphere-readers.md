@@ -361,3 +361,94 @@ $$
 For a prescribed precision $M$ the actual test uses the coefficients on the two disks with $(u,v)\ge0,\ u+v<M$ at indices $(du,dv)$ in the physical frames $E'^{\,cQ^r}\boxtimes E'^{\,c}$, with factor $(w^d)^{u+v}$. Formula (I) is a consequence of the original central order combined with all the integral spherical Witt constructions. No extra divisibility or an upper bound at the target is claimed. In particular (G) alone cannot decide the first positive coefficient on that axis, since $h^{17,+}_{c-1}(A)=0$ already in characteristic zero.
 
 The geometric inputs for these integral computations are the full Tate isogeny norm and the actual fine marked neighbours, the strict physical Hodge frame, and the finite Weil transforms proved in the preceding R295 notes. The conversion of the measured order to usual full Sha is R303; the needed two-square and Kato comparisons and the precise arithmetic $\xi^{-c}$ are in the multiple-angle note.
+
+## 54. A common Hasse frame for the first decisive digit at the actual opposite neighbours
+
+Write \(H=E_{p-1},d=p+1,Q=p^2,B=N(H)\) for the previous full Hecke norm and \(p\equiv23\bmod144\). Work over a finite unramified extension \(R/\mathbf Z_p\) containing the good tame markings, the chosen unitary coefficients and \(\mu_d\); enlarge it unramified if necessary. All valuations have \(v(p)=1\). Write \(A_*\) for the true inverse-Frobenius marking, \(A\) for the reduction/lift on the original equianharmonic disk, \(\omega_*\) for its source differential, and \(Q_C\) for the quotients of \(A_*\) by its \(d\) lines with the induced tame marking. The extension \(L/\operatorname{Frac}R\) of one line is totally tamely ramified of degree \(d\), the other lines are its cyclic conjugates, and the tangent characters of the quotient-line orbit are precisely the \(\xi_C\) of the original negative-ray reader. A choice of base line sets its character to 1. The goal is a single integral target Hodge frame \(E\), constant in weight, such that
+\[
+     \alpha_C=\varphi_C^*E(Q_C)/\omega_*
+         =\xi_C w\,U_C,\qquad U_C\in1+p\mathcal O_L
+\tag{1}
+\]
+for one eigenuniformizer \(w\). A uniform scalar in \(R^\times\) may change \(w\); it never changes the \(\xi_C\).
+
+### The divided full Hecke norm
+
+Let \(\mathscr D=(B-H^d)/p\), an integral level-one section of weight \(Q-1\). Integrality follows by the actual norm at the Tate cusp and the integral expansion principle. More precisely, put \(h=(H(q)-1)/p\); the norm formula \(\log B=(V+pU)\log H\) of the all-sphere note gives \(B(q)\equiv1+p h(q^p)\bmod p^2\). Thus \(\mathscr D(q)\equiv h(q^p)-h(q)\bmod p\). In the reduction the coefficient of \(h\) at \(n>0\) is \(a_p\sigma_{p-2}(n)\), where \(a_p=-2(p-1)/(pB_{p-1})\) is a unit by von Staudt--Clausen. At \(p\nmid n\), \(n\sigma_{p-2}(n)=\sigma_1(n)\) modulo \(p\); at \(p\mid n\) the theta operator gives zero. The normalized Eisenstein series \(E_{p+1}\) has \(q\)-expansion \(E_2\) modulo \(p\) (the usual Bernoulli congruence). Also \(\sigma_1(pn)=\sigma_1(n)\bmod p\). Comparing these expansions in the *same* weight \(Q+p\) gives
+\[
+      \Theta_{Q-1}\mathscr D
+       =\gamma_p\left(E_{p+1}^{\,p}-\mathrm{Ha}^{\,d}E_{p+1}\right),
+        \qquad \gamma_p=-a_p/24\ne0
+\tag{2}
+\]
+in characteristic \(p\). Here \(\Theta_k\) is the Katz theta of weight shift \(p+1\). The Hasse invariant \(\mathrm{Ha}\) is the reduction of \(H\). Equation (2) is on the level-one moduli space and pulls back to the chosen fine component; it assumes no trivial Frobenius action on the finite theta tests.
+
+### The cubic symmetry on the actual fine-level disk
+
+Take a primitive cubic CM multiplier on \(A_*\) acting by \(a\in\mu_3\) on \(\omega_*\). In its prime-to-\(p\) full level basis it acts by one fixed invertible matrix \(M\). Pass to a sufficiently fine fixed full prime-to-\(p\) cover if the original test is written at a quotient level. The map sending the target basis to that basis times \(M^{-1}\) is a deck action (one may use the inverse convention for basis columns and invert both occurrences). This action on the points \(Q_C=(A_*/C,\varphi_C\eta_*)\) sends \(Q_C\) to \(Q_{aC}\): the canonical isomorphism
+\[
+       i_C:A_*/C\longrightarrow A_*/aC,\qquad
+       i_C\varphi_C=\varphi_{aC}[a],
+\]
+identifies the corrected basis \(\varphi_C\eta_* M^{-1}\) with \(\varphi_{aC}\eta_*\). At the special CM point the target endomorphism is the Frobenius transform of \([a]\), of tangent multiplier \(a^p\). It also lifts on the equianharmonic target \(A\), and has the same matrix in its actual tame basis there (prime-to-\(p\) level lifts uniquely). Consequently the deck action stabilizes this one formal disk. Its linearization on the Hodge line, expressed as a pullback by \(i_C\) on the orbit, has scalar \(a^p\) at the center. Since 3 is invertible, averaging any local generator with its cubic eigencharacter yields an integral unit frame \(E\) on the disk with
+\[
+                         i_C^*E(Q_{aC})=a^p E(Q_C).
+\tag{3}
+\]
+This construction concerns the local Hodge frame. It does not assert cubic invariance of an entire projected modular form on a fixed fine component.
+
+Use \(t=H/E^{p-1}\) as uniformizer; the zero of \(\mathrm{Ha}\) is simple. Moreover \(t(A)=0\) already in characteristic zero by the weight \(p-1\not\equiv0\bmod3\). In this coordinate the action sends \(t\) to \((a^p)^{1-p}t\), a primitive cubic rotation. Write \(\mathrm{KS}(E^2)=u(t)\,dt\), with the Kodaira--Spencer normalization of the Tate \(q\) derivative. Since \((a^p)^2=(a^p)^{1-p}\), \(u\) is a unit series in \(t^3\). By rescaling and allowing an unramified extension, first normalize \(u(0)=1\bmod p\): a change \(E\mapsto A E\) changes this constant by \(A^{p+1}\) for a constant \(A\). Modulo \(p,t^{p-1}\) a further replacement \(E\mapsto S(t)E,\ S(0)=1,\ S\in k[[t^3]]^\times\), sends the parameter to \(t S\) to the required degree and sends the differential to \(S^2u\,dt\). To impose coefficient 1 solve
+\[
+                        V-tV'=u,\qquad V=S^{-1}.
+\]
+The coefficient of \(t^n\) is multiplied by \(1-n\). The only resonance up to \(p-2\) is \(n=1\), where the given series has zero coefficient. We can choose \(V\) supported on multiples of three. Lift the resulting finite unit polynomial in \(t^3\) to obtain an integral cubic eigenframe, still denoted \(E\), with \(u\equiv1\bmod(p,t^{p-1})\).
+
+Put \(D=\mathscr D/E^{Q-1}\). In this frame the exact local characteristic-\(p\) formula is
+\[
+ (\Theta_k f)/E^{k+p+1}=
+        \big(t\,d(f/E^k)/dt -k(f/E^k)/(p-1)\big)/u.
+\]
+It follows either by the Serre-derivative cancellation or by differentiating the ordinary Igusa trivialization. For \(k=Q-1\) the second term is \(-D\). The right side of (2), in the frame, is a constant modulo \(t^{p-1}\): the \(p\)-th power has no variable term there and \(t^d\) is zero there. It follows that \((t\partial_t-1)D\) is a constant to this order. The potential coefficient at \(t^1\) is zero because \(D\) has trivial cubic character. We obtain
+\[
+                      D(t)\equiv D(0)\pmod{(p,t^{p-1})}.
+\tag{4}
+\]
+The actual equation of the \(d\) neighbours is \(t_C^d=-pD(t_C)\), since \(B(Q_C)=0\). Each \(t_C\) is a uniformizer by the original ordinary-to-supersingular degeneration of this isogeny fibre (equivalently its Eisenstein equation); hence \(D(0)\) is a unit. Hensel's lemma on principal units gives
+\[
+ w_C^0=t_C\big(D(0)/D(t_C)\big)^{1/d},\qquad
+ (w_C^0)^d=-pD(0),\qquad w_C^0/t_C\in1+\mathfrak m_L^{p-1}.
+\tag{5}
+\]
+The \(w_C^0\) are the actual cyclic conjugates of the base-line root. Their ratios are the original \(\xi_C\): the first-order ratios are those of the physical quotient uniformizers, independent of replacing a uniformizer by an integral unit times it, and reduction is injective on \(\mu_d\).
+
+### The source fibre in the two actual components
+
+Use the Deligne--Rapoport local special fibre of the fine good tame \(\Gamma_0(p)\) correspondence. Its completed strictly local ring is \(k[[x,y]]/(xy)\); the two branches are the moduli of Frobenius and Verschiebung with the prescribed prime-to-\(p\) marking. On the Verschiebung branch use as parameter \(x\) the *target* parameter \(t\); the source is its relative Frobenius, with the corresponding level transport. On the Frobenius branch take \(y\) to be the source parameter. If \(s\) is an integral coordinate at the source vanishing at the fixed \(A_*\), in the special nodal ring it therefore restricts to \(y\) on the Frobenius branch (after the choice of \(y\)), and to \(\ell(x^p)\), \(\ell(0)=0,\ell'(0)\ne0\), on the Verschiebung branch. This follows from the actual degeneracy maps, even when the coefficient field/marking is Frobenius-conjugated. Since an element in the nodal ring is uniquely its two restrictions agreeing at the origin, the image is **exactly**
+\[
+                        s=y+\ell(x^p).
+\tag{6}
+\]
+In the fixed-source special fibre it follows that \(y=-\ell(x^p)\) and \(x^{p+1}=0\) up to an invertible factor. Modulo \(x^p\) the map from the nodal ring therefore factors through the actual Verschiebung branch \(y=0\); it has not been deduced just by setting \(xy=0\). Similarly the target parameter is \(x+\ell'(y^p)\) for a series \(\ell'\) vanishing at zero, hence equals \(x\) in this truncation. The special fibre of the physical local line ring has length \(d\) and \(t_C\) is its uniformizer, so this computation describes exactly its quotient by \(\mathfrak m_L^p\).
+
+On that branch the source elliptic curve is the relative Frobenius twist of the target, and the isogeny is Verschiebung \(V\). On Hodge lines \(V^*E=t E^{(p)}\), by the very definition of the Hasse invariant in the given frame. Relative to any integral frame extending \(\omega_*\) on the source, \(E^{(p)}\) differs at the target by an invertible series in \(x^p\), since both are pulled along this Frobenius map with the fixed residue-field conjugation. It is a nonzero constant on the truncation just proved. Thus for one lift \(c_0\in R^\times\), at all conjugate physical lines,
+\[
+                   \alpha_C\equiv c_0 t_C\pmod{\mathfrak m_L^p}.
+\tag{7}
+\]
+The constant belongs to the unramified field of the fixed marked data. This is a calculation in characteristic \(p\) because \(\mathfrak m_L^p\) contains \(p\).
+
+### The two extra graded pieces and the trace
+
+Equations (5),(7) show \(\alpha_C/(c_0w_C^0)\in1+\mathfrak m_L^{p-1}\). By (3) and \(i_C\varphi_C=\varphi_{aC}[a]\) one has \(\alpha_{aC}/\alpha_C=a^{p-1}\). This is exactly the change of \(\xi_C\) on the line orbit. It also follows from (5) and \((a^p)^{1-p}=a^{p-1}\) in \(\mu_3\). Therefore this ratio is invariant under the order-three subgroup on the *actual* conjugate lines. In the cyclic totally ramified field its action on the \(n\)-th graded piece is a primitive cubic root to power \(n\), by (5). The two powers \(n=p-1,p\) are nontrivial, because \(p\equiv2\bmod3\). Invariance gives \(\alpha_C/(c_0w_C^0)\in1+\mathfrak m_L^{p+1}=1+p\mathcal O_L\). This proves (1) with \(w=c_0w_{C_0}^0\).
+
+Finally let \(k\) be any of the matched original weights, \(s=v_p(k)\), and \(f=H_k/E^k\) the disk function of an actual integral weight-\(k\) test section, with zero reduction at the marked \(A\). At every physical neighbour \(f(t_C)\in\mathfrak m_L\). By (1), \(U_C^k-1\in p^{s+1}\mathcal O_L\). The average is invariant under the whole Galois group, and \(d\) is a unit. Consequently
+\[
+ \frac1d\sum_C U_C^k f(t_C)
+       \equiv \frac1d\sum_C f(t_C)\pmod {p^{s+2}R}.
+\tag{8}
+\]
+The left side is the true normalised \(\xi^{-k}\) toric reader. This applies to the original integral Witt tests at all depths: their zero at the reduction of \(A\) follows from their proven Frobenius reduction and \(h^{17,+}_{c-1}(A)=0\). It also applies to the integral uncorrected tests at \(k=p(p-B_0)\) with fixed \(B_0\) divisible by 24. Thus the digit \(p^{s+1}\) which could separate minimal rank from higher order is read by the unweighted whole trace in this one frame, on the original disk. Higher digits require the actual frame or a stronger calculation. No nonzero value of this digit across primes follows from (8).
+
+Primary geometric source: P. Deligne and M. Rapoport, [“Les schémas de modules de courbes elliptiques”](https://www.math.uni-bonn.de/people/rapoport/myalggeom/preprints/Lesschemas.pdf), Ch. V, §1.15 (the identity/Frobenius degeneracy maps), Théorème 1.16 (the two transverse components), §§1.17–1.18 (the fine full-level version, including the level transport under the square of the involution), and §§1.19–1.20 (the regular integral node). Ch. VI, Théorème 6.9 also describes the coarse-model automorphism exponent; here the fine level has trivial automorphisms, so the exponent is one. This is the elliptic-curve model itself. The Katz theta/Hasse and the physical finite normalization are those of the preceding original papers.
+
+**状态：本节只付原邻点的共同框及首判别位比较；原第三/四位的独立非零尚未证明。**
