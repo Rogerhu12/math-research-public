@@ -517,3 +517,9 @@ R1077 section 19 非FF后立即实际pull --rebase：公共已读073646f19f7c9f1
 根逐式核完整除点、真实群环、物理普通嵌入和全部进位；新N12明确点上Frob为[π]，不以局部标量β替换。原稿SHA ceeeaa883ad02835df5d9c0db899a4f449060564afe4fa17d344bd2b82ccc51f。同编号续登；没有把非定量非零或有限Tate角作为usual全Sha结论。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
 
 R1078 section 9 非FF后立即实际pull --rebase：公共已读862ab602bbec6c6ea454e8c807e890123a2f6f9f（2026-11-29 04:44:23 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 04:44:43 UTC：R1078§10：两个原Miller单位的固定非零十二盘全迹
+
+根逐式核完整除点、真实群环、物理普通嵌入和全部进位；新N12明确点上Frob为[π]，不以局部标量β替换。原稿SHA 23c88fa18c4f0d40822f49617ed940bfbbd705cefc48ed670b296e8bb448236d。同编号续登；没有把非定量非零或有限Tate角作为usual全Sha结论。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R1078 section 10 非FF后立即实际pull --rebase：公共已读f1d8c199ed18ddf617a5a47ac742ad66443579fa（2026-11-29 04:44:55 UTC），根/本题README diff为空；更新本次未发布提交并重推。

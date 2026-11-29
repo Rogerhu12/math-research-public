@@ -282,3 +282,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R1078§9：去二父核全部四盘的原双源native公式
 
 有限二层群环及真实[2]范数把所有E[4]盘的父核native槽精确写成原正负两源；两支全坏给四阶I。乘纯二核后的其他研究Δ角仍须支付。 [同编号全文](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
+
+### R1078§10：两个原Miller单位的固定非零十二盘全迹
+
+原V₊与y的真实dlog乘积全留数给144π²M的完整十二盘迹；纯四层Miller核及其原h卷积逐角一致。尚须真实Tate权和étale互补方向，不能直接把乘积视为Hilbert配对。 [同编号全文](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
