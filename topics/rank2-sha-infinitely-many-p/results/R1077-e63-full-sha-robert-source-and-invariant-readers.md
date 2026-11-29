@@ -268,3 +268,30 @@ B₀=Vκ 的对数导数 gκ 与 (9) 同一规范。ψ_{vU,7} 的 Dlog 除以七
 每个实际剩余值 r_b=x([κ]B_b)³可读回 w_b。取固定 α∈O_K 使 ακ≡1 mod h；复乘 [α] 与 μ₆ 交换，所以存在 K 上 Lattès 函数 L_α 满足 x([α]P)³=L_α(x(P)³)；于是 w_b=(L_α(r_b)−v₀)⁻¹。所有 B 的支撑都 étale 于研究 p 的良位。w_b 是真实物理未分歧数，在 gr¹×gr^N 的当地 Hilbert 检验中以 ξ_b=w_b ξ 进入物理深单位，用顶分次对物理剩余域标量的自伴性；不得把任意坐标数误作可以从外张量挪入的指数。固定有限射线的全部共轭位应同时运输。
 
 最后，原 κ 纤维的 CD 关系仍有效。V 物理 μ₆ 权正一使 e_{μ₆,1}τ_SV 等于六个非零κ平移的无权平均，独立于非零S；完整[κ]范数给 Σ_{S∈E[κ]}τ_SV=0，故 e_{μ₆,1}τ_SV=−V/6，而 S=O 给 V。作完整 eτ 投影，关系逐个 S 精确保留。于是原符号左边的单槽本原部分由 (G12) 及 Σl_S=0 降回第一层，为 {(eτ V)([a]Q₁+D),Σ_S l_S D_{πS}([a]Q₁+D)}，l_O=1、l_{S≠O}=−1/6。在研究坏 p、合法深双近邻的每一个实际底点，这是零：真局部 I³ 及 [1+pz] 在第一层固定 Q₁，使受测的旋转 D 的差高过 p 次幂阈值。故 (17) 的真实非零可以来自其余 p-Δ 源角；同时作用两个槽的 C 不变尚未把它们并入原单槽 eτ。与 (17) 有关的三符号 {V_h,W_λVκ,τ_DVκ/Vκ} 在野点 P_d+vU 除子必带 v，对应二型权项不能先删除。
+
+## 7. 两个普通位的通常全Selmer及真实Frobenius射线
+
+**状态：原(E9)–(E11)的两位整源和射线已证明，未得完整固定梯度的坏零。**
+
+
+在完整 $D=\kappa\mathfrak h$ 的射线取生成元 $\pi$ 的类
+$$
+ \pi\equiv-\kappa^{-1}\pmod{\mathfrak h},\qquad
+ T_\kappa(\pi\bmod\kappa)=\varepsilon_h(-\kappa^{-1})^{-1}.      \tag{E9}
+$$
+各局部均是单位；CRT 和类数一给本原射线理想类。由素理想射线类定理，其中有无穷度一素理想的生成元满足 (E9)，其有理素数也无穷。$\kappa\equiv1\bmod2$、$\kappa\equiv-1\bmod\delta$，故 $-\kappa^{-1}\equiv1\bmod2\delta$。于是 $\varepsilon_1(\pi)=\varepsilon_{63}(\pi)=1$，在 $\mathfrak p=(\pi)$ 的两物理模型都有 CM Frobenius $\pi$，$63$ 的六次 Kummer 特征平凡，$\theta^6=63$ 在 $\mathbf Q_p^\times$ 有根。$\pi\equiv-\bar\kappa/7\bmod36$ 给
+$$
+                  p\equiv31\pmod{36},\qquad a_p\equiv20\pmod{36}.          \tag{E10}
+$$
+特别是非例外普通位。
+
+对 $\beta=\bar\pi$，整个两位射线仍取 $K(D\pi^j\beta^j)$。在 $\mathfrak p$ 处 $T_\pi$ 为 formal，$W_0=T_\pi^{-1}(1)=T_\beta$ 未分歧；$\bar\beta\bmod\mathfrak p$ 在此不表示单位，所需的单位是 $\beta\bmod\mathfrak p=a_p\ne1$。原两变量群环用两个 p 位的乘法主单位。JLK Theorems 5.4–5.5 在 p 分裂且 $p\nmid6$ 给完整两位 $\Omega$ 等式；取 $\chi([t,a,b])=\varepsilon_t\tau(a)^{-1}$ 再扭 $\langle a\rangle^{-1}$。全 $H^1_f$ 维仍 $s$，因为复共轭交换 $T_\pi,T_\beta$，两味直和的不变量由 $x\mapsto x+c x$ 识别为任一味，二次下降还原有理 usual Selmer。两位的原非挠有理点在其 formal 位给非零形式对数，在 étale 位的有理有限像为零。全球互反和 Euler 特征给与上文同一极小模型和系数 $I^{s-1}$ 截断零；整性在 $[t=1,a=1,b=-1]$ 的剩余 −1 标量处支付。$\mathfrak p$ 处 $W_0$ 的剩余 Frobenius 为 $\beta\ne1$，对偶 $T_\pi$ 的剩余惯性为非平凡 cyclotomic 角，局部 $H^0,H^2$ 消失，局部 $H^1$ 为 $\Lambda$ 自由秩一。把 $\mathcal Z$ 的真实全球 $H^1(I^{s-1}\mathbb W)$ 提升之首齐次项分成 $\eta_j\in H^1(K,W_0)$。每项经过互反都落于 $\mathfrak p$ 的 $H^1_f(\mathbf Q_p,W)=0$，整基变换给实际 $\operatorname{loc}_{\mathfrak p}\mathcal Z\in I^sP$。此处没有将全域 $H^1$ 作自由模。
+
+在 $\beta$ 层先取全部真实范数。由于 $\varepsilon(\pi)=\varepsilon(\beta)=1$，(E2) 对两者都是普通固定函数范数。将 $\pi$-主野标记重定为 $Q_j=[\beta^j]P_j$，去掉 $\beta$ 原始射线全和所留下的算子是 $1-\beta^{-1}[g_\beta]^{-1}$：全 $\beta^j$ 除点的范数减去 $\beta^{j-1}$ 除点的范数，两个点值分别为 $M(Q_j)$ 与 $M([\beta^{-1}]Q_j)$，再以 $w\mapsto\beta^{-1}w$ 对完整 Tate 权重标。增广 $1-\beta^{-1}$ 为单位。固定 D 层相对次数只有 2、3 因子；$\beta$ 支的未分歧层可有 p 因子，不能用次数除法。对 $j\ge k$，$\mathbf Q_p(E[\pi^j])$ 上 $\mu_{p^k}$ 未分歧、Frobenius 为 $\beta$，故 $H^1_{\rm unr}(\mu_{p^k})=0$，从该域到完整未分歧扩张的限制单射。按每个 k 下降真实相等式。于是原 $e_\tau(M(Q_j))_j$ 在 $d^{-1}[d]$ 扭转下有 $T^s$ 整除，仍保平滑 $253^2-253[g_{253}]$ 和 (E3) 的常数。它属于真实普通单变量形式源。
+
+令 $r_B=x([\kappa]B)^3$、$B\in E[\mathfrak h]$ 本原，$L_\pi$ 由 $x([\pi]P)^3=L_\pi(x(P)^3)$ 定义。因 $[\pi\kappa]B=-B$，与 (E7) 同一点的固定 Cauchy 权实为
+$$
+ (x(B)^3-\xi)^{-1}=(L_\pi(r_B)-\xi)^{-1}
+                        \equiv (r_B-\xi)^{-p}\pmod{\mathfrak p}.             \tag{E11}
+$$
+$L_\pi\bmod\mathfrak p$ 是实际 Frobenius 的 $X^p$，$\xi\in K$ 在所选分裂位约化到 $\mathbf F_p$。所以 $L_\pi$ 的额外平移全来自真正的 $E[\pi]$。合成 $P\mapsto x([\pi\kappa]P)^3$ 在 $\xi$ 上仍有原 $\kappa^2$ 本原中心及每中心的全部 p 条形式分支；不能把 $x([\kappa]P)^3$ 在 $U$ 称为 étale。在转置 Weil 函数时，$[\pi]^*([P_d]-[O])$ 的 Pic 类是 $[\beta]P_d$，对 $P_d\in E[\pi]$ 通常非零。$[p]$ 自对偶可保真正主因子，此时 formal 核对 $P_d$ 的 Weil 配对为一，étale 核给的常数则必须保留。以上仍未推出 (E7) 被原坏条件消去。

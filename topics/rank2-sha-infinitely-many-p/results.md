@@ -147,3 +147,7 @@
 ### R1067§156：真[p]纤维的一次漂移及完整单槽配对
 
 真正q次分裂纤维与漂移三差逐项付全；指数两差可移到真Weil因子，原I³槽为零，全部驯逆点及野残数保留。 [同编号全文](results/R1067-original-wild-weil-roots-and-drift-pairings.md)。
+
+### R1077§7：普通两位的usual全Selmer与真实范数整源
+
+原JLK两变量及真实互反给当地I^s；全β范数含未分歧p次数仍按Kummer限制单射下降，具体射线和六次周期均保。 [同编号全文](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。
