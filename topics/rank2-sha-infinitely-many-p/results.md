@@ -263,3 +263,7 @@
 ### R1076§19：完整高阶Casoratian的真实双位成本
 
 固定covariant导数和真实全共轭给非零Casoratian及坏零高精度整除；复界与外分母成本逐项保留，尚无积公式矛盾。 [同编号全文](results/R1076-original-negative-two-global-traces-and-denominators.md)。
+
+### R1076§20：整短中心与原双位Casoratian
+
+真实短中心使权全部代数整并保非零行列式；对面普通位负阶准确抵消所选位高阶收益。循环小中心只控制单一嵌入，不能向全部共轭误传。 [同编号全文](results/R1076-original-negative-two-global-traces-and-denominators.md)。
