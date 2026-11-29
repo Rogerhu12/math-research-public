@@ -95,6 +95,19 @@ def main():
     oldquery=d/'exact-tail-queries.json'
     basequery=b/'entire-half-exact-tail-queries.json'
     q=o/'exact-tail-queries.json'
+    prepared=w/'prepared-h488'/'exact-tail-queries.json'
+    # The provisional cache was calculated from a named historical span. Accept it
+    # only on equality of the actual child recipe and its full exact original parent.
+    if not q.exists() and prepared.exists():
+        rec=read(prepared)
+        cache=Path(str(prepared)+'.npz')
+        if (rec['query_file_sha256']==sha(Path(str(new)+'.queries.json'))
+                and rec['old_report_sha256']==sha(oldquery)
+                and rec['old_cache_sha256']==sha(Path(str(oldquery)+'.npz'))
+                and rec['script_sha256']==sha(s/'2ecf-m12-extend-exact-tail-queries-local-v2.py')
+                and sha(cache)==rec['endpoint_cache_sha256']):
+            for source_path in prepared.parent.glob('exact-tail-queries.json*'):
+                os.link(source_path,o/source_path.name)
     if not q.exists():
         run('2ecf-m12-extend-exact-tail-queries-local-v2.py','--scripts',s,
             '--manifest',s.parent/'notes/2026-11-09-db6f-tail-inc-flat17-m12-critical-r01-s64-q512-manifest.json',

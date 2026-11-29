@@ -8,13 +8,13 @@
 
 三STL每份4471284B、44714顶点/89424面、Euler2、固定3458顶点；原脚本/参数/SHA见[组成记录](notes/2026-11-28-2ecf-complete-original-G12-base-numerical-composition.md)。原Actions恢复场 **e3e6640b2fa93677fc3a00334de300fcf1473a2799f7d4561cbe07e695f25d3a** 不同于5778；它有自己的区域几何，18:31全尾cross-Gram退出1，不能冒用5778容差证。
 
-本轮已找到旧scratch的原prefix（359d…，3112330B）并恢复24个已核原raw（共80730280B）；目标目录现有2008B的占位field为349497…，不是原5778。旧两次Actions重算也未匹配5778。本轮r262_recovery正在恢复四阶段求解并生成**实际恢复场自己的三帧**；哈希不同就列为新场并独立付误差/几何。新重生入口为scripts/3f95_r262_reconstruct.py、3f95_r262_export_meshes.py、3f95_r262_certify.py。原全尾失败已实复现为gzip原函数误名.json，改同字节.json.gz成功读取；四阶段本地实际重算正在进行，未冒已出场/网格。另备同g实际最坏单元径向加密3f95_r262_refine_peak.py；根规矩15禁止保存大数组/网格到Git、Release或artifact。
+本轮已找到旧scratch的原prefix（359d…，3112330B）并恢复24个已核原raw（共80730280B）；目标目录现有2008B的占位field为349497…，不是原5778。旧两次Actions重算也未匹配5778。本轮r262_recovery已完成原4,631查询/18,552单元准确流，原端141分数与15个共同半径的全部两jet逐项核对相等，正在补8,554个G12查询并恢复四阶段求解及**实际恢复场自己的三帧**；哈希不同就列为新场并独立付误差/几何。新重生入口为scripts/3f95_r262_reconstruct.py、3f95_r262_export_meshes.py、3f95_r262_certify.py。原全尾失败已实复现为gzip原函数误名.json，改同字节.json.gz成功读取；四阶段本地实际重算正在进行，未冒已出场/网格。另备同g实际最坏单元径向加密3f95_r262_refine_peak.py，预配h488的52个新半径仅在新场自身峰/全配方身份吻合才使用。原采样剖分已出X+C三参考STL，明确不是5778优化场；[参考记录](notes/2026-11-29-3f95-r262-original-mesh-reference.md)不继承原度量证。根规矩15禁止保存大数组/网格到Git、Release或artifact。
 
 ## 当前真正未完的完整强族
 
 所有比例以整个初相D归一。需要同一闭族：固定有内H且diamH/D≥.2、held/D≥.05、δE>0、全部时刻reach/D≥.03、同g全域误差≤1e−6且固定问题真加密；继续强目标held/D≥.2、δE/D≥.05。
 
-**短尾：R328接到R329。** [R328](results/R328-exact-W040-hyperbolic-collar.md)的真实W040中央有限精确C²连接宽.16、g=dx²+(1+10x⁴)²du²、K≤7.875、support>.142、norm<1.41，末f=1.0065536/f′=.16384。[R329](results/R329-threefold-infinite-tail-with-full-physical-connector-port.md)是旧H漏记的真实m3慢∞尾/宏环/平盘，端口r=.675/z=.85，固定e=8e−11与同∞g，M9/5933径→M15/13161径独立1.372e−18→1.981e−19、连续上界4.072e−12/4.334e−12；已给六jets，不证明零误差极限。**两个端口之间的真实XYZ连接仍未解，不能将两个局部结果拼称闭解。** [R332](results/R332-r329-complete-infinite-filled-disks-physical-reach.md)现已对R329实际M9/M15自己的完整∞尾/宏环/平盘付双侧reach>.1329，含外周法锥；四个原数组哈希均匹配。与R331之间相隔>.338>2r，不相交三块并reach≥.115，桥及其跨块法球仍须支付。
+**短尾：R328接到R329。** [R328](results/R328-exact-W040-hyperbolic-collar.md)的真实W040中央有限精确C²连接宽.16、g=dx²+(1+10x⁴)²du²、K≤7.875、support>.142、norm<1.41，末f=1.0065536/f′=.16384。[R329](results/R329-threefold-infinite-tail-with-full-physical-connector-port.md)是旧H漏记的真实m3慢∞尾/宏环/平盘，端口r=.675/z=.85，固定e=8e−11与同∞g，M9/5933径→M15/13161径独立1.372e−18→1.981e−19、连续上界4.072e−12/4.334e−12；已给六jets，不证明零误差极限。**两口已由R330组成真实C²映射，桥上的共同g与全闭厚度仍未解，不能拼称闭解。** [R332](results/R332-r329-complete-infinite-filled-disks-physical-reach.md)现已对R329实际M9/M15自己的完整∞尾/宏环/平盘付双侧reach>.1329，含外周法锥；四个原数组哈希均匹配。与R331之间相隔>.338>2r，不相交三块并reach≥.115，桥及其跨块法球仍须支付。
 
 本轮short_tail_extension从同一Gauss标架重建角导，使768→1536→3072角的局部数值Gram峰约.01147467→.0001783812→1.5770353e−6，sampledκ约6.397→5.15984→5.15707。这是局部数值记录，不是全闭/连续界。正生成同端点六jets的XYZ桥。[R331](results/R331-two-exact-compact-collar-families-full-reach.md)已付W040和自身R327的整个有限母面/双臂/双连接全相位reach≥.115，包含两外边法锥；短测地线判据与15项准确有理式已复核。仍是两个自由端的有边对象，不冒闭面完成；[R330](results/R330-exact-physical-two-jet-gluing-of-actual-short-tail.md)给真实有限6144 W040口至完整R329∞尾的准确两jet接合：按实际binary .57长度的右Hermite修正，全桥位置改动<2.364e−15、径二导<8.480e−14，得到闭材料面上的C²映射。有限collar不继承精确PDE的reach；桥全局g/嵌入/厚度仍未证。
 
@@ -46,4 +46,5 @@ root协调共享文件；r262_recovery、short_tail_extension、strong_geometry_
 
 
 
-<!-- 3f95-pulls --> 最新实际pull/rebase 2026-11-29 11:14:39 UTC；公开已读 1bd8388f54a4392ccd789f78e42e7b6da994456e；私已读 0da06b994aab960e2fad32e68aa3b2ecdd6a5292。两个根和题README差异为空。
+
+<!-- 3f95-pulls --> 最新实际pull/rebase 2026-11-29 11:22:56 UTC；公开已读 96653f23f63bb7073fd3ac275f1afa35c4db19ef；私已读 b0f9089cef5e090f05127e73e961b92d37f92d0f。两个根和题README差异为空。
