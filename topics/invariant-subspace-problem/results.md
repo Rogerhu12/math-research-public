@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜已证明：3540的AD零边横截与恢复覆盖完整原AD0面。** [完整AD0范围与普通来源](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-AD-zero-full-chart-by-original-active-leaf-return.md)：把旧无活动叶结论的原polar来源具体用于AD=BD=0，Hermite/旧差支付CD；原D两偏导、ED与CA给显示单位返回，B/C交换付BD/CD。旧opposite再付BC，故P′/B/detG及κ二次可用于整个AD0；AB/AC零面仍保。这是3540范围扩展，未把旧活动叶排除重报为新结论；无数学执行。
+
 - **2026-11-29｜已证明：四邻非零矩活动路径的 b=c 整个闭面为空。** [R150 路径相等中权排除](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-nonzero-moment-active-path-equal-middle-weights-exclusion.md)：真同m端点交叉给ΔQ，普通互素CRT保厚度；Δ0首二矩返旧unit，Q0完整q²=−3两根保，第一矩P4及两内部cross的E6均有显示普通误差/乘子。手写长除与保实际度mod5两步证明QQ互素，给完整原单位返回；b−c（亦a−d）付unit，一般路径未闭，无数学执行。
 
 - **2026-11-29｜已证明：unit211 a=h=0 的两个原 NV 头不能同时为零。** [R150 NV 两头交集普通排除](results/R150-appendix-unit211-h-zero-a-zero-original-NV-two-linear-heads-common-zero-exclusion.md)：原三矩/头差保整k²−2k−1和两根，真NV常数付U0，完整PB与NB/EB给精确z²厚度；两真mean中心组合−16bc t²，经真实普通差商及1=(1+E)T+E²返原单位。只给(H1,H2)=1，两整单头仍保，不付乘积unit/不宣a0空；无数学执行。

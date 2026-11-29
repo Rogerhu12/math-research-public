@@ -1,0 +1,14 @@
+{
+  "kind": "public",
+  "status": "restored-partial-clone-and-actual-pull-rebase",
+  "before": "3673116c55522cb4984eab6a79ac444d297aceb5",
+  "after": "70c2db9ccbe78dc696242436d2f764b3dd854299",
+  "utc": "2026-11-29T14:05:25.244055+00:00",
+  "rules": {
+    "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+    "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+  },
+  "rulesUnchanged": true,
+  "filter": "blob:none",
+  "recoveryPath": "/tmp/isp-8542-git-storage-20261129/public-recovered-1405"
+}
