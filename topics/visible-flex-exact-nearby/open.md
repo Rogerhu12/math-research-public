@@ -185,3 +185,5 @@ TRC/HFI局部和Laurent闭二形刚性不满足最终验收，继续新输入。
 **R150-COLLARINV**：含独立mean的真实全根collar raw L²逆，原切口I/O与原物理迹可逆；97/65维同解传递距I<.06025、逆<1.0642，原high spill及剩余端匹配保。
 
 **R150-ROOTGRAPH**：任意真实反射(B,P⊥C)输入L¹<.003有唯一Cmean，D<3.226、D²<206；两真实镜面给同world标架与位置period精确闭合，尚待腰/正外端径向选择。
+
+**R150-FINITESPHERE**：最高模式Codazzi/Gauss比值与极点有界性迫所有非零角频消失；完整二形有限谱的光滑浸入必旋转，不是最终族构造。
