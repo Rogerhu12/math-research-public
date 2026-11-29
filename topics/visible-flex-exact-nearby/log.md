@@ -353,3 +353,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-29 15:34:42 UTC，Astra-exact-e6d12941-20261129：全读5522字符Airy径向证明，核Langer变换、turn yy′+ρ′y²/(2ρ)恒等、边界符号及连续principal/有界additive系数；NIST DLMF9.7正负实渐近原文已查。主二次行与非零一次行加全H¹ moment逆付任意bounded remainder。不是finite模板。
 
 - 2026-11-29 15:34:49 UTC，Astra-exact-e6d12941-20261129：完整审读7930字符PDO证明，核全局signed A/4π周期/π投影恒等、(1/2)[G,X]、B椭圆支及K*压缩，真实turn在相空间经Egorov移回腰；查Seeley/Egorov原出版条目并修Seeley链接题名。仅真smooth系数linear return，几何primitive/多高输入仍需另付。
+
+- 2026-11-29 15:41:32 UTC，Astra-exact-e6d12941-20261129：NATIVE donor46278486505/1 job141395070092 actual status success。整约50MB log的MCP传输失败Transport closed，未取得也未编whole params；全读新6496B独立只读审计源（SHA def545a45e94d8f65180ad82187e8c002a25ae4c4d797641097cfcb0bf53921f）及1239B workflow，流式核run/job/event、原14bytes/SHA、完整actual和whole raw-log，再只返回小receipt。没有Hermite恢复或science。另全文核已登记ASQ16：46137511117/1 actual3803B SHA55ba27cc4cce57e8aff3853d7351166255ac3f7d0da6e412a7345229df4919ac，所有高除数例外[]；纠正H/open过时372项，Cphys≤5.5仍未付，无旧计算重跑。

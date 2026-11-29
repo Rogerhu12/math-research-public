@@ -158,7 +158,7 @@ ASQ28：真实C⁻¹ZB与T_F⁻¹按原序，927自然列只在输出取权；�
 
 Astra-exact-e6d12941-20261129；QUEUE进行中；1–8原字保留。[上一完整open](https://github.com/Rogerhu12/math-research-public/blob/bc869d211be0ee7353ce54c31922bfbabba04646/topics/visible-flex-exact-nearby/open.md)及递归历史保全部球/域/mean/ports/失败/unknown。完整证明、scope与实际计算身份见results.md、HANDOFF；旧成功不重算。
 
-POSALL全部正频/独立mean/真Robin/admitted selected height已逆，Fraction46270365421/1全4650通过；ROOTCHARTS全even L²↔odd H1/3根图，SEVENWEAK全7弱port至PW腰；RAW96原odd primitive96换行保全high，M对称部>1/50。ADJOINTINTERFACE全root pullback/tail和HOLONOMYBRIDGE真实mean余维消元已付。**原含全部high反馈的96×96物理腰块仍未逆**；只safe高还可能留下372个j≥97，不能删。
+POSALL全部正频/独立mean/真Robin/admitted selected height已逆，Fraction46270365421/1全4650通过；ROOTCHARTS全even L²↔odd H1/3根图，SEVENWEAK全7弱port至PW腰；RAW96原odd primitive96换行保全high，M对称部>1/50。ADJOINTINTERFACE全root pullback/tail和HOLONOMYBRIDGE真实mean余维消元已付。**原含全部high反馈的96×96物理腰块仍未逆**；ASQ16旧实际全频除数例外为空，普通维96；尚缺Cphys物理界，不能把除数safe当whole high逆。
 
 TC全7724已收，TC96BLOCK仅排除旧预算。ASQ25TIGHT保六actual中心/旧record，三指定source列joint Θ/recovered误差<.000153534/.000298970及strict真正投影，非96联合逆。ASQ28新46269908633/1已三目标全收、whole5ac93d5d...，全right上界约1.1994e259，真实below5.5=false；不授whole high，非奇异性。FIVENEG46272639401/1五原物理根列尚未整收，不授minor。CAYLEY128共同257×128 trial已首发，保96even/32真实high输入、两cross/mean/整正负；成功后后验只取共同锚SHA，不重做generator。
 
@@ -170,8 +170,4 @@ RULED/FLATRIMS/CAPINVERSE/SMOOTHFINITE/COLLISION完整scope见证明，尚无共
 
 主联合原CℱB/PH⁻¹次序、negative/ν/height/phase/normalizer/第四Robin/腰、qν−Z≤.005、H1/fullmean/residual0、γA0/H8193、tame/可求和迭代、B/C/Cmean/period/holonomy/单world/两regular caps及最终固定metric闭嵌入geometry必须同解完成。持续解实际未付接口，不能以局部族、无穷小、有限共值或阶段报告收尾。
 
-PRIMITIVE首次真全正signed径向积分与两pin校正已发；同一δ*、原mean、全频变化余项均保。必须实际检查A¹/A³及修后source，不授小球/收缩。
-
-WEIGHTEDDUAL真三块signed源接收已付：KH<2.89/KL<97.24/Kmean<5.261，J≤97.383F，原全腰y≤11921J+.215Fc+.03241B∂。保两means/whole high/负源/实际height返回，未授96联合逆。
-
-ENDPOINTTAME补全实际R端n≤20偶数阶tame（n6控制全sup A³），保mean/三root/真Robin及已准入selectedheight；SCAP.3/H8193仍另付，实际小校正及可求和迭代未授。
+WEIGHTEDDUAL已付真三源KH2.89/KL97.24/Kmean5.261和全腰11921J+.215Fc+.03241B。ENDPOINTTAME已付真R端n≤20偶数阶及全sup A³，仍保SCAP.3/H8193。SECONDORDER仅二阶jet；CONTINUOUSMOMENT/AIRYRADIAL全连续控制和PDORETURN反奇偶抵消均有完整proof，尚未授finite闭族。

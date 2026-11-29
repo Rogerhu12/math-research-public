@@ -1,0 +1,33 @@
+name: R150 original native input whole-log identity
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/visible-exact-r150-finite-native-log-identity.yml']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: R150-native-input-actual-identity-v1
+  cancel-in-progress: false
+jobs:
+  read-complete-native-log-once:
+    if: github.repository == 'Rogerhu12/math-research-public' && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_finite_native_log_identity.py
+            /.github/workflows/visible-exact-r150-finite-native-log-identity.yml
+      - name: Audit the original fourteen inputs in the complete immutable donor job log
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -u topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_finite_native_log_identity.py
