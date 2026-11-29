@@ -36,10 +36,13 @@
       "head_sha": "435ba094f51298939b70b403d59027e088aef80b"
     }
   },
-  "first_full_log_observed_at": "2026-11-29 04:30:30 UTC",
   "first_full_log_characters": 567736,
   "first_full_log_sha256": "55da3ef9b19c30b2ce662b44e6315e91f1d185f743d2335a7ac2037ab1a2048e",
   "stdout_terminal_json_sha256": "ace9931d2ee8b3481861aa1e02c5784dc9dea5bd94b71875ab4251c9882c4b84",
   "native_member_metadata_received": false,
-  "original_full_fees_next": "Restore every original member and all7996 units; never replay the terminal schedule."
+  "original_full_fees_next": "Restore every original member and all7996 units; never replay the terminal schedule.",
+  "first_full_log_observation_window_utc": {
+    "after": "2026-11-29 04:30:21 UTC",
+    "before_or_at": "2026-11-29 04:31:22 UTC"
+  }
 }

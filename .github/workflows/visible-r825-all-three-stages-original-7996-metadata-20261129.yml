@@ -1,0 +1,46 @@
+name: Receive the complete terminal R825 full schedule and all 7996 native units
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/visible-r825-all-three-stages-original-7996-metadata-20261129.yml
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  original:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r825_receive_complete_natural_7996.py
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py
+      - name: Verify byte receiver and install the original-layout uploader
+        run: |
+          echo 'af8694cb0e4f0a117e31b609b4473fecd6d23c0fcea5a96be908826b0a36971f  topics/visible-flex-new-mechanism/scripts/r825_receive_complete_natural_7996.py' | sha256sum -c -
+          echo 'f30e44f1a9bc5917dfb0afd8f9549e4152bb77c80fb34f11215270d5bef947a9  topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py' | sha256sum -c -
+          echo '7693f9c57c7218f8a1ccc561345af85be1dedd175cf5eb26c271b7519917a2f2  topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py' | sha256sum -c -
+          echo '6fcf6c8f2a10c5e7eb9fa608e8ecb36352182b81be88dfdc903e2eeff2237f96  topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py' | sha256sum -c -
+          python topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py bootstrap --receipt "$RUNNER_TEMP/r825-original-7996-bootstrap.json"
+      - name: Verify the completed original archive and every paid payload
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/r825_receive_complete_natural_7996.py --out "$RUNNER_TEMP/r825-original-7996-native"
+          cp "$RUNNER_TEMP/r825-original-7996-bootstrap.json" "$RUNNER_TEMP/r825-original-7996-native/metadata-upload-bootstrap.json"
+      - name: Preserve the entire original ZIP, exact native documents and complete member index
+        uses: ./.github/actions/visible-original-upload
+        with:
+          name: visible-r825-original-7996-all-originals-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/r825-original-7996-native/
+          include-hidden-files: true
+          compression-level: 0
+          retention-days: 30
+          if-no-files-found: error
