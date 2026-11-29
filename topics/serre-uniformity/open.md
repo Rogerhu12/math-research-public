@@ -59,6 +59,9 @@ R1411–1417 全文、原公式和各边界沿[完整前态](open-archive-2026-1
 
 ## O1：原两jet及真实p进位
 
+[R1428](results/R1428-original-Cartier-polynomial-flags-and-all-Wronskians-nonzero.md)：两原相邻Fourier输出φ、φ−在同一F_*L中的Atiyah块，严格由Miller乘子g±和U_j=kerD^j给实际嵌入；F*U_j的全局差坐标平凡化及adjunction Hom维j，排除抽象分解未对齐导数旗的缺口。Hφ=g+U_(m−1)⊕g−U_(m−1)，共同核换基aU_(m−1)⊕bU_(m−2)；D²Y非零给全p维K=aU_m⊕bU_(m−1)。最长τ段和ℓ=m最后分母槽一起证明全部Wℓ≠0，1≤ℓ≤m。原近顶Π_r∈k[u]≤r及µ3字符给Π0、Π1、Π2/u各为真单位。仍未得q≤4或e/K4非同零；继续消费互补minor/同源原参数。
+
+
 R1194–1385全部Dixon/Hahn/Racah、Fourier/Cartier/Padé、三挠和相对Picard原式/source/run/hash逐字保于[本次完整前态](open-archive-2026-11-29-before-signed-doubling.md)及原文；不重跑旧窗。AT像、g/W末项、两个−p−1槽、两迹O单位与非对角盖、真六盖惯性均保。R1305同一d=ord₀H_p=ord₀q_N=ord₀r_N；相邻单位、几何简单或群不可约不付e/K₄非同零。
 
 R1392原光滑(2,2)apolar矩阵的核维恰2+6d，e/K₄同零 iff≥14，仍须≤8。R1395的原H_k/S带权和保O单位项、Lang真H₊³=Vπ−v；R1398全部三投影降β³−α³=2v，h=p−2−3d下两非平凡f_j的D^(h−1)末值恰−(c*/δ)β^p/α^p且D^h零。全部原尺度/相位在原文及前态，端点低阶不付最高阶。

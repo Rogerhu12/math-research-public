@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6仍OPEN，未达README标准；继续，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2已读；初始部分clone/pull及全部规程已读，不重算登记结论/窗口。
 
-**公开两README已读提交：632850cdfd4a6c376eb08f5b020f433cfd8a8f54**（2026-11-29 22:41:20 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。18:31/19:30/20:28/21:28/22:28小时尝试及20:42/20:59/21:52复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：5da7be6bdbec87d63ce875671642eb8e472925ee**（2026-11-29 22:50:06 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。18:31/19:30/20:28/21:28/22:28小时尝试及20:42/20:59/21:52复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI在serre-live-20261129d，depth1/partial/极小非cone检出。17时盘满后只删自身干净clone，4a0补丁已完整备份并核正文同remote；17:30整课题核同origin。17:42又断连，R1405本地publisher/receipt未知，随后API已发布；恢复保全核该副本，勿盲重跑。root独占main；终端可用必git，不可用按根规8小文本API。非FF立即rebase重推；API拒绝立即核新头重建，绝不force。数学只公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra。
 
@@ -30,13 +30,9 @@ R1429同一原N按真实连通线分成互不交a_C，(Z^{6(p−1)}U_F,C/U_A,SC)
 
 ## O1：原两系数
 
-R1194–1385全部Dixon/Padé/Cartier、AT、g/W末项、两−p−1槽、两迹O单位和真六盖沿前态。R1392原apolar余秩2+6d，目标d≤1；R1399/1401只给9(d+1)²≤2p+3。R1403全极型Wronskian仍不排d≥2。R1407全部零阶为原Atiyah长度，支持≥(p+1)/2；étale塔a/f及固定E_*普通/SS分支不删。R1061双盖/FM早已付。
+R1194–1422全部旧Dixon/Padé/Cartier、原双盖/Atiyah、六盖及theta/DFT来源沿open和完整前态。R1392余秩2+6d、R1401只根号界；R1407给原零阶全部Atiyah长度，固定E_*普通/SS保。R1410第三类carry/三负槽、R1413原µ行Q(4)unit但P(4)待、R1419三臂交/SS负二挠例外沿全文。R1421全E[p−1]真theta、半点相位Y=−X^p，指定1/4槽未证非同零；R1422[D,A]=2δ、双F_Q行空间k[b]≤p及属二两行独立，s=p−1−2q仍保。
 
-R1410原属五倍二盖、Cartier负号/全部第三类carry、D³单链及三负槽已付，ℓ₀(P)=0、d≥2 iffℓ₁(P)=ℓ₂(P)=0。R1413六非核三挠整µ行读j6912/−497664，Q(4)在p2/5mod9为unit；P(4)互补deRham迹未付，不能代Q(0)/Q′(0)。
-
-R1419全µ双移行、属二异常图/反向Cartier、全部端点与Belyi第三臂已付；单臂交长p²−3p+1−2q，三行共零仅可能E_*超奇异二挠负支。R1421完整E[p−1]实际theta/DFT，半点反射锁Y=−X^(p)，偶基Fp²及指定1/4槽常数全付；不作Fp正定。R1422同H的p分布清极给[D,A]=2δ、横向张量准确秩；双F_Q行空间k[b]≤p、rank p+1，真属二A/B独立，D^s A=−2^sc²b^p、D^s B=2^sc²，s=p−1−2q，q=1+3d仍保。
-
-当前O1向r份原F_Q的实际判别双盖/Cartier推进，r=(p+1)/6的非零仍待；不把等价重写或generic ordinary作指定项单位。
+R1428原φ=Φ(U^m)、φ−相邻两核的支持长m/m−1由实际FM给；U_j=kerD^j、F*U_j平凡及Hom维j，真实Miller乘子g±将两核块锁为同一g±U旗。常数域Hφ=g+U_(m−1)⊕g−U_(m−1)，H换基aU_(m−1)⊕bU_(m−2)；D²Y非零迫K=aU_m⊕bU_(m−1)。最长τ段及最后分母槽排全部Wℓ=0（1≤ℓ≤m）。原Π_r∈k[u]≤r，Π0、Π1、Π2/u都为unit；非原e/K4，d≤1仍待。续完整互补minor与同源参数，弱区间稿已被更强式覆盖。
 
 ## O4：原I/pI与完整周期
 
@@ -54,4 +50,4 @@ R1425：原完整接触核T=Γ(U)+U上，新f=((Q−1)T)(1)统一非零。先减
 
 R1179–1332全mask/原Kummer/五域辛模2pg沿open。h3十六域全8788 run46212590954及[回执](notes/2026-11-29-original-class-three-trace-check.md)已付；h4仅(1012,43)不称存在。R1375全六点迹非挠；R1377有界关系下界不付所有系数。full47八CM、4513 whole盘、41/47窗已成不重跑。O5 R907 artifact404不得据摘要重造。O6仍须导子无关q<p²/4、εq−1且aq非零。K₂/K₈、3511/1093、p1019边界永久保；JKP/Zhang的错误立方CM排支已撤，不恢复。
 
-R1419–1427、R1429及两札记已root核推，R1428正在核原完整Wronskian旗。root续f在Γ∩imQ的原CM商行比较；global续原P下一p位及Hecke/period理想；O1续原Wronskian非零区间/共同乘子；O2续整组原理想高特征和p²scalar质量。主目标全部OPEN。
+R1419–1429及两札记已root核推。root续f在Γ∩imQ的原CM商行比较；global续原P下一p位及Hecke/period理想；O1续原Wronskian非零区间/共同乘子；O2续整组原理想高特征和p²scalar质量。主目标全部OPEN。
