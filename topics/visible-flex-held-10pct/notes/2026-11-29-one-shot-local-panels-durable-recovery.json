@@ -1,0 +1,32 @@
+{
+  "completed_utc": "2026-11-29T03:02:42.242196+00:00",
+  "actual_creates_succeeded": 41,
+  "new_original_count": 40,
+  "new_original_bytes": 6718223,
+  "all_new_original_and_uploaded_copy_hashes_verified": true,
+  "actual_index_version": 6,
+  "prior_149_mappings_unchanged": true,
+  "total_original_count": 189,
+  "total_original_bytes": 49712004,
+  "index_sha256": "ae728c40c29cdad5c540020ebccf27ccc661a6b7fa94d4bd9b2f6b766460d356",
+  "index_replacement_receipt_sha256": "4cd957356e9f5b7563fdedd0aadd3bf2092c52da0035b4179bef75a6029bd69b",
+  "manifest_sha256": "216160471e6ad0ca19e54059dde31f179e1a4ed0d3de892f4d66e85ba204073e",
+  "all_local_metadata_applied": true,
+  "old_149_mappings_exactly_unchanged": true,
+  "complete_current_M40_tables_and_full_RHS_included": true,
+  "latest_at_snapshot_second_Newton_state_c73_not_full_BVP_accepted": true,
+  "new_25_true_endpoints_and_full_24_panel_all_41_column_intervals_included": true,
+  "captured_630231040_byte_CSR_not_uploaded": true,
+  "lost_288_point_outputs_not_recreated_or_claimed_saved": true,
+  "scientific_arrays_excluded_from_Git_and_Release": true,
+  "private_file_identifiers_omitted": true,
+  "actual_new_payload_summary": [
+    "6 immutable first-memo/CSR/QR/trim observations",
+    "complete returned F and complete original material tables with immutable contexts",
+    "literal same-state preJ and second Newton accepted step, both not BVP accepted",
+    "actual c command/preparation/spawn/full resource gates",
+    "exact 33-file restore receipt and old 37609 control record",
+    "new 25 endpoint and 24 panel all-column lossless interval archives",
+    "new tangent-normal and complex-phase source/algebra receipts"
+  ]
+}

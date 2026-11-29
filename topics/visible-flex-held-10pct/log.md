@@ -483,3 +483,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 03:03 UTC — Astra-held10-7c4e33ee-20261128 — 真实25端点与24段完整逆角平均余项
 
 [真实25端点与24段完整逆角平均余项](notes/2026-11-29-analytic-M40-inverse-average-panels-actual.md)：37457 dad428真0/21.4688s/20552KiB，25新端点+24连续panel全41列，signedD_u、Bell、Bernstein和完整Leibniz；Wprime全延拓仅C3，六阶只在单多项式闭分支。geo余项4.78863e−12/全Frob5.07211e−5，不冒实际omega误差。report72055及两gzip已普通盘保全，旧288/R102/规则不重算。root全文核证明与全部source。
+
+
+## 2026-11-29 03:07 UTC — Astra-held10-7c4e33ee-20261128 — 新完整返回与严格局部积分原件保存
+
+[189原件保存](notes/2026-11-29-one-shot-local-panels-durable-recovery.md)：新增40原件6718223B与manifest共41create真成功；原索引guard5→actual6，旧149映射完全不变，总189件49712004B，所有新原件/副本SHA再核同。保存完整F/全表/c73及首QR证据、33恢复/37609控制、25端点24panel全区间、新代数回执；巨大CSR和丢失288未冒备份。当前1579新J与48/576新原件下一批继续。私库03:04:42已真pull e5ec9200，双README空diff。

@@ -34,7 +34,7 @@
 
 [完整CSR迁移与旧临时副本真实退休](notes/2026-11-29-design-r87-M40-complete-CSR-ext4-relocation-observed.md)：41928真取消join4无数值child；62012于01:53:58.955452真join0，完整630231040B全SHA及三有效数组SHA核同。92950 metadata真0，69695于02:01:52.851494仅退休原tmpfs bin；全新副本、旧candidate/layout/owner/科学状态保留。root与tail均完整读两helper及其真实join/身份链；没有矩阵算术或接受晋级。
 
-**最新实际输入**：唯一30122于02:47:45真实恢复同完整1537点，原initial已真返、一次严格同状态RHS真命中、首完整186017维CSR三SHA验证及QR方向已真返。已有2个Newton步，但首mesh RMS9.69e−7尚未达原2e−7，需加42点，继续原全门；最高整BVP接受仍λ=.128。旧37609终态未知但准确nonce取消请求已持久写入；旧a/b不再作为候补。
+**最新实际输入**：唯一30122于03:02:13仍活，1537点两Newton步后原RMS9.69e−7未达2e−7，实际加42到1579点；最新完整preJ#2 d6c568…，原新J门RAM5.80GB/盘18.63GB真过，完整新J继续。旧c73仅先前节点，最高整BVP accepted仍λ=.128。原完整首CSR/QR与一次RHS已真付且保存，后继新状态不复用旧J。
 
 [完整积分后继来源准备](notes/2026-11-28-design-r87-complete-integral-followup-prepared.md)两新源实际compile/help0：485e只观察原initial现有调用，不添求值；ef4906在原b231/lifetime/full-J首次core前接eef64，原RHS/J批8与全变量/门保持。该记录当时39379为唯一等待器，未spawn不冒升模成功；现真实全lift已由后继完成，39379撤销见最新状态。
 
@@ -175,6 +175,8 @@
 [R96完整二维帽界](results/R96-complete-marker-hessian-two-variable-psd.md)将同完整有理帽Hessian上界从17/2改为23/10；只提高未来幅度的曲率充分预算，尚未选择新帽。若采用，必须在最终fixed-g之前冻结真实r/eps，并在所有图/metric/几何/活动矩/mesh/time入口绑定同一合同，另付高度/support与全图门。
 
 ## 5. 交付及强目标
+
+[189原件保存](notes/2026-11-29-one-shot-local-panels-durable-recovery.md)：新增40原件6718223B与manifest共41create真成功；原索引guard5→actual6，旧149映射完全不变，总189件49712004B，所有新原件/副本SHA再核同。保存完整F/全表/c73及首QR证据、33恢复/37609控制、25端点24panel全区间、新代数回执；巨大CSR和丢失288未冒备份。当前1579新J与48/576新原件下一批继续。私库03:04:42已真pull e5ec9200，双README空diff。
 
 达到全部门后给多个t的完整网格生成命令、参数和SHA；按根§15可再生网格不入Git/Release，单个生成网格<5MB。说明数值与严格存在的具体差距。基础完成后继续提高held/D、δE/D并报告reach/D，不能为了结束降低标准。
 
