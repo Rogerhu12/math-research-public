@@ -5,7 +5,7 @@
     "run": 46313807835,
     "job": 141505971425,
     "finished": "2026-11-29T22:34:12Z",
-    "script": "scripts/r929_complete_immediate_physical_joint_world.py",
+    "script": "scripts/r929_original_operands_and_immediate_whole_joint_search.py",
     "request": "computations/request-r929-immediate-joint-search-on-the-broad-shoulders-20261129.json",
     "terminal_sha256": "6ed3499ae03cf03255a3d6c77a6e18b74adbb78a94ee9ff188f3c8b7c6ae00d5",
     "terminal_bytes": 27461,
