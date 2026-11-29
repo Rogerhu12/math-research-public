@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **已证明／整AD0单曲线恢复** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-AD-zero-drift-unit-and-single-parameter-source.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-AD-zero-drift-unit-and-single-parameter-source.md)：原A节点普通付dA−2F；完整四mean的两因子中一因子实际为单位，全部AD0恢复u²=z(z²−2)/(z+2)、同一四权和全部Gram；s−1/2与t+1同时付单位。原Euler/其它节点仍须保留，未称整面排空。新固定四源首次源码/输入登记，尚0执行。
+
 - **2026-11-29｜已证明：整v=cp+bq零面上两条真NV头各自为单位，全部八原值同点一参数恢复。** [两NV头、三矩及完整v0模型](results/R150-appendix-unit211-h-zero-a-zero-entire-v-zero-two-original-NV-head-units-and-complete-one-parameter-model.md)：真FN/FP/E0恢复后，4NV=V0+2bc(k+1−2λ)(bk−1)t；两个整头分别以普通整数证书返−421、1830934，不借旧s头共同零。原三矩自足支付w，真t恢复与八条E/N/P全式同点双向，保全部厚度与真实物理条件。PB形式首项3/16仅证明规范Gram有限支持；整个v0仍开，无数学执行。
 
 - **2026-11-29｜已证明：四邻非零矩两对等权族的完整四mean与原节点行列式，两个mean分量的交点为空。** [两等对四mean、真实C4与普通7阶返回](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-two-equal-pairs-full-means-and-four-cycle-intersection-exclusion.md)：全部E未取商差/和双向给四短式；同权交换的节点与零点矩普通排L=T0，进而迫Γ=0。R0整分量付L/T并给真实C4，保所有边为零的可能。交点完整Pi/Ni表由原N四项重展，同点一矩和AB/CD同m³给固定K3/F4；模5完整三步链只证QQ7阶det非零，adj返1含全部厚度。R0和X=Y精确CRT，后者R/Hunit及式35平方关系；两分量一般图仍开，无数学执行。

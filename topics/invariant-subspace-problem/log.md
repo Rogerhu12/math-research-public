@@ -196,3 +196,9 @@
 - 形式1/k首项逐项给PB→3/16，未执行多项式生成、gcd或根检；新单QQ[k]全八源尚未运行，旧冻结尾不触动。
 - 15:36终端环境transport disconnected/key changed；两次pip安装均ENOSPC且无数学启动。依根README8仅集成传<100KB文本，CAS非强制提交；准确区分最近实际pull与远端头读取。
 - root/native最近实际pull仍15:32:22 UTC；本次按远端新父读取两README哈希并保原H/open快照，完整稿与输入store保留。
+
+2026-11-29 23:54 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 纯证明：二节点原三矩身份返回A漂移单位；完整J两因子由原单位消去一支，恢复整个AD0单曲线及同一权/六边，不选根或丢厚度。
+- 首次输入 2026-11-29-AD-zero-onecurve-original-euler-three-node-four-source-unit-8542（固定四源/120秒/1GiB/外135秒）已登记；源码SHA256 0dc77d35c5c092ee5045cbb8f35ae1333f79ee445a94141cd131db414aea5587，输入02255588969fb75de74d5337300ae3a9c3ceae085c1f4d9c198c692063d0f1db，数学0执行。
+- 15:52终端恢复后实际blob:none部分重克隆/pull，两README未变；旧/tmp丢失，之前小文本3650已在main，不重算；依赖旧两次ENOSPC均未启动数学。
+- 下一步首次四源普通返回、两等对R0整闭稿及其它真实余图；完整ISP未完成。
