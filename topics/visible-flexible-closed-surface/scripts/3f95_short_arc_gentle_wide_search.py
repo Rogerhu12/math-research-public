@@ -30,6 +30,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     for arg in ("manifest","data","early","cap-box","from-work","out"):
         p.add_argument("--"+arg,type=Path,required=True)
+    p.add_argument("--allow-new-warm",action="store_true",help="Reevaluate a different local complete-germ prefreeze when historical bytes differ")
     p.add_argument("--design-steps",type=int,default=60)
     p.add_argument("--fixed-steps",type=int,default=36)
     p.add_argument("--peak-steps",type=int,default=20)
@@ -43,17 +44,25 @@ def main():
        or capdata["certificate_sha"]!=sha(HERE/"3f95_short_r349_lower_placements.cjs")):
         raise ValueError("Different whole physical receiving-cap certificate")
     port=gentle.GentlePorts(o.manifest,o.data)
-    if port.payload_sha!=prev.DONOR:raise ValueError("Use the actual complete gentle07 object")
+    if port.analytic["case"]!="gentle07":raise ValueError("Use the actual complete gentle07 physical donor")
     if port.raw.src.common_start/port.raw.src.metric.lam<=capdata["cut_interval"][1]:
         raise ValueError("Receiving depth beyond the native pre-common chart")
-    choices=[q for q in o.from_work.rglob("fixed-target.npz") if sha(q)==prev.FIXED]
-    if len(choices)!=1:raise ValueError("Provide one byte-identical warm precursor")
-    with np.load(choices[0],allow_pickle=False) as f:
+    choices=list(o.from_work.rglob("fixed-target.npz"))
+    matches=[q for q in choices if sha(q)==prev.FIXED]
+    if len(matches)==1:packet=matches[0]
+    elif o.allow_new_warm and len(choices)==1:packet=choices[0]
+    else:raise ValueError("Provide one applicable literal warm precursor")
+    with np.load(packet,allow_pickle=False) as f:
         d=tuple(map(float,f["physical"]));rotation=int(f["rotation"])
         prior=tuple(map(int,f["space"]));x=f["x"].copy()
-        if prior!=(24,14) or rotation!=1 or str(f["target_sha"])!=prev.TARGET or str(f["donor"])!=prev.DONOR:
-            raise ValueError("The old actual design coefficients changed")
+        warm_target=str(f["target_sha"]);warm_grid=f["t"].copy();warm_g=f["g"].copy()
+        if prior!=(24,14) or str(f["donor"])!=port.payload_sha:
+            raise ValueError("The saved warm state belongs to another complete donor")
+    historical=sha(packet)==prev.FIXED and warm_target==prev.TARGET and rotation==1 and port.payload_sha==prev.DONOR
+    if not historical and not o.allow_new_warm:raise ValueError("The warm state is a different historical branch")
     ports=reg.registered(port,rotation)
+    recovered=metric.target(design,ports,d,warm_grid,prior,x)
+    if not np.array_equal(warm_g,recovered):raise ValueError("The actual prior complete-germ metric was not reproduced")
     cap=dict(retained_norm_upper=capdata["norm_upper"],retained_mixed_upper=capdata["mixed_upper"],
         retained_W_lower=capdata["new_W_lower"],retained_z_lower=capdata["new_z_lower"],
         retained_arm_height_gap=capdata["new_z_lower"]-.463,retained_original_K=capdata["max_intrinsic_curvature"],
@@ -65,7 +74,7 @@ def main():
     placed.WIDTH=placed.mod("3f95_short_arc_length_column")
     derivative=gentle.cut_column.right_cut_derivative
     o.out.mkdir(parents=True,exist_ok=False)
-    proj.emit("four_variable_complete_gentle_inlet",old_metric=prev.TARGET,warm_sha=prev.FIXED,
+    proj.emit("four_variable_complete_gentle_inlet",old_metric=warm_target,warm_sha=sha(packet),historical_warm_match=historical,
         warm_coefficients=design.arrsha(x),cap_certificate=sha(o.cap_box),box=box,
         selected=d,real_native_columns=placed.native_checks(ports,d,prior,x,derivative))
     for space in ((24,14),(48,22)):
