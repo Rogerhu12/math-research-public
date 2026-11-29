@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-balanced-four-first-3816-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-C175-fields-first-3817-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；三邻γ/n0-μQ、单半C175待全χ域保。[2+2平衡完整4原及全部t常数域FIRST](notes/2026-11-29-essential-four-unique-two-pair-balanced-four-originals-entire-parameter-first-8542-input.md)登记数学0，固定四源/原二次权关系/旧W0目标，泛域实际末分母全因子原重数、每整域原ordinary返回，120s/1GiB/135；只α+β=S=0。211全位置31/15jet与算子桥继续。
+1. rankH4余211/1⁴；三邻γ/n0-μQ、211整位置31/15jet保。2+2平衡四原/全部t域3816已发；[新C175全整χ域FIRST](notes/2026-11-29-unique-half-C175-whole-chi-fields-five-originals-first-8542-input.md)数学0/120s/1GiB/135，已知4列仅定义输入，全因子原重数及每整域全部20原列，1或字面S⁴，七原ordinary后才闭；不选Θ根/不逆Θ范数，原厚度全保。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

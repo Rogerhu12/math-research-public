@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **FIRST已登记／新175次覆盖的全部整χ域与完整Θ四次五原列** — [2026-11-29-unique-half-C175-whole-chi-fields-five-originals-first-8542-input.md](notes/2026-11-29-unique-half-C175-whole-chi-fields-five-originals-first-8542-input.md)：旧成功的固定A0四列仅重建必要参数；首次所有QQ因子原重数，每完整χ域形成20列后固定1/S⁴并七原ordinary返回；120s/1GiB/135，数学0；全局乘法DAG保厚度，不预称闭。
+
 - **FIRST已登记／2+2平衡完整四原和全部t常数域** — [2026-11-29-essential-four-unique-two-pair-balanced-four-originals-entire-parameter-first-8542-input.md](notes/2026-11-29-essential-four-unique-two-pair-balanced-four-originals-entire-parameter-first-8542-input.md)：原两组r二次关系偶奇俱保，FA0/FA1/FB0/FB1全成后固定Euclid；目标1或字面W0正幂，实际末分母完整因子和原重数、每整域四原普通回返；120s/1GiB/135，数学0，未预称闭。
 
 - **纯证明／最后四个真实物理jet及完整十五jet梯度理想** — [R150-appendix-unit211-simple-B-last-four-physical-jets-and-complete-fifteen-jet-gradient-ideal.md](results/R150-appendix-unit211-simple-B-last-four-physical-jets-and-complete-fifteen-jet-gradient-ideal.md)：显示P4/5/6与N3全ε误差及U原尺度；同一Wronskian恢复两mixedN；原节点/mean后8个Z与7个B条件普通等价全16+11梯度，剩余P二次/N常数以24·120·720·6h0³n0旧单位三角返回；无穷远、nil全保，非排空结论。

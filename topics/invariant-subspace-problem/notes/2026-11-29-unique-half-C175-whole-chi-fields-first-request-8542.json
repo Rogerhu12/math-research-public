@@ -1,0 +1,30 @@
+{
+  "number": 3817,
+  "session": "Astra-ISP-8542378f-20261127",
+  "invocation": "ISP-8542-20261129-unique-half-C175-whole-chi-fields-3817-first",
+  "mathematicalAttempt": 1,
+  "mathematicalInvocationsBeforeRegistration": 0,
+  "sourceBlob": "f1a31c8ff3e64d6078a54ea488918351f9b59293",
+  "sourceBytes": 21492,
+  "sourceSha256": "ffe8bd8c93248a12104666eb26d1c3380600a5e64e1214f9d2ae58348f922b6f",
+  "inputBlob": "1791efa3166ba6e5bfd6b797b31a25b25f9e25c7",
+  "inputBytes": 10290,
+  "inputSha256": "07e8b1aa70bbabb23e4f15feaf9d3f65e3cd4538e47aee9514ecd5b81ca43e3d",
+  "innerSeconds": 120,
+  "addressSpaceBytes": 1073741824,
+  "outerSeconds": 135,
+  "python": "3.12.14",
+  "pythonFlint": "0.9.0",
+  "inputCoverDegree": 175,
+  "inputCoverSha256": "709a406d232a052e68d6e856f98fa657264258aa0b1ad1c71e5bf95180f5743d",
+  "inputDefinition": "known fixed first four A0 columns only; no old twenty-column generic search and no old expanded certificate",
+  "factorOrder": "degree then ascending rational coefficient strings",
+  "wholeThetaAlgebraDimension": 4,
+  "allColumnsBeforeEachMembership": 20,
+  "targets": [
+    "one",
+    "literalOldUnitProductPower4"
+  ],
+  "fixedEnd": "all QQ factors with original multiplicities; each whole chi field and entire theta quartic; complete six original sources plus chi factor ordinary literal old unit return",
+  "rawOutputsTemporaryOnly": true
+}
