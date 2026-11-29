@@ -25,3 +25,7 @@
 ### R295§23：十六个真实17环面轨平均的完整非零标量
 
 ρ₁₃与μ₆生成真实18元范数一环面；每个完整壳C_kS=κ_kS，稳定17整格给κ_k≡1，全部κ在K(ζ₁₇)成真实共轭。壳内三个μ₆小轨仍不能逐一消去。 [同编号全文](../results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。
+
+### R295§24：四个真实Hermitian类及两类精确非零支撑
+
+真实整格det17经最短基与完整相位归到四类，分别有实际1/13/7/13参考；原S与g的2因子线精确相同。积类和H₃恒零，H₂/H₄恰承载固定共同非零模长A₀，13位单位。 [同编号全文](../results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。

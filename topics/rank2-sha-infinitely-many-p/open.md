@@ -194,3 +194,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R1078§6：单槽旋转的完整辅助除子与十二盘Fourier矩阵
 
 任意CRT旋转的Σ_n辅助项逐项保留，全部i mod(p−1)有精确叉积矩阵；四层仅三支撑不减少研究p角的行数。原负支只支付i=0的一行。 [同编号全文](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
+
+### R295§24：四个真实Hermitian类及两类精确非零支撑
+
+真实整格det17经最短基与完整相位归到四类，分别有实际1/13/7/13参考；原S与g的2因子线精确相同。积类和H₃恒零，H₂/H₄恰承载固定共同非零模长A₀，13位单位。 [同编号全文](results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。
