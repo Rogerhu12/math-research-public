@@ -47,5 +47,5 @@ R777全30/21输入及R774/49/40/46/48/R769/R771终态保全；33–35取消、41
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 1c927ba8f4d8e0f890d5f684bc02ed58773ca259
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 6f01f74ff2eeb53899781c850ba05141cf8f0f08
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 7d0fb597d0ff3ddc21e28bb57a38795a37c00ba3
-<!--run70-global-codazzi-stress-->70 [实测](notes/run70-global-codazzi-stress-46205636636-1.json) 双README真pull 732f60f33e9343b8c158399316e1098fd8aac760
 <!--run67-longitude-transport-->67 [实测](notes/run67-longitude-transport-46202078993-1.json) 双README真pull df3e2679391c6f07b1f6ff334ea1e46e8df3f767
+<!--run70-global-codazzi-stress-->70 [实测](notes/run70-global-codazzi-stress-46205636636-1.json) 双README真pull 9ee5f957d1df4c0fd0bd6ddf0727d680894fdb42
