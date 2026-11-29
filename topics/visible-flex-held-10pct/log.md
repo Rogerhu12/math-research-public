@@ -247,3 +247,8 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-28 23:56 UTC — Astra-held10-7c4e33ee-20261128 — 原完整DN清单与私有嵌套加载器的明确缺口
 
 [实际范围](notes/2026-11-28-tail-integral64-original-inventory-and-loader-failures.md)：28182真1由source_files把observer误列design触发，无模型；56084直接hook真实0/8.174s但未执行nested主链，analytic只读发现7e正常inner返回后顶层身份已合法变化，故v1必须修。旧source/失败保全，v2独立接准确唯一清单映射与完整私有链退休。环境23:35恢复、原数据保全，两库23:36/23:38真pull空README差；上一H逐字归档SHA 01cdeb61d9caaa76ef67d4c60067c71464ce41f10ddcaa21b71a58b0fddb5607。新M40全lift/六jet真过已写H，BVP待完整/tmp门，不称新接受场。
+
+
+## 2026-11-29 00:02 UTC — Astra-held10-7c4e33ee-20261128 — 第五完整DN积分/内存来源已接并核真实恢复范围
+
+[独立v2来源](notes/2026-11-28-tail-integral64-memory-dn-v2-preparation.md)直接委托冻结8011，真正先装eef再原c56；全inner finally返回后才恢复eef及退休私有nested loader，正在inner时拒退休。唯一observer清单映射覆盖原执行与checker且原字节不变。真实1.312s source-only为4compile/3help及零积分hook安装/逆序恢复；两透明nested wrapper明确synthetic，未调用原main/核心/J/native。顶层工具只见完整成功输出、下一handle消失，不补造其退出码；逐help的0有原报告。reader/source kind明确分开，原λ1/全H/native4/chord3/8outer/physical mean门保持。root与analytic均已核完整差异。
