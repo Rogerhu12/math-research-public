@@ -890,7 +890,13 @@ def capture_ten_capacity_references(repo,item,head,when):
         if (tracked.get(path)!=("100644",c["git_blob_sha"])
                 or file_at(repo,prepared["public_main"],path)!=c["git_blob_sha"]):
             raise ValueError("candidate current/history identity changed: "+path)
-        raw=identity(call(repo,"cat-file","blob",c["git_blob_sha"]).stdout,c)
+        # This is an already tracked local Git object, not a connector/API text source.
+        # Keep source()/identity() under 100KB; the repository file limit applies here.
+        raw=call(repo,"cat-file","blob",c["git_blob_sha"]).stdout
+        if (not 0<c["bytes"]<5000000 or len(raw)!=c["bytes"]
+                or sha(raw)!=c["sha256"] or gitsha(raw)!=c["git_blob_sha"]):
+            raise ValueError("complete local candidate identity mismatch: "+path)
+        raw.decode("utf8")
         row=dict(c)
         if c["kind"]=="whitespace-only-review":
             after=json_tokens_unchanged(raw)
