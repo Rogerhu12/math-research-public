@@ -183,3 +183,5 @@ CHR/PH2/PH2W/MGC2/KNJ/MIXQ/CS2真实tail/metric/cap D²、两mean/span及tinyhei
 **R150-LAURENT**：闭面A+tB+t^-1C全部period若在开区间成立则B=C=0，完整证据封掉这条新构造；障碍不算最终完成。
 
 **R150-MEAN-ENTRY**：实际positive mean的完整三源/根/端/跳及w'/w=4βSmean量化首发，等待实际；原外mean无限列保。
+
+**R150-NCAUCHY**：已得整个[0,r*]真实全频非线性解及同metric腰形连续族；raw严格段<6.2e−6、全段<.016，真root输出尚未与正侧/phase/world匹配。

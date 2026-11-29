@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 12:07:14 UTC。
+维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 12:07:26 UTC。
 **总任务未完成，继续推进，不等用户回复。**
 
 ## 规则、接手与环境
 
-终端恢复后已用partial clone、必要小文本sparse检出，公开pull/规则已读 c19f2ae9376e1ac1402583a1f68b17a49b2f1e76；根/topic blob分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库pull/根已读 52446a09bacea13a795db3db7eaa38ec8a77e5d3，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
+终端恢复后已用partial clone、必要小文本sparse检出，公开pull/规则已读 47ea779a9ddd588e28c02fb947a7b3b4967b0f79；根/topic blob分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库pull/根已读 52446a09bacea13a795db3db7eaa38ec8a77e5d3，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
 每次pull（至少每小时）核两库根及topic规则、只读差异。子代理全部显式gpt-6.2-astra/ultra。新结论有完整证明才进results，逐条推送，禁止force；非快进立即rebase再推。终端不可用时按根#8只传<100KB完整小文本，以新父树非强制快进直至成功。
 此前私库索引/稀疏操作137且系统executor不可用，已以GitHub小文本持续推进。11:22 UTC系统恢复后重新partial clone，仅检出必要小文本，恢复终端git；共享磁盘紧张，不下载可再生大载体。详见[接手与TC三段续算](notes/2026-11-29-takeover-and-TCF-three-gaps.md)。不公布令牌，不上传可再算大数据。topic≤200000000B、H<10KB/open<30KB/Markdown<100KB；原不可重跑目标及全部旧false/unknown保持。
 
@@ -53,3 +53,5 @@ Zdef6a71cb8109b095cd242823d181e7c1ef525355b9b90bf8c59f88668b68231d04。
 - **R150-LAURENT已证明**：[三项Laurent闭二形刚性](results/R150-supplement-closed-laurent-second-form-rigidity.md)：真closed period解析延拓+完整nullity测地线+内直径矛盾，A+tB+t^-1C必常族；已转其他输入。
 
 - **R150-MEAN-ENTRY**：首次实际正区mean三源/真root/terminal/跳列及signed Liouville权；原旧ac1全域mean不重跑，≥33体积mean只有小δ、≥97体积0，外mean无限列仍保。
+
+- **R150-NCAUCHY已证明**：[整负核真实全频Cauchy族](results/R150-nonlinear-exact-full-negative-Codazzi-family-from-the-waist.md)：固定η0/ν*，腰u=0,m=−a0，真实方程到r*；严格段raw误差<6.2e−6、全负核<.016，v<−.073。根端/phase/正侧仍须真正匹配，.016不够几何。

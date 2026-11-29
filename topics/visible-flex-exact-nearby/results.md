@@ -47,3 +47,5 @@
 - [R150-MSRC：帽匹配trial的全普通与强体源](results/R150-nonlinear-strong-source-for-the-cap-matched-collar-trial.md)：完整角导、Poisson lift及两实际源范数，保mean。
 
 - [R150-LAURENT：闭面三项实Laurent二形族刚性](results/R150-supplement-closed-laurent-second-form-rigidity.md)：全period延拓与nullity完备证明；仅排除新构造。
+
+- [R150-NCAUCHY：从真腰到真转点的整负核非线性解](results/R150-nonlinear-exact-full-negative-Codazzi-family-from-the-waist.md)：全频、真实腰/mean与同metric连续族；根端等匹配继续。
