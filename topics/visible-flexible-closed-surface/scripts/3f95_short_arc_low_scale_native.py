@@ -137,6 +137,9 @@ def main():
     p.add_argument("--keep-per-scale",type=int,default=2)
     p.add_argument("--fine-candidates",type=int,default=8)
     p.add_argument("--solve",type=int,default=0,help="Try this many independent actual native homotopies")
+    p.add_argument("--nested-design",action="store_true",help="Use nested physical spaces with future geometry coverage in each true continuation")
+    p.add_argument("--exclude-physical",type=float,nargs=4,action="append",default=[],metavar=("CUT","SCALE","HEIGHT","LENGTH"),
+                   help="Skip a previously tested physical placement to within 1e-8 in every scalar")
     p.add_argument("--all-selected",action="store_true",help="Finish all selected starts even after a feasible completion")
     p.add_argument("--homotopy-steps",type=int,default=14);p.add_argument("--design-steps",type=int,default=28)
     p.add_argument("--fixed-steps",type=int,default=30);p.add_argument("--peak-steps",type=int,default=18)
@@ -171,7 +174,9 @@ def main():
         lengths=[v for i,v in enumerate(options) if i==0 or v-options[i-1]>1e-9]
         for L in lengths:
             row=observe_family(family,item,ends,float(L),*grids(False))
-            if row is not None:coarse.append(row)
+            if row is not None and not any(np.max(np.abs(np.subtract(row["physical"],old)))<=1e-8
+                                           for old in a.exclude_physical):
+                coarse.append(row)
     if not coarse:raise ArithmeticError("No admissible true source/receiver alignment")
     # Reserve one genuinely lowest-scale representative in the fine set.
     best=sorted(coarse,key=order)
@@ -190,7 +195,7 @@ def main():
         if q is not None:fine.append(q)
     fine.sort(key=order)
     if not fine:raise ArithmeticError("No finite independent inlet observation")
-    report=dict(schema="real-gentle-to-low-R21-native-five-physical-screen-v1",
+    report=dict(excluded_previous_physical=a.exclude_physical,nested_design=a.nested_design,schema="real-gentle-to-low-R21-native-five-physical-screen-v1",
         source_sha=arc.hashfile(Path(__file__)),donor_sha=family.original.payload_sha,
         cap_sha=arc.hashfile(a.cap_box),native_sha=arc.hashfile(HERE/"3f95_short_arc_native_homotopy.py"),
         original_data_sha=arc.hashfile(a.data),endpoint_sha=arc.hashfile(a.endpoint_cache) if a.endpoint_cache else None,
@@ -206,6 +211,7 @@ def main():
         cmd=[sys.executable,"-u",str(HERE/"3f95_short_arc_native_homotopy.py"),"--physical",
              ",".join(map(repr,r["physical"])),"--incoming-cut",str(r["source_cut"]),
              "--rotation",str(r["phase"]),"--out",str(a.out/f"native-{j:02}")]
+        if a.nested_design:cmd.append("--nested-design")
         for k in ("manifest","data","early","cap_box","endpoint_report","endpoint_cache","parent_cache","parent_report",
                   "homotopy_steps","design_steps","fixed_steps","peak_steps"):
             value=getattr(a,k)
