@@ -143,3 +143,7 @@
 ## R898 — 退化负曲率口的实际 C² 唯一性与全肩帽障碍
 
 [完整证明](R898-degenerate-hyperbolic-Cauchy-uniqueness-forces-the-scaled-fan-through-the-entire-R897-shoulder.md)12971B/Gitcf322c5bfddd93c2f735e1198147a9bfc1adc8a4。对真实K=−u²A、非零角曲率，用横向geodesic与partial Legendre把实际C²系数化为C¹、Levi项O(u)；能量E′≤(2/u+C)E和同二jet的o(ε²)关闭零端。真实竞争者特征锥逐段贯通全L，fan末jet迫真cap母线<.0048但原域>.03。排R897指定平中央的精确C²完成；不排仅1e−6幅度控制，不将材路必要条件误作充分。
+
+## R899 / prepared106 — 真非平行中央与全部预设子集
+
+[完整证明](R899-a-genuinely-nonparallel-periodic-rectifying-middle-with-a-fixed-grip-complete-signed-balls-and-all-material-path-bounds.md)17725B/Git9545005ccc2742182f4a5aef74078754f98bf156；[全prepared交付](../computations/run106-nonparallel-middle-and-long-shoulders-delivery.json)82405B/Gitdf4f5f4510de3296d0b22a02be1cb2516099330d。真η=.025λsinπP的完整空间frame/implicit两jet/period、开放grip/held、middle及两真帽全部±2.025法球与所有原材路付。未知两肩未闭；R903进一步给真实Cauchy阻碍。十一科学/60报告84网完整保存，request78381B/9c5fdfbf7b9e4810afad02fe816aca3c91e8dd6f，workflow4722B只在prepared-workflows，未安装或启动。三旧物理草稿及原未启源控全身份保，不给有限1e−6反证。
