@@ -4,7 +4,7 @@
 
 ## 1. 授权、规则与目标
 
-- 最近实际pull后双README已读锚 `d1e95be4b5d9aeb8f567c480a28ab1feb41c532f`（2026-11-29 03:01 UTC）。
+- 最近实际pull后双README已读锚 `74a401da676fe896e4b67e9c673ae995c37a7a29`（2026-11-29 03:01 UTC）。
 - 私库02:26:10真pull已读7deab7da19f2705820e13f7c02496403f77cfbd5，双README空diff、QUEUE仍本会话/2026-11-29进行中；最迟03:26 UTC再pull。
 - 每结论单推；每push前pull/rebase核根/课题README，只读变化立即执行并记锚；两库至少每小时pull；NFF立即循环直至成功，不force。PAT仅CLI。H<10KB/单MD<100KB/课题<200MB。§15科学证书数组不进Git/Release；§12不增审批/重复门；§16新agent显式gpt-6.2-astra/ultra/forknone。已见API403不换端点规避，CLI Git正常。
 - 完成：同一完整g/参数/t域的连通闭C²嵌入连续族；D=diamF0，H含内点/径≥.2D/逐点固定，整像δhold≥.1D不对齐，全E3 δE>0，全时reach≥.03D，全域全时metric≤1e−6；空间/频率/时间精化到机器或求解容差，多t小网格、严格存在差距，再提高比例。δhold和δE可在不同t见证；λ<1/有限pair/条件预算不算完成。
@@ -13,7 +13,7 @@
 
 普通根 `ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129`，0700/ext4/dev65056，owner af689fae…。唯一c工具30122于02:47:45.294403实际Popen，PID/PGID/SID5/start_ticks3478689；command `ROOT/M40-f953-ext4-one-shot-RHS-preparation-20261129-c/actual-command.json` SHA8860176e…/48476B/115实际绑定；launcher5eb7bd5d…仅原e977六控制身份常量替换。数值根 `M40-f953-ext4-one-shot-RHS-recovery-20261129-c`，observer同前缀`observer`。先83287 metadata真0/2.38024s，原71科学源/完整状态/迁移门过，无模型或矩阵读取。实际新门RAM4983812096≥2229690292、盘18648608768≥1637998592；每新J仍完整动态预算，无页/逻辑RAM抵扣。
 
-原1537点完整initial-domain真实返回22.54206s/maxrhs14.668825252089963；02:48:10.464839才arm，.619229首完整solver RHS真hit。同实例、t/Y/p的dtype/shape/strides/全Cbytes及约69027880B完整模型状态匹配；仅一次，独立可写F副本/entry消费，不伪增物理calls，后继RHS/BC/J原调用。完整F NPZ2f68a79b…/1488076B；Cbytes5e961276…。同自然返回零额外模型捕获全40列复数积分表，JSON31e21528…/NPZa6809f75…；误差尚需独立证。
+原1537点完整initial-domain真实返回22.54206s/maxrhs14.668825252089963；02:48:10.464839才arm，.619229首完整solver RHS真hit。同实例、t/Y/p的dtype/shape/strides/全Cbytes及约69027880B完整模型状态匹配；仅一次，独立可写F副本/entry消费，不伪增物理calls，后继RHS/BC/J原调用。完整F NPZ2f68a79b…/1488076B；Cbytes5e961276…。[同自然返回零额外模型捕获入口](notes/2026-11-29-analytic-original-material-integral-tables-capture-preparation.md)实际捕获全40列复数积分表，JSON31e21528…/NPZa6809f75…；误差尚需独立证。
 
 首preJ实际同x/y/p/pscale/h及71来源真核，186017维/49441823有效项三数组SHA/finite/zero-free真过，才消费原完整CSR；旧prune一次，后继新J仍原装配。首factor elapsed128.844808s/solve133.627873s，normwise5.468729378304105e−20、componentwise1、refinement2；非绝对残差。factor780829940B，首观测HWM1741148KiB，solve后实际trim RSS139689984/Anon119930880，不冒最终峰。
 

@@ -1,0 +1,32 @@
+{
+  "schema": "original_material_integral_tables_optional_capture_preparation_v1",
+  "source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/capture_actual_material_integral_tables.py",
+    "sha256": "fa8b5b199549596bf1278c886e455bdbc6e8e8e3134fa9242a0f7e4a7fc9a949",
+    "bytes": 9122
+  },
+  "note": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-29-analytic-original-material-integral-tables-capture-preparation.md",
+    "sha256": "b915480d828115cbdaaee24dea1392c2ffe5139c1f459ecdefbe8158f3d477d0",
+    "bytes": 5136
+  },
+  "actual_validation": {
+    "tool_chunk": "ae404d",
+    "actual_exit_code": 0,
+    "wall_time_seconds": 0.579064952,
+    "source_compile": true,
+    "describe": true
+  },
+  "API": "capture_actual_material_tables(core, output, context_refs=immutable_actual_refs)",
+  "bound_original_capture_helper": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/actual_binary_gauss12_rule.py",
+    "sha256": "db07ca7878830cf2259dbf2859a3ea47b6808210f3dc4140f0b231d0f3df8287",
+    "bytes": 19151
+  },
+  "actual_instance_captured": false,
+  "actual_array_data_captured": false,
+  "original_core_or_model_calls": 0,
+  "original_science_or_old_observer_modified": false,
+  "metadata_failures_are_not_solver_gates": true,
+  "public_complete_scientific_arrays_stored": false
+}
