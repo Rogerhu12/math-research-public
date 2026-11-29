@@ -546,3 +546,7 @@ R765[原23步及精确缩放接续](notes/2026-11-29-r765-original-paid23-and-ex
 ## 2026-11-29 02:10:17 UTC｜R799 natural paid79 and all original columns before the next 190th
 
 R799[原79步及完整列190续点](notes/2026-11-29-r799-natural-paid79-and-exact-complete-column190.md)：90783原单位/27496列/79谱、934q1cdadb36…及原费用全保；独立eta=.3247178275621999、曲率51.5036仍失败。next仅s2_i14列190，原[30,35,48]/2400秒不变；完整原ZIP及每件SHA两审，77旧绑定+2新行政源先推，真实请求最后发。
+
+## 2026-11-29 02:12:26 UTC｜R815 complete true turning-circle traces and signed angular return
+
+R815[真转型纬的整角迹](results/R815-true-two-sided-Tricomi-traces-and-monotone-angular-return.md)两审：真Darbox解型集是原K=0；负腔两真实Cauchy迹强收敛，正腔DtN:H^(1/3)→H^(-1/3)且商常数后强制。移动两端的真共动角抵消边项，负腔逐物质角返回参导严格有号；仍未求完整全域近零逆或非零中央解。

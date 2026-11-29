@@ -111,3 +111,5 @@ R814[真正向材料规范](results/R814-positive-gauge-two-cap-phase-and-comple
 R765[原23步及精确缩放接续](notes/2026-11-29-r765-original-paid23-and-exact-tsqr-scale.md)：原27.914GB全档、16079成员/16514 saved+1历史failed、首代465件和两完整外donor全部保。原28增广J/27谱、1832q20623ff9…；下一只付phase.02的tsqr_scale。原46科学/71绑定/1800秒不变，两审后先推源，再最后推请求。
 
 R799[原79步及完整列190续点](notes/2026-11-29-r799-natural-paid79-and-exact-complete-column190.md)：90783原单位/27496列/79谱、934q1cdadb36…及原费用全保；独立eta=.3247178275621999、曲率51.5036仍失败。next仅s2_i14列190，原[30,35,48]/2400秒不变；完整原ZIP及每件SHA两审，77旧绑定+2新行政源先推，真实请求最后发。
+
+R815[真转型纬的整角迹](results/R815-true-two-sided-Tricomi-traces-and-monotone-angular-return.md)两审：真Darbox解型集是原K=0；负腔两真实Cauchy迹强收敛，正腔DtN:H^(1/3)→H^(-1/3)且商常数后强制。移动两端的真共动角抵消边项，负腔逐物质角返回参导严格有号；仍未求完整全域近零逆或非零中央解。
