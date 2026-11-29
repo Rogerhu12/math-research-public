@@ -45,3 +45,7 @@
 ### R295§28：两个活类全部外素取向的精确算术角色
 
 真实目标格迹、完整2/17升举及横截Lefschetz给全部相位：x边为χ₋₄或χ₋₂，y边再乘ψ₀/ψ₁₇。公δ分支与v₂D=2的交换均保，留下包的总外分母仍待估计。 [同编号全文](../results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。
+
+### R295§29：按真实最短线范数与导子内共同理想校正完整标记
+
+所有共同N轴及全吞轴有显式范数一校正C，双轴同余与固定线性因子高度均付。双侧单位的完整包总e为零，x外素仅唯一负二次角色奇指数可能留下；仍须跨范数求和及处理非实y角色。 [同编号全文](../results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。

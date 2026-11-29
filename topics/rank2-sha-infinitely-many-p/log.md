@@ -533,3 +533,15 @@ R1078 section 10 非FF后立即实际pull --rebase：公共已读f1d8c199ed18ddf
 根逐式核完整除点、真实群环、物理普通嵌入和全部进位；新N12明确点上Frob为[π]，不以局部标量β替换。原稿SHA 1849f8becd2fcd2c69a2df1b88c06f6047923d8102d447342acd8c7ac6da92a7。同编号续登；没有把非定量非零或有限Tate角作为usual全Sha结论。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
 
 R1078 section 12 非FF后立即实际pull --rebase：公共已读6a6be4352f17f6abac5246f0c8e5df0c8ebd58ad（2026-11-29 04:45:43 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 04:51:01 UTC：R295§29：按真实最短线范数与导子内共同理想校正完整标记
+
+根逐式核真实Hermitian两列、完整ℓ投影、2/17的实际升举和各Gauss分支；Kondyrev Thm3.1已由根实开核假设。原稿SHA 9ad395322045b3f0898c229ff538636ba1906c8fae6fff7c2e65c11e322c4610。保持原13锚及短坐标全部费用，未以消包数替代所需总高度。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R295 section 29 非FF后立即实际pull --rebase：公共已读f70e2e0fb2c7f050ffb8b9de84ab4904a7d3ada1（2026-11-29 04:51:14 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R295 section 29 非FF后立即实际pull --rebase：公共已读093cfc2006e0e7795ed8bb4b989a07002f1c34f8（2026-11-29 04:51:30 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R295 section 29 非FF后立即实际pull --rebase：公共已读0aa08a0bfa7608727c1104bf40099138e5345118（2026-11-29 04:51:45 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R295 section 29 非FF后立即实际pull --rebase：公共已读4892d360d3e4897d9c7d4d5cbb242f31aacde9b2（2026-11-29 04:51:58 UTC），根/本题README diff为空；更新本次未发布提交并重推。

@@ -294,3 +294,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R1078§12：真实双Tate权差、移动Miller切向与整局部移权
 
 原乘积与Hilbert杯确差两阶；真实移动y槽的相对K₂切向和二阶极留数实现固定−4M，整exp(pL log)支付当地两权。零厚符号p可除、未移动近似全推前为零，故须保真正深移动闭纤维。 [同编号全文](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
+
+### R295§29：按真实最短线范数与导子内共同理想校正完整标记
+
+所有共同N轴及全吞轴有显式范数一校正C，双轴同余与固定线性因子高度均付。双侧单位的完整包总e为零，x外素仅唯一负二次角色奇指数可能留下；仍须跨范数求和及处理非实y角色。 [同编号全文](results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。
