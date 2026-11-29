@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-two-half-CD-3625-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-two-half-C4-3630-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴，degree2闭；三邻m≠0余K4/单缺边两轨道，AB0的γc、AD0的全mean/J与b−cunit保。新[四邻两半权完整mean与CDunit](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-two-half-weights-four-mean-normal-form-and-half-pair-edge-unit.md)逐项给E↔M/T/Y/Q，保所有cross零边；CD0在ρ²=Δ上代入全部原Pi/Ni，由Zi/Fi和τU=m给R6、HE5，H真付款后固定QQ11阶adj返1。CD与η现unit，仅m≠0；两半权二阶自极头3605保，一般余图及全部物理仍开。
+1. rankH4余211/1⁴，degree2闭；三邻m≠0余K4/单缺边两轨道，AB0的γc、AD0四mean/J与b−cunit保。四邻两半权3625全mean与CD/ηunit保；新[真实C4中心普通返回](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-two-half-weights-original-four-cycle-center-exclusion.md)由η=−ax给Z=±x/2两互素整分量，完整Pi/Ni表同点加权值1与原τU=m给1/2，显示八H/C单位式返1。η+ax现unit，仅m≠0；不移用旧四总点triangle-free结论，一般参数/全物理仍开。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

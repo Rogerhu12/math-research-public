@@ -1,0 +1,10 @@
+{
+  "kind": "own-clean-already-pushed-checkout-relocation-after-workspace-ENOSPC",
+  "utc": "2026-11-29T15:01:29.855360+00:00",
+  "head": "69a9aecfd853c26724384414ad907d0d7b3168d8",
+  "source": "/workspace/scratch/8542378f2b73/public-persistent-1437",
+  "destination": "/tmp/isp-8542-git-storage-20261129/public-persistent-1501",
+  "reason": "workspace volume had 2.2 MiB available; only this sessions clean 30 MiB checkout moved",
+  "mathematicalExecution": false,
+  "allProofManuscriptsRetainedInStaging": true
+}
