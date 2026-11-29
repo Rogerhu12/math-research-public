@@ -1,0 +1,384 @@
+{
+  "kind": "one-complete-native-original-return",
+  "execution": {
+    "invocation": "affine-D-negative-half-nine-first-3781-8542",
+    "kind": "unique-native-stdlib-first-invocation",
+    "publishedCommit": "685d0048fe4299a9801e9a5d2ebf24b5cda866ee",
+    "sourceSha256": "8e2f52e2662d34ae3d3f7173a0319032a1d5447aebdbe5b3c3792a0c336e1ef9",
+    "sourceBytes": 21647,
+    "inputSha256": "c45e1ca372c894926dda18584169a06f414e31b97b7dfc6d82c856184da2f6c8",
+    "inputBytes": 8829,
+    "python": "3.12.14",
+    "dependencies": "standard-library-only",
+    "innerWallLimitSeconds": 120,
+    "addressSpaceLimitBytes": 1073741824,
+    "outerWallLimitSeconds": 135,
+    "attempt": 1,
+    "rawOutputsTemporaryOnly": true,
+    "startUTC": "2026-11-29T18:01:52.477509+00:00",
+    "endUTC": "2026-11-29T18:01:58.222519+00:00",
+    "elapsedSeconds": 5.744851702998858,
+    "returncode": 0,
+    "externalTimeout": false,
+    "peakRSSKiB": 16768,
+    "stdoutBytes": 7411,
+    "stdoutSha256": "8b3484b24dc10c0ce663b84afe0fe139a801427d431de67694328fa006e6a616",
+    "stderrBytes": 0,
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "noRestart": true,
+    "unreturnedWorkFrozen": true
+  },
+  "stages": [
+    {
+      "stage": "ALL_NINE_ORIGINAL_SOURCES_READY",
+      "seconds": 5.617840267994325,
+      "version": "8542-affine-D-negative-half-nine-original-sources-v1",
+      "source_count": 9,
+      "sources": [
+        {
+          "name": "actual_mean_constant",
+          "num_degree": 17,
+          "den_degree": 17,
+          "num_terms": 18,
+          "den_terms": 18,
+          "num_sha256": "964652f46f83cccb2a205f5fa0bb9c9037cada1f781d6c847d256992f9a4f816",
+          "den_sha256": "e4614edbb9cd3528bdf4f041d6229fd7a7493643e2ca99a46d0abd0fed44096b",
+          "paid_divisor_degrees": [
+            5,
+            5,
+            4,
+            3
+          ]
+        },
+        {
+          "name": "actual_mean_v",
+          "num_degree": 17,
+          "den_degree": 17,
+          "num_terms": 18,
+          "den_terms": 18,
+          "num_sha256": "4ac04b2f306619c0323ff96254eec94d51bb18e77793b345f7ed63c4bbdfd067",
+          "den_sha256": "e4614edbb9cd3528bdf4f041d6229fd7a7493643e2ca99a46d0abd0fed44096b",
+          "paid_divisor_degrees": [
+            5,
+            5,
+            4,
+            3
+          ]
+        },
+        {
+          "name": "actual_mean_e",
+          "num_degree": 16,
+          "den_degree": 16,
+          "num_terms": 17,
+          "den_terms": 17,
+          "num_sha256": "af88cfc933e61e827de7f9369823506bfc955d5b5379ea7410a8f4c81158751e",
+          "den_sha256": "4bcee58153f2d4f2b9508130c99f06e98a6e0b42f57bd17a91ad8b4d4dc84e50",
+          "paid_divisor_degrees": [
+            5,
+            5,
+            3,
+            3
+          ]
+        },
+        {
+          "name": "actual_H_constant",
+          "num_degree": 23,
+          "den_degree": 21,
+          "num_terms": 24,
+          "den_terms": 22,
+          "num_sha256": "97adc775de82e69c26c05211c493ee2d532e7fcf7d3c0f0d5f26c693682843fe",
+          "den_sha256": "3deb810c9526a55d037da59afe9510bea31b244a0082248aaa415064340aad1f",
+          "paid_divisor_degrees": [
+            5,
+            5,
+            4,
+            4,
+            3
+          ]
+        },
+        {
+          "name": "actual_H_v_minus_e",
+          "num_degree": 29,
+          "den_degree": 27,
+          "num_terms": 30,
+          "den_terms": 28,
+          "num_sha256": "95570599b377bf51257143850f6ac67fafff5cc205fc92803c5b0244f7a533e3",
+          "den_sha256": "c7245ee493d1f86e5255d9df712f78e532faa45661cf233acaf6ceebf6598757",
+          "paid_divisor_degrees": [
+            11,
+            5,
+            4,
+            4,
+            3
+          ]
+        },
+        {
+          "name": "actual_C_constant_minus_2z_Hv",
+          "num_degree": 33,
+          "den_degree": 31,
+          "num_terms": 34,
+          "den_terms": 32,
+          "num_sha256": "f5f108bb53e0666ddeaf2f3c37305474366658a7284e41183cbcd0a8177a3531",
+          "den_sha256": "8bc48743f5bc19aa38f41077023e568a38e571c9ef0f1a3f527365477630cae3",
+          "paid_divisor_degrees": [
+            6,
+            5,
+            5,
+            4,
+            4,
+            4,
+            3
+          ]
+        },
+        {
+          "name": "actual_C_v_minus_2(1-3z)_Hv",
+          "num_degree": 33,
+          "den_degree": 31,
+          "num_terms": 34,
+          "den_terms": 32,
+          "num_sha256": "388b42db7f09fadc23af6ca7b1cc383a8c69648dfd1490be60658b367556638b",
+          "den_sha256": "a48e5576c1dd44fb703c981d73da2ba214425761023072f7b7ed70741027c2c0",
+          "paid_divisor_degrees": [
+            6,
+            5,
+            5,
+            4,
+            4,
+            4,
+            3
+          ]
+        },
+        {
+          "name": "actual_C_e_minus_2(u+1)_Hv",
+          "num_degree": 38,
+          "den_degree": 36,
+          "num_terms": 39,
+          "den_terms": 37,
+          "num_sha256": "a90ea85dfd629784ff409c1fd97c8a7d219b6b15df7d6918b83a916b8d47ddda",
+          "den_sha256": "15f991867efec022ca5ba13d662f72d79d49833dde88fe658f6438093b3927bf",
+          "paid_divisor_degrees": [
+            12,
+            5,
+            5,
+            4,
+            4,
+            3,
+            3
+          ]
+        },
+        {
+          "name": "Phi_original_mean_combination",
+          "num_degree": 7,
+          "den_degree": 0,
+          "num_terms": 8,
+          "den_terms": 1,
+          "num_sha256": "0c0f9f789d8f6a900b3d01edeafb26e1432a6f8a037c476cb1d670870d7dd7c3",
+          "den_sha256": "5cc6a8a697bb6f2fcb468ef02cf2a76e9ad3f5da223682f1ca29288836ee66b3",
+          "paid_divisor_degrees": []
+        }
+      ],
+      "units": [
+        {
+          "name": "det_actual_internal_matrix",
+          "num_degree": 18,
+          "den_degree": 17,
+          "num_sha256": "b437c748841fcf1653bbbdba3c40cd0f2b4c8de2eb380f752f9d5594edb6b0ee",
+          "den_sha256": "e6d8a03a767db19bca26a39390bcbe5dd36f513b3c0b24dd06bf7652fc772c20",
+          "paid_divisor_degrees": [
+            11,
+            3,
+            3
+          ]
+        },
+        {
+          "name": "disc_actual_point_cubic",
+          "num_degree": 26,
+          "den_degree": 26,
+          "num_sha256": "ff9db9fe68a82041775456eef9d17009fc2e4a39e8b183184cc7408e6e731067",
+          "den_sha256": "bd62f0b2a21ce50a2da16ec08de71bea409c291d963adb1aa8e1fae4e02a80a3",
+          "paid_divisor_degrees": [
+            6,
+            6,
+            6,
+            6,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "actual_Nv_paid_by_Hv_and_m",
+          "num_degree": 29,
+          "den_degree": 27,
+          "num_sha256": "26b3f222ba5e3231e46e9064eaac779f3a4e47aeccb49f2cdf644bfdf21781a0",
+          "den_sha256": "c7245ee493d1f86e5255d9df712f78e532faa45661cf233acaf6ceebf6598757",
+          "paid_divisor_degrees": [
+            11,
+            5,
+            4,
+            4,
+            3
+          ]
+        }
+      ],
+      "phi_degree": 7,
+      "phi_actual_mean_lift_exact": true,
+      "paid_product_degree": 86,
+      "paid_product_sha256": "0dd43c89ff316159d20a31c52a88df28c4f93429d215d8335e5fe2f9ebeac50c"
+    },
+    {
+      "stage": "COMPLETE_JOINT_GCD_READY",
+      "seconds": 5.644690985995112,
+      "gcd_degree": 0,
+      "gcd_sha256": "5cc6a8a697bb6f2fcb468ef02cf2a76e9ad3f5da223682f1ca29288836ee66b3",
+      "paid_support_divisor_degrees": [],
+      "paid_support_complete": true
+    },
+    {
+      "status": "SUCCESS",
+      "version": "8542-affine-D-negative-half-nine-original-sources-v1",
+      "source_count": 9,
+      "source_order": [
+        "actual_mean_constant",
+        "actual_mean_v",
+        "actual_mean_e",
+        "actual_H_constant",
+        "actual_H_v_minus_e",
+        "actual_C_constant_minus_2z_Hv",
+        "actual_C_v_minus_2(1-3z)_Hv",
+        "actual_C_e_minus_2(u+1)_Hv",
+        "Phi_original_mean_combination"
+      ],
+      "gcd_degree": 0,
+      "gcd_sha256": "5cc6a8a697bb6f2fcb468ef02cf2a76e9ad3f5da223682f1ca29288836ee66b3",
+      "target": "fixed_paid_product_W_to_gcd_degree",
+      "target_exponent": 0,
+      "target_degree": 0,
+      "target_sha256": "5cc6a8a697bb6f2fcb468ef02cf2a76e9ad3f5da223682f1ca29288836ee66b3",
+      "ordinary_numerator_return_exact": true,
+      "same_original_rational_return_exact": true,
+      "all_denominators_paid": true,
+      "phi_actual_mean_lift_exact": true,
+      "eight_original_ordinary_return_exact": true,
+      "physical_target_degree": 0,
+      "physical_target_sha256": "2040fab26e83d2c067d5916e5617e7ec25df83cccf19a311e9eea3444cda47cf",
+      "physical_clearing_unit_degree": 0,
+      "physical_clearing_unit_sha256": "2040fab26e83d2c067d5916e5617e7ec25df83cccf19a311e9eea3444cda47cf",
+      "physical_eight_multipliers": [
+        {
+          "name": "actual_mean_constant",
+          "degree": 31,
+          "sha256": "2f8bd1d1ae2fe91b8637cd7591ea63b6180f025c981f68293fd4b6483a543249",
+          "zero": false
+        },
+        {
+          "name": "actual_mean_v",
+          "degree": 31,
+          "sha256": "c1eea10b2a14d44c38de9f21c292a43ef9914b6d57ac8b0213485a007edb1058",
+          "zero": false
+        },
+        {
+          "name": "actual_mean_e",
+          "degree": -1,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "zero": true
+        },
+        {
+          "name": "actual_H_constant",
+          "degree": 6,
+          "sha256": "723a63d0939b7de2bd26f7f767efcae3420c9b7265530fbf1e17bd64e8c007bf",
+          "zero": false
+        },
+        {
+          "name": "actual_H_v_minus_e",
+          "degree": -1,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "zero": true
+        },
+        {
+          "name": "actual_C_constant_minus_2z_Hv",
+          "degree": -1,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "zero": true
+        },
+        {
+          "name": "actual_C_v_minus_2(1-3z)_Hv",
+          "degree": -1,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "zero": true
+        },
+        {
+          "name": "actual_C_e_minus_2(u+1)_Hv",
+          "degree": -1,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "zero": true
+        }
+      ],
+      "multipliers": [
+        {
+          "name": "actual_mean_constant",
+          "degree": 31,
+          "sha256": "bf5a9bd3c04354d7e5bc4fbaa7e5c5068685ab8a2bec0002e58f4888e2dff1d0",
+          "zero": false
+        },
+        {
+          "name": "actual_mean_v",
+          "degree": 31,
+          "sha256": "4d22183503af54cfda945f87f800b5a1a0e73d57ae0c120c7af14a6c44ed7cbb",
+          "zero": false
+        },
+        {
+          "name": "actual_mean_e",
+          "degree": -1,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "zero": true
+        },
+        {
+          "name": "actual_H_constant",
+          "degree": 6,
+          "sha256": "38cfefa611dc4ed8647e4923c7c2a2d666e079ac32523c66f667a9cbcf696f72",
+          "zero": false
+        },
+        {
+          "name": "actual_H_v_minus_e",
+          "degree": -1,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "zero": true
+        },
+        {
+          "name": "actual_C_constant_minus_2z_Hv",
+          "degree": -1,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "zero": true
+        },
+        {
+          "name": "actual_C_v_minus_2(1-3z)_Hv",
+          "degree": -1,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "zero": true
+        },
+        {
+          "name": "actual_C_e_minus_2(u+1)_Hv",
+          "degree": -1,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "zero": true
+        },
+        {
+          "name": "Phi_original_mean_combination",
+          "degree": -1,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "zero": true
+        }
+      ],
+      "mathematical_retries": 0,
+      "seconds": 5.677996851998614,
+      "max_rss_kib": 16768
+    }
+  ],
+  "source": "2026-11-29-r150-affine-D-negative-half-nine-original-sources-first-8542.py",
+  "input": "2026-11-29-r150-affine-D-negative-half-nine-original-sources-first-8542-input.md",
+  "scope": "actual three-neighbor complete K4 affine D column with d=-1/2 and nonzero original m",
+  "mathematicalInvocationCount": 1,
+  "replayForbidden": true,
+  "rawStdoutAndCofactorArraysNotPublished": true,
+  "result": "all nine original tags formed; complete gcd 1; Phi actually returned to three means; all eight original numerator tags multiplied back to a nonzero rational constant; this entire special face is empty"
+}
