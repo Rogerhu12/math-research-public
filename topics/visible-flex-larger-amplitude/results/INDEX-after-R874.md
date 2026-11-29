@@ -411,3 +411,5 @@
 - [R963](R963-a-closed-characteristic-response-with-a-physical-common-first-order-offset.md)：固定物理common offset产生完整闭特征算子；真实六权dual与compact profile令其化为有一clamped核的加权二阶方程，Pöschl–Teller正交补实际谱隙157和两边界投影逆明确。只付有限quartic重分配，未据逆宣称固定ε全非线性成功。
 
 - [R964](R964-the-terminal-moving-face-alone-forces-normal-curvature-above-62.md)：R960末相a=.08真活动底面通过实际Gauss–Codazzi与C2有限K唯一性，强迫进入薄肩后单位法曲率>62；D0>.84所需reach容限<40，与该指定精确补面不相容。未推近似metric正底；后续换椭圆支撑输入。
+
+- [R965](R965-a-full-station-periodic-ruling-response-and-one-exact-finite-Gram-row-on-a-fixed-common-offset-input.md)：一个固定全station谱reserve付所有可容许ruling函数，所需尺度损失32+2j明记；真第四阶源可重分配至ss行，再用有限正标量IFT严格闭合guu并保mixed Oε5。整纵误差Oε4与固定正ε的全g收敛仍开。

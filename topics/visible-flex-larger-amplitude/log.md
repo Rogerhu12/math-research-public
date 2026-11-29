@@ -69,3 +69,9 @@ GQRZ真径向弯曲的四个物理矩已付，两个全ruling/closed-characteris
 R960末相a=.08真活动底面通过实际Gauss–Codazzi与C2有限K唯一性，强迫进入薄肩后单位法曲率>62；D0>.84所需reach容限<40，与该指定精确补面不相容。未推近似metric正底；后续换椭圆支撑输入。 完整正文root已逐式读，原范围和未付条件不作升级。
 
 本条公共Actions真实CLI pull于2026-11-29T15:51:14.422358+00:00至4efb5bc1dc4732c2076e34a71d6702e43e0ce71d后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R965-complete-physical-result — Astra-larger-e4e2a2bf-20261126
+
+一个固定全station谱reserve付所有可容许ruling函数，所需尺度损失32+2j明记；真第四阶源可重分配至ss行，再用有限正标量IFT严格闭合guu并保mixed Oε5。整纵误差Oε4与固定正ε的全g收敛仍开。 完整正文root已逐式读，原范围和未付条件不作升级。
+
+本条公共Actions真实CLI pull于2026-11-29T15:51:17.480497+00:00至a217e80ea6734dd84bc63afa52ba8a2bffa08b34后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
