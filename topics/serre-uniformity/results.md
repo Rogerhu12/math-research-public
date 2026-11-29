@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原六点迹与固定二次迹的关系系数下界（已证明）**：[R1377](results/R1377-original-bounded-relations-between-six-point-and-Gross-Rohrlich-traces.md)：原非双曲商上Z=[D₆−6O]及固定GR二次迹B若aZ+bB为挠、a≠0，则6|a|+2|b|≥1+√((p−1)/2)。真主函数的所有δ平移生成稳定子域；正属时循环RH迫原C，最短生成子列的CS归纳给g≤(degf−1)²；属零时三尖单项式及根格评价锁原点唯一纤维，dt/t的唯一可能临界值有理而原x度6，迫deg1矛盾。只排有界系数关系，未证Z/B无条件独立。
+
 - **原source相位与真实整CM盘的完整Möbius轮廓（已证明）**：[R1374](results/R1374-original-source-CM-phase-and-complete-disc-profile.md)：原j0 CM形式群的O_(p²)作用锁fine参数同一整零截面；源Dickson式模π₀^(m²+1)成立，原z_CM=λ₀t_D+O(t_D^(2n+3))。同一good相位给c₁^(p+1)=A₁⁻²、θ=(β₀³λ₀)⁻¹=3A₁⁶∈Fp×。全部mixed normal与真实A方向归一一起给H̄_ΩT=C_CM(Lλ(T)−L₀(T))，λ³=θw。原整ambient两行在I/pI准确成为ε_pol ε∞⁻¹ C_CM Lλ(η𝕍−ξ𝕌)；L₀由整yx₀−x₀y严格为零，未假I/pI→R/pR单射。对每个非零λ指定值非零及[z₁]非零即可排整个原p³盘，允许各剩余盘选不同原饱和行；这些共同根与更强末列条件仍未排。
 
 - **原Beta两输入的共同四次盖、倍二留数及全截断修正（已证明）**：[R1376](results/R1376-original-Beta-common-quartic-cover-and-elliptic-doubling.md)：原终止B在φ=x(x+2)³/(2x+1)³上满足完整四面体式，必留2^(2k)x^(4k−1)末项。φ是同一Eβ倍二，真A=Z−W的两个−p−1 Cartier槽各为零，原E[AB]准确等于(1376.2)指定留数；原属四盖给ωβ=(v₀/2)ηh、反演−(v₀/2)η⁻¹h，保v₀^p=−v₀。Gauss全输入的立方变换经原方程自证；真正h_N全身份给两个固定CM单根，而原低截断T满足T(x)+T(−x−2)=[x(x+2)]^kL_N，L_N两端准确为−4^kb_k/8b_N。两物理角色权及实际第四留数非零仍待。

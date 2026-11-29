@@ -250,3 +250,12 @@
 - 亲读R1233.6/.14、R1273§§1–5及R1307§§5,7；自然评价固定ε_pol、原ε∞和ambient全部两行后才限制到I/pI。L0(𝕌/𝕍)的对偶和给bar y/bar x₀，ηbar x₀−ξbar y由整乘法为零，即使I/pI→R/pR有核亦成立。非零剩余盘可逐盘选择饱和whole-MW行，[z₁]另控制w∈pZp；这个较弱共同根门尚待排除，不宣O4完成。
 - R1376已真推9e3cda2dc88e537c611a668789e1057c58ee9bbc，父eb1ae5bc32b655f4e042dcf87c8ff72986d802ca，12:24:45Z真实pull、两README空diff、首次push成，all4clean。H/open逐字前态归档，所有旧精度与run保留。全文纸面。
 - 本push规则：本地真实pull至 3e919b858ef80954f75f2d896592723c7097d7d2（2026-11-29T12:32:34Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1377 原六点迹与GR迹的关系长度
+
+- root全文独核98fb28fc5a59a9999c3d99abb1d7b50485a033f3，global全文cross PASS。D₆各x值六次且全异，GR两个x值二次，与δ平移共同给真实deg f=6|a|+2|b|，包括b0与反号。δ生成稳定子域的循环RH先排正属低次数覆盖，不能先假任意两个平移生成。
+- 亲读Stichtenoth二版§3.11 Th3.11.3及证明，印刷147–148页；旧生成函数在M′同度s/t，最短生成子列给t>1与t|s，CS归纳准确得(s−1)²。root补Y′×P¹上的双有理像及其数值类/伴随算术属，直接核t g′+(t−1)(s−1)项。
+- 属零坐标先统一去公共常数，GR值才是根单位；R1375根格评价同时排原每值为根单位及两值的根单位比。δ自身倍ζ_p亦不能与同一原值相碰，故整个div f支持内t(R)纤维只剩R。dt/t的非零分子唯一可能根在Q，原x次数六保证e_R=1；pullback整纤维遂迫deg t1，与C正属矛盾。
+- 只排随p有共同界的关系，不把系数下界充作两迹独立或原c0已排。四入口/逐字前态更新，全程纸面。global一次只读fetch_blob触发primary rate limit后停止API，改读已在共享本地对象内的相同全文，不换凭据；后续候选只作本地git对象。
+- R1374已真推de81725b5993eab55b07479207f7987f563148f2，父3e919b858ef80954f75f2d896592723c7097d7d2，12:32:34Z真实pull、两README空diff、首次push成、all4clean。R1378固定四序列n=p整c0支的新高度证明已全文root/global核验，完成本结论推送后立即登记；一般分支和主目标仍OPEN。
+- 本push规则：本地真实pull至 8f4509453c78499587c659d2cb8b0463f73db657（2026-11-29T12:40:47Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
