@@ -634,7 +634,7 @@ for om in BIG:
 for a0 in target.p4.values():
     paid_denominator(a0.d, "final actual target")
     den = lcm(den, a0.d)
-BIG = [M({e: R(exact(a0.n*exact(den, a0.d), UO)))
+BIG = [M({e: R(exact(a0.n*exact(den, a0.d), UO))
           for e, a0 in om.p4.items()}) for om in BIG]
 target = target*R(den)
 assert all(a0.d == UO for om in BIG+[target] for a0 in om.p4.values())

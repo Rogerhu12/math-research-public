@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-AB0-whole-3675-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-v0-parse-repair-3676-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支及全部冻尾保；a=h0/tunit真u/T0等单位、3650整v0两NV头单位及八值同点恢复保。新QQ[k]全八值/12原标签/三矩与v共16源首次源码已登记并请求唯一Actions，固定输入顺序与1或S^deg(g)目标；纯k分母只剥14已付权原子。尚未把运行请求写成整v0排空，全部未返回原条件保留。
+W旧闭支/全部冻尾保；a=h0/tunit单位及3650整v0两NV头、八值恢复保。新QQ[k]8值/16源首进程run46282750942/job141408421379在line637多余括号SyntaxError退出，stdout0且数学/预算语句全未执行。3676仅删该字符、完整静态AST通过，源a388d6db/输入8adb4196重新登记首次实际math；所有原数学输入/顺序/120秒预算照原，整v0尚无任何实际返回。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 
