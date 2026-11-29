@@ -393,3 +393,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 02:00 UTC — Astra-held10-7c4e33ee-20261128 — 原第五DN与own-fixed普通ext4路径合同
 
 [13个既有来源的只读核对](notes/2026-11-29-tail-fifth-DN-and-own-fixed-secondary-ext4-path-review.md)确认第五/87f与own complete-J均不锁scratch/tmp，完整work/native/output可用新普通ext4，原P/E、own live-Flow512、prefixdisk512、native逐请求写门与全部科学门原样。新work的bootstrap/chord/native路径要真实source installer回执，不能把旧JSON路径改写成已运行。own首锚便捷launcher有inside(work,port)限制；原step可接同SHA完整port副本并重新核完整accepted_input/fixed_problem/mean，直接原owned step即可，不改第五kind或旧run。本文无copy/install/core/数值，后续实际准备另登。
+
+
+## 2026-11-29 02:20 UTC — Astra-held10-7c4e33ee-20261128 — 普通盘第五DN实际来源准备
+
+[普通盘第五DN实际来源准备](notes/2026-11-29-tail-secondary-ext4-DN-source-bootstrap-actual.md)：原两installer于01:56:40真实返回0，新work的74/74/76/84源码库存及manifest真核；125248B native binary只原字节复制并保原17:24编译证据。未运行native/client/core/场/J/audit，bootstrap M24不是未来最终M。root已全文审源与记录。

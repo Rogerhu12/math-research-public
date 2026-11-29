@@ -1,0 +1,261 @@
+{
+  "schema": "actual-secondary-ext4-DN-source-bootstrap-small-receipt-v1",
+  "status": "actual_complete_source_and_native_bootstrap_preparation_returned",
+  "evidence_class": "actual source preparation, not mathematical or numerical acceptance",
+  "actual_created_utc": "2026-11-29T01:56:40.194494+00:00",
+  "actual_seconds": 4.517397579998942,
+  "source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prepare_secondary_ext4_dn_work.py",
+    "sha256": "d8928fe483713fa3038e2bc477363892808e1a15b5153c66cdb0d176a1d01588",
+    "bytes": 15325
+  },
+  "note": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-29-tail-secondary-ext4-DN-source-bootstrap-actual.md",
+    "sha256": "09b6d62e8fe293d6504ad11064dfa396309d998643001a851f9b87cc0d4264e4",
+    "bytes": 5834
+  },
+  "full_actual_report": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/source-preparation.json",
+    "sha256": "2ba6e1ed1ae5dec7d05ab1f2bdb63d05083f3cbceda0fa9a0268a8a89ad4790d",
+    "bytes": 130236
+  },
+  "root_storage_observation": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-root-preparation/secondary-ext4-execution-root-20261129.json",
+    "sha256": "8387a01a4b9255a5eba3b2dc8be4f33b676ea3d0208e6c2d4a8527827ef2fafa",
+    "bytes": 1150
+  },
+  "root_owner": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/execution-root-owner.json",
+    "sha256": "af689fae7fcdf6a6f7cf21f17610c767689c968445389cf6ba45dafd5e911fbe",
+    "bytes": 895
+  },
+  "actual_owned_work": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a",
+  "current_device": 65056,
+  "actual_command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prepare_secondary_ext4_dn_work.py",
+    "--repo",
+    "/workspace/scratch/7c4e33ee17de/math-research-public",
+    "--source-work",
+    "/workspace/scratch/7c4e33ee17de/held10-design-work",
+    "--execution-root",
+    "/workspace/library-files/held10-execution-7c4e33ee17de-20261129",
+    "--root-receipt",
+    "/workspace/scratch/7c4e33ee17de/held10-root-preparation/secondary-ext4-execution-root-20261129.json",
+    "--outdir",
+    "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a"
+  ],
+  "commands": [
+    {
+      "name": "original_chord_source_install",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/install_bounded_chord_tail.py",
+        "--copy-from",
+        "/workspace/scratch/7c4e33ee17de/held10-design-work/periodic-source",
+        "--source-topic",
+        "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/chord-source",
+        "--manifest",
+        "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/chord-install.json"
+      ],
+      "source": {
+        "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/install_bounded_chord_tail.py",
+        "sha256": "8f9bc468e89bc0523d14e45601e131c723931955d4642781fdaeca4b267fd3a9",
+        "bytes": 7554
+      },
+      "returncode": 0,
+      "actual_seconds": 0.4185918839975784,
+      "stdout": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/original_chord_source_install.stdout",
+        "sha256": "29135857350d1c29ed52e02b4c982e0c742af56ee42a12da2aed686888e83370",
+        "bytes": 1706
+      },
+      "stderr": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/original_chord_source_install.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      }
+    },
+    {
+      "name": "complete_memory_staged_native_bootstrap_source_install",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prepare_native_complete_memory.py",
+        "--source-topic",
+        "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/chord-source",
+        "--dest",
+        "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/native-tail24",
+        "--native-cli",
+        "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/frozen_flow_batch",
+        "--modes",
+        "24",
+        "--spacing",
+        "3",
+        "--quadrature",
+        "512",
+        "--steps",
+        "16",
+        "--workers",
+        "4"
+      ],
+      "source": {
+        "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prepare_native_complete_memory.py",
+        "sha256": "3a8adcd30240ad0825552899eaae08f27083dd97b0ffb346ec658d9734f239ca",
+        "bytes": 5887
+      },
+      "returncode": 0,
+      "actual_seconds": 3.6057827479999105,
+      "stdout": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/complete_memory_staged_native_bootstrap_source_install.stdout",
+        "sha256": "555095ac919aefc8d966b18afb9e65571c4a39672a1bbac21b5e22ba5017e571",
+        "bytes": 5045
+      },
+      "stderr": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/complete_memory_staged_native_bootstrap_source_install.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      }
+    }
+  ],
+  "copies": [
+    {
+      "original": {
+        "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/frozen_flow_batch",
+        "sha256": "1b47ed47e70e35a08f11173b1f17a5d1c2ee046f59f54f235ee5fa56de07af94",
+        "bytes": 125248
+      },
+      "copied": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/frozen_flow_batch",
+        "sha256": "1b47ed47e70e35a08f11173b1f17a5d1c2ee046f59f54f235ee5fa56de07af94",
+        "bytes": 125248
+      },
+      "byte_length_and_full_SHA_equal": true,
+      "original_file_changed_or_removed": false,
+      "new_compilation_claimed": false
+    },
+    {
+      "original": {
+        "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/native-recovery-build-20261128/summary.json",
+        "sha256": "78ae784db1b4936b2de58e15dce81d6353da153e6ce303362b2981c43a10e4b9",
+        "bytes": 1576
+      },
+      "copied": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/original-provenance/original-native-compile.json",
+        "sha256": "78ae784db1b4936b2de58e15dce81d6353da153e6ce303362b2981c43a10e4b9",
+        "bytes": 1576
+      },
+      "byte_length_and_full_SHA_equal": true,
+      "original_file_changed_or_removed": false,
+      "new_compilation_claimed": false
+    },
+    {
+      "original": {
+        "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/recovery-setup.json",
+        "sha256": "3f5302c7186e823e16ac934824e3d507bfd56fa75958b980239573cdbcf0e8d8",
+        "bytes": 8489
+      },
+      "copied": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/original-provenance/original-recovery-setup.json",
+        "sha256": "3f5302c7186e823e16ac934824e3d507bfd56fa75958b980239573cdbcf0e8d8",
+        "bytes": 8489
+      },
+      "byte_length_and_full_SHA_equal": true,
+      "original_file_changed_or_removed": false,
+      "new_compilation_claimed": false
+    },
+    {
+      "original": {
+        "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/chord-install.json",
+        "sha256": "8a9941edc807d18844050c7eae66469a7ff0766f204c8f71728904212e857046",
+        "bytes": 1674
+      },
+      "copied": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/original-provenance/original-chord-install.json",
+        "sha256": "8a9941edc807d18844050c7eae66469a7ff0766f204c8f71728904212e857046",
+        "bytes": 1674
+      },
+      "byte_length_and_full_SHA_equal": true,
+      "original_file_changed_or_removed": false,
+      "new_compilation_claimed": false
+    }
+  ],
+  "actual_outputs": {
+    "recovery-setup.json": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/recovery-setup.json",
+      "sha256": "84cc69a93b872cc08084aaa153b87cbe267f6cc33144a5db04e882148ce59799",
+      "bytes": 12185
+    },
+    "chord-install.json": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/chord-install.json",
+      "sha256": "29135857350d1c29ed52e02b4c982e0c742af56ee42a12da2aed686888e83370",
+      "bytes": 1706
+    },
+    "native-tail24/native-manifest.json": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/native-tail24/native-manifest.json",
+      "sha256": "c6fc010c200e77597a623b64fb14fef004a332c6630c984f2e7b81e722801d34",
+      "bytes": 23872
+    },
+    "native-tail24/native-complete-memory.json": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/native-tail24/native-complete-memory.json",
+      "sha256": "1eb6cb926b375b98fe6ff4874a9e2ff9ed0220d795d8468e2589f1b762f914ed",
+      "bytes": 41701
+    }
+  },
+  "source_inventory_counts": {
+    "original_periodic_source_inventory": 74,
+    "complete_new_chord_source_inventory": 74,
+    "complete_new_memory_input_inventory": 76,
+    "complete_new_native_source_inventory": 84
+  },
+  "actual_source_gates": {
+    "fifth_literal_bridge_check_bootstrap": "returned on the actual new setup/native/chord/executable",
+    "staged_native_write": {
+      "schema": "original-native-request-staged-exact-write-budget-v1",
+      "verifier": {
+        "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/native_request_write_budget.py",
+        "sha256": "bfb6af9243b507630500f0a2feb166fb5c36a1149df73d168c2b5bc27a89eaac"
+      },
+      "source_preparation_only": true,
+      "actual_native_request_checked": false
+    },
+    "complete_memory": {
+      "schema": "original-native-full-shooting-typed-coo-response-lifetime-v1",
+      "verifier": {
+        "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/native_complete_memory.py",
+        "sha256": "bcc23f6d18f55a7410fb098fd5085b7fed503cc79cd897bb5daebba1940befb6"
+      },
+      "source_preparation_only": true,
+      "actual_native_request_checked": false
+    }
+  },
+  "bootstrap_scope": {
+    "M": 24,
+    "spacing": 3,
+    "quadrature": 512,
+    "steps": 16,
+    "projectionFloor": 0.05,
+    "orientation": 1,
+    "cuspAwareFlow": true,
+    "workers": 4
+  },
+  "observed_free_before_preparation_bytes": 19236536320,
+  "free_bytes_after": 19233861632,
+  "free_difference_claimed_as_exclusive_operation_storage": false,
+  "complete_source_preparation_spare_bytes": 67108864,
+  "estimated_small_source_copy_bytes_and_spare": 71803264,
+  "peak_RSS_measured": false,
+  "execution_scope": {
+    "new_compilation_executed": false,
+    "old_original_compile_relabelled": false,
+    "native_binary_executed": false,
+    "client_or_core_constructed": false,
+    "port_exported": false,
+    "original_or_new_BVP_J_or_audit_executed": false,
+    "lambda_one_source_imported": false,
+    "accepted_DN": false,
+    "complete_surface": false,
+    "final_native_scope_inferred_from_bootstrap": false
+  },
+  "unfilled_future_gate": "A real accepted lambda-one source, exact final port/baseline and true final-M runtime remain required; no numerical field was made here.",
+  "full_inventories_or_scientific_arrays_committed": false
+}
