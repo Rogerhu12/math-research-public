@@ -395,3 +395,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1080：原tester评值秩与二阶严格归属已证明**：全纯tester及regular混合面保实际p²数组与0-cochain修正；strict维d≥4迫全bq2=0，d=3仅迫bq2∈W。纯btu在秩d−1时可留Wtu单线，不能取消真实q-augmentation。 [完整证明](../results/R1080-regular-second-coefficient-and-tester-evaluation-ranks.md)。
+
+
+**R1080：原整晶体平面的满射及共轭横截已证明**：原极化给H¹(F,T)完美对称格；两个本原极大各向同性格的generic交为一维，排除残余重合，故Hf¹(T)→Hf¹(B)整满射。显式L≠cL进一步给P⊕cP=H¹(F,V)；真c-eigen二阶全p局部为0，非零全局部值足以给奇部桥，但指定log标度与左二次非零仍缺。 [完整证明](../results/R1080-full-integral-crystalline-plane.md)。
