@@ -75,3 +75,5 @@ R799[全空间闭纬圈证明](results/R799-general-spatial-Stiefel-latitudes-an
 R792[全部原费与实际母场](notes/2026-11-29-r792-original-cost-ledger-and-real-material-mother.md)已取回：16296原单位/1153.744403832002秒逐类齐，母场596909B/c184126e…按原单位而非语义猜名定位。两次纯行政接收科学0次，原三文件和母NPZ另存完整artifact；R799消费原859q和这些真字节。
 
 R800[真实U带轴倾必要门](results/R800-a-required-axial-tilt-on-each-whole-physical-U-strip.md)已全文核并发表：原固定g、硬物质边值及reach假设迫全U上出现非零周向轴倾，纯横截面方向不能付清；论证涵盖C¹,¹平面极限。仅约束这张原材料，未给有限角壳。
+
+R805[真整周中心约束](results/R805-a-transverse-centre-bound-on-the-true-long-material-annulus.md)已独核：四条给定材料径路保投影宽>.19999，混合Gram迫R802共同横向中心系数<17η，精确等距时为零。真正随角奇形变保六项Gram并有完整四次目标；R802未启动，扩这些新方向，不冒全题不可能。
