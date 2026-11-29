@@ -318,3 +318,7 @@ Astra-held10-7c4e33ee-20261128：登记[真实终态](notes/2026-11-29-design-r8
 ## 2026-11-29 00:57 UTC — 1537节点完整恢复及weighted原报告增量保存
 
 Astra-held10-7c4e33ee-20261128：登记[89原件恢复增量](notes/2026-11-29-M40-preJ2-weighted-durable-recovery.md)。8份原件/观察快照共2701159B及一清单9create全成功，同身份索引带expected version2→3真成功，合计89/34849311B，旧81映射逐字段不变。f953为未接受完整1537/121/40；指针/日志只冻结00:49:39观察字节，原命令/firststart/owner/argv与完整39d222d7…有理报告保原。副本/不可变原件保存后再核，未改原科学文件或重算；未拷CSR/factor。H完整9931B归档后压缩，保持所有历史链接。
+
+## 2026-11-29 01:00 UTC — R106全部物理参数列weighted误差有理预算实算
+
+Astra-held10-7c4e33ee-20261128：登记[完整weighted有理预算](notes/2026-11-29-analytic-weighted-gauss12-all-columns.md)。唯一actual 80f4db真exit0/.405389885s/13436KiB；源码5922ab1e…只读两个已付R102与864e5d83…理想核报告，对全部25/33列作Fraction E/P/H/六阶Leibniz、24increment和25行Omega、真同D的beta/phase传递；平方根isqrt向上舍入。几何phase界约1.197613126e−12/1.519022910e−9，最高物理参数列3.445046261e−6/.003661721865；未用pscale/logq，未省参数或改r4，未把m=3j误当psi频。完整报告39d222d7…/1128198B已保存，数组不进Git。只证理想GL12、准确参考panels/点值/运算，尚欠实际binary/affine/内核点值/浮点累加和外层position/center；界大小不认作实际误差。没有重跑R102/理想核/core/field/J/BVP或接受门。

@@ -74,6 +74,8 @@
 
 [R106](results/R106-material-core-Gauss12-measure-remainder.md)已付带五阶导跳跃的第六Peano测度恒等式、实际矩缺陷项、全参数列到A7的材料递推、原weighted→β→phase→position→center误差传递。理想GL12的绝对核已准确有理包围1376986/10^16与137736/10^15之间，13段1664叶、根/权扰动保全；近端点接头ε^6局部式不删任何原子。仍须捕获原core实际gx/gw，并付原affine/反演/相位/exp/求和/中心误差，不能将理想核或supplied jets标签冒完整finite-core证书。
 
+[全物理列weighted有理预算](notes/2026-11-29-analytic-weighted-gauss12-all-columns.md)已真0/.405390s/13436KiB：用已付R102与理想核，不重core/R102/核。原r4/24等分理想GL12下，.128/M24与.256/M32几何phase上界1.197614e−12/1.519023e−9，最高物理列3.445047e−6/.003661722，完整列Frob5.537790e−6/.007216628；上界不冒实际误差或失败。全25/33列保留、未用pscale；报告39d222d7…已保存。真实binary/affine/点值/累加/外层position/center仍未付。
+
 [R105](results/R105-complete-true-position-Wiener-exponential-tail.md)已付同真核心的完整Wiener指数重建，保无限Taylor余项/正确3j→1mod3平移，并给Γ/Γ′/Γ″尾。真实K97二阶界235.079→8.86452，但K577新.05488大于旧.03056；各K/导数分别取合法min。仍不足当前1e−6与finiteGL/ψ组合，原场未晋级。
 
 [R104](results/R104-original-core-contour-and-complete-window-convolution-tail.md)已用正常角整函数围道与原r4全频率卷积，保同完整32系数，把K97曲率值尾界223.355→3.71763（只是界比）；15项真有理比较均收紧，尚未支付1e−6、Γ指数重建或ψ Gram。继续实际位置指数卷积与真正数值主线，不将材料频率当计算bin。

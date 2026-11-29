@@ -4,7 +4,7 @@
 
 ## 1. 授权、规则、拉取
 
-- 最近实际pull后双README已读锚 `a404efbc37ead7132f31e714e5f2a79803302ce7`（2026-11-29 00:59 UTC）。
+- 最近实际pull后双README已读锚 `2a890bfe4c2f44dcea43c039c59f3c3ff5615026`（2026-11-29 01:01 UTC）。
 - 私库00:11:46真pull已读 `e0f3178d4e937aafc7d206abd437b733acf607f0`，全部28次pull双README空diff；QUEUE更新本会话/2026-11-29进行中已push `e206633fa2411cbf93c87c35abe7e6f95d762540`。最迟01:11 UTC再pull。
 - 每条结论push前pull/rebase核根与课题README；变化只读diff立即执行并记锚。两库至少每小时pull，NFF立即rebase/push至成功、不force。PAT只CLI。H<10KB、单MD<100KB、课题<200MB；§15科学/证书数组全不进Git/Release；§12不另设审批或重复门；§16新agent显式gpt-6.2-astra/ultra/forknone。API403不换端点规避，正常CLI Git。
 - 真完成须同一完整g/参数/t域的连通闭C²嵌入连续族：H有内点/径≥.2D，整像held≥.1D不对齐，全E3 δE>0，全时reach≥.03D，全域全时metric≤1e−6；空间/频率/时间精化到机器或求解容差，多个t小网格、严格存在差距，再提高比例。有限pair/λ<1/条件预算均非完成。
@@ -44,5 +44,7 @@ R91/R94真窗/A≤8/9，R95真β，R96帽Hessian≤23/10，R97完整有限C² pa
 [R106](results/R106-material-core-Gauss12-measure-remainder.md)已付完整12接头的测度Peano式、实际矩缺陷、全物理参数列A7递推及内外层/center传播。理想核真BigInt13段1664叶，严格1376986/10^16<sup|K6|<137736/10^15，根权扰动/绝对值/ε^6 collar原子保全；完整报告864e5d83…已保存。
 
 [实际binary读取入口](notes/2026-11-29-analytic-actual-binary-gauss12-preparation.md)及[原initial观察器](notes/2026-11-29-analytic-original-initial-rule-observer.md)已source-only付，原initial真返后读现存_core/gx/gw/完整参数，返回对象同一，不新造core/求积，不新增接受门。28569未安装，无真实binary捕获。相同支持A7可取已付r6报告未乘窗base，不搬r6材料界。
+
+[全物理列weighted有理预算](notes/2026-11-29-analytic-weighted-gauss12-all-columns.md)已真0/.405390s/13436KiB：用已付R102与理想核，不重core/R102/核。原r4/24等分理想GL12下，.128/M24与.256/M32几何phase上界1.197614e−12/1.519023e−9，最高物理列3.445047e−6/.003661722，完整列Frob5.537790e−6/.007216628；上界不冒实际误差或失败。全25/33列保留、未用pscale；报告39d222d7…已保存。真实binary/affine/点值/累加/外层position/center仍未付。
 
 R101全QR缺陷/逆/非线性球理论已证，实际q*未算、因子未留；同g无限可求和尾未付。R103 finite jets的c/ζ/差频与旧R56传输直接引用；局部源项不冒累计归因。旧q=.06/λ.002的R82/R89/R90全E3/1152段metric不重算。继续真λ1、完整DN、同g精化及README全部标准，未完成不收尾。

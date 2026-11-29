@@ -1,0 +1,760 @@
+{
+  "kind": "actual_R106_complete_weighted_ideal_Gauss12_physical_column_budget",
+  "status": "exact_rational_reference_panel_budget_returned_not_actual_finite_core_certificate",
+  "source": {
+    "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/ideal_weighted_gauss12_parameter_budget.py",
+    "sha256": "5922ab1ecad6e250b4b84c5aae1ce90fe4f934aed1cf974e6f49f5a2dbbf19f5"
+  },
+  "note": {
+    "path": "topics/visible-flex-held-10pct/notes/2026-11-29-analytic-weighted-gauss12-all-columns.md",
+    "sha256": "9242e0313fb4a859c86564ea70e9e7674f94374c9369da3970d3dd648c0d0b40"
+  },
+  "full_scientific_report": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-analytic-work/ideal-weighted-gauss12-all-columns-20261129-a/report.json",
+    "sha256": "39d222d785a0aff82e0e4d1a2bef60ddd7766db6b22d2b0b1689096f90a6ee13",
+    "bytes": 1128198,
+    "arrays_in_repository": false
+  },
+  "actual_execution": {
+    "tool_chunk": "80f4db",
+    "exit_code": 0,
+    "seconds": 0.4053898849997495,
+    "maximum_rss_KiB": 13436
+  },
+  "paid_ideal_kernel": {
+    "actual_ideal_report": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-analytic-work/ideal-gauss12-peano-sixth-actual-20261128/report.json",
+      "sha256": "864e5d833cf0fd6b22bd45993376e2cac5f8062494696ec8dfe76362cf296c85",
+      "bytes": 42139
+    },
+    "paid_algorithm_core_sha256": "375d1245ca02b7de3b2ba4fab021bb9561a664d0d40202e7e019d34399401a25",
+    "chosen_absolute_kernel_upper_exact": "17217/125000000000000",
+    "original_ideal_kernel_or_roots_recomputed": false
+  },
+  "pi_strict_rational_bounds": [
+    "333/106",
+    "22/7"
+  ],
+  "results": [
+    {
+      "source_R102_report": {
+        "path": "/workspace/scratch/7c4e33ee17de/held10-analytic-work/true-material-core-finite-fourier-tail-20261128-a/report.json",
+        "sha256": "7db6e114eadcb833bbb892d1c4b00756033dbd189118ba8ca1d40ead7ddd99fb",
+        "bytes": 183000
+      },
+      "source_role": "historically_original_accepted_lambda0128_M24",
+      "source_run": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-material-continuation-20261128/attempt-001/run.json",
+      "source_run_sha256": "683d916f31de1406defc42fd7630efdc127aaf093e529ed7ab8b2030c1ec7d9c",
+      "source_raw_sha256": "18d8b8529b37987b1beb2225e79fcfd77c9d95c07a615cb6deb1d551621d3598",
+      "source_physical_sha256": "fc41587afad86727f7d15ff1c501b760bcef8f2db3d5a3980c6e960fd9a03e9b",
+      "source_modes": 24,
+      "complete_column_count": 25,
+      "physical_parameter_count": 24,
+      "source_lambda_exact": "1152921504606847/9007199254740992",
+      "actual_source_settings": {
+        "homotopy": 0.128,
+        "curvature_blend": 1,
+        "halfwidth": 0.675,
+        "transition": 0.3,
+        "target_curvature": 0.5,
+        "quadrature_order": 12,
+        "integration_cells": 64,
+        "transition_cells": 24
+      },
+      "exact_equal_reference_transition_panels": 24,
+      "reference_panel_length_exact": "5404319552844595/432345564227567616",
+      "true_beta_denominator_lower_exact": "424239084898300649/1909526242005090304",
+      "true_beta_denominator_upper_exact": "168434626063656521/756604737398243328",
+      "true_global_window_join_count": 12,
+      "reference_panel_internal_window_join_count": 0,
+      "concise_outward_scalar_summaries": {
+        "weighted_sixth_derivative_all_columns": {
+          "geometric_column_maximum_entry_upper": {
+            "upper_exact": "29678898790",
+            "display": 29678898790.0
+          },
+          "first_q_physical_column_maximum_entry_upper": {
+            "upper_exact": "14538525330000",
+            "display": 14538525330000.0
+          },
+          "highest_physical_column_maximum_entry_upper": {
+            "upper_exact": "85374130490000000",
+            "display": 8.537413049e+16
+          },
+          "all_columns_maximum_entry_upper": {
+            "upper_exact": "85374130490000000",
+            "display": 8.537413049e+16
+          },
+          "physical_columns_maximum_entry_upper": {
+            "upper_exact": "85374130490000000",
+            "display": 8.537413049e+16
+          },
+          "full_matrix_Frobenius_upper": {
+            "upper_exact": "137235883000000000",
+            "display": 1.37235883e+17
+          },
+          "physical_parameter_matrix_Frobenius_upper": {
+            "upper_exact": "137235883000000000",
+            "display": 1.37235883e+17
+          },
+          "maximum_column_Euclidean_upper": {
+            "upper_exact": "85374130490000000",
+            "display": 8.537413049e+16
+          },
+          "attaining_column_indices": [
+            24
+          ],
+          "attaining_physical_parameter_indices": [
+            24
+          ]
+        },
+        "single_reference_panel": {
+          "geometric_column_maximum_entry_upper": {
+            "upper_exact": "974620057/5000000000000000000000",
+            "display": 1.949240114e-13
+          },
+          "first_q_physical_column_maximum_entry_upper": {
+            "upper_exact": "9548560737/100000000000000000000",
+            "display": 9.548560737e-11
+          },
+          "highest_physical_column_maximum_entry_upper": {
+            "upper_exact": "5607171649/10000000000000000",
+            "display": 5.607171649e-07
+          },
+          "all_columns_maximum_entry_upper": {
+            "upper_exact": "5607171649/10000000000000000",
+            "display": 5.607171649e-07
+          },
+          "physical_columns_maximum_entry_upper": {
+            "upper_exact": "5607171649/10000000000000000",
+            "display": 5.607171649e-07
+          },
+          "full_matrix_Frobenius_upper": {
+            "upper_exact": "1802665861/2000000000000000",
+            "display": 9.013329305e-07
+          },
+          "physical_parameter_matrix_Frobenius_upper": {
+            "upper_exact": "1802665861/2000000000000000",
+            "display": 9.013329305e-07
+          },
+          "maximum_column_Euclidean_upper": {
+            "upper_exact": "5607171649/10000000000000000",
+            "display": 5.607171649e-07
+          },
+          "attaining_column_indices": [
+            24
+          ],
+          "attaining_physical_parameter_indices": [
+            24
+          ]
+        },
+        "complete_24_panel_increment_matrix": {
+          "geometric_column_maximum_entry_upper": {
+            "upper_exact": "974620057/5000000000000000000000",
+            "display": 1.949240114e-13
+          },
+          "first_q_physical_column_maximum_entry_upper": {
+            "upper_exact": "9548560737/100000000000000000000",
+            "display": 9.548560737e-11
+          },
+          "highest_physical_column_maximum_entry_upper": {
+            "upper_exact": "5607171649/10000000000000000",
+            "display": 5.607171649e-07
+          },
+          "all_columns_maximum_entry_upper": {
+            "upper_exact": "5607171649/10000000000000000",
+            "display": 5.607171649e-07
+          },
+          "physical_columns_maximum_entry_upper": {
+            "upper_exact": "5607171649/10000000000000000",
+            "display": 5.607171649e-07
+          },
+          "full_matrix_Frobenius_upper": {
+            "upper_exact": "4415611537/1000000000000000",
+            "display": 4.415611537e-06
+          },
+          "physical_parameter_matrix_Frobenius_upper": {
+            "upper_exact": "4415611537/1000000000000000",
+            "display": 4.415611537e-06
+          },
+          "maximum_column_Euclidean_upper": {
+            "upper_exact": "42920967/15625000000000",
+            "display": 2.746941888e-06
+          },
+          "attaining_column_indices": [
+            24
+          ],
+          "attaining_physical_parameter_indices": [
+            24
+          ]
+        },
+        "complete_25_row_Omega_grid": {
+          "geometric_column_maximum_entry_upper": {
+            "upper_exact": "2339088137/500000000000000000000",
+            "display": 4.678176274e-12
+          },
+          "first_q_physical_column_maximum_entry_upper": {
+            "upper_exact": "2291654577/1000000000000000000",
+            "display": 2.291654577e-09
+          },
+          "highest_physical_column_maximum_entry_upper": {
+            "upper_exact": "336430299/25000000000000",
+            "display": 1.345721196e-05
+          },
+          "all_columns_maximum_entry_upper": {
+            "upper_exact": "336430299/25000000000000",
+            "display": 1.345721196e-05
+          },
+          "physical_columns_maximum_entry_upper": {
+            "upper_exact": "336430299/25000000000000",
+            "display": 1.345721196e-05
+          },
+          "full_matrix_Frobenius_upper": {
+            "upper_exact": "3154665257/50000000000000",
+            "display": 6.309330514e-05
+          },
+          "physical_parameter_matrix_Frobenius_upper": {
+            "upper_exact": "3154665257/50000000000000",
+            "display": 6.309330514e-05
+          },
+          "maximum_column_Euclidean_upper": {
+            "upper_exact": "1962510077/50000000000000",
+            "display": 3.925020154e-05
+          },
+          "attaining_column_indices": [
+            24
+          ],
+          "attaining_physical_parameter_indices": [
+            24
+          ]
+        },
+        "terminal_and_uniform_query_Omega": {
+          "geometric_column_maximum_entry_upper": {
+            "upper_exact": "2339088137/500000000000000000000",
+            "display": 4.678176274e-12
+          },
+          "first_q_physical_column_maximum_entry_upper": {
+            "upper_exact": "2291654577/1000000000000000000",
+            "display": 2.291654577e-09
+          },
+          "highest_physical_column_maximum_entry_upper": {
+            "upper_exact": "336430299/25000000000000",
+            "display": 1.345721196e-05
+          },
+          "all_columns_maximum_entry_upper": {
+            "upper_exact": "336430299/25000000000000",
+            "display": 1.345721196e-05
+          },
+          "physical_columns_maximum_entry_upper": {
+            "upper_exact": "336430299/25000000000000",
+            "display": 1.345721196e-05
+          },
+          "full_matrix_Frobenius_upper": {
+            "upper_exact": "1081599517/50000000000000",
+            "display": 2.163199034e-05
+          },
+          "physical_parameter_matrix_Frobenius_upper": {
+            "upper_exact": "1081599517/50000000000000",
+            "display": 2.163199034e-05
+          },
+          "maximum_column_Euclidean_upper": {
+            "upper_exact": "336430299/25000000000000",
+            "display": 1.345721196e-05
+          },
+          "attaining_column_indices": [
+            24
+          ],
+          "attaining_physical_parameter_indices": [
+            24
+          ]
+        },
+        "beta_all_columns": {
+          "geometric_column_maximum_entry_upper": {
+            "upper_exact": "421135189/20000000000000000000",
+            "display": 2.105675945e-11
+          },
+          "first_q_physical_column_maximum_entry_upper": {
+            "upper_exact": "257871959/25000000000000000",
+            "display": 1.031487836e-08
+          },
+          "highest_physical_column_maximum_entry_upper": {
+            "upper_exact": "6057173959/100000000000000",
+            "display": 6.057173959e-05
+          },
+          "all_columns_maximum_entry_upper": {
+            "upper_exact": "6057173959/100000000000000",
+            "display": 6.057173959e-05
+          },
+          "physical_columns_maximum_entry_upper": {
+            "upper_exact": "6057173959/100000000000000",
+            "display": 6.057173959e-05
+          },
+          "full_matrix_Frobenius_upper": {
+            "upper_exact": "243417301/2500000000000",
+            "display": 9.73669204e-05
+          },
+          "physical_parameter_matrix_Frobenius_upper": {
+            "upper_exact": "243417301/2500000000000",
+            "display": 9.73669204e-05
+          },
+          "maximum_column_Euclidean_upper": {
+            "upper_exact": "6057173959/100000000000000",
+            "display": 6.057173959e-05
+          },
+          "attaining_column_indices": [
+            24
+          ],
+          "attaining_physical_parameter_indices": [
+            24
+          ]
+        },
+        "global_phase_all_columns": {
+          "geometric_column_maximum_entry_upper": {
+            "upper_exact": "598806563/500000000000000000000",
+            "display": 1.197613126e-12
+          },
+          "first_q_physical_column_maximum_entry_upper": {
+            "upper_exact": "5866635717/10000000000000000000",
+            "display": 5.866635717e-10
+          },
+          "highest_physical_column_maximum_entry_upper": {
+            "upper_exact": "3445046261/1000000000000000",
+            "display": 3.445046261e-06
+          },
+          "all_columns_maximum_entry_upper": {
+            "upper_exact": "3445046261/1000000000000000",
+            "display": 3.445046261e-06
+          },
+          "physical_columns_maximum_entry_upper": {
+            "upper_exact": "3445046261/1000000000000000",
+            "display": 3.445046261e-06
+          },
+          "full_matrix_Frobenius_upper": {
+            "upper_exact": "221511581/40000000000000",
+            "display": 5.537789525e-06
+          },
+          "physical_parameter_matrix_Frobenius_upper": {
+            "upper_exact": "221511581/40000000000000",
+            "display": 5.537789525e-06
+          },
+          "maximum_column_Euclidean_upper": {
+            "upper_exact": "3445046261/1000000000000000",
+            "display": 3.445046261e-06
+          },
+          "attaining_column_indices": [
+            24
+          ],
+          "attaining_physical_parameter_indices": [
+            24
+          ]
+        },
+        "curvature_from_beta_error_only": {
+          "geometric_column_maximum_entry_upper": {
+            "upper_exact": "269526521/100000000000000000000",
+            "display": 2.69526521e-12
+          },
+          "first_q_physical_column_maximum_entry_upper": {
+            "upper_exact": "1320304429/1000000000000000000",
+            "display": 1.320304429e-09
+          },
+          "highest_physical_column_maximum_entry_upper": {
+            "upper_exact": "1938295667/250000000000000",
+            "display": 7.753182668e-06
+          },
+          "all_columns_maximum_entry_upper": {
+            "upper_exact": "1938295667/250000000000000",
+            "display": 7.753182668e-06
+          },
+          "physical_columns_maximum_entry_upper": {
+            "upper_exact": "1938295667/250000000000000",
+            "display": 7.753182668e-06
+          },
+          "full_matrix_Frobenius_upper": {
+            "upper_exact": "1246296581/100000000000000",
+            "display": 1.246296581e-05
+          },
+          "physical_parameter_matrix_Frobenius_upper": {
+            "upper_exact": "1246296581/100000000000000",
+            "display": 1.246296581e-05
+          },
+          "maximum_column_Euclidean_upper": {
+            "upper_exact": "1938295667/250000000000000",
+            "display": 7.753182668e-06
+          },
+          "attaining_column_indices": [
+            24
+          ],
+          "attaining_physical_parameter_indices": [
+            24
+          ]
+        }
+      }
+    },
+    {
+      "source_R102_report": {
+        "path": "/workspace/scratch/7c4e33ee17de/held10-analytic-work/returned-lambda256-true-core-finite-fourier-tail-20261128-a/report.json",
+        "sha256": "fe12e619648ca5abdbdb1450bada7fe690707dd4e0ece981666f6f00ccd624cb",
+        "bytes": 246359
+      },
+      "source_role": "original_complete_lambda0256_M32_return_metric_failed_not_accepted",
+      "source_run": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/run.json",
+      "source_run_sha256": "e0d745d22d9079014073a58ebdab8d6aef2b4a192efe20c5cd64e14076a08ea9",
+      "source_raw_sha256": "cadad1a16ffc72a712994e62bc7151436f33a0631b015d3291c0f1d6d0a1cb93",
+      "source_physical_sha256": "b1c79a3701d8352484b8fdb276adf760b7947894fe845ca7413a7969ac0fdcc2",
+      "source_modes": 32,
+      "complete_column_count": 33,
+      "physical_parameter_count": 32,
+      "source_lambda_exact": "1152921504606847/4503599627370496",
+      "actual_source_settings": {
+        "homotopy": 0.256,
+        "curvature_blend": 1,
+        "halfwidth": 0.675,
+        "transition": 0.3,
+        "target_curvature": 0.5,
+        "quadrature_order": 12,
+        "integration_cells": 64,
+        "transition_cells": 24
+      },
+      "exact_equal_reference_transition_panels": 24,
+      "reference_panel_length_exact": "5404319552844595/432345564227567616",
+      "true_beta_denominator_lower_exact": "424239084898300649/1909526242005090304",
+      "true_beta_denominator_upper_exact": "168434626063656521/756604737398243328",
+      "true_global_window_join_count": 12,
+      "reference_panel_internal_window_join_count": 0,
+      "concise_outward_scalar_summaries": {
+        "weighted_sixth_derivative_all_columns": {
+          "geometric_column_maximum_entry_upper": {
+            "upper_exact": "18821991100000",
+            "display": 18821991100000.0
+          },
+          "first_q_physical_column_maximum_entry_upper": {
+            "upper_exact": "24420568110000000",
+            "display": 2.442056811e+16
+          },
+          "highest_physical_column_maximum_entry_upper": {
+            "upper_exact": "45371861020000000000",
+            "display": 4.537186102e+19
+          },
+          "all_columns_maximum_entry_upper": {
+            "upper_exact": "45371861020000000000",
+            "display": 4.537186102e+19
+          },
+          "physical_columns_maximum_entry_upper": {
+            "upper_exact": "45371861020000000000",
+            "display": 4.537186102e+19
+          },
+          "full_matrix_Frobenius_upper": {
+            "upper_exact": "89420180430000000000",
+            "display": 8.942018043e+19
+          },
+          "physical_parameter_matrix_Frobenius_upper": {
+            "upper_exact": "89420180430000000000",
+            "display": 8.942018043e+19
+          },
+          "maximum_column_Euclidean_upper": {
+            "upper_exact": "45371861020000000000",
+            "display": 4.537186102e+19
+          },
+          "attaining_column_indices": [
+            32
+          ],
+          "attaining_physical_parameter_indices": [
+            32
+          ]
+        },
+        "single_reference_panel": {
+          "geometric_column_maximum_entry_upper": {
+            "upper_exact": "1236184009/10000000000000000000",
+            "display": 1.236184009e-10
+          },
+          "first_q_physical_column_maximum_entry_upper": {
+            "upper_exact": "32077707/200000000000000",
+            "display": 1.60388535e-07
+          },
+          "highest_physical_column_maximum_entry_upper": {
+            "upper_exact": "2979916883/10000000000000",
+            "display": 0.0002979916883
+          },
+          "all_columns_maximum_entry_upper": {
+            "upper_exact": "2979916883/10000000000000",
+            "display": 0.0002979916883
+          },
+          "physical_columns_maximum_entry_upper": {
+            "upper_exact": "2979916883/10000000000000",
+            "display": 0.0002979916883
+          },
+          "full_matrix_Frobenius_upper": {
+            "upper_exact": "367056667/625000000000",
+            "display": 0.0005872906672
+          },
+          "physical_parameter_matrix_Frobenius_upper": {
+            "upper_exact": "367056667/625000000000",
+            "display": 0.0005872906672
+          },
+          "maximum_column_Euclidean_upper": {
+            "upper_exact": "2979916883/10000000000000",
+            "display": 0.0002979916883
+          },
+          "attaining_column_indices": [
+            32
+          ],
+          "attaining_physical_parameter_indices": [
+            32
+          ]
+        },
+        "complete_24_panel_increment_matrix": {
+          "geometric_column_maximum_entry_upper": {
+            "upper_exact": "1236184009/10000000000000000000",
+            "display": 1.236184009e-10
+          },
+          "first_q_physical_column_maximum_entry_upper": {
+            "upper_exact": "32077707/200000000000000",
+            "display": 1.60388535e-07
+          },
+          "highest_physical_column_maximum_entry_upper": {
+            "upper_exact": "2979916883/10000000000000",
+            "display": 0.0002979916883
+          },
+          "all_columns_maximum_entry_upper": {
+            "upper_exact": "2979916883/10000000000000",
+            "display": 0.0002979916883
+          },
+          "physical_columns_maximum_entry_upper": {
+            "upper_exact": "2979916883/10000000000000",
+            "display": 0.0002979916883
+          },
+          "full_matrix_Frobenius_upper": {
+            "upper_exact": "2877124931/1000000000000",
+            "display": 0.002877124931
+          },
+          "physical_parameter_matrix_Frobenius_upper": {
+            "upper_exact": "2877124931/1000000000000",
+            "display": 0.002877124931
+          },
+          "maximum_column_Euclidean_upper": {
+            "upper_exact": "22810237/15625000000",
+            "display": 0.001459855168
+          },
+          "attaining_column_indices": [
+            32
+          ],
+          "attaining_physical_parameter_indices": [
+            32
+          ]
+        },
+        "complete_25_row_Omega_grid": {
+          "geometric_column_maximum_entry_upper": {
+            "upper_exact": "2966841621/1000000000000000000",
+            "display": 2.966841621e-09
+          },
+          "first_q_physical_column_maximum_entry_upper": {
+            "upper_exact": "3849324839/1000000000000000",
+            "display": 3.849324839e-06
+          },
+          "highest_physical_column_maximum_entry_upper": {
+            "upper_exact": "7151800517/1000000000000",
+            "display": 0.007151800517
+          },
+          "all_columns_maximum_entry_upper": {
+            "upper_exact": "7151800517/1000000000000",
+            "display": 0.007151800517
+          },
+          "physical_columns_maximum_entry_upper": {
+            "upper_exact": "7151800517/1000000000000",
+            "display": 0.007151800517
+          },
+          "full_matrix_Frobenius_upper": {
+            "upper_exact": "411103467/10000000000",
+            "display": 0.0411103467
+          },
+          "physical_parameter_matrix_Frobenius_upper": {
+            "upper_exact": "411103467/10000000000",
+            "display": 0.0411103467
+          },
+          "maximum_column_Euclidean_upper": {
+            "upper_exact": "1042970909/50000000000",
+            "display": 0.02085941818
+          },
+          "attaining_column_indices": [
+            32
+          ],
+          "attaining_physical_parameter_indices": [
+            32
+          ]
+        },
+        "terminal_and_uniform_query_Omega": {
+          "geometric_column_maximum_entry_upper": {
+            "upper_exact": "2966841621/1000000000000000000",
+            "display": 2.966841621e-09
+          },
+          "first_q_physical_column_maximum_entry_upper": {
+            "upper_exact": "3849324839/1000000000000000",
+            "display": 3.849324839e-06
+          },
+          "highest_physical_column_maximum_entry_upper": {
+            "upper_exact": "7151800517/1000000000000",
+            "display": 0.007151800517
+          },
+          "all_columns_maximum_entry_upper": {
+            "upper_exact": "7151800517/1000000000000",
+            "display": 0.007151800517
+          },
+          "physical_columns_maximum_entry_upper": {
+            "upper_exact": "7151800517/1000000000000",
+            "display": 0.007151800517
+          },
+          "full_matrix_Frobenius_upper": {
+            "upper_exact": "704748801/50000000000",
+            "display": 0.01409497602
+          },
+          "physical_parameter_matrix_Frobenius_upper": {
+            "upper_exact": "704748801/50000000000",
+            "display": 0.01409497602
+          },
+          "maximum_column_Euclidean_upper": {
+            "upper_exact": "7151800517/1000000000000",
+            "display": 0.007151800517
+          },
+          "attaining_column_indices": [
+            32
+          ],
+          "attaining_physical_parameter_indices": [
+            32
+          ]
+        },
+        "beta_all_columns": {
+          "geometric_column_maximum_entry_upper": {
+            "upper_exact": "1335393681/100000000000000000",
+            "display": 1.335393681e-08
+          },
+          "first_q_physical_column_maximum_entry_upper": {
+            "upper_exact": "1732604811/100000000000000",
+            "display": 1.732604811e-05
+          },
+          "highest_physical_column_maximum_entry_upper": {
+            "upper_exact": "402383681/12500000000",
+            "display": 0.03219069448
+          },
+          "all_columns_maximum_entry_upper": {
+            "upper_exact": "402383681/12500000000",
+            "display": 0.03219069448
+          },
+          "physical_columns_maximum_entry_upper": {
+            "upper_exact": "402383681/12500000000",
+            "display": 0.03219069448
+          },
+          "full_matrix_Frobenius_upper": {
+            "upper_exact": "6344235487/100000000000",
+            "display": 0.06344235487
+          },
+          "physical_parameter_matrix_Frobenius_upper": {
+            "upper_exact": "6344235487/100000000000",
+            "display": 0.06344235487
+          },
+          "maximum_column_Euclidean_upper": {
+            "upper_exact": "402383681/12500000000",
+            "display": 0.03219069448
+          },
+          "attaining_column_indices": [
+            32
+          ],
+          "attaining_physical_parameter_indices": [
+            32
+          ]
+        },
+        "global_phase_all_columns": {
+          "geometric_column_maximum_entry_upper": {
+            "upper_exact": "151902291/100000000000000000",
+            "display": 1.51902291e-09
+          },
+          "first_q_physical_column_maximum_entry_upper": {
+            "upper_exact": "985427159/500000000000000",
+            "display": 1.970854318e-06
+          },
+          "highest_physical_column_maximum_entry_upper": {
+            "upper_exact": "732344373/200000000000",
+            "display": 0.003661721865
+          },
+          "all_columns_maximum_entry_upper": {
+            "upper_exact": "732344373/200000000000",
+            "display": 0.003661721865
+          },
+          "physical_columns_maximum_entry_upper": {
+            "upper_exact": "732344373/200000000000",
+            "display": 0.003661721865
+          },
+          "full_matrix_Frobenius_upper": {
+            "upper_exact": "3608313859/500000000000",
+            "display": 0.007216627718
+          },
+          "physical_parameter_matrix_Frobenius_upper": {
+            "upper_exact": "3608313859/500000000000",
+            "display": 0.007216627718
+          },
+          "maximum_column_Euclidean_upper": {
+            "upper_exact": "732344373/200000000000",
+            "display": 0.003661721865
+          },
+          "attaining_column_indices": [
+            32
+          ],
+          "attaining_physical_parameter_indices": [
+            32
+          ]
+        },
+        "curvature_from_beta_error_only": {
+          "geometric_column_maximum_entry_upper": {
+            "upper_exact": "1709303911/500000000000000000",
+            "display": 3.418607822e-09
+          },
+          "first_q_physical_column_maximum_entry_upper": {
+            "upper_exact": "1108867079/250000000000000",
+            "display": 4.435468316e-06
+          },
+          "highest_physical_column_maximum_entry_upper": {
+            "upper_exact": "1648163557/200000000000",
+            "display": 0.008240817785
+          },
+          "all_columns_maximum_entry_upper": {
+            "upper_exact": "1648163557/200000000000",
+            "display": 0.008240817785
+          },
+          "physical_columns_maximum_entry_upper": {
+            "upper_exact": "1648163557/200000000000",
+            "display": 0.008240817785
+          },
+          "full_matrix_Frobenius_upper": {
+            "upper_exact": "324824857/20000000000",
+            "display": 0.01624124285
+          },
+          "physical_parameter_matrix_Frobenius_upper": {
+            "upper_exact": "324824857/20000000000",
+            "display": 0.01624124285
+          },
+          "maximum_column_Euclidean_upper": {
+            "upper_exact": "1648163557/200000000000",
+            "display": 0.008240817785
+          },
+          "attaining_column_indices": [
+            32
+          ],
+          "attaining_physical_parameter_indices": [
+            32
+          ]
+        }
+      }
+    }
+  ],
+  "complete_E_P_H_Leibniz_and_all_column_arrays_kept_only_in_scratch": true,
+  "same_support_r6_base_A7_only_not_alternative_material_used": true,
+  "actual_source_window_r": 4,
+  "physical_q_and_highest_parameter_columns_retained": true,
+  "solver_parameter_scales_applied": false,
+  "actual_binary_rule_or_endpoints_or_point_arithmetic_paid": false,
+  "actual_finite_core_error_paid": false,
+  "original_accepted_validator_reexecuted": false,
+  "original_R102_or_ideal_kernel_recomputed": false,
+  "Jacobian_BVP_or_native_called": false,
+  "current_running_M40_entry_or_input_changed": false,
+  "new_field_or_refinement_accepted": false
+}
