@@ -511,3 +511,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R295§46：相反CM取向的真实周期与两条固定中心因子
 
 逐分支核相反CM标、∞权、p角色和共同Ω/√p归一；Waldspurger给原两支的实际GL1因子。固定辅助正权输入再给另一常数，故同一固定正密度进展上两个中心常数皆非零；对每p的移动因子用辅助7的真实Katz支，除有限深度皆非零。 [同编号全文](results/R295-original-s-inert-marked-poles-and-cartier-readers.md)。
+
+### R295§47：原有符号指定邻居周期在全部充分大偶深度非零
+
+固定m=24的真实signed非零锚，借两支在19字面相同的完整depletion因子与共同Igusa周期，组成一个实际19-adic解析函数。Strassmann给同一进展每p的原D_r指定ξ⁻¹全邻居和除有限偶r外非零；未据此断言原高jet或J′非零。 [同编号全文](results/R295-original-s-inert-marked-poles-and-cartier-readers.md)。

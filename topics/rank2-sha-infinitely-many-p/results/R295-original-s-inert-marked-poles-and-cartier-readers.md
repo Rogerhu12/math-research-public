@@ -597,3 +597,54 @@ In particular (46.2)–(46.3) give nonzero for *both* fixed-in-$m$ factors in th
 For every such fixed $p$, the two moving GL1 factors $L(\psi\eta^{-m}\Lambda_p,1)$, $L(\psi\chi\eta^{-m}\Lambda_p,1)$ are likewise nonzero for all but finitely many distinct $m=(p^2-1)p^r$. Use Katz interpolation now at the auxiliary 7 with the conjugate CM type: the $m=0$ weights have type $(0,1)$; after conjugation the weights for $m\ge0$ have type $(1+m,-m)$, the same classical chamber as §38. The prime $p$ is a fixed tame conductor for this invocation of the 7-adic measure. At $m=0$ (46.2)–(46.3) give nonzero; there is no exceptional zero at 7 since the normalized modified Euler factors of a pure character of total weight one are nonzero in characteristic zero. The restriction to $6\mid m$ is one analytic 7-adic disk because $\eta$ is unramified in its finite unit type to that power and the split local Teich order divides six. A nonzero bounded one-variable Iwasawa function has finitely many zeros on this sequence: in the parameter $m=6x$ the analytic exponential gives a restricted power series on the closed $x\in\mathbf Z_7$ disk, hence Strassmann applies. Distinct positive $m$ give distinct weights. The interpolation factors and primitive-versus-imprimitive corrections at the classical points are nonzero by purity, or one may simply use that a nonzero interpolated product implies the underlying $L$-value is nonzero. This conclusion is for the genuine Rankin factors. It does not identify the complete $p$-adic high-jet limit of the two-branch difference with any one of these central values.
 
 Primary sources: Li Cai, Jie Shu and Ye Tian, “Explicit Gross–Zagier and Waldspurger formulae”, Algebra & Number Theory 8 (2014), pp.2542–2543, (2-1), https://msp.org/ant/2014/8-10/ant-v8-n10-p05-p.pdf . The split 7-adic interpolation used above is the Katz formula in the normalization of F. Castella, Theorem 2.1.1, https://web.math.ucsb.edu/~castella/Kato-cm.pdf ; the weight and Euler-factor conventions at the elliptic characters are those of R295 §38.
+
+## 47. The actual signed faithful Fourier period at almost every even weight depth
+
+Use the conductor-$p$ neighbour note, its labeled opposite CM torus, and its positive-density progression. Write $h_m^\pm$ for the actual two normalized tame theta forms, $d=p+1$, $Q_C=A_*/C$ with transported algebraic $\omega_C$, and
+$$
+        Z_p(m)=\sum_{\sigma\in G_p}\xi(\sigma)^{-1}
+              (h^-_m-h^+_m)(Q_{\sigma C_0},\omega_{\sigma C_0}),
+       \qquad   G_p=\operatorname{Gal}(L_p/F).
+$$
+The fixed physical nonzero $Z_p(24)\ne0$ was proved using the $25/d$ initial coefficient of $h^-_{24}$ and the strictly higher coefficient valuation of $h^+_{24}$, and then transporting $\xi^{-25}$ to $\xi^{-1}$ by the global automorphism fixing every individual value. No fixed-weight arithmetic nonvanishing theorem for the *difference* of two square roots is invoked.
+
+### 47.1. A split auxiliary prime with identical local operators
+
+Use the independent ordinary prime $\ell=19$. It splits in $K$ since $19\equiv1\bmod3$, and $\chi_{-8}(19)=1$ since $19\equiv3\bmod8$. All original tame data have conductors supported at $2,3,17$. Hence $A_0$ and $A_0^c$ agree on the uniformizers of *both* places over 19, by $A_0^c/A_0=\chi_{-8}\circ N$. The two local representations of the primitive branches $\operatorname{AI}(A_0\psi_0^m)$ and $\operatorname{AI}(A_0^c\psi_0^m)$ at 19 have identical arithmetic Satake roots $\alpha_m,\beta_m$, and we select the ordinary unit root in each. The fixed finite tame translations commute with the 19-operators. A single auxiliary prime is used for every target $p$; in particular $19\ne p$ on the indicated progression.
+
+At 19 the complete depletion of each original tame form is
+$$
+ h_m^{\pm,[19]}=(1-\alpha_m V_{19})(1-\beta_m V_{19})h_m^\pm,
+       \qquad V_{19}f(q)=f(q^{19}).
+$$
+It arises from the ordinary stabilized Hida family by applying $1-V_{19}U_{19}$. Evaluate its corresponding toric period using the canonical ordinary marking at 19. That local torus is split. Diagonalize it in the integral basis whose first coordinate is the canonical prime $\mathfrak l$ at $A_*$; this may interchange the two labels under the reversed CM type and causes no issue if the same choice is used throughout. The geometric $V_{19}$ in the unitary automorphic model is $19^{-k/2}R(\operatorname{diag}(19^{-1},1))$, for $k=m+1$. Since the diagonal element belongs to the actual torus, variable substitution in the full toric integral multiplies its value by $19^{-k/2}\mu^*_{m,p}(\mathfrak l)/19^{k/2}$, using the ideal normalization for $\mu^*_{m,p}$. The same scalar applies to both branches, even if their periods vanish. Equivalently their common full depletion factor is
+$$
+  E_{p,m}^{(19)}
+    =\prod_{\lambda\in\{A_0\psi_0^m,A_0^c\bar\psi_0^m\}}
+          \bigl(1-\lambda(\mathfrak l)\mu^*_{m,p}(\mathfrak l)/19^k\bigr).
+$$
+The same formula upon switching the two ideal prime labels uses that same switch in the normalization of $V_{19}$. The two Satake roots of the plus branch give exactly the same unordered pair because $\chi(\mathfrak l)=1$. Each subtracted term has complex absolute value $19^{-1/2}$, as $\lambda$ has total weight $m$ and $\mu^*_{m,p}$ has total weight $k$. Thus $E_{p,m}^{(19)}\ne0$ for every classical $m$ in use. This argument keeps both Euler factors and is independent of any putative equality of the two *global* toric periods.
+
+The actual period of each 19-depleted form is obtained by the same finite sum as in the preceding opposite-torus note, with the canonical 19-marking on its points. Indeed the split compact 19-units lie in the stabilizer of the canonical Igusa direction and of the indicated Iwahori vector at the required cyclic marking. The original multiplicative comparison factor between adelic and algebraic evaluations is identical for the depleted and the undepleted vector at this weight. More intrinsically, choose one Igusa trivialization on $A_*$ at the auxiliary prime. Every $\varphi_C$ has degree $p$ prime to 19, and transports the entire formal-group trivialization to $Q_C$. It transports the canonical differential by exactly the same rule $(\varphi_C^*)^{-1}$ as the algebraic differential. Consequently the comparison of Igusa and algebraic weight-$k$ evaluations is one common nonzero period power $\Omega_{19,*}^{k}$, independent of $C$ and of the branch. With $\Omega_{19,*}$ defined in the convention of R295 §38, the signed finite sum at the Igusa frames of the two depleted forms specializes to
+$$
+                \Omega_{19,*}^{\,m+1} E_{p,m}^{(19)} Z_p(m).
+                                                               \tag{47.1}
+$$
+The nonzero $1/d$ and ordinary toric Haar and archimedean scalars cancel when comparing the depleted and undepleted finite sums. If one writes the Igusa period in the reciprocal convention (47.1) changes by the reciprocal in both branches.
+
+### 47.2. The full selected weight sequence
+
+Fix $p$ in the progression. The marked $Q_C$, the induced Igusa trivializations and the $d$ coefficients $\xi^{-1}$ are fixed throughout the following auxiliary 19-adic interpolation; embed their finite algebraic field at 19. The split ordinary CM Hida families at 19 for the two stated inducing characters, with their $q^1$-normalization, specialize to the stated ordinary stabilizations at weights $k=m+1$. Evaluation of an ordinary family of $p$-adic modular forms on one fixed ordinary Igusa point specializes compatibly. Use this at those $d$ points after $1-VU$ and the same finite tame operators defining the actual physical forms; this is the ordinary Katz/Igusa realization used in R295 §38, with 19 now auxiliary. The tame determinant half-powers from those fixed unitary translations are analytic on $m\equiv24\bmod36=2(19-1)$. Powers of each fixed 19-unit in that translation have a fixed Teich part on this branch, and their principal-unit powers vary by the usual exponential. All these operations are bounded on the corresponding weight disk. The finite signed $\xi^{-1}$-sum therefore gives one analytic function on $m=24+36x,\ x\in\mathbf Z_{19}$. In the weight parameter, the integral ordinary power series restrict to a restricted power series on this closed $x$-disk: the weight-space parameter $(1+19)^{36x}-1$ has norm at most $19^{-1}$. The finite extension of 19-adic coefficient fields for the chosen target $p$ is harmless.
+
+It specializes at every positive classical weight on this branch to (47.1). At $m=24$ it is genuinely nonzero by $Z_p(24)\ne0$ and the common nonzero $E_{p,24}^{(19)}$. Hence Strassmann's theorem gives at most finitely many zeros on the closed $x$-disk. For $p\equiv23\bmod144$ we have $p^2-1\equiv24\bmod36$. If $r$ is even then $p^r\equiv1\bmod3$, whence
+$$
+                  m_r=(p^2-1)p^r\equiv24\bmod36.
+$$
+These are distinct positive integers. We conclude, for each fixed $p$ in the positive-density progression, that for all but finitely many even $r$
+$$
+   \boxed{\ \sum_{\sigma\in G_p}\xi(\sigma)^{-1}\,
+         D_r(Q_{\sigma C_0},(\varphi_{\sigma C_0}^*)^{-1}\omega_*)\ne0\ .\ }
+$$
+Here $D_r=(h^-_{m_r}-h^+_{m_r})/p^{r+1}$ is the original divided form. Only algebraic nonzero is transferred when making this last division; no uniform $p$-adic lower valuation follows from the 19-adic argument. The finite exceptional depths may depend on $p$. This is the genuine signed angular reader on the specified $p+1$ neighbours, in the original growing weights, not the $(p^r-1)$-jet with the full variable amplitude $W/U_C^{p^r}$. The problem of passing its nonvanishing to the original $J_p'(0)$ remains.
+
+Primary references: the split CM/Igusa specialization in the form used in R295 §38 is discussed in F. Castella, “On the $p$-adic variation of Heegner points”, (2.3) and Proposition 2.5, https://web.math.ucsb.edu/~castella/Heegner.pdf . The toric translation and the ideal normalization are in the preceding opposite-torus note and R295 §38.
