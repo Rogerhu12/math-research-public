@@ -4,7 +4,7 @@
 
 ## 1. 授权、规则、拉取
 
-- 最近实际pull后双README已读锚 `bf51b86052322fc80a64b8fe1355ce0b1bf1f2b9`（2026-11-29 01:37 UTC）。
+- 最近实际pull后双README已读锚 `3c353b34edfc449ae58540e3ddac065a5e416889`（2026-11-29 01:39 UTC）。
 - 私库01:01:20真pull已读 `342f797b5d95ca621b35427c97511b00cb775de9`，README空diff，QUEUE仍本会话/2026-11-29进行中（原push e206633f…）；最迟02:01 UTC再pull。
 - 每条结论单推，push前pull/rebase核根/课题README，变化只读diff即执行并记锚；两库至少每小时pull，NFF立即循环rebase/push、不force。PAT仅CLI。H<10KB、单MD<100KB、课题<200MB。§15科学/证书数组不进Git/Release；§12不另设审批或重复门；§16新agent显式gpt-6.2-astra/ultra/forknone。API403不换端点规避，正常CLI Git。
 - 真完成：同一完整g/参数/t域、连通闭C²嵌入连续族，H内点/径≥.2D、整像held≥.1D不对齐，全E3 δE>0，全时reach≥.03D、全域全时metric≤1e−6，空间/频率/时间精化到机器或求解容差，多个t小网格、明确严格存在差距，再提高比例。λ<1/有限pair/条件预算不是完成。
@@ -43,6 +43,6 @@
 
 R91/R94真窗与A≤8/9、R95真β、R96帽Hessian≤23/10、R97有限全C² pair、R98时间h²/Gram、R99全同伦条件几何已付，不当新场常数。R102材料导数/12接头/全尾已付；R104/R105按每K每阶取合法较小界，K97曲率3.71763/Γ″8.86452仍不足当前门。
 
-[R106](results/R106-material-core-Gauss12-measure-remainder.md)理想GL12绝对Peano核真BigInt13段1664叶、1376986/10^16<sup|K6|<137736/10^15，完整12接头测度/参数A7/内外层与center式已付，报告864e5d83…已保存。[weighted全列](notes/2026-11-29-analytic-weighted-gauss12-all-columns.md)真0、25/33完整物理列、报告39d222d7…已保存；.128/M24与.256/M32几何phase界1.197614e−12/1.519023e−9，最高物理列3.445047e−6/.003661722，完整Frob5.537790e−6/.007216628；上界不是实际误差。[理想嵌套position全列](notes/2026-11-29-analytic-ideal-position-Gauss12-all-columns.md)已真0/.331475s/15552KiB：原64外层/24内层、完整接头和center，几何上界8.592117e−11/2.445444e−8，全列Frob .0003414558/.09621814；最高物理列仍宽，不隐藏。报告b935e736…待增量保存。原binary规则/affine/反演/点值/累加/有限center尚未付，高jet新结果核/推中，理想预算不冒有限核心证书。
+[R106](results/R106-material-core-Gauss12-measure-remainder.md)理想GL12绝对Peano核真BigInt13段1664叶、1376986/10^16<sup|K6|<137736/10^15，完整12接头测度/参数A7/内外层与center式已付，报告864e5d83…已保存。[weighted全列](notes/2026-11-29-analytic-weighted-gauss12-all-columns.md)真0、25/33完整物理列、报告39d222d7…已保存；.128/M24与.256/M32几何phase界1.197614e−12/1.519023e−9，最高物理列3.445047e−6/.003661722，完整Frob5.537790e−6/.007216628；上界不是实际误差。[理想嵌套position全列](notes/2026-11-29-analytic-ideal-position-Gauss12-all-columns.md)已真0/.331475s/15552KiB：原64外层/24内层、完整接头和center，几何上界8.592117e−11/2.445444e−8，全列Frob .0003414558/.09621814；最高物理列仍宽，不隐藏。报告b935e736…待增量保存。原binary规则/affine/反演/点值/累加/有限center尚未付，[理想Γ³–Γ⁵全列](notes/2026-11-29-analytic-ideal-supplied-Gamma3-5-all-columns.md)真0/.561096s/19960KiB；Γ5几何界4.050254e−8/.001181904，全列Frob .2289723/7819.556，宽界照留。原evaluate只返0..2，Γ5/高参数jet是明确延伸，未对有限position求导；报告dbfd8459…。理想预算不冒有限核心证书。
 
 R101全QR逆缺陷/非线性球理论已付、实际q*和同g无限可求和尾未付，不额外卡README数值精化；R103局部c/ζ/差频不冒累计原因。旧R82/R89/R90全E3/1152段metric不重算。继续真实λ1及同g全部完成标准，不阶段收尾。

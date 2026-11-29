@@ -1,0 +1,167 @@
+{
+  "schema": "actual_complete_ideal_supplied_Gamma3_to_5_scalar_receipt_v1",
+  "confidence": "proved conditional supplied-jet estimate with actual exact-rational evaluation",
+  "source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/ideal_supplied_high_core_jets.py",
+    "sha256": "6d32a0964328c723755a17a1992b3201169668c6bd54714030cf66b5cd8ab728",
+    "bytes": 15453
+  },
+  "proof": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-29-analytic-ideal-supplied-Gamma3-5-all-columns.md",
+    "sha256": "30cc29cbafe278060bfce12e2f9408c9b9316042f92ba4e794b3e9c05e36a0c7",
+    "bytes": 11081
+  },
+  "external_report": {
+    "path": "/tmp/held10-analytic-7c4e33ee17de-20261129/ideal-supplied-Gamma3-5-all-columns-a/report.json",
+    "sha256": "dbfd8459b09e8c738ed0ab8856bceade8be624cfeb43cfe5614301f16d58e95f",
+    "bytes": 4113935
+  },
+  "actual_execution": {
+    "tool_chunk": "25cc4b",
+    "exit_code": 0,
+    "computed_utc": "2026-11-29T01:26:20.777196+00:00",
+    "seconds": 0.5610962540013134,
+    "maximum_rss_KiB": 19960,
+    "command": [
+      "python",
+      "-B",
+      "topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/ideal_supplied_high_core_jets.py",
+      "--position-report",
+      "/tmp/held10-analytic-7c4e33ee17de-20261129/ideal-position-gauss12-all-columns-a/report.json",
+      "--weighted-report",
+      "/workspace/scratch/7c4e33ee17de/held10-analytic-work/ideal-weighted-gauss12-all-columns-20261129-a/report.json",
+      "--outdir",
+      "/tmp/held10-analytic-7c4e33ee17de-20261129/ideal-supplied-Gamma3-5-all-columns-a"
+    ]
+  },
+  "paid_position_report": {
+    "path": "/tmp/held10-analytic-7c4e33ee17de-20261129/ideal-position-gauss12-all-columns-a/report.json",
+    "sha256": "b935e73677369418c0a4e667832f9255155a5d9844bff863c6cd1034911cc254",
+    "bytes": 1550966
+  },
+  "paid_weighted_report": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-analytic-work/ideal-weighted-gauss12-all-columns-20261129-a/report.json",
+    "sha256": "39d222d785a0aff82e0e4d1a2bef60ddd7766db6b22d2b0b1689096f90a6ee13",
+    "bytes": 1128198
+  },
+  "actual_source_scalar_results": [
+    {
+      "source_role": "historically_original_accepted_lambda0128_M24",
+      "source_modes": 24,
+      "source_lambda_exact": "1152921504606847/9007199254740992",
+      "source_run": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-material-continuation-20261128/attempt-001/run.json",
+      "source_run_sha256": "683d916f31de1406defc42fd7630efdc127aaf093e529ed7ab8b2030c1ec7d9c",
+      "source_raw_sha256": "18d8b8529b37987b1beb2225e79fcfd77c9d95c07a615cb6deb1d551621d3598",
+      "source_physical_sha256": "fc41587afad86727f7d15ff1c501b760bcef8f2db3d5a3980c6e960fd9a03e9b",
+      "complete_column_count": 25,
+      "new_order_scalar_bounds": [
+        {
+          "position_derivative_order": 3,
+          "geometric_column_upper": {
+            "upper_exact": "2385197089/50000000000000000000",
+            "display": 4.770394178e-11
+          },
+          "complete_Frobenius_upper": {
+            "upper_exact": "89393413/400000000000",
+            "display": 0.0002234835325
+          }
+        },
+        {
+          "position_derivative_order": 4,
+          "geometric_column_upper": {
+            "upper_exact": "478328399/500000000000000000",
+            "display": 9.56656798e-10
+          },
+          "complete_Frobenius_upper": {
+            "upper_exact": "4755858477/1000000000000",
+            "display": 0.004755858477
+          }
+        },
+        {
+          "position_derivative_order": 5,
+          "geometric_column_upper": {
+            "upper_exact": "2025126793/50000000000000000",
+            "display": 4.050253586e-08
+          },
+          "complete_Frobenius_upper": {
+            "upper_exact": "1144861469/5000000000",
+            "display": 0.2289722938
+          }
+        }
+      ]
+    },
+    {
+      "source_role": "original_complete_lambda0256_M32_return_metric_failed_not_accepted",
+      "source_modes": 32,
+      "source_lambda_exact": "1152921504606847/4503599627370496",
+      "source_run": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/run.json",
+      "source_run_sha256": "e0d745d22d9079014073a58ebdab8d6aef2b4a192efe20c5cd64e14076a08ea9",
+      "source_raw_sha256": "cadad1a16ffc72a712994e62bc7151436f33a0631b015d3291c0f1d6d0a1cb93",
+      "source_physical_sha256": "b1c79a3701d8352484b8fdb276adf760b7947894fe845ca7413a7969ac0fdcc2",
+      "complete_column_count": 33,
+      "new_order_scalar_bounds": [
+        {
+          "position_derivative_order": 3,
+          "geometric_column_upper": {
+            "upper_exact": "15823739/125000000000000",
+            "display": 1.26589912e-07
+          },
+          "complete_Frobenius_upper": {
+            "upper_exact": "3158993503/5000000000",
+            "display": 0.6317987006
+          }
+        },
+        {
+          "position_derivative_order": 4,
+          "geometric_column_upper": {
+            "upper_exact": "247850347/31250000000000",
+            "display": 7.931211104e-06
+          },
+          "complete_Frobenius_upper": {
+            "upper_exact": "2261625981/50000000",
+            "display": 45.23251962
+          }
+        },
+        {
+          "position_derivative_order": 5,
+          "geometric_column_upper": {
+            "upper_exact": "590951697/500000000000",
+            "display": 0.001181903394
+          },
+          "complete_Frobenius_upper": {
+            "upper_exact": "390977773/50000",
+            "display": 7819.55546
+          }
+        }
+      ]
+    }
+  ],
+  "scope": {
+    "new_position_orders": [
+      3,
+      4,
+      5
+    ],
+    "all_geometric_and_physical_support_columns": true,
+    "original_r4_window_unchanged": true,
+    "solver_pscale_logq_or_simultaneous_amplitude_chain_applied": false,
+    "original_core_J_field_BVP_or_rule_called": false,
+    "prior_position_weighted_R102_or_kernel_recomputed": false,
+    "original_evaluator_returns_position_orders": [
+      0,
+      1,
+      2
+    ],
+    "original_evaluator_returns_geometric_curvature_orders": [
+      0,
+      1,
+      2
+    ],
+    "Gamma5_requires_explicit_curvature_third_derivative_extension": true,
+    "high_physical_columns_require_explicit_Q_derivative_extension": true,
+    "derivatives_of_finite_GL_position_inferred": false,
+    "actual_binary_rule_point_arithmetic_and_accumulation_paid": false,
+    "new_accepted_field_or_metric_geometry_time_Cauchy_claim": false
+  },
+  "storage_policy": "Only source, proof, identities, execution and twelve outward scalar endpoints are public; complete regenerable recurrences and column arrays remain external."
+}
