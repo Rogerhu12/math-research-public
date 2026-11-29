@@ -402,3 +402,36 @@ $$
             \rangle_{q_2}.
 $$
 式左边由 (4.10) 是固定非零单位乘原 $H_0-H_1$；涉及 $k'$ 时固定任一非零坐标并经双线性延标。右边是两条原未分歧评价经规范局部配对后的乘积。在 $\chi_5$ 扭，$r$ 处 $H^1=0$，其余除 $q_1$ 外均为原有限条件。由 $E^{(5)}$ 的秩零中央值与同一横向替换，$z_\psi(q_1)^+$ 位于一条定义在 $k_0$ 上的一维非零改 Selmer 线中。因而其系数域向量只是固定 $k'$ 标量乘原线生成元。相应 $k_0$ 的两条 Kummer 限制落在 $V\otimes\chi_{-3}$ 与 $V\otimes\chi_5$，它们作为 $\mathrm{Gal}(L/\mathbf Q)$ 模不可同构：在 $\mathrm{SL}_2$ 上的互换必为标量，而 $\chi_{-15}$ 在满像域的行列式域外还有独立作用（$p$ 与 $15$ 互素）。共同核像对两个单模都满，故为直和。可在同一个允许的 Frobenius 陪集中分别指定右边两个真有限评价。在不同 $q_2$ 之间比较数值时须同时固定当地惯性发生元与 Tate 定向；非零、零及每个 $q_2$ 上的上述等式不依这些单位。
+
+## 14. 原无权两父双导数为一个有理 Selmer 类的线性评价
+
+以下使用同一个 $E=389{\rm a}1$、$K=\mathbf Q(\sqrt{-15})$、$H=K[1]$ 及通常复共轭 $s$。原曲线的 $-15$ 扭有最小方程 $[0,0,1,-525,-3344]$，其 $c_4,c_6$ 分别为 $25200,2889000$。Cremona 原表 allbsd.80000-89999，blob 4e1344cd614b16c395319aa17a708cd43c8ebd95，原行
+$$87525\quad t\quad1\quad [0,0,1,-525,-3344]\quad 0\quad1\quad2
+\quad1.01820097082651\quad2.03640194165302\quad1.00000000000000\quad1.$$
+按该作者 ecdata 的 Table FOUR 秩零有理因子、解析 Tate–Shafarevich 数的精确约定，这给 $L(E^{-15},1)/\Omega_{\mathrm{Cremona}}=2$。因而 $\mathrm{Sel}_p(E^{-15}/\mathbf Q)=0$ 对一切充分大的 $p$。同样已有 $E^{-3}$ 与 $E^5$ 的此结论。本节对 $E$ 的原 Selmer 群完全保留。
+
+先取任一使残余 Frobenius 为规定复共轭、又保原角根约束的 $q_1$。如需在下文得到严格原 Selmer 类，选这处检出固定非挠原 MW 点的模 $p$ Kummer 类。对 $d=-3,-15$，将 $E^d$ 的 $q_1$ 有限条件换成原环类横向线，其群均为一维。固定非零生成元 $u_d$。原本的两个横向线确可用同一条当地扩张：对 $K$ 惰性时 $K_{q_1}$ 是未分歧二次域，环类惯性扩张在次数的 $p$ 部上对应本地单位商，保 $\mathbf Q_{q_1}^\times$ 的规范扩张；若换用下面的 $K'=\mathbf Q(\sqrt{-3})$，两者相同。对 $H$ 的限制及指定特征下降用 $4$ 可逆。
+
+选固定的一处负 admissible $r$，$s_r=s,\ \rho(\mathrm{Fr}_r)=\operatorname{diag}(-1,-t)$；同时使两条 $u_d(r)$ 非零。两限制均为 $s$-负，平方 Frobenius 的变化在实际 $-1$ 线上为乘二；前节的 Sah 与双超平面引理给这次选择。令 $z_{\chi,r}(n)$ 表示在真正不定 $389r$ 升层的同一剩余商上，对原两父点按角色 $\chi=1,\psi$ 先相加再作各 $D_q$ 的导出 Kummer 类。$\chi=1$ 时须用张文的规范 Jacobian/Hecke 除去点的次数；取原同一本征商，固定 Hecke 辅助也可用 $(T_t-(t+1))/(a_t-(t+1))$ 且分母为研究位单位。由 (4.10) 与已证 $P_\psi$ 单位，第一次在全域配 $u_{-3}$ 与 $z_{\psi,r}(1)^-$，立得 $z_{\psi,r}(1)^-$ 在已先取的 $q_1$ 有限非零，故原属差线也未损失。
+
+置 $w_{K,r,q_1}=z_{1,r}(q_1)^+$。这是 $H^1(\mathbf Q,V\otimes k')$ 的原有理分量。$r$ 处 $H^1(\mathbf Q_r,V)=0$，两父、共轭射线的其余地方均在原有限局部条件之内，$q_1$ 处为横向。若 $q_1$ 检出原 MW 点，则原 Selmer 的 $q_1$ 有限像已经满直线；在只放松 $q_1$ 后全体局部像仍各向同性，所以仍恰有限线。于是 $w_{K,r,q_1}$ 属
+$$
+ \ker\big(\mathrm{Sel}_p(E/\mathbf Q)\otimes k'\longrightarrow
+                        H^1(\mathbf Q_{q_1},V)\otimes k'\big).
+$$
+这个结论没有假设原 $p$-Selmer 的任何上界。
+
+对每个允许的第二素数 $q_2$ 置 $M=q_1q_2$。无权 $z_{1,r}(M)^-$ 属 $\chi_{-15}$。配 $u_{-15}$ 与该类，$q_1$ 是横向–横向，各处只剩 $r,q_2$。因此
+$$
+ \langle u_{-15}(r),\, \operatorname{sing}_{r}z_{1,r}(M)^-\rangle_r
+  =-\langle u_{-15}(q_2),\,\mathrm{fs}_{q_2}w_{K,r,q_1}(q_2)\rangle_{q_2}.
+$$
+左式依 Zhang (4.10) 是固定 $r$ 的非零归一乘 $H_0(\phi_{389})+H_1(\phi_{389})$。右式是两个规范 Kummer 评价的 Tate 配对，用原发生元、真正的相对 Frobenius 与前节给出的 $F-a_{q_2}$。如 $w_{K,r,q_1}\ne0$，取其非零 $k_0$-坐标。对任一其他固定可解角根约束，用同次 Frobenius 复共轭及双超平面选择使右边两个有限评价同时非零。反之 $w=0$ 时对所有 $q_2$ 原无权双导数皆零。于是对已选 $q_1,r$，有真等价
+$$
+ w_{K,r,q_1}\ne 0\quad\Longleftrightarrow\quad
+ \exists q_2:\ H_0(\phi_{389})+H_1(\phi_{389})\ne0 .
+$$
+此条件按原 R1079 §1 足以推出通常全 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。故坏必使所述原有理 Selmer 类本身为零。尚需对无穷 $p$ 证出这样的 $w$ 非零。
+
+原表与周期约定来源：John Cremona, [ecdata Table FOUR](https://johncremona.github.io/ecdata/)，原数据 [allbsd.80000-89999](https://github.com/JohnCremona/ecdata/blob/master/allbsd/allbsd.80000-89999) 的 blob 如上。这里 Ω_Cremona 指该原表的实周期，不将它与另一最小正周期规范混用。原表的精确秩零有理因子给 L 值非零；未假设实际 Sha 的数值等于表内解析 S。
+

@@ -12,7 +12,7 @@
 - 最新实际pull --rebase：公开14:53:03 UTC/main 4f3f76f19ae94089e63dae8b9ba04980dae3e81b（2026-11-29），私库14:53:10 UTC/main 8a2cd9b843682a141ea566dbbeda788acdd5193b（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 **实际pull曾于14:53恢复；14:57执行器再次断连。** 10:55—14:42不可用期间依根README8用API逐条保存小文本，所有快照均未冒作pull。14:42短暂恢复后重建两库blob:none/稀疏/256历史；满盘阻断index/ref后活动gitdir/index/objects/工作树全置tmpfs，旧持久草稿保留。首两库成功公开14:53:03、私库14:53:10；最新实际提交见上。14:57创建提交进程被执行服务拒绝，API确认尚无该结论，恢复备用提交。完整经过及恢复路径见[恢复记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。恢复后检查残留修改、实际两库pull、只读README差异；API不计pull。
-2026-11-29 14:59:15 UTC备用通道已读公开 336b97ce93351755def5fd9a58c68ee868c20295、私库 f5d779f165afc77e647b94e2b292f3612bdde687；四README同blob、QUEUE保持。API不是pull。
+2026-11-29 15:00:05 UTC备用通道已读公开 69a9aecfd853c26724384414ad907d0d7b3168d8、私库 02fbc817b1037d9ad819405289a38ef44e9389d5；四README同blob、QUEUE保持。API不是pull。
 已推R295至§56及§§58–73（§57待原稿）、R1077至§47、R1078至§37及§§41–48（§§38–40待原稿）。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
@@ -39,8 +39,10 @@ R1078已推§§1–37及§§41–48；§§38–40冻结原稿仍待执行器恢�
 
 ## 固定 389a 的原双导数
 
-[R1079](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)已推§§1–13。原两CM父、两log及BD–Zhang逐点图保通常读者；负admissible处H¹(Q_r,V)=0保原正Selmer。§§2–9保固定389 Shimizu/四项CM母、固定Hecke和深389两U首格，但旧平均全补项不可删。§§10–12真两负升层及全Atkin符号给属差单位，同一剩余本征行上两次有限–横向换型已付；原坏仍只杀无权和。
+[R1079](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)已推§§1–14。原两CM父、两log及BD–Zhang逐点图保通常读者；负admissible处H¹(Q_r,V)=0保原正Selmer。§§2–9保固定389 Shimizu/四项CM母、固定Hecke和深389两U首格，但旧平均全补项不可删。§§10–12真两负升层及全Atkin符号给属差单位，同一剩余本征行上两次有限–横向换型已付；原坏仍只杀无权和。
 §13用E^(−3)、E^5的秩零通常Selmer，双曲局部线与PT把双q属差单位直接接回固定φ389。精确全局配对给H₀−H₁为两真实Kummer评价乘积；两不同二次扭的共同核为直和，可同一Frob分别控制。坏时H₀+H₁=0，两个单父可相反单位；无权原槽仍待非零。
+
+§14E^(−15)原87525t1的精确中央比2给秩零参考；原H₀+H₁是指定w=z_(1,r)(q₁)^+与u_(−15)的局部配对，w≠0⇔某允许q₂的原无权读数非零。q₁检测MW时w在原usual strict-q₁；无穷p的实际w非零仍缺。
 
 ## 其他未闭原路线和禁重开边界
 
