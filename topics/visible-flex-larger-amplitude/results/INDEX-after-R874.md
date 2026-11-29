@@ -449,3 +449,5 @@
 - **Run121正式源** — [完整79输入请求](../computations/run121-compensated-common-rotation-request.json)：共同轴转/四锚真补偿、三家各3原粗种子及同父完整续接；18阶段/9冻结/207相21网，启动后实际身份与数值由各原job登记，未授全g。
 
 - **Run121实际启动** — 源ed7a15af4743c85f2cb2c59028ee91ef1abdcee4，[run46285742402](https://github.com/Rogerhu12/math-research-public/actions/runs/46285742402)，三家正式job与79/79完整源投影均实核；首观察尚无stage结论。
+
+- **R980** — [两全equator真容差与实际整像面积障碍](R980-three-row-tolerance-on-both-entire-equators-the-two-end-sectors-and-a-closed-macroscopic-shell.md)：同场reach>.05/宏观、全端和正宽equator tol；整像面积亏迫余处Gram>.0027，不能只换标签。

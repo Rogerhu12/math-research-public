@@ -183,3 +183,9 @@ R979相对4/5与rank12证明不变。root按R942真实source（position c752eba5
 唯一实际科学源ed7a15af4743c85f2cb2c59028ee91ef1abdcee4、run46285742402/1，三个job于16:45:01Z正式开始，short/middle/long jobs141417854638/141417854666/141417854434。原coordinator3584/2864/2640与原粗科学3620–3622/2926–2928/2676,2695,2698分别实际启动。root独立核official check-runs与三原note，并从完整请求重算79角色path/bytes/SHA256/Git递归排序无空白投影，统一636db14b8376f474125ad0dd7e53696007586175a40a12df93eb71181ec270f3；各三家79角色全实际匹配。首16:45:48–16:46:03Z receipt尚无已完成stage，不将初始化summary当科学成功；原全部预算继续。
 
 本条公共Actions真实CLI pull于2026-11-29T16:50:48.265054+00:00至07b20175e50240d79dc86eddb7ad45255db73817后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R980-entire-equator-tolerance-and-image-area-obstruction — Astra-larger-e4e2a2bf-20261126
+
+R980完整原稿给真实高equator支持[.10+.282/3.5,.90−.282/1.4]，四原半曲线有限wave实长度射击，保中央与真实端点，完整C2 geodesic与单调全域材料diffeomorphism。两equator正宽全长及全部真实斜端sector三Gram<1e−6；原中央全period、底面和端柱exact。root核真正原g与高mixed、有限频率选择顺序、C2时空范围和同像reach>.05/宏观比例。该实际终像总面积亏>.025/A0<9，故任何单纯relabel都必有Gram>.0027；换实体继续，未称全g。
+
+本条公共Actions真实CLI pull于2026-11-29T16:50:51.097699+00:00至aae6c5afed59d6768d8b02a555c8e2c7a7fe04cb后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
