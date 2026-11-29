@@ -603,3 +603,52 @@ $$
       =\zeta^{-u_e},\qquad \zeta=z/{}^Cz .
 $$
 以 $Q$ 为负物理原点时同式为 $\zeta^{\delta_\pi u_e^-}$，择反 Tate 轴用 §25.1 相应行。若不先分裂 $S$ 或不作顶级的规范嵌入，系数不能任意逐项扭转。$\zeta$ 原在 $\mathbb F_{\ell_*^2}$，且 §22 的 $z$ 的整个 $p$-初等分量就是 $\zeta^{1/2}$。因此真实水平导数检测的阶恰 $p^e$。这支付了某个实际多素水平原导数与原野 Miller 值之间的非零比较。辅助素数目为真正的 $r=\dim H^2_{\rm old}(\bar W)$；当旧 Selmer 有更多方向时，这个数随之增加。此处尚未将标记固定到两个辅助素、或得到 $r\le2$ 于无穷 $p$。
+
+## 26. 通常 Selmer 余秩决定所需水平素数，有限旧挠群只付一次整 Smith 代价
+
+续 §§25.2–25.5。使用同一真实 $W=T_\eta^{-1}(1)$ 和原平滑 Robert 源。令
+$$
+ H^2_{\rm old}(W)\simeq \mathbb Z_p^n\oplus C,\qquad
+ n=s_E-1,\qquad C\simeq\bigoplus_{a=1}^t\mathbb Z/p^{e_a},\qquad
+ c=\sum_{a=1}^t e_a .
+$$
+有理秩等式是 R1078 §2 的原通常 Selmer 严格控制；全域有限生成，$\mathrm{cd}_p=2$。$H^1_{\rm old}(W)$ 是秩 $n+1$ 的自由模，因为剩余 $H^0=0$。给定 $b>c$ 和 $P_W\in H^1_{\rm old}(W)$ 本原，如 §25.2 的固定物理非挠点。写 $A_b=\mathbb Z/p^b$。
+
+### 26.1. 只在两个自由格上选择 Frobenius
+
+用 §25.2 真实有限局部 $H^0=0$ 及 Poitou–Tate 得
+$$
+ D_b=H^1_{\rm str}(K,V_b)\simeq
+        \operatorname{Hom}(H^2_{\rm old}(W)/p^b,\mathbb Q_p/\mathbb Z_p).
+$$
+逆系统 $V_{b+1}\to V_b$ 对偶的 $H^2_{\rm old}(W)/p^b\to H^2_{\rm old}(W)/p^{b+1}$ 是乘 $p$，由 $H^3=0$ 或由同一复形的系数映射核实。因此严格整格 $D_\infty=\varprojlim_b D_b$ 自由秩 $n$，其 $D_b$ 中的像恰 $\operatorname{Ann}(C)$；在任一分解中为自由直因子 $A_b^n$。它在 $D_1$ 中仍有 $n$ 个独立方向。$H^1_{\rm old}(W)/p$ 亦由系数短正合单射至 $H^1_{\rm old}(\bar W)$，维 $n+1$。以 §25.2 的同一双角色独立 Kummer/Chebotarev 选择恰 $n$ 个 $\lambda_i$，分裂 $E[p^b]$ 及 $P$ 的 $W$ 轴 $p^b$ 除点，在 $D_\infty/p$ 上的 $n$ 个评价为基；在 $H^1_{\rm old}(W)/p$ 上 $n$ 个评价的核恰 $\mathbb F_p\bar P_W$。不要求它们控制所有非提升的模 $p$ 类。因 $E[p^b]$ 分裂，各 $\lambda_i$ 的 $H^1(k_i,V_b)$ 是自由 $A_b$ 线，故在 $D_\infty/p^b$ 上评价同构。Gysin 左箭头 $A_b^n\to H^2_{\rm old}(W_b)$ 投到自由商是同构，其原箭头单射，余核同构 $C$。由局部化
+$$
+ H^1_{\rm new}(W_b)=H^1_{\rm old}(W_b),\qquad
+ 0\to C\longrightarrow H^2_{\rm new}(W_b)
+ \xrightarrow{\rm res}\bigoplus_i H^1(k_i,W_b(-1))\to0 .
+$$
+右端为 $A_b^n$，故此列整分裂，但不预选规范分裂。在模 $p$ 作相同 Gysin，$H^1_{\rm new}(\bar W)=H^1_{\rm old}(\bar W)$ 且 $h^2_{\rm new}(\bar W)=n+t$。特别所有可用的一次类在新增地点未分歧。
+
+### 26.2. 带全部旧有限挠的最高子式
+
+现在取 $S=A_b[X_1,\ldots,X_n]/(X_1^2,\ldots,X_n^2)$、$J=(X_i)$。§24.1 的原极小矩阵在该商有大小 $(n+t)\times(n+t+1)$。其增广余核按上式是 $C\oplus A_b^n$。取与 $\mathrm{res}$ 相容的 Smith 基，把 $C=\ker\mathrm{res}$ 的生成元安在前 $t$ 个目标坐标，末 $n$ 个为实际留数目标。这样的定基可直接构造：先取余核中所需的 $t+n$ 个生成元，并提升至自由目标模；模 $p$ 它们是基，故提升构成基。此时关系子模就是前 $t$ 个坐标中的 $p^{e_a}$ 倍；用源内的基变换得增广矩阵
+$$
+ \begin{pmatrix}\operatorname{diag}(p^{e_1},\ldots,p^{e_t})&0\\
+                 0&0\end{pmatrix}.
+$$
+由于 $b>c\ge e_a$，每个挠核生成元 $p^{b-e_a}$ 模 $p$ 为零。于是增广核约化到 $H^1_{\rm new}(\bar W)=H^1_{\rm old}(\bar W)$ 的像为恰 $n+1$ 维，由原可提升整数类张满。$P_W$ 可作为最后一个自由源基：先提升其自由坐标的本原向量，然后用比例为 $p^{b-e_a}$ 的挠核坐标调整其精确类；这一列运算保增广矩阵。
+
+所有最高子式次数至少 $n$。达到 $n$ 次必须使用全部 $t$ 个常数 Smith 枢轴，因为漏任何一个则至少需要 $n+1$ 个 $J$ 因子，而 $J^{n+1}=0$。剩余 $n$ 个线性因子只能来自最后 $n$ 行和最后 $n+1$ 列。它们正是实际自由留数对上述增广核类的一阶 Bockstein，因 $H^1_{\rm new}(W_b)$ 在每个 $\lambda_i$ 未分歧，第 $i$ 行只含 $X_i$ 倍该处 Frobenius 评价和取向。对固定 $P_W$ 该行整零，对其余自由列余下 $n$ 次子式模 $p$ 为单位。每个省掉挠列的最高子式原已因次数过高消失。故原 §24.1 的完整物理源严格给
+$$
+ Z_{\Sigma_+,S}=p^c u_b X_1\cdots X_n\ \kappa_b(P_W),
+ \qquad u_b\in A_b^\times.
+$$
+$u_b$ 依定向，但 $u_b\bmod p$ 非零，且 $c$ 由旧开复形、与辅助素和目标精度无关。这里 $S$ 没有阶乘，也未把 $p^c$ 约去。固定原曲线与研究 $p$ 时，$b$ 可任意增大。若 $C=0$ 即回复 §25.4。
+
+### 26.3. 真正单水平素的有限证书及野 Miller 阶
+
+对任何至多 $m$ 个辅助素（不要求上面为证明所选的特定素），§24.2 整 Smith 结论在原 $T=0$ 有 $J^n$ 消失下界。其证明只需新地点 $W(-1)$ 的有理 Frobenius 非一；对良分裂 $\lambda$ 这成立，因为 $\psi_\eta(\lambda)$ 的复绝对值是 $\sqrt{N\lambda}>1$。在 $m$ 个不同方幂零方向中 $J^{m+1}=0$。因此当 $m<n$ 时，任意这样的原区域完整源都为零，无论 $b$ 为何。与 §26.2 合并，原源一个非零方幂零水平证书所需的最小不同辅助素数恰 $n=s_E-1$，允许提高精度以支付 $p^c$。Gebel–Pethő–Zimmer, *On Mordell’s Equation*, §2 以一般二下降或同源三下降确认全部 $|k|\le10000$ 的有理秩不依赖 BSD；§5.1 明给 $|k|<100$ 的有理秩至多二。与 R1078 §1 对正负各两点的独立下界合并，两固定曲线的 Mordell–Weil 秩均恰二。因此对每条曲线，最小数为一、存在至多两个辅助素的非零证书、$s_E=2$、通常 $\Sha(E/\mathbb Q)[p^\infty]$ 有限这四项等价；其中至多二与恰一的等价还用 $p$-parity。原刊 [§§2、5.1](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9BCC27AD0EA056233BFF224A5EEEDD7A/S0010437X98000153a.pdf/on_mordells_equation.pdf)。
+
+§22 的野测试可配任意选定 $e\ge3$：令 $d\ge\max(e,5)$，$j=3(d-1)+e$，$m=p^{d-1}$，$h=p^{j-d}$，$k=3d\le j$。$c_0=1+p$、$-\ell\equiv c_0^m\bmod p^j$，原短包 Abel–Jacobi 仍是 $(p-1)m^3A_j$，阶恰 $p^e$。两原点、$C$-Frobenius 与 Weil 互反的证明逐项不改；原 $S_m^3$ 有真实的 $p^{3d}$ 预算，而野单项在 $\mathbb F_{\ell^{2h}}^\times$ 的最大可除指数是 $j-e=3(d-1)$。取 §26.2 的 $b=e>c$，§25.5 真顶值为 $\zeta^{-p^c u_b}$，阶恰 $p^{e-c}$。若需给定阶 $p^{e_0}$，选 $e=c+e_0\ge3$ 再选 $d$ 与实际分点；Weil 可容性给 $\zeta^{p^c}=e_{p^{e_0}}([p^c]S_\pi,[p^c]S_\beta)$。若 $c+e_0<3$，先取更大的 $e$ 构造，再将已得根投到所需阶。没有通过在原有限域中直接除 $p^c$ 来抬高阶数。
+
+原问题尚需给无穷研究 $p$ 的单素或二素非零实际值。这里排除了残余 $H^2$ 有限挠在辅助素个数上的额外代价。

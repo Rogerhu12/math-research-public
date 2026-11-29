@@ -479,3 +479,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R1078§25：实际水平Robert混合导数与单个野Miller值
 
 在真实有限射线方幂零商，用同时控制旧严格对偶和原Mordell线的辅助素，证明完整Robert顶项等于单位乘原Kummer类；在独立的原惯性测试素，其Weil读数就是原野Miller值的本原幂。辅助素数为旧残余H²维数，尚未压至两个。 [同编号全文](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。
+
+### R1078§26：有限旧挠仅付整Smith成本，最小水平素数等于通常余秩减一
+
+只控制两整自由格即可用恰n=s_E−1个辅助素；旧有限H²挠以p的固定c次幂进入完整原Robert顶项，提高精度即保野Miller检测。GPZ无条件下降核实两固定曲线秩恰二；单素或至多二素非零证书与通常全Sha的p初等部分有限等价，尚未证于无穷p。 [同编号全文](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。

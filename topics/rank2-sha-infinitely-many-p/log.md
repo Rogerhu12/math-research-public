@@ -777,3 +777,9 @@ R295§42非FF后立即实际pull --rebase：公共已读3146cf76843053c631ff3e82
 逐项核对双角色Kummer独立、有限系数严格对偶、全部旧H²的Gysin消去、真实Robert行列式顶项及独立测试位的Weil收缩。根审正文SHA256 eab8f5cc7b1f281402d06d3a648d87349207beca2f2c1d78c1f63d85fb745d92。环境再重置后已恢复scratch持久Git副本；§24提交daacdba8edcef21ea083609cf2dd832bd42246d5成功已核。v21实际仍运行，不标PASS。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
 
 R1078§25非FF后立即实际pull --rebase：公共已读fb73df6e59d0f20c42a10b074a5b1aad2d4ab70e（2026-11-29 08:28:38 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 08:33:41 UTC：R1078§26：有限旧挠仅付整Smith成本，最小水平素数等于通常余秩减一
+
+核实严格逆极限像为有限挠的annihilator、自由Gysin投影、整Smith的全部常数枢轴和方幂零顶项；未除p^c或假设Sha[p]=0。原刊GPZ §§2/5.1已根读，给两固定曲线精确秩二。任意野阶参数保j≥13。根审正文SHA256 2e540aabda1a00bd417dd0a539e865ddee1d572076eca1447ffea7a8d4701a5d。H逐字归档后仅缩旧边界，未删除未闭项。此前实际pull因私库81MB非稀疏索引写满临时磁盘失败，已将两库改为sparse-index；私库仅检出根文件，主题README用真实Git blob/diff核对，随后重新实际pull。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R1078§26非FF后立即实际pull --rebase：公共已读181e568280e4db64f1c541709d49ee3569d926bf（2026-11-29 08:33:50 UTC），根/本题README diff为空；更新本次未发布提交并重推。
