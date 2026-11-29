@@ -50,7 +50,7 @@ def clock(X):
 def main():
  if len(sys.argv)<4:raise ValueError('phase[fit|mix|six] previous-result.json previous-selected.npz [original arguments]')
  stage,receipt,archive=sys.argv[1:4];sys.argv=sys.argv[:1]+sys.argv[4:]
- modules={'clock':'3f95_short_toroidal_chart_strain','fit':'3f95_short_toroidal_chart_strain','mix':'3f95_short_toroidal_chart_mixture','six':'3f95_short_toroidal_chart_six','wall':'3f95_short_toroidal_chart_wall','measure':'3f95_short_toroidal_chart_measure_wall'}
+ modules={'clock':'3f95_short_toroidal_chart_strain','fit':'3f95_short_toroidal_chart_strain','mix':'3f95_short_toroidal_chart_mixture','six':'3f95_short_toroidal_chart_measure_six','wall':'3f95_short_toroidal_chart_wall','measure':'3f95_short_toroidal_chart_measure_wall'}
  m=load(modules[stage]);install(m if stage in ('fit','clock') else m.X,Path(receipt),archive)
  if stage=='clock':clock(m)
  m.main()
