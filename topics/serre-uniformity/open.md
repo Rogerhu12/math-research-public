@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-Mobius-infinity-row.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-rational-Heisenberg.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -36,23 +36,11 @@ R1396原c1在m=(p+1)/3的B_m：除“完全splitH且q≡1modp”外总质量O(p)
 
 [R1400](results/R1400-original-adjacent-primitive-prime-slopes-on-cyclic-Fermat-quotients.md)：原c1、m=(p+1)/3的同一B_m，所有完全splitH且q≡1modp的已标记非零剩余线，每线总e_q logq≪p√logp；本原质量≫p²迫≫p/√logp条不同线和不同本原q。每条μp对角子群真在H下降；同一Fermat商上D=2x*∞、t≈p/√logp的RR核截面在真实P非零，整minor系数及全部非p尾给整线界。零向量O(p)另扣，所有域/属零商/位选择含；无反向个数上界，不排c1。
 
+[R1402](results/R1402-original-rational-Heisenberg-second-lift-and-quadratic-Bernoulli-obstruction.md)：原有理三尖基点锁定真实Heis纤维e_P∈H¹(Q,ε_dω²)，含s_B的IA剪切；原T上第二提升与全部p−2个正属循环商第二提升同零。非零则小域J=Kζp有普通类群ε_dω²商且p位全split；固定K₂消其Kummer对偶类群后只剩一条全单位线，Stickelberger及精确同余迫p|B_(p−2,ε_d)。Bernoulli为unit即全过第二箭头，逆命题/更高层未付。
+
 ## O1：原两jet及真实p进位
 
-R1194–1296原Dixon/Hahn、e/K₄尺度、Cauchy/Padé、两次共振和全部已登记窗口沿[逐字前态](open-archive-2026-11-29-before-original-three-isogeny.md)及索引，不重算。WZ run46182457620/job141094852232：τ1/2无末shift、τ3timeout、τ4未试；M₂端值单位未付，char0 Gosper障碍不排有限p/随p证书，R1226有理递推≥4。
-
-R1241/47/48/51/78/86的原完整carry、双极、二三挠留数和非对角自相关沿原文/前态；单位初jet不跨二级分母。R1284的3c−d+ε₁+B≤N及d≤⌊N/2⌋仍容d≥2，R1289/1249/1294/96的有界原函数和相邻单位不代两目标槽。
-
-R1301/03的原Dixon整谱、中央共振、三次靶/常Wronskian及Padé双Hankel精确门沿两原文/前态；整靶单位不代原q_N(0),q_N′(0)。
-
-[R1305](results/R1305-original-all-order-Fourier-Pade-Dixon-defect-and-first-coefficient.md)：d=ord₀H_p=ord₀q_N=ord₀r_N，全部首项尺度/最高D阶沿文；原线性界已由R1401改进至9(d+1)²≤2p+3，仍须排d≥2。
-
-R1308/09/13：原完整Fourier/Dixon矩阵、cosquare简单谱及两个指定Pfaffian、三标记和六全Cartier行沿原文/前态。首主子式/全谱单位不代中行头两项；原三标记未假S₃稳定。
-
-R1315/19/22/23/26：真三同源保Ψ的p次差，原相对Picard第四行完整含16ve；同一R的六平移读数首位1+3d、真实移动分支的T/E与第四槽、d_m的ψ/ψ⁴和Green积分沿五原文。外参数不取Frob根号，截断环不除ψ，保zᵖ；相邻/模参数斜率单位仍不付K₄。
-
-R1330/33/34：原临界理想(G,G_μ)=(μ−wᵖ,B)、discG=cB、gcd(P,Q)=xᵈ，原二阶Sturm/反向Cartier/三极log及全Cramer归一沿三原文。原点B阶1+3d≤4仍待；e0时kerB=k u且K₄为明确单位倍uᵀAu，指定配对非零未付，全Cauchy残数与常数沿前态。
-
-R1339/41/44/45的原三挠W±与顶像、完整Gauss逆末两槽、固定四椭圆盖的相对半线性、真有限log三挠简单极沿[逐字前态](open-archive-2026-11-29-before-ML-logarithmic-boundary.md)及各原文。全部ψ/pth/λ尺度保留；全谱及相邻端单位不代原e/K₄，最高两槽和指定CM Picard twist仍待。
+R1194–1345的原Dixon/Hahn、Racah、全部Fourier/Cartier/Padé、三挠和相对Picard公式/source/run/hash逐字保于[本次前态](open-archive-2026-11-29-before-rational-Heisenberg.md)及各原文。不重跑旧窗；WZ τ1/2无末shift、τ3timeout、τ4未试和M₂端值未付均保。所有pth差、外参数相位、两指定读数和最高两槽未付门均未撤。R1305原d=ord₀H_p=ord₀q_N=ord₀r_N；R1399/1401已给9(d+1)²≤2p+3，仍须排d≥2。原CM Picard twist/全Cauchy配对与真正指定第四读数沿前态，不用相邻单位替代。
 
 R1347/48/50/52/54/56/58/59的完整原读数、pth补及两端尺度沿[逐字前态](open-archive-2026-11-29-before-ML-logarithmic-boundary.md)和各原文：同Y=F₀²两卷积、原第二primitive含κ₁Xᵖ、半格Cauchy/Sears与H_j、e0的gap0及a单位、Hermite全求积和真伴随、Darboux两因子/整数臂、I_N互补及三挠加法均已付。e0的ℒ(xG)与ℒ(JF)单位、真端被积值a⁴/9单位只属相邻读数；原ℒ(H)/第四指定系数仍待，不删任何原高项或用端点替代。
 

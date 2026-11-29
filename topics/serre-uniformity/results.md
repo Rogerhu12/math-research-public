@@ -238,3 +238,5 @@
 - **同一相邻分母的近线性本原剩余斜率下界（已证明）**：[R1400](results/R1400-original-adjacent-primitive-prime-slopes-on-cyclic-Fermat-quotients.md)：原c1、m=(p+1)/3的同一B_m，所有完全splitH且q≡1modp的已标记非零剩余线，每线总e_q logq≪p√logp；本原质量≫p²迫≫p/√logp条不同线和不同本原q。每条μp对角子群真在H下降；同一Fermat商上D=2x*∞、t≈p/√logp的RR核截面在真实P非零，整minor系数及全部非p尾给整线界。零向量O(p)另扣，所有域/属零商/位选择含；无反向个数上界，不排c1。
 
 - **原退化重数的统一平方根上界（已证明）**：[R1401](results/R1401-original-elliptic-Wronskian-and-square-root-defect-bound.md)：原d满足floor((3d+1)²/4)≤3(N−d)+1，故9(d+1)²≤2p+3、d=O(√p)。同一E₀的dτ=du/t、Y=uP/Q在P±各有s=p−1−3d接触；两组τ^i/τ^iY的普通Wronskian由真实两段指数Vandermonde非零。每点仅用D常数pth主部消τ极，全Y极度6(N−d)+2给ℓ(3d+1−ℓ)≤3(N−d)+1；原最高D阶≥p+1−√(2p+3)。仍未全排d≥2。
+
+- **原有理Heisenberg第二提升与固定二次Bernoulli门（已证明）**：[R1402](results/R1402-original-rational-Heisenberg-second-lift-and-quadratic-Bernoulli-obstruction.md)：原有理三尖基点锁定真实Heis纤维e_P∈H¹(Q,ε_dω²)，含s_B的IA剪切；原T上第二提升与全部p−2个正属循环商第二提升同零。非零则小域J=Kζp有普通类群ε_dω²商且p位全split；固定K₂消其Kummer对偶类群后只剩一条全单位线，Stickelberger及精确同余迫p|B_(p−2,ε_d)。Bernoulli为unit即全过第二箭头，逆命题/更高层未付。
