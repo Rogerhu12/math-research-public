@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-alpha-beta-3680-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-two-pair-K4-3685-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴，degree2闭；三邻AD/AB缺边轨道全闭，仅余六边unit的K4。四邻两等对R0已闭；新[X=Y平方头α/β整闭](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-two-equal-pairs-alpha-beta-entire-exclusion-and-quadratic-coordinates.md)用全八PiNi/原三矩与既刊真实L(U)unit，得到F7/G7普通来源，保度模5三短式证明QQ14阶伴随返1；Z²厚度有限提升全保。αβZLT现unit，真θ/η二次坐标及六边45双向恢复，θ²+1/所有交叉边零面未先删。两半权及全部原物理继续。
+1. rankH4余211/1⁴，degree2闭；三邻AD/AB缺边轨道全闭仅K4。四邻两等对R0及α/β全闭；新[X=Y全部缺边整排](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-two-equal-pairs-entire-missing-edge-exclusion-and-K4-units.md)：AB=CD0全8PiNi因式与同m一次矩普通返1；二次qη的两乘积式付四cross，全部六边unit、θ²+1unit。余真正K4节点/三矩/全物理继续，不能外推一般权四邻；两半权完整新源尚0执行。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/全部冻尾保；a=h0/tunit单位及3650整v0两NV头、八值恢复保。新QQ[k]8值/16源首进程run46282750942/job141408421379在line637多余括号SyntaxError退出，stdout0且数学/预算语句全未执行。3676仅删该字符、完整静态AST通过，源a388d6db/输入8adb4196重新登记首次实际math；所有原数学输入/顺序/120秒预算照原，整v0尚无任何实际返回。
+W旧闭支/全部冻尾保；a=h0原单位及3650v0双头恢复保。新v0修正首次数学run46283407140/job141410488223真实1.917910162秒/0，全部8值/12标签先成，gcd度46,0,0,0,0,0,0,0；再普通合16原源并清den/common，λ(k−2λ)T12全旧unit，完整终端返回。整v0合成证明正在落稿，原来源/源码/输入/run均已在，后续可用vunit；旧解析失败仅过程0数学，所有旧已运行冻结尾不重放。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 
