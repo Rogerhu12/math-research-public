@@ -493,3 +493,5 @@ Run123实际源bf38a773f8bd3be78e28aed3cd0d2578dcba3237/run46292713295/1，三�
 | R1018 | 已证明：旧真末肩锁窗Gram>.24；真固定岛端到帽端的解析弦>7.15而原路<7.07，排该输入任何补肩的1e−6 | [全文](R1018-the-hard-end-taper-forces-a-terminal-material-Gram-defect.md) |
 
 | R1019 | 已证明：真实短中隙/双刚性桥保原F0并修复R1018同一硬端对；两解析帽完整r=1，余肩/异标仍欠 | [全文](R1019-a-shorter-central-gap-and-two-rigid-bridges-repair-the-locked-endpoint-test.md) |
+
+| R1023 | 已证明：同一盘内cardinal表示的512步必越1e−6；固定1536步该真标全Gram<5.2e−7，实际IEEE另付 | [全文](R1023-cardinal-cap-tangent-averaging-and-the-actual-marked-Gram.md) |
