@@ -98,3 +98,11 @@
 - 亲读NYJM《The Signs in Elliptic Nets》印1239页原sigma除法，奇p符号一；DLMF23.10.2原ζ加法已亲读，Y=℘′/2使斜率无额外半。原好群概形泛点整性给D²K0，D核为pth，Frob迹0给[p]=−Frob²，V加法缺陷−s^p；原W两极主部给+s^p，余有理加法函数必无极而零。K+W^(p+1)/C的pth根保全部O极，μ6固定锁H_p(X³)，次数(p+1)/6与lc1/C准确，不以导数忽略该余项。
 - R1360已推6e9e78a531dd830587cf3bdd925001d39c78f0f6，父84731e8338ddf1c9a2efd711807be6c9c5b14fc0，09:59:32Z真实pull、两README空diff、首次推成。H/open逐字前态归档。原四点非零与全目标OPEN，继续Hp明确系数及同一原输入。
 - 本push规则：本地真实pull至 0a7725d0ec39b488dae00559f9fbd54d9dd0ac01（2026-11-29T10:05:26Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1362 原双临界值与两条全Cartier行
+
+- root全文独核5e1869b4a39a3fd702f06a6f3363ec938c1fdb2b，global全文交叉PASS。原F₁/Gᵖ次数≤m、z4零2k和导数锁全函数，未留任意pth补；真三挠值及Beta/Wilson逐因子付b₁=−b₄/2。第二角色实际平方根s₀保s₀=s₀^(−p)(1−z)^(m+1)，已补显式逆根身份。
+- root重读R1305.1/2、R1322.2的原低阶字典：实际阶≥7同时杀j0…6两角色，先H→F₁再𝓑−b₄→𝓑逐级三角消去，才得r≤7的全部输出槽。首项和第四项直接比较G′，独算G^(p−2)𝓑′/Y=4/X*、(−α)^(p−5)=2304/X*，得到16/23040；𝓑⁵恰两槽。r2/r5与原e/K₄字典也付逆向。
+- 两整商U/V真实次数、两导数和端值单位逐核；全行乘回实际pth分母后在目标整域消去，未在分歧处直接替值。root亲读R1313.1并独核O1补充：y=(Y−Y*)/(Y+Y*)给z=4y/(1+y)²，(1+y)^p𝓑(z)=4yC₁₃₁₃(y³)，同导数/次数≤p−1/常项0锁全身份。明确同源，未添加独立谱假设。原第四非零仍待。全文纸面。
+- R1361已推ad7791f3b89d8bd0dc5df9fbd23ab4b2183c063c，父0a7725d0ec39b488dae00559f9fbd54d9dd0ac01，10:05:26Z真实pull、两README空diff、首次推成。H/open逐字前态归档；H压缩旧叙述仅由同一前态和原文保全。R1363新原Hp全系数及CM Hasse同模量正在独核，R1364追真trace-zero余项。主目标OPEN。
+- 本push规则：本地真实pull至 b50b651a5c29eaa99a95ae2079d4946b803a5a3c（2026-11-29T10:14:50Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

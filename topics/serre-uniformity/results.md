@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1362（已证明）**：[R1362](results/R1362-original-two-critical-values-and-complete-Cartier-rows.md)：原F₁=Gᵖ(𝓑−b₄)，𝓑′=(1−z)^N(1−z/4)^M，b₁=−b₄/2、b₄=−4υ(a−7b)单位。d≥2恰两角色ℒ(𝓑ʳ)=ℒ((1−z)^m𝓑ʳ)=0，1≤r≤7、全部槽；原e与e0时K₄的尺度为16κ_e/X*与23040κ₄(1−x/4)/X*。两临界整商U/V及导数单位已付，Joukowski身份锁同一R1313输入；第四指定系数非零仍待。
+
 - **R1361（已证明）**：[R1361](results/R1361-original-equal-index-division-polynomial-and-supersingular-derivative.md)：原Ψ_p(A)/Ψ_p(2)=带实符号B_p，Ψ_p(2)=(−1)^n2^(E/3)3^(E/4)，全部坏位/号已付。K_p=(Ψ_p/c_p−1)/p整，原完幂迫K_p(A)=0；K_p(−1)=−q₂/3、K_p(0)=−q₃/4。原[p]=−Frob²与zeta加法锁DK_p=−W^p，完整K_p=H_p(X³)^p−W^(p+1)/C，degH_p=(p+1)/6、lc1/C；四点一致非零仍待，全部Wieferich支均须过此行。
 
 - **R1360（已证明）**：[R1360](results/R1360-original-equal-index-three-fixed-Wieferich-alternatives.md)：原r=p完幂的真U_A/U_−1/U₂及μ₃交叉Hilbert，Steinberg准确给(D_A−D_c)Q_p⁻(θ_c)=0，c−1/2，θ_c=(A−ζc)/(A−ζ²c)。实际2/3/6扭分布锁D₂−D_−1=(3C/2)q_p(3)，消未知D_A得q_p(3)Q_p⁻(θ_−1)Q_p⁻(θ₂)=0。两固定范数一数乘法独立；保全部Wieferich支，未假其有限。
