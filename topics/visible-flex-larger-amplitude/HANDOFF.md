@@ -35,7 +35,6 @@ R777全30/21输入及R774/49/40/46/48/R769/R771终态保全；33–35取消、41
 ## 各原runner真实规则读取与实际运行
 
 <!--r794-publish-->R794 [每次双README真读](notes/r794-run57-complete-incoming-collars-46188218614-1-reads.json) 741f4de654746fcd32079ae80878b3d5be8b3ccf
-<!--run65-balanced-crowns-negative-waist-->65 [实测](notes/run65-balanced-crowns-negative-waist-46201968538-1.json) 双README真pull 8fee6146a7d8357e478bb4f5f511ad581e04f9cc
 <!--run64-shared-rim-continuation-->64 [实测](notes/run64-shared-rim-continuation-46200361420-1.json) 双README真pull d33fcea2054a965522a10f1c7ea72e2209ca2361
 <!--run68-joint-periodic-quarters-->68 [实测](notes/run68-joint-periodic-quarters-46203673392-1.json) 双README真pull 65e53a161cbd7a0574ab8d398bd8cd2e7d21a82b
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 7d0fb597d0ff3ddc21e28bb57a38795a37c00ba3
@@ -49,3 +48,4 @@ R777全30/21输入及R774/49/40/46/48/R769/R771终态保全；33–35取消、41
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 8264b2cc9f1475ad16e3afcb068e94c696152885
 <!--run67-longitude-transport-->67 [实测](notes/run67-longitude-transport-46202078993-1.json) 双README真pull 7e0eb35ccbe6f9ed19b925bd26ce956d7f50aa57
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 8d8644de18f82f1b877e40fc5cfd040d2a3b1891
+<!--run65-balanced-crowns-negative-waist-->65 [实测](notes/run65-balanced-crowns-negative-waist-46201968538-1.json) 双README真pull f82c2e4ad59ffe215d96899fdd2d972046d36e89
