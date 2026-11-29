@@ -115,6 +115,9 @@ R1423给β=0：原full-G小格W[G]Ω泛纤纯V_m，模p JH只W_hi/η；全部Wei
 
 [R1425](results/R1425-original-critical-period-independent-on-complete-contact-kernel.md)已统一排新critical行只是全部旧jets/首周期的线性组合：k=n+1，完整Γ图T−cA=O(X^(k+1))上，A₁²f=[X^(2k)]D(T−cA)，D=(1−X)^−2/3G^−3，D₁=5/48、D₂=485/4032。P(Z)除Π_(2≤r≤k)(Z−r)的−k/−k+1/−k+2三值给二差比−37/98；实际U_*有限和的f为明确单位。原pure Abel函数除p后次数恰k，低1…n仍未知。此只在ambient Γ取得；必须继续Γ∩imQ（即T_A^⊥限制）及实际饱和whole-MW/I/pI，不把新行独立性代其可达或共同根商类非零。
 
+[Honda首个p变形札记](notes/2026-11-29-original-Honda-first-p-affine-source-and-norm.md)在原R1021 full-p对象以marked Honda同构取v1=u,v2=κ固定。全部log项在|T|≤|varpi|收敛，真p挠点给log0；X=α^(p−1),Y=β^(p−1)的真实affine模型为d=−κh_p、κXYh_(p−1)=1 modp^(p−1)，保完整整数h及选定Weil分支。Frad=Z+W−p(d Cp(Z,W)+κ Cp(Z^p,W^p)) modp²；实际换基随之。真Q商norm Nβ=Z^p−ψZ+pκΣ_(i=1)^(p−1)ψ^(p+1−i)Z^(p+(p−1)i)/i，d组整相消。两套生成元及flat逐varpi层付模型同构。它给fixedP reader的新真实source，但目标形变两标量、Hodge单位比、物理b-map、Ω和两个节点仍待；不能把[Z^p]norm=1误作d_s=0。
+
+
 ## O5：原固定 Y 的有效断点
 
 R805–930 固定源/全jets/两图/Norm/trace/锚/运行 pins 见[逐字前态](open-archive-2026-11-28-before-exact-Lame-conjugation.md)沿链，不重算。R907原四artifact真404，producer_inputs_pending；不能据摘要重造数组。五目标128→672、E2176九NormΦ/两端格仍需原 producer。未付 real Rcal I_Z³、YP/FM128/634、508主部rank507、P1 c/a、原σ/cY、活跃eη、d/N、nonp/Poincaré/splitting。R870的16ni/1959位d*须合法好约化非零；YL1=0非rank0、UE=dY+2period、End⁰G=F、torus≥g+1、μ3qφ*=0均不删Y。
