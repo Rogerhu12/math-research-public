@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-complete-PN-collision-exclusion-3300-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-zero-degree-two-AB-unit-3305-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；211旧闭面保档。1⁴整零叶闭/五点最小度2；degree2准确CRT保。新[半权整支闭](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-half-weight-exclusion.md)：原CA/CB给D=p−q,E=r−s单位；完整四mean普通缩减得abω²=cd、(b−a)ω=d−c，从而ω±1，两个实际cross零模式均为C5，违原trianglecover。保CRT差平方后以NST/有限逆排整厚度，未预报计算global1。故degree2仅余a+b0、U=V≠0、真m0、dA−dB=aAB及活动支撑旧rankdrop。续该零和原图、degree3/4与全P/N/means/∞。
+1. rankH4余211/1⁴；旧闭面/零叶/degree2half均保档。新[零和degree2的AB0整面闭](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-zero-sum-neighbor-edge-nonzero.md)：原H(w)付加权row差0，四全mean/CA/CB给T=−δz/2、X=δz/2、12a²+1；真实CC/CD保全mixed项，原F±差/κ²关系给δ²+2、κ²+3、9δκ−19，普通组合返125，保全部厚度/∞。degree2仅余a+b0、U=V≠0、m0及ABunit的真wAB三角、原dA−dB=aAB与活动rankdrop；续该图及degree3/4全P/N/means。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

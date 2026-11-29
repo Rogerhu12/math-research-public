@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜零和degree2两邻正交整面排除。** [完整原证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-zero-sum-neighbor-edge-nonzero.md)：原H(w)、四条完整mean和四个原Ci逐步付所有单位；两 peripheral方程不漏mixed项，末明列普通身份返125。结合half整闭，剩余degree2必须为opposite邻权、等非零零行、m0、AB非零的真实三角，未排其余图。
+
 - **2026-11-29｜完整P/N排两个不同碰撞及三点纤维。** [完整普通证明](results/R150-appendix-unit211-complete-original-PN-two-collision-and-triple-fiber-exclusion.md)：同点平方+立方给第五polar差三次，真五列和两序列Hankel递推支付不同无序对的全开覆盖；外积/固定五次身份返原单位，保跨共享点非约化厚度。单碰撞只给Cat≤2与物理位置dim≤2的必要界，尖点及一般图保留。
 
 - **2026-11-29｜零degree2半权整支排除。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-half-weight-exclusion.md)：两原第三节点付行差，四条完整mean给ω²1，真实Gram两模式恰C5、违旧三角覆盖。原H的AB差倍与CRT差平方全保，NST加有限逆排全部厚度；degree2只余零和m0原分支。
