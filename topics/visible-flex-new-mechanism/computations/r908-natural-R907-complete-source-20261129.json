@@ -1,0 +1,100 @@
+{
+  "scientific_source": {
+    "run_id": 46300593075,
+    "job_id": 141464336177,
+    "head_sha": "80f469262bf703346250bb4935ebf183e035e6f4",
+    "naturally_completed_at": "2026-11-29T19:25:19Z",
+    "expected_conclusion": "success",
+    "artifact_id": 15325807163,
+    "artifact_bytes": 918408,
+    "artifact_sha256": "0acc7215a70afebd95ac0f083780d2ad42acb4fdd6c05d03484faf954671e62c"
+  },
+  "actual_request": {
+    "bytes": 4695,
+    "sha256": "be094f6fc2b5a83b6a231b59ae3c7add9b7bcf095c60fbedf85dfa069cf3fa98"
+  },
+  "complete_native_literal": {
+    "bytes": 3718,
+    "sha256": "2709bb93ffbe307ee8b671534e5417c4f8dc16ca71988e689db8d0b7ec7e117e"
+  },
+  "source_paths": [
+    "topics/visible-flex-new-mechanism/computations/request-r907-complete-isometric-collar-boundary-traces-20261129.json",
+    "topics/visible-flex-new-mechanism/computations/r907-actual16-complete-two-collar-boundary-return-20261129.json"
+  ],
+  "source_identity": "c22ed09b5d7d343b93c3ee232793ca106b5393c02cec35f2938a76b48e4b2c36",
+  "paid": 248,
+  "original_ns": 7030629904,
+  "ledger_sha256": "13c7413ec58357103008504baf2a8b3b88052809c4a8b2dcb3e4acbc53d64aea",
+  "completed_original_reports": {
+    "R901-original-short-coarse": {
+      "conformal_radius": [
+        "233103578040661782212537610",
+        "233103578040661782212537631"
+      ],
+      "level": {
+        "frame_steps": 16,
+        "material_bins": 24,
+        "name": "coarse",
+        "rim_parts": 12,
+        "strip_angles": 40,
+        "strips": 24
+      },
+      "material": "R901-original-short",
+      "rim_file": "R901-original-short-coarse-all-rim-cells.json",
+      "rim_file_sha256": "a5b9cd157dd989010384668c9b7847bc97ddc1ffcf972418b942d738082e502b"
+    },
+    "R901-original-short-fine": {
+      "conformal_radius": [
+        "233103578040661782212537610",
+        "233103578040661782212537631"
+      ],
+      "level": {
+        "frame_steps": 48,
+        "material_bins": 64,
+        "name": "fine",
+        "rim_parts": 32,
+        "strip_angles": 96,
+        "strips": 48
+      },
+      "material": "R901-original-short",
+      "rim_file": "R901-original-short-fine-all-rim-cells.json",
+      "rim_file_sha256": "3985e0089536a14c3a4a4cb5fec5a01a70d1d2a569269046bf3cacecf6415d8a"
+    },
+    "R907-changed-long-coarse": {
+      "conformal_radius": [
+        "255040149337804104200310263",
+        "255040149357382653633860823"
+      ],
+      "level": {
+        "frame_steps": 16,
+        "material_bins": 24,
+        "name": "coarse",
+        "rim_parts": 12,
+        "strip_angles": 40,
+        "strips": 24
+      },
+      "material": "R907-changed-long",
+      "rim_file": "R907-changed-long-coarse-all-rim-cells.json",
+      "rim_file_sha256": "3f32217cdf97829a1cf89cefe156b47930c4ee6b74487a27ba6541fd0ea39b01"
+    },
+    "R907-changed-long-fine": {
+      "conformal_radius": [
+        "255040149343734596583852889",
+        "255040149351074554676544276"
+      ],
+      "level": {
+        "frame_steps": 48,
+        "material_bins": 64,
+        "name": "fine",
+        "rim_parts": 32,
+        "strip_angles": 96,
+        "strips": 48
+      },
+      "material": "R907-changed-long",
+      "rim_file": "R907-changed-long-fine-all-rim-cells.json",
+      "rim_file_sha256": "66ea0f09111463771686b3d62d321390a957105f9255587d3f77005021be6951"
+    }
+  },
+  "original_next": null,
+  "full_closed_surface": false
+}
