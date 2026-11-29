@@ -161,3 +161,5 @@ TCF46140528952/1已全终态，原6956格并集与唯一三段768格缺口已经
 MSS的流端点、ASQ27R的completed与各小门分别判定，不将执行成功当数学通过。主线程继续原物理逆，三个独立子线程推进负侧尖界、选定tail的真实高阶/D²、其他精确输入；总题仍未完成。
 
 R150-FN已经严格支付同一零根负侧Newton分量的body<4.620e−7与腰<9.657e−7（含原签名trial误差及五读出）。完整PDE响应包括无限尾；输入已知源有限支集只用于A0→H1/3压缩。其独立root/positive/mean/height/world输入仍未由全局matching产生；下一项消费真实逐行源改善此已证界，不重原ASQ27R或CRA。
+
+R150-CHR补完同一选定tail的真实L²导数至E2204及全L²算子范连续，显式紧逼近须同时观察传播后的seed和separated slope；不能拿该率替换固定input Fourier截断率。全核心逆/帽入口/双mean/world/最后冻结义务不变，下一项仍补真实mixed D²与原Schur。

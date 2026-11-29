@@ -603,3 +603,5 @@
 - [57新exact组合](scripts/fourfold_codazzi_strict_second_variation_saved_bounds.py)
 
 - [R150-FN：同一选定负侧Newton分量的真实体/腰及签名试探误差](results/R150-finite-selected-negative-newton-body-and-waist.md)：全负窗sup<9.657e−7，根窗<1.152e−7，body<4.620e−7，完整mean/五读出与原false门保留。
+
+- [R150-CHR：同一选定tail的紧Hilbert响应到E2204](results/R150-nonlinear-selected-tail-compact-Hilbert-response.md)：全L²算子范连续、统一相对一阶余项、真实双观测有限余维率和H2207的B迹。
