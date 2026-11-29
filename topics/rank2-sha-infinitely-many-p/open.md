@@ -113,3 +113,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1078§37：两个原Cartan的整卷积与指定列精度
 
 在原两p-Sylow群环以全特征得Θ_BΘ_B#=u_cΘ_GΘ_G#，保真实1/c且不除群阶。矩形X³=Y³=0窗完整取X²Y²，原坏迫指定Brandt整数的半精度整除，回到同一图端点F列。 [同编号全文](results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)。
+
+### R295 §58：原固定半权 theta 与已除 p 的惰性读数
+
+**已证明。** 原S的代数Heisenberg框给一个固定半权unary theta；真实热变换保全部阶乘与唯一公共代数周期。真全纯F_n与整除p算子U_p精确读取s_(p+1)，其指定CM值非零仍须独立证明。 [同编号全文](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。

@@ -12,9 +12,9 @@
 - 最新实际pull --rebase：公开10:50:32 UTC/main 72f26fb1f34a4eacf4ac7343b299cad6ae9a6b4a（2026-11-29），私库10:49:59 UTC/main 5b3971e6ada92c79b93ac6153ab834f550081530（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 **10:55 UTC起执行环境不可用**，所有exec均直接失败，未进行本地Git/数学执行。11:49:59起每小时实际pull要求存在客观缺口；API检查绝不计作pull。根README第8条允许仅GitHub集成可用时提交<100KB小文本，故依该备用通道逐条保存证明和H；更新main只用新父提交和expected SHA、force=false。环境恢复立即两库实际pull、只读README差异、核QUEUE并修复tmpfs工作树。
-11:49 UTC备用通道已读公开 5433efae1ef5749e2dd7baec1a9aa29ba002785f、私库 79d3b69a20e3a63086f64be89e62160a66042a6a；四README blob均与上行相同、QUEUE保持。此为API已读快照，与上一行真实pull记录分开。
+2026-11-29 11:55:28 UTC备用通道已读公开 d53a818d2ff2709970fd6d8172e52b715e75a40e、私库 f2fc560a37c92439a5ea4f3226c6e93d6a5d08fb；四README同blob、QUEUE保持。这是API快照，不是实际pull。
 两库blob:none/sparse-index，不加depth1；refs持久存于rank2-git-persistent-20261129-0827，公开工作树与objects在/dev/shm。10:08断连丢临时对象，10:12部分裸克隆恢复；盘满pull失败后逐文件hash核并迁已推工作树释放空间，于10:22:47重新实际pull成功，草稿未动。环境事故和一小时pull延误逐字保此前H及[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
-已推R295至§56、R1077至§47、R1078至§37。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
+已推R295至§56及§58（§57待原稿）、R1077至§47、R1078至§37。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -25,15 +25,14 @@ R1067的原野Weil、native低矩、三差及原I³槽保此前H；不删野极/
 
 ## 固定 E63 与完整双二次母
 
-R1077至§47；两有理点由5/11二下降独立，κ=2−δ、D=252、h=D/κ；完整ε63、253平滑、真实θ保全。原usual s≥2、坏s≥4。JLK两变量及局部整基付两位I^s，固定R_h(ξ)=0、R′_h(ξ)≠0及π/β全纤维已付；完整Cauchy矩不可替原单槽。§§27–38全七线、同处杯与真D4双CM保前H。
-§39两普通位消E′单位主元后，BF在(X,Y²)^(s−1)、f主导在(X,Y²)^s，坏W阶≥8；保二阶秩一补偿。§40全圆分CM主猜想付倍率/大对数节点单位；§41真三变量W=0保H²全Smith，pr_E z=u Z_Robert且u(0)≠0，识别整个原两变量平面。
-[双二次余循环卷](results/R1077-e63-biquadratic-cocycles-and-integral-anti-moments.md)§42–45付全F驯导子/单位/两Gauss、真实迹格与+9072 Fourier、原边际+72、Gauss126=+126；d余边界得整有界核，四项对偶平滑保同一母。各阶矩保两个椭圆乘积与有限补项，奇补零、偶补不可删；真正经典权识别三变量母，薄格hᵐ/(1−h)保Frob。§46复用§32相同理想界，严格得E63、E12348的L″(1)>0与解析秩二，原F复范数二阶亦非零。§47原普通模符号的primitive加性核严格恢复同一复L″；原I^s给有限层唯一整数反差分及完整转置，但其复界随Q^s增长，尚不迫正极限消失。原p进低矩/混合二阶非零未付。
+R1077已推至§47；两有理点由5/11二下降独立，κ=2−δ、D=252、h=D/κ；完整ε63、253平滑、真实θ保全。usual s≥2、坏s≥4。JLK原两位I^s与全F驯导子、真实三变量母、原七线和D4双CM等§§27–45详见此前H及[双二次余循环卷](results/R1077-e63-biquadratic-cocycles-and-integral-anti-moments.md)，已付部分不重做。
+§46复用同一理想界严格得E63、E12348的L″(1)>0、解析秩二及原F复范数二阶非零。§47同一primitive加性模符号核恢复此L″；I^s给唯一整反差分及完整转置，但复界随Q^s增长，不能迫正极限消失。原p进低矩/混合二阶非零仍未付。
 
 ## 原 S 的独立直接门
 
-R295已推至§56，[完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。原固定S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)、X=x³、s6=1；R303原通常全Selmer给2+corankSha≤2ordJ，J′(0)有理非零即足，无需单位；R300全p-core保同一S。§§8–49及所有禁止替换的原框保此前H。
+R295已推至§56及§58，[完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。原固定S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)、X=x³、s6=1；R303原通常全Selmer给2+corankSha≤2ordJ，J′(0)有理非零即足，无需单位；R300全p-core保同一S。§§8–49及所有禁止替换的原框保此前H。
 [负射线卷](results/R295-original-s-negative-rays-and-integral-sphere-readers.md)§§50–56付原负权周期、同一signed整基参考、全部Hecke回程和Witt球面、真实CM邻点Hasse框、第三位Fermat/联络缺陷，以及全lower权同尺度整除。完整估值与公式逐字在此前H及该卷；该卷已近93KB，不续写。原坏需要排除的增长仍未得到独立上界，首两自动零不重做。
-待写原稿：§57全纯Witt差分；已审§58固定半权unary/热变换、§59真PF与Hasse进位、§60原J′的临界环面第二留数、§61全角p²内容和真实Jacobi首剩余。尚未推送的部分不能作已登记引用；新卷将逐条发布。无穷p的原第二留数非零仍未证明。
+[固定半权续卷](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)已推§58：原代数theta向量、热变换和已除p的U_p精确读取s_(p+1)，非零即足通常全Sha。§57原稿待取回，已审§59真PF、§60原J′第二留数、§61全角p²/真Jacobi待逐条推。无穷p的指定非零仍未证明。
 
 ## 固定 E±89 的两条真实源
 

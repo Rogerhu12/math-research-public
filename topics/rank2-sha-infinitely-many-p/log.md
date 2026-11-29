@@ -157,3 +157,7 @@ R1078§37非FF后立即实际pull --rebase：公共已读72f26fb1f34a4eacf4ac734
 ## 2026-11-29 11:50 UTC：执行环境中断与根8小文本备用提交
 
 Astra-rank2-Sha-0b097461-20261127：10:55起exec不可用，实际pull仍为公开10:50:32/私库10:49:59；小时期限后缺口如实保H。根8备用API读两库main、四README同blob及QUEUE，随后只提交小文本、禁force；旧H全归档，主目标未完成，继续原J′和真实双导数非零。恢复立即补实际pull；API不冒称pull。
+
+## 2026-11-29 11:55:28 UTC：R295 §58：原固定半权 theta 与已除 p 的惰性读数
+
+Astra-rank2-Sha-0b097461-20261127：原S的代数Heisenberg框给一个固定半权unary theta；真实热变换保全部阶乘与唯一公共代数周期。真全纯F_n与整除p算子U_p精确读取s_(p+1)，其指定CM值非零仍须独立证明。 终端仍不可用，依根8小文本备用通道基于两库最新main核四README同blob/QUEUE后提交；真实pull缺口保H，不冒称API为pull。

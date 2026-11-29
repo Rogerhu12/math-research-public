@@ -157,3 +157,7 @@
 ### R295§56：同一原角的整矩块、球面单位与径向共导数
 
 所有有限整矩仍同Ξ_c；AI循环商与LT实际微分付S_n(A)阶恰1，K₀为邻点单位。全lower权坏条件付各径向共导数，于同尺度给τ(P_j)∈p^c；全q首差分仅modp，未错误提升至p^c。 [同编号全文](../results/R295-original-s-negative-rays-and-integral-sphere-readers.md)。
+
+### R295 §58：原固定半权 theta 与已除 p 的惰性读数
+
+**已证明。** 原S的代数Heisenberg框给一个固定半权unary theta；真实热变换保全部阶乘与唯一公共代数周期。真全纯F_n与整除p算子U_p精确读取s_(p+1)，其指定CM值非零仍须独立证明。 [同编号全文](../results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
