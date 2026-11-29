@@ -1,4 +1,4 @@
-name: 3f95 actual native A same metric 96 to 192 continuation
+name: 3f95 actual native A same metric dense peak exchange
 on:
   push:
     branches: [main]
@@ -69,7 +69,7 @@ jobs:
       - name: Compile the new genuine low-scale physical consumers
         run: |
           S="$RUNNER_TEMP/native-a192-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -m py_compile "$S/3f95_short_native_actual_a192.py" "$S/3f95_short_arc_nested_level.py" "$S/3f95_short_arc_hotspot_fourier_tail.py"
+          python -m py_compile "$S/3f95_short_native_a192_peak_exchange.py" "$S/3f95_short_native_actual_a192.py" "$S/3f95_short_arc_nested_level.py" "$S/3f95_short_arc_hotspot_fourier_tail.py"
       - name: Reconstruct the true fine inlet and complete native receiving cap
         run: |
           S="$RUNNER_TEMP/native-a192-frozen/topics/visible-flexible-closed-surface/scripts"
@@ -83,4 +83,4 @@ jobs:
       - name: Rebuild actual A and refine its own frozen metric with paired fine angular observations
         run: |
           S="$RUNNER_TEMP/native-a192-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_short_native_actual_a192.py" --historical-scripts "$RUNNER_TEMP/parentA/topics/visible-flexible-closed-surface/scripts" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --early "$RUNNER_TEMP/early-cap.json" --cap-box "$RUNNER_TEMP/low-box.json" --wide "$RUNNER_TEMP/wide-box.json" --out "$RUNNER_TEMP/nested-A192" --steps 20 --peak-steps 12 --top 3 --angles 16384 --allow-new-target
+          python -u "$S/3f95_short_native_actual_a192.py" --historical-scripts "$RUNNER_TEMP/parentA/topics/visible-flexible-closed-surface/scripts" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --early "$RUNNER_TEMP/early-cap.json" --cap-box "$RUNNER_TEMP/low-box.json" --wide "$RUNNER_TEMP/wide-box.json" --out "$RUNNER_TEMP/nested-A192" --steps 20 --peak-steps 12 --top 3 --angles 16384 --allow-new-target --exchange-rounds 2 --exchange-steps 12
