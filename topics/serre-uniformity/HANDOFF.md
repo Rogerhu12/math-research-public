@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞的完整反例族。**O0–O6仍OPEN，未达README标准；继续，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读；初始clone/pull及规程已读，不重做登记结论/窗口。
 
-**公开两README已读提交：59cf40f61dfd6c4d4d42ca4bb6ef4379f2045c69**（2026-11-29 19:54:22 UTC；终端无环境，compare确认无变化）。最后成功真实pull是 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。18:31、19:30小时pull及18:39/18:53/19:09/19:46复试均无执行环境；API compare绝不记作pull。恢复先核本地再真实pull，每pull查两README差异、至少每小时。
+**公开两README已读提交：89fb0308fb93faa5dacd7969954e2d65735613db**（2026-11-29 20:00:03 UTC；终端无环境，compare确认无变化）。最后成功真实pull是 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。18:31、19:30小时pull及18:39/18:53/19:09/19:46复试均无执行环境；API compare绝不记作pull。恢复先核本地再真实pull，每pull查两README差异、至少每小时。
 
 CLI目录serre-live-20261129d为depth1/partial、极小非cone检出。17时旧clone盘满后，仅自身干净clone在完整保存4a0补丁并核正文同remote后重建；17:30整课题对origin核同。17:42又断连，R1405本地publisher/receipt未知，随后API已发布；恢复先保全并核该副本，勿盲重跑。root独占main。终端可用必git；不可用依根规8只小文本API。非FF立即rebase/无force重推；API拒绝立即核新头接入。数学只公开Actions，本地/V8仅文本、git、metadata；新代理gpt-6.2-astra/ultra。
 
-H<10KB、open<30KB、每MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[完整H前态](handoff-archive-2026-11-29-before-Cartan-Gaussian.md)、[完整open前态](open-archive-2026-11-29-before-Cartan-Gaussian.md)沿链保原公式/source/run/hash与全部未付门；[open](open.md)/[索引](results.md)为入口。缩写不撤任何原条件。
+H<10KB、open<30KB、每MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[完整H前态](handoff-archive-2026-11-29-before-nonreal-CM-neighbour.md)、[完整open前态](open-archive-2026-11-29-before-nonreal-CM-neighbour.md)沿链保原公式/source/run/hash与全部未付门；[open](open.md)/[索引](results.md)为入口。缩写不撤任何原条件。
 
 ## O0：一般域及四固定序列
 
@@ -22,17 +22,19 @@ R1402/08/09同一原Heis类e_P∈H¹(Q,ε_dω²)含全部IA。固定Bloch线G_d�
 
 R1404/05/06保原全部循环商：全p位共同最大整p可除幂p^(s−1)，再过末p−2箭头；两端Selφ0/Selψ全单位Fp²、实际Miller基及两Sha核0，末箭头全球已过才p可除。全部c≠0原点真非挠、商正交，Jac在H秩≥p−2、在Hζp秩≥(p−1)(p−2)，没有统一反向秩界，中间全球层仍开。
 
-R1411真连通Y=细模6p沿[p]拉回，属1+6p²(p²−1)(p−1)。两不同CM惯性生成完整范数积核；h=N_A(v)N₀(w)只变号，有理尖轨≥(p−1)/2+1且每轨O(p³)。原|S|≪p/logp，固定Y的全部可变S点由Runge有效有限；全张积/Kodaira/RR能消实际尖jets且原点非零，统一小高度仍待。异指标平移扭子满Kummer平移会毁增长尖轨；CDT不排有限jets。
+R1411真细模6p沿[p]连通拉回Y、双CM惯性完整范数积核给≥(p−1)/2+1有理尖轨、每轨O(p³)，原|S|≪p/logp；固定Y的Runge全部变化S有效有限。完整tensor/Kodaira/RR可避原点且消尖jets，统一小高度仍待。普通轴、异指标真Kummer与CDT范围沿前态/原文。
 
-R1412 a=(p+s)/2,b=(−1+ps)/2给f=−ψ_a/ψ_ā、g=ψ_b/ψ_b̄，同非零p挠相位ζ^((p+1)N(t)/2)。f唯一最小度(p²−1)/4，其它读取≥3(p²−1)/4由g达到；ψ_p=Tr(ψ_bψ_ā)。原G处两高度分别(p²+3)ĥG/4、(3p²+1)ĥG/4加O_d(1)，固定差/和控所有坏位与∞。每原q素于两范数，精度≥e_q且v(g−f)=e_q；M单侧总预算恰满。
+R1412原M的f、g在全部非零p挠同范数相位，唯一最小度(p²−1)/4与下一最小3(p²−1)/4；ψ_p真迹及原G两精确高度沿文。全坏位/∞的min界、原q首单位及v(g−f)=e_q均付，单M侧预算恰满。
 
-R1414根格harmonic theta与真有限高斯核给标准Q定义Cartan函数U_k，尖相位ζ^(k/(A²+dC²))，共轭逆、误差q_T^((p−3)/(2p))。物理标记转置与Weil乘子精确；原值在K，f(G)在不同K₀且非实，故比较非零。每无序h类只计一半绝对分母质量；原q处ε_Kε_K₀=1。全部有限位和内点极已计，h(U)≤((p−1)/12+1/p)h(j)+O(p+logp)=O_d(p³)，仍过大。单二元格有界harmonic替代不能保全尖q^(1/6)精度，只限该方案。
+R1414根格theta/高斯核给真实Q定义Cartan逆范数相位，物理转置/反射/全部尖误差保真；异二次域保证差非零，每h只半绝对质量，原q有ε_Kε_K₀=1。全位高度O(p³)，单二元有界harmonic方案不足仅限该方案；后续R1415降阶。
 
 R1415同一ρ权15/14全尖q<1 jets由Serre对偶满射；Galois协变保原有理迹，仅≤p行整方程Cramer给共同首b、log|b|≪p logp。选ν≤5/6、差O(logp/√p)，权34核保全部物理逆范数相位。各q至多失2v_q(b)，总O(p logp)，仍只半定向质量。至少一真实好分母保N/D坐标非零；全位高度h(W_S)≤(7/6+O(logp/√p))h(jF)+O(p logp)，至多两核覆盖所有类，改成O_d(p²)但常数仍不足，未排原点。
 
 R1416同一m=(p+1)/3邻项使原R在j=j(A)盘深≥e_q。splitK且A[p] Frob非标量时真标记TπT⁻¹=±π迫T∈N(C)，即落两个K定义CM点之一（含trace0）。完整O(j∞)权12生成系、p^h h!L_d^h全位Taylor和≤2t行短全核，t≈p/√logp给非标量质量≪_d p√logp；全有限位不丢minor因子。c1结合R1396余本原质量≫p²、≥√p个q满足Frob=±I、q1modp、splitH，且模p射线全split、q≥dp²/4。标量余支仍开。
 
 R1417同一标量本原q落j(A)纤维，每Q轨≤2(p+1)点；原R为K点，每q至多占两轨、两位各半权。对k轨的全部t-jets，有理列关系的分母b使D₀/b整，选一嵌入同时控所有系数而不乘域次数。完整短核/RR给实际CM轨数≫p/logp。R1400逐线界用于此正质量子集还给≫p/√logp条Fermat线及q、log根基≫p√logp；两标签不假独立，无反向质量界。
+
+R1418对四域全部原大素r,p且B_r=Z^p，取δ≡r(3)、ε=δζ₃、β=(r−ε)/√−3。x(βG)的非零三挠纤维给总质量(4N(r−ε)/3)ĥG+o(r²)，每q唯一K₀位半权；实际[r]G=εG迫q同时split K₀,K，j_r近j_A深D_q。weight12 CM jets取t=√p、r²≫p扣非标量o(r²)，无需c1或p惰K₀。O₀/(r−ε)=Z/N锁原阶n|N，全部n≤r^(2−η)质量o(r²)，故正质量同时标量及n>r^(2−η)。标量为αI、只环类全split，q≥dp²/4；非全射线且无反向界。
 
 ## O1：原两系数
 
@@ -56,4 +58,4 @@ R1394/97原∞余行、KS/Bol/Igusa全部尺度保真；三阶必扭χ_p，S_Tβ
 
 R1179–1332全mask/原Kummer/五域辛模2pg沿open；h3完整8788/16域run46212590954及[回执](notes/2026-11-29-original-class-three-trace-check.md)已付，h4仅(1012,43)不称存在。R1375全六点迹非挠；R1377有界关系下界不付所有系数。full47八CM和4513 whole盘已成，41/47窗不重跑。O5 R907 artifact404不能据摘要重造。O6仍需导子无关q<p²/4、εq−1且aq非零。K₂/K₈、3511/1093、p1019边界永久保留；有限域平方和不可作实正定。
 
-当前：O1续R1413第三臂与原Padé中心/完整投影；O2续原标量Frob余支的CM标记轨分布与高rank根；global续next-p原低列及临界二维Ω。R1417已推745d1f9105e80deafcb887e2ce1ae0e886aa9c31。主问题全部OPEN。
+当前：O1的R1419全µ双移行/属二异常图/第三臂待根核；O2续R1420同指标β零纤维及双CM射线的共同q界；global续临界二维Ω的原CM尾0-cochain和低digits。下一p层札记已推ac1399065f8e7c43c286205adf024e9495278562。主问题全部OPEN。

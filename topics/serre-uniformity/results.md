@@ -1,5 +1,7 @@
 # 结论索引
 
+- **全部原素指标的非实CM邻元与高阶标量素位（已证明）**：[R1418](results/R1418-original-nonreal-CM-neighbour-and-high-order-scalar-primes.md)从β=(r−δζ₃)/√−3的非零三挠纤维构造≫r²正质量，迫同一q在K/K₀分裂、[r]G=δζ₃G并靠近j(A)。权12双CM jets取√p扣去全部非标量o(r²)，不需c1或p惰K₀。O₀/(r−δζ₃)=Z/N及唯一ann理想再扣全部低阶，留下标量A[p]且ord G>r^(2−η)的共同正质量。q≥dp²/4、只环类全split；仍无相反质量界。
+
 - **原整Abel向量下一p层的完整上部（已证明身份；来源札记）**：[下一p层札记](notes/2026-11-29-original-Abel-next-p-upper-coefficients.md)在同一饱和I中给F(w) modp²次数≤m、[z_(q+h)/p]=C_high[z_h]/(3h+1)及n+2…q中段全零。深度3m的有限Picard log与全部p分母尾付；原CM稳定子和严格eigen坐标另把source Dickson式提高到模p。临界M_p的二维实际Ω、低1…n+1下一digits及共同根Hensel障碍非零仍未确定。
 
 - **原标量邻项的CM标记轨分散（已证明）**：[R1417](results/R1417-original-adjacent-CM-marking-orbits-and-scalar-prime-dispersion.md)在同一标量本原正质量子集上迫≫p/logp条不同CM有理轨。每轨≤2(p+1)，K点两位严格各半权；共轭Taylor行的唯一有理列关系与D₀/b整给不含域次数损失的短全核，RR保证原点非零。R1400的既有逐Fermat线界还给该子集≫p/√logp个不同q及log根基≫p√logp；未假两种标签独立。

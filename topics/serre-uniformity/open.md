@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-Abel-next-p.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+[完整前态](open-archive-2026-11-29-before-nonreal-CM-neighbour.md)保原公式/source/pins/边界；[HANDOFF](HANDOFF.md)记同步。已登记项不重算。
 
 ## 原最低型：准确未付入口
 
@@ -51,11 +51,13 @@ R1396原c1在m=(p+1)/3的B_m：除“完全splitH且q≡1modp”外总质量O(p)
 [R1414](results/R1414-original-Cartan-Gaussian-inverse-norm-phase-and-oriented-height.md)：原harmonic theta/高斯核、Cartan/反射/物理转置给真逆范数相位；异二次域保证差非零，每h类只计半质量。全位O(p³)及单二元有界harmonic方案的精确否定范围沿[完整前态](open-archive-2026-11-29-before-Abel-next-p.md)与原文；改进见R1415。
 
 
-[R1415](results/R1415-original-fixed-weight-Cartan-phase-and-quadratic-height.md)：原Weil表示以权15/14完整尖jets实现ν≤5/6、差O(logp/√p)的单槽；有理迹稳定协变空间，仅≤p行整数系统，log|共同首b|≪p logp。权34核保全部Cartan/反射/物理标记相位，至多两核覆盖每非零类。各原q误差≥e_q−2v_q(b)，总损失O(p logp)，绝对定向权仍1/2；真实分母总质量保证专化两截面非共同零。全位h(W_S(R))≤(7/6+O(logp/√p))h(jF)+O(p logp)，模侧改进为O_d(p²)，首整数坏位与内点极全计。当前常数仍不足排原点。
+[R1415](results/R1415-original-fixed-weight-Cartan-phase-and-quadratic-height.md)：权15/14全尖jets、有理协变迹与≤p行Cramer给log|b|≪p logp；权34保真实相位，至多两核覆盖所有类。各q只失2v_q(b)、总O(p logp)，仍半质量；全位h(W_S)≤(7/6+O(logp/√p))h(jF)+O(p logp)=O_d(p²)。坐标非共同零、首项坏位/内点极全沿[完整前态](open-archive-2026-11-29-before-nonreal-CM-neighbour.md)，常数仍不足。
 
-[R1416](results/R1416-original-adjacent-Mordell-mass-and-scalar-CM-Frobenius.md)：同一邻项m=(p+1)/3在splitK、非标量A[p] Frobenius位的总e_q logq≪_d p√logp；不另需c1。真实[p]G≈−G及étale j盘锁深度，TπT⁻¹=±π只落两个K定义CM点，trace0亦保。完整权12/O(j∞)、全位Taylor清分母、≤2t行短全核和原点RR分离均付；任意minor素因子不丢局部估值。c1下同一本原分母尚余≫p²质量、≥√p个q，其A[p] Frob=±I、q1modp且splitH；全split于K的模p射线域，q≥dp²/4。未给该变化分裂集质量的反向界。
+[R1416](results/R1416-original-adjacent-Mordell-mass-and-scalar-CM-Frobenius.md)：同一m=(p+1)/3的splitK非标量A[p]位质量≪p√logp；真±扭标记中心化子含trace0、两个K点、完整权12/全位Taylor/短全核/RR及minor素因子均付，沿[完整前态](open-archive-2026-11-29-before-nonreal-CM-neighbour.md)。c1本原余质量≫p²，Frob±I、q1modp、splitH，模p射线全split及q≥dp²/4；标量未排。
 
-[R1417](results/R1417-original-adjacent-CM-marking-orbits-and-scalar-prime-dispersion.md)：R1416余下标量本原q实际占≥≫p/logp条不同CM标记有理轨；每轨≤2(p+1)点，原K点两位各半权、每q至多两轨。全部共轭jets的有理Cramer关系以D₀/b整避免域次数损失，短全核/RR避原点。R1400逐线界直接用于同一子集另给≫p/√logp条Fermat线及不同q、log根基≫p√logp；两标签未假独立，仍无反向界。
+[R1417](results/R1417-original-adjacent-CM-marking-orbits-and-scalar-prime-dispersion.md)：同一标量本原子集占≫p/logp条CM轨，每轨≤2(p+1)，每q至多两轨、两K位各半权。D₀/b整给无域次数损失的全核/RR；R1400另给≫p/√logp条Fermat线及q、log根基≫p√logp。两标签不假独立，无反向界。
+
+[R1418](results/R1418-original-nonreal-CM-neighbour-and-high-order-scalar-primes.md)：四域全部原大素r,p的B_r=Z^p，不需c1或p惰K₀。ε=δζ₃、β=(r−ε)/√−3的非零三挠纤维给x(βG)正质量≫r²，唯一K₀位半权，q同时split K/K₀且原[r]G=εG、j_r近j_A。R1416权12证明与p模12无关，t=√p、r²≫p使非标量只o(r²)。O₀/(r−ε)=Z/N唯一ann理想和全坏/∞界扣所有小阶，余同一正质量有A[p]标量及ord G>r^(2−η)，ord|r²+δr+1。q≥dp²/4且只导子p环类全split；一般αI非±I，不称全射线，无反向质量界。
 
 ## O1：原两jet及真实p进位
 
@@ -146,7 +148,7 @@ R1316完整L_λ及唯一原CM点主部K_λ、c₁0、λ³单位三角基已付�
 
 [R1394](results/R1394-original-Mobius-raising-infinity-row-and-Hasse-boundary.md)：原R³K−∂λ³K的∞多项式Eλ、SS条件Eλ+∂λ³K∈(A³)、两p共振槽和同一N²/N³均沿[完整前态](open-archive-2026-11-29-before-Abel-next-p.md)与原文。原∂λ³Lλ=Res∞KλS_Tdb及t_𝕋=η保所有低∞行；β_A的真实Hecke特征不消原共同根。
 
-[R1397](results/R1397-original-KS-Bol-sources-and-canonical-quadratic-Hecke-twist.md)：原KS=−ω_E/(2κ_E)，Frobenius Hodge平坦线给真Bol₂/Bol₃；同源输出48z²𝒟T、−96z²ℋ_T及θ₆的144/216全部固定。二阶canonical Hecke不扭，三阶必带(N/p)，不能改作原R内闭合。二/三原Igusa primitive及SS/CM/∞极界完整；S_Tβ_bd与第三输出间必须保(u³/r)^p。剩余Kλf₁⁴、pth补项及原I/pI共同根仍待。
+[R1397](results/R1397-original-KS-Bol-sources-and-canonical-quadratic-Hecke-twist.md)：原KS/Bol₂/Bol₃的全部source、尺度与Igusa primitive/极界沿[完整前态](open-archive-2026-11-29-before-nonreal-CM-neighbour.md)；二阶不扭、三阶必χ_p，S_Tβ_bd保(u³/r)^p。剩余Kλf₁⁴、pth补项及原I/pI共同根仍待，不能当R内闭合。
 
 [同尖Fourier/Hecke来源札记](notes/2026-11-29-original-cusp-Frobenius-and-finite-Hecke-readout.md)：原σ(q₆)=εq₆且ε^(p+1)=1，真Q系数为ε^j a_pj，Q²=U_p²。原∂λ³Lλ余行准确为C∞Σ_(1≤j≤3p−1,(j,3p)=1)j³k_(3p−j)a_j；φ₆^(−p)全部高尾因正阶不进该槽，偶j保留。a[j]在同一实际饱和order唯一，ϑ对偶张量给a_j(𝕌)=ε∞b[j]、a_j(𝕍)=ε∞a[j]_ev，因此在真正I/pI读ηa_ev−ξb，无假注入/删inactive。toral∂²(T/A)是原primitive，∂³才接有χ_p的Bol；未付的是固定原λ的共同根及指定CM行非零，不能从值零微分出额外约束。
 
