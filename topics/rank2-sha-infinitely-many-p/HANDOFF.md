@@ -12,7 +12,8 @@
 - 最新实际pull --rebase：公开14:53:03 UTC/main 4f3f76f19ae94089e63dae8b9ba04980dae3e81b（2026-11-29），私库14:53:10 UTC/main 8a2cd9b843682a141ea566dbbeda788acdd5193b（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 **实际pull曾于14:53恢复；14:57执行器再次断连。** 10:55—14:42不可用期间依根README8用API逐条保存小文本，所有快照均未冒作pull。14:42短暂恢复后重建两库blob:none/稀疏/256历史；满盘阻断index/ref后活动gitdir/index/objects/工作树全置tmpfs，旧持久草稿保留。首两库成功公开14:53:03、私库14:53:10；最新实际提交见上。14:57创建提交进程被执行服务拒绝，API确认尚无该结论，恢复备用提交。完整经过及恢复路径见[恢复记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。恢复后检查残留修改、实际两库pull、只读README差异；API不计pull。
-2026-11-29 15:40:09 UTC备用通道已读公开 a843d21ca1e0a791d2580aea9ac0cd0eeff948ce、私库 5065210b1bdab18ec7dbf81d0a113c79fd8e62bf；四README同blob、QUEUE保持。API不是pull。
+2026-11-29 15:56:25 UTC备用通道已读公开 5b7ebacd9b119e451a7517a6e8be0acecf83ce78、私库 6f6b50e8a432d863102bf5389078752a19152d78；四README同blob、QUEUE保持。API不是pull。
+15:51:06、15:52:50及15:55:57 UTC再次实际调用执行器均返回“No usable execution environment”。14:53的两库实际pull已超过一小时；当前无法完成新pull，未以API替代。执行器恢复后立即检查残留、实际pull --rebase并只读四README差异。
 已推R295至§56及§§58–76（§57待原稿）、R1077至§47、R1078至§37及§§41–54（§§38–40待原稿）。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
@@ -63,5 +64,5 @@ R1073固定N/N′/N5非零已付，坏Sha⇒完整数零未付；Q非群态。R1
 ## Actions 终态与待运行的原域加速
 
 v18/v19/v20均真实超时，详此前H。v21生产source239084a318b5e5a91ddb65ead231a5291b0f8acd/run46220094927/job141212618922于09:13:32超21000s/124，非OOM；全306 B/H/Y/X返回，boundary仅96/306，未PASS。
-[v22记录](notes/2026-11-29-original-krylov-native-v22.md)：software source86535e20039ca1e87086c926286cc2adbd9b7a47/run46264245823/job141350525537真实PASS，根核五对RESULT/SHA及全attached。生产112源完整保旧103/软件48，G14先行、只换两底层类、全部原门保持；13:23全账户14库实际11个未完成job、加一12≤20后仅请求一次。原生产source53100ada5da2c29b1e03ce5fa06b10dc87590a3f/run46267290603/job141360000052，4CPU/16GB/21000s。13:25:07进入计算；15:36:16实际仍in_progress，完整日志尚未取得，不称生产PASS。最新实际两库pull14:53；14:57执行器再次断连。
+[v22记录](notes/2026-11-29-original-krylov-native-v22.md)：software source86535e20039ca1e87086c926286cc2adbd9b7a47/run46264245823/job141350525537真实PASS，根核五对RESULT/SHA及全attached。生产112源完整保旧103/软件48，G14先行、只换两底层类、全部原门保持；13:23全账户14库实际11个未完成job、加一12≤20后仅请求一次。原生产source53100ada5da2c29b1e03ce5fa06b10dc87590a3f/run46267290603/job141360000052，4CPU/16GB/21000s。13:25:07进入计算；15:51:07实际仍in_progress，完整日志尚未取得，不称生产PASS。最新实际两库pull14:53；14:57执行器再次断连。
 [八项形式检查](notes/2026-11-29-original-transverse-hilbert-coefficient-check.md)run46206747647/job141171077530成功，仅形式恒等，不证原M非零。
