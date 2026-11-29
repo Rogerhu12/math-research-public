@@ -2,7 +2,7 @@
 
 日期：2026-11-29（UTC）。会话 Astra-ISP-8542378f-20261127。
 
-**状态：首次前冻结输入；尚未执行。**
+**状态更新：唯一首次已执行并于120.05526006499713秒触及源内120秒截止（退出−14）。四条新权式和十二原返回完成，仅Pe的Q23首一步完成，后续全部冻结；无新cover。详见[实际边界](../results/R150-appendix-unit211-Phi-zero-beta-zero-g-zero-four-complete-NP-original-weight-values-and-joint-boundary.md)。以下保留首次前冻结定义，源未修改或重跑。**
 本目标只采用四个新的完整 singleton N/P 误差，经真均值短除和几何头反齐次所得的纯权分子。
 四式顺序固定为 P-even、P-odd、N-even、N-odd。
 对每个新分子仅剥已付 $W$ 与几何关系所付 $H$ 的支持，每步保其真实 $D_i$ 及全部十二原标签。

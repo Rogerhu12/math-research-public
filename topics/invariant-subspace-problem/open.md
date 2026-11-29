@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-polar-commutant-2970-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-four-NP-actual-2975-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -200,7 +200,7 @@ W旧闭支/≤616824、b0≤23088保；e207旧全Bv证明撤回。正确C130全1
 
 旧firsthead e6d789直接使用错误Rbar。由此而来的H1关闭/首头单位/三生成/旧P6、C6、H42、C5与完整583等原题推论均撤回；旧矩阵本身的精确运算和失败仍保留，不改执行历史，不向新模型转移单位。等单值compact三列也是直接消费者，其后继原结论同样按来源暂挂。旧独立raw Gram链继续逐项分类，不能按日期一并判定。
 
-正确Phi旧闭支/β≤7821保；旧H373436尾、g0六源C126余16/55冻。新g0四NP000c唯一120.055s/−14，四条普通12身份/WH规范化完整，Pe首步Q23；无联合结果/cover，整后续冻结。新[整个β图四完整NP三次](results/R150-appendix-unit211-Phi-zero-beta-zero-global-four-complete-singleton-NP-cubics-and-exact-eleven-original-model.md)：用既有T=L+hM=t+p+hq，Sall=AF−b0p−(Bhat+b0h)q；全11原标签直接返回且反向成立。真三均值化为T,C3=q−ζr,C4=r²−γζr+dE；整11原商精确为10个ζ值，次数上界4,3,2,2,3,3,3,3,3,3。粗6次与真3次差为C4/C3原倍，g0反齐次TF=Sall_h+b0hPh。H/g/新头零全部保；本纯加强无数学执行，不能当000c尾的改序续算。全β/Φ及普通ISP开。
+正确Phi旧闭支/β≤7821保；H373436尾、g0六源C126余16/55冻。新[四NP实际完整边界](results/R150-appendix-unit211-Phi-zero-beta-zero-g-zero-four-complete-NP-original-weight-values-and-joint-boundary.md)：000c唯一120.055s/−14，四新分子(s,Q)次(45,23)/(47,24)/(41,21)/(40,19)，各ordinary12和反向全返；WH剥除皆空。仅Pe首步Q23完成，Po联合步未返，无cover/因式/旧16或55比较；全部尾冻结，旧71/781不缩。另已刊全β四完整NP三次及精确十值商，T=L+hM=t+r只用旧恢复，Sall各有全11原倍；H/g/新头零与厚度均保。继续真正新增完整原条件，不能把000c尾改序换算法复做。全β/Φ及普通ISP开。
 
 ### R271：更多有限联合源已成，同W实际费用未成
 

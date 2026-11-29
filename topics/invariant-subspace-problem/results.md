@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [四个完整 NP 新权式的十二原返回与唯一联合截止边界](results/R150-appendix-unit211-Phi-zero-beta-zero-g-zero-four-complete-NP-original-weight-values-and-joint-boundary.md)：四条实际高次纯权/普通十二标签已成；120秒截止前只完成 Pe 首一步，后续整体冻结，无新 cover 或整域关闭。
+
 - [实际半值域模型的完整交换子与有界强拓扑运输](results/R12-appendix-polar-half-range-full-commutant-and-bounded-strong-transport.md)：全部外部交换子对同一K对称并交换，根的额外交换条件消除；同P双形式和真实强单位给严格来源及闭包，根存在仍未付。
 
 - [整个正确 β 图的四个完整 NP 三次与十一原单变量商](results/R150-appendix-unit211-Phi-zero-beta-zero-global-four-complete-singleton-NP-cubics-and-exact-eleven-original-model.md)：全十一原标签和反向理想等式，均值原倍支付六次压为三次；保全部 H/g 和未付头零。
