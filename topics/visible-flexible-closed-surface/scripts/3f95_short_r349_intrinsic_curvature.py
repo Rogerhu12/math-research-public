@@ -32,6 +32,7 @@ def xssu(design,ports,d,t,u,space,x):
     angles=base.angular(ports.raw.modes,u,1)
     value=np.einsum("tk,uck->tuc",left,angles,optimize=True)
     value+=poly[2][:,0,None,None]*ports.curve(u)[1][None,:,:]/L**2
+    if hasattr(ports,"native_bubble_xssu"):value+=ports.native_bubble_xssu(t,u)
     right=ports.right(end,scale,height,u)[:,1]
     value+=np.einsum("tr,ruc->tuc",poly[2][:,3:]*L**(np.arange(3)-2.),right)
     n,m=space
