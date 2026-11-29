@@ -1,5 +1,7 @@
 # 结论索引
 
+- **固定普通见证与四列同指标的整支排除（已证明）**：[R1393](results/R1393-original-singleton-ordinary-witnesses-and-equal-index-class.md)：原q=(11,11,23,47)有参考普通迹平方判别式−d基本、类数1，故同迹唯一j；真模3排有限惯性、模p Tate迹排乘性，立方双射迫nG=±G。原生成元在四位确切阶(12,12,24,48)已逐步手算，故所有大素指数的原素指标r≡±1模各阶。同指标r=p、p≡5mod6只容负号，四域全部p≡5mod12支已排；d67/163更须p≡−1mod24/48。r≠p只限r；fine模六ε=−1不允许再删负号。
+
 - **原全平移张量与实际apolar精确余秩（已证明；上界仍待）**：[R1392](results/R1392-original-translation-tensor-and-bidegree-apolar-corank.md)：原a=(V−v)/U、b=(V+v)/U给光滑(2,2)式J=su w²−u²rw−2vs²r²。真实全平移张量K=(b(P)−b(T))^p F_Q(P+T)在H=L(pO+pQ)两条p链上恰秩2p−2−6d；原R1305常数尺度已付。等价地原apolar矩阵f↦𝒟_J(Jf)的核维恰2+6d，原e/K₄同零 iff该维≥14。三项系数及全部边界保留；仍须证明核维≤8。
 
 - **原负二同源、固定中心与惰性位整数迹（已证明）**：[R1391](results/R1391-original-negative-two-isogeny-and-signed-inert-traces.md)：F=Q√d的普通类数奇，取f∈F配合γ=1±√3整化两列并保原有限S扭，真μ:E→E^σ全L定义且μ^σμ=−2，两列h共轭。固定目标经L奇同源中心保同一负号。所有惰性好位有a_w=2Q−2b²、|b|≤√(2Q)，故Q<p²/8时原/目标模p同余迫整迹相等。真Res_(L/F) E的End_F⁰=Q√−2；r1仍实际存活。

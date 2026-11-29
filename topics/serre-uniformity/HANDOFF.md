@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：114c6f4e1bcab7398bc487d174c17e154f2f4f0e**（2026-11-29T15:19:40Z；终端 unavailable，远端compare核两README无变化；最后已核真实pull为ec9fbdab1bd3e28535d449cb9357b79d5f11d2bf，14:51:43Z）。每次pull检查diff，至少每小时；恢复终端立即真实pull。
+**公开两README已读提交：d5fff1e4cce1d73868de38716eb1e96b3bf2ad46**（2026-11-29T15:27:53Z；终端 unavailable，远端compare核两README无变化；最后已核真实pull为ec9fbdab1bd3e28535d449cb9357b79d5f11d2bf，14:51:43Z）。每次pull检查diff，至少每小时；恢复终端立即真实pull。
 
 CLI检出为serre-live-20261129c，15:04再次 unavailable；R1389本地4a0b1f9a未见远端，现按根规8用小文本API保全，恢复后立即真实pull并核整课题差异（浅层partial clone，cone/sparse-index只检出本课题results及根层文件，notes按需git show）；旧历史按需fetch，不完整克隆。R1387两次非FF后的rebase均遇共享卷满，临时Git卷随断连回收，七文件/恢复patch已在工作卷保全并重取最新main复核。此前根规8 API记录沿log。root管main，代理只交candidate/blob。本地/V8仅文本/git/metadata，数学程序只公开Actions；新代理gpt-6.2-astra/ultra，每结论即推、非FF立即rebase再推、禁止force。
 
@@ -32,6 +32,8 @@ R1381/83/84/86/87原c1的独立点、各深同源层、末未歧p除点及最深
 
 [R1391](results/R1391-original-negative-two-isogeny-and-signed-inert-traces.md)：F=Q√d的普通类数奇，取f∈F配合γ=1±√3整化两列并保原有限S扭，真μ:E→E^σ全L定义且μ^σμ=−2，两列h共轭。固定目标经L奇同源中心保同一负号。所有惰性好位有a_w=2Q−2b²、|b|≤√(2Q)，故Q<p²/8时原/目标模p同余迫整迹相等。真Res_(L/F) E的End_F⁰=Q√−2；r1仍实际存活。
 
+[R1393](results/R1393-original-singleton-ordinary-witnesses-and-equal-index-class.md)：原q=(11,11,23,47)有参考普通迹平方判别式−d基本、类数1，故同迹唯一j；真模3排有限惯性、模p Tate迹排乘性，立方双射迫nG=±G。原生成元在四位确切阶(12,12,24,48)已逐步手算，故所有大素指数的原素指标r≡±1模各阶。同指标r=p、p≡5mod6只容负号，四域全部p≡5mod12支已排；d67/163更须p≡−1mod24/48。r≠p只限r；fine模六ε=−1不允许再删负号。
+
 ## O1：原两jet及真实p进位
 
 R1194–1376原两jet、全部Cartier角色、Dixon/Padé/primitive、三挠/四次盖、Newton/Jacobi/Beta、Dar-boux两臂见open、原文及[本次前态](handoff-archive-2026-11-29-before-inert-square-traces.md)。保全部pth项/末项、源非齐次项、相对尺度、原uᵀAu和未付d≥2。R1370/71的K₄0恰AT∈imL_t；R1372的g含−2b_Nz^N/9、W含N+1末项；R1376保[2]两−p−1槽。相邻矩、端值unit及内部非退化均不付指定K₄，旧WZ/有限窗不重跑。
@@ -42,7 +44,7 @@ R1382原Ψ全非对角盖D:y²=16Norm_[2]Ψ属m，两个∞在Fp√δ，ω_P₂=
 
 R1385原Ψ群A_p、∞惯性C_p⋊C_m/下跳m+1，全部p条E[3]仅diag；原π^*T/f^*T独立。真实h=η⁻¹六盖完整群μ₆^(p−1)⋊A_p，split由精确Kummer度与∏h_i=1模型给出。全部0/∞惯性及原两Cartier行沿原文/前态，群不可约不代非零。
 
-当前：R1391已发布5a9fdaf6，R1392登记；R1393原固定普通位/同指标同余候选root正核。O1攻R1392三项式的另两真边界，−Q一端存在零带不能外推；global继续真实∞行及I/pI共同根。主目标OPEN。
+当前：R1392已发布402a62f3，R1393登记并关闭所示整支；仍攻负一同指标/一般指标。O1继续R1392实际核上界及原Lang留数；global续原∞周期行，R1394候选含真实Hasse边界Hecke身份。主目标OPEN。
 
 [R1392](results/R1392-original-translation-tensor-and-bidegree-apolar-corank.md)：原a=(V−v)/U、b=(V+v)/U给光滑(2,2)式J=su w²−u²rw−2vs²r²。真实全平移张量K=(b(P)−b(T))^p F_Q(P+T)在H=L(pO+pQ)两条p链上恰秩2p−2−6d；原R1305常数尺度已付。等价地原apolar矩阵f↦𝒟_J(Jf)的核维恰2+6d，原e/K₄同零 iff该维≥14。三项系数及全部边界保留；仍须证明核维≤8。
 

@@ -34,6 +34,8 @@ R1381/83/84/86/87原c1的独立点、各深同源层、末未歧p除点及最深
 
 [R1391](results/R1391-original-negative-two-isogeny-and-signed-inert-traces.md)：F=Q√d的普通类数奇，取f∈F配合γ=1±√3整化两列并保原有限S扭，真μ:E→E^σ全L定义且μ^σμ=−2，两列h共轭。固定目标经L奇同源中心保同一负号。所有惰性好位有a_w=2Q−2b²、|b|≤√(2Q)，故Q<p²/8时原/目标模p同余迫整迹相等。真Res_(L/F) E的End_F⁰=Q√−2；r1仍实际存活。
 
+[R1393](results/R1393-original-singleton-ordinary-witnesses-and-equal-index-class.md)：原q=(11,11,23,47)有参考普通迹平方判别式−d基本、类数1，故同迹唯一j；真模3排有限惯性、模p Tate迹排乘性，立方双射迫nG=±G。原生成元在四位确切阶(12,12,24,48)已逐步手算，故所有大素指数的原素指标r≡±1模各阶。同指标r=p、p≡5mod6只容负号，四域全部p≡5mod12支已排；d67/163更须p≡−1mod24/48。r≠p只限r；fine模六ε=−1不允许再删负号。
+
 ## O1：原两jet及真实p进位
 
 R1194–1296原Dixon/Hahn、e/K₄尺度、Cauchy/Padé、两次共振和全部已登记窗口沿[逐字前态](open-archive-2026-11-29-before-original-three-isogeny.md)及索引，不重算。WZ run46182457620/job141094852232：τ1/2无末shift、τ3timeout、τ4未试；M₂端值单位未付，char0 Gosper障碍不排有限p/随p证书，R1226有理递推≥4。
