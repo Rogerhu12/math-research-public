@@ -15,7 +15,6 @@ for key in ("OPENBLAS_NUM_THREADS", "OMP_NUM_THREADS", "MKL_NUM_THREADS"):
 import numpy as np
 from scipy.integrate import _bvp
 from geometry_f9f458c8_apply_cartesian_ramp import make_candidate
-from resume_f9f458c8_gauge_ci import cold
 from resume_f9f458c8_newton import make_model
 
 
@@ -89,6 +88,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for flag in ("repo", "work", "out"):
         parser.add_argument("--"+flag, type=Path, required=True)
+    parser.add_argument("--seed-folder",type=Path)
     args = parser.parse_args()
     repo, work, out = (p.resolve() for p in (args.repo, args.work, args.out))
     if work.is_relative_to(repo) or out.is_relative_to(repo):
@@ -136,7 +136,24 @@ def main():
         save(receipt,report)
         # This is the exact function used by the full slow36 job, including its
         # first native inlet call with all 23 physical higher controls set.
-        cold(request)
+        if args.seed_folder:
+            previous=args.seed_folder.resolve()
+            source=previous/"initial.npz"
+            receipt0=json.loads((previous/"native-ramp-comparison.json").read_text())
+            expected="7d848636e35eab5ef8885a8449408e5a508965d6c9201186ffb12ea9a2b5286d"
+            if sha(source)!=expected or receipt0["original_sha256"]!=expected:
+                raise ValueError("The saved complete cold field changed")
+            for before,now in (("slow36-profile.json",profile),("chart.json",chart),
+                               ("linear-port.json",port),("core.json",config)):
+                if json.loads((previous/before).read_text())!=json.loads(now.read_text()):
+                    raise ValueError("The recovered physical input changed: "+before)
+            shutil.copyfile(source,raw)
+            shutil.copyfile(previous/"cold-seed-result.json",out/"cold-seed-result.json")
+            report["reused_seed_run"]=46278222985
+        else:
+            # The native integral provider is installed once per process.
+            subprocess.run([sys.executable,str(scripts/"resume_f9f458c8_gauge_ci.py"),
+                            "--cold-input",str(request)],check=True)
         with np.load(raw,allow_pickle=False) as data:
             x,y,p,scale = [data[k].copy() for k in ("x","y","p","pscale")]
         report["original_sha256"]=sha(raw)

@@ -358,3 +358,12 @@ Slow36+B真实run46276621039/job141389201089，head ec0915db8a59689492225c025684
 新独立held10-slow36-cartesian.yml只作原生数值比较，不建J或求Newton：同R120+B原401节点cold，23控制首次core前完整注入，原全网格五点只算一次；新N4096 Cartesian核经真实flow.geo/exact-lift、3072原basis/.012投影，C² fade[.02,.04]，保全部x/p/pscale/后缀。原97BC和所有受改格（含拼接）重算，域失败逐格记真，未改格复用原RMS。二完整raw及小回执保3天。Python原生比较仍待实际job，当前其他五个科学job不变。
 
 发布前API核读public 93d5ff0e7797518f0d3de13f7f8c2ee18c85ff41，双规则blob仍同前，不计作实际pull。
+
+
+## 2026-11-29 15:33 UTC — 原冷场已存，修复比较器单进程重复安装
+
+轻量run46278222985/job141394223736在15:25:09 UTC实际failed：原slow36/B完整cold场已真生成，SHA7d848636e35eab5ef8885a8449408e5a508965d6c9201186ffb12ea9a2b5286d，artifact15317052626（125,815B）。比较进程第二次make_model触发原积分provider防重复安装；Cartesian生成、97BC和网格RMS尚未开始，Newton仍0。新版直接读原artifact的同一完整raw，并逐项核profile/chart/port/core，不重新计算成功cold；只安装一次模型。无已有artifact的CLI才隔离cold到独立进程，与现主CI相同。
+
+同workflow附只读快job，按原q20官方SHA读artifact15314708756的response_0001真实20步标量/history/effective预算/末state shape；零求解调用。这使旧尾history可在正在执行的完整耦合结束前返回，停止以错误的前缀4步或未实测噪声推测尾行为。当前五项完整科学计算均不改。
+
+发布前API核读public 7f9f3c8b5b943f843f91569882fd3a0d7ce4fab4，双README blob未变，未计作实际pull。

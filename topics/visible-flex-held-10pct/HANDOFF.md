@@ -8,7 +8,7 @@
 
 私库QUEUE认领已提交/读回bcba8eadc56ebae21d4c3a5311c2940dfbe8fb2a：进行中（Astra-held10-f9f458c8-20261129 / 2026-11-29）。12:31:04 UTC真实私库pull至5f8c42b46764ecf1373acfd361b272fb523bb660，README diff为空（blob 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a）、QUEUE核同。私工作树/workspace/library-files/held10-f9f458c8-private-sync，gitdir为同层held10-f9f458c8-git-storage/private.git；旧d648f55不重推。
 
-13:26 UTC起执行器再次失联；私库13:31:04起、公库最后真pull满一小时后，每小时实际pull有客观缺口。API规则/QUEUE快照不算pull；恢复即两库pull --rebase。15:23 UTC备用核读public 93d5ff0e7797518f0d3de13f7f8c2ee18c85ff41、private 2fb42ba1e29869b215851b1e8109dbb8b54909e7，三README同上述blob，QUEUE保持。
+13:26 UTC起执行器再次失联；私库13:31:04起、公库最后真pull满一小时后，每小时实际pull有客观缺口。API规则/QUEUE快照不算pull；恢复即两库pull --rebase。15:33 UTC备用核读public 7f9f3c8b5b943f843f91569882fd3a0d7ce4fab4、private 2fb42ba1e29869b215851b1e8109dbb8b54909e7，三README同上述blob，QUEUE保持。
 
 公工作树/workspace/library-files/held10-f9f458c8-public-worktree，gitdir为同层held10-f9f458c8-git-storage/public.git；/workspace/scratch/f9f458c83d56/math-research-public是其symlink。两次宿主unavailable时使用根§8小文本connector，不冒充pull；只迁移/恢复本会话目录。子代理依根§16用gpt-6.2-astra/ultra/fork none。H<10KB、单MD<100KB、open尽量<30KB、题<200MB；可再生数组不入Git/Release，令牌仅CLI。
 
@@ -42,7 +42,7 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129。
 
 [R121](results/R121-mode-independent-support-density-budget.md)真证具体连续母核窗口：ρ∈[.0852,4.8]、a1≤.1238迫G<.142938459；不是全BVP无解。
 
-[Cartesian首段](notes/2026-11-29-f9f458c8-math-cartesian-first-ramp.md)实际四层到s=.04，N4096有限Gram9.55524e−9、原物理速度残差1.28526e−5；只作新初猜。独立无Newton的原生全BC/全旧网格与受改格比较已发布待run，原p/网格/后缀不动，五个完整job继续。
+[Cartesian首段](notes/2026-11-29-f9f458c8-math-cartesian-first-ramp.md)实际四层到s=.04，N4096有限Gram9.55524e−9、原物理速度残差1.28526e−5；只作新初猜。原生比较run46278222985已生成完整cold（SHA7d848636e35eab5ef8885a8449408e5a508965d6c9201186ffb12ea9a2b5286d），第二次安装原工厂时报错，未有RMS。修复直接取artifact15317052626该场，只建一次模型；五个完整job继续。
 
 ## 正在执行与下一步
 

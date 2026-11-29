@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
 
 concurrency:
   group: held10-f9f458c8-slow36-cartesian
@@ -20,7 +21,7 @@ jobs:
     timeout-minutes: 55
     env:
       TOPIC: topics/visible-flex-held-10pct
-      RULES_READ: ffd9bb1c75ee8b15aded2500133b9c869f2404bc
+      RULES_READ: fc01f448be934896cb1110c03205428febbe2958
       PYTHONUNBUFFERED: '1'
       PYTHONDONTWRITEBYTECODE: '1'
       OPENBLAS_NUM_THREADS: '1'
@@ -64,9 +65,16 @@ jobs:
             tail -c 4096 "$RUNNER_TEMP/slow36-cart-bootstrap.log"
             exit 1
           }
+      - name: Restore the exact original cold field from the completed comparison
+        uses: actions/download-artifact@v4
+        with:
+          name: held10-slow36-cartesian-46278222985-1
+          run-id: 46278222985
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/slow36-cart-original
       - name: Compare the N4096 Cartesian field with the original complete cold seed
         run: |
-          python -u "$TOPIC/scripts/resume_f9f458c8_slow36_cartesian.py" --repo "$GITHUB_WORKSPACE" --work "$RUNNER_TEMP/slow36-cart-physics" --out "$RUNNER_TEMP/slow36-cart-fields"
+          python -u "$TOPIC/scripts/resume_f9f458c8_slow36_cartesian.py" --repo "$GITHUB_WORKSPACE" --work "$RUNNER_TEMP/slow36-cart-physics" --out "$RUNNER_TEMP/slow36-cart-fields" --seed-folder "$RUNNER_TEMP/slow36-cart-original"
       - name: Record rule and field identities
         if: always()
         run: |
@@ -100,3 +108,59 @@ jobs:
           if-no-files-found: warn
           retention-days: 3
           compression-level: 1
+
+  inspect-previous-tail:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: fc01f448be934896cb1110c03205428febbe2958
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-held-10pct
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Check current rules for the saved-response read
+        run: |
+          git fetch --depth=1 --filter=blob:none --no-tags origin "$RULES_READ"
+          git pull --rebase origin main
+          git diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git rev-parse HEAD
+      - uses: actions/download-artifact@v4
+        with:
+          name: held10-mode-two-q20-46270725167-1
+          run-id: 46270725167
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/q20-saved-response
+      - name: Read the actual twenty-step history without running a solver
+        shell: python
+        run: |
+          import gzip, hashlib, json, os
+          from pathlib import Path
+          root = Path(os.environ["RUNNER_TEMP"])/"q20-saved-response"
+          note = Path(os.environ["TOPIC"])/"notes/2026-11-29-f9f458c8-mode2-run-46270725167-attempt-1.json"
+          receipt = json.loads(note.read_text())
+          if receipt["run_id"] != "46270725167" or receipt["attempt"] != "1":
+              raise ValueError("Wrong actual run")
+          relative = "q20-actual-coupled/response_0001.json.gz"
+          [entry] = [r for r in receipt["checkpoint_files"] if r["path"] == relative]
+          path = root/relative
+          if path.stat().st_size != entry["size"] or hashlib.sha256(path.read_bytes()).hexdigest() != entry["sha256"]:
+              raise ValueError("The actual saved native response changed")
+          with gzip.open(path,"rt") as stream:
+              packet = json.load(stream)
+          response, config = packet["response"], packet["config"]
+          cp = response["checkpoint"]
+          history = [{k:v for k,v in row.items() if isinstance(v,(int,float,str,bool)) or v is None}
+                     for row in response["history"]]
+          print(json.dumps({"scope":"Read-only original physical response; zero solver calls",
+              "source_run":46270725167, "response_sha256":entry["sha256"],
+              "effective":{k:config.get(k) for k in ("modes","spacing","quadrature","steps","maxIterations","solveTolerance")},
+              "converged":response["converged"], "failed":response.get("failed"),
+              "final_residual":response["residual"], "history":history,
+              "checkpoint_shape":[len(cp["states"]),len(cp["states"][0])],
+              "raw_node_count":len(cp["rawNode"]), "checkpoint_parameters":cp["parameters"],
+              "request_height_length":len(packet["request"]["height"]),
+              "first_requested_physical_height":packet["request"]["height"][0]},allow_nan=False))
