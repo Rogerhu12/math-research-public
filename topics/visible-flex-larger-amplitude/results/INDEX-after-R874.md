@@ -255,3 +255,7 @@
 ## R893有限原实体扩展 — 同一真材料路径的正容差障碍
 
 [完整更新](R893-a-real-through-disk-material-path-obstructs-the-entire-prescribed-R885-middle.md)，12053B/Git835a355ff5f5784824e7c9393ce7f3b0efb24e45；保原6230B解析结论。原94/101共同quintic初实体上真材料路径<4.386、指定末弦>4.418，迫相对Gram容差ε>.014。按实际有限构造的理想Gauss节点/权重与Hermite原函数给界，不写全binary64逐操作区间证；不泛化换初g或换指定边界。原解析初g的>.0166范围原封保。
+
+## R920 — 真退支撑端盖与完整厚腰
+
+[完整证明](R920-a-retreated-independent-cap-preserves-the-rigid-end-wedges-and-the-full-thick-waist.md)，22567B/Git67b839b17d23600d9478bd76180790fd2964e7b7。保R915同初g/中段/两腔，以单一真实缩短根选新帽；整刚端Cauchy楔在帽支撑外，所有锁点到完整帽的真实弦不增。真完整闭腰全部3Gram及自身r1、初D0<32.78/固定握/whole held>6.89与含反射非全等见各自适用条件。余肩两Gram、全域嵌入/法管/实际period未付；有限位置source与理想弧分列。
