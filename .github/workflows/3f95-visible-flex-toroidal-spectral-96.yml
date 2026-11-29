@@ -1,4 +1,4 @@
-name: 3f95 canonical full toroidal geometry and fixed metric spectral 96
+name: 3f95 actual toroidal native directions and fitted whole geometry
 on:
   push:
     branches: [main]
@@ -100,8 +100,20 @@ jobs:
           S="$RUNNER_TEMP/toroidal-original/topics/visible-flexible-closed-surface/scripts"
           python -u "$S/3f95_short_toroidal_true_solve.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --out "$RUNNER_TEMP/torus-true" --kind ${{ matrix.kind }} --tau .4 --first-steps 14 --design-steps 20 --fixed-steps 24
       - name: Continue the actual physical 48 field on its complete immutable metric and compare five true grids
+        id: spectral
         if: ${{ always() && steps.base.outcome == 'success' }}
         run: |
           S="$RUNNER_TEMP/toroidal-true-frozen/topics/visible-flexible-closed-surface/scripts"
           python -m py_compile "$S/3f95_short_toroidal_spectral_96.py"
           python -u "$S/3f95_short_toroidal_spectral_96.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --base-work "$RUNNER_TEMP/torus-true" --kind ${{ matrix.kind }} --out "$RUNNER_TEMP/torus-spectral96" --steps-48 18 --steps-96 26 --top 4 --dense 4096 --allow-new-target
+      - name: Add genuine native donor position directions and evaluate their true six-jet fields
+        if: ${{ always() && steps.spectral.outcome == 'success' }}
+        run: |
+          S="$RUNNER_TEMP/toroidal-true-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -u "$S/3f95_short_toroidal_native_atoms.py" --kind ${{ matrix.kind }} --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --base-work "$RUNNER_TEMP/torus-true" --spectral-work "$RUNNER_TEMP/torus-spectral96" --out "$RUNNER_TEMP/torus-native-atoms" --rounds 10 --top 96 --allow-rebound-parent
+      - name: Prove the actual nonzero 96 fields on the whole continuous return domain
+        if: ${{ always() && steps.spectral.outcome == 'success' }}
+        run: |
+          S="$RUNNER_TEMP/toroidal-true-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -u "$S/3f95_short_toroidal_fitted_packet.py" --base-work "$RUNNER_TEMP/torus-true" --spectral-work "$RUNNER_TEMP/torus-spectral96" --out "$RUNNER_TEMP/fitted96.json"
+          node "$S/3f95_short_toroidal_fitted_bounds.cjs" "$RUNNER_TEMP/g07fine/manifest.json" "$RUNNER_TEMP/fitted96.json" "$RUNNER_TEMP/fitted96-proof.json" 640 512 3
