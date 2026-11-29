@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜已证明：整AD零边图四条原mean精确恢复，且D的两个活动邻居等权面为空。** [AD0三变量与等权原Euler返回](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-AD-zero-full-mean-recovery-and-equal-D-neighbor-weights-exclusion.md)：完整Q2/EA差给uZ=h，真实EB排两半权并由原P付μ；A=z0Q+bc u²(st−wZ)保此前纸面发现的必要项，Kunit及J=MK+hZA有双向四mean运输，原D一次来源另有显示矩递推。b=c全厚度上四mean给4b²−8b+1与边恢复，完整原三次常数四项和=(10b−1)/96，整数身份返6。该图b−cunit，异于degree4同名条件；一般原AD0仍开，无数学执行。
+
 - **2026-11-29｜已证明：四邻两半权族的全部三阶自极接触为空，原二阶接触头为单位。** [真实两点secant与六维厚度](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-two-half-weights-third-contact-secant-exclusion.md)：原K曲率及≥4旧证把三阶面精确CRT为w=2/−6；真实余二次首一化付F5/B1头，B1根保q(r)³=0完整六维。普通差商定义F5，K逆系数的Hankel三子式在mod7完整(r−4)^6中为4+nil，乘法det4^6=1给QQ普通伴随Bézout；原两列外积差使该子式恒零，返全厚度单位。两根/∞/尺度保，不是裸模提升或只二维商；一般二阶未闭，无数学执行。
 
 - **2026-11-29｜已证明：unit211同一a=h=0、t单位图的L=2X+t整面为空，且U=A1+2cs为单位。** [完整原N1和普通整数返回](results/R150-appendix-unit211-h-zero-a-zero-complete-original-N1-L-unit-and-U-recovery.md)：真4mean给S2/R2/V2普通来源及完整η恢复，PB/EB为同点小式；FN/FP所有误差与真正N(g0,ε)=E0/2保留。新增完整N1给(η+3)p+2ηt，不反η+3的正幂消头再以显示F/G/H/K/J整数链返−115245567。全η根/重根及零头厚度保，结合Θ/J付U；PC/NC/NV与原物理仍保，整a0未闭，无数学执行。

@@ -1,0 +1,23 @@
+{
+  "kind": "actual-exact-GitHub-tree-metadata-size-audit",
+  "utc": "2026-11-29T14:49:44.775986+00:00",
+  "head": "c0b09324713a4fae0de6766d0ca9443d60581044",
+  "topicTree": "5d6f21ba0fa5f9c9f0db93debce780c6a32ed4be",
+  "sourceURL": "https://api.github.com/repos/Rogerhu12/math-research-public/git/trees/5d6f21ba0fa5f9c9f0db93debce780c6a32ed4be?recursive=1",
+  "truncated": false,
+  "blobCount": 12357,
+  "totalBytes": 157071315,
+  "markdownAtLeast100000Bytes": [],
+  "filesOver5MiB": [],
+  "mainFileBytes": {
+    "HANDOFF.md": 9736,
+    "README.md": 5097,
+    "log.md": 17438,
+    "open.md": 30013,
+    "results.md": 28180
+  },
+  "metadataResponseBytes": 3725288,
+  "metadataResponseSha256": "77ef2d1aca16421ab460f19822735c6d4b9a9b73da3e190548f06dc9cff700be",
+  "rawMetadataTemporaryOnly": true,
+  "mathematicalExecution": false
+}
