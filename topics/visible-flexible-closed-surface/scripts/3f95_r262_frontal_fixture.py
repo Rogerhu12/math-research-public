@@ -8,6 +8,7 @@ from scipy.linalg import cholesky_banded,cho_solve_banded
 import argparse
 p=argparse.ArgumentParser()
 for key in ('native','scripts','initial','work','solver'):p.add_argument('--'+key,type=Path,required=True)
+p.add_argument('--verify-complete-native',action='store_true')
 a=p.parse_args();raw=a.native;s=a.scripts;w=a.work;w.mkdir(parents=True,exist_ok=True)
 def load(p):
  sp=importlib.util.spec_from_file_location(p.stem,p);m=importlib.util.module_from_spec(sp);sp.loader.exec_module(m);return m
@@ -31,13 +32,28 @@ assert F.digest(grad)=='e0788123eeff103ff5b9e4c7319734e21109b8f4ad81ba4399c545d1
 i,j=180,200;nc=b.na;n=(j-i)*nc;kd=6*nc;lam=1e-12
 op=F.PhysicalStrips(lin,assembly,s/'6a65-cartesian-complete-radial-normal.py',8)
 band=op.packed(i*nc,j*nc)
-with subprocess.Popen(['zstd','-qdc',str((raw/'H.npy.zst').resolve())],stdout=subprocess.PIPE) as z:
- skip=128+kd*i*nc*8
- while skip:
-  d=z.stdout.read(min(1048576,skip));assert d;skip-=len(d)
- truth=np.frombuffer(z.stdout.read(kd*n*8),dtype='<f8').reshape(kd,n,order='F')
- z.stdout.close();z.wait()
-if not np.array_equal(truth,band):raise ArithmeticError('Physical band columns differ')
+expected_slice='048420de28d3a18f5b071646c22bbc6314e03abb3b8166f775ba383638a25d64'
+if F.digest(band)!=expected_slice:raise ArithmeticError('The observed physical columns differ')
+if (raw/'H.npy.zst').is_file():
+ with subprocess.Popen(['zstd','-qdc',str((raw/'H.npy.zst').resolve())],stdout=subprocess.PIPE) as z:
+  skip=128+kd*i*nc*8
+  while skip:
+   data=z.stdout.read(min(1048576,skip))
+   if not data:raise ValueError('Short compressed original native array')
+   skip-=len(data)
+  truth=np.frombuffer(z.stdout.read(kd*n*8),dtype='<f8').reshape(kd,n,order='F')
+  z.stdout.close();z.wait()
+ if not np.array_equal(truth,band):raise ArithmeticError('Physical band columns differ')
+if a.verify_complete_native:
+ import io
+ buf=io.BytesIO();width=zero.size
+ np.lib.format.write_array_header_1_0(buf,dict(descr='<f8',fortran_order=True,shape=(kd,width)))
+ h=hashlib.sha256(buf.getvalue())
+ for l in range(0,width,24*nc):
+  h.update(op.packed(l,min(l+24*nc,width)).tobytes(order='F'))
+ expected='3a1f2a4f3830d5a60ef6c09c40d8be5bba375be12095f975dc213f564052dc85'
+ if h.hexdigest()!=expected:raise ArithmeticError('Complete packed physical matrix changed')
+ print('verified complete native NPY',expected,flush=True)
 S=core.h2_bands(lin);ss=S[:,:,i:j];rhs=-grad[i:j].ravel()
 direct=band.copy(order='F');F.regularize(direct,0,nc,ss,lam,n);scale=1/np.sqrt(direct[0])
 for delta in range(kd):direct[delta,:n-delta]*=scale[delta:]*scale[:n-delta]
