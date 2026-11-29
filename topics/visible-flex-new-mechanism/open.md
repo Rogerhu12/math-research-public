@@ -57,3 +57,5 @@ R779原12次接受的全部9472新件与旧R775完整件、费用已核；完整
 R796整环带实际位置及全部六项导数已两位独立审源，48条SHA绑定齐。原R791的18条轨线与9角失败全部继承；327/1623真实列、全Gram、硬袖、两物质代表、完整双谱均明付。新增真活角窗独立导数门，粗层度量合而几何败保留原记录升层，所有留壳用共同D重核。见[位置构造](results/R796-a-whole-Cartesian-annulus-from-the-actual-Darboux-meridian.md)。只推源，原1800秒工单随后；连续全壳和完成均未证。
 
 R765原完整12接受/15增广J全谱及11568保存、1旧失败的全部费用已回收，见[自然记录与精确续单](notes/2026-11-29-r765-original-paid12-and-exact-material-continuation.md)。67绑定和46原科学源逐SHA不变；原1832q52ef2226…、phase.008的interior_witness_kernel继续，原1800秒/8迭代/全相位不变。此前H逐字归档，未关闭open，未把未fit算完成。此次只发源。
+
+R794已审并发表[同一真实材料全部高模的多项式帽线角隙](results/R794-polynomial-angle-gaps-on-a-single-real-oscillatory-cap-section.md)：保两低核与真实双帽，所有高频同时选一次W。此处只是切口角，尚未把它当全域Green范数或非零有限角解。

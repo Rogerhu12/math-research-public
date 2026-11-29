@@ -438,3 +438,7 @@ R796整环带实际位置及全部六项导数已两位独立审源，48条SHA�
 ## 2026-11-29 00:45:27 UTC｜R765 original full paid twelve state and unchanged next witness
 
 R765原完整12接受/15增广J全谱及11568保存、1旧失败的全部费用已回收，见[自然记录与精确续单](notes/2026-11-29-r765-original-paid12-and-exact-material-continuation.md)。67绑定和46原科学源逐SHA不变；原1832q52ef2226…、phase.008的interior_witness_kernel继续，原1800秒/8迭代/全相位不变。此前H逐字归档，未关闭open，未把未fit算完成。此次只发源。
+
+## 2026-11-29 00:46:24 UTC｜R794 simultaneous polynomial real-cap angle gaps
+
+R794已审并发表[同一真实材料全部高模的多项式帽线角隙](results/R794-polynomial-angle-gaps-on-a-single-real-oscillatory-cap-section.md)：保两低核与真实双帽，所有高频同时选一次W。此处只是切口角，尚未把它当全域Green范数或非零有限角解。
