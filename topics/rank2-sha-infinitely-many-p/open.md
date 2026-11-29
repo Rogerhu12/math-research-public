@@ -322,3 +322,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R1077§25：明确射线127的固定raw非零与完整相对投影
 
 在新原E63射线127上真θ和两CM元均付；固定三阶raw迹恰β阶一，由两绝对收敛Hecke格和的严格大小比证非零。实际native迹仍保完整相对Δ及四列，raw不能代它。 [同编号全文](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
+
+### R1078§14：原二差闭轨严格零及完整四阶Miller读者非零
+
+旧二阶闭纤维native在秩二已零；新深p−4和5、−8、3真组合保λ²及λ双项，固定四阶系数经89δ的绝对Hecke界严格非零。全坏I⁴逐闭轨杀native，余p角仍须原算术比较。 [同编号全文](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
