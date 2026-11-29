@@ -317,3 +317,5 @@
 - [R891：真实闭壳的任意跨帽路径下界与全相位厚度、握持和宏观位移（同g仍待解）](results/R891-a-closed-support-cap-with-a-separator-for-every-boundary-path.md)
 
 - [R888：真实弯曲跨帽路径给固定空间种的严格度量误差下界 η>.0665](notes/2026-11-29-r888-true-curved-boundary-path-and-required-spatial-change.md)
+
+- [R884：真实静肩 reach≤.073 与全部初相直径下界排除固定静肩的完整插入](notes/2026-11-29-r884-full-insertion-and-the-fixed-whole-shell-radius.md)
