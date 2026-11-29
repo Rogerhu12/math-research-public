@@ -67,3 +67,7 @@
 ### R1067§154：双近邻消齐野极与原投影份额的逐盘零
 
 双近邻严格收缩使所有野极比值整为一；参数族协变不能独投第一槽。真正native份额由原CB8逐盘为零，第八矩检测的其余角仍无原坏约束。 [同编号全文](results/R1067-original-wild-weil-roots-and-drift-pairings.md)。
+
+### R295§8：原principal对数导数的全共轭有限类与两个真实反导
+
+原整数权B_r、真实互补Fourier、全域非零及两个反导严格付清；双零迫两p位整性，但全共轭复界尚未给非零矛盾。 [同编号全文](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md)。

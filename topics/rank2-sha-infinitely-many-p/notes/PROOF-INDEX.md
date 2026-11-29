@@ -552,3 +552,7 @@ R339已登记：在同一六σS内反复展开σ2=δ^m σ_(2δ^-m)∏Θ_(2δ^-h)
 ## 2026-11-13 21:26 旧接口分段
 
 [原Qi与O6完整交接](2026-11-13-2126-legacy-handoff.md)保留原中央/环带/全单位/Tor约束。
+
+### R295§8：原principal对数导数的全共轭有限类与两个真实反导
+
+原整数权B_r、真实互补Fourier、全域非零及两个反导严格付清；双零迫两p位整性，但全共轭复界尚未给非零矛盾。 [同编号全文](../results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md)。
