@@ -32,7 +32,11 @@ jobs:
           git diff --exit-code f2baebf2787adcc47a9191031b42c109897729ac HEAD -- README.md "$topic/README.md"
           git rev-parse HEAD HEAD:README.md "HEAD:$topic/README.md"
           mkdir "$RUNNER_TEMP/ascending-certificate-frozen"
-          git archive 91a0aff99adc5b17fc1300d2a686e2c31faeafcb "$topic" | tar -xC "$RUNNER_TEMP/ascending-certificate-frozen"
+          request="$RUNNER_TEMP/ascending-nested-request.json"
+          git show "$GITHUB_SHA:$topic/ci-requests/3f95-ascending-nested.json" > "$request"
+          pin=$(python -c 'import json,re,sys; s=json.load(open(sys.argv[1]))["source"]; assert re.fullmatch("[0-9a-f]{40}",s); print(s)' "$request")
+          git cat-file -e "$pin:$topic/scripts/3f95_r262_ascending_nested_successor.py"
+          git archive "$pin" "$topic" | tar -xC "$RUNNER_TEMP/ascending-certificate-frozen"
       - name: Pull private main and check its current rules
         shell: bash
         env:
@@ -66,7 +70,7 @@ jobs:
         run: |
           set -euo pipefail
           S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -m py_compile "$S/3f95_r262_ascending_selected_replay.py" "$S/3f95_r262_ascending_child_directed.py"
+          python -m py_compile "$S/3f95_r262_ascending_selected_replay.py" "$S/3f95_r262_ascending_nested_successor.py"
           node "$S/3f95_short_arc_gentle_donor.cjs" gentle07 6144 960 128 "$RUNNER_TEMP/g07fine"
       - name: Replay the single physical placement and actual 8/8 field on the frozen metric
         shell: bash
