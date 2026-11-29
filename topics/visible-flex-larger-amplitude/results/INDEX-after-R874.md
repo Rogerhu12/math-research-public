@@ -453,3 +453,5 @@
 - **R980** — [两全equator真容差与实际整像面积障碍](R980-three-row-tolerance-on-both-entire-equators-the-two-end-sectors-and-a-closed-macroscopic-shell.md)：同场reach>.05/宏观、全端和正宽equator tol；整像面积亏迫余处Gram>.0027，不能只换标签。
 
 - **R981** — [真torsion action与不损误差阶的三位移消去](R981-the-true-torsion-action-and-order-preserving-three-translation-correction.md)：完整非对称符号、实际Hamilton泛函与方向Moser，3period exact仍torsion Oε5；无临界连续族或闭等距声明。
+
+- **R984** — [真曲端区间的12个角向斜率与开角片](R984-a-bent-end-interval-realizes-twelve-true-gram-rows-on-an-open-longitude-patch.md)：det∼λ6的真实slope控制与ODE，3真标签局部12观测；不授全周/全相或原大差值。
