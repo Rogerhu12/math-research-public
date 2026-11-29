@@ -52,3 +52,5 @@ R870 assignedfinite: one-sidedC∞ allEnneperboundaryjets/analyticradialtarget o
 OldR848/R851 tiny3marksconditionalδE≤.000025; removingmarksaxisymbottomδE0. No redo closedR299/R302/R309/R317/R319. Continue newactualinputs and exact unpaid units; no completionclaim.
 
 R852完整恢复源已逐项保留原221绑定和1670成功/1失败/73环；新返回适配只取原记录的displacement。官方元数据整档验证后读取真实provider成员，原1800秒/8步及全部科学参数不变。
+
+R852真实229请求已填最新实际公私pull；下一新事务仍是原1.0相位的完整三Gram/位置行。原1670成功单元、失败事件、73环及所有祖先数据完整保留，开始原入口的确切续算。
