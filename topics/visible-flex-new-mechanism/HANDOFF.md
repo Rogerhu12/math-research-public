@@ -35,3 +35,5 @@ Original R851 nonzero phase-floor waves are not C²; microscopic finite-shift kn
 R863 final4section theory281d4f474f3d59aedd6c1da64333a8be14d2992d/12355B fully ROOT read, finite uniform length/root, exact C², positive global maps, SAME image including old failures; §4 gives fixed-world rapid-shear mixed-Gram lower bound, no numerical tolerance without actual constants. Queued actual publication. R860 fullnative+receipt actuallyf2f7829bfe3581c99c62ddbb6af55ea4e3b09ed1 at09:25:39; pure original3904+33 donor receiver17799288…/WF902f22e6… ROOT and terminal full reviewed, queued. Next free R865. Do not reopen rigid-arc R299/R302/R309/R317/R319. Continue open until genuine completion; no final for phase reports.
 
 R850 actual213只补真实源发布及双库pull四字段；复用原完整96,302文件/96,283已付单元，从203个完整叶之后的原未付内层单元继续，原1800秒/8次、全部3851控制及物理门不变。
+
+R852 actual221从真实R8503851维场与全部原件续接，增加3个真实横向回转控制。原205源、1800秒/8次、四Gram网格、全部列及两个完整壳保持；只补四个实际发布/pull字段，不把均值或单边改进当作合格。
