@@ -36,6 +36,6 @@ root于2026-11-29T18:00:07.637851+00:00在公共Actions临时partial sparse clon
 <!--run122-curved-dwell-true-metric-triples-short-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-short-gc-46287467262-1.json) 双README真pull a7af17efe5017ea2effd4cf7e241a6b7819da4fb
 <!--run120-null-moment-straight-intervals-short-gc-->120 [实测](notes/run120-null-moment-straight-intervals-short-gc-46272412520-1.json) 双README真pull e78f89a1fed32897f475667a10e8e91ada909426
 <!--run121-compensated-common-rotation-middle-gc-->121 [实测](notes/run121-compensated-common-rotation-middle-gc-46285742402-1.json) 双README真pull baa2fc5afe3394f0665c1c7897303e5e609f7119
-<!--run123-strong-end-expanded-affine-annuli-long-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-long-gc-46292713295-1.json) 双README真pull fff3c80e0f2ea0a14c4ab043dd27b7363b8ec267
 <!--run123-strong-end-expanded-affine-annuli-middle-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-middle-gc-46292713295-1.json) 双README真pull 7bbc51dfb31394855233c04d22f81299825a0e0e
 <!--run123-strong-end-expanded-affine-annuli-short-gc-->123 双README真pull ae17682614e6781cd6dea7c690178400a98e9b1f
+<!--run123-strong-end-expanded-affine-annuli-long-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-long-gc-46292713295-1.json) 双README真pull 7e7052a8d96dc2b8e7af171bf729aacaf1ec34e8
