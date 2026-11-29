@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜特殊Z剩余节点的两实际十四次中心代数与同点T分歧。** [完整证明](results/R150-appendix-unit211-special-Z-remaining-node-two-degree-fourteen-centers-and-same-point-simple-cusp.md)：真实割线单位规范化、B配对及固定K余式给一个中心参数，原A两jet付准确十四次判别式；头2458080/1373直接列算。同一点T分歧保完整两系数式/三共r式，不称原临界长度或排空。
+
 - **2026-11-29｜degree2完整剩余四mean的两参数恢复及四真三次等价。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-three-mean-factors-and-two-parameter-four-original-cubics.md)：原Q−C三因子和已付Δ1/Δ2给准确双向恢复；所有新分母有原乘法来源，保两平方环境与全部旧单位像。四真Ci化为三个纯参数式及γ³−G，保物理输入，未执行联合消元。
 
 - **2026-11-29｜degree2第一原均值因子Δ1整零面闭。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-n-Z-plus-delta-T-plus-four-a-square-exclusion.md)：完整mean付款所有条件分母，真实外围三次返首一H3，真实邻点差返七次整数P；显示mod3余式及两步Euclid，最高次数保留后给QQ普通单位。全部代数根与厚度同排，未宣整个degree2为空。
