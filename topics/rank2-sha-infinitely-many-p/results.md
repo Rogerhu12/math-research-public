@@ -835,3 +835,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1078 §50：一次整 Bockstein 返回原坏素集合
 
 **已证明。** 对同一实际杯，闭点整H¹恰Z/p；乘一次p经真实Bockstein/Gysin返回旧H²/p。可在保秩零读数的同一Chebotarev素上同时检测原Mordell严格线，故返回类有非零自由部分。该p成本与紧支撑配对已付，不能据单个非零自由方向推出旧H²秩上界。 [完整证明](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。
+
+### R1078 §51：原严格类上全部真实辅助素的评值
+
+**已证明。** 在固定原严格类空间D上，这些同源真实辅助素的归一评价张成整个D∨。联合Kummer像、两不同CM角及反射平方都已核；把所有杯强行共同因子化到固定一线，已等价加入dim D≤1的缺失内容。 [完整证明](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。
