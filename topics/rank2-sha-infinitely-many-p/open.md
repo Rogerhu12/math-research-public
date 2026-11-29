@@ -522,3 +522,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R1077§41：真三变量BF与原两塔Robert全域类的单位比较
 
 第一K射线与第二K′射线同时保留，逐水平界和两次解析唯一性给真三变量行列式基。W=0消去秩零复形的准同构完整保H²因子，再以JLK原两塔椭圆单位和253/六轨归一识别原Robert全域类，二阶原轴读数只差节点单位；不混同纯W²。 [同编号全文](results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
+
+### R1078§29：原Miller的全同源Fourier、两个惰性水平角与真有限模
+
+原两支全部tame Gauss恰为f，得全号精确同源Fourier；单惰性水平线在δ下反号，双素原矩只读(+,+)，保另一个(−,−)块。真实级结构、微分及diamond重标定义有限顶点函数，全部未归一惰性Hecke邻接为零；尚未证指定矩非零。 [同编号全文](results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)。
