@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原标量邻项的CM标记轨分散（已证明）**：[R1417](results/R1417-original-adjacent-CM-marking-orbits-and-scalar-prime-dispersion.md)在同一标量本原正质量子集上迫≫p/logp条不同CM有理轨。每轨≤2(p+1)，K点两位严格各半权；共轭Taylor行的唯一有理列关系与D₀/b整给不含域次数损失的短全核，RR保证原点非零。R1400的既有逐Fermat线界还给该子集≫p/√logp个不同q及log根基≫p√logp；未假两种标签独立。
+
 - **相邻分母的非标量CM质量上界（已证明）**：[R1416](results/R1416-original-adjacent-Mordell-mass-and-scalar-CM-Frobenius.md)在同一B_((p+1)/3)将splitK且非标量A[p] Frobenius的总质量界为O_d(p√logp)。真标记锁两个CM点，整权12生成系与高jets全核避开原非CM点，所有有限位含Cramer素因子完整。c1原本原质量≫p²因此集中于Frob=±I、q1modp且splitH的至少≫√p个q；这些q在K的模p射线域全split且q≥dp²/4。标量余支仍待。
 
 - **固定权的原Cartan相位与二次高度（已证明）**：[R1415](results/R1415-original-fixed-weight-Cartan-phase-and-quadratic-height.md)以权15/14全尖第一层满射、有理协变迹及≤p行Cramer系统构造共同首项，log|b|≪p logp。权34单核在每真尖读ζ^(2v j_*²/Q)，至多两核覆盖所有类；每q只失2v_q(b)，半定向总损失O(p logp)。完整有限位及∞给h(W_S)≤(7/6+O(logp/√p))h(jF)+O(p logp)=O_d(p²)，比R1414降一阶；常数仍不足排原点。

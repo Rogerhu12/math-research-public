@@ -55,6 +55,8 @@ R1396原c1在m=(p+1)/3的B_m：除“完全splitH且q≡1modp”外总质量O(p)
 
 [R1416](results/R1416-original-adjacent-Mordell-mass-and-scalar-CM-Frobenius.md)：同一邻项m=(p+1)/3在splitK、非标量A[p] Frobenius位的总e_q logq≪_d p√logp；不另需c1。真实[p]G≈−G及étale j盘锁深度，TπT⁻¹=±π只落两个K定义CM点，trace0亦保。完整权12/O(j∞)、全位Taylor清分母、≤2t行短全核和原点RR分离均付；任意minor素因子不丢局部估值。c1下同一本原分母尚余≫p²质量、≥√p个q，其A[p] Frob=±I、q1modp且splitH；全split于K的模p射线域，q≥dp²/4。未给该变化分裂集质量的反向界。
 
+[R1417](results/R1417-original-adjacent-CM-marking-orbits-and-scalar-prime-dispersion.md)：R1416余下标量本原q实际占≥≫p/logp条不同CM标记有理轨；每轨≤2(p+1)点，原K点两位各半权、每q至多两轨。全部共轭jets的有理Cramer关系以D₀/b整避免域次数损失，短全核/RR避原点。R1400逐线界直接用于同一子集另给≫p/√logp条Fermat线及不同q、log根基≫p√logp；两标签未假独立，仍无反向界。
+
 ## O1：原两jet及真实p进位
 
 R1194–1385全部Dixon/Hahn/Racah、Fourier/Cartier/Padé、三挠和相对Picard原式/source/run/hash逐字保于[本次完整前态](open-archive-2026-11-29-before-signed-doubling.md)及原文；不重跑旧窗。AT像、g/W末项、两个−p−1槽、两迹O单位与非对角盖、真六盖惯性均保。R1305同一d=ord₀H_p=ord₀q_N=ord₀r_N；相邻单位、几何简单或群不可约不付e/K₄非同零。
