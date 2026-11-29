@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：3043488d6ea860183ffbc32755d5d4e883c8bbe6**（2026-11-29T07:08:20Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：6b6f0c06bce101f64565ef2a38625f5a9feccccb**（2026-11-29T07:12:14Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 CLI06:16Z恢复、06:56:45Z真实pull；06:58Z短暂中断后恢复，旧备用索引清理及sparse-index已解除满盘，恢复真实pull。03:51Z中断/04:45:20Z逾期与当时Actions回执沿归档保留。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-variable-Gaussian-CM.md)、[最新open前态](open-archive-2026-11-29-before-variable-Gaussian-CM.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-logarithmic-Pade.md)、[最新open前态](open-archive-2026-11-29-before-logarithmic-Pade.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -26,11 +26,11 @@ R1324原X_ns⁺(5)整立方六点全CM，故实际整立方j模5满且与p幂塔
 
 R1325原S₃×C₂/S₄虚角色全Euler、正常域残数及PY/MV已付：p1mod3异域D≫p^(12/5+η)，全p保U权；纠缠整j指定满4支D≫p^(2−ε)，kQ迫U≫p^(6−ε)。全部条件/常数沿open/原文，变化D/U无上界。
 
-[R1328](results/R1328-original-Gaussian-two-division-cubic-and-all-phase-five-exclusion.md)：k=Q(i)时K=k、p11mod12，U1迫真实二挠三次层为9导子唯一反圆分三商；π=1+2i在q5为三轮换。同g的CM全μ12迹与原奇a比较，非零差/范数≤22<p，故整条U1支排空。一般三轮换q给p≤16q；固定U支集有p界，且1⊕χ_i对τ的固定残数/MV比较给p≪εU^(1−4δ+ε)、U≫p^(1+η_G)。变化U仍未受上界控制。
+R1328的k=i、U1真实三次层由q5全相位排空；固定U支集有界，原p≤16q及U≫p^(1+η_G)沿open/原文。
 
 R1327固定k/[c]的原模4亏格二曲线及DD模8判据给大p完整二进满，平凡/i/±2符号支自身有界；实k≠√2对全j满二进，真cube负二由自含下降排空。曲线/全尺度沿open/原文。
 
-[R1329](results/R1329-original-negative-two-seven-entangled-cubic-witnesses.md)：全部p>37、全j的k=K=√−2/√−7在U1时均排空。唯一9导子反圆分三商给真三轮换q11，完整μ12奇Hasse迹仅余p71/59，再由q17/43排尽；原参考CM模型/相位与两处支集均付。一般三轮换q给p≤256q²，固定U支集有界，固定正残数/MV更给U≫p^(1/2+η₂)。不把两域偶CM迹扩给剩余四域。
+R1329的k=K=√−2/√−7、U1全p>37由q11再17/43排空；固定支集有界，原p≤256q²、U≫p^(1/2+η₂)沿open/原文，不扩偶CM迹到四余域。
 
 [R1331](results/R1331-original-fixed-cube-class-CM-comparison-and-four-entangled-fields.md)：固定k及[j]=[c]的大异常p迫[c]=1且k=K只余−19/−43/−67/−163四域，同一有理二次扭F[6p]≅固定A_d[6p]（不指定辛乘子），t³=j给t=12−3m²及t²+12t+144=3dn²。原ν²有限支集包含p处e≤2同向惯性，非CM单位相位由真迹范数排去；同一扭在p好，模2/3完整表示固定支集，有限见证与Lemos付同构及真立方。覆盖全p同余类/全分母，阈值仍依k/[c]。
 
@@ -47,6 +47,8 @@ R1322/23同一移动分支、完整第四行及终止Sturm全式沿open/原文�
 [R1326](results/R1326-original-two-torsion-Fourier-covariance-and-fourth-Green-integral.md)：原三二挠全空间协变给G(a,w)=−(3a²)^m(w−a^p)^m及μ³+v²|(t₄−81vE)。终止Sturm四端完整Dirichlet值固定原相位；Green保z^p首项，e0时K₄精准等于H₁²+5v²z²H₂²−4z(1+v²z³)(H₂′)²的指定有限积分。分部界与尺度全付，积分非零仍开。
 
 [R1330](results/R1330-original-Fourier-complete-branch-scheme-and-Pade-gcd.md)：同一双参数G的整仿射临界理想精确(G,G_μ)=(μ−w^p,B(w))，B=G(w^p,w)/(w³+v²)^m、degB=2m(m−1)、disc_μG=cB。原三二挠反向行的完整Deuring平方自由、对角因子及自由模resultant长度逐项给scheme等号；允许B非约化。原两Padé输出公因子恰x^d，所有非零共同根排空，R1284的c=d。原B在0的阶1+3d，d≤1仍未付，不能以纤维唯一双根代判别除子单根。
+
+[R1333](results/R1333-original-global-second-order-Fourier-Cartier-and-logarithmic-Pade.md)：原完整G满足全二阶Sturm方程；精确反向C_μ[(μ−w^p)dμ/(hG²)]=(μ′−w)dμ′/h(μ′)，外部w线性、全专门化合法。三极源L′=(v²/c²)(wμ−c)/h及唯一proper R/G给h(GR′−RG′)=μ−w^p−(v²/c²)(wμ−c)G²，分歧点−hRG_μμ=1。只积到p−1的真log矩阵给所有原g_i=(−1)^iD_i/D_m(0)，Cauchy三块与最高w阶迫分母常单位。两Frob图横截不代原B重数界，e/K₄仍待。
 
 当前：O1/global并攻原Cauchy小铅笔ker B上的uᵀAu；O2继续四域真立方素指标。O4的Γ/Jacobi与Z₀完整主部checkpoint保留，原I/pI末行尚未付。
 

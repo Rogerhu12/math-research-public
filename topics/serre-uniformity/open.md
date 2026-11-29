@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-variable-Gaussian-CM.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-logarithmic-Pade.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -24,11 +24,11 @@ R1320/21：有理立方j的真模3商K₃=Q√[−3(t²+12t+144)]；K₃≠K给�
 
 [R1325](results/R1325-original-virtual-Artin-witness-and-superquadratic-discriminant.md)：全Euler比较/正常域残数/PY+MV给p1mod3异域D≫p^(12/5+η)；全p真p²≪D^(5/6−2δ+ε)U^(1−4δ+ε)，kQ有U≫p^(6−ε)、U1排空。纠缠整j满4且p1mod3或U1给D≫p^(2−ε)。完整2/3/实镜像及有理立方kQ/i排除沿文，变化D/U仍开。
 
-[R1328](results/R1328-original-Gaussian-two-division-cubic-and-all-phase-five-exclusion.md)：k=Q(i)时K=k、p11mod12，U1迫真实二挠三次层为9导子唯一反圆分三商；π=1+2i在q5为三轮换。同g的CM全μ12迹与原奇a比较，非零差/范数≤22<p，故整条U1支排空。一般三轮换q给p≤16q；固定U支集有p界，且1⊕χ_i对τ的固定残数/MV比较给p≪εU^(1−4δ+ε)、U≫p^(1+η_G)。变化U仍未受上界控制。
+[R1328](results/R1328-original-Gaussian-two-division-cubic-and-all-phase-five-exclusion.md)：k=i的U1实际9导子三商由q5及奇Hasse迹全μ12排空；一般p≤16q、固定支集有界、U≫p^(1+η_G)，固定残数/MV及全部局部证明沿文/前态。
 
 [R1327](results/R1327-original-fixed-two-division-sign-and-cube-class-genus-two.md)：固定k/[c]的模4不满落在亏格2曲线−s y²=c²h⁶−10ch³+27；Faltings及DD模8/整核提升给大p完整二进满。平凡/i/±2自身p有界；实k≠√2全j二进满，真cube负二自含下降排空。全部特例证明沿文/前态，不宣变化域绝对界。
 
-[R1329](results/R1329-original-negative-two-seven-entangled-cubic-witnesses.md)：全部p>37、全j的k=K=√−2/√−7在U1时均排空。唯一9导子反圆分三商给真三轮换q11，完整μ12奇Hasse迹仅余p71/59，再由q17/43排尽；原参考CM模型/相位与两处支集均付。一般三轮换q给p≤256q²，固定U支集有界，固定正残数/MV更给U≫p^(1/2+η₂)。不把两域偶CM迹扩给剩余四域。
+[R1329](results/R1329-original-negative-two-seven-entangled-cubic-witnesses.md)：k=K负二/负七的U1全p>37由q11仅余71/59再q17/43排空；一般p≤256q²、固定支集界及U≫p^(1/2+η₂)，全相位/同g及偶CM迹限制沿文/前态。
 
 [R1331](results/R1331-original-fixed-cube-class-CM-comparison-and-four-entangled-fields.md)：固定k及[j]=[c]的大异常p迫[c]=1且k=K只余−19/−43/−67/−163四域，同一有理二次扭F[6p]≅固定A_d[6p]（不指定辛乘子），t³=j给t=12−3m²及t²+12t+144=3dn²。原ν²有限支集包含p处e≤2同向惯性，非CM单位相位由真迹范数排去；同一扭在p好，模2/3完整表示固定支集，有限见证与Lemos付同构及真立方。覆盖全p同余类/全分母，阈值仍依k/[c]。
 
@@ -60,7 +60,9 @@ R1301/03的原Dixon整谱、中央共振、三次靶/常Wronskian及Padé双Hank
 
 [R1326](results/R1326-original-two-torsion-Fourier-covariance-and-fourth-Green-integral.md)：原三二挠全空间协变给G(a,w)=−(3a²)^m(w−a^p)^m及μ³+v²|(t₄−81vE)。终止Sturm四端完整Dirichlet值固定原相位；Green保z^p首项，e0时K₄精准等于H₁²+5v²z²H₂²−4z(1+v²z³)(H₂′)²的指定有限积分。分部界与尺度全付，积分非零仍开。
 
-[R1330](results/R1330-original-Fourier-complete-branch-scheme-and-Pade-gcd.md)：同一双参数G的整仿射临界理想精确(G,G_μ)=(μ−w^p,B(w))，B=G(w^p,w)/(w³+v²)^m、degB=2m(m−1)、disc_μG=cB。原三二挠反向行的完整Deuring平方自由、对角因子及自由模resultant长度逐项给scheme等号；允许B非约化。原两Padé输出公因子恰x^d，所有非零共同根排空，R1284的c=d。原B在0的阶1+3d，d≤1仍未付，不能以纤维唯一双根代判别除子单根。
+[R1330](results/R1330-original-Fourier-complete-branch-scheme-and-Pade-gcd.md)：完整临界理想(G,G_μ)=(μ−w^p,B)，B=G(w^p,w)/h^m、deg2m(m−1)、discG=cB；二挠Deuring行/自由模同长给scheme等号。原gcd(P,Q)=x^d，R1284 c=d；B在0阶1+3d，d≤1仍待，纤维唯一双根不代判别除子单根。
+
+[R1333](results/R1333-original-global-second-order-Fourier-Cartier-and-logarithmic-Pade.md)：原完整G满足全二阶Sturm方程；精确反向C_μ[(μ−w^p)dμ/(hG²)]=(μ′−w)dμ′/h(μ′)，外部w线性、全专门化合法。三极源L′=(v²/c²)(wμ−c)/h及唯一proper R/G给h(GR′−RG′)=μ−w^p−(v²/c²)(wμ−c)G²，分歧点−hRG_μμ=1。只积到p−1的真log矩阵给所有原g_i=(−1)^iD_i/D_m(0)，Cauchy三块与最高w阶迫分母常单位。两Frob图横截不代原B重数界，e/K₄仍待。
 
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 
@@ -70,7 +72,7 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7和bad Bp−7/good Bp−5时Hankel det−T
 
 [R1154](results/R1154-original-Gaussian-first-profile-and-joint-finite-Gauss-moments.md)/[R1161](results/R1161-original-Gaussian-all-row-Bol-Legendre-transport.md)：原Qν/carry/3Bp−3/8、全good同权Bol/Cartier/有限log与实际差Res_G r_s dlog(Y_c/Y_c′)已付；保其它SS/Y根trace、低偶余核及真实尺度。p1019仅否无条件旁零，不扩扫；∞已排，Hecke不自动保Gaussian余核，跨盘unit不代盘内注入。
 
-R1228/31/35的完整Fay高边界、实际gauge整化与carry沿[逐字前态](open-archive-2026-11-29-before-variable-Gaussian-CM.md)。先减ℓ=Δη^(p+1)/(p+1)!才整，Bhat保principal、全部低卷积及高极mixed binom(2p+1,p)；G_(2p−2)=−a/(3β²)。S_reg=I−4Bhat+4(η^(p+1)−η′^(p+1))的末项为p乘真极，不赋I/S_reg/Blo/Bhat为零。实际Bhat=b(Z)−b(Z′)，b′=Z^mL(1/Z)/24、b₀0、deg m及S_reg−I=4Δ(Z^(m+1)−b(Z))已付；Z,Z′∈Fp不预设互负，范数非零不代整个表达式。
+R1228/31/35的完整Fay高边界、实际gauge整化与carry沿[逐字前态](open-archive-2026-11-29-before-logarithmic-Pade.md)。先减ℓ=Δη^(p+1)/(p+1)!才整，Bhat保principal、全部低卷积及高极mixed binom(2p+1,p)；G_(2p−2)=−a/(3β²)。S_reg=I−4Bhat+4(η^(p+1)−η′^(p+1))的末项为p乘真极，不赋I/S_reg/Blo/Bhat为零。实际Bhat=b(Z)−b(Z′)，b′=Z^mL(1/Z)/24、b₀0、deg m及S_reg−I=4Δ(Z^(m+1)−b(Z))已付；Z,Z′∈Fp不预设互负，范数非零不代整个表达式。
 
 R1237/39原Teich径向平均隔离I、r±1保平方；gauge保权二w(T+U)。四axis全核κ_p=(37−28(2/p))/4单位，d_m=Δ(L_m−2wF_(m−1))/κ_p是原principal差的严格低层二次读取。双向Lamé相邻矩阵det=(s(s−1))²+4在p3mod4单位，中央d_m=−4λ_(m+1)/5与完整t_s递推保所有低forcing；4t_mλ_(m+1)/5+Σ_3^m v_jλ_j=G_(p−3)(Z−Z′)/2非对角unit。全mask仍为同一Bernoulli-prefix加principal末项的低半和条件；真实端非零尚未同全部观测矛盾，恢复不代排除，低偶例外不删。
 

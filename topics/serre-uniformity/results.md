@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1333（已证明）**：[R1333](results/R1333-original-global-second-order-Fourier-Cartier-and-logarithmic-Pade.md)：原完整G满足全二阶Sturm方程；精确反向C_μ[(μ−w^p)dμ/(hG²)]=(μ′−w)dμ′/h(μ′)，外部w线性、全专门化合法。三极源L′=(v²/c²)(wμ−c)/h及唯一proper R/G给h(GR′−RG′)=μ−w^p−(v²/c²)(wμ−c)G²，分歧点−hRG_μμ=1。只积到p−1的真log矩阵给所有原g_i=(−1)^iD_i/D_m(0)，Cauchy三块与最高w阶迫分母常单位。两Frob图横截不代原B重数界，e/K₄仍待。
+
 - **R1332（已证明）**：[R1332](results/R1332-original-Gaussian-cubic-difference-removal-and-variable-sign-witness.md)：只固定K=i、允许k变化，U1即使p11mod12也排尽原三次差ν⁴，E[p]≅有理四次扭A_t[p]；固定U支集大p还迫U1。五处全部整数迹的非四次相位范数≤33，p处e|4以全Ip十二幂唯一方向付p47边界。U1或p7mod12时，真H/k三次导子|2，每个未分歧三轮换q同一扩域上给奇/偶实际迹，p≤4√q，含A_t原坏位并排q=p。τ导子≤4D、ζ_k残数及PY/MV给D≫p^(4+η)，仍无变化D上界。
 
 - **R1331（已证明）**：[R1331](results/R1331-original-fixed-cube-class-CM-comparison-and-four-entangled-fields.md)：固定k及[j]=[c]的大异常p迫[c]=1且k=K只余−19/−43/−67/−163四域，同一有理二次扭F[6p]≅固定A_d[6p]（不指定辛乘子），t³=j给t=12−3m²及t²+12t+144=3dn²。原ν²有限支集包含p处e≤2同向惯性，非CM单位相位由真迹范数排去；同一扭在p好，模2/3完整表示固定支集，有限见证与Lemos付同构及真立方。覆盖全p同余类/全分母，阈值仍依k/[c]。

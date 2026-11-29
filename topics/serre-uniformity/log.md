@@ -286,3 +286,12 @@
 - Qτ≤4D，1⊕s对τ全Euler幂闭比较，ζ_k是真置换表示残数，固定次数BS允许无效常数；PY/MV及全部删Euler代价已在R1325根读核准。q≪D^(1/2−2δ₀+ε)结合p²≤16q严格给D≫p^(4+η)，保实二次Maass诱导，不删除变化A_t坏位。无数学程序，未宣布变化D有上界。
 - R1331已推373b74524b17ff54714c8430b22ef253e68a2345，父21576db2cf22d4e6ed28dd7f48fabfa6a01f5a5e，2026-11-29T07:03:36Z真实pull/rebase、两README空diff，首次推送成功。临时中断/满盘已由缓存清理和sparse-index恢复；没有发布临时Actions请求。完整H/open前态归档，主目标OPEN。
 - 本push规则：本地真实pull至 3043488d6ea860183ffbc32755d5d4e883c8bbe6（2026-11-29T07:08:20Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1333 全二阶原方程及三极log Padé
+
+- root全文独核90118842cfff86247dc7ea741397d91b8f8efe7c。二阶左式逐项求导恰原R1323三阶式负值，次数m+2<p使导数零仅常数；μ=P用h(P)=V_a²及真对角行付常数零，未跳过特征p积分常数。
+- 一般G根处双极留数由二阶方程精确消，三个a³=−v²的完整正向行给相对Cartier留数(a^p−w)/(3(a^p)²)，P¹无全纯微分给全有理身份。外部w保持线性，∂w与μ的p基读取相容；以G^(p−2)/G^p、G^(p−3)/G^p清分母且首项单位，所有有限w专门化成立，包括双根。只记录两Frob图交数，不冒称判别除子重根位置已定。
+- 三极主部L′的每处留数及c³=v⁴准确核；proper R/G仅单极且∞零规范唯一，有限p次常微分核不可能有这些极。无穷远只至p−1作可逆分母积分，保μ^−p共振，得真实log矩阵。原全多项式R由−[GL]_pol延拓，分歧点求导确−hRG_μμ=1。
+- 原m×(m+1)矩阵在w0分成三方形Cauchy，所有和/差均非零；核Cramer号(−1)^i由g_m=(−1)^m固定。一条真二挠G(a,w)有degree m迫某g_i degree m，故全部D_i degree≤m排D_m任何正次数，分母确是D_m(0)。原e/K₄仍待，全文无数学程序。
+- 上一R1332已推81576294f5aea4dfcd814fbe2f3c943a289d2294，父3043488d6ea860183ffbc32755d5d4e883c8bbe6，2026-11-29T07:08:20Z真实pull/rebase，两README空diff，首次推送成功。H/open完整前态归档，主目标OPEN。
+- 本push规则：本地真实pull至 6b6f0c06bce101f64565ef2a38625f5a9feccccb（2026-11-29T07:12:14Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
