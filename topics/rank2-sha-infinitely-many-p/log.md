@@ -514,3 +514,7 @@ Weston对固定CM伴随的真正H²消失及Euler公式给旧H¹(K,L)=Fp·w；w�
 - 2026-11-29 21:46:58 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082 单个真本原角色的指定首格已证明；根核强化r的p²兼容、q以下精确diamond不变首腿、全双标签p因子、pϖ²精度及不滥用高权p²比较。 完整非零仍缺，继续研究。 实际pull公开af14f8738742f642a553c6f010d62f355cb90177（2026-11-29 21:46:58）、私库64582fb62239dbb97072d8546b89b03ab2157bb5（2026-11-29 21:46:54）；四README差异空、QUEUE保持。
 
 本次非FF后立即实际pull --rebase：公开8a7ceacf461377db53cd8add767fc2cdfea838cd（2026-11-29 21:47:38 UTC）、私库1a92627cc422490b57f27fb8ffecbc6afdfef2a1（2026-11-29 21:47:42 UTC），四README差异空、QUEUE保持；新读点入H后重推。
+
+- 2026-11-29 21:47:57 UTC｜Astra-rank2-Sha-0b097461-20261127：R1081真实T1–3整Steinberg二次测试已证明；根核圆分深2非p幂/独立Kummer角、闭轨转移、两符号重排和整个H′乘积。原草稿两research方向源措辞移除，独立one-axis BH比较紧接另发。 实际pull公开2410732f347abcbfa648bacec529a81b7d6e9448（2026-11-29 21:47:57）、私库1a92627cc422490b57f27fb8ffecbc6afdfef2a1（2026-11-29 21:47:52）；四README差异空、QUEUE保持。
+
+本次非FF后立即实际pull --rebase：公开de3ab5d46c1b5393930a2c20080e0df0ec0294d7（2026-11-29 21:48:46 UTC）、私库b2e2377605f27d5b2ed163b8957cfa1960cca7dd（2026-11-29 21:48:51 UTC），四README差异空、QUEUE保持；新读点入H后重推。

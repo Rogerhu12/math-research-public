@@ -314,3 +314,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1082 单个真本原角色的指定首格已证明**：在真正权二物理 lifts 的 p² 精度，完整 P_ζ=pΣ_sζ^sT_s；P_ζ/(pϖ) modϖ 正是原 b_q 读数的固定单位倍。需精确 v_ϖ=p，复非零或更高赋值均不足。 [完整证明](../results/R1082-one-faithful-ray-character-at-precision-p2.md)。
+
+
+**R1081 二次 Steinberg 原式已证明**：圆分 ω² 角可独立指定非零，完整真实 helper 除子及全部转移给 Tλ=4Cor{H(C),Σ(kℓζ/2+B₂k²)N_H′y(g^kC)}。全部同点相关保留，整式非零仍缺。 [完整证明](../results/R1081-cm7-integral-quadratic-steinberg-test.md)。
