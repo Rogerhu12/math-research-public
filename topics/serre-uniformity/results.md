@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1355（已证明）**：[R1355](results/R1355-original-vertical-self-Hilbert-complementary-odd-characters.md)：原f_B全部共轭的Hilbert自配给互补奇权j3/kp−2之R(B)=0；完整AH格、低低配对及两临界符号已付。实标记使R∈Fp，第二位斜率−6bS^nK_n((b²−S)/S)，degK_n=n−1、首项−8/7，至多2n−1例外；同点横位消元保S。原四SS点斜率等价含C=D^(p−1)x、W=D^(p−2)x的准确三次式，尚未排其零及实际常数项。
+
 - **R1353（已证明）**：[R1353](results/R1353-original-odd-vertical-unit-characters-and-common-point-lift.md)：原r=p分支的f_B=(y−B)/(y+B)在各有限位为虚单位；全部(p²−1)/12个奇μ₃平凡型同时有f_B∧η=0，保参考当地为零型。固定有理g*给权三O₃(B)=0、O₃(b+pu)=O₃(b)+2u；同点横纵第二位代回B²=S(A³+1)得到代表无关必要式。四固定点非消失仍待。
 
 - **R1352（已证明）**：[R1352](results/R1352-original-full-reciprocal-Cauchy-product-and-derivative-endpoint.md)：全有理𝓑/𝓒=𝓑h(−z)精确含两半原源；负半节点𝓒=−w𝓑′为单位，原e0给𝓑′(1/3)=12A_M及两指定短矩。高半混合保最右极常项，准确回R1294同一H_j，有限Sears付第二W†求积权；其与旧权的差仍待闭合，不把全乘积单位当K₄非零。

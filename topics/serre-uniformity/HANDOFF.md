@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：724d4a90a92f21697401efc92e06bd0bed1bfe86**（2026-11-29T09:22:07Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：b99755ac530eb142ee7ec00b0e89c7b1be534c3e**（2026-11-29T09:34:20Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 CLI正常；03:51Z中断/04:45:20Z逾期及06:58Z短断回执沿归档。08时满盘修复后运行环境重置清了临时objects；08:26Z新blob:none完整历史partial clone已复原本卷.git/objects，不再依赖临时卷。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-odd-vertical-unit.md)、[最新open前态](open-archive-2026-11-29-before-odd-vertical-unit.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-self-hilbert-odd-pair.md)、[最新open前态](open-archive-2026-11-29-before-self-hilbert-odd-pair.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -34,6 +34,8 @@ R1346各q|B_r及1≤k≤v_qB_r−1给Cl_(q)(Q(M[qᵏ]))满射自然M[qᵏ]；spl
 
 [R1353](results/R1353-original-odd-vertical-unit-characters-and-common-point-lift.md)：原r=p分支的f_B=(y−B)/(y+B)在各有限位为虚单位；全部(p²−1)/12个奇μ₃平凡型同时有f_B∧η=0，保参考当地为零型。固定有理g*给权三O₃(B)=0、O₃(b+pu)=O₃(b)+2u；同点横纵第二位代回B²=S(A³+1)得到代表无关必要式。四固定点非消失仍待。
 
+[R1355](results/R1355-original-vertical-self-Hilbert-complementary-odd-characters.md)：原f_B全部共轭的Hilbert自配给互补奇权j3/kp−2之R(B)=0；完整AH格、低低配对及两临界符号已付。实标记使R∈Fp，第二位斜率−6bS^nK_n((b²−S)/S)，degK_n=n−1、首项−8/7，至多2n−1例外；同点横位消元保S。原四SS点斜率等价含C=D^(p−1)x、W=D^(p−2)x的准确三次式，尚未排其零及实际常数项。
+
 ## O1：原两jet及真实p进位
 
 原双零、全carry/Padé、Dixon整谱、相邻字符及WZ已付边界沿open/归档，不重跑。
@@ -42,13 +44,7 @@ R1305/08/09/13/15/19、R1322/23/26的原全d、Pfaffian/Padé、移动分支与�
 
 R1330/33/34：临界理想与discG=cB、全Cramer常单位、原二阶Sturm及完整三极log已付；e0时kerB=k u、K₄为原uᵀAu的明确单位倍。原点B阶≤4及此配对非零仍待；全部尺度/残数沿原文与前态。
 
-R1339原三挠W±³=1、ΦW±=P±Φ保常数/定义域，原顶像次数ℓ−d；顶复合各减1并补准确B_Q，边界单位不代d≤1。
-
-R1341真第二Padé及全Gauss M/M₁单位；原d≥2恰M⁻¹e₀末两坐标零。QP̂−PS=D_*x²ᴺ⁺¹、−2v²SA₂≡1 modxQ和三挠有限端全部尺度沿文，不代最高槽。
-
-R1344原三挠盖D:Y²=X³+4,Z²=X³+16，η=−(Y+2s)/Z锁u/ν；四椭圆因子SS，原S_n=−3/8[T²ᴺ⁺¹]P(T)(T+4)ᵐ。完整primitive/半线性号沿文；固定D的Picard twist仍待K₄。
-
-R1345真log三挠移位保外部w；Saalschütz给C_R≠0且R°=U²B(V)+C_R(V+v)/U，Q恰简单极。C_rel(H₁R°ω)=C_RH₁(Q)dV′/[3(V′−vᵖ)]≠0；全谱端/尺度沿文，未付最高两槽。
+R1339/41/44/45的原三挠Φ/W、完整第二Padé、全Gauss逆矩阵末两槽、实际固定盖和有限log极均已付，全部精确式/单位/尺度沿open及逐字前态。最高两槽与K₄仍待，不以边界单位补缺口。
 
 R1347原CM三挠迹把2δe/v、16ve+4δ²K₄分别化为−9δ²(v²)^N[zᴺ]WY、−9δ⁴(v²)^N[zᴺ]W(1+4z)Y²；同一Y=F₀²、W=(1+4z)^(m−1)。原端点与短参数误差全付，两卷积非同时零待。
 
@@ -58,7 +54,7 @@ R1347原CM三挠迹把2δe/v、16ve+4δ²K₄分别化为−9δ²(v²)^N[zᴺ]WY
 
 [R1352](results/R1352-original-full-reciprocal-Cauchy-product-and-derivative-endpoint.md)：全有理𝓑/𝓒=𝓑h(−z)精确含两半原源；负半节点𝓒=−w𝓑′为单位，原e0给𝓑′(1/3)=12A_M及两指定短矩。高半混合保最右极常项，准确回R1294同一H_j，有限Sears付第二W†求积权；其与旧权的差仍待闭合，不把全乘积单位当K₄非零。
 
-当前：O1追共同半格Cauchy两行的真实端点；global追R1348的原R/C伴随，F₂ω₁低极化须保额外aω₄；O2追r=p两全局单位角色及奇函数。R1354/55/56依次留global/O2/O1，追真实carry、奇Hilbert互补角色、Hermite伴随。O4完整Γ/MW/I/pI checkpoint沿open。
+当前：R1354待核原三挠迹carry与第四行；R1356待核Hermite全商伴随与真强迫矩。O1继续原一阶Darboux及1/4终端（R1358）；O2继续四固定点有限奇权斜率与真实常数（R1357）；global追R/C余项相消。O4完整Γ/MW/I/pI checkpoint沿open。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 

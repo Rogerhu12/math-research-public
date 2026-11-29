@@ -30,3 +30,12 @@
 - χ₃ AH格第一列1+p与1/p、第二p与O(p^(p−1))，D整后的多余p项模p²消失；投影中p³H_(3p²)凭Dwork整式确在p²，s2/3及全部大s尾分别支付。H₃0使z→t无高次补项，两个有理括号各整；b→b+pu时原f之log差在p整环，而参考的pH^g_(3p)给−2u，故O₃改+2u。横位R₂改−t，两者代原曲线精确得代表无关式，S=(3d)³未删。全文纸面，未称四点排空。
 - R1352已推5a9749bb028cc2ffc0d8eba66fd09a2f0fbafe88，父44a284a7a19aa8ea952e9e6f59f64fac04f9659d，09:17:07Z真实pull、两README空diff、首次推成。H/open逐字前态归档；topic实际133528KiB，仍在上限内。主目标OPEN。
 - 本push规则：本地真实pull至 724d4a90a92f21697401efc92e06bd0bed1bfe86（2026-11-29T09:22:07Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1355 原纵自配与互补奇角色
+
+- root全文独核e01e8d7f22012f5d343eb5494762fd22e8f0ac4b。全部非p位虚单位赋值为p倍、tame单位自配平凡，唯一p位及有序共轭分别投影给完整两角色配对。AH两列低项、i3的p修正、Dwork整性及s2/3/全部大s尾逐项支付，锁原U_i/V_i，不以仅log张成代完整乘法格。
+- 亲读Vostokov作者章节印刷81–82页的完整定义与显式公式；原当地场有限剩余域且含μp，第二变量Artin只改整体号。ζp提升在W[varpi^(p+1)]内，常数仅模p为1，inverse模p仅一个负幂。低低项m0/1不足临界、m≥2越界；两个混合配对恰临界，原a^k张成Fp²，故得R(B)=0。
+- 复共轭实T使t0及Hensel规范t均有理，R取Fp。b改pu时只有H_i/p留下，Lagrange给U3=2b、Uk=−3bS^nH_n；最高项5+6n消而次项−8/7，原斜率除至多2n−1剩余类外恰唯一第二位。与R1351横位代回同一B²=S(A³+1)，逐代表变换抵消，未除可能为零斜率。
+- 函数域D^p0及x不在imD由实际Cartier系数直接付，C=D^(p−1)x为非零常数。两近顶导数用p次幂极界和μ3/奇角色独核；普通水平线三点主部给Ui=6D^(i−2)x/i!。Wilson(k!)1与∂B=D/(3x²)逐算得到SH.4准确三次式，保C/W(P)，不称Deuring多项式，不以一般斜率非零排四个实际点。全文纸面。
+- R1353已推d278d2e613a550f172cc5173175dd1ffa0324220，父724d4a90a92f21697401efc92e06bd0bed1bfe86，09:22:07Z真实pull、两README空diff、首次推成。H/open逐字前态归档，活跃摘要缩短但全部原式和边界沿链保留。主目标OPEN。
+- 本push规则：本地真实pull至 b99755ac530eb142ee7ec00b0e89c7b1be534c3e（2026-11-29T09:34:20Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
