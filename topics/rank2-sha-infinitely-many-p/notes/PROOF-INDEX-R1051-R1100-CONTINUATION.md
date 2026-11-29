@@ -833,3 +833,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1078§15：第四配对的真实native全推前与单一规范系数
 
 真实p²辅助整数、全部逆点及五列极主部完整；4/9使二阶Frobenius交叉极消。十二盘共用同一负源，固定三阶有理对偶给唯一Δ线性坐标，原第四门精确归单个4(p−1)系数，跨p非零未付。 [同编号全文](../results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
+
+### R1077§27：完整原生Gauss谱、双端整数与全域范数成本
+
+全层奇偶stationary phase保真实相位，双端原I^s给额外β^(k/2)整格；固定全域分母和每个复嵌入的C_D n^(3/4)界均付。所得全范数界仍不矛盾，非零有限谱不替代中央槽。 [同编号全文](../results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。

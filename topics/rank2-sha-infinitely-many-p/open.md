@@ -350,3 +350,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R295§34：所有有向Hecke读数与四个固定原CM角色
 
 真实行列式一坐标给每层P_a(x/A,y/B)；所有辅助理想的共同删除及平方自由乘法矩，仅在总首读数中选出θ(ψ₁₇ξ_xξ_yᶜ)。四个原角色精确为ψ₁₇、ψ₀及其−1/−2二次扭，原实际局部正规化与一阶总值非零仍未闭。 [同编号全文](results/R295-original-fixed-cm-projection-and-oriented-hecke-readers.md)。
+
+### R1077§27：完整原生Gauss谱、双端整数与全域范数成本
+
+全层奇偶stationary phase保真实相位，双端原I^s给额外β^(k/2)整格；固定全域分母和每个复嵌入的C_D n^(3/4)界均付。所得全范数界仍不矛盾，非零有限谱不替代中央槽。 [同编号全文](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
