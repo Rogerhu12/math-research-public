@@ -154,3 +154,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R295§21：原13证书锚定同一范数一乘积的非平凡性
 
 已证原J′₁₃≠0沿真实双轴递推保留固定非零13-log；在p不等于1模13的正密度子列，同一W_N在任意共同回返深度非平凡。坏p迫分母至少p^(2s)/4，未由短向量偷得相反上界。 [同编号全文](results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。
+
+### R295§22：原S全部二阶磁平移的真实相位与非零标量
+
+完整CM13与半格相位给三个二阶升举平均C，C²=1/3且CS=κS；每个原μ₆不变泛函在全部二阶theta轨均为固定非零比例。保持原刚性化，不把裸函数平移当升举。 [同编号全文](results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。
