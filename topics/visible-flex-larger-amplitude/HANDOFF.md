@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29 01:21:17 UTC启动本次终端同步；最后真实pull/rebase至`084edac41e96896c4fb5451289bd3445dd54b514`，双README未变，终端git推送。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec；至少每小时真pull，变动仅读diff即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-29 01:21:30 UTC启动本次终端同步；最后真实pull/rebase至`6576d2cac382fb3527688b91d0fe0fa0266566e4`，双README未变，终端git推送。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec；至少每小时真pull，变动仅读diff即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -19,7 +19,7 @@ root于2026-11-29 01:21:17 UTC启动本次终端同步；最后真实pull/rebase
 - R815/818原中央/端pose/全宽/正K分支仍真，R819排特定单轴整合（弦>.370/长<.329/Gram>.264）。[72全29输入未运行](notes/2026-11-29-run72-prepared-but-not-run-after-R819.md)。R822给有限双轴全宽位移，raw尖钟不能铺全宽。[R825](results/R825-two-reach-obstructions-and-an-exact-macroscopic-four-shoulder-waist.md)再排73两旧未跑腰；新全四肩meridian付长度/端位法向/两jet/Gauss与截线reach≥.185，整初面D<6.067。[73首发第三版](notes/2026-11-29-run73-true-four-shoulder-waist-and-full-multiaxis-spheres.md)38科学绑定、四原族/三层/60报告60整网/13–49相，真四肩六jet及.1821内外球/表面/弦弧全费；两旧包未运行。全13图/period/整面reach待解。
 - [R820](results/R820-eccentric-cap-and-inclined-grip-force-positive-whole-shape-distance.md)原R680同场含反射δE>0、.3024 held/.201握/reach≥.03/D<1仍rr依角；新闭球须自己付实际净空/宽度/隔离截层。
 - 68/70各16/21输入、plain/prebent各metric/tube四族、三层60报告/60整网、13/25/49相；真强Codazzi/Gauss/两端六jet/pose/双period/缝后Gram同付，弱平衡不授全g。
-- 67原18stage已齐，三69/7仍等原终态。R811特征付双Gram/周期但g_ss欠，R812只排指定时间正则精确族；[69全输入未运行](notes/2026-11-28-run69-prepared-but-not-run-after-R812.md)，不排仅连续或1e−6。
+- [67真实全终态](notes/2026-11-29-run67-three-longitude-transport-tori-terminal.md)18stage+三69/7自然0、21压缩/原PLY完整身份齐，Gram1.229/1.233/1.006及κ93.53/68.16/111.31均未达标。R811特征付双Gram/周期但g_ss欠，R812只排指定时间正则精确族；[69全输入未运行](notes/2026-11-28-run69-prepared-but-not-run-after-R812.md)，不排仅连续或1e−6。
 - 56/59/62保各固定g/21或19或22输入/18stage/18transfer/三末整网。左帽/领/roll/袖小幅已付、宏观中央/右头/全管欠；R806只排指定解析出射迹。57科学结束，旧发布末返回未见，不编唯一阻因或重跑。
 - R798全Bour/link=1/三torus部分接合、R802闭guide/小幅贯通、R804特定帽两障碍已刊；不重试被排输入/薄极限。
 
@@ -38,7 +38,6 @@ root于2026-11-29 01:21:17 UTC启动本次终端同步；最后真实pull/rebase
 <!--run70-global-codazzi-stress-->70 [实测](notes/run70-global-codazzi-stress-46205636636-1.json) 双README真pull 295dde0116797091faa057e1621b82d1ff8f04e4
 <!--run68-joint-periodic-quarters-->68 [实测](notes/run68-joint-periodic-quarters-46203673392-1.json) 双README真pull f60054b5baf04beaa9c38d9e6dfab6014b3d715b
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) e2007954fc771545c4d93ef45e219ee079f3d55f
-<!--run67-longitude-transport-->67 [实测](notes/run67-longitude-transport-46202078993-1.json) 双README真pull e136bf7d303b1e213d033fdaffd4905fc77a8c06
 <!--run64-shared-rim-continuation-->64 [实测](notes/run64-shared-rim-continuation-46200361420-1.json) 双README真pull 448140dd0e33bf63ca83474a48b6026d0c1411d0
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 1c39e55bf4c67f0318bd8b241906500249c56658
 <!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull ce2829cf332560684829fb69d60720dc9575c43f
