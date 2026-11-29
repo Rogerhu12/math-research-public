@@ -1,0 +1,19 @@
+# November 20 archive of the work log through November 17
+
+[Read the complete archived log](https://github.com/Rogerhu12/math-research-public/blob/c6332d10a01c797352958abf1d5cc521a3a1d4c3/topics/visible-flex-larger-amplitude/notes/2026-11-20-log-through-20261117.md). This fixed public revision opens the original Markdown at its repository path, with its headings, dates, entries and relative links. The [earlier public snapshot](https://github.com/Rogerhu12/math-research-public/blob/86c5ca612a1f44e17cf555028700fff36fd3f7ff/topics/visible-flex-larger-amplitude/notes/2026-11-20-log-through-20261117.md) contains the same file.
+
+| Original file identity | Value |
+| --- | --- |
+| Bytes | 94019 |
+| Git blob | `a5a6e83fe1cc1f6406beef89fa946a6b2f2ee76b` |
+| SHA-256 | `be9768d2bced92379586665f8fe99aab7e8486a52ab54069791ea9eaaf81fe47` |
+
+To recover the exact original bytes from a repository containing the public revision, run
+
+```sh
+git show c6332d10a01c797352958abf1d5cc521a3a1d4c3:topics/visible-flex-larger-amplitude/notes/2026-11-20-log-through-20261117.md
+```
+
+The [tracked-reference audit](2026-11-29-three-early-archived-logs-current-reference-audit.json) records references at its baseline tree. The [publication-time check](2026-11-29-three-early-archived-log-navigation-delta.json) records subsequent tracked changes at the revision that installed this page.
+
+[Topic README](../README.md) · [Handoff](../HANDOFF.md) · [Open questions](../open.md) · [Current results index](../results/INDEX-after-R874.md)

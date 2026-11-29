@@ -1199,6 +1199,96 @@ def audit_three_legacy_logs(repo,item,head,when):
     return {THREE_LEGACY_RECEIPT:data}
 
 
+THREE_LEGACY_PAGES = [["notes/2026-11-13-root-log-history-through-8ed411c73e21.md","59f13c5fa1b6d7a8cd54f55e93f6b66a50e0cb9c",1561,"06b2a8ed664e9cddff9bb3138e17861dfd892a8f","7c1af3f22ae865eb6d6545f939c63e873e525e456c7d74c391ccf40a0ba407a4"],["notes/2026-11-20-log-through-20261117.md","a5a6e83fe1cc1f6406beef89fa946a6b2f2ee76b",1520,"70dea849cd49d50dbc5fb978e4ab3c40093b9dbf","d20750535c9d34ea65cfdfd9505273dd52307a02bb74c1a47d1291c7dab6d9ca"],["notes/log-through-2026-11-14-pre-resume.md","6157d33b309552a9833475acfef430945a45d4ad",1653,"2cc04c03244fa06f43259efd9eff12de85d92985","d09d27f4219b32b708c9116332659c38cf569796bae989effbd9a758bd6920b4"]]
+THREE_LEGACY_BASE = {"path":"topics/visible-flex-larger-amplitude/notes/2026-11-29-three-early-archived-logs-current-reference-audit.json","git_blob_sha":"c449f3be7bb55f5fad11af5fb877db6d20a6d2f9","bytes":2947,"sha256":"7dad963f59122a08e2d98d96240a0d31a4872ab160890fb3c1fc61386c8d935b"}
+THREE_LEGACY_DELTA = TOPIC+"notes/2026-11-29-three-early-archived-log-navigation-delta.json"
+three_legacy_delta_cache = {}
+
+
+def three_legacy_delta_guard(repo,item,head,when):
+    key="guard_three_legacy_log_replacements"
+    if key not in item:
+        return {},False
+    if (set(item)!={"id","message","files",key}
+            or item[key]!={"baseline":THREE_LEGACY_BASE,"receipt_path":THREE_LEGACY_DELTA}
+            or file_at(repo,head,THREE_LEGACY_DELTA) is not None):
+        raise ValueError("three-log item requires only the three fixed pages and one new delta receipt")
+    expected=sorted((TOPIC+name,old,size,new,digest) for name,old,size,new,digest in THREE_LEGACY_PAGES)
+    supplied=sorted((f["path"],f.get("expected_sha"),f["bytes"],f["git_blob_sha"],f["sha256"]) for f in item["files"])
+    if supplied!=expected or any(file_at(repo,head,name)!=old for name,old,_,_,_ in expected):
+        raise ValueError("old archives or proposed three reading pages differ from the approved list")
+    bound=THREE_LEGACY_BASE
+    if bound["path"]!=THREE_LEGACY_RECEIPT or file_at(repo,head,bound["path"])!=bound["git_blob_sha"]:
+        raise ValueError("three-log reference audit changed")
+    base=json.loads(identity(call(repo,"cat-file","blob",bound["git_blob_sha"]).stdout,bound))
+    start="0a568627953e5ecbaf056887153a5ef109f8de03"
+    original_tree="60cd009246a81498c966b6733215de4a3e31d08d"
+    four_history_commit(repo,start)
+    if (base["schema"]!="three-legacy-administrative-logs-current-tracked-literal-references-v1"
+            or base["complete"] is not True or base["head"]!=start or base["tree"]!=original_tree
+            or line(repo,"rev-parse",start+"^{tree}")!=original_tree
+            or base["non_markdown_match_rows"] or any(row[5] is not True for row in base["matched_files"])):
+        raise ValueError("unexpected pinned three-log baseline or original reference classification")
+    words=[]
+    for i,(relative,size,oid,earlier,digest) in enumerate(THREE_LEGACY_INPUTS,1):
+        path=TOPIC+relative
+        if base["candidates"][i-1]!=[i,path,size,oid,digest,earlier,THREE_LEGACY_SNAPSHOT]:
+            raise ValueError("three-log original candidate identity differs")
+        words.extend(v.encode("ascii") for v in (path,relative,PurePosixPath(relative).name,oid,digest))
+    if (len(set(words))!=15 or sha(b"\0".join(words))!=THREE_LEGACY_WORDS_SHA
+            or base["literal_set_sha256"]!=THREE_LEGACY_WORDS_SHA):
+        raise ValueError("three-log exact literal bytes differ")
+    pattern=re.compile(b"|".join(map(re.escape,words)))
+    retain=max(map(len,words))-1
+    tree=line(repo,"rev-parse",head+"^{tree}")
+    fields=call(repo,"diff-tree","-r","--raw","-z","--no-commit-id","--no-abbrev",
+                "--no-renames",original_tree,tree,"--").stdout.split(b"\0")
+    if fields[-1]!=b"" or len(fields)%2!=1:
+        raise ValueError("unexpected three-log raw changed-tree listing")
+    rows=[]
+    blockers=[]
+    for header,path_bytes in zip(fields[:-1:2],fields[1::2]):
+        old_mode,mode,previous,oid,status=header.decode("ascii").removeprefix(":").split()
+        path=os.fsdecode(path_bytes)
+        row=[path,status,old_mode,previous,mode,None if mode=="000000" else oid,None,None,None,[]]
+        if mode in ("100644","100755","120000"):
+            if oid not in three_legacy_delta_cache:
+                three_legacy_delta_cache[oid]=direct_nav_blob(repo,oid,words,pattern,retain,keep_digest=True)
+            size,digest,hits=three_legacy_delta_cache[oid]
+            markdown=path.lower().endswith((".md",".markdown"))
+            row[6:]=[size,digest,markdown,hits]
+            exact_audit=(path==bound["path"] and oid==bound["git_blob_sha"] and mode=="100644"
+                         and size==bound["bytes"] and digest==bound["sha256"])
+            if hits and not markdown and not exact_audit:
+                blockers.append(len(rows))
+        elif mode not in ("000000","160000"):
+            raise ValueError("unexpected changed tracked mode "+mode)
+        rows.append(row)
+    def canonical(value):
+        return json.dumps(value,ensure_ascii=True,separators=(",",":")).encode("ascii")+b"\n"
+    blocked=bool(blockers)
+    receipt=dict(schema="three-early-archived-log-navigation-delta-v1",baseline=bound,
+        baseline_head=start,baseline_tree=original_tree,head=head,tree=tree,actual_pull_utc=when,
+        literal_set_sha256=THREE_LEGACY_WORDS_SHA,changed_count=len(rows),blocked=blocked,
+        delta_blocker_count=len(blockers),delta_blocker_indices=blockers,
+        columns=["path","status","old_mode","old_object","current_mode","current_object","bytes","sha256","markdown","addresses"],
+        address_columns=base["address_columns"],all_rows_sha256=sha(canonical(rows)),rows_inline=True,rows=rows,
+        decision="only this receipt" if blocked else "three pinned reading pages and this receipt",
+        scope="Full recursive Git-tree delta with renames disabled. Search current tracked regular and symlink bytes; gitlinks refer to other trees. Only the pinned baseline receipt at its original path and mode may carry a new non-Markdown reference.")
+    data=canonical(receipt)
+    if len(data)>=30000:
+        receipt.update(rows_inline=False,rows=None,delta_blocker_indices=None,
+            all_blocker_indices_sha256=sha(canonical(blockers)),
+            first_blocker=(dict(index=blockers[0],path=rows[blockers[0]][0],oid=rows[blockers[0]][5],
+                hit_count=len(rows[blockers[0]][9]),first_hit=rows[blockers[0]][9][0]) if blockers else None),
+            reconstruction="git diff-tree -r --raw -z --no-commit-id --no-abbrev --no-renames BASELINE_TREE TREE --; process rows in Git order with this three_legacy_delta_guard and its pinned literal list. Hash compact ensure_ascii=True JSON array followed by a single LF.")
+        data=canonical(receipt)
+    if len(data)>=30000:
+        raise ValueError("three-log delta receipt exceeds 29999 bytes")
+    emit("three_legacy_log_replacement_delta",head=head,changed=len(rows),non_md_blockers=len(blockers))
+    return {THREE_LEGACY_DELTA:data},blocked
+
+
 def install(repo,item,head,when):
     changes,formatted_names=install_formats(repo,item,head,when)
     changes.update(completed_publication_log(repo,item,head,when))
@@ -1212,6 +1302,10 @@ def install(repo,item,head,when):
     changes.update(four_changes)
     seven_changes,seven_blocked=seven_nav_delta(repo,item,head,when)
     changes.update(seven_changes)
+    three_changes,three_blocked=three_legacy_delta_guard(repo,item,head,when)
+    changes.update(three_changes)
+    if three_blocked:
+        item={**item,"files":[],"edits":[]}
     if blocked or four_blocked or seven_blocked:
         item={**item,"files":[],"edits":[]}
     for f in item.get("files",[]):
@@ -1318,6 +1412,8 @@ def main():
             paths.add(path_ok(item["four_historical_log_reference_audit"]["receipt_path"]))
         if "administrative_nav_reference_audit" in item:
             paths.add(path_ok(item["administrative_nav_reference_audit"]["receipt_path"]))
+        if "guard_three_legacy_log_replacements" in item:
+            paths.add(path_ok(item["guard_three_legacy_log_replacements"]["receipt_path"]))
         if "guard_seven_rotated_log_replacements" in item:
             paths.add(path_ok(item["guard_seven_rotated_log_replacements"]["receipt_path"]))
         if "guard_four_historical_log_replacements" in item:
