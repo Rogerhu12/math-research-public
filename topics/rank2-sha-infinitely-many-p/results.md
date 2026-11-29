@@ -179,3 +179,7 @@
 ### R1078§3：完整HF₂行的实际零与普通Witt余项
 
 实际r_A保整个E2平移，完整12点HF2行先重标再ΣT2=0而严格归零；V3其余两行及V4/V5的étale/Fermat项完整保留。 [同编号全文](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
+
+### R295§18：原S混合导子的全有限算子与真实log标签
+
+所有好普通轴共用原68维完整算子；真实Weil标记给删q层的π_q²重标及全非零Euler边际。共同短坐标已付，外素分母未受充分控制。 [同编号全文](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md)。

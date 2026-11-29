@@ -592,3 +592,7 @@ R339已登记：在同一六σS内反复展开σ2=δ^m σ_(2δ^-m)∏Θ_(2δ^-h)
 ### R295§17：统一外分母与小坐标恢复原乘法标签
 
 每个固定theta基的全部外素分母统一；真实商格短基给四元正范数和log标签模p^(s−1)，未假设坐标固定素支持。 [同编号全文](../results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md)。
+
+### R295 §§18起续索引
+
+[原S混合导子、完整磁平移及外分母](PROOF-INDEX-R295-CONTINUATION.md)。

@@ -9,9 +9,9 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-e63-and-original-s.md)保至 R1067§154、R1073§46、R1076§17 及所有旧归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)。
 
-- 最新实际pull --rebase：公开04:04:05 UTC/main 7da380d782e9bb760d2e7bcf4e873addad842bd1（2026-11-29），私库04:03:28 UTC/main 1cb2aeaa259899e78dcc6738c5f7c89de2de6ed6（2026-11-29）。
+- 最新实际pull --rebase：公开04:08:08 UTC/main be91061dac36c59b54a9b75da83834464b906f92（2026-11-29），私库04:07:51 UTC/main a6a503dc7945ee901677e7f3819a854224a0b297（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
-两库 blob:none/sparse，从 depth1 恢复，但**后续 pull 不加 depth1**；public非cone只检出本题/根README/.github的rank2*，private README/QUEUE/题README。.git 指持久目录 /workspace/scratch/0b097461a16b/rank2-git-20261129-0356/{public,private}。03:52再重启丢内存元数据；重新部分克隆后3431/3工作文件逐字全同，接回持久目录并正常pull。02:31环境重启丢旧/dev/shm metadata，工作文件保全，02:38自已推公共d31a9e84/私库f4e2b640恢复；共享磁盘再满，整份逐SHA核后搬/dev/shm，no-tags正常pull。浅更新破界时保清洁旧头分支再对齐已取origin，未丢未推稿，未API写。03:40共享盘瞬时满使pull检出失败，仅核删两件本次0B残片后恢复；改非cone限本题workflow以减无关检出。勿手删packs；磁盘满时仅可删已逐SHA证相同的本会话副本。写文件用临时完整写再原子换。[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
+两库blob:none/sparse，后续pull不加depth1。Git元数据现为持久目录 /workspace/scratch/0b097461a16b/rank2-git-20261129-0356/{public,private}。03:52重启后，重新部分克隆的3431/3选中文件与工作树逐字全同，再正常pull；无未推结论丢失。完整环境及此前研究状态保于 [逐字前态](notes/2026-11-29-handoff-before-full-translates.md)，恢复链见 [环境记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。本地只做文本/哈希/语法，勿手删packs；不入可重算输出。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -32,7 +32,7 @@ E63:y²=x³+63 的(1,8)、(−3,6)由5/11二下降独立；κ=2−δ，D=4δ⁴�
 
 ## 原 S 的独立直接门
 
-R295续登记至§17。每个固定theta基的全部外素分母统一；真实商格短基给四元正范数和log标签模p^(s−1)，未假设坐标固定素支持。
+R295续登记至§18。混合导子仍为同一68维完整算子，所有删轴π_q²真实重标与Euler边际已付；外分母未闭。 [完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。
 
 
 [R295](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md) 原固定 S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)、X=x³、s6=1。真正普通Katz平方及AH usual全Selmer给 2+corankSha≤2ordG；原J′_S(0)≠0即足够（有理非零，无需单位）。R300全p-core保真实S，不能换输入。
