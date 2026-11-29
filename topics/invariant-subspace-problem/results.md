@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R150/W：f=0 完整 NV 三项原身份与同σ四元模型](results/R150-appendix-unit211-W-b0-f-zero-full-NV-three-term-identity-same-sigma-four-generator-model.md)：无二三矩假设的完整三项式、真free4/七原28列；Bv0两个新三次保完整原倍，仅该支µ单位，未运行新目标。
+
 - [R150/Phi：三均值头的四次曲线与完整有理参数](results/R150-appendix-unit211-Phi-zero-beta-zero-mean-t-head-quartic-and-entire-rational-weight-curve.md)：Δt=旧单位·首一Q²四次曲线；u0四原式24457排除后，全曲线双向ν参数及权长192/七原1152上界，所有原范围保留。
 
 - [R150/W：A1 全图幺模均值、Lb、一般 T q2/R6 首次输入](notes/2026-11-29-unit211-W-b0-A1-positive-unimodular-mean-Lb-q2-R6-full-mod1009-8542-input.md)：源0d5718，固定八列16核与 cross/norm 一次投影，Fp1009/120秒/1GiB；未执行，所有未付线性头零面保留。

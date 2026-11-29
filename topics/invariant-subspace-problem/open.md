@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-beta-head-quartic-2620-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-f0-full-NV-2625-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/≤616824、b0≤23088及尺度3保；µ/Gram整、旧权/P02/D/σ/K3/U0/λ/dZ/t/f−u已付，µ/G36/funit未付。µ7a1f、71bf旧47尾及096ecf新120门冻；096四原标量(30,36,total52)/(74,84,124)/(57,63,95)/(64,70,106)6.285339秒全成，唯一120.071515秒后投影无checkpoint。A1全图ξ/r0/Dm、首一η²与幺模rm已成。[独立A1首次输入](notes/2026-11-29-unit211-W-b0-A1-positive-unimodular-mean-Lb-q2-R6-full-mod1009-8542-input.md)源0d5718/31831B/SHA e40e3159、input425d8a：rm/Lb/q2/R6真八列16核，固定cross(rm,Lb)/normLb；一般T余项与五原标签保，r0/Dm仅A1单位。固定Fp1009/120s/1GiB/外135，未执行；全u域同k/原分母须全返才闭，不续旧f0目标。
+W旧闭支/≤616824、b0≤23088及尺度3保；µ/Gram整、旧权/P02/D/σ/K3/U0/λ/dZ/t/f−u已付，µ/G36/f/A1unit未付。µ7a1f、71bf旧47及096ecf新120门尾冻，096四原核已全返。A1ξ/r0/Dm/首一η²/幺模rm已成；0d5718唯一120.040884329秒/102724KiB/−14，真八列16核、固定35阶纯u347投影及20全因子成，部分全域已末返，未返尾冻；正式actual接续，不改排序续域。新[f0完整NV同σ接口](results/R150-appendix-unit211-W-b0-f-zero-full-NV-three-term-identity-same-sigma-four-generator-model.md)：全NV/2=−RS+wG+BvAv，无E2/E3假设；λ²与σ²顺次首一真free4，三均值/Δ/二三矩/NV七原真28列。附加Bv0中µunit及两个µ三次全原标签已付，补图保；不迁回整W。NV为旧096未用新原输入，尚未执行。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 
