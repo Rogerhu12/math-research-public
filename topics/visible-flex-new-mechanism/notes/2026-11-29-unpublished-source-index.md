@@ -301,3 +301,104 @@ The following supersede only the explicitly named earlier drafts. Review-pending
   }
 }
 ```
+
+
+## 2026-11-29 08:20 UTC｜Natural results and exact final source replacements
+
+R765 paid53 final94 provider `2da7eef9275da2351e87376a91100363ced35c72` (18021B) and draft request `afad2e68d348fdcb7e1368dd1deeb3efee241e51` (21101B) preserve all87 original bindings and exact leaf; all full new source/WF/scope differences and true8 donor artifacts root checked. R850 full native metadata reconstructed byte-literal report `5ab27ccf507c153c7996d9c7ffb8c9272a020b5d` (156604B/SHA61023f3315bb0800e98fa66d6b51235d839af19bfe71bc4e40005887be6f68cc) must still be compared with the actual metadata ZIP file; original9 full printed documents and fee/index roots remain intact. Actual puremetadata run46240665372/job141276495463 ended08:02:09, officialartifact15301447764/14698776B/9e8dd12f7d174b3ea117165b3f8f63953df279b8f978ea7991a1b5140a617b4b. R854170 full53528B native `518e82ccd508518b949e9a2a01240bd8bcc80fa5`, receipt `c5621387a3c1aebfc7854cb657910a219e544761`; terminal,nextnull,621 newunits/229 columns/1spectrum/0accept.
+
+R856 final142 map `999eb0ab213b9be49543645c778e612becfa3374`; only entry `cdadd80177feb46cfe40accfb5adcd4bf1bf2295` and scope `9a8ef0a8591e659612dbd91c4be8d3b513e5e614` change: exact same fields/fourGrams/two actual shells now saved before unchanged full-spectrum schedule. R850/R852/R856 downstream draft WFs respectively `1c9c9faf91cceb55e13dbcad0ad32adf134b41be`, `84382f92e0fde9dd65d3ba7cd5e11507d326a991`, `7a956d38ce12c2982b746b3a0fd348b6f5138906`; shared scope `b686d39137a1e4786f4023bf6d3d21c6b416b035`. Need real natural shared snapshot provider before first requests.
+
+R860 positive whole-depth paper `65421f13b169a160b3dc3741b1745cd21981f209` (21587B) now actual9ea0d8a5…. New whole-collar source `bce2c27e8130680f6984e1557446ed058c23af18`, final true-clock source `b886ae4f11da115aec45b1849a8c646937a6ea44`, full-angle width certificate `b5c212de6737d2745c41abf137db5abb19ef4f5f`, original33 receiver `aaae18d9991eaa09078511d670eacb95e59c8ab0`, fullCartesian/material source `bbbf2190c403adc74b21c6d01d5e5dae43b4ffbb`. Static full-shell draft60e97f11… awaits reported indexing repair before root review. No R860 science yet. R859 latest paper `2f6277182658cb217acc52a931eca3444e4ac67f` awaits root; full final map expected. R861 now reserved to fixed for actual geodesic-flow method; next free R862.
+
+R858 latest complete seventeen-file map `0074437a9d0e7d9d47b3f28e50da17b573329533` supersedes all earlier target/three-mesh drafts. Its new§6 first freezes the complete continuous binary-root-lift metric; original ten coefficients unchanged, old floating rows compared with directed bounds. Full literal map:
+
+```json
+{
+  "scripts/r858_shared_paid_Fourier_meridian_jets.py": {
+    "blob": "8b8cf14cffccfb86a922b54069c4dc236eac6d27",
+    "bytes": 4250,
+    "sha256": "e42f50afbfc2b0458f739853f0db1944ba87e296d4f3b887de9b2fa6ecb36d42"
+  },
+  "scripts/r858_continuous_ordered_normal_ball_blocks.py": {
+    "blob": "486f00d451ba03d9f3b999c52cf70418a6528034",
+    "bytes": 4657,
+    "sha256": "b48915793410a760420d6a69a85aab9e56045efbd29b86bfaf101c3f4a1af7d3"
+  },
+  "scripts/r858_full_depth_trial_jets.py": {
+    "blob": "f6addcb5750c960b7e24404c1fd638e436d4fd79",
+    "bytes": 5231,
+    "sha256": "c5856d4e3ae1f989684743631c02a75a2c367c2ce165bcf1a32b19a4ac3a0190"
+  },
+  "scripts/r858_outer_positive_material_graph.py": {
+    "blob": "9a3a017ab07c5c9211cfaedbbbb0601ba3ab3018",
+    "bytes": 3936,
+    "sha256": "2671682b35275bbb13261ea6bb10080d023bcfe72900a617e066d847747019d4"
+  },
+  "scripts/r858_actual_canonical_world_jet_boxes.py": {
+    "blob": "4896f44d6eb204afb616189bc1133a8d8da8216a",
+    "bytes": 6945,
+    "sha256": "c55f755b095fa65a94af62d8ffa70c36deb5100c80ae439be0b4948c4b66c1ab"
+  },
+  "scripts/r858_static_rims_and_marked_full_rotations.py": {
+    "blob": "20a32def9622149ddb1aa3779fb81cf607c1548b",
+    "bytes": 5255,
+    "sha256": "f4cf3d98fa18a7d5e7f3e93bb93e4c4148b7720ea072f886869c12e442f7e17b"
+  },
+  "scripts/r858_book_and_completed_donor.py": {
+    "blob": "06122a37248848baaf48aaa1c09624af980f2d52",
+    "bytes": 7594,
+    "sha256": "8916a805739e4eea482846b34bf40d43c758c40fdb14efb5a391776cfcdcc3c5"
+  },
+  "scripts/r858_full_closed_pair_atlas.py": {
+    "blob": "849e8f9b65d3880413c33fc1ae4e06e7ef682bd8",
+    "bytes": 7017,
+    "sha256": "c14f2715e0320d8580da795be779b83f504b7b607449473f38e7149e503a1584"
+  },
+  "scripts/r858_frozen_metric_and_all_material_jets.py": {
+    "blob": "ab875423d6caab58b18d697336748e61ef929216",
+    "bytes": 7785,
+    "sha256": "2e0fd80045b053e9bed0201fda092d9301ace812759f47be6f8049aa96bb4397"
+  },
+  "scripts/r858_paid_material_jet_changes.py": {
+    "blob": "68372e6905ea0e7e6f2379107287b15d1125fa8b",
+    "bytes": 7127,
+    "sha256": "dfad352a28c04dd35a93a16cf03fa7f18b9cc06303e8d944c101817e164ba449"
+  },
+  "scripts/r858_actual_completed_Enneper_ordered_normal_tube.py": {
+    "blob": "c049953ba2c818c0812b170bcc023767cb5b1590",
+    "bytes": 14500,
+    "sha256": "d09b586fc6479c590c4a7b4465d9327a6d4e1e76abd274053020a3a276f8831d"
+  },
+  "scripts/r858_receive_the_completed_Enneper_compact.py": {
+    "blob": "8c19d75afc7a913679de5097b604d0164fb29b4d",
+    "bytes": 3779,
+    "sha256": "b1147ed00d2c32ba243ed5d120216f19c83bed914ff269f063058b27e00fc330"
+  },
+  "results/R858-continuous-ordered-normal-balls-across-the-two-Enneper-seams.md": {
+    "blob": "5638624d8223349ee6484042f950f1220a485dfa",
+    "bytes": 21547,
+    "sha256": "fb6c8bcea9f87dd21b4e25381114a0bdf542075a4f4aae9eeaf0a76cc7e14a86"
+  },
+  "computations/r858-complete-marked-enclosure-on-the-R851-frozen-metric-20261129.json": {
+    "blob": "386b42477b08efde1b4697de534da8e3c4a8dac1",
+    "bytes": 1686,
+    "sha256": "6553c5cea5e66477a0a08d467429d3c9b33789313de55184f0250eba702089c2"
+  },
+  "notes/2026-11-29-r858-canonical-closed-shell-on-the-completed-R851-vector.md": {
+    "blob": "42c767dc81a20d32b75daee065a87de081087b29",
+    "bytes": 4100,
+    "sha256": "fcbbc17154425ba4a1c49650a3d59ae409c74caa523e851604369e30822eb58a"
+  },
+  ".github/workflows/visible-r858-completed-Enneper-certified-ordered-balls-20261129.yml": {
+    "blob": "e9ca3d49c50c2529fcf87691423effc47f47ef82",
+    "bytes": 6045,
+    "sha256": "70bce660c5f6740aaa23b816ae6e850be60f11e1993814cc12f00c0d643d2003"
+  },
+  "computations/request-r858-actual-frozen-Enneper-continuous-ordered-balls-20261129.json": {
+    "blob": "6acc147bee2e107a62bdd2af0cdb96e9e7995752",
+    "sha256": "c9f9c0c21118d5a77657201ad5d55c421f5e6162aa52faaa01a0dffaa12fc9ef",
+    "bytes": 9828
+  }
+}
+```
