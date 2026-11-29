@@ -4,11 +4,13 @@
 
 ## 同步、规则与环境
 
-- 本会话已部分克隆、读根/课题 README 全文及 H/log/open；无 AGENTS。2026-11-29 11:25 UTC 宿主恢复后已真正 `git pull --rebase origin main`：96f5dcd233f4f29adfe2491628b2c040ae296f48 → 58bf2fc4e1b1e0b4ef988fb5257988f8a4c444e2。双 README diff 为空；blob 仍为 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / 35d9acd0fe2eb3c1d411383c804ee23dc8b44266。继续至少每小时 pull，每次查规则；每条结论及时普通快进，禁 force。本轮非快进后实际pull并查双README的头依次为 a01da5f163b4a482d35b535fb72131c25dcf785a、65cb7a39775d6046f06fe4fbeb49240efc129809、fc1c7b2a0978b7558b122b922e2afbdcb8e14715、36ecd5a4722c81b50775b2abd20cc5ab7ee8b8b5、8aaa2b099a5558f324ea8b0d3b9bab895590b291、624d1fdc2dc6e290060c77d2fd2f5b665a5bb8cb、f7eeeabb6622b0e1e8d4dbcf7ffd3f8f4d289e4b、58bf2fc4e1b1e0b4ef988fb5257988f8a4c444e2，规则均未变。
+- 本会话已部分克隆、读根/课题 README 全文及 H/log/open；无 AGENTS。2026-11-29 11:25 UTC 宿主恢复后已真正 `git pull --rebase origin main`：96f5dcd233f4f29adfe2491628b2c040ae296f48 → e5dd2732c0b3e33bdb996897be44baa6b699dbfb。双 README diff 为空；blob 仍为 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / 35d9acd0fe2eb3c1d411383c804ee23dc8b44266。继续至少每小时 pull，每次查规则；每条结论及时普通快进，禁 force。此前各次pull核读头及无变化记录见本H的18e7247e4ff2195b1e59ec107ea02a35f9bf7f3b版本。
 - 中间宿主曾 unavailable，依根§8用 GitHub connector 提交 R107/R108/第三QR源码/短窗入口；该期间 API 核读不冒充 terminal pull。恢复后自有未跟踪源码保存在 /workspace/library-files/held10-f9f458c8-recovered-untracked，已拉回公开提交。
 - 私库 QUEUE 已实际提交并读回：bcba8eadc56ebae21d4c3a5311c2940dfbe8fb2a，“进行中（Astra-held10-f9f458c8-20261129 / 2026-11-29）”；该头 README blob 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。已恢复独立工作树 /workspace/library-files/held10-f9f458c8-private-sync 并真实 pull --rebase 至 cf2ccd4ff11e6f6588e0eb4debc8299cb146f86a；README diff为空，QUEUE认领逐字核同。
 - 子代理按根§16用 gpt-6.2-astra/ultra/fork none。H<10KB、单MD<100KB、open尽量<30KB、题<200MB；可再生矩阵/网格不入Git/Release，令牌只CLI。
 - 完整前序 [HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/96f5dcd233f4f29adfe2491628b2c040ae296f48/topics/visible-flex-held-10pct/HANDOFF.md)、[open](https://github.com/Rogerhu12/math-research-public/blob/96f5dcd233f4f29adfe2491628b2c040ae296f48/topics/visible-flex-held-10pct/open.md)、[log](https://github.com/Rogerhu12/math-research-public/blob/96f5dcd233f4f29adfe2491628b2c040ae296f48/topics/visible-flex-held-10pct/log.md)及递归来源保留全部旧结论与失败，索引压缩不撤销记录。
+
+- 本次发布重试已核读双README（无变化）：e5dd2732c0b3e33bdb996897be44baa6b699dbfb
 
 ## 完成门
 
@@ -22,7 +24,7 @@
 - [.256/M48接受](notes/2026-11-29-design-lambda256-M48-strict-accepted.md)：1717×145/48p，RMS1.9916980017373248e−7、BC4.768649745586807e−12、有限metric6.846617353797747e−8；run SHA ab28328112d247e8832ef16cf457609492e6898f6212b25d522bd44342bd56c4。非最终闭族。
 - [.512原终态](notes/2026-11-29-design-lambda512-M48-third-QR-engineering-terminal.md)：最新全Newton/preJ SHA 445dc0a1319fc609374c50c6bfd39b36dc15160795a79b758143e4a48623a883。旧第三CSR已完成、第三QR未完。
 - 本次outer v2解决原argv问题，真实prepare0，10:48:55 UTC启动，完整初始RHS返回；56.612s后真join(-9)，未消费CSR，原因未知。
-- **本次独立流式第三QR已真正返回0**：249013维、78606304非零、1715完整消元对、全部端点和48参数；factor.json SHA 1707df3fbe488ff92417eeb49148c2539a91fb5ba782aefed0d944c4004fe4e6，最终LU SHA 0b03d1ba401610d50b889c655515f580dd96ac60285f8fec8e0e2952efc33c30。[源码与真实返回](notes/2026-11-29-f9f458c8-numeric-third-complete-QR.md)已登记；`scripts/resume_f9f458c8_stream_qr.py`按需读取初始边，完整Householder记录逐对落盘。后续55595真实退出137，原因未知。宿主恢复后同一QR的完整249013维方向已实算返回：方向max230912.55049812683、原cost79277677551.66035、normwise后误差1.9424154816037775e−23、componentwise1.0（不作良好逐分量逆界）。[实际方向](notes/2026-11-29-f9f458c8-numeric-third-newton-direction.md)及源码已保存；其进程在首个试探判定前被信号9终止，原因未知。正用已存方向逐个完成原21级回溯，不冒BVP接受。
+- **本次独立流式第三QR已真正返回0**：249013维、78606304非零、1715完整消元对、全部端点和48参数；factor.json SHA 1707df3fbe488ff92417eeb49148c2539a91fb5ba782aefed0d944c4004fe4e6，最终LU SHA 0b03d1ba401610d50b889c655515f580dd96ac60285f8fec8e0e2952efc33c30。[源码与真实返回](notes/2026-11-29-f9f458c8-numeric-third-complete-QR.md)已登记；`scripts/resume_f9f458c8_stream_qr.py`按需读取初始边，完整Householder记录逐对落盘。后续55595真实退出137，原因未知。宿主恢复后同一QR的完整249013维方向已返回；[完整方向](notes/2026-11-29-f9f458c8-numeric-third-newton-direction.md)保存全部hash与原判据。第三J的前13步原Frenet域拒绝，α=2^-13已真正通过原域/strict-cost判据，产生第四次Newton赋值（全场SHA f21b2bb9fe9449e36d73b9068608a5b2d8cdb2472779d288c69882f90b7ba71a）。RMS从.6861225666429959到.6860485414221666，仍远高于2e−7；normwise后误差很小但componentwise=1.0，不冒良好逐分量逆界或BVP接受。[全回溯](notes/2026-11-29-f9f458c8-numeric-third-line-search.md)已登记；第四完整J正从全部1717节点原场组装，未删变量/边界。
 - 原数据/新factor仅在本地，未冒称已远端备份。本地续接原精确状态，独立Actions求新短窗；暂不另启重复的宽窗作业。
 
 ## R107 与新的实际设计方向
@@ -49,7 +51,7 @@
 
 ## 接着做
 
-1. 同点完整CSR/新factor的真正Newton方向、原BVP验收及λ1；区分资源终止和数学失败。保全部未知/mean/边界和原门。
+1. 第四完整J及原Newton/自适应网格继续到原BVP验收、λ1。已接受小步不算完整接受；若真实停滞，用原.256全场缩小设计步或改短窗输入，保全部未知/mean/边界和原门。
 2. 对R107短窗推进独立实际BVP，利用更小圆化补偿；原.256只作初猜，不迁移接受标签。
 3. 真λ1后沿[完整执行链](notes/2026-11-29-analytic-final-lambda-one-complete-execution-chain.md)做DN→own1/own2及升频→完整11图metric/geometry/held/E3→时间精化和多t网格。R73–R90旧低λ结果不迁移；R97–R106理论按真实新输入消费。
 4. 本次public worktree仍在/workspace/scratch/f9f458c83d56/math-research-public，gitdir=/workspace/library-files/held10-f9f458c8-git-storage/public.git。私库gitdir同目录下private.git，恢复工作树见上；旧本地认领d648f55已被远端等价修改覆盖，不重推。
