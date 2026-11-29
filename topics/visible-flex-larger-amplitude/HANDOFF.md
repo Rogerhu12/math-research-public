@@ -41,6 +41,6 @@ R857把全部闭面reach化为两lip连续全主曲率与真偏移n·X>0：真�
 <!--run68-joint-periodic-quarters-->68 [实测](notes/run68-joint-periodic-quarters-46203673392-1.json) 双README真pull 69c325fca1cb1c93b5cd82e62f80ad47d0f41d40
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull 918c2af215cbd6a228a1591e59ac4e8fbe670253
 <!--run84-wide-periodic-lip-reach-->84 [实测](notes/run84-wide-periodic-lip-reach-46221177238-1.json) 双README真pull 9ad1069dcfea61482b10e7f95bd17bda98e6ccc0
-<!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 756b7ce13656f3d4ddb769a8a6fbdceed9096116
 <!--run82-entire-periodic-temporal-lips-->82 [实测](notes/run82-entire-periodic-temporal-lips-46219235403-1.json) 双README真pull 16b33913c014a7b024bf285ee5051f0560bae22f
 <!--run85-fixed-trace-signed-flow-->85 [实测](notes/run85-fixed-trace-signed-flow-46222072957-1.json) 双README真pull e65c3c11172ac3a00c582b4a87820bdc66d5b56d
+<!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull bead52cc8b5c9afa62f7ba785c9f3c89ca1182ff
