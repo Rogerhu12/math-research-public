@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-unique-half-sextic-3745-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-affine-triangle-unit-3750-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴，degree2闭；三邻K4的D常值/比例面闭，仿射/一般列继续。四邻两可约族闭、七半权分离；新[唯一单点半权六次/两参](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-weighted-node-sextic-and-two-parameter-original-model.md)：原块P/N及weighted节点完整mean误差返J6；真秩一压缩全图w=vi/θ，两参+整三根+尺度双向；M=2m−UD和4n−4−z原unit。全节点/零点/物理仍保；唯一2+2及光滑图开。
+1. rankH4余211/1⁴，degree2闭；三邻K4常值/比例D面闭，新[仿射D列funit](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-affine-nonneighbor-column-triangle-sum-is-a-unit.md)：α/β由旧整面付，真PD/ED/ND在f0付d=−1/2，两完整mean普通返11；特殊d=−1/2才付k±1/u。四邻两可约族闭、七半权分离，唯一单点半权真J6/两参+整三根及M/4n−4−zunit保；全部余节点/物理、唯一2+2/光滑图仍开。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

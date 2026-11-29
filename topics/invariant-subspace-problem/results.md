@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **已证明／三邻完整K4仿射非邻列的内部三角和f为单位** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-affine-nonneighbor-column-triangle-sum-is-a-unit.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-affine-nonneighbor-column-triangle-sum-is-a-unit.md)：引用两旧整面支付α/β；完整PD、ED及ND−β²Nw−dPD普通身份，在f0付d=−1/2且不倒1+2d；真实3×3内部矩阵和D贡献恢复后两原mean显式返11。保全厚度，特殊面k±1/u付款不外传；整仿射图仍开，零程序。
+
 - **已证明／唯一单点半权原节点六次、全局三根规范及两参数双向恢复** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-weighted-node-sextic-and-two-parameter-original-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-weighted-node-sextic-and-two-parameter-original-model.md)：完整块P/N与weighted节点mean误差给J6普通原来源；真压缩图全局w=vi/θ拼接，首一三次全部根与(n,z)两参恢复，不倒K/边/未知头；零点三矩付2m−UD，再付4n−4−z。整个分支仍开，无程序。
 
 - **已证明／unit211 a=h=0 全图真首一t³与完整九原二十七列** — [R150-appendix-unit211-h-zero-a-zero-complete-simple-NP-means-global-monic-t-cubic-and-twenty-seven-original-columns.md](results/R150-appendix-unit211-h-zero-a-zero-complete-simple-NP-means-global-monic-t-cubic-and-twenty-seven-original-columns.md)：PB/NB/EB/PC四个真实首项的显示ordinary单位组合构造原理想中首一三次；固定差商回E0/FN/FP/M1，九值与余式双向等价，3×27列给准确商呈示。没有倒新头或假设最终商自由，Hcal0既有≤2400核心保；全物理仍开，零程序。
