@@ -418,3 +418,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 02:21 UTC — Astra-held10-7c4e33ee-20261128 — 真实M40对象的完整binary规则证书绑定
 
 [真实M40对象的完整binary规则证书绑定](notes/2026-11-29-analytic-actual-M40-binary-rule-reference-binding.md)：72886原initial自然真返后fcb02捕获全部实际12gx/gw及40物理列；af6738真实0/.062796s/14208KiB，经冻结reader核完整上下文及全部字节与7f72相同，无新leggauss/core/场/J。故该对象可用已付矩缺陷、ΔK和binary核上界，周围BVP仍未接受，点/累计/中心未付。root全文审源与恒等证明，不重算规则。
+
+
+## 2026-11-29 02:22 UTC — Astra-held10-7c4e33ee-20261128 — 原完整材料反演成功残差的条件有理界
+
+[原完整材料反演成功残差的条件有理界](notes/2026-11-29-analytic-conditional-elementary-core-forward-error.md)：两原R102全24/32系数以精确RN模型及最终成功残差推角界C0+Cs εsin，U3给1.23712053653e−12+.0699234781658 εsin及1.68365222408e−12+.128954724593 εsin；未证明/假赋libm或当前RN合同。报告11afbe6b真完整落盘，原工具退出码未保留故明确null。给全affine/dot/cumsum/center残差API，未用未捕获数组冒实际计算。root全文审源与推导。

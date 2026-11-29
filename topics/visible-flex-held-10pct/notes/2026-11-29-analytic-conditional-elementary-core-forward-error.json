@@ -1,0 +1,95 @@
+{
+  "kind": "actual_complete_coefficients_conditional_inverse_forward_error_receipt",
+  "source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/material_core_elementary_forward_bounds.py",
+    "sha256": "2e530cfebd375df62744c16d0722f9df36ce9903f5db00ee96cae9922171622b",
+    "bytes": 15252
+  },
+  "proof": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-29-analytic-conditional-elementary-core-forward-error.md",
+    "sha256": "458a7459a123e92db579b2e137aa539ef9b4352cd8c770930ad8d25cc9e0b92b",
+    "bytes": 14056
+  },
+  "full_external_report": {
+    "path": "/tmp/held10-analytic-7c4e33ee17de-20261129/conditional-elementary-inverse-forward-a/report.json",
+    "sha256": "11afbe6b91a021e9670e272ea932bb9d4b76b5524785a66f8bc7c987c8cb337c",
+    "bytes": 35091
+  },
+  "original_material_source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_transfer/material_flattened_support_core.py",
+    "sha256": "1d655f2bdad53e1d320c1115a9873abe399a9b7ba930722c415d02dedb9b1f20",
+    "bytes": 19313
+  },
+  "original_support_source": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/multistage-source/notes/fixed_metric_mode3_core.py",
+    "sha256": "a529904e265ddc95635c6c6601ea173eb0e1383a75e458d3eaee024fe7078ead",
+    "bytes": 10411
+  },
+  "actual_report_computed_utc": "2026-11-29T01:59:12.400500+00:00",
+  "actual_report_internal_seconds": 0.034724727000138955,
+  "actual_report_maximum_rss_KiB": 13772,
+  "complete_report_written_and_later_readback_verified": true,
+  "original_execution_tool_exit_code": null,
+  "original_execution_tool_exit_code_status": "not_retained_after_tool_response_context_truncation; not_inferred_from_report",
+  "later_read_only_status_check": {
+    "tool_chunk_id": "98d2af",
+    "actual_exit_code": 0
+  },
+  "actual_conditional_scalar_results": [
+    {
+      "source_role": "historical_accepted_lambda0128_M24",
+      "source_report": {
+        "path": "/workspace/scratch/7c4e33ee17de/held10-analytic-work/true-material-core-finite-fourier-tail-20261128-a/report.json",
+        "sha256": "7db6e114eadcb833bbb892d1c4b00756033dbd189118ba8ca1d40ead7ddd99fb",
+        "bytes": 183000
+      },
+      "source_run": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-material-continuation-20261128/attempt-001/run.json",
+      "source_run_sha256": "683d916f31de1406defc42fd7630efdc127aaf093e529ed7ab8b2030c1ec7d9c",
+      "source_raw_sha256": "18d8b8529b37987b1beb2225e79fcfd77c9d95c07a615cb6deb1d551621d3598",
+      "source_physical_sha256": "fc41587afad86727f7d15ff1c501b760bcef8f2db3d5a3980c6e960fd9a03e9b",
+      "source_lambda_exact": "1152921504606847/9007199254740992",
+      "complete_support_columns": 24,
+      "target_magnitude_upper_exact": "3",
+      "outward_scalar_summary": {
+        "inverse_angle_stopping_and_roundoff_intercept_exact": {
+          "upper_exact": "123712053653/100000000000000000000000",
+          "display": 1.23712053653e-12
+        },
+        "inverse_angle_sine_primitive_error_multiplier_exact": {
+          "upper_exact": "349617390829/5000000000000",
+          "display": 0.0699234781658
+        }
+      }
+    },
+    {
+      "source_role": "returned_lambda0256_M32_metric_failed_not_accepted",
+      "source_report": {
+        "path": "/workspace/scratch/7c4e33ee17de/held10-analytic-work/returned-lambda256-true-core-finite-fourier-tail-20261128-a/report.json",
+        "sha256": "fe12e619648ca5abdbdb1450bada7fe690707dd4e0ece981666f6f00ccd624cb",
+        "bytes": 246359
+      },
+      "source_run": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/run.json",
+      "source_run_sha256": "e0d745d22d9079014073a58ebdab8d6aef2b4a192efe20c5cd64e14076a08ea9",
+      "source_raw_sha256": "cadad1a16ffc72a712994e62bc7151436f33a0631b015d3291c0f1d6d0a1cb93",
+      "source_physical_sha256": "b1c79a3701d8352484b8fdb276adf760b7947894fe845ca7413a7969ac0fdcc2",
+      "source_lambda_exact": "1152921504606847/4503599627370496",
+      "complete_support_columns": 32,
+      "target_magnitude_upper_exact": "3",
+      "outward_scalar_summary": {
+        "inverse_angle_stopping_and_roundoff_intercept_exact": {
+          "upper_exact": "21045652801/12500000000000000000000",
+          "display": 1.68365222408e-12
+        },
+        "inverse_angle_sine_primitive_error_multiplier_exact": {
+          "upper_exact": "128954724593/1000000000000",
+          "display": 0.128954724593
+        }
+      }
+    }
+  ],
+  "actual_primitive_libm_error_certified": false,
+  "actual_runtime_rounding_contract_verified": false,
+  "original_core_rule_field_Jacobian_BVP_or_R102_recomputed": false,
+  "generic_affine_dot_cumsum_centre_APIs_prepared_but_not_applied_to_uncaptured_arrays": true,
+  "complete_numeric_arrays_kept_outside_repository": true
+}

@@ -6,6 +6,8 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[原完整材料反演成功残差的条件有理界](notes/2026-11-29-analytic-conditional-elementary-core-forward-error.md)：两原R102全24/32系数以精确RN模型及最终成功残差推角界C0+Cs εsin，U3给1.23712053653e−12+.0699234781658 εsin及1.68365222408e−12+.128954724593 εsin；未证明/假赋libm或当前RN合同。报告11afbe6b真完整落盘，原工具退出码未保留故明确null。给全affine/dot/cumsum/center残差API，未用未捕获数组冒实际计算。root全文审源与推导。
+
 [真实M40对象的完整binary规则证书绑定](notes/2026-11-29-analytic-actual-M40-binary-rule-reference-binding.md)：72886原initial自然真返后fcb02捕获全部实际12gx/gw及40物理列；af6738真实0/.062796s/14208KiB，经冻结reader核完整上下文及全部字节与7f72相同，无新leggauss/core/场/J。故该对象可用已付矩缺陷、ΔK和binary核上界，周围BVP仍未接受，点/累计/中心未付。root全文审源与恒等证明，不重算规则。
 
 [M40普通盘首J前真实工程终态](notes/2026-11-29-design-r87-M40-relocated-ext4-before-J-terminal.md)：72886于02:05:28.195385真join，child−9/tool247/remaining0/signals[]。原initial_domain与首1537点完整RHS真返，最后第二RHS begin，无preJ/复用矩阵核验/QR。kernel208676KiB，shared MemAvailable下降不定因；owner无时间/RAM自动杀分支。旧大矩阵与完整状态保全，真实core capture独立保留。root全文核终态及原phase证据。
