@@ -35,7 +35,6 @@ root于2026-11-29 09:54:33 UTC在真实main 6eb77fd71d6f75a1e50d084c0896f911eb0b
 <!--run107-calibrated-physical-rolling-->107 [实测](notes/run107-calibrated-physical-rolling-46239630510-1.json) 双README真pull dd82bacfd9d55e35b13d1c448c2e0d6a5a438b79
 <!--run109-true-anchor-covariance-torus-->109 [实测](notes/run109-true-anchor-covariance-torus-46240787162-1.json) 双README真pull 23ab09a5c869e241f810891bfb97e0f19fef878d
 <!--run108-retained-four-mass-torus-->108 [实测](notes/run108-retained-four-mass-torus-46240685107-1.json) 双README真pull 8d84673205078056d06191888948998532822e1f
-<!--run91-positive-packet-periodic-cauchy-->91 [实测](notes/run91-positive-packet-periodic-cauchy-46226665358-1.json) 双README真pull e5ed04e68963b409bf6369cadd6cedf9c4b4b01f
 <!--run102-physical-cartesian-response-tori-->102 [实测](notes/run102-physical-cartesian-response-tori-46237795502-1.json) 双README真pull 9b1f243e97c61888eae6191325f64e3959edaa6d
 <!--run110-continuous-material-dwell-torus-->110 [实测](notes/run110-continuous-material-dwell-torus-46241134473-1.json) 双README真pull 40195ccecd73829132a5e992c58a82e576d11543
 <!--run112-prescribed-exit-shoulders-->112 [实测](notes/run112-prescribed-exit-shoulders-46245274968-1.json) 双README真pull d278d2e613a550f172cc5173175dd1ffa0324220
@@ -44,3 +43,4 @@ root于2026-11-29 09:54:33 UTC在真实main 6eb77fd71d6f75a1e50d084c0896f911eb0b
 <!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull d58c892913a236c7ddd1b6384c34ca6293d7c168
 <!--run100-screened-physical-two-rim-tori-->100 [实测](notes/run100-screened-physical-two-rim-tori-46234388745-1.json) 双README真pull 75f3284761d6cf8795dba98aa4ea071c7b4484b7
 <!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull 519f92fb0b443b1799d4d10072ca95872564b31c
+<!--run91-positive-packet-periodic-cauchy-->91 [实测](notes/run91-positive-packet-periodic-cauchy-46226665358-1.json) 双README真pull 2b9be0ea48106a09a72f3b085ee4a12b3500f098
