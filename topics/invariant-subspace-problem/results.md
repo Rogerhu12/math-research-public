@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜完整十二原二十列的实际普通实现与冻结联合尾。** [实录与准确范围](results/R150-appendix-unit211-W-b0-f-zero-complete-twelve-original-twenty-column-actual-model-and-frozen-module-tail.md)及[小元数据](notes/2026-11-29-unit211-W-b0-f-zero-complete-twelve-original-twenty-column-first-execution-metadata-8542.json)：38abb4唯一120.095s/−14；十值、全部20列/12原标签和全局X/W动作返，D0/W总次127/99；止首Ue列k94。无整体模基、预定目标、终端、e覆盖或域，整个未返尾冻结。
+
 - **2026-11-29｜unit1⁴整平移奇异图的原谱及全部基点投影。** [完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-translation-singular-spectrum-and-quadric-projection.md)：三原trace给χD0=t³+2Ft²+8m³/3，迫F,m≠0、G可逆和原N秩四，重根不删。投影到原光滑quadric保全部基除子b=0,1,2；真实像的bidegree与原(3,3)残余分量完整分类，未假无基点、曲线光滑或余分量约化。
 
 - **2026-11-29｜unit1⁴的整原HKy=0子支排除。** [完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-original-HKy-zero-exclusion.md)：四原mean与带权Gram匹配迫所有活跃权为¼；最高条件给四相同非零三次值，零点mean/最高条件迫不可能的四三次根和。零边、half、∞皆保；平移奇异的原二次式L=0因此必须F≠0、HKy=Fy/2。余支继续。

@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-unit1111-L0-spectrum-3190-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-W-full20-actual-3195-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/≤616824、b0≤23088、两NV头/µ0/hatBN单位保；e207撤，JN C29/≤174及edaf/fea786整尾冻。HN0真4/44/固定核心≤2保。新[全12原20列唯一首次源](notes/2026-11-29-unit211-W-b0-f-zero-complete-twelve-original-twenty-column-direct-module-8542-input.md)38abb4：先在Fp[e,k]完整定义十值、全部20列/12普通标签、QD/DQLAB/D0/X和字面W=S_old·QD³·dD·λD；后Fp(e)[k]直接两行模，固定e0及rank2时T^(deg g+deg h)e0。须完整DQLAB·W^n普通12返回后才从实际乘子造e覆盖；全φ域由全局对象特化，降阶/主分量/厚度保。120s/1GiB/外135，08:04已唯一启动，实际回执待；任一未返整个尾冻结，不续旧标量门。完整f0/W/ISP仍开。
+W旧闭支/≤616824、b0≤23088、两NV头/µ0/hatBN单位与HN0真4/44/固定核心≤2保；e207撤，JN C29/≤174及edaf/fea786尾冻。新[完整12原20列唯一实录](results/R150-appendix-unit211-W-b0-f-zero-complete-twelve-original-twenty-column-actual-model-and-frozen-module-tail.md)：38abb4唯一120.094805963s/−14，6.535s十值/12原返回，实际λ次2/2/2/2/7/6/3/5/4/6；15.834s全局QD/DQLAB/D0、20列全部12标签及X/W动作全返，D0总127/W总99。17.489s仅首Ue列k94首一化，无首个两列边、整体模基、目标、终端、e覆盖或任何域。全部未返模尾冻结，不改序/算法/子列/预算续跑；继续完整物理曲线尚未输入的原系数及其真实支撑返回，整个f0/W/ISP仍开。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 
