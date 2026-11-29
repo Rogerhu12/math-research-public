@@ -334,7 +334,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 **R1083：完整射线深度与原点精确阶已证明**：原Γ0几何给固定常数乘(q+1)/m消Y_q；全Cp^a真Kummer/Bockstein保留其实际p阶。最大深度v_p ordY_q=v_p(q+1)给通常全Sha[p∞]=0，未证明出现。 [完整证明](../results/R1083-full-ray-depth-and-exact-order-of-the-edge-point.md)。
 
 
-**R1083：完整点阶的任一大素因子给通常全Sha有限已证明**：对固定E389，任一充分大的 p | ord(Y_q) 即推出通常全 Sha[p∞] 有限；不要求p普通/惰、不要求最大p深度。已付真几何Kummer在p有限、R=O/p^a的两Smith约束与virtual第三下降。仍欠完整Y_q阶的素支撑无界。 [完整证明](../results/R1083-any-large-edge-order-prime-gives-full-sha-finiteness.md)。
+**R1083：完整点阶的任一大素因子给通常全Sha有限已证明**：对固定E389，任一充分大的 p | ord(Y_q) 即推出通常全 Sha[p∞] 有限；不要求p普通/惰、不要求最大p深度。已付真几何Kummer在p有限、R=O/p^a的两Smith约束与virtual第三下降。条件桥保留；后续本位排除证明该Y_q族不能给素支撑无界。 [完整证明](../results/R1083-any-large-edge-order-prime-gives-full-sha-finiteness.md)。
 
 
 **R1081：真垂直一位与第二首导数的有限域读数已证明**：实际一轴源给唯一垂直t=Y0/p，π²层整关系支付其读值；第二首导数在指定ν满足 j_v(Frν)=(v_p t_p²)^R。坏s≥4迫真v成为p²次幂；仍须独立违反这个全标号条件。 [完整证明](../results/R1081-cm7-vertical-digit-and-second-horizontal-finite-field.md)。
@@ -344,3 +344,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1083：四次真实全射线包与四分之一平移已证明**：真Res_{L+/Q}Aq实现全部射线头、整Faltings Hom支付同一个群环单位；S:z↦z+1/4及Gamma_av=2gamma(4z)+2gamma(8z)把原整点乘4，并在有理Chow中杀inactive CM分量。不给全局周期单位或原导数非零。 [完整证明](../results/R1083-quartic-real-packet-and-quarter-translation.md)。
+
+
+**R1083：四次中点真局部型与完整本位排除已证明**：真middle首腿在全GL₂(Fq)框架固定，非平凡两CM类型不对偶；全Weil组件transfer严格杀中点上层。逐原fine flag端点是同一Frob作用，故原Y_q的大素数部分0，阶素支撑限于固定有限集。仅关闭本位读数，未杀全域endpoint导数。 [完整证明](../results/R1083-quartic-middle-type-and-full-self-prime-exclusion.md)。

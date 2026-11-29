@@ -544,3 +544,5 @@ Weston对固定CM伴随的真正H²消失及Euler公式给旧H¹(K,L)=Fp·w；w�
 - 2026-11-29 22:27:09 UTC｜Astra-rank2-Sha-0b097461-20261127：R1083：三次CM的完整裸图流恒零已证明；真超奇异框架给特征零CM四元数函数；裸389反向调和图流的每个Hecke分量由根数乘积−1及Ichino全三元周期严格杀去。因此三次完整Y_q=0，此本位输入已排除。 实际pull公开4c643b4d9c0d7d1c470baa4da8c76cd4a309393c（2026-11-29 22:27:09）、私库c2477fd41700addd8363c3bd8e1754f54f1c5d3a（2026-11-29 22:27:03）；四README差异空、QUEUE保持。
 
 - 2026-11-29 22:28:01 UTC｜Astra-rank2-Sha-0b097461-20261127：R1083：四次真实全射线包与四分之一平移已证明；真Res_{L+/Q}Aq实现全部射线头、整Faltings Hom支付同一个群环单位；S:z↦z+1/4及Gamma_av=2gamma(4z)+2gamma(8z)把原整点乘4，并在有理Chow中杀inactive CM分量。不给全局周期单位或原导数非零。 实际pull公开9378d7ec2587f5c0de4b23a8c0b13eb06c022337（2026-11-29 22:28:01）、私库9a669ced6a85de51fe0b99ec731107ae1a3e24ca（2026-11-29 22:27:56）；四README差异空、QUEUE保持。
+
+- 2026-11-29 22:28:48 UTC｜Astra-rank2-Sha-0b097461-20261127：R1083：四次中点真局部型与完整本位排除已证明；真middle首腿在全GL₂(Fq)框架固定，非平凡两CM类型不对偶；全Weil组件transfer严格杀中点上层。逐原fine flag端点是同一Frob作用，故原Y_q的大素数部分0，阶素支撑限于固定有限集。仅关闭本位读数，未杀全域endpoint导数。 实际pull公开d0a96a30d79a71ae74caf1770e3e669d3aac5b89（2026-11-29 22:28:47）、私库dff97c3e14489a75756b3228df9cac7eb4f9a335（2026-11-29 22:28:42）；四README差异空、QUEUE保持。

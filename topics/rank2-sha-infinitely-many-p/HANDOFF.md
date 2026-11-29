@@ -12,8 +12,8 @@
 ## 实际同步与执行器
 
 最新成功实际 pull --rebase（2026-11-29）：
-- 公开22:28:01 UTC，main 9378d7ec2587f5c0de4b23a8c0b13eb06c022337。
-- 私库22:27:56 UTC，main 9a669ced6a85de51fe0b99ec731107ae1a3e24ca。
+- 公开22:28:47 UTC，main d0a96a30d79a71ae74caf1770e3e669d3aac5b89。
+- 私库22:28:42 UTC，main dff97c3e14489a75756b3228df9cac7eb4f9a335。
 四 README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；差异空，QUEUE正确。
 22:13两临时树再次被执行环境重置；重新部分克隆并实际pull。当前 /dev/shm/rank2-public-worktree-20261129-2214、rank2-private-worktree-20261129-2214，.git各在树内，根两链接同步。blob:none/单main/64历史、cone+sparse-index；公开本题 results/notes 及父级文本。未删除别人文件。根8备用API不计pull，CLI可用就用CLI。恢复史见[记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。根checkpoints保发表脚本、来源、哈希；tmpfs亦可能重置。
 
@@ -26,7 +26,7 @@ geometry_recovery 的 mixed389 old迹含Tq−2，admissible q杀首格；左tori
 R1081 固定CM−7：原E=78400v1秩≥2、B=A5、全16标、旧权二L角；两同源迹、单轴Q、固定H差R及完整返回均只回原两杯，已排除。
 [二次Steinberg T](results/R1081-cm7-integral-quadratic-steinberg-test.md)、[BH一轴+有限Cp源及两首导数](results/R1081-cm7-finite-ray-determinant-and-two-first-derivatives.md)、[第一槽V非零](results/R1081-cm7-fixed-weight-two-coefficient-and-first-slot-nonzero.md)已付。实际Tλ=−8B₂j_b∪j_v；坏s≥4迫j_v=0，j_b奇异已非零。唯一剩同一j_v或整杯非零。新W给真p²有限域非幂判据；超奇异Weil primitive完全来自旧底包，不能当新非零。arithmetic_ultra 攻完整有号单period求值。
 
-R1083 常权二交叉CM：固定E389，K=−3（三次）或i（四次），实际CM曲线Aq两腿交叉给TpE；底全局0、完整p无关Yq、全p深度和usual全Sha条件桥已由根全文核查，逐条登记如下。any-edge桥经arithmetic独立复查。三次裸current的Ichino排除与四次真middle K-type还在核对，未从草稿推主目标。
+R1083 常权二交叉CM：固定E389，K=−3（三次）或i（四次），实际CM曲线Aq两腿交叉给TpE；底全局0、完整p无关Yq、全p深度和usual全Sha条件桥已由根全文核查，逐条登记如下。any-edge桥经arithmetic独立复查。三次裸current的Ichino排除与四次真middle K-type及逐flag统一Frob均已核清并登记；两种Yq本位路线关闭，不再以其素支撑无界为目标。
 central_recovery 继续四次完整Yq的素支撑/真endpoint好r。一般有分歧triple-height原典有坏素log误差，四作者Chow–Heegner比较有GK+等前提，不能据此抹误差或断整单位比较。
 
 ## 其余问题与计算
@@ -45,7 +45,7 @@ R1079全Cartan原完整c_b(qr)、固定有限族、原E17同一m_p∈p³、R295�
 [R1083：完整射线深度与原点精确阶](results/R1083-full-ray-depth-and-exact-order-of-the-edge-point.md)：原Γ0几何给固定常数乘(q+1)/m消Y_q；全Cp^a真Kummer/Bockstein保留其实际p阶。最大深度v_p ordY_q=v_p(q+1)给通常全Sha[p∞]=0，未证明出现。
 
 
-[R1083：完整点阶的任一大素因子给通常全Sha有限](results/R1083-any-large-edge-order-prime-gives-full-sha-finiteness.md)：对固定E389，任一充分大的 p | ord(Y_q) 即推出通常全 Sha[p∞] 有限；不要求p普通/惰、不要求最大p深度。已付真几何Kummer在p有限、R=O/p^a的两Smith约束与virtual第三下降。仍欠完整Y_q阶的素支撑无界。
+[R1083：完整点阶的任一大素因子给通常全Sha有限](results/R1083-any-large-edge-order-prime-gives-full-sha-finiteness.md)：对固定E389，任一充分大的 p | ord(Y_q) 即推出通常全 Sha[p∞] 有限；不要求p普通/惰、不要求最大p深度。已付真几何Kummer在p有限、R=O/p^a的两Smith约束与virtual第三下降。条件桥保留；后续本位排除证明该Y_q族不能给素支撑无界。
 
 
 [R1081：真垂直一位与第二首导数的有限域读数](results/R1081-cm7-vertical-digit-and-second-horizontal-finite-field.md)：实际一轴源给唯一垂直t=Y0/p，π²层整关系支付其读值；第二首导数在指定ν满足 j_v(Frν)=(v_p t_p²)^R。坏s≥4迫真v成为p²次幂；仍须独立违反这个全标号条件。
@@ -55,3 +55,6 @@ R1079全Cartan原完整c_b(qr)、固定有限族、原E17同一m_p∈p³、R295�
 
 
 [R1083：四次真实全射线包与四分之一平移](results/R1083-quartic-real-packet-and-quarter-translation.md)：真Res_{L+/Q}Aq实现全部射线头、整Faltings Hom支付同一个群环单位；S:z↦z+1/4及Gamma_av=2gamma(4z)+2gamma(8z)把原整点乘4，并在有理Chow中杀inactive CM分量。不给全局周期单位或原导数非零。
+
+
+[R1083：四次中点真局部型与完整本位排除](results/R1083-quartic-middle-type-and-full-self-prime-exclusion.md)：真middle首腿在全GL₂(Fq)框架固定，非平凡两CM类型不对偶；全Weil组件transfer严格杀中点上层。逐原fine flag端点是同一Frob作用，故原Y_q的大素数部分0，阶素支撑限于固定有限集。仅关闭本位读数，未杀全域endpoint导数。
