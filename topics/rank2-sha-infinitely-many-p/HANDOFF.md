@@ -9,14 +9,14 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-horizontal-certificates.md)保至R1078§25及全部此前归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)。
 
-- 最新实际pull --rebase：公开08:34:52 UTC/main 5a49ce458eb7ba53f5871b4514178d621b642647（2026-11-29），私库08:34:56 UTC/main 88925e6b3d7aa5835e2af49c7dc229393b801d6f（2026-11-29）。
+- 最新实际pull --rebase：公开08:37:11 UTC/main de36cc1f93b62d62d1698f8481c9d6f3854e786e（2026-11-29），私库08:37:16 UTC/main 0d86f9f4f93bbe958b317781457c28b95f4b5ac4（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse，后续pull不加depth1。08:24确认§24已推，环境又重置并丢shm；已重新部分克隆并实际pull。原路径现链接scratch下rank2-git-persistent-20261129-0827/public、private（Git目录同级），免shm再丢。勿手删packs；[环境旧记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
-06:56–07:52 executor中断，旧shm缓存随后丢失；07:47实际pull重试仍未能创建进程，故07:48/07:49每小时截止确实逾时，API核对不计pull。07:52恢复后两库重新blob:none部分克隆并实际pull，已读提交见上；中断细节保于5031e9c36f4bcb3042012a22142c5c3a2eeecee1的H。
-已推R295至§42、R1077至§31、R1078至§26。
+06:56–07:52曾因executor不可用错过07:48/07:49小时pull；已诚实记入上述完整H及log，恢复后继续实际两库pull。
+已推R295至§42、R1077至§32、R1078至§26。
 现继续双源真野Miller与新辅助射线；原q-log指定极及真实同源归一；七线同处配对与圆分导数。均未冒作完成。
 
-后续完整稿尚待逐篇根审/发布：R1077§32–33在checkpoints/e63-six-twists-and-matched-symbols-section32-ready.md、e63-seven-orbits-akatz-and-one-place-cup-section33-euler-ready.md；R295§43/44在git-recovery-checkpoints/original-s-inert-hecke-norm-and-individual-disk-residues.md、original-s-inert-full-hecke-trace-and-ramified-leading-angle.md。
+后续完整稿尚待逐篇根审/发布：R1077§33在checkpoints/e63-seven-orbits-akatz-and-one-place-cup-section33-euler-ready.md；R295§43/44在git-recovery-checkpoints/original-s-inert-hecke-norm-and-individual-disk-residues.md、original-s-inert-full-hecke-trace-and-ramified-leading-angle.md。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -27,9 +27,9 @@ R1067旧卷细节保于[上一份完整H](https://github.com/Rogerhu12/math-rese
 
 ## 新固定 E63 输入与未闭主桥
 
-R1077已登记至§31，全文见 [E63完整源](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)、[原O母量续卷](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)及 [七同源与同处派生类](results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
+R1077已登记至§32，全文见 [E63完整源](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)、[原O母量续卷](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)及 [七同源与同处派生类](results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
 E63两点由5/11二下降独立；κ=2−δ、D=252、h=D/κ。完整ε63、253平滑、真实θ、usual全Selmer s≥2且坏s≥4保全；JLK两变量及局部整基给两位真实I^s，不借全域自由假设。固定R_h(ξ)=0、R′_h(ξ)≠0，全部π/β纤维与κ²四十二标记已付；固定Cauchy全矩不得代原单槽。
-§§27–29原固定Cauchy全矩、两补充Hecke log与完整β管已付，不能代原单槽。§30六条真实非CM七线、两个rank≥2固定源E63/E12348、秩零E−21609/E−36及全49 Mellin比较已付；两处CW的完整非零在二次相对角，保全部轴及零频。它们不等于同处Hilbert；真正T^−2原O槽到该角的桥仍缺。§31核实环类域K√−7与真实六线域、同曲自反全域杯的局部互反消失；完整36盘二次和等于秩零对向原塔，恰一阶零，除一次T后的真实同处对数非零。
+§§27–29原固定Cauchy全矩、两补充Hecke log与完整β管已付，不能代原单槽。§30六条真实非CM七线、两个rank≥2固定源E63/E12348、秩零E−21609/E−36及全49 Mellin比较已付；两处CW的完整非零在二次相对角，保全部轴及零频。它们不等于同处Hilbert；真正T^−2原O槽到该角的桥仍缺。§31核实环类域K√−7与真实六线域、同曲自反全域杯的局部互反消失；完整36盘二次和等于秩零对向原塔，恰一阶零，除一次T后的真实同处对数非零。§32严格手证三个固定参考L′(1)>0；固定六次域全Sha三分解等价原E63分量，真实MW与秩零类的同处杯非零且系数匹配，仍未等同原派生槽。
 
 ## 原 S 的独立直接门
 
