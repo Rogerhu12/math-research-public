@@ -39,3 +39,5 @@ R856230 fullscienceoriginal preserved; admin2 afterwholecopy found savedcheckpoi
 R829149 job reportedfailure12:07:03 but13:21provider uploadstillactive;12:15FIRST BlobNotFound returnedzero logbytes. No successfulFIRST ornewartifact; do not restart olderpaidparent.
 
 R885 首次源发布在真实 rebase 处失败、未付新科学；现以包含 R886 的实际主线重装同一已审11件/16绑定。完整旧 HANDOFF/open 逐字归档，所有未完问题和费用保留。真正源推送成功后仅填双 pull 字段运行同一全物理排程。
+
+R885 真源已实推，16绑定工单仅填真实双 pull；同一2150秒三阶段、两独立全Gram网、完整空间/材料/设计列及全部有限差分门保持。保留完整原空间种，用真修形求同g，设计后固定g继续精化；尚未授变形闭壳连续资格。
