@@ -477,3 +477,5 @@
 - [123完整新输入与修正交付](../computations/run123-strong-end-expanded-affine-annuli-delivery.json)：96科学+17控，固定N1024四整affine肩、真实两强端；两初词slice修正后原18/9冻结/207相21网正式触发，实际run/首读随后以原note绑定。
 
 Run123实际源bf38a773f8bd3be78e28aed3cd0d2578dcba3237/run46292713295/1，三官方jobs与九粗PID、完整96源投影见[log](../log.md)及各原note；仍待原完整科学返回。
+
+[R986：真实全宽平板、两硬端与规范厚度障碍](R986-full-width-developability-and-the-normalized-thickness-of-the-clamped-macroscopic-upper-panel.md)。exact/C1,1及未量化正底；1e−6只迫真短测地线出每个.15平面belt。
