@@ -133,3 +133,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1079 §1：固定 389a 的原两素导数与通常全 Sha 的模 p 判据
 
 **已证明。** 逐父类保留两个真实离散对数，不除类数；最优嵌入和原Hecke树递推把任意允许非零系数送回基本判别式。单r负升层保原完整Selmer正槽，BD分量图和Zhang三角化给原模p双导数非零⇒通常Sha[p∞]=0；不借Sweeting的高精度预印本定理。 [完整证明](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。
+
+### R1079 §2：原两核的精确 Fourier 与固定层四元下降
+
+**已证明。** 原两惰性对数核的完整有限Fourier保分裂余项；两处全CM轨消去后，四元theta整降至固定权二层及真实判别角色。固定层共同惯性和奇Hecke算子保证原J模p非零便有合适平方类系数，接§1给通常全Sha[p∞]=0。独立证明无穷p上的该原J模p非零仍开放。 [完整证明](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。

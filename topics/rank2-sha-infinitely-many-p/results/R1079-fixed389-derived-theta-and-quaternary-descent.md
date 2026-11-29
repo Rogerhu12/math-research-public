@@ -70,3 +70,58 @@ $$
 若 $A_1\ne0$，则 $c_g(q_1q_2)\ne0$，残余系统 vanishing order $\nu\le2$。Zhang Lemma 8.4(1) 给整个 $\mathrm{Sel}^{\epsilon_\nu}$ 维数 $\nu+1$、相反整个 eigenspace 维数至多 $\nu$，(3.24) 为 $\epsilon_\nu=w(g)(-1)^{\nu+1}$。当 $\nu=0,1,2$，正分量分别至多 $0,2,2$。从而 $\dim_{\mathbf F_p}\mathrm{Sel}_p(E/\mathbf Q)\le2$。R2 和 Kummer 正合列给等号、精确秩二、$\Sha(E/\mathbf Q)[p]=0$，从而 usual FULL $\Sha(E/\mathbf Q)[p^\infty]=0$。这是本稿实际主接口，只需所构造模 $p$ 形式的一个系数非零。Sweeting 的全精度陈述仅作文献对照，不用于上述结论。
 
 已发表原文：[Wei Zhang (2014)](https://math.mit.edu/~wz2113/math/online/Kconj.pdf)；[Bertolini–Darmon (2005)，作者全文](https://www.math.mcgill.ca/darmon/pub/Articles/Research/27.Main-conjecture/pub27.pdf)，[期刊记录](https://annals.math.princeton.edu/2005/162-1/p01)。
+
+## 2. 原两惰性对数核的有限 Fourier 变换、固定层四元 theta 与模 p 非零门
+
+**状态。** 本节的局部恒等及整下降在模 $p^e$ 成立；通常全 $\Sha$ 的无条件后果只使用原始 $J\bmod p$，不将除去高精度共同内容后的首位换入§1。无穷研究素上的原 $J\bmod p$ 非零仍待证明。
+
+取§1的 $E=389{\rm a}1$、本原 Brandt 向量 $\phi$、父顶点 $i$、端点 $i(v_1,v_2)$。在 $A=\mathbf Z/p^e$ 中假设 $a_{q_j}=q_j+1=0$。可忠实平坦地添入所需素于 $p$ 阶单位根。固定正平方自由非方 $c$，$(c/q_j)=-1$，$M=q_1q_2$。选两 $q_j$ 在固定坏处的同余以固定 $M$ 的单位平方类；例如 $c=2$ 时二者取 $3\bmod8$、在 $3,389$ 取同一平方为一的剩余。假定研究 $p$ 素于固定坏处与下文辅助全层。
+
+**局部三元 Fourier。** 记 $\mathscr P=\mathbf P^1(\mathbf F_q)$，$W=A^{\mathscr P}/A{\bf1}$，$e_q(t)=\zeta_q^t$。对非方 $a$ 固定根 $\eta_a$，对 $x^2=a$ 令其 $\eta_a$-特征直线为 $z=s+t\eta_a$，$s\in\mathbf F_q,t\ne0$，在指定框架下
+$$
+ x=t^{-1}\begin{pmatrix}s&at^2-s^2\\1&-s\end{pmatrix}.
+$$
+取 $h_{a,x}(v)=L((v-z)/(v-\bar z))$、$h_{a,x}(\infty)=0$，$L$ 是范数一群上的满同态。商 $\mathbf F_{q^2}^\times/\mathbf F_q^\times$ 到范数一群由 $t\mapsto t/\bar t$ 同构；选特征直线及原 Artin 倒号固定与§1的同号或反号。更换 $\eta_a$ 给负号。对 $g\in \mathrm{PGL}_2(\mathbf F_q)$，分式线性变换交比只使 $h_{a,gxg^{-1}}-g h_{a,x}$ 为常数，故商值精确协变。改变原点的常数在每条父边另一轴固定时由 $T_q\phi=a_q\phi=0$ 消去。
+
+定义 $\widehat h_a(y)=\sum_{x^2=a}e_q(\operatorname{Tr}(xy))[h_{a,x}]\in W$。若 $y^2=b$ 非方，置 $k=\eta_a/\eta_b\in\mathbf F_q^\times$。$T_y$ 共轭 $x$ 的轨上相位恒定。除 $x=\pm ky$ 外每轨都是自由 $T_y$ 轨。实际迹零矩阵的稳定子是 Cartan。两个不同 Cartan 不共非恒等项目，因为两边的整套代表矩阵分别在一个交换二次代数内，若共一个非标量代表，其实际矩阵中心化子已唯一确定该二次代数。自由轨的 $W$-范数为零，因为 $T_y$ 在 $\mathscr P$ 上单传递，任意函数的范数为常数。只剩两个相反的交换点，于是
+$$
+ \widehat h_a(y)=(e_q(2kb)-e_q(-2kb))[h_{b,y}].
+$$
+括号在研究位为单位，因 $\zeta_q^{4kb}$ 约化后仍具 $q$ 阶。若 $y=\mathrm{diag}(u,-u)$，令 $A_u=\sum_w e_q(2uw)L((w+\eta_a)/(w-\eta_a))$。写 $s/t=w$，$v=0$ 得 $(q-1)A_u$，$v=\infty$ 得 $0$。其余 $v$ 随 $t$ 取遍非零元，得 $-A_u$，因全部 $w$ 的 Cartan 对数和为零。所以 $\widehat h_a(y)=A_u[\delta_\infty-\delta_0]$，用的是 $q=-1$ 于 $A$。幂零样本 $y=E_{12}$ 有 $\operatorname{Tr}(xy)=1/t$，固定 $t$ 的全部 $s$ 的对数和为零，故所有幂零频率及 $y=0$ 全零。其余样本由共轭给出。
+
+**四元式。** 对 $q\mid M$ 固定 $\eta^2=c$，令 $\Phi_q(x,n)=[h_{cn^2,x}]$ 支撑在 $n\ne0$ 且 $x^2=cn^2$，取根 $n\eta$。取 $V=B^0\oplus\mathbf Q$ 及 $Q'(x,n)=(\mathrm{Nr}(x)+cn^2)/M$。设
+$$
+ J_{q_1,q_2,c}(\tau)=\sum_i {1\over|\Gamma_i|}
+  \sum_{x\in\mathcal L_i,\,n\in\mathbf Z}
+  \sum_{v_1,v_2}\phi(i(v_1,v_2))
+       \Phi_{q_1}(x,n)(v_1)\Phi_{q_2}(x,n)(v_2)
+     {\bf1}_{\rm fixed}(\mathrm{Nr}(x)) e^{2\pi i Q'(x,n)\tau}.
+$$
+取§1固定 $2,3,389$ 的支撑条件，此处不作 $p$-depletion。两个商可任选原代表，因常数逐边已消。每项指数为整数。格余类 theta 的 $S,T$ 变换可见 F. Strömberg, *Weil representations associated to finite quadratic modules*, §5，https://arxiv.org/abs/1108.0202 ，亦可由 Poisson 公式给出。
+
+在 $q$ 部，以 $q\mathcal L$ 作辅助整格，缩放二次型的对偶是 $\mathcal L$，判别模是四维 $\mathbf F_q$ 空间，二次型为 $\ell_q(\mathrm{Nr}(x)+cn^2)/q$，其中 $\ell_q$ 是由 $M/q$ 给出的非零单位。Fourier 配对取 $\ell_q(-\operatorname{Tr}(xy)+2cnm)$。若 $y^2=cs^2$、取根 $s\eta$，三元实式给出未归一的四元 Fourier 和
+$$
+ [h_{cs^2,y}]\sum_{n\ne0}
+ (e_q(-2\ell_q c n s)-e_q(2\ell_q c n s))e_q(2\ell_q c n m)
+ = q(\mathbf1_{m=s}-\mathbf1_{m=-s})[h_{cs^2,y}]
+ = q\Phi_q(y,m).
+$$
+对 split $y$，留下一个仅依其两个特征值、$m$ 的标量乘 $[\delta_{v_+}-\delta_{v_-}]$，互换两特征值时总函数相同。幂零和零频率全零。归一 Fourier 尺度为 $q^{-2}$，Gauss 指数为 $-1$：split 坐标 $\mathrm{Nr}(x)=-x_0^2-x_1x_2$ 的 Gram 行列式为平方 $1/4$，四元类为 $c$，四个一维 Gauss 因子及缩放 $\ell_q$ 给 $(c/q)=-1$。因此 $\omega(S_q)$ 的 inert 部是 $-q^{-1}\Phi_q=\Phi_q$。上幺子在本支撑相位为一，同时单位缩放 $(x,n)$ 保持选根。
+
+逐全局系数核 split 余项。固定 $\mathrm{Nr}(y)$、$m$，再固定 $y$ 的内容与最优嵌入导子。若 $y\bmod q$ split 正则，则其二次阶在 $q$ 处分裂且导子素于 $q$。两个固定线即此阶上 $\mathfrak q,\bar{\mathfrak q}$ 两个可逆素理想给出的保持导子的边。各自作用都置换同一完整最优类群轨。另一 $q'$ 处的框架变化只加常数，由原 $a_{q'}=0$ 消去。固定处的其他条件只依范数。故两线差逐完整类群轨全消。此处不要求 Fourier 余项逐函数为零；实际在两方向的全迹才消。
+
+于是每处一次局部 $S_q,T_q$ 变换后的全局 $q$-展开等于原形。在固定处可取共同 $\Gamma_0(L_c)$：在 $2,3,389$ 及 $c$ 的支持用格的有限余类及其对偶支持取界；$M^{-1}$ 在这些处为单位，不改变共同正规层界。上幺子保留整支撑，单位缩放保留 $\mathrm{Nr}(x)$ 的颜色，充分深的下幺子通过有限 Fourier 在整个对偶支撑上相位为一。其单位对角的 Weil 角色等于四元判别角色 $\chi_{\operatorname{disc}(\mathbf Q(\sqrt c))}$，特别 $c=2$ 取 $\chi_8$。这里单一 $\Gamma_0$ 与角色可直接核，而非由深主同余群猜得。对 $v\mid 2\cdot3\cdot389\cdot c$，取 $\Lambda_v=\mathcal L_{i,v}\oplus\mathbf Z_v$ 及其范数颜色函数 $F_v$，选择固定 $k_v$ 使 $F_v$ 按 $v^{k_v}\Lambda_v$ 的余类常值。所有 $M$ 在此为单位；$Q'$ 在原支撑取整，所以 $n(\mathbf Z_v)$ 固定它。实际 $Q'$ 的 Fourier 变换支撑在 $(v^{k_v}\Lambda_v)^\vee$，与 $M$ 的单位变化无关；取固定 $h_v$ 使 $v^{h_v}Q'$ 在该对偶支撑上取整，便得下幺群 $\bar n(v^{h_v}\mathbf Z_v)$ 固定。对 $u\in\mathbf Z_v^\times$，$F_v(ux,un)=F_v(x,n)$，因为 $d\mapsto u^2d$ 保持所有范数颜色，二进处用 $u^2\equiv1\pmod8$。rank 四的单位对角 Weil 因子为 $(c,u)_v$：原迹零范数的行列式为平方，而 $M^{-4}$ 仍为平方。$K_0(v^{h_v})$ 的上下幺及单位对角分解遂给精确二次角色；取 $L_c$ 为这些固定 $v^{h_v}$ 的共同倍数（含所需 $4c$）即得上述 $\chi_{\operatorname{disc}(\mathbf Q(\sqrt c))}$。即使只保留主同余群层，整指数 $T$ 不变也已给固定 $\Gamma_1$，后面的非零门在其全部固定角色直和上同样成立。
+
+在 $q$ 处有限 Weil 数据因子化过 $\mathrm{SL}_2(\mathbf F_q)$，由 $S,T$ 生成。CRT 可使相应模群元素只在当前 $q$ 作用、固定其余有限层。添非 $p$ 阶单位根、取固定 prime-to-$p$ 辅助全层以除自同构后，用模 $p^e$ 的整 $q$-展开原理识别截面。开模曲线上全层遗忘是有限 étale 忠实平坦覆盖，以上截面对甲板群不变便逐步下降；没有除以群阶。尖点通过 Tate 参数处理，整格余类在所有尖点有整展开，下降截面亦正则（局部只允许高层规则且甲板不变的 Tate 幂级数）。故 $J$ 的模形式空间可取权二、上述 Nebentypus，level 与 $q_1,q_2,p,e$ 无关。
+
+在 $J$ 的第 $t$ 个系数内，$\mathrm{Nr}(x)=Mt-cn^2$；若 $t/c$ 是研究位非方，则 $M\equiv1\bmod p$ 强迫每项范数素于 $p$。当 $e=1$ 且该系数非零时，沿固定 $n$ 分组，至少一个§1的原双对数 theta 系数模 $p$ 非零；用§1完整 Hecke 树回到基本判别式，再用§1已核适用条件的 Bertolini–Darmon 分量图及 Zhang 模 $p$ 论证，得通常全 $\Sha(E/\mathbf Q)[p^\infty]=0$。$e>1$ 的非零不在此直接推出同一结论。目前还未证明对无穷研究素有这样的 $t$。亦需保留固定 $c$ 的原特征：若以 $\omega_g=\chi_c$ 的固定 $g$ 尝试普通对角周期，正 Asai 由 tensor induction 计算为 $\mathrm{As}^+(\mathrm{BC}_{\mathbf Q(\sqrt c)}g)=\mathrm{Sym}^2g\oplus(\det g\otimes\chi_c)$，其中后一角色在幺正归一下平凡，对原 $f$ 普通三重积仍含 $L(f,1)$。本稿没有把已构造的两个真实对数余项换成该普通周期。
+
+### 2.1. 固定层消去研究位的平方类条件
+
+只需模 $p$，并令 $p$ 大于一切固定层的坏素数及 Sturm 界。固定层的权二 Katz 空间此时可由特征零的固定整格约化取得：在固定模曲线的整模型上对有限生成的 coherent cohomology 避开基变换的有限扭素，即得 $H^0$ 的基变换。可取经典所有 newforms、老形 $g(d\tau)$ 及 Eisenstein 本征系统的基，添入固定系数域并避开该基在整格内的固定指数。所用好 Hecke 算子在同一 oldpacket 上为相同标量。若保留 Eisenstein 部分，所有双 Dirichlet 字符在研究位不分歧，以下惯性迹仍为 $t_o$。
+
+固定一个驯惰性元素 $\sigma$，使基本二级特征 $u=\omega_2(\sigma)$ 生成 $\mathbf F_{p^2}^\times$，记 $a=u^{p+1}$。权二、层素于 $p$ 的半单剩余表示限制于惯性：普通型为 $\{1,\omega\}$，非普通型为 $\{\omega_2,\omega_2^p\}$，故所有本征系在同一 $\sigma$ 的迹只可能 $t_o=1+a$ 与 $t_s=u+u^p$（Deligne–Fontaine；见 Edixhoven, *The weight in Serre's conjectures on modular forms*, Invent. Math. 109 (1992), 563–594, Theorems 2.5–2.6，https://websites.math.leidenuniv.nl/edixhoven/public_html_rennes/publications/weight.html ）。此处所有固定 Dirichlet 角色在研究位惯性上为一；普通型中的非分歧因子也在同一惯性元素上为一。先添全部固定系数域并排其判别式及固定本征基指数的素因子，系数嵌入只交换二级基本特征的两个共轭，$t_s$ 仍在 $\mathbf F_p$ 且不变；野上三角部分不改变迹。二者非零，因为 $a$ 是 $p>5$ 的生成元，且 $u^{p-1}$ 为阶 $p+1$ 的元素。$t_s\ne\pm t_o$：否则 $u$ 是 $(X\mp1)(X\mp a)$ 的根，与 $u\notin\mathbf F_p$ 矛盾。
+
+在全固定层本征系的剩余域、固定角色域及 $\boldsymbol\mu_p$ 的合成 Galois 域以 Chebotarev 选择同一好素数 $\ell$，其 Frobenius 与 $\sigma$ 共轭。于是 $(\ell/p)=-1$，且所有好 $T_\ell$ 的剩余特征值都在上面两个值中。可插值 $P\in\mathbf F_p[X]$ 使 $P(t_o^2)=t_o^{-1}$、$P(t_s^2)=t_s^{-1}$，所以
+$$T_\ell P(T_\ell^2)=1$$
+在整个固定层的权二剩余空间上成立。傅里叶系数公式 $a_n(T_\ell H)=a_{\ell n}(H)+\chi_c(\ell)\ell a_{n/\ell}(H)$ 表明，在 $p\nmid n$ 范围，每一个 $T_\ell$ 奇次将模 $p$ 的平方类支持与非平方类支持交换。若非零 $H$ 的全部 $p$-单位正指数只支持两类之一，则此恒等将之送到另一类，故所有 $p$-单位正系数都应为零。对 $J$ 来说其常数项本就为零（实无穷正定，$x=n=0$ 被当地支撑排除）。固定 Sturm 界小于 $p$，于是 $J=0$，矛盾。故对于足够大的 $p$，原 $J\bmod p$ 一旦非零，就有适用于§1的已发表原典证明的一项 $(t/c\,|\,p)=-1$ 非零正系数。高精度中除去最小共同 $p$ 次后得到的第一位未必是原 $J\bmod p$，不将那种第一位代入 Zhang 模 $p$ 证明。

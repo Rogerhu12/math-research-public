@@ -12,7 +12,8 @@
 - 最新实际pull --rebase：公开10:50:32 UTC/main 72f26fb1f34a4eacf4ac7343b299cad6ae9a6b4a（2026-11-29），私库10:49:59 UTC/main 5b3971e6ada92c79b93ac6153ab834f550081530（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 **10:55 UTC起执行环境不可用**，所有exec均直接失败，未进行本地Git/数学执行。11:49:59起每小时实际pull要求存在客观缺口；API检查绝不计作pull。根README第8条允许仅GitHub集成可用时提交<100KB小文本，故依该备用通道逐条保存证明和H；更新main只用新父提交和expected SHA、force=false。环境恢复立即两库实际pull、只读README差异、核QUEUE并修复tmpfs工作树。
-2026-11-29 12:16:32 UTC备用通道已读公开 0ab0e991191cd0a1c1ecfb7525412147e4e922a1、私库 c7cc45973d716804beb7d3b984814ca2e1fc6f2b；四README同blob、QUEUE保持。这是API快照，不是实际pull。
+2026-11-29 12:39:10 UTC备用通道已读公开 b58b76596b84e12c93319e45a90bb040860117d9、私库 5fe982bd224b328c11c475f23eb6dac0ae07ee86；四README同blob、QUEUE保持。这是API快照，不是实际pull。
+12:23:27至12:30:57 UTC集成API报rate limit exceeded，12:39:02单次探测恢复，期间未推新结论或派新作业；待推全文先冻结，恢复后逐条提交。
 两库blob:none/sparse-index，不加depth1；refs持久存于rank2-git-persistent-20261129-0827，公开工作树与objects在/dev/shm。10:08断连丢临时对象，10:12部分裸克隆恢复；盘满pull失败后逐文件hash核并迁已推工作树释放空间，于10:22:47重新实际pull成功，草稿未动。环境事故和一小时pull延误逐字保此前H及[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 已推R295至§56及§§58–61（§57待原稿）、R1077至§47、R1078至§37。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
 
@@ -40,7 +41,7 @@ R1078已登记至§37，完整细节在此前H及[惰性双矩卷](results/R1078
 
 ## 固定 389a 的原双导数
 
-[R1079](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)已推§1：沿R2固定曲线，不再重证秩；逐父类两log核保原CM包、不除类数。任意允许非零theta系数经真Hecke树回基本判别式；单r负升层的H¹(Q_r,V)=0保整个旧+Selmer，已发表BD分量图与Zhang给原模p双导数非零⇒通常全Sha[p∞]=0。高精度Sweeting仅文献对照。下一步真Fourier/固定level四元下降及其独立非零；不得把局部核、普通theta或基点变换非零当成该全局非零。
+[R1079](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)已推§1：沿R2固定曲线，不再重证秩；逐父类两log核保原CM包、不除类数。任意允许非零theta系数经真Hecke树回基本判别式；单r负升层的H¹(Q_r,V)=0保整个旧+Selmer，已发表BD分量图与Zhang给原模p双导数非零⇒通常全Sha[p∞]=0。高精度Sweeting仅文献对照。§2真Fourier及全CM轨消去付四元theta固定层下降；所有精度保持原核，通常Sha后果仅用原J模p。共同惯性奇Hecke给J模p非零⇒适合平方类系数⇒§1。无穷p的全局非零仍未付，继续固定K=−43的真实Shimizu核和四项二元theta。
 
 ## 其他未闭原路线和禁重开边界
 
