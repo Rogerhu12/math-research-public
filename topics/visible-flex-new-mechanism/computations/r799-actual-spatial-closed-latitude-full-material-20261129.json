@@ -1,0 +1,52 @@
+{
+  "schema": "r799-full-stiefel-real-material-v1",
+  "projection_angles": [
+    257,
+    513
+  ],
+  "transfer_material_labels": 65,
+  "initial_trust": 1.4,
+  "ridge": [
+    0.0001,
+    0.001,
+    0.01
+  ],
+  "fractions": [
+    1,
+    0.35,
+    0.1
+  ],
+  "recovery_fractions": [
+    0.03,
+    0.008,
+    0.002
+  ],
+  "radial_rows_per_qr": 5,
+  "rim_tolerance": 5e-8,
+  "cap_frame_tolerance": 0.000001,
+  "metric_goal": 0.000001,
+  "solver_tolerance": 1e-9,
+  "stages": [
+    {
+      "spans": 4,
+      "half_frequency_pairs": 4,
+      "work_extra": 2,
+      "comparison_extra": 16,
+      "iterations": 30
+    },
+    {
+      "spans": 8,
+      "half_frequency_pairs": 6,
+      "work_extra": 4,
+      "comparison_extra": 24,
+      "iterations": 35
+    },
+    {
+      "spans": 16,
+      "half_frequency_pairs": 8,
+      "work_extra": 6,
+      "comparison_extra": 32,
+      "iterations": 48
+    }
+  ]
+}
