@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R150/Phi：三均值纯权 t 头与精确三元原模型](results/R150-appendix-unit211-Phi-zero-beta-zero-true-three-mean-t-head-and-exact-three-original-model.md)：完整 Δt t+g 原标签、明确头补图的真3×21呈示；固定七原伴随及全图分母返回规则，完整 Δt=0 保留。
+
 - [R267：完整 carry 的 Schur Poisson 核比较与零点质量预算](results/R267-appendix-actual-schur-poisson-kernel-comparison-and-zero-mass-budget.md)：完整算子序双向比较支付真实保来源运输；全部 Blaschke 与零点自由质量 o√q，局部单位费明确，实际逆算子费用仍开。
 
 - [R150/W：f=0 新 q2/R6 四个完整原标量与准确冻结边界](results/R150-appendix-unit211-W-b0-f-zero-new-q2-R6-four-original-scalars-and-frozen-projection.md)：同λ首一二元、五原来源、四核全部实际返回；120秒后投影无checkpoint，旧尾全冻，未得f单位。
