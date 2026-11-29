@@ -65,6 +65,8 @@ R1403全实际极型满足(ℓ+1)(2(q−ℓ)_++Σ(j_P−ℓ)_+)≤2(m−ℓ)，�
 
 [R1419](results/R1419-original-moving-Fourier-contiguous-rows-and-third-ramified-arm.md)：原全µ双移行2gσAσ=E₀−(P/aσ^p)J₀，普通共同图µ=V_a/ψ−P；每臂异常图是原属二盖µ=(c/y)^p。真零度p²−2、两端各q、三二挠正支各p−1给完整有限交长p²−3p+1−2q。三行共零只在E_*超奇异的三个二挠负支，长2ord_wG(−a,w)，并不把其µ单根性当w单根。第三臂R度p−2、四个m分歧、µ₃商三临界值和原端点J₀单位均付；仍须d≤1，不能从交长/反向Cartier把低jet非同零读出。
 
+[R1421](results/R1421-original-full-prime-minus-one-theta-equivariance-and-fixed-half-point-phase.md)：同一Φ在完整E[p−1]上的精确Miller平移，半点余类θ₀给DFT；反射p阶极锁Y=−X^(p)、θ_j^(p²)=θ_-j。全部原三挠网格分母unit，Fp²偶基把Φf写成固定反线性移位，原1/4槽给e=−2vL₁及16ve+4δ²K₄=48bL₁+16b²L₄。R1326二挠先行不重记；仍须两有限和非同零，无有限域正性。
+
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 
 R1179与R1154/61、R1135及R1127/29原全部good-mask、CM α/isogeny尺度、p进carry、两twist共同z及全Cartier/Bol/Fay沿[逐字前态](open-archive-2026-11-29-before-ML-logarithmic-boundary.md)和原文。保principal、全部低卷积、Euler/Bernoulli零因子、同h的其余SS/Y根trace与共同纤维；不反除零值，不由跨盘单位推盘内注入，真实向量场闭性/高度/像排除仍待。p1019及旧有限窗口永久不扩扫。

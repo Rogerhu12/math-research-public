@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原完整E[p−1]的theta等变、半点负相位与指定两槽（已证明）**：[R1421](results/R1421-original-full-prime-minus-one-theta-equivariance-and-fixed-half-point-phase.md)由同一刚化核在整个L((p−1)O)推精确平移与DFT；半点余类的实际Cartier反射锁Y=−X^(p)，偶基及系数在Fp²。所有原三挠网格分母为单位，原e/K₄准确由同一有限和的1/4阶导数读取；整体可逆性和反线性移位不替代两个指定读数的非同零。
+
 - **非实邻元零纤维的原始质量与同素数双CM射线（已证明）**：[R1420](results/R1420-original-complex-neighbour-primitive-mass-and-two-CM-rays.md)在同指标c1的β=(p+ζ₃)/√−3零纤维上作理想Möbius，得真实阶u=(p²−p+1)/3的质量≫p²/loglogp。原六根深度和CM jets共同扣余项，保q splitH/K₀、q1modp、Frob_A=±I且π_M≡1(β)。两CM范数在同一q上比较，固定六单位迫q≳p³；不同Fermat线及q数≫p/(√logp loglogp)。未获得相反质量界。
 
 - **原Fourier全移动分支、两条相邻行与第三分歧图（已证明）**：[R1419](results/R1419-original-moving-Fourier-contiguous-rows-and-third-ramified-arm.md)在原空间推精确移动核和2gσAσ=E₀−(P/aσ^p)J₀；属二异常图、准确范数和反向Cartier保全部µ分支。逐点计入三挠端点及二挠碰撞，单臂有限交长p²−3p+1−2q；三行共同点仅可能是E_*超奇异的三个二挠负支。第三图R度p−2、四个m分歧及µ₃商Belyi全部核定；原d≤1仍未付。

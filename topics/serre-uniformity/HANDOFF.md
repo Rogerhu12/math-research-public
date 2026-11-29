@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞的完整反例族。**O0–O6仍OPEN，未达README标准；继续，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读；初始clone/pull及规程已读，不重做登记结论/窗口。
 
-**公开两README已读提交：7d6fb8f8842a38ce6246aebf812c1fc0c45708a8**（2026-11-29 20:20:44 UTC；终端无环境，compare确认无变化）。最后成功真实pull是 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。18:31、19:30小时pull及18:39/18:53/19:09/19:46/20:11复试均无执行环境；API compare绝不记作pull。恢复先核本地再真实pull，每pull查两README差异、至少每小时。
+**公开两README已读提交：85f02d8d1ffa4af47bd4fbdd8a5d2bebdbb2f83f**（2026-11-29 20:25:40 UTC；终端无环境，compare确认无变化）。最后成功真实pull是 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。18:31、19:30小时pull及18:39/18:53/19:09/19:46/20:11复试均无执行环境；API compare绝不记作pull。恢复先核本地再真实pull，每pull查两README差异、至少每小时。
 
 CLI目录serre-live-20261129d为depth1/partial、极小非cone检出。17时旧clone盘满后，仅自身干净clone在完整保存4a0补丁并核正文同remote后重建；17:30整课题对origin核同。17:42又断连，R1405本地publisher/receipt未知，随后API已发布；恢复先保全并核该副本，勿盲重跑。root独占main。终端可用必git；不可用依根规8只小文本API。非FF立即rebase/无force重推；API拒绝立即核新头接入。数学只公开Actions，本地/V8仅文本、git、metadata；新代理gpt-6.2-astra/ultra。
 
@@ -42,6 +42,8 @@ R1413六非核三挠的整µ行G(µ,r^p)=9^−m[X^(p−1)]Hµ^m锁全部帧，µ
 
 R1419原移动核的两平移相邻行满足2gσAσ=E₀−(P/aσ^p)J₀，普通共同概形在μ=V_a/ψ−P。每臂真异常图是原属二盖μ=(c/y)^p，全部极/原三挠端点及二挠正支p−1消阶给交长p²−3p+1−2q，q=1+3d；三行共同点只可能是E_*超奇异时三个二挠负支，精确长度沿正文。第三臂R度p−2，在三二挠和∞皆分歧m，μ₃商Belyi及端点J₀单位已付；这些全图身份仍不排d≥2。
 
+R1421将同一Φ扩为全E[p−1]的真实theta等变：半点余类θ₀、精确X/Y、n阶DFT及Cartier反射锁Y=−X^(p)。偶基在Fp²，全部网格分母为unit，原1/4槽的两个有限和及e/K₄常数全付。二挠协变R1326已成，不重记；反线性移位仍不证明指定两槽非同零。
+
 ## O4：原I/pI与完整周期
 
 R1218–1374的晶体、饱和Hecke整格、全部原窗及inactive/κ-socle沿open/前态。I=(x₀,y)，规范DU=JV、DV=tJU−A；J不作用于A。全部行在真正I/pI，末门z₁∉其余行+pI。R1374 H̄=C_CM(Lλ−L0)、λ³=3A₁⁶w，原向量η𝕍−ξ𝕌；L0整消，须每λ≠0指定值及[z₁]非零，不假注入R/p。
@@ -54,4 +56,4 @@ R1394/97原∞余行、KS/Bol/Igusa全部尺度保真；三阶必扭χ_p，S_Tβ
 
 R1179–1332全mask/原Kummer/五域辛模2pg沿open；h3完整8788/16域run46212590954及[回执](notes/2026-11-29-original-class-three-trace-check.md)已付，h4仅(1012,43)不称存在。R1375全六点迹非挠；R1377有界关系下界不付所有系数。full47八CM和4513 whole盘已成，41/47窗不重跑。O5 R907 artifact404不能据摘要重造。O6仍需导子无关q<p²/4、εq−1且aq非零。K₂/K₈、3511/1093、p1019边界永久保留；有限域平方和不可作实正定。
 
-当前：R1419/1420已根核发布。O1的R1421完整E[p−1]/DFT与固定半点负相位待根核，二挠先行R1326不重记；续原两槽。O2续固定2的Tate/Kummer条件、同一全局范数及非径向角色，普通p位Hilbert自动不冒作障碍。global的首共振Cartier有限行札记待根核；临界二维Ω第二低pole系数及低digits仍待。主问题全部OPEN。
+当前：R1419–1421已根核发布。O1续原全theta群的半点配对与两个实际槽，不把旧p+1谱重报。O2续固定2的Tate/Kummer及同一全局条件；普通Hilbert自动、HNP消障碍均不排点。global首共振Cartier札记待根核，临界二维Ω第二低pole与低digits仍待。主问题全部OPEN。
