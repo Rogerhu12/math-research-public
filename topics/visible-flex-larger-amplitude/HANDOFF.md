@@ -36,4 +36,4 @@ root于2026-11-29T10:19:43.436877+00:00在公共Actions临时partial sparse clon
 <!--run100-screened-physical-two-rim-tori-->100 [实测](notes/run100-screened-physical-two-rim-tori-46234388745-1.json) 双README真pull 4cb718ee42333435b7e5c913e5dce901eb4cb91a
 <!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull c3d651a861b9a9eb05a7eff060ceb411bde044e7
 <!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull e6670e1cef8f75a6a08b44fec6e12107c4bc68d0
-<!--run115-nonplanar-arclength-counterdwells-->115 [实测](notes/run115-nonplanar-arclength-counterdwells-46251774404-1.json) 双README真pull 0f094118dc18ba02133a58782113b5373cdddbf3
+<!--run115-nonplanar-arclength-counterdwells-->115 [实测](notes/run115-nonplanar-arclength-counterdwells-46251774404-1.json) 双README真pull ca0adf899a3bb1f2d6f341e91d910990264b8be8
