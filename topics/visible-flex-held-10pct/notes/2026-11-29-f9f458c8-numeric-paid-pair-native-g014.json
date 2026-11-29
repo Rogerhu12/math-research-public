@@ -1,0 +1,28 @@
+{
+  "source_run": 46295922171,
+  "source_job": 141449756117,
+  "accepted_old_G": [
+    0.001,
+    0.012
+  ],
+  "attempted_G": 0.014,
+  "first_fresh_target_ordinal": 0,
+  "scientific_return": "Original full M24 slow36 design accepted after the complete two-state secant construction.",
+  "precision": "The artifact name reports rounded solver metrics and exact accepted run/raw SHA-256 hashes. Full precision is available in the immutable scalar archive.",
+  "artifacts": [
+    {
+      "id": 15324587630,
+      "name": "held10-G012-a0-G0.0140000000-d0.0749152842-r1.994e-7-b3.427e-17-e6.397e-9-M24-n1066-46295922171-1-run1640308710622a5fb6744082ec7b596d5ecba4242aaf4114c3f5f6973cffd45a-rawc554913caf8450ab0379bc53ba9068ddf0365f814b9a19f9b9d1a2e725155049",
+      "size_bytes": 7819,
+      "digest": "sha256:79ddfe41738195fbeb301cc3d164b5d73a94c2d87be6bad87167334a9437ecad",
+      "created_at": "2026-11-29T18:49:04Z"
+    },
+    {
+      "id": 15324468479,
+      "name": "held10-G012-first-field-46295922171-1",
+      "size_bytes": 7250519,
+      "digest": "sha256:ef3b3b4e8f6052281008a15ed6093d5bc7c6e36077b099363c55c2109c75d440",
+      "created_at": "2026-11-29T18:49:05Z"
+    }
+  ]
+}

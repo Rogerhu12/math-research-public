@@ -1,4 +1,4 @@
-name: Read accepted G001 native scalar returns
+name: Read accepted G001 and G012 native scalar returns
 on:
   workflow_dispatch:
   push:
@@ -38,12 +38,20 @@ jobs:
           pattern: held10-G001-a*
           merge-multiple: false
           path: ${{ runner.temp }}/held10-G001-read
+      - name: Obtain the strict higher-G pair continuation scalar returns
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 46295922171
+          pattern: held10-G012-a*
+          merge-multiple: false
+          path: ${{ runner.temp }}/held10-G001-read
       - name: Read stored native return and all physical controls
         run: |
-          python -u "$TOPIC/scripts/resume_f9f458c8_g001_read.py" "$RUNNER_TEMP/held10-G001-read" "$RUNNER_TEMP/g001-accepted-stages.json"
+          python -u "$TOPIC/scripts/resume_f9f458c8_g001_read.py" "$RUNNER_TEMP/held10-G001-read" "$RUNNER_TEMP/g001-accepted-stages.json" --after-first-seven
       - uses: actions/upload-artifact@v4
         with:
-          name: held10-G001-native-scalar-report-${{ github.run_id }}-${{ github.run_attempt }}
+          name: held10-G001-G012-native-scalar-report-${{ github.run_id }}-${{ github.run_attempt }}
           path: ${{ runner.temp }}/g001-accepted-stages.json
           retention-days: 3
           if-no-files-found: error

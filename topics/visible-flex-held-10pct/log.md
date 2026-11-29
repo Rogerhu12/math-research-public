@@ -601,3 +601,12 @@ read-g001只做最小branches:[main]过滤并修正slow36为径向物理profile�
 [独立公式、分层数值、严格参考几何适用范围](notes/2026-11-29-f9f458c8-math-double-resonance.md)及MJS/JSON/Python全源已保存。原R120上升不动，新四段下降v=7227863/125000000、u=2833759151/5750000000严格满足原总降程；两条真实原port射线在δ≈.07381544581共同近共振。全部二阶0/6/12/18含材料弧长核修正；初猜a9/G=.15全部高参数在原Newton自由。有限ODE/新种子不冒非线性分支、闭图或同g收敛。原入口与主代理独立审计保73态/24p/97BC、原RMS/物理BC/独立metric与输入/源SHA。已安排新固定profile原生prepare及一次全BVP；真实job/返回后继补记。
 
 前一曲率诊断实际native发布job141453055465：真pull读取17c29946d546453bf4ccf94b7e05f06ce0cb1774，正常push 4dc375bdb2514ef199a8f75163a67d4ca635373f；根/题README仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/35d9acd0fe2eb3c1d411383c804ee23dc8b44266。本次同时触发双仓真实pull/QUEUE认领核对，尚未冒称已完成。
+
+
+## 2026-11-29 19:01 UTC — 双真锚首试 .014 与独立九锚路径的真实接受
+
+[原完整记录](notes/2026-11-29-f9f458c8-native-g014-and-small-branch.md)：双锚原run46295922171首新G=.014接受，run1640308710622a5fb6744082ec7b596d5ecba4242aaf4114c3f5f6973cffd45a/rawc554913caf8450ab0379bc53ba9068ddf0365f814b9a19f9b9d1a2e725155049；完整场15324468479。独立小幅run46293277778至第9严格锚G≈.0124656043；主代理亲读141451546027全精度前7门、官方新回执及archive SHA。新增两producer只读入口只读后续标量和全控制，避免重算已付原场。有限前缀/设计延拓不冒完成。
+
+前条double39真native job141456397911于18:56:53 pull基5e97300559a0e72d8f7f9a5351a1aed62c54a3f1→正常push d94d92578ec93a8bb79a6dc5c17539745a0da8e0；根/题规则未变。其note/log的18:58为整点记录标签，实际push早约67秒，以本实际job时间为准。
+
+18:57:09.6089695 UTC 双仓真partial/sparse clone、pull --rebase（run46298079844/job141456511227）公defa2ae7ba9e56966d449dc1c7fa4ab9ac6717d8，私bf8dbe8ba8458657fda2acc9629ab68336c4d83b；公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题35d9acd0fe2eb3c1d411383c804ee23dc8b44266、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a均未变；QUEUE6b06f613364ff4429e308359886fefc02b375ba1认领匹配。根亲读真实日志。18:57主机再试仍No usable execution environment，未冒本地pull已恢复。下一双库真pull≤19:47 UTC。
