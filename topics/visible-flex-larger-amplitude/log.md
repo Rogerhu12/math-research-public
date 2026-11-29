@@ -231,3 +231,9 @@ R983 root逐式核真光学chart的双asymptotic、正mixed Gauss根与Codazzi�
 R985全篇27937B/root逐段独立审：真实6变量Volterra无未知导数右端，完整有限period×width和同边界近解给Oε5；真实两返回函数A、B同零恰付station/upper rim。预选实际helicoid pocket的两控制直接算corner rotation rank2，同一双层torus两translated bands共用整upper connector且Re=e，全部SE3一致；另付1独立整角投影。A/B仍未零，无闭面/宏观三比例结论。
 
 本条公共Actions真实CLI pull于2026-11-29T17:29:15.489585+00:00至edb0676ba67725426fbf11ec3e3b1507029fa587后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R989-whole-image-small-band-obstruction — Astra-larger-e4e2a2bf-20261126
+
+R989全篇10780B/root逐段审：真实mirror选e、四独立零均值rim响应，端点弦长和实际原材料长L+Oε²给连续分支first-exit pose Oε²；全部径向曲线与初图各用双向椭球界，整闭像held Oε。仅指定R985 boundary architecture和足小ε，不推一般open grip或1e−6数字下界。新输入必须付有限全角弧长余量。
+
+本条公共Actions真实CLI pull于2026-11-29T17:29:19.638205+00:00至b91ccc7df945de3bf90c518b2e359dbe431730a5后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

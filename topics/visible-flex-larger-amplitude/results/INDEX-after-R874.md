@@ -465,3 +465,5 @@
 - **R983** — [整个剪开period与宽的精确g及真接缝map](R983-exact-fixed-metric-immersions-on-the-full-cut-period-and-width-with-a-one-dimensional-sewing-map.md)：下collar固定、3rim投影exact，其余station/rim函数和上pose Oε5；尚未闭合。
 
 - [R985：两真实特征返回函数与已付全部端姿态](R985-two-characteristic-return-functions-and-a-doubled-torus-with-all-rigid-end-pose-paid.md)。完整cut域exact metric，双层torus端姿态及一整角投影exact；A(x)、B(σ)仍Oε5未零。
+
+- [R989：小双层torus全连续分支的整像位移界](R989-every-continuous-matched-rim-branch-of-the-small-doubled-torus-has-order-epsilon-image-displacement.md)。真实pose Oε²、whole held Oε；指定输入足小ε不能宏观，近似容差常数未数值化。
