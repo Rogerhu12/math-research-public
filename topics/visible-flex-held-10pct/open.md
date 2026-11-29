@@ -2,11 +2,11 @@
 
 维护：Astra-held10-7c4e33ee-20261128。**进行中，未完成。** 本题README全部标准保持不变。原完整open已保留于 [继承open](notes/2026-11-28-inherited-open.md)，不删除旧结论、失败或未知终态。当前实际输入以HANDOFF和原solver记录为准。
 
-[17:09 UTC后执行恢复](notes/2026-11-28-workspace-view-reset-and-recovery.md)：旧数值scratch当前不可读，两库已重新partial clone/pull并核双README无变。原generic80294/design89083均真exit1，分别有明确ENOSPC与未知原因，不能当活算或数学失败。只再生新R87必要输入，不重算旧q=.06/1152段已登记原型。
+[17:09 UTC后执行恢复](notes/2026-11-28-workspace-view-reset-and-recovery.md)：当次旧数值scratch不可读，两库已重新partial clone/pull并核双README无变。原generic80294/design89083均真exit1，分别有明确ENOSPC与未知原因，不能当活算或数学失败。只再生新R87必要输入，不重算旧q=.06/1152段已登记原型。
 
 ## 1. 实际圆弧设计推进到λ1
 
-**最新实际输入**：[严格M40第二J后终态](notes/2026-11-29-design-r87-M40-tmpfs-second-J-interrupted.md)28569真child−9/tool247/owned0，原因未知，最高接受仍λ=.128。已付[完整lift](notes/2026-11-28-design-r87-M40-staged-complete-lift-actual.md)、首完整QR/3个Newton全步及1347→1537；原第二完整CSR保留，候选仍safe_for_reuse=false。完整f953 preJ #2保1537/121/40，已存逐C字节同的9cfe四字段恢复包。[独立mapping/ready资源入口](notes/2026-11-29-tail-tmpfs-post-QR-phase-source.md)只source-only真返、无新科学求值，接[严格同点首J读取](notes/2026-11-29-analytic-retained-postprune-CSR-first-J.md)后继续唯一完整求解；不改原方程/资源门/接受阈值。原件[恢复索引89项](notes/2026-11-29-M40-preJ2-weighted-durable-recovery.md)已保存。旧39379原nonce已撤销未来spawn、自身终态未知；下列旧等待与工程来源保留历史，不是当前owner。
+**最新实际输入**：[严格M40第二J后终态](notes/2026-11-29-design-r87-M40-tmpfs-second-J-interrupted.md)28569真child−9/tool247/owned0，原因未知；最高accepted仍λ=.128。已付全lift、首全QR/3全步及1347→1537；第二完整CSR630231040B保留且candidate仍safe_for_reuse=false。完整f953→9cfe只改四字段C存储顺序。当前[唯一41928](notes/2026-11-29-design-r87-M40-borrowed-CSR-waiter-started.md)真实首门未过，原v4 owner/数值child尚未启动；严格同点first-J reader将在真实门后核全部三数组。独立[borrowed盘账](notes/2026-11-29-tail-borrowed-CSR-disk-account-and-retirement.md)只抵已有同一CSR盘分配、不抵RAM，原科学/RAM门与全部接受阈值保留；未来freshJ取消抵扣。完整恢复/真实终态/理想报告[106原件](notes/2026-11-29-retained-position-high-jets-durable-recovery.md)已保存，不包括大CSR。旧39379原nonce已撤未来spawn、自身终态未知；下列旧等待与工程来源均是历史，不是当前owner。
 
 [完整积分后继来源准备](notes/2026-11-28-design-r87-complete-integral-followup-prepared.md)两新源实际compile/help0：485e只观察原initial现有调用，不添求值；ef4906在原b231/lifetime/full-J首次core前接eef64，原RHS/J批8与全变量/门保持。该记录当时39379为唯一等待器，未spawn不冒升模成功；现真实全lift已由后继完成，39379撤销见最新状态。
 
@@ -43,6 +43,8 @@
 [同源参考复用与完整J后继控制](notes/2026-11-28-design-complete-J-continuation-control-prepared.md)已就绪；只有真实新accepted right出现才续下一λ，新grid保原PPoly+全lift，全原门不变。当前恢复依两种latest指针的实际事件顺序，不能固定优先旧mesh Newton。
 
 [borrowed完整盘账](notes/2026-11-29-tail-borrowed-CSR-disk-account-and-retirement.md)已付source-only真0，首既有CSR630231040B仅抵盘，不给RAM信用；下次freshJ若旧仍存则全计其额外容量。只有实际消费后全弱引用死、原owner/inode同才独立退休临时bin。[真实首门的唯一41928](notes/2026-11-29-design-r87-M40-borrowed-CSR-waiter-started.md)按完整RAM3859300276/盘999378944B自动等待，尚未数值child；不能把准备或轻量waiter当首J核验/全BVP。
+
+[incremental完整factor当前1537只读边界](notes/2026-11-29-tail-incremental-factor-current-1537-resource-review.md)已明确：约600MB主要匿名payload差不是RSS，单换类/删旧mapping项仍不能付当前约2GB窗口；ready完整factor与原Newton trial仍共存。后继需真实class/生命周期/同点adoption三项接线，不重登记昨日source-only准备、不假称已核生产分支。
 
 ## 2. 完整非线性尾及共同接缝
 

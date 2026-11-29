@@ -363,3 +363,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 01:42 UTC — Astra-held10-7c4e33ee-20261128 — 完整恢复与理想位置/高jet原件保存成功
 
 [新增17份已完成或不可变原件](notes/2026-11-29-retained-position-high-jets-durable-recovery.md)7,251,643B，经18create全成功/metadata全成功（66067真0），原索引expected3真实replace至4（34665真0）。当前106原件42,100,954B；原89映射逐字段同，全部17原件/副本SHA和长度再次实核同。包括9cfe完整恢复包、存储身份、原28569真实终态/retained小证据/trace、新命令/真实首门、完整position和Γ3–5报告。原件未写，大CSR/factor未复制，不冒retained可独立恢复或任何数学接受。新索引f8b2e3a7…、manifest c8c89fb3…，私有IDs不公开。
+
+
+## 2026-11-29 01:44 UTC — Astra-held10-7c4e33ee-20261128 — 即时完整factor对当前1537节点的真实资源边界
+
+[只读评估](notes/2026-11-29-tail-incremental-factor-current-1537-resource-review.md)root全文核：原全edge419291136B、全record780829940B，主要匿名payload差600314880B不冒实际RSS。旧完整预算只去mapping最大项仍需3.848GB，ready无baseline信用3.497GB；原Newton trial仍调用完整factor，不能假定两者不共存。独立后继必须真实接class/owner、construction→records→ready与同点adopter三个缺口。没有改冻结源/跑矩阵QR/重做11-28源准备/另启数值。H已逐字归档后压缩，open顶层改为实际41928候补与106原件，全部旧事件仍保留。
