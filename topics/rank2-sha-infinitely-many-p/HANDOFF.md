@@ -9,12 +9,12 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-e63-and-original-s.md)保至 R1067§154、R1073§46、R1076§17 及所有旧归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)。
 
-- 最新实际pull --rebase：公开08:07:10 UTC/main 151e7d6294be394ef766b64c0956338114a928e5（2026-11-29），私库08:07:00 UTC/main ab90f53a853b910f0e1d51dd1f43a71590f7f3c9（2026-11-29）。
+- 最新实际pull --rebase：公开08:09:11 UTC/main abc2029615290cb7feec7581ab2bde9bb1202db3（2026-11-29），私库08:08:49 UTC/main 21a9a4406eee782283edc9d00443ff21e9b1588d（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse，后续pull不加depth1。06:09恢复后重新部分克隆并实际pull；缓存分别在/dev/shm/rank2-public-cache-20261129-0612与rank2-private-cache-20261129-0612，原路径为符号链接。勿手删packs，重启失效时按[环境记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)重建。
 06:56–07:52 executor中断，旧shm缓存随后丢失；07:47实际pull重试仍未能创建进程，故07:48/07:49每小时截止确实逾时，API核对不计pull。07:52恢复后两库重新blob:none部分克隆并实际pull，已读提交见上；中断细节保于5031e9c36f4bcb3042012a22142c5c3a2eeecee1的H。
-已推R295至§40、R1077至§30、R1078至§23。**以下尚未登记/发布**：
-R295§41/42完整根审稿待发：源码blob 530922896c00a9f909a6d07f611ac40523e0a092、64065119af03fdd538a285e8f2e853203ab58f11。现继续双源真野Miller与新辅助射线；原q-log指定极及真实同源归一；七线同处配对与圆分导数。均未冒作完成。
+已推R295至§41、R1077至§30、R1078至§23。**以下尚未登记/发布**：
+R295§42完整根审稿待发：源码blob 64065119af03fdd538a285e8f2e853203ab58f11。现继续双源真野Miller与新辅助射线；原q-log指定极及真实同源归一；七线同处配对与圆分导数。均未冒作完成。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -31,7 +31,7 @@ E63两点由5/11二下降独立；κ=2−δ、D=252、h=D/κ。完整ε63、253�
 
 ## 原 S 的独立直接门
 
-R295续登记至§40。同一有限Schwartz函数给整差商及非零q-log；原CM值的全部阶乘由固定λ微分精确支付，极限正比完整J′。真实相邻Hodge格尺度及数字路径依赖均明确，q展开非零尚不付指定临界值的跨p非零。 [完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。
+R295续登记至§41。原q-log有理延拓F_p的SS极仅1或p+1；原s_{p+1}单位等价指定A的最大极，并以导子p²的真实反圆字符差实现。指定极无穷非零仍缺。 [完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。
 
 
 [R295](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md) 原固定 S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)、X=x³、s6=1。真正普通Katz平方及AH usual全Selmer给 2+corankSha≤2ordG；原J′_S(0)≠0即足够（有理非零，无需单位）。R300全p-core保真实S，不能换输入。

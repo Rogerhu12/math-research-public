@@ -463,3 +463,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R1077§30：完整七线范数、两秩二源与全四十九盘非零角
 
 固定六条非CM七同源保全部物理字符；E63与E12348两秩二源的全49 Mellin比较、两个精确秩零参考及36本原盘非零已付。完整非零位于二次相对角，仍须真T^−2派生原O槽的比较。 [同编号全文](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
+
+### R295§41：原惰性q-log的指定最高极与真实野字符提升
+
+原q-log有理延拓F_p的SS极仅1或p+1；原s_{p+1}单位等价指定A的最大极，并以导子p²的真实反圆字符差实现。指定极无穷非零仍缺。 [同编号全文](results/R295-original-s-inert-marked-poles-and-cartier-readers.md)。

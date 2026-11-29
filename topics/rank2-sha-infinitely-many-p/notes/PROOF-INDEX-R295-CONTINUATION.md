@@ -93,3 +93,7 @@
 ### R295§40：原惰性两枝全深差商、固定微分及真实数字路径
 
 同一有限Schwartz函数给整差商及非零q-log；原CM值的全部阶乘由固定λ微分精确支付，极限正比完整J′。真实相邻Hodge格尺度及数字路径依赖均明确，q展开非零尚不付指定临界值的跨p非零。 [同编号全文](../results/R295-original-fixed-cm-projection-and-oriented-hecke-readers.md)。
+
+### R295§41：原惰性q-log的指定最高极与真实野字符提升
+
+原q-log有理延拓F_p的SS极仅1或p+1；原s_{p+1}单位等价指定A的最大极，并以导子p²的真实反圆字符差实现。指定极无穷非零仍缺。 [同编号全文](../results/R295-original-s-inert-marked-poles-and-cartier-readers.md)。
