@@ -1,7 +1,7 @@
 {
   "schema": "serre-terminal-rule-sync-request-v1",
   "session": "Astra-serre-24b8836b-20261126",
-  "requested_utc": "2026-11-29 05:25:21 UTC",
-  "last_read_rules_commit": "299f5da6fe2b4e3991c2b118b93ec0c42c5e8bb1",
-  "purpose": "Restore the required real terminal partial clone and git pull after local execution became unavailable; read exact changes to both README files."
+  "requested_utc": "2026-11-29 05:52:38 UTC",
+  "last_read_rules_commit": "ae098bc5ac5046b998647bd20c733b7161716b42",
+  "purpose": "Perform the required real partial clone and git pull --rebase, then report exact README changes."
 }

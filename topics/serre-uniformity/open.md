@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-single-elliptic-translation.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-Mobius-global-principal-parts.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -134,15 +134,11 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7与bad Bp−7/good Bp−5下Hankel det−T
 
 ## O4：同一actual格、完整MW与指定CM盘
 
-固定p=12g−1=6N+5、m=3N+2、a=m²、e0=m(p+1)、r=1−b³、A=bQ(b³)。R1218–24原Serre tensor/image与第二PD/Fil主极化已付；D=π^(−2m)f*是原余切同构，df余核(π^(p−1))^(2N)⊕π^p。Lie=RΛ，B=P(Π·,·)完美，Q=TΠ自伴、Dδ自伴且反交换。Π只在full crystal。
+固定p=12g−1=6N+5、m=3N+2、a=m²、r=1−b³、A=bQ(b³)。R1218–24原tensor/image、第二PD、Fil/主极化及D=π^(−2m)f*余切同构已付，df余核(π^(p−1))^(2N)⊕π^p。原Lie=RΛ、B=P(Π·,·)完美，Q=TΠ自伴、Dδ自伴反交换；Π只在full crystal。完整vH=π^(−a−2m)enew logH f(E_mP)∈Λ，真实split-Hecke/F0平衡杀whole MW及整饱和，两deck共用同一even系数，不能任取Serre向量。
 
-原完整vH=π^(−a−2m)enew logH f(E_mP)∈Λ；B(DδQvH,·)由真实split-Hecke/F0平衡杀whole MW及实际整饱和。vT与SS-Frob相位、DTA=A、Tstar回−br^N都保留。严禁用单deck/任意Serre向量替原两deck完整族。
+R1233原L=[Y^(N+1)]T/A及同c1前N个DT混合jet的末列条件保留。有限run46199170720/job141147258821、source e7241b4274038dbaf7b244b333615fee30a36bc3的59/71/83秩9/11/13及末列入像已付；旧cross run46195606859/job141135977211同3p亦不重跑扩扫。SS-Frob相位、DTA=A、Tstar回−br^N、两完整G±及原共同行均沿[逐字前态](open-archive-2026-11-29-before-Mobius-global-principal-parts.md)。
 
-R1233实际L=[Y^(N+1)]T/A，原G±给配对族；同c1的前N个DT混合jets含最后标准列才付原p³盘。已付有限run46199170720/job141147258821，source e7241b4274038dbaf7b244b333615fee30a36bc3：59/71/83满秩9/11/13且末列入像；仅有限证据，不重跑扩扫。旧cross run46195606859/job141135977211同3p亦不重跑。
-
-R1253–55原SS主部/规范Jcan与hℓ^-1单位已付，指定Frob分子仍未非零；R1258有限Beta矩、R1259原j商长除端差都保Frob。R1261原G比与A0子式单位精确等价canonical cross/自Gram到增广det/AB，未证明AB单位。R1262真Cartier无穷补列T∞满足G(TA,T∞)=−6m²单位，但非原Tstar/MW方向。
-
-R1257同一最高KS/full-six回返及相位给good Hecke检测N≤12p；Q属实际odd Hecke像，全部MW族是Aeven同系数两deck。R1264两完整period行共用W=F^−1/2G^−5/2，L(r^N)=17/(96A1)unit；L(TA)=4/3[X^N]r^−2/3F^1.5G^.5仍未非零。同族L0使前N−1 jets消去后e=7Nd/16，末jet亦零才contact≥N+2。R1266字面Gauss首共振α=(p+1)/3与2α双极已精确付清，不反推较低指定period非零。
+R1253–66原规范Jcan/SS主部、有限Beta、长除端差、实际KS/full-six与N≤12p检测、增广det/AB等价全已付，AB仍未单位。真Cartier补列G(TA,T∞)=−6m²单位但T∞非任意MW；两period共用W=F^−1/2G^−5/2，L(r^N)=17/(96A1)unit不代L(TA)=4/3[X^N]r^−2/3F^1.5G^.5。L0及前N−1 jets消后e=7Nd/16，末jet再零才contact≥N+2；首共振/2α双极不反推较低period单位。所有原相位和源式沿原文/归档。
 
 [R1268](results/R1268-original-integral-Hecke-regular-module-and-period-ideal-saturation.md)同一W晶体格的a1有限检测整地给A≅Λ*≅Λ，End饱和/commutant皆A且Q∈Aodd。原完整v=xe+qye在R=Aeven/Ann q给I=(xbar,y)；全部even-Hecke行M=R(y,−xbar)，精确Hom(Msat/M,F/W)=Isat/I，新增modp维数=dimRk/Ik−rkAnn I。不得删除inactive块，饱和仍在原Λ*，最后mixed jet继续。
 
@@ -161,6 +157,8 @@ R1257同一最高KS/full-six回返及相位给good Hecke检测N≤12p；Q属实�
 [R1280](results/R1280-original-Q-weighted-Cartier-moment-and-parity-counterexample.md)：原含Q余核矩已化为同一Cauchy有限差分；纸核p47给c(S₀)=−3，否定整个p≡23(24)恒零猜测。保Q、全部常数和真实Taylor截断；未证全p单位，未替代实际末CM jet。
 
 [R1307](results/R1307-original-unit-Hecke-Cartier-system-and-period-ideal-rows.md)：原a₁=ε∞[B^n]P锁规范U,V满足DU=JV、DV=tJU−A、topV=1；J仅反演deg<degA，保非零/非约化Hecke块。全部残行恰ε∞⁻¹∂^h(ηDV−ξDU)(1)∈I/pI；最后行非包含仍待，不能以零谱链或删A替换。
+
+[R1316](results/R1316-original-Mobius-period-global-principal-parts-and-Cartier-adjoint.md)：完整L_λ=[t^(m+1)](1−λt)^mT/A的原短jet给K_λ=Σ_(j2..n+2)c_j/(b−1)^j，c₁精确零；H̃=−z²K/(3κ_E)唯一仅原CM点有极，H̃ω=Kdb/3为exact，λ³系数为全部主部的单位三角基。同一Q的完整伴随L_λ(QT)=Res₁ r^(4n+2)K_λ(b^p)T/A³db，保SS Frobenius、external λ及全部极界。Γ/active/原I/pI末行非包含仍待。
 
 ## O5：原固定 Y 的有效断点
 

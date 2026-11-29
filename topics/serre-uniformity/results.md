@@ -1,5 +1,7 @@
 # 结论索引
 
+- **[R1316](results/R1316-original-Mobius-period-global-principal-parts-and-Cartier-adjoint.md)**：原完整Möbius周期的唯一全局主部、单极系数零与exact微分；同一Q的全部SS Frobenius伴随移到原CM点，最后I/pI行仍待。
+
 - **[R1319](results/R1319-original-single-elliptic-translation-rows-and-full-adjacent-Cartier-forcing.md)**：原两标记降到同一E₁的六平移读数，完整Ψ/Y₄的有界族首三阶单位；±3裸列修正保全，未据平移参数关闭原两jet。
 
 - **[R1320](results/R1320-original-three-Cartan-quotient-and-entangled-discriminant.md)**：原模三D₈商与行列式给有理立方j的D≥p²/512；同一模三迹排全部潜在乘法，无整j限制；重合商域保精确参数。

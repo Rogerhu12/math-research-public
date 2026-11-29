@@ -167,3 +167,12 @@
 - 两次原∇有理分部的2×2系数逐项核，四条±5/±7在e0时真normal单位。第三角色η³−η⁻³的原z模型唯一Cartier槽为i=k，非零裸列不删；带Ψ时第一可读槽5p−1确在度数外。完整P♯=Ψ/Y₄在无穷的Cartier值给(1319.9)两个真实槽，j≥p的Lucas越界保证deg_T≤3N；三次分部/w‴全四角色组合给8e+4δd₀/v，裸A₁⁽⁴⁾另有明确χ B₃项。已排最初工作草算漏项，发表稿完整保留；只对b♯确断首三阶单位，未认作原K₄/物理谱首项。全文纸核未执行数学程序。
 - 候选bcf28d893259652757b23e3ed9f3644d66b6e15a通过，仅系数域显写几何底域免与整数k冲突；H/open前态完整归档。上一条R1320已推1c88ca264c52efae1587456745286ae0985a3b90，唯一父d454e594dd99e967fa6dc9b8efde7f26009acb1c（2026-11-29 05:45:09 UTC），两README/本课题空diff，首次成功。
 - 本push规则：本次R1319 API第1次安全快进；真实main 3f10d58abaf923d797ce861f337965d556bf7ab3（2026-11-29 05:48:47 UTC），对父1c88ca264c52efae1587456745286ae0985a3b90比两README/本课题差异为空。唯一父、expected_sha及force=false；拒绝即读新head比较重建。API非pull；最近真实终端pull为05:26:01Z，主目标OPEN。
+
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1316 完整Möbius周期全局主部与Cartier伴随
+
+- 根回读R1275、R1242、R1307实际源；核υ^m=A₁f₁和κ_E^(1/p)=−κ_E的半线性系数，保C∘σ_coeff而非误用线性Cartier。CM处z⁻²k[[z³]]无留数、SS三阶、三个∞至少p零逐处核。短Wronskian把完整Möbius系数化核，τ-character只留λ^(3h)、b−1的分歧三倍及n+1短jet准确；只局部代T=A得c₁=0，不将A冒作new输入。全局H̃只原Q′有极、character唯一、H̃ω=+Kdb/3及primitive负号核通，n+1个最高极系数全单位三角。
+- 原Q的SS公式重标s↔s^p精确给r^(4n+1)/(2A′³)，不对external系数另取p幂。三阶极完整Taylor核g′/g=4b²/r、g″/(2g)=4b/r+14b⁴/r²，全部b⁴项相消，余−9b/(8r)；K(b^p)各阶b导数零，无∞留数的次数界为−2。o2亦窄核该展开。全局主部替换逐λ系数保真实p次核，不延拓f₀、不删SS。没有从该身份宣Γ稳定、active满秩或I/pI最后行非包含。全文纸核，无数学程序。
+- 候选5b4bcce4c377f1d6c7ac6db6f983e506f1e9d450通过，只补逐λ系数取p幂的明确约定。H/open前态完整归档，压缩仅旧已付接口，原两deck/整格/SS相位/有限run边界全保。上一条R1319已推097626a48813dc604d2c3610a830581cdee11926，唯一父3f10d58abaf923d797ce861f337965d556bf7ab3（2026-11-29 05:48:47 UTC），两README/本课题差异空，首次成功。
+- 随本条再次更新原terminal-rule-sync-request.json以执行只读公开终端真实pull和两README精确diff；不改工作流/权限，不运行数学，不产artifact。回执读完前不更新真实已读字段。
+- 本push规则：本次R1316 API第2次安全快进；真实main 07b0f306ecf62c0ffc08a48328440d6133f89eae（2026-11-29 05:52:38 UTC），对父d2b2bc75b18eed12616651c94bdf075d4beda205比两README/本课题差异为空。唯一父、expected_sha及force=false；拒绝即读新head比较重建。API非pull；最近已读真实终端pull为05:26:01Z，主目标OPEN。

@@ -8,11 +8,11 @@
 
 **公开两README已读提交：ae098bc5ac5046b998647bd20c733b7161716b42**（2026-11-29T05:26:01.451086+00:00；公开Actions真实git pull --rebase，两README差异为空，run46229107384/job141240686560）。每次pull立刻检查差异，至少每小时；下次不晚于06:26:01Z。
 
-远端额外规则比对：3f10d58abaf923d797ce861f337965d556bf7ab3（2026-11-29 05:48:47 UTC；两README/本课题差异为空，非CLI pull）。
+远端额外规则比对：07b0f306ecf62c0ffc08a48328440d6133f89eae（2026-11-29 05:52:38 UTC；两README/本课题差异为空，非CLI pull）。
 
 本地CLI自03:51Z不可用，04:45:20Z小时pull受阻已记；既有只读serre-terminal-rule-sync现已恢复真实终端pull，非API替称。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-single-elliptic-translation.md)、[最新open前态](open-archive-2026-11-29-before-single-elliptic-translation.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-Mobius-global-principal-parts.md)、[最新open前态](open-archive-2026-11-29-before-Mobius-global-principal-parts.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -50,11 +50,7 @@ R1281–83：p>37、p≡1(3)、任意j排h(k_N)=2,3；h4仅(1012,43)，非存在
 
 [R1295](results/R1295-original-weight-one-Sturm-and-nearly-linear-two-division-discriminant.md)及R1293：异域任意j有效|D₂|≫p/√loglog(3p)，保全部有符号D₂；固定域大p仅余五纠缠域。R1312加强其指定支，其余仍开。
 
-[R1306](results/R1306-original-Hurwitz-terminal-two-isogenies-and-Heisenberg-descent.md)：末核εω²、次末εω⁵；固定K₈例外外Z过末两箭头 iff[M(U)]=0。非零类在K₂例外外属唯一εω⁻¹单位线，全分母/Gaussian p局部零仅迫εω²类群，不排点。
-
-[R1310](results/R1310-original-Gaussian-full-local-p-divisibility-and-Hurwitz-rank-bound.md)：全部原同源局部指数为前h个1、后h个p；rank B^K(Q)≤⌈h/2⌉+2Σr_s，s=5,11,…,p−2。单一B_(s,ε)进程全单位⇒r_s=0且全局p饱和；实际Gaussian Z在当地总属p^m，m=v_p(U−V)，该条件下全球亦然。上界仍不足强迫原点消失，保真实类群和首次除点后的条件。
-
-[R1311](results/R1311-original-Gaussian-divided-point-two-tangent-rows-and-alternating-sum.md)：原W=Z/p^m自动在末次当地像，属末两箭头像 iff H(−1,1,1,1)=H(1,−3)。真整格/三角矩给两切向；两个k同一四重和。单进程r_s全零迫该等式，否则原点迫真实广义不规则分量。既印3511差−1620只证条件非自动，不宣全p非零或无条件排点。
+R1306/10/11：五K原Hurwitz末核εω²/次末εω⁵，保固定K₂/K₈例外及Heisenberg全局类；所有分母/Gaussian局部零只迫真实类群。原2h同源链局部指数前h个1、后h个p；rank B^K(Q)≤⌈h/2⌉+2Σr_s，s5mod6。该广义Bernoulli单进程全单位⇒r_s=0且全局p饱和；Gaussian Z当地总属p^m，条件下全球亦然。首次除点W=Z/p^m自动在末当地像，过末两像 iff H(−1,1,1,1)=H(1,−3)。3511差−1620只证条件非自动，不宣全p单位/无条件排点。整格、切向尺度及准确类群沿open/原文。
 
 ## O4：actual格、完整MW和指定CM盘
 
@@ -69,6 +65,8 @@ R1257/68原A≅Λ*≅Λ、v=xe+qye、R=Aeven/Ann q、I=(xbar,y)，Hom(Msat/M,F/W
 [R1280](results/R1280-original-Q-weighted-Cartier-moment-and-parity-counterexample.md)：原含Q矩的真实Cauchy差分，纸核p47为−3否定23mod24恒零；全p单位及实际末CM行未付。
 
 [R1307](results/R1307-original-unit-Hecke-Cartier-system-and-period-ideal-rows.md)：原a₁=ε∞[B^n]P锁规范U,V满足DU=JV、DV=tJU−A、topV=1；J仅反演deg<degA，保非零/非约化Hecke块。全部残行恰ε∞⁻¹∂^h(ηDV−ξDU)(1)∈I/pI；最后行非包含仍待，不能以零谱链或删A替换。
+
+[R1316](results/R1316-original-Mobius-period-global-principal-parts-and-Cartier-adjoint.md)：完整L_λ=[t^(m+1)](1−λt)^mT/A的原短jet给K_λ=Σ_(j2..n+2)c_j/(b−1)^j，c₁精确零；H̃=−z²K/(3κ_E)唯一仅原CM点有极，H̃ω=Kdb/3为exact，λ³系数为全部主部的单位三角基。同一Q的完整伴随L_λ(QT)=Res₁ r^(4n+2)K_λ(b^p)T/A³db，保SS Frobenius、external λ及全部极界。Γ/active/原I/pI末行非包含仍待。
 
 ## O3/O5/O6及永久边界
 
