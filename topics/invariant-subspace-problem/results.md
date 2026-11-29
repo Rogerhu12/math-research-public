@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **纯有限位置／一般Z的完整simple-U根分歧与奇异C5关联** — [R150-appendix-unit211-general-Z-simple-zero-ramification-singular-five-coordinate-proper-finite-position-cover.md](results/R150-appendix-unit211-general-Z-simple-zero-ramification-singular-five-coordinate-proper-finite-position-cover.md)：最终blobe6255c61fa8449a51cebf2a93423fe514db046a3，0数学。QQ积分双三次底、完整齐次F铅笔及两个proper关联保碰撞/∞，用已成Z−6整QQ2空纤维得零维概形像D。真实Wronskian六次与残二次保全部Artin厚度，位置长度≤12 length_QQ(D)；d/RZ未计算、不反未知因子，非临界有限性。
+
 - **实际必要覆盖／κ0新正向模块全ordinary返回C65** — [2026-11-29-nzero-kappa-forward-first-complete-original-C65-8542.md](notes/2026-11-29-nzero-kappa-forward-first-complete-original-C65-8542.md)、[回执](notes/2026-11-29-nzero-kappa-forward-first-actual-8542-metadata.json)：run46325362943/job141542781485，9.732148846999998s/0/RSS98160，源916b。全16原源/14整列/26固定minor/3ordinary回乘已成；真实r分母去已付132次后留C65/66项/SHA0a719742，support幂0。κ明确未闭；wrapper仅返回47记录中的完整FINAL，不补造阶段，旧C51尾未重建。
 
 - **实际完整排空／唯一2+2整h0与k0及全图权差单位** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-entire-one-equal-block-exclusion-and-weight-difference-units.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-entire-one-equal-block-exclusion-and-weight-difference-units.md)、[回执](notes/2026-11-29-two-pair-hzero-first-actual-8542-metadata.json)：run46325247808/job141542415613，.2144928919999991s/0/RSS37948，源5271dbb。全八原、16基/40身份/1162DAG及真实分母回返；g4/SHA45ab1a7e，字面W114⁴/SHA8bbff638以3次正幂普通短除返零。真块交换同时闭k0，全图h/k/H/r±d等普通单位；不重跑、不宣一般图或ISP完成。

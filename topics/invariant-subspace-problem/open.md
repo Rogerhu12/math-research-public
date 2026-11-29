@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-kappa-forward-C65-3875-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-general-Z-finite-image-3876-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；2+2 h0/k0整闭，全图h/k/H等单位保索引。新[κ正向FIRST完整返C65](notes/2026-11-29-nzero-kappa-forward-first-complete-original-C65-8542.md)：run46325362943/job141542781485，9.732148847s/0/RSS98160；全16源/14整列/26固定minor及真实分母3ordinary回乘完成，support幂0。新纯r C65 SHA0a719742只必要，去已付R132；47记录仅最终由有界wrapper回传，不猜未回字段。κ未闭、旧C41尾冻；续新正向覆盖及一般Z/(1,4)/D³4。
+1. rankH4余211/1⁴；已闭/单位保索引，κ新C65仅必要/C41冻。新[一般Z真分歧/奇异C5的有限位置像](results/R150-appendix-unit211-general-Z-simple-zero-ramification-singular-five-coordinate-proper-finite-position-cover.md)：h(Z,T) QQ整，活动/外部两完整射影关联遗漏已成Z−6 QQ2空纤维，proper概形像有限含厚度。常数底d未算，真支撑全A/斜率/残二次位置≤12d；不是权/尺度/临界长度。光滑C5及零根node粘合/(1,4)未被覆盖；接(1,4)真实单位顶点、D³4及新C65原来源。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
