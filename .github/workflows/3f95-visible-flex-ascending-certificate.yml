@@ -32,7 +32,7 @@ jobs:
           git diff --exit-code f2baebf2787adcc47a9191031b42c109897729ac HEAD -- README.md "$topic/README.md"
           git rev-parse HEAD HEAD:README.md "HEAD:$topic/README.md"
           mkdir "$RUNNER_TEMP/ascending-certificate-frozen"
-          git archive 1e752dc223a35c824db3e20ee2a301c4cfff66a1 "$topic" | tar -xC "$RUNNER_TEMP/ascending-certificate-frozen"
+          git archive 91a0aff99adc5b17fc1300d2a686e2c31faeafcb "$topic" | tar -xC "$RUNNER_TEMP/ascending-certificate-frozen"
       - name: Pull private main and check its current rules
         shell: bash
         env:
@@ -68,7 +68,6 @@ jobs:
           S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
           python -m py_compile "$S/3f95_r262_ascending_selected_replay.py" "$S/3f95_r262_ascending_child_directed.py"
           node "$S/3f95_short_arc_gentle_donor.cjs" gentle07 6144 960 128 "$RUNNER_TEMP/g07fine"
-          python -u "$S/3f95_short_r349_early_cuts.py" --work "$RUNNER_TEMP/nativecap" --out "$RUNNER_TEMP/early.json"
           node -e 'const fs=require("node:fs"),n=2048;fs.writeFileSync(process.argv[1],JSON.stringify(Array.from({length:n},(_,j)=>({pi:[2*j+1,6*n]}))))' "$RUNNER_TEMP/crown-angles.json"
           node "$S/3f95_r262_r351_point_frame.cjs" "$RUNNER_TEMP/crown-angles.json" "$RUNNER_TEMP/crown-frame.json"
       - name: Replay the single physical placement and actual 8/8 field on the frozen metric
@@ -76,7 +75,7 @@ jobs:
         run: |
           set -euo pipefail
           S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_r262_ascending_selected_replay.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --out "$RUNNER_TEMP/crown-selected"
+          python -u "$S/3f95_r262_ascending_selected_replay.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --out "$RUNNER_TEMP/crown-selected"
       - name: Verify continuous strict same-metric decrease and the whole toroidal geometry
         shell: bash
         run: |
