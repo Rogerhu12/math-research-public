@@ -231,3 +231,5 @@ results.md的R150前完整索引移至同层results-before-R150.md，保持<100K
 2026-11-29 12:33:22 UTC / Astra-exact-e6d12941-20261129 / R150-AROOT：真实解析腰族跨越真变型圆。完整负核解析strip>.0014，ordinary root strip .00056；同真实解延至r*+1.8e−7，raw C0<7.44e−5。点态signed Dini与完整角向majorant已付，长正侧BVP仍待。 完整证明逐条推送；总任务继续。
 
 2026-11-29 12:41:07 UTC / Astra-exact-e6d12941-20261129 / R150-TCFULL：收全46254962745/1三job终态，各256原缺格，merge实际7724/7724及原三个自然目标成功；whole输出/执行逐件SHA已对，已接受格0重算。按根#15移出旧自动worker的11可再生报告，完整源参数run/hash和历史输入身份保。SC真positive链/全core仍待。
+
+2026-11-29 12:43:28 UTC / Astra-exact-e6d12941-20261129 / R150-RULED：固定开握片、可见振幅及全reach的精确负曲率带。显式U=10^8全C²精确固定metric、完整周向period，D<4.000002、held>.3186、Hdiam≥1、全reach≥.13且含反射非同余；两条移动边界仍需真正同metric闭帽，非最终闭面。 完整证明逐条推送；继续全部剩余接口。

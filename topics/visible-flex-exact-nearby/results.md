@@ -75,3 +75,5 @@
 - [R150-AROOT：真实解析腰族跨越真变型圆](results/R150-nonlinear-analytic-waist-crosses-the-true-turning-circle.md)：完整负核解析strip>.0014，ordinary root strip .00056；同真实解延至r*+1.8e−7，raw C0<7.44e−5。点态signed Dini与完整角向majorant已付，长正侧BVP仍待。
 
 - [R150-TCFULL：原TC96全7724格及三目标完整](results/R150-supplement-complete-original-TC96-all7724-cell-residual-certificate.md)：46254962745/1仅补原768缺格，全部whole source身份和正确单位保留；SC真positive链仍未授。
+
+- [R150-RULED：固定开握片、可见振幅及全reach的精确负曲率带](results/R150-supplement-held-ruled-annulus-with-visible-travel-and-verified-reach.md)：显式U=10^8全C²精确固定metric、完整周向period，D<4.000002、held>.3186、Hdiam≥1、全reach≥.13且含反射非同余；两条移动边界仍需真正同metric闭帽，非最终闭面。

@@ -171,3 +171,5 @@ TRC/HFI局部、Laurent闭二形与有限angular-II旋转球面刚性仅封掉�
 **R150-C129**：全同解low/high/mean径向返回<.00545226，真实129传递距I<.005483、逆<1.00552；保所有high切口/根端/ordinary列，真正余body/外帽条件仍待。
 
 **R150-AROOT**：完整负核解析strip>.0014，ordinary root strip .00056；同真实解延至r*+1.8e−7，raw C0<7.44e−5。点态signed Dini与完整角向majorant已付，长正侧BVP仍待。
+
+**R150-RULED**：显式U=10^8全C²精确固定metric、完整周向period，D<4.000002、held>.3186、Hdiam≥1、全reach≥.13且含反射非同余；两条移动边界仍需真正同metric闭帽，非最终闭面。
