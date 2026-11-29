@@ -4,8 +4,8 @@
 
 ## 规矩和实际同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-11-29 22:41:06 UTC / f9fead8a648e1a4c852cd99bccc81aa711cea9ef**。
-私库最近实际终端 pull 为 **2026-11-29 22:41:08 UTC / 6a76851d602e37a65b0d1844be2ce32c60cb7703**；QUEUE 保持本会话进行中。上一实际推送 7da00a28b0d6c2acd08e7d20ff2482bb2f919318 / 22:23:36 UTC。
+公开最近成功的终端 pull／双 README 检查为 **2026-11-29 22:44:57 UTC / 5bf3513325363fbec0b912340ab09bec2eead8d9**。
+私库最近实际终端 pull 为 **2026-11-29 22:46:26 UTC / c29820853b23a7dfab5511b598d5b7ef808d73e8**；QUEUE 保持本会话进行中。上一实际推送 7da00a28b0d6c2acd08e7d20ff2482bb2f919318 / 22:23:36 UTC。
 已读根 README blob **99c5ad8d06e939e6cfbbab1afdeffa5463f15f18**、课题 **d0432faff569c8e9af7ed4809847e12880976c11**、私根 **1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a**。每次实际 pull 逐轮比三 README，有变只读差异立刻执行，至少每小时；迄今均无变化。部分克隆、终端推送、非快进立刻 pull --rebase 再推循环；当前本地执行环境不可用，使用公开 Actions 内的实际终端 publisher，API 暂存不冒充 pull。
 
 **22:27 起纠正旧 HANDOFF 的额外流程。** 根规矩12明确不要求逐字归档、候选冻结、独立审查或重跑；规矩15要求可复现输出只保脚本、参数、run 和哈希。旧页中“全源与两peer核完才能派”“每原子永不重算”“所有多代整包必须递归复原”“只有一个FIRST”“永不取消”等均不是用户或根规矩要求，停止作为前置。数学上保持同一 g 是完成标准，必须保留；已登记的数学结论直接引用，不重做。必要重建可在新公开 run 如实计费，不伪称旧值、旧费或零费。详见 notes/2026-11-29-stop-extra-audit-and-archive-prerequisites.md。H<10KB、open<30KB、Markdown<100KB、topic<200MB。此次普通提交删除44份可复现完整日志约20.21MB，保原run/源码/参数/哈希和历史提交。
