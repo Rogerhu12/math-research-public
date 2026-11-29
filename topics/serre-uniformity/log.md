@@ -40,7 +40,7 @@
 - 真F_n[3]未歧使潜在好有限惯性忠实模3而为好，潜在乘性二次符号也在惯性平凡；大p的±(q+1)与参考普通t冲突，排坏q不需先假n大素数。真好迹用Hasse提升后立方双射锁同横坐标，得到原[n]G=±G。
 - root逐项手核四行二倍分子/分母、末非零三挠和前一项非三挠，准确阶12/12/24/48。r=p的p≡5mod6只容负号，故四域充分大p≡5mod12整支关闭；67/163更须负一mod24/48。r≠p限制的是r；原fine模六ε=−1实际回到+G，不能再凭−1扭迹号删剩余类。全文纸面，无数学程序。
 - R1392已API推402a62f3338e839e1d5a25f9c92e214c8b40cef2，父/两README已核114c6f4e1bcab7398bc487d174c17e154f2f4f0e（15:19:40Z），首次租约更新成功。O1继续真实核维上界，global续原∞周期与I/pI；绝对主目标和其余分支不变为已解。
-- 本push规则：2026-11-29T15:27:53Z读取main d5fff1e4cce1d73868de38716eb1e96b3bf2ad46，与前次已核版无本课题/两README差异；根规8小文本API，force=false且expected_sha租约，冲突立即读新头重建；主目标OPEN。
+- 本push规则：2026-11-29T15:27:53Z读取main d5fff1e4cce1d73868de38716eb1e96b3bf2ad46，与前次已核版无本课题/两README差异；根规8小文本API，force=false且expected_sha租约，首ref UNKNOWN后立即核新头，确认仅他课题变化、本课题未发布，重建重试；主目标OPEN。
 
 ### 2026-11-29 — Astra-serre-24b8836b-20261126：R1394 原raising的完整∞周期行
 
@@ -97,3 +97,11 @@
 - root核全部无穷嵌入的系数高O(t²logp)及逐位最大值评价高O(p²+t²logp)，未多乘项数。每个q的实际Teich向量属同D_Λ，Hensel整尾给vF(P)≥te_q，乘积公式对整线合计后优化t；零向量O(p)单扣。本原质量迫≫p/√logp真线及q，仍无相反上界。
 - R1399已API推18bdfd7f33e5d460add548b40e2db90ff725c066，父/两README核495bba1f8d819b58eee355334c9752bab08c74c0。H/open逐字归档后缩短旧入口，未撤任何域/相位/一般指数门；R1401实际Wronskian根号界继续核。全文纸面，无数学程序。
 - 本push规则：2026-11-29 16:30:47 UTC读取main 55859872a343702d2ced42756a6d0d7cb8fed526，与前次已核版无本课题/两README差异；根规8小文本API，force=false且expected_sha租约，冲突立即读新头重建；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1401 原两点接触的平方根界
+
+- root全文纸核f1c02767ab7e060e6e8023538d2e5f718cd82701：原F的精确一阶式给同一固定E₀上dτ=du/t，τ唯一p极；原R在两±点接触阶s=p−1−3d，Y全极度6(N−d)+2含x1分歧纤维及∞。全部仍是R1305同一d。
+- 两组τ^i/τ^iY在两个点分别减/加τ^(i+1)，真实指数0…ℓ和s…s+ℓ−1都<p且互异；普通降阶乘Vandermonde单位，故Wronskian非零且两点恰ℓ(s−ℓ−1)阶。不援引特征零线性无关判据。
+- 各点dτ正则只容负pth项，局部D常数消极给两块三角列变换det1；同导子的W(gf_i)=g^L W(f_i)逐行Leibniz精确，故只付Y的L倍真实极预算。全零极比较及最佳ℓ给floor平方不等式，整理9(d+1)²≤2p+3；d0单列，仍未以次线性替代d≤1。
+- R1400已API推8d7b3ac1816bf12c5ca8182456a9c97c8dab3532，父/两README核55859872a343702d2ced42756a6d0d7cb8fed526（16:30:47Z），首租约成功。global正检查新的p−O(√p)最高导阶能否接原全Hecke约束，O1继续额外原输入；不重复旧窗口。
+- 本push规则：2026-11-29 16:33:22 UTC读取main a529ba19ba847b4427865d5ebae0ab3c58da37c4，与前次已核版无本课题/两README差异；根规8小文本API，force=false且expected_sha租约，冲突立即读新头重建；主目标OPEN。

@@ -44,7 +44,7 @@ R1241/47/48/51/78/86的原完整carry、双极、二三挠留数和非对角自�
 
 R1301/03的原Dixon整谱、中央共振、三次靶/常Wronskian及Padé双Hankel精确门沿两原文/前态；整靶单位不代原q_N(0),q_N′(0)。
 
-[R1305](results/R1305-original-all-order-Fourier-Pade-Dixon-defect-and-first-coefficient.md)：d=ord₀H_p=ord₀q_N=ord₀r_N，全部首项尺度/最高D阶沿文；原⌊N/2⌋界已由R1399改进至⌊(N+1)/3⌋，仍须排d≥2。
+[R1305](results/R1305-original-all-order-Fourier-Pade-Dixon-defect-and-first-coefficient.md)：d=ord₀H_p=ord₀q_N=ord₀r_N，全部首项尺度/最高D阶沿文；原线性界已由R1401改进至9(d+1)²≤2p+3，仍须排d≥2。
 
 R1308/09/13：原完整Fourier/Dixon矩阵、cosquare简单谱及两个指定Pfaffian、三标记和六全Cartier行沿原文/前态。首主子式/全谱单位不代中行头两项；原三标记未假S₃稳定。
 
@@ -81,7 +81,9 @@ R1385原Ψ群A_p、∞惯性C_p⋊C_m/下跳m+1，全部p条E[3]仅diag；原π^
 
 [R1398](results/R1398-original-Lang-projections-Fermat-polynomials-and-terminal-derivatives.md)：原三投影全部降到β³−α³=2v，两个非平凡f_j=C_vα^(3k)I_j(β/α)为显式截断Beta多项式；两真±Q的阶3−j/j和γ相位全部单位。原h=p−2−3d下D^(h−1)f₁=−(c*/δ)β^p、f₂=−(c*/δ)α^p，D^h两者零；这是同一原d的确切末值。规范I_j′和一阶源已付，仍须d≤1，不由端点一/二阶零推最高导阶。
 
-[R1399](results/R1399-original-Pade-two-residues-and-uniform-defect-bound.md)：原d统一改进为d≤⌊(N+1)/3⌋；d≥1时既约分母次数T≥(2N−1)/3。原B′=G/q³与wBdt=−3d(uR)/2在每个普通单极给两独立留数，迫Z=V−H于两提升皆零；x0两端真双极、E重根/分母重极/x1分歧/∞二阶零完整计数，得T≤1+2degE、degE=2T−N。未付d≤1，继续更高约束。
+R1399原两留数给d≤⌊(N+1)/3⌋、d≥1时3T≥2N−1，全部原函数/重根预算见[原文](results/R1399-original-Pade-two-residues-and-uniform-defect-bound.md)及逐字前态；现由下述R1401真次线性界进一步加强。
+
+[R1401](results/R1401-original-elliptic-Wronskian-and-square-root-defect-bound.md)：原d满足floor((3d+1)²/4)≤3(N−d)+1，故9(d+1)²≤2p+3、d=O(√p)。同一E₀的dτ=du/t、Y=uP/Q在P±各有s=p−1−3d接触；两组τ^i/τ^iY的普通Wronskian由真实两段指数Vandermonde非零。每点仅用D常数pth主部消τ极，全Y极度6(N−d)+2给ℓ(3d+1−ℓ)≤3(N−d)+1；原最高D阶≥p+1−√(2p+3)。仍未全排d≥2。
 
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 

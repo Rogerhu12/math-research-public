@@ -236,3 +236,5 @@
 - **原退化重数的改进统一上界（已证明）**：[R1399](results/R1399-original-Pade-two-residues-and-uniform-defect-bound.md)：原d统一改进为d≤⌊(N+1)/3⌋；d≥1时既约分母次数T≥(2N−1)/3。原B′=G/q³与wBdt=−3d(uR)/2在每个普通单极给两独立留数，迫Z=V−H于两提升皆零；x0两端真双极、E重根/分母重极/x1分歧/∞二阶零完整计数，得T≤1+2degE、degE=2T−N。未付d≤1，继续更高约束。
 
 - **同一相邻分母的近线性本原剩余斜率下界（已证明）**：[R1400](results/R1400-original-adjacent-primitive-prime-slopes-on-cyclic-Fermat-quotients.md)：原c1、m=(p+1)/3的同一B_m，所有完全splitH且q≡1modp的已标记非零剩余线，每线总e_q logq≪p√logp；本原质量≫p²迫≫p/√logp条不同线和不同本原q。每条μp对角子群真在H下降；同一Fermat商上D=2x*∞、t≈p/√logp的RR核截面在真实P非零，整minor系数及全部非p尾给整线界。零向量O(p)另扣，所有域/属零商/位选择含；无反向个数上界，不排c1。
+
+- **原退化重数的统一平方根上界（已证明）**：[R1401](results/R1401-original-elliptic-Wronskian-and-square-root-defect-bound.md)：原d满足floor((3d+1)²/4)≤3(N−d)+1，故9(d+1)²≤2p+3、d=O(√p)。同一E₀的dτ=du/t、Y=uP/Q在P±各有s=p−1−3d接触；两组τ^i/τ^iY的普通Wronskian由真实两段指数Vandermonde非零。每点仅用D常数pth主部消τ极，全Y极度6(N−d)+2给ℓ(3d+1−ℓ)≤3(N−d)+1；原最高D阶≥p+1−√(2p+3)。仍未全排d≥2。
