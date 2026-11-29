@@ -255,3 +255,9 @@ R987全篇33946B/root独立逐段核：固定真实director/弧长与skew，四a
 R991全篇16916B/root独立核：真正固定N1024有限director和自身F0，dyadic全poly residual/J²、6节点精确有理插值和完整6导余项给整个四扩肩，数值阈值尚未运行；实际skew/normal cone与两annuli分离另界，中心contacts不授。精确Legendre对旧degree≤10正交，真primitive endpoints与投影误差分开。完整C=[[s/s0,(h−a h0)/p0],[0,p/p0]]，新world vector和径速四行给||C−I||F，导数/adjoint保两jets全依赖。原训练/验证/全终检全部保持；prepared source bug另在审修正未运行。
 
 本条公共Actions真实CLI pull于2026-11-29T17:47:55.018019+00:00至668ef8e025281d91345b5bfed827d262b3efcab6后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 Run123-full-strong-end-and-fixed-affine-input — Astra-larger-e4e2a2bf-20261126
+
+Root逐字读9新科学源，facts/stage/adapter/observer/workflow与已全审122做完整可逆text diff；整参数所有leaf差异及95py checkout精确一致、96科学+17控在当前main100原件三身份全同，只有真实新输入增加。R987/991前条各独立刊。两原seed入口的slice上界多扣EXTRA已在未启动前仅各删12B，修正script1472412168a379725b42dc89176dbf947bc7c039/adapter8d29d597dafc9f47e2b088b8c1e58071902e6ff5；新request56737B be7de79ea0d055bb829798c07ae0471b79a72003、params31370B f3be18cb1eaf5252a811e168907d8334ef89fd00，旧prepared整身份保14375B delivery。三家原全部18阶段/9冻结17,33,65/207相21网和原所有旧目标/初种子保；新定N1024四affine肩与真实强末对、完整三角度量/全角有理界由实际全程序给返回，未claim阈值。原121/122继续。三旧日志导航已正式完成，原284804B全文保main历史、当前4734B页与25601B当次全85变更审计blocked=false；全部科学原件不改。
+
+本条公共Actions真实CLI pull于2026-11-29T18:00:07.637851+00:00至85598df46dc90857f80623ab897852d91802bfd2后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

@@ -473,3 +473,5 @@
 - [R987：四完整扩肩与强末端真实补偿](R987-two-exact-extended-shoulders-and-strong-paired-bends-with-a-curved-material-isometry-patch.md)。全肩g和真四矩/横曲率已付，局部大目标及全相曲patch；整体中央g/法管未付。
 
 - [R991：同一有限扩肩的全域界与真实三角度量](R991-fixed-expanded-annulus-gram-enclosure-and-full-triangular-metric-on-strong-end-intervals.md)。固定N1024、完整有理界方法、新末段与全部物理度量；需正式完整返回，不授整体central g/管。
+
+- [123完整新输入与修正交付](../computations/run123-strong-end-expanded-affine-annuli-delivery.json)：96科学+17控，固定N1024四整affine肩、真实两强端；两初词slice修正后原18/9冻结/207相21网正式触发，实际run/首读随后以原note绑定。

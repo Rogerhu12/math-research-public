@@ -101,26 +101,20 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 
 ## 7. 当前完整域方向与真实后缀
 
-§1–6逐字保持。[本次整理前完整open](https://github.com/Rogerhu12/math-research-public/blob/2dd29a2e02181003316f20738da35495c0e597b5/topics/visible-flex-larger-amplitude/open.md)、[同头H](https://github.com/Rogerhu12/math-research-public/blob/2dd29a2e02181003316f20738da35495c0e597b5/topics/visible-flex-larger-amplitude/HANDOFF.md)、[最新索引](results/INDEX-after-R874.md)与[旧索引](results/INDEX-after-R770.md)保全部既往结论、源参/run/预算、已返/失败/未知和恢复责任。本节只导航；当前原runner读取责任及真实note见HANDOFF，未登记成功不补造。
+§1–6原文及70/73既有恢复责任保留。R893–991的完整原稿、各旧prepared输入、精确阻碍范围与所有实际未返/失败责任见[本次前完整open](https://github.com/Rogerhu12/math-research-public/blob/b3ccf1ce35edc1b24df1ed1440098b9609f5886c/topics/visible-flex-larger-amplitude/open.md)、[同头H](https://github.com/Rogerhu12/math-research-public/blob/b3ccf1ce35edc1b24df1ed1440098b9609f5886c/topics/visible-flex-larger-amplitude/HANDOFF.md)与[当前索引](results/INDEX-after-R874.md)；不得重做已登记结论或把局部/有限结果算全题完成。
 
-- 119于17:28:32Z官方cancelled，8/18 complete（00–07各11相），余08–17/9冻结/207终相21网及child2813退出未知，原完整终态另保；115于16:24:51Z官方cancelled、15/18阶段已返但15–17及9冻结/207相21网和child退出未知；112已官方cancelled，原未返后缀仍保持未知；100/102/104/107/110各官方cancelled、真实阶段与退出未知已独立入终态附注。局部满秩、端矩/闭合和谱导数不替全g，R929平面界不迁移；属性错位/缓存自环不授几何证书。 R950已付两真直段零矩自由、全moving接缝和真实三标签必要界；局部独立不替全角/全相metric。 120唯一正式源fdfce2f0b9325a6da2f94f94c87fd903388b6c52、run46272412520/1，short/middle/long jobs141376043751/141376043765/141376043550，coordinator3744/3027/3163，原三粗种子PIDs3800–3802/3089–3091/3198–3200；72/72实际源投影fe85d20ac2ae059a8a2d11410ad5852f05f700551b7348572c79c0dcf6d73abf一致。三家各一job、同20254B参数和18阶段/17,33,65冻结/207相21网；截至15:16:49Z三家原9粗阶段全返，6complete/3零optional复杂步训练错误，各独立验证11相；原9粗PID均exit0，三家分别按原规则选02/05/08的87683种子进入原续接，末9冻结/207相21网继续，不改源预算。
-- 100官方cancelled、36阶段全返但末414相42网未返/子退出未知，完整Gram仍大。116修复success、原18/9冻结/207相21带家名整网齐，三家whole Gram3.13293/4.70014/3.41090，曲率/法弦也失败；原0阶段错误另保。所有旧77–98/108/109终态及70/73恢复责任见完整历史，不以未返补成功。
-- 118真实四实体×三级60报告84整网、完整13图/两rim六jet/全g0/SE3周期/法向对/whole held继续。R945/949只付新g比较闭像、负肩局部全g和十二完整径向扇区；余角缝和宏观全g仍欠。
-- R946真闭Bishop比较付厚度/握/held及两Gram；R947返回长度与旧盘容长冲突、新10.80返回要重付全g和全闭几何；R948原指定帽精确强迫经线不闭。R928/933/938/944等各原精确障碍不授1e−6统一正底；所有prepared肩/球面及真实材料图余款照原完整索引。
-- 36删除已拒并取消，Run46/48/49整组不动；仅明确终态JSON原位去外空白，精确数值词/全部字段/原路径保，活请求/输入/父/唯一状态保。
+120/121/122原正式run仍按原三家18阶段、9冻结17/33/65、207相21网运行；source/run/job/PID、每次真pull及源投影保H/原note。119已17:28:32Z官方cancelled，00–07八个完整粗阶段全Gram失败，余08–17/9冻结/207相21网和PID2813退出未知，原[完整终态](notes/2026-11-29-run119-symmetric-turn-extrema-official-terminal.json)保持。其它100/102/104/107/110/112/115 cancelled与116修复全返但全g/II/法弦失败均保原终态，不把缺报补成功。
 
-持续付一个固定g的闭连通C²嵌入、全t强C²、完整相对算子≤1e−6和同输入空间/频率/t真精化，整D、开握及whole held各≥.2D、含反射δE>0、全t reach≥.03D同时成立，再提高三比例。全部未满足前继续，raw留runner、完整源参/run/整身份保。
+123完整R987/R991新源参本条正式ordinary main推送触发：96科学输入（95Python+31370B唯一参数）、17控制、三家各3真粗种子选本家原score胜者再原1/2/3层、总18/9冻结/207相21网。真实四affine肩、固定N1024、两强末端补偿/四物理三角残差，所有旧全g/II/法弦/整网仍留；已修两处重复EXTRA初种子slice，旧prepared身份保delivery。实际run/PID/首读和96源绑定以即将出现的官方run/各原note补记；未返不称成功。各level原数值预算不缩；完整中央g和全像tube/embedding仍独立未付。
 
-## 8. R955–974 后的当前完整问题
+118原四实体×三级60报告84整网继续；理想R945/949比较几何与局部严格负肩/十二径向扇区不能推给其有限程序。正查实际初相Cartesian表示/解析g*及巨大II来源，修复须真位置导数和原独立目标，不能用初场自身相减掩盖几何失败。原全部未返和原输入继续保。
 
-R955–984的完整推导、所有已排输入与仍待条件保[本次前全文](https://github.com/Rogerhu12/math-research-public/blob/c6332d10a01c797352958abf1d5cc521a3a1d4c3/topics/visible-flex-larger-amplitude/open.md)和[原稿索引](results/INDEX-after-R874.md)，不重做。R975在一个固定正ε初g上支付uu/su，R977/981支付三Gram coframe与三Cartesian周期，尚欠torsion临界连续族/placement；R983支付整cut period×width三Gram和3真rim投影，未闭合。R985用真实六变量Volterra系统把闭合完整写为两条一维返回函数A(x)、B(σ)，并在真实双层torus的同一固定初g上精确支付全部上端SE3姿态及一个独立整角投影；剩两函数仍Oε5未零，不能把cut immersion说成闭面。
+## 8. 解析方向的实际剩余条件
 
-宏观球面R966后，R978/980同场支付底/端/整S1中央带、真实两equator正宽及reach>.05、D0<1.50、held>.300、握>.42和δE；整像面积亏迫余处Gram>.0027。R982更换真实上面并使整面积相同，但高频补面积子族坏reach；仍须同场全三Gram和厚度。有限正宽、有限阶和孤立角片不替全肩/全相。
+R975两真Gram非线性exact、R977/981三Gram coframe+三周期exact/action仍欠非平凡临界连续族及placement。R983/985在整个cut period×width有3Gram exact，下collar固定、上端SE3和1整角投影已付，但两一维返回函数A(x)、B(σ)仍Oε5未零。R989对指定镜面e的全部连续matched-rim小ε支证明整held Oε；足小ε必失宏观，η仅C√(ε²+η)，未量化1e−6底。须用有有限真实弧长余量/自由端的新固定g，不可把缩ε冒同输入精化。
 
-计算120/121/122的实际源/run/job/PID及逐源identity见H、原note；各原18阶段/9冻结17,33,65/207相21网继续。121正式79输入、122正式87输入；零optional复导仅经真实基域续接，122八raw行仅六维势，完整源/预算冻结不改。四锚cov正确floor121为1.9875e−8、122为1.59e−8，119/120旧大解析字段不授证明。R979/984局部rank12/open-angle smooth-word ODE不授原大差值/整角全相/固定Fourier解。所有未返和70/73既有恢复责任保原全文；继续下一个实际全域问题。
+R966后的R978/980在同一强C2闭宏观场付底/端/完整S1带/两equator正宽及厚度、握/held/E3；余真实面积亏迫Gram>.0027。R982换上面且整面积exact，但高频补面积子族坏reach。后续必须同一实体付完整三Gram、全厚度及全部宏观比，局部有限阶不能替整个肩。R928/933/938/944/947/948等只排其明确输入，不推一般允许的曲面或固定1e−6下界。
 
-R989：对R985指定镜面横向e，四独立mean-zero真实rim函数、first-exit和全径向路径长椭球给全部连续matched-rim精确分支pose Oε²、整held Oε。因此足小ε输入不能达.2D，即使两返回全解也不够。η近似仅C√(ε²+η)，无1e−6统一排除；后续换有有限真实径向弧长余量及自由end结构的新固定g，不能只继续缩ε。
+R987连续精确donor付四整扩肩g与其union reach>.1815；真实两末对全4矩/6/7长度/横曲率<1/.17/cov>8.4e−9。自适应有限profile的5k rank只给开角mark任意目标，另全相曲正面积patch与held>1.035子族仍欠余central g/全像法管/E3。R991固定有限N1024全肩有理界须实际计算决定阈值，固定12全局轮廓不自动继承适应marks的rank。R979/984局部rank/open-angle ODE不授整角全相或原有限Fourier精确解。
 
-R987新固定连续donor付四完整affine扩肩全g/其联合reach>.1815/D0<5.057，强末端对正交能量及两长度真补偿保全部4moments、每末长>6/7和横曲率<1/.17、cov>8.4e−9。自适应有限profile在标记处真实5k rank可局部命中任意初g目标；另有曲正面积patch跨完整宏相三Gram exact和whole held>1.035的子族。两者都未付整个中央、全像embedding/reach/E3；固定数值全局12轮廓不自动继承自适应5k rank。
-
-R991将新数值输入的director固定N=1024，不换初g；真实quartic速度/同分段dyadic latitude有理六点加六导余项给四整肩全角全相relative-Gram界，待实际返回决定是否≤1e−6。24维末profile真积分正交与6/7长度独立保；完整三角C含a=s/s0，4个物理残差范数=||C−I||F、原signed全Gram/II/弦与五材料行全留。123完整预算待审后实际启动，不能用连续理想肩证书代替有限实现。
+仅明确终态JSON可原位去字符串外空白，精确全部数词/字段/顺序/路径保；活请求/父/唯一状态不退，36删除已拒取消、Run46/48/49整组及旧R48对不动。三个旧历史日志的全文仍在原公共main历史，当前原路径导航和提交当次引用审计已实回；不改任何科学源/证明/数据。全部README标准完成前继续下一实际全域问题。
