@@ -184,13 +184,21 @@ def main():
     for name,ts,us in sets:
         compare[name]=[B.fixed_observer(port,sp,q,ts,us,frozen,.115) for sp,q in candidates]
     seams=B.actual_seams(port,y,fine,u)
-    passed=all(z[2]["gram"]<z[0]["gram"] and z[0]["monitor_violation"]==0 and z[2]["monitor_violation"]==0
-               for z in compare.values())
+    def decreases_from(index):
+        return all(z[2]["gram"]<z[index]["gram"] and max(z[index]["monitor_violation"],z[2]["monitor_violation"])==0
+                   for z in compare.values())
+    seed_index=1 if seed is x0 else 0
+    original_decrease=decreases_from(0)
+    seed_decrease=decreases_from(seed_index)
+    passed=original_decrease and seed_decrease
     result=dict(donor=source.original.payload_sha,original_parent=historical,kind=o.kind,
                 target=frozen.identity,target_packet=sha(packet),parent=sha(sf),parent_coefficient=design.arrsha(x),
                 state48=r0["field_sha"],coefficient48=r0["coefficient_sha"],child=row["field_sha"],
                 child_coefficient=row["coefficient_sha"],locked_shape=shape.tolist(),space=fine,
-                comparison=compare,seams=seams,all_five_geometry_and_decrease=passed)
+                comparison=compare,seams=seams,embedded_parent_index=seed_index,
+                five_grids_decreased_from_original_48=original_decrease,
+                five_grids_decreased_from_embedded_parent=seed_decrease,
+                all_five_geometry_and_decrease=passed)
     path=o.out/"actual-torus-spectral-96.json";path.write_bytes(B.canonical(result)+b"\n")
     B.emit("actual_toroidal_spectral_same_target_96",receipt=sha(path),**result)
     if not passed:raise ArithmeticError("The 96 candidate failed an actual matched geometry or descent comparison")
