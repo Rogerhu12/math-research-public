@@ -219,3 +219,7 @@
 ## R915 — 改变整平台初g的全曲长臂与四真肩
 
 [完整证明](R915-strictly-concave-long-arms-through-the-former-cap-ruling-window-and-four-complete-transverse-transfers.md)，13502B/Git68701ddf025e7fdbba778073432db64eaeba838d。固定.08→.16原角横跨4.5真宽，ψ=1.16；所有弯帽支撑在真实E_L逆像，原R914开flat条件消除，非可解保证。D0<32.78，初/参考及指定帽中央r1、whole shot held>6.89/握>18/全E3非同余与全斜经同g和2jet已付；另两Gram/实际全肩法管欠付。R918另就该新g的真实右刚肩给精确弦矛盾，113仍prepared未运行；后继改变实际帽出口，不转用旧反证。
+
+## Run105自然末态 — 全原预算与不同有限初度量
+
+[完整末态](../notes/2026-11-29-run105-natural-polynomial-core-and-whole-torus-terminal-conclusions.json)，40667B/Gite51925e2425df1697d95bea930224f30fc1a248f。官方run46235375156/1/job141260114627 success07:39:10Z，科学2748 exit0；18stage7成11错、三末整网0/7/5，全部未齐69真几何相，未发布的精确相数留null。中长整g4.97116/5.19814、曲率23.1189/12.6034及逆normal弦13.6311/10.0633失败。原112/160/240/352 core是四个实际有限donor/各自F0，误差7.9497e−7至4.9963e−9；352末整sheet另测3.7315e−9。core连续r≥.181818只限两sheet。完整原源参/run/所有末网与stdout/receipt/summary整身份保，不把端矩69相替成完整几何69相。
