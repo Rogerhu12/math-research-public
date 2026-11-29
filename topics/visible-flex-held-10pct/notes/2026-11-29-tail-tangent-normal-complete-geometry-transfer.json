@@ -1,0 +1,106 @@
+{
+  "schema": "complete-C2-tangent-normal-geometry-transfer-preparation-and-actual-algebra-v1",
+  "status": "conditional_theorem_proved_and_new_exact_point_jet_algebra_returned",
+  "utc": "2026-11-29T02:25:02.139105+00:00",
+  "note": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-29-tail-tangent-normal-complete-geometry-transfer.md",
+    "sha256": "1e146d7e2d99f642c31a73b511c3387954fbbec112b7b4e5b012632029be4848",
+    "bytes": 11333
+  },
+  "sources": {
+    "transfer": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/tangent_normal_geometry_transfer.py",
+      "sha256": "ea9f0a837fd90478df838d9401614c11fc4214f3d05d0eeaccff7a149f8fb92b",
+      "bytes": 8388
+    },
+    "checker": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/check_tangent_normal_geometry_transfer.py",
+      "sha256": "c40e791508ef86e45d51e5fff48e0783b31c8fe7c9dbc9b0cbcbabbef6dd2e4c",
+      "bytes": 5442
+    }
+  },
+  "original_dependencies": {
+    "R99_algebra": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/linear_time_geometry_transfer.py",
+      "sha256": "b8e2f64f0a09d2d0629b98e9d8350d160807474919f17350f8b54933949607b5",
+      "bytes": 8808
+    },
+    "directed_roots": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/rational_time_jet_bounds.py",
+      "sha256": "2fe82629e52bc916e2624403b111ca021290c8f57aa55791b9a2ff8511b3e3af",
+      "bytes": 11805
+    },
+    "R99": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/results/R99-linear-time-complete-embedding-curvature-and-reach.md",
+      "sha256": "5fe62914e12e5841287a2865edf7068db16543a0f765d3d9e1e42dbdc99dafa0",
+      "bytes": 10937
+    },
+    "R98": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/results/R98-linear-time-refinement-complete-c2-and-relative-metric.md",
+      "sha256": "9f016a26c6da94d3fe0bbc01f099d66e73c54a0735a16d0ff91faa55d6948d8e",
+      "bytes": 18235
+    },
+    "R23": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/results/R23-shared-jets-closed-c2-geometry.md",
+      "sha256": "0c1bfd7dd2d22f3c06f1aa420a288e2a0d4dd9ef1c9ee14985bc8b2c09aed6e7",
+      "bytes": 14823
+    }
+  },
+  "actual_execution": {
+    "report": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/tangent-normal-geometry-check-20261129-b/execution.json",
+      "sha256": "36690b710c41743b1cc517ba0acc88612362ab2e7bf57d969a2ac2f96ce96790",
+      "bytes": 2038
+    },
+    "algebra_report": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/tangent-normal-geometry-check-20261129-b/algebra.json",
+      "sha256": "c87c3905b0ff5ac51a58c51c59987bb9c9357fd257eb4a7aa615cb1dffd5c7aa",
+      "bytes": 1976
+    },
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/check_tangent_normal_geometry_transfer.py",
+      "--out",
+      "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/tangent-normal-geometry-check-20261129-b/algebra.json"
+    ],
+    "returncode": 0,
+    "wall_seconds": 0.14606174499931512,
+    "kernel_joined_child_maxRSS_KiB": 11520,
+    "in_memory_compile_count_before_execution": 2,
+    "new_check_count": 14,
+    "executed_transfer_source": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/tangent-normal-geometry-check-20261129-b/executed-transfer-before-docstring-correction.py",
+      "sha256": "ceab6b64e9eb52c4b607a1944736366444f38f341363544fe6499b58b256f5e6",
+      "bytes": 8386
+    }
+  },
+  "historical_first_compile_failure": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/tangent-normal-geometry-check-20261129-a/first-compile-failure.json",
+    "sha256": "eceb9fa91e1b2ac95f92f08e8e3e62c58300f8fff4bea4ed99353183c0772966",
+    "bytes": 980
+  },
+  "subsequent_documentation_only_correction": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/tangent-normal-geometry-check-20261129-b/documentation-correction.json",
+    "sha256": "92ec821d66d8962a49e3b5f943cd190a67d2643291e4784e3e93d560d38bab09",
+    "bytes": 909
+  },
+  "mathematical_scope": {
+    "full_closed_C2_common_atlas_required": true,
+    "complete_same_fixed_metric_required": true,
+    "full_coordinate_Hessian_required": true,
+    "normal_tangent_component_bound": "mu",
+    "support_lower": "sigma*sqrt(1-mu^2)-sqrt(R^2-sigma^2)*mu-e0",
+    "curvature_upper": "(K+(mu*B2+b2)/(1-eta))/(1-mu)^2",
+    "complete_homotopy_range": "0<=u<=1",
+    "R23_global_embedding_reach_hypotheses_preserved": true,
+    "monotone_exact_rational_cosine_lower_implemented": true,
+    "original_R98_error_conversion_metric_formula_and_search_code_objects_preserved": true,
+    "actual_new_complete_field_accepted": false,
+    "actual_field_constants_spatial_pair_or_time_grid_certified": false,
+    "actual_field_core_native_J_BVP_or_audit_called": false,
+    "old_R99_fixture_suite_repeated": false,
+    "old_collectors_modified": false,
+    "finite_GL_supplied_jets_promoted_to_position_derivatives": false
+  },
+  "scientific_arrays_in_repository_receipt": false
+}

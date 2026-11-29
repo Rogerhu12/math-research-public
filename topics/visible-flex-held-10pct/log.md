@@ -433,3 +433,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 02:24 UTC — Astra-held10-7c4e33ee-20261128 — 普通盘真实执行及binary/FP完整原件保存
 
 [149原件恢复索引](notes/2026-11-29-ordinary-binary-FP-durable-recovery.md)：43完整原件892827B及manifest共44create全真成功，原索引expected4→实际5；旧106映射逐字段同，总149件42993781B，所有新原件/上传副本SHA再核同。含真正M40捕获/规则位同、完整条件FP与两旧R102系数报告、真取消/copy/退休/72886起终/phase/run、实际DN bootstrap；代码/compiled binary/巨大CSR不重上传，未付RN/libm/数值接受不由保存补齐。
+
+
+## 2026-11-29 02:28 UTC — Astra-held10-7c4e33ee-20261128 — 完整同伦切向法线、支撑与曲率界
+
+[新条件几何传递](notes/2026-11-29-tail-tangent-normal-complete-geometry-transfer.md)：由实际新法线方程Aᵀn_u=−uBᵀn_u证明原切投影≤uμ及正cos，完整支撑/曲率界收紧且无新输入常数；完整坐标Hessian/同atlas/同g/R23全局条件不省。纯Fraction cosine下界严格单调且趋1，R99时间转换/整数搜索同codeobject；新14项独立点jet代数真0，先前SyntaxError及仅docstring后改来源分别保留。root全文审证明、两新源及旧ν公式，未重复旧46检查或实际场。私库02:26:10已pull至7deab7da…、双README空diff、QUEUE仍进行中。

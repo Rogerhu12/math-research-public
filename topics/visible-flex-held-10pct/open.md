@@ -140,6 +140,8 @@
 
 ## 4. 完整闭面与全时比例
 
+[完整同伦切向法线收紧](notes/2026-11-29-tail-tangent-normal-complete-geometry-transfer.md)已证明并有新独立有理点jet核验；须真实同源全域常数，不能由条件证明或点jet冒完整场。原全部R23/同g/公共两jet/坐标Hessian与reach/metric门不变，原R99保持历史。
+
 真实未标记图须支付D0≤2.68、|κ|≤12.3、X·n≥.087等所用预算（或直接给更好实际界）。R54/R67在这些前提下的短中央柱/横向准确圆弧H/固定全谐波帽已给held>.1D、H径>.2D、reach>.03D和δE>0的结构，不重证它们，重点构造实际输入。
 
 [R78](results/R78-lambda064-complete-prefix-third-activity-moment.md)已付同一 λ=.064/M40/mean1936 前缀1035格的三阶活动矩，严格 `1571879/10^7 < A3p < 1572603/10^7`；两种短柱系数已给。该场尾/cut、最终柱长及整闭图 Euclidean 下界仍欠，不能混入 λ=.002 尾数值。
