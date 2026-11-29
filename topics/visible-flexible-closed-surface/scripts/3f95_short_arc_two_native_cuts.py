@@ -173,7 +173,8 @@ def main():
     o.out.mkdir(parents=True,exist_ok=False)
     proj.emit("five_native_start",warm=sha(rec[0]),old_target=oldtarget,coefficients=design.arrsha(x),physical=v,
         cap=sha(o.cap_box),deep=deep,four_checked=checks,fifth_checked=source_test)
-    for new in (sp,) if sp==(48,22) else (sp,(48,22)):
+    levels=(sp,) if sp==(48,22) else (sp,(48,22))
+    for new in levels:
         if sp!=new:x=design.transfer(x,sp,new)
         level=Level(family,phase,box,new,common,o.out/("design-%d"%new[0]))
         x,v,row=level.run(x,v,o.design_steps,o.top);sp=new
@@ -185,11 +186,15 @@ def main():
     proj.metric_id=lambda *a:proj.identity(dict(core=old_id(*a),donor_sha=ports.payload_sha,incoming=s0,
         registration=phase,complete_germ=metric.DEFINITION,source_sha=sha(Path(__file__)),
         incoming_source=sha(HERE/"3f95_short_arc_incoming_cut.py"),cap_certificate=sha(o.cap_box),
+        germ_source=sha(HERE/"3f95_short_r349_c2_metric.py"),gentle_source=sha(HERE/"3f95_short_arc_gentle_r349.py"),
         actual_receiver=ports.raw.src.source_identity if deep else sha(o.data)))
     frozen=(sp,x.copy());tid=proj.metric_id(ports,*frozen,"frozen")
     g=design.target_frozen(ports,d,common[0],*frozen)
     packet=design.save_field(o.out,"five-fixed-metric",x=x,space=sp,physical=d,incoming=s0,
-        donor=ports.payload_sha,rotation=phase,target_sha=tid,t=common[0],g=g)
+        donor=ports.payload_sha,rotation=phase,target_sha=tid,t=common[0],g=g,
+        cap_certificate=sha(o.cap_box),receiver_endpoint_sha=sha(o.endpoint_cache) if deep else "",
+        receiver_endpoint_report_sha=sha(o.endpoint_report) if deep else "",
+        source_sha=sha(Path(__file__)),incoming_source=sha(HERE/"3f95_short_arc_incoming_cut.py"))
     proj.emit("five_native_freeze",target=tid,packet=packet["sha"],incoming=s0,physical=d,
         common_metric=design.arrsha(g),cap_certificate=sha(o.cap_box),predecessor=row["field_sha"])
     for n in ((48,22),(96,30)):
