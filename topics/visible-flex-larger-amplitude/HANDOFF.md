@@ -44,5 +44,5 @@ root于2026-11-29 00:58:04 UTC启动本次终端同步；最后真实pull/rebase
 <!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull 8f32f7c7a66c60605b89093aea8056ff5f759614
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull c93b727f185955e8c7e81958e67062a9611cfc1a
 <!--run67-longitude-transport-->67 [实测](notes/run67-longitude-transport-46202078993-1.json) 双README真pull 989369cd04c33c21cfafb91031164eb735c7813a
-<!--run71-darboux-finite-shell-->71 [实测](notes/run71-darboux-finite-shell-46208926705-1.json) 双README真pull 4ca77902d18eba0c9b8ee340c0074f87336f6dbf
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull acd69881836b49594fd3e2a44619ad353540be28
+<!--run71-darboux-finite-shell-->71 [实测](notes/run71-darboux-finite-shell-46208926705-1.json) 双README真pull 90e773212c6a6530c7ea5862557af20a824c35a8
