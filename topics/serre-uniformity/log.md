@@ -200,3 +200,11 @@
 - 同一A=x^pΨ/Y₄的有限ODE、两个原U/V零点、度数界与两个全Cartier槽逐式核。四次Leibniz中H₂/H₃/H₄由原Riccati直接推，反射加权后t₀..t₄全部保留；∞取Laurent常数项而非一般有正幂时误取有限极限，唯5p−1槽及40vE/3准确。低μ系数由原∇、normal d₀和±6相邻列独立核，target修正始μ^p未进低阶。仅给较低U源的真实单位，未用它替原Um四阶K₄。
 - 候选09ab709750079eb7d0f9a377f0ddada2e6eea58c全文通过，补Φ为原t_f线性相对延拓的记号；全文纸核，无数学程序。H/open前态逐字归档，旧O1/O2接口压缩不撤任何边界。上一条R1321已推5f6e08ea545147e35c82bf9b3e198ff3df13970e，唯一父15f86595e5db6efb1749e48e77e633eb397b0a26（2026-11-29 06:00:20 UTC），两README/本课题空diff，首次成功。
 - 本push规则：本次R1322 API第1次安全快进；真实main 535dd1cc6f3d5c20ffdaea75793c2534665e2aba（2026-11-29 06:03:01 UTC），对父5f6e08ea545147e35c82bf9b3e198ff3df13970e比两README/本课题差异为空。唯一父、expected_sha及force=false；拒绝即读新head比较重建。API非pull；最近真实终端pull为05:53:08Z，主目标OPEN。
+
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1323 完整双参数Fourier闭方程及真实终止
+
+- 根回读R1061.65原两轴kernel、16/20节t₁=1规范；源m=−1/2使D²f的越界qf系数2m(2m+1)真消，仍显保S=<qf>和L=<Vf>为完整有理Cartier。两次分部给LG及M，D(qf)=Vf再消B′，逐项核P、V_a、ψ全部号与对角P−μ未除单位。R0处P0/V_a−v、Dψδ给MT0及ME=−2δvT′/μ；T的μ²首项使右端正则，终止₂F₁每个分母及下一零阶核通。
+- 原τ=Ψ/δ真Dτ1，P/V_a修正始τ^p后才化有限递推；逐μ^n共因子n+1皆unit，最高μ^(m+1)因(2m+1)²自动消。逆序全部分母4(i+1)²unit，首系数及指数mod3逐层确定。n0只给ψF≡0模ψ^p，保失去一阶的事实，再由F无ψ^(p−1)槽及deg p才推F=L_mψ^p；Wilson给L_m=(−1)^(m+1)。二阶多项式方程所有内部与最后三槽逐项核，z^m/ z^(m+1)余项完整，z^(m+2)真消。零ψ层hypergeometric=Legendre，原d_m的ψ/ψ⁴尺度分别为e/δ和(16ve+4δ²K₄)/(24δ⁴)乘同号，不移到邻槽。仍未付指定共同零排除。
+- 候选18ac517deb74018fcbcc86dc9d93b9043c3ebad0通过，补线性相对Φ记号。全文纸核，无数学程序。H/open前态完整归档，旧Fay接口压缩后全mask/principal/carry与未付门仍在。上一条R1322已推15c11566788a541e5492d638050e0dbb69b446f6，唯一父535dd1cc6f3d5c20ffdaea75793c2534665e2aba（2026-11-29 06:03:01 UTC），两README/本课题空diff，首次成功。
+- 本push规则：本次R1323 API第1次安全快进；真实main ecab3cd5aa8bfe95a8d20e554ceb1cda431ff4c2（2026-11-29 06:08:01 UTC），对父15c11566788a541e5492d638050e0dbb69b446f6比两README/本课题差异为空。唯一父、expected_sha及force=false；拒绝即读新head比较重建。API非pull；最近真实终端pull为05:53:08Z，主目标OPEN。
