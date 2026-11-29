@@ -74,6 +74,8 @@ def target(metric,design,ports,d,t,space,x):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
+    replay=module(Path(__file__).resolve().parent/"3f95_short_arc_frozen_ports.py")
+    replay.arguments(p)
     for a in ("baseline-scripts","from-work","data","manifest","out"):
         p.add_argument("--"+a,type=Path,required=True)
     p.add_argument("--name",default="fixed-target.npz")
@@ -91,9 +93,7 @@ def main():
         d=tuple(map(float,f["physical"]));space=tuple(map(int,f["space"]));x=f["x"].copy()
         rot=int(f["rotation"]);tid=str(f["target_sha"]);donor=str(f["donor"])
         recorded=f["g"].copy();check_t=f["t"].copy()
-    port=base.GentlePorts(args.manifest,args.data)
-    if port.payload_sha!=donor:raise ValueError("The incoming surface has different bytes")
-    ports=reg.registered(port,rot)
+    ports=replay.actual(base,args.manifest,args.data,packet,rot,donor,args)
     if not np.array_equal(recorded,metric.target(design,ports,d,check_t,space,x)):
         raise ArithmeticError("The frozen target values were not reproduced")
     L=d[3];eps=metric.WIDTH/L
