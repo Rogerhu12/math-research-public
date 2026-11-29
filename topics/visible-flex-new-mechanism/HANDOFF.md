@@ -43,3 +43,5 @@ Original R851 nonzero phase-floor waves are not C²; microscopic finite-shift kn
 Next free R862. Do not reopen rigid-arc R299/R302/R309/R317/R319. Continue open until genuine completion; no final for phase reports.
 
 R858 最终16源/论文/配置/WF与25绑定已root全文审并逐字核哈希/全部稀疏路径，独审一致。原346变量/冻结10/10540原费保留；首次明定的全连续g固定于§6，旧有限场与新规范C²场各自身份清楚。先推全部源，再只补两实际pull字段发单；检验两原Gram峰与真正shell曲率峰，严格失败保留完整未付frontiers。
+
+R858 16源已实际推 5a49ce458eb7ba53f5871b4514178d621b642647；最终25单只填两真实pull字段，原完整346场/10冻结设计/10540费用及真实45.322MB compact逐字绑定。首次付新规范C²场的原峰/曲率/两法球检验；一旦严格否证本候选即封存完整原结果和未付全局frontier。1950秒是上限，所有原物理完成门仍须真实证明。
