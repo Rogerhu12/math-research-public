@@ -185,3 +185,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1079 §16：原二阶Witt的真Hecke模及管常数消去
 
 **已证明。** 固定389a1/K=Q√−7的原父点给真实W₂仿射Hecke本征函数L。普通非异常条件通过p-new局部未分歧商排除管常数中的原剩余特征，故实际有限Hecke幂等元e满足eC=0、L=e(k_s t_s)；全部同源按真实核计数，未用标量权四投影。 [完整证明](../results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。
+
+### R1079 §17：原单素数核对数的完整四元数壳及真实p型
+
+**已证明。** 同一有向Eichler格上α=z+wj的真实晶体位移是zw/(bn)，原核角为h(−t_qw/z)。保全部m、父点、方向及核数后，原局部单素导数等于zw·[h(w/ w̄)−h(z/ z̄)]的完整范数壳。p处仍为非平凡二维仿射晶体型，不能改成最大阶不变的标量Brandt投影；该完整壳在无穷p非零尚未证明。 [完整证明](../results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。

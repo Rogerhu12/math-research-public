@@ -364,3 +364,7 @@ K=−15的两个父均权一，靶属周期由两固定二次扭的精确L/Ω=4�
 ### 2026-11-29 15:36:25 UTC — R1079 §16
 
 固定389a1/K=Q√−7的原父点给真实W₂仿射Hecke本征函数L。普通非异常条件通过p-new局部未分歧商排除管常数中的原剩余特征，故实际有限Hecke幂等元e满足eC=0、L=e(k_s t_s)；全部同源按真实核计数，未用标量权四投影。 [全文](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。单结论即推；备用API公开db36f689b6fdeb524bde14c749e99419bfc8e76a、私库044ec3d30e4ca187962df25f99e1cafe2f26f937，四README/QUEUE保持；最新实际pull公开14:53:03/私库14:53:10，执行器仍不可用。
+
+### 2026-11-29 15:36:32 UTC — R1079 §17
+
+同一有向Eichler格上α=z+wj的真实晶体位移是zw/(bn)，原核角为h(−t_qw/z)。保全部m、父点、方向及核数后，原局部单素导数等于zw·[h(w/ w̄)−h(z/ z̄)]的完整范数壳。p处仍为非平凡二维仿射晶体型，不能改成最大阶不变的标量Brandt投影；该完整壳在无穷p非零尚未证明。 [全文](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。单结论即推；备用API公开143b3f1550d07b0e4238045f6a862fbcd66f19ab、私库60fe642033b255d233a42085527f1cbece25b398，四README/QUEUE保持；最新实际pull公开14:53:03/私库14:53:10，执行器仍不可用。

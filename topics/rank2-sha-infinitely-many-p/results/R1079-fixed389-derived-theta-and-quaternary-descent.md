@@ -483,3 +483,57 @@ $$
 
 原始参考：[Ribet, Bimodules and abelian surfaces](https://math.berkeley.edu/~ribet/Articles/bimodules.pdf)，[Kohel, Hecke module structure of quaternions](https://www.i2m.univ-amu.fr/perso/david.kohel/pub/hecke.pdf) §§3–4（尤其四元数 Hecke 格与角色群的比较），及 [Wiles, Invent. Math. 94 (1988), 529–573](https://doi.org/10.1007/BF01394275) 的普通局部表示定理。此处只用普通上三角序列；本段已逐项说明从稳定格约化到唯一未分歧商的推论。
 
+
+## 17. 原 q 核对数与晶体位移的同一四元数格公式
+
+沿用 §16 的固定曲线、父 CM 点、真实有限 Hecke 模及其幂等元。以下所有同源保留原 389 级方向。
+
+### 原核位相和晶体位移
+
+固定 $\mathcal S$ 每个 $s$ 的一个同源 $\delta_s:s_0\to s$ 保持 $389$ 级结构，次数 $d_s$ 素于 $389p$。它可由对应可逆 Eichler 理想类中素于 $389p$ 的整代表取得；从一分式代表出发，在 $389,p$ 的局部主生成元处用弱逼近选相同余类的元素，然后清除其余分母。以 $\delta_s$ 作用在实际父 $x_1$ 上给该管的原点。相应 $\mathrm{Hom}(s_0,s)$ 通过 $\delta_s^{-1}$ 标于 $B=\mathrm{End}^0(s_0)$，保持 $389$ 标记的全同源构成实际有向格 $\Lambda_s$（要求整同源将源循环子群映入目标子群）。若 $p389\nmid mq$，则同源次数为 $mq$ 时映入就是映到。每个目标核由 $|\mathrm{Aut}(s)|$ 个同源代表。$K$ 在 $B$ 的嵌入由 $x_1$ 的真实 CM 给出。取
+$$
+ B=K+Kj,\qquad jz=\bar z j,\quad j^2=-p .
+$$
+确实 $-p$ 在无穷处及惰性 $p$ 处不是范数，在分歧的 $7$ 处是范数，因为 $(p/7)=(-7/p)=-1$，$(-1/7)=-1$，所以 $-p$ 是当地平方单位。在 $2$ 域分裂，其余未分歧处单位均为范数。分类及 Skolem–Noether 使该模型尊重原 CM 嵌入。各 $\Lambda_s$ 与同一个 $K^2$ 标准格可公度。
+
+写 $\delta_s^{-1}\gamma=z+w j$，则物理次数条件是
+$$
+             n=z\bar z+p w\bar w=mq/d_s .
+$$
+在 $s_0$ 逆变晶体的 $W_2$ 上取 $O_{K,p}$ 两特征线的基 $e_0,f_0$，第一条为真 $x_1$ 的 Hodge 线。经 $\delta_s^*$ 同一化目标晶体。所定 $p$ 嵌入下
+$$
+ z^*=\operatorname{diag}(z,\bar z),\qquad
+ j^*=\begin{pmatrix}0&b\\-p/b&0\end{pmatrix},\quad b\in W(k)^\times.
+$$
+$j$ 的局部赋值为 $1/2$，其平方是 $-p$。其模 $p$ 矩阵平方零、秩一，保持 Hodge 线，故下左项被 $p$ 整除，上右项为单位。特别 $z,w$ 均为 $p$ 整数，因 $\mathrm{End}(s_0)\otimes\mathbf Z_p=O_{K,p}+O_{K,p}j$。由逆变次序 $(wj)^*=j^*w^*$，$\gamma^*$ 的矩阵为
+$$
+ \begin{pmatrix}z&b\bar w\\-p w/b&\bar z\end{pmatrix}.
+$$
+目标 Hodge 线 $e_0+pt f_0$ 拉回到父 Hodge 线的条件给 $t=w/(b\bar z)$，由 Grothendieck–Messing 得到实际唯一提升同源的目标管位移。又因 $n$ 是 $p$ 单位，格上就有
+$$
+                              t=zw/(bn)\pmod p .
+$$
+在所有矩阵中 $b$ 的约化相同，$k_s$ 是用 $\delta_s^*$ 搬运后这个 $t$ 坐标的相应真实余切值。
+
+在 $q$ 处将 $s_0[q]\simeq\mathbf F_{q^2}$ 作一维 $O_K/q$ 空间，选任一生成元，把标记的基准线记为 $\mathbf F_q$。$j(v)=t_q\bar v$，$t_q\bar t_q=-p$。取 $q$ 避开全部 $\delta_s$、固定全格分母和指数。若 $\mathrm{Nr}(\alpha)=mq/d_s$，其 $q$ 行列式赋值恰一，其模 $q$ 矩阵秩一。因 $K/q$ 惰，约化一旦有 $z$ 或 $w$ 为零，范数式将迫两个同时零，与秩一矛盾。令 $h:\mathbf F_{q^2}^1\to\mathbf F_p$ 为真环类发生元的加法对数，按 $v\mathbf F_q\mapsto v/\bar v$ 标记。交换 Artin 互反规范只将 $h$ 换为 $-h$。实际核角是 $h(-t_q w/z)$，而像角是 $h(t_q w/\bar z)$；两者不得互换。因 $v\mapsto v/\bar v$ 在范数一群上是平方，
+$$
+ 2h(-t_qw/z)=h(t_q/\bar t_q)+h(w/\bar w)-h(z/\bar z).
+$$
+原 $\mathrm{Pic}(O_q)$ 已等于全 $q+1$ 个核。基准线变化给公共常数，完整无权和为 $T_qL(x_1)=a_qL(x_1)=0$。故其原单素局部导数有实际等式
+$$
+ \sum_{C\subset s_0[q]}{\rm ind}_q(C)L(x_1/C)
+ =
+ \sum_{s,m}\frac{c_m k_s}{2|\mathrm{Aut}(s)|\,b\, n}
+ \sum_{\substack{z+wj\in\Lambda_s\\z\bar z+p w\bar w=n}}
+   zw\,\big\{h(w/\bar w)-h(z/\bar z)\big\},\qquad n=mq/d_s .
+$$
+左端只计阶 $q$ 子群。证明是将§16 的真 $e$ 转置到每个 $x_1/C$；互素 $m,q$ 的两个核的复合唯一，每个真 $mq$ 核均计一次。公共 $t_q$ 项乘的是同一完整 $e$ 后的无权和。左右均按所选同一 $p$ 嵌入取值。右边的两项是同一 $K^2$ 格中两个变量各自的环类对数，保原 $389$ 方向和全部 $s,m$。它也可写为固定格陪集上两列权二 CM 二元 theta 的形式反向一阶变分：在 $k[J]/J^2$ 内给 $z$ 乘 $1-Jh(z/\bar z)$，给 $w$ 乘 $1+Jh(w/\bar w)$，取范数壳 $n$ 的 $J$ 系数。此处只使用 $z,w$ 为 $q$ 单位的真壳；若定义全级数，应把非单位项明确置零。已证的 $k_{s_0}\ne0$ 并不决定该带全对数差的单个壳。
+
+### p 处必须保留的晶体框架
+
+在 $O_{B,p}^{\times}$ 上令 $\eta(z+wj)=z/\bar z\bmod p$、$\tau(z+wj)=w/\bar z\bmod p$。二者实际满足
+$$
+ \eta(gg')=\eta(g)\eta(g'),\qquad
+ \tau(gg')=\tau(g)+\eta(g)\tau(g').
+$$
+这是由 $(z+wj)(v+yj)=(zv-pw\bar y)+(zy+w\bar v)j$ 直接得到。特别地，在本文右置 $j$ 的约定下，$\tau(1+yj)=y\bmod p$。它把 $\tau(g)$ 在左乘时送至 $\tau(g)+y$，在右乘时送至 $\tau(g)+\eta(g)y$。当 $y$ 为单位时两个增量都非零。由此在 $p$ 处实际用到的是保 Hodge 线的二维仿射作用及原函数所在的切线系数；对右手 $O_{K,p}^{\times}$ 不变，并未对整个 $O_{B,p}^{\times}$ 取不变量。把 $\tau$ 在每个固定范数壳改写成 $zw/n$ 后，此局部作用与固定 $\delta_s^*$、$b$ 和 $k_s$ 全部仍在。好位幂等 $e$ 是先在真正 $\mathcal W$ 上消去管常数，然后转置为全部 $m$ 同源。其定义没有用到标量权四、$p$ 处最大阶不变的 Brandt 本征投影，不能从这条谐多项式壳式读出那种局部型。
