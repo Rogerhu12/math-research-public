@@ -545,3 +545,113 @@ The base constant \(c_*\) in \(\widehat P_{17,k}\) is the one in (1); the \((-p)
 Sources and original interfaces: §54 for the true Verschiebung fibre and the norm equation, the Gaussian paper for the common projected finite transform, the simultaneous-angles paper for the CST squares, the primitive Kato comparison and the fixed auxiliary rank-zero progressions, and R303 for the signed coefficient and the usual-full-Sha implication.
 
 **状态：共同根框、实际权k=p(p−B)的第三位公式及原Sha充分门已付；该三项完整剩余式的独立非零仍未证明。**
+
+## 56. A fixed original angular block and integral radial derivatives
+
+Assume the true \(c=B+1\) and \(p>B+4\) of the preceding root-frame paper, \(d=p+1,Q=p^2,H=E_{p-1}\). All true weights in this note are \(1\bmod24\) and \(c\bmod d\), and all have the identical \(\Xi_c=\Theta^c\eta^{-1}\) and fixed unit auxiliary reference. If \(J'_p(0)=0\), the original Kato and two-square comparison forces, for integral normalizations of every such target weight \(k\),
+\[
+             v_p(\widehat P_{17,k})\ge2(1+v_p(k))
+\]
+provided the reference at the same normalization is integral. The zero convention remains in force. We use \(E_D,t,z,w,\alpha_C\) of the preceding paper; in particular \(t_C=\xi_C z,\ z^d=-p,\ \alpha_C=\xi_C w U_C,\ U_C\in1+p\mathcal O_L\) and write \(\tau(g)=d^{-1}\sum_C g(t_C)\). For any integral test \(g\) whose central value is zero modulo \(p\), physical and unweighted averages agree through \(p^{v_p(k)+2}\).
+
+### True angular moments and the third-sphere unit
+
+Let \(B_1=N(H), B_2=B_1S_3(H)\). In any one true tame theta expansion use \(\bar X=\bar x/\sqrt{b_0}\), with the same physical finite Weil factor \(\Phi(x)\) as before, and write \(q^N\) for \(q^{Nx/b_0}\). For any positive \(m_0\equiv0\bmod24,\ m_0+1\equiv c\bmod d\) and \(0\le v<m_0\), form
+\[
+ T_v^{(m_0)}=\sum_{x\ne0}\Phi(x)\bar X^{m_0}
+       \left(\frac{\bar X^{Q-1}-B_1}{p}\right)^v q^N .
+\tag{1}
+\]
+Here the symbol in parentheses has weight \(Q-1\). Expanding yields a genuine modular form at the original fixed tame level, of weight \(k=m_0+1+v(Q-1)\). Each Fourier term for a \(p\)-unit is integral since \(B_1(q)\equiv1\bmod p\), \(\bar X^{Q-1}\equiv1\bmod p\). For a \(p\)-nonunit its valuation is at least \(m_0-v>0\). The origin has zero contribution, including after polynomial expansion. This proves integrality via the expansion principle. The statement holds in both target and reference models. Every original target (1) vanishes at the marked central \(A\) over characteristic zero: every positive-degree harmonic occurring after expansion is an original plus-row value and has the fixed factor \(L(\psi_{17},1)=0\). In the physical target frames at the neighbours, (1) is *exactly* \(p^{-v}h^{17,+}_{k-1}\) because \(B_1(Q_C)=0\). Thus, under original bad, \(\tau(T_v^{(m_0)}/E_D^k)\in p^2R\), even at \(v_p(k)=0\), with no unrestricted \(p\)-unit assumption on the high reference. Stronger physical divisibilities may be read at \(v_p(k)>0\) to the accuracy of the physical frame comparison.
+
+There is a holomorphic, integral level-one form of weight \(Q(Q-1)\)
+\[
+                     K_0=\frac{S_3(H)-B_1^Q}{p}.
+\]
+Indeed \(B_2\equiv1\equiv B_1^{Q+1}\bmod p\) as expansions, so \(S_3=B_2/B_1\equiv1\bmod p\) at the Tate cusp and \(K_0\) is integral. If \(b_1=(B_1(q)-1)/p\), the all-spheres identity \(B_2(q)\equiv B_1(q^Q)\bmod p^3\) gives
+\[
+             \bar K_0(q)=b_1(q)^Q-b_1(q).
+\tag{2}
+\]
+Equivalently \(B_1K_0=(B_2-B_1^{Q+1})/p\) as *integral* modular sections. In particular the right side of (2) has a representative whose value at the original supersingular disk is a unit.
+
+Here is the direct finite-valuation proof of this last assertion. At the maximal \(p\)-adic CM source \(A\), every cyclic group \(D\subset A[p^n]\) of order \(p^n\) gives \(v(\mathrm{Hdg}(A/D))=1/(dp^{n-1})\) in a Néron frame, by Andreatta--Iovita, Lemma 3.1(b), printed p.659. The modulus \(p\) Hasse lift in this statement may be taken to be \(H\) since the displayed valuation is less than one. The exact pullback multiplier \(\alpha_D\) between Néron frames for the quotient has
+\[
+       v(\alpha_D)=\sum_{i=0}^{n-1}\frac1{d p^i}.
+\]
+Indeed in the source strict Lubin--Tate parameter each exact \(p^\ell\)-torsion parameter has valuation \(1/((Q-1)Q^{\ell-1})\), by the Newton polygon of the height-two Lubin--Tate series. There are \((p-1)p^{\ell-1}\) such points in \(D\). The formal quotient isogeny has Weierstrass degree \(p^n\): on the supersingular special elliptic curve its kernel is connected of full degree, so the reduced isogeny is purely inseparable of degree \(p^n\). The prepared monic polynomial has as roots the \(p^n\) distinct characteristic-zero formal parameters of \(D\); the remaining factor is a unit. Its linear coefficient therefore has valuation the sum of the valuations of the nonzero roots. This is exactly the valuation of the Hodge multiplier. The original product \(T_n(H)(A)\) has \(p^{n-1}d\) factors each of valuation \(1/(dp^{n-1})+(p-1)v(\alpha_D)\), for a total valuation \(p^n\). Dividing by the physical cusp constant \(p^{p^n-1}\) proves
+\[
+                           v(S_n(H)(A))=1\quad(n\ge1).
+\tag{3}
+\]
+In particular \(K_0(A)\) is a unit since \(v(S_3(A))=1,\ v(B_1(A)^Q)=Q\). Its value is a unit at all the actual \(Q_C\), which specialize to the same point. This argument does not use interpolation on the conductor-\(p\) edge.
+
+On \(p\)-unit labels define \(Y_X=(\bar X^{Q-1}-B_1)/p\), \(R_X=(\bar X^{Q-1}-1)/p\bmod p\) in \(\mathbf F_Q\). Then \(Y_X\bmod p=R_X-b_1(q)\). Thus for \(v+Q<m_0\) the following *same-weight* identity holds between integral original modular sections:
+\[
+   T_{v+Q}^{(m_0)}-B_1^{Q-1}T_{v+1}^{(m_0)}+K_0T_v^{(m_0)}
+                              \equiv0\pmod p.
+\tag{4}
+\]
+Indeed on each unit the reduction is \(Y_X^v(Y_X^Q-Y_X+b_1^Q-b_1)=0\); on nonunits all three original contributions vanish modulo \(p\) by the stated bound. This uses the actual Fourier labels, not an angular conjugation. In \(E_D\) on the physical disk we have \(B_1/E_D^{Q-1}=t^d+p\); equation (4) therefore gives
+\[
+ \bar f_{v+Q}(t)\equiv-\bar k_0(t)\bar f_v(t)\pmod{t^{d(Q-1)}},
+ \qquad k_0=K_0/E_D^{Q(Q-1)},\quad k_0(0)\in R^\times .
+\tag{5}
+\]
+Thus the sphere coefficient remains a unit in the entire low jet. The resulting polynomial at the center is \(Y^Q+\bar k_0(0)\), with one purely inseparable nonzero root. It does not give \(Q\) distinct residue roots. The bound \(v+Q<m_0\) is genuine. One can take arbitrarily long finite angular blocks by increasing \(m_0\) by a multiple of \(Q-1\), not by claiming that a single fixed \(m_0\) makes all moments integral.
+
+### Actual divided radial derivatives on the same scale
+
+Put \(a_j=cQ-jpd,\ n_j=c-1-j,\ 0\le j\le c-1\), and \(m_j=a_j-1=m_0(j)+n_j(Q-1)\). The positive integer \(m_0(j)=c-1+(p-1-j)d\) is strictly greater than \(n_j\). Put
+\[
+    L_k h=H D_k^{\rm Ser}h-\frac{k}{p-1}hD_{p-1}^{\rm Ser}H,\qquad
+ P_j=\frac{H^{jd}}p
+     \left(L^{[j]}h^{17,+}_{a_j-1}
+           -\epsilon^j H^{(c-j)d}h^{17,+}_{c-1}\right).
+\tag{6}
+\]
+All weights are \(cQ\) and the forms are integral by the unit-label \(q\) relation
+\((X\bar X)^j\bar X^{a_j-1}/\bar X^{c-1}
+ =(\bar X^{Q-1})^{c-j}(X/\bar X^p)^j\equiv\epsilon^j\bmod p\).
+The actual running weight in \(L^{[j]}\) is \(a_j+i d\). The \(x=0\) and \(p\)-nonunit contributions vanish modulo \(p\).
+
+In the root frame let \(I=(p,t^d)\), \(g_j=h^{17,+}_{a_j-1}/E_D^{a_j}\). Expanding \(\bar X^{m_0(j)}(\bar X^{Q-1})^{n_j}=\bar X^{m_0(j)}(pY_X+B_1)^{n_j}\) gives
+\[
+ g_j(t)=\sum_{\ell=0}^{n_j}{n_j\choose\ell}
+                  p^{n_j-\ell}(p+t^d)^\ell C_{j,\ell}(t),
+\tag{7}
+\]
+where \(C_{j,\ell}=T_{n_j-\ell}^{(m_0(j))}/E_D^{a_j-\ell(Q-1)}\) is an integral physical coefficient function. All these functions have zero central value over characteristic zero and their angular exponent is the same \(c\). In particular \(g_j\in I^{n_j}\). Under original bad, (1) and its fixed low companion give \(\tau(C_{j,\ell})\in p^2R\) for every \(\ell\), so
+\[
+                     [t^d]C_{j,\ell}=0\bmod p .
+\tag{8}
+\]
+Indeed \(\tau(C)=-p C_d+p^2 C_{2d}+\cdots\) when \(C(0)=0\). This uses a separate original arithmetic weight at each lower coefficient. A vanishing value of \(g_j\) by itself would not imply (8).
+
+For clarity, any finite composition and sum of the operators \(t\partial_t\) and integral multiplications \(U(t)\) with \(\bar U(t)\) constant modulo \(t^d\) takes such a \(C\) to another \(C^*\) with \(C^*(0)=0,\ \bar C^*_d=0\). Differentiation is diagonal on coefficients. A multiplier can only introduce an additional degree-\(d\) coefficient from the constant of \(C\), already zero, since its degrees \(1,\ldots,d-1\) vanish in the reduction. Hence \(\tau(C^*)\in p^2R\). This applies to \(u^{-1}\) and every \(t\partial_t\) derivative of it by the root-frame equation (3) of the preceding paper, and to every weight-dependent integer in \(L_{a_j+i d}\).
+
+Now expand \((p+t^d)^\ell\) as \(\sum_{h=0}^\ell{\ell\choose h}p^{\ell-h}t^{dh}\). Applying any \(L^{[j]}\) to \(t^{dh}C\), first remove \(t^{dh}\), then replace each remaining logarithmic derivative by \(t\partial_t+dh\). This only changes the displayed integral constants in the preceding observation. On the actual root orbit \(t^{dh}=(-p)^h\). It follows term by term from (7),(8) that
+\[
+       \tau\!\left((L^{[j]}h^{17,+}_{a_j-1})/
+                      E_D^{a_j+jd}\right)\in p^{n_j+2}R .
+\tag{9}
+\]
+The other term of (6) contributes a multiple of \(p^{(c-j)+2}\) after removing \(H^{jd}\), since \(h^{17,+}_{c-1}(0)=0\) and \(\tau(h^{17,+}_{c-1}/E_D^c)\in p^2R\) by the low-weight source comparison. Finally \(H^{jd}/E_D^{(p-1)jd}=(-p)^j\) on the actual orbit. We obtain the common necessary condition
+\[
+             \tau(P_j/E_D^{cQ})\in p^{c}R\qquad(0\le j<c).
+\tag{10}
+\]
+Here \(n_j+j=c-1\) and (6) has its actual denominator \(p\). The source return is fully paid in (8); no derivative was inferred merely by differentiating the zero of a different weight. (10) is for the unweighted whole trace of auxiliary expressions (6). These expressions need not themselves be the original automorphic toric period.
+
+For comparison their exact first congruences at the \(q\) cusp can be specified. Put \(h_0=(H(q)-1)/p,\ F_\ell=\sum_{p\nmid X}\Phi(x)(X\bar X)^{-\ell}\bar X^{c-1}q^N\); write \(F_R,F_J\) for the similarly weighted \(F_0\) with factors \(R_X\) and \(J_X=(X/(\epsilon\bar X^p)-1)/p\) before reduction. Formal \(q\)-theta is denoted \(\theta\). At fixed \(j\),
+\[
+ \epsilon^{-j}\bar P_j(q)=
+    (c-j)F_R+jF_J+(2j-c)h_0 F_0+
+    2\sum_{\ell=1}^{j-1}{j\choose\ell+1}(\theta^\ell h_0)F_\ell.
+\tag{11}
+\]
+Indeed \(L_k=H\theta-k(\theta H)/(p-1)\), with \(k=a_j+i d\equiv i\bmod p\). At precision \(p^2\) its \(j\)-fold composition has first correction
+\(j h_0\theta^j+2\sum_{\ell=1}^{j-1}{j\choose\ell+1}(\theta^\ell h_0)\theta^{j-\ell}\).
+For \(\ell\ge1\), the terms differentiating \(h_0\) contribute \(\sum_i {j-1-i\choose\ell}={j\choose\ell+1}\), and those from \(i\,\theta h_0\) contribute \(\sum_i i{j-1-i\choose\ell-1}={j\choose\ell+1}\). The two label contributions come from the exact unit ratio preceding (7); the Hasse factor inside the difference contributes \(-(c-j)d\,h_0F_0\). Nonunit terms vanish at this precision. Consequently the \(N\)-th finite difference in \(j\) at 0, for \(2\le N<c\), has expansion \(2(\theta^{N-1}h_0)F_{N-1}\bmod p\) in weight \(cQ\). Formulas (10) and (11) have *different precisions*. A first-order equality of \(q\)-expansions cannot be used as an equality modulo \(p^c\) of their values at the marked CM point. Nor does the existence of the fixed unit (3) show that the matched central derivative is nonzero.
+
+Primary geometric source: F. Andreatta and A. Iovita, “Katz type p-adic L-functions for primes p non-split in the CM field”, Comment. Math. Helv. 99 (2024), Lemma 3.1 on p.659, https://ems.press/content/serial-article-files/48931?nt=1 . Other inputs are the original integral spherical products, the marked root Hodge frame, the fixed-rank-zero companion and the R303 original Selmer comparison established in the preceding notes.

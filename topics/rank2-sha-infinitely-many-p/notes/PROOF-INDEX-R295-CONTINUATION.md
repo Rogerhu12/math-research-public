@@ -153,3 +153,7 @@
 ### R295§55：全局范数根框与同一原角的完整第三位
 
 在D≠0盘取真Hodge根，全部邻点t_C^d=−p，物理常数c_*与框误差保全；Katz联络u=−γ⁻¹/(e^p−t^d e)。原k=p(p−B)第三位是三项系数之和，含一次Fermat缺陷及必须保到p²的项；非零才付主门。 [同编号全文](../results/R295-original-s-negative-rays-and-integral-sphere-readers.md)。
+
+### R295§56：同一原角的整矩块、球面单位与径向共导数
+
+所有有限整矩仍同Ξ_c；AI循环商与LT实际微分付S_n(A)阶恰1，K₀为邻点单位。全lower权坏条件付各径向共导数，于同尺度给τ(P_j)∈p^c；全q首差分仅modp，未错误提升至p^c。 [同编号全文](../results/R295-original-s-negative-rays-and-integral-sphere-readers.md)。

@@ -105,3 +105,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1077§47：原普通测度的严格正复极限与整反差分
 
 真实普通稳定化在原始加性频率恰消旧层；Fricke双截断与素幂Kloosterman手界恢复同一L″>0。原I^s给唯一有限层整数逆差分，明确其复增长与完整转置；现有界尚不迫该极限为零。 [同编号全文](results/R1077-e63-biquadratic-cocycles-and-integral-anti-moments.md)。
+
+### R295§56：同一原角的整矩块、球面单位与径向共导数
+
+所有有限整矩仍同Ξ_c；AI循环商与LT实际微分付S_n(A)阶恰1，K₀为邻点单位。全lower权坏条件付各径向共导数，于同尺度给τ(P_j)∈p^c；全q首差分仅modp，未错误提升至p^c。 [同编号全文](results/R295-original-s-negative-rays-and-integral-sphere-readers.md)。
