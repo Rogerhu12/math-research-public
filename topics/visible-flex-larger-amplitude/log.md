@@ -17,3 +17,9 @@
 48官方run46308883593已failure，未见候选引用binding入main；6旧open与4JSON全保。先获取原行政job完整日志长度与SHA，再根整读查实际原因，不从状态猜。
 
 本条公共Actions真实CLI pull于2026-11-29T21:02:28.815279+00:00至e171699d95503cec4890358aee8b78ba61df98f7后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 publication49-official-diagnostic — Astra-larger-e4e2a2bf-20261126
+
+49首两条实际完成当前日志接续与48诊断，第三只读审计失败。48完整原15507B日志已整读，真实错误是本地大Git对象误复用100KB API身份函数；当前修复仅按本地<5MB核完整字节/SHA/Git，API小文本上限不变。49先记录完整原日志身份，不猜实际失败细节。
+
+本条公共Actions真实CLI pull于2026-11-29T21:15:17.143582+00:00至49e942f9349fe15c1d745cc10bebf59c2ad7e115后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
