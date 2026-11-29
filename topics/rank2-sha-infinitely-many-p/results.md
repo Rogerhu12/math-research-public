@@ -23,3 +23,6 @@
 **R1079 §25 已证明**：原可除Selmer正槽的整Smith核给满阶严格类，有限系数正合列保负类实际阶；与原高p层合同像无共同V子商后，同一有限—奇异单位给每层c_b(qr)=0及完整双对数点∈pᵇE(H_qr)。q,r随b变，不能据此令固定周期为零。 [全文](results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)。
 
 **R1078 §59 已证明**：每个原严格P给真实未分歧且Σ分裂的J/M；原Picard杯评价为零恰当且仅当同一X是NJ/M的全局范数。直接用实际理想类、Chebotarev及循环Hasse范数证明，不将处处局部范数或S单位范数混入。 [全文](results/R1078-original-picard-cup-and-tate-shifted-return.md)。
+
+
+**R1078 §60 已证明**：原两槽符号经全部Miller修边及真实[p]推前得到紧类；SS勘误要求的唯一反演、N²及整moment的一次p成本完整核准。在明定正向两轴/全标签规范下，z₀raw=−(2/3)Uβraw，含辅助D时另乘其实际单位dπ(D)。这是原Robert源的主圆分特化，非独立跨p非零输入。 [全文](results/R1078-original-picard-cup-and-tate-shifted-return.md)。

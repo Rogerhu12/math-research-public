@@ -284,3 +284,133 @@ $p$ 的倍数，$\mathfrak C$ 的系数模 $p$ 在整条轨道上常值。
 全局范数性，或其障碍如何张成原严格对偶。
 仅有所有当地 Hilbert 值零、每个域各自的循环范数性，
 都还不能作此结论。
+
+## 60. 两槽紧类的真实 Eisenstein 比较及原 Robert 返回
+
+**结论。** 本节把 §53 的同一两槽符号、全部 Miller 修边和真实 $[p]_*$ 一起比较。按下面明确的正向两轴及全标签规范，
+\[
+ z_0^{\mathrm{raw}}=-\frac23\,\mathcal U_\beta^{\mathrm{raw}}
+ \quad\text{于 }H^1(K,T),\qquad
+ T=T_\pi(E_0)\langle\chi_{\mathrm{cyc}}\rangle .
+ \tag{ER1}
+\]
+这里 $E_0$ 是 §53 的原秩二曲线，右端是原 $\beta$ Robert 源的主圆分特化，不是另一条独立的 Euler 系统。若保留辅助投影 $D=\sum\widetilde u^{-1}[n_u]_*$，左端另乘其真实单位 $d_\pi(D)$。与 §2.2 已归一的 JLK 基元比较，仍须保留该节的全部整体单位。
+
+### 60.1. 固定紧类和全标签源
+
+在 §53 的真实 $E_1$ 模型上，保留 $m_0=1068$、$Z_0=S_1+R=(2,-3)$、$F_\eta$、$V_*$ 以及原秩二函数
+\[
+ U=V_{\bar\epsilon},\qquad \operatorname{div}U=\sum_Tu_T[T].
+\]
+$C_{ab}$ 表示 §53 从 $\{F_\eta(Z+Z_0+bB),V_*(Z+aA)\}$ 加上**两组完整规范 Miller 修边**所得的符号。其仅余边界为
+\[
+ \partial C_{ab}
+ =4U(aA-bB-Z_0)([-aA]-[-bB]).
+\]
+取 $a,b\in\mathbf F_p^\times$，外权为
+$\widetilde a^{-1}\widetilde b^{-1}$。$[p]$ 把每一对端点都送到同一个 $O$，且两项的系数相反，所以
+\[
+ [p]_*\sum_{a,b}\widetilde a^{-1}\widetilde b^{-1}C_{ab}
+\]
+在紧曲线上无边界；这一步没有除 $p$，也不依赖原通常 Sha 的坏条件。再取 $(1-[-1]^*)/2$、原 $\pi$ 轴、有限等型 $\widetilde r'$，并按原驯标下降，定义 $z_0^{\mathrm{raw}}$。有限角色计算给出的系数确为上列 $T$；这里的圆分尖括号是主单位角色。
+
+为固定右端的规范，令 $M$ 含原全部驯标和 $E_1[p]$。固定**正向**相容轴
+\[
+ [p]A_{r+1}=A_r,\quad [p]B_{r+1}=B_r,\quad
+ A_1=A,\ B_1=B,\quad Q_{uv}=uA_{r+1}+vB_{r+1}.
+\]
+在 $M$ 上定义
+\[
+ \mathcal U_{\beta,r}^{\rm raw}
+ =\epsilon'(p)^r\operatorname{pr}_{\widetilde r'}
+ \sum_{\substack{(u,v)\in
+ G_M\backslash((\mathbf Z/p^{r+1})^\times)^2}}
+ \widetilde u^{-1}\widetilde v^{-1}
+ \operatorname{Cor}_{M(Q_{uv})/M}
+ \bigl(\kappa_{p^r}(U(Q_{uv}))\otimes uA_r\bigr).
+ \tag{ER2}
+\]
+每条真实 Galois 轨只取一次 corestriction。$uA_r$ 是实际整 $\pi$ 标签，不是再次取 Teichmüller 权；两个幂等分量都可由 $Q_{uv}$ 恢复。这里没有把同时几何 $\mu_6$ 标签作商。$\operatorname{pr}_{\widetilde r'}$ 仅是两边共同的有限 Galois 等型投影；其阶素于当前 $p$，不得把它另作平移轨平均。
+
+原范数 $[p]_*U=\epsilon'(p)^{-1}U$ 至常数，和 $[p]A_{r+1}=A_r$ 使 (ER2) 相容。常数由完整逆权杀掉；所有 $[p]$ 逆纤维仍在两个本原坐标集合内。其逆限及原下降即 $\mathcal U_\beta^{\rm raw}$。
+
+### 60.2. Schappacher–Scholl 的唯一反演和 $N^2$
+
+令 $N=m_0p$、$P=E_1[N]$。对现场的通常 Steinberg 符号 $\{F(Z),G(Z)\}$，Schappacher–Scholl §1.1 的第零函数必须取 $F(-Z)$。因此输入为
+$([-1]_*\operatorname{div}F,\operatorname{div}G)$，而不是两个未经反演的除子。
+
+写通常 diamond 为
+$\beta_\diamond=\sum_{P_0,Q_0}\operatorname{ord}_{P_0}F\,
+\operatorname{ord}_{Q_0}G[P_0-Q_0]$。真实符号进入其 Eisenstein 构造时用的是
+$[-1]_*\beta_\diamond$。本处逐项卷积及 §53 的原函数恒等给
+\[
+ \beta_\diamond
+ =-4\sum_{a,b,T}\widetilde a^{-1}\widetilde b^{-1}u_T
+       [T+aA-bB-Z_0].
+ \tag{ER3}
+\]
+故实际 Eisenstein 标签是 $-T-aA+bB+Z_0$。
+
+这正符合原刊 **1991 年勘误**：其第零坐标规范在 $K_2$ 中不同于通常 Steinberg 规范，Prop. 3.2 的差坐标须改成和坐标。这里只作一次反演；不能在使用 (ER3) 后再添第二个负号。
+
+用 $\alpha_P=N^2[O]-\sum_{t\in P}[t]$ 作平移平均。它在增广理想上作用为 $N^2$；两槽的平均按和坐标卷积。因此紧负部为
+$N^{-2}\mathcal E_P^1([-1]_*\beta_\diamond)$。Miller 修边的一槽是常数；其另一槽的全 $P$ 平均由零度的 $P$ 支撑除子成为常数，剩下的基域杯在负部为零。这里先用真实修边紧化，之后才用挠点平移在有理紧 $h^1$ 上恒等，未对原开符号删边。
+
+Kings 的 motivic 比较按该规范给
+$\mathcal E_P^1=N^2\operatorname{Eis}^1$，两处 $N^2$ 抵消。阶一收缩沿 Huber–Kings 与 Kings 的原定义一致，不另引入一个 2 或 3。紧 $h^1$ 上 $[p]_*$ 仍准确乘 $p$，故此时是
+\[
+ z_0^{\rm raw}=p\,\operatorname{Eis}^1([-1]_*\beta_\diamond)
+ \tag{ER4}
+\]
+再取前述真实投影。
+
+### 60.3. 整 moment、平滑和六个原平移
+
+取原平滑 $c=1069$。Kings 的阶一公式为
+\[
+ c^2\operatorname{Eis}^1(t)-c^{-1}\operatorname{Eis}^1(ct)
+ =-N^{-1}e_c^1(t).
+ \tag{ER5}
+\]
+$e_c^1(t)$ 的有限层是全部 $[p^r]Q=t$ 上
+$\kappa_{p^r}(\vartheta_c(Q))\otimes[N]Q$ 的真实有限 étale 转移，
+$\operatorname{div}\vartheta_c=c^2[O]-\sum_{E[c]}[S]$。
+此处底上 $p$ 可逆，$p\mid N$ 不妨碍该纤维和整 moment 的定义；不能先把 $[N]Q$ 替成除过 $N$ 的标签。
+
+对 (ER3) 反演后的标签，在该逆纤维写
+\[
+ u\bmod p=-a,\quad v\bmod p=b,\quad
+ Q=[p^{-r}](-T+Z_0)+uA_{r+1}+vB_{r+1}.
+\]
+于是外权改写贡献一个负号，把 (ER3) 的 $-4$ 变为 $+4$；(ER5) 的显式负号再给 $-4$。$[p]_*$ 的 $p$ 与 $N^{-1}$ 合为 $m_0^{-1}$，而 $[N]Q$ 的 $\pi$ 标签恰为 $m_0uA_r$；一次 $p$ 成本和这个 $m_0$ 全部保留后抵消，未把 $p$ 当单位。
+
+重标 $T'=[p^{-r}]T$ 给出 (ER2) 的 $\epsilon'(p)^r$。原完整除子逐点给
+\[
+ \sum_{T'}u_{T'}\vartheta_c(X-T')
+       =(c^2-[c]^*)U(X)
+ \quad\text{至常数}.
+\]
+常数由全权消去。$c\equiv1\bmod f$ 固定驯平移；在两个本原标签同时重标 $c$，真平滑标量为
+$c^2-c^{-1}\widetilde c^2\equiv c^2-c\bmod p$，排固定有限素后为单位。两边除同一平滑标量。
+
+还必须计算原 $Z_0$ 平移，不能把它直接置零。其完整 $\mu_6$ 轨恰为六个本原 $E[2\delta]$ 平移。同步转动两个标签时，外 Teich 权乘 $N(j)=1$，$\pi$ 标签乘 $\iota_\pi(j)$，而 $U(jP)$ 的原角色乘 $\iota_\pi(j)^{-1}$；故六个整 moment 相同。原 $[2]$ 与 $[\delta]$ 的完整纤维范数均为常数，原非平凡驯角色杀它们。全纤维容斥于是给“六个本原平移之和＝零平移”，所以本处单个平移准确贡献 $1/6$。连同上面的 $-4$ 得 (ER1)。
+
+这个 $1/6$ 来自六个真实**平移**，先于共同的有限等型投影。§2.2 将 JLK primitive-ray 代表换成全标签时另有已记的原整体单位；必须先按那一节把源换到 (ER2)，不能机械再乘一个 $1/6$。
+
+### 60.4. 辅助投影及整性
+
+若使用 $D=\sum_{u\in\mathbf F_p^\times}\widetilde u^{-1}[n_u]_*$，
+其在紧负 $\pi$ 分量上的实际标量为
+\[
+ d_\pi(D)=\sum_u\widetilde u^{-1}\iota_\pi(n_u)
+       \equiv p-1\pmod p.
+\]
+因此
+\[
+ z_0(D)=-\frac23\,d_\pi(D)\mathcal U_\beta^{\rm raw}.
+\]
+$n_u$ 的 CRT 规定只保证上述同余，不允许把 $d_\pi(D)$ 写成 1。
+
+上述比较先在有理 motivic/étale 实现中成立。两边已由完整推前和 (ER2) 构造成同一个整 $T$ 格中的类；$H^0(K,T/p)=0$ 使 $H^1(G_{K,\Sigma},T)$ 无 $p$ 挠，故有理相等给整相等。原坏条件对同一 Robert 源已有 $I^3$ 系数消失；这项主圆分特化因而不提供新的模 $p^2$ 非零门。后续继续 §59 的整 Picard/双范数障碍。
+
+原典核对：Schappacher–Scholl [原文 §1.1](https://irma.math.unistra.fr/~schappa/NSch/Publications_files/1991e_AJSNSch.pdf)及 [1991 勘误 p.815](https://link.springer.com/content/pdf/10.1007/BF01459273.pdf)；Kings [Thm.1.2.5 的证明及式 (9)](https://arxiv.org/pdf/math/0003113)；Huber–Kings [Lemma 2.2.3、Thm.2.2.4](https://arxiv.org/pdf/math/9712295)；Kings [Defs.2.2.5/2.2.7/4.2.2、Thm.4.7.1 与 Lemma 4.7.2](https://arxiv.org/pdf/1304.7161)。

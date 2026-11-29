@@ -18,8 +18,8 @@
 - 私库14:53:10 UTC，main 8a2cd9b843682a141ea566dbbeda788acdd5193b。
 四README依次blob 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；实际diff空，QUEUE保持。
 
-14:57执行器再次失联，17:38:32实际探测仍“No usable execution environment”。每小时实际pull要求当前因服务不可用未能完成。根README8备用API只保存小文本，**API读取从未计作pull**。恢复后先检查残留，实际两库pull并只读四README差异，再继续终端发布；不要重放已经API发布的旧本地任务。
-2026-11-29 17:47:36 UTC备用通道已读公开 7834888e50c44106119218a3af324f3699dcca3a、私库 abe4396277c31206fd22dc81fe8f67813fa83635；四README同blob，QUEUE保持。
+14:57执行器再次失联，18:09:52实际探测仍“No usable execution environment”。每小时实际pull要求当前因服务不可用未能完成。根README8备用API只保存小文本，**API读取从未计作pull**。恢复后先检查残留，实际两库pull并只读四README差异，再继续终端发布；不要重放已经API发布的旧本地任务。
+2026-11-29 18:12:57 UTC备用通道已读公开 57fece38d30919b27789bd84cf546f4ee2f58500、私库 b38eb87048600a88fa76eba44ae73d218ade45e4；四README同blob，QUEUE保持。
 14:42短暂恢复时重建blob:none/稀疏/256历史；持久盘满，活动工作树/gitdir/objects/index在/dev/shm，旧持久草稿保留。精确路径和恢复经过见[恢复记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。两次实际pull均确成功，不用API覆盖其时间。
 
 ## 原 E17 与固定 S
@@ -34,7 +34,7 @@ R1077至§47：[双二次余循环卷](results/R1077-e63-biquadratic-cocycles-an
 
 ## 原 E±89：真实整杯与当前独立前沿
 
-R1078已推§§1–37、§§41–59；§§38–40冻结原稿待执行器（§40另有blob及原加条），不假登记。[第二框卷](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)至§56，近文件上限，勿再加长。
+R1078已推§§1–37、§§41–60；§§38–40冻结原稿待执行器（§40另有blob及原加条），不假登记。[第二框卷](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)至§56，近文件上限，勿再加长。
 §§41–48付原89 type、两第二框、秩零伙伴、真Mordell Hilbert/同点双张量及−3/8回返；零中心仍零，所有偏移/共轭/prime-to-p因子保全。
 §§49–51原signed升层首惯性与秩零X杯在新增ℓ非零；一次p成本回旧H²自由方向。全部真实辅助评价张成D∨，把它们强行共同因子化到一线已等价加入dimD≤1，未付。
 §§52–56原三二点F给W/Hom射线；Miller真4U端点及完整ℓ轨保。Zℓ(Xᶜ)在π有限非零、β严格0；Weston原H¹(K,L)=Fp w，signed首差精确为uℓ[Zℓ(W)−locβZℓ/locβw·w]，不是原H²秩界。
@@ -44,7 +44,7 @@ R1078已推§§1–37、§§41–59；§§38–40冻结原稿待执行器（§40
 - §58真实全轴y积比=μ₆(β/π)³，端杯第二槽平凡部分−12u_(1,2)∪κ(β/π)，实际一动机将d(−1)返回d；其它角未删，原坏到负Tate类未付。
 - §59 对每个原严格P所切J/M，原杯评价零⇔X∈Norm_(NJ/M)(NJ)×。已付全部局部分解、整除子和循环Hasse论证；继续同一X的真正全局范数障碍/整Picard生成性。
 
-**双槽回返的新识别正在根核**：完整射影ℓ斜率包的norm保两槽和全部Miller；[p]_*整紧化有真实一次p。固定母z₀系数TπE89·〈χ〉；其modp²必要零不能当新非零门。代理已通过SS/BL/Kings真moment识别回原β Robert源的主圆分特化（声称准确−2/3，根在逐原典核），因此继续原Picard，不重复同一Katz缺口。未审核部分不写已证编号。
+**§60真实Eisenstein返回已付**：原[p]推前紧类z₀raw=−(2/3)Uβraw，Uβ按正向(A,B)、完整O标签定义。SS1991勘误的唯一反演、Kings的N²/整moment、一次p及原六平移1/6均核准；含D时另乘实际dπ(D)≡p−1，不把它设1。§2.2 JLK整体单位仍保。此处正回旧I³的原β主圆分特化，不再将其模p²必要零作新非零门；继续§59 Picard/双范数。
 
 ## 固定 389a1：全 Cartan 与真分歧 CM
 
@@ -68,5 +68,5 @@ R1073固定N/N′/N5跨p非零已付，但原坏到完整母零未付；Q非群�
 
 [v22记录](notes/2026-11-29-original-krylov-native-v22.md)。v21原生产run46220094927/job141212618922于09:13:32超21000s/124，306父返回、boundary96/306，非OOM且未PASS。
 v22 software源86535e20039ca1e87086c926286cc2adbd9b7a47/run46264245823/job141350525537真实PASS，根核五对RESULT/SHA及完整attached；只证软件。
-原生产source53100ada5da2c29b1e03ce5fa06b10dc87590a3f/run46267290603/job141360000052，13:25:07开始计算，17:20前后仍in_progress，完整生产日志尚未取得，不称PASS、不重复启动。13:23账户14库共11未完成job，加一12≤20后只启动一次；新启动前需刷新全账户额度。
+原生产source53100ada5da2c29b1e03ce5fa06b10dc87590a3f/run46267290603/job141360000052，13:25:07开始计算，17:51:45根核仍in_progress，完整生产日志尚未取得，不称PASS、不重复启动。13:23账户14库共11未完成job，加一12≤20后只启动一次；新启动前需刷新全账户额度。
 保112/103/software全部hash、G14先行、两底层hook、306 B/H/Y/X、8投影、多乘数、postideal和四端点。全部原域shadow只给固定系数ℓ的AJ门，r变并非p变；即使生产PASS也不完成主目标。
