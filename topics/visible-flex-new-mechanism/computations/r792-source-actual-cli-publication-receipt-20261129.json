@@ -1,0 +1,25 @@
+{
+  "run_id": "46205531661",
+  "staged_branch": "astra-8cdb3418-r792-reviewed-full-shape-sources",
+  "started_at": "2026-11-29 00:15:49 UTC",
+  "scientific_evaluations": 0,
+  "rounds": [
+    {
+      "before": "fc4bdbc785ab389279f62eed54eb0b8d5f4b4ab6",
+      "after_actual_pull": "0444ac1c142d9c1fbb540e40f07af136c9488da5",
+      "public_utc": "2026-11-29 00:15:55 UTC",
+      "public_readme_blobs": {
+        "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+        "topics/visible-flex-new-mechanism/README.md": "d0432faff569c8e9af7ed4809847e12880976c11"
+      },
+      "private_after_actual_pull": "dbe99918a8b4bddb32f995cc4475940553e9e626",
+      "private_utc": "2026-11-29 00:15:57 UTC",
+      "private_root_blob": "1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a",
+      "queue_current_session_ongoing": true
+    }
+  ],
+  "pushed": true,
+  "staged_commit": "fc4bdbc785ab389279f62eed54eb0b8d5f4b4ab6",
+  "pushed_commit": "1e921ef5b30d9315cc4e8c32b7243c52de32ff73",
+  "completed_at": "2026-11-29 00:15:59 UTC"
+}
