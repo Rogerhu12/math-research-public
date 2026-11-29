@@ -101,19 +101,13 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 
 ## 7. 当前完整域方向与真实后缀
 
-全部早期欠项保[0d83原open](https://github.com/Rogerhu12/math-research-public/blob/0d83a20361f42dc65b3ea48bd3627e8e16ec0380/topics/visible-flex-larger-amplitude/open.md)，本节此前全文保[fa8608c](https://github.com/Rogerhu12/math-research-public/blob/fa8608c15a2dc168017aac906cfe1aafed0c6f26/topics/visible-flex-larger-amplitude/open.md)。§1–6原文保留；每证明全来源在[续索引](results/INDEX-after-R770.md)，各真实任务、原预算/终态/取消/规则真读在[HANDOFF](HANDOFF.md)。
+§1–6原文保留；此前本节完整责任及结论见[fa89519固定全文](https://github.com/Rogerhu12/math-research-public/blob/fa89519a8aea2daf57dfb7997a783d69c453c853/topics/visible-flex-larger-amplitude/open.md)，更早欠项见[0d83原open](https://github.com/Rogerhu12/math-research-public/blob/0d83a20361f42dc65b3ea48bd3627e8e16ec0380/topics/visible-flex-larger-amplitude/open.md)。完整证明/源参在[续索引](results/INDEX-after-R770.md)，原预算/实际终态/规则真读在[HANDOFF](HANDOFF.md)，不重做已付结论。
 
-- **厚双帽有限非线性。** [R814](results/R814-two-cap-double-kernel-with-nonzero-integrable-tilt.md)已给同一j2/j3真双核/非零二阶tilt、4/5/6横截和厚参考，小幅三次余项不代宏观解。[R816](results/R816-scalar-Darboux-inverse-design-and-two-cap-planar-development.md)付单高度/一个冻结径向E、真实整rim/周期和两端平面发展；71按原预算求同实际F0完整Gram及全几何。R817排有限height和特定warp的精确解、R823排有限shape的精确解，都不直接排正容差。
-- **全角奇核与偶Gauss。** [R821](results/R821-full-angular-Codazzi-elimination-and-finite-tilt-cap-closure.md)付全Codazzi/真两rim矩/热核/均值费用及有限tilt；74真实无限角尾付完整G/Gφ、两端世界发展、正支和全球。[R824](results/R824-full-odd-kernel-and-finite-angle-two-ray-closure.md)将全奇Gauss变成固定even下真齐次核，完整偶Gauss、两ray角及两分量位置仍收费；旧even跨径.145不足sin倾角.22所需>.1476，旧j3核有限tilt功能0。改动even后重求真有非零tilt奇核，不能只据小奇异值或任意缩放授解。
-- **整像与厚度。** [R820](results/R820-eccentric-cap-and-inclined-grip-force-positive-whole-shape-distance.md)对原R680实际全场付含反射δE>0及D/握/held/reach，rr仍依角。任何新闭球须在自身同场付净空、水平宽度、孤立圆柱截层及全reach，不能继承原guide的几何。
-- **完整多轴中央及真实双肩。** R815/818全相中央/端frame/幅宽和正K分支仍真，但[R819](results/R819-single-core-axis-negative-shoulder-chord-and-relative-Gram-obstruction.md)排指定单轴整体：弦>.370对材料长<.329，Gram>.264；72全29输入未运行。R822真腰弦<.296和有限第二轴模块释放位移，raw尖钟不能铺全宽。[R825](results/R825-two-reach-obstructions-and-an-exact-macroscopic-four-shoulder-waist.md)进一步以全局双球排原积分腰高、以真全材料弦弧排固定.70腰，两版73均未运行；新全四肩腰meridian付全部原长度/两端位置法向/空间两jet、真实Gauss及截线reach≥.185，实际整初面D<6.067。73必须把这些真数据和多轴中央接入全部13图、全phase/空间/frequency精化，仍欠非腰角向、世界monodromy和整面reach。
-- **全周期quarter。** 68/70保原plain/prebent两g各metric/tube、全部60报告/60mesh及13/25/49相；同时付强Codazzi/Gauss/两端六jet/pose/两period/真缝后完整Gram。弱平衡与Cauchy germ不代整个肩域。旧R804指定x柱帽已排，换真g后全部条件重付。
-- **原负握与左部传递。** R803/805/807及67在同宽负K握g；R811真特征付双Gram/周期，g_ss欠；R812仅排特定时间正则精确族，不排强C²连续或1e−6路径。69全包未运行。R796/799/800与59/62付真实左帽/领/roll/袖小幅传递，仍欠宏观中央/右头/全管；R806短弦只排指定解析出射迹。原60/65等全末失败不改写成一般不存在。
-- [R826](results/R826-actual-thickness-forces-zero-two-ray-winding.md)用真实厚帽、短材料经线迫|theta|<.274两ray的principal lift；真实空间反射下1e−6 Gram也成立，不需误差导数。精确potential偶角费0、奇角费theta；近似S角仍须另与真实世界角比较。
-- [R827](results/R827-clamped-rank-one-Codazzi-rigidity-and-finite-tilt-determinant-cost.md)证明两全rim归零的rank-one Codazzi张量为零，并以真实trace变差量化非零odd tilt的even det费用；仅reach不控制该导数。R817有限高度的open-collar特例已有Hu附录A.1，引用已补，不能把其even局部逆直接移作当前厚j2/j3宏观逆。
-- [R828](results/R828-conformal-inverse-design-and-nonlinear-all-mode-rim-corrector.md)正向一次设计单g并冻结：等温mean IVP、全部无穷rim由一个真实标量自洽+二维系统修齐；两ray角/径向终态/正余长也有局部真修正。适用性按实际非小core出口误差及剩余窗口，不把核心缩小或省略非零Gauss、两位置/全reach。76从该全系统继续真实有限解。
-- [R829](results/R829-uniform-spatial-opening-through-both-entire-negative-cap-shoulders.md)紧支腰时钟与严格双曲有限传播将两真负帽肩完整径向贯通，接整lip、同一负帽竖片及两中央全宽开带；原两g所有相位共用正但未定量角宽，同g/C²/片内.1821法球已付。不是整角圈/正帽或跨其他图reach；73原多项式钟不被悄然替换。
-- **原后缀与持续义务。** 43/44等取消且旧坐标失存，63/64新零/后缀各保原全预算，不能把旧同hash当点已恢复。57原四科学全0/60件已完整解释，实际旧发布501次超题容量后journal超100KB退出1；38源/60件全身份保、raw未入库，不重跑；其余原活动任务自然继续，不以子问题或局部返回收尾。
+- **同一厚径向g与有限双帽闭合。** R814真j2/j3双核、非零二阶tilt及厚参考成立；R816单高度/冻结E/两端平面发展，R821全角Codazzi/真两rim矩/mean费用，R824整奇核/偶Gauss/两真实ray角与位置均已付。旧even跨径.145不足所需>.1476、旧j3核有限tilt功能为0。R826真实厚帽和短经线排非principal角支（真实反射下1e−6亦可），近似势角仍须比真实世界角。R827两端归零rank-one刚性与有限tilt的det费用须保trace变差，reach不控制该导数。R817/823只排指定有限谱精确解，不排正容差；R817 open-collar特例Hu附录A.1归属已补。
+- **一次逆设计后冻结。** R828给等温mean IVP、全部无限rim的真实标量自洽/二维系统，以及两角和径向出口的局部修正；有限非小core的真实适用条件和余长须支付。76用完整15输入、三族原18stage及各同场三级69/7求全部非零Gauss、两位置与真实厚度；物理相位不换g。71/74/75均已全预算返回但真实g0 Gram与曲率失败；74三个、75前两个场分别付其自身连续整像held/握/含反射δE，不能替代度量及reach。
+- **真实四肩与多轴中央。** R815/818原中央小域结论保，R819真实弦>.370对长<.329排指定单轴整体，72全29输入未跑。R822有限第二轴模块释放位移但raw尖钟不能铺全宽。R825双球和全材料弦弧排73两旧未跑腰；真四肩meridian付原长度/端位/法向/两jet/Gauss和截线reach≥.185，整初面D<6.067。73第三版保38输入/原四族三层60报告60网/13–49相；原两plain实返AttributeError0报告，修复g.m/g.n后独立重建全部四族，旧两prebent自然继续。原多项式钟不与R829紧支钟混用。
+- **真正空间肩片。** R829在两原g全相上贯通两个完整负帽肩/全lip/同一负帽竖片与中央全宽开带；R830在plain任意紧J⊂(0,.9]上接两真实非刚正帽，把四完整肩和两帽片接成一张实际材料开环带，同g、C²及片内.1821切球。六真实空间控制付全SE3端位，细层只用形状幅值，不假设CK导数小。仍欠全角圈、统一穿零相、其他图配对及完整握持闭面。
+- **全周期和原左部。** 68/70保plain/prebent各metric/tube原四族60/60与13–49相，全强Codazzi/Gauss/两端六jet/pose/双period和真实缝后Gram并付；弱平衡不代等距。R811只付双Gram/period，g_ss欠；R812只排指定时间正则精确族，69全输入未跑。R796/799/800与59/62付左帽/领/roll/袖小幅，宏观中央/右头/全管仍欠，R806只排指定解析迹。
+- **全场几何与原后缀。** R820仅原R680 guide同场付握/held/reach/全E(3)，原rr依角，新场几何逐一支付。R798全Bour/link=1及三torus部分、R802 guide、小幅和R804指定帽障碍保。57实际四科学0/60件已完整解释：发布501次超题容量后journal超100KB而exit1，38源/60整身份保且raw未入库，不重跑。43/44等原取消/失存与63/64新零/后缀按各原run全预算分责，同hash不补旧坐标。其余原任务自然持续。
 
-全部几何比例、一个固定g、全域1e−6与同输入空间/频率/时间精化须在同一个闭场上同时成立；未做到即接着真实欠项。根§15保全部源参/run/整身份及必要结论，不以保存raw代替解题。
-
+全部几何比例、一个固定g、全域1e−6与同输入空间/频率/时间精化须在同一个闭场上同时成立；未做到即接着真实欠项。 根§15保全部源参/run/整身份及必要结论，数值raw留runner。

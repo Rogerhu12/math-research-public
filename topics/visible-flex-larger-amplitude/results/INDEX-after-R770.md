@@ -358,3 +358,7 @@
 ## Run57四原科学全末与原发布失败的实际分责
 
 [完整结论](../notes/2026-11-29-run57-four-incoming-collar-scientific-terminals.md)：原46188218614/1四worker全部0、完整60报告每件13相；最细真实Gram 443170.079/323295.541/298332.772/323490.927，两个端点弦欠仍1.66–1.76。原科学已在23:09完成；发布器501次测得投影>200MB，最终01:29:32 journal触100000单件限制抛ValueError，job失败。这是实际原完整返回，38源/60整文件及日志全身份齐，60raw从未入库，不再重跑科学也无raw可退。
+
+## R830：真实两帽与四个完整肩接为一张宏观相位开环带
+
+[完整17123B证明](R830-all-four-entire-shoulders-and-both-actual-caps-on-a-macroscopic-phase-annulus.md)在plain R808任意紧J⊂(0,.9]取两个实际非零曲率正帽弧，真实CK collar、负n凸组合和quadratic-over-positive控制全Gauss主曲率，再用六实空间脉冲付完整SE3端位。核心端点逆邻域独立于后继薄层的CK导数，真正双曲有限传播接全四肩/整lip/两帽/全宽中央，一张同材料环带C²且自身全部pair .1821。全角、零相统一和R809混合g不包含，73源码不替换。
