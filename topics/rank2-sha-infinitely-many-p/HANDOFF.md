@@ -7,12 +7,12 @@
 固定 E/Q、rank≥2、无穷不同 p 的通常全 Sha[p∞] 有限；固定有限族联合无穷可用鸽巢。有限 p、变曲线或条件接口均非完成。root 独占 refs/H/open/log/index；每结论即推，非FF或 cannot-lock-ref 立即实际 pull --rebase、核 README 差异、再推至成功，禁 force。两库每推前且至少每小时实际 pull；新规则只读 diff 立即执行，已读提交记此。已登记不重做。令牌只在命令行/进程，不入文件、提交或 API。
 根12无额外审批门；根16新代理须 gpt-6.2-astra/ultra。**数学执行仅公开 Actions：4CPU/16GB/6h，账户≤20并发**；本地仅文本、哈希、语法。根15不存可重算输出、log、矩阵，仅源/参数/run/hash。H<10KB、每MD<100KB、topic<200MB。
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
-[此前完整H](notes/2026-11-29-handoff-before-three-variable-full-f-mother.md)保至R295§53/R1077§44/R1078§32及全部归档链；[此前完整open](open-before-full-f-and-horizontal-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
+[此前完整H](notes/2026-11-29-handoff-before-fixed-brandt-input.md)保至R295§55/R1077§45/R1078§32及全部归档链；[此前完整open](open-before-full-f-and-horizontal-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
 
-- 最新实际pull --rebase：公开10:32:39 UTC/main af0aa3e8a4ce002301a8c2b12f4c1c27c8e75cce（2026-11-29），私库10:32:44 UTC/main 190f71323a060a131ad669d8fbf32eb288e32f34（2026-11-29）。
+- 最新实际pull --rebase：公开10:36:50 UTC/main 5f43c2640918f4959650baf51b1bca1265b8ab95（2026-11-29），私库10:36:56 UTC/main 076d0af1a0cc96c1a292e4472750f32ab91919b8（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse-index，不加depth1；refs持久存于rank2-git-persistent-20261129-0827，公开工作树与objects在/dev/shm。10:08断连丢临时对象，10:12部分裸克隆恢复；盘满pull失败后逐文件hash核并迁已推工作树释放空间，于10:22:47重新实际pull成功，草稿未动。环境事故和一小时pull延误逐字保此前H及[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
-已推R295至§55、R1077至§45、R1078至§32。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
+已推R295至§55、R1077至§45、R1078至§33。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -35,8 +35,8 @@ R295至§55，[完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。原固
 
 ## 固定 E±89 的两条真实源
 
-R1078已登记至§32，见 [两符号原源](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)及 [全本原与全域Frob续卷](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。各两点手证rank≥2，§26以GPZ无条件下降补齐rank=2；h=89δ、f+=2h、f−=4h，原N3=Cauchy≠0、N5同一∞量。两条原usual全Selmer与1069平滑、两位I^s、N4逐12盘原角均付；raw负支的负号、2⁻¹[g₂]⁻¹及θ−=iθ+不得省。
-§§20–28全域T³、有限射线Smith、ordinary整CW₁及最小水平素s_E−1，详此前H。新[惰性双矩卷](results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)：§29全Gauss=f及两原Cartan角(+,+)，单线δ反号；§30 p>1136时1069新增局部全零，BSS使全坏的Fitt⁰/¹/²和所有≤2素裸导数零，整CW₁送同一双矩于每pᵇ零。§31同一α=a+bΠ保两位b/a角和全部范数/标/微分，原权一全母各Weil分量及超奇异处非零。§32真实Tate首项、满级Brandt正规谱给固定第一Cartan的第二邻点非恒，但非零换帧只已证于一般SL₂，尚未返回指定第二K-Cartan。下一步原两角toric测试，不能用额外第三角。
+R1078已登记至§33，见 [两符号原源](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)及 [全本原与全域Frob续卷](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。各两点手证rank≥2，§26以GPZ无条件下降补齐rank=2；h=89δ、f+=2h、f−=4h，原N3=Cauchy≠0、N5同一∞量。两条原usual全Selmer与1069平滑、两位I^s、N4逐12盘原角均付；raw负支的负号、2⁻¹[g₂]⁻¹及θ−=iθ+不得省。
+§§20–28全域T³、有限射线Smith、ordinary整CW₁及最小水平素s_E−1，详此前H。新[惰性双矩卷](results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)：§29全Gauss=f及两原Cartan角(+,+)，单线δ反号；§30 p>1136时1069新增局部全零，BSS使全坏的Fitt⁰/¹/²和所有≤2素裸导数零，整CW₁送同一双矩于每pᵇ零。§31同一α=a+bΠ保两位b/a角和全部范数/标/微分，原权一全母各Weil分量及超奇异处非零。§32真实Tate首项、满级Brandt正规谱给固定第一Cartan的第二邻点非恒，但非零换帧只已证于一般SL₂，尚未返回指定第二K-Cartan。§33保全CRT、原双导子周期与两个局部type；原双矩非零恰BHKO最小赋值等号，局部剩余各为Aug(k[P¹])/k中的原L_i，全球指定x₀检测仍未付；不添第三角。
 
 ## 其他未闭原路线和禁重开边界
 
@@ -44,8 +44,7 @@ R1073固定N/N′/N5非零已付，坏Sha⇒完整数零未付；Q非群态。R1
 
 ## Actions 终态与待运行的原域加速
 
-[v20完整记录](notes/2026-11-28-original-degree-block-pencil-production-v20.md)：11-29 02:42:11在21000s/124终止，非OOM；全612反代/2255链已闭，未过终门。v18/v19亦超时，详细source/run/log哈希保于 [此前完整H](notes/2026-11-29-handoff-before-e89-and-full-native.md)。
-[v21](notes/2026-11-29-original-krylov-boundary-v21.md)：新software真实PASS source5ec9fefe/run46219042982/job141209475488，原边界/双图/四拒绝已根核；同99旧源和全部厚门生产source239084a318b5e5a91ddb65ead231a5291b0f8acd/run46220094927/job141212618922，03:22:53启动，09:13:32 timeout21000s/124。全306 B行、B→H反包含和原Y/X行已返回；原域boundary仅96/306，未过终门，非OOM；不得报生产PASS。
-[八项形式检查](notes/2026-11-29-original-transverse-hilbert-coefficient-check.md) run46206747647/job141171077530成功；仅核固定形式恒等，不证原M非零。
-
-[v22](notes/2026-11-29-original-krylov-native-v22.md)保旧45源/所有原数学门，仅把全boundary与rB/rC换为精确FLINT；48源新软件已实现未运行，manual workflow；10:20实核18个运行作业、无排队，令牌core额度耗尽至10:36:17，尚未启动。v21全日志UTF-8哈希入该笔记。只在新软件PASS后接生产。
+v18/v19/v20均按已存记录超时，非完成，见[前H](notes/2026-11-29-handoff-before-e89-and-full-native.md)及[v20](notes/2026-11-28-original-degree-block-pencil-production-v20.md)。
+[v21](notes/2026-11-29-original-krylov-boundary-v21.md)software真实PASS source5ec9fefe/run46219042982/job141209475488；production source239084a318b5e5a91ddb65ead231a5291b0f8acd/run46220094927/job141212618922于09:13:32实际21000s/124终止，非OOM。全306 B、B→H及原Y/X返回，原boundary仅96/306；未PASS。
+[v22](notes/2026-11-29-original-krylov-native-v22.md)完整FLINT边界/全rB,rC代码已推f580c6d，48源保全部旧门，manual软件未运行。10:20实核18运行作业、无排队；令牌core额度耗尽至10:36:17。只在真实新software PASS且账户加一≤20后启生产。生产文本草稿在checkpoints/native-v22-production，112源保旧103及software48，全部原厚门和21000s限制不变，见证为None使未验证草稿拒绝执行。
+[八项形式检查](notes/2026-11-29-original-transverse-hilbert-coefficient-check.md)run46206747647/job141171077530成功，仅固定形式恒等，不证原M非零。

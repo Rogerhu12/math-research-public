@@ -619,3 +619,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R295§55：全局范数根框与同一原角的完整第三位
 
 在D≠0盘取真Hodge根，全部邻点t_C^d=−p，物理常数c_*与框误差保全；Katz联络u=−γ⁻¹/(e^p−t^d e)。原k=p(p−B)第三位是三项系数之和，含一次Fermat缺陷及必须保到p²的项；非零才付主门。 [同编号全文](results/R295-original-s-negative-rays-and-integral-sphere-readers.md)。
+
+### R1078§33：原双Cartan矩的中心特化与两条剩余测试线
+
+完整CRT和Gauss把原矩等同原始双导子Hecke中心值的最小赋值；BHKO周期比较把它送指定B₃测试值。两个真实局部type分别约化为Aug(k[P¹])/k及原L_i直线；全局同点检测仍未付，另添反圆分角不能替代。 [同编号全文](results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)。

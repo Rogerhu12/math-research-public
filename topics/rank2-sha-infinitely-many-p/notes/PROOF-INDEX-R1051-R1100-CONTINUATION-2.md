@@ -61,3 +61,7 @@
 ### R1077§45：同一母的第一权延拓与保实际Frobenius的一处薄格
 
 原边际∂t=∂z/126非零，未去p仿射零质量由两非零项准确互消；真Hida经典权的全Gauss比较与固定深角色给仅依H的解析单位，识别三变量母。单未分歧列pᵐ薄格精确为hᵐ/(1−h)原单边L，补项在该域全消，仍未给独立原低矩非零。 [同编号全文](../results/R1077-e63-biquadratic-cocycles-and-integral-anti-moments.md)。
+
+### R1078§33：原双Cartan矩的中心特化与两条剩余测试线
+
+完整CRT和Gauss把原矩等同原始双导子Hecke中心值的最小赋值；BHKO周期比较把它送指定B₃测试值。两个真实局部type分别约化为Aug(k[P¹])/k及原L_i直线；全局同点检测仍未付，另添反圆分角不能替代。 [同编号全文](../results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)。

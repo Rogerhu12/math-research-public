@@ -206,3 +206,48 @@ $d$ 依 $p,M,\ell_1$ 固定，故两指定顶均可由一条真实 $\ell_2$ 同�
 最后，$\operatorname{SL}_2(\mathbf F_{\ell_2})$ 作用在原 $L_2$ 权上的线性轨道张成全部质量零的线函数（工作在 $\overline{\mathbf F}_p$）。其各权质量为零，因 $p\mid\ell_2+1$ 且各离散对数等重。反向，对给定非零加法频率按 (AP1) 先用对角改变使其 Fourier 值非零，再在平移子群上按该频率投影。所得向量在无穷线为零，在仿射线为该纯加法特征乘非零常数。所有非零频率给出在此仿射线上的全部点差；变换遗漏线即可张成整条射影线的全部点差。既然 (AP2) 非恒，必有一个真实 $\operatorname{SL}_2$ 换帧的第二 $L_2$ 使双和非零，第一标尺与驯标自始至终已固定。第二个框架若局限于原 CM 标尺上的乘法及共轭，只会把 $L_2$ 变为 $\pm L_2+c$，而常数项被实际未加权分配消去。上述存在的换帧尚不能认作这一组原框架，故不从此结论断言主定理。
 
 [Codogni–Lido，Spectral theory of isogeny graphs，定理 1.6，§2.2](https://arxiv.org/pdf/2308.13913)。
+
+## 33. 两条原不可分裂Cartan角的中心特化与剩余测试直线
+
+固定 AF、AK 的一条物理曲线 $E_{\pm89}$，$\Lambda=\Pi\mathcal O$ 以该曲线的良约化微分规范。取惰性研究素 $p>1136$，两个不同的惰性有理素 $\ell_i\equiv-1\pmod {3np}$，$f=n\delta$，$F=f\ell_1\ell_2$。$R_i=\Pi/\ell_i$，$T_t=t\Pi/f$，每处 $L_i$ 为 (AF2) 的实际 $p$ 商字符，$\chi_i(t)=\zeta_p^{L_i(t)}$。$\chi_i$ 在 $\mathbf F_{\ell_i}^{\times}$、$\mu_6$ 及 $\delta$ 上平凡，最后一项由 $\delta^2=-3$。类数一给全域理想角色 $\chi_i((a))=\chi_i(a\bmod\ell_i)$，且 $\chi_i(\bar a)=\chi_i(a)^{-1}$。以下先对两条原 CM 标尺作特征零求和，再在原研究位约化。
+
+### 两乘性特化的混合首项
+
+写 $S(C,D)=\sum_{U\in C+D}G(U)$，$G=d\log V_f/\omega_E$。对任意固定 $C$，$\sum_D S(C,D)=0$ 在特征零成立。事实上按 $C$ 先商，再用 AF 的未加权邻接因子 $\ell_2(1+\varepsilon(\ell_2)^{-1})=0$。固定 $D$ 同理。因 $\chi_i$ 各非平凡，去掉坐标轴亦不改变双边和。因此
+$$
+ \begin{aligned}
+ P(\chi_1,\chi_2)&=\sum_{C,D}\chi_1(C)\chi_2(D)S(C,D)\\
+ &=\sum_{u,v\ne0}\chi_1(u)\chi_2(v)G([u]R_1+[v]R_2)\\
+ &=\sum_{C,D}(\chi_1(C)-1)(\chi_2(D)-1)S(C,D).
+ \end{aligned}                                                       \tag{AQ1}
+$$
+两处水平的全部非零原标记均与 $f$ 标不碰，$S(C,D)$ 在 $p$ 整。取 $\varrho=\zeta_p-1$，则 $P/\varrho^2$ 在研究位整，其剩余正好是原 (AF2) 的 $\mathcal K_{\ell_1,\ell_2,1}$。因此该量非零当且仅当 $v_p(P)=2/(p-1)$，其中 $v_p(p)=1$。
+
+用 (AF1) 中的全 $G(z)=\sum_t\varepsilon(t)X(z-T_t)$。每一项的原点 $[u]R_1+[v]R_2-T_t=w\Pi/F$，其中 $w\bmod f=-\ell_1\ell_2t$，$w\bmod\ell_1=f\ell_2u$，$w\bmod\ell_2=f\ell_1 v$。$\varepsilon(-\ell_1\ell_2)=-1$，而 $\chi_i(f\ell_{3-i})=1$。故整和是 $-\sum_{w\in(\mathcal O/F)^\times}\varepsilon(w)\chi_1(w)\chi_2(w)X(w\Pi/F)$。用 Eisenstein–Kronecker 的恒等 $X(z)=K_1^*(z,0,1;\Lambda)$，先在绝对收敛的 $\Re(s)>3/2$ 写 $\sum_{\lambda\in\Lambda}\overline{z+\lambda}/|z+\lambda|^{2s}$，再延拓到 $s=1$。换元按全部原剩余类合成每个 $(a,F)=1$ 的 $a\in\mathcal O$；尺度在 $1$ 处为 $F/\Pi$。单位作用后每个理想得到六项，其共同理想角色由 $\psi((a))=a/\varepsilon(a)$ 决定。于是
+$$
+ P(\chi_1,\chi_2)=-6\frac{F}{\Pi}L(1,\bar\psi\chi_1\chi_2)
+                 =-6\frac{F}{\Pi}L(1,\lambda),\qquad
+ \lambda=\psi\chi_1^{-1}\chi_2^{-1}.                              \tag{AQ2}
+$$
+第二等式把理想作复共轭，$E$ 在 $\mathbf Q$ 定义故 $\psi(\bar{\mathfrak a})=\overline{\psi(\mathfrak a)}$。$L$ 是原始值，$f,\ell_1,\ell_2$ 上的角色均分歧。更换两个 $R_i$ 仅乘单位 $\chi_1(c_1)\chi_2(c_2)$ 或其逆，对 (AQ1) 的整首项无影响。物理两支仍分别算自己的 $\Pi$ 和六次 $\varepsilon$。
+
+### 固定双导子 Hecke 角色的规范周期
+
+上述 $\lambda$ 自对偶且无穷型 $(1,0)$。Burungale–He–Kobayashi–Ota 的 §6.1.2 定义惰性分歧处 $\mu_p(\lambda_q)=\inf_{x\in\mathcal O_{K_q}^{\times}} v_p(\lambda_q(x)-1)$。在 $q=\ell_1,\ell_2$，实际惯性像恰 $\mu_p$，故每处为 $1/(p-1)$。原来的惰性 $89$ 与 $2$ 各有非平凡素于 $p$ 的惯性值，故贡献零。$\delta$ 在 $K/\mathbf Q$ 分歧。于是 $\mu_p(\lambda)=2/(p-1)$ 恰为 (AQ1) 的总损失。由于 $6F$ 是 $p$ 单位，(AQ1–2) 给出
+$$
+ \mathcal K\ne0\iff v_p(L(1,\lambda)/\Pi)=\mu_p(\lambda)
+            \iff v_p(L(1,\lambda)^2/\Omega_\lambda)=0 .             \tag{AQ3}
+$$
+最后一步是同书定理 1.11 的 $v_p(\Omega_\lambda/\Pi^2)=2\mu_p(\lambda)$；按研究素良约化选择的 CM 周期与本 $\Pi$ 仅差 $p$ 单位。定理 1.1 在另一个 $r\ne p$ 的反圆分塔的几乎所有正号字符给下界等号，(AQ3) 读的是不附加该字符的原 $\lambda$。
+
+同书引理 3.2 的确定四元数代数在此仅于 $3,\infty$ 分歧。取定义 3.4、3.10、§3.2.3 的原 $p$-整本原 toric 测试向量 $\varphi_\lambda$。公式 (3.7) 在外部字符 $1$、$s=0$ 时用未稳定化向量与实际最优嵌入。$G_0=\mathrm{Pic}(\mathcal O)=1$，故未稳定化环面和为单一 $\varphi_\lambda(x_0)$，并保 $[\mathcal O^\times:\mathbf Z^\times]=3$。此处全部有限导子只有非分裂素，$\lambda,\lambda^c$ 在各处均分歧，故 (3.7) 中删去的局部标准 Euler 因子全为一。固定的 $2$ 次幂、$3$ 与 $\sqrt3$ 均为 $p$ 单位。该测试向量的特征线有实结构。中心特征平凡的 CM 模形式有实 Hecke 特征值，局部测试线的一维性使全向量与其复共轭成比例；取 Hecke 域上的 §3.2.3 本原规范，或在 (3.7) 的分子分母中用同一比例改成平方双线性配对。因此 (AQ3) 正等价于这个指定 $x_0$ 的约化值非零。此处 $B_{3,\infty}$ 用于特征零自守转移；(AN1) 的 $B_{p,\infty}$ 用于原曲线在研究素的几何自同态。二者通过 (AQ1–3) 比较实际读数。
+
+### 两个原惯性位置各自的剩余测试线
+
+以下对 $q=\ell_i$，$k=\overline{\mathbf F}_p$。可将 $B_q$ 的最大整序选为 $M_2(\mathbf Z_q)$，使 $\mathcal O_{K_q}$ 为原不可分裂 Cartan，$T=\mathbf F_{q^2}^{\times}/\mathbf F_q^{\times}$ 在其自身给出的 $\mathbb P^1(\mathbf F_q)$ 上单传递。因为 $\lambda_q$ 的单位角色为正则的 $p$ 阶 $\chi_i^{\pm1}$，其深零超尖表示的 type 是 $\mathrm{GL}_2(\mathbf F_q)$ 的有限尖表示 $\Theta_{\chi_i^{\pm1}}$ 的 inflation。乘未分歧特征不改该 type。$\Theta|_T$ 的特征为 $\mathrm{Reg}_T-\chi_i-\chi_i^{-1}$，可由不可分裂半单元的特征表与 $\dim\Theta=q-1$ 核实。在此有限 type 中有一条 $T$-不变复直线。由于 $K_q^\times=\mathbf Q_q^\times\mathcal O_{K_q}^\times$、中心特征平凡，且 $\pi_q$ 的环面测试直线的重数为一，该直线即 BHKO 的局部测试直线。
+
+令 $D_q$ 是 $k$ 值射影线函数中总和零者对常数的商；$p\mid q+1$ 保证此商有定义。任一稳定整格的 $\Theta$ 约化皆同构 $D_q$。确切地，在 $p$-正则的标量、非平凡幺幂乘标量、互异分裂半单元、不可分裂半单元上，$\Theta$ 的 Brauer 特征为 $q-1,-1,0,-2$。不可分裂情形中 $\chi_i$ 在 $p$-正则元上为一。$D_q$ 的特征恰为射影线置换特征减二份平凡特征，给同一表。在 $D_q$ 上仿射平移群阶 $q$ 素于 $p$，其每个非平凡频率出现一次，平凡频率不出现；$\operatorname{diag}(a,1)$ 传递所有非零频率。因此 $D_q$ 简单，前面的 Brauer 特征等式已决定整个约化。
+
+在原 Cartan 上，若 $[u]\in D_q^T$，则每个 $t$ 的 $u(ts)-u(s)$ 与 $s$ 无关，构成 $T\to k^+$ 的加性同态。因 $T$ 循环且 $p\mid q+1$，该同态是原离散对数 $L_i$ 的一倍，余项为常数。反向 $\sum_s L_i(s)=0$，且 $L_i$ 非恒，故 $D_q^T=k[L_i]$。原始整测试向量的约化非零，故恰张成这条指定直线。两个局部向量均已确定；确认其在全球的指定 $x_0$ 同时被检出，等价于 (AQ3) 的原双导子等号，目前未由测试向量各自在本地非零推出。
+
+[BHKO，定理 1.1、1.11，引理 3.2、3.8，式 (3.7)，备注 4.10 及引理 6.1](https://arxiv.org/pdf/2408.13932)。[Vatsal，*Test vectors for some ramified representations*，§1.3、§2，深零不可分裂环面 type](https://arxiv.org/pdf/1806.07856)。
