@@ -1,0 +1,22 @@
+{
+  "session": "Astra-visible-flex-3f95e8ce-20261129",
+  "utc": "2026-11-29 18:22:40 UTC",
+  "purpose": "Select actual five physical coordinates within the newly certified complete R21 cap at scales .8 through .9, and continue the true native segment before freezing each target",
+  "cap_box": {
+    "lambda": [
+      0.8,
+      0.9
+    ],
+    "height": [
+      -0.228,
+      0.1
+    ],
+    "radius": 0.115
+  },
+  "curvature_certificate_run": 46293421461,
+  "curvature_certificate_job": 141441917714,
+  "full_original_tail_recomputed": false,
+  "actual_whole_fine_donor": "5db6aaf166a1e43c03b1afde8d0e62847ca426b552fdb4a8ddf53a554fd67d90",
+  "all_angle_spectrum_samples": 16384,
+  "independent_physical_starts": 2
+}
