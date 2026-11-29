@@ -138,12 +138,17 @@ def refine(proj,stage,x,steps,top):
         for attempt,rate in enumerate((.075,.035,.015,.006,.002,.0006,.00015)):
             goal=(1-rate)*old
             H[0]=diag+damping
+            # A trial tangent to an exactly active curvature wall may cross
+            # it quadratically. Alternate the existing inward guide, capped
+            # by immutable endpoint slack, without changing any nonlinear gate.
+            use_reserve=attempt in (1,3,5)
+            geometry_rows=proj.buffered(geometry) if use_reserve else geometry
             try:
                 chol=cholesky_banded(H,lower=True,check_finite=False)
                 pool={}
                 dx=zero
                 for exchange in range(3):
-                    A,b,sites=geo.cuts(geometry,dx,top)
+                    A,b,sites=geo.cuts(geometry_rows,dx,top)
                     for r,rhs,site in zip(A,b,sites):
                         pool[('geometry',*site)]=(r,rhs)
                     pool.update(spectral_cuts(geo,models,tables,dx,goal,top))
@@ -154,7 +159,7 @@ def refine(proj,stage,x,steps,top):
                 attempts.append(dict(rate=rate,error=str(error)))
                 damping=min(1e5,damping*3)
                 continue
-            detail=dict(goal=float(goal),rate=rate,mu=damping,cuts=len(pool),**rep)
+            detail=dict(goal=float(goal),rate=rate,mu=damping,cuts=len(pool),inner_geometry_guide=use_reserve,**rep)
             attempts.append(detail)
             if not np.isfinite(dx).all():
                 damping=min(1e5,damping*3);continue
