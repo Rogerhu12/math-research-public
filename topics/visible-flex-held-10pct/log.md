@@ -91,3 +91,8 @@
 ## 2026-11-29 04:53 UTC — Astra-held10-7c4e33ee-20261128 — 真接受M48完整终态保存
 
 [真接受M48完整终态原件保存](notes/2026-11-29-accepted-M48-complete-final-durable-recovery.md)：61完整原件中13旧映射复用、48新及原清单49件27477517B，50create全真成功；guard13→actual14，411件130931199B、旧362映射不变，原件/副本再核。接受raw/physical/run和全部终态trace完整保全，未冒保存原已释放CSR/factor或完成闭族。
+
+
+## 2026-11-29 04:55 UTC — Astra-held10-7c4e33ee-20261128 — .512完整初始及闭图pair来源保存
+
+[.512完整初始及全闭图pair来源原件保存](notes/2026-11-29-lambda512-complete-initial-and-closed-pair-recovery.md)：29原件6146533B/30create全真成功，guard14→actual15，440件137077732B、旧411映射不变，原件/副本全SHA再核。真实入口/全初猜/自然完整RHS和preJ/全表，以及最终和草稿source-only回执保全；不复制活trace或冒目标接受。

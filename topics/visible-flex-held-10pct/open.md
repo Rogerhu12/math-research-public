@@ -6,6 +6,8 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[.512完整初始及全闭图pair来源原件保存](notes/2026-11-29-lambda512-complete-initial-and-closed-pair-recovery.md)：29原件6146533B/30create全真成功，guard14→actual15，440件137077732B、旧411映射不变，原件/副本全SHA再核。真实入口/全初猜/自然完整RHS和preJ/全表，以及最终和草稿source-only回执保全；不复制活trace或冒目标接受。
+
 [真接受M48完整终态原件保存](notes/2026-11-29-accepted-M48-complete-final-durable-recovery.md)：61完整原件中13旧映射复用、48新及原清单49件27477517B，50create全真成功；guard13→actual14，411件130931199B、旧362映射不变，原件/副本再核。接受raw/physical/run和全部终态trace完整保全，未冒保存原已释放CSR/factor或完成闭族。
 
 [从真实.256锚推进同M .512的唯一原计算](notes/2026-11-29-design-lambda512-M48-incremental-actual-start.md)：98651/660997于04:45:34.757081真start，259绑定/完整1717×145/48p initial76d66，同单accepted raw原分支。fresh RAM3626397696≥1913793930、盘18344337408≥2507128832真过；原2e−7/BC/metric/全未知/每J资源门不改，无目标接受冒认。

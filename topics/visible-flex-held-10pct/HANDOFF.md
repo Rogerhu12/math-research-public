@@ -4,7 +4,7 @@
 
 ## 1. 规则、授权与完成门
 
-- 最近实际pull后双README已读锚 `70bebc0795df0940ffb7fa6f0c843821f7d56baa`（2026-11-29 04:54 UTC）。
+- 最近实际pull后双README已读锚 `a56a98430770e33490afc58f360216ee2ad8a6b6`（2026-11-29 04:56 UTC）。
 - 私库04:24:11.346422 UTC真pull，已读4601ac1bc44316ecf2e994ffb41b9c93cc391243；根/课题README空diff。QUEUE本会话/2026-11-29进行中；最迟05:24再pull。
 - 两库至少每小时pull；每结论单commit/push，push前pull/rebase后核双README，变更只读diff立即执行并记锚。NFF/fetchfirst/cannotlockref立即循环，不force。PAT只CLI。H<10KB/单MD<100KB/课题<200MB；§15可再生数组不进Git/Release；§12不加审批或重复门；§16新agent明确gpt-6.2-astra/ultra/forknone。已见API/Actions403不换端点规避，CLI Git正常。
 - 完成须同完整g/参数/t域的闭连通C²嵌入连续族；D=diamF0，H有内点/径≥.2D/逐点固定；不对齐δhold≥.1D、全E3含反射δE>0、全时reach≥.03D、全域全时metric≤1e−6。同g空间/频率/时间精化至机器或求解容差，多t小网格及明确严格存在差距，随后提高比例。两δ可异时；λ<1、有限pair、条件预算、源码准备不算完成。
@@ -19,7 +19,7 @@ run=ROOT/M48-strict-lambda256-incremental-full-J-20261129-a/original-prefix/run.
 
 两完整J/QR、8solve真返，四Newton接受/minα.25/merit拒2；1579→1717，最新完整Newton13acdedaf…，原全部记录/端点/精修保持。首方向normwise4.767956361909215e−26/componentwise1不改历史。临时CSR/factor原流程真清；checkpoint/raw/physical保持。M40完整终态metric1.2172887152626452e−6真拒，只旧初猜；M48原port e60ad/全lift3fdb/dc557不重做。
 
-[同M完整incremental桥](notes/2026-11-29-design-accepted-same-mode-incremental-preparation.md)ee1db已实际消费原accepted_original、完整physical/mean及真owner门，56765/d902ec真0。[新唯一98651](notes/2026-11-29-design-lambda512-M48-incremental-actual-start.md)于04:45:34.757081真start（660997），PID/PGID/SID6/start4185635，目标.512；command ROOT/M48-lambda512-incremental-full-J-preparation-20261129-a/command.json，a70c83579921752b4fbddda762208bd404c72a86d823e68d8180a264f37be216/259绑定，原单accepted raw分支保全1717×145，无伪secant。numeric=ROOT/M48-lambda512-incremental-full-J-20261129-a/original-prefix。fresh RAM3626397696≥1913793930/盘18344337408≥2507128832真过；15a/7633/8593、tol2e−7、RHS8、所有原门不变。备用a63c严格tol仅source-only检查，未选未跑。新8原始start/完整initial清单59d66b19及7自然初始输出清单2e5f867a均已封存待保存；initial_domain18.7406s真过，第1preJ资源门allowed，原完整partials继续，未冒目标接受。
+[同M完整incremental桥](notes/2026-11-29-design-accepted-same-mode-incremental-preparation.md)ee1db已实际消费原accepted_original、完整physical/mean及真owner门，56765/d902ec真0。[新唯一98651](notes/2026-11-29-design-lambda512-M48-incremental-actual-start.md)于04:45:34.757081真start（660997），PID/PGID/SID6/start4185635，目标.512；command ROOT/M48-lambda512-incremental-full-J-preparation-20261129-a/command.json，a70c83579921752b4fbddda762208bd404c72a86d823e68d8180a264f37be216/259绑定，原单accepted raw分支保全1717×145，无伪secant。numeric=ROOT/M48-lambda512-incremental-full-J-20261129-a/original-prefix。fresh RAM3626397696≥1913793930/盘18344337408≥2507128832真过；15a/7633/8593、tol2e−7、RHS8、所有原门不变。备用a63c严格tol仅source-only检查，未选未跑。新8原始start/完整initial清单59d66b19及7自然初始输出清单2e5f867a全部已保存。initial_domain18.7406s真过；首完整CSR449.012145655s、QR1715records/6866arrays及原首方向真返，04:53:58仍live/采样peak1210343424B非终峰，无目标接受。
 
 ## 3. λ1之后的实际完整链
 
@@ -39,7 +39,7 @@ ROOT/dn-work-20261129-a原installer真0；native1b47只旧编译的逐字copy。
 
 ## 5. 保存与恢复
 
-[当前完整保存](notes/2026-11-29-accepted-M48-complete-final-durable-recovery.md)411件130931199B/实际第14版/index0695574e…。本批49新原件27477517B及manifest共50create真成功，guard13→14、旧362映射逐对象不变，原件/副本再核；全部61真接受终态原件（13旧+48新）及完整清单齐，含raw/physical/run/最后Newton/全已终结trace/owner。一次本地request字段错误在上传前真拒，正式格式修正后全成功，历史留存。v13第二网格/held来源、v12首QR/时间来源、v11初始全表等保持；.512新初始/closed-pair来源下一批保存。私有IDs不进Git。
+[当前完整保存](notes/2026-11-29-lambda512-complete-initial-and-closed-pair-recovery.md)440件137077732B/实际第15版/indexc8df677d…。本批29完整原件6146533B及manifest共30create真成功，guard14→15、旧411映射逐对象不变，原件/副本再核；含.512完整入口/初猜/自然完整RHS/preJ/全表与规则、closed-pair最终及草稿来源回执。v14全部61真接受.256终态原件（13旧+48新）及清单齐；v13/v12/v11等所有既有映射保。活.512日志/矩阵未复制；私有IDs不进Git。
 
 旧32244最后03:50:59/176次RAM门未过、无child/observer；准确nonce请求d4ec6c86已真fsync/e508回执，但旧工具join未知，不冒关闭/OOM。37609准确撤销同样join未知；28569/72886原−9不判因。旧288点输出失联前未保存，不伪恢复/不重跑。
 

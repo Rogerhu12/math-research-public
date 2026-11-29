@@ -1,0 +1,20 @@
+{
+  "completed_utc": "2026-11-29T04:55:16.744465+00:00",
+  "actual_creates_succeeded": 30,
+  "new_original_count": 29,
+  "new_original_bytes": 6146533,
+  "all_new_original_and_uploaded_copy_hashes_verified": true,
+  "actual_index_version": 15,
+  "prior_411_mappings_unchanged": true,
+  "total_original_count": 440,
+  "total_original_bytes": 137077732,
+  "index_sha256": "c8df677de85c25485c08c9b783c9895cedee9efa729ec07032feb73eebe4eebc",
+  "index_replacement_receipt_sha256": "da6f0f3bb83344535bf8e77f0e3ec50008aa2afc4e57c5c493a362b1f67474fa",
+  "manifest_sha256": "b89bd800a3281317d17d24592bd20af81103a3c84720b3afa5bcc68b353d2da2",
+  "all_local_metadata_applied": true,
+  "completed_receipt": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/library-preservation-M48-lambda512-initial-and-closed-pair-20261129-a/completed-saving-receipt.json",
+    "sha256": "b0e114606d1afee4782a00be1353ac536d2fdc5bd3a41ffe2b85783b7b68ccd6",
+    "bytes": 672
+  }
+}
