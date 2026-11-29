@@ -177,3 +177,7 @@
 ### R295 §62：有限平坦饱和格与本原整 Wronskian
 
 **已证明。** 真实D-theta矩阵单位取出饱和p格，完整有限平坦p-theta作用保持它。特殊Frobenius水平导数是单Jordan块，Wronskian模p为±(F*s)^p非零；真实[p]=VF下降给次数D除子与p−1+D jet界。原坏角到此整格的独立jet比较仍未付。 [完整证明](../results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
+
+### R295 §63：真 Weyl–Cartan 整格与指定矩阵元非零
+
+**已证明。** 规范Weyl完整Gauss和构造严格T正则减平凡表示，有限平坦分布代数证明整性。原六阶水平项给−7特征本位单位；在明确无穷惰性射线上，保完整68标记的CM Artin回返给原−1特征矩阵元在特征零非零。未将跨位单位当成本位单位，亦未付其与原J′/第二留数的桥。 [完整证明](../results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
