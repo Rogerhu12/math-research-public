@@ -377,3 +377,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1083：四次真端点q因子与conductor-q toric已证明**：原两CM finite types的完整Borel积分给αq=(q+1)^−2，活动βq=q/(q+1)^2，αq/βq=1/q；middle为0，端点全局函数仍在。仅局部Hermitian整式，不推原导数非零。 [完整证明](../results/R1083-quartic-endpoint-q-factor-and-toric-test.md)。
+
+
+**R1083：四次quarter真平均的全部有限局部因子已证明**：保Γav物理范数8/3、α2=2、β2为1和1/2，α389=1/390、两β389=390/389及q处两个toric，完整比为4·389²/390³·((q+1)/q)²；未推全局点标度或导数本原。 [完整证明](../results/R1083-quartic-quarter-translation-and-all-finite-local-factors.md)。
