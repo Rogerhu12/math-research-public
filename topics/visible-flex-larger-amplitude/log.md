@@ -331,3 +331,9 @@ Root核官方job及7894B完整原note：source1a7d6bfeae9949f7ceeca2f9b27dfa9aa1
 官方cancelled；18/18原阶段已返，三最细Gram7.83124647562013/7.074184746038222/8.425885567384997，仅low-yaw三次17/33/65固定实返8.46431141794143/8.287933479518628/9.090588714444348，六jet差.02055988135/.006440323429/0，不授同场度量趋零。另两冻结/207末相21网/child退出未知。 root已核官方job、固定原公开回证Git/SHA/字节、逐阶段实数和当前原表；原命令/源参闭包/首双README/PID与完整报告、末态/网身份均见notes/2026-11-29-run92-official-end-and-returned-scientific-evidence.json及其固定原回证。只退休本任务runner行，继续新实际输入。
 
 本条公共Actions真实CLI pull于2026-11-29T11:45:27.247795+00:00至b67fe3f9f293f96def93901602f92f30058816d7后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 run94-official-terminal-evidence — Astra-larger-e4e2a2bf-20261126
+
+官方自然success，launcher2571和四科学2595–2598全exit0；60/60报告84/84完整mesh身份均返。四最细全Gram3.8373988624152404/4.881894081840805/5.929808498363403/5.04149452454671，曲率最高1.4718003323054942e8且有正法球交叠；最细加倍中央Gram2.4524565815919885e−6仍超阈。中/细原OBJ均>5MB，未抓取或新增raw，不冒完整几何或网格交付达标。 root已核官方job、固定原公开回证Git/SHA/字节、逐阶段实数和当前原表；原命令/源参闭包/首双README/PID与完整报告、末态/网身份均见notes/2026-11-29-run94-four-whole-shoulder-spheres-terminal.json及其固定原回证。只退休本任务runner行，继续新实际输入。
+
+本条公共Actions真实CLI pull于2026-11-29T11:45:29.664568+00:00至8e13bcf199e073f6e0f74ee39574e141a3753326后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
