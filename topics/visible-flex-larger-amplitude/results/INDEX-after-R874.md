@@ -381,3 +381,5 @@
 - [Run107真实终态](notes/2026-11-29-run107-two-domain-calibrated-physical-rolling-official-terminal.json)：107 run46239630510/job141273271570于13:53:00Z cancelled；仅7/36阶段报告全失败，3独立whole场已返，正域01 whole Gram4.371615839306628；每唇11根/22方向/11注册相齐仍最终Gram3.289466379959551/4.327640065391975；29阶段及6冻结/414相42网未返，2594/2624/2625退出未知。
 
 - [Run110真实终态](notes/2026-11-29-run110-continuous-material-dwell-official-terminal.json)：110 run46241134473/job141277950919于14:12:53Z cancelled；17/18阶段，05/12完成、15失败；12的33相Gram5.101467635312367，15的65相Gram5.378441869215159、最大主曲率1944.5340262222358；stage17及三冻结207相21网未返，PID2823退出未知。
+
+- [R951](results/R951-a-closed-torus-with-an-enlarged-return-opposite-arm-bends-and-an-incompatible-cap-continuation.md)：同一新闭torus以扩大返回与反向长臂达all-t reach>1.057、D0<35.2、whole held>7.22、开握>13.59及δE>.70；完整帽与上侧g精确，余下侧gss>.12。真实正K五阶口的指定下帽分支不连续相容，仅排这组精确边界。
