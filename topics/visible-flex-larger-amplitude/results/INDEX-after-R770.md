@@ -482,3 +482,7 @@
 ## R849：有限经度偏转下的整最终像距离
 
 [完整证明](R849-a-full-final-image-envelope-with-finite-longitude-spread.md)：允许每个真实lip点相对源经度偏转≤.15，只要真实纬度不高于源β，整最终像与旧峰点仍隔> .9587；逐区间计入原宽包卷积归一N>.9983与真P差，未把标号位移当held。全初像D≤4.70时held/D>.2039、握>.2127；真椭球D<4.68时进一步>.2048/>.2136。连续包络假设不由有限采样自动给出。
+
+## Run79：全部原端恢复失败与真实空终端
+
+[完整终态](../notes/2026-11-29-run79-complete-endpoint-restoration-failure-and-shell-outcomes.md)：run46219071745/1、job141209563048、PID2706自然exit0，官方03:12:58Z success；原18件均numerical_failure，129结点入口+18世界反馈共147组端恢复失败，18个unbounded conformal mean IVP。真正Gauss训练/控制rank/同场验证/终端相位/21网均未进入或未产出，三冻结列表空、三R820 false；原R780供体前后全hash同。逐18阶段三项带符号极值、原发生结点、三套失败索引和完整日志身份保留；不将退出0冒成几何成功。
