@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1347（已证明）**：[R1347](results/R1347-original-three-torsion-CM-trace-and-equal-length-jet-convolutions.md)：原三挠CM自同态β²=−3的真迹与ζ倍乘给两jet同阶：2δe/v=−9δ²(v²)^N[zᴺ]WY，16ve+4δ²K₄=−9δ⁴(v²)^N[zᴺ]W(1+4z)Y²，Y=F₀²、W=(1+4z)^(m−1)。所有端点/短参数误差及原尺度已付；Y每个系数单位不代这两个卷积非同时零。
+
 - **R1346（已证明）**：[R1346](results/R1346-original-denominator-prime-split-class-quotients-and-CM-elliptic-units.md)：每个q|B_r、e=v_qB_r、1≤k≤e−1给Cl_(q)(Q(M[qᵏ]))满射自然M[qᵏ]；q上全分裂，split两侧各在度φ(qᵏ)小域给循环qᵏ商。Rubin自然χ第一层的全部实际导子范数椭圆单位均为q次幂类，inert保两字符整轨道。首局部导数因rank1已零，独立高阶非消失仍待。
 
 - **R1345（已证明）**：[R1345](results/R1345-original-logarithmic-three-torsion-transport-and-finite-pole.md)原log补的全部三挠移位保外部w，两个全谱有限端及第一jet闭式已付；Saalschütz有限和给C_R≠0，R°(0,J)=U²B(V)+C_R(V+v)/U恰Q简单极。故C_rel(H₁R°ω)=C_RH₁(Q)dV′/[3(V′−vᵖ)]≠0，全部单位/相对尺度沿文；最高两槽及e/K₄联合非零仍开。

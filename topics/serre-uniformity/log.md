@@ -415,3 +415,13 @@
 - 亲读RubinDef7.1/7.16/8.1、Prop7.8/8.2、Lemma9.1及Cor9.6/9.8，Theta判别式缩放、导子范数代表和实际η全吻合。非零自然χ类商经同侧Cor9.8逆否给全部η的q次幂；μχ零由split独立Cartan乘积或inert范数字符排除，inert保λ/λ^q整轨道。Coates–Wiles及Prop10.6的首局部指标已因G非挠自动零，高阶非消失尚待。全文纸面。
 - R1345已推07e824cdb67c36ddb2764161b88d28eac34bd01b，父33d29fb18d2013ab819cbe7434abe8a6e4b6beb0；08:38:28Z首pull后nonFF，立即08:38:38Z再pull/rebase成功，两README两次diff空。H/open逐字前态归档，主目标OPEN。
 - 本push规则：本地真实pull至 8786b835eba92fdc33e1003b517b5c61c80e69bf（2026-11-29T08:41:34Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1347 同一CM三挠迹的等长两jet卷积
+
+- root全文独核324d8d105854bd91557747f3a581149ee0b61e02，回读原R1137纯极基/相对Φ、T33和T48–51以及R1061§19.4。实际三次Velu坐标经β²/β³消扭，L*ω=βω；三支立方根给TrU=β²U，导数给TrDf=βDTrf。Wilson把原a_s化成δ^(s−1)/(s−1)!，Φ²常坐标给a_sG_(p+1−s)=−G_s，非平凡µ3两角色确无常数项。
+- 真三挠迹在O取常数时t(LT)=βt+O(tᵖ)，s≤p−2使逆幂误差不达常项；两偶jet内实际只用6倍数≤p−5。s>j项通过原Hurwitz反射给−c_s(β^(p+1+j−s)−1)G_(s−j)。s=j必须单独保：j2端DΨ=δ、j4端D⁴q_(p−3)=6δ，乘原a_j后两边界都是δ^j，未丢常数2c_j。
+- ζ实际倍乘βζ(βs)=3ζ(s)+2V/U由D(V/U)=U−2v²/U²直接核到所需p−6；无p分母。换t=βs的系数标度先为β^j，代原U倍乘再为β^(j−2a)=β^(5−p)=−9；总极≤p，O(s^(p−1))相对误差只达−1槽，不入−3/−5。
+- 留数再换y=U^−1/2，(V/U)ω=−dy/y及s=yF₀(v²y⁶)准确给N阶。两行保同一Y和W；回接ΦU^(m−1)=−a₀U²P给2δe/v，原R1061完整第四行给16ve+4δ²K₄，未先设e0。Clausen低段每项单位的分母范围已由T50–51支付，但不推出卷积联合非零。全部纸面。
+- R1346已推6ed8a018382aab0dada129faf0674c74506e114d，父8786b835eba92fdc33e1003b517b5c61c80e69bf，08:41:34Z真实pull、两README空diff、首次推成。H/open逐字前态归档；主目标OPEN。
+- 本push规则：本地真实pull至 43a20ff57f88d9f3dadab2a9e1797eb83f820704（2026-11-29T08:43:16Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

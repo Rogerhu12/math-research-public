@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：8786b835eba92fdc33e1003b517b5c61c80e69bf**（2026-11-29T08:41:34Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：43a20ff57f88d9f3dadab2a9e1797eb83f820704**（2026-11-29T08:43:16Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 CLI正常；03:51Z中断/04:45:20Z逾期及06:58Z短断回执沿归档。08时满盘修复后运行环境重置清了临时objects；08:26Z新blob:none完整历史partial clone已复原本卷.git/objects，不再依赖临时卷。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-denominator-class-quotients.md)、[最新open前态](open-archive-2026-11-29-before-denominator-class-quotients.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-equal-jet-convolutions.md)、[最新open前态](open-archive-2026-11-29-before-equal-jet-convolutions.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -50,7 +50,7 @@ R1342同列双真完幂差h=2或h≫min(p_i)^η（η<.1738）；h2迫τ(r+1)≫P
 
 R1343的(m,6)=1时B_m1 iff m1；原B_n=Zᵖ全部ℓ|n均≫p^η（η<.1738）。小ℓ²或split小ℓ分别迫n≥(2p−1)^(p/2)、(p−1)^p，阈值与PT射线/局部条件沿文，无n上界。
 
-[R1346](results/R1346-original-denominator-prime-split-class-quotients-and-CM-elliptic-units.md)：每个q|B_r、e=v_qB_r、1≤k≤e−1给Cl_(q)(Q(M[qᵏ]))满射自然M[qᵏ]；q上全分裂，split两侧各在度φ(qᵏ)小域给循环qᵏ商。Rubin自然χ第一层的全部实际导子范数椭圆单位均为q次幂类，inert保两字符整轨道。首局部导数因rank1已零，独立高阶非消失仍待。
+R1346各q|B_r及1≤k≤v_qB_r−1给Cl_(q)(Q(M[qᵏ]))满射自然M[qᵏ]；split单侧度φ(qᵏ)域给循环qᵏ商。第一层所有Rubin导子范数单位的自然χ幂类零；inert保整两角色，首导数自动零，高阶非消失待。
 
 ## O1：原两jet及真实p进位
 
@@ -68,13 +68,15 @@ R1333原二阶Sturm、反向Cartier、三极log及全Cramer归一已付，D_m常
 
 R1334原Q=Kdet(B−xA)、e=−2vKdetB，e0时kerB=k u唯一规范，K₄=−96v²K(detH)²uᵀAu/(δ²detC22)；全Cauchy残数沿原文，指定uᵀAu非零仍待。
 
-R1339原三挠W±³=1、ΦW±=P±Φ保常项及真定义域；原顶像次数ℓ−d，顶复合须各减1补准确B_Q。边界二阶单位只是一加项，d≥2仍开；全式沿原文。
+R1339原三挠W±³=1、ΦW±=P±Φ保常数/定义域，原顶像次数ℓ−d；顶复合各减1并补准确B_Q，边界单位不代d≤1。
 
-R1341原log补给既约第二Padé QP̂−PS=D_*x²ᴺ⁺¹与−2v²SA₂≡1 modxQ；M/M₁完整Gauss方阵均单位，原d≥2仍恰M⁻¹e₀末两坐标零。三挠有限端倒数全尺度沿文，不代最高槽。
+R1341真第二Padé及全Gauss M/M₁单位；原d≥2恰M⁻¹e₀末两坐标零。QP̂−PS=D_*x²ᴺ⁺¹、−2v²SA₂≡1 modxQ和三挠有限端全部尺度沿文，不代最高槽。
 
 R1344原三挠盖D:Y²=X³+4,Z²=X³+16及η=−(Y+2s)/Z锁原u/ν；四椭圆因子全SS，d(XZP/16)=dX/Z给S_n=−3/8[T²ᴺ⁺¹]P(T)(T+4)ᵐ。半线性号/原尺度沿文；追固定D的Picard twist，SS不代K₄非零.
 
-[R1345](results/R1345-original-logarithmic-three-torsion-transport-and-finite-pole.md)原log补的全部三挠移位保外部w，两个全谱有限端及第一jet闭式已付；Saalschütz有限和给C_R≠0，R°(0,J)=U²B(V)+C_R(V+v)/U恰Q简单极。故C_rel(H₁R°ω)=C_RH₁(Q)dV′/[3(V′−vᵖ)]≠0，全部单位/相对尺度沿文；最高两槽及e/K₄联合非零仍开。
+R1345真log三挠移位保外部w；Saalschütz给C_R≠0且R°=U²B(V)+C_R(V+v)/U，Q恰简单极。C_rel(H₁R°ω)=C_RH₁(Q)dV′/[3(V′−vᵖ)]≠0；全谱端/尺度沿文，未付最高两槽。
+
+[R1347](results/R1347-original-three-torsion-CM-trace-and-equal-length-jet-convolutions.md)：原三挠CM自同态β²=−3的真迹与ζ倍乘给两jet同阶：2δe/v=−9δ²(v²)^N[zᴺ]WY，16ve+4δ²K₄=−9δ⁴(v²)^N[zᴺ]W(1+4z)Y²，Y=F₀²、W=(1+4z)^(m−1)。所有端点/短参数误差及原尺度已付；Y每个系数单位不代这两个卷积非同时零。
 
 当前：O1追真三支Padé下降和同一CM三同源的原两jet；global从固定D的Picard微小twist追原K₄；O2审分母Kummer类群商后追椭圆单位高层。O4全Γ/MW/I/pI checkpoint沿open，不以新辅助端替代。
 
