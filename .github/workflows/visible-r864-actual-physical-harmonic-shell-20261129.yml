@@ -1,0 +1,135 @@
+name: visible-flex R864 physical harmonic coordinates on the marked Enneper shell
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-new-mechanism/computations/request-r864-actual-physical-harmonic-shell-20261129.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r864-physical-harmonic-coordinates-on-completed-Enneper
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 345
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r858_shared_paid_Fourier_meridian_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r858_continuous_ordered_normal_ball_blocks.py
+            /topics/visible-flex-new-mechanism/scripts/r858_full_depth_trial_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r858_outer_positive_material_graph.py
+            /topics/visible-flex-new-mechanism/scripts/r858_book_and_completed_donor.py
+            /topics/visible-flex-new-mechanism/scripts/r858_frozen_metric_and_all_material_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r858_receive_the_completed_Enneper_compact.py
+            /topics/visible-flex-new-mechanism/results/R858-continuous-ordered-normal-balls-across-the-two-Enneper-seams.md
+            /topics/visible-flex-new-mechanism/scripts/r851_native_paid_book.py
+            /topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py
+            /topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py
+            /topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+            /topics/visible-flex-new-mechanism/results/R851-a-large-Enneper-core-and-a-true-marked-closed-shell-with-fixed-material-refinement.md
+            /topics/visible-flex-new-mechanism/scripts/r857_literal_shoulder_axis_and_bottom_pairs.py
+            /topics/visible-flex-new-mechanism/scripts/r857_complete_finite_shoulder_position_bounds.py
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/scripts/r851_enneper_world_source.py
+            /topics/visible-flex-new-mechanism/scripts/r851_marked_closed_shell.py
+            /topics/visible-flex-new-mechanism/scripts/r851_geometry_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r851_reference_arclength_material.py
+            /topics/visible-flex-new-mechanism/scripts/r851_true_outer_material_and_full_depth_basis.py
+            /topics/visible-flex-new-mechanism/scripts/r851_physical_ray_fillets.py
+            /topics/visible-flex-new-mechanism/scripts/r734_true_dyadic_tail.py
+            /topics/visible-flex-new-mechanism/results/R859-a-positive-material-clock-on-all-characteristics-of-the-frozen-Enneper-shell.md
+            /topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py
+            /topics/visible-flex-new-mechanism/scripts/r859_positive_meridian_clocks.py
+            /topics/visible-flex-new-mechanism/scripts/r859_two_ended_periodic_angular_transport.py
+            /topics/visible-flex-new-mechanism/scripts/r859_canonical_numerical_Enneper_world.py
+            /topics/visible-flex-new-mechanism/scripts/r859_true_material_flow_measurement.py
+            /topics/visible-flex-new-mechanism/scripts/r859_complete_existing_shell_geometry.py
+            /topics/visible-flex-new-mechanism/scripts/r859_receive_original_r858_shared_operands.py
+            /topics/visible-flex-new-mechanism/scripts/r859_completed_r858_scientific_operands.py
+            /topics/visible-flex-new-mechanism/scripts/r859_genuine_clock_Gram_and_shell_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r859_actual_frozen_Enneper_material_clock_continuation.py
+            /topics/visible-flex-new-mechanism/computations/r859-closed-Enneper-frozen-metric-second-clock-20261129.json
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r859-two-ended-clock-and-physical-closed-shell.md
+            /.github/workflows/visible-r859-completed-Enneper-material-clocks-20261129.yml
+            /topics/visible-flex-new-mechanism/computations/r857-actual29-complete-native-two-axes-and-whole-position-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/r859_exact_completed_valley_on_both_real_bottom_planes.py
+            /topics/visible-flex-new-mechanism/scripts/r861_true_spatial_normal_geodesic_connection.py
+            /topics/visible-flex-new-mechanism/scripts/r861_fixed_arclength_reference_and_error.py
+            /topics/visible-flex-new-mechanism/scripts/r861_normal_ray_shoot.py
+            /topics/visible-flex-new-mechanism/scripts/r861_full_hard_shell_chart.py
+            /topics/visible-flex-new-mechanism/scripts/r861_read_completed_normal_geodesic_parent.py
+            /topics/visible-flex-new-mechanism/scripts/r861_complete_normal_geodesic_shell_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r861_actual_complete_geodesic_Enneper_continuation.py
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r861-complete-normal-ray-and-hard-mark-shooting.md
+            /topics/visible-flex-new-mechanism/computations/r861-complete-normal-ray-realized-shell-20261129.json
+            /topics/visible-flex-new-mechanism/results/R861-true-normal-geodesics-from-the-hard-Enneper-circle-and-one-scalar-circumference-equation.md
+            /.github/workflows/visible-r861-closed-Enneper-true-normal-geodesics-20261129.yml
+            /topics/visible-flex-new-mechanism/scripts/r864_clamped_physical_harmonic_pair.py
+            /topics/visible-flex-new-mechanism/scripts/r864_fixed_conformal_clock_and_radius.py
+            /topics/visible-flex-new-mechanism/scripts/r864_physical_elliptic_factor_and_shape_responses.py
+            /topics/visible-flex-new-mechanism/scripts/r864_physical_harmonic_Gram_and_twist.py
+            /topics/visible-flex-new-mechanism/scripts/r864_actual_fixed_label_inverse_and_six.py
+            /topics/visible-flex-new-mechanism/scripts/r864_complete_physical_harmonic_shell_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r864_actual_marked_harmonic_Enneper_continuation.py
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r864-physical-harmonic-coordinate-and-marked-shell-continuation.md
+            /topics/visible-flex-new-mechanism/computations/r864-actual-physical-harmonic-shell-20261129.json
+            /topics/visible-flex-new-mechanism/results/R864-the-physical-harmonic-coordinate-and-one-marked-shell-eikonal-equation.md
+            /.github/workflows/visible-r864-actual-physical-harmonic-shell-20261129.yml
+            /topics/visible-flex-new-mechanism/computations/request-r864-actual-physical-harmonic-shell-20261129.json
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Prepare the pinned flat artifact uploader
+        run: |
+          echo '7693f9c57c7218f8a1ccc561345af85be1dedd175cf5eb26c271b7519917a2f2  topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py' | sha256sum --check --strict
+          mkdir -p r864-paid-state
+          python topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py bootstrap --receipt r864-paid-state/native-upload-bootstrap.json
+      - name: Verify every bound Python source and transitive local import
+        run: |
+          echo '59b79ca8f5bd52ff942c5bf55c12d2c3dc508313cfbcead4cb4c3896bdb1662c  topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py' | sha256sum --check --strict
+          python topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py --request topics/visible-flex-new-mechanism/computations/request-r864-actual-physical-harmonic-shell-20261129.json --receipt r864-paid-state/verified-python-source-bindings.json
+      - name: Receive the verified compact from the completed R851 metadata job
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r858_receive_the_completed_Enneper_compact.py
+          --request topics/visible-flex-new-mechanism/computations/request-r864-actual-physical-harmonic-shell-20261129.json
+      - name: Receive the completed R858 and R859 parent operands and both full cost ledgers
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r861_read_completed_normal_geodesic_parent.py
+          --request topics/visible-flex-new-mechanism/computations/request-r864-actual-physical-harmonic-shell-20261129.json
+      - name: Verify both rule sets and solve the three physical elliptic fields and the complete marked shell
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+          --request topics/visible-flex-new-mechanism/computations/request-r864-actual-physical-harmonic-shell-20261129.json
+          --lane R864-marked-physical-harmonic-shell
+      - name: Retain every computed complete shape direction, material pose and paid checkpoint
+        if: always()
+        uses: ./.github/actions/visible-original-upload
+        with:
+          name: visible-r864-marked-harmonic-Enneper-${{ github.run_id }}-${{ github.run_attempt }}
+          path: r864-paid-state/
+          retention-days: 30
+          include-hidden-files: true
+          if-no-files-found: error

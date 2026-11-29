@@ -95,3 +95,5 @@ R866五节已证明：一个实H线性解出两侧Codazzi及全部真帽矩，�
 R867三节及有向精确系数源已登记：连续角导迹迫真D三阶兼容，原中心五次不合；保留其余全部设计的单行修正仅满足这一必要条件，不排一般C²或给有限误差门。
 
 R868四节已证明：固定有限H角谱无真根并有有界类L¹间隙；实际位置固定角次数且曲率有界时也有Gram正间隙。界未定量且不对增长角频统一，不能据此排README加密极限。
+
+Source preparation only: R86151/R86462/R86582 closures and R856230 exact failed-station recovery are complete; scientific requests follow the actual source pull/push receipt. R765 paid64 and R811 actual103 metadata readers receive complete original native documents, member inventories and costs, with zero scientific evaluations. R856 numpy2.3.5 precedes native NPZ reading; original225 scientific bindings remain exact. Six new workflows outside the topic are necessary to execute these named operations. No earlier paid science is repeated; no completion claim.

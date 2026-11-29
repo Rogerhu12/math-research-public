@@ -1,0 +1,48 @@
+name: visible-flex R811 second natural endpoint, complete native state and original material fees
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/visible-r811-second-natural-material-column-original-metadata-20261129.yml]
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+concurrency:
+  group: visible-r811-second-natural-material-original-metadata
+  cancel-in-progress: false
+jobs:
+  read_original:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/scripts/r811_read_second_complete_material_column_endpoint.py
+            /topics/visible-flex-new-mechanism/computations/request-r811-completed-first-material-column-resume-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r811-complete-fixed-material-arc-length-and-two-shells-20261129.json
+      - name: Verify the two published scientific requests and receive the authentic cost rows
+        working-directory: topics/visible-flex-new-mechanism/scripts
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'
+          PYTHONUNBUFFERED: '1'
+        run: |
+          echo '6fcf6c8f2a10c5e7eb9fa608e8ecb36352182b81be88dfdc903e2eeff2237f96  r754_ranged_zip.py' | sha256sum --check --strict
+          echo '04a9d3383009ef274b4ce413aa6233d21916cae6e70789c202c5bc0fc38385fc  r811_read_second_complete_material_column_endpoint.py' | sha256sum --check --strict
+          echo 'b3ac21cdde5b0d83f71f9435ca374ad6b53ac4b542086a0cb6f50c6caf7e15f6  ../computations/request-r811-completed-first-material-column-resume-20261129.json' | sha256sum --check --strict
+          echo '723c1c95c5cfba3094feebcd9bbd5a36161a070c50271da3a7751e2b71e446b2  ../computations/request-r811-complete-fixed-material-arc-length-and-two-shells-20261129.json' | sha256sum --check --strict
+          python r811_read_second_complete_material_column_endpoint.py
+      - name: Save the complete literal state, previous snapshots, cost ledger and directory
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: r811-second-complete-natural-material-metadata-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/r811-second-natural-metadata/
+          retention-days: 30
+          if-no-files-found: error

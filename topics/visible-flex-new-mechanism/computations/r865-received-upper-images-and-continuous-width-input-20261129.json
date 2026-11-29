@@ -1,0 +1,41 @@
+{
+  "seconds": 1200,
+  "mesh": {
+    "rings": 12,
+    "circle_nodes": 64
+  },
+  "PL_levels": [
+    2,
+    3,
+    4
+  ],
+  "axis": {
+    "subdivisions": 32,
+    "certificate_depth": 5
+  },
+  "collar": {
+    "subdivisions": 8,
+    "depth": 14,
+    "bits": 12
+  },
+  "order_depth": 8,
+  "continuous_spatial_levels": [
+    [
+      3,
+      3
+    ],
+    [
+      8,
+      6
+    ],
+    [
+      16,
+      12
+    ]
+  ],
+  "continuous_sphere_levels": [
+    2,
+    3,
+    4
+  ]
+}
