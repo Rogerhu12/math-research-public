@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [整 Hmix 首次边界与完整二次降头纤维排除](results/R150-appendix-unit211-Phi-zero-beta-zero-Hmix-first-execution-boundary-and-whole-quadratic-head-fiber-exclusion.md)：仅三个实际记录；前六个 C3 乘法列的真满秩经完整纸面提升付 (I7,H,3s+1)=1，一般 H 曲线与源尾保留。
+
 - [第一 NV 因子的完整 N1 极化与固定八阶原范数接口](results/R150-appendix-unit211-W-b0-f-zero-first-NV-factor-original-N1-polarization-and-eightfold-norm-interface.md)：三原迹给新的必要 N1，八阶乘法 determinant/adjugate 的普通标签返回 N1、NV、Lb；尚无实际非零或互素声明。
 
 - [两个实际标量头接合：全参数、全相位 Schur 根阻碍](results/R267-appendix-two-actual-scalar-heads-and-all-parameter-all-phase-schur-root-obstruction.md)：任意移动 m、奇 v、δ 及单位相位均付同一原根列发散；并合已刊范数比较扩展到实际近收缩、次数 o(q^(2/3)) 的多项式。

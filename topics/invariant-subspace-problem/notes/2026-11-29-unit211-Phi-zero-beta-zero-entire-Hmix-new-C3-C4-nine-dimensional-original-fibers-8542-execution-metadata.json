@@ -1,0 +1,234 @@
+{
+  "schema": "isp-8542-original-mathematical-execution-small-metadata-v1",
+  "session": "Astra-ISP-8542378f-20261127",
+  "scope": "correct-Phi/second-NV-head/beta-zero/entire-Hmix",
+  "source": {
+    "repository": "Rogerhu12/math-research-public",
+    "basename": "2026-11-29-unit211-Phi-zero-beta-zero-entire-Hmix-new-C3-C4-nine-dimensional-original-fibers-8542.py",
+    "gitBlob": "373436270b705acf932530a01de51cf175b3fcd7",
+    "bytes": 38321,
+    "sha256": "b31a8144c4af8b2041ed0bf5c92a175bafc887ef645fa8f09792d4147bdc69b6",
+    "commit": "bfc1756fe77f58d9eb84bc494ef455f8a2202e4b"
+  },
+  "input": {
+    "gitBlob": "9a3291027ab4121129bd2282f165c6b14e61a8fb",
+    "bytes": 12777,
+    "sha256": "59984d478faf1c2b42fe0c1c7250a813c5bc4c14843758642c206509e130a67c"
+  },
+  "execution": {
+    "kind": "local Linux terminal Python",
+    "actionsRun": null,
+    "startedUTC": "2026-11-29T03:37:24.654080+00:00",
+    "finishedUTC": "2026-11-29T03:39:24.992929+00:00",
+    "elapsedSeconds": 120.33863299200311,
+    "maxChildRSSKiB": 36920,
+    "exitCode": -14,
+    "outerTimeout": false,
+    "outerSeconds": 135,
+    "innerSeconds": 120,
+    "addressSpaceGiB": 1,
+    "pythonVersion": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "pythonFlintVersion": "0.9.0",
+    "sourceInvocations": 1,
+    "readCommit": "bfc1756fe77f58d9eb84bc494ef455f8a2202e4b",
+    "thisDriverPerformsNoPull": true,
+    "rulesGitBlobsRead": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    }
+  },
+  "transcriptIdentity": {
+    "mathematicalRecordCount": 3,
+    "stdoutBytes": 26382,
+    "stdoutSHA256": "970f8e0081d351809daf6b08b32ee534c9a6b11d13a25ace1aac1ccc30025360",
+    "stderrBytes": 0,
+    "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "rawStdoutJSONComparedWithAllReceiptRecords": true,
+    "completeReadOnlyReceipt": {
+      "bytes": 54978,
+      "sha256": "97d99347622326b4ca85d53771724ddaab9234ad3663cda8facc6e3335ad2640"
+    },
+    "completeReproducibleRecordsCommitted": false
+  },
+  "completedCheckpoints": [
+    {
+      "stage": "new_entire_Hmix_original_seeds_and_monic_environment",
+      "seconds": 1.5874138369981665,
+      "trueDualE1Explicit": true,
+      "seedNames": [
+        "new_C3",
+        "new_C4",
+        "E2",
+        "N1_minus_2s_true_E1",
+        "E3",
+        "complete_NV"
+      ],
+      "H": {
+        "degrees": [
+          6,
+          3,
+          0,
+          0
+        ],
+        "sha256": "f5bf76299d52deebf4a4189a7508a01f507d78f2fa019cb34599563fa5bf8118",
+        "terms": 13,
+        "totalDegree": 6
+      },
+      "C3": {
+        "denominator": {
+          "degrees": [
+            16,
+            6,
+            0,
+            0
+          ],
+          "sha256": "1e2d3dbce78a7ed554087ed43da16203bb57ee9fbc5cd85e0df7e543ab370cee",
+          "terms": 47,
+          "totalDegree": 16
+        },
+        "numerator": {
+          "degrees": [
+            15,
+            8,
+            3,
+            0
+          ],
+          "sha256": "f178a59a769e2fc432c0a20d9f0af8b239e65cade1831c43ab891b9c6e71b5d2",
+          "terms": 222,
+          "totalDegree": 18
+        }
+      },
+      "C4": {
+        "denominator": {
+          "degrees": [
+            24,
+            8,
+            0,
+            0
+          ],
+          "sha256": "a445d7541f2d44c8ea860b7a4eaf099253685e97ad97cc72ad428961331bf950",
+          "terms": 96,
+          "totalDegree": 24
+        },
+        "numerator": {
+          "degrees": [
+            22,
+            12,
+            4,
+            0
+          ],
+          "sha256": "d73b9075bfd43e5a03546f9f2104ebca001c324802cd5f8fa65487cb17db7120",
+          "terms": 706,
+          "totalDegree": 26
+        }
+      },
+      "monicZeta": {
+        "denominator": {
+          "degrees": [
+            20,
+            11,
+            0,
+            0
+          ],
+          "sha256": "038c1d2c44d6f59b265c38b07f78204afd29f9959531f3c5b36d0ebde437dac1",
+          "terms": 73,
+          "totalDegree": 21
+        },
+        "numerator": {
+          "degrees": [
+            23,
+            12,
+            3,
+            0
+          ],
+          "sha256": "0448fb4d3c39658a6099de04a8eb6c8714b5cd34e4b6c72f60ab94be86c1aac0",
+          "terms": 427,
+          "totalDegree": 26
+        }
+      },
+      "newSeedOrdinaryReturns": 6,
+      "newCoordinateReturns": 7,
+      "newMonicCubicTransportReturns": 1
+    },
+    {
+      "stage": "new_whole_Hmix_Q_quotient",
+      "seconds": 3.587083657999756,
+      "fieldIndex": "special_s_minus_one_third",
+      "field": {
+        "degree": 1,
+        "sha256": "91eef6f135f2ca6dca88c365119488a2db0a093005d9400f09d0d572763c74ce",
+        "terms": 2
+      },
+      "originalH": {
+        "Qdegree": 2,
+        "Qterms": 3,
+        "sha256": "e09e0e995dc2968b42d5f353be9250528dc054d359314b740ac716e5d64eab6d"
+      },
+      "goodQ": {
+        "Qdegree": 2,
+        "Qterms": 3,
+        "sha256": "dc929c5280348ae6de72df0af09e2fff890926e124204de36a9dc826358de87d"
+      },
+      "actualQDegree": 2,
+      "goodQDegree": 2,
+      "QPrimaryRemovals": 0,
+      "wholeRemovedPrimary": {
+        "Qdegree": 0,
+        "Qterms": 1,
+        "sha256": "07637ea6d3a26c07d9f254fba6edfd6cccc9f86e0379cab971f29437fb52347f"
+      },
+      "noRootSelected": true
+    },
+    {
+      "stage": "new_whole_Hmix_complete_six_seed_finite_ideal",
+      "seconds": 4.115589175002242,
+      "fieldIndex": "special_s_minus_one_third",
+      "QQDimension": 6,
+      "freeBaseDimension": 6,
+      "monicZetaDegree": 3,
+      "allOriginalColumnCount": 36,
+      "actualIdealRank": 6,
+      "processedLinearColumns": 6,
+      "firstSixColumns": "C3 times [1,Q,zeta,Q*zeta,zeta^2,Q*zeta^2]",
+      "newLinearBasisReturns": 6,
+      "newMonicZetaDivisions": 36,
+      "QQuotientInverses": 11,
+      "countersAtLastCheckpoint": {
+        "newFiniteTargetReturns": 0,
+        "newOrdinaryEightReturns": 0,
+        "newQQNineSourceReturns": 0
+      },
+      "allMultiplicitiesRetained": true
+    }
+  ],
+  "observedBoundary": {
+    "termination": "SIGALRM at fixed first 120-second budget",
+    "ordinaryTerminalRecordReturned": false,
+    "genericRecordReturned": false,
+    "pureSCoverReturned": false,
+    "coverFactorRecordReturned": false,
+    "finalOutcomeRecordReturned": false,
+    "exactFinalInternalOperationNotInferred": true
+  },
+  "paperDerivedConclusion": {
+    "source": "separate adjugate and ordinary polynomial lifting proof in accompanying paper",
+    "actualMachineTerminalCertificateClaimed": false,
+    "wholeSpecialFiberExcluded": "(I7,H,3s+1)=(1)",
+    "basis": "actual first six C3 multiplication columns have exact rational rank 6; genuine sequential monic free-6 quotient; original C3 and q_zeta tags",
+    "ordinaryLiftForm": "W^N=sum_i U_i numerator(F_i)+V H+(3s+1)U_phi",
+    "exponentOrExpandedMultipliersNotClaimedMeasured": true
+  },
+  "retainedScope": {
+    "genericWholeHmixRetained": true,
+    "entireHmixExcluded": false,
+    "wholeBetaZeroExcluded": false,
+    "ordinaryISPClaim": false,
+    "noDInverse": true,
+    "noOldTargetReplayed": true
+  },
+  "frozenBoundary": {
+    "entireOriginalInputTailFrozen": true,
+    "noRerunNoContinuationNoBudgetIncrease": true,
+    "noAlternativeOrderOrAlgorithmUsed": true
+  }
+}
