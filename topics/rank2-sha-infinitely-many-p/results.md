@@ -791,3 +791,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R295 §72：原 Igusa 微分的准确 Cartier 轨
 
 **已证明。** 在同一 Igusa/Kodaira–Spencer 框完整保 tame 相位，Tate 展开给 C D_v=D_v+D_(p⁻¹v)−V_I D_(p⁻¹v)。原 ε_j(p)=−1 使 C W_j=V_I W_j、C²W_j=W_j；Cartier 偶次不提供新独立源，也不把一个投影的四次差变成全曲线高零。 [完整证明](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
+
+### R295 §73：第一野跳与原 λ 的有限 jet 读数
+
+**已证明。** 实际环类 lower break p+1 给 g_γ=t+c t^(p+2)+…，同一微分作用的 n 次首项为 H(0)c^n n!t^(n(p+1))（n<p）。结合原 Rubin µ=0，λ<p 时目标投影阶=(p+1)λ；<4(p+1) 仍只是旧单位门。全特征零 D⁴ 像及无穷 p 的 b₂ 非零尚未排除。 [完整证明](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。

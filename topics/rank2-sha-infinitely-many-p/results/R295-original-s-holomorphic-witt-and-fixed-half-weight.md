@@ -809,3 +809,15 @@ Serre–Tate 的带 mark 对象等价把 (E★,G,ι:G_k≃E★[p∞]) 送到该�
                        C W_j=V_I W_j，  C²W_j=W_j.               (III)
 这是原 Eisenstein 源的真实 Cartier 轨；其偶次并不产生新的不同模形式。特别可用 F_(p²) 的定基把 W_j 拆为两个 C-fixed 对数型分量。bad 的四次差是物理算子在原一个 Λ 部分的整像，不等于 W_j 在整个未投影 Igusa 曲线上处处有高零。
 
+
+## 73. 第一野分歧跳、准确 λ 读数及其界限
+
+沿 §§69–72 的同一原对象、全部物理标与记号。
+
+取奇层同一 tame 标，让 t 为选定 Néron 框中的 Hasse 系数在 supersingular 点的形式参数（特征零取任一有整线性单位的提升并把原 CM 中心定为0）。在所有 s≥2 的真实环类局部群 O×/(Z_p×(1+p^sO))，γ 的上编号第一跳为1，由局部类域论的主单位过滤；tame 商大小 p+1=d，中间无跳，故 γ 的 lower break 为 d，对 uniformizer t_C 有 v_(L_s)(g_γ(t_C)−t_C)=d+1。这也可用上引 Gross/Yu 参数作为 uniformizer，再作有整线性单位的物理变参。使 s→∞，同一有界 g_γ(t)−t 的首 mod p 次数便恰为 d+1，于是 g_γ(t)=t+c t^(d+1)+更高项 mod p，c≠0。真 j(γ,t)^(p−1)=t/g_γ(t)，其首常数为1，故
+       (⋆γ−1)t^n = c(n+1)t^(n+d)+更高项 mod p.
+奇 s 的 e_Λ^⋆G₁(0) 是单位，因为同一 tame 角的 [u]^(1−p) 抵消 j(u,0)/u=ū/u，参考的原 L(E₁,1) 经固定 17 删除、平滑及 p^−s tame 重标仍是单位。在归一 Fourier 平均中群阶 d 为单位。于是对 n<p，Dⁿe_Λ^⋆G₁ 模 p 的首项是 G₁(0)c^n n! t^(nd)。任一 D-adic 单位乘子保这个首项非零；D 使 t 阶至少多 d。记 λ 为 A_p 除去 µ 后的 Iwasawa λ。在本情形 BHKO《Hecke L-values, definite Shimura sets and mod ℓ non-vanishing》Thm1.5 对 Q-curve、p∤6h_K 良惰性给 Rubin µ=0；本节也可仅在目标投影 mod p 非零时用 (I) 自身排 µ>0。故对于 λ<p，
+               ord_t( e_Λ^⋆ G_17 mod p)=d λ.
+若 λ≥p，左边至少 pd。这个公式给真正固定权一 source 的有限 jet/原 λ 读数。仅用其 <4d 的结论，强度仍等价原 s_(p+1) 单位门：λ=3 不可能；否则 R303(6) 强迫 ord_(T=0)A_p=2 且 v A₂ 为正偶数，A₃ 单位，在 v(x_d)=1 处使 v A_p(x_d)=3，与 R303(25) 的偶数矛盾。λ=2 正是 A₂ 单位、§49.4 的原单位条件。整个特征零有界恒等 (I) 保留全部更深精度，允许研究 s_(p+1) 非单位而 J′ 仍非零的情况；本文未排除原完整 D⁴ 像，也未据有限阶读数宣布无穷多 p。
+
+原来源为 R303 (3),(6)–(16),(23),(25)，R295 §§46,49；K. Kato, Astérisque 295 (2004) §15.8, Prop.15.9, pp.257–260，https://archive.numdam.org/item/AST_2004__295__117_0.pdf ；J.-K. Yu, Compositio Math. 96 (1995) §6, pp.301–302，https://www.numdam.org/article/CM_1995__96_3_293_0.pdf ；A. Burungale, W. He, S. Kobayashi, K. Ota, Theorem 1.5，https://arxiv.org/abs/2408.13932 。

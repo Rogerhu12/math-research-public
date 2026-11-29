@@ -332,3 +332,7 @@ K=−15的两个父均权一，靶属周期由两固定二次扭的精确L/Ω=4�
 ### 2026-11-29 14:39:05 UTC — R295 §72
 
 在同一 Igusa/Kodaira–Spencer 框完整保 tame 相位，Tate 展开给 C D_v=D_v+D_(p⁻¹v)−V_I D_(p⁻¹v)。原 ε_j(p)=−1 使 C W_j=V_I W_j、C²W_j=W_j；Cartier 偶次不提供新独立源，也不把一个投影的四次差变成全曲线高零。 [全文](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。单结论即推；备用API公开64e84fefd1090ff0294391e910f2fb5e3b6f7b8f、私库513a75e439f7121742304e70567fac9fabaa8d91，四README/QUEUE保持；实际pull仍待执行器恢复。
+
+### 2026-11-29 14:39:45 UTC — R295 §73
+
+实际环类 lower break p+1 给 g_γ=t+c t^(p+2)+…，同一微分作用的 n 次首项为 H(0)c^n n!t^(n(p+1))（n<p）。结合原 Rubin µ=0，λ<p 时目标投影阶=(p+1)λ；<4(p+1) 仍只是旧单位门。全特征零 D⁴ 像及无穷 p 的 b₂ 非零尚未排除。 [全文](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。单结论即推；备用API公开184fa7a7de3e44edc4ff9552d1bfa1d567c37db7、私库62e71094813b3aea8704dcc62d3fe88a382407ba，四README/QUEUE保持；实际pull仍待执行器恢复。
