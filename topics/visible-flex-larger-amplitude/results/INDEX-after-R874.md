@@ -369,3 +369,5 @@
 - [Run100终态](../notes/2026-11-29-run100-two-screened-physical-workers-terminal-scope.json)：100官方run46234388745/job141257078803于12:43:31Z cancelled；原两实体各18阶段全返，正域8完成/10失败、原域4完成/14失败，实测最小whole Gram仍3.92045。末6冻结组/414相/42网无公开返回、launcher及两worker exit未知，原12:17:27完整回执保全部53绑定/36点及报告身份。
 
 - [Run116修复自然终态](../notes/2026-11-29-run116-repaired-signed-sphere-natural-terminal.json)：116修复run46255233533/job141322234973于12:45:53Z success，launcher2733/科学2757均exit0；原18阶段/9冻结/207相/21带家名整网齐，三家终相whole Gram3.132926483367919/4.700139773380416/3.410896943734098，曲率和法弦亦失败。接帽前残差、实际修补、scalar和完整metric分列；三家初相网字节相同不充三套不同几何。
+
+- [R950：两独立直段端矩、真实turn/dwell响应与三标签metric必要界](../results/R950-two-independent-straight-interval-moments-and-a-three-label-metric-bound.md)；原115/119完整观测逐材料核准，未冒120新场数据。

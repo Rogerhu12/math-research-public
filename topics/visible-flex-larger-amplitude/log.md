@@ -493,3 +493,9 @@ R949同R945新g的真负肩，两侧完整GC特征控制与六实SE3控制匹配
 真实失败run46268708782/job141364480619的完整日志16114B/SHA8e0a525869ec963f02d7973e23c265618157e6e7885cf6e95f55e3cf6424eb31已从公共Actions取回，错误明确为205954B旧DQ完成迁移清单无可得空白节省；其原件保留，此次排除。其余三大终态reader/有限13端口结果＋六worker比较、13已wait4有限诊断、112与独立wait4逐command/双PID/wrapper匹配的已终ownership，共129原件。所有旧Git/SHA/bytes和原结束证据已绑，16当前完整请求零依赖；新14份workflow完整on只self/其他题，原整树及当前实际git grep核本次129路径。已知小件毛节48223B，大件新大小由实际原byte计算，严格只删除字符串外空白、所有数值词/字段/原路径保。此前拒删组、活输入/父/唯一状态不动。
 
 本条公共Actions真实CLI pull于2026-11-29T14:14:27.586123+00:00至241a9173f3d32a5e214bb3aca7c48a911fa5dffa后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R950-physical-two-length-directions — Astra-larger-e4e2a2bf-20261126
+
+R950实付六直段四矩的二维零空间与半锚质量正缩放；按新累计长度定位真实材料，所有moving接缝二jet/两端六jet保，phase0真g不变。给真实turn/dwell完整位置列、两length slopes对mixed/qq的行列式及同一真实dwell三标签相对metric下界；不预设秩或全g可达。115 stage09的实际39464B原blob8199e3b0/主6271bc81逐物理坐标核准，119首次35828B真实回执57405deaa逐actual turn/dwell核准；无120未返数值。
+
+本条公共Actions真实CLI pull于2026-11-29T14:21:43.144323+00:00至781fc96ff33251a48f2e524a4f5e57a5ce7b03ea后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
