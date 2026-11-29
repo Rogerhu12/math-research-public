@@ -467,3 +467,5 @@
 - [R985：两真实特征返回函数与已付全部端姿态](R985-two-characteristic-return-functions-and-a-doubled-torus-with-all-rigid-end-pose-paid.md)。完整cut域exact metric，双层torus端姿态及一整角投影exact；A(x)、B(σ)仍Oε5未零。
 
 - [R989：小双层torus全连续分支的整像位移界](R989-every-continuous-matched-rim-branch-of-the-small-doubled-torus-has-order-epsilon-image-displacement.md)。真实pose Oε²、whole held Oε；指定输入足小ε不能宏观，近似容差常数未数值化。
+
+- [119官方终态与全部原件定位](../notes/2026-11-29-run119-symmetric-turn-extrema-official-terminal.json)。17:28:32Z cancelled；8/18 complete，余后缀/9冻结/207相21网和child退出未知，已返全Gram失败。
