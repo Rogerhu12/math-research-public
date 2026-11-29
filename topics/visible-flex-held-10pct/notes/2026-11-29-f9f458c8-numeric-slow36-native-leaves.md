@@ -43,3 +43,11 @@ run46281569432/job141404721777，source8812e9718fa45143b86a94f1e84a5f2c423c4901�
 实际参数核中cut给r=.3、w=.08000000000000027、w_r=−1.866666666666673、E=1.0064、E′=−.2986666666666687。原阶段输出、原求解run及可用最新完整Newton指针保3天artifact15318353752（14,852,804字节；ZIP SHA-256 17c9e10a8c4a061d50a6c2defa99c67b4faf9073664c2c7fcabb86cb88ddeb90）。receipt SHA-256为44e5a5ccc1a40375c4f10094ae5447db024087c7a4e6556c7bdaedbd013aae1f。只读原run.status/message/迭代与标量后再决定如何利用具体未接受场，不能由一个RMS数字猜测网格容量、Jacobian奇异或定义域错误。
 
 已有独立的slow36自身小幅共振线性根约.074912604577，可保原base=.0645而取加性p0≈.010412604577；下一新初值必须实际调用这一p0的原flow、chart和全段backward_line，不能只改旧场参数。高幅失败场保存，不冒已验收warm。
+
+## 保存原返回的只读细节已补齐
+
+只读run46282798377/job141408567173读取上述artifact内原run/raw及事件，没有再调用求解器。原status=1，message为“The maximum number of mesh nodes is exceeded.”；节点415→1243→3727，实际8次Jacobian组装/完整QR返回（前6次在415节点，第7次1243，第8次3727）。事件不含每次α或cost，不据此推算迭代细节。
+
+最终原RMS最坏cell922，计算坐标区间[.23861111111111113,.2388888888889]；真实δ=.06451740702469237，a1=.12383147573071726。完整返回raw SHA-256为4c25fe60cd30b4362b1b4b0700d10f890d426f99179eeaf805707f17f690c3fd；第8次Jacobian前完整nodal SHA为6ab1274a9113a2fccff3a85b4e274b617bcd66b928ac6affdaf196d4f7399d30；run.json SHA为027bcfb2c30cacad70398c68c5ad5ac218100fb800fe91864bf6f021d0f1949b。两个节点场用途不同，不混同为接受场。
+
+这些实际细节排除了把本次失败泛称为“可能是图身份异常”或“还未进入原Newton”的描述。它们不证明加大maxNodes即可成功，也不证明该物理设计无解。当前保留未接受场，推进已启动的真实低G共振支路；原定2e−7 RMS及完整物理出口/metric门保持不变。

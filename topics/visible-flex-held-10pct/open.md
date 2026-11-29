@@ -4,6 +4,8 @@
 
 ## O1. 实际设计到λ1
 
+最新逐分支状态以H的实际run/job为准。原s18字面chart全Newton已真实status1/RMS163.6330/3727节点失败，[8次J与原raw](notes/2026-11-29-f9f458c8-numeric-slow36-native-leaves.md)已保；不是尚未执行。当前真实低G共振支路先求全BVP，再向物理目标推进；初场域/边界通过仍非接受。
+
 当前实际接受主线为新S=.36/λ=.3754538333421505/M48：[完整原有限验收](notes/2026-11-29-f9f458c8-numeric-short36-accepted.md)。全RMS1.9916980070261443e−7、physicalBC5.193672271321817e−15、3582×2320有限metric4.231501576191741e−8，原accepted_original真返。[.40与.3875原返回](notes/2026-11-29-f9f458c8-numeric-short36-two-stages-and-port.md)均有全场Newton步接受，但完整收敛未过，owner随后信号9。.40完整J6/1715QR与全部状态保全；[真实双端修正输入](notes/2026-11-29-f9f458c8-math-lambda400-both-endpoint-ramps.md)保全部网格/参数，193BC过原门，181受改单元五点域/RMS实算；未改1606格仍.00323050，故全最大RMS不变。复用原J6/QR继续原全F/RMS，不能把边界通过冒充整体收敛。M64线性端口六门真过、共同48模逐字相同，初次原lift中断，不能称M64 BVP。最终实际δ=.06810713680013404，不与初猜δ混同；不同S/λ设计不冒同g精化。
 
 原S=.675接受止于.256，.512和.32未接受全BVP的各场/方向/J与QR均保留，真实RMS及工程中断见H和各note。不重跑旧成功样例，继续新窗到λ1并执行全非线性尾与own固定g；若原门不通过就据实际返回改步/输入。
@@ -12,7 +14,7 @@
 
 [R107](results/R107-actual-circle-center-and-shorter-material-window.md) 给新实际输入S=float(.58)、Ω=61/100；同R87的k=.5、b、w和六坡，完整几何条件下仍满足held10%，具体种子的圆化补偿降至原.594倍以下。继续新窗实际BVP，不能把核积分或较小补偿说成BVP收敛；新设计必须重付全部闭图和固定g精化。
 
-新短窗Actions run46256332689/job141325665545已在真实科学步骤执行，依赖/编译/规则已过；按实际full BVP、DN及own1返回续接。新warm参数λ约.278724只作初猜，其四级核心诊断不算完整g精化。[R109](results/R109-exact-short-window-warm-reparametrization.md)已严格付清同q、同原几何核心的短窗精确换参（整盒正曲率和两端主模符号），其有限截断仍须完整BVP接受。各实际返回后更新本文件和H，不在job启动或短期artifact保存处收尾。
+新短窗Actions run46256332689/job141325665545已实际接受S=.58/λ=.03484046310055957/M48，后到315分钟中断。新run46285735179从该实际接受及pendingλ=.05226069465的完整1208节点续算，跳过原六阶段，见[接受锚与恢复门](notes/2026-11-29-f9f458c8-native-s58-accepted-resume.md)。新warm参数λ约.278724只作初猜，其四级核心诊断不算完整g精化。[R109](results/R109-exact-short-window-warm-reparametrization.md)已严格付清同q、同原几何核心的短窗精确换参（整盒正曲率和两端主模符号），其有限截断仍须完整BVP接受。各实际返回后更新本文件和H，不在job启动或短期artifact保存处收尾。
 
 [R112](results/R112-tall-column-short-window-whole-diameter-budget.md)的新S=.36/柱长.568/Ω=.70/D*=2.82路线已备全部48物理warm参数（λ≈.375454）和独立Actions入口；固定正面积H不随网格缩小，端核圆化补偿降至.3956。全图直径/曲率有具体分区充分窗口，仍须新λ1完整场付清。[R113](results/R113-tall-window-exact-warm-anchor-and-uniqueness.md)已严格证明该新窗的同核换参根存在且在[.35,.40]唯一，λ*∈(.375079,.375827)，未替代有限模求解。原.58和本地更近R87 λ=.32同时保留并按真实返回推进。
 
@@ -24,7 +26,7 @@
 
 [R119](results/R119-three-compact-normal-radius-gap-cores.md)的完整A/B/C有理核已全角证真并过原8192正性门。A保持G=.142959706将ρmax<4.872；B只24模、G=.1422仍有D*=2.84窗口；C给D*=2.82但理想支撑差恰等号，实际舍入须另付余量。它们可按真实返回替换预测，不取消当前计算、不冒全场已解。
 
-[R120](results/R120-slower-positive-ramp-and-certified-first-cycle-diameter.md)的新slow36 profile是真正不同物理输入：上行峰速.36/长度×1.25，位移不变而峰加速度降36%，不能被自由δbase平移吸收。首六段+镜像+柱直径已给连续盒证书；当前准备配B核G=.1422/M24的独立全BVP，δ真正返回后再判完整D和reach，不搬旧g。
+[R120](results/R120-slower-positive-ramp-and-certified-first-cycle-diameter.md)的新slow36 profile是真正不同物理输入：上行峰速.36/长度×1.25，位移不变而峰加速度降36%，不能被自由δbase平移吸收。首六段+镜像+柱直径已给连续盒证书；原配B核G=.1422/M24及低G后备的四次实际全BVP已失败，见[四次原返回](notes/2026-11-29-f9f458c8-native-slow36-cold-return.md)；现在run46283203558用真实slow36低G共振锚继续全Newton，δ真正返回后再判完整D和reach，不搬旧g。
 
 [R121](results/R121-mode-independent-support-density-budget.md)以不依赖模数的连续对偶说明，若ρ整圆限[.0852,4.8]且a1≤.1238，则G<.142938459，原G无法同时满足。它仅限制这一具体核窗口，不妨碍R119 A/B及R120的不同输入，也不排除实际BVP；不重复在已排除窗口内增加模数。
 
