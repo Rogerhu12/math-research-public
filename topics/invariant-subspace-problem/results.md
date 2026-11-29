@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [整Gν0四完整NP、十二列与原纤维唯一首次输入](notes/2026-11-29-unit211-W-b0-f-zero-entire-Gnu-zero-complete-NP-twelve-column-original-fibers-8542-input.md)：32个真正含新NP的必要子式，完整同k两ν根模与普通九原终端；120s/1GiB外135，登记时未执行。
+
 - [固定T的N1斜率之1009赋值分离与特征零单位](results/R150-appendix-unit211-W-b0-fixed-T-N1-slope-1009-separation-characteristic-zero-units-and-original-transport.md)：C88所用全部原单位逐项保持同点约化，min{νf,νhatBN}=0；真f0的hatBN/AN/zN单位及完整普通消t，不外推CN/JN。
 
 - [整固定T–N1斜率零支的C88九域普通原排除](results/R150-appendix-unit211-W-b0-f-zero-entire-fixed-T-N1-slope-zero-C88-nine-original-exclusion.md)：唯一20.522秒执行完成，九整域普通九原+φ，三个正S幂及全部原重数保；特征1009真f0中hatBN成为单位。

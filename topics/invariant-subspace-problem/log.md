@@ -239,3 +239,8 @@
 - 3065根完整纯证明b93f88919db4f7fc04bf1654256e3554da424e1b/11698B/SHA48973ca586f4cb133c55a740565449ddcdf40e2a5bb0d2c92824989ec1bbda1d，无数学执行。全读C88正文/小meta及既有λ、t、两头赋值来源，不重算任何已登记目标。
 - 18权及D/σ/K/λ/t为1009unit；νf>0由两NV头分离再付A/B。若νBflat>0，λN/DN/σN/tN和六像全部来自同一个原剩余点，恰进入C88已排图，得min{νf,νhatBN}=0，特征零完整f0闭支空。
 - Nullstellensatz保全部厚度；hatBN和zN单位，再由N1−2eE1=AN+hatBN t、旧t单位给AN单位及νf>0的全单位版。新普通幂差给同点消t及二次Pjet余式，CN/JN和一般f0仍未关闭。
+
+2026-11-29 14:22 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 3070新源edaf194e45e3dba8daa71d1584d54e6b428c7114/39223B/SHA daad10f98a30c39686670c7ad8f0c31b440f95c2308c88e162b9da71112147ba；input06bd473f21494dabe10f7d32ea0d1f0374eb819e/13908B/SHA4c624a1aa865263f8a7c40c8d40a16243f4b171d0472d67374db9f8fd5bae674，root全文读源码952行和input，数学次数0。
+- 九真实原式Gν/Perr/E2/E3/NV/四NP；六同ν一次与全12列先普通回返，再固定32含新NP的必要子式。保完整good-k商的两ν根/12d列/1与ν^(2d)目标，只实际九原终端给pure-e cover。
+- 仅18旧权与真f0已付µ，未用hatBN或t/σ头unit，不接µ0/JN/旧Gν/任何冻结尾；固定120s/1GiB外135一次，所有未返范围冻结。登记时未启动源。

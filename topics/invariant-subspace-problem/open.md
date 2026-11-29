@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-hatBN-valuation-lift-3065-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Gnu-first-input-3070-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/≤616824、b0≤23088保；e207撤，真C130/两NV头/固定T、µ0C40及1009分离保；JN C29/核心≤174尾冻结。hatBN零C88九域ordinary9+φ全闭，三个正S幂及原重数保。新[斜率1009分离和char0单位](results/R150-appendix-unit211-W-b0-fixed-T-N1-slope-1009-separation-characteristic-zero-units-and-original-transport.md)：同点整性/18权/DσKλt、两NV头分离付全部条件像，min{νf,νhatBN}=0；char0(Iphys,f,hatBN)=1，真f0中hatBN、zN=λ+CN/(mP)、AN=−hatBN·t均单位，νf>0时也全0赋值。N1原一次消t与全条件普通幂差运输保厚度；不付CN/JN/另一BN。整Gν0四完整NP/12列纯证和edaf/06bd首次源冻结未执行；全自由ξ CNP五原σ-free quartic及20列续，整f0/W/ISP开。
+W旧闭支/≤616824、b0≤23088保；e207撤，真C130/两NV头/固定T、µ0C40与1009分离保；JN C29/核心≤174尾冻结。hatBN零C88九域ordinary9+φ全闭，三个正S幂/原重数保；同点1009分离付char0/Fp真f0的hatBN/AN/zN单位，不付CN/JN。新[整Gν0四完整NP首次原纤维输入](notes/2026-11-29-unit211-W-b0-f-zero-entire-Gnu-zero-complete-NP-twelve-column-original-fibers-8542-input.md)：edaf194/39223B，原九条件/六同ν一次/全部十二列；32个含新增NP的必要子式固定顺序同k联合，整good-k非域商内完整2d维/12d列及预定1→ν^(2d)，只终端九原乘子付纯e覆盖/全部新整域。仅18权与已付µ，不倒t/σ/未知头；120s/1GiB外135，登记未执行。全自由ξ CNP五源quartic及20列纯稿续，整f0/W/ISP开。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 
