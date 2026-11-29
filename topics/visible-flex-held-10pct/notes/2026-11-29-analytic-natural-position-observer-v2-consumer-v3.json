@@ -1,0 +1,88 @@
+{
+  "kind": "natural_finite_position_observer_v2_and_canonical_target_consumer_v3_preparation",
+  "sources": [
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/observe_actual_material_position_queries_v2.py",
+      "sha256": "076e32c5004e27240856b663373cf5a2f2749fd03486a53d3cd885a04cefe8d8",
+      "bytes": 18353
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/compare_natural_material_position_queries_v3.py",
+      "sha256": "3088926288247a1b9e9819c09756208ff177f20f20e7bd8490240bbea8a882a6",
+      "bytes": 19124
+    }
+  ],
+  "proof_and_scope": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-29-analytic-natural-position-observer-v2-consumer-v3.md",
+    "sha256": "db352dfc6f3a4c777d3e9c92b091f69f28455c5292f10987e4d96ab53969a38b",
+    "bytes": 11171
+  },
+  "unchanged_prepared_predecessors": [
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/observe_actual_material_position_queries.py",
+      "sha256": "94d1275bf79b7ead9c4348861a7cadfdf316bf710cfe96bbcec1755a76f4f676",
+      "bytes": 18228
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/compare_natural_material_position_queries.py",
+      "sha256": "8830b0be03224c04bb7f80f78c6eba53669c2496514b5d523fcf9f114d435a33",
+      "bytes": 18983
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/compare_natural_material_position_queries_v2.py",
+      "sha256": "efc5fdf0f478f857b4833c80983aebc3ae4902f0c7d250dfc5e4a758955f2903",
+      "bytes": 18986
+    }
+  ],
+  "actual_v2_source_only_receipt": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/analytic-natural-position-observer-consumer-v2-preparation-20261129-a/source-only.json",
+    "sha256": "b7df25c1e10461a92f3b93928419c4545bada4a3a4e14bb6b4a9fb3850aa010c",
+    "bytes": 8670
+  },
+  "actual_v3_scope_only_receipt": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/analytic-natural-position-comparison-v3-source-preparation-20261129-a/source-only.json",
+    "sha256": "d7ccbc0be6f73973881583428ebb4a46c30e33e1be32c190219c2c4043aa6b3e",
+    "bytes": 6159
+  },
+  "historical_v1_observer_receipt": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/analytic-natural-material-position-observer-preparation-20261129-a/source-only.json",
+    "sha256": "77d547b47a5a3b8acb4bb804a731727fc9807a0817fe80249da05cc0e207ec8b",
+    "bytes": 3672
+  },
+  "historical_v1_consumer_receipt": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/analytic-natural-material-position-comparison-preparation-20261129-a/source-only.json",
+    "sha256": "afbc56d0e8f4de1af42957e9d8295452b0fa94534b6e44eefc1f2eab47aeea21",
+    "bytes": 4285
+  },
+  "actual_source_tools": [
+    {
+      "chunk_id": "3991f3",
+      "exit_code": 0,
+      "scope": "declared inverse source edits"
+    },
+    {
+      "chunk_id": "279a5e",
+      "exit_code": 0,
+      "scope": "2 compile/4 CLI/25 pure-selector assertions"
+    },
+    {
+      "chunk_id": "e08c72",
+      "exit_code": 0,
+      "scope": "consumer target-label correction inverse/compile/2 CLI"
+    }
+  ],
+  "mandatory_rows_retained_for_all_allowed_observation_caps": true,
+  "default_eleven_unchanged": true,
+  "original_scientific_calls_and_return_values_changed": false,
+  "actual_material_instances_constructed": 0,
+  "actual_capture_generated": false,
+  "actual_capture_read": false,
+  "paid_true_oracle_instantiated": false,
+  "posterior_compared": false,
+  "old_reference_points_or_kernel_recomputed": 0,
+  "actual_current_owned_process_or_source_modified": false,
+  "compare_fixed_literal_material_u_against_true_period_with_all_possible_branches": true,
+  "canonical_target_only_no_inferred_generic_provider_parameterization_identity": true,
+  "finite_function_derivative_consistency_claimed": false,
+  "scientific_arrays_stored_in_git": false
+}

@@ -4,7 +4,7 @@
 
 ## 1. 授权、规则与完成门
 
-- 最近实际pull后双README已读锚 `e006dfa4844c98c0512377e3e30844b800496981`（2026-11-29 04:17 UTC）。
+- 最近实际pull后双README已读锚 `959fe703dfae9f958c298de010c6fd2070dddee4`（2026-11-29 04:17 UTC）。
 - 私库03:47:01.955107实际pull已读8dcadd0a5c86b41a51d908fb01ad1ba497814fbf、双README空diff；QUEUE仍本会话/2026-11-29进行中；最迟04:47 UTC再pull。
 - 每结论单push；每push前pull/rebase核根/题README，只读差异立刻执行并记锚；两库至少每小时pull，NFF立即循环不force。PAT只CLI。H<10KB/单MD<100KB/课题<200MB。§15科学数组不进Git/Release；§12不加审批/重复门；§16新agent明确gpt-6.2-astra/ultra/forknone。API403不换端点，CLI Git正常。
 - 完成须同完整g/参数/t域闭连通C²嵌入连续族；D=diamF0，H含内点/径≥.2D/逐点固定；不对齐δhold≥.1D、全E3 δE>0、全时reach≥.03D、全域全时metric≤1e−6；同g空间/频率/时间精化至机器或求解容差、多t小网格、明确严格存在差距，再提高比例。两δ可异时；λ<1/有限pair/条件命题不算。
@@ -43,7 +43,7 @@ ROOT/dn-work-20261129-a两原installer真0，native1b47只字节copy保旧编译
 
 center v2 5750/250278真0，全41列归一化残差norm≤6.71957141479e−13，真中心还加endpoint/√3。v1 dataclass import失败未中心算术，原失败保留。tail全文核API/center源及真实refs无阻断。
 
-新position62442/1e4c63真0，346.29455s/62816KiB；7b57源，新34panel/408外点/35外端点，全部69×41原表，复用576内点与partial核而不重算。trueperiod endpoint geo≤8.61761672969e−9，center≤4.97538355192e−9，全部centered grid≤1.49261495772e−8；physical q≤1.28183601837e−5/highest≤.092047143977/full41norm≤.190615578898，均严格上界非测得误差。真π/collar/反射/完整列/旧center组件齐，root全文审proof/source。report5c85de6d…/6原件在ROOT/analytic-M40-position-grid-center-posterior-20261129-a；只本初始M40p。[连续true-position provider](notes/2026-11-29-analytic-paid-continuous-true-position-oracle.md)d1b395/43375/080207真0，全41列闭区间/sector2覆盖，geometry点盒径≤4.21691193829e−8、区间≤3.00409107816e−6；零新点/core/J。原浮点partial和supplied jets导数一致性另付；analytic已冻自然evaluate零额外调用observer94d1275，下一实际consumer准备。
+新position62442/1e4c63真0，346.29455s/62816KiB；7b57源，新34panel/408外点/35外端点，全部69×41原表，复用576内点与partial核而不重算。trueperiod endpoint geo≤8.61761672969e−9，center≤4.97538355192e−9，全部centered grid≤1.49261495772e−8；physical q≤1.28183601837e−5/highest≤.092047143977/full41norm≤.190615578898，均严格上界非测得误差。真π/collar/反射/完整列/旧center组件齐，root全文审proof/source。report5c85de6d…/6原件在ROOT/analytic-M40-position-grid-center-posterior-20261129-a；只本初始M40p。[连续true-position provider](notes/2026-11-29-analytic-paid-continuous-true-position-oracle.md)d1b395/43375/080207真0，全41列闭区间/sector2覆盖，geometry点盒径≤4.21691193829e−8、区间≤3.00409107816e−6；零新点/core/J。原浮点partial和supplied jets导数一致性另付；[自然evaluate observer_v2/consumer_v3](notes/2026-11-29-analytic-natural-position-observer-v2-consumer-v3.md)076e/3088仅source-only实际通过，mandatory选择修正且canonical目标范围明确；零实际capture，不冒最终p/finite导数一致性。
 
 ## 5. 恢复、保存与执行卫生
 
