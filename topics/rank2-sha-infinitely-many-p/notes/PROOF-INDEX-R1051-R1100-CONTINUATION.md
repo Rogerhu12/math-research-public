@@ -685,3 +685,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1078§2：两条原usual全Selmer、原负号及未分歧β下降
 
 真根数/通常Selmer/JLK、两物理θ和原1069平滑给两当地I^s；原f−父标负号与2⁻¹[g₂]⁻¹整保，未除β层p次数。 [同编号全文](../results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
+
+### R1078§3：完整HF₂行的实际零与普通Witt余项
+
+实际r_A保整个E2平移，完整12点HF2行先重标再ΣT2=0而严格归零；V3其余两行及V4/V5的étale/Fermat项完整保留。 [同编号全文](../results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
