@@ -192,3 +192,9 @@
 - 实际384节点/7身份ordinary DAG给U f1³D²³；f1完整三重与其k次2未付余量如实保，巨大总乘子未展开。runner原预算未改，stdout103993B/SHA5efa5b21，execution1088B/SHA26c831c7。
 - 纯手全参数身份2kq*=−8L0+8Le+8LD+(k−12)Lx+(3b+1)R，R完整列出；q*由原Q=−k²ρq*/2支付。f1∣qb与C8及原Bezout准确识别f1=b+1/3，非重算猜hash。
 - 3b+1与已刊D全分支单位组合实际D²³/f1³，整个λ=−µ原图1∈I、全部厚度闭。每结论立即push；继续κ新γ原支持及Z/S0，不把局部完成当主ISP完成。
+
+2026-11-30 07:06 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 新纯稿710435全文与原K逆/两∞/范数已读核；活动T分歧保完整一次因子l，不倒其头，不压成旧a=h0图，一般迹/尺度保。p11两二次全部位置及C3/∞均排，D0范数2/10/4和∞值3/8非零。
+- 真正闭P1⁴比例+实际中心Hankel关联，铅笔及K逆向量在每剩余点非零；逐P1 primitive下降付整个QQ2空性，不需平坦/不丢降头∞，有限型QQ极大理想覆盖全厚度。
+- 全PN u²/u³长度先付经过Z与(T,S)的U0节点边界，再用外部/活动T及双分歧排整个Z−6 pa2。数学执行0；λ整支已推e1136e50，继续Z2、S0与一般Z/(1,4)。
+- 22:55本地终端不可用，待写调用已终止且远端确认未刊本条。启用自有分支isp-8542-native-publisher-20261129-2305的课题外workflow invariant-subspace-8542-native-publisher.yml；只用runner运行时标准token、真实部分clone/pull核两README及git push/NFF重基循环，不用或存用户PAT，不执行数学。
