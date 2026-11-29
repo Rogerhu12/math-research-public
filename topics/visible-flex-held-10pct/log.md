@@ -358,3 +358,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 01:39 UTC — Astra-held10-7c4e33ee-20261128 — 理想supplied Γ³–Γ⁵的全部物理列
 
 [完整高jet递推](notes/2026-11-29-analytic-ideal-supplied-Gamma3-5-all-columns.md)source6d32a096…，25cc4b真0/.561096s/19960KiB；root全文核证明/源码。只消费已付weighted/position/R102，原r4/全部25或33物理列/保护区精确零/所有接头保全，混合扰动乘积完整付。Γ5几何上界4.050253586e−8/.001181903394，全列Frob .2289722938/7819.555460；宽界不是测量误差或失败下界。原evaluate只返位置0..2和几何κ..κuu，Γ5需κuuu与高物理Q明确延伸，不冒原返回或有限位置导数。完整4,113,935B报告dbfd8459…留仓库外；实际binary/libm/同g全时证书仍未付，无新场或J。
+
+
+## 2026-11-29 01:42 UTC — Astra-held10-7c4e33ee-20261128 — 完整恢复与理想位置/高jet原件保存成功
+
+[新增17份已完成或不可变原件](notes/2026-11-29-retained-position-high-jets-durable-recovery.md)7,251,643B，经18create全成功/metadata全成功（66067真0），原索引expected3真实replace至4（34665真0）。当前106原件42,100,954B；原89映射逐字段同，全部17原件/副本SHA和长度再次实核同。包括9cfe完整恢复包、存储身份、原28569真实终态/retained小证据/trace、新命令/真实首门、完整position和Γ3–5报告。原件未写，大CSR/factor未复制，不冒retained可独立恢复或任何数学接受。新索引f8b2e3a7…、manifest c8c89fb3…，私有IDs不公开。
