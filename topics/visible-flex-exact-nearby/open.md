@@ -158,7 +158,7 @@ ASQ28：真实C⁻¹ZB与T_F⁻¹按原序，927自然列只在输出取权；�
 
 维护会话Astra-exact-e6d12941-20261129；QUEUE已认领。第1–8节逐字保留。压缩前本节每条scope全文保[同提交完整open](https://github.com/Rogerhu12/math-research-public/blob/7fde2695b51348c9dbd9eef94fdd8218274215bf/topics/visible-flex-exact-nearby/open.md)，含全部递归历史、原球/域/mean/ports/失败/unknown；results.md每条R150完整证明继续有效，已成功目标禁止重算。
 
-TCF46254962745/1只补原768缺格，12:18 UTC首shard成功、另两段待终态；旧6956不能作全7724。NRHF付同选Newton body<1.182196e−8、腰<4.171202e−8及.402/J实际高右端；完整负高/两mean/ν/height/phase/腰/第四Robin/全signed Schur未付。ASQ25-FIX46259882161/1接旧0/4，等待实际。ASQ28首次原序927×4192/两个高natural新源带/含无穷尾local action已发，原k上g和全dJ、其余独立源列保。
+TCF46254962745/1三缺段已全成功，真实终态合并7724/7724，原三目标完整；详R150-TCFULL，旧6956与新768不重算。NRHF付同选Newton body<1.182196e−8、腰<4.171202e−8及.402/J实际高右端；完整负高/两mean/ν/height/phase/腰/第四Robin/全signed Schur未付。ASQ25-FIX46259882161/1接旧0/4，等待实际。ASQ28首次原序927×4192/两个高natural新源带/含无穷尾local action已发，原k上g和全dJ、其余独立源列保。
 
 E1931424格hybrid128逆<228.785不能代fullDF。RFLUX/POS/PINV/H65已付actual全正侧j≥65真混合BVP；MEANACT/H65MEAN保外无限mean列且全返回<.003988、逆<1.00401，真正余128非mean径向Schur。ROOTALL/COLLARINV给全频真根collar、raw源及97/65同解端口交换；新GAUGE只首算尚未付n≤64，actual门待收。
 

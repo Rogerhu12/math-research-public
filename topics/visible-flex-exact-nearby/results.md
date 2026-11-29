@@ -73,3 +73,5 @@
 - [R150-C129：完整129物理Cauchy真根至body传递](results/R150-finite-actual-129-coordinate-true-root-to-body-Cauchy-transport.md)：全同解low/high/mean径向返回<.00545226，真实129传递距I<.005483、逆<1.00552；保所有high切口/根端/ordinary列，真正余body/外帽条件仍待。
 
 - [R150-AROOT：真实解析腰族跨越真变型圆](results/R150-nonlinear-analytic-waist-crosses-the-true-turning-circle.md)：完整负核解析strip>.0014，ordinary root strip .00056；同真实解延至r*+1.8e−7，raw C0<7.44e−5。点态signed Dini与完整角向majorant已付，长正侧BVP仍待。
+
+- [R150-TCFULL：原TC96全7724格及三目标完整](results/R150-supplement-complete-original-TC96-all7724-cell-residual-certificate.md)：46254962745/1仅补原768缺格，全部whole source身份和正确单位保留；SC真positive链仍未授。
