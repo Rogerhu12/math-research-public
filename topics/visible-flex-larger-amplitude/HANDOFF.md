@@ -42,6 +42,6 @@ root于2026-11-29 00:41:34 UTC启动本次终端同步；最后真实pull/rebase
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull f5c32402a2dfc9d4f01e9d19b5594e4a34adf620
 <!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull 8b67a226a74fe1bf430e0f225b9546e28856a922
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 22b130caf71f36dff0da5fce294dcb58f9fe8ff6
-<!--run67-longitude-transport-->67 [实测](notes/run67-longitude-transport-46202078993-1.json) 双README真pull b556ab8a60b914c23fd982006885fb1eaf2296b6
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 2e9cad6f6e57b908c61a34945113d220ac190572
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 84f95e0c31642f64e36cdf2512c78669ca0bdba3
+<!--run67-longitude-transport-->67 [实测](notes/run67-longitude-transport-46202078993-1.json) 双README真pull 5a089264b5caa0d986a99ae50a89aca7cff47935
