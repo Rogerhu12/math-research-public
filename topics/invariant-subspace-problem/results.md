@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R150/W：A1两均值的幺模线性补式与一般T原值标签](results/R150-appendix-unit211-W-b0-A1-zero-unimodular-linear-mean-and-general-T-value-tags.md)：qη与线性rm精确替换两均值，显示旧单位行列式及两反向标签；一般T的q2保b0余项，四seed给真八列原环境，未执行新消元。
+
 - [R150/W：整个A1零图的显示首一η二次与六原环境](results/R150-appendix-unit211-W-b0-A1-zero-global-monic-eta-quadratic-and-six-original-environment.md)：两均值二次头的平方差是旧单位(QMDm)²，显示组合首一；E0/A1与NP恢复同η，b0原线性式完整保留，真free2原呈示保所有新头零。
 
 - [R150/W：A1全图的均值二次头Dm单位](results/R150-appendix-unit211-W-b0-A1-zero-mean-quadratic-head-unit.md)：在完整Dm零面恢复a/r0/d旧单位与原坐标，真EB/EO降线性后合并成−de=0矛盾；含非约化，Dm与物理D严格区别。
