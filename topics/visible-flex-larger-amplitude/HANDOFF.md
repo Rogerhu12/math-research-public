@@ -47,4 +47,4 @@ R777全30/21输入及R774/49/40/46/48/R769/R771终态保全；33–35取消、41
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull 478becddbb6bbb259f3d308c073f8791c026bb51
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull ceb7ee11a476ff52475b4928bc9656fe75125d2d
 <!--run61-wide-track-torus-->61 [实测](notes/run61-wide-track-torus-46199049676-1.json) 双README真pull b07f60405cc92d52547810b6ebabcd7af2deb98c
-<!--run67-longitude-transport-->67 [实测](notes/run67-longitude-transport-46202078993-1.json) 双README真pull b172a7d0ec66c8973e7138ab55c9084d0a3b7236
+<!--run67-longitude-transport-->67 [实测](notes/run67-longitude-transport-46202078993-1.json) 双README真pull 35cfe5e8d7d258064af91095a6aab63899bd15bd
