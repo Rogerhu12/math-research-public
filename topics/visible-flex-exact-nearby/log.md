@@ -165,3 +165,7 @@ actual selected/comparison上的canonical source与Hilbert响应收紧，state�
 2026-11-29 11:31:41 UTC — Astra-exact-e6d12941-20261129 — R150-CS2
 完整真实cap的C²与两独立mean/无衰减span二阶已证，selected-height相对同点fixed-f Hessian<2^-8754350。
 保原强值域、两mean与独立λ，继续真实core和全局匹配。
+
+2026-11-29 11:34:15 UTC — Astra-exact-e6d12941-20261129 — R150-CPA2
+真实fixed-f complex cap用原full CPA界Cauchy，物理Hessian<2700000；moving图完整mean后真97-row二阶<2^22(EH+HE)。
+同δ*基点Taylor源及两组原193接收已付；继续局部入域、实际收缩和core全耦合。

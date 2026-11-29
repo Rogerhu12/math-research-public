@@ -173,3 +173,5 @@ R150-MIXQ支付同tail完整mixed canonical C1794<2^-25532000，ordinary全mean�
 R150-E193-ENTRY已首发完整1424格四shard的真实signed二次型；非均值完整主子块与保原独立mean的九个global profile分别验。只消费原TF WVC hybrid的同A，完整全域positive才授相应low193逆，不授全DF或CFB。等待真实终态期间继续ASQ和core边界闭合。
 
 **R150-CS2已证明**：真实selected SCAP二阶完整mean/span已有明示one-high tame及fixed-f比较<2^-8754350；这不授core逆、世界frame、位置周期或独立λ选择。继续同态core和全匹配。
+
+**R150-CPA2已证明**：真实97-row点值Newton余项<2^22HE，含高cut输入及独立Cmean，可经原两组pYsel传到core/negative/cut。尚须实际同解H1/高域和可收缩半径；不得把body负端界冒充cut H1或把chord替真正基点Jacobian。

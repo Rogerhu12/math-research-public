@@ -625,3 +625,5 @@
 - [R150-MIXQ：完整mixed selected-tail forcing与真实B-height Hessian](results/R150-nonlinear-full-mixed-selected-forcing-and-B-height.md)：两metric/state/far全部项、ordinary mean三jet及L²×A0下D²w20<2^-8754000。
 
 - [R150-CS2：真实帽两独立mean与选定span的完整二阶](results/R150-nonlinear-cap-independent-means-and-selected-span-Hessian.md)：已证明SCAP整体C²到O470，高度反馈<2^-8754350；core/world仍待。
+
+- [R150-CPA2：真实97帽行Hessian与原finite193二阶接收](results/R150-nonlinear-true97-cap-row-Hessian-and-CPA-receivers.md)：已证明pointwise Newton余项<2^22HE，保独立Cmean/高cut；实际收缩域仍待。
