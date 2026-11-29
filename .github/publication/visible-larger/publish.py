@@ -426,9 +426,212 @@ def completed_publication_log(repo,item,head,when):
     return {dest:data}
 
 
+# These are the only five historical navigation copies eligible for this read-only scan.
+NAV_COPIES = (
+    ("log-checkpoint-through-request109-2026-11-15.md",96186,"9c30732c8d7fa6e8017dad9a47b46a801f44fbcf","9e4fc62c508770b94d7ad4343b52df5616d57b70","log.md"),
+    ("log-checkpoint-through-request151-target-2026-11-15.md",93093,"c365cc745f6101776d646553162f2da665503d13","04b5aa2abffdb8a5efac35f6b1d38d1e3f4dddab","log.md"),
+    ("notes/2026-11-28-log-archive-through-ret71.md",95481,"16886cc06e2e1d60afcbd17eb5206a4325756d2b","fdbe7d39759eda842eb6b7f5ceebea234067a268","log.md"),
+    ("results-index-before-request195.md",96703,"771eae35f3150a2e1792545fc60a170f1d91a15c","584e7d946fd9127038d803cdc325cd91d3e1856f","results.md"),
+    ("results-index-through-actual120.md",97869,"af2018f8686fda33d088c581121be30172d984d8","63e5720e227dde734882563922afa70bdf277530","results.md"),
+)
+nav_scan_cache = {}
+
+
+def nav_tree(repo,head):
+    entries={}
+    links=[]
+    for record in call(repo,"ls-tree","-rz","--full-tree",head).stdout.split(b"\0"):
+        if not record:
+            continue
+        header,raw_path=record.split(b"\t",1)
+        mode,kind,oid=(field.decode("ascii") for field in header.split())
+        path=os.fsdecode(raw_path)
+        if kind=="commit" and mode=="160000":
+            links.append([path,oid])
+        elif kind=="blob" and mode in ("100644","100755","120000"):
+            entries[path]=(mode,oid)
+        else:
+            raise ValueError("unexpected tracked object type in reference audit")
+    return entries,links
+
+
+def scan_nav_blob(stream,size,expected,words,pattern,retain):
+    # Search *bytes*, including NUL-containing files. Positions are offsets in this
+    # precise Git object. The delayed suffix retains matches spanning read blocks.
+    gh=hashlib.sha1(("blob "+str(size)+"\0").encode("ascii"))
+    sh=hashlib.sha256()
+    tail=b""
+    read=base=0
+    line_no=1
+    last_lf=-1
+    hits=[]
+    while True:
+        chunk=stream.read(1<<20)
+        read+=len(chunk)
+        gh.update(chunk)
+        sh.update(chunk)
+        data=tail+chunk
+        cut=max(0,len(data)-retain) if chunk else len(data)
+        cursor=0
+        search_at=0
+        while search_at<cut:
+            match=pattern.search(data,search_at)
+            if match is None or match.start()>=cut:
+                break
+            pos=match.start()
+            search_at=pos+1
+            line_no+=data.count(b"\n",cursor,pos)
+            lf=data.rfind(b"\n",cursor,pos)
+            if lf>=0:
+                last_lf=base+lf
+            # Equal literals may name more than one representation. A shorter
+            # literal may also start at the same byte as a longer literal.
+            for idx,word in enumerate(words):
+                if data.startswith(word,pos):
+                    hits.append([idx,base+pos,line_no,base+pos-last_lf])
+            cursor=pos
+        line_no+=data.count(b"\n",cursor,cut)
+        lf=data.rfind(b"\n",cursor,cut)
+        if lf>=0:
+            last_lf=base+lf
+        base+=cut
+        tail=data[cut:]
+        if not chunk:
+            break
+    if read!=size or gh.hexdigest()!=expected:
+        return None
+    return (size,sh.hexdigest(),hits) if hits else (size,None,[])
+
+
+def scan_nav_archive(repo,head,entries,words,pattern,retain):
+    # A partial clone need not fetch the entire repository into the job's disk.
+    # Use one snapshot stream, verify every accepted blob by its Git identity,
+    # then get omitted or archive-transformed objects from the real Git tree.
+    import io
+    import tarfile
+    n=0
+    stream_env=dict(os.environ,GH_TOKEN=api_token)
+    with tempfile.TemporaryFile() as errors:
+        proc=subprocess.Popen(["gh","api","repos/"+REPO+"/tarball/"+head],
+            cwd=repo,env=stream_env,stdout=subprocess.PIPE,stderr=errors)
+        try:
+            with proc.stdout, tarfile.open(fileobj=proc.stdout,mode="r|gz") as archive:
+                for member in archive:
+                    _,sep,path=member.name.partition("/")
+                    entry=entries.get(path) if sep else None
+                    if not entry or entry[1] in nav_scan_cache:
+                        continue
+                    mode,oid=entry
+                    if member.issym() and mode=="120000":
+                        raw=os.fsencode(member.linkname)
+                        result=scan_nav_blob(io.BytesIO(raw),len(raw),oid,words,pattern,retain)
+                    elif member.isfile() and mode!="120000":
+                        with archive.extractfile(member) as inp:
+                            result=scan_nav_blob(inp,member.size,oid,words,pattern,retain)
+                    else:
+                        continue
+                    if result is not None:
+                        nav_scan_cache[oid]=result
+                        n+=1
+            # tar end-of-archive can precede the final gzip trailer. Closing
+            # the pipe there may give gh a benign broken pipe; verified objects
+            # remain valid and any missing entries are read directly below.
+        finally:
+            if proc.poll() is None:
+                proc.terminate()
+            proc.wait()
+    return n
+
+
+def direct_nav_blob(repo,oid,words,pattern,retain):
+    size=int(line(repo,"cat-file","-s",oid))
+    proc=subprocess.Popen(["git","cat-file","blob",oid],cwd=repo,env=env,stdout=subprocess.PIPE)
+    try:
+        with proc.stdout:
+            result=scan_nav_blob(proc.stdout,size,oid,words,pattern,retain)
+        if proc.wait()!=0 or result is None:
+            raise ValueError("Git blob read or integrity check failed: "+oid)
+        return result
+    finally:
+        if proc.poll() is None:
+            proc.kill()
+            proc.wait()
+
+
+def administrative_nav_audit(repo,item,head,when):
+    config=item.get("administrative_nav_reference_audit")
+    if config is None:
+        return {}
+    if set(config)!={"receipt_path"} or set(item)-{"id","message","administrative_nav_reference_audit"}:
+        raise ValueError("the navigation reference audit is a standalone read-only item")
+    dest=path_ok(config["receipt_path"])
+    if (not dest.startswith(TOPIC+"notes/") or not dest.endswith(".json")
+            or file_at(repo,head,dest) is not None):
+        raise ValueError("audit requires a new separate topic note")
+    entries,gitlinks=nav_tree(repo,head)
+    hashes=[]
+    words=[]
+    aliases=[]
+    for index,(relative,size,oid,prior,original) in enumerate(NAV_COPIES,1):
+        full=TOPIC+relative
+        if entries.get(full) not in (("100644",oid),("100755",oid)):
+            raise ValueError("the administrative copy changed: "+full)
+        if call(repo,"cat-file","-e",prior+"^{commit}",safe=False).returncode:
+            call(repo,"fetch","--no-tags","--depth=1","--filter=blob:none","origin",prior)
+        if file_at(repo,prior,TOPIC+original)!=oid:
+            raise ValueError("the named historical original has a different Git identity")
+        raw=call(repo,"cat-file","blob",oid).stdout
+        if len(raw)!=size or gitsha(raw)!=oid:
+            raise ValueError("navigation copy byte identity mismatch")
+        digest=sha(raw)
+        hashes.append([index,full,size,oid,digest,prior,TOPIC+original])
+        variants=(("repository_path",full),("topic_relative",relative),
+                  ("basename",PurePosixPath(relative).name),("git_blob",oid),("sha256",digest))
+        for kind,value in variants:
+            needle=value.encode("ascii")
+            if needle not in words:
+                words.append(needle)
+                aliases.append([])
+            aliases[words.index(needle)].append([index,kind])
+    pattern=re.compile(b"|".join(re.escape(w) for w in words))
+    retain=max(map(len,words))-1
+    oids={oid for _,oid in entries.values()}
+    missing=oids-nav_scan_cache.keys()
+    if len(missing)>256:
+        scan_nav_archive(repo,head,entries,words,pattern,retain)
+    for oid in sorted(oids-nav_scan_cache.keys()):
+        nav_scan_cache[oid]=direct_nav_blob(repo,oid,words,pattern,retain)
+    matched=[]
+    total_hits=non_md=0
+    for path,(mode,oid) in entries.items():
+        size,digest,positions=nav_scan_cache[oid]
+        if not positions:
+            continue
+        is_md=path.lower().endswith((".md",".markdown"))
+        total_hits+=len(positions)
+        non_md+=int(not is_md)
+        matched.append([path,mode,oid,size,digest,is_md,positions])
+    receipt={"scope":"Exact literal byte references in every blob of the named current tracked Git tree; regular files, executable files and symlink targets. LF counts lines. No decompression, dynamically assembled names, abbreviations or external consumers are inferred. A Git submodule, if present, is a gitlink rather than a file in this tree.",
+        "head":head,"tree":line(repo,"rev-parse",head+"^{tree}"),"actual_pull_utc":when,
+        "administrative_run":os.environ.get("GITHUB_RUN_ID"),"attempt":os.environ.get("GITHUB_RUN_ATTEMPT"),
+        "candidate_columns":["candidate","path","bytes","git_blob","sha256","historical_commit","historical_path"],
+        "candidates":hashes,"literal_aliases_by_zero_based_id":aliases,
+        "all_tracked_blob_paths":len(entries),"unique_verified_blobs":len(oids),"gitlinks":gitlinks,
+        "matched_file_count":len(matched),"non_markdown_matched_files":non_md,"literal_addresses":total_hits,
+        "match_columns":["path","mode","git_blob","bytes","sha256","markdown","addresses"],
+        "address_columns":["literal_id","zero_based_byte_offset","one_based_line","one_based_byte_column"],
+        "matched_files":matched,"complete":True}
+    body=(json.dumps(receipt,ensure_ascii=True,separators=(",",":"))+"\n").encode("ascii")
+    if len(body)>=30000:
+        raise ValueError("complete navigation reference receipt exceeds 29999 bytes: "+str(len(body))+
+                         " bytes, "+str(len(matched))+" files, "+str(total_hits)+" literal addresses")
+    return {dest:body}
+
+
 def install(repo,item,head,when):
     changes,formatted_names=install_formats(repo,item,head,when)
     changes.update(completed_publication_log(repo,item,head,when))
+    changes.update(administrative_nav_audit(repo,item,head,when))
     for f in item.get("files",[]):
         name=path_ok(f["path"])
         if name in changes:
@@ -525,6 +728,8 @@ def main():
             paths.add(path_ok(item["publication_job_log"]["path"]))
         if "format_json" in item:
             paths.add(path_ok(item["format_json"]["receipt_path"]))
+        if "administrative_nav_reference_audit" in item:
+            paths.add(path_ok(item["administrative_nav_reference_audit"]["receipt_path"]))
     with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
         repo=Path(tmp)/"main"
         call(tmp,"clone","--filter=blob:none","--single-branch","--branch","main","--depth=16",
