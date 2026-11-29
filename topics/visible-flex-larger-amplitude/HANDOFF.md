@@ -48,4 +48,4 @@ R861固定首弧真实混合系数变号排精确同g、不排1e−6；实际Z=C
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull f27a8b560c293c68110e2cf44b406da10ae1ef8c
 <!--run68-joint-periodic-quarters-->68 [实测](notes/run68-joint-periodic-quarters-46203673392-1.json) 双README真pull 5899e0c0edd0570008fce220f508db1fb2da0161
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 70787505126dba8f89b27cf46e07df166290f4b4
-<!--run82-entire-periodic-temporal-lips-->82 [实测](notes/run82-entire-periodic-temporal-lips-46219235403-1.json) 双README真pull 43de55fa1991f661f7297ac5314d1414157d57e8
+<!--run82-entire-periodic-temporal-lips-->82 [实测](notes/run82-entire-periodic-temporal-lips-46219235403-1.json) 双README真pull c6058fd77d1ecedb8fe66cfa3cc6032389364667
