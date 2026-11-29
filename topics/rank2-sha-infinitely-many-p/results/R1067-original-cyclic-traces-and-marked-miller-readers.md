@@ -231,3 +231,19 @@ $$ (2\kappa)^{-1}T_2V_+=(\bar\kappa J)^{-1}T_{17}V_-=V_*.        \tag{K1}$$
 角与前稿常数可再定死。在R298的$T=U_c-u Q$处，$w_*(T)=-\bar u\chi(c)/\bar\kappa$，因为$\bar\rho_T=-\bar u\bar\chi(c)=\bar\kappa\bar\eta(s)\lambda(e)\bar\chi(c)$。因此
 $$ f_*(P(z))=-\bar\kappa^{-1}\sum_{u\in\mu_6}u^{-2}J_\chi(Q+P(u^{-1}z)). $$
 以物理$\omega_E$作单位系数，在惰性位的原标签逐个Miller对数给$\mathcal C(f_*\omega_E)(O)/\omega_E(O)=-6\kappa^{-1}J_{\bar\chi}(Q)$。在特征零也可只作用外系数非平凡嵌入：所有标记保持，$w_*^{\rm ext}(T)=-u\bar\chi(c)/\kappa$，$e_{\tau^p}$同步变为$e_\tau$，因此其真实一阶CW也是$-6\kappa^{-1}J_{\bar\chi}(Q)$。两种读数取得同一个实际非零值。它是原$E_{17^5}$秩零角色的真正原点值。小卷积单独用(CD6)所给的恒零处在另一个Tate角。
+
+## 145. 选择性非CM自同源的有限精度提升及完整核轨
+
+在惰性好素数$p>211$的$E_1:y^2=x^3+1$特殊纤维，$\mathrm{Fr}$为$p$次坐标Frobenius，$\mathrm{Fr}^2=[-p]$，$\mathrm{Fr}[a]=[\bar a]\mathrm{Fr}$。$Q=(2\omega,3)$有$\mathrm{Fr}Q=[\omega]Q$。对$n\ge1$设
+$$ \gamma_n=[18]+[17(-1)^n\bar\omega p^{n-1}]\mathrm{Fr},\qquad D_n=324+289p^{2n-1}. $$
+由四元代数共轭取范数，$\deg\gamma_n=D_n$，与$6\cdot17\cdot p$互素。$\gamma_n$在$E[17]$恒等，且$\gamma_n([u]Q)=[\bar u]Q$：$18$杀$E[2\delta]$，$17\equiv p\equiv-1\bmod2\delta$，故$17(-1)^np^{n-1}\equiv1\bmod2\delta$。因此$\gamma_n$对$T=U_c-uQ$给$U_c-\bar u Q$；两个角的相位分开。
+
+它确实是$E/W_n$的群自同源，其中$W_n=W(\bar{\mathbb F}_p)/p^n$。给特殊纤维的$\mathrm{Fr}:E\to E$在源的仿射开上利用目标光滑性任取局部态射提升到$W_n$。在交上任意两提升的差是约化为$O$的点，其形式参数在$p$中；$[p]$将$p^i$形式核送到$p^{i+1}$（线项$p$，其余至少二次）。所以$[p^{n-1}]$后的局部态射完全拼合。相同论证在$E\times E$将群律误差杀掉，给真正群同态。起始局部提升的微分约化是零，再乘$p^{n-1}$使该项微分在$W_n$为零；整个$\gamma_n$的微分准确为$18$。它的核$C_n$有限étale：特殊纤维度$D_n$且所有点微分可逆，有限性及étale性从有限幂零扩张提升。作为$E[D_n]$的子群，$C_n$在特征零好模型的严格Hensel底上有唯一有限étale提升，取商的椭圆曲线$E_n'$模$p^n$与$E$同构；不宣称$E_n'$在特征零等于$E$。各素于$p$的有限标记上，上述作用由有限étale唯一性原样提升。
+
+对每个物理标记取其规范Miller单位，原完整$\bar\rho$张量的微分为$f_{\bar\rho}\omega_E$。在$W_n$沿$\gamma_n$作真核范数，因它将标记送到$U_c-\bar u Q$，所得除子准确是以$v=\bar u$重标的$-v\bar\chi(c)$张量的除子。单位比的除子为零，因此是底环常数（两者的水平Cartier除子及重数已经由有限étale核逐项相同）。以目标不变微分归一，拉回的因子为$18$。在$O$得
+$$ \sum_{A\in C_n} f_{\bar\rho}(A)=-108 J_{\bar\chi_{17}}(Q)\pmod {p^n}. $$
+各核点均避开原零极，因为$(D_n,34\delta)=1$。右边的原Gauss/周期相位沿§142的(J12)，非零固定代数数在充分好素数为单位。这是一个有真实逐层精度的核和，未由坏条件推其为零。
+
+$C_n$不在任何$\mathcal O_K$理想核族中。若它$\mathcal O_K$稳定，因$D_n$与$p$互素、$E[D_n]$是一个秩一$\mathcal O_K/D_n$模，它是某理想的核。类数一给$[a]$具有同一核，两个可分到$E$的映射只差$E$的一个单位自同构；$p>3$此自同构在$\mu_6$。这会使$\gamma_n\in\mathcal O_K$，与非零的$\mathrm{Fr}$反线性项矛盾。
+
+取$C_n$在群$(\mathcal O_K/D_n)^\times$下的完整轨。把所有核和再相加后，核点的重数只依其实际$\mathcal O_K$消理想；每一此类本原挠点和由理想Möbius反演成为若干原CM理想核的全和。每个相应的$d$与原导子互素，真CM分布把核和在$O$处化为一个单位相位乘$d f_{\bar\rho}(O)=0$。在此反角色，即使只按物理$\mu_3$重标，非平凡权也使完整轨总和零。故旧无权CM范数不能把这一零拆成每个非CM核的零。CM互反在与固定导子互素的$D_n$处用CRT给同样的完整自由重标；若改用带核角色的迹，仍需给出原全域Kummer类对该独立标记的控制。原首层的$p+1$个分支或模$p^n$自同源提升自身均不提供这个控制。

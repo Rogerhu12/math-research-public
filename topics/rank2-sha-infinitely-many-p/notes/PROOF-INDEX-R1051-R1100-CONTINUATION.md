@@ -577,3 +577,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1067§144：原二与十七Jacobi平移的同一目标及真正Tate角
 
 实际二挠和χ²十七平移给同一V_*，全部零标与JbarJ=289已付；CD6作用角、外共轭和17²无权范数不能代替目标。 [同编号全文](../results/R1067-original-cyclic-traces-and-marked-miller-readers.md)。
+
+### R1067§145：选择性非CM自同源的有限精度提升及完整核轨
+
+四元自同源γ_n真正提升至W_n并给固定非零完整核和；其全CM核轨总和为零，不能逐核拆零。 [同编号全文](../results/R1067-original-cyclic-traces-and-marked-miller-readers.md)。
