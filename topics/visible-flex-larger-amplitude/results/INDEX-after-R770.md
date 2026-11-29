@@ -254,3 +254,7 @@
 ## Run60：四家完整双口闭球60原报告自然终态
 
 [完整3647B解释](../notes/2026-11-29-run60-entire-dual-port-sphere-terminal.md)保原run46199512333/1、四PID2633–2636自然0及全三层13相。最细实际Gram356979.68/979451.958/392447.096/1254826.61，材料弦超额和巨曲率亦失败。原40624B/cf863终index含全科学源/60整报告身份、481原件inventory及真读ledger；raw只留runner，不重跑、不借较大held授共同g。H同时纠正65原族为retained/joint，plain/prebent只属68/70。
+
+## Run65：原四族60报告与60逐件整网全部自然返回
+
+[完整3006B解释](../notes/2026-11-29-run65-balanced-crowns-whole-sphere-terminal.md)记录run46201968538/1与四PID3848–3851各15/15且0。最细49相真实Gram4.4236475/6.7109506/1.4662608/1.3115606；六jet虽<9.16e−16且world-Y held见证1.370356，实际曲率/法球严重失败。原30618B/4f363终观察保全部60报告及60个OBJ逐件phase/bytes/SHA，1361原件全inventory身份和真实环境3.12.14/NumPy2.3.5/SciPy1.17.0保持，raw留runner。
