@@ -500,3 +500,8 @@
 - 根逐式核0e90：原规范只除AB旧单位，四mean保全部e_i/Dd_i；M/L/h关系与两factor普通身份(30)均成立，不跳h0或δ0。
 - h0准确产生active叶；δ²half支两Ci和迫h0，4a²=δ²支真实两Ci全因子根集不交，不倒x/y。CD0整面全闭、非约化与∞保留；继续原三jet/完整两边非零图，无数学执行。
 - 私库只读partial-clone/pull临时分支已建立；任务未分配runner、零步骤，无实际pull或数学执行。只读API仍核根规矩/QUEUE状态无变；公库已有Actions真实pull/push继续，私有身份/内容不入公库。
+
+2026-11-29 18:33 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 根逐式核13d75的四全mean、χ恢复与新单位来源；Q=ηE²[1/4−η(χ+1)²]、CC/CD所有mixed项、同参f4/g6及四步Euclid常数14253552手核相符。
+- a=±1/2整边界闭，结合c+d1/δunit得到四原β单位；保T0、零cross、物理∞及非约化。继续完整原四mean/物理三jet与degree3/4，无数学执行。
+- 私库只读终端拉取重试亦完成failure、未分配runner；最近实pull09:29，10:29小时要求未能满足。仅有API规则/状态核对，绝不记成实际pull；公库现有终端Actions照常实pull并推。
