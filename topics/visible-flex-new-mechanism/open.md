@@ -41,3 +41,5 @@ R728的paid27完整TSQR根、R710原237/736因子、R711/R643原固定g、R717�
 **R792 全形状首包已装订。** [七速度、完整三Gram及真帽有序姿态](results/R792-closed-ring-shape-registration-with-all-rigid-speeds-and-true-cap-holonomy.md)和[真实范围](notes/2026-11-28-r792-complete-registered-ring-shape-and-cap-pose-scope.md)已根核；另一代理逐源交审，61路径SHA全部吻合。完整85/319/859列、原两有号目标、所有三Gram/双深帽、两尺度全方向及全部QR/SVD均保留；固定原E与单一Hermite实体/相位，连续误差另闭。源先发，2400秒请求随后最后推；未执行前无新拟合或整壳结果。
 
 **R792 首请求。** 61项已绑定，源先真实推至 `1e921ef5b30d9315cc4e8c32b7243c52de32ff73`，请求最后独立提交。仍2400科学秒/全部85→319→859列与真双帽、两有号宏观种；只有原工作自然终态和完整上传可给下一结论。
+
+**R778 原位续算源已核。** [首自然完整费用与准确树合并](notes/2026-11-29-r778-first-natural-paid-merge-and-unchanged-continuation.md)保17接纳/19J/18谱/9519列及全部祖费；完整5.83GB父ZIP与34622对象逐SHA验证，successor已存的旧迭代只保原ZIP，当前原列/两叶/树全物化。66绑定全部吻合，科学仍原62项/2400秒/全目标，原fp不变；源先发请求后发，不能重已付树。
