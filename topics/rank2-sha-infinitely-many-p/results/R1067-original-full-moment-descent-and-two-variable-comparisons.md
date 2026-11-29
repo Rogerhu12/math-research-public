@@ -534,3 +534,74 @@ Vostokov, *Explicit formulas for the Hilbert symbol*, Invitation to Higher Local
     C_ca−π_f C_ca = (〈C_ca,κP〉 / 〈r₀,κP〉) r₀。
 
 只在前述 D(0)=0 使整张混合 C_ca 定义的范围使用。两分母均非零，所有配对用同一归一。第一分母也等于 log_BK P_f 乘真 e_{τ^p}h 参考的 dual-exp 及其固定 dR 基评估。此坐标来自整商模的实际 Hilbert 求和，不要求先有 singular 坐标零。取得两个分量的分解本身尚未排除二者在无穷 p 同时为零。
+
+## 135. 真横向 Hilbert 核、野群角与首层四个原始系数
+
+衔接上节 §134。这里保留原源与原参考的乘积、两边驯投影、不同 Bockstein 权、Witt Frobenius 及其整精度。由特征零 [V]D 的非零可结论所选 p 的通常 Sha[p∞] 有限；下式读取其模 p，并不证明它非零。
+
+### 135.1. 任意精度的一个显式核
+
+在 Φ_j 的 s_j 统一元处任选合法 Witt 提升 Φ 的真实标量单位 A、B 以及实际 ζ_{p^k}。物理 φ 同时在系数施 σ、在统一元上施 X↦X^p。H=ζ̃(X)^{p^k}−1，L(F)=p⁻¹ log(F^p/F^φ)。A、B 在 O 盘正规可逆。以常数的 Teichmüller 部分规范 log，形式/解析 log 在开单位盘收敛；Teichmüller 因子对 L 贡献零。F^p/F^φ∈1+p O[[X]]，故 L(F)∈O[[X]]，包括任意实 σ 作用的未分歧有限系数层。在多个变量上同样成立。用 H 的外 Laurent 展开，它在足够靠近开单位盘外缘的共同 annulus 上给等价的留数计算。原整 BV 定式见 Vostokov §8.3，印刷 p.86。
+
+令 Ψ(Σ a_i X^i)=Σ σ⁻¹(a_{pi}) X^i。若 ξ=Σ b_i X^i dX/X，则 φ(ξ)=pΣσ(b_i)X^{pi}dX/X；故
+
+    Tr res φ(ξ) H⁻¹ = p Tr res ξ Ψ(H⁻¹)。
+
+若写 ξ=Σb_iX^i dX，φ(dX)=pX^{p−1}dX，匹配的 H⁻¹ 下标是 −p(i+1)，与上一式一致。对 L(B)dlog A/H 积分分部，再在 L(A)dlog B^φ/(pH) 里把 φ(log A)dlog B^φ 作为 φ(log A dlog B)，得完整原两项准确合成
+
+    b_{j,k}(A,B)=Tr res (log A) ((Ψ(H⁻¹)/p−H⁻¹) dlog B + L(B)dH/H²) mod p^k。
+
+系数可出现分母，只对完整式取模；不能逐项预先约化 log A。原参考 B(P)=h(S₀+P)=(3y+(x+1)²)/(3y−(x+1)²)，并有 dlog B=6(x+1)/(2−x) ω_E，因 x(P+S₀)=(2−x)/(x+1)、y(P+S₀)=−3y/(x+1)²。真实 e 角按原单位的双线性扩展取。
+
+### 135.2. 首精度的 Weil 分母
+
+取 j=2、k=1、X=s₂；严格 Lubin–Tate [π](X)=−pX+X^q，q=p²，s₁=[π]s₂，s₁^{q−1}=p。因 [d]X=dX (d∈Δ) 及 Weil 的 Norm 作用，ζ_p=e_p(Q₁,[ω]Q₁) 属于 Φ(v)，v=s₁^{p+1}。确实 v 的不动群就是 μ_{p+1}=ker Norm，且 v^{p−1}=p。v 为这个完全分歧域的整统一元，ζ_p=Z(v)，Z∈O[X]，Zbar=1+aX+O(X²)，a=red((ζ_p−1)/v) 非零。由 p=∏_{i=1}^{p−1}(1−ζ_p^i) 及 Wilson 得 a^{p−1}=−1，因此 a^p=−a；归一取原 ζ_p，不擅改 a 的相位。
+
+BV 取真实提升 Z((−pX+X^q)^{p+1})。记 N=pq(p+1)，则 Hbar=a^p X^N(1+O(X^N))。对任何原正规真单位 A(X), B(X)，记 f_A=dlog(Abar)/dX，b=dlog(Bbar)/dX，L₁(A)=red L(A)。原 BV 分子 mod p 各项正规：L₁∈k[[X]]，f_A,b∈k[[X]]，且 p⁻¹dlog B^φ/dX≡X^{p−1}b(X)^p。故系数 [X^{N−1}] 以后 Hbar⁻¹ 的所有校正至多从 X⁰ 起乘正规分子，绝无留数。原双线性实际符号为
+
+    b_{2,1}(A,B)=Tr_{k/Fp} a^{−p} [X^{N−1}]{ L₁(B) f_A − X^{p−1} b^p L₁(A) }。   (CX1)
+
+所有平移、[c] 原平滑及正负整数单位乘积都在 O 盘正规可逆，外系数只在物理两个真单位使用(CX1)之后取，故正规性并未在取差处丢失。
+
+### 135.3. 整数 lift 的真实野群及单一 Fq 系数过滤
+
+取 γ_c=1+p，令 h=red((γ_a−1)/p)，h∈k×、h^p=−h。各野群元 G₂ 唯一写为 g=1+p[t] mod p²，t=i+hj∈k，[t] 为 Teich 提升，i,j∈Fp。于是 z_c=i=(t+t^p)/2，z_a=j=(t−t^p)/(2h)，κ(g)⁻¹=1 mod p。任一 1+p[t] 正是合法的完整 Tate 端代表。它在原形式群的解析实现为
+
+    [1+p[t]]X=F(X,[t](pX−X^q))，
+
+其中 F 是真正的严格 LT 加法，使用 [−[t]]X=−[t]X 及 [π]X。令 J(X,Z)=A(F(X,Z))，J 为两变量正规单位。在特征 p，ω=ds 全盘：不变微分 w(X)dX 的等式 w([π]X)(1−pX^{q−1})=w(X) 给 w(X^q)=w(X)，w(0)=1。故 ∂_X Fbar=∂_Z Fbar=1，并记
+
+    f(X,Z)=(∂_X Jbar)/Jbar=(∂_Z Jbar)/Jbar=f_A(Fbar(X,Z)),
+    f_l(X)=[Z^l]f(X,Z)。
+
+写 Z_t=[t](pX−X^q)，有 (Z_t^p−Z_t^φ)/p≡−t^p X^p。将 J^σ(X^p,Z_t^p) 与 J^σ(X^p,Z_t^φ) 的 log 差保留完整一阶，得
+
+    L₁(J(X,Z_t))=L₁^{(CX2)}(J)(X,−tX^q)−t^p X^p f(X,−tX^q)^p，
+    L₁^{(CX2)}(J)=red p⁻¹log(J(X,Z)^p/J^σ(X^p,Z^p))。
+
+其原 dlog/dX 模 p 等于 f(X,−tX^q)，因为导数 d(−tX^q)/dX=0。最后一个 Witt 补偿在(CX1)分子带 t^p X^{2p−1}b^p，其每项 t 次数为 p(1+l)，在 X^{N−1} 之前 l≤p。当 r∈{1,p,2,2p}，p(1+l)+r<2(q−1)，又不等于 q−1（模 p 右为 −1，左的可能余数为 0,1,2）。故在 Σ_t t^r 物理求和中该补偿严格消失。其余项若带 t^l，所用级数只有 (−tX^q)^l，所以 l≤q+p−1。Σ_t t^{r+l} 仅 l=m=q−1−r 留下，值 −1。这里是在物理 k 中先筛出加权核；单个 t^r 不可擅自移进已经做完的 Fp-迹。
+
+m 不被 p 整除；对 L₁^{(CX2)}(J) 作 Z 导，其约化为 f−Z^{p−1}f^p，故 [Z^m]L₁^{(CX2)}(J)=f_{m−1}/m。并有 f'_{m−1}=m f_m，来自 ∂_X f=∂_Z f。原 X 指数余下 n=N−1−qm=q(p+1+r)−1。因为 n≡−1 mod p，任一正规级数的导数在 X^n 处系数为零。对 L₁(B)f_m 分部，使用 L₁(B)'=b−X^{p−1}b^p，与 BV 的第二原项精确抵消。结果是
+
+    J_r(A,B)=((−1)^m/m)[X^{q(p+1+r)−1} Z^{q−2−r}] b(X) f_A(Fbar(X,Z))。  (CX2)
+
+(CX2) 是两原 BV 项整个野权和的物理单系数，没有用模 p 含分母的 log。
+
+### 135.4. 两个真配对和外部迹
+
+先对真正的每个物理标量 A,B 计算。两个完整权 −z_c 和 z_c z_a 在 Fp 中，因此它们整体能移进 Tr_{k/Fp}。上述筛选与 (CX2) 直接给两个数
+
+    S_c(A,B)=Tr_{k/Fp}( −a^{−p}(J_1(A,B)+J_p(A,B))/2 ),
+    S_ca(A,B)=Tr_{k/Fp}( a^{−p}(J_2(A,B)−J_{2p}(A,B))/(4h) )。                 (CX3)
+
+再作真正的两边 Δ 角及原完整源的外系数。具体若 x=e_τ A、y=e_{τ^p}B，就对 A_d(X)=A(dX)、B_e(X)=B(eX) 的 (CX3) 各值以 d⁻¹e^{−p}/(q−1)² 在 k 中外加。x 有其它原驯标记或外系数时也在此等式外线性扩展；不能对其先取算术 Frobenius。由此两行即原 D(0), [V]D mod p。若分别列出两个 k 嵌入，任意标量原核 K_{d,e} 的结果是
+
+    Σ c_{d,e} K_{d,e} + (Σ c_{d,e}^p K_{d,e})^p，
+
+k=Fq，c_{d,e}=d⁻¹e^{−p}/(q−1)² 及可能额外的 k 外系数。这保全第一嵌入的 (τ,τ^p) 和第二嵌入的 (τ^p,τ)；真实标记域另作先降 Φ 的 CB8 处理。若沿用不同的反圆生成元，相应 h 也一同改变。对真实 E17 可在原源含整个 c 前后改变归一，但须使用原算子与原 h 的配对，不把 103 换到反方向。
+
+(CX2) 还给全印证的 Hasse 平移解释。f_l(X) 是原椭圆真平移 s^l 系数。对未经额外 Δ 旋转的物理 A=M_θ，其对数微分有且仅有真除子标记的简单极；若 A 含原平滑，亦取实际平滑后完整除子。对 mixed 的 m=q−3,q−1−2p 均为偶数。用原 §118.1(CH4) 的简单极平移式，在 E 上有
+
+    h_{m−1}^{ell}f_A(P)=(−1)^{m−1}Σ_T ord_T(A) L_m(P−T)。
+
+等式两边同主部。原 M_θ(−P)=M_θ(P)⁻¹，因而 f_A 偶，左侧为奇函数；右边以偶 L_m 和反对称除子也为奇，唯一可能的常数为零。此真全曲线表示可在 (CX2) 的物理 m 阶上先用再作真 Δ 旋转与系数选择，不能把 Δ 的一般 Teich endomorphism 当作特征零原椭圆的代数自同源。

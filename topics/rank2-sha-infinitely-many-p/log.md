@@ -535,3 +535,9 @@ R1076§8非FF后立即实际pull --rebase：公共已读b556ab8a60b914c23fd98200
 R1076§8非FF后立即实际pull --rebase：公共已读2e9cad6f6e57b908c61a34945113d220ac190572（2026-11-29 00:40:15 UTC），根/本题README diff为空；更新本次未发布提交并重推。
 
 R1076§8非FF后立即实际pull --rebase：公共已读d870d1fa7d0a5eb5065f29207c036f6bf55d3b4c（2026-11-29 00:40:27 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 00:48:01 UTC：R1067 §135：真 Hilbert 两项核与完整野群角
+
+逐项核完 s₂ 上真实 Weil 分母的相位、物理 Frobenius、1+p[t] 的完整整数 lift、Dwork 代入补偿和 X/Z 两次分部；原外系数只在物理迹后扩张，两嵌入均保。首层四核给实际 D(0) 与 [V]D，不把一般 Teich 形式自同态当全椭圆 CM。没有增添非零假设或宣称跨 p 结论。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R1067§135非FF后立即实际pull --rebase：公共已读8778140b2a448eeac99219da898b936433d39dda（2026-11-29 00:48:27 UTC），根/本题README diff为空；更新本次未发布提交并重推。

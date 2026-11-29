@@ -179,3 +179,7 @@ N_p=−Σ_T barρ(T)^p X(T)^(2p)y(T)S_{n−1}(x(T)³)，p=6n±1。
 ### R1076 §8：指定103 Robert系统的原负二整Soulé类
 
 从真正F_n到L_n的范数及完整103²−103因子构造原ν_j整Soulé类；模p限制精确为|G|/b乘原eδu₁，而非从假设非零局部对数定义全域类 [同编号全文](results/R1076-original-shadow-prym-torsion-and-local-readers.md)。
+
+### R1067 §135：真 Hilbert 两项核与完整野群角
+
+在原参考与原源两边均保留真 Tate 扭、双嵌入及外部系数，合成任意精度的 BV 两项核；首层在真实 Weil 分母上严格得到四个原 Hasse 系数及 D(0)、[V]D 的完整迹。Witt 代入补偿经整权过滤消失，不先约化含分母的 log。此为真读数，尚未证明原混合坐标非零。 [同编号全文](results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)。
