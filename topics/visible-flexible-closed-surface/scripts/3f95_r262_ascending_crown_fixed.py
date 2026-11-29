@@ -7,7 +7,7 @@ from pathlib import Path
 for name in ("OPENBLAS_NUM_THREADS","OMP_NUM_THREADS","MKL_NUM_THREADS","NUMEXPR_NUM_THREADS"):
     os.environ[name]="1"
 import numpy as np
-from scipy.linalg import solve
+from scipy.linalg import eigh, solve
 from scipy.optimize import linprog
 HERE=Path(__file__).resolve().parent
 def load(name):
@@ -94,6 +94,20 @@ def exchange(raw,J,peak):
                bounds=[(-1,1)]*J.shape[-1]+[(0.,1.0000001)],method="highs")
     return bound*lp.x[:-1] if lp.success else None
 
+def observation(model,jets):
+    out=source.observe(jets,model["g"])
+    i,j=out["K_index"];p,k=out["gram_index"]
+    _,V,U,A,M,D=[v[i,j] for v in jets]
+    normal=np.cross(U,V);normal/=np.linalg.norm(normal)
+    tangents=np.stack((V,U));I=tangents@tangents.T
+    II=np.array([[normal@A,normal@M],[normal@M,normal@D]])
+    curvatures,directions=eigh(II,I)
+    h=int(np.argmax(abs(curvatures)))
+    out["K_at"]=[float(model["t"][i]),float(model["u"][j])]
+    out["K_principal_ray"]=[float(curvatures[h]),*map(float,directions[:,h])]
+    out["gram_at"]=[float(model["t"][p]),float(model["u"][k])]
+    return out
+
 def better(trial,current):
     breach=max(q["violation"] for q in trial);old=max(q["violation"] for q in current)
     pk=max(q["gram"] for q in trial);prev=max(q["gram"] for q in current)
@@ -127,7 +141,7 @@ def main():
                   receiver_source=sel["crown"],left_cut=row["s0"],design=list(d),reference_u=181,
                   cross_term=0,exact_endpoint_germs_width=.0002,observers=[source.digest(m["g"]) for m in models])
     ident=source.hashlib.sha256(json.dumps(identity,sort_keys=True,separators=(",",":")).encode()).hexdigest()
-    original=[source.observe(m["base"],m["g"]) for m in models]
+    original=[observation(m,m["base"]) for m in models]
     if abs(original[-1]["gram"]-row["fine"]["gram"])>1e-11:raise ArithmeticError("The complete physical baseline changed")
     previous=None;records=[];x=None
     source.emit("ascending_actual_frozen_seed",target_sha=ident,field=identity,observations=original)
@@ -137,7 +151,7 @@ def main():
         else:
             x,transfer=nested.embed(x,previous,(n,m),L)
             source.emit("ascending_exact_nested_transfer",target_sha=ident,from_space=previous,to_space=[n,m],jet_bounds=transfer)
-        previous=(n,m);obs=[source.observe(physical(z,x),z["g"]) for z in models]
+        previous=(n,m);obs=[observation(z,physical(z,x)) for z in models]
         for step in range(o.steps):
             baseline=[physical(z,x) for z in models]
             rows=[row_data(z,y) for z,y in zip(models,baseline)]
@@ -151,21 +165,23 @@ def main():
                              for a in (1.,.5,.25,.125,.0625,.03125,.015625,.0078125)))
                 for _,alpha in test[:3]:
                     y=x+alpha*direction
-                    metrics=[source.observe(physical(z,y),z["g"]) for z in models]
+                    metrics=[observation(z,physical(z,y)) for z in models]
                     if better(metrics,obs):attempts.append((rank(metrics),name,alpha,y,metrics))
             if not attempts:break
+            before=rank(obs)
             _,label,alpha,x,obs=min(attempts,key=lambda z:z[0])
             archive=o.out/f"space{n}-{m}-step{step+1:03d}.npz"
             with archive.open("xb") as f:np.savez_compressed(f,x=x,space=[n,m],target_sha=ident,source=sel["source"],design=list(d),cut=row["s0"])
-            item=dict(space=[n,m],step=step+1,strategy=label,alpha=alpha,observations=obs,coefficient=source.digest(x),
+            item=dict(space=[n,m],step=step+1,strategy=label,alpha=alpha,observations=obs,before=before,
+                      acceptance="actual-geometric-violation-recovery" if before[0]>0 else "feasible-frozen-gram-decrease",coefficient=source.digest(x),
                       field=source.inc.core.arc.hashfile(archive))
             records.append(item);source.emit("ascending_same_g_accepted",target_sha=ident,**item)
-    final=[source.observe(physical(z,x),z["g"]) for z in models]
+    final=[observation(z,physical(z,x)) for z in models]
     report=dict(target_sha=ident,definition=identity,initial=original,final=final,accepted=records,
                 common_peak_improved=max(q["gram"] for q in final)<max(q["gram"] for q in original),
                 sampled_geometry_feasible=rank(final)[0]==0)
     (o.out/"same-g-receipt.json").write_text(json.dumps(report,separators=(",",":"),allow_nan=False)+"\n")
-    source.emit("ascending_same_g_result",target_sha=ident,radii=5,accepted=len(records),initial=rank(original),final=rank(final),
+    source.emit("ascending_same_g_result",target_sha=ident,radial_spaces=[4,8],accepted=len(records),initial=rank(original),final=rank(final),
                 sampled_geometry_feasible=report["sampled_geometry_feasible"],same_domain_three_grid_decrease=report["common_peak_improved"])
 
 if __name__=="__main__":main()
