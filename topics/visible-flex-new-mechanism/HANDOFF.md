@@ -1,6 +1,6 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。** Session **Astra-new-mechanism-8cdb3418-20261128**. Root owns refs/H; three live children explicitly gpt-6.2-astra/ultra; all confirmed no grandchildren. [Exact preceding H](handoff-through-R864-before-R862-final72-sources-20261129.md) preserves the complete preceding lineage, source maps, fees and archived H. [Full source index](notes/2026-11-29-unpublished-source-index.md); new precise pins below supersede only the named old drafts.
+**进行中，未完成。** Session **Astra-new-mechanism-8cdb3418-20261128**. Root owns refs/H; three live children explicitly gpt-6.2-astra/ultra; all confirmed no grandchildren. [Exact preceding H](handoff-through-R862-first72-before-R865-whole-image-20261129.md) preserves the complete preceding lineage, source maps, fees and archived H. [Full source index](notes/2026-11-29-unpublished-source-index.md); new precise pins below supersede only the named old drafts.
 
 ## Rules and actual synchronization
 
@@ -33,11 +33,11 @@ R811103:46228171997/141237800372/headf7d73368a354c1fdfa9600c0050f04db444c16c3 na
 R86051 run46245214150/job141290734269 natural09:07:56. Fullnative7da31126d889dcbaec7e887b479d39dae3169050/51593noLF/24d40490… actualf2f7829b…; full2.743GB15303872580/b304cd28….3904new/14accept(6,7,1),stage439independentJfailed,η205.179/κ31278.44; no selectedg/fixeddesign. Original33+onefailed unchanged.
 Pure native metadata run46249012492/job141302683482 natural09:48:11/headfb968867…. FIRST34337B/272914ed… consumed; compact15304044877/40308262B/4309b9ce10033c3723d712bdf21048bc3ac3c467f5b234dc48728105b3db8b2a retains281selected,whole55.683MBcost,inventory/all97rays/source. Internalprovider11743B/060791a1…. Full original metadata literal/receipt now computations/r860-first51-natural-complete-metadata-{literal,receipt}-20261129.json; real successor provider da0dbe177ef2034ece5b22c2c84ab4a181ca8d60. Zero newscience/oldlogrequests. OriginalfullZIP remainsprimary.
 
-R809109 complete215010B2528c273…/17.184GB15302876775/b143a4e7…:9new/1accept→42,nextnull, all124/301/667exhausted η.1548065/κ59.9549 fail. R85825 full4.069MB15302484359/0f089387…:413new2reuse, old-pointη868.691/negative curvature minor. R85729 full93efc871…/55.350MB15301653397/d9ea9e7…11new,nextnull,actualbottomconflict,finiteδhold/D lower.27922337. R854170621new229cols1spectrum0acceptnextnull. All oldR847/R836/R825/R855/R760/R799/R779/R778 closures, originalR851346/frozen10/10540cost and R79621GB transport remain exactly in the linked H lineage/source index.
+R809/R858/R857/R854 and all older exhausted schedules are fully indexed in the preceding exact H; original R851346/frozen10/10540fees and every failure/remaining cell remain primary. No paid replay.
 
 ## Current directions
 
-R862seven paper9fc9812093b1c5374f4c9a3f64c2ed112903fe37/32584B/e1427f61… actual761e63633990d2e4d3429ff98cc7af0231f5ad98. TrueW complete C²-dense spatial directions,commonlength; all plain chordh≤1/3 excludeκ>18.5; new genuine2axis shoulder. Ideal allanglelength<1.44 is not finite certificate. Final15mapb6c8cb4744c4bf0d9258e853450f1db545aff7bd ROOTfullread; W03e1fe66c… reuses identical oldmass; J9500f2d4… reuses already failed signed-side record.112/198/506total first106free, initialg fixed; laterdesign co-varies only BEFORE qualification/freeze. WF72 4e11d326… +requestdrafta9a16df8… now actual provider installed, only2realpullfields await. Full signed curvature/Gram boxes and all7physicalgates retained.
+R862seven9fc9812093b1c5374f4c9a3f64c2ed112903fe37 actual761e6363…. Full15mapb6c8cb4744c4bf0d9258e853450f1db545aff7bd,12newscience FULLroot+terminalread. W03e1fe66… exactoldmass and J9500f2d4… failedsignedreceipt fixes. Source actual5ea524ac82707571240dfe3a4b1aa2cddaa3b6a8. Actual72 request5ddf828e5ec1921e8303b1057f064254708a5dda/22582B/f0dd1df6… actual2b9be0ea48106a09a72f3b085ee4a12b3500f098,09:58:55. Run46250027178/job141305948051 naturallyfailed09:59:30 BEFORE science atcompactreceive;1029B bootstrap artifact15305871233/f6674723…, FIRST 300511B/22e00e81d7ff3d871c7f9daa4ef23df4e44b7380b75946f0375a1ed6caaba961 consumed; root diagnosingtransport thenaccuratefirstlaunch. Entire original scientific original51/72bindings unchanged.112/198/506total, first106freefixedg, laterdesign only beforequalification/freeze; all3Gram/7physicalgates. Raw ideal lengths/curvature are conditional, nofinite-shell certificate.
 
 R863§1–4 paper281d4f… actual519f92fb0b443b1799d4d10072ca95872564b31c. Finite positive same-image map/hard2jets; fixed-world rapid angularshear gives actual mixedGram lower limit, otherGrams remain. §5 paper13117cd3…15388B positiveclockC²density and code c248220c…7658B ROOTfullyread. Queue actual extension; §6 quantitative ideal-doubleaxis bound in progress, not different finite world.
 
@@ -45,10 +45,8 @@ R861theory7553a7c9… actualc8d47d88…. Latest12/51map9f0e9439b5a7b3e144d5f76c8
 
 R864 final58b1ae1bb3ade709f370540233f3df36470bfd4e/15321B/c40641d1… actual6eb77fd71d6f75a1e50d084c0896f911eb0b94fb,09:54:27; results.md补全R783起79旧原文索引。 General twist/allintegerlifts, actualC²hardtraces, inverse-relative-metric bound plus finiteclockdebit; all336trueworld responses. Genuine solver being assembled, no successfulroot claim.
 
-R865 twin broad stationary bottom (0,±.365),r.300,depth.200 changes fullg, may reuse identical activeg/fields only. Newpaper8ce15f5d…15769B/40222ddd… gives bottom/side/active distance gates and wholeE(3)-invariant J₂ lower bound for the IDEAL R8622axisimages only; finite entire-world hypotheses still must be paid. Three tiny marks fromR848/R851 already prove conditional0<δE≤.000025; deletingthem and keepingrotationalbottom givesδE0. Do not repeat old proof or countpointmotion. R865 replaces marks, preserves newg wholefamily, truephysical consumers next. Next freeR866.
+R865final fc86dee55c830abf6f42e75865e6116a85c9692f/15970B/4608495f… ROOTfullread. Twin stationary bottom(0,±.365),r.300,depth.200 selects NEW fullg and inherits only identical activeg/objects. Entire bottom curvature and all modified pairclasses; binarytrue1.05001radius bounds. WholeE(3)-invariant width² givesδE>3.8e−8 for IDEAL R8622axisimages only. Actualsamples cannot inherit it. Source consumers7a044eef…7517B and6b97bf6e…9250B/whole sphere support beingassembled. OldR848/R851 alreadyconditional0<δE≤.000025; no marks+rotationalbottom δE0. NewR866 assignedfixed to actual one-real-H/all-two-sided-Codazzi stable material solver; no finite solutionyet.
 
 Continue open.md to actual solution; no phase-final.
 
-R862最终12科学源、全范围/配置/WF及真实R860 compact已完整装订；全部72绑定、原51不改、两格同一个F、全部三Gram和七物理门保持。R860自然metadata核全3904与33+1失败，新增科学0。下一仅填两次真实pull并派首2400秒，不借理想曲率或已失格父壳授资格。
-
-R862实际72绑定首2400秒请求；仅补真实公私pull，原51源/3904+33费用保留。106/198/506全列、两同场网及七几何门；尚未授连续资格。
+R865三节已证明：新宽底保真C²接边，并给全部修改对的法球/直径界；全球宽度平方积分对任意欧氏配准给理想双轴两相δE>3.8e−8。新的完整g须固定，实际空间解仍需逐项满足假设与全时空资格。

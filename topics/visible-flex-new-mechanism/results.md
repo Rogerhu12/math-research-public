@@ -257,3 +257,7 @@
 - [R863（已证明）：有限正材料钟、原像保持及固定世界的混合度量障碍](results/R863-actual-meridian-equalization-by-an-image-preserving-circle-shear-and-positive-clock.md)
 
 - [R864（已证明）：真实空间度量的调和坐标、全部边界角提升与同一固定度量方程](results/R864-the-physical-harmonic-coordinate-and-one-marked-shell-eikonal-equation.md)
+
+- [R859（已证明的条件坐标构造）：同一冻结度量的正材料钟与全特征](results/R859-a-positive-material-clock-on-all-characteristics-of-the-frozen-Enneper-shell.md)。真实成功根与全壳资格仍开。
+
+- [R865（已证明的条件构造与整像不变量）：宽幅固定底面和所有欧氏对齐下的分离](results/R865-a-broad-stationary-bottom-and-whole-image-Euclidean-separation.md)。新全g；理想双轴整像的严格正下界不授有限等距壳。
