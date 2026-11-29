@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限素数、条件结论、低权/局部Abel/部分子群均不够。
 
-此前逐字状态在[最新open归档](open-archive-2026-11-29-before-fixed-K4-line.md)，沿链保全部旧公式、来源、执行pins和关闭边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+此前逐字状态在[最新open归档](open-archive-2026-11-29-before-catalan-row.md)，沿链保全部旧公式、来源、执行pins和关闭边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -30,9 +30,9 @@ R1148同一canonical cusp φ_h(Ξ5,9;14)、全global H¹L3/5/9生成及共享γ5
 
 R1234/36原K4经完整高半成为 $T_N=\sum_{r\le s\le N}A_sB_r$ 的显示unit倍（e=0），C(1/6)=6M1仍原第一jet。R1238原Bprefix F、FB全Cauchy及Hermite权给F−c=κS²C(−z−1/3)/V，网格F′=dunit但不传m点。R1240新literal T最小3、U最小2、共同4阶，只char0自由序列，不跨模p奇点搬初值。
 
-[R1241](results/R1241-original-second-resonance-and-marked-jet-plateaux.md)真正balanced Saalschütz长端p²、全分部及首zero p/3给S_K/p=(F(K)−c)/3（ℓ..5N+3）；e=0 iff S_m∈p²。外A五段估值保真极，e=K4=0 iff T_N=T_m=0 iff T_j全零于N..5N+3。R1243末区真实p斜率16/75及pA留数2/3、1/2，首跳无条件unit但全末端T_(p−1)=28TN/75+13Tm/25可抵消。每个范围均真实p整，不能借普通递推跳奇点。[R1247](results/R1247-original-regular-prime-blocks-and-prefix-carry.md)原模p²的prefix carry准确为S_(qp−1)/p=q b_q(F(−1)−c)，每个q<N块全部T逐点整；双标记与块末分别为h_q TN、h_q(TN+L_qD)及h_q[(1−J_q)TN+(L_q−J_q)D]。原双零遂消所有这些段/块末；q=N首次二级分母另算，不跨奇点。共同零仍OPEN。
+[R1241](results/R1241-original-second-resonance-and-marked-jet-plateaux.md)原e=K4=0 iff T_N=T_m=0 iff T_j全零于N..5N+3。R1243首跳unit仍容末端抵消。R1247完整模p² prefix carry给S_(qp−1)/p=q b_q(F(−1)−c)，各块末的TN、D、L_q、J_q全项沿前态及原文，双零消这些块末但q=N另有二级分母；不跨共振。
 
-[R1248](results/R1248-original-first-secondary-double-pole-and-next-digit.md)全部t<K*=(p²−1)/6的字面T_t整，K*首次二级分母给恰二阶极且p²T_K*单位。完整末端p²T_L=−6h_N(T_N+D)仍可抵消；真实模p²短源p²T_L=(pA_K*)(pB_K*)V_N°，整性恰V_N°∈p²。无条件W_N=6V_N°仅modp，原双零不控制下一位。
+[R1248](results/R1248-original-first-secondary-double-pole-and-next-digit.md)原字面T在K*=(p²−1)/6首次二级双极，p²T_K*单位；完整末端p²T_L=−6h_N(T_N+D)可抵消。原模p²源V_N°与W_N只已付一次同余，双零不控制下一位，全部尺度沿前态及原文。
 
 [R1249](results/R1249-original-Hahn-jets-and-actual-CM-input-moments.md)p≡11mod12时原Hahn d_i=w_i Q_i/Q0，C(x)=9[(x−1)²LA(x−1)−(x−1/2)²LA(x)]/Q0，LA来自实际TA。LA(1)=−8Q0CN/3单位；原两jet准确变为另两点/带权矩，不能互换。cA=[B^ℓ]r^(ℓ+1)TA单位；αA=bTA db/(uA²)有低阶SS极且CαA=cA db/u、再C为零，是二类链，不冒作全纯Jordan链或CM自Gram。
 
@@ -45,6 +45,8 @@ R1234/36原K4经完整高半成为 $T_N=\sum_{r\le s\le N}A_sB_r$ 的显示unit�
 [R1286](results/R1286-original-second-elliptic-quotient-and-separated-Fourier-residues.md)：R1278原P完整等于Padé靶的倒数齐次化；同一genus4上第二degree3商给H₊=(δα)⁻¹η^(−p)Ψ₂，无未知p次幂。第四源在二挠点只留K₄简单极、三挠点只留e的三级极；全相对Frob和常数明确。由真三挠平移的安全高阶误差，原e是单位倍Σbinom(4N+3,i)²，K₄为同一c_i向量的全部定权非对角自相关；未删其余项，非同时零仍待。
 
 [R1289](results/R1289-original-Fourier-companion-low-pole-and-Cartier-square.md)：在原e=0时，实际旁列n₀的极阶p−2给n(z)=−v/3+δ³[T]≤2N+1/(12v)；真三挠平移及已付三个Cartier零允许第四端换成nθ₀。唯一有界原函数A=u²C_A/(1+X)^N，deg C_A=N−1且0/−1/最高系数皆单位；K₄=−3δu*/α·[z^(N−1)](1−z)^(2/3)C_A(z−1)H²。第四端零恰第二个指定极界原函数存在，尚未排其存在。
+
+[R1294](results/R1294-original-two-Fourier-jets-on-one-Catalan-row.md)：原e与e=0分支K₄是同一Catalan行μ_r=binom(N+2r+1,r)/(4^r(2r+1))对g_r和H_r的单位倍读数。H由原反序b_r作一次一阶递推；C=2N+1，全部相对Frob及留数尺度保真。Gram det1和各槽unit不排共同零，继续真Racah/Casoratian。
 
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 
@@ -96,9 +98,9 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7与bad Bp−7/good Bp−5下Hankel det−T
 
 [R1281](results/R1281-original-square-Cartan-character-and-class-three-exclusion.md)：λ²的真实p外无分歧及一次p惯性取向给μ((α))=α²；同一次二次扭使全部q≤23及p好，纯q³主化迫整数S₃(a,q)≡±Trα。十六域的完整Hasse迹表排尽：p≡1(12)时h(k_N)≠3；p≡1(3)且纠缠时h(k_N)≠3；结合R1277得到虚二挠h(k₂)≠3，均允许非整j。不把此结论扩至全部更高类数或p≡2(3)。
 
-[R1282](results/R1282-original-quartic-Cartan-character-and-all-class-three-quotients.md)：对全部p>37、p≡1(3)及任意j，原商域h(k_N)≠3。p≡7(12)的λ⁴在p外无分歧、主理想映至α⁴；保四相位得S₃²≡T²或DY²。无范数q排整数零差，首q≤13给完整p≤8788，十六域全部整数迹逐项排尽；907/67须最后q23，不能提前删。公开脚本待限额恢复补执行回执，不把机械核验作纸证登记门。
+[R1282](results/R1282-original-quartic-Cartan-character-and-all-class-three-quotients.md)合R1281，全部p>37、p≡1(3)、任意j排h(k_N)=3；λ²/λ⁴四相位与S₃²≡T²或DY²，完整p≤8788、十六域均排，907/67须q23。公开run46212590954/job141189401610于01:45:05Z成功，source c348e706987136d14068f26f1a3324dca4fa1938；survivors=[]及完整摘要见[回执](notes/2026-11-29-original-class-three-trace-check.md)。不重跑。
 
-[R1283](results/R1283-original-class-two-exclusion-and-class-four-sole-quotient.md)：全部p>37、p≡1(3)、任意j与任意二挠域下h(k_N)≠2；若h(k_N)=4则仅余(|d_K|,p)=(1012,43)。完整h2/h4表先由R15/R119筛至六域，原平方/四次纯主化的全部S₂/S₄整数迹再排；保q=p/Tate例外及唯一未排对，不宣其由真实曲线实现。纠缠时该对已另被R1276排除。继续未界定的域与非整分支，不延长有限43扫描。
+[R1283](results/R1283-original-class-two-exclusion-and-class-four-sole-quotient.md)同范围排h(k_N)=2；h=4仅余(D,p)=(1012,43)，纠缠时R1276另排。保完整表、q=p/Tate例外及S₄(D568,q11,a2)=82勘误，不宣剩余对实际存在，不扩43扫描。
 
 [R1285](results/R1285-original-fixed-Heegner-full-symplectic-two-p-model-and-Tate-norm.md)：虚二挠h=1的五域中，同一有理扭F严格辛F[2p]≅A_d[2p]，固定CM参考Δ_A=−d³，且Δ_F=−d³B^(2p)、N_F=d²radB。原分裂分母ℓ=(s+px)²+dp²y²≥(d+1)p²−2p+1，保x≡y(2)、y≠0和同一符号。完整S3域为固定导子二环类域；非整j与惰性分母仍未排，继续消费固定标记。
 

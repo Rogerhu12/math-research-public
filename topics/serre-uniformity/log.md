@@ -560,3 +560,9 @@
 - 根亲读候选全证，并核R1271导子判别式D_H≤16D₂³、R1277奇处惯性论证不依赖D₂奇以及D_N≤8D₂；逐式核Tate的μ₂固定点、阶四二挠换位、真实Q_q二次好扭与Hasse。亲开Kadiri–Wong修订PDF Theorem1，确认任意Galois数域、任意共轭类、无判别式阈值的310指数；核加√6避2/3、两次判别式常数及q=p单列。以R63和真实导子二三次商完成固定域剩余集合，未把五域本身称为关闭。同步改正H中R1290压缩句的Fℓ记号；无数学程序执行。
 - 上一条R1292已真实推送9d9d2010e55681fdcc74611b83c674b8f0306a6f；此前真实pull 8ad662f6b1953233e167072e51fe2e38f195ae1f（2026-11-29T02:16:55Z）、4bf7950d6adf6ee70126c69b9c81393bf1413171（02:17:09Z），两README差异均为空；一次并发ref拒推后立即rebase重推成功。
 - 本push规则：本地真实pull至 10b250895f1d37cce599baec8448ed43222963b4（2026-11-29T02:26:38Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1294 原两个Fourier jet的同一闭式Catalan行
+
+- 根逐式核t^−p的真Frob乘子、x↔1−x反射的两个有限留数及半数/号、e与K₄全尺度；重新核原旁列n′=κD_N(4y)的完整首共振项与CA备核积分。手核反序L、Chebyshev路径、整数Ballot–Vandermonde及全μ槽，确认C=2N+1；首尾所有分母皆单位，未以Gram非退化代实际两读数非同时零。H/open前态完整保留并压缩活跃索引，修正open过时的CI待执行语句。无数学程序执行。
+- 上一条R1293已CLI真实推送2749afa9b04ca6651e2a11348afedde344f0d94b；此前真实pull 0d3600c6bcec18bc0cee869ece986ad5b1895df0（2026-11-29T02:26:27Z）、10b250895f1d37cce599baec8448ed43222963b4（02:26:38Z），两README差异均为空，一次并发拒推立即rebase重推成功。约02:30Z执行环境标记unavailable，随后exec进程创建/45秒恢复失败；归档命令未执行。R1294最终内容以已连接GitHub接口保存blob ba27c95691f07d7f5da2452e28d53d4490e0975d，root亲读核对；PAT未用于接口或文件。
+- 本push规则：CLI不可用期间，以已连接Git数据接口读取main ec9fb1949befd4176273ad9082f7fc0c18309f6c（2026-11-29 02:36:48 UTC），对上次已核远端版本比较，两README及本课题文件无新增差异。以该真实head为唯一父提交，仅改本课题七个路径，以force=false/expected_sha安全快进；这不冒记git pull，恢复后补实际pull并查规则。总目标OPEN。
