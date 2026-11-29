@@ -1,0 +1,79 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "kind": "actual-first-failed-original-mean-identity",
+  "actionsRunId": 46309587311,
+  "actionsJobId": 141492732439,
+  "mathematicalAttempt": 1,
+  "actionsAttempt": 1,
+  "registrationCommit": "8da089393bd7c220f1ba8f6cd570923354639731",
+  "runnerPull": {
+    "kind": "actual-actions-git-pull-rebase-rules-read",
+    "after": "d487b8b479292ba8b92ff02691df1a8e8b4667f3",
+    "utc": "2026-11-29T20:59:55.609266+00:00",
+    "rules": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    },
+    "rulesUnchanged": true
+  },
+  "execution": {
+    "invocation": "ISP-8542-20261129-nzero-kappa-zero-all-original-Phi-Euler-3829-first",
+    "kind": "unique-native-first-invocation",
+    "publishedCommit": "8da089393bd7c220f1ba8f6cd570923354639731",
+    "sourceSha256": "f56d8c9d84ecd9da9b6a7db7986b815eeeba480cf4804f0d0cef8ace9e610912",
+    "sourceBytes": 19409,
+    "inputSha256": "d815a4dd8acf22de725f254c9ec1d867f52b393fda21550a75793feae0143f27",
+    "inputBytes": 11418,
+    "python": "3.12.14",
+    "pythonFlint": "0.9.0",
+    "innerWallLimitSeconds": 120,
+    "addressSpaceLimitBytes": 1073741824,
+    "outerWallLimitSeconds": 135,
+    "attempt": 1,
+    "rawOutputsTemporaryOnly": true,
+    "startUTC": "2026-11-29T20:59:56.516178+00:00",
+    "endUTC": "2026-11-29T20:59:56.830941+00:00",
+    "elapsedSeconds": 0.31463130899999214,
+    "returncode": 1,
+    "externalTimeout": false,
+    "peakRSSKiB": 40260,
+    "stdoutBytes": 202,
+    "stdoutSha256": "966a950553f87c3b6a36ccf4199485145cc0c4c2eeee799690c6c1da7d67812f",
+    "stderrBytes": 566,
+    "stderrSha256": "c9260cbf2c905eb1f80d5eb499805d773990b7fea73049f7086b04f544085bdf",
+    "noRestart": true,
+    "unreturnedWorkFrozen": true
+  },
+  "returnedStages": [
+    {
+      "addressSpaceBytes": 1073741824,
+      "dependency": "python-flint",
+      "importedMathematicalInputs": false,
+      "innerSeconds": 120,
+      "outerSeconds": 135,
+      "python": "3.12.14",
+      "seconds": 0.000011240999981509958,
+      "stage": "START"
+    }
+  ],
+  "stderrTail": "Traceback (most recent call last):\n  File \"/tmp/isp-8542-first-runs/ISP-8542-20261129-nzero-kappa-zero-all-original-Phi-Euler-3829-first/2026-11-29-three-neighbor-nzero-kappa-zero-all-original-Phi-Euler-Sylvester-first-8542.py\", line 401, in <module>\n    eqr(PHI_R, PHI_MULT*Eraw[2])\n  File \"/tmp/isp-8542-first-runs/ISP-8542-20261129-nzero-kappa-zero-all-original-Phi-Euler-3829-first/2026-11-29-three-neighbor-nzero-kappa-zero-all-original-Phi-Euler-Sylvester-first-8542.py\", line 160, in eqr\n    assert Rat(a) == Rat(b)\n           ^^^^^^^^^^^^^^^^\nAssertionError\n",
+  "temporaryFileProfiles": [
+    {
+      "temporaryFile": "execution.json",
+      "bytes": 1100,
+      "sha256": "2050a904527b70724eaf67c9311be35390c1697657484787e182ee59c6717c1e"
+    },
+    {
+      "temporaryFile": "first.stdout",
+      "bytes": 202,
+      "sha256": "966a950553f87c3b6a36ccf4199485145cc0c4c2eeee799690c6c1da7d67812f"
+    },
+    {
+      "temporaryFile": "first.stderr",
+      "bytes": 566,
+      "sha256": "c9260cbf2c905eb1f80d5eb499805d773990b7fea73049f7086b04f544085bdf"
+    }
+  ],
+  "boundary": "Only START emitted. The raw Phi/mean identity assertion failed before TRUE_FOUR_POINT_NP_AND_MEANS_READY. No all-fourteen-source stage, inverse checkpoint, Sylvester matrix, adjugate, projection or unit was returned.",
+  "identifiedFormulaIssue": "Hand derivation from the true kernel gives E_e = published E2 + 2*b*h^2; the term comes from -2*d^2. Original attempt and hashes remain immutable; correction and attempt increment are separate."
+}

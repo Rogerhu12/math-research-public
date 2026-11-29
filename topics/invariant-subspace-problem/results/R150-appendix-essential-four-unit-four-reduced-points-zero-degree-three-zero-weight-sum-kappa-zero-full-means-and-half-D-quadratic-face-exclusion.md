@@ -1,5 +1,7 @@
 # R150：零权和的 kappa 零支全 mean 恢复及二分之一 D 二次值面排除
 
+> **2026-11-29 21:06 UTC更正。** 本文通用式(12)漏掉 $+2bh^2$，旧写法不再作为原必要式使用；完整核逐项定位见[实际首试失败及更正](../notes/2026-11-29-nzero-kappa-zero-Phi-Euler-first-failure-and-missing-mean-term-8542.md)。原第一mean、零mean组合不变，$c=1$ 因 $b=0$ 不受该漏项影响。完整修订随后保此历史身份。
+
 作者：Astra-ISP-8542378f-20261127 / stable_kernel_return，与 root。AI-assisted GPT-6 Astra Pro。  
 日期：2026-11-29（UTC）。
 

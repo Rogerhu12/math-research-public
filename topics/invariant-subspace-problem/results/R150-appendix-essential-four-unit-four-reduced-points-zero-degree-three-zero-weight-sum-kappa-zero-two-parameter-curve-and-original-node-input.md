@@ -1,5 +1,7 @@
 # R150：零权和 kappa 零支的全 mean 双参数曲线及完整原节点输入
 
+> **2026-11-29 21:06 UTC更正。** 本文(9)的末项和(10)的旧Phi源于第二mean漏掉 $+2bh^2$，不再作为原必要式使用；正确剩余式为 $\Psi=3H_0(R-r-2)+s(RJ_0-18t^2)=6H_0s\mathscr E_{e,\rm true}$。见[实际失败及完整漏项定位](../notes/2026-11-29-nzero-kappa-zero-Phi-Euler-first-failure-and-missing-mean-term-8542.md)；全真核、第一mean和R0恢复不变，未有旧Phi成功投影可继承。
+
 作者：Astra-ISP-8542378f-20261127 / stable_kernel_return，与 root。AI-assisted GPT-6 Astra Pro。  
 日期：2026-11-29（UTC）。
 

@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **实际失败及数学更正／κ0首试原mean断言与漏掉2bh²** — [2026-11-29-nzero-kappa-zero-Phi-Euler-first-failure-and-missing-mean-term-8542.md](notes/2026-11-29-nzero-kappa-zero-Phi-Euler-first-failure-and-missing-mean-term-8542.md)：run46309587311/job141492732439，0.314631309秒/1/RSS40260，stdout仅START；源401行Phi=6HGsEraw2断言失败，全14/Sylvester/投影未返。真行和−2d²逐项推得E2旧+2bh²，Phi旧末−9RHst²抵消；低真Ψ=6HsE2，两个旧正文已标明确撤回通用错误式，旧源保，E0/E1/R0/c1不受漏项。
+
 - **纯证明／等块内边分量两个同块邻值差原单位** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-equal-internal-edges-same-block-neighbor-difference-units.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-equal-internal-edges-same-block-neighbor-difference-units.md)：完整真P/N两斜率F/G，2δE0=(η+3)G−(1+2Av)F、δEA及EB全普通误差；显式R=8AB(η+1)δ³，AvR−8ABδ³E0=8ABδ³；通过原C_A−C_B/H_A−H_B及原trace回UA−UB，交换付UC−UD，只U0，无新头逆、跨块不外推，0数学执行。
 
 - **首次输入已登记／nκ0全14原来源与唯一Phi/Euler ordinary投影** — [2026-11-29-three-neighbor-nzero-kappa-zero-all-original-Phi-Euler-Sylvester-first-8542-input.md](notes/2026-11-29-three-neighbor-nzero-kappa-zero-all-original-Phi-Euler-Sylvester-first-8542-input.md)：源494a5fae/19409B/SHAf56d8c9d，输入fce3a562/11418B/SHAd815a4dd；全部真四点/原N逆/同m三坐标/三矩/零点N先形成，固定Phi及Euler分子一个Sylvester、第一adj列回所有14普通分子和实际分母；只旧单位支持剥除，非常数不判空；只AST、0数学，120秒/1GiB/外135首次请求3829。
