@@ -1,14 +1,14 @@
 {
-  "message": "ISP: exclude the genus-two external simple root at the two original high-order zero positions",
-  "parentCommit": "3b020e762c03766d848b981a2da11d06d5688939",
+  "message": "ISP: pay both peripheral cubic heads and retain the true residual quadratic divisor",
+  "parentCommit": "fc457fa4f8c781ae6b7dab862973bbbec207b26e",
   "rulesGitBlobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
   },
   "allowedPaths": [
-    "topics/invariant-subspace-problem/results/R150-appendix-unit211-Z-zero-infinity-two-original-center-lines-and-genus-two-external-root-exclusion.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-special-Z-external-root-3405-8542.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-special-Z-external-root-3405-8542.md",
+    "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-individual-cubic-heads-and-residual-quadratic-divisor.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-residual-quadratic-3410-8542.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-residual-quadratic-3410-8542.md",
     "topics/invariant-subspace-problem/HANDOFF.md",
     "topics/invariant-subspace-problem/open.md",
     "topics/invariant-subspace-problem/results.md",
