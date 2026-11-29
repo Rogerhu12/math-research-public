@@ -69,3 +69,5 @@
 - [R150-ROOTGRAPH：完整周期根数据的非线性图](results/R150-nonlinear-root-data-graph-with-exact-frame-and-position-periods.md)：任意真实反射(B,P⊥C)输入L¹<.003有唯一Cmean，D<3.226、D²<206；两真实镜面给同world标架与位置period精确闭合，尚待腰/正外端径向选择。
 
 - [R150-FINITESPHERE：旋转球面度量上有限角频二形刚性](results/R150-supplement-finite-angular-second-form-rotational-sphere-rigidity.md)：最高模式Codazzi/Gauss比值与极点有界性迫所有非零角频消失；完整二形有限谱的光滑浸入必旋转，不是最终族构造。
+
+- [R150-C129：完整129物理Cauchy真根至body传递](results/R150-finite-actual-129-coordinate-true-root-to-body-Cauchy-transport.md)：全同解low/high/mean径向返回<.00545226，真实129传递距I<.005483、逆<1.00552；保所有high切口/根端/ordinary列，真正余body/外帽条件仍待。
