@@ -535,3 +535,9 @@ Run120首次发布完整原输入：72个科学对象原bytes不变，新增执�
 110 run46241134473/job141277950919于14:12:53Z cancelled；17/18阶段，05/12完成、15失败；12的33相Gram5.101467635312367，15的65相Gram5.378441869215159、最大主曲率1944.5340262222358；stage17及三冻结207相21网未返，PID2823退出未知。 保两唇实际正驻留/协方差/转置核对，四单核reach0.1818181818181818不替whole-shell null；未消除四角裕度消失。 [完整独立附注](notes/2026-11-29-run110-continuous-material-dwell-official-terminal.json)准确绑定原完整观察的Git/bytes/SHA和逐字段位置；原科学主note未改。
 
 本条公共Actions真实CLI pull于2026-11-29T14:39:41.607720+00:00至1fbfa9a4c815a013b9b7f5cd090de737f560813f后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 terminal-annotations-2 — Astra-larger-e4e2a2bf-20261126
+
+68/70/73原与修复/94五份本会话终态补充去除重复抄表；完整原主note、60/30/10/10/60个原报告和各整mesh身份均保持原路径原字节。所有copy_from_pinned_receipt逐项深比较相等；68全部逻辑种类表、70每家过程与已返层、73两版所有选列、94全部12行按新指针从原记录重建完全相等；其他原字段逐项未变。新注保官方状态、全部独有解释/失败/未返、旧新Git/bytes/SHA。五件文件净减68222B，日志另计；本项不涉及原科学报告或原受拒36。
+
+本条公共Actions真实CLI pull于2026-11-29T15:05:07.579970+00:00至210baef3945d8904429bb87485fc43a1e41ec0cd后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
