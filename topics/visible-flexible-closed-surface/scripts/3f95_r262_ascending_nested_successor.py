@@ -56,6 +56,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     for k in ("manifest","warm","out"):p.add_argument("--"+k,type=Path,required=True)
     p.add_argument("--steps",type=int,default=24)
+    p.add_argument("--curvature-after-wall",action="store_true")
     o=p.parse_args();o.out.mkdir(parents=True,exist_ok=False)
     zpath=o.warm/"space8-8-step008.npz"
     parent_archive=source.inc.core.arc.hashfile(zpath)
@@ -88,11 +89,21 @@ def main():
         source.emit("real_ascending_higher_nested_transfer",space=space,transfer=transfer,target=TARGET,
                     exact_basis_source=source.inc.core.arc.hashfile(Path(fixed.nested.__file__)))
         previous=space;x=y;obs=new
+        validated=False
         for step in range(1,o.steps+1):
             packs=[actual_sites(m,fixed.physical(m,x)) for m in models]
             raw=np.concatenate([q for q,_ in packs]);J=np.concatenate([j for _,j in packs]);del packs
             peak=max(q["gram"] for q in obs)
             dirs=[("rms8",fixed.propose(raw,J,peak,8)),("rms22",fixed.propose(raw,J,peak,22)),("support",fixed.exchange(raw,J,peak))]
+            if o.curvature_after_wall and (space[0]>16 or step>=3):
+                curvature=fixed.load("3f95_r262_ascending_curvature_exchange")
+                extra,info=curvature.directions(fixed,models,x,obs,raw,J,validated)
+                if info:
+                    if not validated:
+                        source.emit("ascending_verified_curvature_direction",physical_parent=parent,target=TARGET,
+                                    space=space,step=step,**info)
+                    validated=True
+                dirs.extend(extra)
             choices=[]
             for name,v in dirs:
                 if v is None:continue
