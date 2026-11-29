@@ -534,3 +534,7 @@
 ## Run86：四真有限窗的完整正密度闭场
 
 [完整源参任务](../notes/2026-11-29-run86-four-real-windows-with-full-reserved-curvature.md)：30科学输入，原18/三冻结17/33/65/三69相7网；显式四矩/全.17解析预约，实际全径/常数/角时词与四窗专属节点，混合矩及全梯形误差分列。全II/原有序对/四片九正常流偏移保，原85不改。
+
+## R856：共同大帽弯和真实全端位姿
+
+[完整证明](R856-a-common-large-cap-translation-with-feasible-true-rims-and-the-nonplanar-upper-fan.md)：两真帽采用共同大S弯并以六个实际rectifying控制匹配各端完整SE(3)，保原R846固定g、全上非平台小扇、固定握>1.30与整像held>1.31；该已构造并集全双向正常球.1821和所有原rim弦/材长余量成立。中央Guide未付两项Gram，不能当闭同g场。
