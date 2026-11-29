@@ -48,6 +48,9 @@ R1396原c1在m=(p+1)/3的B_m：除“完全splitH且q≡1modp”外总质量O(p)
 
 [R1409](results/R1409-original-Heisenberg-fibre-as-a-cyclotomic-unit-and-adjacent-Frobenius.md)在c1原点上以带B根积盖严格识别原Heis纤维为ρ^b，ρ是显式非零εω^−1圆分单位，b与R1408完全相同；从universal缩回有限Kummer域的Δ核及小域下降都付，故原全部循环商第二提升同过 iff b=0。ρ在p当地pth iff B_(p−2,ε)=0，截断π^(p−2)首项和U_(p−1)/U_p/U_(p+1)全部尾支付；此时固定线有非平凡未歧、p全split扩张，原纤维还需b≠0。每个真实相邻splitH、q1modp位满足同一ρ^[b(q^f−1)/p]=ζ^[f(A_q j−B_q i)]，保s_B实际IA与剩余次数f。不假已知原素数的Chebotarev分布，不排c1或跳高层。
 
+[R1411](results/R1411-original-full-level-Runge-cover-and-two-CM-cusp-orbits.md)：四原M_d同指标B_p=Z^p在真细模6p的[p]拉回Y上给有理点，完整SL₂及M[p]覆盖连通；两不同CM域的惯性与共轭生成范数积核，p在K₀普通/超奇异及各向同性轴全部保留。h=N_A(v)N₀(w)只变号，尖轨≥(p−1)/2+1、每轨O(p³)，原|S|≪p/logp；Levin Th1.3对固定Y有效控制全部可变S有理点。全张积经Kodaira/RR确能消实际k≪p/logp轨的高jets且在原P*非零，仍缺该非零截面的统一小高度。异指标平移扭子有满Kummer平移，不保增长尖轨；同余闭包及CDT只限制全展开统一分母，不能删有限jets；单分离乘积的平均阶预算已付。原所有大p排除仍待。
+
+
 ## O1：原两jet及真实p进位
 
 R1194–1385全部Dixon/Hahn/Racah、Fourier/Cartier/Padé、三挠和相对Picard原式/source/run/hash逐字保于[本次完整前态](open-archive-2026-11-29-before-signed-doubling.md)及原文；不重跑旧窗。AT像、g/W末项、两个−p−1槽、两迹O单位与非对角盖、真六盖惯性均保。R1305同一d=ord₀H_p=ord₀q_N=ord₀r_N；相邻单位、几何简单或群不可约不付e/K₄非同零。

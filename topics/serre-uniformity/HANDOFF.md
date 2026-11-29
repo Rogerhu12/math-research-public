@@ -5,9 +5,9 @@
 绝对常数C使全部无CM E/Q在p>C时模p满射，或给p→∞的完整反例族。**O0–O6仍OPEN，未达README完成标准；继续，不等阶段回复。**
 会话 **Astra-serre-24b8836b-20261126**；初始clone/pull及全部规程已读。私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读，不重做登记结论/窗口。
 
-**公开两README已读提交：8ef5da26d654fe293233a894b27b5c7eadb92567**（2026-11-29 18:30:41 UTC；终端仍无环境，compare确认两README无变化）。最后已核真实pull为7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC。每次pull查两README差异，至少每小时；恢复先核本地副本再真实pull，不把API compare记作pull。
+**公开两README已读提交：bf5b2bd9475700ebe2af89afcb93e215c62e6bed**（2026-11-29 18:48:50 UTC；终端无环境，compare确认两README无变化）。最后已核真实pull为7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC。每次pull查两README差异，至少每小时；恢复先核本地副本再真实pull，不把API compare记作pull。
 
-CLI目录serre-live-20261129d为depth1/partial、极小非cone检出。17时旧clone盘满，仅自身干净clone在完整保存4a0本地patch并核正文同remote后重建；17:30真实pull及整课题对origin/main核同。17:42再断连，R1405本地publisher回执未知，随后远端API已发布；恢复先保全/核该副本及receipt，勿盲重跑。全过程见log。root独占main；本地仅文本/git/metadata，数学只公开Actions；新代理gpt-6.2-astra/ultra，禁止force。非FF立即rebase重推；CLI不可用才依根规8小文本API，每次拒绝先核新头再接入。
+CLI目录serre-live-20261129d为depth1/partial、极小非cone检出。17时旧clone盘满，仅自身干净clone在完整保存4a0本地patch并核正文同remote后重建；17:30真实pull及整课题对origin/main核同。17:42再断连，18:31小时pull及18:39复试均无执行环境；R1405本地publisher回执未知，随后远端API已发布；恢复先保全/核该副本及receipt，勿盲重跑。全过程见log。root独占main；本地仅文本/git/metadata，数学只公开Actions；新代理gpt-6.2-astra/ultra，禁止force。非FF立即rebase重推；CLI不可用才依根规8小文本API，每次拒绝先核新头再接入。
 
 H<10KB、open<30KB、每MD<100KB、topic<200MB；不存可重算raw/artifact/Release，不写根LOG。[完整H前态](handoff-archive-2026-11-29-before-signed-doubling.md)、[完整open前态](open-archive-2026-11-29-before-signed-doubling.md)沿链保全部原公式/source/run/hash和未付门；[open](open.md)/[索引](results.md)是完整入口。以下缩写不撤任何原条件。
 
@@ -31,6 +31,8 @@ R1408原C=[x]−c0²[α]的边界pW全部tame消，固定K₂除外后落真Bloc
 
 R1409真带B根积盖把e_P识别为ρ^b（c1），ρ是显式非零εω^−1圆分单位；Δ消有限Kummer核，b0 iff全部循环商第二提升过。ρ当地pth iff B_(p−2,ε)=0，临界π^(p−2)及完整U尾已付；此时固定线有真未歧/p全split扩张，原e非零还需b≠0。每个相邻split正一位同一ρ^[b(q^f−1)/p]=ζ^[f(A_qj−B_qi)]保IA，不假原素数均匀分布。
 
+R1411原X_A(6)→M十二同源与SL₂全p盖再沿[p]拉回得真连通Y，属1+6p²(p²−1)(p−1)。两CM惯性及各自共轭生成完整范数积核；M在p普通/超奇异全涵盖，h=N_A(v)N₀(w)只变号，至少(p−1)/2+1有理尖轨且每轨O(p³)。原B_p=Z^p给|S|≪p/logp，固定Y的Runge全部可变S点有效有限；没有随p一致高度排除。全张积线性系在原点能分离并消实际尖jets，低高度非零仍待；异指标平移扭子的满Kummer平移会毁该轨增长，有限jets不可被全展开无界分母定理误排。
+
 ## O1：原两jet、全支持与新倍二行
 
 R1194–1385全部Dixon/Padé/Cartier/三挠、AT像、g/W末项、两个−p−1槽、两迹O单位、真六盖及相位沿open/原文/前态。R1392原apolar余秩恰2+6d，e/K₄同零 iff≥14，仍须≤8。R1395/98原带权H_k/S、Lang/Fermat/Beta投影及两末导数全部保，端点低阶或相邻单位不付d≤1。
@@ -53,4 +55,4 @@ R1179–1332全mask/原Kummer/五域辛模2pg及全部变化域高度沿open；h
 
 full47恰八CM及4513 whole盘已成，41/47窗口不重跑。O5 R907 artifact真404不能据摘要重造。O6仍须导子无关q<p²/4、εq=−1且aq非零。K₂/K₈、3511/1093与p1019边界永久保留，有限域平方和无实正定性。
 
-当前：O1续R1410的两真实负槽/原Padé反射；O2的R1411真细水平Runge全惯性轨/几何分离待核，优先新ψ_α/ψ_ᾱ范数相位及完整高度预算；global续原I/pI指定CM行。R1409已推e3b7a0cce97b83c7c7d56a063cb57df53ad108b2。所有主问题OPEN，持续处理实际未付门。
+当前：O1续R1410的两真实负槽/原Padé反射；O2的R1411真细水平Runge已付，R1412新ψ_α/ψ_ᾱ最优范数相位/精确迹及绝对高度待全文核，续真正模侧比较；global续原I/pI指定CM行。R1409已推e3b7a0cce97b83c7c7d56a063cb57df53ad108b2。所有主问题OPEN，持续处理实际未付门。

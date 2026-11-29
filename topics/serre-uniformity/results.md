@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原同指标的细水平Runge覆盖、双CM尖轨和几何分离（已证明）**：[R1411](results/R1411-original-full-level-Runge-cover-and-two-CM-cusp-orbits.md)构造含原有理点的真连通Y；两CM惯性给≥(p−1)/2+1有理尖轨、每轨O(p³)，普通/超奇异及非零轴全保。原|S|≪p/logp满足可变S的有效Runge；全张积确在原点分离并消实际尖jets。随p的小高度非零分离仍待，异指标扭子及全展开分母的适用界限明确保留。
+
 - **原属五倍二盖的完整Cartier双行与高极链（已证明身份）**：[R1410](results/R1410-original-genus-five-doubling-Cartier-rows-and-high-pole-chain.md)以XW=−2c和真实π锁曲面留数负号，保E₂全部第三类carry及两目标frame。静态P单极2p−1，高块D³单Jordan中ord P̄恰d+1，末端C_*J严格非零；三个归一负槽全付，d≥2 iffℓ1(P)=ℓ2(P)=0。尚未排该共同零。
 
 - **原第二提升的圆分单位与逐相邻位Frobenius（已证明）**：[R1409](results/R1409-original-Heisenberg-fibre-as-a-cyclotomic-unit-and-adjacent-Frobenius.md)在c1原点上以带B根积盖严格识别原Heis纤维为ρ^b，ρ是显式非零εω^−1圆分单位，b与R1408完全相同；从universal缩回有限Kummer域的Δ核及小域下降都付，故原全部循环商第二提升同过 iff b=0。ρ在p当地pth iff B_(p−2,ε)=0，截断π^(p−2)首项和U_(p−1)/U_p/U_(p+1)全部尾支付；此时固定线有非平凡未歧、p全split扩张，原纤维还需b≠0。每个真实相邻splitH、q1modp位满足同一ρ^[b(q^f−1)/p]=ζ^[f(A_q j−B_q i)]，保s_B实际IA与剩余次数f。不假已知原素数的Chebotarev分布，不排c1或跳高层。
