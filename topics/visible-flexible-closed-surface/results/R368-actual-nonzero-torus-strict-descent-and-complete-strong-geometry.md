@@ -4,7 +4,7 @@
 
 ## 1. 唯一实际对象与固定问题
 
-源为 [R358](R358-canonical-native-cut-exact-jet-and-whole-bridge-metric.md) 所用的完整有限供体（文件名的实际索引见本题 results.md）和 [R365](R365-toroidal-normal-rays-and-actual-isometric-return-sleeves.md) 的双参数非圆内袖。这里沿用 [R366 §1](R366-three-actual-closed-toroidal-families.md) 的闭合及握持注册，但桥使用本条自己的非零样条，不能继承零样条的几何证书。
+源为 [R358](R358-whole-gentle-donor-and-strict-same-metric-refinement.md) 所用的完整有限供体和 [R365](R365-toroidal-normal-rays-and-actual-isometric-return-sleeves.md) 的双参数非圆内袖。这里沿用 [R366 §1](R366-three-actual-closed-toroidal-families.md) 的闭合及握持注册，但桥使用本条自己的非零样条，不能继承零样条的几何证书。
 
 | 对象 | 实际 SHA-256 |
 |---|---|
@@ -40,7 +40,7 @@ g_0(s)=\frac1{181}\sum_j|X_u^{\rm ref}(s,u_j)|^2.
 $$
 以源规定的两个宽 $.0001$ 的五次物理端窗，分别接左侧 R358 准确目标芽和右侧 $(1,.45^2)$ 目标芽，所得两个正函数记为 $e,g$。桥的目标为
 $$
-g_*=e(s)\,ds^2+g(s)\,du^2,\qquad (g_*)_{su}=0.
+g_{\rm tor}=e(s)\,ds^2+g(s)\,du^2,\qquad (g_{\rm tor})_{su}=0.
 $$
 其余中央、肩、原刚性臂、保留供体和内袖上接用原同缝目标。这给出整个闭材料面的一个固定函数型度量。参考场与24段比较父场并不相同；48段、96段等后继均不得用自己的角均值覆盖它。表中 a3da69 只是这次数值定义的身份，以上函数定义才是本证明的目标。
 
@@ -50,9 +50,9 @@ $$
 
 定义整个闭族的误差
 $$
-\mathcal E_{g_*}(F)=
+\mathcal E_{g_{\rm tor}}(F)=
 \sup_{t,p}\left\|
-g_*^{-1/2}\bigl((DF_t)^{\mathsf T}DF_t-g_*\bigr)g_*^{-1/2}
+g_{\rm tor}^{-1/2}\bigl((DF_t)^{\mathsf T}DF_t-g_{\rm tor}\bigr)g_{\rm tor}^{-1/2}
 \right\|_{\rm op}.
 $$
 [相关区间消费者](../scripts/3f95_short_toroidal_correlated_gram.cjs) 对每个实际闭材料盒包围完整六个 jets
@@ -95,9 +95,9 @@ $$
 
 父场在 $4096\times1024$（角域为 $[0,\pi/3]$）网格第 $(659,895)$ 盒中心的真点下界为
 $$
-\mathcal E_{g_*}(F^{24})>.00243255391469.
+\mathcal E_{g_{\rm tor}}(F^{24})>.00243255391469.
 $$
-实际包围端点是 $.0024325539146907546$。子场对同一个 $g_*$ 的全部径角域使用下列真实覆盖：
+实际包围端点是 $.0024325539146907546$。子场对同一个 $g_{\rm tor}$ 的全部径角域使用下列真实覆盖：
 
 | 径分辨率 | 半扇区角分辨率 | 本层检查径行 | 本层通过径行 | 本层剩余径行 |
 |---:|---:|---:|---:|---:|
@@ -113,10 +113,10 @@ $$
 严格给出。实际 $D_3$ 反射和旋转覆盖整个材料圆周，包括接缝。最大通过上界为 $.002420391145117301$；原供体自身误差小于 $1.865606\cdot10^{-7}$，其余未变块有原更小界或准确等距。因此
 $$
 \boxed{
-\mathcal E_{g_*}(F^{48})
+\mathcal E_{g_{\rm tor}}(F^{48})
 <.002420391146
 <.002432553914
-<\mathcal E_{g_*}(F^{24}).
+<\mathcal E_{g_{\rm tor}}(F^{24}).
 }
 $$
 这是真实两个有限场在同一完整目标上的连续严格下降，不是以采样峰代替上确界。
