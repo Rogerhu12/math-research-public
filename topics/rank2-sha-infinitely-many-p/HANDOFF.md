@@ -19,7 +19,7 @@
 四README依次blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；实际diff空，QUEUE保持。
 
 14:57执行器再次失联，19:20:38实际探测仍“No usable execution environment”。每小时实际pull当前因服务不可用未完成。根README8备用API仅保小文本；**API读取从未计作pull**。恢复后先检查残留，实际两库pull并只读四README差异，勿重放已API发布的旧本地任务。
-2026-11-29 19:25:36 UTC备用通道读公开 d22fc7b602a92efc56cb26b51bd13ac2c8d0a519、私库 0b3d551051d101741cc062148ca5b3a6b0c03fc1；四README同blob，QUEUE保持。
+2026-11-29 19:37:10 UTC备用通道读公开 f790e7425cecd17dfb95eff0f34089630c90494c、私库 02c86c7f7fd64458ad1317cf103b558b890fab91；四README同blob，QUEUE保持。
 14:42短暂恢复时重建blob:none/稀疏/256历史；持久盘满，活动worktree/gitdir/objects/index在/dev/shm，旧持久草稿保留。精确路径与恢复经过见[恢复记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。
 
 ## 新中央桥：原整系统到通常全Sha
@@ -36,7 +36,8 @@
 
 R1078已推§§1–37、41–60；38–40原字节待执行器，未假登记。[第二框卷](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)至56近限勿加；物理type、Miller4U、真实两普通框和所有原式见上次完整H。
 [Picard续卷](results/R1078-original-picard-cup-and-tate-shifted-return.md)§57整杯为[Norm C]⊗ζp，局部零不抹Pic/p；§58全轴乘积μ₆(β/π)³及−12u12杯由实际一动机从d(−1)回d，其它角保；§59每原strict P对应J/M未分歧且Σ全裂，杯零恰同一X为NJ/M全局范数；§60原z₀raw=−(2/3)Uβraw，SS勘误唯一反演、N²/整moment、一次p和六真平移皆付，D另乘dπ(D)≡p−1，JLK原整体单位保留。它正回原Robert主圆分特化，非新非零门。
-新的split λ旧H²/Heisenberg实际检测仍欠bad到cup的containment；未由检测满得秩界。arithmetic正转CM−7实二角色、固定正扭rank2及完整双槽，尚待根核，不能提前登记。
+新的split λ旧H²/Heisenberg实际检测仍欠bad到cup的containment。
+[固定CM−7新输入](notes/2026-11-29-cm7-real-characters-and-old-cohomology-line.md)已付：78400v1二下降rank≥2，物理B=A⁵全V/F/U的16真标签，固定c=D²logF≠0，β-Kummer真L=(d/e)χ8非零；Weston固定Σ给旧H¹=Fp·w、H²=0。仍缺原坏Sha⇒完整双槽相关零，保Miller两边/全部H′角，不将旧直线非零冒作该包含。
 
 ## 固定389：全Cartan与分歧CM
 

@@ -260,3 +260,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 - **全属类Heegner迹的p本原性已证明**：Kp=Q√−2p的真χ8属角色全Pic和，CST精确高度比为C(p)²；正投影进入同一固定rank1 E²(Q)格，指数平方=m(3)²C(p)²，故全大p非p除。满GL₂与环类域可解性给E(L)[p]=0，唯一除点下降遂保每个环类层的非零；无需p不整除类数或层次数。原43完整socle比较仍缺。 [全文](2026-11-29-genus-heegner-trace-p-primitivity.md)。
+
+
+- **固定CM−7原输入已证明**：E=A^(10)=78400v1的二下降给rank≥2；在同一B=A^(5)上的完整V/F/U有真实16平移，固定D²logF(O)由Hecke Euler非消证非零。β-Kummer的真Tate角L=(d/e)χ8非零，固定权二CM伴随及Weston原假设给旧H¹=Fp·w、H²=0。坏usual Sha到完整双槽母式零仍缺，未据此称Sha有限。 [全文](2026-11-29-cm7-real-characters-and-old-cohomology-line.md)。

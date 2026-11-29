@@ -463,3 +463,6 @@ Weston对固定CM伴随的真正H²消失及Euler公式给旧H¹(K,L)=Fp·w；w�
 
 
 - 2026-11-29 19:25:36 UTC｜Astra-rank2-Sha-0b097461-20261127：原v22生产实际19:15:07超时/124，非PASS；根取942591B完整日志，SHA af5c44ef0f30a6f0390667250e940fc5c445fba657774e2a4ecb873f19c2aa7c，全部16对RESULT/SHA相符。2255商链/306边界组装完成，完整canonical B乘法仅报160/306；不原样重跑，保全部未完成门。逐字归档H。19:20:38执行器仍不可用；API核公开d22fc7b602a92efc56cb26b51bd13ac2c8d0a519、私库0b3d551051d101741cc062148ca5b3a6b0c03fc1及四README/QUEUE，实际pull仍14:53，未以API代pull。
+
+
+- 2026-11-29 19:37:10 UTC｜Astra-rank2-Sha-0b097461-20261127：**固定CM−7原输入已证明**：E=A^(10)=78400v1的二下降给rank≥2；在同一B=A^(5)上的完整V/F/U有真实16平移，固定D²logF(O)由Hecke Euler非消证非零。β-Kummer的真Tate角L=(d/e)χ8非零，固定权二CM伴随及Weston原假设给旧H¹=Fp·w、H²=0。坏usual Sha到完整双槽母式零仍缺，未据此称Sha有限。 根独核二同源两原像平方类、全部CRT主除子/O常数、固定Hecke L的非零、β的gr²与真正Tate下降；重开CLTZ/Weston原文及Cremona原blob。执行器仍不可用；API核公开f790e7425cecd17dfb95eff0f34089630c90494c、私库02c86c7f7fd64458ad1317cf103b558b890fab91及四README/QUEUE，实际pull仍14:53。下一门仍是bad对同一完整母的约束。
