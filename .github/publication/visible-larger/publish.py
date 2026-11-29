@@ -1026,6 +1026,110 @@ def audit_seven_rotated_logs(repo,item,head,when):
     return {SEVEN_RECEIPT:data}
 
 
+# The immutable seven-log audit and its changing-tree guard are separate from both previous groups.
+SEVEN_PAGE_IDENTITIES = [["log/2026-11-26-astra-e4e2a2bf-1905-through-20261127-0005.md","1fbe980360dbf1681bd96a1d40358a66e26addd2",1870,"979f4bf7e6e69d79d1001faafcc652fd507b6ffa","05503a357e1471a14f18d3a811fd72f986122acb0acfc4d24f1916f5e661ac36"],["log/2026-11-26-resume-through-restoration-attribution.md","8757677b44525e99db07118b02e68c193146bcc3",1304,"3462019a528bc44e221e0a134e5694cc52006c37","9f7738095e66d454ee3045079b3e03c06d717e1cba267b15e650830472cb0652"],["log/2026-11-27-session-through-fejer-closed.md","21cc760fa9de2dcfc63e94c3ee94434213eed7c5",1264,"22d7315ea83be6e532d5561c6dd74ad9f314a47f","71d86fe4015ffab7a063439bee5715c0c34f788163148973842184b24dcd7e1d"],["log/2026-11-27-session-through-run20-first-input.md","1ae4b9ebe4308faa959109764a52db6b6eacb185",1284,"76e7ac916da94e7d535bb06341d3175cfd399788","de64978c4a2d670c1b3dcad65815c978fb6baee35debb7c0e420ecaaa8959436"],["log/2026-11-28-session-through-R736.md","9f49662bce70b6051e4d0194ba1a8ea0ac5853ce",1364,"4393266c4be3e1e897ba23cd499df859506261bb","0c17c90264be8a00b8ee6931e752c096cc599a7d1e90252a2ce558c7f476e2ed"],["log/2026-11-28-session-through-run51-source-binding.md","2e9979db0cacf213624bda0828e0175415aa0540",1296,"6a696b738b167728485b1fcc28ca8f07ef2a1066","e05b6aab3a226b37acce81408d14af74ec141ebeaa1a0ac06b54c648d6170082"],["log/2026-11-29-through-R890.md","3167eec1cc1b9d14798cc806a20a5439417cb9e5",1200,"8ffece4573b464a23c619fd44e9c943595bdabe9","059ced1a866d3f52b36856ba4ad68ef99f764b7e81f91846c4a0eccd73b6658a"]]
+SEVEN_ACTUAL_BASE = {"path":"topics/visible-flex-larger-amplitude/notes/2026-11-29-seven-rotated-work-logs-current-reference-audit.json","git_blob_sha":"50c95a883dc2d18d9b9af0580cbe32f2892e9bb8","bytes":6467,"sha256":"2dfbd874ce3598e0ab8a82ef1abf6e2bbb53d90c6d8fec3db5bc8b6bb427a8e6"}
+SEVEN_DELTA_RECEIPT = TOPIC+"notes/2026-11-29-seven-rotated-work-log-navigation-replacement-delta.json"
+seven_delta_cache = {}
+
+
+def seven_nav_delta(repo,item,head,when):
+    cfg=item.get("guard_seven_rotated_log_replacements")
+    if cfg is None:
+        return {},False
+    if (set(item)!={"id","message","files","guard_seven_rotated_log_replacements"}
+            or set(cfg)!={"baseline","receipt_path"} or cfg["receipt_path"]!=SEVEN_DELTA_RECEIPT
+            or file_at(repo,head,SEVEN_DELTA_RECEIPT) is not None):
+        raise ValueError("the seven-page item requires seven exact files and a new separate delta receipt")
+    files=item["files"]
+    supplied=sorted((f["path"],f.get("expected_sha"),f["bytes"],f["git_blob_sha"],f["sha256"]) for f in files)
+    expected=sorted((TOPIC+n,old,size,oid,digest) for n,old,size,oid,digest in SEVEN_PAGE_IDENTITIES)
+    if supplied!=expected or any(file_at(repo,head,n)!=old for n,old,_,_,_ in expected):
+        raise ValueError("one of the seven original archives or its proposed whole navigation page changed")
+    bound=cfg["baseline"]
+    if (bound!=SEVEN_ACTUAL_BASE or bound["path"]!=SEVEN_RECEIPT
+            or not 0<bound["bytes"]<30000 or file_at(repo,head,SEVEN_RECEIPT)!=bound["git_blob_sha"]):
+        raise ValueError("the root-approved seven-log baseline receipt is missing or changed")
+    body=identity(call(repo,"cat-file","blob",bound["git_blob_sha"]).stdout,bound)
+    base=json.loads(body)
+    start=base["head"]
+    four_history_commit(repo,start)
+    if (base["schema"]!="seven-rotated-work-log-current-tracked-literal-references-v1" or base["complete"] is not True
+            or line(repo,"rev-parse",start+"^{tree}")!=base["tree"]):
+        raise ValueError("invalid seven-log baseline or original Git tree")
+    # The source constants, rather than unverified metadata in that receipt,
+    # determine all thirty-five exact literal bytes.
+    words=[]
+    for i,(name,size,oid,digest,*_) in enumerate(SEVEN_SOURCES):
+        if base["candidates"][i][:5]!=[i+1,TOPIC+name,size,oid,digest]:
+            raise ValueError("seven-log baseline candidate mismatch")
+        words.extend(v.encode("ascii") for v in (TOPIC+name,name,PurePosixPath(name).name,oid,digest))
+    signature=sha(b"\0".join(words))
+    if signature!="0712a44444b08961ed0bee3d7d307cce6ae0167a01865f60a6fd82565054a0ab" or base["ordered_literal_bytes_sha256"]!=signature:
+        raise ValueError("seven-log word identity mismatch")
+    pattern=re.compile(b"|".join(map(re.escape,words)))
+    retain=max(map(len,words))-1
+    def historical(path,oid,size,digest,hits):
+        return (path==FOUR_HISTORY_RECEIPT and oid==FOUR_HISTORY_OID and size==4809 and digest==FOUR_HISTORY_SHA256
+                and [(r[0],r[1]) for r in hits]==[(20,3445),(21,3482),(22,3486)])
+    old_unexpected=[]
+    for i,(path,mode,oid,size,digest,md,hits) in enumerate(base["matched_files"]):
+        if md!=path.lower().endswith((".md",".markdown")):
+            raise ValueError("seven-log original file classification mismatch")
+        if not md and not historical(path,oid,size,digest,hits):
+            old_unexpected.append(i)
+    if old_unexpected!=base["other_non_markdown_rows"]:
+        raise ValueError("seven-log baseline classifications disagree")
+    tree=line(repo,"rev-parse",head+"^{tree}")
+    fields=call(repo,"diff-tree","-r","--raw","-z","--no-commit-id","--no-abbrev",
+                "--no-renames",base["tree"],tree,"--").stdout.split(b"\0")
+    if fields[-1]!=b"" or len(fields)%2!=1:
+        raise ValueError("unexpected seven-log raw changed-tree listing")
+    rows=[]
+    rejected=[]
+    for header,pathbytes in zip(fields[:-1:2],fields[1::2]):
+        oldmode,mode,previous,oid,status=header.decode("ascii").removeprefix(":").split()
+        path=os.fsdecode(pathbytes)
+        row=[path,status,previous,None if mode=="000000" else oid,mode,None,None,None,[]]
+        if mode in ("100644","100755","120000"):
+            if oid not in seven_delta_cache:
+                seven_delta_cache[oid]=direct_nav_blob(repo,oid,words,pattern,retain,keep_digest=True)
+            size,digest,hits=seven_delta_cache[oid]
+            md=path.lower().endswith((".md",".markdown"))
+            row[5:]=[size,digest,md,hits]
+            exempt=(path==SEVEN_RECEIPT and oid==bound["git_blob_sha"] and size==bound["bytes"] and digest==bound["sha256"])
+            if hits and not md and not exempt and not historical(path,oid,size,digest,hits):
+                rejected.append(len(rows))
+        elif mode not in ("000000","160000"):
+            raise ValueError("unexpected changed tracked mode "+mode)
+        rows.append(row)
+    blocked=bool(old_unexpected or rejected)
+    def canonical(value):
+        return json.dumps(value,ensure_ascii=True,separators=(",",":")).encode("ascii")+b"\n"
+    receipt=dict(schema="seven-rotated-work-log-delta-and-replacement-decision-v1",
+        head=head,tree=tree,actual_pull_utc=when,baseline_head=start,baseline_tree=base["tree"],baseline_receipt=bound,
+        ordered_literal_bytes_sha256=signature,baseline_non_md_blockers=old_unexpected,changed_count=len(rows),
+        blocked=blocked,delta_blocker_count=len(rejected),delta_blocker_indices=rejected,
+        columns=["path","delta_status","old_object","current_object","current_mode","current_bytes","current_sha256","markdown","addresses"],
+        all_rows_sha256=sha(canonical(rows)),rows=rows,rows_inline=True,
+        decision="record only; seven files suppressed" if blocked else "seven pinned reading pages permitted at this pull head",
+        scope="Full raw recursive tree diff with renames disabled. Tracked regular and symlink bytes are searched. New non-Markdown references may only be the exact baseline itself or the three already documented offsets of the fixed first-five receipt. Indexes are zero-based; see baseline for literal IDs and address units.")
+    data=canonical(receipt)
+    if len(data)>=30000:
+        # Count, bounded concrete evidence, full identity and deterministic
+        # reconstruction are retained even when a busy upstream tree is large.
+        receipt.update(rows_inline=False,rows=None,delta_blocker_indices=None,
+            blocker_index_list_sha256=sha(canonical(rejected)),
+            first_delta_blocker=(dict(index=rejected[0],path=rows[rejected[0]][0],oid=rows[rejected[0]][3],
+                hit_count=len(rows[rejected[0]][8]),first_hit=rows[rejected[0]][8][0]) if rejected else None),
+            reconstruction="Use the two recorded trees with git diff-tree -r --raw -z --no-commit-id --no-abbrev --no-renames; apply the published thirty-five-literal scanner to changed blobs, preserve returned order, encode rows using compact ensure_ascii=True JSON followed by LF. The digest above binds every identity and matching address.")
+        data=canonical(receipt)
+    if len(data)>=30000:
+        raise ValueError("seven-log delta receipt exceeds its size bound")
+    emit("seven_rotated_logs_delta",head=head,changed=len(rows),original_blockers=len(old_unexpected),new_blockers=len(rejected))
+    return {SEVEN_DELTA_RECEIPT:data},blocked
+
+
 def install(repo,item,head,when):
     changes,formatted_names=install_formats(repo,item,head,when)
     changes.update(completed_publication_log(repo,item,head,when))
@@ -1036,7 +1140,9 @@ def install(repo,item,head,when):
     changes.update(delta_receipt)
     four_changes,four_blocked=four_nav_delta(repo,item,head,when)
     changes.update(four_changes)
-    if blocked or four_blocked:
+    seven_changes,seven_blocked=seven_nav_delta(repo,item,head,when)
+    changes.update(seven_changes)
+    if blocked or four_blocked or seven_blocked:
         item={**item,"files":[],"edits":[]}
     for f in item.get("files",[]):
         name=path_ok(f["path"])
@@ -1140,6 +1246,8 @@ def main():
             paths.add(path_ok(item["four_historical_log_reference_audit"]["receipt_path"]))
         if "administrative_nav_reference_audit" in item:
             paths.add(path_ok(item["administrative_nav_reference_audit"]["receipt_path"]))
+        if "guard_seven_rotated_log_replacements" in item:
+            paths.add(path_ok(item["guard_seven_rotated_log_replacements"]["receipt_path"]))
         if "guard_four_historical_log_replacements" in item:
             paths.add(path_ok(item["guard_four_historical_log_replacements"]["receipt_path"]))
         if "guard_five_navigation_replacements" in item:

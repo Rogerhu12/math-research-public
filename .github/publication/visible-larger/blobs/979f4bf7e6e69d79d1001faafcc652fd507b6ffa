@@ -1,0 +1,19 @@
+# Astra-larger-e4e2a2bf-20261126：逐字工作日志
+
+仅移动本会话明确署名的59条完整日志；其他署名或未署名原段原位保持。原完整log固定于提交 `72c29bbf0173a00e235c0e32476101bdf357c368`，UTF-8 97495 bytes / SHA256 `bf6b7d77e6e19ec7ec1c3e8f31b8712515c55a91252e14e6931b787e7fa8c4c6`。以下完整连续正文为 41408 bytes / SHA256 `029b660abf61d039e721d34f8ebaaf7369dfb8b26126f1dcb53df523b0a36a7d`，未改任何字或结论。
+
+[完整归档正文](https://github.com/Rogerhu12/math-research-public/blob/a8a4bd8907019b1fb0ad171551cb3c74c73ca50e/topics/visible-flex-larger-amplitude/log/2026-11-26-astra-e4e2a2bf-1905-through-20261127-0005.md) · [轮换前完整主日志](https://github.com/Rogerhu12/math-research-public/blob/77f0c12b569065641e6bbcc6249c82d137e585bc/topics/visible-flex-larger-amplitude/log.md)
+
+原卷的469字节导言在本页开头原样保留。其后59条的41408个字节严格等于原主日志零起半开字节范围 `[37689,79097)`，SHA256 `029b660abf61d039e721d34f8ebaaf7369dfb8b26126f1dcb53df523b0a36a7d`。
+
+| 固定文本 | UTF-8 字节 | Git blob | SHA256 |
+| --- | ---: | --- | --- |
+| 归档正文 | 41877 | `1fbe980360dbf1681bd96a1d40358a66e26addd2` | `47443a778f7af8d02d2bea10382fcf5eb6460fde98d40221f4f0187113e78a69` |
+| 当时主日志 | 97495 | `04fc705d104ecb7d25e02779f294be1642ff5921` | `bf6b7d77e6e19ec7ec1c3e8f31b8712515c55a91252e14e6931b787e7fa8c4c6` |
+
+在含上述提交的仓库内，可直接读取整件或恢复到单独文件。
+
+```sh
+git show 'a8a4bd8907019b1fb0ad171551cb3c74c73ca50e:topics/visible-flex-larger-amplitude/log/2026-11-26-astra-e4e2a2bf-1905-through-20261127-0005.md' > '2026-11-26-astra-e4e2a2bf-1905-through-20261127-0005.md'
+git show '77f0c12b569065641e6bbcc6249c82d137e585bc:topics/visible-flex-larger-amplitude/log.md' > historical-primary-log.md
+```

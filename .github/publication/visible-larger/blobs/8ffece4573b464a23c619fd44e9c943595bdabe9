@@ -1,0 +1,17 @@
+# 2026-11-29-through-R890.md
+
+[完整归档正文](https://github.com/Rogerhu12/math-research-public/blob/a8a4bd8907019b1fb0ad171551cb3c74c73ca50e/topics/visible-flex-larger-amplitude/log/2026-11-29-through-R890.md) · [轮换前完整主日志](https://github.com/Rogerhu12/math-research-public/blob/2951139b3918f8cecb56fffc9bdbf9a6b3dce15b/topics/visible-flex-larger-amplitude/log.md)
+
+归档与该次轮换之前的完整主日志逐字相同，包括末尾换行。
+
+| 固定文本 | UTF-8 字节 | Git blob | SHA256 |
+| --- | ---: | --- | --- |
+| 归档正文 | 96334 | `3167eec1cc1b9d14798cc806a20a5439417cb9e5` | `eb8091ccbcb585a26915a6c8ebd0372e4a8bc404bdf7bd714635861bc6b54dd1` |
+| 当时主日志 | 96334 | `3167eec1cc1b9d14798cc806a20a5439417cb9e5` | `eb8091ccbcb585a26915a6c8ebd0372e4a8bc404bdf7bd714635861bc6b54dd1` |
+
+在含上述提交的仓库内，可直接读取整件或恢复到单独文件。
+
+```sh
+git show 'a8a4bd8907019b1fb0ad171551cb3c74c73ca50e:topics/visible-flex-larger-amplitude/log/2026-11-29-through-R890.md' > '2026-11-29-through-R890.md'
+git show '2951139b3918f8cecb56fffc9bdbf9a6b3dce15b:topics/visible-flex-larger-amplitude/log.md' > historical-primary-log.md
+```
