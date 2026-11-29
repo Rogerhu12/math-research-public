@@ -1,0 +1,92 @@
+name: visible-flex R792 original mother array receipt without scientific evaluation
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/visible-r792-original-mother-array-receipt-20261129.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r792-original-mother-array-receipt
+  cancel-in-progress: false
+jobs:
+  receive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 15b4426007100dda43d4770210019735bdb962df
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+      - name: Read the already retained original unit and receive only its immutable mother bytes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PYTHONPATH: topics/visible-flex-new-mechanism/scripts
+          PYTHONDONTWRITEBYTECODE: '1'
+          PYTHONUNBUFFERED: '1'
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,time,zipfile
+          from pathlib import Path
+          p=Path('topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py')
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=='6fcf6c8f2a10c5e7eb9fa608e8ecb36352182b81be88dfdc903e2eeff2237f96'
+          from r754_ranged_zip import RangedArchive,api
+          ORIGINAL=json.loads(r'''{"run_id":46205694782,"job_id":141167750112,"head_sha":"15b4426007100dda43d4770210019735bdb962df","artifact_id":15287932462,"artifact_bytes":1809050118,"artifact_sha256":"a8086b768c44ff596a7fdb92b60f142d5adaf5fa5e246a25a1acd9d37d8d7fda"}''')
+          RECEIVED=json.loads(r'''{"run_id":46208336876,"job_id":141176076395,"head_sha":"b39a06b0ad9e63a8b6bbff5488a3afcf1eddb68e","artifact_id":15288244311,"artifact_bytes":3367634,"artifact_sha256":"ecf793c9a3874c99ee1e680eafec8792cba7f03575adafe99baf417c04f84f99"}''')
+          assert os.environ.get('GITHUB_ACTIONS')=='true' and os.environ.get('GITHUB_REPOSITORY','').lower()=='rogerhu12/math-research-public'
+          out=Path(os.environ['RUNNER_TEMP'])/'r792-original-mother';out.mkdir()
+          def sha(b):return hashlib.sha256(b).hexdigest()
+          def plain(x):return json.dumps(x,ensure_ascii=False,sort_keys=True,separators=(',',':'),allow_nan=False)
+          def complete(s):
+           with api('/actions/runs/'+str(s['run_id'])) as f:r=json.load(f)
+           with api('/actions/jobs/'+str(s['job_id'])) as f:j=json.load(f)
+           assert r['status']=='completed' and r['conclusion']=='success' and r['head_sha']==s['head_sha']
+           assert j['status']=='completed' and j['conclusion']=='success' and j['run_id']==s['run_id']
+           return j['completed_at']
+          start=time.monotonic();record=dict(scientific_evaluations=0,old_log_requests=0,numerical_array_decoding=0,complete=False)
+          record['original_natural_completed_at']=complete(ORIGINAL)
+          record['metadata_natural_completed_at']=complete(RECEIVED)
+          meta=RangedArchive(RECEIVED,authenticated=True)
+          with zipfile.ZipFile(meta) as z:
+           names=[n for n in z.namelist() if n.endswith('/002-units.jsonl') or n=='002-units.jsonl']
+           assert len(names)==1
+           units=z.read(names[0]);assert len(units)==8844389 and sha(units)=='c468c2cd1ffab52de6c56510f61b50f4c906367ae326414fdc3cb0754cce9fab'
+           key='r792_one_finest_physical_C2_seed_and_metric'
+           matches=[line for line in units.splitlines() if json.loads(line)['key']==key]
+           assert len(matches)==1
+           unit=json.loads(matches[0]);assert unit['fingerprint']=='53143229f1ea921f748d9261eeca726c3de47001540f253c2892c9bc189373c2'
+           member=unit['data'];assert member['kind']=='npz' and member['name']=='a_'+sha(key.encode())+'.npz'
+           (out/'original-mother-unit.json').write_bytes(matches[0])
+           record['original_unit']=unit
+           record['original_unit_raw_binding']=dict(bytes=len(matches[0]),sha256=sha(matches[0]))
+          arc=RangedArchive(ORIGINAL,authenticated=True)
+          with zipfile.ZipFile(arc) as z:
+           assert len(z.infolist())==15630
+           entry=z.getinfo(member['name']);assert entry.file_size==member['bytes'] and entry.file_size<512*2**20
+           h=hashlib.sha256();size=0
+           with z.open(entry) as src,(out/member['name']).open('xb') as dest:
+            for chunk in iter(lambda:src.read(2**20),b''):dest.write(chunk);h.update(chunk);size+=len(chunk)
+           assert size==member['bytes'] and h.hexdigest()==member['sha256']
+           assert arc.etag=='"0x8DF4DB138CA6ECC"'
+           record['original_mother_member']=dict(member=member['name'],bytes=size,sha256=h.hexdigest(),crc_verified=True)
+          record.update(complete=True,metadata_provider=RECEIVED,original_provider=ORIGINAL,
+           strong_etag=arc.etag,provider_full_zip_digest_verified=True,full_zip_bytes_rehashed=False,
+           metadata_range_bytes=meta.bytes_received,original_range_bytes=arc.bytes_received,elapsed_seconds=time.monotonic()-start)
+          (out/'receipt.json').write_text(plain(record)+'\n')
+          print('R792_ORIGINAL_MOTHER '+plain(record),flush=True)
+          
+          PY
+      - name: Preserve complete original mother and its real scientific receipt
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: r792-original-mother-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/r792-original-mother
+          retention-days: 30
+          if-no-files-found: error
