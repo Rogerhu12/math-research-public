@@ -57,3 +57,5 @@
 - [R150-ROOTALL：真根collar全频与独立mean能量](results/R150-finite-actual-all-modes-and-independent-mean-root-energy.md)：同actual根collar全部j≥1及独立mean强制性，mean下界5.4、nonmean原ports保；全正侧低逆仍待。
 
 - [R150-H65：actual j≥65全正体逆](results/R150-finite-actual-positive-high65-inverse-and-129-coordinate-complement.md)：46260398889/1全4650格/3594接口，真high65双射与完整源/端/跳；actual剩129普通径向坐标含独立mean，33/49门未付。
+
+- [R150-MEANACT：actual独立均值全三源及端跳](results/R150-finite-actual-positive-mean-sources-and-selected-trace-weight.md)：46260615919/1完整mean体/根/终端/跳列已付；fulltrace权比值太宽，外mean无限列独立保。
