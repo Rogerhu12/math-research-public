@@ -8,7 +8,7 @@
 
 18:14:31 UTC双库真实partial/sparse clone及pull（run46294077191/job141443970568）：公1cbe32aafb3d4320e8aca33a73c4884e5b90392e；私742d4cc08640ed670d16a12c8d669d9b72e7d499。三README未变，QUEUE6b06f613364ff4429e308359886fefc02b375ba1认领匹配；原认领bcba8eadc56ebae21d4c3a5311c2940dfbe8fb2a为“进行中（Astra-held10-f9f458c8-20261129 / 2026-11-29）；在math-research-public”。前次17:30完整头保log/前版H；下一双库真pull≤19:05 UTC。
 
-原生Git发布每次真pull --rebase并核双README。最新18:25 job141447316537读53e1033669b2818eae336d06c52c08f55fe84287→push e486c6efa896271bca9478fbce5b0995adc5c217，两README未变。17:50、18:05、18:11、18:14、18:20的完整实际读头/发布头已在log及前版H逐条保存。
+原生Git发布每次真pull --rebase并核双README。最新18:30 job141448609903读7146d778f058e1e0d785b011bf0d4899b341b990→push 8ef5da26d654fe293233a894b27b5c7eadb92567，两README未变。17:50、18:05、18:11、18:14、18:20、18:25的完整实际读头/发布头已在log及前版H逐条保存。
 候选只含本题小文本，独立分支实际git pull --rebase/正常push、遇非快进循环；仅删除本次成功临时分支。使用已有secret，非用户PAT。
 
 13:26本地执行器失联，18:06子代理短暂exec成功后18:07根exec又transport disconnected/环境unavailable。没有完成本地恢复pull；远端pull不更新旧工作树，也不抹去旧本地每小时同步缺口。根§8允许小文本connector建立审定候选，API读取不冒pull。最后本地公pull 1a397bdfeb254adc879f8eab3cb9b51b8fe112d5；私12:31:04为5f8c42b46764ecf1373acfd361b272fb523bb660。稳定恢复后先保护未推源，再两库rebase/规则差异/QUEUE。
@@ -33,7 +33,8 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129。
 |S58完整场转S36|46294077287 / solve141444077480|prepare141443971316成功，λ=.04986154854129945原完整Newton已启动|
 |S36云端终态|46261793947 / 141342917886|17:37 timeout，零新接受，保artifact15321702704|
 |q20原2×32终态|46275715895 / 141386404967|post60 3.297823521e−9，幂fallback2.945687983e−8；均未过1e−9|
-|q20原post60续接|held10-q20-post60.yml|本提交启动：首场/全H原6960行norm须逐位复现3.2978235210784488e−9，然后原64步|
+|q20原post60续接|46295604065 / 141448807610|旧两返回prepare141448755985真过；首全6960行norm逐位闸后原64步已启|
+|slow36双严格锚|held10-slow36-g012-pair.yml|本提交从实际G=.001/.012完整两场起步，首新G=.014，全原门/真DN/fixed|
 |slow36 G=.012终态|46283203558 / 141410022791|4904点/RMS3.524332784e−7，未过2e−7|
 
 [S58完整接受](notes/2026-11-29-f9f458c8-native-s58-accepted-resume.md)：λ=.03484046310055957、M48、1208点、RMS1.986036730732566e−7、metric2.0307854210974214e−9、BC2.090273146715016e−19、δ=.06809649808298174。artifact15318979140保真完整场，后pendingλ=.05226069465 raw8b36bd00b2aa8d379c5d475725c4dd6a799c61cb3a4b2606d11183eded8ce073；不重做旧六阶段。

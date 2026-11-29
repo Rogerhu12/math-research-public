@@ -119,7 +119,8 @@ jobs:
               echo "actual_pull_base=$base published_head=$(git rev-parse HEAD) rules=$RULE_ROOT,$RULE_TOPIC"
               break
             fi
-            if ! grep -Eq '\[rejected\].*(non-fast-forward|fetch first)' "$RUNNER_TEMP/push-result"; then
+            if ! grep -Eq '\[rejected\].*(non-fast-forward|fetch first)' "$RUNNER_TEMP/push-result" &&
+               ! grep -Eq "\[remote rejected\] \(cannot lock ref 'refs/heads/main': is at [0-9a-f]{40} but expected [0-9a-f]{40}\)$" "$RUNNER_TEMP/push-result"; then
               cat "$RUNNER_TEMP/push-result" >&2
               exit 1
             fi

@@ -5,7 +5,9 @@ const fs = require("node:fs");
 const {spawn, spawnSync} = require("node:child_process");
 const readline = require("node:readline");
 
-module.exports = async function run(core) {
+module.exports = async function run(core, branch="G001") {
+  if (!["G001","G012"].includes(branch)) throw Error("Unknown continuation");
+  const repaired=branch==="G012";
   const temp = process.env.RUNNER_TEMP;
   const repo = process.env.GITHUB_WORKSPACE;
   const topic = process.env.TOPIC;
@@ -22,9 +24,10 @@ module.exports = async function run(core) {
     !/token|secret|password/i.test(name)));
   const args = ["--kill-after=30s", "315m", "python", "-u",
     path.join(repo, topic, "scripts/resume_f9f458c8_gauge_ci.py"),
-    "--repo", repo, "--work", path.join(temp, "slow36-cubic-bvp-physics"),
-    "--save", fields, "--slow36", "--small-cubic",
-    "--resonant-input", path.join(temp, "actual-cubic-seed")];
+    "--repo", repo, "--work", path.join(temp,repaired?"slow36-repair-4904-physics":"slow36-cubic-bvp-physics"),
+    "--save", fields, "--slow36",
+    ...(repaired?["--accepted-pair",path.join(temp,"accepted-slow36-pair")]:
+      ["--small-cubic","--resonant-input",path.join(temp,"actual-cubic-seed")])];
   const child = spawn("timeout", args, {cwd: repo, env, detached:true, stdio:["ignore","pipe","inherit"]});
   const completion = new Promise((resolve, reject) => {
     child.on("error", reject);
@@ -60,7 +63,7 @@ module.exports = async function run(core) {
         ["r",record.rms.toExponential(3)],["b",record.physical_bc.toExponential(3)],
         ["e",record.metric.toExponential(3)],["M",record.modes],["n",record.nodes]]
         .map(([key,value])=>key+value).join("-");
-      const name="held10-G001-a"+record.ordinal+"-"+metrics+"-"+suffix+"-run"+record.source_sha256+"-raw"+record.raw_sha256;
+      const name="held10-"+branch+"-a"+record.ordinal+"-"+metrics+"-"+suffix+"-run"+record.source_sha256+"-raw"+record.raw_sha256;
       try {
         const small=["run.json","acceptance.json"].map(file=>path.join(dir,file));
         const uploaded=await client.uploadArtifact(name,small,dir,{retentionDays:3,compressionLevel:1});
@@ -69,7 +72,7 @@ module.exports = async function run(core) {
         if (record.first) {
           const anchor=path.join(fields,"first-accepted");
           const files=fs.readdirSync(anchor,{withFileTypes:true}).filter(f=>f.isFile()).map(f=>path.join(anchor,f.name));
-          const full=await client.uploadArtifact("held10-G001-first-field-"+suffix,files,anchor,
+          const full=await client.uploadArtifact("held10-"+branch+"-first-field-"+suffix,files,anchor,
             {retentionDays:3,compressionLevel:1});
           console.log(JSON.stringify({complete_first_anchor:full.id,bytes:full.size}));
         }

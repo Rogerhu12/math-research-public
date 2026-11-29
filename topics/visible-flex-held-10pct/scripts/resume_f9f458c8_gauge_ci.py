@@ -60,6 +60,7 @@ def main():
     parser.add_argument("--leaf-chart",type=Path,help="Exact saved coordinate chart of the complete leaf field")
     parser.add_argument("--resonant-input",type=Path,help="Complete native small-positive-G seed and its exact chart")
     parser.add_argument("--small-cubic",action="store_true",help="Continue the separately computed physical G=.001 cubic field")
+    parser.add_argument("--accepted-pair",type=Path,help="The recovered strict G=.001 and G=.012 field directories")
     parser.add_argument("--slow36",action="store_true",help="Use the slow36 radial profile and the R119-B physical nucleus")
     args=parser.parse_args()
     if args.cold_input:
@@ -122,6 +123,11 @@ def main():
         if not args.slow36 or args.original_leaf:
             raise ValueError("The resonance seed belongs to the slow36 low-G branch")
         initialG=.001 if args.small_cubic else .012
+    if args.accepted_pair:
+        if not args.slow36 or args.small_cubic or args.resonant_input or args.original_leaf:
+            raise ValueError("The accepted pair belongs to the slow36 M24 design")
+        initialG=.012
+    scaled_branch=args.small_cubic or args.accepted_pair is not None
     state.update(start_gauge=initialG,target_gauge=target,bootstrap_sha256=digest(work/"recovery-setup.json"))
     if args.slow36:
         source_profile=scripts/"geometry_f9f458c8_cap_slow36_profile.json"
@@ -130,7 +136,7 @@ def main():
                 profile["delta"]!=.0645 or profile["vu"]!=.36):
             raise ValueError("The slow36 radial profile or the R119-B nucleus changed")
         state.update(case="slow36_near_G_M24",profile_sha256=digest(source_profile),
-                     target_coefficients_sha256=digest(cores_path),direct_target_first=not bool(args.resonant_input))
+                     target_coefficients_sha256=digest(cores_path),direct_target_first=not bool(args.resonant_input or args.accepted_pair))
     else:
         original_profile=read(topic/"notes/2026-11-28-design-single-gentle-linear-root-observed.json")
         profile=original_profile["actual_linear_seed_profile"]["parameters"].copy()
@@ -161,6 +167,10 @@ def main():
         shutil.copyfile(saved_chart,chart)
     bridge=work/"runtime-source/bundle/topics/visible-flex-larger-amplitude/computations/root_short_bridge.py"
     port=work/"m24-linear-port.json"
+    if args.accepted_pair:
+        from resume_f9f458c8_g012_pair import accepted_pair
+        pair,chart,state["original_accepted_pair"]=accepted_pair(args.accepted_pair,profile,port,repo,work)
+        print(json.dumps({"consumed_original_accepted_pair":state["original_accepted_pair"]}),flush=True)
     baseline=work/"m24-tail-settings.json"
     factory=scripts/"resume_f9f458c8_gauge/material_support_factory.py"
     prior=None
@@ -195,7 +205,7 @@ def main():
                 "--source-topic",work/"shared-source","--config",baseline,"--baseline-port",port,"--outdir",portdir)
             port=portdir/"linear-port.json"
         goal=np.pad(target_coeff,(0,modes-len(target_coeff)))
-        direct=args.slow36 and not args.resonant_input and modes==24 and prior is None
+        direct=args.slow36 and not (args.resonant_input or args.accepted_pair) and modes==24 and prior is None
         if args.original_leaf and not args.slow36:
             raise ValueError("The recovered leaf belongs to the slow36 physical input")
         if prior is not None:
@@ -211,6 +221,12 @@ def main():
         anchor=None
         older=None
         step=.0004 if args.small_cubic else .002
+        if args.accepted_pair and modes==24:
+            earlier,anchor=pair
+            older=(earlier[0],earlier[2])
+            strictG,accepted_path=anchor[:2]
+            prior=(strictG,accepted_path)
+            lam=anchor[0]+step
         while True:
             ordinal=len(state["attempts"])
             directory=work/f"gauge-{ordinal:03d}-M{modes}-G{lam:.10f}"
@@ -228,21 +244,21 @@ def main():
                 weight=(lam-anchorG)/(target-anchorG)
                 x,y,p,scale=[z[k].copy() for k in ("x","y","p","pscale")]
                 coeff=p[1:]*scale
-                if args.small_cubic and not older:
+                if scaled_branch and not older:
                     # The fixed warp mixes angular coefficients of the first-order state.
                     # The physical support coefficients have their own harmonic orders.
                     ratio=lam/anchorG
                     y*=ratio
                     p[1:]*=ratio**np.arange(2,modes+1)
                     p[0]+=.013722317822239278*(lam**2-anchorG**2)
-                elif not args.small_cubic:
+                elif not scaled_branch:
                     p[1:]=(coeff+weight*(goal[1:]-coeff))/scale
                 if older:
                     oldG,old=older
                     ratio=(lam-anchorG)/(anchorG-oldG)
                     spline=PPoly.construct_fast(old["cubic_c"],old["cubic_x"],axis=1,extrapolate=False)
                     y+=ratio*(y-spline(x))
-                    if args.small_cubic:
+                    if scaled_branch:
                         p+=ratio*(p-old["p"])
                     else:
                         p[0]+=ratio*(p[0]-old["p"][0])
@@ -332,7 +348,7 @@ def main():
             out=local/"original-prefix"
             runfile=out/"run.json"
             r=read(runfile) if runfile.is_file() else {}
-            if args.small_cubic:
+            if scaled_branch:
                 scalar_dir=save/"stage-returns"/directory.name
                 scalar_dir.mkdir(parents=True)
                 for proof in (runfile,command,config,local/"linear-solves.jsonl",local/"linear-events.jsonl",
@@ -364,7 +380,7 @@ def main():
                 prior=(lam,runfile)
                 artifact("accepted",[runfile,field,out/"physical.npz",out/"gauge-first-boundary.json",
                                       initial,config,profile_path,chart,port,baseline,command])
-                if args.small_cubic:
+                if scaled_branch:
                     full=dict(row,physical_coefficients=checked["odd_support_coordinates"]["physical_normal_support_coefficients"],
                               parameters=raw["parameters"],pscale=z["pscale"].tolist(),
                               physical_sha256=digest(out/"physical.npz"),gates=checked["gates"])

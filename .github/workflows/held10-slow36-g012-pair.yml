@@ -1,0 +1,150 @@
+name: Held10 slow36 continuation from the strict G=.012 and G=.001 fields
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/held10-slow36-g012-pair.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-slow36-g012-paid-pair
+  cancel-in-progress: false
+jobs:
+  solve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: 22dbd1d98d8af6a4a7bbc97aafb6eff8e7a4bbec
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-held-10pct
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install numerical dependencies and fetch immutable source revisions
+        run: |
+          python -m pip install numpy==2.3.5 scipy==1.17.0
+          python - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+          topic = Path(os.environ["TOPIC"])
+          manifest = topic / "scripts/nonlinear_tail/m3_coupled_seed_deliverable/m3_source_recovery_manifest.json"
+          revisions = {item["revision"] for item in json.loads(manifest.read_text())["files"]}
+          for rev in sorted(revisions | {os.environ["RULES_READ"]}):
+              subprocess.run(["git", "fetch", "--depth=1", "--filter=blob:none", "--no-tags", "origin", rev], check=True)
+          PY
+          git worktree add --detach --no-checkout "$RUNNER_TEMP/slow36-cubic-bvp-rules" HEAD
+          git -C "$RUNNER_TEMP/slow36-cubic-bvp-rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/slow36-cubic-bvp-rules" checkout --detach HEAD
+          git -C "$RUNNER_TEMP/slow36-cubic-bvp-rules" pull --rebase origin main
+          git -C "$RUNNER_TEMP/slow36-cubic-bvp-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          python -m py_compile "$TOPIC/scripts/resume_f9f458c8_g012_pair.py" "$TOPIC/scripts/resume_f9f458c8_gauge_ci.py" "$TOPIC/scripts/resume_f9f458c8_gauge_run.py" "$TOPIC/scripts/resume_f9f458c8_gauge/"*.py
+          python "$TOPIC/scripts/resume_f9f458c8_gauge/slow36_actual.py" --help > /dev/null
+          python "$TOPIC/scripts/resume_f9f458c8_gauge/slow36_actual.py" --help --coupling-summary unused > /dev/null
+          python "$TOPIC/scripts/resume_f9f458c8_gauge/slow36_actual.py" --native-source . --help
+          mkdir -p "$RUNNER_TEMP/slow36-cubic-bvp-fields"
+          git -C "$RUNNER_TEMP/slow36-cubic-bvp-rules" rev-parse HEAD > "$RUNNER_TEMP/slow36-cubic-bvp-fields/rules-read-heads.txt"
+      - name: Reconstruct the actual chart, baseline port, historical equations and native solver
+        run: |
+          work="$RUNNER_TEMP/slow36-repair-4904-physics"
+          if ! python -u "$TOPIC/scripts/resume_20261126/tail_recovery_setup.py" --repo "$GITHUB_WORKSPACE" --work "$work" > "$RUNNER_TEMP/slow36-cubic-bvp-bootstrap.log" 2>&1; then
+            tail -c 4096 "$RUNNER_TEMP/slow36-cubic-bvp-bootstrap.log"
+            exit 1
+          fi
+          python - <<'PY'
+          import hashlib, json, os
+          from pathlib import Path
+          root = Path(os.environ["RUNNER_TEMP"]) / "slow36-repair-4904-physics"
+          receipt = root / "recovery-setup.json"
+          record = json.loads(receipt.read_text())
+          print(json.dumps({"bootstrap_sha256": hashlib.sha256(receipt.read_bytes()).hexdigest(),
+                            "generated": record["generated"]}, sort_keys=True))
+          PY
+      - name: Restore the strict G=.001 whole field
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 46293277778
+          name: held10-G001-first-field-46293277778-1
+          path: ${{ runner.temp }}/accepted-slow36-pair/lower
+      - name: Restore the strict G=.012 whole field
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 46293783400
+          name: held10-G012-repaired-native-46293783400-1
+          path: ${{ runner.temp }}/accepted-slow36-pair/upper
+      - name: Restore the original input directory of the G=.012 audit
+        run: ln -s "$RUNNER_TEMP/accepted-slow36-pair/upper" "$RUNNER_TEMP/local-4904-return"
+      - name: Prepare the official artifact client for live accepted-stage receipts
+        run: |
+          node --check "$TOPIC/scripts/resume_f9f458c8_cubic_receipts.cjs"
+          npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/held10-artifact-sdk" @actions/artifact@2.3.2 || echo 'Scientific execution will retain the standard final artifact if the optional live client is unavailable.'
+      - name: Continue original Newton and publish each accepted G before attaching the full nonlinear DN
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const path = require('node:path');
+            const entry = path.join(process.env.GITHUB_WORKSPACE,process.env.TOPIC,'scripts/resume_f9f458c8_cubic_receipts.cjs');
+            await require(entry)(core,"G012");
+      - name: Preserve the latest complete scientific checkpoint and scalar receipt
+        if: always()
+        run: |
+          python - <<'PY'
+          import hashlib, json, os, shutil
+          from pathlib import Path
+          root = Path(os.environ["RUNNER_TEMP"])
+          work, dest = root / "slow36-repair-4904-physics", root / "slow36-cubic-bvp-fields"
+          dest.mkdir(exist_ok=True)
+          rows = sorted([*work.glob("gauge-*/solve/original-prefix/latest-unaccepted-nodal-checkpoint.json"),
+                         *work.glob("gauge-*/solve/original-prefix/latest-unaccepted-newton-nodal.json")],
+                        key=lambda p:p.stat().st_mtime)
+          if rows:
+              pointer = rows[-1]
+              meta = json.loads(pointer.read_text())
+              name = meta["file"]
+              if Path(name).name != name:
+                  raise ValueError("A checkpoint name left its own stage")
+              field = pointer.parent / name
+              with field.open("rb") as stream:
+                  digest = hashlib.file_digest(stream, "sha256").hexdigest()
+              if digest != meta["sha256"]:
+                  raise ValueError("Checkpoint bytes changed")
+              keep = dest / "last-full-Newton-input"
+              keep.mkdir()
+              shutil.copyfile(field, keep / name)
+              shutil.copyfile(pointer, keep / pointer.name)
+              for path in (pointer.parent/"run.json", pointer.parent/"gauge-first-boundary.json",
+                           pointer.parent.parent/"linear-events.jsonl",pointer.parent.parent/"linear-solves.jsonl",
+                           pointer.parent/"accepted-newton-nodal-checkpoints.jsonl",pointer.parent.parent.parent/"core.json",
+                           pointer.parent.parent.parent/"command.json"):
+                  if path.is_file():
+                      shutil.copyfile(path, keep / path.name)
+          dn = work / "plain-gauge-actual-dn" / "summary.json"
+          if dn.is_file():
+              shutil.copyfile(dn, dest / "actual-dn-summary.json")
+          summary = dest / "receipt.json"
+          if summary.is_file():
+              obj = json.loads(summary.read_text())
+              print(json.dumps({"source_commit": obj["source_commit"], "phase": obj["phase"],
+                                "accepted_prefixes": obj["accepted"],
+                                "receipt_sha256": hashlib.sha256(summary.read_bytes()).hexdigest()}))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-slow36-g012-pair-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/slow36-cubic-bvp-fields
+          retention-days: 3
+          if-no-files-found: warn
+          compression-level: 1

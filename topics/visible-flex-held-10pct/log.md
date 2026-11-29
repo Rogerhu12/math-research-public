@@ -562,3 +562,11 @@ root另自读main的G001只读job141445858871，前5锚全24a/p/scale/全部原�
 [完整字面续接](notes/2026-11-29-f9f458c8-q20-post60-exact-resume.md)发布：旧full40步末3.2978235210784488e−9，原M24/2×32/全部H及145×48场、物理点和mean不变；首原F/J残差逐位一致才允许新64步。原factory把maxIterations/路径摊入parameters，独立审查发现的误拒已在发布前修正；只允许6非科学字段并列出全差，其余参数逐项相等。失败不重做mode-powers，4×16仍执行。
 
 上次原生G012结论发布job141447316537真实pull53e1033669b2818eae336d06c52c08f55fe84287→pushe486c6efa896271bca9478fbce5b0995adc5c217，双README未变；H记录已付。
+
+## 2026-11-29 18:31 UTC — 两严格G锚继续原完整场；实际并发拒绝已rebase成功
+
+[双严格全场继续](notes/2026-11-29-f9f458c8-native-g012-paid-pair.md)从实际G=.001/.012起首新.014，完整原t坐标/73态/24p割线，两真实source/input/quintic/raw与原accepted_gauge都核，不重做旧M24锚；原全部验收和真DN/fixed链不变。
+
+q20第1publisher job141448160238在真实rebase成功后遇main原子ref并发变化的remote rejected cannot lock ref，未冒推成功；根立即重试该失败job，attempt2/job141448609903真pull7146d778f058e1e0d785b011bf0d4899b341b990→push8ef5da26d654fe293233a894b27b5c7eadb92567，双README未变。发布器现增加只识别该精确main双40sha CAS冲突后循环真实rebase，仍非force。
+
+q20科学run46295604065的旧返回只读141448755985真通过，根自读：上轮full40首norm3.5173007088626537e−6，末3.2978235210784488e−9；保存的前20末2.5061752e−8在上次几何warm入口被扰动，解释本轮字面直接续接的必要。新continue141448807610已启，尚未读取首norm或新接受。
