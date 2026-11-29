@@ -405,3 +405,5 @@
 - **R934角权补充（已证明）**：[同一固定材料上两真实圈的角依赖能量测试](results/R934-angularly-varying-energy-tests-on-the-two-marked-circles.md)。径向Haar自动通过与其适用范围明确；真边界DN力给非均匀端标签的一阶改进、测试上界仅二阶变化，仍仅必要条件。
 
 - **R936（已证明）**：[同一标记Enneper首桥的有界曲率子午转向](results/R936-a-bounded-curvature-meridian-turn-on-the-matched-Enneper-connector.md)。指定低轴角带内整段圆整，在全调平子带得子午曲率<8.1；独立紧支长度根保同一E=1和完整硬口二jet。横向两Gram、另一主曲率及全壳reach仍须解。
+
+- **R935选材补充（已证明）**：[指定面积密度下共同角向度量的圆盘交判据](results/R935-fixed-area-angular-disk-selection.md)。两广义特征值的允许区等价于上半平面欧氏圆盘交；严格裕量给保硬端的全径光滑选择，有限插值后须再测完整实际世界。选定后只冻结一次用于后续真正同g修形。
