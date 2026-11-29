@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [整 JN 原 C76、七整域与 C29 核心长度174](results/R150-appendix-unit211-W-b0-f-zero-JN-original-C76-cover-seven-fields-and-C29-length-174.md)：唯一首派普通九原/φ/真实分母已返范围；七因子保重数成为单位，剩29次核心由原H唯一σ降至≤174。最后域未返尾冻结，不宣空。
+
 - [整 f0/µ0 的八原六权首次输入](notes/2026-11-29-unit211-W-b0-f-zero-mu-zero-eight-original-six-weight-complete-fibers-8542-input.md)：完整真 N1/P-jet/三均值、完整 NV 与二三矩在同一点恢复，六同 k 原组合和终端八原普通回返；首次运行前登记。
 
 - [整 JN 曲线的准确四元原商与固定 e 的十二长度上界](results/R150-appendix-unit211-W-b0-f-zero-JN-curve-four-generator-original-model-and-twelve-length-fibers.md)：两条原首一二次付自由四环境，全部重数和原单位局部化给每纤维≤12；全 e 图的未知极点保留。

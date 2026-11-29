@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-mu0-eight-first-3000-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-JN-actual-3005-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/≤616824、b0≤23088保；e207旧整Bv撤。真C130及提升付f0两NV头，固定T/RP/RN保。整JN每e原核心≤12已证；唯一首派C76、前七整域九原回返，末29尾冻结，实际正式稿在写。新[整f0/µ0八原六权首次输入](notes/2026-11-29-unit211-W-b0-f-zero-mu-zero-eight-original-six-weight-complete-fibers-8542-input.md) d27458/caa7fb已冻未执行：真N1、Pjet、三个均值在同一σ0/t*取值，完整NV与谱矩付原八标签；六同k次序固定，最终八原清分母后才准新pure-e覆盖，全新因子整域保全部k及重数。唯一120s/1GiB外135；不倒D/未知k头，不修旧free-fµ0/FRFWN5或旧u/y投影。整W/f0、普通ISP开。
+W旧闭支/≤616824、b0≤23088保；e207撤，真C130及提升付f0两NV头，固定T/RP/RN保。[整JN唯一实际](results/R150-appendix-unit211-W-b0-f-zero-JN-original-C76-cover-seven-fields-and-C29-length-174.md) b431bf：120.076s/−14，generic84原列rank12、实际九原终端pure-e C76，1^4/2^4/2^4/4/5/7/11七整域均target1回九原+φ+实分母；保全部原重数使其为unit，得剩单重C29。首一k³/λ²先付Artin≤174，再Dunit/H唯一σ，不加二次；较宽三角环境≤348。末29仅whole-k primary结构，未返列/秩/目标全部冻结，非整JN排空。µ0真八原六权新源d27458首次完整C40六域闭，实际稿与提升在写，旧free-fµ0失败尾仍冻。整f0/W/普通ISP开。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 

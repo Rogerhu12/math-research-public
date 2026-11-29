@@ -1,0 +1,398 @@
+{
+  "schema": "isp-8542-small-execution-metadata-v1",
+  "session": "Astra-ISP-8542378f-20261127",
+  "result": "Fp1009 true W/b0/f0/JN necessary C29 and explicit physical core length at most 174; not emptiness",
+  "source": {
+    "canonicalBasename": "2026-11-29-unit211-W-b0-f-zero-entire-JN-curve-new-N1-NV-twelve-environment-original-fields-8542.py",
+    "driverBasename": "W-JN-first-2990.py",
+    "gitBlob": "b431bf9ed34b21d158b898f283c78fd2654151ea",
+    "bytes": 37221,
+    "sha256": "27e11ed38af72cc986828fa36485258acabb8704e11cf96b894609aeb4c8b54d",
+    "commit": "434b8ac6e00355f2bbf70e228533a69711173270"
+  },
+  "input": {
+    "basename": "2026-11-29-unit211-W-b0-f-zero-entire-JN-curve-new-N1-NV-twelve-environment-original-fields-8542-input.md",
+    "gitBlob": "9b0de24892d5d88d8cb3a3a8bb36a0163539af3c",
+    "bytes": 16091,
+    "sha256": "f8d3e4beaaa05c2a757c9451d571a810ad491b7a0cdd0bb4be334ddd76075aaa"
+  },
+  "execution": {
+    "kind": "local Linux terminal Python",
+    "actionsRun": null,
+    "sourceInvocations": 1,
+    "startedUTC": "2026-11-29T05:22:54.808363+00:00",
+    "finishedUTC": "2026-11-29T05:24:54.884518+00:00",
+    "elapsedSeconds": 120.0760229209991,
+    "sourceExitCode": -14,
+    "sourceAbsoluteSeconds": 120,
+    "sourceMemoryBytes": 1073741824,
+    "outerSeconds": 135,
+    "outerTimeout": false,
+    "maxChildRSSKiB": 73128,
+    "pythonVersion": "3.12.14",
+    "pythonFlintVersion": "0.9.0",
+    "readCommit": "434b8ac6e00355f2bbf70e228533a69711173270",
+    "rulesGitBlobsRead": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    },
+    "thisDriverPerformsNoPull": true
+  },
+  "observedOutput": {
+    "stdoutBytes": 71532,
+    "stdoutSHA256": "1396855df9a738b3815bc0822590f91bf71efa2ea66a82b06f55e42449d51756",
+    "completeMathematicalRecords": 27,
+    "stderrBytes": 0,
+    "unparsedStdoutCount": 0,
+    "fullReceiptObserved": {
+      "bytes": 119359,
+      "sha256": "e7e3958241994523d8f4c5ea51ee7b66e76e21fcefecee5c6d36f0ffc1d87779"
+    },
+    "fullReceiptNotRepublished": true,
+    "coefficientsAndRecomputableRawJSONNotIncluded": true
+  },
+  "originalDefinitions": {
+    "rawNames": [
+      "true_dual_E1",
+      "true_EB_even",
+      "true_EB_odd",
+      "raw_q2",
+      "raw_centered_E2",
+      "raw_same_sigma_H",
+      "raw_complete_NV",
+      "raw_complete_N1",
+      "FN_branch_equivalent_to_JN"
+    ],
+    "seedNames": [
+      "new_RN_quartic",
+      "complete_NV",
+      "same_sigma_H",
+      "raw_q2",
+      "true_dual_E1",
+      "true_EB_even",
+      "true_EB_odd"
+    ],
+    "trueDualE1TwoCrosses": true,
+    "completeNVBothF2Terms": true,
+    "fixedTPlusFourLambdaLPKept": true,
+    "allRawActualNumeratorDenominatorIdentitiesReturned": true,
+    "seconds": 0.5780536660022335
+  },
+  "generic": {
+    "dimension": 12,
+    "columns": 84,
+    "rank": 12,
+    "target": "one",
+    "columnsOrdinaryReturned": true,
+    "allNineOriginalTerminalReturned": true,
+    "allActualDenominatorsReturned": true,
+    "columnsSeconds": 57.41877114799718,
+    "terminalSeconds": 61.73859599899879,
+    "pureEDenominator": {
+      "bytes": 1731,
+      "degrees_e_k_lambda_sigma": [
+        121,
+        0,
+        0,
+        0
+      ],
+      "sha256": "45ef39a3fc4662fa4ebdc89c6201bfb59f00a737824cd674a89867e0a783d69b",
+      "terms": 101,
+      "totalDegree": 121,
+      "zero": false
+    },
+    "paidGcdLayers": [
+      {
+        "atom": "e",
+        "gcdLayers": 21
+      },
+      {
+        "atom": "u",
+        "gcdLayers": 2
+      },
+      {
+        "atom": "s",
+        "gcdLayers": 22
+      }
+    ],
+    "paidMultiplier": {
+      "bytes": 422,
+      "degrees_e_k_lambda_sigma": [
+        45,
+        0,
+        0,
+        0
+      ],
+      "sha256": "b8d80604478d145c127412366733a90fb53d4b0c0d20c972d16cc480f49afd3e",
+      "terms": 25,
+      "totalDegree": 45,
+      "zero": false
+    },
+    "cover": {
+      "bytes": 299,
+      "degree": 76,
+      "sha256": "e5b8ff9b8c79f4cd0324798e413bd1565bc9e52853b6462d268de5da85a1aee5",
+      "terms": 77
+    },
+    "factorProductReturned": true,
+    "factorizationSeconds": 61.74009200200089
+  },
+  "factors": [
+    {
+      "index": 0,
+      "degree": 1,
+      "multiplicity": 4,
+      "parameterBytes": 7,
+      "parameterSHA256": "ee13da37f47b7a742a450be32869be5126f622fb7416eb77f032809779fcddfb",
+      "status": "complete_original_unit_return",
+      "goodKDegree": 2,
+      "paidPrimaryLayers": [
+        {
+          "atom": "M",
+          "gcdLayers": 1
+        }
+      ],
+      "dimensionOverField": 8,
+      "dimensionOverFp": 8,
+      "columns": 56,
+      "rank": 8,
+      "fixedTarget": "one",
+      "ordinaryNinePhiDenSeconds": 62.88304679700377,
+      "ordinaryTargetSHA256": "33f3ba18b1759e2efd88c80956c0308dba27ed493581afce5c721a012d3fd829",
+      "phiMultiplierSHA256": "523aaf3f30c1d457125598ffe925bd8f6b2e82601ba53758a7536174c3b460b1",
+      "actualDenominatorTargetSHA256": "2d5960d2c380559c2794788e0e029d82e52d69e62541397e92fb9ebb987cb6c9"
+    },
+    {
+      "index": 1,
+      "degree": 2,
+      "multiplicity": 4,
+      "parameterBytes": 11,
+      "parameterSHA256": "a5901ed26b22556a9174c0d7ef0edfa456f9a46c493e31f4e525f156b8edf6fd",
+      "status": "complete_original_unit_return",
+      "goodKDegree": 2,
+      "paidPrimaryLayers": [
+        {
+          "atom": "M",
+          "gcdLayers": 1
+        }
+      ],
+      "dimensionOverField": 8,
+      "dimensionOverFp": 16,
+      "columns": 56,
+      "rank": 8,
+      "fixedTarget": "one",
+      "ordinaryNinePhiDenSeconds": 65.30097895400104,
+      "ordinaryTargetSHA256": "a5f7417aeb630f243bcb5a3dd149fff8e2b51b200fed733552804f341a05db3a",
+      "phiMultiplierSHA256": "bac12402874a7674fe4c0dfad5db32fa881ed4a9cdaccab469b49d93ea1c35db",
+      "actualDenominatorTargetSHA256": "9aac743dba1b63af0e7b2aa137f0218111089c4d6613f3744c57635fc7158bbc"
+    },
+    {
+      "index": 2,
+      "degree": 2,
+      "multiplicity": 4,
+      "parameterBytes": 11,
+      "parameterSHA256": "e916293d1bbc6c2f5e99ef5f6bff95851b40e1357f206e6207b9d688d54cae9d",
+      "status": "complete_original_unit_return",
+      "goodKDegree": 2,
+      "paidPrimaryLayers": [
+        {
+          "atom": "Ast",
+          "gcdLayers": 1
+        }
+      ],
+      "dimensionOverField": 8,
+      "dimensionOverFp": 16,
+      "columns": 56,
+      "rank": 8,
+      "fixedTarget": "one",
+      "ordinaryNinePhiDenSeconds": 67.44617236500198,
+      "ordinaryTargetSHA256": "f101f418309ab67f9d2e3924ee281242b93d07c93d0b242339d628592da0e789",
+      "phiMultiplierSHA256": "51517535acb55c74b1061e8d4ab80eec2ca7c28f196d2222f11d934d6e7417eb",
+      "actualDenominatorTargetSHA256": "e642b330fec2559bd4c8bdc1b4fefc7eae5af696768d89d94a55dc5c616320c6"
+    },
+    {
+      "index": 3,
+      "degree": 4,
+      "multiplicity": 1,
+      "parameterBytes": 18,
+      "parameterSHA256": "9c3e2069b5bbd896853869a7882a6fab39aff6acadef5086e3bf239bcf16b456",
+      "status": "complete_original_unit_return",
+      "goodKDegree": 3,
+      "paidPrimaryLayers": [],
+      "dimensionOverField": 12,
+      "dimensionOverFp": 48,
+      "columns": 84,
+      "rank": 12,
+      "fixedTarget": "one",
+      "ordinaryNinePhiDenSeconds": 76.78423087199917,
+      "ordinaryTargetSHA256": "abd0e8a877dc43b46efc3ffe1f766f0718d5904c98133997b9932fe3b4e46c9c",
+      "phiMultiplierSHA256": "f2af2db752bdf196d92bc468cab9cd10ba07637c0bf00dca92e7d48af2f0fd34",
+      "actualDenominatorTargetSHA256": "0a6614cab7069266b97c8035c662b1abeb6c6112622f6b2bb477413ca0b9c992"
+    },
+    {
+      "index": 4,
+      "degree": 5,
+      "multiplicity": 1,
+      "parameterBytes": 22,
+      "parameterSHA256": "0e6450aacf05e54323b2256eeee1198c81816805ce7d82d746e820ac3a93698e",
+      "status": "complete_original_unit_return",
+      "goodKDegree": 3,
+      "paidPrimaryLayers": [],
+      "dimensionOverField": 12,
+      "dimensionOverFp": 60,
+      "columns": 84,
+      "rank": 12,
+      "fixedTarget": "one",
+      "ordinaryNinePhiDenSeconds": 88.82017507799901,
+      "ordinaryTargetSHA256": "6587cebb91e810a491d6f9b88403e73a6ae06b09a374c6c61da9ec9a0866e27b",
+      "phiMultiplierSHA256": "8fd86271617de90a105d09c7034591f799fd2ff0eae1e10a74d1662ce632f171",
+      "actualDenominatorTargetSHA256": "dad72a31b0d02c1f11882ac88ddcbd6ece1c8113a3efbe2b818f9b52d1135d9a"
+    },
+    {
+      "index": 5,
+      "degree": 7,
+      "multiplicity": 1,
+      "parameterBytes": 30,
+      "parameterSHA256": "64d16fc14e307569482ac5a70c5ff2e615019de0ffc603a76fa37735ebe952e8",
+      "status": "complete_original_unit_return",
+      "goodKDegree": 3,
+      "paidPrimaryLayers": [],
+      "dimensionOverField": 12,
+      "dimensionOverFp": 84,
+      "columns": 84,
+      "rank": 12,
+      "fixedTarget": "one",
+      "ordinaryNinePhiDenSeconds": 99.38861163699767,
+      "ordinaryTargetSHA256": "e67a14e04261bd3a7738a8fa12682b54cd68ce03d2103f1eb9bb385a8a4dba9e",
+      "phiMultiplierSHA256": "c8500bcc7b124b5d98e2dc1dd1200ae8b7d46e9c2750796f92c58c1492758da0",
+      "actualDenominatorTargetSHA256": "5945dcb7f6588e3ed96b9766c8981bdcbffb5d8c85d7ea77953a8cd5cad3e962"
+    },
+    {
+      "index": 6,
+      "degree": 11,
+      "multiplicity": 1,
+      "parameterBytes": 44,
+      "parameterSHA256": "500805391379ae75bc527d4f3517df18d7bb2d8af2a6d34ac705a663370c6a44",
+      "status": "complete_original_unit_return",
+      "goodKDegree": 3,
+      "paidPrimaryLayers": [],
+      "dimensionOverField": 12,
+      "dimensionOverFp": 132,
+      "columns": 84,
+      "rank": 12,
+      "fixedTarget": "one",
+      "ordinaryNinePhiDenSeconds": 112.08202665299905,
+      "ordinaryTargetSHA256": "be5808af156571557073019b81a92bb628759a85a5a75292e33207366b8e71c9",
+      "phiMultiplierSHA256": "cc2c595fa80029ef66932f61fadfa32c717f81c8b6a7db556decc8c19a1626de",
+      "actualDenominatorTargetSHA256": "8a67f7b49ed6643263d56148c3f13a1e9a6d0d61c9d04c3e2bbdde005d79a23d"
+    },
+    {
+      "index": 7,
+      "degree": 29,
+      "multiplicity": 1,
+      "parameterBytes": 116,
+      "parameterSHA256": "3dd3a051444d18273cff43b7840a6e34902457eae9194fc4c76ce8dd28af3c61",
+      "status": "uncompleted_frozen",
+      "goodKDegree": 3,
+      "paidPrimaryLayers": [],
+      "lastCompleteStage": "whole_k_primary_structure",
+      "lastCompleteSeconds": 112.18501878499956,
+      "noColumnsRankTargetOrTerminal": true
+    }
+  ],
+  "completedFieldIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "uncompletedFrozenFieldIndices": [
+    7
+  ],
+  "absentFieldIndices": [],
+  "noProgramFinalOutcomeRecord": true,
+  "lastCompleteCheckpoint": {
+    "stage": "JN_complete_e_field_whole_k_primary_structure",
+    "fieldIndex": 7,
+    "fieldDegree": 29,
+    "seconds": 112.18501878499956,
+    "statistics": {
+      "columnReturns": 588,
+      "gaussianCoordinateReturns": 6384,
+      "targetCoordinateReturns": 84,
+      "genericOriginalReturns": 1,
+      "genericActualDenominatorReturns": 1,
+      "fieldOriginalReturns": 7,
+      "fieldPhiLiftReturns": 7,
+      "fieldActualDenominatorReturns": 7,
+      "paidPrimaryDivisionReturns": 3,
+      "paidPrimaryPowerReturns": 8,
+      "supportDAGReturns": 144,
+      "monicRawBridges": 16,
+      "monicOrdinaryDivisionReturns": 1828
+    },
+    "statisticsOnlyThroughThisCheckpoint": true
+  },
+  "proofConsequences": {
+    "fieldUnitIdentities": "(I,phi_i)=1 for i=0..6 on the declared true original support",
+    "allOriginalFactorMultiplicitiesKept": true,
+    "remainingFactorIndex": 7,
+    "remainingFactorDegree": 29,
+    "remainingFactorMultiplicity": 1,
+    "remainingFactorProfile": {
+      "bytes": 116,
+      "degree": 29,
+      "sha256": "3dd3a051444d18273cff43b7840a6e34902457eae9194fc4c76ce8dd28af3c61",
+      "terms": 30
+    },
+    "remainingFactorBelongsToOriginalIdeal": true,
+    "coreCoordinates": [
+      "e",
+      "k",
+      "lambda",
+      "sigma"
+    ],
+    "coreLengthBound": 174,
+    "argument": "Seven factors are units in R/I with original powers retained, so the returned C76 yields C29. Monic k^3 and lambda^2 first give an Artin algebra of length at most 29*3*2=174; localize the already paid D, then H=K3-2mD*sigma uniquely recovers sigma. Further quotients and Artin localizations do not increase length. The wider three-monic environment has length at most 348.",
+    "notAnExecutedFinalFieldMatrixClaim": true,
+    "rhoAndOriginalScaleNotCounted": true,
+    "triangularEnvironmentLengthBound": 348
+  },
+  "frozenBoundary": {
+    "noRerun": true,
+    "noAdditionalFieldExecution": true,
+    "noReordering": true,
+    "noBudgetIncrease": true,
+    "noReplacementAlgorithmForSameTarget": true,
+    "lastFieldNoRankOrTargetClaim": true
+  },
+  "scope": {
+    "characteristic": 1009,
+    "wholeJNZeroExcluded": false,
+    "wholeFzeroExcluded": false,
+    "wholeWExcluded": false,
+    "characteristicZeroExclusionClaim": false,
+    "ordinaryISPClaim": false,
+    "muUnitUsed": false,
+    "unknownPureENormUnitUsed": false
+  },
+  "completedFieldReturnCommon": {
+    "ordinaryNineOriginals": true,
+    "ordinaryPhiLift": true,
+    "actualDenominators": true,
+    "allOriginalMultiplicityKept": true,
+    "originalWeightResiduePower": 3,
+    "geometricSupportPower": 0,
+    "nonzeroOriginalMultiplierIndices": [
+      0,
+      1,
+      2,
+      3,
+      8
+    ],
+    "wholeKRootsKeptOrOriginalPositivePowerReturned": true
+  }
+}
