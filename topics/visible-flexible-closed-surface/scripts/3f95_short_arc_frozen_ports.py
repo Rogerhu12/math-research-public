@@ -24,6 +24,8 @@ def actual(base,manifest,data,packet,rotation,donor,options):
             if p.payload_sha!=donor:raise ValueError("Different archived complete donor")
             return base.reg.registered(p,rotation)
         cut=float(f["incoming"])
+        representation=str(f["representation"]) if "representation" in f else None
+        d=tuple(map(float,f["physical"]));rep_source=str(f["source_sha"])
         src=str(f["incoming_source"])
         endpoint=str(f["receiver_endpoint_sha"]);report=str(f["receiver_endpoint_report_sha"])
     if src!=base.arc.hashfile(HERE/"3f95_short_arc_incoming_cut.py"):
@@ -38,4 +40,10 @@ def actual(base,manifest,data,packet,rotation,donor,options):
         common=module("3f95_short_r349_common_receiver")
         common.install(family.original,data,options.endpoint_report,options.endpoint_cache,
                        options.parent_cache,options.parent_report)
-    return family.at(cut,rotation)
+    prepared=family.at(cut,rotation)
+    if representation is None:return prepared
+    component=HERE/"3f95_short_arc_native_homotopy.py"
+    native=module(component.stem)
+    if representation!=native.DEFINITION or base.arc.hashfile(component)!=rep_source:
+        raise ValueError("Different true native interior field definition")
+    return native.NativeSegment(prepared,d).at(1.)
