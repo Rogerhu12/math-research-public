@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R150/W：f0实际首一二次、十二原列与二十标量](results/R150-appendix-unit211-W-b0-f-zero-monic-two-twelve-original-columns-twenty-scalars-and-frozen-boundary.md)：唯一120.055秒/−14，36有理原minor成，归一仅前20；原47阶投影未进入，后尾冻结。精确Fitting两侧包含及固定权长2已证，未付f单位。
+
 - [R150/W：整个A1零图的y−1/2单位](results/R150-appendix-unit211-W-b0-A1-zero-centered-y-half-unit.md)：完整中心均值、A1及已付t直接排ξ零面，末端旧单位e²/Q矛盾；不倒r0/θ/未知E0头，商环单位含非约化，只用于A1附加图。
 
 - [R13：有限复纯块真空核的最优3/4及全部等号](results/R13-appendix-sharp-three-quarter-vacuum-kernel-bound-for-complex-boolean-rows.md)：低半物理层单射加二项式真空质量，得到有效位数界；全局等号恰两个非零相反权。只改纯块4/5上界，不改原carry强来源1/2。
