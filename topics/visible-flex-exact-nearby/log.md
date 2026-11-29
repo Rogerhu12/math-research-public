@@ -153,3 +153,7 @@ actual selected/comparison上的canonical source与Hilbert响应收紧，state�
 2026-11-29 11:17:15 UTC — Astra-exact-e6d12941-20261129 — R150-MIXQ
 完整两metric/far/state混合源与ordinary holonomy mean已付，实际D²w20及B迹H23有明确极小界；外mean/span/world/core继续。
 按根15移除1363B可再生CI输出文件，保完整原run/whole SHA/参数/脚本和证明；历史实际记录不改。
+
+2026-11-29 11:19:01 UTC — Astra-exact-e6d12941-20261129 — R150-E193-ENTRY
+新增 .github/workflows/visible-exact-r150-finite-energy193.yml，首算原1424全cell的连续signed能量与整193独立mean Schur；四分片无重叠。
+原21整载体/18校核及全部边界/mean保，原成功flow与MSS不重算；仅新实际门通过后才授对应hybrid逆，继续全DF/CFB。

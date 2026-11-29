@@ -169,3 +169,5 @@ TRC/HFI新输入给旋转领圈、signed零/全period重建、最高复谐波第
 R150-STATE：本次索引压缩只缩重复说明；完整原件在上方，不撤任一已成或未付义务。
 
 R150-MIXQ支付同tail完整mixed canonical C1794<2^-25532000，ordinary全mean三jet实际投影保；D²w20<2^-8754000、真B迹H23<2^-8754440（L²×A0）。独立外mean/span/物理腰/world、same-state core迹与整体增广迭代仍待，不能把ordinary holonomy mean当所有mean。
+
+R150-E193-ENTRY已首发完整1424格四shard的真实signed二次型；非均值完整主子块与保原独立mean的九个global profile分别验。只消费原TF WVC hybrid的同A，完整全域positive才授相应low193逆，不授全DF或CFB。等待真实终态期间继续ASQ和core边界闭合。

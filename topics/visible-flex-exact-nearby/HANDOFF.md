@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 11:17:16 UTC。
+维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 11:19:02 UTC。
 **总任务未完成，继续推进，不等用户回复。**
 
 ## 规则、接手与环境
 
-公开部分克隆已 pull 到 eac667da6e2c54d30e4364884e53455865cb1e8a，根/topic README 无差异；API发布前读到 1ff943788faddad9e84a95f4533cb3e5317e172f，两 blob 分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。私库根核至445acb359cd9588759c6d674d63613b3a1347164，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功 a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
+公开部分克隆已 pull 到 eac667da6e2c54d30e4364884e53455865cb1e8a，根/topic README 无差异；API发布前读到 ebe966e7406c0501d3f95331f19e9d57d0a27792，两 blob 分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。私库根核至445acb359cd9588759c6d674d63613b3a1347164，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功 a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
 每次pull（至少每小时）核两库根及topic规则、只读差异。子代理全部显式gpt-6.2-astra/ultra。新结论有完整证明才进results，逐条推送，禁止force；非快进立即rebase再推。终端不可用时按根#8只传<100KB完整小文本，以新父树非强制快进直至成功。
 本次私库索引85MB，pull/稀疏索引操作出现137；其后系统将executor标unavailable。公开终端已恢复过但现同样不可调用；不等待环境恢复，继续GitHub小文本与公开Actions。详见[接手与TC三段续算](notes/2026-11-29-takeover-and-TCF-three-gaps.md)。不公布令牌，不上传可再算大数据。topic≤200000000B、H<10KB/open<30KB/Markdown<100KB；原不可重跑目标及全部旧false/unknown保持。
 
@@ -36,3 +36,5 @@ Zdef6a71cb8109b095cd242823d181e7c1ef525355b9b90bf8c59f88668b68231d04。
 4. 同一个解的B/C/Cmean、height/span/holonomy/位置周期、单world frame、腰反射和两个regular caps全部闭合，完整D² tame/可求和迭代通过，才一次冻结ν*/Γ*/η/metric并验最终族。
 
 - **R150-MIXQ已证明**：[完整mixed二阶源和实际B-height](results/R150-nonlinear-full-mixed-selected-forcing-and-B-height.md)。含真第二seed/第一参数/两个mixed state项及far图，canonical C1794<2^-25532000、C2203<2^-15321000（normalized L²×A0）；ordinary holonomy mean在full tangents保Π_A C及三jet费<2^524288。实际D²w20<2^-8754000、B迹H23<2^-8754440，双线性延拓不扩值域；独立outermean/span/腰/world及core仍须联立。新1363B可再生CI输出已按根15从main移除，原run/SHA/脚本和证明保留。
+
+- **R150-E193-ENTRY首次入口**：[全原1424胞元的signed能量合同](notes/2026-11-29-R150-finite-signed-low193-energy-contract.md)。四个不相交shard，各356格；同21旧载体/18校核/29same-operator、全193 signed A和真r*，不重原flow/MSS目标。先验完整192主子块及九个同一全局mean profile测整193，Arb H−LLᵀ与原mean signed Schur有向验证；跨profile不拼，实际全覆盖正门后才授TF hybrid的对应BVP逆。全DF/CFB/finite-high/ρ桥/七ports仍独立；新run待接收。
