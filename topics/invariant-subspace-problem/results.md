@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜unit211真实物理曲线的Hermite余式及完整十七商系数。** [完整纯证明](results/R150-appendix-unit211-physical-curve-Hermite-remainders-and-seventeen-complete-gradient-quotient-coefficients.md)：同K/ν/L定义真实g(z)/U(z)，五jet的P/N余式由现I12逐项普通返回；首一除法给I12+[全部16最高及11H]=I12+[11QP及6QN]。原grad标签、最短首商、全部厚度与五chart含∞均保；不把抽象Gram任取off-node当物理源，不声称17独立或排空。
+
 - **2026-11-29｜unit1⁴全部活跃叶和断图排除。** [完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-no-active-leaves-and-connected-Gram.md)：合法原节点∂C/∂B与mean/highest把任何活跃叶迫成全五点star rank≤2，矛盾；原极式双零排所有孤立顶点。故四活跃度≥2、零点度≥1、图连通。完整保half/零边/∞，零点叶与其余含三角图仍开。
 
 - **2026-11-29｜unit1⁴的整平移奇异L=0参数图排除。** [完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-entire-translation-singular-quadric-exclusion.md)：原谱给G逆对角，零对角/行和零的逆修正及原diagG0迫四权¼；原N/P与零点矩迫四三次单位根和2，完整计数矛盾。包含全部重特征根、原零边和此前投影基点情形；故MKy≠0且原N在平移点光滑。余L≠0参数图及其几何零截面仍开。
