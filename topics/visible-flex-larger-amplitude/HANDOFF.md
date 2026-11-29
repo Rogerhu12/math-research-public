@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29 04:21:18 UTC因02:30终端实际断连/恢复超时按§8从真实main `0dcef04c931b04cd0a4b2c0603e511ad4fc68fcb`整合，双README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变。最后真实终端pull为02:28:25至af8b935af5e166ce95ab54c706b2831740cf0173，末CLI推40070c25454cca26c372b4b88edb95a640784f21。2026-11-29 04:07:27 UTC实际重试终端仍返No usable execution environment，未执行pull。API读取不冒pull；每小时实际同步义务保留、终端可用即恢复。新README仅阅差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-29 04:24:17 UTC因02:30终端实际断连/恢复超时按§8从真实main `c1243015270424fd2ec55c2e8f129cf969174730`整合，双README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变。最后真实终端pull为02:28:25至af8b935af5e166ce95ab54c706b2831740cf0173，末CLI推40070c25454cca26c372b4b88edb95a640784f21。2026-11-29 04:07:27 UTC实际重试终端仍返No usable execution environment，未执行pull。API读取不冒pull；每小时实际同步义务保留、终端可用即恢复。新README仅阅差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -24,6 +24,8 @@ R865两真实出口的跨角×径向材料长<2.89而末弦>2.92，排R862此输
 R866旧袖误差实体下限>9.8e−8/a²；新实际F=X(r,ψ+ξ)同ODE共同材料付四全袖三Gram精确、全II<6.05/横κ<5.727。中央.881/新真实两端/宏观保，中央Gram/整reach/新rim全E3仍欠。
 
 R867在旧R863四全袖另付真实全II<6.40和全相±.1422同Λ16 n·X>.003。中央连续Gram/II/flow仍欠；不消旧袖实体误差，精确新场用R866。
+
+R868新真径区[.990499,2.009501]全核/四精确袖全±.1422同Λ16 n·X>.0064、全II<6.05。中央真二次起钟/其余像C³时四新r_* rim唯一非C³，实际嵌入下全E3不等形；中央Gram/II/flow和精化欠。
 
 ## 真实终态与原责任
 
