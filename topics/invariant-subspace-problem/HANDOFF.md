@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** e4e35c6b9a6f9289ba983109318ed59959c848f0（2026-11-29T04:03:41.664153+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** 8f10a1f3c4cfef650ceff30b083e0add82933825（2026-11-29T04:10:13.737251+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE状态按用户授权已更新并复核；私有核验回执保留在私有工作范围。
 - **执行环境：** 本地终端git可用，所有数学不重跑。03:25 UTC完整metadata核题148148694B/11684blobs，无MD≥100KB或单件>5MB；[小回执](notes/2026-11-29-topic-metadata-size-0325-8542.json)。旧私库克隆Git缓存已清，工作文件保留，当前私库部分克隆独立正常。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-critical-degree-2870-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-beta-g0-pure-2875-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -38,7 +38,7 @@
 - **一般ell=0全闭，全局付ell。** 全三头/1146覆盖及全部余域源保总证归档，不加W/Q边界，不重放。
 - **旧D≠0图T0=0全闭，仅该图付T0。** 完整QQ4原48×35返1/旧源保档；一般头仍2u⁴Q(Q−1)³M²ell·T0(J−Q)，不传h=k。
 - **h=k错链撤回，整Δ0/ellhalf闭。** 权像维数≤1/8184保。新[完整NV–Loww91及Δ余图恢复](results/R150-appendix-unit211-hk-complete-NV-Loww-original-norm-91-and-Delta-open-two-source-quotient.md)abd714唯一8.428479614秒/0，P(72,19,9)/总91原两源返；AΔ[t]/(NV,L)=AΔ/(P)，t唯一、明列单权纤维≤2且约化，U0另计。权共同分量/原空性开。
-- **Phi错链冻，旧真闭支保。** 旧失败/PΔ/u0/Q+2s²/β长≤7821保。新[Hmix首次边界/整降头闭](results/R150-appendix-unit211-Phi-zero-beta-zero-Hmix-first-execution-boundary-and-whole-quadratic-head-fiber-exclusion.md)：373436唯一120.338632992s/−14；原六seed/ζ³与s=−1/3整Q²、36列/前6个C3列rank6完成，仅3记录。独立adj纸推完整(I7,H,3s+1)=1，非实测八/九终端；泛H无cover、H未付unit。整个未返尾冻，不跳特例重投generic；转g0六纯权新来源。
+- **Phi错链冻，旧真闭支保。** β长≤7821、旧闭支/失败保。373436唯一120.3386s/−14仅3记录，s=−1/3全6维C3秩6经独立纸证付(I7,H,3s+1)=1；泛H及全尾冻。新[g0六纯权普通提升](results/R150-appendix-unit211-Phi-zero-beta-zero-geometric-head-six-weight-values-positive-H-power-and-ordinary-field-lifts.md)：先六条DiNi=ΣAij raw8；同Q若返(WH)^r，用G=dh−Hζ正幂身份消H，终端仅旧W单位。全合末纯s分母才成覆盖，全部QQ常数域原8+φ及重数保；无执行/空性预记。
 
 ### rankH3原ess6
 

@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-critical-degree-2870-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-beta-g0-pure-2875-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -200,7 +200,7 @@ W旧闭支/≤616824、b0≤23088及旧失败保；e207泛C124/整Bv排除撤，
 
 旧firsthead e6d789直接使用错误Rbar。由此而来的H1关闭/首头单位/三生成/旧P6、C6、H42、C5与完整583等原题推论均撤回；旧矩阵本身的精确运算和失败仍保留，不改执行历史，不向新模型转移单位。等单值compact三列也是直接消费者，其后继原结论同样按来源暂挂。旧独立raw Gram链继续逐项分类，不能按日期一并判定。
 
-正确Phi旧闭支/PΔ/u0/Q+2s²/β长≤7821与旧失败保，7884整Hmix/g0六原精确商保。新[Hmix首次实际与降头纸证](results/R150-appendix-unit211-Phi-zero-beta-zero-Hmix-first-execution-boundary-and-whole-quadratic-head-fiber-exclusion.md)：源373436唯一120.338632992s/36920KiB/−14，stdout26382B/SHA970f8e0081d351809daf6b08b32ee534c9a6b11d13a25ace1aac1ccc30025360。1.5874全原C3/C4/ζ³，3.5871 s=−1/3整个Q²，4.1156全36列/六维rank6且前6列正是C3乘法，只有3records；无target/八九原终端/泛cover。独立纸面adj(B)e0/detB+两首一除法+旧W幂及φ提升完整付(I7,H,3s+1)=1，保所有嵌入/幂零；不冒实测已展乘子。一般H曲线及整个源尾冻结，不改算法/增预算/跳已闭特例续generic，H未付全单位。转g=1−hζ=0六个反向齐次纯权式的新原来源。
+正确Phi旧闭支/PΔ/u0/Q+2s²/β长≤7821与旧失败保，373436整Hmix首次120.3386s/−14只返原6seed和s=−1/3全36列/6维C3秩6；独立纸证付(I7,H,3s+1)=1，非实测八九终端。泛H、整源未返尾冻。新[g=1−hζ整零六纯权普通提升](results/R150-appendix-unit211-Phi-zero-beta-zero-geometric-head-six-weight-values-positive-H-power-and-ordinary-field-lifts.md)：原7+g八源，六个反齐次值Ph/Eh/E2h/(N1−2sE1)h/E3h/NVh先付DiNi=ΣAij rawnum，再D*=lcmDi；固定同Q完整gcd若仅WH支持，则(WH)^r六源，G=dh−Hζ有限几何和给D*W^r dh^r原八源普通身份，不倒H或Q多项式。泛型只清最终合并八乘子纯s分母/common/旧W取全C；整QQφ保全部Q根/降头/重数，以原8+φ普通返回。尚未运行/无cover或整空预告；此是新g0输入，不续Hmix或ab032d任何尾。
 
 ### R271：更多有限联合源已成，同W实际费用未成
 
