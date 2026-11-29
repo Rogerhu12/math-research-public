@@ -458,3 +458,7 @@ R797已审发表[保四个准确数据而开真实二阶帽倾角](results/R797-
 ## 2026-11-29 00:54:43 UTC｜R798 necessary whole-circle deformation energy on the actual long meridian
 
 R798已审发表[原长子午全周的真实变形能量门](results/R798-a-whole-circle-deformation-energy-on-the-actual-long-meridian.md)：原硬端与reach输入迫精确实体E_S>1.12、相应sup梯度>.647；1e−6近等距下仍E_S>.82。全部全周/两角弯预算均保，只对这张原材料及原硬边值成立，R802据此放开真实中心位移，未宣称新壳合格。
+
+## 2026-11-29 01:00:44 UTC｜R796 零科学接收失败与根原件精确修复
+
+R796首run46207804268在原R791全ZIP校验后因祖同名续态歧义自然失败，科学0次、无artifact。现只选SHA绑定的根continuation，提前保存运输收据，48绑定中仅接收源SHA改变；全部科学与1800秒参数保持。[失败与修复](notes/2026-11-29-r796-zero-science-original-root-reception-fix.md)已记录，源先发、请求后发。
