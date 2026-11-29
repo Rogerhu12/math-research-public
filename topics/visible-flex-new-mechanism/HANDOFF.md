@@ -5,8 +5,8 @@
 
 ## 同步和规矩
 
-公开最近成功的终端 pull／双 README 检查为 **2026-11-29 22:18:22 UTC / 421c4dc8d4e9bf7bda57a3f53a13ef619688c68a**。
-私库最近实际终端 pull 为 **2026-11-29 22:18:23 UTC / c6ad5bb560edaa727f7386479fda7654920e04da**；QUEUE 本会话进行中。最近真推 3578a3eb94c737e13f82cbc7833261a9d0466cb6 / 2026-11-29 22:18:25 UTC。
+公开最近成功的终端 pull／双 README 检查为 **2026-11-29 22:23:33 UTC / c46d203fd0059e6223718bde53f9d776a26f31ba**。
+私库最近实际终端 pull 为 **2026-11-29 22:23:34 UTC / 7409588b543eae6bfc8765592bdf7bf5e0783049**；QUEUE 本会话进行中。最近真推 3578a3eb94c737e13f82cbc7833261a9d0466cb6 / 2026-11-29 22:18:25 UTC。
 已全文读公开根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、课题d0432faff569c8e9af7ed4809847e12880976c11、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每次真正部分clone/pull逐轮比较三README，有变只读差异立即执行；至少每小时。至今无变。publisher是真CLI，API不冒pull；本地21:56仍无执行环境，不能计成功。每结论真推；NFF立即pull --rebase再推至成功。22:16发布经历两轮，均已核三README。
 
 科学只在公开Actions。整job含upload/post自然完成后唯一FIRST，立即缓存；不重取成功/live日志、不取消、不重付。普通状态≥10分钟。科学JSON的1.0等字面原样保。H<10KB/open<30KB/md<100KB/topic<200MB；大数组留全官档而非读进对话。
