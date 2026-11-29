@@ -1,0 +1,15 @@
+{
+  "source_run": 46221035956,
+  "source_job": 141215557918,
+  "old_log_tail_time": "2026-11-29T03:39:54Z",
+  "official_completed_at": "2026-11-29T03:39:57Z",
+  "metadata_run": 46222348671,
+  "metadata_job": 141219674894,
+  "metadata_head": "d287cf002d98bfb33687686e7e6f39399fadfa4a",
+  "first_full_log_chars": 17768,
+  "error": "ValueError: the pinned original job and natural completion receipt differ",
+  "downloaded_original_bytes": 0,
+  "scientific_evaluations": 0,
+  "artifacts": [],
+  "fix": "Only pin SOURCE.naturally_completed_at to the original official job completed_at; keep every other original identity and every native verification."
+}

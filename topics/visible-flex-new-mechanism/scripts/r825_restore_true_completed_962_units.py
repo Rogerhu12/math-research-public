@@ -12,7 +12,7 @@ import zipfile
 import completed_artifact_prefetch_20261128 as tr
 
 SOURCE = dict(run_id=46221035956,job_id=141215557918,head_sha='e349ea22471b162311115389e959d761791266fc',
-    naturally_completed_at='2026-11-29T03:39:54Z',expected_conclusion='failure',artifact_id=15294495685,
+    naturally_completed_at='2026-11-29T03:39:57Z',expected_conclusion='failure',artifact_id=15294495685,
     artifact_bytes=58895085,artifact_sha256='1b6bbdd2ca9e4fb8046a47689dac0a1d0c92f6e68f2020f46dddc4ea032acbd8')
 IDENTITY='7129cd0f713aafd153524b077c874e0b0ac59d2d62221db4c4cafa802f04a577'
 
