@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜unit211孤立零点的真实六基、八原jet及九系数余模型。** [完整纯证明](results/R150-appendix-unit211-isolated-zero-physical-six-frame-eight-gradient-jets-and-nine-coefficient-model.md)：原u′(Z)补成非退化六基，全部21Gram和固定K来源保留；五P/三N Taylor系数给普通原梯度标签，准确替换17商低8块，完整J=J8+余9系数。全部高jet由固定u5的首一插值决定，保dZ零和∞，未把j自由化或宣称独立/判空。
+
 - **2026-11-29｜unit211真实完整梯度的十二原式加十七商精确模型。** [完整纯证明](results/R150-appendix-unit211-physical-complete-mean-gradient-and-seventeen-Hermite-quotient-ideal.md)：原六mean=(E0,E1,EB,EC,E2)，真dual交叉、零点项和五列confluent左逆全付；在已付基点图，整个先求后拉回的J_full=I12+[QP11]+[QN6]，双向原来源保全部厚度。无第六mean缺口、无自由off-node输入、无新计算或排空预报。
 
 - **2026-11-29｜正时间实际共同幂来源超出原增生逆理想。** [完整纯证明](results/R12-appendix-positive-time-common-power-norm-sources-and-strict-accretive-ideal-separation.md)：非负ℓ²∖ℓ¹行的S(t)由同一R_n∈F在正时间紧窗范数逼近；真实有限头/carry和高频尾测试给精确时间跳跃2||S(t)||。B_a恰norm连续来源，dist(S(t),B_a)=||S(t)||；故充分大n真实全旗P_n,t=R_nS(t)∈F∖B_a，谐和时超出既定B。未构同P平方分子。

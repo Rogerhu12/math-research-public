@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-physical-full-mean-3220-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-physical-zero-eight-jets-3225-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/≤616824、b0≤23088、两NV头/µ0/hatBN单位、HN0真4/44/固定核心≤2保；e207撤，JN C29/≤174及edaf/fea786/38abb4整尾冻。38abb4只返全20列/12标签/X,W及首Ue k94，无整体基/目标/cover/域。新[真实完整梯度理想](results/R150-appendix-unit211-physical-complete-mean-gradient-and-seventeen-Hermite-quotient-ideal.md)：全部六mean与(E0,E1,EB,EC,E2)由真实五列confluent左逆双向普通返回；在已付E00及U0/基点/偶奇图，J_full=I12+[11QP]+[6QN]，梯度先在原坐标求再拉回，保∞/厚度/支撑差实际分母。未证特定商非冗余/非零，不续冻结模。当前从孤立零点原极式双零取P(g)≥6、N(g)≥4的真实额外jet，保u′(Z)及六列物理实现；整个f0/W/ISP开。
+W旧闭支/≤616824、b0≤23088、两NV头/µ0/hatBN单位、HN0真4/44/固定核心≤2保；e207撤，JN C29/≤174及edaf/fea786/38abb4整尾冻。38abb4止首Ue k94，无整体基/目标/cover/域。真实完整六mean与J_full=I12+17商保。新[孤立零点真实六基与八jet](results/R150-appendix-unit211-isolated-zero-physical-six-frame-eight-gradient-jets-and-nine-coefficient-model.md)：原u′(Z)补成长度2A+B+C+2Z的真6基，21Gram及det=−25600(detC6)²保持，j绝不自由。U(Z+x)至少x²给5P/3N未付原Taylor系数，全部有普通梯度标签；h4(Z)单位三角返回原17商低8块，J_full=J8+[S_P≤5]+[S_N≤2]，余9系数。u=I4u+g5u5把全部jet固定为同一常列，保dZ0/∞/厚度/真实支撑分母。未判任何新非冗余/非零或空图，继续原低式组合；整个f0/W/ISP开。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 
