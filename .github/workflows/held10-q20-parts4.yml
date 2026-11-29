@@ -1,0 +1,314 @@
+name: Held10 q20 four-part full nonlinear tail
+
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-q20-parts4.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: held10-f9f458c8-m2-q20-four-part-shooting
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: 10e12c03ac55e2873de423027864c35c001bbde3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-held-10pct
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: held10-mode-two-q20-46270725167-1
+          github-token: ${{ github.token }}
+          run-id: 46270725167
+          path: ${{ runner.temp }}/q20-input
+      - name: Read both rule files and restore the actual worker and its numerical sources
+        run: |
+          set -euo pipefail
+          scripts="$TOPIC/scripts"
+          coupling="$scripts/nonlinear_tail/adaptive_coupled_seed_deliverable"
+          python - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+          scripts = Path(os.environ["TOPIC"])/"scripts"
+          manifests = [scripts/"prefix_recovery_manifest.json", scripts/"smallcut_manifest_patch.json",
+                       scripts/"nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json"]
+          revisions = {row["revision"] for m in manifests for row in json.loads(m.read_text())["files"]}
+          for revision in sorted(revisions | {os.environ["RULES_READ"]}):
+              subprocess.run(["git","fetch","--depth=1","--filter=blob:none","--no-tags","origin",revision], check=True)
+          PY
+          rules="$RUNNER_TEMP/q20-direction-rules"
+          git worktree add --detach --no-checkout "$rules" HEAD
+          git -C "$rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+          git -C "$rules" checkout --detach HEAD
+          git -C "$rules" pull --rebase origin main
+          git -C "$rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          cat "$rules/README.md" "$rules/$TOPIC/README.md" >/dev/null
+          git -C "$rules" rev-parse HEAD >> "$RUNNER_TEMP/q20-direction-rule-heads.txt"
+          node --check "$scripts/resume_f9f458c8_q20_transfer.mjs"
+          python "$scripts/recover_prefix.py" --repo "$GITHUB_WORKSPACE" --dest "$RUNNER_TEMP/q20-recovered" --endpoints
+          python "$coupling/recover_sources.py" --repo "$GITHUB_WORKSPACE" --output "$RUNNER_TEMP/q20-recovered"
+      - name: Construct each intermediate node with the physical RK4 and compare both complete residuals
+        run: |
+          set -euo pipefail
+          node "$TOPIC/scripts/resume_f9f458c8_q20_transfer.mjs" \
+            --source-topic "$RUNNER_TEMP/q20-recovered/bundle/topics/visible-flexible-closed-surface" \
+            --packet "$RUNNER_TEMP/q20-input/q20-actual-coupled/response_0001.json.gz" \
+            --sha256 d79cf52719adf6c1b1873d559f76f19e99c131c96fd34925b128b33878105205 \
+            --outdir "$RUNNER_TEMP/q20-parts4-warm"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: held10-q20-parts4-ready-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/q20-parts4-warm/
+          retention-days: 3
+          if-no-files-found: error
+      - name: Check final public rules
+        if: always()
+        run: |
+          rules="$RUNNER_TEMP/q20-direction-rules"
+          git -C "$rules" pull --rebase origin main
+          git -C "$rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          cat "$rules/README.md" "$rules/$TOPIC/README.md" >/dev/null
+          git -C "$rules" rev-parse HEAD
+  solve:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      TOPIC: topics/visible-flex-held-10pct
+      TARGET: q20
+      RULES_READ: 10e12c03ac55e2873de423027864c35c001bbde3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-held-10pct
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Download the original M24 field and physical response
+        uses: actions/download-artifact@v4
+        with:
+          name: held10-mode-two-q20-46270725167-1
+          github-token: ${{ github.token }}
+          run-id: 46270725167
+          path: ${{ runner.temp }}/mode-two-input
+      - uses: actions/download-artifact@v4
+        with:
+          name: held10-q20-parts4-ready-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/q20-parts4-warm
+      - name: Verify the complete saved checkpoint
+        shell: python
+        run: |
+          import hashlib, json, os, shutil
+          from pathlib import Path
+          temp = Path(os.environ["RUNNER_TEMP"])
+          archive = temp / "mode-two-input"
+          receipt = Path(os.environ["TOPIC"])/"notes/2026-11-29-f9f458c8-mode2-run-46270725167-attempt-1.json"
+          previous = json.loads(receipt.read_text())
+          if (previous["run_id"] != "46270725167" or previous["source_head"] != "8fb218263113aafd21fec99f85b6d254c581e7a1"
+                  or previous["target"] != "q20" or previous["attempt"] != "1"):
+              raise ValueError("Wrong original run receipt")
+          entries = json.loads((archive/"files.json").read_text())
+          if entries != previous["checkpoint_files"]:
+              raise ValueError("Artifact differs from the original execution receipt")
+          for row in entries:
+              path = (archive/row["path"]).resolve()
+              if not path.is_relative_to(archive) or path.stat().st_size != row["size"]:
+                  raise ValueError("Invalid checkpoint entry")
+              with path.open("rb") as stream:
+                  if hashlib.file_digest(stream, "sha256").hexdigest() != row["sha256"]:
+                      raise ValueError("Checkpoint digest differs: " + row["path"])
+          dest = temp/"mode-two-highq"/"fixed-q20-m24"
+          shutil.copytree(archive/"fixed-q20-m24", dest)
+          print("Verified", len(entries), "files from run 46270725167, artifact 15314708756")
+      - name: Restore the published source revisions
+        run: |
+          python -m pip install numpy==2.3.5 scipy==1.17.0
+          python - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+          scripts = Path(os.environ["TOPIC"]) / "scripts"
+          manifests = [scripts / "prefix_recovery_manifest.json",
+                       scripts / "nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json",
+                       scripts / "smallcut_manifest_patch.json"]
+          heads = {r["revision"] for p in manifests for r in json.loads(p.read_text())["files"]}
+          for head in sorted(heads | {os.environ["RULES_READ"]}):
+              subprocess.run(["git", "fetch", "--depth=1", "--filter=blob:none", "--no-tags", "origin", head], check=True)
+          PY
+          rules="$RUNNER_TEMP/mode-two-rules"
+          git worktree add --detach --no-checkout "$rules" HEAD
+          git -C "$rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+          git -C "$rules" checkout --detach HEAD
+          git -C "$rules" pull --rebase origin main
+          git -C "$rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git -C "$rules" rev-parse HEAD >> "$RUNNER_TEMP/mode-two-rule-heads.txt"
+          git diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          python -m py_compile "$TOPIC/scripts/resume_f9f458c8_m2_highq.py"
+      - name: Run the four-part original full-height DN and fixed coupling
+        run: |
+          set -euo pipefail
+          rules="$RUNNER_TEMP/mode-two-rules"
+          setsid --wait timeout --kill-after=30s 328m python -u "$TOPIC/scripts/resume_f9f458c8_m2_highq.py" \
+            --repo "$GITHUB_WORKSPACE" --work "$RUNNER_TEMP/mode-two-highq" --target "$TARGET" \
+            --fixed-checkpoint "$RUNNER_TEMP/mode-two-highq/fixed-q20-m24/fixed.json.gz" \
+            --parts4-response "$RUNNER_TEMP/mode-two-input/q20-actual-coupled/response_0001.json.gz" \
+            --parts4-prepared "$RUNNER_TEMP/q20-parts4-warm" &
+          science=$!
+          (
+            while sleep 3000; do
+              until git -C "$rules" pull --rebase origin main; do sleep 30; done
+              if ! git -C "$rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"; then
+                kill -TERM -- "-$science" 2>/dev/null || true
+                exit 1
+              fi
+              git -C "$rules" rev-parse HEAD >> "$RUNNER_TEMP/mode-two-rule-heads.txt"
+            done
+          ) &
+          watcher=$!
+          trap 'kill "$watcher" 2>/dev/null || true' EXIT
+          wait "$science"
+      - name: Preserve current fixed fields and last accepted physical tail
+        if: always()
+        shell: python
+        run: |
+          import hashlib, json, os, shutil
+          from pathlib import Path
+          base = Path(os.environ["RUNNER_TEMP"])
+          root, dest = base / "mode-two-highq", base / "mode-two-highq-checkpoint"
+          dest.mkdir(exist_ok=True)
+          chosen = set()
+          fields = sorted(root.glob("fixed-q*/fixed.json.gz"))
+          for stage in (root / "design", root / "secant"):
+              if not fields:
+                  choices = sorted(stage.glob("q*-m*.json.gz"))
+                  chosen.update(choices[-2:])
+          chosen.update(fields)
+          coupled = root / (os.environ["TARGET"] + "-actual-coupled")
+          if (coupled/"prefix.json.gz").is_file():
+              chosen.add(coupled/"prefix.json.gz")
+          for path in list(chosen):
+              chosen.update(path.parent.glob(path.name[:-8] + "_coeff_*.npy.gz"))
+          for path in (root/"result.json", coupled/"summary.json", coupled/"effective-tail-config.json"):
+              if path.is_file():
+                  chosen.add(path)
+          for path in root.glob("q*-H.json"):
+              chosen.add(path)
+          if (coupled/"summary.json").is_file():
+              summary = json.loads((coupled/"summary.json").read_text())
+              call = summary.get("tail_calls", 0)
+              final = coupled / ("response_%04d.json.gz" % call)
+              if final.is_file():
+                  chosen.add(final)
+              recovery = coupled / "iteration-recovery.json.gz"
+              if recovery.is_file():
+                  chosen.add(recovery)
+              rows = summary.get("warmups", [])
+              if rows:
+                  raw = coupled / ("response_%04d.json.gz" % rows[-1]["tail_call"])
+                  if raw.is_file():
+                      chosen.add(raw)
+              name = summary.get("tail_seam", {}).get("tail_record")
+              if name and Path(name).name == name and (coupled/name).is_file():
+                  chosen.add(coupled/name)
+          compare = root / "q20-final-coarse-check"
+          for name in ("transfer.json", "initial-tail.json.gz", "next-tail-config.json"):
+              if (compare/name).is_file():
+                  chosen.add(compare/name)
+          prior = root/"q20-first-recovery-attempt"
+          for name in ("summary.json", "effective-tail-config.json", "response_0001.json.gz", "iteration-recovery.json.gz"):
+              if (prior/name).is_file():
+                  chosen.add(prior/name)
+          for name in ("worker-trace.jsonl", "trial-diagnostics.jsonl"):
+              if (coupled/name).is_file():
+                  chosen.add(coupled/name)
+          entries = []
+          for path in sorted(chosen):
+              relative = path.relative_to(root)
+              copy = dest / relative
+              copy.parent.mkdir(parents=True, exist_ok=True)
+              shutil.copyfile(path, copy)
+              with copy.open("rb") as stream:
+                  entries.append(dict(path=str(relative), size=copy.stat().st_size,
+                                      sha256=hashlib.file_digest(stream, "sha256").hexdigest()))
+          (dest/"files.json").write_text(json.dumps(entries, indent=2) + "\n")
+          print(json.dumps(entries))
+      - name: Publish the small actual execution receipt
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        shell: python
+        run: |
+          import base64, json, os, subprocess, time
+          from pathlib import Path
+          root = Path(os.environ["RUNNER_TEMP"])
+          rules = root / "mode-two-rules"
+          work = root / "mode-two-highq"
+          checkpoints = root / "mode-two-highq-checkpoint"
+          if not (rules/".git").exists():
+              raise RuntimeError("Rule worktree was not created; scalar files remain in the temporary artifact")
+          report = dict(scope="Actual execution receipt; no closed-family completion claim",
+                        target=os.environ["TARGET"], run_id=os.environ["GITHUB_RUN_ID"],
+                        attempt=os.environ["GITHUB_RUN_ATTEMPT"], source_head=os.environ["GITHUB_SHA"],
+                        numerical_arrays_in_git=False)
+          if (root/"mode-two-rule-heads.txt").is_file():
+              report["actual_pull_rule_read_heads"] = (root/"mode-two-rule-heads.txt").read_text().splitlines()
+          for key, path in (("actual_result", work/"result.json"),
+                            ("checkpoint_files", checkpoints/"files.json")):
+              if path.is_file():
+                  report[key] = json.loads(path.read_text())
+          env = os.environ.copy()
+          token = env.pop("GH_TOKEN")
+          env["GIT_TERMINAL_PROMPT"] = "0"
+          env["GIT_CONFIG_COUNT"] = "1"
+          env["GIT_CONFIG_KEY_0"] = "http.https://github.com/.extraheader"
+          env["GIT_CONFIG_VALUE_0"] = "AUTHORIZATION: basic " + base64.b64encode(("x-access-token:"+token).encode()).decode()
+          def git(*args, check=True):
+              return subprocess.run(["git", "-C", str(rules), "-c", "credential.helper=", *args], env=env, check=check)
+          def sync():
+              while git("pull", "--rebase", "--autostash", "origin", "main", check=False).returncode:
+                  time.sleep(15)
+              git("diff", "--exit-code", os.environ["RULES_READ"], "HEAD", "--",
+                  "README.md", os.environ["TOPIC"]+"/README.md")
+          sync()
+          report["rules_read_head"] = subprocess.check_output(["git","-C",str(rules),"rev-parse","HEAD"], text=True).strip()
+          relative = Path(os.environ["TOPIC"])/"notes"/("2026-11-29-f9f458c8-mode2-run-"+os.environ["GITHUB_RUN_ID"]+"-attempt-"+os.environ["GITHUB_RUN_ATTEMPT"]+".json")
+          text = json.dumps(report, indent=2, allow_nan=False) + "\n"
+          if len(text.encode()) >= 100000:
+              raise ValueError("Receipt is not a small text result")
+          target = rules/relative
+          target.parent.mkdir(parents=True, exist_ok=True)
+          target.write_text(text)
+          git("add", "--sparse", "--", str(relative))
+          git("-c", "user.name=github-actions[bot]", "-c",
+              "user.email=41898282+github-actions[bot]@users.noreply.github.com",
+              "commit", "-m", "held10: record actual mode-two full-vector run "+os.environ["GITHUB_RUN_ID"])
+          while git("push", "origin", "HEAD:main", check=False).returncode:
+              sync()
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-mode-two-q20-parts4-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/mode-two-highq-checkpoint
+          retention-days: 3
+          if-no-files-found: warn
+          compression-level: 1

@@ -46,7 +46,13 @@ def main():
     parser.add_argument("--fixed-checkpoint", type=Path, help="Use an existing fixed field with all referenced coefficient shards")
     parser.add_argument("--tail-recovery", type=Path,
                         help="Resume the physical DN from a recorded nonconverged full-vector response")
+    parser.add_argument("--parts4-prepared", type=Path, help="Verified native 145-to-289 node transfer")
+    parser.add_argument("--parts4-response", type=Path, help="Original complete native response used for the transfer")
     args = parser.parse_args()
+    if bool(args.parts4_prepared) != bool(args.parts4_response):
+        parser.error("Both parts4 options are required together")
+    if args.parts4_prepared and (args.tail_recovery or args.target != "q20" or not args.fixed_checkpoint):
+        parser.error("Use parts4 with the original q20 fixed field")
     if args.tail_recovery and (args.target != "q20" or not args.fixed_checkpoint):
         parser.error("--tail-recovery requires the original q20 fixed checkpoint")
     work, repo = args.work.resolve(), args.repo.resolve()
@@ -201,6 +207,47 @@ def main():
         print(json.dumps(dict(event="verified_full_state_recovery", **summary)), flush=True)
         tail_cfg["initialCheckpoint"] = str(args.tail_recovery.resolve())
         tail_cfg["maxIterations"] = 40
+    if args.parts4_prepared:
+        import numpy as np
+        directory = args.parts4_prepared.resolve()
+        old_packet = record(args.parts4_response)
+        transfer = read(directory / "transfer.json")
+        transferred = directory / "initial-tail.json.gz"
+        prepared = read(directory / "next-tail-config.json")
+        parent = read(args.parts4_response.parent / "summary.json")
+        old_config = old_packet["config"]
+        old_response = old_packet["response"]
+        expected_rows = (145 * 48, 289 * 48)
+        source_eval, target_eval = transfer["source_residual"], transfer["target_residual"]
+        original_trace = np.asarray(parent["initial_worker_height"])
+        input_height = np.asarray(old_packet["request"]["height"])
+        if not (parent["prefix_checkpoint_sha256"] == digest(checkpoint)
+                and transfer["source_sha256"] == digest(args.parts4_response)
+                and transfer["target_sha256"] == digest(transferred)
+                and transfer["direction"] == "parts2_to_parts4"
+                and transfer["nonlinear_updates"] == 0 and transfer["accepted"] is False
+                and transfer["physical_trace_preserved"] and transfer["old_nodes_retained_exactly"]
+                and (source_eval["full_row_count"], target_eval["full_row_count"]) == expected_rows
+                and source_eval["weighted_residual"] == old_response["residual"]
+                and np.array_equal(input_height, old_response["checkpoint"]["cutHeight"])
+                and original_trace.shape == input_height.shape == (24,)):
+            raise ValueError("The measured subdivision does not match this exact q20 field and packet")
+        for key, value in tail_cfg.items():
+            if old_config[key] != value or (key not in ("shootingParts", "steps") and prepared[key] != value):
+                raise ValueError("Subdivision changed original setting " + key)
+        if (prepared["shootingParts"], prepared["steps"], prepared["solveTolerance"]) != (4, 16, 1e-9):
+            raise ValueError("Unexpected refined integration or tolerance")
+        for scale in scales:
+            if np.array_equal(input_height, original_trace * scale):
+                break
+        else:
+            raise ValueError("Original response is not a recorded full physical warmup scale")
+        scales = [s for s in scales if s >= scale]
+        tail_cfg = {**prepared, "initialCheckpoint": str(transferred), "maxIterations": 60}
+        outcome["subdivision_transfer"] = transfer
+        outcome["first_full_vector_scale"] = scale
+        write(receipt, outcome)
+        print(json.dumps(dict(event="verified_original_and_refined_residual", transfer=transfer)), flush=True)
     coupled = work / (case + "-actual-coupled")
     worker = source / "scripts/78718-prefix-tail-tangent-fourier-worker.mjs"
 
@@ -217,7 +264,7 @@ def main():
             "--warmup-kind", warmup_kind, "--warmup-scales", *schedule)
 
     attempt(coupled, tail_cfg, kind, scales)
-    if args.tail_recovery:
+    if args.tail_recovery or args.parts4_prepared:
         first = read(coupled / "summary.json")
         if (not first.get("solver_success") and not first.get("warmups") and first.get("tail_calls") == 1
                 and "Weighted finite DN trial failed" in first.get("error","")):
@@ -245,6 +292,27 @@ def main():
     run(sys.executable, SCRIPTS / "smallcut_endpoint.py", "--recovery", recovered,
         "--checkpoint", coupled / "prefix.json.gz", "--port", port, "--output", coupled / "prefix-endpoint",
         "--angular", 32*modes)
+    if args.parts4_prepared:
+        import numpy as np
+        name = seam["tail_record"]
+        if Path(name).name != name:
+            raise ValueError("Invalid final tail packet path")
+        final = coupled / name
+        packet = record(final)
+        response = packet["response"]
+        if not (response["converged"] and response["residual"] < 1e-9
+                and response["audit"] is not None and np.asarray(response["heightJetJacobian"]).size == 74 * 24
+                and packet["config"]["shootingParts"] == 4 and packet["config"]["steps"] == 16):
+            raise ValueError("Final refined full-height/jets packet is incomplete")
+        comparison = work / "q20-final-coarse-check"
+        run("node", SCRIPTS / "resume_f9f458c8_q20_transfer.mjs", "--source-topic", source,
+            "--packet", final, "--sha256", digest(final), "--outdir", comparison)
+        coarse = read(comparison / "transfer.json")
+        if coarse["source_residual"]["weighted_residual"] != response["residual"]:
+            raise ValueError("Independent final native residual did not reproduce")
+        outcome["final_coarse_comparison"] = coarse
+        write(receipt, outcome)
+        print(json.dumps(dict(event="refined_accepted_and_original_coarse_residual", comparison=coarse)), flush=True)
 
 
 if __name__ == "__main__":
