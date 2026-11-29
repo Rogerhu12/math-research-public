@@ -38,3 +38,5 @@ R798整周能量和R800每U必要周向轴倾根逐式全文核通过待推；�
 **R791 自然全排程已装订。** [全部九相位、320全J/全谱/18真轨线及1811原事务](notes/2026-11-29-r791-original-complete-nine-phase-endpoint-schedule.md)保全；原科学2.4339541579998922秒、壁与档费分列。双步幅全方向门通过，但九非零端框fit全false，index9/next null；R796消费其真q/轨线继续整个环带，不重原排程。R779五原件与R765原cost已纯接并完整保同一新元数据档，零旧科学/日志回放。
 
 R786新恢复证明已逐式审毕：完整三项Gram三阶强迫、两真实帽Fredholm投影及两谷矩阵的物理归一相容，见[新恢复三阶证明](results/R786-third-order-physical-compatibility-on-the-true-two-valley-material-recovered.md)。这是新文本，非遗失旧稿的字节恢复；不声称三阶数值已算、非零解或完成。实际有号三阶包经独立源审后进入绑定核验。
+
+R786实际三阶包已独立审源并核对全部62条SHA绑定；原R793的7684整张世界六元组、全部真帽传递与R780旧费用直接继承。新有号三阶载荷、双无穷帽余幅及两谷改量按原2400秒科学预算支付，见[工单](results/R786-recovered-true-cap-cubic-consumer-scope.md)。本次只推源，待实际双库pull核规矩的提交号进入请求后再启动；尚无三阶数值结论。

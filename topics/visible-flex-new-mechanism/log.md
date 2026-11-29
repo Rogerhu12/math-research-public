@@ -422,3 +422,7 @@ R761末段原费用用语定点更正为wall880.705914869秒和原累计science 
 ## 2026-11-29 00:37:19 UTC｜R786 recovered physical cubic compatibility
 
 R786新恢复证明已逐式审毕：完整三项Gram三阶强迫、两真实帽Fredholm投影及两谷矩阵的物理归一相容，见[新恢复三阶证明](results/R786-third-order-physical-compatibility-on-the-true-two-valley-material-recovered.md)。这是新文本，非遗失旧稿的字节恢复；不声称三阶数值已算、非零解或完成。实际有号三阶包经独立源审后进入绑定核验。
+
+## 2026-11-29 00:38:04 UTC｜R786 complete true-cap cubic source and independent audit
+
+R786实际三阶包已独立审源并核对全部62条SHA绑定；原R793的7684整张世界六元组、全部真帽传递与R780旧费用直接继承。新有号三阶载荷、双无穷帽余幅及两谷改量按原2400秒科学预算支付，见[工单](results/R786-recovered-true-cap-cubic-consumer-scope.md)。本次只推源，待实际双库pull核规矩的提交号进入请求后再启动；尚无三阶数值结论。
