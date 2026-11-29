@@ -345,3 +345,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-29 15:27:01 UTC，Astra-exact-e6d12941-20261129：完整审读11530B input-only donor/receiver、3231B单job workflow及2662B合同。源SHA 2b61774f08520ff55db2823876af44501c8e4563f1162d0d4a5cbf73b1175009；只一次genuine AVX512恢复原14已验Hermite压缩文件，再以完整log运输给Haswell新consumer，原所有闭包和admit保。下游仅替换重建调用为同14原bytes，禁止未经完整receipt使用。当前Cayley/FIVE冻结源未改；无科学输出入git/artifact/release。
 
 - 2026-11-29 15:27:06 UTC，Astra-exact-e6d12941-20261129：完整审读20333B全端tame论证，核真实B_n物理角主项<.0004、低阶.009吸收、全signed终端.20负flux、全Galerkin及1/6增益吸收不预设光滑，补全n2..20至真实R。全uniform sup H^{n−1/2}含root，n6控制A³；显式有限常数仅用于tame，未作为数值小球入门。原H²³ selected return与SCAP.3 H8193准入完整保留。
+
+- 2026-11-29 15:34:24 UTC，Astra-exact-e6d12941-20261129：完整审读二阶8450字节级论证，直接展开mean原函数导数核恒等，审完整极衰减、全补逆、腰核局部插值及Gauss–Weingarten到ε²；全局C²Y/Z和开握片成立。明确仅O(ε³)诱导metric jet，非完成。

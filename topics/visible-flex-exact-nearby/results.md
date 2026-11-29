@@ -159,3 +159,5 @@
 - [14份原生输入完整传递合同](notes/2026-11-29-R150-finite-original-native-input-exchange.md) — 只运送原输入，逐字节/SHA/整日志接收；不调用物理科学目标。
 
 - [真regular外端的有限阶tame逆](results/R150-nonlinear-tame-physical-angular-inverse-through-the-regular-endpoint.md) — 真角主项/全边界Galerkin/1⁄6吸收，n≤20和全区sup；保height准入。
+
+- [全局二阶闭弯曲jet与静开握片](results/R150-supplement-arithmetic-flat-pole-sphere-global-second-order-bending.md) — SECONDORDER：真闭C²算术球有全局Y,Z及静开握片，Fε*e=g+O(ε³)，含真polar/mean闭合；仅二阶jet，无exact finite或幅度/reach。
