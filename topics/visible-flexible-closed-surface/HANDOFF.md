@@ -24,7 +24,7 @@
 
 **长尾旧固定问题。** a294e03c…同g从M42独立.001675007210降至M54/h2场a5f0b093…的.001330388028，sampledκ8.68813；仍未达容差。R319/321的中央和外核预算、旧1364叶证的准确对象及接口见[接手H](notes/2026-11-29-3f95-handoff-at-takeover.md)，新场不继承旧reach。
 
-R327另取k=.617、η=1.035，中央reach≥.115；外核条件改2.197，得held/D>.20191、δE/D>.05039。其粗态e900245c…及h1/三剖面任务按原notes接续，不能与R321混g。新的自身6144有限collar按3072→6144真实全角精化到sampled3.60915e−10；[R334](results/R334-actual-finite-6144-collars-and-arms-full-reach.md)现对实际acd211…的全部3073角模/256径片付245760连续闭盒、真外边测地凸性，中央+双臂+双有限collar全时reach≥.115，自身support>.71792，未借精确PDE。全域metric仍另付。h1.55/长度1.23新桥在自身固定g上.00316727→.00125039，sampledK8.03387/support>.36954，继续局部残差步。
+R327另取k=.617、η=1.035，中央reach≥.115；外核条件改2.197，得held/D>.20191、δE/D>.05039。其粗态e900245c…及h1/三剖面任务按原notes接续，不能与R321混g。新的自身6144有限collar按3072→6144真实全角精化到sampled3.60915e−10；[R334](results/R334-actual-finite-6144-collars-and-arms-full-reach.md)现对实际acd211…的全部3073角模/256径片付245760连续闭盒、真外边测地凸性，中央+双臂+双有限collar全时reach≥.115，自身support>.71792，未借精确PDE。全域metric仍另付。[R336](results/R336-closed-R327-raised-bridge-full-reach.md)现已对实际h24桥34ed75bd…、R329 M15整∞盘及准确口Hermite修正付**完整闭族**reach≥.115；362496闭盒未决0，母面径向法偏置证明排除全部非局部碰撞，接真实双臂后D≤3.830、held/D>.20191、含反射δE/D>.05039、diamH/D>.38108。**度量仍未达标。** 一次固定全局接芽g*，h12→h24→三个局部层同全圆网格峰.00316478→.00125025→.00074788→.00055884→.00047065；后继XYZ不借h24几何，继续真精化及同像材料坐标调节。
 
 ## 不重做与下一步
 
@@ -44,4 +44,4 @@ root协调共享文件；r262_recovery、short_tail_extension、strong_geometry_
 
 
 
-<!-- 3f95-pulls --> 最新实际pull/rebase 2026-11-29 12:03:17 UTC；公开已读 f1242959dec22406431248dbcb1b3f0df5dbe0ef；私已读 fffc840c08733da9fdcaff08785e4ad406beb9e2。两个根和题README差异为空。
+<!-- 3f95-pulls --> 最新实际pull/rebase 2026-11-29 12:08:22 UTC；公开已读 65f2f6b564d4df3e8521b8c56db00d4851b58b07；私已读 29a9e567740fc5b61d5599918988180d01b70019。两个根和题README差异为空。
