@@ -14,6 +14,9 @@ source = fixed.source
 PARENT = "ef4ace5203db8b066a7314ee1041829638e2a5d7a8d18d8b93d64557a033714b"
 COEF = "b08d6736c7d859fd42e439d029c605f1335fb1c3bc8657b88c0091763fc28071"
 TARGET = "a1b9686566539dd1d595ff96608057b969af516f55af9f0efa0e5b16e7da36e0"
+ALTERNATE = "d3e20f1267d0152ed419de4f4a0f5839afbcc180baedb8f3cb187040a95af6be"
+ALTERNATE_COEF = "eb9e5f3edd64ea2d65702bf7e84dbb4e2a9b789b15444cc511aedec0cf2abe8e"
+APPROVED_PARENTS = {PARENT:COEF, ALTERNATE:ALTERNATE_COEF}
 def actual_sites(model, jets):
     raw = fixed.forms(model, jets)
     loss = fixed.op(raw)
@@ -55,12 +58,14 @@ def main():
     p.add_argument("--steps",type=int,default=24)
     o=p.parse_args();o.out.mkdir(parents=True,exist_ok=False)
     zpath=o.warm/"space8-8-step008.npz"
-    if source.inc.core.arc.hashfile(zpath)!=PARENT:raise ValueError("Different genuine parent archive")
+    parent_archive=source.inc.core.arc.hashfile(zpath)
+    if parent_archive not in APPROVED_PARENTS:raise ValueError("Different genuine parent archive: "+parent_archive)
+    parent_coef=APPROVED_PARENTS[parent_archive]
     warm=json.loads((o.warm/"same-g-receipt.json").read_text())
     with np.load(zpath,allow_pickle=False) as z:
         x=z["x"].copy(); previous=tuple(int(k) for k in z["space"]);md=json.loads(str(z["modal"]))
         tname=str(z["target_sha"]);oldsource=str(z["source"]);cut=float(z["cut"])
-        if (tname!=TARGET or warm["target_sha"]!=tname or source.digest(x)!=COEF or previous!=(8,8)
+        if (tname!=TARGET or warm["target_sha"]!=tname or source.digest(x)!=parent_coef or previous!=(8,8)
             or tuple(z["design"])!=(1.05,1.25,.07,.4089625397995302,0.) or cut!=.85):
             raise ValueError("Frozen target, geometry or coefficients differ")
     fam=fixed.family(o.manifest,None);ports=fam.at(cut,0)
@@ -72,8 +77,8 @@ def main():
     obs=evaluate(x);oldpeaks=[q["gram"] for q in obs]
     if (abs(max(oldpeaks[:3])-.03245932885020136)>3e-14 or any(q["violation"]>0 for q in obs)):
         raise ArithmeticError(("Physical warm observations differ",oldpeaks))
-    source.emit("real_ascending_nested_warm",target=TARGET,archive=PARENT,coefficient=COEF,observations=obs)
-    history=[];parent=PARENT;best=None
+    source.emit("real_ascending_nested_warm",target=TARGET,archive=parent_archive,coefficient=parent_coef,observations=obs,original_ef4a=(parent_archive==PARENT),continuous_parent_run=(46312880134 if parent_archive==PARENT else 46313611323))
+    history=[];parent=parent_archive;best=None
     for space in ((16,12),(32,16)):
         y,transfer=fixed.nested.embed(x,previous,space,L)
         for model in models:model["ops"]=fixed.tensor(model["t"],model["u"],*space,L)
@@ -105,7 +110,7 @@ def main():
             row=dict(file=file.name,field=source.inc.core.arc.hashfile(file),coefficient=source.digest(x),parent=parent,
                      space=space,step=step,strategy=name,line=a,observations=obs,target=TARGET)
             parent=row["field"];best=row;history.append(row);source.emit("real_ascending_nested_accepted",**row)
-    result=dict(source=source.inc.core.arc.hashfile(Path(__file__)),parent=PARENT,starting_coeff=COEF,target=TARGET,
+    result=dict(source=source.inc.core.arc.hashfile(Path(__file__)),parent=parent_archive,starting_coeff=parent_coef,target=TARGET,
                 original_peaks=oldpeaks,accepted=len(history),history=history,best=best,
                 four_grid_strict=bool(history) and all(q["gram"]<v for q,v in zip(best["observations"],oldpeaks)))
     f=o.out/"actual-same-g-continuation.json";f.write_text(json.dumps(result,separators=(",",":"),allow_nan=False)+"\n")
