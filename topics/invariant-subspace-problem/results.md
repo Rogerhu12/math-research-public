@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R150/W：整个A1零图的显示首一η二次与六原环境](results/R150-appendix-unit211-W-b0-A1-zero-global-monic-eta-quadratic-and-six-original-environment.md)：两均值二次头的平方差是旧单位(QMDm)²，显示组合首一；E0/A1与NP恢复同η，b0原线性式完整保留，真free2原呈示保所有新头零。
+
 - [R150/W：A1全图的均值二次头Dm单位](results/R150-appendix-unit211-W-b0-A1-zero-mean-quadratic-head-unit.md)：在完整Dm零面恢复a/r0/d旧单位与原坐标，真EB/EO降线性后合并成−de=0矛盾；含非约化，Dm与物理D严格区别。
 
 - [R150/Phi：两个新原范数、已返非零余式与七原长16992](results/R150-appendix-unit211-Phi-zero-beta-zero-two-original-norms-nonzero-remainder-and-length-16992.md)：唯一120.048秒/−14，两范数全返；N3/H非零23余式与H不可约性已足证互素，权长2832/七原16992。最终Bézout与cover未完成，全部原纤维保留。

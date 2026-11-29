@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-A1-Dm-unit-2575-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-A1-monic-eta-2580-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/≤616824、b0≤23088及尺度3保档；µ/Gram整、旧权/P02/D/σ/K3/U0/λ/dZ/t/f−u已付，µ7a1f错冻，µ/G36/funit未付。f0 71bf实际12列/36有理minor/前20归一标量、J²⊆Fitt⊆J/每权长2保正文，47阶整尾门冻。A1全图ξ/r0单位已刊；新[Dm=1−2ell+4bc整零排除](results/R150-appendix-unit211-W-b0-A1-zero-mean-quadratic-head-unit.md)：Dm0⇒m²=δa²、aunit，r0=−me/a、d=4bcunit；ξ=ua/(2m)、v=4η−2aθ/m，两真均值合并迫−de=0旧单位矛盾。原商+(Dm)=1含幂零，不混物理D。下一完整A1首一η²/真实原呈示保θ/H/Z/K_A全部零面；f0另加未用原q2/R6。
+W旧闭支/≤616824、b0≤23088及尺度3保档；µ/Gram整、旧权/P02/D/σ/K3/U0/λ/dZ/t/f−u已付；µ7a1f/f0旧47阶整尾门冻，µ/G36/funit未付，71bf已成12列/20归一标量与Fitting范围保正文。A1全图ξ/r0/Dm单位后，新[全图首一η²](results/R150-appendix-unit211-W-b0-A1-zero-global-monic-eta-quadratic-and-six-original-environment.md)：v=(Zη−θac)/(bc r0)、ξ=u(ac+Dmη)/(4bc r0)；Ah=Z²+H²/δ,Bh=2ZH，Ah²−Bh²/δ=(QMDm)²，qη=−r0²(Ah EBe−Bh EBo)/(2δ²Q²Dm³)首一。原NP给λ/T，b0的L保方程；六原EBe/EBo/L/N1/NS/PS次数2/2/1/2/3/3，真free2/12列，每权必要商长2，非全权空。所有Z/H/θ/K_A新头零保；A1下一独立L/q2/R6，f0另用未曾输入q2/R6，旧尾部不重派。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 
