@@ -267,3 +267,7 @@
 ### R1076§20：整短中心与原双位Casoratian
 
 真实短中心使权全部代数整并保非零行列式；对面普通位负阶准确抵消所选位高阶收益。循环小中心只控制单一嵌入，不能向全部共轭误传。 [同编号全文](results/R1076-original-negative-two-global-traces-and-denominators.md)。
+
+### R1076§21：真实射线的负parity与完整Gauss互反
+
+原π/barπ模68及规范theta相位给全偶块真实H_p=−parity；所有有限乘法Fourier保完整Gauss、相位、对面分数赋值。 [同编号全文](results/R1076-original-negative-two-global-traces-and-denominators.md)。

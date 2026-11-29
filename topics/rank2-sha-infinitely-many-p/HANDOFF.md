@@ -9,7 +9,7 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-e63-and-original-s.md)保至 R1067§154、R1073§46、R1076§17 及所有旧归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)。
 
-- 最新实际pull --rebase：公开04:36:11 UTC/main ad96521f4ec596a21db2ef42ce4df6147e4bfd62（2026-11-29），私库04:36:18 UTC/main 2dc7ca2ad17bd4131bb5b09f2bd057c2c3fe782e（2026-11-29）。
+- 最新实际pull --rebase：公开04:37:24 UTC/main f02239feb1dbe2ffa18b6a17ba246b306f6aca76（2026-11-29），私库04:36:43 UTC/main 549f295c89feaa1f707cb0cfb57f43aebadee085（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse，后续pull不加depth1。Git元数据现为持久目录 /workspace/scratch/0b097461a16b/rank2-git-20261129-0356/{public,private}。03:52重启后，重新部分克隆的3431/3选中文件与工作树逐字全同，再正常pull；无未推结论丢失。完整环境及此前研究状态保于 [逐字前态](notes/2026-11-29-handoff-before-full-translates.md)，恢复链见 [环境记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。本地只做文本/哈希/语法，勿手删packs；不入可重算输出。
 
@@ -45,7 +45,7 @@ R1078已登记至§8，见 [两符号原源](results/R1078-e89-sign-pair-full-so
 ## 其他未闭原路线和禁重开边界
 
 R1073 [§§36–44](results/R1073-original-aligned-curvature-and-genus-two-readers.md)、[§§45–46](results/R1073-original-reciprocal-truncations-and-delta-branches.md)：完整N/N′/N5的固定非挠曲率及正upper-log非零已付；坏Sha⇒对应完整数零仍缺。Q=(1/x,y/λ³)非群态，Q(P−T)不能改Q(P)−Q(T)。六单位主导证同p相邻截断不同时零，真实δ三轨未张成下一截断。
-R1076 [§§1–17](results/R1076-original-shadow-prym-torsion-and-local-readers.md)与 [§§18–20全局迹续卷](results/R1076-original-negative-two-global-traces-and-denominators.md)：同一原负二整源逐条续核。真实短中心使权全部代数整并保非零行列式；对面普通位负阶准确抵消所选位高阶收益。循环小中心只控制单一嵌入，不能向全部共轭误传。 保所有对面p阶及新split外分母；有限非零不等于连续I非零。canonical Soulé同零已付，到原E17 Robert整行的独立非零比例仍缺。
+R1076 [§§1–17](results/R1076-original-shadow-prym-torsion-and-local-readers.md)与 [§§18–21全局迹续卷](results/R1076-original-negative-two-global-traces-and-denominators.md)：同一原负二整源逐条续核。原π/barπ模68及规范theta相位给全偶块真实H_p=−parity；所有有限乘法Fourier保完整Gauss、相位、对面分数赋值。 保所有对面p阶及新split外分母；有限非零不等于连续I非零。canonical Soulé同零已付，到原E17 Robert整行的独立非零比例仍缺。
 R1074 E15/E225、R1075五源E17/204/612/1224/4896均rank≥2，尚欠实际Robert比较。原九阶Jacobi平方的Tate/驯角桥未付；不能拼不同射线、权或变曲线。R37/Q(i)误j、R39日志独立、R40正交Sha块不能靠MW高度消；R290/R757同总权平方不重开。R1052以[范围更正](notes/2026-11-27-original-psi4-common-factor-digit-and-continuity-audit.md)为准。
 
 ## Actions 实际终态及正在运行的后段
