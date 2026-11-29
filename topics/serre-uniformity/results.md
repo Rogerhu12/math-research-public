@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原Hermite的对称Beta模型与完整第四伴随读数（已证明）**：[R1372](results/R1372-original-Hermite-Beta-model-and-fourth-adjoint-pairing.md)：双c参数移动给完整Beta(2/3,2/3)配对，S(P_i^c)=(7/6)_i(1/6)_i z^i，X+ρXρ=Jβ+1/36；e0时原邻矩准确为ℒ(xG)=−A_Gu_(N+1)/180。SG/A_G的真实Gauss截断保Dg=−2b_Nz^N/9，原f由真正终止Jacobi B的整段方程锁定。D*P=1、(θ*−N)Q=P的唯一相容恰由e0支付；再经X−1/9和2θ*+1得到原K₄=−5κ_HΣv_jK_(j+1)/(j+1/3)/(432A_G)。K_j全有限Saalschütz显式，W的N+1末项保留；指定整和非零仍待。
+
 - **原Newton商、同一Jacobi核与第四端完整二次配对（已证明）**：[R1371](results/R1371-original-fixed-Newton-quotient-and-Jacobi-quadratic-pairing.md)：C⁻¹P_j^a的完整c-Newton截取为K_jΣ_(i≤j)U_iP_i^c，原G=A_GΣU_iP_i^c。e0时唯一T=G/(s²−1/16)给p_j(s*)=K_jP_(j+1)^c(s*)t_j/A_G及F=−A_(1/4,3/4)T/(12A_G)，故K₄=−η⟨T,AT⟩_Λ/(12A_G²)。同一Λ_j=K_jP_(j+1)^c(s*)/(j−N)全unit；真实L_t=(R−λ)(x−1/16)严格自伴、全内部边unit、核恰FpT，顶−t_(N−1)保留。因此K₄0恰AT∈imL_t；AT(s*)=2G(3/4)unit及A可逆均不代这一指定像排除。
 
 - **原非齐次行固定末值与指定 Darboux 双尾（已证明）**：[R1370](results/R1370-original-fixed-terminal-normalization-and-Darboux-double-tail.md)：同一Newton非齐次行无条件有H_N=(−1)^(N+1)g_N²/2、h=−1/[2binom(m,N)]，原整数臂末值固定。实际p_j的y_j满足(2j+1)y_j−2j y_(j−1)=2ℓ_j，ℓ_j全unit；e0迫p_(N−1)unit。原f_j为Σ_(i>j)d_i/[8A_G j!(5/3)_j]，原K₄准确为两同端尾和的带权配对(1370.7)，保j−N及η；两个反序尾仍对应原G格与R1236 Cauchy分子。末项unit不排整和抵消。

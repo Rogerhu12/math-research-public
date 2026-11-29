@@ -198,3 +198,11 @@
 - 完整三对角L_t保j=N−1第二项的顶输入、j0底边；相邻权比恰对称化原上下边。C可逆及D唯一PN核给ker=FpT；非退化配对下im=(FpT)^⊥允许T自零，不误用特征零正性或简单谱。原AT(s*)=T(3/4)=2G(3/4)unit只属指定强迫值；K₄0仍恰AT入原像，实际排除继续。全文纸面。
 - PF方法札记已真推1e03b3aac3cdf5792dc9b2f5be026e816986b59f，父f41d7a4a3f03e253b74f74743d8dd95fd1cae787，11:28:58Z真实pull、两README空diff、首次推成，all4同步clean。H/open逐字前态归档，压缩旧摘要保原文/前态；无数学程序、无重跑旧窗。O0–O6仍OPEN。
 - 本push规则：本地真实pull至 50495704613adcd3c1ff882cfc7fcf0e33f09282（2026-11-29T11:33:48Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1372 原Beta模型与第四端完整伴随
+
+- root全文独核08829b91d3c886c937b42c2c24b29ab97a70eadf，O2全文cross PASS。亲读R1356及R1365原文，双c参数移动在全部2N+1混合范围合法；有限系数Beta与原Hermite配对相等，原R†不冒认原R的伴随。X的反射关系及其保旗自伴经原非退化旗核清。
+- Cauchy相邻递推的真u_(N+1)/72尾给准确−A_Gu_(N+1)/180。原g非终止，Dg的−2b_Nz^N/9必须保留；真实f的整段二阶式则用真正终止B，含i=N末行。D*P=1只在无常数项域使用；θ*测试均含1−z。Q像的余维一与z^N测试精确相同，e0只在这里消费；Z/W升次及三角单位全付，W_(N+1)不得删。最终K_j全平衡Saalschütz及−5/(432A_G)原标量已独核，目标整配对非零仍OPEN。全文纸面。
+- R1371已真推c37d3ab4a34994935f982d1c66d5b310166bcb53，父50495704613adcd3c1ff882cfc7fcf0e33f09282，11:33:48Z真实pull、两README空diff、首次推成；四入口同步clean。本次H/open逐字归档，压缩摘要只留原文及前态入口，无结论撤销。11:53Z前后环境短暂unavailable后恢复，已在途只读批次完成，无数学程序或旧窗重跑。
+- 新原文范围：Ismail–Jang–Kim–Stanton《Discriminants and resultants of orthogonal polynomials》arXiv2611.20962v1，16Nov2026；原论文镜像 https://borowiecki.dev/pdf/2611.20962 的§4 Th4.5/Cor4.6、§6.2–6.4已读。其generalized discriminant及(f,g)-COPS结果要求实际完整三项链及非零内系数，不能自动当原Wilson G,H−hG的第二类身份，也未提供原G′(1/16)unit。只登记引用范围，不作新的非消失证明。
+- 本push规则：本地真实pull至 cb54df193bf2f3c3a58b29638a386a0e998c557b（2026-11-29T11:58:01Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
