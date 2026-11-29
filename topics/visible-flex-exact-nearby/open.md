@@ -167,3 +167,5 @@ CHR/PH2/PH2W/MGC2/KNJ/MIXQ/CS2/CPA2已成完整tail/metric/cap D²及receiver保
 TRC/HFI局部和Laurent闭二形刚性不满足最终验收，继续新输入。同态core、全B/C/Cmean/period/holonomy/单frame/双cap与最终一次冻结仍遵第1、7节和README，未真正完成不停。
 
 **R150-NTRACE**：全负核raw C0<5.5e−5、odd<1.65e−6、真folded return差<3.9e−6；真实同metric周期负annulus已证，正侧/phase/world仍待。
+
+**R150-ROOTALL**：同actual根collar全部j≥1及独立mean强制性，mean下界5.4、nonmean原ports保；全正侧低逆仍待。

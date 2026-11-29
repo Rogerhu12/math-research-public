@@ -53,3 +53,5 @@
 - [R150-PFIELD：同cap匹配trial的完整特征与height pivot](results/R150-nonlinear-principal-field-preserving-core-and-matched-height-pivot.md)：隐式mean scalar、完整Hessian与同world有符号列，非core解。
 
 - [R150-NTRACE：整负核ordinary root与同metric周期浸入](results/R150-nonlinear-full-ordinary-turning-trace-return-and-negative-annulus.md)：全负核raw C0<5.5e−5、odd<1.65e−6、真folded return差<3.9e−6；真实同metric周期负annulus已证，正侧/phase/world仍待。
+
+- [R150-ROOTALL：真根collar全频与独立mean能量](results/R150-finite-actual-all-modes-and-independent-mean-root-energy.md)：同actual根collar全部j≥1及独立mean强制性，mean下界5.4、nonmean原ports保；全正侧低逆仍待。
