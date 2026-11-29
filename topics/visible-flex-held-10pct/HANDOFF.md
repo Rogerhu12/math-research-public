@@ -8,7 +8,7 @@
 
 私库QUEUE认领已提交/读回bcba8eadc56ebae21d4c3a5311c2940dfbe8fb2a：进行中（Astra-held10-f9f458c8-20261129 / 2026-11-29）。12:31:04 UTC真实私库pull至5f8c42b46764ecf1373acfd361b272fb523bb660，README diff为空（blob 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a）、QUEUE核同。私工作树/workspace/library-files/held10-f9f458c8-private-sync，gitdir为同层held10-f9f458c8-git-storage/private.git；旧d648f55不重推。
 
-13:26 UTC起执行器再次失联；13:31:04起私库每小时实际pull存在客观缺口。API规则/QUEUE快照不算pull；恢复即两库pull --rebase。备用核读public 967c32c3d205806bbc356058f566a47af10ede96、private 2fa3e5f523f9ea8eb18c219b0f91bb9b408a8893，三README同上述blob，QUEUE保持。
+13:26 UTC起执行器再次失联；13:31:04起私库每小时实际pull存在客观缺口。API规则/QUEUE快照不算pull；恢复即两库pull --rebase。备用核读public 5ecae2b3fefb01a5f167ae132aa1c7b99393c59e、private 2fa3e5f523f9ea8eb18c219b0f91bb9b408a8893，三README同上述blob，QUEUE保持。
 
 公工作树/workspace/library-files/held10-f9f458c8-public-worktree，gitdir为同层held10-f9f458c8-git-storage/public.git；/workspace/scratch/f9f458c83d56/math-research-public是其symlink。两次宿主unavailable时使用根§8小文本connector，不冒充pull；只迁移/恢复本会话目录。子代理依根§16用gpt-6.2-astra/ultra/fork none。H<10KB、单MD<100KB、open尽量<30KB、题<200MB；可再生数组不入Git/Release，令牌仅CLI。
 
@@ -43,3 +43,7 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129。
 
 真实Actions：S=.58 [46256332689](https://github.com/Rogerhu12/math-research-public/actions/runs/46256332689)/job141325665545准备1–4成功、科学5运行；S=.36 [46261793947](https://github.com/Rogerhu12/math-research-public/actions/runs/46261793947)/job141342917886准备1–5成功、科学6运行（13:48 UTC）。入口held10-r107-short-window.yml / held10-r111-narrow-window.yml，共用ci_short_window_bvp.py；直接各自λ1，必要warm延续/升频，真接受后原DN/own1。独立并发，不重启/取消，不把启动或未下载live日志冒内部接受。规则runner每50min真正pull，短期checkpoint不入Git/Release。
 
+
+## 正在执行与下一步
+
+新增独立mode2恢复→原真全尾入口：.github/workflows/held10-f9f458c8-m2-highq.yml 与 scripts/resume_f9f458c8_m2_highq.py，首次q20/M24、固定δ=.17150966322614214；q22/M32保独立选项。不把设计阶重生当固定g精化；因原scratch场失落才沿已发表成功链重建。源与workflow提交后读取真实run/job，不预报验收。只回推小结果/哈希，必要科学checkpoint短期3天。宿主恢复立即两库真正pull、README差异及QUEUE复核，保本地未推A/B/C/D长柱源；接续J6或按q20真实尾返回继续完整同g闭图/全部时间/精化/网格。文献与兄弟题开工检查已记录于713311f版H及递归历史。

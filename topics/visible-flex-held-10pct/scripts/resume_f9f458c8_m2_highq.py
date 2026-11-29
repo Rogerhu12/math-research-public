@@ -1,0 +1,182 @@
+#!/usr/bin/env python3
+"""Rebuild one fixed high-amplitude mode-two prefix and solve its physical nonlinear tail."""
+import argparse
+import gzip
+import hashlib
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+
+SCRIPTS = Path(__file__).resolve().parent
+TAIL = SCRIPTS / "nonlinear_tail"
+COUPLING = TAIL / "adaptive_coupled_seed_deliverable"
+
+
+def read(path):
+    return json.loads(Path(path).read_text())
+
+
+def write(path, value):
+    Path(path).write_text(json.dumps(value, indent=2, allow_nan=False) + "\n")
+
+
+def record(path):
+    with gzip.open(path, "rt") as stream:
+        return json.load(stream)
+
+
+def run(*command):
+    args = [str(v) for v in command]
+    print(json.dumps({"command": args}), flush=True)
+    subprocess.run(args, check=True)
+
+
+def digest(path):
+    with Path(path).open("rb") as stream:
+        return hashlib.file_digest(stream, "sha256").hexdigest()
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--repo", type=Path, required=True)
+    parser.add_argument("--work", type=Path, required=True)
+    parser.add_argument("--target", choices=["q20", "q22"], default="q20")
+    parser.add_argument("--fixed-checkpoint", type=Path, help="Use an existing fixed field with all referenced coefficient shards")
+    args = parser.parse_args()
+    work, repo = args.work.resolve(), args.repo.resolve()
+    if work.is_relative_to(repo):
+        raise ValueError("Numerical fields must be outside the checkout")
+    work.mkdir(parents=True, exist_ok=True)
+    recovered = work / "recovered"
+    run(sys.executable, SCRIPTS / "recover_prefix.py", "--repo", repo, "--dest", recovered, "--endpoints")
+    run(sys.executable, COUPLING / "recover_sources.py", "--repo", repo, "--output", recovered)
+    source = recovered / "bundle/topics/visible-flexible-closed-surface"
+    comp = recovered / "bundle/topics/visible-flex-larger-amplitude/computations"
+    driver = comp / "numerical-m2-prefix.py"
+    port = comp / "numerical-m2-tail-smallcut-30-port32-r2048.json"
+    physical = read(port)
+    manifest = read(SCRIPTS / "smallcut_delivery_manifest.json")
+    q22_profile = read(SCRIPTS / "smallcut_q22_fixed_completed_manifest.json")["profile"]
+    case = args.target
+    gauge, modes = (0.20, 24) if case == "q20" else (0.22, 32)
+    frozen = manifest["frozen_q20_profile"] if case == "q20" else q22_profile
+    profile = work / (case + "-physical-profile.json")
+    chart = work / (case + "-frozen-chart.json")
+    write(profile, frozen)
+    design = work / "design"
+    secant = work / "secant"
+    secant.mkdir(exist_ok=True)
+
+    def stage(name, checkpoint):
+        if checkpoint.exists() and record(checkpoint).get("solver_success") is True:
+            return
+        command = [v.format(repo=repo, work=work, recovery=recovered) for v in manifest["commands"][name]]
+        run(sys.executable, SCRIPTS / command[1], *command[2:])
+        if not checkpoint.is_file() or not record(checkpoint).get("solver_success"):
+            raise RuntimeError("Published continuation did not return " + name)
+
+    def fixed(name, seed, count, amplitude, settings):
+        dest = work / name
+        dest.mkdir(exist_ok=True)
+        checkpoint = dest / "fixed.json.gz"
+        if checkpoint.is_file():
+            r = record(checkpoint)
+            if r.get("solver_success") and r["frozen_profile"] == settings:
+                return checkpoint
+        seed_data = record(seed)
+        write(dest / "profile.json", settings)
+        write(dest / "chart.json", seed_data["chart"])
+        run(sys.executable, "-u", driver, "--source-topic", source, "--profile", dest / "profile.json",
+            "--chart", dest / "chart.json", "--port", port, "--out-prefix", dest / "fixed",
+            "--amplitude", amplitude, "--warp-reference", amplitude, "--modes", count,
+            "--angular", 32 * count, "--audit-angular", 64 * count,
+            "--nodes", 701, "--max-nodes", 7000 if count == 32 else 6500,
+            "--tol", "2e-8", "--bc-tol", "1e-8", "--physical-bc-tol", "1e-10",
+            "--restart", seed, "--fixed")
+        if not record(checkpoint).get("solver_success"):
+            raise RuntimeError("Original fixed solve did not return " + name)
+        return checkpoint
+
+    if args.fixed_checkpoint:
+        checkpoint = args.fixed_checkpoint.resolve()
+    else:
+        stage("design_through_q16", design / "q160-m14.json.gz")
+        for amplitude, count in [(17, 16), (18, 16), (19, 18), (20, 20)]:
+            stage("q%d_secant" % amplitude, secant / ("q%d0-m%d.json.gz" % (amplitude, count)))
+        q20 = fixed("fixed-q20-m24", secant / "q200-m20.json.gz", 24, 0.20, manifest["frozen_q20_profile"])
+        checkpoint = q20
+        if case == "q22":
+            q18 = fixed("fixed-q18-m20", secant / "q180-m16.json.gz", 20, 0.18, manifest["frozen_q18_profile"])
+            previous, earlier = q20, q18
+            for amplitude, count in [(21, 26), (22, 28)]:
+                prefix = secant / ("q%d0-m%d" % (amplitude, count))
+                checkpoint = prefix.with_suffix(".json.gz")
+                if not checkpoint.exists() or not record(checkpoint).get("solver_success"):
+                    run(sys.executable, "-u", SCRIPTS / "smallcut_secant_launcher.py", "--numerical-script", driver,
+                        "--source-topic", source, "--profile", design / "profile.json", "--chart", design / "chart.json",
+                        "--port", port, "--out-prefix", prefix, "--amplitude", amplitude / 100,
+                        "--warp-reference", amplitude / 100, "--modes", count, "--angular", 32 * count,
+                        "--audit-angular", 64 * count, "--nodes", 401, "--max-nodes", 7000,
+                        "--tol", "5e-6", "--bc-tol", "1e-7", "--physical-bc-tol", "2e-9",
+                        "--restart", previous, "--restart-second", earlier)
+                if not record(checkpoint).get("solver_success"):
+                    raise RuntimeError("Second secant continuation did not converge")
+                previous, earlier = checkpoint, previous
+            checkpoint = fixed("fixed-q22-m32", previous, 32, gauge, frozen)
+
+    r = record(checkpoint)
+    cfg = r["config"]
+    expected_cut = dict(physical["cut"], _prefix_bridge=frozen["prefix_bridge"])
+    if not (r.get("solver_success") is True and r["frozen_profile"] == frozen
+            and r["gauge_amplitude"] == r["warp_reference_q"] == gauge
+            and cfg["modes"] == modes and cfg["base_mode"] == 2 and cfg["fixed_metric"] is True
+            and r["physical_tail_parameters"] == physical["parameters"] and r["physical_tail_cut"] == expected_cut):
+        raise ValueError("Checkpoint differs from the published mode-two fixed physical problem")
+    write(chart, r["chart"])
+    hfile = work / (case + "-H.json")
+    run(sys.executable, TAIL / "extract_H.py", checkpoint, "--source-topic", source, "--output", hfile)
+    trace = read(hfile)
+    if trace["modes"] != list(range(2, 2*modes+1, 2)) or len(trace["H"]) != modes or trace["sigma"] != -1:
+        raise ValueError("Incomplete physical cut trace")
+    outcome = dict(target=case, modes=modes, delta=frozen["delta"], actual_q=r["actual_primary_amplitude"],
+                   linear_port_fixed_prefix=str(checkpoint), prefix_sha256=digest(checkpoint),
+                   height_sha256=digest(hfile), stage="linear_port_prefix", true_coupled=False)
+    receipt = work / "result.json"
+    write(receipt, outcome)
+    tail_cfg = read(TAIL / "smallcut_original_m8_config.json")
+    tail_cfg.pop("valleyControlsPadTo")
+    tail_cfg.update(physical["parameters"], modes=modes, quadrature=16*modes, linearSteps=2048)
+    config = work / (case + "-tail-config.json")
+    write(config, tail_cfg)
+    coupled = work / (case + "-actual-coupled")
+    worker = source / "scripts/78718-prefix-tail-tangent-fourier-worker.mjs"
+    run(sys.executable, "-u", COUPLING / "couple_smallcut.py", "--source-topic", source,
+        "--prefix-driver", driver, "--coupler-source", COUPLING / "db6f-prefix-coupled.py",
+        "--worker", worker, "--profile", profile, "--chart", chart, "--port", port,
+        "--tail-config", config, "--restart", checkpoint, "--out", coupled, "--amplitude", gauge,
+        "--warp-reference", gauge, "--modes", modes, "--angular", 32*modes, "--audit-angular", 64*modes,
+        "--nodes", len(r["mesh"]), "--max-nodes", 7000, "--fixed", "--tol", "2e-8", "--bc-tol", "1e-8",
+        "--physical-bc-tol", "1e-10", "--inner-verbose", 1, "--warmup-kind", "full-vector",
+        "--warmup-scales", 0.0001, 0.0003, 0.001, 0.003, 0.01, 0.02, 0.03, 0.04,
+        0.045, 0.05, 0.055, 0.06, 0.0625, 0.065, 0.0675, 0.07, 0.075, 0.08, 0.1,
+        0.15, 0.20, 0.30, 0.45, 0.6, 0.75, 0.9, 1)
+    result = read(coupled / "summary.json")
+    seam = result.get("tail_seam", {})
+    ok = (result.get("solver_success") is True and seam.get("tail_converged") is True
+          and result.get("frozen_profile") == frozen and result["config"].get("actual_nonlinear_tail") is True)
+    outcome.update(stage="finite_nonlinear_coupled_return" if ok else "nonlinear_attempt",
+                   true_coupled=ok, accepted_tail_scales=[a["scale"] for a in result.get("warmups", [])],
+                   last_error=result.get("error"), coupled_summary_sha256=digest(coupled / "summary.json"))
+    write(receipt, outcome)
+    print(json.dumps(outcome, sort_keys=True), flush=True)
+    if not ok:
+        raise SystemExit(2)
+    run(sys.executable, SCRIPTS / "smallcut_endpoint.py", "--recovery", recovered,
+        "--checkpoint", coupled / "prefix.json.gz", "--port", port, "--output", coupled / "prefix-endpoint",
+        "--angular", 32*modes)
+
+
+if __name__ == "__main__":
+    main()
