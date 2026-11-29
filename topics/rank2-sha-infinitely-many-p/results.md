@@ -99,3 +99,7 @@
 ### R1077§5：保完整C角色的两源Weil转移及全驯野留数
 
 全κ平移与真实Weil互反精确给Xκ_*π_*{V,F₂}=−Xκ_*{V_h,WλVκ}；两个有限C角色互补，648驯点及所有野点均保。 [同编号全文](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。
+
+### R1077§6：原C中性固定梯度非零与单槽native的完整零
+
+同一R′_h给真实中性Cauchy全和非零；CDκ与原CB8又逐盘使单槽native部分为零。剩余p-Δ角不可由共同参数协变消掉。 [同编号全文](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。
