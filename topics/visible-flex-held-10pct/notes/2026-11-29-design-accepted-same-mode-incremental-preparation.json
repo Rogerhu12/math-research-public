@@ -1,0 +1,66 @@
+{
+  "kind": "accepted_same_mode_incremental_complete_ext4_preparation_source_only",
+  "source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prepare_incremental_same_mode_ext4_stage.py",
+    "sha256": "ee1db4848f766d44cd5ed945c45c819d01d623da58bfe3b1e816af1ae47007ad",
+    "bytes": 5227
+  },
+  "actual_source_only_receipt": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/incremental-same-mode-preparation-source-check-20261129-a/source-only-check.json",
+    "sha256": "7134b0b7d4a2291fc996168a8b22aeb653229a8ad3a53a7b76e95bd3716fb5bc",
+    "bytes": 1312
+  },
+  "actual_checks": [
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-u",
+        "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prepare_incremental_same_mode_ext4_stage.py",
+        "--describe"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 4979,
+      "stderr_bytes": 0
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-u",
+        "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prepare_incremental_same_mode_ext4_stage.py",
+        "--help"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 2061,
+      "stderr_bytes": 0
+    }
+  ],
+  "seconds": 2.0265420170035213,
+  "maximum_child_RSS_KiB": 63872,
+  "original_preparation": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prepare_complete_same_mode_ext4_stage.py",
+    "sha256": "40ab1676aa142e13992658674ad949bde3550cccc0802aadfcdd8474a354e492",
+    "bytes": 14447
+  },
+  "actual_incremental_entry": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_incremental_complete_ext4_driver.py",
+    "sha256": "15a42bd459b9ba1f445fc5044908827697b6cd5edcf151ea2521fd13e217d603",
+    "bytes": 15128
+  },
+  "actual_budget": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/incremental_complete_jacobian_memory_budget.py",
+    "sha256": "8593fa9cb7259a6fbfdb7af13ade51138d40a695699b9e1cec2499c69e36c4f3",
+    "bytes": 9749
+  },
+  "scope": "Only the next execution source, complete scheduling budget and explicit source metadata differ; inverse transformation restores the entire frozen original accepted-stage preparer.",
+  "original_accepted_field_joined_owner_same_mean_full_saved_cubic_and_full_state_gates_retained": true,
+  "original_strict_tolerance": 2e-07,
+  "original_external_RAM_margin_MiB": 512,
+  "original_minimum_disk_reserve_MiB": 128,
+  "complete_new_stage_prepared": false,
+  "new_model_core_RHS_Jacobian_BVP_or_predictor_called": false,
+  "current_running_session_modified": false,
+  "current_session": 71434,
+  "highest_whole_BVP_accepted_lambda": 0.128,
+  "unaccepted_lambda256_not_used_as_accepted_anchor": true,
+  "actual_next_accepted_run_and_join_still_required": true
+}

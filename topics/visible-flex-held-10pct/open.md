@@ -6,6 +6,8 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[真接受后的同M完整incremental执行准备](notes/2026-11-29-design-accepted-same-mode-incremental-preparation.md)：ee1db源root全文核，原40ab全接受/真实owner终结/同mean/PPoly/全部节点门保，四来源变换可逆；只明确15a/8593全相位预算。compile/describe/help真0，无预测/模型/候补，不把当前未接受.256充accepted锚。
+
 [首完整M48 QR与完整时间来源原件保存](notes/2026-11-29-first-M48-QR-and-complete-time-source-recovery.md)：13完整原件1931933B/14create真成功，guard11→actual12，351件97574809B、旧338映射逐对象不变且全新原件/副本再核。首QR/方向/完整首Newton与时间来源/旧pin拒绝均保，零最终BVP或时间完成冒认。
 
 [首完整M48增量QR与原方向真实返回](notes/2026-11-29-design-M48-first-complete-incremental-QR-and-direction-return.md)：229003维/77403014项的完整CSR于elapsed821.326s返；构造894.517s、原方向901.639s返，1577record/6314array及全部endpoint齐，三全pass的forward/back各4731次。原normwise4.767956361909215e−26/componentwise1如实保留，HWM1127088KiB仅此前观测；四完整已完成event独立原字节保存，不复制活trace、不冒最终接受。

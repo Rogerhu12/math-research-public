@@ -4,7 +4,7 @@
 
 ## 1. 规则、授权与完成门
 
-- 最近实际pull后双README已读锚 `b4ad24d5cb6b4e38307f6aeaaf60b0c5a8bd9f21`（2026-11-29 04:36 UTC）。
+- 最近实际pull后双README已读锚 `d74980216865d511f39b951a9e089756443addca`（2026-11-29 04:36 UTC）。
 - 私库04:24:11.346422 UTC真pull，已读4601ac1bc44316ecf2e994ffb41b9c93cc391243；根/课题README空diff。QUEUE本会话/2026-11-29进行中；最迟05:24再pull。
 - 两库至少每小时pull；每结论单commit/push，push前pull/rebase后核双README，变更只读diff立即执行并记锚。NFF/fetchfirst/cannotlockref立即循环，不force。PAT只CLI。H<10KB/单MD<100KB/课题<200MB；§15可再生数组不进Git/Release；§12不加审批或重复门；§16新agent明确gpt-6.2-astra/ultra/forknone。已见API/Actions403不换端点规避，CLI Git正常。
 - 完成须同完整g/参数/t域的闭连通C²嵌入连续族；D=diamF0，H有内点/径≥.2D/逐点固定；不对齐δhold≥.1D、全E3含反射δE>0、全时reach≥.03D、全域全时metric≤1e−6。同g空间/频率/时间精化至机器或求解容差，多t小网格及明确严格存在差距，随后提高比例。两δ可异时；λ<1、有限pair、条件预算、源码准备不算完成。
@@ -20,6 +20,8 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129，0700普�
 完整初猜来自M40→M48真port e60ad295/N1024和全1579×145 lift3fdb8bd1/dc557266：102×4640全部六jet原门通过，共同mean/完整p/47scale/参考系数1保。此初猜与M40来源未接受。M40最终30122真0/1579点RMS1.9916984393790988e−7、BC9.444048874635187e−13过，但全metric1.2172887152626452e−6真拒；全run/raw/physical8d35/7e45/6b1c已保存。
 
 最高完整接受仍R87 λ=.128/M24/1185点/mean1168/metric6.362597622681736e−7/run683d916f。设计q=warp=.012,k=.5,S=.675,b=.3、phase4/5、held27/50、六缓坡；线性δ=.06809451565377872已付。M32→M40首遗漏频率96→120支持此次升模，但不能把全部metric归因角截断。若本次整体metric略超且内层收敛，优先同完整M/同最终场收紧tol检验径向影响；原scaled RMS不可直接当归一metric或C²误差。源若需改tol须独立明示，绝不热改活代码。
+
+[接受后同M incremental准备](notes/2026-11-29-design-accepted-same-mode-incremental-preparation.md)ee1db完整保40ab真accepted/owner join/原PPoly/mean/全部节点门，仅选15a/8593及来源metadata；四逆变换全文同原main，compile/help/describe真0。未接受.256不生成预测或owner，tol2e−7不变。
 
 ## 3. λ1之后的实际完整链
 
