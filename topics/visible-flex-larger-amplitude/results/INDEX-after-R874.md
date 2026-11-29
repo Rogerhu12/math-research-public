@@ -207,3 +207,7 @@
 ## Run110 — 真连续弧长、实际驻留和同一物理位置的两导
 
 [完整全交付](../computations/run110-continuous-material-dwell-torus-delivery.json)51789B/Git819c30b7d83bde5555ae752390ffa02089bc7ca6，49科学/65交付与49078B请求、8723Bworkflow。新9py含真实六纤维正分配、正Bernstein/analytic reserved原函数、带括区的同一弧长隐式逆、移动接合两jet和全实际Cartesian矩阵/JVP/转置。全材料cov由真dwells与连续曲线积分组成，native/doubled误差独立测；原radius.17/五弧/全六方向/两实际CK/自己的F0保持。原18/三冻17,33,65/独立1,1.5,2/207相21网，实际run待回执；完整全相CK和曲面法管仍未证。
+
+## R907 — 全镜像初球、两真拱帽与四整肩正斜经线
+
+[完整证明](R907-mirror-concave-compression-integrable-disk-arches-and-positive-slanted-fibers-through-both-complete-shoulders.md)，28508B/Git44c074f8ba950dd92a60aed95df3befe472af027。真实闭初球D0<33/初及参考r1；指定帽/中央全签法球付齐。每标号真三维端弦余量>.076、正纵分量及无原子b/χ令实际差积分严格凸/强制，唯一ρ>0积分付全斜经g与真两端2jet；完整shot held>6.92、握>18、全E3非同余。另两Gram/shot浸入与全法管欠付。最终附R914原平台精确连续障碍，111只prepared；有限原函数修正重测全部三Gram，绝不带入理想guu。
