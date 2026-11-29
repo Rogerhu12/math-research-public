@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** e2fc5b6890cf9d4f05c9ea83d9f19273b5a52d51（2026-11-29T03:21:54.297453+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** d0d2a2ef6b68ff657b99967bc0018a720674f6fd（2026-11-29T03:23:46.478317+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE状态按用户授权已更新并复核；私有核验回执保留在私有工作范围。
 - **执行环境：** 2026-11-29 02:35 UTC本地恢复且public clean；02:31短暂失联间2760已由Actions真实pull/push完成，现回终端git，所有已执行数学不重跑。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-first-NV-32-source-2825-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-lowest-leaf-long-cut-2830-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -67,6 +67,6 @@
 
 - 原A单射/稠密像/拟幂零/非紧，普通M未知。真迹类Ky全目标稠密、核Cy⊥；每个非零像对全T循环，所有proper闭T不变L拉回=Cy⊥，此族像交点零。Cy⊥非零未付；RanKy∩RanJ0及同源Abel平方费/log→∞已付，不外推W。D非闭/固定费非localizing/闭包R无紧及MASA门冻结，未知M额外代数保持开。
 - 同源累计log费Θ(n⁵)、全尾q|pk、M有限头非Fredholm/无尾模补或幂不变闭补已付；不分裂M开，全尾不传未知限制。全C强*密度/喷射/UHF零交不付入域；指定正循环f的PXf全柱无界/C1∩Cf0/无可闭已付，普通分母路线冻结。
-- **原Haar普通格/根：** 强1/2/纯核3/4、混合原逆、任意m预选δ及m≤(3−ε)q全δ根发散保。新[模M隔离真实k2系数](results/R267-appendix-exact-second-root-order-coefficient-and-unrestricted-head-schur-range.md)：q≥d+4、e=2^m−v≥2^(d+4)使root阶只能2，popcount只留p首一项；fK=−b²α^(d+2)(d+2)!/(8a^1.5βb)精确无余。真实借位/全cut付20330·16^(m0+m)+1.5t增益，接旧定理给任意m全δ同列Schur发散。余大m极小e及其他闭根继续。
+- **原Haar普通格/根：** 强1/2/纯核3/4、原混合逆/预选δ保；m≤(3−ε)q全δ及e≥2^(d+4)任意m已付。新[最低叶双圆/长截断](results/R267-appendix-lowest-leaf-two-circle-long-truncation-and-near-odd-root-column-cost.md)：ω=log[bαβv/(16δβM)]/e≥800·16^m0·8^J时，外圆控制全高叶/多项式尾、内圆奇零数，T=2^J−1真βT亏≤20V，原coef≥exp(ωT/8+70V)，全cut只付logω。M/e≥4·8^q给全δSchur发散；可能有界列仅余m/q→3且e<2^(d+4)，其他闭根开放。
 - 真GR=RT+Q与全C自伴域可付P=RQ入域；q∤p的Q=FZR+KR第一阶整类已排，原q²结式/R171/Puiseux范围保档。真实gauge识别开。原第一正则器ell1时C∩UHF单位、非ell1全喷射平坦，不付另一分母的未知限制。
 - Haar解析循环闭包/真源费、同向量非对称双幂分类及解析单位多项式增长排除已付。非循环g、真实Green/紧扰动/负整数边界、未知域、同forcing/carry、子商损失及N=M开；全H稠密不传未知限制，正常态不代边界奇异态。

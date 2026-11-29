@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [最低叶双圆奇零数与原长截断费用](results/R267-appendix-lowest-leaf-two-circle-long-truncation-and-near-odd-root-column-cost.md)：准确β_(2^J−1)、完整Q尾与原根全尾；M/e≥4·8^q覆盖全部δ，剩余有界列须靠近m/q=3。
+
 - [第一 NV 因子的完整 8×32 原输入](notes/2026-11-29-unit211-W-b0-f-positive-first-NV-factor-inverse-u-eight-by-thirty-two-original-fields-mod1009-8542-input.md)：真实 dual 第一均值及NV/Lb普通标签；无撤回Bv支持，整ζ和全部因子预定一次输入，未执行。
 
 - [真实根级数第二阶精确隔离与无头长上界范围](results/R267-appendix-exact-second-root-order-coefficient-and-unrestricted-head-schur-range.md)：模次数与popcount给无余项原系数；保e≥2^(d+4)，任意m、全部δ和同列复Schur根列发散。
