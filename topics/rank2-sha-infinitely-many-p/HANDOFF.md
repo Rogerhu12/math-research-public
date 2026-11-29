@@ -12,8 +12,8 @@
 - 最新实际pull --rebase：公开14:53:03 UTC/main 4f3f76f19ae94089e63dae8b9ba04980dae3e81b（2026-11-29），私库14:53:10 UTC/main 8a2cd9b843682a141ea566dbbeda788acdd5193b（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 **实际pull曾于14:53恢复；14:57执行器再次断连。** 10:55—14:42不可用期间依根README8用API逐条保存小文本，所有快照均未冒作pull。14:42短暂恢复后重建两库blob:none/稀疏/256历史；满盘阻断index/ref后活动gitdir/index/objects/工作树全置tmpfs，旧持久草稿保留。首两库成功公开14:53:03、私库14:53:10；最新实际提交见上。14:57创建提交进程被执行服务拒绝，API确认尚无该结论，恢复备用提交。完整经过及恢复路径见[恢复记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。恢复后检查残留修改、实际两库pull、只读README差异；API不计pull。
-2026-11-29 15:16:45 UTC备用通道已读公开 f77bfc802eea35aa11b3ee74f3a6a0974668914e、私库 772879535eeb638a269d2642a99796096439750f；四README同blob、QUEUE保持。API不是pull。
-已推R295至§56及§§58–74（§57待原稿）、R1077至§47、R1078至§37及§§41–48（§§38–40待原稿）。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
+2026-11-29 15:17:42 UTC备用通道已读公开 8bb4b273a43f8c5f275cb5b02ba367d81ce8aae9、私库 e815c8c5383f50a7f270c5e34b93f1e5fdaa1b01；四README同blob、QUEUE保持。API不是pull。
+已推R295至§56及§§58–75（§57待原稿）、R1077至§47、R1078至§37及§§41–48（§§38–40待原稿）。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -28,9 +28,9 @@ R1077至§47，真实满导子/两七图/D4双CM/全F驯权详[双二次余循�
 
 ## 原 S 的独立直接门
 
-R295已推至§56及§§58–74，§57原稿待恢复；[完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。原S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)，X=x³、s6=1；R303给2+corankSha≤2ordJ，原J′特征零非零足够。全p-core/θ/平滑保全。
+R295已推至§56及§§58–75，§57原稿待恢复；[完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。原S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)，X=x³、s6=1；R303给2+corankSha≤2ordJ，原J′特征零非零足够。全p-core/θ/平滑保全。
 [固定半权续卷](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)§§58–68保全Heis/T、所有p极与真框：J′⇔第二compact c′非零，O值不可代类；六阶21/2被全T消去，首相容p+1窗半阶仍乘旧s_d门。§§69–71由同一Kato全野角色、cyclic迹和真有标ST作用得F=C_p A_p^σ(D)H，C_p单位，D=q_ac⋆γ−1，坏⇒F∈D⁴R；水平PF非有界框。§72原Igusa C W=V_IW、C²W=W；§73真实lower d=p+1和µ=0给λ<p时ord F=dλ，<4d仍是旧单位门。
-新二阶全谱：§74真末野差的阶及完整Galois共同相位证明所有同导本原参考读数非零，未假设两塔不交。
+新二阶全谱：§74真末野差的阶及完整Galois共同相位证明所有同导本原参考读数非零，未假设两塔不交。§75全部物理谱的整余式R_n给b₂≡q²R_n″(q)/2(modpⁿ)，极限是原b₂；不只检测单位。
 
 ## 固定 E±89 的两条真实源
 

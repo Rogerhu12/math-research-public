@@ -352,3 +352,7 @@ K=−15的两个父均权一，靶属周期由两固定二次扭的精确L/Ω=4�
 ### 2026-11-29 15:16:45 UTC — R295 §74
 
 真实符号迹保p倍与−号；末野lower break给参考原值差的确切阶，排周期降层。任意野根Galois共轭在两物理源上只作同一驯相位和同一平移，因此每个同导本原参考读数都非零；没有假设环类层与cyclotomic层不交。 [全文](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。单结论即推；备用API公开f77bfc802eea35aa11b3ee74f3a6a0974668914e、私库772879535eeb638a269d2642a99796096439750f，四README/QUEUE保持；最新实际pull公开14:53:03/私库14:53:10，14:57执行器再次断连。
+
+### 2026-11-29 15:17:42 UTC — R295 §75
+
+对任意n个真实可用导层，全部物理L比的Lagrange插值正是B(X)=C_p A_p^σ(q/X−1)的整Weierstrass余式。P_n(q+Z)前三项均含p^n，故 b₂≡q²R_n″(q)/2 modp^n，逐n回原b₂本身；允许任意非单位阶，但无穷p的总和非零仍缺。 [全文](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。单结论即推；备用API公开8bb4b273a43f8c5f275cb5b02ba367d81ce8aae9、私库e815c8c5383f50a7f270c5e34b93f1e5fdaa1b01，四README/QUEUE保持；最新实际pull公开14:53:03/私库14:53:10，14:57执行器再次断连。

@@ -225,3 +225,7 @@
 ### R295 §74：同导本原参考谱全部非零及完整Galois相位
 
 **已证明。** 真实符号迹保p倍与−号；末野lower break给参考原值差的确切阶，排周期降层。任意野根Galois共轭在两物理源上只作同一驯相位和同一平移，因此每个同导本原参考读数都非零；没有假设环类层与cyclotomic层不交。 [完整证明](../results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
+
+### R295 §75：原二阶系数的全谱等式和任意整精度
+
+**已证明。** 对任意n个真实可用导层，全部物理L比的Lagrange插值正是B(X)=C_p A_p^σ(q/X−1)的整Weierstrass余式。P_n(q+Z)前三项均含p^n，故 b₂≡q²R_n″(q)/2 modp^n，逐n回原b₂本身；允许任意非单位阶，但无穷p的总和非零仍缺。 [完整证明](../results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
