@@ -33,8 +33,9 @@ function field(x){return q(x.exact)}
 function certificate(early){
  const ref=.985,bottom=-.225,edge="1.881",end="2.022",speed="1.000000013",curvature="5.547266";
  const lmin=.958,lmax=1.015,hmin=-.43,hmax=-.175,emin=1.25,emax=1.8715;
- const baseNorm="1.8795",originalNorm=div(sub(baseNorm,bottom),ref);
- requireTrue(cmp(originalNorm,"2.137")<0,"absolute original physical radius");
+ const baseNorm="1.8795",r25="2131902881202937/1125899906842624";
+ const originalNorm=small(div(sub(baseNorm,bottom),ref),r25);
+ requireTrue(cmp(originalNorm,"1.893511")<0,"absolute original physical radius");
  // Between 1.84 and 1.881 transport R354's actual W support from the first
  // endpoint. The original K bound holds on the final .186 of the cut:
  // end<2.022 implies 1.84 > end-.186 on this entire portion.
@@ -54,11 +55,11 @@ function certificate(early){
  const dl=big(sub(ref,lmin),sub(lmax,ref)),dh=big(sub(bottom,hmin),sub(hmax,bottom));
  const loss=add(mul(dl,originalNorm),dh),support=sub(".39365",loss);
  const baseZ=sub("1.518",mul(ref,mul(speed,sub(end,emin)))),z=sub(baseZ,loss);
- requireTrue(cmp(support,".1245")>0&&cmp(z,".488")>0,"all transformed supports and arm height");
+ requireTrue(cmp(support,".13184467")>0&&cmp(z,".49529")>0,"all transformed supports and arm height");
  const k=div("8.46256000000001",lmin),kouter=div("8.46256000000001",.975);
  requireTrue(cmp(mul(k,".113"),1)<0&&cmp(mul(kouter,".115"),1)<0,"new curvature and its stronger subbox");
  requireTrue(cmp(emax,"1.8721644")<0,"latest chosen cut remains native");
- const constants={base_extended_W_lower:.39365,new_W_lower:.1245,new_z_lower:.488,
+ const constants={base_extended_W_lower:.39365,new_W_lower:.13184467,new_z_lower:.49529,r25_whole_original_radius:r25,
   max_intrinsic_curvature:decimal(add(k,".000000000001")),support_change_upper:decimal(add(loss,".000000000001")),
   reference_close:decimal(close),reference_left:decimal(left),cut_interval:[emin,emax],
   lambda:[lmin,lmax],height:[hmin,hmax],full_radius:.113,strong_subbox_lambda_lower:.975};
