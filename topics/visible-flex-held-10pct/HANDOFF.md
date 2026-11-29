@@ -1,31 +1,29 @@
 # HANDOFF — Astra-held10-7c4e33ee-20261128
 
-**进行中、未完成。** 接 Astra-held10-06bbeb39-20261126。所有已登记结论不重做；不停在阶段、时限或缺输入。root独占Git/H/log/open/保存；design独占实际数值；analytic核完整时间/核心；tail补同g整闭图消费。完整旧SHA/路径/事实沿[上一H](notes/2026-11-29-handoff-after-lambda512-third-QR-terminal.md)递归，原记录未删除。
+**进行中、未完成。** 接 Astra-held10-06bbeb39-20261126。所有已登记结论不重做；不停在阶段、时限或缺输入。root独占Git/H/log/open/保存；design独占实际数值；analytic核完整时间/核心；tail补同g整闭图消费。完整旧SHA/路径/事实沿[上一H](notes/2026-11-29-handoff-before-retained-incremental-recovery.md)递归，原记录未删除。
 
 ## 1. 规则、授权与完成门
 
-- 最近实际pull后双README已读锚 `e6be760d2bd480372ad0d5c0980098fa367b32a9`（2026-11-29 05:37 UTC）。
-- 私库04:57:44 UTC真pull，已读c1013114738f8deeb8bbc736d68bf84a70e47d75；根/课题README空diff。QUEUE本会话/2026-11-29进行中；最迟05:57再pull。
+- 最近实际pull后双README已读锚 `749c940fdf5e0db7f414feb5b71bfd758a1cf0fa`（2026-11-29 05:43 UTC）。
+- 私库05:38:24 UTC真pull，已读760a84e66cc86504ccacb4e031fbd761eb9a3d67；根/课题README空diff。QUEUE本会话/2026-11-29进行中；最迟06:38再pull。
 - 两库至少每小时pull；每结论单commit/push，push前pull/rebase后核双README，变更只读diff立即执行并记锚。NFF/fetchfirst/cannotlockref立即循环，不force。PAT只CLI。H<10KB/单MD<100KB/课题<200MB；§15可再生数组不进Git/Release；§12不加审批或重复门；§16新agent明确gpt-6.2-astra/ultra/forknone。已见API/Actions403不换端点规避，CLI Git正常。
 - 完成须同完整g/参数/t域的闭连通C²嵌入连续族；D=diamF0，H有内点/径≥.2D/逐点固定；不对齐δhold≥.1D、全E3含反射δE>0、全时reach≥.03D、全域全时metric≤1e−6。同g空间/频率/时间精化至机器或求解容差，多t小网格及明确严格存在差距，随后提高比例。两δ可异时；λ<1、有限pair、条件预算、源码准备不算完成。
 
-## 2. 真接受 .256/M48；.512第三QR工程终态待同点恢复
+## 2. 真接受 .256/M48；.512第三QR工程终态后的同点恢复
 
-ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129，0700普通ext4/dev65056，owner af689fae…。R87设计q=warp=.012,k=.5,S=.675,b=.3、phase4/5、held27/50、六缓坡；线性δ=.06809451565377872已付。
+ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129，普通ext4/dev65056，owner af689fae。R87 q=warp=.012,k=.5,S=.675,b=.3、phase4/5、held27/50、六缓坡；线性δ=.06809451565377872已付。
 
-[.256原门真接受](notes/2026-11-29-design-lambda256-M48-strict-accepted.md)：71434/bec91a真0，owner04:43:46.758840真join0/remaining0/signals[]，2259.855634s/kernel HWM1220104KiB；完整1717点/145状态/48p，RMS1.9916980017373248e−7≤2e−7，BC4.768649745586807e−12≤2e−9，3582×2320原有限metric6.846617353797747e−8≤1e−6。两完整J/QR、8solve/4Newton/minα.25，原临时CSR/factor真清。最高有限设计接受=.256，不冒连续闭族。
+[.256原门真接受](notes/2026-11-29-design-lambda256-M48-strict-accepted.md)：71434/bec91a真0，owner04:43:46.758840真join0/remaining0/signals[]，2259.855634s/kernel1220104KiB。完整1717×145/48p，RMS1.9916980017373248e−7≤2e−7、BC4.768649745586807e−12≤2e−9、3582×2320有限metric6.846617353797747e−8≤1e−6。run=ROOT/M48-strict-lambda256-incremental-full-J-20261129-a/original-prefix/run.json，ab28328112d247e8832ef16cf457609492e6898f6212b25d522bd44342bd56c4；raw d83590ce/physical80e243a1完整原件全存。最高全门设计接受=.256，非闭族。M40 metric1.2172887152626452e−6真拒，只旧初猜；M48原port e60ad/全lift3fdb/dc557不重做。
 
-接受run=ROOT/M48-strict-lambda256-incremental-full-J-20261129-a/original-prefix/run.json，ab28328112d247e8832ef16cf457609492e6898f6212b25d522bd44342bd56c4；raw d83590ce、physical80e243a1完整SHA/路径见note。全部61终态原件及清单a3fe8335已保存。M40最终metric1.2172887152626452e−6真拒，只旧初猜；M48原port e60ad/全lift3fdb/dc557不重做。
+[.512真实入口](notes/2026-11-29-design-lambda512-M48-incremental-actual-start.md)：ee1db由真.256锚/原accepted_original/owner/全mean/PPoly准备；98651于04:45:34.757081真start。259绑定command a70c83579921752b4fbddda762208bd404c72a86d823e68d8180a264f37be216，ROOT/M48-lambda512-incremental-full-J-preparation-20261129-a/command.json。完整1717×145/48p初猜76d66、15a/7633/8593、tol2e−7/RHS8/全部原门保持。
 
-[唯一.512后继](notes/2026-11-29-design-lambda512-M48-incremental-actual-start.md)：ee1db实际通过原accepted_original/完整mean/真owner，56765/d902ec真0。98651于04:45:34.757081真start（660997），PID/PGID/SID6/start4185635；command ROOT/M48-lambda512-incremental-full-J-preparation-20261129-a/command.json，a70c83579921752b4fbddda762208bd404c72a86d823e68d8180a264f37be216/259绑定。全1717×145/48p初猜76d66为单accepted raw原分支，无伪secant。numeric=ROOT/M48-lambda512-incremental-full-J-20261129-a/original-prefix。15a/7633/8593、tol2e−7/RHS8/原全部门保持。
+[第三QR真实终态](notes/2026-11-29-design-lambda512-M48-third-QR-engineering-terminal.md)：98651/dfb76c真247，owner05:23:33.907548真join−9/remaining0/signals[]，terminal b10a7c5e，2279.152503s；kernel1197476KiB/sample1226424320B，不判OOM或数学失败。三完整CSR、两完整QR/五solve已返，第三factor仅start。三Newton α1/2^-16/2^-11完整0fdb/08b1/445dc；最新445dc与preJ3同，全BVP未返。62sealed原件已全存。numeric目录ROOT/M48-lambda512-incremental-full-J-20261129-a/original-prefix。
 
-[.512第三完整CSR后的真实工程终态](notes/2026-11-29-design-lambda512-M48-third-QR-engineering-terminal.md)：98651/dfb76c真exit247；owner05:23:33.907548真join child−9，2279.152503s，remaining0/signals[]、WNOWAIT后cleanup再reap，terminal b10a7c5e。kernel1197476KiB/sample1226424320B，不判OOM或数学失败。三完整CSR已返、前两完整QR/五solve已返，第三factor仅start未return。三Newton α1、2^-16、2^-11完整0fdb/08b1/445dc；最新445dc与preJ3同，仍非全BVP接受。
+第三CSR全部1716区间/endpoint/参数、postprune1/readonly布局齐；完整1010999296B backing在numeric/complete-jacobian-storage/complete-jac-csr-n163k7rx/all-arrays.bin。candidate16605a70明确safe=false；只清未完factor/storage-disposition80e193，原CSR不动。[第三QR只读](notes/2026-11-29-tail-lambda512-third-QR-storage-observation.md)末两replacement按730220B/record推23/46组，非库存返回；原672809280B完整edges已计预算，无具体死引用缺陷、原因未知。[域观察](notes/2026-11-29-analytic-lambda512-frenet-domain-backtracking.md)120记录/611b中27真Frenet异常=16+11，只首失败分块margin负值，无位置；原21α/24轮/8fresh/SciPy外层仍保，工程终止不二分λ。
 
-第三完整CSR含1716区间/全部endpoint/参数，postprune1/只读三数组布局齐；1010999296B backing保为候选，retained-complete-CSR-candidate.json/16605a70明确safe=false。真实join后原cleanup仅清未完factor，不动CSR；storage-disposition80e193。62sealed小原件/完整状态清单3503db9a已全保存，第三步已保存。design独占核最窄同点完整CSR reader→15a恢复，analytic/tail只读核绑定和真实阶段；尚无新数值owner。工程终止不二分λ，原全节点/模数/mean/β/所有门保持。备用a63c仅source-only、未选未跑。
+[同点完整CSR新adoption](notes/2026-11-29-analytic-incremental-retained-complete-CSR-source-adapter.md)：helper30918c3925f73b1ae6ad19d47495ba2082718b38e74046bcdacca562b765577e已全文审，ee65七完整reader/firstJ方法原对象继承，只接原7633实际policy属性；历史prune1/本次0、全hash/state/source/preJ门、后续fresh J、全部QR/solve/refinement保，旧backing只读无盘/RAM信用。8812ab source-only真0，真实三资源选择/adoption/event推导/逆序恢复齐，未消费candidate/矩阵。完整Corder初猜c7c3c8/原identity096c/独立a001已真返回，原445dc不改。
 
-[第三QR存储只读核查](notes/2026-11-29-tail-lambda512-third-QR-storage-observation.md)：封存journal第三段5记录，已实际替换16795060/33590120B；按原每record730220B推23/46组，不是完整库存或factor返回。原1716 initial edges672809280B已计预算，匿名RSS867758080→851652608仅时点观察；未见具体死引用/释放次序缺陷，−9原因仍未知，不改原预算。
-
-[真实域回溯解释](notes/2026-11-29-analytic-lambda512-frenet-domain-backtracking.md)：不可变101140B/120完整phase前缀截至05:14:48.718868，54RHS中27异常=16+11，都是首先失败分块的Frenet margin=1−αF²<0，非ρ/metric，未记位置。原21个α、24轮/8fresh及refresh=α≠1完整保持；小步/局部返回不代整个BVP终态，工程−9不触数学二分。
+design独占恢复；c0af薄outer仅source-only通过，实际metadata prepare3513/51b284真1触发内层完整OS argv与剥控制参数后的argv不一致，无root/BVP/CSR。tail另核旧leader/source匹配与安装后save异常restore缺口；独立v2正做严格显式映射和修正，冻结c0af/30918不改。尚无新数值owner，不能贴旧fresh入口或将准备称恢复。备用a63c仅source-only未用。
 
 ## 3. λ1之后的实际完整链
 

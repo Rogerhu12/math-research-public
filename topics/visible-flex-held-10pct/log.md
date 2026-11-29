@@ -141,3 +141,8 @@
 ## 2026-11-29 05:36 UTC — Astra-held10-7c4e33ee-20261128 — 第三QR实际存储阶段只读核查
 
 [.512第三QR封存日志与存储生命周期核查](notes/2026-11-29-tail-lambda512-third-QR-storage-observation.md)：实际5条第三段事件中两replacement累计16795060/33590120B，按730220B/record推23/46组而非库存完成。全部1716初始edges672809280B原预算已付，实际回调正在释放；未见具体死引用/次序缺陷，不排除其他峰、不判OOM。保历史一次prune/本次恒等及首同点全hash门；root全文/19证据来源引用核同，未重算矩阵。
+
+
+## 2026-11-29 05:43 UTC — Astra-held10-7c4e33ee-20261128 — 同点完整CSR的原incremental适配
+
+[同点完整CSR接入原incremental QR的独立适配](notes/2026-11-29-analytic-incremental-retained-complete-CSR-source-adapter.md)：30918继承ee65七完整reader/firstJ方法原对象，只在真实7633 policy属性接入一次已核同点readonly CSR；保历史prune1/本次0及全source/state/hash/preJ门，后续全新J和原全QR/refinement不改。8812ab source-only真0/1.9535s、三资源/adoption/event派生及逆序恢复真核，0矩阵/model；root全文和全部原引用核同。实际outer仍另准备，不把source-only当首J消费。

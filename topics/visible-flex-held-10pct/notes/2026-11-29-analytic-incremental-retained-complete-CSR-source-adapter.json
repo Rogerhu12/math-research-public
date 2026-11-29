@@ -1,0 +1,135 @@
+{
+  "kind": "prepared_independent_ordinary_incremental_retained_complete_CSR_source_adapter",
+  "source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/incremental_postprune_csr_restart.py",
+    "sha256": "30918c3925f73b1ae6ad19d47495ba2082718b38e74046bcdacca562b765577e",
+    "bytes": 13580
+  },
+  "proof": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-29-analytic-incremental-retained-complete-CSR-source-adapter.md",
+    "sha256": "e6899d8b07154b0d2bd615dc72dcca8ebdf4170e513d61fa06123c862c98e5f0",
+    "bytes": 7342
+  },
+  "frozen_dependencies": [
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/retained_postprune_csr_restart.py",
+      "sha256": "ee65a76ed23a5697191f24399113488e801165274f304be01905266a1cc9b657",
+      "bytes": 42159
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/complete_incremental_active_page_factor.py",
+      "sha256": "7633d6864621e97cb2df968e27172f89733e4337ba7c1e7ddb11d5294b2d27fc",
+      "bytes": 15397
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_incremental_complete_ext4_driver.py",
+      "sha256": "15a42bd459b9ba1f445fc5044908827697b6cd5edcf151ea2521fd13e217d603",
+      "bytes": 15128
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/incremental_complete_jacobian_memory_budget.py",
+      "sha256": "8593fa9cb7259a6fbfdb7af13ade51138d40a695699b9e1cec2499c69e36c4f3",
+      "bytes": 9749
+    }
+  ],
+  "actual_source_only_execution": {
+    "tool_chunk_id": "8812ab",
+    "exit_code": 0,
+    "wall_time_seconds": 1.953520037,
+    "started_utc": "2026-11-29T05:38:32.733220+00:00",
+    "finished_utc": "2026-11-29T05:38:34.685565+00:00",
+    "report": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/analytic-incremental-retained-CSR-source-check-20261129-a/report.json",
+      "sha256": "93f8de4ac6c044b898f782c17a633d6a4c7c1a61a0dbf231330e72846421b576",
+      "bytes": 10598
+    },
+    "in_memory_compile_passed": true,
+    "help_exit_code": 0,
+    "describe_exit_code": 0,
+    "actual_module_function_install_and_reverse_restore_passed": true,
+    "original_constructor_record_callbacks_solve_and_complete_budget_body_retained": true,
+    "first_J_budget_main_derived_and_compiled_only": true,
+    "candidate_read": false,
+    "nodal_read": false,
+    "CSR_read_or_mapped": false,
+    "matrix_or_model_or_RHS_or_J_or_QR_or_BVP_or_audit_called": false,
+    "actual_first_J_attempted": false,
+    "actual_first_J_consumed": false
+  },
+  "complete_source_only_external_evidence": [
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/analytic-incremental-retained-CSR-source-check-20261129-a/report.json",
+      "sha256": "93f8de4ac6c044b898f782c17a633d6a4c7c1a61a0dbf231330e72846421b576",
+      "bytes": 10598
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/analytic-incremental-retained-CSR-source-check-20261129-a/help.stdout.txt",
+      "sha256": "f88c57ad777465898e0a8c8685c472959e764c1185f997e81426e0779e7ef6ef",
+      "bytes": 813
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/analytic-incremental-retained-CSR-source-check-20261129-a/help.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/analytic-incremental-retained-CSR-source-check-20261129-a/describe.stdout.txt",
+      "sha256": "fa33b9d6d0d7d58477e6fdf00c97fb7736aa536512fbdef8ced37fe94fe0d4d7",
+      "bytes": 6996
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/analytic-incremental-retained-CSR-source-check-20261129-a/describe.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    }
+  ],
+  "actual_scientific_inputs_already_reported_not_rechecked_in_this_source_test": [
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-20261129-a/original-prefix/retained-complete-CSR-candidate.json",
+      "sha256": "16605a70216d5d4d24f9a3ff475f6480e7b6692bb0b6a6470df6a9a1667c689d"
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-20261129-a/original-prefix/unaccepted-nodal-before-jac-0003.npz",
+      "sha256": "445dc0a1319fc609374c50c6bfd39b36dc15160795a79b758143e4a48623a883"
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-retained-incremental-preparation-20261129-a/literal-initial.npz",
+      "sha256": "c7c3c8a341a17b5efaa9608ce9c29e9cacc7cb53e47d83db88b21c77caea411e"
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-retained-incremental-preparation-20261129-a/complete-storage-identity.json",
+      "sha256": "096cfc836035ccb22718a915783913e9c80770ef24faa68ed2680c7bb4b03260"
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-retained-incremental-preparation-20261129-a/complete-replay-storage-identity.json",
+      "sha256": "a001d094db89444b43d9028159195b9d1821fa7e064984239ef2c87d36f2c155"
+    }
+  ],
+  "retained_scientific_contract": {
+    "lambda_value": "0.512",
+    "M": 48,
+    "n": 145,
+    "m": 1717,
+    "k": 48,
+    "complete_current_x_Y_p_pscale_h_and_all_actual_sources_required": true,
+    "original_pre_J_nodal_and_actual_resource_gates_required": true,
+    "all_three_effective_CSR_hashes_finite_zero_free_and_index_gates_required_at_actual_first_J": true,
+    "historical_original_zero_compactions": 1,
+    "zero_compactions_executed_by_this_process": 0,
+    "candidate_safe_for_reuse_not_rewritten": true,
+    "original_arithmetic_constructor_all_edges_record_inventory_solve_residual_and_refinement_preserved": true,
+    "later_J_original_complete_assembly": true,
+    "no_original_backing_layout_owner_candidate_or_field_mutation": true,
+    "no_factor_reuse": true,
+    "no_old_CSR_new_root_disk_credit": true,
+    "no_logical_mapped_RAM_credit": true,
+    "actual_full_BVP_acceptance_not_claimed": true
+  },
+  "API": {
+    "constructor": "Replay(candidate_path, storage_identity_path, delegated_ef490_argv, outdir)",
+    "install_event": "install_budget_event(actual_b231_event_module)",
+    "install_adoption": "install_adoption(actual_7633_active_module)",
+    "order": "install event; original 15a three resource choices; retained actual policy attribute; restore retained then resources then event"
+  },
+  "scope": "Only a necessary new source/adopter contract was executed here. No positive scientific reuse or new matrix test is reported."
+}
