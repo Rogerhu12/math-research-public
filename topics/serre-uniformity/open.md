@@ -114,6 +114,8 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7与bad Bp−7/good Bp−5下Hankel det−T
 
 [R1293](results/R1293-original-fixed-signed-two-division-field-and-effective-disjoint-discriminant.md)：p≡1(3)且任意j，异域k_N≠k₂有p≤(C₀|D₂|²⁴)³¹⁰。固定任意实或虚k₂后，大p仅余k_N=k₂为−11/19/43/67/163五个类数一域；不要求D₂奇。关键是原三轮换二挠与惰性相位迫真局部好扭的a_q为非零奇数且p|a_q；q=p单列。变化D₂及五域本身仍开。
 
+[R1295](results/R1295-original-weight-one-Sturm-and-nearly-linear-two-division-discriminant.md)：同范围异域k₂≠k_N有有效|D₂|≫p/√loglog(3p)。两真权一θ共级L=2¹⁹·3²·∏_(q|D₂,q>3)q²，除2后模2非零及平方Sturm给三轮换/惰性q≤[SL₂:Γ₀(L)]/12；原二挠未分歧与SS排q=p，真奇迹给p≤2√q。保实/虚域、偶D₂和任意j；增长域仍开。
+
 ## O4：同一actual格、完整MW与指定CM盘
 
 固定p=12g−1=6N+5、m=3N+2、a=m²、e0=m(p+1)、r=1−b³、A=bQ(b³)。R1218–24原Serre tensor/image与第二PD/Fil主极化已付；D=π^(−2m)f*是原余切同构，df余核(π^(p−1))^(2N)⊕π^p。Lie=RΛ，B=P(Π·,·)完美，Q=TΠ自伴、Dδ自伴且反交换。Π只在full crystal。

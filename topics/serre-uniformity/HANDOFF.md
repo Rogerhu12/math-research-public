@@ -8,7 +8,7 @@
 
 **公开两README已读提交：10b250895f1d37cce599baec8448ed43222963b4**（2026-11-29T02:26:38Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
-远端额外规则比对：ec9fb1949befd4176273ad9082f7fc0c18309f6c（2026-11-29 02:36:48 UTC；两README差异为空，非CLI pull）。
+远端额外规则比对：db31ca654dad751a8eceeed08cbb026dd7459c44（2026-11-29 02:40:37 UTC；两README差异为空，非CLI pull）。
 
 执行环境11-29约02:30Z再次unavailable，未能创建CLI进程；已授权Git数据接口暂逐条安全快进，非实际pull，恢复即补。历史partial clone在/tmp，原路径仍可用。root管main，代理只写candidate/blob；数学程序仅公开Actions。本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
@@ -52,9 +52,11 @@ R1287五固定S3域Cl(H)[p]=0，原CM单位模p成Std且p>37无指数例外；�
 
 R1288 Gaussian仅x̄=1/2与一quartic twist；除b≠0、Trb=q_p(2)=0外至多一粗盘。R1290原c=0给唯一切线c₁及真实p³迹式；Gaussian c₁Trb=4Q₂、v_p(j−1728)≥4，Trb=0≠Q₂全排。c₁=0正分母须ℓ≡1(modp²)或p在Fℓ为p次幂。小q排除须真实存在，密度不排空；完整公式沿原文。
 
-[R1291](results/R1291-original-fixed-K4-Artin-line-and-Gaussian-three-disk-bound.md)：除五个固定K₄(O_H)阶的有限素因子，同χ=ω⁻²的原二商包只有一条全局同态线；p≡7(12)、B_(p−3)good时，raw偶常数与奇三次项皆单位，故Gaussian至多3原粗盘。c=0包必非零；固定域约束全部±1分母，c≠0时与旧单位域同步筛给1/p²及(3p²−2)/p⁴。Fermat三边给同χ有限三重对数行；不假CM对照行非零，whole盘与变化域仍开。
+[R1291](results/R1291-original-fixed-K4-Artin-line-and-Gaussian-three-disk-bound.md)：除固定K₄(O_H)阶素因子，χ=ω⁻²原二商包唯一全局线；Gaussian p≡7(12)、B_(p−3)good时偶常数/奇三次unit，故至多3粗盘。c=0包非零，固定Lχ联合旧单位筛全部±1分母；Fermat三边同角色。原标记、精确密度及有限三重log沿原文，不假CM行非零；whole与变化域仍开。
 
-[R1293](results/R1293-original-fixed-signed-two-division-field-and-effective-disjoint-discriminant.md)：p≡1(3)且任意j，异域k_N≠k₂有p≤(C₀|D₂|²⁴)³¹⁰。固定任意实或虚k₂后，大p仅余k_N=k₂为−11/19/43/67/163五个类数一域；不要求D₂奇。关键是原三轮换二挠与惰性相位迫真局部好扭的a_q为非零奇数且p|a_q；q=p单列。变化D₂及五域本身仍开。
+[R1293](results/R1293-original-fixed-signed-two-division-field-and-effective-disjoint-discriminant.md)：p≡1(3)、任意j，固定任意实或虚k₂后，大p仅余k_N=k₂为−11/19/43/67/163五域。原KW有效异域界不要求D₂奇；全部真局部好扭与q=p处理沿原文，五域自身仍开。
+
+[R1295](results/R1295-original-weight-one-Sturm-and-nearly-linear-two-division-discriminant.md)：同范围异域k₂≠k_N有有效|D₂|≫p/√loglog(3p)。两真权一θ共级L=2¹⁹·3²·∏_(q|D₂,q>3)q²，除2后模2非零及平方Sturm给三轮换/惰性q≤[SL₂:Γ₀(L)]/12；原二挠未分歧与SS排q=p，真奇迹给p≤2√q。保实/虚域、偶D₂和任意j；增长域仍开。
 
 ## O4：actual格、完整MW和指定CM盘
 

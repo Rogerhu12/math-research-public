@@ -566,3 +566,9 @@
 - 根逐式核t^−p的真Frob乘子、x↔1−x反射的两个有限留数及半数/号、e与K₄全尺度；重新核原旁列n′=κD_N(4y)的完整首共振项与CA备核积分。手核反序L、Chebyshev路径、整数Ballot–Vandermonde及全μ槽，确认C=2N+1；首尾所有分母皆单位，未以Gram非退化代实际两读数非同时零。H/open前态完整保留并压缩活跃索引，修正open过时的CI待执行语句。无数学程序执行。
 - 上一条R1293已CLI真实推送2749afa9b04ca6651e2a11348afedde344f0d94b；此前真实pull 0d3600c6bcec18bc0cee869ece986ad5b1895df0（2026-11-29T02:26:27Z）、10b250895f1d37cce599baec8448ed43222963b4（02:26:38Z），两README差异均为空，一次并发拒推立即rebase重推成功。约02:30Z执行环境标记unavailable，随后exec进程创建/45秒恢复失败；归档命令未执行。R1294最终内容以已连接GitHub接口保存blob ba27c95691f07d7f5da2452e28d53d4490e0975d，root亲读核对；PAT未用于接口或文件。
 - 本push规则：CLI不可用期间，以已连接Git数据接口读取main ec9fb1949befd4176273ad9082f7fc0c18309f6c（2026-11-29 02:36:48 UTC），对上次已核远端版本比较，两README及本课题文件无新增差异。以该真实head为唯一父提交，仅改本课题七个路径，以force=false/expected_sha安全快进；这不冒记git pull，恢复后补实际pull并查规则。总目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1295 原权一Sturm与异域近线性判别式下界
+
+- 根亲开DLR作者PDF§1、Stubley作者PDF§2.3及Sturm原文公开预览Theorem1，核实/虚诱导、mixed signature、全部Euler因子与同二次角色；逐式核整系数环Z[ζ3]、二进导子17+2、奇处a+dim=2及同级清除。除2后模2非零、经典平方的权/首项两倍、复合指标到真素数逐项核定。亲读R15§6，核q=p处T₂惯性、真实Q_p好二次扭、SS整数迹零与模二三轮换矛盾；核Mertens分段及反演。原出版社PDF403后改用作者公开稿。无数学程序执行。
+- 上一条R1294已由Git数据接口安全快进72f766a36fc24970e2dac3c4cf66d8ca1769c55b，真实父ec9fb1949befd4176273ad9082f7fc0c18309f6c于2026-11-29T02:36:48Z核，两README及本课题差异为空；未发生ref拒推。最后实际CLI pull仍是10b250895f1d37cce599baec8448ed43222963b4（02:26:38Z），环境恢复即补，不把API记录冒作pull。R1295候选初blob e4bb16d16c1c81a05fe24ac1f69777b4e9ab43e5，root只补原始文献链接。
+- 本push规则：CLI仍不可用；读取真实main db31ca654dad751a8eceeed08cbb026dd7459c44（2026-11-29 02:40:37 UTC），与上一条已推提交比较，两README及本课题均无新增差异。以该head为唯一父提交，仅改五个本课题文件，force=false/expected_sha快进，拒绝则立刻读新head重建；恢复后补真实pull。总目标OPEN。
