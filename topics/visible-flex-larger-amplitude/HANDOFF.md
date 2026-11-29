@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29T19:08:42.367199+00:00在公共Actions临时partial sparse clone真实git pull --rebase至13b27441ddb83d3c6a043f19ed361eb163c31e27，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即pull --rebase保上游runner行重铺重推；至少每小时真pull。本地最后成功pull为14:32:24Z至6d8a0141b86a06a6e6514ee1990d7b8f1df2c455；随后多次exec报环境不可用，公共Actions CLI持续。完整环境/规则历史在此前main H，不冒API快照为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
+root于2026-11-29T19:34:13.274182+00:00在公共Actions临时partial sparse clone真实git pull --rebase至94c0dcf27c3c3fde26c6d18f2009ca033fe0310c，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即pull --rebase保上游runner行重铺重推；至少每小时真pull。本地最后成功pull为14:32:24Z至6d8a0141b86a06a6e6514ee1990d7b8f1df2c455；随后多次exec报环境不可用，公共Actions CLI持续。完整环境/规则历史在此前main H，不冒API快照为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -12,14 +12,14 @@ root于2026-11-29T19:08:42.367199+00:00在公共Actions临时partial sparse clon
 
 完整既有结论、源参/run/预算、失败/未返及70/73、R814/816/821/824/826/827/828/839/841恢复责任保[本次前H](https://github.com/Rogerhu12/math-research-public/blob/a1b99763568df7d19c9fc252f65a5870a2dd1420/topics/visible-flex-larger-amplitude/HANDOFF.md)、[同头open](https://github.com/Rogerhu12/math-research-public/blob/a1b99763568df7d19c9fc252f65a5870a2dd1420/topics/visible-flex-larger-amplitude/open.md)、[完整索引](results/INDEX-after-R874.md)。不重做已登记结论。
 
-- **完整数值主线。** 120/run46272412520、121/run46285742402、122/run46287467262均三家原18阶段/9冻结17/33/65/207相21网。完整source/job/PID及72/79/87源投影保前H/log/各原note，真pull行逐一保持。120九粗exit0（6complete/3零optional错误）各11独立相、各原胜者87683续；121修零optional，122六段4锚真6jet。全g未付。
-- **123实际启动。** sourcebf38a773f8bd3be78e28aed3cd0d2578dcba3237/run46292713295/1，三job/PID/96源全freeze投影74d7e2350b10e791643a73005e0e5055e546682c89cd175a6153010ceab5a1f3保log/三原note。固定N1024整肩、两强端4矩/6jet，原18/9/207/21不缩；两旧slice修正身份保delivery。
-- **118正式终态。** run46260937449/job141340225193于18:16:12Z cancelled；40/60报告56/84网，第三层/5PID退出未知。初g至193400、后II至7.9182e7，9源及全部四家值保[完整终态](notes/2026-11-29-run118-four-island-sphere-original-terminal.json)/59642B原note。
-- **已终科学。** 100/102/104/107/110/112/115/119官方cancelled；115实15/18、119八粗全g失败，未返及退出未知保原终态。116修复success全18/9/207/21返却全g/II/法弦失败，三家同初网不充三几何。
-- **真实解析剩余。** R975/977/981三行/周期/action欠非平凡临界族；R983/985整cut三g欠两返回。R989小ε支held Oε；R980面积亏、R982补面积坏reach。R987/991四扩肩/强端局部及有理界不授整中央g/全tube/E3。R988/990宏观与部分全g已付，余mixed>.300/.927。完整证明/条件/排类边界保原稿索引。
-- **保全。** 全证明/源参/末态、活输入/父/唯一状态不退；36删除拒绝已取消，46/48/49整组与旧R48对保护。终态JSON仅原位去串外空白，精确词/键序/路径保。5/4/7/3旧行政日志、12旧open导航的固定main全文和全审计/delta均保原log/回执，不是科学迁移。26旧H只读审计43失败，原文全未动，原因按实际日志核。
+- **完整数值主线。** 120/121/122的3家原18/9冻结/207相21网继续；source/run/job/PID及72/79/87源真绑定完整保前H/log/各原note。120九粗6complete/3零optional错，三家87683续；121/122修真实零/曲域，完整g未付。
+- **123实际启动。** 原3家18/9/207/21继续；96源/job/PID/两slice修正完整保delivery/log/三原note。固定N1024整肩、两强端4矩6jet，全g未付。
+- **118正式终态。** 18:16:12Z cancelled；40/60报56/84网、第三层/5PID未知；完整身份/9源/全部g及II见[终态](notes/2026-11-29-run118-four-island-sphere-original-terminal.json)/59642B原note。
+- **已终科学。** 各既终run完整失败/未返与退出未知保原终态；116 success全18/9/207/21却全g/II/法弦失败，同初网不充三几何。
+- **真实解析剩余。** R975–991局部/整cut三g与返回、面积/reach、宏幅、有限输入排除边界全保各原稿/索引；仍欠同一整闭实体的全g、全时强C²及全tube。R988/990实际mixed>.300/.927不算完成。
+- **保全。** 全证明/科学源参/末态、活父和唯一状态不退；36删除拒绝取消，46/48/49整组及旧R48对保护。终态JSON只原位去串外空白保所有词/序/路径。既有5/4/7/3日志与12open导航全文/审计/delta保原log。43全26旧H只读审计实24文件85址9非MD，但16121B回执撞题199998365上限；原26全未改，先根读实际引用。
 
-- **124实际初返。** source085765f8d77792314f3c1d2e22876f8ebf14bb7e/run46296788551/1，四job141452476923/477170/477223/477231（后三均前缀141452），协调/科学3133/3157、2935/2959、2826/2851、3401/3425；15源真freeze，原60/84继续。正向native/doubled独立g*为2.35694844e−11/2.52931922e−11，逆向2.34623968e−11/2.52642782e−11，初II<.988143；同数学初面IEEE两组不冒byte同。全初法球有限测试零不授全管；非零相、全时强C²仍未付。完整首身份见log。
+- **124实际初返。** source085765f8d77792314f3c1d2e22876f8ebf14bb7e/run46296788551/1，四实际job/8PID/15源freeze全身份保log/四原note。原四家3层60/84继续；初正向双网独立g*2.35695e−11/2.52932e−11、逆向2.34624e−11/2.52643e−11，初II<.988143；同数学初面有两组IEEE实身份。有限初法球0不授全tube，全非零g/强C²仍欠。
 
 ## 各原runner真实规则读取与实际运行
 

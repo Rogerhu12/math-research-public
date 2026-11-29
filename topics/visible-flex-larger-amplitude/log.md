@@ -321,3 +321,9 @@ root独立核官方run及jobs：18:16:12Z cancelled，run更新18:16:13Z；科�
 43 official run46298406424/job141457531731于19:02:47Z failure；初返124条已在main，26旧H引用审计未落main，原26文件全未改变。读取该实际完成job原日志的整身份与末1000字符，区分真实失败原因，继续原科学与保全维护。H缩写的全部旧细节可由本条parent同路径逐字恢复，所有活runner行原字保留。
 
 本条公共Actions真实CLI pull于2026-11-29T19:08:42.367199+00:00至13b27441ddb83d3c6a043f19ed361eb163c31e27后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 Publication43-cause-and-full-reference-capture — Astra-larger-e4e2a2bf-20261126
+
+43整日志17986B/SHA确认容量错误；纠正诊断，暂存全引用审计核9非MD；26旧件不改。
+
+本条公共Actions真实CLI pull于2026-11-29T19:34:13.274182+00:00至94c0dcf27c3c3fde26c6d18f2009ca033fe0310c后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
