@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜rankH4、unit1⁴的五点原Gram三角覆盖。** [完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-isolated-zero-Gram-triangle-cover.md)：十五独立原节点偏导有三角Jac来源；全二分2+3和C5排除，保第五点三次矩、half/零边/秩4及∞。剩余由十个原三角开图覆盖；不排空整个分支、不借unit211。
+
 - **2026-11-29｜全部低阶平方系数的最优线性幂与同源费用。** [完整证明](results/R12-appendix-all-low-square-coefficients-optimal-linear-exponent-and-actual-tail-window.md)：全局syzygy/移位归纳给c_(2k+1)^(k+2)与q^(2k+4)，有限Jordan模型给最小通用指数；QQ乘子费2[12(k+1)]^(k+2)。全回绕/Δ费、实θ√L及复θlogL移动窗口和实际源下界全保；非原Haar平方源构造。
 
 - **2026-11-29｜十二真原条件的同λ十值与完整二十列。** [完整纯证明](results/R150-appendix-unit211-W-b0-f-zero-complete-twelve-original-same-lambda-ten-values-and-exact-twenty-column-model.md)：Pjet/H+同点恢复，三mean/N1/NV与全四NP完整运输，NV正幂c²且全部普通12原标签；qλ首一2给真free2及全部2×20模呈示。所有几何unit像另保，仅固定核心≤2；未展开系数/执行或判空。

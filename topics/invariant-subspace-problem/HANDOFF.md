@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 0b65002c9392f122f1600d9d4621e57784ce0569（2026-11-29T07:38:35.934076+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** 509bb252a1f0257388b244dc391de45114b20a64（2026-11-29T07:42:40.384510+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE本会话进行中已复核；2026-11-29 06:52:30 UTC真实pull，根规矩无变、状态相符；私有回执不公开。
 - **执行环境：** 07:08 native认证实际pull，两稀疏库正常；后续本地终端提交/push，逐pull比规矩。私库06:52实pull/状态符。07:14元数据151851894B无超限，[回执](notes/2026-11-29-topic-metadata-size-0714-8542.json)；08:14前再核，旧数学不重跑。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-full-linear-odd-3160-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-unit1111-triangles-3165-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值长度5仅Cat(y)3/dimW4/y不在W。rankH3外层全闭；rankH4仅unit211、unit1⁴开；rankH5及V非零inner ess4/5/6开。rankV1/V2内均值、rankH≤1低支撑闭；一般支撑保span(y,RanH,RanV)，inner ess5/6须rankH≥3，外长度5不覆盖。
+- 外均值5仅Cat3/dimW4/y∉W。rankH3外层全闭；rankH4余211/1⁴，新[1⁴十个原三角开图](results/R150-appendix-essential-four-unit-four-reduced-points-isolated-zero-Gram-triangle-cover.md)排全部二分/C5，保half/∞/Gram秩4。rankH5及V非零inner ess4/5/6开；rankV1/V2 inner和rankH≤1低支撑闭，一般保span(y,RanH,RanV)，inner ess5/6须rankH≥3。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭
@@ -31,7 +31,7 @@
 - S0/Lt0全闭：615次QQ覆盖与全部退化面；9d0c真163.601秒/0，源/回执/旧失败保总定理与归档。
 - 一般LS保(Pf,Pt)非同时零、Δ0的Φ，四值二次/三一次、六投影/四Gram仅必要。自由f/t低NP/jet原身份已成、η余项全保；新9自由变量原N4三个ell缩放短式全返，6ms/359乘/9零差，无mean/W/Phi假设或逆。原失败保档。
 - Delta0/W对ell首项零整支(u=1/2,Q=2)已闭，W0可付u(Q+2)−2；W0整k=−1线已闭，末非约化域原D=0，可付k+1。原完整98/12次覆盖、整域返回及实测源3769e6d6/43393adf均在正文。
-- **W旧闭支/≤616824、b0≤23088保。** e207撤；两NV头/µ0/hatBN真unit；JN C29/≤174、edaf与fea786联合尾冻保。HN0真4/44及固定核心≤2保。新[完整同λ十二原模型](results/R150-appendix-unit211-W-b0-f-zero-complete-twelve-original-same-lambda-ten-values-and-exact-twenty-column-model.md)：全NP用(CNP,Ue)已付det替代，Pjet/H+恢复同tσ，十纯λ值含三mean/N1/NV/R6/两N/两P；qλ真free2/全部20列、普通十二原返回，所有unit像/厚度保。仅固定权核心≤2；未执行/排空，完整模新源设计，f0/W/ISP开。
+- **W旧闭支/≤616824、b0≤23088保。** e207撤；两NV头/µ0/hatBN真unit，JN C29/≤174及edaf/fea786尾冻保。新[12原同λ全20列](results/R150-appendix-unit211-W-b0-f-zero-complete-twelve-original-same-lambda-ten-values-and-exact-twenty-column-model.md)：Pjet/H+恢复同tσ，十原值普通12源/qλ真free2、全unit像/厚度与固定权≤2；HN0真4/44保。完整模新源设计（数学0），f0/W开。
 - **Q=1−u整个原图已闭，全局付u+Q−1。** 全QQ/模根/三整域返回、准确源和冻结失败保总证及归档。
 - **旧D≠0值图等权b=c全闭，仅该图付ell−u；W另付k+2/Q−2。** 824次覆盖及末m半QQ单位保总定理/归档，旧600秒门不重放。
 
