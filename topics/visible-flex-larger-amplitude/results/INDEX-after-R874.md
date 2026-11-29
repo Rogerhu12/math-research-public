@@ -29,3 +29,7 @@
 ## R882：强C²正则下两有符号部分原函数的全Gram控制
 
 [完整证明](R882-a-strong-C2-whole-connector-gram-estimate-from-two-signed-primitives.md)：真实一般速度s的Cartesian C²连接满足三状态弱恒等式；从每个真实端的部分原函数Φ=∫(k−k0)、I=∫[(Q/s−Q0/s0)/W]及速度差控制完整Gram。角向对称平均/一次分部积分给显式Gronwall界，变系数保在积分内，不需任一三阶导或jψ小；允许两源沿l正负相消，需每段原函数sup而非仅全端积分。双端缺陷、η上下限/零分支、非单位速和真实初g谱范数全付。在统一C²/非退化条件下这些实际误差→0则Gram→0；不证明这种场存在，也不替代固定输入位置/二jet收敛或reach。
+
+## R883：全连接Gauss图度及真实法向质量转移
+
+[完整证明](R883-the-full-connector-Gauss-map-degree-and-a-finite-curvature-mass-transfer.md)：R873每个真实lip的Gauss图用n=eT×E、Jac=eKsW，全C²下degree/area公式给两实际B/−B极帽内signed multiplicity0、其间belt为1。故每个正则带内法向外lip都有真K>0点、内lip都有真K<0点；整reach≥r另迫各指定曲率域面积≥r²·球面面积。两个固定真实世界法向盘总面积>.057，在初相属实际极帽、末相属belt；每个lip的该区域signed曲率质量从0变>.057。精确同g必须用同一初始带符号材料曲率测度实现此转移；C0 Gram小不能自动代同曲率测度，非完整解或reach证明。

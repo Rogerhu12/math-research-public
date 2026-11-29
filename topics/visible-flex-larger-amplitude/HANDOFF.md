@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29 05:15:29 UTC因02:30终端实际断连/恢复超时按§8从真实main `52109622a19ec9372bac02e5b863a56f7269851f`整合，双README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变。最后真实终端pull为02:28:25至af8b935af5e166ce95ab54c706b2831740cf0173，末CLI推40070c25454cca26c372b4b88edb95a640784f21。2026-11-29 05:03:41 UTC实际重试终端仍返No usable execution environment，未执行pull。API读取不冒pull；每小时实际同步义务保留、终端可用即恢复。新README仅阅差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-29 05:24:30 UTC因02:30终端实际断连/恢复超时按§8从真实main `42dc6591dfbb9d62dd84868c9e9ec7b5cff1d7f4`整合，双README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变。最后真实终端pull为02:28:25至af8b935af5e166ce95ab54c706b2831740cf0173，末CLI推40070c25454cca26c372b4b88edb95a640784f21。2026-11-29 05:03:41 UTC实际重试终端仍返No usable execution environment，未执行pull。API读取不冒pull；每小时实际同步义务保留、终端可用即恢复。新README仅阅差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -13,7 +13,7 @@ root于2026-11-29 05:15:29 UTC因02:30终端实际断连/恢复超时按§8从�
 [最新结果](results/INDEX-after-R874.md)、[既有完整索引](results/INDEX-after-R770.md)、[本次前完整H](https://github.com/Rogerhu12/math-research-public/blob/52109622a19ec9372bac02e5b863a56f7269851f/topics/visible-flex-larger-amplitude/HANDOFF.md)保全部既定结论、全源参/预算、run/job/PID与原责任；不重做已付项。下方原runner行保真实读取。
 
 - **既定双核与真袖。** R834共同g，R840/843/844/847宏观/握/像标识/局部三Gram；R848共享开buffer精确排除；R849包络、R851/855正端矩/全.17预约、R854宽核、R858四真窗。R863/R867旧袖容差/II/flow保但R866证固定非零底；R866真正共同材料四袖三Gram精确，R868全扩径/II<6.05/Λ16>.0064及条件新rim标。R877对实际有限同矩表示整像差<.000667、D<4.731334/held>.958033/握≥1；中央Gram/reach未付。
-- **新核与全宽主线。** R871旧变号核有限法jet/全解析排除依原范围。R873新全相正球面κ、三固定窗闭period/变h同g、双核reach>.1815；H=.50/L=.96候选宏观和共同正宽非直纹GC袖成立，未达对端。R876真两rim强迫外lip变型/每经C过零；真实k,Q全宽无除C系统⇔三Gram，|T−eu|≤.012才给GC布局宏观/端矩。R869三高度、R872两源旋转与真同矩Hermite保。R882一般实际速度、两带符号部分原函数加角平均给C²级全Gram显式界，无第三导；场的存在、同输入二jet精化与全II/reach仍欠。
+- **新核与全宽主线。** R871旧变号核有限法jet/全解析排除依原范围。R873新全相正球面κ、三固定窗闭period/变h同g、双核reach>.1815；H=.50/L=.96候选宏观和共同正宽非直纹GC袖成立，未达对端。R876真两rim强迫外lip变型/每经C过零；真实k,Q全宽无除C系统⇔三Gram，|T−eu|≤.012才给GC布局宏观/端矩。R869三高度、R872两源旋转与真同矩Hermite保。R882一般实际速度、两带符号部分原函数加角平均给C²级全Gram显式界，无第三导；R883实际整Gauss图在两极帽0/中带1，真世界法向盘signed曲率质量初0末>.057，精确同g须以同一材料测度转移。场的存在、同输入二jet精化与全II/reach仍欠。
 - **真实完整法管。** R857要求全II<1/a、全点全相全offset及degree1；R864原Λ16核心正。R881一份世界ω旋转场涵盖所有向外经向方向；每点全部incident normal共同开区间⇔光滑共词，不能按材料挑权。Λ16正倍保R868>.0004，但中央全II/全offset与实际degree必须同场付。
 - **新实际运行。** 89源8c1a57b7/run46226456445/1 job141232511207/PID3431；91源b75def68/run46226665358/1 job141233153770/PID2790；92源ac24075d/run46226859703/1 job141233765858/PID2590；93源914158ca/run46228062696/1 job141237465228/PID2727。各原18/三冻结/207相21网不缩；初有限g仍4–9。91真GC袖有限g~1.63e−4与解析恒等分记；92真实六jet已跨过90报错，固定F0冻结和另改表示独立。93全宽k/Q及真五弧内部方向自由度；95共世界ω完整源备，不改前任务。
 - **帽路线与真实障碍。** R829–865已付域/反证按旧索引；R853下rim、R860正K回帽、R865跨角材长分别依原范围；88全34输入原60报告84网prepared-not-run/0返。R870双回转子集保，R874两K>0带排其精确端位。R875单调肩/相反内收帽，D<11.91、初面和帽端域reach≥.36、握≥5.04、整像held>2.42、全部帽/任意刚端原欧弦非扩；全闭guide仍有显式Gram缺陷。R879真C²双曲保护域相遇排其精确输入、不冒1e−6。R880增强角预算，完整平中央所有斜母线与端位仍在联合重构；94未启动旧预设。
