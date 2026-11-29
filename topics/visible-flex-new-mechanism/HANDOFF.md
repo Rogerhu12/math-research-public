@@ -38,3 +38,5 @@ R827138 stoppedENOSPC after178newwholeleaves/fullQR+spectrum/2directions, fullna
 R829149 officialfailure12:07:03 yet13:47 uploadstepstillinprogress. FIRSTattempt12:15BlobNotFound/zeroobtainedbytes; no successfulFIRST orcompleteartifact, do not replay olderparent. All other olderopenitems remain inexactopen/Harchivechains.
 
 R888 完整真闭壳已核：D<2.67、reach≥.081、固定握盘直径.60、未对齐整像≥.84；同g仍待解。11件/26绑定逐字审过，56/112条真实跨帽路径及全列、三Gram、两方向和五相网格均保留。先实际推源，再仅填双pull运行。
+
+R88826真实工单只填双pull，2150秒/三阶段/固定g精化/两网完整三Gram与路径全列保持。共享kernel实测闭合成功：4读/4验/3逐出/0错；R850/R856整原metadata成功并逐字保存。另保R862105/R88084/R852229/R765101/R805101唯一原native；无旧科学重付。
