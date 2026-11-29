@@ -41,7 +41,7 @@ root于2026-11-29 08:07:38 UTC实际git pull --rebase至`6edf5df5cbc2283c20b49c8
 <!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull b323625b80d6668175bbbff4ade5c657130741f7
 <!--run100-screened-physical-two-rim-tori-->100 [实测](notes/run100-screened-physical-two-rim-tori-46234388745-1.json) 双README真pull 13c20f6ad18ac933eae26d80eac30ca02d991a87
 <!--run104-real-marked-area-and-shear-->104 [实测](notes/run104-real-marked-area-and-shear-46239025509-1.json) 双README真pull 1073bd2e9fe54644d7c8f0515c2d2714a97d022b
-<!--run109-true-anchor-covariance-torus-->109 [实测](notes/run109-true-anchor-covariance-torus-46240787162-1.json) 双README真pull c1e92920195ebc68a34269f3bdff50d7dd6d3cd7
 <!--run110-continuous-material-dwell-torus-->110 [实测](notes/run110-continuous-material-dwell-torus-46241134473-1.json) 双README真pull dafa68092c5968329fee835f2431b5b2b49af6ec
 <!--run108-retained-four-mass-torus-->108 [实测](notes/run108-retained-four-mass-torus-46240685107-1.json) 双README真pull d86fb2b9fcf48f1f0c9e00aae109805609d85a0b
 <!--run102-physical-cartesian-response-tori-->102 [实测](notes/run102-physical-cartesian-response-tori-46237795502-1.json) 双README真pull 04ec44a6bed22d0e4eb8fefca47bc3072597e7fa
+<!--run109-true-anchor-covariance-torus-->109 [实测](notes/run109-true-anchor-covariance-torus-46240787162-1.json) 双README真pull 140a7213a7cc1405d210315ce25ade5b34d015fe
