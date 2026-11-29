@@ -95,3 +95,5 @@
 - [R150-ROBIN64：真实余64外Robin、第四scalar及有符号端flux](results/R150-finite-actual-nonfar-low-Robin-exchange-and-fourth-scalar.md) — 已付high65/mean/far块实消后，真实64外Robin端算子距p*I<2.525e−6、逆<7.00013；物理频率4剩余scalar>.14285461，非far低体→这64行<.006179且真端flux有符号界。保真实trace等式，任意lifting须付径向导数/体残差；正radial及负waist全逆未授。
 
 - [R150-WAISTCOER：真实腰均值与全频率奇迹的有符号二次等价](results/R150-nonlinear-genuine-waist-mean-and-all-frequency-odd-trace-coercivity.md) — 在真实quarter frame/position与原反射下，.970Q(u)≤−a/Πv−1≤1.059Q(u)，含全部高频；精确Πv=−a当且仅当腰u=0，一阶为零、Hessian正定。真实联合phase/outer/fixedmetric选择仍待。
+
+- [R150-POSALL：所有角频率、独立mean、真实Robin和选定高度的全正侧逆](results/R150-finite-actual-complete-positive-physical-inverse-with-mean-and-selected-height.md) — 全4650实际Gram的连续mean有理下界σ>.0000271267，原positive low128/low8全部实消；保96 root-even和无限stable。无权原L²体逆<1.43e11；单位height真volume<.046、全返回<1/2。负核/phase/单world及最终非线性闭族仍待。

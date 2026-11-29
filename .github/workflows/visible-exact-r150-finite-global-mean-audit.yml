@@ -1,0 +1,39 @@
+name: Independent exact audit of the complete positive physical mean and Schur inverse
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/visible-exact-r150-finite-global-mean-audit.yml"
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-exact-r150-finite-global-mean-audit
+  cancel-in-progress: false
+jobs:
+  exact-audit:
+    if: github.repository == 'Rogerhu12/math-research-public' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_finite_global_mean_exact_audit.py
+            /.github/workflows/visible-exact-r150-finite-global-mean-audit.yml
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.14'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check all original signed rows and the immutable continuous-mean certificate
+        env:
+          GH_READ_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: python -u topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_finite_global_mean_exact_audit.py

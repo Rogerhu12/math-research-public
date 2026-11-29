@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 13:54:07 UTC。
+维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 13:59:37 UTC。
 **总任务未完成，继续推进，不等用户回复。**
 
 ## 规则、接手与环境
 
-终端恢复后已用partial clone、必要小文本sparse检出，公开pull/规则已读 b0cbab33846c4b6238e60c54262757de2e22cfc4；根/topic blob分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库pull/根已读 bf3a7512cec0699dbc6c91ad1816df5243010848，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
+终端恢复后已用partial clone、必要小文本sparse检出，公开pull/规则已读 1e6ecd64ee6606be091ba77586a2a03ed09c49f9；根/topic blob分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库pull/根已读 de27b072832be7036754dc1ef1bcda6e1bab6554，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
 每次pull（至少每小时）核两库根及topic规则、只读差异。子代理全部显式gpt-6.2-astra/ultra。新结论有完整证明才进results，逐条推送，禁止force；非快进立即rebase再推。终端不可用时按根#8只传<100KB完整小文本，以新父树非强制快进直至成功。
 此前私库索引/稀疏操作137且系统executor不可用，已以GitHub小文本持续推进。11:22 UTC系统恢复后重新partial clone，仅检出必要小文本，恢复终端git；共享磁盘紧张，不下载可再生大载体。详见[接手与TC三段续算](notes/2026-11-29-takeover-and-TCF-three-gaps.md)。不公布令牌，不上传可再算大数据。topic≤200000000B、H<10KB/open<30KB/Markdown<100KB；原不可重跑目标及全部旧false/unknown保持。
 
@@ -24,7 +24,7 @@ Zdef6a71cb8109b095cd242823d181e7c1ef525355b9b90bf8c59f88668b68231d04。
 
 - TC46254962745/1真终态7724/7724、原96列三目标完整；仅三缺段768格新算。全源/参数/三job/输出SHA见TCFULL；旧worker的11个可再生输出已从当前树移除，仅按其完整历史commit/SHA消费。SC/CFC仍缺原真positive58/224/32链。
 - NRHF全2670行/2671区间/260根窗付Newton body<1.182196e−8、腰<4.171202e−8和J≥65536 raw→高<.402/J；完整负无限与其他signed项待。E193原1424格hybrid128逆<228.785，65 Schur保CℱB七输入，整193九profile未付；MSS484正权门排除不是kernel。
-- H65/MEANACT/H65MEAN是actual全4650格/3594接口正j≥65+独立mean真混合逆，高mean回返<.003988、逆<1.00401。FARHIGH再实消整个selected非mean far-height，真单位cut even<26，完整返回<2^-31223190。FARLOW在真实128场的body/cut/outer范数上保回低体/Robin及三根观察全部原单位。真正余128非mean径向Schur。
+- H65/MEANACT/H65MEAN是actual全4650格/3594接口正j≥65+独立mean真混合逆，高mean回返<.003988、逆<1.00401。FARHIGH再实消整个selected非mean far-height，真单位cut even<26，完整返回<2^-31223190。FARLOW在真实128场的body/cut/outer范数上保回低体/Robin及三根观察全部原单位。此处旧余128径向Schur现已由下列POSALL完整实解。
 - POSWORLD：同Qb/SCAP/单world，strictν与共同竖平移对已解正块的直接列恰零，原cP/cH三角pivot不变；一般P_X/H_X、非meanphase与所有残差保。它不是未解负waist的逆。
 - ROOTALL/COLLARINV/C129给全真root collar raw L²逆含mean、原I/O交换；真129根→body距I<.005483、逆<1.00552，全high spill保。
 - NTRACE固定η0/ν*真实全负周期annulus raw C0<5.5e−5；AROOT的点态signed Dini与解析majorant保。NCOLLAR同真实腰解过整个正root collar至body cut，raw<8e−5，对同原输入129真线性解差<1.5e−9。真正外body/两cap尚未匹配。
@@ -34,7 +34,7 @@ Zdef6a71cb8109b095cd242823d181e7c1ef525355b9b90bf8c59f88668b68231d04。
 - CHR/PH2/PH2W/MGC2/KNJ/MIXQ/CS2/CPA2及MCAP/MSRC/PFIELD的真tail/metric/cap D²、receiver、principal/mean/phase与全部强源保持；LCF仅finite极小载荷，trial体残差未删。
 - 新RULED是显式U=10^8精确固定metric annulus，D<4.000002、held>.3186、Hdiam≥1、reach≥.13及含反射非同余。MIXEDRIMS保两口完整Cauchy/world/period到真正随t变的正K小片，仍两边界，未付新边界reach。Hu/R739旧小幅闭族与LAURENT/finite-angular-II球面刚性不重做，不算本题完成。
 
-必须继续真负无限/正有限、ν/height/phase/normalizer/第四Robin/腰和原CℱB、PH⁻¹PKQ/PU/Pg/Pf原序。真实qν−Z≤.005、同态H1/fullmean/residual0、全core+caps C0、γA0/H8193、完整tame/可求和迭代未一起付。最后同一解全部B/C/Cmean、height/span/holonomy/位置period、单world、腰反射、两regular caps闭合后才一次冻结ν*/Γ*/η/metric并验README最终族；此前不停。
+必须继续真负无限与正负整体匹配、ν/height/phase/normalizer/第四Robin/腰和原CℱB、PH⁻¹PKQ/PU/Pg/Pf原序。真实qν−Z≤.005、同态H1/fullmean/residual0、全core+caps C0、γA0/H8193、完整tame/可求和迭代未一起付。最后同一解全部B/C/Cmean、height/span/holonomy/位置period、单world、腰反射、两regular caps闭合后才一次冻结ν*/Γ*/η/metric并验README最终族；此前不停。
 
 GitHub小文本API12:19 UTC额度耗尽后已停轮询，13:19 UTC额度恢复并已核收完整日志；其后executor再次unavailable，按根#8以完整小文本、双根/topic blob核验和无force新父提交持续推进。共享盘不足仅重建本会话无改动私库tree:0缓存，QUEUE仍认领。所有新执行仅日志/SHA，无artifact/结果提交。
 
@@ -47,3 +47,5 @@ GitHub小文本API12:19 UTC额度耗尽后已停轮询，13:19 UTC额度恢复�
 - **R150-WAISTCOER已证明**：[完整证明](results/R150-nonlinear-genuine-waist-mean-and-all-frequency-odd-trace-coercivity.md)。真quarter frame/position下，λ=−a/Πv，.970Q(u)≤λ−1≤1.059Q(u)，Q=(1/4)Σa_j²/(16j²−1)，保全部高频；Πv=−a当且仅当真腰u≡0。该mean在平腰的一阶导数为零，不能冒充可逆线性奇行；尚须与原phase/外端/fixedmetric联合实选。
 
 - **R150-ASQ28-FIX**：46262554804/1原0/3；GRID遗漏BLIS_NUM_THREADS=1，已补。owner同时保存两child终态/日志SHA、末次poll后先接完整新高源再检查另一child，避免隐藏已成新目标；旧GLW终态未知不得推称。原数学/参数/322+112输入不变；新source f44a8b23a8ba922e69c3b52244803937578886eae3584b58d46aae68d11e1d3f，manifest 7b705ad4bdf90e8f177f33418ad7226ce830651dbc91ab86b012648eb2eedfc7，实际待收。
+
+- **R150-POSALL已证明**：[完整证明](results/R150-finite-actual-complete-positive-physical-inverse-with-mean-and-selected-height.md)。同原Q0+δZ全正侧所有j≥1、独立mean、96 even root/无限stable、全真实Robin和selected非mean far-height组成真双射；余low128/low8径向未知全部实消。全4650原Gram上连续mean有理σ>.0000271267，物理无权L²→L²<1.43e11（全部权重损失已付），单位height真volume<.046，完整返回<1/2。phase/单world/负腰/全negative Schur仍未授；同SHA mask只还原、首次独立有理审核入口，原矩阵不重算。

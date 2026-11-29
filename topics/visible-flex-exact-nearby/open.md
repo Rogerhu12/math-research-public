@@ -165,3 +165,5 @@ NTRACE/NCOLLAR是真负核同腰族到全正root collar，外body/caps未匹配�
 所有原ν/height/phase/normalizer/第四Robin/腰、qν−Z≤.005、同态H1/fullmean/residual0、全C0/γA0/H8193、完整tame/可求和迭代及同解B/C/Cmean、period/holonomy/单world/双regular caps和最后一次固定ν*/Γ*/η/metric继续；只达README真闭嵌入族才结束。
 
 ASQ28原0/3已定位GRID缺BLIS线程变量；同入口修复并保两child终态/末次完整高源，原数学不变，继续接三未成目标。详情见notes/2026-11-29-R150-ASQ28-runtime-and-terminal-receipt-fix.md。
+
+**R150-POSALL已证明**：[完整证明](results/R150-finite-actual-complete-positive-physical-inverse-with-mean-and-selected-height.md)。同原Q0+δZ全正侧所有j≥1、独立mean、96 even root/无限stable、全真实Robin和selected非mean far-height组成真双射；余low128/low8径向未知全部实消。全4650原Gram上连续mean有理σ>.0000271267，物理无权L²→L²<1.43e11（全部权重损失已付），单位height真volume<.046，完整返回<1/2。phase/单world/负腰/全negative Schur仍未授；同SHA mask只还原、首次独立有理审核入口，原矩阵不重算。
