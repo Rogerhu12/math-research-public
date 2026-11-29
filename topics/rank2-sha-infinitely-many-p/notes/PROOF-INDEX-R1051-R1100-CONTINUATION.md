@@ -845,3 +845,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1078§17：真实π-LT的整CW₁与原native首格
 
 真实π=p/β的Norm迭代给CW₁单位生成元；仅提升modp的T商，原首native格为L+1且系数L!(−a_p)^L(1−a_p)CW₁。v₃/v₄严格区分L=2/3与≥4；仍待独立跨p排除高阶。 [同编号全文](../results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
+
+### R1077§28：第三级整转置与真实中央首位
+
+全父场相对迹保 U 对父层的作用；最后 ramification break、第二 jet 和 different 逐项给 gr_(p+2) 的非零读者。该读者严格等于原 h(O) 的首位，完整逆分支仍保全部相对角，尚未排除跨 p 中央零。 [同编号全文](../results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。

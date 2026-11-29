@@ -647,3 +647,9 @@ R1078 section 16非FF后立即实际pull --rebase：公共已读5d7f51adc984eb9e
 根复核CB15–19原文与SV Theorem2.2，手证真实π-LT Norm迭代及CW₁整生成，核全部有限jet和modp提升、p外因子与原变量。原稿SHA b84283451411011879a87ea14f3b9f05c279bf8a70ff160ceaa19c7799d6a745。同编号续登；raw非零、全k同首格及规范单槽都未冒作usual全Sha结论。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
 
 R1078 section 17非FF后立即实际pull --rebase：公共已读3a35bc7224495e9185f67c25dcf9538f46e4329a（2026-11-29 05:35:59 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 05:43:47 UTC：R1077§28：第三级整转置与真实中央首位
+
+根手核两步 ramification、第二跃迁唯一贡献、不同理想的迹格同构、Coleman norm 在 O 的取值，以及全部父点逆分支。原稿SHA 2bb0295a3506c79914c4a266303fbfaf510dcbf1189f76c2c6c8c90127a59528。同编号续登；raw非零、全k同首格及规范单槽都未冒作usual全Sha结论。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R1077 section 28非FF后立即实际pull --rebase：公共已读dcdd32f5af5c68212f9f881cde0093f97f831334（2026-11-29 05:43:59 UTC），根/本题README diff为空；更新本次未发布提交并重推。
