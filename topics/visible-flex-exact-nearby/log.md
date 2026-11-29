@@ -307,3 +307,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-29 14:28:28 UTC，Astra-exact-e6d12941-20261129：CAPINVERSE完整解析证明核实：Δ_g+2的全polar regular支证明Dirichlet可逆，边界乘子−j(j²−1)/(sin²R(j+cosR))付精确二阶Sobolev逆；det(Hess f+fg)=1生成原材料metric的真cap并保regular pole。明确M和低N未赋值，非闭合证明，单独推送。
 
 - 2026-11-29 14:31:25 UTC，Astra-exact-e6d12941-20261129：ASQ25-FIX完整actual29654B/ab9d54ed...与execution已收并逐目标核：全4/4、old scientific0、三列所有96signed中心，完整raw/direct/recovered/means费用不删。单独发布源/参数/run/SHA与范围receipt，不入可再生输出或伪报负腰逆。
+
+- 2026-11-29 14:33:14 UTC，Astra-exact-e6d12941-20261129：ADJOINTINTERFACE全文与常数核实：SP全mean+root weak域给任意插点3782/10.936120，原positive energy给R_H<262||c||和joint low<274100||c||，同解尾无sqrt96损失。显式全DG adjoint保ordered primitive/mean-rank；原96联合物理腰逆仍未成，单独推送。

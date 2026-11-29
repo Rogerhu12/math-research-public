@@ -125,3 +125,5 @@
 - [R150-CAPINVERSE：正则球面帽的非线性高频边界逆](results/R150-supplement-nonlinear-regular-spherical-cap-rim-trace-inverse.md) — 同材料球面metric下全高normal-curvature可给，极点正则及真嵌入已付；全mixed迹和低3个normal迹仍为真实共缝条件。
 
 - [ASQ25四实际目标及全部误差接收记录](notes/2026-11-29-R150-ASQ25-complete-actual-reception-and-full-errors.md) — 46259882161/1全4/4，保三列96真坐标、两全raw宽误差与所有独立means；不授联合腰逆。
+
+- [R150-ADJOINTINTERFACE：真实全腰对偶行及同正根无限尾](results/R150-finite-actual-joint-negative-waist-dual-rows-and-positive-root-tail.md) — 任意全频root输入的signed行残差与96输入uniform尾已付，保两means/selected height；实际联合finite矩阵另须求得。
