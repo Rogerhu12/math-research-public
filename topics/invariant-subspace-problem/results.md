@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **已证明／唯一单点半权全部同三根节点的六个纯参数原式与双向恢复** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-six-pure-parameter-original-node-and-zero-moment-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-six-pure-parameter-original-node-and-zero-moment-model.md)：对称真实核g(X,Y)、原N全部交叉项保；四同尺度节点norm、一矩与Nw为六纯(n,z)式。完整普通来源与反向Ew/Pw/Hi的B1/B1²/B1³定义误差，指定15原等价；范数只反已付Ni/Pi，未倒未知边，六式未计算或判空。
+
 - **已证明／唯一2+2半权共同零面全闭与两条块内边原单位** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-common-zero-exclusion-and-internal-edge-units.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-common-zero-exclusion-and-internal-edge-units.md)：同块真实P−3N常数及weighted P−2N给邻值和s/t的完整q/δ误差，零点两矩给F/G；显式2L²=F(F+L)−(s+t−7)G返回已付Lunit，不倒新头或选根。既有七次nilpotent运输排两个整零边商，G12/G34支付，其余图仍开，零程序。
 
 - **已证明／unit211已付v单位后的三真二次头ordinary单位、全局首一t²与完整十八列** — [R150-appendix-unit211-h-zero-a-zero-paid-v-three-true-quadratic-heads-global-monic-t-square-and-eighteen-original-columns.md](results/R150-appendix-unit211-h-zero-a-zero-paid-v-three-true-quadratic-heads-global-monic-t-square-and-eighteen-original-columns.md)：两个显示组合1=αDD+βDe、1=αHh1+βHe连真实F1头，三个完整原值构首一二次；差商全回，九原理想/2×18呈示双向。没有新头逆或最终商自由假设；既有Hcal0规范核心≤1600，非物理长度，零程序。
