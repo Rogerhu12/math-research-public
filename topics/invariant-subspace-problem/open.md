@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-three-neighbor-opposite-faces-3490-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-adjacent-Gram-recovery-3495-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；degree2两九次参数包络81/Gram核心972、固定Rν未执行，degree3m0/degree4旧图保。新[三邻m≠0三对相对零边整闭](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-nonzero-moment-opposite-zero-edge-faces-are-empty.md)来自完整Qnode的四个C/D独立普通矩偏导：σ有原tag，β(c)u²μ有tag，Ew+2σ=cu[(1−2c)u−4μ]，普通得μ²0/p2=0；q0=bUB(UB−UA)=p2−UAμ是旧unit而平方0。故(AB,CD)/(AC,BD)/(BC,AD)各为单位理想，不单独反任何边。准确几何余型K4、减一边、减两条相邻且中心ABC；ABC已有w边，不能误作active子图度≥2，第三型未闭。继续三型所有原节点/H/P及degree2其余七式。
+1. rankH4余211/1⁴；degree2两9次包络81/核心972与Rν未执行；三邻m≠0相对零边全闭，几何余3型，degree4保档。新[缺AB/AC的完整原Gram恢复](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-adjacent-missing-edges-original-Gram-recovery.md)先g=2m归一再完整返回；原CA付t/γ(d)/d−1及实际q³，EA与含mUA²的H(A)给K=−(d−1/2)(d−1)(x−1)、S；真H(w)与bX+cY=S是两原线性式。y+z1全闭面由插值给单位残差−yz(x−1)²/(2x)，付行列式(y−z)(y+z−1)；四边皆真unit。三邻值+同一q³恢复selected原方程，不替代其余EB/EC/ED、Ci、H与完整11H16P/真实五列。继续本型剩余条件和K4/减一边。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
