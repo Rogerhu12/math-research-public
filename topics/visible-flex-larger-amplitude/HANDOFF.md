@@ -38,5 +38,5 @@ root于2026-11-29T18:42:46.252410+00:00在公共Actions临时partial sparse clon
 <!--run123-strong-end-expanded-affine-annuli-long-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-long-gc-46292713295-1.json) 双README真pull 9f9c39dfbe5e16aa870ef94efd3314ecc776f2e1
 <!--run123-strong-end-expanded-affine-annuli-middle-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-middle-gc-46292713295-1.json) 双README真pull 701193c98002515644eaa95f2ba21b8c272edd3c
 <!--run123-strong-end-expanded-affine-annuli-short-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-short-gc-46292713295-1.json) 双README真pull 9df9e476d1d97bc57aa0cdc2a0aa56f21c213840
-<!--run124-fixed-analytic-guide-complete-spheres-standard-reverse-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-standard-reverse-46296788551-1.json) 双README真pull ac1d2e061119a00cca3f0ea7e93c2a806bd7bb87
 <!--run124-fixed-analytic-guide-complete-spheres-enriched-reverse-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-enriched-reverse-46296788551-1.json) 双README真pull 20ba9181b7fcaf8a09bfe27858e760122a4d76f8
+<!--run124-fixed-analytic-guide-complete-spheres-standard-reverse-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-standard-reverse-46296788551-1.json) 双README真pull c9864d4417af5b0c30fde656327d40c522d0de19
