@@ -309,3 +309,5 @@
 - [Run86官方终态及实际已返](../notes/2026-11-29-run86-official-end-and-returned-scientific-evidence.json)：原5/18 coarse各11相；已返Gram8.46216至9.26760/曲率13.0676至27.8002失败；余阶段/冻结/207相21网及child退出未知。 全源参/整报告身份在原准确公开note；旧R881引用自环不授宏观证书。
 
 - [R932：独立非平面真弧与两个反驻留](R932-exact-nonplanar-turns-with-two-counterdwells-and-true-arclength.md)：完整曲线/弧长/二jet及degree一致平滑幅度界；付原端向量、原总长、严格dwells>2/3和曲率<1/.17，非全二维Gram/整法管证书。[115完整交付](../computations/run115-nonplanar-arclength-counterdwells-delivery.json)保60科学/79完整路径闭包；原18阶段、三家17,33,65固定与1,1.5,2独立CK、207相21网，实际worker与原终态另记。
+
+- [R936](R936-two-actual-central-arm-moments-match-the-whole-four-lens-waist-in-both-radial-directions.md)：真实上下两臂矩、整平腰三Gram/r1；非平肩未付，完整输入受R938精确排除。
