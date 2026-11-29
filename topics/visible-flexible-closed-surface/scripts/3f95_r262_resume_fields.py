@@ -37,6 +37,11 @@ def main():
     p.add_argument('--scripts',type=Path,default=Path(__file__).resolve().parent)
     p.add_argument('--work',type=Path,required=True)
     p.add_argument('--bounded-final',action='store_true')
+    p.add_argument('--single-band',action='store_true',
+        help='Use the verified bounded derivative-block solver at all four original stages')
+    p.add_argument('--historical-only',action='store_true',
+        help='Stop on the first exact field SHA mismatch before using it as a historical parent')
+    p.add_argument('--through',type=int,choices=range(1,5),default=4)
     p.add_argument('--wait-for-g12-source',action='store_true',
         help='Wait at stage four when a separate live job is still building its query report')
     a=p.parse_args()
@@ -55,6 +60,8 @@ def main():
     prefix=w/'m12-prefix-data.npz.gz'
     if sha(prefix)!=prior.PREFIX_SHA:
         raise ValueError('Wrong original prefix')
+    if a.single_band:
+        solvers=['3f95_r262_stream_linear.py']*4
     common=['--scripts',s,'--data',prefix]
     def run(name,*args):
         print('STAGE',name,flush=True)
@@ -73,6 +80,7 @@ def main():
             raise ValueError('Initial data are not the declared R262 zero field')
     receipts=[]
     for i,(d,grid,report,solver) in enumerate(zip(stages,inputs,reports,solvers)):
+        if i>=a.through:break
         while not report.is_file():
             if i!=3 or not a.wait_for_g12_source:
                 raise FileNotFoundError(report)
@@ -131,6 +139,8 @@ def main():
              'accepted_steps':record['accepted_steps_this_refinement'],
              'independent_observer_after':record['independent_observer_after'],
              'solver_source_sha256':record['script_sha256'],'record_sha256':sha(result)}
+        if a.historical_only and actual!=prior.FIELD_DIGESTS[i]:
+            raise ArithmeticError(f'Stage {i+1} actual SHA {actual} differs from historical {prior.FIELD_DIGESTS[i]}')
         receipts.append(row)
         tmp=w/'regenerated-fields.json.pending'
         tmp.write_text(json.dumps(receipts,indent=2,allow_nan=False)+'\n')
