@@ -570,3 +570,7 @@
 ## R865：真实跨角跨径向弦排R862容差
 
 [完整证明](R865-a-diagonal-material-chord-excludes-the-R862-terminal-translations.md)：在两真u=L0出口的左+帽/右−帽取固定点，最终真实弦>2.92而同原上两卷与中央的材料对角路径<2.89；原非恒角度量/软钟/两端SE3全计，sqrt(1+1e−6)放宽仍矛盾。R862整个规定端位输入排1e−6填充，单经与已造子集结论保。88仅prepared-not-run；继续换帽输入，不以四个同材经线通过代全部材料路径。
+
+## R866：真实误差下限与精确共同材料袖
+
+[完整证明](R866-a-physical-rim-error-floor-and-exact-common-material-feedback-sleeves.md)：R863固定袖tip真初g误差>9.8e−8/a²，任意中央词/网格精化不能消除。新共同ODE r_l=e cosγ−h sinγ/S、ξ_l=sinγ/S，实际F=X(r,ψ+ξ)在全四.0095袖三Gram恒等；真全部主曲率<6.05/横κ<5.727<1/.17。两真新端/全部二jet/中央.881全端矩、D<4.73/held>.9587/握≥1保；原像只是核延伸，中央两Gram、整reach与新rim全E3须另付。
