@@ -195,3 +195,7 @@
 ## Run107 — 同一真实物理双域上的两向 rolling、面积与端返回
 
 [完整交付](../computations/run107-calibrated-physical-rolling-delivery.json)88014B/Git252fa275ba8c112ebbadc4343afc7f2aeea2aff5，71科学与全共享源、78020B请求及11103Bworkflow同刊。实际全T²滚动及真实angular Jacobi、曲率测度/两原函数、R904全cell有向面积体项+四边Stokes物理导均参与原优化；形导含共同static F0与真实两冻结root的δs和anchor法向变化。两真实rim/weld/period和原物理所有费用保。最终是独立clamped C² map，其实际全Gram/II重测，不继承理想rolling精度；弱连续响应的有限求积与真实trial残差分记。原双实体36stage/414相42网，待真实run。
+
+## Run108 — 真端四质量余量的新完整环面
+
+[完整全交付](../computations/run108-retained-four-mass-torus-delivery.json)50120B/Git9ec14bfd1a72df4459c3489f682e07fa29b5c6dc，46科学及全部原共享源、47327B请求和8355Bworkflow同刊。原m0的1/4余量实际进入每步和复数方向JVP，原六角域仍真实失败/回落；重新构造位置、同场F0、全Gram/II/normal与全部终网。三族原18stage/三冻17,33,65/独立1,1.5,2/207相21网，待真run。R901全相p条件未凭有限phase授证，105immutable原任务不改。

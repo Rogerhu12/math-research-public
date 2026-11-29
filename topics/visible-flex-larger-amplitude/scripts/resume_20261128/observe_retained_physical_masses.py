@@ -1,0 +1,57 @@
+"""Expose original retained-mass extrema and their scopes alongside the complete published physical conclusions."""
+import argparse
+from pathlib import Path
+import observe_polynomial_core_and_full_torus as core
+
+FIELDS=("minimum_retained_mass_ratio","minimum_absolute_mass_above_quarter",
+        "minimum_broadened_mass_before_free_density","minimum_broadened_to_transformed_mass_ratio",
+        "minimum_final_free_window_coefficient")
+select=core.parent.select
+
+
+def measured(domain):
+    if not isinstance(domain,dict):
+        return domain
+    result=select(domain,("original_corner_mass_fraction","conditional_minima","conditional_scope",
+                          "whole_continuous_phase_horizontal_bound","error"))
+    for side in ("outer","inner"):
+        if side in domain:
+            cell=domain[side]
+            if isinstance(cell,dict) and isinstance(cell.get("extrema"),dict):
+                result[side]=select(cell["extrema"],FIELDS)
+            elif cell is None:
+                result[side]=None
+    return result
+
+
+def documents(value,note):
+    records,files=core.documents(value,note)
+    root=Path(value["command"][-1])
+    stages={}
+    # The full original stage and fixed-field identities are bound by the parent.
+    # Only the actual finite extrema are needed here. The terminal parent already
+    # carries those in the original nested request on all completed stages.
+    if not value.get("terminal"):
+        for path in sorted(root.glob("stage-*-return.json")):
+            raw=core.read(path,{"independent_endpoint_domain"})
+            if "independent_endpoint_domain" in raw:
+                rows=measured(raw["independent_endpoint_domain"])
+                if isinstance(rows,dict):
+                    rows=select(rows,("outer","inner","error"))
+                stages[path.name]=rows
+    if stages:
+        records["retained_original_four_masses_by_stage"]=core.parent.density.summaries.table(stages)
+    for name,existing in records.get("true_positive_endpoint_terminal_results",{}).items():
+        extra=core.read(root/name,{"original_corner_mass_fraction","conditional_minima","conditional_scope"})
+        existing["necessary_conclusions"].update(extra)
+    return records,files
+
+
+if __name__=="__main__":
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--request",type=Path,required=True)
+    parser.add_argument("--setup-conclusion",required=True)
+    args=parser.parse_args()
+    runner=core.parent.density.macro.original.runner
+    core.parent.receipt.install(runner,core.parent.density.macro.original.identities,documents)
+    raise SystemExit(runner.supervise(args.request,args.setup_conclusion))
