@@ -495,3 +495,5 @@ Run123实际源bf38a773f8bd3be78e28aed3cd0d2578dcba3237/run46292713295/1，三�
 | R1019 | 已证明：真实短中隙/双刚性桥保原F0并修复R1018同一硬端对；两解析帽完整r=1，余肩/异标仍欠 | [全文](R1019-a-shorter-central-gap-and-two-rigid-bridges-repair-the-locked-endpoint-test.md) |
 
 | R1023 | 已证明：同一盘内cardinal表示的512步必越1e−6；固定1536步该真标全Gram<5.2e−7，实际IEEE另付 | [全文](R1023-cardinal-cap-tangent-averaging-and-the-actual-marked-Gram.md) |
+
+- [R1031 — 真cap桥与锁岛反法球冲突](R1031-a-flat-cap-bridge-and-a-locked-shoulder-have-overlapping-opposite-balls.md)：126要求reach失败；完整real/有限/IEEE范围分开。
