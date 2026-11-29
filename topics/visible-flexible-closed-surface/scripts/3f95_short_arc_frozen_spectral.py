@@ -44,21 +44,60 @@ def velocity(model,key,dx):
     return np.einsum('tk,uck->tuc',dr,A,optimize=True)
 
 
-def spectral_cuts(geo,models,tables,dx,goal,top):
+def linearized_matrix(V,U,g,dV,dU):
+    e=g[:,0,None];w=g[:,1,None];root=np.sqrt(e*w)
+    dot=lambda a,b:np.einsum('tuc,tuc->tu',a,b)
+    current=np.empty((*V.shape[:2],2,2))
+    current[...,0,0]=dot(V,V)/e-1.
+    current[...,1,1]=dot(U,U)/w-1.
+    current[...,0,1]=current[...,1,0]=dot(V,U)/root
+    predicted=current.copy()
+    predicted[...,0,0]+=2*dot(V,dV)/e
+    predicted[...,1,1]+=2*dot(U,dU)/w
+    off=(dot(U,dV)+dot(V,dU))/root
+    predicted[...,0,1]+=off
+    predicted[...,1,0]+=off
+    return current,predicted
+
+
+def spectral_cuts(geo,models,tables,dx,goals,top,velocities,metrics):
     choices={}
-    for grid,(m,rows) in enumerate(zip(models,tables)):
+    for grid,(m,rows,g,jet) in enumerate(zip(models,tables,metrics,velocities)):
+        goal=goals[grid]
         rv,av=m.factors[1,0]
         ru,au=m.factors[0,1]
         dV,dU=velocity(m,(1,0),dx),velocity(m,(0,1),dx)
+        def append(key,i,j,p,b,base):
+            row=(rv[i,:,None]*(p@av[j])[None,:]+ru[i,:,None]*(b@au[j])[None,:]).ravel()
+            choices[key]=(row,float(goal-base))
         for k,(val,p,b) in enumerate(rows):
             pred=val+np.einsum('tuc,tuc->tu',p,dV)+np.einsum('tuc,tuc->tu',b,dU)
             for i,j in set(geo.sites(val,top)+geo.sites(pred,top)):
-                if max(val[i,j],pred[i,j])<.85*goal:
+                if max(val[i,j],pred[i,j])>=.85*goal:
+                    append(('spectral',grid,k,i,j),i,j,p[i,j],b[i,j],val[i,j])
+        if not np.any(dx):
+            continue
+        # The operator-norm ball is the intersection of signed Rayleigh
+        # halfspaces. Separate the actual first-order 2x2 matrix at the
+        # proposed move. This also handles eigenvector rotation and ties.
+        V,U=jet
+        current,predicted=linearized_matrix(V,U,g,dV,dU)
+        lam,vec=np.linalg.eigh(predicted)
+        for k in (0,1):
+            for i,j in geo.sites(abs(lam[...,k]),top):
+                if abs(lam[i,j,k])<.85*goal:
                     continue
-                key=('spectral',grid,k,i,j)
-                row=(rv[i,:,None]*(p[i,j]@av[j])[None,:]
-                     +ru[i,:,None]*(b[i,j]@au[j])[None,:]).ravel()
-                choices[key]=(row,float(goal-val[i,j]))
+                e,w=g[i]
+                y,z=vec[i,j,:,k]
+                sign=np.sign(lam[i,j,k])
+                yy,yz,zz=sign*y*y,sign*y*z,sign*z*z
+                p=2*(yy*V[i,j]/e+yz*U[i,j]/np.sqrt(e*w))
+                b=2*(zz*U[i,j]/w+yz*V[i,j]/np.sqrt(e*w))
+                M=current[i,j]
+                val=yy*M[0,0]+2*yz*M[0,1]+zz*M[1,1]
+                # Projectors are invariant under the arbitrary sign of vec.
+                key=('rayleigh',grid,i,j,round(yy,12),round(yz,12),round(zz,12))
+                append(key,i,j,p,b,val)
     return choices
 
 
@@ -128,7 +167,8 @@ def refine(proj,stage,x,steps,top):
             H[k,:len(x)-k]*=sc[k:]*sc[:len(x)-k]
         diag=H[0].copy()
         zero=np.zeros_like(x)
-        tables=[field_tables(m,x,g) for m,g in zip(models,(gt,gc))]
+        velocities=[tuple(z.reshape(*m.shape,3) for z in m.jets(x,[(1,0),(0,1)])) for m in models]
+        tables=[spectral(v,u,g) for (v,u),g in zip(velocities,(gt,gc))]
         table_peak=max(v.max() for rows in tables for v,_,_ in rows)
         if abs(old-table_peak)>max(2e-13,2e-12*old):
             raise ArithmeticError(('Independent two-sided Gram spectrum differs',old,table_peak))
@@ -137,6 +177,7 @@ def refine(proj,stage,x,steps,top):
         attempts=[]
         for attempt,rate in enumerate((.075,.035,.015,.006,.002,.0006,.00015)):
             goal=(1-rate)*old
+            goals=(goal,min(goal,(1-.25*rate)*obs[1]['gram']))
             H[0]=diag+damping
             # A trial tangent to an exactly active curvature wall may cross
             # it quadratically. Alternate the existing inward guide, capped
@@ -151,7 +192,7 @@ def refine(proj,stage,x,steps,top):
                     A,b,sites=geo.cuts(geometry_rows,dx,top)
                     for r,rhs,site in zip(A,b,sites):
                         pool[('geometry',*site)]=(r,rhs)
-                    pool.update(spectral_cuts(geo,models,tables,dx,goal,top))
+                    pool.update(spectral_cuts(geo,models,tables,dx,goals,top,velocities,(gt,gc)))
                     A=np.stack([v[0] for v in pool.values()])
                     b=np.asarray([v[1] for v in pool.values()])
                     dx,rep=geo.linear_projection(chol,sc,zero,A,b,y0=zero,tol=1e-7)
@@ -159,7 +200,7 @@ def refine(proj,stage,x,steps,top):
                 attempts.append(dict(rate=rate,error=str(error)))
                 damping=min(1e5,damping*3)
                 continue
-            detail=dict(goal=float(goal),rate=rate,mu=damping,cuts=len(pool),inner_geometry_guide=use_reserve,**rep)
+            detail=dict(goal=float(goal),common_goal=float(goals[1]),rate=rate,mu=damping,cuts=len(pool),inner_geometry_guide=use_reserve,**rep)
             attempts.append(detail)
             if not np.isfinite(dx).all():
                 damping=min(1e5,damping*3);continue
@@ -208,7 +249,16 @@ def self_test():
         err.append(float(np.max(abs(real-fd))/max(1.,np.max(abs(real)))))
     if max(err)>2e-8:
         raise ArithmeticError(('Frozen spectral covector test failed',err))
-    return dict(two_signed_branch_jacobian_relative=err)
+    a=np.sqrt(1.02)
+    V0=np.array([[[a,0.,0.]]]);U0=np.array([[[0.,a,0.]]])
+    d=np.array([[[0.,.015/a,0.]]])
+    A,B=linearized_matrix(V0,U0,np.ones((1,2)),d,0*d)
+    eig,vec=np.linalg.eigh(B[0,0])
+    q=vec[:,1]
+    cut=float(q@A[0,0]@q+q@(B[0,0]-A[0,0])@q)
+    if abs(cut-.035)>2e-15 or abs(eig[1]-cut)>2e-15:
+        raise ArithmeticError(('Repeated-eigenvalue separation failed',cut,eig[1]))
+    return dict(two_signed_branch_jacobian_relative=err,repeated_eigenvalue_rotated_cut=cut)
 
 
 if __name__=='__main__':
