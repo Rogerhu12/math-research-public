@@ -111,4 +111,6 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 
 - [R846](results/R846-a-finite-radius-compressed-meridional-cylinder-two-real-caps-and-both-end-lobes.md)：新同一真初闭球g在正宽平台四完整肩/两真帽上全0.. .9准确压缩，实际端距由>.89到<.65且始终>.596；两个实际帽峰1:2以真积分支付轴向偏差和同左端刚姿。完整凸截面r=.205，接两真帽走廊/完整左右头后同域全对r=.201，整初D≤6.067、握≥1.28、整像held>1.25、全E3非全等。仍有边；p变化支持区的真负K肩、全角period及其对偶法球是未付全闭边值问题。
 
+[R847](results/R847-a-real-all-three-Gram-Cauchy-patch-on-both-closed-travelling-cell-lips.md)：正密度实弧长构造同长真双lip，完整crest逐点付三项Gram及真rim二jet；每个紧内部区间的解析Gauss–Codazzi给正角宽实际等距带，两个独立三向端积分将其装入同一闭嵌入场。全宽与全reach仍欠；原对称平面/仅纬度类加厚度假设时静态角误差>.0025。
+
 全部几何比例、一个固定g、全域1e−6与同输入空间/频率/时间精化须在同一个闭场上同时成立；未做到即接着真实欠项。 根§15保完整源参/run/整身份及必要结论，raw留runner。

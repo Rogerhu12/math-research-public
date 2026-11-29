@@ -470,3 +470,7 @@
 ## Run82：全周期、真实时间与唯一初度量的两条连接带
 
 [完整源参任务](../notes/2026-11-29-run82-entire-periodic-time-dependent-lips-with-one-true-initial-metric.md)：17科学输入，释放 lip 开放缓冲区并保核心固定握；真正三分量端根、完整角/时间词、同一非轴对称初始 Cartesian 度量。原18stage、三冻结17/33/65及三69相7网全部保，原80继续。小根域宏观条件未满足时真实 null。
+
+## R847：两真实闭lip的全三项度量 Cauchy 条带
+
+[完整证明](R847-a-real-all-three-Gram-Cauchy-patch-on-both-closed-travelling-cell-lips.md)：正密度实弧长构造同长真双lip，完整crest逐点付三项Gram及真rim二jet；每个紧内部区间的解析Gauss–Codazzi给正角宽实际等距带，两个独立三向端积分将其装入同一闭嵌入场。全宽与全reach仍欠；原对称平面/仅纬度类加厚度假设时静态角误差>.0025。

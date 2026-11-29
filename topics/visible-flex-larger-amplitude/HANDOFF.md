@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29 03:11:36 UTC因02:30终端实际断连/恢复超时按§8从真实main `197cd18e6d5393ed06b7c8977013a02d149aa464`整合，双README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变。最后真实终端pull为02:28:25至af8b935af5e166ce95ab54c706b2831740cf0173，末CLI推40070c25454cca26c372b4b88edb95a640784f21。API读取不冒pull；每小时实际同步义务保留、终端可用即恢复。新README仅阅差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-29 03:12:28 UTC因02:30终端实际断连/恢复超时按§8从真实main `2ac219506c961e79785c3681001ae79dfac4d5b2`整合，双README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变。最后真实终端pull为02:28:25至af8b935af5e166ce95ab54c706b2831740cf0173，末CLI推40070c25454cca26c372b4b88edb95a640784f21。API读取不冒pull；每小时实际同步义务保留、终端可用即恢复。新README仅阅差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -24,6 +24,8 @@ root于2026-11-29 03:11:36 UTC因02:30终端实际断连/恢复超时按§8从�
 74/75各18/三三级69/7自然0，74三家与75前二各自连续宏观真，真实Gram/κ败；75第三仅下界不足。71/67/61/66及56/57/55/R787/60/65/58/50/51全末解释/全部原身份保。52/53取消仅16/18及8/11、child exit未知/原末未返；54全部科学18/三71相7网自然0，外job取消在postcheckout。三者全源/NPZ/网/原件身份保后退原非活raw，原规则观察仍保。47及43/44/45旧取消失存、R777/R774/49/40/46/48/R769/R771、RET100H–S原分责见固定完整H；活input/父/唯一状态不退。每次失败或子问题完继续真正欠项。
 
 [82全源](notes/2026-11-29-run82-entire-periodic-time-dependent-lips-with-one-true-initial-metric.md)17输入，释放全周lip缓冲区/真时间词，保核心开握；原18stage/三冻结/三69相7网全部保，实run待返。同g和全reach未付。
+
+R847付两lip整crest/内部正宽真三Gram带并装入一闭嵌入场；只付部分角域，全reach欠。
 
 ## 各原runner真实规则读取与实际运行
 
