@@ -5,3 +5,5 @@
 完整恢复命令：`git show 3a553e6dab81fd77e484c7adb44ad162e4ad1d65:topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md`。
 
 本段从以下继续。全部课题完成标准仍未满足，真实状态见 [HANDOFF](../HANDOFF.md) 与 [open](../open.md)。
+
+- [Run128完整原包](../computations/run128-concave-grip-and-cartesian-closed-torus-delivery.json)：四家14闭chart、同一有限初g、全部空间自由，原60报告84mesh；实际结果待原job。
