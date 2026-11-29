@@ -1,0 +1,192 @@
+{
+  "kind": "small-execution-metadata",
+  "result": "entire-v-zero-original-unit-exclusion",
+  "characteristic": "QQ",
+  "canonicalResultLeaf": "R150-appendix-unit211-h-zero-a-zero-entire-v-zero-complete-eight-value-sixteen-original-unit-exclusion.md",
+  "source": {
+    "repository": "Rogerhu12/math-research-public",
+    "commit": "6fee7778f5df00fe114d267c5aba8ca7854ebc05",
+    "leaf": "topics/invariant-subspace-problem/notes/2026-11-29-unit211-h-zero-a-zero-v-zero-complete-eight-QQk-original-sixteen-first-8542.py",
+    "bytes": 23196,
+    "sha256": "a388d6db96902b775fc11419883390a586c63eff6de22a7277d22883966be8f9"
+  },
+  "input": {
+    "leaf": "topics/invariant-subspace-problem/notes/2026-11-29-unit211-h-zero-a-zero-v-zero-complete-eight-QQk-original-sixteen-first-8542-input.md",
+    "bytes": 13429,
+    "sha256": "8adb41968c2926bab399799d64e9545eae2e17ebd6f47433394d3182b383e683"
+  },
+  "actions": {
+    "runId": 46283407140,
+    "jobId": 141410488223,
+    "attempt": 1,
+    "url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46283407140/job/141410488223"
+  },
+  "execution": {
+    "invocation": "ISP-8542-20261129-v0-eight-original-3676-first-math",
+    "kind": "unique-native-first-invocation",
+    "publishedCommit": "6fee7778f5df00fe114d267c5aba8ca7854ebc05",
+    "sourceSha256": "a388d6db96902b775fc11419883390a586c63eff6de22a7277d22883966be8f9",
+    "sourceBytes": 23196,
+    "inputSha256": "8adb41968c2926bab399799d64e9545eae2e17ebd6f47433394d3182b383e683",
+    "inputBytes": 13429,
+    "python": "3.12.14",
+    "pythonFlint": "0.9.0",
+    "innerWallLimitSeconds": 120,
+    "addressSpaceLimitBytes": 1073741824,
+    "outerWallLimitSeconds": 135,
+    "attempt": 1,
+    "rawOutputsTemporaryOnly": true,
+    "startUTC": "2026-11-29T16:20:15.934449+00:00",
+    "endUTC": "2026-11-29T16:20:17.852556+00:00",
+    "elapsedSeconds": 1.9179101619999983,
+    "returncode": 0,
+    "externalTimeout": false,
+    "peakRSSKiB": 71392,
+    "stdoutBytes": 75889,
+    "stdoutSha256": "29f91a09de3bca67a642061c6c87c55ea20e37ec8df48a83c84d132b22cad98e",
+    "stderrBytes": 0,
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "noRestart": true,
+    "unreturnedWorkFrozen": true
+  },
+  "actualPull": {
+    "commit": "6fee7778f5df00fe114d267c5aba8ca7854ebc05",
+    "utc": "2026-11-29T16:20:15.112731+00:00",
+    "rulesUnchanged": true
+  },
+  "parseFailure": {
+    "runId": 46282750942,
+    "jobId": 141408421379,
+    "commit": "ce4ff43e250c63e731248e6918a01686c016a2f9",
+    "sourceBytes": 23197,
+    "sourceSha256": "02d05f193d74a074295ed65a11c145ab6d5318993ba6191d11c910e74a201c86",
+    "elapsedSeconds": 0.015840576999998746,
+    "returncode": 1,
+    "stdoutBytes": 0,
+    "syntaxErrorLine": 637,
+    "mathematicalStatementsExecuted": false,
+    "correction": "One extra closing parenthesis removed; formulas, order, targets and mathematical budget unchanged."
+  },
+  "recordCount": 82,
+  "seedProfiles": [
+    {
+      "index": 0,
+      "name": "E1_true_dual",
+      "numeratorDegree": 46,
+      "denominatorDegree": 46,
+      "allTwelveTagsReturned": true
+    },
+    {
+      "index": 1,
+      "name": "EB",
+      "numeratorDegree": 54,
+      "denominatorDegree": 54,
+      "allTwelveTagsReturned": true
+    },
+    {
+      "index": 2,
+      "name": "EC",
+      "numeratorDegree": 53,
+      "denominatorDegree": 51,
+      "allTwelveTagsReturned": true
+    },
+    {
+      "index": 3,
+      "name": "F1",
+      "numeratorDegree": 46,
+      "denominatorDegree": 48,
+      "allTwelveTagsReturned": true
+    },
+    {
+      "index": 4,
+      "name": "PB",
+      "numeratorDegree": 79,
+      "denominatorDegree": 79,
+      "allTwelveTagsReturned": true
+    },
+    {
+      "index": 5,
+      "name": "NB",
+      "numeratorDegree": 76,
+      "denominatorDegree": 76,
+      "allTwelveTagsReturned": true
+    },
+    {
+      "index": 6,
+      "name": "PC_minus_k3P0",
+      "numeratorDegree": 81,
+      "denominatorDegree": 79,
+      "allTwelveTagsReturned": true
+    },
+    {
+      "index": 7,
+      "name": "NC_minus_lambda_k2P0",
+      "numeratorDegree": 79,
+      "denominatorDegree": 79,
+      "allTwelveTagsReturned": true
+    }
+  ],
+  "jointGcdDegrees": [
+    46,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "selectedTarget": "1",
+  "fixedBackupExponent": 0,
+  "ordinaryTarget": "lambda*(k-2*lambda)*T12(k)",
+  "finalActualPureKDenominator": {
+    "degree": 11,
+    "sha256": "45386b3b4d6d01f7e0fdb06fe9a299c60b3c1e594b3585a632a85ca5a8e9211a",
+    "terms": 11
+  },
+  "commonAllSixteen": {
+    "degree": 2,
+    "sha256": "fa1d2a9057b15be9e59f9ae277a8b86f94065b56cfa3f9abbad2a8b2c0fc82d1",
+    "terms": 3
+  },
+  "finalPureKTarget": {
+    "degree": 12,
+    "sha256": "8507f1bc05b1c370c8d9948c879a5a522297db72ebd6866aaefcd97db1ee89a2",
+    "terms": 11
+  },
+  "finalOrdinaryTarget": {
+    "axisDegrees": [
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "coefficientNumeratorTerms": 22,
+    "maxKdegreeDenominator": 0,
+    "maxKdegreeNumerator": 13,
+    "outerTerms": 2,
+    "sha256": "c3448577326d8a0f8a72069d73e8018210fa0d6bf92775145dbc0c6885eb5e5d"
+  },
+  "statistics": {
+    "coordinateReturns": 4,
+    "eightValueTwelveTagReturns": 8,
+    "exactUnivariateDivisions": 128197,
+    "factorProductReturns": 0,
+    "jointBezoutReturns": 8,
+    "jointEuclidEdges": 61,
+    "ordinaryCommonCancellationReturns": 1,
+    "ordinarySixteenReturns": 2,
+    "ordinaryTwelveReturn": 1,
+    "paidDenominatorReturns": 101,
+    "parameterPolynomialReturns": 3,
+    "rawValueParameterReturns": 12
+  },
+  "namedAequalsHequalsVzeroExcluded": true,
+  "retainedWholeFactors": [],
+  "mathematicalReplay": false,
+  "rawStdoutAndCoefficientPayloadPersisted": false
+}
