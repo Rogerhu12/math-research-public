@@ -1,14 +1,16 @@
 {
-  "message": "ISP: prove actual analytic multiples of nonanalytic Haar factors and all-flag sources",
-  "parentCommit": "fa67c5d1ad0735792cac76c2ccbecce4a4807f83",
+  "message": "ISP: record unique Gnu original returns and freeze unreturned same-k tail",
+  "parentCommit": "340357a11e3a674a90910107761ae93de1c5f566",
   "rulesGitBlobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
   },
   "allowedPaths": [
-    "topics/invariant-subspace-problem/results/R12-appendix-nonanalytic-quadratic-divisors-actual-analytic-multiples-and-all-flag-source.md",
-    "topics/invariant-subspace-problem/notes/HANDOFF-before-analytic-right-factors-3095-8542.md",
-    "topics/invariant-subspace-problem/notes/open-before-analytic-right-factors-3095-8542.md",
+    "topics/invariant-subspace-problem/results/R150-appendix-unit211-W-b0-f-zero-Gnu-zero-complete-twelve-columns-thirty-two-original-NP-minors-and-same-k-budget-boundary.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-unit211-W-b0-f-zero-entire-Gnu-zero-complete-NP-twelve-column-original-fibers-8542-execution-metadata.json",
+    "topics/invariant-subspace-problem/notes/2026-11-29-unit211-W-b0-f-zero-entire-Gnu-zero-complete-NP-twelve-column-original-fibers-8542-input.md",
+    "topics/invariant-subspace-problem/notes/HANDOFF-before-Gnu-actual-boundary-3100-8542.md",
+    "topics/invariant-subspace-problem/notes/open-before-Gnu-actual-boundary-3100-8542.md",
     "topics/invariant-subspace-problem/HANDOFF.md",
     "topics/invariant-subspace-problem/open.md",
     "topics/invariant-subspace-problem/results.md",
