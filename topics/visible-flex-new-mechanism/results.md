@@ -381,3 +381,5 @@
 - [R920：真实双开领间完整嵌入极坐标肩（种子Gram缺陷>0.99997）](results/R920-an-embedded-polar-connector-between-the-two-Enneper-pieces.md)
 
 - [R924：两真实等距开领间的整嵌入单位速肩（短过渡法球反例另文）](results/R924-an-embedded-unit-speed-connector-with-two-isometric-open-collars.md)
+
+- [R915 — 完整 R910 锥族的高度指标障碍与定性正间隙](results/R915-a-height-index-obstruction-for-the-entire-R910-cone-family.md)
