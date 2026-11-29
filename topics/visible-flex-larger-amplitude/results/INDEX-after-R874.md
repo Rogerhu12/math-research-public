@@ -33,3 +33,7 @@
 ## R883：全连接Gauss图度及真实法向质量转移
 
 [完整证明](R883-the-full-connector-Gauss-map-degree-and-a-finite-curvature-mass-transfer.md)：R873每个真实lip的Gauss图用n=eT×E、Jac=eKsW，全C²下degree/area公式给两实际B/−B极帽内signed multiplicity0、其间belt为1。故每个正则带内法向外lip都有真K>0点、内lip都有真K<0点；整reach≥r另迫各指定曲率域面积≥r²·球面面积。两个固定真实世界法向盘总面积>.057，在初相属实际极帽、末相属belt；每个lip的该区域signed曲率质量从0变>.057。精确同g必须用同一初始带符号材料曲率测度实现此转移；C0 Gram小不能自动代同曲率测度，非完整解或reach证明。
+
+## R878：真实空间单位经线与独立全guide半径
+
+[完整证明](R878-all-unit-spatial-meridians-and-the-global-normal-tube-of-a-shallow-closed-guide.md)：对原R875实际β=.04完整角/相，真实三维cap切向随射线变化仍由一个严格单调标量根闭全部原长经线，真g_vv=1、全cap二jet/原刚端/period、共同中央竖切段及横曲率<2.65全付。余g_sv/g_ss与全II仍欠，R879排这份精确完整输入。另一个独立闭guide在β=0以全部真实normal坐标证整reach≥.37，再由C¹正常管紧致稳定给充分小正β的全相reach≥.36；未指定.04落在该邻域，不能把后者借给前述单经线场。
