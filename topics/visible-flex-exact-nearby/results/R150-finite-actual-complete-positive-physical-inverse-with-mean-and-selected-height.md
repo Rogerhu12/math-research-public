@@ -35,6 +35,9 @@ $$
 $$
 The exponential comparisons admit direct rational verification by scaling by 128, taking 28 Taylor terms with a positive geometric tail and seven squares. No unit norm is assigned to this running gauge.
 
+
+The first complete independent rational receipt is [run 46270365421/1, job 141369714539](https://github.com/Rogerhu12/math-research-public/actions/runs/46270365421/job/141369714539), event `7238006503d5b8d04834d1f77a03ec8ac4544a3d`. Its verifier source SHA256 is `a75ffd2b99c0e25c45e69e74a2badf8ad3ef52951afc8c6dc8f66a88b4fd3eaf`. All 4650 subpieces passed the independent Fraction inequalities, with the exact lower $1/36864$, and the gauge counts were 3131 and 1519. The entire scientific object SHA256 is `fca1f21462dd5c054e0f64704c845327adab346402805c2bbdfc0a2d4efb48f6`. The prescribed whole mask was restored exactly once with its preceding byte/SHA identity; original MATRIX targets and new mask-selection targets were not called. The independently computed exact physical weight ranges, full ordinary source estimate and selected-height estimates all passed. No generated certificate or Actions output is stored in the repository.
+
 ## Full physical existence and estimates
 
 With zero prescribed data the root mean is free and has zero flux coefficient. The finite $j\le96$ have $v_j(a)=0$. On $j\ge97$ the true zero-stable frame gives $u_j(a)=M_j^{-1/3}v_j(a)$ and nonnegative root flux. At $R$ the actual physical row, including its angular change, is $-u-p_*v=\mathcal E v$, $z=\ell_Rv$ with

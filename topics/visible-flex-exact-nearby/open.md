@@ -169,3 +169,5 @@ ASQ28原0/3已定位GRID缺BLIS线程变量；同入口修复并保两child终�
 **R150-POSALL已证明**：[完整证明](results/R150-finite-actual-complete-positive-physical-inverse-with-mean-and-selected-height.md)。同原Q0+δZ全正侧所有j≥1、独立mean、96 even root/无限stable、全真实Robin和selected非mean far-height组成真双射；余low128/low8径向未知全部实消。全4650原Gram上连续mean有理σ>.0000271267，物理无权L²→L²<1.43e11（全部权重损失已付），单位height真volume<.046，完整返回<1/2。phase/单world/负腰/全negative Schur仍未授；同SHA mask只还原、首次独立有理审核入口，原矩阵不重算。
 
 **R150-NPFINITE已证明**：[完整证明](results/R150-nonlinear-unique-finite-supported-parameter-for-the-genuine-averaged-phase.md)。以NP739实际pair<.191835/角导<.811823，在真实固定外核负解上，对|κ|≤9e−6完整Cauchy支有O′>.0295、secant>.0365；唯一真平均相位根|κ(t)|<5.32e−6，原t支上光滑。全raw变动<.237|κ|、同冻结trial误差<.045|κ|；腰odd仍自由，κ随t变，不是最终固定metric族。
+
+POSALL独立Fraction实际46270365421/1已4650/4650通过、精确下界1/36864；全部原物理权重/端口费用实收，正侧全径向分量已解。
