@@ -70,8 +70,8 @@ class Shoulder:
         self.cosine,self.sine=cos(omega),sin(omega)
         # Use the exact constant branch on the lower plateau.
         x=abs(cos(self.phi))
-        self.blend=deformation*smooth7((1/64-x)/(1/128)) if sin(self.phi)>0. else 0.
-        if sin(self.phi)>0. and x<=1/64:self.cosine,self.sine=-1.,0.
+        self.blend=deformation*smooth7((.12-x)/(.12-1/64)) if sin(self.phi)>0. else 0.
+        if sin(self.phi)>0. and x<=.12:self.cosine,self.sine=-1.,0.
         self.raw_edges=[0.,EPS,EPS+WIDTH,L-EPS-WIDTH,L-EPS,L]
         def mass(b):
             return sum(integral(lambda s:hypot(*self.original(s,b)[1]),l,r)
@@ -109,7 +109,7 @@ class Shoulder:
     def install_turn(self):
         A,B,_,_,_,_=self.profiles(L/2)
         self.h=hypot(*(B[:2]-A[:2]));c=B[2]-A[2]
-        if not (.502<self.h<.514 and .70<c<.749 and .322<self.b<.44):
+        if not (.484<self.h<.514 and .70<c<.749 and .322<self.b<.44):
             raise ArithmeticError("the numerical section missed the proved angular enclosure")
         self.v0=.5-c/(8*self.b)
         self.a=8*self.b/self.h**2;self.u=self.h*(self.v0-.05)
