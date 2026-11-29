@@ -183,3 +183,7 @@ N_p=−Σ_T barρ(T)^p X(T)^(2p)y(T)S_{n−1}(x(T)³)，p=6n±1。
 ### R1067 §135：真 Hilbert 两项核与完整野群角
 
 在原参考与原源两边均保留真 Tate 扭、双嵌入及外部系数，合成任意精度的 BV 两项核；首层在真实 Weil 分母上严格得到四个原 Hasse 系数及 D(0)、[V]D 的完整迹。Witt 代入补偿经整权过滤消失，不先约化含分母的 log。此为真读数，尚未证明原混合坐标非零。 [同编号全文](results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)。
+
+### R1067 §136：原混合八项式与六权的三条二次关系
+
+原 LT 加法在全 X、Z<q 窗的精确式与 Lucas 过滤把混合读数压成保双嵌入的八项；完整 BU 六权另强迫两条高位线性零和三条二次关系，含范数权 t^(p+1)。真 AH 参考隔离与原参考给相同必要零。独立公开 Actions 的 p=11,17,23 四行/双嵌入已实际通过；无原源非零结论。 [同编号全文](results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)。
