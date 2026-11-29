@@ -143,3 +143,6 @@
 
 
 **R1082：普通Petersson与共同diamond真实度数已证明**：在完整旧空间作Poincaré/Petersson伴随，真实拉回度(q−1)(q+1)与Marannino的q−1相消；有理BK等式读未归一q-edge迹，不用Gram逆。此式不支付CM或BK的primitive整格。 [完整证明](results/R1082-ordinary-petersson-and-common-diamond-degree.md)。
+
+
+**R1082：原−43四点整证书与同Frob3双单位已证明**：真实3邻Gross格=MRVT表3第12行，保W389两类及权重，CST精确给M129+=M5+；U43真半整母的全系数2整与同Frob3 Chebotarev给M_p−、M43p+同时p单位，故原右genus为p单位。 [完整证明](results/R1082-original-minus-fortythree-four-point-certificate.md)。

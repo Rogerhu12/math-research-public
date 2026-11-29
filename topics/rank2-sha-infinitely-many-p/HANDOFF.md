@@ -18,7 +18,7 @@
 22:13执行环境再次重置tmpfs；重新部分克隆并实际pull，现 /dev/shm/rank2-public-worktree-20261129-2214、rank2-private-worktree-20261129-2214，各自.git，根链接同步。blob:none/单main/64历史/cone+sparse-index。22:54私库浅历史补齐fetch失败（invalid index-pack）；随后exec-server transport disconnected且恢复超时，实际pull未成功。依根8暂用API小文本备份，API从不计pull；恢复立即实际pull并核README，后续pull不重复截短浅历史。未删除别人文件。
 checkpoints、git-recovery-checkpoints保来源；根store保完整文本/SHA/config。空间常满且tmpfs可重置；新发表helper v2支持逐字归档log；来源在根store rank2_register_v2_source。
 
-API读取（非pull）：公开 c260a59e053b0247dfd60c41f77d50ab93f46c5b；私库 a073702286eb798b7e187e75e03139fa33c0c28d；2026-11-29 22:57:18 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 205d0f9bc026a04a4f69fa137cbaccf31fb2aadc；私库 338283bde10383bf236a53b301f82b93071d2ea4；2026-11-29 22:57:29 UTC；四README blob未变、QUEUE保持。
 
 ## R1080：首导与可检测的原二阶
 
@@ -59,3 +59,6 @@ R1079原全Cartan c_b(qr)、固定有限族、E17原m_p∈p³、R295原S、E63�
 
 
 [R1082：普通Petersson与共同diamond真实度数](results/R1082-ordinary-petersson-and-common-diamond-degree.md)：在完整旧空间作Poincaré/Petersson伴随，真实拉回度(q−1)(q+1)与Marannino的q−1相消；有理BK等式读未归一q-edge迹，不用Gram逆。此式不支付CM或BK的primitive整格。
+
+
+[R1082：原−43四点整证书与同Frob3双单位](results/R1082-original-minus-fortythree-four-point-certificate.md)：真实3邻Gross格=MRVT表3第12行，保W389两类及权重，CST精确给M129+=M5+；U43真半整母的全系数2整与同Frob3 Chebotarev给M_p−、M43p+同时p单位，故原右genus为p单位。
