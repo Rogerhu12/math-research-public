@@ -768,3 +768,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1076 §9：原负二单位轴的位置等价于类群 p 秩奇偶
 
 对同一原权四 CM 新形式、完整诱导格及 propagated 剩余局部条件，用 Nekovář 的已核主定理和整误差公式证明：原 δ 虚拟单位的联合像在正轴，当且仅当 h_δ 为偶数。逐地方条件及有限 p 部均保留；未指定原 Robert 或几何数必为生成元，也不声称跨 p 的类群奇偶分布。 [同编号全文](results/R1076-original-shadow-prym-torsion-and-local-readers.md)。
+
+### R1067 §137：实际首精度六个当地 Kummer 行的充要检测
+
+在原 BV3 五低零的范围，原 j=2、模 p 的六个当地 Kummer 行全零，当且仅当三单槽和三条二次关系成立。反向逐个测试全部真单位，另核统一元的驯型，使用完整 Hilbert 对偶；不把局部检测提升为全域或更高精度结论。 [同编号全文](results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)。

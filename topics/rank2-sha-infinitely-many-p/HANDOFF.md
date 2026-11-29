@@ -8,11 +8,11 @@
 根12不加审批门；根16代理gpt-6.2-astra/ultra。数学执行仅公开Actions，4CPU/16GB/6h、账户≤20并发；本地仅文本/哈希/语法。根15不存可重算数据/log/矩阵，只留源、参数、run、hash。H<10KB、各MD<100KB、topic<200MB。
 私库QUEUE认领已复核：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-[本次压缩前完整H](notes/2026-11-29-handoff-before-local-hilbert-quotient.md)逐字保留至R1067§133、R1073§44、R1076§7及前三次核验前的全部状态，连更早归档链。[open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)保全部已证结论，不重做。
+[本次压缩前完整H](notes/2026-11-29-handoff-before-complete-local-six.md)逐字保留至R1067§136、R1073§44、R1076§9及核验成功后的全部状态，连更早归档链。[open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)保全部已证结论，不重做。
 
 ## 实际同步和工作区
 
-- 最新实际pull --rebase：公开00:55:04 UTC/main 67aeaa2b50438bc178f49099aa8de33adacd65ef（2026-11-29），私库00:52:41 UTC/main 86ef4226384aba98ed0a32556dd8651c044ec425（2026-11-29）。
+- 最新实际pull --rebase：公开00:58:39 UTC/main 9ac3e112d561dacc5d5003e5c6b646ddb8795e03（2026-11-29），私库00:56:53 UTC/main 268205cd979b282bda90a2b44ad2d94b7c71d217（2026-11-29）。
 - 四README blobs依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；真实diff均空，QUEUE认领保持。
 两库blob:none/depth1/sparse；public检出本题和.github/workflows，private检出README/QUEUE/本题README。两.git指工作区rank2-{public,private}-git-metadata-20261128-persistent；packs勿删。磁盘中断/恢复/API备用与真实pull区别见[记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)及log；API不是pull。只清过本会话恢复检出的逐SHA相同副本，独有文件及所有git元数据保留。index.version4只压索引；写文件先临时写全再原子替换。
 
@@ -23,12 +23,9 @@ strict余秩s−1，s=2+t、fullSha无限的t为正偶数；fullSha有限⇔stri
 固定logM=Σm_nz^n：惰性t≤min(v_p(m_p)−1,v_p(m_(p²+p−1))−1,v_p(m_(p²)))；普通a_p≠1有t≤v_p(m_p)−1。rank2已使首两∈p，旧modp门已关；若目标失败，同一m_p在密度一素数∈p³，尚未排除。a_p=1仅O(√X)。
 
 [§§74–97](results/R1067-original-signed-kummer-specialization-and-finite-power-tests.md)96170B、[§§98–111](results/R1067-original-global-derived-classes-and-exact-tate-readers.md)93738B勿追加；[§§112–120](results/R1067-original-fixed-source-arithmetic-and-divided-power-traces.md)85251B。全部Witt/ST/2δ/严格窗见[§§121–127](results/R1067-original-ordinary-witt-traces-and-mixed-serre-tate.md)与归档。第二严格窗/第四Witt只回旧矩；17差分逆新分母及Gevrey多重阶乘仍未付。
-[§§128–136](results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)：j3/k2首次矩全下降K2，ker Norm不可见；j4/k3须先合并再除p²。原整两变量ν保全部CM相位、半线性、未分歧因子；坏给全部低中央log矩精确零。真Miller为整pⁿ次幂，固定Fay、g_p、纯étale半字符保全位，常数加法球可降层。§133固定L_X,p以本原字符与Brumer证明所有好p非零，但只读ζf−U₂/2的负一次矩，反射回自身，不能冒充中央导数。
-§134原δ单位h=(y−1)/(y+1)在2δ十二标记的真列只一维，原§78参考=12ω²(c²−[c]*)eτh(S₀+Q)。完整两项BV/Hilbert保双嵌入、外系数、逆Tate；真局部商0→Λ₂r→P→Λ₂→0。D(0)和[V]D分别读原一次类、混合C_ca的有限坐标；另PT读其singular坐标，二者不得混同。signed轴比较仍按本节明确(17/p)=1的范围，纯当地六行后续另列。
-
-§135原两项 BV 的真野群加权核已显式合成，保真实 Weil 相位、Witt 代入补偿、双嵌入与外系数；只读 D(0)/[V]D，非零未付。
-
-§136原混合首格=两原序列八项，全部六权给两高位线性零、三二次关系；103及双嵌入保持。形式独立检查见下，不能推原源非零。
+[§§128–137](results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)：原整两变量ν保全部CM相位/半线性/未分歧因子；坏给低中央log矩精确零。真实Miller全为整pⁿ次幂，Fay、g_p和纯étale半字符保全位，常数加法球降层。§133 Brumer给固定L_X,p非零，但仅读ζf−U₂/2负一次矩，不能冒充中央导数。
+§134原δ单位h=(y−1)/(y+1)及2δ十二标记只一列，原参考=12ω²(c²−[c]*)eτh(S₀+Q)。真局部商0→Λ₂r→P→Λ₂→0，D(0)/[V]D读原一次/混合类的有限坐标，PT另读singular坐标；signed轴仍按(17/p)=1。§135完整BV两项保Weil相位、Witt代入、双嵌入与外系数。§136全X、Z<q的真LT/Lucas给八项混合式，六权给三单槽与三二次关系，103全平滑保持。
+§137反向也已付：给定BV3五低零，三单槽/三关系⇔实际j2,k1六个当地Kummer行全零；Hilbert完整对偶含uniformizer型检查。不推出全域零、更高k或全Sha无限，跨p非零仍未付。
 
 ## 已证固定曲率母量与待付主桥：R1073
 
