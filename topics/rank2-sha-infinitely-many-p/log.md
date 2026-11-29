@@ -312,3 +312,7 @@ K=−15的两个父均权一，靶属周期由两固定二次扭的精确L/Ω=4�
 ### 2026-11-29 14:26:34 UTC — R1078 §47
 
 在同一个实际Hilbert双槽与同一点四项和中，二点平移卷积A_barη^#A_η=4−N₂给精确−3/8回返原2primitive源；真实全π平移只留原检测支，未除p。β一次增广确为−logτ_B，下一轴检测仍在原非零偏移。 [全文](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。单结论即推；备用API公开82b7dc716ce6ca46f21484b643fa5d82d116875d、私库35c0fd048bf1ea66569e77155b68b62fad62ce81，四README/QUEUE保持；实际pull待执行器恢复。
+
+### 2026-11-29 14:27:27 UTC — R1078 §48
+
+完整4p²同点迹的两对立研究位首格及实际étale范数给非零；全二点与两轴转置准确成为原两个匹配native源。真c反型Kummer读者在同一反射辅助素使数值乘积非零；显式i/j与j/i表说明贡献全在同轴偏移，零中心仍零，且数值乘积不是单位Hilbert杯。 [全文](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。单结论即推；备用API公开398dd155615a1cec8094b44a85989191dae5812c、私库c0f7cf968e6eac0db9cd8100c03e8af251e548bd，四README/QUEUE保持；实际pull待执行器恢复。

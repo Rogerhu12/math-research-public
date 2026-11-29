@@ -300,3 +300,38 @@ $
 $
 在这条完整和中可将 $B_\pi$ 以负号真转到另一槽。对应再加 $\beta$ 移位时，$P'$ 的非零 $\beta$ 成分使检测位置移到 $j=-v_0$；没有把该位当成 $j=0$。
 
+
+## 48. 原双源同点张量的非零与真正偏移位置
+
+沿 §47 的 $C_2,H,W,U,V,B_\pi,B_\beta$ 及全部实际标记。
+
+现保两条起先可独立检测的真正 $p$ 轴，定义
+$$
+ x_T=(B_\pi V)(T),\quad y_T=(B_\beta\bar V)(T)=c x_{cT},\qquad
+ Z=\sum_{T\in H}x_T\otimes y_T\in W\otimes_{\mathbf F_p} W .
+ \tag{BB2}
+$$
+沿全 $H$ 同一平移求和的转置以及 $B_\pi^\#=-B_\pi$、$B_\beta^\#=-B_\beta$ 给
+$$
+ Z=\sum_{T\in H}(B_\beta U)(T)\otimes(B_\pi\bar U)(T).
+ \tag{BB3}
+$$
+系数为一：两边 (AY1) 各除 $2$，二点 $4-N_2$ 给4，两个研究轴奇转置有两个负号。此式保留每个 $S,i,j$，没有按两个独立点分别求和。
+
+在所选 $\pi$ 位，以 $t(A)$ 为首形式参数，在任一当地单位先除剩余的 Teich 升，再测首单位格；$p$ 次幂不给首格，故在所用单位模 $p$ 次幂上是线性函数。$\pi$-valuation 若需延到全 $W$，可补选 $\mathbf F_p$ 线性延拓；实用向量均为单位。形式 $\pi$ 位的 (BB2) 第一槽在规范不变微分下的首格是 $-f_\star^\pi(S+jB)$，其中 $f$ 是物理微分的正规 $D\log$。因为同一未分歧标 $S+jB$ 上 $\sum_a a^{-1}(i+a)=-1$，常数无贡献。对第二槽在共轭 $\beta$ 位同样得 $-f_{\bar\star}^\beta(S+iA)$，不依 $j$。因而齐次首格乘积的全 $i,j$ 和分别是两完整 étale 纤维范数，等于 $\beta_\pi f_\star^\pi(\beta S)$ 与 $\pi_\beta f_{\bar\star}^\beta(\pi S)$ 之积；此射线 $\beta S=\pi S=S$。两个源的匹配导数在二点满足三个非零处皆为 $-f(O)/3$，两个 $O$ 值均是 §42 的固定非零参照，故 $\pi\otimes\beta$ 处首格合计是 $(4/3)\beta_\pi\pi_\beta f^\pi_\star(O) f^\beta_{\bar\star}(O)$，单位于充分大 $p$。若用首格中任一 $\mathbf F_p$ 线性函数 $l$ 及其真共轭，选 $l$ 不杀 $\beta_\pi f_\star^\pi(O)$，得到同一非零平方乘 $4/3$。
+
+同位 $\pi\otimes\pi$ 的首格和为零，因 $x_T$ 首格不依 $i$，$y_T$ 的首格有因子 $i$：所有 $S+(j+b)B$ 在 $\pi$ 未分歧，其未平移单位没有一次形式项；$\sum_i i=0$。共轭同理。逆序 $\beta\otimes\pi$ 的首格和也为零。在那里两个首项分别是
+$$
+ j\sum_{a\ne0} a^{-1} f^\beta_\star(S+(i+a)A),\quad
+ i\sum_{b\ne0} b^{-1} f^\pi_{\bar\star}(S+(j+b)B).
+$$
+先对 $i,j$ 进行两次有限求和分部，用 $\sum_a a^{-1}=0$ 与 $\sum_a1=-1$，余相应完整 étale 范数的乘积，带因子 $f^\beta_\star(S)f^\pi_{\bar\star}(S)$。前者在每个二点为零：原秩二 $U$ 的匹配 $\beta$-CW$_1(O)=0$，其 $\mu_3$ 不变的对应导数及原 $2$ 范数令三个非零二点导数也为零，故 $2V=A_{\bar\eta}U$ 的 $\beta$ 处导数在全部二点仍零。另一因子同理。此论证也适用于两个首格分别先以 $g,h\in G$ 重标：$i,j$ 分离且只乘单位、$s$ 逐次在原三点间置换，逆序的两个点值照旧为零。
+
+令 $\lambda_\pi$ 为上述 $\pi$ 格经 $l$ 后的函数。还可先把它投到 $G$ 的 $\chi=d\eta(u)$，因为 $G$ 的阶素于 $p$。对于 $g$，$g x_T=\chi(g)x_{gT}$，而正序相应的两个完整 étale 和在 $gS$ 的值等同原 $S$（只区分是否零），故正序的上述非零值不变。其余三种仍为零。写此投影为 $\lambda$，并令 $\Lambda=\lambda-\lambda c$。于是
+$$
+ (\Lambda\otimes\Lambda)(Z)\ne0,\qquad\Lambda c=-\Lambda.
+ \tag{BB4}
+$$
+这可在同一个真反射素 $\ell$ 读到。取所有 $H$ 处上述原单位的 $p$ 根之 Galois 闭包。真 Kummer 对偶准许给 $G$-稳定的有限 span 指定线性函数。$M_2/M_1$ 的限制核在 Kummer 侧仅有 $de$；$\chi,\chi^c$ 均非此型。保留 (AY4) 的主单位层 Frobenius $(1,1+p)c$，将其提升乘 Kummer 群的元素；在 $\mu_p$ 上 $c$ 为负，其平方的 Kummer 读者改变 $\lambda-\lambda c$ 的任意标量倍。选取规约 $\ell^2$ 的剩余 Kummer 值时只在 $M_1$ 层使用此平方。两槽采用同一变动，所得二次多项式的最高项 (BB4) 非零，故对 $p>2$ 可避其零点；若同时避 (AY4) 的一个仿射零点，在相应非零线上的有限坏根数仍有界（或以独立自变量并取充分大 $p$）。Chebotarev 得无穷同型真 $\ell$ 使完整同点对角张量经同一剩余非幂读者的平方仍非零。这是两次数值 Frobenius 读数的乘积；若把一槽解释为有限—奇异导数，须对真正属于辅助 Euler 系统的标及范数分别核对，不能把单位对单位的 Hilbert 杯认作此乘积。
+
+底层单标栏可见尚欠处。纯 $\chi,\chi^c$ 变动中，$u(s,i,j)=\Lambda(U(S_s+iA+jB))$ 的 $\chi^c$ 部不合原 $\mu_3$ 权而零；$\chi$ 及独立的 $d,e,u$ 迫 $u=\eta(s)i C_0$ 于 $j=0$，$u=\eta(s)i C_1$ 于 $j\ne0$，$S=O$ 或 $i=0$ 时零。整 $\beta$ 范数给 $C_0-C_1=\beta_\pi C_0$。于是 $B_\beta u$ 在 $j\ne0$ 是 $-\eta(s)i\beta_\pi C_0/j$，在 $j=0$ 为零；对方是真共轭的 $j/i$。这逐项解释 (BB3) 的全迹为何能非零，亦保留原已付 native 零中心及实际的同轴平移。仍须由原 usual 坏在相同高层或另一源支付这些偏移，才可推出目标。

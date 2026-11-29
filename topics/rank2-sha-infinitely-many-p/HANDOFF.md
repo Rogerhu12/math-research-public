@@ -12,10 +12,10 @@
 - 最新实际pull --rebase：公开10:50:32 UTC/main 72f26fb1f34a4eacf4ac7343b299cad6ae9a6b4a（2026-11-29），私库10:49:59 UTC/main 5b3971e6ada92c79b93ac6153ab834f550081530（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 **10:55 UTC起执行环境不可用**，所有exec均直接失败，未进行本地Git/数学执行。11:49:59起每小时实际pull要求存在客观缺口；API检查绝不计作pull。根README第8条允许仅GitHub集成可用时提交<100KB小文本，故依该备用通道逐条保存证明和H；更新main只用新父提交和expected SHA、force=false。环境恢复立即两库实际pull、只读README差异、核QUEUE并修复tmpfs工作树。
-2026-11-29 14:26:34 UTC备用通道已读公开 82b7dc716ce6ca46f21484b643fa5d82d116875d、私库 35c0fd048bf1ea66569e77155b68b62fad62ce81；四README同blob、QUEUE保持。这是API快照，不是实际pull。
+2026-11-29 14:27:27 UTC备用通道已读公开 398dd155615a1cec8094b44a85989191dae5812c、私库 c0f7cf968e6eac0db9cd8100c03e8af251e548bd；四README同blob、QUEUE保持。这是API快照，不是实际pull。
 API曾于12:23–12:39限流；全记录及原草稿位置在此前完整H。
 两库blob:none/sparse-index，不加depth1；refs持久存于rank2-git-persistent-20261129-0827，公开工作树与objects在/dev/shm。恢复时先重建丢失临时对象/工作树、实际两库pull并核README；全部磁盘/断连事故和原草稿位置保于前H及恢复记录。
-已推R295至§56及§§58–68（§57待原稿）、R1077至§47、R1078至§37及§§41–47（§§38–40待原稿）。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
+已推R295至§56及§§58–68（§57待原稿）、R1077至§47、R1078至§37及§§41–48（§§38–40待原稿）。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -35,8 +35,8 @@ R295已推至§56及§§58–68，§57原稿仍待取回；[完整续索引](not
 
 ## 固定 E±89 的两条真实源
 
-R1078已推§§1–37及§§41–47；§§38–40冻结原稿仍待执行器恢复，§40另有原字节blob，未假登记。原f+=2·89δ/f−=4·89δ、1069平滑、负支负号/2⁻¹[g₂]⁻¹/θ−=iθ+全保。旧双Cartan、全域T³、ordinary CW₁、图端点F列等详此前H与旧惰性双矩卷。
-[第二框卷](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)§41原2/3回返给q的Möbius核并保89新标，真toric重叠v₃=−2；§42同一左Γ评价及原三次ξ的精确24/3中央比给2h(k³)+2h(k⁶)≠0；§43原7首次六支整恒等不能迭代到指定深路径。§44三真实二挠平移恢复秩零伙伴，单S剪切差=(2p/3η̄₂(S))Rπ[V*]；全β范数/LT/两轴restriction及真反射Kummer给阶p非零。§45同一剪切量逐点为保全部2δ89标、两本原p²轴与π一层点的Miller弦；固定实三次F二商C及Res三因子给大p usual Sel_Q≅Sel_F。真正Lπ/M₁只有一个上方素，Hilbert cor无p损失；保全闭点后仍需对偶三次及β Tate两角。§46由原P=(−2,9)真CM倍点构造双对偶角Miller Y=F([−ℓ]P′)/F(P′)；主ℓ全轨杯非零、两p位及固定坏位已付，互反返还其它良素必须保留。Y是同一完整原始E[ℓ]轨的精确范数，唯一全分歧上方素不损p。新转置：§47同域四点Hilbert转置以−3/8接回原2primitive源，全π迹不损p；β偏移不可设零。
+R1078已推§§1–37及§§41–48；§§38–40冻结原稿仍待执行器恢复，§40另有原字节blob，未假登记。原f+=2·89δ/f−=4·89δ、1069平滑、负支负号/2⁻¹[g₂]⁻¹/θ−=iθ+全保。旧双Cartan、全域T³、ordinary CW₁、图端点F列等详此前H与旧惰性双矩卷。
+[第二框卷](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)§41原2/3回返给q的Möbius核并保89新标，真toric重叠v₃=−2；§42同一左Γ评价及原三次ξ的精确24/3中央比给2h(k³)+2h(k⁶)≠0；§43原7首次六支整恒等不能迭代到指定深路径。§44三真实二挠平移恢复秩零伙伴，单S剪切差=(2p/3η̄₂(S))Rπ[V*]；全β范数/LT/两轴restriction及真反射Kummer给阶p非零。§45同一剪切量逐点为保全部2δ89标、两本原p²轴与π一层点的Miller弦；固定实三次F二商C及Res三因子给大p usual Sel_Q≅Sel_F。真正Lπ/M₁只有一个上方素，Hilbert cor无p损失；保全闭点后仍需对偶三次及β Tate两角。§46由原P=(−2,9)真CM倍点构造双对偶角Miller Y=F([−ℓ]P′)/F(P′)；主ℓ全轨杯非零、两p位及固定坏位已付，互反返还其它良素必须保留。Y是同一完整原始E[ℓ]轨的精确范数，唯一全分歧上方素不损p。新转置：§47同域四点Hilbert转置以−3/8接回原2primitive源，全π迹不损p；β偏移不可设零。§48全4p²同点张量准确回两匹配native源且同反射读数非零；显式i/j·j/i出自偏移，原坏对这些位置仍未付。
 
 ## 固定 389a 的原双导数
 

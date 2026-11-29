@@ -771,3 +771,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1078 §47：同域二点转置及无损一轴迹
 
 **已证明。** 在同一个实际Hilbert双槽与同一点四项和中，二点平移卷积A_barη^#A_η=4−N₂给精确−3/8回返原2primitive源；真实全π平移只留原检测支，未除p。β一次增广确为−logτ_B，下一轴检测仍在原非零偏移。 [完整证明](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。
+
+### R1078 §48：原双源同点全张量的非零与偏移
+
+**已证明。** 完整4p²同点迹的两对立研究位首格及实际étale范数给非零；全二点与两轴转置准确成为原两个匹配native源。真c反型Kummer读者在同一反射辅助素使数值乘积非零；显式i/j与j/i表说明贡献全在同轴偏移，零中心仍零，且数值乘积不是单位Hilbert杯。 [完整证明](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。
