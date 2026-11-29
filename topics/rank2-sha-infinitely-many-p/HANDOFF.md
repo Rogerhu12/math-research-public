@@ -12,8 +12,8 @@
 ## 实际同步与执行器
 
 最新成功实际 pull --rebase（2026-11-29）：
-- 公开22:30:43 UTC，main 08f2f3b04aa78692bbc615c6dec020f139b0874a。
-- 私库22:30:10 UTC，main 5a3c99447c3b3c4052017df22995aa4dea85ab8f。
+- 公开22:30:59 UTC，main 5012ef689d175b8043d2ccf4c61867a2a7460216。
+- 私库22:30:54 UTC，main 5cdf4f0ab65d0ad6a4c829386650c9323e531057。
 四 README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；差异空，QUEUE正确。
 22:13两临时树再次被执行环境重置；重新部分克隆并实际pull。当前 /dev/shm/rank2-public-worktree-20261129-2214、rank2-private-worktree-20261129-2214，.git各在树内，根两链接同步。blob:none/单main/64历史、cone+sparse-index；公开本题 results/notes 及父级文本。未删除别人文件。根8备用API不计pull，CLI可用就用CLI。恢复史见[记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。根checkpoints保发表脚本、来源、哈希；tmpfs亦可能重置。
 
@@ -64,3 +64,6 @@ R1079全Cartan原完整c_b(qr)、固定有限族、原E17同一m_p∈p³、R295�
 
 
 [R1080：原−43正则split二阶奇部与严格测试](results/R1080-odd-second-regular-split-coefficient-and-strict-lifts.md)：固定负扭usual Sel外有限p为0使strict负H²维≤1，秩≥3时保留真R₂严格测试；原p²逐坐标FS及X²规范给b_{q,2}−cb_{q,2}≠0⇒通常全Sha[p∞]=0。只有同一全域二阶奇部可用，raw toric二阶不替代。
+
+
+[R1081：相对全包与唯一有符号周期多项式](results/R1081-cm7-relative-packet-and-single-period-polynomial.md)：完整辅助包与旧底包具有相同AJ和同一Weil primitive，不能作新非零；真实商由Lπ(divU)给出，并保全部T/S/a标签化成单个monic λ-period多项式值。此完整有符号值非幂仍缺。

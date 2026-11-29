@@ -170,3 +170,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1080：原−43正则split二阶奇部与严格测试已证明**：固定负扭usual Sel外有限p为0使strict负H²维≤1，秩≥3时保留真R₂严格测试；原p²逐坐标FS及X²规范给b_{q,2}−cb_{q,2}≠0⇒通常全Sha[p∞]=0。只有同一全域二阶奇部可用，raw toric二阶不替代。 [完整证明](results/R1080-odd-second-regular-split-coefficient-and-strict-lifts.md)。
+
+
+**R1081：相对全包与唯一有符号周期多项式已证明**：完整辅助包与旧底包具有相同AJ和同一Weil primitive，不能作新非零；真实商由Lπ(divU)给出，并保全部T/S/a标签化成单个monic λ-period多项式值。此完整有符号值非幂仍缺。 [完整证明](results/R1081-cm7-relative-packet-and-single-period-polynomial.md)。
