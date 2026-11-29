@@ -121,6 +121,9 @@ R1423给β=0：原full-G小格W[G]Ω泛纤纯V_m，模p JH只W_hi/η；全部Wei
 [Honda首个p变形札记](notes/2026-11-29-original-Honda-first-p-affine-source-and-norm.md)在原R1021 full-p对象以marked Honda同构取v1=u,v2=κ固定。全部log项在|T|≤|varpi|收敛，真p挠点给log0；X=α^(p−1),Y=β^(p−1)的真实affine模型为d=−κh_p、κXYh_(p−1)=1 modp^(p−1)，保完整整数h及选定Weil分支。Frad=Z+W−p(d Cp(Z,W)+κ Cp(Z^p,W^p)) modp²；实际换基随之。真Q商norm Nβ=Z^p−ψZ+pκΣ_(i=1)^(p−1)ψ^(p+1−i)Z^(p+(p−1)i)/i，d组整相消。两套生成元及flat逐varpi层付模型同构。它给fixedP reader的新真实source，但目标形变两标量、Hodge单位比、物理b-map、Ω和两个节点仍待；不能把[Z^p]norm=1误作d_s=0。
 
 
+[Honda靶参数与Hodge札记](notes/2026-11-29-original-Honda-quotient-target-and-Hodge-frame.md)已由同一实际商同源确定标准Honda靶参数u′=−εψ modεp^(p−1)及norm→Honda导数j′=1 modp^(p−1)。相容源/靶标记使特殊同源真T^p，统一分母与GH c_i索引给带乘子两式φ1(u′)=h′φ0(u)、pφ0(u′)=h′φ1(u)；完整周期尾和F(z)−F(−ψ)单位因子不除d或φ0(u′)，含其零支。原旧eigen参数u′old=F_s(u′)的首p由同一坐标运输a_s,b_s给，未称物理frame为一；真b=B_s(u′)、ωphys=Λ_s(u′)ω_H仍须同步算Ω/节点。一般κ缩放分清target a^p与σa。下一步用原KS把B_s和Λ_s联锁，不把Honda中d1=0搬作全部reader修正零。
+
+
 ## O5：原固定 Y 的有效断点
 
 R805–930 固定源/全jets/两图/Norm/trace/锚/运行 pins 见[逐字前态](open-archive-2026-11-28-before-exact-Lame-conjugation.md)沿链，不重算。R907原四artifact真404，producer_inputs_pending；不能据摘要重造数组。五目标128→672、E2176九NormΦ/两端格仍需原 producer。未付 real Rcal I_Z³、YP/FM128/634、508主部rank507、P1 c/a、原σ/cY、活跃eη、d/N、nonp/Poincaré/splitting。R870的16ni/1959位d*须合法好约化非零；YL1=0非rank0、UE=dY+2period、End⁰G=F、torus≥g+1、μ3qφ*=0均不删Y。
