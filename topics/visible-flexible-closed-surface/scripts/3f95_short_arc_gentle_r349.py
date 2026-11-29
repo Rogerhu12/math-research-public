@@ -29,6 +29,7 @@ def module(name):
 
 placed=module("3f95_short_arc_placed_search")
 cut_column=module("3f95_short_r349_native_cut_derivative")
+metric=module("3f95_short_r349_c2_metric")
 proj,reg,arc,design,geo=placed.proj,placed.reg,placed.arc,placed.design,placed.geo
 KINDS={"gentle08":("16/25",.64,.968),"gentle07":("49/100",.49,1.046)}
 SOURCE_BLOB="1a25d129fd7ae6acbcb629d00f1ffb06c1ac5991"
@@ -144,7 +145,8 @@ def main():
         options.append((not geo.sample_feasible(row["observed"]),row["score"],manifest,row,box,file))
         proj.emit("whole_gentle_screen",case=p.analytic["case"],donor=p.payload_sha,
             manifest=p.manifest_sha,screen_sha=arc.hashfile(file),cut_certificate=arc.hashfile(args.early),
-            observations=len(observed["rows"]),selected=row,donor_observed=p.analytic["observed"])
+            observations=len(observed["rows"]),selected=row,donor_observed=p.analytic["observed"],
+            original_endpoint_curvature=metric.endpoint_jumps(reg.registered(p,row["registration_half_sector"]),row["design"]))
         del p
     if args.screen_only:return
     _,_,manifest,seed,box,screenfile=min(options,key=lambda v:v[:2])
@@ -166,9 +168,15 @@ def main():
                                common,rotation,args.design_steps,args.top,derivative)
         prior=space
     proj.D=d
+    old_rule=design.target_frozen
+    audit=metric.audit(design,ports,d,prior,x,old_rule)
+    proj.emit("complete_germ_freeze_definition",**audit)
+    design.target_frozen=lambda *args:metric.target(design,*args)
     original_id=proj.metric_id
     proj.metric_id=lambda *call:proj.identity(dict(original=original_id(*call),phase=rotation,
         generator=port.analytic["producer_sha"],adapter=arc.hashfile(Path(__file__)),
+        complete_germs=metric.DEFINITION,physical_width=metric.WIDTH,inner_fraction=metric.INNER,
+        germ_source=arc.hashfile(HERE/"3f95_short_r349_c2_metric.py"),
         registration=arc.hashfile(HERE/"3f95_short_arc_registrations.py")))
     frozen=(prior,x.copy())
     target=proj.metric_id(ports,*frozen,"frozen")
