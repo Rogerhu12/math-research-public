@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **实际完整成功／唯一2+2平衡条件面全闭** — [2026-11-29-unique-two-pair-balanced-four-entire-first-success-8542.md](notes/2026-11-29-unique-two-pair-balanced-four-entire-first-success-8542.md)：run46304679925/job141477200812，62.355453706s/0/76112KiB；完整4原先成，泛D43=φ2²φ39，二域都普通返回，全39域固定gcd6,1,0,0后1；原重数DAG给W0²∈四原理想，整个α+β=S=0闭，无未返尾。
+
 - **FIRST已登记／新175次覆盖的全部整χ域与完整Θ四次五原列** — [2026-11-29-unique-half-C175-whole-chi-fields-five-originals-first-8542-input.md](notes/2026-11-29-unique-half-C175-whole-chi-fields-five-originals-first-8542-input.md)：旧成功的固定A0四列仅重建必要参数；首次所有QQ因子原重数，每完整χ域形成20列后固定1/S⁴并七原ordinary返回；120s/1GiB/135，数学0；全局乘法DAG保厚度，不预称闭。
 
 - **FIRST已登记／2+2平衡完整四原和全部t常数域** — [2026-11-29-essential-four-unique-two-pair-balanced-four-originals-entire-parameter-first-8542-input.md](notes/2026-11-29-essential-four-unique-two-pair-balanced-four-originals-entire-parameter-first-8542-input.md)：原两组r二次关系偶奇俱保，FA0/FA1/FB0/FB1全成后固定Euclid；目标1或字面W0正幂，实际末分母完整因子和原重数、每整域四原普通回返；120s/1GiB/135，数学0，未预称闭。
