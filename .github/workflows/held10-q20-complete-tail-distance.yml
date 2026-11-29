@@ -1,0 +1,110 @@
+name: Held10 q20 true cut and complete meridian distance budget
+
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-q20-complete-tail-distance.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  cut-and-background:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-held-10pct
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15327118284'
+          run-id: 46304289267
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/q20-identity
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15322870018'
+          run-id: 46275715895
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/q20-original-trace
+      - name: Bind exact cut, signed trace, native background and R58 interval source
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+          test "$(git rev-parse HEAD:$TOPIC/README.md)" = 35d9acd0fe2eb3c1d411383c804ee23dc8b44266
+          python -m pip install numpy==2.3.5 mpmath==1.3.0
+          python - <<'PY'
+          import json,os,subprocess
+          from pathlib import Path
+          scripts=Path(os.environ['TOPIC'])/'scripts'
+          pins={'geometry_f9f458c8_q20_meridian_distance.py':'dd9d936242b696e2a3c207075371f5664829d005',
+                'recover_prefix.py':'958b580350f6d899ea2c6c844733d7033ab55db2',
+                'nonlinear_tail/adaptive_coupled_seed_deliverable/recover_sources.py':'920cdca8d6b9a8d7b0f1041fd688f94e549d7883',
+                'finite_closure/m3_m8_collar_disk/dump_background_constants.mjs':'cc1b29c67498bfbbd3cd35f9f0df6506ad6441a8',
+                'finite_closure/m3_m8_collar_disk/certify_background_integrals_v2.py':'b7179a27a0658791fc6def53141d1508c1da88b8',
+                'resume_closed/q060_cosine_reference_binding.json':'3910142b7582f19011982b79fb1b2006627b8168'}
+          for f,h in pins.items():
+              assert subprocess.check_output(['git','hash-object',str(scripts/f)],text=True).strip()==h,f
+          tables=['prefix_recovery_manifest.json','smallcut_manifest_patch.json','nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json']
+          heads={r['revision'] for t in tables for r in json.loads((scripts/t).read_text())['files']}
+          heads.add('507d346bf1d13c8baf03ee3a4636ecc2fa6aa1d5')
+          for h in sorted(heads):
+              subprocess.run(['git','fetch','--depth=1','--filter=blob:none','--no-tags','origin',h],check=True)
+          work=Path(os.environ['RUNNER_TEMP'])/'q20-meridian'
+          work.mkdir()
+          (work/'port.json').write_bytes(subprocess.check_output(['git','show','507d346bf1d13c8baf03ee3a4636ecc2fa6aa1d5:topics/visible-flex-larger-amplitude/computations/numerical-m2-tail-smallcut-30-port32-r2048.json']))
+          for root,name in [('q20-original-trace','q20-H.json'),('q20-identity','identity.json'),('q20-identity','certified-tensor.npz')]:
+              src,=(work.parent/root).rglob(name)
+              (work/name).symlink_to(src.resolve())
+          PY
+          dir="$RUNNER_TEMP/q20-meridian"
+          python "$TOPIC/scripts/geometry_f9f458c8_q20_meridian_distance.py" \
+            --data "$dir/certified-tensor.npz" --identity "$dir/identity.json" \
+            --trace "$dir/q20-H.json" --port "$dir/port.json" \
+            --r58-reference "$TOPIC/scripts/resume_closed/q060_cosine_reference_binding.json" \
+            --out "$dir/cut.json"
+      - name: Certify actual q20 valley normalization and full marked meridian budget
+        shell: bash
+        run: |
+          set -euo pipefail
+          scripts="$TOPIC/scripts"
+          dir="$RUNNER_TEMP/q20-meridian"
+          rec="$RUNNER_TEMP/q20-sources"
+          python "$scripts/recover_prefix.py" --repo "$GITHUB_WORKSPACE" --dest "$rec" --endpoints
+          python "$scripts/nonlinear_tail/adaptive_coupled_seed_deliverable/recover_sources.py" --repo "$GITHUB_WORKSPACE" --output "$rec"
+          src="$rec/bundle/topics/visible-flexible-closed-surface"
+          node "$scripts/finite_closure/m3_m8_collar_disk/dump_background_constants.mjs" \
+            "$src" "$dir/port.json" "$dir/constants.json"
+          python "$scripts/finite_closure/m3_m8_collar_disk/certify_background_integrals_v2.py" \
+            --input "$dir/constants.json" --out "$dir/integrals.json" --cells 16 --panels 128
+          python "$scripts/geometry_f9f458c8_q20_meridian_distance.py" \
+            --data "$dir/certified-tensor.npz" --identity "$dir/identity.json" \
+            --trace "$dir/q20-H.json" --port "$dir/port.json" \
+            --r58-reference "$scripts/resume_closed/q060_cosine_reference_binding.json" \
+            --constants "$dir/constants.json" --integrals "$dir/integrals.json" --out "$dir/distance.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-q20-meridian-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/q20-meridian/cut.json
+            ${{ runner.temp }}/q20-meridian/integrals.json
+            ${{ runner.temp }}/q20-meridian/distance.json
+          retention-days: 3
+          if-no-files-found: warn

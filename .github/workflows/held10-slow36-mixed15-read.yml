@@ -10,9 +10,16 @@ permissions:
   actions: read
 jobs:
   native-progress:
+    name: Read native mixed15 stage ${{ matrix.ordinal }}
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        ordinal: [1, 2, 3]
     runs-on: ubuntu-24.04
-    timeout-minutes: 17
+    timeout-minutes: 33
     env:
+      ORDINAL: ${{ matrix.ordinal }}
       PRODUCER: '46303111029'
       PRODUCER_HEAD: 963aae975ff9664c97213dba827990dd85a295fc
       RULES_READ: 22dbd1d98d8af6a4a7bbc97aafb6eff8e7a4bbec
@@ -42,24 +49,29 @@ jobs:
           script: |
             const {owner,repo}=context.repo;
             const run_id=Number(process.env.PRODUCER);
-            const {data:run}=await github.rest.actions.getWorkflowRun({owner,repo,run_id});
-            if (run.head_sha!==process.env.PRODUCER_HEAD) throw Error("Different native producer revision");
-            for (let n=0;n<24;n++) {
+            const ordinal=Number(process.env.ORDINAL);
+            for (let n=0;n<30;n++) {
+              const {data:run}=await github.rest.actions.getWorkflowRun({owner,repo,run_id});
+              if (run.head_sha!==process.env.PRODUCER_HEAD) throw Error("Different native producer revision");
               const {data}=await github.rest.actions.listWorkflowRunArtifacts({owner,repo,run_id,per_page:100});
               const progress=data.artifacts.filter(a=>!a.expired && a.size_in_bytes>0 && a.size_in_bytes<20000 &&
                 /^held10-mixed15-progress-\d+-46303111029-1$/.test(a.name));
               progress.sort((a,b)=>b.created_at.localeCompare(a.created_at)||b.name.localeCompare(a.name));
-              if (progress.length) {
-                const accepted=data.artifacts.filter(a=>!a.expired && /^held10-mixed15-a\d+-G/.test(a.name) &&
-                  a.name.includes("-46303111029-1-run") && a.size_in_bytes<2000000);
+              const all=data.artifacts.filter(a=>!a.expired && /^held10-mixed15-a\d+-G/.test(a.name) &&
+                a.name.includes("-46303111029-1-run") && a.size_in_bytes>0 && a.size_in_bytes<2000000);
+              const attempt=a=>Number(/^held10-mixed15-a(\d+)-G/.exec(a.name)[1]);
+              all.sort((a,b)=>attempt(a)-attempt(b));
+              const accepted=all.slice(ordinal,ordinal+1);
+              if (progress.length && (accepted.length || run.status==="completed" || n===29)) {
                 core.setOutput("accepted_map",JSON.stringify(Object.fromEntries(accepted.map(a=>[a.name,a.id]))));
+                if (accepted.length) core.setOutput("accepted_name",accepted[0].name);
+                if (!accepted.length) core.notice("No accepted original field for ordinal "+ordinal+" at this observation");
                 const a=progress[0];
                 core.setOutput("name",a.name); core.setOutput("id",String(a.id)); return;
               }
-              if (run.status==="completed") break;
-              await new Promise(resolve=>setTimeout(resolve,30000));
+              await new Promise(resolve=>setTimeout(resolve,60000));
             }
-            throw Error("No published native progress archive for this run");
+            throw Error("No native scalar progress for the original run");
       - name: Read the selected scalar artifact through Actions
         uses: actions/download-artifact@v4
         with:
@@ -73,7 +85,7 @@ jobs:
         with:
           github-token: ${{ github.token }}
           run-id: 46303111029
-          pattern: held10-mixed15-a*-G*
+          pattern: ${{ steps.pick.outputs.accepted_name }}
           path: ${{ runner.temp }}/mixed15-original-accepts
       - name: Print the complete native scalar observation
         env:

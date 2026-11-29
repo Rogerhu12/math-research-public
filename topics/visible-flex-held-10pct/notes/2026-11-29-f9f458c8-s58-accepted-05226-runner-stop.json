@@ -1,0 +1,38 @@
+{
+  "workflow": "held10-r107-accepted-resume.yml",
+  "run_id": 46285735179,
+  "job_id": 141417905752,
+  "accepted_at": "2026-11-29T19:24:31.6106804Z",
+  "original_strict_result": {
+    "event": "prefix_result",
+    "target": 0.05226069465083935,
+    "modes": 48,
+    "stage": "prefix-007-M48-L0.05226069465",
+    "accepted": true,
+    "initializer_sha256": "8b36bd00b2aa8d379c5d475725c4dd6a799c61cb3a4b2606d11183eded8ce073",
+    "run_sha256": "dd6688b9f51af1e8b23cdf7588cde9cbdce99447fc5e2adf6ac4da7cd65e8af1",
+    "error": null,
+    "solver_success": true,
+    "nodes": 5098,
+    "rms": 1.1744652108103963e-7,
+    "metric": 1.37147931441979e-9,
+    "physical_bc_max": 4.6658634761749946e-14,
+    "field_sha256": "6b732c013cef362f62ed5bcce12d5b709153cf2f5f2f0d14449bca8c1b0ac895"
+  },
+  "next_actual_stage": "prefix-008-M48-L0.0696809262",
+  "next_started_at": "2026-11-29T19:24:31.6350633Z",
+  "native_job_end": "2026-11-29T20:28:15.9172331Z",
+  "exit_code": 143,
+  "runner_message": "The runner has received a shutdown signal.",
+  "save_and_upload_steps": "skipped",
+  "new_workflow_artifacts": [],
+  "last_retained_original_archive": {
+    "run_id": 46256332689,
+    "artifact_id": 15318979140,
+    "accepted_homotopy": 0.03484046310055957,
+    "interrupted_first_stage_preJ_sha256": "8b36bd00b2aa8d379c5d475725c4dd6a799c61cb3a4b2606d11183eded8ce073"
+  },
+  "accepted_field_bytes_recovered_from_ended_runner": false,
+  "next_stage_result": null,
+  "nonlinear_DN_reached": false
+}
