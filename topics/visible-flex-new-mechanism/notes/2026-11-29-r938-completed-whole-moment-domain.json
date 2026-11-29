@@ -1,0 +1,31 @@
+{
+  "status": "proved parameter rectangle only; the closed-shell target is not established",
+  "script": "topics/visible-flex-new-mechanism/scripts/r938_certify_the_complete_tangent_angle_moment_domain.py",
+  "source_blob": "49e9987cd279c155197d37d865964361160d302e",
+  "run_id": 46321189233,
+  "job_id": 141529442819,
+  "head": "b063320332dac3d74d6bda759825cb89f645f071",
+  "completed_at": "2026-11-29T23:03:53Z",
+  "parameters": [
+    [
+      "34/25",
+      "31/20"
+    ],
+    [
+      "113/50",
+      "331/100"
+    ]
+  ],
+  "passed_leaves": 148,
+  "maximum_depth": 11,
+  "unresolved_leaves": 0,
+  "scientific_seconds": 0.30862317900000136,
+  "complete_cover_sha256": "021484a0d12136156fcc9306a8f26f0ea8c70989902c73c51774dfc8f874ebc2",
+  "output_sha256": "099c9c768313160bff54d5b8f3faabbdc64075f520f01d8663dbebc51f8686d3",
+  "temporary_artifact": {
+    "id": 15333364013,
+    "bytes": 624,
+    "sha256": "290a6403b6456e3fb41fc33094b0a0a684d0be5a42be98c29e678bce42198f0a"
+  },
+  "whole_closed_shell_qualified": false
+}
