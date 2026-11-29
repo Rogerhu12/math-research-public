@@ -1,5 +1,7 @@
 # 结论索引
 
+- **实际本原 CM BT 商与两个局部点的准确除法（已证明）**：[R1274](results/R1274-original-primitive-CM-BT-quotient-and-local-point-divisibility.md)：在原双PD厚化中对整个CM高度二晶体消去共同p幂，得实际本原ψ:H→C和i:C→H，ψi=[p^s]，s=v_pη。深tame固定形式点经原log准确同构W、Λ；原点PC及负部q前驱P′的有限局部商为W/(η,b₀,b₁)=R/(I,λ)。额外p≡2,5(9)充分大行可核b₀特征零非零，仍不提供mod p单位或全局除点。
+
 - **原整 Abel 系数、period 理想末列与完整 CM 补正图（已证明）**：[R1273](results/R1273-original-integral-Abel-jets-and-period-ideal-last-CM-column.md)：原归一Abel向量V(w)=π₀^(−a−2m)log_H f(E_m AJ(x(w)))的真实系数给z_j=yX_j−x₀Y_j∈I。饱和行格对偶准确为I，末一次项可达iff z₁∉Σ_(j≥2)Wz_j+pI；ambient残行的整提升只改pI。显式Γ图、P°=rⁿ+17g₀/(96h)给同一完整profile的单位末jet；原未饱和族准确条件P°∈im O，仍待证明。
 
 - **原整 j 纠缠域的准确导子、偶惯性迹与类数至少三（已证明）**：[R1272](results/R1272-original-entangled-integral-conductor-and-class-number-one-exclusion.md)：p≡1(mod3)、p>37、整j且k₂=k_N=k时h(k)≥3；奇基本判别式绝对值d满足同一有理扭F与F^(k)导子均d²，原惰性见证迹为非零2p倍，故p²≤B(d²)。纸面关闭h=1；完整小导子覆盖给d>707，关闭h=2。固定k₂另有有效但依赖该域的归约；变化域、非整j及不纠缠支仍OPEN。
