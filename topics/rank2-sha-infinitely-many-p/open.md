@@ -382,3 +382,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R1078§20：两条全域单轴三阶类与全部原驯标逐点控制
 
 原整BU截断经同一GKS系数方形和主理想长正合给真全域单轴T³；同一个辅助素的短权重保非零AJ与Weil非幂。正支循环kerε的真Frob将完整原驯和逐点分离，所有f-supported函数受坏条件控制；真正wild Miller商仍待比较。 [同编号全文](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。
+
+### R1077§29：同一固定全对数的首Witt位与完整普通环带
+
+实际β核碰撞与Cartier给固定全log首Witt读者，原native首位仍由rank2消。全β^k管保精确卷积与全部负矩，归一后反对角质量不能删；固定六角与互补真实Hecke单位log、独立乘法等型证明非原角总和非零，未移作原坏控制。 [同编号全文](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。

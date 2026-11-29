@@ -9,7 +9,7 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-e63-and-original-s.md)保至 R1067§154、R1073§46、R1076§17 及所有旧归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)。
 
-- 最新实际pull --rebase：公开06:21:20 UTC/main a5f2b179ca817b29c06138d4a7706612587e3c21（2026-11-29），私库06:21:49 UTC/main 48b7b4dcb8fa58e1d9df16f2326d08826c2e553a（2026-11-29）。
+- 最新实际pull --rebase：公开06:24:41 UTC/main 068ca6d9b05bb24370837617811234b7fe49f9bd（2026-11-29），私库06:24:31 UTC/main 98d6dac3c6af066f73120706c3bcb33dea7d819d（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse，后续pull不加depth1。06:09恢复executor后，两缓存失效，已从main重新部分克隆并实际pull。公开Git/工作树在/dev/shm/rank2-public-cache-20261129-0612，私库在/dev/shm/rank2-private-cache-20261129-0612；两个原路径是符号链接。旧私库工作树保留，审稿仍在checkpoints；重启若缓存失效同法恢复。详见 [环境记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。勿手删packs。
 05:46–06:09失联期间仅API读核与更新H，未冒称pull；恢复后四README未变、QUEUE保持。已冻结R295§35现接续发布；全本原辅助素定量稿、全域单轴与全部驯标稿、irregular两枝和annulus全文均已恢复落盘，继续逐式核验。
@@ -25,9 +25,9 @@ R1067旧卷与所有公式见上档。§§128–140 [完整双矩与真比较](r
 
 ## 新固定 E63 输入与未闭主桥
 
-R1077已登记至§28，全文见 [E63完整源](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)及 [原O母量续卷](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
+R1077已登记至§29，全文见 [E63完整源](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)及 [原O母量续卷](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
 E63两点由5/11二下降独立；κ=2−δ、D=252、h=D/κ。完整ε63、253平滑、真实θ、usual全Selmer s≥2且坏s≥4保全；JLK两变量及局部整基给两位真实I^s，不借全域自由假设。固定R_h(ξ)=0、R′_h(ξ)≠0，全部π/β纤维与κ²四十二标记已付；固定Cauchy全矩不得代原单槽。
-全父场相对迹保 U 对父层的作用；最后 ramification break、第二 jet 和 different 逐项给 gr_(p+2) 的非零读者。该读者严格等于原 h(O) 的首位，完整逆分支仍保全部相对角，尚未排除跨 p 中央零。 原坏条件与完整非零量的比较仍未闭，主定理未完成。
+实际β核碰撞与Cartier给固定全log首Witt读者，原native首位仍由rank2消。全β^k管保精确卷积与全部负矩，归一后反对角质量不能删；固定六角与互补真实Hecke单位log、独立乘法等型证明非原角总和非零，未移作原坏控制。 主定理未完成。
 
 ## 原 S 的独立直接门
 
