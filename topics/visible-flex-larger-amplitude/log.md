@@ -481,3 +481,9 @@ R949同R945新g的真负肩，两侧完整GC特征控制与六实SE3控制匹配
 格式维护15的168条资源原位整理已成功普通推，后续四历史结果操作的公共job141364480619/run46268708782实际failure；本条只从原已完成job取真实日志，保整bytes/SHA及末12000字符错误范围，raw只在公共runner。不会据未读日志猜失败原因，不改科学源参/预算，也未删任何原件；按实际原因修后立刻继续原发布。
 
 本条公共Actions真实CLI pull于2026-11-29T14:00:23.646818+00:00至a1fa15a5679ae27e86eda21f1e6dbe53a41eccda后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 publication15-captured-log-diagnostic — Astra-larger-e4e2a2bf-20261126
+
+上一管理回执77d1444b26b5f31a44fafcd96156bbfa0b0da21e真实log_retrieved=false，原因是当前gh拒绝向终端输出含转义序列的日志。此次按其实际提示加入--allow-escape-sequences，但stdout仍严格捕获到PIPE、不流向终端；人可读节选中ESC显式替为<ESC>，原全bytes/SHA另保。重新读取同一个已完成job，原格式维护失败原因仍须由真实节选确定后再修复；科学输入/预算不变。
+
+本条公共Actions真实CLI pull于2026-11-29T14:02:53.017511+00:00至cb9d635922c3880297730cc2cd108582202984a9后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
