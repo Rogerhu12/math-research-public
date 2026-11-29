@@ -561,3 +561,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1076§16：原Fourier互补CM同源的全相位与两个p格
 
 完整磁平移和真实Weil标记给w(k)=A_{ΦD}(Q_k)、Φ^†Φ=1/p^r及全部复界；确定两个p位整格和原负二完整和的共轭位补偿。 [同编号全文](../results/R1076-original-shadow-prym-torsion-and-local-readers.md)。
+
+### R1076§17：原Fourier的固定有限矩阵与统一层回返
+
+去掉实际barπ^r分母后，所有原Fourier算子属于一个固定有限矩阵集；精确复合给H_{p,r}=H_{p,1}^r及独立于p的统一回返。 [同编号全文](../results/R1076-original-shadow-prym-torsion-and-local-readers.md)。
