@@ -163,9 +163,16 @@ def main():
                 if better(obs,original) and measure<best:
                     best=measure;selected=new;modal_state=dict(decay=decay,amplitude=amplitude,threshold=12.,fraction=1.,
                                                                source_sha=source.inc.core.arc.hashfile(Path(wave.__file__)))
+        modal_field=None
         if selected is not None:
             for z,new in zip(models,selected):z["base"]=new
-        source.emit("ascending_actual_modal_trial",target_sha=ident,selected=modal_state,old=rank(original),new=best)
+            archive=o.out/"modal-selected-physical.npz"
+            with archive.open("xb") as f:
+                np.savez_compressed(f,x=np.zeros(3*(3*4+2)),space=[4,4],target_sha=ident,source=sel["source"],
+                                    design=list(d),cut=row["s0"],modal=json.dumps(modal_state,sort_keys=True))
+            modal_field=source.inc.core.arc.hashfile(archive)
+            modal_state["initial_field_sha"]=modal_field
+        source.emit("ascending_actual_modal_trial",target_sha=ident,selected=modal_state,field_sha=modal_field,old=rank(original),new=best)
     previous=None;records=[];x=None
     for n,m in ((4,4),(8,8)):
         for dat in models:dat["ops"]=tensor(dat["t"],dat["u"],n,m,L)
