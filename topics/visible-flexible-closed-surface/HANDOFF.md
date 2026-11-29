@@ -24,15 +24,15 @@
 
 ## 正在推进的两个新真实入口
 
-[R343](results/R343-actual-long-negative-sleeve-and-fixed-problem-refinement.md)已登记长负K袖的真实四级数与严格比较积分。 保持R334原quartic真实末口，追加长度.3936，f″从3.072按尺度.015降向.6，准确固定公式在[新袖记录](notes/2026-11-29-3f95-strong-long-negative-true-sleeve.md)。同g的768/64→1536/128→3072/256→6144/512真位置峰2.83078e−4→1.67479e−6→6.01327e−9→4.88871e−10。6144初三jet谱逐字同acd211末行a12c05c1…；新末两结ca48686c…，完整513×3×3073×3流03d71995…可重生。圆比较特征总距离严格在[.82950623829,.82958895366]，超过原.790平台；不据此断言真实混合或闭合。新μ下降，原w±正μ′最大原理不能自动套用。根付实际全域几何，strong代理付低内存全Gram并接真实M15。新H1.55/L.94桥初种的样本几何有余量，非连续证。
+[R343](results/R343-actual-long-negative-sleeve-and-fixed-problem-refinement.md)已登记长负K袖的真实四级数与严格比较积分。 保持R334原quartic真实末口，追加长度.3936，f″从3.072按尺度.015降向.6，准确固定公式在[新袖记录](notes/2026-11-29-3f95-strong-long-negative-true-sleeve.md)。同g的768/64→1536/128→3072/256→6144/512真位置峰2.83078e−4→1.67479e−6→6.01327e−9→4.88871e−10。6144初三jet谱逐字同acd211末行a12c05c1…；新末两结ca48686c…，完整513×3×3073×3流03d71995…可重生。圆比较特征总距离严格在[.82950623829,.82958895366]，超过原.790平台；不据此断言真实混合或闭合。新μ下降，原w±正μ′最大原理不能自动套用。根付实际全域几何，strong代理付低内存全Gram并接真实M15。新H1.55/L.94桥初种的样本几何有余量，非连续证。新run46270293321/job141369484460于13:59在入口身份检查失败：该运行环境给0c3d42e0…，非a12c；尚未运行连续消费者。核查NumPy/BLAS后端，保持原身份断言。
 
 [R341](results/R341-exact-noncylindrical-belt-and-complete-rigid-arm-donors.md)保原A*和整个真实两臂，常圆弧扩至法角.585，f=1+s⁴/100从中央开始弯曲；有限传播覆盖完整二维刚肩，准确全时有边reach≥.115。short代理继续与原R262真实内部coast六jet匹配。**R345预留**[真实.17平coast出口](notes/2026-11-29-3f95-short-descending-curvature-coast.md)：加速后用h±=b±μq的下降μ方程接正长可展开口；根还需核其完整端正则性/曲率/法管，不先归给闭面。
 
-R337准确平台转角盘的独立强比例与reach=233/1480已付；两个开放芽可接W040得到强闭嵌入，但桥共同g/定量reach未付。R333真W040袖延至.22、R335原M9双脉冲延至r1.04/Gram<7.759e−8/整盘reach>.1329都保留，不能免去真实闭桥账。
+[R346](results/R346-exact-transmitted-strong-mother-full-reach.md)已证明R327原quartic到.11再恒μ延.31的准确全C²母面及整个两臂、两自由边reach≥.115；同强比例、严格出口圆态排除均付。[R347](results/R347-axial-flow-full-closed-normal-tube.md)给W=(x,y,λ(z))的全闭有序法偏置准则；R346/中央/原M15的W支撑>.1714/.2354/.755已付，真实桥仍需自己的连续证及同g。strong正用真实R346全角端口重算桥，采样K<5.10/W支持>.554不冒连续证。short的新W585长袖μ单调、比较预算>.934已越过.928571平台，自身全有边reach和W支撑已有证明；两路继续真正闭帽。R337/R333/R335旧已证输入保留，不重做。
 
 ## 已恢复的R262与本地交付
 
-[R342](results/R342-original-R262-byte-recovery-and-physical-h488.md)：原场 **5778bee4c19c6f878e2039876a9b250e940b7b4d0d9f949b1982bf6cebf5a5b8**、此前四接受场及三帧35ae84ff…/6d94e6f9…/e90790e3…在Actions46258228511/job141331681792（冻结源24731b16a）逐字重生。作业13:10 UTC真实成功。原R262按同字节沿用全域<2e−9、reach/D>.03109937246、held/D>.05278309846、diamH/D>.935458及含反射δE>0；本次另重算R252一般全域<9.964e−7，不冒重跑原强分块证。三帧各4471284B、44714顶点/89424面、Euler2、3458固定点。
+[R342](results/R342-original-R262-byte-recovery-and-physical-h488.md)：原场 **5778bee4c19c6f878e2039876a9b250e940b7b4d0d9f949b1982bf6cebf5a5b8**、此前四接受场及三帧35ae84ff…/6d94e6f9…/e90790e3…在Actions46258228511/job141331681792（冻结源24731b16a）逐字重生。作业13:10 UTC真实成功。原94a483…/本次8ce458…网格JSON因配方运行耗时的递归来源hash不同，物理场/网格身份仍逐字相同。原R262按同字节沿用全域<2e−9、reach/D>.03109937246、held/D>.05278309846、diamH/D>.935458及含反射δE>0；本次另重算R252一般全域<9.964e−7，不冒重跑原强分块证。三帧各4471284B、44714顶点/89424面、Euler2、3458固定点。
 
 真实span187物理二分h488新场 **8682515a518091d429fcd1b44bfdad5da802bc2fb3b77a9a7393a613db274dd0**，10758径联合独立峰5.43849e−10→4.97575e−10；自身全域上界9.963227003e−7、reach/D>.03110569、held/D>.05278308；三新STL亦实际生成。新一般全域上界略回升，不冒全域改善，不能借父<2e−9。全部六帧/五报告精确身份与命令在[重生记录](notes/2026-11-29-3f95-r262-actual-byte-replay-physical-h488.md)。根直接读过终态与科学日志。
 
@@ -44,6 +44,6 @@ R337准确平台转角盘的独立强比例与reach=233/1480已付；两个开�
 
 执行器10:54、11:52、12:18、13:26 UTC四次失联；/workspace耐久，/tmp与/home可能消失。恢复后重新partial/sparse clone两库main并literal pull，立即检查两根及题README差异。旧本地R342未推提交928525ff已被API正确正文取代，不重放该旧补丁。公开正确R342提交49396c62，独立科学稿2dd29a2e。
 
-重要原acd211、材料点表、R262准确cache在/workspace/scratch/3f95e8cefdcd/checkpoints；小接受场及源在strong-dev、r262-dev、root-dev。可重算大数组、网格、长回执不入Git/Release/Actions artifact。主机RAM共享，消费者分块，避免并发大RSS。每结论一推；NFF立即pull --rebase重推至成。H<10KB、每md<100KB、topic<200MB，无根LOG。只在终端真正不可用时按根§8用小文本API；13:29 UTC又核三个规则blob，均未变。
+重要原acd211、材料点表、R262准确cache在/workspace/scratch/3f95e8cefdcd/checkpoints；小接受场及源在strong-dev、r262-dev、root-dev。可重算大数组、网格、长回执不入Git/Release/Actions artifact。主机RAM共享，消费者分块，避免并发大RSS。每结论一推；NFF立即pull --rebase重推至成。H<10KB、每md<100KB、topic<200MB，无根LOG。只在终端真正不可用时按根§8用小文本API；14:09 UTC再核三个规则blob，均未变；公开规则已核至3715e8b576692058bf8ab9255d259d7612a93819、私0f8f18a546122cdd4ea44b7383bcc9a0582b54a8。13:59新公开runner另做literal pull并核公开根/题README无差异；私库API核查不冒literal pull。
 
 <!-- 3f95-pulls --> 最新实际pull/rebase 2026-11-29 13:15:32 UTC；公开已读 b33e34e8f0e9074a02c12b4da2df95f5f7f8d53d；私已读 c33f6ca120bdf26bc6268220e93eb9c5ad2ba221。两个根和题README差异为空。
