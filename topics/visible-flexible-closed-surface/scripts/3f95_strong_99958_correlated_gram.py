@@ -82,7 +82,7 @@ def exact_point_lower(physical,target,t):
     return float(lam[idx]),idx
 
 
-def bounds(physical,target,chart,t0,t1,halfangle):
+def bounds(physical,target,chart,t0,t1,halfangle,moments=None):
     L=physical.L
     tm=(t0+t1)/2
     ds=M.qbox(Q(L)*(t1-t0)/2)[1]
@@ -118,6 +118,7 @@ def bounds(physical,target,chart,t0,t1,halfangle):
     e,g,ep,gp,edge=target.interval(t0,t1)
     em,gm,_,_,_=target.interval(tm,tm)
     values=[]
+    means=[]
     for i,(sg,ug,ref,at,refp) in enumerate(zip((Es,Fs,Gs),(Eu,Fu,Gu),(e,I.pt(0.),g),(em,I.pt(0.),gm),(ep,I.pt(0.),gp))):
         whole=I.sub(physical_box[i],ref)
         if edge:
@@ -131,9 +132,12 @@ def bounds(physical,target,chart,t0,t1,halfangle):
         if np.any(l>h):
             raise ArithmeticError("Direct and correlated canonical intervals disagree")
         values.append((l,h))
+        if moments is not None:
+            means.append(moments.average((l,h),I.sub(sg,refp),ug,I.sub(center[i],at),ds,halfangle,edge,I))
     spectral=normalized_spectral(values,e,g)
     true_mid=normalized_spectral((I.sub(center[0],em),center[1],I.sub(center[2],gm)),em,gm)
-    return spectral[1],true_mid[0]
+    packet=moments.densities(values,means,e,g,spectral[1],I) if moments is not None else None
+    return spectral[1],true_mid[0],packet
 
 
 def framefile(directory,n):
@@ -156,6 +160,12 @@ def check_map(F,path,physical):
 
 def main(o):
     started=time.monotonic()
+    moments=None
+    if o.moments:
+        sp=importlib.util.spec_from_file_location("correlated_cell_moments",ROOT/"3f95_strong_99958_correlated_moments.py")
+        moments=importlib.util.module_from_spec(sp)
+        sp.loader.exec_module(moments)
+    accepted_moments=moments.Integral() if moments is not None else None
     F,ids=M.energy.input_field(o)
     F.ids=ids
     _,dc=F.ends.incoming_modes(80)
@@ -211,6 +221,7 @@ def main(o):
         chart=raw.Chart(F,o.chart,frame)
         half=I.iv_pair(iv.pi/(6*n))[1]
         pending_next={}
+        unresolved_moments=moments.Integral() if moments is not None else None
         total=0
         pass_count=0
         current_upper=0.
@@ -236,12 +247,16 @@ def main(o):
                 r=a+(b-a)*Q(j+1,count)
                 if o.pilot_span is not None and span!=o.pilot_span:
                     continue
-                limit,low=bounds(physical,target,chart,l,r,half)
+                limit,low,packet=bounds(physical,target,chart,l,r,half,moments)
                 if not np.isfinite(limit).all():
                     raise ArithmeticError("Nonfinite interval result")
                 candidate_floor=max(candidate_floor,float(low[use].max()))
                 good=use[limit[use]<stop]
                 bad=use[limit[use]>=stop]
+                if moments is not None:
+                    weight=(r-l)/n
+                    accepted_moments.append(packet,good,weight,M)
+                    unresolved_moments.append(packet,bad,weight,M)
                 if len(good):
                     passed_upper=max(passed_upper,float(limit[good].max()))
                 if len(bad):
@@ -263,6 +278,8 @@ def main(o):
         record=dict(depth=depth,checked=total,passed=pass_count,remaining=previous_count,
                     current_upper=current_upper,passed_upper=passed_upper,true_point_lower=true_lower,
                     elapsed_seconds=time.monotonic()-started,peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
+        if moments is not None:
+            record["area_and_marked_capacity"]=accepted_moments.finish(unresolved_moments,o.pilot_span is None,I)
         records.append(record)
         print(json.dumps(dict(stage="actual-correlated-chart-Gram-cover",**record)),flush=True)
         pending=pending_next
@@ -292,6 +309,7 @@ if __name__=="__main__":
     p.add_argument("--depth",type=int,default=2)
     p.add_argument("--coarse-samples",type=int,default=100)
     p.add_argument("--threshold",type=float)
+    p.add_argument("--moments",action="store_true",help="Integrate the actual signed area and radial Dirichlet/flux responses on the same cells")
     p.add_argument("--pilot-span",type=int)
     args=p.parse_args()
     if min(args.angles,args.radial,args.coarse_samples)<1 or args.depth<0:
