@@ -218,3 +218,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R1076§18：每个真实有限负二和的代数非零
 
 原barp惯性全轨与最大项估计给每个固定有限层原和非零；不从有限近似非零推出连续负二积分非零。 [同编号全文](results/R1076-original-negative-two-global-traces-and-denominators.md)。
+
+### R1076§19：完整高阶Casoratian的真实双位成本
+
+固定covariant导数和真实全共轭给非零Casoratian及坏零高精度整除；复界与外分母成本逐项保留，尚无积公式矛盾。 [同编号全文](results/R1076-original-negative-two-global-traces-and-denominators.md)。
