@@ -278,3 +278,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R1077§21：同一原eτ单槽在充分深层的真实全对数非零
 
 对每个研究p，全部充分深层P_k(e₀f)及P_k(e₀f×)严格非零：原Hecke高矩、真实末核谱及单位比的Baker–Brumer付清。尚缺由原I⁴坏条件强迫为零的比较或充分定量界。 [同编号全文](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
+
+### R1078§9：去二父核全部四盘的原双源native公式
+
+有限二层群环及真实[2]范数把所有E[4]盘的父核native槽精确写成原正负两源；两支全坏给四阶I。乘纯二核后的其他研究Δ角仍须支付。 [同编号全文](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。

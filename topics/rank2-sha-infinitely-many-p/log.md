@@ -511,3 +511,9 @@ R1077 section 19 非FF后立即实际pull --rebase：公共已读073646f19f7c9f1
 ## 2026-11-29 04:43:50 UTC：R1077§21：同一原eτ单槽在充分深层的真实全对数非零
 
 根逐式核完整除点、真实群环、物理普通嵌入和全部进位；新N12明确点上Frob为[π]，不以局部标量β替换。原稿SHA a519bc149d4a6b45f5657f4ec38c3320fc998fc456d760ff6e4c4c40982a7fdc。同编号续登；没有把非定量非零或有限Tate角作为usual全Sha结论。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+## 2026-11-29 04:44:12 UTC：R1078§9：去二父核全部四盘的原双源native公式
+
+根逐式核完整除点、真实群环、物理普通嵌入和全部进位；新N12明确点上Frob为[π]，不以局部标量β替换。原稿SHA ceeeaa883ad02835df5d9c0db899a4f449060564afe4fa17d344bd2b82ccc51f。同编号续登；没有把非定量非零或有限Tate角作为usual全Sha结论。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R1078 section 9 非FF后立即实际pull --rebase：公共已读862ab602bbec6c6ea454e8c807e890123a2f6f9f（2026-11-29 04:44:23 UTC），根/本题README diff为空；更新本次未发布提交并重推。
