@@ -1,0 +1,225 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "number": 3875,
+  "kind": "actual-complete-forward-quadratic-necessary-C65",
+  "actionsRunId": 46325362943,
+  "actionsJobId": 141542781485,
+  "actionsRunAttempt": 1,
+  "registration": {
+    "session": "Astra-ISP-8542378f-20261127",
+    "kind": "first-original-kappa-zero-forward-neighbor-quadratic-full-module",
+    "invocation": "ISP-8542-20261129-nzero-kappa-forward-quadratic-3873-first",
+    "source": "2026-11-29-three-neighbor-nzero-kappa-zero-forward-quadratic-full-module-first-8542.py",
+    "sourceBlob": "916b597eba7c9b3b4be65001c26c761be4a31dcb",
+    "sourceBytes": 34595,
+    "sourceSha256": "d24c151e0d2fcf8f99f8e4f15cc944feb2c99f6be34ce79c48dc67891d996093",
+    "input": "2026-11-29-three-neighbor-nzero-kappa-zero-forward-quadratic-full-module-first-8542-input.md",
+    "inputBlob": "833c832cfce6af0daec68dde7e3cf4769c483bed",
+    "inputBytes": 17308,
+    "inputSha256": "04ea094a37ae710dbbb6740ace1aeaa0d5f99215fd9a2b8350e9d3467d42ad3c",
+    "mathematicalFamilyInvocation": 5,
+    "mathematicalAttemptForThisNewTarget": 1,
+    "newSourceExecutionsBeforeRegistration": 0,
+    "actionsAttempt": 1,
+    "staticAstTopLevelNodesByRoot": 266,
+    "priorMathematicalRuns": [
+      "46309587311",
+      "46311154501",
+      "46312905743",
+      "46314923019"
+    ],
+    "priorResourceTail": "C51 fourth-field modulus/thickness/glue and fifth degree-35 field frozen; neither is replayed",
+    "physicalInnovation": "Published original nonaffine Cramer unit and monic original forward-neighbor quadratic with complete ell-zero ordinary exclusion",
+    "allSixteenOriginalSourcesBeforeModule": true,
+    "allFourteenWholeColumnsBeforeMinors": true,
+    "fixedEssentialSources": [
+      "Psi",
+      "FN_e",
+      "FP_constant",
+      "FP_x",
+      "FP_e",
+      "third_moment_T",
+      "N_zero"
+    ],
+    "fixedColumnOrder": "Each essential source immediately followed by its zeta multiple; complete A+B*zeta columns retained",
+    "fixedMinorOrder": "lexicographic 0<=i<j<14, stop Euclid only after gcd 1; no adaptive alternative pair",
+    "originalNInverseFormed": false,
+    "oldC51OrFieldReconstruction": false,
+    "thetaOrUnknownTHeadInverted": false,
+    "fullOrdinarySixteenRawAndActualDenominatorReturn": true,
+    "coefficientFieldRDenominatorsClearedAndRetained": true,
+    "finalTarget": "1 in full forward module; only paid-support factors removed; any unpaid t gcd or pure-r coverage remains necessary and entire",
+    "innerWallLimitSeconds": 120,
+    "addressSpaceLimitBytes": 1073741824,
+    "outerWallLimitSeconds": 135,
+    "python": "3.12.14",
+    "pythonFlint": "0.9.0",
+    "preRegistration": "Root read complete exact source and mathematical input; AST/text SHA only, zero import/pilot/math.",
+    "workflow": ".github/workflows/invariant-subspace-8542-nzero-kappa-forward-quadratic-first.yml",
+    "publication": "Native local commit/push first; workflow pin and attempt1 only; actual main partial pull and README comparison before exact immutable source.",
+    "storage": "Only source/input, actual run/time/resource metadata and profiles/SHA; no coefficient payload or reconstructed frozen cache."
+  },
+  "execution": {
+    "invocation": "ISP-8542-20261129-nzero-kappa-forward-quadratic-3873-first",
+    "kind": "unique-native-first-invocation",
+    "publishedCommit": "ac9c8adffc7c5ae793405d6fc3a24b31972bb56c",
+    "sourceSha256": "d24c151e0d2fcf8f99f8e4f15cc944feb2c99f6be34ce79c48dc67891d996093",
+    "sourceBytes": 34595,
+    "inputSha256": "04ea094a37ae710dbbb6740ace1aeaa0d5f99215fd9a2b8350e9d3467d42ad3c",
+    "inputBytes": 17308,
+    "python": "3.12.14",
+    "pythonFlint": "0.9.0",
+    "innerWallLimitSeconds": 120,
+    "addressSpaceLimitBytes": 1073741824,
+    "outerWallLimitSeconds": 135,
+    "attempt": 1,
+    "rawOutputsTemporaryOnly": true,
+    "startUTC": "2026-11-29T23:49:29.893058+00:00",
+    "endUTC": "2026-11-29T23:49:39.625420+00:00",
+    "elapsedSeconds": 9.732148846999998,
+    "returncode": 0,
+    "externalTimeout": false,
+    "peakRSSKiB": 98160,
+    "stdoutBytes": 134510,
+    "stdoutSha256": "7a2dd5c1ca3381d0c8d0422e3f84be4b62a52e04a0261077a45d6ba7c6e3b2d8",
+    "stderrBytes": 0,
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "noRestart": true,
+    "unreturnedWorkFrozen": true
+  },
+  "rulePull": {
+    "kind": "actual-actions-git-pull-rebase-rules-read",
+    "after": "ac9c8adffc7c5ae793405d6fc3a24b31972bb56c",
+    "utc": "2026-11-29T23:49:28.971096+00:00",
+    "rules": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    },
+    "rulesUnchanged": true
+  },
+  "temporaryFileReceipts": [
+    {
+      "temporaryFile": "execution.json",
+      "bytes": 1089,
+      "sha256": "dbf26256f770851685cf0d7b80b022c6c2e6179bb8aece2d4d5e9f2a9e93178a"
+    },
+    {
+      "temporaryFile": "first.stdout",
+      "bytes": 134510,
+      "sha256": "7a2dd5c1ca3381d0c8d0422e3f84be4b62a52e04a0261077a45d6ba7c6e3b2d8"
+    },
+    {
+      "temporaryFile": "first.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "returnedRecordCount": 47,
+  "lastReturnedRecord": {
+    "allCoefficientDataKeptInMemoryOnly": true,
+    "allDenominatorZeroFibersRetained": true,
+    "allFourteenColumnsFormed": true,
+    "allOriginalForwardSourcesFormed": true,
+    "allThetaZeroFibersRetained": true,
+    "completeOrdinaryOriginalReturn": true,
+    "excludedGeneralThreeNeighborK4": false,
+    "excludedKappaZeroBranch": false,
+    "newUnitSupport": {
+      "degrees": [
+        95,
+        42
+      ],
+      "sha256": "2926db733bd9d5250899ddc5ce78f656f90bfb5b5f61b90066a6f1001f64c08a",
+      "terms": 1998,
+      "totalDegree": 95
+    },
+    "oldC51FactorOrFieldReconstruction": false,
+    "ordinaryISPCompleted": false,
+    "originalCramerUnit": {
+      "denominator": {
+        "degrees": [
+          48,
+          22
+        ],
+        "sha256": "72f091b7e8311dfc5a004b83cab981360a7ff4a5641e5b8edd01c11f3a74bce8",
+        "terms": 488,
+        "totalDegree": 48
+      },
+      "numerator": {
+        "degrees": [
+          51,
+          23
+        ],
+        "sha256": "ca4b57af432474d9375eaef5081a63ccf1a9bed0cd8021fc3b8b704339ccd953",
+        "terms": 629,
+        "totalDegree": 51
+      }
+    },
+    "originalNInverseFormed": false,
+    "originalQuadraticConstant": {
+      "denominator": {
+        "degrees": [
+          15,
+          6
+        ],
+        "sha256": "037d8a721e0d8836756a90a7f0d959dcae4e4d460509fd044bf84e6132df55b9",
+        "terms": 62,
+        "totalDegree": 15
+      },
+      "numerator": {
+        "degrees": [
+          17,
+          7
+        ],
+        "sha256": "c6894550e52feb1dd16e198d180adc98331ef83c267c4fd683ba775b24db52c4",
+        "terms": 72,
+        "totalDegree": 17
+      }
+    },
+    "remainingPureRCover": {
+      "degrees": [
+        65,
+        0
+      ],
+      "sha256": "0a719742d2e8df23efb1ea6910c7da377b613902f9108012f9a7bd5b079e9d81",
+      "terms": 66,
+      "totalDegree": 65
+    },
+    "removedPaidFactor": {
+      "degrees": [
+        132,
+        0
+      ],
+      "sha256": "cd25cd9c535641f21b3ac3a6b3041e96993c429f7ffcaf43d4e3190b026ad854",
+      "terms": 70,
+      "totalDegree": 132
+    },
+    "seconds": 9.661812538,
+    "stage": "FINAL",
+    "statistics": {
+      "actualAlgebraInverseReturns": 0,
+      "exactBivariateProducts": 39732,
+      "exactRPolynomialProducts": 59706,
+      "fixedModuleMinorCount": 26,
+      "forwardCoefficientReturns": 16,
+      "ordinaryForwardSourceReturns": 3,
+      "ordinaryOriginalReturns": 0,
+      "originalColumnReturns": 14,
+      "paidDenominatorReturns": 88,
+      "physicalDefinitionReturns": 30,
+      "quadraticRemainderReturns": 14,
+      "supportDivisions": 0,
+      "taggedEuclideanDivisions": 57,
+      "taggedPairReturns": 26
+    },
+    "status": "NEW_FORWARD_NECESSARY_PURE_R_COVER",
+    "supportExponent": 0
+  },
+  "boundedLogLimitation": "Formatter reported 47 records but returned only the final complete record because the compact metadata exceeded 64000 bytes; no individual unreturned stage timestamp or factor is inferred or regenerated.",
+  "completeOriginalReturn": true,
+  "kappaExcluded": false,
+  "oldC51FrozenWorkReplayed": false,
+  "noReexecutionForMetadata": true,
+  "coefficientsNotCommitted": true,
+  "sourceDeterministicReproductionOnly": true
+}
