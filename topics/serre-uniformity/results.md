@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原全平移张量与实际apolar精确余秩（已证明；上界仍待）**：[R1392](results/R1392-original-translation-tensor-and-bidegree-apolar-corank.md)：原a=(V−v)/U、b=(V+v)/U给光滑(2,2)式J=su w²−u²rw−2vs²r²。真实全平移张量K=(b(P)−b(T))^p F_Q(P+T)在H=L(pO+pQ)两条p链上恰秩2p−2−6d；原R1305常数尺度已付。等价地原apolar矩阵f↦𝒟_J(Jf)的核维恰2+6d，原e/K₄同零 iff该维≥14。三项系数及全部边界保留；仍须证明核维≤8。
+
 - **原负二同源、固定中心与惰性位整数迹（已证明）**：[R1391](results/R1391-original-negative-two-isogeny-and-signed-inert-traces.md)：F=Q√d的普通类数奇，取f∈F配合γ=1±√3整化两列并保原有限S扭，真μ:E→E^σ全L定义且μ^σμ=−2，两列h共轭。固定目标经L奇同源中心保同一负号。所有惰性好位有a_w=2Q−2b²、|b|≤√(2Q)，故Q<p²/8时原/目标模p同余迫整迹相等。真Res_(L/F) E的End_F⁰=Q√−2；r1仍实际存活。
 
 - **原惰性整平方迹和实际二同源中心（已证明的必要条件）**：[R1390](results/R1390-original-inert-prime-square-traces-and-two-isogeny-center.md)：每列原Frey在L/F惰性好位有2(2Q±a_w)至少一个整平方。有限固定目标逐一传递后，Ad⁰/Faltings给几何同源；辅助ℓ满像及外陪集真矩阵排n/2非有理平方，故原始度n=2m²。两邻唯一二挠迫m奇，沿实际循环核取中心并保两有向二挠，得T_*^σ=T_*^−1、T_*/T₁与(1+T_*)/(1+T₁)平方；非零有限赋值仅2。未把原p上的平方误作有理平方；r1真中心仍存。

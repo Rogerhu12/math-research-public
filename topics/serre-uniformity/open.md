@@ -73,6 +73,8 @@ R1382原Ψ全非对角盖D:y²=16Norm_[2]Ψ属m，两个∞在Fp√δ，ω_P₂=
 
 R1385原Ψ群A_p、∞惯性C_p⋊C_m/下跳m+1，全部p条E[3]仅diag；原π^*T/f^*T独立。真实h=η⁻¹六盖完整群μ₆^(p−1)⋊A_p，split由精确Kummer度与∏h_i=1模型给出。全部0/∞惯性及原两Cartier行沿原文/前态，群不可约不代非零。
 
+[R1392](results/R1392-original-translation-tensor-and-bidegree-apolar-corank.md)：原a=(V−v)/U、b=(V+v)/U给光滑(2,2)式J=su w²−u²rw−2vs²r²。真实全平移张量K=(b(P)−b(T))^p F_Q(P+T)在H=L(pO+pQ)两条p链上恰秩2p−2−6d；原R1305常数尺度已付。等价地原apolar矩阵f↦𝒟_J(Jf)的核维恰2+6d，原e/K₄同零 iff该维≥14。三项系数及全部边界保留；仍须证明核维≤8。
+
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 
 R1179与R1154/61、R1135及R1127/29原全部good-mask、CM α/isogeny尺度、p进carry、两twist共同z及全Cartier/Bol/Fay沿[逐字前态](open-archive-2026-11-29-before-ML-logarithmic-boundary.md)和原文。保principal、全部低卷积、Euler/Bernoulli零因子、同h的其余SS/Y根trace与共同纤维；不反除零值，不由跨盘单位推盘内注入，真实向量场闭性/高度/像排除仍待。p1019及旧有限窗口永久不扩扫。
