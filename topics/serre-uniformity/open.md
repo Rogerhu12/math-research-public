@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限素数、条件结论、低权/局部Abel/部分子群均不够。
 
-此前逐字状态在[最新open归档](open-archive-2026-11-29-before-Hurwitz-small-quotient.md)，沿链保全部旧公式、来源、执行pins和关闭边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+此前逐字状态在[最新open归档](open-archive-2026-11-29-before-all-order-Fourier.md)，沿链保全部旧公式、来源、执行pins和关闭边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -28,17 +28,17 @@ R1148同一canonical cusp φ_h(Ξ5,9;14)、全global H¹L3/5/9生成及共享γ5
 
 原R1194完整Dixon/Hahn、quadric/Hermitian尺度、指定e/K4及所有窗口沿本次逐字前态与[results](results.md)，不重做。R1225/27 J_N=11u_(N+1)/18−U_N/18−M2/9，e=0只给U_N=0；R1226原W任意有理递推≥4。旧WZ run46182457620/job141094852232：τ1/2有限ansatz无末shift、τ3求核3510.18秒timeout、τ4未试；完整回执/curl规范已登记，不重跑。R1230固定char0Gosper障碍不排R1232有限p完整Cauchy/高半/随p证书，M2端值unit未付。
 
-R1234/36原K4经完整高半成为 $T_N=\sum_{r\le s\le N}A_sB_r$ 的显示unit倍（e=0），C(1/6)=6M1仍原第一jet。R1238原Bprefix F、FB全Cauchy及Hermite权给F−c=κS²C(−z−1/3)/V，网格F′=dunit但不传m点。R1240新literal T最小3、U最小2、共同4阶，只char0自由序列，不跨模p奇点搬初值。
+R1234/36的原K₄同T_N双和、R1238完整Cauchy/Hermite权与网格导数、R1240特征零最小递推沿原文及[此前open](open-archive-2026-11-29-before-all-order-Fourier.md)。它们均未将首行或网格单位传给指定末端；p共振与完整双和不能删。
 
 [R1241](results/R1241-original-second-resonance-and-marked-jet-plateaux.md)原e=K4=0 iff T_N=T_m=0 iff T_j全零于N..5N+3。R1243首跳unit仍容末端抵消。R1247完整模p² prefix carry给S_(qp−1)/p=q b_q(F(−1)−c)，各块末的TN、D、L_q、J_q全项沿前态及原文，双零消这些块末但q=N另有二级分母；不跨共振。
 
 [R1248](results/R1248-original-first-secondary-double-pole-and-next-digit.md)原字面T在K*=(p²−1)/6首次二级双极，p²T_K*单位；完整末端p²T_L=−6h_N(T_N+D)可抵消。原模p²源V_N°与W_N只已付一次同余，双零不控制下一位，全部尺度沿前态及原文。
 
-[R1249](results/R1249-original-Hahn-jets-and-actual-CM-input-moments.md)p≡11mod12时原Hahn d_i=w_i Q_i/Q0，C(x)=9[(x−1)²LA(x−1)−(x−1/2)²LA(x)]/Q0，LA来自实际TA。LA(1)=−8Q0CN/3单位；原两jet准确变为另两点/带权矩，不能互换。cA=[B^ℓ]r^(ℓ+1)TA单位；αA=bTA db/(uA²)有低阶SS极且CαA=cA db/u、再C为零，是二类链，不冒作全纯Jordan链或CM自Gram。
+[R1249](results/R1249-original-Hahn-jets-and-actual-CM-input-moments.md)：p≡11(12)原Hahn/Cauchy权来自实际T_A；L_A(1)与c_A明确单位，但两jet变成另两点/带权矩，不可互换。α_A是有SS极的二类Cartier链，不代全纯链或CM自Gram；完整尺度沿文。
 
 [R1251](results/R1251-original-secondary-terminal-lift-and-literal-Hahn-sum.md)在固定τ=p/6保持原三角形，只改一个下参数，真Q有限证书给Wtilde=6V(τ)。逐项合法modp²得到6V_N°−W_N=(p/6)(D₂−6D₁)；W_N≡0时pT_L=G[W_N/(6p)+(D₂−6D₁)/36]。两条全调和纠正和原W/p均保留，不能由一次jet零推出端点整。
 
-[R1278](results/R1278-original-Fourier-jets-at-the-marked-two-torsion-point.md)：保原f=U^m、Picard输入−Q及相对线性尺度，P(V)=1/3∫_(−v₀)^V(w+v₀)^m(w−v₀)^N dw同源给e和K4。新增第四阶行连同准确−8v₀常数，经全部三二挠点留数转至原有理二挠点x=Ψ；e、K4准确为同一P(V(x))的A_(p−1)及A_(p−4)+3cA_(p−3)+3u*A_(p−2)−7v₀A_(p−1)。旧第一行仅核尺度；两值共同零仍未排。
+[R1278](results/R1278-original-Fourier-jets-at-the-marked-two-torsion-point.md)：原P(V)=⅓∫_(−v)^V(w+v)^m(w−v)^N dw同源给e/K₄；第四阶行经完整三二挠留数成为原有理二挠点的指定高系数。全部−8v尺度、第三类项与四系数组合沿文；共同零仍未排。
 
 [R1284](results/R1284-original-Fourier-Pade-common-zero-and-distinct-pole-bound.md)：原实际Padé对约去g=gcd(P,Q)，c=deg g、d=ord₀g；原contact单位使Q₀³MR在0恰有2N−d阶零且非零。逐点计算全部极点及高重分子零，得2deg radQ₀≥N+c−d+ε₁+B，故3c−d+ε₁+B≤N、d≤⌊N/2⌋。保原e=K₄=0恰d≥2；本界尚未排d=2，继续。
 
@@ -51,6 +51,8 @@ R1234/36原K4经完整高半成为 $T_N=\sum_{r\le s\le N}A_sB_r$ 的显示unit�
 [R1301](results/R1301-original-Fermat-full-spectrum-central-resonance-and-character-intertwiners.md)：原半步谱Gβ(1/4)恰单位倍q_N(108β)，首高共振为单位倍β^(2k)。真实D₀嵌入/无穷取商给相邻字符全谱运输，d₁明确Saalschütz单位；e0时K₄恰低前缀和，亦等价可逆邻块的一行扰动导数。完整端点/尺度保留，尚未排q_N(0)=q_N′(0)=0。
 
 [R1303](results/R1303-original-Dixon-spectral-Pade-target-Fermat-cubic-and-constant-Wronskian.md)：原q_(2N)是同一Dixon矩反序；A_*³−A_*(−λ)³=λ及常Wronskian锁全部低谱为a·B_-²。原双零恰H_N²(a)=H_N³(a)=0；a_ell与整谱靶导数unit尚不排指定子式，继续实际过量接触。
+
+[R1305](results/R1305-original-all-order-Fourier-Pade-Dixon-defect-and-first-coefficient.md)：原Fourier–Padé的ord₀H_p=ord₀P=ord₀Q与两短谱ord₀q_N=ord₀r_N全部相等为d；逐阶真实Cartier插入给首项准确尺度，真实三挠平移定a=−δ/Γ、q_(2N)(0)=δ/(2Γ)。故d≤⌊N/2⌋转至原Jordan长度；仍允许d≥2，继续实际双零门。
 
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 
