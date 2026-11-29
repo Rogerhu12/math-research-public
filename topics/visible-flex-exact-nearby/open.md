@@ -173,3 +173,5 @@ RULED/FLATRIMS/CAPINVERSE/SMOOTHFINITE/COLLISION完整scope见证明，尚无共
 PRIMITIVE首次真全正signed径向积分与两pin校正已发；同一δ*、原mean、全频变化余项均保。必须实际检查A¹/A³及修后source，不授小球/收缩。
 
 WEIGHTEDDUAL真三块signed源接收已付：KH<2.89/KL<97.24/Kmean<5.261，J≤97.383F，原全腰y≤11921J+.215Fc+.03241B∂。保两means/whole high/负源/实际height返回，未授96联合逆。
+
+ENDPOINTTAME补全实际R端n≤20偶数阶tame（n6控制全sup A³），保mean/三root/真Robin及已准入selectedheight；SCAP.3/H8193仍另付，实际小校正及可求和迭代未授。

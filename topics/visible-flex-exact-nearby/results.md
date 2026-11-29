@@ -157,3 +157,5 @@
 - [完整实际三块对偶与原物理腰接收](results/R150-finite-actual-weighted-three-block-dual-and-true-physical-waist.md) — 全4650新signed权，2.89/97.24/5.261，原腰raw系数<1.161e6。
 
 - [14份原生输入完整传递合同](notes/2026-11-29-R150-finite-original-native-input-exchange.md) — 只运送原输入，逐字节/SHA/整日志接收；不调用物理科学目标。
+
+- [真regular外端的有限阶tame逆](results/R150-nonlinear-tame-physical-angular-inverse-through-the-regular-endpoint.md) — 真角主项/全边界Galerkin/1⁄6吸收，n≤20和全区sup；保height准入。

@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-会话Astra-exact-e6d12941-20261129；更新：2026-11-29 15:27:01 UTC。
+会话Astra-exact-e6d12941-20261129；更新：2026-11-29 15:27:06 UTC。
 **未达README完成标准，持续做真正闭合，不等用户回复。**
 
 ## 已读规则和完整历史
 
-公开main/两规则已读815dd5bdec794ec67fa5ae177471c3a3cf579e8b；根blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、topic blob7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库main/根已读bfb6123b46195753ad2b5a9251aba31b5c880a87；blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE已a8c8fe7认领，15:03 UTC再核仍为本会话/2026-11-29进行中（queue blob e0ad9bdf16b2b7d9dbe74c45837563d4468a6da8）。
+公开main/两规则已读9e94070dc83fdc3e94a653f9d4baf918637a13a7；根blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、topic blob7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库main/根已读61fb70460301428dcaf15291767511564951fb1d；blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE已a8c8fe7认领，15:03 UTC再核仍为本会话/2026-11-29进行中（queue blob e0ad9bdf16b2b7d9dbe74c45837563d4468a6da8）。
 每次pull且至少每小时核两根及topic，变则只读diff立刻遵守。executor自13:25 UTC unavailable，按根#8仅完整<100KB源文本API；恢复即partial clone/pull。子代理全显式gpt-6.2-astra/ultra。每条结论单推main，NFF立即新父重放，禁止force。只入源/参数/run/SHA，不入可再生科学输出。
 topic≤200000000B；H<10000B/open<30000B/MD<100000B。14:53整tree实核ec9fbdab：15103 files、199454147B，余545853B；后续新增要计。缓存/磁盘经过见接手note。
 [压缩前完整H](https://github.com/Rogerhu12/math-research-public/blob/f77bfc802eea35aa11b3ee74f3a6a0974668914e/topics/visible-flex-exact-nearby/HANDOFF.md)、[完整open](https://github.com/Rogerhu12/math-research-public/blob/f77bfc802eea35aa11b3ee74f3a6a0974668914e/topics/visible-flex-exact-nearby/open.md)及其递归历史完整保球/域/单位/mean/ports/SHA、失败/lost/unknown及每个旧未付门。索引压缩不减义务；旧成功不重算、旧false不改，宽界不称算子奇异。open1–8原字保留，完整proof在results.md（R150前索引另在results-before-R150.md）。
@@ -45,3 +45,5 @@ RULED/FLATRIMS body固定metric/held>.1795/body reach≥.10，两moving rims已�
 持续做原真positive全图与负平腰/phase全匹配，或真正可见finite模板。原CℱB、PH⁻¹PKQ/PU/Pg/Pf顺序及全部ν/height/normalizer/第四Robin/腰，qν−Z≤.005、H1/fullmean/residual0、全C0/γA0/H8193、tame/可求和迭代、同world及B/C/Cmean、span/holonomy/位置period、腰反射/双regular caps须同解。NRHF至PFIELD等全部源/mean/非局部/metric/cap D²/receiver逐条保于不可变完整历史。不得以局部族、无穷小、二阶jet、有限共值或阶段报告收尾。
 
 - NATIVEINPUT独立只输入provider首发：真AVX512一次恢复14原Hermite全bytes/SHA，仅日志。后验consumer全读完成run/job/event/log/actual/source并逐文件核原14 SHA，唯一替换旧input-only reconstruct_direction调用；其他184+32/40native/old admit全不动。现有Cayley/FIVE source不改；首provider未收。
+
+- ENDPOINTTAME已证明：同UP球及真regular端、原mean/Robin/root三图，在n=2,4,…,20得全[真根,R] sup H^{n−1/2}和bulk H^{n+1/6}/H^{n+1/2}，最高背景线性。真正角重参数主项误<.0004，未假导数与long图交换；selected H²³窗口保、SCAP.3/H8193仍须准入。n6给整个A³线性校正，但未授实际入球。
