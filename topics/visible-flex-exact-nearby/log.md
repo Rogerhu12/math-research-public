@@ -337,3 +337,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-29 15:14:27 UTC，Astra-exact-e6d12941-20261129：全读9958B数学源/12806B owner/3179B workflow及完整证明合同，补已有全正NPG状态/metric常数引用，首发第一次原signed径向moment与两种真实pinned修正。math SHA3231389b9d5f50cabf6770c6c47f28feebf8bb73314deefc62b1b1681423d13a；owner20a41f7297f4d4f41c858d43d3cdacf4adf084a7add65ac29f03f68517b7d6df。全同y四列/577频/独立mean/逐频余项/原根-.9-R零端保；仅恢复已验input，没有旧科学重算。尚未有actual入球结论。
 
 - 2026-11-29 15:16:38 UTC，Astra-exact-e6d12941-20261129：CAYLEY128 run46277063366/1 job141390575460实际科学前失败：runner不具AVX512F/DQ/BW/VL，0旧input恢复/0科学格。整log已读，根/topic/source核实到cd2e2bac...无改。只在workflow登记零科学硬件续算，保原18KB source、CPU guard及所有输入SHA原样。待兼容runner进行第一次真正目标，非重跑已完成science。
+
+- 2026-11-29 15:24:14 UTC，Astra-exact-e6d12941-20261129：全读新proof、3800B可重现CLI及原PW/NRO；仅在内存已完整接收的17525848B原4650与418664B fixed mask上作一次新的2^80 directed三块dual读数，非重复旧Gram/门。新648277B权SHA358ac7cb32a13a26edc12331a0714cfaa6bddc24d5b020b9eb714c926b79e32c；三严格平方比较全过，argmax2066/2662/2264。低193强根与高97弱根分别传播，同一真腰y<11921J+.215Fc+.03241B，whole high/两mean/height保；不授finite/high逆。H索引压缩指向f77bfc8不可变全部历史，无义务删除。

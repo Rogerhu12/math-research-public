@@ -171,3 +171,5 @@ RULED/FLATRIMS/CAPINVERSE/SMOOTHFINITE/COLLISION完整scope见证明，尚无共
 主联合原CℱB/PH⁻¹次序、negative/ν/height/phase/normalizer/第四Robin/腰、qν−Z≤.005、H1/fullmean/residual0、γA0/H8193、tame/可求和迭代、B/C/Cmean/period/holonomy/单world/两regular caps及最终固定metric闭嵌入geometry必须同解完成。持续解实际未付接口，不能以局部族、无穷小、有限共值或阶段报告收尾。
 
 PRIMITIVE首次真全正signed径向积分与两pin校正已发；同一δ*、原mean、全频变化余项均保。必须实际检查A¹/A³及修后source，不授小球/收缩。
+
+WEIGHTEDDUAL真三块signed源接收已付：KH<2.89/KL<97.24/Kmean<5.261，J≤97.383F，原全腰y≤11921J+.215Fc+.03241B∂。保两means/whole high/负源/实际height返回，未授96联合逆。

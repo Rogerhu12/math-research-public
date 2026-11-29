@@ -153,3 +153,5 @@
 - [ASQ28完整实际接收](notes/2026-11-29-R150-ASQ28-complete-actual-reception-and-false-gate.md) — 46269908633/1三目标实收；whole right界约1.1994e259，below5.5=false，完整high未授。
 
 - [PRIMITIVE首次完整原函数与两pin校正](notes/2026-11-29-R150-first-true-positive-pinned-primitives.md) — 同δ*原源全signed矩和完整修后残差，实际入球待算。
+
+- [完整实际三块对偶与原物理腰接收](results/R150-finite-actual-weighted-three-block-dual-and-true-physical-waist.md) — 全4650新signed权，2.89/97.24/5.261，原腰raw系数<1.161e6。
