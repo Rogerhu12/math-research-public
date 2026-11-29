@@ -633,3 +633,11 @@ R295§34非FF后立即实际pull --rebase：公共已读6060f46a74d4dd856e21ce6e
 根逐式核全k奇偶Gauss相位、两个物理普通端的整格、固定全域分母及每个复嵌入的Gaussian长短分解；完整范数界未造出矛盾。原稿SHA 930b47ead2415dfa07db49c640daf04bdd9da2e4e89a4dd3d31c93d6f7ff36b1。同编号续登；raw非零、全k同首格及规范单槽都未冒作usual全Sha结论。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
 
 R1077§27非FF后立即实际pull --rebase：公共已读71095b8570023d0ed322dc6c5f5c39519e115c45（2026-11-29 05:29:53 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 05:34:57 UTC：R1078§16：原第四槽的完整Cartier转置与四条Hasse迹
+
+根逐式核raw原源、绝对Cartier和全辅助极、唯一O主部的RR障碍及真实Hasse四迹；所算回到同一v₄，不是新非零。原稿SHA 4b440e7dfa3c5bcfb85f8879e24fc7380eee21f165add8ef1f2e67dfe30ea1ab。同编号续登；raw非零、全k同首格及规范单槽都未冒作usual全Sha结论。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R1078 section 16非FF后立即实际pull --rebase：公共已读4e2fb01049c01a60289d9a26cfb06a3c3f9518bb（2026-11-29 05:35:19 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1078 section 16非FF后立即实际pull --rebase：公共已读5d7f51adc984eb9eafb24f6024d7084cba1fc9dd（2026-11-29 05:35:29 UTC），根/本题README diff为空；更新本次未发布提交并重推。

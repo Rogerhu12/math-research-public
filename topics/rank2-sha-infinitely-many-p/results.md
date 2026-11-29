@@ -395,3 +395,7 @@
 ### R1077§27：完整原生Gauss谱、双端整数与全域范数成本
 
 全层奇偶stationary phase保真实相位，双端原I^s给额外β^(k/2)整格；固定全域分母和每个复嵌入的C_D n^(3/4)界均付。所得全范数界仍不矛盾，非零有限谱不替代中央槽。 [同编号全文](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
+
+### R1078§16：原第四槽的完整Cartier转置与四条Hasse迹
+
+对共同raw负源作一次绝对Cartier，全部原T残数与辅助逆点均保，紧曲线读数落在唯一O极的四维主部；Riemann–Roch障碍和四条真Hasse迹都算完，精确返回同一v₄，尚无新的独立非零输入。 [同编号全文](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。

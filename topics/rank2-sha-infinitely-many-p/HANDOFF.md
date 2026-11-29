@@ -9,7 +9,7 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-e63-and-original-s.md)保至 R1067§154、R1073§46、R1076§17 及所有旧归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)。
 
-- 最新实际pull --rebase：公开05:29:53 UTC/main 71095b8570023d0ed322dc6c5f5c39519e115c45（2026-11-29），私库05:29:42 UTC/main 78167b22324cfbd5829016db78a3574b2d1293c4（2026-11-29）。
+- 最新实际pull --rebase：公开05:35:29 UTC/main 5d7f51adc984eb9eafb24f6024d7084cba1fc9dd（2026-11-29），私库05:34:57 UTC/main 44064b40830472699e687f6bc59c9d9c43be927a（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse，后续pull不加depth1。共享盘耗尽，公开Git及工作树缓存05:27:52迁至/dev/shm/rank2-public-cache-20261129-0527，原路径为worktree符号链接；私库Git缓存在/dev/shm/rank2-private-git-20261129-0501。迁移逐文件hash同、公开HEAD=origin且clean，全部结论已推、QUEUE不改。重启若缓存失效，删失效链接后从main重新部分克隆；根审稿仍在checkpoints。03:52重启后，重新部分克隆的3431/3选中文件与工作树逐字全同，再正常pull；无未推结论丢失。完整环境及此前研究状态保于 [逐字前态](notes/2026-11-29-handoff-before-full-translates.md)，恢复链见 [环境记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。本地只做文本/哈希/语法，勿手删packs；不入可重算输出。
 
@@ -39,8 +39,8 @@ R295续登记至§34。真实行列式一坐标给每层P_a(x/A,y/B)；所有辅
 
 ## 固定 E±89 的两条真实源
 
-R1078已登记至§15，见 [两符号原源](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。各两点手证rank≥2；h=89δ、f+=2h、f−=4h，原N3=Cauchy≠0、N5同一∞量。两条原usual全Selmer与1069平滑、两位I^s、N4逐12盘原角均付；raw负支的负号、2⁻¹[g₂]⁻¹及θ−=iθ+不得省。
-真实p²辅助整数、全部逆点及五列极主部完整；4/9使二阶Frobenius交叉极消。十二盘共用同一负源，固定三阶有理对偶给唯一Δ线性坐标，原第四门精确归单个4(p−1)系数，跨p非零未付。 原坏条件与完整非零量的比较仍未闭，主定理未完成。
+R1078已登记至§16，见 [两符号原源](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。各两点手证rank≥2；h=89δ、f+=2h、f−=4h，原N3=Cauchy≠0、N5同一∞量。两条原usual全Selmer与1069平滑、两位I^s、N4逐12盘原角均付；raw负支的负号、2⁻¹[g₂]⁻¹及θ−=iθ+不得省。
+对共同raw负源作一次绝对Cartier，全部原T残数与辅助逆点均保，紧曲线读数落在唯一O极的四维主部；Riemann–Roch障碍和四条真Hasse迹都算完，精确返回同一v₄，尚无新的独立非零输入。 原坏条件与完整非零量的比较仍未闭，主定理未完成。
 
 ## 其他未闭原路线和禁重开边界
 
