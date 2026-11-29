@@ -325,3 +325,9 @@
 - 完美Serre配对在节点Lagrange基给TA值，最高系数TA_N=−1与全部根倒幂和消去给hℓ精确逆。Saalschütz取真平衡的有理参数后才约化，全部因子避p；canonical插值保零节点和Frob。o1原证/root纸核端点、s0=N、有限乘积与原边值。
 - R1254真推819c151ba4710ae5f6af5235f5b2fbf7c776754b；实际pull d25260e5262bc31bd831489c9b32f771b6ac3ddc/2026-11-29 00:02:37UTC，两README差异为空。主目标OPEN。
 - 本push规则：本地真实pull至 275c76c8034a2915ad4a4e932c3decfe510a20ae（2026-11-29T00:03:21Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1256 原有向对偶Hilbert条件及Gaussian完整自动退化
+
+- root核Steinberg化简、p局部未分歧Kummer指数、两权真实first lift及各分歧位。R1116.26全文安全范围1≤r≤p−3已核；先用global Ψ平移身份再展开O(Tp²)，没有平移局部误差。完整i0与Fay/二同源刚化保全，Wilson因子72逐项成立。o2原证，纯纸面；R1252来源链接已纠正。
+- R1255真推8b004b715b8e450b0e377c4df32c7d16824cd56f，实际pull 275c76c8034a2915ad4a4e932c3decfe510a20ae/2026-11-29 00:03:21UTC，两README空diff。主目标OPEN。
+- 本push规则：本地真实pull至 33268d1796d102ef1a869541e292db92b4211018（2026-11-29T00:05:01Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原有向对偶Hilbert条件及Gaussian完整自动退化（已证明）**：[R1256](results/R1256-original-oriented-dual-cross-ratio-and-entangled-Hilbert-determinant.md)真有向交比W以ω^−3 εN运输，Tate逐行权和付全部非p位p倍估值。εN=sgnE[2]时局部Hilbert指数−4Tr(AB)与全部p位给真实交错行列式D=0；但原平移Appell核对称性保全部常数，实际两Gaussian包严格B_j=72(2δβ^(p+1)/Γ)^(p−8)A_j，所以该必要式在整个Gaussian族自动成立，不排任何节点。原全mask及其它SS分量继续。
+
 - **实际CM原函数首项及canonical短系数（已证明）**：[R1255](results/R1255-original-CM-primitive-leading-unit-and-Frobenius-trace.md)令P=r^(2N+2)Q²，实际hℓ=[Bℓ]HA满足hℓ^−1=P_(2N)，并由真balanced Saalschütz给Q0² h^0_(2N)(4/3)_N(1/2)_N/[(13/6)_N(−1/3)_N]单位。TA所有节点值及原canonical cross的完整短系数由此确定，零节点权与非零三轨道分别保；Φ_T(λ)^p仍在分子。原函数首项单位不能替指定Frob和非零。
 
 - **实际SS主部的可逆运输及准确块行列式（已证明）**：[R1254](results/R1254-original-invertible-SS-principal-transport-and-block-determinant.md)原QJ−S=ℒ(QR_S)、ℒh=(6B−2)h−3Brh′给指定N+1维正块同构，且c(QJ_S)=c(S)。真实P(S,T)=mΣJ_ST/(2rA′²)完美，行列式全单位；canonical输入却须Jcan_T=−12mγ² rem_BQ[(Q+3BQ′)Φ_T^p]，零节点重数1、其余3且Frob保留。原CM cross=−m hℓ c(QJcan_T)，未由整块完美冒推指定读数非零。

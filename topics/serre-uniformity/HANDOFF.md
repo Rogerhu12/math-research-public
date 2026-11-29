@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：275c76c8034a2915ad4a4e932c3decfe510a20ae**（2026-11-29T00:03:21Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：33268d1796d102ef1a869541e292db92b4211018**（2026-11-29T00:05:01Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 23:26UTC执行环境失联，候选blob保全，既有公开publisher真pull/rebase/push未改边界；23:37重建blob:none/depth256部分clone并恢复CLI。23:56UTC pull因workspace磁盘满失败，保全未推R1252 patch后仅搬本会话副本到/tmp并保持原路径；候选仍存workspace。所有回执沿log。数学程序仅公开Actions，本地只文本/git/metadata；root管main，代理candidate。新代理gpt-6.2-astra/ultra；每结论即推，非快进立即rebase重试。
 
@@ -33,6 +33,8 @@ R1245真实三商trace=(2^R+2^(1−R))原标签，Gaussian位置−Z，另两商
 R1250原交比r_jk权积U_jk与原M差准确2(Mj−Mk)=−κχ U_jk，完整cusp为p倍，实际raw三次单位给几何S3标准模单射；old拉回与普通norm看不到该模，ordinary selfcup不付新增方差消失。
 
 R1252实际三商在全部非p位保p倍估值，允许二挠域分歧；L在p未分歧时非平凡χ保p位。Std专化准确为FH/F相对Norm零Kummer类，H真实三次域；相对普通单位维数复域1/全实2、p半局部恒2。变动相对p类群、modp regulator及真实专化单射性不能删除。
+
+[R1256](results/R1256-original-oriented-dual-cross-ratio-and-entangled-Hilbert-determinant.md)真有向交比W以ω^−3 εN运输，Tate逐行权和付全部非p位p倍估值。εN=sgnE[2]时局部Hilbert指数−4Tr(AB)与全部p位给真实交错行列式D=0；但原平移Appell核对称性保全部常数，实际两Gaussian包严格B_j=72(2δβ^(p+1)/Γ)^(p−8)A_j，所以该必要式在整个Gaussian族自动成立，不排任何节点。原全mask及其它SS分量继续。
 
 ## O4：同一actual pure、完整MW与指定CM盘
 
