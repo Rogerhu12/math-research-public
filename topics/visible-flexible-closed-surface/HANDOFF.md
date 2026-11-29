@@ -26,9 +26,9 @@
 
 [R337](results/R337-exact-three-sector-disk-optimal-reach.md)给新三扇区**完整有边**平盘的准确同g等距族，强比例held/D>.20181656、δE/D>.10090828，最小reach准确233/1480>.15743243。1034深度格加独立1069156格对穷扫付所有点及外边法锥；真实非圆口已有[全相位真芽闭合](notes/2026-11-29-3f95-short-closed-plateau-join.md)：W040原双臂强比例保留，但新桥共同g和定量reach未付；不把独立盘比例冒闭面比例。
 
-**长尾旧固定问题。** a294e03c…同g从M42独立.001675007210降至M54/h2场a5f0b093…的.001330388028，sampledκ8.68813；仍未达容差。R319/321的中央和外核预算、旧1364叶证的准确对象及接口见[接手H](notes/2026-11-29-3f95-handoff-at-takeover.md)，新场不继承旧reach。
+旧长尾a294与M54、既有失败精度及未付几何见[接手H](notes/2026-11-29-3f95-handoff-at-takeover.md)，不重复或借证。当前主线为R327的实际有限连接与真桥。
 
-R327另取k=.617、η=1.035，中央reach≥.115；外核条件改2.197，得held/D>.20191、δE/D>.05039。其粗态e900245c…及h1/三剖面任务按原notes接续，不能与R321混g。新的自身6144有限collar按3072→6144真实全角精化到sampled3.60915e−10；[R334](results/R334-actual-finite-6144-collars-and-arms-full-reach.md)现对实际acd211…的全部3073角模/256径片付245760连续闭盒、真外边测地凸性，中央+双臂+双有限collar全时reach≥.115，自身support>.71792，未借精确PDE。全域metric仍另付。[R336](results/R336-closed-R327-raised-bridge-full-reach.md)现已对实际h24桥34ed75bd…、R329 M15整∞盘及准确口Hermite修正付**完整闭族**reach≥.115；362496闭盒未决0，母面径向法偏置证明排除全部非局部碰撞，接真实双臂后D≤3.830、held/D>.20191、含反射δE/D>.05039、diamH/D>.38108。**度量仍未达标。** 一次固定全局接芽g*，h12→h24→三个局部层同全圆网格峰.00316478→.00125025→.00074788→.00055884→.00047065；[R338](results/R338-actual-refined-c22f-closed-full-reach.md)另对实际c22f位置付692114成功闭叶盒、全相位reach≥.115和同强比例，未继承h24证。继续同g实位置精化；h24对称材料坐标步存在子午线长度下界诊断，不局限于此。
+R327另取k=.617、η=1.035，中央reach≥.115；外核条件改2.197，得held/D>.20191、δE/D>.05039。其粗态e900245c…及h1/三剖面任务按原notes接续，不能与R321混g。新的自身6144有限collar按3072→6144真实全角精化到sampled3.60915e−10；[R334](results/R334-actual-finite-6144-collars-and-arms-full-reach.md)现对实际acd211…的全部3073角模/256径片付245760连续闭盒、真外边测地凸性，中央+双臂+双有限collar全时reach≥.115，自身support>.71792，未借精确PDE。[R339](results/R339-actual-finite-collar-full-continuous-Gram.md)现已对这同一实际场全256×16384闭盒付连续Gram<1.030e−7，含全圆/全相位，源10c63669…；整桥度量仍未达标。[R336](results/R336-closed-R327-raised-bridge-full-reach.md)现已对实际h24桥34ed75bd…、R329 M15整∞盘及准确口Hermite修正付**完整闭族**reach≥.115；362496闭盒未决0，母面径向法偏置证明排除全部非局部碰撞，接真实双臂后D≤3.830、held/D>.20191、含反射δE/D>.05039、diamH/D>.38108。**度量仍未达标。** 一次固定全局接芽g*，h12→h24→三个局部层同全圆网格峰.00316478→.00125025→.00074788→.00055884→.00047065；[R338](results/R338-actual-refined-c22f-closed-full-reach.md)另对实际c22f位置付692114成功闭叶盒、全相位reach≥.115和同强比例，未继承h24证。继续同g实位置精化；h24对称材料坐标步存在子午线长度下界诊断，不局限于此。
 
 ## 不重做与下一步
 
@@ -48,4 +48,4 @@ root协调共享文件；r262_recovery、short_tail_extension、strong_geometry_
 
 
 
-<!-- 3f95-pulls --> 最新实际pull/rebase 2026-11-29 12:29:02 UTC；公开已读 b3d704078039c9e296ae76714f4bc9eb40d0b548；私已读 5f8c42b46764ecf1373acfd361b272fb523bb660。两个根和题README差异为空。
+<!-- 3f95-pulls --> 最新实际pull/rebase 2026-11-29 12:35:30 UTC；公开已读 e4db4e2bc22cfb918fa47a71b8c246b8decb38f3；私已读 c5f08cfa9292622a6a9dde6953529c25308993bb。两个根和题README差异为空。
