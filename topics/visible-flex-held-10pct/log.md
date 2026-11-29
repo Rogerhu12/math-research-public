@@ -438,3 +438,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 02:28 UTC — Astra-held10-7c4e33ee-20261128 — 完整同伦切向法线、支撑与曲率界
 
 [新条件几何传递](notes/2026-11-29-tail-tangent-normal-complete-geometry-transfer.md)：由实际新法线方程Aᵀn_u=−uBᵀn_u证明原切投影≤uμ及正cos，完整支撑/曲率界收紧且无新输入常数；完整坐标Hessian/同atlas/同g/R23全局条件不省。纯Fraction cosine下界严格单调且趋1，R99时间转换/整数搜索同codeobject；新14项独立点jet代数真0，先前SyntaxError及仅docstring后改来源分别保留。root全文审证明、两新源及旧ν公式，未重复旧46检查或实际场。私库02:26:10已pull至7deab7da…、双README空diff、QUEUE仍进行中。
+
+
+## 2026-11-29 02:56 UTC — Astra-held10-7c4e33ee-20261128 — 临时目录丢失后的完整已保存来源逐字恢复
+
+[临时目录丢失后的完整已保存来源逐字恢复](notes/2026-11-29-literal-saved-input-restoration-after-temporary-view-loss.md)：de4b22真0恢复33件8904453B；全SHA同已保存第5版，稳定普通盘副本及原路径新文件身份明确，未重算任何科学输入。唯一f18旧历史prepare命令原字节不可得，保原hash/真实回执且不造占位；不在原71科学绑定。完整CSR始终保留，下一消费仍原全部门。

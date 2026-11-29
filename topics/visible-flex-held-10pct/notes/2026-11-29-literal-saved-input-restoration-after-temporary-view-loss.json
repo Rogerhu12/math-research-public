@@ -1,0 +1,28 @@
+{
+  "kind": "observed_exact_saved_input_restoration_after_temporary_view_loss",
+  "completed_utc": "2026-11-29T02:46:30.418123+00:00",
+  "actual_tool_chunk": "de4b22",
+  "actual_returncode": 0,
+  "restored_file_count": 33,
+  "restored_bytes": 8904453,
+  "full_external_restoration_receipt": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/literal-source-restoration-20261129-a/restoration.json",
+    "sha256": "0972ca55f39ab547ffe870570401dc89628322d60e76ee92a3d3619c0cb18bc2",
+    "bytes": 36743
+  },
+  "source_index_actual_version": 5,
+  "source_index_sha256": "8c7120625548a81e5d939c00fbb412690dc4b5d778ca1746da04c94e2ae2cebf",
+  "historical_paths_restored_with_new_ordinary_file_identity": true,
+  "source_bytes_exact_not_reconstructed": true,
+  "original_630231040_byte_CSR_recreated_or_recomputed": false,
+  "new_mathematical_evaluation_performed": false,
+  "historical_unavailable_prepare_command": {
+    "path": "/tmp/held10-design-7c4e33ee17de-20261128/M40-f953-ext4-entry-prepare-command-20261129.json",
+    "sha256": "f18b96a529e97bee7a73ab225b08b8e4607b83c6754d62a4d063cd44e661d565",
+    "bytes": 4423,
+    "actual_original_bytes_available": false,
+    "belongs_to_original_71_scientific_source_bindings": false,
+    "placeholder_created": false
+  },
+  "mathematical_or_BVP_acceptance_inferred": false
+}

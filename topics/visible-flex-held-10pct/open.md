@@ -6,6 +6,8 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[临时目录丢失后的完整已保存来源逐字恢复](notes/2026-11-29-literal-saved-input-restoration-after-temporary-view-loss.md)：de4b22真0恢复33件8904453B；全SHA同已保存第5版，稳定普通盘副本及原路径新文件身份明确，未重算任何科学输入。唯一f18旧历史prepare命令原字节不可得，保原hash/真实回执且不造占位；不在原71科学绑定。完整CSR始终保留，下一消费仍原全部门。
+
 [本次43完整原件的真实保存](notes/2026-11-29-ordinary-binary-FP-durable-recovery.md)：43完整原件892827B及manifest共44create全真成功，原索引expected4→实际5；旧106映射逐字段同，总149件42993781B，所有新原件/上传副本SHA再核同。含真正M40捕获/规则位同、完整条件FP与两旧R102系数报告、真取消/copy/退休/72886起终/phase/run、实际DN bootstrap；代码/compiled binary/巨大CSR不重上传，未付RN/libm/数值接受不由保存补齐。
 
 [原完整材料反演成功残差的条件有理界](notes/2026-11-29-analytic-conditional-elementary-core-forward-error.md)：两原R102全24/32系数以精确RN模型及最终成功残差推角界C0+Cs εsin，U3给1.23712053653e−12+.0699234781658 εsin及1.68365222408e−12+.128954724593 εsin；未证明/假赋libm或当前RN合同。报告11afbe6b真完整落盘，原工具退出码未保留故明确null。给全affine/dot/cumsum/center残差API，未用未捕获数组冒实际计算。root全文审源与推导。
@@ -18,7 +20,7 @@
 
 [完整CSR迁移与旧临时副本真实退休](notes/2026-11-29-design-r87-M40-complete-CSR-ext4-relocation-observed.md)：41928真取消join4无数值child；62012于01:53:58.955452真join0，完整630231040B全SHA及三有效数组SHA核同。92950 metadata真0，69695于02:01:52.851494仅退休原tmpfs bin；全新副本、旧candidate/layout/owner/科学状态保留。root与tail均完整读两helper及其真实join/身份链；没有矩阵算术或接受晋级。
 
-**最新实际输入**：[72886真实首J前终态](notes/2026-11-29-design-r87-M40-relocated-ext4-before-J-terminal.md) child−9/owned0、原因未知，原初域与首完整RHS真返但未preJ/复用CSR/QR。当前无活数值；全1537节点f953/9cfe和已迁普通ext4完整CSR保留，最高accepted仍λ=.128。design正准备严格同对象/全输入身份的一次完整RHS memo，后继所有原门保留。旧41928取消join4、62012完整copy真0及旧tmpfs单bin退休均真实完成；各历史状态不可再当活owner。
+**最新实际输入**：唯一30122于02:47:45真实恢复同完整1537点，原initial已真返、一次严格同状态RHS真命中、首完整186017维CSR三SHA验证及QR方向已真返。已有2个Newton步，但首mesh RMS9.69e−7尚未达原2e−7，需加42点，继续原全门；最高整BVP接受仍λ=.128。旧37609终态未知但准确nonce取消请求已持久写入；旧a/b不再作为候补。
 
 [完整积分后继来源准备](notes/2026-11-28-design-r87-complete-integral-followup-prepared.md)两新源实际compile/help0：485e只观察原initial现有调用，不添求值；ef4906在原b231/lifetime/full-J首次core前接eef64，原RHS/J批8与全变量/门保持。该记录当时39379为唯一等待器，未spawn不冒升模成功；现真实全lift已由后继完成，39379撤销见最新状态。
 
