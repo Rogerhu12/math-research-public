@@ -83,9 +83,13 @@ def install(port,data,report,cache,parent_cache=None,parent_report=None):
 
 def cap_budget(file,early):
     box=json.loads(file.read_text())
-    if (box["schema"]!="actual-R349-complete-lower-placement-and-later-cut-box-v1"
-       or box["earlier_source_receipt"]!=arc.hashfile(early)
-       or box["certificate_sha"]!=arc.hashfile(HERE/"3f95_short_r349_lower_placements.cjs")
+    checkers={"actual-R349-complete-lower-placement-and-later-cut-box-v1":
+              "3f95_short_r349_lower_placements.cjs",
+              "actual-R349-local-shape-offset-scaled-placement-v1":
+              "3f95_short_r349_scaled_placements.py"}
+    checker=checkers.get(box["schema"])
+    if (checker is None or box["earlier_source_receipt"]!=arc.hashfile(early)
+       or box["certificate_sha"]!=arc.hashfile(HERE/checker)
        or not box["actual_r349_r354_retained"] or box["cut_interval"][0]!=1.25):
         raise ValueError("A complete upstream receiving-cap certificate is required")
     meta=json.loads(api.native.META.read_text())
@@ -177,7 +181,7 @@ def main():
         warm_field_packet=sha(choices[0]),warm_target=target,warm_coeff=design.arrsha(x),
         complete_cap_certificate=sha(args.cap_box),range_from_subset=capbox["cut_by_restriction"],true_native_end_interval=capbox["true_prefix_end_enclosure"],
         common_from=begin,angles=list(map(int,(len(t),len(u)))),registration=rot,
-        source_sha=sha(__file__),cut_derivative=sha(HERE/"3f95_short_r349_native_cut_derivative.py"),
+        source_sha=sha(Path(__file__)),cut_derivative=sha(HERE/"3f95_short_r349_native_cut_derivative.py"),
         tests=checks,checks=checks_summary,cases=costs)
     with args.out.open("xb") as fp:fp.write(proj.canonical(report)+b"\n")
     proj.emit("genuine_common_receiver_screen",source=report["source_sha"],receipt=sha(args.out),
