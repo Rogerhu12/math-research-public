@@ -77,3 +77,6 @@
 
 
 **R1080 单位 $q$ 面条件桥已证明**：保留 $\operatorname{aug}_q Z_{qS}=Z_S^0$ 的真实无乘子面；原坏只迫双导数的 $c$ 奇部为零，末层用 $A+cA$ 及实际余边界下降。先在原 $T/p^2$ 取局部式，再只在 $V$ 共轭搬运，仍得真实 $y\ne0\Rightarrow\Sha[p^\infty]=0$。 [完整证明](results/R1080-unit-q-face-and-final-even-descent.md)。
+
+
+**R1082 全射线头与指定好素数读数已证明**：完整单射线 k[C] 头的权二比较、原 Steinberg 首腿和不除 |G| 的全 p 框已证明；归一 Poincaré 交点公式保原两 q 轴、389 退化及 π₂。完整有符号和非零仍未证明。 [完整证明](results/R1082-good-prime-full-ray-heads-and-poincare-divisor.md)。
