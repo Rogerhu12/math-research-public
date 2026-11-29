@@ -47,5 +47,5 @@ R861固定首弧真实混合系数变号排精确同g、不排1e−6；实际Z=C
 <!--run84-wide-periodic-lip-reach-->84 [实测](notes/run84-wide-periodic-lip-reach-46221177238-1.json) 双README真pull 0d0d8b8559f2d4c540a1bd08aea6537e7aac380b
 <!--run83-global-positive-density-lips-->83 [实测](notes/run83-global-positive-density-lips-46220041059-1.json) 双README真pull 7005e55fbb71694beb77ac5ef86704fcbb17d20f
 <!--run85-fixed-trace-signed-flow-->85 [实测](notes/run85-fixed-trace-signed-flow-46222072957-1.json) 双README真pull afb9d55623e3e4c827257f9b3307cd601cfdb130
-<!--run82-entire-periodic-temporal-lips-->82 [实测](notes/run82-entire-periodic-temporal-lips-46219235403-1.json) 双README真pull dc449d9705a69afaa47207d22332647a430e5e37
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 428be6f46e25f2effaab6dfab3e73af239386370
+<!--run82-entire-periodic-temporal-lips-->82 [实测](notes/run82-entire-periodic-temporal-lips-46219235403-1.json) 双README真pull 643b2fec410d14b1c5907fceb5f0c9f6b7366d96
