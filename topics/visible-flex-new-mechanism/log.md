@@ -530,3 +530,7 @@ R813：沿 R812 同一保双核材料流，用真实 b=10.5 基帽和 s∈(18.12
 ## 2026-11-29 01:56:57 UTC｜R782 original three levels naturally terminal and still fail
 
 R782[原三层自然终态](notes/2026-11-29-r782-natural-terminal-full-schedule-not-qualified.md)已登记：13接受/12J/13谱/2637列，原累计4707.809421741001秒；最终独立交叉metric=.4834715401599633、曲率44.232100657961595，整壳与连续门false。原账1856 kept/543 retired及所有祖费保全；从paid12完整QR根接完，无旧J重做，原排程终态不再跑。
+
+## 2026-11-29 01:58:41 UTC｜R796 natural paid16 original Cartesian source and honest failed metric
+
+R796[原16步检查点](notes/2026-11-29-r796-natural-paid16-and-complete-cartesian-source.md)自然全job结束；原33151317187B档/52762成员与四native文书、105510原账行全部绑定。三格metric为112.2058/111.3614/77.2371，未fit；空保留相位不算合格。原1623q19d334ad…及未付完整QR合并保留；真实provider现已填，R805请求仍待本提交后最后发表。
