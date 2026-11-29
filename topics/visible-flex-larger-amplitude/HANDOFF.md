@@ -37,8 +37,8 @@ root于2026-11-29 07:47:36 UTC实际git pull --rebase至`af5a4ba51c8536fc5b82730
 <!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull 0b0419df0a9d286957d179aa96e98951c336cd96
 <!--run105-finite-polynomial-core-torus-->105 [实测](notes/run105-finite-polynomial-core-torus-46235375156-1.json) 双README真pull bd361e689642dad69fa20fb1843cda864bf9a7cc
 <!--run100-screened-physical-two-rim-tori-->100 [实测](notes/run100-screened-physical-two-rim-tori-46234388745-1.json) 双README真pull 7edd7b70926faf43c26b8a20b46daea4d45f2e00
-<!--run102-physical-cartesian-response-tori-->102 [实测](notes/run102-physical-cartesian-response-tori-46237795502-1.json) 双README真pull 0caadb0b747faf203fa1ecf679142bf725752ae9
 <!--run104-real-marked-area-and-shear-->104 [实测](notes/run104-real-marked-area-and-shear-46239025509-1.json) 双README真pull f9ef6705fab62701153d439b2c02e415663ac0bc
 <!--run91-positive-packet-periodic-cauchy-->91 [实测](notes/run91-positive-packet-periodic-cauchy-46226665358-1.json) 双README真pull 44daffbe89f05eb9397074200e74358644c0a634
 <!--run94-central-cylinder-free-disks-and-shoulders-->94 [实测](notes/run94-central-cylinder-free-disks-and-shoulders-46230662285-1.json) 双README真pull 417844b961e35288e8216909d80607621293d04c
 <!--run107-calibrated-physical-rolling-->107 [实测](notes/run107-calibrated-physical-rolling-46239630510-1.json) 双README真pull e4888eb19fce01125582b7b37ea1078d7e3c7423
+<!--run102-physical-cartesian-response-tori-->102 [实测](notes/run102-physical-cartesian-response-tori-46237795502-1.json) 双README真pull 698c877ffa66b20753e3ad99a8e7f7b8924388e0
