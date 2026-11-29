@@ -53,3 +53,7 @@ R1078§§29–30已付全Miller Gauss号、物理双Cartan角及惰性p的BSS整
 ### R295§52：原同时角的两平方比较、整权差与二盘六位读数
 
 原Ξc及负点T_{−cQʳ}的全局部标记保全；以秩零伴随给不除零的两平方恒等。全Hecke范数构成真正整权差，固定两盘读出全部21个精度六系数；固定Kronecker系数高度给密度一素上的多角低权单位，仍未排原坏高整除。 [同编号全文](results/R295-original-s-negative-rays-and-integral-sphere-readers.md)。
+
+### R295§53：真实循环同源球面的全Witt整坐标与原周期精确尺度
+
+真实各pⁿ循环核范数含[p]回程微分成本，规范后给全深Frobenius同余；原Fourier标签的Witt坐标整性、实际邻点值及所有λr完整保留。低权参考单位时精确求出每层周期尺度，原坏迫全部r,c的同一二盘高整除，目标上界仍缺。 [同编号全文](results/R295-original-s-negative-rays-and-integral-sphere-readers.md)。

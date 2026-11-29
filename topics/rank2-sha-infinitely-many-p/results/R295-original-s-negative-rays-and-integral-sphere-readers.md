@@ -243,3 +243,121 @@ The genuine original CST square for each of the foregoing fixed families express
 For $p\in[X,2X]$ in the fixed prime progression and $c\le Y=o(X)$ in the fixed weight progression, the number of exceptional pairs is $O(Y^2\log(Y+2)/\log X)$: sum the preceding log norms and charge at least $\log X$ per rational prime. There are $\asymp XY/\log X$ eligible pairs by the prime number theorem in the fixed progression. For $Y=X/(\log X)^{1+\epsilon}$, $\epsilon>0$ fixed, the exceptional proportion tends to zero. Markov's inequality shows that on a subset of relative density one of those primes, a proportion tending to one of the eligible $c$'s have all these unit readings. In particular at each such prime one gets $\gg p/(\log p)^{1+\epsilon}$ distinct original angular exponents for which the low companion factor can be removed and both references have the indicated units. If all $c\le Y$ are required to succeed simultaneously, $Y=\sqrt X/\log X$ suffices by the union bound. These lower bounds do not say that arbitrary Teichmüller conjugation preserves a valuation; each arithmetic weight and its toric testing character were changed together.
 
 Primary sources: Bannai–Kobayashi, “Algebraic theta functions and $p$-adic interpolation of Eisenstein–Kronecker numbers”, Duke Math. J. 153 (2010), Theorem 1.17, https://arxiv.org/pdf/math/0610163 . Cai–Shu–Tian, Algebra & Number Theory 8 (2014), (2-1) and Theorems 1.8–1.9, https://msp.org/ant/2014/8-10/ant-v8-n10-p05-p.pdf . Kato, Astérisque 295 (2004), §15.8 and (15.16.1), https://archive.numdam.org/item/AST_2004__295__117_0.pdf . Burungale–Kobayashi–Ota, JIMJ 23 (2024), §3.3.1 and Corollary 4.11(i), https://doi.org/10.1017/S147474802300021X . The physical Gaussian transforms, the full $B_p$, the adapted trace and the original full-Sha implication are those of R295 and R303.
+
+## 53. 真实循环同源球面的全Witt整坐标与原周期精确尺度
+
+**状态：本节所列恒等、整性及比较已证明；原指定读数的独立非零或目标估值上界仍未证明。**
+
+Fix the good inert $p,Q=p^2,d=p+1,H=E_{p-1}$, and the real fine marked $A$-disk and its $d$ marked neighbours as in the preceding notes. Write $u$ for the Fourier parameter. All forms used in the norms in the first part have level one. The individual toric theta forms later have their original fixed tame level and normalization.
+
+### 53.1. Cyclic norms and a Frobenius congruence with its full precision
+
+For a classical level-one form $F$ of weight $h$ with Fourier constant 1 set
+$$
+ T_n(F)(E,\omega)=
+   \prod_{\substack{D\subset E[p^n]\\D\ \mathrm{cyclic},\ |D|=p^n}}
+       F(E/D,(\varphi_D^*)^{-1}\omega),\qquad
+ S_n(F)=T_n(F)/T_n(F)(\infty),\quad S_0(F)=F .
+$$
+We use the characteristic-zero cyclic correspondence for this product. For a Tate quotient whose kernel has multiplicative part $p^a$, the pullback of the standard multiplicative differential has multiplier $p^a$. Put $b=n-a$. Its remaining branches give the usual Fourier parameters $\zeta_{p^b}^{\,t}u^{p^{a-b}}$; require $p\nmid t$ when both $a,b>0$, and keep all $t\bmod p^b$ for $a=0$, with the single branch for $b=0$. This lists all cyclic subgroups, of total number $p^{n-1}d$. In particular
+$$
+ T_n(F)(\infty)=p^{h e_n},\qquad
+ e_n=n+\sum_{a=1}^{n-1}a(p^{n-a}-p^{n-a-1})
+        =1+p+\cdots+p^{n-1}.
+$$
+Dividing by this constant divides each Fourier factor by its own differential multiplier $p^{ah}$. The remaining finite product of integral Fourier series has integral coefficients, integral powers of $u$ and constant 1, by Galois symmetry and full periodicity. The generic product is a genuine holomorphic modular form: the quotients and complete set of kernels are algebraic, and regularity at the cusp follows from these expansions. The integral $q$-expansion principle gives the stated good-prime integral models. Let $N=S_1$, so $B_1=N(H)$ is the original full Hecke norm, with its factor $p^{-(p-1)}$.
+
+For $n=1$ put $m_n=d$; for $n\ge2$ put $m_n=p$. When composing one isogeny with a nonbacktracking length-$n$ path, every length-$(n+1)$ endpoint occurs once and every length-$(n-1)$ endpoint occurs $m_n$ times. In the latter case the actual composition includes multiplication by $p$. Hence it transports the differential from the shorter endpoint by an additional $p^{-1}$, giving an extra $p^h$ per such path. Before normalization the product formula is
+$$
+ T_1(T_n(F))
+ =p^{h\,m_n\,|\mathrm{Sph}_{n-1}|}\,
+       T_{n+1}(F)\,T_{n-1}(F)^{m_n}
+$$
+where $|\mathrm{Sph}_0|=1$. There is no tame diamond since $F$ has level one. Dividing each side by its actual just-computed Fourier constant gives the exact identity
+$$
+                         N(S_n(F))=S_{n+1}(F)S_{n-1}(F)^{m_n}.
+\tag{A}
+$$
+Multiplication of normalized forms is compatible with $N$. In particular $N^3H=S_3(H)B_1^{\,2p+1}$, including all central differential factors through the normalization.
+
+Define
+$$
+                   B_r=\prod_{j=1}^r S_{2j-1}(H),\qquad B_0=1 .
+$$
+Their weight is $Q^r-1$, since $S_{2j-1}(H)$ has weight $(Q-1)Q^{j-1}$. In particular $B_2=N^2(B_1)/B_1^{2p}=B_1S_3(H)$ is holomorphic of weight $Q^2-1$. Each $B_r$, $r\ge1$, vanishes at every actual $Q_C$ since $B_1$ does. Its coefficients have no new denominators at $p$.
+
+On Fourier series let $Vf(u)=f(u^p)$ and $Uf(u)=\sum_n f_{pn}u^n$, so $UV=1$. The actual Tate product for any normalized form gives $\log N(F)=(V+pU)\log F$. The normalized logarithms here converge as formal series, and $\log H\in p\mathbf Z_p[[u]]$ because $H(u)\equiv1\bmod p$ and its constant is 1. Put $M=V+pU$. From (A), the operator taking $\log H$ to $\log S_n(H)$ satisfies the spherical recursion $S_2=M^2-(p+1)$, $S_{n+1}=MS_n-pS_{n-1}$ for $n\ge2$. For the sum $S_n+S_{n-2}+\cdots$ of these log operators the recursion starts with $1,M,M^2-p$ and continues with the same Hecke recursion. Since $UV=1$, induction gives $\sum_{i=0}^n p^i V^{n-i}U^i$ for it. Hence
+$$
+   \log B_r=\sum_{i=0}^{2r-1}p^i V^{2r-1-i}U^i\log H .
+$$
+Subtract $V^2\log B_{r-1}$. For $r\ge2$ the only survivors have $i=2r-2,2r-1$. Exponentiation yields
+$$
+       B_r(u)\equiv B_{r-1}(u^Q)\pmod {p^{2r-1}}\quad(r\ge2),
+       \qquad B_1(u)\equiv1\bmod p.                       \tag{B}
+$$
+At a cusp of any of the fine tame covers the level-one substitution has the form $u\mapsto\epsilon t^w$, up to the compatible choice of Tate parameter. The Frobenius lift on the new expansion applies $\sigma_p^2$ to the prime-to-$p$ coefficients and sends $t\mapsto t^Q$, so it sends $\epsilon t^w$ to $\epsilon^Q t^{wQ}$. Thus the same precision holds on every such chart, without assuming the marker is itself fixed by Frobenius.
+
+### 53.2. Integral polynomial coordinates and their exact value on the neighbours
+
+For a homogeneous symbol $X$ of weight one form recursively
+$$
+ W_0(X)=X,\qquad
+ p^r W_r(X)=XB_r-\sum_{j=0}^{r-1}p^j W_j(X)^{Q^{r-j}}\quad(r\ge1).
+                                                               \tag{C}
+$$
+The resulting polynomial has coefficients in the ring of rational modular forms on the generic fibre, with possible powers of $p$ downstairs; every term has homogeneous weight $Q^r$. The integrality being asserted is after substituting a physical Fourier lattice label $X=x/\sqrt{b_0}$ or its conjugate, with fixed positive rational determinant $b_0$ prime to $p$. These labels belong to order unramified at $p$ of residue degree at most two at the chosen place, apart from the fixed prime-to-$p$ lattice denominator. In particular they are fixed by $\sigma_p^2$.
+
+To see the asserted integrality, write $Y_r=XB_r$, $\phi(f)(u)=\sigma_p^2(f)(u^Q)$ in the chosen tame expansion, and $Y_0=X$. From (B), $Y_r\equiv\phi(Y_{r-1})\bmod p^r$. Suppose $W_i(X)$ has integral Fourier coefficients for all $i<r$; then $\phi(W_i)\equiv W_i^Q\bmod p$. Raising this congruence to the power $Q^{r-1-i}$ gives divisibility by $p^{1+2(r-1-i)}$, by successive binomial expansion (an exponent zero here means that one starts with the first-power congruence). Multiplication by $p^i$ consequently gives at least $p^r$. Apply $\phi$ to the defining ghost equality in degree $r-1$, including the term with index $r-1$, and substitute these congruences. What remains is exactly the numerator in (C) modulo $p^r$. This proves the induction. It uses the full congruence of the modular sphere norms, not an integrality assumption on a formal Frobenius quotient at a supersingular point.
+
+If $v_p(X)=s\ge0$, the same formula and induction show
+$$
+ v_p(W_r(X))\ge\max(s-r,0),\qquad
+          W_r(p^r y)\equiv y\bmod p .
+\tag{D}
+$$
+For $s\ge r$ use $v_p(p^jW_j^{Q^{r-j}})\ge j+(s-j)Q^{r-j}\ge s+1$ for $j<r$. This also gives the stated reduction since $B_r\equiv1\bmod p$. For smaller $s$, integrality was just proved.
+
+On every physical $Q_C$ all $B_i$ with $i\ge1$ are zero as genuine global sections. Homogeneously specializing (C) gives $W_r(X)=\lambda_r X^{Q^r}$ in that fibre, where
+$$
+ \lambda_0=1,\qquad
+ \lambda_r=-p^{-r}\sum_{j=0}^{r-1}p^j\lambda_j^{Q^{r-j}},\qquad
+ v_p(\lambda_r)=-\frac{Q^r-1}{Q-1}.                       \tag{E}
+$$
+Indeed the summand at $j$ has valuation $j-(Q^r-Q^{r-j})/(Q-1)$ by induction. Its difference in passing from $j$ to $j+1$ is $1-Q^{r-j-1}<0$ whenever $j<r-1$. Thus the last summand alone has minimum valuation. The entire rational $\lambda_r$, not just its valuation, is retained in the toric normalization.
+
+For comparison one may use a slightly different integral polynomial in the second step with no rational unit ambiguity at a neighbour: $Z_1=(X^Q-B_1X)/p$, $C=(B_2-B_1^{Q+1})/p$, and $Z_2=(Z_1^Q-B_1^Q Z_1+CX)/p$. Here $C$ is integral modular of weight $Q^2-1$, and $C(Q_C)=0$. If $b=(B_1(u)-1)/p$, (B) shows $C\bmod p=b^Q-b$. Since $Z_1\bmod p=(X^Q-X)/p-Xb$ and the first term belongs modulo $p$ to $\mathbf F_Q$, $Z_2$ is integral after each lattice substitution. At the neighbours $Z_2=X^{Q^2}/p^{Q+1}$. Formulas (C)–(E) give one consistent choice at all depths.
+
+### 53.3. Actual modular forms and the depth of the physical finite reader
+
+Keep the full fixed tame Weil transform of the preceding finite-difference proof. For the original plus projected model write its Fourier expression as $\sum\Phi(x)X^m u^{Nx/b_0}$, allowing a fixed finite sum and reading $X$ in its actual orientation. For $c\equiv1\bmod24,\ c\ge25$, apply its linear theta construction to
+$$
+ {\cal F}_{j,r,c}(u)=p^r\sum_{x\ne0}\Phi(x)X^{-1}W_r(X)^c u^{Nx/b_0}.
+                                                               \tag{F}
+$$
+This is an honest weight-$cQ^r$ modular form on the fixed tame cover, not merely a formal series: expand the polynomial (C); all powers of $X$ occurring in $W_r$ are $1\bmod Q-1$ and positive. Thus every needed harmonic monomial after dividing by $X$ has positive degree congruent to $c-1\bmod Q-1$, hence a multiple of 24 as required for the fixed projected theta family. Its coefficient is a modular form of exactly the complementary weight, with at worst a $p$-power rational denominator before taking the sum. Apply (D) coefficientwise: for $s=v_p(X)<r$ the prefactor has valuation at least $r-s$, and for $s>r$ the entire summand has valuation at least $(c-1)(s-r)$. The $s=r$ terms are integral. The omitted origin has zero contribution in the polynomial theta expression. The $q$-expansion principle then proves integrality. The full original phase under $x=p^r y$ is $\kappa(p)^r\sigma_p^{2r}\Phi(y)$, by iterating the checked tame finite Weil generators and keeping the good $p$-component integral. Thus the surviving layer of (D) gives, in the same weight,
+$$
+       {\cal F}_{j,r,c}\equiv \kappa(p)^r(h^{j,+}_{c-1})^{Q^r}\pmod p .
+\tag{G}
+$$
+There is no residual marker or coefficient conjugation in this identity; $\sigma_p^{2r}$ is the $Q^r$-power on the residue coefficients. On each original physical neighbour one has the exact characteristic-zero equality
+$$
+         {\cal F}_{j,r,c}(Q_C)=p^r\lambda_r^c h^{j,+}_{cQ^r-1}(Q_C).
+\tag{H}
+$$
+In particular use in the negative-ray proof its single Néron frame $E'$, parameter $x$, and $w$ with $x(Q_C)=\xi_C w=\varphi_C^*E'(Q_C)/\omega_*$. All the following are genuine radial averages:
+$$
+  \widehat P_{j,r,c}=\frac{p^r\lambda_r^c}{d\,w^{cQ^r}}P_{j,cQ^r}
+     =\frac1d\sum_C({\cal F}_{j,r,c}/E'^{\,cQ^r})(Q_C).
+$$
+When the fixed lower-weight reference is a unit at $A$, (G) implies $\widehat P_{1,r,c}$ is a unit for every $r\ge1$ at this same prime. The resulting absolute valuation of $P_{1,cQ^r}/(d w^{cQ^r})$ is exactly $c(Q^r-1)/(Q-1)-r$. This includes the full cancellation of a growing $p$-denominator, beyond existence of nonzero in a local line.
+
+For the auxiliary lower angular sum $\widehat Q_{\ell,c}=Q_{\ell,c}/(d w^c)$ use the second disk and the original normalized test $h'_{\ell,c-1}$. If $J_p'(0)=0$, the un-divided two-square equality from the previous note now imposes simultaneously
+$$
+    v_p(\widehat P_{17,r,c}\widehat Q_{1,c})\ge
+                      2(1+2r+v_p(c))
+              \qquad(c\equiv1\bmod24,\ c\ge25,\ r\ge1).
+\tag{I}
+$$
+For a prescribed precision $M$ the actual test uses the coefficients on the two disks with $(u,v)\ge0,\ u+v<M$ at indices $(du,dv)$ in the physical frames $E'^{\,cQ^r}\boxtimes E'^{\,c}$, with factor $(w^d)^{u+v}$. Formula (I) is a consequence of the original central order combined with all the integral spherical Witt constructions. No extra divisibility or an upper bound at the target is claimed. In particular (G) alone cannot decide the first positive coefficient on that axis, since $h^{17,+}_{c-1}(A)=0$ already in characteristic zero.
+
+The geometric inputs for these integral computations are the full Tate isogeny norm and the actual fine marked neighbours, the strict physical Hodge frame, and the finite Weil transforms proved in the preceding R295 notes. The conversion of the measured order to usual full Sha is R303; the needed two-square and Kato comparisons and the precise arithmetic $\xi^{-c}$ are in the multiple-angle note.
