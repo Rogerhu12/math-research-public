@@ -482,3 +482,9 @@
 - 修改课题外 `.github/workflows/serre-original-class-three-trace-check.yml`：为本课题一次新的完整有界证明核验提供只读、稀疏、固定提交与摘要的手动入口；输出仅Actions日志，不保存可重算数据。
 - 上一条R1281已真实推送 0a536069bdc25ec642184d3576e38e9e3f582e38；此前真实pull 2c8275addc5a847eddb8b220030788fd341c583d（2026-11-29T01:13:25Z）、5a8bee88cc9b2ac1e84bd8032773e37d100aa8c3（01:13:35Z）、a720c445dbd6c9f78f4d45d3f30f766a91043870（01:13:48Z），两README差异均为空，非快进均立即rebase重推成功。
 - 本push规则：本地真实pull至 c89cd56915b48cb340a6692af199048623951016（2026-11-29T01:15:58Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1284 原 Fourier–Padé 共同零阶与不同极点下界
+
+- 根亲读R1137(T47–49、T51–52)的完整代数F而非不安全无限超几何约化；逐式核contact首项2r(3r+1)、无穷远最高项、普通及1处每个分母/分子根的准确阶，全部系数严格在单位范围。新界已证明，但没有声称原两个jet非同时零。
+- 上一条公开核验源码已真实推送ab72100a05c6636a7bd054c7e4ab3adc781b8eb5；此前真实pull c89cd56915b48cb340a6692af199048623951016（2026-11-29T01:15:58Z），两README差异为空。01:20:19Z dispatch在读取workflow时被GitHub用户core限额403阻止，未创建run；01:21:11Z rate_limit返回remaining=0、reset=2026-11-29T01:35:51Z。继续纸面研究，到reset后再执行该单次完整检验。
+- 本push规则：本地真实pull至 9fd41aa83ac831e5a72c46836b8a5d1f3bdd8c44（2026-11-29T01:23:01Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：c89cd56915b48cb340a6692af199048623951016**（2026-11-29T01:15:58Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：9fd41aa83ac831e5a72c46836b8a5d1f3bdd8c44**（2026-11-29T01:23:01Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 23:26UTC执行环境失联，候选blob保全，既有公开publisher真pull/rebase/push未改边界；23:37重建blob:none/depth256部分clone并恢复CLI。23:56UTC pull因workspace磁盘满失败，保全未推R1252 patch后仅搬本会话副本到/tmp并保持原路径；候选仍存workspace。所有回执沿log。数学程序仅公开Actions，本地只文本/git/metadata；root管main，代理candidate。新代理gpt-6.2-astra/ultra；每结论即推，非快进立即rebase重试。
 
@@ -24,6 +24,8 @@ R1249实际TA的Hahn/cA单位使用不同泛函，不能换两原jet、canonical
 
 [R1278](results/R1278-original-Fourier-jets-at-the-marked-two-torsion-point.md)：保原f=U^m、Picard输入−Q及相对线性尺度，P(V)=1/3∫_(−v₀)^V(w+v₀)^m(w−v₀)^N dw同源给e和K4。新增第四阶行连同准确−8v₀常数，经全部三二挠点留数转至原有理二挠点x=Ψ；e、K4准确为同一P(V(x))的A_(p−1)及A_(p−4)+3cA_(p−3)+3u*A_(p−2)−7v₀A_(p−1)。旧第一行仅核尺度；两值共同零仍未排。
 
+[R1284](results/R1284-original-Fourier-Pade-common-zero-and-distinct-pole-bound.md)：原实际Padé对约去g=gcd(P,Q)，c=deg g、d=ord₀g；原contact单位使Q₀³MR在0恰有2N−d阶零且非零。逐点计算全部极点及高重分子零，得2deg radQ₀≥N+c−d+ε₁+B，故3c−d+ε₁+B≤N、d≤⌊N/2⌋。保原e=K₄=0恰d≥2；本界尚未排d=2，继续。
+
 ## O2/O3：原全mask与真正标记Kummer
 
 R1179全部奇3..p−2 c_s含principal，高forced c_sΔc_s=0，低偶保Bernoulli mask不反除；R1237principal κ=(37−28χ2)/4单位、R1239末G_(p−3)(Z−Z′)/2单位仍不排全mask。Z,Z′∈Fp不预设互负；p1019旧窗不扩扫。R1245/46真实三2商/方差与R1250/52交比Std/相对Norm零专化皆保尺度，变动相对类群/regulator仍待。
@@ -38,7 +40,7 @@ R1271：p≡1(3)全部原异常曲线模2为S3，L/k₂反圆分三次仅准导�
 
 [R1281](results/R1281-original-square-Cartan-character-and-class-three-exclusion.md)：λ²的真实p外无分歧及一次p惯性取向给μ((α))=α²；同一次二次扭使全部q≤23及p好，纯q³主化迫整数S₃(a,q)≡±Trα。十六域的完整Hasse迹表排尽：p≡1(12)时h(k_N)≠3；p≡1(3)且纠缠时h(k_N)≠3；结合R1277得到虚二挠h(k₂)≠3，均允许非整j。不把此结论扩至全部更高类数或p≡2(3)。
 
-公开Actions待执行：原类数三平方/四次迹表源码已备，完整范围p≤8788、十六域及所有整数Hasse迹；见[核验请求](notes/2026-11-29-original-class-three-trace-check.md)。只为新的完整有限证明表，不重跑旧窗口。
+公开Actions待执行：源码ab72100a05c6636a7bd054c7e4ab3adc781b8eb5；01:20Z dispatch被API限额403阻止，reset 01:35:51Z，未创建run。原类数三完整范围p≤8788、十六域及所有整数Hasse迹；见[核验请求](notes/2026-11-29-original-class-three-trace-check.md)。只为新的完整有限证明表，不重跑旧窗口。
 
 ## O4：同一actual格、完整MW与指定CM盘
 

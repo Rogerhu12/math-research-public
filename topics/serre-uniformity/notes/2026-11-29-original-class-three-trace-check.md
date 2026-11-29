@@ -8,4 +8,4 @@
 
 源码 SHA-256：`b9b17dfa0198a90ffcbccab55ca5dfbf3239bcd1ad957ef10a2c6f42b4d6397f`。
 
-工作流 `.github/workflows/serre-original-class-three-trace-check.yml` 仅手动触发、权限 contents:read，按输入完整提交号作 blob:none 稀疏检出、核脚本摘要、运行上限五分钟。运行状态：待源码真实推送后 dispatch；尚无执行结果。
+工作流 `.github/workflows/serre-original-class-three-trace-check.yml` 仅手动触发、权限 contents:read，按输入完整提交号作 blob:none 稀疏检出、核脚本摘要、运行上限五分钟。源码已真实推送 `ab72100a05c6636a7bd054c7e4ab3adc781b8eb5`。2026-11-29T01:20:19Z dispatch在读取workflow时被GitHub用户core限额403阻止，尚未创建run；01:21:11Z rate_limit返回remaining=0、reset=2026-11-29T01:35:51Z。到reset后再执行同一源提交；期间继续纸面证明。
