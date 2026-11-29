@@ -38,5 +38,5 @@ R850在原R846同场加两整真帽disk/全.006平唇，任意帽高与整腰/�
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull 3bcde54ea79ceb0fc6ded82123362199e6521469
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 4281e23aba70507c085893a9df715f3af6566330
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 77fbfd1ead2fae59257671ff392e6ea25fdb0347
-<!--run81-compressing-caps-active-sectors-->81 [实测](notes/run81-compressing-caps-active-sectors-46219087531-1.json) 双README真pull a8661502f83fe3e3520312a74a6fa65942561327
 <!--run82-entire-periodic-temporal-lips-->82 [实测](notes/run82-entire-periodic-temporal-lips-46219235403-1.json) 双README真pull 36f0a861e8697f2213738034783a9ee4196d9878
+<!--run81-compressing-caps-active-sectors-->81 [实测](notes/run81-compressing-caps-active-sectors-46219087531-1.json) 双README真pull 0b6ea4110651abc6c94433f2f898b519d42ebad8
