@@ -260,3 +260,7 @@ K=−15的两个父均权一，靶属周期由两固定二次扭的精确L/Ω=4�
 ### 2026-11-29 13:42:12 UTC — R1079 §5
 
 在B=(−15,−389)逐乘法核极大整环及两父Hom理想，保δ胶合、质量和全部非单位消去。两条真实q对数精确成为四个固定二元CM theta乘积，并由U_M返回同一两处rankone母，不替换原零锥。 [全文](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。单结论即推；API公开65146b1271688bec4f7edecb0e60c99a5c0d0cd2、私库d5df863aec4febddb3383e6492118c8658b9810d，四README/QUEUE保持，实际pull仍待执行器恢复。
+
+### 2026-11-29 13:42:56 UTC — R1079 §6
+
+保全部四项后，第28格准确为−λ₁(4+δ)λ₂(4+δ)。两条31素的奇赋值与未分歧Kummer扩张使两个原辅助素都给单位，同时保α、θ角为零。该系数在e_f U_M之前，尚不付原双导数非零。 [全文](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。单结论即推；API公开efad430db1813554865dde0bcfa273ddc92e89d1、私库658d4398148a5bcf2e6d29367da5c03ccc2d0423，四README/QUEUE保持，实际pull仍待执行器恢复。

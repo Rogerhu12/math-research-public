@@ -12,7 +12,7 @@
 - 最新实际pull --rebase：公开10:50:32 UTC/main 72f26fb1f34a4eacf4ac7343b299cad6ae9a6b4a（2026-11-29），私库10:49:59 UTC/main 5b3971e6ada92c79b93ac6153ab834f550081530（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 **10:55 UTC起执行环境不可用**，所有exec均直接失败，未进行本地Git/数学执行。11:49:59起每小时实际pull要求存在客观缺口；API检查绝不计作pull。根README第8条允许仅GitHub集成可用时提交<100KB小文本，故依该备用通道逐条保存证明和H；更新main只用新父提交和expected SHA、force=false。环境恢复立即两库实际pull、只读README差异、核QUEUE并修复tmpfs工作树。
-2026-11-29 13:42:12 UTC备用通道已读公开 65146b1271688bec4f7edecb0e60c99a5c0d0cd2、私库 d5df863aec4febddb3383e6492118c8658b9810d；四README同blob、QUEUE保持。这是API快照，不是实际pull。
+2026-11-29 13:42:56 UTC备用通道已读公开 efad430db1813554865dde0bcfa273ddc92e89d1、私库 658d4398148a5bcf2e6d29367da5c03ccc2d0423；四README同blob、QUEUE保持。这是API快照，不是实际pull。
 API曾于12:23–12:39限流；全记录及原草稿位置在此前完整H。
 两库blob:none/sparse-index，不加depth1；refs持久存于rank2-git-persistent-20261129-0827，公开工作树与objects在/dev/shm。恢复时先重建丢失临时对象/工作树、实际两库pull并核README；全部磁盘/断连事故和原草稿位置保于前H及恢复记录。
 已推R295至§56及§§58–65（§57待原稿）、R1077至§47、R1078至§37及§§41–44（§§38–40待原稿）。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
@@ -40,7 +40,7 @@ R1078已推§§1–37及§§41–44；§§38–40冻结原稿仍待执行器恢�
 
 ## 固定 389a 的原双导数
 
-[R1079](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)已推§1：沿R2固定曲线，不再重证秩；逐父类两log核保原CM包、不除类数。任意允许非零theta系数经真Hecke树回基本判别式；单r负升层的H¹(Q_r,V)=0保整个旧+Selmer，已发表BD分量图与Zhang给原模p双导数非零⇒通常全Sha[p∞]=0。高精度Sweeting仅文献对照。§2真Fourier及全CM轨消去付四元theta固定层下降；所有精度保持原核，通常Sha后果仅用原J模p。共同惯性奇Hecke给J模p非零⇒适合平方类系数⇒§1。无穷p的全局非零仍未付。新续证：§3已付原rankone源核逐点Fourier、完整Hom质量及固定层Shimizu式；§4真K=−15两父无权迹、属对偶及固定L/Ω=4、2给非零f测试系数；§5极大环/Hom胶合给原四项CM乘积，U_M恰回同一双零锥；
+[R1079](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)已推§1：沿R2固定曲线，不再重证秩；逐父类两log核保原CM包、不除类数。任意允许非零theta系数经真Hecke树回基本判别式；单r负升层的H¹(Q_r,V)=0保整个旧+Selmer，已发表BD分量图与Zhang给原模p双导数非零⇒通常全Sha[p∞]=0。高精度Sweeting仅文献对照。§2真Fourier及全CM轨消去付四元theta固定层下降；所有精度保持原核，通常Sha后果仅用原J模p。共同惯性奇Hecke给J模p非零⇒适合平方类系数⇒§1。无穷p的全局非零仍未付。新续证：§3已付原rankone源核逐点Fourier、完整Hom质量及固定层Shimizu式；§4真K=−15两父无权迹、属对偶及固定L/Ω=4、2给非零f测试系数；§5极大环/Hom胶合给原四项CM乘积，U_M恰回同一双零锥；§6第28格及真正反射Kummer给完整母非零，但在e_fU_M前；
 
 ## 其他未闭原路线和禁重开边界
 
