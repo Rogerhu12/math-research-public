@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1338（已证明）**：[R1338](results/R1338-original-prime-index-perfect-power-density-and-narrow-CM-sector.md)：四整EDS的真完幂素指标有相对密度0；大素指数p>P的指标r≤R至多C R X^−1/100，X_*≤X≤min(R,P²/64)。Coleman真窄扇区给CM迹判别式−db²且|b|≪X^.21；高度排小阶后选H_q>X^.23，Schoof普通类数仅≪X^.215，再用次数6的原j映射数真实剩余类。固定X先取素指标极限、ERS排固定小指数后才令X增，保r=H_q及q≠p。全指标自然密度0亦已付，有限性和惰性指数绝对界仍开。
+
 - **R1337（已证明）**：[R1337](results/R1337-original-CM-generators-of-four-Mordell-sequences.md)：四个所选整生成元精确为G_d=±P₀，不需数据库或饱和假设。δ=[3d]使X(G)=k²−1、k奇且3|k；固定Y²=X³+1二倍递推首步公因数36、以后4，实侧19/27界给2ĥ(G)>0.9而2ĥ(P₀)<12，配(n₀,6)=1迫|n₀|1。d163在q17由真实Hasse两值及P₀阶9排大指数的r≢±1mod9；剩余指标及惰性大指数仍开。
 
 - **R1336（已证明）**：[R1336](results/R1336-original-marked-level-six-and-prime-index-perfect-power-equivalence.md)：四个固定整EDS的裸B_r=Z^p>1（r,p大素数）反造同一非CM F_r[6]辛同A_d[6]及F_r[p]≅A_d[p]，故大分裂素指数全排。真X_A(6)至M_d为12同源平移，核C₃×V₄指数6，P₀+6M_d(Q)全可lift；所有坏位及p处有限平坦逐一付，固定水平d²的非有理形式用有限迹范数排、有理类全表只余参考CM。最大素因子下降也覆盖任意指标，ERS固定指数有限性给该四个已标记真立方原分支有界p iff四EDS全部非平凡完幂有限。惰性大指数仍开；范围不扩到变化k/[c]。
