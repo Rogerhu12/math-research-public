@@ -1,0 +1,30 @@
+{
+  "session": "Astra-visible-flex-3f95e8ce-20261129",
+  "request": "entire actual R21 receiving caps; two exact D3 registrations; solve lambda and height inside a proved box, then one fixed target",
+  "source": "3a924c656185a7792307c2f3e469cbb84f9ba596",
+  "fine": [
+    6144,
+    960,
+    128
+  ],
+  "payload": "eb08b027b0d8f09e4a57ee5a31986a8a41757980844e019daebac9d10f7c2a36",
+  "stages": [
+    [
+      12,
+      10
+    ],
+    [
+      24,
+      14
+    ],
+    [
+      48,
+      22
+    ],
+    [
+      96,
+      30
+    ]
+  ],
+  "saveArtifacts": false
+}
