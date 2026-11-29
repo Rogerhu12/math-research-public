@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1367（已证明）**：[R1367](results/R1367-original-reciprocal-trace-and-full-ramification-interpolation.md)：倒数探针给Tr(X^(−p)H⊥)=R³VL₋，degL₋=N−1且两端单位；三根迹零逆公式恢复整个原f。判别点V参数锁s^(2k)L≡24L₋ mod(s−108)^m，第一层M±更有mod(s−108)^(m+1)，全部Cauchy插值系数显式。真两微分源xH₊=u^(4k−1)−w^(4k−1)、xH₋=u^(2k)−w^(2k)，给完整乘积及互素；原B_E插值后指定系数非零仍待。
+
 - **R1366（已证明）**：[R1366](results/R1366-original-three-isogeny-preimage-units-and-elliptic-second-digit.md)：原[√−3]三原像a_i³+3Aa_i²+4=0在同一固定H=Q(A_d[2])；各δ_i=ψ_p(a_i)/c_p逐位为p虚单位，∏δ_i=ψ_p(A)/c_p含全标量。固定饱和Std单位格锁唯一共同b，所有p位K_p(a_i)=−bQ_(p²)(u_i)，u_i=−a_i³/4。实际反标记给c=−9b；h(z)≠0迫c1及[p+1]G_d落p²形式群，L0亦迫后者；h0/L非零及椭圆Wieferich本身仍待。
 
 - **R1365（已证明）**：[R1365](results/R1365-original-weighted-trace-and-Hermite-terminal-prefix.md)：两真低槽准许F₁换成商椭圆规范D_E；Tr(XᵖF₂,⊥)=R³M₊、Tr(XᵖH⊥)=R⁵VL，完整Newton除p先求导再约化，最高s^m原pth项保留。原K₄=(3δ²/16)[s^(N−1)]B_E L；共振端l_(N−1)=(2/3)16^k binom(3k,k)单位。低行精确同W†前缀S_j，完整第四权为36V_(j+1)、和为12ℒ(H)；已知54ℒ(xG)用另一权，不代原非零。
