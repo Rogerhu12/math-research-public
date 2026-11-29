@@ -14,7 +14,7 @@ function smoothCheb(t,J){let f=t**3*(1-t)**3*64,f1=192*t*t*(1-t)**2*(1-2*t),f2=3
 
 function diskSpectrum(rings,geometry,modes){
  const nr=rings.length-1,nu=rings[0].length-1,out=[];
- for(let j=0;j<=nr;j++){const t=j/nr,g=ellgeom(t,geometry),a=g.ae,
+ for(let j=0;j<=nr;j++){const t=geometry.recordNodes?geometry.recordNodes[j]:j/nr,g=ellgeom(t,geometry),a=g.ae,
  cs=Array.from({length:modes+1},()=>Array.from({length:3},()=>[0,0,0]));
  for(let i=0;i<=nu;i++){const y=rings[j][i],u=i*Math.PI/(3*nu);
    for(let m=0;m<=modes;m++){const k=3*m,w=(m===0||m===nu?1:2)*(i===0||i===nu?.5:1)/nu,co=Math.cos(k*u)*w,si=(i===0||i===nu?0:Math.sin(k*u)*w);
@@ -103,4 +103,4 @@ function common(ch,sp,d,width){
  const v=capFieldMeasure(rows,[]);delete v.H;delete v.b;
  return {...v,radialKnots:R,angles:u.length,polarPoint:'separately anchored regular two-jet'};
 }
-module.exports={diskSpectrum,overlayCapData,capCloseOptimize,common};
+module.exports={D3H,poly,diskSpectrum,overlayCapData,capCloseOptimize,common,fullDiskSamples,capFieldMeasure};
