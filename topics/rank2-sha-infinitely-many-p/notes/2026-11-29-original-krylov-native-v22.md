@@ -65,3 +65,20 @@ source 86535e20039ca1e87086c926286cc2adbd9b7a47，run [46264245823](https://gith
 同一次保留的旧boundary fixture SHA 9878dc12bb6bbcb35c95ed069dcb252f4b687346be900a39e1cc7b4940c3da27，完整旧graph SHA 951d375e5bcc8d9ab5566ae834e4fe084c7869aba01a579b5cf11e3d111b22ea。48源清单仍为 f709a798f1acfe1bee79bbb7631fa6502b6be2d7f500f628f653c2dff8dfcdf6；本次实际workflow（已加窄push触发）SHA 7f39eb9a5eefd77161c63d52d196b49f8e0709d57f6427cb90b4e2f3791c308e，launcher仍 d6d9eb583408c39aab92ff9d7cef5a95950b874b927292ffbb6c3ca715cedcad。仅这些源、参数、实际run和哈希入库，日志/矩阵不入库。
 
 实际pull仍因执行器不可用停在公开10:50:32/私库10:49:59；本次API新父 ec5a9c4b640cc135627df7ae8e726a73cdc873e6，四README同blob、QUEUE保持。下一项是同一原生产的源码重建与有真实软件见证的部署，所有原门完整保留。
+
+## 2026-11-29 13:03:16 UTC — 真实软件PASS后重建完整112源生产，账户额度阻止启动
+
+旧盘草稿不可读，本次严格从已推v21 source86535e20039ca1e87086c926286cc2adbd9b7a47上的源和已核新binding重建。12个producer、10个launcher文本替换逐项可逆，逆转后恢复旧文件完整字节；全部数学gate函数保留。旧103源清单025277e4e00084b4372f8601b17155b4fbe1436cb38d0f9d80b404c08b5f64a1、软件48清单f709a798f1acfe1bee79bbb7631fa6502b6be2d7f500f628f653c2dff8dfcdf6均完全不变，新112清单514581d800ec4447d829b8951671e64f58c0d937aad8e3b83d1a8b3b1a6fee3f。先运行当前G14，再安装native BoundaryPlan/CompleteRowProducts；原同一几何源清单纳入新模块，终门还要求真实native调用计数。
+
+真实新software source/run/job及fixture/PUBLIC/HOST/48源/工作流/launcher哈希写入两入口见证；保原两PASS读者、全部306 B/H/Y/X、原八个完整投影、整项乘法、双包含、原后置ideal、四端点及全部nilpotent条件。新执行前不宣称性能或数学PASS。执行器未恢复，未本地执行Python/数学；只作文本可逆性和SHA-256核对。
+
+13:01:54—13:02:08 UTC枚举14个非归档owned仓库并读取所有运行job（含矩阵展开），实际22个未完成；queued/waiting/pending/requested均空，无分页遗漏或错误。因此本提交workflow仅workflow_dispatch，**没有启动新任务**。额度回到加一≤20后才启动；固定4CPU/16GB、network none、只读源码、原21000秒不变。
+
+| 新文件 | bytes | SHA-256 |
+|---|---:|---|
+| scripts/produce-original-krylov-native-shadow-v22.py | 39264 | ebb69d0a46b212e13b5181ef0e91096679e1903ff613881527f2185955980a9a |
+| scripts/launch-original-krylov-native-shadow-v22.py | 30506 | e195874c55f698047f744b5733974159f46355e0f6dd299ac73e88f831c94bd9 |
+| ci/original-krylov-native-shadow-v22-request.json | 13752 | 31a61942a7f772cb6cf1823d0b9a3c13f6312f0b3b26d716f64cef999c35da65 |
+| .github/workflows/rank2-sha-original-krylov-native-shadow-v22.yml | 1235 | c8aeb97e900dae511e27527d0b167e242e0e4ed81642fdf52235b1867c053c2f |
+
+本次API读取公开 c828e7f7f8c27ddede0ac5ba948bdcb0650d71d8、私库 aa53216561c13fb87b56ccb65ee263f12038b699，四README同blob、QUEUE保持；实际pull缺口如HANDOFF，不能用本记录替代实际pull。旧失联草稿哈希不冒作本次新源哈希。

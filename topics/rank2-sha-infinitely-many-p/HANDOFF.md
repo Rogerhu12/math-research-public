@@ -7,12 +7,12 @@
 固定 E/Q、rank≥2、无穷不同 p 的通常全 Sha[p∞] 有限；固定有限族联合无穷可用鸽巢。有限 p、变曲线或条件接口均非完成。root 独占 refs/H/open/log/index；每结论即推，非FF或 cannot-lock-ref 立即实际 pull --rebase、核 README 差异、再推至成功，禁 force。两库每推前且至少每小时实际 pull；新规则只读 diff 立即执行，已读提交记此。已登记不重做。令牌只在命令行/进程，不入文件、提交或 API。
 根12无额外审批门；根16新代理须 gpt-6.2-astra/ultra。**数学执行仅公开 Actions：4CPU/16GB/6h，账户≤20并发**；本地仅文本、哈希、语法。根15不存可重算输出、log、矩阵，仅源/参数/run/hash。H<10KB、每MD<100KB、topic<200MB。
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
-[此前完整H](notes/2026-11-29-handoff-before-saturated-weyl-cartan.md)逐字保至R295§62/R1077§47/R1078§37/R1079§2及全部归档链；[此前完整open](open-before-full-f-and-horizontal-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
+[此前完整H](notes/2026-11-29-handoff-before-native-v22-production.md)逐字保至R295§63/R1077§47/R1078§37/R1079§2和v22软件PASS及全部归档链；[此前完整open](open-before-full-f-and-horizontal-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
 
 - 最新实际pull --rebase：公开10:50:32 UTC/main 72f26fb1f34a4eacf4ac7343b299cad6ae9a6b4a（2026-11-29），私库10:49:59 UTC/main 5b3971e6ada92c79b93ac6153ab834f550081530（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 **10:55 UTC起执行环境不可用**，所有exec均直接失败，未进行本地Git/数学执行。11:49:59起每小时实际pull要求存在客观缺口；API检查绝不计作pull。根README第8条允许仅GitHub集成可用时提交<100KB小文本，故依该备用通道逐条保存证明和H；更新main只用新父提交和expected SHA、force=false。环境恢复立即两库实际pull、只读README差异、核QUEUE并修复tmpfs工作树。
-2026-11-29 12:55:05 UTC备用通道已读公开 ec5a9c4b640cc135627df7ae8e726a73cdc873e6、私库 7bc8b68a3152842d70926b51f2f151ee4a8f3467；四README同blob、QUEUE保持。这是API快照，不是实际pull。
+2026-11-29 13:03:16 UTC备用通道已读公开 c828e7f7f8c27ddede0ac5ba948bdcb0650d71d8、私库 aa53216561c13fb87b56ccb65ee263f12038b699；四README同blob、QUEUE保持。这是API快照，不是实际pull。
 12:23:27至12:30:57 UTC集成API报rate limit exceeded，12:39:02单次探测恢复，期间未推新结论或派新作业；待推全文先冻结，恢复后逐条提交。
 两库blob:none/sparse-index，不加depth1；refs持久存于rank2-git-persistent-20261129-0827，公开工作树与objects在/dev/shm。恢复时先重建丢失临时对象/工作树、实际两库pull并核README；全部磁盘/断连事故和原草稿位置保于前H及恢复记录。
 已推R295至§56及§§58–63（§57待原稿）、R1077至§47、R1078至§37。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
@@ -26,8 +26,7 @@ R1067的原野Weil、native低矩、三差及原I³槽保此前H；不删野极/
 
 ## 固定 E63 与完整双二次母
 
-R1077已推至§47；两有理点由5/11二下降独立，κ=2−δ、D=252、h=D/κ；完整ε63、253平滑、真实θ保全。usual s≥2、坏s≥4。JLK原两位I^s与全F驯导子、真实三变量母、原七线和D4双CM等§§27–45详见此前H及[双二次余循环卷](results/R1077-e63-biquadratic-cocycles-and-integral-anti-moments.md)，已付部分不重做。
-§46复用同一理想界严格得E63、E12348的L″(1)>0、解析秩二及原F复范数二阶非零。§47同一primitive加性模符号核恢复此L″；I^s给唯一整反差分及完整转置，但复界随Q^s增长，不能迫正极限消失。原p进低矩/混合二阶非零仍未付。
+R1077已推至§47；真实满导子、两七图、D4双CM及全F驯权保全，见此前完整H与[双二次余循环卷](results/R1077-e63-biquadratic-cocycles-and-integral-anti-moments.md)。§46两原曲E63/E12348的严格L″>0、解析秩二已付；§47真普通加性核及整反差分保同一复极限。复界随Q^s增长，尚未给原p进低矩或混合二阶非零。
 
 ## 原 S 的独立直接门
 
@@ -51,5 +50,5 @@ R1073固定N/N′/N5非零已付，坏Sha⇒完整数零未付；Q非群态。R1
 
 v18/v19/v20均按已存记录超时，非完成，见[前H](notes/2026-11-29-handoff-before-e89-and-full-native.md)及[v20](notes/2026-11-28-original-degree-block-pencil-production-v20.md)。
 [v21](notes/2026-11-29-original-krylov-boundary-v21.md)software真实PASS source5ec9fefe/run46219042982/job141209475488；production source239084a318b5e5a91ddb65ead231a5291b0f8acd/run46220094927/job141212618922于09:13:32实际21000s/124终止，非OOM。全306 B、B→H及原Y/X返回，原boundary仅96/306；未PASS。
-[v22](notes/2026-11-29-original-krylov-native-v22.md)新software真实PASS：source86535e20039ca1e87086c926286cc2adbd9b7a47/run46264245823/job141350525537，12:50:16成功。根12:54核完整五对RESULT/SHA、同一48源、原8图/4拒绝与全attached输出，非原306生产结论。生产旧草稿暂在失联盘；正由已推v21与已验证native binding逐字重建112源，保旧103/软件48及全部原厚门，真实新见证已可绑定。仅账户加一≤20才启21000s生产。
+[v22](notes/2026-11-29-original-krylov-native-v22.md)software真实PASS：source86535e20039ca1e87086c926286cc2adbd9b7a47/run46264245823/job141350525537，12:50:16成功，根完整回读五对RESULT/SHA和全部attached输出。原生产现由已推v21逐字可逆重建：112源保旧103和已验证软件48，native binding只换两底层类，保G14先行、全部306行及完整厚门，固定真实软件见证。新四源已提交，workflow仅manual；13:01:54—13:02:08全账户14库实际22个未完成job、其余队列零，超过20，故未启新生产。额度允许后再给新workflow窄push触发且同步request工作流哈希；21000s/4CPU/16GB不变。未有production run/PASS。
 [八项形式检查](notes/2026-11-29-original-transverse-hilbert-coefficient-check.md)run46206747647/job141171077530成功，仅固定形式恒等，不证原M非零。

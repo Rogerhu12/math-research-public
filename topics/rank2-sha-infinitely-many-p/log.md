@@ -216,3 +216,7 @@ source 86535e20039ca1e87086c926286cc2adbd9b7a47，run [46264245823](https://gith
 同一次保留的旧boundary fixture SHA 9878dc12bb6bbcb35c95ed069dcb252f4b687346be900a39e1cc7b4940c3da27，完整旧graph SHA 951d375e5bcc8d9ab5566ae834e4fe084c7869aba01a579b5cf11e3d111b22ea。48源清单仍为 f709a798f1acfe1bee79bbb7631fa6502b6be2d7f500f628f653c2dff8dfcdf6；本次实际workflow（已加窄push触发）SHA 7f39eb9a5eefd77161c63d52d196b49f8e0709d57f6427cb90b4e2f3791c308e，launcher仍 d6d9eb583408c39aab92ff9d7cef5a95950b874b927292ffbb6c3ca715cedcad。仅这些源、参数、实际run和哈希入库，日志/矩阵不入库。
 
 实际pull仍因执行器不可用停在公开10:50:32/私库10:49:59；本次API新父 ec5a9c4b640cc135627df7ae8e726a73cdc873e6，四README同blob、QUEUE保持。下一项是同一原生产的源码重建与有真实软件见证的部署，所有原门完整保留。
+
+### 2026-11-29 13:03:16 UTC — 原native v22完整生产源码保存
+
+软件真实PASS已核；112源完整生产从已推v21可逆重建，旧103/软件48固定哈希及全部原门保留，真实软件见证绑定。13:02全账户22未完成job，故只提交manual workflow未启动。详见[v22记录](notes/2026-11-29-original-krylov-native-v22.md)。本次API公开c828e7f7f8c27ddede0ac5ba948bdcb0650d71d8、私库aa53216561c13fb87b56ccb65ee263f12038b699，README/QUEUE同；实际pull仍待执行器恢复。
