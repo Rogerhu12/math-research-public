@@ -1,0 +1,15 @@
+{
+  "kind": "complete-recursive-topic-tree-size-audit",
+  "head": "7e60852431b8d581fdc0411951b8f7694a3c6a7f",
+  "topicTree": "0906220b4db72e9f0cd564125f0edd275a302e10",
+  "utc": "2026-11-29T15:55:32.027541+00:00",
+  "blobCount": 12400,
+  "totalBytes": 157618774,
+  "recursiveTruncated": false,
+  "filesOver5MiB": [],
+  "markdownAtLeast100KB": [],
+  "metadataResponseBytes": 3737859,
+  "metadataResponseSha256": "1c8aae2a2f8ba00d0c9eded18f624ecd4edc245313c2cd35f49627288e610e0b",
+  "rawMetadataNotPersisted": true,
+  "noMathematicsExecuted": true
+}
