@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29 03:22:04 UTC因02:30终端实际断连/恢复超时按§8从真实main `674f4caaff0d254734d56b087ff129cdfba64000`整合，双README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变。最后真实终端pull为02:28:25至af8b935af5e166ce95ab54c706b2831740cf0173，末CLI推40070c25454cca26c372b4b88edb95a640784f21。API读取不冒pull；每小时实际同步义务保留、终端可用即恢复。新README仅阅差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-29 03:23:02 UTC因02:30终端实际断连/恢复超时按§8从真实main `98b6674d804c3658658ca588dcc117be50b62e7f`整合，双README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变。最后真实终端pull为02:28:25至af8b935af5e166ce95ab54c706b2831740cf0173，末CLI推40070c25454cca26c372b4b88edb95a640784f21。API读取不冒pull；每小时实际同步义务保留、终端可用即恢复。新README仅阅差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -20,6 +20,8 @@ root于2026-11-29 03:22:04 UTC因02:30终端实际断连/恢复超时按§8从�
 - **逆度量闭壳。** R814/816/821/824/826/827/828完整厚核/二型/rim/两ray/世界场保；R839真trace/det费用不由reach替代，R817/823仅特定有限精确场。R841全4N+1谱与三个真实有限端恢复。76完整18/三三级69/7自然0但Gram .0347–.0378/κ119–192败；[79全末](notes/2026-11-29-run79-complete-endpoint-restoration-failure-and-shell-outcomes.md)18/18恢复失败，129结点+18反馈147组三端残差、18真均值IVP无界；PID2706自然0/官方success，Gauss/rank未进、三冻结空/0相0网、供体前后同，需换真可行输入。
 
 R850在原R846同场加两整真帽disk/全.006平唇，任意帽高与整腰/全端头各有向正常球r=.1821；真四曲肩/两中央非平台与其全对仍欠。
+
+R852真软层弱Codazzi/Gauss迫W≳A^(3/4)，只排按幅值Lipschitz、不排C²时间连续；若r=.1821末相>38%真角段须径κ>−7.5e−6且角κ>1.42，81全域未排。
 
 ## 真实终态与原责任
 

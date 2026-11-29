@@ -112,4 +112,6 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 
 [R850](results/R850-the-two-entire-compressing-cap-disks-and-both-signed-normal-balls.md)：原R846同一个g/全相位再加两整帽disk与全部.006平唇；真实凸腰/任意帽高/两帽/全端头之间全部有向法球对均支付r=.1821>.03D。不是只有帽走廊，也不冒切边conormal；还缺四曲卷肩、两中央非平台段及其所有对。
 
+[R852](results/R852-a-nonlinear-startup-law-and-finite-curvature-transfer-on-the-real-curved-roll.md)：原R846正帽真曲口跨e=1e−6软层的弱Codazzi通量与点态Gauss给A≤18e(ρ/3)^(1/3)W^(4/3)，禁按振幅A的Lipschitz初起但不禁用户强空间C²时间连续（原钟仅迫W≳t^(9/8)）。另若指定r=.1821主曲率预算，末相超过38%真角长必须把径向曲率从−1/.205抬至>−7.5e−6且角曲率>1.42；是同原g的真实有限转移，不是无解结论。
+
 全部几何比例、一个固定g、全域1e−6与同输入空间/频率/时间精化须在同一个闭场上同时成立；未做到即接着真实欠项。 根§15保完整源参/run/整身份及必要结论，raw留runner。

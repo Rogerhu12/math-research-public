@@ -498,3 +498,7 @@
 ## Run83：全局正密度与真实物理弧长的完整闭 torus
 
 [完整源参任务](../notes/2026-11-29-run83-global-positive-density-and-two-remaining-physical-gram-rows.md)：21科学输入，三族原18stage/三冻结17/33/65/三69相7网；大词全局三向端矩、固定物理l的原JVP/transpose、同F0两余Gram。预约曲率缩因真实返回、不剪真实目标；R851全宏观与实际有限积分/端根及未付全reach分列。
+
+## R852：真实软卷肩的非线性初起与有限曲率转移
+
+[完整证明](R852-a-nonlinear-startup-law-and-finite-curvature-transfer-on-the-real-curved-roll.md)：原R846正帽真曲口跨e=1e−6软层的弱Codazzi通量与点态Gauss给A≤18e(ρ/3)^(1/3)W^(4/3)，禁按振幅A的Lipschitz初起但不禁用户强空间C²时间连续（原钟仅迫W≳t^(9/8)）。另若指定r=.1821主曲率预算，末相超过38%真角长必须把径向曲率从−1/.205抬至>−7.5e−6且角曲率>1.42；是同原g的真实有限转移，不是无解结论。C²情形的分布Codazzi及真实侧通量一并付，禁止拿振幅参数代替用户允许的物理时间。
