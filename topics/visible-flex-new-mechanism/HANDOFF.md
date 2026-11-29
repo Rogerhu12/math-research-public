@@ -8,7 +8,7 @@
 
 公开最近成功的终端 pull／双 README 检查为 **2026-11-29 19:55:33 UTC / 8124ccd490f89b97fc8f076ee864948613a35da0**。
 私库最近实际终端 pull 为 **2026-11-29 19:55:35 UTC / c8b4d3d9d6407fdb7c409873ea1ff45b976fe278**；QUEUE仍为本会话进行中。
-最近实际推 **15634eef318e244e5e513a20b396bc70973a4834 / 2026-11-29 19:36:54 UTC**。
+最近实际推 **17cb5e9cf4f2e153529c1f8bcb41c70e82475e24 / 2026-11-29 19:55:38 UTC**。
 
 已读根 **99c5ad8d06e939e6cfbbab1afdeffa5463f15f18**、课题 **d0432faff569c8e9af7ed4809847e12880976c11**、私根 **1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a** 全文；每次两库真部分clone/pull逐轮核README，均未变；至少每小时。主机不可用，公开publisher真CLI，API不是pull。每结论实际推；NFF立即pull --rebase再推循环到成。两pull锚点必须保。
 
@@ -53,3 +53,5 @@ R89484完整2.542GB/21876条原件已刊；pending0仍非完成，90图48eb424b�
 R765126整118.569GB已独立重开，76接受/10有限相位完成但fit/continuous=false/next=null，不能编下一步。R89698完整48305新/4接受/旧父和未付q不同、R893144完整22596新/三q/原未付列、R873六双向、R881/R880/R862等所有旧open按全档继续，不作已完成。
 
 R811145与R856258已按真实完整原件审全部恢复源、旧绑定零差、字面未付键和全费用；本次先源，actual待真实pull填。R897首122缺scipy、R850首251metadata超目录上限均整job自然结束后仅读一次完整FIRST并原样保存；只分别补依赖与单一原件的有界ZIP64目录分页，全科学输入不重放。
+
+17cb5e9c /19:55:38真推已核每轮两库README未变；R811145、R856258、修复R897122仅填实际pull/源出版字段并字面逆核，原失败请求另保。R912112整job19:54:24自然success：10573新/7接受记录、next=null且whole_continuous_qualification=false；完整13950B原印317ec9d9…、唯一416264B FIRST与整6.343GB原件均保。R827161及R852252 metadata亦全自然success，原生d017683c…/93a7e58e…及唯一FIRST和完整official收据31101626…本次登记，原总paid91278/292235及精确未付键不改。

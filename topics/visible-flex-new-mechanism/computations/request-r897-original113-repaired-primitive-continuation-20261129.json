@@ -9,8 +9,8 @@
   "expected_private_readme_blobs": {
     "README.md": "1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a"
   },
-  "public_rules_read_commit": "c1116fce96f2aa742f54261d5e95acfe9a6c467c",
-  "private_rules_read_commit": "7389c9837722d2062576bdda6eb3dd40e6d84eb2",
+  "public_rules_read_commit": "8124ccd490f89b97fc8f076ee864948613a35da0",
+  "private_rules_read_commit": "c8b4d3d9d6407fdb7c409873ea1ff45b976fe278",
   "runtime": {
     "python": "3.12.14",
     "packages": {
@@ -142,7 +142,7 @@
     "topics/visible-flex-new-mechanism/scripts/r897_receive_original_failed113_and_all_paid_spatial_operands.py": "55f59969e916975392b9f35ab5cc053b698a5d4985471bb89bb752d82db3ba64",
     "topics/visible-flex-new-mechanism/scripts/r897_repaired_two_wing_shared_primitive_continuation.py": "79e0e2d8807a6f811cd525b98c222a4bfab3bf9d11798027247a423ef05c200c",
     "topics/visible-flex-new-mechanism/notes/2026-11-29-r897-original113-recovery-and-corrected-outward-division.md": "fe19187bc721016e736a23184649f10eff37059e39f0245353ee9af898054f42",
-    ".github/workflows/visible-r897-original113-repaired-primitive-continuation-20261129.yml": "fbae52ce727c8aa14e7ba4a9fb03bf5e60c30314d1d757a18a57f1a621d10eb9"
+    ".github/workflows/visible-r897-original113-repaired-primitive-continuation-20261129.yml": "dfc8514f3b6f2c74d0b9754c26da4839f18f4aace74a5c3464b3e65eebeaadf8"
   },
   "common_parameters": {
     "config": "topics/visible-flex-new-mechanism/computations/r897-complete-two-unfilled-wings-and-centered-annulus-20261129.json",
