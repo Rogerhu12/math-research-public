@@ -1,0 +1,162 @@
+{
+  "identity": "R932-release-both-end-shapes-and-visible-fixed-cap-v1",
+  "seconds": 3600,
+  "target": 0.000001,
+  "direction_tol": 0.000002,
+  "seeds": [
+    173,
+    2281
+  ],
+  "signed_scales": [
+    0.0001,
+    0.00001,
+    0.000001,
+    3e-7,
+    1e-7
+  ],
+  "proposals": [
+    "all_peak",
+    "angular_peak",
+    "route_peak",
+    "all_ridge"
+  ],
+  "steps": [
+    1,
+    0.35,
+    0.1,
+    0.03
+  ],
+  "velocity_factors": [
+    0,
+    0.1,
+    0.5,
+    1
+  ],
+  "rk_tolerance": 0.000002,
+  "parent_box_quota": 6,
+  "frozen_box_quota": 1000,
+  "depth": 14,
+  "old_levels": [
+    {
+      "modes": [
+        1,
+        1
+      ],
+      "work": [
+        2,
+        17
+      ]
+    },
+    {
+      "modes": [
+        2,
+        2
+      ],
+      "work": [
+        3,
+        23
+      ]
+    },
+    {
+      "modes": [
+        3,
+        3
+      ],
+      "work": [
+        4,
+        31
+      ]
+    }
+  ],
+  "levels": [
+    {
+      "modes": [
+        1,
+        1
+      ],
+      "work": [
+        2,
+        17
+      ],
+      "independent": [
+        3,
+        23
+      ],
+      "phase_count": 5,
+      "phase_steps": 7,
+      "iterations": 2,
+      "width": 0.12,
+      "port_width": 0.9
+    },
+    {
+      "modes": [
+        2,
+        2
+      ],
+      "work": [
+        3,
+        23
+      ],
+      "independent": [
+        4,
+        31
+      ],
+      "phase_count": 7,
+      "phase_steps": 9,
+      "iterations": 2,
+      "width": 0.21,
+      "port_width": 1.25
+    },
+    {
+      "modes": [
+        3,
+        3
+      ],
+      "work": [
+        4,
+        31
+      ],
+      "independent": [
+        5,
+        43
+      ],
+      "phase_count": 9,
+      "phase_steps": 12,
+      "iterations": 2,
+      "width": 0.33,
+      "port_width": 1.7
+    },
+    {
+      "work": [
+        6,
+        45
+      ],
+      "independent": [
+        7,
+        55
+      ],
+      "phase_count": 13,
+      "phase_steps": 16,
+      "iterations": 0,
+      "requires_frozen": true,
+      "width": 0,
+      "port_width": 0
+    },
+    {
+      "work": [
+        8,
+        57
+      ],
+      "independent": [
+        9,
+        69
+      ],
+      "phase_count": 17,
+      "phase_steps": 20,
+      "iterations": 0,
+      "requires_frozen": true,
+      "width": 0,
+      "port_width": 0
+    }
+  ]
+}
