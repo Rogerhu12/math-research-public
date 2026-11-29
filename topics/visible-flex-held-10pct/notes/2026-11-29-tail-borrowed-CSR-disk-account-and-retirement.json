@@ -1,0 +1,46 @@
+{
+  "kind": "prepared_explicit_borrowed_original_CSR_allocation_actual_source_only_receipt",
+  "note": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-29-tail-borrowed-CSR-disk-account-and-retirement.md",
+    "sha256": "3f88c04109c4ff1304ed6c99701982f4c887944e456bea2098f3ae459702f08b",
+    "bytes": 6150
+  },
+  "sources": {
+    "borrowed_csr_tmpfs_allocation.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/borrowed_csr_tmpfs_allocation.py",
+      "sha256": "64f788aa52c7f3607cd79cdd1ab5becaa63b7dad4443d1dc89f66fa5f88c9d25",
+      "bytes": 24577
+    },
+    "prefix_borrowed_csr_tmpfs_driver.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prefix_borrowed_csr_tmpfs_driver.py",
+      "sha256": "2b9b729ea09209393e548ac78cad6a4751c84e667fe60fe01ca24ea904b8dbe2",
+      "bytes": 15137
+    },
+    "check_borrowed_csr_tmpfs_source.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/check_borrowed_csr_tmpfs_source.py",
+      "sha256": "b7498cdb78f06016b0def0b4374eee2f1428c7432ea5e5873b5ed54a0cccc917",
+      "bytes": 7713
+    }
+  },
+  "actual_report": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/borrowed-CSR-tmpfs-source-check-20261129.json",
+    "sha256": "37996afac336fd4c6878e6676fc5a466dca0ce3ca8a087e2b1b488fa7d6ab8bc",
+    "bytes": 27922
+  },
+  "actual_exit_code": 0,
+  "check_body_seconds": 0.27697355299824267,
+  "process_peak_RSS_KiB": 70380,
+  "source_compilations": 3,
+  "composed_reversible_source_edits": 6,
+  "actual_hook_restoration_all_true": true,
+  "actual_prepare_returncode": 0,
+  "old_CSR_capacity_bytes": 630231040,
+  "actual_old_CSR_st_blocks_bytes": 630231040,
+  "first_free_disk_required_bytes": 999378944,
+  "unchanged_initial_RAM_without_RSS_credit_bytes": 3859300276,
+  "old_backing_REMOVAL_executed": false,
+  "complete_CSR_read_or_replayed": false,
+  "model_J_factor_native_BVP_or_metric_called": false,
+  "numerical_success_inferred": false,
+  "actual_numeric_execution_pending": true
+}
