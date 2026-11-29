@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29T18:42:46.252410+00:00在公共Actions临时partial sparse clone真实git pull --rebase至1f0145f217239e67499bd0e1c8bc69892bd90901，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即pull --rebase保上游runner行重铺重推；至少每小时真pull。本地最后成功pull为14:32:24Z至6d8a0141b86a06a6e6514ee1990d7b8f1df2c455；随后多次exec报环境不可用，公共Actions CLI持续。完整环境/规则历史在此前main H，不冒API快照为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
+root于2026-11-29T19:00:47.325932+00:00在公共Actions临时partial sparse clone真实git pull --rebase至e61472ffb56e1fedc809acd32f34f91a73f470b6，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即pull --rebase保上游runner行重铺重推；至少每小时真pull。本地最后成功pull为14:32:24Z至6d8a0141b86a06a6e6514ee1990d7b8f1df2c455；随后多次exec报环境不可用，公共Actions CLI持续。完整环境/规则历史在此前main H，不冒API快照为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -19,7 +19,7 @@ root于2026-11-29T18:42:46.252410+00:00在公共Actions临时partial sparse clon
 - **真实解析剩余。** R975/977/981两三Gram/coframe/周期/action不替非平凡critical continuum；R983/985整cut三Gram/上SE3付、两返回仍欠。R989指定小ε支held Oε，不给1e−6底。R980面积亏迫g>.0027，R982补面积坏reach。R987/991付四扩肩/强端四矩及有限界条件，未付整中央g/全像tube/E3；固定profile不自动获自适应rank。R988/990全帽/部分全g/宏观厚度已付，余mixed>.300/.927；既有排除仅各明示输入。完整推导/原常数保各原稿与索引。
 - **保全。** 完整证明/科学源参/末态及活输入/父/唯一状态不退；36删除拒绝已取消，Run46/48/49整组及旧R48对不动。明确终态JSON仅原位去字符串外空白，词/键序/路径保。5/4/7/3旧行政日志与12旧open原路径导航到固定公共main全文，均有全引用审计和当次delta；12open在881227原339990B，[9039B基线](notes/2026-11-29-twelve-historical-open-current-reference-audit.json)/[29080B全92项delta](notes/2026-11-29-twelve-historical-open-navigation-delta.json)及唯一旧4809B引用JSON不改，无科学迁移。
 
-- **124完整启动输入。** 本条普通main触发四独立完整球面：15科学源（13py+CPP+参）、四家各3层15报告21网，总60/84；10/18/35求解相、19/35/69双网审计、169方向及全部原GN/LSMR不缩。逐层原零相先全native/doubled实测；同源C++全点对/两向原GL并Python重积分实际极值。request/delivery保全整身份。尚待官方run/PID实读；独立g*不换，现有限动网/42步逆不授全时强C²或IEEE证明，后继解析连续表示另研究。
+- **124实际初返。** source085765f8d77792314f3c1d2e22876f8ebf14bb7e/run46296788551/1，四job141452476923/477170/477223/477231（后三均前缀141452），协调/科学3133/3157、2935/2959、2826/2851、3401/3425；15源真freeze，原60/84继续。正向native/doubled独立g*为2.35694844e−11/2.52931922e−11，逆向2.34623968e−11/2.52642782e−11，初II<.988143；同数学初面IEEE两组不冒byte同。全初法球有限测试零不授全管；非零相、全时强C²仍未付。完整首身份见log。
 
 ## 各原runner真实规则读取与实际运行
 
