@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜已证明：当前a=h=0/t单位图的原u=bp+cq零面为空；真N1的两个乘积因子单位。** [u0全mean/N1/三矩普通返回](results/R150-appendix-unit211-h-zero-a-zero-complete-N1-means-three-moments-u-unit.md)：E0/FN/FP恢复z/A1/w，完整N1给Ht=ℓ(ℓ−1)，E1/EB/EC全部系数正乘消ρ得Q/K。原三矩自足付款λ、k−2λ，且不反1+ℓ地给F6/H5；完整模5手链保次数，证明固定QQ11阶Sylvester矩阵det非零，再普遍adj身份返1。整u0厚度排除；[T0稿](results/R150-appendix-unit211-h-zero-a-zero-complete-dual-N1-three-moments-T0-unit.md)同附原尺度N1乘积，支付ps−qr和uA1+BdΔt。全部原P/N/物理仍保，无数学执行。
+
 - **2026-11-29｜已证明：当前a=h=0/t单位图的整T0零面由完整dual N1与原三矩排除。** [T0原极化、两分量与三矩返回](results/R150-appendix-unit211-h-zero-a-zero-complete-dual-N1-three-moments-T0-unit.md)：原E0/N0/P1恢复后，真N1极化给H(H−2νdt)，ν²=B支付ν，因子差原unit。完整E1/EB/EC展开在一支返−8νt²，另一支保x²=3全部厚度，由原V三矩准确返−2；普通乘法合成返1。T0现unit，整a=h0图仍开；不依赖新L/Θ/J或A1逆，无数学执行。
 
 - **2026-11-29｜已证明：整AD零边图四条原mean精确恢复，且D的两个活动邻居等权面为空。** [AD0三变量与等权原Euler返回](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-AD-zero-full-mean-recovery-and-equal-D-neighbor-weights-exclusion.md)：完整Q2/EA差给uZ=h，真实EB排两半权并由原P付μ；A=z0Q+bc u²(st−wZ)保此前纸面发现的必要项，Kunit及J=MK+hZA有双向四mean运输，原D一次来源另有显示矩递推。b=c全厚度上四mean给4b²−8b+1与边恢复，完整原三次常数四项和=(10b−1)/96，整数身份返6。该图b−cunit，异于degree4同名条件；一般原AD0仍开，无数学执行。
