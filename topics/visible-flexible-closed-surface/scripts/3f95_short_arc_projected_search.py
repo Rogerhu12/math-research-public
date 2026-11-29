@@ -35,6 +35,7 @@ dynamic=module('3f95_short_dynamic_metric')
 geo=module('3f95_short_geometry_projection')
 design=arc.design
 band=design.band
+phase_one_guard=module('3f95_short_arc_phase_one_guard')
 mid=(np.arange(181)+.5)*np.pi/(3*181)
 OPTIONS=SimpleNamespace(peak_weight=5.,support=-1e4,sw=0.,kw=.17,kappa=8.08)
 
@@ -189,12 +190,33 @@ class Stage:
         obs=(design.observe(train,x,gt,self.cap),design.observe(common,x,gc,self.cap))
         item=self.record(0,x,gt,gc,obs,'input',{})
         best=(obs[1]['gram'],x.copy(),item) if item['feasible'] else None
+        recovery_limit=int(os.environ.get('ASTRA_PHASE_I_MAX_STEPS','120'))
+        if recovery_limit<1:raise ValueError('Phase-I restoration needs a positive accepted-step budget')
+        recovery_steps=0
+        nearest=(max(map(violation,obs)),x.copy(),item)
+        def failed_recovery(reason,endpoint=None):
+            gap,closest,record=nearest
+            at=phase_one_guard.worst_field(band,geo,(train,common),closest)
+            receipt=dict(reason=reason,space=self.space,accepted_restorations=recovery_steps,
+                         restoration_budget=recovery_limit,best_actual_violation=float(gap),
+                         closest_field=record['field_sha'],closest_coefficients=record['coefficient_sha'],
+                         closest_step=record['step'],worst_criterion=at,
+                         true_training=record['training'],true_common=record['common'])
+            if endpoint is not None:receipt['immutable_port']=endpoint
+            with (self.work/'recovery-witness.json').open('xb') as f:f.write(canonical(receipt)+b'\n')
+            emit('actual_phase_one_unresolved',**receipt)
+            raise ArithmeticError('No genuinely feasible observed field on both grids: '+reason+' '+str(self.space))
+        if best is None:
+            end_failure=phase_one_guard.immutable(self,D,band,geo)
+            if end_failure is not None:failed_recovery('actual immutable endpoint failed a sampled physical gate',end_failure)
         mu=.002
         accepted=0
         failures=[]
         it=0
         descent_steps=0
         while descent_steps<steps:
+            if best is None and recovery_steps>=recovery_limit:
+                failed_recovery('actual interior restoration budget exhausted')
             it+=1
             if it==steps+1:
                 emit('same_target_recovery_continues',space=self.space,accepted=accepted,
@@ -268,6 +290,10 @@ class Stage:
                     detail=dict(**info,factor=factor,old_loss=float(loss),new_loss=float(yl))
                     branch='restore' if restored else 'feasible_descent'
                     item=self.record(it,x,gt,gc,obs,branch,detail)
+                    if restored:
+                        recovery_steps+=1
+                        new_gap=max(map(violation,obs))
+                        if new_gap<nearest[0]:nearest=(new_gap,x.copy(),item)
                     if feasible and (best is None or ac['gram']<best[0]):
                         best=(ac['gram'],x.copy(),item)
                     accepted+=1
@@ -284,7 +310,7 @@ class Stage:
                 emit('stage_stalled',space=self.space,iteration=it,attempts=attempts)
                 break
         if best is None:
-            raise ArithmeticError('No genuinely feasible observed field on both grids: '+str(self.space))
+            failed_recovery('genuine restoration stalled')
         emit('stage_selected',space=self.space,accepted=accepted,feasible_descent_steps=descent_steps,
              requested_feasible_descent_steps=steps,
              selected=best[2],steps_sha=arc.hashfile(self.records),stalled=bool(failures))
