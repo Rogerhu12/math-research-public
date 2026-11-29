@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：25469374511036b888ec66c221bd7f93f1debf9a**（2026-11-29 15:55:55 UTC；终端 unavailable，远端compare核两README无变化；最后已核真实pull为ec9fbdab1bd3e28535d449cb9357b79d5f11d2bf，14:51:43Z）。每次pull检查diff，至少每小时；恢复终端立即真实pull。
+**公开两README已读提交：8812e9718fa45143b86a94f1e84a5f2c423c4901**（2026-11-29 16:00:41 UTC；终端 unavailable，远端compare核两README无变化；最后已核真实pull为ec9fbdab1bd3e28535d449cb9357b79d5f11d2bf，14:51:43Z）。每次pull检查diff，至少每小时；恢复终端立即真实pull。
 
 CLI目录serre-live-20261129c为浅层partial/cone/sparse-index，仅results和根层；notes/旧史按需取。15:04起终端unavailable（15:52:17再核，整点真实pull受阻），按根规8小文本API发布；本地4a0b1f9a须在恢复时先保全，再真实pull核整课题，重复只能处理自身提交。此前满盘/断连恢复全过程沿归档log。root独占main；仅文本/git/metadata本地运行，数学只公开Actions；新代理gpt-6.2-astra/ultra，禁force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-Mobius-infinity-row.md)、[最新open前态](open-archive-2026-11-29-before-Mobius-infinity-row.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-adjacent-primitive-divisors.md)、[最新open前态](open-archive-2026-11-29-before-adjacent-primitive-divisors.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -24,15 +24,13 @@ R1379原c0的变化大素指标须r²≫p²log max(p,r)、真切线非单位及�
 
 R1381/83/84/86/87原c1的独立点、各深同源层、末未歧p除点及最深全球Y均已付；全部局部尺度、ordinary/S类群差、CM逆型/有限相位和三扭共同域见[本次前态](handoff-archive-2026-11-29-before-Mobius-infinity-row.md)及原文。R1387对每个c1候选在F♯=F(ζp²)给真未歧三除点商dim≥3max(0,p−m−5)≫_H(loglogp)^(1/5)，包括任意高Wieferich与m1；无相反变化类群界，仍不排c1。
 
-[R1388](results/R1388-original-quartic-Hilbert-double-Frey-and-independent-large-images.md)：所有奇指标在固定L上给两实际Frey及有限有理Hilbert目标，降后只支2/3；两3位相反型排CM并给SL₂(Fp)²，仍在旧CM像核。全模型/最小∆及b(u)²仅L素理想密度沿原文与逐字前态；不由密度排分母。
+[R1388](results/R1388-original-quartic-Hilbert-double-Frey-and-independent-large-images.md)、[R1389](results/R1389-original-Hilbert-target-elliptic-realization-and-oriented-two-torsion.md)：四固定M_d全部奇指标在L给两真实混合3型Frey；有限有理Hilbert目标经Varma/Blasius QC2实现S外好非CM椭圆。联合SL₂²仍在旧CM核、b(u)²仅L素理想密度；实际二邻保有向二挠并给有效S单位有限目标。全部模型、局部尺度与量词在原文及本次逐字前态；r1真目标仍存，未排大指标。
 
-[R1389](results/R1389-original-Hilbert-target-elliptic-realization-and-oriented-two-torsion.md)：真实3位四阶惯性给模p局部绝对不可约，Varma及Blasius QC2实现S外好的固定非CM椭圆；模4点数恢复有向{χκ,χ_(κT₁)}。指定二次域单位方程给有效有限目标，所有尺度/量词沿原文及前态；r1保留。
-
-[R1390](results/R1390-original-inert-prime-square-traces-and-two-isogeny-center.md)：原惰性2(2Q±a_w)整平方经有限见证传给固定目标；辅助ℓ满像/外陪集矩阵迫原始同源度2m²，真实奇商取二中心并保有向二挠，T^σ=T⁻¹且有限非零赋值仅2。全部量词/核分解沿原文，r1保留。
-
-[R1391](results/R1391-original-negative-two-isogeny-and-signed-inert-traces.md)：F=Q√d的普通类数奇，取f∈F配合γ=1±√3整化两列并保原有限S扭，真μ:E→E^σ全L定义且μ^σμ=−2，两列h共轭。固定目标经L奇同源中心保同一负号。所有惰性好位有a_w=2Q−2b²、|b|≤√(2Q)，故Q<p²/8时原/目标模p同余迫整迹相等。真Res_(L/F) E的End_F⁰=Q√−2；r1仍实际存活。
+R1390/91：原与固定两列均有全L定义的负二同源μ^σμ=−2；辅助ℓ满像先锁原始度2m²，再经真奇商定向取二中心。惰性好位a_w=2Q−2b²，Q<p²/8时模p迹提升为整迹；Res端代数Q√−2。全部整化、有限S扭、平方类、量词及原T_*关系在原文/本次逐字前态，r1仍存。
 
 [R1393](results/R1393-original-singleton-ordinary-witnesses-and-equal-index-class.md)：原q=(11,11,23,47)有参考普通迹平方判别式−d基本、类数1，故同迹唯一j；真模3排有限惯性、模p Tate迹排乘性，立方双射迫nG=±G。原生成元在四位确切阶(12,12,24,48)已逐步手算，故所有大素指数的原素指标r≡±1模各阶。同指标r=p、p≡5mod6只容负号，四域全部p≡5mod12支已排；d67/163更须p≡−1mod24/48。r≠p只限r；fine模六ε=−1不允许再删负号。
+
+[R1396](results/R1396-original-adjacent-primitive-divisors-and-two-global-roots.md)：四固定同指标c1，m=(p+1)/3的原B_m除“完全分裂于H且q≡1modp”外总加权质量仅O_d(p)；每个e_q logq≪_d p^(3/2)。原两全局根U,V真独立，六标记根精确秩二；局部同深、q=p补一层及固定坏位均保。David给全质量∼ĥ(G)m²，严格扣非本原后仍≫p²，故至少≫√p个满足三条件的本原q。无相反ω(B_m)上界，c1及其余标量未排。
 
 ## O1：原两jet及真实p进位
 
@@ -42,7 +40,7 @@ R1380/82的真三挠交叉、Norm_[2]Ψ、完整非对角属m盖及e/K₄的两�
 
 R1385原Ψ群A_p、∞惯性C_p⋊C_m/下跳m+1，全部p条E[3]仅diag；原π^*T/f^*T独立。真实h=η⁻¹六盖完整群μ₆^(p−1)⋊A_p，split由精确Kummer度与∏h_i=1模型给出。全部0/∞惯性及原两Cartier行沿原文/前态，群不可约不代非零。
 
-当前：R1394已发a65196a9；R1395登记。O1续实际Lang/Fermat末导数与d界；O2续相邻本原质量及未排标量；global续同KS下Bol源与∞行。O0–O6仍OPEN。
+当前：R1395已发5b7ebacd；R1396登记。O1续实际Lang/Fermat末导数与d界；O2续相邻本原质量及未排标量；global续同KS下Bol源与∞行。O0–O6仍OPEN。
 
 [R1392](results/R1392-original-translation-tensor-and-bidegree-apolar-corank.md)：原a=(V−v)/U、b=(V+v)/U给光滑(2,2)式J=su w²−u²rw−2vs²r²。真实全平移张量K=(b(P)−b(T))^p F_Q(P+T)在H=L(pO+pQ)两条p链上恰秩2p−2−6d；原R1305常数尺度已付。等价地原apolar矩阵f↦𝒟_J(Jf)的核维恰2+6d，原e/K₄同零 iff该维≥14。三项系数及全部边界保留；仍须证明核维≤8。
 

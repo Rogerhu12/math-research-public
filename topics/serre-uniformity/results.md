@@ -226,3 +226,5 @@
 [此前完整结论索引（逐字保存）](results-index-archive-2026-11-29-before-three-torsion-Fourier.md)，继续包含其更早归档入口；所有旧结论、边界与未付条件均有效，不重做已登记窗口。
 
 - **原两读数的有理点加权和与真Lang三挠核（已证明）**：[R1395](results/R1395-original-weighted-elliptic-traces-and-Lang-three-torsion-kernel.md)：原e=(va₀c/C)H_k；e0时K₄=−64κva₀⁴c S/(δ²C³)，S=ΣH_jH_(j+k)/j。Dixon三原函数的全部pth差和A=−36γ²/δ已锁，两有限有理点加权和必须保O单位项。实际Lang π=1−F核的H₊³=Vπ−v，全部简单极/χ留数给原两和单Res_O式；同Miller输入χ一阶非零、χ⁻¹一阶零。仍未排原两读数同零。
+
+- **相邻分母的完全分裂本原素因子下界（已证明）**：[R1396](results/R1396-original-adjacent-primitive-divisors-and-two-global-roots.md)：四固定同指标c1，m=(p+1)/3的原B_m除“完全分裂于H且q≡1modp”外总加权质量仅O_d(p)；每个e_q logq≪_d p^(3/2)。原两全局根U,V真独立，六标记根精确秩二；局部同深、q=p补一层及固定坏位均保。David给全质量∼ĥ(G)m²，严格扣非本原后仍≫p²，故至少≫√p个满足三条件的本原q。无相反ω(B_m)上界，c1及其余标量未排。

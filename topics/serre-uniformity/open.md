@@ -26,15 +26,15 @@ R1381/83/84/86/87原c1的独立点、各深同源层、末未歧p除点及最深
 
 [半对数/PF方法范围札记](notes/2026-11-29-original-half-log-Picard-Fuchs-scope.md)：同一t²=1+A⁻³的t0真实支给tᵖΦ的三次/一次比68/216或60/216，原Legendre齐次式须77/216；原Φ不是其解。更一般，在t1至少一上点的e素于p的有限可分域中，任何齐次解均为P_n乘Lᵖ，因为独立解会使dt/((1−t²)P_n²)精确而留数−e/2非零。原二/三次标记塔满足该假设。只排独立二解法；两个实际必要约束的共同零仍待。
 
-[R1388](results/R1388-original-quartic-Hilbert-double-Frey-and-independent-large-images.md)：四固定M_d的每个奇指标B_r=Z^p>1，在L=Q(√3,√d)得两真Frey y²=x³+2κs x²+κT x，T=W/(3±2√3)、1+T=κs²，κ固定。普通类数为奇，故κ及降后水平只支撑2/3；所有p位已付半稳定和p整除最小∆。大p仅剩固定有限有理迹Hilbert目标；两个3位各列普通/SS互换，排全CM并使两实际项目表示不同。Dimitrov及Goursat给联合SL₂(Fp)²，加入旧CM像仍在核中；同一分母位须付两独立迹门，L素理想比例b(u)²。r=p与r≠p、所有Wieferich均含；密度不排分母，r1真目标仍存。
-
-[R1389](results/R1389-original-Hilbert-target-elliptic-realization-and-oriented-two-torsion.md)：R1388每列在SS的3位有v∆_min≡3(mod6)，惯性含四阶元，而残域F3的一维角色惯性二部至多2，故真模p局部绝对不可约。Varma半单相容给supercuspidal，Blasius QC2无条件实现固定非CM E_f/L，S外好且继承两3位的相反型。全部奇好位的真模4点数恢复两独立特征{χκ,χ_(κT₁)}，换实际二邻可定向；T_f/T₁、(1+T_f)/κ皆平方、T_f为S单位。指定J=L√κ上的V+V̄=1、V V̄=−T_f/4给有效有限目标。r1模型实际幸存，未排大r同余。
+[R1388](results/R1388-original-quartic-Hilbert-double-Frey-and-independent-large-images.md)、[R1389](results/R1389-original-Hilbert-target-elliptic-realization-and-oriented-two-torsion.md)：四固定M_d全部奇指标在L给两真实混合3型Frey；有限有理Hilbert目标经Varma/Blasius QC2实现S外好非CM椭圆。联合SL₂²仍在旧CM核、b(u)²仅L素理想密度；实际二邻保有向二挠并给有效S单位有限目标。全部模型、局部尺度与量词在原文及本次逐字前态；r1真目标仍存，未排大指标。
 
 [R1390](results/R1390-original-inert-prime-square-traces-and-two-isogeny-center.md)：每列原Frey在L/F惰性好位有2(2Q±a_w)至少一个整平方。有限固定目标逐一传递后，Ad⁰/Faltings给几何同源；辅助ℓ满像及外陪集真矩阵排n/2非有理平方，故原始度n=2m²。两邻唯一二挠迫m奇，沿实际循环核取中心并保两有向二挠，得T_*^σ=T_*^−1、T_*/T₁与(1+T_*)/(1+T₁)平方；非零有限赋值仅2。未把原p上的平方误作有理平方；r1真中心仍存。
 
 [R1391](results/R1391-original-negative-two-isogeny-and-signed-inert-traces.md)：F=Q√d的普通类数奇，取f∈F配合γ=1±√3整化两列并保原有限S扭，真μ:E→E^σ全L定义且μ^σμ=−2，两列h共轭。固定目标经L奇同源中心保同一负号。所有惰性好位有a_w=2Q−2b²、|b|≤√(2Q)，故Q<p²/8时原/目标模p同余迫整迹相等。真Res_(L/F) E的End_F⁰=Q√−2；r1仍实际存活。
 
 [R1393](results/R1393-original-singleton-ordinary-witnesses-and-equal-index-class.md)：原q=(11,11,23,47)有参考普通迹平方判别式−d基本、类数1，故同迹唯一j；真模3排有限惯性、模p Tate迹排乘性，立方双射迫nG=±G。原生成元在四位确切阶(12,12,24,48)已逐步手算，故所有大素指数的原素指标r≡±1模各阶。同指标r=p、p≡5mod6只容负号，四域全部p≡5mod12支已排；d67/163更须p≡−1mod24/48。r≠p只限r；fine模六ε=−1不允许再删负号。
+
+[R1396](results/R1396-original-adjacent-primitive-divisors-and-two-global-roots.md)：四固定同指标c1，m=(p+1)/3的原B_m除“完全分裂于H且q≡1modp”外总加权质量仅O_d(p)；每个e_q logq≪_d p^(3/2)。原两全局根U,V真独立，六标记根精确秩二；局部同深、q=p补一层及固定坏位均保。David给全质量∼ĥ(G)m²，严格扣非本原后仍≫p²，故至少≫√p个满足三条件的本原q。无相反ω(B_m)上界，c1及其余标量未排。
 
 ## O1：原两jet及真实p进位
 
