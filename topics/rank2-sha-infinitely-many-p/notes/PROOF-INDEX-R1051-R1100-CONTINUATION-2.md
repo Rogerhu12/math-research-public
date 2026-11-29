@@ -85,3 +85,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1077§47：原普通测度的严格正复极限与整反差分
 
 真实普通稳定化在原始加性频率恰消旧层；Fricke双截断与素幂Kloosterman手界恢复同一L″>0。原I^s给唯一有限层整数逆差分，明确其复增长与完整转置；现有界尚不迫该极限为零。 [同编号全文](../results/R1077-e63-biquadratic-cocycles-and-integral-anti-moments.md)。
+
+### R1078§37：两个原Cartan的整卷积与指定列精度
+
+在原两p-Sylow群环以全特征得Θ_BΘ_B#=u_cΘ_GΘ_G#，保真实1/c且不除群阶。矩形X³=Y³=0窗完整取X²Y²，原坏迫指定Brandt整数的半精度整除，回到同一图端点F列。 [同编号全文](../results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)。

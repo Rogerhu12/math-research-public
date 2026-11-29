@@ -109,3 +109,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R295§56：同一原角的整矩块、球面单位与径向共导数
 
 所有有限整矩仍同Ξ_c；AI循环商与LT实际微分付S_n(A)阶恰1，K₀为邻点单位。全lower权坏条件付各径向共导数，于同尺度给τ(P_j)∈p^c；全q首差分仅modp，未错误提升至p^c。 [同编号全文](results/R295-original-s-negative-rays-and-integral-sphere-readers.md)。
+
+### R1078§37：两个原Cartan的整卷积与指定列精度
+
+在原两p-Sylow群环以全特征得Θ_BΘ_B#=u_cΘ_GΘ_G#，保真实1/c且不除群阶。矩形X³=Y³=0窗完整取X²Y²，原坏迫指定Brandt整数的半精度整除，回到同一图端点F列。 [同编号全文](results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)。

@@ -391,3 +391,51 @@ $$
 [BHKO 修订本，命题 5.12 与印页 21 式 (3.7)](https://arxiv.org/pdf/2408.13932)。
 
 **状态：本节各显示恒等与局部/行/图非零只按各自范围使用；原双角总周期的独立非零仍未证明。**
+
+## 37. 两个原Cartan的整群环卷积与列乘积精度
+
+在 (AR1–5) 的固定物理曲线上写 $\ell_1=l,\ell_2=r,\ c=lr$。取惰性研究 $p$ 如 (AK)，$b_i=v_p(\ell_i+1)$，$1\le b\le\min(b_1,b_2)$，并取 $\ell_i\equiv-1\bmod 3n$。$T_i=\mathbf F_{\ell_i^2}^\times/\mathbf F_{\ell_i}^\times$ 的典范 $p$ 幂商 $H_i$ 为阶 $p^{b_i}$ 的循环群。选生成元 $\gamma_i$，令 $[C]$ 是实际线 $C$ 在该商内的乘性标，$[C]=\gamma_i^{d_i(C)}$；$d_i(C)\in\mathbf Z/p^{b_i}$。$H=H_1\times H_2$。群环中的 $\#$ 同时取逆两个群标，固定所有系数。
+
+原 $G=D\log V_f$ 定义在 $K$。记 $\Phi=K_p$，$\mathcal A=\mathcal O_\Phi$。删固定整模型的有限例外。$G$ 的极点在原非零 $f$ 标记，所有 $U\in C+D$ 的阶除 $c$，这种标记与极点的阶互素，约化为不同点：好约化椭圆曲线上素于 $p$ 的挠在非分歧域的约化单射。故 $(AF)$ 的 $S(C,D)=\sum_{U\in C+D}G(U)$ 是非分歧整数。$\mathrm{Fr}_{p^2}=[-p]$ 在这两个真有理直线上分别是可逆有理标量，置换全和；因此 $S(C,D)\in\mathcal A$。令 $\mathcal A'$ 为 $\mathcal A$ 的有限整数扩环，包含固定的代数周期比因子；估价统一以 $v_p(p)=1$ 归一。BHKO 定理 1.11 对固定原 $\psi$ 给该因子为 $p$ 单位。在 $\mathcal A'[H]$ 置
+$$
+ \Theta_B=\tfrac13\sum_{C,D}F_\psi(x(C,D))[C][D],\qquad
+ \Theta_G=\sum_{C,D}S(C,D)[C][D],\qquad
+ u_c=\frac{2\sqrt3\,\Pi^2}{36c f^2\Omega_\psi}\in(\mathcal A')^\times .
+ \tag{AU1}
+$$
+$1/3$ 是实际环类商的单位轨度。两项各自的任一边缘在特征零均为零。对 $\Theta_B$ 用 $T_{\ell_i}F_\psi=0$。对 $\Theta_G$，所有 $\ell_i+1$ 条线相交的原点多算 $\ell_i$ 次；完整 $[\ell_i]$ 分配给 $\ell_i\varepsilon(\ell_i)^{-1}G([\ell_i]P)$，而 $\varepsilon(\ell_i)=-1$ 且另一条线被 $[\ell_i]$ 置换。这两个贡献逐边缘相消。
+
+有整群环的精确恒等
+$$
+                 \Theta_B\Theta_B^\#=u_c\,\Theta_G\Theta_G^\#.
+ \tag{AU2}
+$$
+逐个取 $H$ 的特征 $\chi=\chi_1\chi_2$。任一分量平凡时，两边由上一段都零。两边均非平凡时，每个 $\chi_i$ 的群阶即使小于 $p^{b_i}$，其射线导子在 $\ell_i$ 仍恰有一次，且都杀有理标量、$\mu_6$ 与 $\delta$。故在原复嵌入，(AQ2) 的 CRT 六单位计算及 (AR3) 的相同原 toric 测试向量对这对特征仍然完整适用：第一式给两个 $P_{\chi^{\pm1}}$ 的乘积为 $36(f c)^2 L(1,\psi\chi)L(1,\psi\chi^{-1})/\Pi^2$，第二式给两个 $Q_{\chi^{\pm1}}$ 的乘积为 $2c\sqrt3 L(1,\psi\chi)L(1,\psi\chi^{-1})/\Omega_\psi$。所取研究位的代数系数化后即为 (AU2) 的 $\chi$ 特化。若在任一原 Cartan 改用其乘法原点，额外群标与其 $\#$ 相消。有限阿贝尔群的特征在特征零上分离群代数，整群环嵌入其中，因此 (AU2) 本身不需除 $|H|$。
+
+在 $\mathcal A'[H]$ 中置 $X=\gamma_1-1,\ Y=\gamma_2-1$。每个分布的双边缘为零，故其在 $X=0$ 或 $Y=0$ 的像均零。对群环先模 $p^b$ 再加 $X^3=Y^3=0$，所得恰为
+$$
+   (\mathcal A'/p^b)[X,Y]/(X^3,Y^3).
+$$
+事实上 $(1+X)^{p^{b_1}}-1$ 的线性和二次系数均被 $p^b$ 整除，因为 $p>3$；第二个关系同理。各单项式 $X^iY^j,\ 0\le i,j\le2$ 仍是自由基，未按整个总次数二截断。$X,Y$ 在 $\#$ 下分别变为 $-X+X^2,-Y+Y^2$，夹在矩形窗内的 $XY$ 之系数不变。因此取 (AU2) 的 $X^2Y^2$ 系数准确得到
+$$
+ (K_{B,b}/3)^2=u_c K_{G,b}^2\bmod p^b,\quad
+ K_{B,b}=\sum_{C,D}d_1(C)d_2(D)F_\psi(x(C,D)),\quad
+ K_{G,b}=\sum_{C,D}d_1(C)d_2(D)S(C,D).
+ \tag{AU3}
+$$
+三个系数都只按上述模取。原 (AK1–3) 给坏时 $K_{G,b}=0\bmod p^b$；与其原本原两标的形式相较，$C+D$ 多出的两边界乘 $\sum_D d_2(D)$ 或 $\sum_C d_1(C)$，两者均为零模 $p^b$。$K_{B,b}$ 的任一整提升均为有理整数。因此
+$$
+ \Sha(E/\mathbf Q)[p^\infty]\text{ 无限}
+          \quad\Longrightarrow\quad K_{B,b}=0\bmod p^{\lceil b/2\rceil}.
+ \tag{AU4}
+$$
+特别任取 $d\ge1$ 与 $\ell_i\equiv-1\bmod 3n p^{2d}$，原固定向量的这个两变量整数须被 $p^d$ 整除。平方模 $p^b$ 本身给 (AU4) 所示精度。
+
+(AT1–5) 亦保这一整精度：将 $Z$ 的系数改为原 $d_1(C)\bmod p^b$ 的整提升，把 $\mathbf F_{r^2}^\times$ 上的第二 $p$ 对数取为 $d_2$ 后再模 $p^b$。$r+1=0\bmod p^b$ 使 $h=F(w)-F(v)$ 在 $\mathbf Z/p^b$ 上仍为图循环，$H_0$ 无挠给整循环提升；原除子、十二个右生成元、$\beta$ 后实际第二条出线 $\beta D$ 均无改动。由完全相同的归一化过渡量，
+$$
+ 2K_{B,b}=\sum_{v-,w+} F(w)\,d_2(W_{vw}^{(b)})\bmod p^b .
+ \tag{AU5}
+$$
+$W_{vw}^{(b)}$ 使用 (AT2) 的真实 $d_1$ 指数。两边缘总乘积仍是符号。因而 (AU4) 检验的是原 $F$ 选定的完整列投影。已证的单行占比和 $\operatorname{Pic}^0(X_0)(k)$ 中 $Z$ 的非 $p$ 可除性尚未给出这个列投影在上述精度下的非零。
+
+[Burungale–He–Kobayashi–Ota，修订本 §3.2、印页 21 式 (3.7)、定理 1.11](https://arxiv.org/pdf/2408.13932)。[Cai–Shu–Tian，定理 1.8、1.10](https://msp.org/ant/2014/8-10/ant-v8-n10-p05-p.pdf)。
