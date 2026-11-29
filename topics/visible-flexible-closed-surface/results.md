@@ -7,6 +7,8 @@
 
 ## 新增结论
 
+- [R348：R343真实长袖的全材料连续Gram及全圈几何](results/R348-actual-long-sleeve-continuous-Gram-and-geometry.md)（2026-11-29）：原03d71995完整场逐字重生，8388608度量闭盒给相对误差<1.895e−7，4194304几何盒全过；位置Taylor余项的1.1e−10显式补充已付，桥及整闭法管另算。
+
 - [R303：短相位真端口、两斜附件及完整闭面](results/R303-two-oblique-rigid-attachments-on-a-complete-short-phase-surface.md)（2026-11-28）：全时闭C2嵌入，两强形变比>.20936/.08039；薄件 reach<1/320、关闭段同g误差>2.5，继续真实厚件与度量修正。
 
 - [R302：真实弯厚臂、整个回原中央带及新握持](results/R302-two-true-bent-thick-arms-and-the-whole-tapered-central-belt.md)（2026-11-28）：两种完整实体，中央带含真实边口全相 reach≥.115、严格同g；高臂 diamH>1.25。整闭外连接仍另付。
