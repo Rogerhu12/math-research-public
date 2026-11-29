@@ -1,5 +1,7 @@
 # 结论索引
 
+- **全部异常素数的惯性符号与二挠判别式界（已证明）**：[R1318](results/R1318-original-all-primes-inertia-sign-and-two-division-discriminant.md)：所有p>37均有K的奇分歧⊆二挠符号域k的奇分歧；外惯性g²=−1在T₂模4强迫换位。k二次非Q(i)、K⊄k(i)时R1312/14/17的整j二次、全j近二次及分母数量界全推广。k=Q或Q(i)仅余K=Q(i)、p11mod12，保R21三次差特征；不移植旧Gaussian补支或ℓ|D的2p加强。
+
 - **原四次范数、结果式与任意j的近二次判别式界（已证明）**：[R1317](results/R1317-original-quartic-norm-resultant-and-near-quadratic-discriminant.md)：p≡1(3)、K⊄k(i)全部j有效D≫p²/(logp)⁴；R40另补K=Q(i)，仍保k=K/实镜像。原mod16理想直线给不可约四次范数F、真负一素余因子H、固定24插值与非零结果式；本原多项式区间lcm统一指数下界付全部变化域，不是仅密度。
 
 - **同一曲线的多个负一分母与有效超线性判别式界（已证明）**：[R1314](results/R1314-original-many-negative-Tate-primes-and-superlinear-discriminant.md)：K⊄k(i)的全部j有效D≫p logp；若D<2⁻²²p²，原ℓ≡1(4),−1(p)、ℓ<p²/4的互异分母数≫p²/D，log den(j)≫p³logp/D。Gaussian真理想基、固定mod16射影斜率及行列式给不同素位，Brun–Titchmarsh只作上界。实镜像/纠缠仍保。

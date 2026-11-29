@@ -1,8 +1,8 @@
 # 未解决的问题
 
-**主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限素数、条件结论、低权/局部Abel/部分子群均不够。
+**主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-quartic-norm-resultant.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-all-primes-inertia-sign.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -30,29 +30,31 @@ R1131–81原完整来源、43格、LT同根塔及全部尺度已付，沿[原�
 
 [R1317](results/R1317-original-quartic-norm-resultant-and-near-quadratic-discriminant.md)：p≡1(3)、K⊄k(i)全部j有效D≫p²/(logp)⁴；R40另补K=Q(i)，仍保k=K/实镜像。原mod16理想直线给不可约四次范数F、真负一素余因子H、固定24插值与非零结果式；本原多项式区间lcm统一指数下界付全部变化域，不是仅密度。
 
+[R1318](results/R1318-original-all-primes-inertia-sign-and-two-division-discriminant.md)：所有p>37均有K的奇分歧⊆二挠符号域k的奇分歧；外惯性g²=−1在T₂模4强迫换位。k二次非Q(i)、K⊄k(i)时R1312/14/17的整j二次、全j近二次及分母数量界全推广。k=Q或Q(i)仅余K=Q(i)、p11mod12，保R21三次差特征；不移植旧Gaussian补支或ℓ|D的2p加强。
+
 ## O1：原两jet及真实p进位
 
 R1194–1232原Dixon/Hahn、e/K4尺度及全部窗口已付，沿前态/索引。J_N=11u_(N+1)/18−U_N/18−M2/9，e0只给U_N0，M2端值unit未付。WZ run46182457620/job141094852232：τ1/2无末shift、τ3timeout、τ4未试，不重跑；char0 Gosper障碍不排有限p/随p证书，R1226有理递推≥4。
 
 R1234/36/38/40的原K₄双和、Cauchy/Hermite网格及char0递推沿原文/归档；首行和网格单位未传给指定末端，p共振及完整双和保留。
 
-[R1241](results/R1241-original-second-resonance-and-marked-jet-plateaux.md)原e=K4=0 iff T_N=T_m=0 iff T_j全零于N..5N+3。R1243首跳unit仍容末端抵消。R1247完整模p² prefix carry给S_(qp−1)/p=q b_q(F(−1)−c)，各块末的TN、D、L_q、J_q全项沿前态及原文，双零消这些块末但q=N另有二级分母；不跨共振。
+[R1241](results/R1241-original-second-resonance-and-marked-jet-plateaux.md)：原双零 iff T_N=T_m=0 iff T_j在N..5N+3全零；R1243首跳unit容末抵消。R1247全prefix carry/各块末项沿文，q=N另有二级分母，不跨共振。
 
 [R1248](results/R1248-original-first-secondary-double-pole-and-next-digit.md)/[R1251](results/R1251-original-secondary-terminal-lift-and-literal-Hahn-sum.md)：K*=(p²−1)/6首二级双极且p²T_K*单位；实际末端仍可抵消。全部原W/p、D₁/D₂调和纠正及真三角形等式沿原文/归档，不由初jet跨二级分母。
 
 [R1249](results/R1249-original-Hahn-jets-and-actual-CM-input-moments.md)：原Hahn/Cauchy权来自实际T_A，L_A(1)/c_A单位不代原两jet的另点/带权矩；α_A有SS极，不代全纯链或CM自Gram。
 
-[R1278](results/R1278-original-Fourier-jets-at-the-marked-two-torsion-point.md)/[R1286](results/R1286-original-second-elliptic-quotient-and-separated-Fourier-residues.md)：原P(V)=⅓∫_(−v)^V(w+v)^m(w−v)^N dw给同一e/K₄且等于Padé靶倒数齐次化；genus4第二三次商给H₊=(δα)⁻¹η^(−p)Ψ₂。保二/三挠全留数、相对Frob、第三类项及全部高阶误差；e是单位倍Σbinom(4N+3,i)²，K₄是同一向量全部定权非对角自相关，共同零仍开。
+[R1278](results/R1278-original-Fourier-jets-at-the-marked-two-torsion-point.md)/[R1286](results/R1286-original-second-elliptic-quotient-and-separated-Fourier-residues.md)：原P(V)=⅓∫(w+v)^m(w−v)^N dw给同一e/K₄和Padé靶；第二三次商、二/三挠全留数、相对Frob及第三类项沿文。e为二项平方和，K₄为同向量全部定权非对角自相关，共同零仍开。
 
 [R1284](results/R1284-original-Fourier-Pade-common-zero-and-distinct-pole-bound.md)：原公因子c=deg g、d=ord₀g满足3c−d+ε₁+B≤N，d≤⌊N/2⌋；所有额外扣除保于原文，仍允许双零d≥2。
 
 [R1289](results/R1289-original-Fourier-companion-low-pole-and-Cartier-square.md)：e0原旁列的有界原函数在0/−1/顶端单位；K₄零等价第二有界原函数存在。全三Cartier零/尺度沿文，端点单位未排共存。
 
-[R1294](results/R1294-original-two-Fourier-jets-on-one-Catalan-row.md)/[R1296](results/R1296-original-Racah-half-step-derivative-and-forcing-at-the-marked-zero.md)：原两jet同Catalan行，真实半步F=−(G(s+1/2)−G(s−1/2))/(24As)；中格全unit，e0⇒F(1/4)unit，但H(1/4)仍待。尺度沿文。
+[R1294](results/R1294-original-two-Fourier-jets-on-one-Catalan-row.md)/[R1296](results/R1296-original-Racah-half-step-derivative-and-forcing-at-the-marked-zero.md)：原两jet同Catalan行，真实半步/中格单位沿文；e0⇒F(1/4)unit，H(1/4)仍待。
 
-[R1301](results/R1301-original-Fermat-full-spectrum-central-resonance-and-character-intertwiners.md)：q_N(108β)为真实半步谱单位倍，高共振为β^(2k)；D₀嵌入/无穷取商、Saalschütz单位、低前缀及邻块resolvent已付。原q_N(0)=q_N′(0)=0仍待，尺度沿文。
+[R1301](results/R1301-original-Fermat-full-spectrum-central-resonance-and-character-intertwiners.md)：真实半步谱、高共振、D₀/∞取商、Saalschütz和相邻resolvent已付；指定q_N(0),q_N′(0)共零仍待。
 
-[R1303](results/R1303-original-Dixon-spectral-Pade-target-Fermat-cubic-and-constant-Wronskian.md)：整谱三次式/常Wronskian锁低谱，原双零恰H_N²(a)=H_N³(a)=0；整靶导数/a_ell单位不代指定子式。
+[R1303](results/R1303-original-Dixon-spectral-Pade-target-Fermat-cubic-and-constant-Wronskian.md)：整谱三次式/常Wronskian锁靶；原双零恰H_N²=H_N³=0，整靶单位不代指定子式。
 
 [R1305](results/R1305-original-all-order-Fourier-Pade-Dixon-defect-and-first-coefficient.md)：全阶d=ord₀H_p=ord₀q_N=ord₀r_N≤⌊N/2⌋；首项比例、最高D阶及a=−δ/Γ逐式已付。d≥2仍未排。
 

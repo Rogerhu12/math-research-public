@@ -135,3 +135,11 @@
 - 本地exec持续无环境，回读既有只读工作流.github/workflows/serre-terminal-rule-sync.yml（blob27a016d27d5112228062c86c0ac67aca534440f8）：无仓库写权限、blob:none深度一部分clone，真实git pull --rebase origin main，随后对last_read_rules_commit逐字diff两README并输出SHA/UTC/hash。现仅更新原request JSON触发一次；不修改工作流、不使用PAT、不运行数学、不上传artifact。回执成功且读过diff前不改变已读提交字段；原漏掉的小时pull记录保留。
 - 上一条R1317已安全快进77cc49af305cccf60e7589cd9b07c5ac350c7c50，唯一父d20d930f0f8d722d9b893a09545216bbaacbf395（2026-11-29 05:20:28 UTC），两README/本课题无差异，首次成功。
 - 本push规则：终端pull请求API第1次安全快进，唯一父4901d9e3ec0f28a43e8ec3d5177b34ca8496de85（2026-11-29 05:25:21 UTC），对77cc49af305cccf60e7589cd9b07c5ac350c7c50比两README/本课题无差异；expected_sha/force=false。仅触发既有只读工作流，真实pull待执行回执。
+
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1318 全素数惯性符号与真实终端pull恢复
+
+- 根回读R1完整像与R5全部p的惯性/惰性；核奇q潜在好有限J及添[-1]仍p单位，外陪集det1给g²=[−1]，T₂模4迫换位。野三部分不删，潜在乘法仅标量，故K奇分歧⊆k无需H/k三次未分歧。逐条重新核每个负素位f1、ℓ1mod4、同一Frobenius好模型和p处潜在SS，未误用vpj0或ℓ|D偶迹加强；原范数、计数与结果式证明其余不含pmod3假设。k=Q/i只余−4/−8后以真实ℓ5迹排−8，再用R1271排p1mod3；R21残余三次差不删。候选4b4947303d551ef743462953399dd840b657840e全文通过，H/open前态逐字归档；未执行数学程序。
+- 实际终端恢复：请求提交38760dd3fdd0f6f61fdec417dee67683963e8a50触发既有只读工作流，run46229107384/job141240686560成功。blob:none、shallow=true部分clone后，真实git pull --rebase origin main从04cbba631快进至ae098bc5ac5046b998647bd20c733b7161716b42，完成2026-11-29T05:26:01.451086+00:00。根已读完整job日志和两README精确空diff；root SHA256 539f1ea02feb8a63c5aa734ed560ab6ecbf3ff7f570212e46788413bb072f444，topic SHA256 6ce1403bd2d2587bb9cca70bd0095a1264b1167fe2c4b62f0652ae671e6277a5。已读提交据此更新；旧小时期限受阻记录保留，下次真实pull≤06:26:01Z。未上传artifact、未用PAT，API发布与真实终端pull分别记录。
+- 上一请求维护首次安全快进，唯一父4901d9e3ec0f28a43e8ec3d5177b34ca8496de85（2026-11-29 05:25:21 UTC），两README/本课题差异空。此前R1317已推77cc49af305cccf60e7589cd9b07c5ac350c7c50、父d20d930f0f8d722d9b893a09545216bbaacbf395，首次成功。
+- 本push规则：本次R1318 API第1次安全快进；真实main 75a259250ca3598674ec816be35b82e9195d70ed（2026-11-29 05:31:22 UTC），对父38760dd3fdd0f6f61fdec417dee67683963e8a50比两README/本课题差异为空。唯一父、expected_sha及force=false；拒绝即读新head比较重建。API非pull；最近真实终端pull为05:26:01Z，回执见上。主目标OPEN。

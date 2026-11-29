@@ -6,13 +6,13 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：299f5da6fe2b4e3991c2b118b93ec0c42c5e8bb1**（2026-11-29T03:45:20Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：ae098bc5ac5046b998647bd20c733b7161716b42**（2026-11-29T05:26:01.451086+00:00；公开Actions真实git pull --rebase，两README差异为空，run46229107384/job141240686560）。每次pull立刻检查差异，至少每小时；下次不晚于06:26:01Z。
 
-远端额外规则比对：4901d9e3ec0f28a43e8ec3d5177b34ca8496de85（2026-11-29 05:25:21 UTC；两README/本课题差异为空，非CLI pull）。
+远端额外规则比对：75a259250ca3598674ec816be35b82e9195d70ed（2026-11-29 05:31:22 UTC；两README/本课题差异为空，非CLI pull）。
 
-11-29T03:51Z后CLI不可用，05:16:10Z仍No usable execution environment；04:45:20Z小时pull受阻已记录。现触发既有只读serre-terminal-rule-sync，待真实pull回执；API比对不算pull。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
+本地CLI自03:51Z不可用，04:45:20Z小时pull受阻已记；既有只读serre-terminal-rule-sync现已恢复真实终端pull，非API替称。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-quartic-norm-resultant.md)、[最新open前态](open-archive-2026-11-29-before-quartic-norm-resultant.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-all-primes-inertia-sign.md)、[最新open前态](open-archive-2026-11-29-before-all-primes-inertia-sign.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -25,6 +25,8 @@ R1003/R1128保full N_ns；整j、变化K、小惯性仍开。R1131–81全部原
 [R1314](results/R1314-original-many-negative-Tate-primes-and-superlinear-discriminant.md)：D<2⁻²²p²时同一曲线的ℓ1mod4、−1modp且ℓ<p²/4的互异分母数≫p²/D，log den(j)≫p³logp/D。真实Gaussian基/射影斜率、全二进模式及BT界沿文。
 
 [R1317](results/R1317-original-quartic-norm-resultant-and-near-quadratic-discriminant.md)：p≡1(3)、K⊄k(i)全部j有效D≫p²/(logp)⁴；R40另补K=Q(i)，仍保k=K/实镜像。原mod16理想直线给不可约四次范数F、真负一素余因子H、固定24插值与非零结果式；本原多项式区间lcm统一指数下界付全部变化域，不是仅密度。
+
+[R1318](results/R1318-original-all-primes-inertia-sign-and-two-division-discriminant.md)：所有p>37均有K的奇分歧⊆二挠符号域k的奇分歧；外惯性g²=−1在T₂模4强迫换位。k二次非Q(i)、K⊄k(i)时R1312/14/17的整j二次、全j近二次及分母数量界全推广。k=Q或Q(i)仅余K=Q(i)、p11mod12，保R21三次差特征；不移植旧Gaussian补支或ℓ|D的2p加强。
 
 ## O1：原两jet及真实p进位
 
@@ -44,19 +46,9 @@ R1271/72/76原全模2、导子1/2/单位与Tate相位已付；纠缠任意j排h2
 
 R1281–83：p>37、p≡1(3)、任意j排h(k_N)=2,3；h4仅(1012,43)，非存在断言。R1282完整8788界/16域survivors=[]；source c348e706987136d14068f26f1a3324dca4fa1938，run46212590954/job141189401610成功，hash见[回执](notes/2026-11-29-original-class-three-trace-check.md)，不重跑；D568的q11,a2,S4=82已纠正。
 
-[R1285](results/R1285-original-fixed-Heegner-full-symplectic-two-p-model-and-Tate-norm.md)：五域−11/19/43/67/163的H固定为导子二环类域；同一F严格辛F[2p]≅A_d[2p]、Δ=−d³B^(2p)、N=d²radB。分裂分母下界、非整j与惰性分母沿文保留。
-
-[R1291](results/R1291-original-fixed-K4-Artin-line-and-Gaussian-three-disk-bound.md)：固定K₄例外外χ=ω⁻²唯一线，good Gaussian≤3粗盘、c0包非零。全部±1筛/标记沿R1287–91，不以密度排点。
+[R1285](results/R1285-original-fixed-Heegner-full-symplectic-two-p-model-and-Tate-norm.md)、R1287–91/1297–1300：五域−11/19/43/67/163同一F、严格辛模2pg及全相位已付，g1/B无上界；全c高度(2p+O(logp))logB，c0/c₁0真实分母限制沿文，密度不排点。R1302/04六点及Hurwitz真非挠/秩、Res底D₀与tame根数已付，未得足够上界。
 
 [R1295](results/R1295-original-weight-one-Sturm-and-nearly-linear-two-division-discriminant.md)及R1293：异域任意j有效|D₂|≫p/√loglog(3p)，保全部有符号D₂；固定域大p仅余五纠缠域。R1312加强其指定支，其余仍开。
-
-[R1299](results/R1299-original-exact-full-CM-congruence-modulus-in-five-Heegner-fields.md)及R1297/98：五域大p的奇异常集恰primes(pg)，F[m]≅A_d[m] iff m|2pg且可严格辛；d11模3满。逐幂阈值/相位沿文，g=gcd vℓB，g1仍开。
-
-[R1300](results/R1300-original-archimedean-height-and-weighted-Fermat-cusp-denominators.md)：五域h(j)=(2p+O(logp))logB有效；c0主分母权≤(1+o(1))/p，再c₁0则非主ℓ≡χ_Kℓ(modp²)。原六次点及全尺度沿文，B无上界。
-
-[R1302](results/R1302-original-Fermat-quotients-and-full-relative-Mordell-Weil-rank.md)：原c0完整六点/CM角色给H/Q增秩≥5p−16、添ζp再乘p−1；各K扭正秩，无普遍上界。
-
-[R1304](results/R1304-original-Hurwitz-Klein-small-quotient-faithful-rank-and-root-numbers.md)：原c0给维h小商K非挠类及四项增秩≥φ(3^v)；Res底D₀、tame导子p^(2h)、根数(−2/p)沿文。R1310上界未排点。
 
 [R1306](results/R1306-original-Hurwitz-terminal-two-isogenies-and-Heisenberg-descent.md)：末核εω²、次末εω⁵；固定K₈例外外Z过末两箭头 iff[M(U)]=0。非零类在K₂例外外属唯一εω⁻¹单位线，全分母/Gaussian p局部零仅迫εω²类群，不排点。
 
