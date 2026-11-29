@@ -1,0 +1,41 @@
+name: Full family physical mean and signed trace-removing weight
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-exact-r150-finite-mean-gauge.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: visible-exact-r150-finite-mean-gauge
+  cancel-in-progress: false
+jobs:
+  complete:
+    if: github.repository == 'Rogerhu12/math-research-public' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_finite_signed_unbounded_positive_energy.py
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_finite_positive_mean_and_trace_gauge.py
+            /topics/visible-flex-exact-nearby/notes/2026-11-28-full-physical-multiple-shooting-inputs.json
+            /topics/visible-flex-exact-nearby/notes/full_delta_positive_ci/run-43615531666-1-full-real-delta-positive/evidence/full-delta-complete-positive-N97-high-inverse-summary.json
+            /topics/visible-flex-exact-nearby/notes/full_delta_positive_ci/run-43615531666-1-full-real-delta-positive/native-full-delta-complete-positive-N97-high-inverse.json.gz-1f3e5fa630f39a66-parts.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.14'
+      - name: Install pinned streaming parser
+        run: >-
+          python -m pip install --only-binary=:all: ijson==3.4.0.post0
+      - name: Original mean sources, root trace and trace-removing weight
+        shell: bash
+        run: |
+          set -euo pipefail
+          script=topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_finite_positive_mean_and_trace_gauge.py
+          sha256sum "$script"
+          python -u "$script"
