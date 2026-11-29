@@ -224,3 +224,7 @@ N_p=−Σ_T barρ(T)^p X(T)^(2p)y(T)S_{n−1}(x(T)³)，p=6n±1。
 ### R1076§11：原负二整Bloch–Kato对数格与固定首层jet
 
 在原普通射线和原de Rham标架内证明整对数格为p²O d_j；真实103首层类非零等价负二矩为单位，亦等价同一固定theta截面的p−3格非零modp。没有把单位性降成有理非零。 [同编号全文](results/R1076-original-shadow-prym-torsion-and-local-readers.md)。
+
+### R1067§141：真实p循环商的双簇、全线迹及互补驯系数
+
+每个真实循环商的倒数差、Jacobian密度及两簇分别核定；第一簇已在(a²)，逆簇/a读取固定非零邻接。原p+1全线迹精确化为n个指定驯系数，尚需原坏条件为该加权和多付一位。 [同编号全文](results/R1067-original-cyclic-traces-and-marked-miller-readers.md)。
