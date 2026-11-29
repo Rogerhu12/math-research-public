@@ -6,7 +6,7 @@
 
 根/课题README及H/log/open/notes已读，无AGENTS。公根/题规则blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / 35d9acd0fe2eb3c1d411383c804ee23dc8b44266；私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每次pull核差异、至少每小时真pull；变化只读差异即执行。每条结论即推，非快进即rebase再推，不force。单MD<100KB、H<10KB、open尽量<30KB、题<200MB；大可再生数组不入Git/Release，令牌仅CLI。子代理依根§16用gpt-6.2-astra/ultra。
 
-**16:45:04 UTC两库真实partial/sparse clone后pull --rebase成功**：run46285735178/job141417830453，公HEAD ed7a15af4743c85f2cb2c59028ee91ef1abdcee4，私HEAD b3fdc95b625616e54b901b6015e6462d48228672。以上三README blob全未变，已核读；QUEUE blob53d77c36b4fe8e0dae5e4ad4f91c41c051a3ce35，认领匹配true。认领原提交bcba8eadc56ebae21d4c3a5311c2940dfbe8fb2a：进行中（Astra-held10-f9f458c8-20261129 / 2026-11-29）；在math-research-public。下次双库实际pull安排17:35–17:40 UTC。
+**16:45:04 UTC两库真实partial/sparse clone后pull --rebase成功**：run46285735178/job141417830453，公HEAD ed7a15af4743c85f2cb2c59028ee91ef1abdcee4，私HEAD b3fdc95b625616e54b901b6015e6462d48228672。以上三README blob全未变，已核读；QUEUE blob53d77c36b4fe8e0dae5e4ad4f91c41c051a3ce35，认领匹配true。认领原提交bcba8eadc56ebae21d4c3a5311c2940dfbe8fb2a：进行中（Astra-held10-f9f458c8-20261129 / 2026-11-29）；在math-research-public。17:29 UTC已触发下一次双库实际pull，待真回执。
 
 13:26起本地执行器失联，17:07根实际exec仍No usable execution environment。失联期原每小时本地pull存在缺口；以上是远端真实clone/pull，既不更新失联工作树也不抹去旧缺口。根§8允许的小文本connector仅发布已审源码/标量；API读取不冒pull。最后本地公pull为1a397bdfeb254adc879f8eab3cb9b51b8fe112d5，私12:31:04为5f8c42b46764ecf1373acfd361b272fb523bb660，均规则未变。恢复立即保护未推源，再两库pull --rebase/读差异/核QUEUE。
 
@@ -23,7 +23,7 @@
 |S58接受锚续算|46285735179 / 141417905752|inspect141417830698成功，原完整Newton已启动|
 |S36原短窗|46261793947 / 141342917886|原科学步骤继续，315分钟点17:37 UTC；未见新接受|
 |普通22项G旧profile|46273797779 / 141380363059|原全Gwarm→目标→真DN→首fixed继续|
-|q20新4×16|46289401719 / prepare141429313784|完整节点/两网格全行对比实际执行，solve待prepare真通过|
+|q20新4×16|46289401719 / solve141430044877|prepare141429313784已真通过，完整新Newton启动|
 |q20原末态续算|46275715895 / 141386404967|同M24完整场/全H/1e−9门，不取消|
 |slow36自身低G共振|46283203558 / 141410022791|prepare成功；原全Newton→G目标→真DN/fixed继续|
 
@@ -55,7 +55,7 @@ S36/λ=.3754538333421505/M48：1717×145/48p，RMS1.9916980070261443e−7、phys
 
 [全记录](notes/2026-11-29-f9f458c8-q20-native-history.md)：原run46270725167/artifact15314708756保145×48/全24H；20步至2.5061752e−8未过1e−9。原Jv全6960行余量9.31e−23，更新逐位正确；七α原点两F相同、A/D/S正常；18552位置停止次数/fallback均同。精确输入量化排除node14/46模大步1e−7峰的该项解释。
 
-run46287880879/job141424566925真16+16局部核六项逐位0差，α1/8两半峰2.37796e−8，旧整段1.04008e−7。新held10-q20-parts4.yml已发布：保145原点，真原半步添144中点，全144对跨口/9物理节点/mean及原6960/新13872行先核，再4×16、60步上限/原1e−9全H/DP/mean→coupled/fixed。源记录的旧残差必须逐位复现；最终fine真接受后还原旧网格独立全行核。新网格首值不冒完整接受。原2×32长run46275715895仍运行，科学timeout20:26:30 UTC，不取消。
+run46287880879/job141424566925真16+16局部核六项逐位0差，α1/8两半峰2.37796e−8，旧整段1.04008e−7。新held10-q20-parts4.yml已发布：保145原点，真原半步添144中点，全144对跨口/9物理节点/mean及原6960/新13872行先核，再4×16、60步上限/原1e−9全H/DP/mean→coupled/fixed。源记录的旧残差必须逐位复现；最终fine真接受后还原旧网格独立全行核。prepare实际原/新norm=2.5061751991888343e−8/2.5061751991888412e−8，8真跨口全核；新网格首值非接受。原2×32长run46275715895仍运行，科学timeout20:26:30 UTC，不取消。
 
 最近q20规则实际pull读头88d4c366→f2d02b38a3a930b1d811c3dd7ef2b4c1e3f75695双README未变。R11旧tensor尚未与重生数组核同，不直接继承几何。
 

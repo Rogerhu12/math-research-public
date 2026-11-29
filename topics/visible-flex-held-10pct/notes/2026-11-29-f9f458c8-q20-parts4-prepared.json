@@ -1,0 +1,56 @@
+{
+  "run": 46289401719,
+  "job": 141429313784,
+  "source_head": "fba141cd19cdacbdb147ee3558ae902ac28fd9fe",
+  "source_sha256": "d79cf52719adf6c1b1873d559f76f19e99c131c96fd34925b128b33878105205",
+  "target_sha256": "bd4f7132739ce710f7e50465f62e6837118268ab44421208c74eca87068c21a0",
+  "physical_trace_preserved": true,
+  "direction": "parts2_to_parts4",
+  "source_node_count": 145,
+  "target_node_count": 289,
+  "state_components": 48,
+  "common_raw_nodes": 9,
+  "common_nodes_retained_exactly": true,
+  "old_nodes_retained_exactly": true,
+  "unchanged_nominal_RK_steps_per_physical_segment": 64,
+  "source_subspans": 2,
+  "source_steps": 32,
+  "target_subspans": 4,
+  "target_steps": 16,
+  "source_residual": {
+    "weighted_residual": 2.5061751991888343e-8,
+    "worst": {
+      "kind": "shooting",
+      "node": 14,
+      "row": 45
+    },
+    "full_row_count": 6960,
+    "physical_mean_height_to_cut": 0.02268424747976404,
+    "all_native_evaluations_returned": true,
+    "solve_tolerance": 1e-9,
+    "recorded_residual": 2.5061751991888343e-8,
+    "exact_recorded_residual_reproduced": true
+  },
+  "target_residual": {
+    "weighted_residual": 2.5061751991888412e-8,
+    "worst": {
+      "kind": "shooting",
+      "node": 28,
+      "row": 45
+    },
+    "full_row_count": 13872,
+    "physical_mean_height_to_cut": 0.02268424747976406,
+    "all_native_evaluations_returned": true,
+    "solve_tolerance": 1e-9
+  },
+  "port_comparison": {
+    "coarse_subspans": 144,
+    "fine_subspans": 288,
+    "nonunit_outer_port_ratios": 8,
+    "each_new_midpoint_uses_unscaled_physical_momentum": true
+  },
+  "accepted": false,
+  "nonlinear_updates": 0,
+  "source_worker_sha256": "36cf8235d42dfdb2477e6e709dfb721633ac39259b45aeadff2e13491e64864a",
+  "transfer_source_sha256": "b311d06b0e25b57aa2a7893fccd45803b2a216833a700482b4a56c0baf1a70d1"
+}
