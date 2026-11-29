@@ -67,6 +67,20 @@ def run(o):
             h=np.clip(p,-.0005,.0005)
             proj=np.einsum("tuc,uck->tk",h[...,None]*N,ang,optimize=True)/len(uu)
             shape.append(lift@(proj*np.where(freq,2.,1.)/(1+(freq/scale)**4)));labels.append((label,reg,scale))
+    if o.exchange:
+        # The actual all-circle peak and independently measured Schur peak are distinct orbits.
+        hotspots=[(.08817671517671517,2*half-1.517530324929109),(.0871875,.10211262428680516)]
+        for sign in (-1.,1.):
+            merit=sign*sch.copy()
+            for t0,u0 in hotspots:merit-=.001*np.exp(-((tt[:,None]-t0)/.055)**2-((uu[None,:]-u0)/.14)**2)
+            for _ in range(3):
+                i,j=np.unravel_index(merit.argmax(),merit.shape);t0,u0=float(tt[i]),float(uu[j]);hotspots.append((t0,u0))
+                merit-=.001*np.exp(-((tt[:,None]-t0)/.055)**2-((uu[None,:]-u0)/.14)**2)
+        for t0,u0 in hotspots:
+            win=np.exp(-((tt[:,None]-t0)/.038)**2)*(np.exp((np.cos(3*(uu-u0))-1)/.08)+np.exp((np.cos(3*(uu+u0))-1)/.08))[None,:]
+            h=.0008*win
+            proj=np.einsum("tuc,uck->tk",h[...,None]*N,ang,optimize=True)/len(uu)
+            shape.append(lift@(proj*np.where(freq,2.,1.)/(1+(freq/100.)**4)));labels.append(("local-normal",t0,u0))
     ds=np.stack(shape);ns=len(shape);sp=o.spans;mo=o.modes;ch=2*mo+1;nc=(sp-1)*ch;nd=nc+ns
     def design(t,u):
         V,U,A,B,D=rect(t,u);gg=target(t);gt=gg[:,None,:]
@@ -95,7 +109,16 @@ def run(o):
     def train_grid(a):
         tt=np.unique(np.r_[np.linspace(0,cap,sp+1),np.linspace(0,.36,41),np.linspace(.055,.115,22),cap*(np.arange(79+32*a)+(.29 if a else .63))/(79+32*a),.095])
         u=np.unique(np.r_[0.,half,(np.arange(83+32*a)+(.317 if a else .59))*half/(83+32*a),half-np.linspace(mat.PLATEAU,mat.JOINS[1],21+8*a)])
-        return design(tt,u)
+        orig_t,orig_u=tt,u
+        if o.exchange:
+            tt=np.unique(np.r_[tt,.08817671517671517,.0871875,.4678125])
+            u=np.unique(np.r_[u,2*half-1.517530324929109,.10211262428680516])
+        grid=design(tt,u)
+        if o.exchange:
+            it=np.searchsorted(tt,orig_t);iu=np.searchsorted(u,orig_u)
+            grid["previous"]={"t":orig_t,"u":orig_u,"q":grid["q"][it][:,iu],
+                              "rows":[(grid["rows"][j][0],grid["rows"][j][1][iu]) for j in it]}
+        return grid
     sets=[train_grid(k) for k in (0,1)]
     def predicted(d,x):
         return np.stack([q+J@x[ix] for q,(ix,J) in zip(d["q"],d["rows"])])
@@ -111,15 +134,33 @@ def run(o):
                 vh=np.stack((J[:,0],np.sqrt(2)*J[:,1],J[:,2],1.25*hj),axis=1).reshape(-1,len(ix))
                 rhs=np.stack((raw[:,0],np.sqrt(2)*raw[:,1],raw[:,2],1.25*hp),axis=1).ravel()
                 w=np.repeat(wt,4);H[np.ix_(ix,ix)]+=(vh.T*w)@vh;g[ix]+=(vh.T*w)@rhs
-        active=np.arange(nd) if mode=="joint" else np.arange(nc)
+        active=np.arange(nd if mode=="joint" else nc+6 if mode=="previous-joint" else nc)
         M0=H[np.ix_(active,active)];sc=1/np.sqrt(np.maximum(M0.diagonal(),1e-17))
         sm=sc[:,None]*M0*sc[None,:];sm.flat[::len(sm)+1]+=.0008
         p=np.zeros(nd);p[active]=-sc*solve(sm,sc*g[active],assume_a="pos",check_finite=False)
         if np.max(abs(p[nc:]))>2:p*=2/np.max(abs(p[nc:]))
         return p
     xp=np.zeros(nd);base=linear_peak(xp);short=[]
+    exch=module("3f95_strong_99958_schur_exchange") if o.exchange else None
     for mode in ("chart","joint"):
         x=np.zeros(nd);pk=base
+        if exch:
+            expanded=sets;sets=[d["previous"] for d in expanded];previous_peak=linear_peak(x)
+            q0=exch.fields(sets,x);best_ls=None
+            for power in (2,5,10,18,27):
+                p=proposal(x,"previous-joint" if mode=="joint" else mode,power);q1=exch.fields(sets,p)
+                a,val,slope=exch.maxray(q0,q1)
+                oldray=min(linear_peak(t*p) for t in (1.,.75,.5,.25,.125,.0625))
+                say("audited-old-weighted-direction",mode=mode,power=power,current=previous_peak,smallest_old_length=.0625,
+                    best_old_candidate=oldray,initial_max_derivative=slope,continuous_alpha=a,continuous_peak=val)
+                if val<previous_peak and (best_ls is None or val<best_ls[0]):best_ls=(val,p*a)
+            sets=expanded
+            if best_ls is not None and linear_peak(best_ls[1])<base:short.append((linear_peak(best_ls[1]),mode,best_ls[1]))
+            x,pk=exch.search(sets,mode,base,nc,sp,mo,x,say)
+            if pk<base:
+                for a in (1.,.75,.45,.20):short.append((linear_peak(a*x),mode,a*x))
+            say("material-shape-linear",mode=mode,before=base,after=pk)
+            continue
         for power in (2,5,10,18,27):
             p=proposal(x,mode,power);candidates=[]
             for a in (1.,.75,.5,.25,.125,.0625):
@@ -141,7 +182,7 @@ def run(o):
         for k,(x,y) in enumerate(keys[:2]):
             cf=(br.radial(ss,len(C)+1,x)@C)/(L*(b-a))**x;out[k][mask]=np.einsum("ik,ick->ic",cf,br.angular(d,u[mask],y),optimize=True)
         return out
-    def observed(t,u,x):
+    def observed(t,u,x,point=False):
         C=x[:nc].reshape(sp-1,ch);WW=W+np.tensordot(x[nc:],ds,axes=1);v,b,db=chart.angular(u,mo)
         g=target(t);peak=-1.;place=None
         for i in range(0,len(t),4):
@@ -156,7 +197,11 @@ def run(o):
                 a0,b0=paired(ss,ang,layer);V+=a0;U+=b0
             V=V.reshape(len(ts),len(u),3);U=U.reshape(V.shape)
             nv=(1+dr[:,:,0,None])*V+dr[:,:,1,None]*U;nu=du[:,:,0,None]*V+(1+du[:,:,1,None])*U
-            e=op(normmetric(nv,nu,g[i:i+len(ts),None,:]));ir,iu=np.unravel_index(e.argmax(),e.shape)
+            components=normmetric(nv,nu,g[i:i+len(ts),None,:])
+            if point:
+                if components.shape!=(1,1,3):raise ValueError("One physical site required")
+                return components[0,0]
+            e=op(components);ir,iu=np.unravel_index(e.argmax(),e.shape)
             if e[ir,iu]>peak:peak=float(e[ir,iu]);place=[float(ts[ir]),float(u[iu])]
         return peak,place
     # A canonical zero-step witness on a shifted guide validates both paired layers against the tensor evaluator.
@@ -168,6 +213,18 @@ def run(o):
         E,F,G=dot(V,V),dot(V,Wu),dot(Wu,Wu);l,m,g=[dot(n,v) for v in (A,B,D)]
         tr=(G*l-2*F*m+E*g)/area**2;K=abs(tr)/2+np.sqrt(np.maximum(0.,tr*tr/4-(l*g-m*m)/area**2))
         return dict(K=float(K.max()),support=float((-dot(P,n)).min()),area=float(area.min()),height=float(P[...,2].min()),norm=float(np.linalg.norm(P,axis=2).max()),mixed=float(np.hypot(np.linalg.norm(P[...,:2],axis=2)+2.197,abs(P[...,2])+.233).max()))
+    if o.exchange:
+        test=np.zeros(nd);i=np.arange(nc)
+        test[:nc]=.000025*np.sin(1.21*i+.8)/(1+np.tile(np.r_[np.arange(mo+1),np.arange(1,mo+1)],sp-1)/5)
+        test[nc:]=.17*np.cos(.37*np.arange(ns)+.4)
+        eps=.0004;worst=0.
+        for locrow in (0,1):
+            data=sets[locrow];i,j=np.unravel_index(op(data["q"]).argmax(),data["q"].shape[:2])
+            ix,J=data["rows"][i];tt=data["t"][i:i+1];uu=data["u"][j:j+1]
+            a0=observed(tt,uu,-eps*test,True);a1=observed(tt,uu,eps*test,True)
+            actual=(a1-a0)/(2*eps);theory=J[j]@test[ix];err=float(np.max(abs(actual-theory)));worst=max(worst,err)
+            say("actual-field-jacobian-fixture",grid=locrow,t=float(tt[0]),u=float(uu[0]),observed=actual.tolist(),predicted=theory.tolist(),max_error=err)
+        if worst>2e-8:raise ArithmeticError("Actual complete field first-jet Jacobian mismatch")
     options=[]
     for pred,mode,x in sorted(short,key=lambda q:q[0]):
         C=x[:nc].reshape(sp-1,ch)
@@ -217,5 +274,5 @@ def run(o):
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     for k in ("collar","port","frozen","seed","core","overlay","out"):p.add_argument(k,type=Path)
-    p.add_argument("--spans",type=int,default=20);p.add_argument("--modes",type=int,default=16);p.add_argument("--baseline",type=float,required=True)
+    p.add_argument("--exchange",action="store_true");p.add_argument("--spans",type=int,default=20);p.add_argument("--modes",type=int,default=16);p.add_argument("--baseline",type=float,required=True)
     run(p.parse_args())
