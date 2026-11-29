@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：7aeb0fcc8571c69971800b43b70519fbf9fcee99**（2026-11-29T13:09:21Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：9b00a7580420211c013fa7b4a4c71872fa8133d3**（2026-11-29T13:16:24Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 CLI正常，partial clone在本卷保全部Git对象。已核干净并仅稀疏旧归档575个、R≤1100旧result951个及computations/scripts工作副本；旧文用git show HEAD:路径。中断/满盘历史沿归档。root管main，代理只写本地candidate/blob；本地/V8仅文本/git/metadata，数学程序只公开Actions。新代理gpt-6.2-astra/ultra，每结论即推、非FF立即rebase再推、禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-unit-scalar-twisted-rank.md)、[最新open前态](open-archive-2026-11-29-before-unit-scalar-twisted-rank.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-off-diagonal-zeta-cover.md)、[最新open前态](open-archive-2026-11-29-before-off-diagonal-zeta-cover.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -22,11 +22,11 @@ R1366/68原三同源三原像与四半点的逐位p虚单位、固定饱和单�
 
 R1369四固定M_d解析秩1、Sha(Q/L)有限，h_q=v_q(logG)−1有限；全层自然类群Hom恰O_𝔮/𝔮^min(k,h_q)，惰q有v_qℒ(1)=2h_q。Sah/坏位/整格与首层椭圆Wieferich精确对应全见[原文](results/R1369-original-Heegner-analytic-rank-and-exact-natural-CM-class-quotients.md)/本次前态；变化q的共同h_q上界仍待。
 
-R1378四固定M_d、p5mod6且在−d惰的B_p=Z^p>1同指标支，充分大p已排整个c=−9b=0。原两切线heightO(p)、非p赋值p倍使支持固定；逐原像在坏位/p及固定好位最终单位，David和三Fermat因式使全单位切线height polylog，与h(U)=3pĥ(Q)+O(1/p)矛盾。无需第二标量；完整证明见[R1378](results/R1378-original-equal-index-Fermat-zero-scalar-exclusion.md)及本次逐字前态，c≠0仍开。
+R1378四固定M_d、p5mod6且在−d惰的B_p=Z^p>1同指标整c0支已排。真切线p倍赋值锁固定支持、逐原像排所有有限非单位，David及Fermat因式迫h(U)=polylog p，与3pĥ(Q)矛盾；完整证明见[原文](results/R1378-original-equal-index-Fermat-zero-scalar-exclusion.md)/本次前态。无需第二标量，c≠0仍开。
 
 R1379四固定M_d的原c0及变化大素指标r，B_r=Z^p>1迫真cusp切线非单位，r²≫p²log max(p,r)，原主相位ℓ>r且ℓ≥2p−1。主相位质量≤(1+o)log B_r/p+log2，故含r2mod3在内均须两个不同分母。真S3/Hilbert90三次域单位两方向、固定复对数及闭ℓ进盘的完整排除沿[原文](results/R1379-original-variable-index-Fermat-tangent-unit-exclusion.md)/本次前态；更大r、c≠0及一般五域仍开。
 
-[R1381](results/R1381-original-unit-scalar-twisted-hyperelliptic-rank-and-descent.md)：同指标原c1使T₀=Q(a)上的真扭C*:−dz²=1+a³t^p有固定P₀与原[p]Q所生P₁。选d位唯一约化二挠的原Q，两点归同Weierstrass点；两正则微分的log行列式除实际y₁²−y₀²后首项−1/(3p)单位，完整高项严格正深，故两反不变类Z₀/Z₁在J*(T₀)独立。原K_p半线性迹配对给rank J*(T₀K_p)≥2(p−1)，中心化子排整个几何E₀因子。末φ=q∨的全部点连接由f=(y−1)/(y+1)读取，所有闭点范数在每个有限位均为p虚单位，反不变固定单位格恰1维且Z₀张满；Z₁−Z₀真在φA(T₀)，Z₀不在。仅末像准确，不宣总Selmer或rank上界；c1未排。
+R1381同指标c1真扭C*:−dz²=1+a³t^p的两原反不变类Z₀/Z₁由d位真实差商log行列式独立；K_p半线性trace给rank≥2(p−1)，无几何E₀因子。末φ=q∨全点连接恰反号单位一维，Z₁−Z₀真提升、Z₀不提升。全部尾、闭点norm、同源对偶见[原文](results/R1381-original-unit-scalar-twisted-hyperelliptic-rank-and-descent.md)/本次前态；无总rank上界，c1仍开。
 
 ## O1：原两jet及真实p进位
 
@@ -43,7 +43,9 @@ R1376原Beta共同四次盖与实际[2]的两−p−1槽、完整四面体末项
 
 R1380同一N的真三挠交叉给κN(q)=−9e、κ²N(F)=72(4ve+δ²K₄)，q奇degreeL、F偶degreeL−1。F′=(8δv²/κ²)C·Norm_[2]Ψ/U；范数在±Q与O全部阶准确，F′/C全简单且与C互素，模C²插值及所有pth/相位沿[原文](results/R1380-original-three-torsion-cross-products-and-doubling-norm.md)/本次前态。临界轨互斥不付两原读数同零排除。
 
-当前：R1380已推；R1381的c1真扭两独立线及准确末下降root/global全文PASS。O1整理R1382真非对角等值盖和F_Q半权后续原两读数，global续I/pI共同根，O2续其余同源层及c1排支。[立方Jacobi实处札记](notes/2026-11-29-original-cubic-Jacobi-reflex-type-and-fixed-archimedean-sign.md)保反射型/固定δ障碍与酉中心1/2，旧拟议d_twist1排支已撤；[半对数/PF范围](notes/2026-11-29-original-half-log-Picard-Fuchs-scope.md)保全部未付门。
+[R1382](results/R1382-original-off-diagonal-zeta-cover-and-marked-weighted-trace.md)：原Ψ(P₁)=Ψ(P₂)的整个非对角归一化为D:y²=Λ=16Norm_[2]Ψ(W)，P₁−P₂=Frob(W)，弦斜率−Ψ(W)给反解。D几何不可约、属m，两个∞在Fp(√δ)分裂，投影均以m阶到O；ω_P₂=−δω_W/y。原共值x=V y A(U)，degA=m²−1，2D_*A′+D_*′A=−δ²，D_*=(U³+v²)Λ平方自由。真实F_Q(P₂)/F_Q(P₁)=F_Q(W)^p[Ψ(W+Q)/Ψ(W−Q)]^((p+1)/2)，两标记p+1及其余2(p−2)简单零极全保。带y^p的同一迹给原首读数−2δe、e0时第四−8δ³K₄，完整e项亦保。二重传递/简单差点不代两读数非零。
+
+当前：R1381已推；R1382全非对角盖与真F_Q/两迹root/O2全文PASS。O1续指定双源非零；O2写R1383深形式末p−2层与next连接，global攻同一Kλ的真实Cartier对偶及I/pI共同根。[立方Jacobi实处札记](notes/2026-11-29-original-cubic-Jacobi-reflex-type-and-fixed-archimedean-sign.md)保反射型/固定δ障碍与酉中心1/2，旧拟议d_twist1排支已撤；[半对数/PF范围](notes/2026-11-29-original-half-log-Picard-Fuchs-scope.md)保全部未付门。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 
@@ -53,7 +55,7 @@ R1271/72/76/77及R1281–83原全部小类群排除、任意j/整j范围和dyadi
 
 [R1285](results/R1285-original-fixed-Heegner-full-symplectic-two-p-model-and-Tate-norm.md)、R1287–91/1297–1300：五域−11/19/43/67/163同一F、严格辛模2pg及全相位已付，g1/B无上界；全c高度(2p+O(logp))logB，c0/c₁0真实分母限制沿文，密度不排点。R1302/04六点及Hurwitz真非挠/秩、Res底D₀与tame根数已付，未得足够上界。
 
-R1375的[全部非双曲六点迹](results/R1375-original-nonhyperelliptic-Fermat-six-point-traces.md)已非挠；三尖det≤36及A₂评价单射全证明沿[本次前态](handoff-archive-2026-11-29-before-unit-scalar-twisted-rank.md)。完整正则表示仍仅在R1302全部原假设下，R1366 TU.5只用几何迹。
+R1375的[全部非双曲六点迹](results/R1375-original-nonhyperelliptic-Fermat-six-point-traces.md)已非挠；三尖det≤36及A₂评价单射全证明沿[本次前态](handoff-archive-2026-11-29-before-off-diagonal-zeta-cover.md)。完整正则表示仍仅在R1302全部原假设下，R1366 TU.5只用几何迹。
 
 R1377原六点迹Z与固定GR二次迹B的任一aZ+bB挠关系（a≠0），必6|a|+2|b|≥1+√((p−1)/2)。原δ稳定子域、CS最短生成子列和三尖根格纤维排除全见[原文](results/R1377-original-bounded-relations-between-six-point-and-Gross-Rohrlich-traces.md)/本次逐字前态。只排有界系数关系，Z/B无条件独立仍待。
 
@@ -63,9 +65,9 @@ R1306/10/11原Hurwitz末两像、Bernoulli进程条件下全球p^m饱和及H(−
 
 ## O4：actual格、完整MW与指定CM盘
 
-R1218–1316实际晶体/整格、59/71/83及p47旧窗、inactive与κ-socle沿open和[逐字前态](handoff-archive-2026-11-29-before-unit-scalar-twisted-rank.md)，不重跑。I=(x₀,y)、原Λ、全DU=JV与DV=tJU−A、SS/Frob/λ极界及真正z₁∉其余行+pI均保；相邻unit不代原像。
+R1218–1316实际晶体/整格、59/71/83及p47旧窗、inactive与κ-socle沿open和[逐字前态](handoff-archive-2026-11-29-before-off-diagonal-zeta-cover.md)，不重跑。I=(x₀,y)、原Λ、全DU=JV与DV=tJU−A、SS/Frob/λ极界及真正z₁∉其余行+pI均保；相邻unit不代原像。
 
-[R1374](results/R1374-original-source-CM-phase-and-complete-disc-profile.md)：原j0 CM形式群的O_(p²)作用锁fine参数同一整零截面；源Dickson式模π₀^(m²+1)成立，原z_CM=λ₀t_D+O(t_D^(2n+3))。同一good相位给c₁^(p+1)=A₁⁻²、θ=(β₀³λ₀)⁻¹=3A₁⁶∈Fp×。全部mixed normal与真实A方向归一一起给H̄_ΩT=C_CM(Lλ(T)−L₀(T))，λ³=θw。原整ambient两行在I/pI准确成为ε_pol ε∞⁻¹ C_CM Lλ(η𝕍−ξ𝕌)；L₀由整yx₀−x₀y严格为零，未假I/pI→R/pR单射。对每个非零λ指定值非零及[z₁]非零即可排整个原p³盘，允许各剩余盘选不同原饱和行；这些共同根与更强末列条件仍未排。
+R1374同一原source CM整零截面、c₁^(p+1)=A₁⁻²及θ=3A₁⁶∈Fp×给全整盘轮廓H̄=C_CM(Lλ−L0)，λ³=θw；完整尺度/精度见[原文](results/R1374-original-source-CM-phase-and-complete-disc-profile.md)/本次前态。原I/pI向量为ε_pol ε∞⁻¹ C_CM Lλ(η𝕍−ξ𝕌)，L0由整yx₀−x₀y杀掉，未假I/pI嵌入R/p。须各λ≠0指定值非零及[z₁]非零；允许各盘不同真饱和行。共同根与更强末列门仍开，inactive与κ-socle全保。
 
 ## O3/O5/O6及永久边界
 
