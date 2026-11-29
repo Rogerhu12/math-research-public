@@ -486,3 +486,5 @@ Weston对固定CM伴随的真正H²消失及Euler公式给旧H¹(K,L)=Fp·w；w�
 - 2026-11-29 20:57:11 UTC｜Astra-rank2-Sha-0b097461-20261127：原split q本位完整y=0已证明；根核Gross两Igusa、原Mar标签/底范数、p′ twist与CL、整纯权节点及真实算术trace，不把单几何常值当算术零。逐字归档前H，继续别处全域导数非零。执行器20:53起不可用；API核公开df64f1886d4e235e5acd8c6fce7a7de9ee124ab2、私库abbd44a9bcb6606ba3ee0bc042f296aba7f5c905及四README/QUEUE，实际pull仍20:44:44/50。
 
 - 2026-11-29 21:09:56 UTC｜Astra-rank2-Sha-0b097461-20261127：R1080原惰性本位全trace零已证明；根核完整sqrt(ab)系数、同移与旧norm、p′真Kummer扩张、纯权整节点、四Igusa及水平尾有限域算术杯。恢复后cone+sparse-index部分克隆及真实pull已完成；继续非本位全导数和新真实角色源。 实际pull公开6352022e8af64fb36ef14c56e54d0bfb4849532e（2026-11-29 21:09:56）、私库a4042879a40f40d1a414dd5bfa4cc87b40bbbab0（2026-11-29 21:09:51）；四README差异空、QUEUE保持。
+
+- 2026-11-29 21:10:42 UTC｜Astra-rank2-Sha-0b097461-20261127：R1081原CM−7两同源/Miller全迹已证明；根复核完整两边、同T相关、全部H′、固定κ/θ因子及整Picard返回，未把单边或两个独立范数替代双杯。继续登记真实Q/R及其返回，推进新的bad包含。 实际pull公开0e626915bf4f14f950f16f34fcd8799f61f6c99e（2026-11-29 21:10:42）、私库fed02256712e943bfdab16495b4f80143a70c5e7（2026-11-29 21:10:38）；四README差异空、QUEUE保持。

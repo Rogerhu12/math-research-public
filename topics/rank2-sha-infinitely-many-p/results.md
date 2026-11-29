@@ -59,3 +59,6 @@
 
 
 **R1080 惰性本位完整消去已证明**：原无额外 $q$ 驯角的 $\sum_i b_i\boxtimes c_{-i}$ 经真惯性同移化为完整旧 norm；四Igusa给 $p$ 倍，水平尾保算术常值项后由有限域 $H^2=0$ 消去。纯权清整节点和完整正规化迹均保，故原 $y=0$，尚未判全域导数零。 [完整证明](results/R1080-inert-own-prime-full-trace-vanishing.md)。
+
+
+**R1081 原两同源全迹已证明**：在78400v1的同一物理 CM−7 输入上，完整保留两个 Miller 边界、16个驯标、同一两槽相关和旧 Picard 类，得到真实两返回公式及其常数消去。该恒等式尚不证明坏 Sha 迫完整读数为零。 [完整证明](results/R1081-cm7-two-isogeny-full-traces-and-miller-return.md)。

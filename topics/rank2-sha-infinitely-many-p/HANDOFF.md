@@ -12,8 +12,8 @@
 ## 实际同步与执行器
 
 最新成功实际pull --rebase（2026-11-29）：
-- 公开21:09:56 UTC，main 6352022e8af64fb36ef14c56e54d0bfb4849532e。
-- 私库21:09:51 UTC，main a4042879a40f40d1a414dd5bfa4cc87b40bbbab0。
+- 公开21:10:42 UTC，main 0e626915bf4f14f950f16f34fcd8799f61f6c99e。
+- 私库21:10:38 UTC，main fed02256712e943bfdab16495b4f80143a70c5e7。
 四README依次blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；差异空，QUEUE正确。
 20:53–20:57执行器再次失联，备用API保存惰性扩展c7a5057和split排除2036487，从未计作pull。恢复后确认旧临时树已丢，采用cone+sparse-index重建；21:01:54/58两库实际pull成功，已推文本全在main。后续每条结论按上列最新实际读点继续终端push，非FF实际rebase重推。
 当前工作树为/dev/shm/rank2-public-worktree-20261129-2058、rank2-private-worktree-20261129-2058，.git各在树内，根两链接同步；blob:none/单main/64历史、cone与sparse-index，公开仅本题results/notes及父级文本，私库仅本题父级README。总占用公开62MB、私库28MB。未删除别人文件；[恢复记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)保前史。
@@ -30,7 +30,7 @@
 ## 固定CM−7及原Picard路线
 
 [CM−7原输入](notes/2026-11-29-cm7-real-characters-and-old-cohomology-line.md)已证E=A¹⁰=78400v1二下降rank≥2；物理B=A⁵全V/F/U保16真标，固定D²logF≠0，β-Kummer真L=(d/e)χ8；Weston旧H¹=Fp·w、H²=0。
-正在登记真实两同源/Miller全迹、纯π塔Q、固定H的α差R及其完整返回：H第二权e_B²无θ；无λ的新函数并不自动给坏Sha⇒杯零。新有限核核查回到原两旧返回线，不把它当独立非零门。完整稿在持久checkpoints；继续原坏包含或新输入。
+[R1081两同源全迹](results/R1081-cm7-two-isogeny-full-traces-and-miller-return.md)已登记；继续纯π塔Q、固定H的α差R及其完整返回：H第二权e_B²无θ；无λ的新函数并不自动给坏Sha⇒杯零。新有限核核查回到原两旧返回线，不把它当独立非零门。完整稿在持久checkpoints；继续原坏包含或新输入。
 [R1078 Picard续](results/R1078-original-picard-cup-and-tate-shifted-return.md)§§57–60保整Pic/p、两轴乘积/真Tate移位、同X全局范数判据、原z₀raw=−(2/3)Uβraw及一次p成本；Robert主圆分回返不是新非零。R1078§§38–40、R295§57原持久草稿未推仍待取回，不能假登记；旧卷近100KB勿追加。
 
 ## 原389全Cartan与扭曲单位
