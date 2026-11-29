@@ -90,14 +90,14 @@ function angular(n,kind){
  }
  return rows
 }
-function radial(n){
+function radial(n,includeInlet=false){
  const R=dec(1.0482754171890625),b=dec(.45),H=dec(.96),dh=sub(dec(.7266922510173695),H),
  L=dec(1.4679531693636219),frac=dec(.44),st=div(one,pt(n));
  const v=integrate(one,n,x=>sincos(mul(pi,S(x))),98);
  const c=div(sub(R,b),mul(L,v.total[0]));
  const rows=[];
  for(let i=0;i<n;i++){
-  if((i+1)/n<frac[0])continue;
+  if(!includeInlet&&(i+1)/n<frac[0])continue;
   const t=hull(scale(i,st),scale(i+1,st)),w=S(t),x=mul(t,sub(one,t)),
     w1=div(scale(30,sq(x)),L),w2=div(scale(60,mul(x,sub(one,scale(2,t)))),sq(L)),
     [ss,cc]=sincos(mul(pi,w)),ir=v.cells[i][0],ic=v.cells[i][1];
@@ -107,22 +107,26 @@ function radial(n){
  }
  return rows
 }
-function prove(nt=768,nu=512,kind='pairs'){
+function prove(nt=768,nu=512,kind='pairs',incoming=null){
  if(kind!=='pairs'&&(!Number.isFinite(Number(kind))||Number(kind)<0||Number(kind)>1))throw Error('invalid turning sleeve');
  const core=dec(kind==='pairs'?.60:.64),reach=dec(.115),K=dec(8.65);
- const meridians=radial(nt),u=angular(nu,kind);
+ const meridians=radial(nt,!!incoming),u=angular(nu,kind);
  const out={kind,nt,nu,boxes:0,area:9,minrho:9,z:9,W:9,norm:0,mixed:0,minSylvester:9,maxOffset:0,gram_upper:0};
  for(const {i,r,z,v,vz,a,az,w,w1,w2} of meridians){
-  if(z[0]<=.8)throw Error('high axial germ');
+  const change=incoming?incoming(i,nt,nu):null;
+  if(!incoming&&z[0]<=.8)throw Error('high axial germ');
   const gram=[];
   for(let j=0;j<nu;j++){
    const [p,q,d]=u[j];
    const P=[add(r,mul(w,p[0])),mul(w,p[1]),z],V=[add(v,mul(w1,p[0])),mul(w1,p[1]),vz],
     U=[mul(w,q[0]),add(r,mul(w,q[1])),zero],A=[add(a,mul(w2,p[0])),mul(w2,p[1]),az],
     B=[mul(w1,q[0]),add(v,mul(w1,q[1])),zero],D=[sub(mul(w,d[0]),r),mul(w,d[1]),zero];
+   if(change){const jets=[P,V,U,A,B,D];for(let k=0;k<6;k++)for(let ax=0;ax<3;ax++)jets[k][ax]=add(jets[k][ax],change[k][ax][j])}
+   const height=P[2],pos=x=>[Math.max(0,x[0]),Math.max(0,x[1])],clip=(x,m)=>[Math.min(x[0],m[0]),Math.min(x[1],m[1])];
+   const diff=pos(sub(height,dec(.78))),small=clip(diff,dec(.02)),axial=add(div(sq(small),dec(.04)),pos(sub(diff,dec(.02))));
    const N=cross(U,V),ar=sqrt(dot(N,N)),nn=N.map(x=>div(x,ar));
    const rho=sqrt(add(sq(P[0]),sq(P[1]))),wxy=sub(one,div(core,rho));
-   const W=add(mul(wxy,add(mul(P[0],nn[0]),mul(P[1],nn[1]))),mul(sub(z,dec(.79)),nn[2]));
+   const W=add(mul(wxy,add(mul(P[0],nn[0]),mul(P[1],nn[1]))),mul(axial,nn[2]));
    const E=dot(V,V),F=dot(V,U),G=dot(U,U),l=dot(nn,A),m=dot(nn,B),h=dot(nn,D);
    gram.push([E,F,G]);
    let sy=9;
@@ -130,14 +134,14 @@ function prove(nt=768,nu=512,kind='pairs'){
     const XX=add(mul(K,E),scale(sign,l)),XY=add(mul(K,F),scale(sign,m)),YY=add(mul(K,G),scale(sign,h));
     sy=Math.min(sy,XX[0],sub(mul(XX,YY),sq(XY))[0]);
    }
-   const size=sqrt(add(sq(rho),sq(z))),mixed=sqrt(add(sq(add(dec(2.194),rho)),sq(add(dec(.233),z))));
+   const size=sqrt(add(sq(rho),sq(height))),mixed=sqrt(add(sq(add(dec(2.194),rho)),sq(add(dec(.233),height))));
    const Jh=sub(mul(P[0],nn[1]),mul(P[1],nn[0])),Bh=add(sq(nn[0]),sq(nn[1]));
    // rho_v >= rho-r holds on the whole normal segment. Either this
    // sufficient ratio or the full differential condition may pay each box.
    const ratio=div(mul(core,sq(Jh)),mul(add(one,Bh),mul(sq(sub(rho,reach)),sub(rho,reach))));
    const offset=Math.min(div(add(scale(.5,core),reach),rho)[1],ratio[1]);
    out.boxes++;out.area=Math.min(out.area,ar[0]);out.minrho=Math.min(out.minrho,rho[0]);
-   out.z=Math.min(out.z,z[0]);out.W=Math.min(out.W,W[0]);out.norm=Math.max(out.norm,size[1]);
+   out.z=Math.min(out.z,height[0]);out.W=Math.min(out.W,W[0]);out.norm=Math.max(out.norm,size[1]);
    out.mixed=Math.max(out.mixed,mixed[1]);out.minSylvester=Math.min(out.minSylvester,sy);
    out.maxOffset=Math.max(out.maxOffset,offset);
   }
@@ -153,6 +157,7 @@ function prove(nt=768,nu=512,kind='pairs'){
   }
   // The right germ can be active only inside the last .0001 physical units.
   // A convex combination of both target intervals is enclosed by their hull.
+  if(incoming&&i/nt<.0001/1.4679){e=hull(e,one);g=hull(g,[1.03,1.08])}
   if(i/nt>1-.0001/1.4679-1/nt){e=hull(e,one);g=hull(g,sq(dec(.45)))}
   const den=sqrt(mul(e,g)),maxabs=x=>Math.max(-x[0],x[1]);
   for(const [E,F,G] of gram){
@@ -161,10 +166,12 @@ function prove(nt=768,nu=512,kind='pairs'){
    out.gram_upper=Math.max(out.gram_upper,v)
   }
  }
- out.pass=out.area>.015&&out.W>.115&&out.norm<1.879&&out.mixed<3.759&&out.minSylvester>0&&out.maxOffset<1;
+ out.pass=out.z>.348&&out.area>.015&&out.W>.115&&out.norm<1.879&&out.mixed<3.759&&out.minSylvester>0&&out.maxOffset<1;
  return out
 }
 if(typeof module!=='undefined'&&require.main===module){
  const row=prove(Number(process.argv[2]||768),Number(process.argv[3]||512),process.argv[4]||'pairs');
  console.log(JSON.stringify(row));if(!row.pass)process.exitCode=1
 }
+
+if(typeof module!=="undefined")module.exports={prove,pt,dec,hull,ball,add,sub,neg,sq,mul,scale,div,sincos,angular,pi,U,one,zero};
