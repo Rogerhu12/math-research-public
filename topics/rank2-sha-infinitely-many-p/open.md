@@ -61,3 +61,7 @@ R1078§§29–30已付全Miller Gauss号、物理双Cartan角及惰性p的BSS整
 ### R1078§32：真实两角形式的首项与固定第一Cartan后的原邻点非恒
 
 保原Miller与两条完整L权，实际Tate商给各Weil分量首项非零和j=0多数帧非零。固定原驯帧与第一Cartan后，满级Brandt正规谱使第二水平邻点值非恒；一般SL₂轨道能给非零，但未把它偷换成指定第二K-Cartan。 [同编号全文](results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)。
+
+### R1077§43：全双二次迹格、两七图与完整Gauss相位
+
+真g=(Trz,Trdz)把原36b导子格精确送252O²；完整Fourier常数+9072、边际+72及导子126的+126 Gauss均逐处核定。两个实际单极的固定权三导非零，但尚须原平滑及四单位投影。 [同编号全文](results/R1077-e63-biquadratic-cocycles-and-integral-anti-moments.md)。

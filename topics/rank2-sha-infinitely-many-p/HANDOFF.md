@@ -9,10 +9,10 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-integral-all-depth-readers.md)保至R295§51/R1077§42/R1078§31及全部归档链；[此前完整open](open-before-full-f-and-horizontal-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
 
-- 最新实际pull --rebase：公开10:04:43 UTC/main cae4c0542df921d432eae9abfd73a6a4ed6c4922（2026-11-29），私库10:04:48 UTC/main 583d73ab75abb652356e54fd4c54eafef9d2bb27（2026-11-29）。
+- 最新实际pull --rebase：公开10:23:04 UTC/main 7d59ec607fa065991aba2eebf01be93ce6050411（2026-11-29），私库10:22:54 UTC/main d30da149df2f21893820372a5099126164ed1b4b（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
-两库blob:none/sparse-index，不加depth1；持久树与refs在rank2-git-persistent-20261129-0827，objects暂存/dev/shm，09:15已于断连后用部分克隆补齐。环境事故和一小时pull延误逐字保此前H及[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
-已推R295至§53、R1077至§42、R1078至§32。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
+两库blob:none/sparse-index，不加depth1；refs持久存于rank2-git-persistent-20261129-0827，公开工作树与objects在/dev/shm。10:08断连丢临时对象，10:12部分裸克隆恢复；10:22盘满pull失败，10:26逐文件hash核后迁已推工作树释放空间，草稿未动。环境事故和一小时pull延误逐字保此前H及[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
+已推R295至§53、R1077至§43、R1078至§32。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -23,9 +23,9 @@ R1067的原野Weil、全native低矩及三差与原I³槽结论、旧卷位置�
 
 ## 新固定 E63 输入与未闭主桥
 
-R1077已登记至§42，全文见 [E63完整源](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)、[原O母量续卷](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)及 [七同源与同处派生类](results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
+R1077已登记至§43，全文见 [E63完整源](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)、[原O母量续卷](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)及 [七同源与同处派生类](results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
 E63两点由5/11二下降独立；κ=2−δ、D=252、h=D/κ。完整ε63、253平滑、真实θ、usual全Selmer s≥2且坏s≥4保全；JLK两变量及局部整基给两位真实I^s，不借全域自由假设。固定R_h(ξ)=0、R′_h(ξ)≠0，全部π/β纤维与κ²四十二标记已付；固定Cauchy全矩不得代原单槽。
-§§27–38的全七线、同处杯、真D4双CM及逐水平BF行列式保此前H。§39真两普通位消E′单位主元，系数在(X,Y²)^(s−1)、f主导在(X,Y²)^s，坏W阶≥8；不可删二阶秩一补偿。§40完整圆分CM主猜想给倍率/大对数节点单位。§41真三变量W=0保H²全部Smith因子，pr_E z=u·Z_Robert且u(0)≠0，识别整个原两变量平面。§42保F完整驯导子、单位和两分歧Gauss，CS有界测度等同原Rankin切片，坏高阶移到同一母。独立原O/T²和完整混合二阶非零未付。七同源卷97KB，下节另卷。
+§§27–38的全七线、同处杯、真D4双CM及逐水平BF行列式保此前H。§39真两普通位消E′单位主元，系数在(X,Y²)^(s−1)、f主导在(X,Y²)^s，坏W阶≥8；不可删二阶秩一补偿。§40完整圆分CM主猜想给倍率/大对数节点单位。§41真三变量W=0保H²全部Smith因子，pr_E z=u·Z_Robert且u(0)≠0，识别整个原两变量平面。§42保F完整驯导子、单位和两分歧Gauss，CS有界测度等同原Rankin切片，坏高阶移到同一母。独立原O/T²和完整混合二阶非零未付。新[双二次余循环卷](results/R1077-e63-biquadratic-cocycles-and-integral-anti-moments.md)§43核真迹格g(36bO_F)=252O²、全Fourier常数+9072、原边际+72与Gauss126=+126；实际未平滑单极非零，仍须全平滑/四单位。
 
 
 ## 原 S 的独立直接门
