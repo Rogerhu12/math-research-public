@@ -99,7 +99,7 @@ def probe(trace, ports, d, mesh, rule, gm, angles, radius):
     E,G=gm.T
     profile=np.sqrt(E)/G
     rows=[]
-    cuts=np.unique([int(np.argmin(abs(mesh-t))) for t in (.02,.04,.075,.125,.25,.375,.4,.45,.5,.6,.75,.875,.925,.96,.98)])
+    cuts=np.unique([int(np.argmin(abs(mesh-t))) for t in (.02,.04,.075,.115,.125,.16,1/6,.18,.25,.375,.4,.45,.5,.6,.75,.875,.925,.96,.98)])
     for k in cuts:
         if not 0<k<len(h):
             continue
