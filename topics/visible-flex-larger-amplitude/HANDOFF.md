@@ -24,7 +24,6 @@ root于2026-11-29T19:08:42.367199+00:00在公共Actions临时partial sparse clon
 ## 各原runner真实规则读取与实际运行
 
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) e2007954fc771545c4d93ef45e219ee079f3d55f
-<!--run121-compensated-common-rotation-short-gc-->121 [实测](notes/run121-compensated-common-rotation-short-gc-46285742402-1.json) 双README真pull 2863d75a2d11bc0d2ff164fb70233e3fff899799
 <!--run122-curved-dwell-true-metric-triples-long-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-long-gc-46287467262-1.json) 双README真pull cdd841a567955ecb0fa011fcbec069ebc10730c3
 <!--run122-curved-dwell-true-metric-triples-middle-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-middle-gc-46287467262-1.json) 双README真pull 8a06d4e86b98aa22ce7c1f966e8a7814e743863a
 <!--run122-curved-dwell-true-metric-triples-short-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-short-gc-46287467262-1.json) 双README真pull 2fec7c715c83f729b04fdcb59b7de066a5209822
@@ -40,3 +39,4 @@ root于2026-11-29T19:08:42.367199+00:00在公共Actions临时partial sparse clon
 <!--run124-fixed-analytic-guide-complete-spheres-enriched-forward-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-enriched-forward-46296788551-1.json) 双README真pull 3b2c0194fe0ff2fc9a63d12294c7c6781f1185ed
 <!--run124-fixed-analytic-guide-complete-spheres-standard-forward-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-standard-forward-46296788551-1.json) 双README真pull 99c6a4779d853fd7422ba8e08dc4919a4c8a7145
 <!--run121-compensated-common-rotation-long-gc-->121 [实测](notes/run121-compensated-common-rotation-long-gc-46285742402-1.json) 双README真pull 2bf75ef2d540eb15b69ae2173d6c257a23cc5fc1
+<!--run121-compensated-common-rotation-short-gc-->121 [实测](notes/run121-compensated-common-rotation-short-gc-46285742402-1.json) 双README真pull 853bc2ed32d6a89bd07d05d18e372d041bb19c22
