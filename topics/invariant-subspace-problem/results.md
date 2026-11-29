@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **纯证明／n0的κ0支全mean恢复与2Q=1整面排除** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-full-means-and-half-D-quadratic-face-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-full-means-and-half-D-quadratic-face-exclusion.md)：真实D碰撞普通付款、同三点基和完整D交叉、三条mean精确返回；Munit、c1整首一二次18M²+M−3，逐边立方和与矩阵立方分开，原trace=(45−82M)/512，整数4992返1；只本支c−1unit，零数学执行。
+
 - **纯证明／211的pa2且Z∞/B−1整个原临界图全闭** — [R150-appendix-unit211-Z-infinity-simple-B-node-incidence-original-cusp-incompatibility.md](results/R150-appendix-unit211-Z-infinity-simple-B-node-incidence-original-cusp-incompatibility.md)：实际割线中心、同A双jet及B cusp给两个8次minor和D14；完整mod7六链余q2、D余3，在首一free8以u≡1/adj普通返回1；接原C5光滑/node/cusp全部覆盖并有限型下降，原nil全闭，零数学执行。
 
 - **实际完整成功／唯一2+2平衡条件面全闭** — [2026-11-29-unique-two-pair-balanced-four-entire-first-success-8542.md](notes/2026-11-29-unique-two-pair-balanced-four-entire-first-success-8542.md)：run46304679925/job141477200812，62.355453706s/0/76112KiB；完整4原先成，泛D43=φ2²φ39，二域都普通返回，全39域固定gcd6,1,0,0后1；原重数DAG给W0²∈四原理想，整个α+β=S=0闭，无未返尾。
