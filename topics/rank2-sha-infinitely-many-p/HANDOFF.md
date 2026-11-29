@@ -12,7 +12,7 @@
 - 最新实际pull --rebase：公开10:50:32 UTC/main 72f26fb1f34a4eacf4ac7343b299cad6ae9a6b4a（2026-11-29），私库10:49:59 UTC/main 5b3971e6ada92c79b93ac6153ab834f550081530（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 **10:55 UTC起执行环境不可用**，所有exec均直接失败，未进行本地Git/数学执行。11:49:59起每小时实际pull要求存在客观缺口；API检查绝不计作pull。根README第8条允许仅GitHub集成可用时提交<100KB小文本，故依该备用通道逐条保存证明和H；更新main只用新父提交和expected SHA、force=false。环境恢复立即两库实际pull、只读README差异、核QUEUE并修复tmpfs工作树。
-2026-11-29 12:00:31 UTC备用通道已读公开 d5814700b3eb5b48f70d7d96d442601b800c9425、私库 70ffee228bd2f1325931cbc7eca99c2625d84821；四README同blob、QUEUE保持。这是API快照，不是实际pull。
+2026-11-29 12:16:32 UTC备用通道已读公开 0ab0e991191cd0a1c1ecfb7525412147e4e922a1、私库 c7cc45973d716804beb7d3b984814ca2e1fc6f2b；四README同blob、QUEUE保持。这是API快照，不是实际pull。
 两库blob:none/sparse-index，不加depth1；refs持久存于rank2-git-persistent-20261129-0827，公开工作树与objects在/dev/shm。10:08断连丢临时对象，10:12部分裸克隆恢复；盘满pull失败后逐文件hash核并迁已推工作树释放空间，于10:22:47重新实际pull成功，草稿未动。环境事故和一小时pull延误逐字保此前H及[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 已推R295至§56及§§58–61（§57待原稿）、R1077至§47、R1078至§37。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
 
@@ -36,9 +36,11 @@ R295已推至§56及§§58–61，[完整续索引](notes/PROOF-INDEX-R295-CONTI
 
 ## 固定 E±89 的两条真实源
 
-R1078已登记至§37，原两符号全源及§§20–28全域T³、有限射线Smith、ordinary整CW₁与最小水平素保此前H。两曲rank=2；h=89δ、f+=2h、f−=4h，原N3/N5非零、1069平滑和两位I^s；负支负号、2⁻¹[g₂]⁻¹、θ−=iθ+保全。
-[惰性双矩卷](results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)§29全Gauss=f、两原Cartan角(+,+)与δ反号；§30 p>1136时BSS付全坏Fitt⁰/¹/²和所有≤2素裸导数零，整CW₁给同一双矩每pᵇ零。§31原α=a+bΠ保b/a角、全范数/标/微分；§32满级正规谱给固定第一角后第二邻点非恒，但一般SL₂换帧不付原第二Cartan。§33原双矩非零恰BHKO双导子最小赋值等号，局部type剩余为Aug(k[P¹])/k中的原L_i，全球指定x₀仍待检测。
-§34把同一判据送固定B₃,∞本原整向量Fψ、固定有限标，保原两个Cartan。CST完整因子为/c，先保1/c再于研究位c≡1化简；原四元数式以同一ab、真实返回标和12重计数表达。§35完整物理行保初始相位常数；真Kummer覆盖及固定满级Brandt谱给1−O_f(1/p)原长行非零，但未排其总和相消。§36真未合并Brandt图上h=F(w)−F(v)、原除子Z皆模p非零，精确配对log h(Z)=2K_B；平行边能检测Z却不付该h。最后只余固定有限端点乘积W_vw的原F列投影，仍未证明非零。§37全character整群环恒等保1/c、不除群阶；矩形窗取X²Y²，原坏迫同一指定Brandt整数半精度整除，仍是原F列而非任意图检测。
+R1078已登记至§37，完整细节在此前H及[惰性双矩卷](results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)。两曲rank2，h=89δ、f+=2h、f−=4h；原N3/N5非零、1069平滑、负支负号和2⁻¹[g₂]⁻¹/θ−=iθ+均保。§§20–28原全域T³、有限射线Smith、ordinary整CW₁已付。§§29–37保两原Cartan、CST完整1/c、所有实际返回标及12重计数；坏Sha迫同一指定Brandt列的矩半精度整除。完整长行大比例非零、节点除子非零皆不排总和相消，不能换任意SL₂框。§§38–40已根审原稿待恢复，§40另存未挂ref的原字节blob，尚未登记。继续原第二框及实际89角投影。
+
+## 固定 389a 的原双导数
+
+[R1079](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)已推§1：沿R2固定曲线，不再重证秩；逐父类两log核保原CM包、不除类数。任意允许非零theta系数经真Hecke树回基本判别式；单r负升层的H¹(Q_r,V)=0保整个旧+Selmer，已发表BD分量图与Zhang给原模p双导数非零⇒通常全Sha[p∞]=0。高精度Sweeting仅文献对照。下一步真Fourier/固定level四元下降及其独立非零；不得把局部核、普通theta或基点变换非零当成该全局非零。
 
 ## 其他未闭原路线和禁重开边界
 
@@ -48,5 +50,5 @@ R1073固定N/N′/N5非零已付，坏Sha⇒完整数零未付；Q非群态。R1
 
 v18/v19/v20均按已存记录超时，非完成，见[前H](notes/2026-11-29-handoff-before-e89-and-full-native.md)及[v20](notes/2026-11-28-original-degree-block-pencil-production-v20.md)。
 [v21](notes/2026-11-29-original-krylov-boundary-v21.md)software真实PASS source5ec9fefe/run46219042982/job141209475488；production source239084a318b5e5a91ddb65ead231a5291b0f8acd/run46220094927/job141212618922于09:13:32实际21000s/124终止，非OOM。全306 B、B→H及原Y/X返回，原boundary仅96/306；未PASS。
-[v22](notes/2026-11-29-original-krylov-native-v22.md)完整FLINT边界/全rB,rC代码已推f580c6d，48源保全部旧门，截至11:45 API无本会话新software run；10:53配额审计会话17934断连、无终态，不能据此断言已调度。10:39对账户10仓库实核21运行作业，故未启动；core额度已恢复。只在真实新software PASS且账户加一≤20后启生产。生产文本草稿在checkpoints/native-v22-production，112源保旧103及software48，全部原厚门和21000s限制不变，见证为None使未验证草稿拒绝执行。
+[v22](notes/2026-11-29-original-krylov-native-v22.md)完整FLINT边界/全rB,rC代码已推f580c6d，48源保全部旧门，截至12:06 API无本会话新software run；10:53审计会话17934断连无终态。12:02:40集成对14个可见非归档owned仓库逐run/job实核22未完成作业，故未启动。只在真实新software PASS且账户加一≤20后启生产。生产文本草稿在checkpoints/native-v22-production，112源保旧103及software48，全部原厚门和21000s限制不变，见证为None使未验证草稿拒绝执行。
 [八项形式检查](notes/2026-11-29-original-transverse-hilbert-coefficient-check.md)run46206747647/job141171077530成功，仅固定形式恒等，不证原M非零。

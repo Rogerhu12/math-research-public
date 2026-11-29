@@ -129,3 +129,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R295 §61：全角 p² 内容、真实半周期与 Jacobi 配对
 
 **已证明。** 原全部正权的进位公式给全临界角的整内容，坏Sha迫整个单位盘p²整除。所有低角的Dwork首窗、真实β和边界符号均核；半型Jacobi的精确乘积p与首剩余二项系数有初等证明，端点另按真实零系数处理。 全球同源相位及原第二留数非零仍待证。[同编号全文](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
+
+### R1079 §1：固定 389a 的原两素导数与通常全 Sha 的模 p 判据
+
+**已证明。** 逐父类保留两个真实离散对数，不除类数；最优嵌入和原Hecke树递推把任意允许非零系数送回基本判别式。单r负升层保原完整Selmer正槽，BD分量图和Zhang三角化给原模p双导数非零⇒通常Sha[p∞]=0；不借Sweeting的高精度预印本定理。 [完整证明](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。

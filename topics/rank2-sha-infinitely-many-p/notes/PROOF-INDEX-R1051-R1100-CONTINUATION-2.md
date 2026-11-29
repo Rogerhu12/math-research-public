@@ -89,3 +89,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1078§37：两个原Cartan的整卷积与指定列精度
 
 在原两p-Sylow群环以全特征得Θ_BΘ_B#=u_cΘ_GΘ_G#，保真实1/c且不除群阶。矩形X³=Y³=0窗完整取X²Y²，原坏迫指定Brandt整数的半精度整除，回到同一图端点F列。 [同编号全文](../results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)。
+
+### R1079 §1：固定 389a 的原两素导数与通常全 Sha 的模 p 判据
+
+**已证明。** 逐父类保留两个真实离散对数，不除类数；最优嵌入和原Hecke树递推把任意允许非零系数送回基本判别式。单r负升层保原完整Selmer正槽，BD分量图和Zhang三角化给原模p双导数非零⇒通常Sha[p∞]=0；不借Sweeting的高精度预印本定理。 [完整证明](../results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。
