@@ -403,3 +403,5 @@
 - **R934补充（已证明）**：[两整个标记边界的Dirichlet下界与H1预算](results/R934-dirichlet-energy-of-the-two-full-marked-boundaries.md)。明确径向权、完整实Fourier边界与调和能量分解；仅必要条件。全角Haar目标的径向测试自动满足，不据此声称排除或存在。
 
 - **R934角权补充（已证明）**：[同一固定材料上两真实圈的角依赖能量测试](results/R934-angularly-varying-energy-tests-on-the-two-marked-circles.md)。径向Haar自动通过与其适用范围明确；真边界DN力给非均匀端标签的一阶改进、测试上界仅二阶变化，仍仅必要条件。
+
+- **R936（已证明）**：[同一标记Enneper首桥的有界曲率子午转向](results/R936-a-bounded-curvature-meridian-turn-on-the-matched-Enneper-connector.md)。指定低轴角带内整段圆整，在全调平子带得子午曲率<8.1；独立紧支长度根保同一E=1和完整硬口二jet。横向两Gram、另一主曲率及全壳reach仍须解。
