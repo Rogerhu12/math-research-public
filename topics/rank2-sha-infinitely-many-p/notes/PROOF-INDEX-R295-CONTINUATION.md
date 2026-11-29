@@ -21,3 +21,7 @@
 ### R295§22：原S全部二阶磁平移的真实相位与非零标量
 
 完整CM13与半格相位给三个二阶升举平均C，C²=1/3且CS=κS；每个原μ₆不变泛函在全部二阶theta轨均为固定非零比例。保持原刚性化，不把裸函数平移当升举。 [同编号全文](../results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。
+
+### R295§23：十六个真实17环面轨平均的完整非零标量
+
+ρ₁₃与μ₆生成真实18元范数一环面；每个完整壳C_kS=κ_kS，稳定17整格给κ_k≡1，全部κ在K(ζ₁₇)成真实共轭。壳内三个μ₆小轨仍不能逐一消去。 [同编号全文](../results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。
