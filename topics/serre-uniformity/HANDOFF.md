@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：090e8f4a7ccb5fdee8530969ed41fa9d6cf8ff96**（2026-11-29 16:06:21 UTC；终端 unavailable，远端compare核两README无变化；最后已核真实pull为ec9fbdab1bd3e28535d449cb9357b79d5f11d2bf，14:51:43Z）。每次pull检查diff，至少每小时；恢复终端立即真实pull。
+**公开两README已读提交：092e5b2bb29904d547a4c34a9785db36953bc8f9**（2026-11-29 16:09:28 UTC；终端 unavailable，远端compare核两README无变化；最后已核真实pull为ec9fbdab1bd3e28535d449cb9357b79d5f11d2bf，14:51:43Z）。每次pull检查diff，至少每小时；恢复终端立即真实pull。
 
 CLI目录serre-live-20261129c为浅层partial/cone/sparse-index，仅results和根层；notes/旧史按需取。15:04起终端unavailable（15:52:17再核，整点真实pull受阻），按根规8小文本API发布；本地4a0b1f9a须在恢复时先保全，再真实pull核整课题，重复只能处理自身提交。此前满盘/断连恢复全过程沿归档log。root独占main；仅文本/git/metadata本地运行，数学只公开Actions；新代理gpt-6.2-astra/ultra，禁force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-adjacent-primitive-divisors.md)、[最新open前态](open-archive-2026-11-29-before-adjacent-primitive-divisors.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-Lang-projections.md)、[最新open前态](open-archive-2026-11-29-before-Lang-projections.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -34,17 +34,19 @@ R1390/91：原与固定两列均有全L定义的负二同源μ^σμ=−2；辅�
 
 ## O1：原两jet及真实p进位
 
-R1194–1376原两jet、全部Cartier角色、Dixon/Padé/primitive、三挠/四次盖、Newton/Jacobi/Beta、Dar-boux两臂见open、原文及[本次前态](handoff-archive-2026-11-29-before-Mobius-infinity-row.md)。保全部pth项/末项、源非齐次项、相对尺度、原uᵀAu和未付d≥2。R1370/71的K₄0恰AT∈imL_t；R1372的g含−2b_Nz^N/9、W含N+1末项；R1376保[2]两−p−1槽。相邻矩、端值unit及内部非退化均不付指定K₄，旧WZ/有限窗不重跑。
+R1194–1376原两jet及全部Dixon/Padé/Cartier输入在open、原文与逐字前态；保全部pth/末项、相对尺度、非齐次源及d≥2门。R1370–72的AT像、g/W末项、R1376两−p−1槽均不删；旧窗不重跑。
 
 R1380/82的真三挠交叉、Norm_[2]Ψ、完整非对角属m盖及e/K₄的两带权迹沿[前态](handoff-archive-2026-11-29-before-Mobius-infinity-row.md)和原文；−p−1槽、全部p次差和相对尺度均保。几何简单性/非挠不付两原读数同零排除。
 
 R1385原Ψ群A_p、∞惯性C_p⋊C_m/下跳m+1，全部p条E[3]仅diag；原π^*T/f^*T独立。真实h=η⁻¹六盖完整群μ₆^(p−1)⋊A_p，split由精确Kummer度与∏h_i=1模型给出。全部0/∞惯性及原两Cartier行沿原文/前态，群不可约不代非零。
 
-当前：R1396已发55eaa4df；R1397登记。O1续实际Lang/Fermat末导数与d界；O2续相邻本原质量及未排标量；global续同KS下Bol源与∞行。O0–O6仍OPEN。
+当前：R1397已发a8a4bd89；R1398登记。O1续实际Lang/Fermat末导数与d界；O2续相邻本原质量及未排标量；global续同KS下Bol源与∞行。O0–O6仍OPEN。
 
 R1392：原a/b的光滑(2,2)式J和两条p导链给全平移张量秩2p−2−6d；同一apolar算子f↦𝒟_J(Jf)核维恰2+6d。三项矩阵、原常数及全部边界沿原文/本次逐字前态；e/K₄同零恰核维≥14，仍须≤8。
 
-[R1395](results/R1395-original-weighted-elliptic-traces-and-Lang-three-torsion-kernel.md)：原e=(va₀c/C)H_k；e0时K₄=−64κva₀⁴c S/(δ²C³)，S=ΣH_jH_(j+k)/j。Dixon三原函数的全部pth差和A=−36γ²/δ已锁，两有限有理点加权和必须保O单位项。实际Lang π=1−F核的H₊³=Vπ−v，全部简单极/χ留数给原两和单Res_O式；同Miller输入χ一阶非零、χ⁻¹一阶零。仍未排原两读数同零。
+R1395：同一原e/K₄已精确校准为H_k、S=ΣH_jH_(j+k)/j；Dixon全pth差锁定，两Fp点加权和保两个O单位项。真Lang H₊³=Vπ−v及全部χ留数/单Res_O、一阶两字符差异沿原文与本次逐字前态；未排同零。
+
+[R1398](results/R1398-original-Lang-projections-Fermat-polynomials-and-terminal-derivatives.md)：原三投影全部降到β³−α³=2v，两个非平凡f_j=C_vα^(3k)I_j(β/α)为显式截断Beta多项式；两真±Q的阶3−j/j和γ相位全部单位。原h=p−2−3d下D^(h−1)f₁=−(c*/δ)β^p、f₂=−(c*/δ)α^p，D^h两者零；这是同一原d的确切末值。规范I_j′和一阶源已付，仍须d≤1，不由端点一/二阶零推最高导阶。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 

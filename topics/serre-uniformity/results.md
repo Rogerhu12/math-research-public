@@ -230,3 +230,5 @@
 - **相邻分母的完全分裂本原素因子下界（已证明）**：[R1396](results/R1396-original-adjacent-primitive-divisors-and-two-global-roots.md)：四固定同指标c1，m=(p+1)/3的原B_m除“完全分裂于H且q≡1modp”外总加权质量仅O_d(p)；每个e_q logq≪_d p^(3/2)。原两全局根U,V真独立，六标记根精确秩二；局部同深、q=p补一层及固定坏位均保。David给全质量∼ĥ(G)m²，严格扣非本原后仍≫p²，故至少≫√p个满足三条件的本原q。无相反ω(B_m)上界，c1及其余标量未排。
 
 - **原KS的高权Bol源与准确二次Hecke扭（已证明）**：[R1397](results/R1397-original-KS-Bol-sources-and-canonical-quadratic-Hecke-twist.md)：原KS=−ω_E/(2κ_E)，Frobenius Hodge平坦线给真Bol₂/Bol₃；同源输出48z²𝒟T、−96z²ℋ_T及θ₆的144/216全部固定。二阶canonical Hecke不扭，三阶必带(N/p)，不能改作原R内闭合。二/三原Igusa primitive及SS/CM/∞极界完整；S_Tβ_bd与第三输出间必须保(u³/r)^p。剩余Kλf₁⁴、pth补项及原I/pI共同根仍待。
+
+- **原Lang三投影、规范Beta原函数及同一d末导数（已证明）**：[R1398](results/R1398-original-Lang-projections-Fermat-polynomials-and-terminal-derivatives.md)：原三投影全部降到β³−α³=2v，两个非平凡f_j=C_vα^(3k)I_j(β/α)为显式截断Beta多项式；两真±Q的阶3−j/j和γ相位全部单位。原h=p−2−3d下D^(h−1)f₁=−(c*/δ)β^p、f₂=−(c*/δ)α^p，D^h两者零；这是同一原d的确切末值。规范I_j′和一阶源已付，仍须d≤1，不由端点一/二阶零推最高导阶。
