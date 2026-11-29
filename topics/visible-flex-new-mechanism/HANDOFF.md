@@ -45,3 +45,5 @@ R876 twofinalreceiver/entryoffline, rest8packageactual; rootfullreadpending. Ful
 R879 实际源提交 d271fd4f59d123e8a7071cb85bc1705c6a73eacd 后仅填2个真 pull 字段；99绑定与全科学日程不变。R856 原230全ZIP/原对象/费用接收不重算科学。
 
 R862 105工单只填4个真实pull/源推送字段；恢复100整包并在原运行库验证后接原科学入口，保全部原对象与费用。原94科学日程和参数不变。
+
+R880 正文及完整源已审；检查原R860/R862四g的真正圆与静弦双弧界，保实际binary参数。它们与已排的R858g不同；84工单待真实源推送字段，不预报证书。
