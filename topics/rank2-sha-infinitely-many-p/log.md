@@ -661,3 +661,9 @@ R1077 section 28非FF后立即实际pull --rebase：公共已读dcdd32f5af5c6821
 R1078 section 18非FF后立即实际pull --rebase：公共已读1c88ca264c52efae1587456745286ae0985a3b90（2026-11-29 05:45:28 UTC），根/本题README diff为空；更新本次未发布提交并重推。
 
 R1078 section 18非FF后立即实际pull --rebase：公共已读7b9a48e8bd1fd5e1561d2c8b75268ff514a0fd69（2026-11-29 05:45:43 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 06:14:27 UTC：R295§35：固定四角色三重积及原中心专化判据
+
+根实际复核Hsieh经典权一插值域、sf/CR/局部符号、Castella四角色分解与单变量重新主猜想、两种control和DVR零支撑；三rank0精确数据已按原始blob及rigor说明交叉核实。原稿SHA 043d1c6b0bf0f5e0302a4eab6618af330738b9f84f271d07b4af9859a32622d0。恢复后根再读冻结完整稿，逐项保持DVR零支撑和compact单射的范围；无穷p中央非零仍未证。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R295§35 非FF后立即实际pull --rebase：公共已读3e21cff3c313574a51be0d8e129b5e8f40cae708（2026-11-29 06:14:42 UTC），根/本题README diff为空；更新本次未发布提交并重推。

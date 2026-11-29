@@ -78,3 +78,74 @@ q=(x,y)，jq=(−bar y,17bar x)，G=[q,jq]P_{a,ε}，其中 P_{a,ε}=[[1,c_a/a],
 ψ₀ 对应 y²=x³+1，导子 2δ；2、δ 主单位生成元规范和 μ₆ 的约化分别验必须含这两处。ψ₁₇ 为原 y²=x³+17，导子 34δ。χ₂ 的基本判别式为 −4，χ₄ 为 −8，分别是二次曲线扭 d=−1、−2。2 在 K 不分歧且惰性，单位过滤上推 Norm 在每一层满（剩余域迹满，逐层提升），故这两个 Dirichlet 角的 Norm 拉回在 2 的真导子指数分别2、3，大于 ψ₀、ψ₁₇ 在2的指数1；其余位不新增分歧。相应两对的 Hecke 导子是 4δ,68δ 和 8δ,136δ。四个有理曲线是 E₋₁,E₋₁₇ 和 E₋₈,E₋₁₃₆，其中 E_d 指 y²=x³+d。这里只使用上面逐式证明的固定角色、曲线和导子身份，不以数据库秩条目或中心值小数作为非零证明。原多个组件相位、同一个p中的真实CM周期及跨p非零仍须证明。
 
 **任意辅助指数的零质量补证。** 原S在O为零。原单位质量逐轴作Möbius删除，每一组全部删轴的端值都是B_{N′}⁻¹S(O)=0，因此primitive μ_N总质量对任意取向和任意指数为零。逆容斥中删去一个轴的低层重复数，在该轴指数1时为l−1、指数≥2时为l；从d₁=0作对N的强归纳即得Σ_unit d_N=0。这里无六倍回返条件；六倍回返只服务于另稿的复反射公式。
+
+## 35. 四角色的固定三重积、原中央阶与实际专化判据
+
+### 35.1. 原字符与两个固定的有限提升
+
+用 R295 的 K=Q(δ), δ²=−3, ψ=ψ17 及 ψ0（E1 的二δ-primary generator）。原取向稿已经在同一 GL1 规范证明 κ=ψ0/ψ, κ((z))=[z mod 17]^48，方括号是固定 F289× 到 μ288 的嵌入，在 μ6 上取原嵌入。取 χ=χ−8∘N。χ 在有理对角上平凡。构造 p 无关的有限理想角色 A,B 并严格要求 A^c/A=χ, B^c/B=κ。
+
+令 U=(O/8)×，H=(c−1)U。指定 A(bar z/z)=χ−8(Nz)。若 bar z=z mod8，因 ω−barω=δ 是二处单位，在 1,ω 基里 z 的 ω 系数为零，故 z 为有理奇数而 Nz 为平方。以上确为 H 的良定义角色。μ3⊂H 且其像平凡；−1=barδ/δ，Nδ=3 在 χ−8 的核。因而这个角色从 H/μ6 延拓到 U/μ6：有限交换群子群的任意复角色可延拓（逐个添加生成元并取其有限次根）。固定一个延拓。类数一给模8的理想角色。二处不分歧二次扩张在单位主滤层的 Norm 满射，可由相继剩余迹满射及完备性得出。χ−8 的导子8，故 χ 的当地导子指数3，从而 A 自身恰有导子8。这里无需选择依 p 变化的延拓。
+
+令 B((z))=[z mod17]^3 sgn(z modδ)，sgn 是 F3× 的非平凡符号。对 u∈μ6，两因子均为 u³，乘积1。B 的实际导子是 17δ，且 c 在 F289 上取17次幂，在 F3 上恒等，给 B^c/B=[z]^48。令
+\[
+ \lambda_0=\psi/(AB),\qquad\lambda_1=A^c,\qquad\lambda_2=B^c .
+\]
+按 (无 c,无 c),(c,c),(无 c,c),(c,无 c) 排列，λ0 与后两角色的四个乘积准确为
+\[
+       \psi_0\chi,\qquad\psi,\qquad\psi\chi,\qquad\psi_0.
+\]
+第二项就是原 E17。λ1^{1−c}=χ, λ2^{1−c}=κ，所以 λ0=ψ λ1^{-c}λ2^{-c}。原有向总矩得到这四个真实角色。此处换了分配角色的三元组，原 theta 积向量没有被声称等于下文最优化的 test vector。
+
+### 35.2. 固定素数射线与全部插值假设
+
+g=θ(λ1), h=θ(λ2) 均 cuspidal，因为其与共轭之比非平凡。真实原始 tame levels 分别 3N(8)=192，3N(17δ)=2601，gcd=3，所以连同 φ=θ(λ0) 的三个 tame levels 的 gcd 平方自由。各原始导子由二、三、十七的唯一素理想组成，故在 c 下稳定。类数一，导子 ray groups 的素数支持仅 2,3（即使补上 λ0 导子中的17局部高次幂亦须另行检查；本构造 17 处至多一阶）。p>7 split，故 p 不整除它们。中央角色：λ0λ1λ2=ψ0χ，χ 在有理对角平凡，故三者中心特征乘积等于 η_K/Q，正是 Castella (3.6)；在普通分支匹配其 (2.1) 的 ω 半扭。λ0 有准确权二 CM 型，两个 split p 值的赋值是0和1。故模 p 的 p-distinguished 与诱导表示绝对不可约均成立；对后一结论，限制 G_K 的两条残余线在一个 p-inertia 上分别含模 p cyclotomic 与平凡。
+
+取 degree-one 素理想生成元 z 的射线 z≡1+2δ mod8，模17取任意 z^48≠1 的固定非零剩余类，模δ取任一非零类。这些条件由 CRT 相容，在固定 ray class 内有正密度素理想（可取其有理共轭并集）。N(1+2δ)=13≡5 mod8，因此 χ−8(p)=−1；κ在此射线上非平凡。对固定 p>7，A,B 的上述比值为阶与 p 互素的根单位，约模 p 仍非平凡。得到 (4.2) 的三个 p-distinguished 条件。也可在此处的模17条件固定 1+2δ 本身：对 N(z)=13, z=1+2δ，在 F289 有 bar z/z=7+δ，从而 z^48=(bar z/z)^3=8+8δ=barω。可令射线含已知普通锚 p=13。
+
+三个辅助 Elliptic 中央值为 E1=36a1, E−8=576e1, E−136=166464ds1（由 E1、E17 二次扭 −2 得负常数两曲线）。John Cremona allcurves/allbsd 与模符号的确切 L(E,1)/Ω 依次为 1/6,1,4，特别都非零。根实际复核 ecdata 的 allbsd blob 6520c43b8d6ec6d2e76e8a9ea8789f066d544c76 中 36 a 1、576 e 1 和 blob 3a0cdcc8df7622f38554f963115a23bed77a8703 中 166464 ds 1：三模型均是所写曲线，rank 0、torsion 6/2/1、Tamagawa product 6/4/4、analytic Sha 1。LMFDB 经审 reliability 说明该范围 rank 0 的有理 L/Ω 与 analytic Sha 由精确 modular symbols 得到；故这些有理值由定义恒等式 L/Ω=Sha_an·c/tors² 读取，不使用近似小数，不假设 analytic Sha 等于实际 Sha。原 E17 的正符号已见 R290、R295 §5；正偶阶消失亦由 R295 (13) 和 s0=0。局部总符号逐处为正：在2，17为六次幂（平方因 17≡1 mod8，立方在主单位可逆），四曲线两两相同；在17与3，χ−8 在当地平凡（17,3的 χ−8 都为 +1），每曲线与自己的扭曲相同；其余良好素数有限 epsilon 因子为1。自对偶正规化使每项为 ±1，故成对乘积为正。这也逐项核 Hsieh 的有限根数条件 (2.4)，它沿同一支不变。E17 与 E1 在3的额外模型同构无须使用。
+
+Castella §3.1–3.3 原文要求 p split、p∤h_K、固定 prime-to-p conductors、λ0 型 (−1,0)（其理想值约定等于本篇正权一）、(3.6) 和 §3.2 的 c-稳定导子。Lemma 3.2.1 是对当地残余比 ξ0^{c−1}|_{G_{K_p}} 非平凡的条件，由上一段的普通惯性得到。该 lemma 的 prime-to-p ray-torsion 限制亦如上。§6.1 原文用两不同 split 辅助素数求存在；不能用这一存在命题代替本构造。§3.3 Prop 3.3.1 证明 p.13 所提两个 ramified local principal series 并非一般 CM 结论。此处直接满足 Hsieh Theorem A / Castella Thm 2.2.1(i) 的 genuine squarefree gcd，故走有 (i) 的普通分支，完全不借 p.13 的 principal-series 例外。重量 (2,1,1) 满足 unbalanced 范围 k0≥k1+k2。Hsieh 引言的 arithmetic k≥2 定义不能单独覆盖本点；实际使用正文 §3.1 的 classical weight one 与 §3.5 (3.14) 明定的 k_i≥1 经典特化域，正是 Castella §2.2 的 X^cls 两支。另两残余比由 ray 已证；π0 的残余既绝对不可约又 p-distinguished 支付 (ii)。原物理四角色之前的实际 x、y 分配在二处两比均分歧，三者 local supercuspidal 时不能用同一 squarefree 论证。
+
+### 35.3. 与原中央导数的精确比较
+
+令 Kν(W)=Castella §3.3 的 L^-_{p,ν}，该符号用 Tw_{ν^{-1}} 后取 Γ^-；ι 使 1+W 取逆。选源文 unbalanced ordinary test vectors，令 Lalt 为 Thm 2.2.1 的三乘积函数在固定 φ 权二点。按其 §3.3
+\[
+ W_1=u^{-1}\sqrt{(1+S_1)(1+S_2)}-1,\qquad
+ W_2=\sqrt{(1+S_1)/(1+S_2)}-1.
+\]
+有一个不随 S1,S2 变的非零 wp，使
+\[
+ L_{\rm alt}^2=w_p\,K_{\psi_0\chi}^{\iota}(W_1)K_\psi(W_1)
+            K_{\psi\chi}^{\iota}(W_2)K_{\psi_0}(W_2).
+\]
+证明：以上 squarefree 情形已给 Thm 2.2.1 的**完整**插值。固定 φ 点，在任意两个非平凡 p-power torsion 参数 ζ1,ζ2 的交叉网格，(3.9) 是真实诱导张量的四个复 L 函数分解；(3.10) 是同一选择普通子空间的四个 p epsilon 因子分解。两式只需真实角色张量分解。因 (3.11) 的 Petersson 范数、adjoint 因子和 congruence generator 都在同一 φ 点，(3.12) 比较的常数与 ζ1,ζ2 无关。Lemma 3.2.1 可取源文 Katz congruence generator。Σ_exc 各项 (1+ℓ^{-1})² 为固定非零数。故 (3.13) 的计算逐项适用，Weierstrass 对两个变量依次用无限 torsion 点唯一性给幂级数等式。此证明保原文每个 local Euler 和 period 的正规化；没有假设新三乘积与原物理 S 的 test vectors 可互换。
+
+三个辅助 K 的原点非零：Thm 2.1.1 在权一对偶的代数角色给原复中央值；两 p Euler 因子在特征零非零（ψν 的 Frobenius 根有复绝对值 √p）。补去固定 tame conductor 素理想所出现的 Euler 因子，未分歧时在中心也由同一绝对值非零。此处额外素理想均在 K 中惰性或分歧，Γ^- 上其 Frobenius 为1（c固定且 inversion, p奇），所以这些项独立于 W。
+
+Tw_{ψ^{-1}} 用 Katz 在 ψ^{-1} 与 anti 字符处的值；R295 (16)–(19) 的 ε_m=ψ(ψ/barψ)^m，恰用 ε_m^{-1} 得 L(ψ^{2m+1},m+1)。相反 Artin 约定在 Γ^- 上施 ι。改变拓扑生成元使 1+W 取非零 p-adic 幂，在原点保持消失阶。采用 R295 §3 的同一晶格周期（若采用 2πi 的复周期约定，同原 Katz 插值一起换算）。在 W2=0, W1=W 上，R295 (4) 的 Kψ=非消解析因子·J_p² 与上式遂给
+\[
+ \operatorname{ord}_{W=0} L_{\rm alt}(u(1+W)-1,u(1+W)-1)
+ =\operatorname{ord}_{0}J_p .
+\]
+故替代三乘积在这条方向的一阶导数非零，当且仅当真实 J′_p(0) 非零，后者按 R295 (5)–(6) 足以给 usual-full Sha[p∞] 有限。
+
+### 35.4. 不同的、严格较弱的中央 cohomology 判据
+
+Castella §4.1 Thm 4.1.3 对四个 self-dual CM 角色逐一适用：原扩域 K 整类数一，导子与 p 互素，四个权二诱导的两个残余普通线在 p-inertia 上区别，四根号全正。§4.3 的 (4.2) 已逐项验证，Prop 4.3.2、Cor 4.3.4 遂给 balanced/unbalanced 群按四个 CM 角色及两个 Γ 方向的实际分解。Thm 5.1.1 的对角类对 §2.2.1 选取的 test vectors 给局部 regulator = Lalt，含有限余核 regulator；Thm 5.2.1 的 (i),(ii) 如上。它的非挠结论与 squared characteristic-ideal 等式先在两变量上得到。
+
+固定 W2=0 后首先按 §6.3 p.24 对四直和**重新**应用 Thm4.1.3；它给 Xφ 在一变量 Λ 上为 torsion、char=(Lalt|diag)^2（可倒 p），与从原两变量特征理想盲目模 W2 有别。上面两个 W2 分量的中央值非零使其特化有限；另一个 W1 辅助分量在 (W1) 的特征元为单位。用 Prop5.1.2 证明中的 Poitou–Tate 两相邻局部条件和专化互易式，正如 §6.3 p.24 式 (6.3),(6.4)，余下 char(Xbal_tors)=char(Selbal/Λ·boldκ)²。同一普通 local decomposition 将源文的 distinguished projection 固定在 λ0λ1^c λ2^c=ψ 分量。就在 DVR Λ_(W)，compact balanced 只剩秩一无挠的 Srev=Sel_{0,∅}(K,Tψ⊗Ψ_W^{c−1})，于是自由；dual torsion 的 W 长度恰等于 compact index 的 W 长度两倍。原点标号在源文 S1=S2=u−1，对应 W=0。
+
+只取 Lemma6.2.1 后文真正使用的两条控制：(a) compact 特化到中心 compact 群的映射在倒 p 后**单射**（由乘 W 正合列和中心 H⁰ 消失）；(b) dual discrete control 在倒 p 后使 Xrev/W 与中心 reverse Selmer 的对偶同维。对 (b) 用该引理的 dual 图及复共轭换 "(∅,0)" 与 "(0,∅)"，后者同时互换 ψ 和 ψ^c。权二 CM 的当地 H⁰ 在所需处消失，有限误差只在倒 p 前存在。这里没有使用 compact 满射，也没有假设 H² 无 W-torsion。
+
+把 Λ 在素理想 (W) 局部化为离散赋值环 D，剩余域为系数域 L，记 M=(Xrev)_(W)，Z=(Srev/Λ·boldκ)_(W)。两者中 M 秩一而 Z 有限长，(6.4) 与其余三个分量在这个素理想无支撑给出 length_D(M_tors)=2 length_D(Z)。其用途仅为零支撑等价。秩一紧群 Srev_D 自由，故 boldκ 的中心残类非零 ⇔ Z=0；compact 注入 (a) 使这段等价直接对 **actual projected** κalt,p 成立。而由 D 模结构定理，dim_L(M/WM)=1+dim_L(M_tors/WM_tors)，由 Nakayama 此维数等于1 ⇔ M_tors=0。每个 D/(W^j) 在维数中只贡献1，在长度中贡献 j，故不能把这两种数值互换。综合给 κalt,p≠0 ⇔ dim_L(M/WM)=1。应用 (b) 再用 Lemma6.2.2：当 res_p≠0，该维数为 r−1，其中 r=dim Sel(Q,VpE17)。res_p 确不为零：选 R294 的任一无限阶有理点，在良好 p 的 Qp 局部群中仍无限阶，乘以约化群阶再取形式对数非零。因原秩恰二，Kummer 正合与有限余生成性给出
+\[
+ \kappa_{\rm alt,p}\ne0
+ \quad\Longleftrightarrow\quad \dim_{\Q_p}\operatorname{Sel}(\Q,V_pE_{17})=2
+ \quad\Longleftrightarrow\quad \#\Sha(E_{17}/\Q)[p^\infty]<\infty .
+\]
+这复用 §6.3 的证明，不把本构造声称为 §6.1 的两个 split 导子。p=13 原证书使该固定选择的 κalt,13 非零。同一固定三元组在每个 ray 素数的两变量大类均非挠；无穷多个 p 的**中央特殊化**非零仍缺。这里没有证明 κalt,p 非零推出 J′_p 非零，也没有证明这些不同 p 的 Hida 对角类来自单一固定 Chow 类。
+
+原始文献：F. Castella, Generalised Kato classes on CM elliptic curves of rank 2, 2026-02-13 author version, §§2.1–3.3 pp.7–14, §§4.1,4.3 pp.15–18, §§5.1–5.2 pp.19–21, §§6.1–6.3 pp.21–26, https://web.math.ucsb.edu/~castella/Kato-Schoen.pdf 。M.-L. Hsieh, Hida families and p-adic triple product L-functions, American J. Math. 143(2) (2021), 411–532, DOI 10.1353/ajm.2021.0011；2025-11-11 作者本 Theorem A pp.6–7、§3.5 (3.14) p.30、§7.1 Theorem7.1 p.90, https://www.math.ntu.edu.tw/~mlhsieh/research/TRIPLE3.pdf 。J. Cremona, elliptic curve data, allcurves/allbsd https://github.com/JohnCremona/ecdata ，数据的严格范围 https://www.lmfdb.org/knowledge/show/rcs.rigor.ec.q 。
+
+范围补记：κalt,p 在通常 Selmer 中还处于当地零的 strict 交；如 R39 已登记的 p-adic logarithm 独立性，不能把它等同于单个固定代数系数 Mordell 点组合的非零 Kummer 类。固定两个点的 wedge 及 p-adic 对数收缩仍需与此实际对角类作新的、非零的比较，13 锚本身不提供跨 p 比较。

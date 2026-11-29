@@ -370,3 +370,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R1078§18：固定Mordell点的完整本原除子与两位Kummer检验
 
 Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两轴和Weil配对的μ_(p^j)实际同在辅助剩余域。原六行保两变量与所有Miller外系数，任一真非剩余足够；总范数互反严格消角，仍待真正有权非剩余。 [同编号全文](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
+
+### R295§35：固定四角色三重积及原中心专化判据
+
+固定 A(8)、B(17δ) 分配使三水平公因子平方自由，真正 Hsieh 插值与四Katz因式逐项适用；三辅助中央值按精确模符号数据非零。对角阶等于原 J_p 阶，实际κ非零等价本p全Sha有限；只用DVR零支撑与compact注入，不把两变量非挠当无穷p中心非零。 [同编号全文](results/R295-original-fixed-cm-projection-and-oriented-hecke-readers.md)。

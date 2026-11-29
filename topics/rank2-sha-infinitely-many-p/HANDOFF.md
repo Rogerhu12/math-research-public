@@ -9,10 +9,10 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-e63-and-original-s.md)保至 R1067§154、R1073§46、R1076§17 及所有旧归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)。
 
-- 最新实际pull --rebase：公开05:45:43 UTC/main 7b9a48e8bd1fd5e1561d2c8b75268ff514a0fd69（2026-11-29），私库05:45:15 UTC/main 22d90420b9f9d0aafb36a648bb2306da49b01700（2026-11-29）。
+- 最新实际pull --rebase：公开06:14:42 UTC/main 3e21cff3c313574a51be0d8e129b5e8f40cae708（2026-11-29），私库06:12:51 UTC/main 1ef2a2fd20e99052ee794fb0c0f246f51a4a8230（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
-两库blob:none/sparse，后续pull不加depth1。公开Git/工作树缓存为/dev/shm/rank2-public-cache-20261129-0527（原路径符号链接）；私库Git为/dev/shm/rank2-private-git-20261129-0501。迁移逐文件hash同、已推HEAD clean。缓存失效时从main重新部分克隆，持久审稿在checkpoints。旧恢复与研究记录见 [逐字前态](notes/2026-11-29-handoff-before-full-translates.md) 和 [环境记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。勿手删packs。
-05:46执行环境失联，当前无可用executor；05:52:34仅用GitHub API核公开d2b2bc75b18eed12616651c94bdf075d4beda205/私库88102a381a7c47efd5fcd2745e66a976bc51a336，四README blob不变、QUEUE保持，未冒称实际pull。R1077§28已推92c8e2d；R1078§18已推6848f9a7；R295§35根审稿已冻结但未推，待实际git恢复后接续。全两轴本原素的定量范数稿、irregular两CM枝投影和全层annulus对角项继续手审；它们均未闭主桥。
+两库blob:none/sparse，后续pull不加depth1。06:09恢复executor后，两缓存失效，已从main重新部分克隆并实际pull。公开Git/工作树在/dev/shm/rank2-public-cache-20261129-0612，私库在/dev/shm/rank2-private-cache-20261129-0612；两个原路径是符号链接。旧私库工作树保留，审稿仍在checkpoints；重启若缓存失效同法恢复。详见 [环境记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。勿手删packs。
+05:46–06:09失联期间仅API读核与更新H，未冒称pull；恢复后四README未变、QUEUE保持。已冻结R295§35现接续发布；全本原辅助素定量稿、全域单轴与全部驯标稿、irregular两枝和annulus全文均已恢复落盘，继续逐式核验。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -31,7 +31,7 @@ E63两点由5/11二下降独立；κ=2−δ、D=252、h=D/κ。完整ε63、253�
 
 ## 原 S 的独立直接门
 
-R295续登记至§34。真实行列式一坐标给每层P_a(x/A,y/B)；所有辅助理想的共同删除及平方自由乘法矩，仅在总首读数中选出θ(ψ₁₇ξ_xξ_yᶜ)。四个原角色精确为ψ₁₇、ψ₀及其−1/−2二次扭，原实际局部正规化与一阶总值非零仍未闭。 [完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。
+R295续登记至§35。固定 A(8)、B(17δ) 分配使三水平公因子平方自由，真正 Hsieh 插值与四Katz因式逐项适用；三辅助中央值按精确模符号数据非零。对角阶等于原 J_p 阶，实际κ非零等价本p全Sha有限；只用DVR零支撑与compact注入，不把两变量非挠当无穷p中心非零。 [完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。
 
 
 [R295](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md) 原固定 S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)、X=x³、s6=1。真正普通Katz平方及AH usual全Selmer给 2+corankSha≤2ordG；原J′_S(0)≠0即足够（有理非零，无需单位）。R300全p-core保真实S，不能换输入。

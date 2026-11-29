@@ -37,3 +37,7 @@
 公共22:16:07 UTC实际`git pull --rebase --autostash`成功，HEAD=origin/main=`f62050208b8841223a78e445a6cfec0951d57311`；自动暂存已原样恢复。私有22:17:34实际pull成功，HEAD=origin/main=`352a5066e82e16f2bca9882f30c3bd03d439b3b5`，QUEUE认领不变。两次从各自此前HEAD做两README的真实diff皆空；四blob仍为上述已读版本。认证始终仅在命令/进程中，未写文件。
 
 22:15:13 UTC arithmetic_ultra按约实际读v18/v20 job：两者1–3 success、4 in_progress、8 pending、结论空。v18可见前缀仍2101845B，SHA256 `44bed570a70c56bc720eb10eaa5ae72e5254cabd27cd7b6984701a69a90dd6a8`，23 RESULT，末为∞82/306，0新字节。v20实际日志仍404 BlobNotFound，响应时间22:15:13.0935893Z。未重启，未宣称G14或终门PASS。
+
+## 2026-11-29 06:09 恢复后的重新部分克隆
+
+05:46原执行环境失联；05:52仅API检查四README及QUEUE，并以b2c34474更新H，未称实际pull。06:09终端恢复，/dev/shm旧公开/私库Git缓存已失效；持久审稿13209B的R295§35完整保留，源SHA仍043d1c6b0bf0f5e0302a4eab6618af330738b9f84f271d07b4af9859a32622d0。共享盘仅64MB余量，重新blob:none/depth1/sparse克隆在/dev/shm/rank2-public-cache-20261129-0612及rank2-private-cache-20261129-0612，随后各自正常pull --rebase（不加depth1）。原公开失效符号链接重建；旧私库工作树保留在scratch的math-research-before-cache-20261129-0612，canonical私库路径改为新缓存链接。全部后续均恢复实际git操作。公开已读0d861af2f2bf366323f583810a52d567acb0516e（2026-11-29 06:12:45 UTC），私库已读1ef2a2fd20e99052ee794fb0c0f246f51a4a8230（2026-11-29 06:12:51 UTC）；四README blob仍为H列原值，差异为空、QUEUE认领保持。重新克隆不重算数学、不重登已发表结论。

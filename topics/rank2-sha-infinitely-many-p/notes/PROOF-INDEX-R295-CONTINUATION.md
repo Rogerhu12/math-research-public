@@ -69,3 +69,7 @@
 ### R295§34：所有有向Hecke读数与四个固定原CM角色
 
 真实行列式一坐标给每层P_a(x/A,y/B)；所有辅助理想的共同删除及平方自由乘法矩，仅在总首读数中选出θ(ψ₁₇ξ_xξ_yᶜ)。四个原角色精确为ψ₁₇、ψ₀及其−1/−2二次扭，原实际局部正规化与一阶总值非零仍未闭。 [同编号全文](../results/R295-original-fixed-cm-projection-and-oriented-hecke-readers.md)。
+
+### R295§35：固定四角色三重积及原中心专化判据
+
+固定 A(8)、B(17δ) 分配使三水平公因子平方自由，真正 Hsieh 插值与四Katz因式逐项适用；三辅助中央值按精确模符号数据非零。对角阶等于原 J_p 阶，实际κ非零等价本p全Sha有限；只用DVR零支撑与compact注入，不把两变量非挠当无穷p中心非零。 [同编号全文](../results/R295-original-fixed-cm-projection-and-oriented-hecke-readers.md)。
