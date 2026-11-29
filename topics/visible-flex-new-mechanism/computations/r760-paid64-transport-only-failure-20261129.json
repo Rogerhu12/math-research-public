@@ -1,0 +1,21 @@
+{
+  "run_id": 46218359012,
+  "job_id": 141207446281,
+  "head_sha": "4649a297dbe6b04ff8702139f9809720ad87bece",
+  "completed_at": "2026-11-29T04:41:55Z",
+  "conclusion": "failure",
+  "artifact_count": 0,
+  "first_full_log_characters": 256566,
+  "first_full_log_sha256": "03efed99fc910ae120d77cf475150592be7831a9f3861e561d55c57552c57161",
+  "observed_at": "2026-11-29 04:43:39 UTC",
+  "last_transport": {
+    "error": "original endpoint byte transport failed",
+    "error_type": "URLError",
+    "scientific_evaluations": 0,
+    "transport_complete": false
+  },
+  "scientific_entry_started": false,
+  "new_saved_scientific_units": 0,
+  "original64_native_endpoint_unchanged": true,
+  "unknown_failure_offset": true
+}
