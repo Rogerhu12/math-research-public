@@ -56,7 +56,7 @@ def cap_boxes(caps):
     return boxes
 
 
-def choose(screen,caps,wanted_cut,wanted_flip):
+def choose(screen,caps,wanted_cut,wanted_flip,moving_cut=False):
     boxes=cap_boxes(caps)
     order=[]
     for row in screen['rows']:
@@ -64,11 +64,22 @@ def choose(screen,caps,wanted_cut,wanted_flip):
         d=row['design']
         if wanted_cut is not None and d[0]!=wanted_cut or wanted_flip is not None and rot!=wanted_flip:
             continue
-        applicable=[v for v in boxes if v['cut']==d[0] and
-                    all(a<=z<=b for a,z,b in zip(v['lower'],d[1:3],v['upper']))]
+        applicable=[]
+        for v in boxes:
+            same=v['cut']==d[0]
+            strip=v['cut']<=d[0]<=1.84 and v['cut']<1.84
+            if not (strip if moving_cut else same):
+                continue
+            if not all(a<=z<=b for a,z,b in zip(v['lower'],d[1:3],v['upper'])):
+                continue
+            candidate=dict(v)
+            if moving_cut:
+                # Every cap beginning later is a subset of the very same paid cap.
+                candidate['cut_interval']=[v['cut'],1.84]
+            applicable.append(candidate)
         if not applicable:
             continue
-        win=max(applicable,key=lambda v:v['parameter_area'])
+        win=max(applicable,key=lambda v:v['parameter_area']*((1.84-v['cut']) if moving_cut else 1.))
         order.append((not geo.sample_feasible(row['observed']),row['score'],row,win))
     if not order:
         raise ValueError('No screened physical seed lies in a paid four-corner placement box')
@@ -80,15 +91,15 @@ def field(ports,d,t,u,space):
     return design.Field(ports,tuple(d),t,u,*space)
 
 
-def native_checks(ports,d,space,x):
+def native_checks(ports,d,space,x,cut_derivative=None):
     t=np.array([.031,.26,.54,.91,1.])
     m=field(ports,d,t,proj.mid,space)
     g=design.mean_metric(m,x)
-    dj=joint.placement_jets(ports,d,m,design.base.upper.polynomials)
+    dj=joint.placement_jets(ports,d,m,design.base.upper.polynomials,cut_derivative)
     H,B,P,grad,w=joint.assemble(band,m,x,g,OPTIONS,dj)
     old,og,ow=proj.dynamic.normal_system(band,m,x,g,OPTIONS)
     hrel=float(np.max(abs(H-old))/max(1.,np.max(abs(old))))
-    grel=float(np.max(abs(grad[:-2]-og))/max(1.,np.max(abs(og))))
+    grel=float(np.max(abs(grad[:len(og)]-og))/max(1.,np.max(abs(og))))
     err=[0.,0.]
     for axis in range(2):
         def evaluate(v):
@@ -102,14 +113,41 @@ def native_checks(ports,d,space,x):
             err[axis]=max(err[axis],float(np.max(abs(diff-ref))/max(1.,np.max(abs(ref)))))
     if max(hrel,grel)>3e-12 or max(err)>2e-7 or not np.array_equal(w,ow):
         raise ArithmeticError(('Original block or real placement derivative',hrel,grel,err))
-    return dict(Hxx_rel=hrel,gradient_x_rel=grel,true_placement_jet_rel=err,
+    result=dict(Hxx_rel=hrel,gradient_x_rel=grel,true_placement_jet_rel=err,
                 nonzero_border=float(np.linalg.norm(B)),placement_gram=P.tolist())
+    if cut_derivative is not None:
+        # The true native acceleration is piecewise cubic. Stay on the right
+        # side of the chosen source knot for the one-sided derivative oracle.
+        knots=np.asarray(ports.raw.src.mesh,dtype=float)/float(ports.raw.src.metric.lam)
+        nxt=knots[knots>d[0]+1e-12]
+        h=min(3e-6,.2*float(nxt[0]-d[0])) if len(nxt) else 3e-6
+        z0=m.jets(x,geo.KEYS)
+        probes=[]
+        for amount in (h,2*h):
+            dp=(d[0]+amount,*d[1:])
+            probes.append(field(ports,dp,t,proj.mid,space).jets(x,geo.KEYS))
+        ce=[]
+        for k,(q0,q1,q2) in enumerate(zip(z0,*probes)):
+            fd=(4*(q1-q0)-(q2-q0)).reshape(*m.shape,3)/(2*h)
+            ref=dj[k][:,:,:,2]
+            ce.append(float(np.max(abs(fd-ref))/max(1.,np.max(abs(ref)))))
+        result['native_cut_step']=h
+        result['native_cut_all_six_right_jet_rel']=ce
+        if max(ce)>3e-4:
+            raise ArithmeticError(('Native moving cut derivative disagrees with the actual bridge',h,ce))
+    return result
 
 
-def runlevel(ports,d,box,space,x,work,common,rotation,steps,top):
+def runlevel(ports,d,box,space,x,work,common,rotation,steps,top,cut_derivative=None):
     t=np.unique(np.r_[0.,1.,(np.arange(3*space[0]+3)+.5)/(3*space[0]+3),np.arange(space[0]+1)/space[0]])
     tc,uc=common
     lo,hi=np.array(box['lower']),np.array(box['upper'])
+    if cut_derivative is not None:
+        lo=np.r_[lo,box['cut_interval'][0]]
+        hi=np.r_[hi,box['cut_interval'][1]]
+    count=len(lo)
+    def physical_parameters(q):
+        return np.array([q[1],q[2],q[0]] if count==3 else [q[1],q[2]])
     cap=dict(box['cap'],L=d[3])
     work.mkdir()
     log=work/'steps.jsonl'
@@ -137,7 +175,7 @@ def runlevel(ports,d,box,space,x,work,common,rotation,steps,top):
     best=(obs[1]['gram'],x.copy(),d,item) if item['feasible'] else None
     damping=.002
     for it in range(1,steps+1):
-        ps=[joint.placement_jets(ports,d,q,design.base.upper.polynomials) for q in (a,b)]
+        ps=[joint.placement_jets(ports,d,q,design.base.upper.polynomials,cut_derivative) for q in (a,b)]
         H,B,P,grad,w=joint.assemble(band,a,x,gt,OPTIONS,ps[0])
         geometry=geo.prepare(band,[a,b],x)
         current_loss=band.objective(a,x,gt,w,OPTIONS)[0]
@@ -148,7 +186,7 @@ def runlevel(ports,d,box,space,x,work,common,rotation,steps,top):
             reserve=wall and attempt>=2
             try:
                 dx,rep=joint.project_system(H,B,P,grad,damping,proj.buffered(geometry) if reserve else geometry,
-                           ps,np.array(d[1:3]),lo,hi,top)
+                           ps,physical_parameters(d),lo,hi,top)
             except (ValueError,ArithmeticError,LinAlgError) as error:
                 attempts.append(dict(mu=damping,error=str(error)));damping*=5;continue
             detail=dict(mu=damping,reserve=reserve,**rep)
@@ -157,12 +195,12 @@ def runlevel(ports,d,box,space,x,work,common,rotation,steps,top):
             if not np.isfinite(dx).all():
                 damping*=4;continue
             for alpha in (1.,.5,.25,.125,.0625,.03125,.015625,.0078125,.00390625):
-                params=np.asarray(d[1:3])+alpha*dx[-2:]
+                params=physical_parameters(d)+alpha*dx[-count:]
                 if np.any(params<lo-5e-9) or np.any(params>hi+5e-9):
                     continue
                 params=np.clip(params,lo,hi)
-                nxt=(d[0],float(params[0]),float(params[1]),d[3])
-                y=x+alpha*dx[:-2]
+                nxt=(float(params[2]) if count==3 else d[0],float(params[0]),float(params[1]),d[3])
+                y=x+alpha*dx[:-count]
                 na=field(ports,nxt,t,proj.mid,space)
                 ng=design.mean_metric(na,y)
                 loss=band.objective(na,y,ng,w,OPTIONS)[0]
@@ -209,6 +247,7 @@ def main():
     p.add_argument('--data',type=Path)
     p.add_argument('--cut',type=float)
     p.add_argument('--half-turn',type=int,choices=(0,1))
+    p.add_argument('--moving-cut',action='store_true',help='Before freezing, also fit the receiving latitude within a paid cap strip')
     p.add_argument('--design-steps',type=int,default=80)
     p.add_argument('--frozen-steps',type=int,default=60)
     p.add_argument('--top',type=int,default=3)
@@ -228,7 +267,12 @@ def main():
         or screen['early_sha']!=(arc.hashfile(o.early) if o.early else None)):
         raise ValueError('Actual donor, registration screen or old cap certificate changed')
     caps=reg.cut_data(original,o.early)
-    seed,box=choose(screen,caps,o.cut,o.half_turn)
+    derivative=None
+    if o.moving_cut:
+        if o.early is None:
+            p.error('--moving-cut requires the actual earlier-cap certificate')
+        derivative=mod('3f95_short_r349_native_cut_derivative').right_cut_derivative
+    seed,box=choose(screen,caps,o.cut,o.half_turn,o.moving_cut)
     d=tuple(seed['design']);rotation=seed['registration_half_sector']
     ports=reg.registered(original,rotation)
     # The end-window sites in the common grid use the selected physical L.
@@ -236,13 +280,13 @@ def main():
     common=proj.common_grid(ports)
     x=np.zeros((proj.DYNAMIC[0][0]-1)*(3*proj.DYNAMIC[0][1]+2))
     proj.emit('real_placed_seed',screen_sha=arc.hashfile(o.screen),early_sha=screen['early_sha'],seed=seed,
-              box=box,common_grid=proj.grid_sha(*common),native=native_checks(ports,d,proj.DYNAMIC[0],x),
+              box=box,common_grid=proj.grid_sha(*common),native=native_checks(ports,d,proj.DYNAMIC[0],x,derivative),
               schur=joint.self_test(),dynamic=proj.dynamic.self_test(),geometry=geo.self_test())
     prior=proj.DYNAMIC[0]
     for space in proj.DYNAMIC:
         if prior!=space:
             x=design.transfer(x,prior,space)
-        x,d,row=runlevel(ports,d,box,space,x,out/('variable-'+str(space[0])),common,rotation,o.design_steps,o.top)
+        x,d,row=runlevel(ports,d,box,space,x,out/('variable-'+str(space[0])),common,rotation,o.design_steps,o.top,derivative)
         prior=space
     # Only this process's private imported fixed-stage module is configured.
     # Every subsequent level uses the same chosen placement and registration.
