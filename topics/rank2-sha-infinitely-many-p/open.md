@@ -450,3 +450,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R1077§32：三条固定解析秩一、六次域全Sha分解及同处Tate非零
 
 以根数和完整指数积分尾界手证E−324/E111132/E268912的L′(1)>0，保固定六次域上通常全Sha三分解。真实非挠点与秩零参考在同一普通位杯非零；两组物理张量具有同一Qp(1)ξ系数，完整49盘至原派生槽的比较仍缺。 [同编号全文](results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
+
+### R1077§33：原Robert整生成、共同七标商与同一普通位全49杯非零
+
+由Rubin单轨生成性质核原Robert至Katz的整单位比较，明确36/252标与两个真实7-Euler及L₀中心单位；两轴Kummer均在同一普通位读取。共同有限商E[7]/μ₆和真实径向二次幂等给全49对应迹的非零杯，仍未将原T⁻²的O槽送入该分量。 [同编号全文](results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。

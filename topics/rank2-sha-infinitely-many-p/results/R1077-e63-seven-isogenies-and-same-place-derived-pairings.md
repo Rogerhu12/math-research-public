@@ -178,3 +178,120 @@ $$
  L_0L_1=L_3L_4=7L_1,\qquad QL_0=7L_3,\qquad QL_1=7L_4 .
 $$
 各输入层均使用同一个 $H$。$\beta$ 反向范数单位应在 $\pi$ 处读取真实对数或对向 Katz 值，$\pi$ 槽取同处对偶指数。完整 $49$ 盘比较保留全部原点以外的中心。
+
+## 33. 原 Robert 生成元、共同七标商与同一普通位的 Tate 杯
+
+取 §30 的 $\pi\equiv1\pmod{252\mathcal O_K}$ 度一素生成元，$p=N\pi>253$，$\beta=\bar\pi$。固定 $v\mid\pi$，以下两个局部上同调都在 $K_v$ 取。记 $b_0=-324,b_1=63,b_3=111132,b_4=-21609$，$E_j\colon y^2=x^3+b_j$。$H,L_3H$ 属于 $E_0,E_3$ 的外系数共轭源，$L_1H,L_4H$ 属于 $E_1,E_4$ 的正源，此处下标 $j$ 是这个四曲指标。§30 中标点的公共标量模型仍为 $y^2=x^3+1$。归一 $\chi(\operatorname{red}_\kappa u)=u$，$\nu=(\cdot/7)$，$Q=\sum_{x,y\ne0}\nu(xy)\tau_{(x,y)}$。由前节三个严格的一阶复导数，在此用到的 $L'(E_0,1),L'(E_3,1)$ 都非零；$L(E_4,1)/\Omega_{E_4}^+=4$。$E_3,E_4$ 分别是 $E_0,E_1$ 的同一个 $-7$ 扭。
+
+### 33.1 固定平滑因子的整生成性质
+
+令 $f$ 为物理曲线的实际 Hecke 导子正生成元，$f=36$ 对 $E_0$，其余三曲均为 $252$。以下 Rubin 单轨只取本原 $f$ 标。取 $D=252$ 作 Miller 分母，$[T]-[O]$ 的归一张量是 $D^{-1}\psi_{T,D}=f^{-1}\psi_{T,f}$，由相同除子和 $O$ 的相同切向归一得。增加分母时并未增加标点。用 $c=253$，于是 $cT=T$，$\psi((c))=c$。Rubin 的 $\Theta_c=\Theta_{E,(c)}$ 除子为
+$$
+ 12\big(c^2[O]-[c]^*[O]\big).
+$$
+比较完整除子得到
+$$
+ 12(c^2-[c]^*)D^{-1}\psi_{T,D}
+ =\Theta_c(P-T)-\Theta_c(P)+\text{乘法常数}.
+$$
+这里及以下在单位张量中用加法。$\Theta_c$ 对所有 $\mu_6$ 作用不变，这是 Rubin 的坐标公式及同构不变性。取真实 $\beta$ 塔生成点 $B_n$、$\beta B_{n+1}=B_n$，$e_{\tau^*}$ 为 $\beta$ 轴 Teichmüller 投影。在 $\iota_\pi$ 外嵌入下，$V_b^-=\sum_T\bar\varepsilon_b(T)D^{-1}\psi_{T,D}$ 的物理权为 $u^{-1}$。把全本原标拆成 $T=[u]T_0$，其中 $u\in\mu_6$、$\varepsilon_b(T_0)=1$。$-T_0$ 遍历实际一个 $G_K$ 轨 $\mathfrak B$，因为 CM 主标为 $a/\varepsilon_b(a)$。每一项的 $\bar\varepsilon_b(u)=u^{-1}$ 恰被 $\Theta_c(B_n-[u]T_0)=\Theta_c([u^{-1}]B_n-T_0)$ 在 $e_{\tau^*}$ 下引出的 $\iota_\beta(u^{-1})=u$ 抵消。平滑的常数及未平移项在此投影为零。故逐真正层有
+$$
+  12(c^2-[c]^*)\,e_{\tau^*}V_b^-(B_n)
+   =6e_{\tau^*}\eta_n^{(c)}(\mathfrak B),\qquad
+  \eta_n^{(c)}(\mathfrak B)=\sum_{T\in\mathfrak B}\Theta_c(T+B_n).
+$$
+正源、$\pi$ 轴由交换两个嵌入得同式。使用六次相似搬运 $\Theta$ 是 Rubin 引理 7.2(ii) 的真函子性。$\mathfrak B$ 取负已经一并记入公式。
+
+Rubin 命题 11.6 的证明对所有辅助理想 $\mathfrak a$ 给
+$$
+ (\sigma_{\mathfrak a}-N\mathfrak a)e_\tau\eta^{(c)}
+   =(\sigma_{(c)}-c^2)e_\tau\eta^{(\mathfrak a)}
+$$
+及相同的 $e_{\tau^*}$ 公式。$c^2-c$ 是 $p$ 单位，故 $\sigma_{(c)}-c^2$ 在原特征的局部 Iwasawa 环为单位。该命题说明单个 $\eta^{(c)}$ 在该特征整生成自由秩一的 $C_\infty$；与之比较的 Agboola (7.2) 的 $\theta_{\mathfrak B}(w^*)$ 也是生成元。归一后的 $e_{\tau^*}V_b^-$ 与它相差 $\Lambda^\times$，任意中心增广下所差仍为单位。选择生成点从 $w^*$ 改为 $-N(\mathfrak f)^{-1}w^*$ 时，须作用同一 Galois 乘标；这是 Agboola (7.3) 的乘标，其中心取值 $-N(\mathfrak f)^{-1}$ 非零。此证明可直接用于解析秩一曲线的一阶正向 CW 值为零的情形。
+
+对于 $E_0$，写 $S_f=H$，其标为实际的 $E_1[36]$ 本原点。若用 §30 的 CRT 低坐标 $b=t\bmod36$，则 $B_b=(\varpi_1/36)[7^{-1}]b$，重标 $b\mapsto7b$ 的外标量为 $\eta(7)=1$，因为 $E_0/\mathbf Q$ 有平凡 Nebentypus，$\varepsilon_0|_{\mathbf A^\times_{\mathbf Q}}=\chi_K$，而 $7$ 在 $K$ 分裂。若 $b$ 已表示实际低点乘标，则直接使用 $B_b$。令 $N_d=\sum_{U\in E[d]}\tau_{-U}^*$，$d=\kappa,\bar\kappa$。在 $\beta$ 塔对 $E_0$ 取 $e_{\tau^*}$。由真实完整纤维和 $[d]_*H$ 的有权除子，模乘法常数有
+$$
+ N_dH=\eta(d)^{-1}[d]^*H.
+$$
+平移常数在 $e_{\tau^*}$ 中为零。取轴塔中在 $B_n$ 上作用为 $[d]$ 的元素，$[d]^*$ 在扭转中心的值为 $\iota_\beta(d)$。因此 $N_d$ 在同一中心的读数是 $g_d=\eta(d)^{-1}\iota_\beta(d)=\iota_\pi(\overline{\psi_0((d))})$，这里 $\varepsilon_0=\bar\eta$。两个读数是同一有理曲线在 $7$ 的两个共轭 Frobenius 根，乘积为 $7$。若确取低角色膨胀到全部本原 $252$ 标，其实际算子为 $P=(N_\kappa-1)(N_{\bar\kappa}-1)$，中心的两个 Euler 因子相乘给
+$$
+ (g_\kappa-1)(g_{\bar\kappa}-1)=8-a_7(E_0)=\#E_0(\mathbf F_7).
+$$
+每个因子在每个 $p>253$ 的嵌入均为单位，因为该正整数由 Hasse 界介于 $3$ 与 $13$。实际第一槽的 $L_0H$ 还保留原点的六份，§30 的群环恒等给 $L_0H=(6+P)H$，中心为 $6+\#E_0(\mathbf F_7)$，在 $9$ 与 $19$ 之间。因此两个 Euler 因子和整算子 $6+P$ 在该特征的局部 Iwasawa 环均为单位。$L_3H$ 则在两个七坐标取本原二次角色；$L_1H,L_4H$ 在两支取本原六次、三次角色，均已是实际 $f=252$ 的完整本原轨。
+
+[Rubin，§§7–8，命题 11.6](https://swc-math.github.io/aws/1999/99RubinCM.pdf)。[Agboola，定理 7.1](https://web.math.ucsb.edu/~agboola/papers/bisi_math_ann_2011.pdf)。
+
+### 33.2 两个原塔的有限层 Kummer 与同处互反
+
+在 $E_j$ 的一条轴取 $q=\pi$ 或 $\beta$、$q'=\bar q$，取 $[q]W_{n+1}=W_n$ 的真生成点。对驯中心 $S$ 保留其全部定义域，及 $q^n$ 分点域的全部 $v$ 上方素位。对于单位系 $U_n=e_{\tau_q}V(W_n+S)$，自 $n\ge1$ 起范数相容：$\pi,\beta$ 在本节的所有原导子上均为 $1$，因此 $[q]S=S$，$[q]_*V=V$ 模常数，完整的 $q$ 点纤维给相邻范数，常数为非平凡 $e_{\tau_q}$ 杀掉。$L_0H$ 是同一性状单位系的整线性组合。乘去固定单位分母并取主单位在 $p$ 进张量中的像。驯定义域在 $q$ 处未分歧，$q$ 塔在这里全分歧，故取范数时仍有完整的塔 Galois 群。
+
+令 $\widetilde W_n=[(q')^{-n}]W_n$，其中 $q'$ 在 $E[q^n]$ 上是单位。则 $[p]\widetilde W_{n+1}=\widetilde W_n$。以 $\widetilde W_n^\vee$ 表示这个真正的 $T_p^{(q)}E_j/p^n$ 生成元的对偶。将 $U_n$ 的 $\mu_{p^n}$ Kummer 类乘 $\widetilde W_n^\vee$，从分点域余限制，再取逆极限，记为 $Z_q(U)$。过各层的相容来自范数、对偶基模 $p^n$ 相容和投影公式。Weil 配对给系数
+$$
+ \mathbf Z_p(1)\otimes (T_p^{(q)}E_j)^\vee
+     \simeq T_p^{(q')}E_j .
+$$
+这也给全局类的同一构造；有多个 $p$ 上地方时，局部化为全部局部余限制之和。
+
+在 $q=\beta$ 的槽，本处塔未分歧。取 $\eta\colon\widehat{\mathbf G}_m\to\widehat E_j$ 的 Igusa 同构，使它的 $p^n$ 扭点同构由上述对偶生成元和 Weil 配对给出，写 $\Omega_{j,v}=\eta'(0)$。有 $g\Omega_{j,v}=\psi_j^*(g)^{-1}\Omega_{j,v}$。对有限层的单位先去 Teichmüller 部分。由形式群 Kummer 与该同构的交换图，$\log_{E_j}\eta(u)=\Omega_{j,v}\log_pu$；在未分歧完备域的主单位上取局部迹，模 $p^n$ 的群作用恰用 $\psi_j^*(g)^{-1}$。故
+$$
+ \log_{E_j,v} Z_\beta(U)
+ =\Omega_{j,v}\lim_n
+   \sum_{\sigma\in\operatorname{Gal}(K(E_j[\beta^n])/K)}
+          \psi_j^*(\sigma)^{-1}\log_p(U_n^\sigma).
+$$
+在带中心情形，把基域换为其驯定义域；在 $v$ 取固定嵌入并对各上方地方一并求和。求和里的 $\sigma$ 提升任取，模 $p^n$ 不影响式子。相邻有限和由范数和权的模 $p^n$ 相容给柯西性。局部 Kummer 交换图及带 $\Omega$ 的迹是 Agboola 命题 4.1 和 (5.19)。中心加权的各分解群陪集必须全取，故这里得到 (7.5) 的全群和；它与 Katz 读数的因子为 $1-\psi_j^*(\pi)/p$，在本普通位非零。
+
+在 $q=\pi$ 的槽，以 $A_n$ 为真生成点。设 $x$ 来自当地的 $E_j$ 形式点，$(U,x)_{v,T}=\alpha_{v,T}(U,x)\,w$ 为 Agboola (5.6) 的 Kummer 配对。余限制与杯的投影公式、当地 Artin 互反和 Weil 配对给
+$$
+ \operatorname{inv}_v\bigl(x\cup Z_\pi(U)\bigr)=-\alpha_{v,T}(U,x).
+$$
+具体在 $n$ 层，以 $x_n(\mathrm{rec}(U_n))$ 在 $A_n$ 上的系数计算 $\alpha$；将 $[\,\pi\,]$ 链转换为 $[p]$ 链时，类坐标和生成点同时乘 $\beta^{-n}$，系数不变。负号取 Agboola 引理 5.6 和命题 6.1 的约定。Wiles 公式在任一真正的范数相容 $U$ 上给
+$$
+ \operatorname{inv}_v\bigl(x\cup Z_\pi(U)\bigr)
+  =\log_{E_j,v}(x)
+       \big(\psi_j^*(\pi)/p-1\big)\delta_{A}(U),\qquad
+ \delta_A(U)=D\log\operatorname{Col}_{A}(U)(O).
+$$
+这里直接将范数系代入 (5.6) 的配对；对局部类的识别取投影公式。它无需从 Agboola 的单射 $\kappa^*$ 任意取逆。证明中所用的有限迹和符号也见该文 (5.17)–(5.20) 及命题 6.2 的证明。两个槽均在 $v$ 评价，对于以六次相似互认的形式群和微分各用其真标量。
+
+[Agboola，§§4–7](https://web.math.ucsb.edu/~agboola/papers/bisi_math_ann_2011.pdf)。
+
+### 33.3 共同的有限驯商及有系数的全迹
+
+暂在实际点域定义两个族
+$$
+ M(S)=Z_\beta\big(e_{\tau^*}(L_0H)(B_n+S)\big),\qquad
+ N(S)=Z_\pi\big(e_\tau(L_1H)(A_n+S)\big).
+$$
+两槽分别在 $E_0,E_1$ 的物理模型上。改变 $W_n$ 的生成元给相应 Tate 对偶基的反作用；因此上面的赋值是 $G_K$ 等变的。对 $u\in\mu_6$，用 $u^{-1}W_n$ 重写 $W_n+[u]S$。第一槽的物理权 $\bar u$ 与 $\iota_\beta(u^{-1})$ 相消，第二槽的物理权 $u$ 与 $\iota_\pi(u^{-1})$ 相消，故两族都沿 $\mu_6$ 轨不变。$K(S)/K(\mu_6 S)$ 的次数整除 $6$，$p>253$；限制及除以次数的余限制给各类在轨定义域上的规范下降。
+
+两条物理曲线的有限 étale 商 $Y=E_j[7]/\mu_6$ 规范互认。任一六次相似的两种选择相差 $\mu_6$，在该商上给同一识别。$Y$ 由 $O$、两个轴轨和双本原部分 $Y^\times$ 组成；前三个是 $K$ 点，原几何纤维的重数依次为 $1,6,6$。非轴部按 $r=xy\in\mathbf F_7^\times$ 标，每个轨重 $6$。$G_K$ 在两个七坐标分开作用，物理 CM 乘标的两个本征值的乘积是 $\det E_j[7]=\chi_{\mathrm{cyc},7}$，故 $g(r)=\chi_{\mathrm{cyc},7}(g)r$。$\mathbf Q(\mu_7)$ 的唯一二次子域是 $\mathbf Q(\sqrt{-7})$，所以 $Y^\times=\operatorname{Spec}K(\mu_7)$。对每个 $t\in\mathbf F_7^\times$，在 $Y$ 上固定 $O$ 和两个轴轨，在 $Y^\times$ 上取自同构 $D_t\colon r\mapsto tr$。这是 $K$ 定义的，在几何标上正由 CRT 乘标 $(t,1)$ 实现。
+
+将每个闭轨上 $M\cup D_t^*N$ 的余限制按其实际几何重数相加，记为 $\mathcal C_t$。以先前 $z^6=-7/36$、$\xi(g)=g(z)/z$ 及 $\iota_\pi$ 的约定，其系数是
+$$
+ T_\pi E_0\otimes T_\beta E_1\otimes\mathbf Q_p
+        =\mathbf Q_p(1)\xi .
+$$
+两槽同时作二次扭后，$T_\pi E_3\otimes T_\beta E_4$ 给同一系数。固定 $\sqrt{-7}$ 的同一有向六次相似搬运两个模型；改变其符号同时改变两槽，Weil 杯保持。所选射线使 $v$ 在相关驯标域全裂。固定相容的系数线平凡化时，$\operatorname{inv}_v\operatorname{loc}_v\mathcal C_t$ 即 $49$ 个实际几何点的双读数和。
+
+$\sum_t\nu(t)\mathcal C_t$ 是六个 $K$ 定义的对应迹的整线性组合。$O$ 和两轴项各因 $\sum_t\nu(t)=0$ 消去。双本原轨的正交公式给
+$$
+ \begin{aligned}
+ \operatorname{inv}_v\operatorname{loc}_v\sum_t\nu(t)\mathcal C_t
+   &=6\,\operatorname{inv}_v\!\left(
+       \sum_r\nu(r)M(r,1)\ \cup\ \sum_r\nu(r)N(r,1)\right)\\
+   &=\frac16\,\operatorname{inv}_v\!\left(
+        Z_\beta(e_{\tau^*}QL_0H)\ \cup\ Z_\pi(e_\tau QL_1H)\right).
+ \end{aligned}
+$$
+各个径向和经 $K(\mu_7)/K$ 的真实二次幂等落到 $\nu(\chi_{\mathrm{cyc},7})=\chi_{-7}=\xi^3$ 扭转的槽；两扭在杯的系数里抵消。$Q$ 在零频及非零轴频为零，在斜向频的乘子是 $7\nu(l)$。因此在包括全部频率的整群环中 $QL_0=7L_3$、$QL_1=7L_4$。上式等于
+$$
+ \frac{49}{6}\,
+ \operatorname{inv}_v\bigl(
+       Z_\beta(e_{\tau^*}L_3H)\ \cup\ Z_\pi(e_\tau L_4H)\bigr).
+$$
+右边第一槽由 §33.1、Agboola (7.3),(7.5) 及 Rubin 的秩一公式给出非零的同 $v$ 形式对数：$\mathcal L_v(\psi_3^*)=\Omega_{3,v}^{-1}\log_{E_3,v}(P)^2$ 模 $K^\times$，其中 $P$ 为无限阶点。第二槽的同 $v$ 对偶指数为非零，因为 $\delta_A(e_\tau L_4H)$ 是 $E_4$ 原源已证的非零一阶 CW，且 $\psi_4^*(\pi)/p-1\ne0$。两槽的局部线由同一相似识别，局部 Tate 对偶给此杯非零。故至少一个 $\mathcal C_t$ 在这个完成的真实有系数局部化非零。这里对秩一对数只主张在 $\mathbf Q_p$ 非零。
+
+[Bertolini–Darmon–Prasanna，定理 1 及 Rubin 原秩一公式](https://sites.lsa.umich.edu/kartikp/wp-content/uploads/sites/1326/2024/07/BDP2.pdf)。[Agboola，命题 6.2、定理 7.1](https://web.math.ucsb.edu/~agboola/papers/bisi_math_ann_2011.pdf)。
+
+原 $E_{63}$ 坏条件已给原点上原 Iwasawa 类的高阶消失。上式的非零位于 $Y^\times$ 的二次径向分量；尚须从同一坏条件比较 $T^{-2}$ 派生原类与该完整分量。
