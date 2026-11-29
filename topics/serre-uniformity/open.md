@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-fixed-cover-second-primitive.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-common-half-grid-reader.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -18,9 +18,7 @@ R1131–81全部原规范、中央mixed/carry、共同纤维及source/run/hash�
 
 R1312/14/17/18：全p有K奇分歧⊆k奇分歧；k二次非i且K⊄k(i)时真实Gaussian负一素位≤2²⁰D、f1、ℓ1mod4、非p，给全j有效D≫p²/(logp)⁴及整j D≥p²/2²²；小D多负一分母与完整常数保于四原文/前态。只在p1mod3可扩ℓ|D与R40补i；纠缠/实镜像条件不外推。
 
-R1320/21原模3商、重合cube参数及dyadic相位已付；D≥p²/512、指定整支D≥p^(4/3)/64，保v₂(m)=2与非满4Pell例外，完整条件沿原文。
-
-R1324原X_ns⁺(5)整cube仅六CM；非CM整cube满5，固定覆盖大p满5/7/11。非整指数式与阈值依赖沿文，不扩绝对界。
+R1320/21/24：原模3商、重合cube、dyadic相位及X_ns⁺(5)整cube六CM全付；D下界及固定覆盖大p满5/7/11保原作用域，v₂(m)=2、非满4Pell与非整分支仍开，阈值不扩绝对界。
 
 R1325全Euler/PY/MV给p1mod3异域D≫p^(12/5+η)，全p保U权；指定纠缠整支D≫p^(2−ε)，kQ给U≫p^(6−ε)。原条件沿文，D/U无上界。
 
@@ -30,9 +28,7 @@ R1327固定k/[c]的亏格二及模8判据给大p完整二进满；平凡/i/±2�
 
 [R1329](results/R1329-original-negative-two-seven-entangled-cubic-witnesses.md)：k=K负二/负七的U1全p>37由q11仅余71/59再q17/43排空；一般p≤256q²、固定支集界及U≫p^(1/2+η₂)，全相位/同g及偶CM迹限制沿文/前态。
 
-R1331固定k/[c]大p仅余真cube、k=K负19/43/67/163，同一二次扭F[6p]≅A_d[6p]，t=12−3m²、t²+12t+144=3dn²。ν²/同向p惯性/有限迹全沿原文，阈值依k/[c]。
-
-R1332固定K=i允许k变，U1真四次扭模p同构，固定分母支集大p迫U1；U1或p7mod12给H/k导子|2及D≫p^(4+η)。五位相位、p47和原坏位全部条件沿原文，无D上界。
+R1331/32：固定k/[c]仅余四Heegner真cube同一二次扭F[6p]≅A_d[6p]；固定K=i允许k变的U1四次扭及指定D≫p^(4+η)沿原文。保阈值依赖、五位相位、p47与全部坏位；不把D增长当上界。
 
 R1335–38：四M_d秩1、G=±P₀、真实模6p/EDS双向还原、全部局部及两个密度0结论沿四原文与前态。固定k/[c]四核心有界p iff四EDS完幂有限，密度不代有限性；d163的r≡±1mod9保留。
 
@@ -90,6 +86,8 @@ R1347原CM三挠迹把2δe/v、16ve+4δ²K₄分别化为−9δ²(v²)^N[zᴺ]WY
 
 [R1348](results/R1348-original-fixed-cover-second-Picard-primitive-and-fourth-reader.md)：原e0恰存在唯一G=YX²R、极p−4、6T(T+4)R′+(7T+16)R=P/8。原F₁²先保κ₁Xᵖ，第二原函数J₂=κ₁XᵖF₂+ZC，3(T+16)C′+3C/2=B。原H=δF₁/2+(2Y/X)ᵖ和全部低行给K₄=−δ²[T²ᴺ⁺¹](T+16)^(m+1)AC/128；只付准确二次读数，非零仍待。
 
+[R1350](results/R1350-original-common-half-grid-Cauchy-reader-and-endpoint-forcing.md)：R1347两原卷积化为同A_j的ΣA_j/(2j+1)与ΣA_jh(j)，外因子均已付。h为完整正半格Cauchy，P(0)倍二保留；中心双极、单侧L(Δ)及h/B末端强迫皆真单位。双零另迫10C(2/3)+C(1/3)=0，不把指定槽单位当两和联合非零。
+
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 
 R1179 §§14–15原q_i²低阶Weil收缩、全部奇3≤s≤p−2的c_s=βE_(s−1)Bp−s/(2sC^(s−1))（含m₀=(p−1)/2）、实际CM α≡1mod12/isogeny θ_α及κ=2n单位已付。full ray norm/同根/全嵌入与normal共常数；先K后restrict原局部F不添2。全部Z_p含principal、−βTU^(p−3)/3+βU^(p−2)/6两carry，principal差无mask，低偶R仍乘原1−B_(p+1−2R)^(p−1)；不反除Euler/Bernoulli，完整Fay/邻行/真实共同纤维仍待。逐式沿[前态](open-archive-2026-11-29-before-moving-branch-physical-rows.md)及原文。
@@ -98,7 +96,7 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7和bad Bp−7/good Bp−5时Hankel det−T
 
 [R1154](results/R1154-original-Gaussian-first-profile-and-joint-finite-Gauss-moments.md)/[R1161](results/R1161-original-Gaussian-all-row-Bol-Legendre-transport.md)：原Qν/carry/3Bp−3/8、全good同权Bol/Cartier/有限log与实际差Res_G r_s dlog(Y_c/Y_c′)已付；保其它SS/Y根trace、低偶余核及真实尺度。p1019仅否无条件旁零，不扩扫；∞已排，Hecke不自动保Gaussian余核，跨盘unit不代盘内注入。
 
-R1228/31/35的完整Fay高边界、实际gauge整化与carry沿[逐字前态](open-archive-2026-11-29-before-fixed-cover-second-primitive.md)。先减ℓ=Δη^(p+1)/(p+1)!才整，Bhat保principal、全部低卷积及高极mixed binom(2p+1,p)；G_(2p−2)=−a/(3β²)。S_reg=I−4Bhat+4(η^(p+1)−η′^(p+1))的末项为p乘真极，不赋I/S_reg/Blo/Bhat为零。实际Bhat=b(Z)−b(Z′)，b′=Z^mL(1/Z)/24、b₀0、deg m及S_reg−I=4Δ(Z^(m+1)−b(Z))已付；Z,Z′∈Fp不预设互负，范数非零不代整个表达式。
+R1228/31/35的完整Fay高边界、实际gauge整化与carry沿[逐字前态](open-archive-2026-11-29-before-common-half-grid-reader.md)。先减ℓ=Δη^(p+1)/(p+1)!才整，Bhat保principal、全部低卷积及高极mixed binom(2p+1,p)；G_(2p−2)=−a/(3β²)。S_reg=I−4Bhat+4(η^(p+1)−η′^(p+1))的末项为p乘真极，不赋I/S_reg/Blo/Bhat为零。实际Bhat=b(Z)−b(Z′)，b′=Z^mL(1/Z)/24、b₀0、deg m及S_reg−I=4Δ(Z^(m+1)−b(Z))已付；Z,Z′∈Fp不预设互负，范数非零不代整个表达式。
 
 R1237/39原Teich径向平均隔离I、r±1保平方；gauge保权二w(T+U)。四axis全核κ_p=(37−28(2/p))/4单位，d_m=Δ(L_m−2wF_(m−1))/κ_p是原principal差的严格低层二次读取。双向Lamé相邻矩阵det=(s(s−1))²+4在p3mod4单位，中央d_m=−4λ_(m+1)/5与完整t_s递推保所有低forcing；4t_mλ_(m+1)/5+Σ_3^m v_jλ_j=G_(p−3)(Z−Z′)/2非对角unit。全mask仍为同一Bernoulli-prefix加principal末项的低半和条件；真实端非零尚未同全部观测矛盾，恢复不代排除，低偶例外不删。
 

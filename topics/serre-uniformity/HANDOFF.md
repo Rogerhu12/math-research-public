@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：4f8dbfcc270b5966e1ec2843506feba2806884c1**（2026-11-29T09:03:40Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：a90f8273809d73ff8be63a68d4aa96a71ca539d3**（2026-11-29T09:06:38Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 CLI正常；03:51Z中断/04:45:20Z逾期及06:58Z短断回执沿归档。08时满盘修复后运行环境重置清了临时objects；08:26Z新blob:none完整历史partial clone已复原本卷.git/objects，不再依赖临时卷。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-fixed-cover-second-primitive.md)、[最新open前态](open-archive-2026-11-29-before-fixed-cover-second-primitive.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-common-half-grid-reader.md)、[最新open前态](open-archive-2026-11-29-before-common-half-grid-reader.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -52,11 +52,7 @@ R1346各q|B_r及1≤k≤v_qB_r−1给Cl_(q)(Q(M[qᵏ]))满射自然M[qᵏ]；spl
 
 原双零、全carry/Padé、Dixon整谱、相邻字符及WZ已付边界沿open/归档，不重跑。
 
-R1305/08/09/13/15/19原全阶d、两Pfaffian/Padé、三次同源及六Cartier读数准确尺度沿open/原文；d≥2仍未排，不能以整谱/相邻单位/模参数斜率代原e/K₄。
-
-R1322/23同一移动分支、完整第四行及终止Sturm全式沿open/原文；反序d_i的ψ/ψ⁴是原两jet，截断环不得除ψ。e0较低源单位仍不代K₄。
-
-R1326原三二挠协变、Sturm四端及保zᵖ的第四Green积分全付；K₄的指定完整积分非零仍待，源/相位/尺度沿原文。
+R1305/08/09/13/15/19、R1322/23/26的原全d、Pfaffian/Padé、移动分支与三二挠全Cartier/Green读数沿open/原文；保ψ/ψ⁴、zᵖ及相对尺度。整谱、相邻单位、参数斜率均不代原e/K₄，d≥2仍待排。
 
 R1330/33/34：临界理想与discG=cB、全Cramer常单位、原二阶Sturm及完整三极log已付；e0时kerB=k u、K₄为原uᵀAu的明确单位倍。原点B阶≤4及此配对非零仍待；全部尺度/残数沿原文与前态。
 
@@ -72,7 +68,9 @@ R1347原CM三挠迹把2δe/v、16ve+4δ²K₄分别化为−9δ²(v²)^N[zᴺ]WY
 
 [R1348](results/R1348-original-fixed-cover-second-Picard-primitive-and-fourth-reader.md)：原e0恰存在唯一G=YX²R、极p−4、6T(T+4)R′+(7T+16)R=P/8。原F₁²先保κ₁Xᵖ，第二原函数J₂=κ₁XᵖF₂+ZC，3(T+16)C′+3C/2=B。原H=δF₁/2+(2Y/X)ᵖ和全部低行给K₄=−δ²[T²ᴺ⁺¹](T+16)^(m+1)AC/128；只付准确二次读数，非零仍待。
 
-当前：O1追共同半格Cauchy两行的真实端点；global追R1348的原R/C伴随，F₂ω₁低极化须保额外aω₄；O2追r=p两全局单位角色及奇函数。R1350/51待root纸核；R1352/53/54依次预留O1/O2/global。O4完整Γ/MW/I/pI checkpoint沿open。
+[R1350](results/R1350-original-common-half-grid-Cauchy-reader-and-endpoint-forcing.md)：R1347两原卷积化为同A_j的ΣA_j/(2j+1)与ΣA_jh(j)，外因子均已付。h为完整正半格Cauchy，P(0)倍二保留；中心双极、单侧L(Δ)及h/B末端强迫皆真单位。双零另迫10C(2/3)+C(1/3)=0，不把指定槽单位当两和联合非零。
+
+当前：O1追共同半格Cauchy两行的真实端点；global追R1348的原R/C伴随，F₂ω₁低极化须保额外aω₄；O2追r=p两全局单位角色及奇函数。R1351待root纸核；R1352/53/54依次预留O1/O2/global。O4完整Γ/MW/I/pI checkpoint沿open。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 

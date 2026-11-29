@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1350（已证明）**：[R1350](results/R1350-original-common-half-grid-Cauchy-reader-and-endpoint-forcing.md)：R1347两原卷积化为同A_j的ΣA_j/(2j+1)与ΣA_jh(j)，外因子均已付。h为完整正半格Cauchy，P(0)倍二保留；中心双极、单侧L(Δ)及h/B末端强迫皆真单位。双零另迫10C(2/3)+C(1/3)=0，不把指定槽单位当两和联合非零。
+
 - **R1348（已证明）**：[R1348](results/R1348-original-fixed-cover-second-Picard-primitive-and-fourth-reader.md)：原e0恰存在唯一G=YX²R、极p−4、6T(T+4)R′+(7T+16)R=P/8。原F₁²先保κ₁Xᵖ，第二原函数J₂=κ₁XᵖF₂+ZC，3(T+16)C′+3C/2=B。原H=δF₁/2+(2Y/X)ᵖ和全部低行给K₄=−δ²[T²ᴺ⁺¹](T+16)^(m+1)AC/128；只付准确二次读数，非零仍待。
 
 - **R1349（已证明）**：[R1349](results/R1349-original-inert-denominator-three-critical-CM-values.md)：原惰分母q上固定平滑(5)，j=q²+q−1的真实代数化临界值必满足q b_(q²)≡σb_q+qσb_j modq²；三值非零而b₁0。原域内ϖ^(q²−1)=q、AH两层完整整格及全部尾界已付；范数相容/首导数零仍容二阶失败。必须独立判这条真全局必要式，未排全部q。
