@@ -1,0 +1,94 @@
+name: Held10 complete continuous metric of the native q20 finite prefix
+
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-q20-continuous-metric.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  continuous:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-held-10pct
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15314708756'
+          run-id: 46270725167
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/q20-original
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15327118284'
+          run-id: 46304289267
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/q20-identity
+      - name: Bind rules, both source checkpoints and every interval kernel
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+          test "$(git rev-parse HEAD:$TOPIC/README.md)" = 35d9acd0fe2eb3c1d411383c804ee23dc8b44266
+          python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+          python - <<'PY'
+          import json, os, hashlib, subprocess
+          from pathlib import Path
+          scripts = Path(os.environ["TOPIC"]) / "scripts"
+          temp=Path(os.environ["RUNNER_TEMP"])
+          digests={"certified-tensor.npz":"e8d758d74170402e3a3f9a0031a30fd47cc7bed3fc6e67c0fa848c306bf6f315"}
+          receipt=(temp/"q20-identity/identity.json").read_bytes()
+          report=json.loads(receipt)
+          assert report["complete_geometry"] and report["reconstructed_data_sha256"]==digests["certified-tensor.npz"]
+          print(json.dumps({"pinned_artifact":15327118284,"identity_json_sha256":hashlib.sha256(receipt).hexdigest()}))
+          for name,sha in digests.items():
+              assert hashlib.sha256((temp/"q20-identity"/name).read_bytes()).hexdigest()==sha,name
+          pins={"resume_closed/interval_prefix_metric.py":"8c0f7be0af8f425721c231a93962466f934abf2e","resume_closed/interval_tail_metric.py":"f7e4571b4fa2fe712bcab4fd81a2139a97a5acb8","resume_closed/prefix_true_profile.py":"6c33a20140919f136c4808c71eba8ae006bcab19","resume_closed/certify_background_sharp.py":"4e6065e001b0e8f39f224490726a65d848bed5bf","finite_closure/m3_m8_closed_map/interval_geometry_kernel.py":"289fe6713fb224f96e26f6fde3092c129128dbd3","tensor_interval_center.py":"92f5dbabe55f63fb67db89f32973452b71b2b5e7","tensor_interval_geometry.py":"289fe6713fb224f96e26f6fde3092c129128dbd3","cartesian_tensor_prefix.py":"a3e8fdfb511a82eba943305ad21d56a29063e635","smallcut_c2_representative.py":"9aa0fbc7e74a2cc2b28317f2a5c0e65c8c401f46","smallcut_center_lift.py":"90da429ae37d835056d42ac469dd128c307902a4","geometry_f9f458c8_q20_metric_algebra.py":"63b54dfa5f8ecff139f076b3a6d22a89f805d9e0","geometry_f9f458c8_q20_continuous_metric.py":"b544e835e09721b282133f9b3102d3b37716404b"}
+          for path,want in pins.items():
+              assert subprocess.check_output(["git","hash-object",str(scripts/path)],text=True).strip()==want,path
+          names=["prefix_recovery_manifest.json","smallcut_manifest_patch.json",
+                 "nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json"]
+          heads={row["revision"] for name in names for row in json.loads((scripts/name).read_text())["files"]}
+          for h in sorted(heads):
+              subprocess.run(["git","fetch","--depth=1","--filter=blob:none","--no-tags","origin",h],check=True)
+          PY
+          python -m py_compile "$TOPIC/scripts/geometry_f9f458c8_q20_metric_algebra.py" "$TOPIC/scripts/geometry_f9f458c8_q20_continuous_metric.py"
+          python "$TOPIC/scripts/recover_prefix.py" --repo "$GITHUB_WORKSPACE" --dest "$RUNNER_TEMP/q20-sources" --endpoints
+          python "$TOPIC/scripts/nonlinear_tail/adaptive_coupled_seed_deliverable/recover_sources.py" --repo "$GITHUB_WORKSPACE" --output "$RUNNER_TEMP/q20-sources"
+      - name: Verify all original radial spans and the analytic center at every angle
+        shell: bash
+        run: |
+          set -euo pipefail
+          python "$TOPIC/scripts/geometry_f9f458c8_q20_continuous_metric.py" \
+            --checkpoint "$RUNNER_TEMP/q20-original/fixed-q20-m24/fixed.json.gz" \
+            --recovery "$RUNNER_TEMP/q20-sources" --identity "$RUNNER_TEMP/q20-identity/identity.json" \
+            --data "$RUNNER_TEMP/q20-identity/certified-tensor.npz" \
+            --center-boxes 1024 --out "$RUNNER_TEMP/q20-complete-metric/metric.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-q20-interval-metric-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/q20-complete-metric/*.json
+          retention-days: 3
+          if-no-files-found: warn

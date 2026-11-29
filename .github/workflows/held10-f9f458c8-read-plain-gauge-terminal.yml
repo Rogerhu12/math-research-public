@@ -1,0 +1,102 @@
+name: Held10 inspect original plain gauge terminal checkpoint
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/held10-f9f458c8-read-plain-gauge-terminal.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-held-10pct/README.md
+      - name: Read current repository and topic rules
+        run: |
+          git pull --rebase origin main
+          git rev-parse HEAD
+          test "$(git rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+          test "$(git rev-parse HEAD:topics/visible-flex-held-10pct/README.md)" = 35d9acd0fe2eb3c1d411383c804ee23dc8b44266
+          git ls-tree HEAD -- README.md topics/visible-flex-held-10pct/README.md
+      - name: Verify exact native artifact and report retained array identities
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15327106363/zip" > "$RUNNER_TEMP/plain-terminal.zip"
+          python - <<'PY'
+          from pathlib import Path
+          import ast, hashlib, io, json, math, os, zipfile
+          p=Path(os.environ['RUNNER_TEMP'])/'plain-terminal.zip'
+          digest=lambda b: hashlib.sha256(b).hexdigest()
+          assert digest(p.read_bytes())=='225fbe74070156ba35929b34bea691c1afceafa38c42bbb640185c988a911049'
+          def header(stream):
+              assert stream.read(6)==b'\x93NUMPY'
+              version=stream.read(2)[0]
+              assert version in (1,2,3)
+              size=int.from_bytes(stream.read(2 if version==1 else 4),'little')
+              assert 0<size<1048576
+              meta=ast.literal_eval(stream.read(size).decode('utf8' if version==3 else 'latin1'))
+              return {'shape':meta['shape'],'dtype':str(meta['descr']),'fortran':meta['fortran_order']}
+          def small(d):
+              allowed={'event','kind','phase','stage','status','dtype','sha256','file','raw_sha256','scope'}
+              return {k:v for k,v in d.items() if
+                      (isinstance(v,(float,int)) and math.isfinite(v)) or v is None or
+                      (k in allowed and isinstance(v,str) and len(v)<=200)}
+          with zipfile.ZipFile(p) as z:
+              files={x.filename:z.read(x) for x in z.infolist() if not x.is_dir()}
+          assert len(files)==29 and digest(files['receipt.json'])=='8a82d41c451a862d745202d0b20d5956ac7ae5e6f5bb1e5db1b67dcf12302475'
+          assert json.loads(files['receipt.json'])['accepted']==[]
+          for name,b in sorted(files.items()):
+              part=Path(name)
+              row={'name':name,'bytes':len(b),'sha256':digest(b)}
+              if part.suffix=='.npz':
+                  with zipfile.ZipFile(io.BytesIO(b)) as inner:
+                      row['arrays']={}
+                      for nm in inner.namelist():
+                          assert nm.endswith('.npy')
+                          with inner.open(nm) as h:
+                              row['arrays'][nm[:-4]]=header(h)
+              elif part.name=='manifest.json':
+                  data=json.loads(b)
+                  for nm,sha in data.items():
+                      assert Path(nm).name==nm
+                      assert digest(files[str(part.parent/nm)])==sha
+                  row['verified_original_files']=sorted(data)
+              elif part.name.startswith('latest-unaccepted-') and part.suffix=='.json':
+                  d=json.loads(b)
+                  nm=d['file']
+                  assert Path(nm).name==nm and digest(files[str(part.parent/nm)])==d['sha256']
+                  row['verified_nodal_pointer']=small(d)
+              elif part.name in ('command.json','cold-seed-result.json','gauge-first-boundary.json','core.json'):
+                  row['original_scalars']=small(json.loads(b))
+              elif part.name=='run.json':
+                  d=json.loads(b)
+                  row['solver_return']=small(d['raw_return']) if isinstance(d.get('raw_return'),dict) else None
+              elif part.name.endswith('.jsonl'):
+                  rows=b.decode().splitlines()
+                  parsed=[]
+                  for i,line in enumerate(rows):
+                      try:
+                          parsed.append(json.loads(line))
+                      except ValueError:
+                          if i!=len(rows)-1: raise
+                  row['complete_rows']=len(parsed)
+                  row['first']=small(parsed[0]) if parsed else None
+                  row['last']=small(parsed[-1]) if parsed else None
+              print(json.dumps(row,allow_nan=False,sort_keys=True))
+          print(json.dumps({'original_accepted_prefixes':[],'has_complete_newton_nodal_pointer':
+                any(Path(n).name.startswith('latest-unaccepted-') for n in files),
+                'standalone_array_members':[n for n in sorted(files) if Path(n).suffix in ('.csr','.npy')],
+                'original_full_bvp_evaluations_added':0}))
+          PY

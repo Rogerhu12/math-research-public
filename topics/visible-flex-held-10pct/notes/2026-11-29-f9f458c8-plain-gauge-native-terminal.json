@@ -1,0 +1,60 @@
+{
+  "source_commit": "3c2e914094204d438cc383e35ca646a9aabf8b40",
+  "workflow": ".github/workflows/held10-plain-gauge.yml",
+  "run_id": 46273797779,
+  "job_id": 141380363059,
+  "job_conclusion": "failure",
+  "original_fixed_G": 0.03896961394493633,
+  "target_G": 0.142959706,
+  "nonlinear_tail_started": false,
+  "actual_fixed_metric_started": false,
+  "accepted_prefixes": [],
+  "complete_returns": [
+    {
+      "returned_at": "2026-11-29T16:02:53.9512824Z",
+      "gauge": 0.03896961394493633,
+      "modes": 24,
+      "initial_sha256": "bc70a0939038ca9e86e4c0f92c44875cee0c102942353f571b083e23843e9724",
+      "stage": "gauge-000-M24-G0.0389696139",
+      "accepted": false,
+      "rc": 0,
+      "error": null,
+      "rms": 29.30878137921048,
+      "physical_bc": null,
+      "metric": null,
+      "nodes": 3727,
+      "solver_success": false
+    },
+    {
+      "returned_at": "2026-11-29T17:18:47.9726786Z",
+      "gauge": 0.03896961394493633,
+      "modes": 48,
+      "initial_sha256": "320181e8203f2b8da1a50d17a44114208a0e3e6d5179143ac4afa01e8a25a1cd",
+      "stage": "gauge-001-M48-G0.0389696139",
+      "accepted": false,
+      "rc": 0,
+      "error": "FloatingPointError('Adaptive Frenet domain failure: -2.627426252694437e-09')",
+      "rms": null,
+      "physical_bc": null,
+      "metric": null,
+      "nodes": null,
+      "solver_success": false
+    }
+  ],
+  "interrupted_attempt": {
+    "stage": "gauge-002-M64-G0.0389696139",
+    "started_at": "2026-11-29T17:19:12.4096323Z",
+    "native_process_timeout_at": "2026-11-29T19:52:45.1638719Z",
+    "process_exit": 124,
+    "completed_solver_return": null
+  },
+  "original_receipt_sha256": "8a82d41c451a862d745202d0b20d5956ac7ae5e6f5bb1e5db1b67dcf12302475",
+  "retained_artifact": {
+    "id": 15327106363,
+    "name": "held10-plain-gauge-46273797779-1",
+    "files": 29,
+    "size_bytes": 5944427,
+    "zip_sha256": "225fbe74070156ba35929b34bea691c1afceafa38c42bbb640185c988a911049"
+  },
+  "job_log": "https://github.com/Rogerhu12/math-research-public/actions/runs/46273797779/job/141380363059"
+}

@@ -672,3 +672,14 @@ read-g001只做最小branches:[main]过滤并修正slow36为径向物理profile�
 本次绑定源ffc6124及新workflow e6c4b3d直接消费原场，无BVP重跑/门放宽；成功后保唯一认证NPZ三日，用于下一同对象连续metric。旧plain G于19:52:45 exit124无接受、M64末态另在原artifact15327106363待只读核；没有把超时当solver返回。根19:55再次exec无可用环境，未冒本地pull恢复。
 
 前条native141473279700于19:54:06实际pull469cd5d8449650d4474113c998f7f8ac0cdb27e6→push59cf40f61dfd6c4d4d42ca4bb6ef4379f2045c69，根已自读两README未变。双库最后19:50:26公963aae97/私b87dad7，下一目标20:40前真pull。
+
+
+## 2026-11-29 20:09 UTC — q20完整张量确与原R11逐字节相同，直接续付连续metric
+
+根自读46304289267/job141475995879真实20:04:24.276成功；完整NPZ=e8d758d74170402e3a3f9a0031a30fd47cc7bed3fc6e67c0fa848c306bf6f315，原R11整包相同，全部10字段、原raw×23尺度、原成功24a、独立65chart核同。本次scale/physical差列表为空，无核替换，无旧区间复跑。[完整归属与有效界](notes/2026-11-29-f9f458c8-math-q20-actual-tensor-identity.md)及原stdout小JSON永久保；原W≥.32548271752566243/σ≥.3496741894128246/R≤1.5089688121746219/K<8现在确归当前显示C²前缀，不冒真尾或闭族。
+
+唯一认证NPZ与实际小JSON在3日15327118284/3379767B，zip6bef5a878151766cb7f8e7f8732ea870e73ad9ae7ac1a86f0a1a4c97ede9ea87。现直接消费它启动完整径向/角/中心连续metric，保全正负频、真实物理g、原12源码pin与18点独立代数交叉核，门仍1e−6；当前没有新通过宣称。旧047…失败实例保留，不猜平台原因。
+
+另[普通G原终态](notes/2026-11-29-f9f458c8-plain-gauge-native-terminal.json)保原M24/48未接受与M64超时，原15327106363全部29文件的小只读入口本次启用；零新BVP，用真实保存情况决定能否续接，未从有artifact推定有Newton末态。
+
+前条native141475825438实际pull d16ba944b97dd9bab093be595a9e31d5a8edbc82→正常push d1269e89cd34fc3e6cd387e806e7665f3459b5a6，根亲读并核双README未变。
