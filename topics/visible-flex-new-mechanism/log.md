@@ -522,3 +522,7 @@ R812[同一真实材料谱流](results/R812-one-material-flow-for-all-true-axial
 ## 2026-11-29 01:48:53 UTC｜R778 原31步与完整59744件的准确列续算
 
 R778[原31步/完整59744件](notes/2026-11-29-r778-original-paid31-and-stage-two-column-pair.md)及全费已收，原9.946GB ZIP含完整不变首代及25122新raw。精确接收器两审通过，当前66对已付列全保，下一仅s02_t0_i0_col_132_134；原62科学身份与2400秒不变，95分钟只保运输余量。先发源、后发实际请求，仍未合格。
+
+## 2026-11-29 01:53:37 UTC｜R813 transport both true nonlinear caps along the one real material flow
+
+R813：沿 R812 同一保双核材料流，用真实 b=10.5 基帽和 s∈(18.125,18.25) 强端 Green 得两完整非线性帽；实际水平发展及内倾世界高度一二径参数差分别受 ωW/ω 控制。根与 finite 全文独审。仍缺跨中部两 Cauchy 函数的非零准确相合，不是固定 g 的有限幅族。同步修正 R778 接收说明中无关的档案容量字样，科学源与2400秒限不变。
