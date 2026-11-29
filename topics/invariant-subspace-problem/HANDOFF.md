@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 4aedddf60413fe50dd6474825b5525b5ddce0a60（2026-11-29T16:51:08.906255+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** af4049061b0931f5924b27ea7c2d092492e57797（2026-11-29T16:59:41.111461+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE本会话进行中；2026-11-29 16:05:41 UTC真实部分重克隆/pull，根规则未变、状态相符；私有回执不公开。
-- **执行环境：** AD0/v0首算全闭。两half3691实际run46285394361/job141416759628：0.264553838秒/1、stdout0，RAW.base纯参数断言失败；数学已启，整12原桥/联合/覆盖尾均未返冻结，不重跑。16:36真重克隆、15:55尺寸无超限。
+- **执行环境：** AD0/v0唯一首算全闭；两half3691实际首算断言失败/0stdout及全部尾冻（3696），不重跑。16:55题12470 blobs/158448771B，无超限；原回执/失败/规则读取保档。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-two-pair-entire-3710-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-NV-head-finite-3715-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -31,7 +31,7 @@
 - S0/Lt0全闭：615次QQ覆盖与全部退化面；9d0c真163.601秒/0，源/回执/旧失败保总定理与归档。
 - 一般LS保(Pf,Pt)非同时零、Δ0的Φ，四值二次/三一次、六投影/四Gram仅必要。自由f/t低NP/jet原身份已成、η余项全保；新9自由变量原N4三个ell缩放短式全返，6ms/359乘/9零差，无mean/W/Phi假设或逆。原失败保档。
 - Delta0/W对ell首项零整支(u=1/2,Q=2)已闭，W0可付u(Q+2)−2；W0整k=−1线已闭，末非约化域原D=0，可付k+1。原完整98/12次覆盖、整域返回及实测源3769e6d6/43393adf均在正文。
-- **W旧闭支/冻尾保。** a=h0整v0唯一8→12→16原单位终端闭、v已付。NV真头Hcal0已付K（3695）；新[整Lcal0闭](results/R150-appendix-unit211-h-zero-a-zero-true-NV-head-zero-L-unit-and-four-dimensional-ordinary-certificate.md)：完整NV桥→同四次Fj/Gj，固定QQ4×4伴随返非零常数（mod3仅证常数det≠0）。Hcal0首一u四次头/常数全paid，J≤3及8余值/同F/t保；整头零/非零图均开。
+- **W旧闭支/冻尾保。** a=h0整v0全闭、v已付；真NV头Hcal0条件付K/L。新[完整有限八值核心](results/R150-appendix-unit211-h-zero-a-zero-true-NV-head-zero-nonzero-weight-support-and-PB-four-coefficient-finite-core.md)：固定8阶S/adj原权R≠0、deg≤200；同点PB四系数普通返1，所有降头/厚度保，规范系数长≤12degR≤2400。原位置/尺度不计，Hcal整空性及非零图仍开，未执行新源。
 - **Q=1−u整个原图已闭，全局付u+Q−1。** 全QQ/模根/三整域返回、准确源和冻结失败保总证及归档。
 - **旧D≠0值图等权b=c全闭，仅该图付ell−u；W另付k+2/Q−2。** 824次覆盖及末m半QQ单位保总定理/归档，旧600秒门不重放。
 

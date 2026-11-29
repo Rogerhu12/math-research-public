@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-two-pair-entire-3710-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-NV-head-finite-3715-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/全部冻尾保；a=h0整v0首次完整原单位终端闭、v已付。真NV头Hcal0已付K；新[整Lcal0排除](results/R150-appendix-unit211-h-zero-a-zero-true-NV-head-zero-L-unit-and-four-dimensional-ordinary-certificate.md)：原NV普通桥保全头、Fj/Gj同四次，固定QQ4×4 adj实际定义返非零常数，手工mod3只付det非零而非升模空性。Hcal0仅条件付K/L，首一u四次头和常数已付、J≤3与全部8余原值及同点F/t保。全头零/非零剩余及物理图仍开，禁止旧源重放。
+W旧闭支/冻尾保。a=h0整v0闭、vunit；NV头Hcal0条件付K/L，新[完整八值核心有限](results/R150-appendix-unit211-h-zero-a-zero-true-NV-head-zero-nonzero-weight-support-and-PB-four-coefficient-finite-core.md)：普通8阶S/adj给非零必要R、deg≤200；同点PB四系数显式单位覆盖保全部降头及厚度，规范系数长度≤12degR≤2400。R未展开/分解、未做新程序；Hcal整空性、非零图及原位置尺度仍开，不续旧冻尾。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 
