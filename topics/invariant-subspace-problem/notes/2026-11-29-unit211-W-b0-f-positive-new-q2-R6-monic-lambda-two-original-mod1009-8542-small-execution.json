@@ -1,0 +1,318 @@
+{
+  "schema": "isp-8542-W-f-zero-new-q2-R6-original-four-scalars-small-actual-v1",
+  "session": "Astra-ISP-8542378f-20261127",
+  "status": "partial_mathematical_success_absolute_resource_boundary",
+  "source": {
+    "basename": "2026-11-29-unit211-W-b0-f-positive-new-q2-R6-monic-lambda-two-original-mod1009-8542.py",
+    "gitBlob": "096ecf376d65adb35973d0f7b23ebbe352aaf60c",
+    "bytes": 30835,
+    "sha256": "aa790880a2aef99f8cdd7ac1dcb2e0ca1daeb1d2b1a7bbe62bd33126a49a37bc",
+    "commit": "d96d1ff22e67d6822270b5118bbe5660108117ea"
+  },
+  "input": {
+    "basename": "2026-11-29-unit211-W-b0-f-positive-new-q2-R6-monic-lambda-two-original-mod1009-8542-input.md",
+    "gitBlob": "99bb0aebeae7075d32649361c0fae53a312190bd",
+    "bytes": 13960,
+    "sha256": "8abd1aa314f09220eeee235ca8dbff359d20157c79201d91a4c47c6e9d2b8809"
+  },
+  "execution": {
+    "kind": "local Linux terminal Python",
+    "actionsRun": null,
+    "sourceInvocations": 1,
+    "startedUTC": "2026-11-29T00:34:18.348598+00:00",
+    "finishedUTC": "2026-11-29T00:36:18.420297+00:00",
+    "elapsedSeconds": 120.07151508400057,
+    "maxChildRSSKiB": 62772,
+    "sourceExitCode": -14,
+    "sourceAbsoluteSeconds": 120,
+    "memoryGiB": 1,
+    "outerSeconds": 135,
+    "outerTimeout": false,
+    "pythonVersion": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "pythonFlintVersion": "0.9.0",
+    "readCommit": "d96d1ff22e67d6822270b5118bbe5660108117ea",
+    "thisDriverPerformsNoPull": true,
+    "rulesGitBlobsRead": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    }
+  },
+  "evidence": {
+    "stdoutBytes": 12338,
+    "stdoutSHA256": "d59bef8308138ae8e49436c8b3cbe28676b663e57bcbbe1df18f4254a0ae1d65",
+    "stderrBytes": 0,
+    "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "mathematicalRecordCount": 6,
+    "unparsedStdoutCount": 0,
+    "fullDriverReceiptBasename": "2026-11-29-unit211-W-b0-f-positive-new-q2-R6-monic-lambda-two-original-mod1009-8542-execution.json",
+    "fullDriverReceiptBytes": 20681,
+    "fullDriverReceiptSHA256": "018a41ba119150825f13a9b86c2d6ac5a2ee6087e3a282d4e63a6c2b5181710a",
+    "independentCompleteRecordRead": true,
+    "canonicalRecordReconstructionMatchesActualStdout": true,
+    "noMathematicalRerun": true
+  },
+  "completed": {
+    "prime": 1009,
+    "firstSameLambdaOriginalRecordSeconds": 0.2501341129973298,
+    "originalNames": [
+      "true_E1",
+      "true_EB_even",
+      "true_EB_odd",
+      "new_original_q2",
+      "new_original_R6"
+    ],
+    "lambdaDegrees": [
+      2,
+      2,
+      2,
+      2,
+      6
+    ],
+    "newColumns": 4,
+    "newRationalOriginalMinors": 4,
+    "newPrimitiveFiveOriginalReturns": 4,
+    "scalarProfiles": [
+      {
+        "index": 0,
+        "name": "new_norm_q2",
+        "seconds": 3.2504709659988293,
+        "normalized": {
+          "bytes": 10759,
+          "degrees_u_k": [
+            30,
+            36
+          ],
+          "sha256": "ab545f9fcb23d8c5f813163d0be1999ddbba188af814ac181ca5822e2033c729",
+          "terms": 810,
+          "totalDegree": 52,
+          "zero": false
+        },
+        "commonAllFive": {
+          "degrees_u_k": [
+            3,
+            0
+          ],
+          "totalDegree": 3,
+          "terms": 1,
+          "sha256": "d2955dbe0b1650a5aa10d8aa5419525e12f2cb64e2700c291af206f5dc91fd00"
+        },
+        "ordinaryTargetDegrees": {
+          "u_k": [
+            44,
+            49
+          ],
+          "total": 75,
+          "terms": 1562
+        },
+        "removedPaidDegrees": {
+          "u_k": [
+            14,
+            13
+          ],
+          "total": 23
+        },
+        "completeFiveOriginalLambdaPolynomialReturned": true
+      },
+      {
+        "index": 1,
+        "name": "new_norm_R6",
+        "seconds": 4.664992918998905,
+        "normalized": {
+          "bytes": 62095,
+          "degrees_u_k": [
+            74,
+            84
+          ],
+          "sha256": "6dac091aa48562b0034b7b5f13477c37384abb441f3d5469b47e4a1d708e02dc",
+          "terms": 4539,
+          "totalDegree": 124,
+          "zero": false
+        },
+        "commonAllFive": {
+          "degrees_u_k": [
+            8,
+            6
+          ],
+          "totalDegree": 11,
+          "terms": 16,
+          "sha256": "1a675cb31109cc463d40d6372bc48523bdca8c7ba2d8724d2d420c8c5f44335f"
+        },
+        "ordinaryTargetDegrees": {
+          "u_k": [
+            97,
+            107
+          ],
+          "total": 163,
+          "terms": 7501
+        },
+        "removedPaidDegrees": {
+          "u_k": [
+            23,
+            23
+          ],
+          "total": 39
+        },
+        "completeFiveOriginalLambdaPolynomialReturned": true
+      },
+      {
+        "index": 2,
+        "name": "new_cross_q2_R6",
+        "seconds": 5.317272184998728,
+        "normalized": {
+          "bytes": 36317,
+          "degrees_u_k": [
+            57,
+            63
+          ],
+          "sha256": "5499c097a745a4318a621198a78d92e85d68b0434057727b0b3f3b4a827e5797",
+          "terms": 2671,
+          "totalDegree": 95,
+          "zero": false
+        },
+        "commonAllFive": {
+          "degrees_u_k": [
+            3,
+            0
+          ],
+          "totalDegree": 3,
+          "terms": 1,
+          "sha256": "d2955dbe0b1650a5aa10d8aa5419525e12f2cb64e2700c291af206f5dc91fd00"
+        },
+        "ordinaryTargetDegrees": {
+          "u_k": [
+            76,
+            82
+          ],
+          "total": 126,
+          "terms": 4385
+        },
+        "removedPaidDegrees": {
+          "u_k": [
+            19,
+            19
+          ],
+          "total": 31
+        },
+        "completeFiveOriginalLambdaPolynomialReturned": true
+      },
+      {
+        "index": 3,
+        "name": "new_mixed_q2_lambda_R6",
+        "seconds": 6.285244226000941,
+        "normalized": {
+          "bytes": 45343,
+          "degrees_u_k": [
+            64,
+            70
+          ],
+          "sha256": "70f57a1c4ce28b6e310eff4d0d0963c77e41ef3ba7d743c899b7424966b5c023",
+          "terms": 3326,
+          "totalDegree": 106,
+          "zero": false
+        },
+        "commonAllFive": {
+          "degrees_u_k": [
+            3,
+            0
+          ],
+          "totalDegree": 3,
+          "terms": 1,
+          "sha256": "d2955dbe0b1650a5aa10d8aa5419525e12f2cb64e2700c291af206f5dc91fd00"
+        },
+        "ordinaryTargetDegrees": {
+          "u_k": [
+            83,
+            89
+          ],
+          "total": 137,
+          "terms": 5218
+        },
+        "removedPaidDegrees": {
+          "u_k": [
+            19,
+            19
+          ],
+          "total": 31
+        },
+        "completeFiveOriginalLambdaPolynomialReturned": true
+      }
+    ],
+    "lastCompleteStage": "new_f0_values_four_new_columns_and_four_complete_minors",
+    "lastCompleteStageSeconds": 6.285339386999112,
+    "lastCompleteStatistics": {
+      "BareissDivisionReturns": 0,
+      "FpBezoutReturns": 0,
+      "FpBivariateDivisionReturns": 19485,
+      "FpPolynomialDivisionReturns": 0,
+      "backSubstitutionReturns": 0,
+      "baseInverseReturns": 3842,
+      "factorProductReturns": 0,
+      "fieldInverseReturns": 0,
+      "newFourRationalOriginalMinorReturns": 4,
+      "newFourValueColumnReturns": 4,
+      "newInputIdentities": 1,
+      "newMonicLambdaSourceReturns": 1,
+      "newOriginalValueSourceCoordinates": 6,
+      "newPrimitiveMinorReturns": 4,
+      "newValueLambdaReductions": 4,
+      "ordinaryFiveSourceReturns": 0,
+      "ordinaryLambdaPolynomialReturns": 31,
+      "ordinaryRhoLambdaReturns": 3,
+      "paidDenominatorProducts": 828,
+      "paidInputRemovals": 67,
+      "projectionCoordinates": 0,
+      "rationalDenominatorReturns": 0,
+      "residueRBezoutReturns": 0,
+      "residueRDivisionReturns": 0,
+      "sameKOriginalReturns": 0,
+      "supportSaturationReturns": 0
+    },
+    "statisticsInterpretation": "These are cumulative counters at the last emitted complete record, not statistics at process termination. The four primitive five-source identities are confirmed by their ordinaryLambdaPolynomialReturns and explicit booleans; the ordinaryFiveSourceReturns counter is reserved for the unentered-to-output field tail."
+  },
+  "frozen": {
+    "predeclaredPair": [
+      "new_norm_q2",
+      "new_norm_R6"
+    ],
+    "kCapacitiesInferredFromReturnedProfiles": [
+      36,
+      84
+    ],
+    "matrixSizeDefinedByFrozenSource": 120,
+    "matrixOrProjectionCompletionNotClaimed": true,
+    "noProjectionStageCheckpointReturned": true,
+    "noClaimOfBareissProgressAfterLastRecord": true,
+    "projectionDeterminantReturned": false,
+    "projectionAdjugateReturned": false,
+    "pureUCoverReturned": false,
+    "projectionNonzeroEstablished": false,
+    "factorizationReturned": false,
+    "wholeFieldsReturned": false,
+    "fieldSaturationReturned": false,
+    "fieldTerminalActualDenominatorReturn": false,
+    "entireFzeroExclusion": false,
+    "fUnitPaid": false,
+    "muUnitPaid": false,
+    "G36UnitPaid": false,
+    "noGeneralWEmptiness": true,
+    "noNewPointOrSchemeLengthBound": true,
+    "noQQNilpotencePromotion": true,
+    "noBudgetIncreaseOrPairPrimeOrderAlgorithmRetry": true
+  },
+  "sourceBoundary": {
+    "old71bfTwelve36And47TargetNotExecuted": true,
+    "newOriginalValues": [
+      "q2=2*aDelta/ell",
+      "R6=M*K^2-4*m^2*D^3"
+    ],
+    "originalValuePaperBlob": "06b542520dffe06fac601f892a9508ad51ce31eb",
+    "allSameLambda": true,
+    "allUnknownHeadsPreserved": true,
+    "commonCancellationReturnedInAllFiveActualOriginalSources": true,
+    "onlyOldPureWeightSupportsRemoved": true,
+    "noDInverse": true,
+    "noMuInverse": true,
+    "noG36Inverse": true
+  },
+  "payloadPolicy": "Profiles and hashes only; no reconstructible polynomial coefficient arrays or raw stdout copy."
+}
