@@ -395,3 +395,5 @@
 - [R930 — 全局单值 Killing 势、严格周期材料作用及同一冻结度量的全时空验证](results/R930-a-global-scalar-Killing-potential-and-an-exactly-periodic-material-action.md)
 
 - [R933：双正面积坐标、真实边缘二jet、冻结度量与完整物理μ/ν缺陷（完整条件构造）](results/R933-two-positive-area-coordinates-and-the-complete-fixed-metric-defect.md)
+
+- [R934：全端测地散射、1e−6闭壳最短路必要门及同一固定g的全时二维修形](results/R934-boundary-scattering-and-full-time-correction-on-one-frozen-annular-metric.md)
