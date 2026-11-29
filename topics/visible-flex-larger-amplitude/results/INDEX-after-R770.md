@@ -198,3 +198,7 @@
 ## R812：完整负K开握的C²无限小刚性与原69筛选
 
 [完整证明](R812-negative-grip-rigidity-of-the-wide-dent-torus.md)由四维径向椭圆轴正则、真实负带有限差分能量/解析传播及不除κ的monic全环系统，证明同R803 g所有固定负握C²无限小场全零，跨全部有限解析接缝与κ=0。两次时间可微精确族前两阶初始速度也零，排sin²见证律；不冒仅连续族、flat路径或1e−6有限误差反证。[69全部源参/预算的未运行保存](../notes/2026-11-28-run69-prepared-but-not-run-after-R812.md)把工作流完整正文保在非安装路径，未触发run，67原完整任务继续。
+
+## R813：双真实肩的宏观剪切与全带双帽Codazzi种子
+
+[完整证明](R813-macroscopic-shear-across-both-shoulders-and-a-two-cap-Codazzi-initializer.md)从整个帽到帽带的真实Codazzi通量得两侧shear差>.73与必要max|m|>.32，含R809真实mixed g修正。固定g的Korn–Neumann投影同时解全域Codazzi/两帽traction，八个独立真实剪切矩可指定；零相为真实初始第二形，全相连续、没有切缝。Gauss、第三端分量、真实世界终姿/双period及全厚仍欠，70直接用该种子继续。
