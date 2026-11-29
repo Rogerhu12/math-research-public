@@ -56,6 +56,10 @@ def main():
  def allowed(stage,d):
   z=read(d/'result.json');f=d/'selected.npz'
   if z['parent']!=ids[-1] or z['target']!=target or digest(f)!=z['field'] or not z['unchanged_six_grids_decrease']:raise ValueError(('No genuine six-grid successor',stage,z))
+  if stage==3:
+   measure=z['final_integrals']
+   if not measure['strict_with_floor'] or measure['checked_position_coefficient']!=z['coefficient']:raise ValueError('The final six-grid coefficient failed its three physical integral checks')
+   emit('final_selected_physical_integrals',target=target,coefficient=z['coefficient'],factor=z['factor'],**measure)
   if stage<3 and z['field']!=HISTORICAL[stage] and not o.allow_new_target:raise ValueError(('Historical physical field mismatch',stage,z['field']))
   chain.append([str((d/'result.json').resolve()),str(f.resolve())]);ids.append(z['field'])
   emit('accepted_physical_chart_ancestor',level=stage,target=target,historical_target=target==TARGET,same_original_ancestry=ids==list(HISTORICAL[:len(ids)]),
