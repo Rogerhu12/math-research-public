@@ -1,0 +1,32 @@
+{
+  "number": 3864,
+  "message": "ISP R150: derive entire S zero original trace and positive eight-source free-four model",
+  "archiveH": "notes/2026-11-29-HANDOFF-before-Szero-trace-3864-8542.md",
+  "archiveOpen": "notes/2026-11-29-open-before-Szero-trace-3864-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5仅Cat3/dimW4/y∉W；rankH4余211/1⁴。单半/λ=−µ及Z2/−6 pa2闭；2+2全局T/U；κ0必要C41冻。新[S0完整trace/八原一元入口](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-S-zero-original-weighted-trace-and-eight-univariate-entry.md)：r=−8t²/L,d=4t⁵/L，真4权/PN，free4保h/k零及厚度；正乘奇项仅必要，固定全8待首次。一般J/κ新γ及一般Z/(1,4)续。"
+    ]
+  ],
+  "openLines": [
+    [
+      "1. rankH4",
+      "1. rankH4余211/1⁴；单半/λ=−µ及211 Z2/−6整个pa2闭。2+2全局T/U后，[S0完整原trace与八一元入口](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-S-zero-original-weighted-trace-and-eight-univariate-entry.md)：完整mean+真τ(P−2N)付d=4t⁵/L，X/Y恢复而h/k不倒；free4保全部平方厚度，前四Si用h/k正乘仅必要，再同一Vi的三矩及完整Nzero。7support只含旧t/L/CX/CY/TN/LN/Pall，F及4−t⁶不付。0数学，下一唯一全8 FIRST；κ0必要C41冻尾但新真γ接口推进，一般Z/(1,4)开。"
+    ]
+  ],
+  "indexEntry": "- **纯原输入／唯一2+2半权S0完整weighted trace及八原一元模型** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-S-zero-original-weighted-trace-and-eight-univariate-entry.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-S-zero-original-weighted-trace-and-eight-univariate-entry.md)：blob8e8e47d5b2573d6e47177491a20d3e8d15a09bea，0数学；完整4mean及τ(P−2N)普通标签给r=−8t²/L、d=4t⁵/L；X=−2CX/L,Y=2CY/L，trueTN=2t(t²−2)²Q4(t²)/L²。free4保h/k所有根/厚度，四Si用h/k正乘成pure-t必要式，不声称反向node理想；同点Vi三矩+完整N给另四源。旧7support不加F/h/k/4−t⁶，S0整面首次计算待登记。",
+  "logLines": [
+    "完整S0原稿8e8e47已全文读，root核普遍weighted trace误差及真TN；原mean给r，τC−2τH−2Pw−MEw给d=4t⁵/L，未倒h/k或F。",
+    "真四权、四节点PN、同一点Vi全部还原；free4两个首一平方保h0/k0及幂零。FA1=h(SA−SB)/2、FB1=k(SC−SD)/2仅正乘必要，禁止反称node理想等价。",
+    "八QQ[t]源固定FA0/FA1/FB0/FB1/M1/M2/M3/Nzero；7旧support t/L/CX/CY/TN/LN/Pall，全N不除未知头。原全文0数学，准确源码96b6e5/输入4594e94待独立登记唯一FIRST。",
+    "上一Z2由runner run46321693581真实pull后推126f0a54；两特殊Z完整pa2已闭。继续源/actual与一般模型，不以已闭子问题收尾。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-S-zero-original-weighted-trace-and-eight-univariate-entry.md",
+      "blob": "8e8e47d5b2573d6e47177491a20d3e8d15a09bea",
+      "sha256": "c33523c1416dfb11aca54e2defc7509f3882577169cdbe65929fff498031fc40"
+    }
+  ]
+}

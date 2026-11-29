@@ -204,3 +204,9 @@
 - p13闭P1⁴比例/Sec所有有限与∞/碰撞：完整两首一二次、真实K逆中心，D+两层范数2/D−范数1，两∞D0=12；β∞B全无重根。未执行程序或选单嵌入。
 - primitive逐P1下降给QQ2整关联空；先付经过Z及(T,S)原U0节点，再完整PN u²/u³局部长度与已付外部/双分歧排整个Z2 pa2，全厚度消失。一般Z/(1,4)留开。
 - 前条Z−6已由原生runner run46321479488实际pull后推faa4b3e8；新发布继续相同真实partial pull/README检查/逐条git push，不重跑任何已成数学。
+
+2026-11-30 07:11 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 完整S0原稿8e8e47已全文读，root核普遍weighted trace误差及真TN；原mean给r，τC−2τH−2Pw−MEw给d=4t⁵/L，未倒h/k或F。
+- 真四权、四节点PN、同一点Vi全部还原；free4两个首一平方保h0/k0及幂零。FA1=h(SA−SB)/2、FB1=k(SC−SD)/2仅正乘必要，禁止反称node理想等价。
+- 八QQ[t]源固定FA0/FA1/FB0/FB1/M1/M2/M3/Nzero；7旧support t/L/CX/CY/TN/LN/Pall，全N不除未知头。原全文0数学，准确源码96b6e5/输入4594e94待独立登记唯一FIRST。
+- 上一Z2由runner run46321693581真实pull后推126f0a54；两特殊Z完整pa2已闭。继续源/actual与一般模型，不以已闭子问题收尾。

@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **纯原输入／唯一2+2半权S0完整weighted trace及八原一元模型** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-S-zero-original-weighted-trace-and-eight-univariate-entry.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-S-zero-original-weighted-trace-and-eight-univariate-entry.md)：blob8e8e47d5b2573d6e47177491a20d3e8d15a09bea，0数学；完整4mean及τ(P−2N)普通标签给r=−8t²/L、d=4t⁵/L；X=−2CX/L,Y=2CY/L，trueTN=2t(t²−2)²Q4(t²)/L²。free4保h/k所有根/厚度，四Si用h/k正乘成pure-t必要式，不声称反向node理想；同点Vi三矩+完整N给另四源。旧7support不加F/h/k/4−t⁶，S0整面首次计算待登记。
+
 - **整原图完成／unit211 Z=2 的完整亏格二类型** — [R150-appendix-unit211-Z-two-active-simple-zero-projective-Sec-incidence-empty-and-entire-genus-two-exclusion.md](results/R150-appendix-unit211-Z-two-active-simple-zero-projective-Sec-incidence-empty-and-entire-genus-two-exclusion.md)：blob a03ddea716049c8be4e2baba8801fc894d1a8e24，纯证明0程序；完整原P1⁴比例/Sec在p13的全部有限位置入首一u²−2u−1、A²−uA+4，C±两根原K逆中心D0范数依次3−u/1且(3−u)(1+u)=2；两∞D0均12，斜率∞B无重根。primitive下降整QQ2并保全部厚度，再全PN/准确旧零值节点与双分歧覆盖整个Z2 pa2；连独立Z−6使两个特殊整图完成。
 
 - **整原图完成／unit211 Z=−6 的完整亏格二类型** — [R150-appendix-unit211-Z-minus-six-active-simple-zero-projective-Sec-incidence-empty-and-entire-genus-two-exclusion.md](results/R150-appendix-unit211-Z-minus-six-active-simple-zero-projective-Sec-incidence-empty-and-entire-genus-two-exclusion.md)：blob710435886724555a0d5658b0b772cef54f6447f3；纯证明0程序。活动简单T完整极式H−βB=l aA²aC，真实K逆中心与全部P1⁴闭比例/Hankel关联；p11覆盖全部两二次代数、两∞/碰撞，D0范数2/10/4及∞值3/8全非零。逐P1 primitive下降付QQ2全图空，再结合全PN u²/u³及准确旧U0节点/双分歧，整个Z−6 pa2闭，全部厚度保；一般迹不改，(1,4)/一般Z仍开。
