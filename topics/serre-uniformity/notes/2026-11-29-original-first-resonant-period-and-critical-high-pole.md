@@ -263,3 +263,10 @@ $\overline U_m=0$ 或两个形式都是 exact 就将 (CP.14) 设为零。本札�
 O2 已独立纸核 (CP.5)–(CP.9) 的留数、逆 $p$ 次相位、logarithmic 边界和外系数修复，并核 (CP.11) 的两个局部槽及独立性。实际 finite-angle 来源和 target 精度均在本文逐项写出。全文无数学程序执行，没有重跑旧窗口。原 $I/pI$ 共同根、一次列与临界第二系数仍未付。
 
 root 已全文独立纸核 CP.4–10 的源覆盖、绝对 Cartier 逆 $p$ 次相位、全局 Wronskian 与首共振留数；亲读 R1198 §2.1、R1209 §§1–3/9、R1206、R1275、R1394 §§1–2/7、R1229 §8、R1316 §§1–2、R1202 和 R1214。CP.11 的完整组成因子、两处局部首系数、原 centre 的最高 pole、CP.13 的全部单位及 CP.14 的积分分母均逐项核定；低极线仍明确保留。
+
+
+## R1423 接续：临界第二系数现已由原纯型消去
+
+[R1423](../results/R1423-original-pure-cuspidal-critical-normal-and-next-p-Abel-column.md)在同一个实际 full-p 拉回的 \(W[G]\Omega_T\) 格中证明：临界系数读取是原 \(G\)-同态，低极 \(\omega_1\) 的非分裂 principal-series 商含纯 \(V_m\) 格约化不允许的三维因子，故 \(\beta(T)=0\)。这补足本札 CP.12–14 保留的第二系数；没有反用超精度的 \(U_m\Psi_T\)。
+
+R1423 同时支付 source 的真实 tame 平均、CM 常数及下一 p 位坐标比较，给原 \(\overline{[w^{n+1}]\mathcal H_{\Omega_T}/p}=-3^{n+1}A_1C_{\rm CM}((\mathsf Q-1)T)(1)\)，并按原整体符号限制到真正 \(I/pI\)。本札所有先前身份保留；原共同根、一次列本原及低 \(1,\ldots,n\) 下一 p 数字仍未解决。

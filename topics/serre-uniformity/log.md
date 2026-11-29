@@ -307,3 +307,12 @@
 - 总导数2L只余(L,L)项、系数2^s；相对Cartier在T轴只读两槽，P/C/v不多施p次。两同纤维升点给完整属二输入基，A/B的独立性及准确D高度保q；未以一般满秩或后续generic ordinary排原共同零。全文纸证无数学程序。
 - H/open完整前态保全。20:42终端复试仍无环境；首共振札记已推e75c04d74475ddb31ef69033a1d0c72887a8f28d。另亲读Genao–Mayle–Rouse 2026原文Th2（https://link.springer.com/article/10.1007/s11139-026-01376-8）：最小满射素数≤7不补本题最大例外界；两条新arXiv全文访问Disabled，仅检索摘要，未作论证输入。
 - 本push规则：2026-11-29 20:50:04 UTC读取main 170db700979ae1a5e7141da8d40c035854b4b830，29个提交/50文件均非本课题及两README；20:42真实CLI仍无环境，最后真实pull17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝即核新头重建；主目标OPEN。
+
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1423 原纯型临界列
+
+- root 全文独核候选3b727c93b2b8ac489709e1b8514c489699fd20c8，亲读R1021/R1030/R1202/R1203原文；以最窄W[G]Ω格避免额外full格极界，σ与level作用、2mp<e及全部Weil分支degree注入均从实际来源支付，未把单支当full-G模。
+- 对低Sym^(2p)实际评价商，以两条幺群权线和delta轨道重证PS非分裂；仅用该商含三维S₃，不由N-fixed零排St扩张。高Dickson·W模C非零，与低模真交零，纯型JH遂严格给β=0。
+- raw Dickson仅modp invariant，故先在原tame quotient作Reynolds；每个CM轨u_src=0给D∈p，reference常数含p³。σ字符及W交锁w*=(1+pa₁)w modp²，只有旧低列受首p线性重标；临界积分常数及真I/pI限制全文核，低1…n及共同根仍待。
+- H/open完整前态另存，旧两札记只追加后继接口。R1422已推7b09e07ae5ab17d8719c5df37cb85bfe77f5a98d。20:59真实CLI仍无环境；数学全文纸证，无本地/V8数学程序，无旧窗口重跑。
+- 本push规则：2026-11-29 21:24:07 UTC读取main 9989b30e7cd14048a216921b47055029d0dee06e；首次ref返回UNKNOWN，立即核新头前进11提交/25文件，均非本课题及两README，重新基于当前树接入。20:59真实CLI仍无环境，最后真实pull17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，继续重试至成功；主目标OPEN。

@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-[完整前态](open-archive-2026-11-29-before-transverse-tensor.md)保原公式/source/pins/边界；[HANDOFF](HANDOFF.md)记同步。已登记项不重算。
+[完整前态](open-archive-2026-11-29-before-pure-critical.md)保原公式/source/pins/边界；[HANDOFF](HANDOFF.md)记同步。已登记项不重算。
 
 ## 原最低型：准确未付入口
 
@@ -92,41 +92,15 @@ R1377六点迹Z与GR迹B任一aZ+bB挠关系（a≠0）须6|a|+2|b|≥1+√((p�
 
 ## O3：固定低权 cohomology 与原 Igusa 投影
 
-完整旧输入、角色、trace、mask及运行 pins 见[本次逐字前态](open-archive-2026-11-28-before-exact-Lame-conjugation.md)。R1076–79 的同一原 primitive / 短障碍优先；低权来源不代近 p 指定系数，跨来源比较必须保 phase/carry/本原标签。已成窗口不重开。
+本节全部完整公式、全mask、角色、实际phase/carry、source/run/hash及范围，逐字保于[本轮完整前态](open-archive-2026-11-29-before-pure-critical.md)并沿既有归档链；这里仅缩短导航，不撤任何条件。R1076–79原primitive/短障碍仍优先，近p指定系数须保本原标签，不重开已成窗口。
 
-[R1245](results/R1245-original-Gaussian-complete-two-isogeny-trace-and-split-node.md)同一三核除法函数乘积付actual trace=(2^R+2^(1−R))原标签。Gaussian商真实位置−Z，另两商只平均；R4同纤维且S≠0给非零(N4D−)(1,−1/2,−1/2)。跨twist各β^d A_d(λt)^i连常数逐项不变，公共尺度不冒认物理N_R相等。线性trace仍零，新增支间差尚需全局约束。
+R1245真三商trace、R1246奇部方差、R1250原二挠交比与S3标准模已付；新增支间差仍无全局消失。R1252的Std专化是实际三次域相对Norm零Kummer类，变化p类群/regulator未付。R1256全有序Hilbert行列式虽是必要式，Gaussian真包B_j=72(2δβ^(p+1)/Γ)^(p−8)A_j使其自动，不能排节点。
 
-[R1246](results/R1246-original-two-isogeny-fine-sign-variance-and-opposite-twists.md)两个实际非Gaussian商的奇部为mathcalN·η(L+MZ)，M=κχ G_(p−5)^p/(3δ³)单位、L/M∈Fp；无序方差=mathcalN² Z(L+MZ)²分离非零异二次特征。S=0给2mathcalN²Z(L²+M²Z²)单位。raw核与实际Mχ分别定标，跨twist逐系数补偿，原Gaussian单层只给线性trace，未将新增方差赋全局消失。
+R1260真有向r2仿射读数及−1分母筛，R1263全±p标记全部−1筛，R1265全部+1尖相位与精确比例，均只为依赖原E的必要Frobenius条件。R1267整j的全标记Hilbert和AH进位在Gaussian首lift自动；非零radical不排点。R1287/88固定H的共同单位c、Gaussian唯一quartic/至多一粗盘，b0及trace退化保；R1290第三位/Q₂和c₁0剩余筛，R1291固定K₄至多三粗盘均沿原量词，whole/变化域仍开。
 
-[R1250](results/R1250-original-unsmoothed-two-torsion-cross-ratio-and-standard-cusp-module.md)原r_jk=(x(P)−xQj)/(x(P)−xQk)权积U_jk满足函数域2(Mj−Mk)=−κχ U_jk，完整cusp divisor为p倍；真实f_j−f_k=−m phys(U_jk)/(2bχ′)。R=p−3无需good也由actual raw三次unit给几何S3标准模单射，非原单层拉回。S0三商二阶幂和差=2Δ方差unit，但普通norm消Std、普通selfcup零；变动E[2]的Artin全局比较继续。
+R1271/72/76/77/81–83全二挠/导子/小类群范围不扩大：p≡1(3)的C3支已关，任意j排h=2,3，h4仅(1012,43)不称存在；dyadic和q=p/Tate例外全保。h3完整十六域p≤8788的run46212590954/job141189401610、source c348e706987136d14068f26f1a3324dca4fa1938、survivors=[]见[回执](notes/2026-11-29-original-class-three-trace-check.md)，不得重跑/扩窗。S₄(D568,q11,a2)=82勘误仍有效。
 
-[R1252](results/R1252-original-global-Artin-specialization-and-relative-cubic-Kummer-constraint.md)原同一三商/完整cusp常数在全部非p位保v(U_jk)∈pZ，允许二挠域分歧；L在p未分歧时非平凡χ也保p位。传递二挠群的Std专化准确为FH/F相对Norm零Kummer类，H为真实三次域；相对普通单位维数复域1/全实2、p半局部恒2，变动相对p类群和实际regulator仍保，未由非零方差排点。
-
-[R1256](results/R1256-original-oriented-dual-cross-ratio-and-entangled-Hilbert-determinant.md)真有向交比W以ω^−3 εN运输，Tate逐行权和付全部非p位p倍估值。εN=sgnE[2]时局部Hilbert指数−4Tr(AB)与全部p位给真实交错行列式D=0；但原平移Appell核对称性保全部常数，实际两Gaussian包严格B_j=72(2δβ^(p+1)/Γ)^(p−8)A_j，所以该必要式在整个Gaussian族自动成立，不排任何节点。原全mask及其它SS分量继续。
-
-[R1260](results/R1260-original-oriented-Gaussian-affine-coordinate-and-minus-one-denominator-Frobenius.md)任意偶r的真有向ω^(1−r)εN交比逐Tate行保p倍估值；r2在共同Gaussian有向frame给Z的单位斜率仿射读数。低权有理高度界(5n)!给增长的异χ非零标准族。ℓ≡−1、二挠未分歧且Frob换位时实际交换核交比皆1，d个独立Std的Kummer提升恰保p^−d。扩张依赖E且只为必要筛，不由密度推出无分母或排整j。
-
-[R1263](results/R1263-original-full-p-marked-Kummer-packet-and-all-minus-one-denominators.md)原ψ₂²的完整±p标记权积给真正非范2维模，截断dlog保τ进位；s7在每个Gaussian节点单位，低权高度界给增长非零直和。ℓ≡−1的全部分母处在D/{±I}逐Tate行化p次幂，无二挠未分歧附加条件；d包对应Frob提升平方1的精确比例p^−d。仍只为依赖E的必要筛。
-
-[R1265](results/R1265-original-full-p-marked-positive-one-cusp-phases-and-exact-Frobenius-sieve.md)ℓ≡1的全部分母处K全裂；原H的Tate零行准确保圆单位C_s=m(2^(s−1)−4)e_(ω^(s−1))π1，各非范2维模外加独立det线。必须由同一尖点v0同时实现全部相位，d包的准确允许比例为[1+Σ非空I(p−1)^|I|·(p²−1)/gcd(p²−1,{p−s})]/p^(3d)。仍是必要Frob条件，不推无分母。
-
-[R1267](results/R1267-original-integral-j-full-marked-Hilbert-pair-and-Gaussian-cancellation.md)整j使原全标记包与Tate对偶包在唯一p位满足逐有序Hilbert必要式；四个真实单位层须用整Artin–Hasse坐标，BV公式独核全部非临界项与p!进位。Appell最后两端点和同a真CM标定给s5及增长s≡3(mod4)族在全部Gaussian first lifts上恒自动，非中心非零radical不能由此排去。
-
-R1271/72/76/77及R1281–83的全二挠/导子、小类群排除见[本次完整前态](open-archive-2026-11-29-before-ML-logarithmic-boundary.md)和原文：p≡1(3)的C3支已关；任意j排h(k_N)=2,3，h4仅(1012,43)不称存在；整j与纠缠的更强范围、Gaussian异域排除及dyadic全分支均按原条件保留。h3十六域完整p≤8788的run46212590954/job141189401610、source c348e706987136d14068f26f1a3324dca4fa1938、survivors=[]在[回执](notes/2026-11-29-original-class-three-trace-check.md)。同一λ²/λ⁴四相位、q=p/Tate例外及S₄(D568,q11,a2)=82勘误沿前态；不得重跑或扩有限窗。
-
-[R1285](results/R1285-original-fixed-Heegner-full-symplectic-two-p-model-and-Tate-norm.md)：虚二挠h=1的五域中，同一有理扭F严格辛F[2p]≅A_d[2p]，固定CM参考Δ_A=−d³，且Δ_F=−d³B^(2p)、N_F=d²radB。原分裂分母ℓ=(s+px)²+dp²y²≥(d+1)p²−2p+1，保x≡y(2)、y≠0和同一符号。完整S3域为固定导子二环类域；非整j与惰性分母仍未排，继续消费固定标记。
-
-[R1287](results/R1287-original-fixed-Legendre-unit-line-and-first-lift.md)/[R1288](results/R1288-original-fixed-Heegner-Gaussian-disks-and-denominator-Kummer.md)：五H的Cl(H)[p]=0、CM单位Std给同一c贯穿六标记和p位。Gaussian只x̄=1/2及一quartic twist，除b≠0且Trb=q_p(2)=0外至多一粗盘；b0/trace退化保全。c0小q排除须真实存在，不能把分母密度当空集。
-
-[R1290](results/R1290-original-first-case-Fermat-tangents-and-third-digit.md)：c0的两个切线乘法类同一c₁，真实第三位给c₁Trb=4Q₂及v_p(j−1728)≥4；Trb=0≠Q₂排。c₁0正分母须ℓ≡1(modp²)或p在Fℓ为p次幂。两切线项不要求和1，全部仿射退化/尺度沿文。
-
-[R1291](results/R1291-original-fixed-K4-Artin-line-and-Gaussian-three-disk-bound.md)：固定K₄有限例外外χ=ω⁻²唯一全局线；good Gaussian至多3粗盘，c0包非零。全部原±1筛、三边、退化及尺度沿文，不假CM行非零；whole与变化域仍开。
-
-[R1295](results/R1295-original-weight-one-Sturm-and-nearly-linear-two-division-discriminant.md)及R1293：全部p≡1(3)、任意j和有符号D₂，异域有效|D₂|≫p/√loglog(3p)。固定域大p仅余五纠缠域；权一/Sturm及排q=p沿文，变化D₂与五域仍开。
-
-[R1299](results/R1299-original-exact-full-CM-congruence-modulus-in-five-Heegner-fields.md)及R1297/98：五域大p的奇异常集恰primes(pg)，F[m]≅A_d[m] iff m|2pg且可严格辛；d11模3满。逐幂阈值/相位沿文，g=gcd vℓB，g1仍开。
-
-[R1300](results/R1300-original-archimedean-height-and-weighted-Fermat-cusp-denominators.md)：五域h(j)=(2p+O(logp))logB有效；c0主分母权≤(1+o(1))/p，再c₁0则非主ℓ≡χ_Kℓ(modp²)。原六次点及全尺度沿文，B无上界。
+R1285五域同一有理扭F真辛F[2p]≅A_d[2p]，Δ_F=−d³B^(2p)、N_F=d²radB；正split分母原范数下界及模2奇偶保，非整j/惰性分母待。R1293/95全p≡1(3)的有效|D₂|≫p/√loglog(3p)，固定域大p只余五域，变化D₂仍开。R1297–99五域奇异常集primes(pg)、F[m]≅A_d[m] iff m|2pg及严格辛逐幂全保，g1待。R1300 h(j)=(2p+O(logp))logB、c0主分母权≤(1+o(1))/p、c₁0后非主ℓ≡χ_Kℓ modp²；B无上界。
 
 ## O4：同一actual格、完整MW与指定CM盘
 
@@ -140,9 +114,11 @@ R1316完整L_λ及唯一原CM点主部K_λ、c₁0、λ³单位三角基已付�
 
 R1394/1397及[同尖札记](notes/2026-11-29-original-cusp-Frobenius-and-finite-Hecke-readout.md)的全公式/来源沿[完整前态](open-archive-2026-11-29-before-transverse-tensor.md)：原∞余行和SS补项未消，三阶Bol必扭χ_p、二阶不扭；同尖ε^(p+1)=1、Q²=U_p²。完整余行含全部j≤3p−1（偶j保留），真I/pI读ε∞(ηa_ev−ξb)，不得假注入R/p或删inactive。固定原λ共同根/指定CM行非零仍待，值零不能微分出新约束。
 
-[原Abel下一p层札记](notes/2026-11-29-original-Abel-next-p-upper-coefficients.md)：同一moving点深π^(3m)，模π^(a+e₀+1)的有限Picard log、全部p分母高尾和饱和对偶给真F(w) modp²次数≤m。高列[z_(q+h)/p]=3^(q+1)A₁²[z_h]/(4(3h+1))，q列由I/pI内L0消；完整一维角及V^p消槽给n+2…q全零。原几何μ3/六标记固定a，原u严格eigen迫v仅1mod3次，所以source已模p准确。临界n+1仍是二维Ω系数，1…n+1下一digits及真共同根商类未付；不以假提升或R/p代I/pI。
+[原Abel下一p层札记](notes/2026-11-29-original-Abel-next-p-upper-coefficients.md)：同一moving点深π^(3m)，模π^(a+e₀+1)的有限Picard log、全部p分母高尾和饱和对偶给真F(w) modp²次数≤m。高列[z_(q+h)/p]=3^(q+1)A₁²[z_h]/(4(3h+1))，q列由I/pI内L0消；完整一维角及V^p消槽给n+2…q全零。原几何μ3/六标记固定a，原u严格eigen迫v仅1mod3次，所以source已模p准确。临界n+1原二维Ω由下述R1423补齐；1…n下一digits及真共同根商类仍未付，不以假提升或R/p代I/pI。
 
-[首共振周期札记](notes/2026-11-29-original-first-resonant-period-and-critical-high-pole.md)：原[t^(p+1)]T/A=A₁((Q−1)T)(1)，全局Wronskian首carry由同一对数边界锁−A₁²，外系数不多施Frob。有限PD/CM字符将其接回原target，e_(q−1)(DT)=−2A₁((Q−1)T)(1)。临界M_p两维的真实最高系数α=3mγ²A₁^−2((Q−1)T)(1)，两deck同b1定标；原Abel临界槽为λ₀^(−n−1)c^(p−3)(β/2−α)/(m+1)。第二β仍待，不能用超出原modp模型的UΨ输入normal或exactness将它置零。
+[首共振周期札记](notes/2026-11-29-original-first-resonant-period-and-critical-high-pole.md)：原[t^(p+1)]T/A=A₁((Q−1)T)(1)，全局Wronskian首carry由同一对数边界锁−A₁²，外系数不多施Frob。有限PD/CM字符将其接回原target，e_(q−1)(DT)=−2A₁((Q−1)T)(1)。临界M_p两维的真实最高系数α=3mγ²A₁^−2((Q−1)T)(1)，两deck同b1定标；原Abel临界槽为λ₀^(−n−1)c^(p−3)(β/2−α)/(m+1)。第二β当时保留，现由[R1423](results/R1423-original-pure-cuspidal-critical-normal-and-next-p-Abel-column.md)的纯型约束补齐；并非使用超出原modp模型的UΨ输入normal或exactness。
+
+R1423给β=0：原full-G小格W[G]Ω泛纤纯V_m，模p JH只W_hi/η；全部Weil分支degree注入保真实M_p，低ω₁的PS商必含三维S₃，故不能出现。实际tame Reynolds下降及CM常数/W交给w*=(1+pa₁)w modp²。真I/pI中[z_(n+1)/p]=−ε_pol ε_∞^−1 3^(n+1)A₁ C_CM·((Q−1)𝕋)(1)，原两状态读成(t_spη+ξ)𝕌(1)−(η+ξ)𝕍(1)。全部inactive保留；该行非零、低1…n digits及其共同根处Hensel商类仍未付，不由L0=0代替。
 
 ## O5：原固定 Y 的有效断点
 

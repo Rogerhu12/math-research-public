@@ -1,8 +1,10 @@
 # 结论索引
 
+- **原纯尖点临界normal的低极消去与下一p层Abel列（已证明）**：[R1423](results/R1423-original-pure-cuspidal-critical-normal-and-next-p-Abel-column.md)以原W[G]Ω格、全部Weil分支的真实系数读取和低PS的三维因子排除β项。实际source作tame平均后保共同CM常数，w*=(1+pa₁)w modp²；临界列在真I/pI准确为−ε_pol ε_∞^−1 3^(n+1)A₁ C_CM((Q−1)𝕋)(1)。两deck、全部原相位和inactive均保，未证明此行非零或原共同根排除；低1…n下一digits继续。
+
 - **原第p分布、横向张量与双F_Q的属二Cartier两行（已证明）**：[R1422](results/R1422-original-pth-distribution-transverse-tensor-and-genus-two-Cartier-rows.md)在同一H中以真实两处Ψ清极，得到[D,A]=2δ及横向响应2KΨ(P−T)的准确秩。双原输入张量的全部极/零和常数给行空间k[b]≤p、rank p+1；一次Cartier的两条真实属二行独立并有同一精确导数高度s=p−1−2q。q=1+3d仍在式中，尚未排d≥2。
 
-- **原首共振周期的Cartier有限行与临界最高极部（已证明身份；来源札记）**：[首共振札记](notes/2026-11-29-original-first-resonant-period-and-critical-high-pole.md)完整保留global Gauss carry，给[t^(p+1)]T/A=A₁((Q−1)T)(1)。有限PD与原CM字符支付target精度，原primitive把它读成e_(q−1)；在临界二维M_p中锁实际最高系数α=3mγ²A₁^−2((Q−1)T)(1)。另一低极系数β及真实Abel组合β/2−α仍未确定。
+- **原首共振周期的Cartier有限行与临界最高极部（已证明身份；来源札记）**：[首共振札记](notes/2026-11-29-original-first-resonant-period-and-critical-high-pole.md)完整保留global Gauss carry，给[t^(p+1)]T/A=A₁((Q−1)T)(1)。有限PD与原CM字符支付target精度，原primitive把它读成e_(q−1)；在临界二维M_p中锁实际最高系数α=3mγ²A₁^−2((Q−1)T)(1)。本札保留的低极β及Abel组合现由R1423补齐，原共同根仍待。
 
 - **原完整E[p−1]的theta等变、半点负相位与指定两槽（已证明）**：[R1421](results/R1421-original-full-prime-minus-one-theta-equivariance-and-fixed-half-point-phase.md)由同一刚化核在整个L((p−1)O)推精确平移与DFT；半点余类的实际Cartier反射锁Y=−X^(p)，偶基及系数在Fp²。所有原三挠网格分母为单位，原e/K₄准确由同一有限和的1/4阶导数读取；整体可逆性和反线性移位不替代两个指定读数的非同零。
 
@@ -12,7 +14,7 @@
 
 - **全部原素指标的非实CM邻元与高阶标量素位（已证明）**：[R1418](results/R1418-original-nonreal-CM-neighbour-and-high-order-scalar-primes.md)从β=(r−δζ₃)/√−3的非零三挠纤维构造≫r²正质量，迫同一q在K/K₀分裂、[r]G=δζ₃G并靠近j(A)。权12双CM jets取√p扣去全部非标量o(r²)，不需c1或p惰K₀。O₀/(r−δζ₃)=Z/N及唯一ann理想再扣全部低阶，留下标量A[p]且ord G>r^(2−η)的共同正质量。q≥dp²/4、只环类全split；仍无相反质量界。
 
-- **原整Abel向量下一p层的完整上部（已证明身份；来源札记）**：[下一p层札记](notes/2026-11-29-original-Abel-next-p-upper-coefficients.md)在同一饱和I中给F(w) modp²次数≤m、[z_(q+h)/p]=C_high[z_h]/(3h+1)及n+2…q中段全零。深度3m的有限Picard log与全部p分母尾付；原CM稳定子和严格eigen坐标另把source Dickson式提高到模p。临界M_p的二维实际Ω、低1…n+1下一digits及共同根Hensel障碍非零仍未确定。
+- **原整Abel向量下一p层的完整上部（已证明身份；来源札记）**：[下一p层札记](notes/2026-11-29-original-Abel-next-p-upper-coefficients.md)在同一饱和I中给F(w) modp²次数≤m、[z_(q+h)/p]=C_high[z_h]/(3h+1)及n+2…q中段全零。深度3m的有限Picard log与全部p分母尾付；原CM稳定子和严格eigen坐标另把source Dickson式提高到模p。临界二维实际Ω及n+1列后由R1423补齐；低1…n下一digits及共同根Hensel障碍非零仍未确定。
 
 - **原标量邻项的CM标记轨分散（已证明）**：[R1417](results/R1417-original-adjacent-CM-marking-orbits-and-scalar-prime-dispersion.md)在同一标量本原正质量子集上迫≫p/logp条不同CM有理轨。每轨≤2(p+1)，K点两位严格各半权；共轭Taylor行的唯一有理列关系与D₀/b整给不含域次数损失的短全核，RR保证原点非零。R1400的既有逐Fermat线界还给该子集≫p/√logp个不同q及log根基≫p√logp；未假两种标签独立。
 
