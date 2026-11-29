@@ -1,0 +1,87 @@
+{
+  "schema": "actual_independent_binary_Gauss12_scalar_receipt_v1",
+  "confidence": "actual standalone binary rule; exact moment/kernel calculation with no actual-object attribution",
+  "source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/standalone_binary_gauss12_reference.py",
+    "sha256": "9c1e36960aa361a1d5266da47fec7c2537e3c3a935eec0f8ca0e80cba62080ae",
+    "bytes": 10634
+  },
+  "proof": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-29-analytic-independent-binary-Gauss12-reference.md",
+    "sha256": "e0d13810250a208bba1106dbd5b90d552ba13011662c507d5aafd36f8ba2125e",
+    "bytes": 7763
+  },
+  "external_report": {
+    "path": "/tmp/held10-analytic-7c4e33ee17de-20261129/independent-binary-Gauss12-reference-a/report.json",
+    "sha256": "7f7216d7c76e681b7d452f463424e0f4a988db9942e62c87c1d71eda1e3bfda3",
+    "bytes": 16864
+  },
+  "actual_execution": {
+    "session_id": 21857,
+    "final_tool_chunk": "b840fc",
+    "exit_code": 0,
+    "computed_utc": "2026-11-29T01:40:58.905783+00:00",
+    "seconds": 1.1098527329995704,
+    "maximum_rss_KiB": 27940,
+    "leggauss_calls": 1,
+    "python_executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3.12",
+    "numpy_version": "2.3.5",
+    "actual_loaded_numeric_library_count": 6
+  },
+  "original_call_context": {
+    "actual_prior_execution_context": {
+      "path": "/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40/retained-complete-CSR-candidate.json",
+      "sha256": "bb2b727983a75f516ca82c8e3be6ae3c60223cd897956ba5b38ac03ebd450e83",
+      "bytes": 36593
+    },
+    "original_material_source": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_transfer/material_flattened_support_core.py",
+      "sha256": "1d655f2bdad53e1d320c1115a9873abe399a9b7ba930722c415d02dedb9b1f20",
+      "bytes": 19313
+    },
+    "literal_core_configuration": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000-core.json",
+      "sha256": "3d2b3e2afcc8d286701f95fda2d9af6ccb417ddc71e11422985acf5bc7294aed",
+      "bytes": 197
+    },
+    "original_constructor_statement": "self._gx, self._gw = np.polynomial.legendre.leggauss(self.quadrature_order)",
+    "original_quadrature_order": 12,
+    "current_interpreter_equals_original_command_interpreter": true,
+    "current_numpy_build_is_not_a_retrospective_capture_of_the_prior_process": true,
+    "prior_BVP_or_core_object_reconstructed": false
+  },
+  "capture_and_rule_helper": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/actual_binary_gauss12_rule.py",
+    "sha256": "db07ca7878830cf2259dbf2859a3ea47b6808210f3dc4140f0b231d0f3df8287"
+  },
+  "ideal_certificate": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-analytic-work/ideal-gauss12-peano-sixth-actual-20261128/report.json",
+    "sha256": "864e5d833cf0fd6b22bd45993376e2cac5f8062494696ec8dfe76362cf296c85"
+  },
+  "outward_scalar_results": {
+    "maximum_absolute_moment_defect": {
+      "upper_exact": "3816391647149/50000000000000000000000000000",
+      "decimal_display": 7.632783294298e-17
+    },
+    "ideal_to_binary_absolute_kernel_perturbation_upper": {
+      "upper_exact": "14722464835247/1000000000000000000000000000000",
+      "decimal_display": 1.4722464835247e-17
+    },
+    "actual_binary_absolute_kernel_upper": {
+      "upper_exact": "17217000915485950619/125000000000000000000000000000",
+      "decimal_display": 1.377360073238876e-10
+    }
+  },
+  "scope": {
+    "independent_current_build_reference": true,
+    "actual_core_object_capture": false,
+    "original_core_factory_field_J_BVP_called": false,
+    "ideal_kernel_or_R102_recomputed": false,
+    "future_actual_capture_literal_match_required": true,
+    "future_actual_match_executed": false,
+    "source_file_hashes_do_not_certify_libm_error": true,
+    "finite_core_affine_point_arithmetic_or_cumsum_centre_error_paid": false,
+    "supplied_jets_identified_as_finite_position_derivatives": false
+  },
+  "storage_policy": "Only source, proof, parameters, run identity, SHA256 and three outward scalar bounds are public; all regenerated binary rule and complete moment/kernel arrays remain outside Git."
+}

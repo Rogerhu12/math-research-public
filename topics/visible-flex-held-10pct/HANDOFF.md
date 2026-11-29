@@ -4,7 +4,7 @@
 
 ## 1. 授权和规则
 
-- 最近实际pull后双README已读锚 `48bab1e91a20f1de6cef9071ec68b540dedd1803`（2026-11-29 01:50 UTC）。
+- 最近实际pull后双README已读锚 `bfb8a8c931bcaa22f6916d62d477ad3f736d5734`（2026-11-29 01:52 UTC）。
 - 私库01:48:58真pull已读 `7e296d37642a8343894750682c5d5c32ae419257`，双README空diff、QUEUE仍本会话/2026-11-29进行中；最迟02:48 UTC再pull。
 - 每条结论单推，push前pull/rebase核根/课题README，变化只读diff立即执行并记锚。两库至少每小时pull；NFF立即循环rebase/push、不force。PAT仅CLI。H<10KB、单MD<100KB、课题<200MB。§15科学/证书数组不进Git/Release；§12不另加审批/重复门；§16新agent显式gpt-6.2-astra/ultra/forknone。已见API403不换端点规避，正常CLI Git。
 - 完成须同一完整g/参数/t域的连通闭C²嵌入连续族：H内点/径≥.2D、整像held≥.1D不对齐、全E3 δE>0、全时reach≥.03D、全域全时metric≤1e−6；空间/频率/时间精化到机器或求解容差，多t小网格、明确严格存在差距，再提高比例。λ<1/有限pair/条件预算均非完成。
@@ -49,4 +49,4 @@
 
 [理想position全列](notes/2026-11-29-analytic-ideal-position-Gauss12-all-columns.md)真0，原64/24面板及全部接头/精确center；几何界8.592117e−11/2.445444e−8、全列Frob .0003414558/.09621814。[理想Γ³–Γ⁵全列](notes/2026-11-29-analytic-ideal-supplied-Gamma3-5-all-columns.md)真0，Γ5几何4.050254e−8/.001181904、全列.2289723/7819.556，宽界照留。原evaluate只返位置0..2，Γ5和高物理jet是明确延伸，不对有限position求导。完整报告864e5d83/39d222d7/b935e736/dbfd8459均已保存。
 
-实际core gx/gw capture仍未有。analytic正在另补原环境standalone binary reference和成功反演后验误差，独立reference须未来actual逐位同才移用，不冒原对象捕获。affine/反演/点值/累加/有限center及libm误差仍未闭合。已付R91–105的条件几何/真材料尾/有限pair不作新场证书；R101实际q*与同g无限可求和尾未付，不额外卡数值精化。继续全部README标准，未完成不收尾。
+[独立binary GL12 reference](notes/2026-11-29-analytic-independent-binary-Gauss12-reference.md)21857真0/1.109853s/27940KiB，原同解释器/当前NumPy2.3.5仅leggauss(12)一次，不造core或重理想核。六矩max缺陷≤7.632784e−17、ΔK≤1.472247e−17；报告7f7216d7…。原对象capture仍无，未来完整gx/gw逐位同才移用，不追认旧build；后验反演FP暂让位真实迁移源。affine/反演/点值/累加/有限center及libm误差仍未闭合。已付R91–105的条件几何/真材料尾/有限pair不作新场证书；R101实际q*与同g无限可求和尾未付，不额外卡数值精化。继续全部README标准，未完成不收尾。

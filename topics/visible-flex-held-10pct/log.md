@@ -373,3 +373,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 01:49 UTC — Astra-held10-7c4e33ee-20261128 — 独立ext4临时执行空间实际写读/fsync成功
 
 [新普通盘目录](notes/2026-11-29-secondary-ext4-temporary-execution-root.md)真实dev65056，创建前free19,866,902,528B；独占0700新目录及895B/0600 owner实际写读/fsync过，SHAaf689fae…。只读挂载/目录元数据，不读别的文件，不是Library发布，不入Git科学数组。design/analytic现在优先完整普通盘relocation/原P+E来源，不把tmpfs身份搬过来；旧41928不热改，迁移前先真终态，不另启数值。本条无大数组复制/删除/数学调用。私库01:48:58已真pull7e296d3764…、双README空diff、QUEUE原会话/日期仍进行中，下一小时截止02:48。
+
+
+## 2026-11-29 01:52 UTC — Astra-held10-7c4e33ee-20261128 — 当前build独立binary GL12位形与六矩缺陷真实返回
+
+[独立reference](notes/2026-11-29-analytic-independent-binary-Gauss12-reference.md)source9c1e3696…，21857/b840fc真0，1.109852733s/27940KiB。原实际command解释器、完整绑定的当前NumPy2.3.5仅原leggauss(12)一次；未造core/场/J、未重理想核。全部12节点/权按精确有理消费已付理想区间，六矩max缺陷≤7.632783294298e−17、核差≤1.4722464835247e−17、reference核≤1.37736007323887604952e−10。root全文读源/证明；完整位形和报告7f7216d7…只在外部。独立schema/当前build不是旧对象capture；真正core全节点/权逐位同之前不移用，原affine/点算术/libm/累加责任仍保。
