@@ -171,3 +171,9 @@ R1077§6 非FF后立即实际pull --rebase：公共已读edd1c121af12090b40a4d75
 根完整核新旧diff、103源码SHA与AST；实际账户14运行/0排队后部署一个公开4CPU/16GiB生产。未在本地数学执行，未把软件当生产。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
 
 v21生产部署非FF后立即实际pull --rebase：公共已读fcc639be469caa2c9d9053d53b0d4504de177553（2026-11-29 03:22:43 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 03:28:32 UTC：R295§10：三处真实Frobenius、全部轨道与不可约AS覆盖
+
+根全文核同一原源、全部相位、两个p位及精确量词；原草稿SHA 8c512deb39f4a508db9e38f1a2b753300ae76df9418f39a066f2f581986e4873。同编号续登，不把新接口或有限值结论冒充主定理。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R295§10非FF后立即实际pull --rebase：公共已读b0eba0fa0aaa1e82fd01f5586218270b8b235ee9（2026-11-29 03:28:49 UTC），根/本题README diff为空；更新本次未发布提交并重推。

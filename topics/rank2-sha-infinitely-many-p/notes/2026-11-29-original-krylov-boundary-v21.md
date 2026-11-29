@@ -50,3 +50,7 @@ PUBLIC8638B/SHA 5deb43bd9385fb614d17a60440d0e1b461fb0cf58386549447f8b3a3f620b257
 | ci/original-krylov-boundary-shadow-v21-request.json | 12700 | 3249eccbbd3aceecd104031fcaf2dce27b2cf5d78fd8e0ea41e1e00e4d5188e4 |
 | ../../.github/workflows/rank2-sha-original-krylov-boundary-shadow-v21.yml | 8144 | 8747ae73624682961605d832812c681623656cca18f1133481598008679ed7c5 |
 新job仍4CPU/16GiB、容器无网络/无凭据、源码只读、21000s限时，不存可重算输出或矩阵。根仅作AST、文本差异与源码哈希核验，没有在本地执行数学。
+
+## 6. 生产的真实入口状态
+
+公开run46220094927，job141212618922，source239084a318b5e5a91ddb65ead231a5291b0f8acd，2026-11-29 03:22:53 UTC创建。根从实际run/jobs API核到setup、checkout、固定Sage镜像三个步骤success，原完整生产步骤in_progress。运行页 https://github.com/Rogerhu12/math-research-public/actions/runs/46220094927 。此处只记录真实启动，不声称最终数学门通过；后续实际回执另补。

@@ -560,3 +560,7 @@ R339已登记：在同一六σS内反复展开σ2=δ^m σ_(2δ^-m)∏Θ_(2δ^-h)
 ### R295§9：原双反导的全有限平坦函数、真theta迹及全部集中核成本
 
 真实有限平坦X、全有限处单生成商、固定theta提升及相容迹已付；集中核复端达平方根尺度，但3处指数成本及原整行抵消仍保留。 [同编号全文](../results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md)。
+
+### R295§10：三处真实Frobenius、全部轨道与不可约AS覆盖
+
+固定三处好模型、含相位整权、全H陪集双差及真实标记稠密已付；指定三处纤维可解本来无条件，仍须全球排斥。 [同编号全文](../results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md)。

@@ -66,3 +66,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R1071§24：完整Krylov边界接入原306生产
 
 相同新算法的公开软件已真实通过；原99代码pin和全部厚点验收保全，新103项生产已部署，终态待实际读取。 [同编号全文](results/R1071-original-descended-pencils-and-complete-thick-pullbacks.md)。
+
+### R295§10：三处真实Frobenius、全部轨道与不可约AS覆盖
+
+固定三处好模型、含相位整权、全H陪集双差及真实标记稠密已付；指定三处纤维可解本来无条件，仍须全球排斥。 [同编号全文](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md)。
