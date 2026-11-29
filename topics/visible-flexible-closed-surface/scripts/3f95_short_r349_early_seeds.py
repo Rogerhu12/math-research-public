@@ -26,7 +26,7 @@ limits=dict(norm=1.862,mixed=3.735,support=.170,curvature=8.25,area=.230)
 weights=dict(norm=.03,mixed=.05,negative_support=.10,abs_k0=1.,abs_k1=1.,negative_area=.20)
 mid=(np.arange(181)+.5)*np.pi/(3*181)
 
-def emit(tag,**kw):print(json.dumps(dict(stage=tag,**kw),allow_nan=False),flush=True)
+def emit(stage,**kw):print(json.dumps(dict(stage=stage,**kw),allow_nan=False),flush=True)
 
 def velocities(model,x):
     return [v.reshape((*model.shape,3)) for v in model.jets(x,[(1,0),(0,1)])]
