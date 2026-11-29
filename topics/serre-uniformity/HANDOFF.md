@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：53b78ec235d6dd858bec084aa9eec5b98286e235**（2026-11-29T08:06:27Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：d3153dfe0ffa8ba41ea51b65b0e9520f45ba495c**（2026-11-29T08:11:29Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 CLI06:16Z恢复、06:56:45Z真实pull；06:58Z短暂中断后恢复，旧备用索引清理及sparse-index已解除满盘，恢复真实pull。03:51Z中断/04:45:20Z逾期与当时Actions回执沿归档保留。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-second-log-Pade.md)、[最新open前态](open-archive-2026-11-29-before-second-log-Pade.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-growing-index-gaps.md)、[最新open前态](open-archive-2026-11-29-before-growing-index-gaps.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -20,19 +20,19 @@ R1003/R1128、R1131–81旧原输入均沿open/索引；R1175/76未执行，不�
 
 R1312/14/17/18全p奇分歧包含、短负位及D≫p²/(logp)⁴沿open/原文；保指定非纠缠与同g条件。
 
-R1320/21原模3商、两个重合立方参数、六次域和两dyadic近CM相位均已付；D≥p²/512及指定整j的D≥p^(4/3)/64条件沿open/原文，保v₂(m)=2与非满模4Pell支。
+R1320/21原模3商、重合cube参数及dyadic相位已付；D≥p²/512、指定整支D≥p^(4/3)/64，保v₂(m)=2与非满4Pell例外，完整条件沿原文。
 
-R1324原X_ns⁺(5)整立方六点全CM，故实际整立方j模5满且与p幂塔不交；非整不满5的精确指数方程、固定覆盖的大p满5/7/11均沿open/原文。不能把依固定曲线的阈值扩成绝对结论。
+R1324原X_ns⁺(5)整cube仅六CM；非CM整cube模5满，固定覆盖大p满5/7/11。非整指数方程及阈值依赖沿原文，不扩为绝对界。
 
-R1325原S₃×C₂/S₄虚角色全Euler、正常域残数及PY/MV已付：p1mod3异域D≫p^(12/5+η)，全p保U权；纠缠整j指定满4支D≫p^(2−ε)，kQ迫U≫p^(6−ε)。全部条件/常数沿open/原文，变化D/U无上界。
+R1325全Euler/PY/MV给p1mod3异域D≫p^(12/5+η)，全p保U权；指定纠缠整支D≫p^(2−ε)，kQ给U≫p^(6−ε)。原条件沿文，D/U无上界。
 
 R1328的k=i、U1真实三次层由q5全相位排空；固定U支集有界，原p≤16q及U≫p^(1+η_G)沿open/原文。
 
-R1327固定k/[c]的原模4亏格二曲线及DD模8判据给大p完整二进满，平凡/i/±2符号支自身有界；实k≠√2对全j满二进，真cube负二由自含下降排空。曲线/全尺度沿open/原文。
+R1327固定k/[c]的亏格二及模8判据给大p完整二进满；平凡/i/±2符号有界，实k≠√2全j二进满。真cube负二秩零排除，全条件沿文。
 
 R1329的k=K=√−2/√−7、U1全p>37由q11再17/43排空；固定支集有界，原p≤256q²、U≫p^(1/2+η₂)沿open/原文，不扩偶CM迹到四余域。
 
-R1331固定k/[c]的大p仅余真立方及k=K负19/43/67/163，同一二次扭F[6p]≅A_d[6p]、t=12−3m²、t²+12t+144=3dn²；原ν²有限支集、同向p惯性与有限迹见证全尺度沿原文/前态，阈值依k/[c]。
+R1331固定k/[c]大p仅余真cube、k=K负19/43/67/163，同一二次扭F[6p]≅A_d[6p]，t=12−3m²、t²+12t+144=3dn²。ν²/同向p惯性/有限迹全沿原文，阈值依k/[c]。
 
 R1332固定K=i允许k变：U1给原四次扭模p同构，固定分母支集大p迫U1；U1或p7mod12给真H/k导子|2及D≫p^(4+η)，全部五位相位/p47/原坏位条件沿原文。无D上界。
 
@@ -45,6 +45,8 @@ R1337规范高度0.9<2ĥG、2ĥP₀<12及(n₀,6)=1迫G=±P₀；真d163/q17的H
 R1338四整EDS完幂素指标相对密度0，p>P、r≤R时计数≤C R X^−.01（X_*≤X≤min(R,P²/64)）；真CM窄扇区、类数及原j次数均已付。全指标自然密度0，不能代有限性。
 
 [R1340](results/R1340-original-Eisenstein-index-descent-and-positive-Tate-denominators.md)：四条原同模6p分支的整数指标n，令n₋为2mod3素因子部分，J=(Π_(lᵃ∥n,l1mod3)(2a+1)−1)/2。Streng真CM理想原始除子及收缩a∩Z=nZ给J个不同正Tate分母，另有一个不同原始分母，均q>n；正位还q≥(p−1)²。若n≠n₋，CM次数n n₋及形式群保p赋值给n n₋≫p logn、≫p logp；r1mod3故r≫p logp且至少两分母。惰性指标未排。
+
+[R1342](results/R1342-original-growing-perfect-power-gaps-and-twin-indices.md)：同一EDS两个真完幂素指标r<s，P=min(p_r,p_s)大，则s−r=2或s−r≫P^η（任η<.1738）；孪生另迫τ(r+1)≫P^.08及r+1≥exp(c logP loglogP)。PT/AO有限例外用固定射线避CM非最大导子，Coleman角宽X^−.3369；同位Deuring提升及全CM高度/差最小多项式付增长。孪生用q2mod3、真H_q|q+1,r+1和平方根计数。仍不排孤立或极大孪生指标。
 
 ## O1：原两jet及真实p进位
 
@@ -80,21 +82,15 @@ R1293/95旧有效异域D界与固定域分支沿open/原文；指定支已由R13
 
 R1306/10/11原Hurwitz末两像、Bernoulli进程条件下全球p^m饱和及H(−1,1,1,1)=H(1,−3)准确门沿open/原文；不宣全p单位。K₂/K₈、3511/1093、p1019永久边界不变。
 
-## O4：actual格、完整MW和指定CM盘
+## O4：actual格、完整MW与指定CM盘
 
-R1218–24原完整晶体/Hecke格及双deck全保。R1233已存source/run：59/71/83秩9/11/13末列入像，cross同三p；见open/前态，不重跑，不把G(TA,T∞)单位代L(TA)。
+完整推导及全部式沿[open](open.md)/前态。R1218–24保全晶体、双deck和实际Hecke格。R1233的59/71/83秩9/11/13、末列入像与cross已有source/run，不重跑；真补列单位不代原L(TA)。
 
-R1257/68原A≅Λ*≅Λ、v=xe+qye、R=Aeven/Ann q、I=(xbar,y)，Hom(Msat/M,F/W)=Isat/I。R1269/70真实η及前驱给R/(I,q²)=W/(η,b₀,b₁)；保inactive、原Λ及整条剩余域socle，单trace不够。
+R1268–70：A≅Λ*≅Λ，v=xe+qye，R=Aeven/Annq，I=(xbar,y)，Hom(Msat/M,F/W)=Isat/I；真R/(I,q²)=W/(η,b₀,b₁)，保inactive、原Λ及整条κ-socle。单trace或单个period非零不足。
 
-[R1273](results/R1273-original-integral-Abel-jets-and-period-ideal-last-CM-column.md)：原z_j∈I，目标末行不在其余行+pI；Γ全核/P°单位保同一r、inactive、双deck、跨因子和I/pI。R1274特征零b₀非零不推modp单位。
+R1273末行准确是z₁不在其余行+pI；Γ/P°单位仍欠原像。R1274特征零b₀非零不推modp单位。R1275/79同一E的两个输入均非齐次Lamé，保p次乘子与SS节点Frob；R1280的p47=−3反例永久。
 
-[R1275/79](results/R1279-original-two-terminal-periods-and-marked-elliptic-Lame-equations.md)：同一E上G₊、G₋都是非齐次Lamé输入，保原p次乘子与SS节点Φ_A^p。首端零仅准降一层；L(TA)、Lb²PA与完整I/pI行仍待。
-
-[R1280](results/R1280-original-Q-weighted-Cartier-moment-and-parity-counterexample.md)：原含Q矩的真实Cauchy差分，纸核p47为−3否定23mod24恒零；全p单位及实际末CM行未付。
-
-[R1307](results/R1307-original-unit-Hecke-Cartier-system-and-period-ideal-rows.md)：原a₁=ε∞[B^n]P锁规范U,V满足DU=JV、DV=tJU−A、topV=1；J仅反演deg<degA，保非零/非约化Hecke块。全部残行恰ε∞⁻¹∂^h(ηDV−ξDU)(1)∈I/pI；最后行非包含仍待，不能以零谱链或删A替换。
-
-R1316完整L_λ及唯一原CM点主部K_λ、c₁0、λ³单位三角基已付；H̃ω=Kdb/3 exact，原Q伴随保全部SS Frobenius/external λ和极界。全式沿原文/前态，Γ/active/原I/pI末行仍待。
+R1307规范U,V有DU=JV、DV=tJU−A、topV1，J只反演deg<degA；原残行ε∞⁻¹∂ʰ(ηDV−ξDU)(1)∈I/pI，末行非包含仍待。R1316真CM全主部Kλ、c₁0、λ³单位三角及H̃ω=Kdb/3 exact保全，Q伴随仍须完整SS/Frob/λ极界；不得删A或inactive。
 
 ## O3/O5/O6及永久边界
 

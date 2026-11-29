@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1342（已证明）**：[R1342](results/R1342-original-growing-perfect-power-gaps-and-twin-indices.md)：同一EDS两个真完幂素指标r<s，P=min(p_r,p_s)大，则s−r=2或s−r≫P^η（任η<.1738）；孪生另迫τ(r+1)≫P^.08及r+1≥exp(c logP loglogP)。PT/AO有限例外用固定射线避CM非最大导子，Coleman角宽X^−.3369；同位Deuring提升及全CM高度/差最小多项式付增长。孪生用q2mod3、真H_q|q+1,r+1和平方根计数。仍不排孤立或极大孪生指标。
+
 - **R1341（已证明）**：[R1341](results/R1341-original-logarithmic-second-Pade-and-full-Gauss-matrices.md)：原log补R给整S,T及真既约[N/(N+1)]对，Q P̂−PS=D_*x²ᴺ⁺¹、FS−P̂=O(x²ᴺ⁺²)，S首尾单位；−2v²SA₂≡1 mod xQ保全部重数。完整Gauss矩M=(f_i+j)、M₁=(f_i+j+1)均单位，Mq=P_Ne₀；d≥2仍恰M⁻¹e₀末两坐标零。实际三挠H₁两有限端与R(0,0)倒数尺度已付，全秩/有限端单位不代原两最高槽。
 
 - **R1340（已证明）**：[R1340](results/R1340-original-Eisenstein-index-descent-and-positive-Tate-denominators.md)：四条原同模6p分支的整数指标n，令n₋为2mod3素因子部分，J=(Π_(lᵃ∥n,l1mod3)(2a+1)−1)/2。Streng真CM理想原始除子及收缩a∩Z=nZ给J个不同正Tate分母，另有一个不同原始分母，均q>n；正位还q≥(p−1)²。若n≠n₋，CM次数n n₋及形式群保p赋值给n n₋≫p logn、≫p logp；r1mod3故r≫p logp且至少两分母。惰性指标未排。
