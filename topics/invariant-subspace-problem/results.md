@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [Bv0 原值图的 μ、2μ+3 与单点移位显式单位](results/R150-appendix-unit211-W-b0-Bv-zero-explicit-mu-and-singleton-shift-units.md)：仅原 q2/E2/H/Bv 即付 μ、Y、Bμ、Rv、1−hB/1−hC；完整显式原逆，不需 f0 或 NV。
+
 - [Bv0/f0 完整 NV 首一二次与三组原伴随首次输入](notes/2026-11-29-unit211-W-b0-f-positive-Bv-zero-full-NV-monic-mu-two-three-original-adjugates-mod1009-8542-input.md)：155b60d，四同点真原条件、三组固定 3×3 全四原末返回；全 uξ 旧单位逆，不计算旧 qλ/F104 或投影。未执行。
 
 - [整个 β 的 u 零支：完整五原短式、A 原单位与 F6 常数域入口](results/R150-appendix-unit211-Phi-zero-beta-zero-entire-u-zero-five-original-short-identities-and-sextic-field-input.md)：未施 PΔ；真 N1+2E1、二矩和 51264 原身份给唯一 λ 与首一 t²，全部 QQ 域目标尚未执行。
