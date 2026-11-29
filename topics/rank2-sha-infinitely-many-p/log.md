@@ -356,3 +356,7 @@ K=−15的两个父均权一，靶属周期由两固定二次扭的精确L/Ω=4�
 ### 2026-11-29 15:17:42 UTC — R295 §75
 
 对任意n个真实可用导层，全部物理L比的Lagrange插值正是B(X)=C_p A_p^σ(q/X−1)的整Weierstrass余式。P_n(q+Z)前三项均含p^n，故 b₂≡q²R_n″(q)/2 modp^n，逐n回原b₂本身；允许任意非单位阶，但无穷p的总和非零仍缺。 [全文](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。单结论即推；备用API公开8bb4b273a43f8c5f275cb5b02ba367d81ce8aae9、私库e815c8c5383f50a7f270c5e34b93f1e5fdaa1b01，四README/QUEUE保持；最新实际pull公开14:53:03/私库14:53:10，14:57执行器再次断连。
+
+### 2026-11-29 15:17:45 UTC — R295 §76
+
+真D提高混合整权d=p+1。原s_d非单位时b₂∈p²、b₃∈p；仅用4d射流模p³逐次分离b₄ modp、b₃/p modp及b₂/p² modp，全部高尾和提升误差均已支付。末值非零即原b₂≠0，尚未证明这对无穷p成立。 [全文](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。单结论即推；备用API公开b44a82f24ec4ede792db0e3f82f291e0bea6482f、私库823388ea38aa6f0596559f39a7abb9c91f87cd08，四README/QUEUE保持；最新实际pull公开14:53:03/私库14:53:10，14:57执行器再次断连。

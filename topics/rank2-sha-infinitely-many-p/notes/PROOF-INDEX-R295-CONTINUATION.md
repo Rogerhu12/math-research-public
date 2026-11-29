@@ -229,3 +229,7 @@
 ### R295 §75：原二阶系数的全谱等式和任意整精度
 
 **已证明。** 对任意n个真实可用导层，全部物理L比的Lagrange插值正是B(X)=C_p A_p^σ(q/X−1)的整Weierstrass余式。P_n(q+Z)前三项均含p^n，故 b₂≡q²R_n″(q)/2 modp^n，逐n回原b₂本身；允许任意非单位阶，但无穷p的总和非零仍缺。 [完整证明](../results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
+
+### R295 §76：原非单位情形的四倍窗三角分离
+
+**已证明。** 真D提高混合整权d=p+1。原s_d非单位时b₂∈p²、b₃∈p；仅用4d射流模p³逐次分离b₄ modp、b₃/p modp及b₂/p² modp，全部高尾和提升误差均已支付。末值非零即原b₂≠0，尚未证明这对无穷p成立。 [完整证明](../results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
