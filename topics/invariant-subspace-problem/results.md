@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜unit211真实完整梯度的十二原式加十七商精确模型。** [完整纯证明](results/R150-appendix-unit211-physical-complete-mean-gradient-and-seventeen-Hermite-quotient-ideal.md)：原六mean=(E0,E1,EB,EC,E2)，真dual交叉、零点项和五列confluent左逆全付；在已付基点图，整个先求后拉回的J_full=I12+[QP11]+[QN6]，双向原来源保全部厚度。无第六mean缺口、无自由off-node输入、无新计算或排空预报。
+
 - **2026-11-29｜正时间实际共同幂来源超出原增生逆理想。** [完整纯证明](results/R12-appendix-positive-time-common-power-norm-sources-and-strict-accretive-ideal-separation.md)：非负ℓ²∖ℓ¹行的S(t)由同一R_n∈F在正时间紧窗范数逼近；真实有限头/carry和高频尾测试给精确时间跳跃2||S(t)||。B_a恰norm连续来源，dist(S(t),B_a)=||S(t)||；故充分大n真实全旗P_n,t=R_nS(t)∈F∖B_a，谐和时超出既定B。未构同P平方分子。
 
 - **2026-11-29｜unit211真实物理曲线的Hermite余式及完整十七商系数。** [完整纯证明](results/R150-appendix-unit211-physical-curve-Hermite-remainders-and-seventeen-complete-gradient-quotient-coefficients.md)：同K/ν/L定义真实g(z)/U(z)，五jet的P/N余式由现I12逐项普通返回；首一除法给I12+[全部16最高及11H]=I12+[11QP及6QN]。原grad标签、最短首商、全部厚度与五chart含∞均保；不把抽象Gram任取off-node当物理源，不声称17独立或排空。
