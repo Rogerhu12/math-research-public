@@ -35,5 +35,5 @@ root于2026-11-29T10:44:50.148491+00:00在公共Actions临时partial sparse clon
 <!--run104-real-marked-area-and-shear-->104 [实测](notes/run104-real-marked-area-and-shear-46239025509-1.json) 双README真pull 2e24ac6d0a8cdd94ec6529adc5983f4e9214e848
 <!--run91-positive-packet-periodic-cauchy-->91 [实测](notes/run91-positive-packet-periodic-cauchy-46226665358-1.json) 双README真pull 5ae4a7bd30d00f917c8bd68872d90c2f37035aa6
 <!--run115-nonplanar-arclength-counterdwells-->115 [实测](notes/run115-nonplanar-arclength-counterdwells-46251774404-1.json) 双README真pull f9907ab73b68bc7a0c1ccc867172b9f66e3b6ee8
-<!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull 5e5e0f13a17c59ec6031663758e2b8e53c341bc1
 <!--run116-signed-area-normal-spheres-->116 [实测](notes/run116-signed-area-normal-spheres-46253818970-1.json) 双README真pull 07f7f658e0261482122bf30276720dd08b962710
+<!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull 6f3eed2b8c62a4e8c14e94baa55dc0a0d2aa82e3
