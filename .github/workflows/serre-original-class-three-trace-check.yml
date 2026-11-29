@@ -1,0 +1,43 @@
+name: Serre original class-three exact trace check
+
+on:
+  workflow_dispatch:
+    inputs:
+      source_commit:
+        description: Exact public commit containing the source
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: serre-original-class-three-trace-check
+  cancel-in-progress: false
+
+jobs:
+  exact_class_three_trace:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.source_commit }}
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/serre-uniformity/README.md
+            /topics/serre-uniformity/scripts/R1282_public_class_three_quartic_trace.py
+            /topics/serre-uniformity/notes/2026-11-29-original-class-three-trace-check.md
+      - name: Check the complete bounded integer trace table
+        env:
+          SERRE_SOURCE_COMMIT: ${{ inputs.source_commit }}
+          SERRE_EXPECTED_SCRIPT_SHA256: 'b9b17dfa0198a90ffcbccab55ca5dfbf3239bcd1ad957ef10a2c6f42b4d6397f'
+          PYTHONDONTWRITEBYTECODE: '1'
+          PYTHONUNBUFFERED: '1'
+        run: |
+          test "$(git rev-parse HEAD)" = "$SERRE_SOURCE_COMMIT"
+          python topics/serre-uniformity/scripts/R1282_public_class_three_quartic_trace.py

@@ -1,0 +1,11 @@
+# 原类数三平方/四次签名的完整有限核验
+
+日期：2026-11-29；会话 Astra-serre-24b8836b-20261126。
+
+本请求消费已证 R1281 的平方签名，并核验同一 Cartan 四次签名的有限整数表。四次签名在主理想上是 λ⁴((α))=α⁴；纯 𝔮³=(α)、α=(T+Y√−D)/2 给 S₃(a,q)²≡T² 或 DY²。首个 q≤13、4q<D 排整数零因子，故所有候选 p≤4·13³=8788；这不是抽样范围。p≡1(mod12)只用平方相位，p≡7(mod12)保留四次相位。局部潜在好时，整个分裂分解群在 Cartan 及惯性忠实性给保持剩余域的真实好约化 Frobenius，才使用整数 Hasse 区间。此来源将在独立结果 R1282 完整说明。
+
+源码 [R1282_public_class_three_quartic_trace.py](../scripts/R1282_public_class_three_quartic_trace.py) 不依赖外部数学包，从十六个判别式和各指定 q 独立解原始纯范数方程，枚举全部正负整数 Hasse 迹与 p≤8788 的素数，保留 q=p、q≡1(mod p) 的残余/Tate例外。规范 JSON 的 SHA-256 与每层存活集写入本仓库公开 Actions 日志；可重算输出不入仓库或 Release。脚本未在本地执行或编译。
+
+源码 SHA-256：`b9b17dfa0198a90ffcbccab55ca5dfbf3239bcd1ad957ef10a2c6f42b4d6397f`。
+
+工作流 `.github/workflows/serre-original-class-three-trace-check.yml` 仅手动触发、权限 contents:read，按输入完整提交号作 blob:none 稀疏检出、核脚本摘要、运行上限五分钟。运行状态：待源码真实推送后 dispatch；尚无执行结果。
