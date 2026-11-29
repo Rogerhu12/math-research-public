@@ -207,3 +207,7 @@
 ### R1077§12：真实未分歧第二槽、全窗BV与第一层正则携带
 
 先核纯F₂的H²为零，再以真exp(u logT)给物理非退化配对；完整正则项与第二层余窗恰回同一原a₂，不以裸固定梯度替代native。 [同编号全文](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。
+
+### R1077§13：原均匀除法的固定全对数非零及完整双平移
+
+全父权固定张量X₁非零，X₂为同一有限阶算子所像，Baker–Brumer给X₂+pX₁全log非零；实际二阶和七阶联合Miller边界仍完整保留，原坏到全log零未付。 [同编号全文](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。
