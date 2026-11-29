@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原二挠域添i的短素位与整j二次判别式下界（已证明）**：[R1312](results/R1312-original-short-Gaussian-norm-place-and-quadratic-two-division-discriminant.md)：p≡1(3)，k=二挠判别式域、D=|disc k|、K=k_N。K⊄k(i)时真素位ℓ≤2²⁰D、ℓ≡1(4)、ℓ≠p，或给非零p倍好迹（ℓ|D时2p倍），或是真负一分母。整j/无该分母⇒D≥p²/2²²；任意j⇒D≥(2p−1)/2²⁰。R40另付K=Q(i)；实k的镜像K及k=K仍保。二进符号/真剩余次数一、全部常数沿文。
+
 - **Gaussian原除点的两切向同源条件与四重调和同余（已证明）**：[R1311](results/R1311-original-Gaussian-divided-point-two-tangent-rows-and-alternating-sum.md)：原W=Z/p^m自动在末次当地像，属末两箭头像 iff H(−1,1,1,1)=H(1,−3)。真整格/三角矩给两切向；两个k同一四重和。单进程r_s全零迫该等式，否则原点迫真实广义不规则分量。既印3511差−1620只证条件非自动，不宣全p非零或无条件排点。
 
 - **Gaussian原点的完整局部p整除与Hurwitz代数秩上界（已证明）**：[R1310](results/R1310-original-Gaussian-full-local-p-divisibility-and-Hurwitz-rank-bound.md)：全部原同源局部指数为前h个1、后h个p；rank B^K(Q)≤⌈h/2⌉+2Σr_s，s=5,11,…,p−2。单一B_(s,ε)进程全单位⇒r_s=0且全局p饱和；实际Gaussian Z在当地总属p^m，m=v_p(U−V)，该条件下全球亦然。上界仍不足强迫原点消失，保真实类群和首次除点后的条件。

@@ -8,11 +8,11 @@
 
 **公开两README已读提交：299f5da6fe2b4e3991c2b118b93ec0c42c5e8bb1**（2026-11-29T03:45:20Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
-远端额外规则比对：e4042f6b793c89ef060c80dd1878e9ffd6bf68e1（2026-11-29 04:46:31 UTC；两README/本课题差异为空，非CLI pull）。
+远端额外规则比对：e9ee40346e3ebdf9f150b2d949a2dd0783ef6818（2026-11-29 05:12:11 UTC；两README/本课题差异为空，非CLI pull）。
 
-11-29T03:51Z后CLI不可用；04:46:04Z仍No usable execution environment，04:45:20Z小时pull已受阻。已授权Git接口逐条安全快进（不是pull），恢复即补真实pull；03:19Z新partial clone serre-live-20261129b保留。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
+11-29T03:51Z后CLI不可用；05:07:27Z仍No usable execution environment，04:45:20Z小时pull已受阻。已授权Git接口逐条安全快进（不是pull），恢复即补真实pull；03:19Z新partial clone serre-live-20261129b保留。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-Gaussian-divided-point-tangents.md)、[最新open前态](open-archive-2026-11-29-before-Gaussian-divided-point-tangents.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-short-Gaussian-norm-place.md)、[最新open前态](open-archive-2026-11-29-before-short-Gaussian-norm-place.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -20,9 +20,11 @@ R1003/R1128保full N_ns；整j、变化K、小惯性仍开。R1131–81全部原
 
 [R1292](results/R1292-original-small-class-exponent-branches-and-odd-class-quotient-growth.md)：h>1且固定r₀的expCl|3·2^r₀或expCl=5有绝对非显式p界；小奇商时二部指数须随logloglogp增长。保h1、变化r及其它类群，完整常数沿文。
 
+[R1312](results/R1312-original-short-Gaussian-norm-place-and-quadratic-two-division-discriminant.md)：p≡1(3)，k=二挠判别式域、D=|disc k|、K=k_N。K⊄k(i)时真素位ℓ≤2²⁰D、ℓ≡1(4)、ℓ≠p，或给非零p倍好迹（ℓ|D时2p倍），或是真负一分母。整j/无该分母⇒D≥p²/2²²；任意j⇒D≥(2p−1)/2²⁰。R40另付K=Q(i)；实k的镜像K及k=K仍保。二进符号/真剩余次数一、全部常数沿文。
+
 ## O1：原两jet及真实p进位
 
-R1234–1308：原双零T_N=T_m、全carry/两Padé/三极界、原P(V)、Dixon整谱三次式/常Wronskian、相邻字符运输与Saalschütz单位均已付。WZ τ1/2无末shift、τ3超时、τ4未试，不重跑。
+R1234–1308原双零、全carry/Padé、Dixon整谱与相邻字符已付，完整接口沿R1305/1308及归档。WZ τ1/2无末shift、τ3超时、τ4未试；不重跑。
 
 [R1305](results/R1305-original-all-order-Fourier-Pade-Dixon-defect-and-first-coefficient.md)：d=ord₀H_p=ord₀q_N=ord₀r_N≤⌊N/2⌋、a=−δ/Γ与全首项尺度已付；原双零即d≥2亦恰H_N²(a)=H_N³(a)=0，尚未排。[R1308](results/R1308-original-full-Fourier-character-block-and-Dixon-spectral-Gram.md)的完整相对源块给M=Qdiag(a^(3j)(3j+1)!)Qᵗ且中心对称，首主子式全单位不推出中行头两项非零。全部原函数及邻谱边界沿原文/归档。
 
@@ -30,7 +32,7 @@ R1234–1308：原双零T_N=T_m、全carry/两Padé/三极界、原P(V)、Dixon�
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 
-R1179–1267全部奇mask/principal、标记三商/Std/Norm、±p筛及有向Hilbert/整AH已付；Bernoulli不反除，Z,Z′不预设互负，Gaussian first-lift盘可自动。保变化域regulator、actual共同纤维和全相位；p1019不扩扫。
+R1179–1267全mask/相位、原标记Kummer/Norm及first-lift已付，公式沿归档；保变化域regulator与真实共同纤维，不反除Bernoulli、不扩p1019。
 
 R1271/72/76：全模2=S3，三次导子1/2保单位像、分母2p及±1相位；整j同扭Sturm迫d>707。纠缠任意j排h2/4，整j排h≤4；变化大域保留。R1277奇D₂迫k_N=Q√−m（m奇、3∤m），Q8的dyadic指数排3；虚二挠h1/3的Gaussian替代域排尽，任意j纠缠。
 
@@ -38,7 +40,7 @@ R1281–83：p>37、p≡1(3)、任意j排h(k_N)=2,3；h4仅(1012,43)，非存在
 
 [R1285](results/R1285-original-fixed-Heegner-full-symplectic-two-p-model-and-Tate-norm.md)：五域−11/19/43/67/163的H固定为导子二环类域；同一F严格辛F[2p]≅A_d[2p]、Δ=−d³B^(2p)、N=d²radB。分裂分母下界、非整j与惰性分母沿文保留。
 
-[R1291](results/R1291-original-fixed-K4-Artin-line-and-Gaussian-three-disk-bound.md)：固定K₄有限例外外χ=ω⁻²唯一全局线，good Gaussian至多3粗盘，c0包非零。全部原±1筛/标记/三边公式沿R1287–91，不把同余或密度当全局排点。
+[R1291](results/R1291-original-fixed-K4-Artin-line-and-Gaussian-three-disk-bound.md)：固定K₄例外外χ=ω⁻²唯一线，good Gaussian≤3粗盘、c0包非零。全部±1筛/标记沿R1287–91，不以密度排点。
 
 [R1295](results/R1295-original-weight-one-Sturm-and-nearly-linear-two-division-discriminant.md)及R1293：全部p≡1(3)、任意j和有符号D₂，异域有效|D₂|≫p/√loglog(3p)。固定域大p仅余五纠缠域；权一/Sturm及排q=p沿文，变化D₂与五域仍开。
 
@@ -46,7 +48,7 @@ R1281–83：p>37、p≡1(3)、任意j排h(k_N)=2,3；h4仅(1012,43)，非存在
 
 [R1300](results/R1300-original-archimedean-height-and-weighted-Fermat-cusp-denominators.md)：五域全c有有效h(j)=(2p+O(logp))logB。c0主相位分母权≤(1+o(1))/p；再c₁0则非主部分ℓ≡χ_K(ℓ)(modp²)。原次数六、正负相位、+3log2及全部高度尺度沿文，B仍无上界。
 
-[R1302](results/R1302-original-Fermat-quotients-and-full-relative-Mordell-Weil-rank.md)：原c0在非双曲循环商六点秩5，三个双曲商各秩3；H/Q增秩≥5p−16，Hζp/Qζp增秩≥(p−1)(5p−16)。d处三簇、形式核及完整角色独立沿文；各K扭正秩，尚无普遍上界。
+[R1302](results/R1302-original-Fermat-quotients-and-full-relative-Mordell-Weil-rank.md)：原c0完整六点/CM角色给H/Q增秩≥5p−16、添ζp再乘p−1；各K扭正秩，无普遍上界。
 
 [R1304](results/R1304-original-Hurwitz-Klein-small-quotient-faithful-rank-and-root-numbers.md)：原c0在维h=(p−1)/6的Hurwitz小商B给K二次非挠类，并迫TD四项秩差≥φ(3^v)。真实Res同源底为D₀；全部Hurwitz支自动tame，N_B=p^(2h)，W(B^K)=(−2/p)、Std根数(−1)^h。R1310给单进程上界，未据符号排点。
 

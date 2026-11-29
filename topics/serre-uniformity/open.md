@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限素数、条件结论、低权/局部Abel/部分子群均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-Gaussian-divided-point-tangents.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-short-Gaussian-norm-place.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -18,17 +18,19 @@ R1148同一canonical cusp φ_h(Ξ5,9;14)、全global H¹L3/5/9生成及共享γ5
 
 ### 原完整来源与持续未付门
 
-[R1131–81](results.md)的proper修正、全部raw/SV非cusp源、实际prime-to-p商与完整CM参考、原43格及LT同根塔均已付；逐式常数、μ₆/σγ/Π₂/Π₄、principal与全Bernoulli mask、Tate n⁻⁴、PD/normal/gauge、shear与correlation、两个未运行算法及全部pins保在[本次逐字前态](open-archive-2026-11-29-before-fixed-K4-line.md)。这里不新列已付source为缺口，不重跑原窗口。有限非CM Cartan I不自动提升；CM塔不冒充whole盘。原rs h−zab、β₃/β₅七支、共同cusp端点、中央mixed/carry以及所有实际Kummer/Frobenius值须同时满足。原source存在、可计算重建、辅助族与Θ范数均不自动排原共同纤维；大Chebotarev素数不代小aux。
+R1131–81原完整来源、43格、LT同根塔及全部尺度已付，沿[原前态](open-archive-2026-11-29-before-fixed-K4-line.md)。有限非CM Cartan I不自动提升、CM塔不代whole盘；原rs h−zab、β₃/β₅七支、共同cusp端点、中央mixed/carry及全部实际Kummer/Frobenius值仍须同时满足。来源/重建/辅助族/Θ范数不自动排共同纤维，大Chebotarev不代小aux。
 
 [R1125](results/R1125-original-full47-rational-point-classification.md)完整47Q恰八CM、4513 whole盘已成，41/47及旧窗口不重跑；真实source/run/hash沿逐字前态。一般p仍须控制实际SS中央值、相对Frobenius与whole深盘。
 
 [R1292](results/R1292-original-small-class-exponent-branches-and-odd-class-quotient-growth.md)：full N且h>1时，预先固定r₀的expCl|3·2^r₀或expCl=5子支有绝对p界，无效但无条件。EV/属论给m·2^{r(ω(D)−1)}≫D^{1/6−ε}；m=D^{o(1)}时liminf r/logloglogp≥1/(3log2)。保h=1、变化r与其余增长类群，不以有限表代全域。
 
+[R1312](results/R1312-original-short-Gaussian-norm-place-and-quadratic-two-division-discriminant.md)：p≡1(3)，k=二挠判别式域、D=|disc k|、K=k_N。K⊄k(i)时真素位ℓ≤2²⁰D、ℓ≡1(4)、ℓ≠p，或给非零p倍好迹（ℓ|D时2p倍），或是真负一分母。整j/无该分母⇒D≥p²/2²²；任意j⇒D≥(2p−1)/2²⁰。R40另付K=Q(i)；实k的镜像K及k=K仍保。二进符号/真剩余次数一、全部常数沿文。
+
 ## O1：原两jet及真实p进位
 
 原R1194完整Dixon/Hahn、quadric/Hermitian尺度、指定e/K4及所有窗口沿本次逐字前态与[results](results.md)，不重做。R1225/27 J_N=11u_(N+1)/18−U_N/18−M2/9，e=0只给U_N=0；R1226原W任意有理递推≥4。旧WZ run46182457620/job141094852232：τ1/2有限ansatz无末shift、τ3求核3510.18秒timeout、τ4未试；完整回执/curl规范已登记，不重跑。R1230固定char0Gosper障碍不排R1232有限p完整Cauchy/高半/随p证书，M2端值unit未付。
 
-R1234/36的原K₄同T_N双和、R1238完整Cauchy/Hermite权与网格导数、R1240特征零最小递推沿原文及[此前open](open-archive-2026-11-29-before-Gaussian-divided-point-tangents.md)。它们均未将首行或网格单位传给指定末端；p共振与完整双和不能删。
+R1234/36的原K₄同T_N双和、R1238完整Cauchy/Hermite权与网格导数、R1240特征零最小递推沿原文及[此前open](open-archive-2026-11-29-before-short-Gaussian-norm-place.md)。它们均未将首行或网格单位传给指定末端；p共振与完整双和不能删。
 
 [R1241](results/R1241-original-second-resonance-and-marked-jet-plateaux.md)原e=K4=0 iff T_N=T_m=0 iff T_j全零于N..5N+3。R1243首跳unit仍容末端抵消。R1247完整模p² prefix carry给S_(qp−1)/p=q b_q(F(−1)−c)，各块末的TN、D、L_q、J_q全项沿前态及原文，双零消这些块末但q=N另有二级分母；不跨共振。
 
@@ -70,9 +72,9 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7与bad Bp−7/good Bp−5下Hankel det−T
 
 [R1239](results/R1239-original-Gaussian-Lame-adjacent-rows-and-masked-prefix.md)原双向Lamé给每个内部相邻列矩阵，行列式(s(s−1))²+4在p≡3mod4全unit，余项严格低层且整。中央重叠d_m=−4λ_(m+1)/5；准确t_s递推消上半forcing，$4t_m\lambda_{m+1}/5+\sum_3^m v_j\lambda_j=G_{p-3}(Z-Z')/2$ 非对角unit。全mask为同一低半部分和条件，I保全部Bernoulli-prefix与principal末项；该非零端值尚未与所有观测矛盾，不把恢复当排除。
 
-[R1302](results/R1302-original-Fermat-quotients-and-full-relative-Mordell-Weil-rank.md)：原c0在非双曲循环商六点秩5，三个双曲商各秩3；H/Q增秩≥5p−16，Hζp/Qζp增秩≥(p−1)(5p−16)。d处三簇、形式核及完整角色独立沿文；各K扭正秩，尚无普遍上界。
+[R1302](results/R1302-original-Fermat-quotients-and-full-relative-Mordell-Weil-rank.md)：原六点及全部角色给H/Q增秩≥5p−16，添ζp再乘p−1；各K扭正秩，无普遍上界。
 
-[R1304](results/R1304-original-Hurwitz-Klein-small-quotient-faithful-rank-and-root-numbers.md)：原c0在维h=(p−1)/6的Hurwitz小商B给K二次非挠类，并迫TD四项秩差≥φ(3^v)。真实Res同源底为D₀；全部Hurwitz支自动tame，N_B=p^(2h)，W(B^K)=(−2/p)、Std根数(−1)^h。R1310给单进程上界，未据符号排点。
+[R1304](results/R1304-original-Hurwitz-Klein-small-quotient-faithful-rank-and-root-numbers.md)：原c0给维h小商K非挠类及四项增秩≥φ(3^v)；Res底D₀、tame导子p^(2h)、根数(−2/p)沿文。R1310上界未排点。
 
 [R1306](results/R1306-original-Hurwitz-terminal-two-isogenies-and-Heisenberg-descent.md)：真实[p]分解的末核εω²、次末εω⁵；固定K₈例外外次末点群双射，原Z过末两箭头 iff[M(U)]=0。非零类在固定K₂例外外属唯一εω⁻¹单位线；全部分母局部零，Gaussian p处亦零，仅迫εω²类群，不据此排点。
 
@@ -126,9 +128,9 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7与bad Bp−7/good Bp−5下Hankel det−T
 
 [R1295](results/R1295-original-weight-one-Sturm-and-nearly-linear-two-division-discriminant.md)及R1293：全部p≡1(3)、任意j和有符号D₂，异域有效|D₂|≫p/√loglog(3p)。固定域大p仅余五纠缠域；权一/Sturm及排q=p沿文，变化D₂与五域仍开。
 
-[R1299](results/R1299-original-exact-full-CM-congruence-modulus-in-five-Heegner-fields.md)及R1297/98：五域g=gcd vℓB，原全p奇异常均除pg，大p恰取等且同CM；最终F[m]≅A_d[m] iff m|2pg且可严格辛。d11全p模3满。全部阈值、逐幂假设、相位/范数界沿文，g1仍未排。
+[R1299](results/R1299-original-exact-full-CM-congruence-modulus-in-five-Heegner-fields.md)及R1297/98：五域大p的奇异常集恰primes(pg)，F[m]≅A_d[m] iff m|2pg且可严格辛；d11模3满。逐幂阈值/相位沿文，g=gcd vℓB，g1仍开。
 
-[R1300](results/R1300-original-archimedean-height-and-weighted-Fermat-cusp-denominators.md)：五域全c有有效h(j)=(2p+O(logp))logB。c0主相位分母权≤(1+o(1))/p；再c₁0则非主部分ℓ≡χ_K(ℓ)(modp²)。原次数六、正负相位、+3log2及全部高度尺度沿文，B仍无上界。
+[R1300](results/R1300-original-archimedean-height-and-weighted-Fermat-cusp-denominators.md)：五域h(j)=(2p+O(logp))logB有效；c0主分母权≤(1+o(1))/p，再c₁0则非主ℓ≡χ_Kℓ(modp²)。原六次点及全尺度沿文，B无上界。
 
 ## O4：同一actual格、完整MW与指定CM盘
 
