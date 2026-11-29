@@ -112,6 +112,9 @@ def refine(proj,stage,x,old,steps,work,n=1024):
         return ans
     obs=sample(lam)
     def archive(i,branch):
+        for w in lam:
+            if np.any(w<0) or sum(map(lambda a:Fraction.from_float(float(a)),w),Fraction())>1:
+                raise ArithmeticError("Actual binary mixture weights failed the exact simplex test")
         field=proj.design.save_field(work,"fejer-%03d"%i,x=x,old_normalized_angular_coefficients=old,
             atom_mix=lam,positive_even_half_samples=density,radial_breaks=np.linspace(0,1,spans+1),
             source_space=stage.space,angular_cardinality=n,physical=proj.D,donor=stage.ports.payload_sha,
