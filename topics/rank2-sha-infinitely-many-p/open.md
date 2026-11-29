@@ -90,3 +90,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R295§15：固定正定CM曲面的全部斜率有限值与原导数卷积
 
 保O刚性化的真实曲面商、固定det68和全有限整性给全部p,s,v同一有限值集；原乘法卷积与二阶球递推精确回读J′，未由有限值声称非零。 [同编号全文](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md)。
+
+### R295§16：完整68维theta传递的有限真矩阵
+
+有限Heisenberg实际互换定射影，原O整行及ample平方无基点定共同相位；整个真矩阵有限，但未取得带标号单值后继或原J′非零。 [同编号全文](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md)。
