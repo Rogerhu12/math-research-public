@@ -609,3 +609,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1067§152：下一野层的十二Miller、一阶群环因子与完整单x归并
 
 真Γ的M_p恰为一阶参数，完整十二小Miller符号严格归并到K_x；四十八留数、所有封闭纤维及九个正规盘均保留。 [同编号全文](../results/R1067-original-wild-weil-roots-and-drift-pairings.md)。
+
+### R1067§153：规范第二层Weil根、两次真转移及额外野极
+
+原pW的规范第二层根F₂整存在，IΓ²杀其点值；单次转移保48驯留数并新增逐点6λ_dU(P_d)野留数，不能只用其总和为零。 [同编号全文](../results/R1067-original-wild-weil-roots-and-drift-pairings.md)。
