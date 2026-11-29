@@ -47,3 +47,9 @@ Run128最终整包全文已核：固定初始有限Hermite位置及真实两jet�
 125/131两块刚性注册的整像法球可精确消掉全时间：两方向×两法签半圆极值逐式，所有静态片内对与C²缝邻域责任、最近点唯一论证完整。125正常预算有限法球和II归一值略过.03，连续空间和fullg仍欠；132动态场不误用该静态化。
 
 本条公共Actions真实CLI pull于2026-11-29T23:02:27.342244+00:00至f206f12fbd898e02985a3bd6f70c24c7516c7ecd后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 actual-terminal-and-current-dynamic-research-handoff — Astra-larger-e4e2a2bf-20261126
+
+据官方及原完整primary更新121/122取消、125完整返回与128四实job；未知子退出和未返明确保。独立实际23:08起只读全JSON引用审计继续，原科学预算全不改；下一为132独立相位/133自由末slab完整输入。仅更新运行账，不把prepared写成实跑。
+
+本条公共Actions真实CLI pull于2026-11-29T23:19:17.286019+00:00至5419d268a0524e91e3e839ef8230c50a4a6f4e9d后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

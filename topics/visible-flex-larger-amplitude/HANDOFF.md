@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29T23:02:27.342244+00:00在公共Actions临时partial sparse clone真实git pull --rebase至f206f12fbd898e02985a3bd6f70c24c7516c7ecd，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即pull --rebase保上游runner行重铺重推；至少每小时真pull。本地最后成功pull为14:32:24Z至6d8a0141b86a06a6e6514ee1990d7b8f1df2c455；随后多次exec报环境不可用，公共Actions CLI持续。完整环境/规则历史在此前main H，不冒API快照为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
+root于2026-11-29T23:19:17.286019+00:00在公共Actions临时partial sparse clone真实git pull --rebase至5419d268a0524e91e3e839ef8230c50a4a6f4e9d，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即pull --rebase保上游runner行重铺重推；至少每小时真pull。本地最后成功pull为14:32:24Z至6d8a0141b86a06a6e6514ee1990d7b8f1df2c455；随后多次exec报环境不可用，公共Actions CLI持续。完整环境/规则历史在此前main H，不冒API快照为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -12,11 +12,11 @@ root于2026-11-29T23:02:27.342244+00:00在公共Actions临时partial sparse clon
 
 完整既有结论、源参/run/预算、失败/未返及70/73、R814/816/821/824/826/827/828/839/841恢复责任保[本次前H](https://github.com/Rogerhu12/math-research-public/blob/a1b99763568df7d19c9fc252f65a5870a2dd1420/topics/visible-flex-larger-amplitude/HANDOFF.md)、[同头open](https://github.com/Rogerhu12/math-research-public/blob/a1b99763568df7d19c9fc252f65a5870a2dd1420/topics/visible-flex-larger-amplitude/open.md)、[完整索引](results/INDEX-after-R874.md)。不重做已登记结论。
 
-- **120/121/122。** 120官方20:26:53–54Z cancelled，13/18报（0/3/6原错但11相独立验证），0/9冻结、0/207末相、0/21网；[完整终态](notes/2026-11-29-run120-null-moment-straight-intervals-official-terminal.json)保72源/3job/9worker退出与3主退出未知。121/122原3家18/9/207/21继续。
+- **120/121/122。** 120原13/18及未返保[终态](notes/2026-11-29-run120-null-moment-straight-intervals-official-terminal.json)。121官方22:50:01Z三job取消，12/18返且全g4.16965–5.11344，9粗exit0、三主未知。122官方23:08:50Z三job取消，仅middle 03/04/05返及其3粗exit0，另6粗/三主退出未知。两run均0/9冻结、0/207相、0/21网；完整原primary保，紧凑终态已备待容量刊，未伪造后继parent。
 - **123。** 原3家18/9/207/21继续；96源、job/PID、两slice修正保delivery/log/原note，全g未付。
 - **118正式终态。** 18:16:12Z cancelled；40/60报56/84网、第三层/5PID未知；完整身份/9源/全部g及II见[终态](notes/2026-11-29-run118-four-island-sphere-original-terminal.json)/59642B原note。
 - **已终科学。** 各既终run完整失败/未返与退出未知保原终态；116 success全18/9/207/21却全g/II/法弦失败，同初网不充三几何。
-- **解析。** R975–991完整结论/范围保原稿和索引；R988/990真mixed>.300/.927，仍欠同一整闭实体全g、强C²与tube。
+- **解析。** R975–991原范围保稿/索引；R1036/1037/1062全文已main：宽球完整宏观/法球、真实两ray修正、静态两片全时间法球消元。仍欠同一整闭实体全g/连续空间管及所需收敛；R1060/61/63/67等完整新稿待刊，不当完成。
 - **保全。** 科学源/证明/数据和唯一状态完整保；36拒绝删除取消、46/48/49及旧R48保护。六旧open原位导航至完整公开同路径历史；Nelder全277history与Git维护账仅去串外空白，全部token留当前。Run36确被Run37按旧字节绑定，保持原件。完整22文件86地址审计及实际pull增量核已随本条刊。
 
 - **124。** source085765f8d77792314f3c1d2e22876f8ebf14bb7e/run46296788551；4家3层60/84继续。4job/8PID/15源及两组IEEE初身份保log/原note；初独立g*≈2.5e−11、II<.988143，有限初法球0不授全tube，非零全g/强C²欠。
@@ -29,7 +29,7 @@ root于2026-11-29T23:02:27.342244+00:00在公共Actions临时partial sparse clon
 <!--run124-fixed-analytic-guide-complete-spheres-enriched-reverse-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-enriched-reverse-46296788551-1.json) 双README真pull 286c486952316d8f3c80a4ef4aa0c11a470a7396
 <!--run124-fixed-analytic-guide-complete-spheres-enriched-forward-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-enriched-forward-46296788551-1.json) 双README真pull e962d1af5fd3eb43225f723a85e1ac1bcf627bd0
 
-- **125。** 正式source df04d8ca30c062ea1990ee8da3f406cae061da2d/run46314558856，三家原18/9/207/21全部保。normal-budget已原预算完成69相7网，末实g≈.06874、II≈3.437、法弦≈3.440，held/D≈.22758、握≈.20839；其余家和完整终态待实回，不称全标准成功。126/127未跑因各具体域冲突搁置；128完整原4家源码全读待刊，129/130独立prepared。
+- **125。** source df04d8ca30c062ea1990ee8da3f406cae061da2d/run46314558856已23:02:18Z官方success；18阶段、9冻结+9原g refit、207相21整网齐，3 science exit0。末g flux/balanced/normal=.0535432/.0622700/.0687393。仅normal有限反法弦/II用D上界9.6768482仍得.0300430/.0300678；连续空间与1e−6均未付。原终态13526B/Git9c1d549e41a3e2cc1a86054088d5612e0f4ab212待刊。126/127未跑因各具体域冲突；129/130独立prepared。
 <!--run125-two-height-finite-static-spheres-normal-budget-->125 [实测](notes/run125-two-height-finite-static-spheres-normal-budget-46314558856-1.json) 双README真pull 105959aa7aed8521706521bb63b439b57466096a
 <!--run121-compensated-common-rotation-short-gc-->121 [实测](notes/run121-compensated-common-rotation-short-gc-46285742402-1.json) 双README真pull 5ab08c22b9cc3738eb05212e7813452dd44f79fb
 <!--run121-compensated-common-rotation-long-gc-->121 [实测](notes/run121-compensated-common-rotation-long-gc-46285742402-1.json) 双README真pull 0ee0df70ea8857cc76d9c1c9f409aa22783292f1
@@ -39,7 +39,7 @@ root于2026-11-29T23:02:27.342244+00:00在公共Actions临时partial sparse clon
 <!--run125-two-height-finite-static-spheres-flux-gate-->125 [实测](notes/run125-two-height-finite-static-spheres-flux-gate-46314558856-1.json) 双README真pull ce4a0297edb72f142514ead6b7ff590ff2b51ed5
 <!--run125-two-height-finite-static-spheres-balanced-disk-->125 [实测](notes/run125-two-height-finite-static-spheres-balanced-disk-46314558856-1.json) 双README真pull 351654850c0f849bcb4817747aece329331a0c93
 
-- **128正式源参。** 原4独立家×3层、60整报告84整网全部预算；14全闭chart、固定同一有限Hermite初g、全自由Cartesian词及4整体affine列，完整源码/参数/request/delivery已本条main发布触发。实际run/PID与初数值待原job；有限法弦/曲率/全Gram各自诊断，未授完成。
+- **128实际启动。** source eb072389ea2317712b00db422d63def2e1f55a94/run46321068599/1；23:02:25Z四job141529067491/641/785/812进入原科学，PID/数值待原note。14闭chart、同有限Hermite初g、完整三维词及4全局affine列，原4家3层60报告84整网不减。131/132已完整prepared；132固定真实重建F0并允许独立phase三维修正。133改用R1061自由末slab输入；旧R1058两exact端因正K符号不相容未跑。
 <!--run122-curved-dwell-true-metric-triples-short-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-short-gc-46287467262-1.json) 双README真pull afeffda278bda0444a0f0244ec97ce2b826f5fd2
 <!--run123-strong-end-expanded-affine-annuli-long-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-long-gc-46292713295-1.json) 双README真pull 848b0377f9629b4cb79fa62fc20d1c8c5933478d
 <!--run123-strong-end-expanded-affine-annuli-middle-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-middle-gc-46292713295-1.json) 双README真pull 3636f7578379991aca1f105a06107faaec9bc01d
