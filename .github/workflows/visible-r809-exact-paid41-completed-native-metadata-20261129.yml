@@ -1,0 +1,64 @@
+name: R809 complete paid41 original checkpoint with all 59511 native receipts
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/visible-r809-exact-paid41-completed-native-metadata-20261129.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  receive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 210
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/request-r809-paid34-full-material-resumption-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r809-paid34-original-checkpoint-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r809-complete-spatial-material-frame-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r809-paid27-original-checkpoint-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r809-full-material-frame-options-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r809-resume-paid27-original-full-operator-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/r809_complete_paid41_native_checkpoint.py
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py
+            /topics/visible-flex-new-mechanism/scripts/r760_completed_paid23_prefetch.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Validate the exact source bytes and complete historical request
+        run: |
+          echo '367e1f18d2bc0625468ae281fecf11bd1262ac01a90099da7ae8c6c965a29a98  topics/visible-flex-new-mechanism/computations/request-r809-paid34-full-material-resumption-20261129.json' | sha256sum -c -
+          echo 'a1f6941180892ab34342b038e8bd619e4a4e718551f9820af6082b241b22f6e8  topics/visible-flex-new-mechanism/computations/r809-paid34-original-checkpoint-20261129.json' | sha256sum -c -
+          echo 'e1d81295dd7d8bc6d2e916fee517df5af8039e832f73402c6c04f31e2cac8190  topics/visible-flex-new-mechanism/computations/request-r809-complete-spatial-material-frame-20261129.json' | sha256sum -c -
+          echo '7a656245ef06d043e7389deb58ddf5197f59da8642a73b95ce55931b61e0d726  topics/visible-flex-new-mechanism/computations/r809-paid27-original-checkpoint-20261129.json' | sha256sum -c -
+          echo '511ba4ad7687f28a1f441152a4edba2800147d759ffacb0235d795ee766cf33c  topics/visible-flex-new-mechanism/computations/r809-full-material-frame-options-20261129.json' | sha256sum -c -
+          echo 'e16751d2b9baab3d3416c76e142d80dfd85817b62ca7d5ed44be34613c798a2e  topics/visible-flex-new-mechanism/computations/request-r809-resume-paid27-original-full-operator-20261129.json' | sha256sum -c -
+          echo 'e2abc016d3e1c15801b95c865d2d4ef38be3824632b7d4325aaa12ad646a9bcd  topics/visible-flex-new-mechanism/scripts/r809_complete_paid41_native_checkpoint.py' | sha256sum -c -
+          echo 'f30e44f1a9bc5917dfb0afd8f9549e4152bb77c80fb34f11215270d5bef947a9  topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py' | sha256sum -c -
+          echo '6fcf6c8f2a10c5e7eb9fa608e8ecb36352182b81be88dfdc903e2eeff2237f96  topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py' | sha256sum -c -
+          echo '7693f9c57c7218f8a1ccc561345af85be1dedd175cf5eb26c271b7519917a2f2  topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py' | sha256sum -c -
+          echo '76d0f476c75480f24f55f858448416161150389cc5e6c881fa962764a804ef69  topics/visible-flex-new-mechanism/scripts/r760_completed_paid23_prefetch.py' | sha256sum -c -
+          python topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py bootstrap --receipt "$RUNNER_TEMP/r809-paid41-bootstrap.json"
+      - name: Read the complete original ZIP and every native receipt of the finished job
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/r809_complete_paid41_native_checkpoint.py --mode metadata --out "$RUNNER_TEMP/r809-complete-paid41-metadata"
+          cp "$RUNNER_TEMP/r809-paid41-bootstrap.json" "$RUNNER_TEMP/r809-complete-paid41-metadata/upload-bootstrap.json"
+      - name: Retain full original archive with the three literal paid ledgers and the actual unpaid frontier
+        uses: ./.github/actions/visible-original-upload
+        with:
+          name: visible-r809-paid41-complete-checkpoint-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/r809-complete-paid41-metadata/
+          include-hidden-files: true
+          compression-level: 0
+          retention-days: 30
+          if-no-files-found: error
