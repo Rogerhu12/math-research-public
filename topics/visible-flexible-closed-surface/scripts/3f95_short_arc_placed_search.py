@@ -231,6 +231,8 @@ def main():
     seed,box=choose(screen,caps,o.cut,o.half_turn)
     d=tuple(seed['design']);rotation=seed['registration_half_sector']
     ports=reg.registered(original,rotation)
+    # The end-window sites in the common grid use the selected physical L.
+    proj.D=d
     common=proj.common_grid(ports)
     x=np.zeros((proj.DYNAMIC[0][0]-1)*(3*proj.DYNAMIC[0][1]+2))
     proj.emit('real_placed_seed',screen_sha=arc.hashfile(o.screen),early_sha=screen['early_sha'],seed=seed,
