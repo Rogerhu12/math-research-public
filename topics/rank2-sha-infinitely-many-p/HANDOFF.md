@@ -13,7 +13,7 @@
 - 私库22:30:54 UTC，main 5cdf4f0ab65d0ad6a4c829386650c9323e531057。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。最新API亦未变，QUEUE正确。
 22:13 tmpfs又重置，重建 /dev/shm/rank2-public-worktree-20261129-2214 和 rank2-private-worktree-20261129-2214（各.git，根链接）；blob:none/单main/cone+sparse-index。私库高频更新超浅64共同历史；22:54补1024的fetch报invalid index-pack，随后执行器transport disconnected恢复超时，故本轮暂API备份；恢复立即检查两树/新部分克隆并实际pull，后续pull不再重复截短浅历史。未删除别人文件。根store保所有来源全文、SHA/config及rank2_api_publish_helper；checkpoints与git-recovery-checkpoints保源，v2helper可逐字归档log。
-API读取（非pull）：公开 e14ac0745647d1105afc938f608a2007c6bfb90a；私库 6445da338d7131c60659050b786879a1b6031fb7；2026-11-29 23:07:30 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 e774504765ff963fceeac5bc86604c87525a484c；私库 3de523c78f1704501c2e36cb317d90cdc859555c；2026-11-29 23:07:34 UTC；四README blob未变、QUEUE保持。
 
 ## R1080：原二阶和剩余严格类
 
@@ -61,3 +61,6 @@ v22软件PASS，生产run46267290603/job141360000052于19:15:07 timeout21000s，
 
 
 [固定good CM真端点关系与固定inactive非零](results/R1083-fixed-good-cm-endpoints-and-fixed-inactive-nonzero.md)：全GL₂ finite type无Steinberg邻点分量给(q+1)P_end=a_qP_mid；αmid=1/q、αend=a_q²/(q(q+1)²)。CH原§§2–3允许K=i、r=1，取固定η使inactive L(ν η²)非零；该高维CM扩展不冒充原椭圆B，原导数非零仍缺。
+
+
+[真faithful椭圆对数检测与整首导本原判据](results/R1083-faithful-log-test-and-integral-first-derivative.md)：选辅助ℓ全裂L而生成Q(µp^b)的Frob，使Φp^b不可约，单个有理点的faithful log检测真实点。原integral Kummer饱和，M0=kerN为O[ζp]自由，bq=0当且仅当X∈(s−1)M0；复/ℓlog非零不足以去除此整可除性。

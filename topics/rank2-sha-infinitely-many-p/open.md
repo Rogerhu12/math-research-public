@@ -203,3 +203,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1083：固定good CM真端点关系与固定inactive非零已证明**：全GL₂ finite type无Steinberg邻点分量给(q+1)P_end=a_qP_mid；αmid=1/q、αend=a_q²/(q(q+1)²)。CH原§§2–3允许K=i、r=1，取固定η使inactive L(ν η²)非零；该高维CM扩展不冒充原椭圆B，原导数非零仍缺。 [完整证明](results/R1083-fixed-good-cm-endpoints-and-fixed-inactive-nonzero.md)。
+
+
+**R1083：真faithful椭圆对数检测与整首导本原判据已证明**：选辅助ℓ全裂L而生成Q(µp^b)的Frob，使Φp^b不可约，单个有理点的faithful log检测真实点。原integral Kummer饱和，M0=kerN为O[ζp]自由，bq=0当且仅当X∈(s−1)M0；复/ℓlog非零不足以去除此整可除性。 [完整证明](results/R1083-faithful-log-test-and-integral-first-derivative.md)。
