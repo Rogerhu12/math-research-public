@@ -65,11 +65,13 @@ jobs:
         run: |
           topic=topics/visible-flexible-closed-surface
           mkdir "$RUNNER_TEMP/arc-legacy-source"
-          git archive f920c3fee5dde4d507789152d287bd520b89de10 "$topic/scripts" | tar -xC "$RUNNER_TEMP/arc-legacy-source"
+          git archive f920c3fee5dde4d507789152d287bd520b89de10 "$topic" | tar -xC "$RUNNER_TEMP/arc-legacy-source"
           S="$RUNNER_TEMP/arc-resume-frozen/$topic/scripts"
           python -m py_compile "$S/3f95_short_arc_resume_frozen.py" "$S/3f95_short_arc_frozen_spectral.py"
       - name: Reconstruct the identical certified complete fine donor
         run: node "$RUNNER_TEMP/arc-resume-frozen/topics/visible-flexible-closed-surface/scripts/3f95_short_arc_field.cjs" 6144 960 128 "$RUNNER_TEMP/arc-fine"
+      - name: Audit the actual complete donor identity and original target curvature seam
+        run: node "$RUNNER_TEMP/arc-resume-frozen/topics/visible-flexible-closed-surface/scripts/3f95_short_r349_germ_jump.cjs" "$RUNNER_TEMP/arc-fine/manifest.json"
       - name: Pay the original complete earlier receiving caps for this input
         run: python -u "$RUNNER_TEMP/arc-resume-frozen/topics/visible-flexible-closed-surface/scripts/3f95_short_r349_early_cuts.py" --work "$RUNNER_TEMP/nativecap" --out "$RUNNER_TEMP/early-cap.json"
       - name: Register both actual material orientations and native jets
