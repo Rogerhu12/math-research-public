@@ -446,3 +446,7 @@
 ## Run80：单静态cell与真实双lip完整闭torus
 
 [完整源参任务](../notes/2026-11-29-run80-one-static-cell-two-true-lips-and-whole-torus.md)：R844单个静态宽cell及真实背景同时求两余Gram，单位速和三分量端根保持两真空间lip/两周期闭体。14科学输入，三族原18stage，三同场三级17/33/65求值及三69相7网全保；有限采样插入充分式不冒连续误差界，条件宏观范围不满足时真实null。
+
+## R845：原g*全相真实四肩、宏观帽走廊与法球
+
+[完整24767B证明](R845-all-phase-prebent-four-shoulder-entry-with-a-true-macroscopic-cap-corridor.md)：原R809 g*与真实F*在全部0.. .9上接四完整肩/两帽成同一固定带界场，近入口真帽CK和六端控制有统一有限II；添真实长帽走廊后，同场握径≥1.28、整像held>1.26（整初D<6.067）、全E3距离>0，两侧表面法向球r=.1821对全部点成立。边界conormal未证且仍非闭面；遗漏整角肩与压缩.43区域继续。

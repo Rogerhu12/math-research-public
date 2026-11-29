@@ -101,18 +101,12 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 
 ## 7. 当前完整域方向与真实后缀
 
-§1–6原文保留。此前本节及全部早期欠项见[整理前完整open](https://github.com/Rogerhu12/math-research-public/blob/5945711f12f40e12029bcc1d887d88a2293f18f5/topics/visible-flex-larger-amplitude/open.md)；各完整证明/源参在[续索引](results/INDEX-after-R770.md)，真实run/全预算/终态/规则读在[HANDOFF](HANDOFF.md)。只继续未付部分。
+§1–6原文保留。此前本节与全部旧欠项见[整理前完整open](https://github.com/Rogerhu12/math-research-public/blob/7b64bca21228d058d8b7dba1fa1258072ca0df89/topics/visible-flex-larger-amplitude/open.md)；完整论文/源参在[续索引](results/INDEX-after-R770.md)，原run/预算/终态/已读规则在[HANDOFF](HANDOFF.md)。只继续未付结论。
 
-- **闭双核与真实连接带。** R834同一实际环带已付精确三Gram、全周期、整像held>.2164D、握>.24999D、含边界reach>.0348D和全E3非全等；.2323仅材料点。两rim本身非全等，刚帽不能闭。R840反射/竖移两完整C²闭torus付各自整像held>.2149D/>.2084D、握>.2242D/>.2173D及严格非全等；两lip全部三Gram/全reach仍欠。反射零词真初长<1.16而末弦>2.39迫Gram>3.24；77保两反射/一竖移独立11输入18stage/三冻结三级69/7，允许真实初静态词但随后同g/参冻结。
-- **闭面二型与逆向求解。** R839共同准确g的绝对trace/det费迫lip非零det，实际W1,1变差不由reach替代。R814/816/821/824/826/827/828厚核、Codazzi/rim、两ray、等温逆方程保；R817/823仅排指定有限精确场。势角不代世界角；76全15输入18stage/三冻结三级69/7一次选g，真Gauss/两端世界位/完整Gram同付。不同场的宏观和度量不能合并。
-- **四真实肩。** R829/830/831 plain宏观J四肩/真帽环带及R833原g*零至小t*环带保，不同域不拼同一解。R835排指定.43刚中央大相，R836材轴换向付中央和弦/球，R837端切长度排其具体近拉直场；均非一般不存在。[R838](results/R838-moving-soft-turn-full-material-length-and-real-spatial-boundary-equations.md)：原R809实际斜肩的.09/.91移动钟，以真实定长支付两半材质全长、三维端位和末竖切向；中央产品保持原g*，但零相非原F*且整角周期未闭。完整空间Darboux的kg、Gauss、端帧/两jet与四全肩继续，不把比较曲线代完整曲面。 全相穿零、全角period与完整厚度仍欠。
-- **原完整搜索。** 73两旧plain实返AttributeError0报告/原栈未刊，旧prebent续；g.m/g.n修复后新四族全重启，38输入60/60/13–49相不减。68/70各两g四族60/60，强Gauss/Codazzi/六jet/双period/真缝后Gram同付。R811双Gram/R812指定时间族保持，69/72准备未跑；59/62原18stage18transfer三末、63/64原零/后缀续，旧hash不补坐标。
-- **真实返回。** 71/74/75全末Gram/κ败；74三家和75前二各自身连续宏观成立，75第三只是下界不足。52/53取消仅16/18与8/11、child exit未知、原末未返；54全科学18/三71相7网自然0而外job在postcheckout取消；三者完整身份和解释保后退原非活raw。57四科学0/60件、原容量发布失败另记。更早终态/失存/活input职责见固定历史。
-
-- [R843](results/R843-simultaneous-transverse-arclength-and-parallel-length-invariants-on-a-closed-macro-torus.md)：实际竖移双核的两lip通过完整真弧长重参数给全闭面所有相位精确g_xx、真实双端/两jet；每条整角圈长和每条带面积守恒。整像held>.2039D、握>.2127D、四真rim non-C³排全E3。三维切向词用均匀正定3×3端积分恢复−.40ez且保g_xx；另两Gram及全reach仍欠，角重参数不同时免费保其余行；双Gram式明确引用R811。
-
-- [R842](results/R842-all-four-real-six-end-shoulders-on-the-macroscopic-prebent-annulus.md)：在J=[.45,.9]的原R809 g*，真实中央CK与四真实cap collar之间，完整定长切向球相对ample关系加四矩精确修复支付四全肩的位置/帧/两jet；真实负K角向双曲张开给同一个固定正角宽环带。原0接续、全角闭周及reach均未付；实际有限II必须另满足给出的m²双边界，不以高曲率存在性当厚解。
-
-- [R844](results/R844-one-travelling-cell-and-two-sided-true-metric-tolerance-on-the-closed-torus.md)：R843完整实际世界cell含两个独立P平移常量、固定marker及真开握；两lip只求单个静态cell与共同背景的另两Gram。全相真同g当且仅当两行静态残差为0；a²+ε|b−2fa|≤ε²w²精确等价相对谱界，静态ε给全时2ε/(1−ε)，真实全时τ反迫静态≤τ/(1−τ)。不做时间微分也成立。真3×3端矩阵λmin>.224、有限输入.003有唯一端根；尚无两行零点或reach证。
+- **闭双核的两余Gram。** R834真实环带已同时满足精确三Gram、周期与宏观/厚度，但rim自身非全等。R840两真非刚lip闭torus付宏观/全E3；反射零词初长<1.16对末弦>2.39迫Gram>3.24。R843竖移闭场已精确g_xx并保每圈长/带面积、held>.2039D/握>.2127D/全E3，R844把全时间真度量严格等价成两lip单静态cell余两行；静态ε→2ε/(1−ε)，全时τ→τ/(1−τ)。77原11输入18/三三级69/7与80原14输入18/三三级17/33/65及三69/7均全保。**单静态两行与同一闭场reach仍欠**；不同参数不混。
+- **全四肩及宏观带界场。** R829/830/831 plain宏观J、R833原g*小相开带各保；R835/837只排指定中央/端切场，R836换材轴仍欠肩。R838真实长度/端位/切向、R842宏观J真实四肩/全帧/两jet已付；R842积分因子已真实勘正，高κ存在性不付reach。[R845](results/R845-all-phase-prebent-four-shoulder-entry-with-a-true-macroscopic-cap-corridor.md)：原R809 g*与真实F*在全部0.. .9上接四完整肩/两帽成同一固定带界场，近入口真帽CK和六端控制有统一有限II；添真实长帽走廊后，同场握径≥1.28、整像held>1.26（整初D<6.067）、全E3距离>0，两侧表面法向球r=.1821对全部点成立。边界conormal未证且仍非闭面；遗漏整角肩与压缩.43区域继续。
+- **厚核完整逆向。** R814/816/821/824/826/827/828二型、Codazzi/rim、两ray世界位与等温g方程保。R839准确共g闭面det成本须保真实trace变差；reach不提供它。R817/823只排特定有限精确场。76真g0 Gram .034731/.037810/.035232与κ失败；各δE及开握真，held下界不足，不与74/75混。79全角覆盖/真三端恢复后仍须全Gauss/Codazzi、两真实世界位置/全reach。
+- **原完整全域计算。** 78真g*四族30输入60报告60全13图网/13–49相，四真帽CK/双SE3/六jet/角period并求。73旧plain异常/未刊栈与旧prebent分责，新修复四族38输入60/60全重建。68/70强Gauss/Codazzi/双period/真缝后Gram同求；59/62原18stage18transfer三末，63/64原零/后缀续。R811双Gram、R812特定时间族与69/72未跑原范围保持。
+- **终态与旧责任。** 71/74/75/76全末原Gram/κ败；74三家与75前二各自身连续宏观成立，其余仅下界不足。52/53原取消/缺末不补，54科学全0但外job postcheckout取消，完整身份保后退原非活raw；57四科学0与容量发布失败另记。更早失存、全原预算与活输入按固定历史，hash不补坐标。
 
 全部几何比例、一个固定g、全域1e−6与同输入空间/频率/时间精化须在同一个闭场上同时成立；未做到即接着真实欠项。 根§15保完整源参/run/整身份及必要结论，raw留runner。
