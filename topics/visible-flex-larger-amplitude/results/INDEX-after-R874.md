@@ -51,3 +51,5 @@
 - **Run63 原host终态**：[完整记录](../notes/2026-11-29-run63-original-continuation-host-terminal-and-return-scope.json)，46200722433/1 job141152068559于05:20:40Z cancelled；原PID2564退出码未知，科学step仍in_progress/null。仅新zero-paired八区间stage11完整20762B身份；12–15及paired/shift两完整末场未返回。末公开05:19:18Z，checkpoint metadata不含可恢复坐标；原完整源参/预算均保。
 
 - **Run64 原host终态**：[完整记录](../notes/2026-11-29-run64-original-continuation-host-terminal-and-return-scope.json)，46200361420/1 job141150940058于05:16:18Z cancelled；原PID3466退出未知，科学step仍in_progress/null。最先tube design3的完整stage也未返回，其后tube/released及两末全缺，仅summary/checkpoint/events三件整身份，不含可恢复场坐标。原Run44 released标量身份不补本次结果；全部源参/预算责任保留。
+
+- **Run62 原host终态**：[完整记录](../notes/2026-11-29-run62-original-continuation-host-terminal-and-return-scope.json)，46201508355/1 job141154525712于05:30:14Z cancelled；PID2540退出未知，原科学step仍in_progress/null。0–15的16stage与16独立transfer加summary，共33完整文件身份；16/17及其transfer和三末均未返回。transfer的整身份不提供未公开数值极值、坐标或mesh；完整原源参/预算/真规则读已保，不以其他run填缺。
