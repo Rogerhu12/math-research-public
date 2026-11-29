@@ -14,3 +14,9 @@
 - 根逐项核R1236原Cauchy递推与R1273同一Taylor截断，含Q系数展开、全部分母范围、八个递推值/差分、二项式平方权和22，以及Q₀=5、C₇=4、A₁=−5恢复c(S₀)=−3；未运行数学程序、未重跑有限窗。仅排拟议整分支恒零，保实际O4联合条件。
 - 上一条R1300安全快进4fd60414eb95ede2ab79650dfc7e1218e28ba642，唯一父a7072649e64291474cf239cca4fa69e69c027acf于2026-11-29T03:16:19Z核，两README/课题无差异，首次成功。环境恢复后重新filter=blob:none/sparse部分克隆，2026-11-29T03:19:11Z真实pull --rebase至a8661502f83fe3e3520312a74a6fa65942561327，立即对10b250895f1d37cce599baec8448ed43222963b4比两README差异为空；旧/tmp丢失，工作路径已恢复。R1280正确候选blob85105150fcc886d28635f9e8fa8a2053ed0f8ecf；完整H前态先归档。
 - 本push规则：本地真实pull至 6113bb778053b8006bb27685b8ae5ec27c52fe8c（2026-11-29T03:28:11Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1301 原Fermat整谱字典与相邻字符运输
+
+- 根从RU_n的最高/次项和最左边界核a_n,b_n，逐行锁108β尺度与高字符单Jordan纯幂；核W_t/D_t、L_t分部、Saalschütz全分母和d₁非零，Pn反射与q_N(0)=0时消去二阶分母。另核无穷Laurent原函数的字符/无积分常数、两个越界零系数、X_ell形式像落kerT与真实取商；逐块核U_L相似变换、105/8边界、Toeplitz逆及两个resolvent等价式。没有从大块幂零/邻块可逆推出指定短块非零，未运行数学程序。
+- 上一条R1280实际CLI推送b0eba0fa0aaa1e82fd01f5586218270b8b235ee9；此前真实pull 6113bb778053b8006bb27685b8ae5ec27c52fe8c于2026-11-29T03:28:11Z，两README差异为空，首次推送成功。R1301候选blobd982e1a80d978c57dcb4cc89fbbf6161a422dffe全文核通过；本次H/open完整前态归档后精简旧接口。
+- 本push规则：本地真实pull至 0640f45e8c982919e5c0988ad3e46dcaf5a6307c（2026-11-29T03:30:39Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

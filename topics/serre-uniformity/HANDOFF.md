@@ -6,13 +6,13 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：6113bb778053b8006bb27685b8ae5ec27c52fe8c**（2026-11-29T03:28:11Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：0640f45e8c982919e5c0988ad3e46dcaf5a6307c**（2026-11-29T03:30:39Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 远端额外规则比对：a7072649e64291474cf239cca4fa69e69c027acf（2026-11-29 03:16:19 UTC；两README差异为空，非CLI pull）。
 
 11-29约02:30Z执行环境unavailable期间，以已授权Git数据接口安全快进，未冒称pull；03:17Z恢复后新partial clone serre-live-20261129b，03:19:11Z已补真实pull。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-weighted-Cartier.md)、[最新open前态](open-archive-2026-11-29-before-weighted-denominators.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-full-Fermat-spectrum.md)、[最新open前态](open-archive-2026-11-29-before-full-Fermat-spectrum.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -26,7 +26,9 @@ R1234/36/41原双零恰T_N=T_m=0及长零平台；R1247/48/51全部carry/二级�
 
 R1278/84/86原同一P(V)与第二椭圆商保两jet全部相位/留数。Padé共同零仅界d≤⌊N/2⌋，未排d≥2；对角平方和及全非对角自相关仍共同待控。[R1289](results/R1289-original-Fourier-companion-low-pole-and-Cartier-square.md)在e=0给旁列极阶p−2和唯一deg C_A=N−1原函数，三个边值unit；K₄零恰第二指定极界原函数存在，未排存在。
 
-[R1294](results/R1294-original-two-Fourier-jets-on-one-Catalan-row.md)/[R1296](results/R1296-original-Racah-half-step-derivative-and-forcing-at-the-marked-zero.md)：原e与e0时K₄是同一Catalan行对g_r/H_r的真实读数；谱RG=λ_NG、(R−λ_N)H=F，F(s)=−(G(s+1/2)−G(s−1/2))/(24As)。真中格全值unit，指定e0⇒F(1/4)unit，仍须H(1/4)非零；不能由Gram/各槽/forcing单位替代。完整递推及尺度沿两文，继续实际半臂Green/同源intertwiner。
+[R1294](results/R1294-original-two-Fourier-jets-on-one-Catalan-row.md)/[R1296](results/R1296-original-Racah-half-step-derivative-and-forcing-at-the-marked-zero.md)：原两jet同Catalan行；RG=λ_NG、(R−λ_N)H=−(G(s+1/2)−G(s−1/2))/(24As)。真中格全unit，e0⇒F(1/4)unit；H(1/4)仍待，不以forcing或Gram替代。完整尺度沿文。
+
+[R1301](results/R1301-original-Fermat-full-spectrum-central-resonance-and-character-intertwiners.md)：原半步谱Gβ(1/4)恰单位倍q_N(108β)，首高共振为单位倍β^(2k)。真实D₀嵌入/无穷取商给相邻字符全谱运输，d₁明确Saalschütz单位；e0时K₄恰低前缀和，亦等价可逆邻块的一行扰动导数。完整端点/尺度保留，尚未排q_N(0)=q_N′(0)=0。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 
