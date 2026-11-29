@@ -293,3 +293,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1081 完整高层返回已证明**：整模型上紧类的 $\pi^k$ 迹为 $p^k$ 倍；真一层Miller式保全部 $\lambda$ 水平剩余，16个原中心及四个有限傅里叶相位精确返回原 $W\cup x$、$W_\delta\cup X_\delta$。这一化简不新增坏 Sha 约束，不能再将其当独立非零入口。 [完整证明](../results/R1081-cm7-compact-trace-and-complete-fourier-return.md)。
+
+
+**R1080 全旧类同位消去已证明**：用中心 $-I$ 在余循环核与系数一阶核上的相反作用，构造同一惰性 $q$，使整个固定 $H^1(G_{K,S},V)$ 在 $q$ 为零，同时 $F_q^2-1=pA$ 且 $A$ 可逆。随后任意原底类的唯一除 $p$ 提升仍被这个 $q$ 控制，故真实单位增广面保留本位 $b_q(\tau)=\varepsilon A^{-1}y$。 [完整证明](../results/R1080-one-inert-prime-kills-the-whole-old-cohomology.md)。
