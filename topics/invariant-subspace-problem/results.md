@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜已证明：四邻非零矩的活动星形与两不交边整个闭面为空。** [R150 两类活动支持原单位排除](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-nonzero-moment-active-star-and-matching-exclusion.md)：单活动邻行的真实Hi/Ci保mUi²/Ui³并付所有边与头；star叶mean显示返单位；matching先原第一矩付F、mean付h和y=−x，D0真实unit，三矩完整压为R1/R2/R3，显式k=2R3−4R2+48kR1²+(1−8k+48k²)R1返原单位。全厚度、半权和1±2f零面保，无数学执行。
+
 - **2026-11-29｜已证明：四邻非零矩完整十二图、碰撞三次与原 H 六系数覆盖。** [R150 degree4 全原矩模型](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-nonzero-moment-twelve-charts-collision-cubic-and-original-H-head-cover.md)：原方差及Q/TQ普通身份付12图，前三权Lagrange与首一z³双向；四邻判别式=unit·Ψ²保厚度，Ψ0三CRT碰撞及合权unit；真H(w)含全部原误差且六边系数显式生成1，保全部零边/半权、同m³四Ci、一般m≠0十五偏导及碰撞Δ²/Δ³完整最高式。未宣整图空或全物理长度3，无数学执行。
 
 - **2026-11-29｜已证明：三邻非零矩的相邻两缺边整个闭面为空。** [R150 原 Euler 与四权面普通排除](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-nonzero-moment-adjacent-two-missing-edge-faces-are-empty.md)：完整十五普通偏导给γ(b)γ(c)=0；半权图保真实厚度，经原D偏导和四mean付全部新单位，最终EC/d=5(2f−1)/12；单位权图原EB=85/12。对称四权面都为空，原乘积返1。活动图仅余K4或缺一边；两型、三邻m0及四邻未闭。

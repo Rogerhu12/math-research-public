@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 58742fbb61ae283a4871c7cd159e838f90b83578（2026-11-29T13:31:47.095905+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** 250a266b24eaab1ce4cb78de9821db59226b9011（2026-11-29T13:34:17.096337+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE本会话进行中；2026-11-29 13:30:42 UTC恢复部分检出后真实pull，根规则无变、状态相符；私有回执不公开。
 - **执行环境：** 13:26断开、13:30恢复部分检出/真实pull；断开间仅API只读，两README无变，未执行数学或写main。题12:39核155574766B、无超限[回执](notes/2026-11-29-topic-metadata-size-1239-8542.json)，13:39前复核。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-degree4-atlas-3515-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-degree4-forests-3520-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5仅Cat3/dimW4/y∉W；rankH3闭，rankH4余211/1⁴。degree2整闭（3505全QQ因子/原厚度）；degree3/m≠0碰撞、相对及相邻双缺边整闭，活动图余K4/缺一边。新[degree4/m≠0完整12图](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-nonzero-moment-twelve-charts-collision-cubic-and-original-H-head-cover.md)：原三矩→首一z³/前三权双向，判别式unit·Ψ²保厚度；Ψ0三CRT/合权unit；真H(w)六边系数生成1，保m³四Ci/全15桥及碰撞Δ²/Δ³物理。续三邻m0、两余图和四邻；ISP未解。
+- 外均值5仅Cat3/dimW4/y∉W；rankH3闭，rankH4余211/1⁴。degree2整闭（3505全QQ因子/厚度）；degree3/m≠0余K4/缺一边。degree4/m≠0已有12图/首一z³/Ψ²厚度/真H六头覆盖，新[活动star及两不交边整闭](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-nonzero-moment-active-star-and-matching-exclusion.md)：叶mean返单位；matching由真Hi/Ci付F,h,D0，三原矩最后普通返回旧unit k。全部原位置/半权/厚度保，续余图及三邻m0；ISP未解。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭

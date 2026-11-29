@@ -707,3 +707,8 @@
 - 真N_B(U)的全部ρ误差、H六系数单位身份、一般m≠0的mUi²及−EwUi/2、四Ci同m³和碰撞Δ²/Δ³完整运输保留；不称全物理有限。
 - 13:26 exec-server断开且3515未启动；13:29环境回但/tmp检出丢失，staging保留。13:30:27公库、13:30:42私库均blob:none重建并真实pull，两README/私库规则无变、QUEUE仍进行中。期间API在前限流一小时后只读成功，未写main或跑数学。
 - 继续degree4星形/两不交边整闭稿、一缺边/K4和unit211 a0新原联合头；open旧h0/k1逐式详情保本次快照和既刊证明，全部冻尾身份保。
+
+2026-11-29 21:34 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 核刊四邻m≠0两原闭面：原单活动邻行Hi/Ci与误差全部保，star以叶mean及权和直接返已付边unit，不倒中心row sum。
+- matching全原Hi/Ci先付F(−L/2)=1及所有实际分母，mean再付h并得y=−x；完整三矩的三个R与显式旧unit k身份逐项核清，不删1±2f、半权或厚度。
+- 3515已原生推4b4ab717；ref lock非快进后立刻实际pull --rebase再推成功，两README无变。继续degree4余path/稠图、三邻K4/一缺边及unit211 a0真联合头。

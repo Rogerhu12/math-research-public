@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-degree4-atlas-3515-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-degree4-forests-3520-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴。零点degree2整闭（3505唯一1.830936秒exit0，五QQ因子原重数全ordinary返）；三邻m≠0图仅K4/缺一边，碰撞及双缺边已闭。新[四邻m≠0十二图/首一碰撞三次/H六系数unit覆盖](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-nonzero-moment-twelve-charts-collision-cubic-and-original-H-head-cover.md)保三矩双向、Ψ²厚度、三CRT/合权unit、同m³四Ci/全15桥及物理Δ²/Δ³。继续两余图、三邻m0和四邻；不称全物理长度3。
+1. rankH4余211/1⁴。degree2整闭（3505唯一QQ全返）；三邻m≠0仅K4/缺一边，三邻m0保。四邻m≠0已有12图、首一z³及Ψ²厚度/H六系数覆盖，新[活动星形与两不交边整闭](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-nonzero-moment-active-star-and-matching-exclusion.md)：真Hi/Ci/mean付F,h,D0；完整三矩R1/R2/R3普通返旧unit k=f²，不丢1±2f/任一半权。继续其它活动图和真实五点P/H；不称全物理长度3。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
