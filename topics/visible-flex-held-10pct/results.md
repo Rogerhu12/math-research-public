@@ -307,3 +307,5 @@ R86 后续实际入口：[当前CLI修复与真实完整构造器](notes/2026-11
 - [R117：旧严格核到普通G核的整圆同材料三jet和入口运输](results/R117-uniform-material-jets-and-inlet-of-plain-gap-anchor.md)：真实48+48物理参数、三层连续区间；入口界不是全场BVP验收。
 
 - [R118：镜像闭图增柱后的整像最近点界](results/R118-equatorial-distance-after-reflected-column-insertion.md)：利用原reach将必要半柱从.1D降到.07D，并自动支付固定双帽直径。
+
+- [R119：同G较小最大曲率半径及两条24模新输入](results/R119-three-compact-normal-radius-gap-cores.md)：完整有理系数、真实全角整数证书与原正性门；只证明具体核心几何。

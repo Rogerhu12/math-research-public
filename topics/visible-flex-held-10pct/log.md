@@ -302,3 +302,12 @@ R7二重固定帽使极点在同半径球交中孤立，帽Hessian又排连续�
 第四项真实Actions run46273797779/job141380363059，head3c2e914094204d438cc383e35ca646a9aabf8b40：14:37:48 UTC官方step4/5成功，原G Python源码编译、两个实际专项--help（包含原fixed/readback动态代码）、完整物理重建已返回，现step6原全BVP运行。其余三项仍在科学步骤，未有新的内部接受回执。
 
 发布前API核读public df9bb1a07c0ddd1e4b0565f91cdadc80a1e39c0e，双规则blob未变；未替代真实pull。
+
+
+## 2026-11-29 14:54 UTC — R119三套完整核与q20真实尾失败
+
+[R119](results/R119-three-compact-normal-radius-gap-cores.md)记录A同G/M48、B G=.1422/M24、C G=.141/M24三套准确有理支撑输入；各项ρ上下界、h与平面半径平方均由V8 BigInt全角Bernstein细分真返回，原8192保守正性亦有严格余量。A的ρmax<4.872，改进R116实际单轴5.93819；B保D*=2.84与10%窗口且只24模。静态母核不替代径向主曲率，返回系数一变必须重验。附[原完整预测的轴半径步长](notes/2026-11-29-f9f458c8-numeric-gauge-axis-step.md)及可执行标量源，区分完整预测与原全场Frenet域。
+
+官方q20小回执在1cb882d644ec863a96441f15732628a3bcb0e24a成功推送：run46270725167于14:44:43 UTC科学failed，但固定M24完整场真实恢复，q=.20000109659082244、δ=.17150966322614214，fixed SHA8281b52b7fb6e6ee690a71421c0da92e4a575ffec6d5c96e0131bee32eac5252；全physical H首t=.0001 DN残差2.5061751991888343e−8，原1e−9门未过、tail_calls=1、accepted scales为空。两完整系数shard/原response/iteration已保3天artifact15314708756（5,776,199B）。必须续此真实状态，不能重建同一成功设计；新gzip字节差异未证明底层同R11具体Cartesian tensor。源码回执/rules读头见该小JSON。
+
+发布前API核读public 113a3f0594bc0a35c093815184fc7cb8b4ea0022，双README blob同前；没有以API补作pull。
