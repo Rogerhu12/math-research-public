@@ -63,7 +63,7 @@ def main():
                                                    "--reuse","--new-physical-input"))
         if a.darboux:
             stage("current-nonlinear-Darboux-closed-BVP",lambda:cmd("3f95_strong_smyth_darboux_closed_search",work,
-                                                               "--reuse","--new-physical-input"))
+                                                               "--reuse","--new-physical-input","--certify-finite-cap"))
     def sleeves():
         tangent=work/"actual-tangent.json";position=work/"actual-position.json"
         subprocess.run(["node",str(ROOT/"3f95_r327_tangent_enclosure.cjs"),"--nodes","16384",

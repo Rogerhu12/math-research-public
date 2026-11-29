@@ -189,12 +189,13 @@ def main():
     ap.add_argument("work",type=Path)
     ap.add_argument("--reuse",action="store_true")
     ap.add_argument("--new-physical-input",action="store_true")
+    ap.add_argument("--certify-finite-cap",action="store_true")
     args=ap.parse_args();args.work.mkdir(parents=True,exist_ok=True)
     b,ends,ph,tg,prior=JO.inputs(args.work,args.reuse,args.new_physical_input)
     S.operator=lambda z,i,j,k,d:z.jac(i,j,k,d)
     work=args.work/"darboux-closed";work.mkdir(exist_ok=True)
     coef=np.zeros((0,0));alpha=np.zeros(0);shift=0.
-    for n,m,k,p,q,steps in [(7,7,2,8,8,6),(10,9,3,10,9,8),(13,12,4,12,11,10)]:
+    for n,m,k,p,q,steps in [(7,7,2,8,8,12),(10,9,3,10,9,15),(13,12,4,12,11,18),(17,16,5,13,12,18)]:
         coef=S.newer(coef,n,m)
         alpha=np.pad(alpha,(0,k-len(alpha)))
         bank=Provider(work,p,q,96,192,24)
@@ -212,8 +213,12 @@ def main():
         path=work/f"retracted-{n}-{m}-{k}.npz"
         np.savez(path,x=coef,alpha=alpha,shift=shift,parent=ends.parent_sha,target=tg.sha,cap=final["fileSHA"])
         print(json.dumps(dict(stage="true-cap-common",n=n,m=m,k=k,scalar=[p,q],state=ph.digest(path),
-                              target=tg.sha,prior=ends.parent_sha,cap=final["fileSHA"],amplitudes=alpha.tolist(),
+                              target=tg.sha,prior=ends.parent_sha,capPhysicalSHA=final["fileSHA"],amplitudes=alpha.tolist(),
                               shift=shift,accepted=len(hist),scalarPeak=final["scalarPeak"],**out)),flush=True)
+    if args.certify_finite_cap:
+        script=ROOT/"3f95_strong_smyth_finite_seam.py"
+        import sys
+        subprocess.run([sys.executable,str(script),str(args.work),str(path),"--scalar",str(p),str(q)],check=True)
 
 
 if __name__=="__main__":main()
