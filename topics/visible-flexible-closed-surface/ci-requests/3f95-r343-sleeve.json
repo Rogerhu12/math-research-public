@@ -31,5 +31,8 @@
     }
   ],
   "outputs": "Runner temporary files only. Short scalar results, source and receipt SHA-256 in the run log. No data or Actions artifacts are uploaded.",
-  "standaloneClosedReachClaim": false
+  "standaloneClosedReachClaim": false,
+  "backend_probe_revision": 2,
+  "previous_run": 46270293321,
+  "reason": "First replay failed the original physical PVA identity. Probe only the recorded host versions with supported default and Haswell dispatch; run the original two consumers only after a real exact match."
 }
