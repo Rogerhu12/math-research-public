@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜整个原 h=0,k=1 值碰撞闭面含厚度排空。** [完整证明](results/R150-appendix-unit211-entire-h-zero-k-one-original-value-collision-exclusion.md)不借特殊位置或A1/t单位，以真N0/P1、mean及同点NB/PB付平方幂零和显式普通单位，再提升w²。对称面同闭，h0/kunit分支新增k−1、2λ−1、w、k−2λ原逆，a0仍保。
+
 - **2026-11-29｜两邻剩余图的两条真九次曲线无共分量。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-two-original-nine-degree-curves-and-972-Gram-core-envelope.md)以保头专门化、全部模11带余链及垂线排除证明QQ二元互素；全重数参数包络≤81、归一Gram核心≤972。定义未展开的12阶伴随原投影及deg≤72，保持全部旧单位像和原物理条件，未执行数学。
 
 - **2026-11-29｜simple-B 分歧图的原曲率、交叉配对单位及二重值层。** [完整证明](results/R150-appendix-unit211-special-simple-activity-cusp-original-A1-t-units-and-double-value-layer.md)以同一点两jet常数和完整QQ互素来源支付A1/t，含全部曲率重复因子与∞。h0/k1保持w²0，N(V)给完整一阶修正；不等同旧A分歧，不排整个simple-B图。

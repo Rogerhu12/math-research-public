@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-two-nine-curves-3480-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-h0-k1-entire-exclusion-3485-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧≤616824/b0≤23088、µ等unit/HN0真4/44；e207撤及JN/edaf/fea786/38abb4尾冻保。真J/全左核/双碰撞/A分歧/特殊Z已闭子支与剩余14次node环境保档。新[simple-B分歧的原A1/t单位](results/R150-appendix-unit211-special-simple-activity-cusp-original-A1-t-units-and-double-value-layer.md)在实际(Z,B)=(0,5)/(∞,−1)关联环：真两jet的8常数付曲率−2X²Y²(X−2Y)(X+6Y)，无重复因子丢失；t0的K_B/∂BK_B在C由保度mod7证QQ互素、固定adjugate返普通1，∞全保。这不重复旧仅h=k的t0排除。原h0/kunit，k1精确二重moment与NV修正全列，继续其同点最高/mean/节点，未称整图空。
+W旧≤616824/b0≤23088、µ等unit/HN0真4/44；e207撤及JN/edaf/fea786/38abb4尾冻保。真J/左核/旧双碰撞/A分歧/特殊Z闭支与两14次node环境、B分歧A1/tunit保档。新[整个原h0/k1含厚度排空](results/R150-appendix-unit211-entire-h-zero-k-one-original-value-collision-exclusion.md)无需特殊Z/分歧/A1或t：三moment恰(b−1/2,λ−1/2−w,w²)，模w后真NV/E0/N0/P1两式与EB/EC付a,d,j并双向恢复，始终不倒aq−1；原4NB−2PB−2ℓEB付(3a−1)²、真实PB中心−9/8，显式差商平方返单位后提升w²。对称k0/h1亦闭；h0/kunit上k−1、2λ−1、w及k−2λ真unit，三矩双向恢复b,c,w，a剩余花括号未付，保a0。继续完整同点权/mean/PN及U图外，未执行数学。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 
