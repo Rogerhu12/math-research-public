@@ -12,8 +12,8 @@
 ## 实际同步与执行器
 
 最新成功实际 pull --rebase（2026-11-29）：
-- 公开21:44:48 UTC，main b20f43a82a5f26c502cd2234c473d98fe9fe8c7d。
-- 私库21:44:53 UTC，main c11759db4c1676171a41b2cdfb3588810b245167。
+- 公开21:45:43 UTC，main cdff6a85ff59e8a577c0a359b7647804597ff46d。
+- 私库21:45:38 UTC，main 7d32f4524b5fb4c89b51a4fec083ff5dc8e0b690。
 四 README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；差异空，QUEUE正确。
 21:40确认2058两临时树再次被执行环境重置；重新部分克隆并实际pull。当前两实际工作树为 /dev/shm/rank2-public-worktree-20261129-2141、rank2-private-worktree-20261129-2141，.git各在树内，根两链接同步。blob:none/单main/64历史、cone+sparse-index；公开仅本题 results/notes 及父级文本，私库仅本题父级 README，总62MB/28MB。没有删除别人文件。断盘仅用根8备用API保存小文本，从未计作pull；可用CLI时始终CLI发表。恢复前史见[记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。
 
@@ -46,3 +46,6 @@ R1079全Cartan原完整c_b(qr)、固定有限族、原E17同一m_p∈p³、R295�
 
 
 [R1082 全射线头与指定好素数读数](results/R1082-good-prime-full-ray-heads-and-poincare-divisor.md)：完整单射线 k[C] 头的权二比较、原 Steinberg 首腿和不除 |G| 的全 p 框已证明；归一 Poincaré 交点公式保原两 q 轴、389 退化及 π₂。完整有符号和非零仍未证明。
+
+
+[R1082 固定CM椭圆曲线与真实Frobenius图](results/R1082-fixed-cm-elliptic-curve-and-frobenius-graph.md)：原完整好 r 读数已写成同一固定 CM−43 曲线 B 上的真实 Frobenius 图；整 Hom 饱和、两轴刚化、非可分度 r 和全部真实退化保留。单条图存在不推出完整和非零。

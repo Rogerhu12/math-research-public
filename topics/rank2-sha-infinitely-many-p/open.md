@@ -119,3 +119,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082 全射线头与指定好素数读数已证明**：完整单射线 k[C] 头的权二比较、原 Steinberg 首腿和不除 |G| 的全 p 框已证明；归一 Poincaré 交点公式保原两 q 轴、389 退化及 π₂。完整有符号和非零仍未证明。 [完整证明](results/R1082-good-prime-full-ray-heads-and-poincare-divisor.md)。
+
+
+**R1082 固定CM椭圆曲线与真实Frobenius图已证明**：原完整好 r 读数已写成同一固定 CM−43 曲线 B 上的真实 Frobenius 图；整 Hom 饱和、两轴刚化、非可分度 r 和全部真实退化保留。单条图存在不推出完整和非零。 [完整证明](results/R1082-fixed-cm-elliptic-curve-and-frobenius-graph.md)。
