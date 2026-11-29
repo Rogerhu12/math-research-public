@@ -76,3 +76,6 @@
 
 
 - completed strong run46315510425/job141511376674: 22:03:03 UTC literal public pull 538656bd32fba4a3f14f1bb1b5b710c51cff5bf5, root 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, topic e2318baaa5a03c730200c26500ea2ddea7de7615; 22:03:42 UTC literal private pull 53521aa0396e92a5ec26e5b17555044c729752d3, root 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a. Root read the completed scientific job log; all three rules unchanged.
+
+- run46320799512/job141528232458: literal public pull 2026-11-29 23:00:01 UTC a75cdcdf620a28ba3fbece84fe2eccf28aa579a7; private 23:00:51 UTC a0642a5bd79d1ab9dc4a1515025ae51de1c07cb1; public root/topic and private root were the same three recorded baseline blobs. Scientific identity replay later failed; no new canonical continuation was claimed.
+- run46322479324/job141533572467: literal public pull 23:17:30 UTC 3636f7578379991aca1f105a06107faaec9bc01d, root 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, topic e2318baaa5a03c730200c26500ea2ddea7de7615; literal private pull 23:17:55 UTC 82a207b436b93a74e919509361b0297563bd9b1c, root 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a. Both git diff commands succeeded with no changes. Only the later rg queue lookup failed (missing command); root read QUEUE at that exact private commit and confirmed the session claim. Workflow matcher corrected in 0eaf8cc1 without rerunning science.
