@@ -113,7 +113,7 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 - [R827](results/R827-clamped-rank-one-Codazzi-rigidity-and-finite-tilt-determinant-cost.md)证明两全rim归零的rank-one Codazzi张量为零，并以真实trace变差量化非零odd tilt的even det费用；仅reach不控制该导数。R817有限高度的open-collar特例已有Hu附录A.1，引用已补，不能把其even局部逆直接移作当前厚j2/j3宏观逆。
 - [R828](results/R828-conformal-inverse-design-and-nonlinear-all-mode-rim-corrector.md)正向一次设计单g并冻结：等温mean IVP、全部无穷rim由一个真实标量自洽+二维系统修齐；两ray角/径向终态/正余长也有局部真修正。适用性按实际非小core出口误差及剩余窗口，不把核心缩小或省略非零Gauss、两位置/全reach。76从该全系统继续真实有限解。
 - [R829](results/R829-uniform-spatial-opening-through-both-entire-negative-cap-shoulders.md)紧支腰时钟与严格双曲有限传播将两真负帽肩完整径向贯通，接整lip、同一负帽竖片及两中央全宽开带；原两g所有相位共用正但未定量角宽，同g/C²/片内.1821法球已付。不是整角圈/正帽或跨其他图reach；73原多项式钟不被悄然替换。
-- **原后缀与持续义务。** 43/44等取消且旧坐标失存，63/64新零/后缀各保原全预算，不能把旧同hash当点已恢复。57科学已完成而旧发布原完整末返回未见，不重跑科学或编唯一阻因；其余原活动任务自然继续，不以子问题或局部返回收尾。
+- **原后缀与持续义务。** 43/44等取消且旧坐标失存，63/64新零/后缀各保原全预算，不能把旧同hash当点已恢复。57原四科学全0/60件已完整解释，实际旧发布501次超题容量后journal超100KB退出1；38源/60件全身份保、raw未入库，不重跑；其余原活动任务自然继续，不以子问题或局部返回收尾。
 
 全部几何比例、一个固定g、全域1e−6与同输入空间/频率/时间精化须在同一个闭场上同时成立；未做到即接着真实欠项。根§15保全部源参/run/整身份及必要结论，不以保存raw代替解题。
 
