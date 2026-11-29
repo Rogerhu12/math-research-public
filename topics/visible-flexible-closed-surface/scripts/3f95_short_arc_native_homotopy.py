@@ -83,6 +83,20 @@ class Ports:
         old=self.goal.right(self.family.begin,l,h,u)
         return old+self.sigma*(self.goal.left(u)-old)
 
+    def native_bubble_xssu(self,t,u):
+        """Exact additional X_ssu of the native segment at the final homotopy state."""
+        if self.sigma!=1.:raise ValueError("Only the completed physical inlet uses the frozen metric oracle")
+        end,scale,height,L=self.family.d
+        tau=self.family.begin+(end-self.family.begin)*np.asarray(t)
+        native=[]
+        for zz in tau:
+            z=copy.copy(self.family.raw);z.s0=float(zz)
+            native.append(z.native_entrance(u)[2,1])
+        M=design.base.upper.polynomials(t,2)*np.tile(L**np.arange(3),2)/L**2
+        edge=np.concatenate((self.goal.right(self.family.begin,scale,height,u)[:,1],
+                             self.goal.right(end,scale,height,u)[:,1]),axis=0)
+        return np.asarray(native)-np.einsum("tk,kuc->tuc",M,edge,optimize=True)
+
     def left_field(self,t,u,L):
         if L!=self.family.d[3]:raise ValueError("Different physical native segment length")
         start,change=self.family.slices(t,u)
@@ -177,7 +191,8 @@ def main():
     g=design.target_frozen(ports,d,common[0],*frozen)
     saved=design.save_field(o.out,"native-continuation-fixed",x=x,space=sp,physical=d,incoming=cut,rotation=phase,
        donor=goal.payload_sha,target_sha=target,t=common[0],g=g,representation=DEFINITION,
-       native_start=fam.begin,source_sha=arc.hashfile(Path(__file__)),cap_certificate=arc.hashfile(o.cap_box),
+       native_start=fam.begin,source_sha=arc.hashfile(Path(__file__)),
+       incoming_source=arc.hashfile(HERE/"3f95_short_arc_incoming_cut.py"),cap_certificate=arc.hashfile(o.cap_box),
        receiver_endpoint_sha=arc.hashfile(o.endpoint_cache) if o.endpoint_cache else "",
        receiver_endpoint_report_sha=arc.hashfile(o.endpoint_report) if o.endpoint_report else "")
     proj.emit("native_continuation_real_freeze",target=target,packet=saved["sha"],physical=d,incoming=cut,
