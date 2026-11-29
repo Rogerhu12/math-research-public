@@ -310,3 +310,7 @@
 ## Run73首发：完整真实四肩腰与多轴双肩闭球
 
 [完整任务说明](../notes/2026-11-29-run73-true-four-shoulder-waist-and-full-multiaxis-spheres.md)与81888B/d9a4交付表保38科学输入、四原进程、三层60报告/60整OBJ、13/25/49相全预算。第三版真四肩curve/六jet进入原GN及native/doubled全场；两内外球/表面切球/全材料弦弧均给最坏真labels，.1821与更强.1971分别收费。原b354与3af两套全身份保且均未执行；原两g与固定宏观帽运动不改，所有真实终结论另按本次run。
+
+## R827：全clamped rank-one Codazzi刚性与有限奇倾角det费用
+
+[完整9099B证明](R827-clamped-rank-one-Codazzi-rigidity-and-finite-tilt-determinant-cost.md)在正单调半径环带，以真实测地线有限出口/Jacobi处理所有零集和共轭，再给div(cof B)与全局凸函数的弱证明。真正非零奇核det不恒零；定量式保实际trace变差，不能由reach假造导数界。R817同时补胡博扬原稿附录A.1的open-collar有限谱先前结果归属，当前厚混合材料仍须自己的有限非线性逆。

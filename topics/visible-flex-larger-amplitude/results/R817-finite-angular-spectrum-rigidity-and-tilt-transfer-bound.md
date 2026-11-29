@@ -1,5 +1,7 @@
 # R817. A complete angular-spectrum obstruction and a quantitative first-harmonic requirement for a tilted inner cap
 
+**Attribution and scope (2026-11-29).** Hu, [*Smooth isometric bending of a closed sphere*](https://hexagonmath.org/pdf/2611.00534v1), Proposition A.1, pp. 108–110, already proves radiality for a finite squared-height spectrum with an open radial subannulus. That includes the open-collar finite-height case here. The present one-end two-trace argument, quantitative transfer estimate and specified warped-sector extension retain their stated hypotheses. Hu's Proposition 4.2 and Theorem 10.3 concern his even construction; they do not supply the required inverse for this prescribed thick mixed j=2,3 material or a macroscopic angle.
+
 Take the annulus \(a\le r\le b\), \(0\le\phi\le2\pi\), with \(a>0\), and fix one \(C^1\) radial metric
 \[
 g=E(r)\,dr^2+r^2\,d\phi^2,\qquad 0<E_-\le E\le E_+.
