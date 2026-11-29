@@ -159,3 +159,7 @@
 ## R896 — 真实物理面积校准与两端固定的生成映射
 
 [完整证明](R896-global-weighted-area-calibration-and-a-two-rim-generating-map.md)11724B/Git125c03433fbb3a1acc30814a327078ee64086170。实际F_t+sΣχe_t面积为凸强制函数，固定目标超过所有原相位面积给唯一正坡根；同样改F0，新的g/D必须重付。两列/角CDF与显式生成函数同时固定两开放collar，Jac严格正；连续正密度的光滑代理给κ±²实际面积误差。真面积保持仍留剪切，完整λ±=r exp(±h)另测，未声称全g或法厚已完成。
+
+## R900 — 在真实全环面滚动与只用物理两jet的响应
+
+[完整证明](R900-rolling-the-actual-torus-curvature-measure-and-its-physical-shape-derivative.md)19637B/Git3967a2693a341e76c6f05f9f682b442108a69a6c。Y_x=P∂x、∇xP=0付径向Gram；A_x=bJP∂x、b_x=−Q，其中Q为实际Y拉回的两实体曲率测度差。两原函数界直接计实际初种子与源协变加速度，既不借另一材料图也不借∇K。共享F0和Ft真实两jet给δQ=dη及所有marked返回；C²,1极限付低正则，实际C²修图另付全Gram误差。两rim/open握/双period/degree/全像与全时法厚仍实付。primary Chitour–Kokkonen §5.2 Prop5.9/Def5.10已逐处核。
