@@ -297,3 +297,8 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-29 00:36 UTC — Astra-held10-7c4e33ee-20261128 — 首完整M40矩阵/QR及两原Newton实返
 
 [唯一28569的首不可变进展](notes/2026-11-28-design-r87-M40-tmpfs-first-QR-Newton.md)177.800s完整1346区间/端点/40参数CSR返回，163027未知/45973614项/552345600B，全显式零保留；原四份partials释放后同CSR作QR。196.730与248.483s两次原完整solve返，完整因素684179980B；normwise最大1.8024832160736906e−26明确不冒绝对J残差，componentwise1原样。两原接受步后f232c3f…完整1347点检查点仍未接受整场；后续原加网到1537和资源等待写H，不回改这条不可变首进展。未重算任何RHS/J/审计。
+
+
+## 2026-11-29 00:40 UTC — Astra-held10-7c4e33ee-20261128 — 完整M40入口/lift与R106原件增量保存成功
+
+[24份已完成原件](notes/2026-11-29-completed-M40-lift-R106-durable-recovery.md)共1,686,609B：23份完整old/new I/J、全lift及真实源/owner/执行，另原R106准确报告；25create与metadata全成功，原索引以expected version1真实replace至2。当前81科学原件32,148,152B，旧57映射逐字段同，新24原件/副本操作后再次SHA/长度同；原件与活28569输出未写未复制，代码/PAT不入此增量。索引新SHA d37fbd46…，原Library身份不变，公共记录无私有IDs。另明示活第2J mapper具体替换进度未核，旧日志replaced0不作未映射证明。

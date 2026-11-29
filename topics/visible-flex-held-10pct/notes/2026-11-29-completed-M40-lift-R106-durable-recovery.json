@@ -1,0 +1,43 @@
+{
+  "kind": "completed_M40_full_initial_and_R106_exact_originals_durable_increment",
+  "actual_completed_utc": "2026-11-29T00:29:32.500636+00:00",
+  "actual_create_helper_exit_code": 0,
+  "actual_index_helper_exit_code": 0,
+  "ordered_create_count": 25,
+  "ordered_create_success_count": 25,
+  "all_create_copy_metadata_applied": true,
+  "original_scientific_file_count": 24,
+  "original_scientific_bytes": 1686609,
+  "old_recovery_mapping_count": 57,
+  "old_recovery_mappings_unchanged": true,
+  "new_recovery_mapping_count": 81,
+  "new_original_scientific_total_bytes": 32148152,
+  "index_version_before": 1,
+  "index_version_after": 2,
+  "guarded_replacement_succeeded": true,
+  "index_metadata_applied": true,
+  "original_scientific_files_never_written": true,
+  "all_24_originals_and_copies_reverified_after_upload": true,
+  "live_M40_BVP_outputs_excluded": true,
+  "no_BVP_Jacobian_core_or_kernel_recomputed": true,
+  "manifest": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-root-preparation/library-M40-lift-R106-20261129/visible-flex-held-10pct-completed-M40-lift-R106-recovery-manifest-20261129.json",
+    "sha256": "4db6470d3b97b44b5c646306ab49205c77287e6086e8c4f95c2b38a5edc1980a",
+    "bytes": 20210
+  },
+  "index": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/library-index-current/visible-flex-held-10pct-R87-library-recovery-index-20261128.json",
+    "sha256": "d37fbd4692b87a59519b1d81ae9c6e1e2004378103dde0165d04a027e52228da",
+    "bytes": 95122
+  },
+  "previous_index_sha256": "1b29a416828a005c3a59fee5bb168832308d92d33727c3102f4107c5c2241993",
+  "private_ordered_upload_receipt": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-root-preparation/library-M40-lift-R106-20261129/upload-result.json",
+    "sha256": "59ead61c351a850f30ff90e747c0d2a908c319c3afcead89890f7ef04ab08f8e"
+  },
+  "private_guarded_index_receipt": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-root-preparation/library-M40-lift-R106-20261129/index-replace-result.json",
+    "sha256": "e02317ea1a090b35d232850cc061b9860dd11fc6ba83fc9c9d074835c1157d99"
+  },
+  "public_metadata_contains_no_private_file_ids": true
+}

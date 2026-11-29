@@ -4,7 +4,7 @@
 
 ## 1. 授权、规则与实际拉取
 
-- 最近实际pull后双README已读锚 `f5e61c7cbc044f6e45ae5db120f839a993ed0eb4`（2026-11-29 00:36 UTC）。
+- 最近实际pull后双README已读锚 `82a6f5b3254345bcd775f8c88566f4757c0fd294`（2026-11-29 00:41 UTC）。
 - 私库00:11:46真pull已读 `e0f3178d4e937aafc7d206abd437b733acf607f0`，全部28次pull双README空diff；QUEUE更新本会话/2026-11-29进行中已push `e206633fa2411cbf93c87c35abe7e6f95d762540`。最迟01:11 UTC再pull。
 - 每条结论push前pull/rebase核双README；变化只读diff立即执行并记锚。两库至少每小时pull；NFF立即rebase/push至成功、不force。PAT只CLI。H<10KB、单MD<100KB、课题<200MB；§15所有科学/证书数组不进Git/Release；§12不另设审批或重复门；§16新agent显式gpt-6.2-astra/ultra/forknone。API403后不换端点规避，正常CLI Git。
 - 完成须同一完整g/参数/t域的连通闭C²嵌入连续族：H有内点且径≥.2D、整像held≥.1D不对齐、全E3 δE>0、全时reach≥.03D、全域全时metric≤1e−6；空间/频率/时间精化到机器或求解容差，多个t小网格与严格存在差距说明，然后提高比例。有限pair/λ<1/条件预算不冒完成。
@@ -21,7 +21,7 @@
 
 **[M40完整初猜/原六jet已真返](notes/2026-11-28-design-r87-M40-staged-complete-lift-actual.md)**：[两原initial阶段](notes/2026-11-28-design-r87-complete-initial-stages-actual.md)与完整transfer均真join0；原102径向×3872角六jet最大5.551392671943392e−15、rho差0。原1347节点/全121状态/40参数/physical PPoly/补偿系数1不变。initial SHA d63168e59b7a5230d61c626e2f9a0adadc02193ec598491ec1fba5fd77be81d5，transfer054546e2…；out `held10-design-work/R87-strict-lambda256-M40-staged-complete-lift-20261128/complete-transfer`，仍未接受初猜。
 
-**[唯一严格M40主进程](notes/2026-11-28-design-r87-M40-tmpfs-complete-J-actual-start.md)TTY28569**：00:20:30.373505原owner_v4真起，71绑定，out `/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40`。[首完整CSR/QR与两Newton](notes/2026-11-28-design-r87-M40-tmpfs-first-QR-Newton.md)已返163027未知/45973614原项，normwise1.80248e−26不是绝对残差，componentwise1原样。随后第3步与1347首mesh RMS2.21e−6/BC1.37e−13按原规则加190点；最新preJ #2为1537点f9531b87…，时间晚于旧1347点Newton checkpoint。00:34:42第2J已到完整factor分配后trim门，MemAvail2.366GB<当前所需3669811124B；盘过，partials0、完整CSR630231040B/factor800149504B。继续原门等待，无新整场接受/数学失败；不hotpatch/并跑。
+**[唯一严格M40主进程](notes/2026-11-28-design-r87-M40-tmpfs-complete-J-actual-start.md)TTY28569**：00:20:30.373505原owner_v4真起，71绑定，out `/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40`。[首完整CSR/QR与两Newton](notes/2026-11-28-design-r87-M40-tmpfs-first-QR-Newton.md)已返163027未知/45973614原项，normwise1.80248e−26不是绝对残差，componentwise1原样。随后第3步与1347首mesh RMS2.21e−6/BC1.37e−13按原规则加190点；最新preJ #2为1537点f9531b87…，时间晚于旧1347点Newton checkpoint。00:34:42第2J已到完整factor分配后trim门，MemAvail2.366GB<当前所需3669811124B；盘过，partials0、完整CSR630231040B/factor800149504B。继续原门等待，确切mapper字段替换进度未确认，不能从上一条replaced=0日志推未开始。无新整场接受/数学失败；不hotpatch/并跑。
 
 23:26环境断开、23:35:40真实恢复，原文件保全。旧39379自身真终态未知、observer原目录未出现；23:40:48原nonce撤销请求52727695…已封未来科学spawn，新两阶段后已完成全lift。原shared-b未知终态及所有失败原记录保全，详上一H。
 
@@ -33,13 +33,13 @@
 
 [独立tmpfs联合门](notes/2026-11-29-tail-complete-prefix-tmpfs-joint-budget.md)保原ef490/b231/898f/14c/3fa全数学和8 codeidentity。n121/m1347/k40原P+E2055150212B，完整backing B1288261632B、动态W147849216B，新增J8MiB；RAM另全额加B+W+J，st_blocks只抵已实际占盘，DONTNEED无RAM信用。每mesh/分配前后/QR/原trim返回后重核；memory观察不阻塞原trim。11729 source-only真0/1.830s、3compile/2CLI/6global+3method恢复，无场/J；root与analytic已全文核，无额外批准门。
 
-已发布typed完整COO小64维对照原CSC/全correction/4列tangent同；native memory独立sidecar保原staged manifest，原worker/cache两可逆转换与完整request/terminal/linear receipts；未运行新生产native。第4memory provider已准备但其冻结8011 source_files observer路径缺口刚实发现；[具体失败与v1恢复缺陷](notes/2026-11-28-tail-integral64-original-inventory-and-loader-failures.md)保28182真exit1、56084有限source-only0，后者不冒实际nested内层通过。[第5独立v2](notes/2026-11-28-tail-integral64-memory-dn-v2-preparation.md)已修完整私有loader退休与正确observer路径，source-only真1.312s/67096KiB，4compile/3help过且积分0；顶层工具退出码未见不补造。旧原源不贴新身份；后继实际选第5，全部λ1/full-H/8outer门原样。
+[完整native memory来源](notes/2026-11-28-tail-complete-native-memory-source-preparation.md)保原staged manifest/全部状态、H、fresh J和audit，typedCOO等价已付，尚无新生产native。后继用[第5独立DN v2](notes/2026-11-28-tail-integral64-memory-dn-v2-preparation.md)：直接原8011、eef先c56后、原inner结束才退休私有loader，native4/chord3/8outer与真实mean全保。旧4号observer清单缺口和v1嵌套恢复失败均保历史，不贴旧身份。
 
-[root own显式接线](notes/2026-11-29-fixed-actual-integral-native-memory-preparation.md)：`--native-memory-manifest`及第4/5来源注册、eef先c56后、先停monitor/真close0再全request读回已接。真实新source-only2.307s/22个模型函数AST同、完整旧科学正文同、13compile/3help及真实零积分hook准备过；无own场。七下游只同步SHA、完整AST无其他改变。新准备已独立登记，仍待真实λ1完整DN输入。
+[own显式接线](notes/2026-11-29-fixed-actual-integral-native-memory-preparation.md)已推：第4/5来源、显式native-memory sidecar、eef/c56逆序恢复、停monitor/真worker close0后全回执读回。22模型函数与原全部科学正文同，六源及7下游pin准备已付；没有own场，必须等真λ1完整DN。
 
 同场实际顺序：真λ1设计→native4/chord3/8outer完整DN→同g own1→own2→全11图/完整metric/活动矩/embedding/reach→空间谱时间精化4/8/16/32→多个t小网格。每场各自真实mean/全模/零模/真β/同物理θ，canonical帽r=a/2。旧anchor-left分支不拿新kind冒用，原prefix/cut有限比较及whole time/spatial Hessian接口见上一H完整链接。
 
-已真实耐久保存原51项30,413,891B及manifest/index；[新补M40六项](notes/2026-11-28-tail-M40-port-durable-recovery-increment.md)47,652B，七create及一次带版本replace真成功，私有同索引version1现57原件30,461,543B，原51映射同。原件未改，源码/PAT/科学数组不进Git；完整索引名visible-flex-held-10pct-R87-library-recovery-index-20261128.json，新SHA1b29a416…；精确ID只私有索引，不公开。
+[原件恢复索引已增至81项](notes/2026-11-29-completed-M40-lift-R106-durable-recovery.md)，32,148,152B；旧57映射逐字段同，新23份完整M40入口/lift记录及1份R106原有理报告25create全成功，同身份索引1→2带版本replace真成功。原件未改，无活28569数据；私有索引名visible-flex-held-10pct-R87-library-recovery-index-20261128.json，当前SHA d37fbd4692b87a59519b1d81ae9c6e1e2004378103dde0165d04a027e52228da，IDs不公开。
 
 ## 4. 解析结论与实际未付部分
 
