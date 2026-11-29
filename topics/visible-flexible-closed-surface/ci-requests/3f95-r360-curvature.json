@@ -1,14 +1,14 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "utc": "2026-11-29 19:01:07 UTC",
-  "purpose": "Pay the additional real original tail cells above 6.04, to determine whether a complete receiving cap near scale .70 is admissible",
-  "original_rows_sha": "cb88576c24f831803b5fc2cf99bbb3dfa9a5be57e6337821c5d3bf7dc43fbaab",
-  "threshold": 6.04,
+  "purpose": "Actual three worst packet rows via signed projected II, and independent literal physical curvature lower witness; unchanged full R21 field. No threshold treated as a conclusion.",
+  "rows": [
+    28227,
+    28228,
+    28229
+  ],
   "angular": 256,
-  "radial": 2,
-  "prior_full_curvature": 6.740821332730155,
-  "whole_bound_claimed_before_run": false,
-  "save_artifacts": false,
-  "trigger_revision": 2,
-  "initial_workflow_creation_conflict_retried": true
+  "radial": 4,
+  "pointRadius": 0.5279640630706416,
+  "pointAngle": "pi",
+  "sourceCommit": "de3bb0b94ec8f1c3c54f2ebfd3a3f9b4bf311c45"
 }
