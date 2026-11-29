@@ -342,3 +342,7 @@
 ## Run76：完整等温逆度量、全模双窗与真实三族整壳
 
 [完整任务](../notes/2026-11-29-run76-full-conformal-inverse-metric-and-real-shells.md)与27608B/dd522交付表保15完整科学输入；一次选择一个径向g并冻结，真实耦合IVP/隐式标量与全部系数导数、两ray实际世界角/位置、完整Gauss及物理Gram同求。三族原18stage、每族固定场三级求值/69相7网全保，连续证按实际世界系数/knots/最细角及真实帽support绑定。run及结果在实际返回前未知。
+
+## Run73原plain两失败与五件最小修复的完整独立重启
+
+[完整原失败和修复](../notes/2026-11-29-run73-plain-failure-and-complete-independent-restart.md)：原46210785423/1两plain实返AttributeError且0/15；原具体堆栈未刊，源码g.phi缺失另已定位。改用真实g.m/g.n，并增加实际异常有限返回及按提交独立concurrency；38科学输入、四×三×五与60整网/13–49相全保。原两prebent不取消，新四族不用旧坐标。五改件和全部历史整身份保。

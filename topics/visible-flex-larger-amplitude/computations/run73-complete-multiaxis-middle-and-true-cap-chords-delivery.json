@@ -3,14 +3,7 @@
   "repository": "Rogerhu12/math-research-public",
   "topic": "topics/visible-flex-larger-amplitude",
   "complete_new_or_shared_delivery_files": [
-    {
-      "role": "waist_curve",
-      "name": "r825_true_four_shoulder_waist_and_spatial_two_jets.py",
-      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r825_true_four_shoulder_waist_and_spatial_two_jets.py",
-      "bytes": 4663,
-      "sha256": "0200febda2b3c2e1424799a95d8cea15af68cbc14483c762e222afc87a6e9baa",
-      "git_blob_sha": "9571b799eef600abb29c31019b0de790d101783b"
-    },
+    {"role":"waist_curve","name":"r825_true_four_shoulder_waist_and_spatial_two_jets.py","path":"topics/visible-flex-larger-amplitude/scripts/resume_20261126/r825_true_four_shoulder_waist_and_spatial_two_jets.py","bytes":4605,"sha256":"57feb27af17c0570bb3c4347a313a04e5660147a47ea2110ee1ada2affe03463","git_blob_sha":"b2459e84f3a315f30633b953ed39df6d90c9da04"},
     {
       "role": "multiaxis",
       "name": "r822_bounded_multiaxis_frame_and_waist.py",
@@ -91,30 +84,9 @@
       "sha256": "dec5a02840773b28ddf9c9a29aefc97027b98e16cebc4d7ea96885f30239da04",
       "git_blob_sha": "9b71659db9a5f9fa31c13ef8db3b550c2ee460fa"
     },
-    {
-      "role": "Actual R822 original all-level conclusions and whole-mesh identities",
-      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_r822_multiaxis_shoulder_conclusions.py",
-      "name": "observe_r822_multiaxis_shoulder_conclusions.py",
-      "bytes": 3472,
-      "sha256": "aaa430b4ee1c1992a7465958496d959fad6462656053cf2cceaa3ebe6e0ebe0c",
-      "git_blob_sha": "4cc77136e74a521e75ab703a47ff2980d642f1aa"
-    },
-    {
-      "role": "Public R822 four-worker true cap chord and multi-axis two-shoulder workflow",
-      "path": ".github/workflows/visible-larger-run73-multiaxis-middle-true-cap-chords.yml",
-      "name": "visible-larger-run73-multiaxis-middle-true-cap-chords.yml",
-      "bytes": 7406,
-      "sha256": "f145d4354c3018368736c4c6f775c0c16074f25b4cbeb51b789caf32f92b191f",
-      "git_blob_sha": "e8c54dac06034066d328f9f88e862a5559e3478f"
-    },
-    {
-      "role": "Complete public R822 multi-axis and true cap-chord request",
-      "path": "topics/visible-flex-larger-amplitude/computations/run73-multiaxis-middle-true-cap-chords-request.json",
-      "name": "run73-multiaxis-middle-true-cap-chords-request.json",
-      "bytes": 82150,
-      "sha256": "86c5ebe0046e5a7a6973d8a4999fc200ab7f9fbb093373b572a31947f77d3d69",
-      "git_blob_sha": "1d37912b566dd37212b81d81b860e83a21c1760e"
-    }
+    {"role":"R822 original worker failure conclusion and all original physical results","path":"topics/visible-flex-larger-amplitude/scripts/resume_20261129/observe_r822_multiaxis_shoulder_conclusions.py","name":"observe_r822_multiaxis_shoulder_conclusions.py","bytes":4752,"sha256":"747f7a5fd735df3640887a1fb018784ec78035eac730a07c02ff15554158ab20","git_blob_sha":"82d2edf7c0358ea4ca322daa0ba0c1fc75ed7bde"},
+    {"role":"Public R822 four-worker true cap chord and multi-axis two-shoulder workflow","path":".github/workflows/visible-larger-run73-multiaxis-middle-true-cap-chords.yml","name":"visible-larger-run73-multiaxis-middle-true-cap-chords.yml","bytes":7424,"sha256":"f5e25c166205a238306763804f67db3bd57c1d84c7b651f4663b704c38f497c6","git_blob_sha":"0096de8694386ae7a6d0178d77b45a132e3c2397"},
+    {"role":"Complete public R822 multi-axis and true cap-chord request","path":"topics/visible-flex-larger-amplitude/computations/run73-multiaxis-middle-true-cap-chords-request.json","name":"run73-multiaxis-middle-true-cap-chords-request.json","bytes":85775,"sha256":"227a73ca9fc7bc51e7cc679414463c9bc53b5f6cf316a4e8e528e31235af8f28","git_blob_sha":"7640859977981073f3cf464a68574833d8bad103"}
   ],
   "complete_retained_scientific_inputs": [
     {
@@ -351,22 +323,8 @@
     }
   ],
   "immutable_controls": {
-    "supervisor": {
-      "role": "Actual R822 original all-level conclusions and whole-mesh identities",
-      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_r822_multiaxis_shoulder_conclusions.py",
-      "name": "observe_r822_multiaxis_shoulder_conclusions.py",
-      "bytes": 3472,
-      "sha256": "aaa430b4ee1c1992a7465958496d959fad6462656053cf2cceaa3ebe6e0ebe0c",
-      "git_blob_sha": "4cc77136e74a521e75ab703a47ff2980d642f1aa"
-    },
-    "workflow": {
-      "role": "Public R822 four-worker true cap chord and multi-axis two-shoulder workflow",
-      "path": ".github/workflows/visible-larger-run73-multiaxis-middle-true-cap-chords.yml",
-      "name": "visible-larger-run73-multiaxis-middle-true-cap-chords.yml",
-      "bytes": 7406,
-      "sha256": "f145d4354c3018368736c4c6f775c0c16074f25b4cbeb51b789caf32f92b191f",
-      "git_blob_sha": "e8c54dac06034066d328f9f88e862a5559e3478f"
-    },
+    "supervisor": {"role":"R822 original worker failure conclusion and all original physical results","path":"topics/visible-flex-larger-amplitude/scripts/resume_20261129/observe_r822_multiaxis_shoulder_conclusions.py","name":"observe_r822_multiaxis_shoulder_conclusions.py","bytes":4752,"sha256":"747f7a5fd735df3640887a1fb018784ec78035eac730a07c02ff15554158ab20","git_blob_sha":"82d2edf7c0358ea4ca322daa0ba0c1fc75ed7bde"},
+    "workflow": {"role":"Public R822 four-worker true cap chord and multi-axis two-shoulder workflow","path":".github/workflows/visible-larger-run73-multiaxis-middle-true-cap-chords.yml","name":"visible-larger-run73-multiaxis-middle-true-cap-chords.yml","bytes":7424,"sha256":"f5e25c166205a238306763804f67db3bd57c1d84c7b651f4663b704c38f497c6","git_blob_sha":"0096de8694386ae7a6d0178d77b45a132e3c2397"},
     "original_public_git_helpers": [
       {
         "role": "original public remote topic tree size, README differences and git primitives",
@@ -562,14 +520,7 @@
       "sha256": "3051efb73a8efca65d10df3af15151cb6475b6a0fc42e84b7da32bfc6fc3c11f",
       "git_blob_sha": "43b99490da8bf639fee355758ca6fc49bfb8edb2"
     },
-    "actual_four_shoulder_meridians": {
-      "role": "waist_curve",
-      "name": "r825_true_four_shoulder_waist_and_spatial_two_jets.py",
-      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r825_true_four_shoulder_waist_and_spatial_two_jets.py",
-      "bytes": 4663,
-      "sha256": "0200febda2b3c2e1424799a95d8cea15af68cbc14483c762e222afc87a6e9baa",
-      "git_blob_sha": "9571b799eef600abb29c31019b0de790d101783b"
-    }
+    "actual_four_shoulder_meridians": {"role":"waist_curve","name":"r825_true_four_shoulder_waist_and_spatial_two_jets.py","path":"topics/visible-flex-larger-amplitude/scripts/resume_20261126/r825_true_four_shoulder_waist_and_spatial_two_jets.py","bytes":4605,"sha256":"57feb27af17c0570bb3c4347a313a04e5660147a47ea2110ee1ada2affe03463","git_blob_sha":"b2459e84f3a315f30633b953ed39df6d90c9da04"}
   },
   "entire_budget": {
     "schema": "r822-three-level-multiaxis-middle-and-true-cap-chords-v1",
@@ -1179,4 +1130,6 @@
       "reason": "The R825 manifold reach chord-versus-shortest-material-path constraint excludes the second preparation's constant .70 endpoint height: the actual chord at the macro endpoint is below .283 while admissibility requires above .284. The first public launch uses an actual bounded-curvature material meridian instead."
     }
   ]
+,
+  "previous_launched_guide_revision": {"source_commit":"084edac41e96896c4fb5451289bd3445dd54b514","run":46210785423,"attempt":1,"job":141183793440,"original_request":{"role":"Complete public R822 multi-axis and true cap-chord request","path":"topics/visible-flex-larger-amplitude/computations/run73-multiaxis-middle-true-cap-chords-request.json","name":"run73-multiaxis-middle-true-cap-chords-request.json","bytes":82150,"sha256":"86c5ebe0046e5a7a6973d8a4999fc200ab7f9fbb093373b572a31947f77d3d69","git_blob_sha":"1d37912b566dd37212b81d81b860e83a21c1760e"},"original_delivery_manifest":{"role":"Complete R822 multi-axis center, true cap chords and two shoulders delivery","path":"topics/visible-flex-larger-amplitude/computations/run73-complete-multiaxis-middle-and-true-cap-chords-delivery.json","name":"run73-complete-multiaxis-middle-and-true-cap-chords-delivery.json","bytes":81888,"sha256":"bfbb59df626fc38eb8c89525f3606552bba056e4010642c978beb2bad0afa850","git_blob_sha":"d9a4fb626cadcf36df81475674982aa4b784b7b3"},"original_scientific_waist_source":{"role":"waist_curve","name":"r825_true_four_shoulder_waist_and_spatial_two_jets.py","path":"topics/visible-flex-larger-amplitude/scripts/resume_20261126/r825_true_four_shoulder_waist_and_spatial_two_jets.py","bytes":4663,"sha256":"0200febda2b3c2e1424799a95d8cea15af68cbc14483c762e222afc87a6e9baa","git_blob_sha":"9571b799eef600abb29c31019b0de790d101783b"},"original_observer":{"role":"Actual R822 original all-level conclusions and whole-mesh identities","path":"topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_r822_multiaxis_shoulder_conclusions.py","name":"observe_r822_multiaxis_shoulder_conclusions.py","bytes":3472,"sha256":"aaa430b4ee1c1992a7465958496d959fad6462656053cf2cceaa3ebe6e0ebe0c","git_blob_sha":"4cc77136e74a521e75ab703a47ff2980d642f1aa"},"original_process_evidence":{"at":"2026-11-29T01:22:15Z","parent_pid":3118,"actual":{"plain-metric":{"pid":3143,"started_utc":"2026-11-29T01:21:47.120204+00:00","finished_utc":"2026-11-29T01:21:57.134447+00:00","returncode":1,"returned_exception_type":"AttributeError","reports_returned":0,"expected_reports":15},"plain-tube":{"pid":3144,"started_utc":"2026-11-29T01:21:47.121097+00:00","finished_utc":"2026-11-29T01:21:57.134915+00:00","returncode":1,"returned_exception_type":"AttributeError","reports_returned":0,"expected_reports":15},"prebent-metric":{"pid":3145,"started_utc":"2026-11-29T01:21:47.122497+00:00","returncode":null,"reports_returned":0,"expected_reports":15},"prebent-tube":{"pid":3146,"started_utc":"2026-11-29T01:21:47.123853+00:00","returncode":null,"reports_returned":0,"expected_reports":15}},"returned_scope":"Both plain workers returned AttributeError and exit 1 before any logical report. The two original prebent workers continue independently. Only the exception class was published by the original branch supervisor. Its stack text was private to this runner. Static source inspection identifies Orbit's use of g.phi for the plain guide; that guide stores the two oriented vectors m and n and keeps phi local."},"revision":"Read the same two guide vectors from both original physical families. The new run begins all four full workers from the original source and budget. It uses no coordinates or reports of the previous run. The updated publication reads the original first exception line and innermost frame of any future naturally returning worker error.","original_workflow":{"role":"Public R822 four-worker true cap chord and multi-axis two-shoulder workflow","path":".github/workflows/visible-larger-run73-multiaxis-middle-true-cap-chords.yml","name":"visible-larger-run73-multiaxis-middle-true-cap-chords.yml","bytes":7406,"sha256":"f145d4354c3018368736c4c6f775c0c16074f25b4cbeb51b789caf32f92b191f","git_blob_sha":"e8c54dac06034066d328f9f88e862a5559e3478f"}}
 }

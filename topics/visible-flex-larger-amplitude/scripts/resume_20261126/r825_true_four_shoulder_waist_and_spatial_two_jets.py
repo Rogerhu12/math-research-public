@@ -11,8 +11,8 @@ def norm(x):return np.linalg.norm(x,axis=-1)
 
 class Orbit:
     def __init__(self,g,pre):
-        self.g=g;self.o=g.order;self.pre=pre;self.u=np.array([np.cos(g.phi),-np.sin(g.phi),0.])
-        self.n=np.array([np.sin(g.phi),np.cos(g.phi),0.]);s=np.zeros(1)
+        self.g=g;self.o=g.order;self.pre=pre;self.u=np.r_[-g.m,0.]
+        self.n=np.r_[g.n,0.];s=np.zeros(1)
         p=g.field('cap-+',s,s)[0,0];m=g.field('cap--',s,s)[0,0];self.mean=(p+m)/2
         Y,self.dt=material.end(self.o);self.d=(p-m)@self.n/2-material.B;d0=Y-material.B
         self.reverse=self.d>d0

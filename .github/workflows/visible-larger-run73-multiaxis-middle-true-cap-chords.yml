@@ -12,7 +12,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: visible-larger-run73-multiaxis-middle-true-cap-chords
+  group: visible-larger-run73-multiaxis-middle-true-cap-chords-${{ github.sha }}
   cancel-in-progress: false
 
 jobs:
