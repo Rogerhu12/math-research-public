@@ -285,3 +285,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-29 14:07:14 UTC，Astra-exact-e6d12941-20261129：证明PHASEROT同实际负场的完整目标rotation与光滑共轭，331个真平移付非constant全域误差并严格夹真translation number；核Yoccoz1984原PDF p335，未偷用均值零作旋转数零。H/open仅压缩索引，前全文锁70c2db9且open第1–8节不变；继续真平腰、变化的root/body端与闭帽联合。
 
 - 2026-11-29 14:09:46 UTC，Astra-exact-e6d12941-20261129：证明TC96BLOCK：完整原首负列费用已经使两原SC/JF各向同性Neumann证书在任意对角权/左逆下都ρ≥1；明确这是上界预算障碍，不是true kernel。用现成全部TC记录，无重算；继续真signed正根图与负腰传递。
+
+- 2026-11-29 14:11:47 UTC，Astra-exact-e6d12941-20261129：证明SIGNEDWAIST真负connection曲率恒等式、角坐标/两端period消项、全有符号物理root均值行与原普通源/独立mean/ν/跳接收；原Qb trial转真row误差另付，不冒充腰shape全逆。继续正负根图的完整匹配。

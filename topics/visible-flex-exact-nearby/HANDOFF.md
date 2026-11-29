@@ -1,6 +1,6 @@
 # 交接：可见振幅的精确闭等距族
 
-维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 14:09:46 UTC。
+维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 14:11:47 UTC。
 **总任务未完成，持续推进，不等用户回复。**
 
 ## 规则、队列和不可变历史
@@ -37,3 +37,5 @@ Zdef6a71cb8109b095cd242823d181e7c1ef525355b9b90bf8c59f88668b68231d04。
 - **R150-PHASEROT已证明**：[完整证明](results/R150-nonlinear-genuine-full-target-rotation-and-smooth-phase-conjugacy.md)。同固定外核的真负解可实选|κ|<7e−6，使全两ray物理return的旋转数恰Ω15，且存在光滑degree-one真共轭；331真实平移的全点误差<5.9e−8被两端均值符号6.15e−8夹住，Yoccoz原定理p335已核。未授g′定量/旧strip、κ(t)连续或同fixedmetric/平腰/外帽联合。
 
 - **TC96BLOCK已证明**：原complete TC96首负列的已花上界>7.32，经原SC/PW费使Xi>745/s1，而两signed试探‖M‖<.091；任意正对角源/靶缩放和任意左逆B均有原ρ≥1。只排除这两指定各向同性预算，绝非true PDE奇异；换真signed响应，旧记录不改。
+
+- **SIGNEDWAIST已证明**：真原负方程保全部ordinary mean/ν/跳项，μ腰=a0a*Π(Yz·δB−Xz·δC)+∫S(f)；独立root Cmean系数∈(−1.214,−.453)，源L²/H−1费10.2/14.5。原Qb线性输入转真row误差<.0083‖h‖L²rL²+.00099|κ|；root仍须用true-Q chart，未解其他waist形状。
