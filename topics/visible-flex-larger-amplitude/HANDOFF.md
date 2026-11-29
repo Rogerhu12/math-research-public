@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29 00:07:12 UTC启动本次终端同步；最后真实pull/rebase至`61017baafc650400e41963214566bfe685ae57db`，双README未变，终端git推送。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec；至少每小时真pull，变动仅读diff即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-29 00:16:32 UTC启动本次终端同步；最后真实pull/rebase至`32c6752b3de91c0881d8671cdd2116bf5024762d`，双README未变，终端git推送。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec；至少每小时真pull，变动仅读diff即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -17,7 +17,7 @@ root于2026-11-29 00:07:12 UTC启动本次终端同步；最后真实pull/rebase
 - R803/61、R805/66、R807/67同一宽凹口负握g：参考全reach与宏观见证、若干完整Gram已付，优化全域债仍欠。61/66/67各保原18stage+三69相7整网。66三族自然全返且18stage全complete，末Gram1.987/1.986/2.053、K1040/1043/2451；[真实终态](notes/2026-11-28-run66-terminal-halfturn-darboux-torus.md)明确21网个别SHA未公开。61、67原数值任务继续，不授参考几何。
 - [R811完整Hamilton经线](results/R811-global-Hamilton-characteristics-and-nonplanar-orthogonal-meridians.md)付真实双周期、全g_sv/g_vv和非平面参考全reach≥.071；同一g_ss仍欠，冻结u=0整圈已排。[R812完整负握无限小刚性](results/R812-negative-grip-rigidity-of-the-wide-dent-torus.md)排同g的两次时间可微sin²见证精确路径；不排仅连续或1e−6场。[69整包未运行](notes/2026-11-28-run69-prepared-but-not-run-after-R812.md)，换起始机制，67原预算继续。
 - R808/65使用原多项式负腰g；R809另预弯g含真实mixed/elliptic片。65原11源/四族三层60报告+60整网，13/25/49相完整继续。R810给两个真实quarter的无损Darboux边值、两端六jet/世界pose和双annuli周期；[68原完整任务](notes/2026-11-28-run68-full-periodic-quarters-and-joint-centre.md)16源，plain/prebent各metric/tube四族60报告+60网，实际run46203673392/1、PID2824–2827。局部Cauchy germs不冒整quarter，两个g不混拼。
-- [R813全带Codazzi种子](results/R813-macroscopic-shear-across-both-shoulders-and-a-two-cap-Codazzi-initializer.md)在两种各自g同时付双帽traction和八真实shear泛函；全带强迫末shear>.32，种子不授Gauss/空间终姿/全厚。70联立真实余方程，68原预算不改。
+- [R813全带Codazzi种子](results/R813-macroscopic-shear-across-both-shoulders-and-a-two-cap-Codazzi-initializer.md)在两种各自g同时付双帽traction和八真实shear泛函；全带强迫末shear>.32，种子不授Gauss/空间终姿/全厚。[70完整原任务](notes/2026-11-29-run70-complete-global-codazzi-stress-and-physical-spheres.md)保21科学输入、四族三层60报告/60整网及13/25/49相，联立真实余方程；68原预算不改。
 - R798有限全Bour环带与三个闭torus接合各已明确，link=1和薄厚度障碍保持；R802宽凹两turn/闭guide、R804小幅双帽/中央和特定宏观x帽两障碍已登记，旧R804输入没有运行。不再重复薄参数或被排帽形。
 
 ## 原运行的真实责任

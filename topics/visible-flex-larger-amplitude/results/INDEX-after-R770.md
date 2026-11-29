@@ -210,3 +210,7 @@
 ## Run51原三族自然终态与整输出身份
 
 [完整结论](../notes/2026-11-28-run51-circular-metric-free-rims-and-complete-three-family-launch.md)：原18stage+三69相7整网全返，原child0；末Gram .162967/.177640/3.233069，K27.628/30.164/4767448.9，第三族667接触候选，均未达标。原全输入/请求/环境/run/点和22件三身份保[紧凑记录](../notes/2026-11-29-run51-complete-terminal-identities.json)，§15退724516原输出字节，所有活源和唯一状态不退。
+
+## Run70：四族完整带应力、双空间周期及真实闭球
+
+[完整任务](../notes/2026-11-29-run70-complete-global-codazzi-stress-and-physical-spheres.md)保全部21科学输入、六件新源与原十三依赖、四进程三层60逻辑报告+60整网和13/25/49相。八真实signed矩、强Codazzi、Gauss、双周期/两端六jet及物理接合三Gram同收，原传递与双倍传递分别验；离散弱解不冒连续精确解。42538B/1a1514全交付表和42748B/a550请求全保，68等原预算不改。
