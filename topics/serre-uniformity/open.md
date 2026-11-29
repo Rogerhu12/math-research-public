@@ -123,6 +123,8 @@ R1221第二PD给redD=A_aT，2n非零Smithunit；actual CM image识别kerT为饱�
 
 [R1262](results/R1262-original-infinity-Cartier-column-and-canonical-CM-unit.md)把原负输入只增至b^m，其微分在各∞仅二阶无留数极，真实Cartier输出T∞仍为原正块全纯列。SS身份以最小多项式三次短余数合法扩展；原Wronskian余核给G(TA,C_(b²P))=−6m²[B^N]P，所以G(TA,T∞)=−6m²全p单位，增广Cartier同构。Tstar的原cross恰其唯一逆像最高项；尚不把T∞认作Tstar或MW方向。
 
+[R1264](results/R1264-original-two-complete-period-rows-and-mixed-CM-contact.md)原L在同一F,G与Y变换下准确成为W=F^−1/2G^−5/2的两行提系数；L(r^N)=17/(96A1)全p单位，L(TA)是另一指定H_N读数。实际paired/even-Hecke族仍位于L=0，前N−1个DT jets消去时e=7Nd/16；末jet再零才给接触≥N+2，尚无度矛盾或指定末列入像证明。
+
 ## O5：原固定 Y 的有效断点
 
 R805–930 固定源/全jets/两图/Norm/trace/锚/运行 pins 见[逐字前态](open-archive-2026-11-28-before-exact-Lame-conjugation.md)沿链，不重算。R907原四artifact真404，producer_inputs_pending；不能据摘要重造数组。五目标128→672、E2176九NormΦ/两端格仍需原 producer。未付 real Rcal I_Z³、YP/FM128/634、508主部rank507、P1 c/a、原σ/cY、活跃eη、d/N、nonp/Poincaré/splitting。R870的16ni/1959位d*须合法好约化非零；YL1=0非rank0、UE=dY+2period、End⁰G=F、torus≥g+1、μ3qφ*=0均不删Y。

@@ -373,3 +373,9 @@
 - o2原证/root逐段核完整惯性、迹权和、截断dlog界e、Lucas两项、s7原常数、平方晶格留数与显式高度界。Tate q根只在ℓ−1互素p时使用，D可能二次分歧而D/{±I}实际未分歧；非范字符与dual反射各保留。纯纸面，无数学程序。
 - R1262真推59dba8d4128e13e01237cad9a01da93db1f5c538；实际pull b9da94fed2628b8c51411694de5d1f595a1abdb2/2026-11-29 00:24:05UTC，两README空diff。主目标OPEN。
 - 本push规则：本地真实pull至 0da6f4f34107e4084f57ce61132d4b4475e358e8（2026-11-29T00:31:12Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1264 原两条完整period行与同盘混合接触
+
+- o1原证/root全文核Lagrange反演、实际Wronskian与G整段一致范围、两个低系数读数及原Y二阶项。完整两deck源和原CM盘同时保留；不以另一已知单位period代实际λ法向。H前态逐字归档，无数学程序。
+- R1263真推b8841d2cef130959341c4d95b72096d2c3fa88ac；非快进立即rebase重试，两次实际pull/两README空diff为0d53d9e1456a87eb76cb9e028b5291883ab5de89/00:31:01、0da6f4f34107e4084f57ce61132d4b4475e358e8/00:31:12UTC。主目标OPEN。
+- 本push规则：本地真实pull至 4b5b7a6f12a9541c9e5d8ac6ccc796a4f490fe8e（2026-11-29T00:32:40Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

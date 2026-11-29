@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：0da6f4f34107e4084f57ce61132d4b4475e358e8**（2026-11-29T00:31:12Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：4b5b7a6f12a9541c9e5d8ac6ccc796a4f490fe8e**（2026-11-29T00:32:40Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 23:26UTC执行环境失联，候选blob保全，既有公开publisher真pull/rebase/push未改边界；23:37重建blob:none/depth256部分clone并恢复CLI。23:56UTC pull因workspace磁盘满失败，保全未推R1252 patch后仅搬本会话副本到/tmp并保持原路径；候选仍存workspace。所有回执沿log。数学程序仅公开Actions，本地只文本/git/metadata；root管main，代理candidate。新代理gpt-6.2-astra/ultra；每结论即推，非快进立即rebase重试。
 
@@ -61,6 +61,8 @@ R1258原节点矩s_j=s0(1/3)_j/(5/3)_j至2N，s2N=−1/4；canonical反射权平
 [R1261](results/R1261-original-canonical-Gram-Cartier-minor-and-bordered-determinants.md)保原两单项基，detG+/detG−=6m²Q0^(2−2a)；实际A_C去末列的A0有精确unit χ(discQ)(−1/2)^N(1/2)_N²/(Q0⁴discQ²)。同一canonical G(TA,T)与det[B_C|T]、G(TA,TA)与det(A_CB_C)的外因子全定。实际s²(sp)²=λ^(2a)、s^(p−2)=λ^ℓ各别保，不由A0非零推AB或Tstar增广可逆。
 
 [R1262](results/R1262-original-infinity-Cartier-column-and-canonical-CM-unit.md)把原负输入只增至b^m，其微分在各∞仅二阶无留数极，真实Cartier输出T∞仍为原正块全纯列。SS身份以最小多项式三次短余数合法扩展；原Wronskian余核给G(TA,C_(b²P))=−6m²[B^N]P，所以G(TA,T∞)=−6m²全p单位，增广Cartier同构。Tstar的原cross恰其唯一逆像最高项；尚不把T∞认作Tstar或MW方向。
+
+[R1264](results/R1264-original-two-complete-period-rows-and-mixed-CM-contact.md)原L在同一F,G与Y变换下准确成为W=F^−1/2G^−5/2的两行提系数；L(r^N)=17/(96A1)全p单位，L(TA)是另一指定H_N读数。实际paired/even-Hecke族仍位于L=0，前N−1个DT jets消去时e=7Nd/16；末jet再零才给接触≥N+2，尚无度矛盾或指定末列入像证明。
 
 ## O3/O5/O6及永久边界
 

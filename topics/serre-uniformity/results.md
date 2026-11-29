@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原两条完整period行与同盘混合接触（已证明）**：[R1264](results/R1264-original-two-complete-period-rows-and-mixed-CM-contact.md)原L在同一F,G与Y变换下准确成为W=F^−1/2G^−5/2的两行提系数；L(r^N)=17/(96A1)全p单位，L(TA)是另一指定H_N读数。实际paired/even-Hecke族仍位于L=0，前N−1个DT jets消去时e=7Nd/16；末jet再零才给接触≥N+2，尚无度矛盾或指定末列入像证明。
+
 - **原全p标记Kummer包与全部负一分母筛（已证明）**：[R1263](results/R1263-original-full-p-marked-Kummer-packet-and-all-minus-one-denominators.md)原ψ₂²的完整±p标记权积给真正非范2维模，截断dlog保τ进位；s7在每个Gaussian节点单位，低权高度界给增长非零直和。ℓ≡−1的全部分母处在D/{±I}逐Tate行化p次幂，无二挠未分歧附加条件；d包对应Frob提升平方1的精确比例p^−d。仍只为依赖E的必要筛。
 
 - **实际无穷Cartier补列与指定CM单位配对（已证明）**：[R1262](results/R1262-original-infinity-Cartier-column-and-canonical-CM-unit.md)把原负输入只增至b^m，其微分在各∞仅二阶无留数极，真实Cartier输出T∞仍为原正块全纯列。SS身份以最小多项式三次短余数合法扩展；原Wronskian余核给G(TA,C_(b²P))=−6m²[B^N]P，所以G(TA,T∞)=−6m²全p单位，增广Cartier同构。Tstar的原cross恰其唯一逆像最高项；尚不把T∞认作Tstar或MW方向。
