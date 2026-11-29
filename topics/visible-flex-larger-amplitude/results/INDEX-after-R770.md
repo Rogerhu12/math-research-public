@@ -514,3 +514,7 @@
 ## R853：完整真上肩与两整帽扇，以及实际下材弦阻碍
 
 [完整证明](R853-the-two-true-cap-disks-both-curved-upper-rolls-and-the-lower-rim-distance.md)：同原R846初g改真实帽Cauchy，以全平面法线扇同时等距实现两整帽/平唇、两完整非平台上卷肩与全中央宽；原0相强C²续接、全部两侧正常球r=.201、真面积握1.53/held>1.29/全E3同付。然而同一真实下rim对距离>2.91，而原下两肩加中央材长<1.137，严格排该宏观扇的1e−6闭延拓。完整真下rim位姿/二jet与生成源一并保，不把切开厚域冒闭解。自含原点/二jet生成器为r853_upper_fan_full_caps_and_lower_rim.py，仅登记源，未宣称完整球面计算。
+
+## R855：固定切向trace与永不缩减的真实横曲率预约
+
+[完整证明](R855-fixed-tangent-traces-and-arbitrary-positive-density-pay-the-entire-transverse-curvature-cost.md)：固定三段球面切向trace，把任意大自由词放到正残密度；H=.47/L=.90/r=.17保全预约且真实端矩全局可解，所有词真|Fll|≤1/.17。∫|cosϕ|p≤2r+M给更强径界D<4.73、整像held>.9587/握≥1；同物理l及真两jet/完整变分齐。余两Gram、全部II和全reach仍欠。全局可解不等于有限熵算法成功；没有挪用.82的粗椭球界，原密度与世界导数误差须分别求值。
