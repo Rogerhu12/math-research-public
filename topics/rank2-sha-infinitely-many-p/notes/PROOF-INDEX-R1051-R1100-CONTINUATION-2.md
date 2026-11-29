@@ -25,3 +25,7 @@
 ### R1077§40：由原完整圆分CM主猜想确定BF行列式倍率的节点单位
 
 两真普通位在W=0分成原E63与秩零E′通常Greenberg复形。Rubin普通CM主猜想和完整Rankin因子给同一圆分阶，迫已证解析的BF倍率及实际大对数因子皆在节点为单位；不预设高度非退化，也不宣称整p格单位。 [同编号全文](../results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
+
+### R1077§41：真三变量BF与原两塔Robert全域类的单位比较
+
+第一K射线与第二K′射线同时保留，逐水平界和两次解析唯一性给真三变量行列式基。W=0消去秩零复形的准同构完整保H²因子，再以JLK原两塔椭圆单位和253/六轨归一识别原Robert全域类，二阶原轴读数只差节点单位；不混同纯W²。 [同编号全文](../results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。

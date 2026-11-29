@@ -9,14 +9,14 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-three-variable-robert.md)保至R295§49/R1077§39/R1078§28及全部归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
 
-- 最新实际pull --rebase：公开09:35:52 UTC/main f6fadb7de26e853cf1b3ff0fe51f67f2284d6784（2026-11-29），私库09:35:58 UTC/main 91119c44d665fa69487f7a69372600a50f0ffd17（2026-11-29）。
+- 最新实际pull --rebase：公开09:36:57 UTC/main 829433a0d695558ee5ef13df5954147cc1efa367（2026-11-29），私库09:37:02 UTC/main 83dce62ca49120108e7233a7adf315ca0004faa4（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse-index，后续pull不加depth1。原路径链接scratch/rank2-git-persistent-20261129-0827的public/private，工作树及refs持久；共享磁盘满使两objects整目录暂移/dev/shm/rank2-private-objects-20261129-0843及rank2-public-objects-20261129-0853。09:11断连重置shm后，09:15以blob:none部分克隆补回完整对象，保原已推refs/index/稿件；未手删pack。[环境旧记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 06:56–07:52曾因executor不可用错过07:48/07:49小时pull；已诚实记入上述完整H及log，恢复后继续实际两库pull。
-已推R295至§49、R1077至§40、R1078至§28。
+已推R295至§49、R1077至§41、R1078至§28。
 现继续双源真野Miller与新辅助射线；原q-log指定极及真实同源归一；七线同处配对与圆分导数。均未冒作完成。
 
-继续根审：反号二阶、三变量Robert比较、惰性双水平BSS与负权中心斜率；原稿均在checkpoints或git-recovery-checkpoints。
+继续根审：全F测度、惰性双水平BSS与负权中心斜率；原稿均在checkpoints或git-recovery-checkpoints。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -27,9 +27,9 @@ R1067的原野Weil、全native低矩及三差与原I³槽结论、旧卷位置�
 
 ## 新固定 E63 输入与未闭主桥
 
-R1077已登记至§40，全文见 [E63完整源](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)、[原O母量续卷](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)及 [七同源与同处派生类](results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
+R1077已登记至§41，全文见 [E63完整源](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)、[原O母量续卷](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)及 [七同源与同处派生类](results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
 E63两点由5/11二下降独立；κ=2−δ、D=252、h=D/κ。完整ε63、253平滑、真实θ、usual全Selmer s≥2且坏s≥4保全；JLK两变量及局部整基给两位真实I^s，不借全域自由假设。固定R_h(ξ)=0、R′_h(ξ)≠0，全部π/β纤维与κ²四十二标记已付；固定Cauchy全矩不得代原单槽。
-§§27–34付完整矩、36/252全部Euler、同一π杯的七线全迹；反对角仍不可直接全域提升。§§35–37付D4双CM张量E63⊕E′、四真普通投影−2:2:1:1、保整Lp(E)Lp(E′)，并在特征零节点以Krull证明双普通核零。§38逐非零权全K射线/Rubin保p4零，在全部水平DVR保移动根重数，Weierstrass给BF行列式像。§39开放反号复形给首Y-Bockstein零，两个真普通位消E′单位主元后BF坐标在(X,Y²)^(s−1)，f主导读数在(X,Y²)^s，坏时反圆分阶≥8。二阶矩阵保全秩一修正。§40由两曲线通常圆分CM主猜想与完整Rankin因子等阶，证明BF行列式倍率和实际大对数在特征零节点为单位；不声称整格单位。原O/T²非零与完整混合二阶仍未付。
+§§27–34付完整矩、36/252全部Euler、同一π杯的七线全迹；反对角仍不可直接全域提升。§§35–37付D4双CM张量E63⊕E′、四真普通投影−2:2:1:1、保整Lp(E)Lp(E′)，并在特征零节点以Krull证明双普通核零。§38逐非零权全K射线/Rubin保p4零，在全部水平DVR保移动根重数，Weierstrass给BF行列式像。§39开放反号复形给首Y-Bockstein零，两个真普通位消E′单位主元后BF坐标在(X,Y²)^(s−1)，f主导读数在(X,Y²)^s，坏时反圆分阶≥8。二阶矩阵保全秩一修正。§40由两曲线通常圆分CM主猜想与完整Rankin因子等阶，证明BF行列式倍率和实际大对数在特征零节点为单位；不声称整格单位。§41在真三变量保两K塔，W=0以秩零准同构消单位主元但保H²全部Smith因子，经JLK及253/六轨归一给pr_E z=u·Z_Robert，u(0)≠0。整个原平面及其真实轴二阶读数对应；未把纯W²当原t²。独立原O/T²非零与完整混合二阶仍未付。
 
 ## 原 S 的独立直接门
 
