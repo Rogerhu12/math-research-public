@@ -1,0 +1,25 @@
+# A Cartesian Cauchy initial segment for the actual slow36, B24 design
+
+The exact input is the R119 `near_G_M24` physical support, the R120 `slow36` profile, the actual additive baseline `delta=.0645`, and the original threefold material angle. This test constructs positions from `s=0` to `.04` and measures six physical stations. It can also generate the angular-primitive positions at the exact radial nodes of an existing original design field. Its output is an unaccepted initial guess.
+
+The first fundamental form in material coordinates is `ds²+a(s)² du²`. With the orientation `n=e_s cross e_u`, set `C=II_uu/a`, `U=a II_su` and `L=(U²/a²−a a'')/(a C)`. The Gauss–Codazzi Cauchy equations are `C_s=U_u/a²+a'L`, `U_s=a L_u`. Start with the literal support/arclength curve, `C=1/rho`, `U=0`, `e_s=(0,0,1)`; `e_u` is the positive planar tangent. Integrate the radial frame equations `(e_s)_s=L n`, `(e_u)_s=U n/a²`, `n_s=−L e_s−U e_u/a²`, plus an independent radial surface satisfying `F_s=e_s`. Unitary quaternions represent the frame after rotating horizontal coordinates by minus the original material angle. The angular derivatives in the form equations use the eighth-order centered periodic stencil and radial steps use RK4 with step at most .02 times the material angular cell width. This real finite Cauchy evolution is used only on the initial rising ramp.
+
+Independently reconstruct positions from `F_u=a e_u`. For horizontal coordinates in the corotating frame, invert `d/du+i` by Fourier division. It has no zero eigenvalue on threefold periodic functions. For the real vertical coordinate retain the mean of the independent radial surface, remove the derivative's zero and Nyquist coefficients, and divide the remaining modes by their frequencies. Compute the radial derivative of this same reconstructed surface by applying the same two inversions to `a' e_u + U n/a` with the radial mean derivative. The finite relative Gram operator norm below uses those two actual derivatives. The original physical Frenet residual uses independently differentiated reconstructed positions, their latitude curvature `kappa`, unit Frenet normal `N` and binormal `B`, and the complete Euclidean vector `F_s−alpha N−sqrt(1−alpha²) B`, `alpha=−a'/(a kappa)`. Changing to the adaptive angle adds the same tangential chain-rule velocity to both sides. The original finite Fourier projection and native collocation residual require the actual Python model separately.
+
+| Fundamental interval cells | Max relative Gram at .04 | Max physical Frenet velocity residual at .04 | Min reconstructed Frenet margin at .04 | Angular vs radial position at .04 | Original 3072 warped inlet positions, max error |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 512 | 2.09181e−5 | 2.46449e−2 | .9157517 | 9.17642e−6 | 2.67742e−6 |
+| 1024 | 3.31278e−6 | 2.85941e−3 | .9274432 | 1.69880e−6 | 1.47685e−7 |
+| 2048 | 2.18172e−7 | 3.96844e−4 | .9284787 | 5.16797e−8 | 2.62544e−9 |
+| 4096 | 9.55524e−9 | 1.28526e−5 | .9286721 | 1.32421e−9 | 1.01929e−10 |
+
+Each table maximum runs over all material samples at the indicated station, except the last column which compares the cubic-Hermite material query at all 3072 original warped inlet angles against a separate direct inverse-arclength support evaluation. There is no spatial or radial interval enclosure. The `s=.02` values at 4096 are relative Gram 2.43946e−9, physical velocity residual 1.47776e−6 and margin .98783997. The 4096 form-based curvature at the six stations ranges from 9.52880 at the inlet to 9.51370 at .04. The table does not evaluate the second half of the first ramp, the original terminal system, the tail, a full closed embedding or any time slab.
+
+Run from the topic with Node:
+```sh
+node scripts/geometry_f9f458c8_cartesian_ramp_seed.mjs --diagnose \
+  notes/2026-11-29-f9f458c8-math-compact-gap-cores.json
+```
+The same numerical kernel and diagnostics were executed at all four resolutions in V8. Complete finite scalar receipts are in `2026-11-29-f9f458c8-math-cartesian-first-ramp.json`. The binary-query mode writes ephemeral positions only to the calling process's work directory. No arrays of positions are needed in the repository.
+
+With the real slow36 design source present, `geometry_f9f458c8_apply_cartesian_ramp.py OPTIONS_JSON SOURCE_NPZ OUTDIR --material-nodes 4096` uses original `flow.geo` including the exact reference lift, the original 3072-point cylindrical projection divided by .012, and the literal native inlet. It keeps source `x,p,pscale` and all nodes at and beyond .04; it blends the full physical correction back to the source using the C² quintic on [.02,.04]. It evaluates both old and proposed states with the original SciPy collocation, Lobatto RMS on every modified interval including the join, and full original inlet and outlet equations. This implementation has been checked against the source. No result of that native comparison or a new accepted BVP field is asserted here; full original collocation, terminal and reach gates continue to apply.

@@ -347,3 +347,14 @@ q20续算run46275715895/job141386404967已于14:58:06 UTC真启动，9件原长/
 Slow36+B真实run46276621039/job141389201089，head ec0915db8a59689492225c0256845e69e8e6fd73：官方准备步骤与原物理chart/port/native恢复已成功，15:09 UTC现step6实际design及后续full DN运行。当前五个独立科学job在执行，仍无新完整闭族接受回执。
 
 发布前API核读public bc869d211be0ee7353ce54c31922bfbabba04646，双规则blob未变；未替代实际pull。
+
+
+## 2026-11-29 15:23 UTC — 真实局部Cauchy/Cartesian初值与原生残差比较入口
+
+登记[原轮廓轴门](notes/2026-11-29-f9f458c8-math-original-cauchy-first-ramp.md)和两套完整小标量：精确g轴上|L|=|a″/C|及m必要门，明确小C0 metric误差不能替代Gauss。V8的R116/R119原坡首段实测显示旧目标先压reach曲率窗而非m≤0；slow36的完整第一升速细格虽到终点，末m仍分辨率敏感，只作有限初值诊断。
+
+[Cartesian首段](notes/2026-11-29-f9f458c8-math-cartesian-first-ramp.md)在同slow36/B/.0645物理参数下，由独立径向/角向积分重建F和实际Fs/Fu，并直接算Gram与原Frenet速度余量。N512/1024/2048/4096在s=.04的Gram从2.09181e−5降到9.55524e−9，实际速度残差从.0246449降到1.28526e−5，全部是有限角点；原BVP/尾/闭图仍未验收。原3072 warped入口对照最细1.01929e−10。发布实际数学源/小标量，位置数组不进Git。
+
+新独立held10-slow36-cartesian.yml只作原生数值比较，不建J或求Newton：同R120+B原401节点cold，23控制首次core前完整注入，原全网格五点只算一次；新N4096 Cartesian核经真实flow.geo/exact-lift、3072原basis/.012投影，C² fade[.02,.04]，保全部x/p/pscale/后缀。原97BC和所有受改格（含拼接）重算，域失败逐格记真，未改格复用原RMS。二完整raw及小回执保3天。Python原生比较仍待实际job，当前其他五个科学job不变。
+
+发布前API核读public 93d5ff0e7797518f0d3de13f7f8c2ee18c85ff41，双规则blob仍同前，不计作实际pull。

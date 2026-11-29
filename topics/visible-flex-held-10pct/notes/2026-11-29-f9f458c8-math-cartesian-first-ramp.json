@@ -1,0 +1,501 @@
+{
+  "scope": "Finite Cartesian first-ramp candidate on the real R119 B/slow36 initial core. Six stations, all material grid angles at each station. No native collocation, exterior field, full closed geometry or interval certificate.",
+  "results": [
+    {
+      "N": 512,
+      "delta": 0.0645,
+      "upScale": 0.8,
+      "steps": 493,
+      "initialArcResidual": 2.886579864025407e-15,
+      "records": [
+        {
+          "s": 0,
+          "relative_metric_sample": 0.00016727691110152154,
+          "angular_primitive_gram": 2.220446049250313e-16,
+          "observed_original_frenet_velocity_defect": 4.440892098500626e-16,
+          "observed_original_frenet_margin": 1,
+          "observed_minimum_latitude_curvature": 0.18656153327186747,
+          "angular_vs_radial_position_difference": 0.000002749006163832357,
+          "angular_primitive_vs_radial_frame": 6.280369834735101e-16,
+          "angular_frame_position_compatibility": 0.0009274745555272867,
+          "quaternion_norm_defect": 4.440892098500626e-16,
+          "z_range": [
+            0,
+            0
+          ],
+          "min_C": 0.20487124775878118,
+          "min_frenet_margin": 1,
+          "sampled_max_principal_from_form": 9.52879507410678
+        },
+        {
+          "s": 0.005,
+          "relative_metric_sample": 0.00016561536328230098,
+          "angular_primitive_gram": 3.7190511390988396e-7,
+          "observed_original_frenet_velocity_defect": 0.0007234733458489948,
+          "observed_original_frenet_margin": 0.9999627133465597,
+          "observed_minimum_latitude_curvature": 0.1866017129612947,
+          "angular_vs_radial_position_difference": 0.000002740358000898002,
+          "angular_primitive_vs_radial_frame": 0.000017879849475025975,
+          "angular_frame_position_compatibility": 0.0009283774671873296,
+          "quaternion_norm_defect": 2.220446049250313e-15,
+          "z_range": [
+            0.004999988187360341,
+            0.004999999994535387
+          ],
+          "min_C": 0.20488297932424354,
+          "min_frenet_margin": 0.9999690713639383,
+          "sampled_max_principal_from_form": 9.523383616039482
+        },
+        {
+          "s": 0.01,
+          "relative_metric_sample": 0.00014556917428865113,
+          "angular_primitive_gram": 0.0000023422585184956935,
+          "observed_original_frenet_velocity_defect": 0.0041247205677052146,
+          "observed_original_frenet_margin": 0.9987314410924221,
+          "observed_minimum_latitude_curvature": 0.18703659549154975,
+          "angular_vs_radial_position_difference": 0.0000026373414529445554,
+          "angular_primitive_vs_radial_frame": 0.00010350132096452522,
+          "angular_frame_position_compatibility": 0.0009457267759454488,
+          "quaternion_norm_defect": 6.439293542825908e-15,
+          "z_range": [
+            0.009999094431882686,
+            0.009999999580906032
+          ],
+          "min_C": 0.20487173968865063,
+          "min_frenet_margin": 0.9989437728007808,
+          "sampled_max_principal_from_form": 9.535290889123331
+        },
+        {
+          "s": 0.02,
+          "relative_metric_sample": 0.00008557649673895185,
+          "angular_primitive_gram": 0.000008600501088203543,
+          "observed_original_frenet_velocity_defect": 0.012576786092685352,
+          "observed_original_frenet_margin": 0.9856504869691713,
+          "observed_minimum_latitude_curvature": 0.1892604063269932,
+          "angular_vs_radial_position_difference": 0.0000034270686758974464,
+          "angular_primitive_vs_radial_frame": 0.0002858516721559131,
+          "angular_frame_position_compatibility": 0.0013113304292620457,
+          "quaternion_norm_defect": 7.105427357601002e-15,
+          "z_range": [
+            0.019971000088025583,
+            0.019999986661013602
+          ],
+          "min_C": 0.2043751301940351,
+          "min_frenet_margin": 0.9878400721411773,
+          "sampled_max_principal_from_form": 9.657713198218897
+        },
+        {
+          "s": 0.03,
+          "relative_metric_sample": 0.0003979657758619304,
+          "angular_primitive_gram": 0.000013569105275550416,
+          "observed_original_frenet_velocity_defect": 0.018957828640728463,
+          "observed_original_frenet_margin": 0.9580472576264412,
+          "observed_minimum_latitude_curvature": 0.1890956385003992,
+          "angular_vs_radial_position_difference": 0.00000604062584309487,
+          "angular_primitive_vs_radial_frame": 0.0003922989646251436,
+          "angular_frame_position_compatibility": 0.003520181653647724,
+          "quaternion_norm_defect": 8.43769498715119e-15,
+          "z_range": [
+            0.029855911938511358,
+            0.029999934481109262
+          ],
+          "min_C": 0.20127915539527602,
+          "min_frenet_margin": 0.964261919379737,
+          "sampled_max_principal_from_form": 9.80785365611064
+        },
+        {
+          "s": 0.04,
+          "relative_metric_sample": 0.0008802838258545886,
+          "angular_primitive_gram": 0.000020918059647035692,
+          "observed_original_frenet_velocity_defect": 0.024644865005260645,
+          "observed_original_frenet_margin": 0.9157517426719904,
+          "observed_minimum_latitude_curvature": 0.18870435066796556,
+          "angular_vs_radial_position_difference": 0.00000917642471396041,
+          "angular_primitive_vs_radial_frame": 0.0005094523102774084,
+          "angular_frame_position_compatibility": 0.006331988432735844,
+          "quaternion_norm_defect": 1.354472090042691e-14,
+          "z_range": [
+            0.039591059954074914,
+            0.03999981660149514
+          ],
+          "min_C": 0.19782347739375467,
+          "min_frenet_margin": 0.9286738418998961,
+          "sampled_max_principal_from_form": 9.847546712739373
+        }
+      ],
+      "warped_inlet_position_error_3072": 0.0000026774157536436585
+    },
+    {
+      "N": 1024,
+      "delta": 0.0645,
+      "upScale": 0.8,
+      "steps": 981,
+      "initialArcResidual": 2.9976021664879227e-15,
+      "records": [
+        {
+          "s": 0,
+          "relative_metric_sample": 0.00001666294621949227,
+          "angular_primitive_gram": 2.220446049250313e-16,
+          "observed_original_frenet_velocity_defect": 4.440892098500626e-16,
+          "observed_original_frenet_margin": 1,
+          "observed_minimum_latitude_curvature": 0.2013743279553135,
+          "angular_vs_radial_position_difference": 2.2654528216547939e-7,
+          "angular_primitive_vs_radial_frame": 6.280369834735101e-16,
+          "angular_frame_position_compatibility": 0.0002032942801099722,
+          "quaternion_norm_defect": 4.440892098500626e-16,
+          "z_range": [
+            0,
+            0
+          ],
+          "min_C": 0.20487031128485697,
+          "min_frenet_margin": 1,
+          "sampled_max_principal_from_form": 9.52879507410678
+        },
+        {
+          "s": 0.005,
+          "relative_metric_sample": 0.000016178751822739996,
+          "angular_primitive_gram": 3.462159218020217e-8,
+          "observed_original_frenet_velocity_defect": 0.00012564403070376357,
+          "observed_original_frenet_margin": 0.9999679926835857,
+          "observed_minimum_latitude_curvature": 0.20140381729913812,
+          "angular_vs_radial_position_difference": 2.2575141218978637e-7,
+          "angular_primitive_vs_radial_frame": 0.000004000845959139018,
+          "angular_frame_position_compatibility": 0.00020378911292562456,
+          "quaternion_norm_defect": 1.9984014443252818e-15,
+          "z_range": [
+            0.004999988187279504,
+            0.0049999999945333174
+          ],
+          "min_C": 0.2048829793242333,
+          "min_frenet_margin": 0.9999690713639383,
+          "sampled_max_principal_from_form": 9.52362345215684
+        },
+        {
+          "s": 0.01,
+          "relative_metric_sample": 0.000010075954635920523,
+          "angular_primitive_gram": 1.822540951346398e-7,
+          "observed_original_frenet_velocity_defect": 0.0007152858606817747,
+          "observed_original_frenet_margin": 0.998909426155931,
+          "observed_minimum_latitude_curvature": 0.2017225128640462,
+          "angular_vs_radial_position_difference": 2.131587370786192e-7,
+          "angular_primitive_vs_radial_frame": 0.00002305308191236951,
+          "angular_frame_position_compatibility": 0.00021350446503670518,
+          "quaternion_norm_defect": 2.9976021664879227e-15,
+          "z_range": [
+            0.009999094431883411,
+            0.009999999580861237
+          ],
+          "min_C": 0.20487173968859262,
+          "min_frenet_margin": 0.9989437728007803,
+          "sampled_max_principal_from_form": 9.523222227727194
+        },
+        {
+          "s": 0.02,
+          "relative_metric_sample": 0.00004952184031235841,
+          "angular_primitive_gram": 9.116671104262166e-7,
+          "observed_original_frenet_velocity_defect": 0.001996839168200433,
+          "observed_original_frenet_margin": 0.9875104006663509,
+          "observed_minimum_latitude_curvature": 0.2028635851717691,
+          "angular_vs_radial_position_difference": 5.3656247464775e-7,
+          "angular_primitive_vs_radial_frame": 0.00005416905621389296,
+          "angular_frame_position_compatibility": 0.0004322721652180125,
+          "quaternion_norm_defect": 4.440892098500626e-15,
+          "z_range": [
+            0.019971000087997445,
+            0.019999986578430606
+          ],
+          "min_C": 0.20437513019388895,
+          "min_frenet_margin": 0.9878400721411601,
+          "sampled_max_principal_from_form": 9.521293493528082
+        },
+        {
+          "s": 0.03,
+          "relative_metric_sample": 0.00017351140153060626,
+          "angular_primitive_gram": 0.0000018725420620091418,
+          "observed_original_frenet_velocity_defect": 0.002537418895402955,
+          "observed_original_frenet_margin": 0.9634519518038056,
+          "observed_minimum_latitude_curvature": 0.20259540685722632,
+          "angular_vs_radial_position_difference": 0.000001106516354747448,
+          "angular_primitive_vs_radial_frame": 0.00006662516670321486,
+          "angular_frame_position_compatibility": 0.0008681495132996446,
+          "quaternion_norm_defect": 6.772360450213455e-15,
+          "z_range": [
+            0.029855911938414713,
+            0.029999933380193498
+          ],
+          "min_C": 0.2012791553943673,
+          "min_frenet_margin": 0.9642619193794261,
+          "sampled_max_principal_from_form": 9.528872491419659
+        },
+        {
+          "s": 0.04,
+          "relative_metric_sample": 0.00037530323016562463,
+          "angular_primitive_gram": 0.0000033127780378417734,
+          "observed_original_frenet_velocity_defect": 0.002859406949316778,
+          "observed_original_frenet_margin": 0.9274432252344096,
+          "observed_minimum_latitude_curvature": 0.20334026794163768,
+          "angular_vs_radial_position_difference": 0.0000016987970861864177,
+          "angular_primitive_vs_radial_frame": 0.0000822407072812413,
+          "angular_frame_position_compatibility": 0.001511393411973784,
+          "quaternion_norm_defect": 6.439293542825908e-15,
+          "z_range": [
+            0.03959105995387405,
+            0.03999981149037741
+          ],
+          "min_C": 0.1978232483613752,
+          "min_frenet_margin": 0.9286736885223531,
+          "sampled_max_principal_from_form": 9.519975705805981
+        }
+      ],
+      "warped_inlet_position_error_3072": 1.4768514665096524e-7
+    },
+    {
+      "N": 2048,
+      "delta": 0.0645,
+      "upScale": 0.8,
+      "steps": 1957,
+      "initialArcResidual": 2.9976021664879227e-15,
+      "records": [
+        {
+          "s": 0,
+          "relative_metric_sample": 2.1280695672309946e-7,
+          "angular_primitive_gram": 2.220446049250313e-16,
+          "observed_original_frenet_velocity_defect": 4.440892098500626e-16,
+          "observed_original_frenet_margin": 1,
+          "observed_minimum_latitude_curvature": 0.20448014107559012,
+          "angular_vs_radial_position_difference": 2.09489901977475e-9,
+          "angular_primitive_vs_radial_frame": 6.280369834735101e-16,
+          "angular_frame_position_compatibility": 0.000010348648384701725,
+          "quaternion_norm_defect": 4.440892098500626e-16,
+          "z_range": [
+            0,
+            0
+          ],
+          "min_C": 0.20487031128485697,
+          "min_frenet_margin": 1,
+          "sampled_max_principal_from_form": 9.52879507410678
+        },
+        {
+          "s": 0.005,
+          "relative_metric_sample": 2.0024229068895785e-7,
+          "angular_primitive_gram": 1.3767399277593866e-9,
+          "observed_original_frenet_velocity_defect": 0.000013841175966276954,
+          "observed_original_frenet_margin": 0.9999689551775961,
+          "observed_minimum_latitude_curvature": 0.20450208461168934,
+          "angular_vs_radial_position_difference": 2.3366724349187644e-9,
+          "angular_primitive_vs_radial_frame": 3.4130803272964047e-7,
+          "angular_frame_position_compatibility": 0.000010886925151445992,
+          "quaternion_norm_defect": 3.885780586188048e-15,
+          "z_range": [
+            0.00499998818727951,
+            0.004999999994533311
+          ],
+          "min_C": 0.20488297932423283,
+          "min_frenet_margin": 0.9999690713639383,
+          "sampled_max_principal_from_form": 9.52362115166224
+        },
+        {
+          "s": 0.01,
+          "relative_metric_sample": 8.747462711464475e-8,
+          "angular_primitive_gram": 5.47134742779947e-9,
+          "observed_original_frenet_velocity_defect": 0.00007928113805589773,
+          "observed_original_frenet_margin": 0.9989406785306881,
+          "observed_minimum_latitude_curvature": 0.20467651853077504,
+          "angular_vs_radial_position_difference": 7.116709114086613e-9,
+          "angular_primitive_vs_radial_frame": 0.000001911187030991545,
+          "angular_frame_position_compatibility": 0.00002164818604033087,
+          "quaternion_norm_defect": 5.329070518200751e-15,
+          "z_range": [
+            0.009999094431883484,
+            0.009999999580860584
+          ],
+          "min_C": 0.2048717396885889,
+          "min_frenet_margin": 0.9989437728007802,
+          "sampled_max_principal_from_form": 9.523194028626152
+        },
+        {
+          "s": 0.02,
+          "relative_metric_sample": 0.000002487711358715205,
+          "angular_primitive_gram": 2.96561724266333e-8,
+          "observed_original_frenet_velocity_defect": 0.00023431373666057717,
+          "observed_original_frenet_margin": 0.9878033158376612,
+          "observed_minimum_latitude_curvature": 0.2052851152247256,
+          "angular_vs_radial_position_difference": 3.756211690611404e-8,
+          "angular_primitive_vs_radial_frame": 0.0000029754754821228587,
+          "angular_frame_position_compatibility": 0.00009022802160791183,
+          "quaternion_norm_defect": 7.105427357601002e-15,
+          "z_range": [
+            0.01997100008803458,
+            0.01999998657829537
+          ],
+          "min_C": 0.20437513019405365,
+          "min_frenet_margin": 0.9878400721411795,
+          "sampled_max_principal_from_form": 9.521874318182094
+        },
+        {
+          "s": 0.03,
+          "relative_metric_sample": 0.000007347030008965047,
+          "angular_primitive_gram": 1.1979097655544478e-7,
+          "observed_original_frenet_velocity_defect": 0.0003343995040960981,
+          "observed_original_frenet_margin": 0.9641555135380507,
+          "observed_minimum_latitude_curvature": 0.20457403354692627,
+          "angular_vs_radial_position_difference": 4.9021345163685914e-8,
+          "angular_primitive_vs_radial_frame": 0.0000023862488051274755,
+          "angular_frame_position_compatibility": 0.00012673140686818955,
+          "quaternion_norm_defect": 7.882583474838611e-15,
+          "z_range": [
+            0.029855911938537944,
+            0.02999993338152794
+          ],
+          "min_C": 0.20127915539535146,
+          "min_frenet_margin": 0.964261919379763,
+          "sampled_max_principal_from_form": 9.518761108715614
+        },
+        {
+          "s": 0.04,
+          "relative_metric_sample": 0.00001498005540207582,
+          "angular_primitive_gram": 2.1817179465778916e-7,
+          "observed_original_frenet_velocity_defect": 0.0003968441117829759,
+          "observed_original_frenet_margin": 0.9284786517620304,
+          "observed_minimum_latitude_curvature": 0.20480687448232665,
+          "angular_vs_radial_position_difference": 5.167969116346604e-8,
+          "angular_primitive_vs_radial_frame": 0.0000026299980009091867,
+          "angular_frame_position_compatibility": 0.0001356081533567032,
+          "quaternion_norm_defect": 9.992007221626409e-15,
+          "z_range": [
+            0.03959105995412831,
+            0.03999981149966718
+          ],
+          "min_C": 0.19782312833783594,
+          "min_frenet_margin": 0.928673608145248,
+          "sampled_max_principal_from_form": 9.5136942376786
+        }
+      ],
+      "warped_inlet_position_error_3072": 2.6254382537920857e-9
+    },
+    {
+      "N": 4096,
+      "delta": 0.0645,
+      "upScale": 0.8,
+      "steps": 3912,
+      "initialArcResidual": 2.9976021664879227e-15,
+      "records": [
+        {
+          "s": 0,
+          "relative_metric_sample": 2.1479212852781875e-9,
+          "angular_primitive_gram": 2.220446049250313e-16,
+          "observed_original_frenet_velocity_defect": 5.551115123125783e-16,
+          "observed_original_frenet_margin": 1,
+          "observed_minimum_latitude_curvature": 0.20486946587056093,
+          "angular_vs_radial_position_difference": 6.478522843540154e-12,
+          "angular_primitive_vs_radial_frame": 6.280369834735101e-16,
+          "angular_frame_position_compatibility": 2.7718383815068525e-8,
+          "quaternion_norm_defect": 4.440892098500626e-16,
+          "z_range": [
+            0,
+            0
+          ],
+          "min_C": 0.20487030653624258,
+          "min_frenet_margin": 1,
+          "sampled_max_principal_from_form": 9.52879507410678
+        },
+        {
+          "s": 0.005,
+          "relative_metric_sample": 1.9570250437236094e-9,
+          "angular_primitive_gram": 2.7699005760999484e-11,
+          "observed_original_frenet_velocity_defect": 2.9835831150265636e-8,
+          "observed_original_frenet_margin": 0.9999690711682718,
+          "observed_minimum_latitude_curvature": 0.2048851921524974,
+          "angular_vs_radial_position_difference": 1.662370254586759e-11,
+          "angular_primitive_vs_radial_frame": 1.0701498880845221e-8,
+          "angular_frame_position_compatibility": 6.455128752891457e-8,
+          "quaternion_norm_defect": 5.10702591327572e-15,
+          "z_range": [
+            0.004999988187272159,
+            0.004999999994533893
+          ],
+          "min_C": 0.2048829793242329,
+          "min_frenet_margin": 0.9999690713639383,
+          "sampled_max_principal_from_form": 9.523765220788718
+        },
+        {
+          "s": 0.01,
+          "relative_metric_sample": 2.3923916369468665e-9,
+          "angular_primitive_gram": 9.19439356613076e-11,
+          "observed_original_frenet_velocity_defect": 1.7456451059428263e-7,
+          "observed_original_frenet_margin": 0.9989437659274149,
+          "observed_minimum_latitude_curvature": 0.20497543736227758,
+          "angular_vs_radial_position_difference": 1.645373708873934e-10,
+          "angular_primitive_vs_radial_frame": 5.4605469366269565e-8,
+          "angular_frame_position_compatibility": 6.762726677501516e-7,
+          "quaternion_norm_defect": 7.993605777301127e-15,
+          "z_range": [
+            0.009999094431883461,
+            0.00999999958087112
+          ],
+          "min_C": 0.20487173968858857,
+          "min_frenet_margin": 0.9989437728007802,
+          "sampled_max_principal_from_form": 9.523215139006485
+        },
+        {
+          "s": 0.02,
+          "relative_metric_sample": 8.967576142599171e-8,
+          "angular_primitive_gram": 2.439456808934466e-9,
+          "observed_original_frenet_velocity_defect": 0.0000014777596123675916,
+          "observed_original_frenet_margin": 0.9878399728554175,
+          "observed_minimum_latitude_curvature": 0.20559430357305353,
+          "angular_vs_radial_position_difference": 6.315919256526858e-10,
+          "angular_primitive_vs_radial_frame": 3.797313181916491e-8,
+          "angular_frame_position_compatibility": 0.0000021856579632809043,
+          "quaternion_norm_defect": 1.3766765505351941e-14,
+          "z_range": [
+            0.019971000088028996,
+            0.019999986578294594
+          ],
+          "min_C": 0.20437513019402972,
+          "min_frenet_margin": 0.9878400721411766,
+          "sampled_max_principal_from_form": 9.521878921393954
+        },
+        {
+          "s": 0.03,
+          "relative_metric_sample": 3.273342543964948e-7,
+          "angular_primitive_gram": 5.846111808622546e-9,
+          "observed_original_frenet_velocity_defect": 0.000005746630993934584,
+          "observed_original_frenet_margin": 0.9642614380790288,
+          "observed_minimum_latitude_curvature": 0.2048769749195436,
+          "angular_vs_radial_position_difference": 9.312502327622234e-10,
+          "angular_primitive_vs_radial_frame": 4.779302955609067e-8,
+          "angular_frame_position_compatibility": 0.000002554359621551378,
+          "quaternion_norm_defect": 1.2878587085651816e-14,
+          "z_range": [
+            0.029855911938519566,
+            0.029999933381593975
+          ],
+          "min_C": 0.20127912049141158,
+          "min_frenet_margin": 0.9642619074279993,
+          "sampled_max_principal_from_form": 9.518978054185819
+        },
+        {
+          "s": 0.04,
+          "relative_metric_sample": 7.162013621743665e-7,
+          "angular_primitive_gram": 9.555235850164399e-9,
+          "observed_original_frenet_velocity_defect": 0.000012852576487187382,
+          "observed_original_frenet_margin": 0.9286720637863395,
+          "observed_minimum_latitude_curvature": 0.20508436250240766,
+          "angular_vs_radial_position_difference": 1.3242068180882181e-9,
+          "angular_primitive_vs_radial_frame": 5.697196497586189e-8,
+          "angular_frame_position_compatibility": 0.0000037239143077460573,
+          "quaternion_norm_defect": 1.3988810110276972e-14,
+          "z_range": [
+            0.03959105995409052,
+            0.03999981149975829
+          ],
+          "min_C": 0.19782312833777058,
+          "min_frenet_margin": 0.9286736081452043,
+          "sampled_max_principal_from_form": 9.513699725466005
+        }
+      ],
+      "warped_inlet_position_error_3072": 1.0192841787605371e-10
+    }
+  ]
+}
