@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-projective-four-torsion.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-moving-branch-physical-rows.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -52,11 +52,13 @@ R1241：原双零 iff T_N=T_m=0 iff T_N..T_(5N+3)全零。R1247/48/51的完整p�
 
 [R1319](results/R1319-original-single-elliptic-translation-rows-and-full-adjacent-Cartier-forcing.md)：同一E₁上R=φ²−9ρ²x^p实际deg m，A_n(T)=C(R(x+T)^nω₁)的交错值/导数首非零位恰1+3d；d≥2 iff n1..3六读数全零。完整Ψ/Y₄给有界b♯∈k[T³]、deg≤3N，e0时精确三重零且首单位；±5/±7原列首插入单位、±3裸列及A₁⁽⁴⁾修正全保。此平移单位不代原Picard K₄。
 
+[R1322](results/R1322-original-moving-branch-Fourier-Picard-rows-and-fourth-coefficient.md)：实际H_λ=1+x³−λx²、μ=u₀λ通过g_−/g_+^p=g_Q接原f_μ=(U−μ)^m。完整第一行锁T_μ、E_μ两个槽；同一A=x^pΨ/Y₄∈k[x³]支付一般μ第四行的CT∞第5p−1槽及40vE_μ/3。T_μ首μ²=d₀/(4v²)，E_μ首μ³=−(2e+δd₀/v)/(24v²)，e0时较低实际源给单位；不移槽成Φ(U^m)四阶非零。
+
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 
-[R1179 §§14–15](results/R1179-original-Gaussian-CM-norm-and-middle-Tate-moments.md)先作原q_i²低阶Weil收缩再取纯Tate幂，现付全部奇3≤s≤p−2的c_s=βE_(s−1)Bp−s/(2sC^(s−1))，包括m₀=(p−1)/2。新取原CM α≡1 mod12、n=Nα非平方，真实一般isogeny θ_α有κ=n−n^(−m₀+1)=2n单位；全ray norm/同根/全嵌入与原normal保同一常数。先K后restrict原局部F，不添2。完整Z_p已统一含principal及−βTU^(p−3)/3+βU^(p−2)/6两carry；不除Euler/Bernoulli。principal差仍无mask，低偶R仍乘原(1−B_(p+1−2R)^(p−1))；完整Fay/邻行与actual共同纤维继续。
+R1179 §§14–15原q_i²低阶Weil收缩、全部奇3≤s≤p−2的c_s=βE_(s−1)Bp−s/(2sC^(s−1))（含m₀=(p−1)/2）、实际CM α≡1mod12/isogeny θ_α及κ=2n单位已付。full ray norm/同根/全嵌入与normal共常数；先K后restrict原局部F不添2。全部Z_p含principal、−βTU^(p−3)/3+βU^(p−2)/6两carry，principal差无mask，低偶R仍乘原1−B_(p+1−2R)^(p−1)；不反除Euler/Bernoulli，完整Fay/邻行/真实共同纤维仍待。逐式沿[前态](open-archive-2026-11-29-before-moving-branch-physical-rows.md)及原文。
 
-R1179 §§1–12的J4/J6/J8、T3/T5/T7与bad Bp−7/good Bp−5下Hankel det−T5²均保原尺度；它不是Δlow。R1135两twist统一z∈Fp，actual-good代数仅d非零平方余对待排；真实向量场闭性未付。R1127/29的跨盘unit及线性多nonconstant不代盘内高度/注入。
+R1179 §§1–12的J4/J6/J8、T3/T5/T7和bad Bp−7/good Bp−5时Hankel det−T5²保原尺度，不代Δlow。R1135两twist共z∈Fp、actual-good仅d非零平方余待排，真实向量场闭性未付；R1127/29跨盘单位和线性多nonconstant不代盘内高度/注入。
 
 [R1154](results/R1154-original-Gaussian-first-profile-and-joint-finite-Gauss-moments.md)/[R1161](results/R1161-original-Gaussian-all-row-Bol-Legendre-transport.md)：原Qν/carry/3Bp−3/8、全good同权Bol/Cartier/有限log与实际差Res_G r_s dlog(Y_c/Y_c′)已付；保其它SS/Y根trace、低偶余核及真实尺度。p1019仅否无条件旁零，不扩扫；∞已排，Hecke不自动保Gaussian余核，跨盘unit不代盘内注入。
 

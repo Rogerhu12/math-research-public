@@ -192,3 +192,11 @@
 - 根亲读Dokchitser原Theorem(2)，核j=4v³(8−v)、h=t/(2v)、整h及整Pell条件；实k以j>1728排不满模四，但保χ_K=sign₂·χ_i，未误套虚纠缠。候选b6e7569b8b2b1bf0c99d41563b4599af17f3002a全文通过，无数学程序。H/open前态逐字归档，压缩旧O0来源但不撤其未付条件。
 - 上一真实pull回执维护已推d52715f8a18ffac9e901cab0db4e1dee24c78bb4，唯一父0f130787b674a76b144d00893547e9bf0940df05（2026-11-29 05:57:03 UTC），首次成功、两README/本课题空diff。真实已读仍05:53:08Z、1a95b15a01ea6361f8d6b60788c5ccfb8a82fc8b，下次≤06:53:08Z。
 - 本push规则：本次R1321 API第1次安全快进；真实main 15f86595e5db6efb1749e48e77e633eb397b0a26（2026-11-29 06:00:20 UTC），对父d52715f8a18ffac9e901cab0db4e1dee24c78bb4比两README/本课题差异为空。唯一父、expected_sha及force=false；拒绝即读新head比较重建。API非pull；最近真实终端pull为05:53:08Z，主目标OPEN。
+
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1322 移动分支的原物理Fourier边界与第四行
+
+- 根由sqrt(u₀)=2γ/s、旧genus4坐标核g±=z₀η±及g_−/g_+^p=g_Q，f_μ始终在原L((p−1)O)。一般λ先在可分光滑函数域算，系数多项式后专门化；相对twist参数λ^p与标量线性各保。回读R1061.65–67原kernel及R0 chord，σ:Y₄→−Y₄的两marked行全部号准确；第一行bar h=2v/(3u₀^p x′)保T_μ的第三类槽。
+- 同一A=x^pΨ/Y₄的有限ODE、两个原U/V零点、度数界与两个全Cartier槽逐式核。四次Leibniz中H₂/H₃/H₄由原Riccati直接推，反射加权后t₀..t₄全部保留；∞取Laurent常数项而非一般有正幂时误取有限极限，唯5p−1槽及40vE/3准确。低μ系数由原∇、normal d₀和±6相邻列独立核，target修正始μ^p未进低阶。仅给较低U源的真实单位，未用它替原Um四阶K₄。
+- 候选09ab709750079eb7d0f9a377f0ddada2e6eea58c全文通过，补Φ为原t_f线性相对延拓的记号；全文纸核，无数学程序。H/open前态逐字归档，旧O1/O2接口压缩不撤任何边界。上一条R1321已推5f6e08ea545147e35c82bf9b3e198ff3df13970e，唯一父15f86595e5db6efb1749e48e77e633eb397b0a26（2026-11-29 06:00:20 UTC），两README/本课题空diff，首次成功。
+- 本push规则：本次R1322 API第1次安全快进；真实main 535dd1cc6f3d5c20ffdaea75793c2534665e2aba（2026-11-29 06:03:01 UTC），对父5f6e08ea545147e35c82bf9b3e198ff3df13970e比两README/本课题差异为空。唯一父、expected_sha及force=false；拒绝即读新head比较重建。API非pull；最近真实终端pull为05:53:08Z，主目标OPEN。

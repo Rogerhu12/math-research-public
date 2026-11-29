@@ -1,5 +1,7 @@
 # 结论索引
 
+- **[R1322](results/R1322-original-moving-branch-Fourier-Picard-rows-and-fourth-coefficient.md)**：真实移动U−μ分支接原Fourier核，T_μ/E_μ双行和一般第四Picard行保全部第三类项；同一A多项式给精确系数槽及较低源单位。
+
 - **[R1321](results/R1321-original-projective-four-torsion-sextic-and-entangled-discriminant.md)**：原三商重合整j的满模四六次域给D≥p^(4/3)/64，支付奇D及v₂(m)≥3全部dyadic相位；剩余相位和整Pell支明确保留。
 
 - **[R1316](results/R1316-original-Mobius-period-global-principal-parts-and-Cartier-adjoint.md)**：原完整Möbius周期的唯一全局主部、单极系数零与exact微分；同一Q的全部SS Frobenius伴随移到原CM点，最后I/pI行仍待。
