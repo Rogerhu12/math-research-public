@@ -1,0 +1,35 @@
+{
+  "scope": "One independent R343 actual long sleeve. One 6144 native initialization and one 512-span reconstruction for both directed consumers.",
+  "revision": 1,
+  "driver": "3f95_strong_long_negative_ci.py",
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "mpmath": "1.3.0",
+    "threads": 1
+  },
+  "physical": {
+    "fullSpectrumSHA256": "03d71995f95903cffdb55feb00fc7301555226466895417ad9c3ed788648c6cc",
+    "quarticInitialTraceSHA256": "a12c05c108febef29fae707f90acaa3814424bb01742d892648a5aac654b632d",
+    "registeredEndpointNPZ": "ca48686ce49473de177a853ec44e992098760cad1cf74d9c203542c3dc2ee7a0",
+    "packaging": "Report the actual endpoint NPZ hash. Accept the mathematical jets only if its two radial rows agree byte-for-byte with the hash-verified full stream."
+  },
+  "consumers": [
+    {
+      "scope": "continuous Gram",
+      "angularCells": 16384,
+      "radialSpans": 512,
+      "tangentPanels": 4096
+    },
+    {
+      "scope": "continuous sleeve geometry",
+      "angularCells": 8192,
+      "radialSpans": 512,
+      "positionPanels": 8192,
+      "curvatureWall": 8.84
+    }
+  ],
+  "outputs": "Runner temporary files only. Short scalar results, source and receipt SHA-256 in the run log. No data or Actions artifacts are uploaded.",
+  "standaloneClosedReachClaim": false
+}
