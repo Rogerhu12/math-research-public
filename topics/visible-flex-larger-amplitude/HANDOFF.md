@@ -41,4 +41,4 @@ root于2026-11-29 07:04:53 UTC实际git pull --rebase至`b4675d90c385ed8cbfd678a
 <!--run100-screened-physical-two-rim-tori-->100 [实测](notes/run100-screened-physical-two-rim-tori-46234388745-1.json) 双README真pull 0de4d5a241bf004179c1b2c74d556c0859e39bea
 <!--run99-safe-five-arc-physical-torus-->99 [实测](notes/run99-safe-five-arc-physical-torus-46232275499-1.json) 双README真pull a02d92a1d29735ce646faf857484b93ff7f5fa33
 <!--run98-harmonic-two-rim-registered-torus-->98 [实测](notes/run98-harmonic-two-rim-registered-torus-46230827947-1.json) 双README真pull 2461e1c7e65ba474e658c8588611b591bbb653fb
-<!--run105-finite-polynomial-core-torus-->105 [实测](notes/run105-finite-polynomial-core-torus-46235375156-1.json) 双README真pull 81576294f5aea4dfcd814fbe2f3c943a289d2294
+<!--run105-finite-polynomial-core-torus-->105 [实测](notes/run105-finite-polynomial-core-torus-46235375156-1.json) 双README真pull 66775d3867a287841bfaf4058fc06670a3c7474c
