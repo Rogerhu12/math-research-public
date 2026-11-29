@@ -171,3 +171,5 @@ MCAP/MSRC/PFIELD等全部原tail/metric/cap D²、receiver、强源/mean/phase�
 **R150-MIXEDRIMS**：新RULED真实annulus两口均保同一度量、完整位置/标架/二形Cauchy迹与周向period，可经同一变型metric延拓到真正随t变的正曲率小片；解析中心与严格负buffer唯一性粘接。仍有两人工边界，闭合与新边界reach未付。
 
 **R150-FARHIGH**：同实际Qb、保独立mean与全physical角，已付正high≥65/mean再实消整个选定非mean远高度函数；单位高度的真实cut全even迹<26，返回<2^-31223190、逆≤1+2^-31223189。余128径向场、其真实Robin/负核/world/span和非线性同态门仍须解。
+
+**R150-POSWORLD**：同一selected Qb/SCAP/单一world下，strictν与共同竖平移在已解正high65/mean/far块的直接列恰零。故先实消此块保原cP∈(.038736784,.038768096)、cH∈(-.02547,-.02513)与三角pivot；一般P_X/H_X、非mean相位、第四Robin和负waist仍保。

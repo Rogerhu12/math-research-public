@@ -251,3 +251,7 @@ results.md的R150前完整索引移至同层results-before-R150.md，保持<100K
 2026-11-29 13:05:48 UTC — **R150-FARHIGH**
 
 同实际Qb、保独立mean与全physical角，已付正high≥65/mean再实消整个选定非mean远高度函数；单位高度的真实cut全even迹<26，返回<2^-31223190、逆≤1+2^-31223189。余128径向场、其真实Robin/负核/world/span和非线性同态门仍须解。 FHC.1同Qb已入SCAP.3双值域；原long图真正只需rb=2^-60/B1=16rb的零宽operand，未由Sobolev假设推正strip。实际H^1/2↔H^-1/2能量trace含mean原独立列，整函数反馈保原单位。
+
+2026-11-29 13:08:25 UTC — **R150-POSWORLD**
+
+同一selected Qb/SCAP/单一world下，strictν与共同竖平移在已解正high65/mean/far块的直接列恰零。故先实消此块保原cP∈(.038736784,.038768096)、cH∈(-.02547,-.02513)与三角pivot；一般P_X/H_X、非mean相位、第四Robin和负waist仍保。 同原源/角/mean/δ*全保，严格只消已经证明的完整正high/mean/far块；其余全物理低/负与非线性族仍未完成。
