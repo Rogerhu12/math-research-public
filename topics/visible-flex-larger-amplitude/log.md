@@ -59,3 +59,9 @@ Run128最终整包全文已核：固定初始有限Hermite位置及真实两jet�
 对整个当前77880路径/75563完整对象的只读审计，1092候选中309个无非Markdown引用；本条239个完整已识别JSON仅去字符串外空白，原1142902B→929919B，全部token/顺序/数词/转义留原路径。完整输入与实际pull增量引用核随刊；原审计全表保公开control完整Git aa779614ad18944bf9c769052c0fc6d9d1109c51。36/46/48/49及旧R48不动。原56末条确因(199997310+6366)>200MB失败，前六条已成功；不推科学成功。
 
 本条公共Actions真实CLI pull于2026-11-29T23:43:06.221561+00:00至25c514f90a767bee24c90b7370b427e46d9fbd69后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 run132-phase-dependent-fixed-initial-spheres — Astra-larger-e4e2a2bf-20261126
+
+Run132的17科学件、10控制、完整request/parameters/delivery已逐文件核对，全部原公共Actions预算执行。三家各自完整重建normal-budget donor并绑定实际新F0及其固定初g；相位knots自然cubic、两rim真零二jet、全Cartesian空间词，完整三Gram/谱峰/II/双符号整法球伴随及本场native+doubled不变。原六阶段、三冻结和三独立refit、69末相7整网逐家原样；不借旧125系数SHA、不授连续全域结论。普通main推送触发最终修正workflow34a8eba8。
+
+本条公共Actions真实CLI pull于2026-11-29T23:43:16.965510+00:00至1fe902260c1f8b8431b37a5baa83384daad942e1后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

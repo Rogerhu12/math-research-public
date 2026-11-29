@@ -15,3 +15,5 @@
 - [R1062完整论证](R1062-all-phase-ordered-normal-balls-of-two-registered-rigid-pieces-reduce-to-static-spatial-tests.md)：125/131两块刚性注册的整像法球可精确消掉全时间：两方向×两法签半圆极值逐式，所有静态片内对与C²缝邻域责任、最近点唯一论证完整。125正常预算有限法球和II归一值略过.03，连续空间和fullg仍欠；132动态场不误用该静态化。
 
 - [239原JSON全token保留](../notes/2026-11-29-all-remaining-json-current-reference-census.json)：全当前树引用核、原整身份及严格去空白变换；全部科学数据保留。
+
+- [Run132完整原预算交付](../computations/run132-phase-dependent-fixed-initial-spheres-delivery.json)：每家真实重建固定g0，独立相位三维词及完整法球/闭球终场；实际结果待原note。
