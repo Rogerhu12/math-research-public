@@ -87,3 +87,7 @@
 ## R887：全盘支持与仅一个扇片的真实障碍
 
 [完整证明](R887-whole-disk-support-and-the-single-fan-obstruction-on-the-center-first-sphere.md)。两整物理平盘+平唇的每个真实边界点经材料长L肩连指定中央口；flat C²线性高度凸包原理（含affine域）给整个盘像⊂conv(真中央口)+闭L球。非零II点的实际直母线延到第一次真实边界，保指定label的完整向量限制。仅一个scaled fan开扇的非零κ真lip两jet即迫向内母线轴向速√(1−m²)，材料长>.02609（实际可>.089），末准长<.00463，已矛盾；不须另一扇固定，精确类不越界至1e−6。94两自由帽四肩仍为开放联合边界问题。
+
+## R888：双rim屏蔽能量与真实物理形变导数
+
+[完整证明](R888-screened-boundary-loads-and-an-actual-physical-shape-derivative-on-both-lips.md)。两条独立标号边界的全Dirichlet响应在真实边界固定材料diffeo下不变；零屏蔽丢掉共形因子，正屏蔽及实际面积保内部质量。给1e−6相对Gram必要Loewner界、同连续问题的primal/dual矩阵界（零屏蔽含独立常数径向通量）、Cartesian形状导数及其真实JVP/VJP，明确Ft减同一共享F0导数。有限Newton补偿仅在实际右逆/余项界成立下；不把有限响应闭合冒全Gram/全reach。100据此真正改变物理表面，再用98完整材料检验。
