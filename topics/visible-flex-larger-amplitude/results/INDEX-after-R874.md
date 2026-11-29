@@ -163,3 +163,7 @@
 ## R900 — 在真实全环面滚动与只用物理两jet的响应
 
 [完整证明](R900-rolling-the-actual-torus-curvature-measure-and-its-physical-shape-derivative.md)19637B/Git3967a2693a341e76c6f05f9f682b442108a69a6c。Y_x=P∂x、∇xP=0付径向Gram；A_x=bJP∂x、b_x=−Q，其中Q为实际Y拉回的两实体曲率测度差。两原函数界直接计实际初种子与源协变加速度，既不借另一材料图也不借∇K。共享F0和Ft真实两jet给δQ=dη及所有marked返回；C²,1极限付低正则，实际C²修图另付全Gram误差。两rim/open握/双period/degree/全像与全时法厚仍实付。primary Chitour–Kokkonen §5.2 Prop5.9/Def5.10已逐处核。
+
+## R904 — 同一 rolling 的面积控制其整剪切
+
+[完整证明](R904-the-signed-area-of-the-actual-rolling-map-determines-its-entire-shear.md)11810B/Gitc821d1c60c3b909e61386e47b37806d22feb0526。以真实源T0、w及ω有(wc)_x=wω(r−1)，r=1且首剪切0即三Gram全零；有限η、κ、首值给完整二阶算子矩阵和ε阈值。每个实际rolling cell的物理δ面积=实体trace体项+四真实边通量，Ft与改变的F0及固定area root皆付。有限积分cells必须再加真实时空模数和积分误差，不用别的配准图面积替代。实际C²修图与整闭像厚度继续。
