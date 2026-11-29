@@ -300,3 +300,7 @@ N_p=−Σ_T barρ(T)^p X(T)^(2p)y(T)S_{n−1}(x(T)³)，p=6n±1。
 ### R1067§153：规范第二层Weil根、两次真转移及额外野极
 
 原pW的规范第二层根F₂整存在，IΓ²杀其点值；单次转移保48驯留数并新增逐点6λ_dU(P_d)野留数，不能只用其总和为零。 [同编号全文](results/R1067-original-wild-weil-roots-and-drift-pairings.md)。
+
+### R1067§154：双近邻消齐野极与原投影份额的逐盘零
+
+双近邻严格收缩使所有野极比值整为一；参数族协变不能独投第一槽。真正native份额由原CB8逐盘为零，第八矩检测的其余角仍无原坏约束。 [同编号全文](results/R1067-original-wild-weil-roots-and-drift-pairings.md)。
