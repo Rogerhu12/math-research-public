@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原第p分布、横向张量与双F_Q的属二Cartier两行（已证明）**：[R1422](results/R1422-original-pth-distribution-transverse-tensor-and-genus-two-Cartier-rows.md)在同一H中以真实两处Ψ清极，得到[D,A]=2δ及横向响应2KΨ(P−T)的准确秩。双原输入张量的全部极/零和常数给行空间k[b]≤p、rank p+1；一次Cartier的两条真实属二行独立并有同一精确导数高度s=p−1−2q。q=1+3d仍在式中，尚未排d≥2。
+
 - **原首共振周期的Cartier有限行与临界最高极部（已证明身份；来源札记）**：[首共振札记](notes/2026-11-29-original-first-resonant-period-and-critical-high-pole.md)完整保留global Gauss carry，给[t^(p+1)]T/A=A₁((Q−1)T)(1)。有限PD与原CM字符支付target精度，原primitive把它读成e_(q−1)；在临界二维M_p中锁实际最高系数α=3mγ²A₁^−2((Q−1)T)(1)。另一低极系数β及真实Abel组合β/2−α仍未确定。
 
 - **原完整E[p−1]的theta等变、半点负相位与指定两槽（已证明）**：[R1421](results/R1421-original-full-prime-minus-one-theta-equivariance-and-fixed-half-point-phase.md)由同一刚化核在整个L((p−1)O)推精确平移与DFT；半点余类的实际Cartier反射锁Y=−X^(p)，偶基及系数在Fp²。所有原三挠网格分母为单位，原e/K₄准确由同一有限和的1/4阶导数读取；整体可逆性和反线性移位不替代两个指定读数的非同零。

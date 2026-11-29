@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-[完整前态](open-archive-2026-11-29-before-first-resonant-period.md)保原公式/source/pins/边界；[HANDOFF](HANDOFF.md)记同步。已登记项不重算。
+[完整前态](open-archive-2026-11-29-before-transverse-tensor.md)保原公式/source/pins/边界；[HANDOFF](HANDOFF.md)记同步。已登记项不重算。
 
 ## 原最低型：准确未付入口
 
@@ -63,6 +63,8 @@ R1410/1413的完整原式沿[完整前态](open-archive-2026-11-29-before-first-
 [R1419](results/R1419-original-moving-Fourier-contiguous-rows-and-third-ramified-arm.md)：原全µ双移行2gσAσ=E₀−(P/aσ^p)J₀，普通共同图µ=V_a/ψ−P；每臂异常图是原属二盖µ=(c/y)^p。真零度p²−2、两端各q、三二挠正支各p−1给完整有限交长p²−3p+1−2q。三行共零只在E_*超奇异的三个二挠负支，长2ord_wG(−a,w)，并不把其µ单根性当w单根。第三臂R度p−2、四个m分歧、µ₃商三临界值和原端点J₀单位均付；仍须d≤1，不能从交长/反向Cartier把低jet非同零读出。
 
 [R1421](results/R1421-original-full-prime-minus-one-theta-equivariance-and-fixed-half-point-phase.md)：同一Φ在完整E[p−1]上的精确Miller平移，半点余类θ₀给DFT；反射p阶极锁Y=−X^(p)、θ_j^(p²)=θ_-j。全部原三挠网格分母unit，Fp²偶基把Φf写成固定反线性移位，原1/4槽给e=−2vL₁及16ve+4δ²K₄=48bL₁+16b²L₄。R1326二挠先行不重记；仍须两有限和非同零，无有限域正性。
+
+[R1422](results/R1422-original-pth-distribution-transverse-tensor-and-genus-two-Cartier-rows.md)：原H的p分布两处清极后[D,A]=2δ，2KΨ(P−T)真实秩2(p−q+1−1_{q奇})。双原F_Q张量的四零图、准确C及完整行空间k[b]≤p给rank p+1；一次Cartier读同一属二纤维的两个真实升点，A/B独立且D^s A=−2^sc²b^p、D^s B=2^sc²，s=p−1−2q。精确高度仍含q=1+3d，不能从行满秩或一般ordinary推出d≤1。
 
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 
@@ -136,12 +138,7 @@ R1316完整L_λ及唯一原CM点主部K_λ、c₁0、λ³单位三角基已付�
 
 [原ML/Gauss边界](notes/2026-11-29-original-ML-logarithmic-boundary-and-Gauss-carry.md)已证明：β_bd=(u/r)db满足Cβ=β=dh/h，(C(fβ)/β)^p=f−∂^(p−1)f；原Kλ的gλ^pβ=r^(4n+2)Kλ(b^p)db/A²。最后安全Gauss C到h=(p−2)/3，κ_E(f₁DC−CDf₁)=−1−αJ、C(Jω/f₁²)=Q₀²ω/α，deg J=m<p。全部实际参数/极界保真；其它CM/SS/∞项未消，未付原I/pI共同根。
 
-[R1394](results/R1394-original-Mobius-raising-infinity-row-and-Hasse-boundary.md)：原R³K−∂λ³K的∞多项式Eλ、SS条件Eλ+∂λ³K∈(A³)、两p共振槽和同一N²/N³均沿[完整前态](open-archive-2026-11-29-before-Abel-next-p.md)与原文。原∂λ³Lλ=Res∞KλS_Tdb及t_𝕋=η保所有低∞行；β_A的真实Hecke特征不消原共同根。
-
-[R1397](results/R1397-original-KS-Bol-sources-and-canonical-quadratic-Hecke-twist.md)：原KS/Bol₂/Bol₃的全部source、尺度与Igusa primitive/极界沿[完整前态](open-archive-2026-11-29-before-nonreal-CM-neighbour.md)；二阶不扭、三阶必χ_p，S_Tβ_bd保(u³/r)^p。剩余Kλf₁⁴、pth补项及原I/pI共同根仍待，不能当R内闭合。
-
-[同尖Fourier/Hecke来源札记](notes/2026-11-29-original-cusp-Frobenius-and-finite-Hecke-readout.md)：原σ(q₆)=εq₆且ε^(p+1)=1，真Q系数为ε^j a_pj，Q²=U_p²。原∂λ³Lλ余行准确为C∞Σ_(1≤j≤3p−1,(j,3p)=1)j³k_(3p−j)a_j；φ₆^(−p)全部高尾因正阶不进该槽，偶j保留。a[j]在同一实际饱和order唯一，ϑ对偶张量给a_j(𝕌)=ε∞b[j]、a_j(𝕍)=ε∞a[j]_ev，因此在真正I/pI读ηa_ev−ξb，无假注入/删inactive。toral∂²(T/A)是原primitive，∂³才接有χ_p的Bol；未付的是固定原λ的共同根及指定CM行非零，不能从值零微分出额外约束。
-
+R1394/1397及[同尖札记](notes/2026-11-29-original-cusp-Frobenius-and-finite-Hecke-readout.md)的全公式/来源沿[完整前态](open-archive-2026-11-29-before-transverse-tensor.md)：原∞余行和SS补项未消，三阶Bol必扭χ_p、二阶不扭；同尖ε^(p+1)=1、Q²=U_p²。完整余行含全部j≤3p−1（偶j保留），真I/pI读ε∞(ηa_ev−ξb)，不得假注入R/p或删inactive。固定原λ共同根/指定CM行非零仍待，值零不能微分出新约束。
 
 [原Abel下一p层札记](notes/2026-11-29-original-Abel-next-p-upper-coefficients.md)：同一moving点深π^(3m)，模π^(a+e₀+1)的有限Picard log、全部p分母高尾和饱和对偶给真F(w) modp²次数≤m。高列[z_(q+h)/p]=3^(q+1)A₁²[z_h]/(4(3h+1))，q列由I/pI内L0消；完整一维角及V^p消槽给n+2…q全零。原几何μ3/六标记固定a，原u严格eigen迫v仅1mod3次，所以source已模p准确。临界n+1仍是二维Ω系数，1…n+1下一digits及真共同根商类未付；不以假提升或R/p代I/pI。
 
