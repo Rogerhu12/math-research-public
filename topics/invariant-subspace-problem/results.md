@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **纯证明／最后四个真实物理jet及完整十五jet梯度理想** — [R150-appendix-unit211-simple-B-last-four-physical-jets-and-complete-fifteen-jet-gradient-ideal.md](notes/R150-appendix-unit211-simple-B-last-four-physical-jets-and-complete-fifteen-jet-gradient-ideal.md)：显示P4/5/6与N3全ε误差及U原尺度；同一Wronskian恢复两mixedN；原节点/mean后8个Z与7个B条件普通等价全16+11梯度，剩余P二次/N常数以24·120·720·6h0³n0旧单位三角返回；无穷远、nil全保，非排空结论。
+
 - **纯证明／整个n=Q=0面的同m加权节点普通排除** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-zero-D-quadratic-moment-face-is-empty.md](notes/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-zero-D-quadratic-moment-face-is-empty.md)：保真实四点D交叉及六个加权系数，τ△(P−2N)+κhW=hW(2κ−1)C/18，旧hκW unit与同一个原m节点给1；整个n0中μQ unit，非n0全闭；零数学执行。
 
 - **实际成功／完整五原种子首次泛χ返回与175次必要覆盖** — [2026-11-29-unique-half-five-seed-generic-success-8542.md](notes/2026-11-29-unique-half-five-seed-generic-success-8542.md)：run46302352744/job141469891429，8.436962891s/0/62140KiB；全20列先形成，固定前4列目标1，六原完整ordinary，实际DEN177仅剥dchi²、C175保全部新零面；必要χΘ包络≤700，整域尚未运行。
