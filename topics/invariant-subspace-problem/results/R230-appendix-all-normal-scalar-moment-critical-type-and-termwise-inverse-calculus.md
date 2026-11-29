@@ -302,45 +302,13 @@ $$
 在 (22) 的情形，原弱返还给
 $N_jC^\ell x\rightharpoonup C^\ell x/2$，该列一致有界；固定紧算子将此弱收敛变为范数收敛。因此同一个 (25) 成立。此处的紧性作用在真实向量列上，不是把一个形式亚纯系数当成有界算子。
 
-**移动来源引理。** 更一般地，若 $p_j\to p\ne0$ 强，且每个
-$p_j\in\operatorname{Ran}C^{2^j+\ell}$，则
+**直接使用已登记的移动来源下界。** 原[可变奇阶来源稿 §1 引理 1](R267-appendix-moving-inverse-cost-and-variable-odd-square-factor-column-divergence.md)（原 blob `2a193099ae20dcd6f56d3924adcceaa067d120c4`）已经证明：若任意整数 $r_j\to\infty$，$p_j\to p\ne0$ 强，且每个 $p_j\in\operatorname{Ran}C^{r_j}$，则
+$\log\|C^{-r_j}p_j\|/r_j^4\to+\infty$。这里取 $r_j=2^j+\ell$，直接得到
 $$
 \frac{\log\|C^{-(2^j+\ell)}p_j\|}{(2^j+\ell)^4}\longrightarrow+\infty.
 \tag{26}
 $$
-证明仍用原 R267 §4 的实际柱窗
-$$
-U_{j,L}=\{b_j=\cdots=b_{j+L-1}=0\},\qquad L\ge1
-\quad\text{先固定}.
-$$
-该文已经给 $\|\mathbf1_{U_{j,L}}p\|\to2^{-L/2}\|p\|$。再由
-$\|\mathbf1_{U_{j,L}}(p_j-p)\|\le\|p_j-p\|\to0$，得到
-$$
-\|\mathbf1_{U_{j,L}}p_j\|\longrightarrow2^{-L/2}\|p\|>0.
-\tag{27}
-$$
-对同一个 $p_j$，收缩性和实际逆的唯一性给
-$$
-\begin{aligned}
-\|C^{-(2^j+\ell)}p_j\|
-&\ge\|C^{-2^j}p_j\|\\
-&\ge a_{j+L}^{-1}\|\mathbf1_{U_{j,L}}p_j\|.
-\end{aligned}
-\tag{28}
-$$
-第二行是 R267 的同一个真实权乘积下界；没有对移动向量使用未经支付的一致低位逼近。准确原权
-$$
--\log a_{j+L}
-=\frac{280}{3}16^{m_0+j+L}
--90\,8^{m_0+j+L}+300\,2^{m_0+j+L}-\frac{850}{3}
-$$
-以及 $(2^j+\ell)^4/16^j\to1$ 于是给每个固定 $L$
-$$
-\liminf_{j\to\infty}
-\frac{\log\|C^{-(2^j+\ell)}p_j\|}{(2^j+\ell)^4}
-\ge\frac{280}{3}W16^L.
-$$
-最后利用 $L$ 任意，证明 (26)。
+不要求极限 $p$ 属于任一逆幂域。本文的新增应用是由 (21)--(22) 支付同一实际列的强返还 (25)，然后把该已刊引理用于这些有限正常列和紧运输；移动来源引理本身不另作新结论。
 
 将该引理用于 (25)，再用 (3)，有
 $$
