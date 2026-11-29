@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1361（已证明）**：[R1361](results/R1361-original-equal-index-division-polynomial-and-supersingular-derivative.md)：原Ψ_p(A)/Ψ_p(2)=带实符号B_p，Ψ_p(2)=(−1)^n2^(E/3)3^(E/4)，全部坏位/号已付。K_p=(Ψ_p/c_p−1)/p整，原完幂迫K_p(A)=0；K_p(−1)=−q₂/3、K_p(0)=−q₃/4。原[p]=−Frob²与zeta加法锁DK_p=−W^p，完整K_p=H_p(X³)^p−W^(p+1)/C，degH_p=(p+1)/6、lc1/C；四点一致非零仍待，全部Wieferich支均须过此行。
+
 - **R1360（已证明）**：[R1360](results/R1360-original-equal-index-three-fixed-Wieferich-alternatives.md)：原r=p完幂的真U_A/U_−1/U₂及μ₃交叉Hilbert，Steinberg准确给(D_A−D_c)Q_p⁻(θ_c)=0，c−1/2，θ_c=(A−ζc)/(A−ζ²c)。实际2/3/6扭分布锁D₂−D_−1=(3C/2)q_p(3)，消未知D_A得q_p(3)Q_p⁻(θ_−1)Q_p⁻(θ₂)=0。两固定范数一数乘法独立；保全部Wieferich支，未假其有限。
 
 - **R1359（已证明）**：[R1359](results/R1359-original-primitive-complement-and-actual-two-torsion-endpoint.md)：同一I_N与原F₀的完整有限L满足3z^kL=(−1)^NJ，J′=(−1)^Nz^(k−1)(1+z)^m/2，两原行精确分部为L/L⁵读取。原固定盖A(T)=−2(−1)^N(T/4)^NI_N(−1−4/T)/3，完整pth补已付；真三挠加法锁A(−16)=−υ(a−7b)/3、B(−16)=3A²/2，υ³2。e0时原第四被积多项式端值准确a⁴/9单位，中央系数相消仍待。
