@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜三邻m0的真实最高式、平方零jet与两种接触阶。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-moment-physical-contact-orders.md)：原P全展开为𝒵ℋ+𝒟²ℬ，ℋ0/ℬ0明确付款，六阶有限几何级数保x²修正；仅在几何剩余域上由非零真五次式得接触(1,2)/(2,4)。保∞/特殊更高R自接触与全部16系数，不宣分支排空或有限长度。
+
 - **2026-11-29｜原U-atlas双活动点分歧整支闭及两开图普通覆盖。** [完整证明](results/R150-appendix-unit211-entire-double-activity-ramification-original-gradient-exclusion.md)：t0真实碰撞与protected切向矛盾；独立真六Gram/四PN给Δ²单位与Δ³零的普通证，后接已刊T0/三mean。无秩九或T节假设，rank9/10全厚度适用。直接代回斜率给Iphys+(A1,prC−qrB)=1；当前单位图外仍保。
 
 - **2026-11-29｜unit211秩九双活动分歧支由原三均值整排。** [完整证明](results/R150-appendix-unit211-rank-nine-double-activity-ramification-entire-original-mean-exclusion.md)：当前true-dual条件准确返三条原mean，补a_tr0整厚度和三半权普通证；复用旧M恒等式而不复用rankH3结论，末原Q1为单位。marked关联理想1，实际第二尖点存在使未标记rank9分歧支亦空；rank10/A不分歧未由本篇排。

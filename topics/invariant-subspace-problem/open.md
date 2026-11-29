@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-entire-double-activity-ramification-3375-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-zero-degree-three-physical-contact-3380-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；旧闭面/degree3-m0二重差与修正/degree4-m0原插值及完整Π保档。degree2新ℒunit后，[外围中心𝒦0整面闭](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-peripheral-cubic-center-nonzero.md)：真四mean保条件h逆，正确16πQ−4π(3n+16π)C/n=nh(h+4πZ)，整恢复Z1/n4a²；真CC/CD两二次差4δ付单位，未选δ=±2a。余ℒ/𝒦unit的原四Ci/3:1物理仍开。degree2 T=0未刊推导漏C源系数3，旧E/L1/L2及E5/F6/F7全部撤回、0执行，不作排除；其它degree完整物理/m≠0继续。
+1. rankH4余211/1⁴；零叶/degree2旧闭面及ℒ𝒦unit、degree4-m0原插值/完整Π保档。新[degree3-m0最高式与两接触阶](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-moment-physical-contact-orders.md)：原x²差不删，全P=𝒵ℋ+𝒟²ℬ，ℋ0/ℬ0有旧unit逆；原R双根给六阶有限逆身份，一次修正𝒵1=−2ax𝒟1/g而非直接0。仅几何点𝒟/𝒵阶=(1,2)或(2,4)，其首系数ab/(cg)；所有12ordinary/6mean/11H/16P/物理仍在。degree2 T=0旧漏3链撤回，正确原源新稿待核，余各degree/m≠0继续。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
