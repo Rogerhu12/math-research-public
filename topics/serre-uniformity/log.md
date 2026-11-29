@@ -318,3 +318,14 @@
 - root亲读JKPSZ作者2025-08-17修订原PDF §1.3、Theorems2.1/2.5及Lemma2.4，一般F而非仅二次，正文补精确来源。p位H未歧/K全歧使每个p素理想被Δ固定，ordinary到S类群核仅平凡型，故ω⁻¹确相同。R1291§1与R1310§2相应原论证重核。全局单位定位及最后深度一层仍未排，不以局部条件宣完成。
 - R1382已真实推2219b6abdc819092710fa7382c04c2821c55cde0，父9b00a7580420211c013fa7b4a4c71872fa8133d3，13:16:24Z真实pull、两README空diff、首次push成，all4clean。13:28Z后执行环境返回No usable execution environment；API只读恢复后核c1b512e7908b6acc12730b0be16302c44650af35，两README及本课题四入口均与前态相同。按根规8允许仅集成小文本，若本次采用API提交会显式登记，不冒认真实pull。全文纸面，候选/元数据操作无数学程序。
 - 本push规则：执行环境不可用，按根规8以集成小文本在最新main e411710a056c12c33eb2e7dac6e98556229fbaf9（2026-11-29T13:35:17Z）上构建同父提交；两README及本课题四入口未变，非force的expected_sha更新，若head变化立即重新读取/合并后重试。此为API发布而非真实git pull/push；最近真实pull仍13:16:24Z至9b00a7580420211c013fa7b4a4c71872fa8133d3，环境恢复立即补pull。主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1384 真末层Frobenius与原第三位
+
+- root全文独核b53109e702b6fa224a97bc727a270410eb4c57a9，O1全文cross PASS。好∞参数ξ=√πz_*下唯一可见分母p在顶行l=g，系数−binom(p,g+1)/(2p)≡−χ；所有非顶首幂≥3、其余p分母N≥3p或p²，全部尾严格越过1/(p−1)。与原I_m/p逐项比较得到准确D₀=χH₀(a³/y₀³)^p，未只比剩余就断定可指数。
+- b与未分歧Teich根之差≥1/p，真实Vtop及所选N有理Abel点的误差同深；1/p>1/(2(p−1))把全部差送入严格指数球。整奇参数消二次项使pA真深，故pB=Z为实际点等式。L/H_w的全歧及Galois性另付，允许Frob固定π/b/√π，不以野res-cor冒作下降。
+- 同一奇参数中Abel一次项仅顶行，S的参数为2χi；Frob差减Tr(D₀)/(2χ)S是真p挠且严格深，故恰零。未分歧N中的J[p]仅S由全圆分惯性及原滤过证明，不能另选除点消非零读数；素p二次限制准确回到原T_v。
+- X([p]Q)³=a³t₁^p与原形式log给H₀=6y₀G₂/a。三原像共G₂且Frob反号，f1迹自动零；f2两真实Y/X比的差为固定24v°((v°)²+9)，代回三次方程排其为零，固定有限位外恰检测G₂。单位微分原三同源回M_d的第三位，没有另造参数。
+- 只有先前末p−2级全球已过时，最后ε连接才可在p用本篇未歧除点、在其他位用R1383支付后限制固定H。h(H)无p部迫全[p]提升；未将此消类误用于中间εω^m。因此G₂非零迫某真实较早普通类群商，仍不宣c1或主目标完成。
+- R1383已按根规8小文本API发布dc96a795979e5a7451e5614ab1ab60f2b1652f90，父e411710a056c12c33eb2e7dac6e98556229fbaf9，13:35:17Z只读两README/四入口未变，expected_sha非force更新成功。执行环境仍No usable execution environment；最近真实pull仍13:16:24Z，未冒认API为pull。逐字H/open前态已归档，所有旧数据/未付门沿链，全文纸面。
+- 13:45:59Z确认执行环境恢复且旧local HEAD2219b6ab clean；立即真实pull --rebase至9840d5ca9aca936b99d5bb0735538ea34f44eb18，13:47:58Z核两README diff为空，四入口与已发布R1383逐字一致。恢复终端发布。
+- 本push规则：本地真实pull至 ae1be2f39e9b53e15d805977e08691c098bd04c9（2026-11-29T13:49:06Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

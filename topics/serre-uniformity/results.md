@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原单位扭最后局部层及原椭圆第三位（已证明）**：[R1384](results/R1384-original-unit-twist-unramified-final-division-and-elliptic-third-digit.md)：同一Z在H_w未分歧p次域真有[p]除点B，Frob²B−B=(1/2)Tr(H₀(a³/y₀³)^p)S。唯一临界积分的p分母、wild b的≥1/p误差及奇坐标全付，非仅对数。当地未歧域J[p]只有S，换除点不改此值；T的f1位恒可除，f2位 iff G₂=log_E([p+1]Q)/p² modp为零。若全球末p−2层都过，末ε类由固定Cl(H)消掉，Z∈pJ(T)且原椭圆第三位消失；G₂非零必迫某较早εω^m类群商。尚未排尽两种去向。
+
 - **原单位扭的每个p位深同源滤过与首个全局类（已证明）**：[R1383](results/R1383-original-unit-twist-deep-local-isogeny-filtration.md)：同一c1差Z在T每个p位（含f2）通过末p−2层；真核逐级εω^m，野好域唯一深指数下降与prime-to-p res-cor保原箭头。实际好基读数≥1+(1/2−k)/(p−1)，k≤p−2；最后一层不外推。任已付前m−1次全球提升的下一非零κ_m给Cl(Hζp)/p的εω^m商且所有p位完全分裂。m2的Kummer根为εω⁻¹全单位两维；固定K₂只消其根的理想类，绝不消εω²扩张类。ordinary/S类群差的Δ平凡型已付；仍无单位同时局部化单射。
 
 - **原Ψ的完整非对角等值盖、差点多项式及真实标记带权迹（已证明）**：[R1382](results/R1382-original-off-diagonal-zeta-cover-and-marked-weighted-trace.md)：原Ψ(P₁)=Ψ(P₂)的整个非对角归一化为D:y²=Λ=16Norm_[2]Ψ(W)，P₁−P₂=Frob(W)，弦斜率−Ψ(W)给反解。D几何不可约、属m，两个∞在Fp(√δ)分裂，投影均以m阶到O；ω_P₂=−δω_W/y。原共值x=V y A(U)，degA=m²−1，2D_*A′+D_*′A=−δ²，D_*=(U³+v²)Λ平方自由。真实F_Q(P₂)/F_Q(P₁)=F_Q(W)^p[Ψ(W+Q)/Ψ(W−Q)]^((p+1)/2)，两标记p+1及其余2(p−2)简单零极全保。带y^p的同一迹给原首读数−2δe、e0时第四−8δ³K₄，完整e项亦保。二重传递/简单差点不代两读数非零。
