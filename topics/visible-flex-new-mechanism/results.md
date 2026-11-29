@@ -315,3 +315,5 @@
 - [R890：整帽面展开、六个硬端迹与共同度量的完整曲率源（严格条件定理；未解零点）](results/R890-whole-cap-support-development-and-registered-hard-disks.md)
 
 - [R891：真实闭壳的任意跨帽路径下界与全相位厚度、握持和宏观位移（同g仍待解）](results/R891-a-closed-support-cap-with-a-separator-for-every-boundary-path.md)
+
+- [R888：真实弯曲跨帽路径给固定空间种的严格度量误差下界 η>.0665](notes/2026-11-29-r888-true-curved-boundary-path-and-required-spatial-change.md)
