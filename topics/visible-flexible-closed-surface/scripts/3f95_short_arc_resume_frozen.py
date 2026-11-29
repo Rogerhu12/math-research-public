@@ -60,10 +60,12 @@ def main():
     source.add_argument('--prior',type=Path,help='Prior placed-arc directory with the identified target and state')
     source.add_argument('--legacy-scripts',type=Path,help='Scripts from git archive '+OLD)
     p.add_argument('--support-reserve',type=float,default=.125)
+    p.add_argument('--allow-new-target',action='store_true',help='If original bytes differ, bind and verify this actual two-parameter replay as a separate metric')
+    p.add_argument('--peak-steps',type=int,default=0)
     p.add_argument('--steps',type=int,default=60)
     p.add_argument('--top',type=int,default=3)
     a=p.parse_args()
-    if not (.113<a.support_reserve<=.14) or min(a.steps,a.top)<1:
+    if not (.113<a.support_reserve<=.14) or min(a.steps,a.top)<1 or a.peak_steps<0:
         p.error('Support reserve must be in (.113,.14] and step counts positive')
     a.work.mkdir(parents=True,exist_ok=True)
     out=Path(tempfile.mkdtemp(prefix='resume-65eafe-',dir=a.work))
@@ -73,58 +75,103 @@ def main():
     import numpy as np
     src=a.prior or replay_48(a.legacy_scripts,a,out/'legacy')
     packet=src/'fixed-target.npz'
-    if arc.hashfile(packet)!=PACKET:
-        raise ValueError(('The archived frozen metric is not the requested original',arc.hashfile(packet)))
+    packet_sha=arc.hashfile(packet)
+    old_packet=packet_sha==PACKET
+    if not old_packet and not a.allow_new_target:
+        raise ValueError(('The archived target differs from the strict historical target',packet_sha,PACKET))
     with np.load(packet,allow_pickle=False) as f:
-        physical=tuple(f['physical'])
-        if physical!=D or int(f['rotation'])!=0 or str(f['target_sha'])!=TARGET:
-            raise ValueError('Placement or original frozen target metadata changed')
+        physical=tuple(map(float,f['physical']))
+        rot=int(f['rotation'])
+        identified=str(f['target_sha'])
         frozen=(tuple(map(int,f['space'])),f['x'].copy())
-        if design.arrsha(f['g'])!=COMMON_G:
-            raise ValueError('The original fixed-target packet contains a different sampled metric')
+        sample=design.arrsha(f['g'])
+        if str(f['donor'])!=proj.PAYLOAD or frozen[0]!=(24,14) or rot not in (0,1):
+            raise ValueError('Different donor, frozen-field representation, or registration')
+        if old_packet and (physical!=D or rot!=0 or identified!=TARGET or sample!=COMMON_G):
+            raise ValueError('Historical frozen target metadata disagrees')
     donor=arc.ArcPorts(a.manifest,a.data)
     if (donor.payload_sha,donor.manifest_sha)!=(proj.PAYLOAD,proj.MANIFEST):
         raise ValueError('Physical donor changed')
-    ports=current.reg.registered(donor,0)
+    ports=current.reg.registered(donor,rot)
     screen=json.loads(a.screen.read_text())
     if screen['early_sha']!=arc.hashfile(a.early) or screen['donor_sha']!=donor.payload_sha:
-        raise ValueError('Screen/physical donor/earlier-cap certificate identities disagree')
+        raise ValueError('Screen, physical donor and earlier-cap certificate disagree')
     paid=current.cap_boxes(current.reg.cut_data(donor,a.early))
-    box=next(b for b in paid if b['cut']==D[0] and b['lower']==[.985,-.225] and b['upper']==[1.045,-.125])
+    boxes=[b for b in paid if b['cut']==physical[0] and all(lo<=z<=hi for lo,z,hi
+           in zip(b['lower'],physical[1:3],b['upper']))]
+    if not boxes:
+        raise ValueError('No paid four-corner box covers the actual frozen receiving cap')
+    box=max(boxes,key=lambda b:b['parameter_area'])
     geo.LIMITS['support']=a.support_reserve
-    proj.D=D
+    proj.D=physical
     base=proj.metric_id
-    proj.metric_id=lambda *params:proj.identity(dict(base=base(*params),registration=0,
+    proj.metric_id=lambda *params:proj.identity(dict(base=base(*params),registration=rot,
                       registration_source=arc.hashfile(HERE/'3f95_short_arc_registrations.py')))
     common=proj.common_grid(ports)
-    if (proj.grid_sha(*common)!=GRID or proj.metric_id(ports,*frozen,'frozen')!=TARGET or
-        design.arrsha(design.target_frozen(ports,D,common[0],*frozen))!=COMMON_G):
+    grid=proj.grid_sha(*common)
+    if ((old_packet and grid!=GRID) or proj.metric_id(ports,*frozen,'frozen')!=identified or
+        design.arrsha(design.target_frozen(ports,physical,common[0],*frozen))!=sample):
         raise ValueError('Independent frozen metric or common grid reconstruction disagrees')
-    for rel,space,sha,coef in SOURCES:
+    if old_packet:
+        sources=list(SOURCES)
+    else:
+        # These rows come from the actual replay's own archived, fixed-target
+        # field journal. Select a physical starting vector without refitting g.
+        sources=[]
+        for n,space in ((96,(96,30)),(48,(48,22))):
+            folder=src/('frozen-'+str(n))
+            path=folder/'steps.jsonl'
+            if not path.exists():
+                continue
+            rows=[json.loads(line) for line in path.read_text().splitlines()]
+            if any(r['target_sha']!=identified or r['common_target_sha']!=sample or
+                   r['common_grid']!=grid or tuple(r['space'])!=space for r in rows):
+                raise ValueError('Replay warm states changed their actual fixed metric or observer')
+            feasible=[r for r in rows if r['feasible']]
+            if n==96:
+                r=min(feasible,key=lambda v:v['common']['gram']) if feasible else rows[-1]
+            elif feasible:
+                r=min(feasible,key=lambda v:v['common']['gram'])
+            else:
+                continue
+            sources.append(('frozen-%d/step-%03d.npz'%(n,r['step']),space,r['field_sha'],r['coefficient_sha']))
+    for rel,space,sha,coef in sources:
         path=src/rel
         if not path.exists():
+            if not old_packet:
+                raise FileNotFoundError('Selected actual replay checkpoint absent: '+str(path))
             continue
         if arc.hashfile(path)!=sha:
-            raise ValueError(('Present source state differs from the original',rel,arc.hashfile(path)))
+            raise ValueError(('Present state differs from its stated source',rel,arc.hashfile(path),sha))
         with np.load(path,allow_pickle=False) as f:
             x=f['x'].copy()
-            if (design.arrsha(x)!=coef or str(f['target_sha'])!=TARGET or
-                tuple(f['physical'])!=D or tuple(f['space'])!=space):
+            if (design.arrsha(x)!=coef or str(f['target_sha'])!=identified or
+                tuple(f['physical'])!=physical or tuple(f['space'])!=space):
                 raise ValueError('The source state coefficient identity or target changed')
         break
     else:
-        raise FileNotFoundError('Neither original accepted 48/22 step49 nor 96/30 recovery step60 is present')
-    proj.emit('resume_historical_metric',source=rel,source_archive=sha,source_coefficients=coef,
-              frozen_packet=PACKET,target=TARGET,common_target=COMMON_G,common_grid=GRID,physical=D,
-              original_solver_floor=.14,selected_solver_floor=a.support_reserve,physical_reach_radius=.113)
+        raise FileNotFoundError('No actual 48/22 or 96/30 state for the identified frozen target')
+    proj.emit('resume_verified_metric',original_archive_bytes=old_packet,original_logical_metric=identified==TARGET,
+              source=rel,source_archive=sha,source_coefficients=coef,frozen_packet=packet_sha,target=identified,
+              common_target=sample,common_grid=grid,physical=physical,rotation=rot,original_solver_floor=.14,
+              selected_solver_floor=a.support_reserve,physical_reach_radius=.113)
     final=(96,30)
     if space!=final:
         x=design.transfer(x,space,final)
-    stage=proj.Stage(ports,dict(box['cap'],L=D[3]),final,out/'recovered-96',common,frozen)
+    cap=dict(box['cap'],L=physical[3])
+    stage=proj.Stage(ports,cap,final,out/'recovered-96',common,frozen)
     x,r=stage.run(x,a.steps,a.top)
-    if not r['feasible'] or r['target_sha']!=TARGET or r['common_target_sha']!=COMMON_G:
-        raise ValueError('The selected output failed field/metric acceptance')
-    proj.emit('historical_same_target_selected',real=r,two_jets=proj.seam(ports,final,x,common[1]))
+    if not r['feasible'] or r['target_sha']!=identified or r['common_target_sha']!=sample:
+        raise ValueError('The selected output failed field or metric acceptance')
+    proj.emit('resume_same_target_selected',original_archive_bytes=old_packet,real=r,two_jets=proj.seam(ports,final,x,common[1]))
+    if a.peak_steps:
+        mm=current.mod('3f95_short_arc_frozen_spectral')
+        proj.emit('fixed_spectral_jacobian',**mm.self_test())
+        stage=proj.Stage(ports,cap,final,out/'minimax-96',common,frozen)
+        x,r=mm.refine(proj,stage,x,a.peak_steps,a.top)
+        if r['target_sha']!=identified or r['common_target_sha']!=sample:
+            raise ValueError('The minimax search changed the verified frozen target')
+        proj.emit('resume_spectral_selected',original_archive_bytes=old_packet,real=r,two_jets=proj.seam(ports,final,x,common[1]))
 
 
 if __name__=='__main__':
