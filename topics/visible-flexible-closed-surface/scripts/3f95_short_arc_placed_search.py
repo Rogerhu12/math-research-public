@@ -153,7 +153,8 @@ def runlevel(ports,d,box,space,x,work,common,rotation,steps,top):
                 attempts.append(dict(mu=damping,error=str(error)));damping*=5;continue
             detail=dict(mu=damping,reserve=reserve,**rep)
             attempts.append(detail)
-            if not rep['optimized']:
+            detail['direction_status']='dual_converged' if rep['optimized'] else 'approximate_dual'
+            if not np.isfinite(dx).all():
                 damping*=4;continue
             for alpha in (1.,.5,.25,.125,.0625,.03125,.015625,.0078125,.00390625):
                 params=np.asarray(d[1:3])+alpha*dx[-2:]
