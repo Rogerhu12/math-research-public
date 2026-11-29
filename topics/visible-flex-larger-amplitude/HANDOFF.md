@@ -32,6 +32,6 @@ root于2026-11-29T17:03:41.290817+00:00在公共Actions临时partial sparse clon
 <!--run120-null-moment-straight-intervals-middle-gc-->120 [实测](notes/run120-null-moment-straight-intervals-middle-gc-46272412520-1.json) 双README真pull f39596c157f2859a322aedfad61d1231135b1d14
 <!--run120-null-moment-straight-intervals-long-gc-->120 [实测](notes/run120-null-moment-straight-intervals-long-gc-46272412520-1.json) 双README真pull 9c5d7ffe39f23db54f2c22d86e26a8bb3330fc5d
 <!--run118-signed-return-positive-island-spheres-->118 [实测](notes/run118-signed-return-positive-island-spheres-46260937449-1.json) 双README真pull c074a09a69c02f81c49c888104d7cb34e4aa29b1
-<!--run122-curved-dwell-true-metric-triples-middle-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-middle-gc-46287467262-1.json) 双README真pull e4dbd8c8b13a71d8827406cb760be1aa508b1f8c
 <!--run122-curved-dwell-true-metric-triples-short-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-short-gc-46287467262-1.json) 双README真pull 2f81a7887637aad79aa8591a6e4c8eee3ddf9951
 <!--run122-curved-dwell-true-metric-triples-long-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-long-gc-46287467262-1.json) 双README真pull a94f59b922da36ef3b8ddbe64b851bf30928d77b
+<!--run122-curved-dwell-true-metric-triples-middle-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-middle-gc-46287467262-1.json) 双README真pull 55b4692ec820eed626e2e9c609003e3d391fee2f
