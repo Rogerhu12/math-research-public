@@ -313,3 +313,9 @@
 - 在原u参数完整取两阶负幂，global J去掉高极而保CM/∞正则；指定CM原函数的全部∞支及Cartier常项给−m cS hℓ。实际对偶第一槽由原Gram逐点运输，不认作vS。S=TA、Tstar的显示系数均单位，原canonical目标仍待付。o1/global原证/root纸面核全部极阶、三角色、局部导数和符号。H完整前态归档后压缩至规限内。
 - R1252真推628891643f9589f79436c71e56fbf33bce3c0dae，恢复磁盘后实际pull dd01b8d8d76d5bb05ad8f95c2a2767b752bd3a57/23:56:54UTC，两README空diff。主目标OPEN。
 - 本push规则：本地真实pull至 798327ec3044e5affe6cd0e29fd2edd9666cc822（2026-11-28T23:59:31Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1254 实际SS主部的可逆运输及准确块行列式
+
+- 实际主部逐项付J节点值，最高次单位给全块显式逆；Schur消元、resultant和Vandermonde保全部号及零节点。原Gram直接约消规范Frob权给canonical余数，不把二类源S当原T。o1原证/root纸核整块和相位，纯纸面。
+- R1253真推823477e5abf1df56cddbdc4777b9556fe70d2eca；非快进立即重试两次实际pull：21a610b4d10fba6836f498bec40b2334f5269f77/23:59:20与798327ec3044e5affe6cd0e29fd2edd9666cc822/23:59:31UTC，两个README差异均为空。主目标OPEN。
+- 本push规则：本地真实pull至 d25260e5262bc31bd831489c9b32f771b6ac3ddc（2026-11-29T00:02:37Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

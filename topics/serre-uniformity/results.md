@@ -1,5 +1,7 @@
 # 结论索引
 
+- **实际SS主部的可逆运输及准确块行列式（已证明）**：[R1254](results/R1254-original-invertible-SS-principal-transport-and-block-determinant.md)原QJ−S=ℒ(QR_S)、ℒh=(6B−2)h−3Brh′给指定N+1维正块同构，且c(QJ_S)=c(S)。真实P(S,T)=mΣJ_ST/(2rA′²)完美，行列式全单位；canonical输入却须Jcan_T=−12mγ² rem_BQ[(Q+3BQ′)Φ_T^p]，零节点重数1、其余3且Frob保留。原CM cross=−m hℓ c(QJcan_T)，未由整块完美冒推指定读数非零。
+
 - **实际CM与指定SS主部的Serre配对（已证明）**：[R1253](results/R1253-original-CM-Serre-pairing-and-low-SS-principal-parts.md)原αS全部SS有限极部准确降为E_s/u，Serre配对P(S,T)=mΣE_sT_s/(rA′)；在原TA取值−m cS hℓ。S=TA、Tstar各cS单位，实际Gram第一槽却是ωS=−Σ2E_s/(3γ²Bs²)e_s，不等同vS/vH。S=Q明确给原Cartier余核方向；不能由此宣canonical指定CM cross或wholeMW jet非零。
 
 - **原二挠标准系数的全局专化（已证明）**：[R1252](results/R1252-original-global-Artin-specialization-and-relative-cubic-Kummer-constraint.md)原同一三商/完整cusp常数在全部非p位保v(U_jk)∈pZ，允许二挠域分歧；L在p未分歧时非平凡χ也保p位。传递二挠群的Std专化准确为FH/F相对Norm零Kummer类，H为真实三次域；相对普通单位维数复域1/全实2、p半局部恒2，变动相对p类群和实际regulator仍保，未由非零方差排点。
