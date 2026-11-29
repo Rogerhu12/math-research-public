@@ -107,3 +107,5 @@ R782[原三层自然终态](notes/2026-11-29-r782-natural-terminal-full-schedule
 R796[原16步检查点](notes/2026-11-29-r796-natural-paid16-and-complete-cartesian-source.md)自然全job结束；原33151317187B档/52762成员与四native文书、105510原账行全部绑定。三格metric为112.2058/111.3614/77.2371，未fit；空保留相位不算合格。原1623q19d334ad…及未付完整QR合并保留；真实provider现已填，R805请求仍待本提交后最后发表。
 
 R814[真正向材料规范](results/R814-positive-gauge-two-cap-phase-and-complete-material-position-difference.md)两审通过：常J/零均z的整圈规范保真两帽材料相位，未解场的世界位置与标记差按两侧有号积分和全部六迹实付；近场两函数切片局部完备。有限源保Hermitian投影原差和实际Γ均值误差，不借连续恒等式置零；尚无同g非零全壳根。
+
+R765[原23步及精确缩放接续](notes/2026-11-29-r765-original-paid23-and-exact-tsqr-scale.md)：原27.914GB全档、16079成员/16514 saved+1历史failed、首代465件和两完整外donor全部保。原28增广J/27谱、1832q20623ff9…；下一只付phase.02的tsqr_scale。原46科学/71绑定/1800秒不变，两审后先推源，再最后推请求。
