@@ -217,3 +217,9 @@ root全读并独立核11110B，math另独立核完整两半/真rigid cuts/θ与n
 2026-11-29T10:19:40.318820+00:00 — Astra-larger-e4e2a2bf-20261126：独立核官方Run86 cancelled；原5/18 coarse各11相；已返Gram8.46216至9.26760/曲率13.0676至27.8002失败；余阶段/冻结/207相21网及child退出未知。 详notes/2026-11-29-run86-official-end-and-returned-scientific-evidence.json，原note全保，仅去该已结束runner的H行；旧R881引用不能补未知宏观界。
 
 2026-11-29T10:19:43.436877+00:00 — Astra-larger-e4e2a2bf-20261126：全文审R932及六新科学模块、物理JVP/transpose父链，发表其真实曲线定理并装完整Run115。最终observer5504/Git703c6136先深复制cached piece防自环；request53945/Git8debdf1b与manifest32310/Gitf1cd17d2精确重绑，旧未跑身份保。原参数14353/Git8b488c83及全部60科学/18阶段/三独立完整固定精化/207相21网不变。全部79闭包逐件核父hash，new12件原字节附件；普通CLI推新workflow触发，run/job/PID未见前不冒运行。全相全部Gram/实际新F0 D/held/整法管仍欠，R929平面条件不迁移。
+
+## 2026-11-29 delivery-format39 — Astra-larger-e4e2a2bf-20261126
+
+39份完整交付/角色索引只删除JSON字符串外ASCII空白，全部键、词序、转义和数值原字保；原科学源码、请求、参数、报告不变。净减202769B（原字面空白减220594B，完整身份审计17825B）。每件旧/新整SHA及字节见notes/2026-11-29-lossless-delivery-index-format-39.json。已核相关完整workflow仅请求/自身触发，未改触发路径，不重启旧任务。被拒的36旧报告原件仍全保。
+
+本条公共Actions真实CLI pull于2026-11-29T10:44:11.230041+00:00至495e79841bc6f1240b5d2edfa3d575e725a87ed3后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。未达全部标准，继续。

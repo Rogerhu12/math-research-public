@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29T10:19:43.436877+00:00在公共Actions临时partial sparse clone真实git pull --rebase至10b33eb369510d5f274f3127f135cd562e0341e4，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
+root于2026-11-29T10:44:11.230041+00:00在公共Actions临时partial sparse clone真实git pull --rebase至495e79841bc6f1240b5d2edfa3d575e725a87ed3，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -16,7 +16,7 @@ root于2026-11-29T10:19:43.436877+00:00在公共Actions临时partial sparse clon
 - **完整物理材料图。** R886/888/890/892与100/102/104/107的53/58/64/71科学、两实体36/414/42保。R896面积根、R900同源rolling、R904完整Gram、R909仅C²真实流唯一/六jet全时空界保；真实输入界/ODE残差/修图/period/degree/整法管另付。104/107共享诊断属性错位仅拟修新输入，原已返部分物理Gram照实保，未改原run。
 - **球面换真实正负曲率输入。** R893/894/898/903/914/918各旧限制保，101/103/106/111/113/114仅prepared。R916/920/921真实全腰、退帽与三维夹持只付原子域/单Gram；R925真实特征角任小误差不授同固定输入趋零，R926完整Codazzi后仍需Gauss为零。R928整旧负肩degree障碍和R933完整帽母线刚性阻止旧初g/边界精确完成，无1e−6正底泛化。
 - **新的实际完整域。** R930新S形固定g有D0<32.70、初reach1、whole held>6.73及真两rim；全三Gram归于同一混合型兼容标量为零。R934付真实mouth/cap两局部精确领口、cτ²ᐟ⁵活帽层、7/6生成迹与正K岛Dirichlet逆；整两边兼容/变号接口/全法管仍欠。R931四真lens给整双帽与共同pose、whole held>7.02/D0<32.9，但R935已对其原中央/帽边界严格排全relative Gram≤1e−6且reach≥.03D。另换实际中央两矩和Gauss分布继续，局部腰或帽成功不冒全肩。
-- **原终态与责任。** 77/78/80/81/83/108/109终态已逐条真实CLI刊；各完整已返范围、原输出整身份、未知阶段/末网/child退出依对应2026-11-29终态notes。73旧/修各10/60、70仅30/60后cancelled，未知仍未知。85/86官方终态也已独立发表、未返仍未知；87/89/91/92/94/95/96/97/98及上列原任务继续，94保四支60报告84网/13图。其余R814/816/821/824/826/827/828/839/841恢复责任依前open/notes。36旧报告删除被自动审批拒绝后取消，原件全保；44交付索引仅字面JSON空白无损格式化，精确数值和全部字段保。raw留runner，完整源参/run/整身份与必要结论保。
+- **原终态与责任。** 77/78/80/81/83/108/109终态已逐条真实CLI刊；各完整已返范围、原输出整身份、未知阶段/末网/child退出依对应2026-11-29终态notes。73旧/修各10/60、70仅30/60后cancelled，未知仍未知。85/86官方终态也已独立发表、未返仍未知；87/89/91/92/94/95/96/97/98及上列原任务继续，94保四支60报告84网/13图。其余R814/816/821/824/826/827/828/839/841恢复责任依前open/notes。36旧报告删除被自动审批拒绝后取消，原件全保；44及新增39交付索引仅字面JSON空白无损格式化，精确数值和全部字段保。raw留runner，完整源参/run/整身份与必要结论保。
 
 ## 各原runner真实规则读取与实际运行
 
