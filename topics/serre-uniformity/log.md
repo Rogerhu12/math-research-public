@@ -91,3 +91,11 @@
 - 首行纯纸证明保D²P在临界点的恰p−3重零，配0/1及次数界给有限L₁，无野微分误用。核零特征Cartier投影、三次逆的全部端点校正、八词在1消失、半点反射和莫比乌斯的p次因子；逐项核Q₄→H(−1,1,1,1)−H(1,−3)。亲读Tauraso–Zhao Proposition6.3与§6末两行，1093仅Wieferich校核、3511另合Gaussian同余，均未核K/类群而不得扩大排除。全球箭头严格保r_s条件。全文未执行数学程序或新有限扫描。
 - 上一条R1310安全快进0fae6cf97d67713109ac58f36592f8ac0070c1a7，唯一父b3d4a04c77197263fbc6a00ed3bb3f1fb68b6211（2026-11-29 04:32:58 UTC），两README/本课题差异为空，第一次成功。R1311最终候选blobab406b928327e0ad2e7231a6b56b980db8e3cc1e经根全文核通过；H/open完整前态归档，压缩已付O1接口但保所有真缺口。04:35:57Z CLI仍No usable execution environment，非API pull。
 - 本push规则：本次R1311 API第1次安全快进；真实main b6ccd2cb20fbaa626803d80a644bb26f470382bd（2026-11-29 04:37:14 UTC），对父0fae6cf97d67713109ac58f36592f8ac0070c1a7比两README/本课题差异为空。唯一父、expected_sha及force=false；拒绝即读新head比较重建。API非pull，恢复补真实pull；主目标OPEN。
+
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：真实pull受执行环境阻断
+
+- 上一条R1311已安全快进f02239feb1dbe2ffa18b6a17ba246b306f6aca76，唯一父b6ccd2cb20fbaa626803d80a644bb26f470382bd（2026-11-29 04:37:14 UTC），两README/本课题无差异，首次成功。
+- 最近真实git pull --rebase为03:45:20Z、299f5da6fe2b4e3991c2b118b93ec0c42c5e8bb1。04:29:51、04:35:57、04:43后、04:44:54、04:45:05及04:46:04Z的exec恢复均直接返回No usable execution environment，含独立workdir=/和PTY方式；没有得到可执行shell，04:45:20Z小时pull期限实际未能完成。API比对不记作git pull；保持原已读提交字段不伪更新，恢复立即补真实pull和两README差异。
+- 继续O1原两Pfaffian、O2实际除点/类群条件、O4同一完整L与I/pI末行；环境中断不将任何OPEN标成完成。
+- 本push规则：本次状态API第1次安全快进，唯一父e4042f6b793c89ef060c80dd1878e9ffd6bf68e1（2026-11-29 04:46:31 UTC），与f02239feb1dbe2ffa18b6a17ba246b306f6aca76比两README/本课题差异为空。只写HANDOFF/log，expected_sha/force=false；拒绝即读新head比较重建，非真实pull。

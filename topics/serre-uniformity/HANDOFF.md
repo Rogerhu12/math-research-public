@@ -8,9 +8,9 @@
 
 **公开两README已读提交：299f5da6fe2b4e3991c2b118b93ec0c42c5e8bb1**（2026-11-29T03:45:20Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
-远端额外规则比对：b6ccd2cb20fbaa626803d80a644bb26f470382bd（2026-11-29 04:37:14 UTC；两README/本课题差异为空，非CLI pull）。
+远端额外规则比对：e4042f6b793c89ef060c80dd1878e9ffd6bf68e1（2026-11-29 04:46:31 UTC；两README/本课题差异为空，非CLI pull）。
 
-11-29T03:51Z执行环境再次unavailable，CLI恢复超时；已授权Git接口逐条安全快进，非pull，恢复即补真实pull。03:19Z曾以新partial clone serre-live-20261129b恢复。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
+11-29T03:51Z后CLI不可用；04:46:04Z仍No usable execution environment，04:45:20Z小时pull已受阻。已授权Git接口逐条安全快进（不是pull），恢复即补真实pull；03:19Z新partial clone serre-live-20261129b保留。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
 H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-Gaussian-divided-point-tangents.md)、[最新open前态](open-archive-2026-11-29-before-Gaussian-divided-point-tangents.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
