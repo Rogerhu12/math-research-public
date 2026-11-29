@@ -1,0 +1,197 @@
+{
+  "recorded_utc": "2026-11-29 21:52:20 UTC",
+  "first_natural_read_utc": "2026-11-29 21:50:08 UTC",
+  "whole_job": {
+    "total_count": 1,
+    "jobs": [
+      {
+        "id": 141506646962,
+        "run_id": 46314024208,
+        "workflow_name": "R931 exact rational comparison of all ninety Bernstein controls",
+        "head_branch": "main",
+        "run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/46314024208",
+        "run_attempt": 1,
+        "node_id": "CR_kwDOVt5L2s8AAAAg8nQTsg",
+        "head_sha": "853fc1e46945cd070cf5de6f4ec563fbdcda1908",
+        "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/jobs/141506646962",
+        "html_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46314024208/job/141506646962",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-11-29T21:46:36Z",
+        "started_at": "2026-11-29T21:46:39Z",
+        "completed_at": "2026-11-29T21:47:27Z",
+        "name": "research",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1,
+            "started_at": "2026-11-29T21:46:40Z",
+            "completed_at": "2026-11-29T21:46:42Z"
+          },
+          {
+            "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2,
+            "started_at": "2026-11-29T21:46:42Z",
+            "completed_at": "2026-11-29T21:46:56Z"
+          },
+          {
+            "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3,
+            "started_at": "2026-11-29T21:46:56Z",
+            "completed_at": "2026-11-29T21:47:02Z"
+          },
+          {
+            "name": "Prepare the original artifact uploader and bind all administrative and scientific modules",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4,
+            "started_at": "2026-11-29T21:47:02Z",
+            "completed_at": "2026-11-29T21:47:04Z"
+          },
+          {
+            "name": "Evaluate and retain all ninety signed rational comparisons",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5,
+            "started_at": "2026-11-29T21:47:04Z",
+            "completed_at": "2026-11-29T21:47:22Z"
+          },
+          {
+            "name": "Preserve all exact controls, signed differences and measured public costs",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6,
+            "started_at": "2026-11-29T21:47:22Z",
+            "completed_at": "2026-11-29T21:47:23Z"
+          },
+          {
+            "name": "Preserve partial administration on failed artifact handling",
+            "status": "completed",
+            "conclusion": "skipped",
+            "number": 7,
+            "started_at": "2026-11-29T21:47:23Z",
+            "completed_at": "2026-11-29T21:47:23Z"
+          },
+          {
+            "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 13,
+            "started_at": "2026-11-29T21:47:23Z",
+            "completed_at": "2026-11-29T21:47:23Z"
+          },
+          {
+            "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 14,
+            "started_at": "2026-11-29T21:47:23Z",
+            "completed_at": "2026-11-29T21:47:24Z"
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 15,
+            "started_at": "2026-11-29T21:47:24Z",
+            "completed_at": "2026-11-29T21:47:24Z"
+          }
+        ],
+        "check_run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/check-runs/141506646962",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "runner_id": 1000014594,
+        "runner_name": "GitHub Actions 1000014594",
+        "runner_group_id": 0,
+        "runner_group_name": "GitHub Actions"
+      }
+    ]
+  },
+  "whole_official_artifacts": {
+    "artifacts": [
+      {
+        "id": 15331396002,
+        "name": "visible-r931-exact-controls-46314024208-1",
+        "size_in_bytes": 20845,
+        "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15331396002",
+        "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15331396002/zip",
+        "expired": false,
+        "created_at": "2026-11-29T21:47:23Z",
+        "expires_at": "2026-12-29T21:47:22Z",
+        "updated_at": "2026-11-29T21:47:23Z",
+        "digest": "sha256:055f1776b239d2f9dd6827df79e0fbc8ac3721a3bdef5489485637f47f862e0f",
+        "workflow_run": {
+          "id": 46314024208,
+          "repository_id": 1457408986,
+          "head_repository_id": 1457408986,
+          "head_branch": "main",
+          "head_sha": "853fc1e46945cd070cf5de6f4ec563fbdcda1908"
+        }
+      }
+    ]
+  },
+  "native": {
+    "path": "topics/visible-flex-new-mechanism/computations/r931-first-public90-complete-exact-certificate-20261129.json",
+    "blob": "2c0925e104254c75384af8434911e1f8a873f6e8",
+    "bytes": 6900,
+    "sha256": "5532177e5904e4df796fce6a691826654f8f0cd09e6ad5e547fa7d1f3447ffbc"
+  },
+  "first_complete_log": {
+    "path": "topics/visible-flex-new-mechanism/computations/r931-first-public90-complete-exact-certificate-20261129-first-complete-natural-job.log",
+    "blob": "f8ea577c581298d8b120747d2373d6a4665b83ba",
+    "bytes": 342560,
+    "sha256": "1769bab272f3a4038c5f3aba153602c8867a2c6887c802aabba1ae31db7ca5ba"
+  },
+  "actual_request": {
+    "path": "topics/visible-flex-new-mechanism/computations/request-r931-first-public-ninety-exact-controls-20261129.json",
+    "blob": "e95e147913c2d733ab570e3be01e712be6a9644c",
+    "bytes": 4555,
+    "sha256": "80148085c842244890abdaffd6c8a998ecc4d9d5909c81180739bf5e0c65d868"
+  },
+  "public_pull": {
+    "actual_git_pull": true,
+    "after": "005380cf853e0a8f3970b33b3a56e61c8b675ce3",
+    "before": "853fc1e46945cd070cf5de6f4ec563fbdcda1908",
+    "completed_at": "2026-11-29T21:47:11.564725Z",
+    "git_output_sha256": "33215e5b7851cf44b045c609408a4231f6455ea0db6c0c074cded0724149195f",
+    "readmes": {
+      "README.md": {
+        "after_pull_blob": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+        "diff": "",
+        "expected_blob": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+        "matches": true,
+        "source_blob": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18"
+      },
+      "topics/visible-flex-new-mechanism/README.md": {
+        "after_pull_blob": "d0432faff569c8e9af7ed4809847e12880976c11",
+        "diff": "",
+        "expected_blob": "d0432faff569c8e9af7ed4809847e12880976c11",
+        "matches": true,
+        "source_blob": "d0432faff569c8e9af7ed4809847e12880976c11"
+      }
+    },
+    "returncode": 0,
+    "started_at": "2026-11-29T21:47:04.388988Z"
+  },
+  "private_pull": {
+    "actual_git_pull": true,
+    "after": "e91cba5dab7c2fe12826fc0f5c58e8dde8beaf83",
+    "after_pull_root_blob": "1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a",
+    "before": "e91cba5dab7c2fe12826fc0f5c58e8dde8beaf83",
+    "completed_at": "2026-11-29T21:47:15.686171Z",
+    "expected_root_blob": "1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a",
+    "private_contents_not_published": true,
+    "queue_unique_and_ongoing_for_this_session": true,
+    "repository": "Rogerhu12/math-research",
+    "root_matches": true,
+    "started_at": "2026-11-29T21:47:14.880514Z"
+  },
+  "source_note": "First formal public execution; earlier off-Actions exploratory arithmetic is disclosed separately and does not enter the official fee ledger. All source input, complete per-entry original output and genuine official costs remain in the whole artifact; no scientific recomputation here."
+}
