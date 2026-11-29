@@ -148,13 +148,14 @@ def transport_chart(np,expm,solve,nom,cell,chart):
 def exact_root_fields(c,estimate,indices):
     # The definition uses real cube roots. Only enclosing its exact coordinates costs rounding.
     np=c.np
-    raw=c.Box(estimate.copy())
+    lower,upper=estimate.copy(),estimate.copy()
     target=np.eye(N)[:,indices]
-    raw[N+1:N+97]=c.Box(target[:96])
+    lower[N+1:N+97]=target[:96];upper[N+1:N+97]=target[:96]
     for j in range(97,N+1):
         factor=c.arb_box((-c.exact(4*j).log()/3).exp())
-        raw[j-1]=factor*(raw[N+j]-c.Box(target[j-1]))
-    return raw
+        value=factor*(c.Box(estimate[N+j])-c.Box(target[j-1]))
+        lower[j-1]=value.lo;upper[j-1]=value.hi
+    return c.Box(lower,upper)
 
 def common_positive_graph(b,c,tc,nom,plan,tmp,indices,halt,save):
     np=c.np
@@ -169,10 +170,25 @@ def common_positive_graph(b,c,tc,nom,plan,tmp,indices,halt,save):
     m=(nom.scalar[row,3]@np.array([1.,z,z*z])+nom.alpha*np.polyval(raw,dr)+nom.offset[piece,32])
     require(m<0,"actual-base terminal mean proposal")
     graph[n]=cayley_initial(np,-1/m)
+    cuts=breaks(n);cutset=set(cuts)
+    save("positive_chart",n,graph[n])
+    jump=np.eye(N);panel_links={};right=n;reverse_hash=hashlib.sha256()
     for j in reversed(range(n)):
-        require(not halt.is_set(),"preserve common trial prefix")
+        require(not halt.is_set(),"preserve last complete saved reverse panel")
         graph[j],links[j]=transport_chart(np,expm,solve,nom,plan[j],graph[j+1])
-        if (n-j)%128==0:b.emit("R150_CAYLEY_PROPOSAL_PROGRESS",{"positive_graph_pieces":n-j,"untrusted":True})
+        jump=jump@links[j]
+        if j in cutset:
+            # These two complete arrays, with the already saved right chart, are enough to restart
+            # earlier reverse panels and propagate every later anchor after the true root is fixed.
+            panel_links[j]=jump.copy()
+            save("positive_chart",j,graph[j]);save("positive_forward_panel_link",j,jump)
+            desc={"left":j,"right":right,"original_positive_pieces":n,"complete_saved_from":j,
+                "chart_sha256":b.sha(np.ascontiguousarray(graph[j],dtype="<f8").tobytes()),
+                "panel_link_sha256":b.sha(np.ascontiguousarray(jump,dtype="<f8").tobytes())}
+            reverse_hash.update(b.canonical(desc))
+            b.emit("R150_CAYLEY_REVERSE_PANEL",dict(desc,prefix_sha256=reverse_hash.hexdigest()))
+            jump=np.eye(N);right=j
+    b.emit("R150_CAYLEY_REVERSE_COMPLETE",{"panels":len(cuts)-1,"cells":n,"full_prefix_sha256":reverse_hash.hexdigest()})
     root_basis=chart_state(np,graph[0],np.eye(N))
     port=root_basis[N+1:].copy()
     port[96:]-=(4*np.arange(97,N+1))[:,None]**(1/3)*root_basis[96:N]
@@ -180,9 +196,15 @@ def common_positive_graph(b,c,tc,nom,plan,tmp,indices,halt,save):
     root=exact_root_fields(c,root_basis@coefficients,indices)
     endpoints=np.zeros((n+1,2*N+1,len(indices)))
     endpoints[0]=(root.lo+root.hi)/2
-    for j in range(n):
-        coefficients=links[j]@coefficients
-        endpoints[j+1]=chart_state(np,graph[j+1],coefficients)
+    save("positive_state",0,endpoints[0])
+    for a,z in zip(cuts,cuts[1:]):
+        coeff_left=coefficients.copy()
+        for j in range(a,z-1):
+            coefficients=links[j]@coefficients
+            endpoints[j+1]=chart_state(np,graph[j+1],coefficients)
+        coefficients=panel_links[a]@coeff_left
+        endpoints[z]=chart_state(np,graph[z],coefficients)
+        save("positive_state",z,endpoints[z])
     require(np.isfinite(endpoints).all(),"every proposed physical endpoint")
     # Temporary data are not external artifacts. The common graph receipt allows reproduction.
     chain=hashlib.sha256()
@@ -191,8 +213,6 @@ def common_positive_graph(b,c,tc,nom,plan,tmp,indices,halt,save):
         chain.update(np.ascontiguousarray(links[j-1],dtype="<f8").tobytes())
     chain.update(np.ascontiguousarray(graph[0],dtype="<f8").tobytes())
     sha=chain.hexdigest()
-    for node in breaks(n):
-        save("positive_chart",node,graph[node]);save("positive_state",node,endpoints[node])
     del graph,links
     (tmp/"new-cayley-graphs.npy").unlink();(tmp/"new-cayley-right-input-links.npy").unlink()
     return root,endpoints,sha
@@ -238,9 +258,17 @@ def negative_step(np,nom,cell,right):
     require(np.isfinite(left).all(),"finite negative proposal on the whole common cell")
     return left
 
-def proposal_run(b,tree,old,halt):
+RELAY=TOP+"/scripts/fourfold_codazzi_finite_original_native_input_exchange.py"
+
+def proposal_run(b,tree,old,halt,native_params):
     # The historical admission explicitly precedes import of numerical libraries.
-    inputs,tmp,m,roles,admitted=b.previous_inputs(old)
+    if native_params is None:
+        inputs,tmp,m,roles,admitted=b.previous_inputs(old)
+    else:
+        desc=json.loads(native_params.read_bytes())
+        require(b.sha((tree/RELAY).read_bytes())==desc["source_sha256"],"exact installed native input reader")
+        relay=b.module(tree/RELAY,"_cayley_original_native_portable")
+        inputs,tmp,m,roles,admitted=relay.admitted_portable(b,old,desc)
     import numpy as np
     import flint
     flint.ctx.prec=320
@@ -300,14 +328,18 @@ def proposal_run(b,tree,old,halt):
 
 def main():
     p=argparse.ArgumentParser();p.add_argument("--repo",type=Path,required=True);p.add_argument("--original",type=Path,required=True)
+    p.add_argument("--native-params",type=Path)
     args=p.parse_args();tree,old=args.repo.resolve(),args.original.resolve();b=load_base(tree)
+    native=args.native_params.resolve() if args.native_params else None
     require(os.environ.get("GITHUB_ACTIONS")=="true" and os.environ.get("GITHUB_REPOSITORY")=="Rogerhu12/math-research-public"
         and os.environ.get("GITHUB_RUN_ATTEMPT")=="1","one original authorized public attempt")
     require(platform.python_version()=="3.12.14" and version("numpy")=="2.3.5" and version("scipy")=="1.17.0"
         and version("python-flint")=="0.9.0" and os.environ.get("OPENBLAS_CORETYPE")=="Haswell"
         and all(os.environ.get(k)=="1" for k in ("OPENBLAS_NUM_THREADS","OMP_NUM_THREADS","MKL_NUM_THREADS")),"fixed complete numerical ABI")
     event=os.environ["GITHUB_SHA"];checks=dict(b.RULES)
-    for name in (OWN,BASE,WF,CONTRACT):checks[name]=b.sub("rev-parse",event+":"+name,cwd=tree).strip()
+    frozen=[OWN,BASE,WF,CONTRACT]
+    if native:frozen.extend((RELAY,str(native.relative_to(tree))))
+    for name in frozen:checks[name]=b.sub("rev-parse",event+":"+name,cwd=tree).strip()
     def check():
         before=b.sub("rev-parse","HEAD",cwd=tree).strip()
         b.sub("pull","--rebase","origin","main",cwd=tree)
@@ -327,7 +359,10 @@ def main():
     try:
         lines=Path("/proc/cpuinfo").read_text().split("\n\n",1)[0].splitlines()
         flags=next((l.split(":",1)[1].split() for l in lines if l.startswith("flags")),[])
-        require({"avx512f","avx512dq","avx512bw","avx512vl"}.issubset(flags),"genuine historical SkylakeX restore required; no scientific cells")
-        proposal_run(b,tree,old,halt)
+        if native is None:
+            require({"avx512f","avx512dq","avx512bw","avx512vl"}.issubset(flags),"genuine historical SkylakeX restore required; no scientific cells")
+        else:
+            require({"avx2","fma"}.issubset(flags),"Haswell scientific kernel, whole original received native inputs")
+        proposal_run(b,tree,old,halt,native);check()
     finally:stop.set()
 if __name__=="__main__":main()

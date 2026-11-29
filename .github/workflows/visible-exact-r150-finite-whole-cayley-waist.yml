@@ -1,4 +1,4 @@
-# Hardware admission continuation after run 46277063366/1: zero scientific cells; retain genuine AVX512 and every original byte check.
+# Continue incomplete proposal using all fourteen exact original received inputs; preserve each complete reverse panel immediately.
 name: R150 common whole physical root-to-waist Cayley proposal for all 128 inputs
 on:
   push:
@@ -6,6 +6,7 @@ on:
     paths: ['.github/workflows/visible-exact-r150-finite-whole-cayley-waist.yml']
 permissions:
   contents: read
+  actions: read
 concurrency:
   group: R150-common-128-physical-root-to-waist-proposal-v1
   cancel-in-progress: false
@@ -40,6 +41,8 @@ jobs:
             /topics/visible-flex-exact-nearby/README.md
             /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_finite_negative_root_five_columns.py
             /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_finite_whole_cayley_waist.py
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_finite_original_native_input_exchange.py
+            /topics/visible-flex-exact-nearby/notes/2026-11-29-R150-finite-native-received-inputs.json
             /topics/visible-flex-exact-nearby/notes/2026-11-29-R150-finite-whole-cayley-waist-contract.md
             /.github/workflows/visible-exact-r150-finite-whole-cayley-waist.yml
       - uses: actions/checkout@v4
@@ -66,3 +69,4 @@ jobs:
         run: >-
           python -u topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_finite_whole_cayley_waist.py
           --repo "$GITHUB_WORKSPACE" --original "$GITHUB_WORKSPACE/finite-original"
+          --native-params "$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes/2026-11-29-R150-finite-native-received-inputs.json"
