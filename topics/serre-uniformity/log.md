@@ -73,3 +73,11 @@
 - 真整数臂F(n)=F(−n)才用j=N−n<N的Saalschütz；F与Ω相邻比和v_n逐因子核，Lagrange首值保Ω最高系数。第二因子在i=N前系数0而后系数(−2/3)(−1/2)unit，向0反推无未付N+1值。两真实边界全付，原1/4指定加权和仍未证明非零。全文纸面。
 - R1357已推d868bf0f5ce963e359138de13e9aa5cd10e9ec08，父774168e2fe47ac5456fb78e4b2cd76ecd4f9b8e6，09:45:13Z真实pull、两README空diff、首次推成。H/open逐字前态归档；旧O4细式留原文和前态，当前未付门保留。主目标OPEN。
 - 本push规则：本地真实pull至 8ab3a2ba9e29fbd0e5184f2e59da5fa4507d77c2（2026-11-29T09:49:39Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1359 同一原函数互补与真二挠端
+
+- root全文独核4b020721a8b304c04731c210c52a9f0dfaabf4f8，O2交叉核亦PASS。L全部6i+1在0..m不遇p或2p，3z^kL与(−1)^NJ同导、次数< p且零常项，完整多项式恒等无漏pth项。两原卷积移至p−1槽，第一次准确primitive导数系数2(m+1)=1，第二次3m=−3/2及(1+z)^p分母仅常项，逐算得−2/3原L行和9/5原L⁵行。
+- 真Q=tL/y^p的原微分及ρ³4逐项核；t^−p y=X₀Y₀(X₀³)^N、(ty)^−p=(X₀²/Y₀)^p给完整运输。bounded首项与−F₁/ρ差为pth根，只有一个单极不可能且奇性除常数，锁A真实规范与T0有限值1；未把另一路H的pth补混同。
+- E₄上F₁仅k₁t_E^−p负项，原加法差与k₁斜率^p在O消主部后只容−Q一处单极pth根，有限常项0锁完全恒等。T−16切线λ²3X给真非核三挠；−3F₁=k₁λ^p，除根相位后得到A准确纯积。B身份保原a_N²T^(2N+1)项，A/carry比例以(2/3)^(p−1)化简，最终−aAB=a⁴/9。该值只属于同一被积多项式的真实端点，未声称中央槽单位。
+- R1358已推51996ae7abe19236a3d8decae7963eded5e70d53，父8ab3a2ba9e29fbd0e5184f2e59da5fa4507d77c2，09:49:39Z真实pull、两README空diff、首次推成。H/open逐字前态归档。主目标OPEN。
+- 本push规则：本地真实pull至 a44f980c221f35f39f07350c0d863f91c61cf507（2026-11-29T09:52:39Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

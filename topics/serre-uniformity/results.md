@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1359（已证明）**：[R1359](results/R1359-original-primitive-complement-and-actual-two-torsion-endpoint.md)：同一I_N与原F₀的完整有限L满足3z^kL=(−1)^NJ，J′=(−1)^Nz^(k−1)(1+z)^m/2，两原行精确分部为L/L⁵读取。原固定盖A(T)=−2(−1)^N(T/4)^NI_N(−1−4/T)/3，完整pth补已付；真三挠加法锁A(−16)=−υ(a−7b)/3、B(−16)=3A²/2，υ³2。e0时原第四被积多项式端值准确a⁴/9单位，中央系数相消仍待。
+
 - **R1358（已证明）**：[R1358](results/R1358-original-Darboux-factors-and-terminal-Green-row.md)：原R−λ=DC为两真实半步一阶因子，C可逆、kerD=P_N^a，CG=单位·∏(x−i²)。指定F(1/4)为该纯积单位倍；H模G用CĤ降次唯一固定，原e=ξγp_N、e0时K₄=ηΣ_(j<N)f_jp_j/(j−N)。全部p_j由同一I_N(t)=Σbinom(N,i)t^i/(2i+1)读取，整数臂首值和末反推端皆付；指定加权和非零仍待。
 
 - **R1357（已证明）**：[R1357](results/R1357-original-fixed-complementary-weights-at-four-Mordell-points.md)：每个原四Mordell点有与p无关的有限奇权组，使充分大惰p上至少一条实际自配行斜率非零；可取任意固定多个不交组。近顶导数由同一Kronecker h_l及C/W表示，复极与两旋转权排全高权共同零，再有限代数组合下降。FW.5把真实常数写成i d_i I_k−k I_i d_k、I_i=d_(E+i)−d_(ip)−(i−1)d_i/p整，标记ν完全消去；实际原常数非零仍待。
