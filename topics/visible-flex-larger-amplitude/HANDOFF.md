@@ -27,7 +27,6 @@ root于2026-11-29T17:12:45.069343+00:00在公共Actions临时partial sparse clon
 <!--run121-compensated-common-rotation-middle-gc-->121 [实测](notes/run121-compensated-common-rotation-middle-gc-46285742402-1.json) 双README真pull abb98a7c4f9c04532a165d1a83e475c7227022fe
 <!--run121-compensated-common-rotation-long-gc-->121 [实测](notes/run121-compensated-common-rotation-long-gc-46285742402-1.json) 双README真pull 252ad07815d488c614dfb738a86f309c22f6f303
 <!--run121-compensated-common-rotation-short-gc-->121 [实测](notes/run121-compensated-common-rotation-short-gc-46285742402-1.json) 双README真pull 9c42e0c7423633fbaa301be49dc37283ea0770ee
-<!--run120-null-moment-straight-intervals-middle-gc-->120 [实测](notes/run120-null-moment-straight-intervals-middle-gc-46272412520-1.json) 双README真pull f39596c157f2859a322aedfad61d1231135b1d14
 <!--run120-null-moment-straight-intervals-long-gc-->120 [实测](notes/run120-null-moment-straight-intervals-long-gc-46272412520-1.json) 双README真pull 9c5d7ffe39f23db54f2c22d86e26a8bb3330fc5d
 <!--run118-signed-return-positive-island-spheres-->118 [实测](notes/run118-signed-return-positive-island-spheres-46260937449-1.json) 双README真pull c074a09a69c02f81c49c888104d7cb34e4aa29b1
 <!--run122-curved-dwell-true-metric-triples-long-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-long-gc-46287467262-1.json) 双README真pull a94f59b922da36ef3b8ddbe64b851bf30928d77b
@@ -35,3 +34,4 @@ root于2026-11-29T17:12:45.069343+00:00在公共Actions临时partial sparse clon
 <!--run122-curved-dwell-true-metric-triples-short-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-short-gc-46287467262-1.json) 双README真pull 1b2915aa5a617cbfe296aca0edefcfdf966b37a1
 <!--run120-null-moment-straight-intervals-short-gc-->120 [实测](notes/run120-null-moment-straight-intervals-short-gc-46272412520-1.json) 双README真pull f6f31ce889539c35cb6195963fbc657d291a6db0
 <!--run119-symmetric-tail-physical-extreme-gram-->119 [实测](notes/run119-symmetric-tail-physical-extreme-gram-46257008692-1.json) 双README真pull c524eadfae6ca484af5ccdf0e2476c1ee62d6306
+<!--run120-null-moment-straight-intervals-middle-gc-->120 [实测](notes/run120-null-moment-straight-intervals-middle-gc-46272412520-1.json) 双README真pull aedb952a8dad561ad340d20ec2b83ccdb2c766a7
