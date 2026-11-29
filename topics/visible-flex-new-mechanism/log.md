@@ -689,3 +689,7 @@ R850 真220终点原文保存；318旧整叶与122新整叶完整保留，0接�
 ## 2026-11-29 13:37:31 UTC｜R886: C2 marked Cauchy uniqueness and the full original bottom
 
 R886 全五节及两位复核完成：用真实质量坐标将仅连续第二基本形式的弱 Codazzi 化成可控特征流，固定 Enneper 材料迫出原扇区；C1 正曲率质量 k 的全程 TV≤.14 仍撞原静止底盘的两侧法球。适用域不含 R877 提前转向，不宣称有限残差下界或完成；下一步继续新材料与真实完整闭壳。
+
+## 2026-11-29 13:42:44 UTC｜R885 complete physical source on the actual updated main
+
+R885 首次源发布在真实 rebase 处失败、未付新科学；现以包含 R886 的实际主线重装同一已审11件/16绑定。完整旧 HANDOFF/open 逐字归档，所有未完问题和费用保留。真正源推送成功后仅填双 pull 字段运行同一全物理排程。

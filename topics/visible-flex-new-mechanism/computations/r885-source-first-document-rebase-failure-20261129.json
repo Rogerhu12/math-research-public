@@ -1,0 +1,11 @@
+{
+  "run_id": "46268563749",
+  "staged_branch": "astra-8cdb3418-r885-entire-physical-cap-shape-and-fixed-material-source",
+  "started_at": "2026-11-29 13:39:28 UTC",
+  "scientific_evaluations": 0,
+  "rounds": [],
+  "pushed": false,
+  "staged_commit": "e1733621b9a180fa5082f2180f4bb1f3cf840a84",
+  "error": "git pull returned 1",
+  "completed_at": "2026-11-29 13:39:34 UTC"
+}
