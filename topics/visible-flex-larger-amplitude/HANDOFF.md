@@ -44,6 +44,6 @@ R858四真非零宽窗显式4×4矩/平滑正β付全端与长度，scaled cond�
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 352fbe8b28aa43109fc884bf4953fa21346a95e1
 <!--run83-global-positive-density-lips-->83 [实测](notes/run83-global-positive-density-lips-46220041059-1.json) 双README真pull c19b431c2838588a11897924e03d75d701df8a1b
 <!--run82-entire-periodic-temporal-lips-->82 [实测](notes/run82-entire-periodic-temporal-lips-46219235403-1.json) 双README真pull ab49dabd826c6e107211d9f6b8406b7dcd14d6b4
-<!--run86-four-window-fixed-trace-->86 [实测](notes/run86-four-window-fixed-trace-46222586566-1.json) 双README真pull e8123cdfea7c833ae3ab73db3a1c2ddd5b9b9e54
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull e6c98908fde22dde8c19d1dd9509e6e81037c7f9
 <!--run85-fixed-trace-signed-flow-->85 [实测](notes/run85-fixed-trace-signed-flow-46222072957-1.json) 双README真pull de0c83c8828ead67c532f92c96f897c3dc65c899
+<!--run86-four-window-fixed-trace-->86 [实测](notes/run86-four-window-fixed-trace-46222586566-1.json) 双README真pull 298185a37a928312bd2ec754489250fd05aa421a
