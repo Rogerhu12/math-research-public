@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜十二真原条件的同λ十值与完整二十列。** [完整纯证明](results/R150-appendix-unit211-W-b0-f-zero-complete-twelve-original-same-lambda-ten-values-and-exact-twenty-column-model.md)：Pjet/H+同点恢复，三mean/N1/NV与全四NP完整运输，NV正幂c²且全部普通12原标签；qλ首一2给真free2及全部2×20模呈示。所有几何unit像另保，仅固定核心≤2；未展开系数/执行或判空。
+
 - **2026-11-29｜二次奇阶幂的全原费用与实际移动尾窗。** [完整证明](results/R12-appendix-quadratic-odd-head-exponent-and-quarter-power-actual-tail-window.md)：整数乘子显式界、全部回绕及任意Δ/βn；实θ同Q允许k=o(L^1/4)强*及正临界Ω下界，来源log范数≥770·16^(m0+L−1)/N−A(k+1)^4。复θ保真实Γ比/√logL向量窗；不构造平方源，不外推一般flat。
 
 - **2026-11-29｜完整singleton N/P的已付行列式替代。** [完整纯证明](results/R150-appendix-unit211-W-b0-f-zero-complete-NP-original-second-third-moment-sigma-elimination-and-paid-two-condition-replacement.md)：H+=2mDσ−K给σ-free五原Ue/Uo及清ell身份；保两N/E2/E3时(CNP,Ue)行列式2m²MD全旧unit，完整四NP原理想两向等价，含HN0及幂零厚度。Pjet差商后λ≤4/6；未计算或判空。

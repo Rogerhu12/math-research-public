@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 8825b20031b5c78cec0985cd4af7dae396c57026（2026-11-29T07:26:31.842807+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** c62267a9724f5d220caeb3e7a7bf8668c39049d9（2026-11-29T07:29:22.616481+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE本会话进行中已复核；2026-11-29 06:52:30 UTC真实pull，根规矩无变、状态相符；私有回执不公开。
 - **执行环境：** 07:08 native认证实际pull，两稀疏库正常；后续本地终端提交/push，逐pull比规矩。私库06:52实pull/状态符。07:14元数据151851894B无超限，[回执](notes/2026-11-29-topic-metadata-size-0714-8542.json)；08:14前再核，旧数学不重跑。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-quadratic-cost-3150-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-full-twelve-lambda-3155-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -31,7 +31,7 @@
 - S0/Lt0全闭：615次QQ覆盖与全部退化面；9d0c真163.601秒/0，源/回执/旧失败保总定理与归档。
 - 一般LS保(Pf,Pt)非同时零、Δ0的Φ，四值二次/三一次、六投影/四Gram仅必要。自由f/t低NP/jet原身份已成、η余项全保；新9自由变量原N4三个ell缩放短式全返，6ms/359乘/9零差，无mean/W/Phi假设或逆。原失败保档。
 - Delta0/W对ell首项零整支(u=1/2,Q=2)已闭，W0可付u(Q+2)−2；W0整k=−1线已闭，末非约化域原D=0，可付k+1。原完整98/12次覆盖、整域返回及实测源3769e6d6/43393adf均在正文。
-- **W旧闭支/≤616824、b0≤23088保。** e207撤；两NV头/µ0/hatBN真unit；JN C29/≤174、edaf与fea786联合尾冻保。HN0真4/44列与固定权核心≤2保。新[全四NP精确替代](results/R150-appendix-unit211-W-b0-f-zero-complete-NP-original-second-third-moment-sigma-elimination-and-paid-two-condition-replacement.md)：H+=2mDσ−K，Ue/Uo五原含完整二三矩；保两N/E2/E3时(CNP,Ue)变换det2m²MD全旧unit，保整HN0与厚度。Pjet后λ≤4/6，全部其余原约束/物理unit像保；未执行/判空，同λ完整模型续，f0/W/ISP开。
+- **W旧闭支/≤616824、b0≤23088保。** e207撤；两NV头/µ0/hatBN真unit；JN C29/≤174、edaf与fea786联合尾冻保。HN0真4/44及固定核心≤2保。新[完整同λ十二原模型](results/R150-appendix-unit211-W-b0-f-zero-complete-twelve-original-same-lambda-ten-values-and-exact-twenty-column-model.md)：全NP用(CNP,Ue)已付det替代，Pjet/H+恢复同tσ，十纯λ值含三mean/N1/NV/R6/两N/两P；qλ真free2/全部20列、普通十二原返回，所有unit像/厚度保。仅固定权核心≤2；未执行/排空，完整模新源设计，f0/W/ISP开。
 - **Q=1−u整个原图已闭，全局付u+Q−1。** 全QQ/模根/三整域返回、准确源和冻结失败保总证及归档。
 - **旧D≠0值图等权b=c全闭，仅该图付ell−u；W另付k+2/Q−2。** 824次覆盖及末m半QQ单位保总定理/归档，旧600秒门不重放。
 
