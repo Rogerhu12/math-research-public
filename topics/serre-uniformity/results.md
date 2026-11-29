@@ -1,5 +1,7 @@
 # 结论索引
 
+- **全部原c1候选的最深除点及共同域类群增长（已证明）**：[R1387](results/R1387-original-all-scalar-one-unramified-division-growth.md)：四域每个同指标c1候选，含任意高椭圆/单位Wieferich，原最深全球p除点Y_i在同F♯=F(ζp²)给未歧三除点商，dim≥3max(0,p−m−5)≫_H(loglogp)^(1/5)。未歧p∞挠仅S、f2最高除数s−1，F♯恰添J_b[λ^p]；原CM Lie逆型及有限相位给j_w≠0时m≤(p+1)/2。其余m≥2用固定K_{2n}，m1亦保；Sah真−I及[F♯:F_i]≤p³只损3维，再V双差损2。无变化类群统一上界，c1尚未排。
+
 - **原三扭共同域上的增长未分歧除点商（已证明）**：[R1386](results/R1386-original-three-unit-twists-growing-unramified-division-group.md)：原c1若Z_i∉pJ_i(T_i)（G₂≠0充分），首失败m∈[2,p−2]、n=p−1−m。共同F=Q(J_b[p])H(√[p]u_i)上三除点真未歧商，每投影恰λ^(m−1)J_i[p]长n+1；S3/Δ分别保首κ跨F非零，V平面双差隔三尾、首两层1+2给dim≥3n。ordinary Cl(Hζp)的ω^−n商迫p|K_{2n}(O_H)，BEH原Th1.1给n≫_H(loglogp)^(1/5)。三满投影未直接相加；这些域增长，未有相反统一界。
 
 - **原Ψ的完整几何群、标记三挠格与物理六盖（已证明）**：[R1385](results/R1385-original-marked-cover-monodromy-and-three-torsion-lattice.md)：原Ψ的∞不同2p付惯性C_p⋊C_m、下跳m+1；Jones原分类及Singer规范化子界锁几何群A_p。全部p条E[3]拉回仅diag关系，π^*T/f^*T真独立，含3|(p−2)。原h=η⁻¹、h⁶=z的全正规闭包群为μ₆^(p−1)⋊A_p，精确平方/立方关系和∏h_i=1比阶付split；0惯性只双标号变号，∞不添。C_rel(h_i x^j dx)=h_i′⁻¹β_j(P_i′)dx′准确锁原j1/4两行；不可约p维单项表示不代Cartier非零。

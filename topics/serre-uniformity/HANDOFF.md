@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：8fb218263113aafd21fec99f85b6d254c581e7a1**（2026-11-29T14:04:19Z；远端只读核对，两README差异为空；最近真实pull见下）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：ac4068a9278b95b4ec91f7a3d0eb62505a20af87**（2026-11-29T14:40:59Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
-13:28–13:46Z及14:01Z起环境中断；R1383用根规8小文本API，R1386四次非FF后卷满而改API。最近真实pull为d74f0a546355c0860b25bd28a1e2d5a56f1a90eb（13:58:09Z）。本地未推3c4445f05保留，恢复先核远端同结论再处理重复rebase。partial clone保全部Git对象。已核干净并仅稀疏旧归档575个、R≤1100旧result951个及computations/scripts工作副本；旧文用git show HEAD:路径。中断/满盘历史沿归档。root管main，代理只写本地candidate/blob；本地/V8仅文本/git/metadata，数学程序只公开Actions。新代理gpt-6.2-astra/ultra，每结论即推、非FF立即rebase再推、禁止force。
+CLI已恢复至serre-live-20261129c（浅层partial clone，cone/sparse-index只检出本课题results/notes及根层文件）；旧历史按需fetch，不完整克隆。R1387两次非FF后的rebase均遇共享卷满，临时Git卷随断连回收，七文件/恢复patch已在工作卷保全并重取最新main复核。此前根规8 API记录沿log。root管main，代理只交candidate/blob。本地/V8仅文本/git/metadata，数学程序只公开Actions；新代理gpt-6.2-astra/ultra，每结论即推、非FF立即rebase再推、禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-three-twist-class-growth.md)、[最新open前态](open-archive-2026-11-29-before-three-twist-class-growth.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-all-scalar-one-class-growth.md)、[最新open前态](open-archive-2026-11-29-before-all-scalar-one-class-growth.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -32,7 +32,9 @@ R1383同一c1差Z在T每个p位通过末p−2层，核εω^m；野好域唯一�
 
 R1384原Z在H_w未歧p次域真有[p]除点，Frob²B−B=(1/2)Tr(H₀(a³/y₀³)^p)S；临界分母/wild精度及奇坐标均付。未歧J[p]=S，f1恒可除、f2 iff原G₂0。若全球末p−2层已过，固定Cl(H)消末ε，Z∈pJ(T)并迫原椭圆第三位0；较早εω^m障碍未排。
 
-[R1386](results/R1386-original-three-unit-twists-growing-unramified-division-group.md)：原c1若Z_i∉pJ_i(T_i)（G₂≠0充分），首失败m∈[2,p−2]、n=p−1−m。共同F=Q(J_b[p])H(√[p]u_i)上三除点真未歧商，每投影恰λ^(m−1)J_i[p]长n+1；S3/Δ分别保首κ跨F非零，V平面双差隔三尾、首两层1+2给dim≥3n。ordinary Cl(Hζp)的ω^−n商迫p|K_{2n}(O_H)，BEH原Th1.1给n≫_H(loglogp)^(1/5)。三满投影未直接相加；这些域增长，未有相反统一界。
+R1386原Z_i不p整除时，首失败m、n=p−1−m；同F=Q(J_b[p])H(√[p]u_i)的真实未歧三除点商各长n+1、联合dim≥3n。S3/Δ保首κ，V双差及首两层精确付维数；固定K_{2n}/BEH给n≫(loglogp)^(1/5)。全部域/常数沿原文/逐字前态，增长不代排除。
+
+[R1387](results/R1387-original-all-scalar-one-unramified-division-growth.md)：四域每个同指标c1候选，含任意高椭圆/单位Wieferich，原最深全球p除点Y_i在同F♯=F(ζp²)给未歧三除点商，dim≥3max(0,p−m−5)≫_H(loglogp)^(1/5)。未歧p∞挠仅S、f2最高除数s−1，F♯恰添J_b[λ^p]；原CM Lie逆型及有限相位给j_w≠0时m≤(p+1)/2。其余m≥2用固定K_{2n}，m1亦保；Sah真−I及[F♯:F_i]≤p³只损3维，再V双差损2。无变化类群统一上界，c1尚未排。
 
 ## O1：原两jet及真实p进位
 
@@ -53,7 +55,7 @@ R1382原Ψ全非对角盖D:y²=16Norm_[2]Ψ属m，两个∞在Fp√δ，ω_P₂=
 
 R1385原Ψ群A_p、∞惯性C_p⋊C_m/下跳m+1，全部p条E[3]仅diag；原π^*T/f^*T独立。真实h=η⁻¹六盖完整群μ₆^(p−1)⋊A_p，split由精确Kummer度与∏h_i=1模型给出。全部0/∞惯性及原两Cartier行沿原文/前态，群不可约不代非零。
 
-当前：R1385已真推967c32c3；R1386 root/O1全文PASS登记。R1387全部c1的最深除点/一层圆分加域已O1 cross PASS、root核原Serre–Tate。O1追Hermitian实体完整Pascal二次型，global追原Kλ的显式高jet校正与I/pI共同根。局部/增长类群均未代绝对目标。
+当前：R1386已发布3673116c并CLI同步；R1387 root/O1全核PASS登记。O2转真实较小域和双Frey/末m1支；O1追Hermitian原第四完整相关，global显式Gauss校正/Wronskian与toral边界已root核，继续SS/∞额外项及I/pI共同根。主目标仍OPEN。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 
@@ -63,7 +65,7 @@ R1271/72/76/77及R1281–83原全部小类群排除、任意j/整j范围和dyadi
 
 [R1285](results/R1285-original-fixed-Heegner-full-symplectic-two-p-model-and-Tate-norm.md)、R1287–91/1297–1300：五域−11/19/43/67/163同一F、严格辛模2pg及全相位已付，g1/B无上界；全c高度(2p+O(logp))logB，c0/c₁0真实分母限制沿文，密度不排点。R1302/04六点及Hurwitz真非挠/秩、Res底D₀与tame根数已付，未得足够上界。
 
-R1375的[全部非双曲六点迹](results/R1375-original-nonhyperelliptic-Fermat-six-point-traces.md)已非挠；三尖det≤36及A₂评价单射全证明沿[本次前态](handoff-archive-2026-11-29-before-three-twist-class-growth.md)。完整正则表示仍仅在R1302全部原假设下，R1366 TU.5只用几何迹。
+R1375的[全部非双曲六点迹](results/R1375-original-nonhyperelliptic-Fermat-six-point-traces.md)已非挠；三尖det≤36及A₂评价单射全证明沿[本次前态](handoff-archive-2026-11-29-before-all-scalar-one-class-growth.md)。完整正则表示仍仅在R1302全部原假设下，R1366 TU.5只用几何迹。
 
 R1377六点迹Z与GR迹B任一aZ+bB挠关系（a≠0）须6|a|+2|b|≥1+√((p−1)/2)；CS最短生成子列/根格纤维沿原文/逐字前态。仅排有界关系，独立仍待.
 
@@ -73,9 +75,9 @@ R1306/10/11原Hurwitz末两像、Bernoulli进程条件下全球p^m饱和及H(−
 
 ## O4：actual格、完整MW与指定CM盘
 
-R1218–1316实际晶体/整格、59/71/83及p47旧窗、inactive与κ-socle沿open和[逐字前态](handoff-archive-2026-11-29-before-three-twist-class-growth.md)，不重跑。I=(x₀,y)、原Λ、全DU=JV与DV=tJU−A、SS/Frob/λ极界及真正z₁∉其余行+pI均保；相邻unit不代原像。
+R1218–1316实际晶体/整格、59/71/83及p47旧窗、inactive与κ-socle沿open和[逐字前态](handoff-archive-2026-11-29-before-all-scalar-one-class-growth.md)，不重跑。I=(x₀,y)、原Λ、全DU=JV与DV=tJU−A、SS/Frob/λ极界及真正z₁∉其余行+pI均保；相邻unit不代原像。
 
-R1374同一原source CM整零截面、c₁^(p+1)=A₁⁻²及θ=3A₁⁶∈Fp×给全整盘轮廓H̄=C_CM(Lλ−L0)，λ³=θw；完整尺度/精度见[原文](results/R1374-original-source-CM-phase-and-complete-disc-profile.md)/本次前态。原I/pI向量为ε_pol ε∞⁻¹ C_CM Lλ(η𝕍−ξ𝕌)，L0由整yx₀−x₀y杀掉，未假I/pI嵌入R/p。须各λ≠0指定值非零及[z₁]非零；允许各盘不同真饱和行。共同根与更强末列门仍开，inactive与κ-socle全保。
+R1374原source整零及c₁^(p+1)=A₁⁻²、θ=3A₁⁶∈Fp×给完整H̄=C_CM(Lλ−L0)、λ³=θw。I/pI原向量保η𝕍−ξ𝕌，L0由整yx₀−x₀y消，未假嵌入R/p。须每λ≠0指定值非零及[z₁]非零；完整精度/原尺度沿原文与前态，inactive/κ-socle仍保。
 
 ## O3/O5/O6及永久边界
 

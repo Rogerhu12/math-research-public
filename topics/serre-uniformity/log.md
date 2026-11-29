@@ -349,3 +349,11 @@
 - R1385已真实推967c32c3d205806bbc356058f566a47af10ede96，父55bf32f2f5c27ca39a577a3db87d3aac8c257d3f，13:53:01Z真实pull、两README空diff、首次push成，四入口同步clean。H/open前态逐字归档，全部原精度/run/未付门沿链。
 - R1386终端首次至第四次push分别遇远端锁竞争或fetch-first，均立即pull --rebase；真实已读依次45e82e1467af38b88894d16a169483c435264633（13:56:45Z）、09bfcc2c18f1dd697269558b6a8a6ee0bef8e443（13:57:14Z）、5fdb51aa5412a0caa41f9a67e87ebc221b6e5bee（13:57:36Z）、d74f0a546355c0860b25bd28a1e2d5a56f1a90eb（13:58:09Z），每次两README diff空。第五次拉取前本卷index.lock写入报Out of diskspace，随后执行环境unavailable；publisher exit21，四次均未成功推送。现按根规8仅用集成小文本，保留本地未推3c4445f05，恢复须先核API同结论及完整元数据后处理其重复rebase，不改写他人提交。
 - 本push规则：按根规8小文本API在最新main 8fb218263113aafd21fec99f85b6d254c581e7a1（2026-11-29T14:04:19Z）之上建子提交；两README/本课题四入口均未变，expected_sha且force=false。此非真实pull/push；最近真实pull仍13:58:09Z至d74f0a546355c0860b25bd28a1e2d5a56f1a90eb。主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1387 全c1的真实最深除点与一层圆分加域
+
+- root逐式核5e8485f9e10e2210050da4fd39b7c02062bd4dc3、O1交叉核通过：有限统一s、未歧N上全部p∞挠仅S、最深全球Y及局部j_wS、F(J_b[λ^p])=Fζp²、CM真实逆型和有限μ₂p相位均在正文完整证明；未以深首位或潜在好约化删退化。
+- root实际下载/渲染Serre–Tate原PDF并亲读510–512的Lie双模det、Th10开核ε、Th11(i)公式；Vandermonde给实际浅惯性。全部c1有普通Cl(F♯)/p真商，维数至少3max(0,p−m−5)≫_H(loglogp)^(1/5)，并未假变化域类秩的统一上界。全文纸面，无数学程序；原H/open前态保全。
+- R1386已发布3673116c55522cb4984eab6a79ac444d297aceb5；其四次非FF/满盘与API全过程沿上一条。14:07:33Z真实pull至843c9b83de8cc1154eafe69a592b1587964c69c1，备份3c4445f05后核远端整课题相同，只skip自身重复提交，all4 clean。
+- R1387先真实pull至fd0872988ad6f033fe8febac7495ed71da868ef2（14:12:14Z）再push被拒，立即pull至e698097abb9627da0865cdc92912251555b103f4但index.lock卷满；七文件与21b67ca34f19edba6ffc8b7dcd55e5cb52eae413逐字核同，备份后续rebase。再真实pull至86e94743131dfe5ccace9c47e717baf1132858f5（14:24:26Z），6557f9a15f4e4dce16b79e245fd9bde209b93491的push仍fetch-first，立即pull取得15409f4404d9687dcdf08de956e47b10260f6bcb但再次卷满；每段两README差异为空。七文件/三个恢复patch先保到工作卷，临时Git卷在环境断连后回收。恢复时新浅层partial clone并真实pull至fe2d3660e565fc00ad8bd6b53c8a8b351f9c2b5c；14:38:45Z核两README blob同已读版、远端all4同先前已推版本，恢复未推七文件继续CLI。未改写他人提交。
+- 本push规则：本地真实pull至 ac4068a9278b95b4ec91f7a3d0eb62505a20af87（2026-11-29T14:40:59Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
