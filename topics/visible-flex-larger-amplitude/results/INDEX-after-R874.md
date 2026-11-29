@@ -447,3 +447,5 @@
 - **Run115终态** — [官方取消及原末记录](../notes/2026-11-29-run115-nonplanar-counterdwells-official-terminal.json)：15/18阶段，level2三家Gram约4.736/4.638/5.231仍失败；15–17、冻结终网与child退出未知。
 
 - **Run121正式源** — [完整79输入请求](../computations/run121-compensated-common-rotation-request.json)：共同轴转/四锚真补偿、三家各3原粗种子及同父完整续接；18阶段/9冻结/207相21网，启动后实际身份与数值由各原job登记，未授全g。
+
+- **Run121实际启动** — 源ed7a15af4743c85f2cb2c59028ee91ef1abdcee4，[run46285742402](https://github.com/Rogerhu12/math-research-public/actions/runs/46285742402)，三家正式job与79/79完整源投影均实核；首观察尚无stage结论。
