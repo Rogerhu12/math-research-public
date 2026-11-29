@@ -4,7 +4,7 @@
   "job_id": 141215557918,
   "head_sha": "e349ea22471b162311115389e959d761791266fc",
   "whole_job_natural_conclusion": "failure",
-  "whole_job_natural_completion_utc": "2026-11-29 03:39:54 UTC",
+  "whole_job_natural_completion_utc": "2026-11-29 03:39:57 UTC",
   "first_full_log_received_after_whole_job": true,
   "first_full_log_chars": 304561,
   "original_artifacts": [
@@ -93,5 +93,119 @@
     "allocation_wall": 28.387847258000022,
     "exact_continuous_shell_and_path": null
   },
-  "limits": "The original native journal and all fees remain in the successfully finalized artifact. This stdout record is not a replacement for those bytes. The failed material-axis function must be repaired, and its paid objects recovered before any continuation. No accepted actual shell or completion claim."
+  "limits": "The original native journal and all fees remain in the successfully finalized artifact. This stdout record is not a replacement for those bytes. The failed material-axis function must be repaired, and its paid objects recovered before any continuation. No accepted actual shell or completion claim.",
+  "official_job": {
+    "id": 141215557918,
+    "run_id": 46221035956,
+    "workflow_name": "visible full material design and two true attached caps",
+    "head_branch": "main",
+    "run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/46221035956",
+    "run_attempt": 1,
+    "node_id": "CR_kwDOVt5L2s8AAAAg4RppHg",
+    "head_sha": "e349ea22471b162311115389e959d761791266fc",
+    "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/jobs/141215557918",
+    "html_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46221035956/job/141215557918",
+    "status": "completed",
+    "conclusion": "failure",
+    "created_at": "2026-11-29T03:35:13Z",
+    "started_at": "2026-11-29T03:35:16Z",
+    "completed_at": "2026-11-29T03:39:57Z",
+    "name": "research",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 1,
+        "started_at": "2026-11-29T03:35:16Z",
+        "completed_at": "2026-11-29T03:35:17Z"
+      },
+      {
+        "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 2,
+        "started_at": "2026-11-29T03:35:17Z",
+        "completed_at": "2026-11-29T03:35:30Z"
+      },
+      {
+        "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 3,
+        "started_at": "2026-11-29T03:35:30Z",
+        "completed_at": "2026-11-29T03:35:37Z"
+      },
+      {
+        "name": "Verify and install the narrow pinned native upload repair",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 4,
+        "started_at": "2026-11-29T03:35:37Z",
+        "completed_at": "2026-11-29T03:35:38Z"
+      },
+      {
+        "name": "Receive the naturally completed R809 real native field and original cap material",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 5,
+        "started_at": "2026-11-29T03:35:38Z",
+        "completed_at": "2026-11-29T03:37:54Z"
+      },
+      {
+        "name": "Build all actual Cartesian and cap columns on the complete fixed-target material",
+        "status": "completed",
+        "conclusion": "failure",
+        "number": 6,
+        "started_at": "2026-11-29T03:37:54Z",
+        "completed_at": "2026-11-29T03:39:50Z"
+      },
+      {
+        "name": "Preserve every complete column, signed side, actual world surface, receipt, and next unit",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 7,
+        "started_at": "2026-11-29T03:39:50Z",
+        "completed_at": "2026-11-29T03:39:54Z"
+      },
+      {
+        "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+        "status": "completed",
+        "conclusion": "skipped",
+        "number": 13,
+        "started_at": "2026-11-29T03:39:54Z",
+        "completed_at": "2026-11-29T03:39:54Z"
+      },
+      {
+        "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 14,
+        "started_at": "2026-11-29T03:39:54Z",
+        "completed_at": "2026-11-29T03:39:54Z"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 15,
+        "started_at": "2026-11-29T03:39:54Z",
+        "completed_at": "2026-11-29T03:39:54Z"
+      }
+    ],
+    "check_run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/check-runs/141215557918",
+    "labels": [
+      "ubuntu-24.04"
+    ],
+    "runner_id": 1000013623,
+    "runner_name": "GitHub Actions 1000013623",
+    "runner_group_id": 0,
+    "runner_group_name": "GitHub Actions"
+  },
+  "timestamp_correction": {
+    "earlier_recorded": "2026-11-29 03:39:54 UTC",
+    "meaning_of_earlier_time": "Upload and log tail, not the official full-job completed_at",
+    "correct_completed_at": "2026-11-29T03:39:57Z",
+    "first_full_log_read_after_official_completion": true
+  }
 }
