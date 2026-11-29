@@ -24,7 +24,7 @@ def intersection(I,a,b):
     return I(lo,hi)
 
 
-def projected(f,fields,radius,w,wr,trig,eps):
+def projected(f,fields,radius,w,wr,trig,eps,signed_radial=None):
     I,B=f.I,f.base
     R,T,Z=fields[0];Rr,Tr,Zr=fields[1];Rrr,Trr,Zrr=fields[2]
     vr=[Rr,Tr,Zr];vrr=[Rrr,Trr,Zrr]
@@ -43,6 +43,8 @@ def projected(f,fields,radius,w,wr,trig,eps):
     # The old source certificate bounds both physical reference
     # principal curvatures by six at every real radius.
     kr=intersection(I,wwr/(E*root),I(-6.,6.))
+    if signed_radial is not None:
+        kr=intersection(I,kr,I(*signed_radial))
     kt=intersection(I,ww/(r*root),I(-6.,6.))
     gamma=intersection(I,ww*wwr*inv,ww*root*kr)
     hs=[[(a-b*gamma)*inv for a,b in zip(vrr,vr)],
@@ -123,7 +125,7 @@ def main():
             if signed is not None:
                 wl=geom.rq[span]+geom.lq[span]*left;wh=geom.rq[span]+geom.lq[span]*right
                 w,wr,signed_values=signed.polynomials(f,wl,wh,w,wr)
-            result=projected(f,fields,radius,w,wr,trig,eps)
+            result=projected(f,fields,radius,w,wr,trig,eps,signed_values.get("kr"))
             raw,bg=old.ranges(f,fields,radius,w,wr,trig,eps)
             pert=float(((f.I(bg)+f.I(row["covariant_hessian_upper"]))/(1-f.I(eps))).hi)
             result["min_all"]=min(result["bound"],raw,pert,row["principal_curvature_upper"])
