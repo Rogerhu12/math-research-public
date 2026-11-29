@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Two physical cap-placement columns for the pre-freeze arc bridge fit.
+"""Physical cap-placement columns for the pre-freeze arc bridge fit.
 
 Use a D3-registered Ports.right(end,scale,height,u). Scaling and shifting the
 entire receiving cap makes these actual PVA variations, including the 1/scale
@@ -24,24 +24,30 @@ dynamic=module('3f95_short_dynamic_metric')
 K=geo.KEYS
 
 
-def placement_jets(ports,d,model,polynomials):
+def placement_jets(ports,d,model,polynomials,cut_derivative=None):
     end,scale,height,L=d
     right=ports.right(end,1.,0.,model.u)
     radial={a:polynomials(model.t,a) for a in range(3)}
+    cut=None if cut_derivative is None else cut_derivative(ports,end,scale,height,model.u)
+    if cut is not None and cut.shape!=(3,3,len(model.u),3):
+        raise ValueError('Expected all nine native cut-derivative jets')
     fields=[]
     for a,b in K:
         h=radial[a]
-        dx=np.zeros((*model.shape,3,2))
+        dx=np.zeros((*model.shape,3,2 if cut is None else 3))
         dx[:,:,:,0]=(h[:,3,None,None]*right[0,b][None,:,:]/L**a
                     -h[:,5,None,None]*right[2,b][None,:,:]*L**(2-a)/scale**2)
         if b==0:
             dx[:,:,2,1]=h[:,3,None]/L**a
+        if cut is not None:
+            for j in range(3):
+                dx[:,:,:,2]+=h[:,3+j,None,None]*L**(j-a)*cut[j,b][None,:,:]
         fields.append(dx)
     return fields
 
 
 def assemble(band,model,x,target,opts,placement):
-    """Banded Hxx, its two border columns, Hpp and full physical gradient."""
+    """Banded Hxx, the physical border, Hpp and the full gradient."""
     xyz,metric,op,supp,dirs=band.arrays(model,x,target)
     P,V,U,A,B,D,n,area=xyz
     E,F,G=geo.product(V,V),geo.product(V,U),geo.product(U,U)
@@ -50,10 +56,11 @@ def assemble(band,model,x,target,opts,placement):
     w=1+opts.peak_weight*(op/max(op.max(),1e-18))**2
     nr,ch=model.factors[0,0][0].shape[1],model.factors[0,0][1].shape[2]
     nx=nr*ch
+    np_=placement[0].shape[-1]
     H=np.zeros((min(6,nr)*ch,nx))
-    border=np.zeros((nx,2))
-    edge=np.zeros((2,2))
-    grad=np.zeros(nx+2)
+    border=np.zeros((nx,np_))
+    edge=np.zeros((np_,np_))
+    grad=np.zeros(nx+np_)
     for i in range(model.shape[0]):
         active=np.flatnonzero(np.any(np.stack([model.factors[a,0][0][i]!=0 for a in range(3)]),axis=0))
         ids=np.arange(active[0],active[-1]+1) if len(active) else np.array([],dtype=int)
@@ -97,7 +104,7 @@ def assemble(band,model,x,target,opts,placement):
             border[flat]+=X.T@Q
             grad[flat]+=X.T@r
         edge+=Q.T@Q
-        grad[-2:]+=Q.T@r
+        grad[-np_:]+=Q.T@r
     return H,border,edge,grad,w
 
 
@@ -112,7 +119,7 @@ def scaled_inverse(H,border,edge,mu):
     C=cholesky_banded(hx,lower=True,check_finite=False)
     Kb=border*sx[:,None]*sp[None,:]
     B=cho_solve_banded((C,True),Kb,check_finite=False)
-    S=edge*sp[:,None]*sp[None,:]+mu*np.eye(2)-Kb.T@B
+    S=edge*sp[:,None]*sp[None,:]+mu*np.eye(len(sp))-Kb.T@B
     factor=cho_factor((S+S.T)*.5,lower=True,check_finite=False)
     def solve(rhs):
         v=cho_solve_banded((C,True),rhs[:nx],check_finite=False)
@@ -122,11 +129,12 @@ def scaled_inverse(H,border,edge,mu):
 
 
 def cuts(prepared,placement_tables,dx0,params,lower,upper,top):
+    np_=len(params)
     rows=[];slack=[];seen=set()
     for (model,fields),pcols in zip(prepared,placement_tables):
-        jets=geo.direction_jets(model,dx0[:-2])
+        jets=geo.direction_jets(model,dx0[:-np_])
         for k in range(6):
-            jets[k]+=np.einsum('tucp,p->tuc',pcols[k],dx0[-2:])
+            jets[k]+=np.einsum('tucp,p->tuc',pcols[k],dx0[-np_:])
         nr,ch=model.factors[0,0][0].shape[1],model.factors[0,0][1].shape[2]
         for name,v,bound,der in fields:
             dp=sum(geo.product(co,jets[k]) for k,co in der.items())
@@ -135,14 +143,14 @@ def cuts(prepared,placement_tables,dx0,params,lower,upper,top):
                 if key in seen:
                     continue
                 seen.add(key)
-                local=np.zeros((nr,ch));glob=np.zeros(2)
+                local=np.zeros((nr,ch));glob=np.zeros(np_)
                 for k,co in der.items():
                     R,Q=model.factors[K[k]]
                     local+=R[i,:,None]*(co[i,j]@Q[j])[None,:]
                     glob+=co[i,j]@pcols[k][i,j]
                 rows.append(np.r_[local.ravel(),glob]);slack.append(bound-v[i,j])
-    for j in range(2):
-        row=np.zeros(len(dx0));row[-2+j]=1
+    for j in range(np_):
+        row=np.zeros(len(dx0));row[-np_+j]=1
         rows.extend([row,-row])
         slack.extend([upper[j]-params[j],params[j]-lower[j]])
     return np.array(rows),np.asarray(slack)
@@ -184,6 +192,7 @@ def self_test():
     H[2,:-2]=rng.normal(size=n-2)*.08
     dense=np.diag(H[0])+np.diag(H[1,:-1],1)+np.diag(H[1,:-1],-1)
     dense+=np.diag(H[2,:-2],2)+np.diag(H[2,:-2],-2)
+    radial=dense.copy()
     B=rng.normal(size=(n,2))*.1
     P=np.array([[1.73,.22],[.22,2.08]])
     dense=np.block([[dense,B],[B.T,P]])
@@ -194,7 +203,16 @@ def self_test():
     error=float(np.max(abs(solve(rhs)-np.linalg.solve(dense,rhs))))
     if error>1e-12:
         raise ArithmeticError(error)
-    return dict(bordered_multirhs_dense_error=error,band_width=3,placement_columns=2)
+    B3=np.column_stack((B,.05*rng.normal(size=n)))
+    P3=np.array([[1.73,.22,-.08],[.22,2.08,.17],[-.08,.17,1.91]])
+    large=np.block([[radial,B3],[B3.T,P3]])
+    sc3,inv3=scaled_inverse(H,B3,P3,mu)
+    full=large*sc3[:,None]*sc3[None,:]+mu*np.eye(n+3)
+    rhs3=rng.normal(size=(n+3,6))
+    e3=float(np.max(abs(inv3(rhs3)-np.linalg.solve(full,rhs3))))
+    if e3>1e-12:
+        raise ArithmeticError(e3)
+    return dict(bordered_multirhs_dense_error=error,three_column_dense_error=e3,band_width=3)
 
 
 if __name__=='__main__':
