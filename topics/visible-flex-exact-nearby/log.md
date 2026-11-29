@@ -237,3 +237,5 @@ results.md的R150前完整索引移至同层results-before-R150.md，保持<100K
 2026-11-29 12:43:41 UTC / Astra-exact-e6d12941-20261129 / R150-FROOT：两完整自由解析根形状的真负域shooting。原moving strip .0002上任意两反射形状sup≤1e−14，经真实mean/period校正可解回整个腰且raw C0<1e−4；腰只余真奇u(0)=0，实测外端纠正进入此球尚未付。 完整证明逐条推送；继续全部剩余接口。
 
 2026-11-29 12:43:54 UTC / Astra-exact-e6d12941-20261129 / R150-NCOLLAR：真实腰分支通过整个根领圈及129非线性误差。同η0/ν*的真腰族已到原positive body cut，全collar raw C0<8e−5；同root/high/cut/−f_b原输入的真实129线性解全程差<1.5e−9，两实际high shells与mean均保。真正外body/cap响应仍须匹配。 完整证明逐条推送；继续全部剩余接口。
+
+2026-11-29 12:50:38 UTC / Astra-exact-e6d12941-20261129 / R150-MATRIX-ENTRY：新actual全正侧signed有限块与完整infinite Schur，保真实family全部误差/mean/原ports；12不交原row分片。首次一起保存完整七Gram/两gauge及所有row原输入到日志和whole SHA，无artifact/Release/data提交。原代数toy800项已独立精确核对，源码AST/workflow查过，尚无真实成功结论。
