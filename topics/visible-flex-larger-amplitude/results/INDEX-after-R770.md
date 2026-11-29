@@ -422,3 +422,7 @@
 ## Run78：预弯原g*的真实径向边界完整求解
 
 [完整任务](../notes/2026-11-29-run78-full-radial-gauss-codazzi-and-true-cap-boundaries.md)：原g*四独立standard/enriched×forward/reverse，以四真帽Cauchy、强径向Gauss/Codazzi、全六jet/双SE3/角周期同求。30科学输入、三层60报告60全13图网，7/13/25求解及13/25/49原生/加倍验证，全部原预算保。
+
+## R843
+
+[完整16205B证明](R843-simultaneous-transverse-arclength-and-parallel-length-invariants-on-a-closed-macro-torus.md)：实际竖移双核的两lip通过完整真弧长重参数给全闭面所有相位精确g_xx、真实双端/两jet；每条整角圈长和每条带面积守恒。整像held>.2039D、握>.2127D、四真rim non-C³排全E3。三维切向词用均匀正定3×3端积分恢复−.40ez且保g_xx；另两Gram及全reach仍欠，角重参数不同时免费保其余行；双Gram式明确引用R811。

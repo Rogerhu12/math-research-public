@@ -109,4 +109,6 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 - **原完整搜索。** 73两旧plain实返AttributeError0报告/原栈未刊，旧prebent续；g.m/g.n修复后新四族全重启，38输入60/60/13–49相不减。68/70各两g四族60/60，强Gauss/Codazzi/六jet/双period/真缝后Gram同付。R811双Gram/R812指定时间族保持，69/72准备未跑；59/62原18stage18transfer三末、63/64原零/后缀续，旧hash不补坐标。
 - **真实返回。** 71/74/75全末Gram/κ败；74三家和75前二各自身连续宏观成立，75第三只是下界不足。52/53取消仅16/18与8/11、child exit未知、原末未返；54全科学18/三71相7网自然0而外job在postcheckout取消；三者完整身份和解释保后退原非活raw。57四科学0/60件、原容量发布失败另记。更早终态/失存/活input职责见固定历史。
 
+- [R843](results/R843-simultaneous-transverse-arclength-and-parallel-length-invariants-on-a-closed-macro-torus.md)：实际竖移双核的两lip通过完整真弧长重参数给全闭面所有相位精确g_xx、真实双端/两jet；每条整角圈长和每条带面积守恒。整像held>.2039D、握>.2127D、四真rim non-C³排全E3。三维切向词用均匀正定3×3端积分恢复−.40ez且保g_xx；另两Gram及全reach仍欠，角重参数不同时免费保其余行；双Gram式明确引用R811。
+
 全部几何比例、一个固定g、全域1e−6与同输入空间/频率/时间精化须在同一个闭场上同时成立；未做到即接着真实欠项。 根§15保完整源参/run/整身份及必要结论，raw留runner。
