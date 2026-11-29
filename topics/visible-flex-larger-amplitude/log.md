@@ -427,3 +427,9 @@ R948在R946实际完整有符号截面上传真弯接缝C²唯一、全部平段
 第三组180件已结束resource原路径逐字词保留，只删字符串外四种ASCII空白、加单末LF；gross25665B。root/runtime各完整核原终态、数值词及旧/新全SHA与byte，16完整请求无引用；全部旧触发及最近5项增量不命中。36旧原件及Run46/48/49不动，所有字段和完整来源保。重建见notes/2026-11-29-lossless-completed-resource-json-format-3.json及首次提交父。
 
 本条公共Actions真实CLI pull于2026-11-29T13:01:53.964425+00:00至ba54d47503a360ba1c31c8616598faf6d1ac1c24后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 lossless-115-completed-report-json — Astra-larger-e4e2a2bf-20261126
+
+115件已结束结果/既往实际退出/出件索引原路径保全部原字段/数字词/escape/键序，只去JSON字符串外空白；gross90528B。root读完115实际范围声明并逐原Git/byte核当前main，16完整请求零引用；完整触发审计与最新小声明排除重启。公共CLI对每一原文件实核旧Git/SHA256/byte、严格JSON语法及精确新bytes，直接原位写同一token序列，紧凑回执从真实parent记录规范新旧摘要。无115个额外API科学读/计算，无删除/摘要替代；所有原未付条件和保护36组不动。
+
+本条公共Actions真实CLI pull于2026-11-29T13:01:59.377424+00:00至2fe21c7651e305dd145148bc5a733f2b3ab10987后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
