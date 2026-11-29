@@ -1,0 +1,81 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
+const K=require('./3f95_short_toroidal_arch_bounds.cjs'),P=require('./3f95_short_toroidal_incoming_bounds.cjs');
+const F=require('./3f95_short_toroidal_fitted_bounds.cjs'),C=require('./3f95_short_toroidal_correlated_gram.cjs');
+const R=require('./3f95_short_toroidal_curvature_residual.cjs'),N=require('./3f95_short_toroidal_donor_jets.cjs'),A=require('./3f95_short_toroidal_composite_jets.cjs');
+const [mp,fp,cp,work,mode='pilot',nl='5',nr='320',na='512',goalText='.001',capText='16384']=process.argv.slice(2);
+if(!work)throw Error('Usage: manifest.json fitted96.json chart-position.json workdir oracle|pilot|geometry|metric|both [levels radial angular gram-limit max-angular]');
+const hash=x=>crypto.createHash('sha256').update(x).digest('hex'),read=p=>fs.readFileSync(p);
+const mb=read(mp),fb=read(fp),cb=read(cp),man=JSON.parse(mb),base=JSON.parse(fb),full=JSON.parse(cb),bytes=read(path.join(path.dirname(mp),man.payload_file));
+const binary=x=>{const b=Buffer.alloc(x.length*8);x.forEach((v,j)=>b.writeDoubleLE(v,8*j));return b};
+if(hash(mb)!=='7953a3b79fa2f372e34bb7fca033b4b7aaebe7fb72b235f1c3cd17861673531e'||hash(bytes)!=='5db6aaf166a1e43c03b1afde8d0e62847ca426b552fdb4a8ddf53a554fd67d90'||
+ bytes.length!==385*9*961*8||base.donor!==man.payload_sha256||base.donor!==hash(bytes)||base.kind!=='pairs'||full.donor!==base.donor||full.base_packet!==hash(fb)||
+ full.schema!=='complete-physical-native-local-and-chart-position-v1'||full.target!==base.target||full.reference!==base.reference_archive||
+ full.spectral!==base.fitted_archive||full.spectral_coefficient!==base.fitted_coefficient||full.chart.at(-1).field!==full.actual||
+ full.chart.at(-1).coefficient!==full.final_coefficient||full.atoms.length!==24||hash(binary(full.atoms))!==full.atom_coefficient||
+ base.phys.cut!==.7292||base.phys.length!==1.4679531693636219||base.phys.fraction!==.44||base.phys.rate!==.6||base.phys.threshold!==12||base.phys.width!==.0001)
+ throw Error('Incorrect complete physical or frozen target provenance');
+const levels=Number(nl),start=Number(nr),angles=Number(na),goal=Number(goalText),cap=Number(capText);
+if(!['oracle','pilot','geometry','metric','both'].includes(mode)||!Number.isInteger(levels)||levels<1||levels>10||start<32||!Number.isInteger(start)||
+ !Number.isInteger(angles)||angles<512||(angles&(angles-1))||!Number.isInteger(cap)||cap<angles||cap>32768||(cap&(cap-1))||!(goal>0))throw Error('Invalid physical coverage options');
+const sj=man.s.findIndex((r,i)=>r<=base.phys.cut&&man.s[i+1]>base.phys.cut),raw=man.s.slice(sj,sj+2);
+const get=(i,a,x,k)=>bytes.readDoubleLE(8*(i*8649+(3*a+x)*961+k));
+for(const i of [sj,sj+1])raw.push(Array.from({length:8649},(_,k)=>bytes.readDoubleLE(8*(i*8649+k))));
+const make=A.bind(K,P,F,N,base,full,raw,man.s,get),names=['area','rho','z','W','norm','mixed','sylvester','offset'];
+const init=()=>[Infinity,Infinity,Infinity,Infinity,0,0,Infinity,0],outer=(a,b)=>a.map((x,k)=>([4,5,7].includes(k)?Math.max:Math.min)(x,b[k]));
+const passes=b=>b.every(Number.isFinite)&&b[0]>.015&&b[1]>.115&&b[2]>.348&&b[3]>.115&&b[4]<1.879&&b[5]<3.759&&b[6]>0&&b[7]<1;
+const identity={field:full.actual,coefficient:full.final_coefficient,target:full.target,donor:full.donor,base:hash(fb),packet:hash(cb),native:full.native,local:full.local,
+ charts:full.chart.map(x=>x.field),source:hash(read(__filename)),modules:['arch_bounds','incoming_bounds','fitted_bounds','correlated_gram','curvature_residual','donor_jets','composite_jets'].map(n=>hash(read(require.resolve('./3f95_short_toroidal_'+n+'.cjs')))),
+ mode,start,angles,goal,cap};
+fs.mkdirSync(work,{recursive:true});const meta=path.join(work,'identity.json'),id=JSON.stringify(identity);
+if(fs.existsSync(meta)){if(read(meta).toString().trim()!==id)throw Error('Wrong cached physical identity')}else fs.writeFileSync(meta,id+'\n');
+function oracle(){
+ const nt=1280,nu=1024,m=make(nt,nu),sites=new Map(full.sites.map(q=>[q.i,q])),keep=new Set(sites.keys());
+ if(keep.size!==15||full.sites.some(q=>q.nt!==nt||q.nu!==nu))throw Error('Real six-jet oracle changed');
+ const domain=new Map();let seen=0,widest=0,miss=0,tmiss=0,where=null;
+ const samp=(i,n,a)=>m.actual[1](i,n,a);samp.onlyRows=keep;samp.centerOnly=true;samp.domainCache=domain;samp.metricOnly=true;
+ samp.jetCell=(i,j,J)=>{const q=sites.get(i);if(j!==q.j)return;seen++;
+  for(let a=0;a<6;a++)for(let x=0;x<3;x++){const [lo,hi]=J[a][x],v=q.jets[a][x];if(!Number.isFinite(v)||!Number.isFinite(lo)||!Number.isFinite(hi)||lo>hi)throw Error('Nonfinite actual field comparison');
+   widest=Math.max(widest,hi-lo);const gap=Math.max(0,lo-v,v-hi);if(gap>miss){miss=gap;where=[i,j,a,x]}}
+ };
+ // Row callbacks clear source arrays while preserving the shared angular table.
+ for(const i of keep){samp.onlyRows=new Set([i]);K.prove(nt,nu,m.actual.kind,samp);m.clear()}
+ const ref=(i,n,a)=>m.reference[0](i,n,a);ref.metricOnly=true;ref.domainCache=domain;
+ ref.capture=(i,e,g)=>{for(const [q,b] of [[sites.get(i).target[0],e],[sites.get(i).target[1],g]])tmiss=Math.max(tmiss,b[0]-q,q-b[1])};
+ for(const i of keep){ref.onlyRows=new Set([i]);K.prove(nt,nu,m.reference.kind,ref);m.clear()}
+ const out={stage:'actual_composite_six_jet_crosscheck',actual:full.actual,target:full.target,material_sites:seen,coordinates:18*seen,widest,miss,target_miss:tmiss,where};
+ console.log(JSON.stringify(out));if(seen!==15||miss>5e-10||tmiss>5e-10)throw Error('Independent actual full physical evaluator disagrees');
+ return out;
+}
+const chk=oracle();if(mode==='oracle')process.exit(0);
+let pending=mode==='pilot'?[0,.025,.075,.142,.166,.207,.24,.38,.483,.78,.96].map(x=>Math.floor(x*start)):Array.from({length:start},(_,i)=>i);
+pending=[...new Set(pending)];let good=[],history=[],lower=0,lowerCell=null;
+const geom=mode!=='metric',metric=mode!=='geometry',last=mode==='pilot'?1:levels;
+for(let lev=0;lev<last&&pending.length;lev++){
+ const nt=start*2**lev,nu=Math.min(cap,angles*2**lev),m=make(nt,nu),domain=new Map(),wrapped=Object.create(K);
+ wrapped.prove=(n,a,k,src)=>{src.domainCache=domain;return K.prove(n,a,k,src)};
+ const file=path.join(work,'rows-'+nt+'-'+nu+'.jsonl'),known=new Map();
+ if(fs.existsSync(file))for(const line of read(file).toString().trim().split('\n').filter(Boolean)){const q=JSON.parse(line);if(known.has(q.i))throw Error('duplicate saved row');known.set(q.i,q)}
+ for(const i of pending){if(known.has(i))continue;let box=init(),okay=true,count=0,lastJ,upper=null,low=null,lowcell=null;
+  if(geom){const actual=(r,n,a)=>m.actual[0](r,n,a);actual.onlyRows=new Set([i]);actual.domainCache=domain;
+   actual.jetCell=(r,j,J)=>{lastJ=J};actual.inspect=(r,j,b)=>{if(r!==i)throw Error('different material row');count++;
+    if(!b){okay=false;return}if(!(b[6]>0))b[6]=Math.max(b[6],R.sylvester(K,lastJ));box=outer(box,b);okay=okay&&passes(b)};
+   K.prove(nt,nu,m.actual.kind,actual);if(count!==nu)throw Error('incomplete angular geometry');m.clear();
+  }
+  if(metric){const r=C.correlatedLevel(wrapped,()=>m,base,nt,nu,new Set([i]),goal,1);upper=r.upper;low=r.lower;lowcell=r.lower_cell;if(!Number.isFinite(upper)||!Number.isFinite(low))throw Error('invalid directed metric');okay=okay&&upper<goal}
+  const q={i,pass:okay,bounds:geom?box:null,upper,lower:low,lower_cell:lowcell};known.set(i,q);fs.appendFileSync(file,JSON.stringify(q)+'\n');m.clear();
+ }
+ const rows=pending.map(i=>known.get(i)),yes=rows.filter(q=>q.pass),no=rows.filter(q=>!q.pass);
+ if(rows.some((q,j)=>q.i!==pending[j])||yes.some(q=>(geom&&!passes(q.bounds))||(metric&&!(q.upper<goal))))throw Error('invalid saved classification');
+ for(const q of rows)if(metric&&q.lower>lower){lower=q.lower;lowerCell=[nt,nu,...q.lower_cell]}
+ good.push(...yes.map(q=>({...q,nt,nu})));history.push({nt,nu,checked:rows.length,paid:yes.length,remaining:no.length,
+  upper:metric?Math.max(...rows.map(x=>x.upper)):null,geometry_unpaid:geom?rows.filter(x=>!x.bounds||!passes(x.bounds)).length:null});
+ console.log(JSON.stringify({stage:'true_composite_directed_level',...history.at(-1)}));pending=no.flatMap(x=>[2*x.i,2*x.i+1]);
+}
+const finest=history.at(-1).nt,units=good.reduce((v,q)=>v+finest/q.nt,0),whole=mode!=='pilot'&&units===finest;
+if(mode!=='pilot'&&(units+pending.length/2!==finest||whole!==!pending.length))throw Error('Incomplete radial partition check');
+const out={identity,oracle:chk,history,whole,finest,units,cells:good.reduce((v,q)=>v+q.nu,0),remaining_children:pending,geometry_bounds:geom&&good.length?Object.fromEntries(names.map((k,i)=>[k,good.reduce((s,v)=>outer(s,v.bounds),init())[i]])):null,
+ paid_gram_upper:metric&&good.length?Math.max(...good.map(q=>q.upper)):null,point_lower:metric?lower:null,point_cell:lowerCell};
+const result=JSON.stringify(out)+'\n';fs.writeFileSync(path.join(work,'final.json'),result);console.log(JSON.stringify({stage:'actual_composite_directed_cover',actual:full.actual,target:full.target,mode,whole,finest,units,
+ cells:out.cells,remaining_children:pending.length,geometry_bounds:out.geometry_bounds,paid_gram_upper:out.paid_gram_upper,point_lower:out.point_lower,receipt:hash(result)}));
+if(!whole&&mode!=='pilot')process.exitCode=1;
