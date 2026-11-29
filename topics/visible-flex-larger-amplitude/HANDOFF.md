@@ -42,4 +42,4 @@ root于2026-11-29 08:01:55 UTC实际git pull --rebase至`d9c279ee649ebc52336ef29
 <!--run104-real-marked-area-and-shear-->104 [实测](notes/run104-real-marked-area-and-shear-46239025509-1.json) 双README真pull 3c176305e94ed08f937e6974eb9da63b9656d0bc
 <!--run107-calibrated-physical-rolling-->107 [实测](notes/run107-calibrated-physical-rolling-46239630510-1.json) 双README真pull b50baa44d8dbe405a30cead200ae98afc9ce1981
 <!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull 9063fb65d7cc905f13ec79fddccd51ca1f828cd5
-<!--run108-retained-four-mass-torus-->108 [实测](notes/run108-retained-four-mass-torus-46240685107-1.json) 双README真pull a781f2c1a785b7c99a65ee5ebd529a9e188c9c04
+<!--run108-retained-four-mass-torus-->108 [实测](notes/run108-retained-four-mass-torus-46240685107-1.json) 双README真pull 9ccc5313e037bb9a394aed1f62825c4040279d36
