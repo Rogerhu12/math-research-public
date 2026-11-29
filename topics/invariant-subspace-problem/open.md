@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-adjacent-Gram-recovery-3495-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-new-seven-first-3500-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；degree2两9次包络81/核心972与Rν未执行；三邻m≠0相对零边全闭，几何余3型，degree4保档。新[缺AB/AC的完整原Gram恢复](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-adjacent-missing-edges-original-Gram-recovery.md)先g=2m归一再完整返回；原CA付t/γ(d)/d−1及实际q³，EA与含mUA²的H(A)给K=−(d−1/2)(d−1)(x−1)、S；真H(w)与bX+cY=S是两原线性式。y+z1全闭面由插值给单位残差−yz(x−1)²/(2x)，付行列式(y−z)(y+z−1)；四边皆真unit。三邻值+同一q³恢复selected原方程，不替代其余EB/EC/ED、Ci、H与完整11H16P/真实五列。继续本型剩余条件和K4/减一边。
+1. rankH4余211/1⁴；degree3三邻碰撞/相对零边已闭、相邻缺边Gram恢复及degree4保档。degree2新[七真原值唯一首次输入](notes/2026-11-29-unit1111-zero-degree-two-H9-C9-seven-original-QQ-field-first-8542-input.md)已完整登记但未执行：源07fde4b37d9e/21218B，输入5a8e5569；固定120秒/1GiB、外135。只做H9/C9固定12列R及第一伴随、全QQ因子原重数、各整域全部x6根按固定七原顺序，末目标1/整域恒零旧atom/选定literal旧unit乘积^6；普通七分子+φ再乘全部实际原den，Gtilde靠γ³=G付款，不倒norm/M/未知头。全局乘积保原重数普通返还。根安排唯一3505 native；超时/断言等未返字段全部冻，不重序/续预算/换目标。其它原物理条件仍保。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
