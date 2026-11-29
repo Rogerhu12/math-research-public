@@ -167,6 +167,7 @@ def main():
         # Retain one actual physical start per native length, including both
         # genuine ends even if the quotient puts a computed endpoint one ulp out.
         options=np.sort(np.clip(np.r_[low+1e-13,native_lengths,high-1e-13],low,high))
+        options=[v for v in options if ends[0]<=item["begin"]+v/item["scale"]<=ends[1]]
         lengths=[v for i,v in enumerate(options) if i==0 or v-options[i-1]>1e-9]
         for L in lengths:
             row=observe_family(family,item,ends,float(L),*grids(False))
