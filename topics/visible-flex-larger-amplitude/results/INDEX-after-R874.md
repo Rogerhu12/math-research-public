@@ -315,3 +315,5 @@
 - [R938](R938-the-exposed-R936-peaks-require-more-positive-Gauss-area-than-the-unlocked-sphere-contains.md)：两真实暴露峰所需正Gauss面积超过未锁总量；只排指定全场精确嵌入。
 
 - [R939](R939-a-clamped-quarter-power-cap-layer-and-the-necessary-divergence-of-the-normalized-time-gradient.md)：真实四分之一次帽层、两rim二阶jet与小相法管；精确解的归一化时间梯度必要发散。
+
+- [R941](R941-all-original-meridians-with-their-real-rim-two-jets-the-quarter-power-layer-and-full-image-amplitude.md)：全部原母线/真实两rim二阶jet、同一初帽层与全像宏观位移；余两Gram和有限相嵌入/reach未付。
