@@ -129,3 +129,5 @@
 - [R150-ADJOINTINTERFACE：真实全腰对偶行及同正根无限尾](results/R150-finite-actual-joint-negative-waist-dual-rows-and-positive-root-tail.md) — 任意全频root输入的signed行残差与96输入uniform尾已付，保两means/selected height；实际联合finite矩阵另须求得。
 
 - [R150-HOLONOMYBRIDGE：全域非平坦holonomy及真实均值余维消元](results/R150-nonlinear-global-off-shell-holonomy-and-removal-of-one-mean-obstruction.md) — 全原body/source/mean/两外行同态，误差1.01e−5||h||+4.9e−8|κ|；负near-waist单scalar被exact两端强制为0，剩余函数匹配仍待。
+
+- [R150-SMOOTHFINITE：光滑变型正则帽的有限谱精确匹配](results/R150-supplement-smooth-sign-changing-cap-with-exact-finite-conical-spectrum.md) — 真实平滑metric与正则极点，有限多个指定模的linear mixed迹在全圆锥终段恰零；非线性及无限谱另待。
