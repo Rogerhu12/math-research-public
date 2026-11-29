@@ -180,3 +180,12 @@
 - R1369已推71c583e618f93920215c22f3357cc86f4b555cf8，父a4bcbf021764c9b8370056cb8b91c4601004bacb，11:04:10Z最后真实pull，两README空diff；首push因远端并发非FF，立即再pull--rebase，第二次推成。H/open逐字前态归档，所有压缩旧式/尺度保原文及前态。
 - O6新原源范围核查：[Chida–Wakatsuki 2026](https://link.springer.com/article/10.1007/s40993-026-00752-z) Th1.2/1.3是固定权8水平2、权4水平6的prime quadratic twists；不提供原变化p²权2与指定三次Ξ。亲读[Liu–Masri–Young 2015](https://link.springer.com/article/10.1186/s40687-015-0040-y)摘要：大D的未加权CM约化满射及χ平均，不推出给定Ξ周期非零；[Horizontal non-vanishing摘要](https://www.sciencedirect.com/science/article/pii/S0001870819305535)允许非零角色数增长，也不固定本原角色。只作来源范围核验，未把这些结果作完成输入。继续原实际未付门，O0–O6 OPEN。
 - 本push规则：本地真实pull至 d664fb9266b4db442c787616a641958560c3630a（2026-11-29T11:13:56Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：原半对数/Picard–Fuchs 方法范围
+
+- 保存[2026-11-29-original-half-log-Picard-Fuchs-scope.md](notes/2026-11-29-original-half-log-Picard-Fuchs-scope.md)，candidate 2c707ae37281b2b35c21442d81d17f37f6b7005b，root逐式独核PASS。A(0)=−1分支的t²/t⁴系数、j=m/m−1两项、六次根两个Δ比、77/216及差−9/216或−17/216均核清；不把多项式导数单位当固定输入非零。
+- 任意有限可分L的微分常数用完整Lᵖ；c=(1−t²)W非零时先除c才得到精确微分，t1的P_n1=1及至少一个p∤e的上点给留数矛盾。原三次/平方根塔逐步tame；允许代数规范但不允许把零Wronskian当独立解。仅登记这一方法边界，不宣原共同零存在或四点已排。全文纸面。
+- R1370真实已推c6699582034703c04239c3a5a4dd2aedf2453c38，父d664fb9266b4db442c787616a641958560c3630a，11:13:56Z最后真实pull，两README空diff、首次推成，all4同步clean。H/open逐字前态归档并缩短旧摘要。新文献搜索定位到Reynolds/Nowroozi及2608.19354/2609.35460均已有R1335和Nov13/27范围登记，不重做；继续原实际未付门。
+- 11:27Z git add因工作卷满失败，无提交；全部7个新/改文本仍完整。核scripts无未提交/未跟踪项后仅稀疏其工作副本；11:28Z恢复约75MB空间，历史/对象不删，继续原提交。
+- 本push规则：本地真实pull至 f41d7a4a3f03e253b74f74743d8dd95fd1cae787（2026-11-29T11:28:58Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

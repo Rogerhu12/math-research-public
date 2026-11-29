@@ -166,6 +166,9 @@
 
 - **原Fourier旁列的有界原函数与第四端单平方读数（已证明）**：[R1289](results/R1289-original-Fourier-companion-low-pole-and-Cartier-square.md)：在原e=0时，实际旁列n₀的极阶p−2给n(z)=−v/3+δ³[T]≤2N+1/(12v)；真三挠平移及已付三个Cartier零允许第四端换成nθ₀。唯一有界原函数A=u²C_A/(1+X)^N，deg C_A=N−1且0/−1/最高系数皆单位；K₄=−3δu*/α·[z^(N−1)](1−z)^(2/3)C_A(z−1)H²。第四端零恰第二个指定极界原函数存在，尚未排其存在。
 
+
+- **原半对数与同一Legendre齐次方程的方法边界（已纸证；不新增统一性结论）**：[2026-11-29-original-half-log-Picard-Fuchs-scope.md](notes/2026-11-29-original-half-log-Picard-Fuchs-scope.md)保真实t0系数与t1留数，排指定tame代数覆盖上的独立二解法；原同p两个必要约束仍待排。
+
 ## 既往索引
 
 [此前完整结论索引（逐字保存）](results-index-archive-2026-11-29-before-three-torsion-Fourier.md)，继续包含其更早归档入口；所有旧结论、边界与未付条件均有效，不重做已登记窗口。
