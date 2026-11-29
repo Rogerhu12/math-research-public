@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [完整 f0/μ0 面的八原式到六权值精确运输](results/R150-appendix-unit211-W-b0-f-zero-mu-zero-entire-original-eight-to-six-weight-model.md)：完整 NV 的恢复头全为旧单位；σ/t 普通差商保八原标签与厚度，为加入真 N1/Pjet/均值的新输入提供同点来源。
+
 - [原 Haar 全部非零列的预解 power 指数为一](results/R230-appendix-all-vector-resolvent-power-one-and-actual-half-range-models.md)：固定 dyadic 半径、同向量实际柱路径和 Cauchy 选角给匹配下界；真实 T_P、非零限制及可能有界整数根均可运输。
 
 - [四个完整 NP 新权式的十二原返回与唯一联合截止边界](results/R150-appendix-unit211-Phi-zero-beta-zero-g-zero-four-complete-NP-original-weight-values-and-joint-boundary.md)：四条实际高次纯权/普通十二标签已成；120秒截止前只完成 Pe 首一步，后续整体冻结，无新 cover 或整域关闭。
