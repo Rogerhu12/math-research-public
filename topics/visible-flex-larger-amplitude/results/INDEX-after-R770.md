@@ -226,3 +226,7 @@
 ## R814：同一个厚材料的双真实核、非零二阶相对倾转和高模横截
 
 [完整15715B证明](R814-two-cap-double-kernel-with-nonzero-integrable-tilt.md)从邻题R759严格双谷根与原真尾出发，在Euler短段以四矩约束保持j2/j3完整端态；真正tilt变分的−2/−8指数独立，故同一材料有非零tilt，并保Δ4/5、打开Δ6。真实二阶场接两完整帽/尾，小幅有限试验有三次Gram余项及严格原厚几何。没有宏观角下界或非线性等距结论，后继继续有限全环方程。
+
+## R816：有限高度逆设计、真实双帽发展及实际初始g0误差
+
+[完整9784B证明](R816-scalar-Darboux-inverse-design-and-two-cap-planar-development.md)给2ED=2EA+2B−E′C和单一真实高度的径向线性ODE；未消掉的全角残差/另一端E/两jet均收费。外完整平圈使D=0的整个annulus Euclidean holonomy真平凡；两端径向发展+固定C²拼接在同一物理闭球上给2Q+Q²全Gram界。对实际g0=F0*e用2ε/(1−ε)，设计阈值≤1e−6/(2+1e−6)，不随时间或精化改g。有限非对称外壳/内握的reach、宏观held和E(3)商仍须同场支付。
