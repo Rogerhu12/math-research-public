@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R267：实际负指数真空界与复 Blaschke 整逆源](results/R267-appendix-actual-negative-exponential-vacuum-bound-and-complex-blaschke-inverse-sources.md)：完整 carry 逐位张量递推与同一 Laplace 卷积支付有限复乘积；一个实 Blaschke 因子仍不能控制正根列，一般复移动来源继续。
+
 - [R150/W：f=0 完整 NV 三项原身份与同σ四元模型](results/R150-appendix-unit211-W-b0-f-zero-full-NV-three-term-identity-same-sigma-four-generator-model.md)：无二三矩假设的完整三项式、真free4/七原28列；Bv0两个新三次保完整原倍，仅该支µ单位，未运行新目标。
 
 - [R150/Phi：三均值头的四次曲线与完整有理参数](results/R150-appendix-unit211-Phi-zero-beta-zero-mean-t-head-quartic-and-entire-rational-weight-curve.md)：Δt=旧单位·首一Q²四次曲线；u0四原式24457排除后，全曲线双向ν参数及权长192/七原1152上界，所有原范围保留。
