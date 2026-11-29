@@ -9,14 +9,14 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-horizontal-certificates.md)保至R1078§25及全部此前归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)。
 
-- 最新实际pull --rebase：公开08:39:18 UTC/main 911344a7bdca234feb575416a1751b6e1e9ba13a（2026-11-29），私库08:39:08 UTC/main 88f0d3c7fc7188c2f4b384512de237ad1e1c6d74（2026-11-29）。
+- 最新实际pull --rebase：公开08:42:23 UTC/main 6ed8a018382aab0dada129faf0674c74506e114d（2026-11-29），私库08:42:36 UTC/main d7f5121a4e365a42e6fcc2b2580a231c0f2beb2a（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
-两库blob:none/sparse，后续pull不加depth1。08:24确认§24已推，环境又重置并丢shm；已重新部分克隆并实际pull。原路径现链接scratch下rank2-git-persistent-20261129-0827/public、private（Git目录同级），免shm再丢。勿手删packs；[环境旧记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
+两库blob:none/sparse，后续pull不加depth1。08:24确认§24已推，环境又重置并丢shm；已重新部分克隆并实际pull。原路径现链接scratch下rank2-git-persistent-20261129-0827/public、private（Git目录同级）；私库objects因磁盘满整体暂移/dev/shm/rank2-private-objects-20261129-0843，重启须补对象，工作树及refs留scratch。勿手删packs；[环境旧记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 06:56–07:52曾因executor不可用错过07:48/07:49小时pull；已诚实记入上述完整H及log，恢复后继续实际两库pull。
-已推R295至§42、R1077至§33、R1078至§26。
+已推R295至§43、R1077至§33、R1078至§26。
 现继续双源真野Miller与新辅助射线；原q-log指定极及真实同源归一；七线同处配对与圆分导数。均未冒作完成。
 
-后续完整稿尚待逐篇根审/发布：R1077§34稿在checkpoints/e63-two-half-norms-and-global-antivariant-bockstein.md；双CM/D4真实BF混合正在审；R295§43/44在git-recovery-checkpoints/original-s-inert-hecke-norm-and-individual-disk-residues.md、original-s-inert-full-hecke-trace-and-ramified-leading-angle.md。
+后续完整稿尚待逐篇根审/发布：R1077§34稿在checkpoints/e63-two-half-norms-and-global-antivariant-bockstein.md；双CM/D4真实BF混合正在审；R295§44–47根审稿在checkpoints/root-reviewed-20261129-0827/r295-44.json至r295-47.json；新简单极稿在git-recovery-checkpoints/original-s-inert-directed-simple-pole-global-comparison.md。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -29,11 +29,11 @@ R1067旧卷细节保于[上一份完整H](https://github.com/Rogerhu12/math-rese
 
 R1077已登记至§33，全文见 [E63完整源](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)、[原O母量续卷](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)及 [七同源与同处派生类](results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
 E63两点由5/11二下降独立；κ=2−δ、D=252、h=D/κ。完整ε63、253平滑、真实θ、usual全Selmer s≥2且坏s≥4保全；JLK两变量及局部整基给两位真实I^s，不借全域自由假设。固定R_h(ξ)=0、R′_h(ξ)≠0，全部π/β纤维与κ²四十二标记已付；固定Cauchy全矩不得代原单槽。
-§§27–29原固定Cauchy全矩、两补充Hecke log与完整β管已付，不能代原单槽。§30六条真实非CM七线、两个rank≥2固定源E63/E12348、秩零E−21609/E−36及全49 Mellin比较已付；两处CW的完整非零在二次相对角，保全部轴及零频。它们不等于同处Hilbert；真正T^−2原O槽到该角的桥仍缺。§31核实环类域K√−7与真实六线域、同曲自反全域杯的局部互反消失；完整36盘二次和等于秩零对向原塔，恰一阶零，除一次T后的真实同处对数非零。§32严格手证三个固定参考L′(1)>0；固定六次域全Sha三分解等价原E63分量，真实MW与秩零类的同处杯非零且系数匹配，仍未等同原派生槽。§33付原Robert整生成及36/252标、7-Euler和L₀单位，真实Y=E[7]/μ₆对应迹在同一普通位全49杯非零，仍在二次径向分量。
+§§27–30付原固定Cauchy全矩、β管、真实六七线、E63/E12348及两rank0参考，全49 Mellin非零原在二次角。§§31–33付真实六线域、同曲反射互反、秩零对向一次T导数、三个L′(1)>0及固定六次域全Sha分解；原Robert整生成、36/252标与7-Euler全保后，Y=E[7]/μ₆真实对应迹在同一普通位的49杯非零。仍缺原O的T⁻²槽至该二次径向分量的比较。
 
 ## 原 S 的独立直接门
 
-R295续登记至§42。以固定第三类微分乘原F_p，再经绝对Cartier²，原最大极等价固定H⁰(ω³(A))的指定simple pole；固定数目真实p²n系数读数保全部物理平均，非零仍缺。 [完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。
+R295续登记至§43。§§41–42用原F_p、固定第三类微分和Cartier²把最大极压至固定H⁰(ω³(A))的指定simple pole。§43真全Hecke范数B_p(A)=p单位；原D_r/B_p^(p^r)中心极限为K_pJ′。固定W的cusp残数由Baker–Brumer非零；各SS盘完整残数分别收敛，原A中心与邻居之相消仍须排除。 [完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。
 
 
 [R295](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md) 原固定 S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)、X=x³、s6=1。真正普通Katz平方及AH usual全Selmer给 2+corankSha≤2ordG；原J′_S(0)≠0即足够（有理非零，无需单位）。R300全p-core保真实S，不能换输入。

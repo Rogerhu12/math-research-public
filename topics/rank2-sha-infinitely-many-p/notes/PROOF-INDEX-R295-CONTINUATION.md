@@ -101,3 +101,7 @@
 ### R295§42：两次Cartier与原标号极的固定空间读者
 
 以固定第三类微分乘原F_p，再经绝对Cartier²，原最大极等价固定H⁰(ω³(A))的指定simple pole；固定数目真实p²n系数读数保全部物理平均，非零仍缺。 [同编号全文](../results/R295-original-s-inert-marked-poles-and-cartier-readers.md)。
+
+### R295§43：真实全Hecke范数、逐超奇异盘极限与非零cusp残数
+
+真全邻居Hasse范数在原A为p乘单位，D_r/B_p^(p^r)在原点的极限精确为非零常数乘J′。固定RR测试及Baker–Brumer给cusp残数非零；逐盘完整残数分别Cauchy且总和非零，原A中心与邻居仍须排相消。 [同编号全文](../results/R295-original-s-inert-marked-poles-and-cartier-readers.md)。

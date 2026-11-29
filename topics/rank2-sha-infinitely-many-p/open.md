@@ -454,3 +454,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R1077§33：原Robert整生成、共同七标商与同一普通位全49杯非零
 
 由Rubin单轨生成性质核原Robert至Katz的整单位比较，明确36/252标与两个真实7-Euler及L₀中心单位；两轴Kummer均在同一普通位读取。共同有限商E[7]/μ₆和真实径向二次幂等给全49对应迹的非零杯，仍未将原T⁻²的O槽送入该分量。 [同编号全文](results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
+
+### R295§43：真实全Hecke范数、逐超奇异盘极限与非零cusp残数
+
+真全邻居Hasse范数在原A为p乘单位，D_r/B_p^(p^r)在原点的极限精确为非零常数乘J′。固定RR测试及Baker–Brumer给cusp残数非零；逐盘完整残数分别Cauchy且总和非零，原A中心与邻居仍须排相消。 [同编号全文](results/R295-original-s-inert-marked-poles-and-cartier-readers.md)。

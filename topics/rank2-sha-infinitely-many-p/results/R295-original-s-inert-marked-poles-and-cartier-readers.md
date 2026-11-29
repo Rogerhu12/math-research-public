@@ -313,3 +313,101 @@ $$
 若整体升 $p^2$ 次幂，系数须换成 $\bar d_n^{\,p^2}$。读数的**个数**固定，指数为真实 $p^2n$；每项仍含原有限物理平均、反圆分 log 和固定 $Z_A$ 的完整卷积。不能把它换成固定低阶系数，也不能由固定维性、整个 $\mathcal L_p\ne0$ 或其他点有极推得 (42.10)。
 
 本节把指定非零门压到了一个固定的 weight-three 空间，并给出实际极部泛函；没有支付该泛函在无穷多个素数处非零。全部为手工几何推导，无新增数学执行。
+
+## 43. The characteristic-zero full Hecke norm and the original toric residue on each supersingular disk
+
+Use the fixed fine tame component, the marked equianharmonic point $(A,\omega_A)$, the toric theta forms $h_m^\pm$, their actual difference $D_r$ and the logarithmic q-expansion $L$ of the preceding inert notes. Write $h=p-1,\ d=p+1,\ n=p^r,\ k_r=hn,\ m_r=hdn$. We take $p\equiv11\bmod12$, deleting the fixed bad primes of the tame chart, all specified algebraic normalization coefficients and its number field. When using the DLR identification take $p\equiv23\bmod24$. Geometric points and congruences can be read after finite unramified extension to split the marked special points. Arithmetic specialization of roots is in a finite extension when necessary.
+
+### 43.1. The genuine all-neighbour product
+
+Let $H=E_{p-1}$, the normalized characteristic-zero level-one Eisenstein series. Its integral expansion is $1\bmod p$ by the Bernoulli denominator at $p$; its reduction is the Hasse invariant by the q-expansion principle. Its zeros mod $p$ at supersingular points on the fine curve are simple. Define the level-one form of weight $hd$
+$$
+ B_p(E,\omega)=p^{-h}\!\!\prod_{\substack{C\subset E[p]\\ |C|=p}}
+   H(E/C,(\varphi_C^*)^{-1}\omega).
+$$
+This product is a Galois-invariant symmetric product on the cyclic isogeny correspondence, hence is algebraic on the generic fibre. Each factor is regular away from the cusp. On a Tate curve the multiplicative subgroup contributes $p^hH(q^p)$, and the other $p$ quotients, inducing the identity on the multiplicative differential, contribute $H(\zeta_p^a q^{1/p})$, $a\bmod p$. Thus
+$$
+ B_p(q)=H(q^p)\prod_{a\bmod p}H(\zeta_p^a q^{1/p}).
+$$
+The coefficients are integral and the powers are integral by periodicity; its constant is one. In weight $hd$ it reduces to $H^d$ on the curve. At $A$, $H(A,\omega_A)=0$ in characteristic zero: a CM automorphism has order six and $6\nmid h$, with $p\equiv11\bmod12$. Reduction simplicity gives the unique $H=0$ point in the marked residue disk by Hensel.
+
+For Néron generators on $A$ and $A/C$, $v_p(\varphi_C^*\omega_C/\omega_A)=1/d$ from the $p-1$ nonzero kernel parameters each of valuation $1/(p^2-1)$. Andreatta–Iovita, Lemma 3.1, give $v_p(H(A/C,\omega_C))=1/d$, strictly less than one so independent of the integral lift of Hasse. The normalized H evaluation of each factor in the product therefore has valuation $p/d$. Consequently
+$$
+ b_p=B_p(A,\omega_A)/p\quad\hbox{is a unit}.
+$$
+At $A$, the geometric roots in its disk are exactly the curves admitting an isogeny to the equianharmonic characteristic-zero lift (with the induced marking on the appropriate component). Indeed the reduced codomain of every order-$p$ quotient of a supersingular curve is its Frobenius twist: the special-fibre subgroup of order $p$ is unique. This twist still has $j=0$ at $A$; the $H=0$ lift of every resulting marked $j=0$ point has the equianharmonic underlying curve. The converse follows from the product and the dual isogeny. Multiplicities and markings throughout the divisor calculation are on the fine curve.
+
+Write $t=H/e^h$ at the marked disk, for an integral local Hodge frame $e$ with $e(A)=\omega_A$. Simplicity makes $t$ an integral relative parameter centered at $A$. Then
+$$
+ B_p/e^{hd}=t^d+p b(t),\qquad b(0)=b_p\in\mathcal O^\times .
+$$
+All $d$ geometric zeros are simple and have valuation $1/d$ in this parameter. In fact, for $\tau^d=p$, substitution $t=\tau y$ and division by $p$ gives reduction $y^d+\bar b_p$, with $d$ distinct nonzero roots. Hensel lifts them all; the Weierstrass degree is $d$. At every root $v_p((B_p/e^{hd})')=(d-1)/d$ from $d t^{d-1}+p b'(t)$. This separates the full $d$ physical neighbouring points after marking even when coarse $j$-values repeat.
+
+### 43.2. The original all-depth limit on the original Néron differential
+
+The meromorphic form $R_r=D_r/B_p^n$ has weight one and all its poles are supported on the same finite divisor for fixed $p$. It is cuspidal at all cusps, since $B_p$ is level one with constant one. Its q-expansions at the original cusp converge to $L$ in coefficient supremum norm: $B_p(q)\in1+p\mathcal O[[q]]$, so $B_p(q)^n\to1$. In the preceding factorial identity put $w_r=-k_r!/p^{n-1}$, $w_r\to w_p$, $u_r\to\beta_p$ with both limits units. Then
+$$
+ R_r(A,\omega_A)=-{c_G w_r u_r\over17p b_p^n}\,
+                   {J_p(k_r)\over p^{r+1}}.
+$$
+Take $r$ through multiples of the residue degree of $b_p$, so $b_p^{p^r}\to[\bar b_p]$. Since $k_r/p^{r+1}=(p-1)/p$, the true value converges to
+$$
+ K_pJ_p'(0),\qquad
+ K_p=-{c_G w_p\beta_p(p-1)\over17p^2[\bar b_p]} .
+$$
+The root locations are fixed in $r$, but the multiplicities of allowable poles grow with $n$. No continuity assertion for this evaluation on the ordinary space follows.
+
+### 43.3. A fixed principal part with a provably nonzero cusp residue
+
+Let $\omega$ denote the Hodge bundle. Kodaira–Spencer identifies a pair of weight-one forms with a differential with at most the log poles at the cusps. There exists a single algebraic meromorphic weight-one form $W$ whose only possible poles as a section are at $A$ (simple) and the chosen cusp $\infty$, such that for every weight-one $f$ regular at $A$
+$$
+ \operatorname{Res}_A(\mathrm{KS}(fW))=f(A,\omega_A).
+$$
+Specify the nonzero principal part at $A$ using its algebraic differential and the perfect local KS pairing. At a cusp of width $w$ with parameter $u=q^{1/w}$, use the Tate frame, so the differential factor is $w\,du/u$. The Serre-dual obstruction to lifting weight-one principal parts pairs with $S_1=H^0(\omega(-{\rm cusps}))$. Finitely many fixed positive coefficients $[u^{a_i}]$, for $a_i$ distinct, span this dual by the q-expansion principle. The list can be empty. Fix a sufficiently large split prime $q_0=Nz$ in the two-orbit ray of the preceding toric-difference note and its shell $a_0=wN\beta q_0/b$, avoiding $a_i$ and the finitely many primes supporting the norms of their input shells or the fixed tame data. This choice is independent of $p$. Specify the negative powers of $W$ at $\infty$ to be
+$$
+    u^{-a_0}+\sum_i c_i u^{-a_i}.
+$$
+The fixed algebraic coefficients $c_i$ can cancel the full obstruction of the prescribed poles since the small coefficient functionals span it. The principal-parts sequence then gives $W$ over one fixed number field. Spread it out after excluding finitely many primes. Its regular part at $\infty$ cannot affect a residue against the cuspidal forms $R_r$.
+
+The limit of the actual cusp residue equals
+$$
+ C_{\infty,p}=w\bigl([u^{a_0}]L+\sum_i c_i[u^{a_i}]L\bigr)\ne0.
+$$
+Indeed the first coefficient is the nonzero tame orbit difference times $6(p^2-1)/(p\sqrt b)\log_p(z/\bar z)$, by the two-orbit calculation. Every other coefficient is a finite linear combination of logs of algebraic $p$-units $x/\bar x$ which have zero valuations above $q_0$. Discard finitely many $p$ to make all inputs units. The first log is rationally independent of the vector space of the latter logs: exponentiating an integral linear relation would give a local unit with zero log and hence a root of unity, contrary to the nonzero valuation at $z$. Choose a rational basis of the remaining logs. Brumer's theorem on algebraic linear independence of rationally independent $p$-adic logarithms, applied after raising all the inputs to powers in the exponential neighbourhood, proves the claim. Other cusps contribute zero. The algebraic part of this construction is fixed in $p$, and the common factor in the logs is exactly the one displayed in the toric note.
+
+### 43.4. Exact local extraction and separately convergent disk sums
+
+Globally the residue theorem gives
+$$
+ R_r(A,\omega_A)+\operatorname{Res}_{\infty}\mathrm{KS}(W R_r)
+ +\sum_{Q\in{\rm div}_0(B_p)}\operatorname{Res}_{Q}\mathrm{KS}(W R_r)=0.
+$$
+For a root of multiplicity $e_Q$, an ordinary local parameter $x$ and a local frame, the last residue is the literal coefficient of $x^{e_Q n-1}$ of the framed $W D_r$ times the KS differential factor and the negative $n$-th power of the unit $(B_p/{\rm frame}^{hd})/x^{e_Q}$. There are no pole-order truncations independent of $r$ in this formula.
+
+For each geometric supersingular point $P$, choose a frame $e$ of $\omega$ and the parameter $t=H/e^h$ centered at the unique zero of $H$ in its disk. Set $B_p/e^{hd}=t^d+p b_P(t)$; let $f_{P,r}(t)dt$ be $\mathrm{KS}(W D_r/e^{m_r})$. This is in $t^{-1}\mathcal O[[t]]dt$, with the possible negative power only on the disk of $A$. Write $S_{P,r}$ for the sum of all residues on this disk, including the possible pole at $A$. For $|p|^{1/d}<|t|<1$ expand the reciprocal by a convergent binomial series. All roots in the open disk have $|t|\le |p|^{1/d}$ by the integral equation. The Laurent residue on this outside annulus equals the sum of the residues inside: after removing the finite principal parts the form is analytic there and in the disk, and $(t-a)^{-j}dt$ contributes one for $j=1$ and zero for $j>1$. Therefore
+$$
+ S_{P,r}=\sum_{j\ge0}p^j\binom{-p^r}{j}
+    [t^{d(p^r+j)-1}]\bigl(f_{P,r}(t)b_P(t)^j\bigr).
+$$
+The coefficients under extraction are integral. The series converges and the terms with $j\ge1$ are divisible by $p^{r+1}$, since $(1+pX)^{-p^r}\equiv1\bmod p^{r+1}$. In particular
+$$
+ S_{P,r}\equiv c_{P,r}:=[t^{dp^r-1}]f_{P,r}(t)\pmod {p^{r+1}} .
+$$
+
+These are actual Cauchy sequences on individual marked disks. For $r\ge s-1,\ s\ge1$, the toric q-expansions yield $D_r\equiv L\bmod p^s$: for a local unit the quadratic and higher terms in the exponential of $p^r\log(x^{p^2-1})$, after dividing by $p^{r+1}$, are divisible by $p^{r+1}$; the determinant power differs from one by a multiple of $p^{r+1}$; nonunits give multiples of $p^s$. As $H(q)\equiv1\bmod p$, the integral equal-weight q-expansion principle now gives on the whole component
+$$
+ D_r-H^{\,d(p^r-p^{s-1})}D_{s-1}\ \in
+       p^s M_{hdp^r+1}.
+$$
+Dividing by the chosen frame and multiplying by $W$ gives
+$f_{P,r}-t^{d(p^r-p^{s-1})}f_{P,s-1}\in p^s t^{-1}\mathcal O[[t]]$, and extraction gives $c_{P,r}\equiv c_{P,s-1}\bmod p^s$. Thus $S_P=\lim_r S_{P,r}$ exists without taking a subsequence. On the ordinary completed coordinate ring $D_r/H^{dp^r}$ has the same compatible reductions and q-expansion $L$. Its product with $W$ gives the same formal boundary Laurent residue $S_P$ by the extraction just proved. On the DLR ray this agrees with the outside-annulus residue of the actual overconvergent $L$: its restriction has the same q-expansion on the ordinary component, and the successive reductions in the completed Laurent ring determine the residue coefficient. This last identification does not assume convergence of $R_r$ on any fixed supersingular annulus.
+
+In particular, along the residue-degree subsequence at the original disk,
+$$
+ S_A=K_p J_p'(0)+
+       \lim_r\sum_{Q\in{\rm div}_0 B_p\ \cap{\rm disk}(A)}
+                             \operatorname{Res}_{Q}\mathrm{KS}(W R_r).
+$$
+All other disks have separately known ordinary boundary residues, and $\sum_P S_P=-C_{\infty,p}\ne0$. Neither this nonzero total nor the simplicity of the $p+1$ original neighbouring points separates their limiting sum from $K_pJ'_p(0)$. Proving the required noncancellation for infinitely many primes remains open.
+
+Primary references: Andreatta–Iovita, “Katz type p-adic L-functions for primes p non-split in the CM field”, Comment. Math. Helv. 99 (2024), Lemma 3.1, https://ems.press/content/serial-article-files/48931?nt=1 . A. Brumer, “On the units of algebraic number fields”, Mathematika 14 (1967), 121–124, https://doi.org/10.1112/S0025579300003703 . For the ordinary fixed-weight identification see the preceding DLR note and its primary sources.

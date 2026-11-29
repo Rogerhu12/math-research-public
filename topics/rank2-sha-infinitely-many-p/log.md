@@ -797,3 +797,7 @@ R1078§26非FF后立即实际pull --rebase：公共已读181e568280e4db64f1c5417
 原刊Rubin 7.5/7.16/11.6、Agboola 7.1–7.3及BDP Th1已根查。补明分母D=252不扩大实际f=36标；若扩大本原标则保两个7-Euler，L₀另有六份原点，中心皆p>253单位。两个Kummer槽通过实际Weil对偶落同一完成，49迹保持真系数Qp(1)ξ。根审正文SHA256 807342ad9788011421bbf31eddf5906fae0013078888b8b9b00001457ac3fd91。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
 
 R1077§33非FF后立即实际pull --rebase：公共已读911344a7bdca234feb575416a1751b6e1e9ba13a（2026-11-29 08:39:18 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 08:42:37 UTC：R295§43：真实全Hecke范数、逐超奇异盘极限与非零cusp残数
+
+手核完整p+1邻居范数和不同标A/A*、真实Néron运输、原中心阶乘归一、固定principal-part障碍以及Baker–Brumer适用条件；binomial逐盘提取保全部j项并严格给Cauchy。根审正文SHA256 afcd735798364dace08b0078cfcd41d890445955ac853c98964f04611edfd8c1。仅普通总残数非零，不据此宣布原J′非零。此前公共pull因共享磁盘瞬时写满失败；私库对象目录完整移至shm后恢复，未手删任何pack，重新实际pull。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
