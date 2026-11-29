@@ -42,5 +42,5 @@ root于2026-11-29 05:33:39 UTC因02:30终端实际断连/恢复超时按§8从�
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull c14c7eaf4dfe2051b2ed6121dd182e18d097ca4f
 <!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull 1dd9e0602aa3e87d50d5fbb097f715632ee8ea70
 <!--run91-positive-packet-periodic-cauchy-->91 [实测](notes/run91-positive-packet-periodic-cauchy-46226665358-1.json) 双README真pull 5cd0816bf865358b5878b1750855179ff9d877c6
-<!--run97-repaired-mixed-type-whole-width-cauchy-->97 [实测](notes/run97-repaired-mixed-type-whole-width-cauchy-46229612214-1.json) 双README真pull 1b045979efdd7b04d5c174f56a2ac11303c8f54b
 <!--run95-shared-rotating-meridian-flow-->95 [实测](notes/run95-shared-rotating-meridian-flow-46229569475-1.json) 双README真pull d5cd9a942f7d93f4bc10792ac88a9936f8756753
+<!--run97-repaired-mixed-type-whole-width-cauchy-->97 [实测](notes/run97-repaired-mixed-type-whole-width-cauchy-46229612214-1.json) 双README真pull 197219389f56f8497bbbaa700110313b0b8236b9
