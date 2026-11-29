@@ -6,6 +6,7 @@ are those of a surrounding fixed Stage. Each model step uses the true
 differentials of both absolute eigenvalues at selected points on both grids.
 """
 import json
+import os
 import numpy as np
 from scipy.linalg import cholesky_banded,LinAlgError
 
@@ -297,6 +298,13 @@ def refine(proj,stage,x,steps,top):
                       exact_target=row['target_sha'],common_target=row['common_target_sha'])
             break
     proj.emit('fixed_spectral_selected',selected=row,steps_sha=proj.arc.hashfile(stage.records))
+    frame_steps=int(os.environ.get('ASTRA_FIXED_FRAME_STEPS','0'))
+    if frame_steps<0:
+        raise ValueError('ASTRA_FIXED_FRAME_STEPS must be nonnegative')
+    if frame_steps:
+        frame=proj.module('3f95_short_arc_frame_projection')
+        proj.emit('fixed_frame_fixture',**frame.self_test())
+        return frame.refine(proj,stage,x,frame_steps,top)
     return x,row
 
 
