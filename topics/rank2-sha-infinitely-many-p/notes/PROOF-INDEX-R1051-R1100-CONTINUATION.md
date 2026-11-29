@@ -793,3 +793,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1078§10：两个原Miller单位的固定非零十二盘全迹
 
 原V₊与y的真实dlog乘积全留数给144π²M的完整十二盘迹；纯四层Miller核及其原h卷积逐角一致。尚须真实Tate权和étale互补方向，不能直接把乘积视为Hilbert配对。 [同编号全文](../results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
+
+### R1078§11：完整étale Gauss伴随与连续逆Tate的实际位损
+
+完整β层Gauss及其伴随为p−Tr，准确恢复原q；连续高层b⁻¹的真卷积为−p^{j−1}Tr模p^j，与有限wild角色区别。恢复首位须支付j−1位及真正原eτ的全球比较。 [同编号全文](../results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
