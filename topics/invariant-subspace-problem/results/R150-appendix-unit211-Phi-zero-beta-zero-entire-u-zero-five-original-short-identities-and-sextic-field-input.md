@@ -168,7 +168,7 @@ $$
 再减 (6) 的同点 $4\lambda wP_{02}$，得到完整原式
 $$
 \begin{aligned}
-N_1={}&-\frac{4bc^2}{l}t^2-4bc(4\lambda-1)t\\
+N_1={}&-\frac{4(bc)^2}{l}t^2-4bc(4\lambda-1)t\\
 &+16L\lambda^2-4L(l+1)\lambda+2L(1-l).
 \end{aligned}                                             \tag{7}
 $$

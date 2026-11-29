@@ -1,0 +1,311 @@
+{
+  "schema": "isp-8542-original-entire-beta-zero-u-zero-small-receipt-v1",
+  "session": "Astra-ISP-8542378f-20261127",
+  "status": "unique-first-execution-completed",
+  "mathematicalSourceReexecutedForThisReceipt": false,
+  "source": {
+    "basename": "2026-11-29-unit211-Phi-zero-beta-zero-entire-u-zero-five-original-sextic-fibers-8542.py",
+    "gitBlob": "ea15aa9bac9d2bb4cdc735f08c5afbde6ecd495a",
+    "bytes": 22496,
+    "sha256": "046524d2c45397305a73e1260a587aa6b349aee17cd51f17b547b0c21fbab950",
+    "commit": "e7b1b782b3fb50b0d5f4acd047a72f72fabfe12d"
+  },
+  "input": {
+    "gitBlob": "0bcfd8bfded320689853ed437824507b7c490766",
+    "bytes": 11032,
+    "sha256": "5c22cbe270453692de67a3267e713bce30ac16f2027964dc392f85cbdccaac90"
+  },
+  "purePaper": {
+    "gitBlob": "7820135f386ff93b98fd94132e3d2218df4fcccd"
+  },
+  "execution": {
+    "kind": "local Linux terminal Python",
+    "actionsRun": null,
+    "startedUTC": "2026-11-29T01:56:53.146127+00:00",
+    "finishedUTC": "2026-11-29T01:56:53.978919+00:00",
+    "elapsedSeconds": 0.8327711729980365,
+    "maxChildRSSKiB": 27924,
+    "exitCode": 0,
+    "sourceInvocations": 1,
+    "innerSeconds": 120,
+    "innerAddressSpaceBytes": 1073741824,
+    "outerSeconds": 135,
+    "outerTimeout": false,
+    "pythonVersion": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "pythonFlintVersion": "0.9.0",
+    "readCommit": "e7b1b782b3fb50b0d5f4acd047a72f72fabfe12d",
+    "driverPerformsNoPull": true,
+    "rulesGitBlobsRead": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    }
+  },
+  "completeReceipt": {
+    "gitBlob": "53bd2a1d7ce54b08133dc63e56c5015756523eb8",
+    "bytes": 27247,
+    "sha256": "a9b697d55ff9086aee2070eeac0c1a90b7020a94ccd5883096c910ed8a60d7f0",
+    "mathematicalRecordCount": 7
+  },
+  "stdout": {
+    "bytes": 15450,
+    "sha256": "b4f91e3f5de80446f8f4abe99c9f81930eff5cff9d33c7be70367210edcf7d41",
+    "reconstructedFromAllSevenRecordsAndMatched": true
+  },
+  "stderr": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "unparsedStdout": [],
+  "allStages": [
+    {
+      "index": 0,
+      "stage": "new_entire_u_zero_true_gram_five_short_identities",
+      "seconds": 0.5689828360009415
+    },
+    {
+      "index": 1,
+      "stage": "new_entire_u_zero_sextic_complete_original",
+      "seconds": 0.5704814679993433
+    },
+    {
+      "index": 2,
+      "stage": "new_entire_u_zero_sextic_complete_QQ_factors",
+      "seconds": 0.5886053249996621
+    },
+    {
+      "index": 3,
+      "stage": "new_whole_QQ_field_original_lambda_linear",
+      "seconds": 0.5917966870001692
+    },
+    {
+      "index": 4,
+      "stage": "new_whole_QQ_field_complete_finite_original_ideal",
+      "seconds": 0.630759110001236
+    },
+    {
+      "index": 5,
+      "stage": "new_whole_QQ_field_original_target_return",
+      "seconds": 0.6509804790002818
+    },
+    {
+      "index": 6,
+      "stage": "new_entire_u_zero_five_original_fiber_outcome",
+      "seconds": 0.6511693690008542
+    }
+  ],
+  "originalNames": [
+    "true_E2",
+    "true_E1",
+    "complete_N1",
+    "true_EB_even",
+    "true_EB_odd"
+  ],
+  "shortIdentities": {
+    "wholeUZeroChartBidirectional": true,
+    "F2TermsRetained": true,
+    "AUnitConstant": 51264,
+    "parameterPaidSupport": {
+      "degrees": [
+        4,
+        0,
+        0
+      ],
+      "sha256": "4d05183ac1da05c9cfcca70755f99beda4a6f413cb44f4c77958db102f0f14a2",
+      "terms": 4,
+      "totalDegree": 4
+    },
+    "noPDeltaRestriction": true
+  },
+  "sextic": {
+    "definition": "B^2+4*ell*A*B+4*ell*(2-3*ell)*A^2",
+    "profile": {
+      "degree": 6,
+      "sha256": "0bf86ab052a87d30d03bdfe07abcfce324f4d60764ed872e3893865f62113440",
+      "terms": 7
+    },
+    "factorConstant": "1",
+    "allFactors": [
+      {
+        "multiplicity": 1,
+        "profile": {
+          "degree": 6,
+          "sha256": "0bf86ab052a87d30d03bdfe07abcfce324f4d60764ed872e3893865f62113440",
+          "terms": 7
+        }
+      }
+    ],
+    "monicFieldFactor": {
+      "degree": 6,
+      "sha256": "cf46ed70afafd224870b7fe4d62956955afe2eb55c0f00561daa047c29db2b4d",
+      "terms": 7
+    }
+  },
+  "wholeField": {
+    "degree": 6,
+    "lambdaLinear": {
+      "geometricTerms": 2,
+      "lambdaDegree": 1,
+      "sha256": "19ab6118c12344a7350fe26ea03030dbbcf43faf56e4255f892372d0bb1bb633",
+      "tDegree": 0
+    },
+    "AInverseReturned": true,
+    "lambdaDegree": 1,
+    "freeKDimension": 2,
+    "QQEnvironmentDimension": 12,
+    "allOriginalBasisMultiplesIncluded": true,
+    "originalColumnCount": 10,
+    "fullIdealRank": 2
+  },
+  "target": {
+    "power": 0,
+    "ordinaryQQFivePlusFieldIdentityReturned": true,
+    "liftedTarget": {
+      "degrees": [
+        0,
+        0,
+        0
+      ],
+      "sha256": "6d6e9acb07675d304e0af78dbf898882a60a543d09cdfdff01f22c333f45ccfd",
+      "terms": 1,
+      "totalDegree": 0
+    },
+    "ordinaryFiveNumeratorTagProfiles": [
+      {
+        "geometricTerms": 5,
+        "lambdaDegree": 2,
+        "sha256": "12d803f53db7d9c31373582f89754f0abe9579768c99ed33deb5c62e87d7a297",
+        "tDegree": 1
+      },
+      {
+        "geometricTerms": 5,
+        "lambdaDegree": 2,
+        "sha256": "b5e2c989f25afce87ac3cdd2bdf44f8db2f8c52b1ae35a5e6011df3302356f60",
+        "tDegree": 1
+      },
+      {
+        "geometricTerms": 5,
+        "lambdaDegree": 2,
+        "sha256": "2921c3ac9360c9071a1d81b110366792fa76cfdf008383e9e1f392012e64c4af",
+        "tDegree": 1
+      },
+      {
+        "geometricTerms": 2,
+        "lambdaDegree": 0,
+        "sha256": "a3d8dfa23e85c2b83ceaff908cee323adfe62985a6723005e3421fc66463506c",
+        "tDegree": 1
+      },
+      {
+        "geometricTerms": 0,
+        "lambdaDegree": -1,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "tDegree": -1
+      }
+    ],
+    "liftedQQFiveTagProfiles": [
+      {
+        "degrees": [
+          5,
+          2,
+          1
+        ],
+        "sha256": "faae90a007ca56ddbe4c21352709c9ccd669b4edcb232731d02e2050efae4cc9",
+        "terms": 30,
+        "totalDegree": 7
+      },
+      {
+        "degrees": [
+          5,
+          2,
+          1
+        ],
+        "sha256": "7c9211f4ab8a094f049c37439aa99cf52ffda701c600e13b5404a93ed05fabf7",
+        "terms": 30,
+        "totalDegree": 7
+      },
+      {
+        "degrees": [
+          5,
+          2,
+          1
+        ],
+        "sha256": "803982d2ee8fcb552208868bd242664987db9385b3e86ec3db719b0e761d5151",
+        "terms": 30,
+        "totalDegree": 7
+      },
+      {
+        "degrees": [
+          5,
+          0,
+          1
+        ],
+        "sha256": "f4ba62fff52e5037363e993b4b605e21b900a9a82818ee1194e6af9c1a7349f2",
+        "terms": 12,
+        "totalDegree": 6
+      },
+      {
+        "degrees": [
+          -1,
+          -1,
+          -1
+        ],
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "terms": 0,
+        "totalDegree": -1
+      }
+    ],
+    "liftedQQFieldMultiplier": {
+      "degrees": [
+        3,
+        4,
+        3
+      ],
+      "sha256": "f7227ec38aca16b131b38864c10b9fc1dd0d49db6ef6d11a44564135e1daa117",
+      "terms": 40,
+      "totalDegree": 6
+    },
+    "allComplexEmbeddingsRetained": true,
+    "multiplicity": 1,
+    "primaryLiftExponent": 0,
+    "noDInverse": true,
+    "laterDTargetsEntered": false
+  },
+  "outcome": {
+    "entireUZeroExcluded": true,
+    "retained": [],
+    "wholeBetaZeroExcluded": false,
+    "ordinaryISPClaim": false,
+    "allSurvivingFieldsClosedByTargetOne": true
+  },
+  "mathematicalConsequences": {
+    "fourOriginalsSuffice": [
+      "E2",
+      "E1",
+      "N1",
+      "EBe"
+    ],
+    "EBoFinalMultiplierZero": true,
+    "F6AlreadyInFirstThreeOriginalIdeal": true,
+    "idealPlusUEqualsOne": "(E2,E1,N1,EBe,u)=(1) in the same old-paid A[lambda,t]",
+    "uUnitInTheOriginalFourFiveAndSevenConditionQuotients": true,
+    "noDLocalizationUsed": true,
+    "wholeBetaZeroEmptyClaim": false,
+    "fullGlobalUCoefficientIdentitySeparatelyExpanded": false
+  },
+  "finalStatistics": {
+    "exactPolynomialProducts": 6163,
+    "newCoordinateReturns": 10,
+    "newFieldBasisReturns": 2,
+    "newFieldInverses": 9,
+    "newFieldLiftedQQFiveReturns": 1,
+    "newFieldLinearReturns": 1,
+    "newFieldMonicSteps": 28,
+    "newFieldOrdinaryFiveReturns": 1,
+    "newFieldOriginalColumns": 10,
+    "newFieldTargetReturns": 1,
+    "newFiveOriginalReturns": 4,
+    "newLinearUnitIdentityReturns": 3,
+    "newSexticFactorProducts": 2,
+    "newTrueGramShortReturns": 5,
+    "paidDenominatorChecks": 8
+  }
+}

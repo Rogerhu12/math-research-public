@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [整个 β0/u0 原理想排除与 u 单位](results/R150-appendix-unit211-Phi-zero-beta-zero-entire-u-zero-original-exclusion-and-u-unit.md)：唯一 ea15 实算 0.833 秒；QQ 六次整体域、全十列及普通 QQ 目标一，末 EBo 标签零，实际四原加 u 为单位理想。
+
 - [极小离零盘的原完整预解式与复 Schur 根列发散](results/R267-appendix-shrinking-origin-disks-full-resolvent-cost-and-complex-schur-root-divergence.md)：非零小根可低至 e^(−T*)/2，T*=16^(m0+m+q−d0−3)/[q(2^q+d1)]；实际联合逆完整支付，只留下更快贴近原点的零点。
 
 - [同一复多项式的 Catalan 有限恢复与真实高叶](results/R267-appendix-catalan-finite-window-same-polynomial-recovery-and-actual-high-leaf-sources.md)：8e183a5；精确 Hankel 逆费、无 δ 逆的正幂恢复、同 Ω 柱下界及含 α^n 的实际混合系数；单列运输仍开放。
