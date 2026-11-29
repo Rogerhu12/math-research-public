@@ -203,3 +203,129 @@ $e=(1-n_q)(1-W_{389})/4$，则由 (CT3) 有 $\theta_b e=\theta_b$；
 
 特别地，原通常 $\Sha(E/\mathbf Q)[p^\infty]$ 无限时，(CT7) 使每个允许 $q,b$ 的这个指定点都落入上述实际同源的像。这里既没有把 $B_b$ 的任意 Mordell–Weil 非零点当成 $\mathcal P_q^{\mathbf Q}$，也没有由 $\theta_b$ 满射推出该点的像非零。后者仍是接续要证明的实质。
 
+## 20. 同一真实同源的全部局部条件恰为原横截 Selmer 条件
+
+保留 §§18–19 的实际 $\theta_b,B_b,\lambda_b$，再排有限 $p\le389$。记 $V=E[M]$、$m=q+1$。本节证明对 $F=\mathbf Q$ 或 $K$，
+$$
+ \operatorname{Sel}(\lambda_b/F)
+      =\operatorname{Sel}^{\operatorname{tr}(q)}(F,E[M]),
+\tag{CT14}
+$$
+左边以 (CT9) 认作 $H^1(F,E[M])$ 中的同源 Selmer 群；右边只有 $q$ 处换为原环类横截条件，其余每处都是原 $E$ 的通常 Kummer 条件。证明包含整格及每个 $M=p^b$，没有只作特征零或模 $p$ 比较。
+
+### 20.1. 在原 Hecke 整块中确定真实局部类型
+
+先在 $T_pJ$ 上施 $(1-n_q)/2$、$(1-W_{389})/2$，再施远离 $389pq$ 的有限 $\mathbf Z_p$ Hecke 代数中对应原剩余系统的完备局部幂等元，得直和整格 $T$。这些算子交换，且由 (CT3) 有
+$$
+ \theta_b e=\theta_b,\qquad
+ \theta:T\twoheadrightarrow V.
+\tag{CT15}
+$$
+有限整代数的局部分解使用整幂等元，不按单个特征零本征形式分格，也不除合同理想。对于局部点的 $p$ 完备化，此作用可在任意有限精度用整 Hecke 对应实现。因此计算 $\theta_*\operatorname{Kum}_M$ 的像时可只用 $T$。
+
+以下局部分类用
+[Mercuri–Schoof, Proposition 2.1](https://reneschoof.github.io/mcom3503.pdf)
+及
+[Loeffler–Weinstein, §1.1, Proposition 3.4, Theorems 3.5、3.9, Remark 3.11](https://math.stanford.edu/~conrad/JLseminar/refs/LW.pdf)。
+非分裂 Cartan 在 $\mathbf P^1(\mathbf F_q)$ 上传递，所以未分歧主级数的 Cartan 不变线是常数线，正规化子号为 $+$；普通 Steinberg 没有 Cartan 不变向量。其余主级数、Steinberg 扭的惯性角色因子通过 $\mathbf F_q^\times$。因 $p\nmid q-1$，非平凡此类角色不能约化为原未分歧 $E[p]$。故在上述双负原剩余块中只剩深度零超尖点类型。其惯性角色为非平凡的
+$$
+ \chi,\chi^{-1}:\mathbf F_{q^2}^{\times}/\mathbf F_q^\times
+                   \longrightarrow\overline{\mathbf Q}_p^\times
+$$
+且阶为 $p$ 的幂：剩余惯性平凡排除了所有素于 $p$ 的角色部分。这样的角色是 even，其 Cartan 不变线的正规化子号确为负。
+
+设 $\tau$ 是驯 $p$ 惯性的生成元，$\Phi$ 是算术 Frobenius 的提升。局部 Langlands 的未分歧 rectifier 不改惯性。每个特征零二维成分中，$\Phi$ 交换两条不同的惯性线，故迹为零；协变 Tate 表示的行列式为 $q$。因此在整个整格上严格有
+$$
+ \tau^m=1,\qquad
+ \Phi\tau\Phi^{-1}=\tau^{-1},\qquad
+ \Phi^2=-q.
+\tag{CT16}
+$$
+这里第三式由每个特征零成分上的 Cayley–Hamilton 推至整格；不是选择某个未分歧平方根的归一假设。
+
+### 20.2. 消掉所有层的 Frobenius 进位
+
+置 $X=\tau-1$。因为没有平凡惯性成分，$X$ 在 $T\otimes\mathbf Q_p$ 上可逆，并有
+$$
+ 1+\tau+\cdots+\tau^{m-1}=0.
+$$
+将 $\tau=1+X$ 代入，先得 $mT\subset XT$，再除一次 $X$ 得真实整恒等
+$$
+ mX^{-1}
+   =-\binom m2-\binom m3X-\cdots-X^{m-2}.
+\tag{CT17}
+$$
+$p$ 为奇数，故 $\binom m2\in m\mathbf Z_p$。结合 $mT\subset XT$，得更强的
+$$
+                       mX^{-1}T\subset XT.
+\tag{CT18}
+$$
+此式在整格成立，足以同时支付所有 $M\mid m$，没有丢掉高层进位。
+
+令 $C=T/XT$，它被 $m$ 杀掉，且 $\theta$ 因子通过满射 $C\to V$。取唯一
+$$
+ a=\sqrt{-q}\in1+p\mathbf Z_p,\qquad a-1=-m/(a+1).
+$$
+$\Phi$ 的两个根 $\pm a$ 之差为单位，所以 $T$、$C$ 都整分成 $\Phi=\pm a$ 两块。又
+$$
+ (T\otimes\mathbf Q_p/T)^I=X^{-1}T/T
+          \xrightarrow[\ X\ ]{\sim} C.
+\tag{CT19}
+$$
+在右边，真实 Frobenius 作用是 $-\Phi$：这是
+$X\Phi=\Phi(\tau^{-1}-1)$ 直接给出的作用，模 $XT$ 后不能把该负号删掉。因 $a\equiv1\pmod m$，$G_{\mathbf Q_q}$ 不变部分恰对应 $C^-$。
+
+取 $c\in T^{\Phi=-a}$，置
+$$
+                  y=X^{-1}c+c/2.
+$$
+由 $(\tau^{-1}-1)^{-1}=-1-X^{-1}$，有 $\Phi y=ay$；同时
+$Xy\in T$、$(a-1)y\in T$，所以 $[y]\in T\otimes\mathbf Q_p/T$ 是真正有理局部点的 $p$ 初级挠类。用真实 $M$ 除点 $[y/M]$ 计算 Kummer 后施 $\theta$，两生成元坐标为
+$$
+ \tau\longmapsto\theta(c),\qquad
+ \Phi\longmapsto
+     \theta\bigl((a-1)y\bigr)=0.
+\tag{CT20}
+$$
+末个零是 (CT18) 和 $mT\subset XT$ 的整后果。由 (CT15)，$C^-\to V^{\Phi=q}$ 满，故惯性坐标取遍这一秩一 $\mathbf Z/M$ 模。换 $\Phi$ 为 $\tau^u\Phi$ 只添 $V^{\Phi=q}=(\Phi-1)V$ 中的 coboundary，不改变该局部条件。
+
+由于 $q\ne p$，$J(\mathbf Q_q)$ 的 $p$ 完备化是其有限 $p$ 初级挠点部分：开 pro-$q$ 子群唯一 $p$ 可除。因此 (CT19)–(CT20) 已覆盖全部局部点，而非只找到了一个包含于像的子群。其像恰为原横截秩一线。
+
+### 20.3. 在真实惰性二次局部域得到整条环类横截像
+
+现在 $K_q/\mathbf Q_q$ 未分歧二次，算术 Frobenius 为 $\Phi^2=-q$。每个 $c\in T$ 可用 $y=X^{-1}c$；其类由 $G_{K_q}$ 固定。实际 Kummer 坐标是
+$$
+ \tau\longmapsto\theta(c),\qquad
+ \Phi^2\longmapsto-\theta(mX^{-1}c)=0.
+\tag{CT21}
+$$
+所以其惯性坐标取遍整个 $V$，而均匀化参数方向为零。
+
+这正是原导 $q$ 环类扩张的局部条件。该局部商的 $p$ 部分来自
+$$
+ K_q^\times/
+   \bigl(\mathbf Q_q^\times(1+q\mathcal O_{K_q})\bigr);
+$$
+它杀掉主单位和均匀化参数，保留非分裂 Cartan 的 $q+1$ 惯性商。局部类域论中 $\operatorname{rec}_{K_q}(q)$ 是 $\operatorname{rec}_{\mathbf Q_q}(q)$ 的 transfer，即 $\Phi^2$。换提升造成
+$(\tau^u\Phi)^2=\tau^{(q+1)u}\Phi^2$，此项在 $V$ 中为零。因此 (CT21) 给的是这个真实环类横截条件，并非另选一个抽象补空间。
+
+### 20.4. 其余每一处都保原通常条件
+
+若有限位 $v\nmid389pq$，$J$、$B_b$ 和原 $E$ 均好约化。$\lambda_b$ 的核是未分歧有限 étale 群，整点的同源 Kummer 像恰为 $H^1_{\rm ur}(F_v,E[M])$：在整环的同源长正合列中，阿贝尔概形的 $H^1$ 由有限剩余域 Lang 定理及 Hensel 提升为零。原 $E$ 的通常 Kummer 像也恰为此群。
+
+若 $v\mid p$，$p\nmid389qD_K$，三个阿贝尔簇仍好约化，$F_v/\mathbf Q_p$ 未分歧。$\lambda_b$ 延为阿贝尔概形同源，其有限平坦核的泛纤维是 $E[M]$。由
+[Raynaud, Corollaire 3.3.6](https://numdam.org/item/10.24033/bsmf.1779.pdf)
+的 $e=1<p-1$ 满忠实性，(CT9) 唯一延为有限平坦群概形同构。整同源长正合列、Lang 及 Hensel 因而给
+$$
+ \operatorname{im}\delta_{\lambda_b,F_v}
+      =H^1_{\rm fppf}(\mathcal O_{F_v},E[M])
+      =\operatorname{im}\operatorname{Kum}_{M,E/F_v}
+      \subset H^1(F_v,E[M]).
+\tag{CT22}
+$$
+泛纤维限制在此单射：有限平坦扭体若在泛纤维有截面，有限性与整环正规性使截面延伸。此处没有把“ordinary 一条线”替代完整通常 Kummer 条件。
+
+在 $389$ 处，原 $E$ 是分裂乘法 $I_1$，Tate 参数赋值一。因此 $V^I=\mu_M$，Frobenius 在其上为 $389$。因为 $p>389$，$H^0(\mathbf Q_{389},V)=0$；Weil 自对偶给 $H^2=0$，局部 Euler 公式再给 $H^1=0$。$389$ 在 $K$ 分裂，所以两域各该位均无额外条件。无穷位因 $p$ 奇也为零。
+
+这些逐位等式连同 (CT10) 证明 (CT14)。§19 的指定点因此确实落在原通常局部条件只于 $q$ 改横截的 Selmer 群中。此识别仍不证明其同源 Kummer 像非零；下一步要排除的正是 (CT13) 对所有允许 $q,b$ 的可整除性。
+

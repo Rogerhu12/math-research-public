@@ -412,3 +412,7 @@ Weston对固定CM伴随的真正H²消失及Euler公式给旧H¹(K,L)=Fp·w；w�
 ### 2026-11-29 16:26:57 UTC — R1079 §19
 
 同一满θ_b的真核给B_b=J_Y/kerθ_b及λ_bπ_b=[pᵇ]；自然Kummer图把原c_b(q)精确接到指定有理点P_q^Q=Tr_K/Q(P_q,K)/2。原复共轭号为+，二次限制单射，因此c_b(q)非零当且仅当该指定点不在λ_b的有理像。任意MW点或θ满性不能替代它。 [全文](results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)。单结论即推；备用API读公开c309f3805a1edb1f2bfba42cb1ae5c5b9d2f688b、私库5a20d709b709b1b18c1da8831f6ecac48366337b，四README/QUEUE保持；最新实际pull仍公开14:53:03/私库14:53:10，16:23:53执行器重试仍无环境，API未冒称pull。
+
+### 2026-11-29 16:33:48 UTC — R1079 §20
+
+原双负Hecke整块的q类型只有深度零超尖点，Φ²=−q且(τ−1)可逆。真实整恒等m(τ−1)⁻¹T⊂(τ−1)T消掉所有pᵇ层的Frobenius进位，使λ_b局部像恰为原q横截条件；p处由Raynaud/Lang给完整finite-flat Kummer，389处H¹为零，其余为通常条件。因此同一实际同源Selmer群严格等于原仅改q的横截Selmer群，指定父迹非零仍缺。 [全文](results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)。原典已逐命题核：Mercuri–Schoof Prop2.1、Loeffler–Weinstein §1.1/§3、Raynaud Cor3.3.6。单结论即推；备用API公开e87388f4da5d869b79869d1b37a8fd98f4c537fa、私库bdd7106d8fd79b5e55fc7eff82ece90c3abf8f5f，四README/QUEUE保持；实际pull仍公开14:53:03/私库14:53:10，16:32:54再次无执行环境。完整H先逐字归档。

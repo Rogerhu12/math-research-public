@@ -227,3 +227,5 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 **已证明。** 固定原389a1的每个M=pᵇ|gcd(q+1,a_q)，真实全射影q标架上F=ΣjP_j与其整移位差下降为紧Cartan曲线Y上的E[M]扭体。尖点次数q−1消完整常数项，给满G_Q同态θ_b:J_Y[M]→E[M]及真Hecke/双负号；对完整CM父迹，原c_b(q)=θ_b* Kummer(P_q,K)在全域成立。Zhang原各层定义使通常坏杀所有这些真实像；指定父迹非零仍未证明。 [完整证明](../results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)。
 
 - **R1079 §19**：同一满θ_b的真核给B_b=J_Y/kerθ_b及λ_bπ_b=[pᵇ]；自然Kummer图把原c_b(q)精确接到指定有理点P_q^Q=Tr_K/Q(P_q,K)/2。原复共轭号为+，二次限制单射，因此c_b(q)非零当且仅当该指定点不在λ_b的有理像。任意MW点或θ满性不能替代它。 [全文](../results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)。
+
+- **R1079 §20**：原双负Hecke整块的q类型只有深度零超尖点，Φ²=−q且(τ−1)可逆。真实整恒等m(τ−1)⁻¹T⊂(τ−1)T消掉所有pᵇ层的Frobenius进位，使λ_b局部像恰为原q横截条件；p处由Raynaud/Lang给完整finite-flat Kummer，389处H¹为零，其余为通常条件。因此同一实际同源Selmer群严格等于原仅改q的横截Selmer群，指定父迹非零仍缺。 [全文](../results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)。

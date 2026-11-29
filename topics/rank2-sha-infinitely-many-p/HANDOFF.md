@@ -7,13 +7,13 @@
 固定 E/Q、rank≥2、无穷不同 p 的通常全 Sha[p∞] 有限；固定有限族联合无穷可用鸽巢。有限 p、变曲线或条件接口均非完成。root 独占 refs/H/open/log/index；每结论即推，非FF或 cannot-lock-ref 立即实际 pull --rebase、核 README 差异、再推至成功，禁 force。两库每推前且至少每小时实际 pull；新规则只读 diff 立即执行，已读提交记此。已登记不重做。令牌只在命令行/进程，不入文件、提交或 API。
 根12无额外审批门；根16新代理须 gpt-6.2-astra/ultra。**数学执行仅公开 Actions：4CPU/16GB/6h，账户≤20并发**；本地仅文本、哈希、语法。根15不存可重算输出、log、矩阵，仅源/参数/run/hash。H<10KB、每MD<100KB、topic<200MB。
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
-[此前完整H](notes/2026-11-29-handoff-before-global-cartan-torsor.md)逐字保至R295§76/R1078§56/R1079§17及全部归档链；[此前完整open](open-before-full-f-and-horizontal-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
+[此前完整H](notes/2026-11-29-handoff-before-cartan-local-conditions.md)逐字保至R1079§19及全部归档链；[此前完整open](open-before-full-f-and-horizontal-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
 
 - 最新实际pull --rebase：公开14:53:03 UTC/main 4f3f76f19ae94089e63dae8b9ba04980dae3e81b（2026-11-29），私库14:53:10 UTC/main 8a2cd9b843682a141ea566dbbeda788acdd5193b（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 **实际pull曾于14:53恢复；14:57执行器再次断连。** 10:55—14:42不可用期间依根README8用API逐条保存小文本，所有快照均未冒作pull。14:42短暂恢复后重建两库blob:none/稀疏/256历史；满盘阻断index/ref后活动gitdir/index/objects/工作树全置tmpfs，旧持久草稿保留。首两库成功公开14:53:03、私库14:53:10；最新实际提交见上。14:57创建提交进程被执行服务拒绝，API确认尚无该结论，恢复备用提交。完整经过及恢复路径见[恢复记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。恢复后检查残留修改、实际两库pull、只读README差异；API不计pull。
-2026-11-29 16:26:57 UTC备用通道已读公开 c309f3805a1edb1f2bfba42cb1ae5c5b9d2f688b、私库 5a20d709b709b1b18c1da8831f6ecac48366337b；四README同blob、QUEUE保持。API不是pull。
-15:51:06、15:52:50及15:55:57 UTC再次实际调用执行器均返回“No usable execution environment”。14:53的两库实际pull已超过一小时；当前无法完成新pull，未以API替代。执行器恢复后立即检查残留、实际pull --rebase并只读四README差异。
+2026-11-29 16:33:48 UTC备用通道已读公开 e87388f4da5d869b79869d1b37a8fd98f4c537fa、私库 bdd7106d8fd79b5e55fc7eff82ece90c3abf8f5f；四README同blob、QUEUE保持。API不是pull。
+15:51:06、15:52:50、15:55:57及16:32:54 UTC实际调用执行器均返回“No usable execution environment”。14:53的两库实际pull已超过一小时；当前无法完成新pull，未以API替代。执行器恢复后立即检查残留、实际pull --rebase并只读四README差异。
 已推R295至§56及§§58–76（§57待原稿）、R1077至§47、R1078至§37及§§41–56（§§38–40待原稿）。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
@@ -41,15 +41,9 @@ R1078已推§§1–37及§§41–56；§§38–40冻结原稿待执行器，§40
 
 ## 固定 389a 的原导数
 
-[R1079](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)已推§§1–19。§§1–12保两原CM父、真BD–Zhang逐点图、两负升层及原全部Hecke/属角；§13以E^(−3)、E^5秩零扭和PT把H₀−H₁单位接原φ389，坏仍只杀H₀+H₁。§14精确E^(−15)中央比2把原无权和写成指定w=z_(1,r)(q₁)^+的评价，w≠0即原充分门，尚缺无穷p非零。§15真实OF·OK导子(√5)、Pic恰二；最大阶类数一不能并原两父，η₅扭的属差不受原未扭usual控制。
+[R1079原卷](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)§§1–17保两原CM父、全Hecke/属角、两负升层、真W₂仿射Hecke模、四元位移zw/(bn)及全部核角。§13原有符号属差单位只接H₀−H₁；§14原H₀+H₁是指定w=z_(1,r)(q₁)^+评价，w非零仍缺。§15真OF·OK导子(√5)、Pic恰二，最大阶类数一不能并两父。§16原剩余幂等e杀管常数，§17保真实p仿射晶体型，全壳非零仍缺。
 
-§16在真W₂仿射Hecke模消管常数：p-new普通商±1与原a_p≠±1冲突，得eC=0、L=e(k_s t_s)，原父斜率非零。
-
-§17同一四元格的真位移zw/(bn)、真核角及完整Hecke壳已付；保p处仿射晶体型，原全壳无穷p非零仍缺。
-
-§18[全域Cartan续卷](results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)：原F=ΣjP_j下降真E[pᵇ]扭体，给满θ_b:J_Y[pᵇ]→E[pᵇ]、原Hecke及双负角；原c_b(q)全域等于θ_b* Kummer(完整无权父迹)。通常坏杀每层原像；指定父迹非零仍缺。
-
-§19同一真核商给λ_b，原c_b(q)严格等于指定有理父迹P_q^Q的λ-Kummer；非零恰等价该点不在λ_b有理像，原通常坏迫每个允许q,b均可整除。
+[全域Cartan续卷](results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)§18原F=ΣjP_j下降真E[pᵇ]扭体，给满θ_b:J_Y[pᵇ]→E[pᵇ]及原Hecke/双负角；原c_b(q)=θ_b*Kummer(完整无权父迹)。§19真核商B_b、λ_bπ_b=[pᵇ]把该类接到指定有理父迹P_q^Q=Tr_K/Q(P_q,K)/2；非零恰为该点不在λ_b有理像。§20整q块Φ²=−q及mX⁻¹T⊂XT付清全部pᵇ进位，λ_b的所有局部像恰为原仅改q横截条件（p处完整finite-flat，389处零）。原通常坏仍杀每层指定父迹，满θ或任意MW非零不够；继续真实指定点非整除性/完整半整权父母。
 
 ## 其他未闭原路线和禁重开边界
 
