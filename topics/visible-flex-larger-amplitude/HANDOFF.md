@@ -42,7 +42,6 @@ R863四真.0095全袖横/混合Gram精确、真初g误差<6.4e−7；中央.881/
 <!--run77-double-core-closed-lips-->77 [实测](notes/run77-double-core-closed-lips-46215990480-1.json) 双README真pull 3ce406c1b98ae270ec17a7c4038dd272b268ac3a
 <!--run78-prebent-radial-cap-boundary-->78 [实测](notes/run78-prebent-radial-cap-boundary-46216698593-1.json) 双README真pull b267851aeae3be1201b6e63872e4b03abdd562a8
 <!--run80-travelling-static-cell-->80 [实测](notes/run80-travelling-static-cell-46217382329-1.json) 双README真pull f247beca30e34059a6ee2b9918e23ef0f46e3222
-<!--run64-shared-rim-continuation-->64 [实测](notes/run64-shared-rim-continuation-46200361420-1.json) 双README真pull c83817de132b3cdafbe67ea880dc13892b65cd01
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull e6c98908fde22dde8c19d1dd9509e6e81037c7f9
 <!--run86-four-window-fixed-trace-->86 [实测](notes/run86-four-window-fixed-trace-46222586566-1.json) 双README真pull 298185a37a928312bd2ec754489250fd05aa421a
 <!--run84-wide-periodic-lip-reach-->84 [实测](notes/run84-wide-periodic-lip-reach-46221177238-1.json) 双README真pull 0d0d8b8559f2d4c540a1bd08aea6537e7aac380b
@@ -53,3 +52,4 @@ R863四真.0095全袖横/混合Gram精确、真初g误差<6.4e−7；中央.881/
 <!--run68-joint-periodic-quarters-->68 [实测](notes/run68-joint-periodic-quarters-46203673392-1.json) 双README真pull 5899e0c0edd0570008fce220f508db1fb2da0161
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 70787505126dba8f89b27cf46e07df166290f4b4
 <!--run82-entire-periodic-temporal-lips-->82 [实测](notes/run82-entire-periodic-temporal-lips-46219235403-1.json) 双README真pull c6058fd77d1ecedb8fe66cfa3cc6032389364667
+<!--run64-shared-rim-continuation-->64 [实测](notes/run64-shared-rim-continuation-46200361420-1.json) 双README真pull 541c9c69c8aca78e80de888fb234d97ddf2a839d
