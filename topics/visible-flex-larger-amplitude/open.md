@@ -103,7 +103,7 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 
 §1–6原文及70/73既有恢复责任保留。R893–991的完整原稿、各旧prepared输入、精确阻碍范围与所有实际未返/失败责任见[本次前完整open](https://github.com/Rogerhu12/math-research-public/blob/b3ccf1ce35edc1b24df1ed1440098b9609f5886c/topics/visible-flex-larger-amplitude/open.md)、[同头H](https://github.com/Rogerhu12/math-research-public/blob/b3ccf1ce35edc1b24df1ed1440098b9609f5886c/topics/visible-flex-larger-amplitude/HANDOFF.md)与[当前索引](results/INDEX-after-R874.md)；不得重做已登记结论或把局部/有限结果算全题完成。
 
-120官方20:26:55Z cancelled；13/18实际报含三原ArithmeticError及其完整11相验证，0/9冻结、0/207末相、0/21网，[完整终态](notes/2026-11-29-run120-null-moment-straight-intervals-official-terminal.json)保所有源/job/PID/退出未知；全部13阶段g>4.25。121/122仍按原三家18/9/207/21执行，不缩预算。119与其余既终run全部失败/未返责任保各原完整终态。
+120官方20:26:55Z取消，13/18和全部未返保原[终态](notes/2026-11-29-run120-null-moment-straight-intervals-official-terminal.json)。121官方22:50:02Z取消，仅12/18、9粗exit0；122官方23:08:51Z取消，仅middle03/04/05、3粗exit0。两者均0/9冻结、0/207末相、0/21网，三协调器退出未知；其余既终run失败/未返保完整原记录。
 
 123完整R987/R991新源参本条正式ordinary main推送触发：96科学输入（95Python+31370B唯一参数）、17控制、三家各3真粗种子选本家原score胜者再原1/2/3层、总18/9冻结/207相21网。真实四affine肩、固定N1024、两强末端补偿/四物理三角残差，所有旧全g/II/法弦/整网仍留；已修两处重复EXTRA初种子slice，旧prepared身份保delivery。实际run/PID/首读和96源绑定以即将出现的官方run/各原note补记；未返不称成功。各level原数值预算不缩；完整中央g和全像tube/embedding仍独立未付。
 

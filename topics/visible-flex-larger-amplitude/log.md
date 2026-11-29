@@ -65,3 +65,9 @@ Run128最终整包全文已核：固定初始有限Hermite位置及真实两jet�
 Run132的17科学件、10控制、完整request/parameters/delivery已逐文件核对，全部原公共Actions预算执行。三家各自完整重建normal-budget donor并绑定实际新F0及其固定初g；相位knots自然cubic、两rim真零二jet、全Cartesian空间词，完整三Gram/谱峰/II/双符号整法球伴随及本场native+doubled不变。原六阶段、三冻结和三独立refit、69末相7整网逐家原样；不借旧125系数SHA、不授连续全域结论。普通main推送触发最终修正workflow34a8eba8。
 
 本条公共Actions真实CLI pull于2026-11-29T23:43:16.965510+00:00至1fe902260c1f8b8431b37a5baa83384daad942e1后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 run121-official-terminal — Astra-larger-e4e2a2bf-20261126
+
+121官方run46285742402/1与三job均cancelled；12/18完整阶段全部g失败，九粗worker exit0、三主退出未知。六高阶段、九冻结、207相及21网未返；源参/原primary完整保，不猜取消原因。继续实际不同输入。
+
+本条公共Actions真实CLI pull于2026-11-29T23:43:33.301384+00:00至1341f090ed45008361293226010ba5c7e2f35b58后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
