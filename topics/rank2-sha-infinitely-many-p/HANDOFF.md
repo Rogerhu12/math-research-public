@@ -12,9 +12,9 @@
 
 ## 实际同步和环境
 
-- 最新实际pull --rebase：公开02:18:02 UTC/main fb2ad4a745c21db702f4c7c3b31510ddb293470f（2026-11-29），私库02:18:14 UTC/main f4e2b6404514de62f1afd8857d824cb03f305d3c（2026-11-29）。
+- 最新实际pull --rebase：公开02:50:45 UTC/main 83b085ee66ad01b1c88567c777c0894ec73e35c6（2026-11-29），私库02:50:32 UTC/main c4a9f8e0f23559d9992fa625ab65556a9719ed56（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；本次diff全空，QUEUE保持。
-两库blob:none/depth1/sparse；public检出本题及.github/workflows，private检出README/QUEUE/本题README。.git指工作区rank2-{public,private}-git-metadata-20261128-persistent。两metadata已于02:05逐字节核验后整体迁至/dev/shm/rank2-0b097461-git-20261129，原路径以符号链接保留；勿手删packs。写文件先全写临时再原子换。磁盘曾反复暂满，失败index-pack不算pull完成；只清过本会话逐SHA相同的恢复检出副本，独有备份全保。API不等于pull。[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
+两库blob:none/depth1/sparse；public检出本题及.github/workflows，private检出README/QUEUE/本题README。.git现指/dev/shm/rank2-0b097461-git-20261129-0242/{public,private}。02:31执行环境重启使/dev/shm旧metadata消失，工作文件全保；02:38由最后已推公共d31a9e84、私库f4e2b640以depth1/blob:none重建134MB metadata；共享磁盘再满，02:42逐字节核后整体置/dev/shm，no-tags保部分克隆；一次depth1更新破浅边界，保清洁旧头后对齐已取新main，再实际pull。未使用API写入、未丢未推提交；勿手删packs。写文件先全写临时再原子换。磁盘曾反复暂满，失败index-pack不算pull完成；只清过本会话逐SHA相同的恢复检出副本，独有备份全保。API不等于pull。[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 
 ## 主线：原E17及全Sha坏的真输入
 
@@ -29,7 +29,7 @@ R1067前卷[§§74–97](results/R1067-original-signed-kummer-specialization-and
 - §134原hδ=(y−1)/(y+1)、2δ十二标记、参考与局部商0→Λ₂r→P→Λ₂→0。§§135–137完整BV、LT、Lucas八项；给定五低零，三单槽/三二次关系⇔j2,k1六当地行零，非全域/高k。
 - §138两高槽清分母为固定5+5项序列；坏各只多一位。§139同一1728点/μ6的288代数给P₁及T_p=V^−dP₁(1/V)，N′/N5/N保实际q-Frob、平方根及不同权。
 - §140惰性/普通中间原函数K_mid/K_+及完整补偿均付；导数值不替代全标记原函数值。
-[§§141–149](results/R1067-original-cyclic-traces-and-marked-miller-readers.md)：§141真p循环两簇及全线转移；§142纯17 Miller/Weil谱，J♯(O)=0、纯2值非零；§§143–147固定Gauss、二/17 Jacobi、非CM核、Somekawa及两真Brauer转移已付。§§148–149保全Wiles双回路/进位/微分迹与χ²低极补偿；底层p³的额外精度尚须实际使用。原坏全Sha到指定跨角仍缺。
+[§§141–150](results/R1067-original-cyclic-traces-and-marked-miller-readers.md)：真p循环/34与17 Miller/Gauss/Jacobi、Somekawa及Brauer转移已付；Wiles完整迹保低极补偿。§150整弦C=pC₁、48留数及固定M₈非零的真深点检测；全Δ检测不能独投原源。
 
 ## R1073原倒数与邻接
 
@@ -45,12 +45,12 @@ R1067前卷[§§74–97](results/R1067-original-signed-kummer-specialization-and
 
 ## 当前继续的真正接口与旧门
 
-arithmetic_ultra、geometry_recovery攻惰性：真34/17 Fourier、纯17 Miller J♯、同Q一次Cartier角、保固定17 Gauss的小2/十七Jacobi卷积与真相对K₂。反支三个纯2边界是原rankzero常数，不能套正支CD6。只由O盘I^s不能推其它驯盘；未付配对补项不删。
+arithmetic_ultra核新固定rank≥2候选E63的原CM导子/7盘；geometry_recovery核其原全Sha→BU并登记E17完整投影低矩归零。E17反支三个纯2边界属rankzero，O盘I^s不传其它驯角，M₈的crossed非零不能套原CD6。
 central_recovery攻原普通源比较及原S的J′_S(0)；固定九阶Jacobi算子与负二精确平方在函数层已核，移盘/anti² Tate扭的算术控制仍缺。全域S路线须沿原R295/R300门；R863只有S,H3−H5交。
 [R1074](results/R1074-fixed-genus-two-quotients-both-rank-two.md)E15/E225、[R1075](results/R1075-five-rank-two-sources-and-complete-thick-ray-layers.md)E17/204/612/1224/4896固定rank≥2；Robert源仍需真比较。R37/Q(i)误j、R39日志独立、R40完整正交Sha块不能由MW高度消；R290/R757同总权平方不可重开。R1052以[范围更正](notes/2026-11-27-original-psi4-common-factor-digit-and-continuity-audit.md)为准。
 
 ## 真实Actions
 
 [v18](notes/2026-11-28-original-short-global-graph-production-v18.md)、[v19](notes/2026-11-28-original-descended-pencil-scalar-production-v19.md)真实21000s/124非OOM；终门未回，不原样重跑。
-[v20](notes/2026-11-28-original-degree-block-pencil-production-v20.md)：source4fb94c93fc2a060b5226d9f010ad540b59377b9a/run46188573090/job141113929342，11-28 20:51开始；11-29 02:05:34根实查steps1–3成功、4 in_progress、post待办。未回G14/终门，不称PASS，保真612块/95源/原全行反除。
+[v20](notes/2026-11-28-original-degree-block-pencil-production-v20.md)：source4fb94c93/run46188573090/job141113929342于02:42:11真实21000s/124；同次G14的1985B/SHA abdcf31a7588cb30c936ae44a63e01bafb96d616e63e19ba29fcfdf6e99d97d3已核。23:45全612配对反除到0，01:02:52商链2255全坐标闭，后段无终门；不称shadow PASS、不原样重跑。
 [八项检查](notes/2026-11-29-original-transverse-hilbert-coefficient-check.md)：source0d53d9e1456a87eb76cb9e028b5291883ab5de89/run46206747647/job141171077530于00:31:40成功；p11/17/23四双线性行及双嵌入。源SHA14c034e61dbf6866b8f18471f1cf3e960a038e941c2bc6dea0fb902969a5001c；592B回执SHA16493d9e0aea495013f2f6c4b2afafc2f6834ae25bd93593d22ad3b3b12e582d；log16082B/SHA92505928a2afe2d9e5ae0b03098895b7ab34015b0b9232cccbf287b16406ae28。前两次127/126未执行数学。仅形式检查，不证M或跨p非零。

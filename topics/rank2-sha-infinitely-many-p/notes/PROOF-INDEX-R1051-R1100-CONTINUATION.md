@@ -597,3 +597,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1067§149：保持原十七χ²的零驯角探针及全部低极补偿
 
 固定48轨插值仅用原十二盘，高层野重数完整保留；底层合法零角测试与固定非零Cartier目标之差是实非零补偿。原p³尚需真正高精度读者。 [同编号全文](../results/R1067-original-cyclic-traces-and-marked-miller-readers.md)。
+
+### R1067§150：首层整弦除p、四十八留数及固定第八矩的真深点
+
+整弦直接给C=pC₁及全部48留数；真实深点Hilbert检测和固定M₈非零已付，完整Δ族尚未转成原源的独立投影。 [同编号全文](../results/R1067-original-cyclic-traces-and-marked-miller-readers.md)。

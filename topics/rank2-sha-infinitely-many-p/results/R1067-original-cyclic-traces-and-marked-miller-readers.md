@@ -396,3 +396,98 @@ L_a(P)=b⁻¹Σ_{c∈µ_b}L(P+([c]−[a])Q₁)。
 ### 149.3. 高层的计数与边界
 
 在 j=k+1 的原BU用全部野权、原Tate、两嵌入。§148的完整联合野迹仍可按 [π^k] 的全纤维推前再除 π^k。对这个零角L，CRT代表的原primitive F★ 部分在测试c的全和内保留，但还乘 Σ_{v∈Γ_j}(v/̄v)P_α(z(v))，本项的野重数不能删去；与 j=1 不同。第 n 阶主部随 [π^k] 微分推前在物理线性 z 参量确乘 π^{k(n−1)}，但新增各极可能同像而且全纯定常仍须核；在余下 u⁻¹ 前不能逐项声称完整 p^k 消失。§112 的底层 p³ Kummer若要用足三位，须另用真实整除/Artin高精度读者或升层并保原野计数，不能把刚得到的模p非零补偿称为矛盾。
+
+## 150. 首层整弦除p、四十八留数及固定第八矩的真深点
+
+**状态：本节所述恒等式与边界均已证明；不宣称主无穷素数结论。**
+
+取惰性 $p>300$ 的原 $c$-Frobenius 子列，$p\equiv-1\pmod{102}$，排几何模型与固定插值中的有限个例外。置 $q=p^2$, $b=q-1$, $\Delta=\mu_b$，$Q=Q_1$ 是原第一层 LT 点；$L$ 为第一层与分裂驯标记域的合成，或其原 $p$ 位完备域，$\mathscr O=\mathcal O_{K_p}$ 作外系数。每一 $d\in\Delta$ 取真 Teich 而非只取模 $p$，$P_d=[d]Q$，$\lambda_d=\bar d^{-1}$。沿§147的 (W1)–(W6) 的物理 $U_-$ 及 $T_{c,u},w_T$。R1067 §112 的首层原类直接给
+$$ B_\lambda U_-:=\sum_{d\in\Delta}\lambda_d U_-(P_d)\in p^3(L^\times\otimes\mathscr O)\quad\text{在原 }p\text{-进Kummer意义下}. \tag{X1}$$
+该式在每次需要的有限系数商读取，毋需假设 $\mu_{p^3}\subset L$。
+
+令 $W=\sum_d\lambda_d[P_d]$。$W$ 的度为零，两个几何 CM Abel 分量为零及 $bQ$ 的相应外分量；后一项恰为 $p$ 阶。整主的是 $pW$。以各 Miller 在 $O$ 处的首系数一规范
+$$ F=\sum_d\lambda_d\psi_{P_d,p},\quad\mathrm{div}(F)=pW,\quad F(O)=1. \tag{X2}$$
+以下乘法张量用加法记号。$[v]^*F=vF$ 对 $v\in\mu_6$；当地 $\sigma_d F=\bar d F$。取 $\mathcal S=E[2\delta]$ 的原十二个标记。对 $S\ne O$ 令 $N_S=\mathrm{ord}(S)$，$g_{Z,S}(P)$ 为除子 $[Z]+[S]-[Z+S]-[O]$ 的弦线除以穿过 $Z+S$ 的竖线，定 $P=O$ 处首系数一。在特殊点取其有理函数延拓。定义
+$$ H_S=N_S^{-1}\sum_d\lambda_d\psi_{S,N_S}(P_d),\qquad G_S(Z)=\sum_d\lambda_d g_{Z,S}(P_d),\qquad D_S=H_S-G_S. \tag{X3}$$
+$S=O$ 时直接取 $D_O=0$。在一般 $Z$ 与 (X2) 逐个作乘积互反，$O$ 的共同首系数及 $(-1)^p$ 由 $\sum_d\lambda_d=0$ 消去，得到 $F(S)=pH_S$ 和
+$$ \tau_S^*F-F=pD_S,\qquad
+\mathrm{div}(D_S)=\sum_d\lambda_d([P_d-S]-[P_d]). \tag{X4}$$
+故 $D_S$ 是带固定常数的全函数，无需选择不定的 $p$ 次根。两点同极时可先取一般点证函数恒等，专门化时在有理函数中合并公共因子，不能分别代入零与极。$[p]_*F$ 的除子为零；推 (X4) 给 $p[p]_*D_S=0$。$[p]_*D_S$ 只能为常数 $p$ 挠，$D_S$ 的当地 $\Delta$ 角为 $\bar d$，常数 $\mu_p$ 的角却为 $d\bar d$，所以实际上
+$$ [p]_*D_S=0. \tag{X5}$$
+
+记 $x_3(Z)=x([2\delta]Z)^3$，它是实际 $E[2\delta]\rtimes\mu_6$ Galois 商，次数 $72$。先保持四十八个值 $r_c=x([2\delta]U_c)^3$，$c\in\mathbf F_{289}^\times/\mu_6$。原反测元乘法像 $\mathscr K=\{U_-,F\}$ 有物理 $\mu_6$ 不变性。置
+$$ C=(x_3)_*[p]_*\mathscr K,\qquad
+ C_1=\frac1{12}(x_3)_*[p]_*\sum_{S\in\mathcal S}\{\tau_S^* U_-,D_S\}. \tag{X6}$$
+两者先在 $K_2^M(L(t))\otimes\mathscr O$ 中取，$t=x_3$。$\sum_S\tau_S^*U_-$ 同时是常数与非平凡 $\mu_6$ 角，故为零。把 $x_3$ 的全十二平移施于 $\mathscr K$，用 (X4) 得 $\sum_S\tau_S^*\mathscr K=p\sum_S\{\tau_S^*U_-,D_S\}$。$[p]$ 置换 $\mathcal S$，$x_3$ 杀这些平移。故整 Milnor 符号中严格有
+$$ C=pC_1. \tag{X7}$$
+由实际弦式给的 $C_1$ 在除 $p$ 以前已经确定。
+
+$\partial_{P_d}\mathscr K=p\lambda_d U_-(P_d)$；$\partial_T\mathscr K=-w_T F(T)$，其它处为零。逐 $T$ 的 Weil 互反给 $F(T)=p\sum_d\lambda_d\psi_{T,102}(P_d)/102$。$[p]T=-T$，$x_3(-T)=r_c$。于是将 $\partial C$ 除以 $p$ 的候选为
+$$ R_r=-\frac1{102}\sum_{T:\ x_3(T)=r}w_T\sum_d\lambda_d\psi_{T,102}(P_d),\qquad R_\infty=B_\lambda U_-. \tag{X8}$$
+$(X7)$ 还须排除 $p$ 挠留数才可断言这就是 $\partial C_1$。在 $r,\infty$ 上，$R_r,R_\infty$ 以及 $(X6)$ 的真实留数都有角 $\bar d$，而原真标记域处的 $\mu_p$ 有角 $d\bar d$，故消 $p$ 合法。其他点也须检查，不能因它们或许不被 $\Delta$ 单点固定而消 $p$。由 (X4)，$\mathrm{div}(\tau_S^*U_-)$ 在 $T-S$，$\mathrm{div}(D_S)$ 在 $P_d-S,P_d$，三者经 $x_3\circ[p]$ 只到 $r$ 或 $\infty$。无额外留数。因此 (X8) 完全成立；全乘积互反给 $\sum_r R_r+R_\infty=0$。
+
+Bass–Tate 的 $K_2^M(L(t))$ 留数列给
+$$ C_1(t)=\sum_r\{R_r,t-r\}+C_{1,0} . \tag{X9}$$
+$\infty$ 处必须保 (X8)，也可直接由 $\mathrm{ord}_\infty(t-r)=-1$ 检查。以 $1/t$ 为参数，(X9) 的有限部分定义所写常数。当地取模任意 $p^k$，$H^2(L_v,\mu_{p^k}^{\otimes2})$ 的 local Tate 对偶为 $H^0(L_v,\mathbf Z/p^k(-1))$，其残余惯性角是 $N(d)^{-1}$，故常数本身只容 $N(d)$，(X9) 的 $\bar d$ 强制 $C_{1,0}=0$。该论证没有假定第一层含 $\mu_{p^k}$；即使在同态之下只保留 norm-residue 模 $p^k$ 的像也已足够。从 (X1) 得坏时 $R_\infty=0\bmod p^3$。以同一个固定 48 点插值 $B(r_c)=\chi(c)^2$ 取 $\sum_r B(r)R_r$（有效系数是 $\mu_3\subset\mathscr O$ 的真 Teich），就是原第一层逆 Tate 所读对跖十七角色单位的负值，与已核原 $E_{17^5}$ 正参考仅差§144的 (K1) 规范的非零单位。原目标值的模 $p$ 非零来自同一单位外共轭的一阶 CW，已经在首层（规范形式展开有线性单位系数，$\Delta$ 投影保留它）。此模 $p$ 非零不从坏条件推出。相反，(X9) 是一个有真实非零余数的显式类，不能因坏时 $\infty$ 留数消失就删去其余四十八处。
+
+在 $t=x_3(Q_m)$，$Q_m$ 是原相容的 $p^m$ 生成点，$x_3$ 的逆像严格为 $S+[u]Q_m$；继续拉回 $[p]$ 得 $S'+[u]Q_{m+1}+E[p]$（若用 $\pi=-p$ 原塔，相应同时将 $u$ 换成 $-u$）。因此 (X6) 与 (X9) 把完整 48 极式与只在十二盘原后一野层上的实际弦/Hilbert 和相等。这里须按封闭点取 corestriction，在 $L_{m+1}$ 中先取 restriction 再除 $p^2$ 会丢失全部模 $p^2$ 信息。(X5) 是真实 relative norm 核条件，仍待将其三阶野差与原 BU 局部截断直接配对。如果先经插值 $B$ 映到三个值，会加入 $B$ 的其它逆支；本文 (X6)–(X9) 保留 $x_3$ 的全部真实单独标记。
+
+还可将十二弦合回一个规范二因子。令 $K=12^{-1}\sum_S\tau_{-S}^*D_S$。因 $x_3\circ[p]$ 对 $\mathcal S$ 平移不变，
+$$ C_1=(x_3)_*[p]_*\{U_-,K\},\quad 12pK=12F-\sum_S\tau_S^*F,\quad \mathrm{div}(K)=W-12^{-1}\sum_S\tau_S^*W. \tag{X10}$$
+$K$ 的物理 $\mu_6$ 角为 $+1$（(X3) 逐项或对 (X10) 的 $p$ 倍取角，再以当地 $\bar d$ 排除 $\mu_p$），其当地 $\sigma_d$ 角为 $\bar d$。故 $[p]_*K=0$，也有 $\sum_S\tau_S^*K=0$。两者若先由除子或 $p$(X10) 得到常数，再用几何非平凡角或外 $\Delta$ 去掉 $p$ 挠。没有变更 (X3) 的规范。
+
+第一层 $L_v$ 仅含 $\mu_p$ 时，常数 $H^2(L_v,\mu_{p^4}^{\otimes2})$ 仅阶 $p$，因此未除的 $C=pC_1$ 的所有 $L_v$ 点值自动为零；函数域的四十八个 $pR_r$ 仍可非零。除后 $C_1\bmod p$ 是 (X6) 指定的整类的约化。此外即使已除 $p$，$t=x_3(Q_m)$ 仍被 $\mu_6\subset\Delta$ 的真实 Galois 作用固定。每个 $r$ 在未分歧底上，也固定。于是单个 $\{R_r,t-r\}$ 的 $\mu_6$ 角为 $\bar v$，当地目标的角为 $N(v)=1$，故在这些指定同余盘中心各项已逐项为零。深点 $t=x_3(Q_m+D)$ 只有在 $D$ 打破该稳定子时才是新的标量测试；所需实际三阶相对野差和 (X10) 的第二单位仍在场。
+
+### 150.1. 保留四十八余数的明确深点非零检验
+
+仍在第一层当地域 $L_v$，取 $\pi=s_1$，$v_\pi(\pi)=1$，$e=v_\pi(p)=p^2-1$；允许驯标的未分歧扩域。记 $N=p^2+p-1=e+p$。固定 $B(r)=\chi(c)^2$ 的原插值余数，置 $R_*=\sum_r B(r)R_r$。按 (X8) 及§144的 (K1)，$R_*$ 在 $L_v^\times/(L_v^\times)^p$ 的单位第一分次外张量中非零。为核所用精度，先对原外系数取非平凡嵌入；其 $e_\tau$ 物理单位在原点的一阶 CW 为已证非零的 $-6\kappa^{-1}J_{\bar\chi}(Q_6)$ 乘固定单位。物理 $[a]Q_1$ 的第一层线性项为 $a\pi$，$\sum_a a^{-1}a=b\not\equiv0\pmod p$。单位 $p$ 次幂没有 $\pi^1$ 项；将外嵌入复原保持单位分次。这给所说的第一分次，强于只知道某个高阶点值非零。
+
+真局部 Hilbert 配对在 $\mathrm{gr}^1\times\mathrm{gr}^{N}$ 的左根为零。可直接核：$A=1+c\pi$，$c$ 为单位；$\alpha^p=A$、$\beta=\alpha-1$ 给由 Eisenstein 多项式生成的全分歧循环 $p$ 次扩张，其 $\beta$ 是统一元。任一非平凡 $\sigma$ 的 $\sigma\beta-\beta=(\zeta-1)\alpha$ 的扩张域整数赋值为 $p e/(p-1)=N+1$，故唯一 ramification break 为 $N$。局部 Artin 互反与上编号给相应特征在 $U^N$ 非零并杀 $U^{N+1}$。若 $A\in U^2$，同一 Hilbert 单位滤过给其与 $U^N$ 配对零（亦可用 $U_i,U_j$ 在 $i+j>pe/(p-1)$ 时正交，Fesenko–Vostokov, Local Fields and Their Extensions, Ch. I §5.7及Ch. VII §4，https://ivanfesenko.org/wp-content/uploads/2021/10/vol.pdf ）。这里也可不用显式互反公式而直接支付所需正交界：对 $v(A)\ge i,v(B)\ge j$，Steinberg 关系给
+$$\{1+A,1+B\}=-\left\{1+\frac{AB}{1+A},-A(1+B)\right\}.$$
+若 $i+j>pe/(p-1)$，右侧第一单位的 $\exp(\log(\cdot)/p)$ 收敛，故为实际 $p$ 次幂。取 $i=2,j=N$ 即得本文正交；下文深度误差均由同式处理。因此作为 $\mathbf F_p$ 向量空间的第一分次嵌入 $\mathrm{Hom}(\mathrm{gr}^N,\mu_p)$，张量外域仍单射。可取一个实际 $\xi\in\pi^N\mathcal O_{L_v}$，使
+$$ \{R_*,\exp(\xi)\}_p\ne0. \tag{X11}$$
+$\exp,\log$ 在此深度互逆。
+
+设 $\eta=1/t=1/x_3$。在原形式参数 $s$ 上 $\eta(s)=c_0s^6(1+O(s))$，$c_0$ 是单位，$[2\delta]$ 在微分上为单位。选 $48$ 个严格 Teich 标号 $a$，使其 $a^6$ 的剩余互异，故 $\eta_a=1/x_3([a]Q_1)$ 的赋值皆为 $6$，各差 $v_\pi(\eta_a-\eta_{a'})=6$。令
+$$ M_{ar}=\frac{r}{1-r\eta_a}=\frac1{r^{-1}-\eta_a}. $$
+固定四十八个 $r$ 非零且模 $p$ 互异（排固定有限素数）。此 Cauchy 矩阵的逆元每项的 $\pi$ 分母至多 $6\cdot47=282$：以 $J(X)=\prod_r(r^{-1}-X)$ 将 $\sum_r x_r/(r^{-1}-X)$ 化成 $J$ 分母上的次数 $\le47$ 多项式；$J(\eta_a)$ 为单位，在 $48$ 个 $\eta_a$ 作 Lagrange 插值只除 $\prod_{a'\ne a}(\eta_a-\eta_{a'})$；最后在 $r^{-1}$ 回收残数只除 $r^{-1}-r'^{-1}$ 的单位。对每个 $r$ 取实际向量
+$$ M^{\rm t}(\delta_{a,r})_{a}=-\xi\,e_r,\qquad v_\pi(\delta_{a,r})\ge N-282. \tag{X12}$$
+$(X1)$ 使 $R_\infty=0\bmod p$，所以 (X9) 的 $\eta$ 分母项消失。在这些深度，$1-M_{ar'}\delta_{a,r}$ 与 $\exp(-M_{ar'}\delta_{a,r})$ 的比为 $p$ 次幂：对数误差赋值至少 $2(N-282)>N+1$，而 $U^{N+2}\subset (L_v^\times)^p$ 由 $p$ 进指数。由 (X12) 逐 $r'$ 合并，并保 $B(r)$ 为外系数，得精确非零读数
+$$ \sum_{r,a}B(r)\Big(C_1\!\left(\frac1{\eta_a+\delta_{a,r}}\right)-C_1\!\left(\frac1{\eta_a}\right)\Big)
+ =\{R_*,\exp(\xi)\}_p\ne0. \tag{X13}$$
+这里在当地 $K_2/p$ 或同一归一的 Hilbert 符号中读取。每个基点项已由 $\mu_6$ 稳定子分别为零。(X13) 先独立变更各盘的真实深物理输入，后在外部合并 $B(r)$；未将外系数的非平凡嵌入当作可随意移到物理数域的乘法。
+
+每个新 $\eta$ 都来自 $[a]Q_1+D_{a,r}$ 的原小盘。事实上若 $s=s([a]Q_1)$，$\eta(s(1+h))/\eta(s)$ 的 $h$ 导数模 $\pi$ 为 $6$，Hensel 逆给 $v_\pi(\Delta s)\ge v_\pi(\delta_{a,r})-5$；形式群减法有单位线性系数，故 $v_\pi(D_{a,r})\ge N-287=e+p-287$。$p>300$ 时这严格大于 $e+1$，在 height-two LT 的 $v_\pi>1$ 对数等距域中有同域实际解 $[p]d_{a,r}=D_{a,r}$，$v_\pi(d_{a,r})\ge p-287>1$（在原 tower 若取 $[-p]$ 则同时纠正符号）。所有原后继分点正是 $S+[u]([a]Q_2+d_{a,r})+E[p]$。$d_{a,r}\in L_v$ 被相对 $\Gamma_1$ 固定，无额外野扩张。若同时假定坏 $p$，(X13) 说明在这些原十二盘加真实深偏移的完整 (X10) 中至少一个 Hilbert 和非零。要以此排除坏 $p$，仍必须由原 BU 的三阶野约束证明这个已明确的整组合为零。
+
+### 150.2. 原整 $\Delta$ 上的 Fourier 读者及固定第八矩
+
+仍用 $b=p^2-1$，$\pi=s_1$。原 $c$-Frobenius 的 $p$ 位可取标记的未分歧底 $\Phi=K_p$、残域 $k=\mathbf F_q$：$[-p]$ 在 $E[102]$ 上为一，$\theta^6=17$ 在 $\Phi$ 中有原运输所需根。$\mu_6$ 的物理不变性和严格 LT 参数给 $\eta(P(s))=h(s^6)$，$h\in\mathcal O_\Phi[[Y]]$，$h(0)=0$, $h'(0)$ 是单位。在全部真 $a\in\Delta$ 上设 $\eta_a=h((a\pi)^6)$，对 $0\le m\le47$ 置
+$$ D_m(r)=\frac1{b\pi^{6m}}\sum_{a\in\Delta}a^{-6m}\frac{r}{1-r\eta_a}.
+ \tag{X14}$$
+$D_m(r)$ 属未分歧底的整环。事实上令 $r/(1-rh(Y))=\sum_{n\ge0}d_n(r)Y^n$；各系数整，$d_n(r)$ 为最高次数 $n+1$、首系数 $h'(0)^n$、且无常数项的 $r$ 多项式。精确 Teich 正交在 (X14) 只留 $n\equiv m\bmod(b/6)$，故 $D_m(r)=d_m(r)+\sum_{i\ge1}d_{m+i b/6}(r)\pi^{ib}$；$\pi^b=p$（若固定相容尺度给单位倍数，整性及以下模 $\pi$ 不变）。$D_m(r)\bmod\pi=d_m(r)\bmod\pi$。因此四十八行在四十八个 $r$ 上可逆，又能以全 $\Delta$ 的纯 $a^{-6m}$ 代替 (X12) 所挑的四十八点。需要 (X13) 的逐个 $r$ 孤立时，用这张整可逆矩阵的逆，再令各单角扰动为 $-\xi\,c_m (a\pi)^{-6m}/b$；由 (X9) 的深度线性，它们可以分别求值后合并，最大损仍为 $282$。
+
+现不用四十八列的全部。为避免混淆内外作用，设 $m_\sigma:k\otimes_{\mathbf F_p}(\mathscr O/p)\to k$ 为 $z\otimes c\mapsto z\bar c$ 的**分次读者**。$r$ 在以下固定代数矩中是物理点的坐标。$m_\sigma(\mathrm{gr}^1R_r)$ 可从原 $T=U_c-uQ_6$, $w_T=-\bar u\bar\chi(c)$ 逐项读出。其固定 $r$ 组的 $\sum w_T=0$，因此各 $\psi_{T,102}$ 在 $O$ 的公极消失；有限对数微分为 $-102X_T$，来自 $D\log\psi_{T,102}=102(X(P-T)-X(P))$。外共轭使 $w_T$ 变 $-u\chi(c)$、$\lambda_a$ 变 $a^{-1}$，物理点与坐标不动，$\sum_a a^{-1}a=b$。设 $\Omega_s=(\omega/ds)(0)$（原 $s$ 与物理不变微分尺度），则
+$$ m_\sigma(\mathrm{gr}^1 R_r)=
+   -b\,\operatorname{red}(\Omega_s)\sum_{c:\ r_c=r}\chi(c)g(U_c)
+   \quad\text{于 }k.
+ \tag{X15}$$
+此式中 $\operatorname{red}(\Omega_s)$ 仅记 $\Omega_s$ 的剩余，非外共轭，固定非零尺度。$X$ 是原规范的完成 zeta，$g(P)=\sum_{u\in\mu_6}u X(P-uQ_6)$；$\sum u=0$ 使这是真亚纯椭圆函数，按 $[v]$ 换标见 $\mu_6$ 不变。在 $P=O$ 有 $g(O)=-6X(Q_6)$。$Q_6=S-R$，$S=(-\omega,0)$、$R=(0,1)$，各自由 $-1$ 或 $\omega$ 固定得 $X(S)=X(R)=0$；完成 zeta 的真实加法给 $X(Q_6)=1/x(S)=-\omega^2$。$g$ 在 $uQ_6$ 仅有单极，在 $Q_6$ 留数系数为 $1$，$D(x^3)(Q_6)=72\omega^2$。故整个函数是
+$$ g(P)=6\omega^2+\frac{72\omega^2}{x(P)^3-8}
+       =6\omega^2\frac{x(P)^3+4}{x(P)^3-8}. $$
+特别固定代数数
+$$ M_8=\sum_{c\in\mathbf F_{289}^\times}\chi(c)\,x([2\delta]U_c)^{24}g(U_c)\ne0. \tag{X16}$$
+可在固定素处 $17$ 手证：选满足原 $\chi(c)=c^{48}$ 的剩余嵌入，严格 LT 第一层参数 $s(U_c)=[c]\varpi$，$\varpi=s(P_{17})$。原 $E_1$ 在 $17$ 好约化，$x$ 在 $O$ 的二阶极首系数为单位，$[2\delta]$ 的微分为 $17$ 单位。故 $x([2\delta]U_c)^{24}$ 为 $s(U_c)^{-48}$ 乘一个与 $c$ 无关的固定首单位。$g(O)=6\omega^2$ 亦为 $17$ 单位。用 $\varpi^{48}$ 清最低阶后每项的剩余都等于同一非零数，$288\not\equiv0\pmod{17}$。如此证明的是真 $M_8$，不对 $p$ 做计算。其在所用 $c$ 射线处除固定有限集外均为单位。
+
+说明如何在 (X14) 中用**物理**的 $r^8$，不擅将 ${\chi^2}$ 或未分歧数移到张量的另一边。记 $B_\mathrm H(x,y)$ 为 gr$^1$ 与 gr$^N$ 的真实模 $p$ Hilbert（给 $\mu_p$ 取同一基）。对 $a\in k^\times$，真实 Teich 在两分次的作用为 $a,a^N=a^p$，在目标上为 $a^{p+1}\in\mathbf F_p^\times$。于是
+$$ B_\mathrm H(a x,y)=a^{p+1}B_\mathrm H(x,a^{-p}y)=B_\mathrm H(x,ay).
+$$
+这证明 **两物理分次** 上 $k$ 的标量自伴，仍让外系数保持在外。由 (X15)–(X16)，物理分次向量 $\sum_r r^8\cdot_{\rm phys}\mathrm{gr}^1R_r$ 经 $m_\sigma$ 为非零；结合 (X11) 的非退化性，可取实际 $v_\pi(\xi)=N$，使 $\sum_r\{R_r,\exp(r^8\xi)\}_p\ne0$。这里每个 $R_r$ 均为主单位 Kummer 张量（赋值及 Teich 常数的相应外 $\Delta$ 部分为零）。规范角 $\bar d$ 及 $N(d)$ 都在此前处理完毕。
+
+以 $m=0,\ldots,7$ 的八个 $d_m(r)$ 作三角消元，取 $c_m\in\mathcal O_\Phi$ 使 $\sum c_m D_m(r)\equiv r^8\bmod\pi$，这是对所有四十八个实际 $r$ 同时成立的多项式模等式，$c_7$ 是单位。取
+$$ \delta_{a,m}=-\xi c_m (a\pi)^{-6m}/b . $$
+应用 (X9) 的同一深线性化及坏时 $R_\infty=0\bmod p$ 后，得
+$$ \sum_{m=0}^7\sum_{a\in\Delta}
+  \left[C_1\!\left(\frac1{\eta_a+\delta_{a,m}}\right)-
+        C_1\!\left(\frac1{\eta_a}\right)\right]
+  =\sum_r\{R_r,\exp(r^8\xi)\}_p\ne0. \tag{X17}$$
+$(X14)$ 的模 $\pi$ 误差把第二物理单位送入 $U^{N+1}$，与每个 $R_r\in U^1$ 正交。实际 $v_\pi\delta_{a,m}\ge e+p-6m$，$[p]d_{a,m}=D_{a,m}$ 在 $L_1$ 中有真深解，$v_\pi s(d_{a,m})\ge p-6m-5\ge p-47$，$m=7$ 取等号。(X17) 的目标是由 $M_8$ 独立支付的物理第八矩；(X13) 的外 $\chi^2$ 目标和此式分别保留。它们都给实际第二野层的非零几何 Hilbert 测试，仍需从原三阶野条件推出冲突才可得到主无穷素数结论。
