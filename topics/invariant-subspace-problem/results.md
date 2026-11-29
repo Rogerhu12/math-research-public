@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **纯证明／λ=−μ全真四点恢复与二次列h0整面排空** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-lambda-minus-mu-full-original-mean-and-node-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-lambda-minus-mu-full-original-mean-and-node-recovery.md)：原γ4/x2v基、Nw付kη=−w/ED付h=μ/k−1/2，全D/P/N短式、三mean和D节点、同m五原系数精确；h0面Ex线性后4Le=(k−2+6ρ)(3k−4+4ρ)，两面原L0/LD分别普通常数96100、−675，乘积原Le合并保nil，只该分量hunit，0数学执行。
+
 - **实际数学2／修正κ0完整14原来源已返、唯一结式恒零** — [2026-11-29-nzero-kappa-zero-corrective-second-all-originals-and-zero-resultant-8542.md](notes/2026-11-29-nzero-kappa-zero-corrective-second-all-originals-and-zero-resultant-8542.md)：run46311154501/job141497600695，0.966849332秒/0/RSS47908；0.1813171真四点N/P和正确Ψ桥、0.91433929真N逆/全部14实际分子分母完成；固定Ψ/Euler t度3/8的11阶Sylvester经440次Bareiss准确整除在0.918628769判零。无adj/非零r投影或新排空，旧首次失败保，下一转真正新增14原生成。
 
 - **纯证明／U0邻值和单位与完整ηρ八原标量模型** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-equal-internal-edges-neighbor-sum-units-and-full-two-parameter-eight-source-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-equal-internal-edges-neighbor-sum-units-and-full-two-parameter-eight-source-model.md)：δ=4h²G+[2−4h²(η−w)]E回真C和/H差付两Usum，再付N奇斜率；真trace消v/Π后完整q=t²−ρt+Π两根，四同m节点S_i经E/O普通商及旧t−s逆给四低次纯源，再保P/(2N)三原矩及完整Nw；全部分母回真实四Ni产品，反向完整尺度仅所选子系统，0数学执行。
