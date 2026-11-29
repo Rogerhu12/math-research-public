@@ -163,7 +163,11 @@ def main():
         low=max(low_L,item["scale"]*(ends[0]-item["begin"]))
         high=min(high_L,item["scale"]*(ends[1]-item["begin"]))
         if low>high:continue
-        lengths=np.unique(np.clip(np.r_[low+1e-13,native_lengths,high-1e-13],low,high))
+        # Distinct grid choices can clip onto an endpoint to roundoff.
+        # Retain one actual physical start per native length, including both
+        # genuine ends even if the quotient puts a computed endpoint one ulp out.
+        options=np.sort(np.clip(np.r_[low+1e-13,native_lengths,high-1e-13],low,high))
+        lengths=[v for i,v in enumerate(options) if i==0 or v-options[i-1]>1e-9]
         for L in lengths:
             row=observe_family(family,item,ends,float(L),*grids(False))
             if row is not None:coarse.append(row)
@@ -173,7 +177,8 @@ def main():
     low=sorted((r for r in coarse if r["scale"]<=box["lambda"][0]+1e-10),key=order)
     fine_inputs=[]
     for r in low[:1]+best:
-        if any(q["physical"]==r["physical"] and q["source_cut"]==r["source_cut"]
+        if any(np.max(np.abs(np.subtract(q["physical"],r["physical"])))<=1e-9
+               and abs(q["source_cut"]-r["source_cut"])<=1e-9
                and q["phase"]==r["phase"] for q in fine_inputs):continue
         fine_inputs.append(r)
         if len(fine_inputs)>=a.fine_candidates:break
