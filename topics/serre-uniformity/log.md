@@ -259,3 +259,12 @@
 - 只排随p有共同界的关系，不把系数下界充作两迹独立或原c0已排。四入口/逐字前态更新，全程纸面。global一次只读fetch_blob触发primary rate limit后停止API，改读已在共享本地对象内的相同全文，不换凭据；后续候选只作本地git对象。
 - R1374已真推de81725b5993eab55b07479207f7987f563148f2，父3e919b858ef80954f75f2d896592723c7097d7d2，12:32:34Z真实pull、两README空diff、首次push成、all4clean。R1378固定四序列n=p整c0支的新高度证明已全文root/global核验，完成本结论推送后立即登记；一般分支和主目标仍OPEN。
 - 本push规则：本地真实pull至 8f4509453c78499587c659d2cb8b0463f73db657（2026-11-29T12:40:47Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1378 四固定同指标c0整支排除
+
+- root全文独核997cfff682a39f0c20d13a425a7aeedc9017ff04，global全文cross PASS。仅作用d19/43/67/163、p5mod6且在−d惰、指标n=p的原B_p=Z^p>1支。亲读R1366全篇，TU.5同一反标记给两个H中真p次根，非挠Q与三次极除子给准确h(U)=3pĥ(Q)+O(1/p)，不需任何第二标量。
+- 三个齐次cusp线性因子在每个非p位先规范min赋值0，再由p B^(p−1)unit锁各赋值p倍，包含2/3/d且保正负。h(Z)=h(1/Z)与绝对高度固定度权给logNw≤[H:Q]C，支持固定。p位严格用三个δ_i各自unit；S坏位由原2/3/d完整局部式及TU.4，S好位用固定约化阶而不从总范数推各项。所有有限位单位后才把两切线高度完全交给arch。
+- root/global亲读David SMF62(1995)印刷9–10页Th2.1及全部(1)–(4)，包含周期是O极点的许可；固定除点可使辅助E/V_i固定，系数p,a,b的log高度O(logp)，形式因Q非挠不为零。root另亲读Everest–Shparlinski原Cambridge PDF §2 Lem2.1 proof、(7)印p118；只消费固定E、P及平移点的polylog上界。三个固定邻域O/±T与紧补集给λ、1−λ各自正负log模界，不把单个x上界充作全部双向控制。
+- 三次真实Fermat因式的商各≤pM^(p−1)，两函数p次模下界给三线因子≥exp(−2L_p)/p，故两全局单位的height为polylog。逆线性变换的分母2/(U+V)非零，准确迫h(U)=o(p)，与线性正主项矛盾。此处真正关闭同指标整个c0支，包括旧h(z)0/L非零余支中的c0；旧JKP排支引用不恢复，一般c≠0与变化指标仍OPEN。
+- R1377已真推7eb67ad36ec2b065d20fab74c54379144c0f151d，父8f4509453c78499587c659d2cb8b0463f73db657，12:40:47Z真实pull、两README空diff、首次push成，all4clean。H/open逐字前态归档，压缩旧摘要保原文及精度。代理候选已用本地hash-object写入同SHA，无API重试或数学程序。继续R1379真实变量指标及O1/O4未付门。
+- 本push规则：本地真实pull至 3529a1f33d61588cff6d70cd57778a33deb452f8（2026-11-29T12:44:32Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
