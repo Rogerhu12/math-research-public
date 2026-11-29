@@ -1,13 +1,13 @@
 # 交接：可见振幅的精确闭等距族
 
-维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 13:59:37 UTC。
+维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 14:02:05 UTC。
 **总任务未完成，继续推进，不等用户回复。**
 
 ## 规则、接手与环境
 
-终端恢复后已用partial clone、必要小文本sparse检出，公开pull/规则已读 1e6ecd64ee6606be091ba77586a2a03ed09c49f9；根/topic blob分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库pull/根已读 de27b072832be7036754dc1ef1bcda6e1bab6554，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
+终端恢复后已用partial clone、必要小文本sparse检出，公开pull/规则已读 86e78ba543c7fafc7c0ab490a7b6bcc9b3eebcde；根/topic blob分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库pull/根已读 f94aba6b1867ca441fadc16735b0ee73cfd4a2f9，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
 每次pull（至少每小时）核两库根及topic规则、只读差异。子代理全部显式gpt-6.2-astra/ultra。新结论有完整证明才进results，逐条推送，禁止force；非快进立即rebase再推。终端不可用时按根#8只传<100KB完整小文本，以新父树非强制快进直至成功。
-此前私库索引/稀疏操作137且系统executor不可用，已以GitHub小文本持续推进。11:22 UTC系统恢复后重新partial clone，仅检出必要小文本，恢复终端git；共享磁盘紧张，不下载可再生大载体。详见[接手与TC三段续算](notes/2026-11-29-takeover-and-TCF-three-gaps.md)。不公布令牌，不上传可再算大数据。topic≤200000000B、H<10KB/open<30KB/Markdown<100KB；原不可重跑目标及全部旧false/unknown保持。
+环境历史与此前完整账见[接手记录](notes/2026-11-29-takeover-and-TCF-three-gaps.md)及下列不可变旧H；当前executor不可用，依根#8只传完整小文本，所有可重算科学输出仅日志/SHA。topic≤200000000B、H<10KB/open<30KB/Markdown<100KB；原全部false/unknown不撤。
 
 ## 同一对象和全部旧账
 
@@ -42,10 +42,12 @@ GitHub小文本API12:19 UTC额度耗尽后已停轮询，13:19 UTC额度恢复�
 
 - **R150-ROBIN64已证明**：[完整证明](results/R150-finite-actual-nonfar-low-Robin-exchange-and-fourth-scalar.md)；已付high65/mean/far块实消后，真实64外Robin端算子距p*I<2.525e−6、逆<7.00013；物理频率4剩余scalar>.14285461，非far低体→这64行<.006179且真端flux有符号界。保真实trace等式，任意lifting须付径向导数/体残差；正radial及负waist全逆未授。
 
-- **R150-NP-YAML-FIX**：NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0科学目标；只改folded YAML scalar，science70f8569…、owner897d7d…与原输入不变，再执行未启动的739窗新目标。
+- NPENVELOPE旧46266355017/1为YAML解析0jobs，修复后46268130789/1全739窗已成；旧失败保原历史，不再重算。
 
 - **R150-WAISTCOER已证明**：[完整证明](results/R150-nonlinear-genuine-waist-mean-and-all-frequency-odd-trace-coercivity.md)。真quarter frame/position下，λ=−a/Πv，.970Q(u)≤λ−1≤1.059Q(u)，Q=(1/4)Σa_j²/(16j²−1)，保全部高频；Πv=−a当且仅当真腰u≡0。该mean在平腰的一阶导数为零，不能冒充可逆线性奇行；尚须与原phase/外端/fixedmetric联合实选。
 
-- **R150-ASQ28-FIX**：46262554804/1原0/3；GRID遗漏BLIS_NUM_THREADS=1，已补。owner同时保存两child终态/日志SHA、末次poll后先接完整新高源再检查另一child，避免隐藏已成新目标；旧GLW终态未知不得推称。原数学/参数/322+112输入不变；新source f44a8b23a8ba922e69c3b52244803937578886eae3584b58d46aae68d11e1d3f，manifest 7b705ad4bdf90e8f177f33418ad7226ce830651dbc91ab86b012648eb2eedfc7，实际待收。
+- ASQ28-FIX0530c5e3已推，46269908633/1接原0/3；补BLIS线程并保存两child/最后poll完整高源。原GLW末态未知，不称成功；同输入/数学不变，source f44a8b23a8ba922e69c3b52244803937578886eae3584b58d46aae68d11e1d3f，完整manifest与旧job/SHA见修复note。
 
 - **R150-POSALL已证明**：[完整证明](results/R150-finite-actual-complete-positive-physical-inverse-with-mean-and-selected-height.md)。同原Q0+δZ全正侧所有j≥1、独立mean、96 even root/无限stable、全真实Robin和selected非mean far-height组成真双射；余low128/low8径向未知全部实消。全4650原Gram上连续mean有理σ>.0000271267，物理无权L²→L²<1.43e11（全部权重损失已付），单位height真volume<.046，完整返回<1/2。phase/单world/负腰/全negative Schur仍未授；同SHA mask只还原、首次独立有理审核入口，原矩阵不重算。
+
+- **R150-NPFINITE已证明**：[完整证明](results/R150-nonlinear-unique-finite-supported-parameter-for-the-genuine-averaged-phase.md)。以NP739实际pair<.191835/角导<.811823，在真实固定外核负解上，对|κ|≤9e−6完整Cauchy支有O′>.0295、secant>.0365；唯一真平均相位根|κ(t)|<5.32e−6，原t支上光滑。全raw变动<.237|κ|、同冻结trial误差<.045|κ|；腰odd仍自由，κ随t变，不是最终固定metric族。

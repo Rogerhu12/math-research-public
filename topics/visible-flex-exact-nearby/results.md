@@ -97,3 +97,5 @@
 - [R150-WAISTCOER：真实腰均值与全频率奇迹的有符号二次等价](results/R150-nonlinear-genuine-waist-mean-and-all-frequency-odd-trace-coercivity.md) — 在真实quarter frame/position与原反射下，.970Q(u)≤−a/Πv−1≤1.059Q(u)，含全部高频；精确Πv=−a当且仅当腰u=0，一阶为零、Hessian正定。真实联合phase/outer/fixedmetric选择仍待。
 
 - [R150-POSALL：所有角频率、独立mean、真实Robin和选定高度的全正侧逆](results/R150-finite-actual-complete-positive-physical-inverse-with-mean-and-selected-height.md) — 全4650实际Gram的连续mean有理下界σ>.0000271267，原positive low128/low8全部实消；保96 root-even和无限stable。无权原L²体逆<1.43e11；单位height真volume<.046、全返回<1/2。负核/phase/单world及最终非线性闭族仍待。
+
+- [R150-NPFINITE：真实有限支持参数的唯一平均相位根](results/R150-nonlinear-unique-finite-supported-parameter-for-the-genuine-averaged-phase.md) — 原739全窗已实收，真|κ|≤9e−6支上O′>.0295、secant>.0365、唯一|κ(t)|<5.32e−6，光滑依赖原waist参数；全raw差<.237|κ|。尚未同时平腰、fullrotation、外端与共同固定metric。
