@@ -246,3 +246,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R1076§25：原不平移Landau迹的非零与外分母下界
 
 固定磁热核给原T=0三源组合的全迹，在密度一层/角非零且复有界；原I零同时迫两普通位深整除，所需外分母至少p^(2r+1)，未忽略此成本。 [同编号全文](results/R1076-original-negative-two-global-traces-and-denominators.md)。
+
+### R1076§26：每个固定外素的有限例外与全分母边界
+
+实际通用向量扩张Frob给每一固定外素只有限例外，并保明确的新split分母例；此逐素有限性不能替代随层全部外素的统一界，也未付到原E17的非零比较。 [同编号全文](results/R1076-original-negative-two-global-traces-and-denominators.md)。
