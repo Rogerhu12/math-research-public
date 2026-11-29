@@ -39,5 +39,5 @@ root于2026-11-29 07:27:00 UTC实际git pull --rebase至`33778126b67ba6b849084bb
 <!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull 2c6ef735efc6cb8ecfa18ae1678e2651cba38c37
 <!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull 0b0419df0a9d286957d179aa96e98951c336cd96
 <!--run100-screened-physical-two-rim-tori-->100 [实测](notes/run100-screened-physical-two-rim-tori-46234388745-1.json) 双README真pull a05bc4507d1d93a75e0210c38c16d5427bc8fc2a
-<!--run102-physical-cartesian-response-tori-->102 [实测](notes/run102-physical-cartesian-response-tori-46237795502-1.json) 双README真pull f7c4ef1af48faefd9b3893e47cb8894edb7f7d81
 <!--run105-finite-polynomial-core-torus-->105 [实测](notes/run105-finite-polynomial-core-torus-46235375156-1.json) 双README真pull 87a98a9e41307c1bb9c97ca8631e03e89619e522
+<!--run102-physical-cartesian-response-tori-->102 [实测](notes/run102-physical-cartesian-response-tori-46237795502-1.json) 双README真pull b1ac2bd7ee6c469be4fa1aeb1cb0a1746c53580f
