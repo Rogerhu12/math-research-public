@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **已证明／真实NV头零面上的Lcal整面排空** — [R150-appendix-unit211-h-zero-a-zero-true-NV-head-zero-L-unit-and-four-dimensional-ordinary-certificate.md](results/R150-appendix-unit211-h-zero-a-zero-true-NV-head-zero-L-unit-and-four-dimensional-ordinary-certificate.md)：原NV同点普通桥把Lcal0送到显式Fj/Gj；固定四维QQ矩阵与adjugate给普通常数身份，mod3手算仅认证常数det≠0。Hcal0付Lcal单位，保全四次根/厚度及八余原值，零执行。
+
 - **已证明／v非零真NV头降头面整体排空** — [R150-appendix-unit211-h-zero-a-zero-v-nonzero-true-NV-head-zero-K-unit-and-complete-quartic-model.md](results/R150-appendix-unit211-h-zero-a-zero-v-nonzero-true-NV-head-zero-K-unit-and-complete-quartic-model.md)：完整未取矩NV原标签、真实F一次系数旧unit；Hcal=K=0 由原三矩/恢复返回普通常数101305，故仅Hcal0付Kunit，得到同点首一u四次、J≤3及全部八余值。全部头/厚度及物理余条件保，零执行。
 
 - **已证明／a=h=0 整 v0 原商排空** — [R150-appendix-unit211-h-zero-a-zero-entire-v-zero-complete-eight-value-sixteen-original-unit-exclusion.md](results/R150-appendix-unit211-h-zero-a-zero-entire-v-zero-complete-eight-value-sixteen-original-unit-exclusion.md)：唯一实际 run46283407140/job141410488223 的八值先全齐、61条普通Euclid边与十二→十六原来源完整返回；实际分母及全部共同取消后目标 λ(k−2λ)T12 全付，保厚度并撤原Δ规范，v成为同一原图单位。先前解析失败独立保留，普通ISP未完成。
