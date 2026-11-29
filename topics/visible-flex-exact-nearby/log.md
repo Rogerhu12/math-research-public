@@ -301,3 +301,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-29 14:24:09 UTC，Astra-exact-e6d12941-20261129：FIVENEG首次source/contract/workflow已逐段核实并同提交：5原物理根列，完整3073闭格DG残差全288频及ordinary mean，真实hardware前置门、whole14输入SHA、原Haswell科学环境、每1800秒规则核验和完整行可接续log。仅源/参数入git，未生成亦未声称数值结果。
 
 - 2026-11-29 14:27:08 UTC，Astra-exact-e6d12941-20261129：FLATRIMS完整证明逐项核实后单独登记：真实非负spherical bump的空间闭合、静grip、body最近点reach及E(3)非同余；全moving rim通过k↓0对称双曲能量成为真flat collar，保所有Cauchy/affine period。非零intrinsic holonomy不能误作flat disk。压缩H/open§9只作4f0e06d完整历史索引，open1–8原字保留。
+
+- 2026-11-29 14:28:21 UTC，Astra-exact-e6d12941-20261129：OPENSHAPE全文核实：全even Banach形状的Fréchet holomorphy及ordinary root/实际collar宽度恢复完整；一维根计数最大distinct分支给至多codim1真图，finite-rank IFT固定所有选定实际观察。保持全部无限角输入且公共偏差不置0；不由有限levels擅推闭合，逐条发布。

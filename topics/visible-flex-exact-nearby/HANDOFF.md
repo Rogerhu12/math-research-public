@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 14:27:08 UTC。
+维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 14:28:21 UTC。
 **总任务未完成；持续做真正闭合，不等用户回复。**
 
 ## 规则、队列及全部历史
 
-公开main/两规则已读049de1a44655414e6a4525eb7325bd21cc8c3442，根blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、topic blob7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库main/根已读9acf614dee2a635fe4e2bcf9e832899b63d6769e，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异；QUEUE认领a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36仍进行中。
+公开main/两规则已读b2065b7f8c45ade52820c9a32271ee64aba0fe56，根blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、topic blob7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库main/根已读e1603df03a3e2d512bf6c956691de5dcf3e2cfe4，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异；QUEUE认领a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36仍进行中。
 每次pull且至少每小时核两根/topic，有变只读diff即遵守。当前executor unavailable，根#8准完整<100KB源文本API；恢复即终端partial clone/pull。所有子代理显式gpt-6.2-astra/ultra。逐条结论推main；NFF立刻新父重放，禁止force。只保存源/参数/run/SHA，不入可再生科学输出。topic≤200000000B，H<10000B、open<30000B、MD<100000B。
 [本次压缩前完整H](https://github.com/Rogerhu12/math-research-public/blob/4f0e06dd777e62e3e0f6b8945562553cd0aa4c48/topics/visible-flex-exact-nearby/HANDOFF.md)、[完整open](https://github.com/Rogerhu12/math-research-public/blob/4f0e06dd777e62e3e0f6b8945562553cd0aa4c48/topics/visible-flex-exact-nearby/open.md)及其中递归历史逐项保留所有球/域/单位/mean/ports/SHA、失败/unknown及未付门；首接手note保缓存/磁盘经过。压缩只作索引，旧成功不重算，旧false不改，宽界不是算子奇异。open第1–8节原字保留；完整新证明在results.md。
 
@@ -38,3 +38,5 @@ FIVENEG首发4f0e06d，run46272639401/1：原根u1/v1/u2/v2/mean五新列，全3
 主任务：真正全root DtN与负平腰/phase全图准确匹配，或显式可见带真正封帽。保原CℱB、PH⁻¹PKQ/PU/Pg/Pf次序及所有ordinary/ν/height/phase/normalizer/第四Robin/腰。qν−Z≤.005、H1/fullmean/residual0、全C0/γA0/H8193、完整tame/可求和迭代与单world未同时成；同一真实解全B/C/Cmean、height/span/holonomy/位置period、腰反射和双regular caps完成后才一次冻结设计metric并验全族geometry。NRHF/E193/CHR/PH2/PH2W/MGC2/KNJ/MIXQ/CS2/CPA2、MCAP/MSRC/PFIELD全旧强源/mean/非局部/metric/cap D²及receiver保留。不得把无限多有限观察相同的公共偏差当0，不以局部annulus/阶段结论收尾。
 
 - **FLATRIMS已证明**：新显式disk形spherical bump body共同metric、D≤2√2+2e−9、Hdiam≥1、held>.1795、全body reach≥.10；两完整moving rims已光滑续到真正同metric flat collars且空间period闭合。intrinsic holonomy非零，不能平盘封；新领圈reach及两真caps仍须付。
+
+- **OPENSHAPE已证明**：同一次κ̄在完整even解析腰空间有至多余维1开图，准确平腰/全rotation/全collar；任意有限真实root/body/means/world及同true正线性D有限观察可再同时固定，仍无限维且腰无标记非同余。公共输出偏差未指定，未授零matching或正非线性图。

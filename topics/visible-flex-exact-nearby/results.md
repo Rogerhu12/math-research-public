@@ -119,3 +119,5 @@
 - [FIVENEG首次计算的完整固定输入与范围](notes/2026-11-29-R150-finite-five-physical-negative-root-columns.md) — 3073完整负格、全193×5有符号腰输出与无限误差，保独立mean；无实际结果前不授数值结论。
 
 - [R150-FLATRIMS：两整条移动边界到真实平坦领圈](results/R150-supplement-whole-moving-rims-to-actual-flat-collars.md) — 显式body有D≤2√2+2e−9、held>.1795、reach≥.10；完整空间period及同metric平坦领圈已成，终端两口与新reach仍待。
+
+- [R150-OPENSHAPE：全解析腰开图及共同有限物理端口](results/R150-nonlinear-open-analytic-waist-shape-chart-and-common-finite-physical-ports.md) — 同一固定metric的真平腰/fullrotation全collar族；任意有限真实mean/world/正linear响应可同时固定，公共偏差未知，整体外端尚未匹配。

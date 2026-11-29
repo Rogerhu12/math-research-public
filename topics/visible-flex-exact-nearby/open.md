@@ -167,3 +167,5 @@ TC已全7724；TC96BLOCK只排除两旧各向同性预算，不称true奇异。A
 主联合仍保原CℱB/PH⁻¹次序、negative/ν/height/phase/normalizer/第四Robin/腰、qν−Z≤.005、H1/fullmean/residual0、γA0/H8193、tame/可求和迭代；全部B/C/Cmean/period/holonomy/单world/两regular caps和最终共同metric及闭嵌入全geometry必须同解完成。有限输出相同的公共偏差尚未知，不能置零。
 
 FLATRIMS：两完整moving rims已到真flat collars、空间period闭合；intrinsic holonomy非零，仍两口待填，新领圈reach未付。
+
+OPENSHAPE：同κ̄下全解析腰至多余维1，有限真实端口可同时固定且保∞自由；共同偏差是输出，绝不能置零。
