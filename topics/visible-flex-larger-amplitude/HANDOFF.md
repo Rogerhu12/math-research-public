@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29 00:01:56 UTC启动本次终端同步；最后真实pull/rebase至`235917840a5789670b50a8889f68d54dd6637c40`，双README未变，终端git推送。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec；至少每小时真pull，变动仅读diff即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-29 00:07:12 UTC启动本次终端同步；最后真实pull/rebase至`61017baafc650400e41963214566bfe685ae57db`，双README未变，终端git推送。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec；至少每小时真pull，变动仅读diff即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -26,7 +26,7 @@ root于2026-11-29 00:01:56 UTC启动本次终端同步；最后真实pull/rebase
 
 [47真实取消](notes/2026-11-28-run47-cancellation-and-two-restoration-points.md)：原140角色/32stage未完成；本run独立几何全读接受1f0c5699的1/16步，g=.49660239、Gram=.40627342，下一25eefb17的几何判定/科学exit未返。绝不借旧33同hash。
 
-50/51均自然exit0且各18stage+三69相7网全返。50末Gram.659–.694失败，[完整源参/run/22原件身份](notes/2026-11-28-run50-complete-terminal-identities.json)保全并依§15退可重算raw；51三末Gram.163/.178/3.233，最后一族667额外接触候选，均失败。52/53/54/56、R780及上述活动任务保持各自原预算。
+50/51均自然exit0且各18stage+三69相7网全返。50末Gram.659–.694失败，[完整源参/run/22原件身份](notes/2026-11-28-run50-complete-terminal-identities.json)保全并依§15退可重算raw；[51整身份](notes/2026-11-29-run51-complete-terminal-identities.json)三末Gram.163/.178/3.233，末族667接触候选，均失败；22可重算raw已退。52/53/54/56、R780及上述活动任务保持各自原预算。
 
 R777全30/21输入及R774/49/40/46/48/R769/R771终态保全；33–35取消、41/42失败不冒成功。R788准确小幅/R789材料圆纬线受限刚性不扩成一般三维反证。RET100H–S完整恢复链、活输入/恢复父/唯一状态保持，细目见续索引。43–51及R787/55退役规则行在固定0d83/1f76完整H和各原actual notes可追。根§12不设重复独立机械准入；真正全g/全相/全厚达标前继续。
 

@@ -206,3 +206,7 @@
 ## R804：预载双帽/完整中央及特定宏观x帽的两条严格障碍
 
 [完整38540B证明](R804-two-preloaded-regression-caps-common-SE3-and-the-entire-rectifying-middle.md)保新g的小幅双整帽、共同SE(3)、完整rectifying中央和真实Cauchy germs；真正mixed-type卷肩仍欠。宏观x柱帽闭guide有握>1.02/held>1.06及非零商距，但跨帽弦>1.07而材料路<.997排1e−6完成，独立C²母线传播又排整个指定平板柱帽类。旧输入从未运行，65已换R808新g。三原源全字保留；5701B源的r804_two_preloaded_regression_caps_and_four_end_poses.py为描述性恢复命名，不冒失记原名，完整身份不变。
+
+## Run51原三族自然终态与整输出身份
+
+[完整结论](../notes/2026-11-28-run51-circular-metric-free-rims-and-complete-three-family-launch.md)：原18stage+三69相7整网全返，原child0；末Gram .162967/.177640/3.233069，K27.628/30.164/4767448.9，第三族667接触候选，均未达标。原全输入/请求/环境/run/点和22件三身份保[紧凑记录](../notes/2026-11-29-run51-complete-terminal-identities.json)，§15退724516原输出字节，所有活源和唯一状态不退。

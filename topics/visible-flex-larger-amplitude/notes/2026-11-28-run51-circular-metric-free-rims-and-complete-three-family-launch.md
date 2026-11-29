@@ -43,3 +43,17 @@ Python3.12.14/NumPy2.3.5/SciPy1.17.0，公共4CPU/16GB、原workflow360min、科
 [公共46178008636/1](https://github.com/Rogerhu12/math-research-public/actions/runs/46178008636)，job141080992753，真实触发/冻结源`a1ada65fca2f77740f7021e4337c6a2840f211e7`；科学PID2857于2026-11-28T18:50:50Z启动。ROOT取[固定017762完整运行索引](https://github.com/Rogerhu12/math-research-public/blob/017762358be60c8aa86f41e53c732e4e3c3484f3/topics/visible-flex-larger-amplitude/notes/run51-circular-free-ring-46178008636-1.json)，19693B/SHA256`489b1e7bef87f0e236e78992d9174d19a1e27ccb1bb73d4261bdb6247e6ead81`/Git`d2598b5b02b7daf34131fcb7187dd98a571f40b1`，三身份核同；18 actual_frozen_inputs的bytes/SHA/Git逐项与已刊原request一致。该实际控制器已索引六完整粗阶段，summary9568B/SHA256`4b7983459de95238a93eb6d0b0216c2ef5c2f66aaeb3ea40505b97c05b7e4501`；这里尚未逐份核那六stage的数值，不能只据控制索引写精度或几何结论。terminal=false、child无返回值，原18阶段和三完整终网继续。
 
 本次索引真实双README pull为18:52:41Z、`6bd4b72b95d7ca1dc82c82887b4408f375d8d0c9`。ROOT云核不是该pull。后续实际阶段与源/参数及各真物理点必须对应后独立登记。
+
+## 2026-11-29 00:07:12 UTC 原三族完整自然终态
+
+原run46178008636/1、PID2857于2026-11-28T21:45:21Z exit0，18stage及三族各69相/7整网全部返回。以下为各族全部终相的有限最大值，不能拿早前正在运行的阶段表代替。
+
+|族|relative Gram|绝对主曲率|有序逆法弦|有限整网held下界|额外接触候选|
+|---|---:|---:|---:|---:|---:|
+|hard_heads|0.16296742479045492|27.628117408711695|26.67688720080279|0.2960644516751383|0|
+|inner_grip|0.17764023440028592|30.16414327534882|30.75841512442973|0.2946946882724397|0|
+|spatial_rings|3.2330690824261126|4767448.904144637|31720.27958893415|0.2958790012292187|667|
+
+三族均未达完整固定g/厚度标准；第三族另有667个接触候选。有限位移下界或零接触候选不代全相全域证明。[完整紧凑身份](2026-11-29-run51-complete-terminal-identities.json)保原请求/完整科学源、真实冻结输入和环境、run/退出、三末点以及22原报告bytes/SHA256/Git。
+
+按根§15退现行树中22可重算stage/geometry/summary原件，总原字节724516（非净节约）；原actual note、源参、所有活输入/完整恢复父及唯一状态保持。它们未被当时17个活或准备的固定请求以及后来的68/69/70清单引用。没有raw转存Release/artifact或切块，没有重跑或从SHA恢复坐标，原内容仍由历史Git身份寻址。课题继续。
