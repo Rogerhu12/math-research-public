@@ -40,6 +40,14 @@ def peak_groups(mean,dev,off,branch,max_mode):
             continue
         bands.append(dict(first=int(a),last=int(b-1),signed_at_peak=float(actual[a:b].sum()),
                           absolute_fourier_sum=float((factors[a:b]*abs(coeff[a:b])).sum())))
+    coarse=np.fft.rfft(scalar[::2])/(n//2)
+    for band in bands:
+        lo,hi=band['first'],band['last']+1
+        # Compare coefficients, not just the two different peak sites. For the
+        # even-grid Nyquist term the one-sided convention changes, so omit it.
+        hi=min(hi,len(coarse)-1)
+        band['coarse_to_fine_l1_difference']=(float(np.sum(factors[lo:hi]*abs(coeff[lo:hi]-coarse[lo:hi])))
+                                               if lo<hi else None)
     err=abs(float(actual.sum())-abs(values[j]))
     if err>1e-11*max(1.,abs(values[j])):
         raise ArithmeticError('Fourier bands failed to reconstruct the actual frozen branch peak')
@@ -48,9 +56,13 @@ def peak_groups(mean,dev,off,branch,max_mode):
                 frozen_projector_double_angle=direction.tolist(),bands=bands,reconstruction_error=err)
 
 
-def diagnose(proj,stage,x,n=2048):
-    if stage.frozen is None or n<256 or n&(n-1):
-        raise ValueError('Require actual frozen field and a power-of-two material period sample')
+def diagnose(proj,stage,x,n=16384):
+    if stage.frozen is None or n<16384 or n&(n-1):
+        raise ValueError('Require a frozen field and at least 16384 power-of-two sites per 2*pi/3 period')
+    donor_modes=stage.ports.actual.shape[-1]-1
+    finite_mode=max(donor_modes,stage.space[1])
+    if n//2<=2*finite_mode:
+        raise ValueError('Material-period angular Nyquist does not cover the complete finite Gram product')
     models=(stage.train,stage.common)
     sites={}
     for grid,(m,g) in enumerate(zip(models,stage.fixed)):
@@ -96,8 +108,11 @@ def diagnose(proj,stage,x,n=2048):
         rows.append(dict(t=float(q),frozen_metric=g[i].tolist(),original=sites[q]['original'],
                          dense=[peak_groups(mean[i],dev[i],off[i],b,stage.space[1]) for b in (0,1)]))
     return dict(period='2*pi/3',period_samples=n,physical_frequency_per_harmonic=3,
+                equivalent_full_circle_samples=3*n,material_nyquist=n//2,physical_nyquist=3*n//2,
+                finite_inlet_mode=donor_modes,finite_gram_product_limit=2*finite_mode,
+                complete_fourier_tail_certified=False,
                 field=proj.design.arrsha(x),periodic_replay_error=periodic_error,angular_band_limit_free_coefficients=stage.space[1],
-                latitudes=rows,interpretation='Signed fixed-Rayleigh Fourier decomposition on the sampled true field. No continuum tail bound.')
+                latitudes=rows,interpretation='Signed DFT of the actual sampled function. The true material curve and the implicit receiving-port angular chart have infinite Fourier tails. Agreement between nested DFTs alone does not bound their aliasing.')
 
 
 def self_test():
