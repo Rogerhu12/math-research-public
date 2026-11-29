@@ -243,3 +243,7 @@
 ## R922 — 原十二次真四矩步的均匀半余量
 
 [完整证明](R922-uniform-half-surplus-continuation-on-the-true-four-dwell-moments.md)，9820B/Git7d75b7ec97973b051a6c41ce22e076e05c7180f8。真实五弧向量/长度Hessian给A,B，d=(1+A+B)⁻¹，h=d(1+d)/2保证全部短段s新>s旧/2；12次末s>5.859375e−7，wi>.0008及完整连续dwells>.0002/cov>1.59e−7。全q两导、m0/4移动导、实际逆弧长、同位置六jet JVP与其转置写明；浮点评估仍独立测，边界二阶jet参数导可单侧。解决具体保留余量脆点，不授全Gram/II/法管。旧108/109/110原源不动，112采用独立新模块。
+
+## Run73原084eda任务 — 官方取消与实际首层
+
+[完整末态](../notes/2026-11-29-run73-original-before-guide-interface-repair-terminal.json)，9021B/Gitbf57368960364edfb8bae94c333ae9f171eba140。run46210785423/1/job141183793440 cancelled07:26:22Z；父3118退出未知，3143/3144 plain exit1/AttributeError且0报告，3145/3146 prebent仅各5报告5整网。原60报告60网只实返10/10，晚两层/后科学状态/两prebent退出未知。实stage粗Gram2523.74/1951.97及法球失败。源084edac41e96896c4fb5451289bd3445dd54b514、首读40cbc2d8、完整source角色/命令/请求/每报告与网整身份全保；修后任务独立。

@@ -149,3 +149,7 @@ root全文核实际两端六jet、真donor p>.727、不借CK失败外推出端�
 ## 2026-11-29 — R922实际半余量步骤
 
 root全文核四受动弧d′/d″与tan导的真实Hessian常数、全部试段位于原yaw矩形、hB<1及h(A+B)<1/2、3m0/16384实下界、连续free allocator的实际正长度。核h_x/h_xx及m0导、同一隐式primitive的l/q两jet和常量word列乘完整基底导/转置；不是binary64每操作严证。新未启112修此实测问题，原任务保持。
+
+## 2026-11-29 — Run73旧源真实取消
+
+root独立官方核source084edac4/attempt1/completed-cancelled并全文读9021B，10份首层报告/10真整网及其有限失败范围保；未取旧≥100KBraw、未编晚两层/进程exit。导接口错误静态可能性与无原trace事实区分。修后740bde7c独立核，下一条刊，不以本条删除其活行。
