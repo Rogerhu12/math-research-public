@@ -211,3 +211,7 @@
 ## R907 — 全镜像初球、两真拱帽与四整肩正斜经线
 
 [完整证明](R907-mirror-concave-compression-integrable-disk-arches-and-positive-slanted-fibers-through-both-complete-shoulders.md)，28508B/Git44c074f8ba950dd92a60aed95df3befe472af027。真实闭初球D0<33/初及参考r1；指定帽/中央全签法球付齐。每标号真三维端弦余量>.076、正纵分量及无原子b/χ令实际差积分严格凸/强制，唯一ρ>0积分付全斜经g与真两端2jet；完整shot held>6.92、握>18、全E3非同余。另两Gram/shot浸入与全法管欠付。最终附R914原平台精确连续障碍，111只prepared；有限原函数修正重测全部三Gram，绝不带入理想guu。
+
+## R914 — 原平台与真实曲帽母线的零相位置冲突
+
+[完整证明](R914-curved-cap-rulings-on-a-flat-shoulder-preclude-the-prescribed-R907-initial-sphere.md)，9964B/Git05f8d35d47ffd9d2cddee0581fa350b4bb0248ff。真实共同Euclidean材料展开中，帽弯曲点X*=xb+dLsin(.12)/2的唯一竖直母线贯穿原肩u=L−.30。De Lellis–Pakzad定义1/定理1强迫全该线真实梯度，t↓0的y跳>.021、导跳>.28。与射击词、嵌入/半径无关；只排原R907指定数据的精确连续全族，不给有限1e−6下界，不转新R915。
