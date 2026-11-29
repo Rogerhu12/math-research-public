@@ -1,0 +1,20 @@
+{
+  "kind": "registered-first-mathematical-invocation-request",
+  "invocation": "ISP-8542-20261129-two-half-seven-original-3691-first",
+  "source": "2026-11-29-unit1111-zero-degree-four-two-half-seven-original-QQ-first-8542.py",
+  "sourceBytes": 31908,
+  "sourceSha256": "7fd9b164336ca3777461426222c85387c1e1d22c33e772033fe5779eb38df1e1",
+  "input": "2026-11-29-unit1111-zero-degree-four-two-half-seven-original-QQ-first-8542-input.md",
+  "inputBytes": 15658,
+  "inputSha256": "0ebbe14017cc7b79720fbf688f95323096dda52f87915a969da53c5ee0ef676a",
+  "sourcePin": "immutable triggering github.sha",
+  "innerWallLimitSeconds": 120,
+  "addressSpaceLimitBytes": 1073741824,
+  "outerWallLimitSeconds": 135,
+  "mathematicalExecutionsBeforeRequest": 0,
+  "syntaxReadOnly": true,
+  "noPilot": true,
+  "noOldFrozenTailResumed": true,
+  "noRetry": true,
+  "rawOutputsTemporaryOnly": true
+}

@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-v0-whole-unit-3690-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-two-half-first-3691-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴，degree2闭；三邻AD/AB缺边轨道全闭仅K4。四邻两等对R0及α/β全闭；新[X=Y全部缺边整排](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-two-equal-pairs-entire-missing-edge-exclusion-and-K4-units.md)：AB=CD0全8PiNi因式与同m一次矩普通返1；二次qη的两乘积式付四cross，全部六边unit、θ²+1unit。余真正K4节点/三矩/全物理继续，不能外推一般权四邻；两半权完整新源尚0执行。
+1. rankH4余211/1⁴，degree2闭；三邻AD/AB缺边轨道全闭仅K4。四邻两等对R0/αβ/全部缺边已闭仅K4，节点/物理继续。两half新完整七来源[首次输入](notes/2026-11-29-unit1111-zero-degree-four-two-half-seven-original-QQ-first-8542-input.md)及源已登记3691并请求首次Actions（120秒/1GiB、外135），0先行数学；保ζ0、全部根/头/厚度，只用已付单位及实际终端分母，未收到结果前不报闭合。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
