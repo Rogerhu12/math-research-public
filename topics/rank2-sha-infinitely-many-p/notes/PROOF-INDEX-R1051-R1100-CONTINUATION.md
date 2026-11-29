@@ -529,3 +529,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1067§140：原倒数中间区的两种真δ原函数
 
 原惰性与完全分裂普通素分别得到K_mid、K_+的精确微分及N′全标记值；惰性N5/N保留外Frobenius及固定全和补偿，普通原真同源Γ读取同一系数。原坏到这些值为零尚未证明。 [同编号全文](../results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)。
+
+### R1073§46：原倒数读者的真δ三轨与邻接边界
+
+原倒数和化为同一真实标记上的Y_n及其Sym^(p−2)三点轨道；保留原函数而非单点导数。§45下一截断不在这三轨张成中，尚不能由已有δ关系强迫它消失。 [同编号全文](../results/R1073-original-reciprocal-truncations-and-delta-branches.md)。

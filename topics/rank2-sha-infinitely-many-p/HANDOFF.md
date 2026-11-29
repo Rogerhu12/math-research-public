@@ -12,7 +12,7 @@
 
 ## 实际同步与环境
 
-- 最新实际pull --rebase：公开01:26:43 UTC/main 2f8f5f7a0769f6241554789807b73aa4eeebdd46（2026-11-29），私库01:25:53 UTC/main 1709062ab8f68f635ce98cfe4badaf3faf54e832（2026-11-29）。
+- 最新实际pull --rebase：公开01:30:39 UTC/main c915f02e6466512870561421884a89c3a6f90813（2026-11-29），私库01:28:16 UTC/main 035c57ca78a0d1dfe2c2d0f728cd11f52cc3bf17（2026-11-29）。
 - 四README blobs依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff均空，QUEUE认领保持。
 两库blob:none/depth1/sparse；public检出本题及.github/workflows，private检出README/QUEUE/本题README。.git指工作区rank2-{public,private}-git-metadata-20261128-persistent；勿手删packs/metadata。写文件先临时全写再原子替换。磁盘曾反复暂满；只清过本会话经逐SHA相同的恢复检出副本，独有备份保留，index.version4仅压索引。最新失败的index-pack未计pull成功，空间恢复后已实际重拉。API不等于pull，恢复记录见[notes](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 
@@ -36,7 +36,7 @@ strict余秩s−1，s=2+t；fullSha无限的t为正偶数。有限⇔strict当�
 [§§1–16](results/R1073-original-fixed-quadratic-curve-pair-and-central-certificates.md)、[§§17–35](results/R1073-original-first-shell-traces-and-modular-unit-geometry.md)、[§§36–44](results/R1073-original-aligned-curvature-and-genus-two-readers.md)保原390/5/双13及全权。
 原完整N=−Σbarρ^p X^(2p)yS_(n−1)(x³)在全部惰性或固定正规M全裂普通素中有正upper-log非零密度≥1/[2d(d+1)]。N′来自ρ/λ、N5来自ρλ⁵；λ²=x、Q=(1/x,y/λ³)非挠，Q(P−T)不能换Q(P)−Q(T)。
 属二/秩五连接、全division/Miller/Fourier/Fay已付。N′=a[z^(p−1)]τζf的固定τζ不可丢；普通N5另保(a−1)(A₁+X₃)。
-[§45](results/R1073-original-reciprocal-truncations-and-delta-branches.md)以原六单位严格主导证明固定S_c≠0；c素类上同p两个相邻截断不等。坏尚未迫它们同时零/相等。**主桥仍是原坏fullSha⇒完整N、N′、N5或指定邻接为零。**
+[§§45–46](results/R1073-original-reciprocal-truncations-and-delta-branches.md)以原六单位严格主导证明固定S_c≠0；c素类上同p两个相邻截断不等。§46付真δ对称幂及三轨，邻接不在其张成；坏尚未迫它们同时零/相等。**主桥仍是原坏fullSha⇒完整N、N′、N5或指定邻接为零。**
 
 当前正接原δ双盘/真degree-p循环商、固定34/17标记与真Miller交替核；三纯2边界须保反角色rankzero常数，不能套正角色CD6。新增正式证据按同编号逐条发布。
 
