@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原正一分母的同尖点相位与精确Frobenius筛（已证明）**：[R1265](results/R1265-original-full-p-marked-positive-one-cusp-phases-and-exact-Frobenius-sieve.md)ℓ≡1的全部分母处K全裂；原H的Tate零行准确保圆单位C_s=m(2^(s−1)−4)e_(ω^(s−1))π1，各非范2维模外加独立det线。必须由同一尖点v0同时实现全部相位，d包的准确允许比例为[1+Σ非空I(p−1)^|I|·(p²−1)/gcd(p²−1,{p−s})]/p^(3d)。仍是必要Frob条件，不推无分母。
+
 - **原两条完整period行与同盘混合接触（已证明）**：[R1264](results/R1264-original-two-complete-period-rows-and-mixed-CM-contact.md)原L在同一F,G与Y变换下准确成为W=F^−1/2G^−5/2的两行提系数；L(r^N)=17/(96A1)全p单位，L(TA)是另一指定H_N读数。实际paired/even-Hecke族仍位于L=0，前N−1个DT jets消去时e=7Nd/16；末jet再零才给接触≥N+2，尚无度矛盾或指定末列入像证明。
 
 - **原全p标记Kummer包与全部负一分母筛（已证明）**：[R1263](results/R1263-original-full-p-marked-Kummer-packet-and-all-minus-one-denominators.md)原ψ₂²的完整±p标记权积给真正非范2维模，截断dlog保τ进位；s7在每个Gaussian节点单位，低权高度界给增长非零直和。ℓ≡−1的全部分母处在D/{±I}逐Tate行化p次幂，无二挠未分歧附加条件；d包对应Frob提升平方1的精确比例p^−d。仍只为依赖E的必要筛。

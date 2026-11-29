@@ -84,6 +84,8 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7与bad Bp−7/good Bp−5下Hankel det−T
 
 [R1263](results/R1263-original-full-p-marked-Kummer-packet-and-all-minus-one-denominators.md)原ψ₂²的完整±p标记权积给真正非范2维模，截断dlog保τ进位；s7在每个Gaussian节点单位，低权高度界给增长非零直和。ℓ≡−1的全部分母处在D/{±I}逐Tate行化p次幂，无二挠未分歧附加条件；d包对应Frob提升平方1的精确比例p^−d。仍只为依赖E的必要筛。
 
+[R1265](results/R1265-original-full-p-marked-positive-one-cusp-phases-and-exact-Frobenius-sieve.md)ℓ≡1的全部分母处K全裂；原H的Tate零行准确保圆单位C_s=m(2^(s−1)−4)e_(ω^(s−1))π1，各非范2维模外加独立det线。必须由同一尖点v0同时实现全部相位，d包的准确允许比例为[1+Σ非空I(p−1)^|I|·(p²−1)/gcd(p²−1,{p−s})]/p^(3d)。仍是必要Frob条件，不推无分母。
+
 ## O4：同一实际pure模型、完整MW与CM盘
 
 固定原p=6n+5=12g−1、m=3n+2、a=m²、e0=m(p+1)、r=1−b³、A=bQ(b³)，P=(p−1)D0。[R1182–1217](results.md)完整原尺度/角色/整角/全CM与SS节点沿本次逐字前态。两deck完整返回S=−3γ²𝒟T，正包含A；完整V=−8·2^mν e_n(S)/A1。原T0=b²r^(n−1)给unit45343；S+=−br^n的全CM-profile零但完整V也unit，二者不可擅认wholeMW法向。

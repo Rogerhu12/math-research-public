@@ -379,3 +379,9 @@
 - o1原证/root全文核Lagrange反演、实际Wronskian与G整段一致范围、两个低系数读数及原Y二阶项。完整两deck源和原CM盘同时保留；不以另一已知单位period代实际λ法向。H前态逐字归档，无数学程序。
 - R1263真推b8841d2cef130959341c4d95b72096d2c3fa88ac；非快进立即rebase重试，两次实际pull/两README空diff为0d53d9e1456a87eb76cb9e028b5291883ab5de89/00:31:01、0da6f4f34107e4084f57ce61132d4b4475e358e8/00:31:12UTC。主目标OPEN。
 - 本push规则：本地真实pull至 4b5b7a6f12a9541c9e5d8ac6ccc796a4f490fe8e（2026-11-29T00:32:40Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1265 原正一分母的同尖点相位与精确Frobenius筛
+
+- o2原证/root全文核Tate零行ψ₂²=−π₂a/πa⁴、同一cyclotomic投影/平滑常数、Bernoulli高度单位范围、3d角色独立及cusp稳定子gcd。共轭在dual的det与p次方逐项运输，未将依赖E的计数当分母概率。H已有逐字前态本次完成压缩与链链接。纯纸面。
+- R1264真推1b39864aa71886d6df8a60357f27e186169abdc0；实际pull 4b5b7a6f12a9541c9e5d8ac6ccc796a4f490fe8e/2026-11-29 00:32:40UTC，两README空diff。主目标OPEN。
+- 本push规则：本地真实pull至 0d6abfefb847bfc25ff5982f9883226dcf408f03（2026-11-29T00:33:39Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
