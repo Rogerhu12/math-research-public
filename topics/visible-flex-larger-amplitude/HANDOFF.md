@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29 02:26:15 UTC启动本次终端同步；最后真实pull/rebase至`2749afa9b04ca6651e2a11348afedde344f0d94b`，双README未变，终端git推送。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec；至少每小时真pull，变动仅读diff即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-29 02:28:25 UTC启动本次终端同步；最后真实pull/rebase至`af8b935af5e166ce95ab54c706b2831740cf0173`，双README未变，终端git推送。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec；至少每小时真pull，变动仅读diff即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -13,7 +13,7 @@ root于2026-11-29 02:26:15 UTC启动本次终端同步；最后真实pull/rebase
 [续索引](results/INDEX-after-R770.md)及[本次整理前完整H](https://github.com/Rogerhu12/math-research-public/blob/5923c4b7e72444d24086ba8f029f717dfc2fc85b/topics/visible-flex-larger-amplitude/HANDOFF.md)保全部既有结论、原源码/预算、所有终态及原分责；不重做。
 
 - R832真F=P+su、P′=hu+dN给精确三Gram/周期/固定开握。R834同一个宽包环带已付零Gram、整像held>.2164D、握>.24999D、含反射δE>0及含边界reach>.0348D；>.2323只是材料点。两rim本身非全等，刚帽不可能。
-- **R840**两完整非刚lip把双核闭成真嵌入torus：反射/竖移.40两家整像held>.2149D/>.2084D、握>.2242D/>.2173D，四真non-C³ rim排全E3。零词反射初唇长<1.16而末弦>2.39迫Gram>3.24；竖移只消除此障碍。三维词有连续宏观预算，**两lip同g与全闭reach仍欠**。Run77全源码准备11科学输入/18stage/三家冻结三级69相7网，待本次普通推后实际运行；两个反射与一个竖移独立初g不可混。
+- **R840**两完整非刚lip把双核闭成真嵌入torus：反射/竖移.40两家整像held>.2149D/>.2084D、握>.2242D/>.2173D，四真non-C³ rim排全E3。零词反射初唇长<1.16而末弦>2.39迫Gram>3.24；竖移只消除此障碍。三维词有连续宏观预算，**两lip同g与全闭reach仍欠**。[77完整源](notes/2026-11-29-run77-two-full-closed-cores-and-nonrigid-spatial-lips.md)11科学输入/18stage/三家冻结三级69相7网，真实初带长/全相端弦同求，实际run待返回；两个反射与一个竖移独立初g不可混。
 - R839闭面共准确g的绝对trace/det费用迫双core外lip有非零det差；实际W1,1 trace变差不能以reach替代。R814/816/821/824/826/827/828的厚双核、Codazzi/rim/两ray与等温逆向全方程保。R817/823只排指定有限精确场；非一般不存在。
 - [76源](notes/2026-11-29-run76-full-conformal-inverse-metric-and-real-shells.md)610c7e7，run46212626407/1 job141189507537，15输入/18stage/三三级69/7；真初g冻结、Gauss/两ray世界末态/全reach同付，等全末单条落库。R820连续几何证只属于各自产生它的同场。
 - R829/830/831 plain宏观J四真肩/两帽同材料开带及R833实际R809 g*零相至t*>0强C²开带保。R835排指定.43刚中央大相（真弦/双球）；R836换材轴.30圆拱虽付位置等费用，R837真端切长度排其具体.3265场。R838真定长钟继续全肩。不同域不拼同一解。全角/零相至宏观/完整厚度仍欠。

@@ -402,3 +402,7 @@
 ## R840：双精确核心的两张完整宏观闭torus
 
 [完整17286B证明](R840-two-closed-double-core-tori-with-nonrigid-lips-and-a-cross-time-length-cost.md)：R834两真精确核用反射或竖移.40的下核及两条完整非刚唇闭成C²嵌入torus。真实整像held>.2149D或>.2084D、握>.2242D或>.2173D；四个真实non-C³圆周的几何不变量排包括反射的全部E3。给所有三维唇词L1改动的全连续宏观预算。反射零词初唇<1.16而末端弦>2.39，真Gram误差必>3.24；竖移消除此特定障碍。两唇整体度量与reach仍须在同一闭场支付。
+
+## Run77：两真核心、双完整空间lip的全闭torus
+
+[完整源参任务](../notes/2026-11-29-run77-two-full-closed-cores-and-nonrigid-spatial-lips.md)：11完整科学输入，两个反射下核心与一个竖移.40下核心分别求同一全闭场。每族三起点+三精化共18stage，末同一g/词冻结三级求值及69相7整网；真实初带长与所有末弦同求，R840连续宏观证与有限测量口径分开。
