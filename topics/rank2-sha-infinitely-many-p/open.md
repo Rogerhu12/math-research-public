@@ -128,3 +128,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082 好素数检测与相对密度已证明**：原 b_q 非零等价于某个已指定好 r 图读数非零；非零时在一个允许 Chebotarev 类中相对密度至少 1−1/p。此等价式不提供 b_q 的独立非零证明。 [完整证明](results/R1082-good-prime-detection-and-relative-density.md)。
+
+
+**R1082 单个真本原角色的指定首格已证明**：在真正权二物理 lifts 的 p² 精度，完整 P_ζ=pΣ_sζ^sT_s；P_ζ/(pϖ) modϖ 正是原 b_q 读数的固定单位倍。需精确 v_ϖ=p，复非零或更高赋值均不足。 [完整证明](results/R1082-one-faithful-ray-character-at-precision-p2.md)。
