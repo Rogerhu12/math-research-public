@@ -11,7 +11,7 @@
 ## 同步、规则与环境
 
 两库已恢复实际命令行git；blob:none/depth1/sparse，public检出本题和.github/workflows，private仅README/QUEUE/本题README。两.git指工作区rank2-{public,private}-git-metadata-20261128-persistent；packs勿删。两次环境中断、API备用发布及真实恢复/rebase记录完整见log和[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)，API不称pull。
-- 最新实际pull --rebase：公开23:57:31 UTC/main eda602972cb844e3ad06dfd56951e4482e522ceb（2026-11-28），私库23:54:43 UTC/main a2859af15549f2f24f4d73be894300b707ecc60f（2026-11-28）。
+- 最新实际pull --rebase：公开00:12:34 UTC/main 0009fbcdf5977099829661e32a609eee24bfa0c7（2026-11-29），私库00:00:29 UTC/main 13a6f68635443d505bd98a90821268b91fa39ab8（2026-11-29）。
 - 四README blobs依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；每次真实diff均空。QUEUE本题仍上述认领。
 23:27–35中断时§44由原稿blob恢复并发布22de1ff2b9fa8b4ad2eccee8be7caa782adba3f0；恢复后本地备份分支/独有log完整保留，真实pull冲突以远端已审全文合并，未重复证明。同步恢复记录已推b4ed386b258eef34b44cae829d8b8c2ca86917b9。23:43私库pull因磁盘不足失败，未称成功；只删除本会话恢复检出中与现检出逐文件SHA256完全相同的重复副本，独有文件/两库元数据全留，随后23:44两库实际pull成功。
 
@@ -43,5 +43,5 @@ v16 transcript预算、v17 X>32000000格软件预算已失败，不重跑。
 [R1070](results/R1070-original-norm-one-wild-trace-and-integral-difference-inverse.md)§§1–23全部原A/B/j、Gauss/Euler/周期；[R1072](results/R1072-original-toric-conductor-cutoff-and-quadratic-moments.md)§§1–13原i≥1000的L非零及λ<p^1999。R1052/full54/六线/ψ4依[更正](notes/2026-11-27-original-psi4-common-factor-digit-and-continuity-audit.md)条件化；R736旧2048及其它旧门见open归档，不重做失败。
 [R1074](results/R1074-fixed-genus-two-quotients-both-rank-two.md)已手证固定C15双商E15/E225均rank≥2（11/23二下降和显式三下降），但两Robert源不得无证互换。
 [R1075](results/R1075-five-rank-two-sources-and-complete-thick-ray-layers.md)手证E204/E612/E1224/E4896双点独立；连E17五固定rank≥2源在共同真实厚射线占五角色，612/4896给两个完整半层，原十七标记不可逐点改权。
-[R1076 §§1–3](results/R1076-original-shadow-prym-torsion-and-local-readers.md)已将同一原shadow保两轴改写为算术三杯及有限Prym m挠点的Frobenius平移；new/old正交保读数唯一。后续临界尾、同p逆Chebotarev、实际Miller数与原103单位在审，跨p非零未付。
+[R1076 §§1–4](results/R1076-original-shadow-prym-torsion-and-local-readers.md)已将同一原shadow保两轴改写为算术三杯及有限Prym m挠点的Frobenius平移；new/old正交保读数唯一。§4的实际临界盘严格化为S^p−S=U^e，全部正属饱和强迫紧型；P_special到全AS尾乘积的次数p^(g−1)须保，临界Kummer平移只给各尾真实平移。同p逆Chebotarev、Miller/103读者继续，跨p非零未付。
 当前arithmetic_ultra攻惰性真实深层补偿和反δ方向；central_recovery攻原Prym/Robert同一行的实际非零；geometry_recovery攻真实双变量原测度与固定对数非零的整比较。全部astra/ultra，root独占仓库写入。达到README全部标准才收尾。

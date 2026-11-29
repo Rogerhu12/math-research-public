@@ -728,3 +728,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1067 §133：固定原射线对数非零及完整负一次热矩
 
 已证明：原εX权在真正2/δ/17本原字符线上有非零分量；完整Gauss和、第二Kronecker极限及Brumer定理使同一固定L_X,p在所有充分好p上非零。该数准确等于原热函数的单位负一次矩，包含ζf与U₂全差及x非单位球。全Kronecker反射只返回同一恒等式，尚未将此非零量化为中央二阶或坏时必要零。 [同编号全文](results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)。
+
+### R1076 §4：原循环Prym的全部临界尾与整同源缺损
+
+已证明：原CM同源及真实临界点参数严格给πs+s^p=u^e，缩放后得到所有AS尾；全部分量属已等于泛属，故对偶图为树、Jacobian潜在好约化。真实Prym到AS尾Jacobian乘积仍有p^(g−1)同源次数，原临界值的Kummer角色准确读尾平移；p-rank零不代原AJ非零。 [同编号全文](results/R1076-original-shadow-prym-torsion-and-local-readers.md)。
