@@ -1,0 +1,50 @@
+# Continuous analytic-metric and reach bounds for an actual closed Neumann mother
+
+Session Astra-visible-flex-3f95e8ce-20261129, 2026-11-29 UTC. Proof draft for R359. The object is a static noncircular sphere made from two genuine caps and a cylindrical band. It supplies no visible motion or moving rigid arms.
+
+### Object and fixed problem
+
+Use the polar profile in [the Neumann construction](2026-11-29-3f95-strong-planar-Neumann-waist-and-reflected-mother.md) with exact binary inputs $Y=.1648863040745865$, $L=.05$, $b=.88$, order five and the common first coefficient $.025$. The mathematical warp is the exact integral-defined $f(t)$, $0\le t\le1$. Its total meridian arclength is $S$. The metric is $S^2dt^2+f^2du^2$ on the caps and $dz^2+du^2$ on the middle cylinder. The angular coordinate has period $2\pi$. The exact profile has $f(0)=0$, $f_t(0)=S$, a smooth regular polar expansion, and $f(1)=1$, $f_t(1)=f_{tt}(1)=0$. At every internal profile join $f,f_t,f_{tt}$ agree. This defines a fixed metric independent of the two scalar or spatial solves.
+
+The fine scalar state has 17 nonconstant angular harmonics and nine local bubbles in each of four radial elements, $\operatorname{SHA}_{256}$ `6de062dc6dbd54782855abf66c70ebf6e39e86d27f64b55784f865e296836243`. Its native 64-harmonic position jets come from the 1152-step split integrator in [the reflected construction](2026-11-29-3f95-strong-literal-reflected-Neumann-mothers.md). The new finite representation evaluates the three physical corrections on the union of the existing radial knots and the three support starts $1-w_j$, $w=(.55,.4,.3)$. It **defines** the new quintic field by the resulting literal binary positions and two radial derivatives, with the pole and waist jets set explicitly. There are 102 closed spans. The complete array SHA is `20c7647bf53efcf89f3b87f278737d4748d1695ee397433a17e78feb469fca7f`. The knot SHA is `e3e32026e25599728bcf4621394b48689959538fe1916ea1b168fe5aadbbe095`. The auxiliary quintic warp-jet SHA is `293f3edebf0cf0363a84e0780266c34c50e030326166d85e050898700bd658e7`. Literal last jets initially use $S_b=1.824087333906002$; the exact arithmetic-speed correction below is part of the position map.
+
+### Exact cap algebra
+
+On every span the consumer converts all input floats to exact dyadic integers and builds the quintic Bernstein position coefficients from the actual endpoint width, positions, velocities and accelerations. For example the first three coefficients are $P_0$, $P_0+hV_0/5$, $P_0+2hV_0/5+h^2A_0/20$. Angular differentiation includes rotation of the cylindrical frame. Balanced integer Laurent products and Bernstein products form every Fourier coefficient of the physical Gram entries. For a quotient by $t$ or $t^2$ the numerator and positive denominator are elevated to the same Bernstein degree; a zero denominator coefficient is discarded only after checking its entire angular numerator is zero. This supplies the regular polar bound. Every harmonic through twice the input bandwidth contributes to each enclosure by its absolute coefficient. The integer gates use strict rational comparisons.
+
+Let $T=P_t$, $U=P_u$, and $f_b$ be the auxiliary quintic through the independently evaluated binary geometric warp jets. The exact Bernstein calculation establishes $f_b/t>.99$ on the entire disk and $f_b(1)=1$. Relative to $S_b^2dt^2+f_b^2du^2$, the complete cap Gram error is $<1.036\cdot10^{-7}$. The operator bound uses the larger absolute diagonal residual plus the absolute mixed residual. To bound curvature, subtract tangent vectors before bounding the normal parts. Relative to the two reference unit directions it suffices to bound
+$$
+ |P_{tt}|/S_b^2,\qquad
+ |tP_{tu}-P_u|/(S_btf_b),\qquad
+ |P_{uu}+tP_t|/f_b^2.
+$$
+The subtractions have no normal component. The curvature bound is the larger diagonal bound plus the mixed bound divided by one minus the relative metric error. Both quotients with polar zeros are enclosed in the same exact Bernstein basis. The entire literal cap gives $|\kappa|<3.807$, $P\cdot\nu>.667$, and $|P|<1.483$. For the support lower bound the numerator is $(T\times U)\cdot P/t$, while the area divided by $t$ is at most $S_b(f_b/t)(1+\epsilon)$. Independent block extrema were $3.806224431$, $.6671972626$, $1.482730243$ and Gram $1.035872902\cdot10^{-7}$, rounded here for identification.
+
+### Transfer to the original analytic warp
+
+All operations use outward 170-bit fixed-point intervals. The exact quartic at $a=.11$ determines the positive constant $\mu^2=120a^2/(1+10a^4)$ and the hyperbolic-cosine continuation of length $Y$. Its endpoint $f,p,f''$ determines the turning angle $\psi_e=\arccos(-p)$ and $k=f''/\sin\psi_e$. Cosine bisection brackets the angle. The inner angular polynomial and outer turn are integrated as $\int\cos\psi(v)dv$ on 18 panels. Each panel integrates a degree-15 Taylor polynomial and includes the 16th Taylor coefficient bounded throughout the panel. Sine and cosine value enclosures use a degree-84 series with its rigorously bounded remainder and the Lipschitz error of the input interval. These computations enclose the exact total $S$, the three true transition coordinates, and every reference node jet.
+
+On one smooth branch the quintic Hermite remainder is the sixth Taylor coefficient at an intermediate point times $(t-a)^3(t-b)^3$. For $a>0$ its contribution to $|f-f_b|/t$ is at most $\sup |f^{(6)}/6!|(b-a)^6/(64a)$. At the pole the corresponding bound is $\sup |f^{(6)}/6!|(b-a)^5$. The literal node-jet errors are paid by the Hermite basis (at the first span, by the derivative of that basis). The exact transition coordinates are within $1.129\cdot10^{-13}$ of their represented knots. On the possible sliver the adjacent analytic continuations agree at the true transition and both speeds have magnitude below $2.5$; the consumer includes five times the transition separation. The two trigonometric branches have speed at most $S<1.83$ and the quartic/cosh branches have $|f_s|<.4$ near their transitions. The resulting directed bounds are
+$$
+ 1.8<S<1.83,\quad |S-S_b|<1.106\cdot10^{-12},\quad
+ \sup_{0<t\le1}|f(t)-f_b(t)|/t<7.060\cdot10^{-11}.
+$$
+The endpoint errors at orders zero, one and two were below $9.018\cdot10^{-13},1.350\cdot10^{-12},2.030\cdot10^{-11}$ respectively. The metric target has remained the mathematical integral, not the auxiliary quintic.
+
+### Exact seams, embedding and true reach
+
+Set $v=(t-1+w)/w$, $w=.4$. Add to the upper literal position the vertical vector $(S_b-S)wH_4(v)e_z$ for $v\ge0$, where $H_4(v)=-4v^3+7v^4-3v^5$; use zero below its support. The height, first and second derivative bounds for this correction are $6,55,420$ times $|S_b-S|$. The exact waist now has $P_z=.35$, $P_t=-Se_z$, $P_{tt}=P_{tu}=0$ and the same planar curve and angular second jet as the real vertical cylinder. In the material arclength coordinate the radial derivative is exactly $-e_z$. The lower cap is the reflection of the whole corrected upper cap. The pole has an axial constant, horizontal linear term $S_bt e_r$ and an axial quadratic term. Every other term is $O(t^3)$ with the corresponding bounded angular derivatives, giving a genuine $C^2$ map at the pole.
+
+The diagonal change of the target costs less than $1.43\cdot10^{-10}$ in relative operator norm (including the multiplicative factor from the literal Gram). The position correction changes its radial Gram diagonal by less than $6.9\cdot10^{-11}$ and its normalized off-diagonal by less than $3.5\cdot10^{-11}$, using $|T|\le S_b\sqrt{1+\epsilon}$, $|U|\le f_b\sqrt{1+\epsilon}$. Thus the **whole true cap relative Gram is $<1.04\cdot10^{-7}$**. The exact support correction starts at $t=.6$. It changes the principal-curvature upper bound by less than $10^{-8}$ using the three tangent-subtracted vectors above. It changes the unit normal by at most $2|\Delta P_t||U|/|T\times U|<10^{-9}$, hence preserves $P\cdot\nu>.66$, $|\kappa|<3.81$ and $|P|<1.484$.
+
+The cylinder consumer uses the full Laurent polynomial of its actual plane waist. It gives Gram $<8.5341\cdot10^{-8}$, curvature $<1.254$, support $>.9697$ and endpoint norm $<1.084$. On the two symmetry axes its radii lie in $(1.02517,1.02518)$ and $(.97490,.97492)$. The entire connected closed oriented immersion has positive radial support, so radial projection is a covering of $S^2$ and is one-sheeted. It is embedded. Since every absolute curvature is less than $3.81$ and all supports exceed $.66$, the two-sided radial normal-tube argument of R10 applies at radius $.25$, including the seams. The two caps and true band give $D<2.968$, **reach $\ge.25$** and **reach$/D>.0842$**. The maps in this statement are the actual spatial position maps and their last analytic speed repair.
+
+### Actual same-problem decrease and reproduction
+
+A different spatial field using the same $Y,L,b$, first coefficient $.025$, true target $f,S$, and fixed cylinder uses six angular modes and three bubbles per radial element. Its complete literal SHA is `89600ce521ebdd7ce5d154d924857c430b1231c72da4093fd02153c740c83c69`, with exactly the same knot and auxiliary metric arrays. At angular phase $u=\pi/3$ its exact waist squared-speed discrepancy exceeds $.00011164$; the reported dyadic lower value is $.000111643639182662$. The fine actual whole-surface supremum is therefore less than $1/1073$ of the coarse actual supremum. This strict isolation compares a coarse true point with the fine **continuous** upper bound.
+
+~~~sh
+node scripts/3f95_strong_waist_continuous.cjs
+~~~
+
+For independent consumers on a single machine the first invocation may use `--prepare /tmp/waist-local.json` and subsequent invocations `--consume /tmp/waist-local.json`. Requested exclusive span bounds can be supplied by `--start j --stop k`. A partial span run never emits a whole-geometry gate. The JSON is a temporary numerical cache and belongs outside Git and CI artifacts. A different floating-point backend reports its own identities and runs its own integer and interval checks instead of inheriting historical hashes.

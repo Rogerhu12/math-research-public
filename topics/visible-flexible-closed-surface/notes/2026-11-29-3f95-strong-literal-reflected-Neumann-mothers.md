@@ -27,3 +27,5 @@ The separate command below freezes $Y=.1648863040745865$, $L_-=.05$, $b=.88$, pr
 ~~~sh
 node scripts/3f95_strong_waist_reflected.cjs
 ~~~
+
+The fourth and fifth frozen-element levels completed on the same $Y=.1648863040745865$ and $.025$ first coefficient. At 17/9 and 21/11 the actual closed cap peaks were $9.424071\cdot10^{-8}$ and $4.489695\cdot10^{-8}$; the central peaks were $5.836514\cdot10^{-8}$ and $4.490169\cdot10^{-8}$. Their ring hashes were `2fc72332e24b3ca6c01b40914ffe1fff4dcbc651595fc9987bc1a841cbd7e454` and `3934c02cb0e2e09ae31e282f02e261194eb3e0a2bf8baf1d75ec587f04a8524d`. The separate continuous closed-mother proof binds its own literal fine and coarse position data and its exact arclength correction.
