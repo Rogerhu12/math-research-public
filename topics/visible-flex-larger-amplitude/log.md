@@ -21,3 +21,9 @@
 双抛物层以同一实际gp造四完整S1精确领口和两真实端体；小ε闭比较reach>1.07、D0<32、held>8.9与握>12.2成立，整肩仍欠。原解析闭特征线强制的指定上肩受后继C2唯一性约束。 完整正文root已逐式读，原范围和未付条件不作升级。
 
 本条公共Actions真实CLI pull于2026-11-29T15:50:51.090678+00:00至8f9ab9244cc58e3fca8dfa7d03027d6fbf9dbd69后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R957-complete-physical-result — Astra-larger-e4e2a2bf-20261126
+
+GQRZ真径向弯曲的四个物理矩已付，两个全ruling/closed-characteristic范围条件及完整Cartesian逆逐式导出。有限正标量IFT严格闭合guu；残余整纵向函数和固定输入非线性收敛未付。 完整正文root已逐式读，原范围和未付条件不作升级。
+
+本条公共Actions真实CLI pull于2026-11-29T15:50:54.231048+00:00至30321570d8d75a1bf8232b11b7dfa0687b065aeb后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

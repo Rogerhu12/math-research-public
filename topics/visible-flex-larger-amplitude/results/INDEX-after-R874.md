@@ -395,3 +395,5 @@
 - [R955](R955-a-nonplanar-closed-meridian-through-one-full-longitude-and-the-second-period-return.md)：同一GQRZ真负K带，以三局部球曲扰动和两实IFT闭合一条clamped非平面Cauchy经线，真双曲能量贯穿整第一longitude，完整g/原端开collar均付。第二周期的物理返回仍非原像，故是切开torus的精确场，不冒整闭面或宏观运动。
 
 - [R956](R956-dual-paraboloidal-levels-give-four-periodic-exact-collars-and-a-closed-characteristic-upper-shoulder.md)：双抛物层以同一实际gp造四完整S1精确领口和两真实端体；小ε闭比较reach>1.07、D0<32、held>8.9与握>12.2成立，整肩仍欠。原解析闭特征线强制的指定上肩受后继C2唯一性约束。
+
+- [R957](R957-four-physical-moments-an-exact-axial-closure-and-the-remaining-closed-characteristic-equation.md)：GQRZ真径向弯曲的四个物理矩已付，两个全ruling/closed-characteristic范围条件及完整Cartesian逆逐式导出。有限正标量IFT严格闭合guu；残余整纵向函数和固定输入非线性收敛未付。
