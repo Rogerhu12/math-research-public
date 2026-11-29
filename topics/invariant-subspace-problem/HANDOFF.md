@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 0bc592c7cd49d85b65691283463ff753ba22b085（2026-11-29T19:20:35.709233+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** 755f1676b839f367293b87322f1ec6f57eaa06a6（2026-11-29T19:24:35.556771+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE本会话进行中；18:50真实部分clone/pull，根README未变且状态相符。私库来源与回执不入公库。
 - **执行环境：** 18:45本地终端恢复，真实部分重克隆/pull并转回原生push；只用自有临时目录，旧数学冻尾不重开。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-balanced-equal-pairs-3804-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-three-physical-jets-3805-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [旧compact E1错链](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)撤回及逐页标记保；W原链/十三单位、Haar/R271独立。新[三篇已刊ρ0负号更正](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-rho-zero-recovery-sign-correction.md)：3745/3755/3785同步修订；完整L0/L2误差保，J6/外围零边结论不变，六式按正确R恢复，0执行。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -31,7 +31,7 @@
 - S0/Lt0全闭：615次QQ覆盖与全部退化面；9d0c真163.601秒/0，源/回执/旧失败保总定理与归档。
 - 一般LS保(Pf,Pt)非同时零、Δ0的Φ，四值二次/三一次、六投影/四Gram仅必要。自由f/t低NP/jet原身份已成、η余项全保；新9自由变量原N4三个ell缩放短式全返，6ms/359乘/9零差，无mean/W/Phi假设或逆。原失败保档。
 - Delta0/W对ell首项零整支(u=1/2,Q=2)已闭，W0可付u(Q+2)−2；W0整k=−1线已闭，末非约化域原D=0，可付k+1。原完整98/12次覆盖、整域返回及实测源3769e6d6/43393adf均在正文。
-- **W旧闭支/冻尾保。** a=h0整v0闭；真首一t²/九原18列纯证保。新[整Hcal唯一超时/全尾冻结](notes/2026-11-29-entire-Hcal-first-timeout-and-freeze-8542.md)：run46295308303，120.081197s/−14/RSS435952、stdout0，首检查点未返，投影/因子/九原/ordinary全无完成标签；不重跑，Hcal未闭。
+- **W旧闭支/冻尾保。** a=h0整v0闭；真首一t²/九原18列纯证保。新[整Hcal唯一超时/全尾冻结](notes/2026-11-29-entire-Hcal-first-timeout-and-freeze-8542.md)：120.081197s/−14、stdout0，首checkpoint未返，Hcal未闭。新[实际六列三物理高jet](results/R150-appendix-unit211-simple-B-six-confluent-columns-three-physical-jets-and-mixed-PN-recovery.md)返B–A混合P/P/N，完整原梯度/尺度/ε/两图保；旧Θ隐含polar-cover去重，不重开冻尾。
 - **Q=1−u整个原图已闭，全局付u+Q−1。** 全QQ/模根/三整域返回、准确源和冻结失败保总证及归档。
 - **旧D≠0值图等权b=c全闭，仅该图付ell−u；W另付k+2/Q−2。** 824次覆盖及末m半QQ单位保总定理/归档，旧600秒门不重放。
 
