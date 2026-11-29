@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [固定五阶交叉/范数目标的普遍平方因式](results/R150-appendix-unit211-Phi-zero-beta-zero-cross-norm-fixed-five-determinant-universal-square-factor.md)：104f62b；D5=RG²S6，精确列次序与正号、RG 的十项普通系数式及全部零头上的恒等式。
+
 - [低头奇零点的定量阻碍与极小常数下的实际根列](results/R267-appendix-quantitative-odd-head-obstruction-and-ultrasmall-constant-root-column-divergence.md)：34e13c7；统一任意复低根的有限真 Taylor 下界、完整原列截断费用及移动充分区间 t/(e·A)→∞。
 
 - [β0 真奇均值首一 λ² 与精确十二列](results/R150-appendix-unit211-Phi-zero-beta-zero-true-odd-mean-monic-lambda-two-and-exact-twelve-column-model.md)：ce094e5；新已付 u 给真头 −32us²/J，完整 NV 同点恒等式及新 E3/NV 低次来源，保留整个 Q+2s² 曲线。

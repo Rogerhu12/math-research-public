@@ -1,19 +1,20 @@
 {
-  "message": "ISP: exclude entire f-minus-u positive boundary by complete original residue returns (AI-assisted)",
-  "parentCommit": "db31cba2a7f62429bdae9ead5d4b391a5fc42edc",
+  "message": "ISP: prove universal square factor of the fixed five-column original cross-norm determinant (AI-assisted)",
+  "parentCommit": "126ba2377ec6904d974717f89786feac29a980e6",
   "rulesGitBlobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
   },
   "allowedPaths": [
-    "topics/invariant-subspace-problem/results/R150-appendix-unit211-W-b0-entire-f-minus-u-positive-exclusion-and-original-1009-unit.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-unit211-W-b0-f-minus-u-positive-two-generator-original-minors-8542-execution.json",
+    "topics/invariant-subspace-problem/results/R150-appendix-unit211-Phi-zero-beta-zero-cross-norm-fixed-five-determinant-universal-square-factor.md",
+    "topics/invariant-subspace-problem/notes/2026-11-27-root-terminal-publication-8542.py",
+    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-beta-five-square-2760-8542.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-beta-five-square-2760-8542.md",
     "topics/invariant-subspace-problem/HANDOFF.md",
     "topics/invariant-subspace-problem/open.md",
     "topics/invariant-subspace-problem/results.md",
     "topics/invariant-subspace-problem/log.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-W-entire-fu-original-unit-2510-8542.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-W-entire-fu-original-unit-2510-8542.md",
+    ".github/workflows/invariant-subspace-8542-root-terminal-publication.yml",
     "topics/invariant-subspace-problem/notes/2026-11-27-root-terminal-publication-request-8542.json"
   ],
   "dispatchWorkflows": []

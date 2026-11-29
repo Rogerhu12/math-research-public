@@ -85,36 +85,7 @@ def main():
         git("config","user.name","github-actions[bot]")
         git("config","user.email","41898282+github-actions[bot]@users.noreply.github.com")
 
-        # Only README/QUEUE are read; never publish private text or credentials.
-        private_state={"actualPullRebaseSucceeded":False,"baselineCommit":"2904c82e909a56412f3e401c0c19139e6bd46a36"}
-        private_dir=out/"private-coordination"
-        private_dir.mkdir(parents=True,exist_ok=True)
-        def private_git(*argv,check=True):
-            p=subprocess.run(["git","-C",str(private_dir),*argv],env=environment,capture_output=True,text=True,timeout=180)
-            if check and p.returncode:raise RuntimeError("Private coordination git failed: "+" ".join(argv[:3]))
-            return p
-        try:
-            private_git("init","-q")
-            private_git("remote","add","origin","https://github.com/Rogerhu12/math-research.git")
-            private_git("sparse-checkout","init","--no-cone")
-            private_git("sparse-checkout","set","--no-cone","/README.md","/QUEUE.md")
-            private_git("fetch","--no-tags","--filter=blob:none","--depth=1","origin",private_state["baselineCommit"])
-            private_git("checkout","-b","main","FETCH_HEAD")
-            private_git("pull","--rebase","origin","main")
-            private_head=private_git("rev-parse","HEAD").stdout.strip()
-            private_diff=private_git("diff",private_state["baselineCommit"],private_head,"--","README.md").stdout
-            private_blob=private_git("hash-object","README.md").stdout.strip()
-            queue=(private_dir/"QUEUE.md").read_text()
-            private_state.update(actualPullRebaseSucceeded=True,remoteCommit=private_head,
-              utc=datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC"),
-              rootRulesGitBlob=private_blob,rootRulesUnchanged=(not private_diff and private_blob=="1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a"),
-              queueSessionStateVerified=any("invariant-subspace-problem" in row and "进行中（Astra-ISP-8542378f-20261127 / 2026-11-27）" in row for row in queue.splitlines()))
-        except Exception as private_error:
-            private_state["error"]=type(private_error).__name__+": "+str(private_error)
-        state["privateCoordinationPull"]=private_state
-        print("ISP_PRIVATE_COORDINATION_PULL "+json.dumps(private_state),flush=True)
-        save()
-
+        # This public runner accesses only the public repository.
         last_read=parent
         while True:
             code,stdout,stderr=git("pull","--rebase","origin","main",check=False)
@@ -168,18 +139,13 @@ def main():
                     raise RuntimeError("Actual pull/rebase failed; prepared branch remains preserved")
             receipt_path=ROOT+"notes/root-terminal-pulls-8542/"+run+"-"+attempt+".json"
             Path(receipt_path).parent.mkdir(parents=True,exist_ok=True)
-            Path(receipt_path).write_text(json.dumps({"sourceCommit":source,"pulls":state["pulls"],"privateCoordinationPull":state.get("privateCoordinationPull")},indent=2)+"\n")
+            Path(receipt_path).write_text(json.dumps({"sourceCommit":source,"pulls":state["pulls"]},indent=2)+"\n")
             handoff=Path(ROOT+"HANDOFF.md")
             body=handoff.read_text()
             line="- **最近实际 pull / 已读规则提交：** "+origin+"（"+utc+"，Actions run"+run+"实际pull --rebase成功，两README无差异）。记录："+receipt_path[len(ROOT):]+"。"
             body,count=re.subn(r"^- \*\*最近实际 pull / 已读规则提交：\*\*[^\n]*$",line,body,flags=re.M)
             if count!=1 or len(body.encode())>10000:
                 raise ValueError("HANDOFF pull record or byte limit")
-            private_state=state.get("privateCoordinationPull",{})
-            if private_state.get("actualPullRebaseSucceeded") and private_state.get("rootRulesUnchanged") and private_state.get("queueSessionStateVerified"):
-                private_line="- 私库QUEUE本会话进行中已实际核验；最近真实pull为"+private_state["utc"]+"/"+private_state["remoteCommit"]+"，根README diff无变。公私均部分克隆blob:none。"
-                body=re.sub(r"^- 私库QUEUE本会话进行中已实际核验；[^\n]*$",private_line,body,flags=re.M)
-            if len(body.encode())>10000:raise ValueError("HANDOFF private pull byte limit")
             handoff.write_text(body)
             git("add","--",ROOT+"HANDOFF.md",receipt_path)
             git("commit","--amend","--no-edit")
