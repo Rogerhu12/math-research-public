@@ -44,6 +44,6 @@ root于2026-11-29 01:33:15 UTC启动本次终端同步；最后真实pull/rebase
 <!--run74-full-angular-codazzi-shell-->74 [实测](notes/run74-full-angular-codazzi-shell-46209779968-1.json) 双README真pull a07791878e0ffb330dbad61c06e2c90ab8aeef12
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull 7b09442ba1cd9a879403b50121424da0b40d2e3d
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull fa89519a8aea2daf57dfb7997a783d69c453c853
-<!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 623ddfa964033252ea5dbf98b477935aac9d24e8
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull f64f5ba19bc29689dd9de9309bbd1328cdbd4b6d
 <!--run75-parity-gauss-kernel-shell-->75 [实测](notes/run75-parity-gauss-kernel-shell-46210425774-1.json) 双README真pull 63e1d393c800a27a2a03fc7e42ec2c91b035005c
+<!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 5a1f96653d7eb3d9d53c991a3010b6bf49718a87
