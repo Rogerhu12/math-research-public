@@ -26,10 +26,10 @@ root于2026-11-29T12:11:05.598981+00:00在公共Actions临时partial sparse clon
 <!--run107-calibrated-physical-rolling-->107 [实测](notes/run107-calibrated-physical-rolling-46239630510-1.json) 双README真pull dd82bacfd9d55e35b13d1c448c2e0d6a5a438b79
 <!--run110-continuous-material-dwell-torus-->110 [实测](notes/run110-continuous-material-dwell-torus-46241134473-1.json) 双README真pull 40195ccecd73829132a5e992c58a82e576d11543
 <!--run112-prescribed-exit-shoulders-->112 [实测](notes/run112-prescribed-exit-shoulders-46245274968-1.json) 双README真pull d278d2e613a550f172cc5173175dd1ffa0324220
-<!--run104-real-marked-area-and-shear-->104 [实测](notes/run104-real-marked-area-and-shear-46239025509-1.json) 双README真pull 850355eb0fa9928cd95301f530d3b78d01a84d7b
 <!--run100-screened-physical-two-rim-tori-->100 [实测](notes/run100-screened-physical-two-rim-tori-46234388745-1.json) 双README真pull 149ba08b1001a792a4f59c7b18ab54dd4653748e
 <!--run102-physical-cartesian-response-tori-->102 [实测](notes/run102-physical-cartesian-response-tori-46237795502-1.json) 双README真pull c37d3ab4a34994935f982d1c66d5b310166bcb53
 <!--run115-nonplanar-arclength-counterdwells-->115 [实测](notes/run115-nonplanar-arclength-counterdwells-46251774404-1.json) 双README真pull 23b28c94c5f27e5ced84ba7d3a99aadccf9db260
 <!--run119-symmetric-tail-physical-extreme-gram-->119 [实测](notes/run119-symmetric-tail-physical-extreme-gram-46257008692-1.json) 双README真pull bd2ed900302a1b09527f217fb96cd02ce8c0f3fd
 <!--run118-signed-return-positive-island-spheres-->118 [实测](notes/run118-signed-return-positive-island-spheres-46260937449-1.json) 双README真pull 92274db2fc44164ec872a5cadd8c7d71f9c5261e
 <!--run116-signed-area-normal-spheres-->116 [实测](notes/run116-signed-area-normal-spheres-46255233533-1.json) 双README真pull b49898338d398df2dbb07fe30c8008fc1243754d
+<!--run104-real-marked-area-and-shear-->104 [实测](notes/run104-real-marked-area-and-shear-46239025509-1.json) 双README真pull 5a809bd3b88f67b6357dd1fab17723ac3c5d3b38
