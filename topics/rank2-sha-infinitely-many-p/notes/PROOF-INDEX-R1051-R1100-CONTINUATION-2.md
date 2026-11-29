@@ -308,3 +308,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1082 固定三维簇上的原导出Chow类已证明**：固定 E×B×B 上的实际投影图周期，其 AJ 指定收缩等于 res b_q；真 unsigned q 范数在 Chow/p 以 2−4+2 消失。只断言 signed 类不变，不把 Chow 不变误作整下降。 [完整证明](../results/R1082-fixed-threefold-and-derived-chow-cycle.md)。
+
+
+**R1082 好素数检测与相对密度已证明**：原 b_q 非零等价于某个已指定好 r 图读数非零；非零时在一个允许 Chebotarev 类中相对密度至少 1−1/p。此等价式不提供 b_q 的独立非零证明。 [完整证明](../results/R1082-good-prime-detection-and-relative-density.md)。

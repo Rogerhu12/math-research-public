@@ -12,8 +12,8 @@
 ## 实际同步与执行器
 
 最新成功实际 pull --rebase（2026-11-29）：
-- 公开21:45:57 UTC，main 2bff6f83e1bc0153fe10104be34b56179ccc7f26。
-- 私库21:45:53 UTC，main 1bd2d5dbff1712c2c272819bfc1a1844f1e19950。
+- 公开21:46:44 UTC，main 853fc1e46945cd070cf5de6f4ec563fbdcda1908。
+- 私库21:46:38 UTC，main 1ae91607026b95d313f2da2c9b17a1061e2f4c06。
 四 README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；差异空，QUEUE正确。
 21:40确认2058两临时树再次被执行环境重置；重新部分克隆并实际pull。当前两实际工作树为 /dev/shm/rank2-public-worktree-20261129-2141、rank2-private-worktree-20261129-2141，.git各在树内，根两链接同步。blob:none/单main/64历史、cone+sparse-index；公开仅本题 results/notes 及父级文本，私库仅本题父级 README，总62MB/28MB。没有删除别人文件。断盘仅用根8备用API保存小文本，从未计作pull；可用CLI时始终CLI发表。恢复前史见[记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。
 
@@ -52,3 +52,6 @@ R1079全Cartan原完整c_b(qr)、固定有限族、原E17同一m_p∈p³、R295�
 
 
 [R1082 固定三维簇上的原导出Chow类](results/R1082-fixed-threefold-and-derived-chow-cycle.md)：固定 E×B×B 上的实际投影图周期，其 AJ 指定收缩等于 res b_q；真 unsigned q 范数在 Chow/p 以 2−4+2 消失。只断言 signed 类不变，不把 Chow 不变误作整下降。
+
+
+[R1082 好素数检测与相对密度](results/R1082-good-prime-detection-and-relative-density.md)：原 b_q 非零等价于某个已指定好 r 图读数非零；非零时在一个允许 Chebotarev 类中相对密度至少 1−1/p。此等价式不提供 b_q 的独立非零证明。
