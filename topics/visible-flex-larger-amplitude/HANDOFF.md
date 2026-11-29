@@ -40,5 +40,5 @@ root于2026-11-29 07:04:53 UTC实际git pull --rebase至`b4675d90c385ed8cbfd678a
 <!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull 6d9f9e4d8688ecaed5f6f379d1e80e9969a4a55a
 <!--run100-screened-physical-two-rim-tori-->100 [实测](notes/run100-screened-physical-two-rim-tori-46234388745-1.json) 双README真pull 0de4d5a241bf004179c1b2c74d556c0859e39bea
 <!--run99-safe-five-arc-physical-torus-->99 [实测](notes/run99-safe-five-arc-physical-torus-46232275499-1.json) 双README真pull a02d92a1d29735ce646faf857484b93ff7f5fa33
-<!--run105-finite-polynomial-core-torus-->105 [实测](notes/run105-finite-polynomial-core-torus-46235375156-1.json) 双README真pull bf8f89ad884acf07240b5bf51b5f832c7794d6e8
 <!--run98-harmonic-two-rim-registered-torus-->98 [实测](notes/run98-harmonic-two-rim-registered-torus-46230827947-1.json) 双README真pull 2461e1c7e65ba474e658c8588611b591bbb653fb
+<!--run105-finite-polynomial-core-torus-->105 [实测](notes/run105-finite-polynomial-core-torus-46235375156-1.json) 双README真pull 623736591157af01166d42def6e18ba4297ebe87
