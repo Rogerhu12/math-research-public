@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-four-H-node-values-3460-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-degree-three-collision-exclusion-3465-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；旧闭面、所有degree2已付单位与两参数恢复保档。新[四个原H节点值与15偏导](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-four-true-H-node-values-and-all-fifteen-node-derivatives.md)给完整三角桥：B_i+3a_i C_i=3H_i，A_i+2a_iB_i+3b_iC_i=3M_i，M_i有完整mean普通来源；AB/CD真行极化给四个纯ν,x条件和原单位逆。保持七纯式H_AB±/H_CD±/FA/FS/FD及真实γ³−G、全部11H/16P/五列物理位置，不把节点评价当整多项式充分条件。接七式及degree3/4；未执行任何联合消元。
+1. rankH4余211/1⁴；degree2已付单位/两参数/四原H值/全15桥及degree3m0/degree4旧图保档。新[三邻m≠0整个碰撞面排空](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-nonzero-moment-equal-neighbor-face-is-empty.md)：同点原H(w)付内块零和，Ci给(X,Y)=1；全mean给Δ、λ(λ+1)Δ′及单位判别式，普通得到λ(λ+1)。零边面只用r²0，真CA得g⁶，交换覆盖后接旧x⁶有限反演，全非约化闭面均返原单位。现在1−vi/vi−vj均为原单位，Lagrange原呈示覆盖整个剩余三邻非零矩分支；继续该互异图以及degree2七新纯式/完整11H16P和degree4，不宣整个分支空。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

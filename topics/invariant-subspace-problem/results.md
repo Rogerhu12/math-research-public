@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜三邻非零矩的全部碰撞闭面含厚度排空。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-nonzero-moment-equal-neighbor-face-is-empty.md)使用原Ci的普通两边覆盖、全mean的λ(λ+1)来源与半权差平方零，给相等邻值层g⁶；旧x⁶再把单位证书返还完整闭面。由此全分支的1−vi及邻值差均付为单位，Lagrange图覆盖整个剩余非碰撞分支；未排互异图。
+
 - **2026-11-29｜两参数图四个原 H 节点值与全部十五节点偏导。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-four-true-H-node-values-and-all-fifteen-node-derivatives.md)以独立普通矩展开、mean来源及四条同点物理评价给双向三角转换；真AB/CD行的极化消去平方根符号，新增四个纯ν,x原必要条件。七纯式与γ³−G仍需全原物理约束，未执行联合计算。
 
 - **2026-11-29｜特殊Z剩余节点的两实际十四次中心代数与同点T分歧。** [完整证明](results/R150-appendix-unit211-special-Z-remaining-node-two-degree-fourteen-centers-and-same-point-simple-cusp.md)：真实割线单位规范化、B配对及固定K余式给一个中心参数，原A两jet付准确十四次判别式；头2458080/1373直接列算。同一点T分歧保完整两系数式/三共r式，不称原临界长度或排空。
