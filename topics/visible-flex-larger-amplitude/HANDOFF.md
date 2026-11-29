@@ -30,7 +30,6 @@ root于2026-11-29T23:01:59.354127+00:00在公共Actions临时partial sparse clon
 <!--run124-fixed-analytic-guide-complete-spheres-enriched-forward-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-enriched-forward-46296788551-1.json) 双README真pull e962d1af5fd3eb43225f723a85e1ac1bcf627bd0
 
 - **125。** 正式source df04d8ca30c062ea1990ee8da3f406cae061da2d/run46314558856，三家原18/9/207/21全部保。normal-budget已原预算完成69相7网，末实g≈.06874、II≈3.437、法弦≈3.440，held/D≈.22758、握≈.20839；其余家和完整终态待实回，不称全标准成功。126/127未跑因各具体域冲突搁置；128完整原4家源码全读待刊，129/130独立prepared。
-<!--run125-two-height-finite-static-spheres-balanced-disk-->125 [实测](notes/run125-two-height-finite-static-spheres-balanced-disk-46314558856-1.json) 双README真pull ef69b78cf75712b4f3abf6bf9a5d0657c2a0a4b1
 <!--run125-two-height-finite-static-spheres-normal-budget-->125 [实测](notes/run125-two-height-finite-static-spheres-normal-budget-46314558856-1.json) 双README真pull 105959aa7aed8521706521bb63b439b57466096a
 <!--run121-compensated-common-rotation-short-gc-->121 [实测](notes/run121-compensated-common-rotation-short-gc-46285742402-1.json) 双README真pull 5ab08c22b9cc3738eb05212e7813452dd44f79fb
 <!--run121-compensated-common-rotation-long-gc-->121 [实测](notes/run121-compensated-common-rotation-long-gc-46285742402-1.json) 双README真pull 0ee0df70ea8857cc76d9c1c9f409aa22783292f1
@@ -42,3 +41,4 @@ root于2026-11-29T23:01:59.354127+00:00在公共Actions临时partial sparse clon
 <!--run122-curved-dwell-true-metric-triples-middle-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-middle-gc-46287467262-1.json) 双README真pull 620adc97c7547c1bd71b2e0152d51bb106bc4cb2
 <!--run122-curved-dwell-true-metric-triples-long-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-long-gc-46287467262-1.json) 双README真pull c91b5f52a38abb276c01b0f28f047c2524b0ebec
 <!--run125-two-height-finite-static-spheres-flux-gate-->125 [实测](notes/run125-two-height-finite-static-spheres-flux-gate-46314558856-1.json) 双README真pull ce4a0297edb72f142514ead6b7ff590ff2b51ed5
+<!--run125-two-height-finite-static-spheres-balanced-disk-->125 [实测](notes/run125-two-height-finite-static-spheres-balanced-disk-46314558856-1.json) 双README真pull 351654850c0f849bcb4817747aece329331a0c93
