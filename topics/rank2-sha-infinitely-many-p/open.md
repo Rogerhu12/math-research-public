@@ -173,3 +173,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1081：相对全包与唯一有符号周期多项式已证明**：完整辅助包与旧底包具有相同AJ和同一Weil primitive，不能作新非零；真实商由Lπ(divU)给出，并保全部T/S/a标签化成单个monic λ-period多项式值。此完整有符号值非幂仍缺。 [完整证明](results/R1081-cm7-relative-packet-and-single-period-polynomial.md)。
+
+
+**R1082：mixed普通首格的真旧迹和单边属符号已证明**：K−3真实mixed两q旧迹为½ind(β/α)(Tq−2)P0；admissible q杀此首格，P0左trivial toric另由L(E,1)=0消。右属单位不足。仅模形式恒等式，不扩充原Selmer源。 [完整证明](results/R1082-mixed-ordinary-first-coefficient-and-one-sided-genus.md)。
