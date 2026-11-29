@@ -12,8 +12,8 @@
 ## 实际同步与执行器
 
 最新成功实际 pull --rebase（2026-11-29）：
-- 公开22:27:09 UTC，main 4c643b4d9c0d7d1c470baa4da8c76cd4a309393c。
-- 私库22:27:03 UTC，main c2477fd41700addd8363c3bd8e1754f54f1c5d3a。
+- 公开22:28:01 UTC，main 9378d7ec2587f5c0de4b23a8c0b13eb06c022337。
+- 私库22:27:56 UTC，main 9a669ced6a85de51fe0b99ec731107ae1a3e24ca。
 四 README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；差异空，QUEUE正确。
 22:13两临时树再次被执行环境重置；重新部分克隆并实际pull。当前 /dev/shm/rank2-public-worktree-20261129-2214、rank2-private-worktree-20261129-2214，.git各在树内，根两链接同步。blob:none/单main/64历史、cone+sparse-index；公开本题 results/notes 及父级文本。未删除别人文件。根8备用API不计pull，CLI可用就用CLI。恢复史见[记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。根checkpoints保发表脚本、来源、哈希；tmpfs亦可能重置。
 
@@ -52,3 +52,6 @@ R1079全Cartan原完整c_b(qr)、固定有限族、原E17同一m_p∈p³、R295�
 
 
 [R1083：三次CM的完整裸图流恒零](results/R1083-cubic-cm-bare-edge-current-is-zero.md)：真超奇异框架给特征零CM四元数函数；裸389反向调和图流的每个Hecke分量由根数乘积−1及Ichino全三元周期严格杀去。因此三次完整Y_q=0，此本位输入已排除。
+
+
+[R1083：四次真实全射线包与四分之一平移](results/R1083-quartic-real-packet-and-quarter-translation.md)：真Res_{L+/Q}Aq实现全部射线头、整Faltings Hom支付同一个群环单位；S:z↦z+1/4及Gamma_av=2gamma(4z)+2gamma(8z)把原整点乘4，并在有理Chow中杀inactive CM分量。不给全局周期单位或原导数非零。

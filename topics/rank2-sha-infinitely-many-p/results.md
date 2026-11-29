@@ -119,3 +119,6 @@
 
 
 **R1083：三次CM的完整裸图流恒零已证明**：真超奇异框架给特征零CM四元数函数；裸389反向调和图流的每个Hecke分量由根数乘积−1及Ichino全三元周期严格杀去。因此三次完整Y_q=0，此本位输入已排除。 [完整证明](results/R1083-cubic-cm-bare-edge-current-is-zero.md)。
+
+
+**R1083：四次真实全射线包与四分之一平移已证明**：真Res_{L+/Q}Aq实现全部射线头、整Faltings Hom支付同一个群环单位；S:z↦z+1/4及Gamma_av=2gamma(4z)+2gamma(8z)把原整点乘4，并在有理Chow中杀inactive CM分量。不给全局周期单位或原导数非零。 [完整证明](results/R1083-quartic-real-packet-and-quarter-translation.md)。
