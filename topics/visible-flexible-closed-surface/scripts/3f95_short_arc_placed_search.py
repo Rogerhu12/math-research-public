@@ -367,7 +367,13 @@ def main():
         x=np.zeros((proj.DYNAMIC[0][0]-1)*(3*proj.DYNAMIC[0][1]+2))
         warm_receipt=None
     else:
-        x=design.transfer(warm['x'],warm['space'],proj.DYNAMIC[0])
+        old_r,old_m=warm['space']
+        new_r,new_m=proj.DYNAMIC[0]
+        if new_r!=old_r or new_m<old_m:
+            raise ValueError('Expected the same radial spline space and extra angular channels')
+        padding=np.zeros((new_r-1,3*new_m+2))
+        padding[:,:3*old_m+2]=warm['x'].reshape(old_r-1,3*old_m+2)
+        x=padding.ravel()
         warm_receipt={k:v for k,v in warm.items() if k!='x'}
         warm_receipt['transferred_coefficient']=design.arrsha(x)
     proj.emit('real_placed_seed',initial_field=warm_receipt,bridge_trial_limits=geo.LIMITS,continuous_support_radius=.113,screen_sha=arc.hashfile(o.screen),early_sha=screen['early_sha'],seed=seed,
