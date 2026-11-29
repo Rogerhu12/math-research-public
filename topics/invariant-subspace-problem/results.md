@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [同一复多项式的 Catalan 有限恢复与真实高叶](results/R267-appendix-catalan-finite-window-same-polynomial-recovery-and-actual-high-leaf-sources.md)：8e183a5；精确 Hankel 逆费、无 δ 逆的正幂恢复、同 Ω 柱下界及含 α^n 的实际混合系数；单列运输仍开放。
+
 - [整个 β0/u0 五原六次域首次输入](notes/2026-11-29-unit211-Phi-zero-beta-zero-entire-u-zero-five-original-sextic-fibers-8542-input.md)：ea15aa9，完整真实 Gram/F2 两项、F6 五原标签、全 QQ 因子/重数、全十列和普通 QQ 原回代；未执行。
 
 - [Bv0 原值图的 μ、2μ+3 与单点移位显式单位](results/R150-appendix-unit211-W-b0-Bv-zero-explicit-mu-and-singleton-shift-units.md)：仅原 q2/E2/H/Bv 即付 μ、Y、Bμ、Rv、1−hB/1−hC；完整显式原逆，不需 f0 或 NV。
