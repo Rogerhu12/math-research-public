@@ -156,7 +156,7 @@ ASQ28：真实C⁻¹ZB与T_F⁻¹按原序，927自然列只在输出取权；�
 
 ## 9. 2026-11-29 当前实际接续
 
-Astra-exact-e6d12941-20261129；QUEUE进行中。第1–8节逐字保留。[压缩前完整open](https://github.com/Rogerhu12/math-research-public/blob/4f0e06dd777e62e3e0f6b8945562553cd0aa4c48/topics/visible-flex-exact-nearby/open.md)及递归历史保全部球/域/mean/ports/失败/unknown；完整证明见results.md与当前HANDOFF，旧成功不重算。
+Astra-exact-e6d12941-20261129；QUEUE进行中。第1–8节逐字保留。[压缩前完整open](https://github.com/Rogerhu12/math-research-public/blob/62ef7c0f456fec9c40129c6755ae50e3be61020e/topics/visible-flex-exact-nearby/open.md)及递归历史保全部球/域/mean/ports/失败/unknown；完整证明见results.md与当前HANDOFF，旧成功不重算。
 
 POSALL实际全正j≥1/独立mean/真Robin/selected height已逆；Fraction46270365421/1全4650过。ROOTCHARTS给全v⊥L²↔−uH1/3真signed根图和真96响应下界3.6e−6。SEVENWEAK补全7弱端口到PW全腰，保独立height与原域。负腰全图不能由正根正性代替。
 
@@ -166,18 +166,6 @@ TC已全7724；TC96BLOCK只排除两旧各向同性预算，不称true奇异。A
 
 主联合仍保原CℱB/PH⁻¹次序、negative/ν/height/phase/normalizer/第四Robin/腰、qν−Z≤.005、H1/fullmean/residual0、γA0/H8193、tame/可求和迭代；全部B/C/Cmean/period/holonomy/单world/两regular caps和最终共同metric及闭嵌入全geometry必须同解完成。有限输出相同的公共偏差尚未知，不能置零。
 
-FLATRIMS：两完整moving rims已到真flat collars、空间period闭合；intrinsic holonomy非零，仍两口待填，新领圈reach未付。
+OPENSHAPE保∞真实shape与任意有限共值，但偏差未指定。ADJOINTINTERFACE与HOLONOMYBRIDGE已给同解全tail/真实mean余维消元；原含high反馈96×96物理腰块未逆。FLATRIMS/CAPINVERSE/SMOOTHFINITE/COLLISION各完整scope见results.md，仍无共同闭面。
 
-OPENSHAPE：同κ̄下全解析腰至多余维1，有限真实端口可同时固定且保∞自由；共同偏差是输出，绝不能置零。
-
-CAPINVERSE：真regular球面帽的全高N已逆；其全M及低3个N是同解输出，真实两缝尚须同时匹配。
-
-ASQ25全receipt已记录source/params/run/SHA及四目标宽界；真实剩余是含全high反馈的原96×96物理腰块，五列minor不能代替。
-
-ADJOINTINTERFACE：全负adjoint与同positive根的uniform tail/mean已界；仍须真实96 physical rows、全high反馈与finite signed评估。
-
-HOLONOMYBRIDGE：全core真holonomy已连regular外图，近腰mean源pivot>1.35可严格消一余维；不消96odd、高反馈、phase或world。
-
-SMOOTHFINITE：真smooth regular cap已精确付任意指定有限共余谱的linear圆锥迹；无限谱/非线性全缝仍待。
-
-COLLISION：真实非线性平腰波包交互/分离及固定开片已成；两横端未闭，仍需global回流/regular caps。
+ASQ25TIGHT保六actual中心，以旧已成strong源界得三列joint误差.000153534/.000298970及真strict正投影；不改旧record，不授96联合逆。

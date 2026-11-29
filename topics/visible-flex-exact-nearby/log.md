@@ -315,3 +315,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-29 14:42:18 UTC，Astra-exact-e6d12941-20261129：SMOOTHFINITE证明全核：Vτ=mZ、Zτ=mPV由真实旋转Gauss–Codazzi导出；step只作L1参考，内支撑Gram满秩与IFT给单一smooth sign-changing cap，所有指定finite modal端项exact。没有把C1参考或linear模当有限闭flex，逐条推送。
 
 - 2026-11-29 14:42:31 UTC，Astra-exact-e6d12941-20261129：COLLISION完整方程/几何核实：W=(PB²+Q²)/(a²+B)保全部非线性，两个真Riemann不变量给有限传播和分离；腰π周期使位置/标架exact闭，K最小圆与腰曲率证含无标记非同余。只是two-boundary，继续实际双端闭合。FIVENEG首159个完整log行已核全gzip/raw SHA及chain，未重算，不授3073全成。
+
+- 2026-11-29 14:44:44 UTC，Astra-exact-e6d12941-20261129：ASQ25TIGHT完整推论：读取全部6×96原saved dyadics，BigInt exact平方比较核两侧norm，不重算旧science；消费原46255208926及ASQ22强源真列界，保原实际中心和旧宽receipt，得紧joint+两mean与第三strict真实signed下界。H/open§9压缩只索引62ef7c0完整页，第1–8字不变。
