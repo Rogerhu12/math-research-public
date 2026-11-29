@@ -179,3 +179,5 @@ CHR/PH2/PH2W/MGC2/KNJ/MIXQ/CS2真实tail/metric/cap D²、两mean/span及tinyhei
 **R150-MCAP**：同真实selected γ的全频B/Cmean已精确匹配，cut改动<2.28e−7；新内collar源有完整弱/finite193费用，原body残差仍在。
 
 **R150-MSRC**：同真实全频cap匹配的Poisson collar追加普通源<.00112、H1/3源<.05，包含真mean；旧body残差/逆域/全部匹配未授。
+
+**R150-LAURENT**：闭面A+tB+t^-1C全部period若在开区间成立则B=C=0，完整证据封掉这条新构造；障碍不算最终完成。

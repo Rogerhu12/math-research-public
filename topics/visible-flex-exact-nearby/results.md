@@ -45,3 +45,5 @@
 - [R150-MCAP：真实全频帽匹配trial](results/R150-nonlinear-actual-full-frequency-cap-matched-core-trial.md)：完整B/Cmean精确，固定γ准入及显式有符号内部缺陷。
 
 - [R150-MSRC：帽匹配trial的全普通与强体源](results/R150-nonlinear-strong-source-for-the-cap-matched-collar-trial.md)：完整角导、Poisson lift及两实际源范数，保mean。
+
+- [R150-LAURENT：闭面三项实Laurent二形族刚性](results/R150-supplement-closed-laurent-second-form-rigidity.md)：全period延拓与nullity完备证明；仅排除新构造。

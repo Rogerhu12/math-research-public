@@ -195,3 +195,5 @@ results.md的R150前完整索引移至同层results-before-R150.md，保持<100K
 2026-11-29 12:05:03 UTC — R150-MCAP：同真实selected γ的全频B/Cmean已精确匹配，cut改动<2.28e−7；新内collar源有完整弱/finite193费用，原body残差仍在。 继续原全core/全matching完成门。
 
 2026-11-29 12:05:14 UTC — R150-MSRC：同真实全频cap匹配的Poisson collar追加普通源<.00112、H1/3源<.05，包含真mean；旧body残差/逆域/全部匹配未授。 继续原全core/全matching完成门。
+
+2026-11-29 12:05:35 UTC — R150-LAURENT：闭面A+tB+t^-1C全部period若在开区间成立则B=C=0，完整证据封掉这条新构造；障碍不算最终完成。 继续原全core/全matching完成门。
