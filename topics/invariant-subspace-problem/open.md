@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-adjacent-empty-3510-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-degree4-atlas-3515-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴。[零点degree2整闭](results/R150-appendix-essential-four-unit-four-reduced-points-entire-zero-degree-two-ordinary-seven-source-exclusion.md)：3505唯一首次1.830936秒exit0，Rν度66五QQ因子全部ordinary七原+φ/实际den回返并保原重数厚度，无保留域。新[三邻m≠0相邻两缺边整闭](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-nonzero-moment-adjacent-two-missing-edge-faces-are-empty.md)，原Euler→γ(b)γ(c)0→四权面原单位返还，活动图现仅K4/缺一边。继续这两型、三邻m0、四邻及全部物理条件；旧已闭碰撞/相对边保档。
+1. rankH4余211/1⁴。零点degree2整闭（3505唯一1.830936秒exit0，五QQ因子原重数全ordinary返）；三邻m≠0图仅K4/缺一边，碰撞及双缺边已闭。新[四邻m≠0十二图/首一碰撞三次/H六系数unit覆盖](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-nonzero-moment-twelve-charts-collision-cubic-and-original-H-head-cover.md)保三矩双向、Ψ²厚度、三CRT/合权unit、同m³四Ci/全15桥及物理Δ²/Δ³。继续两余图、三邻m0和四邻；不称全物理长度3。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧≤616824/b0≤23088、µ等unit/HN0真4/44；e207撤及JN/edaf/fea786/38abb4尾冻保。真J/左核/旧双碰撞/A分歧/特殊Z闭支与两14次node环境、B分歧A1/tunit保档。新[整个原h0/k1含厚度排空](results/R150-appendix-unit211-entire-h-zero-k-one-original-value-collision-exclusion.md)无需特殊Z/分歧/A1或t：三moment恰(b−1/2,λ−1/2−w,w²)，模w后真NV/E0/N0/P1两式与EB/EC付a,d,j并双向恢复，始终不倒aq−1；原4NB−2PB−2ℓEB付(3a−1)²、真实PB中心−9/8，显式差商平方返单位后提升w²。对称k0/h1亦闭；h0/kunit上k−1、2λ−1、w及k−2λ真unit，三矩双向恢复b,c,w，a剩余花括号未付，保a0。继续完整同点权/mean/PN及U图外，未执行数学。
+W旧≤616824/b0≤23088、µ等unit/HN0真4/44；e207撤、JN/edaf/fea786/38abb4尾冻；旧真J/双碰撞/A分歧/特殊Z及两14次node、B分歧A1/tunit保档。[全U图h0/k1及对称k0/h1含厚度整闭](results/R150-appendix-unit211-entire-h-zero-k-one-original-value-collision-exclusion.md)；h0/kunit已付k−1、2λ−1、w、k−2λ，a0保留。继续同点a0/mean/PN及U图外；具体原来源/运行身份保完整快照。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 

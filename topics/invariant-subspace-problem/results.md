@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜已证明：四邻非零矩完整十二图、碰撞三次与原 H 六系数覆盖。** [R150 degree4 全原矩模型](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-nonzero-moment-twelve-charts-collision-cubic-and-original-H-head-cover.md)：原方差及Q/TQ普通身份付12图，前三权Lagrange与首一z³双向；四邻判别式=unit·Ψ²保厚度，Ψ0三CRT碰撞及合权unit；真H(w)含全部原误差且六边系数显式生成1，保全部零边/半权、同m³四Ci、一般m≠0十五偏导及碰撞Δ²/Δ³完整最高式。未宣整图空或全物理长度3，无数学执行。
+
 - **2026-11-29｜已证明：三邻非零矩的相邻两缺边整个闭面为空。** [R150 原 Euler 与四权面普通排除](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-nonzero-moment-adjacent-two-missing-edge-faces-are-empty.md)：完整十五普通偏导给γ(b)γ(c)=0；半权图保真实厚度，经原D偏导和四mean付全部新单位，最终EC/d=5(2f−1)/12；单位权图原EB=85/12。对称四权面都为空，原乘积返1。活动图仅余K4或缺一边；两型、三邻m0及四邻未闭。
 
 - **2026-11-29｜已证明：零点 degree2 整个原分支为空。** [R150 七原普通数域排除](results/R150-appendix-essential-four-unit-four-reduced-points-entire-zero-degree-two-ordinary-seven-source-exclusion.md)：唯一首次3505为1.830936秒exit0；准确Rν度66五因子及原重数20/9/10/2/1全覆盖，ν/ν±2旧unit、另线性与25次整域全部x6根原gcd得1，五份ordinary七原+φ和35actualden末返；乘原重数返原理想1并保厚度，结合已闭半权/邻边零及所有旧边界关闭整个degree2。零点现余degree3/4；R150/ISP未解。
