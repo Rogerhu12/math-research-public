@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R150/W：A1 线性均值的平方头与精确乘积理想](results/R150-appendix-unit211-W-b0-A1-zero-linear-mean-square-head-and-exact-product-ideal.md)：rm=ΓL/r0、一次头为旧单位×Γ²；原两均值精确(qη,ΓL)，开图/闭图及平方头幂零结构全部保留，无新单位宣称。
+
 - [R267：实际负指数真空界与复 Blaschke 整逆源](results/R267-appendix-actual-negative-exponential-vacuum-bound-and-complex-blaschke-inverse-sources.md)：完整 carry 逐位张量递推与同一 Laplace 卷积支付有限复乘积；一个实 Blaschke 因子仍不能控制正根列，一般复移动来源继续。
 
 - [R150/W：f=0 完整 NV 三项原身份与同σ四元模型](results/R150-appendix-unit211-W-b0-f-zero-full-NV-three-term-identity-same-sigma-four-generator-model.md)：无二三矩假设的完整三项式、真free4/七原28列；Bv0两个新三次保完整原倍，仅该支µ单位，未运行新目标。
