@@ -37,3 +37,5 @@ R88084 all4exactbudgetsexclude2actualg,578new/14.610598882s; R862105 finitefield
 R829149 officialfailure12:07:03 but14:18stilluploadinprogress+postpending. 12:15FIRSTattemptBlobNotFound obtained0bytes, never successfulFIRST; noolderrestart. Allotherunresolved tasks remaininexactarchives.
 
 两个完整空间运行的原样终点、全artifact、FIRST和独占费用已分别保留。R885独立η54.05695且几何违约.14467；R888独立η2.51630、路径准则亏损.11555，虽真实方向检查通过仍无共同固定度量闭壳。完整结果见notes/2026-11-29-r885-r888-complete-spatial-and-fixed-material-natural-returns.md；R890以两真末态改整帽面，旧数值均不重算。
+
+R889完整证明已root+两同伴核：保护.12真弧长负曲率、后续Mℓ≥30/17，真共形ρ<.764处变差>.5；仅越过实际R880四预算/R886 .14假设，不声称reach或等距壳。R876135全部19件/13Python/135绑定与原105+84逐项全文核，旧810归一化列不用。并保存已全审R827148完整原位源及零科学整ZIP自包含官方重开试验；两科学工单均待本次真pull/push回执再填。
