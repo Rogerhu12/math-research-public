@@ -430,3 +430,7 @@ R786实际三阶包已独立审源并核对全部62条SHA绑定；原R793的7684
 ## 2026-11-29 00:40:44 UTC｜R779 natural twelve-accepted receipt and exact Householder continuation
 
 R779原12次接受的全部9472新件与旧R775完整件、费用已核；完整1082列、6个独立方向和283个QR叶均不重算，下一件为原[305640,306720)有尺度/无尺度Householder。见[自然结果及精确续单](notes/2026-11-29-r779-original-paid12-and-next-real-householder.md)。两位代理审源，54条绑定全部一致；此次推源，原1800秒/全部相位/同一科学指纹保持，未有合格非零壳。
+
+## 2026-11-29 00:42:23 UTC｜R796 true whole-position source after complete original R791
+
+R796整环带实际位置及全部六项导数已两位独立审源，48条SHA绑定齐。原R791的18条轨线与9角失败全部继承；327/1623真实列、全Gram、硬袖、两物质代表、完整双谱均明付。新增真活角窗独立导数门，粗层度量合而几何败保留原记录升层，所有留壳用共同D重核。见[位置构造](results/R796-a-whole-Cartesian-annulus-from-the-actual-Darboux-meridian.md)。只推源，原1800秒工单随后；连续全壳和完成均未证。
