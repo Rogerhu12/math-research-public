@@ -25,3 +25,7 @@ R811136/R850242 六源已实际 c03a8d73 推送；现各请求只补四实际管
 ## 2026-11-29 16:57:21 UTC｜Preserve complete R894 material return and authenticate R852 original state
 
 R89486 run46284761538/job141414761216 全步自然16:50:16成功，FIRST378686B/cf266d66…一次；whole15319623430/2860642363/cf82f7f6…；新增16284、复用8759、科学927588767742ns、I/O28158396389ns；frozen=null/next=null/continuous=false，完整9979B原印本保全。R852242两metadata源已root全文及同级核，按1670+76782+108932=187384全对象、408叶、完整费用/失败/未付栈读实际22.736GB，零科学重付。
+
+## 2026-11-29 17:04:25 UTC｜Exact common-metric cone band with complete real publication records
+
+R897完整四节root及双peer核；首管理publisher46287096105于17:01:31因压缩H改了固定pull句式而未推，零科学，原失败收据保留（该次实际pull提交未输出，不编造）。恢复原句式后重发相同证明。R876原expense明确2368新+17旧=2385累计，4736新event；此前2385新是摘要误读，原账未变。R850242源门零科学失败/FIRST已唯一缓存，严格owner门修复中。

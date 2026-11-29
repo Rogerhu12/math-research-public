@@ -1,0 +1,18 @@
+{
+  "schema": "administrative-publication-failure-original-v1",
+  "original_receipt": {
+    "run_id": "46287096105",
+    "staged_branch": "astra-8cdb3418-r897-exact-oblique-annulus-and-real-movable-shape-family",
+    "started_at": "2026-11-29 17:00:11 UTC",
+    "scientific_evaluations": 0,
+    "rounds": [],
+    "pushed": false,
+    "staged_commit": "5c7c47cef153fde45e4537c20130f527e5a7554e",
+    "error": "Public pull sentence missing",
+    "completed_at": "2026-11-29 17:01:31 UTC"
+  },
+  "all_science_repeated": 0,
+  "whole_original_first_log_bytes": 13678,
+  "original_first_log_sha256": "b76b0b2bc71a15e39211582481c5f0a3afec6d03ee6328622f93e4f37950f6b0",
+  "reason": "The compact HANDOFF changed the exact public/private pull receipt anchors. Both original CLI pulls and unchanged-rule checks precede this failure, but their local heads were not emitted before the exception; no exact missing head is fabricated. Restore the existing documented anchors and publish the identical reviewed theorem with fresh actual pulls."
+}

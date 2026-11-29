@@ -329,3 +329,5 @@
 - [R894：整个真帽面的容量坐标、自由共同材料与两端硬接合](results/R894-capacity-on-the-entire-physical-cap-and-a-free-double-marked-material.md)
 
 - [R896：完整同轴硬帽与窄分隔腰的全路径、全时法球和整像预算；共同材料内桥仍未解](results/R896-a-complete-coaxial-hard-cap-and-a-narrow-separating-waist.md)
+
+- [R897：实际斜锥完整同度量环带与可变非圆肩（两侧BVP仍开）](results/R897-an-exact-oblique-cone-annulus-and-a-movable-common-metric-bridge.md)
