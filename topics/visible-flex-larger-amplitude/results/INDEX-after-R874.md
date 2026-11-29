@@ -135,3 +135,7 @@
 ## Run70 — 原四支真实取消终态与完整已返范围
 
 [完整终态](../notes/2026-11-29-run70-original-cancelled-four-stress-spheres.json)32182B/Git6aca96fbd73b94ee0bd21566ab3f73b7ae31923c。run46205636636/1、job141167560617、源4a15119d0fd9f49bb54affa5c5ddcb68e9a1df8c，官方06:22:04Z cancelled；21原科学源、实际环境/入口/四PID和30报告/30整网身份全保。原60/60中后30均未返，四child退出码/私有后续未知，终log BlobNotFound不猜因。最后各返g35.5713/91.0279/222.248/270.095；投影弱balance约2e−13并未支付真剪切>.22、Gauss48–68、period及曲率，未达到完整目标。
+
+## R897 — 真曲长肩使整个中央相对于完整初球面距离凸
+
+[完整证明](R897-a-genuinely-curved-long-shoulder-makes-the-whole-prescribed-middle-intrinsically-distance-convex.md)13290B/Git958488056cafdb280348298dd7b25e87c6c87003；[完整几何源](../scripts/resume_20261126/r897_genuinely_curved_long_shoulders_and_distance_convex_middle.py)7274B/Git28af43c055f6444defd1ba6b026f2673fca966c2。新固定原g全部闭图、真正21.3曲肩、D<67.1/raw reach2.025、开放握与held比例均显式。任何middle→middle原材路的球面比较/可数excursion替换，加所有middle-cap/cap-cap实际3D弦收缩，付整个预设子集全部材路。未知两肩非等距已成；R898精确Cauchy障碍仍适用，后续真正改输入。

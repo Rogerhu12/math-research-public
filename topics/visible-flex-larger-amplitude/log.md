@@ -37,3 +37,9 @@ root亲读全部五新科学源、实际观测者和workflow。真实Fraction卷
 ## 2026-11-29 — Run70 官方取消，实际范围单独落账
 
 root另取官方jobs确认141167560617 completed/cancelled、科学step仍in_progress/conclusion null，不能填child退出。真实原ledger81238B/Gitd4a3a83442de16a10e7289abf27d2aa7b7137803与main一致，30报告和30网全件身份保存；原四PID各返10/10/5/5，fine level均缺，终log实际BlobNotFound不造缺件。完整32182B终态记录保源参/预算/科学结论。已返弱balance近2e−13但真正全shear−capH>.22、末返全度量35.57至270.09，科学失败/未访如实分开。只移出70已结束runner当前读行，其原记录仍在全部notes/历史；其他原任务继续。
+
+## 2026-11-29 — R897 全原材料路径条件，及第二次终端恢复
+
+root亲读13290B全证明及7274B几何源；核真实径向长21.3使短路不能触帽、H≥cos(.01u)球面长度比较、可数excursion绝对连续替换，以及同一两帽姿态的全mixed弦平方预算。原guide的normal管/D/grip/held与未知等距肩范围分开；这只是完整必要子集，R898/R903继续给真正Cauchy约束。所有旧否定不扩到新输入。
+
+06:58:30实际git pull再遇No usable execution environment；06:59新环境可用而原临时clone已丢，重新隔离partial clone并真实pull至87e8ae056dc5527f3ffdc35832b5de4662bd9eb2，07:01:18核回执两README原blob未变。中间无新的API main写入；恢复CLI推。另如实记录：子任务在06:59:29–07:00:29窗口对104七个与107八个新.py做了额外本地ast.parse，十五返回exit0、未运行模块/科学输入、无输出文件；已明确停止这类额外准入，不将其作科学/可用性验证或发布门，原Actions全部预算保持。具体范围为104 area_lip_map_jets/positive_density/physical_root/generating_map、area_registered_lip_world、area_corrected_lip_facts/shell_phase；107 rolling_true_lip_geometry/sweep/map、calibrated_rolling_physical_modes、rolling_curvature_response、rolling_registered_lip_world/facts/shell_phase。
