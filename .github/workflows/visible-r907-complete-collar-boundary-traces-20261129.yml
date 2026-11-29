@@ -1,0 +1,80 @@
+name: R907 two complete isometric collars and every boundary jet
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-new-mechanism/computations/request-r907-complete-isometric-collar-boundary-traces-20261129.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r907-entire-boundary-jets
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 100
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /.github/workflows/visible-r907-complete-collar-boundary-traces-20261129.yml
+            /topics/visible-flex-new-mechanism/computations/request-r907-complete-isometric-collar-boundary-traces-20261129.json
+            /topics/visible-flex-new-mechanism/results/R907-entire-nonrotational-isometric-collars-from-four-characteristic-sectors.md
+            /topics/visible-flex-new-mechanism/scripts/r907_true_material_on_two_complete_collars.py
+            /topics/visible-flex-new-mechanism/scripts/r907_directed_characteristic_strips_and_two_full_traces.py
+            /topics/visible-flex-new-mechanism/scripts/r907_periodic_six_jets_at_the_full_isometric_rim.py
+            /topics/visible-flex-new-mechanism/scripts/r907_measure_complete_boundary_worlds_and_four_true_diagonal_seams.py
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r907-two-directed-complete-boundary-jet-tables.md
+            /topics/visible-flex-new-mechanism/computations/r907-true-collar-boundary-enclosure-schedule-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/r871_enneper_interval_equations.py
+            /topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+            /topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py
+            /topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py
+            /topics/visible-flex-new-mechanism/scripts/r885_complete_named_scientific_operands.py
+            /topics/visible-flex-new-mechanism/results/R899-one-sided-characteristics-rule-out-the-entire-protected-R889-family-at-the-old-bottom.md
+            /topics/visible-flex-new-mechanism/results/R901-a-deeper-marked-stationary-closure-and-clearance-on-the-entire-protected-collar.md
+            /topics/visible-flex-new-mechanism/results/R903-four-exact-protected-Enneper-patches-and-their-two-sided-clearance.md
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Prepare the original artifact uploader and bind all administrative and scientific modules
+        run: |
+          mkdir -p r907-complete-collar-state
+          echo '7693f9c57c7218f8a1ccc561345af85be1dedd175cf5eb26c271b7519917a2f2  topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py' | sha256sum --check --strict
+          python topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py bootstrap --receipt r907-complete-collar-state/native-upload-bootstrap.json
+          echo '59b79ca8f5bd52ff942c5bf55c12d2c3dc508313cfbcead4cb4c3896bdb1662c  topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py' | sha256sum --check --strict
+          python topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py --request topics/visible-flex-new-mechanism/computations/request-r907-complete-isometric-collar-boundary-traces-20261129.json --receipt r907-complete-collar-state/verified-source-bindings.json
+      - name: Measure both isometric disks and their whole periodic boundary data
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+          --request topics/visible-flex-new-mechanism/computations/request-r907-complete-isometric-collar-boundary-traces-20261129.json --lane R907-two-entire-isometric-collars
+      - name: Preserve all directed enclosures, original expenses, full checkpoint and remaining operand
+        if: ${{ always() && hashFiles('r907-complete-collar-state/native-upload-bootstrap.json') != '' }}
+        uses: ./.github/actions/visible-original-upload
+        with:
+          name: visible-r907-complete-collar-enclosures-${{ github.run_id }}-${{ github.run_attempt }}
+          path: r907-complete-collar-state/
+          include-hidden-files: true
+          retention-days: 30
+          if-no-files-found: error
+      - name: Preserve partial administration on failed artifact handling
+        if: failure()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: visible-r907-entire-collar-failure-${{ github.run_id }}-${{ github.run_attempt }}
+          path: r907-complete-collar-state/
+          retention-days: 30
+          if-no-files-found: warn
