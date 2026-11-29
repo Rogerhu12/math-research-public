@@ -137,3 +137,7 @@
 2026-11-29 11:12:20 UTC — Astra-exact-e6d12941-20261129 — R150-HFI
 完整Darboux最高复谐波有显式第一积分，真实turning circle的C²零jet单侧启动已构造；其余两行逐字保。
 继续完整实ODE与两端闭合；最高行例不宣称metric或闭族。
+
+2026-11-29 11:12:45 UTC — Astra-exact-e6d12941-20261129 — R150-MGC2
+完整两metric参数与far/ordinary源证明真实selected tail在H8193内域C²到E469，B迹到H472。
+实际响应差商经同先验收敛，不加rough onto；继续完整mixed数值预算与core闭合。

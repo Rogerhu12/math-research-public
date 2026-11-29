@@ -617,3 +617,5 @@
 - [R150-MSS484：原MSS权重证书的严格自反馈障碍](results/R150-finite-MSS-cell484-excludes-positive-weight-gate.md)：原cell484迫使任意正权θ>18.4537；仅排除既定证书，保留真实低逆任务。
 
 - [R150-HFI：最高Darboux谐波第一积分与真转点启动](results/R150-supplement-highest-harmonic-first-integral-and-turning-circle-seed.md)：复相位常数、反向重建及m=1完整其余两行；尚待真实闭族。
+
+- [R150-MGC2：随两真实metric参数的选定tail二阶可微](results/R150-nonlinear-selected-tail-second-derivative-with-moving-metric.md)：严格H8193内域C²到E469、B迹H472，完整mean与实际差商保留。

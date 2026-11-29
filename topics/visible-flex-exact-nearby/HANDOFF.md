@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 11:12:24 UTC。
+维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 11:12:45 UTC。
 **总任务未完成，继续推进，不等用户回复。**
 
 ## 规则、接手与环境
 
-公开部分克隆已 pull 到 eac667da6e2c54d30e4364884e53455865cb1e8a，根/topic README 无差异；API发布前读到 a5876f72e7fede9d9a5e787fdd5e7ffeacf5ea07，两 blob 分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。私库根核至945024ce5d27c66ffefb04ffbb533293b4343742，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功 a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
+公开部分克隆已 pull 到 eac667da6e2c54d30e4364884e53455865cb1e8a，根/topic README 无差异；API发布前读到 a251d157956bdb465ffee5505583a1a7b1a46a97，两 blob 分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。私库根核至945024ce5d27c66ffefb04ffbb533293b4343742，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功 a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
 每次pull（至少每小时）核两库根及topic规则、只读差异。子代理全部显式gpt-6.2-astra/ultra。新结论有完整证明才进results，逐条推送，禁止force；非快进立即rebase再推。终端不可用时按根#8只传<100KB完整小文本，以新父树非强制快进直至成功。
 本次私库索引85MB，pull/稀疏索引操作出现137；其后系统将executor标unavailable。公开终端已恢复过但现同样不可调用；不等待环境恢复，继续GitHub小文本与公开Actions。详见[接手与TC三段续算](notes/2026-11-29-takeover-and-TCF-three-gaps.md)。不公布令牌，不上传可再算大数据。topic≤200000000B、H<10KB/open<30KB/Markdown<100KB；原不可重跑目标及全部旧false/unknown保持。
 
@@ -49,3 +49,5 @@ Zdef6a71cb8109b095cd242823d181e7c1ef525355b9b90bf8c59f88668b68231d04。
 - **R150-MSS484已证明**：[MSS原正标量证书的实际自反馈障碍](results/R150-finite-MSS-cell484-excludes-positive-weight-gate.md)。完整79921B actual SHA cff8c08b0600416b0c22f37c8cbc72d416911cdeeee3c58fe9199d149cfae667及原apply已核；cell484第一自块已保存上界标量>18.4537，suffix首叶系数1使任何2850正权都θ>18.4537。因此不补原模式余行来尝试该门；保485行/1424双流、原未执行门和全部false，转保符号矩阵缺陷及新局部pivot。此结论不证明真实算子奇异。
 
 - **R150-HFI已证明**：[最高Darboux谐波第一积分](results/R150-supplement-highest-harmonic-first-integral-and-turning-circle-seed.md)。复最高系数c有(a²c′−aa′c)²/[(ac′)²−m²c²]=κ，保零点/exceptional支；真a′=0可显式启动C²零jet最高行，尚须其余完整行。m=1固定phase的三真实方程全列，例外支降为三实一阶ODE，继续真正闭带/领圈而不将最高行当metric精确。
+
+- **R150-MGC2已证明**：[两真实metric参数联立的selected-tail C²](results/R150-nonlinear-selected-tail-second-derivative-with-moving-metric.md)。严格H8193内域到common E469、B-height到H472为Fréchet C²；fixed-real-angle径向Cauchy+两real角导、深尾及真94seed全保。用实际V的预极限差商和SRH先验获得二阶导，不假设rough onto；全mixed二阶源的可用数值tame预算继续支付，未授core/最终固定metric族。
