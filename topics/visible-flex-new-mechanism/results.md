@@ -347,3 +347,5 @@
 - [R903：原R889材料的四个真实等距补片、完整延拓及所有相关双侧法球](results/R903-four-exact-protected-Enneper-patches-and-their-two-sided-clearance.md)
 
 - [R907：两个真实固定材料上的完整非旋转等距内领、全周期六迹及全部相关法球](results/R907-entire-nonrotational-isometric-collars-from-four-characteristic-sectors.md)
+
+- [R902：真实新右转材料的完整已知外翼、全部六迹及与全静壳的双向法球](results/R902-an-exact-outgoing-annulus-with-two-sided-clearance-to-the-marked-shell.md)
