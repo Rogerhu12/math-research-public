@@ -4,13 +4,13 @@
 
 ## O1. 实际设计到λ1
 
-最高原接受λ=.256/M48。原.512最新全Newton/preJ及完整CSR仍在普通盘；本次原outer恢复在CSR前join(-9)，原因未知。独立流式第三QR已真返回，后续55595完整残差/方向在宿主失联时终态未知。继续完整solve、原RMS/BC/metric验收和λ1；保全部节点/变量/参数/mean/端点，工程终止不能充作数学失败。
+最高原接受λ=.256/M48。原.512最新全Newton/preJ及完整CSR仍在普通盘；本次原outer恢复在CSR前join(-9)，原因未知。独立流式第三QR已真返回，后续55595完整残差/方向真实退出137，原因未知；宿主恢复后仍用同一factor续接。继续完整solve、原RMS/BC/metric验收和λ1；保全部节点/变量/参数/mean/端点，工程终止不能充作数学失败。
 
 原来源：[接受.256](notes/2026-11-29-design-lambda256-M48-strict-accepted.md)、[.512原终态](notes/2026-11-29-design-lambda512-M48-third-QR-engineering-terminal.md)、[原域回溯](notes/2026-11-29-analytic-lambda512-frenet-domain-backtracking.md)。不重跑旧成功样例。
 
 [R107](results/R107-actual-circle-center-and-shorter-material-window.md) 给新实际输入S=float(.58)、Ω=61/100；同R87的k=.5、b、w和六坡，完整几何条件下仍满足held10%，具体种子的圆化补偿降至原.594倍以下。继续新窗实际BVP，不能把核积分或较小补偿说成BVP收敛；新设计必须重付全部闭图和固定g精化。
 
-新短窗Actions入口已提交；先看真实bootstrap、full BVP、DN及own1返回再续。新warm参数λ约.278724只作初猜，其四级核心诊断不算完整g精化。各实际返回后更新本文件和H，不在job启动或短期artifact保存处收尾。
+新短窗Actions run46256332689/job141325665545已在真实科学步骤执行，依赖/编译/规则已过；按实际full BVP、DN及own1返回续接。新warm参数λ约.278724只作初猜，其四级核心诊断不算完整g精化。[R109](results/R109-exact-short-window-warm-reparametrization.md)已严格付清同q、同原几何核心的短窗精确换参（整盒正曲率和两端主模符号），其有限截断仍须完整BVP接受。各实际返回后更新本文件和H，不在job启动或短期artifact保存处收尾。
 
 ## O2. 真实非线性尾与闭合
 
