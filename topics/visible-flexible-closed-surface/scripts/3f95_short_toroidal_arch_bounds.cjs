@@ -57,8 +57,8 @@ function smooth(t){const t2=sq(t);return mul(mul(t2,t),add(pt(10),mul(t,sub(scal
 const S=t=>hull(smooth(pt(t[0])),smooth(pt(t[1])));
 const unit=x=>[Math.max(0,Math.min(1,x[0])),Math.max(0,Math.min(1,x[1]))];
 function alpha(x,kind){
- if(kind==='pairs'){
-  const p=dec(-.14),q=dec(.02),[s3,c3]=sincos(scale(3,x)),[s6,c6]=sincos(scale(6,x));
+ if(kind==='pairs'||(typeof kind==='object'&&'p' in kind)){
+  const p=dec(kind==='pairs'?-.14:kind.p),q=dec(kind==='pairs'?.02:kind.q),[s3,c3]=sincos(scale(3,x)),[s6,c6]=sincos(scale(6,x));
   return [add(x,add(mul(p,s3),mul(q,s6))),add(one,add(scale(3,mul(p,c3)),scale(6,mul(q,c6))))];
  }
  const tau=dec(Number(kind)),k=dec(.63),u0=dec(.89),w=[.05523651221770,.05523651221790];
@@ -76,7 +76,7 @@ function alpha(x,kind){
  return [add(mul(sub(one,tau),x),mul(tau,v)),add(sub(one,tau),mul(tau,K))]
 }
 function angular(n,kind){
- const b=dec(.45),st=div(U,pt(n)),int=integrate(U,n,x=>sincos(alpha(x,kind)[0]),kind==='pairs'?6:180);
+ const b=dec(.45),st=div(U,pt(n)),int=integrate(U,n,x=>sincos(alpha(x,kind)[0]),(kind==='pairs'||(typeof kind==='object'&&'p' in kind))?6:180);
  const [sU,cU]=sincos(U);
  const A=mul(b,add(int.total[0],mul(div(cU,sU),int.total[1])));
  const rows=[];
@@ -108,11 +108,14 @@ function radial(n,includeInlet=false){
  return rows
 }
 function prove(nt=768,nu=512,kind='pairs',incoming=null){
- if(kind!=='pairs'&&(!Number.isFinite(Number(kind))||Number(kind)<0||Number(kind)>1))throw Error('invalid turning sleeve');
- const core=dec(kind==='pairs'?.60:.64),reach=dec(.115),K=dec(8.65);
+ const pair=kind==='pairs'||(typeof kind==='object'&&'p' in kind);
+ if(pair&&typeof kind==='object'&&(Math.abs(kind.p)>.140000000000001||Math.abs(kind.q)>.020000000000001))throw Error('invalid pair sleeve');
+ if(!pair&&(!Number.isFinite(Number(kind))||Number(kind)<0||Number(kind)>1))throw Error('invalid turning sleeve');
+ const core=dec(pair?.60:.64),reach=dec(.115),K=dec(8.65);
  const meridians=radial(nt,!!incoming),u=angular(nu,kind);
  const out={kind,nt,nu,boxes:0,area:9,minrho:9,z:9,W:9,norm:0,mixed:0,minSylvester:9,maxOffset:0,gram_upper:0};
  for(const {i,r,z,v,vz,a,az,w,w1,w2} of meridians){
+  if(incoming?.onlyRows&&!incoming.onlyRows.has(i))continue;
   const change=incoming?incoming(i,nt,nu):null;
   if(!incoming&&z[0]<=.8)throw Error('high axial germ');
   const gram=[];
@@ -124,11 +127,15 @@ function prove(nt=768,nu=512,kind='pairs',incoming=null){
    if(change){const jets=[P,V,U,A,B,D];for(let k=0;k<6;k++)for(let ax=0;ax<3;ax++)jets[k][ax]=add(jets[k][ax],change[k][ax][j])}
    const height=P[2],pos=x=>[Math.max(0,x[0]),Math.max(0,x[1])],clip=(x,m)=>[Math.min(x[0],m[0]),Math.min(x[1],m[1])];
    const diff=pos(sub(height,dec(.78))),small=clip(diff,dec(.02)),axial=add(div(sq(small),dec(.04)),pos(sub(diff,dec(.02))));
-   const N=cross(U,V),ar=sqrt(dot(N,N)),nn=N.map(x=>div(x,ar));
+   const E=dot(V,V),F=dot(V,U),G=dot(U,U);
+   gram.push([E,F,G]);
+   if(incoming?.metricOnly)continue;
+   const N=cross(U,V),area2=dot(N,N);
+   if(area2[0]<=0&&incoming?.inspect){incoming.inspect(i,j,null);continue}
+   const ar=sqrt(area2),nn=N.map(x=>div(x,ar));
    const rho=sqrt(add(sq(P[0]),sq(P[1]))),wxy=sub(one,div(core,rho));
    const W=add(mul(wxy,add(mul(P[0],nn[0]),mul(P[1],nn[1]))),mul(axial,nn[2]));
-   const E=dot(V,V),F=dot(V,U),G=dot(U,U),l=dot(nn,A),m=dot(nn,B),h=dot(nn,D);
-   gram.push([E,F,G]);
+   const l=dot(nn,A),m=dot(nn,B),h=dot(nn,D);
    let sy=9;
    for(const sign of [-1,1]){
     const XX=add(mul(K,E),scale(sign,l)),XY=add(mul(K,F),scale(sign,m)),YY=add(mul(K,G),scale(sign,h));
@@ -144,6 +151,7 @@ function prove(nt=768,nu=512,kind='pairs',incoming=null){
    out.z=Math.min(out.z,height[0]);out.W=Math.min(out.W,W[0]);out.norm=Math.max(out.norm,size[1]);
    out.mixed=Math.max(out.mixed,mixed[1]);out.minSylvester=Math.min(out.minSylvester,sy);
    out.maxOffset=Math.max(out.maxOffset,offset);
+   if(incoming?.inspect)incoming.inspect(i,j,[ar[0],rho[0],height[0],W[0],size[1],mixed[1],sy,offset]);
   }
   // The literal 181 samples are midpoints of equal subdivisions of [0,pi/3].
   // Their radial enclosures share the same exact meridian. Include either
@@ -159,11 +167,15 @@ function prove(nt=768,nu=512,kind='pairs',incoming=null){
   // A convex combination of both target intervals is enclosed by their hull.
   if(incoming&&i/nt<.0001/1.4679){e=hull(e,one);g=hull(g,[1.03,1.08])}
   if(i/nt>1-.0001/1.4679-1/nt){e=hull(e,one);g=hull(g,sq(dec(.45)))}
+  if(incoming?.capture)incoming.capture(i,e,g);
+  if(incoming?.metricOnly)continue;
+  if(incoming?.frozen){[e,g]=incoming.frozen(i)}
   const den=sqrt(mul(e,g)),maxabs=x=>Math.max(-x[0],x[1]);
   for(const [E,F,G] of gram){
    const x=sub(div(E,e),one),y=sub(div(G,g),one),f=div(F,den);
    const v=add(pt(Math.max(maxabs(x),maxabs(y))),pt(maxabs(f)))[1];
-   out.gram_upper=Math.max(out.gram_upper,v)
+   out.gram_upper=Math.max(out.gram_upper,v);
+   if(incoming?.gramCell)incoming.gramCell(i,v)
   }
  }
  out.pass=out.z>.348&&out.area>.015&&out.W>.115&&out.norm<1.879&&out.mixed<3.759&&out.minSylvester>0&&out.maxOffset<1;
