@@ -122,3 +122,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R1077§10：全a逆点的原七系数及I⁴真实两格边界
 
 实际全a²迹和真p³点比较给单槽eτ，规范两类核使c6固定非零；I⁴的24/120/154/86与微分框全部保，未预判末两格零。 [同编号全文](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。
+
+### R1077§11：三阶极的真实四列读者与原中央二阶系数
+
+全母K2/β核、真实p³深比较及Cartier精确给−20κ⁻³J5a_p²(1−a_p)CW1(T⁻²eτV)；前像取原Zp源，非零尚缺。 [同编号全文](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。
