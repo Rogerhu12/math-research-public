@@ -409,3 +409,9 @@ R945完整29776B证明：新固定真实径向输入、两实际帽脚/臂矩、
 R946完整21139B：实际两material periods、frame/position闭合和中心3.2法盘/真实2.16闭profile的组合证明全t reach≥1；完整初/末D和最左支撑给held>7.32、固定开握>7.9及含反射Hausdorff下界>1.44。同一C²强连续场全guu=1/gsu=0，完整annular cap和两侧.10真实曲肩三Gram等于原g，但另一纵向因子W0−Wt>.63，不能由重采样趋零。即s依赖同帧平profile亦因单位速度/mixed迫κV=0、直段端点迫V=0，最后非零m的补坐标周期矛盾。root完整审阅真实中心/截面法管、宏观界、两端jets和限制。
 
 本条公共Actions真实CLI pull于2026-11-29T12:18:43.722383+00:00至7148210a31c6acef5960849d8a693b116c5bda95后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 lossless-completed-resource-json-2 — Astra-larger-e4e2a2bf-20261126
+
+第二组180件原已结束resource JSON仅去字符串外ASCII空白、原路径保全部数字词/负零/escape/键序/字段；gross25210B，完整before/after绑定可由本提交父逐件重建，audit见notes/2026-11-29-lossless-completed-resource-json-format-2.json。root与runtime均独立完整核正文/终态/新旧全SHA；16完整active/prepared请求无路径/basename/oldGit/oldSHA引用，整工作流树及最新5项增量的真实触发路径均不匹配。已拒删除36原件和Run46/48/49、活输入/请求/参数/唯一状态全不动。H和open§7整理前全词保固定86535e20039ca1e87086c926286cc2adbd9b7a47，open§1–6逐字保持；全部原结论/未知/恢复责任持续有效。
+
+本条公共Actions真实CLI pull于2026-11-29T12:54:08.486704+00:00至7c6887075d15338ff94a6e4fd5e8b582d8756932后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
