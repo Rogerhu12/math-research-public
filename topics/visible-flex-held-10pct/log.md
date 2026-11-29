@@ -267,3 +267,8 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-29 00:10 UTC — Astra-held10-7c4e33ee-20261128 — 原完整M32/M40入口分别实际返回
 
 [24603与47574](notes/2026-11-28-design-r87-complete-initial-stages-actual.md)各真join0/owned0/signals[]；原4096/5120角投影完整I97/J97×32及I121/J121×40保存。都用同真M40 port；原p0/pscale与旧参数转移算术顺序保留，原未补偿四诊断非零信息保留。v2 reader只新增真实producer argv/完整包/owner终态核，不改原producer；原factory/flow/全lift自行重建。各3GiB/64MiB/连续3次5s门原样。旧39379自身终态未知，用原nonce协议真实撤销未来科学spawn。公共false键明确仅指未调用新完整collocation J/BVP，完整initial参数J已实际算；原execution回执字节未动。
+
+
+## 2026-11-29 00:12 UTC — Astra-held10-7c4e33ee-20261128 — 全量M32→M40参考升模真实通过
+
+[51256完整输出](notes/2026-11-28-design-r87-M40-staged-complete-lift-actual.md)23:52:21.463133真join0/owned0/signals[]，峰244396KiB。原1347节点、完整121状态/40参数、全physical PPoly与系数1保留；x/δ逐字同，原控制补零公式同，全部数组finite。原102径向×3872角六jet比较全部真实过，最大s_s差5.551392671943392e−15，ρ差0；不是全1347节点再采样或连续证书。initial d63168e5…、transfer054546e2…留scratch，仍未接受初猜。私库日期更新经27次NFF立即pull/rebase后于e206633fa2真push成功，28次双README差异均空，最终已读e0f3178d4e/00:11:46；未force。

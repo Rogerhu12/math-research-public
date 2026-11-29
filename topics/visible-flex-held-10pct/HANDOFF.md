@@ -4,8 +4,8 @@
 
 ## 1. 授权、规则与实际拉取
 
-- 最近实际pull后双README已读锚 `8cb99d159ed3868a8d2fe5ee645f6952b32cafa4`（2026-11-29 00:10 UTC）。
-- 私库23:36:37真pull `ce516a655af0cd6fbf4b043d518fd91fdfa3150e`，双README空diff，QUEUE仍本会话/2026-11-28进行中；最迟次日00:36 UTC再pull。
+- 最近实际pull后双README已读锚 `980637bcd935caff539eb5ca903fe59ea8148cbd`（2026-11-29 00:12 UTC）。
+- 私库00:11:46真pull已读 `e0f3178d4e937aafc7d206abd437b733acf607f0`，全部28次pull双README空diff；QUEUE更新本会话/2026-11-29进行中已push `e206633fa2411cbf93c87c35abe7e6f95d762540`。最迟01:11 UTC再pull。
 - 每条结论push前pull/rebase核双README；变化只读diff立即执行并记锚。两库至少每小时pull；NFF立即rebase/push至成功、不force。PAT只CLI。H<10KB、单MD<100KB、课题<200MB；§15所有科学/证书数组不进Git/Release；§12不另设审批或重复门；§16新agent显式gpt-6.2-astra/ultra/forknone。API403后不换端点规避，正常CLI Git。
 - 完成须同一完整g/参数/t域的连通闭C²嵌入连续族：H有内点且径≥.2D、整像held≥.1D不对齐、全E3 δE>0、全时reach≥.03D、全域全时metric≤1e−6；空间/频率/时间精化到机器或求解容差，多个t小网格与严格存在差距说明，然后提高比例。有限pair/λ<1/条件预算不冒完成。
 
@@ -19,7 +19,7 @@
 
 **[完整M40 port已付](notes/2026-11-28-design-r87-M40-bounded-point-cache-port-actual.md)**：71200真join0，40模全返、前32/cut/参数与旧M32逐位同；22.486s/300192KiB。port SHA cae40ae811e5b50276435f88436a1d0a58fb0c5c38638a281634ba86fd41597f，out `held10-design-work/R87-strict-M40-bounded-point-cache-port-20261128-a`。原miss公式同，纯packed点缓存39.8MB，无逐出；64MiB只界packed副本。不重端口。
 
-**M40完整初猜/六jet新真返，严格BVP尚未启动。** [完整入口两阶段](notes/2026-11-28-design-r87-complete-initial-stages-actual.md)：old TTY24603于23:49:13.126220真join0/owned0，完整I97/J97×32；new47574于23:50:47.744079真join0/owned0，完整I121/J121×40。两者都用真实目标M40 port，各自实际原Lift.initial，完整p/pscale/J/原unlifted诊断保留，非截断补零初值。唯一full-transfer51256于23:52:21.463133真join0/owned0，峰244396KiB；原102径向参考×3872角点的全部六jet门过，最大5.551392671943392e−15<原1e−7、rho差0。原1347节点/physical PPoly/系数1全lift保全；initial SHA d63168e59b7a5230d61c626e2f9a0adadc02193ec598491ec1fba5fd77be81d5，transfer054546e2…；仍未接受初猜。design继续ef490严格M40全J；tail独占/tmp额外完整RAM/盘门，root不另启数值。
+**[M40完整初猜/六jet新真返](notes/2026-11-28-design-r87-M40-staged-complete-lift-actual.md)，严格BVP尚未启动。** [完整入口两阶段](notes/2026-11-28-design-r87-complete-initial-stages-actual.md)：old TTY24603于23:49:13.126220真join0/owned0，完整I97/J97×32；new47574于23:50:47.744079真join0/owned0，完整I121/J121×40。两者都用真实目标M40 port，各自实际原Lift.initial，完整p/pscale/J/原unlifted诊断保留，非截断补零初值。唯一full-transfer51256于23:52:21.463133真join0/owned0，峰244396KiB；原102径向参考×3872角点的全部六jet门过，最大5.551392671943392e−15<原1e−7、rho差0。原1347节点/physical PPoly/系数1全lift保全；initial SHA d63168e59b7a5230d61c626e2f9a0adadc02193ec598491ec1fba5fd77be81d5，transfer054546e2…；out `held10-design-work/R87-strict-lambda256-M40-staged-complete-lift-20261128/complete-transfer`；仍未接受初猜。design继续ef490严格M40全J；tail独占/tmp额外完整RAM/盘门，root不另启数值。
 
 23:26前后环境断开、23:35:40真实恢复，原数据仍在；root三处WIP实际保留、另三处未落，已按真实状态续。旧39379工具handle丢失，最后23:25:56/iteration169未spawn；原observer目录从未出现。23:40:48已写真匹配nonce撤销请求52727695…，原v3在Popen前及运行循环读该请求，封后续候补新子；不冒旧轻waiter自身真join。原shared-b未知终态也保留。
 
