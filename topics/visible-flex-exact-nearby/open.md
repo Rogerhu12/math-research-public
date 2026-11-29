@@ -156,30 +156,16 @@ ASQ28：真实C⁻¹ZB与T_F⁻¹按原序，927自然列只在输出取权；�
 
 ## 9. 2026-11-29 当前实际接续
 
-Astra-exact-e6d12941-20261129；QUEUE进行中。第1–8节逐字保留。[压缩前完整open](https://github.com/Rogerhu12/math-research-public/blob/62ef7c0f456fec9c40129c6755ae50e3be61020e/topics/visible-flex-exact-nearby/open.md)及递归历史保全部球/域/mean/ports/失败/unknown；完整证明见results.md与当前HANDOFF，旧成功不重算。
+Astra-exact-e6d12941-20261129；QUEUE进行中；1–8原字保留。[上一完整open](https://github.com/Rogerhu12/math-research-public/blob/bc869d211be0ee7353ce54c31922bfbabba04646/topics/visible-flex-exact-nearby/open.md)及递归历史保全部球/域/mean/ports/失败/unknown。完整证明、scope与实际计算身份见results.md、HANDOFF；旧成功不重算。
 
-POSALL实际全正j≥1/独立mean/真Robin/selected height已逆；Fraction46270365421/1全4650过。ROOTCHARTS给全v⊥L²↔−uH1/3真signed根图和真96响应下界3.6e−6。SEVENWEAK补全7弱端口到PW全腰，保独立height与原域。负腰全图不能由正根正性代替。
+POSALL全部正频/独立mean/真Robin/admitted selected height已逆，Fraction46270365421/1全4650通过；ROOTCHARTS全even L²↔odd H1/3根图，SEVENWEAK全7弱port至PW腰；RAW96原odd primitive96换行保全high，M对称部>1/50。ADJOINTINTERFACE全root pullback/tail和HOLONOMYBRIDGE真实mean余维消元已付。**原含全部high反馈的96×96物理腰块仍未逆**；只safe高还可能留下372个j≥97，不能删。
 
-PLANARPHASE+PLANARCOLLAR已同真场准确平腰、全rotation并到原body cut，raw<1e−4、129误差<1.83e−9；FIXEDMETRIC已有同κ̄的非恒定精确内annulus族。共同外positive body/caps仍未匹配。ROOTGRAPH/WAISTCOER/SIGNEDWAIST的全部mean、quarter period、ν及源条件保留。
+TC全7724已收，TC96BLOCK仅排除旧预算。ASQ25TIGHT保六actual中心/旧record，三指定source列joint Θ/recovered误差<.000153534/.000298970及strict真正投影，非96联合逆。ASQ28新46269908633/1已三目标全收、whole5ac93d5d...，全right上界约1.1994e259，真实below5.5=false；不授whole high，非奇异性。FIVENEG46272639401/1五原物理根列尚未整收，不授minor。CAYLEY128共同257×128 trial已首发，保96even/32真实high输入、两cross/mean/整正负；成功后后验只取共同锚SHA，不重做generator。
 
-TC已全7724；TC96BLOCK只排除两旧各向同性预算，不称true奇异。ASQ25四目标实收但误差宽；ASQ28修复后46269908633/1待实际；FIVENEG46272639401/1初算五新物理根列及全腰无限误差，未收前不授minor。RULED/MIXEDRIMS/flat与regular cap方向继续真正两口共缝。
+PLANARPHASE/COLLAR在同真场全平腰/rotation/原body cut，FIXEDMETRIC一次κ̄给非恒定内annulus族；OPENSHAPE全解析shape只授任意有限真实端口共值，**公共偏差未指定为0，外body/caps未接**。ROOTGRAPH/WAISTCOER/SIGNEDWAIST完整mean/period/ν/源仍保。
 
-主联合仍保原CℱB/PH⁻¹次序、negative/ν/height/phase/normalizer/第四Robin/腰、qν−Z≤.005、H1/fullmean/residual0、γA0/H8193、tame/可求和迭代；全部B/C/Cmean/period/holonomy/单world/两regular caps和最终共同metric及闭嵌入全geometry必须同解完成。有限输出相同的公共偏差尚未知，不能置零。
+POSNEIGHBOUR在A¹2e−9/A³1e−7/端9e−10真无限尾邻域内全正三chart及准入height均逆。POSREGULARITY真root H1/6/H1/2与内部cut全阶tame已付，不能由旧raw球推入球。正在同δ*原signed源上做真实径向校正/全残差检球。
 
-OPENSHAPE保∞真实shape与任意有限共值，但偏差未指定。ADJOINTINTERFACE与HOLONOMYBRIDGE已给同解全tail/真实mean余维消元；原含high反馈96×96物理腰块未逆。FLATRIMS/CAPINVERSE/SMOOTHFINITE/COLLISION各完整scope见results.md，仍无共同闭面。
+RULED/FLATRIMS/CAPINVERSE/SMOOTHFINITE/COLLISION完整scope见证明，尚无共同闭面。PELLCLOSED、FLATPOLECLOSED为真闭球无穷小模（后者有固定开片），RADIALMOMENT为全算术共振ℓ²右逆；都未付有限template、宏观held/reach。一次metric设计不能混作变幅族的metric。
 
-ASQ25TIGHT保六actual中心，以旧已成strong源界得三列joint误差.000153534/.000298970及真strict正投影；不改旧record，不授96联合逆。
-
-PELLCLOSED：一smooth闭球的无限Pell真无穷小模已exact匹配两极；尚非有限族，也未给固定开H。
-
-RAW96：真原96低行可用odd primitive实算，M对称部>1/50；C_H x_H与同一全high方程保留，safe高未解项不删。
-
-POSNEIGHBOUR：真无限频邻域内全正三chart及admitted selected height均逆（A¹2e−9/A³1e−7/端9e−10）；不由现有raw球推入球。
-
-POSREGULARITY：全真root普通H1/6/H1/2与截至内部cut全阶tame已付，弱常数6e25；真实校正入球和可求和迭代仍待。
-
-FLATPOLECLOSED：真C²闭球已有静开片的全局非零无穷小弯曲及完整算术补逆；尚须真实finite template与宏观几何。
-
-RADIALMOMENT：全算术共振径向矩已有真实ℓ²右逆；其非线性商/补空间和一次固定metric模板仍须完成。
-
-CAYLEY128首个共同257×128 signed proposal已发；原96 even和32 genuine high stable输入、两cross、mean/根全区间/整正负/全high输出全部保，未授true96 Schur；共同锚成功后后验只取日志whole SHA，不重算共同生成器。
+主联合原CℱB/PH⁻¹次序、negative/ν/height/phase/normalizer/第四Robin/腰、qν−Z≤.005、H1/fullmean/residual0、γA0/H8193、tame/可求和迭代、B/C/Cmean/period/holonomy/单world/两regular caps及最终固定metric闭嵌入geometry必须同解完成。持续解实际未付接口，不能以局部族、无穷小、有限共值或阶段报告收尾。
