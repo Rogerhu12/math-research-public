@@ -299,3 +299,5 @@
 - [R933：旧负Gauss瓣与完整母线强迫整平帽刚性](R933-negative-Gauss-lobes-and-complete-rulings-force-the-entire-R915-cap-to-be-rigid.md)：对原R915类初g/刚性正K腔，整闭Gauss degree加真guard扩展的完整可展母线强迫平帽单一刚体；排该旧边界族，不给1e−6正底，也不排新signed输入。
 
 - [R934：真双侧等距领口、帽端分数迹与正岛逆](R934-exact-two-sided-shoulder-collars-the-fractional-active-cap-trace-and-a-positive-island-inverse.md)：原R930真实mouth/cap各有局部精确全Gram场；活cap自然径宽cτ²ᐟ⁵，Q真迹含7/6幂，正K岛仅付加权Dirichlet逆；两端全接合、零点/变号接口和全法管尚欠。
+
+- [R935：R931真实腰在完整相对度量容差内的reach障碍](R935-the-real-R931-waist-violates-the-reach-bound-through-the-full-relative-metric-tolerance.md)：固定原两端实际pose下，真实诱导度量最短线避开侧墙，reach控制其真实曲率；端投影必要界余>0.081，严格排全relative Gram≤1e−6且reach≥.03D完成，不推广到已换pose的新输入。
