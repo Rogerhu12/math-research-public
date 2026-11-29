@@ -1,5 +1,7 @@
 # 结论索引
 
+- **实际Gram比与Cartier指定子式的全尺度（已证明）**：[R1261](results/R1261-original-canonical-Gram-Cartier-minor-and-bordered-determinants.md)保原两单项基，detG+/detG−=6m²Q0^(2−2a)；实际A_C去末列的A0有精确unit χ(discQ)(−1/2)^N(1/2)_N²/(Q0⁴discQ²)。同一canonical G(TA,T)与det[B_C|T]、G(TA,TA)与det(A_CB_C)的外因子全定。实际s²(sp)²=λ^(2a)、s^(p−2)=λ^ℓ各别保，不由A0非零推AB或Tstar增广可逆。
+
 - **原有向仿射坐标与负一分母的标准系数筛（已证明）**：[R1260](results/R1260-original-oriented-Gaussian-affine-coordinate-and-minus-one-denominator-Frobenius.md)任意偶r的真有向ω^(1−r)εN交比逐Tate行保p倍估值；r2在共同Gaussian有向frame给Z的单位斜率仿射读数。低权有理高度界(5n)!给增长的异χ非零标准族。ℓ≡−1、二挠未分歧且Frob换位时实际交换核交比皆1，d个独立Std的Kummer提升恰保p^−d。扩张依赖E且只为必要筛，不由密度推出无分母或排整j。
 
 - **实际j商的canonical长除两端公式（已证明）**：[R1259](results/R1259-original-j-quotient-division-endpoints-and-reflection-blocks.md)实际x=j/1728=4B(1−B)、Q=Q0(1−2B)R(x)，R为次数(N−1)/2的原Jacobi商。正输入T,U的Z=Ue·Ve^p+(1−x)^(m+1)Uo·Vo^p除R得商H，完整canonical G(T,U)=−12m²[H(0)−H(1)]/Q0；原零槽、中央节点及反射二点重数全保。各反射块det单位，混合槽仅在真实Frob交换支消失；不将局部完美或端差形式当指定非零。

@@ -355,3 +355,9 @@
 - o2原证/root全文核权次数、Lucas/Cartier最高项、整数Hurwitz导数与(5n)!分母/正值界、坏点次数及Galois直和。Frob在dual为−g，实际局部归零给提升平方1，全部p′扩张和非纠缠范围保留。R1252来源链接修正；H前态原样归档。纯纸面。
 - R1259真推2c9eca2130ab5438471190f41fa23bf7af5ede24；实际pull 269d48c21fd4387c63567c2d47aaf59fa91bf1c7/2026-11-29 00:13:36UTC，两README空diff。主目标OPEN。
 - 本push规则：本地真实pull至 1e921ef5b30d9315cc4e8c32b7243c52de32ff73（2026-11-29T00:16:03Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1261 实际Gram比与Cartier指定子式的全尺度
+
+- o1原证/root全文核Frob置换的Vandermonde判别式号、所有SS立方相位、L的三角主元、TA最高−1及两个末列/Cauchy–Binet符号。仅建立实际指定读数等价，不假其非零。纯纸面。
+- R1260真推2473cb1fefbd1e864061d43cf45a24bd057acd88，实际pull 1e921ef5b30d9315cc4e8c32b7243c52de32ff73/2026-11-29 00:16:03UTC，两README空diff。主目标OPEN。
+- 本push规则：本地真实pull至 3d707e42cfe4685829386be57611bce002a0bbe0（2026-11-29T00:20:29Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
