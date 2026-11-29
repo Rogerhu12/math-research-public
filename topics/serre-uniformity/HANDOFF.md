@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：09ffd3e2c95e29b3635b5710b3d190c5f28f94c8**（2026-11-29T06:49:41Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：1662322fe3d40a5e3c8672f20544f905751fec08**（2026-11-29T06:56:45Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 本地CLI于06:16Z恢复并真实pull；03:51Z后中断及04:45:20Z逾期原记录保留，期间只读Actions真实pull已登记。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-negative-two-seven.md)、[最新open前态](open-archive-2026-11-29-before-negative-two-seven.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-Fourier-branch-scheme.md)、[最新open前态](open-archive-2026-11-29-before-Fourier-branch-scheme.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -22,7 +22,7 @@ R1312/14/17/18的全p奇分歧包含、真实短负位、D≫p²/(logp)⁴及多
 
 R1320/21原模3商、两个重合立方参数、六次域和两dyadic近CM相位均已付；D≥p²/512及指定整j的D≥p^(4/3)/64条件沿open/原文，保v₂(m)=2与非满模4Pell支。
 
-[R1324](results/R1324-original-integral-cube-nonsplit-five-and-Fibonacci.md)：X_ns⁺(5)非零整立方j仅20³、255³、(−15)³、(−960)³、(−5280)³、(−640320)³且全CM。故原任意p>37、整立方j实际模5满，五除法域与整p幂塔不交。非整且模5不满时精确5A⁶−Y²=4C^(3p)、den(j)=|C|^(15p)。重合三商两个固定符号覆盖给大p模5/7满，全部有理立方j大p模11满；Faltings无数值阈值，主目标仍开。
+R1324原X_ns⁺(5)整立方六点全CM，故实际整立方j模5满且与p幂塔不交；非整不满5的精确指数方程、固定覆盖的大p满5/7/11均沿open/原文。不能把依固定曲线的阈值扩成绝对结论。
 
 [R1325](results/R1325-original-virtual-Artin-witness-and-superquadratic-discriminant.md)：原S₃×C₂虚角色全Euler比较与正常域残数、PY/MV次凸性给p1mod3、k≠K的全部j无条件D≫p^(12/5+η)，η绝对正、常数允许无效，含实镜像。全p的U=∏_(q≥5,3∤v_qj>0)q给p²≪εD^(5/6−2δ+ε)U^(1−4δ+ε)；k=Q迫U≫εp^(6−ε)，U1由q7全排。k=K、整j、满模4且p1mod3或U1，原S₄四循环比较给D≫εp^(2−ε)，全dyadic相位均覆盖。任意非CM有理立方j的k=Q/i亦排空；变化D仍无所需上界。
 
@@ -38,11 +38,13 @@ R1320/21原模3商、两个重合立方参数、六次域和两dyadic近CM相位
 
 R1305/08/09/13/15/19原全阶d、两Pfaffian/Padé、三次同源及六Cartier读数准确尺度沿open/原文；d≥2仍未排，不能以整谱/相邻单位/模参数斜率代原e/K₄。
 
-[R1322](results/R1322-original-moving-branch-Fourier-Picard-rows-and-fourth-coefficient.md)：真移动H_λ=1+x³−λx²、μ=u₀λ连接原f_μ=(U−μ)^m；完整T/E与一般第四行、CT∞的5p−1槽及40vE/3已付。e0仅给较低实际源单位，不能移成原U^m四阶。全部尺度沿open/原文。
-
-[R1323](results/R1323-original-bivariate-Fourier-equation-and-terminated-Sturm-polynomial.md)：同一G的闭三阶μ方程与T/E终止行已付；真实模τ^p反序d_i给完整Sturm及ψd_m−2vd_(m−1)=L_mψ^p。两原jet恰d_m的ψ/ψ⁴，不在截断环除ψ；全尺度沿open/原文。
+R1322/23同一移动分支、完整第四行及终止Sturm全式沿open/原文；反序d_i的ψ/ψ⁴是原两jet，截断环不得除ψ。e0较低源单位仍不代K₄。
 
 [R1326](results/R1326-original-two-torsion-Fourier-covariance-and-fourth-Green-integral.md)：原三二挠全空间协变给G(a,w)=−(3a²)^m(w−a^p)^m及μ³+v²|(t₄−81vE)。终止Sturm四端完整Dirichlet值固定原相位；Green保z^p首项，e0时K₄精准等于H₁²+5v²z²H₂²−4z(1+v²z³)(H₂′)²的指定有限积分。分部界与尺度全付，积分非零仍开。
+
+[R1330](results/R1330-original-Fourier-complete-branch-scheme-and-Pade-gcd.md)：同一双参数G的整仿射临界理想精确(G,G_μ)=(μ−w^p,B(w))，B=G(w^p,w)/(w³+v²)^m、degB=2m(m−1)、disc_μG=cB。原三二挠反向行的完整Deuring平方自由、对角因子及自由模resultant长度逐项给scheme等号；允许B非约化。原两Padé输出公因子恰x^d，所有非零共同根排空，R1284的c=d。原B在0的阶1+3d，d≤1仍未付，不能以纤维唯一双根代判别除子单根。
+
+当前：O1消费两对角/完整临界概形争取1+3d≤4；O2根审R1331固定类的同一扭比较；O4从原Γ准确Jacobi截断及完整Z₀主部继续I/pI，不假Hecke稳定。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 

@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-negative-two-seven.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-Fourier-branch-scheme.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -40,7 +40,7 @@ R1241/47/48/51/78/86的原完整carry、双极、二三挠留数和非对角自�
 
 [R1303](results/R1303-original-Dixon-spectral-Pade-target-Fermat-cubic-and-constant-Wronskian.md)：整谱三次式/常Wronskian锁靶；原双零恰H_N²=H_N³=0，整靶单位不代指定子式。
 
-[R1305](results/R1305-original-all-order-Fourier-Pade-Dixon-defect-and-first-coefficient.md)：全阶d=ord₀H_p=ord₀q_N=ord₀r_N≤⌊N/2⌋；首项比例、最高D阶及a=−δ/Γ逐式已付。d≥2仍未排。
+[R1305](results/R1305-original-all-order-Fourier-Pade-Dixon-defect-and-first-coefficient.md)：d=ord₀H_p=ord₀q_N=ord₀r_N≤⌊N/2⌋，全部首项尺度/最高D阶沿文；仍须排d≥2。
 
 [R1308](results/R1308-original-full-Fourier-character-block-and-Dixon-spectral-Gram.md)：同一单极源完整相对Fourier矩阵M=Qdiag(a^(3j)(3j+1)!)Qᵗ中心对称，首主子式单位，原中行头两项仍待；全部尺度沿原文/前态。
 
@@ -50,13 +50,15 @@ R1241/47/48/51/78/86的原完整carry、双极、二三挠留数和非对角自�
 
 [R1315](results/R1315-original-three-isogeny-Frobenius-correction-full-fourth-row-and-modular-slope.md)：真三同源Ψ=δbφ+χ(Y₄/x)^p的全部修正恰δ⁴b^(5−p)J(4)=4δ²K₄+16ve；e0时E″(4)单位而J(4)=8q_N′(0)/3仍待。原χ²/χ³、H′和全部模参数尺度沿原文/前态。
 
-[R1319](results/R1319-original-single-elliptic-translation-rows-and-full-adjacent-Cartier-forcing.md)：同一E₁上R=φ²−9ρ²x^p实际deg m，A_n(T)=C(R(x+T)^nω₁)的交错值/导数首非零位恰1+3d；d≥2 iff n1..3六读数全零。完整Ψ/Y₄给有界b♯∈k[T³]、deg≤3N，e0时精确三重零且首单位；±5/±7原列首插入单位、±3裸列及A₁⁽⁴⁾修正全保。此平移单位不代原Picard K₄。
+[R1319](results/R1319-original-single-elliptic-translation-rows-and-full-adjacent-Cartier-forcing.md)：同一R=φ²−9ρ²x^p的六Cartier平移读数首位1+3d；完整Ψ/Y₄、±5/±7/裸±3及A₁四阶修正沿原文/前态，平移参数单位不代原Picard K₄。
 
-[R1322](results/R1322-original-moving-branch-Fourier-Picard-rows-and-fourth-coefficient.md)：实际H_λ=1+x³−λx²、μ=u₀λ通过g_−/g_+^p=g_Q接原f_μ=(U−μ)^m。完整第一行锁T_μ、E_μ两个槽；同一A=x^pΨ/Y₄∈k[x³]支付一般μ第四行的CT∞第5p−1槽及40vE_μ/3。T_μ首μ²=d₀/(4v²)，E_μ首μ³=−(2e+δd₀/v)/(24v²)，e0时较低实际源给单位；不移槽成Φ(U^m)四阶非零。
+[R1322](results/R1322-original-moving-branch-Fourier-Picard-rows-and-fourth-coefficient.md)：真H_λ=1+x³−λx²、μ=u₀λ给原f_μ；完整T/E、第四行5p−1槽和40vE/3、两个μ初阶与e0较低源单位全部沿原文/前态，不移槽代K₄。
 
 [R1323](results/R1323-original-bivariate-Fourier-equation-and-terminated-Sturm-polynomial.md)：同一G(μ,R)=Φ((U−μ)^m)的完整核两次分部消去超界源，给闭三阶μ方程；T_μ终止₂F₁及E_μ强迫全定。原τ=Ψ/δ模τ^p的真实有限递推以c_m=(−1)^m归一，反序d_i给ψd_m−2vd_(m−1)=L_mψ^p及完整终止二阶方程。原两jet恰同一d_m的ψ/ψ⁴系数，零参数层为Legendre；不在截断环除ψ、不以邻槽/Legendre单位排双零。
 
 [R1326](results/R1326-original-two-torsion-Fourier-covariance-and-fourth-Green-integral.md)：原三二挠全空间协变给G(a,w)=−(3a²)^m(w−a^p)^m及μ³+v²|(t₄−81vE)。终止Sturm四端完整Dirichlet值固定原相位；Green保z^p首项，e0时K₄精准等于H₁²+5v²z²H₂²−4z(1+v²z³)(H₂′)²的指定有限积分。分部界与尺度全付，积分非零仍开。
+
+[R1330](results/R1330-original-Fourier-complete-branch-scheme-and-Pade-gcd.md)：同一双参数G的整仿射临界理想精确(G,G_μ)=(μ−w^p,B(w))，B=G(w^p,w)/(w³+v²)^m、degB=2m(m−1)、disc_μG=cB。原三二挠反向行的完整Deuring平方自由、对角因子及自由模resultant长度逐项给scheme等号；允许B非约化。原两Padé输出公因子恰x^d，所有非零共同根排空，R1284的c=d。原B在0的阶1+3d，d≤1仍未付，不能以纤维唯一双根代判别除子单根。
 
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 
@@ -66,7 +68,7 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7和bad Bp−7/good Bp−5时Hankel det−T
 
 [R1154](results/R1154-original-Gaussian-first-profile-and-joint-finite-Gauss-moments.md)/[R1161](results/R1161-original-Gaussian-all-row-Bol-Legendre-transport.md)：原Qν/carry/3Bp−3/8、全good同权Bol/Cartier/有限log与实际差Res_G r_s dlog(Y_c/Y_c′)已付；保其它SS/Y根trace、低偶余核及真实尺度。p1019仅否无条件旁零，不扩扫；∞已排，Hecke不自动保Gaussian余核，跨盘unit不代盘内注入。
 
-R1228/31/35的完整Fay高边界、实际gauge整化与carry沿[逐字前态](open-archive-2026-11-29-before-negative-two-seven.md)。先减ℓ=Δη^(p+1)/(p+1)!才整，Bhat保principal、全部低卷积及高极mixed binom(2p+1,p)；G_(2p−2)=−a/(3β²)。S_reg=I−4Bhat+4(η^(p+1)−η′^(p+1))的末项为p乘真极，不赋I/S_reg/Blo/Bhat为零。实际Bhat=b(Z)−b(Z′)，b′=Z^mL(1/Z)/24、b₀0、deg m及S_reg−I=4Δ(Z^(m+1)−b(Z))已付；Z,Z′∈Fp不预设互负，范数非零不代整个表达式。
+R1228/31/35的完整Fay高边界、实际gauge整化与carry沿[逐字前态](open-archive-2026-11-29-before-Fourier-branch-scheme.md)。先减ℓ=Δη^(p+1)/(p+1)!才整，Bhat保principal、全部低卷积及高极mixed binom(2p+1,p)；G_(2p−2)=−a/(3β²)。S_reg=I−4Bhat+4(η^(p+1)−η′^(p+1))的末项为p乘真极，不赋I/S_reg/Blo/Bhat为零。实际Bhat=b(Z)−b(Z′)，b′=Z^mL(1/Z)/24、b₀0、deg m及S_reg−I=4Δ(Z^(m+1)−b(Z))已付；Z,Z′∈Fp不预设互负，范数非零不代整个表达式。
 
 R1237/39原Teich径向平均隔离I、r±1保平方；gauge保权二w(T+U)。四axis全核κ_p=(37−28(2/p))/4单位，d_m=Δ(L_m−2wF_(m−1))/κ_p是原principal差的严格低层二次读取。双向Lamé相邻矩阵det=(s(s−1))²+4在p3mod4单位，中央d_m=−4λ_(m+1)/5与完整t_s递推保所有低forcing；4t_mλ_(m+1)/5+Σ_3^m v_jλ_j=G_(p−3)(Z−Z′)/2非对角unit。全mask仍为同一Bernoulli-prefix加principal末项的低半和条件；真实端非零尚未同全部观测矛盾，恢复不代排除，低偶例外不删。
 
