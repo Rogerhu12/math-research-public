@@ -74,26 +74,8 @@ jobs:
           node "$S/3f95_short_arc_gentle_donor.cjs" gentle07 6144 960 128 "$RUNNER_TEMP/g07fine"
           python -u "$S/3f95_short_r349_early_cuts.py" --work "$RUNNER_TEMP/nativecap" --out "$RUNNER_TEMP/early-cap.json"
           node "$S/3f95_short_r349_lower_placements.cjs" "$RUNNER_TEMP/early-cap.json" "$RUNNER_TEMP/wide-box.json"
-      - name: Recheck every originally high-curvature native tail cell with its actual second form
-        continue-on-error: true
-        run: |
-          S="$RUNNER_TEMP/native-homotopy-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_short_r349_local_tail_curvature.py" --work "$RUNNER_TEMP/r21-curvature-input" --out "$RUNNER_TEMP/r21-curvature.json" --threshold 6.75 --angular 256 --radial 2
-      - name: Pay for the actual complete-cap placement box
-        run: |
-          S="$RUNNER_TEMP/native-homotopy-frozen/topics/visible-flexible-closed-surface/scripts"
-          if test -f "$RUNNER_TEMP/r21-curvature.json"; then
-            python -u "$S/3f95_short_r349_scaled_placements.py" --wide "$RUNNER_TEMP/wide-box.json" --early "$RUNNER_TEMP/early-cap.json" --curvature "$RUNNER_TEMP/r21-curvature.json" --out "$RUNNER_TEMP/scaled-box.json"
-          else
-            python -u "$S/3f95_short_r349_scaled_placements.py" --wide "$RUNNER_TEMP/wide-box.json" --early "$RUNNER_TEMP/early-cap.json" --out "$RUNNER_TEMP/scaled-box.json"
-          fi
       - name: Continue the entire actual native segment to the true inlet and freeze its metric
         continue-on-error: true
         run: |
           S="$RUNNER_TEMP/native-homotopy-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_short_arc_native_homotopy.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --early "$RUNNER_TEMP/early-cap.json" --cap-box "$RUNNER_TEMP/scaled-box.json" --out "$RUNNER_TEMP/native-live" --physical "1.8348347417912605,.9906845539372029,-.23924689508073776,.3719944630647068" --rotation 1 --homotopy-steps 14 --design-steps 28 --fixed-steps 30 --peak-steps 24
-      - name: Reuse the actual original tail cells to reconstruct the corrected common endpoint
-        continue-on-error: true
-        run: |
-          S="$RUNNER_TEMP/native-homotopy-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_r262_compact_common_endpoint.py" --raw-directory "$RUNNER_TEMP/r21-curvature-input" --out "$RUNNER_TEMP/common-endpoint.json"
+          python -u "$S/3f95_short_arc_native_homotopy.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --early "$RUNNER_TEMP/early-cap.json" --cap-box "$RUNNER_TEMP/wide-box.json" --out "$RUNNER_TEMP/native-live" --physical "1.8348347417912605,.9906845539372029,-.23924689508073776,.3719944630647068" --rotation 1 --homotopy-steps 14 --design-steps 28 --fixed-steps 30 --peak-steps 24
