@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-zero-degree-two-edge-L-unit-3355-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-marked-two-cusp-scale-units-3360-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧≤616824/b0≤23088、µ等unit/HN0真4/44；e207撤及JN/edaf/fea786/38abb4尾冻保。真J/8jets/9余、degree46、全左核Z≤6/rank9≤5及双碰撞闭保。新[完整原切向/整rank9十六位置](results/R150-appendix-unit211-original-double-activity-tangency-and-entire-rank-nine-sixteen-position-cover.md)：N普通身份付第五jet，切向/割线及两切向全递推覆盖；整A0/∞primary闭。A2/−6若分歧，局部P/N先付ordinary cusp；rank9光滑(1,4)闭，其余光滑/cone的pa2迫唯一第二cusp，四次全根/二元二次全部头恢复marked位置≤16。rank10两Hermite排第二cusp，仅余单cusp。A不分歧、全部权尺度/原梯度仍开，几何第二cusp不自动移非平坦厚化。
+W旧≤616824/b0≤23088、µ等unit/HN0真4/44；e207撤及JN/edaf/fea786/38abb4尾冻保。真J/8jets/9余、全左核Z≤6/rank9≤5、双碰撞闭及rank9 marked位置≤16保。新[两尖点原t/T0单位与零dual行](results/R150-appendix-unit211-marked-rank-nine-two-cusp-original-t-T0-units-and-zero-dual-Gram-row.md)：真实六列confluent含∞，det给t具体逆；true-dual mean给ωT0，T0整面保所有差商、EB−EC单位返1，故g1=0；原Pjet付w0及L′A/L_A=原斜率。不删真实dual块、不把16当临界长度，继续三条原mean和全部P/N；rank10单cusp、A不分歧未付。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 
