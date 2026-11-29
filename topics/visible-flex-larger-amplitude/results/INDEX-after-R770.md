@@ -302,3 +302,7 @@
 ## Run75：13科学输入的整奇核、完整偶Gauss与真实两ray闭球
 
 [完整任务](../notes/2026-11-29-run75-full-parity-kernel-and-physical-shells.md)及32271B/f10867交付表保13完整科学源参、三家各三粗起点与全部后续层共18stage；每训练knot两次实约束奇SVD，完整odd/even Gauss含mean、正m和实际两ray角/位置不丢。每末场冻结E/全部系数，三求值精化后各69相7网和实际R820连续全域条件。原R780整供体前/末复核，旧8918包未安装运行，首次entry包含74已观察到的严格scalar最小修复，预算完整。末结论依本run实返。
+
+## R826：真实厚度迫零绕数及真反射的正Gram扩展
+
+[完整证明](R826-actual-thickness-forces-zero-two-ray-winding.md)由实际帽D>.983、材料经线长<.1752及reach≥.03D将两ray总转角压在6下，任何|theta|<.274的非principal lift却>6。真实空间反射使固定曲线仍为实际诱导metric测地线，允许1e−6 Gram仅将长放至<.175201，无需Gram导数；近似shape积分不自动等于真实角。精确偶/奇潜势角费因此固定，不授reach或非线性存在。

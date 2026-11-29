@@ -109,6 +109,7 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 - **完整多轴中央及真实双肩。** R815/818全相中央/端frame/幅宽和正K分支仍真，但[R819](results/R819-single-core-axis-negative-shoulder-chord-and-relative-Gram-obstruction.md)排指定单轴整体：弦>.370对材料长<.329，Gram>.264；72全29输入未运行。R822真腰弦<.296和有限第二轴模块释放位移，raw尖钟不能铺全宽。[R825](results/R825-two-reach-obstructions-and-an-exact-macroscopic-four-shoulder-waist.md)进一步以全局双球排原积分腰高、以真全材料弦弧排固定.70腰，两版73均未运行；新全四肩腰meridian付全部原长度/两端位置法向/空间两jet、真实Gauss及截线reach≥.185，实际整初面D<6.067。73必须把这些真数据和多轴中央接入全部13图、全phase/空间/frequency精化，仍欠非腰角向、世界monodromy和整面reach。
 - **全周期quarter。** 68/70保原plain/prebent两g各metric/tube、全部60报告/60mesh及13/25/49相；同时付强Codazzi/Gauss/两端六jet/pose/两period/真缝后完整Gram。弱平衡与Cauchy germ不代整个肩域。旧R804指定x柱帽已排，换真g后全部条件重付。
 - **原负握与左部传递。** R803/805/807及67在同宽负K握g；R811真特征付双Gram/周期，g_ss欠；R812仅排特定时间正则精确族，不排强C²连续或1e−6路径。69全包未运行。R796/799/800与59/62付真实左帽/领/roll/袖小幅传递，仍欠宏观中央/右头/全管；R806短弦只排指定解析出射迹。原60/65等全末失败不改写成一般不存在。
+- [R826](results/R826-actual-thickness-forces-zero-two-ray-winding.md)用真实厚帽、短材料经线迫|theta|<.274两ray的principal lift；真实空间反射下1e−6 Gram也成立，不需误差导数。精确potential偶角费0、奇角费theta；近似S角仍须另与真实世界角比较。
 - **原后缀与持续义务。** 43/44等取消且旧坐标失存，63/64新零/后缀各保原全预算，不能把旧同hash当点已恢复。57科学已完成而旧发布原完整末返回未见，不重跑科学或编唯一阻因；其余原活动任务自然继续，不以子问题或局部返回收尾。
 
 全部几何比例、一个固定g、全域1e−6与同输入空间/频率/时间精化须在同一个闭场上同时成立；未做到即接着真实欠项。根§15保全部源参/run/整身份及必要结论，不以保存raw代替解题。
