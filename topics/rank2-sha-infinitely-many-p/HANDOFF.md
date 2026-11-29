@@ -18,8 +18,8 @@
 - 私库14:53:10 UTC，main 8a2cd9b843682a141ea566dbbeda788acdd5193b。
 四README依次blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；实际diff空，QUEUE保持。
 
-14:57执行器再次失联，19:20:38实际探测仍“No usable execution environment”。每小时实际pull当前因服务不可用未完成。根README8备用API仅保小文本；**API读取从未计作pull**。恢复后先检查残留，实际两库pull并只读四README差异，勿重放已API发布的旧本地任务。
-2026-11-29 19:41:32 UTC备用通道读公开 4bc0254edbb2e676d163e580cfe53a673f28b9bb、私库 0a3ad3428ea02f2e620a27010191cc0d56902946；四README同blob，QUEUE保持。
+14:57执行器再次失联，19:51:11实际探测仍“No usable execution environment”。每小时实际pull当前因服务不可用未完成。根README8备用API仅保小文本；**API读取从未计作pull**。恢复后先检查残留，实际两库pull并只读四README差异，勿重放已API发布的旧本地任务。
+2026-11-29 19:54:50 UTC备用通道读公开 ac1399065f8e7c43c286205adf024e9495278562、私库 17fdd8f32aab7f8a43390dfa7f55315896e2bd93；四README同blob，QUEUE保持。
 14:42短暂恢复时重建blob:none/稀疏/256历史；持久盘满，活动worktree/gitdir/objects/index在/dev/shm，旧持久草稿保留。精确路径与恢复经过见[恢复记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。
 
 ## 新中央桥：原整系统到通常全Sha
@@ -30,7 +30,7 @@
 
 **已付条件结论**：原底类κ̄≠0⇒dim通常strict Sel(Q,E[p])≤1⇒通常Sha[p∞]=0。原四层1,q,t,qt保全；第一q取vdet2、阶p³、导数modp²，第二t取vdet1、阶p²、导数modp。q,t两环类塔互裂；整Shapiro余循环双增广同时规范，真局部adj(F−1)单位读取。共轭搬运Weil值/tame定向/Br invariant一起做，两位和读z−cz。先排原odd，even经q导数得odd，再选在q零的有理strict类，以t双导数互反矛盾。c只在残系数取c_E⊗1。
 
-**仍缺**：原底类κ̄对无穷p非零。任意socle向量、单个图项、Qp维一皆不代该完整类。中央代理继续真43 CM eigenquotient/socle与全部Frobenius图迹，尚未审核部分不登记。此前深权全部Det、真实矩、同socle谱及endpoint未闭门保于旧H/代理稿；不将高权格自动视为低权原格。
+**此底非零入口现已排除**：[共同p标记与完整CM轨证明](notes/2026-11-29-common-p-marking-and-original-base-vanishing.md)给原κ̄₁=0。三φ纯幂和=Det，full-Hecke二维头/本原G×barG读到Q-Chow点，389所有CM全轨消；整无挠给x+cx=0，原S9给x−cx=0。前述条件桥仍真，但不再追此底非零。转真p次环类q的一阶导数D_qκ_q=N_qb_q（充分深模p³）；非零b̄_q的有限Sha桥正在逐式核，原野非半单方向不被本节收缩杀掉。
 
 ## 原 E±89：Picard与两槽返回
 

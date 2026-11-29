@@ -266,3 +266,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 - **同一Frob₅双扭曲单位已证明**：原实周期模符号给所有正M_D偶；完整手界0<M₅<8付v₂M₅≤2。ST真正全纯正D母及原C(15)=−1负D母同时筛后乘θ，以完整2-adic新旧分解取共同Frob₅，得正密度p≡5mod24、(p/389)=+且E^p、E^(−3p)的原Néron中心值同时为p单位。新K=−3原底类几何非零仍须另证。 [全文](2026-11-29-frobenius-five-simultaneous-twist-units.md)。
+
+
+- **原43底层非零入口已排除**：共同p标记三φ的完整有限域张量恰原Det，真U_p/二维Hecke头把原底有理读数识别为本原权二G×barG收缩；全部Q-CM轨在389的Atkin–Lehner/完整邻边归纳下为零，整H¹无挠返回x+cx=0。原(S9)另给x−cx=0，故原κ₁modp恒零。条件Selmer桥保留，研究转真实环类D_qκ_q/N_q，未把野导数一并判零。 [全文](2026-11-29-common-p-marking-and-original-base-vanishing.md)。
