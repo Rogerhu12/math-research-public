@@ -1,0 +1,35 @@
+name: Root recovery publication of visible-flex-larger-amplitude research
+on:
+  push:
+    branches: [visible-larger-root-recovery]
+    paths:
+      - '.github/publication/visible-larger/**'
+      - '.github/workflows/visible-larger-root-recovery.yml'
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: visible-larger-root-recovery
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - name: Read the root-prepared control batch at its exact branch commit
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/publication/visible-larger/
+      - name: Pull, rebase and publish the prepared research items
+        env:
+          ROOT_PUBLICATION_METADATA_TOKEN: ${{ github.token }}
+          ROOT_PUBLICATION_TOKEN: ${{ secrets.MR_TOKEN || github.token }}
+          ROOT_PUBLICATION_AUTH_KIND: ${{ secrets.MR_TOKEN != '' && 'repository' || 'builtin' }}
+          PYTHONUNBUFFERED: '1'
+        run: python3 .github/publication/visible-larger/publish.py

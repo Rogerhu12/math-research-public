@@ -1101,6 +1101,23 @@ def guard_capacity_navigation_format(repo,item,head,when):
 
 
 WHITESPACE_ZERO_BINDING = TOPIC+"notes/2026-11-29-whitespace-zero-reference-binding.json"
+nav_whitespace_cache={}
+def exact_literal_trie_pattern(words):
+    # The accepted language is precisely the finite literal set. A terminal
+    # contributes the empty suffix; every edge consumes its exact byte.
+    root={}
+    for word in words:
+        node=root
+        for value in word:
+            node=node.setdefault(value,{})
+        node[None]=True
+    def expression(node):
+        terms=([b""] if None in node else [])
+        for value in sorted(k for k in node if k is not None):
+            terms.append(re.escape(bytes([value]))+expression(node[value]))
+        return terms[0] if len(terms)==1 else b"(?:"+b"|".join(terms)+b")"
+    return re.compile(expression(root))
+
 def capture_whitespace_zero_references(repo,item,head,when):
     key="whitespace_zero_reference_capture"
     if key not in item:
@@ -1149,11 +1166,11 @@ def capture_whitespace_zero_references(repo,item,head,when):
                     PurePosixPath(name).name,c["git_blob_sha"],c["sha256"]))
     if len(set(words))!=len(words):
         raise ValueError("candidate literals overlap by exact word")
-    pattern=re.compile(b"|".join(map(re.escape,words)))
+    pattern=exact_literal_trie_pattern(words)
     retain=max(map(len,words))-1
     global nav_scan_cache
     prior=nav_scan_cache
-    nav_scan_cache={}
+    nav_scan_cache=nav_whitespace_cache.setdefault(sha(b"\0".join(words)),{})
     try:
         scan_nav_archive(repo,head,tracked,words,pattern,retain)
         cache=nav_scan_cache
