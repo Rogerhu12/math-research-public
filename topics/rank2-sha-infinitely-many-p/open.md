@@ -266,3 +266,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R1077§18：原O盘双差商、真实Γ转置与完整单位矩
 
 固定全log由同一O盘的完整双差商表示；eτ及Γ转置保全实际补项后给原单位轴Cauchy积分。最低p−2矩和全部高项均在，原单槽不同于全Δ母量。 [同编号全文](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
+
+### R1077§19：原单槽首深格与全除层的单位轴反对角
+
+二次Γ原像的精确首格回到−2(1−β⁻¹)h(O)；每层全π^k去p公式及其完整反对角积分均在原单位轴成立，固定非零张量不随k更换。 [同编号全文](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
