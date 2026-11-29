@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1366（已证明）**：[R1366](results/R1366-original-three-isogeny-preimage-units-and-elliptic-second-digit.md)：原[√−3]三原像a_i³+3Aa_i²+4=0在同一固定H=Q(A_d[2])；各δ_i=ψ_p(a_i)/c_p逐位为p虚单位，∏δ_i=ψ_p(A)/c_p含全标量。固定饱和Std单位格锁唯一共同b，所有p位K_p(a_i)=−bQ_(p²)(u_i)，u_i=−a_i³/4。实际反标记给c=−9b；h(z)≠0迫c1及[p+1]G_d落p²形式群，L0亦迫后者；h0/L非零及椭圆Wieferich本身仍待。
+
 - **R1364（已证明）**：[R1364](results/R1364-original-trace-zero-primitive-and-fourth-Cartier-row.md)：H_I=π*TrH_b/3使原第四行的整个aω₄贡献与迹部分恒等抵消，余C(F₁ⁿω₂)=n(n−1)C(F₁^(n−2)H⊥ω₁)。H⊥=X²YZ S有六个p−1极，S在[−2N−2,N−1]；S=(T+16)S°且S°(−16)=−1/20736。κ₁新T⁻¹槽逐K_j准确抵消，原K₄=(3δ²/16)[T²ᴺ](T+16)^(m+2)B S°。端导数单位仍不代指定系数非零。
 
 - **R1363（已证明）**：[R1363](results/R1363-original-equal-index-truncated-primitive-and-Legendre-Hasse-condition.md)：完整p²截断锁C=−2binom(m,n)、W=−XYB_n(X³)，CK_p=T_h(X³)^p−W^(p+1)−Cq₃/4，6T_h′=B_n、T_h系数明确。真六挠(2,3)定标后，原必要式为T_h(A³)−T_h(8)=36A²(A³+1)T_h′(A³)²−1。t²=1+A⁻³的实际CM模型给P_n(t)=0及同一tF_n的n+1阶导数零；尚待证明这两个原约束在四点不容。
