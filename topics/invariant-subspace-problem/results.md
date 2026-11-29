@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [实际四次幂衰减、每射线增长和极分解模型的相似障碍](results/R12-appendix-quartic-power-decay-ray-growth-and-similarity-obstructions-for-actual-polar-models.md)：自含割域引理把多项式来源界反推幂核；覆盖全主理想、实际T_P及可能有界根，闭逆预解和所有相似半平面均有明确边界。
+
 - [正确 β/g0 四个完整 NP 的唯一新原输入](notes/2026-11-29-unit211-Phi-zero-beta-zero-g-zero-four-complete-NP-weight-values-twelve-original-cover-8542-input.md)：固定四新纯权、每条完整 Di 与十二原返回，终端实际 cover；与旧余支持只作已刊规范身份比较，未执行状态登记。
 
 - [完整 NV 的固定 T 一次消元、双单位头与真 N1 四次](results/R150-appendix-unit211-W-b0-f-zero-two-NV-unit-heads-fixed-T-N1-and-original-quartic-elimination.md)：保留 +4λL_P 的原倍桥，三次/四次有显示原乘子，全部原式经普通商双向运输；所有未付零头仍保留。
