@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29T10:08:00.730488+00:00在公共Actions临时partial sparse clone真实git pull --rebase至f43ef0e54b0d5ba726a7da955c9c6bbdaf94d770，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
+root于2026-11-29T10:08:04.326058+00:00在公共Actions临时partial sparse clone真实git pull --rebase至5da85619dbf53b201555174a9f21e38b656e3450，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -20,7 +20,6 @@ root于2026-11-29T10:08:00.730488+00:00在公共Actions临时partial sparse clon
 ## 各原runner真实规则读取与实际运行
 
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) e2007954fc771545c4d93ef45e219ee079f3d55f
-<!--run78-prebent-radial-cap-boundary-->78 [实测](notes/run78-prebent-radial-cap-boundary-46216698593-1.json) 双README真pull b267851aeae3be1201b6e63872e4b03abdd562a8
 <!--run80-travelling-static-cell-->80 [实测](notes/run80-travelling-static-cell-46217382329-1.json) 双README真pull f247beca30e34059a6ee2b9918e23ef0f46e3222
 <!--run86-four-window-fixed-trace-->86 [实测](notes/run86-four-window-fixed-trace-46222586566-1.json) 双README真pull 298185a37a928312bd2ec754489250fd05aa421a
 <!--run83-global-positive-density-lips-->83 [实测](notes/run83-global-positive-density-lips-46220041059-1.json) 双README真pull 7005e55fbb71694beb77ac5ef86704fcbb17d20f

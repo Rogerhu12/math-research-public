@@ -275,3 +275,5 @@
 - [44份交付索引的无损JSON格式维护](../notes/2026-11-29-lossless-delivery-index-format.json)：仅删字符串外空白，原数值字面量、字串、顺序、所有完整来源身份保留；净余量依整树记录。原请求/源/参数/报告/证明均未改，无科学执行。
 
 - [Run77官方终态与完整已返范围](../notes/2026-11-29-run77-official-end-and-returned-scientific-evidence.json)：18阶段全返；首族69相7网完整但全Gram6.50743、曲率29192.4失败；另两族末网及child退出未知。 原完整源参/报告/网身份依准确原note保留，官方结束不补造科学后缀。
+
+- [Run78官方终态与完整已返范围](../notes/2026-11-29-run78-official-end-and-returned-scientific-evidence.json)：四worker最后均0/15，后续60报告60网与child退出未返回。 原完整源参/报告/网身份依准确原note保留，官方结束不补造科学后缀。
