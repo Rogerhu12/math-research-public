@@ -77,3 +77,5 @@
 - [R150-TCFULL：原TC96全7724格及三目标完整](results/R150-supplement-complete-original-TC96-all7724-cell-residual-certificate.md)：46254962745/1仅补原768缺格，全部whole source身份和正确单位保留；SC真positive链仍未授。
 
 - [R150-RULED：固定开握片、可见振幅及全reach的精确负曲率带](results/R150-supplement-held-ruled-annulus-with-visible-travel-and-verified-reach.md)：显式U=10^8全C²精确固定metric、完整周向period，D<4.000002、held>.3186、Hdiam≥1、全reach≥.13且含反射非同余；两条移动边界仍需真正同metric闭帽，非最终闭面。
+
+- [R150-FROOT：两完整自由解析根形状的真负域shooting](results/R150-nonlinear-free-periodic-root-shooting-to-the-entire-waist.md)：原moving strip .0002上任意两反射形状sup≤1e−14，经真实mean/period校正可解回整个腰且raw C0<1e−4；腰只余真奇u(0)=0，实测外端纠正进入此球尚未付。

@@ -233,3 +233,5 @@ results.md的R150前完整索引移至同层results-before-R150.md，保持<100K
 2026-11-29 12:41:07 UTC / Astra-exact-e6d12941-20261129 / R150-TCFULL：收全46254962745/1三job终态，各256原缺格，merge实际7724/7724及原三个自然目标成功；whole输出/执行逐件SHA已对，已接受格0重算。按根#15移出旧自动worker的11可再生报告，完整源参数run/hash和历史输入身份保。SC真positive链/全core仍待。
 
 2026-11-29 12:43:28 UTC / Astra-exact-e6d12941-20261129 / R150-RULED：固定开握片、可见振幅及全reach的精确负曲率带。显式U=10^8全C²精确固定metric、完整周向period，D<4.000002、held>.3186、Hdiam≥1、全reach≥.13且含反射非同余；两条移动边界仍需真正同metric闭帽，非最终闭面。 完整证明逐条推送；继续全部剩余接口。
+
+2026-11-29 12:43:41 UTC / Astra-exact-e6d12941-20261129 / R150-FROOT：两完整自由解析根形状的真负域shooting。原moving strip .0002上任意两反射形状sup≤1e−14，经真实mean/period校正可解回整个腰且raw C0<1e−4；腰只余真奇u(0)=0，实测外端纠正进入此球尚未付。 完整证明逐条推送；继续全部剩余接口。
