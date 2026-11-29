@@ -341,3 +341,32 @@ $
 $
 这是一组固定有限有理直线，仅依 $NW$ 而不依 $\ell$。对每条择一个不同的 $K$-惰性素 $h$ 同所有分子分母及旧支撑互素，在 $h^2$ 指定 $\ell$ 的单位剩余类使 $v_h(A\ell+B)=1$。未分歧二次域的整范数不可能有该奇阶。故三个非平凡 $m$ 的所有原候选逐项为空。这些合同只扩张前稿 Chebotarev 的阿贝尔圆分因子并不含 $p$ 的导子，依然可同时强迫 $\operatorname{loc}_\ell z\ne0$ 以及上述原同余。因此在实际 $(+,-,-)$ 本原符号块、真正双 $U$ 和给定 $Q$ 全施加后，指定系数为 $a_{k_*}\lambda_1(\beta)\lambda_2(\beta)/4$，在排除 $a_{k_*}$ 分母分子的充分大 $p$ 为单位。同一个提升本征向量的完整属靶周期亦为单位。此处按本原符号对所有同符号的全局剩余本征系取和；其中原 $V$ 的单一本征行上的无权双角读数仍须支付。
 
+
+## 12. 同一剩余本征函数的有符号双对数行
+
+结论以 $e=1$ 为准。在前文基本假设下，可同步使增长曲线的两条真值
+$
+  \phi_{389r\ell}(i_0)-\phi_{389r\ell}(i_1),\qquad
+       H_0(\phi_{389r\ell})-H_1(\phi_{389r\ell})
+$
+均非零，并保留真实 $(+,-,-)$ 符号级数与其已证稀疏单位系数。若原 $E$ 的通常全 $\Sha[p^\infty]$ 无限，还满足 $H_0+H_1=0$。因此在该假设下，两个单父的原双角各为单位、互为相反数。此处第二个非零已使用原剩余本征函数。
+
+先在固定好 Hecke 算子之后选择负 admissible 的 $r$，另外规定它在 $H$ 上的作用 $s$ 与通常复共轭一致，即 $\chi_5(r)=1,\chi_{-3}(r)=-1$。这与 $\operatorname{Fr}_r|V\simeq\operatorname{diag}(-1,-t)$ 可同时由 Chebotarev 获得。用前稿的真两父的带符号差得到 $z_\psi(1)^-\ne0$，其中 $\pm$ 指 $s$ 在 $H^1(H,V)$ 的作用。各 $K[n]/K$ 是环类域，$n$ 为以下互异 Kolyvagin 素的积。选 compatible 的两个理想类上提，在 $K[n]/H$ 上用 $\prod_{v\mid n}D_v,\ D_v=\sum_{j=1}^{v}j\sigma_v^j$ 作用两父之差。因原 $V$ 在 $K[n]$ 上没有不变量，限制给导出 Kummer 类的唯一下降至 $H^1(H,V\otimes k')$；此处 $k'$ 是真实升层商的剩余系数域。无不变量源于 $K[n]/\mathbf Q$ 广义二面体可解且 $V$ 满像。换上提代表的差在模极大理想的 Kummer 类上消去：$(\sigma_v-1)D_v=v+1-N_v$ 及 $N_vP(n)=a_vP(n/v)$ 两项均被剩余素理想整除。这也保证先于最后取角时两父各自的归一是同一原归一。
+
+在 $q\nmid n$ 的每个指定 $H$ 处，$K[n]/K$ 中的 $(q)$ 是主射线环类理想并全裂，故未加 $q$ 导子的旧标签都真在 $K_q=\mathbf Q_{q^2}$。这里 $\mathbf Q_{q^2}$ 表示关于 $\mathbf Q_q$ 的无分歧二次扩张。新增 $q$ 后的当地环类扩张完全分歧，$\sigma_q$ 为所定惯性生成元。记 $F$ 为相对 $\mathbf F_q$ 的算术 Frobenius 端同态，$\varpi$ 是实际升层系数环的均匀元；以下在该商的 $\mathfrak p$ 部分作除法。Kummer cocycle 的两项定义，以及每个 CM 标签的范数关系/模 $q$ Frobenius 同余，给有限与横向两读数
+$
+  z_\psi(n)(F^2)=(F^2-1)\,\overline P_n/\varpi,\qquad
+  z_\psi(nq)(\sigma_q)
+       =(a_q-(q+1)F)\,\overline P_n/\varpi .
+$
+第一式是未分歧 Kummer；第二式从 $-(\sigma_q-1)D_q/\varpi$ 来，因惯性固定残域、$\mathrm{red}_qP(nq)=F\mathrm{red}_qP(n)$。这里 $\overline P_n$ 包括之前的 $D_n$ 和两父真差，分母可用同一几何除点，两分子在 $\mathfrak p$-挠上均零。这是 Zhang §8.1 (8.1) 的点级当地计算；亦见 Howard, *The Heegner point Kolyvagin system*, Proposition 1.7.4, 印刷页 1457–1458（其中公式的 $a_q-(q+1)F$ 即上述原分子）。在 GL2 型商，Eichler–Shimura 给
+$
+ a_q-(q+1)F=(F^2-1)(F-a_q),\qquad F-a_q=-qF^{-1}.
+$
+故由有限评价到横向评价在剩余 $V\otimes k'$ 上乘可逆的 $F-a_q$，且与 $F$ 对易。$s$ 固定 $F^2$ 而将 $\sigma_q$ 取逆，故这两种 $s$ 型互换。若使用逆的 Artin 规范，横向式整体改一个单位，结论相同。这段局部计算逐父成立，因此可先施属差，无需引用只对无权全类迹成立的陈述。
+
+现在在两个 $q$ 处依次作 Chebotarev。若 $z^\epsilon$ 是已知非零的 $s$-型 $\epsilon$ 类，让 Frobenius 在 $H$、角根域及原剩余表示上均取实际复共轭。其 $V$ 上矩阵 $g_c$ 有 $+1,-1$ 两特征线。与前稿同样，改变提升 $x\to yx$ 在平方评价上增加 $(1+\epsilon g_c)v$，可任意调节其 $\epsilon$ 线。对系数域 $k'$ 中的非零，选择一个在所需局部读数上非零的 $k_0$-坐标即可。这里可加入 $\alpha,\theta$ 的固定 $p^e$ 次根与其共轭来保原角零；正规根域可解，而 $\mathrm{SL}_2(\mathbf Z/p^e)$ 对 $p\ge5$ 完美，故其与满像扭域之交至多在行列式域。元素 $(-I,1)$ 因而在上层存在、在 $L/H$ 中中心且作用 $V$ 为负一。Sah 引理及不可约性仍给任一非零坐标在 $G_L$ 上满 $V$。如仅需这里的结论，$e=1$ 即足。
+
+首先取 $q_1$ 检测 $z_\psi(1)^-$；有限–横向换型说明 $z_\psi(q_1)^+\ne0$。再取 $q_2$ 检测这个正分量，得 $z_\psi(M)^-\ne0$，$M=q_1q_2$。依此前次序选分裂 $r_0=N\beta$ 和其他惯性 $h^2$ 合同。最后选择负 admissible 的 $\ell$，使 $s_\ell=s$。两个非零负类 $z_\psi(1)^-,z_\psi(M)^-$ 的有限定位可同时指定为非零：在共同 Kummer 核的像上，每个选定非零 $k_0$-坐标的零条件是一真仿射超平面，两个此类集合不能覆盖 $p>2$ 的向量空间；不需假定两类线性独立。在 $\ell$ 处正分量的定位自动为零。Zhang §4.2 (4.9) 对导子 $M$ 的每个原 CM 点适用，在同一 $H_\ell$ 完成上逐项施 $D_{q_1}D_{q_2}$ 并取两父之差，就得本段开头的第二个单位。原坏对无权两父的和给零，仍需单独打破这一正槽；不能由两父差的单位推出其和非零。
+
+出处复核：Howard, *The Heegner point Kolyvagin system*, Compositio Math. 140 (2004), Proposition 1.7.4，pp. 1457–1458，给同一实际分子；原文 https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1BF8414258216C1575963BBDA814CB2F/S0010437X04000569a.pdf/the-heegner-point-kolyvagin-system.pdf 。此处使用的是上述逐点范数与约化计算在真实 Shimura 商的实现，不将 Howard 的经典全分裂 Heegner 全局假设直接套到 389 惰性场。Zhang 同文 §4.2 (4.9)、§8.1 (8.1) 给对应的原不定 Shimura 局部图；https://math.mit.edu/~wz2113/math/online/Kconj.pdf 。
