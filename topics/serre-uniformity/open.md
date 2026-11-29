@@ -22,6 +22,8 @@ R1148同一canonical cusp φ_h(Ξ5,9;14)、全global H¹L3/5/9生成及共享γ5
 
 [R1125](results/R1125-original-full47-rational-point-classification.md)完整47Q恰八CM、4513 whole盘已成，41/47及旧窗口不重跑；真实source/run/hash沿逐字前态。一般p仍须控制实际SS中央值、相对Frobenius与whole深盘。
 
+[R1292](results/R1292-original-small-class-exponent-branches-and-odd-class-quotient-growth.md)：full N且h>1时，预先固定r₀的expCl|3·2^r₀或expCl=5子支有绝对p界，无效但无条件。EV/属论给m·2^{r(ω(D)−1)}≫D^{1/6−ε}；m=D^{o(1)}时liminf r/logloglogp≥1/(3log2)。保h=1、变化r与其余增长类群，不以有限表代全域。
+
 ## O1：原两jet及真实p进位
 
 原R1194完整Dixon/Hahn、quadric/Hermitian尺度、指定e/K4及所有窗口沿本次逐字前态与[results](results.md)，不重做。R1225/27 J_N=11u_(N+1)/18−U_N/18−M2/9，e=0只给U_N=0；R1226原W任意有理递推≥4。旧WZ run46182457620/job141094852232：τ1/2有限ansatz无末shift、τ3求核3510.18秒timeout、τ4未试；完整回执/curl规范已登记，不重跑。R1230固定char0Gosper障碍不排R1232有限p完整Cauchy/高半/随p证书，M2端值unit未付。

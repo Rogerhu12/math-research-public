@@ -1,5 +1,7 @@
 # 结论索引
 
+- **变化商域的小类群指数子支统一关闭（已证明）**：[R1292](results/R1292-original-small-class-exponent-branches-and-odd-class-quotient-growth.md)：full N且h>1时，预先固定r₀的expCl|3·2^r₀或expCl=5子支有绝对p界，无效但无条件。EV/属论给m·2^{r(ω(D)−1)}≫D^{1/6−ε}；m=D^{o(1)}时liminf r/logloglogp≥1/(3log2)。保h=1、变化r与其余增长类群，不以有限表代全域。
+
 - **固定K₄消类与原Gaussian同角色三盘界（已证明）**：[R1291](results/R1291-original-fixed-K4-Artin-line-and-Gaussian-three-disk-bound.md)：除五个固定K₄(O_H)阶的有限素因子，同χ=ω⁻²的原二商包只有一条全局同态线；p≡7(12)、B_(p−3)good时，raw偶常数与奇三次项皆单位，故Gaussian至多3原粗盘。c=0包必非零；固定域约束全部±1分母，c≠0时与旧单位域同步筛给1/p²及(3p²−2)/p⁴。Fermat三边给同χ有限三重对数行；不假CM对照行非零，whole盘与变化域仍开。
 
 - **零标量的第二全局单位下降与原第三位（已证明）**：[R1290](results/R1290-original-first-case-Fermat-tangents-and-third-digit.md)：固定五域原c=0给Fermat切线第二标量c₁，真实p³提升满足一条迹方程；非零b时至多三个剩余值退化。Gaussian须c₁Trb=4Q₂且v_p(j−1728)≥4；Trb=0、Q₂≠0全排。正分母另受固定圆分Kummer筛，c₁=0仍须ℓ≡1(mod p²)或p在Fℓ为p次幂。不由有限盘或分母密度断言全局空。
