@@ -76,8 +76,11 @@ def main():
     try:
         for i,p in enumerate(cfg['levels']):
             m=Material(p['subintervals']);mfile=out/('material-%d.npz'%i)
-            np.savez_compressed(mfile,t=m.nodes,metric=m.values,metric_t=m.rates,independent_midpoints=m.midpoint)
-            record=dict(level=i,nodes=len(m.nodes),angular=p['angles'],material_midpoint_value_error=float(max(m.midpoint[:,1])),
+            np.savez_compressed(mfile,t=m.nodes,metric=m.values,metric_t=m.rates,independent_midpoints=m.midpoint,
+                                log_m_shear_log_D=m.factor_values,original_factor_slopes=m.actual_factor_slopes,
+                                used_factor_slopes=m.used_factor_slopes)
+            record=dict(level=i,nodes=len(m.nodes),angular=p['angles'],interpolation=m.interpolation,
+                        limited_slopes=int(np.count_nonzero(m.actual_factor_slopes!=m.used_factor_slopes)),material_midpoint_value_error=float(max(m.midpoint[:,1])),
                         material_midpoint_derivative_error=float(max(m.midpoint[:,2])),routes=[])
             result['stages'].append(record);pair=[]
             for name in ('Gauss-Codazzi','Frenet'):

@@ -3,6 +3,7 @@ on:
   push:
     branches: [main]
     paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r937_periodic_two_route_cauchy_shooting.py'
       - 'topics/visible-flex-new-mechanism/computations/r937-full-circle-two-route-cauchy-20261129.json'
       - '.github/workflows/visible-r937-full-circle-two-route-cauchy.yml'
   workflow_dispatch:

@@ -3,11 +3,13 @@ on:
   push:
     branches: [main]
     paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r937_periodic_two_route_cauchy_shooting.py'
       - 'topics/visible-flex-new-mechanism/computations/r937-two-ended-frame-equations-20261129.json'
       - '.github/workflows/visible-r937-two-ended-frame-equations.yml'
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
 jobs:
   fixed-shell:
     runs-on: ubuntu-24.04
@@ -31,11 +33,20 @@ jobs:
       - name: Install scientific runtime
         run: >-
           python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Read the previous completed physical replays
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15334619667/zip > "$RUNNER_TEMP/previous-bvp.part"
+          echo '4985303e7465344193a7aa9787d78686d158a2e53087c35fa47b8a59fbb7b14f  previous-bvp.part' | (cd "$RUNNER_TEMP" && sha256sum -c -)
+          mv "$RUNNER_TEMP/previous-bvp.part" "$RUNNER_TEMP/previous-bvp.zip"
       - name: Solve both complete hard rims and replay the same clamped shell on two grids
         run: >-
           python topics/visible-flex-new-mechanism/scripts/r937_fit_both_rims_and_replay_the_clamped_world.py
           topics/visible-flex-new-mechanism/computations/r937-two-ended-frame-equations-20261129.json
           "$RUNNER_TEMP/r937-two-ended"
+          --previous-zip "$RUNNER_TEMP/previous-bvp.zip"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:

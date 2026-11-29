@@ -43,20 +43,47 @@ def knots(sub):
 
 
 class Material:
+    """Positive finite surrogate. Physical trials continue to read the original R937 tensor itself."""
     def __init__(self,sub):
         self.nodes=knots(sub)
         self.values,self.rates=actual_target(self.nodes)
-        self.spline=CubicHermiteSpline(self.nodes,self.values,self.rates,axis=0)
+        E,B,C=self.values.T;Et,Bt,Ct=self.rates.T
+        c=B/C;m2=E-B*c
+        if not np.isfinite(np.r_[m2,C]).all() or min(m2)<=0 or min(C)<=0:
+            raise ValueError('the actual R937 tensor is nonpositive or nonfinite at an interpolation node')
+        y=np.column_stack((np.log(m2)/2,c,np.log(C)/2))
+        rates=np.column_stack(((Et-2*c*Bt+c*c*Ct)/(2*m2),(Bt-c*Ct)/C,Ct/(2*C)))
+        limited=rates.copy()
+        # Each Bernstein control of each cubic lies in the finite endpoint range plus these margins.
+        # Clipping is on the surrogate's derivative alone. Keep the actual value and derivative arrays.
+        pad=np.array([.04,.04,.04])
+        for i,h in enumerate(np.diff(self.nodes)):
+            low=np.minimum(y[i],y[i+1])-pad;high=np.maximum(y[i],y[i+1])+pad
+            limited[i]=np.clip(limited[i],3*(low-y[i])/h,3*(high-y[i])/h)
+            limited[i+1]=np.clip(limited[i+1],3*(y[i+1]-high)/h,3*(y[i+1]-low)/h)
+        self.factored=CubicHermiteSpline(self.nodes,y,limited,axis=0)
+        self.factor_values=y;self.actual_factor_slopes=rates;self.used_factor_slopes=limited
+        self.interpolation='log(m),B/C,log(D), bounded cubic controls; raw physical replays use exact original eight-angle rule'
         mids=(self.nodes[1:]+self.nodes[:-1])/2
-        values,rates=actual_target(mids)
+        values,dr=actual_target(mids)
         self.midpoint=np.column_stack((mids,np.max(abs(values-self.spline(mids)),axis=1),
-                                      np.max(abs(rates-self.spline(mids,1)),axis=1)))
+                                      np.max(abs(dr-self.spline(mids,1)),axis=1)))
+    def spline(self,t,order=0):
+        f,c,g=np.moveaxis(self.factored(t),-1,0)
+        M=np.exp(2*f);C=np.exp(2*g);B=c*C
+        if order==0:return np.stack((M+c*B,B,C),axis=-1)
+        ft,ct,gt=np.moveaxis(self.factored(t,1),-1,0);Mt=2*ft*M;Ct=2*gt*C;Bt=ct*C+c*Ct
+        if order==1:return np.stack((Mt+2*c*ct*C+c*c*Ct,Bt,Ct),axis=-1)
+        if order!=2:raise ValueError('unknown material derivative')
+        ftt,ctt,gtt=np.moveaxis(self.factored(t,2),-1,0)
+        Mtt=(2*ftt+4*ft*ft)*M;Ctt=(2*gtt+4*gt*gt)*C;Btt=ctt*C+2*ct*Ct+c*Ctt
+        Ett=Mtt+2*(ct*ct+c*ctt)*C+4*c*ct*Ct+c*c*Ctt
+        return np.stack((Ett,Btt,Ctt),axis=-1)
     def at(self,t):
-        E,B,C=self.spline(t);Et,Bt,Ct=self.spline(t,1);Ctt=self.spline(t,2)[2]
-        if C<=0 or E<=B*B/C:raise ValueError('interpolated material lost positivity')
-        c=B/C;D=np.sqrt(C);m=np.sqrt(E-B*c);dt=Ct/(2*D);mt=(Et-2*c*Bt+c*c*Ct)/(2*m)
-        U=dt/m
-        dd=(Ctt/(2*D)-dt*dt/D-dt*mt/m)/(m*m)
+        f,c,g=self.factored(t);ft,ct,gt=self.factored(t,1);gtt=self.factored(t,2)[2]
+        m=np.exp(f);D=np.exp(g);U=D*gt/m;dd=D*(gtt+gt*gt-gt*ft)/(m*m)
+        if not np.isfinite([c,m,D,U,dd]).all() or m<=0 or D<=0:
+            raise ArithmeticError('nonfinite log-factor surrogate or its radial derivatives')
         return c,m,D,U,dd
     def integrals(self,a,b):
         if a==b:return 0.,0.
