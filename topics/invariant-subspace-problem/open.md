@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-unit-denominator-3035-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Gnu-four-NP-model-3040-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/≤616824、b0≤23088保；e207撤，真C130/两NV头/固定T原桥保。JN C76七域原返→单重C29/核心≤174，29尾冻结。µ0真八原C40六域全排，仅18权unit；1009分离min{νf,νµ}=0付真f0倒数µ图，旧char0全W非零只引。整固定T斜率零B=mPλ+CN的七纯权双向模型已证，七同k首次源准备。新[倒数µ二维原NV/三矩模型](results/R150-appendix-unit211-W-b0-f-zero-inverse-mu-two-dimensional-original-NV-third-moment-model.md)：v=1/µ,ξ=σ/µ，E2给首一qv，完整NV二次/E3三次短除成同v两一次与2×4普通模呈示；不倒β/任一次头，不假正维局部化仍有限。n2=(uκ−Mξ−uℓ)/ℓ，新增Gν=Mσ−uµ(κ−ell)整零源配真singleton NP另做；三矩norm的ξ六次头−2M²Rµ/(125ell⁴)未付，保整Rµ0。均不接旧泛域/冻结尾。整f0/W/ISP开。
+W旧闭支/≤616824、b0≤23088保；e207撤，真C130/两NV头/固定T原桥保。JN C76七域原返→单重C29/核心≤174，29尾冻结。µ0真八原C40六域全排，仅18权unit；1009 min{νf,νµ}=0付真f0倒数µ图，旧char0全W非零只引。整hatBN0七纯权双向模型及首次源已冻结未执行。倒数µ二维原NV/三矩2×4保。新[整Gν0四完整singleton NP/十二列](results/R150-appendix-unit211-W-b0-f-zero-entire-Gnu-zero-four-complete-singleton-NP-and-twelve-column-original-model.md)：Gν=Mσ−uµ(κ−ell)原线性消σ，完整NV实际降一次；四Gram行同除µ得四真NP立方值，首一qν降同ν一次，四ξ/t差商及E2还原原九条件。六一次×{1,ν}完整2×12呈示，36类最大子式有普通原来源与J²⊆F⊆J；不倒未知头，不删重数/β0/κ−ell零面，ν局部化另付。下一固定目标必须含新增NP；不接旧泛域/冻结尾。整f0/W/ISP开。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 

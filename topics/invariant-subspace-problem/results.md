@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [整Gν0的四完整singleton N/P与十二列普通原模型](results/R150-appendix-unit211-W-b0-f-zero-entire-Gnu-zero-four-complete-singleton-NP-and-twelve-column-original-model.md)：完整NV实际一次、四真NP三次及全部ξ/t普通差商；原九条件的六同ν一次和完整2×12模，保零头、重数及单位层次。
+
 - [有界单位乘分母的规范相似与同分子费用](results/R12-appendix-even-denominator-canonical-half-range-model-has-no-bounded-root.md)：新增§4实际构造A与逆，条件数≤√cond(Q)，Ξ的同一乘后分子精确运输；无根范围扩到偶准亲和×有界unit。
 
 - [偶分母的实际半值域模型无有界根](results/R12-appendix-even-denominator-canonical-half-range-model-has-no-bounded-root.md)：真实首位与完整尾交换子给可逆四次等于拟幂零的矛盾；同偶P平方分子若存在则规范半范围双费用必失败。
