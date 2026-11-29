@@ -206,3 +206,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R295§26：整因子配对后的真实短坐标比支撑下界
 
 原13锚与Hecke递推给无穷共同回返层至少c p^(s/2)个不同完整norm-one比仍有非零净指数。此只排有限个整比的配消，逐素理想约分仍须独立控制。 [同编号全文](results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。
+
+### R1078§7：预选固定旋转的完整辅助迹
+
+任意预选有限n批可在同一正密度原子射线上付清Σ_n/n=(1−s_n)M_H，T(n)=s_nM+(1−s_n)M_H；不把这有限批替代同p全部Δ，真实principal偏差仍保。 [同编号全文](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。

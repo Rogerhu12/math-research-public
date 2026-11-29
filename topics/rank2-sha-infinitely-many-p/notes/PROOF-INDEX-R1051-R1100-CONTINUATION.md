@@ -721,3 +721,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1078§6：单槽旋转的完整辅助除子与十二盘Fourier矩阵
 
 任意CRT旋转的Σ_n辅助项逐项保留，全部i mod(p−1)有精确叉积矩阵；四层仅三支撑不减少研究p角的行数。原负支只支付i=0的一行。 [同编号全文](../results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
+
+### R1078§7：预选固定旋转的完整辅助迹
+
+任意预选有限n批可在同一正密度原子射线上付清Σ_n/n=(1−s_n)M_H，T(n)=s_nM+(1−s_n)M_H；不把这有限批替代同p全部Δ，真实principal偏差仍保。 [同编号全文](../results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
