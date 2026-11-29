@@ -451,3 +451,9 @@
 - 根逐项手核Bilu–Parent–Rebolledo §6完整h2/h4列表、七/十八个残d及分歧见证，亲读R119保真实高斯Frob而非迹同余的证明。打开von Känel–Matschke §4.2.5 Algorithm 4.6、全部MW基的已取得范围及Applications完备陈述，并核作者numberOfCurves.txt的883/907与四个附加零行；不从非完备样本推排除。无数学程序执行。
 - 上一条R1275已真实推送 1b098a02a3c53a6745abd1dd57ed11439aa58107；此前真实pull c43cb4d0648948a0fe22e14bf0ae28bacabb774b（2026-11-29T00:59:16Z），两README差异为空。
 - 本push规则：本地真实pull至 2185c6715d8f1ba6eda62efe62a9bb9467816731（2026-11-29T01:00:15Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1277 奇二挠判别式的实际二次商域与虚类数一三自动纠缠
+
+- 根独立核Q8绝对不可约、Frob²⁴标量、整个射影像阶整除96及同一W_K两线；亲开DFV Proposition 6.3.1精确量词和证明。复核R21§6–7四次差角色下降、R24§1变量参考所有假设、R40§6/§8坏素与p例外。逐项手核剩余43行及547的真实α=(5+√−547)/2、Norm143、模二生成元和11/13 Artin矛盾。没有把参考参数固定、没有忽略非整j。
+- 上一条R1276已真实推送 d06f33dad1e03aa0c88303769943c19947fbaed7；此前两次真实pull a56207ee37073bde3d8dab69a134110bb646d9d8（2026-11-29T01:00:03Z）、2185c6715d8f1ba6eda62efe62a9bb9467816731（01:00:15Z），两README差异均为空；非快进后已立即pull --rebase再推成功。
+- 本push规则：本地真实pull至 8f0b510390ee91f8d081231890cf1c928397d2d0（2026-11-29T01:04:22Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

@@ -1,5 +1,7 @@
 # 结论索引
 
+- **奇二挠判别式的实际二次商域与虚类数一三自动纠缠（已证明）**：[R1277](results/R1277-original-odd-two-division-discriminant-and-dyadic-inducing-field.md)：p≡1(mod3)、p>37且二挠基本判别式d₂奇时，实际k_N=Q√(−m)，m为|d₂|的正奇平方自由因子且3∤m。Q8处整个Weil射影像的素于p忠实约化恢复同一诱导域，DFV排二进指数3。虚二挠类数1或3的素判别式仅余k_N=k₂或Gaussian；原变量四次CM归约与小理想迹检验排后者，故任意j自动纠缠，整j这两类全排。
+
 - **原纠缠二次域的类数至少五与小好约化支集排除（已证明）**：[R1276](results/R1276-original-entangled-small-class-numbers-and-good-reduction-support.md)：p≡1(mod3)、p>37、k₂=k_N=k时，对任意j均排h(k)=2,4；原2惰性及3不分歧过滤完整表后，每域有q≡1(4)、q≤137分歧，违反已付R119的q≥p²+4。整j的h3仅余883、907，但作者已完整求得M({883})=M({907})=∅，故h(k)≥5。奇d的同j导子d²扭曲族至少2^ω(d)类；变量大域和非整j仍OPEN。
 
 - **同一标记椭圆的 Lamé 周期与有界原函数（已证明）**：[R1275](results/R1275-original-marked-elliptic-Lame-CM-period-and-bounded-primitive.md)：原Fermat/good坐标实际给U=γbz、V=v₀(b³−z³)，κ_E=γ/(2v₀)，原PF化(D²+U/4)f=0。全局f₁=zbQ(z³)/Q₀的C(ω/f₁²)=−Q₀²ω；同源部分分式给Σ(Df₁(P))^(−2)=Q₀²/δ，并显式Z₀∈k[U³]、deg g与(D²+U/4)Z₀=−2(Q₀²/δ)(UD+V)f₁。原端点F的有限表达与L(TA)=4/3[t^(m−1)]zf₀⁴保准确相位；两个实际周期共同零仍待排。

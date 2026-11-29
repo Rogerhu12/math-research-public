@@ -94,6 +94,8 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7与bad Bp−7/good Bp−5下Hankel det−T
 
 [R1276](results/R1276-original-entangled-small-class-numbers-and-good-reduction-support.md)：p≡1(mod3)、p>37、k₂=k_N=k时，对任意j均排h(k)=2,4；原2惰性及3不分歧过滤完整表后，每域有q≡1(4)、q≤137分歧，违反已付R119的q≥p²+4。整j的h3仅余883、907，但作者已完整求得M({883})=M({907})=∅，故h(k)≥5。奇d的同j导子d²扭曲族至少2^ω(d)类；变量大域和非整j仍OPEN。
 
+[R1277](results/R1277-original-odd-two-division-discriminant-and-dyadic-inducing-field.md)：p≡1(mod3)、p>37且二挠基本判别式d₂奇时，实际k_N=Q√(−m)，m为|d₂|的正奇平方自由因子且3∤m。Q8处整个Weil射影像的素于p忠实约化恢复同一诱导域，DFV排二进指数3。虚二挠类数1或3的素判别式仅余k_N=k₂或Gaussian；原变量四次CM归约与小理想迹检验排后者，故任意j自动纠缠，整j这两类全排。
+
 ## O4：同一actual格、完整MW与指定CM盘
 
 固定p=12g−1=6N+5、m=3N+2、a=m²、e0=m(p+1)、r=1−b³、A=bQ(b³)。R1218–24原Serre tensor/image与第二PD/Fil主极化已付；D=π^(−2m)f*是原余切同构，df余核(π^(p−1))^(2N)⊕π^p。Lie=RΛ，B=P(Π·,·)完美，Q=TΠ自伴、Dδ自伴且反交换。Π只在full crystal。
