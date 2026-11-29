@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [正确 Phi / beta 的完整中心两均值与全部新头零接口](results/R150-appendix-unit211-Phi-zero-beta-zero-centered-true-E1-odd-mean-linear-t-and-all-head-fibers.md)：全系数、几何头双向理想、普通四次范数及整 Hmix 曲线和降头二次均保留。
+
 - [f=0 第一 NV 头的完整极化、首一四次与原 u 二次](results/R150-appendix-unit211-W-b0-f-zero-first-NV-factor-entire-polarization-monic-four-and-original-u-quadratic.md)：五原乘子与 b0 三乘子全部显示；保留未知二次头，未宣整支排除。
 
 - [整个 f=0、Bv=0 的十四整域原排除](results/R150-appendix-unit211-W-b0-f-zero-entire-Bv-zero-complete-mu-fields-original-exclusion.md)：e207 唯一10.054秒；C124全部14域、五个秩二旧单位正幂及四重厚度完整处理，支付当前1009 f正阶支Bv单位。
