@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-rank-nine-ramification-mean-exclusion-3370-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-entire-double-activity-ramification-3375-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧≤616824/b0≤23088、µ等unit/HN0真4/44；e207撤及JN/edaf/fea786/38abb4尾冻保。真J/8jets/9余、全左核Z≤6/rank9≤5及双碰撞闭保。新[rank9双活动A分歧整支闭](results/R150-appendix-unit211-rank-nine-double-activity-ramification-entire-original-mean-exclusion.md)：marked真t/T0/g1w0图原三mean，a_tr0由平方恒等返单位、三半权由完整差商返单位，旧88f4§2 M行列/全Q1乘回保原来源；marked普通1、未标记由实际第二cusp存在排全部几何点及有限型厚度。非rankH3偷降，未展开未标记消去乘子。rank10单cusp及A不分歧仍开；续用原切向-碰撞限制检验是否可去第二尖点假设。
+W旧≤616824/b0≤23088、µ等unit/HN0真4/44；e207撤及JN/edaf/fea786/38abb4尾冻保。真J/8jets/9余、全左核Z≤6/rank9≤5及双碰撞闭保。新[当前U-atlas整个A分歧原scheme闭](results/R150-appendix-unit211-entire-double-activity-ramification-original-gradient-exclusion.md)：Pjet先付w=ω；t0给真B/C碰撞，protected A排除；直接六Gram/四PN普通平方立方证含所有∞/h=k0厚度，先付t后复用T0和完整三mean返1，rank9/10均无A分歧且无需第二尖点。原代入α=L′A/L_A+r_A rB/p给Iphys+(A1,prC−qrB)=1，整两开图覆盖。限已付原U0/mZ/pq/尺度图；继续A浸入两图及其它退化/完整P-N，不称全unit211已闭。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 

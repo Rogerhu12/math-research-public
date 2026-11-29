@@ -1,14 +1,14 @@
 {
-  "message": "ISP: exclude the entire rank-nine double-activity ramification branch with the original three means",
-  "parentCommit": "771f3a46cd2339b960a336f2365cd3e96ac0293d",
+  "message": "ISP: exclude the entire original double-activity ramification scheme and pay its two-open cover",
+  "parentCommit": "091b18185af85309dd5ea85deebefca71c260ff5",
   "rulesGitBlobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
   },
   "allowedPaths": [
-    "topics/invariant-subspace-problem/results/R150-appendix-unit211-rank-nine-double-activity-ramification-entire-original-mean-exclusion.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-rank-nine-ramification-mean-exclusion-3370-8542.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-rank-nine-ramification-mean-exclusion-3370-8542.md",
+    "topics/invariant-subspace-problem/results/R150-appendix-unit211-entire-double-activity-ramification-original-gradient-exclusion.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-entire-double-activity-ramification-3375-8542.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-entire-double-activity-ramification-3375-8542.md",
     "topics/invariant-subspace-problem/HANDOFF.md",
     "topics/invariant-subspace-problem/open.md",
     "topics/invariant-subspace-problem/results.md",
