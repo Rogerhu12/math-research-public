@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R150/Phi：三均值头的四次曲线与完整有理参数](results/R150-appendix-unit211-Phi-zero-beta-zero-mean-t-head-quartic-and-entire-rational-weight-curve.md)：Δt=旧单位·首一Q²四次曲线；u0四原式24457排除后，全曲线双向ν参数及权长192/七原1152上界，所有原范围保留。
+
 - [R150/W：A1 全图幺模均值、Lb、一般 T q2/R6 首次输入](notes/2026-11-29-unit211-W-b0-A1-positive-unimodular-mean-Lb-q2-R6-full-mod1009-8542-input.md)：源0d5718，固定八列16核与 cross/norm 一次投影，Fp1009/120秒/1GiB；未执行，所有未付线性头零面保留。
 
 - [R150/Phi：三均值新头、真3×21及固定七原伴随首次输入](notes/2026-11-29-unit211-Phi-zero-beta-zero-true-mean-t-head-three-by-twenty-one-joint-original-support-8542-input.md)：源 e202d8da，首120秒/1GiB，全部未知头分母最后普通返回；未执行，不预报排空。
