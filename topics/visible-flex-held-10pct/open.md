@@ -154,6 +154,8 @@
 
 ## 4. 完整闭面与全时比例
 
+[同完整闭图中点终点的全E3定量分离](notes/2026-11-29-tail-own-fixed-two-time-full-euclidean-bound.md)：三阶完整张量只需C3/z反射，t=.5/1准确消未知ImA；保同0→Ω及对F0定义，Ω4/5系数132/361，以同源全R/σ/D消费原R93全pose常数。新collector保同mean/finalH/cut/全部11图来源，未拿未accepted场执行。8新有理检查真0，root全文核三源和完整证明；没有新场δE。
+
 [完整同伦切向法线收紧](notes/2026-11-29-tail-tangent-normal-complete-geometry-transfer.md)已证明并有新独立有理点jet核验；须真实同源全域常数，不能由条件证明或点jet冒完整场。原全部R23/同g/公共两jet/坐标Hessian与reach/metric门不变，原R99保持历史。
 
 真实未标记图须支付D0≤2.68、|κ|≤12.3、X·n≥.087等所用预算（或直接给更好实际界）。R54/R67在这些前提下的短中央柱/横向准确圆弧H/固定全谐波帽已给held>.1D、H径>.2D、reach>.03D和δE>0的结构，不重证它们，重点构造实际输入。

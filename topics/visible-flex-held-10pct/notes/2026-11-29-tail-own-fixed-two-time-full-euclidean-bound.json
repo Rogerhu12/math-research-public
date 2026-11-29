@@ -1,0 +1,144 @@
+{
+  "schema": "own-fixed-complete-two-time-full-E3-source-preparation-and-actual-algebra-v1",
+  "status": "conditional_two_time_theorem_proved_sources_and_new_algebra_checked_no_actual_field",
+  "utc": "2026-11-29T02:47:49.493223+00:00",
+  "note": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-29-tail-own-fixed-two-time-full-euclidean-bound.md",
+    "sha256": "0b027a2a96532914288e9c98ae911284930baaf4fbafb752e9be672af20e9380",
+    "bytes": 10813
+  },
+  "sources": {
+    "third_activity_two_time_bound.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/third_activity_two_time_bound.py",
+      "sha256": "d45196961ffe353e66fdbc1ffded53143f774a7d231bf7d5740f15b3f54826d8",
+      "bytes": 6739
+    },
+    "check_third_activity_two_time_bound.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/check_third_activity_two_time_bound.py",
+      "sha256": "301f8c917b4821b62bc59d3ceefe47681076564fce89c54ca44305ec3df3c9d2",
+      "bytes": 2653
+    },
+    "qr_fixed_third_activity_euclidean_bound.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_third_activity_euclidean_bound.py",
+      "sha256": "d43226b398cf3c3d22f98e7872837ade800e61c6af92ea49c93301494925745e",
+      "bytes": 14523
+    }
+  },
+  "README_definition_source": {
+    "repository": "Rogerhu12/math-research-public",
+    "commit": "43dc94d7a5196be9a71561a4e7adbcfe84ad768f",
+    "path": "topics/visible-flexible-closed-surface/README.md",
+    "actual_root_git_show_read_confirmed": true,
+    "delta_E": "max_t inf_{A in E(3)} d_H(A F_t(M),F_0(M))",
+    "D": "diam F_0(M)",
+    "held_and_E3_maxima_need_not_have_same_time": true
+  },
+  "reused_sources": {
+    "own_complete_activity": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_activity_entry.py",
+      "sha256": "f815215818a527121b2428900b2c5f67cc76c8197e40ffd56015a1e28792ff43",
+      "bytes": 17277
+    },
+    "own_complete_geometry": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/qr_fixed_geometry_entry.py",
+      "sha256": "f7d03306323bf11f5ab83e2e22926932c7aff0322621ec94d413383c286fdef0",
+      "bytes": 31535
+    },
+    "R93_full_pose_constant": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/high_order_phase_witness.py",
+      "sha256": "7c0cac014311c4a615ba4c365649840b79d5c5160a2ff85154c7e3b57970d332",
+      "bytes": 6785
+    },
+    "own_atlas": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_actual_closed_map.py",
+      "sha256": "ea1bd53b8a5ff8c23f68d1c08e49f47f688345050556ccd04277d31afd2afbc5",
+      "bytes": 6033
+    }
+  },
+  "mathematical_sources": {
+    "R23-shared-jets-closed-c2-geometry.md": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/results/R23-shared-jets-closed-c2-geometry.md",
+      "sha256": "0c1bfd7dd2d22f3c06f1aa420a288e2a0d4dd9ef1c9ee14985bc8b2c09aed6e7",
+      "bytes": 14823
+    },
+    "R67-universal-threefold-marker-and-euclidean-noncongruence.md": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/results/R67-universal-threefold-marker-and-euclidean-noncongruence.md",
+      "sha256": "56cba676773b61d6f89e23f8a5ca7c51f2795c2f9892662ac32d04f863e18cc1",
+      "bytes": 8777
+    },
+    "R84-actual-endpoint-third-tensor-separation.md": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/results/R84-actual-endpoint-third-tensor-separation.md",
+      "sha256": "e8b7b72275813f2a814ccec6d252dd09f88b46ee479f3021abb196717fb87bc1",
+      "bytes": 11134
+    },
+    "R93-finite-high-order-phase-witness-and-euclidean-bound.md": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/results/R93-finite-high-order-phase-witness-and-euclidean-bound.md",
+      "sha256": "99a62a0adf22ea3db601e798910c620e4eb38aad1d63af5ee31d6c1ba665851a",
+      "bytes": 11231
+    }
+  },
+  "new_mathematical_scope": {
+    "exact_witness_times": [
+      "1/2",
+      "1"
+    ],
+    "complete_time_domain": [
+      "0",
+      "1"
+    ],
+    "supported_exact_phase_endpoint": "0<Omega<=1",
+    "exact_R87_phase_endpoint": "4/5",
+    "R87_quartic_cosine_upper": "229/625",
+    "R87_real_activity_times_cap_gap_coefficient": "132/361",
+    "R87_real_activity_times_cap_over_pi_rational_gap_coefficient": "396/361",
+    "complete_centered_third_tensor_required": true,
+    "C3_and_z_reflection_required": true,
+    "y_reflection_required": false,
+    "imaginary_activity_assumed_zero": false,
+    "all_E3_translations_rotations_reflections_included": true,
+    "initial_complete_diameter_used": true,
+    "even_ideal_uniform_time_grid_preserves_witnesses": true
+  },
+  "actual_checks": {
+    "execution": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/two-time-E3-source-check-20261129-a/execution.json",
+      "sha256": "e3c75ccec78e2d7da712579d3e2608c4e2ba2816b8a255ae5b9692ae18bcdb21",
+      "bytes": 5456
+    },
+    "algebra": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/two-time-E3-source-check-20261129-a/algebra.json",
+      "sha256": "31fe3199acc5207bb2cb4c75bf5c2bb170c5c4367acf48aac9684e4f3a22a674",
+      "bytes": 1316
+    },
+    "in_memory_compile_count": 3,
+    "actual_child_returncodes": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "new_exact_complex_check_count": 8,
+    "wall_seconds": 0.4719584189952002,
+    "kernel_joined_children_maxRSS_KiB": 12288,
+    "original_R93_fixture_suite_repeated": false
+  },
+  "superseded_unexecuted_draft": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/two-time-E3-source-preparation-20261129-a/superseded-draft.json",
+    "sha256": "f7d3a3c23c146c61bebdfda7f5591ebaf61e627b1dca9e85944a4c104359fd1a",
+    "bytes": 865
+  },
+  "actual_field_entry_scope": {
+    "original_accepted_fixed_full_H_mean_and_atlas_gates_preserved": true,
+    "original_geometry_and_activity_exact_scalar_rechecks_required": true,
+    "complete_original_reports_must_be_equal_after_recheck": true,
+    "all_eleven_components_bound": true,
+    "R_sigma_D_cannot_be_user_supplied": true,
+    "source_gate_positive_execution_done": false,
+    "actual_accepted_field_or_moment_or_delta_E_supplied": false,
+    "new_BVP_native_J_interval_leaf_or_core_integral_called": false,
+    "original_report_or_scientific_field_changed": false,
+    "old_R82_R89_R90_numeric_constants_reused": false,
+    "held_metric_refinement_or_README_completion_claimed": false
+  },
+  "full_reproducible_check_list_stays_outside_git": true
+}

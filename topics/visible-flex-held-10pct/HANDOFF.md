@@ -4,7 +4,7 @@
 
 ## 1. 授权、规则与目标
 
-- 最近实际pull后双README已读锚 `2e40e5cee83d7097f1fd04c3af4e686eea81e1fd`（2026-11-29 03:03 UTC）。
+- 最近实际pull后双README已读锚 `38929ca5d964f072f7a15842089c55490294c6af`（2026-11-29 03:03 UTC）。
 - 私库02:26:10真pull已读7deab7da19f2705820e13f7c02496403f77cfbd5，双README空diff、QUEUE仍本会话/2026-11-29进行中；最迟03:26 UTC再pull。
 - 每结论单推；每push前pull/rebase核根/课题README，只读变化立即执行并记锚；两库至少每小时pull；NFF立即循环直至成功，不force。PAT仅CLI。H<10KB/单MD<100KB/课题<200MB。§15科学证书数组不进Git/Release；§12不增审批/重复门；§16新agent显式gpt-6.2-astra/ultra/forknone。已见API403不换端点规避，CLI Git正常。
 - 完成：同一完整g/参数/t域的连通闭C²嵌入连续族；D=diamF0，H含内点/径≥.2D/逐点固定，整像δhold≥.1D不对齐，全E3 δE>0，全时reach≥.03D，全域全时metric≤1e−6；空间/频率/时间精化到机器或求解容差，多t小网格、严格存在差距，再提高比例。δhold和δE可在不同t见证；λ<1/有限pair/条件预算不算完成。
@@ -37,7 +37,7 @@ R87 q=warp=.012/k=.5/S=.675/b=.3/phase4/5/held27/50，原δ=.06809451565377872�
 
 次序：真λ1设计→完整DN→同g own1→own2→全部11图metric/活动/embedding/reach→同完整g空间谱时间4/8/16/32精化→多t小网格。每场全mean/全模/零模/β/同物理θ/canonical帽r=a/2；own旧port先完整字节copy入work再直接原owned step，所有门保。旧λ.002闭图不能移新g。
 
-[切向法线完整几何](notes/2026-11-29-tail-tangent-normal-complete-geometry-transfer.md)cd02b7已推：投影≤μ，σ*=σ√(1−μ²)−√(R²−σ²)μ−e0，K*=[K+(μB2+b2)/(1−η)]/(1−μ)²；全同伦/完整坐标Hessian/R23保。14新独立代数真0，无实际场常数。tail新两时点t=.5/1第三阶完整E3下界五件冻结待推，保原0→Ω且不需y反射；理想Ω4/5系数132/361，实际binaryΩ按真有理。需真实A3/B/R/σ/D，尚无own数值；继续不需y反射的高阶退路。
+[切向法线完整几何](notes/2026-11-29-tail-tangent-normal-complete-geometry-transfer.md)cd02b7已推：投影≤μ，σ*=σ√(1−μ²)−√(R²−σ²)μ−e0，K*=[K+(μB2+b2)/(1−η)]/(1−μ)²；全同伦/完整坐标Hessian/R23保。14新独立代数真0，无实际场常数。[tail新两时点t=.5/1第三阶完整E3下界](notes/2026-11-29-tail-own-fixed-two-time-full-euclidean-bound.md)已证明并接同源collector，保原0→Ω且不需y反射；理想Ω4/5系数132/361，实际binaryΩ按真有理。需真实A3/B/R/σ/D，尚无own数值；继续不需y反射的高阶退路。
 
 ## 5. 严格解析当前与原件可用性
 

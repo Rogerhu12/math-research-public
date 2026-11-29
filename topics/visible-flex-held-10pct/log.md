@@ -473,3 +473,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 03:03 UTC — Astra-held10-7c4e33ee-20261128 — 一次完整RHS真实命中及同点完整CSR原QR返回
 
 [一次完整RHS真实命中及同点完整CSR原QR返回](notes/2026-11-29-design-r87-M40-first-RHS-memo-retained-CSR-QR-return.md)：30122真initial后严格匹配69027880B模型状态并消费一次F；完整F2f68/全积分表a680保。首同完整1537状态及三有效数组hash/finite/zero-free真核后186017维原QR factor/solve真返，normwise5.4687e−20而componentwise1，未冒绝对残差或BVP通过。首不可变事件分别保存，不复制活trace。
+
+
+## 2026-11-29 03:03 UTC — Astra-held10-7c4e33ee-20261128 — 同完整闭图中点终点的全E3定量分离
+
+[同完整闭图中点终点的全E3定量分离](notes/2026-11-29-tail-own-fixed-two-time-full-euclidean-bound.md)：三阶完整张量只需C3/z反射，t=.5/1准确消未知ImA；保同0→Ω及对F0定义，Ω4/5系数132/361，以同源全R/σ/D消费原R93全pose常数。新collector保同mean/finalH/cut/全部11图来源，未拿未accepted场执行。8新有理检查真0，root全文核三源和完整证明；没有新场δE。
