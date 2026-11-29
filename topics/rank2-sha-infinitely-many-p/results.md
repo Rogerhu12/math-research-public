@@ -31,4 +31,4 @@
 **两split有限Sel桥已证明**：对固定389a1及K=−43的原Marannino兼容整系统，底类modp非零推出通常strict Sel维数≤1，进而通常全Sha[p∞]=0。实际四层1,q,t,qt、q的p³及t的p²精度、全部共轭位和整Shapiro均已支付；尚未证明原底类对无穷p非零。 [完整证明](notes/2026-11-29-two-split-euler-system-residual-selmer.md)。
 
 
-**两split源端点更正**：原Marannino的r条件为严格三角，而当前权为等号端点。已证的是以整norm/上层未分歧为输入的四层有限Sel桥；原源的端点延伸正在逐公式另证，底类非零仍未付。
+**两split源端点已补齐**：§8直接构造等号端点的原整对角类；Det/三腿Scholl分母为p单位，有限系数Cartan–Leray/Poincaré给不除群阶的整商，全部八个退化和四个二次退化给同一完整norm，局部有理零再给原整上层未分歧。由此原底类modp非零⇒通常全Sha[p∞]=0的桥有实际原源；无穷p的完整底类非零仍缺。

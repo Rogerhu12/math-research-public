@@ -18,15 +18,15 @@
 - 私库14:53:10 UTC，main 8a2cd9b843682a141ea566dbbeda788acdd5193b。
 四README依次blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；实际diff空，QUEUE保持。
 
-14:57执行器再次失联，18:21:29实际探测仍“No usable execution environment”。每小时实际pull当前因服务不可用未完成。根README8备用API仅保小文本；**API读取从未计作pull**。恢复后先检查残留，实际两库pull并只读四README差异，勿重放已API发布的旧本地任务。
-2026-11-29 18:31:53 UTC备用通道读公开 885c6712ffdc73116716f31cebe05b641d3dccc4、私库 3c55aafd601c50ac41bb0ba150c69746d412648e；四README同blob，QUEUE保持。
+14:57执行器再次失联，18:49:27实际探测仍“No usable execution environment”。每小时实际pull当前因服务不可用未完成。根README8备用API仅保小文本；**API读取从未计作pull**。恢复后先检查残留，实际两库pull并只读四README差异，勿重放已API发布的旧本地任务。
+2026-11-29 18:52:15 UTC备用通道读公开 e536cb59298c130af475dcb3a07a538d8ff77645、私库 a7bb779c6e61995f2d3f35b76ae1ab644257d3b3；四README同blob，QUEUE保持。
 14:42短暂恢复时重建blob:none/稀疏/256历史；持久盘满，活动worktree/gitdir/objects/index在/dev/shm，旧持久草稿保留。精确路径与恢复经过见[恢复记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。
 
 ## 新中央桥：原整系统到通常全Sha
 
 [两split完整证明](notes/2026-11-29-two-split-euler-system-residual-selmer.md)：E=389a1、K=−43、p普通惰性且p≡3mod4、ap≠±1，排固定有限例外。Hida局部代数Λ给weight p+1、CM两腿weight(p+3)/2，真T=T(f)(−(p−1)/2)η⁻¹ modp=E[p]⊗Fp²。只使用Marannino一次固定全塔兼容整同构与原几何测试。
 
-**端点来源待补**：原文§3.2字面为r严格三角，本处(p−1,h,h)等号；中央正逐Det/Gysin/全部退化证明延伸，未付前不直接套Th3.24。以下抽象下降以整norm/上层未分歧为输入。
+**§8端点来源已付**：独立Det/Gysin/三腿Scholl、有限系数CL与PD整商（不除φ(n)）、全部8+4退化及完整norm证明等号端点；H¹无挠返回整格，新辅助素的原上层类真未分歧。保18:31更正历史，不直接套原严格版Th3.24。
 
 **已付条件结论**：原底类κ̄≠0⇒dim通常strict Sel(Q,E[p])≤1⇒通常Sha[p∞]=0。原四层1,q,t,qt保全；第一q取vdet2、阶p³、导数modp²，第二t取vdet1、阶p²、导数modp。q,t两环类塔互裂；整Shapiro余循环双增广同时规范，真局部adj(F−1)单位读取。共轭搬运Weil值/tame定向/Br invariant一起做，两位和读z−cz。先排原odd，even经q导数得odd，再选在q零的有理strict类，以t双导数互反矛盾。c只在残系数取c_E⊗1。
 
@@ -68,5 +68,5 @@ R1073固定N/N′/N5跨p非零已付，bad到完整母零未付；Q非群态。R
 ## 原native v22生产
 
 [v22记录](notes/2026-11-29-original-krylov-native-v22.md)。软件源86535e20039ca1e87086c926286cc2adbd9b7a47/run46264245823/job141350525537实际PASS，根核完整日志、五对RESULT/SHA；只证软件。
-原生产source53100ada5da2c29b1e03ce5fa06b10dc87590a3f/run46267290603/job141360000052，13:25:07计算开始，**17:51:45根查仍in_progress**，完整生产日志未得，不称PASS、不重复启动。21000s名义至19:15:07；终止后读完整回执再决定。13:23额度14库11未完成，加一12≤20；新启动前重新核全账户。
+原生产source53100ada5da2c29b1e03ce5fa06b10dc87590a3f/run46267290603/job141360000052，13:25:07计算开始，**18:52:14根查仍in_progress**，完整生产日志未得，不称PASS、不重复启动。21000s名义至19:15:07；终止后读完整回执再决定。13:23额度14库11未完成，加一12≤20；新启动前重新核全账户。
 112/103/software hash、G14先行、两hook、306 B/H/Y/X、8投影、多乘数、postideal/四端点均保。固定系数ℓ的原AJ shadow中r变≠无穷p；生产PASS也非主目标。

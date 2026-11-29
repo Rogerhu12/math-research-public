@@ -2,7 +2,7 @@
 
 会话：Astra-rank2-Sha-0b097461-20261127。日期：2026-11-29。
 
-**已证明的是条件桥。** 在下述整范数与上层未分歧输入成立时，对一次固定整构造所得的原底类 $\kappa_1$，
+**已证明的是条件桥。** §8已补齐下述原源的整范数与上层未分歧输入；对一次固定整构造所得的原底类 $\kappa_1$，
 \[
  \overline\kappa_1\ne0
  \ \Longrightarrow\
@@ -16,7 +16,7 @@ $\operatorname{Sel}_0$ 是**通常**剩余 Selmer 群再加 $p$ 处定位为零�
 这里没有证明 $\overline\kappa_1\ne0$ 对任何指定 $p$ 或无穷多个 $p$ 成立。
 下文只用原系统的四层 $1,q,t,qt$；不以有理系数的 Selmer 维数一替代有限系数结论。
 
-**源端点核对（2026-11-29补记）。** Marannino §3.2 字面要求 $r_a<r_b+r_c$，而本处 $(p-1,h,h)$ 满足等号。下文 §§2–7 的抽象整下降已证明，但 §1 对原几何系统的应用还须逐公式延伸此端点；不能直接以 Thm.3.24 的名称宣称已经提供全部输入。实际端点张量为 $[23]^0[31]^h[12]^h$，其 Gysin、同源恒等和全部退化/norm 正在独立核对。原底类的非零仍另缺。
+**源端点核对与补齐（2026-11-29）。** 原文 §3.2 的严格三角条件确实排除本处等号；18:31 的更正记录保留于 log。现在 §8 直接证明端点的整构造、完整退化/norm 与上层未分歧性，因此 §§2–7 可以应用于这一真正原系统。原始完整底类的非零仍未证明。
 
 ## 1. 固定曲线、真正整格和原系统
 
@@ -52,7 +52,7 @@ $\bar\eta=\bar\chi_{\rm cyc}^{\,h}$；故
 \]
 在这个**剩余**表示上，复共轭始终取 $c_E\otimes1$，而非系数域 Frobenius。
 
-Marannino 的 Setting 3.21、Thm.3.24 及 Prop.3.29 是拟延伸的原构造；本处需要上述等号端点的独立验证。以下 (S2) 及上层整未分歧性是 §§2–7 的明确输入。这里 $(k-2,l-2,m-2)=(p-1,h,h)$，所有源阶乘是 $p$ 单位。先固定其 Thm.3.5/Cor.3.16 的一个全塔兼容整同构和整几何测试，之后始终用这一个系统。对 split $\lambda=\mathfrak l\bar{\mathfrak l}$，
+Marannino 的 Setting 3.21、Thm.3.24 及 Prop.3.29 是原构造的参照；§8已独立证明本处等号端点的延伸，给出以下 (S2) 及上层整未分歧性。这里 $(k-2,l-2,m-2)=(p-1,h,h)$，所有源阶乘是 $p$ 单位。先固定其 Thm.3.5/Cor.3.16 的一个全塔兼容整同构和整几何测试，之后始终用这一个系统。对 split $\lambda=\mathfrak l\bar{\mathfrak l}$，
 \[
  \operatorname{cor}\kappa_{n\lambda}
  \equiv P_{\mathfrak l}(\operatorname{Fr}_{\mathfrak l}^{-1})
@@ -289,3 +289,159 @@ $\Sha(E/\mathbf Q)[p^\infty]=0$，证明 (S0)。
 \]
 对每一个满足上述要求、由同一兼容整构造实际取得的测试都成立。
 但一条任意 residual socle、一个抽象同余本征向量或一个非零局部图项，尚不等于这里的 $\overline\kappa_1$。剩余工作是用原三腿、全部 43/389 标记和真实有限迹，证明该**完整底类**对无穷不同 $p$ 非零。当前没有将这一未付输入列为结论。
+
+## 8. 原始系统在等号端点的整构造与全部范数
+
+本节补齐前述端点更正中明确列出的输入，独立证明当前权重的延伸。仍固定同一个 ordinary lift、同一套整测试及 Marannino Thm.3.5/Cor.3.16 的全塔兼容整同构；不把其严格三角版本的 Thm.3.24 直接套在等号处。记
+\[
+ (r_1,r_2,r_3)=(2h,h,h),\quad r=2h,\quad
+ (k,l,m)=(2h+2,h+2,h+2),\quad h=(p-1)/2.
+\]
+
+### 8.1 真行列式张量、循环和整格
+
+采用 BSV (41) 的行列式次序，端点张量是
+\[
+ \Delta(x,y,z)=[x,y]^h[x,z]^h.
+ \tag{E1}
+\]
+其 $x_1^{2h}y_2^hz_2^h$ 系数为 $+1$。同时 $GL_2$ 作用乘 $\det^{2h}$，所以它直接给 $\mathscr S_{\mathbf r}(r)$ 的整不变截面。此计算不依赖三角不等式的严格性，也不把 $[z,x]$ 的方向改动丢掉。
+
+在仿射模曲线的三次积上，小对角的余维为二。对 (E1) 施整 Gysin，再施 Hochschild–Serre 边缘映射，就是所需类；几何 $H^4$ 因仿射曲线的乘积而为零。BSV (44) 的每一腿 $S_i\to L_i(-i)$ 的分母整除 $i!$；这里 $i\in\{2h,h\}$ 且 $2h=p-1$，全部为 $p$ 单位。因此 (45)–(46) 的 $2-r$ 扭可在整系数中使用。
+
+这也来自真实广义对角循环：在 BSV (56)–(57) 取
+\[
+ A=\{1,\ldots,2h\},\quad B=\{1,\ldots,h\},\quad
+ C=\{h+1,\ldots,2h\}.
+\]
+映射将 $P=(P_1,\ldots,P_{2h})$ 送到 $(P,P_B,P_C)$；$B,C$ 不相交，所以二三腿之间的重复指标集为空。三腿次数均为正。各腿 Scholl 幂等子的分母是 $2^{r_i}r_i!$，同样为单位；没有额外次数 $2r$ 的对称幂投影。BSV (58)–(60)、Prop.3.7 的循环类比较遂给上述整 Abel–Jacobi 类，方向以 (E1) 固定。
+
+### 8.2 不除以群阶的整下降
+
+沿用原文的同时 diamond 群 $\Delta_n$ 及有限 étale 扭体
+\[
+ q_n:Y_1(Nn)^2\longrightarrow W_n.
+\]
+以下几何上同调在 $\overline{\mathbf Q}$ 上。取 $R=\mathcal O/\varpi^a$，并取 (3.5) 中有限自由局部系统或其 Poincaré 对偶。覆盖空间是光滑仿射曲面。由 Artin 消失和 Poincaré 对偶，
+$H_c^j(Y_1(Nn)^2,-)=0$ 对 $j<2$ 成立。
+
+紧支撑 Cartan–Leray 谱序列总次数二只有 $(0,2)$ 项；进入它的微分有负第一指标，离开它的微分落在第二指标小于二处，均为零。因此 $q_n^*$ 在此次数把楼下紧支撑上同调同构到楼上不变量。有限环 $R$ 是 Frobenius 环，$\operatorname{Hom}_R(-,R)$ 在有限模上正合。再取此对偶并用 Poincaré 配对，所得真正伴随映射是
+\[
+ q_{n,*}:H^2(Y_1(Nn)^2,q_n^*\mathscr L_{\rm down})_{\Delta_n}
+       \xrightarrow{\ \sim\ }H^2(W_n,\mathscr L_{\rm down}).
+ \tag{E2}
+\]
+Tate 扭按 (3.5) 保留。各有限层映射与系数约化相容；有限生成模的 Mittag–Leffler 性及有限群余不变量给相应整逆极限同构。
+
+仿射曲线可用次数 $0,1$ 的有限自由复形计算；故两条或三条曲线乘积的最高上同调分别就是两个或三个 $H^1$ 的张量。曲线与 $W_n$ 的最高次数也同样给 $H^1\otimes H^2$，无额外顶次 Tor 项。由此 (E2) 连同 Künneth 在 $p\mid|\Delta_n|$ 时仍整成立。
+
+(E1) 在
+$Y_1(N(n))\hookrightarrow Y_1(N(n))\times W_n$
+的对角上直接下降。先在这个商空间作整 Gysin/HS，再用 (E2) 的逆、Künneth 及 $(\pi_2,1,1)_*$，便构造出原记号的
+$\kappa^{(1)}_{n,\mathbf r}$ 和 $\kappa^{(2)}_{n,\mathbf r}$。
+另一个覆盖 $\mu_n:Y_1(Nn)\to Y_1(N(n))$ 的次数是 $\phi(n)$，对拉回的零次截面取迹确实乘 $\phi(n)$，给出 (3.6) 的比较。这个因子只描述未改进类的像；改进类已经在商上整构造，未使用 $1/\phi(n)$ 或群平均。
+
+### 8.3 所有真实退化映射
+
+对一个真正的 $q$ 同源 $\varphi$（$q\nmid pN$），Weil 交替配对给
+\[
+ [\varphi y,\varphi z]=q[y,z],\qquad
+ [\varphi^\vee x,y]=[x,\varphi y].
+\]
+所以同时移动三腿使 (E1) 乘 $q^{2h}$；移动第 $i$ 腿的补集，等于在第 $i$ 腿使用对偶同源并乘
+\[
+ q^{r-r_i}=1,\ q^h,\ q^h\quad(i=1,2,3).
+ \tag{E3}
+\]
+例如第一等式直接是
+$[x,\varphi y]^h[x,\varphi z]^h
+=[\varphi^\vee x,y]^h[\varphi^\vee x,z]^h$。
+
+将 (E3) 放入真正退化映射的 Cartesian 方块。令
+$e_q=q-1$（$q\nmid n$）或 $q$（$q\mid n$），并令
+$D_q=q^2-1$ 或 $q^2$，采用对应的同一分支。完整八个推前因子为：
+
+| 移动的腿 | 在下层类上的算子 |
+|---|---|
+| 空集 | $D_q$ |
+| $\{1\}$ | $e_qT_{q,1}$ |
+| $\{2\}$ | $e_qT_{q,2}$ |
+| $\{3\}$ | $e_qT_{q,3}$ |
+| $\{2,3\}$ | $e_qT'_{q,1}$ |
+| $\{1,3\}$ | $e_qq^hT'_{q,2}$ |
+| $\{1,2\}$ | $e_qq^hT'_{q,3}$ |
+| $\{1,2,3\}$ | $q^{2h}D_q$ |
+
+这里 $e_q$ 数选定循环子群的真生成元，$D_q$ 是完整退化映射次数；BSV (173) 的两个矩阵分别对应同源和其 Weil 伴随，故没有暗换 $T_q,T'_q$。这逐项证明了当前端点的 Marannino Lemma 3.19。
+
+在 $q\nmid nN$ 时再复合两次，扣除 $q+1$ 条返回循环线。令 $s_q=q(q-1)$，则 Lemma 3.20 次序中的四个算子实际为
+\[
+\begin{split}
+&s_q\{T_{q,1}^2-(q+1)q^{2h}\langle q\rangle_1\},\\
+&s_q\{q^{2h}(T'_{q,2})^2-(q+1)q^{4h}\langle q\rangle'_2\},\\
+&s_q\{q^{2h}(T'_{q,3})^2-(q+1)q^{4h}\langle q\rangle'_3\},\\
+&(q^2-1)q^{4h+2}.
+\end{split}
+ \tag{E4}
+\]
+这些都是同源恒等和真实映射次数的计算；$r-r_1=0$ 不使任何一步失效。
+
+### 8.4 同一整商与完整 split 范数
+
+CM 两腿的权 $l=m=h+2<p$。Thm.3.5/Cor.3.16 的 theta 整同构只用这两腿的条件，并不要求三腿严格三角。施先已固定的兼容 $\underline\nu_n$、Shapiro 及原 corestriction（此处 $c=1$），得到真类
+\[
+ \widetilde\kappa_n\in H^1(K[n],T),\qquad
+ T=T(f)(1-k/2)\widehat\eta_1^{-1}.
+ \tag{E5}
+\]
+$K[n]/\mathbf Q$ 可解，而残余第一腿及扭后目标的像在此限制后仍包含
+$\operatorname{SL}_2(\mathbf F_p)$；因此没有残余不变量。
+系数正合列给 $H^1(K[n],T)$ 无 $\varpi$ 挠。
+所以由 (3.6) 在有理系数中得到的范数恒等，可返回 (E5) 的整格；没有在模 $p$ 群中消去 $\phi(n)$。
+
+设 $q=\mathfrak q\bar{\mathfrak q}$ 分裂。两条真实 CM norm 映射为
+$\operatorname{pr}_1-A\operatorname{pr}_q$、
+$\operatorname{pr}_1-B\operatorname{pr}_q$，其中
+\[
+ A=\psi_1(\mathfrak q)[\mathfrak q]/q^{l-1},\qquad
+ B=\psi_2(\bar{\mathfrak q})[\bar{\mathfrak q}]/q^{m-1}.
+\]
+将它们逐项展开，用 (E3)–(E4) 和固定 CM 商，所得下层乘子是
+\[
+ a_q(f)-q^{k/2-1}\eta_1(\mathfrak q)\operatorname{Fr}_{\mathfrak q}^{-1}
+       -q^{k/2-1}\eta_1(\bar{\mathfrak q})\operatorname{Fr}_{\mathfrak q}
+       +(1-q)q^{-2}\psi_1(\mathfrak q)\psi_2(\bar{\mathfrak q}).
+ \tag{E6}
+\]
+最后项的 $q^{-2}$ 来自 $r-(l+m-2)=-2$，不能提前丢弃。
+
+依原证明使用 Rubin Lemma 9.6.3，取
+$u_{\mathfrak q}=-\eta_1(\mathfrak q)/q^{k/2}$、$d=1$。
+它们都是实际整单位。归一后的完整多项式为
+\[
+ \widetilde P_{\mathfrak q}(X)
+ =P_{\mathfrak q}(X)+(1-q)/q
+  +(q-1)\frac{\psi_1(\mathfrak q)\psi_2(\bar{\mathfrak q})
+                    \eta_1(\mathfrak q)}
+                   {q^{(l+m+2)/2}}X,
+\]
+\[
+ P_{\mathfrak q}(X)
+ =1-\frac{a_q(f)\eta_1(\mathfrak q)}{q^{k/2}}X
+        +\frac{\eta_1(\mathfrak q)^2}{q}X^2.
+ \tag{E7}
+\]
+因此实际 corestriction 为 (E7) 在下层类上的作用；模 $q-1$ 给 (S2)，归一保持原底类。分母只有 $q$ 的幂；辅助素层的 $p$ 精度没有损失。
+
+### 8.5 上层未分歧性与本节结论
+
+在 $v\nmid p$，目标有理表示纯权 $-1$ 且共轭自对偶。对惯性不变量的 Frobenius 权和对偶表示用同一论证，给 $H^0=H^2=0$；当地 Euler 特征遂给 $H^1(K[n]_v,T\otimes\mathbf Q_p)=0$，正是 Prop.3.29 在非 $p$ 处的论证，与端点无关。
+
+特别在新辅助素上 $T$ 本身未分歧。一个整上层类的有理当地像为零，故其当地类是挠的；向惯性限制的目标
+$H^1(I_v,T)=\operatorname{Hom}_{\rm cont}(I_v,T)$ 无挠，所以限制确实为零。这给 §§4–6 所用的**原整上层未分歧性**。在 $p$ 处只与 strict 类配对，定位为零即可；并未套用需要 $j<k/2$ 的 ordinary/Bloch–Kato 比较，因为当前 $j=k/2$。
+
+综上，(E1)–(E7) 为同一原底类提供 §§2–7 的全部整 norm 与局部输入。源端点缺口已补；仍需证明这个完整底类对无穷 $p$ 的残余非零，主目标尚未完成。
+
+根复核还读取了 BSV 的两页勘误：涉及 (82) 后无穷权分布配对的完美性，以及 (92)/Remark 4.4 的改动；此处未使用那些断言。
+
+**原始文献定位。** BSV, *Reciprocity laws for balanced diagonal classes*, §§3.1–3.2、(41)–(46)、(56)–(60)、Prop.3.7、(173)–(181)，[作者卷册](https://www.math.mcgill.ca/darmon/pub/Articles/Research/70.DR3/asterisque.pdf)；[作者勘误](https://www.esaga.uni-due.de/f/massimo.bertolini/publications/Errata-AstBSV1.pdf)。Marannino, *Diagonal cycles and anticyclotomic twists of modular forms at inert primes*, §§3.1–3.4、(3.5)–(3.9)、Lemmas 3.19–3.20、Prop.3.22/3.29，[原文](https://link.springer.com/article/10.1007/s40687-026-00651-w)。所有数学验证为上述逐公式证明，没有本地数学执行。
