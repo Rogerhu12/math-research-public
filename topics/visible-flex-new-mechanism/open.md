@@ -127,3 +127,5 @@ R803[三真实硬帽矩与高度散度](results/R803-three-exact-hard-cap-moment
 R804[真非轴全径有限角块](results/R804-real-nonaxisymmetric-full-radial-spectra-on-finite-angular-blocks.md)旧两审稿实际发表：同一保 j=2,3 真核且 β≠0 的材料路径、两完整无限帽与全部径模，在有限角压缩取得 cJ^(-1320) 谱距。R812 后继已加强部分界；这里与后继均不把有限角压缩冒作无限角物理逆。
 
 R778[全三级自然终态](notes/2026-11-29-r778-natural-terminal-complete-three-stages.md)：31接受/33完整J/33谱/17321列，原64877对象与累计5425.763955426999科学秒全保，pending=null。末层原cmp误差.0027731647083047714、独立cross误差.00277497298715646，宏观余量−.2742161529185738；全三级未过。原11.202GB及全ledger/原费登记，旧排程不重跑。
+
+R806[顶两角模与保帽空间升维](results/R806-top-two-angular-modes-and-cap-preserving-spatial-extension.md)旧两审稿及真嵌入源发表：指出指定有限二场输入的最高两频兼容限制，并给保两端原物质六迹的空间扩展。该限制不排除所有输入，扩展也未产生合格非零壳。
