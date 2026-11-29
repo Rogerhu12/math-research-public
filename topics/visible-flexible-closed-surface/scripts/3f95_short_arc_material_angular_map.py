@@ -213,6 +213,12 @@ def refine(proj,stage,x,steps,work,spans=24,modes=22):
               angular_schur_floor=floor,canonical_material=probe,
               proof="B-spline subpartition and c row-l1 give an all-material global angular diffeomorphism")
     import os
+    fejer_steps=int(os.environ.get("ASTRA_FIXED_MATERIAL_FEJER_STEPS","0"))
+    if fejer_steps<0:raise ValueError("Positive angular step count must be nonnegative")
+    if fejer_steps:
+        atom=proj.module("3f95_short_arc_material_positive_atoms")
+        atom.refine(proj,stage,x,c,fejer_steps,work/"fejer",
+                    n=int(os.environ.get("ASTRA_FIXED_MATERIAL_FEJER_N","1024")))
     coupled_steps=int(os.environ.get("ASTRA_FIXED_MATERIAL_COUPLED_STEPS","0"))
     if coupled_steps<0:raise ValueError("Coupled material step count must be nonnegative")
     if coupled_steps:
