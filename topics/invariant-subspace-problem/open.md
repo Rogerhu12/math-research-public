@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-unique-half-Achi-first-3800-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Achi-success-3801-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴，degree2闭；三邻整个affine已闭/γ整图unit，正式定理与两次真实调用完整保，不外推仿射n。一般Delta/n0(mu,Q)覆盖续。新[唯一半权Aχ0整四维FIRST](notes/2026-11-29-essential-four-unit-four-unique-half-D-quartic-leading-zero-four-dimensional-original-node-first-8542-input.md)登记数学第1次，30s/256MiB/外35s，全3外围系数先成、完整QQ4逆与真D ordinary回返，不选根/不添目标；等待实际结果。唯一2+2条件trace/全物理及算子桥继续。
+1. rankH4余211/1⁴，degree2闭；三邻整affine闭/γ整图unit，两次调用保；一般Delta/n0(mu,Q)覆盖继续。四邻唯一半权[Aχ0整个头面已闭](notes/2026-11-29-unique-half-Achi-zero-first-success-8542.md)：run46298823764首次数学0.114007s/0，完整QQ4/全3外围先成/索引0普通返c³Θ10χ²，Aχ及真D四次头已付；继续一般四次与零点条件。唯一2+2条件trace、全部物理/算子桥仍开。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

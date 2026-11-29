@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **实际成功／唯一半权Aχ整个零头排空、真D四次首项单位** — [2026-11-29-unique-half-Achi-zero-first-success-8542.md](notes/2026-11-29-unique-half-Achi-zero-first-success-8542.md)：run46298823764/job141458812391，首次0.114007122s/0/39412KiB；全部三个外围系数先形成，整个QQ4的索引0逆消回真实D，普通右端c³Θ¹⁰χ²。Aχ整原商unit，四次首项支付；一般四次与完整分支未闭。
+
 - **首次登记／唯一半权真D四次的整个Aχ零头四维原节点返回** — [2026-11-29-essential-four-unit-four-unique-half-D-quartic-leading-zero-four-dimensional-original-node-first-8542-input.md](notes/2026-11-29-essential-four-unit-four-unique-half-D-quartic-leading-zero-four-dimensional-original-node-first-8542-input.md)：源4015f002/10156B，输入fe891114/9990B；固定整个QQ四维域与全部三个原外围系数，30s/256MiB/外35s，第一次调用前0次，完整原D标签目标c³Θ¹⁰χ²，未预报空性或成功。
 
 - **已证明／完整三邻仿射D列排空与一般gamma普通单位** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-entire-affine-nonneighbor-column-is-empty-and-quadratic-coefficient-unit.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-entire-affine-nonneighbor-column-is-empty-and-quadratic-coefficient-unit.md)：把3798实际返回与全部闭面/恢复/分母普通来源合成全厚度定理，明确Theta由实际mean的306倍组合消回，8原返三次旧单位；1∈I+(gamma)付gamma。两次数学调用完整保，不追加运行，不外推仿射n等单位。
