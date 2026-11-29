@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原分母伴随角色、同一CM标记读数与根基常数二（已证明）**：[R1424](results/R1424-original-denominator-adjoint-character-and-CM-marking-readouts.md)由同一模p标记比较模p²，得到导子恰radZ的反圆分p角色；真实Tate惯性和标量邻Frobenius分别读同一物理范数与CM双陪集，主互反给精确AC.6。真六层的小范数全核至9p²/4；原始理想/自适应停止计数将liminf log(radZ)loglogp/log²p下界提高到2，兼提升旧Gaussian最小支撑。p²标量邻位q≥dp⁴/4分支仍待，未给绝对p上界。
+
 - **原纯尖点临界normal的低极消去与下一p层Abel列（已证明）**：[R1423](results/R1423-original-pure-cuspidal-critical-normal-and-next-p-Abel-column.md)以原W[G]Ω格、全部Weil分支的真实系数读取和低PS的三维因子排除β项。实际source作tame平均后保共同CM常数，w*=(1+pa₁)w modp²；临界列在真I/pI准确为−ε_pol ε_∞^−1 3^(n+1)A₁ C_CM((Q−1)𝕋)(1)。两deck、全部原相位和inactive均保，未证明此行非零或原共同根排除；低1…n下一digits继续。
 
 - **原第p分布、横向张量与双F_Q的属二Cartier两行（已证明）**：[R1422](results/R1422-original-pth-distribution-transverse-tensor-and-genus-two-Cartier-rows.md)在同一H中以真实两处Ψ清极，得到[D,A]=2δ及横向响应2KΨ(P−T)的准确秩。双原输入张量的全部极/零和常数给行空间k[b]≤p、rank p+1；一次Cartier的两条真实属二行独立并有同一精确导数高度s=p−1−2q。q=1+3d仍在式中，尚未排d≥2。

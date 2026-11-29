@@ -341,3 +341,12 @@ $R=\exp\{2(\log p)^2/\log\log p\}$ 这一数量级的增长。这里的例子仅
 - [R132：最大同余层支持素数界](R132-maximal-congruence-level-and-split-multiplicative-prime-bound.md)：全部 $q\mid Z$ 的 $q\ge4M-1$，以及分裂素数的更强下界。
 - **[BMOR]** Michael A. Bennett, Greg Martin, Kevin O'Bryant, Andrew Rechnitzer, *Explicit bounds for primes in arithmetic progressions*, Illinois J. Math. **62** (2018), nos.1–4, 427–532, DOI [10.1215/ijm/1552442669](https://doi.org/10.1215/ijm/1552442669)。[作者托管的原刊 PDF](https://personal.math.ubc.ca/~bennett/BeMaObRe-IJM-2018.pdf)，Corollary 1.6，印刷 p.433（PDF 第7页）。只用其 $q=4,a=1$、$Y\ge800$ 的下界 (158.5)；其余推导均在本文展开。
 
+
+
+## R1424 接续：常数二
+
+[R1424 §4](R1424-original-denominator-adjoint-character-and-CM-marking-readouts.md)继续使用本篇同一个 R157 最小 Tate 支撑和全小范数核，将固定长度的互异素数乘积改为按实际乘积停止，并附任意原始小范数尾理想。完整射线碰撞与全局单位归一不变，成品的重复次数至多 \(eT!\)。所得严格加强为
+\[
+ \liminf_{p\to\infty}\frac{\log R\,\log\log p}{(\log p)^2}\ge2.
+\]
+新证明在反证子列上自行支付群阶容量，不向 Gaussian 分支移用四域的高度上界。本篇既有定理与证明仍有效；该加强仍不给主问题所需的上界。

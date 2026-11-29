@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6仍OPEN，未达README标准；继续，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2已读；初始部分clone/pull及全部规程已读，不重算登记结论/窗口。
 
-**公开两README已读提交：9989b30e7cd14048a216921b47055029d0dee06e**（2026-11-29 21:24:07 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。18:31/19:30/20:28小时尝试及20:42/20:59复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：b4ea1b0896ae50716e0dcaae774c9d3187a8901b**（2026-11-29 21:36:28 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。18:31/19:30/20:28/21:28小时尝试及20:42/20:59复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI在serre-live-20261129d，depth1/partial/极小非cone检出。17时盘满后只删自身干净clone，4a0补丁已完整备份并核正文同remote；17:30整课题核同origin。17:42又断连，R1405本地publisher/receipt未知，随后API已发布；恢复保全核该副本，勿盲重跑。root独占main；终端可用必git，不可用按根规8小文本API。非FF立即rebase重推；API拒绝立即核新头重建，绝不force。数学只公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra。
 
@@ -23,6 +23,8 @@ R1411真细模6p连通Y、双CM尖轨≥p/2、原|S|≪p/logp及变化S有效Run
 R1416同B_((p+1)/3)真双CM标记把非标量质量压至O_d(p√logp)，c1本原余质量≫p²保Frob_A=±I、q1modp、splitH和全射线分裂、q≥dp²/4。R1417其CM有理轨≫p/logp（每q两K位各半）；R1400另给线/q≫p/√logp，不假标签独立。
 
 R1418一般原大素r的β=(r−δζ₃)/√−3非零三挠纤维≫r²质量，余q split K/K₀、[r]G=δζ₃G、scalar A[p]且ord G>r^(2−η)；只环类全split，全部一般指标/坏位沿全文。R1420同指标c1改取β=(p+ζ₃)/√−3零纤维，u=(p²−p+1)/3：原始质量φ(u)ĥG+O(τ(u)polylogp)，余≫p²/loglogp保ord G=u、π_M≡1(β)、π_A=±(1+pθ)。同q双范数/六单位迫q≳p³及两射线全split，线/q≫p/(√logp loglogp)；仍无反向界。
+
+R1424同一原i:F[p]→A_d[p]的modp²首差给反圆分χ，导子恰N O_K、N=radZ；p/d处χ全零，每个原分母惯性准确读6v_qZ·物理N_A(v)及Weil单位。真模六给Norm理想<9p²/4全在核。原始理想射线注入+自适应乘积/小尾计数迫liminf logN·loglogp/log²p≥2（也提高旧Gaussian R158常数1至2）。标量邻q上χ(Frob)=−4db/λ·N(k)/(N(h)−N(k))，AC.6将它写成原所有分母的同一局部p次剩余符号和；p²标量例外q≥dp⁴/4仍保。无相反根基/质量界。
 
 ## O1：原两系数
 
@@ -50,4 +52,4 @@ R1423：原full-p拉回的W[G]Ω泛纤纯V_m，模p只含W_hi和det^m。全部We
 
 R1179–1332全mask/原Kummer/五域辛模2pg沿open。h3十六域全8788 run46212590954及[回执](notes/2026-11-29-original-class-three-trace-check.md)已付；h4仅(1012,43)不称存在。R1375全六点迹非挠；R1377有界关系下界不付所有系数。full47八CM、4513 whole盘、41/47窗已成不重跑。O5 R907 artifact404不得据摘要重造。O6仍须导子无关q<p²/4、εq−1且aq非零。K₂/K₈、3511/1093、p1019边界永久保；JKP/Zhang的错误立方CM排支已撤，不恢复。
 
-R1419–1423及两札记已root核推。global续新临界行与原Hecke/period理想及低digits；O1续真全r Cartier指定非零。O2新核原ad⁰→ε_d的modp²变形角色、radZ与邻CM标记轨（未登记），不重发旧Gaussian R157/158。主目标全部OPEN。
+R1419–1424及两札记已root核推。global续新临界行与原Hecke/period理想及低digits；O1续真全r Cartier指定非零。O2续消费R1424原反圆分角色/邻标记及p²标量质量；旧Gaussian R157/158已明确去重。主目标全部OPEN。

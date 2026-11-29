@@ -316,3 +316,12 @@
 - raw Dickson仅modp invariant，故先在原tame quotient作Reynolds；每个CM轨u_src=0给D∈p，reference常数含p³。σ字符及W交锁w*=(1+pa₁)w modp²，只有旧低列受首p线性重标；临界积分常数及真I/pI限制全文核，低1…n及共同根仍待。
 - H/open完整前态另存，旧两札记只追加后继接口。R1422已推7b09e07ae5ab17d8719c5df37cb85bfe77f5a98d。20:59真实CLI仍无环境；数学全文纸证，无本地/V8数学程序，无旧窗口重跑。
 - 本push规则：2026-11-29 21:24:07 UTC读取main 9989b30e7cd14048a216921b47055029d0dee06e；首次ref返回UNKNOWN，立即核新头前进11提交/25文件，均非本课题及两README，重新基于当前树接入。20:59真实CLI仍无环境，最后真实pull17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，继续重试至成功；主目标OPEN。
+
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1424 原分母反圆分角色与邻标记
+
+- root 全文独核64e1d8b539f66098d86aea7da828c6a0317302b0及补段7593bd195e10ccceb30224f04de5328cb69145da，亲读R1336§2真Tate指数6p v_qZ、R1411§3原p位/高度、R157/158全文与R1417原轨；Gaussian旧首差不重记，新四域/同标签与常数二范围明确。
+- 外部原文亲读Volkov§2.2.1/Prop2.7、Berger导言D₂,₀/indω₂及BMOR Th1.3。局部p整格对齐同i、d处Euler/对偶、全导子及惯性Weil尺度独核；模六迹升级9p²/4，2/3只用旧p-Hasse，全部坏位排除保真。
+- 原始理想碰撞以N O_K的非零最小复长排除；反证子列容量、固定域PNT的δ区间、有限停止概率和每条小尾误差均核，成品至多eT!不漏重因子。AC.1真常数二仍是下界，无程序。
+- AC.5按T⁻¹πT重算线性/反线性迹，AC.6用算术互反核正号；原ζ整体换根及同位几何延拓的范数/离散指数相消。p²标量余支不删。R1423已推1acdbb2a60a746dd69150b53255a1f5c6ad06bf0，21:28小时CLI仍无环境。
+- 本push规则：2026-11-29 21:36:28 UTC预写再读main b4ea1b0896ae50716e0dcaae774c9d3187a8901b，此前27提交/38文件及本次11提交/30文件均非本课题及两README；21:28小时CLI无环境，最后真实pull17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝即核新头重建；主目标OPEN。
