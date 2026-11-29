@@ -94,3 +94,79 @@ $$
 所有乘子均为 p 单位，故原 s_{p+1} 的单位性等价于指定 $\overline{U_p}(A)\ne0$。这是 **已除 p** 的读数。R303(28)–(29)给 J′_p(0)/p≡α_{p+1}/(34pc) modp、s_{p+1} 单位直接保证 usual full Sha(E₁₇/Q)[p∞] 有限。R295§40 (I14) 后的原手证给 p=23 时 s₂₄≡14 mod23，校准它没有因 rank2 自动消失。原 (p+1)!s_{p+1} 的首 p 因子则确实自动。这里未证明 (5) 在指定点对无穷多 p 非零；真实 J′ 的有理非零亦可发生于非单位层。式 (6) 允许在同一原来源上继续这两个不同精度的问题。
 
 已用原来源：R301(1)–(2)，R303(28)–(29)，R295 §§39–41。本稿一维 Poisson、heat 与 CM 导数明确按物理尺度重推。可比较 F. Rodriguez Villegas, On the Taylor coefficients of theta functions of CM elliptic curves（1993-11-24 作者稿），§§2.2–2.3，https://frvillegas.github.io/pdf/frv-cm-theta.pdf 。该文的五条 Gross 曲线乘积公式及 ordinary 插补不用于这里的 E₁₇ 惰性非消失。
+
+### 59.59. 固定半权读数的原物理 Picard–Fuchs 局参及 Hasse 全进位
+
+**已证明。**
+
+### 59.1. 同一个原 CM 矩阵的代数尺度
+
+承 R295 的固定半权热变换，f 权 k=1/2，T 是原物理热变量，D=34，u=2πDT/(Im(τ)Ω²)。在原标号三次CM点选定固定有限扩域，以等边纤维的六次代数变标将族写成
+$$
+ {\cal E}_t:\quad y^2=P=4x^3-3tx-1,\qquad e=dx/y .
+$$
+固定 tame 标记、半权根及原初等同构后，f 在 e 的平方根框下是固定代数函数 germ f₀(t)（在这固定族的有限 tame 覆盖上）。排除固定有限素后，其 t 展开的所有系数在当地整：在 t=0 的固定整点 tame 标记为有限étale、归一化的Hodge平方基可逆，整局部环在 t 的完备化为 O[[t]]。原 f 有三次精确零，t 是真正的一阶参数。
+
+族的周期满足 $(1-t^3)Y''-3t^2Y'-7tY/16=0$。一个在特征零可直接求导核对的 de Rham 凭据为
+$$
+ 16\big((1-t^3)\partial_t^2-3t^2\partial_t-7t/16\big)\frac{dx}{y}
+ = d_x\left(\frac{56t x^4-30t^2 x^2-20t x-6}{y^3}\right).
+$$
+令
+$$
+ A={}_2F_1(1/12,7/12;2/3;t^3),\quad
+ B=tV,\quad V={}_2F_1(5/12,11/12;4/3;t^3).
+$$
+代入微分方程或其递推即见它们为 (1,0)、(0,1) 两组起始条件的解。其 Wronskian $W=AB'-BA'=1/(1-t^3)$。
+
+令 $\omega_1,\omega_2$ 为在固定标记下 e 的两周期，$\omega_2(0)=\tau\omega_1(0)$。原格 $ \Omega(\mathbf Z+\tau\mathbf Z)$ 与本族只差固定代数微分尺度。族同构 $t\mapsto\zeta_3t,(x,y)\mapsto(\zeta_3^{-1}x,y)$ 诱导原标记的 CM 矩阵。它在周期双向量的两条复特征协向量为 $(-\tau,1)$、$(-\bar\tau,1)$，因为第一条杀原特征周期列，第二条为其共轭。故 $L_-=\omega_2-\tau\omega_1,\ L_+=\omega_2-\bar\tau\omega_1$ 各自是 $t\mapsto\zeta_3t$ 特征解。$L_+$ 有非零常数，因而 $L_+=L_+(0)A$；$L_-(0)=0$，且两个周期线性独立（等价于 t 在 0 一阶非平凡、原族 j 有确切三次零及标记局参），所以 $L_-=\ell B,\ell\ne0$。令 $v=B/A$，则热公式中的实际盘参数 $u=L_-/L_+=\kappa v$，并且
+$$
+ (1-u)^{-1}=\frac{A(t)\omega_1(0)}{\omega_1(t)} .
+$$
+乘 $f(\omega_2/\omega_1)=(\omega_1(t)/(2\pi i))^k f_0(t)$ 取消整个移动周期。因而存在固定非零常数 K 和 $\beta=\kappa\,\operatorname{Im}(\tau)\Omega^2/(2\pi D)$，使对每个 j 有
+$$
+ \frac{(2j)!}{j!}s_{2j}=K\beta^{-j}C_j,\qquad
+ C_j=[v^j]\,A(t(v))^{1/2} f_0(t(v)).
+ \tag{1}
+$$
+$\kappa$ 未称为代数。$A,B$ 有理、$v=t+\cdots$，故所有 $C_j$ 落在同一固定数域。原 $s_6=1$ 且 $s_{12}=-988\cdot17/105\ne0$（R303）。取 (1) 的 j=6 与 3 的比，证明 $\beta^3\in\overline{\mathbf Q}^{\times}$，故 $\beta,K$ 均为固定非零代数数；扩一次数域、排固定有限素即可使二者在所有相关有限位均为单位。没有按 p 或 j 改标度。
+
+### 59.2. 原惰性首窗与实际 Hasse lift
+
+对 $p\equiv11\bmod12$，$d=p+1,n=d/2$。换局参于 Cauchy 余式给任意 $j\ge0$
+$$
+ C_j=[t^j] f_0(t)W(t) A(t)^{k+j-1} V(t)^{-j-1}.
+$$
+取 $j=n$，$k+n-1=p/2$，故
+$$
+ C_n=[t^n]\ G(t)\big(A(t)/V(t)\big)^{p/2},
+ \qquad G=f_0 W V^{-3/2}.
+ \tag{2}
+$$
+在 $0\le3i\le n$ 的窗中，两超几何展开的 $(2/3)_i,(4/3)_i,i!$ 分母均为 p 单位；两解首系数1。所有使用的对数次数小于 p，半次幂以1为首项。于是
+$$
+ C_n\equiv [t^n]G+\tfrac p2[t^n]G\log(A/V)\pmod{p^2}.
+ \tag{3}
+$$
+(1) 及固定半权稿证明 $v(C_n)\ge1$，除 p 后才与 $s_{p+1}$ 相差单位。此处保留两个固定级数的共同相消。
+
+令 $m=(p-11)/12$，在特征零取真的 Hasse 多项式代表 $[x^{p-1}]P^{(p-1)/2}$。令其线性 t 项为 $h_1t$，直接多项式展开中 $h_1$ 为 p 单位。除 $h_1t$ 后所得 $V_H$ 等于
+$$
+ {\cal V}(p,t),\qquad
+ {\cal V}(w,t)={}_3F_2(2/3-w/3,\,5/12-w/12,\,11/12-w/12;\ 
+                         2/3,\,4/3;\ t^3).
+$$
+确实若选择 $4x^3,-3tx,-1$ 的次数为 $a,b,c$，则
+$b=1+3i,\ a=4m+3-i,\ c=2m+1-2i$。相邻系数比为
+$$
+ \frac{(i-4m-3)(i-m-1/2)(i-m)}
+ {(i+2/3)(i+1)(i+4/3)}.
+$$
+故 $V_H$ 精确次数 $3m=(p-11)/4$；${\cal V}(0,t)=V(t)$。各项关于 w 是有理多项式，低窗的分母 p 可逆。令固定 $L(t)=\partial_w{\cal V}(0,t)$，则 $V_H=V+pL\bmod (p^2,t^{n+1})$。代入 (2) 给
+$$
+ C_n\equiv[t^n]\frac{f_0 W}{V_H^{3/2}}
+ \left(1+p\left(\frac{3L}{2V_H}+\frac12\log(A/V_H)\right)\right)
+ \pmod{p^2}.
+ \tag{4}
+$$
+$V_H\bmod p=V\bmod(p,t^{n+1})$ 是原真实 Weierstrass 族归一化的 Hasse，不是任意模拟多项式。V 的高尾从 $3(m+1)=(p+1)/4=n/2$ 起即可能贡献除 p 后的量，(4) 保留了它。固定 $G$ 中仍有非代数的逆半次周期，不能仅由 (2) 或 (4) 称 (3) 为某固定 proper 曲线的 Hasse–Witt 项。

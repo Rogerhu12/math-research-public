@@ -161,3 +161,7 @@
 ### R295 §58：原固定半权 theta 与已除 p 的惰性读数
 
 **已证明。** 原S的代数Heisenberg框给一个固定半权unary theta；真实热变换保全部阶乘与唯一公共代数周期。真全纯F_n与整除p算子U_p精确读取s_(p+1)，其指定CM值非零仍须独立证明。 [同编号全文](../results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
+
+### R295 §59：原物理 Picard–Fuchs 局参与 Hasse 全进位
+
+**已证明。** 固定代数族的完整de Rham凭据给真PF解A,B和原物理局参；两个已知低权系数证明尺度固定代数。实际Hasse三项超几何代表保留全部除p后的高尾与对数修正，未将逆半次周期误认作固定曲线Hasse–Witt项。 [同编号全文](../results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
