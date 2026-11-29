@@ -9,14 +9,14 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-double-cm-and-finite-coleman.md)保至R295§47/R1077§33/R1078§26及全部归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)。
 
-- 最新实际pull --rebase：公开08:57:40 UTC/main d5e3ba4beba713426380180411780468bde5b84e（2026-11-29），私库08:57:51 UTC/main 91efb051b2598ea2ca2691ee3a81f7480508c84f（2026-11-29）。
+- 最新实际pull --rebase：公开08:59:14 UTC/main 5cb43bba4b0c945972374d5541591cc98c5466d0（2026-11-29），私库08:59:18 UTC/main e90fefa461d73ed70fb2e96cda53011ed01e37e5（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse-index，后续pull不加depth1。原路径链接scratch/rank2-git-persistent-20261129-0827的public/private，工作树及refs持久；共享磁盘满使两objects整目录暂移/dev/shm/rank2-private-objects-20261129-0843及rank2-public-objects-20261129-0853。shm重置须补对象/部分重克隆，未手删pack。[环境旧记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 06:56–07:52曾因executor不可用错过07:48/07:49小时pull；已诚实记入上述完整H及log，恢复后继续实际两库pull。
-已推R295至§47、R1077至§34、R1078至§27。
+已推R295至§47、R1077至§34、R1078至§28。
 现继续双源真野Miller与新辅助射线；原q-log指定极及真实同源归一；七线同处配对与圆分导数。均未冒作完成。
 
-已根审待发布：checkpoints/root-reviewed-20261129-0853中的R1077§35/36、R1078§28、R295§48。R295负一特化及新反圆BF在各代理原独立稿，须逐式根审。
+已根审待发布：checkpoints/root-reviewed-20261129-0853中的R1077§35/36、R295§48。R295负一特化及新反圆BF在各代理原独立稿，须逐式根审。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -41,8 +41,8 @@ R295续登记至§47。§§41–42把原F_p最大极经Cartier²压成固定空�
 
 ## 固定 E±89 的两条真实源
 
-R1078已登记至§27，见 [两符号原源](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)及 [全本原与全域Frob续卷](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。各两点手证rank≥2，§26以GPZ无条件下降补齐rank=2；h=89δ、f+=2h、f−=4h，原N3=Cauchy≠0、N5同一∞量。两条原usual全Selmer与1069平滑、两位I^s、N4逐12盘原角均付；raw负支的负号、2⁻¹[g₂]⁻¹及θ−=iθ+不得省。
-§§20–23全域T³、两相反Tate槽及全β逆权已付；同一惰性辅助位的单野Miller是本原Weil值的唯一平方根，但两坏Robert行至该单值的低阶提取仍缺。§§24–26用真实有限射线整行列式与Smith成本，最少水平素数恰n=s_E−1；原顶系数为p^c单位乘固定Mordell类。单素/至多二素非零等价通常全Sha[p∞]有限。§27在s=2下补偿严格对偶类并选第二真素，以全互反将原顶系数送到单个普通位，杯阶≥p^(b−L−2c)；独立无穷p非零仍缺。
+R1078已登记至§28，见 [两符号原源](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)及 [全本原与全域Frob续卷](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。各两点手证rank≥2，§26以GPZ无条件下降补齐rank=2；h=89δ、f+=2h、f−=4h，原N3=Cauchy≠0、N5同一∞量。两条原usual全Selmer与1069平滑、两位I^s、N4逐12盘原角均付；raw负支的负号、2⁻¹[g₂]⁻¹及θ−=iθ+不得省。
+§§20–23全域T³、两相反Tate槽及全β逆权已付；同一惰性辅助位的单野Miller是本原Weil值的唯一平方根，但两坏Robert行至该单值的低阶提取仍缺。§§24–26用真实有限射线整行列式与Smith成本，最少水平素数恰n=s_E−1；原顶系数为p^c单位乘固定Mordell类。单素/至多二素非零等价通常全Sha[p∞]有限。§27在s=2下补偿严格对偶类并选第二真素，以全互反将原顶系数送到单个普通位，杯阶≥p^(b−L−2c)；§28先整降全部p′标至纯p射线域，再用整CW₁给固定G的双离散log有限和；所有CRT/平滑/β全Euler保留。该和独立无穷p非零仍缺。
 
 ## 其他未闭原路线和禁重开边界
 

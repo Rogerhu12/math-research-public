@@ -523,3 +523,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R1078§27：两个真实水平素数在同一普通位的有限杯证书
 
 在s=2前提下先补偿严格对偶类、再选第二个真射线素，完整Smith成本与全域互反把原双水平顶系数读到一个普通位，杯值阶至少p^(b−L−2c)。反向坏Sha迫双素源零；未以该构造预设无穷p的s=2。 [同编号全文](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。
+
+### R1078§28：全标签下降后的整Coleman读数与双离散对数有限和
+
+先把全部p′标签整降至真实p射线半局部域，才用CW₁整同构；非分歧度不作p除法，异常大分点域不充自由模。CRT、1069平滑、β全Euler和两个逆标签给固定有理G的完整双离散log有限和；无穷p独立非零仍缺。 [同编号全文](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。

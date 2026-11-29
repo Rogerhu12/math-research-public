@@ -685,3 +685,54 @@ $$
  \ne0.
 $$
 $Q'$ 只用作全域证明；左边可一直使用预选的真实同一 $Q_V$。$b$、两个辅助素、水平离散对数及取向构成有限证书。反向若 $s_E\ge4$，§26 的 §26.2 下界使任意两个这样的方幂零方向上完整原类为零；故此读数也为零。原两曲线秩恰二及奇偶性给出：通常 $\Sha(E/\mathbb Q)[p^\infty]$ 有限，等价于某个双水平原源在唯一普通位 $v$ 的上述有限读数非零。对判据中的任意实际二素，要求源落于顶级系数像才取 $Y_b$；本构造已整证该条件。上式是真正的有限系数 cup，不需先把有理 $\exp^*$ 除以 $p$ 或忽略 $Q_V$ 的有限深度。
+
+## 28. 双水平普通读者的整半局部 Coleman 公式与一个有限代数和
+
+承 §27.1–27.3，固定真实原物理曲线、$v=\pi$、$W=T_\pi^{-1}(1)$ 和 $1069$。取 $A=\mathbb Z/p^b$，两个不同好素理想 $\lambda=(l),\mathfrak q=(k)$，均分裂原有限射线及 $E[p^b]$，并避另一素的共轭与原导子。可取本原生成元 $l,k\equiv1\bmod f$，或始终保 $\psi(\lambda),\psi(\mathfrak q)$；这两个真正 Frobenius 在所选嵌入都是 $1\bmod p^b$。以下不要求 $s_E=2$ 来形成或计算有限和。$V_f$ 是 R1078 §2.2 的原 $m^{-1}\sum_t\varepsilon(t)\psi_{T_t,m}$ 乘法张量，$m=1068$，$G=D\log V_f$，$D$ 对实际物理微分。为不反复写相同周期亦可用固定 $\theta$ 把全部对象一起搬至 $E_1$；$\theta$ 与 $D$ 的尺度始终为整单位。$G$ 是一个固定有理函数，极在完整不变的原 $f$ 标，$G(O)=0$ 是原正秩的精确底 CW₁ 消失。
+
+### 28.1. 非分歧辅助射线的整一次读者
+
+令 $H=H_\lambda\times H_{\mathfrak q}$ 为两实射线的 $p$-Sylow；其在 $\pi$ 处不分歧。半局部整数环 $B=\prod_{\mathfrak P|\pi}\mathcal O_{F_{\mathfrak P}}$ 是实际有限 $H$-Galois étale 代数，每个 $F_{\mathfrak P}/\mathbb Q_p$ 非分歧。
+
+具体的下降在使用当地自由性以前进行。在含全部 $f,\lambda,\mathfrak q$ 标记的非分歧分裂域，先对每个 $h\in H$ 形成下节所示张量的整和
+$$
+ U_h(Z)=\sum_{([u],[v'])\mapsto h}
+ V_f\big([u]R_\lambda+[v']R_{\mathfrak q}+[\alpha]Z\big).
+$$
+系数为乘法张量，所写的和是乘法单位群上的加法记号。原 $V_f$ 在物理模型上由实际射线作用 $a/\varepsilon(a)$ 保持其完整除子及 $O$ 规范，故其系数在原基域；在 $E_1$ 帧则用已在 $\Phi=\mathbb Q_p$ 内选定的 $\theta$。固定大 $p$ 外，完整有限标记域至其 $H$ 商的核 $J'$ 阶素于 $p$：类数一、CRT、$\mu_6$、固定 $f$ 因子与可能的六次模型因子都已计入，各辅助残余乘法群的全部 $p$ 部正是 $H_i$。$J'$ 逐个置换上述和内的标记，固定 $V_f$、$\alpha\in\mathbb Z_p^\times$ 与 $h$。所以这些整单位张量先下降到 $B$；用张量不变量描述时只有 $|J'|$ 的素于 $p$ 除法，实际源的标签和仍全取，未按轨平均。原 $\beta$ 未分歧塔若有 $p$ 次数，另在原全本原范数中处理，不列入 $J'$。在已经下降的 $F_{\mathfrak P}$ 内其剩余度只有 $p^a$，因此普通未分歧字符的剩余 Frobenius 是 $\bar\beta^{p^a}=\bar\beta\ne1$，$V$ 的对偶形式惯性不因非分歧基变换而变。原 CB18 的未分歧 $H^1$ 消失同样用 $\bar\beta^{p^a}-1$ 为单位，不除 $\beta$ 塔的次数。有限 $p'$ 层如有 $\bar\beta^{[F':\Phi]}=1$，只在其中枚举、相加单个坐标；以下自由模、无 $p$ 挠、整同构均不在该完整标记域断言。
+
+记 $\sigma$ 为每分量上的算术 Frobenius。在真实 $\pi$-LT 范数单位上，正确的方程与各层点评为
+$$
+  \mathcal N F=\sigma F,\qquad u_j=(\sigma^{-j}F)(P_j),\qquad [\pi]P_{j+1}=P_j.
+$$
+这里 $\phi(x)=[\pi]x$，$\phi(\mathcal N F)=\mathrm{Norm}_{B[[x]]/\phi B[[x]]}F$；必要时投实际 $e_\tau$，不把 $F_{\mathfrak P}$ 当一个具有新剩余基数的 LT 基域。上述积分 Coleman 比较可直接由有限自由范数证：对兼容单位 $u_j$，先在相应 $\pi^j$ 分多项式上提升 $\sigma^j u_j$ 至系数为 $\mathcal O_{F_{\mathfrak P}}$ 的整单位幂级数。从第 $j$ 层沿 $\sigma^{-1}\mathcal N$ 反推各低层，恢复这些层的规定值。单位幂级数在逐系数 $\mathfrak m$-进拓扑紧，取逐层子列逆极限得到同一个插值；两个插值之比减一若非零，按 Weierstrass 准备在开单位盘中仅有有限个零，故唯一，继而范数方程也由插值唯一性成立。具体可等价先对每个 $n$ 造同时插 $1,\ldots,n$ 层的单位：从任意第 $m\gg n$ 层提升 $F_m$，取 $(\sigma^{-1}\mathcal N)^{m-n}F_m$。它在第 $n$ 层准确；与其相邻的范数迭代之比属于 $1+p^{m-n}B[[x]]$，因模 $p$ 时 $\mathcal N F\equiv\sigma F$，且 $\mathcal N(1+p^r h)\in1+p^{r+1}B[[x]]$ 对 $r\ge1$。后式由相对乘法迹模 $p$ 为零及行列式展开。令 $m\to\infty$ 并用范数连续性即可同时得全部低层，无需不同分多项式互素。
+
+沿 R1078 §2.1 与 T14，中心剩余 $H^0,H^2$ 均零，故真实局部模在 $\mathbb Z_p[H][[T_\pi]]$ 自由秩一并精确基变换。亦可先在剩余闭点用同一二项完美复形，消单位微分后只剩一次的一自由项。$\mathrm{CW}_1(F)=(D\log F)(O)$ 对实际逆 Tate 扭的 $\Gamma_\pi$ 平凡；$H$ 则置换 $B$ 的分量并作用于其整数。在 $T_\pi=0$，该映射是整的 $H$-模同构到 $B$。其满性可直接核：在一个非分歧分量取剩余正规基生成元 $d$ 提升至整数环，对种子 $1+dx$ 迭代 $\sigma^{-1}\mathcal N$，其收敛极限满足范数方程，$\mathrm{CW}_1\equiv d\bmod p$，其余分量取 $1$。真实 $e_\tau$ 保一次导，逆 Tate 扭和真实物理参数只作单位尺度。$\operatorname{Tr}(d)\not\equiv0$，因为正规基的和非零；各 $H$ 共轭在 $B/p$ 张满。故两侧原秩一自由 $\mathbb Z_p[H]$ 模由 Nakayama 同构。特别没有除可能为 $p$ 的未分歧度数。把 $B$ 忠实平坦扩至一个足以分裂 $B$ 的非分歧整数环，固定一个几何嵌入 $\iota$ 并按所有嵌入排列为完全正则 $H$ 标列；$b\mapsto\sum_{h\in H}\iota(h(b))[h]^{-1}$ 是这个排列。选择相反的全体标签会同时倒转两个离散对数。
+
+### 28.2. 原两素数的素类标签及所有单位
+
+写 $R_\lambda,R_{\mathfrak q}$ 为 CRT 在 $1/(flk)$ 中给出的实际两本原点，于同一周期 $\Pi$ 的 $E_1$ 帧分别可取 $[(fk)^{-1}]\Pi/l$ 与 $[(fl)^{-1}]\Pi/k$。分点上的逆元在相应有限剩余环中取。原 $f$ 标的 $lk$ 因子以 $t\mapsto lk t$ 重标回 $V_f$，给 $\varepsilon(lk)$；按本节取法它为一。在真 $\pi$ 塔，野坐标还乘 $\alpha=(flk)^{-1}\in\mathbb Z_p^\times$。固定 $u\in(\mathcal O/\lambda)^\times,v'\in(\mathcal O/\mathfrak q)^\times$ 后，未平滑局部函数是
+$$
+  V_f\big([u]R_\lambda+[v']R_{\mathfrak q}+[\alpha]Z\big).
+$$
+所有标记素于 $p$，互素的非零辅助分量使 $Z=O$ 不撞原 $f$ 零极。因此在该点的形式开盘上得到整单位的幂级数张量；取 $e_\tau$ 后乘性常数无贡献。$\pi^{-j}$ 在两辅助分点上的移动恰为 $\sigma^{-j}$，对于 $V_f$ 中原 $f$ 的移动以其真实 $\varepsilon(\pi)=1$ 重标；这是 §28.1 的 Frobenius 修正。由 $[\pi]_*V_f=V_f$，范数方程在正规化常数或 $e_\tau$ 后成立。平滑的 $c=1069$ 在两辅助分量上也同时乘 $c$；它们未必满足 $c\equiv1\bmod\lambda\mathfrak q$。按 §2.2 的原 Miller 等式，对两个辅助标签同步重标，平滑成为 $c^2-c[g_c]$ 连同辅助 $[c]$ 的真实置换，增广 $c^2-c$ 为单位；不能逐标把未置换的 $c$ 项提走。$\beta$ 的全本原范数用 $[\beta]_*V_f=V_f$ 同样同步移动两标签，在原群环给全 Euler，其增广 $1-\beta^{-1}$ 为单位。原 $1/6$、$\varepsilon(p)^j$、实际 $\theta$ 与 $\alpha$ 的单位尺度依 §2.2。正负原导子各自取 $f$；若跨支比较再保该节 $2^{-1}[g_2]^{-1}$ 与共同父标的原负号。上述各置换在 $H$ 上是单位群元素；未进入 $H$ 的全部 $p'$ 标签在每一个对应纤维实际加总。
+
+去掉这些已明的可逆群环**整体**后，§28.1 的读者就是在完整标签上放
+$$
+ \sum_{u,v'}G([u]R_\lambda+[v']R_{\mathfrak q})\,
+              [u]_{H_\lambda}^{-1}[v']_{H_{\mathfrak q}}^{-1}.
+$$
+这是真正 $B$ 的全嵌入读数，在固定非分歧分裂环里可直接求和。$\ell_\lambda(u),\ell_{\mathfrak q}(v')\in A$ 表相对所选真实循环生成元的离散对数；因 $p^b\mid |H_i|$，在 $X^2=Y^2=0$ 时逆标签准确为 $1-\ell_\lambda(u)X$ 与 $1-\ell_{\mathfrak q}(v')Y$。单位从整个环转为其增广之前，有如下原恒等：
+$$
+ \sum_{v'\ne0}G(P+[v']R_{\mathfrak q})
+       = k\, G([k]P)-G(P).
+$$
+这是全 $[k]$ 范数的微分再减零分支；若采用其它生成元须在前项乘 $\varepsilon(k)^{-1}$。在 $P=O$，此值为零；另一素同理。分别在 $P=[u]R_\lambda$ 求总和及其 $\ell_\lambda$ 加权和时，按 $u\mapsto ku$ 换标，附出的常数 $\ell_\lambda(k)$ 乘 $\sum_{u\ne0}G([u]R_\lambda)=0$，余项乘 $k-1\equiv0\bmod p^b$。交换两素得另一条纯一次和也为零。于是原半局部读者在整 $S$ 中确只剩 $XY$ 项，且整个平滑/Euler/CRT 单位只乘其增广。设
+$$
+ \mathcal K_{\lambda,\mathfrak q,b}=
+  \sum_{u,v'\ne0}\ell_\lambda(u)\ell_{\mathfrak q}(v')\,
+                   G([u]R_\lambda+[v']R_{\mathfrak q})\pmod {p^b}.
+$$
+该式无遗漏的有限 $p'$ 轨、除子或第二个 Tate 因子。由于 $XY$ 为终级、$H$ 在其上作用平凡，Frobenius 置换如实给 $\sigma\mathcal K=\mathcal K$，故结果落 $A$；不要求个别标记为 $\mathbb F_p$ 有理。两普通嵌入若交换，一律共轭全部输入。
+
+当 $s_E=2$，选 §27.1–27.3 的 $(b,\lambda,\mathfrak q)$，真正有限 cup 非零使 $\mathrm{loc}_\pi Y_b\ne0$，§28.1 的整同构迫 $\mathcal K_{\lambda,\mathfrak q,b}\ne0$。反之若此有限代数和非零，实际完整源非零，而 $s_E\ge4$ 时两素方幂零群环由 §26.2 整为零。故通常全 $\Sha[p^\infty]$ 有限等价于至少一组这样的 $\mathcal K$ 非零；证明一个具体非零值本身，无需以 Selmer 维数为输入。当前仍欠无穷研究素数的非零证明。
