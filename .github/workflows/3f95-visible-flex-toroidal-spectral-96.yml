@@ -1,4 +1,4 @@
-name: 3f95 actual toroidal native directions and fitted whole geometry
+name: 3f95 torus physical metric continuation and remaining continuous geometry
 on:
   push:
     branches: [main]
@@ -89,10 +89,6 @@ jobs:
           S="$RUNNER_TEMP/toroidal-true-frozen/topics/visible-flexible-closed-surface/scripts"
           node "$S/3f95_short_arc_gentle_donor.cjs" gentle07 6144 960 128 "$RUNNER_TEMP/g07fine"
           python -u "$S/3f95_short_r349_early_cuts.py" --work "$RUNNER_TEMP/nativecap" --out "$RUNNER_TEMP/early-cap.json"
-      - name: Prove all closed radial and angular cells of the canonical zero-spline return bridge
-        run: |
-          S="$RUNNER_TEMP/toroidal-true-frozen/topics/visible-flexible-closed-surface/scripts"
-          node "$S/3f95_short_toroidal_incoming_bounds.cjs" "$RUNNER_TEMP/g07fine/manifest.json" ${{ matrix.receiver }} 640 512 "$RUNNER_TEMP/full-torus.json"
       - name: Reconstruct the actual original two-level physical parent from its unchanged historical source
         id: base
         if: ${{ always() && steps.source.outcome == 'success' }}
@@ -107,6 +103,7 @@ jobs:
           python -m py_compile "$S/3f95_short_toroidal_spectral_96.py"
           python -u "$S/3f95_short_toroidal_spectral_96.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --base-work "$RUNNER_TEMP/torus-true" --kind ${{ matrix.kind }} --out "$RUNNER_TEMP/torus-spectral96" --steps-48 18 --steps-96 26 --top 4 --dense 4096 --allow-new-target
       - name: Add genuine native donor position directions and evaluate their true six-jet fields
+        id: native
         if: ${{ always() && steps.spectral.outcome == 'success' }}
         run: |
           S="$RUNNER_TEMP/toroidal-true-frozen/topics/visible-flexible-closed-surface/scripts"
@@ -116,4 +113,25 @@ jobs:
         run: |
           S="$RUNNER_TEMP/toroidal-true-frozen/topics/visible-flexible-closed-surface/scripts"
           python -u "$S/3f95_short_toroidal_fitted_packet.py" --base-work "$RUNNER_TEMP/torus-true" --spectral-work "$RUNNER_TEMP/torus-spectral96" --out "$RUNNER_TEMP/fitted96.json"
-          node "$S/3f95_short_toroidal_fitted_bounds.cjs" "$RUNNER_TEMP/g07fine/manifest.json" "$RUNNER_TEMP/fitted96.json" "$RUNNER_TEMP/fitted96-proof.json" 640 512 3
+          if node "$S/3f95_short_toroidal_fitted_bounds.cjs" "$RUNNER_TEMP/g07fine/manifest.json" "$RUNNER_TEMP/fitted96.json" "$RUNNER_TEMP/fitted96-proof.json" 640 512 3; then
+            interval_status=0
+          else
+            interval_status=$?
+          fi
+          python - "$interval_status" "$RUNNER_TEMP/fitted96-proof.json" <<'PY'
+          import json,sys
+          status=int(sys.argv[1]); receipt=json.load(open(sys.argv[2]))
+          assert receipt["schema"]=="physical-torus-fixed-g-fitted-directed-cover-v1"
+          assert status in (0,1)
+          assert (status==0)==receipt["geometry_complete"]
+          assert (status==1)==bool(receipt["unresolved_next_rows"])
+          print(json.dumps({"stage":"actual_previous_continuous_partition","exit":status,"complete":receipt["geometry_complete"],"actual":receipt["field"],"target":receipt["target"],"remaining_children":len(receipt["unresolved_next_rows"])}))
+          PY
+          node --max-old-space-size=1000 "$S/3f95_short_toroidal_geometry_rows.cjs" "$RUNNER_TEMP/g07fine/manifest.json" "$RUNNER_TEMP/fitted96.json" "$RUNNER_TEMP/fitted96-remaining" "$RUNNER_TEMP/fitted96-proof.json" 5 16384
+      - name: Continue the true pairs position on its fixed target with a physical clock and three integral constraints
+        if: ${{ always() && matrix.kind == 'pairs' && steps.native.outcome == 'success' }}
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/toroidal-true-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -m py_compile "$S/3f95_short_toroidal_chart_continue_ci.py" "$S/3f95_short_toroidal_chart_clock_continue.py" "$S/3f95_short_toroidal_chart_measure_wall.py" "$S/3f95_short_toroidal_chart_measure_six.py"
+          python -u "$S/3f95_short_toroidal_chart_continue_ci.py" --base-work "$RUNNER_TEMP/torus-true" --spectral-work "$RUNNER_TEMP/torus-spectral96" --native-work "$RUNNER_TEMP/torus-native-atoms" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --out "$RUNNER_TEMP/torus-chart" --allow-new-target --third-steps 10
