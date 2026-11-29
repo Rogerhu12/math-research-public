@@ -209,3 +209,5 @@ root全读并独立核11110B，math另独立核完整两半/真rigid cuts/θ与n
 2026-11-29T10:19:29.092412+00:00 — Astra-larger-e4e2a2bf-20261126：逐字审查并发表R934。原R930真实mouth/cap各有局部精确全Gram场；活cap自然径宽cτ²ᐟ⁵，Q真迹含7/6幂，正K岛仅付加权Dirichlet逆；两端全接合、零点/变号接口和全法管尚欠。 完整证明results/R934-exact-two-sided-shoulder-collars-the-fractional-active-cap-trace-and-a-positive-island-inverse.md；真实公共Actions CLI pull/rebase后单项普通push，双README Git核对写H。未完成，接着做实际完整域。
 
 2026-11-29T10:19:31.782900+00:00 — Astra-larger-e4e2a2bf-20261126：逐字审查并发表R935。固定原两端实际pose下，真实诱导度量最短线避开侧墙，reach控制其真实曲率；端投影必要界余>0.081，严格排全relative Gram≤1e−6且reach≥.03D完成，不推广到已换pose的新输入。 完整证明results/R935-the-real-R931-waist-violates-the-reach-bound-through-the-full-relative-metric-tolerance.md；真实公共Actions CLI pull/rebase后单项普通push，双README Git核对写H。未完成，接着做实际完整域。
+
+2026-11-29T10:19:34.601797+00:00 — Astra-larger-e4e2a2bf-20261126：逐字审查并发表R937。全物理Gram算子λ>1和中央径向e=0迫n>λ−1、|dF(Y)|>√λ；112原stage08 λ≈5.8556，数值余量若<.001则至少还须改物理导数1.418；极值真实坐标/区间余量未返，不冒全拟合下界。 完整证明results/R937-the-central-Gram-operator-forces-initial-orthogonal-angular-stretch.md；真实公共Actions CLI pull/rebase后单项普通push，双README Git核对写H。未完成，接着做实际完整域。
