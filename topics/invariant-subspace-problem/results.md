@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜unit1⁴整平移奇异图的原谱及全部基点投影。** [完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-translation-singular-spectrum-and-quadric-projection.md)：三原trace给χD0=t³+2Ft²+8m³/3，迫F,m≠0、G可逆和原N秩四，重根不删。投影到原光滑quadric保全部基除子b=0,1,2；真实像的bidegree与原(3,3)残余分量完整分类，未假无基点、曲线光滑或余分量约化。
+
 - **2026-11-29｜unit1⁴的整原HKy=0子支排除。** [完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-original-HKy-zero-exclusion.md)：四原mean与带权Gram匹配迫所有活跃权为¼；最高条件给四相同非零三次值，零点mean/最高条件迫不可能的四三次根和。零边、half、∞皆保；平移奇异的原二次式L=0因此必须F≠0、HKy=Fy/2。余支继续。
 
 - **2026-11-29｜unit1⁴的原非零二次式、不可约三次式与有理五次曲线。** [完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-original-quadric-and-rational-quintic.md)：非退化原K与四活跃点独立性迫N_B≠0；五物理极式无基点并归一化一条非退化有理五次曲线。完整原H/highest条件迫rankN≥3和不可约T3，两式定义degree6的(2,3)完整交集。保所有零参数/∞/Gram秩4；整个分支仍开。

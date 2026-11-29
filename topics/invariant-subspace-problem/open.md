@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-W-full20-first-3185-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-unit1111-L0-spectrum-3190-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4孤立零单点单位余211/1⁴。unit211零/相等相反/P0零/零mean已闭，现p1、q≠0,±1、u≠0,1、P0≠0。unit1⁴十原三角开图、非零rank≥3原N/不可约T3的(2,3)完整交集及有理五次像均保。新[整原HKy0已排](results/R150-appendix-essential-four-unit-four-reduced-points-original-HKy-zero-exclusion.md)：d0迫四mean零，带权Gram匹配x+y+z0；零边迫Σa0，非零边迫四a¼。五原最高值给Ui³=c≠0，零点mean/P(U)给(Σζi)³=16，全部cube-root计数无解。原平移项L0⇔d=2F1，故L0剩F≠0、HKy=Fy/2；其余L≠0与全部原H/highest仍须处理，未排整个1⁴。
+1. rankH4孤立零单点单位余211/1⁴。unit211零/相等相反/P0零/零mean已闭，现p1、q≠0,±1、u≠0,1、P0≠0。unit1⁴十原三角、原(2,3)交集/有理五次与整HKy0排除保；新[完整平移奇异L0谱/投影](results/R150-appendix-essential-four-unit-four-reduced-points-translation-singular-spectrum-and-quadric-projection.md)：d=2F1，原mean/N给χD0=t³+2Ft²+8m³/3，F,m≠0、detG=−16Fm³/(3∏ai)、rankN4及显式两逆，保discriminant0。共同顶点投影基除子b≤2全部保，像双有理degree5−b；光滑Q上b0为(2,3)余line，b1为(1,3)/(2,2)余(2,0)/(1,1)，b2为(1,2)余(2,1)，保残余非约化。全部L0情形与L≠0仍须原H/highest同时排除。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/≤616824、b0≤23088、两NV头/µ0/hatBN单位保；e207撤，JN C29/≤174及edaf/fea786整尾冻。HN0真4/44/固定核心≤2保。新[全12原20列唯一首次源](notes/2026-11-29-unit211-W-b0-f-zero-complete-twelve-original-twenty-column-direct-module-8542-input.md)38abb4：先在Fp[e,k]完整定义十值、全部20列/12普通标签、QD/DQLAB/D0/X和字面W=S_old·QD³·dD·λD；后Fp(e)[k]直接两行模，固定e0及rank2时T^(deg g+deg h)e0。须完整DQLAB·W^n普通12返回后才从实际乘子造e覆盖；全φ域由全局对象特化，降阶/主分量/厚度保。120s/1GiB/外135，数学0次，根即唯一执行；任一未返整个尾冻结，不续旧标量门。完整f0/W/ISP仍开。
+W旧闭支/≤616824、b0≤23088、两NV头/µ0/hatBN单位保；e207撤，JN C29/≤174及edaf/fea786整尾冻。HN0真4/44/固定核心≤2保。新[全12原20列唯一首次源](notes/2026-11-29-unit211-W-b0-f-zero-complete-twelve-original-twenty-column-direct-module-8542-input.md)38abb4：先在Fp[e,k]完整定义十值、全部20列/12普通标签、QD/DQLAB/D0/X和字面W=S_old·QD³·dD·λD；后Fp(e)[k]直接两行模，固定e0及rank2时T^(deg g+deg h)e0。须完整DQLAB·W^n普通12返回后才从实际乘子造e覆盖；全φ域由全局对象特化，降阶/主分量/厚度保。120s/1GiB/外135，08:04已唯一启动，实际回执待；任一未返整个尾冻结，不续旧标量门。完整f0/W/ISP仍开。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 
