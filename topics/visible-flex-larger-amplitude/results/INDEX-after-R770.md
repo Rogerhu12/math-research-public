@@ -258,3 +258,7 @@
 ## Run65：原四族60报告与60逐件整网全部自然返回
 
 [完整3006B解释](../notes/2026-11-29-run65-balanced-crowns-whole-sphere-terminal.md)记录run46201968538/1与四PID3848–3851各15/15且0。最细49相真实Gram4.4236475/6.7109506/1.4662608/1.3115606；六jet虽<9.16e−16且world-Y held见证1.370356，实际曲率/法球严重失败。原30618B/4f363终观察保全部60报告及60个OBJ逐件phase/bytes/SHA，1361原件全inventory身份和真实环境3.12.14/NumPy2.3.5/SciPy1.17.0保持，raw留runner。
+
+## R820：原R680完整连续闭面在全部E(3)下严格不全等
+
+[完整9581B证明](R820-eccentric-cap-and-inclined-grip-force-positive-whole-shape-distance.md)从真距离卷积Jensen等号证唯一平面，大环水平直径排入运动盘；最低球点与真深层截盘重心锁全部平面对齐，两个隔离真倾圆柱截层排最后恒等/反射。紧性给原完整面δE>0，和原.3024 held、.201握、reach≥.03/D<1同场；原角变g_rr仍非共度量。R816只能在自身真实几何条件成立后复用，未授当前71。
