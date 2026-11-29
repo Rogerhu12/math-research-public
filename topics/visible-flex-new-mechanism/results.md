@@ -373,3 +373,5 @@
 - [R926：整个静止回转带与双非ambient翼后的真实非轴对称帽](results/R926-the-complete-stationary-return-and-a-marked-cap-behind-two-nonambient-wings.md)
 
 - [R910：原端口法球障碍、完整加宽短锥与独立固定材料（全桥待解）](results/R910-a-short-flat-component-a-wider-marked-rim-and-a-complete-fixed-moving-metric.md)
+
+- [R914：真实倾斜Enneper整环原稿（中间直径数字见独立R917勘误；原短肩有障碍）](results/R914-a-tilted-isometric-Enneper-annulus-and-positive-cone-amplitudes.md)
