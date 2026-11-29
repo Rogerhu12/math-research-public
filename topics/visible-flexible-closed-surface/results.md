@@ -7,6 +7,8 @@
 
 ## 新增结论
 
+- [R355：完整有限Smyth帽的全域度量、孤立reach与严格同g下降](results/R355-complete-finite-Smyth-caps-and-strict-metric-descent.md)（已证明）：两层完整C²实际盘含极点，精确整数连续消费者给Gram<6.067e−9/<5.868e−12，粗点下界大于细全域上界948倍；各自双侧reach≥.59/.63。桥及整个强闭族仍须各自付证。
+
 - [R354：原R21帽的全部早接收口与连续放置矩形](results/R354-all-earlier-R21-receiving-cuts-and-continuous-placement-boxes.md)（已证明）：任意s1∈[1.12,1.84]和13合法角点张成的有证矩形，完整原帽保W>.13097、K<8.592、尺寸及共同度量预算；两种实际三重配准均可用，桥另付。
 
 - [R353：实际材料弧长入口的全域连续度量与严格精化](results/R353-actual-material-arc-full-continuous-metric-and-geometry.md)（已证明）：同eb08完整384片、12582912度量盒及3145728几何盒全覆盖，Gram<2.818767e−7、K<8.64/W>.4985965，0未决；准确粗下界给同g实际sup下降>13.37倍。尚缺闭桥。
