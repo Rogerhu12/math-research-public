@@ -1,4 +1,4 @@
-name: 3f95 actual smaller caps with longer native physical bridges
+name: 3f95 nested actual long native bridges with finer geometric guards
 on:
   push:
     branches: [main]
@@ -81,4 +81,4 @@ jobs:
       - name: Select actual source and receiving cuts then continue the two best genuine native segments
         run: |
           S="$RUNNER_TEMP/low-scale-native-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_short_arc_low_scale_native.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --early "$RUNNER_TEMP/early-cap.json" --cap-box "$RUNNER_TEMP/low-box.json" --out "$RUNNER_TEMP/low-native" --max-scale .80 --length-range .75 1.06 --source-count 11 --entrance-count 33 --keep-per-scale 3 --fine-candidates 8 --solve 2 --homotopy-steps 14 --design-steps 28 --fixed-steps 30 --peak-steps 24 --all-selected
+          python -u "$S/3f95_short_arc_low_scale_native.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --early "$RUNNER_TEMP/early-cap.json" --cap-box "$RUNNER_TEMP/low-box.json" --out "$RUNNER_TEMP/low-native" --max-scale .80 --length-range .75 1.06 --source-count 11 --entrance-count 33 --keep-per-scale 3 --fine-candidates 8 --solve 2 --homotopy-steps 14 --design-steps 28 --fixed-steps 30 --peak-steps 24 --all-selected --nested-design --exclude-physical 1.8715 .8 .16288965514498227 .9264
