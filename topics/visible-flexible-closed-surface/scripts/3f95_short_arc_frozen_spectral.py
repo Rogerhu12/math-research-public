@@ -60,21 +60,88 @@ def linearized_matrix(V,U,g,dV,dU):
     return current,predicted
 
 
-def spectral_cuts(geo,models,tables,dx,goals,top,velocities,metrics):
+def polar_columns(V,U,g):
+    """Normalized columns A=[v,w] and orthonormal columns of its polar factor."""
+    v=V/np.sqrt(g[:,0,None,None]);w=U/np.sqrt(g[:,1,None,None])
+    dot=lambda x,y:np.einsum('tuc,tuc->tu',x,y)
+    a,b,c=dot(v,v),dot(v,w),dot(w,w)
+    det=a*c-b*b
+    if np.min(det)<=0:
+        raise ValueError('The actual frozen candidate has a singular sampled frame')
+    root=np.sqrt(det)
+    den=(a+root)*(c+root)-b*b
+    f=np.sqrt(a+c+2*root)/den
+    iq00=(c+root)*f;iq01=-b*f;iq11=(a+root)*f
+    q0=v*iq00[...,None]+w*iq01[...,None]
+    q1=v*iq01[...,None]+w*iq11[...,None]
+    return v,w,q0,q1
+
+
+def stretch_separators(geo,model,polar,g,dV,dU,goal,top):
+    """Separate the exact upper stretch and a sufficient lower stretch LMI.
+
+    Numerically test every actual nonlinear geometry and Gram inequality once
+    the QP proposes a changed field. These rows accelerate the search.
+    """
+    if not 0<goal<1:
+        return []
+    v,w,q0,q1=polar
+    se=np.sqrt(g[:,0,None,None]);sg=np.sqrt(g[:,1,None,None])
+    v1=v+dV/se;w1=w+dU/sg
+    dot=lambda x,y:np.einsum('tuc,tuc->tu',x,y)
+    hi=np.empty((*model.shape,2,2));lo=np.empty_like(hi)
+    hi[...,0,0]=dot(v1,v1);hi[...,0,1]=hi[...,1,0]=dot(v1,w1);hi[...,1,1]=dot(w1,w1)
+    lo[...,0,0]=dot(q0,v1);lo[...,1,1]=dot(q1,w1)
+    lo[...,0,1]=lo[...,1,0]=(dot(q0,w1)+dot(q1,v1))*.5
+    hp,hv=np.linalg.eigh(hi);lp,lv=np.linalg.eigh(lo)
+    limit_hi=np.sqrt(1.+goal);limit_lo=np.sqrt(1.-goal)
+    plus=np.sqrt(np.maximum(0.,hp[...,1]))-limit_hi
+    minus=limit_lo-lp[...,0]
+    result=[]
+    for side,excess,vec in (('upper',plus,hv[...,1]),('lower',minus,lv[...,0])):
+        for i,j in geo.sites(excess,top):
+            if excess[i,j]<-.075*goal:
+                continue
+            y,z=vec[i,j]
+            if side=='upper':
+                physical=v1[i,j]*y+w1[i,j]*z
+                scale=np.linalg.norm(physical)
+                if scale<=0:
+                    continue
+                direction=physical/scale
+                bound=limit_hi
+            else:
+                direction=-(q0[i,j]*y+q1[i,j]*z)
+                bound=-limit_lo
+            # w^T A q is affine in the true Fourier/spline coefficients.
+            # On the lower side, q^T sym(Q0^T A)q >= lo implies |Aq|>=lo.
+            dv=direction*y/float(se[i,0,0])
+            du=direction*z/float(sg[i,0,0])
+            current=float(direction@(v[i,j]*y+w[i,j]*z))
+            # A sign reversal of both singular vectors gives the same row.
+            stamp=tuple(np.round(np.r_[direction*y,direction*z],10))
+            result.append((side,i,j,stamp,dv,du,float(bound-current)))
+    return result
+
+
+def spectral_cuts(geo,models,tables,dx,goals,top,velocities,metrics,polars):
     choices={}
     for grid,(m,rows,g,jet) in enumerate(zip(models,tables,metrics,velocities)):
         goal=goals[grid]
         rv,av=m.factors[1,0]
         ru,au=m.factors[0,1]
         dV,dU=velocity(m,(1,0),dx),velocity(m,(0,1),dx)
-        def append(key,i,j,p,b,base):
+        def append(key,i,j,p,b,rhs):
             row=(rv[i,:,None]*(p@av[j])[None,:]+ru[i,:,None]*(b@au[j])[None,:]).ravel()
-            choices[key]=(row,float(goal-base))
+            choices[key]=(row,float(rhs))
         for k,(val,p,b) in enumerate(rows):
             pred=val+np.einsum('tuc,tuc->tu',p,dV)+np.einsum('tuc,tuc->tu',b,dU)
             for i,j in set(geo.sites(val,top)+geo.sites(pred,top)):
                 if max(val[i,j],pred[i,j])>=.85*goal:
-                    append(('spectral',grid,k,i,j),i,j,p[i,j],b[i,j],val[i,j])
+                    append(('spectral',grid,k,i,j),i,j,p[i,j],b[i,j],goal-val[i,j])
+        for side,i,j,stamp,p,b,rhs in stretch_separators(geo,m,polars[grid],g,dV,dU,goal,top):
+            key=('stretch',grid,side,i,j,stamp)
+            append(key,i,j,p,b,rhs)
         if not np.any(dx):
             continue
         # The operator-norm ball is the intersection of signed Rayleigh
@@ -97,7 +164,7 @@ def spectral_cuts(geo,models,tables,dx,goals,top,velocities,metrics):
                 val=yy*M[0,0]+2*yz*M[0,1]+zz*M[1,1]
                 # Projectors are invariant under the arbitrary sign of vec.
                 key=('rayleigh',grid,i,j,round(yy,12),round(yz,12),round(zz,12))
-                append(key,i,j,p,b,val)
+                append(key,i,j,p,b,goal-val)
     return choices
 
 
@@ -169,6 +236,7 @@ def refine(proj,stage,x,steps,top):
         zero=np.zeros_like(x)
         velocities=[tuple(z.reshape(*m.shape,3) for z in m.jets(x,[(1,0),(0,1)])) for m in models]
         tables=[spectral(v,u,g) for (v,u),g in zip(velocities,(gt,gc))]
+        polars=[polar_columns(v,u,g) for (v,u),g in zip(velocities,(gt,gc))]
         table_peak=max(v.max() for rows in tables for v,_,_ in rows)
         if abs(old-table_peak)>max(2e-13,2e-12*old):
             raise ArithmeticError(('Independent two-sided Gram spectrum differs',old,table_peak))
@@ -192,7 +260,7 @@ def refine(proj,stage,x,steps,top):
                     A,b,sites=geo.cuts(geometry_rows,dx,top)
                     for r,rhs,site in zip(A,b,sites):
                         pool[('geometry',*site)]=(r,rhs)
-                    pool.update(spectral_cuts(geo,models,tables,dx,goals,top,velocities,(gt,gc)))
+                    pool.update(spectral_cuts(geo,models,tables,dx,goals,top,velocities,(gt,gc),polars))
                     A=np.stack([v[0] for v in pool.values()])
                     b=np.asarray([v[1] for v in pool.values()])
                     dx,rep=geo.linear_projection(chol,sc,zero,A,b,y0=zero,tol=1e-7)
@@ -258,7 +326,22 @@ def self_test():
     cut=float(q@A[0,0]@q+q@(B[0,0]-A[0,0])@q)
     if abs(cut-.035)>2e-15 or abs(eig[1]-cut)>2e-15:
         raise ArithmeticError(('Repeated-eigenvalue separation failed',cut,eig[1]))
-    return dict(two_signed_branch_jacobian_relative=err,repeated_eigenvalue_rotated_cut=cut)
+    class One:
+        shape=(1,1)
+        @staticmethod
+        def sites(a,k):
+            return [(0,0)]
+    eu=np.array([[[1.,0.,0.]]]);ev=np.array([[[0.,1.,0.]]])
+    normal_step=np.array([[[0.,0.,.2]]]);g0=np.ones((1,2))
+    cuts=stretch_separators(One,One,polar_columns(eu,ev,g0),g0,normal_step,0*normal_step,.01,1)
+    upper=next(v for v in cuts if v[0]=='upper')
+    dv,du,rhs=upper[-3:]
+    violation=float(dv@normal_step[0,0]-rhs)
+    expected=np.sqrt(1.04)-np.sqrt(1.01)
+    if abs(violation-expected)>1e-14 or violation<=0:
+        raise ArithmeticError(('Exact upper stretch did not see the normal step',violation,expected))
+    return dict(two_signed_branch_jacobian_relative=err,repeated_eigenvalue_rotated_cut=cut,
+                orthogonal_trial_exact_stretch_violation=violation)
 
 
 if __name__=='__main__':
