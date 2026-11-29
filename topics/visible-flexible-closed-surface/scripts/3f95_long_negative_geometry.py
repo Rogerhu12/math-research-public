@@ -57,7 +57,7 @@ def true_frame(path,n):
     zz=np.zeros(n)
     v=[[(z[:,a,d,0],z[:,a,d,1]) for d in range(2)]+[(zz,zz)] for a in range(3)]
     du=I.iv_pair(iv.pi/n)[1];pm=(lo(-du),hi(du))
-    e1=hi(hi(du*du)*hi(4.591)/2)
+    e1=hi(hi(du*du)*hi(4.592)/2)
     e2=hi(hi(du*du)*hi(66.244)/2)
     e3=hi(du*hi(66.244))
     p=[I.add(I.add(v[0][d],I.mult(pm,v[1][d])),(-e1,e1)) for d in range(2)]+[(zz,zz)]
