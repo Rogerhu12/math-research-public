@@ -85,3 +85,5 @@ R789[指定硬核端补充](results/R789-reconstructed-addendum-on-the-prescribe
 R810[真两无限帽全频端口](results/R810-full-angular-nonlinear-ports-on-the-two-actual-infinite-caps.md)经两次全文纸审：按各频实际深切位给稳定数据，在同一原g上压缩得到含全部混频和真实C²硬端的小幅非零帽。权与深浅传播支付真实角导；两帽到中央的完整匹配映射已明确，非零全壳匹配、宏观位移及reach仍待解。无新科学运行。
 
 R782[原12步与完整318列](notes/2026-11-29-r782-original-paid12-and-next-full-root-svd.md)自然原件和全费用已收，累计12J/12谱/2637列，普通体eta≈.48349仍未fit。完整原318列与已付QR根保留，下一仅s02_i004_model__variant0_QR_SVD；75原科学绑定全部核齐、2400秒保持。此次先发纯接收源，准确请求随后独立发。
+
+R786[原三阶自然全完](notes/2026-11-29-r786-original-natural-cubic-complete-and-inconclusive-compatibility.md)：38874单位/1399.0265169500017科学秒及全部祖费逐原件登记，next=null。真两谷响应Jdet排除0；K2/K3和theta2仍宽且含0，不判原g有限幅存在与否。原排程不重做，继续真实非线性帽与中央匹配；全journal原字节及首次行政尺寸失败均保留。
