@@ -1,0 +1,429 @@
+{
+  "schema": "isp-8542-small-original-execution-metadata-v1",
+  "session": "Astra-ISP-8542378f-20261127",
+  "scope": "Fp1009; current original W/b0 unit chart, f=0 and Bv=2T+2m*sigma-ell*mu=0",
+  "result": {
+    "namedOriginalIdealUnit": true,
+    "allNewFactorsClosed": true,
+    "allOriginalFactorPowersPreserved": true,
+    "wholeBvUnitOnlyOnOriginalFpFzeroQuotient": true,
+    "noCharacteristicZeroClaimHere": true,
+    "noGeneralWOrISPClaim": true
+  },
+  "source": {
+    "basename": "2026-11-29-unit211-W-b0-f-positive-Bv-zero-new-true-N1-threefold-norm-full-fields-mod1009-8542.py",
+    "gitBlob": "f007df943c40b1f5ace1f2536bf32f644c3c5c22",
+    "bytes": 33213,
+    "sha256": "dccbc7b16f8652f2388090fe4704381d35b234424305c1b4afed12da7cfb2268",
+    "sourceAndReadCommit": "b3d4a04c77197263fbc6a00ed3bb3f1fb68b6211",
+    "mathematicalSourceDependencies": 0,
+    "sourceInvocations": 1
+  },
+  "input": {
+    "basename": "2026-11-29-unit211-W-b0-f-positive-Bv-zero-new-true-N1-threefold-norm-full-fields-mod1009-8542-input.md",
+    "gitBlob": "7b82b4760be7fe7748cae7ecb8d8b7506cdeb473",
+    "bytes": 12823,
+    "sha256": "ad2922b29cfabf5fd9d4883f2ca042a08395417ceba5a80ea86c148fbaac4345"
+  },
+  "execution": {
+    "kind": "local Linux terminal Python",
+    "actionsRun": null,
+    "startedUTC": "2026-11-29T04:34:25.952088+00:00",
+    "finishedUTC": "2026-11-29T04:34:34.052769+00:00",
+    "elapsedSeconds": 8.100652080996952,
+    "maxChildRSSKiB": 34964,
+    "sourceExitCode": 0,
+    "fixedInnerSeconds": 120,
+    "fixedAddressSpaceBytes": 1073741824,
+    "outerSeconds": 135,
+    "outerTimeout": false,
+    "pythonVersion": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "pythonFlintVersion": "0.9.0",
+    "rulesGitBlobsRead": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    },
+    "thisDriverPerformsNoPull": true,
+    "stdoutBytes": 86608,
+    "stdoutSHA256": "03a6847a4c605c29a9b12842ceff6ef10a378b94340c7563266c580da9cfd61e",
+    "stderrBytes": 0,
+    "mathematicalRecordCount": 35,
+    "unparsedStdoutCount": 0,
+    "finalMathematicalSeconds": 8.009832754993113
+  },
+  "readonlyInspection": {
+    "all35RecordsRead": true,
+    "existingStdoutHashMatched": true,
+    "allExistingStdoutJSONRecordsEqualDriverReceipt": true,
+    "fullDriverReceiptBytes": 134337,
+    "fullDriverReceiptSHA256": "93b7986bb0d6db319573aa23e08701750c9ab1bad5c693f0d408782d2219363f",
+    "noMathematicalRerun": true,
+    "noLargeCoefficientOrRawStdoutPayloadStoredHere": true
+  },
+  "originalDefinitions": {
+    "trueDualE1TwoCrosses": true,
+    "newRawN1FullPolar": true,
+    "completeRawNV": true,
+    "W3OrdinaryMultipliersPreserved": true,
+    "newLNHasMinusLambdaPhi": true,
+    "originalNames": [
+      "raw_q2",
+      "raw_centered_E2",
+      "raw_same_sigma_H",
+      "raw_complete_N4_V",
+      "true_dual_E1",
+      "true_EB_even",
+      "true_EB_odd",
+      "new_complete_original_N1"
+    ],
+    "seedNames": [
+      "new_complete_N1",
+      "E_star",
+      "Nhat",
+      "true_dual_E1",
+      "true_EB_even",
+      "true_EB_odd"
+    ],
+    "allSixSeedRawBridgesReturned": 6,
+    "newTrueN1TraceReturns": 3
+  },
+  "genericNorm": {
+    "matrix": {
+      "bytes": 3890,
+      "columns": 3,
+      "nonzeroEntries": 9,
+      "rows": 3,
+      "sha256": "5941e90df693204b303b7741470d017ed894dd7b97b628f81b212529c7521cf6"
+    },
+    "ordinaryN1Columns": 3,
+    "adjugateCoordinates": 3,
+    "normNumeratorDegree": 177,
+    "normDenominatorDegree": 14,
+    "finalPureMuDenominatorDegree": 16,
+    "simultaneousAllActualMultiplierCommonDegree": 7,
+    "ordinaryPureMuTargetDegree": 172,
+    "onlyActualNonzeroRawMultiplierIndices": [
+      7
+    ],
+    "allEightRawPlusW3OrdinaryReturned": true,
+    "actualOriginalDenominatorsReturned": true,
+    "removedOldPureMuSupportDegree": 42,
+    "removedPaidGcdLayers": [
+      {
+        "gcdLayers": 33,
+        "oldPureMuUnit": "mu_Bv"
+      },
+      {
+        "gcdLayers": 9,
+        "oldPureMuUnit": "y_mu_Bv"
+      }
+    ],
+    "newCoverUnivariateProfile": {
+      "bytes": 516,
+      "degree": 130,
+      "sha256": "104bab235a60a5dbd734f351cf87f977794344d485041805814d4d080dc2a3b7",
+      "terms": 131
+    },
+    "newCoverBivariateProfile": {
+      "bytes": 1716,
+      "degrees_mu_xi": [
+        130,
+        0
+      ],
+      "sha256": "1003ee8bfb409f30c523db81b9fef7d563c8c97418d1b38109187a524b3af66c",
+      "terms": 131,
+      "totalDegree": 130,
+      "zero": false
+    },
+    "completeFactorProductReturned": true,
+    "completionSeconds": 2.3805871889999253,
+    "noOldC124OrOldGenericMatrix": true,
+    "noXiSupportNormInverse": true
+  },
+  "totalVerifiedCounts": {
+    "newN1NormColumns": 3,
+    "newN1AdjugateCoordinates": 3,
+    "fullFieldOriginalColumns": 270,
+    "targetCoordinateReturns": 45,
+    "ordinaryWholeFieldReturns": 15,
+    "wholeFieldPhiLiftReturns": 15,
+    "actualOriginalDenominatorReturns": 15,
+    "supportDAGSteps": 170,
+    "fieldInverseReturns": 7540,
+    "FpPolynomialDivisionReturns": 53610,
+    "bivariateDivisionReturns": 34574,
+    "monicXiDivisionReturns": 479,
+    "allFieldFinalTrueE1MultiplierZero": true
+  },
+  "outcome": {
+    "absentFields": [],
+    "closedFields": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "retainedFields": [],
+    "allNewMuFactorsProcessed": true,
+    "originalMuPowersKeptUntilOrdinaryUnitLifts": true
+  },
+  "proofInterface": {
+    "genericCover": "C130 lies in original eight-row ideal plus W3 after only old paid denominators.",
+    "rankTwoFields": "Sred^3; all 34 atom divisions are ordinary DAG identities, so Sred equals old unit product modulo qxi and phi.",
+    "ordinaryFieldReturns": "Target=sum Omega_j*num(F_j)+Omega_W*W3+Omega_phi*phi, followed by actual raw denominator multiplication.",
+    "thickening": "Each phi is a unit modulo the original ideal; their original powers in C130 therefore all remain units. C130=0 gives original ideal 1.",
+    "noC124NecessaryCoverRestored": true
+  },
+  "fieldTableColumns": [
+    "index",
+    "degree",
+    "originalMultiplicity",
+    "factorSHA256",
+    "rankOverK",
+    "target",
+    "nonzeroRawMultiplierIndices",
+    "completionSeconds"
+  ],
+  "fieldTable": [
+    [
+      0,
+      1,
+      8,
+      "af1a1fc110b6094c48582b0ef83553cb7908d7a4365424eef28e76ef6c88d630",
+      2,
+      "Sred^3",
+      [
+        1,
+        7
+      ],
+      2.5596082889969693
+    ],
+    [
+      1,
+      1,
+      10,
+      "2e234199e7d717b151e7322c39bdc56b41ba84e44c3e53db9e520bd2fa710352",
+      2,
+      "Sred^3",
+      [
+        1,
+        7
+      ],
+      2.7695523259972106
+    ],
+    [
+      2,
+      1,
+      10,
+      "7ba04ede90878b73e8aace135cff5ddfdf2d5244a85065b14853dc53159ebeb7",
+      2,
+      "Sred^3",
+      [
+        1,
+        7
+      ],
+      2.965290150998044
+    ],
+    [
+      3,
+      1,
+      1,
+      "35b44bbfbeaf7c14ed1a2aeac8d5ee4cc183273df921e5ad7e4f6956ccc54743",
+      3,
+      "1",
+      [
+        1,
+        5,
+        7
+      ],
+      3.136292206996586
+    ],
+    [
+      4,
+      1,
+      10,
+      "68f61c705c64f685926687610a38a08b4830acbf1081ea6ca7ef735e38369d31",
+      2,
+      "Sred^3",
+      [
+        1
+      ],
+      3.439692998996179
+    ],
+    [
+      5,
+      2,
+      1,
+      "f4b49d68691c53ad5c8d6f444008bc78f2b260fc07fa4a66b9145f30e1d2665b",
+      3,
+      "1",
+      [
+        0,
+        1,
+        3,
+        7
+      ],
+      3.714826841998729
+    ],
+    [
+      6,
+      2,
+      6,
+      "b8ff053b74624a5ca12b3dd3df75cf0e301068faa0d2915b4eda96e34b890bb2",
+      2,
+      "Sred^3",
+      [
+        1,
+        7
+      ],
+      3.960123893994023
+    ],
+    [
+      7,
+      6,
+      1,
+      "9477a467b4e633f84564007d8dae9829e2a8a7c4c26ffbd705e156e62b543dba",
+      3,
+      "1",
+      [
+        0,
+        1,
+        3,
+        7
+      ],
+      4.356552521996491
+    ],
+    [
+      8,
+      7,
+      1,
+      "51485d1f6a07c9d49a65cb74f9140b60feb62910c3fa7af2ef46515df7edf729",
+      3,
+      "1",
+      [
+        1,
+        5,
+        7
+      ],
+      4.750327777997882
+    ],
+    [
+      9,
+      7,
+      1,
+      "bd79687cd668339ca3a3aaecb6f8cfaeb28eeecbad97720c64584bd566ec5cbe",
+      3,
+      "1",
+      [
+        0,
+        1,
+        3,
+        7
+      ],
+      5.183251767994079
+    ],
+    [
+      10,
+      8,
+      1,
+      "e9a203e3b57041d612d7dee19a249825ed5feeaa72660ee9e8fd8a20f5682043",
+      3,
+      "1",
+      [
+        0,
+        1,
+        3,
+        7
+      ],
+      5.728769203997217
+    ],
+    [
+      11,
+      8,
+      1,
+      "20a28d840646025004592b15f716a8ae90e31ed86a4e51ceec576aeee6b54fcc",
+      3,
+      "1",
+      [
+        0,
+        1,
+        3,
+        7
+      ],
+      6.272234888994717
+    ],
+    [
+      12,
+      10,
+      1,
+      "f732a635d64cd04df2cd502a40504a05f4514dca27a071b9faf912f62798b585",
+      3,
+      "1",
+      [
+        0,
+        1,
+        3,
+        7
+      ],
+      6.833510811993619
+    ],
+    [
+      13,
+      13,
+      1,
+      "82fe4a38c6ed4300fb57d39f74ffe342356491c1bfb72010e11b03d9cfaff59c",
+      3,
+      "1",
+      [
+        0,
+        1,
+        3,
+        7
+      ],
+      7.405250374999014
+    ],
+    [
+      14,
+      18,
+      1,
+      "96202842258ad09135d0e7271d4a0a8296b48cd8e4a107cf3a8eefdf77115010",
+      3,
+      "1",
+      [
+        0,
+        1,
+        3,
+        7
+      ],
+      8.009640732998378
+    ]
+  ],
+  "wholeFieldInvariantMetadata": {
+    "all15EnvironmentsDimensionOverK": 3,
+    "dimensionOverFp": "3 * factor degree",
+    "all15FieldsHave18OrdinaryColumnsReturned": true,
+    "all15OrdinaryEightRawW3PhiReturns": true,
+    "all15ActualOriginalDenominatorReturns": true,
+    "allXiMultiplicitiesRetained": true,
+    "noXiRootChosenOrNormInverted": true,
+    "rankTwoFieldIndices": [
+      0,
+      1,
+      2,
+      4,
+      6
+    ],
+    "DAGStepsPerRankTwoField": 34
+  }
+}

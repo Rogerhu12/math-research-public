@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-actual-polar-model-2925-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Bv-N1-actual-2930-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -129,7 +129,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 [同W首位域与正定来源能量](results/R271-appendix-same-w-first-block-domain-and-positive-schur-source-energy.md)已给Sh∈H iff整个偶块在H，准确费用Γ(u)=sup|〈Ju,JHz〉|²/||Kz||²；原N/Y正则化列的全物理范数不能隐藏该费。W仅付g0∈closure RanK*，续同u的Γ有限性及原1/16输出逆权，不换任意闭包来源。
 
 
-原Haar旧逆/平滑/强图、强1/2/纯核3/4，全参数Schur/线性质量/正临界窗保。实际D~cq^(2/3)幂范数e^(−c³/6)，一般标量比较不能无损扩窗，单项式例不保Ω。新[实际极分解半值域模型](results/R12-appendix-actual-polar-half-range-model-and-completely-contractive-commutant-source.md)：现成全幂准亲和P=U|P|，B=|P*|、K=UJ、X=√B；XXᵗ=P。由(VBV*)²≤VB²V*≤B²与实际Douglas定义付全部矩阵放大的正常单射完全收缩ρ:C′→B(K)，T_P=ρ(C)是已构造的复对称拟幂零准亲和，双向交织/全多项式范数与全旗准亲和均付。还缺具体T_P的有界根R与[R,XᵗX]=0，或同P二次Y及|[Yh,k]|≤M||√|P|h||||√|P|k||；二者之间完整因子/平方运输已付，形式费不自动。ρ(C′)内部不含根；没有宣称其像强闭。继续实际T_P根、不同平方及高次保Ω，普通ISP未完成。
+原Haar旧逆/平滑/强图、强1/2/纯核3/4及全参数Schur/临界窗保。[实际半值域模型](results/R12-appendix-actual-polar-half-range-model-and-completely-contractive-commutant-source.md)由现成全幂P构造K=UJ、X=√|P*|和完全收缩ρ，XXᵗ=P、T_P=ρ(C)复对称/双向准亲和、全旗来源均付。具体T_P的有界根及与G交换尚缺；同P二次Y须付|P|半源形式费。一般临界单项式不保Ω，高次保Ω/不同平方/普通ISP仍开。
 
 
 [闭平方根的实际gauge分母](results/R12-appendix-regularized-gauge-square-root-actual-flat-denominator.md)已给明确P=RQ与Y，完整C自伴性把PT有界返回PH入原域；奇幂根的R/Q本身也须平坦。继续支付同一未知根的实际GR=RT+Q接口及全C自伴域。R143只有原二阶乘子的该接口，不能把头像反根直接识别为它，也不能把一般平坦源变成分母。
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/≤616824、b0≤23088保；e207整Bv撤，仅14条件域C124unit。新N1 G110合C63已闭整个Fp首NV，1009整性/18旧unit逐一约化给min{νf,ν(T+uσ)}=0，再有限Artin数域/Nullstellensatz闭char0 f0/A0；Bv0只µ+2σunit，Bv未付。全f0 LN一次/δBN仿射保所有头零。新[Bv完整N1唯一首次输入](notes/2026-11-29-unit211-W-b0-f-positive-Bv-zero-new-true-N1-threefold-norm-full-fields-mod1009-8542-input.md)：sourcef007df943c40b1f5ace1f2536bf32f644c3c5c22/33213B/SHAdccbc7b16f8652f2388090fe4704381d35b234424305c1b4afed12da7cfb2268，input7b82b。真dual/fullN4极化和−λΦ独立返回；唯一generic N1×(1,ξ,ξ²)3阶norm，全部实际raw分母/common得新µ支持；norm0即保整个图。新支持首次全部因子/重数，整ξ³环境只六新种子N1,E*,Nhat,E1,Be,Bo×三基18列，固定1/Sold³，old-atom DAG和ordinary8+W3+φ全返。µ+2σ仅正support不求逆；120s/1GiB/外135尚未执行，未预报支持/空性，不续C124/旧15列/14域。
+W旧闭支/≤616824、b0≤23088保，e207整Bv旧证明仍撤。首NV完整Fp/char0排除及min{νf,νA}=0已付。新[真N1 C130排除完整Fp f0/Bv0](results/R150-appendix-unit211-W-b0-f-zero-entire-Bv-factor-true-N1-norm-original-exclusion.md)：f007唯一8.100652s/0，35records/stdout86608B/SHA03a6847a4c605c29a9b12842ceff6ef10a378b94340c7563266c580da9cfd61e。唯一generic完整N1三阶norm，actual raw分母/common172次纯µ目标剥旧42次→C130；十五新φ全域三元/18列共270列，五rank2用Sold³及34atom普通DAG，其余十域1，全ordinary8+W3+φ/原分母返回，所有8/10/10/10/6重数付，retained空。真E1终端乘子全0，未借错helper或旧C124/14域。仅整个Fp真f0商A和Bv均unit；char0/赋值提升另稿。全f0真LN一次及头零保，继续新N1原输入；整个f0/W/普通ISP未闭。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 
