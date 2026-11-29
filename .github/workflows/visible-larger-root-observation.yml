@@ -1,4 +1,4 @@
-name: Visible larger independent current inventory observation
+name: Visible larger complete fixed-guide output reference observation
 on:
   push:
     branches: [visible-larger-root-observation]
@@ -9,37 +9,6 @@ permissions:
   contents: write
   actions: read
 jobs:
-  original_log:
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    outputs:
-      git_blob_sha: ${{ steps.original.outputs.git_blob_sha }}
-      bytes: ${{ steps.original.outputs.bytes }}
-      sha256: ${{ steps.original.outputs.sha256 }}
-    steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
-        with:
-          ref: ${{ github.sha }}
-          fetch-depth: 1
-          filter: blob:none
-          persist-credentials: false
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /.github/publication/visible-larger/
-      - name: Observe original completed publication log
-        id: original
-        env:
-          ROOT_PUBLICATION_METADATA_TOKEN: ${{ github.token }}
-          ROOT_PUBLICATION_TOKEN: ${{ secrets.MR_TOKEN || github.token }}
-          ROOT_PUBLICATION_AUTH_KIND: ${{ secrets.MR_TOKEN != '' && 'repository' || 'builtin' }}
-          CENSUS_LOG_ONLY: '1'
-        run: python3 .github/publication/visible-larger/observe-remaining-jsons.py
-  original_log_receipt:
-    needs: original_log
-    name: "LogReport ${{ needs.original_log.outputs.git_blob_sha }} bytes ${{ needs.original_log.outputs.bytes }} sha256 ${{ needs.original_log.outputs.sha256 }}"
-    runs-on: ubuntu-latest
-    steps:
-      - run: echo 'Whole original log metadata is available.'
   observe:
     runs-on: ubuntu-latest
     timeout-minutes: 180
@@ -57,17 +26,17 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /.github/publication/visible-larger/
-      - name: Read whole original terminal log and remaining JSON references
+      - name: Read complete current references and original terminal log
         id: observe
         env:
           ROOT_PUBLICATION_METADATA_TOKEN: ${{ github.token }}
           ROOT_PUBLICATION_TOKEN: ${{ secrets.MR_TOKEN || github.token }}
           ROOT_PUBLICATION_AUTH_KIND: ${{ secrets.MR_TOKEN != '' && 'repository' || 'builtin' }}
           PYTHONUNBUFFERED: '1'
-        run: python3 .github/publication/visible-larger/observe-remaining-jsons.py
+        run: python3 .github/publication/visible-larger/observe-fixed-guide-arrays.py
   receipt:
     needs: observe
     name: "Report ${{ needs.observe.outputs.git_blob_sha }} bytes ${{ needs.observe.outputs.bytes }} sha256 ${{ needs.observe.outputs.sha256 }}"
     runs-on: ubuntu-latest
     steps:
-      - run: echo 'Whole read-only current reference census is available.'
+      - run: echo 'Whole read-only reference report is available.'
