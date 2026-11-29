@@ -208,3 +208,26 @@ H_s(P)=(2c_s/(3c₀))g⁺(P)，c₀=x(S₀)=−1。
 有限 Gauss 核 G(t) 在 v∈µ₃ 下不变，逐 u 移 t 后有相同整域式
 F⁺(P)=(c₀/(2c_s))Σ_{v∈µ₃}F⁻(S_s+vP)。
 在单位级将每项的 [v]^*τ_{S_s}^*U⁻ 乘 v⁻¹ 来补微分的链法则；[17]零迹与几何对角规范同前。于是固定 C 的实际读者是原反单位在真二挠盘的正投影 e₊τ_{S_s}^* U⁻。§114 的真两嵌入给 e_ττ_{S_s}^* U⁺ 与 e_{τ^p}τ_{S_s}^* U⁻ 各自的源，本交叉项不由那两个分量自动给出。
+
+## 144. 原二与十七Jacobi平移的同一目标及真正Tate角
+
+沿R1067 §§104、114，$\theta^6=17$将物理$E_{17}$传到$E_1$，$\delta^2=-3$。写原$E[34\delta]=E[2]\oplus E[\delta]\oplus E[17]$的加法CRT标号为$(s,e,c)\in\mathbb F_4\times\mathbb F_3\times\mathbb F_{289}$。$S_s,U_c$为对应纯二、十七点，$R=(0,1)$固定$e=1$，$U_c=[c]P_{17}$，$\eta$为$\mathbb F_4^\times$的三次角色，$\eta(u)=u^{-2}$；$\lambda(e)=e$为二次小角，$\chi(c)=c^{48}$为原十七角的$\mu_6$提升，$\chi(u)=1$。三角色在零处都扩零，外系数在$K=\mathbb Q(\sqrt{-3})$。原$ρ$在此基为$w_+=\kappa\eta(s)\lambda(e)\chi(c)$，$\kappa=\rho_{S_1+R+U_1}$，而$w_-=\bar\kappa\bar\eta(s)\lambda(e)\bar\chi(c)$。保持R298的物理$T$支撑，不独立改变$-T$符号。记$V_+,V_-$为除子各为$\sum w_\pm[T]$的原Coleman单位张量；相对R1067 §114的$e_\pm M_\theta$分别除原$-\omega,-\bar\omega$（它们为单位）。三个字符均已明确，故这些单位也可取原$\mu_6$非平凡权$\pm1$的规范代表。固定目标权$w_*=\bar\eta(s)\lambda(e)\chi(c)$。
+
+在乘法张量的加法记号里定义
+$$ T_2=\sum_{v\in\mathbb F_4^\times}\eta(v)\tau_{S_v}^*,\qquad
+ T_{17}=\sum_{a\in\mathbb F_{289}^\times}\chi(a)^2\tau_{U_a}^*.  $$
+$\tau_A^*V(P)=V(P+A)$，故在$(s,e,c)$处读的原权是$(s+v,e,c)$或$(s,e,c+a)$。对$s\ne0$，$\sum_v\eta(v)\eta(s+v)=2\bar\eta(s)$：$v=s$的项零，另两个在除$s$后各为一；$s=0$时$\sum_v\eta(v)^2=0$。对$c\ne0$，令
+$$ J=\sum_{a\in\mathbb F_{289}}\chi(a)^2\bar\chi(1+a). $$
+真实平移给$\sum_a\chi(a)^2\bar\chi(c+a)=\chi(c)J$。$c=0$的和为$\sum\chi(a)=0$，所以两个算子均无新增未本原极。由于$\chi(-1)=1$，$J$也等于通常加法取向的$J(\chi^2,\bar\chi)$。为核其非零及$p$整性，取任一非平凡加性字符$\psi$，置$G_\nu=\sum_x\nu(x)\psi(x)$。三乘法角$\chi^2,\bar\chi,\chi$均非平凡，按$x+y=t$分组得$G_{\chi^2}G_{\bar\chi}=JG_\chi$。每个Gauss平方绝对值为$289$，来自将$(x,y)$重标为$(uy,y)$及完整加性正交；$J\in\mathbb Z[\omega]$、$J\bar J=289$。因此对$p>211$本位$J$为单位。
+
+两边的完整物理除子分别为$2\kappa w_*$、$\bar\kappa Jw_*$。$T_2V_+$从原权$1$变成$-1$，因为$[u]^*\tau_{S_v}^*V_+=u\tau_{S_{u^{-1}v}}^*V_+$，重标多$\eta(u)=u^{-2}$；$T_{17}V_-$保$-1$，因为$\chi(u)^2=1$。非平凡物理单位权使两规范张量的常数差为零，故
+$$ (2\kappa)^{-1}T_2V_+=(\bar\kappa J)^{-1}T_{17}V_-=V_*.        \tag{K1}$$
+从$E[2\delta]$、$E[17]$两个实际平移方向得到的确为同一目标单位。设$Q=(2\omega,3)$如R298；用$t\mapsto ut$重标，$D\log V_*$在$Q$中心保真$\chi_{17}$及外小角$\bar u$，因而其惰性$p-1\equiv4\bmod6$的Cartier格是§142的(J12)的非零$J_{\bar\chi}(Q)$乘前述原单位。此句只识别目标，未使用坏条件。
+
+对原惰性LT层$p>211$和全部原野权/模$p^k$，取R1067 §114的实际逆Tate$Y_S$。CD6给$Y_{S_s}(V_+)=-Y_O(V_+)/3$（$s\ne0$），故在原$e_\tau$角$T_2V_+$的整群环像恒零；其物理单位权是$-1$，目标Kummer读者却是$e_{\tau^p}$。只在外系数环应用非平凡嵌入时，$\eta,\chi$及逆Tate系数都同步共轭，不能保留$\chi$而只换$\eta$或只换Tate角。$T_{17}V_-$确实保$e_{\tau^p}$所需的物理角，$e_{\tau^p}$对任意真单位的表示可逐项施在每个平移后；但(CD6)只处理十二个$E[2\delta]$中心。$T_{17}$用了全部非零十七挠盘，未由原$O$盘零或无权$[17]$范数得到这一非平凡$\chi^2$卷积。
+
+还可在共通原射线场中核实其全域作用。考虑原$E_1$的p塔与十七标记合成，取固定$p$点与$E[2\delta]$、在$E[17]$作用为$[d]$的CM自同构$\sigma_d$。这一步在$E_1$原物理模型作；若另固定$\theta$，可用的$d$相应缩到固定$\theta$的核，改变底域时必须同时运输原扭下降。对存在的各$\sigma_d$，$\sigma_dT_{17}\sigma_d^{-1}=\chi(d)^{-2}T_{17}$，$\sigma_d V_-=\chi(d)V_-$，目标为$\bar\chi(d)$。后两式按实际原除子和非平凡$\mu_6$规范可核。于是该非平凡驯卷积不是在这两个不同十七同型间的一个标量CM群环算子。素于$p$的十七加性塔可实际实现平移：在$17^2$层，$1+17a$固定父点并给指定子点加$U_a$，而对该完整核作范数会把$T_{17}$的系数因子变成$\sum_a\chi(a)^2=0$。这说明从旧无权范数并不已付(K1)的目标。一个足够的仍待证明的全球输入是，原坏类在保持$e_{\tau^p}$的这一整个十七平移卷积的相关中央读数消失。
+
+角与前稿常数可再定死。在R298的$T=U_c-u Q$处，$w_*(T)=-\bar u\chi(c)/\bar\kappa$，因为$\bar\rho_T=-\bar u\bar\chi(c)=\bar\kappa\bar\eta(s)\lambda(e)\bar\chi(c)$。因此
+$$ f_*(P(z))=-\bar\kappa^{-1}\sum_{u\in\mu_6}u^{-2}J_\chi(Q+P(u^{-1}z)). $$
+以物理$\omega_E$作单位系数，在惰性位的原标签逐个Miller对数给$\mathcal C(f_*\omega_E)(O)/\omega_E(O)=-6\kappa^{-1}J_{\bar\chi}(Q)$。在特征零也可只作用外系数非平凡嵌入：所有标记保持，$w_*^{\rm ext}(T)=-u\bar\chi(c)/\kappa$，$e_{\tau^p}$同步变为$e_\tau$，因此其真实一阶CW也是$-6\kappa^{-1}J_{\bar\chi}(Q)$。两种读数取得同一个实际非零值。它是原$E_{17^5}$秩零角色的真正原点值。小卷积单独用(CD6)所给的恒零处在另一个Tate角。

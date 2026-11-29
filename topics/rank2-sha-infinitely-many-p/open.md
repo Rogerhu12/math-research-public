@@ -260,3 +260,7 @@ N_p=−Σ_T barρ(T)^p X(T)^(2p)y(T)S_{n−1}(x(T)³)，p=6n±1。
 ### R1067§143：同一十七Gauss的双六挠源与二处降层补项
 
 原固定Gauss核同时给正反六挠源；J₂=F⁺−(2/x([17]P))F⁻只余δ×17极，完整51-Miller范数及二挠交叉投影已付。跨角原坏强迫仍缺。 [同编号全文](results/R1067-original-cyclic-traces-and-marked-miller-readers.md)。
+
+### R1067§144：原二与十七Jacobi平移的同一目标及真正Tate角
+
+实际二挠和χ²十七平移给同一V_*，全部零标与JbarJ=289已付；CD6作用角、外共轭和17²无权范数不能代替目标。 [同编号全文](results/R1067-original-cyclic-traces-and-marked-miller-readers.md)。
