@@ -677,3 +677,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1077§11：三阶极的真实四列读者与原中央二阶系数
 
 全母K2/β核、真实p³深比较及Cartier精确给−20κ⁻³J5a_p²(1−a_p)CW1(T⁻²eτV)；前像取原Zp源，非零尚缺。 [同编号全文](../results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。
+
+### R1078§1：固定E±89的秩二、完整二射线与真实四分点梯度
+
+两处手动Kummer矩阵证各rank≥2；完整二/三/89角色、N3固定非零及12盘N4已付，实际r_A的整HF2行归零，其余完整余项仍保。 [同编号全文](../results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
