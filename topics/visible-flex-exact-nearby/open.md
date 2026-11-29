@@ -169,3 +169,5 @@ CHR/PH2/PH2W/MGC2/KNJ/MIXQ/CS2真实tail/metric/cap D²、两mean/span及tinyhei
 **R150-RFLUX**支付真实全M96外Robin raw L²与原root stable通量；low/height/mean/全部jumps在完整能量式中保留。全体lower及剩余Schur须同态联立。
 
 **R150-POS**：46258877786/1全部4650格、3594接口，实际全M96族j≥193强制性已付；低补块及反馈未付。
+
+**R150-PINV**：所有n≥33真实投影BVP指数0，已付n=193真双射及raw L²源延拓；完整低385/mean/负侧匹配未授。

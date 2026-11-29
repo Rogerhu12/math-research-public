@@ -37,3 +37,5 @@
 - [R150-RFLUX：真实外Robin与root signed通量](results/R150-finite-actual-physical-Robin-and-root-signed-flux.md)：L²行误差与两端实系数已付，完整affine/mean/low/jumps保留。
 
 - [R150-POS：实际全正体无限高能量](results/R150-finite-actual-signed-full-positive-high-energy.md)：同γ=1/64，j≥193全族、真实端点与原低补块源。
+
+- [R150-PINV：真实物理高BVP逆与有限角Schur](results/R150-finite-actual-physical-high-Fredholm-inverse-and-finite-angular-Schur.md)：j≥193真双射、raw L²能量延拓，低385系统保留。

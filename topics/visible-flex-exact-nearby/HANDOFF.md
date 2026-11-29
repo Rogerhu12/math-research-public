@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 12:04:09 UTC。
+维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 12:04:22 UTC。
 **总任务未完成，继续推进，不等用户回复。**
 
 ## 规则、接手与环境
 
-终端恢复后已用partial clone、必要小文本sparse检出，公开pull/规则已读 63599d6d009edfe41b1deb9247b55467f0a59be0；根/topic blob分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库pull/根已读 52446a09bacea13a795db3db7eaa38ec8a77e5d3，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
+终端恢复后已用partial clone、必要小文本sparse检出，公开pull/规则已读 207d6b30974545a30daa5ed28aad63096ba425ef；根/topic blob分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库pull/根已读 52446a09bacea13a795db3db7eaa38ec8a77e5d3，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
 每次pull（至少每小时）核两库根及topic规则、只读差异。子代理全部显式gpt-6.2-astra/ultra。新结论有完整证明才进results，逐条推送，禁止force；非快进立即rebase再推。终端不可用时按根#8只传<100KB完整小文本，以新父树非强制快进直至成功。
 此前私库索引/稀疏操作137且系统executor不可用，已以GitHub小文本持续推进。11:22 UTC系统恢复后重新partial clone，仅检出必要小文本，恢复终端git；共享磁盘紧张，不下载可再生大载体。详见[接手与TC三段续算](notes/2026-11-29-takeover-and-TCF-three-gaps.md)。不公布令牌，不上传可再算大数据。topic≤200000000B、H<10KB/open<30KB/Markdown<100KB；原不可重跑目标及全部旧false/unknown保持。
 
@@ -39,3 +39,5 @@ Zdef6a71cb8109b095cd242823d181e7c1ef525355b9b90bf8c59f88668b68231d04。
 - **R150-RFLUX已证明**：[真实Robin与root通量](results/R150-finite-actual-physical-Robin-and-root-signed-flux.md)：同actual全M96族的L² Robin误差<2.522949e−6，右负通量≥.080345||vR||²；左保M^-1/6真迹及独立stable输入。全部low/height/mean/jumps保，完整式(6)可接实际body能量。
 
 - **R150-POS已证明**：[全正体actual](results/R150-finite-actual-signed-full-positive-high-energy.md)4650格同γ给j≥193全谱强制性；式(2)2287(F+108.009XL)²保真实两端/mean/jumps。
+
+- **R150-PINV已证明**：[真实高BVP双射](results/R150-finite-actual-physical-high-Fredholm-inverse-and-finite-angular-Schur.md)：原拓扑有限角紧扰动+能量给j≥193真逆，raw L²能量延拓；实际低385/mean Schur仍待。
