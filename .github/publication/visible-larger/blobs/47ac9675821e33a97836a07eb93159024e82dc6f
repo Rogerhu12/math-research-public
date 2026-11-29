@@ -1,0 +1,17 @@
+# 截至 R478 的日志
+
+[打开完整归档（92604 字节）](https://github.com/Rogerhu12/math-research-public/blob/2cd7f8395b3610cf1da28d433ff572b91e64ec09/topics/visible-flex-larger-amplitude/log-through-R478-2026-11-16.md) · [打开当时的主日志（92312 字节）](https://github.com/Rogerhu12/math-research-public/blob/717728428875340decc4a924bcedd3b939b22619/topics/visible-flex-larger-amplitude/log.md)
+
+归档第 191、196 行把原文中的两个相对路径 `notes/2026-11-16-handoff-checkpoint-before-R457.md` 和 `notes/2026-11-16-handoff-checkpoint-before-R459.md` 改为指向同一路径在提交 `2e85e46cf5771a4764d1ac15a25da806e3e1f36d` 的 Markdown 链接。两处合计增加 292 字节，其余所有字节相同。 两个链接均固定到保存该版本的主分支提交。
+
+| 版本 | Git blob | SHA-256 |
+| --- | --- | --- |
+| 原归档 | `4ced3974068226e6c64a7eec331b6b587a762363` | `9259027d3cb055650621031d0befd70bff261383fbdf6a8177cf4aedc6176c3f` |
+| 当时的主日志 | `cd5161a968aa41faa0fdb53c9b60b1bcce7c5923` | `7af699ea6fc93d633b883c26b42560c348e03add52a8a2fb92c40fd8d3c469be` |
+
+在已有相应提交的仓库中运行以下命令，可把完整归档按原字节写入单独文件。
+
+```sh
+git show 2cd7f8395b3610cf1da28d433ff572b91e64ec09:topics/visible-flex-larger-amplitude/log-through-R478-2026-11-16.md > /tmp/log-through-R478-2026-11-16.md
+sha256sum /tmp/log-through-R478-2026-11-16.md
+```

@@ -1,0 +1,137 @@
+{
+  "baseline_publisher": {
+    "role": "Four-log publication-time administrative delta guard only",
+    "path": ".github/publication/visible-larger/publish.py",
+    "name": "publish.py",
+    "bytes": 61099,
+    "sha256": "3a4d1693e01e1e08688688c754ca501bf8f07000c8c88798878c035de062f682",
+    "git_blob_sha": "7b357796016fe57decaf0128e0422aa39ffea6f0"
+  },
+  "publisher": {
+    "role": "Seven rotated work logs, independent full-tree read-only reference audit",
+    "path": ".github/publication/visible-larger/publish.py",
+    "name": "publish.py",
+    "bytes": 69700,
+    "sha256": "d038b464ae080ae3955cdef3584690538c4b07fe9ffa6b719f0e3557cc552f49",
+    "git_blob_sha": "f55f941d9bd0e033329bcd4f62bc327ad7646344"
+  },
+  "candidate_identities": {
+    "role": "Detached complete history binding of seven previous work-log archives",
+    "path": ".github/publication/visible-larger/seven-research-log-primary-identities.json",
+    "name": "seven-research-log-primary-identities.json",
+    "bytes": 7299,
+    "sha256": "33983c74e3a01c99328e64c74780d5425771bbe8f7c64b5271383d55b20a8778",
+    "git_blob_sha": "15ad996acb1a7451b56d8744a2aa3fd51ff1fd41"
+  },
+  "known_historical_evidence": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-five-navigation-copies-current-reference-audit.json",
+      "git_blob_sha": "71f6b3962a3545189537edc6acd167f89567dc4f",
+      "bytes": 4809,
+      "sha256": "d658e1a4df2a86c241f93efb3939bef88b99ea087ec645cda87d7104dbea42dc",
+      "hits": [
+        [
+          20,
+          3445
+        ],
+        [
+          21,
+          3482
+        ],
+        [
+          22,
+          3486
+        ]
+      ]
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-five-navigation-copy-replacement-delta.json",
+      "git_blob_sha": "c7d176a2b8ad78b78d1a4b8b83511ce33b1233df",
+      "bytes": 21610,
+      "sha256": "6554831a886c62c19f94c7c4a09816b9c25b5fa6182c355d2dbee6623edee694",
+      "hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-four-historical-log-navigation-current-reference-audit.json",
+      "git_blob_sha": "53d451e50a41200b47e0122a14b38a9216ee73cb",
+      "bytes": 5629,
+      "sha256": "bbdb108f47a2236061792578d6ff80e1bf5d956ddffb52d178cc145fb9120d11",
+      "hits": []
+    }
+  ],
+  "read_only_item": {
+    "id": "seven-rotated-work-log-current-usage",
+    "message": "Record current tracked uses of seven complete rotated research log entries",
+    "seven_rotated_log_reference_audit": {
+      "receipt_path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-seven-rotated-work-logs-current-reference-audit.json"
+    }
+  },
+  "proposed_files_only_for_separate_later_review": [
+    {
+      "expected_sha": "1fbe980360dbf1681bd96a1d40358a66e26addd2",
+      "role": "Proposed reading page preserving the complete pinned archive and primary",
+      "path": "topics/visible-flex-larger-amplitude/log/2026-11-26-astra-e4e2a2bf-1905-through-20261127-0005.md",
+      "name": "2026-11-26-astra-e4e2a2bf-1905-through-20261127-0005.md",
+      "bytes": 1870,
+      "sha256": "05503a357e1471a14f18d3a811fd72f986122acb0acfc4d24f1916f5e661ac36",
+      "git_blob_sha": "979f4bf7e6e69d79d1001faafcc652fd507b6ffa"
+    },
+    {
+      "expected_sha": "8757677b44525e99db07118b02e68c193146bcc3",
+      "role": "Proposed reading page preserving the complete pinned archive and primary",
+      "path": "topics/visible-flex-larger-amplitude/log/2026-11-26-resume-through-restoration-attribution.md",
+      "name": "2026-11-26-resume-through-restoration-attribution.md",
+      "bytes": 1304,
+      "sha256": "9f7738095e66d454ee3045079b3e03c06d717e1cba267b15e650830472cb0652",
+      "git_blob_sha": "3462019a528bc44e221e0a134e5694cc52006c37"
+    },
+    {
+      "expected_sha": "21cc760fa9de2dcfc63e94c3ee94434213eed7c5",
+      "role": "Proposed reading page preserving the complete pinned archive and primary",
+      "path": "topics/visible-flex-larger-amplitude/log/2026-11-27-session-through-fejer-closed.md",
+      "name": "2026-11-27-session-through-fejer-closed.md",
+      "bytes": 1264,
+      "sha256": "71d86fe4015ffab7a063439bee5715c0c34f788163148973842184b24dcd7e1d",
+      "git_blob_sha": "22d7315ea83be6e532d5561c6dd74ad9f314a47f"
+    },
+    {
+      "expected_sha": "1ae4b9ebe4308faa959109764a52db6b6eacb185",
+      "role": "Proposed reading page preserving the complete pinned archive and primary",
+      "path": "topics/visible-flex-larger-amplitude/log/2026-11-27-session-through-run20-first-input.md",
+      "name": "2026-11-27-session-through-run20-first-input.md",
+      "bytes": 1284,
+      "sha256": "de64978c4a2d670c1b3dcad65815c978fb6baee35debb7c0e420ecaaa8959436",
+      "git_blob_sha": "76e7ac916da94e7d535bb06341d3175cfd399788"
+    },
+    {
+      "expected_sha": "9f49662bce70b6051e4d0194ba1a8ea0ac5853ce",
+      "role": "Proposed reading page preserving the complete pinned archive and primary",
+      "path": "topics/visible-flex-larger-amplitude/log/2026-11-28-session-through-R736.md",
+      "name": "2026-11-28-session-through-R736.md",
+      "bytes": 1364,
+      "sha256": "0c17c90264be8a00b8ee6931e752c096cc599a7d1e90252a2ce558c7f476e2ed",
+      "git_blob_sha": "4393266c4be3e1e897ba23cd499df859506261bb"
+    },
+    {
+      "expected_sha": "2e9979db0cacf213624bda0828e0175415aa0540",
+      "role": "Proposed reading page preserving the complete pinned archive and primary",
+      "path": "topics/visible-flex-larger-amplitude/log/2026-11-28-session-through-run51-source-binding.md",
+      "name": "2026-11-28-session-through-run51-source-binding.md",
+      "bytes": 1296,
+      "sha256": "e05b6aab3a226b37acce81408d14af74ec141ebeaa1a0ac06b54c648d6170082",
+      "git_blob_sha": "6a696b738b167728485b1fcc28ca8f07ef2a1066"
+    },
+    {
+      "expected_sha": "3167eec1cc1b9d14798cc806a20a5439417cb9e5",
+      "role": "Proposed reading page preserving the complete pinned archive and primary",
+      "path": "topics/visible-flex-larger-amplitude/log/2026-11-29-through-R890.md",
+      "name": "2026-11-29-through-R890.md",
+      "bytes": 1200,
+      "sha256": "059ced1a866d3f52b36856ba4ad68ef99f764b7e81f91846c4a0eccd73b6658a",
+      "git_blob_sha": "8ffece4573b464a23c619fd44e9c943595bdabe9"
+    }
+  ],
+  "original_total": 614916,
+  "replacement_total": 9582,
+  "net_before_receipts": 605334
+}

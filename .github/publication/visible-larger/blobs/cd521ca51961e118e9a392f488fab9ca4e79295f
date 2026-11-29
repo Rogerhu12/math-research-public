@@ -1,0 +1,56 @@
+# R979. Three material labels control both nonconstant Gram entries and their true arclength derivatives
+
+Consider a straight interval of the R971 physical meridian at one fixed positive phase and longitude. Its two unit endpoints match the neighboring turns. Embed its entire word in R974 with zero new coefficients. Write \(d>0\) for its actual length, \(b(q)\) for its material start and \(V(q)\) for its world unit tangent. At the material coordinate \(l=b+du\), \(F=C(q)+(l-b(q))V(q)\). The derivative \(F_q\) here and below holds \(l\) fixed. The central transverse coordinate is physical arclength with \(g_{ll}=1\). This proof evaluates just the four nonconstant physical outputs per material label. The longitude coordinate is the same material longitude at initial and deformed phases.
+
+Let \(N\) be a unit vector in the normal plane of \(V\) at the marked longitude. It extends locally by combining the two R974 orthonormal normal fields. Set \(A(u)=N\cdot F_q(b+du,q)\). This is affine because \(\partial_l F_q=V_q\). Assume \(A\) has no zero on \([0,1]\). One sufficient condition uses the actual midpoint \(P=(I-VV^T)F_q(b+d/2,q)\). If \(|P|>d|V_q|/2\), choose \(N=P/|P|\). The inequality \(A(u)\ge |P|-d|V_q|/2>0\) holds throughout the interval, including both joins.
+
+## Exactly six scalar potentials per normal component span the geometric polynomial space
+
+The degree-eleven scalar potential \(J\) and its first two derivatives vanish at \(0,1\). Thus \(J=u^3(1-u)^3H(u)\), with \(\deg H\le5\). This space has dimension six. The six R974 Hermite cardinal potentials are a basis by evaluation of their values and first derivatives at the three interior marked parameters. These are \((1/4,1/2,3/4)\) in the actual diagnostic. The two original lower-order potentials also belong to the same six-dimensional space. The eight separate coefficient rows remain in the design. At nonzero coefficients the coefficient-dependent safety denominator can change along a redundancy, but the normalized shape at any fixed \(q,\alpha\) is still a member of the stated six-dimensional span in each normal component. The new shape at zero words is the unbent reference.
+
+The stated cutoff and six-polynomial span concern the fixed angular longitude. The lower-order potential parameters remain part of the complete frozen coefficient identity. Their nonlinear normalization is included in the actual solver.
+
+At zero new words, each curvature scale is a smooth strictly positive multiplier for \(d>0,\alpha>0\). The squared out-of-plane integral, normalized arclength perturbation and four anchor payments have zero first variation. Hence a raw value and slope can realize any \(h,h_q\) at the one longitude, in each selected scalar mode and normal component. In the warped angular family this uses that the longitude map has strictly positive derivative. Its derivative is at least \(1-.16-2(.075)=.69\). A temporal constant and degree-one angular sine/cosine together with the angular constant give independently prescribed value and first derivative at this longitude. The actual upper bound on each column's finite amplitude remains part of its formula.
+
+For a single potential \(J\), the variation of the world position is \(2dhJ(u)N\). Differentiation at fixed material label gives the R974 mixed-row formula, including the variation of both the moving start and length,
+\[
+ \dot g_{lq}=2h[A(u)J'(u)-A'J(u)],\qquad
+ \partial_l\dot g_{lq}=\frac{2h}{d}A(u)J''(u).
+\]
+The second identity differentiates the first at the same \(q\) using \(A''=0\). It also follows from the exact unit-speed identity \(\partial_l g_{lq}=F_{ll}\cdot F_q\). The first three Gram entries are differentiated from the actual \(F\), so \(g_{ll}=1\) and its derivative in \(l\) both have identically zero variations.
+
+Write \(W=AJ'-A'J\) and choose three distinct interior parameters \(u_1,u_2,u_3\). Suppose the six mixed values and arclength slopes vanish. The three interior marks are double zeros of \(W\), since \(W'=AJ''\). The endpoint triple zeros of \(J\) imply double zeros of \(W\) at both endpoints. Therefore with \(\Pi=u(u-1)\prod_{j=1}^3(u-u_j)\) one has \(W=\Pi^2(c_0+c_1u)\). The zero boundary values of \(J/A\) yield \(\int_0^1 W/A^2\,du=0\). If \(A\) is constant, \(W\) has degree at most ten, so \(c_1=0\) and strict positivity of the weight forces \(c_0=0\). For nonconstant \(A\), let \(s\notin[0,1]\) be its real root. A nonzero \(W\) would require \(c_1\ne0\) and the root \(t=-c_0/c_1\) would be a positive-weight average of \(u\), strictly between 0 and 1. But \(W'(s)=A(s)J''(s)=0\) requires
+\[
+ t=s+\frac{\Pi(s)}{2\Pi'(s)} .
+\]
+For \(s>1\), \(\Pi'(s)/\Pi(s)\) is a sum of five positive reciprocals and \(t>s>1\); for \(s<0\) they are all negative and \(t<s<0\). In either case there is a contradiction. Thus \(W=0\) and \(J/A\) is constant, hence \(J=0\). The six value-word directions give an invertible six-by-six map to the three mixed values and three mixed slopes.
+
+Next hold \(h=0\) at the longitude while varying \(h_q\). Then \(\dot F_l=0,\ \dot F_q=2d h_q JN\), and the two mixed observations vanish identically as functions of \(u\). The two angular observations on these six pure-slope directions are
+\[
+ \dot g_{qq}=4d h_q AJ,\qquad \partial_l\dot g_{qq}=4h_q(AJ)' .
+\]
+If both vanish at the three interior marks, \(J\) and \(J'\) vanish at each mark because \(A\ne0\). Together with the endpoint triples this would give a polynomial of degree at least twelve unless \(J=0\). This second block is invertible. The contributions of the preceding value directions to the angular observations may be nonzero; they do not change block-triangular rank. The twelve outputs \((g_{lq},\partial_l g_{lq},g_{qq},\partial_l g_{qq})\) at the three labels therefore have a rank-twelve differential. The twelve independent raw coefficient combinations belong to the same captured material word. Four true anchor constraints, the exact arclength inverse and fixed initial metric are all retained. The inverse function theorem gives an open attainable neighborhood in this particular twelve-dimensional target. It gives neither a numerical lower bound on its radius nor simultaneous control at other longitudes.
+
+## The two observed straight baselines
+
+The source is the natural complete Run120/08 stage at actual source fdfce2f0b9325a6da2f94f94c87fd903388b6c52, long-gc, original seed 87683. The published finite receipt at main 70b50d3d300bfefebc6804c321c883c50616ed58 has path notes/run120-null-moment-straight-intervals-long-gc-46272412520-1.json, Git 0050ed81cb8e06ffd6b6fff2aa2cd19ae3b7b273, 40517 bytes, SHA256 bbfecbb261589e8c98a37309d1cb4a20eb52bb38120ef7ac378f88081dc913ec. Read /scientific_documents/current_actual_nonplanar_response/stage-08-return.json/three_material_labels/inner/worst/mixed_lower and the matching /outer/worst/mixed_lower. The original stage report is 217234 bytes, SHA256 19e5f5bdccaaa3cd8dcc92bf3bb19bf1fe60f733abdafc9fb727cf6bd41c91be. The frozen physical point digest is a5e0c2b796e453e78a4888e251ac2fedcb8d94c5f968a53287db27b6510bb8e1.
+
+Both triples have phase .5, material longitude 3.1860985495156484. Inner dwell 0 returns \(d=.3442482936734869\), labels .11206207341837172, .19812414683674345, .2841862202551152, midpoint \(g_{qq}=.5350222082554085,\ g_{lq}=-8.98885257566457\,10^{-19}\). Outer dwell 5 returns \(d=.3439206416625901\), labels .6760595187530575, .7620396791687051, .8480198395843526, midpoint \(g_{qq}=4.748717150348478,\ g_{lq}=-4.175721418362886\,10^{-18}\). Both return \(|V_q|^2=.9413955555111255\). With unit \(F_l\), \(|P|^2=g_{qq}-g_{lq}^2\). The printed values give lower margins \(A>.56\) and \(A>2.00\), using \(d<.345,\ |V_q|<.971\). These inequalities have slack at the recorded precision. The polynomial-rank conclusion is exact under the stated strict regularity hypotheses; the displayed witness values are finite physical observations, not an interval-arithmetic enclosure of the original entire spatial solve. At the Run120 point the additional common rotation and the new curved-interval coefficients are set to zero in the embedding. This identifies this physical reference even though an unrelated Run122 coarse start may choose a different old word. The two physical lips have independent coefficient rows and the two local rank statements can hold together. The large previously measured discrepancies, the global tensor over every angle and phase, remaining curvature and reach still require their own solution.
+
+## Direct formulas used for the five-row computation
+
+The actual same-label differences in the computation are calculated from both physical six-jets, each on the same material label \((l,q)\). With \(T=F_l,\ E=F_q,\ B=F_{ll},\ C=F_{lq}\), the five observations are
+\[
+ T\cdot T,\quad T\cdot E,\quad E\cdot E,\quad B\cdot E+T\cdot C,\quad 2E\cdot C.
+\]
+For an arbitrary true shape variation, differentiate all products by the product rule, including the phase-zero six-jet in every difference. The axial entry is retained as an independent discrepancy in the finite evaluation. For an exact unit-speed field it equals one before and after, and its shape variation is zero. A word-direction derivative of the curved position differentiates the full signed polynomial displacement, the four-anchor solve and the moving material inverse. This high-dimensional solve is distinct from the twelve-dimensional geometric rank proof. Neither omitting a velocity derivative nor substituting a prescribed tangent for a true position derivative gives these observations.
+
+## Four-anchor covariance in the curved field
+
+For clarity, R974 also permits a single conservative number to be propagated from R971's *four-anchor* unscaled covariance estimate. The mean unit tangent on each curved interval is \(k_i V_i\), where \(0\le 1-k_i\le\delta\le sc/32\), \(c=\cos\theta,\ s=\sin\theta\). Conditional on this interval, Jensen's inequality in any unit projection bounds the second moment around the full true mean from below by its interval mean contribution. Minimizing the sum of four squared differences over the scalar projected mean yields a lower bound \(\min_i\widehat d_i\,\sigma_{\min}^2(PB)/L\), with \(P=I-\mathbf1\mathbf1^T/4\) and \(B\) the four rows \(k_iV_i^T\). The unperturbed four rows \(B_0\) have centered scatter \(\operatorname{diag}(2,c^2,2s^2)\) in their common frame. In the R910 parameter range \(\sigma_{\min}(PB_0)=\sqrt2\,s\). Orthogonal rotations preserve that value and \(\|P(B-B_0)\|_2\le \|B-B_0\|_F\le 2\delta\). Since the material anchor lengths retain \(14/15\),
+\[
+ \frac{\min_i\widehat d_i\,\sigma_{\min}^2(PB)}
+      {\min_i d_i\,\sigma_{\min}^2(PB_0)}
+ \ge\frac{14}{15}\left(1-\frac{c}{16\sqrt2}\right)^2>\frac45 .
+\]
+Consequently the explicitly four-anchor lower estimates \(2.65\,10^{-8}\) and \(1.9875\,10^{-8}\) correspond to the conservative new lower estimates \(2.12\,10^{-8}\) and \(1.59\,10^{-8}\), with their original respective premise and scope. The entire curved field also reports a separately measured covariance. The estimate uses the current physical length measure, integrates across each curved interval and does not identify sampled quadrature values with certified covariance estimates.

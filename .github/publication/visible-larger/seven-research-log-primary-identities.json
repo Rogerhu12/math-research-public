@@ -1,0 +1,134 @@
+{
+  "scope": "Read-only name, complete UTF-8 bytes and historical primary comparison; the full previously published log files remain accessible from the pinned archive and primary paths. This is not a current-usage audit or a replacement authorization.",
+  "archive_tree_snapshot_head": "a8a4bd8907019b1fb0ad171551cb3c74c73ca50e",
+  "rows": [
+    {
+      "archive_path": "topics/visible-flex-larger-amplitude/log/2026-11-26-astra-e4e2a2bf-1905-through-20261127-0005.md",
+      "archive_head": "a8a4bd8907019b1fb0ad171551cb3c74c73ca50e",
+      "archive_bytes": 41877,
+      "archive_git": "1fbe980360dbf1681bd96a1d40358a66e26addd2",
+      "archive_sha256": "47443a778f7af8d02d2bea10382fcf5eb6460fde98d40221f4f0187113e78a69",
+      "rotation_commit": "49c77bf9016d5a73c76e0cf112f7362bbd72775a",
+      "before_rotation_main": "77f0c12b569065641e6bbcc6249c82d137e585bc",
+      "primary_path": "topics/visible-flex-larger-amplitude/log.md",
+      "primary_bytes": 97495,
+      "primary_git": "04fc705d104ecb7d25e02779f294be1642ff5921",
+      "primary_sha256": "bf6b7d77e6e19ec7ec1c3e8f31b8712515c55a91252e14e6931b787e7fa8c4c6",
+      "relation": {
+        "kind": "complete contiguous 59-entry excerpt with original administrative preface",
+        "also_pinned_primary_head": "72c29bbf0173a00e235c0e32476101bdf357c368",
+        "archived_prefix_utf8_bytes": 469,
+        "archived_prefix_sha256": "595d1e63bc3a0375083260ac5daea9ac7a95731d7ced5c2406c919a79d59a634",
+        "archived_body_primary_byte_range_half_open": [
+          37689,
+          79097
+        ],
+        "archived_body_bytes": 41408,
+        "archived_body_sha256": "029b660abf61d039e721d34f8ebaaf7369dfb8b26126f1dcb53df523b0a36a7d",
+        "entire_archive_contains_its_complete_469_byte_preface_and_body": true
+      }
+    },
+    {
+      "archive_path": "topics/visible-flex-larger-amplitude/log/2026-11-26-resume-through-restoration-attribution.md",
+      "archive_head": "a8a4bd8907019b1fb0ad171551cb3c74c73ca50e",
+      "archive_bytes": 93750,
+      "archive_git": "8757677b44525e99db07118b02e68c193146bcc3",
+      "archive_sha256": "07302494a53d14c4a89daca9390e500c442ca02dd4d3a9d265e12c615d79ae61",
+      "rotation_commit": "e010fe190dd26d822850a862bf2977b008cf56f6",
+      "before_rotation_main": "92d43f4eec2abb934d781b941428d81fe136b38f",
+      "primary_path": "topics/visible-flex-larger-amplitude/log.md",
+      "primary_bytes": 93750,
+      "primary_git": "8757677b44525e99db07118b02e68c193146bcc3",
+      "primary_sha256": "07302494a53d14c4a89daca9390e500c442ca02dd4d3a9d265e12c615d79ae61",
+      "relation": {
+        "kind": "byte-for-byte copy of complete primary"
+      }
+    },
+    {
+      "archive_path": "topics/visible-flex-larger-amplitude/log/2026-11-27-session-through-fejer-closed.md",
+      "archive_head": "a8a4bd8907019b1fb0ad171551cb3c74c73ca50e",
+      "archive_bytes": 96562,
+      "archive_git": "21cc760fa9de2dcfc63e94c3ee94434213eed7c5",
+      "archive_sha256": "51b80a28516e38f3f23168aaa1a992022a6cf563729aea49aee54b43f5bdc85b",
+      "rotation_commit": "5fcddc1c8a2f55303df862c47d5c362c173aadaa",
+      "before_rotation_main": "a20c1446867982b8c85c89a4147c712d7160ac15",
+      "primary_path": "topics/visible-flex-larger-amplitude/log.md",
+      "primary_bytes": 96562,
+      "primary_git": "21cc760fa9de2dcfc63e94c3ee94434213eed7c5",
+      "primary_sha256": "51b80a28516e38f3f23168aaa1a992022a6cf563729aea49aee54b43f5bdc85b",
+      "relation": {
+        "kind": "byte-for-byte copy of complete primary"
+      }
+    },
+    {
+      "archive_path": "topics/visible-flex-larger-amplitude/log/2026-11-27-session-through-run20-first-input.md",
+      "archive_head": "a8a4bd8907019b1fb0ad171551cb3c74c73ca50e",
+      "archive_bytes": 92173,
+      "archive_git": "1ae4b9ebe4308faa959109764a52db6b6eacb185",
+      "archive_sha256": "c1a281db6609adb79a158737be67e82075e228b072b151b0a29964ac9481f741",
+      "rotation_commit": "f24a0648acca6a5cf9319e963b34c314ad05bf52",
+      "before_rotation_main": "7a8c068ac39f7f7697192139be5d6afdba7e4a68",
+      "primary_path": "topics/visible-flex-larger-amplitude/log.md",
+      "primary_bytes": 92173,
+      "primary_git": "1ae4b9ebe4308faa959109764a52db6b6eacb185",
+      "primary_sha256": "c1a281db6609adb79a158737be67e82075e228b072b151b0a29964ac9481f741",
+      "relation": {
+        "kind": "byte-for-byte copy of complete primary"
+      }
+    },
+    {
+      "archive_path": "topics/visible-flex-larger-amplitude/log/2026-11-28-session-through-R736.md",
+      "archive_head": "a8a4bd8907019b1fb0ad171551cb3c74c73ca50e",
+      "archive_bytes": 95536,
+      "archive_git": "9f49662bce70b6051e4d0194ba1a8ea0ac5853ce",
+      "archive_sha256": "fa73025c4ac90272f5a6de23655010304188d7408cbfe1c947f421b99694df90",
+      "rotation_commit": "0f3363acd7fe23b40daa4ffde3a5f3e7f7055cc6",
+      "before_rotation_main": "f9ff5a8685fad08bf1fce295a17325fc51ce2625",
+      "primary_path": "topics/visible-flex-larger-amplitude/log.md",
+      "primary_bytes": 95533,
+      "primary_git": "7dd6137958a319b20b8f248abd4090ed77b8bc5f",
+      "primary_sha256": "cbd1320718ec540906eb1367e6a6fc3738fef8470af2bc239afc87128b615d90",
+      "relation": {
+        "kind": "single relative-link prefix correction",
+        "first_archive_git": "7dd6137958a319b20b8f248abd4090ed77b8bc5f",
+        "new_archive_on_main": "385eef338934b875af8d5eb9cffa6bceaeeddb58",
+        "one_based_line": 3,
+        "from": "(notes/2026-11-28-log-archive-through-ret71.md)",
+        "to": "(../notes/2026-11-28-log-archive-through-ret71.md)",
+        "additional_utf8_bytes": 3
+      }
+    },
+    {
+      "archive_path": "topics/visible-flex-larger-amplitude/log/2026-11-28-session-through-run51-source-binding.md",
+      "archive_head": "a8a4bd8907019b1fb0ad171551cb3c74c73ca50e",
+      "archive_bytes": 98684,
+      "archive_git": "2e9979db0cacf213624bda0828e0175415aa0540",
+      "archive_sha256": "03c819a4c86710d21d7833292b73f94762d210f90768a478d1fe3f2883c02a24",
+      "rotation_commit": "4b0c2b0fa772c18af608fd976064656930fbe63e",
+      "before_rotation_main": "949f09ab8fa42f99f9c27367ad11a25bb843fda4",
+      "primary_path": "topics/visible-flex-larger-amplitude/log.md",
+      "primary_bytes": 98684,
+      "primary_git": "2e9979db0cacf213624bda0828e0175415aa0540",
+      "primary_sha256": "03c819a4c86710d21d7833292b73f94762d210f90768a478d1fe3f2883c02a24",
+      "relation": {
+        "kind": "byte-for-byte copy of complete primary"
+      }
+    },
+    {
+      "archive_path": "topics/visible-flex-larger-amplitude/log/2026-11-29-through-R890.md",
+      "archive_head": "a8a4bd8907019b1fb0ad171551cb3c74c73ca50e",
+      "archive_bytes": 96334,
+      "archive_git": "3167eec1cc1b9d14798cc806a20a5439417cb9e5",
+      "archive_sha256": "eb8091ccbcb585a26915a6c8ebd0372e4a8bc404bdf7bd714635861bc6b54dd1",
+      "rotation_commit": "b1114896642b175f3bb67a83e93b2defa9d0bfb8",
+      "before_rotation_main": "2951139b3918f8cecb56fffc9bdbf9a6b3dce15b",
+      "primary_path": "topics/visible-flex-larger-amplitude/log.md",
+      "primary_bytes": 96334,
+      "primary_git": "3167eec1cc1b9d14798cc806a20a5439417cb9e5",
+      "primary_sha256": "eb8091ccbcb585a26915a6c8ebd0372e4a8bc404bdf7bd714635861bc6b54dd1",
+      "relation": {
+        "kind": "byte-for-byte copy of complete primary"
+      }
+    }
+  ]
+}

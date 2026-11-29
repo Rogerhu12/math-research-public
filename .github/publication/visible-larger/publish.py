@@ -829,14 +829,214 @@ def nav_replacement_delta(repo,item,head,when):
     return {dest:data},blocked
 
 
+# The four-log baseline and this delta use their own literal namespace. The
+# single audited receipt is supplied by the publication item after its real run.
+FOUR_PAGE_IDENTITIES = [["log-archive-before-1930-2026-11-14.md","66aba2d1486dd193474e062aae05bb1c841c9981",1243,"3aee6bae2b8b04f66154e89f20308d76589ce082","595bbfcdd0a58c324a088d4c4e9d19bbde451e3c5852c81fab746260ba1e9f70"],["log-archive-before-request17-2026-11-14.md","2914d103ff055a7dc2422d8b7e182dcb3ec6a2e5",1267,"5c849d9c8df3ff8ce8743649d6cd59d4f12c53e0","f1aecfc6522e6660433d8d3cf29956816340e9981c48a0db5016f61c09d8ce40"],["log-checkpoint-before-R431.md","83a22ad53209cf2d7f284384b043c48cfce4070b",1368,"38218869491b6ae94e86495a1c231249ba2ae6ff","33c0bec19df04bf1966a39265c694f1a29aee813468cdad19c4d585e0bc699c8"],["log-through-R478-2026-11-16.md","4ced3974068226e6c64a7eec331b6b587a762363",1444,"47ac9675821e33a97836a07eb93159024e82dc6f","0c1bd282f64c9764c2ed0b654a1c827ea70f937af81b703d816c247c1c1162f9"]]
+FOUR_DELTA_RECEIPT = TOPIC+"notes/2026-11-29-four-historical-log-navigation-replacement-delta.json"
+four_delta_cache = {}
+
+
+def four_nav_delta(repo,item,head,when):
+    cfg=item.get("guard_four_historical_log_replacements")
+    if cfg is None:
+        return {},False
+    if (set(item)!={"id","message","files","guard_four_historical_log_replacements"}
+            or set(cfg)!={"baseline","receipt_path"} or cfg["receipt_path"]!=FOUR_DELTA_RECEIPT
+            or file_at(repo,head,FOUR_DELTA_RECEIPT) is not None):
+        raise ValueError("the four-page item requires four exact files and a new separate delta receipt")
+    files=item["files"]
+    supplied=sorted((f["path"],f.get("expected_sha"),f["bytes"],f["git_blob_sha"],f["sha256"]) for f in files)
+    expected=sorted((TOPIC+n,old,size,oid,digest) for n,old,size,oid,digest in FOUR_PAGE_IDENTITIES)
+    if supplied!=expected or any(file_at(repo,head,n)!=old for n,old,_,_,_ in expected):
+        raise ValueError("one of the four original archives or its proposed whole navigation page changed")
+    bound=cfg["baseline"]
+    if (set(bound)!={"path","bytes","sha256","git_blob_sha"} or bound["path"]!=FOUR_LOG_RECEIPT
+            or not 0<bound["bytes"]<30000 or file_at(repo,head,FOUR_LOG_RECEIPT)!=bound["git_blob_sha"]):
+        raise ValueError("the root-approved four-log baseline receipt is missing or changed")
+    body=identity(call(repo,"cat-file","blob",bound["git_blob_sha"]).stdout,bound)
+    base=json.loads(body)
+    start=base["head"]
+    four_history_commit(repo,start)
+    if (base["schema"]!="four-historical-log-current-tracked-literal-references-v1" or base["complete"] is not True
+            or line(repo,"rev-parse",start+"^{tree}")!=base["tree"]):
+        raise ValueError("invalid four-log baseline or original Git tree")
+    # The source constants, rather than unverified metadata in that receipt,
+    # determine all sixteen exact literal bytes.
+    words=[]
+    for i,(name,size,oid,digest,*_) in enumerate(FOUR_LOG_SOURCES):
+        if base["candidates"][i][:5]!=[i+1,TOPIC+name,size,oid,digest]:
+            raise ValueError("four-log baseline candidate mismatch")
+        words.extend(v.encode("ascii") for v in (TOPIC+name,name,oid,digest))
+    signature=sha(b"\0".join(words))
+    if signature!="8d15f40236d8eaae899c375155f60c91349bb15864276f8f7616cc18ea3c2931" or base["ordered_literal_bytes_sha256"]!=signature:
+        raise ValueError("four-log word identity mismatch")
+    pattern=re.compile(b"|".join(map(re.escape,words)))
+    retain=max(map(len,words))-1
+    def historical(path,oid,size,digest,hits):
+        return (path==FOUR_HISTORY_RECEIPT and oid==FOUR_HISTORY_OID and size==4809 and digest==FOUR_HISTORY_SHA256
+                and [(r[0],r[1]) for r in hits]==[(8,2989),(9,3026),(10,3067),(11,3116)])
+    old_unexpected=[]
+    for i,(path,mode,oid,size,digest,md,hits) in enumerate(base["matched_files"]):
+        if md!=path.lower().endswith((".md",".markdown")):
+            raise ValueError("four-log original file classification mismatch")
+        if not md and not historical(path,oid,size,digest,hits):
+            old_unexpected.append(i)
+    if old_unexpected!=base["other_non_markdown_rows"]:
+        raise ValueError("four-log baseline classifications disagree")
+    tree=line(repo,"rev-parse",head+"^{tree}")
+    fields=call(repo,"diff-tree","-r","--raw","-z","--no-commit-id","--no-abbrev",
+                "--no-renames",base["tree"],tree,"--").stdout.split(b"\0")
+    if fields[-1]!=b"" or len(fields)%2!=1:
+        raise ValueError("unexpected four-log raw changed-tree listing")
+    rows=[]
+    rejected=[]
+    for header,pathbytes in zip(fields[:-1:2],fields[1::2]):
+        oldmode,mode,previous,oid,status=header.decode("ascii").removeprefix(":").split()
+        path=os.fsdecode(pathbytes)
+        row=[path,status,previous,None if mode=="000000" else oid,mode,None,None,None,[]]
+        if mode in ("100644","100755","120000"):
+            if oid not in four_delta_cache:
+                four_delta_cache[oid]=direct_nav_blob(repo,oid,words,pattern,retain,keep_digest=True)
+            size,digest,hits=four_delta_cache[oid]
+            md=path.lower().endswith((".md",".markdown"))
+            row[5:]=[size,digest,md,hits]
+            exempt=(path==FOUR_LOG_RECEIPT and oid==bound["git_blob_sha"] and size==bound["bytes"] and digest==bound["sha256"])
+            if hits and not md and not exempt and not historical(path,oid,size,digest,hits):
+                rejected.append(len(rows))
+        elif mode not in ("000000","160000"):
+            raise ValueError("unexpected changed tracked mode "+mode)
+        rows.append(row)
+    blocked=bool(old_unexpected or rejected)
+    def canonical(value):
+        return json.dumps(value,ensure_ascii=True,separators=(",",":")).encode("ascii")+b"\n"
+    receipt=dict(schema="four-historical-log-delta-and-replacement-decision-v1",
+        head=head,tree=tree,actual_pull_utc=when,baseline_head=start,baseline_tree=base["tree"],baseline_receipt=bound,
+        ordered_literal_bytes_sha256=signature,baseline_non_md_blockers=old_unexpected,changed_count=len(rows),
+        blocked=blocked,delta_blocker_count=len(rejected),delta_blocker_indices=rejected,
+        columns=["path","delta_status","old_object","current_object","current_mode","current_bytes","current_sha256","markdown","addresses"],
+        all_rows_sha256=sha(canonical(rows)),rows=rows,rows_inline=True,
+        decision="record only; four files suppressed" if blocked else "four pinned reading pages permitted at this pull head",
+        scope="Full raw recursive tree diff with renames disabled. Tracked regular and symlink bytes are searched. New non-Markdown references may only be the exact baseline itself or the four already documented offsets of the fixed first-five receipt. Indexes are zero-based; see baseline for literal IDs and address units.")
+    data=canonical(receipt)
+    if len(data)>=30000:
+        # Count, bounded concrete evidence, full identity and deterministic
+        # reconstruction are retained even when a busy upstream tree is large.
+        receipt.update(rows_inline=False,rows=None,delta_blocker_indices=None,
+            blocker_index_list_sha256=sha(canonical(rejected)),
+            first_delta_blocker=(dict(index=rejected[0],path=rows[rejected[0]][0],oid=rows[rejected[0]][3],
+                hit_count=len(rows[rejected[0]][8]),first_hit=rows[rejected[0]][8][0]) if rejected else None),
+            reconstruction="Use the two recorded trees with git diff-tree -r --raw -z --no-commit-id --no-abbrev --no-renames; apply the published sixteen-literal scanner to changed blobs, preserve returned order, encode rows using compact ensure_ascii=True JSON followed by LF. The digest above binds every identity and matching address.")
+        data=canonical(receipt)
+    if len(data)>=30000:
+        raise ValueError("four-log delta receipt exceeds its size bound")
+    emit("four_historical_logs_delta",head=head,changed=len(rows),original_blockers=len(old_unexpected),new_blockers=len(rejected))
+    return {FOUR_DELTA_RECEIPT:data},blocked
+
+
+# Historical identity and current read-only consumer scan for seven rotated work logs.
+SEVEN_RECEIPT = TOPIC+"notes/2026-11-29-seven-rotated-work-logs-current-reference-audit.json"
+SEVEN_SNAPSHOT = "a8a4bd8907019b1fb0ad171551cb3c74c73ca50e"
+SEVEN_SOURCES = [["log/2026-11-26-astra-e4e2a2bf-1905-through-20261127-0005.md",41877,"1fbe980360dbf1681bd96a1d40358a66e26addd2","47443a778f7af8d02d2bea10382fcf5eb6460fde98d40221f4f0187113e78a69","77f0c12b569065641e6bbcc6249c82d137e585bc",97495,"04fc705d104ecb7d25e02779f294be1642ff5921","bf6b7d77e6e19ec7ec1c3e8f31b8712515c55a91252e14e6931b787e7fa8c4c6"],["log/2026-11-26-resume-through-restoration-attribution.md",93750,"8757677b44525e99db07118b02e68c193146bcc3","07302494a53d14c4a89daca9390e500c442ca02dd4d3a9d265e12c615d79ae61","92d43f4eec2abb934d781b941428d81fe136b38f",93750,"8757677b44525e99db07118b02e68c193146bcc3","07302494a53d14c4a89daca9390e500c442ca02dd4d3a9d265e12c615d79ae61"],["log/2026-11-27-session-through-fejer-closed.md",96562,"21cc760fa9de2dcfc63e94c3ee94434213eed7c5","51b80a28516e38f3f23168aaa1a992022a6cf563729aea49aee54b43f5bdc85b","a20c1446867982b8c85c89a4147c712d7160ac15",96562,"21cc760fa9de2dcfc63e94c3ee94434213eed7c5","51b80a28516e38f3f23168aaa1a992022a6cf563729aea49aee54b43f5bdc85b"],["log/2026-11-27-session-through-run20-first-input.md",92173,"1ae4b9ebe4308faa959109764a52db6b6eacb185","c1a281db6609adb79a158737be67e82075e228b072b151b0a29964ac9481f741","7a8c068ac39f7f7697192139be5d6afdba7e4a68",92173,"1ae4b9ebe4308faa959109764a52db6b6eacb185","c1a281db6609adb79a158737be67e82075e228b072b151b0a29964ac9481f741"],["log/2026-11-28-session-through-R736.md",95536,"9f49662bce70b6051e4d0194ba1a8ea0ac5853ce","fa73025c4ac90272f5a6de23655010304188d7408cbfe1c947f421b99694df90","f9ff5a8685fad08bf1fce295a17325fc51ce2625",95533,"7dd6137958a319b20b8f248abd4090ed77b8bc5f","cbd1320718ec540906eb1367e6a6fc3738fef8470af2bc239afc87128b615d90"],["log/2026-11-28-session-through-run51-source-binding.md",98684,"2e9979db0cacf213624bda0828e0175415aa0540","03c819a4c86710d21d7833292b73f94762d210f90768a478d1fe3f2883c02a24","949f09ab8fa42f99f9c27367ad11a25bb843fda4",98684,"2e9979db0cacf213624bda0828e0175415aa0540","03c819a4c86710d21d7833292b73f94762d210f90768a478d1fe3f2883c02a24"],["log/2026-11-29-through-R890.md",96334,"3167eec1cc1b9d14798cc806a20a5439417cb9e5","eb8091ccbcb585a26915a6c8ebd0372e4a8bc404bdf7bd714635861bc6b54dd1","2951139b3918f8cecb56fffc9bdbf9a6b3dce15b",96334,"3167eec1cc1b9d14798cc806a20a5439417cb9e5","eb8091ccbcb585a26915a6c8ebd0372e4a8bc404bdf7bd714635861bc6b54dd1"]]
+SEVEN_WORDS_SHA = "0712a44444b08961ed0bee3d7d307cce6ae0167a01865f60a6fd82565054a0ab"
+seven_scan_cache = {}
+
+
+def seven_rotation_copy(i,copy,primary):
+    if i==0:
+        return (len(copy[:469])==469 and copy[469:]==primary[37689:79097]
+                and sha(copy[469:])=="029b660abf61d039e721d34f8ebaaf7369dfb8b26126f1dcb53df523b0a36a7d")
+    if i==4:
+        old=b"(notes/2026-11-28-log-archive-through-ret71.md)"
+        lines=primary.splitlines(keepends=True)
+        if lines[2].count(old)!=1:
+            return False
+        lines[2]=lines[2].replace(old,b"(../notes/2026-11-28-log-archive-through-ret71.md)")
+        return copy==b"".join(lines)
+    return copy==primary
+
+
+def audit_seven_rotated_logs(repo,item,head,when):
+    global nav_scan_cache
+    cfg=item.get("seven_rotated_log_reference_audit")
+    if cfg is None:
+        return {}
+    if (set(item)!={"id","message","seven_rotated_log_reference_audit"} or cfg!={"receipt_path":SEVEN_RECEIPT}
+            or file_at(repo,head,SEVEN_RECEIPT) is not None):
+        raise ValueError("the seven-log audit has one new receipt as its only changed file")
+    tracked,gitlinks=nav_tree(repo,head)
+    four_history_commit(repo,SEVEN_SNAPSHOT)
+    candidates=[]
+    words=[]
+    for i,(relative,size,oid,digest,commit,psize,poid,pdigest) in enumerate(SEVEN_SOURCES):
+        path=TOPIC+relative
+        if tracked.get(path)!=("100644",oid) or file_at(repo,SEVEN_SNAPSHOT,path)!=oid:
+            raise ValueError("seven-log snapshot or current archive changed: "+path)
+        four_history_commit(repo,commit)
+        if file_at(repo,commit,TOPIC+"log.md")!=poid:
+            raise ValueError("seven-log primary identity differs: "+relative)
+        copy=identity(call(repo,"cat-file","blob",oid).stdout,{"bytes":size,"sha256":digest,"git_blob_sha":oid})
+        primary=identity(call(repo,"cat-file","blob",poid).stdout,{"bytes":psize,"sha256":pdigest,"git_blob_sha":poid})
+        if not seven_rotation_copy(i,copy,primary):
+            raise ValueError("seven-log historical relation failed: "+relative)
+        candidates.append([i+1,path,size,oid,digest,SEVEN_SNAPSHOT,commit,TOPIC+"log.md",psize,poid,pdigest,
+            "469-byte preface plus exact primary bytes [37689,79097)" if i==0 else
+            "line 3 adds ../ to the single ret71 link" if i==4 else "identical bytes"])
+        words.extend(x.encode("ascii") for x in (path,relative,PurePosixPath(relative).name,oid,digest))
+    if len(set(words))!=35 or sha(b"\0".join(words))!=SEVEN_WORDS_SHA:
+        raise ValueError("seven-log administrative literal identity mismatch")
+    pattern=re.compile(b"|".join(map(re.escape,words)))
+    retain=max(map(len,words))-1
+    distinct={oid for _,oid in tracked.values()}
+    if len(distinct-seven_scan_cache.keys())>256:
+        previous_cache=nav_scan_cache
+        try:
+            nav_scan_cache=seven_scan_cache
+            scan_nav_archive(repo,head,tracked,words,pattern,retain)
+        finally:
+            nav_scan_cache=previous_cache
+    for oid in sorted(distinct-seven_scan_cache.keys()):
+        seven_scan_cache[oid]=direct_nav_blob(repo,oid,words,pattern,retain)
+    rows=[];historical=[];other=[];addresses=0
+    for path,(mode,oid) in tracked.items():
+        size,digest,hits=seven_scan_cache[oid]
+        if not hits:
+            continue
+        md=path.lower().endswith((".md",".markdown"))
+        if not md:
+            group=historical if (path==FOUR_HISTORY_RECEIPT and oid==FOUR_HISTORY_OID and size==4809
+                and digest==FOUR_HISTORY_SHA256 and [(h[0],h[1]) for h in hits]==[(20,3445),(21,3482),(22,3486)]) else other
+            group.append(len(rows))
+        rows.append([path,mode,oid,size,digest,md,hits]);addresses+=len(hits)
+    result=dict(schema="seven-rotated-work-log-current-tracked-literal-references-v1",complete=True,
+        actual_pull_utc=when,head=head,tree=line(repo,"rev-parse",head+"^{tree}"),
+        administrative_run=os.environ.get("GITHUB_RUN_ID"),attempt=os.environ.get("GITHUB_RUN_ATTEMPT"),
+        candidate_columns=["number","path","bytes","git_blob","sha256","archive_commit","primary_commit","primary_path",
+                           "primary_bytes","primary_git_blob","primary_sha256","verified_relation"],
+        candidates=candidates,ordered_literal_bytes_sha256=SEVEN_WORDS_SHA,
+        literal_encoding="For each candidate in listed order: repository path, topic-relative path, basename, Git blob, SHA256. ASCII with one NUL between neighboring literals and no trailing NUL; the first literal has id 0.",
+        all_tracked_blob_paths=len(tracked),unique_verified_blobs=len(distinct),gitlinks=gitlinks,
+        matched_file_count=len(rows),literal_addresses=addresses,known_historical_receipt_rows=historical,
+        other_non_markdown_rows=other,match_columns=["path","mode","git_blob","bytes","sha256","markdown","addresses"],
+        address_columns=["literal_id","zero_based_byte_offset","one_based_line","one_based_byte_column"],matched_files=rows,
+        scope="This is a literal audit of the named current Git tree, including symlink target bytes. The exact 4809-byte first-five audit has three R736 filename literals in its historical Markdown-referrer row. Every other matched non-Markdown file is reported separately, regardless of purpose or directory. External/untracked or constructed references and decompressed content lie outside this literal search; this item changes no historical entry file.")
+    data=(json.dumps(result,ensure_ascii=True,separators=(",",":"))+"\n").encode("ascii")
+    if len(data)>=30000:
+        raise ValueError("complete seven-log read-only receipt exceeds 29999 bytes")
+    emit("seven_rotated_log_references",head=head,files=len(rows),addresses=addresses,historical=len(historical),other_non_md=len(other))
+    return {SEVEN_RECEIPT:data}
+
+
 def install(repo,item,head,when):
     changes,formatted_names=install_formats(repo,item,head,when)
     changes.update(completed_publication_log(repo,item,head,when))
     changes.update(administrative_nav_audit(repo,item,head,when))
     changes.update(audit_four_log_references(repo,item,head,when))
+    changes.update(audit_seven_rotated_logs(repo,item,head,when))
     delta_receipt,blocked=nav_replacement_delta(repo,item,head,when)
     changes.update(delta_receipt)
-    if blocked:
+    four_changes,four_blocked=four_nav_delta(repo,item,head,when)
+    changes.update(four_changes)
+    if blocked or four_blocked:
         item={**item,"files":[],"edits":[]}
     for f in item.get("files",[]):
         name=path_ok(f["path"])
@@ -934,10 +1134,14 @@ def main():
             paths.add(path_ok(item["publication_job_log"]["path"]))
         if "format_json" in item:
             paths.add(path_ok(item["format_json"]["receipt_path"]))
+        if "seven_rotated_log_reference_audit" in item:
+            paths.add(path_ok(item["seven_rotated_log_reference_audit"]["receipt_path"]))
         if "four_historical_log_reference_audit" in item:
             paths.add(path_ok(item["four_historical_log_reference_audit"]["receipt_path"]))
         if "administrative_nav_reference_audit" in item:
             paths.add(path_ok(item["administrative_nav_reference_audit"]["receipt_path"]))
+        if "guard_four_historical_log_replacements" in item:
+            paths.add(path_ok(item["guard_four_historical_log_replacements"]["receipt_path"]))
         if "guard_five_navigation_replacements" in item:
             paths.add(path_ok(item["guard_five_navigation_replacements"]["receipt_path"]))
     with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
