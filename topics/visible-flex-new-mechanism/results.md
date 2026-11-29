@@ -333,3 +333,5 @@
 - [R897：实际斜锥完整同度量环带与可变非圆肩（两侧BVP仍开）](results/R897-an-exact-oblique-cone-annulus-and-a-movable-common-metric-bridge.md)
 
 - [R895：同一固定材料上的完整两肩、短转弯限定排除与精确输入积分](results/R895-a-right-hand-cone-strip-and-two-complete-unit-speed-shoulders.md)
+
+- [R898：从完整原物理列精确增加按实际度量归一的曲率行](results/R898-dimensionless-curvature-inequalities-from-the-complete-R876-material-columns.md)
