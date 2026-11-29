@@ -183,7 +183,7 @@ function run(name,N,order,per,cb,primitive=true){
  for(const [left,right,speed] of [[0,.4,.225],[.4,.4+src.h,2],[.4+src.h,src.end,4.9]]){
   let last=left;
   for(let q=1;q<=per;q++){
-   const top=left+(right-left)*q/per,nt=Math.max(1,Math.ceil((top-last)*speed*1.75/du)),dt=(top-last)/nt;
+   const top=q===per?right:left+(right-left)*q/per,nt=Math.max(1,Math.ceil((top-last)*speed*1.75/du)),dt=(top-last)/nt;
    for(let it=0;it<nt;it++){
     let s=last+it*dt;
     rhs(s,state,stages[0]);for(let j=0;j<width;j++)tmp[j]=state[j]+dt/2*stages[0][j];
