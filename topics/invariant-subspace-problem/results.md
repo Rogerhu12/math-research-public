@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [原 Haar 余类全尾恢复与解析截断费用](results/R267-appendix-actual-dyadic-residue-tail-column-recovery-and-analytic-cutoff-cost.md)：ed87af0；实际角色 D²、联合首柱 D^(3/2)，完整尾与同圆周误差；根族 Mρ 已给，有效标量系数仍开放。
+
 - [f0/Bv0 的完整 NV 三条同点原权关系](results/R150-appendix-unit211-W-b0-f-zero-Bv-zero-full-NV-three-original-weight-relations.md)：155b 唯一 0.900 秒，C14/C17/C20 全四原与实际分母返回；不是因子或有限/空结论。
 
 - [整个 β0/u0 原理想排除与 u 单位](results/R150-appendix-unit211-Phi-zero-beta-zero-entire-u-zero-original-exclusion-and-u-unit.md)：唯一 ea15 实算 0.833 秒；QQ 六次整体域、全十列及普通 QQ 目标一，末 EBo 标签零，实际四原加 u 为单位理想。
