@@ -522,3 +522,11 @@ run46289401719/prepare141429313784真实成功：289×48初场SHA bd4f7132739ce7
 [S36原回执](notes/2026-11-29-f9f458c8-native-s36-cloud-return.md)：五次cold已真失败，17:37在λ.02346586中断、无新接受，保原档，消费S58完整接受场换窗而不重做失败cold。本地.37545接受仍另保。slow36 .012原全求解也真实返回4904节点/RMS3.524332784e−7未接受；新增只读原档入口，零求解器调用，先取status/最坏格/下一真实网格预算。
 
 新增native-publish候选用真实partial clone/pull --rebase/正常push，非快进则真实rebase循环；只限已审本题小文本/自有workflow，双规则blob不变才发。候选准备不冒主线发布成功，凭据仅现有runner环境，不写用户令牌。
+
+## 2026-11-29 18:05 UTC — 原生发布已验证，完整G=.001三阶初值进入原链
+
+首native发布run46291785762/job141436793289实际17:50:18完成git pull --rebase，读main d2048412549032433c93b446f3942bbfc921451c，正常推送e78f89a1fed32897f475667a10e8e91ada909426；根/题README blob未变。18:00宿主仍无执行器，API读取不冒pull。原MR_TOKEN通过该原生Git动作确实触发下一只读科学工作流，未使用用户PAT。
+
+根已自读G=.012实际run和readonly141436915279：4904节点/RMS3.5243327841818696e−7未过，19J/QR、9接受Newton步、无domain拒绝。完整末态保留，原BC/metric尚无接受审计。另原q20 run46275715895自然rc2：完整H追加40步后3.2978235210784488e−9，幂次fallback2.945687983276784e−8，零accepted；不重做已支付60步。
+
+审查三阶完整原生场/所有新增自适应格及live回执入口后，发布[新G=.001路线](notes/2026-11-29-f9f458c8-native-cubic-launch.md)：prepare独立重算全部原415点/实际加密点/97BC，然后原完整Newton→G=.1422→真DN/fixed。V8小G径向结果仅预测，尚无此新路线native回执。原2e−7、BC、metric、全24控制和均值门不变。

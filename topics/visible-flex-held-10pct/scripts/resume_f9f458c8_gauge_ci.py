@@ -59,6 +59,7 @@ def main():
     parser.add_argument("--original-leaf",type=Path,help="Original-window complete physical initial field and native-leaf.json directory")
     parser.add_argument("--leaf-chart",type=Path,help="Exact saved coordinate chart of the complete leaf field")
     parser.add_argument("--resonant-input",type=Path,help="Complete native small-positive-G seed and its exact chart")
+    parser.add_argument("--small-cubic",action="store_true",help="Continue the separately computed physical G=.001 cubic field")
     parser.add_argument("--slow36",action="store_true",help="Use the slow36 radial profile and the R119-B physical nucleus")
     args=parser.parse_args()
     if args.cold_input:
@@ -115,10 +116,12 @@ def main():
     target=sum(numerators[::2])/den
     target_coeff=np.asarray(numerators,dtype=float)/den
     initialG=max((r for r in warm["levels"] if r["mode_count"]==48),key=lambda r:r["nodes"])["odd_sum"]
+    if args.small_cubic and not args.resonant_input:
+        raise ValueError("The G=.001 branch requires its complete native seed")
     if args.resonant_input:
         if not args.slow36 or args.original_leaf:
             raise ValueError("The resonance seed belongs to the slow36 low-G branch")
-        initialG=.012
+        initialG=.001 if args.small_cubic else .012
     state.update(start_gauge=initialG,target_gauge=target,bootstrap_sha256=digest(work/"recovery-setup.json"))
     if args.slow36:
         source_profile=scripts/"geometry_f9f458c8_cap_slow36_profile.json"
@@ -148,6 +151,8 @@ def main():
         state["active_leaf_chart_sha256"]=digest(chart)
     elif args.resonant_input:
         resonance=read(args.resonant_input/"native-resonance.json")
+        if args.small_cubic and resonance["kind"]!="slow36_original_window_native_third_order_G001_seed":
+            raise ValueError("The adopted original field is not the G=.001 cubic seed")
         saved_chart=args.resonant_input/"chart.json"
         if digest(saved_chart)!=resonance["chart_sha256"]:
             raise ValueError("The physical coordinate chart of the resonance seed changed")
@@ -205,7 +210,7 @@ def main():
             initial=None
         anchor=None
         older=None
-        step=.002
+        step=.0004 if args.small_cubic else .002
         while True:
             ordinal=len(state["attempts"])
             directory=work/f"gauge-{ordinal:03d}-M{modes}-G{lam:.10f}"
@@ -223,18 +228,29 @@ def main():
                 weight=(lam-anchorG)/(target-anchorG)
                 x,y,p,scale=[z[k].copy() for k in ("x","y","p","pscale")]
                 coeff=p[1:]*scale
-                p[1:]=(coeff+weight*(goal[1:]-coeff))/scale
+                if args.small_cubic and not older:
+                    # The fixed warp mixes angular coefficients of the first-order state.
+                    # The physical support coefficients have their own harmonic orders.
+                    ratio=lam/anchorG
+                    y*=ratio
+                    p[1:]*=ratio**np.arange(2,modes+1)
+                    p[0]+=.013722317822239278*(lam**2-anchorG**2)
+                elif not args.small_cubic:
+                    p[1:]=(coeff+weight*(goal[1:]-coeff))/scale
                 if older:
                     oldG,old=older
                     ratio=(lam-anchorG)/(anchorG-oldG)
                     spline=PPoly.construct_fast(old["cubic_c"],old["cubic_x"],axis=1,extrapolate=False)
                     y+=ratio*(y-spline(x))
-                    p[0]+=ratio*(p[0]-old["p"][0])
+                    if args.small_cubic:
+                        p+=ratio*(p-old["p"])
+                    else:
+                        p[0]+=ratio*(p[0]-old["p"][0])
                 initial=directory/"initial.npz"
                 np.savez_compressed(initial,x=x,y=y,p=p,pscale=scale)
             elif args.resonant_input and modes==24 and initial is None:
                 source=args.resonant_input/"unaccepted-resonant.npz"
-                if (lam!=.012 or resonance["finite_native_initial_field"] is not True or
+                if (lam!=initialG or resonance["finite_native_initial_field"] is not True or
                         resonance["detail"]["design_base_delta"]!=profile["delta"] or
                         resonance["detail"]["physical_positive_gauge"]!=lam or
                         resonance["physical_port_sha256"]!=digest(port) or
@@ -242,8 +258,14 @@ def main():
                     raise ValueError("The saved complete resonance input differs")
                 with np.load(source,allow_pickle=False) as z:
                     if (z["p"].shape!=(24,) or z["p"][0]!=resonance["detail"]["additive_delta"] or
-                            np.any(z["p"][1:]!=0) or z["y"].shape!=(73,len(z["x"]))):
+                            z["y"].shape!=(73,len(z["x"]))):
                         raise ValueError("The complete resonance field or physical controls changed")
+                    if args.small_cubic:
+                        coeff=np.asarray(resonance["detail"]["physical_coefficients"])
+                        if coeff.shape!=(24,) or not np.array_equal(z["p"][1:]*z["pscale"],coeff[1:]):
+                            raise ValueError("The complete third-order physical controls changed")
+                    elif np.any(z["p"][1:]!=0):
+                        raise ValueError("The pure first-order controls changed")
                 initial=directory/"initial.npz"
                 shutil.copyfile(source,initial)
                 artifact("adopted-resonance",[initial,args.resonant_input/"native-resonance.json",
@@ -310,6 +332,13 @@ def main():
             out=local/"original-prefix"
             runfile=out/"run.json"
             r=read(runfile) if runfile.is_file() else {}
+            if args.small_cubic:
+                scalar_dir=save/"stage-returns"/directory.name
+                scalar_dir.mkdir(parents=True)
+                for proof in (runfile,command,config,local/"linear-solves.jsonl",local/"linear-events.jsonl",
+                              out/"accepted-newton-nodal-checkpoints.jsonl",out/"gauge-first-boundary.json"):
+                    if proof.is_file():
+                        shutil.copyfile(proof,scalar_dir/proof.name)
             raw=r.get("raw_return") or {}
             b=r.get("prefix_audit") or {}
             field=(out/raw["file"]) if raw.get("file") else None
@@ -335,6 +364,18 @@ def main():
                 prior=(lam,runfile)
                 artifact("accepted",[runfile,field,out/"physical.npz",out/"gauge-first-boundary.json",
                                       initial,config,profile_path,chart,port,baseline,command])
+                if args.small_cubic:
+                    full=dict(row,physical_coefficients=checked["odd_support_coordinates"]["physical_normal_support_coefficients"],
+                              parameters=raw["parameters"],pscale=z["pscale"].tolist(),
+                              physical_sha256=digest(out/"physical.npz"),gates=checked["gates"])
+                    write(scalar_dir/"acceptance.json",full)
+                    if len(state["accepted"])==1:
+                        shutil.copytree(save/"accepted",save/"first-accepted")
+                    print(json.dumps(dict(live_accepted=directory.name,ordinal=ordinal,gauge=lam,
+                                          delta=row["physical_delta"],rms=row["rms"],metric=row["metric"],
+                                          physical_bc=row["physical_bc"],nodes=row["nodes"],modes=modes,
+                                          first=len(state["accepted"])==1,source_sha256=row["run_sha256"],
+                                          raw_sha256=row["raw_sha256"])),flush=True)
             else:
                 fail_label="direct-target-unaccepted" if direct else "last-unaccepted"
                 pointer=out/"latest-unaccepted-nodal-checkpoint.json"

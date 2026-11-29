@@ -19,6 +19,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     for f in ("repo","work","original","out"):
         p.add_argument("--"+f,required=True,type=Path)
+    p.add_argument("--small-cubic",action="store_true",help="Use the complete G=.001 third-order slow36 field")
     args=p.parse_args()
     repo,work,source,out=(r.resolve() for r in (args.repo,args.work,args.original,args.out))
     if work.is_relative_to(repo) or out.is_relative_to(repo):
@@ -35,7 +36,8 @@ def main():
     if json.loads(profile.read_text())!=json.loads((S/"geometry_f9f458c8_cap_slow36_profile.json").read_text()):
         raise ValueError("Use the exact slow36 physical profile")
     config=out/"core.json"
-    save(config,dict(homotopy=0.,gauge_design=.012,q_scale=.012))
+    gauge=.001 if args.small_cubic else .012
+    save(config,dict(homotopy=0.,gauge_design=gauge,q_scale=.012))
     options=json.loads((source/"cold-input.json").read_text())["options"]
     rebind={"source-topic":work/"multistage-source",
         "short-bridge":work/"runtime-source/bundle/topics/visible-flex-larger-amplitude/computations/root_short_bridge.py",
@@ -45,18 +47,48 @@ def main():
         options[options.index("--"+k)+1]=str(v)
     save(out/"options.json",dict(options=options))
     model=make_model(options)
-    x,y,par,scale,description=resonant_seed(model)
-    if (par.shape!=(24,) or np.any(par[1:]!=0) or
-            description["physical_positive_gauge"]!=.012 or model.cfg["delta"]!=.0645):
-        raise ValueError("The complete small-positive-G physical controls differ")
+    if args.small_cubic:
+        from geometry_f9f458c8_third_resonant_seed import third_resonant_seed
+        from fixed_metric_mode3_bvp import merge_profile_mesh
+        x,y,par,scale,description=third_resonant_seed(model,radial_rms_target=1.85e-7)
+        base_x=merge_profile_mesh(np.linspace(0.,1.,401),model.chart_breaks)
+        positions=np.searchsorted(x,base_x)
+        if len(base_x)!=415 or np.any(positions==len(x)) or not np.array_equal(x[positions],base_x):
+            raise ValueError("The original 415 knots must be preserved by radial refinement")
+        base_y=y[:,positions]
+        baseline=out/"original-415"
+        baseline.mkdir()
+        base_raw=baseline/"unaccepted-415.npz"
+        np.savez_compressed(base_raw,x=base_x,y=base_y,p=par,pscale=scale)
+        base_check=measure(model,base_x,base_y,par,baseline)
+        base_check["raw_sha256"]=sha(base_raw)
+        save(baseline/"native-415.json",base_check)
+        description["original_415"]=base_check
+        physical=np.asarray(description["physical_coefficients"],dtype=float)
+        if (par.shape!=(24,) or physical.shape!=(24,) or np.any(par[3:]!=0.)
+                or not np.array_equal(par[1:]*scale,physical[1:]) or
+                description["physical_G"]!=gauge or model.q!=.012 or model.warp_q!=.012):
+            raise ValueError("The third-order physical controls differ")
+        description.update(actual_delta=description["physical_delta"],design_base_delta=model.cfg["delta"],
+                           physical_positive_gauge=gauge)
+        kind="slow36_original_window_native_third_order_G001_seed"
+        generator="geometry_f9f458c8_third_resonant_seed.py"
+    else:
+        x,y,par,scale,description=resonant_seed(model)
+        if par.shape!=(24,) or np.any(par[1:]!=0) or description["physical_positive_gauge"]!=gauge:
+            raise ValueError("The complete small-positive-G physical controls differ")
+        kind="slow36_original_window_native_pure_a1_resonance_seed"
+        generator="geometry_f9f458c8_low_g_resonant_seed.py"
+    if model.cfg["delta"]!=.0645 or description["actual_delta"]!=model.cfg["delta"]+float(par[0]):
+        raise ValueError("The actual design excursion differs")
     raw=out/"unaccepted-resonant.npz"
     np.savez_compressed(raw,x=x,y=y,p=par,pscale=scale)
     actual_port=json.loads(port.read_text())
-    report=dict(kind="slow36_original_window_native_pure_a1_resonance_seed",detail=description,
+    report=dict(kind=kind,detail=description,
         raw_sha256=sha(raw),chart_sha256=sha(chart),physical_port_sha256=sha(port),
         actual_port_cut=actual_port["cut"],linear_slopes_24=actual_port["linearSlope"][:24],
         source_sha256={n:sha(S/n) for n in (
-            "geometry_f9f458c8_low_g_resonant_seed.py","resume_f9f458c8_slow36_leaves.py",
+            generator,"resume_f9f458c8_slow36_leaves.py",
             "resume_f9f458c8_slow36_resonance.py")})
     report.update(measure(model,x,y,par,out))
     save(out/"native-resonance.json",report)
