@@ -8,7 +8,7 @@
 
 三STL每份4471284B、44714顶点/89424面、Euler2、固定3458顶点；原脚本/参数/SHA见[组成记录](notes/2026-11-28-2ecf-complete-original-G12-base-numerical-composition.md)。原Actions恢复场 **e3e6640b2fa93677fc3a00334de300fcf1473a2799f7d4561cbe07e695f25d3a** 不同于5778；它有自己的区域几何，18:31全尾cross-Gram退出1，不能冒用5778容差证。
 
-本轮已找到旧scratch的原prefix（359d…，3112330B）并恢复24个已核原raw（共80730280B）；目标目录现有2008B的占位field为349497…，不是原5778。旧两次Actions重算也未匹配5778。本轮r262_recovery正在恢复四阶段求解并生成**实际恢复场自己的三帧**；哈希不同就列为新场并独立付误差/几何。新重生入口 scripts/3f95_r262_replay.py 由该子代理保存。16GB公开Actions可运行现有2ecf-r262-four-field-reconstruction.py再调用replay meshes；根规矩15禁止保存大数组/网格到Git、Release或artifact。
+本轮已找到旧scratch的原prefix（359d…，3112330B）并恢复24个已核原raw（共80730280B）；目标目录现有2008B的占位field为349497…，不是原5778。旧两次Actions重算也未匹配5778。本轮r262_recovery正在恢复四阶段求解并生成**实际恢复场自己的三帧**；哈希不同就列为新场并独立付误差/几何。新重生入口为scripts/3f95_r262_reconstruct.py、3f95_r262_export_meshes.py、3f95_r262_certify.py。原全尾失败已实复现为gzip原函数误名.json，改同字节.json.gz成功读取；四阶段本地实际重算正在进行，未冒已出场/网格。另备同g实际最坏单元径向加密3f95_r262_refine_peak.py；根规矩15禁止保存大数组/网格到Git、Release或artifact。
 
 ## 当前真正未完的完整强族
 
@@ -42,4 +42,6 @@ root协调共享文件；r262_recovery、short_tail_extension、strong_geometry_
 
 本机恢复后的最新真实pull（2026-11-29 11:04 UTC）：公开33aac38fb02385f46c17dc52ff2c92e3fde2b608、私2cc2f583cf4d5581da82941cdbb233f86963bf03，两个根与题README均无差异。新clone在/tmp/visible-3f95/public与private，公开稳定入口/workspace/scratch/3f95e8cefdcd/public。
 
-<!-- 3f95-pulls --> 最新实际pull/rebase 2026-11-29 11:04:59 UTC；公开已读 0267995605f03d6dab414c406e350e5fddb28580；私已读 28a475640027da42cbe7363583312fa3a11451fd。两个根和题README差异为空。
+
+
+<!-- 3f95-pulls --> 最新实际pull/rebase 2026-11-29 11:06:42 UTC；公开已读 c2eed3351f67b5891343c083c6e63523bdd9ebb1；私已读 7a449e331712f1cf8f96d2eb992e6e44d74d8fa2。两个根和题README差异为空。

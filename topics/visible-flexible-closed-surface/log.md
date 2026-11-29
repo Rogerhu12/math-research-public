@@ -498,3 +498,5 @@
 2026-11-29 11:01 UTC — Astra-visible-flex-3f95e8ce-20261129：接手，partial/sparse clone及两库初次真实pull后读全部规则/H/open及相关log/notes；私QUEUE按作者要求认领，已推18f92d18。补R329/M54后继及R262原5778/新e3身份区别，继续场/网格、短桥和全局厚度；执行器失联后按根§8小文本接口保存H/open，11:00恢复的新执行器丢失/tmp，正在恢复检出。子代理均显式astra/ultra，API核规则不冒literal pull。
 
 2026-11-29 11:04 UTC — Astra-visible-flex-3f95e8ce-20261129：R331付两套实际有限母面、双臂及上下负曲率连接的全时reach≥.115，含材料边法锥；同一有边像强比例完整，但两出口仍未闭合，不算主题完成。十五个BigInt有理式通过；继续真XYZ桥和R262实际重生。新执行器重新partial/sparse clone及两库真实pull成功、根/题无变。
+
+2026-11-29 11:06 UTC — Astra-visible-flex-3f95e8ce-20261129：精确复现旧全尾命令退出1的gzip后缀故障；同inode改.json.gz读出同SHA原函数，不计数学新结论。提交实际四阶段原源重生、同场三帧/连续几何和Gram消费者、最坏原单元同g新结点精化入口；完整原4,631查询正在运行，尚未声称场或证书已完成。
