@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1341（已证明）**：[R1341](results/R1341-original-logarithmic-second-Pade-and-full-Gauss-matrices.md)：原log补R给整S,T及真既约[N/(N+1)]对，Q P̂−PS=D_*x²ᴺ⁺¹、FS−P̂=O(x²ᴺ⁺²)，S首尾单位；−2v²SA₂≡1 mod xQ保全部重数。完整Gauss矩M=(f_i+j)、M₁=(f_i+j+1)均单位，Mq=P_Ne₀；d≥2仍恰M⁻¹e₀末两坐标零。实际三挠H₁两有限端与R(0,0)倒数尺度已付，全秩/有限端单位不代原两最高槽。
+
 - **R1340（已证明）**：[R1340](results/R1340-original-Eisenstein-index-descent-and-positive-Tate-denominators.md)：四条原同模6p分支的整数指标n，令n₋为2mod3素因子部分，J=(Π_(lᵃ∥n,l1mod3)(2a+1)−1)/2。Streng真CM理想原始除子及收缩a∩Z=nZ给J个不同正Tate分母，另有一个不同原始分母，均q>n；正位还q≥(p−1)²。若n≠n₋，CM次数n n₋及形式群保p赋值给n n₋≫p logn、≫p logp；r1mod3故r≫p logp且至少两分母。惰性指标未排。
 
 - **R1339（已证明）**：[R1339](results/R1339-original-three-torsion-Fourier-cycles-and-terminal-boundary.md)：原H±的真实三挠W±循环阶3，核弦线比给保常项P±及ΦW±=P±Φ；原顶像全式Φ(W₊Uᵐ)=−(2v)²ᵏ[z²ᵏQ(−4z/(z−1)²)/(z−1)]pol，次数ℓ−d。最高列两复合须先各减1再补B_Q，ΦB_Q=−((V+v)²ᵏ+(V−v)²ᵏ−(2v)²ᵏ)/U。全符号、定义域、O(tᵖ)误差与边界单位已付；边界仅一加项，d≥2及原K₄仍待排。

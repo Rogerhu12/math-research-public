@@ -355,3 +355,12 @@
 - 仅覆盖原已标记四分支及R1336反造的真素指标点；r2mod3没有一次降阶。H/open前态逐字归档，未执行数学程序，主目标OPEN。
 - R1339已推8470d3ba04aa59a71e896c29c96e5477f5464c3a，父93f03035f7731970b0fcd2d25eae5b855bc1eb92；08:02:57Z真实pull/rebase，两README空diff，首次推成功。
 - 本push规则：本地真实pull至 2d164b6ec5e8b9dfe5a19c0953fa39537af3e4cc（2026-11-29T08:04:59Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1341 原补项的第二Padé和两个完整Gauss矩阵
+
+- root逐式独核d43d9d750dd7cad81200c40a9e367ce68a1f57df。µ0处原整Wronskian除v²w²准确给Q(T−Q/c)−m a₀PS=−(−v²)^ℓx^ℓ/v²；对角inhom二阶算子保全部y与log强迫，ψ/(2Va)=−m a₀wF、κc/Va²=1/c，整值在µ=w^p与0误差O(w^p)，µ₃角色进而给x^(ℓ+1)真正接触。
+- 原第二µ导给−2v²SA₂≡1模整xQ，未删除非零Q根及重数；中央二项原g₂(0)单位定S0，最高项定S_(N+1)并给Bézout常数D_*=ε₀S0。反序既约有理函数t/s使两个(N+1)Hankel方阵全可逆，第二阵用s0单位排Z因子；原Mq、M(Zq)和M₁q逐个卷积槽准确，完整可逆未排末两坐标零。
+- 两个真实H₁端根分别用dU/(2V)和dV/(3U²)重算唯一p−1槽，平移乘子负号、(2v)幂及modp二项反射全部相符；Legendre端与原f_R0给R(0,0)H₁(Q)=−f_R0。只证有限端单位，不把它当原最高两系数。补R1339正式链接，全部纸面。
+- R1340已推05fc76b441ad41a3c0b21d15249151d94dce0bc5，父2d164b6ec5e8b9dfe5a19c0953fa39537af3e4cc；08:04:39Z/49Z两次真实pull后推均非快进，立即08:04:59Z第三次pull/rebase并推成功，三次README diff均空。H/open前态逐字归档，主目标OPEN，继续原R全族三挠与四EDS同指标下降。
+- 本push规则：本地真实pull至 53b78ec235d6dd858bec084aa9eec5b98286e235（2026-11-29T08:06:27Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

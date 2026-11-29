@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：2d164b6ec5e8b9dfe5a19c0953fa39537af3e4cc**（2026-11-29T08:04:59Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：53b78ec235d6dd858bec084aa9eec5b98286e235**（2026-11-29T08:06:27Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 CLI06:16Z恢复、06:56:45Z真实pull；06:58Z短暂中断后恢复，旧备用索引清理及sparse-index已解除满盘，恢复真实pull。03:51Z中断/04:45:20Z逾期与当时Actions回执沿归档保留。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-Eisenstein-index.md)、[最新open前态](open-archive-2026-11-29-before-Eisenstein-index.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-second-log-Pade.md)、[最新open前态](open-archive-2026-11-29-before-second-log-Pade.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -40,7 +40,7 @@ R1335四M_d秩1、挠C₂，δ=[3d]锁原P=nG、(n,6)=1，B_n=Zᵖ支集恰原j�
 
 R1336裸素指标B_r=Zᵖ反造同一辛模6及CM模p的非CM F_r；真12同源、局部有限平坦、固定水平d²排除全部已付。四个固定k/[c]真立方核心有界p iff四EDS全指标完幂有限；范围不含变化k/[c]。
 
-R1337以固定二倍式首步36/以后4的约分及实侧界给2ĥ(G)>0.9、2ĥ(P₀)<12，(n₀,6)=1迫G=±P₀。d163真q17 Hasse两值和阶9给大指数r≡±1mod9；原尺度/整下降沿文，未排余类。
+R1337规范高度0.9<2ĥG、2ĥP₀<12及(n₀,6)=1迫G=±P₀；真d163/q17的Hasse两值和阶9给r≡±1mod9，未排余类。
 
 R1338四整EDS完幂素指标相对密度0，p>P、r≤R时计数≤C R X^−.01（X_*≤X≤min(R,P²/64)）；真CM窄扇区、类数及原j次数均已付。全指标自然密度0，不能代有限性。
 
@@ -60,9 +60,11 @@ R1330原临界理想(G,G_μ)=(μ−wᵖ,B)、discG=cB及gcd(P,Q)=xᵈ已付；�
 
 R1333原二阶Sturm、反向Cartier、三极log及全Cramer归一已付，D_m常单位、分歧处−hRG_μμ=1；全部尺度沿原文/前态，Frob图横截不代B重数界。
 
-R1334原Q=Kdet(B−xA)、e=−2vKdetB；e0则kerB=k u规范唯一，K₄=−96v²K(detH)²uᵀAu/(δ²detC22)。原Cauchy节点/残数、插值和尺度全沿原文/前态；指定uᵀAu非零仍待，无有限域正定性。
+R1334原Q=Kdet(B−xA)、e=−2vKdetB，e0时kerB=k u唯一规范，K₄=−96v²K(detH)²uᵀAu/(δ²detC22)；全Cauchy残数沿原文，指定uᵀAu非零仍待。
 
-[R1339](results/R1339-original-three-torsion-Fourier-cycles-and-terminal-boundary.md)：原H±的真实三挠W±循环阶3，核弦线比给保常项P±及ΦW±=P±Φ；原顶像全式Φ(W₊Uᵐ)=−(2v)²ᵏ[z²ᵏQ(−4z/(z−1)²)/(z−1)]pol，次数ℓ−d。最高列两复合须先各减1再补B_Q，ΦB_Q=−((V+v)²ᵏ+(V−v)²ᵏ−(2v)²ᵏ)/U。全符号、定义域、O(tᵖ)误差与边界单位已付；边界仅一加项，d≥2及原K₄仍待排。
+R1339原三挠W±³=1、ΦW±=P±Φ保常项及真定义域；原顶像次数ℓ−d，顶复合须各减1补准确B_Q。边界二阶单位只是一加项，d≥2仍开；全式沿原文。
+
+[R1341](results/R1341-original-logarithmic-second-Pade-and-full-Gauss-matrices.md)：原log补R给整S,T及真既约[N/(N+1)]对，Q P̂−PS=D_*x²ᴺ⁺¹、FS−P̂=O(x²ᴺ⁺²)，S首尾单位；−2v²SA₂≡1 mod xQ保全部重数。完整Gauss矩M=(f_i+j)、M₁=(f_i+j+1)均单位，Mq=P_Ne₀；d≥2仍恰M⁻¹e₀末两坐标零。实际三挠H₁两有限端与R(0,0)倒数尺度已付，全秩/有限端单位不代原两最高槽。
 
 当前：O1追原完整R的第二Padé和三挠边界；global核固定三挠盖的实际Petri；O2攻四EDS惰性指数的同指标下降和增长分离。O4的Γ/Jacobi与Z₀完整主部checkpoint保留，原I/pI末行尚未付。
 
