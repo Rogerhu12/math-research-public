@@ -88,7 +88,49 @@ def global_error(A,factors,t,u):
         eigen=[float(m[i,j]-d[i,j]),float(m[i,j]+d[i,j])])
 
 
-def fit(basis,t,A,phi):
+def length_constraints(base,ports,d,frozen,basis,source,packet,old):
+    """Affine lower estimates for the new trial lengths at observed seam pairs."""
+    rec=json.loads(source.read_text())
+    if rec["target_sha"]!=old or rec["packet_sha"]!=base.arc.hashfile(packet) or "integral_mesh" not in rec:
+        raise ValueError("Use the actual oblique path receipt with its saved material speeds")
+    mesh=np.asarray(rec["integral_mesh"]);h=np.diff(mesh);m=(mesh[:-1]+mesh[1:])/2;L=d[3]
+    if mesh[0]!=0 or mesh[-1]!=1 or not np.all(h>0):raise ValueError("Different trial path partition")
+    oblique=module(HERE/"3f95_short_r349_oblique_chords.py")
+    raw=lambda t:oblique.target(base.metric,base.design,ports,d,t,*frozen)
+    gm=raw(m);E,G=gm.T
+    gx,gw=np.polynomial.legendre.leggauss(8)
+    pts=m[:,None]+h[:,None]*gx/2
+    gt=raw(pts.ravel()).reshape(len(h),8,2)
+    B=basis.at(pts.ravel()).reshape(len(h),8,-1)
+    weights=L*h[:,None]*gw/2
+    amplitude=.02
+    at0=(np.sqrt(1+amplitude)+np.sqrt(1-amplitude))/2
+    slope=(np.sqrt(1+amplitude)-np.sqrt(1-amplitude))/(2*amplitude)
+    coeff=[];required=[];base_lengths=[]
+    for row in rec["rows"]:
+        p=float(row["path_parameter"])
+        if row["family"]=="piecewise_Clairaut":
+            s=p*np.sqrt(E/G)/np.sqrt(G-p*p)
+        elif row["family"]=="normalized_warped_linear":
+            q=np.sqrt(E)/G;s=p*q/(L*float(h@q))
+        else:raise ValueError("Unrecognized material trial path")
+        A=gt[:,:,0];C=gt[:,:,1]*s[:,None]**2
+        speed=np.sqrt(A+C);length=float((weights*speed).sum())
+        if abs(length-row["target_path"])>2e-11:
+            raise ArithmeticError("Actual original oblique trial length was not reproduced")
+        # For |y|<=.02, sqrt(1+y) >= at0 + slope*y. Apply to both factors
+        # pointwise on the path with y=(A*c_E+C*c_G)/(A+C).
+        weighted=(weights*slope/speed)[:,:,None]*B
+        coeff.append(np.r_[(weighted*A[:,:,None]).sum(axis=(0,1)),(weighted*C[:,:,None]).sum(axis=(0,1))])
+        need=max(row[k]["spatial_lower"] for k in ("chord","reach","exact_meridian") if k in row)
+        required.append(need-at0*length)
+        base_lengths.append(length)
+    return np.asarray(coeff),np.asarray(required),dict(count=len(coeff),source=base.arc.hashfile(source),
+        largest_original_deficit=float(np.max(np.asarray(required)-(1-at0)*np.asarray(base_lengths))),
+        scope="Observed two-port reach and exact meridian direction inequalities, using eight-point quadrature.")
+
+
+def fit(basis,t,A,phi,lengths=None):
     upper,lower=rayleigh(A,phi)
     B=basis.at(t)
     cs,sn=np.cos(phi),np.sin(phi)
@@ -103,6 +145,10 @@ def fit(basis,t,A,phi):
         both=vstack((block,-block),format="csr")
         M=vstack((M,hstack((both,csr_matrix((both.shape[0],1))),format="csr")),format="csr")
         rhs=np.r_[rhs,np.full(both.shape[0],bound)]
+    if lengths is not None:
+        C,needed,_=lengths
+        M=vstack((M,hstack((-csr_matrix(C),csr_matrix((len(needed),1))),format="csr")),format="csr")
+        rhs=np.r_[rhs,-needed]
     n=2*B.shape[1]
     result=linprog(np.r_[np.zeros(n),1.],A_ub=M,b_ub=rhs,
         bounds=[(-.02,.02)]*n+[(0.,None)],method="highs",
@@ -117,6 +163,7 @@ def main():
         p.add_argument("--"+arg,type=Path,required=True)
     p.add_argument("--name",default="fixed-target.npz")
     p.add_argument("--level-dir",type=Path)
+    p.add_argument("--chords",type=Path,help="Enforce the measured cross-angle reach lengths in the new metric design")
     p.add_argument("--spans",type=int,default=18)
     p.add_argument("--directions",type=int,default=48)
     p.add_argument("--peak-steps",type=int,default=0)
@@ -168,13 +215,17 @@ def main():
     A=forms(base,ports,d,t,u,frozen,sp,x);ind=forms(base,ports,d,ti,ui,frozen,sp,x)
     basis=Factors(d[3],base.metric.WIDTH,o.spans)
     directions=np.arange(o.directions)*np.pi/o.directions
-    c,slack=fit(basis,t,A,directions)
+    lengths=length_constraints(base,ports,d,frozen,basis,o.chords,packet,old) if o.chords else None
+    c,slack=fit(basis,t,A,directions,lengths)
     obs=[]
     for factor in (1.,.75,.5,.25,0.):
         h=c*factor
-        obs.append(dict(fraction=factor,fit=global_error(A,basis.factors(t,h),t,u),
+        gap=None if lengths is None else float(np.min(lengths[0]@h.ravel()-lengths[1]))
+        obs.append(dict(fraction=factor,trial_length_margin=gap,fit=global_error(A,basis.factors(t,h),t,u),
                    independent=global_error(ind,basis.factors(ti,h),ti,ui)))
-    best=min(obs,key=lambda r:max(r["fit"]["peak"],r["independent"]["peak"]))
+    eligible=[v for v in obs if v["trial_length_margin"] is None or v["trial_length_margin"]>=-3e-9]
+    if not eligible:raise ArithmeticError("No actual candidate satisfied the observed necessary length limits")
+    best=min(eligible,key=lambda r:max(r["fit"]["peak"],r["independent"]["peak"]))
     controls=c*best["fraction"]
     tid=proj.identity(dict(previous=old,physical=d,rotation=phi,donor=donor,incoming=incoming,
         previous_packet=arc.hashfile(packet),fit_field=arc.hashfile(field),source=arc.hashfile(Path(__file__)),
@@ -190,7 +241,7 @@ def main():
         old_target=old,new_target=tid,distinct_metric=changed,old_packet=arc.hashfile(packet),new_packet=saved["sha"],field=arc.hashfile(field),
         coefficients=design.arrsha(x),factor_sha=design.arrsha(controls),radius_spans=o.spans,controls_each=basis.inner,
         rayleigh_directions=o.directions,additive_lp_optimum=slack,physical=d,incoming=incoming,
-        beta=best["fraction"],observations=obs,old_common=design.arrsha(g),new_common=design.arrsha(new_g),
+        beta=best["fraction"],path_constraints=None if lengths is None else lengths[2],observations=obs,old_common=design.arrsha(g),new_common=design.arrsha(new_g),
         exact_shape="Both factors equal one on complete physical endpoint collars. Interior amplitude at most .02.",
         scope="New target design for the same true 96-resolution shape. Spectral observations are sampled.")
     with (o.out/"receipt.json").open("x") as fd:json.dump(report,fd);fd.write("\n")
