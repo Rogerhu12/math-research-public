@@ -909,3 +909,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R1077§34：真实两半范数、同处非零与反变Bockstein的全域障碍
 
 完整十八标半范数的同处派生杯和非零；用两个CM特征的真实全局局部化证明反对角局部值无松弛类原像。另一个虚二次域给真实反变变量及混合Bockstein，未以局部可除代全域可除。 [同编号全文](../results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
+
+### R1078§27：两个真实水平素数在同一普通位的有限杯证书
+
+在s=2前提下先补偿严格对偶类、再选第二个真射线素，完整Smith成本与全域互反把原双水平顶系数读到一个普通位，杯值阶至少p^(b−L−2c)。反向坏Sha迫双素源零；未以该构造预设无穷p的s=2。 [同编号全文](../results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。
