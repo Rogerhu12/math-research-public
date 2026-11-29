@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R150/Phi：三均值新头、真3×21及固定七原伴随首次输入](notes/2026-11-29-unit211-Phi-zero-beta-zero-true-mean-t-head-three-by-twenty-one-joint-original-support-8542-input.md)：源 e202d8da，首120秒/1GiB，全部未知头分母最后普通返回；未执行，不预报排空。
+
 - [R150/Phi：三均值纯权 t 头与精确三元原模型](results/R150-appendix-unit211-Phi-zero-beta-zero-true-three-mean-t-head-and-exact-three-original-model.md)：完整 Δt t+g 原标签、明确头补图的真3×21呈示；固定七原伴随及全图分母返回规则，完整 Δt=0 保留。
 
 - [R267：完整 carry 的 Schur Poisson 核比较与零点质量预算](results/R267-appendix-actual-schur-poisson-kernel-comparison-and-zero-mass-budget.md)：完整算子序双向比较支付真实保来源运输；全部 Blaschke 与零点自由质量 o√q，局部单位费明确，实际逆算子费用仍开。
