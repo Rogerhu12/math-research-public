@@ -12,7 +12,7 @@
 
 ## 实际同步和环境
 
-- 最新实际pull --rebase：公开01:46:48 UTC/main c4a3303eb3c36eed86c953689af552be865ca2bf（2026-11-29），私库01:46:26 UTC/main 689c33910bb8d0024aeed180fe32739997032669（2026-11-29）。
+- 最新实际pull --rebase：公开01:47:36 UTC/main 9e6d12e425ac4da82d7563b776b87d1502e6b93c（2026-11-29），私库01:47:10 UTC/main 0abbff95d8bcffc39df8aed24f126aabb7ff33b5（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；本次diff全空，QUEUE保持。
 两库blob:none/depth1/sparse；public检出本题及.github/workflows，private检出README/QUEUE/本题README。.git指工作区rank2-{public,private}-git-metadata-20261128-persistent。勿手删packs/metadata；写文件先全写临时再原子换。磁盘曾反复暂满，失败index-pack不算pull完成；只清过本会话逐SHA相同的恢复检出副本，独有备份全保。API不等于pull。[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 
@@ -39,8 +39,8 @@ R1067前卷[§§74–97](results/R1067-original-signed-kummer-specialization-and
 
 ## R1076原Prym/103负二路线
 
-[§§1–14](results/R1076-original-shadow-prym-torsion-and-local-readers.md)：真Prym/三杯/Miller及原AJ_p；同一p的AJ非零⇔正密度惰性r原shadow非零。极化与原ν虚拟单位、δ^c=ε/δ反射给joint kernel hδ、像单坐标轴，正轴⇔hδ偶。真实F_n→L_n范数、103–ν_j Soulé、eTNC/Robert范数给整格=Fitt(Clδ)Uδ；原模p类及正位非零⇔hδ=0。
-§11原整BK对数格=p²O d_j，hδ=0⇔同一[z^(p−3)]D_j1非零modp。§12原Verschiebung核表达p−3格及两δ点等留数，未得非零。§13全层真实值/Fourier给I−J_r∈p^r，I≠0 iff某层v(J_r)<r。§14I=0⇒Katz中央二阶整除；绝收邻权Gamma成本2p^(r−1)−r。未给无穷p的单位性/有理非零。**负二I即使无穷p非零，原几何/103非零比例及回E17 fullSha仍须独立证明。**不同射线、有限角色、Tate权不无证拼接；旧Kriz已条件化。
+[§§1–15](results/R1076-original-shadow-prym-torsion-and-local-readers.md)：真Prym/三杯/Miller及原AJ_p；同一p的AJ非零⇔正密度惰性r原shadow非零。极化与原ν虚拟单位、δ^c=ε/δ反射给joint kernel hδ、像单坐标轴，正轴⇔hδ偶。真实F_n→L_n范数、103–ν_j Soulé、eTNC/Robert范数给整格=Fitt(Clδ)Uδ；原模p类及正位非零⇔hδ=0。
+§11原整BK对数格=p²O d_j，hδ=0⇔同一[z^(p−3)]D_j1非零modp。§12原Verschiebung核表达p−3格及两δ点等留数，未得非零。§13全层真实值/Fourier给I−J_r∈p^r，I≠0 iff某层v(J_r)<r。§14I=0⇒Katz中央二阶整除；绝收邻权Gamma成本2p^(r−1)−r。§15代数R=s²、全复界及固定输入分母已付；k^−2新增分母仍缺。未给无穷p的单位性/有理非零。**负二I即使无穷p非零，原几何/103非零比例及回E17 fullSha仍须独立证明。**不同射线、有限角色、Tate权不无证拼接；旧Kriz已条件化。
 已完整审核待逐条发布：Verschiebung窗、全层真实Fourier、反射双零、代数值高度、有限磁矩阵、固定域逆标号迹及外分母。有限非零近似不代表极限非零。
 
 ## 当前继续的真正接口与旧门

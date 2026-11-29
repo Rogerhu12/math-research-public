@@ -553,3 +553,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1076§14：原负二零的双变量二阶整除与真实Gamma成本
 
 原负二零强迫同驯Katz两变量至少二阶；给出保全部角色与Euler因子的绝收邻权，精确Gamma成本阻止直接增长矛盾。 [同编号全文](../results/R1076-original-shadow-prym-torsion-and-local-readers.md)。
+
+### R1076§15：原theta分割点的去根、有界复值与固定外分母
+
+用两个真实CM核的Bezout式给s(P)²的全球代数表达；全部复嵌入有统一界，固定整数D清各层输入的全部分母。负二权新增分母仍保留。 [同编号全文](../results/R1076-original-shadow-prym-torsion-and-local-readers.md)。

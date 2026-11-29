@@ -671,3 +671,11 @@ R1076 section 13 reviewed finite-layer proof非FF后立即实际pull --rebase：
 核原de Shalit反射、R811同源因子及Castella同规范插值；保整两方向，明确2p^(r−1)−r的阶乘成本与仍缺输入。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
 
 R1076 section 14 reviewed finite-layer proof非FF后立即实际pull --rebase：公共已读c4a3303eb3c36eed86c953689af552be865ca2bf（2026-11-29 01:46:48 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 01:47:10 UTC：R1076§15：原theta分割点的去根、有界复值与固定外分母
+
+保实际sigma相位之前的绝对值、各好位与2/3潜在好模型、两个p位及原Fourier全和。只清输入分母，不宣称负二和全整。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R1076 section 15 reviewed finite-layer proof非FF后立即实际pull --rebase：公共已读775ca6cef7fa43c2673660ddbc90247fe36778a4（2026-11-29 01:47:23 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1076 section 15 reviewed finite-layer proof非FF后立即实际pull --rebase：公共已读9e6d12e425ac4da82d7563b776b87d1502e6b93c（2026-11-29 01:47:36 UTC），根/本题README diff为空；更新本次未发布提交并重推。
