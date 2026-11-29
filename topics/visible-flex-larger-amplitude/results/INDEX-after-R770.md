@@ -614,3 +614,7 @@
 ## Run88：完整源与原预算，prepared-not-run
 
 [完整交付](../computations/run88-complete-prepared-unit-meridian-sphere-delivery.json)：R862完整单位经线/两角Gram/两真period的34科学输入、完整参数与四原worker预算已保存：四族×三层×五报告=60、四族×三层×七整网=84的原计划全部可复现。R865已严格排除这一规定帽位的1e−6填充，故workflow仅保存在computations/prepared-workflows，未安装到Actions；实际run/PID为空、0子进程、0科学返回。准备状态不冒实际执行或结论，后继已换真实输入。
+
+## Run89：真实精确材料袖和中央三高度全场
+
+[完整源参交付](../computations/run89-complete-exact-material-sleeve-central-height-delivery.json)：27完整科学输入实现R866真实共同材料四袖及R869三个真实高度图，两中央.881采用实际变yaw、真实物理逆和两角输运分量。原18stage、三冻结17/33/65、三69相7整网、全三Gram/II/正常弦/四片九偏移及全部整身份不缩。真正三图radicand和重叠误差进入输出，不clip非法域。旧变号核心的有限法jet/全解析精确障碍R871仍适用，不冒新精确闭族；本次观察真实容差和同场精化，新正κ核心由91独立处理。发布时run/子进程状态尚未知。
