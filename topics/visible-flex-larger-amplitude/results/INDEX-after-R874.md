@@ -323,3 +323,5 @@
 - 117：[完整prepared交付](../computations/run117-aligned-waist-signed-shoulders-delivery.json)，四实体/60报告84整网原预算；R938排指定精确全场，因此从未运行。
 
 - 87：[官方终态与完整已返范围](../notes/2026-11-29-run87-official-end-and-returned-scientific-evidence.json)，5原阶段实际有限袖套及中央Gram；child退出和未返原后缀未知。
+
+- [R942](R942-the-addressed-trailing-turn-defect-and-symmetric-true-arclength-response.md)：115首真实尾点限制，新独立对称弧模式、实际长度积分/全g0谱导数；不授全Gram或全reach。
