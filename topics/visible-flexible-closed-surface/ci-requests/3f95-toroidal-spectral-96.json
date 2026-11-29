@@ -1,0 +1,11 @@
+{
+  "session": "Astra-visible-flex-3f95e8ce-20261129",
+  "purpose": "Canonical original 5db6 full continuous zero-spline bridge verification plus independent actual 48/96 spectral continuation in each original immutable metric",
+  "originalSource": "66b39787205ac2f17f7c48d1939b286f95d42bf0",
+  "originalRun": 46310804376,
+  "spectralSource": "129f92c5fec11555d0178f4c1deededda58bf181",
+  "continuousSource": "9989b30e7cd14048a216921b47055029d0dee06e",
+  "sameMetricAcrossCases": false,
+  "requiredComparison": "Final96 versus the original48 on all five grids; separately report intermediate spectral48",
+  "no_artifacts": true
+}
