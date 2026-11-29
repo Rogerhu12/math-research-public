@@ -1,5 +1,7 @@
 # 结论索引
 
+- **实际整Hecke正则模与完整period理想饱和（已证明）**：[R1268](results/R1268-original-integral-Hecke-regular-module-and-period-ideal-saturation.md)同一W晶体格的a1有限检测整地给A≅Λ*≅Λ，End饱和/commutant皆A且Q∈Aodd。原完整v=xe+qye在R=Aeven/Ann q给I=(xbar,y)；全部even-Hecke行M=R(y,−xbar)，精确Hom(Msat/M,F/W)=Isat/I，新增modp维数=dimRk/Ik−rkAnn I。不得删除inactive块，饱和仍在原Λ*，最后mixed jet继续。
+
 - **整j原全标记Hilbert配对及Gaussian全盘消去（已证明）**：[R1267](results/R1267-original-integral-j-full-marked-Hilbert-pair-and-Gaussian-cancellation.md)整j使原全标记包与Tate对偶包在唯一p位满足逐有序Hilbert必要式；四个真实单位层须用整Artin–Hasse坐标，BV公式独核全部非临界项与p!进位。Appell最后两端点和同a真CM标定给s5及增长s≡3(mod4)族在全部Gaussian first lifts上恒自动，非中心非零radical不能由此排去。
 
 - **原good Gauss共振与完整周期的首两阶极（已证明）**：[R1266](results/R1266-original-good-Gauss-resonance-and-complete-period-poles.md)字面F/G在α=(p+1)/3首共振处由原Q双极分解精确给pFα=−Q0²；G至2α仍整。完整两行W与实际CM行H在α的p倍读数分别Q0²/2、−3Q0²/2，在2α首p²倍读数同为3Q0⁴/8。仅处理原字面系数与精确范围，不由这些更高极反推指定H_N或L(TA)非零。

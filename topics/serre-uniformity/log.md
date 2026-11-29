@@ -397,3 +397,9 @@
 - o2原证/root全文核非p单位、唯一p位、四层过滤与完整dlog。root另用Vostokov原文§8.1.1独立核对1/s唯一负次及AH的l算子，补清隐藏ab^p项；R1116短Appell端点、各Frob相位、Wilson常数和同a模p²有理CM标定均逐项核。没有把普通exp当整AH；纯纸面。
 - R1266真推b9071b91d75b95632729ee206372aaeabdbcdc68；实际pull 5cfca70d5ae65844f7c54088facac272ae99fea5/2026-11-29 00:34:39UTC，两README空diff。主目标OPEN。
 - 本push规则：本地真实pull至 1fe04887eb98a33272a11a0ab4f0f8e2d020d91f（2026-11-29T00:36:41Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1268 实际整Hecke正则模与完整period理想饱和
+
+- global原证/root全文核原R1220 W格与R1224完整v的整性、Nakayama双向检测、真实自伴给正则生成元、q²本原来自qY而非平方泛断、Frobenius关联型、Ext对偶商方向及Smith数量。o2独核关键格/分次/对偶。H逐字前态归档；纯纸面。
+- R1267真推5239b89b957b9c4e6b061bee04b40d96efd40a4d；非快进立即rebase重试，两次实际pull/两README空diff为e7f25cb8e67bc31243cc2349b24f7dae7af05fff/00:36:31、1fe04887eb98a33272a11a0ab4f0f8e2d020d91f/00:36:41UTC。主目标OPEN。
+- 本push规则：本地真实pull至 5ae78e5b79b0bf037918f74bff76ed4669465232（2026-11-29T00:38:27Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
