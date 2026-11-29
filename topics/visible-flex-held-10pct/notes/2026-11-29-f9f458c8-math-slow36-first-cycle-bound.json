@@ -1,0 +1,69 @@
+{
+  "oldref": {
+    "excursion_ratio_upper": "23/20",
+    "whole_column": "43/100",
+    "radial_boxes": 288,
+    "unordered_box_pairs": 41616,
+    "constant_tau": "1000001/1000000",
+    "s_end_upper": "4577/8550",
+    "diameter_upper_billionths": "2687521079",
+    "active_pair": [
+      102,
+      287
+    ]
+  },
+  "rows": [
+    {
+      "excursion_ratio_upper": "23/20",
+      "whole_column": "201/500",
+      "radial_boxes": 288,
+      "unordered_box_pairs": 41616,
+      "constant_tau": "1000001/1000000",
+      "s_end_upper": "41837/68400",
+      "diameter_upper_billionths": "2747205757",
+      "active_pair": [
+        109,
+        287
+      ]
+    },
+    {
+      "excursion_ratio_upper": "5/4",
+      "whole_column": "201/500",
+      "radial_boxes": 288,
+      "unordered_box_pairs": 41616,
+      "constant_tau": "1000001/1000000",
+      "s_end_upper": "1819/2736",
+      "diameter_upper_billionths": "2807597477",
+      "active_pair": [
+        111,
+        287
+      ]
+    },
+    {
+      "excursion_ratio_upper": "4/3",
+      "whole_column": "201/500",
+      "radial_boxes": 288,
+      "unordered_box_pairs": 41616,
+      "constant_tau": "1000001/1000000",
+      "s_end_upper": "1819/2565",
+      "diameter_upper_billionths": "2858381699",
+      "active_pair": [
+        112,
+        287
+      ]
+    },
+    {
+      "excursion_ratio_upper": "23/20",
+      "whole_column": "99/250",
+      "radial_boxes": 288,
+      "unordered_box_pairs": 41616,
+      "constant_tau": "1000001/1000000",
+      "s_end_upper": "41837/68400",
+      "diameter_upper_billionths": "2744361114",
+      "active_pair": [
+        109,
+        287
+      ]
+    }
+  ]
+}

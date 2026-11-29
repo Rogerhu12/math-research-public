@@ -309,3 +309,5 @@ R86 后续实际入口：[当前CLI修复与真实完整构造器](notes/2026-11
 - [R118：镜像闭图增柱后的整像最近点界](results/R118-equatorial-distance-after-reflected-column-insertion.md)：利用原reach将必要半柱从.1D降到.07D，并自动支付固定双帽直径。
 
 - [R119：同G较小最大曲率半径及两条24模新输入](results/R119-three-compact-normal-radius-gap-cores.md)：完整有理系数、真实全角整数证书与原正性门；只证明具体核心几何。
+
+- [R120：上行峰速.36的真实profile及首六段直径](results/R120-slower-positive-ramp-and-certified-first-cycle-diameter.md)：准确六段参数、加速度下降36%、连续盒完整首周期点对界；桥尾另付。

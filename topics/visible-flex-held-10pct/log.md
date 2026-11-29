@@ -320,3 +320,12 @@ R7二重固定帽使极点在同半径球交中孤立，帽Hessian又排连续�
 若同一完整首warm追加Newton仍明确失败，保本次response并从原mode-powers路径继续；t=1每项准确为原H，不删高模或放宽门。新两块解压NPY哈希将记录，R11具体Cartesian tensor同一性尚未借用。发布的是执行入口，新的数值返回尚无。
 
 发布前API核读public 12a1c7b201e73f5e7e192a3d7c7dcddbcab5053b，双README blob未变；终端尚未恢复，未计作pull。
+
+
+## 2026-11-29 15:03 UTC — R120缓上行真实轮廓及首周期直径
+
+[R120](results/R120-slower-positive-ramp-and-certified-first-cycle-diameter.md)发布完整准确新profile：上行速度×4/5、参考长度×5/4，首周期位移恒定、峰加速度×16/25，下行三段和原短桥不变；δbase仍为.0645，不与实际设计自由δ混同。它改变峰速与上下长度比，故不同于旧profile自由δ重标。真BigInt径向288闭盒/41616点对付六段+镜像+柱.402的直径上界：δ≤.069为2.747205757，δ≤.075为2.807597477，桥尾与交叉组件未在此表内。原.43柱旧profile回归包住R111原值。准备完整B核与此profile的真实M24求解链，未称全闭图验收。
+
+q20续算run46275715895/job141386404967已于14:58:06 UTC真启动，9件原长/SHA实际核过；14:58:30 UTC原源恢复/py_compile过并进入科学步骤。使用同一完整失败endpoint而非重走前缀恢复。原G/S58/S36仍运行。
+
+发布前API核读public 01ae606589b1319f203773d68465bd79d8cdaf13，双README blob同前，未计作实际pull。
