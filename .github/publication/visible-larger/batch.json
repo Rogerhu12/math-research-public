@@ -1,449 +1,273 @@
 {
-  "base_main": "fc457fa4f8c781ae6b7dab862973bbbec207b26e",
+  "base_main": "58bf2fc4e1b1e0b4ef988fb5257988f8a4c444e2",
   "items": [
     {
-      "id": "historical-science-json-format62",
-      "message": "Format 62 completed historical JSON records without changing any tokens",
+      "id": "run89-official-terminal-evidence",
+      "message": "Record Run 89 official end and full returned scientific scope",
       "files": [
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/public-actions-43593855655-1-banddirection/direction-probe/actual-direction-identity.json",
-          "bytes": 55460,
-          "git_blob_sha": "4a4807cb4fa5859a8df52ddf99f63f124c5fb054",
-          "sha256": "dba714821e7adfb4ec0546c84fa6c5216d5346728e40990d4a64c66800a273a2",
-          "expected_sha": "e7b85ec90bc3244c51eaff02b78cb520fe8e4deb"
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run89-official-end-and-returned-scientific-evidence.json",
+          "bytes": 5795,
+          "git_blob_sha": "6a919af938a964bc50afe29a75c57012d9666867",
+          "sha256": "5c8a09e75013952bec38c62d9138f2f380271e940c6bfdbbf1d663316b3262fa",
+          "expected_sha": null
+        }
+      ],
+      "edits": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "root_pull_ledger",
+          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-inner-cell14-whole-canonical-r1.json",
-          "bytes": 25130,
-          "git_blob_sha": "4ebfb89443613a642cc0216586a0fd2d5b7f9263",
-          "sha256": "a179072c7c75f38e5994c6f0fa7aeff4390e9fa10d4fc9546a9ca8a590fd6093",
-          "expected_sha": "341648123cfc9c645d88bd520fc8f3e63000da55"
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "remove_marker",
+          "marker": "<!--run89-exact-material-sleeves-central-height-->"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-nonzero-frontload-global-local-coordinate-r1.json",
-          "bytes": 32940,
-          "git_blob_sha": "d1d099fd181c5fc052e0da6e68212281ec02fb86",
-          "sha256": "4505e19ccd05e413ebbd5fc449afdf0db4cc02898ea716675075398863d9be1f",
-          "expected_sha": "cac5411cd283e08a233cd81b42765beaa3e41532"
+          "path": "topics/visible-flex-larger-amplitude/open.md",
+          "op": "replace",
+          "old": "## 7. 当前完整域方向与真实后缀\n\n§1–6原字保。[本轮前完整open](https://github.com/Rogerhu12/math-research-public/blob/f4f0254666ec0ccff1906932a328baab292e5ad7/topics/visible-flex-larger-amplitude/open.md)、[同头H](https://github.com/Rogerhu12/math-research-public/blob/f4f0254666ec0ccff1906932a328baab292e5ad7/topics/visible-flex-larger-amplitude/HANDOFF.md)、[最新索引](results/INDEX-after-R874.md)、[旧全索引](results/INDEX-after-R770.md)保全部原结论、完整源参/run/预算、未返与责任；本节只导航，不重做或少付。\n\n- **完整环面。** R834–924原费用与条件保；99/105整g约5失败，core divisor不同实体不授同输入精化。R910真出口/双C²匹配、R922实际半余量十二步、R924真实9jet周期Hermite/两界6jet均付自身有限范围。112源264769deeb537a5c2f77418d6025caf72567c2d7、run46245274968/1/job141290903397/PID2755，56科学，原18阶段/三家17,33,65固定与独立CK1,1.5,2/207相21网不改。原00–10阶段已返；R937从全Gram谱强迫同初始正交角向伸长，stage08 λ≈5.8556的导数改动数值仍有明确区间/真实极值坐标条件。R881缓存引用自环不授宏观证明，实际stage/整身份保。R932付独立非平面真弧/真arclength/两端反驻留和κ<1/.17；115源0f094118dc18ba02133a58782113b5373cdddbf3，run46251774404/1/job141311391161/PID2799；60科学、18阶段/三冻结/207相21网已真实启动并继续。新observer深复制修缓存自环。全Gram/厚度另付，不沿用R929平面D/held结论。108/109自然success且各child exit0，但原三终态整几何未齐、末网分别0/7/5和5/6/0；110原完整预算继续。完整两余Gram、所有相位/频率/网格同场极限、全II/degree/连续法管仍欠；每实体只用自身F0，.146只是比较半径。 R942付115首场真实尾点的模式限制、新对称独立模式与实际∫P²放缩、全g0谱导数；119源f9a0ddfa67c7c80b7aadb8d7dc9c1cc2afac24b2、run46257008692/1/job141327790465、科学PID2813于11:23:52Z真正开始，66/66实绑及首双README同源；原18/三固定/207相21网继续。\n- **完整物理材料图。** R886/888/890/892原条件与100/102/104/107的53/58/64/71科学、两实体36阶段414相42网保；实际source/job/PID/首读依原notes。R896面积根、R900全T² rolling同F0、R904同一Y全Gram、R909仅C²流唯一/六jet界已刊；真实输入/相对cell质量/ODE残差/修图/period/degree/整法管另付。104/107共享诊断属性错位的新修复不改原任务，已返真实局部Gram照实保。R906 ellipse常数不冒107实测。\n- **旧闭球面限制。** R893解析ε>.0166与原94/101有限ε>.014分列；R894/898/903各原范围保，101/103/106 prepared。R907单径向Gram/全held、R914 flat平台刚性、R915新初g、R918 ξ⁷真Cauchy楔弦障碍、R916全闭腰三Gram/r1各保。R920退帽离真实锁点/whole held、R921固定X全相正ρ和双边2jet不授余Gram；R925真实特征角可任小误差仍非同固定输入趋零，R926单真实径向II付完整强/弱Codazzi后Gauss仍欠。R928整负肩degree障碍排原114精确浸入，R933整闭Gauss瓣加真正完整母线强迫原R915类平帽全刚性；无1e−6正底泛化。111/113/114未run。换实际初g/Gauss边界继续，不再仅换旧帽。\n- **新实际全肩问题。** R930真S形signed g给D0<32.70、初reach1、开握>15/whole held>6.73和真实两rim；全三Gram等价于一个混合型标量为零。R934付两端局部精确等距领口、cτ²ᐟ⁵帽层/7/6生成迹与正K岛Dirichlet逆，整两边兼容、变号接口、全嵌入/法管另付。R931四真lens整双帽/共同pose及隔离子域r1、D0<32.9/whole held>7.02；R935严格排其原中央/帽指定全场1e−6+reach。R936用真实上下两臂的独立矩及两小角向作动，支付同一初g整平腰三Gram与r1，其他非平肩仍欠。 R938利用已锁连通正K尾、两真实暴露峰与全闭面支撑法向，所需正Gauss面积>.0316而未锁总量<.0278；原指定全场精确C²嵌入被排，任意平帽不补正K。C²升级依R874，不把精确刚性偷换1e−6误差底。 R939构造同固定g真实cτ¹ᐟ⁴帽层，真弧长重参付guu、两rim全部二阶jet，余Gram O(τ⁷ᐟ⁴)、C²差O(τ¹ᐟ²)、小相reach>.99；归一化时间梯度必发散不排强C²连续。固定非零相位的度量精化底未除。 R941以真实端弦余量>.115和三维严格凸射击把所有原母线延至全相，ρ>0、guu与两rim二阶jet均付，字面保留R939初层；完整像极点估计给held>6.73、握>15、含反射δE>0。所得是全局C²映射，尚未证明有限相浸入/嵌入、余两Gram或全reach。 116源1a7d6bfeae9949f7ceeca2f9b27dfa9aa1463ca6、run46253818970/job141317828016/真科学PID2933；10/10源冻实核，三家共同递增坐标错，0/18阶段、0/9冻结、0/207相、0/21网。wrapper和science exit0仅表自然结束。保单调法向图/有限canonical模式；正前缀/括区逆修复run46255233533、真科学PID2757已进入原18/9固定/207相21网，实际源见H和原note，当前全metric/法管未达。 117完整20交付、四独立实体60报告84原整网的源码/参数均保prepared-workflows；因R938精确排除原指定场，不注册活动workflow、不运行。 R943精确正K岛的真实Hess/Gauss平均式强迫世界位移/τ→∞及归一化空间非紧；不排强C²集中解，不迁移有限容差。\n- **全部原任务。** 77/78/80/81/83/108/109官方终态和完整已返范围各有2026-11-29准确notes；自然成功、取消、child退出、阶段数、全相末态/网逐项区别。73旧/修各10/60及70的30/60后cancelled，未知后缀保。85/86/87官方终态已逐项发表、未返仍未知；89/91/92/94/95/96/97/98原任务/完整预算保，94四支60报告84网/13图不缩。其余原终态与R814/816/821/824/826/827/828/839/841恢复责任依原open/notes。36旧报告删除拒绝后取消，原件全保；44、39及35历史交付/源身份索引无损删字面空白，完整字段/数值保。 另17已终态完整JSON无损删外空白，全部测量/精确数字/整身份原路径保。\n\n持续推进同一真实闭连通C²嵌入、全t强C²、固定g的全域1e−6与同输入空间/频率/物理t精化；整D、固定开握/whole held各≥.2D、含反射δE>0、全t reach≥.03D同时支付，然后提高比例。raw留runner，完整源参/实际run/整身份保，未完成不停。\n",
+          "text": "## 7. 当前完整域方向与真实后缀\n\n§1–6逐字保持。[本次压缩前完整open](https://github.com/Rogerhu12/math-research-public/blob/58bf2fc4e1b1e0b4ef988fb5257988f8a4c444e2/topics/visible-flex-larger-amplitude/open.md)、[同头H](https://github.com/Rogerhu12/math-research-public/blob/58bf2fc4e1b1e0b4ef988fb5257988f8a4c444e2/topics/visible-flex-larger-amplitude/HANDOFF.md)、[最新索引](results/INDEX-after-R874.md)和[旧索引](results/INDEX-after-R770.md)保全部原结论、源参/run/预算、未返与恢复责任。本节只导航，不重做已登结论，不降低原标准。\n\n- **完整环面。** R834–924原条件保；99/105全g约5失败。R910/922/924真出口、半余量/材料Hermite只付原范围。112源264769deeb537a5c2f77418d6025caf72567c2d7、run46245274968/1/job141290903397/PID2755，56科学；R881引用自环不授宏观证明，原阶段/整身份保。R937角向必要改变量仍待真实极值区间。R932非平弧、R942独立对称词付真端矩/arclength/端驻留/径向κ，非全g和法管。115源0f094118dc18ba02133a58782113b5373cdddbf3、run46251774404/1/job141311391161/PID2799，60科学。119源f9a0ddfa67c7c80b7aadb8d7dc9c1cc2afac24b2、run46257008692/1/job141327790465/PID2813，66/66实绑、首双README同源、11:23:52Z开始；全g0谱JVP/VJP和全相真实极值重搜保原地址。两者原18/三家17,33,65冻结及独立CK1,1.5,2/207相21网继续；只用各自F0，R929平面宏观界不迁移。108/109自然success但三末态/网未齐，110继续原预算。全两余Gram、同输入精化、全II/degree/连续法管仍欠。\n- **真实材料图。** R886/888/890/892及100/102/104/107的53/58/64/71科学、两实体36阶段414相42网保。R896/900/904/909的面积根/同源rolling/全Gram/C²流各原条件不授实际输入、ODE残差、修图/period/degree/法管。104/107诊断属性错位只拟新输入修，原局部实测保；R906常数不冒107实测。\n- **旧闭球面。** R893/894/898/903/907/914/915/918与101/103/106 prepared保。R916全平腰、R920退帽/whole held、R921全相正ρ/二jet不授余Gram。R925任小特征角误差非同固定输入趋零，R926完整Codazzi仍欠Gauss。R928旧负肩degree和R933完整帽母线刚性排原指定精确场，无1e−6正底泛化；111/113/114未run。继续换实际初g/Gauss边界。\n- **新的全肩。** R930真实S形g把三Gram化为混合型标量；R934真实两端领口/正K岛逆不授全部两边兼容。R931整双lens帽及子域r1，R935排原指定中央/帽1e−6+reach，R936真实两臂矩仅付整平腰三Gram/r1。R938正Gauss面积排原指定精确嵌入，117完整20交付/四实体60报告84网仅prepared。R939真四分之一次帽层、guu、两rim二jet/小相reach和R941全相真母线/whole held>6.73/握>15/δE>0保；有限相嵌入、余两Gram及reach欠。R943只排位移/τ有界的精确正K肩，不排强C²集中解。116原source1a7d6bfeae9949f7ceeca2f9b27dfa9aa1463ca6、run46253818970/job141317828016/PID2933三家递增错，0/18、0/9、0/207、0/21保；修复source db4bac3027e797730b23ecc8b96e46d49ff136c3、run46255233533/1/job141322234973、launcher2733/科学2757已返原阶段，原18/9冻结/207相21网继续。正共jet前缀/括区逆不冒R934解析领口，实际全g/法管未达。\n- **原任务。** 77/78/80/81/83/85/86/87/108/109各终态notes保原完整已返范围；73旧/修各10/60、70的30/60后cancelled，未知仍未知。89/91/92/94/95/97已核官方结束，完整原身份/已返与未返分别独立发表；96/98等原预算继续。R814/816/821/824/826/827/828/839/841原恢复责任保。删除36旧报告的请求遭拒后取消，原件和Run46/48/49全组保持；44/39/35历史索引、17终态及62已结束科学JSON仅删字符串外空白，所有精确数值/字段/测量/源参/整身份原路径保；旧字节SHA由原Git解释，不动活输入/请求/参数/唯一状态。\n\n持续支付同一闭连通C²嵌入、全t强C²、固定g全域1e−6及同输入空间/频率/t精化；完整D、固定开握/whole held各≥.2D、含反射δE>0、全t reach≥.03D同时成立，再提高三比例。raw留runner，完整源参/实际run/整身份保，未完成不停。\n"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-q098-m28-six-control-response-r1.json",
-          "bytes": 32437,
-          "git_blob_sha": "d6658de13c0997d55d2713746e56922ce37ac949",
-          "sha256": "7c65c34963e88c5aba77e293d86abf593aa183a58fbc7beb280e13db2e4dadec",
-          "expected_sha": "174bf7b116259699de13f7b9e23c0ef97acf5304"
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "replace",
+          "old": "- **原终态与责任。** 77/78/80/81/83/108/109终态已逐条真实CLI刊；各完整已返范围、原输出整身份、未知阶段/末网/child退出依对应2026-11-29终态notes。73旧/修各10/60、70仅30/60后cancelled，未知仍未知。85/86/87官方终态已独立发表、未返仍未知；89/91/92/94/95/96/97/98及上列原任务继续，94保四支60报告84网/13图。其余R814/816/821/824/826/827/828/839/841恢复责任依前open/notes。36旧报告删除被自动审批拒绝后取消，原件全保；44、39及35历史交付/源身份索引仅字面JSON空白无损格式化，精确数值和全部字段保。另17份终态及62份已结束历史科学JSON仅无损删外空白，全部精确测量/整身份原路径保。raw留runner，完整源参/run/整身份与必要结论保。",
+          "text": "- **原终态与责任。** 77/78/80/81/83/108/109终态已逐条真实CLI刊；各完整已返范围、原输出整身份、未知阶段/末网/child退出依对应2026-11-29终态notes。73旧/修各10/60、70仅30/60后cancelled，未知仍未知。85/86/87官方终态已独立发表、未返仍未知；89/91/92/94/95/97已核官方结束，完整已返与未知正逐条归档；96/98及其余原预算继续。其余R814/816/821/824/826/827/828/839/841恢复责任依前open/notes。36旧报告删除被自动审批拒绝后取消，原件全保；44、39及35历史交付/源身份索引仅字面JSON空白无损格式化，精确数值和全部字段保。另17份终态及62份已结束历史科学JSON仅无损删外空白，全部精确测量/整身份原路径保。raw留runner，完整源参/run/整身份与必要结论保。 89：16阶段，整Gram6.70087，未返后缀未知。"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-m28-actual-control-response-r1.json",
-          "bytes": 29397,
-          "git_blob_sha": "718a0f8ad6385f541cbf94a93f8a00a434ac0b22",
-          "sha256": "4217335ab815e5dd35021cc848aced44816e6745a4eb6cd6de4c0a1ffb7c4d8b",
-          "expected_sha": "ee5226bcec7cdab4a70967cbb851f80e39739ff0"
+          "path": "topics/visible-flex-larger-amplitude/log.md",
+          "op": "append",
+          "text": "\n## 2026-11-29 run89-official-terminal-evidence — Astra-larger-e4e2a2bf-20261126\n\n官方cancelled；16/18阶段至65相low-yaw，整Gram6.700874294756672，四袖约2.14–2.20e−6；未返16/17、三冻结/207末相21网和child退出未知。 root已核官方job、固定原公开回证Git/SHA/字节、逐阶段实数和当前原表；原命令/源参闭包/首双README/PID与完整报告、末态/网身份均见notes/2026-11-29-run89-official-end-and-returned-scientific-evidence.json及其固定原回证。只退休本任务runner行，继续新实际输入。\n\n本条公共Actions真实CLI pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。\n"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-initial-speed-pulse-envelope-r1.json",
-          "bytes": 15374,
-          "git_blob_sha": "087620848606f0880f2860e6700b9212e4337430",
-          "sha256": "bb5faf25133fff76d5db0f37e41187fa833f559c08b698e879ce6bd8d5473824",
-          "expected_sha": "4b036d31fb672b9456d68559ac5f96e4082984dc"
+          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
+          "op": "append",
+          "text": "\n- 89：[官方终态与完整实返范围](../notes/2026-11-29-run89-official-end-and-returned-scientific-evidence.json)；16阶段，整Gram6.70087，未返后缀未知。\n"
+        }
+      ]
+    },
+    {
+      "id": "run91-official-terminal-evidence",
+      "message": "Record Run 91 official end and full returned scientific scope",
+      "files": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run91-official-end-and-returned-scientific-evidence.json",
+          "bytes": 6360,
+          "git_blob_sha": "edfa2f6030fedd0dd9634f23a6a7205fd9f5d40f",
+          "sha256": "38416c77ade6e42d4e39ea783e73a9318279e39884a0c9a69dfd178dde839066",
+          "expected_sha": null
+        }
+      ],
+      "edits": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "root_pull_ledger",
+          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-exact-resume-inner-cut-canonical-endpoint-r1.json",
-          "bytes": 10988,
-          "git_blob_sha": "e286cf1974a87327424f6f64cfcd113c87ce6975",
-          "sha256": "c5cc391429db783cc006b7d899124d402cac338823e00edfdb7cf219ff04a1ce",
-          "expected_sha": "5d6dfcc86b94fde25b9cfd4ae8d31e0a918b3530"
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "remove_marker",
+          "marker": "<!--run91-positive-packet-periodic-cauchy-->"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-q095-actual-fixed-control-response.json",
-          "bytes": 20615,
-          "git_blob_sha": "80c76b0f693b461da7727061de1f34e7a434063f",
-          "sha256": "af208cc3319220c679a8f53678822a096cbfddd905f9c90c358c74de4a1152f8",
-          "expected_sha": "f8181f260e3292e3ae76781b2779858edaf09364"
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "replace",
+          "old": "- **原终态与责任。** 77/78/80/81/83/108/109终态已逐条真实CLI刊；各完整已返范围、原输出整身份、未知阶段/末网/child退出依对应2026-11-29终态notes。73旧/修各10/60、70仅30/60后cancelled，未知仍未知。85/86/87官方终态已独立发表、未返仍未知；89/91/92/94/95/97已核官方结束，完整已返与未知正逐条归档；96/98及其余原预算继续。其余R814/816/821/824/826/827/828/839/841恢复责任依前open/notes。36旧报告删除被自动审批拒绝后取消，原件全保；44、39及35历史交付/源身份索引仅字面JSON空白无损格式化，精确数值和全部字段保。另17份终态及62份已结束历史科学JSON仅无损删外空白，全部精确测量/整身份原路径保。raw留runner，完整源参/run/整身份与必要结论保。 89：16阶段，整Gram6.70087，未返后缀未知。",
+          "text": "- **原终态与责任。** 77/78/80/81/83/108/109终态已逐条真实CLI刊；各完整已返范围、原输出整身份、未知阶段/末网/child退出依对应2026-11-29终态notes。73旧/修各10/60、70仅30/60后cancelled，未知仍未知。85/86/87官方终态已独立发表、未返仍未知；89/91/92/94/95/97已核官方结束，完整已返与未知正逐条归档；96/98及其余原预算继续。其余R814/816/821/824/826/827/828/839/841恢复责任依前open/notes。36旧报告删除被自动审批拒绝后取消，原件全保；44、39及35历史交付/源身份索引仅字面JSON空白无损格式化，精确数值和全部字段保。另17份终态及62份已结束历史科学JSON仅无损删外空白，全部精确测量/整身份原路径保。raw留runner，完整源参/run/整身份与必要结论保。 89：16阶段，整Gram6.70087，未返后缀未知。 91：16阶段，中央Gram4.11040，未返后缀未知。"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-angle-q085-control-response.json",
-          "bytes": 10542,
-          "git_blob_sha": "482463b535b5d1b971cc6133cda9e4bf9099bee0",
-          "sha256": "9633ff774f88232146dce8d579b1b542827f3af8825aca5f9a52daf2ce3ed0cb",
-          "expected_sha": "f9acbcd6d0434406a915e20de69417c79028624f"
+          "path": "topics/visible-flex-larger-amplitude/log.md",
+          "op": "append",
+          "text": "\n## 2026-11-29 run91-official-terminal-evidence — Astra-larger-e4e2a2bf-20261126\n\n官方cancelled；16/18阶段至65相short-gc，中央外/内2.869006321887121/4.110402553099169，八领口约7.55747e−6；skew原周期3.8538269543882264e−40不授全Gram。未返后缀和child退出未知。 root已核官方job、固定原公开回证Git/SHA/字节、逐阶段实数和当前原表；原命令/源参闭包/首双README/PID与完整报告、末态/网身份均见notes/2026-11-29-run91-official-end-and-returned-scientific-evidence.json及其固定原回证。只退休本任务runner行，继续新实际输入。\n\n本条公共Actions真实CLI pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。\n"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-initial-laws-fixed-view-witness-bridge-r1-q106.json",
-          "bytes": 18342,
-          "git_blob_sha": "c76644daa7c3a56d173d14037a3c146a911a03dd",
-          "sha256": "ecc008bc088e1c96fa236fdc03e34393a8872e52b52b9099cc2c3f693ea92d57",
-          "expected_sha": "b0742aac0b5ee7a6295b2939e97dd264c148c986"
+          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
+          "op": "append",
+          "text": "\n- 91：[官方终态与完整实返范围](../notes/2026-11-29-run91-official-end-and-returned-scientific-evidence.json)；16阶段，中央Gram4.11040，未返后缀未知。\n"
+        }
+      ]
+    },
+    {
+      "id": "run92-official-terminal-evidence",
+      "message": "Record Run 92 official end and full returned scientific scope",
+      "files": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run92-official-end-and-returned-scientific-evidence.json",
+          "bytes": 6008,
+          "git_blob_sha": "b804502e2b158c0a1dcf172bd5b1715c91593e48",
+          "sha256": "6d18e69dc50e3869d8e1efcf64c267ad984e94a8309abd71e72d6815179987e3",
+          "expected_sha": null
+        }
+      ],
+      "edits": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "root_pull_ledger",
+          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-q096-fixed-chart-transport-exact.json",
-          "bytes": 11142,
-          "git_blob_sha": "093f48114fc293c2ec38d5b47670931ae681983f",
-          "sha256": "0345046ba6890ddfdc124bfbf2738d86303a50994d4fea21de5f1b7fd03df18d",
-          "expected_sha": "aea628abe09fe0cebd3aa931e279174b622805f5"
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "remove_marker",
+          "marker": "<!--run92-rotating-gram-physical-moments-return-->"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-q096-analytic-profile-bounds-r2.json",
-          "bytes": 15876,
-          "git_blob_sha": "b4a2b81f1fd870988ebd88b3966fb6211afc409f",
-          "sha256": "a0d132de87527357a6f497477ba121920bd722f784c1c6d0cd36c22b620e88a4",
-          "expected_sha": "3e532f2d1c6c2e57940d17cc630070a36536ccec"
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "replace",
+          "old": "- **原终态与责任。** 77/78/80/81/83/108/109终态已逐条真实CLI刊；各完整已返范围、原输出整身份、未知阶段/末网/child退出依对应2026-11-29终态notes。73旧/修各10/60、70仅30/60后cancelled，未知仍未知。85/86/87官方终态已独立发表、未返仍未知；89/91/92/94/95/97已核官方结束，完整已返与未知正逐条归档；96/98及其余原预算继续。其余R814/816/821/824/826/827/828/839/841恢复责任依前open/notes。36旧报告删除被自动审批拒绝后取消，原件全保；44、39及35历史交付/源身份索引仅字面JSON空白无损格式化，精确数值和全部字段保。另17份终态及62份已结束历史科学JSON仅无损删外空白，全部精确测量/整身份原路径保。raw留runner，完整源参/run/整身份与必要结论保。 89：16阶段，整Gram6.70087，未返后缀未知。 91：16阶段，中央Gram4.11040，未返后缀未知。",
+          "text": "- **原终态与责任。** 77/78/80/81/83/108/109终态已逐条真实CLI刊；各完整已返范围、原输出整身份、未知阶段/末网/child退出依对应2026-11-29终态notes。73旧/修各10/60、70仅30/60后cancelled，未知仍未知。85/86/87官方终态已独立发表、未返仍未知；89/91/92/94/95/97已核官方结束，完整已返与未知正逐条归档；96/98及其余原预算继续。其余R814/816/821/824/826/827/828/839/841恢复责任依前open/notes。36旧报告删除被自动审批拒绝后取消，原件全保；44、39及35历史交付/源身份索引仅字面JSON空白无损格式化，精确数值和全部字段保。另17份终态及62份已结束历史科学JSON仅无损删外空白，全部精确测量/整身份原路径保。raw留runner，完整源参/run/整身份与必要结论保。 89：16阶段，整Gram6.70087，未返后缀未知。 91：16阶段，中央Gram4.11040，未返后缀未知。 92：18阶段/仅一组三冻结，Gram不达，余后缀未知。"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-r787-original-and-retired-output-identities.json",
-          "bytes": 17365,
-          "git_blob_sha": "25eada41eefd2b5232d920e12c10b607f42ca520",
-          "sha256": "87cf963ee2255f87c796b0d723c9b34ad466600250216e21c801a95a7bbdfb43",
-          "expected_sha": "d5bf9011cc9eb81e546c9d26e06997b08e169b85"
+          "path": "topics/visible-flex-larger-amplitude/log.md",
+          "op": "append",
+          "text": "\n## 2026-11-29 run92-official-terminal-evidence — Astra-larger-e4e2a2bf-20261126\n\n官方cancelled；18/18原阶段已返，三最细Gram7.83124647562013/7.074184746038222/8.425885567384997，仅low-yaw三次17/33/65固定实返8.46431141794143/8.287933479518628/9.090588714444348，六jet差.02055988135/.006440323429/0，不授同场度量趋零。另两冻结/207末相21网/child退出未知。 root已核官方job、固定原公开回证Git/SHA/字节、逐阶段实数和当前原表；原命令/源参闭包/首双README/PID与完整报告、末态/网身份均见notes/2026-11-29-run92-official-end-and-returned-scientific-evidence.json及其固定原回证。只退休本任务runner行，继续新实际输入。\n\n本条公共Actions真实CLI pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。\n"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-initial-law-analytic-profile-actual-A-zero-r2.json",
-          "bytes": 77948,
-          "git_blob_sha": "b023d33e70a301f2fac2dad2e94f001b271bd1b1",
-          "sha256": "6f279564b632a8a9536f58973f65d3e29bb238a15fc5dd0e8186c7c8dbf31337",
-          "expected_sha": "8081a439f5db872e2a5753dbd3da6188229348bc"
+          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
+          "op": "append",
+          "text": "\n- 92：[官方终态与完整实返范围](../notes/2026-11-29-run92-official-end-and-returned-scientific-evidence.json)；18阶段/仅一组三冻结，Gram不达，余后缀未知。\n"
+        }
+      ]
+    },
+    {
+      "id": "run94-official-terminal-evidence",
+      "message": "Record Run 94 official end and full returned scientific scope",
+      "files": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run94-four-whole-shoulder-spheres-terminal.json",
+          "bytes": 7029,
+          "git_blob_sha": "124b31237c11af4131d82a90e13fa8878a61b979",
+          "sha256": "d389e2ba489e6476543c43a69648a0332d1414b31a23ce5c1ec121750d66d29f",
+          "expected_sha": null
+        }
+      ],
+      "edits": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "root_pull_ledger",
+          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-inner-cell12-panel-canonical-r1.json",
-          "bytes": 9035,
-          "git_blob_sha": "2c1d697c46fa8c08a650ae709d8ad6998bb8a6f6",
-          "sha256": "dc4d117a127ff07e64f77314116f35916e627fac5c65321375446d0d76f3bfd6",
-          "expected_sha": "531cfded7670ee0ed03f91783e42a97150fe2cbb"
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "remove_marker",
+          "marker": "<!--run94-central-cylinder-free-disks-and-shoulders-->"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-root-r92-product-parameter-exact-ledger.json",
-          "bytes": 9495,
-          "git_blob_sha": "5981d51f3e8a562f584b8079c9c01d310b166457",
-          "sha256": "7bfa742f343207b37934467a543cf66aa1b92b4a605c0751f8e8fb8c47b9014a",
-          "expected_sha": "00eb0b20a97f82c0885b9e0f383f25fa67429469"
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "replace",
+          "old": "- **原终态与责任。** 77/78/80/81/83/108/109终态已逐条真实CLI刊；各完整已返范围、原输出整身份、未知阶段/末网/child退出依对应2026-11-29终态notes。73旧/修各10/60、70仅30/60后cancelled，未知仍未知。85/86/87官方终态已独立发表、未返仍未知；89/91/92/94/95/97已核官方结束，完整已返与未知正逐条归档；96/98及其余原预算继续。其余R814/816/821/824/826/827/828/839/841恢复责任依前open/notes。36旧报告删除被自动审批拒绝后取消，原件全保；44、39及35历史交付/源身份索引仅字面JSON空白无损格式化，精确数值和全部字段保。另17份终态及62份已结束历史科学JSON仅无损删外空白，全部精确测量/整身份原路径保。raw留runner，完整源参/run/整身份与必要结论保。 89：16阶段，整Gram6.70087，未返后缀未知。 91：16阶段，中央Gram4.11040，未返后缀未知。 92：18阶段/仅一组三冻结，Gram不达，余后缀未知。",
+          "text": "- **原终态与责任。** 77/78/80/81/83/108/109终态已逐条真实CLI刊；各完整已返范围、原输出整身份、未知阶段/末网/child退出依对应2026-11-29终态notes。73旧/修各10/60、70仅30/60后cancelled，未知仍未知。85/86/87官方终态已独立发表、未返仍未知；89/91/92/94/95/97已核官方结束，完整已返与未知正逐条归档；96/98及其余原预算继续。其余R814/816/821/824/826/827/828/839/841恢复责任依前open/notes。36旧报告删除被自动审批拒绝后取消，原件全保；44、39及35历史交付/源身份索引仅字面JSON空白无损格式化，精确数值和全部字段保。另17份终态及62份已结束历史科学JSON仅无损删外空白，全部精确测量/整身份原路径保。raw留runner，完整源参/run/整身份与必要结论保。 89：16阶段，整Gram6.70087，未返后缀未知。 91：16阶段，中央Gram4.11040，未返后缀未知。 92：18阶段/仅一组三冻结，Gram不达，余后缀未知。 94：60报告84网全返，整Gram3.84–5.93/法球失败。"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-q098-analytic-profile-domain-profile.json",
-          "bytes": 15361,
-          "git_blob_sha": "d4ffa6634e36ba3904bda2b36adac0f845668ccf",
-          "sha256": "03a5de298e3a7ec51e2da75461d5dc5fd74360d03d6dd772c1446413d62b6100",
-          "expected_sha": "ee00c513490c885e88291f39d72bdf19ab6f9b54"
+          "path": "topics/visible-flex-larger-amplitude/log.md",
+          "op": "append",
+          "text": "\n## 2026-11-29 run94-official-terminal-evidence — Astra-larger-e4e2a2bf-20261126\n\n官方自然success，launcher2571和四科学2595–2598全exit0；60/60报告84/84完整mesh身份均返。四最细全Gram3.8373988624152404/4.881894081840805/5.929808498363403/5.04149452454671，曲率最高1.4718003323054942e8且有正法球交叠；最细加倍中央Gram2.4524565815919885e−6仍超阈。中/细原OBJ均>5MB，未抓取或新增raw，不冒完整几何或网格交付达标。 root已核官方job、固定原公开回证Git/SHA/字节、逐阶段实数和当前原表；原命令/源参闭包/首双README/PID与完整报告、末态/网身份均见notes/2026-11-29-run94-four-whole-shoulder-spheres-terminal.json及其固定原回证。只退休本任务runner行，继续新实际输入。\n\n本条公共Actions真实CLI pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。\n"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-q106-analytic-profile-domain-profile.json",
-          "bytes": 15359,
-          "git_blob_sha": "de9339c5fb36282142dcac208dc73f5712a1f900",
-          "sha256": "0c12bd6dc4f33bc7c90b3a8ec87c137d01a11ccb73156b1f6c481b1d1b952f8b",
-          "expected_sha": "659328cdb964a538a76901de7e5b374a5a31ee35"
+          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
+          "op": "append",
+          "text": "\n- 94：[官方终态与完整实返范围](../notes/2026-11-29-run94-four-whole-shoulder-spheres-terminal.json)；60报告84网全返，整Gram3.84–5.93/法球失败。\n"
+        }
+      ]
+    },
+    {
+      "id": "run95-official-terminal-evidence",
+      "message": "Record Run 95 official end and full returned scientific scope",
+      "files": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run95-shared-rotating-meridian-flow-official-terminal.json",
+          "bytes": 6180,
+          "git_blob_sha": "0c06f54892d069c626b55f7115cbc92b53b6a8c4",
+          "sha256": "c4f9d55de8c1ed46a726b70d9d1ee32dcc3a771e3c680407c5d2d6b005a1e0d8",
+          "expected_sha": null
+        }
+      ],
+      "edits": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "root_pull_ledger",
+          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-geometry-m28-background-height-r1.json",
-          "bytes": 7668,
-          "git_blob_sha": "4be964ed65f1fa808ebf764da83980bee98cba8b",
-          "sha256": "5e3912c96ba81caba7ab4dbffe255f646654b384d27947f04d070b9b82af60f9",
-          "expected_sha": "d52cbc671cdc1f8cfa75a4a4f8dcb097e5a977c3"
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "remove_marker",
+          "marker": "<!--run95-shared-rotating-meridian-flow-->"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-q096-frontload-background-exact.json",
-          "bytes": 11734,
-          "git_blob_sha": "1444886fe00f70c69d6aaadec29aacdef4b6455e",
-          "sha256": "8193524d5d2923a2535ba82bc8fcce3efc3a2f5c45d4794943d0e769b461927f",
-          "expected_sha": "92a6c9e0f08f8dc43571850b60cc4f7141008a83"
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "replace",
+          "old": "- **原终态与责任。** 77/78/80/81/83/108/109终态已逐条真实CLI刊；各完整已返范围、原输出整身份、未知阶段/末网/child退出依对应2026-11-29终态notes。73旧/修各10/60、70仅30/60后cancelled，未知仍未知。85/86/87官方终态已独立发表、未返仍未知；89/91/92/94/95/97已核官方结束，完整已返与未知正逐条归档；96/98及其余原预算继续。其余R814/816/821/824/826/827/828/839/841恢复责任依前open/notes。36旧报告删除被自动审批拒绝后取消，原件全保；44、39及35历史交付/源身份索引仅字面JSON空白无损格式化，精确数值和全部字段保。另17份终态及62份已结束历史科学JSON仅无损删外空白，全部精确测量/整身份原路径保。raw留runner，完整源参/run/整身份与必要结论保。 89：16阶段，整Gram6.70087，未返后缀未知。 91：16阶段，中央Gram4.11040，未返后缀未知。 92：18阶段/仅一组三冻结，Gram不达，余后缀未知。 94：60报告84网全返，整Gram3.84–5.93/法球失败。",
+          "text": "- **原终态与责任。** 77/78/80/81/83/108/109终态已逐条真实CLI刊；各完整已返范围、原输出整身份、未知阶段/末网/child退出依对应2026-11-29终态notes。73旧/修各10/60、70仅30/60后cancelled，未知仍未知。85/86/87官方终态已独立发表、未返仍未知；89/91/92/94/95/97已核官方结束，完整已返与未知正逐条归档；96/98及其余原预算继续。其余R814/816/821/824/826/827/828/839/841恢复责任依前open/notes。36旧报告删除被自动审批拒绝后取消，原件全保；44、39及35历史交付/源身份索引仅字面JSON空白无损格式化，精确数值和全部字段保。另17份终态及62份已结束历史科学JSON仅无损删外空白，全部精确测量/整身份原路径保。raw留runner，完整源参/run/整身份与必要结论保。 89：16阶段，整Gram6.70087，未返后缀未知。 91：16阶段，中央Gram4.11040，未返后缀未知。 92：18阶段/仅一组三冻结，Gram不达，余后缀未知。 94：60报告84网全返，整Gram3.84–5.93/法球失败。 95：18报告仅2实际complete，其余错误；后缀未知。"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/numerical-m2-tail-linear.json",
-          "bytes": 2616,
-          "git_blob_sha": "bcd884ef990358c9c55f61414b1252ecfd9e5f63",
-          "sha256": "50c65cf27dbae0157600780ed649583ba0e567eb05ac0aaeed6c50a399a5c119",
-          "expected_sha": "65240a3fbabe662d9be5666998d359ed366e2ac1"
+          "path": "topics/visible-flex-larger-amplitude/log.md",
+          "op": "append",
+          "text": "\n## 2026-11-29 run95-official-terminal-evidence — Astra-larger-e4e2a2bf-20261126\n\n官方cancelled，原科学PID2762退出未知；18份实际报告中2 complete/16 numerical_failure、summary共19原件。两实际全Gram5.226521958121375/5.071411260665194。原四矩凸包/真弧长正密度异常按发生位置分别保；0固定、0末公开207相21网，不由取消虚构后缀。34/34原科学绑定和全部原完整身份保。 root已核官方job、固定原公开回证Git/SHA/字节、逐阶段实数和当前原表；原命令/源参闭包/首双README/PID与完整报告、末态/网身份均见notes/2026-11-29-run95-shared-rotating-meridian-flow-official-terminal.json及其固定原回证。只退休本任务runner行，继续新实际输入。\n\n本条公共Actions真实CLI pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。\n"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-inner-cell12-panel-canonical-98to104-r1.json",
-          "bytes": 7491,
-          "git_blob_sha": "ab05ab1503fb80aa64ba07d0175a0f09fd71e215",
-          "sha256": "d003654ab3ad9e618c452ba8fc703f42dbe3bf32fc6cc3bdd8ea8a07acc7d334",
-          "expected_sha": "879f747fd31792e6e348086bcf4915b656618c3a"
+          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
+          "op": "append",
+          "text": "\n- 95：[官方终态与完整实返范围](../notes/2026-11-29-run95-shared-rotating-meridian-flow-official-terminal.json)；18报告仅2实际complete，其余错误；后缀未知。\n"
+        }
+      ]
+    },
+    {
+      "id": "run97-official-terminal-evidence",
+      "message": "Record Run 97 official end and full returned scientific scope",
+      "files": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run97-repaired-mixed-type-cauchy-official-terminal.json",
+          "bytes": 6349,
+          "git_blob_sha": "8f7905d4169f25eedac85395004d5a3dcc0ea723",
+          "sha256": "cebfa6b6ed0492835f629c6cc3663aa27007a3031c877575563beed756e744d7",
+          "expected_sha": null
+        }
+      ],
+      "edits": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "root_pull_ledger",
+          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/alternative-segment-resonance-dwell.json",
-          "bytes": 3181,
-          "git_blob_sha": "f5677534a28f2184ab65928cfc62a551994a31c9",
-          "sha256": "22c5921f2690c33242ecdd4c8d825c5f2f5ddd1ebaedacced43bcd986c55abb7",
-          "expected_sha": "2e2580785a0d7911c640b764b545d5829764138c"
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "remove_marker",
+          "marker": "<!--run97-repaired-mixed-type-whole-width-cauchy-->"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-q095-q105-initial-ramp-height-response.json",
-          "bytes": 5588,
-          "git_blob_sha": "4268d73088ff86d3a58f0d0380828d10d4970c4b",
-          "sha256": "10ecbd2dedb63c4892ef8672b470787d48db775f296c0a05459f36e2bef3123a",
-          "expected_sha": "8bc09462af0a9726039e74d7271fd47410eca6e0"
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "replace",
+          "old": "- **原终态与责任。** 77/78/80/81/83/108/109终态已逐条真实CLI刊；各完整已返范围、原输出整身份、未知阶段/末网/child退出依对应2026-11-29终态notes。73旧/修各10/60、70仅30/60后cancelled，未知仍未知。85/86/87官方终态已独立发表、未返仍未知；89/91/92/94/95/97已核官方结束，完整已返与未知正逐条归档；96/98及其余原预算继续。其余R814/816/821/824/826/827/828/839/841恢复责任依前open/notes。36旧报告删除被自动审批拒绝后取消，原件全保；44、39及35历史交付/源身份索引仅字面JSON空白无损格式化，精确数值和全部字段保。另17份终态及62份已结束历史科学JSON仅无损删外空白，全部精确测量/整身份原路径保。raw留runner，完整源参/run/整身份与必要结论保。 89：16阶段，整Gram6.70087，未返后缀未知。 91：16阶段，中央Gram4.11040，未返后缀未知。 92：18阶段/仅一组三冻结，Gram不达，余后缀未知。 94：60报告84网全返，整Gram3.84–5.93/法球失败。 95：18报告仅2实际complete，其余错误；后缀未知。",
+          "text": "- **原终态与责任。** 77/78/80/81/83/108/109终态已逐条真实CLI刊；各完整已返范围、原输出整身份、未知阶段/末网/child退出依对应2026-11-29终态notes。73旧/修各10/60、70仅30/60后cancelled，未知仍未知。85/86/87官方终态已独立发表、未返仍未知；89/91/92/94/95/97已核官方结束，完整已返与未知正逐条归档；96/98及其余原预算继续。其余R814/816/821/824/826/827/828/839/841恢复责任依前open/notes。36旧报告删除被自动审批拒绝后取消，原件全保；44、39及35历史交付/源身份索引仅字面JSON空白无损格式化，精确数值和全部字段保。另17份终态及62份已结束历史科学JSON仅无损删外空白，全部精确测量/整身份原路径保。raw留runner，完整源参/run/整身份与必要结论保。 89：16阶段，整Gram6.70087，未返后缀未知。 91：16阶段，中央Gram4.11040，未返后缀未知。 92：18阶段/仅一组三冻结，Gram不达，余后缀未知。 94：60报告84网全返，整Gram3.84–5.93/法球失败。 95：18报告仅2实际complete，其余错误；后缀未知。 97：18报告仅4实际complete，Gram5.06–5.74；后缀未知。"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-14-exact-resume-source-cusp-rr-neighborhood-r1/target-rr-stage27to29.json",
-          "bytes": 4070,
-          "git_blob_sha": "58fc6fd6cdfe654a943b7d2a077b5f26d506249f",
-          "sha256": "bed2645e19fbd868cfd2ece24ac429abb6db800e269c7fe42c93b4d5c10786b7",
-          "expected_sha": "a2dd4a33c38884b5a65e7660441810d8f37c489b"
+          "path": "topics/visible-flex-larger-amplitude/open.md",
+          "op": "replace",
+          "old": "- **原任务。** 77/78/80/81/83/85/86/87/108/109各终态notes保原完整已返范围；73旧/修各10/60、70的30/60后cancelled，未知仍未知。89/91/92/94/95/97已核官方结束，完整原身份/已返与未返分别独立发表；96/98等原预算继续。R814/816/821/824/826/827/828/839/841原恢复责任保。删除36旧报告的请求遭拒后取消，原件和Run46/48/49全组保持；44/39/35历史索引、17终态及62已结束科学JSON仅删字符串外空白，所有精确数值/字段/测量/源参/整身份原路径保；旧字节SHA由原Git解释，不动活输入/请求/参数/唯一状态。",
+          "text": "- **原任务。** 77/78/80/81/83/85/86/87/108/109各终态notes保原完整已返范围；73旧/修各10/60、70的30/60后cancelled，未知仍未知。89/91/92/94/95/97已核官方结束，完整原身份/已返与未返均已分别独立发表，89/91各16阶段、92全18及仅一组三冻结、94全60报告84网仍度量/法球失败、95/97分别2/4实际完成阶段；96/98等原预算继续。R814/816/821/824/826/827/828/839/841原恢复责任保。删除36旧报告的请求遭拒后取消，原件和Run46/48/49全组保持；44/39/35历史索引、17终态及62已结束科学JSON仅删字符串外空白，所有精确数值/字段/测量/源参/整身份原路径保；旧字节SHA由原Git解释，不动活输入/请求/参数/唯一状态。"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-14-exact-resume-source-cusp-rr-neighborhood-r1/target-rr-stage27.json",
-          "bytes": 4020,
-          "git_blob_sha": "1c03151c20af16fa8077fdd30facf0a85892b472",
-          "sha256": "12c1d8b8bc0b54975a03a1a9bb5066b2c58314efa8e95b00c10b78c0493f7898",
-          "expected_sha": "4bd4fe1a3d4a0853b30e4305e89f8e459324a32a"
+          "path": "topics/visible-flex-larger-amplitude/log.md",
+          "op": "append",
+          "text": "\n## 2026-11-29 run97-official-terminal-evidence — Astra-larger-e4e2a2bf-20261126\n\n官方cancelled，原科学PID2550退出未知；18报告中4 complete/14 numerical_failure、summary共19原件。四实际全Gram5.226521953859324/5.06197165988381/5.38612850188879/5.739489646435086。真实凸包/弧长正密度异常分开保，0固定/末公开207相21网；31/31原科学绑定、完整源参与原整身份保。 root已核官方job、固定原公开回证Git/SHA/字节、逐阶段实数和当前原表；原命令/源参闭包/首双README/PID与完整报告、末态/网身份均见notes/2026-11-29-run97-repaired-mixed-type-cauchy-official-terminal.json及其固定原回证。只退休本任务runner行，继续新实际输入。\n\n本条公共Actions真实CLI pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。\n"
         },
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-closure-r67-fraction-bounds-r1.json",
-          "bytes": 3045,
-          "git_blob_sha": "a6e33a7340fad95b601f27a681a0fc6ca936a5b6",
-          "sha256": "dc1d43f61f8d3e65887e17b7f4da3b5cb69d6feea393f2054408b54cf5037383",
-          "expected_sha": "43a0c122f87a7fa4dc083f57d34f5250e44bfb25"
-        },
+          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
+          "op": "append",
+          "text": "\n- 97：[官方终态与完整实返范围](../notes/2026-11-29-run97-repaired-mixed-type-cauchy-official-terminal.json)；18报告仅4实际complete，Gram5.06–5.74；后缀未知。\n"
+        }
+      ]
+    },
+    {
+      "id": "R940-complete-proof",
+      "message": "Add R940 真实正K岛承载完整four-lens暴露像的比较构造",
+      "files": [
         {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-root-q0775-original-collocation.json",
-          "bytes": 4634,
-          "git_blob_sha": "7fa26f66cb0a8452af65f028a9592dae71268a20",
-          "sha256": "755238f3f0abdaa0ce92dd080dd2603312e51d02bf079d7453712c9e82adfaa0",
-          "expected_sha": "4a683798111894ed277c4a81ae254bec51fda94f"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-root-q0775-polished-collocation.json",
-          "bytes": 4594,
-          "git_blob_sha": "41b38a86965b4c4810f5a13c47e97665adb30c80",
-          "sha256": "22e6e044dda42ff3b3a0553a48d9e254878cab88d1b9d3bcd2215a33a6ec304a",
-          "expected_sha": "fb60c3b83f53eb942d1d19d3c29b72019b8b7426"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/alternative-neck-k7-q008-domain-map.json",
-          "bytes": 3825,
-          "git_blob_sha": "e8cc520b93a1d1851601c89a7fa445549a5cfa7a",
-          "sha256": "8b199f793d35c34b0ddcc8b2a70a10f419bf95312b767637e0a4bb6e3dc1fc18",
-          "expected_sha": "ed4e513f16262264673b72242a2ebde35fa48b97"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/alternative-neck-k7-v098-q040-domain-map.json",
-          "bytes": 3758,
-          "git_blob_sha": "404d8028fe979fcb7bc813185fbb9dc299db6057",
-          "sha256": "a17420310b114b31373429009bbf3ba92564006e88abd3e12ff952f5d09fd4c3",
-          "expected_sha": "81f2cd2742a30d3d7cdb56f3092915448544e39c"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-root-q0775-exact-quintic-seam-repair.json",
-          "bytes": 4815,
-          "git_blob_sha": "1c71ddd48007536a5bc27fc21d6b69d54a431015",
-          "sha256": "4063551f35f98f80065e7c371ae44c9e7c3c2ffeec39fd09f20620f126c13b29",
-          "expected_sha": "f1d5991923b900279aacf1975842393c87e5fe2c"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-root-q0775-coarse-exact-quintic-seam-repair.json",
-          "bytes": 4796,
-          "git_blob_sha": "8148dc745d6a4e2d1d5071a4cb334eef4d04505a",
-          "sha256": "39888128f2320e0b0b0b9ec6133eee677b92da8b44a8d2a050fe06ee2e51518c",
-          "expected_sha": "5227b165b8ccf65fcf96e9fd2c7de13a9930f527"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-root-vu032-exact-quintic-seam-repair.json",
-          "bytes": 4770,
-          "git_blob_sha": "628803e25173dcdfa45e2888e3975b8429b6c73a",
-          "sha256": "d8a2e11f41a3e0b8bb2c7e8724de78f3ba7bb3d230f1c260350a483daf267c62",
-          "expected_sha": "121626d4b3bc214ca64f6920035115e925733c17"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-root-q0775-fixed-tol7-chain.json",
-          "bytes": 3484,
-          "git_blob_sha": "c469bd3a30fd36f6ef5ec0a68489eeebee046556",
-          "sha256": "deda7cb63afd0ca7653b6bd42684192013f01b65f30160eda1f40206c6822cbe",
-          "expected_sha": "affa8c712db309cf2c384138316e4dd9597cbff1"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-14-exact-resume-RK48-GW-closed-r1/closed-refined-A-closed-all-phase-finite-pairs.json",
-          "bytes": 5052,
-          "git_blob_sha": "08d3b630407a80c3403d00d002f3874100f03a4e",
-          "sha256": "9dc679996d44046c36d8bf196b6fea07977ef4554cf1599628bc9ff3866f06ba",
-          "expected_sha": "0a62105c48bd67678cce68ba6c97214464ef460a"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-14-root-angular-rhs-comparison.json",
-          "bytes": 4522,
-          "git_blob_sha": "0ff7f86cb7b3bd79025e9abef36a79e77200bf26",
-          "sha256": "21b4c6221da1c9a0c2c64256a7cbc9f2c3d871e276e618f65de2a9b6b1763b99",
-          "expected_sha": "bdced7903d05f5cfab077d5a2ea9b6ae096e2168"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-14-exact-resume-actual-closed-r2/preceding-r1-exact-closed-terminal.json",
-          "bytes": 5736,
-          "git_blob_sha": "ef146a73ef633db75a782168f523db5978b2eceb",
-          "sha256": "6800e455b487f70a53f40fe754cc9d579f214fdcec36f69cd302bb626b5210a8",
-          "expected_sha": "93c9bba67a8b3a6fbcf7ccd4f02c6bf577e2cd14"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-q090-half-vp-tangent-inspection.json",
-          "bytes": 6919,
-          "git_blob_sha": "40299fbd91670dad590f3e2b35358e0c097743f8",
-          "sha256": "438055eacb3a3ee651eb1bdfce8ff25d91d299ef486f3ed6be080c6e0563962e",
-          "expected_sha": "bd44db1f4065b2242c2bb0636587747e712e8521"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-q090-half-freeq4-tangent-inspection.json",
-          "bytes": 6893,
-          "git_blob_sha": "97e8c35c89f18968e92d4d923606c3e79ac5f870",
-          "sha256": "e095e16d625d476f74fd6074650ad46eba519ddb2c98a42eef620a5be0112c42",
-          "expected_sha": "8357fa42bef89856d5c844cc6b835efc7440a954"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-14-exact-resume-RK24-radial4to8-closed-r1/closed/refined-A-closed-all-phase-finite-pairs.json",
-          "bytes": 3868,
-          "git_blob_sha": "877591e207eaed64c2f231325fb0494644c6453d",
-          "sha256": "edbd6ac8e1747cb07679cc9a4a2d678c8c33184b807622f1e0a30883abb6cb34",
-          "expected_sha": "e6d3e6fb74fe0f2b8ad471162ee478b1f45b3e8f"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-closure-rational-nonlinear-constants.json",
-          "bytes": 3145,
-          "git_blob_sha": "60e54ff243810155df35a6b6eeb82e622ec88329",
-          "sha256": "870fd921e11b268b3afc3a719dabfb367a75d838e0d7541eb81f4c0cd3b7081c",
-          "expected_sha": "b1f228953a8110fcccc2b0fc9ec3fa185c579b9c"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-closure-inner-canonical-correlation-constants.json",
-          "bytes": 1920,
-          "git_blob_sha": "492c3b4d62ed2ed7c71a5a338967c3b3eeedfd39",
-          "sha256": "7c5403d9582f126879d3a80438ca1bbecc4349b0c1a3698888891a018ecc3043",
-          "expected_sha": "aacaaf87524be3bba4bb61b7f7a4d09988f28588"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-closure-cell10-true-moments-taylor-r1-comparison.json",
-          "bytes": 2645,
-          "git_blob_sha": "5039524e1ae29588605c3dddaa88f00fb188c0b7",
-          "sha256": "d482d6d6ae88442005a850b584e09f9f815581d6a1184ecbba58fafc333f4ee9",
-          "expected_sha": "6df26fd426cca25e8e176a8840a05b726e5b5332"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-root-r37-normal-ball-arithmetic.json",
-          "bytes": 2769,
-          "git_blob_sha": "a8962769ecc618ad5fdd1058f3f8c863ccfe5082",
-          "sha256": "bd281be46d1a35f8b0b37812c4ef0111d1e05aaa9af7be7e41960f0c81285fea",
-          "expected_sha": "cd24bddbfc987b0158fca763d4ddcc285d1c12fa"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-root-finite-dn4-r1-rejection.json",
-          "bytes": 1905,
-          "git_blob_sha": "4f4225a3356990ffb54e282eafd3c690362868a5",
-          "sha256": "758177df580532ca7042404601356dddaf36096c8c9ea519efc7818846fc7c27",
-          "expected_sha": "6e663ae1a10400fbc227bc68a27475e072ad5983"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-14-exact-resume-RK48-readout-ENOSPC-r1/pipeline-terminal.json",
-          "bytes": 5428,
-          "git_blob_sha": "4046197e53775f14003e6153796b84f712015dce",
-          "sha256": "d63193f2faea05619548dbff0fc814f385998aa5f0219b5ee5ecda860d4862c4",
-          "expected_sha": "4929e2ba0eb00603736ede7c6a142e00b6d50a49"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-closure-r98-mixed-domain-exact-ledger.json",
-          "bytes": 4101,
-          "git_blob_sha": "7d1a157e267fa31d993dd5aad342341f2ff948d2",
-          "sha256": "29f9e46f11a65675f5d78a481b7701d7a440b7544643b48feed2ad12e8167511",
-          "expected_sha": "f7cfffefb24bf4352dd342fde4a0fe1ac41b22e4"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-closure-r70-fraction-bounds-r1.json",
-          "bytes": 1738,
-          "git_blob_sha": "3595f44a7005ca955ef65a07b6116c506b329703",
-          "sha256": "c73a78c28b02a219afe59c796ae9fd99b28f8bbc46fe73c58559dab3f0605609",
-          "expected_sha": "eb3e8deaf6a34f51c515b37604e670782859cfa8"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-14-exact-resume-RK48-GW-closed-r1/finite-collar.json",
-          "bytes": 5073,
-          "git_blob_sha": "5b0c3b370a95e523ee5b2054fe599dc4873567b0",
-          "sha256": "91108081cfda022961db8d72c8d18002468b8403944bb35362d24d5756da7426",
-          "expected_sha": "8baa4941da870e6b7a910a5a9059bf1533ee0834"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-14-exact-resume-actual-closed-r2/refined-A-closed-all-phase-finite-pairs.json",
-          "bytes": 1942,
-          "git_blob_sha": "4da2443219489b8f683a8a79378863f860482af2",
-          "sha256": "27028a09ae0b5893500ef2ff16e2494b2a9572ab62158838b4ef0f9287b095d0",
-          "expected_sha": "58a9e503b41e2b9bc8901cf5c5038910c383f30c"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-14-exact-resume-fixed-finite-collar-bound.json",
-          "bytes": 4220,
-          "git_blob_sha": "2c13391aa35f10bbf2440e532254c8fe27045912",
-          "sha256": "b358711641a83a8c3b2c643dd0a63defee9186d632ca6468607e8cc746a83961",
-          "expected_sha": "6825257b0dbee16b0669447d1fe2048fbfce2832"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-current-gap-preserving-complete-warm-r1-exact-chart-order.json",
-          "bytes": 11671,
-          "git_blob_sha": "a79c4ea186ae475c659a34e68c5645e74d8c1deb",
-          "sha256": "c9bdc5cb27f76cea1eb985ce9e0a1f26630e7b042074d1d03f657119db188264",
-          "expected_sha": "616744a5de8cc1a4e58e7094c4226517c54d9f90"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-eight-fine-q130-exact-chart-warm-r1-exact-chart-order.json",
-          "bytes": 11590,
-          "git_blob_sha": "f28cc16c687e48320c0ad888f3114387885ae51f",
-          "sha256": "35b84eccbef5fb449cef89921f17ac56b513a5682dcd0b41d38a84b2225bd329",
-          "expected_sha": "2362a808aafe45246b1321721be0df739352440d"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-eight-sync-fine-q130-size1035-warm-r1-exact-chart-order.json",
-          "bytes": 11580,
-          "git_blob_sha": "cb3cf2067e0f50618c0b66ebd6fc817f9a373313",
-          "sha256": "ae38569cfed970863b7c3b92e27e21db54a54dba9c5e88cd69da5b168eef8287",
-          "expected_sha": "fccb159b3bde8bc6531da7a18f8608f10f7e3e5d"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-eight-fine-q130-exact-chart-warm-r1-original-chart-probe.json",
-          "bytes": 10358,
-          "git_blob_sha": "afca40d5c66127e7d202bce8d079a055b74731b8",
-          "sha256": "567f34093ca1c671d5883effb2f94a9a8250f18e80715d50199913886f2fd743",
-          "expected_sha": "4a15b79e7e4781f81b4208b54e38b0e3f29c4cd9"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/root-m2-profile-quick.json",
-          "bytes": 12797,
-          "git_blob_sha": "1fb66b58ecf47b62fa1c001539ea82d7ec1f82fa",
-          "sha256": "9c400aa9f60e5a7c64285d3a586e08b0a213a7a4e5a7373e5344747443e25a07",
-          "expected_sha": "6a7b91eb2041ea2d8a583dde0374433108b171a0"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-28-R769-four-complete-branches-and-final-cap-costs.json",
-          "bytes": 7779,
-          "git_blob_sha": "04f2c157be952bebc9f95fbf0aafa894babe3548",
-          "sha256": "c6c57a8e0f3a35129c17ac0a2bbe1a5f438166df72c7ea23af368ab7cff4cc42",
-          "expected_sha": "e4123251771d6ba97a2d369757e5abe28cab3108"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-28-R771-complete-positive-meridians-and-remaining-cap-errors.json",
-          "bytes": 6949,
-          "git_blob_sha": "680b513ba5df19c6f041f1cac6b8909ecdb1e992",
-          "sha256": "9a774831dfa8af8992a85009a39175213abeb4ad43690581ec597f3feac5c549",
-          "expected_sha": "2d03edd1bada8cf1ccf4b657987dadfb5e6c6d59"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/root-m3-profile-reference.json",
-          "bytes": 3459,
-          "git_blob_sha": "a2e92ec3d709b14449c7e1ee10e04b0fab04fcd5",
-          "sha256": "54f55dc3ce7e3be75b3ded246cbea7ea9d52ecdc038c1412582ccff98c2337cd",
-          "expected_sha": "cbc30e6d8f764e86afe782018c684ba322e17719"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/public-actions-43672150224-1-modelresponse/original73-j-chunk-original-transport-receipt.json",
-          "bytes": 4904,
-          "git_blob_sha": "5b112966c5bfade2651ba0c871d2e65a3b86e98c",
-          "sha256": "69ac61a4e9b1b5d2d3419d88f6cc93d8e6ebba27423fee40d322bea03c788ef7",
-          "expected_sha": "28f4a71c80f7a2c3c7b5890f327f4f822aabb943"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/public-actions-43675377211-1-current576native/actual91-complete-fetch-receipt.json",
-          "bytes": 17001,
-          "git_blob_sha": "278366b05532c9ccaedb3200d2e0a6a6b1582923",
-          "sha256": "e3f3d38a604be4d4ce9c8fe912dfac77c2eeabff6636d634a41930c0a962463a",
-          "expected_sha": "167f93cb1ab44aa91ea76e8b9e5ec10f6757fccb"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-lossless-complete-historical-scientific-json-format-62.json",
-          "bytes": 41557,
-          "git_blob_sha": "63e3e2a1dbcc2c6bcd7a96ce4633e3a6789f961e",
-          "sha256": "339847e3d97c10b2ff53128978cda84dbcd46a2cd7968285af14a78c1a594027",
+          "path": "topics/visible-flex-larger-amplitude/results/R940-a-moving-positive-shoulder-island-supports-the-full-four-lens-image-in-the-exposed-Gauss-directions.md",
+          "bytes": 31484,
+          "git_blob_sha": "1cebe66cd9bec5f55dc782fa488d734d35bb8272",
+          "sha256": "81d84e3935704311decf9086fa6d4e11802d4ba584bb1795f5d08457e5b05831",
           "expected_sha": null
         }
       ],
@@ -456,25 +280,66 @@
         {
           "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
           "op": "replace",
-          "old": "119完整66科学/85交付、原18/三固定/207相21网随本提交启动，实际身份待回证。",
-          "text": "119源f9a0ddfa67c7c80b7aadb8d7dc9c1cc2afac24b2、run46257008692/1/job141327790465、科学PID2813于11:23:52Z真正开始，66/66实绑及首双README同源；原18/三固定/207相21网继续。"
+          "old": "- **新的实际完整域。** R930固定S形g与R934真两端领口/正K岛Dirichlet逆已付，整标量、变号和两边兼容欠。R931四lens有整帽pose与D/held；R935排旧中帽1e−6+reach，R936换两臂矩只付整平腰/r1，R938再排原指定全场精确嵌入，不授有限误差底；117完整20交付只prepared。R939真τ¹ᐟ⁴帽层付guu/两rim二阶jet/小相reach；R941将guu和真接缝扩至全相并付整held>6.73/握>15/含反射δE>0，仍为C²映射，有限相嵌入/余两Gram/全reach欠。R943精确正K肩必有C0/τ→∞，未排强C²集中解。116原source1a7d6bfeae9949f7ceeca2f9b27dfa9aa1463ca6、run46253818970/job141317828016/科学PID2933三家递增错、0阶段已保。真正速共jet前缀/浮点括区逆修源db4bac3027e797730b23ecc8b96e46d49ff136c3，run46255233533/1/job141322234973，11:02:23Z启动、launcher2733/科学2757，已实际返回原阶段，继续原18/9冻结/207相21网。有限canonical剪切/单调法向图不冒R934解析领口，当前全metric与法管未达。",
+          "text": "- **新的实际完整域。** R930固定S形g与R934真两端领口/正K岛Dirichlet逆已付，整标量、变号和两边兼容欠。R931四lens有整帽pose与D/held；R935排旧中帽1e−6+reach，R936换两臂矩只付整平腰/r1，R938再排原指定全场精确嵌入，不授有限误差底；117完整20交付只prepared。R939真τ¹ᐟ⁴帽层付guu/两rim二阶jet/小相reach；R941将guu和真接缝扩至全相并付整held>6.73/握>15/含反射δE>0，仍为C²映射，有限相嵌入/余两Gram/全reach欠。R943精确正K肩必有C0/τ→∞，未排强C²集中解。116原source1a7d6bfeae9949f7ceeca2f9b27dfa9aa1463ca6、run46253818970/job141317828016/科学PID2933三家递增错、0阶段已保。真正速共jet前缀/浮点括区逆修源db4bac3027e797730b23ecc8b96e46d49ff136c3，run46255233533/1/job141322234973，11:02:23Z启动、launcher2733/科学2757，已实际返回原阶段，继续原18/9冻结/207相21网。有限canonical剪切/单调法向图不冒R934解析领口，当前全metric与法管未达。 R940新真正K岛及完整C²比较像付whole held>7.42/握>12.5/δE>0、初r1；有限相全g/嵌入/全管欠。"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/open.md",
           "op": "replace",
-          "old": "119完整66科学/85交付、原18/三固定/207相21网随本提交启动，实际身份待回证。",
-          "text": "119源f9a0ddfa67c7c80b7aadb8d7dc9c1cc2afac24b2、run46257008692/1/job141327790465、科学PID2813于11:23:52Z真正开始，66/66实绑及首双README同源；原18/三固定/207相21网继续。"
-        },
-        {
-          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
-          "op": "replace",
-          "old": "- **原终态与责任。** 77/78/80/81/83/108/109终态已逐条真实CLI刊；各完整已返范围、原输出整身份、未知阶段/末网/child退出依对应2026-11-29终态notes。73旧/修各10/60、70仅30/60后cancelled，未知仍未知。85/86/87官方终态已独立发表、未返仍未知；89/91/92/94/95/96/97/98及上列原任务继续，94保四支60报告84网/13图。其余R814/816/821/824/826/827/828/839/841恢复责任依前open/notes。36旧报告删除被自动审批拒绝后取消，原件全保；44、39及35历史交付/源身份索引仅字面JSON空白无损格式化，精确数值和全部字段保。另17份已终态完整JSON只无损删外空白，全部测量/整身份原路径保。raw留runner，完整源参/run/整身份与必要结论保。",
-          "text": "- **原终态与责任。** 77/78/80/81/83/108/109终态已逐条真实CLI刊；各完整已返范围、原输出整身份、未知阶段/末网/child退出依对应2026-11-29终态notes。73旧/修各10/60、70仅30/60后cancelled，未知仍未知。85/86/87官方终态已独立发表、未返仍未知；89/91/92/94/95/96/97/98及上列原任务继续，94保四支60报告84网/13图。其余R814/816/821/824/826/827/828/839/841恢复责任依前open/notes。36旧报告删除被自动审批拒绝后取消，原件全保；44、39及35历史交付/源身份索引仅字面JSON空白无损格式化，精确数值和全部字段保。另17份终态及62份已结束历史科学JSON仅无损删外空白，全部精确测量/整身份原路径保。raw留runner，完整源参/run/整身份与必要结论保。"
+          "old": "- **新的全肩。** R930真实S形g把三Gram化为混合型标量；R934真实两端领口/正K岛逆不授全部两边兼容。R931整双lens帽及子域r1，R935排原指定中央/帽1e−6+reach，R936真实两臂矩仅付整平腰三Gram/r1。R938正Gauss面积排原指定精确嵌入，117完整20交付/四实体60报告84网仅prepared。R939真四分之一次帽层、guu、两rim二jet/小相reach和R941全相真母线/whole held>6.73/握>15/δE>0保；有限相嵌入、余两Gram及reach欠。R943只排位移/τ有界的精确正K肩，不排强C²集中解。116原source1a7d6bfeae9949f7ceeca2f9b27dfa9aa1463ca6、run46253818970/job141317828016/PID2933三家递增错，0/18、0/9、0/207、0/21保；修复source db4bac3027e797730b23ecc8b96e46d49ff136c3、run46255233533/1/job141322234973、launcher2733/科学2757已返原阶段，原18/9冻结/207相21网继续。正共jet前缀/括区逆不冒R934解析领口，实际全g/法管未达。",
+          "text": "- **新的全肩。** R930真实S形g把三Gram化为混合型标量；R934真实两端领口/正K岛逆不授全部两边兼容。R931整双lens帽及子域r1，R935排原指定中央/帽1e−6+reach，R936真实两臂矩仅付整平腰三Gram/r1。R938正Gauss面积排原指定精确嵌入，117完整20交付/四实体60报告84网仅prepared。R939真四分之一次帽层、guu、两rim二jet/小相reach和R941全相真母线/whole held>6.73/握>15/δE>0保；有限相嵌入、余两Gram及reach欠。R943只排位移/τ有界的精确正K肩，不排强C²集中解。116原source1a7d6bfeae9949f7ceeca2f9b27dfa9aa1463ca6、run46253818970/job141317828016/PID2933三家递增错，0/18、0/9、0/207、0/21保；修复source db4bac3027e797730b23ecc8b96e46d49ff136c3、run46255233533/1/job141322234973、launcher2733/科学2757已返原阶段，原18/9冻结/207相21网继续。正共jet前缀/括区逆不冒R934解析领口，实际全g/法管未达。 R940新真正K岛及完整C²比较像付whole held>7.42/握>12.5/δE>0、初r1；有限相全g/嵌入/全管欠。"
         },
         {
           "path": "topics/visible-flex-larger-amplitude/log.md",
           "op": "append",
-          "text": "\n## 2026-11-29 historical-science-json-format62 — Astra-larger-e4e2a2bf-20261126\n\n62份已结束历史科学JSON在原路径仅去字符串外SP/HT/LF/CR并保一个末LF；全部精确数字拼写、转义、字段顺序、科学测量与完整源/输出身份无损保留，不删文件/值，不编码归档，不运行科学。root逐件核原Git/SHA/字节及词法不变、全部解析值不变；六个有Actions身份的原run终态独立核实，早期无run/PID者明确不推断。15份活/待发request零依赖及原工作流触发范围见notes/2026-11-29-lossless-complete-historical-scientific-json-format-62.json。gross节省178681B，完整审计41557B，净137124B；不触Run46/48/49及此前拒绝删除36件。119唯一正式run/66绑定/PID同步入H/open。11:37工具缓存重置后从原Git/audit恢复全部已写blob，未重复运行科学或重推已刊结论。\n\n本条公共Actions真实CLI pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。\n"
+          "text": "\n## 2026-11-29 R940-complete-proof — Astra-larger-e4e2a2bf-20261126\n\nR940以新实际正负径向轮廓和两臂闭合，支付初reach≥1/D0<33.24、真完整帽pose、可动正K岛的全暴露支撑、完整C²比较映射的whole held>7.42/固定开握>12.5/含反射δE>0。所付平腰和岛子域不授全肩三Gram、有限相嵌入或整reach；原帽与其他肩之间正常管混合对子仍未证。全部主张限本真实新g/指定场，后继精确Cauchy障碍另刊，不拿完整像比较映射当全等距面。\n\n本条公共Actions真实CLI pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。\n"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
+          "op": "append",
+          "text": "\n- [R940](R940-a-moving-positive-shoulder-island-supports-the-full-four-lens-image-in-the-exposed-Gauss-directions.md)：R940新真正K岛及完整C²比较像付whole held>7.42/握>12.5/δE>0、初r1；有限相全g/嵌入/全管欠。\n"
+        }
+      ]
+    },
+    {
+      "id": "R944-complete-proof",
+      "message": "Add R944 弯抛物界C²唯一将原crest传到不相容完整帽",
+      "files": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/results/R944-curved-parabolic-Cauchy-uniqueness-transmits-the-R940-crest-through-its-hyperbolic-return-to-an-incompatible-cap.md",
+          "bytes": 20869,
+          "git_blob_sha": "aed36261d551ab6f5dbff3af8dda0b464e90ba5a",
+          "sha256": "4ff540df00ce09ca987d045343c753eecf31509a07535dd07c9b93e18d3a0dbd",
+          "expected_sha": null
+        }
+      ],
+      "edits": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "root_pull_ledger",
+          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "replace",
+          "old": "- **新的实际完整域。** R930固定S形g与R934真两端领口/正K岛Dirichlet逆已付，整标量、变号和两边兼容欠。R931四lens有整帽pose与D/held；R935排旧中帽1e−6+reach，R936换两臂矩只付整平腰/r1，R938再排原指定全场精确嵌入，不授有限误差底；117完整20交付只prepared。R939真τ¹ᐟ⁴帽层付guu/两rim二阶jet/小相reach；R941将guu和真接缝扩至全相并付整held>6.73/握>15/含反射δE>0，仍为C²映射，有限相嵌入/余两Gram/全reach欠。R943精确正K肩必有C0/τ→∞，未排强C²集中解。116原source1a7d6bfeae9949f7ceeca2f9b27dfa9aa1463ca6、run46253818970/job141317828016/科学PID2933三家递增错、0阶段已保。真正速共jet前缀/浮点括区逆修源db4bac3027e797730b23ecc8b96e46d49ff136c3，run46255233533/1/job141322234973，11:02:23Z启动、launcher2733/科学2757，已实际返回原阶段，继续原18/9冻结/207相21网。有限canonical剪切/单调法向图不冒R934解析领口，当前全metric与法管未达。 R940新真正K岛及完整C²比较像付whole held>7.42/握>12.5/δE>0、初r1；有限相全g/嵌入/全管欠。",
+          "text": "- **新的实际完整域。** R930固定S形g与R934真两端领口/正K岛Dirichlet逆已付，整标量、变号和两边兼容欠。R931四lens有整帽pose与D/held；R935排旧中帽1e−6+reach，R936换两臂矩只付整平腰/r1，R938再排原指定全场精确嵌入，不授有限误差底；117完整20交付只prepared。R939真τ¹ᐟ⁴帽层付guu/两rim二阶jet/小相reach；R941将guu和真接缝扩至全相并付整held>6.73/握>15/含反射δE>0，仍为C²映射，有限相嵌入/余两Gram/全reach欠。R943精确正K肩必有C0/τ→∞，未排强C²集中解。116原source1a7d6bfeae9949f7ceeca2f9b27dfa9aa1463ca6、run46253818970/job141317828016/科学PID2933三家递增错、0阶段已保。真正速共jet前缀/浮点括区逆修源db4bac3027e797730b23ecc8b96e46d49ff136c3，run46255233533/1/job141322234973，11:02:23Z启动、launcher2733/科学2757，已实际返回原阶段，继续原18/9冻结/207相21网。有限canonical剪切/单调法向图不冒R934解析领口，当前全metric与法管未达。 R940新真正K岛及完整C²比较像付whole held>7.42/握>12.5/δE>0、初r1；有限相全g/嵌入/全管欠。 R944真弯抛物C²唯一/双曲能量/椭圆Carleman把R940中央经实返回强迫到不相容完整帽；排指定精确场，无1e−6正底泛化。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/open.md",
+          "op": "replace",
+          "old": "- **新的全肩。** R930真实S形g把三Gram化为混合型标量；R934真实两端领口/正K岛逆不授全部两边兼容。R931整双lens帽及子域r1，R935排原指定中央/帽1e−6+reach，R936真实两臂矩仅付整平腰三Gram/r1。R938正Gauss面积排原指定精确嵌入，117完整20交付/四实体60报告84网仅prepared。R939真四分之一次帽层、guu、两rim二jet/小相reach和R941全相真母线/whole held>6.73/握>15/δE>0保；有限相嵌入、余两Gram及reach欠。R943只排位移/τ有界的精确正K肩，不排强C²集中解。116原source1a7d6bfeae9949f7ceeca2f9b27dfa9aa1463ca6、run46253818970/job141317828016/PID2933三家递增错，0/18、0/9、0/207、0/21保；修复source db4bac3027e797730b23ecc8b96e46d49ff136c3、run46255233533/1/job141322234973、launcher2733/科学2757已返原阶段，原18/9冻结/207相21网继续。正共jet前缀/括区逆不冒R934解析领口，实际全g/法管未达。 R940新真正K岛及完整C²比较像付whole held>7.42/握>12.5/δE>0、初r1；有限相全g/嵌入/全管欠。",
+          "text": "- **新的全肩。** R930真实S形g把三Gram化为混合型标量；R934真实两端领口/正K岛逆不授全部两边兼容。R931整双lens帽及子域r1，R935排原指定中央/帽1e−6+reach，R936真实两臂矩仅付整平腰三Gram/r1。R938正Gauss面积排原指定精确嵌入，117完整20交付/四实体60报告84网仅prepared。R939真四分之一次帽层、guu、两rim二jet/小相reach和R941全相真母线/whole held>6.73/握>15/δE>0保；有限相嵌入、余两Gram及reach欠。R943只排位移/τ有界的精确正K肩，不排强C²集中解。116原source1a7d6bfeae9949f7ceeca2f9b27dfa9aa1463ca6、run46253818970/job141317828016/PID2933三家递增错，0/18、0/9、0/207、0/21保；修复source db4bac3027e797730b23ecc8b96e46d49ff136c3、run46255233533/1/job141322234973、launcher2733/科学2757已返原阶段，原18/9冻结/207相21网继续。正共jet前缀/括区逆不冒R934解析领口，实际全g/法管未达。 R940新真正K岛及完整C²比较像付whole held>7.42/握>12.5/δE>0、初r1；有限相全g/嵌入/全管欠。 R944真弯抛物C²唯一/双曲能量/椭圆Carleman把R940中央经实返回强迫到不相容完整帽；排指定精确场，无1e−6正底泛化。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/log.md",
+          "op": "append",
+          "text": "\n## 2026-11-29 R944-complete-proof — Astra-larger-e4e2a2bf-20261126\n\nR944对R940真弯界H′非零直接造geodesic/部分Legendre图。两侧阶m≥2的连续C²差满足C1主系数的t^m模型；双曲真实能量E′≤((m+δ)/t+C)E及零jet E(η)=O(η^(m+2))，椭圆两次分部积分Carleman只用C1系数，未借竞争场第三导数。真负返回每侧光学损失<.253+ .0042，保非空角区，经两真实正K岛到末lip。完整flat区域ruling在真实.001唇将指定帽倾法向> .94传回，和被强迫水平切面矛盾。故任何精确C²肩/自由lip均不能接该指定中央+完整cap。root全文与能量/权函数/实际速度/末ruling逐式核验，另有数学代理独立核。仅排原精确输入，不授1e−6有限Gram正底，继续换实际g/自由端姿。\n\n本条公共Actions真实CLI pull于{{ACTUAL_PULL_UTC}}至{{ACTUAL_PULL_HEAD}}后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。\n"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
+          "op": "append",
+          "text": "\n- [R944](R944-curved-parabolic-Cauchy-uniqueness-transmits-the-R940-crest-through-its-hyperbolic-return-to-an-incompatible-cap.md)：R944真弯抛物C²唯一/双曲能量/椭圆Carleman把R940中央经实返回强迫到不相容完整帽；排指定精确场，无1e−6正底泛化。\n"
         }
       ]
     }
