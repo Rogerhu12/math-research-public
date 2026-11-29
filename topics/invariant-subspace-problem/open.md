@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-zero-leaf-peripheral-F-unit-3270-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-normal-moment-critical-type-3275-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -129,7 +129,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 [同W首位域与正定来源能量](results/R271-appendix-same-w-first-block-domain-and-positive-schur-source-energy.md)已给Sh∈H iff整个偶块在H，准确费用Γ(u)=sup|〈Ju,JHz〉|²/||Kz||²；原N/Y正则化列的全物理范数不能隐藏该费。W仅付g0∈closure RanK*，续同u的Γ有限性及原1/16输出逆权，不换任意闭包来源。
 
 
-原Haar旧逆/平滑/全旗、解析右倍数/指定flat排除、全低系数最优线性及长幂指数窗均保。a≥0∈ℓ²∖ℓ¹的S_a(t)∈closureF、B_a恰norm连续来源及ℓ¹成员二分保。新[正时间外理想分母的同源奇阶排除](results/R12-appendix-positive-time-common-power-denominators-outside-old-ideal-and-odd-square-exclusion.md)：按固定预算递归选同Rε，P=RεS_a(t)∈F全旗quasi，正时间紧窗范数逼近S且dist(P,B_a)=||P||>0。真实共同域付S_t e^(tH_L)=S_tail；future删头和移动N=2(di+k)+4真尾Ω保全部carry、未知||Y||^N，故全固定t≥0,k≥0的Y²=C^(2k+1)P²无解。只此Rε及明列解析/解析右倍因子、原全H闭根域；不排任意共同flat或未知旗商。已转未覆盖真实平方来源，J=全flat核/普通ISP仍开。
+原Haar旧逆/平滑/全旗、线性最优/长幂费用、S_a/B_a二分及外B正时间同Rε全固定k,t奇阶平方排除保档。新[正常矩临界型与有限/紧运输逆项障碍](results/R230-appendix-all-normal-scalar-moment-critical-type-and-termwise-inverse-calculus.md)：任何非零正常矩整函数的log⁴ᐟ³型在全部充分大半径有统一正/有限界；固定A>500W的e^(-An⁴)预算已迫全部矩零。有限正常列v_n或固定紧K C^n x的归一dyadic返还强趋非零；保真实v_n∈RanC^n，用原移动柱窗得log||C^-n_j v_n_j||/n_j⁴→∞，每个固定z≠0的逆级数项发散。保全部有限列抵消，不假紧K交换。未排无限非紧/非逐项闭演算/未知旗特殊域；续原首位v=1真实单位D_n的同g联合图紧性。J=全flat核与普通ISP仍开。
 
 
 [闭平方根的实际gauge分母](results/R12-appendix-regularized-gauge-square-root-actual-flat-denominator.md)已给明确P=RQ与Y，完整C自伴性把PT有界返回PH入原域；奇幂根的R/Q本身也须平坦。继续支付同一未知根的实际GR=RT+Q接口及全C自伴域。R143只有原二阶乘子的该接口，不能把头像反根直接识别为它，也不能把一般平坦源变成分母。
