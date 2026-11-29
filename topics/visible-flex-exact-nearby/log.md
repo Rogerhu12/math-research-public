@@ -193,3 +193,5 @@ results.md的R150前完整索引移至同层results-before-R150.md，保持<100K
 2026-11-29 12:04:50 UTC — R150-E128：46257605746/1四shard全1424；原hybrid128块真逆<228.785，原CℱB完整两式Schur与低65保；整193门未付。 继续原全core/全matching完成门。
 
 2026-11-29 12:05:03 UTC — R150-MCAP：同真实selected γ的全频B/Cmean已精确匹配，cut改动<2.28e−7；新内collar源有完整弱/finite193费用，原body残差仍在。 继续原全core/全matching完成门。
+
+2026-11-29 12:05:14 UTC — R150-MSRC：同真实全频cap匹配的Poisson collar追加普通源<.00112、H1/3源<.05，包含真mean；旧body残差/逆域/全部匹配未授。 继续原全core/全matching完成门。

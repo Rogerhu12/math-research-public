@@ -43,3 +43,5 @@
 - [R150-E128：完整128块实际逆与65角坐标Schur](results/R150-finite-actual-128-coordinate-inverse-and-65-coordinate-Schur.md)：全1424真实union、完整CℱB/mean/七ports，未冒领整193逆。
 
 - [R150-MCAP：真实全频帽匹配trial](results/R150-nonlinear-actual-full-frequency-cap-matched-core-trial.md)：完整B/Cmean精确，固定γ准入及显式有符号内部缺陷。
+
+- [R150-MSRC：帽匹配trial的全普通与强体源](results/R150-nonlinear-strong-source-for-the-cap-matched-collar-trial.md)：完整角导、Poisson lift及两实际源范数，保mean。
