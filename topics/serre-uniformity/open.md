@@ -105,6 +105,8 @@ R1221第二PD给redD=A_aT，2n非零Smithunit；actual CM image识别kerT为饱�
 
 [R1254](results/R1254-original-invertible-SS-principal-transport-and-block-determinant.md)原QJ−S=ℒ(QR_S)、ℒh=(6B−2)h−3Brh′给指定N+1维正块同构，且c(QJ_S)=c(S)。真实P(S,T)=mΣJ_ST/(2rA′²)完美，行列式全单位；canonical输入却须Jcan_T=−12mγ² rem_BQ[(Q+3BQ′)Φ_T^p]，零节点重数1、其余3且Frob保留。原CM cross=−m hℓ c(QJcan_T)，未由整块完美冒推指定读数非零。
 
+[R1255](results/R1255-original-CM-primitive-leading-unit-and-Frobenius-trace.md)令P=r^(2N+2)Q²，实际hℓ=[Bℓ]HA满足hℓ^−1=P_(2N)，并由真balanced Saalschütz给Q0² h^0_(2N)(4/3)_N(1/2)_N/[(13/6)_N(−1/3)_N]单位。TA所有节点值及原canonical cross的完整短系数由此确定，零节点权与非零三轨道分别保；Φ_T(λ)^p仍在分子。原函数首项单位不能替指定Frob和非零。
+
 ## O5：原固定 Y 的有效断点
 
 R805–930 固定源/全jets/两图/Norm/trace/锚/运行 pins 见[逐字前态](open-archive-2026-11-28-before-exact-Lame-conjugation.md)沿链，不重算。R907原四artifact真404，producer_inputs_pending；不能据摘要重造数组。五目标128→672、E2176九NormΦ/两端格仍需原 producer。未付 real Rcal I_Z³、YP/FM128/634、508主部rank507、P1 c/a、原σ/cY、活跃eη、d/N、nonp/Poincaré/splitting。R870的16ni/1959位d*须合法好约化非零；YL1=0非rank0、UE=dY+2period、End⁰G=F、torus≥g+1、μ3qφ*=0均不删Y。

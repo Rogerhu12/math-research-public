@@ -1,5 +1,7 @@
 # 结论索引
 
+- **实际CM原函数首项及canonical短系数（已证明）**：[R1255](results/R1255-original-CM-primitive-leading-unit-and-Frobenius-trace.md)令P=r^(2N+2)Q²，实际hℓ=[Bℓ]HA满足hℓ^−1=P_(2N)，并由真balanced Saalschütz给Q0² h^0_(2N)(4/3)_N(1/2)_N/[(13/6)_N(−1/3)_N]单位。TA所有节点值及原canonical cross的完整短系数由此确定，零节点权与非零三轨道分别保；Φ_T(λ)^p仍在分子。原函数首项单位不能替指定Frob和非零。
+
 - **实际SS主部的可逆运输及准确块行列式（已证明）**：[R1254](results/R1254-original-invertible-SS-principal-transport-and-block-determinant.md)原QJ−S=ℒ(QR_S)、ℒh=(6B−2)h−3Brh′给指定N+1维正块同构，且c(QJ_S)=c(S)。真实P(S,T)=mΣJ_ST/(2rA′²)完美，行列式全单位；canonical输入却须Jcan_T=−12mγ² rem_BQ[(Q+3BQ′)Φ_T^p]，零节点重数1、其余3且Frob保留。原CM cross=−m hℓ c(QJcan_T)，未由整块完美冒推指定读数非零。
 
 - **实际CM与指定SS主部的Serre配对（已证明）**：[R1253](results/R1253-original-CM-Serre-pairing-and-low-SS-principal-parts.md)原αS全部SS有限极部准确降为E_s/u，Serre配对P(S,T)=mΣE_sT_s/(rA′)；在原TA取值−m cS hℓ。S=TA、Tstar各cS单位，实际Gram第一槽却是ωS=−Σ2E_s/(3γ²Bs²)e_s，不等同vS/vH。S=Q明确给原Cartier余核方向；不能由此宣canonical指定CM cross或wholeMW jet非零。

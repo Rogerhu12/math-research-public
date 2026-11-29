@@ -319,3 +319,9 @@
 - 实际主部逐项付J节点值，最高次单位给全块显式逆；Schur消元、resultant和Vandermonde保全部号及零节点。原Gram直接约消规范Frob权给canonical余数，不把二类源S当原T。o1原证/root纸核整块和相位，纯纸面。
 - R1253真推823477e5abf1df56cddbdc4777b9556fe70d2eca；非快进立即重试两次实际pull：21a610b4d10fba6836f498bec40b2334f5269f77/23:59:20与798327ec3044e5affe6cd0e29fd2edd9666cc822/23:59:31UTC，两个README差异均为空。主目标OPEN。
 - 本push规则：本地真实pull至 d25260e5262bc31bd831489c9b32f771b6ac3ddc（2026-11-29T00:02:37Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1255 实际CM原函数首项及canonical短系数
+
+- 完美Serre配对在节点Lagrange基给TA值，最高系数TA_N=−1与全部根倒幂和消去给hℓ精确逆。Saalschütz取真平衡的有理参数后才约化，全部因子避p；canonical插值保零节点和Frob。o1原证/root纸核端点、s0=N、有限乘积与原边值。
+- R1254真推819c151ba4710ae5f6af5235f5b2fbf7c776754b；实际pull d25260e5262bc31bd831489c9b32f771b6ac3ddc/2026-11-29 00:02:37UTC，两README差异为空。主目标OPEN。
+- 本push规则：本地真实pull至 275c76c8034a2915ad4a4e932c3decfe510a20ae（2026-11-29T00:03:21Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
