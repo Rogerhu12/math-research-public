@@ -1,0 +1,14 @@
+{
+  "schema": "isp-topic-size-metadata-only-v1",
+  "utc": "2026-11-29 07:14:23 UTC",
+  "tree": "a1d74417d1ed6a905426877769bc7a059a89c13c",
+  "entries": 12098,
+  "blobs": 11952,
+  "totalBytes": 151851894,
+  "truncated": false,
+  "markdownAtLeast100000": [],
+  "blobsAboveFiveMiB": [],
+  "contentDownloaded": false,
+  "recomputationExecuted": false
+}
+

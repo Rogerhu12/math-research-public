@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜原奇阶系数的精确二次幂指数。** [完整证明](results/R12-appendix-sharp-quadratic-nilpotence-order-of-complete-odd-head-coefficient-ideal.md)：首一规约+反向权给整数d^(W+1)源，W=(k+1)(k+2)/2；符号置换交错和与明确高项专化证d^W非零，平方变量确nilindex(k+1)(k+2)+2，有限交换矩阵实现。无运行；实际Haar费用/根另保原接口。
+
 - **2026-11-29｜整HN0的独立首一二次/完整原四元模型。** [完整证明](notes/R150-appendix-unit211-W-b0-f-zero-entire-HN-zero-independent-monic-quadratics-and-complete-four-generator-original-model.md)：qλ与新qη纯权独立、基1/λ/η/λη和真实动作矩阵；11原式×4全44列，g图与qη完整普通桥把每列回13原。双向同构保物理unit像和重根；二三矩普通恢复σ将固定权规范核心≤2。不声称全权有限free、非新计算/判空。
 
 - 2026-11-29｜[CNP/C7 同 λ 四标量的唯一首次原输入](notes/2026-11-29-unit211-W-b0-f-zero-full-CNP-C7-four-same-lambda-scalars-and-e-fields-8542-input.md)：源码 fea78684 固定十真原、同 σ／t 全回返及四目标次序；仅终端十乘子的纯 e 分母给覆盖，整域目标采用字面旧原子正幂。首次执行前静修已完成，120秒／1GiB、外层135秒，发布后由 Actions 唯一启动。
