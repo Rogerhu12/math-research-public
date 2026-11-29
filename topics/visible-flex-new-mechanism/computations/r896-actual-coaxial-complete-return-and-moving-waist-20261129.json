@@ -1,0 +1,332 @@
+{
+  "world_id": "R896-physical-two-regular-clocks-and-directional-shape-columns-with-a-fixed-coaxial-return-v1",
+  "seconds": 2350,
+  "levels": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "work": [
+    [
+      11,
+      24
+    ],
+    [
+      15,
+      32
+    ],
+    [
+      19,
+      40
+    ]
+  ],
+  "independent": [
+    [
+      15,
+      32
+    ],
+    [
+      19,
+      44
+    ],
+    [
+      25,
+      56
+    ]
+  ],
+  "work_paths": 8,
+  "independent_paths": 16,
+  "work_cut_angles": 5,
+  "ind_cut_angles": 8,
+  "donor_block": 48,
+  "donors": 23,
+  "geometry_slack": 0.00015,
+  "freeze_eta": 0.0001,
+  "last_design_level": 1,
+  "elliptic": [
+    {
+      "band": 2,
+      "basis": [
+        0,
+        0.23,
+        0.43,
+        0.59,
+        0.78,
+        0.93,
+        1
+      ],
+      "gauss": 4,
+      "angles": 17,
+      "guard_angles": 24,
+      "guard_subrad": 3,
+      "widths": [
+        0.025,
+        0.075,
+        0.15
+      ],
+      "blends": [
+        1,
+        0.8,
+        0.6,
+        0.4,
+        0.2,
+        0.1,
+        0.05,
+        0.025,
+        0.0125,
+        0.003125,
+        0
+      ],
+      "radial_block": 16,
+      "floor": 0.008
+    },
+    {
+      "band": 3,
+      "basis": [
+        0,
+        0.13,
+        0.29,
+        0.44,
+        0.54,
+        0.69,
+        0.81,
+        0.92,
+        1
+      ],
+      "gauss": 5,
+      "angles": 23,
+      "guard_angles": 32,
+      "guard_subrad": 3,
+      "widths": [
+        0.025,
+        0.075,
+        0.15
+      ],
+      "blends": [
+        1,
+        0.8,
+        0.6,
+        0.4,
+        0.2,
+        0.1,
+        0.05,
+        0.025,
+        0.0125,
+        0.003125,
+        0
+      ],
+      "radial_block": 16,
+      "floor": 0.008
+    },
+    {
+      "band": 4,
+      "basis": [
+        0,
+        0.08,
+        0.19,
+        0.3,
+        0.42,
+        0.51,
+        0.6,
+        0.72,
+        0.8,
+        0.89,
+        0.95,
+        1
+      ],
+      "gauss": 6,
+      "angles": 31,
+      "guard_angles": 48,
+      "guard_subrad": 3,
+      "widths": [
+        0.025,
+        0.075,
+        0.15
+      ],
+      "blends": [
+        1,
+        0.8,
+        0.6,
+        0.4,
+        0.2,
+        0.1,
+        0.05,
+        0.025,
+        0.0125,
+        0.003125,
+        0
+      ],
+      "radial_block": 16,
+      "floor": 0.008
+    }
+  ],
+  "independent_elliptic": [
+    {
+      "band": 3,
+      "basis": [
+        0,
+        0.16,
+        0.4,
+        0.72,
+        0.88,
+        0.97,
+        1
+      ],
+      "gauss": 5,
+      "angles": 23,
+      "guard_angles": 32,
+      "guard_subrad": 3,
+      "widths": [
+        0.025,
+        0.075,
+        0.15
+      ],
+      "blends": [
+        1,
+        0.8,
+        0.6,
+        0.4,
+        0.2,
+        0.1,
+        0.05,
+        0.025,
+        0.0125,
+        0.003125,
+        0
+      ],
+      "radial_block": 18,
+      "floor": 0.008
+    },
+    {
+      "band": 4,
+      "basis": [
+        0,
+        0.1,
+        0.24,
+        0.42,
+        0.62,
+        0.8,
+        0.92,
+        0.975,
+        1
+      ],
+      "gauss": 6,
+      "angles": 31,
+      "guard_angles": 40,
+      "guard_subrad": 3,
+      "widths": [
+        0.025,
+        0.075,
+        0.15
+      ],
+      "blends": [
+        1,
+        0.8,
+        0.6,
+        0.4,
+        0.2,
+        0.1,
+        0.05,
+        0.025,
+        0.0125,
+        0.003125,
+        0
+      ],
+      "radial_block": 18,
+      "floor": 0.008
+    },
+    {
+      "band": 5,
+      "basis": [
+        0,
+        0.055,
+        0.135,
+        0.255,
+        0.42,
+        0.59,
+        0.75,
+        0.865,
+        0.945,
+        0.985,
+        1
+      ],
+      "gauss": 7,
+      "angles": 37,
+      "guard_angles": 56,
+      "guard_subrad": 3,
+      "widths": [
+        0.025,
+        0.075,
+        0.15
+      ],
+      "blends": [
+        1,
+        0.8,
+        0.6,
+        0.4,
+        0.2,
+        0.1,
+        0.05,
+        0.025,
+        0.0125,
+        0.003125,
+        0
+      ],
+      "radial_block": 18,
+      "floor": 0.008
+    }
+  ],
+  "iterations": [
+    2,
+    2,
+    3
+  ],
+  "column_step": 2e-7,
+  "check_step": 5e-7,
+  "seeds": [
+    89611,
+    89629
+  ],
+  "tolerance": 0.0015,
+  "weights": {
+    "geometry": 2,
+    "paths": 1.5,
+    "wedge": 0.15,
+    "coframe": 0.3,
+    "cut": 0.55
+  },
+  "dampings": [
+    0.0015,
+    0.01,
+    0.07
+  ],
+  "rates": [
+    1,
+    0.5,
+    0.25,
+    0.125
+  ],
+  "trust": [
+    0.1,
+    0.085,
+    0.065
+  ],
+  "phases": [
+    0,
+    0.7853981633974483,
+    1.5707963267948966,
+    2.356194490192345,
+    3.141592653589793
+  ],
+  "return_work": 13,
+  "return_independent": 19
+}

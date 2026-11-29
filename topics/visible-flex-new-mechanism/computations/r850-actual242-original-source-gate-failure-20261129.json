@@ -1,0 +1,159 @@
+{
+  "schema": "R850_actual242_original_natural_source_gate_failure_v1",
+  "run": 46286772452,
+  "job": 141421079787,
+  "head": "3b53068d5cd85bb7c834c0b3886a265e0ee95ead",
+  "completed_at": "2026-11-29T16:56:45Z",
+  "conclusion": "failure",
+  "all_job_steps_completed": true,
+  "first_complete_log": {
+    "path": "topics/visible-flex-new-mechanism/computations/r850-actual242-first-natural-source-gate-failure-20261129.log",
+    "blob": "af8a8581392113f1c9ceaee4a88f2e5d67fad387",
+    "bytes": 339267,
+    "sha256": "af0c01180533c2a4b8a4efeaeb3c69c7eb32b6f75f3768d76586a844bab50998"
+  },
+  "official_artifacts": [],
+  "actual_request": {
+    "path": "topics/visible-flex-new-mechanism/computations/request-r850-complete-545-leaves-original-annulus-20261129.json",
+    "blob": "ef7f86b02d7481d6d0209c9bd57bb9a10e2e5942",
+    "bytes": 51702,
+    "sha256": "a84b90ffeb3ccaa5f89b2c87352f6adfd7de2d91db94907ab9eeb68dc9d138b8"
+  },
+  "failed_step": "Verify the complete scientific schedule and every previous and current source",
+  "exception": "ValueError: Unreviewed dynamic import in r811_r850_restore_the_third_complete_annulus_checkpoint:175",
+  "source_owner_actual_operation": "import_module(READERS[a.case])",
+  "scientific_evaluations": 0,
+  "source_restore_started": false,
+  "old_scientific_fees_unchanged": true,
+  "successfully_fetched_first_logs": 1,
+  "steps": [
+    {
+      "name": "Set up job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 1,
+      "started_at": "2026-11-29T16:56:21Z",
+      "completed_at": "2026-11-29T16:56:22Z"
+    },
+    {
+      "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 2,
+      "started_at": "2026-11-29T16:56:22Z",
+      "completed_at": "2026-11-29T16:56:34Z"
+    },
+    {
+      "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 3,
+      "started_at": "2026-11-29T16:56:34Z",
+      "completed_at": "2026-11-29T16:56:40Z"
+    },
+    {
+      "name": "Verify the complete scientific schedule and every previous and current source",
+      "status": "completed",
+      "conclusion": "failure",
+      "number": 4,
+      "started_at": "2026-11-29T16:56:40Z",
+      "completed_at": "2026-11-29T16:56:42Z"
+    },
+    {
+      "name": "Bootstrap the pinned wide-directory uploader",
+      "status": "completed",
+      "conclusion": "skipped",
+      "number": 5,
+      "started_at": "2026-11-29T16:56:42Z",
+      "completed_at": "2026-11-29T16:56:42Z"
+    },
+    {
+      "name": "Reserve the full live checkpoint, future output and kernel transport space",
+      "status": "completed",
+      "conclusion": "skipped",
+      "number": 6,
+      "started_at": "2026-11-29T16:56:42Z",
+      "completed_at": "2026-11-29T16:56:42Z"
+    },
+    {
+      "name": "Authenticate all external material providers and preserve their original accounting",
+      "status": "completed",
+      "conclusion": "skipped",
+      "number": 7,
+      "started_at": "2026-11-29T16:56:42Z",
+      "completed_at": "2026-11-29T16:56:42Z"
+    },
+    {
+      "name": "Recover the whole original live state and verify each current semantic header",
+      "status": "completed",
+      "conclusion": "skipped",
+      "number": 8,
+      "started_at": "2026-11-29T16:56:42Z",
+      "completed_at": "2026-11-29T16:56:42Z"
+    },
+    {
+      "name": "Open the original immutable operands and resume the unchanged full annulus solve",
+      "status": "completed",
+      "conclusion": "skipped",
+      "number": 9,
+      "started_at": "2026-11-29T16:56:42Z",
+      "completed_at": "2026-11-29T16:56:42Z"
+    },
+    {
+      "name": "Archive all original arrays, new material columns and their actual complete frontiers",
+      "status": "completed",
+      "conclusion": "skipped",
+      "number": 10,
+      "started_at": "2026-11-29T16:56:42Z",
+      "completed_at": "2026-11-29T16:56:42Z"
+    },
+    {
+      "name": "Check for an interrupted checkpoint directory",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 11,
+      "started_at": "2026-11-29T16:56:42Z",
+      "completed_at": "2026-11-29T16:56:42Z"
+    },
+    {
+      "name": "Retain any interrupted original-byte restoration under its actual path",
+      "status": "completed",
+      "conclusion": "skipped",
+      "number": 12,
+      "started_at": "2026-11-29T16:56:42Z",
+      "completed_at": "2026-11-29T16:56:42Z"
+    },
+    {
+      "name": "Retain original administrative receipts after any result",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 13,
+      "started_at": "2026-11-29T16:56:42Z",
+      "completed_at": "2026-11-29T16:56:43Z"
+    },
+    {
+      "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+      "status": "completed",
+      "conclusion": "skipped",
+      "number": 25,
+      "started_at": "2026-11-29T16:56:43Z",
+      "completed_at": "2026-11-29T16:56:43Z"
+    },
+    {
+      "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 26,
+      "started_at": "2026-11-29T16:56:43Z",
+      "completed_at": "2026-11-29T16:56:43Z"
+    },
+    {
+      "name": "Complete job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 27,
+      "started_at": "2026-11-29T16:56:43Z",
+      "completed_at": "2026-11-29T16:56:43Z"
+    }
+  ]
+}
