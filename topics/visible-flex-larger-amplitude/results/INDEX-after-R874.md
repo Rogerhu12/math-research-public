@@ -99,3 +99,7 @@
 ## R890：两份完整边界响应恢复整个标号环面度量
 
 [完整证明](R890-zero-screening-harmonic-products-recover-the-entire-marked-annular-metric.md)。全E0定模数、两rim角导数及第一跨圈2×2旋转矩中的相对角；M=∂μEμ|0以两边真实harmonic traces所有正负Fourier与径向指数矩，直接恢复全共形密度，不借未核逆Calderón定理。给Bernstein beta核径向误差、Fejér角尾及真下界归一化的充分全域Gram界，明确输入正则/矩误差/标号误差条件；单μ测M的1+μ/λ代价和实际双Poisson形状导数均付。每相图的存在不冒强C²时间连续，完整物理几何/reach仍独立未付。
+
+## 已完成 R769/R777 原报告的精确容量替换
+
+[54整件身份清单](../notes/2026-11-29-r769-r777-completed-sphere-report-identities.json)逐件保原路径、bytes、SHA256、Git及原真实run/source/完成；R769四族完整解释与25件联合索引、R777四族完整解释与31件联合索引、全源参及原immutable发布继续保留。54可重算原层报告共2787598B，以15195B身份表替换净减2772403B；全部活动/已备科学依赖均不含这些notes，原父输入/唯一状态未退。原科学失败结论不改。完整log原样转至新卷，非节选。

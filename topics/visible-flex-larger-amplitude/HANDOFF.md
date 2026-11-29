@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29 06:04:31 UTC因02:30终端实际断连/恢复超时按§8从真实main `e7f90a4098aa3c4254b8c7305d80a30487eaeb55`整合，双README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变。最后真实终端pull为02:28:25至af8b935af5e166ce95ab54c706b2831740cf0173，末CLI推40070c25454cca26c372b4b88edb95a640784f21。2026-11-29 05:58:53 UTC实际重试终端仍返No usable execution environment，未执行pull。API读取不冒pull；每小时实际同步义务保留、终端可用即恢复。新README仅阅差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-29 06:06:46 UTC因02:30终端实际断连/恢复超时按§8从真实main `2951139b3918f8cecb56fffc9bdbf9a6b3dce15b`整合，双README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变。最后真实终端pull为02:28:25至af8b935af5e166ce95ab54c706b2831740cf0173，末CLI推40070c25454cca26c372b4b88edb95a640784f21。2026-11-29 05:58:53 UTC实际重试终端仍返No usable execution environment，未执行pull。API读取不冒pull；每小时实际同步义务保留、终端可用即恢复。新README仅阅差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -20,7 +20,7 @@ root于2026-11-29 06:04:31 UTC因02:30终端实际断连/恢复超时按§8从�
 
 ## 真实终态与原责任
 
-完整terminal notes/最新索引/此前H保每源参/预算及全部真实整件身份和缺项。84全18/三冻/207相21网自然返但g14.37/74.28/32.55、κ674–3030败；82全207/21 g~.97败；68全60/60 g11–24败。93角5/29/负矩/NPZ后NaN各自保，零独立验证/末网；90旧接口零stage由92独立不回填。59/62/63/64官方cancelled但child退出/原因未知，仅0–16、16stage/16transfer、zero-paired11、零stage；缺末/坐标不补。59退35真可重算raw，源参/NPZ整身份保。79全18败零相网；71/74/75/76末败、52/53缺末、54科学零外job取消依完整史。终态都不代完成。
+完整terminal notes/最新索引/此前H保每源参/预算及全部真实整件身份和缺项。84全18/三冻/207相21网自然返但g14.37/74.28/32.55、κ674–3030败；82全207/21 g~.97败；68全60/60 g11–24败。93角5/29/负矩/NPZ后NaN各自保，零独立验证/末网；90旧接口零stage由92独立不回填。59/62/63/64官方cancelled但child退出/原因未知，仅0–16、16stage/16transfer、zero-paired11、零stage；缺末/坐标不补。59退35、R769/777退54已自然完结可重算raw，完整源参/必要结论/全部整件身份保，活动输入及唯一状态不动。79全18败零相网；71/74/75/76末败、52/53缺末、54科学零外job取消依完整史。终态都不代完成。
 
 ## 各原runner真实规则读取与实际运行
 
