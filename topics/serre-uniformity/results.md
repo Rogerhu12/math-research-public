@@ -1,5 +1,7 @@
 # 结论索引
 
+- **整j原全标记Hilbert配对及Gaussian全盘消去（已证明）**：[R1267](results/R1267-original-integral-j-full-marked-Hilbert-pair-and-Gaussian-cancellation.md)整j使原全标记包与Tate对偶包在唯一p位满足逐有序Hilbert必要式；四个真实单位层须用整Artin–Hasse坐标，BV公式独核全部非临界项与p!进位。Appell最后两端点和同a真CM标定给s5及增长s≡3(mod4)族在全部Gaussian first lifts上恒自动，非中心非零radical不能由此排去。
+
 - **原good Gauss共振与完整周期的首两阶极（已证明）**：[R1266](results/R1266-original-good-Gauss-resonance-and-complete-period-poles.md)字面F/G在α=(p+1)/3首共振处由原Q双极分解精确给pFα=−Q0²；G至2α仍整。完整两行W与实际CM行H在α的p倍读数分别Q0²/2、−3Q0²/2，在2α首p²倍读数同为3Q0⁴/8。仅处理原字面系数与精确范围，不由这些更高极反推指定H_N或L(TA)非零。
 
 - **原正一分母的同尖点相位与精确Frobenius筛（已证明）**：[R1265](results/R1265-original-full-p-marked-positive-one-cusp-phases-and-exact-Frobenius-sieve.md)ℓ≡1的全部分母处K全裂；原H的Tate零行准确保圆单位C_s=m(2^(s−1)−4)e_(ω^(s−1))π1，各非范2维模外加独立det线。必须由同一尖点v0同时实现全部相位，d包的准确允许比例为[1+Σ非空I(p−1)^|I|·(p²−1)/gcd(p²−1,{p−s})]/p^(3d)。仍是必要Frob条件，不推无分母。

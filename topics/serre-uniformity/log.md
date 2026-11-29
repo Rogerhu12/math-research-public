@@ -391,3 +391,9 @@
 - o1原证/root全文核J的一阶非齐次式、原Q微分方程消所有简单极、Xp−1双极项在Fp²上准确消失与多项式首项。各分母第一次p因子和G双重分子零逐段计价，binomial平方极系数保实际两行。纯纸面，无已付窗口重算。
 - R1265真推78b965ff0d2fb1f0b080184f75cca121d6168f99；实际pull 0d6abfefb847bfc25ff5982f9883226dcf408f03/2026-11-29 00:33:39UTC，两README空diff。主目标OPEN。
 - 本push规则：本地真实pull至 5cfca70d5ae65844f7c54088facac272ae99fea5（2026-11-29T00:34:39Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1267 整j原全标记Hilbert配对及Gaussian全盘消去
+
+- o2原证/root全文核非p单位、唯一p位、四层过滤与完整dlog。root另用Vostokov原文§8.1.1独立核对1/s唯一负次及AH的l算子，补清隐藏ab^p项；R1116短Appell端点、各Frob相位、Wilson常数和同a模p²有理CM标定均逐项核。没有把普通exp当整AH；纯纸面。
+- R1266真推b9071b91d75b95632729ee206372aaeabdbcdc68；实际pull 5cfca70d5ae65844f7c54088facac272ae99fea5/2026-11-29 00:34:39UTC，两README空diff。主目标OPEN。
+- 本push规则：本地真实pull至 1fe04887eb98a33272a11a0ab4f0f8e2d020d91f（2026-11-29T00:36:41Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

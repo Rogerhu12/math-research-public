@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：5cfca70d5ae65844f7c54088facac272ae99fea5**（2026-11-29T00:34:39Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：1fe04887eb98a33272a11a0ab4f0f8e2d020d91f**（2026-11-29T00:36:41Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 23:26UTC执行环境失联，候选blob保全，既有公开publisher真pull/rebase/push未改边界；23:37重建blob:none/depth256部分clone并恢复CLI。23:56UTC pull因workspace磁盘满失败，保全未推R1252 patch后仅搬本会话副本到/tmp并保持原路径；候选仍存workspace。所有回执沿log。数学程序仅公开Actions，本地只文本/git/metadata；root管main，代理candidate。新代理gpt-6.2-astra/ultra；每结论即推，非快进立即rebase重试。
 
@@ -35,6 +35,8 @@ R1245真实三商trace=(2^R+2^(1−R))原标签；R1246真odd部mathcalN·η(L+M
 [R1263](results/R1263-original-full-p-marked-Kummer-packet-and-all-minus-one-denominators.md)原ψ₂²的完整±p标记权积给真正非范2维模，截断dlog保τ进位；s7在每个Gaussian节点单位，低权高度界给增长非零直和。ℓ≡−1的全部分母处在D/{±I}逐Tate行化p次幂，无二挠未分歧附加条件；d包对应Frob提升平方1的精确比例p^−d。仍只为依赖E的必要筛。
 
 [R1265](results/R1265-original-full-p-marked-positive-one-cusp-phases-and-exact-Frobenius-sieve.md)ℓ≡1的全部分母处K全裂；原H的Tate零行准确保圆单位C_s=m(2^(s−1)−4)e_(ω^(s−1))π1，各非范2维模外加独立det线。必须由同一尖点v0同时实现全部相位，d包的准确允许比例为[1+Σ非空I(p−1)^|I|·(p²−1)/gcd(p²−1,{p−s})]/p^(3d)。仍是必要Frob条件，不推无分母。
+
+[R1267](results/R1267-original-integral-j-full-marked-Hilbert-pair-and-Gaussian-cancellation.md)整j使原全标记包与Tate对偶包在唯一p位满足逐有序Hilbert必要式；四个真实单位层须用整Artin–Hasse坐标，BV公式独核全部非临界项与p!进位。Appell最后两端点和同a真CM标定给s5及增长s≡3(mod4)族在全部Gaussian first lifts上恒自动，非中心非零radical不能由此排去。
 
 ## O4：同一actual pure、完整MW与指定CM盘
 
