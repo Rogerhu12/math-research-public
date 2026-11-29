@@ -6,6 +6,8 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[M40真实终态](notes/2026-11-29-design-r87-strict-M40-inner-converged-metric-failed.md)：30122 cde615工具/child0真join，1498.713s/1741148KiB。1579点原strict RMS1.9916984393790988e−7与physicalBC9.444048874635187e−13过，但原全metric1.2172887152626452e−6失败且accepted_original真拒。两factor/五solve/三Newton，完整新J不省；主bin随M32的96到M40的120，不声称全因或速率。保存run/raw/physical，最高accepted仍.128。唯一1746新M48原完整port已03:19:07真实起动，同λ继续全升模，不拿本场作accepted锚。
+
 [原实际M40累计角和β的严格全列后验界](notes/2026-11-29-analytic-M40-inverse-average-48-original-tables.md)：e0ceaa真实0/263.257s/33012KiB，新48片576点全41列，不重旧288；父24完整D6范围复用，半宽六矩全部重算。原25行omega逐列最大Frob≤7.92583301978e−7、beta≤3.56698294466e−6，geometry分别7.5425342448e−14/3.38129078073e−13。全实际source/rule/p/table字节绑定并付literal网格collar、真π分母，不假libm；只f953初始p及offset坐标，绝对u/position/center/新query未付。root全文审源/证明/实际报告。
 
 [真实25端点与24段完整逆角平均余项](notes/2026-11-29-analytic-M40-inverse-average-panels-actual.md)：37457 dad428真0/21.4688s/20552KiB，25新端点+24连续panel全41列，signedD_u、Bell、Bernstein和完整Leibniz；Wprime全延拓仅C3，六阶只在单多项式闭分支。geo余项4.78863e−12/全Frob5.07211e−5，不冒实际omega误差。report72055及两gzip已普通盘保全，旧288/R102/规则不重算。root全文核证明与全部source。
@@ -36,7 +38,7 @@
 
 [完整CSR迁移与旧临时副本真实退休](notes/2026-11-29-design-r87-M40-complete-CSR-ext4-relocation-observed.md)：41928真取消join4无数值child；62012于01:53:58.955452真join0，完整630231040B全SHA及三有效数组SHA核同。92950 metadata真0，69695于02:01:52.851494仅退休原tmpfs bin；全新副本、旧candidate/layout/owner/科学状态保留。root与tail均完整读两helper及其真实join/身份链；没有矩阵算术或接受晋级。
 
-**最新实际输入**：唯一30122于03:02:13仍活，1537点两Newton步后原RMS9.69e−7未达2e−7，实际加42到1579点；最新完整preJ#2 d6c568…，原新J门RAM5.80GB/盘18.63GB真过，完整新J继续。旧c73仅先前节点，最高整BVP accepted仍λ=.128。原完整首CSR/QR与一次RHS已真付且保存，后继新状态不复用旧J。
+**最新实际输入**：30122已真实join0/remaining0，1579点strict RMS/physicalBC过，但全metric1.2172887152626452e−6失败、原accepted_original真拒；最高accepted仍λ=.128。唯一1746于03:19:07实际启动原完整M48 port；继续同λ=.256完整升模/全lift/原BVP门，不使用metric失败场作accepted割线锚。
 
 [完整积分后继来源准备](notes/2026-11-28-design-r87-complete-integral-followup-prepared.md)两新源实际compile/help0：485e只观察原initial现有调用，不添求值；ef4906在原b231/lifetime/full-J首次core前接eef64，原RHS/J批8与全变量/门保持。该记录当时39379为唯一等待器，未spawn不冒升模成功；现真实全lift已由后继完成，39379撤销见最新状态。
 

@@ -498,3 +498,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 03:11 UTC — Astra-held10-7c4e33ee-20261128 — 原实际M40累计角和β的严格全列后验界
 
 [原实际M40累计角和β的严格全列后验界](notes/2026-11-29-analytic-M40-inverse-average-48-original-tables.md)：e0ceaa真实0/263.257s/33012KiB，新48片576点全41列，不重旧288；父24完整D6范围复用，半宽六矩全部重算。原25行omega逐列最大Frob≤7.92583301978e−7、beta≤3.56698294466e−6，geometry分别7.5425342448e−14/3.38129078073e−13。全实际source/rule/p/table字节绑定并付literal网格collar、真π分母，不假libm；只f953初始p及offset坐标，绝对u/position/center/新query未付。root全文审源/证明/实际报告。
+
+
+## 2026-11-29 03:21 UTC — Astra-held10-7c4e33ee-20261128 — M40严格内层过、完整metric失败的真实终态
+
+[M40真实终态](notes/2026-11-29-design-r87-strict-M40-inner-converged-metric-failed.md)：30122 cde615工具/child0真join，1498.713s/1741148KiB。1579点原strict RMS1.9916984393790988e−7与physicalBC9.444048874635187e−13过，但原全metric1.2172887152626452e−6失败且accepted_original真拒。两factor/五solve/三Newton，完整新J不省；主bin随M32的96到M40的120，不声称全因或速率。保存run/raw/physical，最高accepted仍.128。唯一1746新M48原完整port已03:19:07真实起动，同λ继续全升模，不拿本场作accepted锚。
