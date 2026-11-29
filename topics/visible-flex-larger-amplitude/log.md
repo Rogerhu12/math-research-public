@@ -95,3 +95,7 @@ root核正表达式恒等、最后混合的四原矩、anchor中心完成平方�
 ## 2026-11-29 — R905实际连续材料连接曲线
 
 root核b′≥0使r|T_s|无换号分支、真实多项式长度/位移原函数、全六正纤维积分的C³参数性、全部四原矩与真有长驻留；核implicit两导、moving boundary二次微分及零长extra dwell接合，未从拟合Cartesian位置另借T′。连续cov来自实际直段而非节点原子。10850B结论带完整CK域条件，整面两其余度量/曲率及厚度继续，不报完成。
+
+## 2026-11-29 — Run107完整真实两向rolling实体发布
+
+root全文核七新几何/响应/map/world/facts及最终30204B phase：正交frame连接/曲率、真实物理两jet m及Cg/Ch、initial seed β、弱curvature/area四边通量、两冻结根真实dE和ds、所有实际同域trial、C²clamped map及49/50真系数majorant。初场static形导不丢，原area图与最终rolling图分开测；最终曲面geometry不由任一诊断失败遮挡。71科学88014B交付原36/414/42全部发布，尚未取得run，不冒启动。104真science源10412a7d、首READMEceaff80b，两worker2873/2874均已返回入口身份证据。

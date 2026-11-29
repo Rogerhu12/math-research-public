@@ -191,3 +191,7 @@
 ## R905 — 同一连续位置的球面有理弧和真实驻留
 
 [完整证明](R905-rational-tangent-arcs-and-real-material-dwells.md)10850B/Git9ef713b8fce31066004768072058e88daf235d70。停止时钟的rational单位T与正Bernstein密度使原长度/完整三维位移有真实显式原函数；六顶点正纤维固定域C³积分解与平滑四/六分支，不夹负域。真实直线dwells守四质量>.0002，在条件域给连续arclength cov>1.59e−7。显式隐式弧长两导与全部移动接合二jet一致，r=.17不减；只控横向曲率，整全闭Gram/II/法管及全相入射条件另付，110原18/三冻/207/21保持。
+
+## Run107 — 同一真实物理双域上的两向 rolling、面积与端返回
+
+[完整交付](../computations/run107-calibrated-physical-rolling-delivery.json)88014B/Git252fa275ba8c112ebbadc4343afc7f2aeea2aff5，71科学与全共享源、78020B请求及11103Bworkflow同刊。实际全T²滚动及真实angular Jacobi、曲率测度/两原函数、R904全cell有向面积体项+四边Stokes物理导均参与原优化；形导含共同static F0与真实两冻结root的δs和anchor法向变化。两真实rim/weld/period和原物理所有费用保。最终是独立clamped C² map，其实际全Gram/II重测，不继承理想rolling精度；弱连续响应的有限求积与真实trial残差分记。原双实体36stage/414相42网，待真实run。
