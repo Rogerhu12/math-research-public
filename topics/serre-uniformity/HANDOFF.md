@@ -8,11 +8,11 @@
 
 **公开两README已读提交：10b250895f1d37cce599baec8448ed43222963b4**（2026-11-29T02:26:38Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
-远端额外规则比对：8246d29249386b2b9babd101956fcd556e7ffcac（2026-11-29 02:46:52 UTC；两README差异为空，非CLI pull）。
+远端额外规则比对：bfa405cfac7a23b40d2148dee9c857a2e236c74b（2026-11-29 02:57:34 UTC；两README差异为空，非CLI pull）。
 
 执行环境11-29约02:30Z再次unavailable，未能创建CLI进程；已授权Git数据接口暂逐条安全快进，非实际pull，恢复即补。历史partial clone在/tmp，原路径仍可用。root管main，代理只写candidate/blob；数学程序仅公开Actions。本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-racah-forcing.md)、[最新open前态](open-archive-2026-11-29-before-racah-forcing.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-all-auxiliary-primes.md)、[最新open前态](open-archive-2026-11-29-before-all-auxiliary-primes.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -50,15 +50,15 @@ R1283算术勘误：D568,q11,a2的S₄为82，差36·13·107，不影响结论�
 
 公开Actions run46212590954/job141189401610已success（01:45:05Z）：完整8788界、16域、survivors=[]。source c348e706987136d14068f26f1a3324dca4fa1938及全certificate hash沿[回执](notes/2026-11-29-original-class-three-trace-check.md)。原403/授权push触发经过已登记，不重跑、不存raw。
 
-R1287五固定S3域Cl(H)[p]=0，原CM单位模p成Std且p>37无指数例外；唯一同一c给两Legendre单位类。l(u)=(u^p/σu−1)/p的迹式固定首提升；c=0、b=0和trace退化保全。
+R1287五固定H的Cl(H)[p]=0，CM单位模p为Std；同一c给两Legendre类。l(u)迹式锁首提升，c=0、b=0/trace退化保全，完整常数沿原文。
 
 R1288 Gaussian仅x̄=1/2与一quartic twist；除b≠0、Trb=q_p(2)=0外至多一粗盘。R1290原c=0给唯一切线c₁及真实p³迹式；Gaussian c₁Trb=4Q₂、v_p(j−1728)≥4，Trb=0≠Q₂全排。c₁=0正分母须ℓ≡1(modp²)或p在Fℓ为p次幂。小q排除须真实存在，密度不排空；完整公式沿原文。
 
-[R1291](results/R1291-original-fixed-K4-Artin-line-and-Gaussian-three-disk-bound.md)：除固定K₄(O_H)阶素因子，χ=ω⁻²原二商包唯一全局线；Gaussian p≡7(12)、B_(p−3)good时偶常数/奇三次unit，故至多3粗盘。c=0包非零，固定Lχ联合旧单位筛全部±1分母；Fermat三边同角色。原标记、精确密度及有限三重log沿原文，不假CM行非零；whole与变化域仍开。
+[R1291](results/R1291-original-fixed-K4-Artin-line-and-Gaussian-three-disk-bound.md)：除五个固定K₄阶素因子，χ=ω⁻²原包唯一全局线；Gaussian p≡7(12)、B_(p−3)good时至多3粗盘。c=0包非零，Lχ联合旧单位筛全部±1分母，Fermat三边同角色。原标记/密度/三重log沿文；whole与变化域仍开。
 
-[R1293](results/R1293-original-fixed-signed-two-division-field-and-effective-disjoint-discriminant.md)：p≡1(3)、任意j，固定任意实或虚k₂后，大p仅余k_N=k₂为−11/19/43/67/163五域。原KW有效异域界不要求D₂奇；全部真局部好扭与q=p处理沿原文，五域自身仍开。
+[R1293](results/R1293-original-fixed-signed-two-division-field-and-effective-disjoint-discriminant.md)/[R1295](results/R1295-original-weight-one-Sturm-and-nearly-linear-two-division-discriminant.md)：p≡1(3)、任意j、实/虚及偶D₂均保。异域k₂≠k_N的真权一θ/Sturm见证给有效|D₂|≫p/√loglog(3p)，原SS已排q=p；固定任意k₂后大p只余上述五个纠缠域。全部层/常数与旧KW界沿两文；变化D₂和五域自身仍开。
 
-[R1295](results/R1295-original-weight-one-Sturm-and-nearly-linear-two-division-discriminant.md)：同范围异域k₂≠k_N有有效|D₂|≫p/√loglog(3p)。两真权一θ共级L=2¹⁹·3²·∏_(q|D₂,q>3)q²，除2后模2非零及平方Sturm给三轮换/惰性q≤[SL₂:Γ₀(L)]/12；原二挠未分歧与SS排q=p，真奇迹给p≤2√q。保实/虚域、偶D₂和任意j；增长域仍开。
+[R1297](results/R1297-original-all-auxiliary-exponents-and-Heegner-eleven-cube-exclusion.md)：五域原F，g=gcd vℓB；p>5,000,001时所有素数r|g同时满足F[r]≅A_d[r]且r惰性。d²层降层、同层清Euler、RC去r与Sturm共同窗对变化r统一，含r=3/d；d11的3∤g对全部原p>37成立。P=rad_odd(pg)给−1分母模P、＋1真实π≡同sℓ(mod2P)及范数下界(d+1)P²−2P+1；r≥5严格辛。保g=1及变化惰性指标，不宣曲线已排。
 
 ## O4：actual格、完整MW和指定CM盘
 

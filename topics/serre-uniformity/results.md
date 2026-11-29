@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原全部辅助分母指数与十一域立方全排（已证明）**：[R1297](results/R1297-original-all-auxiliary-exponents-and-Heegner-eleven-cube-exclusion.md)：五域原F，g=gcd vℓB；p>5,000,001时所有素数r|g同时满足F[r]≅A_d[r]且r惰性。d²层降层、同层清Euler、RC去r与Sturm共同窗对变化r统一，含r=3/d；d11的3∤g对全部原p>37成立。P=rad_odd(pg)给−1分母模P、＋1真实π≡同sℓ(mod2P)及范数下界(d+1)P²−2P+1；r≥5严格辛。保g=1及变化惰性指标，不宣曲线已排。
+
 - **原Racah半步导数及指定零点上的非零强迫（已证明）**：[R1296](results/R1296-original-Racah-half-step-derivative-and-forcing-at-the-marked-zero.md)：同一原谱G,H满足RG=λ_NG、(R−λ_N)H=F，完整恒等F(s)=−(G(s+1/2)−G(s−1/2))/(24As)。真中格全值由带权Lagrange给unit，两有限格以N个平方插值接合；原e=0时指定F(1/4)=−G(3/4)/(6A)必unit。该结论不等同H(1/4)非零，仍追第四端。
 
 - **原权一Sturm与异域近线性判别式下界（已证明）**：[R1295](results/R1295-original-weight-one-Sturm-and-nearly-linear-two-division-discriminant.md)：同范围异域k₂≠k_N有有效|D₂|≫p/√loglog(3p)。两真权一θ共级L=2¹⁹·3²·∏_(q|D₂,q>3)q²，除2后模2非零及平方Sturm给三轮换/惰性q≤[SL₂:Γ₀(L)]/12；原二挠未分歧与SS排q=p，真奇迹给p≤2√q。保实/虚域、偶D₂和任意j；增长域仍开。
@@ -26,7 +28,7 @@
 
 - **原商域类数二全排与类数四唯一余对（已证明）**：[R1283](results/R1283-original-class-two-exclusion-and-class-four-sole-quotient.md)：全部p>37、p≡1(3)、任意j与任意二挠域下h(k_N)≠2；若h(k_N)=4则仅余(|d_K|,p)=(1012,43)。完整h2/h4表先由R15/R119筛至六域，原平方/四次纯主化的全部S₂/S₄整数迹再排；保q=p/Tate例外及唯一未排对，不宣其由真实曲线实现。纠缠时该对已另被R1276排除。继续未界定的域与非整分支，不延长有限43扫描。
 
-- **原四次 Cartan 签名排尽类数三商域（已证明）**：[R1282](results/R1282-original-quartic-Cartan-character-and-all-class-three-quotients.md)：对全部p>37、p≡1(3)及任意j，原商域h(k_N)≠3。p≡7(12)的λ⁴在p外无分歧、主理想映至α⁴；保四相位得S₃²≡T²或DY²。无范数q排整数零差，首q≤13给完整p≤8788，十六域全部整数迹逐项排尽；907/67须最后q23，不能提前删。公开脚本待限额恢复补执行回执，不把机械核验作纸证登记门。
+- **原四次 Cartan 签名排尽类数三商域（已证明）**：[R1282](results/R1282-original-quartic-Cartan-character-and-all-class-three-quotients.md)：对全部p>37、p≡1(3)及任意j，原商域h(k_N)≠3。p≡7(12)的λ⁴在p外无分歧、主理想映至α⁴；保四相位得S₃²≡T²或DY²。无范数q排整数零差，首q≤13给完整p≤8788，十六域全部整数迹逐项排尽；907/67须最后q23，不能提前删。公开run46212590954/job141189401610已成功，完整survivors=[]与哈希见回执；不重跑。
 
 - **原 Fourier–Padé 共同零阶与不同极点下界（已证明）**：[R1284](results/R1284-original-Fourier-Pade-common-zero-and-distinct-pole-bound.md)：原实际Padé对约去g=gcd(P,Q)，c=deg g、d=ord₀g；原contact单位使Q₀³MR在0恰有2N−d阶零且非零。逐点计算全部极点及高重分子零，得2deg radQ₀≥N+c−d+ε₁+B，故3c−d+ε₁+B≤N、d≤⌊N/2⌋。保原e=K₄=0恰d≥2；本界尚未排d=2，继续。
 

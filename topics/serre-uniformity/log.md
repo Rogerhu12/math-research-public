@@ -578,3 +578,9 @@
 - 根手算Newton首项与全低项系数、原H递推的三因子消去及有限Saalschütz；逐项核真中格全部B/D零点、中央权比、配对非退化、Lagrange最高系数与全反射延拓。重新计算半步差常数24A、N个平方插值的次数与互异性；分别核p≡1/3(mod4)指定相邻零的实际整臂及D向左单位传输，末端G(N)=1。原forcing确为指定点单位，不声称H本身非零；无数学程序执行。H/open完整前态另存，压缩已登记接口不撤销。
 - 上一条R1295已Git数据接口安全快进8e9b13336517022e155fcdb8a5d35b33db49070d，真实父db31ca654dad751a8eceeed08cbb026dd7459c44于2026-11-29T02:40:37Z核，两README及本课题无新增差异；无ref拒推。R1295最终blob554747fe6c6e49224178cc3d9d72e0409f230bd0，R1296完整候选blob3511e733c144da62ba3d2d3fbf95aa037b8c66be已逐式读核。CLI环境仍不可用，最后实际pull及补做义务沿H，不冒记API为pull。
 - 本push规则：CLI仍不可用；读真实main 8246d29249386b2b9babd101956fcd556e7ffcac（2026-11-29 02:46:52 UTC）并与上一已推提交比较，两README及课题均无新增差异。以该head为唯一父提交，七个本课题路径，force=false/expected_sha快进；拒绝立即读新head重建，恢复后补真实pull。总目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1297 变化辅助素数的固定CM表示及十一域立方排除
+
+- 根亲读原稿逐项核Lemos无有理同源/分裂正规化子、R2的r≥5残余特征排除及FK Theorem5；global_route独立核BMS Th8/(25)在r=3/r=d、DDT有限平坦判据、d²不删、同层Euler清除、Zagier括号与bad-level Sturm。根亦已亲读Sturm原Theorem1，手核共同Q窗、q=p好SS与d11的88窗。半单化、Fp下降、同一CM商及乘性符号/CRT逐项保留。未从FK外推r3辛型；删去未在本篇支付的DG旁述。无数学程序执行。
+- 上一条R1296已安全快进f6fd3afc38565d1462df9cf06e1d35347d9d18f1，真实父8246d29249386b2b9babd101956fcd556e7ffcac于2026-11-29T02:46:52Z比对，两README/课题无新增差异，无ref拒推。R1296最终blob3511e733c144da62ba3d2d3fbf95aa037b8c66be；本篇原候选473b1f9989b75c7e526217801e84961dfc45416f，仅删除旁述并将Lemos链接改为已亲读的出版商开放原文。H/open全文前态归档，精简H已登记接口；索引R1282的过时待运行说明改为已有成功回执。
+- 本push规则：CLI仍不可用；首读main 76c773c1efdd9405f9ff861267181aadf513741b（2026-11-29 02:57:03 UTC）比对两README/课题均无差异。首次ref更新返回GitHub GraphQL UNKNOWN；立即重读得main bfa405cfac7a23b40d2148dee9c857a2e236c74b（2026-11-29 02:57:34 UTC），再次比对确认两README/课题无差异，未假定前次成功。以新head为唯一父重建七个本课题路径，force=false/expected_sha重试；后续拒绝立即同样重建，恢复后补实际pull。总目标OPEN。

@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限素数、条件结论、低权/局部Abel/部分子群均不够。
 
-此前逐字状态在[最新open归档](open-archive-2026-11-29-before-racah-forcing.md)，沿链保全部旧公式、来源、执行pins和关闭边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+此前逐字状态在[最新open归档](open-archive-2026-11-29-before-all-auxiliary-primes.md)，沿链保全部旧公式、来源、执行pins和关闭边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -117,6 +117,8 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7与bad Bp−7/good Bp−5下Hankel det−T
 [R1293](results/R1293-original-fixed-signed-two-division-field-and-effective-disjoint-discriminant.md)：p≡1(3)且任意j，异域k_N≠k₂有p≤(C₀|D₂|²⁴)³¹⁰。固定任意实或虚k₂后，大p仅余k_N=k₂为−11/19/43/67/163五个类数一域；不要求D₂奇。关键是原三轮换二挠与惰性相位迫真局部好扭的a_q为非零奇数且p|a_q；q=p单列。变化D₂及五域本身仍开。
 
 [R1295](results/R1295-original-weight-one-Sturm-and-nearly-linear-two-division-discriminant.md)：同范围异域k₂≠k_N有有效|D₂|≫p/√loglog(3p)。两真权一θ共级L=2¹⁹·3²·∏_(q|D₂,q>3)q²，除2后模2非零及平方Sturm给三轮换/惰性q≤[SL₂:Γ₀(L)]/12；原二挠未分歧与SS排q=p，真奇迹给p≤2√q。保实/虚域、偶D₂和任意j；增长域仍开。
+
+[R1297](results/R1297-original-all-auxiliary-exponents-and-Heegner-eleven-cube-exclusion.md)：五域原F，g=gcd vℓB；p>5,000,001时所有素数r|g同时满足F[r]≅A_d[r]且r惰性。d²层降层、同层清Euler、RC去r与Sturm共同窗对变化r统一，含r=3/d；d11的3∤g对全部原p>37成立。P=rad_odd(pg)给−1分母模P、＋1真实π≡同sℓ(mod2P)及范数下界(d+1)P²−2P+1；r≥5严格辛。保g=1及变化惰性指标，不宣曲线已排。
 
 ## O4：同一actual格、完整MW与指定CM盘
 
