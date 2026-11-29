@@ -371,3 +371,5 @@
 - [R923：整个环带的Killing条件、完整周期C²流与固定标记（条件全桥尚未解）](results/R923-a-whole-annulus-Killing-equation-for-the-eccentric-waist-and-two-fixed-disks.md)
 
 - [R926：整个静止回转带与双非ambient翼后的真实非轴对称帽](results/R926-the-complete-stationary-return-and-a-marked-cap-behind-two-nonambient-wings.md)
+
+- [R910：原端口法球障碍、完整加宽短锥与独立固定材料（全桥待解）](results/R910-a-short-flat-component-a-wider-marked-rim-and-a-complete-fixed-moving-metric.md)
