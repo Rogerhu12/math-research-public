@@ -550,3 +550,9 @@ G=.001发布已实际rebase/push：job141441331945读8812271350a322be655c7837153
 根自读双库run46294077191/job141443970568日志：18:14:31公1cbe32aafb3d4320e8aca33a73c4884e5b90392e/私742d4cc08640ed670d16a12c8d669d9b72e7d499，三README未变，QUEUE6b06f613364ff4429e308359886fefc02b375ba1认领true；下次≤19:05。原生cross发布job141443832191实际pull e96a8593db4bef5df47d3d80c4ecfacd53387db5；S36换窗prepare已真成功，原完整solve141444077480继续，输入不是接受。
 
 正式保存[原生小G准备及真锚索引](notes/2026-11-29-f9f458c8-native-g001-start-and-anchors.md)，初场与accepted分列。新read-g001只读入口对已完成小artifact展开原全精度/24物理a/原门，零solver；主run46293277778连续前进，不为读取而中断或重跑。
+
+## 2026-11-29 18:24 UTC — 原G=.012完整BVP严格通过
+
+根自读repair141443054379和native141444114130：四区原ODE_flat_6.0局部修复保原p/24a/97BC，4904→1044后完整原Newton status0/solver_success/accepted_gauge均真，RMS1.9863076089257042e−7、physicalBC2.976255002814948e−19、metric5.417096143941253e−9。原完整场和回执见[正式严格锚](notes/2026-11-29-f9f458c8-native-g012-strict-anchor.md)，继续更高G，未完成闭族。
+
+root另自读main的G001只读job141445858871，前5锚全24a/p/scale/全部原门已核至G=.003653150000000001；候选分支提前触发的46294628676读旧main缺新reader，不是main源丢失，正式main job成功。上次原生发布job141445685630真pull bbfa5dd5f25ff0808b75d2a652e60736e5b98077→push123686f64519d62d57abb176509e5294ea26b254，双README未变。

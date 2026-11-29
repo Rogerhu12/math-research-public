@@ -1,0 +1,143 @@
+{
+  "scientific_run": 46293783400,
+  "diagnostic_job": 141443054379,
+  "original_newton_job": 141444114130,
+  "source_run_sha256": "6ab43e42af353073a3e6f90c5f8b0c164351102bad717976e004157d27d70f8a",
+  "original_field_sha256": "8dfbe697b0efe01112aa8fb0dec80abebb70b61abd389119af34fb0442cae0af",
+  "recovered_field_sha256": "728814b91fbd70aadc72b22721df21a76ac980e7b28eca1783fc0eaed1059a27",
+  "original_nodes": 4904,
+  "recovered_nodes": 1044,
+  "original_raw_max_rms": 3.5243327841818696e-7,
+  "original_recheck": {
+    "cells": 4903,
+    "domain_failed_cells": [],
+    "all_evaluated": true,
+    "worst_evaluated": {
+      "cell": 2410,
+      "rms": 3.5243327848363916e-7,
+      "collocation_max": 1.488029152833747e-14
+    },
+    "full_rms_max": 3.5243327848363916e-7
+  },
+  "recovered_recheck": {
+    "cells": 1043,
+    "domain_failed_cells": [],
+    "all_evaluated": true,
+    "worst_evaluated": {
+      "cell": 426,
+      "rms": 1.9863076085795478e-7,
+      "collocation_max": 8.568711295657604e-12
+    },
+    "full_rms_max": 1.9863076085795478e-7
+  },
+  "original_control_delta": 0.0749145709714931,
+  "physical_normal_support_coefficients": [
+    0.012000182958401561,
+    0.000008285455060670946,
+    -1.8303443144017597e-7,
+    3.659259136735118e-9,
+    7.603005021817619e-11,
+    -4.485549243275728e-13,
+    -6.399728123394263e-15,
+    1.6159140749184734e-16,
+    -4.6379693460079665e-17,
+    9.025785926158999e-17,
+    2.874101705620888e-16,
+    1.4039522141111005e-18,
+    -1.4642134005692598e-17,
+    -7.732483000166572e-16,
+    -9.767082245382604e-16,
+    -7.240993016915568e-17,
+    1.3968741341327447e-15,
+    -1.9561653830903607e-16,
+    4.0896030922156535e-17,
+    -6.719667800955002e-16,
+    5.472155170300095e-15,
+    3.063270632343088e-16,
+    6.860810679975623e-17,
+    6.039858576676356e-15
+  ],
+  "affected_original_cells": [
+    {
+      "first_cell": 365,
+      "last_cell": 1388,
+      "span": [
+        0.2937788731419668,
+        0.29382454718275136
+      ],
+      "min_width": 4.4603555404698625e-8,
+      "max_width": 4.4603555460209776e-8,
+      "count_above": 1024
+    },
+    {
+      "first_cell": 1391,
+      "last_cell": 2414,
+      "span": [
+        0.2939158952643204,
+        0.2939615693051049
+      ],
+      "min_width": 4.4603555404698625e-8,
+      "max_width": 4.4603555460209776e-8,
+      "count_above": 1024
+    },
+    {
+      "first_cell": 2545,
+      "last_cell": 3568,
+      "span": [
+        0.37995187302473554,
+        0.38
+      ],
+      "min_width": 4.6998999247982454e-8,
+      "max_width": 4.6998999303493605e-8,
+      "count_above": 1024
+    },
+    {
+      "first_cell": 3861,
+      "last_cell": 4884,
+      "span": [
+        0.99,
+        0.9900781249999999
+      ],
+      "min_width": 7.629394527253197e-8,
+      "max_width": 7.629394538355427e-8,
+      "count_above": 1024
+    }
+  ],
+  "chosen_local_reconstructions": [
+    "original_ODE_flat_6.0",
+    "original_ODE_flat_6.0",
+    "original_ODE_flat_6.0",
+    "original_ODE_flat_6.0"
+  ],
+  "all_97_original_boundary_rows_equal": true,
+  "weighted_inlet": 1.6047777605314071e-15,
+  "weighted_terminal": 1.4881275014074742e-17,
+  "physical_terminal": 2.976255002814948e-19,
+  "original_physical_audit": {
+    "metric_l1": 5.417096145067592e-9,
+    "physical_bc_max": 2.976255002814948e-19,
+    "root_min": 0.003792438743605797,
+    "samples_s": 9956,
+    "samples_psi": 1168,
+    "darboux_l1": 0.00005971099339728226,
+    "flow_defect": 9.561385985086014e-9,
+    "kappa_sample": 6.284320437008629,
+    "radius_max": 1.079539548083215,
+    "height_max": 1.0196644348540331
+  },
+  "recovered_physical_audit": {
+    "metric_l1": 5.417096145067592e-9,
+    "physical_bc_max": 2.976255002814948e-19,
+    "root_min": 0.003792438743605797,
+    "samples_s": 2236,
+    "samples_psi": 1168,
+    "darboux_l1": 0.00005971099339728226,
+    "flow_defect": 9.561385985086014e-9,
+    "kappa_sample": 6.284320437008629,
+    "radius_max": 1.079539548083215,
+    "height_max": 1.0196644348540438
+  },
+  "ready_for_original_newton": true,
+  "native_solver_accepted": false,
+  "newton_calls_in_field_construction": 0
+}

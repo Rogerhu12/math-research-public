@@ -4,7 +4,7 @@
 
 ## O1. 实际设计到λ1
 
-最新逐分支状态以H的实际run/job为准。原s18字面chart全Newton已真实status1/RMS163.6330/3727节点失败，[8次J与原raw](notes/2026-11-29-f9f458c8-numeric-slow36-native-leaves.md)已保；不是尚未执行。当前真实低G共振支路先求全BVP，再向物理目标推进；初场域/边界通过仍非接受。
+最新逐分支状态以H的实际run/job为准。原s18字面chart全Newton已真实status1/RMS163.6330/3727节点失败，[8次J与原raw](notes/2026-11-29-f9f458c8-numeric-slow36-native-leaves.md)已保；不是尚未执行。当前slow36普通G支已真实接受G=.012（1044点/RMS1.9863076089257042e−7/metric5.417096143941253e−9），由原4904末态局部修复后原完整Newton支付，见[严格原锚](notes/2026-11-29-f9f458c8-native-g012-strict-anchor.md)。另G=.001三阶支连续5个原接受至.00365315，原全精度只读job141445858871已核。用真实完整锚继续更高G/真正DN/同g闭图，不重复已通过输入。
 
 当前实际接受主线为新S=.36/λ=.3754538333421505/M48：[完整原有限验收](notes/2026-11-29-f9f458c8-numeric-short36-accepted.md)。全RMS1.9916980070261443e−7、physicalBC5.193672271321817e−15、3582×2320有限metric4.231501576191741e−8，原accepted_original真返。[.40与.3875原返回](notes/2026-11-29-f9f458c8-numeric-short36-two-stages-and-port.md)均有全场Newton步接受，但完整收敛未过，owner随后信号9。.40完整J6/1715QR与全部状态保全；[真实双端修正输入](notes/2026-11-29-f9f458c8-math-lambda400-both-endpoint-ramps.md)保全部网格/参数，193BC过原门，181受改单元五点域/RMS实算；未改1606格仍.00323050，故全最大RMS不变。复用原J6/QR继续原全F/RMS，不能把边界通过冒充整体收敛。M64线性端口六门真过、共同48模逐字相同，初次原lift中断，不能称M64 BVP。最终实际δ=.06810713680013404，不与初猜δ混同；不同S/λ设计不冒同g精化。
 
@@ -26,7 +26,7 @@
 
 [R119](results/R119-three-compact-normal-radius-gap-cores.md)的完整A/B/C有理核已全角证真并过原8192正性门。A保持G=.142959706将ρmax<4.872；B只24模、G=.1422仍有D*=2.84窗口；C给D*=2.82但理想支撑差恰等号，实际舍入须另付余量。它们可按真实返回替换预测，不取消当前计算、不冒全场已解。
 
-[R120](results/R120-slower-positive-ramp-and-certified-first-cycle-diameter.md)的新slow36 profile是真正不同物理输入：上行峰速.36/长度×1.25，位移不变而峰加速度降36%，不能被自由δbase平移吸收。首六段+镜像+柱直径已给连续盒证书；原配B核G=.1422/M24及低G后备的四次实际全BVP已失败，见[四次原返回](notes/2026-11-29-f9f458c8-native-slow36-cold-return.md)；现在run46283203558用真实slow36低G共振锚继续全Newton，δ真正返回后再判完整D和reach，不搬旧g。
+[R120](results/R120-slower-positive-ramp-and-certified-first-cycle-diameter.md)的新slow36 profile是真正不同物理输入：上行峰速.36/长度×1.25，位移不变而峰加速度降36%，不能被自由δbase平移吸收。首六段+镜像+柱直径已给连续盒证书；原配B核G=.1422/M24及低G后备的四次实际全BVP已失败，见[四次原返回](notes/2026-11-29-f9f458c8-native-slow36-cold-return.md)；原run46283203558返回4904点/RMS3.5243e−7未过；局部修复后的run46293783400/native141444114130已原严格接受G=.012、δ=.0749145709714931。现在从真完整锚向目标G继续，完整D/reach须用最终实际场，不搬旧g。
 
 [R121](results/R121-mode-independent-support-density-budget.md)以不依赖模数的连续对偶说明，若ρ整圆限[.0852,4.8]且a1≤.1238，则G<.142938459，原G无法同时满足。它仅限制这一具体核窗口，不妨碍R119 A/B及R120的不同输入，也不排除实际BVP；不重复在已排除窗口内增加模数。
 
@@ -34,7 +34,7 @@
 
 [全前缀解析初值公式及三层有限角/径扫描](notes/2026-11-29-f9f458c8-math-global-planar-seed.md)已给原χ不变的低模衰减来源；[短参考窗解析正域备份](notes/2026-11-29-f9f458c8-math-short-lift-planar-domain.md)须明确改变有限表示。当前只选已真通过原414格的原χs18进Newton。[R122](results/R122-continuous-frenet-domain-of-original-planar-seed.md)另真证其生成解析式的全六段m>.25及桥严格正，但原Hermite插值与Newton新场必须分别付域，不能转移该界。另有[旧22核/实际chart/normal图的全三分量比较](notes/2026-11-29-f9f458c8-math-cartesian-core-comparison.md)，仅为必要时新输入依据，原M96投影仍未过完整metric，不能凭局部Cauchy更易宣布原模型解出。
 
-[slow36小幅线性锚与本轮实际端口](notes/2026-11-29-f9f458c8-math-slow36-linear-resonance.md)：旧chart两种射线校准只相互核验旧参考，不能当作本轮D3=21.398688018893054。真实port逆桥的有限根.0749125953185946，与已执行近根差9.26e−9；原prepare始终使用真flow/port。run46283203558/job141409831471的新G=.012完整场真全414格域过，但RMS=.81324、物理BC2.1584e−6（主m6）未过。完整raw保artifact15318877776，同run solve job141410022791继续原完整Newton/G目标/真实DN/同g首fixed；不为解释修正重跑prepare，不只改旧p0，不能将设计G/δ变化冒固定g精化。
+[slow36小幅线性锚与本轮实际端口](notes/2026-11-29-f9f458c8-math-slow36-linear-resonance.md)：旧chart两种射线校准只相互核验旧参考，不能当作本轮D3=21.398688018893054。真实port逆桥的有限根.0749125953185946，与已执行近根差9.26e−9；原prepare始终使用真flow/port。run46283203558/job141409831471的新G=.012完整场真全414格域过，但RMS=.81324、物理BC2.1584e−6（主m6）未过。完整raw保artifact15318877776，同run solve job141410022791已真实返回近阈未接受；该完整场四个局部微区分别原ODE双向C²接合后，原97BC/全部物理p不变，并在job141444114130严格接受，完整源链见新H。后续更高G/δ变化仍是设计延拓，不冒固定g精化。
 
 [R123](results/R123-faster-descent-and-whole-rotational-bridge-diameter.md)已严格包住整条原短桥：半柱.201、δ∈[.0748,.0752]时旧旋转背景D≥2.881653225，新down5/8物理三段D≤2.803101626且六段子午曲率≤10.562915。此为具体新输入备份，未证高G非旋转桥/闭尾；若原profile用更短柱已可达标，继续原实际解，不因旋转背景界强迫改g。
 
