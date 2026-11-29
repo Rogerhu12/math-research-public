@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **已证明／Z=2、−6 五坐标cusp与活动简单零根不相容；亏格二cusp整型排除** — [R150-appendix-unit211-Z-two-minus-six-five-coordinate-cusp-active-simple-zero-and-entire-genus-two-exclusion.md](results/R150-appendix-unit211-Z-two-minus-six-five-coordinate-cusp-active-simple-zero-and-entire-genus-two-exclusion.md)：真θ普通unit与两个配对给固定W3；实际五次polar二次余商的A²判别式经3阶及QQ2两阶伴随返回原1，保全部根、重数和∞，不置一般迹为零。完整P/N局部长度及已刊整A分歧/外部T排除覆盖整个pa(C4)=2 cusp型。U≠0节点+活动T尚开；0数学执行。
+
 - **执行前登记／唯一2+2反向T0整曲线全部八原一元FIRST** — [2026-11-29-unit-four-unique-two-pair-opposite-internal-edges-eight-original-one-variable-first-8542-input.md](notes/2026-11-29-unit-four-unique-two-pair-opposite-internal-edges-eight-original-one-variable-first-8542-input.md)：source46600f98/18868B/SHAa40da635，input4250dce5/11091B/SHA5c0770dc；全64普通乘法商、完整四mean/四P/N以及八式实际分母先成；固定QQ[r]全八序标签返1或字面W^deg(g)普通DAG，保完整d/h/k代数和全部r厚度。仅静态AST，无数学预运行，唯一120s/1GiB/135。
 
 - **执行前登记／λ=−μ全部十二原来源及无新头的八个ρ投影FIRST** — [2026-11-29-three-neighbor-nzero-lambda-minus-mu-whole-twelve-ordinary-projection-first-8542-input.md](notes/2026-11-29-three-neighbor-nzero-lambda-minus-mu-whole-twelve-ordinary-projection-first-8542-input.md)：source808eaf2d/24677B/SHAeb53984a，inputa73c0a03/11325B/SHA4e1f25d4；只用旧Lx线性恢复，真完整四点P/N/mean全部先成。八式普通清幂投影保A=D0；固定QQ(b)[k]全tag及十二原分子/真实den返回。唯一120s/1GiB/135，0预运行，实际回执待。
