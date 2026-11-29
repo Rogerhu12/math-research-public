@@ -1,0 +1,116 @@
+{
+  "new_scientific_evaluations_for_this_publication": 0,
+  "records": [
+    {
+      "run": 46286772477,
+      "job": 141421079862,
+      "full_natural_completion": "2026-11-29 18:17:38 UTC",
+      "unique_first_complete_log": {
+        "path": "topics/visible-flex-new-mechanism/computations/r811-actual136-first-complete-natural-log-20261129.log",
+        "blob": "4ba703eec79b2e329d495790d0352fb170e2ebba",
+        "bytes": 803704,
+        "sha256": "a1b0bcacad42b129b5e876f56644d2a3f65d5d202f9f3f2d60e358347bc3d70f"
+      },
+      "literal_native": {
+        "path": "topics/visible-flex-new-mechanism/computations/r811-actual136-entire-material-frontier-and-complete-cost-return-20261129.json",
+        "blob": "c60eedbeb3b909af9f48f1c3d967cfae72040662",
+        "bytes": 4393,
+        "sha256": "821ba17f21a35e9b0b931586a201f46bb4cc58815385d2011229565d8a3a84ce"
+      },
+      "complete_official_artifacts": {
+        "artifacts": [
+          {
+            "id": 15323372314,
+            "name": "r811-fourth-complete-native-material-annulus-46286772477-1",
+            "size_in_bytes": 64171832312,
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15323372314",
+            "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15323372314/zip",
+            "expired": false,
+            "created_at": "2026-11-29T18:17:30Z",
+            "expires_at": "2026-12-29T17:39:22Z",
+            "updated_at": "2026-11-29T18:17:30Z",
+            "digest": "sha256:928ec9bba4bf04261715e9f082f2eb9814056296000deb3781e09a0766196df6",
+            "workflow_run": {
+              "id": 46286772477,
+              "repository_id": 1457408986,
+              "head_repository_id": 1457408986,
+              "head_branch": "main",
+              "head_sha": "3b53068d5cd85bb7c834c0b3886a265e0ee95ead"
+            }
+          },
+          {
+            "id": 15323178394,
+            "name": "r811-fourth-administration-46286772477-1",
+            "size_in_bytes": 71869405,
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15323178394",
+            "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15323178394/zip",
+            "expired": false,
+            "created_at": "2026-11-29T18:17:34Z",
+            "expires_at": "2026-12-29T18:17:30Z",
+            "updated_at": "2026-11-29T18:17:34Z",
+            "digest": "sha256:f97a1d0f08a7be4ed37fe778537f755dd12db70860887834a3e33ff3d33463db",
+            "workflow_run": {
+              "id": 46286772477,
+              "repository_id": 1457408986,
+              "head_repository_id": 1457408986,
+              "head_branch": "main",
+              "head_sha": "3b53068d5cd85bb7c834c0b3886a265e0ee95ead"
+            }
+          }
+        ]
+      },
+      "request": {
+        "path": "topics/visible-flex-new-mechanism/computations/request-r811-fourth-complete-material-stencil-resume-20261129.json",
+        "blob": "0471738c388f1e9d94e57021c930c57a15b0b8f1",
+        "bytes": 32047,
+        "sha256": "3145f3ee688eb5502daa8fae5c17d84c8361f800df794504150af5470eeb3cc4"
+      }
+    },
+    {
+      "run": 46294160449,
+      "job": 141444231511,
+      "full_natural_completion": "2026-11-29 18:16:12 UTC",
+      "unique_first_complete_log": {
+        "path": "topics/visible-flex-new-mechanism/computations/r856-actual248-native-metadata-first-complete-natural-log-20261129.log",
+        "blob": "f0439646bd67676afb2e966aea7580b8361613b6",
+        "bytes": 330922,
+        "sha256": "68a6b3cecdba719493fd977b57ab1137bb9aef91af5da93c9e4c7e64f567b357"
+      },
+      "literal_native": {
+        "path": "topics/visible-flex-new-mechanism/computations/r856-actual248-whole-natural-native-metadata-20261129.json",
+        "blob": "c04a170678e02bc46d68db6d3f19dc1dff03c7fc",
+        "bytes": 2228,
+        "sha256": "92000a8eac16e8d28c1bc5eb109b1b026ba76776b8535beeb047d1017a16ccd6"
+      },
+      "complete_official_artifacts": {
+        "artifacts": [
+          {
+            "id": 15322269877,
+            "name": "visible-r856-complete-248-native-metadata-46294160449-1",
+            "size_in_bytes": 754680427,
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15322269877",
+            "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15322269877/zip",
+            "expired": false,
+            "created_at": "2026-11-29T18:16:10Z",
+            "expires_at": "2026-12-29T18:15:51Z",
+            "updated_at": "2026-11-29T18:16:10Z",
+            "digest": "sha256:3cec513cdd19adfde315f3a2ec99ae2feae979e35b76e805900e4c3f0de803cf",
+            "workflow_run": {
+              "id": 46294160449,
+              "repository_id": 1457408986,
+              "head_repository_id": 1457408986,
+              "head_branch": "main",
+              "head_sha": "7c95623df8f37a94af26f3688638375c0c32e405"
+            }
+          }
+        ]
+      },
+      "request": {
+        "path": "topics/visible-flex-new-mechanism/computations/request-r856-full2608-ordered-shell-pair-continuation-20261129.json",
+        "blob": "28d8e8d46026bc85591003e5e2fdc7796c75b533",
+        "bytes": 50157,
+        "sha256": "8c2d5fab00eb619128e6271338d8a84392b168397296371667dc7bbfd7ab014c"
+      }
+    }
+  ]
+}
