@@ -18,13 +18,13 @@
 
 后继[小XYZ与残差谱](notes/2026-11-29-3f95-strong-new-xyz-global-metric-spectrum.md)：e599实际峰.000427421；M60独立回升未取。主低模k9/6/0/15仍占62.68%，高频不能单独解主峰。[7b70](notes/2026-11-29-3f95-strong-conditioned-closed-physical-field.md)同g峰.000418293且自身全闭reach≥.115。[两重叠位置](notes/2026-11-29-3f95-strong-overlapping-two-closed-bridges.md)：7b70+e34c放开人工.36夹持，峰.000360373、完整reach≥.115；73c8+e298峰.000346210，实际κ8.707原.115墙不适用，但新实证全闭reach≥.113。
 
-[R340](results/R340-complete-initial-diameter-and-relative-thickness-budget.md)收紧**整个初相**D≤3.759：原全部两臂<3.758603、非臂对<3.474、混合<3.590。于是完整新场若满足其明确支撑/曲率/大小/真缝条件，r=.113仍给reach/D>.0300611、held/D>.20573、δE/D>.06079、diamH/D>.38828；可用κ<8.845。不把预算自动归给未验新位置。当前trueXYZ继续入口局部/宽窗多峰；根接手实际算术g*全桥连续界，紧真γ/T/Tu表已完成，先缩全域界再追1e−6。新XYZ均另付几何，不偷换旧证。
+[R340](results/R340-complete-initial-diameter-and-relative-thickness-budget.md)收紧**整个初相**D≤3.759：原全部两臂<3.758603、非臂对<3.474、混合<3.590。于是完整新场若满足其明确支撑/曲率/大小/真缝条件，r=.113仍给reach/D>.0300611、held/D>.20573、δE/D>.06079、diamH/D>.38828；可用κ<8.845。不把预算自动归给未验新位置。新双有符号与实际法向改形[cb4c/99958](notes/2026-11-29-3f95-strong-signed-and-normal-closed-refinements.md)自身全闭reach≥.113；固定g*独立峰分别.000334574/.000332383，未达标。当前trueXYZ继续入口局部/宽窗多峰；根接手实际算术g*全桥连续界，紧真γ/T/Tu表已完成，先缩全域界再追1e−6。新XYZ均另付几何，不偷换旧证。
 
 ### 新实际输入支线
 
 [R330](results/R330-exact-physical-two-jet-gluing-of-actual-short-tail.md)已给真实W040有限场到原M9整∞盘的准确两jet；R331付两套精确有边母带/双臂/双连接reach≥.115，R332付原M9/M15完整填盘reach>.1329。R333把同W040精确连接延至.22并付完整有边法管；R335保M9整盘、双脉冲延到r1.04、真实m3约−1.30e−5，连续Gram<7.759e−8、整盘reach>.1329；不能免桥账。
 
-[R337](results/R337-exact-three-sector-disk-optimal-reach.md)的三扇区平台转角平盘准确同Euclidean g，独立盘强比例与最小reach=233/1480均已证；两个真实开放芽可接W040形成[强闭嵌入](notes/2026-11-29-3f95-short-closed-plateau-join.md)，但该桥共同g和定量reach未付。当前short代理做新非柱形刚动供体：保持原A*与实体臂刚架、扩常圆弧到法角.585、f=1+s⁴/100从s=0起，用全部二维肩足迹及有限传播付自身精确母面；待根审读登记R341，继续真实6jets接原R262内部非圆纬圈。先前W040 stream18→36固定g .001449→.000916及54后继近.00090未达标，不串不同设计的误差。
+[R337](results/R337-exact-three-sector-disk-optimal-reach.md)的三扇区平台转角平盘准确同Euclidean g，独立盘强比例与最小reach=233/1480均已证；两个真实开放芽可接W040形成[强闭嵌入](notes/2026-11-29-3f95-short-closed-plateau-join.md)，但该桥共同g和定量reach未付。[R341](results/R341-exact-noncylindrical-belt-and-complete-rigid-arm-donors.md)已付非柱形精确等距母带：保持原A*及完整实体臂刚架、扩常圆弧至法角.585、f=1+s⁴/100从s=0起，全部二维肩足迹和有限传播给真实全时reach≥.115；根与另一代理分别严核，继续真实6jets接原R262内部非圆纬圈。先前W040 stream18→36固定g .001449→.000916及54后继近.00090未达标，不串不同设计的误差。
 
 ## R262原对象、重建与仍在运行的唯一CI
 
@@ -42,8 +42,8 @@ R298/R304/R307各自强几何但metric约.153/.85/.1654，后继.147775/.131014�
 
 两库根授权/全部规矩、题README/H/open和相关log/notes已读；Hu2611.00534v1与Ghomi2019原文已核，沿既有文献记录，不拿定性存在替本题定量。当前三个规则blob仍为公共根99c5ad8d…、私根1cc6a185…、题e2318baa…；每次pull均核差异，有变只读差异并立刻遵从；历史读取提交在H各Git版本/归档。
 
-终端10:54、11:52、12:18 UTC三次重置，每次重新partial/sparse clone并pull两库。当前/tmp/visible-3f95/{public,private}，公共入口/workspace/scratch/3f95e8cefdcd/public；可重生大文件不入Git/Release/artifact。重要源、有限acd211及小接受场在/workspace/checkpoints，其他可重算临时量随空间移/tmp；工作目录容量与RAM共享，采用流式<150MB消费者。原始场重生绑定历史源码，首局部步与随后7步命令已补完整。
+终端10:54、11:52、12:18 UTC三次重置，每次重新partial/sparse clone并pull两库。当前/tmp/visible-3f95/{public,private}，公共入口/workspace/scratch/3f95e8cefdcd/public；可重生大文件不入Git/Release/artifact。重要源、有限acd211及小接受场在/workspace/scratch/3f95e8cefdcd/{checkpoints,strong-dev/checkpoints}，其他可重算临时量随空间移/tmp；工作目录容量与RAM共享，采用流式<150MB消费者。原始场重生绑定历史源码，首局部步与随后7步命令已补完整。
 
 root管共享H/open/log/results与正式编号；三个代理均按根规则显式gpt-6.2-astra/ultra，各管唯一源码/notes。只在终端真不可用时按根§8使用小文本接口；正常时终端提交。每结论一推，NFF即pull --rebase重推至成，不强推。H<10KB、每md<100KB、topic<200MB，无根LOG。
 
-<!-- 3f95-pulls --> 最新实际pull/rebase 2026-11-29 12:56:16 UTC；公开已读 68b20ee46d3ecc6de859e4912da6a6c4f342a65d；私已读 7ca60429a201aa533380329791698814424cc0e4。两个根和题README差异为空。
+<!-- 3f95-pulls --> 最新实际pull/rebase 2026-11-29 13:05:17 UTC；公开已读 8ebc1e7ed86dc73958a0e7e2ff56a1ea9539017a；私已读 8125d0f98b57cf8b350495454b0a7adeb48cf9ea。两个根和题README差异为空。
