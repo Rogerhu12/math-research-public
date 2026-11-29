@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-N1-L-3600-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-two-half-secant-3605-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴，degree2闭；三邻m≠0余K4/单缺边两轨道。AD0原尺度恢复3580保；新[AB0的c1原整面排除](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-AB-zero-common-neighbor-unit-weight-exclusion.md)以四mean+D三来源逐付全部零头，原EC终端单位。结合3585，整个AB0现付γ(c)unit；一般c及余物理保。四邻两可约族3590付线性因子邻值/首一二次与F5|R3³，接触≥4闭；二/三阶完整根厚度及其它权图、三邻m0仍开。
+1. rankH4余211/1⁴，degree2闭。三邻m≠0余K4/单缺边两轨道；AD0尺度3580、AB0的γ(c)unit3595保。四邻两可约族3590的原双向邻值与F5|R3³继续；新[两半权三阶自极整面闭](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-two-half-weights-third-contact-secant-exclusion.md)用真K两曲率点、q(r)³完整六维环境和两点Hankel恒等，mod7的4+nil经普通adj返回特征零单位。连同≥4排除，两半权自极二阶头现unit；一般二阶接触、两等权及其它图/三邻m0仍开。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
