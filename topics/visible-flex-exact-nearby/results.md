@@ -173,3 +173,5 @@
 - [NEGSIGNEDDAMP：真实负根signed吸收、joint腰<15.85/WPL<7.83/strong cut<1.36](results/R150-finite-actual-negative-root-signed-damping-and-physical-waist.md)。保全频、mean与两物理输出；不授whole high或96 Schur。
 
 - [PRIMITIVEACTUAL：全4656 signed moment/两修正回执及严格非零正侧残差](notes/2026-11-29-R150-complete-positive-primitive-actual-reception.md)。cellbubble入记录状态球但剩余残差严格非零；两全segment桥超球。
+
+- [POSSECANT：实际正侧有限差分能量、原selected height与全UP唯一性](results/R150-nonlinear-true-positive-secant-energy-and-selected-height-uniqueness.md)。直接两真实物理角/mean比较，无平均图替代。
