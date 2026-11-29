@@ -13,3 +13,7 @@
 ### R1077§37：实际两条K′分支的全域同式及特征零节点控制
 
 用系数短列的核、局部W无挠和Krull交证明双普通严格Greenberg核在真二维特征零节点为零。两真实CM扭支在完整Euler/Ohta归一下的BF类由同一全域恒等识别；不提升至原整p格，也不删原Lp(E63)因子。 [同编号全文](../results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
+
+### R1077§38：真反圆分BF的逐水平Euler界与完整混合行列式像
+
+在每个真实非零反圆分经典权保全部辅助K射线及p4局部零，用Rubin有理界逐圆分水平DVR控制；一条不被W整除的实际最大子式及全部移动根重数经Weierstrass回到原点。BF类属于原复形行列式像，坏通常Sha给至少三阶系数截断，未偷换成I³H¹或非零。 [同编号全文](../results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。

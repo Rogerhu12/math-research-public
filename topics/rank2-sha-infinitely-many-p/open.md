@@ -506,3 +506,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R295§49：原Rubin负一特化、精确参考刻度及四个物理Robert系数
 
 Λp恰是原反圆支的负一特化；Kato原r=1有限角、系数Frobenius与真实周期给A(q⁻¹−1)的相对L值。全首层p分点Fourier恰读四个固定有理dlog的LT系数，参考首系数为单位；该充分门与原s_(p+1)单位等价，未把已证非零提升为估值上界。 [同编号全文](results/R295-original-s-inert-marked-poles-and-cartier-readers.md)。
+
+### R1077§38：真反圆分BF的逐水平Euler界与完整混合行列式像
+
+在每个真实非零反圆分经典权保全部辅助K射线及p4局部零，用Rubin有理界逐圆分水平DVR控制；一条不被W整除的实际最大子式及全部移动根重数经Weierstrass回到原点。BF类属于原复形行列式像，坏通常Sha给至少三阶系数截断，未偷换成I³H¹或非零。 [同编号全文](results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。

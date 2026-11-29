@@ -9,14 +9,14 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-double-cm-and-finite-coleman.md)保至R295§47/R1077§33/R1078§26及全部归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
 
-- 最新实际pull --rebase：公开09:17:40 UTC/main 61197e3f268d826969552e7209cfc38e35d51dfd（2026-11-29），私库09:17:45 UTC/main dc0e8e5f01cbad30a45092bff1db1e4ba8aa2512（2026-11-29）。
+- 最新实际pull --rebase：公开09:20:55 UTC/main fa3fc2e7e629d8ce55595f88ee3349e55ac79473（2026-11-29），私库09:21:00 UTC/main 8c8ebdb580d15f7deea4bba21bb556d6cd5afb34（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse-index，后续pull不加depth1。原路径链接scratch/rank2-git-persistent-20261129-0827的public/private，工作树及refs持久；共享磁盘满使两objects整目录暂移/dev/shm/rank2-private-objects-20261129-0843及rank2-public-objects-20261129-0853。09:11断连重置shm后，09:15以blob:none部分克隆补回完整对象，保原已推refs/index/稿件；未手删pack。[环境旧记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 06:56–07:52曾因executor不可用错过07:48/07:49小时pull；已诚实记入上述完整H及log，恢复后继续实际两库pull。
-已推R295至§49、R1077至§37、R1078至§28。
+已推R295至§49、R1077至§38、R1078至§28。
 现继续双源真野Miller与新辅助射线；原q-log指定极及真实同源归一；七线同处配对与圆分导数。均未冒作完成。
 
-已根审待发布：R1077§38真混合行列式。负权中心斜率、反号二阶和惰性双水平BSS稿在各代理原独立稿，继续逐式根审。
+继续根审：反号二阶、三变量Robert比较、惰性双水平BSS与负权中心斜率；原稿均在checkpoints或git-recovery-checkpoints。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -27,9 +27,9 @@ R1067旧卷细节保于[上一份完整H](https://github.com/Rogerhu12/math-rese
 
 ## 新固定 E63 输入与未闭主桥
 
-R1077已登记至§37，全文见 [E63完整源](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)、[原O母量续卷](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)及 [七同源与同处派生类](results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
+R1077已登记至§38，全文见 [E63完整源](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)、[原O母量续卷](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)及 [七同源与同处派生类](results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
 E63两点由5/11二下降独立；κ=2−δ、D=252、h=D/κ。完整ε63、253平滑、真实θ、usual全Selmer s≥2且坏s≥4保全；JLK两变量及局部整基给两位真实I^s，不借全域自由假设。固定R_h(ξ)=0、R′_h(ξ)≠0，全部π/β纤维与κ²四十二标记已付；固定Cauchy全矩不得代原单槽。
-§§27–33已付固定全矩、真实七线域与36/252全部Euler，真Y=E[7]/μ₆的全49对应迹在同一π杯非零。§34局部半范数可除T，但反对角无全域提升；K′给真反变Bockstein。§35 D4双CM g=η3η21与f真张量E63⊕E′、四支全q首导已付。§36中央ρ重数二，四普通投影及残数−2:2:1:1固定；BF圆分读数仍带整个Lp(E63)Lp(E′)。§37在真实特征零二维节点以局部无挠和Krull交付双普通核为零；两K′支的BF全类由实际Ohta归一同式识别。缺原O/T²至非零杯及真混合方向二阶非零。
+§§27–33已付固定全矩、真实七线域与36/252全部Euler，真Y=E[7]/μ₆的全49对应迹在同一π杯非零。§34局部半范数可除T，但反对角无全域提升；K′给真反变Bockstein。§35 D4双CM g=η3η21与f真张量E63⊕E′、四支全q首导已付。§36中央ρ重数二，四普通投影及残数−2:2:1:1固定；BF圆分读数仍带整个Lp(E63)Lp(E′)。§37在真实特征零二维节点以局部无挠和Krull交付双普通核为零；两K′支的BF全类由实际Ohta归一同式识别。§38逐固定非零权的全K射线/Rubin界保p4零，在所有水平DVR保移动根重数；Δ(0,X)不恒零使Weierstrass推出真BF行列式像和坏时三阶系数截断。仍缺原O/T²至非零杯及真混合二阶非零。
 
 ## 原 S 的独立直接门
 
