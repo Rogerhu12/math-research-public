@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜零叶三角的外围原标量F_B整零面排除。** [完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-leaf-peripheral-square-mean-nonzero.md)：完整均值给Q2B0，准确二维压缩保(A+2F_BI)²=4Q2BI；F_B0的非半单rank1情形导出真实Gram平方差和全mean原矛盾。全旧权/边/∞保持，Nullstellensatz给原商F_B单位而未预报全局Bézout乘子；F_B非零及其全部P/N仍开。
+
 - **2026-11-29｜几何六次七系数等于原四支撑降秩理想，完整旧簇次数46。** [完整纯证明](results/R150-appendix-unit211-geometric-sextic-coefficient-ideal-and-original-quadric-rankdrop.md)：直接使用已刊J2非退化性，首一递推与同21×20矩阵双分裂给七系数=十乘积/旧12×10最大子式理想。自含UFD syzygy与全局束复形给纯二维、局部CM、无嵌入素及Hilbert多项式23n²−179n+456。只分类E整零例外，不把同点E(Z)=0强化为全系数0，不传这些性质到双点层。
 
 - **2026-11-29｜零叶三角的三个外围等权整支排除。** [完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-leaf-equal-peripheral-weights-exclusion.md)：b_i=1/6的原平方两平面全部保留；完整mean先处理交线及S=0，再把三个原Ci送到同一monic三次的全部三根。余式系数常数组合13与已付Vandermonde给普通矛盾；只付至少一对外围权不同，精确保留仅两权相等的支。

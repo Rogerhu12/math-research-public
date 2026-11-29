@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-sextic-coefficient-ideal-3265-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-zero-leaf-peripheral-F-unit-3270-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴。211当前p1/q≠0,±1/u≠0,1/P0≠0，旧闭面保档。1⁴旧三角/(2,3)/L0闭/MKy≠0及连通保；零叶余三角/Gram5/C6≠0/唯一half，原Q2B奇线全闭、两factor不交。三Q_i单位/r_i及31真仿射行/唯一A已付，原Hankel锥/g、gcd(V2,R)=2[w]、三极式公共简单w保。新[外围三等权全闭](results/R150-appendix-essential-four-unit-four-reduced-points-zero-leaf-equal-peripheral-weights-exclusion.md)：b_i=1/6两edge平面f_i=s+tω^i，mean先付t/S后恢复r；三Ci在同monic三根的余式前两系数常数组合13，Vandermonde返普通原来源。故至少一对b_i不同，保仅两权相等、所有邻边零/原∞。续两factor×三差开图及全部物理/P/N。
+1. rankH4余211/1⁴。211当前p1/q≠0,±1/u≠0,1/P0≠0，旧闭面保档。1⁴旧三角/(2,3)/L0闭/MKy≠0及连通保；零叶三角/Gram5/C6≠0/唯一half、Q_i单位及唯一物理A、两factor不交与三外围差覆盖保。新[外围F_B整零排除](results/R150-appendix-essential-four-unit-four-reduced-points-zero-leaf-peripheral-square-mean-nonzero.md)：完整mean给Q2B0，σ=2τ的中心2维压缩满足(A+2F_BI)²=4Q2BI。F_B0时保非零自伴nilpotent，真Gram=−α(zi−zj)²，zi及C3皆非零；全means准确迫αC3=0，故F_Bunit（未计算全局Bézout）。续F_B≠0同点恢复、全部十五节点/十一H/十六P和原Hankel锥；保仅两权相等/邻边零/∞，不假一般位置。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
