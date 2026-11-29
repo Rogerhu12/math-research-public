@@ -8,7 +8,7 @@
 
 Fully read root99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 (authorization and ALL rules), topicd0432faff569c8e9af7ed4809847e12880976c11 and private root1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a. All unchanged. BOTH real partial-clone/pull ≥hourly, after EVERY pull compare BOTH public READMEs, read only actual differences, obey immediately and record commits. API is not pull. Every conclusion actual push; NFF immediately actual pull --rebase and retry to success. Keep the two Chinese sync formats above.
 
-Science only public Actions. Whole job including all uploads must naturally complete before FIRST full log; no live logs, repeated old logs, cancellations or replay of paid/lost scientific work. Metadata ≈10min. Preserve complete original archives, all native units, all cost/failed prefixes and exact next operations. H<10KB/open<30KB/md<100KB/topic<200MB. Full topic tree07:50:4470files/123387337B,no oversizedMD. Five H archives were found under a doubled topic prefix; exact same blobs are being linked at the intended paths, no historical content discarded. Local executor unavailable; last actual retry07:27:10,next≥07:57:10.
+Science only public Actions. Whole job including all uploads must naturally complete before FIRST full log; no live logs, repeated old logs, cancellations or replay of paid/lost scientific work. Metadata ≈10min. Preserve complete original archives, all native units, all cost/failed prefixes and exact next operations. H<10KB/open<30KB/md<100KB/topic<200MB. Full topic tree07:50:4470files/123387337B,no oversizedMD. Five H archives had doubled topic prefixes; actual f0b7c497… restored their intended paths with identical blobs; no original content discarded. Local executor unavailable; last actual retry07:57:57,next≥08:27:58.
 
 **NO qualified finite-angle shell.** Completion requires closed connected M, continuous C² embeddings at ALL t, ONE fixed g/time domain, fixed grip with interior/diam≥.2D, unaligned whole-image Hausdorff≥.3D and all-t reach≥.03D; D=diamF0. Full space/time relative metric≤1e−6 then SAME-g refinement to machine/solver tolerance; real multi-t meshes each<5MB, strict existence gap; pursue.5D/strict existence and reportδE. Point displacement, rigid whole-body rotation, finite-grid data or small-amplitude existence do not qualify. Neither elapsed time nor missing inputs is a reason to stop; change source and continue open.
 
@@ -45,3 +45,5 @@ Original R851 phase-floor waves are not C²; extreme finite-shift binary64 cells
 - Next free R861. Do not reopen old rigid-arc R299/R302/R309/R317/R319. No final for phase reports; continue open until genuine completion.
 
 R765 实际87已自然到paid53：53接受/62全J/61谱，下一真实1832维叶[109980,117312)仍未付；完整native/44KB官方原件收据入库。首纯metadata逐字核原35/44费用前缀与完整目录，不冒认70.98GB已全哈。另修复5处历史H双前缀路径，全部旧blob原样保留。
+
+R857 修订明确极深IEEE重合节点不定义全域；有限轴点/底法球独立成立，整像只针对指定连续补全。三完整位置源、实际346入口、真compact接收器与29工作流均全文独审，保原18绑定/10540费用；全空间系数及两轴真底点都核。
