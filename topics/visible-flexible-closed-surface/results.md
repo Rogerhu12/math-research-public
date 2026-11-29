@@ -202,3 +202,5 @@
 - [R329　真三重无限尾与完整物理宏接口](results/R329-threefold-infinite-tail-with-full-physical-connector-port.md)（已证明的连续误差界及实际同g精化）：自身全宏/无限尾/平盘误差<4.334e−12，真r=.675/z=.85端口六jets；与强中央的完整连接仍待完成。
 
 - [R331：两组真实双臂中央与双端精确连接的全局法管](results/R331-two-exact-compact-collar-families-full-reach.md)（已证明）：W040与自身R327输入的有限双口C²等距族，全相位含边缘法锥reach≥.115；同一有边整像强比例达标。两个自由端未填充，D_partial不冒将来闭面D；完整桥继续。
+
+- [R332：R329 两份实际无限尾与完整填盘的物理法管](results/R332-r329-complete-infinite-filled-disks-physical-reach.md)（已证明）：各自M9/M15准确四数组身份、有限/无限全部域及外边法锥reach>.1329；与R331有限母面相隔>.338，三块不相交并reach≥.115。尚缺连接桥及其相邻法球，未构成闭面。

@@ -14,9 +14,9 @@
 
 所有比例以整个初相D归一。需要同一闭族：固定有内H且diamH/D≥.2、held/D≥.05、δE>0、全部时刻reach/D≥.03、同g全域误差≤1e−6且固定问题真加密；继续强目标held/D≥.2、δE/D≥.05。
 
-**短尾：R328接到R329。** [R328](results/R328-exact-W040-hyperbolic-collar.md)的真实W040中央有限精确C²连接宽.16、g=dx²+(1+10x⁴)²du²、K≤7.875、support>.142、norm<1.41，末f=1.0065536/f′=.16384。[R329](results/R329-threefold-infinite-tail-with-full-physical-connector-port.md)是旧H漏记的真实m3慢∞尾/宏环/平盘，端口r=.675/z=.85，固定e=8e−11与同∞g，M9/5933径→M15/13161径独立1.372e−18→1.981e−19、连续上界4.072e−12/4.334e−12；已给六jets，不证明零误差极限。**两个端口之间的真实XYZ连接仍未解，不能将两个局部结果拼称闭解。**
+**短尾：R328接到R329。** [R328](results/R328-exact-W040-hyperbolic-collar.md)的真实W040中央有限精确C²连接宽.16、g=dx²+(1+10x⁴)²du²、K≤7.875、support>.142、norm<1.41，末f=1.0065536/f′=.16384。[R329](results/R329-threefold-infinite-tail-with-full-physical-connector-port.md)是旧H漏记的真实m3慢∞尾/宏环/平盘，端口r=.675/z=.85，固定e=8e−11与同∞g，M9/5933径→M15/13161径独立1.372e−18→1.981e−19、连续上界4.072e−12/4.334e−12；已给六jets，不证明零误差极限。**两个端口之间的真实XYZ连接仍未解，不能将两个局部结果拼称闭解。** [R332](results/R332-r329-complete-infinite-filled-disks-physical-reach.md)现已对R329实际M9/M15自己的完整∞尾/宏环/平盘付双侧reach>.1329，含外周法锥；四个原数组哈希均匹配。与R331之间相隔>.338>2r，不相交三块并reach≥.115，桥及其跨块法球仍须支付。
 
-本轮short_tail_extension从同一Gauss标架重建角导，使768→1536→3072角的局部数值Gram峰约.01147467→.0001783812→1.5770353e−6，sampledκ约6.397→5.15984→5.15707。这是局部数值记录，不是全闭/连续界。正生成同端点六jets的XYZ桥。[R331](results/R331-two-exact-compact-collar-families-full-reach.md)已付W040和自身R327的整个有限母面/双臂/双连接全相位reach≥.115，包含两外边法锥；短测地线判据与15项准确有理式已复核。仍是两个自由端的有边对象，不冒闭面完成；R330预留给完整数值接合。
+本轮short_tail_extension从同一Gauss标架重建角导，使768→1536→3072角的局部数值Gram峰约.01147467→.0001783812→1.5770353e−6，sampledκ约6.397→5.15984→5.15707。这是局部数值记录，不是全闭/连续界。正生成同端点六jets的XYZ桥。[R331](results/R331-two-exact-compact-collar-families-full-reach.md)已付W040和自身R327的整个有限母面/双臂/双连接全相位reach≥.115，包含两外边法锥；短测地线判据与15项准确有理式已复核。仍是两个自由端的有边对象，不冒闭面完成；[R330](results/R330-exact-physical-two-jet-gluing-of-actual-short-tail.md)给真实有限6144 W040口至完整R329∞尾的准确两jet接合：按实际binary .57长度的右Hermite修正，全桥位置改动<2.364e−15、径二导<8.480e−14，得到闭材料面上的C²映射。有限collar不继承精确PDE的reach；桥全局g/嵌入/厚度仍未证。
 
 **长尾：固定a294新g的最新M54场。** R319半高.350、平段.235、宽.100三次回窗、末.015真柱；R317/319/321中央双臂条件是外核norm≤1.915、(ρ+2.194)²+(|z|+.233)²≤3.830²、自身reach≥.115、|z|>.348，推出D≤3.830、held/D>.21726、δE/D>.05432、diamH/D>.38108、reach/D>.03002，外核须自己付账。
 
@@ -44,4 +44,5 @@ root协调共享文件；r262_recovery、short_tail_extension、strong_geometry_
 
 
 
-<!-- 3f95-pulls --> 最新实际pull/rebase 2026-11-29 11:06:42 UTC；公开已读 c2eed3351f67b5891343c083c6e63523bdd9ebb1；私已读 7a449e331712f1cf8f96d2eb992e6e44d74d8fa2。两个根和题README差异为空。
+
+<!-- 3f95-pulls --> 最新实际pull/rebase 2026-11-29 11:13:20 UTC；公开已读 5b5f167bc8258795cd16f61587b4bdbe3dacbc6f；私已读 62f479998f4974aae724f333e659b04532955403。两个根和题README差异为空。
