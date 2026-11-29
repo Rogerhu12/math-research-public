@@ -40,3 +40,21 @@ The small source files are bound by these SHA-256 values.
 | 3f95_strong_r346_closed_ci.py | 7608c89de071d3a3619983643f3385542c125a60e2d168a3080b4a7081292b7e |
 
 Astra-visible-flex-3f95e8ce-20261129. 2026-11-29.
+
+## Production observation, run 46274347751
+
+Job 141382106683 completed all stages at 14:56 UTC. The M15 radius and the three field arrays matched the four historical identities, and the physical port matched `648b98fba148a52242d23a42d2fd5179c25f5287e8e35c45e3f282e130bfea65`. The independent full-disk and exact-mouth receipt was `5e41fef1ff2fba7d0e4b5d91134ba4477608424bfe53bca32411a2cb21e9509c`. The actual right correction charged at bridge length .94 was below $4.336\,10^{-13}$.
+
+Both actual 3072-angle native sleeve fields passed their full continuous geometry and fixed Gram tests. The quartic certificate covered $88\times16384$ cells with no unresolved boxes, $W\cdot\nu>.90096694$ and relative Gram bound $5.523540631\,10^{-8}$ (field `924dccf1e8fd76c5eabaa426d679238937d6532fc4c012adfa6aea2b8a4c220d`, receipt `7eae7529a0e8dfeae53e658281d8c5f031779d5fc53150c29d84e83415871148`). The constant-$\mu$ coast covered $256\times16384$ cells, none unresolved, $W\cdot\nu>.57442086$ and relative Gram bound $2.247187582\,10^{-7}$ (field `03ac2d5f50933a758c7fbfc271c4ba270e0b6430a23011f8f06cc4f745c3b399`, receipt `192c38aa4f728697916bfa182a199a0f00189e32c504f19d8b3328a62c6760d4`).
+
+The primitive nonlinear bridge design dropped from .21501235 to .16001029. At that last stage the mixed diameter proxy was 3.7469999999999994 at the chosen numerical guard 3.747. The higher 16/8 and 32/12 design meshes accepted no new step. On the one frozen target `4352510226578741d64f97d40c458554c69cba66e8872edee3e1d181a835aa07`, the common 714-by-521 full-circle observations were:
+
+| Radial spans | Nonzero angular orders | Relative Gram peak |
+|---:|---:|---:|
+| 32 | 12 | 0.11543769993561526 |
+| 64 | 18 | 0.09928381892196225 |
+| 96 | 24 | 0.09928194285293679 |
+
+The 96-span optimization accepted no step. Its tiny difference from the 64-span reading includes the nonnested B-spline projection. Its actual position SHA was `54ee699161ab32e23de1b731d094b47f6df0a3a42a466f26448c339667ed9d67`. Across 403968 continuous bridge cells the enclosure gave $W\cdot\nu>.3979481$, norm $<1.845673$, mixed length $<3.744172$, height $>.7239744$ and relative Gram bound $.137599984$. The signed principal-curvature matrix tests left **15631 unresolved cells**, despite sampled $\max|\kappa|=8.803182$. The bridge receipt is `dcf08dd9ff8d0e91064420b5a949f6692c3464e609105c33ee365028047f2f95`. The complete shell therefore lacks both the $10^{-6}$ metric bound and a verified reach bound. The observed $9.9\%$ error already requires a substantially different position design before tighter interval boxes could resolve the common-metric goal. The original physical two-arm diameter and displacement budgets remain conditional on checking the actual eventual closing surface.
+
+[Public production run and steps](https://github.com/Rogerhu12/math-research-public/actions/runs/46274347751)
