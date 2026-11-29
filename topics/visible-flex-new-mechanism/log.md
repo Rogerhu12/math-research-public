@@ -502,3 +502,7 @@ R786[原三阶自然全完](notes/2026-11-29-r786-original-natural-cubic-complet
 ## 2026-11-29 01:34:26 UTC｜R808 逐真纬选材与真实两硬帽恢复
 
 R808[逐纬选材与两帽恢复](results/R808-selecting-one-real-material-from-each-latitude-and-restoring-both-hard-caps.md)全文审定：真实投影总转角唯一选q[u]，其真实导数是有权平均；完整非零角残差消失后外锚恢复两水平周期及内帽位姿/六迹。两真硬端q=1、q′=0严格保留，仅在真正非零根处冻结g；当前未获该根。
+
+## 2026-11-29 01:35:59 UTC｜R802 真实整圈注册与R805继承依赖
+
+R802[真实整圈注册](results/R802-one-registered-spatial-ring-and-a-moving-centre-on-the-real-annulus.md)及九个已审依赖源发表，供R805全角位置读取原R796真实q/行/费用与完整物理门。R805已证单独共同中心不能给原g精确解，故旧R802独立排程不启动；其注册、原字节接收、全六迹和曲率/有号法球模块由新全角空间严格继承。
