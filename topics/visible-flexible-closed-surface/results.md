@@ -232,3 +232,5 @@
 - [R346：准确越过圆态传播区的完整强母面及非局部reach](results/R346-exact-transmitted-strong-mother-full-reach.md)（已证明）：新单调μ固定入口给真实C²等距母面/两臂/两自由边，全时reach≥.115、D≤3.759、held/D>.20573、δE/D>.06079；严格正传播排除全部出口圆态。自由边仍待真实闭帽。
 
 - [R347：轴向横截流的完整闭母面法管准则](results/R347-axial-flow-full-closed-normal-tube.md)（已证明）：Lip1场W的正支撑与曲率界给所有法偏置嵌入且有序，全闭reach≥r；真实R346/中央/M15三块已付W支撑>.1714/.2354/.755。桥必须自行验证两jets、支撑、曲率和大小，尚非闭合证书。
+
+- [R345：真实负曲率降零与正长可展开出口](results/R345-exact-degenerate-transition-and-developable-outlet.md)（已证明）：W585真母面/两臂保持，下降μ用耗散h±系统到实际C²平coast、全有边reach≥.115；原M12准确二进斜率给字面同一圆锥g。独立整数区间25界通过，位置/两jet闭合仍待。
