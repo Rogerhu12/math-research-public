@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原对数边界与低极Gauss补偿（已证明；共同根仍待）**：[原ML/Gauss边界](notes/2026-11-29-original-ML-logarithmic-boundary-and-Gauss-carry.md)已证明：β_bd=(u/r)db满足Cβ=β=dh/h，(C(fβ)/β)^p=f−∂^(p−1)f；原Kλ的gλ^pβ=r^(4n+2)Kλ(b^p)db/A²。最后安全Gauss C到h=(p−2)/3，κ_E(f₁DC−CDf₁)=−1−αJ、C(Jω/f₁²)=Q₀²ω/α，deg J=m<p。全部实际参数/极界保真；其它CM/SS/∞项未消，未付原I/pI共同根。
+
 - **全部原c1候选的最深除点及共同域类群增长（已证明）**：[R1387](results/R1387-original-all-scalar-one-unramified-division-growth.md)：四域每个同指标c1候选，含任意高椭圆/单位Wieferich，原最深全球p除点Y_i在同F♯=F(ζp²)给未歧三除点商，dim≥3max(0,p−m−5)≫_H(loglogp)^(1/5)。未歧p∞挠仅S、f2最高除数s−1，F♯恰添J_b[λ^p]；原CM Lie逆型及有限相位给j_w≠0时m≤(p+1)/2。其余m≥2用固定K_{2n}，m1亦保；Sah真−I及[F♯:F_i]≤p³只损3维，再V双差损2。无变化类群统一上界，c1尚未排。
 
 - **原三扭共同域上的增长未分歧除点商（已证明）**：[R1386](results/R1386-original-three-unit-twists-growing-unramified-division-group.md)：原c1若Z_i∉pJ_i(T_i)（G₂≠0充分），首失败m∈[2,p−2]、n=p−1−m。共同F=Q(J_b[p])H(√[p]u_i)上三除点真未歧商，每投影恰λ^(m−1)J_i[p]长n+1；S3/Δ分别保首κ跨F非零，V平面双差隔三尾、首两层1+2给dim≥3n。ordinary Cl(Hζp)的ω^−n商迫p|K_{2n}(O_H)，BEH原Th1.1给n≫_H(loglogp)^(1/5)。三满投影未直接相加；这些域增长，未有相反统一界。

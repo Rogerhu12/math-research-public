@@ -357,3 +357,11 @@
 - R1386已发布3673116c55522cb4984eab6a79ac444d297aceb5；其四次非FF/满盘与API全过程沿上一条。14:07:33Z真实pull至843c9b83de8cc1154eafe69a592b1587964c69c1，备份3c4445f05后核远端整课题相同，只skip自身重复提交，all4 clean。
 - R1387先真实pull至fd0872988ad6f033fe8febac7495ed71da868ef2（14:12:14Z）再push被拒，立即pull至e698097abb9627da0865cdc92912251555b103f4但index.lock卷满；七文件与21b67ca34f19edba6ffc8b7dcd55e5cb52eae413逐字核同，备份后续rebase。再真实pull至86e94743131dfe5ccace9c47e717baf1132858f5（14:24:26Z），6557f9a15f4e4dce16b79e245fd9bde209b93491的push仍fetch-first，立即pull取得15409f4404d9687dcdf08de956e47b10260f6bcb但再次卷满；每段两README差异为空。七文件/三个恢复patch先保到工作卷，临时Git卷在环境断连后回收。恢复时新浅层partial clone并真实pull至fe2d3660e565fc00ad8bd6b53c8a8b351f9c2b5c；14:38:45Z核两README blob同已读版、远端all4同先前已推版本，恢复未推七文件继续CLI。未改写他人提交。
 - 本push规则：本地真实pull至 ac4068a9278b95b4ec91f7a3d0eb62505a20af87（2026-11-29T14:40:59Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：原ML对数边界与Gauss补偿
+
+- 保存global候选f74f306c5e322f6a424df3f104099c69094904b3为上述note；root逐式核W1–W9，O2窄核导子/余项/尺度。原β的Cartier固定及∂^p=∂给真全局dh/h；W3仅Fp原输入，外参数相对Frob不混同。
+- 原Kλ的SS/其它CM/∞极界及Frob主部类都保留。原1/6 Gauss最后安全截断、实κ_E、次数m<p的Wronskian及常数在Q_E锁定，得全局J及其Cartier读数。已查R1266/R1275和旧Nov15另一PF，未重复登记；未称第二水平解、原Q²闭合、inactive消失或I/pI共同根非零，继续真实额外项。
+- R1387已由CLI推1dd52991b1207f70d4c9d8462c998b049ce2a62b，父/已读ac4068a9278b95b4ec91f7a3d0eb62505a20af87，14:40:59Z真实pull后两README空diff、首次push成；all4 clean。H/open旧内容完整留本次前态，压缩入口不撤条件；全文纸面，无数学程序。
+- 本note第一次推前pull在index-pack卷满中止，未形成新FETCH_HEAD或推送；已删除R1387成功发布后留存的旧损坏检出（完整恢复patch仍存），仅稀疏移除已入Git的notes工作副本以腾空间，继续CLI。
+- 本push规则：本地真实pull至 73c6e0a8e781450891741b213933dfdb51ab638c（2026-11-29T14:48:18Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

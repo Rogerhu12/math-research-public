@@ -6,21 +6,17 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：ac4068a9278b95b4ec91f7a3d0eb62505a20af87**（2026-11-29T14:40:59Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：73c6e0a8e781450891741b213933dfdb51ab638c**（2026-11-29T14:48:18Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
-CLI已恢复至serre-live-20261129c（浅层partial clone，cone/sparse-index只检出本课题results/notes及根层文件）；旧历史按需fetch，不完整克隆。R1387两次非FF后的rebase均遇共享卷满，临时Git卷随断连回收，七文件/恢复patch已在工作卷保全并重取最新main复核。此前根规8 API记录沿log。root管main，代理只交candidate/blob。本地/V8仅文本/git/metadata，数学程序只公开Actions；新代理gpt-6.2-astra/ultra，每结论即推、非FF立即rebase再推、禁止force。
+CLI已恢复至serre-live-20261129c（浅层partial clone，cone/sparse-index只检出本课题results及根层文件，notes按需git show）；旧历史按需fetch，不完整克隆。R1387两次非FF后的rebase均遇共享卷满，临时Git卷随断连回收，七文件/恢复patch已在工作卷保全并重取最新main复核。此前根规8 API记录沿log。root管main，代理只交candidate/blob。本地/V8仅文本/git/metadata，数学程序只公开Actions；新代理gpt-6.2-astra/ultra，每结论即推、非FF立即rebase再推、禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-all-scalar-one-class-growth.md)、[最新open前态](open-archive-2026-11-29-before-all-scalar-one-class-growth.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-ML-logarithmic-boundary.md)、[最新open前态](open-archive-2026-11-29-before-ML-logarithmic-boundary.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
 R1003/R1128、R1131–81旧原输入均沿open/索引；R1175/76未执行，不重算。
 
-R1292–1363一般域与四固定EDS的完整AH/ψ_p/Hasse输入见open/原文/本次前态。四M_d秩1、G=±P₀整、真模6p/EDS双向及B_m1 iff m1已付；一般D/U、n/B仍无上界。三普通Wieferich必要因子、整K_p及真六挠pth补不排四A；全部FW.5原常数与整格/奇权高项保留，不用斜率unit替代，不重跑窗口。
-
-R1366/68原三同源三原像与四半点的逐位p虚单位、固定饱和单位格、反标记c=−9b及两个半点标量全见原文/本次前态。非椭圆Wieferich时须原有限log h(z)0和半截log两值相同；除R1378的同指标c0外各支保留，导数unit不代四实际A非零。
-
-R1369四固定M_d解析秩1、Sha(Q/L)有限；h_q=v_q(logG)−1有限，全层自然类群Hom恰O_𝔮/𝔮^min(k,h_q)，惰q有v_qℒ(1)=2h_q。所有Sah/局部/整格沿原文与逐字前态；变化q的共同界仍待。
+R1292–1369一般域、四固定EDS的AH/ψ_p/Hasse、真模6p双向、B_m=1 iff m=1、秩1/Sha有限及全部单位/半点标量见open、原文与[本次前态](handoff-archive-2026-11-29-before-ML-logarithmic-boundary.md)。原c=−9b、K_p/三普通Wieferich、全部pth补及FW.5整格保留；h_q=v_q logG−1有限只给各q自然Hom=O_𝔮/𝔮^min(k,h_q)，无跨q共同界；一般D/U、n/B无上界，不重跑。
 
 R1378四固定M_d同指标B_p=Z^p>1的整c0支已排：真切线全单位与David/Fermat迫h(U)=polylog p，矛盾3pĥ(Q)。全部局部与常数沿原文/逐字前态；c≠0仍开。
 
@@ -38,16 +34,7 @@ R1386原Z_i不p整除时，首失败m、n=p−1−m；同F=Q(J_b[p])H(√[p]u_i)
 
 ## O1：原两jet及真实p进位
 
-R1194–1359已付原两jet、完整carry/Padé/Dixon、Pfaffian/全Cartier角色、临界理想/disc、三挠盖及全部primitive、Cauchy互反、Hermite伴随和Darboux两臂，详open/逐字前态/原文。原e0的相邻矩、强迫项与端值单位不代指定K₄；保全部pth项、相对尺度、原uᵀAu与未付d≥2门，不重跑旧WZ/finite窗。
-
-R1359/62/64–67原I_N、全部pth补、真三挠、两临界值/trace-zero及互反判别gluing沿open/原文/前态。K₄=(3δ²/16)[s^(N−1)]B_E L；全部标量、最高共振项与全Cartier双角色保留，L₋两端、源互素及相邻矩unit不付指定系数。
-
-R1370/71原Newton末规范、同一Jacobi配对及完整尾见原文/本次前态。e0给T=G/(s²−1/16)、K₄=−η⟨T,AT⟩_Λ/(12A_G²)，K₄0恰AT∈imL_t；所有内部unit和顶项保留，端值unit不付指定像排除。
-
-
-R1372原Beta(2/3,2/3)完整第四伴随及所有有限Saalschütz权见[原文](results/R1372-original-Hermite-Beta-model-and-fourth-adjoint-pairing.md)/本次前态；必须保g的非齐次−2b_Nz^N/9、W的N+1末项和K₄指定整和，e0的原相邻矩unit不付整和非零。
-
-R1376共同四次盖、[2]两−p−1槽、完整四面体末项与原Y4相位沿原文/逐字前态；低Gauss反演误差L_N两端unit不代第四留数。
+R1194–1376原两jet、全部Cartier角色、Dixon/Padé/primitive、三挠/四次盖、Newton/Jacobi/Beta、Dar-boux两臂见open、原文及[本次前态](handoff-archive-2026-11-29-before-ML-logarithmic-boundary.md)。保全部pth项/末项、源非齐次项、相对尺度、原uᵀAu和未付d≥2。R1370/71的K₄0恰AT∈imL_t；R1372的g含−2b_Nz^N/9、W含N+1末项；R1376保[2]两−p−1槽。相邻矩、端值unit及内部非退化均不付指定K₄，旧WZ/有限窗不重跑。
 
 R1380真三挠交叉给κN(q)=−9e、κ²N(F)=72(4ve+δ²K₄)；F′=(8δv²/κ²)C Norm_[2]Ψ/U，F′/C全简单且与C互素。全部阶/相位/模C²插值沿原文/前态，未排两原读数同零。
 
@@ -55,29 +42,21 @@ R1382原Ψ全非对角盖D:y²=16Norm_[2]Ψ属m，两个∞在Fp√δ，ω_P₂=
 
 R1385原Ψ群A_p、∞惯性C_p⋊C_m/下跳m+1，全部p条E[3]仅diag；原π^*T/f^*T独立。真实h=η⁻¹六盖完整群μ₆^(p−1)⋊A_p，split由精确Kummer度与∏h_i=1模型给出。全部0/∞惯性及原两Cartier行沿原文/前态，群不可约不代非零。
 
-当前：R1386已发布3673116c并CLI同步；R1387 root/O1全核PASS登记。O2转真实较小域和双Frey/末m1支；O1追Hermitian原第四完整相关，global显式Gauss校正/Wronskian与toral边界已root核，继续SS/∞额外项及I/pI共同根。主目标仍OPEN。
+当前：R1387已发布1dd52991；R1388双Frey/有限Hilbert非CM大像全稿root核通过待独立推，R1389实际椭圆/有向二挠候选待核。O1仍攻原e/K₄，global付下述原ML/Gauss边界并继续真实SS/∞项；主目标OPEN。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 
-R1179–1267全mask、标记Kummer/Norm、first-lift及全部禁扩窗口沿open/归档；保变化域regulator及真共同纤维。
+R1179–1304全mask/原Kummer/Norm、全部小类群、固定五域严格辛模2pg、全高度及六点非挠见open、原文和[本次前态](handoff-archive-2026-11-29-before-ML-logarithmic-boundary.md)；所有原phase及变化域regulator保留。h3完整8788/16域run46212590954已成，[回执](notes/2026-11-29-original-class-three-trace-check.md)保source/hash；h4仅(1012,43)不称存在，不重跑。
 
-R1271/72/76/77及R1281–83原全部小类群排除、任意j/整j范围和dyadic限制沿open/原文。h3完整8788/16域run46212590954、source/hash[回执](notes/2026-11-29-original-class-three-trace-check.md)已成，h4仅(1012,43)不称存在；不得重跑。
-
-[R1285](results/R1285-original-fixed-Heegner-full-symplectic-two-p-model-and-Tate-norm.md)、R1287–91/1297–1300：五域−11/19/43/67/163同一F、严格辛模2pg及全相位已付，g1/B无上界；全c高度(2p+O(logp))logB，c0/c₁0真实分母限制沿文，密度不排点。R1302/04六点及Hurwitz真非挠/秩、Res底D₀与tame根数已付，未得足够上界。
-
-R1375的[全部非双曲六点迹](results/R1375-original-nonhyperelliptic-Fermat-six-point-traces.md)已非挠；三尖det≤36及A₂评价单射全证明沿[本次前态](handoff-archive-2026-11-29-before-all-scalar-one-class-growth.md)。完整正则表示仍仅在R1302全部原假设下，R1366 TU.5只用几何迹。
-
-R1377六点迹Z与GR迹B任一aZ+bB挠关系（a≠0）须6|a|+2|b|≥1+√((p−1)/2)；CS最短生成子列/根格纤维沿原文/逐字前态。仅排有界关系，独立仍待.
-
-R1293/95旧有效异域D界与固定域分支沿open/原文；指定支已由R1325/31/32加强，变化域仍开。
-
-R1306/10/11原Hurwitz末两像、Bernoulli进程条件下全球p^m饱和及H(−1,1,1,1)=H(1,−3)准确门沿open/原文；不宣全p单位。K₂/K₈、3511/1093、p1019永久边界不变。
+R1375全非双曲六点迹真非挠，完整regular6仍只在R1302全部原假设下。R1377若aZ+bGR为挠且a≠0，须6|a|+2|b|≥1+√((p−1)/2)，只排有界关系。原证明及尺度沿前态/原文。R1293/95、R1325/31/32的有效异域界不排变化域；R1306/10/11的Bernoulli进程条件不删，K₂/K₈、3511/1093、p1019永久边界保留。
 
 ## O4：actual格、完整MW与指定CM盘
 
-R1218–1316实际晶体/整格、59/71/83及p47旧窗、inactive与κ-socle沿open和[逐字前态](handoff-archive-2026-11-29-before-all-scalar-one-class-growth.md)，不重跑。I=(x₀,y)、原Λ、全DU=JV与DV=tJU−A、SS/Frob/λ极界及真正z₁∉其余行+pI均保；相邻unit不代原像。
+R1218–1316实际晶体/整格、59/71/83及p47旧窗、inactive与κ-socle沿open和[逐字前态](handoff-archive-2026-11-29-before-ML-logarithmic-boundary.md)，不重跑。I=(x₀,y)、原Λ、全DU=JV与DV=tJU−A、SS/Frob/λ极界及真正z₁∉其余行+pI均保；相邻unit不代原像。
 
 R1374原source整零及c₁^(p+1)=A₁⁻²、θ=3A₁⁶∈Fp×给完整H̄=C_CM(Lλ−L0)、λ³=θw。I/pI原向量保η𝕍−ξ𝕌，L0由整yx₀−x₀y消，未假嵌入R/p。须每λ≠0指定值非零及[z₁]非零；完整精度/原尺度沿原文与前态，inactive/κ-socle仍保。
+
+[原ML/Gauss边界](notes/2026-11-29-original-ML-logarithmic-boundary-and-Gauss-carry.md)已证明：β_bd=(u/r)db满足Cβ=β=dh/h，(C(fβ)/β)^p=f−∂^(p−1)f；原Kλ的gλ^pβ=r^(4n+2)Kλ(b^p)db/A²。最后安全Gauss C到h=(p−2)/3，κ_E(f₁DC−CDf₁)=−1−αJ、C(Jω/f₁²)=Q₀²ω/α，deg J=m<p。全部实际参数/极界保真；其它CM/SS/∞项未消，未付原I/pI共同根。
 
 ## O3/O5/O6及永久边界
 
