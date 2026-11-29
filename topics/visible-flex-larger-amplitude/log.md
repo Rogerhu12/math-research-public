@@ -301,3 +301,9 @@ Root核官方job及7894B完整原note：source1a7d6bfeae9949f7ceeca2f9b27dfa9aa1
 17份已官方终结的完整JSON在原路径仅去字符串外SP/HT/LF/CR，全部精确数值拼写、字段、转义、顺序、测量、科学结论、源参和整输出身份原样保留；这次不删任何文件、字段或结果，也不改为编码容器。原/新Git、SHA256、字节与实际官方终态、15份活/待发完整request零依赖检查见notes/2026-11-29-lossless-complete-terminal-json-format-17.json。gross节省124268B，完整审计11468B，净112800B。Run46/48/49整组和已拒36原报告不在目标内，源码/请求/参数/唯一状态均保持。116修复原source/run/双PID和真实已返原阶段同步入H，原任务继续。
 
 本条公共Actions真实CLI pull于2026-11-29T11:23:19.749592+00:00至7a4f6af688bf9dc744a06bcf5a513ab84b1e3080后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 run119-complete-symmetric-extreme-input — Astra-larger-e4e2a2bf-20261126
+
+119完整85交付、66科学（58原源固定+7新物理py及参数）已逐名核65py、参数和workflow实际checkout全一致；8个新科学件、两份控制正文与原物理闭包已全文/精确差异审阅，谱正反求导另获数学代理独立核。新6/8/10/12对称位置模式保原3/4/5/6非平词与零新词旧场，实际C、∫W²缩放保两端≥1/2驻留和真径向κ≤1/.17。每原验证相在完整中央网重搜真实signed广义谱两支，同时保原115首材料点及前接受极值；JVP/VJP都含δg0和实际位置链。原18阶段、三家固定17/33/65及独立CK1/1.5/2、207末相21完整网、所有原II/法弦/接缝预算不缩。相重根只给选定Rayleigh线性模型，整平方和梯度范围明确，实际eigengap/差分另返。正常CLI push一次自动触发独立新run；不用115旧坐标作为状态，原115预算继续，动态极值可移离首标点。当前没有1e−6/完整reach证书，实际source/run/job/PID待新原回证。
+
+本条公共Actions真实CLI pull于2026-11-29T11:23:23.974758+00:00至15061846f873ef4e89ee161bc81611e3b51ff6a5后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
