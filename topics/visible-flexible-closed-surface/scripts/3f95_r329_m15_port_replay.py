@@ -134,7 +134,10 @@ for (const [path, args] of [[process.env.M15_FINE,[20,6,0,200]],
                       'python':platform.python_version(),'numpy':np.__version__,
                       'scipy':scipy.__version__,
                       'node':subprocess.check_output(['node','--version'],text=True).strip()}),flush=True)
-    if len(radius)!=13161 or (rh!=EXPECTED['radius'] and not new_candidate):
+    # Both modes retain the registered outermost-to-cuff radial knot set. Its
+    # first knot lies outside the true flat disk. A newly proposed radial grid
+    # would require its own support bound before applying the filled-disk proof.
+    if len(radius)!=13161 or rh!=EXPECTED['radius']:
         raise ValueError('Original M15 physical radial nodes were not reproduced')
     if not existing:
         feedback = subprocess.run([sys.executable,str(s/'2ecf-prufer-symmetry-harmonic-feedback.py'),
