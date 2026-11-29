@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜marked rank9双尖点的真实权/尺度支付。** [完整原证明](results/R150-appendix-unit211-marked-rank-nine-two-cusp-original-t-T0-units-and-zero-dual-Gram-row.md)：真六列Gram与固定detK给t显式逆，完整true-dual mean付ωT0；T0整面真实EB−EC为单位，付ω0，原Pjet再付w0/零dual Gram行。含B/C无穷远齐次confluent式，限marked原关联图，不借旧W单位或降H秩。
+
 - **2026-11-29｜degree2新边均值ℒ整零面排除。** [完整原证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-edge-mean-L-nonzero.md)：四mean与真外围CC/CD的普通组合给1312；中间不反演U+6α、19α+4或T，h仅在条件图由πZ付。新增ℒ单位，保全部厚度与∞，不依全图半权排除，不同于旧L0已闭目标。
 
 - **2026-11-29｜四邻m0原插值单位证书与完整最高三次式。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-zero-moment-original-interpolation-and-cubic.md)：三原幂矩的显示组合付每个U差，四权Lagrange式和原矩精确等理想；第四矩为原单位。原N(w)保六边，中心三次Π完整展开、全部16最高运输且保六阶物理接触。保非约化和∞，不把输入坐标化当整分支排空。
