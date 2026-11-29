@@ -14,3 +14,17 @@ R806[顶两角模与保帽空间升维](results/R806-top-two-angular-modes-and-c
 - R821 完整来源绑定最终 manifest `79b9f83e84b5bbc9614c417b4a31d3171484668e`，11000B，SHA256 `5a618f5b153e5cc128b59269556dbcb12912919b9b0935c04b3545c6442a5fa8`；10件含8科学源，74实际科学文件绑定，无工作流或请求。根待全文审。替代前小表。
 - R825 论文 `2fe5a0b7bf9f0ca69b6ce60fc403b805e3bcebb1`，脚本 `b2eb5ff27aadcdc5a957d32290437b581e6dab67`，fixed 已独审实际原 W、肩片与全帽尾项通过；根待完整源审。
 - R827 留给真实弧长目标的非平闭环输入；R828 留给深物质角与浅光学角的真实全域连接。两者尚无已接受完成论证。
+
+
+## 03:30 UTC 后最终版本与实际发表
+
+此节优先于上方旧版本。R811十科学源已实际3e62d82ea8bef3ade93406790efc86db337c1903；R818已3afc5094…，R820已021eb754…；R819三件已6113bb778053b8006bb27685b8ae5ec27c52fe8c，R823三件已ad775e152f864013acc9fcd63ad7ab36de1161ad。真实科学工单仍须实际父原件与来源绑定，纸稿/源码发表不构成科学运行。
+
+- R825与R819/R823合计17件最终map `6fd52ef21938ff015a10a16f2a0abf0e22c0bd5e`（4430B，SHA256 beef389cbf3b956b6c775670d2ffd847e8c47ca0b4cd4cc7c1cb5a7fa9f8ac9f）。根已读全部新科学/接收器/配置/范围，并核17字节hash；terminal已独核。R823最终纸7f1c0619…/世界闭合源b9f45dfd…；R825最后真接受态接收器ab633c21…/同实体恢复e91fb0e1…替代旧版本。实际父请求草案bc92f6a2…已填真实R809原件，仅规则读取commit在源码实际发表后填。
+- R809 paid27原位续源接收器efc35c6d…、WF7d365654…、checkpoint554c9f27…、scope e1b1a60a…及原fee provider67877064…/native final a3782285…在本提交实际发表。97绑定根全部核对，原90科学绑定逐项不变；请求216cb53b…尚须更新实际读规则commit后最后推。
+- R817最终map `c105a722ec1627b83ac6f3f5d38f71ee0ede49da`，根和finite已全文审七科学源与论文。R822最终全文ec344a38…、R824最终980b3c8c…、R826最终0d537247…均根及独立全文审过，待各自实推。
+- R828最终全文 `319aa5019f606cc162ccd29914f7f885160f4008`（22559B，SHA256 d0e87920ad404f6c93dd81d299abf2198c6a41ad1e206159eabb656ce685d830），根已读全篇及固定端口/弱图边界，terminal独审通过；范围仍为同一实际帽先验、有限核/闭值域与带有限对偶项的弱存在。
+- R821最终10件map `79b9f83e84b5bbc9614c417b4a31d3171484668e`，两代理完整审8科学源；根待全文。R827最终8件map `393e26e687fa6d33c549ff9a40f929c91caab883`（11245B，SHA2561ba5df73407dfa625488f13ad09fe560324ae0fd978617af3c3b43a6dc76a0c9），最终论文 `036ff78297bb1fdd6a21054520cdf7fdf45dec19`（10936B，08b9717d5528aa5e5d80bbcb1d85b61f5007416e1100fd53e4cc700474cdf543），科学80项不变；根待读。原连续积分分部适用条件与真实离散六迹已明确区分。
+- R829真实混合Gram平均闭合纸 `1c4853804f3c3787046c9e858e61b9518fa24107`（9951B，186ec17df2f46ad1c9fd9364cb87f6f992461acf8a8e6b8c1c0c8633824aa415），根待审；实际逐点三Gram仍未解。
+- R830最终纸 `4fd5c0d47072fdb0eda9251fc769157157deffe0`（27093B，07f1c37beffa0cbec74981ab1dbbe06736553e918e3da47398a0deb9ad425187），terminal独审，根待全文。给定经典C²齐次态的三端口识别不等于由弱解构造全角C²硬盘。
+- R765 paid35全部费用provider `85ae4d6beb2e9012195bd2f1f637065891d98335`、原terminal `f64438ee7f208df367edf6fdf703a477c2d68fe5`；R805首接受全费provider `19dafacfe9115d28c4ec6cf7c6d6ad00699a8bfe`、原terminal `8db803b84df149d69844bd094482af02d45acffb`。两原metadata均已自然完整接回，源推/准确续点继续；不重已付科学或原日志。

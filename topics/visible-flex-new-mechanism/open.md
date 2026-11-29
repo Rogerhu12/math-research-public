@@ -48,3 +48,5 @@ R765 paid35和R805首接受的完整作业/上传均自然结束后，只接其�
 R819 [真实诱导度量的设计路径](results/R819-fixed-material-design-homotopy-from-the-true-induced-metric.md)及两完整源已根与独立审查并发表：保全部Cholesky系数一阶导、三世界curl、同一位置六迹和两帽实际过渡。λ改变材料，仅用于选材；λ=1之后须固定同一个g再精化，不能把设计曲线当物理等距族。有限角资格仍未过。
 
 R823 [真实子午线上的三世界闭合](results/R823-convex-three-component-world-closure-on-the-true-meridians.md)与两完整源已根/terminal审并发表：真正径权凸势、同一周期三维偏置及唯一物质原函数保全部径/角导和非零位移余项；全圈图失败回到完整未消元空间。已修正冻结非零偏置时随真实X变化的导数，完整新物理列仍保留；未授非零等距根。
+
+R809[原27接受完整原位续源](notes/2026-11-29-r809-original-paid27-full-material-continuation.md)已根与finite审并发表，保27076原成员、27361单位、8060列、28谱、264真双网格及2374.814870222006原科学秒。97绑定全核、原90科学项不变；next为原零混合未付work，不能换成末接受667q。全部原native与费用索引同推，2400秒真实请求随后最后发；独立eta=.1498332641/curvature64.1301324，未过门。

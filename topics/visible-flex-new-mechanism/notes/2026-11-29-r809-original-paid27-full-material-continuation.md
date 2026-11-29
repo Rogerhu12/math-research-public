@@ -1,0 +1,9 @@
+# R809 continuation from the first natural allocation
+
+The public allocation 46215449350 ended with 27 accepted material fields, 27,361 paid units, 8,060 completed columns, 28 full singular spectra and 264 trial pairs. Its original journal records 2,374.814870222006 seconds. The last accepted field has 667 coefficients and little-endian float64 SHA256 `a54396df2c2c89bfba7126124e012be29eeafe9f96674d813e0c8ab223e9b764`. The actual pending unit is
+
+`r809_s2_mixture_0x0.0p+0_q_e69c601327a83df94892c31add4eeb787fe760d73dd066de8529658e923bc806_work`.
+
+The receiver first obtains the original R799 accepted 934-vector inputs and the R792 master using the unchanged original receiver. It restores all 27,076 native R809 archive members and checks the whole original 5,806,335,911-byte ZIP digest, strong ETag, native member order, complete journal, typed object key/size/SHA and all four original documents. Each mutable document has an immutable copy inside the returned allocation. The R809 entry reads its original 90-binding request, reproduces its insertion-order scientific fingerprint, retrieves the original decisions and intermediate arrays by exact key, and reaches the indicated unpaid evaluation. The final accepted vector and the pending trial vector have different identities. New allocation packaging and both kinds of original byte receipt remain separate from scientific evaluations.
+
+The existing 2,400-second scientific clock, 124/301/667 full parameter spaces, independent observations, hard thresholds and original donors apply. The work is an ongoing finite material solve. Continuous isometry and reach remain unverified. A 360-minute administrative limit and the pinned wide-directory uploader preserve the entire checkpoint, including hidden entries, for subsequent allocations.
