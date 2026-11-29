@@ -51,6 +51,6 @@ Slow36+B原run46276621039/job141389201089保持原直接cold→必要Gwarm；普
 
 原s18精确chart续算run46281569432/job141404721777，head8812e9718fa45143b86a94f1e84a5f2c423c4901：16:02 UTC恢复原源与两个正式artifact已成功，科学step8运行；无新Newton接受数字。此前首接续仅图身份失败，完整原初值/参数均未换。
 
-Mode2原run46270725167真failed验收，完整q20/M24固定场恢复、首−.0001全H尾残差2.5061751991888343e−8未过1e−9，artifact15314708756保全部场/response/iteration。[真实history](notes/2026-11-29-f9f458c8-q20-native-history.md)由只读job141396780193确认20步严格下降、minA>.998847/minD>.999999、cond约1.0568e11；这不证明原方向错。新held10-q20-direction.yml只装一次原J并精确dyadic核全部6960线性行/重放已保存更新，零Newton更新。现有续算run46275715895/job141386404967仍从同末态、全H继续，不重恢复/不取消；真实固定SHA和原9文件清单保[原回执](notes/2026-11-29-f9f458c8-mode2-run-46270725167-attempt-1.json)。R11旧tensor几何尚未同本重生数组核同，不能直接继承。
+Mode2原run46270725167真failed验收，完整q20/M24固定场恢复、首−.0001全H尾残差2.5061751991888343e−8未过1e−9，artifact15314708756保全部场/response/iteration。[真实history](notes/2026-11-29-f9f458c8-q20-native-history.md)由只读job141396780193确认20步严格下降、minA>.998847/minD>.999999、cond约1.0568e11；这不证明原方向错。原Jv run46281436958真success：全6960行余量9.3137e−23（相对3.427e−15），更新逐位重放，原方向无此线性失败；新held10-q20-direction-trials.yml只重放同方向有限α的原非线性评价，零Newton更新。现有续算run46275715895/job141386404967仍从同末态、全H继续，不重恢复/不取消；真实固定SHA和原9文件清单保[原回执](notes/2026-11-29-f9f458c8-mode2-run-46270725167-attempt-1.json)。R11旧tensor几何尚未同本重生数组核同，不能直接继承。
 
 宿主恢复立即两库pull/README差异/QUEUE核读；保未推A/B/C/D源与完整J6、实际场。继续真全场→同g闭图/全时间/精化/网格。文献开工检查在713311f版H及递归历史。

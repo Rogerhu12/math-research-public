@@ -1,0 +1,58 @@
+{
+  "status": "actual native direction check passed; not nonlinear DN acceptance",
+  "run_id": 46281436958,
+  "job_id": 141404314802,
+  "artifact_id": 15318326747,
+  "source_head": "be8f3d3b594ffa646f04451ebcf2168986197af5",
+  "source_sha256": {
+    "78718-prefix-tail-tangent-fourier-worker.mjs": "36cf8235d42dfdb2477e6e709dfb721633ac39259b45aeadff2e13491e64864a",
+    "78718-tail-tangent-core.mjs": "ac2fc99923962d1ee63257a3d118a1bccd25ed1aca64c4fd10460e675c3295b3",
+    "78718-tail-tangent-split.mjs": "bacb4f2d57d75fa648ae880ef029152263052d6a15030154082732b8a89e1089"
+  },
+  "diagnostic_sha256": "23bcf8d1270c20a0139da2f6e1be1d782f3190e20de7e4345fcf032020c2c66b",
+  "response_sha256": "d79cf52719adf6c1b1873d559f76f19e99c131c96fd34925b128b33878105205",
+  "iteration_sha256": "611eaa8b7d3f12e60f7e9fb189c36a9af630c7ce7683110e2a8f68bc782381f0",
+  "base_iteration": 19,
+  "linear_rows": 6960,
+  "base_norm": 2.7176662276346852e-8,
+  "original_direction": {
+    "inlet": {
+      "norm": 0,
+      "node": 0,
+      "row": 0
+    },
+    "interior": {
+      "norm": 9.313702759307577e-23,
+      "node": 14,
+      "row": 47
+    },
+    "deep": {
+      "norm": 2.321572016550004e-31,
+      "node": 144,
+      "row": 0
+    },
+    "full_weighted_norm": 9.313702759307577e-23,
+    "fraction_of_original_base_norm": 3.427095890069524e-15
+  },
+  "observed_rounded_increment": {
+    "inlet": {
+      "norm": 0,
+      "node": 0,
+      "row": 0
+    },
+    "interior": {
+      "norm": 1.3924048891518091e-9,
+      "node": 10,
+      "row": 24
+    },
+    "deep": {
+      "norm": 9.169443165559013e-19,
+      "node": 144,
+      "row": 1
+    },
+    "full_weighted_norm": 1.3924048891518091e-9,
+    "fraction_of_original_base_norm": 0.05123531635316695
+  },
+  "predicted_post_mismatching_entries": 0,
+  "newton_updates": 0
+}
