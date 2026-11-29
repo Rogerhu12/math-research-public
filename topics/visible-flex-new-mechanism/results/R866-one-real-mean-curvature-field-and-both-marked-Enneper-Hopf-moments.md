@@ -112,3 +112,22 @@ $$
 With a degree-$J$ field, (3) preserves angular support except for the prescribed second harmonic, and (2) retains all modes up to $2\max(2,J)$. This applies to exact radial integration; truncation, quadrature, moment-system conditioning, and any discrepancy from the real R858 metric require separate bounds. Shape sensitivities of the frame solve $(\dot E)_x=\dot E A+E\dot A$, $(\dot Z)_x=R\dot E e_1$ with zero inner data. Outer-frame values and all angular coefficients of the Hermite correction must be differentiated as well. The finite world reconstructed from these operations has its own source, both true cap attachments and its own full geometric qualification.
 
 No common Gauss zero or globally matched nonzero candidate is asserted here. The new affine source solves both actual Codazzi equations and every cap moment for the chosen metric, including its nonzero second harmonic, and leaves a single real interior Gauss equation and the true outer rigid pose.
+
+## 6. The actual third derivative of the frozen R858 radius
+
+Use the precise binary-source-lift convention of R858 §6 and the R851 native terminal vector from run 46235399877. Write $Q(c)$ for the real value of a listed binary64 constant. The inner radius is $D_0=75/64$, the central reference meridian length is $\mathcal L=Q(1.52)$, and the reference meridian speed at zero is $m_0=Q(.60)(1+T^2)$. Let $D_1,p_1,q_1$ denote respectively the outer value and the first and second meridian-arclength derivatives of the central Hermite radius at the cut, with $p_0,q_0$ its corresponding inner derivatives. In this paragraph $q_0,q_1$ are real radius derivatives. The exact Hermite control formula in r851_reference_arclength_material.py gives at the inner end
+$$
+ D_{\ell\ell\ell}^{\,\mathrm{ref}}
+ =\frac{60(D_1-D_0)}{\mathcal L^3}
+  -\frac{36p_0+24p_1}{\mathcal L^2}
+  +\frac{3q_1-9q_0}{\mathcal L}.
+$$
+In particular $D_1=Q(1.02)-S_{\rm sim}/512<D_0$, $p_0=(1+3T^2)/(1+T^2)>1.7$, $q_0=4T/(1+T^2)^3>.7$. The true endpoint slope is $w=(1/512)^4/2$ and its derivative in its prescribed tail parameter is $w'=2(1/512)^3$, giving $p_1=1/\sqrt{1+w^2}>.99$ and $0<q_1=ww'/[S_{\rm sim}(1+w^2)^2]<.001$. With $1.519<\mathcal L<1.521$ the reference third derivative is less than $-39$.
+
+The last five native frozen design coefficients, in order, are $0.027248921937265608,\ 0.038373612875431735,\ 0.029458449513032312,\ 0.0034299452184936674,\ 0.008335729447249729$. Their alternating sum $Y=\sum_{i=0}^4(-1)^i y_i$ lies between $.022$ and $.025$. In original meridian label $t$ the radius log-design begins $64Q(.30)Yt^3+O(t^4)$ because the shifted Chebyshev polynomials have values $(-1)^i$ at zero. The speed log-design has the same cubic vanishing order. It changes $\ell(t)$ only at order four. Consequently the physical designed $D_{\ell\ell\ell}(0)$ is exactly the reference derivative plus $384 Q(.30)D_0Y/m_0^3$, a positive quantity less than $4.2$. The resulting true third derivative is **less than $-34$**. This is a bound using the five saved numbers and the reference endpoint coefficients. It uses neither the terminal finite Gram peaks nor differentiation of sampled second derivatives.
+
+R867 proves that angular derivatives of the true $q,H$ continuous up to one of the four Enneper characteristic marks require
+$$
+ D_{\ell\ell\ell}(0)=4(1-5T^2)/(1+T^2)^5\ \in(-1,0).
+$$
+The stated regularity class therefore has no exact solution for this frozen material. This conclusion supplies no quantitative lower bound on an arbitrary finite Gram tolerance. The original fixed-target numerical diagnostics and their costs stay attached to that same input. R870 gives a separate compatible material with the full inner Enneper germ; R871 constructs angularly nonanalytic true isometric bendings on its inner collar. The remaining extension to a flat outer cut requires a different global solution.

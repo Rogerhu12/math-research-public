@@ -541,3 +541,7 @@ R86275 naturally finished with3884 new saved units and0trials/0accepts; all3 ful
 ## 2026-11-29 10:47:49 UTC｜R874：跨入原冻结度量的完整 C² 圆盘及四个真实自由量
 
 R874 realizes the actual frozen R858 metric on the whole hard disk plus a positive outer collar. A six-field characteristic Volterra system uses the fixed label interface; a global C1 inverse verifies the true material side. Weak flatness gives a C1 physical frame and C2 embedded world, with four independent fixed-material controls and C2 parameter continuity. The original smooth-trace obstruction is respected. Curvature-zero crossing, closed outer cap, global reach and large displacement remain to solve.
+
+## 2026-11-29 10:49:14 UTC｜R866§6：原冻结半径的真实三阶导数
+
+R866§6 only appends the original frozen R858 radius calculation: D'''<−34, whereas regular characteristic traces require(−1,0). Original five sections unchanged. No finite-error floor follows; R874 realizes the same material in genuine C2 regularity.
