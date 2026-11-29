@@ -328,6 +328,12 @@ def refine(proj,stage,x,steps,top):
         # The extended field also has six non-spline coordinates. Its own
         # receipt stores both components; this API returns pure spline fields.
         lift.refine(proj,stage,x,propagation_steps,top,stage.work/'same-g-propagating-lift')
+    angular_steps=int(os.environ.get('ASTRA_FIXED_MATERIAL_ANGULAR_STEPS','0'))
+    if angular_steps<0:
+        raise ValueError('ASTRA_FIXED_MATERIAL_ANGULAR_STEPS must be nonnegative')
+    if angular_steps:
+        material=proj.module('3f95_short_arc_material_angular_map')
+        material.refine(proj,stage,x,angular_steps,stage.work/'same-g-angular-material')
     return x,row
 
 
