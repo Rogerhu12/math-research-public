@@ -274,3 +274,7 @@
 ## Run71首次真实3/18返回与常二导广播最小修复
 
 [2443B原失败解释](../notes/2026-11-29-run71-first-three-stages-and-broadcast-failure.md)保原46207270813/1、PID2716自然1、供体106371761B开始/末同SHA及三真实粗报告整身份；实际g0 Gram约.428，余15stage、三固定场精化和三69相7网从未返。只把cap-weighted的解析常二导0.90/(B−A)²广播为实际r数组，原18+三终场预算/供体/方程不变。新height11284B/1d961、request24696B/e0dd3、manifest26328B/cf8e同时保旧原绑定；新run重建自己的原三起点，不从旧hash恢复点。
+
+## R822：真实两腰弦、全角位置目标与有限第二轴完整宽模块
+
+[完整13990B证明](R822-two-real-waist-chords-and-a-finite-second-axis-displacement.md)在原两g全相付等长真实空间directrix/双rigid端姿/过零光滑、真正局部全宽腰场，实际两帽腰弦<.296；全角位置目标<.297但非等距。严格排raw尖钟directrix的全宽延伸：.0025坡上法向转>.81与回归允许<.00008冲突。真正2.66长第二轴模块保末frame，主曲率<4.76、回归>.196，旧D投影改变量>.065；尚须同场全域装配、末姿/两肩/全tube，73继续。
