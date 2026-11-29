@@ -88,7 +88,9 @@ def cap_budget(file,early):
               "actual-R349-local-shape-offset-scaled-placement-v1":
               "3f95_short_r349_scaled_placements.py",
               "R360-contracted-large-height-complete-cap-placement-v1":
-              "3f95_short_r349_height_box.py"}
+              "3f95_short_r349_height_box.py",
+              "R21-203-signed-full-cap-physical-placement-v1":
+              "3f95_short_r349_receipt_placement.py"}
     checker=checkers.get(box["schema"])
     if (checker is None or box["earlier_source_receipt"]!=arc.hashfile(early)
        or box["certificate_sha"]!=arc.hashfile(HERE/checker)
