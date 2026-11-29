@@ -1,0 +1,97 @@
+{
+  "world_id": "R912-two-complete-metric-wings-and-one-full-connector-v1",
+  "target_id": "R912-original-unbent-translating-parallel-cap-true-angular-mean-v1",
+  "seconds": 2350,
+  "levels": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "iterations": [
+    2,
+    2,
+    3
+  ],
+  "work": [
+    [
+      4,
+      16
+    ],
+    [
+      6,
+      20
+    ],
+    [
+      9,
+      28
+    ]
+  ],
+  "independent": [
+    [
+      6,
+      20
+    ],
+    [
+      8,
+      28
+    ],
+    [
+      11,
+      36
+    ]
+  ],
+  "cut_angles": [
+    5,
+    7
+  ],
+  "column_step": 0.000003,
+  "check_step": 0.000006,
+  "tolerance": 0.0015,
+  "seeds": [
+    91217,
+    91243
+  ],
+  "dampings": [
+    0.002,
+    0.012,
+    0.075
+  ],
+  "rates": [
+    1,
+    0.5,
+    0.25,
+    0.125
+  ],
+  "trust": [
+    0.09,
+    0.075,
+    0.055
+  ],
+  "weights": {
+    "geometry": 2,
+    "paths": 1.5,
+    "cut": 0.55
+  },
+  "geometry_slack": 0.00015,
+  "phases": [
+    0,
+    0.7853981633974483,
+    1.5707963267948966,
+    2.356194490192345,
+    3.141592653589793
+  ],
+  "bend": 0.004,
+  "hard_orders": [
+    8,
+    12
+  ]
+}
