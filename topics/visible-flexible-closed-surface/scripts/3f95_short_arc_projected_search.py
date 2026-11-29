@@ -86,6 +86,13 @@ def compact(obs):
     return {k:obs[k] for k in keys}
 
 
+def support_screen(obs):
+    """Sampled support history relative to both design guides and the reach radius."""
+    w=min(o['support'] for o in obs)
+    return dict(minimum_W=w,selected_solver_floor=geo.LIMITS['support'],
+                meets_original_solver_floor=bool(w>=.14),sampled_headroom_over_radius=w-.113)
+
+
 def buffered(prepared):
     # Second-order correction if the exact linear halfspaces repeatedly give
     # a nonlinear wall violation. Nonlinear acceptance always uses geo.LIMITS.
@@ -101,6 +108,35 @@ def buffered(prepared):
             budget=min(spare[key],max(0.,.45*end_spare))
             adjusted.append((key,val,limit-budget,cov))
         result.append((model,adjusted))
+    return result
+
+
+def restoration_halfspaces(prepared,weight=1.):
+    """Give currently violated physical limits an interior linear target.
+
+    Every genuine trial still uses the original limits. Positive slack is
+    limited by the immutable endpoint jets; no mathematical tolerance changes.
+    """
+    base=dict(norm=.0003,mixed=.00045,negative_support=.0018,
+              negative_area=.0015,abs_k0=.055,abs_k1=.055)
+    worst={};endroom={}
+    for model,rows in prepared:
+        ends=np.flatnonzero((model.t==0)|(model.t==1))
+        for name,v,limit,cov in rows:
+            worst[name]=max(worst.get(name,-np.inf),float(np.max(v))-limit)
+            margin=limit-np.max(v[ends]) if len(ends) else np.inf
+            endroom[name]=min(endroom.get(name,np.inf),float(margin))
+    result=[]
+    for model,rows in prepared:
+        changed=[]
+        for name,v,limit,cov in rows:
+            floor=base[name]
+            # Also keep a smaller buffer on nearly tight other quantities.
+            gap=worst[name]
+            desired=max(floor,.3*gap) if gap>0 else (.25*floor if gap>-.5*floor else 0.)
+            reserve=weight*min(desired,max(0.,.45*endroom[name]))
+            changed.append((name,v,limit-reserve,cov))
+        result.append((model,changed))
     return result
 
 
@@ -141,7 +177,7 @@ class Stage:
         item=dict(space=self.space,step=step,branch=branch,feasible=feasible,field_sha=stored['sha'],
                   coefficient_sha=coef,target_sha=target,training_target_sha=design.arrsha(gt),
                   common_target_sha=design.arrsha(gc),training=compact(obs[0]),common=compact(obs[1]),
-                  training_grid=self.train_grid,common_grid=self.common_grid,projection=diag)
+                  training_grid=self.train_grid,common_grid=self.common_grid,projection=diag,support_screen=support_screen(obs))
         with self.records.open('ab') as out:
             out.write(canonical(item)+b'\n')
         emit('accepted_field' if step else 'stage_input',**item)
@@ -156,7 +192,14 @@ class Stage:
         mu=.002
         accepted=0
         failures=[]
-        for it in range(1,steps+1):
+        it=0
+        descent_steps=0
+        while descent_steps<steps:
+            it+=1
+            if it==steps+1:
+                emit('same_target_recovery_continues',space=self.space,accepted=accepted,
+                     feasible_descent_steps=descent_steps,requested_descent_steps=steps,
+                     target_sha=item['target_sha'])
             if self.frozen is None:
                 H,grad,w=dynamic.normal_system(band,train,x,gt,OPTIONS)
             else:
@@ -175,14 +218,24 @@ class Stage:
             for attempt in range(7):
                 H[0]=diag+mu
                 pay_buffer=wall and attempt>=2
-                constraints=buffered(physical) if pay_buffer else physical
+                if restored:
+                    weight=(1.,.65,.35,.15,.05,.015,0.)[attempt]
+                    constraints=restoration_halfspaces(physical,weight)
+                    # Phase I minimizes the damped step's norm against true
+                    # geometric targets. The Gram gradient returns on feasibility.
+                    current_gradient=np.zeros_like(grad)
+                else:
+                    weight=0.
+                    constraints=buffered(physical) if pay_buffer else physical
+                    current_gradient=grad
                 try:
-                    dx,report=geo.project(H,sc,grad,constraints,top=top,tol=1e-7)
+                    dx,report=geo.project(H,sc,current_gradient,constraints,top=top,tol=1e-7)
                 except (LinAlgError,ArithmeticError,ValueError) as error:
                     attempts.append(dict(mu=mu,error=str(error)))
                     mu*=5
                     continue
-                info=dict(mu=mu,buffered=pay_buffer,**report)
+                info=dict(mu=mu,buffered=pay_buffer,phase_one=restored,
+                          recovery_interior_weight=weight,**report)
                 attempts.append(info)
                 info['direction_status']='dual_converged' if report['optimized'] else 'approximate_dual'
                 if not np.isfinite(dx).all():
@@ -207,7 +260,7 @@ class Stage:
                     if not feasible:
                         wall=True
                     if restored:
-                        if not np.isfinite(yl) or (not feasible and max(map(violation,proposal))>=oldv*(1-1e-5)):
+                        if not np.isfinite(yl) or (not feasible and max(map(violation,proposal))>=oldv*(.8 if attempt<3 else .99999)):
                             continue
                     elif not feasible:
                         continue
@@ -218,6 +271,8 @@ class Stage:
                     if feasible and (best is None or ac['gram']<best[0]):
                         best=(ac['gram'],x.copy(),item)
                     accepted+=1
+                    if not restored:
+                        descent_steps+=1
                     mu=max(1e-9,mu*(.7 if factor<.25 else .45))
                     got=True
                     break
@@ -230,7 +285,8 @@ class Stage:
                 break
         if best is None:
             raise ArithmeticError('No genuinely feasible observed field on both grids: '+str(self.space))
-        emit('stage_selected',space=self.space,accepted=accepted,requested=steps,
+        emit('stage_selected',space=self.space,accepted=accepted,feasible_descent_steps=descent_steps,
+             requested_feasible_descent_steps=steps,
              selected=best[2],steps_sha=arc.hashfile(self.records),stalled=bool(failures))
         return best[1],best[2]
 
