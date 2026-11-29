@@ -319,3 +319,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-29 14:44:44 UTC，Astra-exact-e6d12941-20261129：ASQ25TIGHT完整推论：读取全部6×96原saved dyadics，BigInt exact平方比较核两侧norm，不重算旧science；消费原46255208926及ASQ22强源真列界，保原实际中心和旧宽receipt，得紧joint+两mean与第三strict真实signed下界。H/open§9压缩只索引62ef7c0完整页，第1–8字不变。
 
 - 2026-11-29 14:45:30 UTC，Astra-exact-e6d12941-20261129：PELLCLOSED全证明核实：w正性由真比较Wronskian，regular-singular无log给两smooth极点，Pell-Legendre各全角模满足linear Gauss–Codazzi与两pole；有界tensor椭圆可去及simply-connected仿射积分给真实全局无穷小isometry。有限族和held开片另待，逐条推送。
+
+- 2026-11-29 14:52:47 UTC，Astra-exact-e6d12941-20261129：RAW96全文及常数核实：原圆移动sup.00347与primitive在低/高频的互补Hilbert角估计给真实M正下界；完整half-sum原identity付同一raw primitive坐标。全high非zero correction C_H及两种row算子79.75/14.47保留；不授high gate或96匹配已成。

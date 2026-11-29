@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 14:45:30 UTC。
+维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 14:52:47 UTC。
 **总任务未完成；持续做真正闭合，不等用户回复。**
 
 ## 规则、队列及全部历史
 
-公开main/两规则已读586d1f74527e9851c28a8f43f3e846daf9acb190，根blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、topic blob7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库main/根已读fca1366ac9745ca209bfabf70917210351522b44，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异；QUEUE认领a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36仍进行中。
+公开main/两规则已读0aded4a87961d01c1622249939c3a5e85fba159e，根blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、topic blob7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库main/根已读54a916ff0a1985b28995286b4fa91896d799f2ce，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异；QUEUE认领a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36仍进行中。
 每次pull且至少每小时核两根/topic，有变只读diff即遵守。当前executor unavailable，根#8准完整<100KB源文本API；恢复即终端partial clone/pull。所有子代理显式gpt-6.2-astra/ultra。逐条结论推main；NFF立刻新父重放，禁止force。只保存源/参数/run/SHA，不入可再生科学输出。topic≤200000000B，H<10000B、open<30000B、MD<100000B。
 [本次压缩前完整H](https://github.com/Rogerhu12/math-research-public/blob/62ef7c0f456fec9c40129c6755ae50e3be61020e/topics/visible-flex-exact-nearby/HANDOFF.md)、[完整open](https://github.com/Rogerhu12/math-research-public/blob/62ef7c0f456fec9c40129c6755ae50e3be61020e/topics/visible-flex-exact-nearby/open.md)及其中递归历史逐项保留所有球/域/单位/mean/ports/SHA、失败/unknown及未付门；首接手note保缓存/磁盘经过。压缩只作索引，旧成功不重算，旧false不改，宽界不是算子奇异。open第1–8节原字保留；完整新证明在results.md。
 
@@ -49,3 +49,5 @@ FLATRIMS新显式body有D≤2√2+2e−9、held>.1795、Hdiam≥1、reach≥.10�
 - **ASQ25TIGHT已证明**：保原六signed96中心，用已成功原strong negative source界收两真列；三列joint Θ误差<.000153534、recovered<.000298970；strict第三沿自身真center投影>.00142558/.00128068，同加首两列|系数|≤1仍>.0014088/.0012639；两mean各联合<.000037836。只此三输入pivot，正homogeneous correction及全finite/high另待。
 
 - **PELLCLOSED已证明**：P=1−2sech²(2τ)给真smooth闭嵌入旋转球，两regular极点；Pell m=2,12,70,…全exact全局无穷小bending，腰mixed0。稀疏谱未给固定开H，且未积分成有限等距族。
+
+- **RAW96已证明**：原(Θx,x_H)与(raw odd primitive96,x_H)真有界双向换行，真实角M对称部>1/50、逆<50、C_H<1.016；全x_H及两mean/input Θw0=s独立保持。若只解safe高集，另≤372未覆盖高模仍为未知，不把全96行换基当已解Schur。

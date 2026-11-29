@@ -137,3 +137,5 @@
 - [R150-ASQ25TIGHT：三实际signed物理列的紧联合界与真参数投影](results/R150-finite-actual-three-signed-physical-columns-and-strict-parameter-pivot.md) — 真实同source的已成strong界与六actual中心联用，joint误差.000153534/.000298970；strict投影真实非零，完整正/高/finite Schur另待。
 
 - [R150-PELLCLOSED：光滑闭嵌入球上的精确Pell弯曲模](results/R150-supplement-smooth-closed-sphere-with-exact-pell-bending-modes.md) — 原度量、两极正则与全局无限多无穷小模均显式；不授有限flex或静开片。
+
+- [R150-RAW96：原全高图上的96真实奇迹坐标](results/R150-finite-actual-raw-odd-waist-coordinates-on-the-original-high-graph.md) — 全selected angle/ordered B下真实M对称部>1/50、逆<50；与Θ两向换基保全x_H及所有独立约束，直接服务全96计算。
