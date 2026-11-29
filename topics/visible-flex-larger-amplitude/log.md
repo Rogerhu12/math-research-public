@@ -337,3 +337,9 @@ Root核官方job及7894B完整原note：source1a7d6bfeae9949f7ceeca2f9b27dfa9aa1
 官方自然success，launcher2571和四科学2595–2598全exit0；60/60报告84/84完整mesh身份均返。四最细全Gram3.8373988624152404/4.881894081840805/5.929808498363403/5.04149452454671，曲率最高1.4718003323054942e8且有正法球交叠；最细加倍中央Gram2.4524565815919885e−6仍超阈。中/细原OBJ均>5MB，未抓取或新增raw，不冒完整几何或网格交付达标。 root已核官方job、固定原公开回证Git/SHA/字节、逐阶段实数和当前原表；原命令/源参闭包/首双README/PID与完整报告、末态/网身份均见notes/2026-11-29-run94-four-whole-shoulder-spheres-terminal.json及其固定原回证。只退休本任务runner行，继续新实际输入。
 
 本条公共Actions真实CLI pull于2026-11-29T11:45:29.664568+00:00至8e13bcf199e073f6e0f74ee39574e141a3753326后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 run95-official-terminal-evidence — Astra-larger-e4e2a2bf-20261126
+
+官方cancelled，原科学PID2762退出未知；18份实际报告中2 complete/16 numerical_failure、summary共19原件。两实际全Gram5.226521958121375/5.071411260665194。原四矩凸包/真弧长正密度异常按发生位置分别保；0固定、0末公开207相21网，不由取消虚构后缀。34/34原科学绑定和全部原完整身份保。 root已核官方job、固定原公开回证Git/SHA/字节、逐阶段实数和当前原表；原命令/源参闭包/首双README/PID与完整报告、末态/网身份均见notes/2026-11-29-run95-shared-rotating-meridian-flow-official-terminal.json及其固定原回证。只退休本任务runner行，继续新实际输入。
+
+本条公共Actions真实CLI pull于2026-11-29T11:45:32.042587+00:00至9ae31e75335d852d385b6a921c2480f1e57f5690后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

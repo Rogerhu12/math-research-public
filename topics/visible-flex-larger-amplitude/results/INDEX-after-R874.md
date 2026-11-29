@@ -341,3 +341,5 @@
 - 92：[官方终态与完整实返范围](../notes/2026-11-29-run92-official-end-and-returned-scientific-evidence.json)；18阶段/仅一组三冻结，Gram不达，余后缀未知。
 
 - 94：[官方终态与完整实返范围](../notes/2026-11-29-run94-four-whole-shoulder-spheres-terminal.json)；60报告84网全返，整Gram3.84–5.93/法球失败。
+
+- 95：[官方终态与完整实返范围](../notes/2026-11-29-run95-shared-rotating-meridian-flow-official-terminal.json)；18报告仅2实际complete，其余错误；后缀未知。
