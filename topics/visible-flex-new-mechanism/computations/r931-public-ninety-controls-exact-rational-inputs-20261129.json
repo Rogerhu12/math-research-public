@@ -1,0 +1,106 @@
+{
+  "schema": "R931-edition-1-first-public-Bernstein-audit",
+  "source_geometry": {
+    "reference_hard_Enneper_radius": "3/4",
+    "outer_core_extension_arclength": "1/200",
+    "tilted_ring_central_radius": "1/32",
+    "tilted_ring_half_width": "1/2048",
+    "tilted_scale_numerator": "6/5",
+    "tilted_scale_denominator": "R+R^3",
+    "tilt_cos": "(1-R^2)/(1+R^2)",
+    "tilt_sin": "2R/(1+R^2)",
+    "vertical_translation": "4/25",
+    "bridge_length": "47/40",
+    "open_collar_epsilon": "1/2048",
+    "transition_widths": [
+      "1/10",
+      "1/10"
+    ],
+    "shape_coordinates": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "ball_radius": "3/25",
+    "source_angle": "pi/2",
+    "source_radial_distance": "1/2048",
+    "plateau_height_components": [
+      "-1",
+      "0"
+    ],
+    "normal_order": "fixed marked source toward moving targets",
+    "signed_term_in_polynomial": "+1",
+    "checked_variable": "v"
+  },
+  "polynomial": {
+    "ascending_factors_squared": [
+      [
+        "0.011",
+        "0.503"
+      ],
+      [
+        "0.0475",
+        "0.542",
+        "-1.288"
+      ]
+    ],
+    "normal_signed_debit": {
+      "factor": "twice_ball_radius",
+      "ascending": [
+        "0",
+        "0.345",
+        "0.362"
+      ]
+    },
+    "angular_debit_quadratic": "0.0036"
+  },
+  "subdivision": {
+    "first_numerator": 0,
+    "denominator": 40,
+    "intervals": 18,
+    "degree": 4
+  },
+  "strict_lower_bound": "1/10000",
+  "fully_enumerated_control_indices": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "comparison": "B_i - strict_lower_bound > 0",
+  "public_predecessor": null
+}

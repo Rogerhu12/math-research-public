@@ -385,3 +385,5 @@
 - [R915 — 完整 R910 锥族的高度指标障碍与定性正间隙](results/R915-a-height-index-obstruction-for-the-entire-R910-cone-family.md)
 
 - [R929 — 同一匹配 Enneper 材料上的宽空间过渡、完整嵌入与真实自法球障碍](results/R929-broad-spatial-transitions-on-the-matched-Enneper-material.md)
+
+- [R931 — 正负双模拱及某一真实源点对整个首桥的两法球；90项待首次公开核验](results/R931-alternating-height-arches-and-two-complete-marked-normal-balls.md)
