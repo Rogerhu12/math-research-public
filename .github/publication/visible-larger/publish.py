@@ -1131,10 +1131,10 @@ def seven_nav_delta(repo,item,head,when):
 
 
 # Read-only current-tree audit for three distinct pre-session administrative log copies.
-THREE_LEGACY_RECEIPT = TOPIC+"notes/2026-11-29-three-early-archived-logs-current-reference-audit.json"
-THREE_LEGACY_SNAPSHOT = "c6332d10a01c797352958abf1d5cc521a3a1d4c3"
-THREE_LEGACY_INPUTS = [["notes/2026-11-13-root-log-history-through-8ed411c73e21.md",96493,"59f13c5fa1b6d7a8cd54f55e93f6b66a50e0cb9c","8ef38046e8b04adc6da1093c0730e1fc8747c2c9","4bdb6f7858dfde308c3a35bb96d25b8fc54e9de2b57bbac994568ed4f3f5dccc"],["notes/2026-11-20-log-through-20261117.md",94019,"a5a6e83fe1cc1f6406beef89fa946a6b2f2ee76b","86c5ca612a1f44e17cf555028700fff36fd3f7ff","be9768d2bced92379586665f8fe99aab7e8486a52ab54069791ea9eaaf81fe47"],["notes/log-through-2026-11-14-pre-resume.md",92292,"6157d33b309552a9833475acfef430945a45d4ad","8ef38046e8b04adc6da1093c0730e1fc8747c2c9","f8682b8542a58d136e70bb6969092922a22fa8e648564c43512a9b0130d531d3"]]
-THREE_LEGACY_WORDS_SHA = "5981150b3c0c53bf69d44f54ffd60f8a1a9bfda9a5433986cd0da492a6383752"
+THREE_LEGACY_RECEIPT = TOPIC+"notes/2026-11-29-twelve-historical-open-current-reference-audit.json"
+THREE_LEGACY_SNAPSHOT = "8812271350a322be655c783715399cab216a5c5e"
+THREE_LEGACY_INPUTS = [["open-checkpoint-before-request79-publication-2026-11-15.md",28616,"7e32ede95f89ad76cd2cd8a1edc93b6c4c00b651","8812271350a322be655c783715399cab216a5c5e","79be0ec9c0a4f05cb1447314f52a18afa388dd3ed08a8e8c4a3630b776d72933"],["open-checkpoint-through-actual112-2026-11-15.md",22033,"bf58135277abf5ffc7c3acb9149547c99c41d41b","8812271350a322be655c783715399cab216a5c5e","eb41ecd39ab51f670b46126edd69a1ef0717ca7a9af3051788871e0629db793e"],["open-checkpoint-through-request105-dispatch-2026-11-15.md",29919,"fb4f3bde04267c67fdc228d97301c0f2365aa2d3","8812271350a322be655c783715399cab216a5c5e","da3f0f982aeffafc809e22eded08b12ae223a176268cfe83482b2a114e575cf5"],["open-checkpoint-through-request126-2026-11-15.md",27992,"0eff8eab917bf46d71a80056d3df5ce5c361df2d","8812271350a322be655c783715399cab216a5c5e","5cbd59e64e9cf3dc1ca9814e30aa9d6f29ddd94faa82f29e10db42393f82f2dd"],["open-checkpoint-through-request134-2026-11-15.md",27648,"4c50aac3199621bc8eb377de92d19944878d84ee","8812271350a322be655c783715399cab216a5c5e","d6d1034478133e069c772b940f1654b055a5d67cdb6fd28e02a1fa9640a962ab"],["open-checkpoint-through-request155-2026-11-15.md",30007,"2044b4d60015111f60debe16faaf8cfc714786f3","8812271350a322be655c783715399cab216a5c5e","7f18d55d6aeaf90e0cbd753141f41468c7ebe4823ec742965bf92b19e51280a4"],["open-checkpoint-through-request163-2026-11-15.md",29240,"c870a4d57998c8c532a48a5ba35ad70e5448b139","8812271350a322be655c783715399cab216a5c5e","6bf178f786353d2c0652bb6f4dab5e33371fbed5d4d0119808775555e706fb52"],["open-checkpoint-through-request34-2026-11-14.md",27550,"170a6072a59148e8e25fb03287df7323adaed05a","8812271350a322be655c783715399cab216a5c5e","d9705818f6d4b110349739cd5a493f9bed29da850bfb83cf8ec2d63f98f6731b"],["open-checkpoint-through-request49-2026-11-14.md",28863,"0308bbedd2e36d93f4765ee7acb6177c0d0a1911","8812271350a322be655c783715399cab216a5c5e","945a313ad74589f255b2773d5cdfa4b60ce36858588b1190e784d61f9f541ca5"],["open-checkpoint-through-request67-2026-11-14.md",29179,"53e90bfec50338cefcc31f2b5b51b49b0bec6bd5","8812271350a322be655c783715399cab216a5c5e","6a56bd94dd8d3c84b6c30e3226ce14f3f870e518d367399eb5b27491d1cab582"],["open-checkpoint-through-request92-2026-11-15.md",29729,"8820301ef2f204fe9e28014293c0cf799255694d","8812271350a322be655c783715399cab216a5c5e","81d0f74b00871bc643283d0c30dc22fb26b09a027147ba98b5d6e79e3de6a6c1"],["open-checkpoint-through-request97-2026-11-15.md",29214,"815d973f1aec65619762a6842ae9580c80d9e017","8812271350a322be655c783715399cab216a5c5e","be7e4cb92ab0e28f7263260b2c813edde1ee0bc33e94c2b0796fd1dbd597237d"]]
+THREE_LEGACY_WORDS_SHA = "8d03772d446aef27d6f1dc3fcaccd95df92aa4a9a51e17b0c5541084e216c363"
 three_legacy_cache = {}
 
 
@@ -1145,7 +1145,7 @@ def audit_three_legacy_logs(repo,item,head,when):
         return {}
     if (set(item)!={"id","message",key} or item[key]!={"receipt_path":THREE_LEGACY_RECEIPT}
             or file_at(repo,head,THREE_LEGACY_RECEIPT) is not None):
-        raise ValueError("three-log audit may create only its one new receipt")
+        raise ValueError("historical-open audit may create only its one new receipt")
     tracked,gitlinks=nav_tree(repo,head)
     for rev in sorted({THREE_LEGACY_SNAPSHOT,*(r[3] for r in THREE_LEGACY_INPUTS)}):
         four_history_commit(repo,rev)
@@ -1154,12 +1154,12 @@ def audit_three_legacy_logs(repo,item,head,when):
         path=TOPIC+relative
         if (tracked.get(path)!=("100644",oid) or file_at(repo,THREE_LEGACY_SNAPSHOT,path)!=oid
                 or file_at(repo,earlier,path)!=oid):
-            raise ValueError("three-log archived path and immutable snapshot identities disagree: "+path)
+            raise ValueError("historical-open archived path and immutable snapshot identities disagree: "+path)
         identity(call(repo,"cat-file","blob",oid).stdout,{"bytes":size,"git_blob_sha":oid,"sha256":digest})
         candidates.append([index,path,size,oid,digest,earlier,THREE_LEGACY_SNAPSHOT])
         words.extend(w.encode("ascii") for w in (path,relative,PurePosixPath(relative).name,oid,digest))
-    if len(set(words))!=15 or sha(b"\0".join(words))!=THREE_LEGACY_WORDS_SHA:
-        raise ValueError("three-log literal set identity changed")
+    if len(set(words))!=48 or sha(b"\0".join(words))!=THREE_LEGACY_WORDS_SHA:
+        raise ValueError("historical-open literal set identity changed")
     pattern=re.compile(b"|".join(map(re.escape,words)))
     retain=max(map(len,words))-1
     distinct={oid for _,oid in tracked.values()}
@@ -1181,20 +1181,20 @@ def audit_three_legacy_logs(repo,item,head,when):
         (markdown if md else other).append(len(rows))
         rows.append([path,mode,oid,size,digest,md,hits])
         addresses+=len(hits)
-    result=dict(schema="three-legacy-administrative-logs-current-tracked-literal-references-v1",
+    result=dict(schema="twelve-historical-open-current-tracked-literal-references-v1",
         complete=True,head=head,tree=line(repo,"rev-parse",head+"^{tree}"),actual_pull_utc=when,
         administrative_run=os.environ.get("GITHUB_RUN_ID"),attempt=os.environ.get("GITHUB_RUN_ATTEMPT"),
-        candidate_columns=["number","repository_path","bytes","git_blob","sha256","earlier_public_archive_commit","comparison_commit"],
+        candidate_columns=["number","repository_path","bytes","git_blob","sha256","verified_public_snapshot_commit","comparison_commit"],
         candidates=candidates,literal_set_sha256=THREE_LEGACY_WORDS_SHA,
         literal_order="For each candidate in listed order: full repository path, topic-relative path, basename, Git blob, SHA256. Zero-based ids; ASCII with exactly one NUL between adjacent literals and none at end.",
         tracked_blob_paths=len(tracked),distinct_verified_blobs=len(distinct),gitlinks=gitlinks,
         matched_file_count=len(rows),match_address_count=addresses,markdown_match_rows=markdown,
         non_markdown_match_rows=other,match_columns=["path","mode","git_blob","bytes","sha256","markdown","addresses"],
         address_columns=["literal_id","zero_based_byte_offset","one_based_line","one_based_byte_column"],matched_files=rows,
-        scope="All exact byte hits in this tracked Git tree, including symlink target bytes. Both Markdown and non-Markdown matches are reported in full, with no exceptions. Gitlinks reference external trees; decompressed bytes, paths built dynamically, untracked and external references are outside the scan. The three archived entry files remain byte-for-byte intact.")
+        scope="All exact byte hits in this tracked Git tree, including symlink target bytes. Both Markdown and non-Markdown matches are reported in full, with no exceptions. Gitlinks reference external trees; decompressed bytes, paths built dynamically, untracked and external references are outside the scan. All twelve historical open snapshots remain byte-for-byte intact. This audit has no authority to alter them.")
     data=(json.dumps(result,ensure_ascii=True,separators=(",",":"))+"\n").encode("ascii")
     if len(data)>=30000:
-        raise ValueError("complete three-log receipt exceeds 29999 bytes")
+        raise ValueError("complete historical-open receipt exceeds 29999 bytes")
     emit("three_legacy_log_references",head=head,files=len(rows),addresses=addresses,non_markdown=len(other))
     return {THREE_LEGACY_RECEIPT:data}
 
