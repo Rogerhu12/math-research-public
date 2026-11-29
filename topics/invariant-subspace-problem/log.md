@@ -208,3 +208,9 @@
 - 新登记通用唯一首次本地驱动，仅校验已提交源/输入哈希、固定FLINT版本并执行一次；AD0四原源仍0执行，源码/顺序/120秒/1GiB/外135秒不变。
 - 15:55完整topic tree实测157618774B/12400blobs，递归无截断、无MD≥100KB和文件>5MiB；只保存元数据SHA/小回执。
 - 继续AD0唯一首轮、X=Y真实余分量与AB0新原输入；主ISP尚未完成。
+
+2026-11-30 00:04 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 纯证明：AB0一般四mean的完整三条普通误差；原D1/D2排整个t1并付t−1；同两节点lemma付dA−2F、dB−2F，双列坐标保k/ell及一般c第二项。
+- 15:57本地首轮请求在CreateProcess前被拒、无数学进程；此后临时盘又丢，持久重克隆写git配置失败。未重复数学，首次AD0仍同df6a690/source0dc77d35/input02255588/driveraa02b1f。
+- 按根规2/13新建题外workflow .github/workflows/invariant-subspace-8542-ad-zero-onecurve-first.yml 与一次push请求：固定四源/120秒/1GiB/外135秒；run_attempt>1不执行；实际partial pull后读两README，输出只临时日志/回执，不传证书。
+- 继续首轮真实返回、AB0双列一般余图与两等对X=Y；普通ISP未完成。

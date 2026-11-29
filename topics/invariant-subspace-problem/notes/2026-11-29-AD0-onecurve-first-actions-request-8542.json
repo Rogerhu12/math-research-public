@@ -1,0 +1,22 @@
+{
+  "kind": "one-immutable-first-mathematical-invocation-request",
+  "session": "Astra-ISP-8542378f-20261127",
+  "invocation": "ISP-8542-20261129-AD0-onecurve-3665-first",
+  "publishedSourceCommit": "df6a690ab3d5db292eeade759c06b4755abadeb5",
+  "sourceSha256": "0dc77d35c5c092ee5045cbb8f35ae1333f79ee445a94141cd131db414aea5587",
+  "inputSha256": "02255588969fb75de74d5337300ae3a9c3ceae085c1f4d9c198c692063d0f1db",
+  "driverSha256": "aa02b1f370f875000d4c47e005ac4925e7f742ecc5d989fce3bc5b35391360e9",
+  "innerWallSeconds": 120,
+  "addressSpaceBytes": 1073741824,
+  "outerWallSeconds": 135,
+  "sourceOrder": [
+    "Euler",
+    "Psi_A",
+    "Psi_B_plus_Psi_C",
+    "Psi_B_minus_Psi_C_over_u"
+  ],
+  "priorMathematicalExecutions": 0,
+  "nativeLaunch": "CreateProcess rejected before unified exec process creation; no source invocation",
+  "rawOutputs": "temporary runner files and bounded logs only; no repository or Release certificate",
+  "noRetryOrBudgetIncrease": true
+}

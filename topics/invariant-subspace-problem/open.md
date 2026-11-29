@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-entire-R0-3660-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-AB0-general-3665-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴，degree2闭。新[两等对整个R0四循环闭](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-two-equal-pairs-entire-R-zero-four-cycle-exclusion.md)：一般X八真P/N付两个对角h差单位；三原矩及精确配对式普通返回q²ΔAΔB，含全部厚度/零边；两等对只余X=Y/Runit，αβZ各零面仍保。两半权3635全节点及[整AD0单曲线](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-AD-zero-drift-unit-and-single-parameter-source.md)保；AD0固定四原源已登记0执行，余AB0/K4及全物理继续。
+1. rankH4余211/1⁴，degree2闭；两等对R0全闭仅余X=Y/Runit，αβZ零纤维保；两半权3635全节点保。新[AB0一般四mean及等边面排除](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-AB-zero-general-mean-equal-edge-exclusion-and-two-column-source.md)给三条完整mean误差、原D一/二次普通单位排整个t1，付t−1及dA−2F/dB−2F；W=kV+ellS保一般c第二项及k/ell零面。AD0单曲线3655的固定四原源改Actions唯一首轮（本地CreateProcess被拒而0执行），仍待实际返回；AB0/K4/全物理未闭。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
