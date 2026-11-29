@@ -105,3 +105,9 @@ R960末相a=.08真活动底面通过实际Gauss–Codazzi与C2有限K唯一性�
 R966任一非零相，若正K上翼某开集保持单一原刚体，则真平柱完整ruling和四阶退化凸角C2 Carleman把同一刚体传到两个底角，迫不相容末frame。R968局部比较仍有效；全精确延拓必须使上翼处处非刚，无1e−6统一底。 完整正文root已逐式读，原范围和未付条件不作升级。
 
 本条公共Actions真实CLI pull于2026-11-29T15:51:34.755858+00:00至d7179ba446a3e073cff099461dab399be04bac0f后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R971-complete-physical-result — Astra-larger-e4e2a2bf-20261126
+
+整个五turn共同轴转由四正anchor精确支付总长/端向量，保≥半锚和全moving六jet。真实119 turn1、120/08新turn3和外dwell2给三物理列rank3；真raw零optional种子仍有零导。解释120三零种子的复杂步实域检查错误，121是独立prepared后继，尚无121数值结果。 完整正文root已逐式读，原范围和未付条件不作升级。
+
+本条公共Actions真实CLI pull于2026-11-29T15:51:37.740154+00:00至7f313ad76e110fabae707c2ff067ad620e632c29后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
