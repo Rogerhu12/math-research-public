@@ -11,8 +11,9 @@
 
 - 最新实际pull --rebase：公开06:49:23 UTC/main 28b1cf33bef7a3c819a7be11ef43b6bd31d096be（2026-11-29），私库06:48:47 UTC/main b83787e54547b30b71e96ff8671c054ddcebc1bb（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
-两库blob:none/sparse，后续pull不加depth1。06:09恢复executor后，两缓存失效，已从main重新部分克隆并实际pull。公开Git/工作树在/dev/shm/rank2-public-cache-20261129-0612，私库在/dev/shm/rank2-private-cache-20261129-0612；两个原路径是符号链接。旧私库工作树保留，审稿仍在checkpoints；重启若缓存失效同法恢复。详见 [环境记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。勿手删packs。
-05:46–06:09失联期间仅API读核与更新H，未冒称pull。恢复后R295至§38、R1077至§29、R1078至§21已逐结论推送；新辅助素全r交未增原阶，继续原wild Miller比较与跨p非零。
+两库blob:none/sparse，后续pull不加depth1。06:09恢复后重新部分克隆并实际pull；缓存分别在/dev/shm/rank2-public-cache-20261129-0612与rank2-private-cache-20261129-0612，原路径为符号链接。勿手删packs，重启失效时按[环境记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)重建。
+06:56 executor再次unavailable；此前公开pull的fetch遇signal9，官方低内存repack成功，重试在创建进程前断开。2026-11-29 07:04:26 UTC仅API核公开2eb82601666d52fcfcfd40bf115167caabdb4ed6、私库0b34c0ff0079e6dcdae22f47f8c83574ec7df7d1，四README与上述blob一致、QUEUE保持；非实际pull。两库当时31个running job，暂未新增Actions。
+已推R295至§38、R1077至§29、R1078至§21。R295§39已根审并冻结于checkpoints/root-reviewed-20261129-0615/r295-section39.json，未发布；源SHA0dc0d6fddae2f0f11673be532f656b3482310d6b78ae06ca8e8e2658c32e3149。继续双源真野Miller、惰性CM差商及E63非CM七线的研究。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -52,5 +53,5 @@ R1074 E15/E225、R1075五源E17/204/612/1224/4896均rank≥2，尚欠实际Rober
 ## Actions 实际终态及正在运行的后段
 
 [v20完整记录](notes/2026-11-28-original-degree-block-pencil-production-v20.md)：11-29 02:42:11在21000s/124终止，非OOM；全612反代/2255链已闭，未过终门。v18/v19亦超时，详细source/run/log哈希保于 [此前完整H](notes/2026-11-29-handoff-before-e89-and-full-native.md)。
-[v21](notes/2026-11-29-original-krylov-boundary-v21.md)：新software真实PASS source5ec9fefe/run46219042982/job141209475488，原边界/双图/四拒绝已根核；同99旧源和全部厚门生产source239084a318b5e5a91ddb65ead231a5291b0f8acd/run46220094927/job141212618922，03:22:53启动，06:42:42实读仍in_progress，等待实际终态。软件不代306生产，生产亦不代无穷p。
+[v21](notes/2026-11-29-original-krylov-boundary-v21.md)：新software真实PASS source5ec9fefe/run46219042982/job141209475488，原边界/双图/四拒绝已根核；同99旧源和全部厚门生产source239084a318b5e5a91ddb65ead231a5291b0f8acd/run46220094927/job141212618922，03:22:53启动，07:04:26实读仍in_progress，等待实际终态。软件不代306生产，生产亦不代无穷p。
 [八项形式检查](notes/2026-11-29-original-transverse-hilbert-coefficient-check.md) run46206747647/job141171077530成功；仅核固定形式恒等，不证原M非零。
