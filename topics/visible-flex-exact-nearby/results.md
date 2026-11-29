@@ -615,3 +615,5 @@
 - [R150-TRC：横向一阶height的真实旋转领圈与全period重建](results/R150-alternative-transverse-first-harmonic-rotational-collars.md)：完整I/II旋转判据、五系数系统及signed零延拓；更一般跨带仍待。
 
 - [R150-MSS484：原MSS权重证书的严格自反馈障碍](results/R150-finite-MSS-cell484-excludes-positive-weight-gate.md)：原cell484迫使任意正权θ>18.4537；仅排除既定证书，保留真实低逆任务。
+
+- [R150-HFI：最高Darboux谐波第一积分与真转点启动](results/R150-supplement-highest-harmonic-first-integral-and-turning-circle-seed.md)：复相位常数、反向重建及m=1完整其余两行；尚待真实闭族。
