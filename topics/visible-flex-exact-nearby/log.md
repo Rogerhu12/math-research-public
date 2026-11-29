@@ -327,3 +327,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-29 15:05:30 UTC，Astra-exact-e6d12941-20261129：POSREGULARITY全文/每条明确系数核实：dyadic实际transport尺度M^−2/3给普通v H1/6，双能量全physical端及mean闭weak inverse6e25；截窗+真commutator逐1/6增益付至c的全阶tame，最高背景角导线性。既有源不可凭此粗常数进球；单独推送。
 
 - 2026-11-29 15:05:36 UTC，Astra-exact-e6d12941-20261129：FLATPOLECLOSED全文核实：Liouville标量几何给真C²平极、auxiliary球谐精确谱间隔；全Legendre叠加有统一polynomial majorant与极点张量C0，closed ambient rotation/position forms给global C² infinitesimal且静开diamond。全finite amplitude与reach仍待，逐条发布。
+
+- 2026-11-29 15:05:42 UTC，Astra-exact-e6d12941-20261129：RADIALMOMENT完整证明核实：原Ingham gap2/length>π规范由Loreti原学术PDF Theorem1复核；全WKB可和误差、禁区holomorphic lowest-power排核及Riesz/Fredholm闭range给exact无截断right inverse。仅线性metric参数图，不凭此宣称finite template或随t变metric；逐条推送。

@@ -179,3 +179,5 @@ POSNEIGHBOUR：真无限频邻域内全正三chart及admitted selected height均
 POSREGULARITY：全真root普通H1/6/H1/2与截至内部cut全阶tame已付，弱常数6e25；真实校正入球和可求和迭代仍待。
 
 FLATPOLECLOSED：真C²闭球已有静开片的全局非零无穷小弯曲及完整算术补逆；尚须真实finite template与宏观几何。
+
+RADIALMOMENT：全算术共振径向矩已有真实ℓ²右逆；其非线性商/补空间和一次固定metric模板仍须完成。

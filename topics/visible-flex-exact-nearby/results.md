@@ -145,3 +145,5 @@
 - [R150-POSREGULARITY：真变型圆至cut的全正次椭圆与tame正则](results/R150-nonlinear-subelliptic-full-positive-inverse-and-tame-angular-recovery-through-the-cut.md) — 真实传输补未加权v H1/6及u H1/2，弱源/mean/端条件完整；全阶内部tame与巨大常数诚实保留，非零残差解未授。
 
 - [R150-FLATPOLECLOSED：平极闭球、算术谱及静开片无穷小弯曲](results/R150-supplement-closed-flat-pole-sphere-arithmetic-modes-and-open-grip.md) — 全真实C²两极/闭嵌入、全频补逆与有限传播静diamond；只一阶，不宣称有限等距族。
+
+- [R150-RADIALMOMENT：全算术共振的径向参数真右逆](results/R150-supplement-flat-pole-full-resonance-radial-moment-right-inverse.md) — 无截断ℓ²全矩，Ingham与禁区analytic排核；给一次metric设计的线性工具，非非线性模板。

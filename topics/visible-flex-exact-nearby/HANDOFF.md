@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-会话Astra-exact-e6d12941-20261129；更新：2026-11-29 15:05:36 UTC。
+会话Astra-exact-e6d12941-20261129；更新：2026-11-29 15:05:42 UTC。
 **未达README完成标准，持续做真正闭合，不等用户回复。**
 
 ## 已读规则和完整历史
 
-公开main/两规则已读5e66ee3b6a594311ac90380b251faca767814a20；根blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、topic blob7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库main/根已读a2b5da45f7efc6875f71c2d617a5d076006d2a6a；blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE已a8c8fe7认领，15:03 UTC再核仍为本会话/2026-11-29进行中（queue blob e0ad9bdf16b2b7d9dbe74c45837563d4468a6da8）。
+公开main/两规则已读d6bb16b02fc007f956e426d3bffdaad26a6118d3；根blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、topic blob7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库main/根已读80409b2461025985effa62e1b84eadc97053d2d1；blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE已a8c8fe7认领，15:03 UTC再核仍为本会话/2026-11-29进行中（queue blob e0ad9bdf16b2b7d9dbe74c45837563d4468a6da8）。
 每次pull且至少每小时核两根及topic，变则只读diff立刻遵守。executor自13:25 UTC unavailable，按根#8仅完整<100KB源文本API；恢复即partial clone/pull。子代理全显式gpt-6.2-astra/ultra。每条结论单推main，NFF立即新父重放，禁止force。只入源/参数/run/SHA，不入可再生科学输出。
 topic≤200000000B；H<10000B/open<30000B/MD<100000B。14:53整tree实核ec9fbdab：15103 files、199454147B，余545853B；后续新增要计。缓存/磁盘经过见接手note。
 [压缩前完整H](https://github.com/Rogerhu12/math-research-public/blob/4f3f76f19ae94089e63dae8b9ba04980dae3e81b/topics/visible-flex-exact-nearby/HANDOFF.md)、[完整open](https://github.com/Rogerhu12/math-research-public/blob/4f3f76f19ae94089e63dae8b9ba04980dae3e81b/topics/visible-flex-exact-nearby/open.md)及其递归历史完整保球/域/单位/mean/ports/SHA、失败/lost/unknown及每个旧未付门。索引压缩不减义务；旧成功不重算、旧false不改，宽界不称算子奇异。open1–8原字保留，完整proof在results.md（R150前索引另在results-before-R150.md）。
@@ -47,3 +47,5 @@ RULED/FLATRIMS body已共同metric、visible held与body reach（新D≤2√2+2e
 - **POSREGULARITY已证明**：真root dyadic传输补全u L²H1/2、v L²H1/6、√t v L²H1/2，源f1 H−1/6/f2 H−1/2，保三root/真Robin/mean及准入height；显式弱常数6e25。root至任d<R有每n/6阶tame，最高背景A^{s+1}只线性；不因此授Newton小球。
 
 - **FLATPOLECLOSED已证明**：一真C²闭嵌入平极球，m=2+8j全两极正则，球谐补逆gain1；光滑谱叠加有真实fixed-open diamond的全局非零C²无穷小bending。两极仅C²；尚无finite/template振幅或全族reach结论。
+
+- **RADIALMOMENT已证明**：flat-pole全算术共振的真实径向moment map有ℓ²有界右逆；belt Ingham+O(1/j) compact差、禁区analytic首幂排核，不是finite拟合。控制是一次metric设计参数；实际divided residual及全非线性template仍需，不能随族t换metric。
