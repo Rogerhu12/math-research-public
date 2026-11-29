@@ -8,6 +8,7 @@ import json
 import math
 from pathlib import Path
 import sys
+from types import SimpleNamespace
 
 HERE=Path(__file__).resolve().parent
 def load(name):
@@ -260,8 +261,16 @@ def go(o):
                 for q in left[a,b]:
                     lo=min(q[0][k-1],q[0][k]);hi=max(q[1][k-1],q[1][k]);q[0][k],q[1][k]=lo,hi
         ids.append(k)
-    parent=base.physical(left,right,Q(.5059230769230769),Q(0))
-    witness=relative(parent,base.metric_boxes(parent,ids,Q(.5059230769230769),Q(0)),lower=True)
+    ref,refs=left,ids
+    centers=None;correlated=None;kernel=SimpleNamespace(F=F,I=I,true_frame=true_frame,base=base)
+    if o.reference_frame:
+        correlated=load("3f95_r262_ascending_centered_gram")
+        ref=correlated.exact_references(kernel,bpair(rs),o.reference_frame);refs=np.arange(181)
+        centers=true_frame(o.frame,nu,True)
+    t0=Q(.5059230769230769)
+    parent=base.physical(left,right,t0,Q(0))
+    target0=base.metric_boxes(base.physical(ref,right,t0,Q(0)),refs,t0,Q(0))
+    witness=relative(parent,target0,lower=True)
     bare_witness=witness
     effective=min(o.goal,.99*witness)
     print(json.dumps(dict(stage="ascending_parent_directed_lower",witness=witness,working_goal=effective)),flush=True)
@@ -271,25 +280,37 @@ def go(o):
         parent_x,p_shape,pc,_,_=field_data(o.parent_field)
         if F.sha(o.parent_field) not in (ARCHIVE,"d3e20f1267d0152ed419de4f4a0f5839afbcc180baedb8f3cb187040a95af6be"):
             raise ValueError("The comparison parent is not one of the two audited actual archives")
-        pp=spline_tables(parent_x,p_shape);cg=true_frame(o.frame,nu,True)
+        pp=spline_tables(parent_x,p_shape);cg=centers if centers is not None else true_frame(o.frame,nu,True)
         lower=0.
         for q in (.665734693877551,.6722612612612612,.6737552447552447,.6738045977011494):
             t=Q(q);i=int(t*p_shape[0])
             pt=physical(evaluate_control(cv,t),evaluate_control(pp[i],t*p_shape[0]-i),
                         right,cg,df,phase,nu,t,Q(0),True)
-            target=base.metric_boxes(base.physical(left,right,t,Q(0)),ids,t,Q(0))
+            target=base.metric_boxes(base.physical(ref,right,t,Q(0)),refs,t,Q(0))
             lower=max(lower,relative(pt,target,lower=True))
         prior=dict(field=F.sha(o.parent_field),coefficient=pc,space=p_shape,witness=lower)
         if o.require_parent_decrease:effective=min(effective,math.nextafter(lower,-math.inf))
         print(json.dumps(dict(stage="actual_nested_parent_lower",parent=prior,working_goal=effective)),flush=True)
     totals=dict(boxes=0,leaves=0,failed=0,maximum_depth=0,gram=0.,W=9.,rho=9.,z=9.,area=9.,sylvester=9.,norm=0.,mixed=0.)
     first=[]
+    usage=dict(evaluations=0,improved=0,saved=0)
+    du=F.ivbox(iv.pi/(6*nu))[1]
     def visit(t,depth,c,sp):
         l=Q(t,2**depth);h=Q(1,2**depth)
         if depth>=6:
             j=physical(c,sp,right,gamma,df,phase,nu,l,h)
-            old=base.physical(left,right,l,h)
-            gr=relative(j,base.metric_boxes(old,ids,l,h));m=G.raw_measure(j,8.69)
+            old=base.physical(ref,right,l,h)
+            tar=base.metric_boxes(old,refs,l,h)
+            gr=relative(j,tar);m=G.raw_measure(j,8.69)
+            if (correlated and gr>=effective and m["raw_K_Sylvester_min"]>0 and
+                    l*L>=Q(".0002") and (1-l-h)*L>=Q(".0002")):
+                t=l+h/2
+                pnt=physical(evaluate_control(c,Q(1,2)),evaluate_control(sp,Q(1,2)),right,centers,
+                             df,phase,nu,t,Q(0),True)
+                gt=base.metric_boxes(base.physical(ref,right,t,Q(0)),refs,t,Q(0))
+                bound=correlated.centered(kernel,j,pnt,old,gt,tar,base.box(h*L/2)[1],du)
+                usage["evaluations"]+=1;usage["improved"]+=int(bound<gr)
+                usage["saved"]+=int(bound<effective);gr=min(gr,bound)
             P=j[0,0];nn=I.cross(j[0,1],j[1,0]);rho=I.iroot(I.add(I.square(P[0]),I.square(P[1])))
             wh=F.add(F.mul(F.sub(F.pt(1.),F.div(base.box(base.R),rho)),I.add(F.mul(P[0],nn[0]),F.mul(P[1],nn[1]))),
                      F.mul(G.vertical_flow(P[2]),nn[2]));ww=F.div(wh,I.iroot(I.normsq(nn)))
@@ -314,7 +335,8 @@ def go(o):
         print(json.dumps(dict(stage="directed_crown_child_segment",segment=t,leaves=totals["leaves"],failures=totals["failed"],peak=totals["gram"])),flush=True)
     out=dict(source=F.sha(Path(__file__)),kernel=F.sha(Path(base.__file__)),historical_numerical_parent=PARENT,observer_target=observer,historical_coefficients_and_target=historical,coefficient=coeff,field=F.sha(o.field),
              numerical_archive_equal=F.sha(o.field)==ARCHIVE,halfsector_angular=nu,source_span=idx,frame=F.sha(o.frame),
-             parent_lower=bare_witness,actual_space=shape,nested_parent=prior,goal=effective,failed_examples=first,summary=totals,
+             parent_lower=bare_witness,actual_space=shape,nested_parent=prior,reference_frame=F.sha(o.reference_frame) if o.reference_frame else None,
+             correlated_source=F.sha(Path(correlated.__file__)) if correlated else None,correlated_usage=usage,goal=effective,failed_examples=first,summary=totals,
              strict_against_actual_nested_parent=(not totals["failed"] and totals["gram"]<prior["witness"]) if prior is not None else None,
              strict_same_target_decrease=(not totals["failed"] and totals["gram"]<witness))
     o.out.write_text(json.dumps(out,allow_nan=False)+"\n")
@@ -325,6 +347,7 @@ if __name__=="__main__":
     for k in ("manifest","frame","field","out"):p.add_argument("--"+k,type=Path,required=True)
     p.add_argument("--angles",type=int,default=2048);p.add_argument("--max-depth",type=int,default=11)
     p.add_argument("--goal",type=float,default=.056);p.add_argument("--allow-recomputed-child",action="store_true")
+    p.add_argument("--reference-frame",type=Path,help="Directed R351 frame at the 181 exact reference angles")
     p.add_argument("--parent-field",type=Path)
     p.add_argument("--expected-field");p.add_argument("--expected-coefficient")
     p.add_argument("--require-parent-decrease",action="store_true")
