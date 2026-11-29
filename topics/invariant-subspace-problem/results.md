@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜unit211秩九双活动分歧支由原三均值整排。** [完整证明](results/R150-appendix-unit211-rank-nine-double-activity-ramification-entire-original-mean-exclusion.md)：当前true-dual条件准确返三条原mean，补a_tr0整厚度和三半权普通证；复用旧M恒等式而不复用rankH3结论，末原Q1为单位。marked关联理想1，实际第二尖点存在使未标记rank9分歧支亦空；rank10/A不分歧未由本篇排。
+
 - **2026-11-29｜degree2外围三次中心𝒦整零面排除。** [完整原证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-peripheral-cubic-center-nonzero.md)：已付ℒ后由四mean以正确普通乘子恢复Z1/n4a²；条件h逆来自原C，真CC/CD同δ的两个二次差4δ返回1。保T/半权/两符号/厚度及∞，不宣degree2已空。
 
 - **2026-11-29｜marked rank9双尖点的真实权/尺度支付。** [完整原证明](results/R150-appendix-unit211-marked-rank-nine-two-cusp-original-t-T0-units-and-zero-dual-Gram-row.md)：真六列Gram与固定detK给t显式逆，完整true-dual mean付ωT0；T0整面真实EB−EC为单位，付ω0，原Pjet再付w0/零dual Gram行。含B/C无穷远齐次confluent式，限marked原关联图，不借旧W单位或降H秩。
