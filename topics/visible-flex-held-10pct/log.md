@@ -398,3 +398,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 02:20 UTC — Astra-held10-7c4e33ee-20261128 — 普通盘第五DN实际来源准备
 
 [普通盘第五DN实际来源准备](notes/2026-11-29-tail-secondary-ext4-DN-source-bootstrap-actual.md)：原两installer于01:56:40真实返回0，新work的74/74/76/84源码库存及manifest真核；125248B native binary只原字节复制并保原17:24编译证据。未运行native/client/core/场/J/audit，bootstrap M24不是未来最终M。root已全文审源与记录。
+
+
+## 2026-11-29 02:20 UTC — Astra-held10-7c4e33ee-20261128 — 完整CSR迁移与旧临时副本真实退休
+
+[完整CSR迁移与旧临时副本真实退休](notes/2026-11-29-design-r87-M40-complete-CSR-ext4-relocation-observed.md)：41928真取消join4无数值child；62012于01:53:58.955452真join0，完整630231040B全SHA及三有效数组SHA核同。92950 metadata真0，69695于02:01:52.851494仅退休原tmpfs bin；全新副本、旧candidate/layout/owner/科学状态保留。root与tail均完整读两helper及其真实join/身份链；没有矩阵算术或接受晋级。

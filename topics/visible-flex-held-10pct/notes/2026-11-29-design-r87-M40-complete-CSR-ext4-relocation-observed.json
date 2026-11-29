@@ -1,0 +1,135 @@
+{
+  "kind": "observed_owned_waiter_cancellation_and_complete_CSR_ext4_relocation",
+  "recorded_utc": "2026-11-29T02:04:50.498929+00:00",
+  "scope": "Execution storage and actual lifecycle only. No new core, matrix arithmetic, physical Jacobian or BVP was called by this migration. The candidate remains unaccepted; first same-state numerical reuse still has its own complete gate.",
+  "highest_accepted_lambda": 0.128,
+  "unaccepted_current_lambda": 0.256,
+  "actual_waiter": {
+    "session": 41928,
+    "tool_chunk": "d6e5d2",
+    "tool_exit_code": 4,
+    "numerical_child_started": false,
+    "actual_observer_invoked": false,
+    "receipt": {
+      "path": "/tmp/held10-design-7c4e33ee17de-20261128/M40-retained-J-borrowed-phase2-actual-cancelled-20261129.json",
+      "sha256": "ee6314b19cfed2ae87fc7e3c370cf691b87f5a6030159b15d943a3a53ac80609",
+      "bytes": 1766
+    }
+  },
+  "actual_copy": {
+    "session": 62012,
+    "tool_chunk": "608e6d",
+    "tool_exit_code": 0,
+    "owner_terminal": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-CSR-copy-observer-20261129-a/actual-original-command-terminal.json",
+      "sha256": "0a4bda4f495ebd8062500f3378f2917d512d46d363769214864da6512a746776",
+      "bytes": 10489
+    },
+    "joined_utc": "2026-11-29T01:53:58.955452+00:00",
+    "owner_child_returncode": 0,
+    "remaining_live_members": 0,
+    "copy_seconds": 12.192791559999023,
+    "owner_seconds": 12.843709942000714,
+    "kernel_peak_KiB": 28784,
+    "command": {
+      "path": "/tmp/held10-design-7c4e33ee17de-20261128/M40-f953-CSR-ext4-copy-command-20261129.json",
+      "sha256": "a160019a6c5e0a81995c06f9fa6fed553902b7bf0aebd62226c673da02364d6d",
+      "bytes": 3243
+    },
+    "receipt": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-CSR-relocation-20261129-a/relocation.json",
+      "sha256": "20ea365e29d20675850dab4982474b761c6fb5893bf71632b972a7cef7d25e19",
+      "bytes": 5188
+    }
+  },
+  "source_candidate": {
+    "path": "/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40/retained-complete-CSR-candidate.json",
+    "sha256": "bb2b727983a75f516ca82c8e3be6ae3c60223cd897956ba5b38ac03ebd450e83",
+    "bytes": 36593
+  },
+  "source_layout": {
+    "path": "/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40/complete-jacobian-storage/complete-jac-csr-i3_wt1k1/layout.json",
+    "sha256": "1f74e11b45b83373710028687aa748f4d8cfd368fd4e1b2ba121427f87e0d696",
+    "bytes": 7287
+  },
+  "source_owner": {
+    "path": "/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40/complete-jacobian-storage/owner.json",
+    "sha256": "983b6474514e244165399f7ae3edc51c5d69340a055674d515dfb7675e39dadf",
+    "bytes": 363
+  },
+  "source_backing": {
+    "path": "/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40/complete-jacobian-storage/complete-jac-csr-i3_wt1k1/all-arrays.bin",
+    "bytes": 630231040,
+    "sha256": "2598148ac38daa598a2257016d0b0a35786117ee91b65a8df30ef224bb42a873",
+    "stat": {
+      "st_dev": 39,
+      "st_ino": 60988,
+      "st_size": 630231040,
+      "st_mtime_ns": 1795912247482461240
+    }
+  },
+  "destination_backing": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-CSR-relocation-20261129-a/all-arrays.bin",
+    "bytes": 630231040,
+    "sha256": "2598148ac38daa598a2257016d0b0a35786117ee91b65a8df30ef224bb42a873",
+    "stat": {
+      "st_dev": 65056,
+      "st_ino": 524300,
+      "st_size": 630231040,
+      "st_mtime_ns": 1795917234692567116
+    }
+  },
+  "original_role_and_postprune_count_not_relabelled": true,
+  "complete_file_bytes": 630231040,
+  "complete_file_SHA_equal": true,
+  "actual_effective_postprune_CSR_hashes": {
+    "data": "d7eac968814727485b263cbf309665ddf023a180985d4fe7f1e764c0cabb4a69",
+    "indices": "768ba074fc0679162773c9c5ea7ccac7f99673f9023cd0ac01114e35ce26be1e",
+    "indptr": "a788d4b14832eabe8f0f9d30164fd4cb3c9f6a36c8370806df09754b80859f53"
+  },
+  "all_copy_and_verification_descriptors_closed": true,
+  "literal_independent_regular_copy_no_alias": true,
+  "original_padding_and_unused_capacity_preserved": true,
+  "destination_root_owner": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/execution-root-owner.json",
+    "sha256": "af689fae7fcdf6a6f7cf21f17610c767689c968445389cf6ba45dafd5e911fbe",
+    "bytes": 895
+  },
+  "actual_metadata_prepare": {
+    "session": 92950,
+    "tool_chunk": "9e905c",
+    "tool_exit_code": 0,
+    "receipt": {
+      "path": "/tmp/held10-design-7c4e33ee17de-20261128/M40-f953-ext4-entry-actual-preparation-20261129.json",
+      "sha256": "7e5526cea37d49176e3a01c95695fab7714a109d0518008de5823c67681326ab",
+      "bytes": 5195
+    },
+    "scope": "Only original references, complete small state and source/shape contract; no new matrix read or model/J/BVP"
+  },
+  "actual_old_temporary_retirement": {
+    "session": 69695,
+    "tool_chunk": "14138f",
+    "tool_exit_code": 0,
+    "completed_utc": "2026-11-29T02:01:52.851494+00:00",
+    "receipt": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-CSR-relocation-20261129-a/source-retirement.json",
+      "sha256": "95dcbab2418e60c19f519f010ac62dda5d4f6b23288f50395a654682e0ce441e",
+      "bytes": 2380
+    },
+    "old_backing_unlinked": true,
+    "exact_retired_bytes": 630231040,
+    "only_exact_original_temporary_bin_removed": true,
+    "original_candidate_layout_owner_and_all_fields_preserved": true,
+    "new_verified_complete_copy_preserved": true
+  },
+  "helper_sources": {
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/relocate_retained_CSR_to_ext4.py": "086d62e9b93e56d90d7238341773876f6c4cc5cecd39072c0a587cc957662ab3",
+    "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/retire_relocated_temporary_CSR.py": "58483842a476a8d823d4d72d7265a54113edebf5245f9cd5a8305ae036075592"
+  },
+  "destination_is_temporary_local_execution_storage": true,
+  "library_item_or_repository_array_publication": false,
+  "source_and_destination_files_are_not_hardlinks": true,
+  "future_RAM_credit_from_logical_or_mincore_bytes": 0,
+  "available_RAM_changes_not_attributed_as_a_guarantee": true,
+  "accepted_field_inferred": false
+}
