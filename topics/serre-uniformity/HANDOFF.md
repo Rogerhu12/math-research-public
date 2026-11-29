@@ -5,7 +5,7 @@
 绝对常数C使全部无CM E/Q在p>C时模p满射，或给p→∞的完整反例族。**O0–O6仍OPEN，未达README完成标准；继续，不等阶段回复。**
 会话 **Astra-serre-24b8836b-20261126**；初始clone/pull及全部规程已读。私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读，不重做登记结论/窗口。
 
-**公开两README已读提交：bf5b2bd9475700ebe2af89afcb93e215c62e6bed**（2026-11-29 18:48:50 UTC；终端无环境，compare确认两README无变化）。最后已核真实pull为7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC。每次pull查两README差异，至少每小时；恢复先核本地副本再真实pull，不把API compare记作pull。
+**公开两README已读提交：104bb98b019a4affcc916b760f49aa8778966415**（2026-11-29 18:52:45 UTC；终端无环境，compare确认两README无变化）。最后已核真实pull为7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC。每次pull查两README差异，至少每小时；恢复先核本地副本再真实pull，不把API compare记作pull。
 
 CLI目录serre-live-20261129d为depth1/partial、极小非cone检出。17时旧clone盘满，仅自身干净clone在完整保存4a0本地patch并核正文同remote后重建；17:30真实pull及整课题对origin/main核同。17:42再断连，18:31小时pull及18:39复试均无执行环境；R1405本地publisher回执未知，随后远端API已发布；恢复先保全/核该副本及receipt，勿盲重跑。全过程见log。root独占main；本地仅文本/git/metadata，数学只公开Actions；新代理gpt-6.2-astra/ultra，禁止force。非FF立即rebase重推；CLI不可用才依根规8小文本API，每次拒绝先核新头再接入。
 
@@ -47,7 +47,7 @@ R1410原属五[2]盖在E×E₂为XW=−2c（c³=v⁴），π的实际y=X²Z/(2vY
 
 R1218–1374原晶体、饱和Hecke整格、全部旧窗及inactive/κ-socle沿open/前态。I=(x₀,y)，全DU=JV、DV=tJU−A及真正z₁∉其余行+pI均保。R1374完整H̄=C_CM(Lλ−L0)、λ³=3A₁⁶w，I/pI真向量η𝕍−ξ𝕌，L0整消；须每λ≠0指定值及[z₁]非零，不能假注入R/p。
 
-R1394原∞行S_T=N³(T/A)保全部低项，最高t_TKλ(0)/A₁⁶且t_𝕋=η；SS只Eλ+∂λ³K∈A³。R1397全部KS/Bol/Igusa尺度已付，Bol₂不扭、Bol₃必扭(N/p)，S_Tβ_bd保(u³/r)^p。新global Fourier工作稿把原余行化为同q₆的j≤3p−1全部Hecke系数、真Q²=U_p²并接toral导子；尚待root完成来源核对，不能把∂²认成Q²或由固定λ零点推出λ导数零。
+R1394原∞行S_T=N³(T/A)保全部低项，最高t_TKλ(0)/A₁⁶且t_𝕋=η；SS只Eλ+∂λ³K∈A³。R1397全部KS/Bol/Igusa尺度已付，Bol₂不扭、Bol₃必扭(N/p)，S_Tβ_bd保(u³/r)^p。[同尖Fourier札记](notes/2026-11-29-original-cusp-Frobenius-and-finite-Hecke-readout.md)已把原余行化为同q₆的j≤3p−1全部Hecke系数，ε^(p+1)=1给真Q²=U_p²；CF.12/13在I/pI保ηa_ev−ξb及完整ε∞。toral的∂²(T/A)是原有界primitive、∂³接Bol；不能把∂²认成Q²，固定λ零不推λ导数零。
 
 ## O2/O3/O5/O6及当前推进
 

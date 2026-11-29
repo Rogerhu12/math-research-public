@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原同尖Frobenius与有限Hecke余行（已证明身份；来源札记）**：[同尖Fourier札记](notes/2026-11-29-original-cusp-Frobenius-and-finite-Hecke-readout.md)锁Q²=U_p²及ε^(p+1)=1；第三无穷远行只读j≤3p−1全部实际Fourier系数，偶指标不删。CF.12/13在真正I/pI保ε∞(ηa_ev−ξb)，并将同一toral primitive、Bol和留数尺度闭合。原共同零与指定CM行非零未付，不从固定λ值零误推出导数零。
+
 - **原同指标的细水平Runge覆盖、双CM尖轨和几何分离（已证明）**：[R1411](results/R1411-original-full-level-Runge-cover-and-two-CM-cusp-orbits.md)构造含原有理点的真连通Y；两CM惯性给≥(p−1)/2+1有理尖轨、每轨O(p³)，普通/超奇异及非零轴全保。原|S|≪p/logp满足可变S的有效Runge；全张积确在原点分离并消实际尖jets。随p的小高度非零分离仍待，异指标扭子及全展开分母的适用界限明确保留。
 
 - **原属五倍二盖的完整Cartier双行与高极链（已证明身份）**：[R1410](results/R1410-original-genus-five-doubling-Cartier-rows-and-high-pole-chain.md)以XW=−2c和真实π锁曲面留数负号，保E₂全部第三类carry及两目标frame。静态P单极2p−1，高块D³单Jordan中ord P̄恰d+1，末端C_*J严格非零；三个归一负槽全付，d≥2 iffℓ1(P)=ℓ2(P)=0。尚未排该共同零。
