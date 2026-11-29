@@ -147,6 +147,21 @@ function calculate() {
   need(peak<dec(".350")[0]&&under(dec(".350"),div(pi,dec("8.65"))),"mixed full mother trial");
   const rho=add(R,dr),z=add(a,add(d,Y));
   need(under(norm(rho,z),dec("1.915"))&&under(norm(add(rho,dec("2.194")),add(z,dec(".233"))),dec("3.830")),"diameter budget");
+  // Pay the true full exterior's horizontal support for the closed-offset glue.
+  // H=harmonic(w+,w-) <= Q*(1-|B|), B=(w+-w-)/(w++w-).
+  const phiSin=div(p,k),phiCos=sqrt(sub(one,sq(phiSin)));
+  const lateQ=div(f1,sqrt(sub(sq(k),sq(p1))));
+  need(over(mul(mu,lateQ),one),"no excess angular turn past the ramp");
+  const smallTurn=div(mul(sqrt(dec(".12")),sq(a)),two);
+  const extra=add(smallTurn,mul(mu,d));
+  const frameTurn=mul(div(sub(M,rmin),add(M,rmin)),add(smallTurn,mul(mu,add(d,Y))));
+  const nBare=sub(mul(phiCos,cos(extra)),mul(phiSin,sin(extra)));
+  const BLower=div(add(div(sin(V),k),mul(rmin,sub(sin(U),sin(V)))),sin(U));
+  const hLower=sub(BLower,mul(hp,sub(U,V)));
+  need(under(hLower,Aaxis),"lower support on the exact circular interval");
+  const horizontal=sub(mul(hLower,nBare),mul(hp,sin(frameTurn)));
+  need(over(sub(sq(phiCos),extra),zero),"all meridional displacement has positive horizontal support");
+  need(over(horizontal,dec(".15")),"full W585 horizontal support");
   // Duhamel deficit at the low symmetry axis. The inward speed is that of
   // the circle minus (mu/f)*delta_other on the actual characteristic.
   const smin=dec(".02"),[fs,ps,cs]=quartic(smin);
@@ -172,7 +187,7 @@ function calculate() {
   need(over(mul(weight,sub(Qs,Ws)),gap),"low-axis quantitative curvature defect");
   function display(x){let sc=10n**12n;return [fd(x[0]*sc,S),cd(x[1]*sc,S)].map(String);}
   let entries={mu,f,p,opt,threshold:div(V,k),M,negativeCurvature:mul(sq(mu),M),dr,dz,R,hp,
-    initialWidenedFoot:foot,lowAxisDeficit:gap,upperTrial:same,mixedTrialUpper:[peak,peak],bareArcChordRatio:stretch};
+    initialWidenedFoot:foot,lowAxisDeficit:gap,horizontalSupport:horizontal,normalAngleExcess:extra,inletSupportLower:hLower,angularFrameTurn:frameTurn,upperTrial:same,mixedTrialUpper:[peak,peak],bareArcChordRatio:stretch};
   return Object.fromEntries(Object.entries(entries).map(([key,x])=>[key,display(x)]));
 }
 if(typeof module!=="undefined")module.exports={calculate};
