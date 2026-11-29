@@ -70,3 +70,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R295§10：三处真实Frobenius、全部轨道与不可约AS覆盖
 
 固定三处好模型、含相位整权、全H陪集双差及真实标记稠密已付；指定三处纤维可解本来无条件，仍须全球排斥。 [同编号全文](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md)。
+
+### R295§11：原theta整格的明确斜率与线性有理极次数
+
+全核different和全部复奇异值给平均斜率正四分之一log n；原S本身有更小范数但需线性有理极次数，通用整性不能替代特有差分。 [同编号全文](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md)。
