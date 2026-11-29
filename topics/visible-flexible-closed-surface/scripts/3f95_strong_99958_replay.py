@@ -105,33 +105,64 @@ def main(o):
         if "cb4c" not in actual:
             produce("cb4c","3f95_strong_signed_wide_xyz",[actual["core"],actual["wide24"]],"--steps",24,"--bands",0,1,2,3,4,5,6,7,8,9,10,12,15,20,33,48,63,80)
         produce("overlay","3f95_strong_normal_projection",[actual["core"],actual["cb4c"]],"--steps",3)
+    def frame(command):
+        results=[];proc=subprocess.Popen(list(map(str,command)),stdout=subprocess.PIPE,text=True)
+        for line in proc.stdout:
+            print(line,end="",flush=True)
+            try:q=json.loads(line)
+            except json.JSONDecodeError:continue
+            if q.get("stage")=="accepted-full-field":results.append(q)
+        if proc.wait():raise subprocess.CalledProcessError(proc.returncode,command)
+        return results
+    if o.resume_five:
+        previous=work/"frame-5af-scripts";previous.mkdir(exist_ok=True)
+        script=previous/"3f95_strong_99958_frame.py"
+        for p in S.iterdir():
+            dest=previous/p.name
+            if p.is_file() and p.name!=script.name and not dest.exists():dest.symlink_to(p.resolve())
+        if o.frame_source:buf=o.frame_source.read_bytes()
+        else:
+            repo=Path(subprocess.check_output(["git","rev-parse","--show-toplevel"],cwd=S,text=True).strip())
+            relative=(S/script.name).relative_to(repo).as_posix()
+            buf=subprocess.check_output(["git","-C",str(repo),"show","5af3e872febdb09ffb46b7f09d2ad3fe2a5ce09b:"+relative])
+        if hashlib.sha1(b"blob "+str(len(buf)).encode()+bytes([0])+buf).hexdigest()!="d6b50b5ab5d391f5efffebe8dffff592ab2096b4":raise ValueError("Wrong first five-step spatial executable")
+        script.write_bytes(buf)
+        old=actual["overlay"]
+        first=frame([sys.executable,"-u",script,*prefix,actual["core"],old,work/"first-five","--steps",5,"--new-literal"])
+        if first:actual["overlay"]=Path(first[-1]["state"])
+        else:emit("no-accepted-first-stage",selected=str(old))
+        matches=all(digest(p)==expected[k] for k,p in zip(("collar","port","frozen","seed"),prefix))
+        same=matches and digest(actual["core"])=="aee81199e32c4442791e49fbbb3d5e8c45e53207b92d700b00973a5d8bf61e7b" and digest(old)=="305e1bc7ac1056ee3fd768795ba41ff976f19b3b8ec35431a2a685dc353791aa"
+        selected=digest(actual["overlay"]);old57="57ef95314daf014f84fabdc120358bfaf4d2698c55cdd6729729d7ae9a6baae6"
+        emit("first-five-physical-predecessor",same_original_inputs=same,historical_57ef=(selected==old57),selected=selected,count=len(first),peak=first[-1]["peak"] if first else None)
+        if same and (len(first)!=5 or selected!=old57 or abs(first[-1]["peak"]-.0003316444182471487)>3e-11):
+            if not o.new_literal:raise ArithmeticError("First five physical fields were not reproduced on this backend")
+            emit("different-first-five-on-current-backend",registered=old57,actual=selected)
     stage=work/"new-frame"
     command=[sys.executable,"-u",S/"3f95_strong_99958_frame.py",*prefix,actual["core"],actual["overlay"],stage,"--steps",o.steps]
-    if o.new_literal:command.append("--new-literal")
+    if o.new_literal or o.resume_five:command.append("--new-literal")
     if o.spans:command.extend(["--spans",o.spans])
     emit("new-actual-solve",inputs={k:str(v) for k,v in actual.items() if k in expected},command=list(map(str,command)))
-    accepted=[];proc=subprocess.Popen(list(map(str,command)),stdout=subprocess.PIPE,text=True)
-    for line in proc.stdout:
-        print(line,end="",flush=True)
-        try:q=json.loads(line)
-        except json.JSONDecodeError:continue
-        if q.get("stage")=="accepted-full-field":accepted.append(q)
-    if proc.wait():raise subprocess.CalledProcessError(proc.returncode,command)
+    accepted=frame(command)
     if o.material or o.cdf:
         old=Path(accepted[-1]["state"]) if accepted else actual["overlay"]
         if accepted:peak=accepted[-1]["peak"]
         else:peak=json.loads((stage/"initial-global.json").read_text())["allKnots"]["wholeAndSeam"][-1]["peak"]
         if o.material:py("3f95_strong_99958_material",*prefix,actual["core"],old,work/"new-material.json","--baseline",peak)
         if o.cdf:py("3f95_strong_99958_angular_cdf",*prefix,actual["core"],old,work/"new-cdf.json","--baseline",peak,"--density",o.density)
-    if o.geometry and accepted:
+    if o.geometry:
         fr=work/"frenet.json"
         if not fr.exists():run(["node",S/"3f95_strong_material_frenet.cjs",fr])
-        out=work/"new-field-geometry.json";sel=Path(accepted[-1]["state"])
+        out=work/"new-field-geometry.json";sel=Path(accepted[-1]["state"]) if accepted else actual["overlay"]
         py("3f95_strong_rebudgeted_bridge_geometry",collar,port,actual["seed"],fr,actual["core"],sel,out)
-        q=json.loads(out.read_text());emit("changed-domain-continuous-geometry",state=digest(sel),receipt=digest(out),remaining=q["remaining"],historical_parent_identity={k:digest(actual[k])==expected[k] for k in ("collar","port","seed","core")},requires_own_unchanged_domain_if_parent_differs=True)
+        q=json.loads(out.read_text());exterior=all(digest(actual[k])==expected[k] for k in ("collar","port","seed"))
+        if q["checkedAxis"]!=[0,.72]:raise ArithmeticError("Certificate missed part of an actual overlay support")
+        emit("changed-domain-continuous-geometry",state=digest(sel),receipt=digest(out),remaining=q["remaining"],checked_axis=q["checkedAxis"],historical_parent_identity={k:digest(actual[k])==expected[k] for k in ("collar","port","seed","core")},complete_geometry_by_R336_exterior=(exterior and q["remaining"]==0),both_changed_layer_supports_fully_covered=True)
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("work",type=Path)
     p.add_argument("--checkpoint",type=Path,action="append",default=[])
     p.add_argument("--legacy-source",type=Path,help="Archived efc44bdf original curvature solver when this script runs from a git archive")
+    p.add_argument("--resume-five",action="store_true",help="First regenerate the actual W48 five-step successor of run 46297596440 before further refinement")
+    p.add_argument("--frame-source",type=Path,help="Archived 5af frame script for worktrees lacking its Git commit")
     p.add_argument("--cdf",action="store_true");p.add_argument("--density",type=int,default=1536);p.add_argument("--spans",type=int);p.add_argument("--new-literal",action="store_true");p.add_argument("--material",action="store_true");p.add_argument("--geometry",action="store_true");p.add_argument("--steps",type=int,default=5)
     main(p.parse_args())
