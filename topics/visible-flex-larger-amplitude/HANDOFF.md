@@ -30,10 +30,10 @@ root于2026-11-29T10:08:20.309113+00:00在公共Actions临时partial sparse clon
 <!--run107-calibrated-physical-rolling-->107 [实测](notes/run107-calibrated-physical-rolling-46239630510-1.json) 双README真pull dd82bacfd9d55e35b13d1c448c2e0d6a5a438b79
 <!--run110-continuous-material-dwell-torus-->110 [实测](notes/run110-continuous-material-dwell-torus-46241134473-1.json) 双README真pull 40195ccecd73829132a5e992c58a82e576d11543
 <!--run112-prescribed-exit-shoulders-->112 [实测](notes/run112-prescribed-exit-shoulders-46245274968-1.json) 双README真pull d278d2e613a550f172cc5173175dd1ffa0324220
-<!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull d58c892913a236c7ddd1b6384c34ca6293d7c168
 <!--run91-positive-packet-periodic-cauchy-->91 [实测](notes/run91-positive-packet-periodic-cauchy-46226665358-1.json) 双README真pull 2b9be0ea48106a09a72f3b085ee4a12b3500f098
 <!--run102-physical-cartesian-response-tori-->102 [实测](notes/run102-physical-cartesian-response-tori-46237795502-1.json) 双README真pull 0bbe287d4c09d47ac9bcca2fa3304b15e72cfd67
 <!--run94-central-cylinder-free-disks-and-shoulders-->94 [实测](notes/run94-central-cylinder-free-disks-and-shoulders-46230662285-1.json) 双README真pull 0cfca75249ab1d7a4383ebf6ec9f1d20514bbf56
 <!--run104-real-marked-area-and-shear-->104 [实测](notes/run104-real-marked-area-and-shear-46239025509-1.json) 双README真pull 0e2aa05abadc83cfa42445a3b6a02196d8f90c5b
 <!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull a872e5505eb8724be77e701034c13c2146ef10f4
 <!--run100-screened-physical-two-rim-tori-->100 [实测](notes/run100-screened-physical-two-rim-tori-46234388745-1.json) 双README真pull 4cb718ee42333435b7e5c913e5dce901eb4cb91a
+<!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull c3d651a861b9a9eb05a7eff060ceb411bde044e7
