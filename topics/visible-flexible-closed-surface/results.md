@@ -268,3 +268,5 @@
 - [R347：轴向横截流的完整闭母面法管准则](results/R347-axial-flow-full-closed-normal-tube.md)（已证明）：Lip1场W的正支撑与曲率界给所有法偏置嵌入且有序，全闭reach≥r；真实R346/中央/M15三块已付W支撑>.1714/.2354/.755。桥必须自行验证两jets、支撑、曲率和大小，尚非闭合证书。
 
 - [R345：真实负曲率降零与正长可展开出口](results/R345-exact-degenerate-transition-and-developable-outlet.md)（已证明）：W585真母面/两臂保持，下降μ用耗散h±系统到实际C²平coast、全有边reach≥.115；原M12准确二进斜率给字面同一圆锥g。独立整数区间25界通过，位置/两jet闭合仍待。
+
+- [R365：环面全法偏移法管与真实同度量非圆返回袖](results/R365-toroidal-normal-rays-and-actual-isometric-return-sleeves.md)（已证明的母判据及完整输入）：全部法偏移正横截与度1给整闭reach；原R351曲线的整族返回袖共享同g，R=.64/r=.115全法段已付，原中央/供体/真双臂预算与准确六jet反射可组合。实际两桥各固定g的24→48真下降至约.0015，仍未付全域≤1e−6；局部输入不冒主题完成。
