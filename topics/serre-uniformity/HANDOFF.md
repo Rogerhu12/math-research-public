@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：092e5b2bb29904d547a4c34a9785db36953bc8f9**（2026-11-29 16:09:28 UTC；终端 unavailable，远端compare核两README无变化；最后已核真实pull为ec9fbdab1bd3e28535d449cb9357b79d5f11d2bf，14:51:43Z）。每次pull检查diff，至少每小时；恢复终端立即真实pull。
+**公开两README已读提交：495bba1f8d819b58eee355334c9752bab08c74c0**（2026-11-29 16:21:02 UTC；终端 unavailable，远端compare核两README无变化；最后已核真实pull为ec9fbdab1bd3e28535d449cb9357b79d5f11d2bf，14:51:43Z）。每次pull检查diff，至少每小时；恢复终端立即真实pull。
 
 CLI目录serre-live-20261129c为浅层partial/cone/sparse-index，仅results和根层；notes/旧史按需取。15:04起终端unavailable（15:52:17再核，整点真实pull受阻），按根规8小文本API发布；本地4a0b1f9a须在恢复时先保全，再真实pull核整课题，重复只能处理自身提交。此前满盘/断连恢复全过程沿归档log。root独占main；仅文本/git/metadata本地运行，数学只公开Actions；新代理gpt-6.2-astra/ultra，禁force。
 
@@ -18,9 +18,7 @@ R1003/R1128、R1131–81旧原输入均沿open/索引；R1175/76未执行，不�
 
 R1292–1369原一般域/四固定EDS、真模6p、B_m=1 iff m1、秩1/Sha、AH/ψ_p/Hasse、FW.5与全部半点/单位标记沿[完整前态](handoff-archive-2026-11-29-before-Mobius-infinity-row.md)和open。所有pth/Wieferich支保留；固定q的h_q有限不付跨q界，一般D/U、n/B无上界。
 
-R1378四固定M_d同指标B_p=Z^p>1的整c0支已排：真切线全单位与David/Fermat迫h(U)=polylog p，矛盾3pĥ(Q)。全部局部与常数沿原文/逐字前态；c≠0仍开。
-
-R1379原c0的变化大素指标须r²≫p²log max(p,r)、真切线非单位及至少两不同分母；原主相位ℓ>r、ℓ≥2p−1与全部质量界/单位论证沿原文/逐字前态。更大r、c≠0及一般五域仍开。
+R1378/79：四固定M_d同指标c0整支由真切线全单位+David高度矛盾排除；变化素指标c0须r²≫p²log max(p,r)、至少两分母、ℓ>r和ℓ≥2p−1。全部尺度/局部预算在原文与逐字前态；更大r、c≠0及一般域仍开。
 
 R1381/83/84/86/87原c1的独立点、各深同源层、末未歧p除点及最深全球Y均已付；全部局部尺度、ordinary/S类群差、CM逆型/有限相位和三扭共同域见[本次前态](handoff-archive-2026-11-29-before-Mobius-infinity-row.md)及原文。R1387对每个c1候选在F♯=F(ζp²)给真未歧三除点商dim≥3max(0,p−m−5)≫_H(loglogp)^(1/5)，包括任意高Wieferich与m1；无相反变化类群界，仍不排c1。
 
@@ -36,17 +34,19 @@ R1390/91：原与固定两列均有全L定义的负二同源μ^σμ=−2；辅�
 
 R1194–1376原两jet及全部Dixon/Padé/Cartier输入在open、原文与逐字前态；保全部pth/末项、相对尺度、非齐次源及d≥2门。R1370–72的AT像、g/W末项、R1376两−p−1槽均不删；旧窗不重跑。
 
-R1380/82的真三挠交叉、Norm_[2]Ψ、完整非对角属m盖及e/K₄的两带权迹沿[前态](handoff-archive-2026-11-29-before-Mobius-infinity-row.md)和原文；−p−1槽、全部p次差和相对尺度均保。几何简单性/非挠不付两原读数同零排除。
+R1380/82原三挠交叉、Norm_[2]Ψ、非对角盖和两带权迹全式见原文/逐字前态；所有−p−1槽、pth差及相对尺度均保，几何简单性不代两读数非同零。
 
 R1385原Ψ群A_p、∞惯性C_p⋊C_m/下跳m+1，全部p条E[3]仅diag；原π^*T/f^*T独立。真实h=η⁻¹六盖完整群μ₆^(p−1)⋊A_p，split由精确Kummer度与∏h_i=1模型给出。全部0/∞惯性及原两Cartier行沿原文/前态，群不可约不代非零。
 
-当前：R1397已发a8a4bd89；R1398登记。O1续实际Lang/Fermat末导数与d界；O2续相邻本原质量及未排标量；global续同KS下Bol源与∞行。O0–O6仍OPEN。
+当前：R1398已发cd16d36f；R1399登记。O1续实际Lang/Fermat末导数与d界；O2续相邻本原质量及未排标量；global续同KS下Bol源与∞行。O0–O6仍OPEN。
 
 R1392：原a/b的光滑(2,2)式J和两条p导链给全平移张量秩2p−2−6d；同一apolar算子f↦𝒟_J(Jf)核维恰2+6d。三项矩阵、原常数及全部边界沿原文/本次逐字前态；e/K₄同零恰核维≥14，仍须≤8。
 
 R1395：同一原e/K₄已精确校准为H_k、S=ΣH_jH_(j+k)/j；Dixon全pth差锁定，两Fp点加权和保两个O单位项。真Lang H₊³=Vπ−v及全部χ留数/单Res_O、一阶两字符差异沿原文与本次逐字前态；未排同零。
 
-[R1398](results/R1398-original-Lang-projections-Fermat-polynomials-and-terminal-derivatives.md)：原三投影全部降到β³−α³=2v，两个非平凡f_j=C_vα^(3k)I_j(β/α)为显式截断Beta多项式；两真±Q的阶3−j/j和γ相位全部单位。原h=p−2−3d下D^(h−1)f₁=−(c*/δ)β^p、f₂=−(c*/δ)α^p，D^h两者零；这是同一原d的确切末值。规范I_j′和一阶源已付，仍须d≤1，不由端点一/二阶零推最高导阶。
+R1398原三Lang投影的Fermat/Beta全式和两±Q首项相位见原文；h=p−2−3d时D^(h−1)f₁/₂准确为−(c*/δ)β^p/α^p，D^h皆零，仍读同一原d。规范I_j′及一阶源已付，端点1/2阶零不代最高导阶。
+
+[R1399](results/R1399-original-Pade-two-residues-and-uniform-defect-bound.md)：原d统一改进为d≤⌊(N+1)/3⌋；d≥1时既约分母次数T≥(2N−1)/3。原B′=G/q³与wBdt=−3d(uR)/2在每个普通单极给两独立留数，迫Z=V−H于两提升皆零；x0两端真双极、E重根/分母重极/x1分歧/∞二阶零完整计数，得T≤1+2degE、degE=2T−N。未付d≤1，继续更高约束。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 

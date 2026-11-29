@@ -32,7 +32,7 @@
 - D保H、kerD=〈1,b^p〉和总维2p给恰两条p链；root亲读R1305 §1 (1305.2–4)，h^p相乘保D^LF_Q=c的准确负号与单位。D^L K=c(b^p⊗1−1⊗b^p)给两个真底向量，独立导数链迫像恰kerD^(L+1)，秩2(L+1)。
 - inverse-apolar反对角逐项对号；restriction的核I=JW′、I∩I⊥及乘J伴随给精确余秩。三个四阶偏微分项及归一A(A−1)B(B−1)、二项式权后的三项递推全核。原d≥2恰核维≥14，核维≤8仍待；未借ambient非退化或一端单位冒称完成。全文纸面，无数学程序。
 - R1391已API推5a9fdaf6ff6769efaa130e80f61fdb585238df7e，父/两README已核62c12a3ad8cd66603249492cd1ac8dceba215ecb（15:17:27Z），首次租约更新成功；当前R1393固定普通位候选待核，原全部未付门保持。
-- 本push规则：2026-11-29T15:19:40Z读取main 114c6f4e1bcab7398bc487d174c17e154f2f4f0e，与前次已核版无本课题/两README差异；根规8小文本API，force=false且expected_sha租约，冲突立即读新头重建；主目标OPEN。
+- 本push规则：2026-11-29T15:19:40Z读取main 114c6f4e1bcab7398bc487d174c17e154f2f4f0e，与前次已核版无本课题/两README差异；根规8小文本API，force=false且expected_sha租约，首ref UNKNOWN后立即核新头，确认仅他课题变化、本课题未发布，重建重试；主目标OPEN。
 
 ### 2026-11-29 — Astra-serre-24b8836b-20261126：R1393 三个普通见证排同指标整支
 
@@ -81,3 +81,11 @@
 - 原D^hF_Q=c*沿R1305/R1392，h−1阶仅O极<2p，减(c*/δ)Ψ后pth根至多一个简单极；原μ₃角色再消常数。实际投影Ψ的两个pth函数给两真实末导数，不以rank类比替代原d；d≤1仍待。全文纸面，无数学程序。
 - R1397已API推a8a4bd8907019b1fb0ad171551cb3c74c73ca50e，父/两README核090e8f4a7ccb5fdee8530969ed41fa9d6cf8ff96（16:06:21Z），首租约成功。H/open前态逐字归档，缩短旧入口保全部未付门；各代理转实际排除/上界，后续恒等先作输入。
 - 本push规则：2026-11-29 16:09:28 UTC读取main 092e5b2bb29904d547a4c34a9785db36953bc8f9，与前次已核版无本课题/两README差异；根规8小文本API，force=false且expected_sha租约，冲突立即读新头重建；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1399 真重数界从N/2改进至(N+1)/3
+
+- root全文纸核76bc3baba184ef4eaa9e2f102083b1b4039492ba并亲读R1284、R1330原完整式：gcd恰x^d、contact恰2N+1−d和MR的两个端点单位迫degE=2T−N、E0unit；普通j重根及x1的准确E阶保留。
+- 独立手推B′=−MR、wBdt=−3d(uR)/2；两个Laurent留数给q″/q′=A及q‴/q′，消去后V=H只在实际普通简单分母根取值，不冒作全函数等式。Z在两原x0端的双极系数+d(d+1)/9非零。
+- t=0的唯一分歧提升、全部E重根/原分母重极以及∞至少二阶零全核；每个允许类型逐项给2+j≤2ordE或1+j≤2ord₁E，总预算T≤1+2degE迫3T≥2N−1，故d≤floor((N+1)/3)。d0单列，d≥2仍未全排；全文纸面，无数学程序。
+- R1398已API推cd16d36ff75ddd7122a01e455b3493124a6924e3，父/两README核092e5b2bb29904d547a4c34a9785db36953bc8f9（16:09:28Z）。16:19终端仍无环境；本小时真实pull阻塞及14:51:43Z最后已核值继续保真。当前新RR斜率质量候选和原primitive回返仍在核，未提前宣成。
+- 本push规则：2026-11-29 16:21:02 UTC读取main 495bba1f8d819b58eee355334c9752bab08c74c0，与前次已核版无本课题/两README差异；根规8小文本API，force=false且expected_sha租约，冲突立即读新头重建；主目标OPEN。
