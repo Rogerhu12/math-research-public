@@ -1,4 +1,4 @@
-name: 3f95 fixed chart actual physical continuation at the strong metric
+name: 3f95 actual canonical continuation with physical area capacity and rim energies
 on:
   push:
     branches: [main]
@@ -66,8 +66,19 @@ jobs:
           S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
           git show efc44bdf86c736c2e2bda2fa280f9c7bf6d07681:topics/visible-flexible-closed-surface/scripts/3f95_short_curvature_bridge.py > "$RUNNER_TEMP/legacy_curvature.py"
           git show 5af3e872febdb09ffb46b7f09d2ad3fe2a5ce09b:topics/visible-flexible-closed-surface/scripts/3f95_strong_99958_frame.py > "$RUNNER_TEMP/frame5af.py"
-          python -m py_compile "$S/3f95_strong_99958_resume_joint.py" "$S/3f95_strong_99958_fixed_chart_step.py" "$S/3f95_strong_99958_schur_exchange.py" "$S/3f95_strong_99958_joint_schur.py" "$S/3f95_strong_99958_replay.py" "$S/3f95_strong_99958_frame.py" "$S/3f95_r262_full_gram_frame.py"
+          python -m py_compile "$S/3f95_strong_99958_canonical_moments.py" "$S/3f95_strong_99958_boundary_energies.py" "$S/3f95_strong_99958_resume_joint.py" "$S/3f95_strong_99958_fixed_chart_step.py" "$S/3f95_strong_99958_schur_exchange.py" "$S/3f95_strong_99958_joint_schur.py" "$S/3f95_strong_99958_replay.py" "$S/3f95_strong_99958_frame.py" "$S/3f95_r262_full_gram_frame.py"
       - name: Recover the actual closest strong field and apply new full-frame steps in its fixed metric
         run: |
           S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_strong_99958_replay.py" "$RUNNER_TEMP/strong-next" --legacy-source "$RUNNER_TEMP/legacy_curvature.py" --frame-source "$RUNNER_TEMP/frame5af.py" --new-literal --resume-five --spans 96 --steps 5 --continue-joint --continuation-steps 4 --geometry
+          python -u "$S/3f95_strong_99958_canonical_moments.py" production "$RUNNER_TEMP/strong-moments" --legacy-source "$RUNNER_TEMP/legacy_curvature.py" --frame-source "$RUNNER_TEMP/frame5af.py" --continuation-steps 8
+      - name: Inspect actual two-rim energies of the fourth parent and the accepted physical successor
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
+          strong_work="$RUNNER_TEMP/strong-moments"
+          last_physical=$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["physical"])' "$strong_work/joint-continuation/continued-joint-result.json")
+          original_physical="$strong_work/joint-continuation/literal-replay-4.npz"
+          python -u "$S/3f95_strong_99958_boundary_energies.py" "$strong_work/k617-level6144.npz" "$strong_work/disk/d3-port-m15.json" "$strong_work/h12.npz" "$strong_work/h24.npz" "$strong_work/alternate-xyz-01.npz" "$original_physical" --radial-degree 4 --angles 379
+          if test "$last_physical" != "$original_physical"; then
+            python -u "$S/3f95_strong_99958_boundary_energies.py" "$strong_work/k617-level6144.npz" "$strong_work/disk/d3-port-m15.json" "$strong_work/h12.npz" "$strong_work/h24.npz" "$strong_work/alternate-xyz-01.npz" "$last_physical" --radial-degree 4 --angles 379
+          fi
