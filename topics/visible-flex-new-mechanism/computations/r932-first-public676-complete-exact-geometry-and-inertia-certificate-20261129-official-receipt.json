@@ -1,0 +1,158 @@
+{
+  "recorded_utc": "2026-11-29 21:52:23 UTC",
+  "first_natural_read_utc": "2026-11-29 21:51:32 UTC",
+  "whole_job": {
+    "jobs": [
+      {
+        "id": 141507402639,
+        "name": "research",
+        "status": "completed",
+        "conclusion": "success",
+        "run_id": 46314261221,
+        "logs_url": null,
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Prepare the original artifact uploader and bind all administrative and scientific modules",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Evaluate all ordered slices and the whole-body curvature and inertia inequalities",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Preserve every exact bound, measured expense, public source receipt and terminal state",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Preserve partial administration on failed artifact handling",
+            "status": "completed",
+            "conclusion": "skipped",
+            "number": 7
+          },
+          {
+            "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 13
+          },
+          {
+            "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 14
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 15
+          }
+        ]
+      }
+    ]
+  },
+  "whole_official_artifacts": {
+    "artifacts": [
+      {
+        "id": 15331590921,
+        "name": "visible-r932-complete-exact-source-certificate-46314261221-1",
+        "size_in_bytes": 45061,
+        "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15331590921",
+        "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15331590921/zip",
+        "expired": false,
+        "created_at": "2026-11-29T21:49:58Z",
+        "expires_at": "2026-12-29T21:49:57Z",
+        "updated_at": "2026-11-29T21:49:58Z",
+        "digest": "sha256:76c5a3e5c65446e6e1676ec53443f65723c482129863d3535f88198469b617fb",
+        "workflow_run": {
+          "id": 46314261221,
+          "repository_id": 1457408986,
+          "head_repository_id": 1457408986,
+          "head_branch": "main",
+          "head_sha": "39de1949ebd72ab13f5c315456bb8eb4cf542994"
+        }
+      }
+    ]
+  },
+  "native": {
+    "path": "topics/visible-flex-new-mechanism/computations/r932-first-public676-complete-exact-geometry-and-inertia-certificate-20261129.json",
+    "blob": "7e65d03dcbd7512af80e3612a4b550fddc99eb1e",
+    "bytes": 1725,
+    "sha256": "8953297fc1bdfeb15004d2afd7158578342ee362c07a27816a3f3aa087e5433e"
+  },
+  "first_complete_log": {
+    "path": "topics/visible-flex-new-mechanism/computations/r932-first-public676-complete-exact-geometry-and-inertia-certificate-20261129-first-complete-natural-job.log",
+    "blob": "7073cb851575d32805197a5a413301fa9ff8fd45",
+    "bytes": 337463,
+    "sha256": "9b19f6299e6ca739d95ac0a6f0f9a360deae8549dd962ef7e28ac73f872e7bab"
+  },
+  "actual_request": {
+    "path": "topics/visible-flex-new-mechanism/computations/request-r932-first-public-verification-of-the-whole-marked-world-20261129.json",
+    "blob": "c3723a84d6b4cc54a9bc6d736b001b2a7df21395",
+    "bytes": 4046,
+    "sha256": "4341b46684cf85b95f6318104b3879454cde5bac60ffc90413514e20126a82f4"
+  },
+  "public_pull": {
+    "actual_git_pull": true,
+    "after": "4c163ed4811cc7f8f4d002c62c4ee9da8a2c7c89",
+    "before": "39de1949ebd72ab13f5c315456bb8eb4cf542994",
+    "completed_at": "2026-11-29T21:49:42.758217Z",
+    "git_output_sha256": "298df716c0d553521fef8a593809e98b03b3efa05d558473dc11d7919c7d3835",
+    "readmes": {
+      "README.md": {
+        "after_pull_blob": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+        "diff": "",
+        "expected_blob": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+        "matches": true,
+        "source_blob": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18"
+      },
+      "topics/visible-flex-new-mechanism/README.md": {
+        "after_pull_blob": "d0432faff569c8e9af7ed4809847e12880976c11",
+        "diff": "",
+        "expected_blob": "d0432faff569c8e9af7ed4809847e12880976c11",
+        "matches": true,
+        "source_blob": "d0432faff569c8e9af7ed4809847e12880976c11"
+      }
+    },
+    "returncode": 0,
+    "started_at": "2026-11-29T21:49:37.082027Z"
+  },
+  "private_pull": {
+    "actual_git_pull": true,
+    "after": "cd0788f757821bc27456e1245991c50da7c3a1ab",
+    "after_pull_root_blob": "1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a",
+    "before": "9ee2029737d18f77d9c572914c411783aa87b066",
+    "completed_at": "2026-11-29T21:49:49.992602Z",
+    "expected_root_blob": "1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a",
+    "private_contents_not_published": true,
+    "queue_unique_and_ongoing_for_this_session": true,
+    "repository": "Rogerhu12/math-research",
+    "root_matches": true,
+    "started_at": "2026-11-29T21:49:46.968838Z"
+  },
+  "source_note": "First formal public execution; earlier off-Actions exploratory arithmetic is disclosed separately and does not enter the official fee ledger. All source input, complete per-entry original output and genuine official costs remain in the whole artifact; no scientific recomputation here."
+}
