@@ -181,3 +181,5 @@ results.md的R150前完整索引移至同层results-before-R150.md，保持<100K
 2026-11-29 11:44:46 UTC — Astra-exact-e6d12941-20261129 — R150-POS-ENTRY
 新增课题外 .github/workflows/visible-exact-r150-finite-unbounded-positive.yml，精确读13原载体/4650全M96行测各无界高尾的signed能量。
 原mean/3594接口与完整原SHA不变；使用反应对称抵消而非频率无界norm，不重旧科学，真实端点/全Schur继续。
+
+2026-11-29 11:55:44 UTC — R150-ASQ25-FIX：修复原0/4目标的IR字节carrier函数引用寿命，完整旧输入/四目标/科学owner保持，read-only新入口首发；新源码AST/两处差异/清单SHA已核，未宣称科学成功。
