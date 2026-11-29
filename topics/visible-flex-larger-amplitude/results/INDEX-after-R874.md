@@ -127,3 +127,7 @@
 ## R895 — 同一有限正核位置、两导数与 moving-end Gauss 缺陷
 
 [完整证明](R895-moving-end-gauss-defect-and-a-consistent-finite-positive-core.md)20342B/Gitc7d0ddcdb39ce69d4d49d9e2f2ddfe1d63d01a76。16点有限Gauss真实位置与原导数标签的32次非零项严格证明；真实周期原函数全角0/1/2阶成本、新有理卷积多项式及共同Hermite端jet完整给出。修复后数学有限core双核reach>.1815，实际rounded系数/接缝另核；不是原96/99或未知两唇证书。105完整实体采用新自己的初度量。
+
+## Run105 — R895 一致有限多项式双核上的完整实体
+
+[全交付](../computations/run105-finite-polynomial-core-torus-delivery.json)46772B/Git4939a550104902bd5db40137d29d725d7f5543fb；request44144B/08862e9592299d6768a15662e42ea04d345d2599、workflow8057B/edfe5dc8de9d0d6b19f5205d8225cdde46254b9a。44整科学与原99实体全部预算：18拟合、三固定17/33/65、独立1/1.5/2物理代表、207相21整网。实际profile共享端点且剩余项z³(1−z)³保C²，真正原函数和材料逆两导一致；每有限divisor有理Bernstein界/角正性/同phase全双core与完整唇结果分记，自己的F0。尚未收到实际run时无有限成功数据。
