@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜三邻非零矩的准确插值/碰撞图与原六次幂界。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-nonzero-moment-interpolation-and-sixth-power-collision.md)：原零节点矩等价于½(ev0+ev1)的三次矩；非1开图普通付差并给四权，vC1闭面理想准确(ε,L,Sx²)。同一16P保S差商及原一jet后，前六系数递推与原五列左逆给x⁶=0；保全部厚度及其它物理条件。
+
 - **2026-11-29｜degree2新头S2=δT+2α为原单位。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-delta-T-plus-two-a-square-exclusion.md)：四原mean的准确Q−C在条件面分成两个互素因子；真外围CC/CD分别给常数104与保头互素O3/E4。全部代入和差商有原标签，CRT保厚度，不倒未付头。
 
 - **2026-11-29｜unit211光滑(1,4)真实五次像排A0/∞。** [完整证明](results/R150-appendix-unit211-smooth-one-four-type-excludes-zero-infinity-double-activity.md)：真Segre四截面的两独立五次式，其gcd只能≤2或4；固定K的原value/jet两式在0/∞准确gcd3。无需A分歧，几何型范围明确，不付未经构造的总族普通单位。
