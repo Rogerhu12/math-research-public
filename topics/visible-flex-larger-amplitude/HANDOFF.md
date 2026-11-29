@@ -30,7 +30,7 @@ root于2026-11-29T17:34:21.494104+00:00在公共Actions临时partial sparse clon
 <!--run122-curved-dwell-true-metric-triples-short-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-short-gc-46287467262-1.json) 双README真pull 1b2915aa5a617cbfe296aca0edefcfdf966b37a1
 <!--run120-null-moment-straight-intervals-short-gc-->120 [实测](notes/run120-null-moment-straight-intervals-short-gc-46272412520-1.json) 双README真pull f6f31ce889539c35cb6195963fbc657d291a6db0
 <!--run120-null-moment-straight-intervals-middle-gc-->120 [实测](notes/run120-null-moment-straight-intervals-middle-gc-46272412520-1.json) 双README真pull aedb952a8dad561ad340d20ec2b83ccdb2c766a7
-<!--run121-compensated-common-rotation-long-gc-->121 [实测](notes/run121-compensated-common-rotation-long-gc-46285742402-1.json) 双README真pull e9eee3b31f613e08a0202cc7b89688a837382331
 <!--run121-compensated-common-rotation-middle-gc-->121 [实测](notes/run121-compensated-common-rotation-middle-gc-46285742402-1.json) 双README真pull b30ab03740b576bfd3cf2a56b232b5afb1de751f
 <!--run121-compensated-common-rotation-short-gc-->121 [实测](notes/run121-compensated-common-rotation-short-gc-46285742402-1.json) 双README真pull 9e7ada3662cdbf68537498e3cdc2090cde18f465
 <!--run120-null-moment-straight-intervals-long-gc-->120 [实测](notes/run120-null-moment-straight-intervals-long-gc-46272412520-1.json) 双README真pull 08ca97befb6ef5076eb5de8346726d329bd71705
+<!--run121-compensated-common-rotation-long-gc-->121 [实测](notes/run121-compensated-common-rotation-long-gc-46285742402-1.json) 双README真pull bd0e7490cc9d03199800d549ae050b73b09258ad
