@@ -220,3 +220,5 @@
 - [R338：实际c22f细化闭族自己的全部法管与强比例](results/R338-actual-refined-c22f-closed-full-reach.md)（已证明）：改变真实XYZ后重新逐盒支付，652160初盒的失败部分经完整四分，最终692114成功叶覆盖全桥、未决0；同一闭族全时reach≥.115，held/D>.20191、δE/D>.05039。同g*网格误差约.00047065，仍未到度量容差；[同一物理族三帧STL](notes/2026-11-29-3f95-r338-three-closed-stl.md)已生成，各4023284B。
 
 - [R339：实际6144有限连接的全域全相位共同度量界](results/R339-actual-finite-collar-full-continuous-Gram.md)（已证明）：同acd211真实场保留全部3073角模，用有向radix-2、径向Bernstein残差和真母线角向Taylor覆盖4194304闭盒，算子误差<1.030e−7。两连接的局部容差完成；R336/R338整桥仍须继续，不冒主题完成。
+
+- [R340：完整初相D≤3.759及合法的相对厚度余量](results/R340-complete-initial-diameter-and-relative-thickness-budget.md)（已证明）：直接用全部臂内/臂间、非臂及混合三类实点对收紧D；原闭族reach/D>.0305932，后继满足明确实际条件时r=.113、κ<8.845仍够。固定块/握持/含反射欧氏商均更强；已用于73c8+e298新完整位置的自身法管，未降低题目阈值。
