@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原Fourier旁列的有界原函数与第四端单平方读数（已证明）**：[R1289](results/R1289-original-Fourier-companion-low-pole-and-Cartier-square.md)：在原e=0时，实际旁列n₀的极阶p−2给n(z)=−v/3+δ³[T]≤2N+1/(12v)；真三挠平移及已付三个Cartier零允许第四端换成nθ₀。唯一有界原函数A=u²C_A/(1+X)^N，deg C_A=N−1且0/−1/最高系数皆单位；K₄=−3δu*/α·[z^(N−1)](1−z)^(2/3)C_A(z−1)H²。第四端零恰第二个指定极界原函数存在，尚未排其存在。
+
 - **固定Heegner原Gaussian盘与E无关分母筛（已证明）**：[R1288](results/R1288-original-fixed-Heegner-Gaussian-disks-and-denominator-Kummer.md)：同一有序Legendre梯度给实际原Cartan粗盘，p≡7(12)的Gaussian只准x̄=1/2及一种quartic twist；除b≠0且Trb=q_p(2)=0外，每个固定d,p至多一粗盘，未排盘内点。c≠0时固定L=H(A[p],√[p]x_A,√[p](1−x_A))约束−1/＋1分母，比例1/p及(3p−2)/p²。c=0且有全裂q=kp+1、3^φ(k)<q<p²时以真4p迹/CM域排；不假设小q总存在。
 
 - **固定Legendre单位线与真实第一位提升（已证明）**：[R1287](results/R1287-original-fixed-Legendre-unit-line-and-first-lift.md)：五个固定S3域H中Cl(H)[p]=0；Minkowski给三次域h≤28，实际CM单位用范数/判别式界排全部p>37指数例外。故原有序交比[x_F]=c[x_A]、[1−x_F]=c[1−x_A]，唯一同一c∈Fp贯穿六标记及三p位。真实l(u)=(u^p/σu−1)/p给Tr(z^p l(x))=−Σz^i/i及首提升的精确仿射线；保c=0、b=0和trace退化，不能由模p²同余推出CM。

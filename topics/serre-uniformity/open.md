@@ -54,6 +54,8 @@ R1234/36原K4经完整高半成为 $T_N=\sum_{r\le s\le N}A_sB_r$ 的显示unit�
 
 [R1286](results/R1286-original-second-elliptic-quotient-and-separated-Fourier-residues.md)：R1278原P完整等于Padé靶的倒数齐次化；同一genus4上第二degree3商给H₊=(δα)⁻¹η^(−p)Ψ₂，无未知p次幂。第四源在二挠点只留K₄简单极、三挠点只留e的三级极；全相对Frob和常数明确。由真三挠平移的安全高阶误差，原e是单位倍Σbinom(4N+3,i)²，K₄为同一c_i向量的全部定权非对角自相关；未删其余项，非同时零仍待。
 
+[R1289](results/R1289-original-Fourier-companion-low-pole-and-Cartier-square.md)：在原e=0时，实际旁列n₀的极阶p−2给n(z)=−v/3+δ³[T]≤2N+1/(12v)；真三挠平移及已付三个Cartier零允许第四端换成nθ₀。唯一有界原函数A=u²C_A/(1+X)^N，deg C_A=N−1且0/−1/最高系数皆单位；K₄=−3δu*/α·[z^(N−1)](1−z)^(2/3)C_A(z−1)H²。第四端零恰第二个指定极界原函数存在，尚未排其存在。
+
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 
 [R1179 §§14–15](results/R1179-original-Gaussian-CM-norm-and-middle-Tate-moments.md)先作原q_i²低阶Weil收缩再取纯Tate幂，现付全部奇3≤s≤p−2的c_s=βE_(s−1)Bp−s/(2sC^(s−1))，包括m₀=(p−1)/2。新取原CM α≡1 mod12、n=Nα非平方，真实一般isogeny θ_α有κ=n−n^(−m₀+1)=2n单位；全ray norm/同根/全嵌入与原normal保同一常数。先K后restrict原局部F，不添2。完整Z_p已统一含principal及−βTU^(p−3)/3+βU^(p−2)/6两carry；不除Euler/Bernoulli。principal差仍无mask，低偶R仍乘原(1−B_(p+1−2R)^(p−1))；完整Fay/邻行与actual共同纤维继续。

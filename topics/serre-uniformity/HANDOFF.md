@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：9003a322c4dc96ecd200a1400b6426982c08b0f3**（2026-11-29T01:57:30Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：c6f4d3108c130f106f6b3c3d0d14a8b7c9105229**（2026-11-29T02:02:23Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 会话环境曾失联及磁盘满，已保全候选并将本会话partial clone移至/tmp；原路径仍可用，全部经过沿log。root管main，代理只写candidate；数学程序仅公开Actions，本地只文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，非快进立即rebase重试。
 
@@ -25,6 +25,8 @@ R1234/36/41原e=K₄=0恰T_N=T_m=0、N..5N+3零平台。R1247/48/51保全部carr
 [R1284](results/R1284-original-Fourier-Pade-common-zero-and-distinct-pole-bound.md)原Padé gcd次数c、零阶d满足3c−d+ε₁+B≤N，d≤⌊N/2⌋，至少⌈N/2⌉不同极点；原双零恰d≥2，尚未排d=2。
 
 [R1286](results/R1286-original-second-elliptic-quotient-and-separated-Fourier-residues.md)：R1278原P完整等于Padé靶的倒数齐次化；同一genus4上第二degree3商给H₊=(δα)⁻¹η^(−p)Ψ₂，无未知p次幂。第四源在二挠点只留K₄简单极、三挠点只留e的三级极；全相对Frob和常数明确。由真三挠平移的安全高阶误差，原e是单位倍Σbinom(4N+3,i)²，K₄为同一c_i向量的全部定权非对角自相关；未删其余项，非同时零仍待。
+
+[R1289](results/R1289-original-Fourier-companion-low-pole-and-Cartier-square.md)：在原e=0时，实际旁列n₀的极阶p−2给n(z)=−v/3+δ³[T]≤2N+1/(12v)；真三挠平移及已付三个Cartier零允许第四端换成nθ₀。唯一有界原函数A=u²C_A/(1+X)^N，deg C_A=N−1且0/−1/最高系数皆单位；K₄=−3δu*/α·[z^(N−1)](1−z)^(2/3)C_A(z−1)H²。第四端零恰第二个指定极界原函数存在，尚未排其存在。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 
