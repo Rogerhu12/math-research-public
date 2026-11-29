@@ -6,7 +6,7 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
-**最新实际输入**：[完整M40参考升模](notes/2026-11-28-design-r87-M40-staged-complete-lift-actual.md)51256真join0/owned0、原102径向×3872角全六jet门过，最大5.551392671943392e−15；完整1347点/121状态/40参数保存。两阶段原完整initial参数J已实算。最高接受仍λ=.128，新initial未接受；design下一次只启一个严格M40完整BVP。旧39379已走原nonce撤销未来spawn协议，其自身终态未知；下列旧等待记录保留历史，不再是当前owner。
+**最新实际输入**：[完整M40参考升模](notes/2026-11-28-design-r87-M40-staged-complete-lift-actual.md)51256真join0/owned0、原102径向×3872角全六jet门过，最大5.551392671943392e−15；完整1347点/121状态/40参数保存。两阶段原完整initial参数J已实算。最高接受仍λ=.128，新initial未接受；design已于00:20:30 UTC以TTY28569唯一启动严格M40完整BVP；独立tmpfs联合门保完整原资源与数学要求，当前实际状态见HANDOFF。旧39379已走原nonce撤销未来spawn协议，其自身终态未知；下列旧等待记录保留历史，不再是当前owner。
 
 [完整积分后继来源准备](notes/2026-11-28-design-r87-complete-integral-followup-prepared.md)两新源实际compile/help0：485e只观察原initial现有调用，不添求值；ef4906在原b231/lifetime/full-J首次core前接eef64，原RHS/J批8与全变量/门保持。39379为唯一等待器，未spawn不冒升模成功；真实全lift返回才可绑下一BVP。
 

@@ -1,0 +1,112 @@
+{
+  "kind": "original_complete_prefix_tmpfs_joint_resource_preparation",
+  "status": "source_only_checks_completed_no_scientific_execution",
+  "recorded_utc": "2026-11-29T00:18:10.649904+00:00",
+  "note": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-29-tail-complete-prefix-tmpfs-joint-budget.md",
+    "sha256": "65b1c2aa760f22c96941e59ad14535557a6bcf1bbc5236571f4e5c39c5a0783e",
+    "bytes": 8618
+  },
+  "sources": [
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/tmpfs_complete_prefix_budget.py",
+      "sha256": "ebbf5cd325dd73692f8534869a187adc920f01c16117bbdba5dc454a3db6b8ce",
+      "bytes": 20233
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prefix_tmpfs_complete_jacobian_driver.py",
+      "sha256": "469f271cb36fa10b2d33940a961f6b925d58378b21495a7fa194e87fbfc0e179",
+      "bytes": 16445
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/check_tmpfs_complete_prefix_source.py",
+      "sha256": "864b153d8844d92f756c3c3856c20417b403cc818ef3b06704716b639e8d8d6d",
+      "bytes": 7634
+    }
+  ],
+  "actual_report": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/tmpfs-complete-prefix-source-owner-check-20261129.json",
+    "sha256": "66a865406dcf360c00ce5c5cd25ea213b1f1af2daa342d9e9f7affa22877cb93",
+    "bytes": 22642
+  },
+  "actual_tool_session": "11729",
+  "actual_tool_returncode": 0,
+  "seconds": 1.8302792750000663,
+  "peak_RSS_KiB": 63960,
+  "source_refs_checked": 40,
+  "protected_original_code_identity": {
+    "complete_QR_constructor_code_object_original": true,
+    "complete_QR_solve_method_original": true,
+    "complete_construct_code_object_original": true,
+    "complete_install_code_object_original": true,
+    "original_csr_cleanup_unchanged": true,
+    "original_partial_cleanup_unchanged": true,
+    "partial_allocate_code_object_original": true,
+    "partial_make_split_jac_method_original": true
+  },
+  "hook_installation_and_restoration": {
+    "actual_original_trim_aliases_hooked": 3,
+    "all_protected_numerical_code_objects_original": true,
+    "exact_original_return_objects_preserved": true,
+    "global_alias_hooks": 6,
+    "installed": true,
+    "no_blocking_gate_before_original_collect_and_trim": true,
+    "restoration_conflicts": [],
+    "restored": true,
+    "storage_boundary_method_hooks": 3
+  },
+  "CLI_returncodes": [
+    0,
+    0
+  ],
+  "initial_unaccepted_source": {
+    "bytes": 1098246,
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-staged-complete-lift-20261128/complete-transfer/initial.npz",
+    "sha256": "d63168e59b7a5230d61c626e2f9a0adadc02193ec598491ec1fba5fd77be81d5"
+  },
+  "initial_dimensions": {
+    "state_components": 121,
+    "nodes": 1347,
+    "parameters": 40
+  },
+  "resource_integer_bounds": {
+    "external_margin_bytes": 536870912,
+    "full_CSR_and_factor_phase_bytes": 1288261632,
+    "full_CSR_backing_bound_bytes": 552345600,
+    "full_factor_backing_bound_bytes": 701313024,
+    "full_partial_and_CSR_phase_bytes": 989876224,
+    "full_partial_backing_bound_bytes": 419704832,
+    "full_tmpfs_backing_bound_bytes": 1288261632,
+    "joint_journal_and_metadata_allowance_bytes": 8388608,
+    "n": 121,
+    "nodes": 1347,
+    "non_J_baseline_bytes": 189489152,
+    "origin": "literal_restart_header_before_original_entry",
+    "original_budget_json_sha256": "29fb19ad4b6f539f7c50da7806b781c36de93e965b603749db9e5cbb81ec4bc5",
+    "parameters": 40,
+    "process_peak_estimate_bytes": 1518279300,
+    "remaining_dynamic_write_reserve_bytes": 147849216
+  },
+  "whole_ram_no_observed_credit_bytes": 3499649668,
+  "actual_scalar_snapshot_not_reusable_launch_permission": {
+    "memory": {
+      "available_bytes": 5789380608,
+      "current_process_anonymous_RSS_bytes": 46493696,
+      "current_process_file_RSS_bytes": 17612800,
+      "current_process_rss_bytes": 64106496,
+      "total_bytes": 10451423232
+    },
+    "tmpfs_disk": {
+      "free_bytes": 3065712640,
+      "total_bytes": 5225709568
+    }
+  },
+  "original_budget_value_unchanged": true,
+  "actual_core_instances": 0,
+  "actual_scientific_evaluations": 0,
+  "actual_partial_CSR_factor_constructions": 0,
+  "actual_native_or_BVP_calls": 0,
+  "accepted_field_inferred": false,
+  "original_scientific_inputs_modified": false,
+  "actual_numercial_start_owned_by_design_agent": true
+}

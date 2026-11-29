@@ -282,3 +282,8 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-29 00:19 UTC — Astra-held10-7c4e33ee-20261128 — 原实际Gauss12位形捕获与已付A7复用入口
 
 [新独立入口](notes/2026-11-29-analytic-actual-binary-gauss12-preparation.md)只读已存在真实core的原gx/gw/全系数/标量settings，实际class/source/字节/命令引用绑定后在仓库外独占保存；不调用summary或factory。准确六矩缺陷和理想→binary全核扰动公式实现，未造假capture也未leggauss。原R102两报告各r4/r6/r8的base前缀7/9/11已只读核同，可在完整支持逐字同或仅尾加0时合法取未乘窗A7；原r4材料列另要求全settings同。compile/help真0；root全文读源并真read_ideal返回12完整区间/exit0，无核心或新科学结果。
+
+
+## 2026-11-29 00:22 UTC — Astra-held10-7c4e33ee-20261128 — 完整tmpfs常驻/动态写入资源门已实接
+
+[独立两源与checker](notes/2026-11-29-tail-complete-prefix-tmpfs-joint-budget.md)实际11729真0/1.830s/63960KiB、3compile/2CLI/39来源/原8代码身份及6global+3method恢复过。原memory非阻塞，真实trim先返后新gate；B+W+8MiB全额RAM计，st_blocks只抵自有3roots已占盘，partial/factor同时存在拒绝。header121/1347/40无数组加载、原P+E2055150212B、附加1444499456B；所有原门不变。root及analytic已全文核源/实际原调用与owner创建处。design独占28569于00:20:30真起，后续actual-start另登记，不称已Newton或接受。上一H逐字归档SHA 2a82d2ab7302ab31031a1493a0e5f72bed22932ff8a2d0d7545842d5bb6db50b，新H9516B。
