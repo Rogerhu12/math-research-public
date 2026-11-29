@@ -1,0 +1,49 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "kind": "registered-first-new-whole-fourteen-original-generation",
+  "invocation": "ISP-8542-20261129-nzero-kappa-zero-whole-fourteen-3839-first",
+  "source": "2026-11-29-three-neighbor-nzero-kappa-zero-whole-fourteen-tagged-QQr-generation-first-8542.py",
+  "sourceBlob": "47d60fb7530c8b641b8a1d445e5efa03d8b7460a",
+  "sourceBytes": 26002,
+  "sourceSha256": "80892c827f8cbe899567d20a41b69f009663b04310ca584cdf02fb87c17db449",
+  "input": "2026-11-29-three-neighbor-nzero-kappa-zero-whole-fourteen-tagged-QQr-generation-first-8542-input.md",
+  "inputBlob": "ff88df9b074b9a02c806e97c69d8931953e09c92",
+  "inputBytes": 14113,
+  "inputSha256": "0df48e9d441fd272f1914af5e63bef8fcc9cb4b94668ed8d04c2d6ba538af080",
+  "mathematicalAttemptForThisNewTarget": 1,
+  "mathematicalInvocationOfKappaZeroFamily": 3,
+  "actionsAttempt": 1,
+  "newSourceExecutionsBeforeRegistration": 0,
+  "priorRuns": [
+    46309587311,
+    46311154501
+  ],
+  "priorOutcomes": [
+    "Missing original +2bh^2 mean term: real mathematical failure",
+    "Corrective source returned all fourteen originals then fixed Psi/Euler Sylvester determinant zero"
+  ],
+  "newTarget": "QQ(r)[t] fixed order all fourteen original tagged gcd, ordinary clearing to actual pure-r cover",
+  "fixedIndices": [
+    2,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "oldFixedSylvesterPairRepeated": false,
+  "allOriginalSourcesBeforeGeneration": true,
+  "innerWallLimitSeconds": 120,
+  "addressSpaceLimitBytes": 1073741824,
+  "outerWallLimitSeconds": 135,
+  "python": "3.12.14",
+  "pythonFlint": "0.9.0",
+  "preRegistration": "Full source/input read and exact bytes checked; no import, AST, mathematical pilot or computation.",
+  "paidSupport": "r*s*R*H0*G0*(3-R)*actual numerator(det M_N)",
+  "unpaidParameterFibersRetained": true,
+  "factorizationOrFiberSearchPlanned": false,
+  "storage": "Only source/input, actual run/UTC/hashes and small metadata; no regenerable coefficient artifacts."
+}

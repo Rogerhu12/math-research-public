@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **执行前登记／κ0全十四原来源带标签生成新目标FIRST** — [2026-11-29-three-neighbor-nzero-kappa-zero-whole-fourteen-tagged-QQr-generation-first-8542-input.md](notes/2026-11-29-three-neighbor-nzero-kappa-zero-whole-fourteen-tagged-QQr-generation-first-8542-input.md)：源47d60fb7/26002B/SHA80892c82，输入ff88df9b/14113B/SHA0df48e9d；新目标1、本族3，固定120s/1GiB/外135，全部14真源/N逆先成，QQ(r)[t]固定顺序标签gcd后只用已付S字面幂，清所有r分母回十四原来源，未付r纤维保；旧Ψ/Euler pair不重做，实际输出待。
+
 - **纯证明／211 Z=2,−6 两简单零根不能同分歧、光滑C5亏格二整闭** — [R150-appendix-unit211-Z-two-minus-six-both-simple-zero-roots-cannot-ramify-and-smooth-five-coordinate-genus-two-exclusion.md](results/R150-appendix-unit211-Z-two-minus-six-both-simple-zero-roots-cannot-ramify-and-smooth-five-coordinate-genus-two-exclusion.md)：三活动位置用真Hermite极式、固定四列/五或六阶Sylvester子式和全QQ二次域乘法伴随返非零常数；模13先正乘KTS不反零值，∞和二重A全保。Z原两jet浸入，C5光滑时两个简单零根各贡献至多1，pa2迫同分歧矛盾；有限型下降保厚度，0数学执行。
 
 - **纯证明／λ=−μ全真四点恢复与二次列h0整面排空** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-lambda-minus-mu-full-original-mean-and-node-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-lambda-minus-mu-full-original-mean-and-node-recovery.md)：原γ4/x2v基、Nw付kη=−w/ED付h=μ/k−1/2，全D/P/N短式、三mean和D节点、同m五原系数精确；h0面Ex线性后4Le=(k−2+6ρ)(3k−4+4ρ)，两面原L0/LD分别普通常数96100、−675，乘积原Le合并保nil，只该分量hunit，0数学执行。
