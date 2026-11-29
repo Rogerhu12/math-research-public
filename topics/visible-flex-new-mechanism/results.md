@@ -369,3 +369,5 @@
 - [R925：非特征ambient传播与两个真正非刚体硬端（全桥仍待）](results/R925-a-noncharacteristic-ambient-interface-and-two-nonrigid-circle-ports.md)
 
 - [R923：整个环带的Killing条件、完整周期C²流与固定标记（条件全桥尚未解）](results/R923-a-whole-annulus-Killing-equation-for-the-eccentric-waist-and-two-fixed-disks.md)
+
+- [R926：整个静止回转带与双非ambient翼后的真实非轴对称帽](results/R926-the-complete-stationary-return-and-a-marked-cap-behind-two-nonambient-wings.md)
