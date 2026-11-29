@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [真实根级数第二阶精确隔离与无头长上界范围](results/R267-appendix-exact-second-root-order-coefficient-and-unrestricted-head-schur-range.md)：模次数与popcount给无余项原系数；保e≥2^(d+4)，任意m、全部δ和同列复Schur根列发散。
+
 - [整 Hmix 六个同点原值与几何头零的纯权精确商](results/R150-appendix-unit211-Phi-zero-beta-zero-Hmix-six-original-values-and-geometric-head-pure-weight-quotient.md)：三均值完整标签、六式次数4/3/2/2/3/3及g0的全部几何恢复与普通双向乘子。
 
 - [e207 第一均值纠错与十四个条件原纤维](results/R150-appendix-e207-dual-E1-correction-withdrawn-Bv-cover-and-retained-fourteen-conditional-fibers.md)：撤回整个Bv0覆盖/排除/单位；末域坏E1乘子全零，仅保C124=0条件子图排除及C124单位。

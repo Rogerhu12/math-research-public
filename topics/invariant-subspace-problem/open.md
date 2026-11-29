@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Hmix-six-original-2815-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-exact-root-order-2820-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -129,7 +129,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 [同W首位域与正定来源能量](results/R271-appendix-same-w-first-block-domain-and-positive-schur-source-energy.md)已给Sh∈H iff整个偶块在H，准确费用Γ(u)=sup|〈Ju,JHz〉|²/||Kz||²；原N/Y正则化列的全物理范数不能隐藏该费。W仅付g0∈closure RanK*，续同u的Γ有限性及原1/16输出逆权，不换任意闭包来源。
 
 
-原Haar旧逆/平滑/移根强图零、复强1/2/纯核3/4、原Poisson M=o√q及混合原逆保；预选t=2^m16^(m0+m)q⁴全同列Schur族任意m已闭。新[真实高叶scalar全运输](results/R267-appendix-actual-scalar-high-leaf-transport-and-all-rate-complex-schur-root-columns.md)：Catalan低头第s0系数→同原fK的n!α^n/βb贡献；首次不同高叶必缺位，全部重复叶/低位拆分总价损≥30W，所有根级数阶k+l≤Q统一求和，有限门(12)–(14)完整支付，真借位给|fK|βK≥e50W。解析σ与L=J+4真cut保全部carry/无限尾≤e^−50000V，再乘全空间同unit逆。固定m0、m≤(3−ε)q，任意0<δ≤1/2、任意保持Ω的Schur g，快δ由既有mix定理、余指标E/W→0给全根列发散；δ→0时平方仍强*C。无低根位置/相位/重数条件，不把自由混合系数冒实际列。余m>约3q、其他平方因子/平坦分母/闭稳定根继续原输入。
+原Haar旧逆/平滑/移根强图零、复强1/2/纯核3/4、Poisson/混合原逆、预选δ任意m族保；b7eb真实scalar所有拆分+根级数+借位+全尾付m≤(3−ε)q全部δ≤1/2及同列Schur。新[单一精确k2系数/无m上界范围](results/R267-appendix-exact-second-root-order-coefficient-and-unrestricted-head-schur-range.md)：q≥d+4、e≥2^(d+4)时选m+2起d+2位，模M=2^m排除所有k≠2、popcount迫p_d唯一，fK=−b²α^(d+2)(d+2)!/(8a^1.5βb)。原借位给20330A+1.5t增益，真实解析σ与cut完整误差≤e^-1，L≤m+d+9+4J/3+log16(d+2)+(4/3)log16(t+2)。m≥q原费用全付；与旧m≤2q合得任意m全δ，保e≥2^(d+4)条件，复相位/零点位置/重数不限。余m约3q或更大且e<2^(d+4)极贴边源、其他平方因子/一般闭根继续；不把条件范围写成普通ISP完成。
 
 
 [闭平方根的实际gauge分母](results/R12-appendix-regularized-gauge-square-root-actual-flat-denominator.md)已给明确P=RQ与Y，完整C自伴性把PT有界返回PH入原域；奇幂根的R/Q本身也须平坦。继续支付同一未知根的实际GR=RT+Q接口及全C自伴域。R143只有原二阶乘子的该接口，不能把头像反根直接识别为它，也不能把一般平坦源变成分母。
