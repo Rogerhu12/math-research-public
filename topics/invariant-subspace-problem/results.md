@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **实际整图完成／唯一2+2半权整个S0、全图S/z/η单位** — [2026-11-29-unique-two-pair-entire-Szero-first-success-and-S-unit-8542.md](notes/2026-11-29-unique-two-pair-entire-Szero-first-success-and-S-unit-8542.md)：run46322446511/job141533465311，0.264529910秒/0/RSS37500；16基普通返、33原身份、1111节点DAG及全部8真源/实际den先成，固定g39→g4，字面W_old^4经3个小整除ordinary DAG返回，W次数128。仅正乘h/k奇项而完整覆盖零头/厚度；原恢复给1∈I+(S)，全图付S/z/η。巨大总乘子未展开，原发布失败数学0次如实保，继续一般图。
+
 - **执行前登记／唯一2+2半权整个S0的全8正乘原一元来源FIRST** — [2026-11-29-unit-four-unique-two-pair-S-zero-eight-positive-original-one-variable-first-8542-input.md](notes/2026-11-29-unit-four-unique-two-pair-S-zero-eight-positive-original-one-variable-first-8542-input.md)：source96b6e5e/18807B/SHAf814d683，input4594e94/10573B/SHA933c0e3f，全文已读而数学0预执行（作者静态AST140）。全4真row/mean/PN及16基普通返回、全部8源/den先成，h/k正乘仅必要并保零头/厚度；QQ[t]固定8序，目标1或literal W^deg(g)完整ordinary DAG，未知余scheme不删。唯一120s/1GiB/135；native runner真实pull/push登记后才执行，actual待。
 
 - **纯原输入／唯一2+2半权S0完整weighted trace及八原一元模型** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-S-zero-original-weighted-trace-and-eight-univariate-entry.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-S-zero-original-weighted-trace-and-eight-univariate-entry.md)：blob8e8e47d5b2573d6e47177491a20d3e8d15a09bea，0数学；完整4mean及τ(P−2N)普通标签给r=−8t²/L、d=4t⁵/L；X=−2CX/L,Y=2CY/L，trueTN=2t(t²−2)²Q4(t²)/L²。free4保h/k所有根/厚度，四Si用h/k正乘成pure-t必要式，不声称反向node理想；同点Vi三矩+完整N给另四源。旧7support不加F/h/k/4−t⁶，S0整面首次计算待登记。
