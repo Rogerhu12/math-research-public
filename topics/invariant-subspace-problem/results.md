@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜已证明：四邻八个原节点值的共同尺度呈示与活动路径 mean 理想。** [R150 八值消元与 path 原模型](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-nonzero-moment-eight-node-value-elimination-and-active-path-mean-model.md)：真Hi/Ci支付Pi/Ni，普通双向恢复Ui=mPi/Ni并保同m首一三次/三cross；零节点三矩与H完整运输。路径四mean精确等于(1−2(a+c),y−x−z)，保h/L零面；全部八节点值和原NB双非退化块显式，活动NB秩4/完整N秩5。路径/整四邻未闭，无数学执行。
+
 - **2026-11-29｜已证明：unit211 a=h=0 的真实双点 mean 给首一 s²。** [R150 真 mean 与原 NV 线性模型](results/R150-appendix-unit211-h-zero-a-zero-true-mean-monic-s-square-and-original-NV-linear-model.md)：完整E1与EC两次头差恰8c²旧unit，显示普通差商返回PB/NB/EB；E0/EC降为两一次，真NV保完整moment误差后亦一次，三式及s倍给准确2×6列。NV头两因子未付，两面都保；只在固定全部基参数后有≤4纤维，不宣整图空，无数学执行。
 
 - **2026-11-29｜范围更正：三邻非零矩恢复混合相邻两缺边型。** [3526 精确轨道与依赖范围](notes/2026-11-29-three-neighbor-graph-orbit-correction-3526-8542.md)：3510第1–5节普通unit证明完整保留，仅闭ABC邻居三角内两缺边；AB=AD=0不能由ABC置换送入，D也不能用零单点degree2替换。准确余图为K4、单缺边两轨道、混合相邻双缺边。撤此前所有仅两型的状态推论，正文/当前索引/HANDOFF/open已修，未重写历史。

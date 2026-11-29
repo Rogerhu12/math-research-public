@@ -70,3 +70,8 @@
 - 真NV三个trace、完整moment误差及两因子头均保；两mean一次与NV一次的6列同点返回原式。整a0仍开，继续两NV头交集和剩余原PN。
 - 13:43:18对实际HEAD efad430、topic tree24e030精确API元数据核12290blobs/156258037B，truncated=false、无MD≥100000/单件>5MiB；元数据3705936B仅临时，SHA aadca44dc41f88c2db8d15710b4499df911a9f2095d7e4a5e9230ee121134b26。
 - 3526已推efad430db1813554865dde0bcfa273ddc92e89d1，错误的三邻仅两型状态已立即修正文/索引/H/open并保混合轨道；当前两新unit211稿与四邻各稿均不依赖该错误。
+
+2026-11-29 21:47 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 核刊整四邻八值普通双向身份：N_i²Hi−m(U_iN_i+mPi)Zi=Ni³+m³Pi²，四Ui唯一恢复共享m，全部零三矩/H差商原返回；不挑不同立方根或独立norm。
+- 路径LA/M1等完整mean逐核，原理想精确=(1−2(a+c),y−x−z)，不倒h/L；四Pi/Ni表与NB两个真实非退化块核清，NB rank4、完整五极N rank5，物理十一H/十六P全保。
+- 继续path b=c真闭面、三邻两单缺边及混合轨道、unit211两NV头交集。所有三邻分类按3526三型更正，未使用此前错误的仅两型推论。
