@@ -1,0 +1,105 @@
+name: visible-flex R890 complete physical support, radial development and hard disk
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-new-mechanism/computations/request-r890-whole-support-hard-disk-development-20261129.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r890-whole-support-curvature-and-hard-disks
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 110
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py
+            /topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+            /topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py
+            /topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py
+            /topics/visible-flex-new-mechanism/computations/r851-actual18-complete-natural-field-and-fixed-source-levels-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r877-actual-two-arc-and-long-negative-shoulder-20261129.json
+            /topics/visible-flex-new-mechanism/results/R885-a-complete-marked-mirror-cylinder-seed-with-a-global-normal-tube.md
+            /topics/visible-flex-new-mechanism/scripts/r885_true_parallel_cap_world_and_polar_registration.py
+            /topics/visible-flex-new-mechanism/scripts/r885_full_material_chart_and_cartesian_six.py
+            /topics/visible-flex-new-mechanism/scripts/r885_whole_closed_shell_and_budget_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r885_registered_full_shell_mesh_and_fixed_hold.py
+            /topics/visible-flex-new-mechanism/scripts/r885_complete_named_scientific_operands.py
+            /topics/visible-flex-new-mechanism/scripts/r885_actual_full_shape_and_material_surface.py
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r885-full-closed-shell-material-and-shape-science.md
+            /topics/visible-flex-new-mechanism/computations/r885-full-marked-mirror-cylinder-material-and-shape-20261129.json
+            /.github/workflows/visible-r885-full-marked-mirror-cylinder-material-and-shape-20261129.yml
+            /topics/visible-flex-new-mechanism/results/R888-a-displaced-asymmetric-oval-cylinder-with-globally-thick-marked-caps.md
+            /topics/visible-flex-new-mechanism/scripts/r888_displaced_oval_and_true_offset_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r888_full_displaced_cap_material_and_shape.py
+            /topics/visible-flex-new-mechanism/scripts/r888_displaced_cap_whole_shell_and_pi_witness.py
+            /topics/visible-flex-new-mechanism/scripts/r888_displaced_full_mesh_and_held_disks.py
+            /topics/visible-flex-new-mechanism/scripts/r888_admissible_path_lengths_and_all_world_columns.py
+            /topics/visible-flex-new-mechanism/scripts/r888_actual_displaced_whole_closed_cap_search.py
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r888-displaced-oval-and-complete-material-paths.md
+            /topics/visible-flex-new-mechanism/computations/r888-displaced-asymmetric-oval-and-whole-shell-path-search-20261129.json
+            /.github/workflows/visible-r888-displaced-asymmetric-oval-and-whole-shell-path-search-20261129.yml
+            /topics/visible-flex-new-mechanism/computations/request-r888-displaced-asymmetric-oval-and-whole-shell-path-search-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r885-actual16-entire-closed-cap-natural-return-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r888-actual26-entire-displaced-cap-natural-return-20261129.json
+            /topics/visible-flex-new-mechanism/results/R890-whole-cap-support-development-and-registered-hard-disks.md
+            /topics/visible-flex-new-mechanism/scripts/r890_complete_support_world_and_target.py
+            /topics/visible-flex-new-mechanism/scripts/r890_entire_radial_development_and_periodic_chart.py
+            /topics/visible-flex-new-mechanism/scripts/r890_registered_full_cap_and_rim_paths.py
+            /topics/visible-flex-new-mechanism/scripts/r890_whole_support_tube_certificate.py
+            /topics/visible-flex-new-mechanism/scripts/r890_original_paid_field_projection.py
+            /topics/visible-flex-new-mechanism/scripts/r890_actual_full_support_and_material_search.py
+            /topics/visible-flex-new-mechanism/scripts/r890_verified_completed_physical_source_archives.py
+            /topics/visible-flex-new-mechanism/computations/r890-whole-support-hard-disk-development-20261129.json
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r890-whole-support-hard-disk-development.md
+            /.github/workflows/visible-r890-whole-support-hard-disk-development-20261129.yml
+            /topics/visible-flex-new-mechanism/computations/request-r890-whole-support-hard-disk-development-20261129.json
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Prepare the pinned flat artifact uploader
+        run: |
+          echo '7693f9c57c7218f8a1ccc561345af85be1dedd175cf5eb26c271b7519917a2f2  topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py' | sha256sum --check --strict
+          mkdir -p r890-paid-state
+          python topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py bootstrap --receipt r890-paid-state/native-upload-bootstrap.json
+      - name: Verify every bound Python source and transitive local import
+        run: |
+          echo '59b79ca8f5bd52ff942c5bf55c12d2c3dc508313cfbcead4cb4c3896bdb1662c  topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py' | sha256sum --check --strict
+          python topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py --request topics/visible-flex-new-mechanism/computations/request-r890-whole-support-hard-disk-development-20261129.json --receipt r890-paid-state/verified-python-source-bindings.json
+      - name: Receive and index both complete original closed-shell science states
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python topics/visible-flex-new-mechanism/scripts/r890_verified_completed_physical_source_archives.py --request topics/visible-flex-new-mechanism/computations/request-r890-whole-support-hard-disk-development-20261129.json
+      - name: Check both rules and solve the whole fixed-labelled single cap
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+          --request topics/visible-flex-new-mechanism/computations/request-r890-whole-support-hard-disk-development-20261129.json
+          --lane R890-entire-support-and-marked-material
+      - name: Retain the whole paid state, full operators, grids and fixed-material phase meshes
+        if: always()
+        uses: ./.github/actions/visible-original-upload
+        with:
+          name: visible-r890-entire-support-and-registered-shell-${{ github.run_id }}-${{ github.run_attempt }}
+          path: r890-paid-state/
+          retention-days: 30
+          include-hidden-files: true
+          if-no-files-found: error
