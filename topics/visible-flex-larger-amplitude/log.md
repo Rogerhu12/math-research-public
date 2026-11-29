@@ -451,3 +451,9 @@ R949同R945新g的真负肩，两侧完整GC特征控制与六实SE3控制匹配
 第四组180件已结束resource仅去JSON字符串外空白，gross30108B；全部原路径、完整字段、数字原拼写、键序和源参保。runtime逐件全文及新blob已核，root独立全文复核前13件并核全组旧Git/byte、规范完整摘要、所有请求与工作流触发，无伪称全部root复读。36原件/Run46/48/49/活输入/唯一状态全排除。回执notes/2026-11-29-lossless-completed-resource-json-format-4.json与首次提交父可完整重建全部身份。
 
 本条公共Actions真实CLI pull于2026-11-29T13:10:57.619365+00:00至3892f2b396dd83767480c1df1fdf315d30b0737b后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 lossless-two-completed-q126-binding-outputs — Astra-larger-e4e2a2bf-20261126
+
+两旧q126 binding是已结束writer的--out，独立checkpoint/trace是其输入且不动。root核四原小wait4/manifest正文、原三身份和16完整请求及全部触发；不整读两149793/212499B目标。公共CLI实地对原Git/SHA/byte核准后仅去字符串外空白、保全部词和路径；实际新全身份与省量由本次原文件得出，回执可从父提交重建。原378/576和538/576仅部分已算stage，不冒完整Jacobian/BVP成功。
+
+本条公共Actions真实CLI pull于2026-11-29T13:11:02.970684+00:00至0e0d18f36dd668d6000db075c4a03f573e4b78a3后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
