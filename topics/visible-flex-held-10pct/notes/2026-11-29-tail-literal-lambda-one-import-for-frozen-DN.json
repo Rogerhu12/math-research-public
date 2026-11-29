@@ -1,0 +1,79 @@
+{
+  "kind": "literal_external_path_import_for_unchanged_fifth_actual_DN",
+  "status": "literal_DN_import_source_only_checks_completed",
+  "recorded_utc": "2026-11-29T00:26:37.323255+00:00",
+  "source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/import_literal_lambda_one_for_dn.py",
+    "sha256": "07397fe60f6ae5b2f6c583a0a1d0b101384534cb82c03cfccdd69882ac02e9ef",
+    "bytes": 16829
+  },
+  "note": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-29-tail-literal-lambda-one-import-for-frozen-DN.md",
+    "sha256": "a03a562a3c2f50c088461180326a2d582b06da58b2116b44d12391a358b5c446",
+    "bytes": 6354
+  },
+  "actual_report": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-tail-preparation/literal-lambda-one-DN-import-source-check-20261129.json",
+    "sha256": "f472f88372189c5537b89e545ae69d0dee7ab0e57c7fd515fe6d1cee2a8e3889",
+    "bytes": 3731
+  },
+  "actual_top_level_returncode": 0,
+  "seconds": 0.11123895799755701,
+  "peak_RSS_KiB": 12544,
+  "frozen_sources": [
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/continue_original_actual_dn_integral_memory_qr.py",
+      "sha256": "be1436fa1fee8e774fa5091ef913316fa71f4560cf8bc5d4f1e25e8ae751881a",
+      "bytes": 39759
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/integral_memory_qr_actual_coupled_prefix.py",
+      "sha256": "e1c0b75b55d78f97254ed7b05392f2046ee3be2ffbcd453f5d4daf46dc34c813",
+      "bytes": 24558
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prefix_actual_dn_integral_qr_driver_v2.py",
+      "sha256": "87fcbc52f7c148abf1517bf91eaa94f033cba7d79fd3914e65eba88161c2c0cd",
+      "bytes": 21430
+    },
+    {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/run_lambda_one_actual_dn_integral_memory_qr.py",
+      "sha256": "652482163cb4475d69dd412c645a4f1548558eb80979642af1030cba214723c5",
+      "bytes": 14511
+    }
+  ],
+  "unchanged_provider_schema": "original-lambda-one-native4-chord3-outer8-integral64-prefix-full-jacobian-qr-native-memory-v1",
+  "unchanged_source_kind": "actual_lambda_one_integral64_full_jacobian_qr_native_memory_final_physical_height",
+  "CLI_calls": [
+    {
+      "arguments": [
+        "--help"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 1293,
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "describe"
+      ],
+      "returncode": 0,
+      "stdout_bytes": 2024,
+      "stderr": ""
+    }
+  ],
+  "actual_negative_source": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/run.json",
+    "sha256": "e0d745d22d9079014073a58ebdab8d6aef2b4a192efe20c5cd64e14076a08ea9",
+    "bytes": 25991
+  },
+  "negative_scope": "An actual terminated low-lambda metric-failing run is not a terminal lambda-one controller summary; only this early JSON gate was called",
+  "actual_negative_error": "No actual complete accepted lambda-one design frontier; no files imported or DN requested",
+  "new_import_directories_created": 0,
+  "scientific_files_copied_or_modified": 0,
+  "new_core_model_J_native_or_BVP_calls": 0,
+  "true_lambda_one_input_available_or_inferred": false,
+  "positive_import_still_requires_actual_original_full_gate": true,
+  "original_reports_rewritten": false,
+  "absolute_original_dependencies_still_required": true
+}

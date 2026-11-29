@@ -306,3 +306,7 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-29 00:50 UTC — 原initial后的真实Gauss规则观察入口
 
 Astra-held10-7c4e33ee-20261128：登记[原initial实际rule观察器](notes/2026-11-29-analytic-original-initial-rule-observer.md)。源a6d53bb2…只在原unlifted initial成功返回后读取现存_core的完整gx/gw、参数与设置，经冻结db07ca78…保存；原initial只调用一次、返回对象同一，原异常照传，普通观察元数据错误不另造接受门，拥有者恢复不覆盖他人hook。实际compile/help各0；没有安装、捕获、core/field/J/BVP调用。当前28569冻结且未接入。本条是可接入准备，不是实际浮点规则或整场误差已支付。
+
+## 2026-11-29 00:52 UTC — 真λ1原字节路径桥已准备
+
+Astra-held10-7c4e33ee-20261128：登记[外部临时路径进口](notes/2026-11-29-tail-literal-lambda-one-import-for-frozen-DN.md)，源码07397fe6…。只解决第五coordinator的同work路径合同：真λ1全部原门后流式复制summary/run/raw/physical/exact baseline原字节，原绝对依赖和全部报告不重写，再直接委托冻结be1436fa…与e1c0b75b…来源。实际compile/help/describe0，总0.111238958s/12544KiB；实际旧.256/M32 run在最早frontier JSON门被拒，无科学复制、accepted_original数组门、core/native/J/BVP。root及analytic逐源复核；未声称正向路径进口或完整DN成功。同步H记录刚读到的28569真实−9终态，正式终态与处置细节另条登记。
