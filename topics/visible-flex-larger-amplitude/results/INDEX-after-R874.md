@@ -499,3 +499,5 @@ Run123实际源bf38a773f8bd3be78e28aed3cd0d2578dcba3237/run46292713295/1，三�
 - [R1031 — 真cap桥与锁岛反法球冲突](R1031-a-flat-cap-bridge-and-a-locked-shoulder-have-overlapping-opposite-balls.md)：126要求reach失败；完整real/有限/IEEE范围分开。
 
 - [R1033 — 全角端距余量与初曲率债](R1033-sharp-endpoint-cost-a-positive-length-reserve-and-the-real-curvature-debt-of-the-finite-angle-sphere.md)：125真实.130拱、全闭宏观几何已证，三家初曲率仍失败。
+
+- [R1021 — 有限物理环的双共振与独立倾盘](R1021-a-finite-physical-annulus-with-two-oscillator-resonances-all-integer-high-modes-separated-and-an-independently-adjustable-tilt-of-the-disk.md)：真实j4/5核、全整数gap和五返回rank；非线性宏角另付。
