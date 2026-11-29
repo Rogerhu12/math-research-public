@@ -41,3 +41,5 @@ R811 [十个完整科学源与真实父件合同](notes/2026-11-29-r811-complete
 行政上传[180000 件原字节实际往返](notes/2026-11-29-native-flat-upload-180000-returned-all-original-bytes.md)已自然全成功：180001成员、180000文件及44点文件逐名/长度/SHA和独立原字节全一致，官方ZIP 41791008B/cb9d62e5…；科学评估零。旧R799失联新数组仍未恢复。R765 paid35与R805首接受均已全作业成功返回，原费接收/准确续接继续；完成门未过。
 
 R765 paid35和R805首接受的完整作业/上传均自然结束后，只接其原terminal/continuation/identity、所有祖cost及整个ZIP成员索引。两纯metadata源已根全文/哈希核验，原provider、完成时刻和强ETag均单独检查；不取旧日志、不运行科学、不把provider digest冒作整个ZIP重新哈希。原科学准确续接和R811真实父绑定随后进行。
+
+R819 [真实诱导度量的设计路径](results/R819-fixed-material-design-homotopy-from-the-true-induced-metric.md)及两完整源已根与独立审查并发表：保全部Cholesky系数一阶导、三世界curl、同一位置六迹和两帽实际过渡。λ改变材料，仅用于选材；λ=1之后须固定同一个g再精化，不能把设计曲线当物理等距族。有限角资格仍未过。
