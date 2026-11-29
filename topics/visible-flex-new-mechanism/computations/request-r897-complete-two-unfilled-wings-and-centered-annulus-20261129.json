@@ -9,8 +9,8 @@
   "expected_private_readme_blobs": {
     "README.md": "1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a"
   },
-  "public_rules_read_commit": "13c0b8f39f38d1d85de4fde12140d77dfee13687",
-  "private_rules_read_commit": "ecece99a6dec2bc0261a88e5f0423a3dbbf21071",
+  "public_rules_read_commit": "3008518a8f32518c6530b3cc0035ab0e5e068aa3",
+  "private_rules_read_commit": "eb36d9c2abc538b3790a4fb110e092be2a87cc54",
   "runtime": {
     "python": "3.12.14",
     "packages": {
@@ -133,7 +133,7 @@
     "topics/visible-flex-new-mechanism/notes/2026-11-29-r897_two_positive_wing_charts_and_full_physical_cauchy_ports.md": "302a174c94afcbffe4ff6eeea2546fe9008d3b500a5b49388ff3df0aa1161d2e",
     "topics/visible-flex-new-mechanism/notes/2026-11-29-r897-entire-closed-two-wing-search-and-complete-port-certificate.md": "6de67dfd96b6004098f27f83e38ad26968d53a6a42b0a276edfbe3275bf41e5b",
     "topics/visible-flex-new-mechanism/computations/r897-complete-two-unfilled-wings-and-centered-annulus-20261129.json": "b41ca8e20fb8ad494d120a2ad9530dac40b5ea74d05da7ab9579cb31b1df81a3",
-    ".github/workflows/visible-r897-two-material-wings-and-centered-annulus-20261129.yml": "ebe4f40a972c117479a04858c0e61b1b601b8fc1d6d376717a5e5311efcda82d"
+    ".github/workflows/visible-r897-two-material-wings-and-centered-annulus-20261129.yml": "831dc12e5f399ab6b9ddc867678fb721377bce6546c38ea7dc4044a23140d9d0"
   },
   "common_parameters": {
     "config": "topics/visible-flex-new-mechanism/computations/r897-complete-two-unfilled-wings-and-centered-annulus-20261129.json",

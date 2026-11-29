@@ -2,13 +2,13 @@
 
 **进行中，未完成。** 会话 **Astra-new-mechanism-8cdb3418-20261128**，root独占refs。三个直属 finite_angle_ultra、fixed_metric_cont、terminal_bvp_cont 均 **gpt-6.2-astra / ultra**，均明确未叫子代理，已答用户。
 
-压缩前逐字全文：[handoff-through-R901165-sources-and-first-R897113-actual-request-20261129.md](handoff-through-R901165-sources-and-first-R897113-actual-request-20261129.md)。全部祖档、[完整旧open](open-through-R899-and-all-original-material-frontiers-20261129.md)、[旧log](log-through-R893-complete-source-20261129.md)仍有效；归档不关闭问题、不丢原件/谱/费用/失败/输入/准确未付键、不授权重算。
+压缩前逐字全文：[handoff-through-R903-R901-actual-and-R897-workflow-repair-20261129.md](handoff-through-R903-R901-actual-and-R897-workflow-repair-20261129.md)。全部祖档、[完整旧open](open-through-R899-and-all-original-material-frontiers-20261129.md)、[旧log](log-through-R893-complete-source-20261129.md)仍有效；归档不关闭问题、不丢原件/谱/费用/失败/输入/准确未付键、不授权重算。
 
 ## 实际同步、规则及完成门
 
 公开最近成功的终端 pull／双 README 检查为 **2026-11-29 18:28:52 UTC / 3008518a8f32518c6530b3cc0035ab0e5e068aa3**。
 私库最近实际终端 pull 为 **2026-11-29 18:28:54 UTC / eb36d9c2abc538b3790a4fb110e092be2a87cc54**；QUEUE本课题仍为本会话进行中。
-最近真实推 **d303b610cab6def2f904968a4acee99088b14e12 / 2026-11-29 18:19:33 UTC**。后续实际收据附下。
+最近真实推 **ba9071e077aa0c14fb3a3dbd9f185b9855a3e0dd / 2026-11-29 18:28:56 UTC**。后续实际收据附下。
 
 已全文读规则：根 **99c5ad8d06e939e6cfbbab1afdeffa5463f15f18**、课题 **d0432faff569c8e9af7ed4809847e12880976c11**、私根 **1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a**。两库至少每小时实际部分clone/pull；每次对比两README、只读差异立即遵守记提交，均未变。API ref不算pull；本地宿主18:24仍无执行环境，公开publisher真CLI。每结论立即推，NFF pull --rebase循环成功；上两pull锚点必须保留，历史锚点失败及恢复均在档。
 
@@ -20,9 +20,9 @@
 
 R899精确原R889/原硬盘/旧底整族排除已08ca97be，8601B 2cbb9893… root核实际Fraction源、弱特征和两侧球；不排非零应变。R898论文已e333；158从未实际科学，不可当父。
 
-R901新底−.96的12276B完整证明已fc39417c：全静/保护s≤.12双序球和联合D<2.246，余桥未解。最终165全部非请求源已d303b610 /18:19:33；root全文六关键新源/范围/WF/165绑定，双peer全部源通过；旧148全SHA零差、完整165 sparse。真父R876148 whole15318126477/11397158428/b5b08458…保2385累计、三完整谱/36失败步/旧失败。只有810同身份活动列的9N行可复用，整静/混合行、完整谱/两方向/试步另付。本次仅四管理字段逐字填入真实源推及双pull，actual165原件单独保。
+R901新底−.96的12276B完整证明已fc39417c：全静/保护s≤.12双序球和联合D<2.246，余桥未解。最终165全部非请求源已d303b610 /18:19:33；root全文六关键新源/范围/WF/165绑定，双peer全部源通过；旧148全SHA零差、完整165 sparse。真父R876148 whole15318126477/11397158428/b5b08458…保2385累计、三完整谱/36失败步/旧失败。只有810同身份活动列的9N行可复用，整静/混合行、完整谱/两方向/试步另付。actual165 f21034ed…/34047/93b747fb…已ba9071e0 /18:28:56真实推，四字段外逐字不变。
 
-R89698原整壳几何.085/2.784/.60/.84，98源原g全核；实际已全自然，见下。R897论文a9650089…/严格六迹核7d9f8191…已55b46/81131；固定外整带与两余翼，g未解。最终真父113 d122bdfe…全部源已7c95623d。root关键源/WF与terminal全源通过，但实发布发现inline pip中冒号空格使YAML未解析：source run46294157155及首actual run46294582508均**0 job、0科学**。首actual d2751f84…/26498/046d3616…已d303b610，原请求和未解析WF逐字另存，完整失败4740B 6b357d9d…；本次WF仅改folded scalar，1547ccc9…/16520/831dc12e…。下一actual须换这一WF摘要及两真实pull字段，所有科学不改，不重复无job日志。
+R89698原整壳几何.085/2.784/.60/.84，98源原g全核；实际已全自然，见下。R897论文a9650089…/严格六迹核7d9f8191…已55b46/81131；固定外整带与两余翼，g未解。最终真父113 d122bdfe…全部源已7c95623d。root关键源/WF与terminal全源通过，但实发布发现inline pip中冒号空格使YAML未解析：source run46294157155及首actual run46294582508均**0 job、0科学**。首actual d2751f84…/26498/046d3616…已d303b610，原请求和未解析WF逐字另存，完整失败4740B 6b357d9d…；WF仅改folded scalar，1547ccc9…/16520/831dc12e…已ba9071e0真实推。本次actual换该WF摘要和两真实pull字段并逐字反核，所有科学不改，无job日志不造不取。
 
 R900论文最终17599B d5b5ae18…已0b0514c6，root双peer全核；内外完整双带/八空间幅/一次冻结g、四余翼未解。最新129 map10068865…/WF ed60d58e…/模板1ff0b9c1…同一YAML行已修，等真实修复后的R897 actual与完整自然父，不能造父。
 
@@ -34,11 +34,11 @@ R902完整新右转翼02323c4e…/15693双peer过，root待全文；只证明已
 
 ## 完整自然返回及后继
 
-R89698 run46288053563/job141425104234/heada8be，17:55:41全完，whole15322826213/5592846349/1a9d4384…；FIRST425696/8319ad0b…唯一；33638B原印146b9b50…/cb158890…及完整FIRST原文已8db8c6ef。48305新/3429复用/4接受，η末3.541/2.124，continuous=false；current105 263cbbf6…≠unpaid105 c678935e…，完整capacity-circle原键保。
+R89698全自然17:55:41，33638B原印146b9b50…/cb158890…与FIRST425696/8319ad0b…已8db8c6ef；整5592846349B/15322826213/1a9d4384…保48305新/3429复用/4接受，η仍3.541/2.124。current105 263cbbf6…≠next105 c678935e…，完整paid/未付键见已刊原件。
 
 R856248 run46288053556/job141425104147全完17:53:55；whole15322945299/754556269/8df9ef5b…；FIRST537391/3bb2d14c…、99752B原印0208974a…/776f6f70…已8db8c6ef。真实q3852 5dcdd96a…与父3851分开，next [1.0,5,1,q,1,1027584,1027840]。其纯metadata run46294160449/job141444231511/head7c95623d全完18:16:12，whole15322269877/754680427/3cec513c…，FIRST330922/68a6b3ce…唯一，2228B原印c04a1706…/92000a8e…。完整4206=5+1426+1177+1598对象/4014有序块/三原费前缀/五祖已核，0科学。provider179652/e63e6a4f…保全真控制和saved/current差别。finite接续。
 
-R894诊断84 run46288795892/job141427426068全完17:50:48，whole15322850379/2542420192/71f26fd1…；FIRST369667/3dea0914…、3871B原印728a55a5…/61bb988c…已8db8c6ef。21876新/21864树查询，两树pending0而last_complete空，有限估比.9912/.9890不算严格全帽。下一完整47d9fa99…/cell[5,121/128,971/1024,83/192,7/16]/q35 7e490190…保。fixed独占最终90 map48eb424b…（取代915cfa8…），完整exact LF receiver修好，finite独审，root待核。
+R894诊断84完整2.542GB、3871B原印728a55a5…、唯一FIRST已8db8c6ef；21876新/21864树查询，pending0但last_complete空不算成功。next原47d9fa99…/cell[5,121/128,971/1024,83/192,7/16]/q35 7e490190…保。fixed独占最终90 map48eb424b…，finite独审、root待核。
 
 R811136 run46286772477/job141421079862/head3b53068d全自然**18:17:38**，whole15323372314/64171832312/928ec9bb…，admin15323178394/71869405/f97a1d0f…；唯一FIRST803704/a1b0bcac…、4393B原印c60eedbe…/821ba17f…本次保。0接受、finitefit=false/continuous=false、checkederror=null，30481新完成单位计数待全账核。真实current/next均q3251 efaef379…；next train1完整列块456:462/110:165/2096:2112。nested原R805 pending3250是不同父，不混成当前未付。114新Householder叶与原420均保、原142357全费保。需全metadata后接。
 
@@ -51,6 +51,6 @@ R850251 actual e56a06a5…/53767/048bbee0…已09e11554，run46292258687/job1414
 
 R827161 actual c333b965…和R852252 a5602b03…均fc394，全原148/242绑定与161/252 sparse/runtime/1800/8/1.0零差。原60689/1接受/55.806GB/current3269≠next3268及环1620:1632；原187384/408叶/73环/22.737GB/current3854≠next3270 validation2，完整meta3482/4039已7417。其余精确身份见祖档。
 
-R765126 whole118568970341B soleofficial已独立重开；174377B原印+13300B storage已a8be，累计76接受/10有限相位完但fit=false/continuous=false/next=null，不编新前沿。R805131原144.914GB/39175旧/7接受、merge988/990/992；R87392六双向前沿、R881/R880/R862等原open和失败均继续，完整原件见档链。
+R765126完整118.569GB已soleofficial独立重开/原印与storage已a8be；76累计接受/10有限相位完但fit=false/continuous=false/next=null，不编前沿。R805原144.914GB/39175旧/7接受/merge988:990:992，R873六双向及R881/R880/R862等全部旧open/原件/费用/失败仍有效，精确身份见档链。
 
-R903完整14457B真实四补片54f7be3d…（root与双peer全读）登记：正则特征延拓、全物理二阶迹及与硬盘/静壳全部双序球，缺角和余桥仍开。R901仅四管理字段逐字填actual165，完整源已d303b610实际推。R897两次0-job失败、原实际请求/原WF完整保，folded scalar单行修复先源推。R811136全自然4393B和R856248完整metadata2228B、两唯一FIRST原文及全部official摘要同批保。
+R907完整14625B四节2350ba6a… root/双peer全审登记：两个严格分开的真实g、Volterra全扇区覆盖、四缝同一标架/全部二阶迹、整盘和全静双序球；真正整圈至.005005或.12，余桥未解。R897修复WF源已ba9071e0；本次actual只更新该行政WF摘要及两真实pull字段，逐字逆转为原模板；两次0-job失败已完整保留，开始首次能够创建job的请求。
