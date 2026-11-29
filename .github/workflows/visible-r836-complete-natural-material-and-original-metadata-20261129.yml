@@ -1,0 +1,56 @@
+name: R836 complete original material fields and all native cost receipts
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/visible-r836-complete-natural-material-and-original-metadata-20261129.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audited-original:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r836_read_complete_natural_shape_and_all_native_costs.py
+            /topics/visible-flex-new-mechanism/computations/r836-horizontal-dirichlet-and-whole-finite-position-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r825-original7996-complete-native-receipt-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py
+            /topics/visible-flex-new-mechanism/computations/request-r836-all-height-columns-and-eliminated-world-coordinates-20261129.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Check the completed scientific identity and byte-receiver sources
+        run: |
+          echo '1289fe263a82eb655b1b4603dcc9a92fef8641e9dd4eae49ce53eef503384bd2  topics/visible-flex-new-mechanism/scripts/r836_read_complete_natural_shape_and_all_native_costs.py' | sha256sum -c -
+          echo '87c1177c7baff86d71894d3f229902adfd16665303fd5edabb4241ee37008071  topics/visible-flex-new-mechanism/computations/r836-horizontal-dirichlet-and-whole-finite-position-20261129.json' | sha256sum -c -
+          echo '1b215a4c8c1c0909112c613633bff0bce359d3c8da2c6a36ea70645a2a876ba4  topics/visible-flex-new-mechanism/computations/r825-original7996-complete-native-receipt-20261129.json' | sha256sum -c -
+          echo 'f30e44f1a9bc5917dfb0afd8f9549e4152bb77c80fb34f11215270d5bef947a9  topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py' | sha256sum -c -
+          echo '6fcf6c8f2a10c5e7eb9fa608e8ecb36352182b81be88dfdc903e2eeff2237f96  topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py' | sha256sum -c -
+          echo '7693f9c57c7218f8a1ccc561345af85be1dedd175cf5eb26c271b7519917a2f2  topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py' | sha256sum -c -
+          echo 'bcf7676c1b36eea2856bf653534f7bc27711c6cc50c7397a026362ff59126c5c  topics/visible-flex-new-mechanism/computations/request-r836-all-height-columns-and-eliminated-world-coordinates-20261129.json' | sha256sum -c -
+          python topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py bootstrap --receipt "$RUNNER_TEMP/r836-complete-bootstrap.json"
+      - name: Receive full original ZIP and read all native arrays and both cost ledgers
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/r836_read_complete_natural_shape_and_all_native_costs.py --out "$RUNNER_TEMP/r836-complete-original"
+          cp "$RUNNER_TEMP/r836-complete-bootstrap.json" "$RUNNER_TEMP/r836-complete-original/upload-bootstrap.json"
+      - name: Retain complete original archive, original source documents, ledger and typed-state inventory
+        uses: ./.github/actions/visible-original-upload
+        with:
+          name: visible-r836-complete-native-input-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/r836-complete-original/
+          include-hidden-files: true
+          compression-level: 0
+          retention-days: 30
+          if-no-files-found: error
