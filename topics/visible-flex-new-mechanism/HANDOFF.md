@@ -45,3 +45,5 @@ R868: terminal8c7985e27e6220f1dd324a6b460edb17de87640d/6852/213f9807… ready. F
 OldR848/R851 tiny3marksconditionalδE≤.000025; removingmarksrotationalbottomδE0 alreadyproved. No redo closedR299/R302/R309/R317/R319. Continue actual new candidates and next unpaid original units.
 
 R862原72首次只在接收收据时失败、科学未启动；新接收器隔离元数据任务的新收据，按原哈希恢复原收据。原72科学源与参数全部保留，新75请求待本次真实终端同步后发布。
+
+R862真实75请求现已补入10:15实际公私pull提交；全部72原科学绑定逐项不变。接收阶段按原SHA恢复旧收据后，执行原完整2400秒入口并保留全部付费对象。
