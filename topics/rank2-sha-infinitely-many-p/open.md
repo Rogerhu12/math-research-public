@@ -426,3 +426,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R295§41：原惰性q-log的指定最高极与真实野字符提升
 
 原q-log有理延拓F_p的SS极仅1或p+1；原s_{p+1}单位等价指定A的最大极，并以导子p²的真实反圆字符差实现。指定极无穷非零仍缺。 [同编号全文](results/R295-original-s-inert-marked-poles-and-cartier-readers.md)。
+
+### R295§42：两次Cartier与原标号极的固定空间读者
+
+以固定第三类微分乘原F_p，再经绝对Cartier²，原最大极等价固定H⁰(ω³(A))的指定simple pole；固定数目真实p²n系数读数保全部物理平均，非零仍缺。 [同编号全文](results/R295-original-s-inert-marked-poles-and-cartier-readers.md)。

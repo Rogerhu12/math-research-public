@@ -753,3 +753,17 @@ R1077§30非FF后立即实际pull --rebase：公共已读151e7d6294be394ef766b64
 R295§41非FF后立即实际pull --rebase：公共已读5be9fd709521c0e08793bd83516a638231196034（2026-11-29 08:09:00 UTC），根/本题README diff为空；更新本次未发布提交并重推。
 
 R295§41非FF后立即实际pull --rebase：公共已读abc2029615290cb7feec7581ab2bde9bb1202db3（2026-11-29 08:09:11 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 08:10:21 UTC：R295§42：两次Cartier与原标号极的固定空间读者
+
+根核绝对Cartier半线性、deck角、p²边界极、同一A、KS框、好基变换和固定插值读者。 完整根稿源码blob 64065119af03fdd538a285e8f2e853203ab58f11；同一A的精确极部和系数Frobenius均保留，固定维不代无穷p非零。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R295§42非FF后立即实际pull --rebase：公共已读a47ca83189d1882e332b935c6dfeeb454c49f139（2026-11-29 08:10:32 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R295§42非FF后立即实际pull --rebase：公共已读dafa68092c5968329fee835f2431b5b2b49af6ec（2026-11-29 08:10:43 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R295§42非FF后立即实际pull --rebase：公共已读d860dac5b23f260ee1204d4866ee6149c9a4dc41（2026-11-29 08:10:54 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R295§42非FF后立即实际pull --rebase：公共已读fad816e98b56b8b529286b0f77054e8720f89184（2026-11-29 08:11:05 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R295§42非FF后立即实际pull --rebase：公共已读3146cf76843053c631ff3e82eec524b34451fb77（2026-11-29 08:11:17 UTC），根/本题README diff为空；更新本次未发布提交并重推。

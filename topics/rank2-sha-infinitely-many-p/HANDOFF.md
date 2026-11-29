@@ -9,14 +9,14 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-e63-and-original-s.md)保至 R1067§154、R1073§46、R1076§17 及所有旧归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)。
 
-- 最新实际pull --rebase：公开08:09:11 UTC/main abc2029615290cb7feec7581ab2bde9bb1202db3（2026-11-29），私库08:08:49 UTC/main 21a9a4406eee782283edc9d00443ff21e9b1588d（2026-11-29）。
+- 最新实际pull --rebase：公开08:11:17 UTC/main 3146cf76843053c631ff3e82eec524b34451fb77（2026-11-29），私库08:10:21 UTC/main eebae2d3f540fb632f4a0a4f4d4b6006807b9325（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse，后续pull不加depth1。06:09恢复后重新部分克隆并实际pull；缓存分别在/dev/shm/rank2-public-cache-20261129-0612与rank2-private-cache-20261129-0612，原路径为符号链接。勿手删packs，重启失效时按[环境记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)重建。
 06:56–07:52 executor中断，旧shm缓存随后丢失；07:47实际pull重试仍未能创建进程，故07:48/07:49每小时截止确实逾时，API核对不计pull。07:52恢复后两库重新blob:none部分克隆并实际pull，已读提交见上；中断细节保于5031e9c36f4bcb3042012a22142c5c3a2eeecee1的H。
-已推R295至§41、R1077至§30、R1078至§23。**以下尚未登记/发布**：
-R295§42完整根审稿待发：源码blob 64065119af03fdd538a285e8f2e853203ab58f11。现继续双源真野Miller与新辅助射线；原q-log指定极及真实同源归一；七线同处配对与圆分导数。均未冒作完成。
+已推R295至§42、R1077至§30、R1078至§23。**以下尚未登记/发布**：
+现继续双源真野Miller与新辅助射线；原q-log指定极及真实同源归一；七线同处配对与圆分导数。均未冒作完成。
 
-## 原 E17 的真实全 Sha 输入与现有充分门
+后续完整稿尚待逐篇根审/发布：R1078§24/25在checkpoints/e89-original-auxiliary-ray-augmentation-and-forced-codimension.md、e89-complete-horizontal-robert-derivative-and-wild-miller-value.md（前稿整Smith，后稿真实r变量混合导数，未界r≤2）；R1077§31–33在checkpoints/e63-ring-class-seven-and-opposite-rankzero-derivative.md、e63-six-sextic-twists-three-rank-one-derivatives-and-matched-local-symbols.md、e63-seven-orbits-akatz-and-one-place-cup-section33.md；R295§43/44在git-recovery-checkpoints/original-s-inert-hecke-norm-and-individual-disk-residues.md、original-s-inert-full-hecke-trace-and-ramified-leading-angle.md。\n\n## 原 E17 的真实全 Sha 输入与现有充分门
 
 E17:y²=x³+17 rank2，K=Q(δ)，ψ(a)=a/ε(a)、ε(u)=u，ϖ=Ω/(1−ω)、barϖ=−ωϖ，真实θ=17^(1/6)及103²−103[g103]保全。s=2+t、strict余秩s−1；Sha无限时t正偶。strict局部循环/原A_Z≤2足够。BU给同一GKS中完整整系数I³截断像零，非多变量I³H¹；R1078§20先取单轴再得全域T³。CB8/15给局部整自由及全精度基变换。
 固定 logM=Σm_nz^n，m1=0；惰性 t≤min(v(m_p)−1,v(m_(p²+p−1))−1,v(m_p²))，普通ap≠1时 t≤v(m_p)−1。rank2使首两∈p；主目标若失败同一个m_p于密度一p∈p³，尚未排除；ap=1仅O(√X)。
@@ -31,7 +31,7 @@ E63两点由5/11二下降独立；κ=2−δ、D=252、h=D/κ。完整ε63、253�
 
 ## 原 S 的独立直接门
 
-R295续登记至§41。原q-log有理延拓F_p的SS极仅1或p+1；原s_{p+1}单位等价指定A的最大极，并以导子p²的真实反圆字符差实现。指定极无穷非零仍缺。 [完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。
+R295续登记至§42。以固定第三类微分乘原F_p，再经绝对Cartier²，原最大极等价固定H⁰(ω³(A))的指定simple pole；固定数目真实p²n系数读数保全部物理平均，非零仍缺。 [完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。
 
 
 [R295](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md) 原固定 S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)、X=x³、s6=1。真正普通Katz平方及AH usual全Selmer给 2+corankSha≤2ordG；原J′_S(0)≠0即足够（有理非零，无需单位）。R300全p-core保真实S，不能换输入。
@@ -53,5 +53,5 @@ R1074 E15/E225、R1075五源E17/204/612/1224/4896均rank≥2，尚欠实际Rober
 ## Actions 实际终态及正在运行的后段
 
 [v20完整记录](notes/2026-11-28-original-degree-block-pencil-production-v20.md)：11-29 02:42:11在21000s/124终止，非OOM；全612反代/2255链已闭，未过终门。v18/v19亦超时，详细source/run/log哈希保于 [此前完整H](notes/2026-11-29-handoff-before-e89-and-full-native.md)。
-[v21](notes/2026-11-29-original-krylov-boundary-v21.md)：新software真实PASS source5ec9fefe/run46219042982/job141209475488，原边界/双图/四拒绝已根核；同99旧源和全部厚门生产source239084a318b5e5a91ddb65ead231a5291b0f8acd/run46220094927/job141212618922，03:22:53启动，07:37:40实读仍in_progress，等待实际终态。软件不代306生产，生产亦不代无穷p。
+[v21](notes/2026-11-29-original-krylov-boundary-v21.md)：新software真实PASS source5ec9fefe/run46219042982/job141209475488，原边界/双图/四拒绝已根核；同99旧源和全部厚门生产source239084a318b5e5a91ddb65ead231a5291b0f8acd/run46220094927/job141212618922，03:22:53启动，08:06:57实读仍in_progress，等待实际终态。软件不代306生产，生产亦不代无穷p。
 [八项形式检查](notes/2026-11-29-original-transverse-hilbert-coefficient-check.md) run46206747647/job141171077530成功；仅核固定形式恒等，不证原M非零。

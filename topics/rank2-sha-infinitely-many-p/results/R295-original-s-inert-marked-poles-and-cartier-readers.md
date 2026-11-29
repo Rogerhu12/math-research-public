@@ -149,3 +149,167 @@ $(p^2-1)p^{-1}\sum\mathcal A(\mathfrak a)\log_p(z/\bar z)q^{N\mathfrak a}$
 
 原典：N. M. Katz, *p-adic properties of modular schemes and modular forms* (1973), Lecture Notes in Mathematics 350, pp. 69–190, §§1.6、2.0–2.1 及 Appendix 3，
 <https://web.math.princeton.edu/~nmk/old/padicpropMFMS.pdf>；原 full-Sha 充分门仍为 R303(29)。本节全部为手工推导，无新增数学执行。
+
+## 42. 两次绝对 Cartier 将指定最大极压到固定空间
+
+### 42.1 固定第三类微分，不更换原标号
+
+固定§41的 fine tame 曲线 $X$、Hodge 线丛 $\omega$、cusp 除子 $C$、原标号 $A$ 和一个选定 cusp $C_0$。一次扩固定数域 $F$，使这些对象及所需参数、框都有定义；仅去掉固定模型坏素、分母及标号相撞的有限集合。
+
+在固定数域上选择第三类微分 $\eta_A$，其唯一的极为 $A,C_0$，均简单，残数分别为 $1,-1$。此选择确实存在：残数列
+
+$$
+\Omega_X^1(A+C_0)\longrightarrow F\oplus F
+ \longrightarrow H^1(X,\Omega_X^1)
+$$
+
+的末箭头经 Serre 对偶就是残数和，故 $(1,-1)$ 有原像。由 Kodaira–Spencer
+
+$$
+\omega^2\simeq\Omega_X^1(\log C)
+$$
+
+将其记为固定 weight-two 截面 $Z_A$。作为模形式，$Z_A$ 在全部 cusps 正则，唯在 $A$ 有简单极。有限例外外，这些性质和残数在约化后保持。
+
+置
+
+$$
+V_p=F_p\,\bar Z_A.
+\tag{42.1}
+$$
+
+它为 weight three，在 cusps 正则。在其他超奇异点极阶至多 $p+1$；在 $A$ 处，极阶为 $p+2$ 当且仅当 $F_p$ 有§41的原最大极。否则该处极阶至多二。
+
+### 42.2 同一曲线上的半线性算子
+
+在同一几何纤维 $X_k$，$k=\overline{\mathbb F}_p$，取 Kummer 盖 $I$ 的正规化
+
+$$
+a^{p-1}=H.
+$$
+
+非超奇异处它是 $\mu_{p-1}$-torsor，超奇异处因 $H$ 简单零而为完全驯分歧。记
+
+$$
+\beta=\operatorname{KS}(a^2),
+$$
+
+其中底曲线微分须真正拉回 $I$。对有理 weight-three 截面定义
+
+$$
+U(f)=\frac{a^3}{\beta}\,
+ \mathcal C\!\left(\frac f{a^3}\beta\right),
+\tag{42.2}
+$$
+
+$\mathcal C$ 是 $I$ 上绝对、逆 Frobenius 半线性的 Cartier 算子。变换 $a\mapsto\zeta a$ 使输入一形式取角 $\zeta^{-1}$；$\zeta\in\mathbb F_p^\times$，故 Cartier 保持此角，而 $a^3/\beta$ 的角 $\zeta$ 将其抵消。因此 (42.2)下降到原 $X_k$，且
+
+$$
+U^j(f)=\frac{a^3}{\beta}\,
+ \mathcal C^j\!\left(\frac f{a^3}\beta\right).
+\tag{42.3}
+$$
+
+这不是另选 Frobenius 标号的截面。在固定 Tate cusp 和同一框下，令参数为 $t$、宽为 $w$，取 $q=t^w$；固定根单位可并入既选参数。此处 $a$ 是 canonical Tate differential，$\beta=dq/q=w\,dt/t$，且 $w\in\mathbb F_p^\times$。于是
+
+$$
+[t^n]U^j(f)=\bigl([t^{p^j n}]f\bigr)^{1/p^j}.
+\tag{42.4}
+$$
+
+(42.4)对系数施逆 Frobenius；若把等式整体升 $p^j$ 次幂，后续线性泛函的系数也必须升 $p^j$ 次幂。普通点无新增极，cusps 的对数微分条件由 Cartier 保持。
+
+### 42.3 精确局部次数与指定极系数
+
+在几何超奇异点 $P$ 取 $\omega$ 的基 $e$，置
+
+$$
+h=H/e^{p-1},\qquad u=a/e,\qquad h=u^{p-1}.
+$$
+
+$h$ 是底曲线局参。写 $\operatorname{KS}(e^2)=k(h)\,dh$，其中 $k(0)\ne0$。真正拉回后
+
+$$
+\beta=(p-1)k(u^{p-1})u^p\,du.
+\tag{42.5}
+$$
+
+若 $f/e^3$ 在底曲线有 $t$ 阶极，则 $(f/a^3)\beta$ 的阶为
+
+$$
+p-3-(p-1)t.
+\tag{42.6}
+$$
+
+对 (42.1)，除 $A$ 的可能例外外，此阶严格大于 $-p^2-1$。在 $A$ 恰等于 $-p^2-1$，当且仅当原 $F_p$ 极阶为 $p+1$。Cartier 平方逐项为
+
+$$
+b_{jp^2-1}u^{jp^2-1}\,du
+ \longmapsto b_{jp^2-1}^{1/p^2}u^{j-1}\,du.
+\tag{42.7}
+$$
+
+故只有前述指定例外产生二阶极。与此同时，$u^{-1}du$ 的 deck 角为零，与输入一形式的 $-1$ 角相斥，因而不存在一阶极项。
+
+将 (42.7)乘回 $a^3/\beta$：二阶极变为上方 $1-p$ 阶，恰下降为底曲线的简单极。若 Cartier 后的一形式正则，乘回后上方阶至少 $3-p>-(p-1)$；由于其确已下降，底曲线必须正则。这也可从正确 deck 角的首个非负次数至少 $p-3$ 直接看出。
+
+保留框的精确系数。令
+
+$$
+b_{\rm top}=\frac{(H^{p+1}F_p)(A)}{e^{p^2}},\quad
+z_{-1}=[h^{-1}](Z_A/e^2),\quad c_0=(p-1)k(0).
+$$
+
+则
+
+$$
+[h^{-1}]\bigl(U^2(V_p)/e^3\bigr)
+ =\frac{(c_0\,b_{\rm top}z_{-1})^{1/p^2}}{c_0}.
+\tag{42.8}
+$$
+
+残数归一恰给 $k(0)z_{-1}=1$。因此
+
+$$
+U^2(V_p)\in H^0(X_k,\omega^3(\bar A)),
+\qquad
+\text{它在原 }A\text{ 有极}
+ \iff s_{p+1}\in\mathbb Z_p^\times .
+\tag{42.9}
+$$
+
+所有其他点包括 cusps 都正则。再作用一次 $U$ 会消去这枚简单极：此时 (42.6)最差为 $-2$，而 Cartier 唯一可能保留的负次数 $-1$ 又被 deck 角排除。
+
+### 42.4 固定维、固定读数个数，仍须证明原极非零
+
+令固定数域空间
+
+$$
+W=H^0(X,\omega^3(A)).
+$$
+
+因为 $\Omega_X^1=\omega^2(-C)$ 且 $\deg\omega>0$，Serre 对偶给
+
+$$
+H^1(X,\omega^3(A))
+ =H^0(X,\omega^{-1}(-C-A))^\vee=0,
+$$
+
+并同样有 $H^1(X,\omega^3)=0$。这在所有好纤维成立，故基变换把 (42.9)放入同一个固定空间的约化；$W/H^0(X,\omega^3)$ 为一维。
+
+一次固定 $A$ 的局参与框，取简单极系数为 $W$ 上 $F$-线性泛函。选整数 $B\ge\deg\omega^3(A)$。在原选定 cusp 处，系数 $[t^0],\ldots,[t^B]$ 分离 $W$：非零截面在单点的消失阶至多线丛次数。因此一次选定 $d_0,\ldots,d_B\in F$，把极部泛函表达为这些系数的固定线性组合；仅需再排除固定插值矩阵的分母。
+
+由 (42.4)，原单位门等价于
+
+$$
+\sum_{n=0}^B\bar d_n\,
+ \left(
+ [t^{p^2n}]\bigl(\bar{\mathcal L}_p(t)\bar Z_A(t)\bigr)
+ \right)^{1/p^2}
+ \ne0.
+\tag{42.10}
+$$
+
+若整体升 $p^2$ 次幂，系数须换成 $\bar d_n^{\,p^2}$。读数的**个数**固定，指数为真实 $p^2n$；每项仍含原有限物理平均、反圆分 log 和固定 $Z_A$ 的完整卷积。不能把它换成固定低阶系数，也不能由固定维性、整个 $\mathcal L_p\ne0$ 或其他点有极推得 (42.10)。
+
+本节把指定非零门压到了一个固定的 weight-three 空间，并给出实际极部泛函；没有支付该泛函在无穷多个素数处非零。全部为手工几何推导，无新增数学执行。
