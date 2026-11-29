@@ -242,3 +242,7 @@
 ## R818：完整中央的真实椭圆分支与整个肩的有向支持判据
 
 [完整14039B证明](R818-macroscopic-central-inflections-on-the-correct-elliptic-branches-and-full-shoulder-support.md)用真角钟μ及两段正密度同λ在全宏观相位保原姿、宽度、同g，并将所有倾斜拐点线移到真实允许侧；两种实际g的正K边界定号已付。完整肩上Gauss/曲率有向集合的凸包及真实双边traction支持不等式为凸化问题充要，不冒原非线性肩解。单轴输入的后继整肩弦障碍另记，72尚未启动。
+
+## R819：真实完整负肩材料弦严格排除单恒轴宏观输入
+
+[完整5406B证明](R819-single-core-axis-negative-shoulder-chord-and-relative-Gram-obstruction.md)从整半中央保留的D投影得负肩两端实际距离>.370，而两个原g的同标真材料长<.329；任何保端接合relative Gram>.264，连总端误差.040也排1e−6。只排指定单恒轴组合，不否定完整中央证明或另一个自由位置中心。[72完整29输入/60报告60网原预算未运行保存](../notes/2026-11-29-run72-prepared-but-not-run-after-R819.md)将原workflow放非安装目录，run/PID不存在；73继续真多轴位置控制。
