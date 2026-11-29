@@ -234,3 +234,7 @@
 ## R815：原两固定g的全宏观相位完整中央与两肩边界
 
 [完整18558B证明](R815-full-phase-common-end-poses-on-the-complete-rectifying-middle.md)将真中心锚置near-tip a=2.9999，以统一严格单调的axis根h和正密度根λ支付原完整[0,.9]内的共同三维端姿；全宽1+χη′>.397，整个中央真三Gram准确、末mixed II>.039。各肩分别无Killing，故对真实帽/完整中央两边traction可构造全域Codazzi及所需通量。Gauss/第三端II/物理端姿双周期与全厚尚未解，run72直接继续两肩有限系统。
+
+## R817：全角谱精确障碍与真实有限倾转的非线性传输量
+
+[完整11083B最终证明](R817-finite-angular-spectrum-rigidity-and-tilt-transfer-bound.md)不除奇异量，以实际外圈零迹和Grönwall最高模下降，排任意正C¹ E上有限物理谱的非径向精确解；复指数sector再排71特定有限warp代数。一般全角高度须由真实高模→2模项或D₂残差支付完整倾转；在注明的E/TV条件下总量>4.8e−5，绝不把D替成Cartesian Gram。71仍为正容差实际闭球搜索，真正全角精确方向另进。
