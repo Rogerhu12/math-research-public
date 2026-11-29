@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜已证明：四邻非零矩两半权余图的完整两参数原节点表，及UA+UB原单位。** [原N完整展开、八Pi/Ni与D0付款](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-two-half-weights-complete-node-table-and-opposite-neighbor-sum-unit.md)：保ζ²=ωv(v−2)+1/4全部厚度，原N四项逐项得到全中心二次型及A/B/C/D的实际Pi/Ni。原AB同m³组合的正乘身份2(v−1)YD*²=2D0B−XS只倒既付v、v−1及真Ni乘积，直接付D0；随后原HA−HB给UA²−UB²单位。新UA+UB付款，未知ζ/H/X及cross边仍保，不将必要两参数环境冒作全物理有限商，无数学执行。
+
 - **2026-11-29｜已证明：四邻非零矩两半权图的实际四循环中心η+ax=0为空。** [全mean、四Pi/Ni与原八节点单位证书](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-two-half-weights-original-four-cycle-center-exclusion.md)：完整mean恢复六条实际边，Z²=x²/4按旧x单位作准确CRT；保原孤立零点全部mUi²项。完整原Pi/Ni表给ΣaiPi/(2Ni)=1，原τU=m与Zi给1/2；显示式13直接由八个原H/C返1，乘回旧分母含全部厚度。η+ax与1+η/(ax)现unit，整两半权图仍开，无数学执行。
 
 - **2026-11-29｜已证明：四邻非零矩两半权族的四条原mean精确正规形，且半权对Gram边为单位。** [全mean/半权对边原节点返回](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-two-half-weights-four-mean-normal-form-and-half-pair-edge-unit.md)：四条完整E的未取商身份与正逆恢复给E↔M/T/Y/Q；CD0付η0，保ρ²=Δ全部两根及四cross零边。完整N二次型、四行坐标和全部Pi/Ni逐项显示，八原H/C同点给R6及HE5，先由R6(1/6)付H，再以保度模5完整Euclid证明固定QQ11阶det非零并adj返1。CD/η真unit，整族仍开；原二阶头结论独立保，无数学执行。
