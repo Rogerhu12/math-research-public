@@ -1,0 +1,380 @@
+{
+  "schema": "visible-flex-two-complete-natural-originals-v1",
+  "created_utc": "2026-11-29 20:43:34 UTC",
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "originals": [
+    {
+      "name": "R894actual90",
+      "official_jobs": {
+        "total_count": 1,
+        "jobs": [
+          {
+            "id": 141477895455,
+            "run_id": 46304899013,
+            "workflow_name": "visible-flex R894 exact unpaid top84 energy-cell continuation",
+            "head_branch": "main",
+            "run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/46304899013",
+            "run_attempt": 1,
+            "node_id": "CR_kwDOVt5L2s8AAAAg8L1dHw",
+            "head_sha": "7796edd92d24e44438208d0a33d7ff64522a5d73",
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/jobs/141477895455",
+            "html_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46304899013/job/141477895455",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-11-29T20:09:35Z",
+            "started_at": "2026-11-29T20:09:37Z",
+            "completed_at": "2026-11-29T20:18:29Z",
+            "name": "research",
+            "steps": [
+              {
+                "name": "Set up job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 1,
+                "started_at": "2026-11-29T20:09:38Z",
+                "completed_at": "2026-11-29T20:09:40Z"
+              },
+              {
+                "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 2,
+                "started_at": "2026-11-29T20:09:40Z",
+                "completed_at": "2026-11-29T20:09:54Z"
+              },
+              {
+                "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 3,
+                "started_at": "2026-11-29T20:09:54Z",
+                "completed_at": "2026-11-29T20:10:01Z"
+              },
+              {
+                "name": "Prepare the pinned flat artifact uploader",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 4,
+                "started_at": "2026-11-29T20:10:01Z",
+                "completed_at": "2026-11-29T20:10:02Z"
+              },
+              {
+                "name": "Verify every bound Python source and transitive local import",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 5,
+                "started_at": "2026-11-29T20:10:02Z",
+                "completed_at": "2026-11-29T20:10:03Z"
+              },
+              {
+                "name": "Install the original pinned scientific runtime before reading native arrays",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 6,
+                "started_at": "2026-11-29T20:10:03Z",
+                "completed_at": "2026-11-29T20:10:10Z"
+              },
+              {
+                "name": "Restore the original complete 84-binding world and both full trees",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 7,
+                "started_at": "2026-11-29T20:10:10Z",
+                "completed_at": "2026-11-29T20:13:53Z"
+              },
+              {
+                "name": "Check both rules and measure the complete physical top-circle response",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 8,
+                "started_at": "2026-11-29T20:13:53Z",
+                "completed_at": "2026-11-29T20:16:36Z"
+              },
+              {
+                "name": "Retain original full-cap bytes, test solutions and the charged complete-cell frontier",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 9,
+                "started_at": "2026-11-29T20:16:36Z",
+                "completed_at": "2026-11-29T20:18:25Z"
+              },
+              {
+                "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 17,
+                "started_at": "2026-11-29T20:18:25Z",
+                "completed_at": "2026-11-29T20:18:25Z"
+              },
+              {
+                "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 18,
+                "started_at": "2026-11-29T20:18:25Z",
+                "completed_at": "2026-11-29T20:18:25Z"
+              },
+              {
+                "name": "Complete job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 19,
+                "started_at": "2026-11-29T20:18:25Z",
+                "completed_at": "2026-11-29T20:18:25Z"
+              }
+            ],
+            "check_run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/check-runs/141477895455",
+            "labels": [
+              "ubuntu-24.04"
+            ],
+            "runner_id": 1000014512,
+            "runner_name": "GitHub Actions 1000014512",
+            "runner_group_id": 0,
+            "runner_group_name": "GitHub Actions"
+          }
+        ]
+      },
+      "official_artifacts": {
+        "artifacts": [
+          {
+            "id": 15326964328,
+            "name": "visible-r894-actual-top84-original-energy-cell-continuation-46304899013-1",
+            "size_in_bytes": 2597079308,
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15326964328",
+            "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15326964328/zip",
+            "expired": false,
+            "created_at": "2026-11-29T20:18:25Z",
+            "expires_at": "2026-12-29T20:16:39Z",
+            "updated_at": "2026-11-29T20:18:25Z",
+            "digest": "sha256:9a9cec9727373cf784657e24d31b5d44e486f5f9486dcd1ef03fb39dd98099c4",
+            "workflow_run": {
+              "id": 46304899013,
+              "repository_id": 1457408986,
+              "head_repository_id": 1457408986,
+              "head_branch": "main",
+              "head_sha": "7796edd92d24e44438208d0a33d7ff64522a5d73"
+            }
+          }
+        ]
+      },
+      "native": {
+        "path": "computations/r894-actual90-complete-original-energy-cell-continuation-return-20261129.json",
+        "blob": "2a1c9f83c573793be9940583467d2bcfe97cff55",
+        "bytes": 6633,
+        "sha256": "0a3b59f083ef285b6473fda61e5b75be2fb078e3793aadfa9cb8768c18d6aa80"
+      },
+      "first_log": {
+        "path": "computations/r894-actual90-complete-original-energy-cell-continuation-return-20261129-first-complete-natural-log.log",
+        "blob": "ae52d9c4603d4c828f53ac2df281a211678f6839",
+        "bytes": 381085,
+        "sha256": "a5511cd05af7de58642e691e057fd6138ec310d7ff43d63eda1679dfc961cc2d"
+      },
+      "actual": {
+        "path": "topics/visible-flex-new-mechanism/computations/request-r894-actual-top84-natural-energy-cell-continuation-20261129.json",
+        "blob": "3b452738761574a6575ac3980f8ba81321bc992f",
+        "bytes": 22118,
+        "sha256": "d64fd6863baf2202f1b250b2d76d4c1c568e9256b845a4fff73612c61b55ce42"
+      },
+      "actual_publication": {
+        "run_id": "46304874555",
+        "staged_branch": "astra-8cdb3418-r894-actual90-and-four-entire-natural-returns",
+        "started_at": "2026-11-29 20:09:24 UTC",
+        "scientific_evaluations": 0,
+        "rounds": [
+          {
+            "before": "72a1b792fb88dbe8f2174f91409f0b53c547292d",
+            "after_actual_pull": "72a1b792fb88dbe8f2174f91409f0b53c547292d",
+            "public_utc": "2026-11-29 20:09:29 UTC",
+            "public_readme_blobs": {
+              "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+              "topics/visible-flex-new-mechanism/README.md": "d0432faff569c8e9af7ed4809847e12880976c11"
+            },
+            "private_after_actual_pull": "dfdf6bab1620158147412092e7f373fcd4b0edfb",
+            "private_utc": "2026-11-29 20:09:29 UTC",
+            "private_root_blob": "1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a",
+            "queue_current_session_ongoing": true
+          }
+        ],
+        "pushed": true,
+        "staged_commit": "72a1b792fb88dbe8f2174f91409f0b53c547292d",
+        "pushed_commit": "7796edd92d24e44438208d0a33d7ff64522a5d73",
+        "completed_at": "2026-11-29 20:09:31 UTC"
+      },
+      "natural_complete_before_unique_first": true,
+      "all_original_operands_and_costs_retained": true,
+      "topic_complete": false
+    },
+    {
+      "name": "R906actual177-full-metadata",
+      "official_jobs": {
+        "total_count": 1,
+        "jobs": [
+          {
+            "id": 141481088097,
+            "run_id": 46305917207,
+            "workflow_name": "R906 complete first deeper-shell checkpoint and all 9713 operands",
+            "head_branch": "main",
+            "run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/46305917207",
+            "run_attempt": 1,
+            "node_id": "CR_kwDOVt5L2s8AAAAg8O4UYQ",
+            "head_sha": "75c2c8fe97b8189d68c082e8d85237e861505011",
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/jobs/141481088097",
+            "html_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46305917207/job/141481088097",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-11-29T20:20:11Z",
+            "started_at": "2026-11-29T20:20:14Z",
+            "completed_at": "2026-11-29T20:23:31Z",
+            "name": "receive",
+            "steps": [
+              {
+                "name": "Set up job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 1,
+                "started_at": "2026-11-29T20:20:15Z",
+                "completed_at": "2026-11-29T20:20:17Z"
+              },
+              {
+                "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 2,
+                "started_at": "2026-11-29T20:20:17Z",
+                "completed_at": "2026-11-29T20:20:21Z"
+              },
+              {
+                "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 3,
+                "started_at": "2026-11-29T20:20:21Z",
+                "completed_at": "2026-11-29T20:20:28Z"
+              },
+              {
+                "name": "Verify the original receiver and install its exact array reader",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 4,
+                "started_at": "2026-11-29T20:20:28Z",
+                "completed_at": "2026-11-29T20:20:31Z"
+              },
+              {
+                "name": "Verify every original member and every scientific array and fee",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 5,
+                "started_at": "2026-11-29T20:20:31Z",
+                "completed_at": "2026-11-29T20:23:26Z"
+              },
+              {
+                "name": "Preserve complete fee and member indexes with native originals",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 6,
+                "started_at": "2026-11-29T20:23:26Z",
+                "completed_at": "2026-11-29T20:23:28Z"
+              },
+              {
+                "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 11,
+                "started_at": "2026-11-29T20:23:28Z",
+                "completed_at": "2026-11-29T20:23:28Z"
+              },
+              {
+                "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 12,
+                "started_at": "2026-11-29T20:23:28Z",
+                "completed_at": "2026-11-29T20:23:28Z"
+              },
+              {
+                "name": "Complete job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 13,
+                "started_at": "2026-11-29T20:23:28Z",
+                "completed_at": "2026-11-29T20:23:28Z"
+              }
+            ],
+            "check_run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/check-runs/141481088097",
+            "labels": [
+              "ubuntu-24.04"
+            ],
+            "runner_id": 1000014522,
+            "runner_name": "GitHub Actions 1000014522",
+            "runner_group_id": 0,
+            "runner_group_name": "GitHub Actions"
+          }
+        ]
+      },
+      "official_artifacts": {
+        "artifacts": [
+          {
+            "id": 15327703998,
+            "name": "r906-complete-original-177-administration-46305917207-1",
+            "size_in_bytes": 3129996,
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15327703998",
+            "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15327703998/zip",
+            "expired": false,
+            "created_at": "2026-11-29T20:23:28Z",
+            "expires_at": "2026-12-29T20:23:26Z",
+            "updated_at": "2026-11-29T20:23:28Z",
+            "digest": "sha256:028e0952aaf8ebb6ff18c6b0df44721e34039460ca5d7c3a323dc0a5e30b636b",
+            "workflow_run": {
+              "id": 46305917207,
+              "repository_id": 1457408986,
+              "head_repository_id": 1457408986,
+              "head_branch": "main",
+              "head_sha": "75c2c8fe97b8189d68c082e8d85237e861505011"
+            }
+          }
+        ]
+      },
+      "native": {
+        "path": "computations/r906-actual177-complete-9713-operands-and-original-checkpoint-metadata-20261129.json",
+        "blob": "1dec8bb9f5acc1c64f9278bdced05226a09a66fc",
+        "bytes": 4746,
+        "sha256": "8090ba59361a69a959a4582a1e77835ac46e735a4092538420b87b651c5d5ffa"
+      },
+      "first_log": {
+        "path": "computations/r906-actual177-complete-9713-operands-and-original-checkpoint-metadata-20261129-first-complete-natural-log.log",
+        "blob": "23328f870c526a8f01f462798f07fdd448e46f23",
+        "bytes": 27658,
+        "sha256": "8b1e02cb82eb4900aebcf618a4e0e07b0c8fdf0f9bba6e611f7ce87b92e78928"
+      },
+      "sources_publication": {
+        "run_id": "46305887830",
+        "staged_branch": "astra-8cdb3418-three-material-actuals-r805143-sources-and-r906177-whole-metadata",
+        "started_at": "2026-11-29 20:19:59 UTC",
+        "scientific_evaluations": 0,
+        "rounds": [
+          {
+            "before": "49b3b098b9c0c56e12468fdc375dc96103f4784f",
+            "after_actual_pull": "49b3b098b9c0c56e12468fdc375dc96103f4784f",
+            "public_utc": "2026-11-29 20:20:04 UTC",
+            "public_readme_blobs": {
+              "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+              "topics/visible-flex-new-mechanism/README.md": "d0432faff569c8e9af7ed4809847e12880976c11"
+            },
+            "private_after_actual_pull": "5aa890234e7014cac2097f9005864a99bd4d95d7",
+            "private_utc": "2026-11-29 20:20:06 UTC",
+            "private_root_blob": "1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a",
+            "queue_current_session_ongoing": true
+          }
+        ],
+        "pushed": true,
+        "staged_commit": "49b3b098b9c0c56e12468fdc375dc96103f4784f",
+        "pushed_commit": "75c2c8fe97b8189d68c082e8d85237e861505011",
+        "completed_at": "2026-11-29 20:20:07 UTC"
+      },
+      "natural_complete_before_unique_first": true,
+      "scientific_evaluations": 0,
+      "all_9713_units_and_arrays_verified": true,
+      "topic_complete": false
+    }
+  ]
+}
