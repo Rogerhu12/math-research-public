@@ -119,10 +119,18 @@ def main():
     p.add_argument("--level-dir",type=Path)
     p.add_argument("--spans",type=int,default=18)
     p.add_argument("--directions",type=int,default=48)
+    p.add_argument("--peak-steps",type=int,default=0)
+    p.add_argument("--nested-steps",type=int,default=0)
+    p.add_argument("--nested-peak-steps",type=int,default=0)
+    p.add_argument("--top",type=int,default=3)
+    p.add_argument("--early",type=Path);p.add_argument("--cap-box",type=Path)
     replay=module(HERE/"3f95_short_arc_frozen_ports.py")
     replay.arguments(p)
     o=p.parse_args()
     if not 4<=o.spans<=72 or not 12<=o.directions<=180:raise ValueError("Invalid fitting grid")
+    if min(o.peak_steps,o.nested_steps,o.nested_peak_steps)<0 or o.top<1:raise ValueError("Invalid actual solve counts")
+    if (o.peak_steps or o.nested_steps) and (o.early is None or o.cap_box is None):
+        raise ValueError("Actual geometry-constrained continuation needs its full receiving-cap budget")
     base=module(o.baseline_scripts/"3f95_short_arc_gentle_r349.py")
     prev=module(HERE/"3f95_short_arc_gentle_fixed_continue.py")
     design,arc,proj=base.design,base.arc,base.proj
@@ -171,13 +179,15 @@ def main():
     tid=proj.identity(dict(previous=old,physical=d,rotation=phi,donor=donor,incoming=incoming,
         previous_packet=arc.hashfile(packet),fit_field=arc.hashfile(field),source=arc.hashfile(Path(__file__)),
         spans=o.spans,support=base.metric.WIDTH,controls=design.arrsha(controls)))
+    changed=bool(np.any(controls))
+    if not changed:tid=old
     o.out.mkdir(parents=True,exist_ok=False)
     new_g=g*basis.factors(tc,controls)
     saved=design.save_field(o.out,"radial-minimax-metric",controls=controls,spans=o.spans,width=base.metric.WIDTH,
         old_packet=arc.hashfile(packet),old_target=old,field_sha=arc.hashfile(field),space=sp,
         physical=d,rotation=phi,donor=donor,target_sha=tid,t=tc,g=new_g)
     report=dict(schema="two-independent-compact-C2-radial-minimax-factors-v1",source=arc.hashfile(Path(__file__)),
-        old_target=old,new_target=tid,old_packet=arc.hashfile(packet),new_packet=saved["sha"],field=arc.hashfile(field),
+        old_target=old,new_target=tid,distinct_metric=changed,old_packet=arc.hashfile(packet),new_packet=saved["sha"],field=arc.hashfile(field),
         coefficients=design.arrsha(x),factor_sha=design.arrsha(controls),radius_spans=o.spans,controls_each=basis.inner,
         rayleigh_directions=o.directions,additive_lp_optimum=slack,physical=d,incoming=incoming,
         beta=best["fraction"],observations=obs,old_common=design.arrsha(g),new_common=design.arrsha(new_g),
@@ -185,6 +195,38 @@ def main():
         scope="New target design for the same true 96-resolution shape. Spectral observations are sampled.")
     with (o.out/"receipt.json").open("x") as fd:json.dump(report,fd);fd.write("\n")
     print(json.dumps(report),flush=True)
+    if not changed or not (o.peak_steps or o.nested_steps):return
+    common_module=module(HERE/"3f95_short_r349_common_receiver.py")
+    box,cap=common_module.cap_budget(o.cap_box,o.early)
+    if (not box["cut_by_restriction"][0]<=d[0]<=box["cut_by_restriction"][1]
+        or not box["lambda"][0]<=d[1]<=box["lambda"][1] or not box["height"][0]<=d[2]<=box["height"][1]):
+        raise ValueError("Original cap placement does not lie inside the supplied true cap box")
+    cap=dict(cap,L=d[3])
+    common=(tc,proj.common_grid(ports)[1])
+    design.target_frozen=lambda port,dd,ts,ff,xx: base.metric.target(design,port,dd,ts,ff,xx)*basis.factors(ts,controls)
+    proj.metric_id=lambda port,ff,xx,mode:tid
+    if not np.array_equal(new_g,design.target_frozen(ports,d,tc,*frozen)):raise ValueError("New target identity mismatch")
+    stage=proj.Stage(ports,cap,sp,o.out/"fixed-96",common,frozen)
+    old_obs=proj.compact(design.observe(stage.common,x,stage.fixed[1],cap))
+    proj.emit("radial_metric_true_start",target=tid,field_sha=arc.hashfile(field),true_old_shape_new_g=old_obs)
+    if o.peak_steps:
+        mm=module(HERE/"3f95_short_arc_frozen_spectral.py")
+        x,row=mm.refine(proj,stage,x,o.peak_steps,o.top)
+        if row["target_sha"]!=tid or row["common_target_sha"]!=design.arrsha(new_g):
+            raise ArithmeticError("The two radial metric factors changed")
+        proj.emit("radial_metric_96",target=tid,selected=row,original_seams=proj.seam(ports,sp,x,common[1]))
+    if o.nested_steps:
+        nested=module(HERE/"3f95_short_arc_nested_level.py")
+        item=nested.continue_level(proj,ports,cap,sp,x,common,frozen,o.out/"fixed-192",
+                                   o.nested_steps,o.nested_peak_steps,o.top)
+        if item is None:
+            proj.emit("radial_metric_192_without_improvement",target=tid)
+        else:
+            y,row=item
+            if row["target_sha"]!=tid or row["common_target_sha"]!=design.arrsha(new_g):
+                raise ArithmeticError("The new target changed during exact radial nesting")
+            proj.emit("radial_metric_192",target=tid,selected=row,
+                 original_seams=proj.seam(ports,(192,42),y,common[1]))
 
 
 if __name__=="__main__":
