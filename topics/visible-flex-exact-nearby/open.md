@@ -171,3 +171,5 @@ ASQ25-FIX46259882161/1、ASQ28原序927×4192与两新高源、GAUGE≤64和MATR
 **R150-ROBIN64**：已付high65/mean/far块实消后，真实64外Robin端算子距p*I<2.525e−6、逆<7.00013；物理频率4剩余scalar>.14285461，非far低体→这64行<.006179且真端flux有符号界。保真实trace等式，任意lifting须付径向导数/体残差；正radial及负waist全逆未授。
 
 **R150-NP-YAML-FIX**：NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0科学目标；只改folded YAML scalar，science70f8569…、owner897d7d…与原输入不变，再执行未启动的739窗新目标。
+
+**R150-WAISTCOER已证明**：[完整证明](results/R150-nonlinear-genuine-waist-mean-and-all-frequency-odd-trace-coercivity.md)。真quarter frame/position下，λ=−a/Πv，.970Q(u)≤λ−1≤1.059Q(u)，Q=(1/4)Σa_j²/(16j²−1)，保全部高频；Πv=−a当且仅当真腰u≡0。该mean在平腰的一阶导数为零，不能冒充可逆线性奇行；尚须与原phase/外端/fixedmetric联合实选。
