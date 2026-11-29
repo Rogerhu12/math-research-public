@@ -325,3 +325,5 @@
 - [R892｜完整三分量共同度量、冻结后真三Gram导与全局两速度锥；完整形变求解仍开](results/R892-whole-cap-three-component-metric-fitting-and-frozen-clock-cones.md)
 
 - [R893｜新静肩全部法球与条件整壳直径；活动环全Gram、混合接触和宏观运动仍待解](results/R893-a-larger-stationary-shoulder-and-whole-shell-diameter.md)
+
+- [R894：整个真帽面的容量坐标、自由共同材料与两端硬接合](results/R894-capacity-on-the-entire-physical-cap-and-a-free-double-marked-material.md)
