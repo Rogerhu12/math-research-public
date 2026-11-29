@@ -295,3 +295,5 @@
 - [R879｜同一 R877 真材料、两份已完成非轴空间位形、原矩阵精确复用条件与完整物理求解源（闭壳资格尚未通过）](results/R879-a-registered-extended-material-on-two-retained-nonaxisymmetric-Enneper-shells.md)
 
 - [R880 — Two-arc reach tests for four actual R860/R862 materials and their real stationary chords](results/R880-two-arc-reach-certificates-for-the-actual-R860-and-R862-materials.md)
+
+- [R882 — Exact reach from opposite-side balls, actual flat-foot clearance and continuous near-pair bounds](results/R882-opposite-side-rolling-balls-and-the-required-clearance-above-a-marked-flat-bottom.md)
