@@ -407,3 +407,5 @@
 - [R961](R961-a-mirror-symmetric-closed-donor-and-a-full-third-order-deformation-on-one-endpoint-metric.md)：镜像闭donor同时支付八系数与半圈两空间周期，并用实际有限横截扰动去全部自交；真实128 signed profile控制闭合完整cubic ruling和angular范围。一个固定初g上的三Gram误差降到Oε4，真端像非全等，未付收敛或宏观。
 
 - [R962](R962-two-whole-periodic-flat-cylinders-match-the-moving-saddle-face-to-one-free-crown.md)：两完整周期平柱以真实unrolling和各六Plucker控制匹配活动鞍面到同一浮动冠；rectifying方程给全材料g和全位姿周期，右侧全宏观可控，左侧大相只付浸入/弦余量。全大相嵌入/reach与中弯两翼metric仍欠。
+
+- [R963](R963-a-closed-characteristic-response-with-a-physical-common-first-order-offset.md)：固定物理common offset产生完整闭特征算子；真实六权dual与compact profile令其化为有一clamped核的加权二阶方程，Pöschl–Teller正交补实际谱隙157和两边界投影逆明确。只付有限quartic重分配，未据逆宣称固定ε全非线性成功。
