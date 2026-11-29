@@ -37,7 +37,7 @@ The second and third counts are exactly four times the preceding unresolved coun
 
 On $[.72,1]$ **both** actual spline corrections vanish identically, so that whole subdomain and its endpoint jets are precisely the original $34ed$ h24, with the same true R330 mouth. The R336 exterior proof applies pointwise. No geometry of the historical $73c8$ inner layer or $99958$ outer layer is needed there. The exact outside collar, caps, central surface, arm attachments and real arms also have the same identities as R336/R340. The positive-support normal-offset covering argument and real arm tangent-ball separation of [the original two-layer proof](2026-11-29-3f95-strong-signed-and-normal-closed-refinements.md) therefore apply over the whole phase interval, with the new interval bounds above. For this actual new closed $C^2$ family,
 $$
-D\le3.759,\qquad \inf_t\operatorname{reach}(F_t(M))\ge.113,qquad
+D\le3.759,\qquad \inf_t\operatorname{reach}(F_t(M))\ge.113,\qquad
 \operatorname{diam}(H)>1.45957,\qquad
 \delta_{\rm hold}/D>.2057,\qquad \delta_{\rm E}/D>.0607.
 $$
