@@ -525,3 +525,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1067 §139：同一288标记商中的原首行与倒数曲率
 
 完整原1728标记按μ6给同一288点代数和固定泛函；真LT参数的全盘Lagrange/Lucas给 P₁ 与三个倒数母量的精确关系，保同一点 X²、平方根比及实际 q-Frobenius。全函数环的次数/极排除自由标量重造，但原有限商中的关系仍待从坏条件支付。 [同编号全文](../results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)。
+
+### R1067§140：原倒数中间区的两种真δ原函数
+
+原惰性与完全分裂普通素分别得到K_mid、K_+的精确微分及N′全标记值；惰性N5/N保留外Frobenius及固定全和补偿，普通原真同源Γ读取同一系数。原坏到这些值为零尚未证明。 [同编号全文](../results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)。

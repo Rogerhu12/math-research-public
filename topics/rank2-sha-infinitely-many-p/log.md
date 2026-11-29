@@ -615,3 +615,9 @@ R1067§138非FF后立即实际pull --rebase：公共已读ab72100a05c6636a7bd054
 R1067§139非FF后立即实际pull --rebase：公共已读47f4c58a7ea0e1255e0e84110450a8afd2bce81f（2026-11-29 01:19:44 UTC），根/本题README diff为空；更新本次未发布提交并重推。
 
 R1067§139非FF后立即实际pull --rebase：公共已读b1f92e41863ede5faf6327ef8c41a46db385454e（2026-11-29 01:19:55 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 01:26:20 UTC：R1067§140：原倒数中间区的两种真δ原函数
+
+完整审核二项三个区间、原中央抵消、δ两点极阶与O项；同时保存普通对照，避免跨素型或把导数值替代带权原函数值。原通常全Sha主桥仍未付。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R1067 section 140 original reciprocal middle primitives非FF后立即实际pull --rebase：公共已读2f8f5f7a0769f6241554789807b73aa4eeebdd46（2026-11-29 01:26:43 UTC），根/本题README diff为空；更新本次未发布提交并重推。

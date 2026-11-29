@@ -12,7 +12,7 @@
 
 ## 实际同步与环境
 
-- 最新实际pull --rebase：公开01:19:55 UTC/main b1f92e41863ede5faf6327ef8c41a46db385454e（2026-11-29），私库01:17:29 UTC/main 6c4875ef09bbb00c29b70df6eccf037e1b29eef9（2026-11-29）。
+- 最新实际pull --rebase：公开01:26:43 UTC/main 2f8f5f7a0769f6241554789807b73aa4eeebdd46（2026-11-29），私库01:25:53 UTC/main 1709062ab8f68f635ce98cfe4badaf3faf54e832（2026-11-29）。
 - 四README blobs依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff均空，QUEUE认领保持。
 两库blob:none/depth1/sparse；public检出本题及.github/workflows，private检出README/QUEUE/本题README。.git指工作区rank2-{public,private}-git-metadata-20261128-persistent；勿手删packs/metadata。写文件先临时全写再原子替换。磁盘曾反复暂满；只清过本会话经逐SHA相同的恢复检出副本，独有备份保留，index.version4仅压索引。最新失败的index-pack未计pull成功，空间恢复后已实际重拉。API不等于pull，恢复记录见[notes](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 
@@ -24,12 +24,12 @@ strict余秩s−1，s=2+t；fullSha无限的t为正偶数。有限⇔strict当�
 
 前卷[§§74–97](results/R1067-original-signed-kummer-specialization-and-finite-power-tests.md)96170B、[§§98–111](results/R1067-original-global-derived-classes-and-exact-tate-readers.md)93738B勿追加；[§§112–120](results/R1067-original-fixed-source-arithmetic-and-divided-power-traces.md)、[§§121–127](results/R1067-original-ordinary-witt-traces-and-mixed-serre-tate.md)保全Witt/ST/2δ/严格窗。第二严格窗、第四Witt只回旧矩；17差分逆的新分母及Gevrey多重阶乘未付。
 
-[§§128–139](results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)：
+[§§128–140](results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)：
 - 原两变量ν保真CM相位、半线性、未分歧因子；坏给全部低中央log矩零。真Miller为整pⁿ次幂，Fay/g_p/纯étale半字符保持。§133固定L_X,p以本原字符+Brumer非零，但只读ζf−U₂/2负一次矩，不能代中央导数。
 - §134 h=(y−1)/(y+1)的2δ十二标记只一列，原参考=12ω²(c²−[c]*)eτh(S₀+Q)。真局部商0→Λ₂r→P→Λ₂→0；D(0)/[V]D读一次/混合类有限坐标，PT另读singular。signed轴仅本节(17/p)=1范围。
 - §§135–137完整BV保Weil相位、Witt代入、双嵌入及外系数。全X、Z<q的真LT/Lucas给八项；给定BV3五低零，三单槽/三二次关系⇔实际j2,k1六当地Kummer行零，不能升为全域/高k。103完整平滑保留。
 - §138两高槽化H^(p−1)KLU₃/H^(p−2)L²U₂全迹，再清分母得固定5+5项序列；坏各只多一位。二次关系保全F₁–F₄。
-- §139同一1728本原点/μ6的288商给P₁=V^d S_(d−1)(1/V)、T_p=V^−d P₁(1/V)；N′/N5/N用原同一泛函读T_p/V^qT_p/D^qT_p。实际q-Frob与平方根比全保。全函数环无标量线性重造，不排有限商原源关系；该关系尚未付。
+- §139同一1728本原点/μ6的288商给P₁=V^d S_(d−1)(1/V)、T_p=V^−d P₁(1/V)；N′/N5/N用原同一泛函读T_p/V^qT_p/D^qT_p。实际q-Frob与平方根比全保。全函数环无标量线性重造，不排有限商原源关系；该关系尚未付。 §140中间区给惰性DK_mid=d_n(1−x^−((p+1)/2))、普通DK_+=−d_n(x−x^−(3n+2))，完整带权N′保外Frob及N5/N补偿；原坏到中间值零仍缺。
 
 ## 曲率与真实邻接：R1073
 
