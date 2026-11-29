@@ -273,3 +273,5 @@
 - [R870 — All one-sided Enneper rim jets; a genuinely compatible positive inner material collar and full world/control jets](results/R870-all-one-sided-Enneper-rim-jets-and-a-compatible-inner-metric-collar.md)
 
 - [R871 — Four localized smooth nonanalytic isometric Enneper bendings with the entire inner disk fixed and true outer six-jet traces](results/R871-four-localized-isometric-Enneper-bendings-with-the-entire-inner-disk-fixed.md)
+
+- [R862 — First natural full-world schedule: all three complete independent differential checks remain unverified; full original costs and native objects](results/R862-first-natural-full-world-schedule-and-all-three-independent-differential-checks.md)
