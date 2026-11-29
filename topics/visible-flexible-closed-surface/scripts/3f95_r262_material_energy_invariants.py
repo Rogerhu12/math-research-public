@@ -111,11 +111,15 @@ def integrate(t,u,V,U,g,L,modes):
 def stage_diagnostic(proj,stage,x,modes):
     if not 1<=modes<=36 or stage.frozen is None:
         raise ValueError('Need a fixed physical bridge and one to 36 trace frequencies')
+    planar=proj.module('3f95_r262_planar_axis_length')
+    fixtures=planar.self_test()
     reports=[]
     for model,g in zip((stage.train,stage.common),stage.fixed):
-        V,U=[v.reshape(*model.shape,3) for v in model.jets(x,[(1,0),(0,1)])]
-        reports.append(integrate(model.t,model.u,V,U,g,float(proj.D[3]),modes))
-    return dict(physical_coefficient_sha=proj.design.arrsha(x),
+        P,V,U=[v.reshape(*model.shape,3) for v in model.jets(x,[(0,0),(1,0),(0,1)])]
+        row=integrate(model.t,model.u,V,U,g,float(proj.D[3]),modes)
+        row['planar_port_length']=planar.endpoints(P,V,model.t,g,float(proj.D[3]),.113)
+        reports.append(row)
+    return dict(planar_fixture=fixtures,physical_coefficient_sha=proj.design.arrsha(x),
                 source_grids=[stage.train_grid,stage.common_grid],measurements=reports,
                 sector='closed [0,pi/3], radial edges fixed pointwise, angular sides setwise',
                 grid_and_quadrature_certified=False)
