@@ -58,6 +58,8 @@ class Endpoints:
         self.rm=[(i,3*j) for i in range(3) for j in range(q.shape[-1]) if i!=1 or j]
         self.rc=np.stack([q[:,i,k//3] for i,k in self.rm],axis=1)
         self.cs=[self.core.coefficients([upper.L],j)[0] for j in range(3)]
+        # All bridge evaluations use only terminal spectra and the inlet curve.
+        self.core.spectrum=None
         self.state_sha=hashlib.sha256(Path(state).read_bytes()).hexdigest()
         self.port_sha=hashlib.sha256(Path(port).read_bytes()).hexdigest()
         self.cache={}
@@ -104,12 +106,12 @@ def turn_matrix(rad,ang):
 
 
 class Field:
-    def __init__(self,ends,t,u,spans,nmode,length,order=80):
+    def __init__(self,ends,t,u,spans,nmode,length,order=80,operator=True):
         self.t,self.u=t,u
         self.shape=(len(t),len(u))
         modes=[(i,3*j) for j in range(nmode+1) for i in range(3) if i!=1 or j]
         self.nn=radial(t,spans,0).shape[1]*len(modes)
-        self.base={};self.mat={}
+        self.base={};self.mat={};self.factors={};self.operator=operator
         left,right=ends.left(u),ends.right(u)
         dm,dc=ends.incoming_modes(order)
         freq=np.asarray(dm)[:,1]
@@ -134,11 +136,22 @@ class Field:
             envelope-=short@(dc*powers[:,None])
             block+=np.einsum('tk,uck->tuc',envelope,angular(dm,u,b))
             self.base[a,b]=(block/length**a).reshape(-1,3)
-            self.mat[a,b]=turn_matrix(radial(t,spans,a)/length**a,angular(modes,u,b))
+            rad=radial(t,spans,a)/length**a
+            ang=angular(modes,u,b)
+            self.factors[a,b]=(rad,ang)
+            if operator:self.mat[a,b]=turn_matrix(rad,ang)
         self.center=kron(eye(len(t)),csr_matrix(np.eye(len(u))-np.full((len(u),len(u)),1/len(u))),format='csr')
 
     def jets(self,x,keys):
-        return [self.base[key]+np.column_stack([a@x for a in self.mat[key]]) for key in keys]
+        result=[]
+        for key in keys:
+            if self.operator:
+                extra=np.column_stack([a@x for a in self.mat[key]])
+            else:
+                rad,ang=self.factors[key]
+                extra=np.einsum('tk,uck->tuc',rad@x.reshape(rad.shape[1],-1),ang,optimize=True).reshape(-1,3)
+            result.append(self.base[key]+extra)
+        return result
 
     def metric(self,x):
         v,u=self.jets(x,[(1,0),(0,1)])
@@ -240,7 +253,7 @@ def main():
         t=np.r_[0,(np.arange(nt)+(.347 if shifted else .5))/nt,1.]
         nu=na+int(shifted)*16
         u=(np.arange(nu)+(.631 if shifted else .5))*np.pi/(3*nu)
-        return Field(ends,t,u,a.spans,a.modes,a.length)
+        return Field(ends,t,u,a.spans,a.modes,a.length,operator=not shifted)
     field=make(False);test=make(True)
     def load_values(path):
         with np.load(path) as z:
@@ -270,7 +283,7 @@ def main():
         gu=(np.arange(181)+.5)*np.pi/(3*181)
         rows=[]
         for start in range(0,len(f.t),8):
-            old=Field(ends,f.t[start:start+8],gu,sp,mo,a.length)
+            old=Field(ends,f.t[start:start+8],gu,sp,mo,a.length,operator=False)
             e,_,g=old.metric(y)
             rows.append(np.stack([q.reshape(old.shape).mean(axis=1) for q in (e,g)],axis=1))
         values=np.concatenate(rows)
@@ -306,3 +319,4 @@ def main():
 
 if __name__=="__main__":
     main()
+
