@@ -44,3 +44,5 @@ R876 finiteowns smoothpositiveC²clock/C³preparation/fullcontinuoussamephysical
 R873bidirectionalcompleteimagecertificate actual96653f23…; R865minimumwidthidealnote11967671…6029 rootpending. SmallE3bound only, currentnativePLmetricfailed. Overallglobalclosedconstructioncontinues.
 
 R877实际1826新单元/0原重算，两条真实曲率门均严格拒绝原R858冻结g的reach要求。完整新角桥材料也已返回。停止把原R861同g续算当达标候选，完整原物理场转入R879新g；R878继续真实非轴外片与整圈接合。R862/R876的标记外圈半径不同，须核自己的几何预算。
+
+R878六节完成：实际binary外帽的非轴解以明确解析带预算穿过半径折返、正负曲率与平锥；位置/周期/六迹来自同一硬框。新切口s_c>1.312满足全角弦长余量>.20，已构造外部+静止片D<2.21；末1/4外桥及深帽至核心有统一法球净空。全中央匹配与全壳reach仍继续，未声明闭壳完成。

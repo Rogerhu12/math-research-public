@@ -289,3 +289,5 @@
 - [R877：真实两弧C²曲率预算与同一固定角度积分的新材料](results/R877-a-two-arc-curvature-budget-at-the-first-positive-Enneper-latitude.md)
 
 - [R877：实际两弧严格排除原冻结材料、完整新角桥材料区间返回](results/R877-natural-strict-two-arc-budget-and-new-fixed-material-return.md)
+
+- [R878：同一新材料的真实非轴外部、两折返发展与整圈接合余量](results/R878-a-genuine-nonaxisymmetric-marked-exterior-across-two-radius-folds.md)
