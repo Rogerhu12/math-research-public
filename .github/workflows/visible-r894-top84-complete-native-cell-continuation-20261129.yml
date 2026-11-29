@@ -1,0 +1,157 @@
+name: visible-flex R894 exact unpaid top84 energy-cell continuation
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-new-mechanism/computations/request-r894-actual-top84-natural-energy-cell-continuation-20261129.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r894-complete-top84-natural-cell-continuation
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 110
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py
+            /topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+            /topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py
+            /topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py
+            /topics/visible-flex-new-mechanism/computations/r851-actual18-complete-natural-field-and-fixed-source-levels-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r877-actual-two-arc-and-long-negative-shoulder-20261129.json
+            /topics/visible-flex-new-mechanism/results/R885-a-complete-marked-mirror-cylinder-seed-with-a-global-normal-tube.md
+            /topics/visible-flex-new-mechanism/scripts/r885_true_parallel_cap_world_and_polar_registration.py
+            /topics/visible-flex-new-mechanism/scripts/r885_full_material_chart_and_cartesian_six.py
+            /topics/visible-flex-new-mechanism/scripts/r885_whole_closed_shell_and_budget_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r885_registered_full_shell_mesh_and_fixed_hold.py
+            /topics/visible-flex-new-mechanism/scripts/r885_complete_named_scientific_operands.py
+            /topics/visible-flex-new-mechanism/scripts/r885_actual_full_shape_and_material_surface.py
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r885-full-closed-shell-material-and-shape-science.md
+            /topics/visible-flex-new-mechanism/computations/r885-full-marked-mirror-cylinder-material-and-shape-20261129.json
+            /.github/workflows/visible-r885-full-marked-mirror-cylinder-material-and-shape-20261129.yml
+            /topics/visible-flex-new-mechanism/results/R888-a-displaced-asymmetric-oval-cylinder-with-globally-thick-marked-caps.md
+            /topics/visible-flex-new-mechanism/scripts/r888_displaced_oval_and_true_offset_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r888_full_displaced_cap_material_and_shape.py
+            /topics/visible-flex-new-mechanism/scripts/r888_displaced_cap_whole_shell_and_pi_witness.py
+            /topics/visible-flex-new-mechanism/scripts/r888_displaced_full_mesh_and_held_disks.py
+            /topics/visible-flex-new-mechanism/scripts/r888_admissible_path_lengths_and_all_world_columns.py
+            /topics/visible-flex-new-mechanism/scripts/r888_actual_displaced_whole_closed_cap_search.py
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r888-displaced-oval-and-complete-material-paths.md
+            /topics/visible-flex-new-mechanism/computations/r888-displaced-asymmetric-oval-and-whole-shell-path-search-20261129.json
+            /.github/workflows/visible-r888-displaced-asymmetric-oval-and-whole-shell-path-search-20261129.yml
+            /topics/visible-flex-new-mechanism/computations/request-r888-displaced-asymmetric-oval-and-whole-shell-path-search-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r885-actual16-entire-closed-cap-natural-return-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r888-actual26-entire-displaced-cap-natural-return-20261129.json
+            /topics/visible-flex-new-mechanism/results/R890-whole-cap-support-development-and-registered-hard-disks.md
+            /topics/visible-flex-new-mechanism/scripts/r890_complete_support_world_and_target.py
+            /topics/visible-flex-new-mechanism/scripts/r890_entire_radial_development_and_periodic_chart.py
+            /topics/visible-flex-new-mechanism/scripts/r890_registered_full_cap_and_rim_paths.py
+            /topics/visible-flex-new-mechanism/scripts/r890_whole_support_tube_certificate.py
+            /topics/visible-flex-new-mechanism/scripts/r890_original_paid_field_projection.py
+            /topics/visible-flex-new-mechanism/scripts/r890_actual_full_support_and_material_search.py
+            /topics/visible-flex-new-mechanism/scripts/r890_verified_completed_physical_source_archives.py
+            /topics/visible-flex-new-mechanism/computations/r890-whole-support-hard-disk-development-20261129.json
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r890-whole-support-hard-disk-development.md
+            /.github/workflows/visible-r890-whole-support-hard-disk-development-20261129.yml
+            /topics/visible-flex-new-mechanism/results/R891-a-closed-support-cap-with-a-separator-for-every-boundary-path.md
+            /topics/visible-flex-new-mechanism/scripts/r891_separator_support_and_whole_radial_target.py
+            /topics/visible-flex-new-mechanism/scripts/r891_separator_development_and_shared_material_chart.py
+            /topics/visible-flex-new-mechanism/scripts/r891_separator_fixed_material_world_and_paths.py
+            /topics/visible-flex-new-mechanism/scripts/r891_separator_closed_shell_and_all_radius_budgets.py
+            /topics/visible-flex-new-mechanism/scripts/r891_separator_mesh_and_stationary_disks.py
+            /topics/visible-flex-new-mechanism/scripts/r891_separator_open_geometry_certificate.py
+            /topics/visible-flex-new-mechanism/scripts/r891_paid_parent_and_transferred_world.py
+            /topics/visible-flex-new-mechanism/scripts/r891_verify_complete_original_support_run.py
+            /topics/visible-flex-new-mechanism/scripts/r891_actual_separator_support_and_metric_search.py
+            /topics/visible-flex-new-mechanism/computations/r891-closed-shell-separator-and-true-metric-search-20261129.json
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r891-closed-shell-separator-and-true-metric-search.md
+            /.github/workflows/visible-r891-closed-shell-separator-and-true-metric-search-20261129.yml
+            /topics/visible-flex-new-mechanism/computations/request-r891-closed-shell-separator-and-true-metric-search-20261129.json
+            /topics/visible-flex-new-mechanism/results/R892-whole-cap-three-component-metric-fitting-and-frozen-clock-cones.md
+            /topics/visible-flex-new-mechanism/scripts/r892_physical_heat_support_and_whole_cap_shape.py
+            /topics/visible-flex-new-mechanism/scripts/r892_closed_heat_cap_tube_and_all_path_bounds.py
+            /topics/visible-flex-new-mechanism/scripts/r892_two_sided_thermal_raw_material_chart.py
+            /topics/visible-flex-new-mechanism/scripts/r892_three_component_latitude_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r892_two_free_material_maps_and_all_traces.py
+            /topics/visible-flex-new-mechanism/scripts/r892_complete_cap_material_and_heat_observations.py
+            /topics/visible-flex-new-mechanism/scripts/r892_full_shape_and_fixed_metric_operator.py
+            /topics/visible-flex-new-mechanism/scripts/r892_paid_separator_world_and_old_chart.py
+            /topics/visible-flex-new-mechanism/scripts/r892_verify_whole_r891_and_nested_costs.py
+            /topics/visible-flex-new-mechanism/scripts/r892_actual_complete_angular_metric_and_closed_cap_search.py
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r892-complete-thermal-shell-free-material-and-single-fixed-metric.md
+            /topics/visible-flex-new-mechanism/computations/r892-whole-thermal-shell-and-frozen-three-component-material-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r892-whole-thermal-shell-and-frozen-three-component-material-20261129.json
+            /.github/workflows/visible-r892-whole-thermal-shell-and-frozen-three-component-material-20261129.yml
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r892-heat-entry-with-two-spatial-columns-and-its-material-chart.md
+            /topics/visible-flex-new-mechanism/scripts/r894_actual_whole_top_circle_certificate.py
+            /topics/visible-flex-new-mechanism/scripts/r894_receive_original_thermal_world_for_top_boundary.py
+            /topics/visible-flex-new-mechanism/scripts/r894_actual_top_rim_massive_response_and_raw_coframe_cover.py
+            /topics/visible-flex-new-mechanism/scripts/r894_actual_raw_support_coframe_enclosures.py
+            /topics/visible-flex-new-mechanism/scripts/r894_massive_boundary_response_and_true_shape_columns.py
+            /topics/visible-flex-new-mechanism/scripts/r894_certified_mass_energy_on_registered_tangent_boxes.py
+            /topics/visible-flex-new-mechanism/scripts/r892_wide_heat_acceleration_with_two_returned_moments.py
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r894-positive-mass-two-rim-energy-and-relative-Gram-tolerance.md
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/computations/r892-actual69-complete-three-metric-and-thermal-world-return-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r894-whole-raw-top-circle-massive-response-20261129.json
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r894-actual-thermal-world-and-certified-top-circle-probes.md
+            /topics/visible-flex-new-mechanism/computations/request-r894-whole-raw-top-circle-massive-response-20261129.json
+            /.github/workflows/visible-r894-whole-raw-top-circle-massive-response-20261129.yml
+            /topics/visible-flex-new-mechanism/scripts/r894_resume_the_original_energy_cover_on_both_complete_trees.py
+            /topics/visible-flex-new-mechanism/scripts/r894_restore_natural_all_cells_and_true_unpaid_energy_operand.py
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r894-actual-top84-surviving-cell-and-two-tree-continuation.md
+            /topics/visible-flex-new-mechanism/computations/r894-actual84-whole-top-response-and-complete-cell-frontier-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r894-actual-top84-natural-energy-cell-continuation-20261129.json
+            /.github/workflows/visible-r894-top84-complete-native-cell-continuation-20261129.yml
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Prepare the pinned flat artifact uploader
+        run: |
+          echo '7693f9c57c7218f8a1ccc561345af85be1dedd175cf5eb26c271b7519917a2f2  topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py' | sha256sum --check --strict
+          mkdir -p r894-top-paid-state
+          python topics/visible-flex-new-mechanism/scripts/visible_pinned_flat_upload.py bootstrap --receipt r894-top-paid-state/native-upload-bootstrap.json
+      - name: Verify every bound Python source and transitive local import
+        run: |
+          echo '59b79ca8f5bd52ff942c5bf55c12d2c3dc508313cfbcead4cb4c3896bdb1662c  topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py' | sha256sum --check --strict
+          python topics/visible-flex-new-mechanism/scripts/r850_verified_transitive_material_source_bindings.py --request topics/visible-flex-new-mechanism/computations/request-r894-actual-top84-natural-energy-cell-continuation-20261129.json --receipt r894-top-paid-state/verified-python-source-bindings.json
+      - name: Install the original pinned scientific runtime before reading native arrays
+        run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.17.0
+      - name: Restore the original complete 84-binding world and both full trees
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python topics/visible-flex-new-mechanism/scripts/r894_restore_natural_all_cells_and_true_unpaid_energy_operand.py --request topics/visible-flex-new-mechanism/computations/request-r894-actual-top84-natural-energy-cell-continuation-20261129.json
+      - name: Check both rules and measure the complete physical top-circle response
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+          --request topics/visible-flex-new-mechanism/computations/request-r894-actual-top84-natural-energy-cell-continuation-20261129.json
+          --lane R894-actual-top84-original-energy-cell-continuation
+      - name: Retain original full-cap bytes, test solutions and the charged complete-cell frontier
+        if: always()
+        uses: ./.github/actions/visible-original-upload
+        with:
+          name: visible-r894-actual-top84-original-energy-cell-continuation-${{ github.run_id }}-${{ github.run_attempt }}
+          path: r894-top-paid-state/
+          retention-days: 30
+          include-hidden-files: true
+          if-no-files-found: error
