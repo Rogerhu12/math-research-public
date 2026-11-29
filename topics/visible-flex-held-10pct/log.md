@@ -136,3 +136,8 @@
 ## 2026-11-29 05:33 UTC — Astra-held10-7c4e33ee-20261128 — .512全终态原件保存
 
 [.512工程终态全部原件保存](notes/2026-11-29-lambda512-complete-engineering-terminal-recovery.md)：62sealed原件20537838B全部有准确映射（17旧/45新），连同原清单46新文件8430870B/47create真成功；guard17→actual18，505映射151685401B、旧459不变并全部新原件/副本再核。三完整Newton/preJ、全终态日志/owner/259来源及候选/清理元数据保全；1010999296B大CSR仅本地，未完factor不冒完整，最高接受仍.256。
+
+
+## 2026-11-29 05:36 UTC — Astra-held10-7c4e33ee-20261128 — 第三QR实际存储阶段只读核查
+
+[.512第三QR封存日志与存储生命周期核查](notes/2026-11-29-tail-lambda512-third-QR-storage-observation.md)：实际5条第三段事件中两replacement累计16795060/33590120B，按730220B/record推23/46组而非库存完成。全部1716初始edges672809280B原预算已付，实际回调正在释放；未见具体死引用/次序缺陷，不排除其他峰、不判OOM。保历史一次prune/本次恒等及首同点全hash门；root全文/19证据来源引用核同，未重算矩阵。

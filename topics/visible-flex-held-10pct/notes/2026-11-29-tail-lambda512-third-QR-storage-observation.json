@@ -1,0 +1,312 @@
+{
+  "schema": "sealed-lambda512-third-complete-QR-read-only-storage-observation-v1",
+  "created_utc": "2026-11-29T05:35:55.459174+00:00",
+  "status": "sealed_metadata_and_source_lifecycle_read_only_review_completed",
+  "note": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-29-tail-lambda512-third-QR-storage-observation.md",
+    "sha256": "c243f68f395e79afc06eb660a5bbc43bcf745f9eff30e2cdeb0f169188ae57e6",
+    "bytes": 6299
+  },
+  "evidence": {
+    "factor_journal": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-20261129-a/original-prefix/mapped-factor-storage-reclamation.jsonl",
+      "sha256": "0eb5496b35b8d98a1cc724098751ec2dd58158599c319d0f44e07eccb4cf56ed",
+      "bytes": 827445
+    },
+    "CSR_journal": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-20261129-a/original-prefix/complete-jacobian-storage-reclamation.jsonl",
+      "sha256": "a918bd3929859527dd0449dc3c676b6fa32ec1da4ead2afe6f9f3d8f30342427",
+      "bytes": 50715
+    },
+    "full_J_budget_journal": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-20261129-a/original-prefix-prefactor-nodal-budget.jsonl",
+      "sha256": "388d0f2c0d3b8bdc64a9c8976156f2fabf81202b6f28afadb5d7ed9a5f5a65d3",
+      "bytes": 59460
+    },
+    "original_QR_trace": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-20261129-a/original-prefix-block-qr.jsonl",
+      "sha256": "5a056f0eefc73db9d9ca77f8c78aca52ef2213756a16e911790ffad13f66a6ce",
+      "bytes": 20895
+    },
+    "before_QR_gate": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-20261129-a/original-prefix/latest-before-QR-resource-observation.json",
+      "sha256": "8a0b57216fd61377cf33ce0e168a2cd108944332776a96c97a8b3b8f0e0ca322",
+      "bytes": 1253
+    },
+    "pre_J_gate": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-20261129-a/original-prefix/latest-complete-J-resource-observation.json",
+      "sha256": "600f72611ac974ede031fb36b2c23ca8cd46e0493bd8884f0d66c8bec1e81530",
+      "bytes": 18169
+    },
+    "actual_owner_terminal": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-observer-20261129-a/actual-original-command-terminal.json",
+      "sha256": "b10a7c5e5144b73070047806b9ee467755e00dce6ab9a45d04958f9bace39762",
+      "bytes": 10501
+    },
+    "actual_storage_disposition": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-terminal-evidence-20261129-a/storage-disposition.json",
+      "sha256": "80e19328b4a9d4e7710f59234d5b0acc82f6d9aaf7092679b1088c2f89268ee1",
+      "bytes": 4473
+    },
+    "sealed_originals_manifest": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-engineering-terminal-preservation-inputs-20261129-a.json",
+      "sha256": "3503db9a4f0f42717d3d2b3347e8a8bf7ff6875563d122ac5f3fc3a7b26b9c9e",
+      "bytes": 19273
+    },
+    "candidate_only_not_validated_for_reuse": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-20261129-a/original-prefix/retained-complete-CSR-candidate.json",
+      "sha256": "16605a70216d5d4d24f9a3ff475f6480e7b6692bb0b6a6470df6a9a1667c689d",
+      "bytes": 81776
+    },
+    "original_terminal_note": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-29-design-lambda512-M48-third-QR-engineering-terminal.md",
+      "sha256": "06b21959cd3b6f09da366aa6b03c87cb314a0c81676e24a8b443bc4fe88f30c2",
+      "bytes": 2222
+    }
+  },
+  "source_pins": {
+    "analytic/complete_incremental_active_page_factor.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/complete_incremental_active_page_factor.py",
+      "sha256": "7633d6864621e97cb2df968e27172f89733e4337ba7c1e7ddb11d5294b2d27fc",
+      "bytes": 15397
+    },
+    "design/incremental_complete_jacobian_memory_budget.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/incremental_complete_jacobian_memory_budget.py",
+      "sha256": "8593fa9cb7259a6fbfdb7af13ade51138d40a695699b9e1cec2499c69e36c4f3",
+      "bytes": 9749
+    },
+    "analytic/complete_incremental_factor_mmap.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/complete_incremental_factor_mmap.py",
+      "sha256": "3ef1a3074b1f1ef92ee606dfae5ad9593246d8c11dd15fe8a54624471a3ea28d",
+      "bytes": 21968
+    },
+    "analytic/complete_adopted_incremental_factor_mmap.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/complete_adopted_incremental_factor_mmap.py",
+      "sha256": "5ec33bdc742ea556c081b9a4684d7b5e1aa6e33f24eb58e9f4b2bb6931102aa9",
+      "bytes": 12311
+    },
+    "analytic/complete_mapped_storage_reclamation_v3.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/complete_mapped_storage_reclamation_v3.py",
+      "sha256": "2dac1ddb506c7065c8f53c29e407b53ca797a298c2cc59dbb274b95cbfdf9f06",
+      "bytes": 12684
+    },
+    "block_qr_v2.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/block_qr_v2.py",
+      "sha256": "b008698a0959f472bea597c6fcd31246f3d61c1c41109212cc9256a322c1ebf8",
+      "bytes": 11552
+    },
+    "analytic/complete_streamed_csr_disk_policy_v2.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/complete_streamed_csr_disk_policy_v2.py",
+      "sha256": "ef3c5344c1ccaebd22e895d7d5ecc2b1303831974648ce0166e019ba90e56576",
+      "bytes": 14044
+    },
+    "design/prefix_incremental_complete_ext4_driver.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_incremental_complete_ext4_driver.py",
+      "sha256": "15a42bd459b9ba1f445fc5044908827697b6cd5edcf151ea2521fd13e217d603",
+      "bytes": 15128
+    }
+  },
+  "actual_terminal_scope": {
+    "tool_session": 98651,
+    "tool_exit_code": 247,
+    "child_returncode": -9,
+    "remaining_live_members": 0,
+    "actual_owner_terminal_utc": "2026-11-29T05:23:33.907548+00:00",
+    "termination_cause": "unknown",
+    "OOM_inferred": false,
+    "mathematical_failure_inferred": false
+  },
+  "third_factor": {
+    "whole_factor_journal_lines": 219,
+    "whole_factor_segments": 3,
+    "third_segment_lines": 5,
+    "events": [
+      {
+        "event": "mapping_phase_reclamation_entry",
+        "elapsed": 0.000469825004984159,
+        "statistics": {
+          "allocator_release_calls": 0,
+          "file_cache_advice_calls": 0,
+          "file_cache_advised_bytes": 0,
+          "replaced_logical_original_array_bytes": 0
+        }
+      },
+      {
+        "event": "actual_unused_allocator_release",
+        "phase": "before_original_mapping_phase",
+        "elapsed": 0.16831439100496937,
+        "statistics": {
+          "allocator_release_calls": 1,
+          "file_cache_advice_calls": 0,
+          "file_cache_advised_bytes": 0,
+          "replaced_logical_original_array_bytes": 0
+        },
+        "before": {
+          "MemAvailable_bytes": 2118258688,
+          "RSS_bytes": 236302336,
+          "RssAnon_bytes": 216387584,
+          "RssFile_bytes": 19914752
+        },
+        "after": {
+          "MemAvailable_bytes": 2117292032,
+          "RSS_bytes": 210817024,
+          "RssAnon_bytes": 190902272,
+          "RssFile_bytes": 19914752
+        }
+      },
+      {
+        "event": "complete_factor_backing_reserved_before_original_QR",
+        "elapsed": 0.17311217400128953,
+        "planned_file_bytes": 1273831424,
+        "actual_allocation_bytes": 1273835520,
+        "expected_complete_records": 1715,
+        "statistics": {
+          "allocator_release_calls": 1,
+          "file_cache_advice_calls": 0,
+          "file_cache_advised_bytes": 0,
+          "replaced_logical_original_array_bytes": 0
+        },
+        "observed_resources": {
+          "MemAvailable_bytes": 2117292032,
+          "RSS_bytes": 210825216,
+          "RssAnon_bytes": 190910464,
+          "RssFile_bytes": 19914752
+        }
+      },
+      {
+        "event": "actual_unused_allocator_release",
+        "phase": "after_actual_original_array_replacement",
+        "elapsed": 12.512301458002185,
+        "statistics": {
+          "allocator_release_calls": 2,
+          "file_cache_advice_calls": 92,
+          "file_cache_advised_bytes": 17051648,
+          "replaced_logical_original_array_bytes": 16795060
+        },
+        "before": {
+          "MemAvailable_bytes": 1309982720,
+          "RSS_bytes": 892125184,
+          "RssAnon_bytes": 872210432,
+          "RssFile_bytes": 19914752
+        },
+        "after": {
+          "MemAvailable_bytes": 1309982720,
+          "RSS_bytes": 880660480,
+          "RssAnon_bytes": 860745728,
+          "RssFile_bytes": 19914752
+        }
+      },
+      {
+        "event": "actual_unused_allocator_release",
+        "phase": "after_actual_original_array_replacement",
+        "elapsed": 12.949139114003628,
+        "statistics": {
+          "allocator_release_calls": 3,
+          "file_cache_advice_calls": 184,
+          "file_cache_advised_bytes": 34103296,
+          "replaced_logical_original_array_bytes": 33590120
+        },
+        "before": {
+          "MemAvailable_bytes": 1294475264,
+          "RSS_bytes": 885182464,
+          "RssAnon_bytes": 865267712,
+          "RssFile_bytes": 19914752
+        },
+        "after": {
+          "MemAvailable_bytes": 1293856768,
+          "RSS_bytes": 871567360,
+          "RssAnon_bytes": 851652608,
+          "RssFile_bytes": 19914752
+        }
+      }
+    ],
+    "complete_records_persisted_event_in_third_segment": false,
+    "full_factor_or_partial_factor_reuse_claimed": false,
+    "original_QR_constructor_return_observed": false,
+    "complete_factor_layout_return_observed": false
+  },
+  "array_group_inference": {
+    "prior_same_dimension_complete_factor_returns": [
+      {
+        "factor": 1,
+        "nodes": 1717,
+        "state_size": 145,
+        "parameters": 48,
+        "internal_nodes_eliminated": 1715,
+        "stored_factor_bytes": 1252327300
+      },
+      {
+        "factor": 2,
+        "nodes": 1717,
+        "state_size": 145,
+        "parameters": 48,
+        "internal_nodes_eliminated": 1715,
+        "stored_factor_bytes": 1252327300
+      }
+    ],
+    "original_per_record_bytes": 730220,
+    "original_per_record_shape_formula": "8*(4*n*n+n*k)+12*n with n=145,k=48,int32 pivot",
+    "first_replacement_total_bytes": 16795060,
+    "first_implied_four_array_groups": 23,
+    "second_replacement_total_bytes": 33590120,
+    "second_implied_four_array_groups": 46,
+    "counts_are_inferred_from_bytes_not_record_inventory_events": true,
+    "callback_is_inside_last_array_replacement_before_map_elimination_inventory_return": true,
+    "final_record_inventory_count_observed": false,
+    "scientific_factor_completion_inferred": false
+  },
+  "actual_resource_observation": {
+    "pre_J_allowed": true,
+    "pre_J_ordinal": 3,
+    "pre_J_available_bytes": 2363011072,
+    "pre_J_estimated_additional_RAM_required_bytes": 1744207242,
+    "original_previous_CSR_and_factor_backing_gone": true,
+    "third_J_no_live_partial_pairs": true,
+    "third_J_no_owned_partial_backing_directories": true,
+    "before_QR_allowed": true,
+    "before_QR_available_bytes": 1330577408,
+    "before_QR_remaining_phase_RAM_required_bytes": 1067416970,
+    "before_QR_RssAnon_bytes": 867758080,
+    "actual_retained_initial_edge_array_bytes": 672809280,
+    "actual_retained_endpoint_bytes": 521872,
+    "final_persisted_RssAnon_bytes": 851652608,
+    "final_persisted_RssFile_bytes": 19914752,
+    "final_persisted_MemAvailable_bytes": 1293856768,
+    "kernel_whole_run_maxRSS_KiB_from_terminal_note": 1197476,
+    "sampled_maximum_single_process_RSS_bytes_from_terminal_note": 1226424320,
+    "cgroup_memory_events_available": false,
+    "successful_advice_proves_page_reclamation": false,
+    "resource_estimate_is_a_memory_guarantee": false
+  },
+  "source_review": {
+    "original_top_and_three_remaining_edge_copies_precede_record_mapping": true,
+    "all_four_record_arrays_preserved_and_byte_checked": true,
+    "consumed_old_edge_slots_cleared_after_original_copies_and_mapping": true,
+    "active_page_metadata_contains_no_factor_or_array_strong_back_reference": true,
+    "original_full_solve_refinement_and_backward_error_retained": true,
+    "specific_dead_reference_or_retirement_order_defect_identified": false,
+    "assertion_that_all_possible_memory_peaks_or_leaks_are_excluded": false
+  },
+  "same_point_CSR_reuse_scope": {
+    "candidate_only": true,
+    "candidate_safe_for_reuse": false,
+    "original_backing_bytes": 1010999296,
+    "requires_same_full_x_y_p_pscale_h_and_scientific_sources": true,
+    "requires_actual_pre_J_gate_before_unique_first_replay": true,
+    "requires_rehash_of_complete_effective_data_indices_indptr_and_finite_zero_free_data": true,
+    "active_CSR_boundary_requires_original_zero_compactions": 1,
+    "active_CSR_boundary_requires_mapped_arrays_readonly_after_original_prune": true,
+    "historical_zero_compactions": 1,
+    "new_zero_compactions_if_verified_identity_reused": 0,
+    "later_Jacobians_original_complete_assembly": true,
+    "actual_new_CSR_reuse_validation_or_execution_performed_by_this_review": false
+  },
+  "scope": {
+    "metadata_and_frozen_source_read_only": true,
+    "large_CSR_backing_arrays_read": false,
+    "new_matrix_core_Jacobian_BVP_native_or_audit_evaluations": 0,
+    "original_input_or_storage_source_modified": false,
+    "edge_storage_implementation_added": false,
+    "new_scientific_acceptance_claimed": false
+  }
+}
