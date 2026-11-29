@@ -67,3 +67,9 @@
 - 普通Hermite F=gl+r与真中心θg=wT−ηwS给明确六列系数，伴随逆从原读数恢复α/β及γ；确为三jet普通左逆，不只无核/点集秩。
 - 真三jet余切基加完整P/N有限模Nakayama使node局部环保持，Z原两jet浸入，U外本已同构；C5仅一个ordinary node与pa(C4)=2矛盾，有限型下降保原厚度。
 - 刊d24465e5准确边界版；U非零node不被此证明排除，cusp/(1,4)/一般Z继续。0数学执行；私库21:33实际pull/QUEUE相符，I/L完整归档后缩短。
+
+2026-11-30 05:37 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 新的U0八原输入完整通读，源f8fd2ac3/26909B/777行、input9cce07d0/12588B；只有源码AST/字节检查，0数学执行，不沿用已闭T=S0或旧失败尾。
+- 全部真四节点even/odd普通商、两权根系数返回、同一邻值的三正乘矩与完整N先成；L/LP确为实际四N/P乘积，定义只eta Laurent，无rho或权商逆。
+- 固定E0,E1,O0,O1,M1,M2,M3,Nzero完整gcd，目标1或字面W^deg(g)；末实际pure-eta分母全QQ分解/原重数、每整域同八来源、原分母和phi普通返回；全纤维若返才粘合。
+- FIRST固定120s/1GiB/外135，唯一Actions attempt1，README变先停数学并读差异；真实结果待。κ0新全14实际已返135度普通覆盖剥旧单位成C51，将独立登记。

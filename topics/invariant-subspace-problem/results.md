@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **执行前登记／唯一2+2 U0完整八原标量和全部eta常数域FIRST** — [2026-11-29-unit-four-unique-two-pair-equal-internal-edges-eight-original-entire-eta-fields-first-8542-input.md](notes/2026-11-29-unit-four-unique-two-pair-equal-internal-edges-eight-original-entire-eta-fields-first-8542-input.md)：源52f7e36e/26909B/SHAf8fd2ac3，input f0e66a49/12588B/SHA9cce07d0；全四真节点、两个权根、同邻值三矩及原N零点先正乘形成，定义仅eta Laurent；固定八标签QQ(eta)[rho]泛gcd与实际分母覆盖、全部QQ因子/原重数/同八源整域及普通返回，120s/1GiB/外135，0数学预运行。
+
 - **纯证明／211 Z=2,−6 简单根节点真三jet普通左逆与亏格二整闭** — [R150-appendix-unit211-Z-two-minus-six-simple-root-node-transverse-jets-and-entire-genus-two-exclusion.md](results/R150-appendix-unit211-Z-two-minus-six-simple-root-node-transverse-jets-and-entire-genus-two-exclusion.md)：固定六核列[wT,xwT,wS,xwS,pT,pS]全QQ2伴随逆，模13整双根及模11余4阶det4；原Hermite明确运输恢复α/β/γ，给[qT,q′T,q′S]普通左逆，有限Nakayama保持真实node局部环，Z两jet再付同构，pa2矛盾。保∞/厚度；仍开U非零node与cusp，0执行。
 
 - **执行前登记／κ0全十四原来源带标签生成新目标FIRST** — [2026-11-29-three-neighbor-nzero-kappa-zero-whole-fourteen-tagged-QQr-generation-first-8542-input.md](notes/2026-11-29-three-neighbor-nzero-kappa-zero-whole-fourteen-tagged-QQr-generation-first-8542-input.md)：源47d60fb7/26002B/SHA80892c82，输入ff88df9b/14113B/SHA0df48e9d；新目标1、本族3，固定120s/1GiB/外135，全部14真源/N逆先成，QQ(r)[t]固定顺序标签gcd后只用已付S字面幂，清所有r分母回十四原来源，未付r纤维保；旧Ψ/Euler pair不重做，实际输出待。
