@@ -1,0 +1,78 @@
+# R930. A global scalar Killing potential and an exactly periodic material action for the R925 bridge
+
+## 1. The potential and its hard data on the actual annulus
+
+Take the two complete nonambient R925 §6 wings, the remaining physical bridge joining them, and the terminal R926 §§2–3 stationary cap. All statements about intrinsic fields concern the unmarked moving annulus. The stationary cap is added across the complete planar annulus where the physical maps already agree point by point. The modifications of the two hard wings are the stated mixed second/third harmonic support and the unequal signed fold on its two material half-axes. In particular the moving outer port is at disk radius .80. There is no frozen R912 rotational interpolation metric in this problem. Let \(X\) be a prospective actual immersed physical bridge, \(h=X^*e\), \(\omega_h\) its oriented area form and \(J\) positive quarter-turn in its tangent planes. The raw orientation is increasing meridian followed by increasing longitude. For the exact statements use a \(C^{2,1}\) world and a \(C^1\) Killing field satisfying the R923 weak transport. \(h\) is \(C^{1,1}\). Piecewise regular charts are matched in one common spatial two-jet. The finite constructions below use explicit globally \(C^2\) diffeomorphisms.
+
+An intrinsic Killing field \(V\) matching \(\partial_\phi\) on both real ports has \(\operatorname{div}_hV=0\). Thus \(-\iota_V\omega_h\) is closed. Its period on the circumference is zero because \(V\) is tangent on the whole initial circumference, which generates the first homology of the annulus. Integrating gives a single-valued potential \(\psi\), unique up to a constant, with \(V=J\nabla_h\psi\). The Killing equation is exactly
+\[
+ {\cal H}_h\psi:=\nabla^2_h\psi-\tfrac12(\Delta_h\psi)h=0 .
+\]
+In a positively oriented orthonormal frame \(\nabla V=J\,{\rm Hess}\,\psi\) since \(J\) is parallel, so it is skew precisely when the Hessian is scalar. Conversely, a \(C^2\) solution with the prescribed field on the hard collars gives the actual Killing equation there and throughout the annulus. Its compact flow preserves \(h\), and its full \(2\pi\) map fixes the open hard waist. A connected Riemannian isometry fixing this open set is the identity. For these \(C^{1,1}\) metrics this follows directly by continuation in overlapping normal neighborhoods with Lipschitz geodesic equations. R923 gives the spatial \(C^2\) flow on the matched closed world. One may also reconstruct the flow in regular action coordinates as in §3.
+
+There is no critical point inside this annulus for an exact solution. At a zero of \(V\), the covariant derivative is \(\sigma J\). If \(\sigma=0\) as well, each fixed-time local isometry has identity differential at the fixed point. Uniqueness of the geodesic equation for the \(C^{1,1}\) metric then fixes a normal neighborhood, and continuation through overlapping such neighborhoods fixes the connected annulus, contrary to the prescribed hard cylinder velocity. All other zeros are isolated and have index \(+1\). In a global tangent trivialization the nonvanishing boundary fields point along the positive material longitude on both rims. Their indices on the oriented boundary cancel, hence the sum of interior indices is zero. Therefore every level is regular. Compactness and nonzero gradient give a circle fibration between the two boundary values: the flow of \(\nabla\psi/|\nabla\psi|^2\) identifies neighboring levels globally, starting from the one connected initial circle. The period of \(V\) on every one of them is precisely \(2\pi\). A smaller period at one point would fix its full oriented tangent plane (a time map preserves the oriented nonzero tangent \(V\) and the metric); such an isometry is identity everywhere, contradicting the minimal period at the hard waist.
+
+Normalize \(\psi=0\) on the initial cut. The area between two levels of \(\psi\) equals \(2\pi\) times their potential difference. Indeed use flow time for angle and any transverse section: in these coordinates \(\iota_{\partial_\alpha}\omega_h=-d\psi\). In particular \(\psi_{\rm out}=\operatorname{area}_h(\mathrm{annulus})/(2\pi)\). On the exact upper hard cylinder with \(s=z\) it has \(\psi_s=.825,\psi_\phi=0\); on the flat folded exit with \(s\) increasing toward the grip it has \(\psi=\psi_{\rm out}+(\rho_{\rm out}^2-\rho^2)/2,\ \rho_s=-1\). These traces include the orientation and the absolute normalization of the generator, including its two boundary periods. No nonzero ambient angular velocity describes either whole physical wing. No Killing field on the four raised stationary marks or on the new static cap is required.
+
+## 2. A full spatial shape derivative with a linear inner solve
+
+Write \(U=X_u,P=X_\phi,\ E=U^2,F=U\cdot P,G=P^2,\ \mu=|U\times P|\). The scalar derivative data are \(\psi_u,\psi_\phi,\psi_{uu},\psi_{u\phi},\psi_{\phi\phi}\). Compute the spatial gradient \(Z=X_i h^{ij}\psi_j\) and
+\[
+ A_{ij}=\psi_{ij}-X_{ij}\cdot Z,\quad t=F/E,\quad
+ H_{11}=A_{uu}/E,\quad H_{12}=(A_{u\phi}-tA_{uu})/\mu,\quad
+ H_{22}=E(A_{\phi\phi}-2t A_{u\phi}+t^2 A_{uu})/\mu^2.
+\]
+In the frame \(e_1=U/\sqrt E,\ e_2=N\times e_1\), put \(r_0=H_{11}-H_{22},r_1=2H_{12}\). The full relative Lie derivative of the actual induced metric along \(JZ\) has matrix \(\left(\begin{smallmatrix}-r_1&r_0\\r_0&r_1\end{smallmatrix}\right)\), with operator norm \(\sqrt{r_0^2+r_1^2}\). These use the physically nonzero mixed terms of a general \(h\). The target of this first solve is exactly zero in both signed fields.
+
+A fixed mean-area lift in raw coordinates has \(\psi_{0,u}=\langle\mu\rangle_\phi,\ \psi_{0,uu}=\langle\mu_u\rangle_\phi\). Its angular derivatives vanish. This always has the correct total potential difference and the exact leading hard derivatives on the actual round-metric hard collars in their proper radial registration. Add the real sine and cosine coefficients of a meridional polynomial basis clamped through at least third order at the two hard ends. Allow the signed mean mode too. The sampled positive quadrature rule and angular labels are always recorded. In the spatial direction \(\delta X\), set \(p=h^{-1}d\psi\). The full variations are
+\[
+ \delta p=h^{-1}(d\delta\psi-\delta h\,p),\qquad
+ \delta Z=(\delta X_i)p^i+X_i\delta p^i,\qquad
+ \delta A_{ij}=\delta\psi_{ij}-(\delta X_{ij})\cdot Z-X_{ij}\cdot\delta Z .
+\]
+Thus \(X,X_u,X_\phi,X_{uu},X_{u\phi},X_{\phi\phi}\) and each of their genuine spatial shape variations suffice. The variation of every quadrature row includes that of \(\sqrt{\mu}\) and of the base mean-area lift.
+
+At fixed \(X\) these two full direction fields are linear in the potential coefficients. With their quadrature weights included, denote them by \(B c+b\). A positive fixed trial regularization \(\lambda\) gives the complete inner system \((B^T B+\lambda I)c=-B^T b\). Retain its full singular spectrum, both signed fields and the residual \(r\). A true outer spatial variation has
+\[
+ \delta c=-(B^TB+\lambda I)^{-1}
+ [(\delta B)^T r+B^T(\delta b+\delta Bc)],\qquad
+ \delta r=\delta b+\delta Bc+B\delta c .
+\]
+The regularization selects differentiable trial fields. Qualification uses the actual unpenalized fields, the physical phase Grams and the independent grid. A positive regularized least-squares minimum does not settle existence.
+
+## 3. A genuine finite action without integrating an approximate angular ODE
+
+For global reconstruction one may choose level graphs \(y=y(u,\phi)\) with \(y_u>0\) in the actual raw chart. This is a search space, since no claim that the exact potential must be monotone in this particular raw coordinate follows from absence of critical points. For any smooth positive reference density \(\omega(u,\phi)\) and such levels, put
+\[
+ T(y)=\int_0^{2\pi}{\omega\over y_u}(u(y,\theta),\theta)d\theta,\qquad
+ \alpha={2\pi\over T(y)}\int_0^\phi{\omega\over y_u}(u(y,\theta),\theta)d\theta .
+\]
+The map \((u,\phi)\mapsto(y,\alpha)\) has positive Jacobian. A time is translation by \(\beta\) in \(\alpha\) with \(y\) fixed. Every orbit has exact period \(2\pi\). In the mathematical exact case \(\omega=\mu\): the corresponding area potential is \(\int^y T/(2\pi)\), and the area-form coefficient is exactly one in its coordinates with \(\alpha\). In a merely \(C^{2}\) spatial world, \(\mu\) need only be \(C^1\). Differentiating its numerical interpolation twice does not automatically prove a \(C^2\) time map. Here is a finite globally smooth replacement giving the actual maps used for the general search.
+
+Normalize the raw meridian to \([0,1]\). For degree \(n\ge8\) prescribe the first three and last three Bernstein density controls equal to 1. For the remaining \(n-5\) use \((n-5) z_i/\sum z_j\), with \(z_i=1/16+(1+h_i(\phi))^2\); each \(h_i\) is a full real finite Fourier polynomial and the final reference \(h_i\) is zero. Integrate this positive density from zero to \(u\) to obtain \(y\). Its total is one, \(y-u=O(u^4)\) and \(O((1-u)^4)\) at the ends with all angular variations. At fixed \(y\) use
+\[
+ R={1/16+[1+\sum_{k\ge1}(a_k(y)\cos k\phi+b_k(y)\sin k\phi)]^2
+       \over 1+1/16+\frac12\sum_{k\ge1}(a_k(y)^2+b_k(y)^2)},\qquad
+ \alpha=\int_0^\phi R(y,\theta)\,d\theta .
+\]
+Each coefficient is \(256[y(1-y)]^4\) times an arbitrary finite Chebyshev polynomial. Then \(R>0,\ \int R=2\pi\). Its primitive is an explicit finite Fourier polynomial plus the unwrapped angle, including the constants anchoring every sine primitive at zero. The two substitutions in reverse order are scalar monotone inverses. Consequently \(\Phi_\beta=B^{-1}(y,\alpha+\beta)\), \(B=(y,\alpha)\), is a global circle action with positive Jacobian on the whole annulus, at *all* coefficient values. It is smooth in the coefficients and \(C^2\) in space and time. At both hard boundaries its actual map has complete two-jet equal to \((u,\phi+\beta)\). This follows by the two fourth-order end factors, inversion at positive speed, and composition; it is stronger than agreement of boundary angular velocities. At an open hard cylinder end use these maps only beyond the prescribed unchanged cylindrical collar, with the free radial coordinate affine on the adjacent regular patch. At the returning disk use the matched radial chart of the genuine hard two-jet. The implementation must preserve these hard rings also when a quadrature grid sees the seam from both sides.
+
+There is a direct physical initialization. Use the signed potential fit of §2 to find its levels, checking positive raw radial derivative for the graph branch. At those actual levels fit the positive angular density to \((\mu/y_u)/\langle\mu/y_u\rangle\). Such a fit is an initial finite source. The actual orbit generator of the resulting finite \(B\) is \(V^u=-y_\phi/(y_uR), V^\phi=1/R\). The two signed one-form discrepancies at the same raw label are
+\[
+ e_u=\psi_u-\mu/R,\qquad e_\phi=\psi_\phi-\mu y_\phi/(y_u R).
+\]
+They follow by contracting the genuine area form with this particular generator. They vanish exactly when its vector agrees with \(J\nabla\psi\). A positive density and a small potential residual alone do not imply this agreement. Both entries, their physical norms, and their genuine variations enter the solve, and the full Lie derivative is evaluated independently on the actual finite generator. Equivalently one can read every physical phase without any Lie estimate. Holding \(y\) fixed, evaluate the single spatial world \(Z(y,\alpha)=X(B^{-1}(y,\alpha))\) at \(\alpha+\beta\) and apply the inverse world rotation \(Q_{-\beta}\). The two inverses must use the same finite forward coefficients; their first- and second-order implicit derivatives give all six actual spatial jets. Under this choice, pullbacks in \((y,\alpha)\) are precisely \(h_Z(y,\alpha+\beta)\) for every \(\beta\).
+
+## 4. A fixed invariant material and all times of the marked shell
+
+At a design center choose, once, the positive definite matrix field
+\[
+ M(y)=\sum_j w_j h_Z(y,\alpha_j),\qquad w_j>0,\quad \sum_j w_j=1 .
+\]
+The weights and absolute angles are fixed and recorded for every value of \(y\); one can instead use the exact full angular integral with an independently certified error budget. The finite positive rule itself already specifies an exact, angularly invariant target provided each \(Z\) in its definition denotes the fixed complete physical source and the same finite map \(B\). It is not a sequence of newly averaged targets at successive design iterates. In area/action coordinates one may optionally normalize \(M/\sqrt{\det M}\) when the reference material area density is exactly one; this optional design must be frozen separately. On the known wings use their true metrics instead. With actual hard spatial and material two-jets, the angular samples at the interfaces have the same metric and its first meridional derivative, so the piecewise fixed tensor is \(C^1\). In a common hard radial patch choose the radial gauge of §3 to be the identity. The cap carries its exact stationary metric, including the four marks. In ongoing shape search, the acting chart and the world may change, but all comparisons use the same original \((y,\alpha)\) labels and the frozen \(M(y)\).
+
+For any fixed candidate, the supremum of the three-component metric error on the whole \((y,\alpha)\) annulus is already the supremum for all material times, by the angular translation formula. If all spatial angles are enclosed, there need be no extra time interpolation error on the moving annulus for this metric test. Full physical normal contacts and the marked stationary part still have their own all-time conditions. Alternatively for a chosen source at time zero, a uniform bound \(\|h^{-1/2}{\cal L}_Vh\,h^{-1/2}\|\le\epsilon\) yields \(e^{-\epsilon|\beta|}h\preceq\Phi_\beta^*h\preceq e^{\epsilon|\beta|}h\) by integrating each transported tangent-vector norm. The transport \(\epsilon\) for one interpolated velocity is a different measurement from the potential residual if \(V\ne J\nabla\psi\).
+
+The six jets on the R925 generalized cylinder and on the genuinely bent end disk undergo the same spatial rotation and material translation. In the planar subannulus at \(\rho=.305\) these compositions equal the literal identity at every material point and to second order. The complete R926 stationary caps can therefore be installed there at their original labels. The R926 Hessian and mixed point-pair estimates give both signed balls on its canonical seed at every phase. A correction of the connecting annulus must pay for the actual immersion, all mixed and self ordered normal inequalities, its diameter and its antipodal whole-image displacement. On the moving part the image is exactly \(Q_{-\beta}\) of the corrected full initial world; its parameter action is surjective for all \(\beta\). On the stationary cap the extra off-axis bump remains fixed. In particular certified positive separation of all corrected moving points from the *whole* bump, in both hemispheres and all rotated orientations, can be used alongside the complete same-graph Hessian bound and the R919 comparison for the remaining closed shell. A finite pair test is retained as finite unless it is supplemented by a continuous cover.
+
+An actual qualification requires one and the same recorded \(M\), both physical hard wings and stationary caps, the true spatial modes, and a single geometric and time range across refinement to the specified solver accuracy. The scalar linear solve, the existence of a globally positive chart, and the independently known stationary-cap bounds each give effective operands for that task. They do not supply a global isometric bridge on their own.
