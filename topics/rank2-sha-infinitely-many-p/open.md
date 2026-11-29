@@ -298,3 +298,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R295§29：按真实最短线范数与导子内共同理想校正完整标记
 
 所有共同N轴及全吞轴有显式范数一校正C，双轴同余与固定线性因子高度均付。双侧单位的完整包总e为零，x外素仅唯一负二次角色奇指数可能留下；仍须跨范数求和及处理非实y角色。 [同编号全文](results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。
+
+### R1077§22：原完整Weil Fourier自对偶与真实双链测度质量
+
+全部K/K*相位和原4、9、7 Gauss真号给常数Gε=252，完整π Fourier精确回同一f；真正β链B_k使每个Amice余类质量等于β⁻ᵏf(uB_k)，两完备域分开核。 [同编号全文](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。

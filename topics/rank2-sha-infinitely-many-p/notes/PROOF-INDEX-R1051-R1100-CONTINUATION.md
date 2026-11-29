@@ -801,3 +801,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1078§12：真实双Tate权差、移动Miller切向与整局部移权
 
 原乘积与Hilbert杯确差两阶；真实移动y槽的相对K₂切向和二阶极留数实现固定−4M，整exp(pL log)支付当地两权。零厚符号p可除、未移动近似全推前为零，故须保真正深移动闭纤维。 [同编号全文](../results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
+
+### R1077§22：原完整Weil Fourier自对偶与真实双链测度质量
+
+全部K/K*相位和原4、9、7 Gauss真号给常数Gε=252，完整π Fourier精确回同一f；真正β链B_k使每个Amice余类质量等于β⁻ᵏf(uB_k)，两完备域分开核。 [同编号全文](../results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
