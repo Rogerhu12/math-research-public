@@ -1,0 +1,280 @@
+"""Complete R873 positive packet, real periodic Cauchy collars and both whole spatial lips."""
+import argparse
+from hashlib import sha256
+import json
+import os
+from pathlib import Path
+import sys
+import time
+import numpy as np
+
+HERE=Path(__file__).resolve().parent
+sys.path.insert(0,str(HERE.parent/"resume_20261128"))
+import ruled_closed_core as rc
+import ruled_closed_lip_geometry as gg
+import ruled_closed_lip_field as oldfield
+import ruled_closed_lip_system as eq
+import consistent_prefix_five_arc_world as field
+import consistent_prefix_rotating_inverse as stat
+import consistent_prefix_rotating_facts as probe
+import mixed_type_lip_moment as moments
+import macro_lips_whole_torus_terminal as terminal
+import closed_torus_mesh_terminal as torus
+import closed_body_mesh_terminal as body
+import closed_body_mesh_geometry as geom
+
+
+def sha(v):return sha256(v).hexdigest()
+def raw(a):return np.ascontiguousarray(a,dtype="<f8").tobytes()
+
+
+def native(v):
+    if isinstance(v,np.generic):return v.item()
+    if isinstance(v,np.ndarray):return v.tolist()
+    raise TypeError(type(v).__name__)
+
+
+def finite_record(v):
+    bad=[]
+    def visit(x,path):
+        if isinstance(x,np.generic):x=x.item()
+        if isinstance(x,np.ndarray):x=x.tolist()
+        if isinstance(x,dict):return {k:visit(a,path+[str(k)]) for k,a in x.items()}
+        if isinstance(x,(list,tuple)):return [visit(a,path+[str(i)]) for i,a in enumerate(x)]
+        if isinstance(x,float) and not np.isfinite(x):
+            bad.append(dict(path=path,reported_ieee=str(x)));return None
+        return x
+    return visit(v,[]),bad
+
+
+def jj(v):return (json.dumps(v,sort_keys=True,separators=(",",":"),allow_nan=False,default=native)+"\n").encode()
+
+
+def write(p,v):
+    clean,bad=finite_record(v)
+    if bad:
+        clean["nonfinite_numerical_fields"]=bad
+        clean["finite_numeric_report_complete"]=False
+        if "status" in clean:clean["status"]="numerical_failure"
+        if "success" in clean:clean["success"]=False
+    t=jj(clean);f=p.with_suffix(".pending");f.write_bytes(t);os.replace(f,p)
+    return dict(path=p.name,bytes=len(t),sha256=sha(t))
+
+
+def event(v):print(jj(v).decode().strip(),flush=True)
+def exception(e):return dict(type=type(e).__name__,message=str(e))
+
+
+def point(job,family,sp,design,z,coeff):
+    static=sha(raw(z))
+    material=sha(jj(dict(periodic_temporal_words=static,geometry=design,basis=sp,family=family,
+              source_set=job["source_set"],evaluator="Run96 one differentiated C2 Cartesian finite surface and its own initial Gram, true Cauchy two-jets and node-position five-arc solve")))
+    identity=dict(source_set=job["source_set"],family=family,level=sp["level"],spec=sp,design=design,
+              frozen_initial_metric=material,frozen_words=sha(raw(z)),shared_ambient_rotation_sha256=sha(raw(coeff)),continuous_time="all five geometric parameters and all density coefficients are one frozen angular/temporal word across the physical material, coupled to the actual F0")
+    return sha(jj(identity)),identity
+
+
+def stage(job,family,prm,sp,design,z,parent,num):
+    start=time.monotonic();out=job["out"];errors=[];fit=None;actual=None;macro=None
+    w=field.World(sp,family,design,z)
+    coeff=stat.rotation.lift(None if parent is None else parent["flow"],sp)
+    w.flow_coeff=coeff;w.flow_offsets=sp["flow_audit_offsets"]
+    phases=np.linspace(0.,1.,sp["intervals"]+1)
+    try:
+        opt=stat.Problem(w,sp)
+        z,coeff,fit=opt.optimize(z,coeff);w.z=z;w.flow_coeff=coeff
+    except (ArithmeticError,ValueError,np.linalg.LinAlgError) as e:
+        errors.append(dict(where="two true same-label initial Gram rows on the entire period and every physical optimization phase",**exception(e)))
+    try:
+        full_phases=np.unique(np.r_[np.linspace(0,1,sp["probe_phases"]),phases])
+        w.stored_prefix=probe.independent_prefix_and_collars(w,full_phases,sp["probe_angles"])
+        actual=probe.measure(w,full_phases,sp["probe_radial"],sp["probe_angles"])
+        macro=probe.certificate(w)
+    except (ArithmeticError,ValueError,np.linalg.LinAlgError) as e:
+        errors.append(dict(where="complete whole-world angular and temporal probe",**exception(e)))
+    pk,idx=point(job,family,sp,design,z,coeff)
+    fn=out/("stage-%02d-field.npz"%num);np.savez(fn,static_and_temporal_words=z,physical_phase_knots=phases,shared_world_rotating_coefficients=coeff)
+    ex={}
+    if actual is not None:
+        ar=np.array(actual["rows"])
+        for key,j,fnc in (("gram",1,np.argmax),("curvature",2,np.argmax),("area",3,np.argmin),("normal_ball",4,np.argmax)):
+            i=int(fnc(ar[:,j]));ex[key]=[float(ar[i,j]),float(ar[i,0])]
+    score=1e8 if actual is None else (3*actual["maximum_gram"]+max(0.,actual["maximum_curvature"]/sp["inverse_radius"]-1)+
+                  .45*max(0.,actual["maximum_normal_chord"]/sp["inverse_radius"]-1)+4*max(0.,.60-actual["minimum_area"]))
+    if macro is not None and macro["held_ratio_lower"] is not None:score+=max(0.,.2-macro["held_ratio_lower"]["value"])
+    if actual is not None and "shared_world_rotating_flow" in actual:
+        rotation=actual["shared_world_rotating_flow"]
+        least=min(rotation[str(i)]["whole_piece"]["minimum_normalized"]["value"] for i in range(4))
+        score+=sp["flow_rank_weight"]*max(0.,sp["flow_training_margin"]-least)
+    rec=dict(stage=num,family=family,level=sp["level"],design="seed-%s"%design["seed"],
+          status="numerical_failure" if errors else "complete",error=errors or None,
+          score=score,history=fit,actual=actual,analytic_bounds=macro,extrema=ex,
+          separate_actual_prefix_and_collars=getattr(w,"stored_prefix",None),
+          returned_gc_periods=[dict(side=k[0],phase=k[1],**v) for k,v in sorted(w.gc_reports.items())],
+          failed_gc_periods=[dict(side=k[0],phase=k[1],message=v) for k,v in sorted(w.gc_failures.items())],
+          point_shape=list(z.shape),point_sha256=idx["frozen_words"],closed_point_sha256=pk,identity=idx,
+          parent=None if parent is None else parent["point"],phase_knots=phases.tolist(),
+          phase_rows=[] if actual is None else actual["rows"],phase_columns=[] if actual is None else actual["columns"],
+          field_npz_bytes=fn.stat().st_size,field_npz_sha256=sha(fn.read_bytes()),elapsed_seconds=time.monotonic()-start)
+    rec,invalid=finite_record(rec)
+    if invalid:
+        rec["nonfinite_numerical_fields"]=invalid
+        errors.append(dict(where="actual fitted or independently measured numeric field",type="NonFiniteMeasurement",
+                          message="Unrepresentable entries are individually null with original path and IEEE class."))
+        rec["status"]="numerical_failure";rec["error"]=errors
+        rec["score"]=score=1.e8
+        for name in list(rec["extrema"]):
+            if rec["extrema"][name][0] is None:del rec["extrema"][name]
+    report=write(out/("stage-%02d-return.json"%num),rec)
+    short={k:rec[k] for k in ("stage","level","family","design","status","error","score","extrema",
+                 "point_shape","point_sha256","closed_point_sha256","parent")}
+    short["report"]=report
+    return short,dict(point=pk,z=z,flow=coeff,spec=sp,design=design,score=score,identity=idx)
+
+
+def refine(cur,family,dest,cfg):
+    sp=cur["spec"];words=cur["z"];data=[];info=[];final=None
+    x,q=np.meshgrid((np.arange(41)+.27)*4/41,2*np.pi*(np.arange(53)+.18)/53,indexing="ij")
+    ref_times=(0.,.271,.5,.763,1.)
+    for n,(mult,phase_n) in enumerate(zip(cfg["director_multipliers"],cfg["fixed_phase_counts"])):
+        w=None
+        try:
+            w=field.World(sp,family,cur["design"],words,level=1.)
+            w.step/=mult
+            w.flow_coeff=cur["flow"];w.flow_offsets=cfg["frozen_flow_offset_counts"][n]
+            w.stored_prefix=probe.independent_prefix_and_collars(w,np.linspace(0.,1.,phase_n),cfg["fixed_angles"][n])
+            a=np.stack([w.read(x,q,t) for t in ref_times]);data.append(a)
+            actual=probe.measure(w,np.linspace(0.,1.,phase_n),cfg["fixed_radial"][n],cfg["fixed_angles"][n])
+            alternate=w if mult==1 else field.World(sp,family,cur["design"],words,level=mult)
+            if mult==1:alternative_data=a;alternative_actual=actual
+            else:
+                alternate.flow_coeff=cur["flow"];alternate.flow_offsets=cfg["frozen_flow_offset_counts"][n]
+                alternative_data=np.stack([alternate.read(x,q,t) for t in ref_times])
+                alternative_actual=probe.measure(alternate,np.linspace(0.,1.,phase_n),cfg["fixed_radial"][n],cfg["fixed_angles"][n])
+            difference=alternative_data-a
+            g0=eq.quantities(a[0])[0]
+            changed_initial=eq.quantities(alternative_data[0])[0]
+            independent=dict(director_multiplier=mult,complete_phases=phase_n,
+                 position_difference_to_frozen=float(np.max(np.linalg.norm(difference[...,0,:],axis=-1))),
+                 sixjet_difference_to_frozen=float(np.max(np.linalg.norm(difference,axis=-1))),
+                 maximum_initial_Gram_difference=float(np.max(eq.rel(changed_initial,g0))),
+                 maximum_own_initial_metric=alternative_actual["maximum_gram"],
+                 actual_five_sections=alternative_actual["physical_sections"],
+                 consistent_prefix_and_stencil=alternative_actual["consistent_prefix_and_stencil"],
+                 complete_sixjet_sha256=sha(raw(alternative_data)))
+            info.append(dict(level=n,success=True,director=w.donor.material,phase_count=phase_n,
+                    consistent_prefix_and_stencil=actual["consistent_prefix_and_stencil"],
+                    original_complete_rediscretization=independent,actual_stencil_step=w.step,
+                    maximum_gram=actual["maximum_gram"],actual_pieces=actual["pieces"],
+                    independent_closed_lip_rows=actual["independent_closed_lip_rows"],
+                    density_moments=actual["density_moments"],
+                    full_second_form=actual["full_second_form"],unpaid_normal_pairs=actual["unpaid_normal_pairs"],
+                    signed_normal_flow=actual["signed_normal_flow"],physical_sections=actual["physical_sections"],
+                    central_height_transport=actual["central_height_transport"],
+                    full_width_curvature_transport=actual["full_width_curvature_transport"],
+                    shared_world_rotating_flow=actual["shared_world_rotating_flow"],
+                    positive_packet_period=actual["positive_packet_period"],true_cauchy_collars=actual["true_cauchy_collars"],
+                    cartesian_collar_against_prescribed_metric=actual["cartesian_collar_against_prescribed_metric"],
+                    initial_angular_dependence_and_K=actual["initial_angular_dependence_and_K"],
+                    maximum_endpoint_quadrature_residual=actual["maximum_endpoint_quadrature_residual"],
+                    minimum_observed_endpoint_matrix_singular=actual["minimum_observed_endpoint_matrix_singular"],
+                    hard_transverse_metric_relative=actual["hard_transverse_metric_relative"],
+                    maximum_curvature=actual["maximum_curvature"],maximum_normal_chord=actual["maximum_normal_chord"],
+                    minimum_area=actual["minimum_area"],sampled_sixjet_sha256=sha(raw(a))))
+            entry,invalid=finite_record(info[-1])
+            if invalid:
+                entry["success"]=False;entry["nonfinite_numerical_fields"]=invalid
+                entry["exception"]=dict(type="NonFiniteMeasurement",message="Unrepresentable fixed-field measurements are identified individually.")
+                info[-1]=entry;data[-1]=None
+            elif n==len(cfg["director_multipliers"])-1:final=w
+        except (ArithmeticError,ValueError,np.linalg.LinAlgError) as e:
+            if len(data)==n:data.append(None)
+            else:data[-1]=None
+            info.append(dict(level=n,success=False,exception=exception(e),
+                separate_actual_prefix_and_collars=getattr(w,"stored_prefix",None)))
+    if final is not None:
+        g0=eq.quantities(data[-1][0])[0]
+        for a,detail in zip(data,info):
+            if a is None:continue
+            d=a-data[-1];detail["maximum_position_difference"]=float(np.max(np.linalg.norm(d[...,0,:],axis=-1)))
+            detail["maximum_sixjet_difference"]=float(np.max(np.linalg.norm(d,axis=-1)))
+            detail["maximum_gram_vs_finest_real_F0"]=max(float(np.max(eq.rel(eq.quantities(j)[0],g0))) for j in a)
+    record=write(dest/"fixed-field-refinement.json",dict(family=family,point=cur["point"],
+        shared_ambient_rotation=probe.identity(cur["flow"]),
+        fixed_inverse_metric=cur["identity"]["frozen_initial_metric"],frozen_words=cur["identity"]["frozen_words"],
+        interpretation="One fixed Run96 Cartesian position supplies all three complete true initial-metric and full-jet audits. The mesh, observation phases and independent derivative checks refine; the defining angular prefix, CK and central spline controls stay fixed. The full original three director/radial/CK discretizations are evaluated alongside and retain their own initial fields and measured differences. Only the fixed model enters the closed terminal.",
+        phase_angles=ref_times,evaluations=info))
+    return final,record
+
+
+def main():
+    ap=argparse.ArgumentParser();ap.add_argument("--params",required=True);ap.add_argument("--out",required=True)
+    ar=ap.parse_args();out=Path(ar.out);out.mkdir(parents=True,exist_ok=True);prm=json.loads(Path(ar.params).read_bytes())
+    paths=[Path(ar.params),*[HERE.parent / p for p in prm["physical_source_files"]]]
+    ids={f.name:dict(bytes=f.stat().st_size,sha256=sha(f.read_bytes())) for f in paths};ss=sha(jj(ids))
+    summary=dict(mechanism="Run96 one physical C2 Cartesian position, its first two spatial derivatives, one common rotating normal-tube word and the original mixed-type five-arc model.",
+                 sources=ids,source_set=ss,stages=[],terminals={})
+    summary["target_sha256"]=sha(jj(["Run96 differentiated C2 arc and spatial quintics, physical clamped double-ended five-arc shell, full R881/R876/R872 residuals, actual frozen F0 and complete ambient flow",ss]))
+    job=dict(out=out,source_set=ss);write(out/"summary.json",summary)
+    fam=prm["families"];order=[(f,d,0) for f in fam for d in range(len(prm["starts"]))]
+    order.extend((f,None,l) for l in (1,2,3) for f in fam)
+    best={};last={}
+    for num,(f,d,lv) in enumerate(order):
+        sp=prm["levels"][lv]
+        if lv==0:
+            design=prm["starts"][d];par=None
+            rng=np.random.default_rng(design["seed"]);shape=field.size(sp)
+            z=rng.normal(size=shape)*design["noise"]/np.sqrt(np.prod(shape[1:4]))
+            for side in range(2):
+                sign=1.-2*side
+                z[side,0,2,1,0]+=.85*sign*design["initial_shear"]
+                z[side,0,1,0,0]-=.30*design["initial_shear"]
+                z[side,1,2,0,0]+=.35*sign*design["initial_shear"]
+                z[side,3,3,1,0]+=.25*sign*design["initial_shear"]
+                z[side,4,1,0,0]-=.16*design["initial_shear"]
+                z[side,field.control.NC,2,0,0]+=sign*design["initial_shear"]
+                z[side,field.control.NC+1,1,1,0]-=sign*1.2*design["initial_shear"]
+                z[side,field.control.NC,3,2,0]+=.65*design["initial_shear"]
+        else:
+            par=best[f] if lv==1 else last[f];design=par["design"];z=field.lift(par["z"],sp)
+        event(dict(stage=num,family=f,level=lv,starting=True))
+        short,cur=stage(job,f,prm,sp,design,z,par,num)
+        summary["stages"].append(short);write(out/"summary.json",summary);event(short)
+        if lv==0 and (f not in best or cur["score"]<best[f]["score"]):best[f]=cur
+        last[f]=cur
+    cfg=prm["terminal"];mesh=np.linspace(0,1,cfg["mesh_intervals"]+1)
+    phases=np.unique(np.r_[np.linspace(0,1,cfg["phase_intervals"]+1),mesh])
+    for f in fam:
+        dest=out if f==fam[0] else out/f;dest.mkdir(exist_ok=True);cur=last[f]
+        world,ref=refine(cur,f,dest,cfg)
+        try:
+            if world is None:raise ArithmeticError("final fixed double-core field unavailable")
+            result=terminal.export(dest,cur["point"],phases,mesh,world.read,lambda x,q:world.read(x,q,0.),
+                 progress=lambda v:event(dict(terminal=f,measurement=v)),hold_patch=(0.,1.,.001,.015),
+                 material_witness=(1.,float(world.donor.psi_at_longitude(1.98,0.))),chart_read=world.chart,
+                 section_extra=np.unique(np.r_[1+field.control.extra_local(world.edge),3+field.control.extra_local(world.edge)]))
+            bounds=probe.certificate(world)
+        except (ArithmeticError,ValueError,np.linalg.LinAlgError) as e:
+            result=dict(point_sha256=cur["point"],completed_phases=0,phase_count=len(phases),phases=[],meshes=[],
+                  details=[],errors=[dict(where="complete double-lip closed body",**exception(e))],finite_extrema={})
+            bounds=dict(error=exception(e),actual_continuous_reach_verified=False)
+        try:
+            if world is None:raise ArithmeticError("no final represented physical surface")
+            final_flow=probe.measure_flow(world,phases,cfg["fixed_radial"][-1],cfg["fixed_angles"][-1],
+                                          cfg["terminal_flow_offsets"])
+        except (ArithmeticError,ValueError,np.linalg.LinAlgError) as e:
+            final_flow=dict(error=exception(e),requested_phases=len(phases),
+                            coefficient_identity=probe.identity(cur["flow"]),continuous_whole_reach_verified=False)
+        flow_file=write(dest/"shared-world-flow-terminal.json",final_flow)
+        result["shared_world_flow"]=flow_file
+        macro=write(dest/"continuous-macro-lip-bounds.json",bounds)
+        result["frozen_evaluation"]=ref;result["continuous_macro_bounds"]=macro
+        ix=write(dest/"closed-geometry-index.json",result)
+        summary["terminals"][f]=dict(point=cur["point"],index=ix,phases=len(phases),returned=result.get("completed_phases"),
+                 errors=result.get("errors"),finite_extrema=result.get("finite_extrema"),analytic_bounds=macro,shared_world_flow=flow_file,
+                 frozen_initial_metric=cur["identity"]["frozen_initial_metric"])
+        write(out/"summary.json",summary)
+    summary["finished"]=True;write(out/"summary.json",summary);event(dict(finished=True,stages=len(order),families=fam))
+
+
+if __name__=="__main__":main()
