@@ -35,7 +35,11 @@ def main():
     parser.add_argument("--prepared-bootstrap", action="store_true",
                         help="Use the complete bootstrap from an earlier step of this same job")
     parser.add_argument("--resume-r107", type=Path, help="Directory of the complete accepted R107 Actions artifact")
+    parser.add_argument("--cross-r107",type=Path,help="Accepted S=.58 source archive for a new S=.36 initial guess")
+    parser.add_argument("--cross-field",type=Path,help="Numerically matched full nodal input and its compact receipt")
     args = parser.parse_args()
+    if bool(args.cross_r107)!=bool(args.cross_field) or (args.cross_r107 and (args.case!="r111" or args.resume_r107)):
+        parser.error("Cross-window input requires both source and prepared full field on the distinct R111 route")
     if args.resume_r107 and args.case != "r107":
         parser.error("--resume-r107 is bound to the original 0.58 window")
     tall = args.case == "r111"
@@ -115,7 +119,7 @@ def main():
     from material_design_continue import original_finite_checks
     from material_design_secant_predictor import accepted_original
 
-    def restored_r107(archive, port):
+    def restored_r107(archive, port, *, source_only=False):
         import numpy as np
         archive = archive.resolve()
         prior_file = archive / "receipt.json"
@@ -156,6 +160,8 @@ def main():
         actual, arrays = accepted_original(old_stage/"run.json", repo)
         if actual["core_settings"]["homotopy"] != saved_row["target"] or actual["core_settings"]["halfwidth"] != .58:
             raise ValueError("The original accepted material has changed")
+        if source_only:
+            return actual, arrays
         shutil.copytree(accepted, save/"accepted")
         pending = prior["attempts"][-1]
         if (pending["stage"] != "prefix-006-M48-L0.05226069465"
@@ -306,6 +312,37 @@ def main():
             anchor, raw, next_target, first_guess = restored_r107(args.resume_r107, port)
             direct = False
             targets = deque([next_target,warm_lambda/4,warm_lambda/2,warm_lambda,.512,.75,1.])
+        if args.cross_r107 and modes==48:
+            import numpy as np
+            actual, original_arrays=restored_r107(args.cross_r107,port,source_only=True)
+            cross=read(args.cross_field/"cross-window.json")
+            field=args.cross_field/"unaccepted-field.npz"
+            if not (cross["source_window"]==.58 and cross["target_window"]==halfwidth
+                    and cross["accepted_prefix"] is False and cross["initial_sha256"]==digest(field)
+                    and cross["source_run_sha256"]==digest(args.cross_r107/"accepted/run.json")
+                    and cross["source_field_sha256"]==digest(args.cross_r107/"accepted"/actual["raw_return"]["file"])
+                    and cross["previous_narrow_receipt_sha256"]=="3bb867e25f7a6a09a09b0f735107c0ac91a0cfaba33e0862ff2e497c894451a9"):
+                raise ValueError("Cross-window initial field differs from its certified source and prepared receipt")
+            with np.load(field,allow_pickle=False) as proposal:
+                for key in ("x","y","pscale"):
+                    if not np.array_equal(proposal[key],original_arrays[key]):
+                        raise ValueError("Cross-window transfer changed original full "+key)
+                pp=proposal["p"]
+                if (pp.shape!=(48,) or pp[0]!=original_arrays["p"][0]
+                        or not np.allclose(pp[1:]*proposal["pscale"],cross["selected_physical_support"][1:],
+                                           rtol=1e-14,atol=1e-17)):
+                    raise ValueError("Cross-window transfer changed another physical parameter")
+            first_target=float(cross["new_lambda"])
+            if not 0<first_target<1:
+                raise ValueError("Invalid unaccepted initial homotopy")
+            raw=field
+            direct=False
+            targets=deque([first_target]+[s for s in (.0625,.09375,.125,.1875,.256,warm_lambda,.512,.75,1.) if s>first_target])
+            state["cross_window_initial"]=cross
+            phase=("solving distinct S=.36 equations at the sampled matching homotopy"
+                   if cross["numeric_inverse_fallback"] is None else
+                   "solving distinct S=.36 equations from the original S=.58 field at the previous narrow target")
+            save_state(phase)
         while targets:
             target = targets.popleft()
             controls = work / f"unaccepted-controls-M{modes}-attempt{len(state['attempts']):03d}.json"

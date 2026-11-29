@@ -18,7 +18,7 @@ def window(u,S):
     return np.where(t>.5,1-w,w)
 
 
-def solve(a,N):
+def solve(a,N,*,old_halfwidth=.675,old_lambda=.256,new_halfwidth=.36):
     L=np.pi/3
     x=np.linspace(0,L,N+1)
     dx=L/N
@@ -36,11 +36,11 @@ def solve(a,N):
     def integ(y):
         return dx/3*(y[0]+y[-1]+4*np.sum(y[1::2])+2*np.sum(y[2:-1:2]))
     u,rho=support(a,x)
-    cold=1-window(u,.675)
-    mold=.675+.15
+    cold=1-window(u,old_halfwidth)
+    mold=old_halfwidth+.15
     oldbeta=(integ(cold)-.5*mold)/(L-mold)
-    target=1+.256*(cold*(.5*rho-1)+oldbeta*(1-cold)*rho)
-    chi=1-window(u,.36)
+    target=1+old_lambda*(cold*(.5*rho-1)+oldbeta*(1-cold)*rho)
+    chi=1-window(u,new_halfwidth)
     def invert(lam):
         d=1-lam*chi
         b0=(target-lam*.5*chi*rho)/d
@@ -51,8 +51,14 @@ def solve(a,N):
         q=integ(rho*np.cos(3*phi))/(4*L)
         return q,der,phi,beta
     bracket=None
-    left=.256
-    for right in (.35,.45,.55,.65,.75,.85,.95):
+    left=old_lambda
+    stops=(.35,.45,.55,.65,.75,.85,.95)
+    if (old_halfwidth,old_lambda,new_halfwidth)!=(.675,.256,.36):
+        left=old_lambda*.5
+        stops=sorted({old_lambda,old_lambda*1.25,old_lambda*1.5,.15,.20,.256,*stops})
+    for right in stops:
+        if right <= left or right >= 1:
+            continue
         if (invert(left)[0]-a[0])*(invert(right)[0]-a[0])<=0:
             bracket=(left,right)
             break
@@ -71,7 +77,7 @@ def solve(a,N):
         uu,rr=support(c,xx)
         xx-=(uu-u)/rr
     uu,rr=support(c,xx)
-    m=.36+.15
+    m=new_halfwidth+.15
     bc=(integ(chi*rho/rr)-.5*m)/(L-m)
     f=rho*((1-lam*chi)/rr+lam*(.5*chi+(1-chi)*bc))
     def curve(v):
