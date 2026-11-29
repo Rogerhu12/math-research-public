@@ -8,9 +8,9 @@
 
 **公开两README已读提交：299f5da6fe2b4e3991c2b118b93ec0c42c5e8bb1**（2026-11-29T03:45:20Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
-远端额外规则比对：d20d930f0f8d722d9b893a09545216bbaacbf395（2026-11-29 05:20:28 UTC；两README/本课题差异为空，非CLI pull）。
+远端额外规则比对：4901d9e3ec0f28a43e8ec3d5177b34ca8496de85（2026-11-29 05:25:21 UTC；两README/本课题差异为空，非CLI pull）。
 
-11-29T03:51Z后CLI不可用；05:16:10Z仍No usable execution environment，04:45:20Z小时pull已受阻。已授权Git接口逐条安全快进（不是pull），恢复即补真实pull；03:19Z新partial clone serre-live-20261129b保留。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
+11-29T03:51Z后CLI不可用，05:16:10Z仍No usable execution environment；04:45:20Z小时pull受阻已记录。现触发既有只读serre-terminal-rule-sync，待真实pull回执；API比对不算pull。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
 H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-quartic-norm-resultant.md)、[最新open前态](open-archive-2026-11-29-before-quartic-norm-resultant.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 

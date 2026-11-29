@@ -128,3 +128,10 @@
 - 本原变化多项式的区间lcm引理逐处根审：复根实部最大空段给连续整数块；q-adic Gauss乘性精确消负赋值根与leading项，每个整根可另取最大点，其他项由差值阶乘界控制。根可重、根域可分歧，未把分数赋值当整数；全部素数乘积给真实整数lcm下界。Sylvester整Bezout、去content的整除及系数有效界合得D≫p²/log⁴p，不借未证素数密度或域独立性。全文未执行数学程序。
 - 上一条R1314安全快进54157ec20511e2a6109ef7c18c61dfc40b3fc335，唯一父5dcc5fbb8dcdf3fd03636382e1fb131c7fa1e8cc（2026-11-29 05:17:22 UTC）。初父96ea25d8a4189c68737fcfd2b1e726b297019988更新UNKNOWN即读ea98affb995076a31f1e6483dc80ad4aa650337e；再UNKNOWN即读5dcc5fbb8dcdf3fd03636382e1fb131c7fa1e8cc，各次两README/本课题无差异，第三次成功。R1317候选c12a9150644f6b161dd0efe4cc22a48f21b00c75全文核通过，H/open完整前态归档。
 - 本push规则：本次R1317 API第1次安全快进；真实main d20d930f0f8d722d9b893a09545216bbaacbf395（2026-11-29 05:20:28 UTC），对父54157ec20511e2a6109ef7c18c61dfc40b3fc335比两README/本课题差异为空。唯一父、expected_sha及force=false；拒绝即读新head比较重建。API非pull，恢复补真实pull；主目标OPEN。
+
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：恢复公开Actions真实终端pull
+
+- 本地exec持续无环境，回读既有只读工作流.github/workflows/serre-terminal-rule-sync.yml（blob27a016d27d5112228062c86c0ac67aca534440f8）：无仓库写权限、blob:none深度一部分clone，真实git pull --rebase origin main，随后对last_read_rules_commit逐字diff两README并输出SHA/UTC/hash。现仅更新原request JSON触发一次；不修改工作流、不使用PAT、不运行数学、不上传artifact。回执成功且读过diff前不改变已读提交字段；原漏掉的小时pull记录保留。
+- 上一条R1317已安全快进77cc49af305cccf60e7589cd9b07c5ac350c7c50，唯一父d20d930f0f8d722d9b893a09545216bbaacbf395（2026-11-29 05:20:28 UTC），两README/本课题无差异，首次成功。
+- 本push规则：终端pull请求API第1次安全快进，唯一父4901d9e3ec0f28a43e8ec3d5177b34ca8496de85（2026-11-29 05:25:21 UTC），对77cc49af305cccf60e7589cd9b07c5ac350c7c50比两README/本课题无差异；expected_sha/force=false。仅触发既有只读工作流，真实pull待执行回执。
