@@ -346,3 +346,7 @@
 ## Run73原plain两失败与五件最小修复的完整独立重启
 
 [完整原失败和修复](../notes/2026-11-29-run73-plain-failure-and-complete-independent-restart.md)：原46210785423/1两plain实返AttributeError且0/15；原具体堆栈未刊，源码g.phi缺失另已定位。改用真实g.m/g.n，并增加实际异常有限返回及按提交独立concurrency；38科学输入、四×三×五与60整网/13–49相全保。原两prebent不取消，新四族不用旧坐标。五改件和全部历史整身份保。
+
+## Run74三族各自完整连续宏观位移与原终态
+
+[完整结论](../notes/2026-11-29-run74-three-shells-continuous-support-and-finite-terminals.md)：18stage和各同场三级/69相7网均自然完整。三个真实连续场的整像held/D分别≥.242956596/.212533130/.336364083；每家都以自身完整D、开握和含反射δE支付课题第二项。主曲率及真实g0相对Gram仍失败，不能用小接缝或有限无碰撞补reach。21整网/世界系数/knots/原有理证和供体前末身份全部保。
