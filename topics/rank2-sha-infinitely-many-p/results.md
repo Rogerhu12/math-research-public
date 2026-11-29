@@ -283,3 +283,7 @@
 ### R1076§24：全étale核的原标签与固定域高精度迹
 
 真核导数给标签s_k=−34F″/(2b²F′)，完整固定域迹保原负二角与两处精度；泛整参数确有非零，T=0及F″的全部外素分母仍独立未闭。 [同编号全文](results/R1076-original-negative-two-global-traces-and-denominators.md)。
+
+### R1076§25：原不平移Landau迹的非零与外分母下界
+
+固定磁热核给原T=0三源组合的全迹，在密度一层/角非零且复有界；原I零同时迫两普通位深整除，所需外分母至少p^(2r+1)，未忽略此成本。 [同编号全文](results/R1076-original-negative-two-global-traces-and-denominators.md)。
