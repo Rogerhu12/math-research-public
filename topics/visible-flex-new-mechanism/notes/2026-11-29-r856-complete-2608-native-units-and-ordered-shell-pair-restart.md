@@ -1,0 +1,7 @@
+# Continue the completed R856 physical shell-pair prefix
+
+The original 238-binding scientific allocation saved 1,177 new ordered-pair blocks. Its complete 747,773,080-byte source includes the 1,431 earlier scientific objects and both prior ledger prefixes. The later 748,018,613-byte metadata archive contains that original ZIP, every original native header and a complete ordered ledger and inventory.
+
+The receiver verifies the two complete archives, all 2,608 native object identities, the five physical ancestor receipts and the saved and in-memory observations in their respective native representations. It records the differences and checks their common input, coordinate vector, retained records and independent parent frontiers. There are 2,416 consecutive completed blocks of 256 ordered pairs. The first unpaid block is [618496,618752) for the actual 3,852-component returned vector and phase 1.0. The 3,851-component axial parent remains in its own history.
+
+The initial charge guard reads the restored journal and all native filenames before entering the original scientific solver. Its first new transaction must be that exact pending block, and it rejects an attempted second charge for any restored operand. The original controller, four physical material grids, full shell, 1,800-second allocation, eight-iteration ceiling and level one are retained. The first new cost and the original prefix are checked again after the process.
