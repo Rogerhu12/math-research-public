@@ -1,0 +1,7 @@
+# R1051–R1100：同编号结论续索引（二）
+
+承 [续索引一](PROOF-INDEX-R1051-R1100-CONTINUATION.md)，主目标仍未完成。本页自R1077§35续接，所有编号沿原课题不重启。
+
+### R1077§35：实际双CM权一形式、四个分支与全部Fourier首导
+
+显式D4扩张给g=η(3z)η(21z)及权二搭档，实际张量恰为E63与其秩零−7扭；原坏Euler全保。四条CM分支首导的差为指定非零p-adic log乘未稳定化g(pz)，另域反圆方向由真Mackey给出。 [同编号全文](../results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。

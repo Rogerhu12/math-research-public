@@ -527,3 +527,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R1078§28：全标签下降后的整Coleman读数与双离散对数有限和
 
 先把全部p′标签整降至真实p射线半局部域，才用CW₁整同构；非分歧度不作p除法，异常大分点域不充自由模。CRT、1069平滑、β全Euler和两个逆标签给固定有理G的完整双离散log有限和；无穷p独立非零仍缺。 [同编号全文](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。
+
+### R1077§35：实际双CM权一形式、四个分支与全部Fourier首导
+
+显式D4扩张给g=η(3z)η(21z)及权二搭档，实际张量恰为E63与其秩零−7扭；原坏Euler全保。四条CM分支首导的差为指定非零p-adic log乘未稳定化g(pz)，另域反圆方向由真Mackey给出。 [同编号全文](results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。

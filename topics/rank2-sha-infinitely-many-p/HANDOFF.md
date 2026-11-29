@@ -7,16 +7,16 @@
 固定 E/Q、rank≥2、无穷不同 p 的通常全 Sha[p∞] 有限；固定有限族联合无穷可用鸽巢。有限 p、变曲线或条件接口均非完成。root 独占 refs/H/open/log/index；每结论即推，非FF或 cannot-lock-ref 立即实际 pull --rebase、核 README 差异、再推至成功，禁 force。两库每推前且至少每小时实际 pull；新规则只读 diff 立即执行，已读提交记此。已登记不重做。令牌只在命令行/进程，不入文件、提交或 API。
 根12无额外审批门；根16新代理须 gpt-6.2-astra/ultra。**数学执行仅公开 Actions：4CPU/16GB/6h，账户≤20并发**；本地仅文本、哈希、语法。根15不存可重算输出、log、矩阵，仅源/参数/run/hash。H<10KB、每MD<100KB、topic<200MB。
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
-[此前完整H](notes/2026-11-29-handoff-before-double-cm-and-finite-coleman.md)保至R295§47/R1077§33/R1078§26及全部归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)。
+[此前完整H](notes/2026-11-29-handoff-before-double-cm-and-finite-coleman.md)保至R295§47/R1077§33/R1078§26及全部归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
 
-- 最新实际pull --rebase：公开08:59:14 UTC/main 5cb43bba4b0c945972374d5541591cc98c5466d0（2026-11-29），私库08:59:18 UTC/main e90fefa461d73ed70fb2e96cda53011ed01e37e5（2026-11-29）。
+- 最新实际pull --rebase：公开09:04:04 UTC/main ff2ad5ece56bebf15a91ac09b6f3311626cf0827（2026-11-29），私库09:03:40 UTC/main 0a54cbabe0f48e5a0a8c75e519ca854f63a30b8e（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse-index，后续pull不加depth1。原路径链接scratch/rank2-git-persistent-20261129-0827的public/private，工作树及refs持久；共享磁盘满使两objects整目录暂移/dev/shm/rank2-private-objects-20261129-0843及rank2-public-objects-20261129-0853。shm重置须补对象/部分重克隆，未手删pack。[环境旧记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 06:56–07:52曾因executor不可用错过07:48/07:49小时pull；已诚实记入上述完整H及log，恢复后继续实际两库pull。
-已推R295至§47、R1077至§34、R1078至§28。
+已推R295至§47、R1077至§35、R1078至§28。
 现继续双源真野Miller与新辅助射线；原q-log指定极及真实同源归一；七线同处配对与圆分导数。均未冒作完成。
 
-已根审待发布：checkpoints/root-reviewed-20261129-0853中的R1077§35/36、R295§48。R295负一特化及新反圆BF在各代理原独立稿，须逐式根审。
+已根审待发布：checkpoints/root-reviewed-20261129-0853中的R1077§36/37、R295§48。R295负一特化及新反圆BF在各代理原独立稿，须逐式根审。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -27,9 +27,9 @@ R1067旧卷细节保于[上一份完整H](https://github.com/Rogerhu12/math-rese
 
 ## 新固定 E63 输入与未闭主桥
 
-R1077已登记至§34，全文见 [E63完整源](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)、[原O母量续卷](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)及 [七同源与同处派生类](results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
+R1077已登记至§35，全文见 [E63完整源](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)、[原O母量续卷](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)及 [七同源与同处派生类](results/R1077-e63-seven-isogenies-and-same-place-derived-pairings.md)。
 E63两点由5/11二下降独立；κ=2−δ、D=252、h=D/κ。完整ε63、253平滑、真实θ、usual全Selmer s≥2且坏s≥4保全；JLK两变量及局部整基给两位真实I^s，不借全域自由假设。固定R_h(ξ)=0、R′_h(ξ)≠0，全部π/β纤维与κ²四十二标记已付；固定Cauchy全矩不得代原单槽。
-§§27–30付原固定Cauchy全矩、β管、真实六七线、E63/E12348及两rank0参考，全49 Mellin非零原在二次角。§§31–33付真实六线域、同曲反射互反、秩零对向一次T导数、三个L′(1)>0及固定六次域全Sha分解；原Robert整生成、36/252标与7-Euler全保后，Y=E[7]/μ₆真实对应迹在同一普通位的49杯非零。§34两半真实范数同处派生杯非零，但反对角局部值无全域松弛原像；K′真反圆方向只给混合Bockstein，尚缺原O/T²比较。
+§§27–30付原固定Cauchy全矩、β管、真实六七线、E63/E12348及两rank0参考，全49 Mellin非零原在二次角。§§31–33付真实六线域、同曲反射互反、秩零对向一次T导数、三个L′(1)>0及固定六次域全Sha分解；原Robert整生成、36/252标与7-Euler全保后，Y=E[7]/μ₆真实对应迹在同一普通位的49杯非零。§34两半真实范数同处派生杯非零，但反对角局部值无全域松弛原像；K′真反圆方向只给混合Bockstein，§35显式D4双CM权一g=η(3z)η(21z)，与权二f真张量为E63⊕E′；四分支全部Fourier首导差为非零log乘g(pz)。尚缺原O/T²比较。
 
 ## 原 S 的独立直接门
 

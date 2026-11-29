@@ -917,3 +917,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R1078§28：全标签下降后的整Coleman读数与双离散对数有限和
 
 先把全部p′标签整降至真实p射线半局部域，才用CW₁整同构；非分歧度不作p除法，异常大分点域不充自由模。CRT、1069平滑、β全Euler和两个逆标签给固定有理G的完整双离散log有限和；无穷p独立非零仍缺。 [同编号全文](../results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。
+
+## 后续同编号结论
+
+自R1077§35起见 [续索引二](PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)；本卷内容与全部历史链接保留。

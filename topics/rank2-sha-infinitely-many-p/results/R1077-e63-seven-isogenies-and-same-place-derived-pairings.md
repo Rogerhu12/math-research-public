@@ -347,3 +347,71 @@ $$
  \left[\,D_+(X,Y,W^2)\ \ \ W b_-(X,Y,W^2)\,\right].
 $$
 在 $W$ 的一次项，最后一列是 $s_\pi'$ 到上述杯积的矩阵。全 $F$ 复形的 Euler 秩为二，行列式的原生元位于二次外积。前节非零的对角双线性读数和此次反变杯积的关系仍待证明。尤其尚无该反变杯积非零或受原点 $T^{-2}$ 派生量控制的结论。
+
+## 35. 两个 CM 域的权一尖点、实际三变量系数及四分支首阶式
+
+取 $K=\mathbf Q(\delta)$、$\delta^2=-3$、$\delta=1+2\omega$、$\kappa=2-\delta$、$K'=\mathbf Q(\sqrt{-7})$、$F=KK'$。令 $E=E_{63}$、$E'=E^{(-7)}=E_{-21609}$；每个正整数下标表示曲线 $y^2=x^3+b$。固定 $p=N\pi>253$、$\pi\equiv1\bmod252\mathcal O_K$ 的度一射线，用同一嵌入 $\overline{\mathbf Q}\hookrightarrow\overline{\mathbf Q}_p$。这使 $p$ 在 $F$ 中全裂。下面的 $p$ 进对数取 $\log_p p=0$。
+
+### 35.1. 同一权一尖形式的两种本原诱导
+
+令 $A=\delta\kappa=5+4\omega$，$\bar A=-\delta\bar\kappa$。$\kappa,\bar\kappa$ 处的奇估值分别见证两者在 $K^\times/K^{\times2}$ 中独立，且 $A\bar A=21$。令 $M=K(\sqrt A,\sqrt{\bar A})$，$a$ 仅改变 $\sqrt A$ 的符号，$c$ 是交换两平方根的复共轭，则 $\operatorname{Gal}(M/\mathbf Q)=D_4$。取 $\sqrt{-7}=\sqrt A\sqrt{\bar A}/\delta$。$d=ac$ 固定 $\sqrt{-7}$，$d^2$ 改变两平方根的符号，故 $G(M/K')=\langle d\rangle$ 循环四阶。令 $\lambda$ 为 $K(\sqrt A)/K$ 的二次角色、$\iota(d)=i$。有
+$$
+ \rho=\operatorname{Ind}_{K}^{\mathbf Q}\lambda
+       \simeq\operatorname{Ind}_{K'}^{\mathbf Q}\iota,\qquad
+ \lambda\lambda^c=\chi_{-7}|_K,\quad
+ \iota^2=\chi_K|_{K'},\quad\det\rho=\chi_{-7}.
+$$
+具体在基 $e_1,e_2=ce_1$ 中 $a=\operatorname{diag}(-1,1)$，$c$ 交换基，$d$ 为矩阵 $\bigl(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\bigr)$，$d$ 的两特征线为 $\langle e_1\pm i e_2\rangle$。这些数据也直接给 $\operatorname{End}\rho=1\oplus\chi_K\oplus\chi_{-7}\oplus\chi_{21}$。
+
+$A\equiv1\bmod4$ 使二次扩张在 $2$ 上不分歧（使用整元 $(1+\sqrt A)/2$）；其余有限素只有 $\delta,\kappa$ 的奇估值，均为驯二次分歧。$\lambda$ 的导子恰是 $\delta\kappa$，因此 $\rho$ 的绝对 Artin 导子为 $3\cdot21=63$。在 $K'$ 诱导，这强制 $\iota$ 的导子范数为 $9$；$3$ 在 $K'$ 惰性，故此导子为 $(3)$。共同本原权一特征形式是
+$$
+ g_0=\theta_K(\lambda)=\theta_{K'}(\iota)=\eta(3z)\eta(21z).
+$$
+最后一式可直接用 eta 商判据：$3+21=63/3+63/21=24$，权为 $1$，角色 $(\frac{-63}{\,\cdot\,})=\chi_{-7}$，每个尖点的阶正。$\Gamma_0(63)$ 的指标 $96$，Sturm 界为 $8$。$2,5$ 在 $K$ 惰性，$3$ 的唯一素在 $\lambda$ 导子中，$a_4=-\chi_{-7}(2)=-1$。$7$ 只有 $\bar\kappa$ 项，$A\bmod\bar\kappa=-1$ 为非平方，故 $a_7=-1$；乘法性给 $a_6=a_8=0$。两式到 $q^8$ 均为 $q-q^4-q^7$。
+
+### 35.2. 权二搭档、三处本原因子与实际反对角变形
+
+令 $\psi=\psi_{63}$ 为 $E/K$ 的一型 Hecke 角色（对好素理想用算术 Frobenius 的 Tate 本征值），置 $f=\theta_K(\psi\lambda)$。原 $\psi$ 的导子为 $252\mathcal O_K$。在 $\delta$ 上 $\psi$ 的导子指数为 $4$，乘导子指数 $1$ 的二次角色后不变；在 $\kappa$ 上本原六次乘二次得非平凡三次，在 $\bar\kappa$ 上本原六次不变，$2$ 上无新分歧。因此 $f$ 水平为 $3\cdot252^2=190512$，Nebentypus 为 $\chi_{21}$，因 $\lambda|_{\mathbf A^\times_\mathbf Q}=\chi_K\det\rho$。在取算术 Frobenius 的系数规范中，张量诱导给
+$$
+ V_f\otimes\rho=\operatorname{Ind}_K^\mathbf Q(\psi)
+       \oplus \operatorname{Ind}_K^\mathbf Q(\psi\chi_{-7})
+       =V_pE\oplus V_pE'.
+$$
+这也适用于 KLZ 的 $M(f)^*\otimes M(g)^*$ 在 $j=0$ 的 Tate 规范，其中 $f$ 的未分歧商在算术 Frobenius 取 $U_p(f)$，且 $\rho$ 自对偶；整体同时取共轭不改变两个曲线分量。对 $\ell=2,3,7$，两曲在每个 CM 惯性分量均有非平凡驯或野角色，在 $3$ 处可先限制到 $K_\delta$，故上述直和的 $I_\ell$ 不变量为 $0$，三个本原 Euler 因子均为 $1$。同样 $a_{\ell^r}(f)=0$ 对 $r>0$ 和这三个素数成立（每个可能理想都含导子素）；故 KLZ 的非本原 Dirichlet 系数定义在这些位置亦无多余 Euler 项。沿两域的权变形仅变 $p$ 上角色，限制到这些惯性群的表示不变。
+
+在 $K'$ 分支给 $\iota$ 乘实际单边普通角色 $\Theta_s$，$s=k-1$ 是权参数；另一个分支的有限角色为 $\iota^{-1}$。限制到 $G_F$，$\lambda,\iota,\iota^{-1}$ 均是 $G(M/F)=\langle d^2\rangle$ 的非平凡二次角色。因此两种乘积均为 $1$。两个二次子群只有一个双陪集，Mackey 给两次真正的系数同构
+$$
+ V_f\otimes\operatorname{Ind}_{K'}^\mathbf Q(\iota^{\pm1}\Theta_s)
+  \simeq \operatorname{Ind}_{F}^\mathbf Q(\psi|_{G_F}\Theta_s|_{G_F}).
+$$
+在 KLZ 的 cyclotomic 变量同时乘 $\langle\chi_{\rm cyc}\rangle^{-s/2}$（取平凡有限角）。实际单边角色满足 $\Theta_s\Theta_s^c=\langle\chi_{\rm cyc}\rangle^s$，于是剩余变形为 $\Theta_s/\langle\chi_{\rm cyc}\rangle^{s/2}$，正是从 $K'$ 反圆分塔拉回 $F$ 的角色。用相反互反约定时需将本行两个可变角色同时反取。Lamplugh 的三变量 Selmer 上界另有 Hyp(A) 中对 $F/K$ 共轭不等的假设；本底角色从 $K$ 降下，不满足这项。这里使用了张量的诱导等式。
+
+[Lamplugh，Hyp(A) 与定理 1.1](https://arxiv.org/pdf/1611.05702)。[Kings–Loeffler–Zerbes，§§7–8](https://arxiv.org/pdf/1503.02888)。
+
+### 35.3. 四分支与全部 Fourier 首阶
+
+$p$ 在 $F$ 中全裂，故 $\rho(\operatorname{Frob}_p)=\alpha I$，$\alpha=\pm1$。四条实际普通 CM 分支的共同 $p$ 稳定化是 $g_\alpha(z)=g_0(z)-\alpha g_0(pz)$。固定 $C=K$ 或 $K'$ 的一个 $p$ 位。记 $G_{\theta,C}(s)$ 为在这一 CM 型上随权变化且在 $s=0$ 有限角色为 $\theta$ 的 Hida theta 族；四个 $\theta$ 为 $\lambda,\lambda^c,\iota,\iota^{-1}$。两域类数均为 $1$。对与所选 $p$ 素互素的理想 $\mathfrak b=(b)$，用 $\theta(\mathfrak b)\langle b\rangle^s$，选定 $p$ 嵌入下 $b$ 为单位，变更生成元的根单位被 $\langle\cdot\rangle$ 消去。有限角色在非本原理想处延零。这给出族的全部 Fourier 系数，其整数权在 $s\equiv0\bmod(p-1)$ 与相应单边稳定化的经典 theta 级数相合。四个物理普通线为 $\langle e_1\rangle,\langle e_2\rangle,\langle e_1+i e_2\rangle,\langle e_1-i e_2\rangle$，取另外的实质相同 Tate 对偶规范仅交换各对中的标记。Betina–Dimitrov 对 Klein 型证明四条皆为不同分支，完成局部代数为四个权环沿剩余域的纤维积。
+
+若 $p\nmid n$，将同范数的理想换为 $\bar{\mathfrak b}$，得到每对共轭分支的导数半和
+$$
+ \tfrac12\big(a_n'(G_{\theta,C})+a_n'(G_{\theta^c,C})\big)
+       =\tfrac12\log_p(n)a_n(g_0).
+$$
+有 $\log b+\log\bar b=\log n$；含 $3,7$ 的理想将导子和角色同时共轭，故亦成立。对 $n$ 与 $p$ 互素、$r\ge1$，选 $\beta_C$ 生成另一个在给定嵌入为单位的 $p$ 素。每条分支都有
+$$
+ a_{p^rn}(G_{\theta,C}(s))
+       =(\alpha\langle\beta_C\rangle^s)^r a_n(G_{\theta,C}(s)).
+$$
+$\beta_C$ 的 $p$ 进对数与生成元选择无关。相减两域平均得 $r\alpha^r\log_p(\beta_K/\beta_{K'})a_n(g_0)$。在未稳定化 $g_0$ 中 $a_{p^{r-1}}=r\alpha^{r-1}$，因此有完整的 $q$ 级数恒等
+$$
+ \tfrac12\big(G_{\lambda,K}'+G_{\lambda^c,K}'
+       -G_{\iota,K'}'-G_{\iota^{-1},K'}'\big)
+       =\alpha\log_p(\beta_K/\beta_{K'})g_0(pz).
+$$
+在 $F$ 中 $(\beta_K)$ 和 $(\beta_{K'})$ 各由两个不同素组成，两对子集恰相交一个素。故两者的商非根单位，但在所选 $p$ 嵌入为单位；有限 $p$ 进域上单位的对数之核是其根单位，故上式标量对这些 $p$ 全非零。此项是未稳定化 $g_0$ 的 $p$-old 广义特征方向。另一方面 $K'$ 两分支的比对所有与 $3$ 互素的指标都是扭 $\chi_K$，因为 $\iota^2=\chi_K|_{K'}$。$f$ 的 Fourier 系数被此扭固定，含 $3$ 的系数又全零，故逐 $n$ 有
+$$
+ a_n(f)\big(a_n(G_{\iota,K'}(s))-a_n(G_{\iota^{-1},K'}(s))\big)=0 .
+$$
+这是 $f$-主导的 Dirichlet 系数检验。共轭分支的局部普通线仍然不同。
+
+[Betina–Dimitrov，导言的双 CM 四分支专例，§4.2 与命题 5.4](https://arxiv.org/pdf/1907.09422)。[同作者，§§2.2、2.6、3.1](https://www.numdam.org/item/10.5802/jtnb.1176.pdf)。
