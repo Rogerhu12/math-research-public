@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：33d29fb18d2013ab819cbe7434abe8a6e4b6beb0**（2026-11-29T08:38:38Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：8786b835eba92fdc33e1003b517b5c61c80e69bf**（2026-11-29T08:41:34Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 CLI正常；03:51Z中断/04:45:20Z逾期及06:58Z短断回执沿归档。08时满盘修复后运行环境重置清了临时objects；08:26Z新blob:none完整历史partial clone已复原本卷.git/objects，不再依赖临时卷。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-logarithmic-finite-pole.md)、[最新open前态](open-archive-2026-11-29-before-logarithmic-finite-pole.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-denominator-class-quotients.md)、[最新open前态](open-archive-2026-11-29-before-denominator-class-quotients.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -22,7 +22,7 @@ R1312/14/17/18全p奇分歧包含、短负位及D≫p²/(logp)⁴沿open/原文�
 
 R1320/21原模3商、重合cube参数及dyadic相位已付；D≥p²/512、指定整支D≥p^(4/3)/64，保v₂(m)=2与非满4Pell例外，完整条件沿原文。
 
-R1324原X_ns⁺(5)整cube仅六CM；非CM整cube模5满，固定覆盖大p满5/7/11。非整指数方程及阈值依赖沿原文，不扩为绝对界。
+R1324原X_ns⁺(5)整cube仅六CM；非CM整cube满5，固定覆盖大p满5/7/11。非整指数式与阈值依赖沿文，不扩绝对界。
 
 R1325全Euler/PY/MV给p1mod3异域D≫p^(12/5+η)，全p保U权；指定纠缠整支D≫p^(2−ε)，kQ给U≫p^(6−ε)。原条件沿文，D/U无上界。
 
@@ -40,15 +40,17 @@ R1335四M_d秩1、挠C₂，δ=[3d]锁原P=nG、(n,6)=1，B_n=Zᵖ支集恰原j�
 
 R1336裸素指标B_r=Zᵖ反造同一辛模6及CM模p的非CM F_r；真12同源、局部有限平坦、固定水平d²排除全部已付。四个固定k/[c]真立方核心有界p iff四EDS全指标完幂有限；范围不含变化k/[c]。
 
-R1337规范高度0.9<2ĥG、2ĥP₀<12及(n₀,6)=1迫G=±P₀；真d163/q17的Hasse两值和阶9给r≡±1mod9，未排余类。
+R1337高度比与(n₀,6)=1锁G=±P₀，d163的q17实际阶9迫r≡±1mod9；全部高度与Hasse两值沿文，未排余类。
 
-R1338四整EDS完幂素指标相对密度0，p>P、r≤R时计数≤C R X^−.01（X_*≤X≤min(R,P²/64)）；真CM窄扇区、类数及原j次数均已付。全指标自然密度0，不能代有限性。
+R1338素指标完幂相对密度0、全指标自然密度0；计数≤C R X^−.01，X_*≤X≤min(R,P²/64)。CM扇区/类数/高度全部条件沿文，密度不代有限性。
 
-R1340原Eisenstein理想原始除子给J=(Π_(lᵃ∥n,l1mod3)(2a+1)−1)/2个不同正Tate分母另加一位，均q>n，正位q≥(p−1)²。n≠n₋时n n₋≫p logn、p logp；split素r≫p logp且至少两位。真理想收缩/相位/高度及完整条件沿文，惰性指标未排。
+R1340真CM理想原始除子给J个正Tate分母另加一位，均q>n，正位q≥(p−1)²；n≠n₋迫n n₋≫p logn、p logp。J完整式、真收缩及split r两分母条件沿原文/前态，惰性未排。
 
 R1342同列双真完幂差h=2或h≫min(p_i)^η（η<.1738）；h2迫τ(r+1)≫P^.08及r+1≥exp(c logP loglogP)。真射线/同位CM提升/全高度已付，不排孤立点。
 
-R1343四EDS的(m,6)=1时B_m1 iff m1，原整模6全表只余同j两CM顶点。B_n=Zᵖ的全部素因子ℓ≫p^η（η<.1738）；ℓ²≤c p logp迫n≥(2p−1)^(p/2)，splitℓ≤c′p logp迫n≥(p−1)^p。完整PT射线/局部及范围沿文，无n上界。
+R1343的(m,6)=1时B_m1 iff m1；原B_n=Zᵖ全部ℓ|n均≫p^η（η<.1738）。小ℓ²或split小ℓ分别迫n≥(2p−1)^(p/2)、(p−1)^p，阈值与PT射线/局部条件沿文，无n上界。
+
+[R1346](results/R1346-original-denominator-prime-split-class-quotients-and-CM-elliptic-units.md)：每个q|B_r、e=v_qB_r、1≤k≤e−1给Cl_(q)(Q(M[qᵏ]))满射自然M[qᵏ]；q上全分裂，split两侧各在度φ(qᵏ)小域给循环qᵏ商。Rubin自然χ第一层的全部实际导子范数椭圆单位均为q次幂类，inert保两字符整轨道。首局部导数因rank1已零，独立高阶非消失仍待。
 
 ## O1：原两jet及真实p进位
 

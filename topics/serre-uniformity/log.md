@@ -405,3 +405,13 @@
 - C_R=DB(Q)确为2κ(2v)^(1−4k)a0(v²)^(2k)binom(m,k)(5/6)_N(1)_N/((4/3)_N(1/2)_N)≠0。准确清极后R°=U²B(V)+C_R(V+v)/U，Q恰简单极、−Q不添极；3R°ω的唯一有理主部是C_RdV/(V−v)。乘H₁后多项式次数< p−1，故相对Cartier读数为C_RH₁(Q)dV′/[3(V′−vᵖ)]≠0。只付有限端，不宣原e/K₄已闭。
 - R1344已推d27295a38d621b2f937e198563cc7bb3f6360b05，父4a41f6069340c0b1b60062e0ca618e9909232a3f；08:28:43Z首次pull后非快进，立即08:28:52Z再pull/rebase并推成，两次README空diff。H/open前态逐字归档；全部数学纸面，主目标OPEN。
 - 本push规则：本地真实pull至 33d29fb18d2013ab819cbe7434abe8a6e4b6beb0（2026-11-29T08:38:38Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1346 原分母整塔分裂类群商
+
+- root全文独核14a9a1488d3f47544f27c977b8f25d6365c29e91。原q>r与形式对数等距给所有1≤k≤v_qB_r−1的Q_q内实际qᵏ除点；Bezout归回同一自由生成元G，不能对含q复合指标未经扣除照用。全部分母同时允许k=p−1，不声称全部k≥p−1。
+- 亲读Rubin作者原文Cor5.20(ii)的精确6f互素满Cartan条件；Q(M[qᵏ])含L，由完整Cartan与复共轭交换split两线得G_Q不可约。Sah中心−I直接在T_k对首层M[q]给H¹0，非q倍生成元使modq平移非零；不可约/Nakayama得整M[qᵏ]，没有把T1非零直接外推Tk。q上全除点已在completion，余位有限惯性落无挠1+qM₂并由NOS变好，再以étale除点给非分歧；类群商带原自然共轭作用。
+- split单侧Rπ=[barπᵏ]Q_k在度φ(qᵏ)底域的群由大层平移满像支付；q两位直接有当地πᵏ除点，余位亲读RubinTh5.7(ii)确认单侧无挠惯性已给好约化，再付étale。并未向下传递大域非分歧。Dainobu原文Th4.1/4.6亦亲读，仅作一般Kummer比较，不用其条件代本篇证明。
+- 亲读RubinDef7.1/7.16/8.1、Prop7.8/8.2、Lemma9.1及Cor9.6/9.8，Theta判别式缩放、导子范数代表和实际η全吻合。非零自然χ类商经同侧Cor9.8逆否给全部η的q次幂；μχ零由split独立Cartan乘积或inert范数字符排除，inert保λ/λ^q整轨道。Coates–Wiles及Prop10.6的首局部指标已因G非挠自动零，高阶非消失尚待。全文纸面。
+- R1345已推07e824cdb67c36ddb2764161b88d28eac34bd01b，父33d29fb18d2013ab819cbe7434abe8a6e4b6beb0；08:38:28Z首pull后nonFF，立即08:38:38Z再pull/rebase成功，两README两次diff空。H/open逐字前态归档，主目标OPEN。
+- 本push规则：本地真实pull至 8786b835eba92fdc33e1003b517b5c61c80e69bf（2026-11-29T08:41:34Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
