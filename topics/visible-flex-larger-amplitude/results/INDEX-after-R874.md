@@ -291,3 +291,5 @@
 - [R925：真刚性特征角的三维夹持转接](R925-a-clamped-transfer-to-the-true-rigid-characteristic-of-the-retreated-cap-corner.md)：真实ξ⁷角、ζc∼ξ⁹ᐟ²与u_b∼ξ⁹ᐟ⁴；精确径向Gram及双边2jet，另两Gram仅随选小角缩小，非同固定输入趋零；R928整肩障碍仍在。
 
 - [R926：整退帽肩的单径向曲率与精确Codazzi](R926-one-radial-normal-curvature-for-the-entire-retreated-cap-shoulders-with-exact-strong-Codazzi-and-both-physical-edge-forms.md)：一个真实II_uu参数付完整强/弱Codazzi与两端真实II，剩余Gauss标量直接控制空间frame与位置误差；零残差还须满足全域R928障碍，不冒全等距解。
+
+- [R930：带正负曲率的新S形球面与全肩标量兼容式](R930-a-signed-curvature-S-shaped-sphere-with-exact-Gauss-density-both-rim-frames-and-one-scalar-compatibility-equation.md)：实际新固定g、D0<32.70、初reach1、握径>15、whole held>6.73及双rim真实normal/frame/位置；signed Gauss密度与真cap剪切已付，三Gram等价于一个全域混合型兼容式为零，闭合解和全法管未付。

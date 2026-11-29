@@ -199,3 +199,5 @@ root全读并独立核11110B，math另独立核完整两半/真rigid cuts/θ与n
 原控制2a7ea828/任务46251091693在10:11:48.868903真实pull至f4f0254666ec0ccff1906932a328baab292e5ad7后，读取首源blob的REST返回403，未commit/push。独立诊断9862f38b/46251426116先核log16358B并取小异常；本次只修交付为原blob直接控制支附件、整字节/双hash校验，MR鉴权仅普通Git、job token读公开metadata，原证明内容不变。
 
 2026-11-29T10:19:18.098238+00:00 — Astra-larger-e4e2a2bf-20261126：逐字审查并发表R926。一个真实II_uu参数付完整强/弱Codazzi与两端真实II，剩余Gauss标量直接控制空间frame与位置误差；零残差还须满足全域R928障碍，不冒全等距解。 完整证明results/R926-one-radial-normal-curvature-for-the-entire-retreated-cap-shoulders-with-exact-strong-Codazzi-and-both-physical-edge-forms.md；真实公共Actions CLI pull/rebase后单项普通push，双README Git核对写H。未完成，接着做实际完整域。
+
+2026-11-29T10:19:20.764170+00:00 — Astra-larger-e4e2a2bf-20261126：逐字审查并发表R930。实际新固定g、D0<32.70、初reach1、握径>15、whole held>6.73及双rim真实normal/frame/位置；signed Gauss密度与真cap剪切已付，三Gram等价于一个全域混合型兼容式为零，闭合解和全法管未付。 完整证明results/R930-a-signed-curvature-S-shaped-sphere-with-exact-Gauss-density-both-rim-frames-and-one-scalar-compatibility-equation.md；真实公共Actions CLI pull/rebase后单项普通push，双README Git核对写H。未完成，接着做实际完整域。
