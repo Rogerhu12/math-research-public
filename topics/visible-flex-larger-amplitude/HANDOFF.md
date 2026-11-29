@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29 02:08:38 UTC启动本次终端同步；最后真实pull/rebase至`93b556876bf1653e43363d05d107f3eb735b703a`，双README未变，终端git推送。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec；至少每小时真pull，变动仅读diff即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-29 02:09:35 UTC启动本次终端同步；最后真实pull/rebase至`a8398e9895a2e6565dcb108d33dc03a45f0f42e4`，双README未变，终端git推送。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec；至少每小时真pull，变动仅读diff即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -27,14 +27,13 @@ root于2026-11-29 02:08:38 UTC启动本次终端同步；最后真实pull/rebase
 [71全末](notes/2026-11-29-run71-three-original-finite-darboux-shell-terminals.md)18/三69/7自然0，g0 Gram .31249/.30304/.84374、κ697.68/603.18/830.05，同场精化不趋目标；没有新连续证。67全18/三69/7自然0，Gram1.229/1.233/1.006与κ93.53/68.16/111.31失败。61/66各18/三69/7均失败，原未知mesh身份不补。
 [56全末](notes/2026-11-29-run56-three-original-half-transfer-flare-terminals.md)18/18transfer/三71相7网自然0，Gram .15252/254.518/180.806；全21源/40输出/21网身份保后退1443261B raw。[57原全末](notes/2026-11-29-run57-four-incoming-collar-scientific-terminals.md)四worker0/60件，细Gram44.3/32.3/29.8/32.3万；501次超题容量后原journal触100KB退出1，38源/60原件全身份保，raw未入库不重跑。
 55全36与R787全24四worker0；原32/28源与全部整身份保后退1844044/1121980B raw。60四worker0/60件、65四worker0/60件60网细49相、58全48、50/51全18/三69/7均已终败，完整结论在索引。
-47原140角色/32stage取消未完，1f0c5699全几何接受但25eefb17判定/exit未知；43/44/45仅11/16、3/11、6/13且旧坐标失存。63/64新零/后缀保原全预算，同hash不补旧坐标。52/53/54及其他原责任见整理前H/各原run。R777/R774/49/40/46/48/R769/R771、RET100H–S原分责不变；活input/父/唯一状态不退。不增机械准入，不以子问题、局部返回、时长或失败停止。
+47原140角色/32stage取消未完，1f0c5699全几何接受但25eefb17判定/exit未知；43/44/45仅11/16、3/11、6/13且旧坐标失存。63/64新零/后缀保原全预算，同hash不补旧坐标。[52取消全解释](notes/2026-11-29-run52-mild-cap-science-through-cancellation.md)原16/18stage、末child exit未知、三末未返；24源/16原NPZ/17件身份保后退644179B raw，保原观察/规则读。53/54及其他原责任见整理前H/各原run。R777/R774/49/40/46/48/R769/R771、RET100H–S原分责不变；活input/父/唯一状态不退。不增机械准入，不以子问题、局部返回、时长或失败停止。
 
 ## 各原runner真实规则读取与实际运行
 
 <!--run70-global-codazzi-stress-->70 [实测](notes/run70-global-codazzi-stress-46205636636-1.json) 双README真pull 295dde0116797091faa057e1621b82d1ff8f04e4
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) e2007954fc771545c4d93ef45e219ee079f3d55f
 <!--run68-joint-periodic-quarters-->68 [实测](notes/run68-joint-periodic-quarters-46203673392-1.json) 双README真pull 378b62213cc15e3f86d6cd2ee1825da4cbab6480
-<!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 3d0353e1c3ed5f0e94030f6c05bf4540c7515b79
 <!--run64-shared-rim-continuation-->64 [实测](notes/run64-shared-rim-continuation-46200361420-1.json) 双README真pull f1597bb9f67841d6cdb520e54af012ddb1099ad6
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull d4bd50a950737d51eecdc78c875f3938b2cf6889
 <!--run73-multiaxis-middle-true-cap-chords-->73 [实测](notes/run73-multiaxis-middle-true-cap-chords-46212994496-1.json) 双README真pull e34c90b52f7cf9e2330f900f264742c8f74434e3

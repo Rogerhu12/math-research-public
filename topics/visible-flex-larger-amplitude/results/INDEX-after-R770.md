@@ -382,3 +382,7 @@
 ## R835实际预弯端口的双球与短弦迫中央真实改位姿
 
 [完整8351B证明](R835-final-phase-rigid-center-obstruction-at-the-actual-prebent-rising-port.md)：原R833指定q_x=.43上中央点与其真实固定斜材料端口，完整原cap lobe、prebend和材料偏移都计入；末相欧弦<.281却由原g*与reach要求>.2837。更强地真实内外球中心距<.240而2r=.3598，完全不依赖Gram，迫同正帽的中央位姿修正|Δp|+.1799|Δν|>.119。只排这条已知中央刚运动的宏观延拓，不否定原已证小相，也不排新中央。
+
+## Run52：原取消只到16stage与17原件身份退役
+
+[完整结论](../notes/2026-11-29-run52-mild-cap-science-through-cancellation.md)及31460B/b30461身份表保24原源、16原字段NPZ与原独立相数、全部17已刊科学件的path/Git/bytes/整SHA。官方run/job取消，原child无exit，原完整日志404，stage16最后scalar不补坐标/17/三末。hard-head细68相Gram .143641229/κ44.0163；其余只中细已返。确认无活输入/父/唯一状态后按§15退644179B的17raw，原observer/规则ledger/完整源参保留。
