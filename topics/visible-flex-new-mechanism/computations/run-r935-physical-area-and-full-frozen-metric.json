@@ -1,0 +1,336 @@
+{
+  "identity": "R935-physical-area-projection-calibrated-global-metric",
+  "source": "Original R925 complete sphere, actual125 physical coefficients zero; reproduction from definitions",
+  "output": "r935-search",
+  "initial": null,
+  "seconds": 5400,
+  "cache_mb": 1400,
+  "column_step": 0.000003,
+  "check_step": 0.000015,
+  "direction_tol": 0.002,
+  "halvings": 7,
+  "seeds": [
+    641,
+    3109
+  ],
+  "methods": [
+    "area_tangent",
+    "damped",
+    "peak"
+  ],
+  "fractions": [
+    1,
+    0.5,
+    0.2,
+    0.08,
+    0.03,
+    0.01,
+    0.003,
+    0.001,
+    0.0003
+  ],
+  "interval_cells": 160,
+  "levels": [
+    {
+      "work": [
+        2,
+        13
+      ],
+      "ind": [
+        3,
+        19
+      ],
+      "modes": [
+        0,
+        1
+      ],
+      "phase_count": 5,
+      "iterations": 3,
+      "shape_width": 0.04,
+      "goal": 0.000001,
+      "fit_rule": {
+        "degrees": [
+          1,
+          2,
+          2
+        ],
+        "harmonics": 3,
+        "angle_count": 23,
+        "radial_order": 2,
+        "edge_exponents": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "delta": 0.015625,
+        "edge_window": 0.0009765625,
+        "angle_offset": 0,
+        "target_angles": 27,
+        "winding": 0,
+        "physical_area_rule": [
+          4,
+          96,
+          0
+        ],
+        "calibration_window": 0.015625,
+        "strict_physical": {
+          "amplitude_width": "1/100000",
+          "difference_width": "1/100000000",
+          "reference_width": "1/4",
+          "derivative_width": "1/100",
+          "max_depth": 21
+        }
+      },
+      "coord_width": 0.36
+    },
+    {
+      "work": [
+        3,
+        21
+      ],
+      "ind": [
+        4,
+        29
+      ],
+      "modes": [
+        2,
+        2
+      ],
+      "phase_count": 5,
+      "iterations": 3,
+      "shape_width": 0.04,
+      "goal": 0.000001,
+      "fit_rule": {
+        "degrees": [
+          2,
+          3,
+          3
+        ],
+        "harmonics": 4,
+        "angle_count": 37,
+        "radial_order": 3,
+        "edge_exponents": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "delta": 0.015625,
+        "edge_window": 0.0009765625,
+        "angle_offset": 0,
+        "target_angles": 27,
+        "winding": 0,
+        "physical_area_rule": [
+          4,
+          96,
+          0
+        ],
+        "calibration_window": 0.015625,
+        "strict_physical": {
+          "amplitude_width": "1/100000",
+          "difference_width": "1/100000000",
+          "reference_width": "1/4",
+          "derivative_width": "1/100",
+          "max_depth": 21
+        }
+      },
+      "coord_width": 0.3
+    },
+    {
+      "work": [
+        4,
+        31
+      ],
+      "ind": [
+        5,
+        43
+      ],
+      "modes": [
+        3,
+        3
+      ],
+      "phase_count": 9,
+      "iterations": 2,
+      "shape_width": 0.03,
+      "goal": 0.000001,
+      "fit_rule": {
+        "degrees": [
+          3,
+          4,
+          4
+        ],
+        "harmonics": 6,
+        "angle_count": 53,
+        "radial_order": 4,
+        "edge_exponents": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "delta": 0.015625,
+        "edge_window": 0.0009765625,
+        "angle_offset": 0,
+        "target_angles": 27,
+        "winding": 0,
+        "physical_area_rule": [
+          4,
+          96,
+          0
+        ],
+        "calibration_window": 0.015625,
+        "strict_physical": {
+          "amplitude_width": "1/100000",
+          "difference_width": "1/100000000",
+          "reference_width": "1/4",
+          "derivative_width": "1/100",
+          "max_depth": 21
+        }
+      },
+      "coord_width": 0.25
+    },
+    {
+      "work": [
+        5,
+        45
+      ],
+      "ind": [
+        6,
+        61
+      ],
+      "modes": [
+        4,
+        4
+      ],
+      "phase_count": 9,
+      "iterations": 2,
+      "shape_width": 0.02,
+      "goal": 1e-8,
+      "fit_rule": {
+        "degrees": [
+          4,
+          5,
+          5
+        ],
+        "harmonics": 8,
+        "angle_count": 71,
+        "radial_order": 5,
+        "edge_exponents": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "delta": 0.015625,
+        "edge_window": 0.0009765625,
+        "angle_offset": 0,
+        "target_angles": 27,
+        "winding": 0,
+        "physical_area_rule": [
+          4,
+          96,
+          0
+        ],
+        "calibration_window": 0.015625,
+        "strict_physical": {
+          "amplitude_width": "1/100000",
+          "difference_width": "1/100000000",
+          "reference_width": "1/4",
+          "derivative_width": "1/100",
+          "max_depth": 21
+        }
+      },
+      "coord_width": 0.12
+    },
+    {
+      "work": [
+        6,
+        61
+      ],
+      "ind": [
+        7,
+        79
+      ],
+      "modes": [
+        5,
+        5
+      ],
+      "phase_count": 13,
+      "iterations": 2,
+      "shape_width": 0.01,
+      "goal": 1e-10,
+      "fit_rule": {
+        "degrees": [
+          5,
+          6,
+          6
+        ],
+        "harmonics": 10,
+        "angle_count": 93,
+        "radial_order": 6,
+        "edge_exponents": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "delta": 0.015625,
+        "edge_window": 0.0009765625,
+        "angle_offset": 0,
+        "target_angles": 27,
+        "winding": 0,
+        "physical_area_rule": [
+          4,
+          96,
+          0
+        ],
+        "calibration_window": 0.015625,
+        "strict_physical": {
+          "amplitude_width": "1/100000",
+          "difference_width": "1/100000000",
+          "reference_width": "1/4",
+          "derivative_width": "1/100",
+          "max_depth": 21
+        }
+      },
+      "coord_width": 0.1
+    }
+  ],
+  "jacobian": "analytic"
+}

@@ -1,0 +1,228 @@
+{
+  "previous_main": "d0a96a30d79a71ae74caf1770e3e669d3aac5b89",
+  "reason": "Root README rules 8 and 15: retain script/parameters/run and hashes instead of reproducible full Actions logs. Previous blobs remain in normal git history. This does not change any scientific source, input, assertion or original run record.",
+  "files": [
+    {
+      "path": "computations/r765-actual123-first-natural-source-gate-failure-20261129.log",
+      "git_blob": "b730bc25e1927447ebbacf2e757eff39ac352d07",
+      "bytes": 328677
+    },
+    {
+      "path": "computations/r805-actual121-first-natural-transfer-verification-failure-20261129.log",
+      "git_blob": "160a94f265ec75aeabf3007ea5daa5ca2358086a",
+      "bytes": 1354302
+    },
+    {
+      "path": "computations/r805-actual131-eight-accepted-complete-original-metadata-20261129-first-complete-natural-log.log",
+      "git_blob": "bf4b38dc08352c5bbadcbcb7e8e2e1ecca3c5760",
+      "bytes": 32036
+    },
+    {
+      "path": "computations/r805-actual131-first-complete-natural-log-20261129.log",
+      "git_blob": "a461cb5e058c0f04189f7d3323a6767be017ad1a",
+      "bytes": 1541321
+    },
+    {
+      "path": "computations/r811-actual136-first-complete-natural-log-20261129.log",
+      "git_blob": "4ba703eec79b2e329d495790d0352fb170e2ebba",
+      "bytes": 803704
+    },
+    {
+      "path": "computations/r811-actual136-metadata-first-complete-natural-log-20261129.log",
+      "git_blob": "e4359fa918413eb1f1ab6dbdecb03eb3699489e4",
+      "bytes": 22147
+    },
+    {
+      "path": "computations/r811-actual145-complete-original-annulus-return-20261129-first-complete-natural-job.log",
+      "git_blob": "dcd2783d697faa1d9916931993d021a78756ff78",
+      "bytes": 892602
+    },
+    {
+      "path": "computations/r827-148-metadata-first-natural-etag-failure-20261129.log",
+      "git_blob": "2d92f871f479a0ef6be1682db06a7bf5e5854ef0",
+      "bytes": 24171
+    },
+    {
+      "path": "computations/r827-actual161-complete-material-operand-metadata-20261129-first-complete-natural-log.log",
+      "git_blob": "c229b7f134e2a3ba5b1f0b32bd667245021fc7ec",
+      "bytes": 29971
+    },
+    {
+      "path": "computations/r827-actual161-first-complete-natural-log-20261129.log",
+      "git_blob": "3748eb408302ed939841089feeb1c5180db5f376",
+      "bytes": 817564
+    },
+    {
+      "path": "computations/r827-actual171-complete-original-source-speed-return-20261129-first-complete-natural-job.log",
+      "git_blob": "ee3cb2d301f7d9abc7e06b1696f84192608589a5",
+      "bytes": 910137
+    },
+    {
+      "path": "computations/r850-actual242-first-natural-source-gate-failure-20261129.log",
+      "git_blob": "af8a8581392113f1c9ceaee4a88f2e5d67fad387",
+      "bytes": 339267
+    },
+    {
+      "path": "computations/r850-actual246-first-natural-original-closure-path-failure-20261129.log",
+      "git_blob": "098fd3bd2a5b76b6c3070b98224f0e093bb55a03",
+      "bytes": 360302
+    },
+    {
+      "path": "computations/r850-actual251-complete-material-operand-metadata-20261129-first-complete-natural-log.log",
+      "git_blob": "ccadf6c83bf13e17aa140d7767b32d1af67f248e",
+      "bytes": 33240
+    },
+    {
+      "path": "computations/r850-actual251-first-complete-natural-log-20261129.log",
+      "git_blob": "285a044cf67e240afa5ddebbefc2c4f1da05b85f",
+      "bytes": 773643
+    },
+    {
+      "path": "computations/r850-actual265-complete-natural-job-with-unfinalized-native-upload-20261129.log",
+      "git_blob": "b49d78cbe0d75f94e4fd35f51b422596badca249",
+      "bytes": 870885
+    },
+    {
+      "path": "computations/r850-first251-metadata-complete-natural-directory-read-failure-20261129.log",
+      "git_blob": "0afcfc0b24882047c313e943b48a2d4eed4d1c05",
+      "bytes": 28512
+    },
+    {
+      "path": "computations/r852-actual252-complete-material-operand-metadata-20261129-first-complete-natural-log.log",
+      "git_blob": "7a0a6088ae8e81f7b3756e2700316b632aea053a",
+      "bytes": 30836
+    },
+    {
+      "path": "computations/r852-actual252-first-complete-natural-log-20261129.log",
+      "git_blob": "99ac6233987fd11374cfea6dfde261d09fe2577b",
+      "bytes": 688701
+    },
+    {
+      "path": "computations/r852-actual264-complete-original-mixed-material-return-20261129-first-complete-natural-job.log",
+      "git_blob": "538c078d065965565eccbe71983e555272056d26",
+      "bytes": 782232
+    },
+    {
+      "path": "computations/r856-actual248-first-complete-natural-log-20261129.log",
+      "git_blob": "bed5243802712bfdd5df5e0602379c02af99d979",
+      "bytes": 537391
+    },
+    {
+      "path": "computations/r856-actual248-native-metadata-first-complete-natural-log-20261129.log",
+      "git_blob": "f0439646bd67676afb2e966aea7580b8361613b6",
+      "bytes": 330922
+    },
+    {
+      "path": "computations/r856-actual258-first-complete-natural-log-20261129.log",
+      "git_blob": "3144223f424d11ababe4f6aed4dc2f128f9a7268",
+      "bytes": 546052
+    },
+    {
+      "path": "computations/r856-actual258-whole-natural-native-metadata-20261129-first-complete-natural-job.log",
+      "git_blob": "05ccd4db43cd39d6926d95481fe80fec940dfef0",
+      "bytes": 337963
+    },
+    {
+      "path": "computations/r876-actual141-first-natural-administrative-failure-20261129.log",
+      "git_blob": "064c05fcd76326ba831bcbd3a33c0310f7687842",
+      "bytes": 330816
+    },
+    {
+      "path": "computations/r894-actual90-complete-original-energy-cell-continuation-return-20261129-first-complete-natural-log.log",
+      "git_blob": "ae52d9c4603d4c828f53ac2df281a211678f6839",
+      "bytes": 381085
+    },
+    {
+      "path": "computations/r894-diagnostic-actual84-first-complete-natural-log-20261129.log",
+      "git_blob": "e0dfb3d23b7611118478150768a7bca1b3123a5d",
+      "bytes": 369667
+    },
+    {
+      "path": "computations/r896-actual98-first-complete-natural-log-20261129.log",
+      "git_blob": "d5658301b954c69f2e10e171260fcae46a3fdc21",
+      "bytes": 425696
+    },
+    {
+      "path": "computations/r897-actual113-first-complete-natural-log-20261129.log",
+      "git_blob": "1ac9afc549b05006b08e120742cbe89560b86e92",
+      "bytes": 399761
+    },
+    {
+      "path": "computations/r897-first122-complete-natural-receiver-dependency-failure-20261129.log",
+      "git_blob": "b0e75e584b1b9b87d7f0d5ae857cc75e4840dd28",
+      "bytes": 338850
+    },
+    {
+      "path": "computations/r897-repaired-actual122-first-complete-natural-log-20261129.log",
+      "git_blob": "d611c9a09716f3021994320c1ea288906914f7b3",
+      "bytes": 435315
+    },
+    {
+      "path": "computations/r901-actual165-first-complete-natural-log-20261129.log",
+      "git_blob": "5448d124d31b4cf705f41e539c2d07ad49d0afe3",
+      "bytes": 687073
+    },
+    {
+      "path": "computations/r906-actual177-complete-9713-operands-and-original-checkpoint-metadata-20261129-first-complete-natural-log.log",
+      "git_blob": "23328f870c526a8f01f462798f07fdd448e46f23",
+      "bytes": 27658
+    },
+    {
+      "path": "computations/r906-actual177-complete-deeper-stationary-and-two-wing-return-20261129-first-complete-natural-log.log",
+      "git_blob": "7ee502a8f9febcd7d6163306fcecda3b65bec960",
+      "bytes": 403047
+    },
+    {
+      "path": "computations/r906-actual185-complete-23457-original-metadata-first-complete-natural-job-20261129.log",
+      "git_blob": "7aa09096ee0d1504c0f82833c518817a7ee97d76",
+      "bytes": 36220
+    },
+    {
+      "path": "computations/r906-actual185-complete-original-deeper-shell-continuation-return-20261129-first-complete-natural-job.log",
+      "git_blob": "ae2114567be112504557e0f4e21b86d9d0b36c52",
+      "bytes": 419699
+    },
+    {
+      "path": "computations/r907-actual16-first-complete-natural-log-20261129.log",
+      "git_blob": "05c1be55146d8c261f39c35b8188f8f23cc93897",
+      "bytes": 334243
+    },
+    {
+      "path": "computations/r908-actual31-complete-four-characteristic-seams-and-registered-boundaries-20261129-first-complete-natural-log.log",
+      "git_blob": "8319490cb6af787a24bd6708b664ba04d40818e2",
+      "bytes": 347478
+    },
+    {
+      "path": "computations/r912-actual112-complete-displaced-and-folded-connector-return-20261129-first-complete-natural-log.log",
+      "git_blob": "2a4870b76b97a83959ba32af0177d9bac2be0027",
+      "bytes": 416264
+    },
+    {
+      "path": "computations/r912-actual123-complete-original-meridian-projection-return-20261129-first-complete-natural-log.log",
+      "git_blob": "b836f667180f6ac76d67c20fead7eb6769561649",
+      "bytes": 436400
+    },
+    {
+      "path": "computations/r913-actual175-complete-two-merit-and-fourteen-constraint-return-20261129-first-complete-natural-log.log",
+      "git_blob": "19b61856ec104006390c5f6b7d7503790aa8bb77",
+      "bytes": 863068
+    },
+    {
+      "path": "computations/r925-actual125-complete-nonrigid-ports-and-killing-transport-return-20261129-first-complete-natural-job.log",
+      "git_blob": "6d9c1c8e7a644252bab4e57f0caa94474a28b3e9",
+      "bytes": 465442
+    },
+    {
+      "path": "computations/r931-first-public90-complete-exact-certificate-20261129-first-complete-natural-job.log",
+      "git_blob": "f8ea577c581298d8b120747d2373d6a4665b83ba",
+      "bytes": 342560
+    },
+    {
+      "path": "computations/r932-first-public676-complete-exact-geometry-and-inertia-certificate-20261129-first-complete-natural-job.log",
+      "git_blob": "7073cb851575d32805197a5a413301fa9ff8fd45",
+      "bytes": 337463
+    }
+  ],
+  "removed_bytes": 20214383,
+  "active_bound_logs": 0
+}

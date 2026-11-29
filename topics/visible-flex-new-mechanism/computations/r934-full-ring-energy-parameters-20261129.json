@@ -1,0 +1,113 @@
+{
+  "source": "R934-rational-reference-v1",
+  "frozen": {
+    "identity": "R934-same-registered-three-component-target-and-adjustable-Cartesian-world-v1",
+    "labels": [],
+    "coefficients": [],
+    "original_port_controls": [
+      0,
+      0,
+      0
+    ],
+    "port_rule": "R932_value_of_the_three_zero_controls",
+    "angular_rule": [
+      [
+        "0",
+        "1/8"
+      ],
+      [
+        "1/8",
+        "1/8"
+      ],
+      [
+        "1/4",
+        "1/8"
+      ],
+      [
+        "3/8",
+        "1/8"
+      ],
+      [
+        "1/2",
+        "1/8"
+      ],
+      [
+        "5/8",
+        "1/8"
+      ],
+      [
+        "3/4",
+        "1/8"
+      ],
+      [
+        "7/8",
+        "1/8"
+      ]
+    ],
+    "meridian_excess": "0",
+    "registration": "full original material chart on both open hard collars"
+  },
+  "eta": "1/1000000",
+  "levels": [
+    {
+      "frequency": 3,
+      "boundary_panels": 16,
+      "radial_subdivision": 1
+    },
+    {
+      "frequency": 6,
+      "boundary_panels": 32,
+      "radial_subdivision": 2
+    },
+    {
+      "frequency": 12,
+      "boundary_panels": 64,
+      "radial_subdivision": 4
+    },
+    {
+      "frequency": 24,
+      "boundary_panels": 128,
+      "radial_subdivision": 8
+    }
+  ],
+  "extra_depth": 7,
+  "weights": [
+    [
+      "1",
+      "0"
+    ],
+    [
+      "1/2",
+      "0"
+    ],
+    [
+      "2",
+      "0"
+    ],
+    [
+      "4",
+      "0"
+    ],
+    [
+      "1/4",
+      "0"
+    ],
+    [
+      "2",
+      "1"
+    ],
+    [
+      "2",
+      "-1"
+    ],
+    [
+      "1",
+      "1/2"
+    ],
+    [
+      "1",
+      "-1/2"
+    ]
+  ],
+  "seconds": 6600
+}

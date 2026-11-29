@@ -399,3 +399,5 @@
 - [R934：全端测地散射、1e−6闭壳最短路必要门及同一固定g的全时二维修形](results/R934-boundary-scattering-and-full-time-correction-on-one-frozen-annular-metric.md)
 
 - [R935：真实闭壳面积射击、全几何余量与正材料密度整面积校准（逐点g仍待解）](results/R935-a-physical-area-correction-on-the-complete-marked-sphere-and-a-calibrated-material-density.md)
+
+- **R934补充（已证明）**：[两整个标记边界的Dirichlet下界与H1预算](results/R934-dirichlet-energy-of-the-two-full-marked-boundaries.md)。明确径向权、完整实Fourier边界与调和能量分解；仅必要条件。全角Haar目标的径向测试自动满足，不据此声称排除或存在。

@@ -1,0 +1,34 @@
+name: Inspect finalized administrative files from R850 run 46305917399
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r850-265-only-finalized-administrative-evidence-20261129.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  inspect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/computations/request-r850-complete-251-source-and-unpaid-material-transaction-20261129.json
+            /.github/workflows/visible-r850-complete-251-source-and-unpaid-material-transaction-20261129.yml
+            /topics/visible-flex-new-mechanism/scripts/r850_receive_only_finalized_265_administrative_archive.py
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+      - name: Inspect the sole finalized administrative ZIP and each member
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/r850_receive_only_finalized_265_administrative_archive.py

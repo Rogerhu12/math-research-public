@@ -1,0 +1,42 @@
+name: R934 Dirichlet bound on the complete two marked circles
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-new-mechanism/computations/r934-full-ring-energy-parameters-20261129.json
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  energy:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 130
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/r934-full-ring-energy-parameters-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/r934_two_entire_ports_harmonic_energy.py
+            /topics/visible-flex-new-mechanism/scripts/r934_fixed_registered_orbit_metric_and_boundary_scattering.py
+            /topics/visible-flex-new-mechanism/scripts/r932_enclose_the_extended_actual_ports_and_cartesian_shell.py
+            /topics/visible-flex-new-mechanism/scripts/r932_enclose_the_actual_r925_cartesian_six_on_a_material_cell.py
+            /topics/visible-flex-new-mechanism/scripts/r932_complete_slices_and_rigid_inertia_of_the_marked_solids.py
+            /topics/visible-flex-new-mechanism/scripts/r912_displaced_circular_meridian_and_folded_sheet.py
+            /topics/visible-flex-new-mechanism/scripts/r894_certified_mass_energy_on_registered_tangent_boxes.py
+            /topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - run: python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5
+      - run: python -u topics/visible-flex-new-mechanism/scripts/r934_two_entire_ports_harmonic_energy.py topics/visible-flex-new-mechanism/computations/r934-full-ring-energy-parameters-20261129.json r934-energy
+      - if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: r934-full-ring-energy-${{ github.run_id }}-${{ github.run_attempt }}
+          path: r934-energy/
+          if-no-files-found: warn
+          retention-days: 7

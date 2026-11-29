@@ -1,0 +1,129 @@
+{
+  "original_geometry_run": 46314261221,
+  "original_geometry_path": "topics/visible-flex-new-mechanism/computations/r932-first-public676-complete-exact-geometry-and-inertia-certificate-20261129.json",
+  "original_geometry_sha256": "8953297fc1bdfeb15004d2afd7158578342ee362c07a27816a3f3aa087e5433e",
+  "angular_count": 8,
+  "meridian_excess": "0",
+  "seconds": 8100,
+  "cache_mib": 512,
+  "proof": {
+    "sectors": 12,
+    "depth": 20,
+    "quota": 1200
+  },
+  "seeds": [
+    173,
+    2281
+  ],
+  "fd": [
+    0.0001,
+    0.00001,
+    0.000001
+  ],
+  "check_tol": 0.000002,
+  "poly_tol": 5e-10,
+  "directions": [
+    "active_geometry",
+    "harmonic",
+    "minimax",
+    "damped"
+  ],
+  "max_replays": 3,
+  "levels": [
+    {
+      "modes": [
+        1,
+        1
+      ],
+      "work": [
+        1,
+        9
+      ],
+      "ind": [
+        2,
+        13
+      ],
+      "harmonics": 5,
+      "phases": 3,
+      "iterations": 3,
+      "width": 0.25,
+      "tol": "1/20"
+    },
+    {
+      "modes": [
+        2,
+        2
+      ],
+      "work": [
+        2,
+        13
+      ],
+      "ind": [
+        3,
+        17
+      ],
+      "harmonics": 8,
+      "phases": 5,
+      "iterations": 4,
+      "width": 0.32,
+      "tol": "1/1000"
+    },
+    {
+      "modes": [
+        3,
+        3
+      ],
+      "work": [
+        3,
+        19
+      ],
+      "ind": [
+        4,
+        23
+      ],
+      "harmonics": 12,
+      "phases": 7,
+      "iterations": 4,
+      "width": 0.3,
+      "tol": "1/1000000"
+    },
+    {
+      "modes": [
+        4,
+        4
+      ],
+      "work": [
+        4,
+        23
+      ],
+      "ind": [
+        5,
+        31
+      ],
+      "harmonics": 18,
+      "phases": 9,
+      "iterations": 5,
+      "width": 0.2,
+      "tol": "1/1000000000"
+    },
+    {
+      "modes": [
+        5,
+        5
+      ],
+      "work": [
+        5,
+        31
+      ],
+      "ind": [
+        6,
+        37
+      ],
+      "harmonics": 24,
+      "phases": 13,
+      "iterations": 6,
+      "width": 0.16,
+      "tol": "1/500000000000"
+    }
+  ]
+}
