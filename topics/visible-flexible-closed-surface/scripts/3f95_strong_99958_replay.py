@@ -108,6 +108,7 @@ def main(o):
     stage=work/"new-frame"
     command=[sys.executable,"-u",S/"3f95_strong_99958_frame.py",*prefix,actual["core"],actual["overlay"],stage,"--steps",o.steps]
     if o.new_literal:command.append("--new-literal")
+    if o.spans:command.extend(["--spans",o.spans])
     emit("new-actual-solve",inputs={k:str(v) for k,v in actual.items() if k in expected},command=list(map(str,command)))
     accepted=[];proc=subprocess.Popen(list(map(str,command)),stdout=subprocess.PIPE,text=True)
     for line in proc.stdout:
@@ -131,5 +132,5 @@ if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("work",type=Path)
     p.add_argument("--checkpoint",type=Path,action="append",default=[])
     p.add_argument("--legacy-source",type=Path,help="Archived efc44bdf original curvature solver when this script runs from a git archive")
-    p.add_argument("--new-literal",action="store_true");p.add_argument("--material",action="store_true");p.add_argument("--geometry",action="store_true");p.add_argument("--steps",type=int,default=5)
+    p.add_argument("--spans",type=int);p.add_argument("--new-literal",action="store_true");p.add_argument("--material",action="store_true");p.add_argument("--geometry",action="store_true");p.add_argument("--steps",type=int,default=5)
     main(p.parse_args())

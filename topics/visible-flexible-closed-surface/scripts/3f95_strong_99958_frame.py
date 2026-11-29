@@ -12,6 +12,7 @@ for key in ("OPENBLAS_NUM_THREADS", "OMP_NUM_THREADS", "MKL_NUM_THREADS"):
     os.environ[key] = "1"
 import numpy as np
 from scipy.linalg import cholesky_banded, cho_solve_banded, eigh
+from scipy.interpolate import BSpline
 from scipy.optimize import minimize
 
 ROOT = Path(__file__).resolve().parent
@@ -102,7 +103,16 @@ def run(o):
     with np.load(o.overlay,allow_pickle=False) as z:
         if str(z["previousSHA"])!=ids["core"] or str(z["seedSHA"])!=ids["seed"] or str(z["frozenSHA"])!=ids["frozen"]:raise ValueError("Different physical predecessor")
         W=z["overlapC"].copy();cap=z["window"].copy();m=int(z["modes"])
-    n=len(W)+1;all_desc=[(i,3*j) for j in range(m+1) for i in range(3) if i!=1 or j]
+    old_n=len(W)+1;n=o.spans or old_n
+    if n<old_n or n%old_n:raise ValueError("The new radial knots must contain the actual input knots")
+    if n!=old_n:
+        old_knots=np.linspace(0.,1.,old_n+1);new_knots=np.linspace(0.,1.,n+1)
+        if not np.array_equal(new_knots[::n//old_n],old_knots):raise ValueError("Non-nested literal knots")
+        bs=BSpline(np.r_[np.zeros(5),old_knots,np.ones(5)],np.pad(W,((3,3),(0,0))),5)
+        for i,t in enumerate(new_knots):
+            if i%(n//old_n):bs=bs.insert_knot(t)
+        W=bs.c[3:-3].copy()
+    all_desc=[(i,3*j) for j in range(m+1) for i in range(3) if i!=1 or j]
     desc=[v for v in all_desc if v[1]//3 in o.bands];slots=[all_desc.index(v) for v in desc]
     if not desc or not np.array_equal(cap,[0.,.72]):raise ValueError("Unexpected wide overlay support")
     half=np.pi/3;ref=rp.Replay(br,ends,(np.arange(181)+.5)*half/181)
@@ -135,6 +145,13 @@ def run(o):
     def save(y,path):
         D=W.copy();D[:,slots]+=y.reshape(n-1,len(slots))
         with path.open("xb") as f:np.savez_compressed(f,overlapC=D,window=cap,modes=m,seedSHA=ids["seed"],frozenSHA=ids["frozen"],previousSHA=ids["core"],effectiveMouthSHA=tag,sourceSHA=st.digest(Path(__file__)),previousOverlaySHA=ids["overlay"])
+    if n!=old_n:
+        prolonged=o.work/"prolonged-original.npz";save(x,prolonged)
+        inherited=best_full;best_full=audit(prolonged,o.work/"prolonged-global.json")
+        first=json.loads((o.work/"initial-global.json").read_text())["originalGrid"]["wholeAndSeam"][-1]["peak"]
+        same_grid=json.loads((o.work/"prolonged-global.json").read_text())["originalGrid"]["wholeAndSeam"][-1]["peak"]
+        if abs(first-same_grid)>8e-12:raise ArithmeticError("Radial prolongation changed the common physical field")
+        emit("nested-radial-baseline",old_spans=old_n,new_spans=n,old_all_knots=inherited,new_all_knots=best_full,common_difference=same_grid-first)
     old=[physical(mdl,x,g) for mdl,g in items]
     if not all(feasible(q[1]) for q in old):raise ValueError(("Original sampled geometric gate", [q[1] for q in old]))
     count=0
@@ -183,7 +200,7 @@ def run(o):
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     for name in (*EXPECTED,"work"):p.add_argument(name,type=Path)
-    p.add_argument("--steps",type=int,default=5);p.add_argument("--top",type=int,default=5);p.add_argument("--exchange",type=int,default=2)
+    p.add_argument("--spans",type=int,help="Optional nested wide radial refinement, for example 96 after a 48-span state");p.add_argument("--steps",type=int,default=5);p.add_argument("--top",type=int,default=5);p.add_argument("--exchange",type=int,default=2)
     p.add_argument("--bands",type=int,nargs="+",default=[0,1,2,3,4,5,6,7,8,9,10,12,15,18,23,30,40,54,68,80])
     p.add_argument("--new-literal",action="store_true",help="Explicitly identify an independently regenerated new input; no historical geometry is inherited.")
     run(p.parse_args())

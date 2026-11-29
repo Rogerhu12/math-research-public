@@ -10,6 +10,8 @@ With six existing input paths and an empty destination directory, run
 ~~~sh
 python -u scripts/3f95_strong_99958_frame.py "$COLLAR" "$PORT" "$H12" "$H24" "$CORE73" "$WIDE999" "$OUT"
 ~~~
+Optional `--spans 96` first inserts every missing dyadic knot of the original 48-span layer, checks the unchanged original physical observation grid, and measures the now-prolonged source on the same enlarged all-knot grid used by each subsequent field. The actual h12 metric stays fixed. Each changed position still requires its own geometry bound.
+
 One production entry reconstructs any missing ancestors, runs the new spatial successor and consumes the selected physical field with optional material and exact changed-domain geometry checks:
 ~~~sh
 python -u scripts/3f95_strong_99958_replay.py "$RUNNER_TEMP/r327-resume" --steps 5 --material --geometry
