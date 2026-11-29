@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：cae5c891b76ec65b157ee6f0f925979a08fe0d92**（2026-11-29T09:40:45Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：774168e2fe47ac5456fb78e4b2cd76ecd4f9b8e6**（2026-11-29T09:45:13Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 CLI正常；03:51Z中断/04:45:20Z逾期及06:58Z短断回执沿归档。08时满盘修复后运行环境重置清了临时objects；08:26Z新blob:none完整历史partial clone已复原本卷.git/objects，不再依赖临时卷。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-Hermite-adjoint.md)、[最新open前态](open-archive-2026-11-29-before-Hermite-adjoint.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-fixed-odd-weights.md)、[最新open前态](open-archive-2026-11-29-before-fixed-odd-weights.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -27,6 +27,8 @@ R1346各q|B_r及1≤k≤v_qB_r−1给Cl_(q)(Q(M[qᵏ]))满射自然M[qᵏ]；spl
 [R1353](results/R1353-original-odd-vertical-unit-characters-and-common-point-lift.md)：原r=p分支的f_B=(y−B)/(y+B)在各有限位为虚单位；全部(p²−1)/12个奇μ₃平凡型同时有f_B∧η=0，保参考当地为零型。固定有理g*给权三O₃(B)=0、O₃(b+pu)=O₃(b)+2u；同点横纵第二位代回B²=S(A³+1)得到代表无关必要式。四固定点非消失仍待。
 
 [R1355](results/R1355-original-vertical-self-Hilbert-complementary-odd-characters.md)：原f_B全部共轭的Hilbert自配给互补奇权j3/kp−2之R(B)=0；完整AH格、低低配对及两临界符号已付。实标记使R∈Fp，第二位斜率−6bS^nK_n((b²−S)/S)，degK_n=n−1、首项−8/7，至多2n−1例外；同点横位消元保S。原四SS点斜率等价含C=D^(p−1)x、W=D^(p−2)x的准确三次式，尚未排其零及实际常数项。
+
+[R1357](results/R1357-original-fixed-complementary-weights-at-four-Mordell-points.md)：每个原四Mordell点有与p无关的有限奇权组，使充分大惰p上至少一条实际自配行斜率非零；可取任意固定多个不交组。近顶导数由同一Kronecker h_l及C/W表示，复极与两旋转权排全高权共同零，再有限代数组合下降。FW.5把真实常数写成i d_i I_k−k I_i d_k、I_i=d_(E+i)−d_(ip)−(i−1)d_i/p整，标记ν完全消去；实际原常数非零仍待。
 
 ## O1：原两jet及真实p进位
 
@@ -48,7 +50,7 @@ R1350/52：两原卷积精确到同半格Cauchy的ΣA_j/(2j+1)与ΣA_jh(j)，全
 
 [R1356](results/R1356-original-Hermite-quadrature-banded-adjoint-and-forcing-unit.md)：原W†真为两个单点/N双点的Hermite求积，导权及全商配对单位；R†简单谱使次数≤N旗非退化。L=J(R−λN)的准确伴随差为[R†,x²/2−8x/27]，最高(i+3/2)(i+11/6)在0≤i≤N−2全单位。原e0遂ℒ(xG)≠0、ℒ(JF)=−ℒ(xG)/(9A_G)≠0；完整半步测试行已付，未把这些邻矩替换原ℒ(H)。
 
-当前：R1354准确carry已核；R1356真实Hermite邻矩已核。O1继续原一阶Darboux及1/4终端（R1358）；O2继续四固定点有限奇权斜率与真实常数（R1357）；global追R/C余项相消。O4完整Γ/MW/I/pI checkpoint沿open。
+当前：R1354真实carry及R1356邻矩已核，继续原第四相消。R1358原两一阶Darboux/1/4终端待root核；O1/global共用原primitive与真二挠端桥（R1359）。O2转固定反圆分单位常数（R1360），R1357只付斜率不付实际常数。O4完整Γ/MW/I/pI沿open。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 

@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-Hermite-adjoint.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-fixed-odd-weights.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -43,6 +43,8 @@ R1346各q|B_r及1≤k≤v_qB_r−1给Cl_(q)(Q(M[qᵏ]))满射自然M[qᵏ]；spl
 [R1353](results/R1353-original-odd-vertical-unit-characters-and-common-point-lift.md)：原r=p分支的f_B=(y−B)/(y+B)在各有限位为虚单位；全部(p²−1)/12个奇μ₃平凡型同时有f_B∧η=0，保参考当地为零型。固定有理g*给权三O₃(B)=0、O₃(b+pu)=O₃(b)+2u；同点横纵第二位代回B²=S(A³+1)得到代表无关必要式。四固定点非消失仍待。
 
 [R1355](results/R1355-original-vertical-self-Hilbert-complementary-odd-characters.md)：原f_B全部共轭的Hilbert自配给互补奇权j3/kp−2之R(B)=0；完整AH格、低低配对及两临界符号已付。实标记使R∈Fp，第二位斜率−6bS^nK_n((b²−S)/S)，degK_n=n−1、首项−8/7，至多2n−1例外；同点横位消元保S。原四SS点斜率等价含C=D^(p−1)x、W=D^(p−2)x的准确三次式，尚未排其零及实际常数项。
+
+[R1357](results/R1357-original-fixed-complementary-weights-at-four-Mordell-points.md)：每个原四Mordell点有与p无关的有限奇权组，使充分大惰p上至少一条实际自配行斜率非零；可取任意固定多个不交组。近顶导数由同一Kronecker h_l及C/W表示，复极与两旋转权排全高权共同零，再有限代数组合下降。FW.5把真实常数写成i d_i I_k−k I_i d_k、I_i=d_(E+i)−d_(ip)−(i−1)d_i/p整，标记ν完全消去；实际原常数非零仍待。
 
 ## O1：原两jet及真实p进位
 
@@ -88,7 +90,7 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7和bad Bp−7/good Bp−5时Hankel det−T
 
 [R1154](results/R1154-original-Gaussian-first-profile-and-joint-finite-Gauss-moments.md)/[R1161](results/R1161-original-Gaussian-all-row-Bol-Legendre-transport.md)：原Qν/carry/3Bp−3/8、全good同权Bol/Cartier/有限log与实际差Res_G r_s dlog(Y_c/Y_c′)已付；保其它SS/Y根trace、低偶余核及真实尺度。p1019仅否无条件旁零，不扩扫；∞已排，Hecke不自动保Gaussian余核，跨盘unit不代盘内注入。
 
-R1228/31/35的完整Fay高边界、实际gauge整化与carry沿[逐字前态](open-archive-2026-11-29-before-Hermite-adjoint.md)。先减ℓ=Δη^(p+1)/(p+1)!才整，Bhat保principal、全部低卷积及高极mixed binom(2p+1,p)；G_(2p−2)=−a/(3β²)。S_reg=I−4Bhat+4(η^(p+1)−η′^(p+1))的末项为p乘真极，不赋I/S_reg/Blo/Bhat为零。实际Bhat=b(Z)−b(Z′)，b′=Z^mL(1/Z)/24、b₀0、deg m及S_reg−I=4Δ(Z^(m+1)−b(Z))已付；Z,Z′∈Fp不预设互负，范数非零不代整个表达式。
+R1228/31/35的完整Fay高边界、实际gauge整化与carry沿[逐字前态](open-archive-2026-11-29-before-fixed-odd-weights.md)。先减ℓ=Δη^(p+1)/(p+1)!才整，Bhat保principal、全部低卷积及高极mixed binom(2p+1,p)；G_(2p−2)=−a/(3β²)。S_reg=I−4Bhat+4(η^(p+1)−η′^(p+1))的末项为p乘真极，不赋I/S_reg/Blo/Bhat为零。实际Bhat=b(Z)−b(Z′)，b′=Z^mL(1/Z)/24、b₀0、deg m及S_reg−I=4Δ(Z^(m+1)−b(Z))已付；Z,Z′∈Fp不预设互负，范数非零不代整个表达式。
 
 R1237/39原Teich径向平均隔离I、r±1保平方；gauge保权二w(T+U)。四axis全核κ_p=(37−28(2/p))/4单位，d_m=Δ(L_m−2wF_(m−1))/κ_p是原principal差的严格低层二次读取。双向Lamé相邻矩阵det=(s(s−1))²+4在p3mod4单位，中央d_m=−4λ_(m+1)/5与完整t_s递推保所有低forcing；4t_mλ_(m+1)/5+Σ_3^m v_jλ_j=G_(p−3)(Z−Z′)/2非对角unit。全mask仍为同一Bernoulli-prefix加principal末项的低半和条件；真实端非零尚未同全部观测矛盾，恢复不代排除，低偶例外不删。
 
@@ -160,7 +162,7 @@ R1233原L=[Y^(N+1)]T/A及同c1前N个DT混合jet的末列条件保留。有限ru
 
 R1253–66原规范Jcan/SS主部、有限Beta、长除端差、实际KS/full-six与N≤12p检测、增广det/AB等价全已付，AB仍未单位。真Cartier补列G(TA,T∞)=−6m²单位但T∞非任意MW；两period共用W=F^−1/2G^−5/2，L(r^N)=17/(96A1)unit不代L(TA)=4/3[X^N]r^−2/3F^1.5G^.5。L0及前N−1 jets消后e=7Nd/16，末jet再零才contact≥N+2；首共振/2α双极不反推较低period单位。所有原相位和源式沿原文/归档。
 
-R1268–74完整整格、CM商、socle及Abel末行逐式保于[本次前态](open-archive-2026-11-29-before-Hermite-adjoint.md)和各原文。A≅Λ*≅Λ、v=xe+qye，R=Aeven/Annq、I=(xbar,y)，Hom(Msat/M,F/W)=Isat/I；R/(I,q²)=W/(η,b₀,b₁)。保inactive、原Λ与整条κ-socle，单trace或单period非零不足。原z_j=yX_j−x₀Y_j的真正门是z₁∉Σ_(j≥2)Wz_j+pI；Γ/P°单位仍欠原像，不能任添whole-MW方向。原本原CM高度二商给同一W/(η,b₀,b₁)，b₀在指定支特征零非零仍非modp单位；整Hecke order、q²唯一非unit Smith、generic idempotent与全部极界沿原文，不外推全p。
+R1268–74完整整格、CM商、socle及Abel末行逐式保于[本次前态](open-archive-2026-11-29-before-fixed-odd-weights.md)和各原文。A≅Λ*≅Λ、v=xe+qye，R=Aeven/Annq、I=(xbar,y)，Hom(Msat/M,F/W)=Isat/I；R/(I,q²)=W/(η,b₀,b₁)。保inactive、原Λ与整条κ-socle，单trace或单period非零不足。原z_j=yX_j−x₀Y_j的真正门是z₁∉Σ_(j≥2)Wz_j+pI；Γ/P°单位仍欠原像，不能任添whole-MW方向。原本原CM高度二商给同一W/(η,b₀,b₁)，b₀在指定支特征零非零仍非modp单位；整Hecke order、q²唯一非unit Smith、generic idempotent与全部极界沿原文，不外推全p。
 
 R1275同一E的真Lamé f₁、Cartier(ω/f₁²)、完整Z₀原函数及period尺度沿原文/前态。与R1279共同保原非齐次G±、SS/Frob和同标记除法，两个实际周期共同零仍未排。
 
