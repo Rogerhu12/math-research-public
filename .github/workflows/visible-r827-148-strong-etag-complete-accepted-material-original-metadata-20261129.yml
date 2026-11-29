@@ -1,0 +1,80 @@
+name: Receive the complete R827-148 accepted material state and original ring frontier
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/visible-r827-148-strong-etag-complete-accepted-material-original-metadata-20261129.yml]
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+concurrency:
+  group: visible-r827-148-strong-etag-complete-accepted-material-original-metadata
+  cancel-in-progress: false
+jobs:
+  original:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r802_receive_completed_cartesian.py
+            /topics/visible-flex-new-mechanism/scripts/r760_completed_paid23_prefetch.py
+            /topics/visible-flex-new-mechanism/scripts/r827_r829_complete_natural_records.py
+            /topics/visible-flex-new-mechanism/scripts/r796_fast_verified_reusable_cartesian_archive.py
+            /topics/visible-flex-new-mechanism/scripts/r827_complete_disk_failure_native_checkpoint.py
+            /topics/visible-flex-new-mechanism/scripts/r827_read_all_148_accepted_controls_and_unpaid_ring.py
+            /topics/visible-flex-new-mechanism/scripts/r827_verify_strong_etag_and_read_all_148_accepted_controls_and_unpaid_ring.py
+            /topics/visible-flex-new-mechanism/computations/r827-148-metadata-first-natural-etag-failure-20261129.log
+            /topics/visible-flex-new-mechanism/computations/request-r827-original-complete-disk-limited-checkpoint-trial-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r827-disk-limited-complete-native-and-verified-read-only-donor-pins-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r827-actual148-complete-material-trial-return-20261129.json
+      - name: Preserve the original administrative failure before opening the source
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/r827-148-original-documents"
+          cp topics/visible-flex-new-mechanism/computations/r827-148-metadata-first-natural-etag-failure-20261129.log "$RUNNER_TEMP/r827-148-original-documents/first-148-metadata-natural-failure.log"
+          echo '{"scientific_source":15318285735,"scientific_source_bytes":55805639809,"previous_failed_metadata_run":46284761519,"previous_metadata_artifacts":[],"scientific_evaluations":0}' > "$RUNNER_TEMP/r827-148-original-documents/starting-source.json"
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Verify source and receive the complete original archival byte stream
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'
+          PYTHONUNBUFFERED: '1'
+        run: |
+          sha256sum --check --strict <<'PINS'
+          6fcf6c8f2a10c5e7eb9fa608e8ecb36352182b81be88dfdc903e2eeff2237f96  topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+          f30e44f1a9bc5917dfb0afd8f9549e4152bb77c80fb34f11215270d5bef947a9  topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+          3c83afa9798eb94f9b7ae40ca4ab1b73962f53b2845ee1a9793ee8dcb229d89a  topics/visible-flex-new-mechanism/scripts/r802_receive_completed_cartesian.py
+          76d0f476c75480f24f55f858448416161150389cc5e6c881fa962764a804ef69  topics/visible-flex-new-mechanism/scripts/r760_completed_paid23_prefetch.py
+          323176b7db3ab561e7fe259ee0543cc3fd00fe4076509399a0679654f189d3e4  topics/visible-flex-new-mechanism/scripts/r827_r829_complete_natural_records.py
+          28768bdfa553246a08d7b40f578cc2abf6ccaadf68bce7d484dc22b92d39817a  topics/visible-flex-new-mechanism/scripts/r796_fast_verified_reusable_cartesian_archive.py
+          fbdb8c89f4d8dda4f6fac75028888927a15293635ef72c2213470f3e85a03f74  topics/visible-flex-new-mechanism/scripts/r827_complete_disk_failure_native_checkpoint.py
+          5428a2417b5b97c564f8091f6b8b4b09399a081c2b9acc1003318ffb577b3fb4  topics/visible-flex-new-mechanism/scripts/r827_read_all_148_accepted_controls_and_unpaid_ring.py
+          76567729055f7a0d02e2271231f27e48eaf4ab876e3cbc2132b2c29bc3a8e0cc  topics/visible-flex-new-mechanism/scripts/r827_verify_strong_etag_and_read_all_148_accepted_controls_and_unpaid_ring.py
+          81fb2d8d35e972befa5e10189236c0c5b8afa47b27ef42af8140d0ae24d7ca46  topics/visible-flex-new-mechanism/computations/r827-148-metadata-first-natural-etag-failure-20261129.log
+          0efa50e931f139aae14afaed1b933a926fcd845194b424587edf52856f5ed2da  topics/visible-flex-new-mechanism/computations/request-r827-original-complete-disk-limited-checkpoint-trial-20261129.json
+          c8ea5e276559469fd2d3e8212724c4fff79f42e66104e6c187bb39ecb1284f2d  topics/visible-flex-new-mechanism/computations/r827-disk-limited-complete-native-and-verified-read-only-donor-pins-20261129.json
+          18ad6f4ef889668456ebb194b9b1fa3aeac3ca248e6d3bb10c73165f84dc251a  topics/visible-flex-new-mechanism/computations/r827-actual148-complete-material-trial-return-20261129.json
+          PINS
+          python -m pip install --disable-pip-version-check --no-cache-dir numpy==2.3.5
+          python topics/visible-flex-new-mechanism/scripts/r827_verify_strong_etag_and_read_all_148_accepted_controls_and_unpaid_ring.py --out "$RUNNER_TEMP/r827-148-original-documents"
+      - name: Preserve the complete inventories, paid and failed records and original documents
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: r827-148-strong-etag-complete-accepted-material-original-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/r827-148-original-documents/
+          include-hidden-files: true
+          retention-days: 30
+          if-no-files-found: error
