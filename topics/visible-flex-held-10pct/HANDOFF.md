@@ -4,7 +4,7 @@
 
 ## 1. 授权、规则与目标
 
-- 最近实际pull后双README已读锚 `da4a06c57f66e8687f32595deb0becd6ce1c11ef`（2026-11-29 02:56 UTC）。
+- 最近实际pull后双README已读锚 `d1e95be4b5d9aeb8f567c480a28ab1feb41c532f`（2026-11-29 03:01 UTC）。
 - 私库02:26:10真pull已读7deab7da19f2705820e13f7c02496403f77cfbd5，双README空diff、QUEUE仍本会话/2026-11-29进行中；最迟03:26 UTC再pull。
 - 每结论单推；每push前pull/rebase核根/课题README，只读变化立即执行并记锚；两库至少每小时pull；NFF立即循环直至成功，不force。PAT仅CLI。H<10KB/单MD<100KB/课题<200MB。§15科学证书数组不进Git/Release；§12不增审批/重复门；§16新agent显式gpt-6.2-astra/ultra/forknone。已见API403不换端点规避，CLI Git正常。
 - 完成：同一完整g/参数/t域的连通闭C²嵌入连续族；D=diamF0，H含内点/径≥.2D/逐点固定，整像δhold≥.1D不对齐，全E3 δE>0，全时reach≥.03D，全域全时metric≤1e−6；空间/频率/时间精化到机器或求解容差，多t小网格、严格存在差距，再提高比例。δhold和δE可在不同t见证；λ<1/有限pair/条件预算不算完成。
@@ -27,7 +27,7 @@
 
 完整630231040B CSR在 `ROOT/M40-f953-CSR-relocation-20261129-a/all-arrays.bin`，inode524300、全SHA2598148a…。62012真copy+fsync+重读hash同/608e6d真0，relocation20ea365e…；旧单tmpbin02:01:52真退休95dcbab2…。原candidate bb2b7279…仍safe=false；完整f9531b87…/9cfe33b5…/identity4726ccc3…恢复不变。有效data d7eac968…/indices768ba074…/indptra788d4b1…在30122已真复核；不把旧copySHA当本次消费证据。
 
-旧28569真实−9未知因，已付首完整J/QR、3步、1347→1537与preJ#2。旧41928真取消join4无child；72886真起/02:05:28join−9，初域/首RHS真过但第二RHS前止、无preJ/CSR/QR，原因未知。不把−9当OOM、不重已付全算。relocated reader f53继承ee65全部门，仅两位置编辑；05c584→171353→ef265→567281保ef490→b231→898f→14c→原3fa与科学argv。
+旧28569真−9未知因，41928真取消join4，72886真−9止于第二RHS前；均不是当前owner。原f53/ee65与05c584→171353→ef265→567281的完整科学门和eef先c56不变，历史见上一H。
 
 R87 q=warp=.012/k=.5/S=.675/b=.3/phase4/5/held27/50，原δ=.06809451565377872已付。最高λ=.128/M24：1185点metric6.362597622681736e−7/mean1168/run683d916f…。λ=.256/M32的66643真0/5全J/QR，但metric1.285293759938772e−6拒，仅未接受初猜。M40完整102×3872六jetport/lift已真0，maxdiff5.551392671943392e−15/ρ差0，不重port。eef先c56、全未知/参数/BC保。
 
@@ -45,12 +45,12 @@ R106理想核/全weighted/position/Γ3–5的25/33列报告已保存；M32几何
 
 72886真实core capture fcb02/全部40参数；047b真0绑定12gx/gw完整位同既付7f72规则，六矩max7.632783294298e−17/ΔK1.4722464835247e−17/binaryK6≤1.37736007323887604952e−10。不移旧场。条件FP11af完整报告已保存，原工具退出码未留不造0；U3角界C0+Cs εsin，RN/libm假设未付。
 
-M40新288严格点曾96af4c真0/91.355s，报告40dfe79f…/全行b81095a8…/gzip1b69733c…；这些/tmp原件在失联前未保存，当前不可读，不能冒现存或重跑为旧记录。源码f7/notes仍在，正补可用性附记。新source534b仅25真端点+24整panel的signedD_u/Bell/局部Bernstein/Leibniz，37457 dad428真0/21.4688s；full41余项geo≤4.78862952484e−12/q≤2.41533641442e−9/maxcol≤2.45313473396e−5/fullFrob≤5.0721047469e−5。完整report72055a…+两gzip在ROOT/analytic-M40-inverse-average-panels-20261129-a，待保存。保C3全延拓与逐panel单侧六阶，非全局D6测度。
+[M40新288严格点](notes/2026-11-29-analytic-actual-M40-weighted-rational-points.md)曾96af4c真0/91.355s，报告40dfe79f…/全行b81095a8…/gzip1b69733c…；这些/tmp原件在失联前未保存，当前不可读，不能冒现存或重跑为旧记录。源码f7/notes仍在，正补可用性附记。新source534b仅25真端点+24整panel的signedD_u/Bell/局部Bernstein/Leibniz，37457 dad428真0/21.4688s；full41余项geo≤4.78862952484e−12/q≤2.41533641442e−9/maxcol≤2.45313473396e−5/fullFrob≤5.0721047469e−5。完整report72055a…+两gzip在ROOT/analytic-M40-inverse-average-panels-20261129-a，待保存。保C3全延拓与逐panel单侧六阶，非全局D6测度。
 
 下一新48panel/576点inverse-average参考，对半panel重新算六矩缺陷，只有Peano项按h6改；不用旧丢失288。与30122自然captured全tables逐字同系数/设置后验比较，分别付实际omega/beta/中心/连续partial/全列误差，不假设libm ULP。不得从点区间宽冒原FP误差。
 
 ## 6. 推送与保存
 
-公库仅.git已真迁ROOT相邻held10-repository-control-…/public.git，5322文件523756385B全SHA核，工作树源码路径/HEAD/index保；实际pointer。manifest84d95004…及控制receipt在普通盘，常规publisher工作。最新已推cd02b7f75410edf6ba37959d072edcc62568fd4f；每新结论单独pull/rebase/规则核差异/push。
+公库仅.git已真迁相邻held10-repository-control-…/public.git，源绝对路径/HEAD/index保持；5322文件全SHA/manifest84d95004…已核。publisher正常，每结论单独pull/rebase/规则diff/push。
 
 [原件索引](notes/2026-11-29-ordinary-binary-FP-durable-recovery.md)当前实际version5，149原件42993781B，SHA8c712062…。包括所有原accepted点/port/lift、f953/9cfe、规则/FP/旧起终/迁移/退休/DN准备；旧106映射不变。根独占下一增量保存；巨大CSR未另备份、代码不重复上传、私有IDs不进公库。新ordinary实际F/表、恢复回执、25/24科学原件与新几何/E3小回执正在纳下一批。继续至README全部标准。

@@ -1,0 +1,103 @@
+{
+  "schema": "actual_M40_complete_weighted_rational_points_execution_receipt_v1",
+  "belief": "proved_finite_point_interval_enclosures_with_actual_rational_execution",
+  "source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/actual_material_weighted_rational_points.py",
+    "sha256": "f7b584834f521196937117cd8bc1eb4c911cd07d21b45c3bc3ea125cea6beac8",
+    "bytes": 17913
+  },
+  "proof": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-29-analytic-actual-M40-weighted-rational-points.md",
+    "sha256": "b694f2fbfc1ae2d36b8c132b69c06d7ea4153121d5fd5a322beb8e6b6eada94b",
+    "bytes": 11356
+  },
+  "actual_capture": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M40-f953-ext4-recovery-20261129-a/actual-binary-core-rule.json",
+    "sha256": "fcb02c86cfdf385047b7276ddde2f2543e20e1e267a8e7d364d0fbc1799e5768",
+    "bytes": 7453
+  },
+  "actual_rule_binding": {
+    "path": "/tmp/held10-analytic-7c4e33ee17de-20261129/actual-M40-binary-Gauss12-reference-binding-a/report.json",
+    "sha256": "047b79a934de7c638afc470f31f343fc8d2c8729215105a478917a8bae909a15",
+    "bytes": 10883
+  },
+  "primitive": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_closed/certify_protected_arc_curvature_dual.py",
+    "sha256": "00132335adb74e1f889d97fc8bb9060d0808ec51746c5603304992f3be8601d1",
+    "bytes": 8790
+  },
+  "complete_physical_coefficient_C_bytes_sha256": "2ebd67611f83bd6120094a130994247fbe460883eb690c44dab7b668b6b3b411",
+  "actual_execution": {
+    "tty": 79279,
+    "terminal_tool_chunk": "96af4c",
+    "actual_tool_exit_code": 0,
+    "computed_utc": "2026-11-29T02:21:41.181905+00:00",
+    "seconds": 91.35505222999927,
+    "maximum_rss_KiB": 27184
+  },
+  "parameters": {
+    "physical_parameter_columns": 40,
+    "geometry_columns": 1,
+    "transition_panels": 24,
+    "all_rule_points_per_panel": 12,
+    "complete_point_count": 288,
+    "window_order": 4,
+    "window_polynomial_degree": 9,
+    "quadrature_rule": "literal_twelve_nodes_from_the_actual_core_capture",
+    "node_domain": "exact_equal_reference_panels_not_original_floating_affine_nodes",
+    "root_certification": "verified_complete_residual_over_exact_global_rho_lower",
+    "rational_interval_decimal_digits": 80,
+    "trigonometric_Taylor_degree": 200,
+    "root_radius_goal": "1/1427247692705959881058285969449495136382746624"
+  },
+  "complete_external_report": {
+    "path": "/tmp/held10-analytic-7c4e33ee17de-20261129/actual-M40-rational-weighted-rule-points-a/report.json",
+    "sha256": "40dfe79f257ba1636afee79c40215e4334953c4832f2668fc07fda66c7671e4c",
+    "bytes": 17506
+  },
+  "complete_external_points": {
+    "path": "/tmp/held10-analytic-7c4e33ee17de-20261129/actual-M40-rational-weighted-rule-points-a/complete-weighted-point-intervals.jsonl",
+    "sha256": "b81095a84cf79675a61244d62b7e03405d517c5509e6065ff7d95b2e9736699b",
+    "bytes": 12790240
+  },
+  "outward_scalar_summary": {
+    "maximum_inverse_interval_width": {
+      "upper_exact": "118480816731/100000000000000000000000000000000000000000000000000000000",
+      "display": 1.18480816731e-45
+    },
+    "geometry_weighted_point_interval_width": {
+      "upper_exact": "2680528591/2000000000000000000000000000000000000000000000000000",
+      "display": 1.3402642955e-42
+    },
+    "maximum_parameter_weighted_point_interval_width": {
+      "upper_exact": "228229809771/1000000000000000000000000000000000000000000000",
+      "display": 2.28229809771e-34
+    },
+    "full_weighted_column_width_Frobenius": {
+      "upper_exact": "308480145067/1000000000000000000000000000000000000000000000",
+      "display": 3.08480145067e-34
+    }
+  },
+  "maximum_inverse_iterations": 6,
+  "original_core_libm_rule_generation_field_Jacobian_BVP_or_ideal_kernel_calls": 0,
+  "old_R102_or_weighted_or_position_reports_recomputed": false,
+  "original_finite_point_values_compared": false,
+  "original_affine_cumsum_beta_position_or_centre_error_paid": false,
+  "surrounding_BVP_or_metric_accepted": false,
+  "proof_before_availability_addendum": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-29-analytic-actual-M40-weighted-rational-points.md",
+    "sha256": "667ff6634abbfbb42225c4754f86b051ef9f39ade0e381ea97d0096695487fc9",
+    "bytes": 10468
+  },
+  "external_original_availability_addendum": {
+    "observed_after_utc": "2026-11-29T02:35:00Z",
+    "observation_scope": "current_execution_view_after_environment_recovery",
+    "original_report_jsonl_and_gzip_currently_available": false,
+    "original_execution_exit_and_output_hashes_retracted": false,
+    "original_bytes_restored_or_regenerated": false,
+    "prior_149_saved_files_contained_these_three_originals": false,
+    "prior_receipt_sha256": "f198cd876e6ecb919fe064711963f7b81cc6f7b11618374f22965f0c8000daba",
+    "old_288_points_recomputed": false,
+    "next_computation_role": "distinct_48_panel_576_point_inverse_average_reference_not_recovery_of_old_data"
+  }
+}

@@ -6,6 +6,8 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[完整M40严格点的真实执行与后继原件可用性](notes/2026-11-29-analytic-actual-M40-weighted-rational-points.md)：96af4c真0/91.355s，288点保完整40物理列与严格残差反演，root全文核源与区间证明。外部报告40dfe/全行b810/gzip1b69于环境恢复后不可读，明确未在149原件中、不作下游输入，不重跑冒恢复；f7源与原真实事件不改。
+
 [临时目录丢失后的完整已保存来源逐字恢复](notes/2026-11-29-literal-saved-input-restoration-after-temporary-view-loss.md)：de4b22真0恢复33件8904453B；全SHA同已保存第5版，稳定普通盘副本及原路径新文件身份明确，未重算任何科学输入。唯一f18旧历史prepare命令原字节不可得，保原hash/真实回执且不造占位；不在原71科学绑定。完整CSR始终保留，下一消费仍原全部门。
 
 [本次43完整原件的真实保存](notes/2026-11-29-ordinary-binary-FP-durable-recovery.md)：43完整原件892827B及manifest共44create全真成功，原索引expected4→实际5；旧106映射逐字段同，总149件42993781B，所有新原件/上传副本SHA再核同。含真正M40捕获/规则位同、完整条件FP与两旧R102系数报告、真取消/copy/退休/72886起终/phase/run、实际DN bootstrap；代码/compiled binary/巨大CSR不重上传，未付RN/libm/数值接受不由保存补齐。
