@@ -37,7 +37,7 @@ root于2026-11-29 03:11:36 UTC因02:30终端实际断连/恢复超时按§8从�
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull f3ad5f96aaefad7e3daf9a9b2585d419078fa391
 <!--run68-joint-periodic-quarters-->68 [实测](notes/run68-joint-periodic-quarters-46203673392-1.json) 双README真pull 095429ffc4485a504a7e3c8261e9212b61e23845
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 610b39eea05ccdefea8c0d2e68b3d2581f85651f
-<!--run79-conformal-spectral-shell-->79 [实测](notes/run79-conformal-spectral-shell-46219071745-1.json) 双README真pull 91757a24c78b49cc1f00ae27bea4a05404efcf36
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull 3bcde54ea79ceb0fc6ded82123362199e6521469
 <!--run81-compressing-caps-active-sectors-->81 [实测](notes/run81-compressing-caps-active-sectors-46219087531-1.json) 双README真pull 48569c9199ed928eeb197d9bdb1a0003d3bb24d8
 <!--run82-entire-periodic-temporal-lips-->82 [实测](notes/run82-entire-periodic-temporal-lips-46219235403-1.json) 双README真pull 56f7e65116afaa82fddbf9ba9546333fbb0810e2
+<!--run79-conformal-spectral-shell-->79 [实测](notes/run79-conformal-spectral-shell-46219071745-1.json) 双README真pull fd9bb18bde594958fc0949573bacb3ce654fbe73
