@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：8f0b510390ee91f8d081231890cf1c928397d2d0**（2026-11-29T01:04:22Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：d4c1946f2fdba26b252db5b5e5b7f6a5ba5e962f**（2026-11-29T01:07:45Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 23:26UTC执行环境失联，候选blob保全，既有公开publisher真pull/rebase/push未改边界；23:37重建blob:none/depth256部分clone并恢复CLI。23:56UTC pull因workspace磁盘满失败，保全未推R1252 patch后仅搬本会话副本到/tmp并保持原路径；候选仍存workspace。所有回执沿log。数学程序仅公开Actions，本地只文本/git/metadata；root管main，代理candidate。新代理gpt-6.2-astra/ultra；每结论即推，非快进立即rebase重试。
 
@@ -21,6 +21,8 @@ R1003/R1128保full N_ns；R317整j/固定K/σ1/小域惯性等未全关。R1131�
 R1234/36、1241原e=0下K4与三角T_N同尺度，双零恰T_N=T_m=0，N..5N+3整段零。R1243末区首跳单位不排末端抵消；R1247真modp² carry付q<N块，q=N另付。R1248首K*=(p²−1)/6恰二阶极，完整终点仍含T_N+D。R1251固定τ=p/6保原长度/u_r，下一位pT_L=G[W_N/(6p)+(D₂−6D₁)/36]，不得删原W/p及调和纠正。共同零仍OPEN。
 
 R1249实际TA的Hahn/cA单位使用不同泛函，不能换两原jet、canonical自Gram或全纯Jordan链。旧WZ run46182457620/job141094852232：τ1/2无末shift，τ3求核3510.18秒timeout，τ4未试，不重跑。
+
+[R1278](results/R1278-original-Fourier-jets-at-the-marked-two-torsion-point.md)：保原f=U^m、Picard输入−Q及相对线性尺度，P(V)=1/3∫_(−v₀)^V(w+v₀)^m(w−v₀)^N dw同源给e和K4。新增第四阶行连同准确−8v₀常数，经全部三二挠点留数转至原有理二挠点x=Ψ；e、K4准确为同一P(V(x))的A_(p−1)及A_(p−4)+3cA_(p−3)+3u*A_(p−2)−7v₀A_(p−1)。旧第一行仅核尺度；两值共同零仍未排。
 
 ## O2/O3：原全mask与真正标记Kummer
 

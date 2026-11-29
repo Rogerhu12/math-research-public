@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原 Fourier 两 jet 的同一原函数及二挠四相邻系数（已证明）**：[R1278](results/R1278-original-Fourier-jets-at-the-marked-two-torsion-point.md)：保原f=U^m、Picard输入−Q及相对线性尺度，P(V)=1/3∫_(−v₀)^V(w+v₀)^m(w−v₀)^N dw同源给e和K4。新增第四阶行连同准确−8v₀常数，经全部三二挠点留数转至原有理二挠点x=Ψ；e、K4准确为同一P(V(x))的A_(p−1)及A_(p−4)+3cA_(p−3)+3u*A_(p−2)−7v₀A_(p−1)。旧第一行仅核尺度；两值共同零仍未排。
+
 - **奇二挠判别式的实际二次商域与虚类数一三自动纠缠（已证明）**：[R1277](results/R1277-original-odd-two-division-discriminant-and-dyadic-inducing-field.md)：p≡1(mod3)、p>37且二挠基本判别式d₂奇时，实际k_N=Q√(−m)，m为|d₂|的正奇平方自由因子且3∤m。Q8处整个Weil射影像的素于p忠实约化恢复同一诱导域，DFV排二进指数3。虚二挠类数1或3的素判别式仅余k_N=k₂或Gaussian；原变量四次CM归约与小理想迹检验排后者，故任意j自动纠缠，整j这两类全排。
 
 - **原纠缠二次域的类数至少五与小好约化支集排除（已证明）**：[R1276](results/R1276-original-entangled-small-class-numbers-and-good-reduction-support.md)：p≡1(mod3)、p>37、k₂=k_N=k时，对任意j均排h(k)=2,4；原2惰性及3不分歧过滤完整表后，每域有q≡1(4)、q≤137分歧，违反已付R119的q≥p²+4。整j的h3仅余883、907，但作者已完整求得M({883})=M({907})=∅，故h(k)≥5。奇d的同j导子d²扭曲族至少2^ω(d)类；变量大域和非整j仍OPEN。

@@ -48,6 +48,8 @@ R1234/36原K4经完整高半成为 $T_N=\sum_{r\le s\le N}A_sB_r$ 的显示unit�
 
 [R1251](results/R1251-original-secondary-terminal-lift-and-literal-Hahn-sum.md)在固定τ=p/6保持原三角形，只改一个下参数，真Q有限证书给Wtilde=6V(τ)。逐项合法modp²得到6V_N°−W_N=(p/6)(D₂−6D₁)；W_N≡0时pT_L=G[W_N/(6p)+(D₂−6D₁)/36]。两条全调和纠正和原W/p均保留，不能由一次jet零推出端点整。
 
+[R1278](results/R1278-original-Fourier-jets-at-the-marked-two-torsion-point.md)：保原f=U^m、Picard输入−Q及相对线性尺度，P(V)=1/3∫_(−v₀)^V(w+v₀)^m(w−v₀)^N dw同源给e和K4。新增第四阶行连同准确−8v₀常数，经全部三二挠点留数转至原有理二挠点x=Ψ；e、K4准确为同一P(V(x))的A_(p−1)及A_(p−4)+3cA_(p−3)+3u*A_(p−2)−7v₀A_(p−1)。旧第一行仅核尺度；两值共同零仍未排。
+
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 
 [R1179 §§14–15](results/R1179-original-Gaussian-CM-norm-and-middle-Tate-moments.md)先作原q_i²低阶Weil收缩再取纯Tate幂，现付全部奇3≤s≤p−2的c_s=βE_(s−1)Bp−s/(2sC^(s−1))，包括m₀=(p−1)/2。新取原CM α≡1 mod12、n=Nα非平方，真实一般isogeny θ_α有κ=n−n^(−m₀+1)=2n单位；全ray norm/同根/全嵌入与原normal保同一常数。先K后restrict原局部F，不添2。完整Z_p已统一含principal及−βTU^(p−3)/3+βU^(p−2)/6两carry；不除Euler/Bernoulli。principal差仍无mask，低偶R仍乘原(1−B_(p+1−2R)^(p−1))；完整Fay/邻行与actual共同纤维继续。
