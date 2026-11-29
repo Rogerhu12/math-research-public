@@ -526,3 +526,7 @@ R778[原31步/完整59744件](notes/2026-11-29-r778-original-paid31-and-stage-tw
 ## 2026-11-29 01:53:37 UTC｜R813 transport both true nonlinear caps along the one real material flow
 
 R813：沿 R812 同一保双核材料流，用真实 b=10.5 基帽和 s∈(18.125,18.25) 强端 Green 得两完整非线性帽；实际水平发展及内倾世界高度一二径参数差分别受 ωW/ω 控制。根与 finite 全文独审。仍缺跨中部两 Cauchy 函数的非零准确相合，不是固定 g 的有限幅族。同步修正 R778 接收说明中无关的档案容量字样，科学源与2400秒限不变。
+
+## 2026-11-29 01:56:57 UTC｜R782 original three levels naturally terminal and still fail
+
+R782[原三层自然终态](notes/2026-11-29-r782-natural-terminal-full-schedule-not-qualified.md)已登记：13接受/12J/13谱/2637列，原累计4707.809421741001秒；最终独立交叉metric=.4834715401599633、曲率44.232100657961595，整壳与连续门false。原账1856 kept/543 retired及所有祖费保全；从paid12完整QR根接完，无旧J重做，原排程终态不再跑。
