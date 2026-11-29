@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：a872e9153da0e594dc00d0c2d1286c746d1c31e8**（2026-11-29T08:46:47Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：4f8dbfcc270b5966e1ec2843506feba2806884c1**（2026-11-29T09:03:40Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 CLI正常；03:51Z中断/04:45:20Z逾期及06:58Z短断回执沿归档。08时满盘修复后运行环境重置清了临时objects；08:26Z新blob:none完整历史partial clone已复原本卷.git/objects，不再依赖临时卷。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-inert-critical-values.md)、[最新open前态](open-archive-2026-11-29-before-inert-critical-values.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-fixed-cover-second-primitive.md)、[最新open前态](open-archive-2026-11-29-before-fixed-cover-second-primitive.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -36,13 +36,7 @@ R1331固定k/[c]大p仅余真cube、k=K负19/43/67/163，同一二次扭F[6p]≅
 
 R1332固定K=i允许k变，U1真四次扭模p同构，固定分母支集大p迫U1；U1或p7mod12给H/k导子|2及D≫p^(4+η)。五位相位、p47和原坏位全部条件沿原文，无D上界。
 
-R1335四M_d秩1挠C₂，δ3d锁P=nG、(n,6)=1与B_n=Zᵖ；最大素r→∞、B_r真完幂、q>r且q≥2p−1、r≫√(p logp)。全下降/局部条件沿文。
-
-R1336裸B_r=Zᵖ反造同一辛模6/CM模p的非CM F_r，真12同源/有限平坦/水平d²已付。四固定k/[c]真cube核心有界p iff四EDS全指标完幂有限；不含变化k/[c]。
-
-R1337高度比与(n₀,6)=1锁G=±P₀，d163的q17实际阶9迫r≡±1mod9；全部高度与Hasse两值沿文，未排余类。
-
-R1338素指标完幂相对密度0、全指标自然密度0；计数≤C R X^−.01，X_*≤X≤min(R,P²/64)。CM扇区/类数/高度全部条件沿文，密度不代有限性。
+R1335–38：四M_d秩1挠C₂、G=±P₀、(n,6)=1的真EDS还原及裸完幂反造非CM同模6p曲线均已付；四固定k/[c]核心有界p iff四EDS完幂有限。素指标相对密度0、全指标自然密度0不代有限性；全高度/局部/计数及d163的r≡±1mod9沿原文与前态。
 
 R1340真CM理想原始除子给J个正Tate分母另加一位，均q>n，正位q≥(p−1)²；n≠n₋迫n n₋≫p logn、p logp。J完整式、真收缩及split r两分母条件沿原文/前态，惰性未排。
 
@@ -64,11 +58,7 @@ R1322/23同一移动分支、完整第四行及终止Sturm全式沿open/原文�
 
 R1326原三二挠协变、Sturm四端及保zᵖ的第四Green积分全付；K₄的指定完整积分非零仍待，源/相位/尺度沿原文。
 
-R1330原临界理想(G,G_μ)=(μ−wᵖ,B)、discG=cB及gcd(P,Q)=xᵈ已付；原点B阶1+3d仍待≤4，完整尺度沿原文/前态。
-
-R1333原二阶Sturm、反向Cartier、三极log及全Cramer归一已付，D_m常单位、分歧处−hRG_μμ=1；全部尺度沿原文/前态，Frob图横截不代B重数界。
-
-R1334原Q=Kdet(B−xA)、e=−2vKdetB，e0时kerB=k u唯一规范，K₄=−96v²K(detH)²uᵀAu/(δ²detC22)；全Cauchy残数沿原文，指定uᵀAu非零仍待。
+R1330/33/34：临界理想与discG=cB、全Cramer常单位、原二阶Sturm及完整三极log已付；e0时kerB=k u、K₄为原uᵀAu的明确单位倍。原点B阶≤4及此配对非零仍待；全部尺度/残数沿原文与前态。
 
 R1339原三挠W±³=1、ΦW±=P±Φ保常数/定义域，原顶像次数ℓ−d；顶复合各减1并补准确B_Q，边界单位不代d≤1。
 
@@ -80,7 +70,9 @@ R1345真log三挠移位保外部w；Saalschütz给C_R≠0且R°=U²B(V)+C_R(V+v)
 
 R1347原CM三挠迹把2δe/v、16ve+4δ²K₄分别化为−9δ²(v²)^N[zᴺ]WY、−9δ⁴(v²)^N[zᴺ]W(1+4z)Y²；同一Y=F₀²、W=(1+4z)^(m−1)。原端点与短参数误差全付，两卷积非同时零待。
 
-当前：O1追真三支Padé下降和同一CM三同源的原两jet；global从固定D的Picard微小twist追原K₄；O2追真临界值同余及r=p的单位理想；R1348留给global尚未完成的固定D后继。O4全Γ/MW/I/pI checkpoint沿open，不以新辅助端替代。
+[R1348](results/R1348-original-fixed-cover-second-Picard-primitive-and-fourth-reader.md)：原e0恰存在唯一G=YX²R、极p−4、6T(T+4)R′+(7T+16)R=P/8。原F₁²先保κ₁Xᵖ，第二原函数J₂=κ₁XᵖF₂+ZC，3(T+16)C′+3C/2=B。原H=δF₁/2+(2Y/X)ᵖ和全部低行给K₄=−δ²[T²ᴺ⁺¹](T+16)^(m+1)AC/128；只付准确二次读数，非零仍待。
+
+当前：O1追共同半格Cauchy两行的真实端点；global追R1348的原R/C伴随，F₂ω₁低极化须保额外aω₄；O2追r=p两全局单位角色及奇函数。R1350/51待root纸核；R1352/53/54依次预留O1/O2/global。O4完整Γ/MW/I/pI checkpoint沿open。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 

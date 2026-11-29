@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1348（已证明）**：[R1348](results/R1348-original-fixed-cover-second-Picard-primitive-and-fourth-reader.md)：原e0恰存在唯一G=YX²R、极p−4、6T(T+4)R′+(7T+16)R=P/8。原F₁²先保κ₁Xᵖ，第二原函数J₂=κ₁XᵖF₂+ZC，3(T+16)C′+3C/2=B。原H=δF₁/2+(2Y/X)ᵖ和全部低行给K₄=−δ²[T²ᴺ⁺¹](T+16)^(m+1)AC/128；只付准确二次读数，非零仍待。
+
 - **R1349（已证明）**：[R1349](results/R1349-original-inert-denominator-three-critical-CM-values.md)：原惰分母q上固定平滑(5)，j=q²+q−1的真实代数化临界值必满足q b_(q²)≡σb_q+qσb_j modq²；三值非零而b₁0。原域内ϖ^(q²−1)=q、AH两层完整整格及全部尾界已付；范数相容/首导数零仍容二阶失败。必须独立判这条真全局必要式，未排全部q。
 
 - **R1347（已证明）**：[R1347](results/R1347-original-three-torsion-CM-trace-and-equal-length-jet-convolutions.md)：原三挠CM自同态β²=−3的真迹与ζ倍乘给两jet同阶：2δe/v=−9δ²(v²)^N[zᴺ]WY，16ve+4δ²K₄=−9δ⁴(v²)^N[zᴺ]W(1+4z)Y²，Y=F₀²、W=(1+4z)^(m−1)。所有端点/短参数误差及原尺度已付；Y每个系数单位不代这两个卷积非同时零。
