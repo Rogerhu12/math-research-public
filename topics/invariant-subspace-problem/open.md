@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-two-half-first-3691-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-NV-head-K-3695-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/全部冻尾保；a=h0新[整v0原商已闭](results/R150-appendix-unit211-h-zero-a-zero-entire-v-zero-complete-eight-value-sixteen-original-unit-exclusion.md)。run46283407140/job141410488223唯一1.917910162秒/0，完整8值/12标签全齐后gcd1，全部原3矩与v升回16原源；实际den11/共同因子2后λ(k−2λ)T12全部旧单位。保解析失败原身份，未重放数学，整图付vunit；继续v非零实际NV头及同点原值，其他旧冻尾不动。
+W旧闭支/全部冻尾保；a=h0整v0首次8→12→16原单位终端已闭，v已付。新[完整NV真头及条件K单位](results/R150-appendix-unit211-h-zero-a-zero-v-nonzero-true-NV-head-zero-K-unit-and-complete-quartic-model.md)：全原3矩/E0/FN/FP/NV普通来源保Hcal0；K0降头以普通常数101305整体排除、所有厚度保；只在Hcal0首一u四次，J≤3、完整8余原值及同一点F/t全保。Hcal非零的同点t恢复与整Hcal0仍开，不报全图有限，不重放旧尾。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 

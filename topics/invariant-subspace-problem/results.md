@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **已证明／v非零真NV头降头面整体排空** — [R150-appendix-unit211-h-zero-a-zero-v-nonzero-true-NV-head-zero-K-unit-and-complete-quartic-model.md](results/R150-appendix-unit211-h-zero-a-zero-v-nonzero-true-NV-head-zero-K-unit-and-complete-quartic-model.md)：完整未取矩NV原标签、真实F一次系数旧unit；Hcal=K=0 由原三矩/恢复返回普通常数101305，故仅Hcal0付Kunit，得到同点首一u四次、J≤3及全部八余值。全部头/厚度及物理余条件保，零执行。
+
 - **已证明／a=h=0 整 v0 原商排空** — [R150-appendix-unit211-h-zero-a-zero-entire-v-zero-complete-eight-value-sixteen-original-unit-exclusion.md](results/R150-appendix-unit211-h-zero-a-zero-entire-v-zero-complete-eight-value-sixteen-original-unit-exclusion.md)：唯一实际 run46283407140/job141410488223 的八值先全齐、61条普通Euclid边与十二→十六原来源完整返回；实际分母及全部共同取消后目标 λ(k−2λ)T12 全付，保厚度并撤原Δ规范，v成为同一原图单位。先前解析失败独立保留，普通ISP未完成。
 
 - **已证明／两等对余分量只余真K4** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-two-equal-pairs-entire-missing-edge-exclusion-and-K4-units.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-two-equal-pairs-entire-missing-edge-exclusion-and-K4-units.md)：AB=CD0全八原PiNi的cube/square因式给τ(P/2N)=1，与同m原一次矩1/2普通返1；θ/η首一二次的两乘积身份付全部cross边。X=Y现六边全unit、θ²+1unit，包含全部厚度；余K4节点/物理仍开，零程序执行。

@@ -255,3 +255,8 @@
 - 首算固定QQ(ω)[v]顺序、目标1或字面旧单位正24次；仅实际终端分母作覆盖，全部QQ整因子与原multiplicity保，失败/未返全部冻结。
 - 课题外改动：新增 .github/workflows/invariant-subspace-8542-two-half-seven-original-first.yml，按根授权/规则13执行固定一次来源；真实partial pull/规则diff、immutable pin，120秒/1GiB/外135，无输出artifact上传。
 - 本提交只登记并请求首次运行，不预报其结果；继续已成的v非零NV降头证明和两等对完整K4原模型，普通ISP未完成。
+
+2026-11-30 00:42 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 新完整纯证明：真实NV一次t头Hcal及常数J在未取矩原环给全部标签；F一次系数2Bvpq/(uT)为旧unit，保同一点恢复。
+- 整Hcal=K0降头面：完整NV常数正确为45k−17，显示Q/qu/R普通身份最终返101305；不倒2k+1或未知头，保持全部厚度，K只在Hcal0单位。
+- 刊首一u四次、J≤3及完整8余原值/同F/t模型；旧v0唯一首算结论直接引用，不重复运行；Hcal整余图与一般ISP继续。
