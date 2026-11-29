@@ -84,7 +84,7 @@ def stretch_separators(geo,model,polar,g,dV,dU,goal,top):
     Numerically test every actual nonlinear geometry and Gram inequality once
     the QP proposes a changed field. These rows accelerate the search.
     """
-    if not 0<goal<1:
+    if not np.isfinite(goal) or goal<0:
         return []
     v,w,q0,q1=polar
     se=np.sqrt(g[:,0,None,None]);sg=np.sqrt(g[:,1,None,None])
@@ -94,12 +94,16 @@ def stretch_separators(geo,model,polar,g,dV,dU,goal,top):
     hi[...,0,0]=dot(v1,v1);hi[...,0,1]=hi[...,1,0]=dot(v1,w1);hi[...,1,1]=dot(w1,w1)
     lo[...,0,0]=dot(q0,v1);lo[...,1,1]=dot(q1,w1)
     lo[...,0,1]=lo[...,1,0]=(dot(q0,w1)+dot(q1,v1))*.5
-    hp,hv=np.linalg.eigh(hi);lp,lv=np.linalg.eigh(lo)
-    limit_hi=np.sqrt(1.+goal);limit_lo=np.sqrt(1.-goal)
+    hp,hv=np.linalg.eigh(hi)
+    limit_hi=np.sqrt(1.+goal)
     plus=np.sqrt(np.maximum(0.,hp[...,1]))-limit_hi
-    minus=limit_lo-lp[...,0]
+    sides=[('upper',plus,hv[...,1])]
+    if goal<1:
+        lp,lv=np.linalg.eigh(lo)
+        limit_lo=np.sqrt(1.-goal)
+        sides.append(('lower',limit_lo-lp[...,0],lv[...,0]))
     result=[]
-    for side,excess,vec in (('upper',plus,hv[...,1]),('lower',minus,lv[...,0])):
+    for side,excess,vec in sides:
         for i,j in geo.sites(excess,top):
             if excess[i,j]<-.075*goal:
                 continue
@@ -396,6 +400,13 @@ def self_test():
     expected=np.sqrt(1.04)-np.sqrt(1.01)
     if abs(violation-expected)>1e-14 or violation<=0:
         raise ArithmeticError(('Exact upper stretch did not see the normal step',violation,expected))
+    coarse=stretch_separators(One,One,polar_columns(eu,ev,g0),g0,10*normal_step,0*normal_step,2.5,1)
+    coarse_expected=np.sqrt(5.)-np.sqrt(3.5)
+    if len(coarse)!=1 or coarse[0][0]!='upper':
+        raise ArithmeticError('A large Gram tolerance has only an upper stretch constraint')
+    dv,_,rhs=coarse[0][-3:]
+    if abs(float(dv@(10*normal_step[0,0])-rhs)-coarse_expected)>1e-14:
+        raise ArithmeticError('Incorrect one-sided large-defect bound')
     return dict(two_signed_branch_jacobian_relative=err,repeated_eigenvalue_rotated_cut=cut,
                 orthogonal_trial_exact_stretch_violation=violation)
 
