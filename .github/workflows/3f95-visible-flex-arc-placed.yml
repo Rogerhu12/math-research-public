@@ -1,0 +1,75 @@
+name: 3f95 actual receiver registration and movable-placement closed BVP
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flexible-closed-surface/ci-requests/3f95-arc-placed.json
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: 3f95-visible-flex-arc-placed
+  cancel-in-progress: false
+jobs:
+  port:
+    if: github.repository == 'Rogerhu12/math-research-public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      NUMEXPR_NUM_THREADS: "1"
+    steps:
+      - name: Pull public main, inspect its rules, freeze the source
+        shell: bash
+        run: |
+          set -euo pipefail
+          topic=topics/visible-flexible-closed-surface
+          git clone --filter=blob:none --sparse --single-branch --branch main "https://github.com/$GITHUB_REPOSITORY.git" "$GITHUB_WORKSPACE"
+          git sparse-checkout set "$topic"
+          git pull --quiet --rebase origin main
+          git diff --exit-code 5850bf019aa5f24f382904d9da5545fefe3d63b1 HEAD -- README.md "$topic/README.md"
+          git rev-parse HEAD HEAD:README.md "HEAD:$topic/README.md"
+          mkdir "$RUNNER_TEMP/arc-placed-frozen"
+          git archive "$GITHUB_SHA" "$topic" | tar -xC "$RUNNER_TEMP/arc-placed-frozen"
+      - name: Pull private main and check its current rules
+        shell: bash
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          if test -z "$PRIVATE_READ_TOKEN"; then
+            echo "MR_TOKEN is unavailable; private literal pull has not occurred."
+            exit 0
+          fi
+          credential='!f() { printf "username=x-access-token\npassword=%s\n" "$PRIVATE_READ_TOKEN"; }; f'
+          git -c credential.helper="$credential" clone --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research.git "$RUNNER_TEMP/arc-placed-private"
+          git -C "$RUNNER_TEMP/arc-placed-private" -c credential.helper="$credential" pull --quiet --rebase origin main
+          git -C "$RUNNER_TEMP/arc-placed-private" rev-parse HEAD HEAD:README.md
+          expected=1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
+          actual=$(git -C "$RUNNER_TEMP/arc-placed-private" rev-parse HEAD:README.md)
+          if test "$actual" != "$expected"; then
+            echo "PRIVATE RULES CHANGED: the root must read their diff through the private connector before continuing."
+            exit 1
+          fi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12.14"
+      - name: Install the recorded host package versions
+        run: python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24.22.3"
+      - name: Compile the actual registered-placement solvers
+        run: |
+          S="$RUNNER_TEMP/arc-placed-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -m py_compile "$S/3f95_short_arc_registrations.py" "$S/3f95_short_arc_placed_search.py" "$S/3f95_short_arc_placement_schur.py"
+      - name: Reconstruct the unchanged complete fine field
+        run: node "$RUNNER_TEMP/arc-placed-frozen/topics/visible-flexible-closed-surface/scripts/3f95_short_arc_field.cjs" 6144 960 128 "$RUNNER_TEMP/arc-fine"
+      - name: Consume the full original receiving caps at all earlier cuts
+        run: python -u "$RUNNER_TEMP/arc-placed-frozen/topics/visible-flexible-closed-surface/scripts/3f95_short_r349_early_cuts.py" --work "$RUNNER_TEMP/nativecap" --out "$RUNNER_TEMP/early-cap.json"
+      - name: Compare both actual registrations and verify all native jets
+        run: python -u "$RUNNER_TEMP/arc-placed-frozen/topics/visible-flexible-closed-surface/scripts/3f95_short_arc_registrations.py" --manifest "$RUNNER_TEMP/arc-fine/manifest.json" --work "$RUNNER_TEMP/nativecap" --early "$RUNNER_TEMP/early-cap.json" --out "$RUNNER_TEMP/registrations.json"
+      - name: Jointly solve actual placement and bridge, then refine one fixed metric
+        run: python -u "$RUNNER_TEMP/arc-placed-frozen/topics/visible-flexible-closed-surface/scripts/3f95_short_arc_placed_search.py" --manifest "$RUNNER_TEMP/arc-fine/manifest.json" --screen "$RUNNER_TEMP/registrations.json" --early "$RUNNER_TEMP/early-cap.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --work "$RUNNER_TEMP/placed"
