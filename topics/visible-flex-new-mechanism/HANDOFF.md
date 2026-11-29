@@ -4,8 +4,8 @@
 
 ## Rules and true synchronization
 
-公开最近成功的终端 pull／双 README 检查为 **2026-11-29 10:46:50 UTC / 581c04f86d19833de1d7cb0b7d0c320d6e87650b**。
-私库最近实际终端 pull 为 **2026-11-29 10:46:50 UTC / 3f6c2916570452a0220b4ae02522570fade5a2d5**；QUEUE 本课题仍为本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-11-29 10:48:07 UTC / c323850215522fd9af7877f5699f7f687cdc9d8f**。
+私库最近实际终端 pull 为 **2026-11-29 10:48:08 UTC / 017eadf571d582025b8c62fcd76d6c88765c5f15**；QUEUE 本课题仍为本会话进行中。
 
 Read unchanged blobs: root99c5ad8d06e939e6cfbbab1afdeffa5463f15f18; topicd0432faff569c8e9af7ed4809847e12880976c11; private1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a. Actual partial clone/pull BOTH≥hourly. EVERYpull compare root/topicREADME, read only changes and record commits. API is not pull. Every conclusion actual terminal push; NFF immediately pull--rebase/retry.
 Executor unavailable10:14; existing public Actions performs real CLI continuously. Preserve local detached3eafa33c… unfinished rebase and active partial clone; last local09:12public/09:14private,255MBfree. Science ONLY public Actions. Whole job INCLUDING upload naturally completes BEFORE first full log; keep literal once, no live/repeated logs, cancellation or paid replay. Metadata approximately10min,last10:33. H<10KB/open<30KB/md<100KB/topic<200MB(last tree123.4MB). Commit source/parameters/run/hash, no scientific arrays/data.
