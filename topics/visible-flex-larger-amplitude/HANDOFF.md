@@ -42,6 +42,6 @@ root于2026-11-29 01:55:45 UTC启动本次终端同步；最后真实pull/rebase
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 7261dd7543a2fd3c201a2a699d49c6df9e54d119
 <!--run73-multiaxis-middle-true-cap-chords-->73 [实测](notes/run73-multiaxis-middle-true-cap-chords-46212994496-1.json) 双README真pull e34c90b52f7cf9e2330f900f264742c8f74434e3
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 417601c40bca0533b215a683dc410974dcb2b613
-<!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 3bbac255557f1b98a3e2545de7b2664af3ab8604
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull e31c2be49ea03c9f6c67f2d2227e436a0497ea7f
 <!--run76-conformal-inverse-shell-->76 [实测](notes/run76-conformal-inverse-shell-46212626407-1.json) 双README真pull 841a62827741c37315f85da6ec72fc179a20ac06
+<!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 0dfc69d887efbab12c4cafb3f58d1a5ca2b7babf
