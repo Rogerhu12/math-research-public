@@ -50,3 +50,5 @@ R865final fc86dee55c830abf6f42e75865e6116a85c9692f/15970B/4608495f… ROOTfullre
 Continue open.md to actual solution; no phase-final.
 
 R865三节已证明：新宽底保真C²接边，并给全部修改对的法球/直径界；全球宽度平方积分对任意欧氏配准给理想双轴两相δE>3.8e−8。新的完整g须固定，实际空间解仍需逐项满足假设与全时空资格。
+
+R852 actual221自然失败：首次values返回dict而缓存返回位移数组，组装报shape错；原1670成功、1失败、73真环均留在48.4MB原档。原终态逐字登记，纯元数据流程逐一核完整账和实际next后续接，不重已付科学。
