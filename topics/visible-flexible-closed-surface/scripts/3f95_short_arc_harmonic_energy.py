@@ -24,19 +24,13 @@ def periodic(a,n):
     return f[0].real,np.sqrt(2.)*f[1:]
 
 
-def gram(summed,diff,which,weights):
-    bare=which if which is not None else 0
-    return ((summed*weights[0][:,None]).T@summed+
-            (diff*weights[1][:,None]).T@diff+bare)
-
-
 def mode_energy(a0,b0,a,b,w,H):
     diff0=b0-a0
     m=np.outer(diff0,diff0)/H
     if not len(w):return m
     q=np.tanh(w*H/2)
-    v=(w*q/2,w/(2*q))
-    return gram(a+b,a-b,m,v)
+    plus=a+b;minus=a-b
+    return m+(plus*(w*q/2)[:,None]).T@plus+(minus*(w/(2*q))[:,None]).T@minus
 
 
 def observe(m,I,W,trace_limit):
