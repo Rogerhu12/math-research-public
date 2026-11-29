@@ -185,3 +185,6 @@
 
 
 **R1080：完整R₃测试与不除原regular参数的配对已证明**：保真实regular商与tester全部数组，直接配undivided A_tu与inverse-R₃ strict lift；两地方整adjugate使最高系数非零而所有其它局部零。故d≥3且有两个独立strict R₃ lifts时原全b₂=0，有一条lift线时b₂只能在该线；未供任何原非零值。 [完整证明](results/R1080-full-length-three-tester-pairing.md)。
+
+
+**R1080：十九真实regular方向与原单轴双轴二次坐标已证明**：d=3时正strict H²维4、负维≤1且加acyclic regular素不增维；两线性及八二次障碍在19方向由CW给有两个strict R₃ lifts的非零真商，因此该商b₂0。整push e_h↦e_ρh保所有双轴项，明确原加权二次式，无p¹⁸除法；存在零方向不等于所需非零。 [完整证明](results/R1080-controlled-nineteen-directions-and-quadratic-source-coordinates.md)。

@@ -11,7 +11,7 @@
 最新成功实际 pull --rebase（2026-11-29）：公开22:30:59 UTC，5012ef689d175b8043d2ccf4c61867a2a7460216；私库22:30:54 UTC，5cdf4f0ab65d0ad6a4c829386650c9323e531057。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 本地树 /dev/shm/rank2-public-worktree-20261129-2214、rank2-private-worktree-20261129-2214 各.git，根链接；blob:none/单main/cone+sparse-index。22:54私库补1024历史fetch报invalid index-pack，随后执行器transport disconnected恢复超时；23:30:11真实pull命令仍明确“No usable execution environment”。故暂API小文本备份，恢复立即检查两树或新部分克隆并实际pull；后续pull不重复截短浅历史。未删除别人文件。根store保全文、SHA/config及rank2_api_publish_helper；API不冒充真实pull。
-API读取（非pull）：公开 f474ad4f8628746c815efcf04e7b06b8845de7b7；私库 3301fce143dbd38df30d87f7dca400dd087d15b9；2026-11-29 23:33:04 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 cd04077b561aa19d884e85faba5016a72981644a；私库 56edbe1991bc426c5715f2be5222b727052024ad；2026-11-29 23:33:08 UTC；四README blob未变、QUEUE保持。
 
 ## R1080：原二阶、晶体与严格类
 
@@ -48,3 +48,6 @@ v22生产run46267290603/job141360000052于19:15:07 timeout21000s，2255商链/30
 
 
 [R1080：完整R₃测试与不除原regular参数的配对](results/R1080-full-length-three-tester-pairing.md)：保真实regular商与tester全部数组，直接配undivided A_tu与inverse-R₃ strict lift；两地方整adjugate使最高系数非零而所有其它局部零。故d≥3且有两个独立strict R₃ lifts时原全b₂=0，有一条lift线时b₂只能在该线；未供任何原非零值。
+
+
+[R1080：十九真实regular方向与原单轴双轴二次坐标](results/R1080-controlled-nineteen-directions-and-quadratic-source-coordinates.md)：d=3时正strict H²维4、负维≤1且加acyclic regular素不增维；两线性及八二次障碍在19方向由CW给有两个strict R₃ lifts的非零真商，因此该商b₂0。整push e_h↦e_ρh保所有双轴项，明确原加权二次式，无p¹⁸除法；存在零方向不等于所需非零。
