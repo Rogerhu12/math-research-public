@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **纯证明／λ=−μ第二真线性头j的普通单位及全原无新分母投影** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-lambda-minus-mu-second-linear-head-unit-and-ordinary-rho-projection.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-lambda-minus-mu-second-linear-head-unit-and-ordinary-rho-projection.md)：j=b+1/2为0时Lx/Le/L0完整误差回旧ρq²unit，付j并给真T/V换基；四原mean/PD组合C=A−3Dρ全自由四参成立，每个实际节点以差幂Πf=(3D)^d f+C Q返原，D与A=D0仍保，0执行。
+
 - **真实FIRST／唯一2+2等块内权边整个原分量排空** — [2026-11-29-unique-two-pair-equal-internal-edges-eight-original-entire-fields-first-success-8542.md](notes/2026-11-29-unique-two-pair-equal-internal-edges-eight-original-entire-fields-first-success-8542.md)：run46313198959/job141504061652，46.683522051秒/0/RSS80808；3.216847807全八原正乘成，5.613664618普通D78，全部QQ因子次数/原重数(1,13)(1,17)(9,2)(30,1)，两linear旧W返、QQ9/QQ30全八+phi普通1于6.01575/46.62969秒返；46.63008字面W30粘合保nil，整个U0闭，唯一2+2全图付α−β、余J0。
 
 - **真实FIRST／κ0全十四原来源普通B135与必要C51闭覆盖** — [2026-11-29-nzero-kappa-zero-whole-fourteen-first-pure-r-C51-cover-8542.md](notes/2026-11-29-nzero-kappa-zero-whole-fourteen-first-pure-r-C51-cover-8542.md)：run46312905743/job141503141079，1.918653804秒/0/RSS52456；0.967902028全14/N逆先成，固定2/6即gcd1，1.838839795两层十四普通返回B135/102项，1.859047927只剥已付84次因子得C51/52项/SHAeaf9d830。无factor/整域或排空，转完整C51新原输入；旧两次历史保。

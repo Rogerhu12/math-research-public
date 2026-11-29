@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Uzero-whole-closure-3843-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-lambda-j-unit-3844-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；单半整闭、全n0付f，κ0必要C51接全域；211Z2−6三图闭、U非零node/cusp开；λ=−μ付h。[唯一2+2 U0整闭](notes/2026-11-29-unique-two-pair-equal-internal-edges-eight-original-entire-fields-first-success-8542.md)：46.683522051秒/0，全部八原、D78全QQ(1,13)(1,17)(9,2)(30,1)域完整原返回，W30普通DAG保所有厚度；全图α−β付unit、余原J0。继续T=α+β0/S≠0真二次曲线及一般J，已闭U0不重做。
+1. rankH4余211/1⁴；单半与唯一2+2 U0整闭、后者余J0；全n0付f，κ0必要C51接全域；211特殊三图闭/余node-cusp开。[λ=−μ付j/全原ρ线性投影](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-lambda-minus-mu-second-linear-head-unit-and-ordinary-rho-projection.md)：h旧付、j0以U=Lx−2q与UV=4Le+8ρLx及L0精确误差返回ρq²unit。四原mean/PD组合C=A−3Dρ，全部五节点按差幂正乘到(b,k)；未反D、A=D0闭面保留，继续整原生成。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
