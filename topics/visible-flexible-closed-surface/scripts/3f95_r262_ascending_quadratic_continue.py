@@ -49,16 +49,22 @@ def snapshot(path, x, space, meta):
             modal=json.dumps(meta["modal"], sort_keys=True))
 
 
-def inspect_source(data, warmdir):
+def inspect_source(data, warmdir, current=False):
     warm = json.loads((warmdir/"same-g-receipt.json").read_bytes())
     parent = warmdir/"space8-8-step008.npz"
-    if digest(parent) != nested.ALTERNATE or warm["target_sha"] != nested.TARGET:
-        raise ValueError("The recorded 543a line starts at the actual d3e20 parent")
+    parent_id=digest(parent)
+    if warm["target_sha"] != nested.TARGET or (not current and parent_id!=nested.ALTERNATE):
+        raise ValueError("Starting material field or frozen metric differs",parent_id,warm["target_sha"])
+    original=warm["accepted"][-1]
+    if (original["field"]!=parent_id or original["space"]!=[8,8] or original["step"]!=8 or
+        not warm["sampled_geometry_feasible"]):
+        raise ValueError("The supplied initial field is not its actual accepted 8/8 parent")
     with np.load(parent, allow_pickle=False) as z:
         x = z["x"].copy()
         meta = dict(source=str(z["source"]), cut=float(z["cut"]), design=tuple(z["design"]),
                     modal=json.loads(str(z["modal"])))
-        if (source.digest(x) != nested.ALTERNATE_COEF or tuple(z["space"]) != (8,8) or
+        if (source.digest(x) != original["coefficient"] or (not current and source.digest(x)!=nested.ALTERNATE_COEF)
+            or tuple(z["space"]) != (8,8) or
             str(z["target_sha"]) != nested.TARGET or meta["cut"] != .85 or
             meta["design"] != (1.05,1.25,.07,.4089625397995302,0.)):
             raise ValueError("Incorrect numerical source, placement, field, or frozen metric")
@@ -68,7 +74,7 @@ def inspect_source(data, warmdir):
         raise ValueError("Incorrect genuine R358 donor")
     left = source.left(ports,source.MID)
     d = source.Design(meta["design"],tuple(float(left[0,0,:,j].mean()) for j in (0,2)))
-    return x,meta,nested.create_models(ports,d,meta["modal"],warm)
+    return x,meta,nested.create_models(ports,d,meta["modal"],warm),parent_id
 
 
 def set_space(models, space, length):
@@ -100,30 +106,56 @@ def recorded_direction(models,x,obs,raw,jac,name):
         dirs,_ = curvature.directions(fixed,models,x,obs,raw,jac,True)
     finally:
         curvature.linprog = solve
-    if len(calls)!=4 or len(dirs)!=1 or dirs[0][0]!=name:
-        raise ArithmeticError(("Recorded physical curvature direction did not exist",name,dirs))
-    return dirs[0][1]
+    if len(calls)!=4 or (dirs and (len(dirs)!=1 or dirs[0][0]!=name)):
+        raise ArithmeticError(("Recorded physical curvature direction changed",name,dirs))
+    return dirs[0][1] if dirs else None
 
 
-def replay(models,x,meta,out):
+def replay(models,x,meta,out,parent,current):
     length = meta["design"][3]
     previous = (8,8)
+    exact_chain = parent==nested.ALTERNATE
+    ancestry=[]
     for n,m,step,name,alpha,want,coef in HISTORICAL:
         space = (n,m)
         if space != previous:
+            set_space(models,previous,length)
+            before=[fixed.observation(mm,fixed.physical(mm,x)) for mm in models]
             x,_ = fixed.nested.embed(x,previous,space,length)
             set_space(models,space,length)
+            after=[fixed.observation(mm,fixed.physical(mm,x)) for mm in models]
+            if any(abs(a["gram"]-b["gram"])>3e-12 or a["violation"] for a,b in zip(after,before)):
+                raise ArithmeticError("Same-material spline transfer changed the accepted geometry or four grid losses")
             previous = space
-        _,obs,raw,jac = current_data(models,x)
+        jets,obs,raw,jac = current_data(models,x)
         direction = recorded_direction(models,x,obs,raw,jac,name)
-        x=x+alpha*direction
+        if direction is None:
+            if not current:raise ArithmeticError(("No historical LP solution",space,step,name))
+            name="rms22-current"
+            direction=fixed.propose(raw,jac,max(q["gram"] for q in obs),22)
+        trial=x+alpha*direction
+        ev=[fixed.observation(mm,fixed.physical(mm,trial)) for mm in models]
+        approved=all(a["violation"]==0 and a["gram"]<b["gram"]*(1-GAIN) for a,b in zip(ev,obs))
+        if not approved:
+            if not current:raise ArithmeticError(("Historical physical acceptance did not reproduce",space,step))
+            selected=trial_on_direction(models,x,jets,obs,direction)
+            if selected is None:
+                source.emit("own_physical_direction_rejected",parent=parent,space=space,attempt=step)
+                exact_chain=False
+                continue
+            _,alpha,trial,ev=selected
         archive=out/f"replay-space{n}-{m}-step{step:03d}.npz"
-        snapshot(archive,x,space,meta)
-        got=digest(archive)
-        if (got,source.digest(x))!=(want,coef):
+        snapshot(archive,trial,space,meta)
+        got=digest(archive);actual_coef=source.digest(trial)
+        exact_chain=exact_chain and (got,actual_coef)==(want,coef)
+        if not exact_chain and not current:
             raise ArithmeticError(("Independent replay differs from actual recorded parent",step,got,want))
-        source.emit("verified_single_historical_direction",space=space,step=step,field=got)
-    return x
+        row=dict(parent=parent,space=list(space),step=step,field=got,coefficient=actual_coef,
+                 line=alpha,direction=name,historical_chain=bool(exact_chain),observations=ev)
+        ancestry.append(row);source.emit("verified_single_physical_direction",**row)
+        x=trial;parent=got
+    (out/"verified-route.json").write_text(json.dumps(ancestry,separators=(",",":"))+"\n")
+    return x,parent,bool(exact_chain)
 
 
 def delta_jets(model, direction):
@@ -202,25 +234,30 @@ def main():
     src=p.add_mutually_exclusive_group(required=True)
     src.add_argument("--field",type=Path,help="The actual archived 543a physical parent")
     src.add_argument("--replay-recorded",action="store_true",help="Solve only the 15 selected directions and verify each actual archive")
+    p.add_argument("--current-line",action="store_true",help="Follow the actual current accepted input with its own four-grid geometry gates and identities")
     p.add_argument("--steps",type=int,default=10)
     o=p.parse_args()
     if o.steps<1:p.error("At least one physical continuation step is required")
     o.out.mkdir(parents=True,exist_ok=False)
     check_fixture()
-    x,meta,models=inspect_source(o.manifest,o.warm)
+    if o.current_line and not o.replay_recorded:p.error("--current-line applies only to a fully physically tested route")
+    x,meta,models,initial=inspect_source(o.manifest,o.warm,o.current_line)
+    parent=HISTORICAL[-1][5];exact_chain=True
     if o.field:
         if digest(o.field)!=HISTORICAL[-1][5]:raise ValueError("Expected the literal 543a field")
         with np.load(o.field,allow_pickle=False) as z:x=z["x"].copy()
     else:
-        x=replay(models,x,meta,o.out)
-    if source.digest(x)!=HISTORICAL[-1][6]:raise ValueError("Wrong 32/16 starting coefficients")
+        x,parent,exact_chain=replay(models,x,meta,o.out,initial,o.current_line)
+    if exact_chain and source.digest(x)!=HISTORICAL[-1][6]:raise ValueError("Wrong 32/16 starting coefficients")
     set_space(models,(32,16),meta["design"][3])
-    parent=HISTORICAL[-1][5]
+    starting_parent=parent
     history=[];validated=False
     for step in range(1,o.steps+1):
         jets,obs,raw,jac=current_data(models,x)
         peak=max(q["gram"] for q in obs)
-        if step==1 and abs(peak-.029222790137660163)>3e-12:raise ArithmeticError(("Physical parent changed",peak))
+        if step==1:
+            if exact_chain and abs(peak-.029222790137660163)>3e-12:raise ArithmeticError(("Physical parent changed",peak))
+            source.emit("actual_quadratic_starting_field",field=parent,coefficient=source.digest(x),historical_543a=exact_chain,observations=obs)
         dirs=[("rms8",fixed.propose(raw,jac,peak,8)),("rms22",fixed.propose(raw,jac,peak,22)),
               ("support",fixed.exchange(raw,jac,peak))]
         curvature=fixed.load("3f95_r262_ascending_curvature_exchange")
@@ -241,7 +278,7 @@ def main():
                  strategy=name,line=a,observations=obs,space=[32,16],step=step,path=archive.name)
         parent=row["field"];history.append(row);source.emit("actual_quadratic_full_grid_successor",**row)
     f=o.out/"quadratic-receipt.json"
-    f.write_text(json.dumps(dict(parent=HISTORICAL[-1][5],target=nested.TARGET,history=history,
+    f.write_text(json.dumps(dict(parent=starting_parent,initial_8=initial,historical_543a=exact_chain,target=nested.TARGET,history=history,
         steps=len(history),source=digest(Path(__file__))),separators=(",",":"))+"\n")
     source.emit("quadratic_search_finished",accepted=len(history),final=parent,receipt=digest(f))
 
