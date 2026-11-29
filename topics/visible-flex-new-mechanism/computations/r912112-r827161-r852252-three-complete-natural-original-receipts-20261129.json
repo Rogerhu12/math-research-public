@@ -1,0 +1,482 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "created_at": "2026-11-29 19:57:05 UTC",
+  "all_first_logs_fetched_exactly_once_only_after_every_job_step_naturally_completed": true,
+  "no_paid_scientific_replay": true,
+  "records": [
+    {
+      "key": "r912Actual112",
+      "run_id": 46301619835,
+      "official_jobs": {
+        "total_count": 1,
+        "jobs": [
+          {
+            "id": 141467582993,
+            "run_id": 46301619835,
+            "workflow_name": "visible-flex R912 complete connector and its two exact metric wings",
+            "head_branch": "main",
+            "run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/46301619835",
+            "run_attempt": 1,
+            "node_id": "CR_kwDOVt5L2s8AAAAg8CACEQ",
+            "head_sha": "94c0dcf27c3c3fde26c6d18f2009ca033fe0310c",
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/jobs/141467582993",
+            "html_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46301619835/job/141467582993",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-11-29T19:34:05Z",
+            "started_at": "2026-11-29T19:34:08Z",
+            "completed_at": "2026-11-29T19:54:24Z",
+            "name": "research",
+            "steps": [
+              {
+                "name": "Set up job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 1,
+                "started_at": "2026-11-29T19:34:08Z",
+                "completed_at": "2026-11-29T19:34:10Z"
+              },
+              {
+                "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 2,
+                "started_at": "2026-11-29T19:34:10Z",
+                "completed_at": "2026-11-29T19:34:24Z"
+              },
+              {
+                "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 3,
+                "started_at": "2026-11-29T19:34:24Z",
+                "completed_at": "2026-11-29T19:34:31Z"
+              },
+              {
+                "name": "Prepare the pinned flat artifact uploader",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 4,
+                "started_at": "2026-11-29T19:34:31Z",
+                "completed_at": "2026-11-29T19:34:32Z"
+              },
+              {
+                "name": "Verify every bound Python source and transitive local import",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 5,
+                "started_at": "2026-11-29T19:34:32Z",
+                "completed_at": "2026-11-29T19:34:33Z"
+              },
+              {
+                "name": "Install the locked NumPy dependency for the archive receiver",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 6,
+                "started_at": "2026-11-29T19:34:33Z",
+                "completed_at": "2026-11-29T19:34:39Z"
+              },
+              {
+                "name": "Receive the natural whole R896 and verify the original R892 archive and clock units",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 7,
+                "started_at": "2026-11-29T19:34:39Z",
+                "completed_at": "2026-11-29T19:35:51Z"
+              },
+              {
+                "name": "Check both rules and solve the whole fixed-labelled single cap",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 8,
+                "started_at": "2026-11-29T19:35:51Z",
+                "completed_at": "2026-11-29T19:51:11Z"
+              },
+              {
+                "name": "Retain the whole paid state, full operators, grids and fixed-material phase meshes",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 9,
+                "started_at": "2026-11-29T19:51:11Z",
+                "completed_at": "2026-11-29T19:54:23Z"
+              },
+              {
+                "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 17,
+                "started_at": "2026-11-29T19:54:23Z",
+                "completed_at": "2026-11-29T19:54:23Z"
+              },
+              {
+                "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 18,
+                "started_at": "2026-11-29T19:54:23Z",
+                "completed_at": "2026-11-29T19:54:23Z"
+              },
+              {
+                "name": "Complete job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 19,
+                "started_at": "2026-11-29T19:54:23Z",
+                "completed_at": "2026-11-29T19:54:23Z"
+              }
+            ],
+            "check_run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/check-runs/141467582993",
+            "labels": [
+              "ubuntu-24.04"
+            ],
+            "runner_id": 1000014474,
+            "runner_name": "GitHub Actions 1000014474",
+            "runner_group_id": 0,
+            "runner_group_name": "GitHub Actions"
+          }
+        ]
+      },
+      "official_artifacts": {
+        "artifacts": [
+          {
+            "id": 15326632156,
+            "name": "visible-r912-complete-displaced-and-folded-one-connector-46301619835-1",
+            "size_in_bytes": 6342952997,
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15326632156",
+            "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15326632156/zip",
+            "expired": false,
+            "created_at": "2026-11-29T19:54:23Z",
+            "expires_at": "2026-12-29T19:51:12Z",
+            "updated_at": "2026-11-29T19:54:23Z",
+            "digest": "sha256:b4a976f18685053df0b50a3f71b385c94cbb4bc220db106350d79b19f11f9d7a",
+            "workflow_run": {
+              "id": 46301619835,
+              "repository_id": 1457408986,
+              "head_repository_id": 1457408986,
+              "head_branch": "main",
+              "head_sha": "94c0dcf27c3c3fde26c6d18f2009ca033fe0310c"
+            }
+          }
+        ]
+      },
+      "first_complete_natural_log": {
+        "path": "computations/r912-actual112-complete-displaced-and-folded-connector-return-20261129-first-complete-natural-log.log",
+        "blob": "2a4870b76b97a83959ba32af0177d9bac2be0027",
+        "bytes": 416264,
+        "sha256": "bcff702fe4815f0a48f7f91021d299eac36b9a379808d00cbf266ae1fb3e1daf"
+      },
+      "complete_literal_terminal": {
+        "path": "computations/r912-actual112-complete-displaced-and-folded-connector-return-20261129.json",
+        "blob": "317ec9d968ce9c16110f4e7c8c70454af7111c63",
+        "bytes": 13950,
+        "sha256": "e639341b1ce974b38f9686af29892785db37c04dbffa417badbf1c83f4af043e"
+      },
+      "original_actual_request": {
+        "path": "topics/visible-flex-new-mechanism/computations/request-r912-actual-displaced-and-folded-one-connector-20261129.json",
+        "blob": "dcb2ffb1b40b2b26c37a71f313a6b764bc6cc9ef",
+        "bytes": 26353,
+        "sha256": "fbecfc16054537c812d3590bbd6e658815d0b16100a7fb33d66a331f36eee74b"
+      }
+    },
+    {
+      "key": "r852Actual252Metadata",
+      "run_id": 46301891361,
+      "official_jobs": {
+        "total_count": 1,
+        "jobs": [
+          {
+            "id": 141468431281,
+            "run_id": 46301891361,
+            "workflow_name": "Receive and verify every original R852-252 physical operand and charge",
+            "head_branch": "main",
+            "run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/46301891361",
+            "run_attempt": 1,
+            "node_id": "CR_kwDOVt5L2s8AAAAg8CzzsQ",
+            "head_sha": "15634eef318e244e5e513a20b396bc70973a4834",
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/jobs/141468431281",
+            "html_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46301891361/job/141468431281",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-11-29T19:36:58Z",
+            "started_at": "2026-11-29T19:37:00Z",
+            "completed_at": "2026-11-29T19:43:01Z",
+            "name": "original",
+            "steps": [
+              {
+                "name": "Set up job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 1,
+                "started_at": "2026-11-29T19:37:00Z",
+                "completed_at": "2026-11-29T19:37:01Z"
+              },
+              {
+                "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 2,
+                "started_at": "2026-11-29T19:37:01Z",
+                "completed_at": "2026-11-29T19:37:03Z"
+              },
+              {
+                "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 3,
+                "started_at": "2026-11-29T19:37:03Z",
+                "completed_at": "2026-11-29T19:37:09Z"
+              },
+              {
+                "name": "Authenticate the original allocation and the administrative reader",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 4,
+                "started_at": "2026-11-29T19:37:09Z",
+                "completed_at": "2026-11-29T19:37:12Z"
+              },
+              {
+                "name": "Receive the entire archive and verify every member and nested native array",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 5,
+                "started_at": "2026-11-29T19:37:12Z",
+                "completed_at": "2026-11-29T19:42:43Z"
+              },
+              {
+                "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 6,
+                "started_at": "2026-11-29T19:42:43Z",
+                "completed_at": "2026-11-29T19:42:58Z"
+              },
+              {
+                "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 11,
+                "started_at": "2026-11-29T19:42:58Z",
+                "completed_at": "2026-11-29T19:42:59Z"
+              },
+              {
+                "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 12,
+                "started_at": "2026-11-29T19:42:59Z",
+                "completed_at": "2026-11-29T19:42:59Z"
+              },
+              {
+                "name": "Complete job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 13,
+                "started_at": "2026-11-29T19:42:59Z",
+                "completed_at": "2026-11-29T19:42:59Z"
+              }
+            ],
+            "check_run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/check-runs/141468431281",
+            "labels": [
+              "ubuntu-24.04"
+            ],
+            "runner_id": 1000014476,
+            "runner_name": "GitHub Actions 1000014476",
+            "runner_group_id": 0,
+            "runner_group_name": "GitHub Actions"
+          }
+        ]
+      },
+      "official_artifacts": {
+        "artifacts": [
+          {
+            "id": 15326870197,
+            "name": "r852-252-complete-material-metadata-46301891361-1",
+            "size_in_bytes": 266011844,
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15326870197",
+            "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15326870197/zip",
+            "expired": false,
+            "created_at": "2026-11-29T19:42:58Z",
+            "expires_at": "2026-12-29T19:42:43Z",
+            "updated_at": "2026-11-29T19:42:58Z",
+            "digest": "sha256:c04668e7f153710a6c8e9ca7d9ffb2807e34fa090756fcdb5044f9e34fbf9068",
+            "workflow_run": {
+              "id": 46301891361,
+              "repository_id": 1457408986,
+              "head_repository_id": 1457408986,
+              "head_branch": "main",
+              "head_sha": "15634eef318e244e5e513a20b396bc70973a4834"
+            }
+          }
+        ]
+      },
+      "first_complete_natural_log": {
+        "path": "computations/r852-actual252-complete-material-operand-metadata-20261129-first-complete-natural-log.log",
+        "blob": "7a0a6088ae8e81f7b3756e2700316b632aea053a",
+        "bytes": 30836,
+        "sha256": "15893ceac635bbf2f883768daadd2c81c9a37b92809adf966a1a444bd71ee2d2"
+      },
+      "complete_literal_terminal": {
+        "path": "computations/r852-actual252-complete-material-operand-metadata-20261129.json",
+        "blob": "93a7e58e7829018713fa1195401636d14b55df6a",
+        "bytes": 2857,
+        "sha256": "08d358d5e221fafffe948982a33b62adcf65c2c0409fd0854be7d3f17f538387"
+      },
+      "original_actual_request": {
+        "path": "topics/visible-flex-new-mechanism/computations/request-r852-complete408-native-validation-columns-20261129.json",
+        "blob": "a5602b03b65154334228015d76d252079e34423a",
+        "bytes": 53470,
+        "sha256": "0e8b6b109b3e8c377fcd4de82fb687f368e2cfdd7d8caf9dbca350a74ab63c32"
+      }
+    },
+    {
+      "key": "r827Actual161Metadata",
+      "run_id": 46301891378,
+      "official_jobs": {
+        "total_count": 1,
+        "jobs": [
+          {
+            "id": 141468431573,
+            "run_id": 46301891378,
+            "workflow_name": "Receive and verify every original R827-161 physical operand and charge",
+            "head_branch": "main",
+            "run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/46301891378",
+            "run_attempt": 1,
+            "node_id": "CR_kwDOVt5L2s8AAAAg8Cz01Q",
+            "head_sha": "15634eef318e244e5e513a20b396bc70973a4834",
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/jobs/141468431573",
+            "html_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46301891378/job/141468431573",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-11-29T19:36:58Z",
+            "started_at": "2026-11-29T19:37:01Z",
+            "completed_at": "2026-11-29T19:54:29Z",
+            "name": "original",
+            "steps": [
+              {
+                "name": "Set up job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 1,
+                "started_at": "2026-11-29T19:37:01Z",
+                "completed_at": "2026-11-29T19:37:04Z"
+              },
+              {
+                "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 2,
+                "started_at": "2026-11-29T19:37:04Z",
+                "completed_at": "2026-11-29T19:37:08Z"
+              },
+              {
+                "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 3,
+                "started_at": "2026-11-29T19:37:08Z",
+                "completed_at": "2026-11-29T19:37:14Z"
+              },
+              {
+                "name": "Authenticate the original allocation and the administrative reader",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 4,
+                "started_at": "2026-11-29T19:37:14Z",
+                "completed_at": "2026-11-29T19:37:18Z"
+              },
+              {
+                "name": "Receive the entire archive and verify every member and nested native array",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 5,
+                "started_at": "2026-11-29T19:37:18Z",
+                "completed_at": "2026-11-29T19:54:18Z"
+              },
+              {
+                "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 6,
+                "started_at": "2026-11-29T19:54:18Z",
+                "completed_at": "2026-11-29T19:54:26Z"
+              },
+              {
+                "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 11,
+                "started_at": "2026-11-29T19:54:26Z",
+                "completed_at": "2026-11-29T19:54:26Z"
+              },
+              {
+                "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 12,
+                "started_at": "2026-11-29T19:54:26Z",
+                "completed_at": "2026-11-29T19:54:27Z"
+              },
+              {
+                "name": "Complete job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 13,
+                "started_at": "2026-11-29T19:54:27Z",
+                "completed_at": "2026-11-29T19:54:27Z"
+              }
+            ],
+            "check_run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/check-runs/141468431573",
+            "labels": [
+              "ubuntu-24.04"
+            ],
+            "runner_id": 1000014479,
+            "runner_name": "GitHub Actions 1000014479",
+            "runner_group_id": 0,
+            "runner_group_name": "GitHub Actions"
+          }
+        ]
+      },
+      "official_artifacts": {
+        "artifacts": [
+          {
+            "id": 15327140815,
+            "name": "r827-161-complete-material-metadata-46301891378-1",
+            "size_in_bytes": 94575158,
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15327140815",
+            "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15327140815/zip",
+            "expired": false,
+            "created_at": "2026-11-29T19:54:26Z",
+            "expires_at": "2026-12-29T19:54:18Z",
+            "updated_at": "2026-11-29T19:54:26Z",
+            "digest": "sha256:15fab9ef745b6f479f87cc8d18274b994cc6276fb55eb088427a1c90b33a61d0",
+            "workflow_run": {
+              "id": 46301891378,
+              "repository_id": 1457408986,
+              "head_repository_id": 1457408986,
+              "head_branch": "main",
+              "head_sha": "15634eef318e244e5e513a20b396bc70973a4834"
+            }
+          }
+        ]
+      },
+      "first_complete_natural_log": {
+        "path": "computations/r827-actual161-complete-material-operand-metadata-20261129-first-complete-natural-log.log",
+        "blob": "c229b7f134e2a3ba5b1f0b32bd667245021fc7ec",
+        "bytes": 29971,
+        "sha256": "4f705a34b8ab727adef72052d330f792fd974d9b6dc4af2aeddea8d268368da1"
+      },
+      "complete_literal_terminal": {
+        "path": "computations/r827-actual161-complete-material-operand-metadata-20261129.json",
+        "blob": "d017683c6efe6ce64305137485698414aa56c6d1",
+        "bytes": 3056,
+        "sha256": "fd8a3949b191e2895af2143a7ef7108d362617b683ed9f0c5ae708a52221d44d"
+      },
+      "original_actual_request": {
+        "path": "topics/visible-flex-new-mechanism/computations/request-r827-resume-accepted-material-and-unpaid-809-ring-20261129.json",
+        "blob": "c333b9650669b447acb880e94102268425115a63",
+        "bytes": 37872,
+        "sha256": "818385888c82433d9b3a545eb346dec9686e8d891ae3688221b36e225a1a9bc3"
+      }
+    }
+  ]
+}
