@@ -48,3 +48,5 @@ R886 final5actualblobdd202d3c…14178/SHA399917b986ad8588569788cd53e777aa97e3453
 R876 twofinalreceiver/entryoffline, rest8packageactual; rootfullreadpending. FullpositiveC²clock/C³world/fullfinitecolumns. RequireREAL105with>0newscientificunits+full100/94/84/75fees beforeanysuccessor.
 
 R879 实际源提交 d271fd4f59d123e8a7071cb85bc1705c6a73eacd 后仅填2个真 pull 字段；99绑定与全科学日程不变。R856 原230全ZIP/原对象/费用接收不重算科学。
+
+R862 105源全5件已审：先安装并验证原 NumPy/SciPy，再恢复100及94整包、全部原对象和费用；原科学入口/日程/参数不变。源实际推送后填4个真实回执字段。
