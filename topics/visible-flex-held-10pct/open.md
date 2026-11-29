@@ -6,6 +6,8 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[连续真查询及完整恢复控制原件已保存](notes/2026-11-29-continuous-query-control-complete-recovery.md)：16完整原件1974095B和manifest的17create真成功，原件/副本再核；guard9→actual10，318件91732778B，原302映射逐对象不变。包括连续全列查询、第二次准确恢复、完整M40两trace/内存核查、旧候补精确请求及五完整分页source-only回执；不改数学验收。
+
 [自然位置选择器修正与canonical真列比较范围](notes/2026-11-29-analytic-natural-position-observer-v2-consumer-v3.md)：observer076e保首/中/末再分配边界槽，所有允许cap均守合同；v3 consumer3088只比较captured列到canonical真目标，不偷认generic provider参数化。25纯selector断言和各compile/help真0，0实际capture/core/oracle调用；旧v1/v2真实历史保留。root全文核完整consumer与selector差异，未付最终p或有限函数导数一致性。
 
 [原自然evaluate的零额外调用观察合同](notes/2026-11-29-analytic-natural-material-position-observer.md)：原94d observer及883 consumer源码检查分别真返回，固定实际binary u、true period全可能sector、全部physical列及第三坐标的后验合同完整。默认11选择安全，但较小cap可漏mandatory行，后继独立v2修复；当前零自然capture/零比较结果，不把准备当有限core误差证书。

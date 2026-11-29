@@ -4,7 +4,7 @@
 
 ## 1. 授权、规则与完成门
 
-- 最近实际pull后双README已读锚 `959fe703dfae9f958c298de010c6fd2070dddee4`（2026-11-29 04:17 UTC）。
+- 最近实际pull后双README已读锚 `6c6c3bc247d2c63295f47019d2e4936e15140ec5`（2026-11-29 04:17 UTC）。
 - 私库03:47:01.955107实际pull已读8dcadd0a5c86b41a51d908fb01ad1ba497814fbf、双README空diff；QUEUE仍本会话/2026-11-29进行中；最迟04:47 UTC再pull。
 - 每结论单push；每push前pull/rebase核根/题README，只读差异立刻执行并记锚；两库至少每小时pull，NFF立即循环不force。PAT只CLI。H<10KB/单MD<100KB/课题<200MB。§15科学数组不进Git/Release；§12不加审批/重复门；§16新agent明确gpt-6.2-astra/ultra/forknone。API403不换端点，CLI Git正常。
 - 完成须同完整g/参数/t域闭连通C²嵌入连续族；D=diamF0，H含内点/径≥.2D/逐点固定；不对齐δhold≥.1D、全E3 δE>0、全时reach≥.03D、全域全时metric≤1e−6；同g空间/频率/时间精化至机器或求解容差、多t小网格、明确严格存在差距，再提高比例。两δ可异时；λ<1/有限pair/条件命题不算。
@@ -47,7 +47,7 @@ center v2 5750/250278真0，全41列归一化残差norm≤6.71957141479e−13，
 
 ## 5. 恢复、保存与执行卫生
 
-[最新完整保存](notes/2026-11-29-complete-M48-lift-position-durable-recovery.md)当前已成功302件89758683B/第9版/index0ef2d3aa…；本次49原件13530701B及manifest共50create真成功，guard8→9。原253映射不变、全部原件与上传副本SHA再核。含M48两完整initial/全lift/准确撤销与一次gate快照、全部408/34/35/69位置后验，以及64暂存副本实际迁移回执；不是BVP接受。
+[最新完整保存](notes/2026-11-29-continuous-query-control-complete-recovery.md)当前318件91732778B/第10版/index49355220…。本次16原件1974095B及manifest共17create真成功，guard9→10，原302映射逐对象不变；全新原件/副本再核。新增连续全41列查询、第二恢复、M40完整两trace与内存核查、旧32244准确请求、五完整分页来源回执。此前v9完整M48两initial/全lift及全部408/34/35/69位置后验均保留；不作BVP接受。
 
 scratch暂存ENOSPC已实修：64件已成功上传的副本逐SHA移至ROOT/completed-recovery-staging-relocation-20261129-a，旧path仅保symlink，原科学数据/活任务未动；释放26515978B，receipt92fa3f5…。后续全部大暂存放ordinary，不再占scratch。失败的新稿0B已告agent准确重写，没冒已执行。
 

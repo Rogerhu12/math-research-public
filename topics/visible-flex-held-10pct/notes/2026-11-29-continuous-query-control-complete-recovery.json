@@ -1,0 +1,21 @@
+{
+  "schema": "held10_complete_original_recovery_increment_v10",
+  "completion_receipt": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/library-preservation-continuous-control-incremental-20261129-a/completed-saving-receipt.json",
+    "bytes": 671,
+    "sha256": "5b94a71cbbd95288a817347a490122dcd40a29cf0de6183c2d168d20c8e693e6"
+  },
+  "completed_utc": "2026-11-29T04:14:07.978239+00:00",
+  "actual_creates_succeeded": 17,
+  "new_original_count": 16,
+  "new_original_bytes": 1974095,
+  "all_new_original_and_uploaded_copy_hashes_verified": true,
+  "actual_index_version": 10,
+  "prior_302_mappings_unchanged": true,
+  "total_original_count": 318,
+  "total_original_bytes": 91732778,
+  "index_sha256": "493552201095e2157f0087be8599967315566b2cadad37763c07f41c4dceb71e",
+  "index_replacement_receipt_sha256": "50c38c365f4c38a9bef8c3023f10b0fe40e40faa83fa67ff77e236fd470c2bba",
+  "manifest_sha256": "5a8ef8aeb9f0339b9b7a14afd9f01afe5ca970175f5d9e780ad8b4815acca702",
+  "all_local_metadata_applied": true
+}
