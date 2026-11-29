@@ -37,3 +37,4 @@ root于2026-11-29T18:42:46.252410+00:00在公共Actions临时partial sparse clon
 <!--run122-curved-dwell-true-metric-triples-short-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-short-gc-46287467262-1.json) 双README真pull 2fec7c715c83f729b04fdcb59b7de066a5209822
 <!--run120-null-moment-straight-intervals-short-gc-->120 [实测](notes/run120-null-moment-straight-intervals-short-gc-46272412520-1.json) 双README真pull ec4278782da1107c2f4a70fceac457bebfe03745
 <!--run124-fixed-analytic-guide-complete-spheres-enriched-forward-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-enriched-forward-46296788551-1.json) 双README真pull 557788315795a18315ea3cadc341d72eba40c819
+<!--run124-fixed-analytic-guide-complete-spheres-standard-forward-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-standard-forward-46296788551-1.json) 双README真pull 746ad6eacc305e73a91e4c3d96e0744e5ec28b69
