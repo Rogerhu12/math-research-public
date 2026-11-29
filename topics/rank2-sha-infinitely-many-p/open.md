@@ -338,3 +338,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R1077§26：真实全深层三阶迹及完整相对首格
 
 有限平坦微分迹与全部étale极给每层raw恰β阶k−1；保全部相对Teich后，规范首格严格等于第二层。只在原点比较formal首系数，分点评价用整参数；全k不产生额外独立首格。 [同编号全文](results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
+
+### R1078§15：第四配对的真实native全推前与单一规范系数
+
+真实p²辅助整数、全部逆点及五列极主部完整；4/9使二阶Frobenius交叉极消。十二盘共用同一负源，固定三阶有理对偶给唯一Δ线性坐标，原第四门精确归单个4(p−1)系数，跨p非零未付。 [同编号全文](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
