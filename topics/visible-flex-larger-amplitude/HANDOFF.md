@@ -28,7 +28,6 @@ root于2026-11-29T21:39:10.128115+00:00在公共Actions临时partial sparse clon
 <!--run124-fixed-analytic-guide-complete-spheres-standard-reverse-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-standard-reverse-46296788551-1.json) 双README真pull 15045a4366a97f659df769e95c45b4eb8b3d2385
 <!--run124-fixed-analytic-guide-complete-spheres-enriched-reverse-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-enriched-reverse-46296788551-1.json) 双README真pull 286c486952316d8f3c80a4ef4aa0c11a470a7396
 <!--run124-fixed-analytic-guide-complete-spheres-enriched-forward-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-enriched-forward-46296788551-1.json) 双README真pull e962d1af5fd3eb43225f723a85e1ac1bcf627bd0
-<!--run123-strong-end-expanded-affine-annuli-middle-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-middle-gc-46292713295-1.json) 双README真pull d214f60ccea351f2f2ead9227d152f7ac5c6b543
 <!--run123-strong-end-expanded-affine-annuli-short-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-short-gc-46292713295-1.json) 双README真pull 2446e7dd9d860e45f7949afa966325a9e989d2d8
 <!--run122-curved-dwell-true-metric-triples-middle-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-middle-gc-46287467262-1.json) 双README真pull a826ca49c63279a847d4bfa2eec630c488257f46
 
@@ -39,3 +38,4 @@ root于2026-11-29T21:39:10.128115+00:00在公共Actions临时partial sparse clon
 <!--run122-curved-dwell-true-metric-triples-short-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-short-gc-46287467262-1.json) 双README真pull 831ba2305a536d810da10d2737baba09ab1892a7
 <!--run121-compensated-common-rotation-middle-gc-->121 [实测](notes/run121-compensated-common-rotation-middle-gc-46285742402-1.json) 双README真pull ba4a3f825612bfd727ed3e5f83ee28c35fc74262
 <!--run123-strong-end-expanded-affine-annuli-long-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-long-gc-46292713295-1.json) 双README真pull af14f8738742f642a553c6f010d62f355cb90177
+<!--run123-strong-end-expanded-affine-annuli-middle-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-middle-gc-46292713295-1.json) 双README真pull 5dc72761b150e68392e136a4316baa8bd1b6494b
