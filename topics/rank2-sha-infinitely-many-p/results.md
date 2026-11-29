@@ -115,3 +115,7 @@
 ### R295§11：原theta整格的明确斜率与线性有理极次数
 
 全核different和全部复奇异值给平均斜率正四分之一log n；原S本身有更小范数但需线性有理极次数，通用整性不能替代特有差分。 [同编号全文](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md)。
+
+### R295§12：原J′的单一度二全层整迹充要门
+
+同一实际g及六次相位回返给全部好分裂p的单迹整性iff原J′零；有限Euler损失精确保留，未证非整发生无穷p。 [同编号全文](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md)。
