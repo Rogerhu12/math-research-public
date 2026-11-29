@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：a90f8273809d73ff8be63a68d4aa96a71ca539d3**（2026-11-29T09:06:38Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：1ba5183d276074b698f7708d845cc81f98836452**（2026-11-29T09:12:53Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 CLI正常；03:51Z中断/04:45:20Z逾期及06:58Z短断回执沿归档。08时满盘修复后运行环境重置清了临时objects；08:26Z新blob:none完整历史partial clone已复原本卷.git/objects，不再依赖临时卷。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-common-half-grid-reader.md)、[最新open前态](open-archive-2026-11-29-before-common-half-grid-reader.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-two-unit-characters.md)、[最新open前态](open-archive-2026-11-29-before-two-unit-characters.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -38,15 +38,13 @@ R1332固定K=i允许k变，U1真四次扭模p同构，固定分母支集大p迫U
 
 R1335–38：四M_d秩1挠C₂、G=±P₀、(n,6)=1的真EDS还原及裸完幂反造非CM同模6p曲线均已付；四固定k/[c]核心有界p iff四EDS完幂有限。素指标相对密度0、全指标自然密度0不代有限性；全高度/局部/计数及d163的r≡±1mod9沿原文与前态。
 
-R1340真CM理想原始除子给J个正Tate分母另加一位，均q>n，正位q≥(p−1)²；n≠n₋迫n n₋≫p logn、p logp。J完整式、真收缩及split r两分母条件沿原文/前态，惰性未排。
-
-R1342同列双真完幂差h=2或h≫min(p_i)^η（η<.1738）；h2迫τ(r+1)≫P^.08及r+1≥exp(c logP loglogP)。真射线/同位CM提升/全高度已付，不排孤立点。
-
-R1343的(m,6)=1时B_m1 iff m1；原B_n=Zᵖ全部ℓ|n均≫p^η（η<.1738）。小ℓ²或split小ℓ分别迫n≥(2p−1)^(p/2)、(p−1)^p，阈值与PT射线/局部条件沿文，无n上界。
+R1340/42/43：真理想原始除子给J个正Tate位另加一位，split指标r≫p logp；同列完幂差增长、孪生τ(r+1)增长及所有指标素因子ℓ≫p^.1738−ε沿三原文/前态。B_m1 iff m1；小ℓ迫n巨大仅下界，不排孤立点/惰性指标。
 
 R1346各q|B_r及1≤k≤v_qB_r−1给Cl_(q)(Q(M[qᵏ]))满射自然M[qᵏ]；split单侧度φ(qᵏ)域给循环qᵏ商。第一层所有Rubin导子范数单位的自然χ幂类零；inert保整两角色，首导数自动零，高阶非消失待。
 
 [R1349](results/R1349-original-inert-denominator-three-critical-CM-values.md)：原惰分母q上固定平滑(5)，j=q²+q−1的真实代数化临界值必满足q b_(q²)≡σb_q+qσb_j modq²；三值非零而b₁0。原域内ϖ^(q²−1)=q、AH两层完整整格及全部尾界已付；范数相容/首导数零仍容二阶失败。必须独立判这条真全局必要式，未排全部q。
+
+[R1351](results/R1351-original-equal-inert-index-two-global-unit-characters.md)：原r=p惰性完幂给E₀上同A=8/80/440/53360的χ₂/χ₄全局幂类零。固定分裂7与真低临界值付两类群零；两AH整格保权二进位，得到d_(p²−1+2h)=d_(2hp)modp。Lagrange给D_h=−A^hQ_p(A)−2L_h，消同费马商；每个A剩余类唯一第二p进位，四点实际排除仍待。
 
 ## O1：原两jet及真实p进位
 
@@ -70,7 +68,7 @@ R1347原CM三挠迹把2δe/v、16ve+4δ²K₄分别化为−9δ²(v²)^N[zᴺ]WY
 
 [R1350](results/R1350-original-common-half-grid-Cauchy-reader-and-endpoint-forcing.md)：R1347两原卷积化为同A_j的ΣA_j/(2j+1)与ΣA_jh(j)，外因子均已付。h为完整正半格Cauchy，P(0)倍二保留；中心双极、单侧L(Δ)及h/B末端强迫皆真单位。双零另迫10C(2/3)+C(1/3)=0，不把指定槽单位当两和联合非零。
 
-当前：O1追共同半格Cauchy两行的真实端点；global追R1348的原R/C伴随，F₂ω₁低极化须保额外aω₄；O2追r=p两全局单位角色及奇函数。R1351待root纸核；R1352/53/54依次预留O1/O2/global。O4完整Γ/MW/I/pI checkpoint沿open。
+当前：O1追共同半格Cauchy两行的真实端点；global追R1348的原R/C伴随，F₂ω₁低极化须保额外aω₄；O2追r=p两全局单位角色及奇函数。R1352/53完整候选待root纸核，R1354留global。O4完整Γ/MW/I/pI checkpoint沿open。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 
