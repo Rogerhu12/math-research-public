@@ -320,6 +320,14 @@ def refine(proj,stage,x,steps,top):
         actual=hot.diagnose(proj,stage,x,hotspot_n)
         proj.emit('fixed_hotspot_angular_spectrum',target=row['target_sha'],
                   common_target=row['common_target_sha'],field_sha=row['field_sha'],**actual)
+    propagation_steps=int(os.environ.get('ASTRA_FIXED_PROPAGATION_STEPS','0'))
+    if propagation_steps<0:
+        raise ValueError('ASTRA_FIXED_PROPAGATION_STEPS must be nonnegative')
+    if propagation_steps:
+        lift=proj.module('3f95_short_arc_propagating_lift')
+        # The extended field also has six non-spline coordinates. Its own
+        # receipt stores both components; this API returns pure spline fields.
+        lift.refine(proj,stage,x,propagation_steps,top,stage.work/'same-g-propagating-lift')
     return x,row
 
 
