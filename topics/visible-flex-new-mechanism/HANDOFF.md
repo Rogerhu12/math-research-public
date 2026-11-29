@@ -4,8 +4,8 @@
 
 ## Rules / actual synchronization / completion
 
-公开最近成功的终端 pull／双 README 检查为 **2026-11-29 11:07:49 UTC / f5577f804780db5ce2469ed4ad366e4db8f725c9**。
-私库最近实际终端 pull 为 **2026-11-29 11:07:51 UTC / 6b81db2a8f04c7b2b5b4ff3f77ed38562cadb1c4**；QUEUE 本课题仍为本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-11-29 11:09:34 UTC / 4ef9b4d9e869b0012522867f67de841e8daee873**。
+私库最近实际终端 pull 为 **2026-11-29 11:09:36 UTC / 1543e376a6d16732e51a16a58d0478c3773904af**；QUEUE 本课题仍为本会话进行中。
 
 Read unchanged root99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, topicd0432faff569c8e9af7ed4809847e12880976c11, private1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a. Actual partialclone/pull BOTH≥hourly; EVERYpull compare both READMEs/read only differences/recordcommit. API≠pull. Each conclusion actualCLIpush; NFF immediately pull--rebase/retry until success. Lastactualpublisher08926845420d9f48edff82f39fe56682a8de989e11:05:57.
 Executor unavailable10:14; authorized publicActions performs realCLI. Preserve local detached3eafa33c… unfinishedrebase and activepartialclone; lastlocal09:12/09:14,255MBfree. Science ONLYpublicActions. Wholejob INCLUDINGupload NATURALLYcomplete before FIRST full log; retain literal once, no live/repeatedlogs,cancel,paidreplay. Commonmetadata11:05. H<10KB/open<30KB/md<100KB/topic<200MB(last123.4MB). Sources/parameters/run/hash, no scientific arrays in narrative.
