@@ -254,7 +254,18 @@ def solve(o,physical,clock):
             if not(pk[0]<old[0]*(1-1e-8) and max(pk)<base*(1-1e-8)):continue
             path=o.work/f"fixed-chart-level-{level+1}-{k}.npz";C=W+a*change;F.save(path,C,digest(selected),F.ids[-1])
             proof=o.work/f"fixed-chart-geometry-{level+1}-{k}.json"
-            subprocess.run([sys.executable,"-u",str(S/"3f95_strong_rebudgeted_bridge_geometry.py"),*map(str,(o.collar,o.port,o.seed,frenet,o.core,path,proof))],check=True)
+            command=[sys.executable,"-u",str(S/"3f95_strong_rebudgeted_bridge_geometry.py"),*map(str,(o.collar,o.port,o.seed,frenet,o.core,path,proof))]
+            result=subprocess.run(command,stderr=subprocess.PIPE,text=True)
+            if result.returncode:
+                progress=proof.with_suffix(".progress.json")
+                reason="ArithmeticError: The sharper mixed or non-arm diameter budget was not demonstrated"
+                if result.stderr.splitlines()[-1:]==[reason] and progress.is_file():
+                    tree=json.loads(progress.read_text())
+                    over=tree and tree[-1]["unresolved"]==0 and any(z["acceptedBounds"]["norm"]>=1.737 or z["acceptedBounds"]["mixed"]>=3.590 for z in tree)
+                    if over:
+                        emit("actual-sharper-diameter-rejection",level=level+1,alpha=a,physical=digest(path),progress=digest(progress))
+                        continue
+                sys.stderr.write(result.stderr);result.check_returncode()
             cert=json.loads(proof.read_text())
             emit("new-physical-continuous-geometry",level=level+1,attempt=k+1,actual=digest(path),receipt=digest(proof),remaining=cert["remaining"],checked_axis=cert["checkedAxis"],peaks=pk)
             if cert["remaining"] or cert["checkedAxis"]!=[0,.72]:continue
