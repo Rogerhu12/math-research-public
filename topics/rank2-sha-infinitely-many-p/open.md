@@ -114,3 +114,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R1077§8：普通全β纤维、κ²中心与∞七盘的完整读数
 
 真两相位和全部β分支给完整K2身份；固定Cauchy及∞一阶矩非零，实际π除点深度和单槽角缺口明确保留。 [同编号全文](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。
+
+### R1077§9：κ²四十二真标记与六个高导子Gauss分量
+
+原七纤维全Fourier精确：平凡升角为零，其余六阶七角各带实际Gauss因子；它们不是原E63低导子源。 [同编号全文](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。

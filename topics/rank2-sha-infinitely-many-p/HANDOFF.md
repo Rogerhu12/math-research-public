@@ -9,7 +9,7 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-e63-and-original-s.md)保至 R1067§154、R1073§46、R1076§17 及所有旧归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)。
 
-- 最新实际pull --rebase：公开03:47:45 UTC/main 74dcf3630fd40decc4a75e4b849092dce9982322（2026-11-29），私库03:47:21 UTC/main 1f029afadad81f9631b3d02d1df2b0815261e29b（2026-11-29）。
+- 最新实际pull --rebase：公开03:50:06 UTC/main e99ed91898f0298d07687acbd1bc468e7d9637e8（2026-11-29），私库03:48:14 UTC/main 25a8fbcb25fa17941cf8915e1149fcdfbe26755d（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库 blob:none/sparse，从 depth1 恢复，但**后续 pull 不加 depth1**；public非cone只检出本题/根README/.github的rank2*，private README/QUEUE/题README。.git 指 /dev/shm/rank2-0b097461-git-20261129-0242/{public,private}。02:31环境重启丢旧/dev/shm metadata，工作文件保全，02:38自已推公共d31a9e84/私库f4e2b640恢复；共享磁盘再满，整份逐SHA核后搬/dev/shm，no-tags正常pull。浅更新破界时保清洁旧头分支再对齐已取origin，未丢未推稿，未API写。03:40共享盘瞬时满使pull检出失败，仅核删两件本次0B残片后恢复；改非cone限本题workflow以减无关检出。勿手删packs；磁盘满时仅可删已逐SHA证相同的本会话副本。写文件用临时完整写再原子换。[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 
@@ -24,7 +24,7 @@ R1067旧卷与所有公式见上档。§§128–140 [完整双矩与真比较](r
 
 ## 新固定 E63 输入与未闭主桥
 
-R1077已登记至§8，全文见 [E63完整源](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。
+R1077已登记至§9，全文见 [E63完整源](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。
 
 E63:y²=x³+63 的(1,8)、(−3,6)由5/11二下降独立；κ=2−δ，D=4δ⁴κbarκ=252，h=D/κ。新结论按R1077同编号逐节登记，普通全纤维新稿继续核验；不把条件接口当主结论。
 完整ε63含2、δ、κ、barκ；六次运输及全球通常fullSelmer维s≥2、坏s≥4保全，253平滑与真实JLK行列式给原六BU行，CB8给两原角局部I^(s−1)。R_h(X)=Σ648 ε_h(B)/(X−x(B)³)，ξ=(2−6δ)/7：原CW1给R_h(ξ)=0；真实二型Hecke格和的Euler非零给R′_h(ξ)≠0。
