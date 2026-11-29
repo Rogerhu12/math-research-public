@@ -12,8 +12,8 @@
 ## 实际同步与执行器
 
 最新成功实际 pull --rebase（2026-11-29）：
-- 公开21:48:46 UTC，main de3ab5d46c1b5393930a2c20080e0df0ec0294d7。
-- 私库21:48:51 UTC，main b2e2377605f27d5b2ed163b8957cfa1960cca7dd。
+- 公开21:50:48 UTC，main d8205ed9f2e2bc3d18aa21480e084e482046385b。
+- 私库21:50:53 UTC，main dea16c25e82df84c5f458fd14c47e51e7f29d122。
 四 README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；差异空，QUEUE正确。
 21:40确认2058两临时树再次被执行环境重置；重新部分克隆并实际pull。当前两实际工作树为 /dev/shm/rank2-public-worktree-20261129-2141、rank2-private-worktree-20261129-2141，.git各在树内，根两链接同步。blob:none/单main/64历史、cone+sparse-index；公开仅本题 results/notes 及父级文本，私库仅本题父级 README，总62MB/28MB。没有删除别人文件。断盘仅用根8备用API保存小文本，从未计作pull；可用CLI时始终CLI发表。恢复前史见[记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。
 
@@ -61,3 +61,6 @@ R1079全Cartan原完整c_b(qr)、固定有限族、原E17同一m_p∈p³、R295�
 
 
 [R1081 二次Steinberg T](results/R1081-cm7-integral-quadratic-steinberg-test.md)保全部helper核/两槽/转移；独立圆分ω²产生真实B₂≠0。T3恒等式已付；整式非零不能由其中一个旧投影代替。
+
+
+[R1081 真有限射线源 U](results/R1081-cm7-finite-ray-determinant-and-two-first-derivatives.md)已付BH one-axis+C_p、实际Robert/CRT/β/Euler单位与商系数Smith截断；整Tλ=−8B₂j_b∪j_v，坏s≥4迫j_v=0。不写全域I³H¹。

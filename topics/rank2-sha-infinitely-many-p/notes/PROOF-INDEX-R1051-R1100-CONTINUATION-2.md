@@ -317,3 +317,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1081 二次 Steinberg 原式已证明**：圆分 ω² 角可独立指定非零，完整真实 helper 除子及全部转移给 Tλ=4Cor{H(C),Σ(kℓζ/2+B₂k²)N_H′y(g^kC)}。全部同点相关保留，整式非零仍缺。 [完整证明](../results/R1081-cm7-integral-quadratic-steinberg-test.md)。
+
+
+**R1081 有限射线真源与双首导数已证明**：BH一条研究轴加真实 C_p 的整行列式，经实际 Robert 平滑、±共一次2、β全范数及单位Euler，正是原 v。完整 Tλ=−8B₂j_b∪j_v；坏 s≥4 迫 j_v=0，未无证断整杯非零。 [完整证明](../results/R1081-cm7-finite-ray-determinant-and-two-first-derivatives.md)。

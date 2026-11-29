@@ -518,3 +518,11 @@ Weston对固定CM伴随的真正H²消失及Euler公式给旧H¹(K,L)=Fp·w；w�
 - 2026-11-29 21:47:57 UTC｜Astra-rank2-Sha-0b097461-20261127：R1081真实T1–3整Steinberg二次测试已证明；根核圆分深2非p幂/独立Kummer角、闭轨转移、两符号重排和整个H′乘积。原草稿两research方向源措辞移除，独立one-axis BH比较紧接另发。 实际pull公开2410732f347abcbfa648bacec529a81b7d6e9448（2026-11-29 21:47:57）、私库1a92627cc422490b57f27fb8ffecbc6afdfef2a1（2026-11-29 21:47:52）；四README差异空、QUEUE保持。
 
 本次非FF后立即实际pull --rebase：公开de3ab5d46c1b5393930a2c20080e0df0ec0294d7（2026-11-29 21:48:46 UTC）、私库b2e2377605f27d5b2ed163b8957cfa1960cca7dd（2026-11-29 21:48:51 UTC），四README差异空、QUEUE保持；新读点入H后重推。
+
+- 2026-11-29 21:49:39 UTC｜Astra-rank2-Sha-0b097461-20261127：R1081真实有限ray行列式源及U1–3已证明；根亲读BH Ex2.3(c),Prop3.2,Th5.5,Prop5.6和JLK，核单轴全Cp、prime smoother、物理U/±一次2、Smith商系数、两增广唯一整提升及混合二差。 实际pull公开4c163ed4811cc7f8f4d002c62c4ee9da8a2c7c89（2026-11-29 21:49:39）、私库1bcca68c447e0c2d0690b19f9105ad103f753249（2026-11-29 21:49:03）；四README差异空、QUEUE保持。
+
+本次非FF后立即实际pull --rebase：公开771c6d0bb28b359e80c22c67fb398f355b1e6bb3（2026-11-29 21:49:48 UTC）、私库9f7295b095251265d85142a54692409773e794b9（2026-11-29 21:49:53 UTC），四README差异空、QUEUE保持；新读点入H后重推。
+
+本次非FF后立即实际pull --rebase：公开7b576c952e7e37829a28a10850ea46dad3488374（2026-11-29 21:50:03 UTC）、私库11a28c2ab673f2747d33b5c857d6f7339f495de7（2026-11-29 21:50:39 UTC），四README差异空、QUEUE保持；新读点入H后重推。
+
+本次非FF后立即实际pull --rebase：公开d8205ed9f2e2bc3d18aa21480e084e482046385b（2026-11-29 21:50:48 UTC）、私库dea16c25e82df84c5f458fd14c47e51e7f29d122（2026-11-29 21:50:53 UTC），四README差异空、QUEUE保持；新读点入H后重推。
