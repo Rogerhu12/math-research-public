@@ -1,0 +1,709 @@
+{
+  "schema": "isp-8542-compact-read-only-actual-v1",
+  "session": "Astra-ISP-8542378f-20261127",
+  "source": {
+    "basename": "2026-11-29-unit211-W-b0-A1-positive-unimodular-mean-Lb-q2-R6-full-mod1009-8542.py",
+    "bytes": 31831,
+    "gitBlob": "0d5718d6dd197768bd39d2b9c9a9b31eb0535d13",
+    "sha256": "e40e3159a3514b51edd600b2114656def2de52704d75bd47141e892ebc6a0675",
+    "commit": "9b6ba37f89d8fa9cb9866e85e0c4a9509103d21a"
+  },
+  "input": {
+    "basename": "2026-11-29-unit211-W-b0-A1-positive-unimodular-mean-Lb-q2-R6-full-mod1009-8542-input.md",
+    "bytes": 11555,
+    "gitBlob": "425d8aa2251d1787a59575871cf00b18335efd8a",
+    "sha256": "ec5c2f6ac2b29c96f50318b0a755408f44e0ef40f2b531d6c84b58cc090b04ea"
+  },
+  "execution": {
+    "kind": "local Linux terminal Python",
+    "actionsRun": null,
+    "startedUTC": "2026-11-29T00:52:26.757720+00:00",
+    "finishedUTC": "2026-11-29T00:54:26.798746+00:00",
+    "elapsedSeconds": 120.04088432900244,
+    "maxChildRSSKiB": 102724,
+    "exitCode": -14,
+    "sourceInvocations": 1,
+    "sourceDeadlineSeconds": 120,
+    "addressSpaceGiB": 1,
+    "outerSeconds": 135,
+    "outerTimeout": false,
+    "python": "3.12.14",
+    "pythonFlint": "0.9.0",
+    "rules": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    }
+  },
+  "integrity": {
+    "fullReceipt": {
+      "basename": "2026-11-29-unit211-W-b0-A1-positive-unimodular-mean-Lb-q2-R6-full-mod1009-8542-execution.json",
+      "bytes": 129031,
+      "sha256": "e61d8855a63419980c462e8bd19a0c36bf5a424d6955d0201e683d1ea2273546"
+    },
+    "stdout": {
+      "bytes": 85652,
+      "sha256": "c51bb7ba40ae8c45e42569d076825a9495a4193768eab0a568c495e514720c2b",
+      "records": 44,
+      "stderrBytes": 0,
+      "unparsedRecords": 0
+    },
+    "all44RecordsRead": true,
+    "fullSourceAndInputRead": true,
+    "rawAndReconstructedStdoutBothMatched": true,
+    "reviewerExecutedSource": false
+  },
+  "initial": {
+    "etaDegrees": [
+      2,
+      2,
+      1,
+      2,
+      6
+    ],
+    "names": [
+      "true_EB_even",
+      "true_EB_odd",
+      "original_b0_div_2mAst",
+      "full_general_T_original_q2",
+      "original_R6"
+    ],
+    "generalTq2LbTermRetained": true,
+    "seconds": 0.22974374700061162
+  },
+  "scalarColumns": [
+    "index",
+    "name",
+    "degrees_u_k",
+    "totalDegree",
+    "terms",
+    "sha256"
+  ],
+  "normalizedScalars": [
+    [
+      0,
+      "fixed_cross_linear_mean_Lb",
+      [
+        13,
+        14
+      ],
+      21,
+      144,
+      "2e24e69233074ec2647075d4ea76e36899f3b74caf0941f230e1442ce82681c9"
+    ],
+    [
+      1,
+      "fixed_norm_Lb",
+      [
+        19,
+        21
+      ],
+      33,
+      322,
+      "466d20cdf68e36465911167673a287cb121ca29fe33c77bb8f686aca49bfbb7a"
+    ],
+    [
+      2,
+      "norm_linear_mean",
+      [
+        16,
+        17
+      ],
+      25,
+      188,
+      "52396305f5db32e0735f345aa10071a35d5e6f1ec8762a1359e49b81eefba2c3"
+    ],
+    [
+      3,
+      "norm_q2",
+      [
+        44,
+        50
+      ],
+      76,
+      1587,
+      "b90b929e0cb12fe8714edd05c37a1244120b373572b5bfb2360e442550d96079"
+    ],
+    [
+      4,
+      "norm_R6",
+      [
+        110,
+        116
+      ],
+      184,
+      8712,
+      "1c0840b3f9b3aef793f9575e2c5157e3df861361d251d6865d0bad6af4b96369"
+    ],
+    [
+      5,
+      "cross_mean_q2",
+      [
+        23,
+        26
+      ],
+      38,
+      440,
+      "6ab7748e6d6510abfc9a88d0a7d5fb10a1982effe54fb6d87031fc775020242a"
+    ],
+    [
+      6,
+      "cross_mean_R6",
+      [
+        81,
+        82
+      ],
+      134,
+      4509,
+      "7762cb09fe61a332e3101ca1069365709a8a0b33a0ec1f5e02c008204b2899eb"
+    ],
+    [
+      7,
+      "cross_Lb_q2",
+      [
+        27,
+        30
+      ],
+      47,
+      615,
+      "a2a3e92d03a93a15bfe20fcf7d1b39c547e27d81ebcbf2462bb3dff7c0bb7110"
+    ],
+    [
+      8,
+      "cross_Lb_R6",
+      [
+        86,
+        85
+      ],
+      143,
+      5069,
+      "f2614a8efe546a2ddb0a517855ff88640e0c2c6fcd6e792b23ab37a1b4eb84a8"
+    ],
+    [
+      9,
+      "cross_q2_R6",
+      [
+        92,
+        94
+      ],
+      154,
+      5968,
+      "dadb97cf70a6c729aa607cf85b764b7d28933c341dc4d3cecd293cfad78ee9db"
+    ],
+    [
+      10,
+      "mixed_mean_eta_Lb",
+      [
+        17,
+        19
+      ],
+      28,
+      242,
+      "b0043b882316642241a868c4aab695e3f67d863453f29e831f81bbd9c68e4e29"
+    ],
+    [
+      11,
+      "mixed_mean_eta_q2",
+      [
+        36,
+        39
+      ],
+      60,
+      995,
+      "13518d6851c9cebdb1fd86ec51d08e4fca74c280c83dc9af66289a889844b469"
+    ],
+    [
+      12,
+      "mixed_mean_eta_R6",
+      [
+        94,
+        94
+      ],
+      156,
+      6054,
+      "dbee515eedb8f6ae061888e621ee8395ca810fb3dcd93baf49db44c6c057a985"
+    ],
+    [
+      13,
+      "mixed_Lb_eta_q2",
+      [
+        40,
+        42
+      ],
+      68,
+      1250,
+      "a1e5f1153f83b5d27de86ac6c700ba6a2042f59845981cfdeead83b24e01981d"
+    ],
+    [
+      14,
+      "mixed_Lb_eta_R6",
+      [
+        99,
+        97
+      ],
+      164,
+      6663,
+      "4a29ca6da5f1e7fd02d7bd8b32432c7ebfb8a75d980e006cb5389baf8f3c334b"
+    ],
+    [
+      15,
+      "mixed_q2_eta_R6",
+      [
+        105,
+        106
+      ],
+      175,
+      7702,
+      "dd4ebed1814d3ad98d100ca898c8c019f719ccb9c1ffdf69d68c3306b473dc6b"
+    ]
+  ],
+  "completedEightColumnsAndSixteenPrimitiveScalarsSeconds": 15.19080757300253,
+  "projection": {
+    "seconds": 32.16448023400153,
+    "indices": [
+      0,
+      1
+    ],
+    "labels": [
+      "fixed_cross_linear_mean_Lb",
+      "fixed_norm_Lb"
+    ],
+    "capacities": [
+      14,
+      21
+    ],
+    "matrixSize": 35,
+    "profile": {
+      "bytes": 1306,
+      "degree": 347,
+      "sha256": "3e9c886a4fb76c0cc9815d62909020adafce0396c98ffcc575a324cf216c45a4",
+      "terms": 321
+    },
+    "returnedCoordinates": 35,
+    "allLeadingZeroFacesPreserved": true
+  },
+  "factorization": {
+    "factorCount": 20,
+    "fullProductReturned": true,
+    "seconds": 32.171188124000764,
+    "columns": [
+      "index",
+      "degree",
+      "multiplicity",
+      "status"
+    ],
+    "factors": [
+      [
+        0,
+        1,
+        27,
+        "absent"
+      ],
+      [
+        1,
+        1,
+        1,
+        "closed"
+      ],
+      [
+        2,
+        1,
+        1,
+        "closed"
+      ],
+      [
+        3,
+        1,
+        1,
+        "closed"
+      ],
+      [
+        4,
+        1,
+        1,
+        "closed"
+      ],
+      [
+        5,
+        1,
+        1,
+        "closed"
+      ],
+      [
+        6,
+        1,
+        1,
+        "closed"
+      ],
+      [
+        7,
+        1,
+        3,
+        "closed"
+      ],
+      [
+        8,
+        1,
+        133,
+        "absent"
+      ],
+      [
+        9,
+        1,
+        2,
+        "closed"
+      ],
+      [
+        10,
+        1,
+        2,
+        "closed"
+      ],
+      [
+        11,
+        1,
+        1,
+        "closed"
+      ],
+      [
+        12,
+        1,
+        107,
+        "absent"
+      ],
+      [
+        13,
+        4,
+        1,
+        "no checkpoint"
+      ],
+      [
+        14,
+        5,
+        1,
+        "no checkpoint"
+      ],
+      [
+        15,
+        6,
+        2,
+        "no checkpoint"
+      ],
+      [
+        16,
+        6,
+        1,
+        "no checkpoint"
+      ],
+      [
+        17,
+        7,
+        2,
+        "no checkpoint"
+      ],
+      [
+        18,
+        12,
+        1,
+        "no checkpoint"
+      ],
+      [
+        19,
+        13,
+        1,
+        "no checkpoint"
+      ]
+    ]
+  },
+  "absentFields": [
+    {
+      "index": 0,
+      "degree": 1,
+      "multiplicity": 27,
+      "wholeKkPaidUnitsZero": [
+        "u",
+        "ell",
+        "M",
+        "m",
+        "T0",
+        "Ast",
+        "P02"
+      ],
+      "seconds": 32.51499881200289
+    },
+    {
+      "index": 8,
+      "degree": 1,
+      "multiplicity": 133,
+      "wholeKkPaidUnitsZero": [
+        "J_minus_Q",
+        "two_u_minus_one",
+        "A1_r0_numerator"
+      ],
+      "seconds": 82.01761894500305
+    },
+    {
+      "index": 12,
+      "degree": 1,
+      "multiplicity": 107,
+      "wholeKkPaidUnitsZero": [
+        "e",
+        "Q",
+        "Phi",
+        "T0",
+        "Ast",
+        "J_minus_Q",
+        "P02",
+        "A1_r0_numerator",
+        "A1_Dmean_numerator"
+      ],
+      "seconds": 105.12446660300338
+    }
+  ],
+  "closedFieldsColumns": [
+    "index",
+    "projectionMultiplicity",
+    "activeScalarIndices",
+    "oldUnitTargetKDegree",
+    "oldUnitTargetSHA256",
+    "actualDenominatorProductKDegree",
+    "completeReturnSeconds"
+  ],
+  "closedFields": [
+    [
+      1,
+      1,
+      [
+        0,
+        1,
+        3
+      ],
+      35,
+      "8f5174da0df6109b7d3d768f07912b32d6488183f1eeb99fc1b750b09da63f3d",
+      78,
+      41.228002951000235
+    ],
+    [
+      2,
+      1,
+      [
+        0,
+        1,
+        3
+      ],
+      35,
+      "91974cb8a02773bbf2d9f7beed06af2a4fbee7d3eddf216858ac94b8b1c0e373",
+      78,
+      49.40206581700113
+    ],
+    [
+      3,
+      1,
+      [
+        0,
+        1,
+        3
+      ],
+      35,
+      "7f58efbd5d9a647026fef5e065d12d74daa8bb79ca5f5ec3e6c5e6474c8bfb28",
+      78,
+      56.19655299400256
+    ],
+    [
+      4,
+      1,
+      [
+        0,
+        1
+      ],
+      23,
+      "48234e2440ddaf22636920e7bcd0ab61e45e5859bf7f63e7037a243ae2b9b6d4",
+      77,
+      62.778525522000564
+    ],
+    [
+      5,
+      1,
+      [
+        0,
+        1,
+        3
+      ],
+      35,
+      "dd1b1f1b407a32af8d783ce2dade49ca0178ce6b5b3aa730b47d09e000961edf",
+      78,
+      70.60727321700324
+    ],
+    [
+      6,
+      1,
+      [
+        0,
+        1,
+        3
+      ],
+      35,
+      "0e83ae635452072c5e148e1681f460e4b1c5ee11c9bf4c0ce6ec13d425964222",
+      78,
+      75.83966691300157
+    ],
+    [
+      7,
+      3,
+      [
+        0,
+        1,
+        2
+      ],
+      36,
+      "6e4c11b7f4acaa49820ff032905c5a10b3089c6558e26a34fe51023ddd5fe8da",
+      78,
+      81.59247408500232
+    ],
+    [
+      9,
+      2,
+      [
+        0,
+        1,
+        2
+      ],
+      36,
+      "6564109b07c82072d3ff87e72c572345449ec614b98f7d055b39dbc35e191fe0",
+      78,
+      89.88269988100001
+    ],
+    [
+      10,
+      2,
+      [
+        0,
+        1,
+        2
+      ],
+      36,
+      "e4d9358a1239610e240ec4acd01eab86f0d2120a9be68fca0a97f3574a1df8a1",
+      78,
+      96.3316023160005
+    ],
+    [
+      11,
+      1,
+      [
+        0,
+        1,
+        3
+      ],
+      28,
+      "a126b6817775cf22722b90a314c8349cc168e2c43b71671511009f807880d74d",
+      65,
+      104.80790760100354
+    ]
+  ],
+  "allTenClosedFields": {
+    "jointGcdDegree": 0,
+    "supportPower": 0,
+    "saturationLayers": 0,
+    "ordinaryFiveSourceReturn": true,
+    "actualDenominatorReturn": true,
+    "noKDependentRemovedUnitInverted": true,
+    "allEmbeddingsCovered": true,
+    "finalR6MultiplierZero": true
+  },
+  "unreturnedFields": [
+    {
+      "index": 13,
+      "degree": 4,
+      "multiplicity": 1,
+      "sha256": "f92bac4168d3dc4b7929d6e51d92893e84f92060a55a51407b02d669ac08a4f6"
+    },
+    {
+      "index": 14,
+      "degree": 5,
+      "multiplicity": 1,
+      "sha256": "50b6b5622f94b721749fda17ddf51d2af53e3bc31fc9d25104ea2ab226269d6f"
+    },
+    {
+      "index": 15,
+      "degree": 6,
+      "multiplicity": 2,
+      "sha256": "c8c4a2dd073be137c2eded21efc700b29c4efdcc58b13aa9e6fb940f60e98f87"
+    },
+    {
+      "index": 16,
+      "degree": 6,
+      "multiplicity": 1,
+      "sha256": "f255c7d76df4179738c93484bc92b1bc26c088da04ed5748b6cbd2fa9ab352ab"
+    },
+    {
+      "index": 17,
+      "degree": 7,
+      "multiplicity": 2,
+      "sha256": "3a8e96b5f8bbd369c743c2cc7fdf8a618a3da3ddef4550810481170769b667e8"
+    },
+    {
+      "index": 18,
+      "degree": 12,
+      "multiplicity": 1,
+      "sha256": "c052daf7e35fd6cad1548236e7fbbeb132af19eef74e7c8f3d19768119568989"
+    },
+    {
+      "index": 19,
+      "degree": 13,
+      "multiplicity": 1,
+      "sha256": "23b64f3f980b700cba4327c77a82ed5ddcd60794e13d53949e4d0dd8046e1606"
+    }
+  ],
+  "lastCheckpoint": {
+    "stage": "new_A1_values_whole_u_field_absent_by_paid_unit",
+    "seconds": 105.12446660300338,
+    "statistics": {
+      "BareissDivisionReturns": 14280,
+      "FpBezoutReturns": 0,
+      "FpBivariateDivisionReturns": 28570,
+      "FpPolynomialDivisionReturns": 149792,
+      "backSubstitutionReturns": 35,
+      "baseInverseReturns": 5593,
+      "factorProductReturns": 1,
+      "fieldInverseReturns": 234,
+      "newEightOriginalColumnReturns": 8,
+      "newEtaReductions": 8,
+      "newInputIdentities": 1,
+      "newMonicEtaSourceReturns": 1,
+      "newOriginalValueSourceCoordinates": 6,
+      "newPrimitiveMinorReturns": 16,
+      "newSixteenRationalOriginalMinorReturns": 16,
+      "ordinaryEtaPolynomialReturns": 77,
+      "ordinaryFiveSourceReturns": 170,
+      "ordinaryRhoEtaReturns": 4,
+      "paidDenominatorProducts": 2088,
+      "paidInputRemovals": 286,
+      "projectionCoordinates": 35,
+      "rationalDenominatorReturns": 10,
+      "residueRBezoutReturns": 214,
+      "residueRDivisionReturns": 199,
+      "sameKOriginalReturns": 205,
+      "supportSaturationReturns": 0
+    }
+  },
+  "boundary": {
+    "finalSummaryStageReturned": false,
+    "reportedRetainedFields": null,
+    "wholeA1Excluded": false,
+    "internalProgressAfterLastCheckpoint": "unknown; no nonlinear-domain checkpoint",
+    "wholeUnreturnedTailFrozen": true,
+    "noResumeReorderPrimeChangeOrBudgetIncrease": true,
+    "noMuG36UnitOrQQEmptinessOrLengthClaim": true
+  },
+  "deductions": {
+    "unexpandedRemainingUProductDegree": 66,
+    "remainingSquarefreeUDegree": 53,
+    "meaning": "necessary residual-u support only; follows by removing the 13 closed primary factors in the localized original quotient; not a further program output or a k/Gram length bound"
+  },
+  "counterMeaning": {
+    "ordinaryFiveSourceReturns": "170 = 10 domains times (16 specialized primitive identities plus one terminal identity); not 170 domains",
+    "rationalDenominatorReturns": "10 terminal actual-denominator identities",
+    "earlyOrdinaryFiveSourceReturnsZero": "the 16 primitive five-original identities were already returned under ordinaryEtaPolynomialReturns; the dedicated counter is for the later field stage",
+    "countsAreAtLastCheckpointOnly": true
+  },
+  "payloadPolicy": "profiles, exact source hashes and counters only; no reconstructable polynomial or multiplier payload; no raw stdout copy"
+}
