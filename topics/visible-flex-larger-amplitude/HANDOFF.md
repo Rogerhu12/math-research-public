@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29 08:16:45 UTC实际git pull --rebase至`3a92011fb3ad5c7db6daf6befc540e1db7975077`，立即核根/本题README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变不重读。本次结论经CLI正常push；NFF即实际pull --rebase、保真runner行合并、重核新规并循环到推成。06:16曾恢复、06:58:30再失效，06:59新环境另建隔离partial clone后恢复真实pull；两次断连与API整合史完整保，API从未冒pull。至少每小时实际pull，新规只读差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-29 08:19:42 UTC实际git pull --rebase至`436d6ed11bbb30729f033b01c60e0ef13f564173`，立即核根/本题README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变不重读。本次结论经CLI正常push；NFF即实际pull --rebase、保真runner行合并、重核新规并循环到推成。06:16曾恢复、06:58:30再失效，06:59新环境另建隔离partial clone后恢复真实pull；两次断连与API整合史完整保，API从未冒pull。至少每小时实际pull，新规只读差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -12,9 +12,9 @@ root于2026-11-29 08:16:45 UTC实际git pull --rebase至`3a92011fb3ad5c7db6daf6b
 
 [最新索引](results/INDEX-after-R874.md)、[旧全索引](results/INDEX-after-R770.md)、[本次前完整H](https://github.com/Rogerhu12/math-research-public/blob/7d739dc558284f914e252b087fd1dee4b5e55ef0/topics/visible-flex-larger-amplitude/HANDOFF.md)保全部原结论、源参/预算/run、末态/未返与责任；下方保各原runner真实读行，不重做已登记结论。
 
-- **完整环面。** R834–905原已付范围保；全两唇Gram/II/连续法管仍欠。99自然success但整g4.70/5.11败；105自然success完整末态待刊，112/160/240/352是各自不同有限初g，core由约8e−7至数e−9不授同输入无底精化。R901保真四质量、R902实际有限未缩放cov、R905连续实驻留两jet条件式已刊。108源9063fb65/run46240685107/1/job141276556960/PID2818，首读a781f2c1；109源d2f7383a/run46240787162/1/job141276873395/PID2577、首读同源，各原18/207/21。110源482004a4全49科学18/207/21已刊待真run。R910/112实际匹配输入另续。
+- **完整环面。** R834–905原已付范围保；全两唇Gram/II/连续法管仍欠。99自然success但整g4.70/5.11败；105自然success完整末态待刊，112/160/240/352是各自不同有限初g，core由约8e−7至数e−9不授同输入无底精化。R901保真四质量、R902实际有限未缩放cov、R905连续实驻留两jet条件式已刊。108源9063fb65/run46240685107/1/job141276556960/PID2818，首读a781f2c1；109源d2f7383a/run46240787162/1/job141276873395/PID2577、首读同源，各原18/207/21。110源482004a4/run46241134473/1/job141277950919/PID2823、首读0c39b1d0，全49科学18/207/21。R910/112实际匹配输入另续。
 - **全物理与材料图。** R886/888/890/892原费用保。100/102/104/107分别53/58/64/71科学、两实体36/414/42各原预算继续。R896真实面积根，R900真实rolling/共享F0导，R904同一Y曲率面积与剪切全Gram已刊；真实C²修图/period/degree、全空间时间模数与整法管仍各付。所有实际source/run/job/PID/首读见本次前完整H及原note，不以代理或有限cell授全g。
-- **闭球面。** R893/894真实材路、R898退化唯一、R903真实肩/帽错配分别只排其原范围，101/103/106 prepared不冒run。R907镜像全帽/中央/真全斜经线、两端2jet与held>6.92/D0<33已证；R914原固定平台在正时cap母线强迫y常值，0相位置跳>.021、导跳>.28，排该原精确连续族；111仅prepared。新R915改变初g，其完整全肩仍待实际兼容；guu不授另两Gram或法厚。R908整圈共同纵缩精确限制保，精确反证不泛化1e−6。
+- **闭球面。** R893/894真实材路、R898退化唯一、R903真实肩/帽错配分别只排其原范围，101/103/106 prepared不冒run。R907镜像全帽/中央/真全斜经线、两端2jet与held>6.92/D0<33已证；R914原固定平台在正时cap母线强迫y常值，0相位置跳>.021、导跳>.28，排该原精确连续族；111仅prepared。R915新初g长平台θ0由.08至.16，全斜经/两jet/held>6.89/D0<32.78付；R918右刚肩新精确障碍待完整刊，改真帽出口续。guu不授另两Gram或法厚。R908整圈共同纵缩精确限制保，精确反证不泛化1e−6。
 - **原任务。** 73两原任务、77/78/80/81/83/85/86/87/89/91/92/94/95/96/97/98及上列各原完整预算按实际终态；70 cancelled仅30/60报告网、退出未知，其余原终态/缺项依notes，责任不丢。94仍60/84完整原算；已登记原恢复继续。36旧报告的可选清理遭自动审批拒绝已取消，所有文件保留；不绕过重试删除。raw留runner，源参/整身份与必要结论保。
 
 

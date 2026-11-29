@@ -215,3 +215,7 @@
 ## R914 — 原平台与真实曲帽母线的零相位置冲突
 
 [完整证明](R914-curved-cap-rulings-on-a-flat-shoulder-preclude-the-prescribed-R907-initial-sphere.md)，9964B/Git05f8d35d47ffd9d2cddee0581fa350b4bb0248ff。真实共同Euclidean材料展开中，帽弯曲点X*=xb+dLsin(.12)/2的唯一竖直母线贯穿原肩u=L−.30。De Lellis–Pakzad定义1/定理1强迫全该线真实梯度，t↓0的y跳>.021、导跳>.28。与射击词、嵌入/半径无关；只排原R907指定数据的精确连续全族，不给有限1e−6下界，不转新R915。
+
+## R915 — 改变整平台初g的全曲长臂与四真肩
+
+[完整证明](R915-strictly-concave-long-arms-through-the-former-cap-ruling-window-and-four-complete-transverse-transfers.md)，13502B/Git68701ddf025e7fdbba778073432db64eaeba838d。固定.08→.16原角横跨4.5真宽，ψ=1.16；所有弯帽支撑在真实E_L逆像，原R914开flat条件消除，非可解保证。D0<32.78，初/参考及指定帽中央r1、whole shot held>6.89/握>18/全E3非同余与全斜经同g和2jet已付；另两Gram/实际全肩法管欠付。R918另就该新g的真实右刚肩给精确弦矛盾，113仍prepared未运行；后继改变实际帽出口，不转用旧反证。
