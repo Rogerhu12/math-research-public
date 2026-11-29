@@ -4,8 +4,8 @@
 
 ## 1. 规则、授权与完成门
 
-- 最近实际pull后双README已读锚 `a56a98430770e33490afc58f360216ee2ad8a6b6`（2026-11-29 04:56 UTC）。
-- 私库04:24:11.346422 UTC真pull，已读4601ac1bc44316ecf2e994ffb41b9c93cc391243；根/课题README空diff。QUEUE本会话/2026-11-29进行中；最迟05:24再pull。
+- 最近实际pull后双README已读锚 `f0e2c4bccea050790d3bb6c3a3fb9b2526946c0d`（2026-11-29 05:01 UTC）。
+- 私库04:57:44 UTC真pull，已读c1013114738f8deeb8bbc736d68bf84a70e47d75；根/课题README空diff。QUEUE本会话/2026-11-29进行中；最迟05:57再pull。
 - 两库至少每小时pull；每结论单commit/push，push前pull/rebase后核双README，变更只读diff立即执行并记锚。NFF/fetchfirst/cannotlockref立即循环，不force。PAT只CLI。H<10KB/单MD<100KB/课题<200MB；§15可再生数组不进Git/Release；§12不加审批或重复门；§16新agent明确gpt-6.2-astra/ultra/forknone。已见API/Actions403不换端点规避，CLI Git正常。
 - 完成须同完整g/参数/t域的闭连通C²嵌入连续族；D=diamF0，H有内点/径≥.2D/逐点固定；不对齐δhold≥.1D、全E3含反射δE>0、全时reach≥.03D、全域全时metric≤1e−6。同g空间/频率/时间精化至机器或求解容差，多t小网格及明确严格存在差距，随后提高比例。两δ可异时；λ<1、有限pair、条件预算、源码准备不算完成。
 
@@ -19,13 +19,15 @@ run=ROOT/M48-strict-lambda256-incremental-full-J-20261129-a/original-prefix/run.
 
 两完整J/QR、8solve真返，四Newton接受/minα.25/merit拒2；1579→1717，最新完整Newton13acdedaf…，原全部记录/端点/精修保持。首方向normwise4.767956361909215e−26/componentwise1不改历史。临时CSR/factor原流程真清；checkpoint/raw/physical保持。M40完整终态metric1.2172887152626452e−6真拒，只旧初猜；M48原port e60ad/全lift3fdb/dc557不重做。
 
-[同M完整incremental桥](notes/2026-11-29-design-accepted-same-mode-incremental-preparation.md)ee1db已实际消费原accepted_original、完整physical/mean及真owner门，56765/d902ec真0。[新唯一98651](notes/2026-11-29-design-lambda512-M48-incremental-actual-start.md)于04:45:34.757081真start（660997），PID/PGID/SID6/start4185635，目标.512；command ROOT/M48-lambda512-incremental-full-J-preparation-20261129-a/command.json，a70c83579921752b4fbddda762208bd404c72a86d823e68d8180a264f37be216/259绑定，原单accepted raw分支保全1717×145，无伪secant。numeric=ROOT/M48-lambda512-incremental-full-J-20261129-a/original-prefix。fresh RAM3626397696≥1913793930/盘18344337408≥2507128832真过；15a/7633/8593、tol2e−7、RHS8、所有原门不变。备用a63c严格tol仅source-only检查，未选未跑。新8原始start/完整initial清单59d66b19及7自然初始输出清单2e5f867a全部已保存。initial_domain18.7406s真过；首完整CSR449.012145655s、QR1715records/6866arrays及原首方向真返，04:53:58仍live/采样peak1210343424B非终峰，无目标接受。
+[同M完整incremental桥](notes/2026-11-29-design-accepted-same-mode-incremental-preparation.md)ee1db已实际消费原accepted_original、完整physical/mean及真owner门，56765/d902ec真0。[新唯一98651](notes/2026-11-29-design-lambda512-M48-incremental-actual-start.md)于04:45:34.757081真start（660997），PID/PGID/SID6/start4185635，目标.512；command ROOT/M48-lambda512-incremental-full-J-preparation-20261129-a/command.json，a70c83579921752b4fbddda762208bd404c72a86d823e68d8180a264f37be216/259绑定，原单accepted raw分支保全1717×145，无伪secant。numeric=ROOT/M48-lambda512-incremental-full-J-20261129-a/original-prefix。fresh RAM3626397696≥1913793930/盘18344337408≥2507128832真过；15a/7633/8593、tol2e−7、RHS8、所有原门不变。备用a63c严格tol仅source-only检查，未选未跑。新8原始start/完整initial清单59d66b19及7自然初始输出清单2e5f867a全部已保存。initial_domain18.7406s真过；首完整CSR449.012145655s、QR1715records/6866arrays及原首方向真返，04:53:58仍live/采样peak1210343424B非终峰。原首Newton全步α1已接受，1717点完整0fdb57c3c0f6cb794215a0ca3a6d05b86c7ea1167aa939e0edf74c89923fdc76；仍无目标整场接受。
 
 ## 3. λ1之后的实际完整链
 
 真λ1→原第5全DN→own1→own2→完整11图metric/活动/embedding/reach→同g空间/频率/时间精化→多t小网格。全部模式/零模/β/同物理θ/完整height mean/帽r=a/2保持，不搬旧λ.002结论。
 
 ROOT/dn-work-20261129-a原installer真0；native1b47只旧编译的逐字copy。λ1桥07397、ordinary准备a1bea、sameM own e5dc、频率own5832均已推；只有真实accepted父/真实port/native完整scope才交原owner。原complete-tail/metric/closed-map全链可用，不另造证书栈。
+
+[真实逐stage λ1→第五DN准备](notes/2026-11-29-analytic-real-stage-lambda-one-DN-frontier-preparation.md)facf36/219286已全文审且4source-only命令真0。新schema核原accepted_original、完整command inventory、first-start/terminal同leader和真实join；原a1bea/07397函数codeobject与copy主体用独立globals保留，不造旧controller汇总。只接当前ee1db/15a同Mkind；其他最终入口需新版本。第五实际仍be1436/87fcbc完整postconstructor factor映射，不自动继承7633/8593即时释放；预算另按真实M48核，未造λ1/DN。
 
 [完整时间来源v2](notes/2026-11-29-analytic-complete-time-source-v2-preparation.md)修复两个真实旧pin拒绝，五新入口0660/7746/ec7c/8db7/9cf0的10替换逆向全文同原数学。5compile/help、16来源、11组件真核同，无场/时间运行。后继用v2全链；intervals可继续64/128/256…，标量collector可自动N，但数值采样不冒全域。原make_target初始化成本保留；真积分与有限查询分层，R99允许held frame移动中心c(t)。
 

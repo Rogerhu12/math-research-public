@@ -1,0 +1,37 @@
+{
+  "kind": "actual_single_stage_lambda_one_fifth_DN_bridge_source_preparation",
+  "scope": "independent terminal evidence and source-only preparation; no lambda-one or DN numerical execution",
+  "sources": [
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/actual_stage_lambda_one_frontier.py",
+      "sha256": "facf36f1d7a5fa3a1725d030c5fbadc4cd8e5042d788f01cabbd3d84ca88efe9",
+      "bytes": 14753
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prepare_secondary_ext4_stage_lambda_one_dn_command.py",
+      "sha256": "219286c2605d8a1bd46d06dadb9fdb842c0c3e651c640ced3b7ea3c250cb0be1",
+      "bytes": 10984
+    }
+  ],
+  "actual_source_only_report": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/actual-single-stage-lambda-one-frontier-preparation-20261129-a/source-only.json",
+    "sha256": "b87ebafedfd5a0763eeb01e651f47bd588b574a54caa09a8fc996cbf1e1d7d40",
+    "bytes": 3973
+  },
+  "actual_commands_returned_zero": 4,
+  "seconds": 0.2578626649992657,
+  "children_maxRSS_KiB": 14592,
+  "original_preparer_and_importer_function_code_objects_preserved": true,
+  "frozen_module_globals_modified": false,
+  "actual_source_or_terminal_read_by_check": false,
+  "actual_frontier_or_DN_command_created": false,
+  "core_RHS_Jacobian_native_BVP_or_new_audit_called": false,
+  "legacy_controller_summary_created_or_relabelled": false,
+  "full_stage_inventory_count_hardcoded": false,
+  "actual_lambda_one_positive_input_available": false,
+  "numerical_DN_started": false,
+  "fifth_DN_resource_mode": "full-partials-direct-CSR-postconstructor-factor-mapping",
+  "design_incremental_factor_storage_inherited": false,
+  "scientific_arrays_or_matrix_files_written": false
+}
+
