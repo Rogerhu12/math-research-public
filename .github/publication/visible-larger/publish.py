@@ -1,0 +1,368 @@
+"""Publish one root-prepared research batch with an ordinary partial-clone Git checkout."""
+import base64
+import collections
+import datetime
+import difflib
+import hashlib
+import json
+import os
+from pathlib import Path, PurePosixPath
+import re
+import subprocess
+import sys
+import tempfile
+import time
+import urllib.error
+import urllib.request
+
+REPO = "Rogerhu12/math-research-public"
+TOPIC = "topics/visible-flex-larger-amplitude/"
+CONTROL = ".github/publication/visible-larger/"
+HANDOFF = TOPIC + "HANDOFF.md"
+RULES = {"README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+         TOPIC + "README.md": "bff8aea253a9e6a7a4fac28d810ac454c5499fec"}
+MAX_FILE = 100000
+env = dict(os.environ)
+token = env["ROOT_PUBLICATION_TOKEN"]
+auth_kind = env["ROOT_PUBLICATION_AUTH_KIND"]
+env.update(GIT_TERMINAL_PROMPT="0", GIT_CONFIG_COUNT="1",
+           GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",
+           GIT_CONFIG_VALUE_0="Authorization: Basic " +
+           base64.b64encode(("x-access-token:"+token).encode()).decode())
+blob_cache = {}
+
+
+def emit(event, **fields):
+    print(json.dumps(dict(event=event, **fields), ensure_ascii=False), flush=True)
+
+
+def timestamp():
+    return datetime.datetime.now(datetime.timezone.utc).isoformat()
+
+
+def call(cwd, *args, safe=True, data=None):
+    result = subprocess.run(["git", *args], cwd=cwd, env=env, input=data,
+                            stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+    if safe and result.returncode:
+        raise RuntimeError("git " + args[0] + ": " + result.stderr.decode(errors="replace")[-2200:])
+    return result
+
+
+def line(cwd, *args):
+    return call(cwd, *args).stdout.decode().strip()
+
+
+def api(endpoint, *, post=None):
+    url = "https://api.github.com/repos/"+REPO+"/"+endpoint
+    headers = {"Authorization":"Bearer "+token,"Accept":"application/vnd.github+json",
+               "X-GitHub-Api-Version":"2022-11-28","User-Agent":"visible-research-publisher"}
+    req = urllib.request.Request(url, headers=headers,
+              data=None if post is None else json.dumps(post).encode())
+    for retry in range(5):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as response:
+                raw = response.read()
+            break
+        except urllib.error.HTTPError as exc:
+            if exc.code not in (429,500,502,503,504) or retry==4:
+                raise
+        except (urllib.error.URLError,TimeoutError):
+            if retry==4:
+                raise
+        time.sleep(min(20,2**retry))
+    return json.loads(raw) if raw else None
+
+
+def sha(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def gitsha(data):
+    return hashlib.sha1(b"blob "+str(len(data)).encode()+b"\0"+data).hexdigest()
+
+
+def identity(data, desc):
+    if len(data)>MAX_FILE or len(data)!=desc["bytes"] or sha(data)!=desc["sha256"] or gitsha(data)!=desc["git_blob_sha"]:
+        raise ValueError("whole-text identity mismatch at "+str(desc.get("path",desc.get("id"))))
+    data.decode("utf8")
+    return data
+
+
+def source(desc):
+    key=desc["git_blob_sha"]
+    if not re.fullmatch("[0-9a-f]{40}",key) or not 0<=desc["bytes"]<=MAX_FILE:
+        raise ValueError("invalid source identity")
+    if key not in blob_cache:
+        obj=api("git/blobs/"+key)
+        if obj["encoding"]!="base64" or obj["size"]!=desc["bytes"] or obj["sha"]!=key:
+            raise ValueError("Git blob metadata disagrees for "+key)
+        blob_cache[key]=base64.b64decode(obj["content"])
+    return identity(blob_cache[key],desc)
+
+
+def path_ok(name):
+    if not isinstance(name,str) or not name or str(PurePosixPath(name))!=name or any(
+            part.startswith(".git") for part in PurePosixPath(name).parts[1:]) or any(c in name for c in "\\*\n\r\0?[]") or ".." in PurePosixPath(name).parts:
+        raise ValueError("invalid payload path "+repr(name))
+    workflows=re.fullmatch(r"\.github/workflows/visible-larger-[a-z0-9-]+\.ya?ml",name)
+    if not (name.startswith(TOPIC) or workflows) or name in RULES:
+        raise ValueError("outside authorized publication scope: "+name)
+    return name
+
+
+def safe_destination(repo,name):
+    path=repo/path_ok(name)
+    if any(p.is_symlink() for p in [path,*path.parents] if p!=repo and repo in p.parents) or repo.resolve() not in path.resolve().parents:
+        raise ValueError("unsafe worktree path: "+name)
+    return path
+
+
+def get_input(plan, root):
+    items=[]
+    for entry in plan["items"]:
+        if "payload_path" in entry:
+            name=entry["payload_path"]
+            if not name.startswith(CONTROL) or ".." in PurePosixPath(name).parts:
+                raise ValueError("invalid batch control path")
+            raw=(root/name).read_bytes()
+            items.append(json.loads(identity(raw,entry)))
+        else:
+            items.append(entry)
+    return items
+
+
+def file_at(repo, ref, name):
+    raw=call(repo,"ls-tree","-z",ref,"--",name).stdout
+    if not raw:
+        return None
+    mode,kind,obj=raw.partition(b"\t")[0].split()
+    if kind!=b"blob" or mode not in (b"100644",b"100755"):
+        raise ValueError("target is not an ordinary text file: "+name)
+    return obj.decode()
+
+
+def read_rules(repo, revision):
+    rows={}
+    changed=[]
+    for name,expected in RULES.items():
+        observed=file_at(repo,revision,name)
+        rows[name]={"git":observed,"unchanged":observed==expected}
+        if observed!=expected:
+            changed.append((name,expected,observed))
+    if not changed:
+        return rows
+    for name,expected,observed in changed:
+        namepath=PurePosixPath(name)
+        folder=str(namepath.parent)
+        tree=line(repo,"rev-parse",revision+("^{tree}" if folder=="." else ":"+folder))
+        metas=api("git/trees/"+tree)["tree"]
+        size=next((x.get("size") for x in metas if x["path"]==namepath.name),None)
+        event=dict(head=revision,pull_utc=timestamp(),path=name,original=expected,current=observed,current_bytes=size)
+        if observed is not None and (size is None or size>=MAX_FILE):
+            emit("readme_changed_size_or_type",**event)
+            continue
+        old=api("git/blobs/"+expected)
+        before=base64.b64decode(old["content"])
+        after=call(repo,"show",revision+":"+name).stdout if observed else b""
+        if gitsha(before)!=expected or (observed and gitsha(after)!=observed):
+            raise ValueError("inconsistent README blob identities")
+        diff=list(difflib.unified_diff(before.decode().splitlines(keepends=True),
+             after.decode().splitlines(keepends=True),fromfile=expected+"/"+name,
+             tofile=revision+"/"+name))
+        emit("readme_changed",diff=diff,**event)
+    raise ValueError("changed README: read its actual difference before continuing")
+
+
+def topic_bytes(repo, head):
+    tree=line(repo,"rev-parse",head+":"+TOPIC.rstrip("/"))
+    data=api("git/trees/"+tree+"?recursive=1")
+    if data.get("truncated"):
+        def count(sub):
+            entries=api("git/trees/"+sub)["tree"]
+            return sum(e["size"] if e["type"]=="blob" else count(e["sha"])
+                       if e["type"]=="tree" else 0 for e in entries)
+        return count(tree)
+    return sum(e["size"] for e in data["tree"] if e["type"]=="blob")
+
+
+def edit_text(text,e):
+    op=e["op"]
+    new=e.get("text","")
+    if op=="append":
+        return text if new in text else text+new
+    if op=="replace":
+        old=e["old"]
+        if not old or text.count(old)!=1:
+            raise ValueError("replace needs its unique upstream text")
+        return text.replace(old,new,1)
+    if op=="between":
+        a,b=e["start"],e["end"]
+        if not a or not b or text.count(a)!=1 or text.count(b)!=1:
+            raise ValueError("middle needs two unique upstream anchors")
+        i=text.index(a)+len(a)
+        j=text.index(b)
+        if j<i:
+            raise ValueError("reversed middle anchors")
+        return text[:i]+new+text[j:]
+    if op=="root_pull_ledger":
+        if "\n" in new or "\r" in new or not new.startswith("root于"):
+            raise ValueError("root pull ledger must be one root于 line")
+        pattern=re.compile(r"^root于[^\r\n]*",re.MULTILINE)
+        if len(pattern.findall(text))!=1:
+            raise ValueError("expected one upstream root于 line")
+        return pattern.sub(lambda _:new,text,count=1)
+    if op=="handoff_prefix":
+        anchor=e.get("runner_header","## 各原runner真实规则读取与实际运行")
+        if text.count(anchor)!=1:
+            raise ValueError("runner header is not unique")
+        return new+text[text.index(anchor):]
+    if op=="remove_marker":
+        marker=e["marker"]
+        if not re.fullmatch(r"<!--[A-Za-z0-9_-]+-->",marker):
+            raise ValueError("invalid runner marker")
+        return "".join(x for x in text.splitlines(keepends=True) if not x.startswith(marker))
+    raise ValueError("unrecognized text operation "+op)
+
+
+def install(repo,item,head,when):
+    changes={}
+    for f in item.get("files",[]):
+        name=path_ok(f["path"])
+        data=source(f)
+        have=file_at(repo,head,name)
+        if have==f["git_blob_sha"]:
+            continue
+        if "expected_sha" not in f or have!=f["expected_sha"]:
+            raise ValueError("upstream whole-file identity changed: "+name+" = "+str(have))
+        changes[name]=data
+    for e in item.get("edits",[]):
+        name=path_ok(e["path"])
+        if e["op"] in ("remove_marker","handoff_prefix","root_pull_ledger") and name!=HANDOFF:
+            raise ValueError("runner row operation outside HANDOFF")
+        dest=safe_destination(repo,name)
+        before=changes.get(name)
+        if before is None:
+            before=dest.read_bytes() if dest.exists() else b""
+        before=before.decode("utf8")
+        local=dict(e)
+        if "text_from" in e:
+            local["text"]=source(e["text_from"]).decode("utf8")
+        if "text" in local:
+            local["text"]=local["text"].replace("{{ACTUAL_PULL_HEAD}}",head).replace("{{ACTUAL_PULL_UTC}}",when)
+        after=edit_text(before,local)
+        if before!=after:
+            changes[name]=after.encode()
+    if HANDOFF in changes:
+        old=(repo/HANDOFF).read_text()
+        remove={e["marker"] for e in item.get("edits",[]) if e["path"]==HANDOFF and e["op"]=="remove_marker"}
+        def rows(text):
+            return collections.Counter(x for x in text.splitlines() if re.match(r"^<!--[A-Za-z0-9_-]+-->",x)
+                                       and not any(x.startswith(m) for m in remove))
+        if rows(old)-rows(changes[HANDOFF].decode()):
+            raise ValueError("an upstream runner row would be changed without its named retirement")
+    delta=0
+    for name,data in changes.items():
+        dest=safe_destination(repo,name)
+        limit=10000 if name==HANDOFF else 30000 if name==TOPIC+"open.md" else MAX_FILE
+        if not data or len(data)>=limit:
+            raise ValueError("empty or oversized result: "+name)
+        if name.startswith(TOPIC):
+            delta+=len(data)-(dest.stat().st_size if dest.exists() else 0)
+    n=topic_bytes(repo,head)
+    if n+delta>200000000:
+        raise ValueError("topic byte limit: "+str((n,delta)))
+    for name,data in changes.items():
+        dest=safe_destination(repo,name)
+        dest.parent.mkdir(parents=True,exist_ok=True)
+        dest.write_bytes(data)
+    if changes:
+        call(repo,"add","--",*changes)
+    return n,delta
+
+
+def remote_head(repo):
+    return line(repo,"rev-parse","refs/remotes/origin/main")
+
+
+def pull(repo):
+    result=call(repo,"pull","--rebase","origin","main",safe=False)
+    if result.returncode:
+        if line(repo,"rev-parse","--is-inside-work-tree")=="true" and any(
+            Path(line(repo,"rev-parse","--path-format=absolute","--git-path",s)).exists()
+            for s in ("rebase-merge","rebase-apply")):
+            call(repo,"rebase","--abort")
+            emit("upstream_conflict_rebuild",head=remote_head(repo))
+        else:
+            raise RuntimeError("git pull --rebase: "+result.stderr.decode(errors="replace")[-2200:])
+    head=remote_head(repo)
+    # The checkout is this job's disposable clone. Only discard our own unpushed candidate.
+    call(repo,"reset","--hard",head)
+    return head,timestamp(),read_rules(repo,head)
+
+
+def previous(repo,base,head,key):
+    return line(repo,"log","-1","--format=%H","--fixed-strings","--grep=Visible-Larger-Payload: "+key,base+".."+head)
+
+
+def main():
+    control=Path(os.environ["GITHUB_WORKSPACE"])
+    batch=control/CONTROL/"batch.json"
+    plan=json.loads(batch.read_bytes())
+    base=plan["base_main"]
+    if not re.fullmatch("[0-9a-f]{40}",base):
+        raise ValueError("batch needs its actual main baseline")
+    items=get_input(plan,control)
+    paths=set(RULES)
+    for item in items:
+        paths.update(path_ok(e["path"]) for e in item.get("files",[])+item.get("edits",[]))
+    with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
+        repo=Path(tmp)/"main"
+        call(tmp,"clone","--filter=blob:none","--single-branch","--branch","main","--depth=16",
+             "--no-checkout","https://github.com/"+REPO+".git",str(repo))
+        call(repo,"sparse-checkout","init","--no-cone")
+        call(repo,"sparse-checkout","set","--no-cone","--stdin",data=("".join("/"+s+"\n" for s in sorted(paths))).encode())
+        call(repo,"checkout","main")
+        call(repo,"config","user.name","github-actions[bot]")
+        call(repo,"config","user.email","41898282+github-actions[bot]@users.noreply.github.com")
+        while call(repo,"merge-base","--is-ancestor",base,remote_head(repo),safe=False).returncode:
+            if line(repo,"rev-parse","--is-shallow-repository")!="true":
+                raise ValueError("provided baseline is not an ancestor of main")
+            call(repo,"fetch","--deepen=128","origin","main")
+        for item in items:
+            if auth_kind=="builtin" and any(x["path"].startswith(".github/workflows/") for x in item.get("files",[])+item.get("edits",[])):
+                raise RuntimeError("only research text publication is configured for this batch with the built-in GITHUB_TOKEN")
+            emit("publication_credential_kind",item=item["id"],kind=auth_kind)
+            key=sha(json.dumps(item,ensure_ascii=False,sort_keys=True,separators=(",",":")).encode())
+            attempt=0
+            while True:
+                attempt+=1
+                head,when,reads=pull(repo)
+                prior=previous(repo,base,head,key)
+                if prior:
+                    emit("already_published",item=item["id"],commit=prior,pull_head=head,pull_utc=when)
+                    break
+                emit("readme_after_true_pull",item=item["id"],attempt=attempt,head=head,utc=when,reads=reads)
+                n,delta=install(repo,item,head,when)
+                if call(repo,"diff","--cached","--quiet",safe=False).returncode==0:
+                    emit("already_satisfied",item=item["id"],head=head)
+                    break
+                call(repo,"commit","-m",item["message"],"-m","Visible-Larger-Payload: "+key)
+                commit=line(repo,"rev-parse","HEAD")
+                pushed=call(repo,"push","--porcelain","origin","HEAD:refs/heads/main",safe=False)
+                event=(pushed.stdout+pushed.stderr).decode(errors="replace")
+                if pushed.returncode==0:
+                    emit("published",item=item["id"],source=commit,parent=head,attempt=attempt,pull_utc=when,
+                         topic_before=n,topic_after=n+delta,run=os.environ["GITHUB_RUN_ID"])
+                    break
+                if any(s in event.lower() for s in ("non-fast-forward","fetch first","cannot lock ref","failed to update ref","stale info")):
+                    emit("non_fast_forward",item=item["id"],candidate=commit,attempt=attempt)
+                    continue
+                if any(s in event.lower() for s in ("connection reset","could not resolve host","unable to access","http 502","http 503","http 504","unexpected disconnect")) and not any(s in event.lower() for s in ("403","401","denied","protected branch")):
+                    emit("transport_retry_after_checking_main",item=item["id"],candidate=commit)
+                    time.sleep(min(20,2*attempt))
+                    continue
+                raise RuntimeError("ordinary git push failed for "+item["id"]+": "+event[-2200:])
+
+
+if __name__=="__main__":
+    main()

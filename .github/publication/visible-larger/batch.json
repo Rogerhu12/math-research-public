@@ -1,0 +1,250 @@
+{
+  "base_main": "ad7791f3b89d8bd0dc5df9fbd23ab4b2183c063c",
+  "items": [
+    {
+      "id": "run77-official-terminal",
+      "message": "Record Run77 official end and exactly the original returned scientific scope",
+      "files": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run77-official-end-and-returned-scientific-evidence.json",
+          "git_blob_sha": "a36c4827576907629f3cec8208f4debbcbd74279",
+          "sha256": "a99419441bb5f4fa9230dad12560e03cd7ecfd814649b4724d53b515821f0fa0",
+          "bytes": 6529,
+          "expected_sha": null
+        }
+      ],
+      "edits": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "root_pull_ledger",
+          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "remove_marker",
+          "marker": "<!--run77-double-core-closed-lips-->"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
+          "op": "append",
+          "text": "\n- [Run77官方终态与完整已返范围](../notes/2026-11-29-run77-official-end-and-returned-scientific-evidence.json)：18阶段全返；首族69相7网完整但全Gram6.50743、曲率29192.4失败；另两族末网及child退出未知。 原完整源参/报告/网身份依准确原note保留，官方结束不补造科学后缀。\n"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/log.md",
+          "op": "append",
+          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：Run77官方终态逐项核对。18阶段全返；首族69相7网完整但全Gram6.50743、曲率29192.4失败；另两族末网及child退出未知。 详notes/2026-11-29-run77-official-end-and-returned-scientific-evidence.json；仅移除该已结束runner的H marker，原始完整note/源参/整输出身份全保。此项在公共Actions真实CLI pull/rebase后普通push，非API冒pull。\n"
+        }
+      ]
+    },
+    {
+      "id": "run78-official-terminal",
+      "message": "Record Run78 official end and exactly the original returned scientific scope",
+      "files": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run78-official-end-and-returned-scientific-evidence.json",
+          "git_blob_sha": "428f3117558444f3e22b26a236810c35c85b49e4",
+          "sha256": "f8b16c0e87d6dda733c19c88090cd1ad5a05b9d776cda93291588f803c12067f",
+          "bytes": 3097,
+          "expected_sha": null
+        }
+      ],
+      "edits": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "root_pull_ledger",
+          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "remove_marker",
+          "marker": "<!--run78-prebent-radial-cap-boundary-->"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
+          "op": "append",
+          "text": "\n- [Run78官方终态与完整已返范围](../notes/2026-11-29-run78-official-end-and-returned-scientific-evidence.json)：四worker最后均0/15，后续60报告60网与child退出未返回。 原完整源参/报告/网身份依准确原note保留，官方结束不补造科学后缀。\n"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/log.md",
+          "op": "append",
+          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：Run78官方终态逐项核对。四worker最后均0/15，后续60报告60网与child退出未返回。 详notes/2026-11-29-run78-official-end-and-returned-scientific-evidence.json；仅移除该已结束runner的H marker，原始完整note/源参/整输出身份全保。此项在公共Actions真实CLI pull/rebase后普通push，非API冒pull。\n"
+        }
+      ]
+    },
+    {
+      "id": "run80-official-terminal",
+      "message": "Record Run80 official end and exactly the original returned scientific scope",
+      "files": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run80-official-end-and-returned-scientific-evidence.json",
+          "git_blob_sha": "290d4a1ba6625c0187e8fac1937ed19a8f846c5c",
+          "sha256": "056df7ba7ced2d47362e0988b6ebe616b6eed24ce84ce13c6fd0c84af79dc6f1",
+          "bytes": 4742,
+          "expected_sha": null
+        }
+      ],
+      "edits": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "root_pull_ledger",
+          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "remove_marker",
+          "marker": "<!--run80-travelling-static-cell-->"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
+          "op": "append",
+          "text": "\n- [Run80官方终态与完整已返范围](../notes/2026-11-29-run80-official-end-and-returned-scientific-evidence.json)：16/18阶段；末已返全Gram2.29383、曲率48.9688失败，另外阶段/冻结/末网及child退出未知。 原完整源参/报告/网身份依准确原note保留，官方结束不补造科学后缀。\n"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/log.md",
+          "op": "append",
+          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：Run80官方终态逐项核对。16/18阶段；末已返全Gram2.29383、曲率48.9688失败，另外阶段/冻结/末网及child退出未知。 详notes/2026-11-29-run80-official-end-and-returned-scientific-evidence.json；仅移除该已结束runner的H marker，原始完整note/源参/整输出身份全保。此项在公共Actions真实CLI pull/rebase后普通push，非API冒pull。\n"
+        }
+      ]
+    },
+    {
+      "id": "run81-official-terminal",
+      "message": "Record Run81 official end and exactly the original returned scientific scope",
+      "files": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run81-official-end-and-returned-scientific-evidence.json",
+          "git_blob_sha": "42409a9496dd4749291d2d9dbe20b65175187014",
+          "sha256": "f3d79514925087e63f7ddc7e68575a9407546eda2903d120ce1edf843827b26d",
+          "bytes": 4422,
+          "expected_sha": null
+        }
+      ],
+      "edits": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "root_pull_ledger",
+          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "remove_marker",
+          "marker": "<!--run81-compressing-caps-active-sectors-->"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
+          "op": "append",
+          "text": "\n- [Run81官方终态与完整已返范围](../notes/2026-11-29-run81-official-end-and-returned-scientific-evidence.json)：四支各10/15，共40/60报告与40/60网；细层及child退出未知，已返全Gram7.88588至28.78247失败。 原完整源参/报告/网身份依准确原note保留，官方结束不补造科学后缀。\n"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/log.md",
+          "op": "append",
+          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：Run81官方终态逐项核对。四支各10/15，共40/60报告与40/60网；细层及child退出未知，已返全Gram7.88588至28.78247失败。 详notes/2026-11-29-run81-official-end-and-returned-scientific-evidence.json；仅移除该已结束runner的H marker，原始完整note/源参/整输出身份全保。此项在公共Actions真实CLI pull/rebase后普通push，非API冒pull。\n"
+        }
+      ]
+    },
+    {
+      "id": "run83-official-terminal",
+      "message": "Record Run83 official end and exactly the original returned scientific scope",
+      "files": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run83-official-end-and-returned-scientific-evidence.json",
+          "git_blob_sha": "24ec8caac21a01014a3daf02aa01944d408b1838",
+          "sha256": "78b49f45e36efd81c658b63fb692a0c534daf4ef49794e9ef358573ad1941716",
+          "bytes": 5441,
+          "expected_sha": null
+        }
+      ],
+      "edits": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "root_pull_ledger",
+          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "remove_marker",
+          "marker": "<!--run83-global-positive-density-lips-->"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
+          "op": "append",
+          "text": "\n- [Run83官方终态与完整已返范围](../notes/2026-11-29-run83-official-end-and-returned-scientific-evidence.json)：18阶段中10有限、8端点熵失败；自由族3冻结层全Gram9.63274/10.0179/11.8481，末网与child退出未知。 原完整源参/报告/网身份依准确原note保留，官方结束不补造科学后缀。\n"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/log.md",
+          "op": "append",
+          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：Run83官方终态逐项核对。18阶段中10有限、8端点熵失败；自由族3冻结层全Gram9.63274/10.0179/11.8481，末网与child退出未知。 详notes/2026-11-29-run83-official-end-and-returned-scientific-evidence.json；仅移除该已结束runner的H marker，原始完整note/源参/整输出身份全保。此项在公共Actions真实CLI pull/rebase后普通push，非API冒pull。\n"
+        }
+      ]
+    },
+    {
+      "id": "run108-official-terminal",
+      "message": "Record Run108 official end and exactly the original returned scientific scope",
+      "files": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run108-official-end-and-physical-results.json",
+          "git_blob_sha": "c3c08598a4d494b112e204665030e11329405118",
+          "sha256": "b9ad76522d008bf7ec4995b593d1f57499925e7f58cbf891857189d4c2c4e49b",
+          "bytes": 8505,
+          "expected_sha": null
+        }
+      ],
+      "edits": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "root_pull_ledger",
+          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "remove_marker",
+          "marker": "<!--run108-retained-four-mass-torus-->"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
+          "op": "append",
+          "text": "\n- [Run108官方终态与完整已返范围](../notes/2026-11-29-run108-official-end-and-physical-results.json)：自然success且PID2818 exit0；18阶段仅3完整、12保留分数失败、3余量失败；各终态整几何未全返，末网0/7/5。 原完整源参/报告/网身份依准确原note保留，官方结束不补造科学后缀。\n"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/log.md",
+          "op": "append",
+          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：Run108官方终态逐项核对。自然success且PID2818 exit0；18阶段仅3完整、12保留分数失败、3余量失败；各终态整几何未全返，末网0/7/5。 详notes/2026-11-29-run108-official-end-and-physical-results.json；仅移除该已结束runner的H marker，原始完整note/源参/整输出身份全保。此项在公共Actions真实CLI pull/rebase后普通push，非API冒pull。\n"
+        }
+      ]
+    },
+    {
+      "id": "run109-official-terminal",
+      "message": "Record Run109 official end and exactly the original returned scientific scope",
+      "files": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run109-official-end-and-physical-results.json",
+          "git_blob_sha": "19433d6469ad1a2f54ee8f6315714a4030db183b",
+          "sha256": "a957d0f3b19c5249263343c7b55b26c4fe83cbdd6b857eaf2816c2767303239f",
+          "bytes": 8581,
+          "expected_sha": null
+        }
+      ],
+      "edits": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "root_pull_ledger",
+          "text": "root于{{ACTUAL_PULL_UTC}}在公共Actions临时partial sparse clone真实git pull --rebase至{{ACTUAL_PULL_HEAD}}，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即真实pull --rebase、保上游runner行重铺并重推；至少每小时真pull。09:12起本地环境不可用及09:56普通集成父租约失配保log，未冒API读取为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+          "op": "remove_marker",
+          "marker": "<!--run109-true-anchor-covariance-torus-->"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md",
+          "op": "append",
+          "text": "\n- [Run109官方终态与完整已返范围](../notes/2026-11-29-run109-official-end-and-physical-results.json)：自然success且PID2577 exit0；18阶段仅2完整、13保留分数失败、3余量失败；各终态整几何未全返，末网5/6/0。 原完整源参/报告/网身份依准确原note保留，官方结束不补造科学后缀。\n"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/log.md",
+          "op": "append",
+          "text": "\n{{ACTUAL_PULL_UTC}} — Astra-larger-e4e2a2bf-20261126：Run109官方终态逐项核对。自然success且PID2577 exit0；18阶段仅2完整、13保留分数失败、3余量失败；各终态整几何未全返，末网5/6/0。 详notes/2026-11-29-run109-official-end-and-physical-results.json；仅移除该已结束runner的H marker，原始完整note/源参/整输出身份全保。此项在公共Actions真实CLI pull/rebase后普通push，非API冒pull。\n"
+        }
+      ]
+    }
+  ]
+}
