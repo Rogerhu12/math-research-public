@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29 05:33:24 UTC因02:30终端实际断连/恢复超时按§8从真实main `cf37e4e6a9c48f13512228aeecc0363ccf5ab6d5`整合，双README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变。最后真实终端pull为02:28:25至af8b935af5e166ce95ab54c706b2831740cf0173，末CLI推40070c25454cca26c372b4b88edb95a640784f21。2026-11-29 05:03:41 UTC实际重试终端仍返No usable execution environment，未执行pull。API读取不冒pull；每小时实际同步义务保留、终端可用即恢复。新README仅阅差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-29 05:33:39 UTC因02:30终端实际断连/恢复超时按§8从真实main `ac36e7441d7b89f486669026295c6707572c6f19`整合，双README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变。最后真实终端pull为02:28:25至af8b935af5e166ce95ab54c706b2831740cf0173，末CLI推40070c25454cca26c372b4b88edb95a640784f21。2026-11-29 05:03:41 UTC实际重试终端仍返No usable execution environment，未执行pull。API读取不冒pull；每小时实际同步义务保留、终端可用即恢复。新README仅阅差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -21,7 +21,7 @@ root于2026-11-29 05:33:24 UTC因02:30终端实际断连/恢复超时按§8从�
 
 ## 真实终态与原责任
 
-82全18/三冻结/207相21网自然返，g~.97/κ54–64败、连续simple-root三false。68四worker60报告60OBJ全返，g11–24/κ4e5–3e6败。59官方cancelled但child退出/原因未知，仅0–16全返/17拟合中/三末缺；35可重算JSON精确退、源参/观察/同run NPZ整身份保，不补坐标。90原46226488319/1/PID2814旧统计Beam.A接口exit1、0完整stage/冻结/网；完整cf032695已刊，92独立全预算不回填90。93完整终态见[原记录](notes/2026-11-29-run93-original-full-width-transport-terminal-and-returned-scope.json)，00/01训练目标19251.9/190897、真横曲率至12149/49955，软件错误不能抹掉科学失败；余15报告/三末未返。63原46200722433/1于05:20:40Z官方cancelled，PID2564退出未知；仅新zero-paired stage11整身份，12–15和两末缺，无可恢复完整坐标。79全18失败/0相0网，71/74/75/76末败、52/53缺末、54科学全0外job取消依原史；所有失败立即接真实欠项。
+82全18/三冻结/207相21网自然返，g~.97/κ54–64败、连续simple-root三false。68四worker60报告60OBJ全返，g11–24/κ4e5–3e6败。59官方cancelled但child退出/原因未知，仅0–16全返/17拟合中/三末缺；35可重算JSON精确退、源参/观察/同run NPZ整身份保，不补坐标。90原46226488319/1/PID2814旧统计Beam.A接口exit1、0完整stage/冻结/网；完整cf032695已刊，92独立全预算不回填90。93完整终态见[原记录](notes/2026-11-29-run93-original-full-width-transport-terminal-and-returned-scope.json)，00/01训练目标19251.9/190897、真横曲率至12149/49955，软件错误不能抹掉科学失败；余15报告/三末未返。63原46200722433/1于05:20:40Z官方cancelled，PID2564退出未知；仅新zero-paired stage11整身份，12–15和两末缺，无可恢复完整坐标。64原46200361420/1于05:16:18Z官方cancelled，PID3466退出未知；0stage/0末场，仅summary/checkpoint/events整身份。79全18失败/0相0网，71/74/75/76末败、52/53缺末、54科学全0外job取消依原史；所有失败立即接真实欠项。
 
 
 ## 各原runner真实规则读取与实际运行
@@ -38,7 +38,6 @@ root于2026-11-29 05:33:24 UTC因02:30终端实际断连/恢复超时按§8从�
 <!--run81-compressing-caps-active-sectors-->81 [实测](notes/run81-compressing-caps-active-sectors-46219087531-1.json) 双README真pull 19aebbeb7f236eaf0e02a783716fc0e7efac2d73
 <!--run87-feedback-sleeve-signed-flow-->87 [实测](notes/run87-feedback-sleeve-signed-flow-46224028273-1.json) 双README真pull da93294cbeb590575f66387263706fed43730433
 <!--run84-wide-periodic-lip-reach-->84 [实测](notes/run84-wide-periodic-lip-reach-46221177238-1.json) 双README真pull ae611075b602717d0a3dfa7cd6d021d448b622f2
-<!--run64-shared-rim-continuation-->64 [实测](notes/run64-shared-rim-continuation-46200361420-1.json) 双README真pull 77dfaad8575fb4215551aeb6db6f3f816d17278f
 <!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull 70c1328782e67e69f5e680ef633b2e6da747dfa1
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull c14c7eaf4dfe2051b2ed6121dd182e18d097ca4f
 <!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull 1dd9e0602aa3e87d50d5fbb097f715632ee8ea70

@@ -729,3 +729,7 @@ R873每个真实lip的Gauss图用n=eT×E、Jac=eKsW，全C²下degree/area公式
 ## 2026-11-29 — Run63 真实官方终态
 
 完整13952B记录Git38cacf959c40c57340792882c2ada2bfe715807c保存原源参、首/末规则读取、真实stage11与summary/checkpoint/events四件整身份。官方05:20:40Z cancelled，PID2564 child退出与取消原因未知；原日志404。stage11仅新zero-paired八区间，不冒旧Run43 stage10坐标，余12–15/paired和shift两末未返。没有可恢复全场或连续证书，终态不解除下一完整构造责任。
+
+## 2026-11-29 — Run64 原始续算官方取消
+
+14400B终态Gite0052aab6637a21cfbd11b3b6ad13bae10fd60aa保原26完整源、请求、全部原输入与真实规则读取。官方05:16:18Z cancelled而原child PID3466退出未知、科学step未更新；最后原公开04:55:30Z、日志404。0完整stage/0末场；summary2754B、checkpoint2791B、events74B仅整身份，不能复原坐标或用旧Run44标量补全。按真实缺项继续构造，未将host终态冒为数学结论。
