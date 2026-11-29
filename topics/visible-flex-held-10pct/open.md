@@ -90,6 +90,8 @@
 
 ## 2. 完整非线性尾及共同接缝
 
+[真实同模own执行命令桥](notes/2026-11-29-tail-same-mode-own-fixed-owner-command-preparation.md)：e5dc源完整读核；只从真DN或真own接受父，经原完整native/full-H/全mean/参数/PPoly合同，必要全字节copy port后交原owner。仅compile/CLI实际0，无λ1/prepare/新数值。
+
 [真实λ1后普通盘第五DN的直接owner命令准备](notes/2026-11-29-tail-real-lambda-one-ordinary-DN-owner-command-preparation.md)：a1bea90仅准备真frontier→原accepted_original→原字节import→be1436原第五命令。baseline复制前路径单句变换逐字可逆、全部port/configSHA/源门保留，复制后仍在新work。compile/help/describe真0/.788396s/14720KiB；无λ1输入、科学copy、实际owner命令、waiter或数值。root全文审源与限定合同。
 
 [普通盘第五DN实际来源准备](notes/2026-11-29-tail-secondary-ext4-DN-source-bootstrap-actual.md)：原两installer于01:56:40真实返回0，新work的74/74/76/84源码库存及manifest真核；125248B native binary只原字节复制并保原17:24编译证据。未运行native/client/core/场/J/audit，bootstrap M24不是未来最终M。root已全文审源与记录。

@@ -528,3 +528,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 03:38 UTC — Astra-held10-7c4e33ee-20261128 — 完整M48端口与共有模式真实返回
 
 [完整M48端口与共有模式真实返回](notes/2026-11-29-design-M48-complete-port-original-resolution-return.md)：独立b于03:24:04.887304 owner真join0/remaining0，66.2718s/399688KiB；N1024完整48模式，参数/cut/前40模式与slopes实际逐字同。port e60ad295，未留原tool handle不虚填；未表示λ=.256接受。
+
+
+## 2026-11-29 03:39 UTC — Astra-held10-7c4e33ee-20261128 — 真实同模own执行命令桥
+
+[真实同模own执行命令桥](notes/2026-11-29-tail-same-mode-own-fixed-owner-command-preparation.md)：e5dc源完整读核；只从真DN或真own接受父，经原完整native/full-H/全mean/参数/PPoly合同，必要全字节copy port后交原owner。仅compile/CLI实际0，无λ1/prepare/新数值。

@@ -1,0 +1,102 @@
+{
+  "schema": "same-mode-own-fixed-command-preparation-source-only-receipt-v1",
+  "status": "independent_real-parent-command-builder_prepared_no_parent_or_numerical_command",
+  "source": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/prepare_same_mode_fixed_actual_command.py",
+    "sha256": "e5dc45e8f7fe687f89f072165e61983afc97f0022744d2fd99b6512d4e07e796",
+    "bytes": 20863
+  },
+  "note": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-29-tail-same-mode-own-fixed-owner-command-preparation.md",
+    "sha256": "b43328bd64fdfbed1739c0e7bd0b8f9e32fe36e4cf496df67cdb457321743a85",
+    "bytes": 7517
+  },
+  "execution": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/same-mode-own-command-source-check-20261129-a/execution.json",
+    "sha256": "416522924c9ca6414829028bf3518e69fbd80d64365023837b6294291c433bf5",
+    "bytes": 1620
+  },
+  "command_receipts": [
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/same-mode-own-command-source-check-20261129-a/command-1.json",
+      "sha256": "59f84395f435c0daa29fd8bd8da7aae20198ad4f39bb462aeabbb6eeea028327",
+      "bytes": 1027,
+      "returncode": 0
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/same-mode-own-command-source-check-20261129-a/command-2.json",
+      "sha256": "47267ff456baa36ccae1527260ef93b1e288e16bf3632eece7632fe948911cb9",
+      "bytes": 2392,
+      "returncode": 0
+    },
+    {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/dn-work-20261129-a/same-mode-own-command-source-check-20261129-a/command-3.json",
+      "sha256": "a6d1aba9a8e8651e627163d4c545c34f7dc8e76a7ddc53a2c58059627fd7814b",
+      "bytes": 4814,
+      "returncode": 0
+    }
+  ],
+  "frozen_original_dependencies": {
+    "analytic/qr_fixed_support_actual_model.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_support_actual_model.py",
+      "sha256": "b91f99d95856ba918adb1a23f9155376d7994213381dfb0f37517358f68a477c"
+    },
+    "analytic/qr_fixed_support_actual_step.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_support_actual_step.py",
+      "sha256": "9db738160112574974d8eb98878c006598eddd1df9659d6f36d41d75d6195bcf"
+    },
+    "analytic/qr_fixed_support_actual_acceptance.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_support_actual_acceptance.py",
+      "sha256": "c6725635805af27b9ef31ff7f0be2f2169dc58126d17711488d0803417f5284f"
+    },
+    "analytic/run_qr_fixed_support_actual_once.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/run_qr_fixed_support_actual_once.py",
+      "sha256": "cc484dc4e637963ee6eac4249e74053707958d24fcc649c8d1d26d3d31f8d4de"
+    },
+    "analytic/qr_fixed_support_actual_complete_jacobian_resources.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/qr_fixed_support_actual_complete_jacobian_resources.py",
+      "sha256": "ac0ff359567eadbec433c4ab8e5e1be4d59d5a9ff6398c0ae565facff564803d"
+    },
+    "analytic/fixed_support_complete_jacobian_memory_budget.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/analytic/fixed_support_complete_jacobian_memory_budget.py",
+      "sha256": "e952080b78630980f744c0785487f7f04552219d120f63911cef70b016208c12"
+    },
+    "tail/native_complete_memory.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/native_complete_memory.py",
+      "sha256": "bcc23f6d18f55a7410fb098fd5085b7fed503cc79cd897bb5daebba1940befb6"
+    },
+    "tail/native_request_write_budget.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/tail/native_request_write_budget.py",
+      "sha256": "bfb6af9243b507630500f0a2feb166fb5c36a1149df73d168c2b5bc27a89eaac"
+    }
+  },
+  "in_memory_compile_count": 1,
+  "actual_child_commands_returned_zero": 3,
+  "wall_seconds": 0.4108802150003612,
+  "maximum_joined_child_ru_maxrss_KiB": 12416,
+  "scope": {
+    "genuine_inner_DN_anchor_or_own_return_required": true,
+    "same_M_only": true,
+    "tolerance_strictly_tighter": true,
+    "original_source_all_nodes_PPoly_parameters_finite_mean_and_fixed_problem_kept": true,
+    "work_external_port_baseline_bytes_can_be_copied_without_source_relabelling": true,
+    "runtime_changes_only": [
+      "traceFile",
+      "chordMaxCorrections",
+      "initialCheckpoint"
+    ],
+    "direct_original_owned_step_command": true,
+    "original_complete_J_and_native_memory_modes": true,
+    "original_per_phase_and_per_request_resource_gates_kept": true
+  },
+  "not_performed": {
+    "accepted_parent_supplied": true,
+    "prepare_called": true,
+    "physical_runtime_or_child_command_created": true,
+    "factory_model_lift_native_J_or_solver_called": true,
+    "waiter_or_numerical_child_started": true,
+    "frequency_refinement_or_completion_claimed": true
+  },
+  "existing_own_source_files_modified": false,
+  "original_scientific_files_modified_or_removed": false
+}
