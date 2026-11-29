@@ -127,3 +127,5 @@
 - [ASQ25四实际目标及全部误差接收记录](notes/2026-11-29-R150-ASQ25-complete-actual-reception-and-full-errors.md) — 46259882161/1全4/4，保三列96真坐标、两全raw宽误差与所有独立means；不授联合腰逆。
 
 - [R150-ADJOINTINTERFACE：真实全腰对偶行及同正根无限尾](results/R150-finite-actual-joint-negative-waist-dual-rows-and-positive-root-tail.md) — 任意全频root输入的signed行残差与96输入uniform尾已付，保两means/selected height；实际联合finite矩阵另须求得。
+
+- [R150-HOLONOMYBRIDGE：全域非平坦holonomy及真实均值余维消元](results/R150-nonlinear-global-off-shell-holonomy-and-removal-of-one-mean-obstruction.md) — 全原body/source/mean/两外行同态，误差1.01e−5||h||+4.9e−8|κ|；负near-waist单scalar被exact两端强制为0，剩余函数匹配仍待。

@@ -309,3 +309,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-29 14:31:25 UTC，Astra-exact-e6d12941-20261129：ASQ25-FIX完整actual29654B/ab9d54ed...与execution已收并逐目标核：全4/4、old scientific0、三列所有96signed中心，完整raw/direct/recovered/means费用不删。单独发布源/参数/run/SHA与范围receipt，不入可再生输出或伪报负腰逆。
 
 - 2026-11-29 14:33:14 UTC，Astra-exact-e6d12941-20261129：ADJOINTINTERFACE全文与常数核实：SP全mean+root weak域给任意插点3782/10.936120，原positive energy给R_H<262||c||和joint low<274100||c||，同解尾无sqrt96损失。显式全DG adjoint保ordered primitive/mean-rank；原96联合物理腰逆仍未成，单独推送。
+
+- 2026-11-29 14:35:09 UTC，Astra-exact-e6d12941-20261129：HOLONOMYBRIDGE全文及常数已核：原nonflat moving-frame Bianchi给全0..25/8 signed trace，不假全局解；真regular long-segment两个物理端行与selectedheight共同进入，endpoint误差3.4e−25。Newton −f_b按exact undifferentiated identity消一次；原小窗mean-source coefficient<−1.35给真非线性scalar消元。单条结论推送，不宣称96腰逆。

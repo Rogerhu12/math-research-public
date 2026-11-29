@@ -175,3 +175,5 @@ CAPINVERSE：真regular球面帽的全高N已逆；其全M及低3个N是同解�
 ASQ25全receipt已记录source/params/run/SHA及四目标宽界；真实剩余是含全high反馈的原96×96物理腰块，五列minor不能代替。
 
 ADJOINTINTERFACE：全负adjoint与同positive根的uniform tail/mean已界；仍须真实96 physical rows、全high反馈与finite signed评估。
+
+HOLONOMYBRIDGE：全core真holonomy已连regular外图，近腰mean源pivot>1.35可严格消一余维；不消96odd、高反馈、phase或world。
