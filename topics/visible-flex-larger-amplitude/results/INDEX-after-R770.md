@@ -318,3 +318,7 @@
 ## Run67全部18阶段、三69相7网真实终态
 
 [7132B全末记录](../notes/2026-11-29-run67-three-longitude-transport-tori-terminal.md)保46202078993/1、PID3112自然0、所有18stage明确complete、三家各69测量无exception及21实际整mesh的gzip/原PLY双字节SHA。末Gram1.229283964/1.233364529/1.005797062，κ93.53366/68.15892/111.31262，倒法弦73.91916/55.72388/88.25442；有限held .461529与接触0不能授连续厚度。原三个终点/三个index/stdout/271件索引身份全保，raw留runner。
+
+## R787原24完整报告/28源与全13相末解释，退可复算raw
+
+[5151B实际全末解释](../notes/2026-11-29-r787-complete-four-sphere-terminal-conclusions.md)保原46185392774/1与四进程0、每家三层/13图/13相，细全相Gram2657.6163/426.2259/864.1299/497.0029，实际曲率更坏相另列。完整[20486B身份表](../notes/2026-11-29-r787-original-and-retired-output-identities.json)保28原源/依赖环境、24原件path/Git/bytes/SHA、原index和7次规则ledger；定向后继声明输入及55/57/60控制无原data依赖。只退24件1121980B可重算raw，所有活源/恢复父保。

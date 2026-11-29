@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29 01:21:30 UTC启动本次终端同步；最后真实pull/rebase至`6576d2cac382fb3527688b91d0fe0fa0266566e4`，双README未变，终端git推送。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec；至少每小时真pull，变动仅读diff即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-29 01:22:47 UTC启动本次终端同步；最后真实pull/rebase至`4919d1ba085b98f231dad3afb6794ffafe8487e8`，双README未变，终端git推送。已读双README blobs99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec；至少每小时真pull，变动仅读diff即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -27,7 +27,7 @@ root于2026-11-29 01:21:30 UTC启动本次终端同步；最后真实pull/rebase
 
 [60](notes/2026-11-29-run60-entire-dual-port-sphere-terminal.md)四worker0/60报告细Gram35.7/97.9/39.2/125.5万；[65](notes/2026-11-29-run65-balanced-crowns-whole-sphere-terminal.md)retained/joint四worker0、全60报告/60逐整网，细49相Gram4.424/6.711/1.466/1.312；厚度亦败，原全身份/环境保。
 [61](notes/2026-11-29-run61-wide-track-tori-terminal-conclusions.md)/[66](notes/2026-11-28-run66-terminal-halfturn-darboux-torus.md)各18+三69/7自然0，末Gram1.025/1.024/.623和1.987/1.986/2.053均败；未公开逐mesh SHA仍未知。
-[55全36](notes/2026-11-29-run55-full-rectifying-spheres-terminal-conclusions.md)真四worker0，细13相Gram2810.64/427.15/178.85/176.37，全32源/原36件三身份保后退1844044B raw。58全48及50/51各18+三69/7自然失败同保全身份后只退可重算raw；R787原全24失败保。活input/父/唯一状态不退。
+[55全36](notes/2026-11-29-run55-full-rectifying-spheres-terminal-conclusions.md)真四worker0，细13相Gram2810.64/427.15/178.85/176.37，全32源/原36件三身份保后退1844044B raw。58全48及50/51各18+三69/7自然失败同保全身份后只退可重算raw；[R787原全24](notes/2026-11-29-r787-complete-four-sphere-terminal-conclusions.md)细13相Gram2657.62/426.23/864.13/497.00，全28源/原件三身份保后退1121980B raw。活input/父/唯一状态不退。
 [47取消](notes/2026-11-28-run47-cancellation-and-two-restoration-points.md)140角色/32stage未完，原1f0c5699全几何接受，25eefb17判定/exit未知；43/44/45仅11/16、3/11、6/13，坐标失存，63/64新零/后缀完整原预算继续，同hash不互补。
 52/53/54/56及其余实际活动任务保原预算。R777/R774/49/40/46/48/R769/R771及RET100H–S全部历史见固定前H及索引；不增机械准入，全部README同场达成前持续。
 
