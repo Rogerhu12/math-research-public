@@ -43,7 +43,7 @@ root于2026-11-29 00:43:38 UTC启动本次终端同步；最后真实pull/rebase
 <!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 3f3382c5d7e2e592cf61e1052a01d6d6ce88cc19
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 06b74a19e95e0f3ab2c7d0695ab6ff6b6b695600
 <!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull fe0a53c5b9c43af5b132dc321fa77e0220a7c83e
-<!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 49724ae48610f0d79aa5cb1ea3bf0e0544380400
 <!--run67-longitude-transport-->67 [实测](notes/run67-longitude-transport-46202078993-1.json) 双README真pull 24be6eb9dd302962e7dd3f9e13260ecdfd626909
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull eff58640660b27b6a4390e009056565a706962a6
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull 570dca3cbacd8dcd202e6e5497212aaad6255399
+<!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 955883379fc1f3e465a2141d161cd6376aa3f01c
