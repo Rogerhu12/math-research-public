@@ -1,0 +1,258 @@
+{
+  "kind": "actual_first_complete_M40_CSR_QR_and_two_original_accepted_Newton_steps",
+  "recorded_utc": "2026-11-29T00:27:14.175479+00:00",
+  "actual_tool_session": 28569,
+  "actual_command_record": {
+    "path": "/tmp/held10-design-7c4e33ee17de-20261128/M40-complete-J-tmpfs-actual-command-20261129.json",
+    "sha256": "02b08d9925399db5f1759482be9f74ae93296ca2d61da2681cd690bfaf02fea4",
+    "bytes": 20891
+  },
+  "actual_start_note": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/notes/2026-11-28-design-r87-M40-tmpfs-complete-J-actual-start.json",
+    "sha256": "01a5268b815b93d552a28ca1854979e7f1d769826e6b77df9643019380837654",
+    "bytes": 19717
+  },
+  "scope": "Finite original numerical solve progress only; no whole BVP/metric/continuous certificate acceptance.",
+  "dimensions": {
+    "n": 121,
+    "nodes": 1347,
+    "parameters": 40
+  },
+  "full_unknowns": 163027,
+  "full_original_stored_entries": 45973614,
+  "complete_CSR_assembly": {
+    "elapsed_seconds": 177.80023511800027,
+    "seconds": 9.942158620000555,
+    "planned_file_bytes": 552345600,
+    "logical_array_bytes": 552335480,
+    "initial_CSR_hashes": {
+      "data": "f87320f309da2ed2d01e764c57cc64a5d14af665ee0ae249a15ab4dfb957713f",
+      "indices": "3f5b3644b444501341033f8ac94a04283bd296fbd54122f6de9fb85fbd69086d",
+      "indptr": "ccace934817475d7b4d4f50d13eff5d4701fdcff4a289d7cff43c736b8d8a013"
+    },
+    "interval_blocks_written": 85,
+    "complete_intervals_written": 1346,
+    "original_full_width_endpoint_rows_written": true,
+    "complete_original_middle_parameter_update_retained": true,
+    "assembly_complete": true,
+    "original_block_formula_operation_order_preserved": true,
+    "stored_zero_entries_removed_during_assembly": false,
+    "second_complete_CSR_copy_created": false,
+    "maximum_rss_kib": 579020
+  },
+  "factor_constructor_start": {
+    "elapsed": 177.86984442500034,
+    "actual_partial_release": {
+      "no_live_partial_pairs": true,
+      "no_owned_partial_backing_directories": true,
+      "actual_registry_statistics": {
+        "full_tensor_pairs": 2,
+        "original_batches": 338,
+        "filled_radial_columns": 2693,
+        "full_logical_tensor_bytes": 419698664,
+        "mapped_page_release_calls": 508,
+        "original_complete_arrays_released": 4,
+        "writable_C_order_complete_tensors": true,
+        "original_batch_calls_or_numerical_arithmetic_changed": false,
+        "file_cache_advice_is_not_proof_of_charge_reduction": true
+      },
+      "mathematical_state_or_checkpoint_removed": false
+    },
+    "existing_CSR_not_copied": true
+  },
+  "first_two_complete_solve_receipts": [
+    {
+      "event": "complete_mapped_solve_return_or_exception",
+      "elapsed": 196.72953166200023,
+      "ordinal": 1,
+      "original_QR_stats": {
+        "equations": 163027,
+        "state_size": 121,
+        "nodes": 1347,
+        "parameters": 40,
+        "internal_nodes_eliminated": 1345,
+        "levels": 11,
+        "minimum_relative_R_diagonal": 1.5753039763694327e-05,
+        "solve_calls": 1,
+        "maximum_componentwise_backward_error": 1.0,
+        "maximum_normwise_backward_error": 1.8024832160736906e-26,
+        "refinement_steps": 2,
+        "stored_factor_bytes": 684179980
+      },
+      "full_original_residual_and_refinement_checks_retained": true,
+      "CSR_backing_bytes": 552345600,
+      "factor_backing_bytes": 701313024,
+      "CSR_initial_hashes": {
+        "data": "f87320f309da2ed2d01e764c57cc64a5d14af665ee0ae249a15ab4dfb957713f",
+        "indices": "3f5b3644b444501341033f8ac94a04283bd296fbd54122f6de9fb85fbd69086d",
+        "indptr": "ccace934817475d7b4d4f50d13eff5d4701fdcff4a289d7cff43c736b8d8a013"
+      },
+      "CSR_postprune_hashes": {
+        "data": "0b3eec9692d38ff89396c35fd5083694fdac7a9224b6c8bd63ab41b55dd0ff61",
+        "indices": "b44a4a1c588c3ace62776e91d7b7aa1b5a0124161a99b0ec8aa22a80bf1cb32a",
+        "indptr": "d8db2183aa7e3248cd461604701cf4839d2e61252f33d7f255b8a4a916d3e358"
+      },
+      "CSR_original_zero_compactions": 1,
+      "CSR_last_solve_page_release": {
+        "before": {
+          "RSS_bytes": 730009600,
+          "RssAnon_bytes": 183836672,
+          "RssFile_bytes": 19845120,
+          "MemAvailable_bytes": 4295020544
+        },
+        "after": {
+          "RSS_bytes": 203681792,
+          "RssAnon_bytes": 183836672,
+          "RssFile_bytes": 19845120,
+          "MemAvailable_bytes": 4295020544
+        },
+        "clean_mapped_pages_advised_DONTNEED": true,
+        "error": null,
+        "original_solve_return_or_exception_preserved": true
+      },
+      "factor_last_solve_page_release": {
+        "before": {
+          "current_process_RSS_bytes": 1430339584,
+          "maximum_process_RSS_KiB": 1572524
+        },
+        "after": {
+          "current_process_RSS_bytes": 730009600,
+          "maximum_process_RSS_KiB": 1572524
+        },
+        "clean_mapped_pages_advised_DONTNEED": true,
+        "error": null,
+        "original_solve_return_or_exception_preserved": true
+      }
+    },
+    {
+      "event": "complete_mapped_solve_return_or_exception",
+      "elapsed": 248.48265295900273,
+      "ordinal": 1,
+      "original_QR_stats": {
+        "equations": 163027,
+        "state_size": 121,
+        "nodes": 1347,
+        "parameters": 40,
+        "internal_nodes_eliminated": 1345,
+        "levels": 11,
+        "minimum_relative_R_diagonal": 1.5753039763694327e-05,
+        "solve_calls": 2,
+        "maximum_componentwise_backward_error": 1.0,
+        "maximum_normwise_backward_error": 1.8024832160736906e-26,
+        "refinement_steps": 4,
+        "stored_factor_bytes": 684179980
+      },
+      "full_original_residual_and_refinement_checks_retained": true,
+      "CSR_backing_bytes": 552345600,
+      "factor_backing_bytes": 701313024,
+      "CSR_initial_hashes": {
+        "data": "f87320f309da2ed2d01e764c57cc64a5d14af665ee0ae249a15ab4dfb957713f",
+        "indices": "3f5b3644b444501341033f8ac94a04283bd296fbd54122f6de9fb85fbd69086d",
+        "indptr": "ccace934817475d7b4d4f50d13eff5d4701fdcff4a289d7cff43c736b8d8a013"
+      },
+      "CSR_postprune_hashes": {
+        "data": "0b3eec9692d38ff89396c35fd5083694fdac7a9224b6c8bd63ab41b55dd0ff61",
+        "indices": "b44a4a1c588c3ace62776e91d7b7aa1b5a0124161a99b0ec8aa22a80bf1cb32a",
+        "indptr": "d8db2183aa7e3248cd461604701cf4839d2e61252f33d7f255b8a4a916d3e358"
+      },
+      "CSR_original_zero_compactions": 1,
+      "CSR_last_solve_page_release": {
+        "before": {
+          "RSS_bytes": 738885632,
+          "RssAnon_bytes": 192712704,
+          "RssFile_bytes": 19845120,
+          "MemAvailable_bytes": 4348911616
+        },
+        "after": {
+          "RSS_bytes": 212557824,
+          "RssAnon_bytes": 192712704,
+          "RssFile_bytes": 19845120,
+          "MemAvailable_bytes": 4351852544
+        },
+        "clean_mapped_pages_advised_DONTNEED": true,
+        "error": null,
+        "original_solve_return_or_exception_preserved": true
+      },
+      "factor_last_solve_page_release": {
+        "before": {
+          "current_process_RSS_bytes": 1439215616,
+          "maximum_process_RSS_KiB": 1572524
+        },
+        "after": {
+          "current_process_RSS_bytes": 738885632,
+          "maximum_process_RSS_KiB": 1572524
+        },
+        "clean_mapped_pages_advised_DONTNEED": true,
+        "error": null,
+        "original_solve_return_or_exception_preserved": true
+      }
+    }
+  ],
+  "first_two_original_accepted_Newton_steps": [
+    {
+      "complete_checkpoint": {
+        "path": "/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40/unaccepted-nodal-after-newton-call0001-step0000.npz",
+        "sha256": "8a5c38ed7aff44144f2f909c0d789c60ac0110962b92270592eeaa7dada7df7a",
+        "bytes": 1316272
+      },
+      "original_scalar_receipt": {
+        "kind": "unaccepted_complete_nodal_restart",
+        "file": "unaccepted-nodal-after-newton-call0001-step0000.npz",
+        "sha256": "8a5c38ed7aff44144f2f909c0d789c60ac0110962b92270592eeaa7dada7df7a",
+        "nodes": 1347,
+        "state_components": 121,
+        "parameters": 40,
+        "checkpoint_ordinal": 1,
+        "original_Newton_call": 1,
+        "local_Newton_iteration": 0,
+        "local_factor_count": 1,
+        "original_accepted_steps": 1,
+        "alpha": 1.0,
+        "mesh_min_spacing": 8.680555555529157e-06,
+        "original_Newton_step_accepted": true,
+        "before_full_J_assembly": false,
+        "after_original_accepted_tuple_assignment": true,
+        "raw_RMS_metric_and_physical_BC_still_unpaid": true,
+        "accepted_bvp": false,
+        "immutable_complete_checkpoint_and_atomic_latest_pointer": true
+      }
+    },
+    {
+      "complete_checkpoint": {
+        "path": "/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40/unaccepted-nodal-after-newton-call0001-step0001.npz",
+        "sha256": "f232c3f76cb7faa6fba05f89a81e7df0ff1c50dfbaa2dd05f9449d9d3ca19df8",
+        "bytes": 1316272
+      },
+      "original_scalar_receipt": {
+        "kind": "unaccepted_complete_nodal_restart",
+        "file": "unaccepted-nodal-after-newton-call0001-step0001.npz",
+        "sha256": "f232c3f76cb7faa6fba05f89a81e7df0ff1c50dfbaa2dd05f9449d9d3ca19df8",
+        "nodes": 1347,
+        "state_components": 121,
+        "parameters": 40,
+        "checkpoint_ordinal": 2,
+        "original_Newton_call": 1,
+        "local_Newton_iteration": 1,
+        "local_factor_count": 1,
+        "original_accepted_steps": 2,
+        "alpha": 1.0,
+        "mesh_min_spacing": 8.680555555529157e-06,
+        "original_Newton_step_accepted": true,
+        "before_full_J_assembly": false,
+        "after_original_accepted_tuple_assignment": true,
+        "raw_RMS_metric_and_physical_BC_still_unpaid": true,
+        "accepted_bvp": false,
+        "immutable_complete_checkpoint_and_atomic_latest_pointer": true
+      }
+    }
+  ],
+  "last_genuinely_accepted_lambda": 0.128,
+  "current_candidate_lambda": 0.256,
+  "current_BVP_accepted": false,
+  "highest_previously_observed_process_HWM_bytes": 1610264576,
+  "HWM_is_partial_running_observation_not_final_peak": true,
+  "normwise_backward_error_is_not_absolute_J_residual": true,
+  "all_scientific_arrays_remain_in_the_referenced_scratch_files": true,
+  "no_additional_RHS_Jacobian_or_QR_evaluation_for_this_record": true,
+  "end_of_run_is_not_yet_recorded_here": true
+}

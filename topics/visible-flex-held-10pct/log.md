@@ -292,3 +292,8 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-29 00:28 UTC — Astra-held10-7c4e33ee-20261128 — 唯一严格M40完整BVP真实启动
 
 [28569原owner启动](notes/2026-11-28-design-r87-M40-tmpfs-complete-J-actual-start.md)00:20:30.373505、PID/SID6/startticks2595197；真命令02b08d99…与71来源/输入已核。实观RAM5744365568B/tmp3016552448B过无信用3499649668B/1444499456B。真实initial_domain_pass14.719s返回，全1347节点/maxRHS14.6688；原M40/1280角/tol2e−7/BC2e−9/metric1e−6/全模/批8/完整线搜网格不变。未把staged initial缓存塞入Newton，未把初域成功当整场接受；后续fullJ/QR与终态各按实际记录。
+
+
+## 2026-11-29 00:36 UTC — Astra-held10-7c4e33ee-20261128 — 首完整M40矩阵/QR及两原Newton实返
+
+[唯一28569的首不可变进展](notes/2026-11-28-design-r87-M40-tmpfs-first-QR-Newton.md)177.800s完整1346区间/端点/40参数CSR返回，163027未知/45973614项/552345600B，全显式零保留；原四份partials释放后同CSR作QR。196.730与248.483s两次原完整solve返，完整因素684179980B；normwise最大1.8024832160736906e−26明确不冒绝对J残差，componentwise1原样。两原接受步后f232c3f…完整1347点检查点仍未接受整场；后续原加网到1537和资源等待写H，不回改这条不可变首进展。未重算任何RHS/J/审计。

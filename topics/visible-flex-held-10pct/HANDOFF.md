@@ -4,7 +4,7 @@
 
 ## 1. 授权、规则与实际拉取
 
-- 最近实际pull后双README已读锚 `786bfb64c14e45b5c217bea2cc748b2804b87190`（2026-11-29 00:28 UTC）。
+- 最近实际pull后双README已读锚 `f5e61c7cbc044f6e45ae5db120f839a993ed0eb4`（2026-11-29 00:36 UTC）。
 - 私库00:11:46真pull已读 `e0f3178d4e937aafc7d206abd437b733acf607f0`，全部28次pull双README空diff；QUEUE更新本会话/2026-11-29进行中已push `e206633fa2411cbf93c87c35abe7e6f95d762540`。最迟01:11 UTC再pull。
 - 每条结论push前pull/rebase核双README；变化只读diff立即执行并记锚。两库至少每小时pull；NFF立即rebase/push至成功、不force。PAT只CLI。H<10KB、单MD<100KB、课题<200MB；§15所有科学/证书数组不进Git/Release；§12不另设审批或重复门；§16新agent显式gpt-6.2-astra/ultra/forknone。API403后不换端点规避，正常CLI Git。
 - 完成须同一完整g/参数/t域的连通闭C²嵌入连续族：H有内点且径≥.2D、整像held≥.1D不对齐、全E3 δE>0、全时reach≥.03D、全域全时metric≤1e−6；空间/频率/时间精化到机器或求解容差，多个t小网格与严格存在差距说明，然后提高比例。有限pair/λ<1/条件预算不冒完成。
@@ -17,11 +17,11 @@
 
 **[严格λ=.256/M32](notes/2026-11-28-design-r87-lambda256-M32-strict-metric-actual-terminal.md)完整返、metric拒绝**：66643真join0，1347点/5全J/QR/21步，RMS1.9939392853265362e−7、BC7.009221141426285e−17过，metric1.285293759938772e−6失败；1835.855s/1052684KiB。原run e0d745d2…/raw cadad1a1…/physical b1c79a37…只作未接受初猜。[单格谱诊断](notes/2026-11-28-design-r87-strict-M32-single-section-cutoff-actual.md)首遗漏j33与G96交叉仅局部，不冒累计因果；保strict2e−7升M40，不重旧松tol平台。
 
-**[完整M40 port已付](notes/2026-11-28-design-r87-M40-bounded-point-cache-port-actual.md)**：71200真join0，40模全返、前32/cut/参数与旧M32逐位同；22.486s/300192KiB。port SHA cae40ae811e5b50276435f88436a1d0a58fb0c5c38638a281634ba86fd41597f，out `held10-design-work/R87-strict-M40-bounded-point-cache-port-20261128-a`。原miss公式同，纯packed点缓存39.8MB，无逐出；64MiB只界packed副本。不重端口。
+**[完整M40 port已付](notes/2026-11-28-design-r87-M40-bounded-point-cache-port-actual.md)**：71200真join0，全40模/前32/cut/参数保原；port cae40ae811e5b50276435f88436a1d0a58fb0c5c38638a281634ba86fd41597f，原目录 `held10-design-work/R87-strict-M40-bounded-point-cache-port-20261128-a`。packed点缓存39.8MB无逐出；64MiB只界packed副本。已保原件，不重端口。
 
-**[M40完整初猜/六jet新真返](notes/2026-11-28-design-r87-M40-staged-complete-lift-actual.md)，已供当前严格BVP。** [完整入口两阶段](notes/2026-11-28-design-r87-complete-initial-stages-actual.md)：old TTY24603于23:49:13.126220真join0/owned0，完整I97/J97×32；new47574于23:50:47.744079真join0/owned0，完整I121/J121×40。两者都用真实目标M40 port，各自实际原Lift.initial，完整p/pscale/J/原unlifted诊断保留，非截断补零初值。唯一full-transfer51256于23:52:21.463133真join0/owned0，峰244396KiB；原102径向参考×3872角点的全部六jet门过，最大5.551392671943392e−15<原1e−7、rho差0。原1347节点/physical PPoly/系数1全lift保全；initial SHA d63168e59b7a5230d61c626e2f9a0adadc02193ec598491ec1fba5fd77be81d5，transfer054546e2…；out `held10-design-work/R87-strict-lambda256-M40-staged-complete-lift-20261128/complete-transfer`；仍未接受初猜。design独占主数值，root不另启场。
+**[M40完整初猜/原六jet已真返](notes/2026-11-28-design-r87-M40-staged-complete-lift-actual.md)**：[两原initial阶段](notes/2026-11-28-design-r87-complete-initial-stages-actual.md)与完整transfer均真join0；原102径向×3872角六jet最大5.551392671943392e−15、rho差0。原1347节点/全121状态/40参数/physical PPoly/补偿系数1不变。initial SHA d63168e59b7a5230d61c626e2f9a0adadc02193ec598491ec1fba5fd77be81d5，transfer054546e2…；out `held10-design-work/R87-strict-lambda256-M40-staged-complete-lift-20261128/complete-transfer`，仍未接受初猜。
 
-**[当前唯一严格M40全J主进程TTY28569](notes/2026-11-28-design-r87-M40-tmpfs-complete-J-actual-start.md)**：00:20:30.373505 UTC由原owner_v4真启动，command02b08d9925399db5f1759482be9f74ae93296ca2d61da2681cd690bfaf02fea4，71来源/输入绑定；out `/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40`。启动实观RAM5744365568B/tmp free3016552448B，过无信用RAM3499649668B/盘1444499456B；原全门不变；初域14.719s已真返、1347节点/maxRHS14.66882526739651。后续Newton/终态另登记，未晋级接受锚。
+**[唯一严格M40主进程](notes/2026-11-28-design-r87-M40-tmpfs-complete-J-actual-start.md)TTY28569**：00:20:30.373505原owner_v4真起，71绑定，out `/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40`。[首完整CSR/QR与两Newton](notes/2026-11-28-design-r87-M40-tmpfs-first-QR-Newton.md)已返163027未知/45973614原项，normwise1.80248e−26不是绝对残差，componentwise1原样。随后第3步与1347首mesh RMS2.21e−6/BC1.37e−13按原规则加190点；最新preJ #2为1537点f9531b87…，时间晚于旧1347点Newton checkpoint。00:34:42第2J已到完整factor分配后trim门，MemAvail2.366GB<当前所需3669811124B；盘过，partials0、完整CSR630231040B/factor800149504B。继续原门等待，无新整场接受/数学失败；不hotpatch/并跑。
 
 23:26环境断开、23:35:40真实恢复，原文件保全。旧39379自身真终态未知、observer原目录未出现；23:40:48原nonce撤销请求52727695…已封未来科学spawn，新两阶段后已完成全lift。原shared-b未知终态及所有失败原记录保全，详上一H。
 
