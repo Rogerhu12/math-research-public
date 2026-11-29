@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1364（已证明）**：[R1364](results/R1364-original-trace-zero-primitive-and-fourth-Cartier-row.md)：H_I=π*TrH_b/3使原第四行的整个aω₄贡献与迹部分恒等抵消，余C(F₁ⁿω₂)=n(n−1)C(F₁^(n−2)H⊥ω₁)。H⊥=X²YZ S有六个p−1极，S在[−2N−2,N−1]；S=(T+16)S°且S°(−16)=−1/20736。κ₁新T⁻¹槽逐K_j准确抵消，原K₄=(3δ²/16)[T²ᴺ](T+16)^(m+2)B S°。端导数单位仍不代指定系数非零。
+
 - **R1363（已证明）**：[R1363](results/R1363-original-equal-index-truncated-primitive-and-Legendre-Hasse-condition.md)：完整p²截断锁C=−2binom(m,n)、W=−XYB_n(X³)，CK_p=T_h(X³)^p−W^(p+1)−Cq₃/4，6T_h′=B_n、T_h系数明确。真六挠(2,3)定标后，原必要式为T_h(A³)−T_h(8)=36A²(A³+1)T_h′(A³)²−1。t²=1+A⁻³的实际CM模型给P_n(t)=0及同一tF_n的n+1阶导数零；尚待证明这两个原约束在四点不容。
 
 - **R1362（已证明）**：[R1362](results/R1362-original-two-critical-values-and-complete-Cartier-rows.md)：原F₁=Gᵖ(𝓑−b₄)，𝓑′=(1−z)^N(1−z/4)^M，b₁=−b₄/2、b₄=−4υ(a−7b)单位。d≥2恰两角色ℒ(𝓑ʳ)=ℒ((1−z)^m𝓑ʳ)=0，1≤r≤7、全部槽；原e与e0时K₄的尺度为16κ_e/X*与23040κ₄(1−x/4)/X*。两临界整商U/V及导数单位已付，Joukowski身份锁同一R1313输入；第四指定系数非零仍待。
