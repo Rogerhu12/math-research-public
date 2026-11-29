@@ -228,3 +228,7 @@ source 86535e20039ca1e87086c926286cc2adbd9b7a47，run [46264245823](https://gith
 ### 2026-11-29 13:07:51 UTC — R1078 §42
 
 同一像格的逆元由左Γ消去，给十四维原评价。89三进整格迫实际纯三角非零，Cremona精确24/3中央比及原Waldspurger测试线给该角全球非零；同一C₁₅商上2h(k³)+2h(k⁶)≠0，保商与内嵌子群的区别。 全文[同一左标的真实三次周期与两条指定深路径](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)；单结论即推。API已读公开b6c52a93aeea189706956a4c97982d6803f61ffe、私库e5ae9596c507a2b08aab3d82e0d9dd1f3465f54b，四README/QUEUE同；实际pull仍因执行器中断待补。
+
+### 2026-11-29 13:12:35 UTC — R1078 §43
+
+原两曲真六单位覆盖给6A_e=(a₇−[s]−[s]⁻¹)A₀，负支运输保χ₋₄(7)=−1。第一次可逐支，后续稳定子不再传递，故原坏至两条深路径的桥仍开放；非零路径不会自行变成原二次矩非零。 全文[7处首次整球面与不能省略的深路径桥](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)；单结论即推。API已读公开93e50bd86b107036d97db6a6c951f894b44574ad、私库4b2fbc14124127c626a7684c991f8003d9203b68，四README/QUEUE同；实际pull仍因执行器中断待补。
