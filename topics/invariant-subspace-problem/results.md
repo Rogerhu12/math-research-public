@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- 2026-11-29｜[六头零常数理想中 σ-free 四次的精确替换](results/R150-appendix-unit211-W-b0-f-zero-Gnu-zero-six-heads-sigma-free-quartic-and-exact-constant-ideal-replacement.md)：完整 q* 余式 R0/R1 保留 A3 误差；用旧单位 3ellM 将 Pe 常数精确替成 R0，R1 的冗余依赖保留 No。普通 Fµ 身份支付九原加头的回返；未知常数理想及全部 Fitting 厚度保持。
+
 - 2026-11-29｜[完整四 NP 的新 C7、CNP–C7 同 λ 四标量与十原来源](results/R150-appendix-unit211-W-b0-f-zero-new-C7-CNP-same-lambda-four-scalars-and-ten-original-model.md)：C7=BoRe−BeRo 消去同一 σ，保全部四原及零头，次数≤7；与 CNP 在真均值首一 λ² 环境给完整四列和四必要标量。两 Pjet 差商、十原乘子及全 σ 四元环境均准确保留，无计算、非零或排空预记。
 
 - 2026-11-29｜[显式奇阶整数费用与增长次数的真实尾幂](results/R12-appendix-explicit-integer-odd-order-cost-and-growing-actual-tail-powers.md)：完整有限除法给 Ck≤2(2k+3)^[2^(k+1)(k²+k+2)+1]；直接 Gamma 向量界支付移动幂。实 θ、k≤(1/2−ε)log₂L 时，完整原来源必须满足 log||Y_L||≳16^L/2^k−O(k⁴)。没有把未知一般分母冒充纯尾。
