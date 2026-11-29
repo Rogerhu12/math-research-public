@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原Ψ的完整几何群、标记三挠格与物理六盖（已证明）**：[R1385](results/R1385-original-marked-cover-monodromy-and-three-torsion-lattice.md)：原Ψ的∞不同2p付惯性C_p⋊C_m、下跳m+1；Jones原分类及Singer规范化子界锁几何群A_p。全部p条E[3]拉回仅diag关系，π^*T/f^*T真独立，含3|(p−2)。原h=η⁻¹、h⁶=z的全正规闭包群为μ₆^(p−1)⋊A_p，精确平方/立方关系和∏h_i=1比阶付split；0惯性只双标号变号，∞不添。C_rel(h_i x^j dx)=h_i′⁻¹β_j(P_i′)dx′准确锁原j1/4两行；不可约p维单项表示不代Cartier非零。
+
 - **原单位扭最后局部层及原椭圆第三位（已证明）**：[R1384](results/R1384-original-unit-twist-unramified-final-division-and-elliptic-third-digit.md)：同一Z在H_w未分歧p次域真有[p]除点B，Frob²B−B=(1/2)Tr(H₀(a³/y₀³)^p)S。唯一临界积分的p分母、wild b的≥1/p误差及奇坐标全付，非仅对数。当地未歧域J[p]只有S，换除点不改此值；T的f1位恒可除，f2位 iff G₂=log_E([p+1]Q)/p² modp为零。若全球末p−2层都过，末ε类由固定Cl(H)消掉，Z∈pJ(T)且原椭圆第三位消失；G₂非零必迫某较早εω^m类群商。尚未排尽两种去向。
 
 - **原单位扭的每个p位深同源滤过与首个全局类（已证明）**：[R1383](results/R1383-original-unit-twist-deep-local-isogeny-filtration.md)：同一c1差Z在T每个p位（含f2）通过末p−2层；真核逐级εω^m，野好域唯一深指数下降与prime-to-p res-cor保原箭头。实际好基读数≥1+(1/2−k)/(p−1)，k≤p−2；最后一层不外推。任已付前m−1次全球提升的下一非零κ_m给Cl(Hζp)/p的εω^m商且所有p位完全分裂。m2的Kummer根为εω⁻¹全单位两维；固定K₂只消其根的理想类，绝不消εω²扩张类。ordinary/S类群差的Δ平凡型已付；仍无单位同时局部化单射。

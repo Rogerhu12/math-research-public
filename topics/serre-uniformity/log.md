@@ -329,3 +329,12 @@
 - R1383已按根规8小文本API发布dc96a795979e5a7451e5614ab1ab60f2b1652f90，父e411710a056c12c33eb2e7dac6e98556229fbaf9，13:35:17Z只读两README/四入口未变，expected_sha非force更新成功。执行环境仍No usable execution environment；最近真实pull仍13:16:24Z，未冒认API为pull。逐字H/open前态已归档，所有旧数据/未付门沿链，全文纸面。
 - 13:45:59Z确认执行环境恢复且旧local HEAD2219b6ab clean；立即真实pull --rebase至9840d5ca9aca936b99d5bb0735538ea34f44eb18，13:47:58Z核两README diff为空，四入口与已发布R1383逐字一致。恢复终端发布。
 - 本push规则：本地真实pull至 ae1be2f39e9b53e15d805977e08691c098bd04c9（2026-11-29T13:49:06Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1385 原Ψ几何群及完整六权提升
+
+- root全文独核44ccf77661c42c76aebb170ee970392816be3744，O2全文cross PASS。原dΨ=δω给唯一∞不同2p；野惯性正规生成排tame单支商，群嵌A_p，局部不同塔锁c=m及j=m+1。root/O2亲读Jones原出版社PDF Theorem1.2(1)、印刷159–160页，全部原/射影/11与23支齐备；射影全循环的线性提升、不可约场代数、正常化子≤pdf和df<m均逐核。root另亲读Bouw作者原文Prop3.3及相邻上下文，既有同跳存在性不冒认为新结果。
+- 点稳定子A_(p−1)完美使每条E[3]无歧三覆盖不能包含于X，故拉回单射。原纤维ΣP_i=O给diag关系，余p−2个系数的双换位消元与真正2-transitivity排全部额外关系，非只标记单线。原D两投影π/f的对偶为−F/−V_F，g的度2(p−2)及实际T上π^*T、f^*T独立全核，不能从modp极化行列式推3挠。
+- z_i的全部零极在x0且有限étale，任意有序±Q标记给mod2仅diag；mod3由真E[3]关系给同结果，原Normz=1在∞锁常数。完整6^(p−1)扩度与∏h_i=1的实际置换相位模型比阶给split，不是假设抽象扩张分裂。0只添同一个二次惯性，∞Hensel不添，原属四源与h=η⁻¹双向恢复。
+- h_i^(p+1)=F_Q(P_i)，相对Cartier从h_i^-p及真实dx/δ运输给1385.5，外相位/Frob都保。原j1/4同时零恰在实际p维不可约单项空间上两行全零，仍未排此零映射；不把群或三挠独立充作O1完成。全文纸面，无新数学执行。
+- R1384已真实推d6954cd922d6b0794cdff327ecf76589dbb1ed78，父ae1be2f39e9b53e15d805977e08691c098bd04c9，13:49:06Z真实pull、两README空diff、首次push成，四入口同步clean。环境恢复后坚持CLI，每条结论独立commit/push，H/open前态逐字保留。
+- 本push规则：本地真实pull至 55bf32f2f5c27ca39a577a3db87d3aac8c257d3f（2026-11-29T13:53:01Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
