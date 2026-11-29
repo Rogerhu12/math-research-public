@@ -1,3 +1,5 @@
+> **2026-11-29 更正：原整个 Bv 排除/单位性已撤回。** 此输入使用的 e207 第一 dual 均值错误；泛覆盖不属于正确原系统。只保留最终坏E1乘子为零的十四个条件原纤维。见[完整更正](../results/R150-appendix-e207-dual-E1-correction-withdrawn-Bv-cover-and-retained-fourteen-conditional-fibers.md)。源不重跑。
+
 # W/b0/f=0/Bv=0：新 μ 参数、首一 ξ³、五个真实原行及完整 μ 剩余域首次输入
 
 ## 1. 冻结身份、范围与唯一预算

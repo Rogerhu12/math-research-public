@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-first-NV-inverse-u-2805-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-e207-correction-2810-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/≤616824、b0≤23088保；µ/J/G36/f/A1全W未付，旧f0/A1冻结尾/F104/A1NP15不续。f0/Bv0整14域已闭且四重厚度保，只当前1009 f正阶Bv单位。新[首NV头倒u首一2与真三角8](results/R150-appendix-unit211-W-b0-f-zero-first-NV-factor-inverse-u-monic-two-eight-generator-original-model.md)：全极化F首一λ4、G以v=1/u反序成为首一v²，µA−4B未知头整保；裸Fp[ζ,ζ^-1]环境真free8，非已局部化原商自由。Q/ell/k恢复的v、1−v、Ω=Qζ³v²均原旧den，Θ/Π只按旧T0/P02支持；E2/E3真恒0，t直接解N0/P1并保t−t_old=−P02Lb/(Ast bcΦ)。qλ=−σNV/8、qv=Lb/(4ζu³)完整普通原标签；W权式+真三mean固定4×8全32列是新必要子系统，不宣其蕴含全部N/P。转唯一新整ζ输入，旧support正8幂与全因子/ordinary返原全留，不倒norm。
+W旧闭支/≤616824、b0≤23088保；旧f0/A1冻结尾/F104/A1NP15不续。**[e207真实范围更正](results/R150-appendix-e207-dual-E1-correction-withdrawn-Bv-cover-and-retained-fourteen-conditional-fibers.md)：错误E1=tau(row1²)−2tau(drow1)−2d1²+2F2d1，真式必须2tau(row0row1)−2tau(drow1)−4d0d1+2F2d1。泛C124坏E1乘子非零，撤回原覆盖、整Bv0排除与Bv单位；14整域末端坏E1乘子全0，只付(Itrue,W3,C124)=1，不能付C124∈Itrue。** Bv三核155b仅q2/E2/H/NV无E1，F104/096/71bf/A1诸源真dual正确，原范围保。第一NV头完整极化、λ首一4与倒u v首一2、真free8/所有矩/Gram/t恢复及qλ=−σNV/8、qv=Lb/(4ζu³)保持；撤回uµ+2ζ及µ+2ζv单位支持。新W+真三mean全32列使用显式正确E1，不重跑e207或旧目标。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 

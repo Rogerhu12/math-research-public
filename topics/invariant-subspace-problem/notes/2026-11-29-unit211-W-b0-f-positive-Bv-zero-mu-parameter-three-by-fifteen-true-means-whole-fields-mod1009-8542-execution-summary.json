@@ -1,7 +1,7 @@
 {
   "schema": "isp-8542-compact-actual-metadata-v1",
   "session": "Astra-ISP-8542378f-20261127",
-  "scope": "Fp1009 original W/b0/f=0/Bv=0 residue graph; complete named graph excluded; no assertion for the complementary f=0 graph or for general W",
+  "scope": "WITHDRAWN full original exclusion; original execution computes a wrong-E1 model. Fourteen conditional original phi fibers retained because every terminal bad-E1 multiplier is zero.",
   "source": {
     "basename": "2026-11-29-unit211-W-b0-f-positive-Bv-zero-mu-parameter-three-by-fifteen-true-means-whole-fields-mod1009-8542.py",
     "gitBlob": "e207f66feecb80956918149eb05418ffc2cdbde7",
@@ -384,5 +384,16 @@
     "No new whole-W mu, f, A1, J or G36 unit is asserted.",
     "No inverse of a xi-dependent support norm was used.",
     "No old target, frozen tail, or follow-up mathematical execution was performed."
-  ]
+  ],
+  "validityCorrection": {
+    "dateUTC": "2026-11-29",
+    "originalFullBvExclusionWithdrawn": true,
+    "BvUnitWithdrawn": true,
+    "error": "Source E1 used tau(row1^2) and d1^2, instead of 2*tau(row0*row1) and 2*d0*d1.",
+    "genericBadE1MultiplierNonzero": true,
+    "allFourteenFieldBadE1MultipliersZero": true,
+    "retained": "The correct original Bv graph with C124=0 is empty; C124 is a unit on that graph. No correct-original generic C124 cover.",
+    "correctionPaper": "../results/R150-appendix-e207-dual-E1-correction-withdrawn-Bv-cover-and-retained-fourteen-conditional-fibers.md",
+    "noMathematicalReexecution": true
+  }
 }

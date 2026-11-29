@@ -357,17 +357,16 @@ $$
 
 (19) 与 (24) 联合保留 λ、ζ 和 u 的同一点关系；它们没有代替剩余全部均值或个别 N/P 原条件。
 
-## 7. 与已成 Bv0 排除的准确连接
+## 7. Bv 关系保留；单位推论撤回
 
-[整个 f0/Bv0 的十四 μ 域原排除](R150-appendix-unit211-W-b0-f-zero-entire-Bv-zero-complete-mu-fields-original-exclusion.md) 已在唯一实际执行中完成。因此当前 f=0 剩余支上 Bv 是 1009 单位。在本附加第一因子图，(1) 直接给
-
+由本附加图的 T=−uσ 和 ζ=uσ，普通身份仍是
 $$
 B_v=-\ell\left(\mu+\frac{2\zeta}{u}\right),
-\qquad
-u\mu+2\zeta=-\frac{u}{\ell}B_v.
+\qquad u\mu+2\zeta=-\frac u\ell B_v.
 \tag{25}
 $$
+但此前引用的“整个 f0/Bv0 原排除”已因实际源第一 dual 均值错误而撤回，见[完整更正](R150-appendix-e207-dual-E1-correction-withdrawn-Bv-cover-and-retained-fourteen-conditional-fibers.md)。
+因此本文不再声称 Bv 或 uμ+2ζ 为已付单位。式 (25) 只保留普通关系。
 
-故 uμ+2ζ 在这两个来源共同适用的图上也是旧单位。这只帮助组织后继新原输入；(15)、(20)、(23) 的证明本身不依赖最近的整域执行，也不修改其源或回执。
-
-至此得到的是首一四次和保头 u 二次的完整原接口。T+uσ=0 支是否排除，必须由新的同点完整原返回决定。本篇没有对此预记结论。
+前六节的完整极化、真实 Naff 运输、首一四次及 u 二次不使用该单位，证明和范围保持。
+T+uσ=0 支仍须由新的同点完整原值处理，本文没有宣称它排除。

@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [e207 第一均值纠错与十四个条件原纤维](results/R150-appendix-e207-dual-E1-correction-withdrawn-Bv-cover-and-retained-fourteen-conditional-fibers.md)：撤回整个Bv0覆盖/排除/单位；末域坏E1乘子全零，仅保C124=0条件子图排除及C124单位。
+
 - [第一 NV 头的倒 u 首一二次与三角八元原模型](results/R150-appendix-unit211-W-b0-f-zero-first-NV-factor-inverse-u-monic-two-eight-generator-original-model.md)：未知u²头整支保留；全部权/Gram/t恢复及qλ/qv原标签显示，新W+三均值全32列来源。
 
 - [高叶首次缺位的真实标量运输与全部常数速率](results/R267-appendix-actual-scalar-high-leaf-transport-and-all-rate-complex-schur-root-columns.md)：所有重复/拆分、根级数阶数、借位及全尾均支付；m≤(3−ε)q 的所有δ速率和同列复Schur根列发散。
@@ -52,7 +54,7 @@
 
 - [f=0 第一 NV 头的完整极化、首一四次与原 u 二次](results/R150-appendix-unit211-W-b0-f-zero-first-NV-factor-entire-polarization-monic-four-and-original-u-quadratic.md)：五原乘子与 b0 三乘子全部显示；保留未知二次头，未宣整支排除。
 
-- [整个 f=0、Bv=0 的十四整域原排除](results/R150-appendix-unit211-W-b0-f-zero-entire-Bv-zero-complete-mu-fields-original-exclusion.md)：e207 唯一10.054秒；C124全部14域、五个秩二旧单位正幂及四重厚度完整处理，支付当前1009 f正阶支Bv单位。
+- [e207 原Bv排除已撤回](results/R150-appendix-unit211-W-b0-f-zero-entire-Bv-zero-complete-mu-fields-original-exclusion.md)：第一dual均值错误使泛C124原覆盖失效；仅保十四个坏E1末乘子为零的条件原纤维，见上方完整更正。
 
 - [保内部 carry 的混合截断与全空间逆费用](results/R267-appendix-hybrid-head-tail-truncation-and-linear-log-inverse-cost.md)：bc37ae0；原误差和独立位幂零完整支付，固定局部圆周费用由4^(2^q)降至4^(q+O(q^1/4))，相应改善小δ移动区间。
 
