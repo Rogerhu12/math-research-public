@@ -183,3 +183,5 @@ results.md的R150前完整索引移至同层results-before-R150.md，保持<100K
 原mean/3594接口与完整原SHA不变；使用反应对称抵消而非频率无界norm，不重旧科学，真实端点/全Schur继续。
 
 2026-11-29 11:55:44 UTC — R150-ASQ25-FIX：修复原0/4目标的IR字节carrier函数引用寿命，完整旧输入/四目标/科学owner保持，read-only新入口首发；新源码AST/两处差异/清单SHA已核，未宣称科学成功。
+
+2026-11-29 12:00:24 UTC — R150-RFLUX：原实际全L² Robin和原root stable通量已证明，完整low/height/mean/jumps保；缩H/open仅搬重复摘要，完整前页及SHA保存，未改旧义务。
