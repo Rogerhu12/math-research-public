@@ -121,7 +121,7 @@ jobs:
             record['root_member_name_count']=sum('/' not in n for n in names)
             record['complete_original_member_index_sha256']=sha(plain(names).encode())
             for no,n in enumerate(wanted):
-             info=z.getinfo(n);assert info.file_size<=64*2**20
+             info=z.getinfo(n);assert info.file_size<=512*2**20
              raw=z.read(n);obj=parse_original(raw,n)
              path=dest/(str(no).zfill(3)+'-'+n.replace('/','__'))
              path.write_bytes(raw)
