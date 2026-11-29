@@ -61,9 +61,10 @@ def one_trial(candidate, qr, output, index):
     c = json.loads(candidate.read_text())
     if "pre_jacobian_sha256" in base and (base["pre_jacobian_sha256"] != c["actual_pre_J_checkpoint"]["sha256"] or base["matrix_hashes"] != c["actual_manifest"]["statistics"]["post_original_zero_compaction_CSR_hashes"]):
         raise ValueError("Direction receipt belongs to another Jacobian or state")
-    raw = Path(c["actual_pre_J_checkpoint"]["path"])
-    if newton.sha(raw) != c["actual_pre_J_checkpoint"]["sha256"]:
-        raise ValueError("Pre-J source changed")
+    source = base.get("current_iterate", c["actual_pre_J_checkpoint"])
+    raw = Path(source["path"])
+    if newton.sha(raw) != source["sha256"]:
+        raise ValueError("Current full Newton iterate changed")
     with np.load(raw) as z:
         x, y, p, scale = (z[k] for k in ("x", "y", "p", "pscale"))
     with np.load(output / "base" / "step.npz") as z:
