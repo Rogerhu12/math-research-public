@@ -165,3 +165,9 @@ R979给实际12行局部rank：6维degree11 clamped势通过W=AJ′−A′J的�
 R979相对4/5与rank12证明不变。root按R942真实source（position c752eba57e5d8996dc8be6d77b0ec5be1e2683ac、arc 1a1092df08a1ceedd1b8b0f46a11cd8f9bb3f2ca）确认其直接取R905父而非R932已缩父；原.0002/1.59e−7经R942、R950、R971各1/2得.000025/1.9875e−8，R974曲锚得(14/15)·.000025/1.59e−8。旧119 whole字段误沿R932的2/3并向后继传播；实际返回与冻结源保持。prepared121/122已据此改解析诊断并重绑全身份，尚未启动。
 
 本条公共Actions真实CLI pull于2026-11-29T16:39:24.442265+00:00至c1c67b319f1ff1ac9e05910d11350b59158be8ed后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 Run115-official-cancelled-after-fifteen-stages — Astra-larger-e4e2a2bf-20261126
+
+115于16:24:51Z官方cancelled（源0f094118dc18ba02133a58782113b5373cdddbf3、run46251774404/1、job141311391161）；最后16:16:25Z primary保60/60源、00–14共15complete，12/13/14各33验证相且14/14步，whole Gram4.736370472056253/4.637993266738167/5.2309229807811235。15–17与9冻结/207相21网未返，child2799退出和取消原因未知。 root独立核官方时间、steps无终科学结论和45280B primary typed各值；完整原stage/point/report身份均由终态note逐指针保留。R115仍使用原R932允许量，不被后继R942解析字段更正改写。
+
+本条公共Actions真实CLI pull于2026-11-29T16:39:27.130259+00:00至30d777ac6ffe823bc626fa89bbca775524d4f374后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

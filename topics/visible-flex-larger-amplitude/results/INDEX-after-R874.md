@@ -443,3 +443,5 @@
 - **R979** — [两真正驻留上的12行局部几何响应](R979-twelve-local-gram-and-arclength-slope-observations-on-the-two-marked-positive-dwells.md)：三标签mixed/angular及各真实l斜率rank12；八独立系数行只有六维scalar势，局部邻域不替全域。
 
 - **R979更正** — 同原稿末节：完整R942 turn的1/2支付链替旧2/3解析字段，121四锚cov>1.9875e−8，122>1.59e−8；relative4/5与rank12无变，119/120原实测不变。
+
+- **Run115终态** — [官方取消及原末记录](../notes/2026-11-29-run115-nonplanar-counterdwells-official-terminal.json)：15/18阶段，level2三家Gram约4.736/4.638/5.231仍失败；15–17、冻结终网与child退出未知。
