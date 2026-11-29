@@ -1,0 +1,30 @@
+{
+  "additional_check_sizes": [
+    3e-7,
+    1e-7,
+    3e-8
+  ],
+  "physical_probe_radii": [
+    0.0002,
+    0.00005
+  ],
+  "maximum_basis_rank": 24,
+  "physical_slack_fractions": [
+    0,
+    0.125,
+    0.5,
+    1
+  ],
+  "trust_factors": [
+    1,
+    0.25
+  ],
+  "physical_backtracks": [
+    1,
+    0.5,
+    0.25,
+    0.125,
+    0.0625,
+    0.015625
+  ]
+}
