@@ -1,15 +1,14 @@
 {
-  "message": "ISP: extend original shifted-root escape to analytic inputs and preselected moving-row output costs",
-  "parentCommit": "495e79841bc6f1240b5d2edfa3d575e725a87ed3",
+  "message": "ISP: retain the exact double-difference scheme at a degree-three zero vertex with zero first moment",
+  "parentCommit": "6c28df16d3fcb68352cead02cd99603b4c9db13b",
   "rulesGitBlobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
   },
   "allowedPaths": [
-    "topics/invariant-subspace-problem/results/R267-appendix-analytic-image-shifted-roots-and-preselected-moving-row-output-cost.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-topic-metadata-size-1043-8542.json",
-    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-analytic-image-output-cost-3340-8542.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-analytic-image-output-cost-3340-8542.md",
+    "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-moment-double-difference-classification.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-zero-degree-three-double-difference-3345-8542.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-zero-degree-three-double-difference-3345-8542.md",
     "topics/invariant-subspace-problem/HANDOFF.md",
     "topics/invariant-subspace-problem/open.md",
     "topics/invariant-subspace-problem/results.md",
