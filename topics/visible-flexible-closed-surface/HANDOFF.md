@@ -28,7 +28,7 @@ R365已付全法管、反射六jet、整Γ同g内袖及原中央/真臂预算；
 
 官方两个独立g37adc/c730的run46315510436已完，三个旧父全SHA同；原生40761a0e/130b6669六网各降（c60d303f）。非零96三层几何仍各剩166/32径片，回执0bc01c45/26b6c440，退出1；.219/.186只覆盖已付部分，不冒全域。geometry_rows从实际旧回执只展开未决双子；新runner先重生真场及旧检查点。curvature_residual用准确切向相减降低法曲率包裹。
 
-下一torus workflow正准备：两case续96未决几何，只有pairs运行chart_continue_ci（a8c097ed）、非单位材料钟91f0f997与面积/容量墙75b99718；第三阶段最终六网缩步还须实测积分交集，代理正在修这一具体末门。新CPU当次目标必须独立绑，不冒历史a3da身份。
+新torus run46322137247已运行：workflow22f08e16、trigger5af0b0dd，两个case从真实旧分区再付5层未决几何，仅pairs接真实chart三阶段。stage3最后六网缩步已加入三积分交集（f16092ff/10daf205），恢复代理逐行核过；仅257×145数值积分。新CPU目标独立绑，不冒a3da。
 
 ## 3. 上行冠及R262实物
 
@@ -44,6 +44,6 @@ R366上行零样条三STL已实际交付，每3280684B、属一、3601同固定�
 
 22:55执行环境再次不可用。此前终端本地b5ae9680的pull/push未得到完成回执，且新源远端404确认未发布；其科学源已由独有API提交补齐，H/log/workflow由根补齐。若旧/tmp工作树恢复，不把这份已重复的未推本地提交盲推覆盖新H；先保留稿并比远端实际文件，正常rebase解决。没有强推或改写已推提交。可用终端副本原在/tmp/visible-3f95-clones，持久源/小档在/workspace/scratch/3f95e8cefdcd；勿动他人副本。
 
-至少每小时双库literal pull --rebase，并在每次核公根/私根/题README差异；变则只读差异即时遵，提交号记H/归档。根最近已读终端公22:39:53为32d416b150f69a2f56c070fcbdd077c22dc96fc9；私22:32:57为d6e37e532313d1597a8a391298ad7ec062ec0196。所有旧读SHA见[终端记录](notes/2026-11-29-3f95-terminal-pulls.md)与[完成CI真pull](notes/2026-11-29-3f95-completed-runs-literal-pulls.md)。新科学CI入口也真实拉双库，完毕读其五SHA。22:58 API重核三blob不变，未冒literal pull：公99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、私1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、题e2318baaa5a03c730200c26500ea2ddea7de7615。
+至少每小时双库literal pull --rebase，核公根/私根/题README差异；变则只读差异即时遵并记已读SHA。**最新实际run46322479324/job141533572467：公23:17:30为3636f7578379991aca1f105a06107faaec9bc01d，私23:17:55为82a207b436b93a74e919509361b0297563bd9b1c。** 两次diff无变、根直接读五SHA；最后QUEUE匹配因runner无rg退出127，不影响此前已完成pull/diff。根随后按该私SHA直接读QUEUE，仍本会话进行中；workflow已改可用python3（0eaf8cc1），不为此重复科学计算。下次最迟00:17 UTC双库更新。全部旧读SHA见[终端记录](notes/2026-11-29-3f95-terminal-pulls.md)、[完成CI真pull](notes/2026-11-29-3f95-completed-runs-literal-pulls.md)和前H。三规则blob不变：公99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、私1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、题e2318baaa5a03c730200c26500ea2ddea7de7615。
 
 令牌只瞬时命令，不进文件/日志/提交；终端可用就git push，非快进立刻pull --rebase再推至成功。执行器断开按根§8仅小文本API，409重读重施，不伪称rebase。H<10KB、md<100KB、topic<200MB；不写根LOG；可重算数组/网格/长回执不入Git/LFS/Release/Actions artifact，图系数也不冒参数。共享workflow用途记课题log。根§16新代理显式gpt-6.2-astra/ultra。
