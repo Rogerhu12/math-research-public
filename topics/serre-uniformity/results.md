@@ -234,3 +234,5 @@
 - **原Lang三投影、规范Beta原函数及同一d末导数（已证明）**：[R1398](results/R1398-original-Lang-projections-Fermat-polynomials-and-terminal-derivatives.md)：原三投影全部降到β³−α³=2v，两个非平凡f_j=C_vα^(3k)I_j(β/α)为显式截断Beta多项式；两真±Q的阶3−j/j和γ相位全部单位。原h=p−2−3d下D^(h−1)f₁=−(c*/δ)β^p、f₂=−(c*/δ)α^p，D^h两者零；这是同一原d的确切末值。规范I_j′和一阶源已付，仍须d≤1，不由端点一/二阶零推最高导阶。
 
 - **原退化重数的改进统一上界（已证明）**：[R1399](results/R1399-original-Pade-two-residues-and-uniform-defect-bound.md)：原d统一改进为d≤⌊(N+1)/3⌋；d≥1时既约分母次数T≥(2N−1)/3。原B′=G/q³与wBdt=−3d(uR)/2在每个普通单极给两独立留数，迫Z=V−H于两提升皆零；x0两端真双极、E重根/分母重极/x1分歧/∞二阶零完整计数，得T≤1+2degE、degE=2T−N。未付d≤1，继续更高约束。
+
+- **同一相邻分母的近线性本原剩余斜率下界（已证明）**：[R1400](results/R1400-original-adjacent-primitive-prime-slopes-on-cyclic-Fermat-quotients.md)：原c1、m=(p+1)/3的同一B_m，所有完全splitH且q≡1modp的已标记非零剩余线，每线总e_q logq≪p√logp；本原质量≫p²迫≫p/√logp条不同线和不同本原q。每条μp对角子群真在H下降；同一Fermat商上D=2x*∞、t≈p/√logp的RR核截面在真实P非零，整minor系数及全部非p尾给整线界。零向量O(p)另扣，所有域/属零商/位选择含；无反向个数上界，不排c1。

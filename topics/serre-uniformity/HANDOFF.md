@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：495bba1f8d819b58eee355334c9752bab08c74c0**（2026-11-29 16:21:02 UTC；终端 unavailable，远端compare核两README无变化；最后已核真实pull为ec9fbdab1bd3e28535d449cb9357b79d5f11d2bf，14:51:43Z）。每次pull检查diff，至少每小时；恢复终端立即真实pull。
+**公开两README已读提交：55859872a343702d2ced42756a6d0d7cb8fed526**（2026-11-29 16:30:47 UTC；终端 unavailable，远端compare核两README无变化；最后已核真实pull为ec9fbdab1bd3e28535d449cb9357b79d5f11d2bf，14:51:43Z）。每次pull检查diff，至少每小时；恢复终端立即真实pull。
 
 CLI目录serre-live-20261129c为浅层partial/cone/sparse-index，仅results和根层；notes/旧史按需取。15:04起终端unavailable（15:52:17再核，整点真实pull受阻），按根规8小文本API发布；本地4a0b1f9a须在恢复时先保全，再真实pull核整课题，重复只能处理自身提交。此前满盘/断连恢复全过程沿归档log。root独占main；仅文本/git/metadata本地运行，数学只公开Actions；新代理gpt-6.2-astra/ultra，禁force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-Lang-projections.md)、[最新open前态](open-archive-2026-11-29-before-Lang-projections.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-cyclic-Fermat-slopes.md)、[最新open前态](open-archive-2026-11-29-before-cyclic-Fermat-slopes.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -28,7 +28,9 @@ R1390/91：原与固定两列均有全L定义的负二同源μ^σμ=−2；辅�
 
 [R1393](results/R1393-original-singleton-ordinary-witnesses-and-equal-index-class.md)：原q=(11,11,23,47)有参考普通迹平方判别式−d基本、类数1，故同迹唯一j；真模3排有限惯性、模p Tate迹排乘性，立方双射迫nG=±G。原生成元在四位确切阶(12,12,24,48)已逐步手算，故所有大素指数的原素指标r≡±1模各阶。同指标r=p、p≡5mod6只容负号，四域全部p≡5mod12支已排；d67/163更须p≡−1mod24/48。r≠p只限r；fine模六ε=−1不允许再删负号。
 
-[R1396](results/R1396-original-adjacent-primitive-divisors-and-two-global-roots.md)：四固定同指标c1，m=(p+1)/3的原B_m除“完全分裂于H且q≡1modp”外总加权质量仅O_d(p)；每个e_q logq≪_d p^(3/2)。原两全局根U,V真独立，六标记根精确秩二；局部同深、q=p补一层及固定坏位均保。David给全质量∼ĥ(G)m²，严格扣非本原后仍≫p²，故至少≫√p个满足三条件的本原q。无相反ω(B_m)上界，c1及其余标量未排。
+R1396原c1在m=(p+1)/3的B_m：除“完全splitH且q≡1modp”外总质量O(p)，本原质量≫p²。六根真秩二、q=p补一层/固定坏位/David与全部非本原扣除沿原文；逐q的p^(3/2)界被R1400的整线界加强。
+
+[R1400](results/R1400-original-adjacent-primitive-prime-slopes-on-cyclic-Fermat-quotients.md)：原c1、m=(p+1)/3的同一B_m，所有完全splitH且q≡1modp的已标记非零剩余线，每线总e_q logq≪p√logp；本原质量≫p²迫≫p/√logp条不同线和不同本原q。每条μp对角子群真在H下降；同一Fermat商上D=2x*∞、t≈p/√logp的RR核截面在真实P非零，整minor系数及全部非p尾给整线界。零向量O(p)另扣，所有域/属零商/位选择含；无反向个数上界，不排c1。
 
 ## O1：原两jet及真实p进位
 
@@ -38,7 +40,7 @@ R1380/82原三挠交叉、Norm_[2]Ψ、非对角盖和两带权迹全式见原�
 
 R1385原Ψ群A_p、∞惯性C_p⋊C_m/下跳m+1，全部p条E[3]仅diag；原π^*T/f^*T独立。真实h=η⁻¹六盖完整群μ₆^(p−1)⋊A_p，split由精确Kummer度与∏h_i=1模型给出。全部0/∞惯性及原两Cartier行沿原文/前态，群不可约不代非零。
 
-当前：R1398已发cd16d36f；R1399登记。O1续实际Lang/Fermat末导数与d界；O2续相邻本原质量及未排标量；global续同KS下Bol源与∞行。O0–O6仍OPEN。
+当前：R1399已发18bdfd7f；R1400登记，R1401根号d界候选待核推。O1续实际Lang/Fermat末导数与d界；O2续相邻本原质量及未排标量；global续同KS下Bol源与∞行。O0–O6仍OPEN。
 
 R1392：原a/b的光滑(2,2)式J和两条p导链给全平移张量秩2p−2−6d；同一apolar算子f↦𝒟_J(Jf)核维恰2+6d。三项矩阵、原常数及全部边界沿原文/本次逐字前态；e/K₄同零恰核维≥14，仍须≤8。
 
@@ -46,7 +48,7 @@ R1395：同一原e/K₄已精确校准为H_k、S=ΣH_jH_(j+k)/j；Dixon全pth差
 
 R1398原三Lang投影的Fermat/Beta全式和两±Q首项相位见原文；h=p−2−3d时D^(h−1)f₁/₂准确为−(c*/δ)β^p/α^p，D^h皆零，仍读同一原d。规范I_j′及一阶源已付，端点1/2阶零不代最高导阶。
 
-[R1399](results/R1399-original-Pade-two-residues-and-uniform-defect-bound.md)：原d统一改进为d≤⌊(N+1)/3⌋；d≥1时既约分母次数T≥(2N−1)/3。原B′=G/q³与wBdt=−3d(uR)/2在每个普通单极给两独立留数，迫Z=V−H于两提升皆零；x0两端真双极、E重根/分母重极/x1分歧/∞二阶零完整计数，得T≤1+2degE、degE=2T−N。未付d≤1，继续更高约束。
+R1399原两留数给d≤⌊(N+1)/3⌋、d≥1时3T≥2N−1；原Z的两端双极、所有E重根/分母重极/x1分歧/∞零全预算在原文及本次逐字前态，d≤1仍待。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 

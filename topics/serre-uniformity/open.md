@@ -26,13 +26,15 @@ R1381/83/84/86/87原c1的独立点、各深同源层、末未歧p除点及最深
 
 [半对数/PF方法范围札记](notes/2026-11-29-original-half-log-Picard-Fuchs-scope.md)：同一t²=1+A⁻³的t0真实支给tᵖΦ的三次/一次比68/216或60/216，原Legendre齐次式须77/216；原Φ不是其解。更一般，在t1至少一上点的e素于p的有限可分域中，任何齐次解均为P_n乘Lᵖ，因为独立解会使dt/((1−t²)P_n²)精确而留数−e/2非零。原二/三次标记塔满足该假设。只排独立二解法；两个实际必要约束的共同零仍待。
 
-[R1388](results/R1388-original-quartic-Hilbert-double-Frey-and-independent-large-images.md)、[R1389](results/R1389-original-Hilbert-target-elliptic-realization-and-oriented-two-torsion.md)：四固定M_d全部奇指标在L给两真实混合3型Frey；有限有理Hilbert目标经Varma/Blasius QC2实现S外好非CM椭圆。联合SL₂²仍在旧CM核、b(u)²仅L素理想密度；实际二邻保有向二挠并给有效S单位有限目标。全部模型、局部尺度与量词在原文及本次逐字前态；r1真目标仍存，未排大指标。
+R1388/89在固定L的两混合3型Frey经Hilbert降层与Varma/Blasius QC2给有限非CM椭圆目标；联合SL₂²、L素理想密度、定向二挠和有效S单位范围在原文及[本次逐字前态](open-archive-2026-11-29-before-cyclic-Fermat-slopes.md)。r1存活，密度不排大指标。
 
 R1390/91：原及固定目标的实际同源经辅助ℓ满像锁原始度2m²，取全L的负二中心μ^σμ=−2。惰性a_w=2Q−2b²、Q<p²/8可整迹提升，Res端代数Q√−2；所有定向二挠、T_*平方类、整化/有限S扭和量词保存在原文及[本次逐字前态](open-archive-2026-11-29-before-Lang-projections.md)。r1实际存活，未排大指标。
 
 [R1393](results/R1393-original-singleton-ordinary-witnesses-and-equal-index-class.md)：原q=(11,11,23,47)有参考普通迹平方判别式−d基本、类数1，故同迹唯一j；真模3排有限惯性、模p Tate迹排乘性，立方双射迫nG=±G。原生成元在四位确切阶(12,12,24,48)已逐步手算，故所有大素指数的原素指标r≡±1模各阶。同指标r=p、p≡5mod6只容负号，四域全部p≡5mod12支已排；d67/163更须p≡−1mod24/48。r≠p只限r；fine模六ε=−1不允许再删负号。
 
-[R1396](results/R1396-original-adjacent-primitive-divisors-and-two-global-roots.md)：四固定同指标c1，m=(p+1)/3的原B_m除“完全分裂于H且q≡1modp”外总加权质量仅O_d(p)；每个e_q logq≪_d p^(3/2)。原两全局根U,V真独立，六标记根精确秩二；局部同深、q=p补一层及固定坏位均保。David给全质量∼ĥ(G)m²，严格扣非本原后仍≫p²，故至少≫√p个满足三条件的本原q。无相反ω(B_m)上界，c1及其余标量未排。
+R1396原c1在m=(p+1)/3的B_m：除“完全splitH且q≡1modp”外总质量O(p)，本原质量≫p²。六根真秩二、q=p补一层/固定坏位/David与全部非本原扣除沿原文及[本次逐字前态](open-archive-2026-11-29-before-cyclic-Fermat-slopes.md)；逐q的p^(3/2)界由R1400整线界加强。
+
+[R1400](results/R1400-original-adjacent-primitive-prime-slopes-on-cyclic-Fermat-quotients.md)：原c1、m=(p+1)/3的同一B_m，所有完全splitH且q≡1modp的已标记非零剩余线，每线总e_q logq≪p√logp；本原质量≫p²迫≫p/√logp条不同线和不同本原q。每条μp对角子群真在H下降；同一Fermat商上D=2x*∞、t≈p/√logp的RR核截面在真实P非零，整minor系数及全部非p尾给整线界。零向量O(p)另扣，所有域/属零商/位选择含；无反向个数上界，不排c1。
 
 ## O1：原两jet及真实p进位
 
