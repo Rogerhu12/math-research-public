@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** ce8ecf4bc327eeb188a9cf4448c1b3a28dfe075b（2026-11-29T21:37:30.442118+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** 7df289b8aabcc81755c34bed99d212af9276da34（2026-11-29T21:42:12.069360+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE本会话进行中；21:33真实部分clone/pull，根README未变且状态相符。私库来源与回执不入公库。
-- **执行环境：** 20:53终端断开/tmp重置，20:57真实部分重clone/pull恢复；结论/源码保已push提交与原blob，数学不重跑。
+- **执行环境：** 21:40临时终端目录重置，21:40:51真实部分重clone/pull恢复；已push结论/原blob与run全保，数学不重跑。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-Uzero-eight-first-3841-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-kappa-C51-cover-3842-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [旧compact E1错链](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)撤回及逐页标记保；W原链/十三单位、Haar/R271独立。新[三篇已刊ρ0负号更正](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-rho-zero-recovery-sign-correction.md)：3745/3755/3785同步修订；完整L0/L2误差保，J6/外围零边结论不变，六式按正确R恢复，0执行。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5仅Cat3/dimW4/y∉W；rankH4余211/1⁴。单半整闭、全n0付f；κ0新全14已返C51待记；211Z2−6三图闭/U非零node-cusp开；λ=−μ付h。[2+2 U0完整八原/全eta域FIRST登记](notes/2026-11-29-unit-four-unique-two-pair-equal-internal-edges-eight-original-entire-eta-fields-first-8542-input.md)：f8fd2ac3，120s/1GiB；定义只eta Laurent/全部原节点与矩N，固定八标签和全真实分母纤维，数学输出待。
+- 外均值5仅Cat3/dimW4/y∉W；rankH4余211/1⁴。单半整闭、全n0付f；211Z2−6三图闭/U非零node-cusp开；λ=−μ付h，U0八原已登记。[κ0新全14实际C51覆盖](notes/2026-11-29-nzero-kappa-zero-whole-fourteen-first-pure-r-C51-cover-8542.md)：run46312905743/job141503141079，1.918653804s/0，2/6达gcd1、14原返B135；仅旧因子84剥成C51，无factor/域；整QQ纤维新输入准备。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭

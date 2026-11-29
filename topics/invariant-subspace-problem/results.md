@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **真实FIRST／κ0全十四原来源普通B135与必要C51闭覆盖** — [2026-11-29-nzero-kappa-zero-whole-fourteen-first-pure-r-C51-cover-8542.md](notes/2026-11-29-nzero-kappa-zero-whole-fourteen-first-pure-r-C51-cover-8542.md)：run46312905743/job141503141079，1.918653804秒/0/RSS52456；0.967902028全14/N逆先成，固定2/6即gcd1，1.838839795两层十四普通返回B135/102项，1.859047927只剥已付84次因子得C51/52项/SHAeaf9d830。无factor/整域或排空，转完整C51新原输入；旧两次历史保。
+
 - **执行前登记／唯一2+2 U0完整八原标量和全部eta常数域FIRST** — [2026-11-29-unit-four-unique-two-pair-equal-internal-edges-eight-original-entire-eta-fields-first-8542-input.md](notes/2026-11-29-unit-four-unique-two-pair-equal-internal-edges-eight-original-entire-eta-fields-first-8542-input.md)：源52f7e36e/26909B/SHAf8fd2ac3，input f0e66a49/12588B/SHA9cce07d0；全四真节点、两个权根、同邻值三矩及原N零点先正乘形成，定义仅eta Laurent；固定八标签QQ(eta)[rho]泛gcd与实际分母覆盖、全部QQ因子/原重数/同八源整域及普通返回，120s/1GiB/外135，0数学预运行。
 
 - **纯证明／211 Z=2,−6 简单根节点真三jet普通左逆与亏格二整闭** — [R150-appendix-unit211-Z-two-minus-six-simple-root-node-transverse-jets-and-entire-genus-two-exclusion.md](results/R150-appendix-unit211-Z-two-minus-six-simple-root-node-transverse-jets-and-entire-genus-two-exclusion.md)：固定六核列[wT,xwT,wS,xwS,pT,pS]全QQ2伴随逆，模13整双根及模11余4阶det4；原Hermite明确运输恢复α/β/γ，给[qT,q′T,q′S]普通左逆，有限Nakayama保持真实node局部环，Z两jet再付同构，pa2矛盾。保∞/厚度；仍开U非零node与cusp，0执行。
