@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [第一 NV 头的倒 u 首一二次与三角八元原模型](results/R150-appendix-unit211-W-b0-f-zero-first-NV-factor-inverse-u-monic-two-eight-generator-original-model.md)：未知u²头整支保留；全部权/Gram/t恢复及qλ/qv原标签显示，新W+三均值全32列来源。
+
 - [高叶首次缺位的真实标量运输与全部常数速率](results/R267-appendix-actual-scalar-high-leaf-transport-and-all-rate-complex-schur-root-columns.md)：所有重复/拆分、根级数阶数、借位及全尾均支付；m≤(3−ε)q 的所有δ速率和同列复Schur根列发散。
 
 - [先于所有 Schur 选择的统一极小常数与原平方族](results/R267-appendix-prior-universal-small-constant-selection-against-all-schur-dampings.md)：同一预选δ覆盖所有保持原循环列的Schur阻尼；任意m增长，根列发散而平方强星趋原C。
