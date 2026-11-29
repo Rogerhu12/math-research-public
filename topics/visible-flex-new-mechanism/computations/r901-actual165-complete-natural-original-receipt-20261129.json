@@ -1,0 +1,49 @@
+{
+  "run_id": 46295475137,
+  "job_id": 141448352425,
+  "head_sha": "ba9071e077aa0c14fb3a3dbd9f185b9855a3e0dd",
+  "full_natural_completion": "2026-11-29 18:37:17 UTC",
+  "first_complete_log_fetched_once": {
+    "path": "topics/visible-flex-new-mechanism/computations/r901-actual165-first-complete-natural-log-20261129.log",
+    "blob": "5448d124d31b4cf705f41e539c2d07ad49d0afe3",
+    "bytes": 687073,
+    "sha256": "ae74445a25681153bb7f89fa11e09cef09a8dbae58a3291db98982953846b638"
+  },
+  "original_request": {
+    "path": "topics/visible-flex-new-mechanism/computations/request-r901-complete-deeper-stationary-and-active-material-world-20261129.json",
+    "blob": "f21034ed940fb9e5bb511a3f1741a6e8254e4320",
+    "bytes": 34047,
+    "sha256": "93b747fb1967ad359fb9db3a6dd13c7c26ef63e4464bc52174d3443fa4edc76e"
+  },
+  "literal_complete_terminal": {
+    "path": "topics/visible-flex-new-mechanism/computations/r901-actual165-complete-deeper-stationary-and-active-material-return-20261129.json",
+    "blob": "e72dd37ef84bb97d06f1b9de632b9cfd71f5ac17",
+    "bytes": 163813,
+    "sha256": "dcd3c602cbf5987fec88d59849b488cc778788bddbfd84769081d803aa126682"
+  },
+  "complete_official_artifact_metadata": {
+    "artifacts": [
+      {
+        "id": 15324416649,
+        "name": "r901-deeper-marked-shell-and-complete-physical-state-46295475137-1",
+        "size_in_bytes": 11997497080,
+        "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15324416649",
+        "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15324416649/zip",
+        "expired": false,
+        "created_at": "2026-11-29T18:37:15Z",
+        "expires_at": "2026-12-29T18:36:24Z",
+        "updated_at": "2026-11-29T18:37:15Z",
+        "digest": "sha256:f233f230df2ac7c101eec2cc2c2b07aee5fe4cd8b134f65154a1c89cd581a44b",
+        "workflow_run": {
+          "id": 46295475137,
+          "repository_id": 1457408986,
+          "head_repository_id": 1457408986,
+          "head_branch": "main",
+          "head_sha": "ba9071e077aa0c14fb3a3dbd9f185b9855a3e0dd"
+        }
+      }
+    ]
+  },
+  "new_scientific_evaluations_for_this_publication": 0,
+  "continuous_shell_certified": false
+}
