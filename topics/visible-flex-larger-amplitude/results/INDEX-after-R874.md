@@ -441,3 +441,5 @@
 - **R978** — [宏观同场整低equator两行与完整端周期](R978-two-exact-rows-across-the-whole-low-equatorial-strip-periodic-ends-and-the-moving-face-on-one-macroscopic-shell.md)：完整端柱/底面全g、reach>.05与三几何比例；终xx deficit>.45，全肩未付。
 
 - **R979** — [两真正驻留上的12行局部几何响应](R979-twelve-local-gram-and-arclength-slope-observations-on-the-two-marked-positive-dwells.md)：三标签mixed/angular及各真实l斜率rank12；八独立系数行只有六维scalar势，局部邻域不替全域。
+
+- **R979更正** — 同原稿末节：完整R942 turn的1/2支付链替旧2/3解析字段，121四锚cov>1.9875e−8，122>1.59e−8；relative4/5与rank12无变，119/120原实测不变。

@@ -159,3 +159,9 @@ R978原稿付整低equator两行、完整端periods及同一实际闭面几何�
 R979给实际12行局部rank：6维degree11 clamped势通过W=AJ′−A′J的五双零与域外实根证明mixed+其l斜率6×6可逆，pure angular slope再给angular+其l斜率6×6；gll=1及其l导恒真。root核实际120/08 inner0/outer5的真3标签及A>.56/2.00，不把数值witness冒全域区间证书。新曲四锚covariance另有原界4/5；完整场仍需求解。
 
 本条公共Actions真实CLI pull于2026-11-29T16:21:45.854433+00:00至a787526992d005922466aa90e2db6ece99e3575c后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R979-correct-absolute-analytic-floors — Astra-larger-e4e2a2bf-20261126
+
+R979相对4/5与rank12证明不变。root按R942真实source（position c752eba57e5d8996dc8be6d77b0ec5be1e2683ac、arc 1a1092df08a1ceedd1b8b0f46a11cd8f9bb3f2ca）确认其直接取R905父而非R932已缩父；原.0002/1.59e−7经R942、R950、R971各1/2得.000025/1.9875e−8，R974曲锚得(14/15)·.000025/1.59e−8。旧119 whole字段误沿R932的2/3并向后继传播；实际返回与冻结源保持。prepared121/122已据此改解析诊断并重绑全身份，尚未启动。
+
+本条公共Actions真实CLI pull于2026-11-29T16:39:24.442265+00:00至c1c67b319f1ff1ac9e05910d11350b59158be8ed后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
