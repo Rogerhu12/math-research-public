@@ -232,3 +232,7 @@ source 86535e20039ca1e87086c926286cc2adbd9b7a47，run [46264245823](https://gith
 ### 2026-11-29 13:12:35 UTC — R1078 §43
 
 原两曲真六单位覆盖给6A_e=(a₇−[s]−[s]⁻¹)A₀，负支运输保χ₋₄(7)=−1。第一次可逐支，后续稳定子不再传递，故原坏至两条深路径的桥仍开放；非零路径不会自行变成原二次矩非零。 全文[7处首次整球面与不能省略的深路径桥](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)；单结论即推。API已读公开93e50bd86b107036d97db6a6c951f894b44574ad、私库4b2fbc14124127c626a7684c991f8003d9203b68，四README/QUEUE同；实际pull仍因执行器中断待补。
+
+### 2026-11-29 13:16:35 UTC — R295 §64
+
+真实有限平坦循环核和对称线性化给半窗准确π指标。原J′消失使真正双Euler原函数整dagger，含零角另一端残数；同一负端单位留数、物理热阶乘及完整有号Cartan向量严格给c′非零时3m+O、零时≥5m−O的q^m−1 jet判据。未用非零首值替代高jet。 [全文](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。单结论推送；API公开2219b6abdc819092710fa7382c04c2821c55cde0、私库1402627a317b45ccd3da528a13e9edec4e96b6f1，四README/QUEUE同，实际pull缺口仍待执行器恢复。

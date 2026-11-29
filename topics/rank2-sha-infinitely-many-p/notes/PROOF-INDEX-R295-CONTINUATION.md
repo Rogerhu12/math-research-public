@@ -181,3 +181,7 @@
 ### R295 §63：真 Weyl–Cartan 整格与指定矩阵元非零
 
 **已证明。** 规范Weyl完整Gauss和构造严格T正则减平凡表示，有限平坦分布代数证明整性。原六阶水平项给−7特征本位单位；在明确无穷惰性射线上，保完整68标记的CM Artin回返给原−1特征矩阵元在特征零非零。未将跨位单位当成本位单位，亦未付其与原J′/第二留数的桥。 [完整证明](../results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
+
+### R295 §64：原有限Cartan半窗、双原函数与同一负端高jet
+
+**已证明。** 真实有限平坦循环核和对称线性化给半窗准确π指标。原J′消失使真正双Euler原函数整dagger，含零角另一端残数；同一负端单位留数、物理热阶乘及完整有号Cartan向量严格给c′非零时3m+O、零时≥5m−O的q^m−1 jet判据。未用非零首值替代高jet。 [完整证明](../results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。

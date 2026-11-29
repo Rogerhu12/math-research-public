@@ -7,12 +7,12 @@
 固定 E/Q、rank≥2、无穷不同 p 的通常全 Sha[p∞] 有限；固定有限族联合无穷可用鸽巢。有限 p、变曲线或条件接口均非完成。root 独占 refs/H/open/log/index；每结论即推，非FF或 cannot-lock-ref 立即实际 pull --rebase、核 README 差异、再推至成功，禁 force。两库每推前且至少每小时实际 pull；新规则只读 diff 立即执行，已读提交记此。已登记不重做。令牌只在命令行/进程，不入文件、提交或 API。
 根12无额外审批门；根16新代理须 gpt-6.2-astra/ultra。**数学执行仅公开 Actions：4CPU/16GB/6h，账户≤20并发**；本地仅文本、哈希、语法。根15不存可重算输出、log、矩阵，仅源/参数/run/hash。H<10KB、每MD<100KB、topic<200MB。
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
-[此前完整H](notes/2026-11-29-handoff-before-native-v22-production.md)逐字保至R295§63/R1077§47/R1078§37/R1079§2和v22软件PASS及全部归档链；[此前完整open](open-before-full-f-and-horizontal-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
+[此前完整H](notes/2026-11-29-handoff-before-hermitian-jets.md)逐字保至R295§63/R1077§47/R1078§43/R1079§2、v22真实软件PASS与已保存生产及全部归档链；[此前完整open](open-before-full-f-and-horizontal-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。
 
 - 最新实际pull --rebase：公开10:50:32 UTC/main 72f26fb1f34a4eacf4ac7343b299cad6ae9a6b4a（2026-11-29），私库10:49:59 UTC/main 5b3971e6ada92c79b93ac6153ab834f550081530（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 **10:55 UTC起执行环境不可用**，所有exec均直接失败，未进行本地Git/数学执行。11:49:59起每小时实际pull要求存在客观缺口；API检查绝不计作pull。根README第8条允许仅GitHub集成可用时提交<100KB小文本，故依该备用通道逐条保存证明和H；更新main只用新父提交和expected SHA、force=false。环境恢复立即两库实际pull、只读README差异、核QUEUE并修复tmpfs工作树。
-2026-11-29 13:12:35 UTC备用通道已读公开 93e50bd86b107036d97db6a6c951f894b44574ad、私库 4b2fbc14124127c626a7684c991f8003d9203b68；四README同blob、QUEUE保持。这是API快照，不是实际pull。
+2026-11-29 13:16:35 UTC备用通道已读公开 2219b6abdc819092710fa7382c04c2821c55cde0、私库 1402627a317b45ccd3da528a13e9edec4e96b6f1；四README同blob、QUEUE保持。这是API快照，不是实际pull。
 12:23:27至12:30:57 UTC集成API报rate limit exceeded，12:39:02单次探测恢复，期间未推新结论或派新作业；待推全文先冻结，恢复后逐条提交。
 两库blob:none/sparse-index，不加depth1；refs持久存于rank2-git-persistent-20261129-0827，公开工作树与objects在/dev/shm。恢复时先重建丢失临时对象/工作树、实际两库pull并核README；全部磁盘/断连事故和原草稿位置保于前H及恢复记录。
 已推R295至§56及§§58–63（§57待原稿）、R1077至§47、R1078至§37。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
@@ -30,9 +30,8 @@ R1077已推至§47；真实满导子、两七图、D4双CM及全F驯权保全，
 
 ## 原 S 的独立直接门
 
-R295已推至§56及§§58–63，[完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。原固定S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)、X=x³、s6=1；R303原通常全Selmer给2+corankSha≤2ordJ，J′(0)有理非零即足，无需单位；R300全p-core保同一S。§§8–49及所有禁止替换的原框保此前H。
-[负射线卷](results/R295-original-s-negative-rays-and-integral-sphere-readers.md)§§50–56付原负权周期、同一signed整基参考、全部Hecke回程和Witt球面、真实CM邻点Hasse框、第三位Fermat/联络缺陷，以及全lower权同尺度整除。完整估值与公式逐字在此前H及该卷；该卷已近93KB，不续写。原坏需要排除的增长仍未得到独立上界，首两自动零不重做。
-[固定半权续卷](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)已推§58原代数theta向量、热变换和已除p的U_p；§59真PF局参、固定代数尺度及原Hasse高尾修正。§60真临界盘X/(1+bX^d)及整Gm dagger把原J′非零准确化为C((1−pT)Q_p)≠0，第一留数已由J(0)=0消；全实际分支和原单位槽已付。§61原所有正权给全角B_p∈p、坏Sha给p²，含边界；真实β=1/(4Dλ²)、W²≡1及K_jK_(j+d)=p和首剩余已付。§62真D-theta幂等元给饱和p格；水平单Jordan使Wr模p非零，真[p]=VF下降与统一jet界已付。§63真Weyl整表示及O六阶给−7角本位单位；完整68标记的Artin回返在p≡23(144)、p≡1(119)上给原−1矩阵元特征零非零。尚非本位单位，且与J′/第二留数的桥仍缺。正在核同一截面q^m−1高jets的估值。§57原稿仍待取回。无穷p的指定非零仍未证明。
+R295已推至§56及§§58–64，§57原稿仍待取回；[完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。原S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)，X=x³、s6=1；R303原通常全Selmer给2+corankSha≤2ordJ，故J′特征零非零足够。全p-core及物理θ/平滑保全。§§50–56负权周期、原球面和全lower同尺度整除详旧负射线卷，已近93KB不续写。
+[固定半权续卷](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)§§58–59付原theta/热变换、固定代数PF及全部Hasse高尾；§60同一J′严格等价第二留数c′非零；§61完整carry和真实Jacobi配对，裸p²内容不能另当新首判别。§62饱和有限平坦p格、Wr模p非零与[p]=VF下降；§63真Weyl整T表示，在p≡23(144)、p≡1(119)的无穷射线上原−1矩阵元特征零非零（不冒作本位单位）。§64真C半窗π指标、双原函数及全部残数给同一非零h_g的q^m−1物理jet：c′≠0恰3m+O_p(1)，c′=0则≥5m−O_p(1)。无穷p的c′非零仍未证，继续真实Hermitian第二compact类和单C Gaussian。
 
 ## 固定 E±89 的两条真实源
 

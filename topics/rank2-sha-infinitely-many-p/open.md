@@ -161,3 +161,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1078 §43：7处首次整球面与不能省略的深路径桥
 
 **已证明。** 原两曲真六单位覆盖给6A_e=(a₇−[s]−[s]⁻¹)A₀，负支运输保χ₋₄(7)=−1。第一次可逐支，后续稳定子不再传递，故原坏至两条深路径的桥仍开放；非零路径不会自行变成原二次矩非零。 [完整证明](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。
+
+### R295 §64：原有限Cartan半窗、双原函数与同一负端高jet
+
+**已证明。** 真实有限平坦循环核和对称线性化给半窗准确π指标。原J′消失使真正双Euler原函数整dagger，含零角另一端残数；同一负端单位留数、物理热阶乘及完整有号Cartan向量严格给c′非零时3m+O、零时≥5m−O的q^m−1 jet判据。未用非零首值替代高jet。 [完整证明](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
