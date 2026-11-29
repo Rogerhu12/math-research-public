@@ -11,7 +11,7 @@
 - 私库QUEUE本会话进行中已复核；2026-11-29 06:52:30 UTC真实pull，根规矩无变、状态相符；私有回执不公开。
 - **执行环境：** 公私blob:none与私库稀疏索引已恢复；私库06:02、公库06:28实际pull/规矩无变。06:15元数据150892765B，无超限MD/大件，[小回执](notes/2026-11-29-topic-metadata-size-0615-8542.json)；旧数学不重跑。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/HANDOFF-before-one-flat-source-3120-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/HANDOFF-before-NP-two-head-cover-3125-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -31,7 +31,7 @@
 - S0/Lt0全闭：615次QQ覆盖与全部退化面；9d0c真163.601秒/0，源/回执/旧失败保总定理与归档。
 - 一般LS保(Pf,Pt)非同时零、Δ0的Φ，四值二次/三一次、六投影/四Gram仅必要。自由f/t低NP/jet原身份已成、η余项全保；新9自由变量原N4三个ell缩放短式全返，6ms/359乘/9零差，无mean/W/Phi假设或逆。原失败保档。
 - Delta0/W对ell首项零整支(u=1/2,Q=2)已闭，W0可付u(Q+2)−2；W0整k=−1线已闭，末非约化域原D=0，可付k+1。原完整98/12次覆盖、整域返回及实测源3769e6d6/43393adf均在正文。
-- **W旧闭支/≤616824、b0≤23088保。** e207撤；两NV头、µ0/hatBN全闭及真单位、JN C29/≤174和edaf尾冻保。自由ξ20列/CNP+C7十原模型已刊，首次源未执行。新[六头常数理想CNP替换](results/R150-appendix-unit211-W-b0-f-zero-Gnu-zero-six-heads-sigma-free-quartic-and-exact-constant-ideal-replacement.md)：固定q*全四次给R0/R1；保q−q*=2A3/7，R0以3ellM旧unit替Pe常数、R1−3R0=3mM(1−3κ/ell)No常数，不倒新因子。普通九原+头来源及全厚度保。
+- **W旧闭支/≤616824、b0≤23088保。** e207撤；两NV头/µ0/hatBN及真单位、JN C29/≤174和edaf尾冻保。自由ξ20列/六头桥/CNP+C7保。新[完整NP两σ头原覆盖](results/R150-appendix-unit211-W-b0-f-zero-complete-NP-two-sigma-heads-original-cover-and-CNP-C7-exceptional-head.md)：普通4λPδD²身份付(Be,Bo)=1；CNP/C7组合det=MH_N，H_N整零面未付。其上两头各unit、仍须Re/Ro；16λPmδD原身份付a0，η=a0/σ真首一二次及新重根全保。CNP+C7首源执行前静修，尚0次。
 - **Q=1−u整个原图已闭，全局付u+Q−1。** 全QQ/模根/三整域返回、准确源和冻结失败保总证及归档。
 - **旧D≠0值图等权b=c全闭，仅该图付ell−u；W另付k+2/Q−2。** 824次覆盖及末m半QQ单位保总定理/归档，旧600秒门不重放。
 
