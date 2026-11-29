@@ -3,6 +3,7 @@ import argparse
 import importlib.util
 import json
 import os
+from fractions import Fraction as Q
 from pathlib import Path
 from types import SimpleNamespace
 for name in ("OPENBLAS_NUM_THREADS","OMP_NUM_THREADS","MKL_NUM_THREADS","NUMEXPR_NUM_THREADS"):
@@ -118,6 +119,32 @@ def better(trial,current):
 def rank(obs):
     return max(o["violation"] for o in obs),max(o["gram"] for o in obs)
 
+def native_rounding(family,ports,cut,d,selected):
+    """Propagate the exact-cut coefficient discrepancies to all six bridge jets."""
+    src=load("3f95_short_native_cut_exact_jet")
+    L=d[3]
+    stationary=src.exact_native(family,ports,cut,L,1.,0.,12)
+    amplitude=Q(float(selected["amplitude"])) if selected else Q(0)
+    damped=(src.exact_native(family,ports,cut,L,1.,selected["decay"],12)
+            if selected else stationary)
+    bump=(0,0,0,64,-192,192,-64)
+    sup=[src.bernstein_abs(src.derivative(bump,a))/Q(float(L))**a for a in range(3)]
+    column=stationary["exact_cut_minus_stored_endpoint"]
+    # Both mean components are one projected vector on the original 181
+    # angles. Its norm and either rotating-frame derivative are bounded
+    # by the supremum of position error.
+    result={}
+    for a,b in source.KEY:
+        key=f"{a},{b}"
+        ordinary=Q(stationary["full_compensated_lift_difference"][key])
+        modified=Q(damped["full_compensated_lift_difference"][key])
+        correction=abs(Q(float(d[4])))*sup[a]*(Q(column[f"0,{b}"])+Q(column["0,0"]))
+        result[key]=src.upper((1-amplitude)*ordinary+amplitude*modified+correction)
+    return dict(ordinary=stationary,damped=damped,amplitude=float(amplitude).hex(),
+                bump_lambda=float(d[4]).hex(),complete_six_jet_native_rounding=result,
+                bound_source=source.inc.core.arc.hashfile(Path(src.__file__)),
+                scope="exact original Hermite cut versus the stored inlet coefficients, with the same analytic Gamma, right collar and spline")
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     for k in ("manifest","data","screen","out"):p.add_argument("--"+k,type=Path,required=True)
@@ -173,6 +200,12 @@ def main():
             modal_field=source.inc.core.arc.hashfile(archive)
             modal_state["initial_field_sha"]=modal_field
         source.emit("ascending_actual_modal_trial",target_sha=ident,selected=modal_state,field_sha=modal_field,old=rank(original),new=best)
+    material=native_rounding(fam,ports,row["s0"],d,modal_state)
+    with (o.out/"exact-native-cut.json").open("x") as f:
+        json.dump(material,f,sort_keys=True,allow_nan=False,separators=(",",":"))
+    material_sha=source.inc.core.arc.hashfile(o.out/"exact-native-cut.json")
+    source.emit("ascending_exact_native_coefficient_correction",target_sha=ident,receipt=material_sha,
+                six=material["complete_six_jet_native_rounding"],scope=material["scope"])
     previous=None;records=[];x=None
     for n,m in ((4,4),(8,8)):
         for dat in models:dat["ops"]=tensor(dat["t"],dat["u"],n,m,L)
@@ -206,7 +239,7 @@ def main():
                       field=source.inc.core.arc.hashfile(archive))
             records.append(item);source.emit("ascending_same_g_accepted",target_sha=ident,**item)
     final=[observation(z,physical(z,x)) for z in models]
-    report=dict(target_sha=ident,definition=identity,modal=modal_state,initial=original,final=final,accepted=records,
+    report=dict(target_sha=ident,definition=identity,modal=modal_state,native_cut_correction=material_sha,initial=original,final=final,accepted=records,
                 common_peak_improved=max(q["gram"] for q in final)<max(q["gram"] for q in original),
                 sampled_geometry_feasible=rank(final)[0]==0)
     (o.out/"same-g-receipt.json").write_text(json.dumps(report,separators=(",",":"),allow_nan=False)+"\n")
