@@ -43,8 +43,8 @@ R853同原g的完整上两曲肩/全中/两整帽扇已准确等距且r=.201、�
 <!--run81-compressing-caps-active-sectors-->81 [实测](notes/run81-compressing-caps-active-sectors-46219087531-1.json) 双README真pull 0b6ea4110651abc6c94433f2f898b519d42ebad8
 <!--run64-shared-rim-continuation-->64 [实测](notes/run64-shared-rim-continuation-46200361420-1.json) 双README真pull c83817de132b3cdafbe67ea880dc13892b65cd01
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 5a19d27f21bf2cc213b5df97d4788f30c7281e59
-<!--run82-entire-periodic-temporal-lips-->82 [实测](notes/run82-entire-periodic-temporal-lips-46219235403-1.json) 双README真pull 3a5330dce59e734a378387a14adfd38f1934966f
 <!--run83-global-positive-density-lips-->83 [实测](notes/run83-global-positive-density-lips-46220041059-1.json) 双README真pull 38b3ae1fed7117134c010d9c9b35f100f8877caa
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull b9c544be8f9c56787c8b41c433d783b2f4ec039d
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 02bbb40d300d78c4685c5c58f4aebc3af400b765
 <!--run84-wide-periodic-lip-reach-->84 [实测](notes/run84-wide-periodic-lip-reach-46221177238-1.json) 双README真pull 11ffafa99dadffba4d8dbfc2ddbcc22263005605
+<!--run82-entire-periodic-temporal-lips-->82 [实测](notes/run82-entire-periodic-temporal-lips-46219235403-1.json) 双README真pull b1309e6efec141dc7380794e06fbd171b2803fe5
