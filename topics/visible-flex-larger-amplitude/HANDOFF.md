@@ -42,4 +42,4 @@ R857把全部闭面reach化为两lip连续全主曲率与真偏移n·X>0：真�
 <!--run83-global-positive-density-lips-->83 [实测](notes/run83-global-positive-density-lips-46220041059-1.json) 双README真pull a6e981fa8973fba13e7afbddff9e885daaebd625
 <!--run84-wide-periodic-lip-reach-->84 [实测](notes/run84-wide-periodic-lip-reach-46221177238-1.json) 双README真pull d39fbb7ba5837e1a073f7e3f27cadf6d928f3c63
 <!--run68-joint-periodic-quarters-->68 [实测](notes/run68-joint-periodic-quarters-46203673392-1.json) 双README真pull 69c325fca1cb1c93b5cd82e62f80ad47d0f41d40
-<!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull d5c1eaee28cf8cc49d794930a65c12e7d841df11
+<!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 089d84946ec7464316752130305b754c601c1126
