@@ -748,3 +748,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1076 §7：原负二虚拟单位的镜像和唯一局部轴
 
 原δ^c=ε/δ与类群反射给联合p局部化像精确一维；全Hilbert互反律的两个共轭负号相消，迫该像是两坐标轴之一，原完整几何/Robert行同轴但非零尚未给出 [同编号全文](results/R1076-original-shadow-prym-torsion-and-local-readers.md)。
+
+### R1067 §134：原δ参考的真横向Hilbert商及混合有限坐标
+
+原十二标记秩零单位与§78全算子严格同一；完整双项Hilbert卷积给秩一真Λ₂商，原一次/混合有限坐标与PT的singular坐标分别保留，未得跨p非零 [同编号全文](results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)。
