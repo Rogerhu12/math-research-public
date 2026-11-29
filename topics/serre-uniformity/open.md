@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-virtual-Artin-bound.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-Gaussian-cubic-exclusion.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -18,13 +18,13 @@ R1131–81全部原规范与尺度沿本次前态及索引；原rs h−zab、β�
 
 R1312/14/17/18：全部p>37有K奇分歧⊆二挠k奇分歧。k二次非Q(i)、K⊄k(i)时真实Gaussian负素位≤2²⁰D，f1、ℓ1mod4、非p；好模型非零p倍迹或真负一分母。整j D≥p²/2²²，全j有效D≫p²/(logp)⁴；D<2⁻²²p²时互异负一分母数≫p²/D、logden(j)≫p³logp/D。完整mod16、变化理想基、四次范数/24插值/结果式/lcm沿四原文和本次前态。p1mod3才可加ℓ|D的2p迹及R40补K=i；k=Q/i仍只余K=i、p11mod12，保R21三次差。k=K/实镜像仍开。
 
-[R1320](results/R1320-original-three-Cartan-quotient-and-entangled-discriminant.md)：p1mod3、j=t³∈Q时实际模三射影像D₈，K₃=Q√[−3(t²+12t+144)]。K₃≠K时L=K₃(K*Q√−3)有处处未分歧负号，给ℓ≤128D、ℓ−1mod3的真非零p倍迹；同一模三迹排全部Tate，故任意有理立方j均D≥p²/512，覆盖k=K/实镜像。K₃=K时这两支分别t=12∓3m²，整t迫m∈3Z，仍开。
-
-[R1321](results/R1321-original-projective-four-torsion-sextic-and-entangled-discriminant.md)：p1mod3、整j、k=K=K₃且模四满时，若D奇或v₂(m)≥3（t=12−3m²），原S₄/C₄六次域有非零2p倍真迹且p²≤N𝔩≤2⁹D^(3/2)，故D≥p^(4/3)/64。两个dyadic近CM模型排二处；不把f强降1。剩余偶D相位v₂(m)=2；模四不满迫整Pell (h+1)²−3w²=−2、m=2(h−1)w。实镜像模四满但商号有Q(i)因子，不误套六次域。
+R1320/21：有理立方j的真模3商K₃=Q√[−3(t²+12t+144)]；K₃≠K给任意有理立方j D≥p²/512，排Tate；重合k=K/实镜像分别t=12∓3m²。原S₄/C₄六次域在指定整j相位给有效D≥p^(4/3)/64，保v₂(m)=2和非满mod4整Pell支；不误用实镜像的不同商号。所有条件、三处和二处证明、准确常数沿两原文及本次前态。
 
 [R1324](results/R1324-original-integral-cube-nonsplit-five-and-Fibonacci.md)：X_ns⁺(5)非零整立方j仅20³、255³、(−15)³、(−960)³、(−5280)³、(−640320)³且全CM。故原任意p>37、整立方j实际模5满，五除法域与整p幂塔不交。非整且模5不满时精确5A⁶−Y²=4C^(3p)、den(j)=|C|^(15p)。重合三商两个固定符号覆盖给大p模5/7满，全部有理立方j大p模11满；Faltings无数值阈值，主目标仍开。
 
 [R1325](results/R1325-original-virtual-Artin-witness-and-superquadratic-discriminant.md)：原S₃×C₂虚角色全Euler比较与正常域残数、PY/MV次凸性给p1mod3、k≠K的全部j无条件D≫p^(12/5+η)，η绝对正、常数允许无效，含实镜像。全p的U=∏_(q≥5,3∤v_qj>0)q给p²≪εD^(5/6−2δ+ε)U^(1−4δ+ε)；k=Q迫U≫εp^(6−ε)，U1由q7全排。k=K、整j、满模4且p1mod3或U1，原S₄四循环比较给D≫εp^(2−ε)，全dyadic相位均覆盖。任意非CM有理立方j的k=Q/i亦排空；变化D仍无所需上界。
+
+[R1328](results/R1328-original-Gaussian-two-division-cubic-and-all-phase-five-exclusion.md)：k=Q(i)时K=k、p11mod12，U1迫真实二挠三次层为9导子唯一反圆分三商；π=1+2i在q5为三轮换。同g的CM全μ12迹与原奇a比较，非零差/范数≤22<p，故整条U1支排空。一般三轮换q给p≤16q；固定U支集有p界，且1⊕χ_i对τ的固定残数/MV比较给p≪εU^(1−4δ+ε)、U≫p^(1+η_G)。变化U仍未受上界控制。
 
 ## O1：原两jet及真实p进位
 
@@ -62,7 +62,7 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7和bad Bp−7/good Bp−5时Hankel det−T
 
 [R1154](results/R1154-original-Gaussian-first-profile-and-joint-finite-Gauss-moments.md)/[R1161](results/R1161-original-Gaussian-all-row-Bol-Legendre-transport.md)：原Qν/carry/3Bp−3/8、全good同权Bol/Cartier/有限log与实际差Res_G r_s dlog(Y_c/Y_c′)已付；保其它SS/Y根trace、低偶余核及真实尺度。p1019仅否无条件旁零，不扩扫；∞已排，Hecke不自动保Gaussian余核，跨盘unit不代盘内注入。
 
-R1228/31/35的完整Fay高边界、实际gauge整化与carry沿[逐字前态](open-archive-2026-11-29-before-virtual-Artin-bound.md)。先减ℓ=Δη^(p+1)/(p+1)!才整，Bhat保principal、全部低卷积及高极mixed binom(2p+1,p)；G_(2p−2)=−a/(3β²)。S_reg=I−4Bhat+4(η^(p+1)−η′^(p+1))的末项为p乘真极，不赋I/S_reg/Blo/Bhat为零。实际Bhat=b(Z)−b(Z′)，b′=Z^mL(1/Z)/24、b₀0、deg m及S_reg−I=4Δ(Z^(m+1)−b(Z))已付；Z,Z′∈Fp不预设互负，范数非零不代整个表达式。
+R1228/31/35的完整Fay高边界、实际gauge整化与carry沿[逐字前态](open-archive-2026-11-29-before-Gaussian-cubic-exclusion.md)。先减ℓ=Δη^(p+1)/(p+1)!才整，Bhat保principal、全部低卷积及高极mixed binom(2p+1,p)；G_(2p−2)=−a/(3β²)。S_reg=I−4Bhat+4(η^(p+1)−η′^(p+1))的末项为p乘真极，不赋I/S_reg/Blo/Bhat为零。实际Bhat=b(Z)−b(Z′)，b′=Z^mL(1/Z)/24、b₀0、deg m及S_reg−I=4Δ(Z^(m+1)−b(Z))已付；Z,Z′∈Fp不预设互负，范数非零不代整个表达式。
 
 R1237/39原Teich径向平均隔离I、r±1保平方；gauge保权二w(T+U)。四axis全核κ_p=(37−28(2/p))/4单位，d_m=Δ(L_m−2wF_(m−1))/κ_p是原principal差的严格低层二次读取。双向Lamé相邻矩阵det=(s(s−1))²+4在p3mod4单位，中央d_m=−4λ_(m+1)/5与完整t_s递推保所有低forcing；4t_mλ_(m+1)/5+Σ_3^m v_jλ_j=G_(p−3)(Z−Z′)/2非对角unit。全mask仍为同一Bernoulli-prefix加principal末项的低半和条件；真实端非零尚未同全部观测矛盾，恢复不代排除，低偶例外不删。
 
