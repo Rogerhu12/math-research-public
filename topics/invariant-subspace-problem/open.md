@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-H48-two-norms-first-input-2540-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-sharp-three-quarter-2545-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -129,7 +129,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 [同W首位域与正定来源能量](results/R271-appendix-same-w-first-block-domain-and-positive-schur-source-energy.md)已给Sh∈H iff整个偶块在H，准确费用Γ(u)=sup|〈Ju,JHz〉|²/||Kz||²；原N/Y正则化列的全物理范数不能隐藏该费。W仅付g0∈closure RanK*，续同u的Γ有限性及原1/16输出逆权，不换任意闭包来源。
 
 
-原Haar旧逆/平滑/移根强图零、正根列及字符深L=o(16^(J−2))排除保快照；指定低频primitive统一单位e^(2π+1)不传任意奇倍。任意复权远尾行D_n与x_n→x给尖锐liminf||D_nx_n||/sqrt(|Σb|²+Σ|b|²)≥||x||/2；原carry付K*D0h、纯有限块核≤4/5，未知闭无限全行核未付。新[同F全正系数自适应阻尼](results/R267-appendix-positive-same-block-contractive-damping-and-root-column-divergence.md)：Σλ_p≤1、λ_p≥0（可无限）、g_n(F_n)Ω→Ω，低p≤q/2真实系数≥1/(q+2)；原k1末叶/k3三叶、阶乘/柱/β费全保，整g(F)YΩ→∞，平方仍强*→C且范数≤||C||。包括全部变化m/r/δ与自适应g，未覆盖复系数Schur/异块耦合/独立相位；继续真实同源费用，普通ISP未成。
+原Haar旧逆/平滑/移根强图零、正根列/字符深L=o(16^(J−2))排除保档；指定低频primitive统一单位不传任意奇倍。任意复远尾行D_n与强x_n→x的尖锐来源1/2界及原carry已付。新[纯复块真空核最优3/4](results/R13-appendix-sharp-three-quarter-vacuum-kernel-bound-for-complex-boolean-rows.md)：物理低半层用复对角相似只转单射；真空尾层质量给有效奇m≤1/2、偶m≤1/2+binom(m,m/2)/2^(m+1)，全局3/4等号恰两反向非零权。此不传真实N_j核。全部同F正系数收缩阻尼保Ω时根列发散、平方强*→C已付；复Schur/异块/独立相位及未知闭无限全行核继续，普通ISP未成。
 
 
 [闭平方根的实际gauge分母](results/R12-appendix-regularized-gauge-square-root-actual-flat-denominator.md)已给明确P=RQ与Y，完整C自伴性把PT有界返回PH入原域；奇幂根的R/Q本身也须平坦。继续支付同一未知根的实际GR=RT+Q接口及全C自伴域。R143只有原二阶乘子的该接口，不能把头像反根直接识别为它，也不能把一般平坦源变成分母。
