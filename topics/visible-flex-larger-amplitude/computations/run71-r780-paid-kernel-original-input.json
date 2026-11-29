@@ -1,0 +1,17 @@
+{
+  "schema": "r816-original-r780-paid-kernel-receipt-v1",
+  "repository": "Rogerhu12/math-research-public",
+  "artifact_id": 15284672601,
+  "artifact_name": "visible-r780-paid-46199294994-1",
+  "artifact_bytes": 106371761,
+  "artifact_sha256": "2d55cb1780e49c40b1d51605518f69d3ccd919505d0cc7d50bba3633c22de155",
+  "run_id": 46199294994,
+  "attempt": 1,
+  "job_id": 141147650982,
+  "head_sha": "825d464c41b2b9d06ef8ea39c9c3b6202cf551b4",
+  "naturally_completed_at": "2026-11-28T23:04:07Z",
+  "expected_conclusion": "success",
+  "actual_source_workflow": ".github/workflows/visible-r780-physical-wronskians-and-full-second-order-body-20261128.yml",
+  "purpose": "Read the paid physical Wronskian kernel and material cut normalization of the original R780 calculation for both signed j=2,3 cap lines. The R816 shell solve uses that same integral input without rerunning its upstream expensive science.",
+  "runner_storage": "Input only, read once from the original whole archive in the current Actions job. Nothing is uploaded or split by the consumer; source/member identities and finite physical conclusions alone enter the publication."
+}

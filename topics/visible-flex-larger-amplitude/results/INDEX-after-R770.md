@@ -246,3 +246,7 @@
 ## R819：真实完整负肩材料弦严格排除单恒轴宏观输入
 
 [完整5406B证明](R819-single-core-axis-negative-shoulder-chord-and-relative-Gram-obstruction.md)从整半中央保留的D投影得负肩两端实际距离>.370，而两个原g的同标真材料长<.329；任何保端接合relative Gram>.264，连总端误差.040也排1e−6。只排指定单恒轴组合，不否定完整中央证明或另一个自由位置中心。[72完整29输入/60报告60网原预算未运行保存](../notes/2026-11-29-run72-prepared-but-not-run-after-R819.md)将原workflow放非安装目录，run/PID不存在；73继续真多轴位置控制。
+
+## Run71：一个冻结高度/真实初始g0与完整非对称双帽闭球
+
+[完整任务](../notes/2026-11-29-run71-finite-darboux-and-real-two-cap-spheres.md)保9科学源参、原R780完整已付输入、三族18stage、同一有限场三发展精度及三69相/7真球网。sinθ=.22，最终E/高度/材料标签冻结后只精化实际发展；primary为真实F0 Gram。R817明确该试空间仅正容差搜索，原R680的旧held/reach不授此场，有限凸壳/直径不冒连续δE。23858B/9a382完整包与原22226B请求公开，全部新raw只留本runner。
