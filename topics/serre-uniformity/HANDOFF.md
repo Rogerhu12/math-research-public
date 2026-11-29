@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：c6f4d3108c130f106f6b3c3d0d14a8b7c9105229**（2026-11-29T02:02:23Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：1dfe72e450bdac9511aa0be4ee558a08d2898b98**（2026-11-29T02:03:35Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 会话环境曾失联及磁盘满，已保全候选并将本会话partial clone移至/tmp；原路径仍可用，全部经过沿log。root管main，代理只写candidate；数学程序仅公开Actions，本地只文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，非快进立即rebase重试。
 
@@ -47,6 +47,8 @@ R1271全模2为S3，反圆分三次导子仅1或2且保单位像；纠缠分母�
 [R1287](results/R1287-original-fixed-Legendre-unit-line-and-first-lift.md)：五个固定S3域H中Cl(H)[p]=0；Minkowski给三次域h≤28，实际CM单位用范数/判别式界排全部p>37指数例外。故原有序交比[x_F]=c[x_A]、[1−x_F]=c[1−x_A]，唯一同一c∈Fp贯穿六标记及三p位。真实l(u)=(u^p/σu−1)/p给Tr(z^p l(x))=−Σz^i/i及首提升的精确仿射线；保c=0、b=0和trace退化，不能由模p²同余推出CM。
 
 [R1288](results/R1288-original-fixed-Heegner-Gaussian-disks-and-denominator-Kummer.md)：同一有序Legendre梯度给实际原Cartan粗盘，p≡7(12)的Gaussian只准x̄=1/2及一种quartic twist；除b≠0且Trb=q_p(2)=0外，每个固定d,p至多一粗盘，未排盘内点。c≠0时固定L=H(A[p],√[p]x_A,√[p](1−x_A))约束−1/＋1分母，比例1/p及(3p−2)/p²。c=0且有全裂q=kp+1、3^φ(k)<q<p²时以真4p迹/CM域排；不假设小q总存在。
+
+[R1290](results/R1290-original-first-case-Fermat-tangents-and-third-digit.md)：固定五域原c=0给Fermat切线第二标量c₁，真实p³提升满足一条迹方程；非零b时至多三个剩余值退化。Gaussian须c₁Trb=4Q₂且v_p(j−1728)≥4；Trb=0、Q₂≠0全排。正分母另受固定圆分Kummer筛，c₁=0仍须ℓ≡1(mod p²)或p在Fℓ为p次幂。不由有限盘或分母密度断言全局空。
 
 ## O4：actual格、完整MW和指定CM盘
 
