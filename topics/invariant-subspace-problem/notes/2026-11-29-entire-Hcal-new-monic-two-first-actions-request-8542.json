@@ -1,0 +1,27 @@
+{
+  "number": 3791,
+  "kind": "registered-unique-new-first-mathematical-invocation",
+  "invocation": "ISP-8542-20261129-entire-Hcal-monic-two-original-sixteen-3791-first",
+  "source": "2026-11-29-unit211-h-zero-a-zero-entire-Hcal-new-monic-two-whole-QQ-fields-original-sixteen-first-8542.py",
+  "sourceBlob": "f7c4dff181db47cf6361e4825d9876ec518201b4",
+  "sourceBytes": 42048,
+  "sourceSha256": "5248269d6a3d174de72a556aacab84bd269826fa8541efe0ca82f138cb034804",
+  "input": "2026-11-29-unit211-h-zero-a-zero-entire-Hcal-new-monic-two-whole-QQ-fields-original-sixteen-first-8542-input.md",
+  "inputBlob": "a3c060a139e20a95eb4029226c1eb7b156bad44c",
+  "inputBytes": 20599,
+  "inputSha256": "0ee2c60109e8f771b57955db70a7b905ff35648b6115cf4e3c1010ced8b2b41f",
+  "innerSeconds": 120,
+  "memoryBytes": 1073741824,
+  "outerSeconds": 135,
+  "completeOriginalNames": 16,
+  "newMonicDegree": 2,
+  "finiteColumnCount": "9 * (2 * deg(good-u))",
+  "fixedTargets": [
+    1,
+    "literal-old-geometric-numerator-product^(2*deg(good-u))"
+  ],
+  "mathematicalExecutionsBeforeRegistration": 0,
+  "noPilot": true,
+  "noRetry": true,
+  "oldFrozenTailsRetained": true
+}
