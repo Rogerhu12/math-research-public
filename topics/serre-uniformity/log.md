@@ -343,3 +343,9 @@
 - o1原证/root全文核h0零节点留数、h2N的∞留数−1、各递推分母范围与真实SS平方相位。有限Beta定义只用于degree≤2N，不假有限域正定；中央反射点及独立零节点分别保留。纯纸面，无既有窗口重算。
 - R1257真推6f2d33cb5ccc2377395a69f2c8bdc38958c29a81；非快进立即重试3次pull/README空diff为9d215fc06075377fb650475bc67715d05e897fa2/00:09:02、511f867baf33ff3c21d1b792007a56aef6e34933/00:09:13、316fd64fceefc61f2358771a209af7881d6442d6/00:09:24UTC。主目标OPEN。
 - 本push规则：本地真实pull至 f40219b422ff0c12f8e446e4a257686ce0ddf261（2026-11-29T00:12:16Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1259 实际j商的canonical长除两端公式
+
+- o1原证/root全文核二阶j变换、R根分歧、原Gram的Frob重标、残数端点抵消及反射块行列式。x在Fp且1−x非平方才可认Frob为反射，原B1不是额外SS节点。纯纸面，无窗口扩扫。
+- R1258真推0009fbcdf5977099829661e32a609eee24bfa0c7；非快进/remote ref竞态均立即rebase重试，共4次真实pull/readme空diff：a9d68d564c8bddb6c0c0f7cff93b057ddca8e029/00:11:44、6df3a73ea6e29e09ecef574017620a6667792579/00:11:55、dde13315ab83345460e99542654ee59ae9bb9eea/00:12:06、f40219b422ff0c12f8e446e4a257686ce0ddf261/00:12:16UTC。主目标OPEN。
+- 本push规则：本地真实pull至 269d48c21fd4387c63567c2d47aaf59fa91bf1c7（2026-11-29T00:13:36Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

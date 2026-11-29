@@ -113,6 +113,8 @@ R1221第二PD给redD=A_aT，2n非零Smithunit；actual CM image识别kerT为饱�
 
 [R1258](results/R1258-original-Radau-Beta-moments-and-Frobenius-reflection-weights.md)原节点权w0=Q0^−2、wλ=[3λ²(1−λ)Q′²]^−1的矩s_j=s0(1/3)_j/(5/3)_j至2N，s_2N=−1/4。Jacobi双极留数付每个端点与共振前单位，故实际P(S,T)=m s0·Beta(J_ST)/2。非零反射权vλ平方在Fp但vλ不必在Fp；canonical读数仍保Φ_T(λ)^p，反射与Frob不混同，未宣指定cross单位。
 
+[R1259](results/R1259-original-j-quotient-division-endpoints-and-reflection-blocks.md)实际x=j/1728=4B(1−B)、Q=Q0(1−2B)R(x)，R为次数(N−1)/2的原Jacobi商。正输入T,U的Z=Ue·Ve^p+(1−x)^(m+1)Uo·Vo^p除R得商H，完整canonical G(T,U)=−12m²[H(0)−H(1)]/Q0；原零槽、中央节点及反射二点重数全保。各反射块det单位，混合槽仅在真实Frob交换支消失；不将局部完美或端差形式当指定非零。
+
 ## O5：原固定 Y 的有效断点
 
 R805–930 固定源/全jets/两图/Norm/trace/锚/运行 pins 见[逐字前态](open-archive-2026-11-28-before-exact-Lame-conjugation.md)沿链，不重算。R907原四artifact真404，producer_inputs_pending；不能据摘要重造数组。五目标128→672、E2176九NormΦ/两端格仍需原 producer。未付 real Rcal I_Z³、YP/FM128/634、508主部rank507、P1 c/a、原σ/cY、活跃eη、d/N、nonp/Poincaré/splitting。R870的16ni/1959位d*须合法好约化非零；YL1=0非rank0、UE=dY+2period、End⁰G=F、torus≥g+1、μ3qφ*=0均不删Y。

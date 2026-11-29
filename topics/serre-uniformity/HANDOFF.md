@@ -6,7 +6,7 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：f40219b422ff0c12f8e446e4a257686ce0ddf261**（2026-11-29T00:12:16Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：269d48c21fd4387c63567c2d47aaf59fa91bf1c7**（2026-11-29T00:13:36Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 23:26UTC执行环境失联，候选blob保全，既有公开publisher真pull/rebase/push未改边界；23:37重建blob:none/depth256部分clone并恢复CLI。23:56UTC pull因workspace磁盘满失败，保全未推R1252 patch后仅搬本会话副本到/tmp并保持原路径；候选仍存workspace。所有回执沿log。数学程序仅公开Actions，本地只文本/git/metadata；root管main，代理candidate。新代理gpt-6.2-astra/ultra；每结论即推，非快进立即rebase重试。
 
@@ -57,6 +57,8 @@ R1233原period L=[Y^(n+1)]T/A和真实G±锁两块t+、t−；完整Tλ=dκ/γ²
 [R1257](results/R1257-original-highest-Hecke-source-and-finite-CM-reachability.md)原KS几何/六层尖点规范为2r^(n+1)T与12r^(n+1)T；完整norm与r0返回给N^(m+1)及准确首系数相位。一次θPodd在fine Γ6单射，weight2p给good指数N≤12p检测；a↦a1a双向证明实际Hecke像A≅T*、commutant=A，故实际Q在A_odd、Q²在A_even。wholeMW空间精确A_even T0并保同一两deck；最后CM jet可达仍是待证条件，无半单/全局inert冒称。
 
 [R1258](results/R1258-original-Radau-Beta-moments-and-Frobenius-reflection-weights.md)原节点权w0=Q0^−2、wλ=[3λ²(1−λ)Q′²]^−1的矩s_j=s0(1/3)_j/(5/3)_j至2N，s_2N=−1/4。Jacobi双极留数付每个端点与共振前单位，故实际P(S,T)=m s0·Beta(J_ST)/2。非零反射权vλ平方在Fp但vλ不必在Fp；canonical读数仍保Φ_T(λ)^p，反射与Frob不混同，未宣指定cross单位。
+
+[R1259](results/R1259-original-j-quotient-division-endpoints-and-reflection-blocks.md)实际x=j/1728=4B(1−B)、Q=Q0(1−2B)R(x)，R为次数(N−1)/2的原Jacobi商。正输入T,U的Z=Ue·Ve^p+(1−x)^(m+1)Uo·Vo^p除R得商H，完整canonical G(T,U)=−12m²[H(0)−H(1)]/Q0；原零槽、中央节点及反射二点重数全保。各反射块det单位，混合槽仅在真实Frob交换支消失；不将局部完美或端差形式当指定非零。
 
 ## O3/O5/O6及永久边界
 
