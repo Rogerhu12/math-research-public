@@ -1,0 +1,142 @@
+{
+  "kind": "actual_original_M48_lambda512_incremental_complete_stage_start",
+  "actual_tool_session": 98651,
+  "actual_start_tool_chunk": "660997",
+  "actual_first_start": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-observer-20261129-a/first-original-command-started.json",
+    "sha256": "3bad61b10ea6fc0df26ad900a86b63cfa953807260cf1e3df1f76673f8ffa427",
+    "bytes": 9011
+  },
+  "actual_start_utc": "2026-11-29T04:45:34.757081+00:00",
+  "actual_command_record": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-preparation-20261129-a/command.json",
+    "sha256": "a70c83579921752b4fbddda762208bd404c72a86d823e68d8180a264f37be216",
+    "bytes": 83225
+  },
+  "actual_launch_record": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-preparation-20261129-a/launch.json",
+    "sha256": "5b3da5230dbb0b71347e30bd2bf1f201b0d620d263a88b44ad6813bb17114bc5",
+    "bytes": 2751
+  },
+  "actual_bound_sources_and_inputs_count": 259,
+  "full_binding_map_location": "actual_command_record.source_hashes",
+  "prior_true_accepted_source": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-incremental-full-J-20261129-a/original-prefix/run.json",
+    "sha256": "ab28328112d247e8832ef16cf457609492e6898f6212b25d522bd44342bd56c4",
+    "bytes": 29027
+  },
+  "prior_actual_owner_terminal": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-incremental-full-J-observer-20261129-a/actual-original-command-terminal.json",
+    "sha256": "c62109973a4b9e97aa042f6148bb58f51de363cad49e22fd1e878fd406f74e49",
+    "bytes": 10500
+  },
+  "original_accepted_preparation": {
+    "source": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prepare_incremental_same_mode_ext4_stage.py",
+      "sha256": "ee1db4848f766d44cd5ed945c45c819d01d623da58bfe3b1e816af1ae47007ad",
+      "bytes": 5227
+    },
+    "tool_session": 56765,
+    "terminal_chunk": "d902ec",
+    "actual_returncode": 0
+  },
+  "current_lambda_target": 0.512,
+  "highest_whole_finite_design_accepted_lambda_at_start": 0.256,
+  "modes": 48,
+  "angular": 1536,
+  "complete_initial_header": {
+    "file": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-preparation-20261129-a/literal-initial.npz",
+      "sha256": "76d66c1eb3745ecea11d20a6da3c20296fce453d6147f411ffd380436fe2a0a7",
+      "bytes": 1904298
+    },
+    "nodes": 1717,
+    "states": 145,
+    "parameters": 48,
+    "fields": {
+      "x": {
+        "shape": [
+          1717
+        ],
+        "dtype": "<f8",
+        "C_order_byte_sha256": "894b94b28878f5490b87f25036f8dc091388453dd226e8425a0ac382adafac8a"
+      },
+      "y": {
+        "shape": [
+          145,
+          1717
+        ],
+        "dtype": "<f8",
+        "C_order_byte_sha256": "42ec6ad63b3cedb95d385c4fbe7f4e9b75438432fbdae49c2de161b71d7ed3d8"
+      },
+      "p": {
+        "shape": [
+          48
+        ],
+        "dtype": "<f8",
+        "C_order_byte_sha256": "2f1e359578fa5ead35934fe698f26a9df13e62eb051f32a258c2410dbe046c86"
+      },
+      "pscale": {
+        "shape": [
+          47
+        ],
+        "dtype": "<f8",
+        "C_order_byte_sha256": "3517773c3cd048ff20decbcc0f83edda529ddae92c5c02283f9311e445d2d280"
+      }
+    }
+  },
+  "complete_initializer_identity": {
+    "kind": "original_complete_raw_no_previous_source_branch",
+    "source_run": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-incremental-full-J-20261129-a/original-prefix/run.json",
+      "sha256": "ab28328112d247e8832ef16cf457609492e6898f6212b25d522bd44342bd56c4",
+      "bytes": 29027
+    },
+    "raw": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-preparation-20261129-a/literal-initial.npz",
+      "sha256": "76d66c1eb3745ecea11d20a6da3c20296fce453d6147f411ffd380436fe2a0a7",
+      "bytes": 1904298
+    },
+    "initial_is_accepted_at_target_lambda": false,
+    "source_initializer_before_storage_copy": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-incremental-full-J-20261129-a/original-prefix/inner-00.npz",
+      "sha256": "d83590cedd8c216ce9e9d7e47b57b4e05db5cce04a75095ffdb94d8d98d92876",
+      "bytes": 9697206
+    },
+    "complete_storage_identity": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-preparation-20261129-a/complete-storage-identity.json",
+      "sha256": "3af38270a061758ea48904a42bcbb48eaf1820179e79fc64afb968217fb83113",
+      "bytes": 1690
+    }
+  },
+  "single_anchor_original_complete_raw_branch": true,
+  "same_mode_no_extra_reference_lift_needed_by_original_branch": true,
+  "actual_fresh_prelaunch_observation": {
+    "utc": "2026-11-29T04:45:34.632828+00:00",
+    "observation": 1,
+    "required_RAM_bytes": 1913793930,
+    "required_ext4_free_bytes": 2507128832,
+    "actual_available_RAM_bytes": 3626397696,
+    "actual_ext4_free_bytes": 18344337408,
+    "allowed": true
+  },
+  "actual_original_execution_entry": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/prefix_incremental_complete_ext4_driver.py",
+    "sha256": "15a42bd459b9ba1f445fc5044908827697b6cd5edcf151ea2521fd13e217d603",
+    "bytes": 15128
+  },
+  "original_requested_RMS_tolerance": 2e-07,
+  "original_physical_BC_tolerance": 2e-09,
+  "original_metric_acceptance_threshold": 1e-06,
+  "new_numeric_outdir": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-20261129-a/original-prefix",
+  "owned_control_nonce": "held10-r87-lambda512-M48-original-incremental-full-J-ext4-20261129-a",
+  "owned_termination_request": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-termination-20261129-a.json",
+  "prior_owner_joined_before_this_new_start": true,
+  "target_newton_or_metric_acceptance_recorded_here": false,
+  "no_second_numerical_owner_started": true,
+  "preservation_inputs": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-actual-start-preservation-inputs-20261129-a.json",
+    "sha256": "59d66b19267cf602d15c1ee2daddd51aa5943353afacb0c8bf7343f00d4498c6",
+    "bytes": 2473
+  }
+}
