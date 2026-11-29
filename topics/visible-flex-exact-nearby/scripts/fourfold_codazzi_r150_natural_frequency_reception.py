@@ -324,8 +324,22 @@ def main():
             require(now-started<12500,"input/new-band child budget; preserve completed scalar targets")
             time.sleep(3)
         log_grid.close();log_glw.close()
+        # Both child outcomes and any complete high-band target must survive
+        # an unrelated carrier failure, including completion in the last poll.
+        state["child_outcomes"]={}
         for p,label,log in ((grid_child,"GRID",temporary/"GRID.log"),(glw,"GLW/new-high",temporary/"GLW.log")):
-            require(p.returncode==0,label+" child failed: "+log.read_text(errors="replace")[-5000:])
+            raw_log=log.read_bytes()
+            state["child_outcomes"][label]={"returncode":p.returncode,
+                "log_bytes":len(raw_log),"log_sha256":sha(raw_log)}
+            print("ASQ28_CHILD_OUTCOME",label,p.returncode,len(raw_log),sha(raw_log),flush=True)
+            if p.returncode:
+                print("ASQ28_CHILD_FAILURE",label,raw_log.decode(errors="replace")[-8000:],flush=True)
+        save()
+        if (private/"new-high-source.json").exists() and not received:
+            import flint;flint.ctx.prec=320
+            emit(0,high_bound((private/"new-high-source.json").read_bytes()));received=True
+        for p,label in ((grid_child,"GRID"),(glw,"GLW/new-high")):
+            require(p.returncode==0,label+" child failed; its complete outcome is retained above")
         receipt=json.loads((private/"GRID.json").read_bytes())
         require(receipt["complete"] and receipt["failure"] is None,"whole original GRID success")
         state["AS_grid_receipt"]=receipt

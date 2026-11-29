@@ -22,6 +22,7 @@ jobs:
       OPENBLAS_NUM_THREADS: 1
       OMP_NUM_THREADS: 1
       MKL_NUM_THREADS: 1
+      BLIS_NUM_THREADS: 1
       VECLIB_MAXIMUM_THREADS: 1
       NUMEXPR_NUM_THREADS: 1
     steps:
@@ -354,4 +355,4 @@ jobs:
           python -u topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_r150_natural_frequency_reception.py \
             --repo "$GITHUB_WORKSPACE" \
             --manifest topics/visible-flex-exact-nearby/notes/2026-11-29-R150-first-natural-frequency-reception-inputs.json \
-            --manifest-sha 21b5d0d713b8d430d5befa7ba0d1cf4f0cad6db7ff5f43e1ce3a7b1666a501bb
+            --manifest-sha 7b705ad4bdf90e8f177f33418ad7226ce830651dbc91ab86b012648eb2eedfc7

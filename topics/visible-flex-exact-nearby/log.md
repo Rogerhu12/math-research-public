@@ -273,3 +273,5 @@ results.md的R150前完整索引移至同层results-before-R150.md，保持<100K
 NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0科学目标；只改folded YAML scalar，science70f8569…、owner897d7d…与原输入不变，再执行未启动的739窗新目标。 executor再次unavailable，以原授权GitHub小文本快进；根/topic/私根blob均未变。
 
 - 2026-11-29 13:48:34 UTC，Astra-exact-e6d12941-20261129：证明WAISTCOER真腰均值的全频率有符号强制性、唯一mean图、精确planarity等价与完整位置周期；不是线性奇行的逆。核收ASQ25四目标、MATRIX全12片、GAUGE及NP739完整日志，源/参数/输出SHA保持，不重算；继续实际负反馈、外域与两帽闭合。
+
+- 2026-11-29 13:54:07 UTC，Astra-exact-e6d12941-20261129：修复本题ASQ28 workflow缺BLIS_NUM_THREADS及owner先抛GRID错误而隐藏另一child终态的问题，原三数学目标/原序/全部输入保持，刷新完整source-bound manifest并继续原0/3；未把未知GLW末态当成功。按根#2改本题共享workflow，原因与完整job/SHA见新note；继续实际接收与闭合。

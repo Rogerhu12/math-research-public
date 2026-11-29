@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 13:48:34 UTC。
+维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 13:54:07 UTC。
 **总任务未完成，继续推进，不等用户回复。**
 
 ## 规则、接手与环境
 
-终端恢复后已用partial clone、必要小文本sparse检出，公开pull/规则已读 668014db508b427806a6a1e30622d2c623fc011b；根/topic blob分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库pull/根已读 6db7a9a9459a872a5ab4ab7f5ae489df6d1cf2ca，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
+终端恢复后已用partial clone、必要小文本sparse检出，公开pull/规则已读 b0cbab33846c4b6238e60c54262757de2e22cfc4；根/topic blob分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库pull/根已读 bf3a7512cec0699dbc6c91ad1816df5243010848，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
 每次pull（至少每小时）核两库根及topic规则、只读差异。子代理全部显式gpt-6.2-astra/ultra。新结论有完整证明才进results，逐条推送，禁止force；非快进立即rebase再推。终端不可用时按根#8只传<100KB完整小文本，以新父树非强制快进直至成功。
 此前私库索引/稀疏操作137且系统executor不可用，已以GitHub小文本持续推进。11:22 UTC系统恢复后重新partial clone，仅检出必要小文本，恢复终端git；共享磁盘紧张，不下载可再生大载体。详见[接手与TC三段续算](notes/2026-11-29-takeover-and-TCF-three-gaps.md)。不公布令牌，不上传可再算大数据。topic≤200000000B、H<10KB/open<30KB/Markdown<100KB；原不可重跑目标及全部旧false/unknown保持。
 
@@ -45,3 +45,5 @@ GitHub小文本API12:19 UTC额度耗尽后已停轮询，13:19 UTC额度恢复�
 - **R150-NP-YAML-FIX**：NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0科学目标；只改folded YAML scalar，science70f8569…、owner897d7d…与原输入不变，再执行未启动的739窗新目标。
 
 - **R150-WAISTCOER已证明**：[完整证明](results/R150-nonlinear-genuine-waist-mean-and-all-frequency-odd-trace-coercivity.md)。真quarter frame/position下，λ=−a/Πv，.970Q(u)≤λ−1≤1.059Q(u)，Q=(1/4)Σa_j²/(16j²−1)，保全部高频；Πv=−a当且仅当真腰u≡0。该mean在平腰的一阶导数为零，不能冒充可逆线性奇行；尚须与原phase/外端/fixedmetric联合实选。
+
+- **R150-ASQ28-FIX**：46262554804/1原0/3；GRID遗漏BLIS_NUM_THREADS=1，已补。owner同时保存两child终态/日志SHA、末次poll后先接完整新高源再检查另一child，避免隐藏已成新目标；旧GLW终态未知不得推称。原数学/参数/322+112输入不变；新source f44a8b23a8ba922e69c3b52244803937578886eae3584b58d46aae68d11e1d3f，manifest 7b705ad4bdf90e8f177f33418ad7226ce830651dbc91ab86b012648eb2eedfc7，实际待收。
