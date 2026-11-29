@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜degree2两真三次头单位与原剩余二次环境。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-individual-cubic-heads-and-residual-quadratic-divisor.md)：两原CC/CD直接给wC,wD逆；D2避五支撑点并准确首一，真16P在其中给同点三次关系。V非单位例外每几何纤维至多一约化点且为共同平移像；保norm零面和底参数厚度。
+
 - **2026-11-29｜unit211特殊Z的两个真实中心线及亏格二外根排除。** [完整证明](results/R150-appendix-unit211-Z-zero-infinity-two-original-center-lines-and-genus-two-external-root-exclusion.md)：完整P/N与自足导子界迫另一个非活动简单根T分歧；逐行K逆得到两中心线，Hankel三阶子式以保头Gauss和Sylvester伴随返回QQ普通单位。仅pa2、Z0/∞、T非活动，保(1,4)/活动T/原U图外。
 
 - **2026-11-29｜degree2真实平面四次及完整一次基点除法。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-unique-smooth-projection-and-original-plane-quartic.md)：原N逐项展开，偏导和为旧单位；完整三等向分类排w第二原像，V一阶在原商环付基点理想(ℓw)。真四次投影几何双有理，保恢复头Lproj和二阶C2零面；实际代表γw与几何/相对范围分清。
