@@ -653,3 +653,9 @@
 - 原全n0已有κ(λ+1)∈I；把κ0条件单位逆证书有限代回得1=Aκ+Bλ+I，再1=λ(B−Aκ)+Aκ(λ+1)+I，支付全n0的f而不外推其它κ0条件单位。
 - 去重确认旧3803只n=μ=f0、3807才整μ0；本次μ已付后κ0f0及全n0运输为新范围。原其它κ0/λ−μ分支不判空，程序0执行。
 - 同步两旧正文准确补E2的2bh²，修正Φ/Ψ；新增完整原E0/E1逐项系数更正附录，R0/Munit/c1完整证明不变。3831首失败原字节/回执保，准备显式第2次数学调用。
+
+2026-11-30 05:15 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 原mean数学更正及E0/E1不变全文已刊；新源74518791/19833B/SHA565af6b1仅更正Ψ=6HsE2及2次历史，仍全14来源/同一Euler/唯一Sylvester/全部ordinary。
+- 最终输入含3832新r付款但本次不改固定旧支持；只有文本/AST/字节检查，新源数学0。原失败run46309587311/job141492732439及旧源不改，明确登记数学尝试2。
+- 新增课题外 workflow invariant-subspace-8542-nzero-kappa-zero-psi-euler-corrective-second.yml；固定120s/1GiB/外135，真partial pull比两README后pin调用；新runner明确attempt2与corrective kind，Actions自身attempt1。
+- 只保存源/input/metadata定义及实际回执；不选新来源对/泛根/额外域或补时。继续原两分量，全题未完。
