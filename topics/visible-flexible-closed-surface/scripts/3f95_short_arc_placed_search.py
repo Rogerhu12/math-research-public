@@ -315,10 +315,13 @@ def main():
                    help='Sampled bridge W floor, strictly above the physical .113 reach radius; default .14')
     p.add_argument('--design-steps',type=int,default=80)
     p.add_argument('--frozen-steps',type=int,default=60)
+    p.add_argument('--peak-steps',type=int,default=0,help='Extra actual two-grid minimax steps on the same finest field and frozen metric')
     p.add_argument('--top',type=int,default=3)
     o=p.parse_args()
     if min(o.design_steps,o.frozen_steps,o.top)<1:
         p.error('Positive solve counts required')
+    if o.peak_steps<0:
+        p.error('Nonnegative spectral refinement count required')
     if not (.113<o.support_reserve<=.14):
         p.error('The bridge support reserve must lie in (.113,.14]')
     if o.moving_length and not o.moving_cut:
@@ -416,6 +419,15 @@ def main():
         seams=proj.seam(ports,space,x,common[1])
         proj.emit('fixed_placed',physical=d,rotation=rotation,target=target,selected=r,two_jets=seams)
         final.append(r);prior=space
+    if o.peak_steps:
+        minimax=mod('3f95_short_arc_frozen_spectral')
+        proj.emit('fixed_spectral_jacobian',**minimax.self_test())
+        spectral_stage=proj.Stage(ports,dict(box['cap'],L=d[3]),prior,out/('minimax-'+str(prior[0])),common,frozen)
+        x,r=minimax.refine(proj,spectral_stage,x,o.peak_steps,o.top)
+        if r['target_sha']!=target or r['common_target_sha']!=design.arrsha(common_g):
+            raise ArithmeticError('The spectral step changed the frozen metric')
+        proj.emit('physical_spectral',selected=r,two_jets=proj.seam(ports,prior,x,common[1]))
+        final.append(r)
     proj.emit('finished',physical=d,rotation=rotation,box=box,target=target,selected=final,
               scope='Actual sampled bridge candidates; continuous donor/bridge Gram and reach require separate certificates.')
 
