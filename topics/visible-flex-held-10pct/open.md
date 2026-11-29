@@ -6,6 +6,8 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[完整M48端口与共有模式真实返回](notes/2026-11-29-design-M48-complete-port-original-resolution-return.md)：独立b于03:24:04.887304 owner真join0/remaining0，66.2718s/399688KiB；N1024完整48模式，参数/cut/前40模式与slopes实际逐字同。port e60ad295，未留原tool handle不虚填；未表示λ=.256接受。
+
 [M48原角向分辨率真实拒绝](notes/2026-11-29-design-M48-port-original-resolution-rejection.md)：1746工具/owner真1/remaining0，78.9495s/216164KiB，N512≤576被原worker拒；漏原倍增规则，无port/BVP/J，不判数学失败或OOM。独立后继按原规则N1024。
 
 [普通盘完整同模后继命令来源](notes/2026-11-29-design-ordinary-complete-same-M-stage-prepared.md)：四源真实compile/help0，root全文及tail独立核；真accepted原父和全PPoly/节点/mean/同设计合同后方能准备，ef490每新J原完整装配，不复用旧同点CSR；原c3单次RHS/已有table观察保持，未运行未来接受场。
@@ -46,7 +48,7 @@
 
 [完整CSR迁移与旧临时副本真实退休](notes/2026-11-29-design-r87-M40-complete-CSR-ext4-relocation-observed.md)：41928真取消join4无数值child；62012于01:53:58.955452真join0，完整630231040B全SHA及三有效数组SHA核同。92950 metadata真0，69695于02:01:52.851494仅退休原tmpfs bin；全新副本、旧candidate/layout/owner/科学状态保留。root与tail均完整读两helper及其真实join/身份链；没有矩阵算术或接受晋级。
 
-**最新实际输入**：30122真join0但全metric1.2172887152626452e−6失败，最高accepted仍λ=.128。M48首port1746真实join1，因N512未满足原N>4M×3，尚无M48 BVP；按原while倍增规则准备新N1024完整port，同λ=.256继续全port/全六jet lift/原严格门，未接受场仅作明确升模初猜。
+**最新实际输入**：30122真join0但全metric1.2172887152626452e−6失败，最高accepted仍λ=.128。M48首port因原N门真拒，独立N1024完整port已owner真join0且共有40模式逐字同；旧/新完整初值及全参数Jac已真join0，唯一50195接全节点和六jet转移。同λ=.256继续原strict BVP，不以端口或初猜冒接受。
 
 [完整积分后继来源准备](notes/2026-11-28-design-r87-complete-integral-followup-prepared.md)两新源实际compile/help0：485e只观察原initial现有调用，不添求值；ef4906在原b231/lifetime/full-J首次core前接eef64，原RHS/J批8与全变量/门保持。该记录当时39379为唯一等待器，未spawn不冒升模成功；现真实全lift已由后继完成，39379撤销见最新状态。
 

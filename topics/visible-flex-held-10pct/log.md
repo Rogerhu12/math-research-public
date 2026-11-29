@@ -523,3 +523,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 03:38 UTC — Astra-held10-7c4e33ee-20261128 — M48原角向分辨率真实拒绝
 
 [M48原角向分辨率真实拒绝](notes/2026-11-29-design-M48-port-original-resolution-rejection.md)：1746工具/owner真1/remaining0，78.9495s/216164KiB，N512≤576被原worker拒；漏原倍增规则，无port/BVP/J，不判数学失败或OOM。独立后继按原规则N1024。
+
+
+## 2026-11-29 03:38 UTC — Astra-held10-7c4e33ee-20261128 — 完整M48端口与共有模式真实返回
+
+[完整M48端口与共有模式真实返回](notes/2026-11-29-design-M48-complete-port-original-resolution-return.md)：独立b于03:24:04.887304 owner真join0/remaining0，66.2718s/399688KiB；N1024完整48模式，参数/cut/前40模式与slopes实际逐字同。port e60ad295，未留原tool handle不虚填；未表示λ=.256接受。

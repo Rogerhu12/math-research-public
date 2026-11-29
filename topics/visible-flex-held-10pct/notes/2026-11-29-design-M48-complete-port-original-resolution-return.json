@@ -1,0 +1,118 @@
+{
+  "kind": "actual_complete_M48_original_port_with_required_resolution",
+  "recorded_utc": "2026-11-29T03:27:14.966167+00:00",
+  "actual_artifacts": {
+    "command.json": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-bounded-port-preparation-20261129-b/command.json",
+      "sha256": "5010d8f8948b3f3a8ce428e07b7c14984505a0f351eda0d926177070eae158d6",
+      "bytes": 19850
+    },
+    "launch.json": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-bounded-port-preparation-20261129-b/launch.json",
+      "sha256": "08608bc4b9d42093d8170c034ed1c36bbf005c75b364cb9db8564a62c5c396fd",
+      "bytes": 1446
+    },
+    "tail-settings.json": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-bounded-port-preparation-20261129-b/tail-settings.json",
+      "sha256": "91a10edc787e79285e9d7ce00a4b40ad9c8aeb6e27febd2349102c755a79f4c1",
+      "bytes": 2115
+    },
+    "first-original-command-started.json": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-bounded-point-cache-port-observer-20261129-b/first-original-command-started.json",
+      "sha256": "05c467ee718696c90e3861ee2e13264c939a33746bae32aa8fe003f44912e170",
+      "bytes": 6597
+    },
+    "actual-original-command-terminal.json": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-bounded-point-cache-port-observer-20261129-b/actual-original-command-terminal.json",
+      "sha256": "d8fcb1715d5a12bb79fabe15c9debd56b73129deed7b89380957300ce0db335f",
+      "bytes": 10493
+    },
+    "execution.json": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-bounded-point-cache-port-20261129-b/execution.json",
+      "sha256": "6dcdcbd2452d8f6e23510b9218109d8c26a5525c9a0cc53fc853c6c52c3c0240",
+      "bytes": 23636
+    },
+    "linear-port.unused_worker_exit.json": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-bounded-point-cache-port-20261129-b/linear-port.unused_worker_exit.json",
+      "sha256": "de3f8bfaf3caa6049f019588cbb4dab40e65a133cf5e58301fb9f375fa177923",
+      "bytes": 328
+    },
+    "linear-port.json": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-bounded-point-cache-port-20261129-b/linear-port.json",
+      "sha256": "e60ad2956c6a44dc949911a43f4e0e3626f0f9e153dadc78541649a390f6d432",
+      "bytes": 5137
+    }
+  },
+  "owner_returncode": 0,
+  "remaining_live_members": 0,
+  "signals": [],
+  "actual_joined_utc": "2026-11-29T03:24:04.887304+00:00",
+  "actual_seconds": 66.27182658499805,
+  "actual_joined_children_peak_RSS_KiB": 399688,
+  "target_modes": 48,
+  "original_spacing": 3,
+  "quadrature": 1024,
+  "no_prefix_BVP_or_full_collocation_Jacobian_called": true,
+  "no_whole_design_accepted": true,
+  "highest_whole_accepted_lambda": 0.128,
+  "scientific_scope": "Complete original linear-worker startup only; no nonlinear tail requests or full prefix BVP.",
+  "entry": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/export_bounded_point_cache_port.py",
+    "sha256": "052f587495fa1a5178a9c13183dcc53f07d986d525b392e964a7265c065a4074"
+  },
+  "original_exporter": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/recovered_q021/export_original_worker_port.py",
+    "sha256": "d877903064fdee3760dde0e407c84b2500b21492b7365d4e6cf389d8a87cdddf"
+  },
+  "cache_entry": {
+    "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/bounded_tail_point_cache.mjs",
+    "sha256": "7cc1a5109bd654d8b69b3dfec9120097d9d76ff12bae38f99aebbfdbce626946"
+  },
+  "actual_status": "complete_actual_port_and_existing_common_modes_returned",
+  "actual_exporter_returncode": 0,
+  "original_resolution_rule": "while quadrature <= 4*modes*spacing: quadrature *= 2",
+  "only_required_quadrature_adjusted_from_failed_configuration": true,
+  "actual_common_mode_compatibility": {
+    "parameters": true,
+    "cut": true,
+    "common_modes": true,
+    "common_linear_slopes": true,
+    "complete_target_modes": true,
+    "complete_target_linear_slopes": true
+  },
+  "actual_cache_storage": {
+    "kind": "bounded_complete_tail_point_cache",
+    "capacity_per_entry": 2048,
+    "chunk_rows": 128,
+    "maximum_packed_bytes": 67108864,
+    "registered_entries": 1440,
+    "packed_bytes": 39823360,
+    "peak_packed_bytes": 39823360,
+    "has_calls": 42504677,
+    "misses": 443177,
+    "get_calls": 42061500,
+    "set_calls": 443177,
+    "fifo_evictions": 0,
+    "whole_entry_evictions": 0,
+    "complete_numeric_fields_retained": true,
+    "original_point_miss_arithmetic_unchanged": true,
+    "retained_entries": 433,
+    "retained_points": 443177
+  },
+  "actual_worker_exit": {
+    "events": [
+      {
+        "reason": "close",
+        "returncode": 0,
+        "calls": 0,
+        "unix_time": 1795922644.5019133,
+        "stderr_path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-bounded-point-cache-port-20261129-b/linear-port.unused_worker_stderr.log",
+        "stderr_bytes": 0
+      }
+    ]
+  },
+  "port_returned": true,
+  "tool_session_handle_not_retained_in_compacted_output": true,
+  "owner_terminal_observed_directly": true,
+  "compatibility_scope": "The actual returned parameters, cut, common modes, and first 40 slopes compare equal. This is observed, not assumed from changing N; full original lift compensation and six-jet gates remain due."
+}
