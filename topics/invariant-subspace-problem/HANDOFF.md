@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** c62267a9724f5d220caeb3e7a7bf8668c39049d9（2026-11-29T07:29:22.616481+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** 0b65002c9392f122f1600d9d4621e57784ce0569（2026-11-29T07:38:35.934076+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE本会话进行中已复核；2026-11-29 06:52:30 UTC真实pull，根规矩无变、状态相符；私有回执不公开。
 - **执行环境：** 07:08 native认证实际pull，两稀疏库正常；后续本地终端提交/push，逐pull比规矩。私库06:52实pull/状态符。07:14元数据151851894B无超限，[回执](notes/2026-11-29-topic-metadata-size-0714-8542.json)；08:14前再核，旧数学不重跑。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-full-twelve-lambda-3155-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-full-linear-odd-3160-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -67,6 +67,6 @@
 
 - 原A单射/稠密像/拟幂零/非紧，普通M未知。真迹类Ky全目标稠密、核Cy⊥；每个非零像对全T循环，所有proper闭T不变L拉回=Cy⊥，此族像交点零。Cy⊥非零未付；RanKy∩RanJ0及同源Abel平方费/log→∞已付，不外推W。D非闭/固定费非localizing/闭包R无紧及MASA门冻结，未知M额外代数保持开。
 - 同源累计log费Θ(n⁵)、全尾q|pk、M有限头非Fredholm/无尾模补或幂不变闭补已付；不分裂M开，全尾不传未知限制。全C强*密度/喷射/UHF零交不付入域；指定正循环f的PXf全柱无界/C1∩Cf0/无可闭已付，普通分母路线冻结。
-- **原Haar普通格/根：** 旧全旗/费用、解析真右倍数与单一flat乘积排除保。偶系数子理想的q确指数N=(k+1)(k+2)+2/交错和最优保，非全低阶原理想。新[实际二次幂费用](results/R12-appendix-quadratic-odd-head-exponent-and-quarter-power-actual-tail-window.md)：全整数乘子/全部回绕含Δ除βn；同Q实θ移动k=o(L^1/4)强*、正临界窗真Ω下界，log||Y||≥770·16^(m0+L−1)/N−A(k+1)^4；复θ保Γ比仅给√logL向量窗。未构造源；新增低奇原条件/一般flat/闭根/普通格续。
+- **原Haar普通格/根：** 旧全旗/费用、解析真右倍数与特殊flat族排除保。新[全低系数最优线性幂](results/R12-appendix-all-low-square-coefficients-optimal-linear-exponent-and-actual-tail-window.md)：原syzygy+移位给c_(2k+1)^(k+2)及q^(2k+4)，真实Jordan模型证最优；QQ乘子费≤2[12(k+1)]^(k+2)，非整数unit断言。完整回绕/Δ除βn、同Q实θ k=o√L强*及正临界Ω界，complex k=o logL/正log窗仅向量界；原来源log费≥770·16^(m0+L−1)/(2k+4)−A(k+1)^4。一般flat/同源闭根/普通格仍续。
 - 真GR=RT+Q与全C自伴域可付P=RQ入域；q∤p的Q=FZR+KR第一阶整类已排，原q²结式/R171/Puiseux范围保档。真实gauge识别开。原第一正则器ell1时C∩UHF单位、非ell1全喷射平坦，不付另一分母的未知限制。
 - Haar解析循环闭包/真源费、同向量非对称双幂分类及解析单位多项式增长排除已付。非循环g、真实Green/紧扰动/负整数边界、未知域、同forcing/carry、子商损失及N=M开；全H稠密不传未知限制，正常态不代边界奇异态。

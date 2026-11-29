@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜全部低阶平方系数的最优线性幂与同源费用。** [完整证明](results/R12-appendix-all-low-square-coefficients-optimal-linear-exponent-and-actual-tail-window.md)：全局syzygy/移位归纳给c_(2k+1)^(k+2)与q^(2k+4)，有限Jordan模型给最小通用指数；QQ乘子费2[12(k+1)]^(k+2)。全回绕/Δ费、实θ√L及复θlogL移动窗口和实际源下界全保；非原Haar平方源构造。
+
 - **2026-11-29｜十二真原条件的同λ十值与完整二十列。** [完整纯证明](results/R150-appendix-unit211-W-b0-f-zero-complete-twelve-original-same-lambda-ten-values-and-exact-twenty-column-model.md)：Pjet/H+同点恢复，三mean/N1/NV与全四NP完整运输，NV正幂c²且全部普通12原标签；qλ首一2给真free2及全部2×20模呈示。所有几何unit像另保，仅固定核心≤2；未展开系数/执行或判空。
 
 - **2026-11-29｜二次奇阶幂的全原费用与实际移动尾窗。** [完整证明](results/R12-appendix-quadratic-odd-head-exponent-and-quarter-power-actual-tail-window.md)：整数乘子显式界、全部回绕及任意Δ/βn；实θ同Q允许k=o(L^1/4)强*及正临界Ω下界，来源log范数≥770·16^(m0+L−1)/N−A(k+1)^4。复θ保真实Γ比/√logL向量窗；不构造平方源，不外推一般flat。

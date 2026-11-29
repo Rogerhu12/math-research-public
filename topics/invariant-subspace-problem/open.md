@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-full-twelve-lambda-3155-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-full-linear-odd-3160-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -129,7 +129,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 [同W首位域与正定来源能量](results/R271-appendix-same-w-first-block-domain-and-positive-schur-source-energy.md)已给Sh∈H iff整个偶块在H，准确费用Γ(u)=sup|〈Ju,JHz〉|²/||Kz||²；原N/Y正则化列的全物理范数不能隐藏该费。W仅付g0∈closure RanK*，续同u的Γ有限性及原1/16输出逆权，不换任意闭包来源。
 
 
-原Haar旧逆/平滑/强图、全射线/power1、偶×unit/费用、外部R、解析真右倍数与单一真实flat乘积排除保。精确二次指数仅针对偶系数子理想J_even，原完整来源尚有低奇c1,c3,…条件，不把子理想最优性外推全低阶理想。新[同Q的全实际费用与移动窗](results/R12-appendix-quadratic-odd-head-exponent-and-quarter-power-actual-tail-window.md)：N=(k+1)(k+2)+2，整数乘子费≤2(2k+3)^[r(k²+k+2)+1]；完整回绕和任意Δ/βn保。实θ下k=o(L^1/4)真实强*，正临界窗Ω幂norm≥1/2，logmax(1,||Y||)≥770·16^(m0+L−1)/N−A(k+1)^4；复θ实际Γ比给√logL窗口，仅主张真向量下界。未构造Y或外推任意flat；继续全低奇条件、同分母来源/未知闭根/普通ISP。
+原Haar旧逆/平滑/强图、全射线/power1、偶×unit/费用、外部R、解析真右倍数及单一真实flat族排除保。偶系数子理想的二次最优性仍正确；新[全部低阶原系数的线性最优幂及实际费用](results/R12-appendix-all-low-square-coefficients-optimal-linear-exponent-and-actual-tail-window.md)使用原低奇关系：c_(2k+1)^(k+2)∈(c0,…,c2k)、q确指数2k+4，syzygy/移位的全QQ普通乘子及真实Jordan下界；费≤2[12(k+1)]^(k+2)。全同Y/Q回绕、Δ/βn保，实θ允许k=o√L强*与正临界Ω下界，complex允许k=o logL/正log窗，仅真实向量下界；log源费≥770·16^(m0+L−1)/(2k+4)−A(k+1)^4。没有构造源或支付任意flat运输，未知闭根/普通ISP续。
 
 
 [闭平方根的实际gauge分母](results/R12-appendix-regularized-gauge-square-root-actual-flat-denominator.md)已给明确P=RQ与Y，完整C自伴性把PT有界返回PH入原域；奇幂根的R/Q本身也须平坦。继续支付同一未知根的实际GR=RT+Q接口及全C自伴域。R143只有原二阶乘子的该接口，不能把头像反根直接识别为它，也不能把一般平坦源变成分母。
