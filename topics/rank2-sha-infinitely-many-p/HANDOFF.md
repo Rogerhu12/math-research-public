@@ -12,7 +12,7 @@
 - 最新实际pull --rebase：公开10:50:32 UTC/main 72f26fb1f34a4eacf4ac7343b299cad6ae9a6b4a（2026-11-29），私库10:49:59 UTC/main 5b3971e6ada92c79b93ac6153ab834f550081530（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 **10:55 UTC起执行环境不可用**，所有exec均直接失败，未进行本地Git/数学执行。11:49:59起每小时实际pull要求存在客观缺口；API检查绝不计作pull。根README第8条允许仅GitHub集成可用时提交<100KB小文本，故依该备用通道逐条保存证明和H；更新main只用新父提交和expected SHA、force=false。环境恢复立即两库实际pull、只读README差异、核QUEUE并修复tmpfs工作树。
-2026-11-29 13:03:16 UTC备用通道已读公开 c828e7f7f8c27ddede0ac5ba948bdcb0650d71d8、私库 aa53216561c13fb87b56ccb65ee263f12038b699；四README同blob、QUEUE保持。这是API快照，不是实际pull。
+2026-11-29 13:07:10 UTC备用通道已读公开 b4354950eb7dc7c0f8e2cba6fed3303a222122c3、私库 b7f75dcdc9f76390b985e2bb14b261e96dbfee0f；四README同blob、QUEUE保持。这是API快照，不是实际pull。
 12:23:27至12:30:57 UTC集成API报rate limit exceeded，12:39:02单次探测恢复，期间未推新结论或派新作业；待推全文先冻结，恢复后逐条提交。
 两库blob:none/sparse-index，不加depth1；refs持久存于rank2-git-persistent-20261129-0827，公开工作树与objects在/dev/shm。恢复时先重建丢失临时对象/工作树、实际两库pull并核README；全部磁盘/断连事故和原草稿位置保于前H及恢复记录。
 已推R295至§56及§§58–63（§57待原稿）、R1077至§47、R1078至§37。继续全F测度独立非零、原双Cartan矩、负权周期估值；草稿在checkpoints及git-recovery-checkpoints。
@@ -36,7 +36,7 @@ R295已推至§56及§§58–63，[完整续索引](notes/PROOF-INDEX-R295-CONTI
 
 ## 固定 E±89 的两条真实源
 
-R1078已登记至§37，完整细节在此前H及[惰性双矩卷](results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)。两曲rank2，h=89δ、f+=2h、f−=4h；原N3/N5非零、1069平滑、负支负号和2⁻¹[g₂]⁻¹/θ−=iθ+均保。§§20–28原全域T³、有限射线Smith、ordinary整CW₁已付。§§29–37保两原Cartan、CST完整1/c、所有实际返回标及12重计数；坏Sha迫同一指定Brandt列的矩半精度整除。完整长行大比例非零、节点除子非零皆不排总和相消，不能换任意SL₂框。§§38–40已根审原稿待恢复，§40另存未挂ref的原字节blob，尚未登记。继续原第二框及实际89角投影。
+R1078已登记至§37，完整细节在此前H及[惰性双矩卷](results/R1078-e89-inert-horizontal-moments-and-physical-brandt-readers.md)。两曲rank2，h=89δ、f+=2h、f−=4h；原N3/N5非零、1069平滑、负支负号和2⁻¹[g₂]⁻¹/θ−=iθ+均保。§§20–28原全域T³、有限射线Smith、ordinary整CW₁已付。§§29–37保两原Cartan、CST完整1/c、所有实际返回标及12重计数；坏Sha迫同一指定Brandt列的矩半精度整除。完整长行大比例非零、节点除子非零皆不排总和相消，不能换任意SL₂框。§§38–40已根审原稿待恢复，§40另存未挂ref的原字节blob，尚未登记。新卷[原正负曲线的第二框与89处真整重叠](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)开始于§41；§41已付原正负曲的2/3真实运输与q的Möbius核，并保89新标；真六次type给toric重叠v₃(m)=−2。
 
 ## 固定 389a 的原双导数
 
@@ -48,7 +48,6 @@ R1073固定N/N′/N5非零已付，坏Sha⇒完整数零未付；Q非群态。R1
 
 ## Actions 终态与待运行的原域加速
 
-v18/v19/v20均按已存记录超时，非完成，见[前H](notes/2026-11-29-handoff-before-e89-and-full-native.md)及[v20](notes/2026-11-28-original-degree-block-pencil-production-v20.md)。
-[v21](notes/2026-11-29-original-krylov-boundary-v21.md)software真实PASS source5ec9fefe/run46219042982/job141209475488；production source239084a318b5e5a91ddb65ead231a5291b0f8acd/run46220094927/job141212618922于09:13:32实际21000s/124终止，非OOM。全306 B、B→H及原Y/X返回，原boundary仅96/306；未PASS。
-[v22](notes/2026-11-29-original-krylov-native-v22.md)software真实PASS：source86535e20039ca1e87086c926286cc2adbd9b7a47/run46264245823/job141350525537，12:50:16成功，根完整回读五对RESULT/SHA和全部attached输出。原生产现由已推v21逐字可逆重建：112源保旧103和已验证软件48，native binding只换两底层类，保G14先行、全部306行及完整厚门，固定真实软件见证。新四源已提交，workflow仅manual；13:01:54—13:02:08全账户14库实际22个未完成job、其余队列零，超过20，故未启新生产。额度允许后再给新workflow窄push触发且同步request工作流哈希；21000s/4CPU/16GB不变。未有production run/PASS。
-[八项形式检查](notes/2026-11-29-original-transverse-hilbert-coefficient-check.md)run46206747647/job141171077530成功，仅固定形式恒等，不证原M非零。
+v18/v19/v20均真实超时，详此前H。v21生产source239084a318b5e5a91ddb65ead231a5291b0f8acd/run46220094927/job141212618922于09:13:32超21000s/124，非OOM；全306 B/H/Y/X返回，boundary仅96/306，未PASS。
+[v22记录](notes/2026-11-29-original-krylov-native-v22.md)：software source86535e20039ca1e87086c926286cc2adbd9b7a47/run46264245823/job141350525537真实PASS，根核五对RESULT/SHA及全attached。112源生产已在9fdd30e104f288aa67c2efc793ff6e432c031977保存，旧103/软件48完整保留、G14先行、两底层类替换且原完整门不变。13:02全账户14库22个未完成job，故仅manual workflow，尚无production run；加一≤20后才启21000s/4CPU/16GB。执行器恢复后可CLI，仍断则只给新workflow窄push并同步request哈希；不改已核数学源。
+[八项形式检查](notes/2026-11-29-original-transverse-hilbert-coefficient-check.md)run46206747647/job141171077530成功，仅形式恒等，不证原M非零。

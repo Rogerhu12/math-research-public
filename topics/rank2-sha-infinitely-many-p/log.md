@@ -220,3 +220,7 @@ source 86535e20039ca1e87086c926286cc2adbd9b7a47，run [46264245823](https://gith
 ### 2026-11-29 13:03:16 UTC — 原native v22完整生产源码保存
 
 软件真实PASS已核；112源完整生产从已推v21可逆重建，旧103/软件48固定哈希及全部原门保留，真实软件见证绑定。13:02全账户22未完成job，故只提交manual workflow未启动。详见[v22记录](notes/2026-11-29-original-krylov-native-v22.md)。本次API公开c828e7f7f8c27ddede0ac5ba948bdcb0650d71d8、私库aa53216561c13fb87b56ccb65ee263f12038b699，README/QUEUE同；实际pull仍待执行器恢复。
+
+### 2026-11-29 13:07:10 UTC — R1078 §41
+
+原2、3局部型和全局回返给负曲的精确Möbius核，89处新标不可删。固定89真六次type的角色和把原toric重叠降至CM曲线的模三迹，给v₃(m)=−2及非零；未把一个投影当成整个原负槽。 全文[原正负曲线的第二框与89处真整重叠](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)；单结论即推。API已读公开b4354950eb7dc7c0f8e2cba6fed3303a222122c3、私库b7f75dcdc9f76390b985e2bb14b261e96dbfee0f，四README/QUEUE同；实际pull仍因执行器中断待补。

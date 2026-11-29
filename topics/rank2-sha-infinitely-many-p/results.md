@@ -683,3 +683,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R295 §63：真 Weyl–Cartan 整格与指定矩阵元非零
 
 **已证明。** 规范Weyl完整Gauss和构造严格T正则减平凡表示，有限平坦分布代数证明整性。原六阶水平项给−7特征本位单位；在明确无穷惰性射线上，保完整68标记的CM Artin回返给原−1特征矩阵元在特征零非零。未将跨位单位当成本位单位，亦未付其与原J′/第二留数的桥。 [完整证明](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
+
+### R1078 §41：原正负曲线的第二框与89处真整重叠
+
+**已证明。** 原2、3局部型和全局回返给负曲的精确Möbius核，89处新标不可删。固定89真六次type的角色和把原toric重叠降至CM曲线的模三迹，给v₃(m)=−2及非零；未把一个投影当成整个原负槽。 [完整证明](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。
