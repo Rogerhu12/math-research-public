@@ -1,0 +1,139 @@
+name: visible-flex R782 paid twelve accepted complete-J root-SVD continuation
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-new-mechanism/computations/request-r782-paid12-exact-column-continuation-20261129.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-flex-r782-paid12-exact-native-continuation
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 65
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      R782_RESUME_REQUEST: topics/visible-flex-new-mechanism/computations/request-r782-paid12-exact-column-continuation-20261129.json
+      R782_REQUEST: topics/visible-flex-new-mechanism/computations/request-r782-stable-high-circle-resume-20261128.json
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/workflows/visible-r772-full-cap-on-positive-material-20261128.yml
+            /.github/workflows/visible-r782-paid12-exact-column-continuation-20261129.yml
+            /topics/visible-flex-new-mechanism/computations/request-r782-paid12-exact-column-continuation-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/r782_receive_original_paid12_columns.py
+            /.github/workflows/visible-r782-stable-high-circle-resume-20261128.yml
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/computations/r764-r738-source-angular64.json
+            /topics/visible-flex-new-mechanism/computations/r766-original-three-stage-natural-terminal-20261128.json
+            /topics/visible-flex-new-mechanism/computations/r766-true-positive-curvature-GC-fixed-material-20261128.json
+            /topics/visible-flex-new-mechanism/computations/r772-full-native-caps-on-r764-material-20261128.json
+            /topics/visible-flex-new-mechanism/computations/request-r745-thick-true-two-valley-kernel-20261128.json
+            /topics/visible-flex-new-mechanism/computations/request-r772-full-cap-on-positive-material-20261128.json
+            /topics/visible-flex-new-mechanism/computations/request-r782-stable-high-circle-resume-20261128.json
+            /topics/visible-flex-new-mechanism/notes/2026-11-28-r772-true-two-mode-cap-and-full-shell.md
+            /topics/visible-flex-new-mechanism/results/R734-dyadic-flat-collar-and-true-decaying-spinor-directions.md
+            /topics/visible-flex-new-mechanism/results/R764-positive-tail-metric-and-two-exact-periodic-curvature-zero-collars.md
+            /topics/visible-flex-new-mechanism/results/R767-the-two-high-circle-germs-and-unrestricted-material-development.md
+            /topics/visible-flex-new-mechanism/results/R772-deep-material-amplitude-and-an-exact-cap-coordinate-change.md
+            /topics/visible-flex-new-mechanism/results/R782-stable-normal-derivatives-on-the-two-real-zero-circles.md
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r659_finite_tilt_latitude_system_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r669_true_finite_tilt_reach_continuation_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r683_proper_phase_metric_transport_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r687_darboux_frame_transport_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r703_material_geometry_observer.py
+            /topics/visible-flex-new-mechanism/scripts/r703_real_material_mass_continuation_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r703_transported_lattice_anchor.py
+            /topics/visible-flex-new-mechanism/scripts/r703_weighted_material_field.py
+            /topics/visible-flex-new-mechanism/scripts/r726_closed_spinor_fourier.py
+            /topics/visible-flex-new-mechanism/scripts/r726_paid_half_projection.py
+            /topics/visible-flex-new-mechanism/scripts/r728_closed_spinor_continuation_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r728_full_spinor_geometry.py
+            /topics/visible-flex-new-mechanism/scripts/r728_paid_spinor_hermite.py
+            /topics/visible-flex-new-mechanism/scripts/r728_paid_spinor_input.py
+            /topics/visible-flex-new-mechanism/scripts/r734_true_dyadic_tail.py
+            /topics/visible-flex-new-mechanism/scripts/r735_paid_tail_beta_envelope.py
+            /topics/visible-flex-new-mechanism/scripts/r738_deep_cap_bounds.py
+            /topics/visible-flex-new-mechanism/scripts/r738_macro_spline_space.py
+            /topics/visible-flex-new-mechanism/scripts/r738_negative_tail_and_macro_source.py
+            /topics/visible-flex-new-mechanism/scripts/r738_paid_true_native_input.py
+            /topics/visible-flex-new-mechanism/scripts/r738_real_macro_reference.py
+            /topics/visible-flex-new-mechanism/scripts/r738_whole_material_macro_continuation_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r745_completed_source_and_paid_units.py
+            /topics/visible-flex-new-mechanism/scripts/r745_three_broad_valleys.py
+            /topics/visible-flex-new-mechanism/scripts/r748_nested_true_material_height.py
+            /topics/visible-flex-new-mechanism/scripts/r748_paid_material_height_projection.py
+            /topics/visible-flex-new-mechanism/scripts/r748_single_height_development.py
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/scripts/r758_material_jet_and_angles.py
+            /topics/visible-flex-new-mechanism/scripts/r761_unrestricted_frame_and_solid.py
+            /topics/visible-flex-new-mechanism/scripts/r762_high_regular_circle.py
+            /topics/visible-flex-new-mechanism/scripts/r762_material_hamiltonian.py
+            /topics/visible-flex-new-mechanism/scripts/r762_signed_lambert_material_frame.py
+            /topics/visible-flex-new-mechanism/scripts/r764_positive_slope_lambert.py
+            /topics/visible-flex-new-mechanism/scripts/r764_positive_slope_material.py
+            /topics/visible-flex-new-mechanism/scripts/r766_codazzi_physical_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r766_deep_so3_hermite_bounds.py
+            /topics/visible-flex-new-mechanism/scripts/r766_gauss_codazzi_material_frame.py
+            /topics/visible-flex-new-mechanism/scripts/r766_paid_positive_metric_source.py
+            /topics/visible-flex-new-mechanism/scripts/r766_single_hermite_physical_surface.py
+            /topics/visible-flex-new-mechanism/scripts/r767_full_radial_lambert.py
+            /topics/visible-flex-new-mechanism/scripts/r767_integrated_material_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r772_cap_chart_domains.py
+            /topics/visible-flex-new-mechanism/scripts/r772_cartesian_full_shell.py
+            /topics/visible-flex-new-mechanism/scripts/r772_exact_cap_gauge.py
+            /topics/visible-flex-new-mechanism/scripts/r772_full_development.py
+            /topics/visible-flex-new-mechanism/scripts/r772_infinite_ray_bounds.py
+            /topics/visible-flex-new-mechanism/scripts/r772_joint_physical_rays.py
+            /topics/visible-flex-new-mechanism/scripts/r772_original_bytes_prepare.py
+            /topics/visible-flex-new-mechanism/scripts/r772_original_sources_and_state.py
+            /topics/visible-flex-new-mechanism/scripts/r772_paid_true_ray.py
+            /topics/visible-flex-new-mechanism/scripts/r772_polar_hermite_cap_bounds.py
+            /topics/visible-flex-new-mechanism/scripts/r772_read_original_scalar_archive.py
+            /topics/visible-flex-new-mechanism/scripts/r772_solve_full_cap_on_positive_material.py
+            /topics/visible-flex-new-mechanism/scripts/r772_true_cap_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r782_archived_jacobian_resume.py
+            /topics/visible-flex-new-mechanism/scripts/r782_original_bytes_prepare.py
+            /topics/visible-flex-new-mechanism/scripts/r782_r772_stable_high_circle_resume.py
+            /topics/visible-flex-new-mechanism/scripts/r782_stable_high_circle_rows.py
+            /topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Receive the complete R772 failed endpoint and original cap inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python topics/visible-flex-new-mechanism/scripts/r782_original_bytes_prepare.py
+      - name: Restore all original paid columns and both directed row journals
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python topics/visible-flex-new-mechanism/scripts/r782_receive_original_paid12_columns.py
+      - name: Pull both current rules and resume the original pending complete-root SVD
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/run_inverse_rotational_metric_20261126.py
+          --request topics/visible-flex-new-mechanism/computations/request-r782-paid12-exact-column-continuation-20261129.json
+          --lane stable-circle-resume
+      - name: Preserve real material rows physical surfaces trials and every paid original Jacobian
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: visible-r782-paid12-resume-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/r782-paid/
+          retention-days: 30
+          if-no-files-found: error
