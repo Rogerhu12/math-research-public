@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜零叶三角的三个外围等权整支排除。** [完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-leaf-equal-peripheral-weights-exclusion.md)：b_i=1/6的原平方两平面全部保留；完整mean先处理交线及S=0，再把三个原Ci送到同一monic三次的全部三根。余式系数常数组合13与已付Vandermonde给普通矛盾；只付至少一对外围权不同，精确保留仅两权相等的支。
+
 - **2026-11-29｜unit211完整原第二梯度的几何六次支持式。** [完整纯证明](results/R150-appendix-unit211-original-second-gradient-geometric-sextic-and-four-special-zero-supports.md)：原十乘积余子式与首一Vg四基直接给6c_Zg4(Z)E=−Σρ_j∂H_j，位置次数≤(18,9,9,6)，现三SN余系数亦有普通标签。三个手算mod7满秩见证证明E在四特殊Z纤维均非恒零，活动位置支持各≤2；保十列降秩/E整零、全部厚度与∞，不判空或声称旧商独立。
 
 - **2026-11-29｜零叶三角的三条原头全为单位及完整邻点唯一恢复。** [完整纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-leaf-unit-heads-and-complete-linear-neighbor-recovery.md)：binary普通身份与原第三node方程逐个付Q_i单位/r_i；完整原六mean、十一H及十六P构成同A的31仿射行，保完整物理Hankel锥和g。最高乘法rank6给至多一个A，gcd(V2,R)=2[w]；原固定K的已刊cubic embedding再给三极式公共除子恰简单[w]，除后四次三列无基点。未关闭剩余两factor图。
