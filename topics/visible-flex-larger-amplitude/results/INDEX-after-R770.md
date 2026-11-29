@@ -294,3 +294,7 @@
 ## R825：两个真实reach障碍与整条有限四肩腰截线
 
 [完整15430B证明](R825-two-reach-obstructions-and-an-exact-macroscopic-four-shoulder-waist.md)在原两g全部13初图得D<6.067，故.1821足够覆盖.03D；.1971仅更强目标。真正内外球排R822原积分腰，直接负梯度证明全曲面短弦—内距不等式，再用全材料1-Lipschitz坐标排固定.70替代腰（两版均未运行）。第三版用真实角时钟密度构成全四肩/中央/帽腰凸闭截线，保原各材料长、所有端点/法向，截线reach≥.185；通过真实预弯腰g付全肩Gauss/空间两jet和两主曲率。全角延拓、13图/世界period及整面reach仍待同场真实解。
+
+## Run55原全相末态与36件可复算raw退存
+
+[完整四家末态](../notes/2026-11-29-run55-full-rectifying-spheres-terminal-conclusions.md)按每家细13相取实际极值，signed-rolls-gram峰178.8464在.825而非末.9。其他三家Gram2810.6404/427.1499/176.3700，全数未达度量/厚。完整[26119B身份表](../notes/2026-11-29-run55-original-and-retired-output-identities.json)保32原冻结源/工作流、真实3.12.16及依赖、run/job/四PID0、36原件path/Git/bytes/全SHA，原index和209次读ledger不退；已定活输入与后继无原数值依赖。仅退36件1844044B可重算raw，不退科学源或活恢复父。
