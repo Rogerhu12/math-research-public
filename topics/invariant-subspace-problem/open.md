@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-C175-success-3812-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-3813-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴，degree2闭。三邻γ/n0-muunit/Q0恢复保；单半[完整5seed首返175次χ覆盖](notes/2026-11-29-unique-half-five-seed-generic-success-8542.md) run46302352744、8.436963s/0，全20成/目标1/全部6原ordinary；仅A0/AD非零，必要χΘ核心≤700，全部新χ因式/整域未尝试。Aχ/Fitt4与2+2两参4源保，完整物理/算子桥续。
+1. rankH4余211/1⁴，degree2闭。三邻γ全unit；[整个n=Q=0原节点普通排除](notes/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-zero-D-quadratic-moment-face-is-empty.md)付n0中的μQ；一般n0尚开。单半5原首返C175/必要χΘ≤700整χ域未跑；2+2两参4源、211全位置31物理条件保，继续全图及算子桥。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
