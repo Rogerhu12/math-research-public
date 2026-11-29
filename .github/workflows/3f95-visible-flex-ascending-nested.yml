@@ -86,3 +86,39 @@ jobs:
           lscpu | grep -E 'Vendor ID|Model name'
           python -c 'import ctypes,glob,numpy; p=glob.glob(numpy.__path__[0]+"/../numpy.libs/libscipy_openblas*")[0]; lib=ctypes.CDLL(p); f=next((getattr(lib,x) for x in ("scipy_openblas_get_corename64_","scipy_openblas_get_corename","openblas_get_corename") if hasattr(lib,x)),None); print("OpenBLAS runtime", (setattr(f,"restype",ctypes.c_char_p),f())[1] if f else "unreported")'
           python -u "$S/3f95_r262_ascending_nested_successor.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --warm "$RUNNER_TEMP/crown-selected/fixed" --steps 12 --curvature-after-wall --out "$RUNNER_TEMP/asc-nested"
+
+      - name: Enclose the final accepted crown on the continuous frozen target and complete geometry
+        shell: bash
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
+          for n in 181 4096; do
+            node -e 'const fs=require("node:fs"),n=Number(process.argv[1]);fs.writeFileSync(process.argv[2],JSON.stringify(Array.from({length:n},(_,j)=>({pi:[2*j+1,6*n]}))))' "$n" "$RUNNER_TEMP/crown-queries-$n.json"
+            node "$S/3f95_r262_r351_point_frame.cjs" "$RUNNER_TEMP/crown-queries-$n.json" "$RUNNER_TEMP/crown-frame-$n.json"
+          done
+          python - <<'PY'
+          import hashlib, json, os, pathlib, subprocess, sys
+          w=pathlib.Path(os.environ['RUNNER_TEMP'])
+          s=w/'ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts'
+          out=w/'asc-nested'
+          record=json.loads((out/'actual-same-g-continuation.json').read_text())
+          if not record['four_grid_strict'] or not record['history']:
+              raise ArithmeticError('No accepted physical fields on the frozen target')
+          best=record['best']
+          children={r['field']:r['parent'] for r in record['history']}
+          current=best['field']
+          for _ in range(len(children)):
+              if current==record['parent']:break
+              current=children[current]
+          if current!=record['parent']:raise ValueError('Discontinuous accepted ancestry')
+          candidates=[p for p in (w/'crown-selected/fixed').glob('space8-8-step*.npz')
+                      if hashlib.sha256(p.read_bytes()).hexdigest()==record['parent']]
+          if len(candidates)!=1:raise ValueError('The audited 8/8 parent is missing')
+          subprocess.run(list(map(str,[sys.executable,'-u',s/'3f95_r262_ascending_child_directed.py',
+              '--manifest',w/'g07fine/manifest.json','--field',out/best['file'],
+              '--expected-field',best['field'],'--expected-coefficient',best['coefficient'],
+              '--parent-field',candidates[0],'--frame',w/'crown-frame-4096.json',
+              '--reference-frame',w/'crown-frame-181.json','--require-parent-decrease',
+              '--angles',4096,'--max-depth',14,'--goal',.048,'--allow-recomputed-child',
+              '--out',w/'nested-crown-whole.json'])),check=True)
+          PY
