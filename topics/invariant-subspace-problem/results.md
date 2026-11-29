@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **已证明／完整三邻仿射D列排空与一般gamma普通单位** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-entire-affine-nonneighbor-column-is-empty-and-quadratic-coefficient-unit.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-entire-affine-nonneighbor-column-is-empty-and-quadratic-coefficient-unit.md)：把3798实际返回与全部闭面/恢复/分母普通来源合成全厚度定理，明确Theta由实际mean的306倍组合消回，8原返三次旧单位；1∈I+(gamma)付gamma。两次数学调用完整保，不追加运行，不外推仿射n等单位。
+
 - **已完成实际返回／整个三邻仿射D列排空与一般二次系数gamma单位** — [2026-11-29-whole-affine-corrective-success-8542.md](notes/2026-11-29-whole-affine-corrective-success-8542.md)：明确数学第2次、仅改一字符；run46297385171/job141454332799，0.164173073s/0/20576KiB，全部9源先成/gcd1/Theta回mean/8原返三次已付单位。全厚度仿射面闭，gamma真unit；原NameError和其它冻尾保。
 
 - **已证明／全D-star原Delta恒等式及n=0的两原子单位覆盖** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-general-nonneighbor-star-delta-original-identities.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-general-nonneighbor-star-delta-original-identities.md)：实际三条D边与内部三边逐项给完整ED/ND/PD误差，Delta(Rmu−2f)=RnW+κED+4ND−2PD；仅nunit图付两个因子。n0的(mu,Q)共同零面，真实边差理想平方零，经已刊常数D-star普通提升返1；不选乘积分支，零程序。
