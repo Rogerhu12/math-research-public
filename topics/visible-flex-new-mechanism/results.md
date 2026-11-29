@@ -263,3 +263,5 @@
 - [R865（已证明的条件构造与整像不变量）：宽幅固定底面和所有欧氏对齐下的分离](results/R865-a-broad-stationary-bottom-and-whole-image-Euclidean-separation.md)。新全g；理想双轴整像的严格正下界不授有限等距壳。
 
 - [R866（已证明）：一实均曲率场、双侧全部Hopf矩、有界传播与真实外端空间位姿](results/R866-one-real-mean-curvature-field-and-both-marked-Enneper-Hopf-moments.md)
+
+- [R867（已证明）：真Enneper特征缝三阶兼容与精确半径设计单行](results/R867-four-characteristic-marks-and-an-exact-radius-design-equation-at-the-Enneper-seam.md)
