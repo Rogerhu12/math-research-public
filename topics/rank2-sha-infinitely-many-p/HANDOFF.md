@@ -9,14 +9,14 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-horizontal-certificates.md)保至R1078§25及全部此前归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)。
 
-- 最新实际pull --rebase：公开08:42:23 UTC/main 6ed8a018382aab0dada129faf0674c74506e114d（2026-11-29），私库08:42:36 UTC/main d7f5121a4e365a42e6fcc2b2580a231c0f2beb2a（2026-11-29）。
+- 最新实际pull --rebase：公开08:48:13 UTC/main 18239cb5742362f5168d896a5c130f84b527a79e（2026-11-29），私库08:48:03 UTC/main 721787e01830a107b5ecacf9227b4f40a9ad01ce（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse，后续pull不加depth1。08:24确认§24已推，环境又重置并丢shm；已重新部分克隆并实际pull。原路径现链接scratch下rank2-git-persistent-20261129-0827/public、private（Git目录同级）；私库objects因磁盘满整体暂移/dev/shm/rank2-private-objects-20261129-0843，重启须补对象，工作树及refs留scratch。勿手删packs；[环境旧记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 06:56–07:52曾因executor不可用错过07:48/07:49小时pull；已诚实记入上述完整H及log，恢复后继续实际两库pull。
-已推R295至§43、R1077至§33、R1078至§26。
+已推R295至§44、R1077至§33、R1078至§26。
 现继续双源真野Miller与新辅助射线；原q-log指定极及真实同源归一；七线同处配对与圆分导数。均未冒作完成。
 
-后续完整稿尚待逐篇根审/发布：R1077§34稿在checkpoints/e63-two-half-norms-and-global-antivariant-bockstein.md；双CM/D4真实BF混合正在审；R295§44–47根审稿在checkpoints/root-reviewed-20261129-0827/r295-44.json至r295-47.json；新简单极稿在git-recovery-checkpoints/original-s-inert-directed-simple-pole-global-comparison.md。
+后续完整稿尚待逐篇根审/发布：R1077§34稿在checkpoints/e63-two-half-norms-and-global-antivariant-bockstein.md；双CM/D4真实BF混合正在审；R295§45–47根审稿在checkpoints/root-reviewed-20261129-0827/r295-45.json至r295-47.json；新简单极稿在git-recovery-checkpoints/original-s-inert-directed-simple-pole-global-comparison.md。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -33,7 +33,7 @@ E63两点由5/11二下降独立；κ=2−δ、D=252、h=D/κ。完整ε63、253�
 
 ## 原 S 的独立直接门
 
-R295续登记至§43。§§41–42用原F_p、固定第三类微分和Cartier²把最大极压至固定H⁰(ω³(A))的指定simple pole。§43真全Hecke范数B_p(A)=p单位；原D_r/B_p^(p^r)中心极限为K_pJ′。固定W的cusp残数由Baker–Brumer非零；各SS盘完整残数分别收敛，原A中心与邻居之相消仍须排除。 [完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。
+R295续登记至§44。§§41–42用原F_p、固定第三类微分和Cartier²把最大极压至固定H⁰(ω³(A))的指定simple pole。§43真全Hecke范数B_p(A)=p单位；原D_r/B_p^(p^r)中心极限为K_pJ′。固定W的cusp残数由Baker–Brumer非零；各SS盘完整残数分别收敛，§44完整循环同源迹保KS的1/p与首振幅ξ^(−p^r)，反向偶层的指数分母不能被现有q精度吸收；原A中心与邻居之相消仍须排除。 [完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。
 
 
 [R295](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md) 原固定 S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)、X=x³、s6=1。真正普通Katz平方及AH usual全Selmer给 2+corankSha≤2ordG；原J′_S(0)≠0即足够（有理非零，无需单位）。R300全p-core保真实S，不能换输入。

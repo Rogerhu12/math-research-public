@@ -411,3 +411,74 @@ $$
 All other disks have separately known ordinary boundary residues, and $\sum_P S_P=-C_{\infty,p}\ne0$. Neither this nonzero total nor the simplicity of the $p+1$ original neighbouring points separates their limiting sum from $K_pJ'_p(0)$. Proving the required noncancellation for infinitely many primes remains open.
 
 Primary references: Andreatta–Iovita, “Katz type p-adic L-functions for primes p non-split in the CM field”, Comment. Math. Helv. 99 (2024), Lemma 3.1, https://ems.press/content/serial-article-files/48931?nt=1 . A. Brumer, “On the units of algebraic number fields”, Mathematika 14 (1967), 121–124, https://doi.org/10.1112/S0025579300003703 . For the ordinary fixed-weight identification see the preceding DLR note and its primary sources.
+
+## 44. The original neighbour residues under the full cyclic isogeny trace
+
+Keep the notation of the full Hecke norm and individual disk residue note. Thus $h=p-1,\ d=p+1,\ n=p^r,\ k=m_r+1=(p^2-1)n+1$, $B=B_p$ has weight $hd$, and $R_r=D_r/B^n$. All geometric modular evaluations below use the pulled-back differential, without any choice of a square root of a degree. The tame CM data and the weight-one test $W$, with a normalized simple pole at $A$, are fixed. Take an unramified coefficient extension when choosing frames and marked supersingular lifts.
+
+### 44.1. The exact returning and nonreturning factors
+
+For an order-$p$ subgroup $C$ of a marked elliptic curve $P=(E,\omega)$, let $Q_C=(E/C,\omega_C)$ with $\omega_C=(\varphi_C^*)^{-1}\omega$ and induced tame marking. For an order-$p$ subgroup $D$ of $E/C$ use $Q_{CD}$ with the twice-transported differential. Put
+$$
+ U_C(P)=\prod_{D\ne\ker\widehat\varphi_C}H(Q_{CD}).
+$$
+These are the $p$ distinct nonbacktracking paths starting at the given edge. The backtracking path is $[p]$ on $E$, so its differential at the endpoint is $\omega/p$ and its level marking is multiplied by $p$. Since $H$ is level one its value there is $p^h H(P)$. The normalization of the full neighbour product therefore gives the exact identity
+$$
+                B(Q_C)=H(P) U_C(P).
+$$
+Both original Gaussian forms come from representations unramified at $p$ with $a_p=0$ there (inert quadratic CM induction), and the bad right translates commute with the operator at $p$. Hence $\sum_C D_r(Q_C)=0$: in the geometric full Hecke trace the scalar or the common normalization multiplying this zero does not matter. On fine components the induced markings are those of the isogeny, including their determinant change. Using $D_r=B^nR_r$ now gives the literal meromorphic trace identity
+$$
+               \sum_C U_C(P)^n R_r(Q_C)=0.
+$$
+For example this is the $B$-twisted weight-one full trace after the common factor $H(P)^n$ has been removed. On the ordinary Igusa locus the canonical quotient contributes $p^{k}$ in the original geometric trace when using canonical Tate frames; the other $p$ noncanonical quotients have unit differential transport. At the ordinary cusp their sum divided by $p$ reads $U_p L=0$ in the limit, directly also from the $p$-depleted support of the original $L$. This latter assertion concerns coefficient convergence, without extending it to the supersingular disk.
+
+### 44.2. All neighbour residues as one literal trace of a germ
+
+Let $A_*$ be the unique characteristic-zero $H=0$ lift with special marked point the inverse Frobenius of $\bar A$, on the appropriate determinant component. Its curve has $j=0$, since the unique root is the lift with CM by $\mathcal O_K$. All its order-$p$ quotients have special marked point $\bar A$. Their duals have equianharmonic codomain and so all have $B=0$. They are distinct marked generic-fibre points: if two such isogenies with kernels $C_i,C_j$ have isomorphic marked codomains via $\iota$, then $\widehat\varphi_j\iota\varphi_i\in\operatorname{End}(A_*)=\mathcal O_K$ has norm $p^2$. It is $p$ times a sixth root of unity since $p$ is inert. On the fixed full tame level it is $[p]$, forcing that unit to be one. In $\operatorname{Hom}\otimes\mathbf Q$ this gives $\iota\varphi_i=\varphi_j$ and $C_i=C_j$. These exhaust the $p+1$ roots of the norm on the original disk, all simple by its tangent polynomial. The distinction between $A_*$ and the original marking $A$ is essential.
+
+Vary $P$ analytically very close to $A_*$, so the $d$ cyclic branches split and both degeneracy maps are étale there in characteristic zero. Under the isogeny, the precise KS identity for the transported frame is
+$$
+ \pi_2^*\operatorname{KS}(\omega_C^2)
+      =p^{-1}\pi_1^*\operatorname{KS}(\omega^2).
+$$
+It holds over the generic modular correspondence, for instance by checking the Tate curve on the component: on the noncanonical quotients $q'\!=\zeta_p^a q^{1/p}$ with transported Tate frame, and on the canonical quotient $q'=q^p$ with transported differential equal to $1/p$ times the Tate frame. Both give the factor $1/p$. Homogeneity permits every other frame. The sum of the original $d$ residues is therefore exactly
+$$
+ \operatorname {Res}_{P=A_*}
+ \left\{\frac{H(P)^{-n}}{p}\,
+   \sum_{C\subset E[p]}
+   \frac{W(Q_C)D_r(Q_C)}{U_C(P)^n}
+                 \operatorname{KS}(\omega^2)\right\}.                  \tag{44.1}
+$$
+Every branch is evaluated at the corresponding transported differential. The only singular factor at the center displayed outside the sum is $H^{-n}$; the functions in the sum are regular near this center since $W$ has its interior pole at $A$, not at the distinct order-conductor-$p$ points. Also $U_C(A_*)\ne0$ by the valuations below. Thus (44.1) extracts an actual $(n-1)$-jet on a single central disk after taking the full trace. Its branchwise amplitudes are $W(Q_C)U_C(P)^{-n}$; the unweighted trace of $D_r$ is zero.
+
+### 44.3. An exact ramified nontrivial character in the leading amplitude
+
+Use $t=H/e^h$ on the original $A$-disk, with a good frame defined over the unramified coefficient field. Write $t_i=t(Q_{C_i}(A_*))$. In the preceding note $t_i/\tau$ reduces to the $d$ distinct nonzero solutions of $y^d+\bar b_p=0$, where $\tau^d=p$. Over the maximal unramified extension all $d$ points split over the tame cyclic extension generated by $\tau$, and inertia acts transitively. The frame $e_i$ evaluated using this integral $e$ is a Néron generator. Relative to it the transported differential is $e_i/\alpha_i$ with $v_p(\alpha_i)=1/d$. Because the simple-pole principal coefficient of $W$ at $A$ is a unit outside fixed bad primes, $v_p(W(Q_i,e_i))=-1/d$. Hence the weight-one value in the transported differential is a unit. All these objects are Galois equivariant. The isogeny kernel is determined by the marked target as proved above, so it and its quotient are defined over the same splitting extension.
+
+Each of the $p$ factors of $U_i(A_*)$ is an order-conductor-$p^2$ CM value in the twice-transported frame. Its Hasse valuation in a Néron frame is $1/(pd)$; the two-step differential has valuation $(1+1/p)/d$ from the cyclic Lubin–Tate kernel. Consequently its value of $H$ in the transported frame has valuation $1/(pd)+h(1+1/p)/d=p/d$. In particular $v_p(U_i(A_*))=p^2/d$. Set $\mathcal A_i=W(Q_i)U_i(A_*)^{-n}$. Then $v_p(\mathcal A_i)=-p^2 n/d$. Writing $\xi(\sigma)=\overline{\sigma(\tau)/\tau}$, inertia acts on the first nonzero graded terms by
+$$
+ \overline{\sigma(\mathcal A_i)/\mathcal A_i}
+           =\xi(\sigma)^{-p^2 n}=\xi(\sigma)^{-n}.
+$$
+The formula follows by dividing $\mathcal A_i$ by $\tau^{-p^2n}$: inertia acts trivially on residues of units. Since $p\equiv-1\bmod d$, this is one of the two faithful characters $\xi,\xi^{-1}$. In particular the amplitudes cannot be a common scalar on the branches even in their first nonzero graded term. The unweighted identity $\sum_C D_r(Q_C)=0$ does not by itself remove them from (44.1).
+
+One may read the tame character by means of a primitive Lubin–Tate $p$-torsion parameter $z$ for $A_*$. It has valuation $1/(p^2-1)$. The graded character on $\tau$ is the same as on $z^{p-1}$, since their ratio is a unit and inertia fixes its residue. For the local CM unit $u$ acting by $[u]$ on this parameter, $\xi(u)=\bar u^{\,p-1}$, where the bar in this expression denotes reduction to the residue field. On the global sixth roots of unity $\xi^{-n}(u)=u^{2n}$, with order three on $\mu_6$. Reversing local reciprocity reverses all the characters and leaves this nontriviality in place. Thus promoting this leading angle to an algebraic global Hecke twist requires a compensating archimedean or tame character on the global units if the rest of the toric input is held fixed. The principal-part result concerns the actual local test $W$, without making that global transport.
+
+### 44.4. Exact cost of an inverse even sphere
+
+For $A_j=A_*/C_j$ with $C_j$ cyclic of order $p^j,\ j\ge2$, set $a_j=1/(p^{j-1}d)$. Its Hasse valuation is $a_j$. Of its $p+1$ order-$p$ neighbours, $p$ continue to $A_{j+1}$ with differential valuation $a_j/p$ for the last step. Each $H$ transported from such a neighbour has valuation $a_j/p+h a_j/p=a_j$. The unique up-edge to $A_{j-1}$ is dual to a final down-edge with valuation $a_j$, so has differential valuation $1-a_j$. Its transported $H$-value has valuation $p a_j+h(1-a_j)=h+a_j$. Deducting the $h$ in the norm gives
+$$
+ v_p(B(A_j,\omega_j^{\rm Ner}))=d a_j=p^{1-j}.
+$$
+In the frame transported all the way from $A_*$ add $hd\cdot p(1-p^{-j})/(p^2-1)$. The resulting valuation is exactly $p$ for every $j\ge2$, whereas $v_p(B(A_*,\omega_*))=1$.
+
+In length two the sum of all paths of $D_r$ is zero by its Hecke equation. Removing the $p+1$ returning paths gives precisely
+$$
+ \sum_{C,D\ne {\rm dual}}D_r(Q_{CD})
+      =-(p+1)p^k D_r(\langle p\rangle A_*,\omega_*).
+$$
+If one solves this for the weight-one normalized central value, the transported $R_r(Q_{CD})$ coefficients (including the $B^n$ ratio) have valuation
+$$
+        -k+(p-1)n=-(p^2-p)n-1.
+$$
+The tame central diamond marking must be retained; its $B$ has the same level-one value. The above is the precise denominator in each term before angular cancellation. In particular the depth-$r+1$ ordinary congruence by itself cannot absorb it. The formula does not estimate the cancellations in the full sphere. The original goal still requires noncancellation between (44.1) and the ordinary boundary residue on the specified disk for infinitely many distinct $p$.

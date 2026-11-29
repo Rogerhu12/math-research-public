@@ -458,3 +458,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R295§43：真实全Hecke范数、逐超奇异盘极限与非零cusp残数
 
 真全邻居Hasse范数在原A为p乘单位，D_r/B_p^(p^r)在原点的极限精确为非零常数乘J′。固定RR测试及Baker–Brumer给cusp残数非零；逐盘完整残数分别Cauchy且总和非零，原A中心与邻居仍须排相消。 [同编号全文](results/R295-original-s-inert-marked-poles-and-cartier-readers.md)。
+
+### R295§44：完整循环同源迹、实际faithful首角与反向偶层成本
+
+保逆Frobenius标A*及全部p+1真邻居，KS搬运为1/p，原邻居残数成为同一中心的完整高jet；其实际首振幅为ξ^(−p^r)，不可用无权T_p=0消除。给反向两层的准确指数分母和所有diamond标。 [同编号全文](results/R295-original-s-inert-marked-poles-and-cartier-readers.md)。

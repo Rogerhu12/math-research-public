@@ -801,3 +801,9 @@ R1077§33非FF后立即实际pull --rebase：公共已读911344a7bdca234feb57541
 ## 2026-11-29 08:42:37 UTC：R295§43：真实全Hecke范数、逐超奇异盘极限与非零cusp残数
 
 手核完整p+1邻居范数和不同标A/A*、真实Néron运输、原中心阶乘归一、固定principal-part障碍以及Baker–Brumer适用条件；binomial逐盘提取保全部j项并严格给Cauchy。根审正文SHA256 afcd735798364dace08b0078cfcd41d890445955ac853c98964f04611edfd8c1。仅普通总残数非零，不据此宣布原J′非零。此前公共pull因共享磁盘瞬时写满失败；私库对象目录完整移至shm后恢复，未手删任何pack，重新实际pull。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+## 2026-11-29 08:48:03 UTC：R295§44：完整循环同源迹、实际faithful首角与反向偶层成本
+
+手核双向p同源的全部物理diamond标、B(Q_C)=H(P)U_C、KS运输1/p和首角ξ^(−p^r)；反向两层系数估值−(p²−p)p^r−1，未以无权Hecke本征零消去高jet。根审正文SHA256 7a5e1a80e3fdd50530251078033e4a37c95d81fc333d1b586a3e4d29371f0945。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R295§44非FF后立即实际pull --rebase：公共已读18239cb5742362f5168d896a5c130f84b527a79e（2026-11-29 08:48:13 UTC），根/本题README diff为空；更新本次未发布提交并重推。
