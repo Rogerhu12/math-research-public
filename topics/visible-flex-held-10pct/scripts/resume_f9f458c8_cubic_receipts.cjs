@@ -6,8 +6,9 @@ const {spawn, spawnSync} = require("node:child_process");
 const readline = require("node:readline");
 
 module.exports = async function run(core, branch="G001") {
-  if (!["G001","G012"].includes(branch)) throw Error("Unknown continuation");
+  if (!["G001","G012","mixed15"].includes(branch)) throw Error("Unknown continuation");
   const repaired=branch==="G012";
+  const mixed=branch==="mixed15";
   const temp = process.env.RUNNER_TEMP;
   const repo = process.env.GITHUB_WORKSPACE;
   const topic = process.env.TOPIC;
@@ -24,9 +25,9 @@ module.exports = async function run(core, branch="G001") {
     !/token|secret|password/i.test(name)));
   const args = ["--kill-after=30s", "315m", "python", "-u",
     path.join(repo, topic, "scripts/resume_f9f458c8_gauge_ci.py"),
-    "--repo", repo, "--work", path.join(temp,repaired?"slow36-repair-4904-physics":"slow36-cubic-bvp-physics"),
+    "--repo", repo, "--work", path.join(temp,mixed?"mixed15-physics":repaired?"slow36-repair-4904-physics":"slow36-cubic-bvp-physics"),
     "--save", fields, "--slow36",
-    ...(repaired?["--accepted-pair",path.join(temp,"accepted-slow36-pair")]:
+    ...(mixed?["--mixed15-anchor",path.join(temp,"mixed15-accepted-original"),"--mixed15-source-head",env.MIXED15_SOURCE_HEAD]:repaired?["--accepted-pair",path.join(temp,"accepted-slow36-pair")]:
       ["--small-cubic","--resonant-input",path.join(temp,"actual-cubic-seed")])];
   const child = spawn("timeout", args, {cwd: repo, env, detached:true, stdio:["ignore","pipe","inherit"]});
   const completion = new Promise((resolve, reject) => {
@@ -46,6 +47,8 @@ module.exports = async function run(core, branch="G001") {
     fs.appendFileSync(path.join(fields,"rules-read-heads.txt"), head.stdout);
   }
   const timer = setInterval(checkRules, 3000000);
+  const stopProgress=mixed?require("./resume_f9f458c8_mixed15_progress.cjs")
+    .start(core,client,path.join(temp,"mixed15-physics"),fields):()=>{};
   const suffix = process.env.GITHUB_RUN_ID+"-"+process.env.GITHUB_RUN_ATTEMPT;
   const log = readline.createInterface({input:child.stdout, crlfDelay:Infinity});
   try {
@@ -59,7 +62,7 @@ module.exports = async function run(core, branch="G001") {
         continue;
       }
       const dir=path.join(fields,"stage-returns",record.live_accepted);
-      const metrics=[["G",record.gauge.toPrecision(9)],["d",record.delta.toPrecision(9)],
+      const metrics=[["G",record.gauge.toPrecision(9)],...(mixed?[["c9",record.physical_a9_share.toPrecision(9)]]:[]),["d",record.delta.toPrecision(9)],
         ["r",record.rms.toExponential(3)],["b",record.physical_bc.toExponential(3)],
         ["e",record.metric.toExponential(3)],["M",record.modes],["n",record.nodes]]
         .map(([key,value])=>key+value).join("-");
@@ -82,6 +85,7 @@ module.exports = async function run(core, branch="G001") {
     }
   } finally {
     clearInterval(timer);
+    stopProgress();
   }
   const end=await completion;
   if (end.code!==0) core.setFailed("Original scientific process returned "+JSON.stringify(end));

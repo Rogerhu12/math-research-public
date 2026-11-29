@@ -61,6 +61,8 @@ def main():
     parser.add_argument("--resonant-input",type=Path,help="Complete native small-positive-G seed and its exact chart")
     parser.add_argument("--small-cubic",action="store_true",help="Continue the separately computed physical G=.001 cubic field")
     parser.add_argument("--accepted-pair",type=Path,help="The recovered strict G=.001 and G=.012 field directories")
+    parser.add_argument("--mixed15-anchor",type=Path,help="First accepted mixed15 complete original solver return")
+    parser.add_argument("--mixed15-source-head",help="Exact Git revision of the adopted mixed15 source")
     parser.add_argument("--slow36",action="store_true",help="Use the slow36 radial profile and the R119-B physical nucleus")
     args=parser.parse_args()
     if args.cold_input:
@@ -127,16 +129,23 @@ def main():
         if not args.slow36 or args.small_cubic or args.resonant_input or args.original_leaf:
             raise ValueError("The accepted pair belongs to the slow36 M24 design")
         initialG=.012
-    scaled_branch=args.small_cubic or args.accepted_pair is not None
+    mixed=args.mixed15_anchor is not None
+    if mixed:
+        if (not args.slow36 or args.resonant_input or args.accepted_pair or args.original_leaf or
+                not args.mixed15_source_head):
+            raise ValueError("The mixed15 continuation requires its distinct accepted physical anchor")
+        initialG=.0002
+    scaled_branch=args.small_cubic or args.accepted_pair is not None or mixed
     state.update(start_gauge=initialG,target_gauge=target,bootstrap_sha256=digest(work/"recovery-setup.json"))
     if args.slow36:
-        source_profile=scripts/"geometry_f9f458c8_cap_slow36_profile.json"
+        source_profile=scripts/("resume_f9f458c8_gauge/mixed15-profile.json" if mixed else
+                                "geometry_f9f458c8_cap_slow36_profile.json")
         profile=read(source_profile)
         if (target!=.1422 or len(numerators)!=24 or numerators[0]/den!=.1238 or
                 profile["delta"]!=.0645 or profile["vu"]!=.36):
             raise ValueError("The slow36 radial profile or the R119-B nucleus changed")
-        state.update(case="slow36_near_G_M24",profile_sha256=digest(source_profile),
-                     target_coefficients_sha256=digest(cores_path),direct_target_first=not bool(args.resonant_input or args.accepted_pair))
+        state.update(case="fixed_mixed15" if mixed else "slow36_near_G_M24",profile_sha256=digest(source_profile),
+                     target_coefficients_sha256=digest(cores_path),direct_target_first=not bool(args.resonant_input or args.accepted_pair or mixed))
     else:
         original_profile=read(topic/"notes/2026-11-28-design-single-gentle-linear-root-observed.json")
         profile=original_profile["actual_linear_seed_profile"]["parameters"].copy()
@@ -171,6 +180,11 @@ def main():
         from resume_f9f458c8_g012_pair import accepted_pair
         pair,chart,state["original_accepted_pair"]=accepted_pair(args.accepted_pair,profile,port,repo,work)
         print(json.dumps({"consumed_original_accepted_pair":state["original_accepted_pair"]}),flush=True)
+    if mixed:
+        from resume_f9f458c8_mixed15_transport import accepted_anchor,predict
+        adopted,chart,mixed_source,state["original_mixed15_anchor"]=accepted_anchor(
+            args.mixed15_anchor,profile,port,repo,work,args.mixed15_source_head)
+        print(json.dumps({"consumed_mixed15_anchor":state["original_mixed15_anchor"]}),flush=True)
     baseline=work/"m24-tail-settings.json"
     factory=scripts/"resume_f9f458c8_gauge/material_support_factory.py"
     prior=None
@@ -205,7 +219,7 @@ def main():
                 "--source-topic",work/"shared-source","--config",baseline,"--baseline-port",port,"--outdir",portdir)
             port=portdir/"linear-port.json"
         goal=np.pad(target_coeff,(0,modes-len(target_coeff)))
-        direct=args.slow36 and not (args.resonant_input or args.accepted_pair) and modes==24 and prior is None
+        direct=args.slow36 and not (args.resonant_input or args.accepted_pair or mixed) and modes==24 and prior is None
         if args.original_leaf and not args.slow36:
             raise ValueError("The recovered leaf belongs to the slow36 physical input")
         if prior is not None:
@@ -221,6 +235,13 @@ def main():
         anchor=None
         older=None
         step=.0004 if args.small_cubic else .002
+        if mixed:
+            step=.0001 if modes==24 else min(.002,.35*lam)
+            if modes==24:
+                anchor=adopted
+                strictG,accepted_path=anchor[:2]
+                prior=(strictG,accepted_path)
+                lam=anchor[0]+step
         if args.accepted_pair and modes==24:
             earlier,anchor=pair
             older=(earlier[0],earlier[2])
@@ -244,7 +265,17 @@ def main():
                 weight=(lam-anchorG)/(target-anchorG)
                 x,y,p,scale=[z[k].copy() for k in ("x","y","p","pscale")]
                 coeff=p[1:]*scale
-                if scaled_branch and not older:
+                if mixed and not older:
+                    if modes==24 and anchor_run==adopted[1]:
+                        y,p=predict(run,directory,anchor_run,z,mixed_source,options)
+                    else:
+                        # First prediction after an accepted same-G mode lift.
+                        ratio=lam/anchorG
+                        y*=ratio
+                        for j,degree in ((2,2),(3,1),(4,2),(5,3),(6,2),(7,3),(9,3)):
+                            p[j-1]*=ratio**degree
+                        p[0]-=.04519621*(lam**2-anchorG**2)
+                elif scaled_branch and not older:
                     # The fixed warp mixes angular coefficients of the first-order state.
                     # The physical support coefficients have their own harmonic orders.
                     ratio=lam/anchorG
@@ -381,6 +412,9 @@ def main():
                 artifact("accepted",[runfile,field,out/"physical.npz",out/"gauge-first-boundary.json",
                                       initial,config,profile_path,chart,port,baseline,command])
                 if scaled_branch:
+                    if mixed:
+                        row["physical_a9_share"]=checked["odd_support_coordinates"]["physical_normal_support_coefficients"][2]/lam
+                        state["accepted"][-1]["physical_a9_share"]=row["physical_a9_share"]
                     full=dict(row,physical_coefficients=checked["odd_support_coordinates"]["physical_normal_support_coefficients"],
                               parameters=raw["parameters"],pscale=z["pscale"].tolist(),
                               physical_sha256=digest(out/"physical.npz"),gates=checked["gates"])
@@ -391,7 +425,7 @@ def main():
                                           delta=row["physical_delta"],rms=row["rms"],metric=row["metric"],
                                           physical_bc=row["physical_bc"],nodes=row["nodes"],modes=modes,
                                           first=len(state["accepted"])==1,source_sha256=row["run_sha256"],
-                                          raw_sha256=row["raw_sha256"])),flush=True)
+                                          raw_sha256=row["raw_sha256"],**({"physical_a9_share":row["physical_a9_share"]} if mixed else {}))),flush=True)
             else:
                 fail_label="direct-target-unaccepted" if direct else "last-unaccepted"
                 pointer=out/"latest-unaccepted-nodal-checkpoint.json"
@@ -414,8 +448,10 @@ def main():
             if row["accepted"] and lam==target:
                 phase("accepted target G; attach the actual nonlinear tail and solve its design delta")
                 dn=work/"plain-gauge-actual-dn"
-                dn_rc=run("actual-nonlinear-dn",scripts/("resume_f9f458c8_gauge/slow36_actual.py" if args.slow36 else
-                            "resume_f9f458c8_gauge/continue_plain_actual_dn.py"),
+                actual_name="mixed15_actual.py" if mixed else "slow36_actual.py"
+                family_entry=scripts/"resume_f9f458c8_gauge"/actual_name
+                design_entry=family_entry if args.slow36 else scripts/"resume_f9f458c8_gauge/continue_plain_actual_dn.py"
+                dn_rc=run("actual-nonlinear-dn",design_entry,
                     "--repo",repo,"--work",work,"--source-run",runfile,"--tail-config",baseline,"--outdir",dn,required=False)
                 summary=read(dn/"summary.json")
                 files=[dn/"summary.json",dn/"plain-gauge-frozen-design.json",baseline,port]
@@ -437,8 +473,8 @@ def main():
                     raise RuntimeError("Full actual nonlinear DN did not pass")
                 phase("freeze the returned nonlinear-DN metric and launch the first fixed-metric solve")
                 fixed=work/"plain-gauge-first-fixed"
-                fixed_rc=run("first-fixed-metric",scripts/("resume_f9f458c8_gauge/slow36_actual.py" if args.slow36 else
-                               "resume_f9f458c8_gauge/first_fixed_actual.py"),
+                fixed_entry=family_entry if args.slow36 else scripts/"resume_f9f458c8_gauge/first_fixed_actual.py"
+                fixed_rc=run("first-fixed-metric",fixed_entry,
                     "--repo",repo,"--work",work,"--coupling-summary",dn/"summary.json",
                     "--outdir",fixed,"--tol","1e-7","--radial-refine",2,required=False)
                 fixed_files=sorted(fixed.rglob("run.json"))

@@ -10,7 +10,7 @@ from scipy.integrate import solve_ivp
 from geometry_f9f458c8_double_resonant_seed import refine_projected_grid
 
 
-def mixed15_third_seed(model, nodes=401, fraction9=.15, radial_rms_target=None, max_nodes=1800, order=3):
+def mixed15_third_seed(model, nodes=401, fraction9=.15, radial_rms_target=None, max_nodes=1800, order=3, mesh=None):
     from fixed_metric_mode3_bvp import merge_profile_mesh
 
     p = np.zeros(model.M)
@@ -281,7 +281,20 @@ def mixed15_third_seed(model, nodes=401, fraction9=.15, radial_rms_target=None, 
     if np.max(np.abs(actual-expected))>3e-15:
         raise ValueError("Unexpected actual physical-parameter readback from the odd-sum gauge")
 
-    x=merge_profile_mesh(np.linspace(0.,1.,nodes),model.chart_breaks)
+    if mesh is None:
+        x=merge_profile_mesh(np.linspace(0.,1.,nodes),model.chart_breaks)
+    else:
+        x=np.asarray(mesh,dtype=float).copy()
+        if (x.ndim!=1 or x.size<2 or not np.isfinite(x).all() or x[0]!=0.
+                or x[-1]!=1. or np.any(np.diff(x)<=0)):
+            raise ValueError("Expected the full strictly increasing material mesh on [0,1]")
+        breaks=np.asarray(merge_profile_mesh(np.array([0.,1.]),model.chart_breaks),dtype=float)
+        for t in breaks:
+            i=np.searchsorted(x,t)
+            lo=max(0,i-1)
+            hi=min(len(x),i+1)
+            if np.min(np.abs(x[lo:hi]-t))>2e-12:
+                raise ValueError("The supplied material mesh omits an original profile join")
     angular=max(2048,128*model.M)
     basis=flow.basis(angular)[0]
     def projected(xx):

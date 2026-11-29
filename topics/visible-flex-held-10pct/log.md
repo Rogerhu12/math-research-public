@@ -638,3 +638,10 @@ read-g001只做最小branches:[main]过滤并修正slow36为径向物理profile�
 [五组三阶原场/独立原Hermite五点/实际native对照](notes/2026-11-29-f9f458c8-math-mixed15-full-cubic.md)已全部保存源码与小数据。原生prepare141461567686在G=.0002真420→598，全部597格RMS1.7717170992902544e−7，weighted97∞1.259878118632592e−14、physical24∞2.5197562372651838e−16；与独立598点值相差9.36e−14。真raw7b637e53ae9219075475fd8103a3a05b0640af7f558d860fa8eb12a2bf45ac51；全部物理p/scale/源/输入关联保[实际小回执](notes/2026-11-29-f9f458c8-numeric-mixed15-G0002-native-input.json)。根亲读日志。原完整Newton/audit141462119995已实际运行；prepare没有被记为accepted。该物理profile的持续全变量续接代码正在独审，首真场过原门后直接消费，不重算首场。
 
 本包之前native job141461438535于19:13:44.465实际pull b2593b8f94f8716c0456556b490601487a8d2bb0→push cb573a8ddf15638545cea1445b05e8bce65771eb，根/题规则未变。双仓下一真pull仍≤19:47 UTC。
+
+
+## 2026-11-29 19:37 UTC — 后继 mixed15 完整真场运输、全门续算与真DN/fixed源审定
+
+[完整执行源](notes/2026-11-29-f9f458c8-native-mixed15-complete-continuation.md)已由根和独立子代理完整审查并保存。原首场run46299708489的真实严格返回尚未读取，后继workflow暂不触发；原prepare不冒accepted。首跨.0002→.0003以全部73态/24p的解析三阶与实际真场差预测，其后两真PPoly全场/全p secant。旧首源取事件cb573a校验，mesh扩展保原全部x/断点/尺度；所有原source/input/raw/physical/97BC/RMS/metric门不变，真DN之后才固定真实g。
+
+仅未来mixed15续算配置每12分钟一个原标量快照（<10KB/3日），无数组/矩阵/新假科学值；原G001/G012不加载。后继小回执加真实a9/G，以区分强/弱混合候选。前条实际native job141464168298真pull04ff60b4eea4162a1d88575f704b8ac9d978114d→pushd2afb65bc32fd12cc45eaa0c85007cfa829501dd，于19:22:55.096 UTC，两README未变。
