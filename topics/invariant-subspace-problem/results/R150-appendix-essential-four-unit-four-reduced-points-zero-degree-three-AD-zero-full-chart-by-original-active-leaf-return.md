@@ -182,4 +182,4 @@ $$
 
 故 $G_{BC}$ 也为单位。于是前稿所用 $BD/CD$ 单位图确实覆盖整个原 $AD=0$ 商。其原 $P'(t)$、$B(t)$ 单位、两条边恢复及活动四点 Gram 行列式单位，都可以在该完整闭面上使用。
 
-仍没有支付 $G_{AB}$ 或 $G_{AC}$ 分别为单位。特别，$G_{AD}=G_{AB}=0$ 与 $G_{AD}=G_{AC}=0$ 的混合两缺边图继续保留，只获得前稿中允许 $x$ 或 $y$ 为零的原恢复式。这不是整个 $AD$ 零边面的排除，也不是普通 Hilbert 不变子空间问题的完成。
+本篇自身没有支付 $G_{AB}$ 或 $G_{AC}$ 分别为单位，原恢复式始终允许 $x$ 或 $y$ 为零。随后[混合两缺边面的四条原 mean 返回](R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-mixed-adjacent-two-missing-edge-mean-return.md)另行排除了 $AD=AB=0$ 与 $AD=AC=0$，所以结合该新证明，整个 $AD=0$ 面的另外五条活动边现都为单位。这仍不是整个 $AD$ 零边面的排除，也不是普通 Hilbert 不变子空间问题的完成。

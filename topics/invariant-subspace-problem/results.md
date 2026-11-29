@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜已证明：三邻非零矩的全部六个混合相邻两缺边面为空。** [原四mean普通返回](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-mixed-adjacent-two-missing-edge-mean-return.md)：原CA与已证相对边证书支付规范和f/h/R，四mean显式链给z=b(f−1)=c(h−1)=d−1/2，再由Δ准确身份返(z+b)(z+c)=bf·ch单位。三角第三边e无需反演，全部半权/非约化厚度保。此新证明真正补齐3526纠正时保留的图轨道；从此才可得三邻m≠0活动图仅K4或单缺边（后者仍两轨道）。无数学执行。
+
 - **2026-11-29｜已证明：3540的AD零边横截与恢复覆盖完整原AD0面。** [完整AD0范围与普通来源](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-AD-zero-full-chart-by-original-active-leaf-return.md)：把旧无活动叶结论的原polar来源具体用于AD=BD=0，Hermite/旧差支付CD；原D两偏导、ED与CA给显示单位返回，B/C交换付BD/CD。旧opposite再付BC，故P′/B/detG及κ二次可用于整个AD0；AB/AC零面仍保。这是3540范围扩展，未把旧活动叶排除重报为新结论；无数学执行。
 
 - **2026-11-29｜已证明：四邻非零矩活动路径的 b=c 整个闭面为空。** [R150 路径相等中权排除](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-nonzero-moment-active-path-equal-middle-weights-exclusion.md)：真同m端点交叉给ΔQ，普通互素CRT保厚度；Δ0首二矩返旧unit，Q0完整q²=−3两根保，第一矩P4及两内部cross的E6均有显示普通误差/乘子。手写长除与保实际度mod5两步证明QQ互素，给完整原单位返回；b−c（亦a−d）付unit，一般路径未闭，无数学执行。
