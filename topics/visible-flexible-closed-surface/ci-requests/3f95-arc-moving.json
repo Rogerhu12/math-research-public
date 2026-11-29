@@ -1,0 +1,20 @@
+{
+  "session": "Astra-visible-flex-3f95e8ce-20261129",
+  "request": "actual scale/height/cut solve then one fixed-metric refinement; true continuous support must exceed .113",
+  "source": "960501aaed4cb203eb1c28f5af2a1c916fd4c762",
+  "numericalSupportReserve": 0.125,
+  "previousNumericalReserve": 0.14,
+  "actualReachRequirement": 0.113,
+  "unchangedOtherConstraints": true,
+  "proofs": [
+    "R351",
+    "R353",
+    "R349",
+    "R354"
+  ],
+  "fixtures": [
+    "true native cut jets",
+    "bounded-memory original R262 linear system"
+  ],
+  "saveArtifacts": false
+}
