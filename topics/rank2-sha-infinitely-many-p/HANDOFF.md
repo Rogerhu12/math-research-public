@@ -12,7 +12,7 @@
 
 ## 实际同步和工作区
 
-- 最新实际pull --rebase：公开00:58:39 UTC/main 9ac3e112d561dacc5d5003e5c6b646ddb8795e03（2026-11-29），私库00:56:53 UTC/main 268205cd979b282bda90a2b44ad2d94b7c71d217（2026-11-29）。
+- 最新实际pull --rebase：公开01:02:43 UTC/main 3d6d797c402a779f893f1f7f5388e01985f0d9fa（2026-11-29），私库01:00:57 UTC/main 13946d4c02f820e522569782c48138cf80a40197（2026-11-29）。
 - 四README blobs依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；真实diff均空，QUEUE认领保持。
 两库blob:none/depth1/sparse；public检出本题和.github/workflows，private检出README/QUEUE/本题README。两.git指工作区rank2-{public,private}-git-metadata-20261128-persistent；packs勿删。磁盘中断/恢复/API备用与真实pull区别见[记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)及log；API不是pull。只清过本会话恢复检出的逐SHA相同副本，独有文件及所有git元数据保留。index.version4只压索引；写文件先临时写全再原子替换。
 
@@ -32,6 +32,8 @@ strict余秩s−1，s=2+t、fullSha无限的t为正偶数；fullSha有限⇔stri
 [§§1–16](results/R1073-original-fixed-quadratic-curve-pair-and-central-certificates.md)、[§§17–35](results/R1073-original-first-shell-traces-and-modular-unit-geometry.md)、[§§36–44](results/R1073-original-aligned-curvature-and-genus-two-readers.md)保所有原390/5/双13层及固定权。
 完整N_p=−Σbarρ(T)^p X(T)^(2p)y(T)S_(n−1)(x_T³)，p=6n±1；惰性化ΣρG²j_p，普通全裂保barρX²j_p。原固定N在全部惰性及固定正规M全裂普通素集合有正upper-log非零密度≥1/[2d(d+1)]。N′来自原ρ/λ、N5来自ελ⁵；真实λ²=x及Q=(1/x,y/λ³)非挠和原K独立、全部Galois轨已付。
 真属二/秩五连接、全部division迹和Miller/Fourier/Fay已保；N′=a[z^(p−1)]τζf中的固定τζ不可丢，普通N5还保(a−1)(A₁+X₃)。**主桥仍是原坏fullSha⇒完整N、N′或N5为零；未付。**当前正在把原δ双盘原函数与真实倒数/Frobenius首Bockstein对接。
+
+[§45](results/R1073-original-reciprocal-truncations-and-delta-branches.md)：固定复共轭全和S_c由原六单位严格主导证明非零；c素类上同p的N′截断与下一截断不等。坏条件尚未迫这两者同时零/相等。
 
 ## 原Prym与负二分支：R1076
 

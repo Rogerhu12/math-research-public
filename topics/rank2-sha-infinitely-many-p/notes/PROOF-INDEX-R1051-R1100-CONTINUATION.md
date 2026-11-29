@@ -509,3 +509,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1067 §137：实际首精度六个当地 Kummer 行的充要检测
 
 在原 BV3 五低零的范围，原 j=2、模 p 的六个当地 Kummer 行全零，当且仅当三单槽和三条二次关系成立。反向逐个测试全部真单位，另核统一元的驯型，使用完整 Hilbert 对偶；不把局部检测提升为全域或更高精度结论。 [同编号全文](../results/R1067-original-full-moment-descent-and-two-variable-comparisons.md)。
+
+### R1073 §45：原倒数相邻截断在固定复共轭素类不等
+
+同一原 p、同一 h 的两个实际相邻截断之差等于固定复共轭全和 S_c 的约化乘单位。原本原 2δ 支撑给六个单位向量严格主导完整绝对收敛尾，故 S_c≠0；Chebotarev 的一个无限惰性类上两截断不能同时为零。原坏 Sha 尚未迫两者为零或相等。 [同编号全文](../results/R1073-original-reciprocal-truncations-and-delta-branches.md)。
