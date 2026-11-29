@@ -6,7 +6,7 @@ $$
  .958\le l\le1.015,\qquad -.430\le h\le-.175 .
 $$
 
-Here the endpoints denote the binary64 numbers supplied to the solver. For every point on either kept region, oriented R347 support is greater than .1245 and absolute height is greater than .488. The Euclidean norm is less than 1.8795 and the R340 mixed arm bound is less than 3.759. All absolute principal curvatures are less than 8.83357, below $1/.113$. On the subbox $l\ge.975$ they are also below $1/.115$. Every cap keeps its own R349 full relative metric estimate $2.57212\,10^{-8}$. These facts apply under both actual registrations needed by the upper and lower bridges.
+Here the endpoints denote the binary64 numbers supplied to the solver. For every point on either kept region, oriented R347 support is greater than .13184467 and absolute height is greater than .49529. The Euclidean norm is less than 1.8795 and the R340 mixed arm bound is less than 3.759. All absolute principal curvatures are less than 8.83357, below $1/.113$. On the subbox $l\ge.975$ they are also below $1/.115$. Every cap keeps its own R349 full relative metric estimate $2.57212\,10^{-8}$. These facts apply under both actual registrations needed by the upper and lower bridges.
 
 ## Two estimates for the previously narrow support margin
 
@@ -26,13 +26,13 @@ The entire final prefix is high enough for that offset formula, as established i
 
 ## Simultaneous similarity, size and curvature
 
-Every original point satisfies $|X|<(1.8795-h_0)/l_0<2.137$. Its unchanged oriented normal is $N$. For every pair in the claimed rectangle,
+R25 bounds the entire original R21 image at every phase by $R_{25}=2131902881202937/1125899906842624<1.893511$. Its position ledger binds this same common-cut metadata and geometry. The second estimate $|X|<(1.8795-h_0)/l_0$ follows from the reference placement. Write $R=\min(R_{25},(1.8795-h_0)/l_0)$ and let $N$ be the unchanged oriented normal. For every pair in the claimed rectangle,
 
 $$
- |Y-Y_0|\le |l-l_0|\,(1.8795-h_0)/l_0+|h-h_0|<.269096447 .
+ |Y-Y_0|\le |l-l_0| R+|h-h_0|<.261805304 .
 $$
 
-This is also an upper bound for the decrease of the formal field's support, and for the decrease of the height. Subtracting it from the previous lower estimates gives $W(Y)\cdot N>.1245$ and $z(Y)>.488$. The lower half follows by reflection. The original $z(X)$ is positive as well. Therefore $l|X_{xy}|$, $l z(X)+h$, and both claimed size functions attain their conservative maxima at the common upper corner $(1.015,-.175)$. The full R354 upper bounds at that actual corner apply. The retained subset property gives the results for every intermediate cut depth, without interpolation of cap surfaces. The physical common correction starts above 1.8721644, so every selected actual BVP inlet stays in the analytic native chart; the support proof past that latitude uses its genuine corrected continuation.
+This is also an upper bound for the decrease of the formal field's support, and for the decrease of the height. Subtracting it from the previous lower estimates gives $W(Y)\cdot N>.13184467$ and $z(Y)>.49529$. The lower half follows by reflection. The original $z(X)$ is positive as well. Therefore $l|X_{xy}|$, $l z(X)+h$, and both claimed size functions attain their conservative maxima at the common upper corner $(1.015,-.175)$. The full R354 upper bounds at that actual corner apply. The retained subset property gives the results for every intermediate cut depth, without interpolation of cap surfaces. The physical common correction starts above 1.8721644, so every selected actual BVP inlet stays in the analytic native chart; the support proof past that latitude uses its genuine corrected continuation.
 
 Similarity divides all original curvatures by $l$. The R349 whole bound $8.46256000000001/.958<8.83357$ supplies the full .113 curvature budget; replacing .958 by .975 gives the stated .115 subbox. The transported conformal metric has the same dimensionless relative residual under each similarity. These are complete retained-cap estimates. An arbitrary bridge has its own fixed metric, reach and exact-refinement obligations.
 
