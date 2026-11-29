@@ -175,3 +175,5 @@ CHR/PH2/PH2W/MGC2/KNJ/MIXQ/CS2真实tail/metric/cap D²、两mean/span及tinyhei
 **R150-HANKEL-ENTRY**：真97..192与以下未付块的首个完整Hankel能量入口已发，待实际正门；原mean与补块反馈保留。
 
 **R150-E128**：46257605746/1四shard全1424；原hybrid128块真逆<228.785，原CℱB完整两式Schur与低65保；整193门未付。
+
+**R150-MCAP**：同真实selected γ的全频B/Cmean已精确匹配，cut改动<2.28e−7；新内collar源有完整弱/finite193费用，原body残差仍在。

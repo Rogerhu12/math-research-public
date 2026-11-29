@@ -41,3 +41,5 @@
 - [R150-PINV：真实物理高BVP逆与有限角Schur](results/R150-finite-actual-physical-high-Fredholm-inverse-and-finite-angular-Schur.md)：j≥193真双射、raw L²能量延拓，低385系统保留。
 
 - [R150-E128：完整128块实际逆与65角坐标Schur](results/R150-finite-actual-128-coordinate-inverse-and-65-coordinate-Schur.md)：全1424真实union、完整CℱB/mean/七ports，未冒领整193逆。
+
+- [R150-MCAP：真实全频帽匹配trial](results/R150-nonlinear-actual-full-frequency-cap-matched-core-trial.md)：完整B/Cmean精确，固定γ准入及显式有符号内部缺陷。
