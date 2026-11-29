@@ -69,3 +69,7 @@
 ## R885：整圈精确中央先行的真实新闭面输入
 
 [完整构造](R885-central-first-exact-periodic-cylinder-and-the-complete-single-turn-geometry.md)、[连续公式重构源](../scripts/resume_20261126/r885_central_first_periodic_cylinder_and_closed_guide.py)。两条相同单位速长图平移2Z，固定两真端弧严格闭合空间/材料周期，中央γt+yey整圈三Gram精确；右开放握>1.37，D<6.86、中央真实末点距整初像>2.46、无标全E3正位移。完整raw13图guide全相reach≥.22，肩径/混Gram精确，仅角项与两实际帽Gram未解。缩放fan在全长肩局部精确，但其两真rim弦扩张排同帽，不能作94预设。94将两帽曲率/斜母线/姿态与四肩共同自由求g。原6904B代码是连续公式数值重构；有限位置与标签导数一致性另在94修复，不当作完成证书。
+
+## R886：真实双边材料配准与全连接区一个曲率势
+
+[完整证明](R886-two-rim-harmonic-registration-and-one-whole-connector-curvature-potential.md)。实际g的整环调和measure及其共轭period给全局可逆坐标；两rim通量函数和一个相对角（含模数）相同、两真开collar同g时，唯一canonical配准在collar恒等，真实全域Gram化为一个conformal标量。该标量差由固定周期Dirichlet Green逆作用于实际K e^{2ω}给出，L∞≤源差/8；是条件界非当前解。普通C²不自动给所需C^{1,β}metric，正则范围明确。辅助SPD metric同伦的紧支撑材料flow总可真实固定rim，中央canonical和过渡Gram分开；只有真diffeo才保原全部图像/reach。98使用96真实C²有限位置实现。
