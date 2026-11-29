@@ -35,3 +35,13 @@ Four normalized terms $y^j(1-y)^k$ in the reference height with exponent pairs $
 ~~~sh
 node scripts/3f95_strong_oblate_full_cauchy.cjs --design
 ~~~
+
+### Joint changes to source, hyperbolic sleeve and cap
+
+The source `3f95_strong_oblate_coupled_cauchy.cjs` computes an eight-variable design from the central curve. Two shape coefficients of the return move together with its shoulder-centre constraint, two coefficients and the physical length determine the negative-curvature coast, and the cap has a drop and two independently normalized interior height profiles. Each step resolves the full nonlinear Cauchy cap. Seven accepted designs reduced the sampled cap Gram peak $.0261175663\to.0135490526\to.0082133152\to.0063295048\to.0062948461\to.0059693471\to.0059837537\to.0058769323$. The joint least-squares objective also measures all three actual seam coordinates and their first two outward derivatives. All eight changes define different metric candidates.
+
+At the last candidate the design grid measured curvature $8.69272$. The independent 65-radius, 145-angle recheck of the reconstructed second form found $9.44645$, above the strong curvature budget, so this candidate is rejected. Keeping that terminal metric fixed and increasing the scalar orders to 12/11, 18/14 and 25/17 gave common physical Gram peaks $.00766108,.00748690,.00772277$ and observed curvature above $9.30$ throughout. The physical position / velocity mismatch at 7/8 was $.00093774/.00351450$. The fine-grid check identifies both obstacles and prevents reporting a coarse-grid design decrease as an admissible closed geometry.
+
+~~~sh
+node scripts/3f95_strong_oblate_coupled_cauchy.cjs
+~~~
