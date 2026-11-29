@@ -1,0 +1,147 @@
+{
+  "record_kind": "Three entire naturally completed jobs; original cached first logs, literal terminal bytes, inputs and whole official artifacts",
+  "new_scientific_evaluations_for_this_publication": 0,
+  "records": [
+    {
+      "run_id": 46288053563,
+      "job_id": 141425104234,
+      "full_natural_completion": "2026-11-29 17:55:41 UTC",
+      "first_complete_log_fetched_once_and_retained_verbatim": {
+        "path": "topics/visible-flex-new-mechanism/computations/r896-actual98-first-complete-natural-log-20261129.log",
+        "blob": "d5658301b954c69f2e10e171260fcae46a3fdc21",
+        "bytes": 425696,
+        "sha256": "8319ad0bf40a893d73655ce0bdee1dd8c7fe786c7913159950a843a8f734bf50"
+      },
+      "original_request": {
+        "path": "topics/visible-flex-new-mechanism/computations/request-r896-actual-coaxial-complete-return-and-moving-waist-20261129.json",
+        "blob": "d1340bac70a37f9d40c43b524b966533317cb91c",
+        "bytes": 23151,
+        "sha256": "918a59fedf8ab4cca8d0473cc14fe4ffe92a8ae9d26f87bfb59ad361e59b2b8f"
+      },
+      "literal_original_terminal_with_single_LF": {
+        "path": "topics/visible-flex-new-mechanism/computations/r896-actual98-complete-coaxial-cap-and-moving-bridge-return-20261129.json",
+        "blob": "146b9b501edc3ab9e34d0d4f625fc2c2c5cdb383",
+        "bytes": 33638,
+        "sha256": "cb158890ba60965296f83eaf629cbf72c325244bbceffa45235758c3e7a39062"
+      },
+      "complete_official_artifact_metadata": {
+        "artifacts": [
+          {
+            "id": 15322826213,
+            "name": "visible-r896-entire-moving-bridge-46288053563-1",
+            "size_in_bytes": 5592846349,
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15322826213",
+            "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15322826213/zip",
+            "expired": false,
+            "created_at": "2026-11-29T17:55:38Z",
+            "expires_at": "2026-12-29T17:51:55Z",
+            "updated_at": "2026-11-29T17:55:38Z",
+            "digest": "sha256:1a9d4384cc70e22234504424b1564a6a903f85b2595f8b932dd4f24675108581",
+            "workflow_run": {
+              "id": 46288053563,
+              "repository_id": 1457408986,
+              "head_repository_id": 1457408986,
+              "head_branch": "main",
+              "head_sha": "a8be015c1b72d5d09800993eaaf0af83ed0c50be"
+            }
+          }
+        ]
+      },
+      "continuous_complete_family_qualification": false
+    },
+    {
+      "run_id": 46288053556,
+      "job_id": 141425104147,
+      "full_natural_completion": "2026-11-29 17:53:55 UTC",
+      "first_complete_log_fetched_once_and_retained_verbatim": {
+        "path": "topics/visible-flex-new-mechanism/computations/r856-actual248-first-complete-natural-log-20261129.log",
+        "blob": "bed5243802712bfdd5df5e0602379c02af99d979",
+        "bytes": 537391,
+        "sha256": "3bb2d14ca5c89a5d4ec6ae13f724c8a5dc0016531d0cbd983ae8584d1cdfee8f"
+      },
+      "original_request": {
+        "path": "topics/visible-flex-new-mechanism/computations/request-r856-full2608-ordered-shell-pair-continuation-20261129.json",
+        "blob": "28d8e8d46026bc85591003e5e2fdc7796c75b533",
+        "bytes": 50157,
+        "sha256": "8c2d5fab00eb619128e6271338d8a84392b168397296371667dc7bbfd7ab014c"
+      },
+      "literal_original_terminal_with_single_LF": {
+        "path": "topics/visible-flex-new-mechanism/computations/r856-actual248-complete-native-and-original-pair-frontier-20261129.json",
+        "blob": "0208974a472105f6ccbbbffb4b492b32d737eba8",
+        "bytes": 99752,
+        "sha256": "776f6f706b8cf5a81c06b20ee554d84bf266b523d5d05f7bb78451cee59e8b35"
+      },
+      "complete_official_artifact_metadata": {
+        "artifacts": [
+          {
+            "id": 15322945299,
+            "name": "r856-complete-original-2608-shell-pairs-resumed-46288053556-1",
+            "size_in_bytes": 754556269,
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15322945299",
+            "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15322945299/zip",
+            "expired": false,
+            "created_at": "2026-11-29T17:53:52Z",
+            "expires_at": "2026-12-29T17:53:25Z",
+            "updated_at": "2026-11-29T17:53:52Z",
+            "digest": "sha256:8df9ef5be01da3626ddb507dfe159861c9a2fbee69784b8e8e0deac277892b76",
+            "workflow_run": {
+              "id": 46288053556,
+              "repository_id": 1457408986,
+              "head_repository_id": 1457408986,
+              "head_branch": "main",
+              "head_sha": "a8be015c1b72d5d09800993eaaf0af83ed0c50be"
+            }
+          }
+        ]
+      },
+      "continuous_complete_family_qualification": false
+    },
+    {
+      "run_id": 46288795892,
+      "job_id": 141427426068,
+      "full_natural_completion": "2026-11-29 17:50:48 UTC",
+      "first_complete_log_fetched_once_and_retained_verbatim": {
+        "path": "topics/visible-flex-new-mechanism/computations/r894-diagnostic-actual84-first-complete-natural-log-20261129.log",
+        "blob": "e0dfb3d23b7611118478150768a7bca1b3123a5d",
+        "bytes": 369667,
+        "sha256": "3dea0914bfe96a5d94360977eacc8d1ef7f93a03962ef82ae2b7ff9712cdd04e"
+      },
+      "original_request": {
+        "path": "topics/visible-flex-new-mechanism/computations/request-r894-whole-raw-top-circle-massive-response-20261129.json",
+        "blob": "6d860d900215310c2a7c4aaaffd1fa76e8677441",
+        "bytes": 19749,
+        "sha256": "a90ab0e59e07616bbbcba487486137db379e1509eae5f1be4a1ff08819d417e8"
+      },
+      "literal_original_terminal_with_single_LF": {
+        "path": "topics/visible-flex-new-mechanism/computations/r894-actual84-whole-top-response-and-complete-cell-frontier-20261129.json",
+        "blob": "728a55a5ad0b2ac7e7ed0afb97ebeaab00bafe0f",
+        "bytes": 3871,
+        "sha256": "61bb988ccfb5d4389ff4681d3c6bf6c38f194c331971b9e20df34da372beed7c"
+      },
+      "complete_official_artifact_metadata": {
+        "artifacts": [
+          {
+            "id": 15322850379,
+            "name": "visible-r894-top-response-and-complete-cell-cover-46288795892-1",
+            "size_in_bytes": 2542420192,
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15322850379",
+            "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15322850379/zip",
+            "expired": false,
+            "created_at": "2026-11-29T17:50:47Z",
+            "expires_at": "2026-12-29T17:49:09Z",
+            "updated_at": "2026-11-29T17:50:47Z",
+            "digest": "sha256:71f26fd1957f98d3efed516992549e10c0416b22fafb1dccedae217c586949ff",
+            "workflow_run": {
+              "id": 46288795892,
+              "repository_id": 1457408986,
+              "head_repository_id": 1457408986,
+              "head_branch": "main",
+              "head_sha": "e333ee2b096e7762e93ae1cf11634a2358f3a1d1"
+            }
+          }
+        ]
+      },
+      "continuous_complete_family_qualification": false
+    }
+  ]
+}
