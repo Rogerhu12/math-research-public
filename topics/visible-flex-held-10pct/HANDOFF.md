@@ -8,7 +8,7 @@
 
 18:57:09 UTC双库真实partial/sparse clone及pull（run46298079844/job141456511227）：公defa2ae7ba9e56966d449dc1c7fa4ab9ac6717d8；私bf8dbe8ba8458657fda2acc9629ab68336c4d83b。三README未变，QUEUE6b06f613364ff4429e308359886fefc02b375ba1认领匹配；原认领bcba8eadc56ebae21d4c3a5311c2940dfbe8fb2a为“进行中（Astra-held10-f9f458c8-20261129 / 2026-11-29）；在math-research-public”。以前完整读头保log/前版H；下一双库真pull≤19:47 UTC。
 
-原生Git发布每次真pull --rebase并核双README。最新19:02 job141458060454读bd378ca7753ae58e76e396dc0c12181bae9df877→push ec75f8b8b0371c385e0f72e73eb8240ef42097b7，两README未变。各次完整实际读头/发布头保log及前版H。
+原生Git发布每次真pull --rebase并核双README。最新19:06 job141459233697读3534a518bfe73626cb9a20ee7ca3e0dee21c7bf8→push 3b2c0194fe0ff2fc9a63d12294c7c6781f1185ed，两README未变。各次完整实际读头/发布头保log及前版H。
 候选只含本题小文本，独立分支实际git pull --rebase/正常push、遇非快进循环；仅删除本次成功临时分支。使用已有secret，非用户PAT。
 
 13:26本地执行器失联，18:06子代理短暂exec成功后18:07根exec又transport disconnected/环境unavailable。没有完成本地恢复pull；远端pull不更新旧工作树，也不抹去旧本地每小时同步缺口。根§8允许小文本connector建立审定候选，API读取不冒pull。最后本地公pull 1a397bdfeb254adc879f8eab3cb9b51b8fe112d5；私12:31:04为5f8c42b46764ecf1373acfd361b272fb523bb660。稳定恢复后先保护未推源，再两库rebase/规则差异/QUEUE。
@@ -46,7 +46,7 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129。
 
 旧s18全BVP和slow36冷/Gwarm失败原始字段/源链在[已登记返回](notes/2026-11-29-f9f458c8-native-slow36-cold-return.md)及历史H，不重跑。
 
-[新固定有理双共振轮廓](notes/2026-11-29-f9f458c8-math-double-resonance.md)只改变真实下降四段，保原上升/端口/桥；独立定位m3/m9共同线性共振与全部0/6/12/18二阶。原全场输入初设a9/G=.15，全部23高控制在Newton自由；固定v的非线性份额不能由初猜保证。新profile须重付实际全图/固定g，原R120路径照常继续。
+[新下降双共振](notes/2026-11-29-f9f458c8-math-double-resonance.md)已真准备，全域/BC过而RMS未过，原Newton在跑。[三阶混合选择](notes/2026-11-29-f9f458c8-math-mixed-cubic-selection.md)定位下降profile自然弱份额约.00298，另固定有理四段上升profile使两个有限三阶条件在c=.15/δ₂≈−.04519621相合，二阶内部放大显著降。新上升完整三阶场和原执行继续准备；所有高控制自由，有限级数不冒接受，两个新profile均须另付全部实际几何/同g。
 
 ## 本地不可丢弃状态
 
