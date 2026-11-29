@@ -1,0 +1,72 @@
+name: Read the root publisher's bounded official failure receipt
+on:
+  push:
+    branches: [visible-larger-root-publication]
+    paths: ['.github/workflows/visible-larger-publication-diagnostics.yml']
+permissions:
+  actions: read
+  checks: write
+  contents: read
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Retrieve official annotations and the verified small publication log
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json,os,re,urllib.request,urllib.parse,urllib.error
+          repo='Rogerhu12/math-research-public'
+          api='https://api.github.com/repos/'+repo+'/'
+          token=os.environ['GITHUB_TOKEN']
+          class Redirect(urllib.request.HTTPRedirectHandler):
+            def redirect_request(self,req,fp,code,msg,headers,new):
+              base=super().redirect_request(req,fp,code,msg,headers,new)
+              if base is not None:
+                if req.get_method()=='HEAD':base.method='HEAD'
+                if urllib.parse.urlsplit(base.full_url).hostname!='api.github.com':
+                  base.remove_header('Authorization')
+              return base
+          opener=urllib.request.build_opener(Redirect())
+          def request(endpoint,method='GET',body=None):
+            headers={'Authorization':'Bearer '+token,'User-Agent':'root-publication-diagnosis','Accept':'application/vnd.github+json'}
+            return opener.open(urllib.request.Request(api+endpoint,data=None if body is None else json.dumps(body).encode(),headers=headers,method=method),timeout=40)
+          results=[]
+          for job in (141309260019,141308284189):
+            row={'job':job}
+            results.append(row)
+            try:
+              with request('check-runs/'+str(job)+'/annotations') as r:
+                annotations=json.load(r)
+              row['annotations']=[{k:str(z[k])[:320] for k in ('annotation_level','title','message') if z.get(k)} for z in annotations[:5]]
+              path='actions/jobs/'+str(job)+'/logs'
+              with request(path,'HEAD') as r:
+                n=r.headers.get('Content-Length')
+                row['whole_log_bytes_from_head']=int(n) if n is not None else None
+              if n is None or not 0<int(n)<100000:continue
+              with request(path) as r:
+                data=r.read(int(n)+1)
+              if len(data)!=int(n):
+                row['log_scope']='changed length';continue
+              import hashlib
+              row['whole_log_sha256']=hashlib.sha256(data).hexdigest()
+              selected=[]
+              for text in data.decode('utf-8',errors='replace').splitlines():
+                clean=re.sub(r'^\d{4}-\d{2}-\d{2}T\S+ ','',text)
+                if clean.startswith('{'):
+                  try:event=json.loads(clean)
+                  except ValueError:continue
+                  if event.get('event') in ('publication_credential_kind','readme_after_true_pull','published','non_fast_forward','upstream_conflict_rebuild'):
+                    if event['event']=='published' and job==141308284189 and selected:continue
+                    selected.append({k:v for k,v in event.items() if k in ('event','kind','utc','head','item','commit','source','parent','attempt')})
+                elif re.match(r'^(?:[a-zA-Z_][a-zA-Z_0-9]*\.)*[a-zA-Z_][a-zA-Z_0-9]*(?:Error|Exception):',clean):
+                  selected.append(clean[:650])
+              row['curated_events']=selected[:4]+(selected[-3:] if len(selected)>4 else [])
+            except Exception as exc:
+              row['diagnostic_error']=type(exc).__name__+': '+str(exc)[:260]
+          small=json.dumps(results,ensure_ascii=False,separators=(',',':'))
+          print(small,flush=True)
+          body={'name':'Visible publication diagnosis receipt','head_sha':os.environ['GITHUB_SHA'],'status':'completed','conclusion':'neutral','output':{'title':'Two official publication jobs','summary':'\x60\x60\x60json\n'+small+'\n\x60\x60\x60'}}
+          with request('check-runs','POST',body) as r: print('receipt check '+str(json.load(r)['id']))
+          PY
