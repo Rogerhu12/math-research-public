@@ -44,13 +44,15 @@
 
 ## 新增结论
 
+- **2026-11-29｜范围更正：三邻非零矩恢复混合相邻两缺边型。** [3526 精确轨道与依赖范围](notes/2026-11-29-three-neighbor-graph-orbit-correction-3526-8542.md)：3510第1–5节普通unit证明完整保留，仅闭ABC邻居三角内两缺边；AB=AD=0不能由ABC置换送入，D也不能用零单点degree2替换。准确余图为K4、单缺边两轨道、混合相邻双缺边。撤此前所有仅两型的状态推论，正文/当前索引/HANDOFF/open已修，未重写历史。
+
 - **2026-11-29｜已证明：unit211 的 a=h=0 整图有真 NB/PB/mean 联合头单位。** [R150 原 J_B 单位与两二次模型](results/R150-appendix-unit211-h-zero-a-zero-original-NB-PB-mean-joint-head-unit-and-two-quadratic-model.md)：在既付t图，原PB付r；两显示常数证书与真4NB+pEB联动给J_B完整ordinary逆，不把PB偏导添为方程。整q/A1恢复保p−t0，真N0/P1/第一矩给Δ二次及两系数unit理想，与PB首一X²及保留FP双向同点。纤维≤4仅在全部b,c,λ,k,w,r,t固定后；完整原图未排空，无数学执行。
 
 - **2026-11-29｜已证明：四邻非零矩的活动星形与两不交边整个闭面为空。** [R150 两类活动支持原单位排除](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-nonzero-moment-active-star-and-matching-exclusion.md)：单活动邻行的真实Hi/Ci保mUi²/Ui³并付所有边与头；star叶mean显示返单位；matching先原第一矩付F、mean付h和y=−x，D0真实unit，三矩完整压为R1/R2/R3，显式k=2R3−4R2+48kR1²+(1−8k+48k²)R1返原单位。全厚度、半权和1±2f零面保，无数学执行。
 
 - **2026-11-29｜已证明：四邻非零矩完整十二图、碰撞三次与原 H 六系数覆盖。** [R150 degree4 全原矩模型](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-nonzero-moment-twelve-charts-collision-cubic-and-original-H-head-cover.md)：原方差及Q/TQ普通身份付12图，前三权Lagrange与首一z³双向；四邻判别式=unit·Ψ²保厚度，Ψ0三CRT碰撞及合权unit；真H(w)含全部原误差且六边系数显式生成1，保全部零边/半权、同m³四Ci、一般m≠0十五偏导及碰撞Δ²/Δ³完整最高式。未宣整图空或全物理长度3，无数学执行。
 
-- **2026-11-29｜已证明：三邻非零矩的相邻两缺边整个闭面为空。** [R150 原 Euler 与四权面普通排除](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-nonzero-moment-adjacent-two-missing-edge-faces-are-empty.md)：完整十五普通偏导给γ(b)γ(c)=0；半权图保真实厚度，经原D偏导和四mean付全部新单位，最终EC/d=5(2f−1)/12；单位权图原EB=85/12。对称四权面都为空，原乘积返1。活动图仅余K4或缺一边；两型、三邻m0及四邻未闭。
+- **2026-11-29｜已证明：三邻非零矩的邻居三角内相邻两缺边整个闭面为空。** [R150 原 Euler 与四权面普通排除](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-nonzero-moment-adjacent-two-missing-edge-faces-are-empty.md)：完整十五普通偏导给γ(b)γ(c)=0；半权图保真实厚度，经原D偏导和四mean付全部新单位，最终EC/d=5(2f−1)/12；单位权图原EB=85/12。对称四权面都为空，原乘积返1。仅闭缺边都在ABC内的三面；混合缺边AB/AD仍保。准确余图是K4、缺一边（两轨道）、混合相邻双缺边，见[3526更正](notes/2026-11-29-three-neighbor-graph-orbit-correction-3526-8542.md)。
 
 - **2026-11-29｜已证明：零点 degree2 整个原分支为空。** [R150 七原普通数域排除](results/R150-appendix-essential-four-unit-four-reduced-points-entire-zero-degree-two-ordinary-seven-source-exclusion.md)：唯一首次3505为1.830936秒exit0；准确Rν度66五因子及原重数20/9/10/2/1全覆盖，ν/ν±2旧unit、另线性与25次整域全部x6根原gcd得1，五份ordinary七原+φ和35actualden末返；乘原重数返原理想1并保厚度，结合已闭半权/邻边零及所有旧边界关闭整个degree2。零点现余degree3/4；R150/ISP未解。
 
