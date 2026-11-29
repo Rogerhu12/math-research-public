@@ -538,3 +538,7 @@ R796[原16步检查点](notes/2026-11-29-r796-natural-paid16-and-complete-cartes
 ## 2026-11-29 02:03:04 UTC｜R814 true periodic gauge and complete local two-field slice
 
 R814[真正向材料规范](results/R814-positive-gauge-two-cap-phase-and-complete-material-position-difference.md)两审通过：常J/零均z的整圈规范保真两帽材料相位，未解场的世界位置与标记差按两侧有号积分和全部六迹实付；近场两函数切片局部完备。有限源保Hermitian投影原差和实际Γ均值误差，不借连续恒等式置零；尚无同g非零全壳根。
+
+## 2026-11-29 02:07:02 UTC｜R765 original paid23 state and exact next TSQR scale
+
+R765[原23步及精确缩放接续](notes/2026-11-29-r765-original-paid23-and-exact-tsqr-scale.md)：原27.914GB全档、16079成员/16514 saved+1历史failed、首代465件和两完整外donor全部保。原28增广J/27谱、1832q20623ff9…；下一只付phase.02的tsqr_scale。原46科学/71绑定/1800秒不变，两审后先推源，再最后推请求。
