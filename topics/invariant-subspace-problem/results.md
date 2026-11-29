@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [Bv头的1009赋值分离与特征零整支排除](results/R150-appendix-unit211-W-b0-Bv-head-1009-valuation-separation-and-characteristic-zero-exclusion.md)：全原整性/λt及坐标单位逐项支付同点约化，得min{νf,νBv}=0与char0(Iphys,f,Bv)=1；f0内A/Bv两头同时单位，一般f0仍开。
+
 - [完整Bv零支真N1范数、C130与十五整域原排除](results/R150-appendix-unit211-W-b0-f-zero-entire-Bv-factor-true-N1-norm-original-exclusion.md)：唯一新源全完成，十五域ordinary8+W3+φ及全部厚度给特征1009整个f0/Bv0原商为零；f0内Bv单位，未作裸模到特征零跳升。
 
 - [实际极分解半值域模型与完整交换子的完全收缩来源](results/R12-appendix-actual-polar-half-range-model-and-completely-contractive-commutant-source.md)：从现成准亲和P直接给X=√|P*|、外共轭K及真实T_P，XXᵗ=P；所有放大、正常性、全旗与同P双来源费用均证明。具体T_P有界根仍缺。
