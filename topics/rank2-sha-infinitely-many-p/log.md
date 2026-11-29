@@ -264,3 +264,7 @@ K=−15的两个父均权一，靶属周期由两固定二次扭的精确L/Ω=4�
 ### 2026-11-29 13:42:56 UTC — R1079 §6
 
 保全部四项后，第28格准确为−λ₁(4+δ)λ₂(4+δ)。两条31素的奇赋值与未分歧Kummer扩张使两个原辅助素都给单位，同时保α、θ角为零。该系数在e_f U_M之前，尚不付原双导数非零。 [全文](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。单结论即推；API公开efad430db1813554865dde0bcfa273ddc92e89d1、私库658d4398148a5bcf2e6d29367da5c03ccc2d0423，四README/QUEUE保持，实际pull仍待执行器恢复。
+
+### 2026-11-29 13:43:00 UTC — R1079 §7
+
+固定好Hecke多项式最高索引后，在主射线类选一个范数素r，以真实Kummer角消全部较小r单位坐标而保β角单位；完整四项母有唯一首格，故同一固定Hecke测试非零。原f多项式在高层未被冒作投影，最终U_M非零仍未付。 [全文](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。单结论即推；API公开2db229e4ed7ba1e53810ae0efd19eb482ac08045、私库2b1d3ef900ca290c2ff3dbfe1f167f6c5c43e567，四README/QUEUE保持，实际pull仍待执行器恢复。
