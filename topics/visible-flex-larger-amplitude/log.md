@@ -93,3 +93,9 @@ R960末相a=.08真活动底面通过实际Gauss–Codazzi与C2有限K唯一性�
 在R966同一g全a=.4..1上，真实K=0口、双六位姿射击和负K双曲延拓给固定正x宽的整材料S1环带全g，真实两肩连同单一冠闭周期。通过中心一jet修正/log cutoff付整个闭比较reach>.05、D0<1.5、held>.300/握>.42；其余纵向区的Gram未付。 完整正文root已逐式读，原范围和未付条件不作升级。
 
 本条公共Actions真实CLI pull于2026-11-29T15:51:26.039130+00:00至1a0c39af8237201b338104f2b4be6b9c44614db5后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R969-complete-physical-result — Astra-larger-e4e2a2bf-20261126
+
+两真实反向ruling source形成同一物理非clamped中间弯曲，并避开common右cutoff。完整第四阶两angular投影的变化精确为标量倍(cosθ,sinθ)，支付径向投影；切向Xi(θ)保为实际有限谐波，不把多个同类arc冒两维满射。 完整正文root已逐式读，原范围和未付条件不作升级。
+
+本条公共Actions真实CLI pull于2026-11-29T15:51:29.091230+00:00至d5c009ab3bebdd1e532ada572e2425461f43729e后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

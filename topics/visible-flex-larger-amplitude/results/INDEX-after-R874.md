@@ -419,3 +419,5 @@
 - [R967](R967-two-overlapping-clamped-modes-on-one-optical-interval-and-the-two-remaining-fourth-order-projections.md)：一个正连通光学区内两重叠clamped模式付真实四complex ruling矩，W≠0；构造物理Q*Q算子和不对称退化端点逆，入左端的非零轴primitive按真实15/12阶支付。完整第四阶余项只剩两显式全相投影，未称其已零。
 
 - [R968](R968-both-curved-shoulders-pass-from-the-moving-face-to-one-crown-on-a-whole-periodic-band.md)：在R966同一g全a=.4..1上，真实K=0口、双六位姿射击和负K双曲延拓给固定正x宽的整材料S1环带全g，真实两肩连同单一冠闭周期。通过中心一jet修正/log cutoff付整个闭比较reach>.05、D0<1.5、held>.300/握>.42；其余纵向区的Gram未付。
+
+- [R969](R969-a-pair-of-physical-ruling-sources-removes-the-radial-fourth-order-projection-on-one-fixed-torus.md)：两真实反向ruling source形成同一物理非clamped中间弯曲，并避开common右cutoff。完整第四阶两angular投影的变化精确为标量倍(cosθ,sinθ)，支付径向投影；切向Xi(θ)保为实际有限谐波，不把多个同类arc冒两维满射。
