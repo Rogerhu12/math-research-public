@@ -1,0 +1,28 @@
+{
+  "scope": "Continuous analytic nodal generator on the complete R120 six-stage prefix and original frozen chart. The noncircular native Hermite interpolants and later Newton steps are separate.",
+  "selected_raw_sha256": "e62cf967d85d70106995ce3f20604ab1b380d4f3277ae0bf4ecba8c88eda981c",
+  "native_job": 141402470040,
+  "actual_projection_parameters": 49,
+  "extra_chart_e_radius": 1e-10,
+  "extra_lift_first_second_jet_radius": 2e-8,
+  "extra_radial_weight_radius": 1e-10,
+  "extra_profile_speed_radius": 1e-10,
+  "real_bridge": "original planar background, m >= cos(peak)^2 > 0 by the positive-cut source constructor, independently of the area quadrature",
+  "robustBox": {
+    "curve": "R119 B",
+    "target": 0.25,
+    "projection_radius": 2e-8,
+    "core_coefficient_radius": 5e-15,
+    "radial_profile_end": 0.5717616959064328,
+    "flow_end": 1.5024539658400866,
+    "spline_second_derivative_residual_bound": 3.7939547747703273e-10,
+    "angular_intervals_cached": 2216,
+    "radial_intervals_cached": 96,
+    "leaves": 20858,
+    "splits": 12666,
+    "max_angle_level": 13,
+    "max_radial_level": 9,
+    "minimum_margin": 0.2500129241355632,
+    "unresolved": []
+  }
+}

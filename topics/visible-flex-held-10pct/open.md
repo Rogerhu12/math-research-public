@@ -30,7 +30,7 @@
 
 [原生全414格Cartesian比较](notes/2026-11-29-f9f458c8-native-cartesian-full-domain.md)已真返：入口和首12格局部改善，但未改后缀92格仍原Frenet域失败，全RMS=null、物理出口2.5739e−6未过门。局部N4096 Gram不冒全域收敛。改用原高模ExactLift保留的全域平滑低模初值μ=χ[.6+.4W(s;.01,.06或.18)]，[真实415节点/414格/97BC](notes/2026-11-29-f9f458c8-numeric-slow36-native-leaves.md)已全部通过定义域，物理BC2.52355e−16，但全RMS79.09595未收敛。选原s18完整raw（artifact15318176381）直接原完整Newton；只改变初值，不改变原g和方程。备份窄窗须两个原安装器同比值参数，单独标明表示改变。
 
-[全前缀解析初值公式及三层有限角/径扫描](notes/2026-11-29-f9f458c8-math-global-planar-seed.md)已给原χ不变的低模衰减来源；[短参考窗解析正域备份](notes/2026-11-29-f9f458c8-math-short-lift-planar-domain.md)须明确改变有限表示。当前只选已真通过原414格的原χs18进Newton。另有[旧22核/实际chart/normal图的全三分量比较](notes/2026-11-29-f9f458c8-math-cartesian-core-comparison.md)，仅为必要时新输入依据，原M96投影仍未过完整metric，不能凭局部Cauchy更易宣布原模型解出。
+[全前缀解析初值公式及三层有限角/径扫描](notes/2026-11-29-f9f458c8-math-global-planar-seed.md)已给原χ不变的低模衰减来源；[短参考窗解析正域备份](notes/2026-11-29-f9f458c8-math-short-lift-planar-domain.md)须明确改变有限表示。当前只选已真通过原414格的原χs18进Newton。[R122](results/R122-continuous-frenet-domain-of-original-planar-seed.md)另真证其生成解析式的全六段m>.25及桥严格正，但原Hermite插值与Newton新场必须分别付域，不能转移该界。另有[旧22核/实际chart/normal图的全三分量比较](notes/2026-11-29-f9f458c8-math-cartesian-core-comparison.md)，仅为必要时新输入依据，原M96投影仍未过完整metric，不能凭局部Cauchy更易宣布原模型解出。
 
 ## O2. 真实非线性尾与闭合
 

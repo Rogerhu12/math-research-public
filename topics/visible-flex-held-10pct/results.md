@@ -313,3 +313,5 @@ R86 后续实际入口：[当前CLI修复与真实完整构造器](notes/2026-11
 - [R120：上行峰速.36的真实profile及首六段直径](results/R120-slower-positive-ramp-and-certified-first-cycle-diameter.md)：准确六段参数、加速度下降36%、连续盒完整首周期点对界；桥尾另付。
 
 - [R121：不依赖模数的支持差与曲率半径预算](results/R121-mode-independent-support-density-budget.md)：连续密度对偶、三次根隔离与严格积分；排除具体母核参数窗口，非全问题障碍。
+
+- [R122：原参考窗下平面初值的全前缀连续定义域](results/R122-continuous-frenet-domain-of-original-planar-seed.md)：实际49水平物理系数、真实65图、20,858闭盒证明生成解析式m>.25；桥严格正。原Hermite插值、下一Newton步及BVP收敛另付。
