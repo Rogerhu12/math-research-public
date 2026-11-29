@@ -47,3 +47,10 @@
 - 根逐式核原相对Cartier的全部插入：一般输出Z下第三类项系数正则，首导数阶j=1+3s<p；u=Ψ/δ的实际p基只取p−1−r槽，F^sharp拉的是输出系数，不作绝对开根。Leibniz仅j项存活、反射(-1)^(j+1)及真实T^ell C²=C^p给同一最高D阶与每个潜在d的非零首项。另直接核三次商U,V与真实加法U(T−Q)=s₀x，恢复a=−δ/Γ而不除初两jet；只转移原点重数，不认同两个Padé的全部根或公因子。未运行数学程序，仍保d≥2未排。
 - 上一条R1304安全快进99c4869db83628774f6020378009dee220e1784b，唯一父f83b7e35cecc2e5cd9eb77c4b17291b646cc0fa7，于03:59:30Z比两README/课题无差异。首expected_sha更新UNKNOWN且main前进，即重读head、比较、重建唯一父后第二次成功；未force。R1305候选blob47403f47931273b7657cb8024564fbeb88e27c6a全文核通过，H/open完整前态归档。
 - 本push规则：此次API重试3，上次expected_sha更新UNKNOWN且main前进，立即读新head 115acbb642f5738265ef528d6ac38999a0a7ef95（2026-11-29 04:02:26 UTC），对上次父227554827edadb140ce3502c9cbaa46d2318345e比两README/本课题差异为空；重建唯一父、expected_sha及force=false。API非pull；恢复补真实pull，主目标OPEN。
+
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1307 原双态Cartier与I/pI全行
+
+- 根回读R918/1028原tame坐标、正cubic与Frobenius侧b的运输及两个无分歧cusp层；与R1257同一β_T、KS的1/6和a₁规范合并，逐因子核ε∞及最高系数，无额外6。回读R1242的实际线性Q、根置换/μ、D最高项，核J逆定义域与完整−A；回读R1268同质a₁ lift、e及完美ϑ，Casimir对偶和恰一且Q²搬到外部t。再读R1273.21–26和.41–43，逐行核ηa−ξb仍在I/pI、同一系数及inactive量词。Fitting块可非约化，未从t单位推整个差分算子可逆。未运行数学程序或重跑59/71/83。
+- 上一条R1305安全快进ccd380a3cf96607dec243c320981e9be6bd039ca，唯一父115acbb642f5738265ef528d6ac38999a0a7ef95，比对时间2026-11-29 04:02:26 UTC。先父afb9d55623e3e4c827257f9b3307cd601cfdb130更新UNKNOWN即读227554827edadb140ce3502c9cbaa46d2318345e；再UNKNOWN即读115acbb642f5738265ef528d6ac38999a0a7ef95，各次两README/课题差异空，第三次成功。R1307更新候选blob2b0314d0bc5c06b2639378285ef9fa066eaf8733，只补同一cusp坐标运输后全文核通过，H/open完整前态归档。
+- 本push规则：本次R1307 API第3次安全快进；真实main 9440297e566afe20b071e5fd8b0c3af91b3ba588（2026-11-29 04:07:16 UTC），对父f27a8b560c293c68110e2cf44b406da10ae1ef8c比两README/本课题差异为空。唯一父、expected_sha及force=false；任何拒绝即读新head比较重建。API非pull，恢复补真实pull；主目标OPEN。

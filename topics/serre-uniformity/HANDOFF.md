@@ -8,11 +8,11 @@
 
 **公开两README已读提交：299f5da6fe2b4e3991c2b118b93ec0c42c5e8bb1**（2026-11-29T03:45:20Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
-远端额外规则比对：115acbb642f5738265ef528d6ac38999a0a7ef95（2026-11-29 04:02:26 UTC；两README/本课题差异为空，非CLI pull）。
+远端额外规则比对：9440297e566afe20b071e5fd8b0c3af91b3ba588（2026-11-29 04:07:16 UTC；两README/本课题差异为空，非CLI pull）。
 
 11-29T03:51Z执行环境再次unavailable，CLI恢复超时；已授权Git接口逐条安全快进，非pull，恢复即补真实pull。03:19Z曾以新partial clone serre-live-20261129b恢复。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-all-order-Fourier.md)、[最新open前态](open-archive-2026-11-29-before-all-order-Fourier.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-unit-Hecke-Cartier.md)、[最新open前态](open-archive-2026-11-29-before-unit-Hecke-Cartier.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -28,7 +28,7 @@ R1234–89原双零/T_N=T_m、carry/调和纠正、同P(V)、真实Padé与三�
 
 [R1301](results/R1301-original-Fermat-full-spectrum-central-resonance-and-character-intertwiners.md)：原半步谱/首高共振与Fermat整谱同源；相邻字符、无穷取商、Saalschütz单位及完整前缀尺度沿文。指定q_N(0)=q_N′(0)=0尚未排。
 
-[R1303](results/R1303-original-Dixon-spectral-Pade-target-Fermat-cubic-and-constant-Wronskian.md)：原q_(2N)是同一Dixon矩反序；A_*³−A_*(−λ)³=λ及常Wronskian锁全部低谱为a·B_-²。原双零恰H_N²(a)=H_N³(a)=0；a_ell与整谱靶导数unit尚不排指定子式，继续实际过量接触。
+[R1303](results/R1303-original-Dixon-spectral-Pade-target-Fermat-cubic-and-constant-Wronskian.md)：原Dixon整谱三次式/常Wronskian锁低谱；双零恰H_N²(a)=H_N³(a)=0。整靶导数及a_ell单位不排指定子式，全部尺度沿文。
 
 [R1305](results/R1305-original-all-order-Fourier-Pade-Dixon-defect-and-first-coefficient.md)：原Fourier–Padé的ord₀H_p=ord₀P=ord₀Q与两短谱ord₀q_N=ord₀r_N全部相等为d；逐阶真实Cartier插入给首项准确尺度，真实三挠平移定a=−δ/Γ、q_(2N)(0)=δ/(2Γ)。故d≤⌊N/2⌋转至原Jordan长度；仍允许d≥2，继续实际双零门。
 
@@ -52,9 +52,9 @@ R1282公开run46212590954/job141189401610已success：完整8788界、16域、su
 
 [R1297](results/R1297-original-all-auxiliary-exponents-and-Heegner-eleven-cube-exclusion.md)/[R1298](results/R1298-original-complete-odd-exceptional-prime-set-in-five-Heegner-fields.md)/[R1299](results/R1299-original-exact-full-CM-congruence-modulus-in-five-Heegner-fields.md)：五域g=gcd vℓB；原全p奇异常均除pg，大p恰取等且同CM；最终F[m]≅A_d[m] iff m|2pg，全可严格辛。d11全p模3满。全部统一阈值、逐幂假设、相位/范数界沿文；g=1及原非整点未排。
 
-[R1300](results/R1300-original-archimedean-height-and-weighted-Fermat-cusp-denominators.md)：固定五域全部c有有效2p logB≤h(j(F))≤(2p+C log(2p))logB。c0时主Fermat相位分母满足p logB_pr≤(1+O(logp/p))logB+3log2，故非主部分承载1−(1+o(1))/p权重且非空；再有c₁0则这一部分全部ℓ≡χ_K(ℓ)(modp²)，正负皆保。两个同Std类不要求和1；原c0点次数6且不在费马直线。B未有上界，仍不排实际曲线。
+[R1300](results/R1300-original-archimedean-height-and-weighted-Fermat-cusp-denominators.md)：五域全c有有效h(j)=(2p+O(logp))logB。c0主相位分母权≤(1+o(1))/p；再c₁0则非主部分ℓ≡χ_K(ℓ)(modp²)。原次数六、正负相位、+3log2及全部高度尺度沿文，B仍无上界。
 
-[R1302](results/R1302-original-Fermat-quotients-and-full-relative-Mordell-Weil-rank.md)：原c0六点在每个非双曲p循环商生成sgn⊕Std²秩5，三个双曲商各秩3；H相对Q总增秩≥5p−16，Hζp相对Qζp≥(p−1)(5p−16)。d处三簇微分评价及整Abel对数付独立；每个固定K二次扭必正秩，非双曲商三次域增秩≥2。尚无足够普遍上界，c0未排。
+[R1302](results/R1302-original-Fermat-quotients-and-full-relative-Mordell-Weil-rank.md)：原c0在非双曲循环商六点秩5，三个双曲商各秩3；H/Q增秩≥5p−16，Hζp/Qζp增秩≥(p−1)(5p−16)。d处三簇、形式核及完整角色独立沿文；各K扭正秩，尚无普遍上界。
 
 [R1304](results/R1304-original-Hurwitz-Klein-small-quotient-faithful-rank-and-root-numbers.md)：原c0在维h=(p−1)/6的Hurwitz小商B给K二次非挠类，并迫TD四项秩差≥φ(3^v)。真实Res同源底为D₀；全部Hurwitz支自动tame，N_B=p^(2h)，W(B^K)=(−2/p)、Std根数(−1)^h。仍待真正代数上界，未据符号排点。
 
@@ -68,9 +68,11 @@ R1257/68原A≅Λ*≅Λ、Q∈Aodd；v=xe+qye、R=Aeven/Ann q、I=(xbar,y)、M=R
 
 [R1273](results/R1273-original-integral-Abel-jets-and-period-ideal-last-CM-column.md)：实际z_j∈I，饱和末列恰z₁∉Σ_(j≥2)Wz_j+pI；未饱和由Γ全核图/P°单位末jet表达。保同一r、双deck、跨因子及I/pI。R1274部分p的b₀特征零非零不推modp单位或全局除点。
 
-[R1275/79](results/R1279-original-two-terminal-periods-and-marked-elliptic-Lame-equations.md)：同一Fermat→E的Lamé算子和Cartier单位已付；实际G₊、η∈pW时唯一P_A/G₋皆非齐次。两周期同H₀，首端零只准降一层；保SS节点Φ_A^p和原p次乘子。当前继续真Cartier末前驱与完整CM接触，不用齐次解独立性排除。
+[R1275/79](results/R1279-original-two-terminal-periods-and-marked-elliptic-Lame-equations.md)：同一Fermat→E的Lamé算子和Cartier单位已付；实际G₊、η∈pW时唯一P_A/G₋皆非齐次。两周期同H₀，首端零只准降一层；保SS节点Φ_A^p和原p次乘子。完整非齐次源继续沿原文；当前保非零Hecke块及I/pI的全部接触行。
 
 [R1280](results/R1280-original-Q-weighted-Cartier-moment-and-parity-counterexample.md)：原含Q余核矩已化为同一Cauchy有限差分；纸核p47给c(S₀)=−3，否定整个p≡23(24)恒零猜测。保Q、全部常数和真实Taylor截断；未证全p单位，未替代实际末CM jet。
+
+[R1307](results/R1307-original-unit-Hecke-Cartier-system-and-period-ideal-rows.md)：原a₁=ε∞[B^n]P锁规范U,V满足DU=JV、DV=tJU−A、topV=1；J仅反演deg<degA，保非零/非约化Hecke块。全部残行恰ε∞⁻¹∂^h(ηDV−ξDU)(1)∈I/pI；最后行非包含仍待，不能以零谱链或删A替换。
 
 ## O3/O5/O6及永久边界
 
