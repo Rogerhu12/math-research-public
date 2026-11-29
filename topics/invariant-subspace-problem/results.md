@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [R267：全部保真空的同块正系数收缩阻尼仍根列发散](results/R267-appendix-positive-same-block-contractive-damping-and-root-column-divergence.md)：允许自适应无限系数与变化奇阶；严格收缩迫低次数真实系数，原末叶/三叶与柱成本给统一发散，而平方继续强*趋C。复Schur及异块输入仍开。
+
 - [R150/Phi：实际四原矩H48、原首一三次与长度20160](results/R150-appendix-unit211-Phi-zero-corrected-beta-zero-four-moment-H48-and-length-20160.md)：唯一0.817秒全原返回H总48/625、单QQ不可约因子及首一λ³；与已成C53/C70用纯纸分情形得权长3360、七原总长20160含幂零。保整个H零面，未排空。
 
 - [R150/W：整个A1零剩余图的中心均值与六原一变量恢复](results/R150-appendix-unit211-W-b0-A1-zero-centered-original-means-and-six-polynomial-affine-chart.md)：从真均值与tunit强制x=f+t/4，全三中心保θ等头零；只用旧NP/b0/m单位把同点坐标仿射恢复于f，六原次数≤1/2/2/2/3/3。未付新线性头K_A，不称A1unit或全支空。
