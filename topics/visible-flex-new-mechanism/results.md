@@ -267,3 +267,5 @@
 - [R867（已证明）：真Enneper特征缝三阶兼容与精确半径设计单行](results/R867-four-characteristic-marks-and-an-exact-radius-design-equation-at-the-Enneper-seam.md)
 
 - [R868（已证明）：固定角频均曲率无精确根，且固定实体角次数与曲率界给实际Gram正间隙](results/R868-fixed-angular-bandwidth-excludes-an-exact-Enneper-annulus-and-gives-a-positive-Gauss-defect.md)
+
+- [R869 — A uniform angular analytic strip forces the Enneper continuation; a fixed-strip bounded-H class has a positive Gauss-defect gap](results/R869-a-uniform-angular-strip-forces-the-Enneper-continuation.md)
