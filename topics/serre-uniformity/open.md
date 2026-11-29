@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限素数、条件结论、低权/局部Abel/部分子群均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-Gaussian-full-p-divisibility.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-Gaussian-divided-point-tangents.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -28,7 +28,7 @@ R1148同一canonical cusp φ_h(Ξ5,9;14)、全global H¹L3/5/9生成及共享γ5
 
 原R1194完整Dixon/Hahn、quadric/Hermitian尺度、指定e/K4及所有窗口沿本次逐字前态与[results](results.md)，不重做。R1225/27 J_N=11u_(N+1)/18−U_N/18−M2/9，e=0只给U_N=0；R1226原W任意有理递推≥4。旧WZ run46182457620/job141094852232：τ1/2有限ansatz无末shift、τ3求核3510.18秒timeout、τ4未试；完整回执/curl规范已登记，不重跑。R1230固定char0Gosper障碍不排R1232有限p完整Cauchy/高半/随p证书，M2端值unit未付。
 
-R1234/36的原K₄同T_N双和、R1238完整Cauchy/Hermite权与网格导数、R1240特征零最小递推沿原文及[此前open](open-archive-2026-11-29-before-Gaussian-full-p-divisibility.md)。它们均未将首行或网格单位传给指定末端；p共振与完整双和不能删。
+R1234/36的原K₄同T_N双和、R1238完整Cauchy/Hermite权与网格导数、R1240特征零最小递推沿原文及[此前open](open-archive-2026-11-29-before-Gaussian-divided-point-tangents.md)。它们均未将首行或网格单位传给指定末端；p共振与完整双和不能删。
 
 [R1241](results/R1241-original-second-resonance-and-marked-jet-plateaux.md)原e=K4=0 iff T_N=T_m=0 iff T_j全零于N..5N+3。R1243首跳unit仍容末端抵消。R1247完整模p² prefix carry给S_(qp−1)/p=q b_q(F(−1)−c)，各块末的TN、D、L_q、J_q全项沿前态及原文，双零消这些块末但q=N另有二级分母；不跨共振。
 
@@ -36,19 +36,17 @@ R1234/36的原K₄同T_N双和、R1238完整Cauchy/Hermite权与网格导数、R
 
 [R1249](results/R1249-original-Hahn-jets-and-actual-CM-input-moments.md)：p≡11(12)的原Hahn/Cauchy权来自实际T_A；L_A(1)、c_A单位，原两jet却是另两点/带权矩。α_A为有SS极的二类Cartier链，不代全纯链或CM自Gram。
 
-[R1278](results/R1278-original-Fourier-jets-at-the-marked-two-torsion-point.md)：原P(V)=⅓∫_(−v)^V(w+v)^m(w−v)^N dw同源给e/K₄；第四阶行经完整三二挠留数成为原有理二挠点的指定高系数。全部−8v尺度、第三类项与四系数组合沿文；共同零仍未排。
+[R1278](results/R1278-original-Fourier-jets-at-the-marked-two-torsion-point.md)/[R1286](results/R1286-original-second-elliptic-quotient-and-separated-Fourier-residues.md)：原P(V)=⅓∫_(−v)^V(w+v)^m(w−v)^N dw给同一e/K₄且等于Padé靶倒数齐次化；genus4第二三次商给H₊=(δα)⁻¹η^(−p)Ψ₂。保二/三挠全留数、相对Frob、第三类项及全部高阶误差；e是单位倍Σbinom(4N+3,i)²，K₄是同一向量全部定权非对角自相关，共同零仍开。
 
-[R1284](results/R1284-original-Fourier-Pade-common-zero-and-distinct-pole-bound.md)：原Padé约去g，c=deg g、d=ord₀g；全极点/高重零给3c−d+ε₁+B≤N，故d≤⌊N/2⌋。全部额外扣除沿文，仍允许原e=K₄=0即d≥2。
+[R1284](results/R1284-original-Fourier-Pade-common-zero-and-distinct-pole-bound.md)：原公因子c=deg g、d=ord₀g满足3c−d+ε₁+B≤N，d≤⌊N/2⌋；所有额外扣除保于原文，仍允许双零d≥2。
 
-[R1286](results/R1286-original-second-elliptic-quotient-and-separated-Fourier-residues.md)：原P恰Padé靶倒数齐次化；同一genus4的第二三次商给H₊=(δα)⁻¹η^(−p)Ψ₂。第四源分别留K₄的二挠简单极与e的三挠三级极，保相对Frob/全部常数。原e是单位倍Σbinom(4N+3,i)²，K₄是同一向量的全定权非对角自相关；共同零未排，完整平移误差沿归档。
-
-[R1289](results/R1289-original-Fourier-companion-low-pole-and-Cartier-square.md)：原e0旁列极阶p−2，唯一有界原函数A=u²C_A/(1+X)^N的0/−1/最高项皆单位；K₄是其指定加权系数，零恰第二个有界原函数存在。全部三Cartier零、平移误差、次数及尺度沿文；仍未排两原函数共存。
+[R1289](results/R1289-original-Fourier-companion-low-pole-and-Cartier-square.md)：e0旁列极阶p−2，唯一有界原函数A=u²C_A/(1+X)^N在0/−1/顶端皆单位。K₄为其指定加权系数，其零等价第二有界原函数存在。保全部三Cartier零和尺度，不把端点单位代两原函数不能共存。
 
 [R1294](results/R1294-original-two-Fourier-jets-on-one-Catalan-row.md)/[R1296](results/R1296-original-Racah-half-step-derivative-and-forcing-at-the-marked-zero.md)：原两jet同Catalan行，真实半步F=−(G(s+1/2)−G(s−1/2))/(24As)；中格全unit，e0⇒F(1/4)unit，但H(1/4)仍待。尺度沿文。
 
-[R1301](results/R1301-original-Fermat-full-spectrum-central-resonance-and-character-intertwiners.md)：原半步谱Gβ(1/4)恰单位倍q_N(108β)，首高共振为单位倍β^(2k)。真实D₀嵌入/无穷取商给相邻字符全谱运输，d₁明确Saalschütz单位；e0时K₄恰低前缀和，亦等价可逆邻块的一行扰动导数。完整端点/尺度保留，尚未排q_N(0)=q_N′(0)=0。
+[R1301](results/R1301-original-Fermat-full-spectrum-central-resonance-and-character-intertwiners.md)：q_N(108β)为真实半步谱单位倍，高共振为β^(2k)；D₀嵌入/无穷取商、Saalschütz单位、低前缀及邻块resolvent已付。原q_N(0)=q_N′(0)=0仍待，尺度沿文。
 
-[R1303](results/R1303-original-Dixon-spectral-Pade-target-Fermat-cubic-and-constant-Wronskian.md)：原Dixon整谱三次式/常Wronskian锁低谱；双零恰H_N²(a)=H_N³(a)=0。整靶导数及a_ell单位不排指定子式，全部尺度沿文。
+[R1303](results/R1303-original-Dixon-spectral-Pade-target-Fermat-cubic-and-constant-Wronskian.md)：整谱三次式/常Wronskian锁低谱，原双零恰H_N²(a)=H_N³(a)=0；整靶导数/a_ell单位不代指定子式。
 
 [R1305](results/R1305-original-all-order-Fourier-Pade-Dixon-defect-and-first-coefficient.md)：全阶d=ord₀H_p=ord₀q_N=ord₀r_N≤⌊N/2⌋；首项比例、最高D阶及a=−δ/Γ逐式已付。d≥2仍未排。
 
@@ -79,6 +77,8 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7与bad Bp−7/good Bp−5下Hankel det−T
 [R1306](results/R1306-original-Hurwitz-terminal-two-isogenies-and-Heisenberg-descent.md)：真实[p]分解的末核εω²、次末εω⁵；固定K₈例外外次末点群双射，原Z过末两箭头 iff[M(U)]=0。非零类在固定K₂例外外属唯一εω⁻¹单位线；全部分母局部零，Gaussian p处亦零，仅迫εω²类群，不据此排点。
 
 [R1310](results/R1310-original-Gaussian-full-local-p-divisibility-and-Hurwitz-rank-bound.md)：全部原同源局部指数为前h个1、后h个p；rank B^K(Q)≤⌈h/2⌉+2Σr_s，s=5,11,…,p−2。单一B_(s,ε)进程全单位⇒r_s=0且全局p饱和；实际Gaussian Z在当地总属p^m，m=v_p(U−V)，该条件下全球亦然。上界仍不足强迫原点消失，保真实类群和首次除点后的条件。
+
+[R1311](results/R1311-original-Gaussian-divided-point-two-tangent-rows-and-alternating-sum.md)：原W=Z/p^m自动在末次当地像，属末两箭头像 iff H(−1,1,1,1)=H(1,−3)。真整格/三角矩给两切向；两个k同一四重和。单进程r_s全零迫该等式，否则原点迫真实广义不规则分量。既印3511差−1620只证条件非自动，不宣全p非零或无条件排点。
 
 ## O3：固定低权 cohomology 与原 Igusa 投影
 

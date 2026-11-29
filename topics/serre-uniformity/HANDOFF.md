@@ -8,11 +8,11 @@
 
 **公开两README已读提交：299f5da6fe2b4e3991c2b118b93ec0c42c5e8bb1**（2026-11-29T03:45:20Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
-远端额外规则比对：b3d4a04c77197263fbc6a00ed3bb3f1fb68b6211（2026-11-29 04:32:58 UTC；两README/本课题差异为空，非CLI pull）。
+远端额外规则比对：b6ccd2cb20fbaa626803d80a644bb26f470382bd（2026-11-29 04:37:14 UTC；两README/本课题差异为空，非CLI pull）。
 
 11-29T03:51Z执行环境再次unavailable，CLI恢复超时；已授权Git接口逐条安全快进，非pull，恢复即补真实pull。03:19Z曾以新partial clone serre-live-20261129b恢复。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-Gaussian-full-p-divisibility.md)、[最新open前态](open-archive-2026-11-29-before-Gaussian-full-p-divisibility.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-Gaussian-divided-point-tangents.md)、[最新open前态](open-archive-2026-11-29-before-Gaussian-divided-point-tangents.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -22,15 +22,9 @@ R1003/R1128保full N_ns；整j、变化K、小惯性仍开。R1131–81全部原
 
 ## O1：原两jet及真实p进位
 
-R1234–89原双零/T_N=T_m、carry/调和纠正、同P(V)、真实Padé与三极界沿原文；WZ τ1/2无末shift、τ3超时、τ4未试，不重跑。[R1289](results/R1289-original-Fourier-companion-low-pole-and-Cartier-square.md)两端原函数条件仍未排。
+R1234–1308：原双零T_N=T_m、全carry/两Padé/三极界、原P(V)、Dixon整谱三次式/常Wronskian、相邻字符运输与Saalschütz单位均已付。WZ τ1/2无末shift、τ3超时、τ4未试，不重跑。
 
-[R1301](results/R1301-original-Fermat-full-spectrum-central-resonance-and-character-intertwiners.md)：R1294/96同Catalan及半步forcing与本篇整谱运输、Saalschütz单位已付；完整尺度沿文，不以邻块可逆推原短谱双零排除。
-
-[R1303](results/R1303-original-Dixon-spectral-Pade-target-Fermat-cubic-and-constant-Wronskian.md)：原Dixon整谱三次式/常Wronskian锁低谱；双零恰H_N²(a)=H_N³(a)=0。整靶导数及a_ell单位不排指定子式，全部尺度沿文。
-
-[R1305](results/R1305-original-all-order-Fourier-Pade-Dixon-defect-and-first-coefficient.md)：全阶d=ord₀H_p=ord₀q_N=ord₀r_N≤⌊N/2⌋；首项比例、最高D阶及a=−δ/Γ逐式已付。d≥2仍未排。
-
-[R1308](results/R1308-original-full-Fourier-character-block-and-Dixon-spectral-Gram.md)：真实单极源f∞的完整相对像支付全部µ₃源块；整Fourier与q_n准确复合至mod X^(2N+2)，原矩阵M=Qdiag(a^(3j)(3j+1)!)Qᵗ且中心对称。全部首主子式单位，指定中行头两项仍待；不以整块可逆替代原两jet。
+[R1305](results/R1305-original-all-order-Fourier-Pade-Dixon-defect-and-first-coefficient.md)：d=ord₀H_p=ord₀q_N=ord₀r_N≤⌊N/2⌋、a=−δ/Γ与全首项尺度已付；原双零即d≥2亦恰H_N²(a)=H_N³(a)=0，尚未排。[R1308](results/R1308-original-full-Fourier-character-block-and-Dixon-spectral-Gram.md)的完整相对源块给M=Qdiag(a^(3j)(3j+1)!)Qᵗ且中心对称，首主子式全单位不推出中行头两项非零。全部原函数及邻谱边界沿原文/归档。
 
 [R1309](results/R1309-original-reverse-Fourier-block-Toeplitz-cosquare-and-Pfaffian-gates.md)：原反向块准确给MD_b⁻¹M=c₀JT⁻¹；Toeplitz pencil全简单谱6i+5、ker(T−Tᵗ)=kMe_N。原e/K₄双零恰首两指定主Pfaffian同零，v₁=5q_N(0)/6−a³q_N′(0)及共同尺度已核；未从整谱简单推出缺列非零。
 
@@ -59,6 +53,8 @@ R1281–83：p>37、p≡1(3)、任意j排h(k_N)=2,3；h4仅(1012,43)，非存在
 [R1306](results/R1306-original-Hurwitz-terminal-two-isogenies-and-Heisenberg-descent.md)：真实[p]分解的末核εω²、次末εω⁵；固定K₈例外外次末点群双射，原Z过末两箭头 iff[M(U)]=0。非零类在固定K₂例外外属唯一εω⁻¹单位线；全部分母局部零，Gaussian p处亦零，仅迫εω²类群，不据此排点。
 
 [R1310](results/R1310-original-Gaussian-full-local-p-divisibility-and-Hurwitz-rank-bound.md)：全部原同源局部指数为前h个1、后h个p；rank B^K(Q)≤⌈h/2⌉+2Σr_s，s=5,11,…,p−2。单一B_(s,ε)进程全单位⇒r_s=0且全局p饱和；实际Gaussian Z在当地总属p^m，m=v_p(U−V)，该条件下全球亦然。上界仍不足强迫原点消失，保真实类群和首次除点后的条件。
+
+[R1311](results/R1311-original-Gaussian-divided-point-two-tangent-rows-and-alternating-sum.md)：原W=Z/p^m自动在末次当地像，属末两箭头像 iff H(−1,1,1,1)=H(1,−3)。真整格/三角矩给两切向；两个k同一四重和。单进程r_s全零迫该等式，否则原点迫真实广义不规则分量。既印3511差−1620只证条件非自动，不宣全p非零或无条件排点。
 
 ## O4：actual格、完整MW和指定CM盘
 

@@ -83,3 +83,11 @@
 - 对每个核εω^a逐位核两种奇偶的连接类、类群本征型与单位消去，完整相乘得秩界；p饱和保所有中间唯一当地提升。亲读Sharifi Lemma4.5.2/Theorem4.5.6及Rubin §3.4，核扩理想的p单射、全导子dp、(σ_b−b)首因子单位及广义Bernoulli模p²幂和，准确只取s≡5(6)进程。没有假全进程regular，也没有从全球可整除推出原点为零。未运行数学程序。
 - 上一条R1309安全快进64f9eba50ac744fefaa236b8e53f916d81fd6edf，唯一父fdcb8b142a4e6ee7c8c3c0f8493ffec9fcdf4658（2026-11-29 04:31:34 UTC），两README/本课题差异为空，第一次成功。本篇候选87c378cc036799e591fbadda70075680bacbb61d经根全文核通过，仅在本提交补确切Stickelberger原始出处；H/open完整前态归档后压缩旧段。
 - 本push规则：本次R1310 API第1次安全快进；真实main b3d4a04c77197263fbc6a00ed3bb3f1fb68b6211（2026-11-29 04:32:58 UTC），对父64f9eba50ac744fefaa236b8e53f916d81fd6edf比两README/本课题差异为空。唯一父、expected_sha及force=false；拒绝即读新head比较重建。API非pull，恢复补真实pull；主目标OPEN。
+
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1311 原除点两切向与交错调和和
+
+- 根亲读Edixhoven Theorem4.2核tame不动Néron格；末同源CM单位与其逆均整且交换，核微分行判别v_good>0。逐项核原两截面y差/(U−V)、未分歧log高阶深度、Vs/p普通片约化中的完整d(z)^(p−1)因子。三轮换b_s轨道常数、真实CM乘子低截断s次数界与首项单位给全部矩约束；两Lagrange行确为末两当地像余核。根修正裸GT.3与c_s归一的叙述，保原S_a。
+- 首行纯纸证明保D²P在临界点的恰p−3重零，配0/1及次数界给有限L₁，无野微分误用。核零特征Cartier投影、三次逆的全部端点校正、八词在1消失、半点反射和莫比乌斯的p次因子；逐项核Q₄→H(−1,1,1,1)−H(1,−3)。亲读Tauraso–Zhao Proposition6.3与§6末两行，1093仅Wieferich校核、3511另合Gaussian同余，均未核K/类群而不得扩大排除。全球箭头严格保r_s条件。全文未执行数学程序或新有限扫描。
+- 上一条R1310安全快进0fae6cf97d67713109ac58f36592f8ac0070c1a7，唯一父b3d4a04c77197263fbc6a00ed3bb3f1fb68b6211（2026-11-29 04:32:58 UTC），两README/本课题差异为空，第一次成功。R1311最终候选blobab406b928327e0ad2e7231a6b56b980db8e3cc1e经根全文核通过；H/open完整前态归档，压缩已付O1接口但保所有真缺口。04:35:57Z CLI仍No usable execution environment，非API pull。
+- 本push规则：本次R1311 API第1次安全快进；真实main b6ccd2cb20fbaa626803d80a644bb26f470382bd（2026-11-29 04:37:14 UTC），对父0fae6cf97d67713109ac58f36592f8ac0070c1a7比两README/本课题差异为空。唯一父、expected_sha及force=false；拒绝即读新head比较重建。API非pull，恢复补真实pull；主目标OPEN。
