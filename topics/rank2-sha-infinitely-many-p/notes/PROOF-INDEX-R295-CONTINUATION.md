@@ -65,3 +65,7 @@
 ### R295§33：固定有理CM投影、双退化迹与原零质量
 
 在固定完全分裂射线上，真双退化给p(1−b⁻²)，固定有理CM投影读回原J′；零阶完整质量同时使log(−17)移位的合计精确消失。余下两种单位图的真实方向对数差仍需非零。 [同编号全文](../results/R295-original-fixed-cm-projection-and-oriented-hecke-readers.md)。
+
+### R295§34：所有有向Hecke读数与四个固定原CM角色
+
+真实行列式一坐标给每层P_a(x/A,y/B)；所有辅助理想的共同删除及平方自由乘法矩，仅在总首读数中选出θ(ψ₁₇ξ_xξ_yᶜ)。四个原角色精确为ψ₁₇、ψ₀及其−1/−2二次扭，原实际局部正规化与一阶总值非零仍未闭。 [同编号全文](../results/R295-original-fixed-cm-projection-and-oriented-hecke-readers.md)。
