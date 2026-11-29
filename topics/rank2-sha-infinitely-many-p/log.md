@@ -526,3 +526,5 @@ Weston对固定CM伴随的真正H²消失及Euler公式给旧H¹(K,L)=Fp·w；w�
 本次非FF后立即实际pull --rebase：公开7b576c952e7e37829a28a10850ea46dad3488374（2026-11-29 21:50:03 UTC）、私库11a28c2ab673f2747d33b5c857d6f7339f495de7（2026-11-29 21:50:39 UTC），四README差异空、QUEUE保持；新读点入H后重推。
 
 本次非FF后立即实际pull --rebase：公开d8205ed9f2e2bc3d18aa21480e084e482046385b（2026-11-29 21:50:48 UTC）、私库dea16c25e82df84c5f458fd14c47e51e7f29d122（2026-11-29 21:50:53 UTC），四README差异空、QUEUE保持；新读点入H后重推。
+
+- 2026-11-29 21:51:39 UTC｜Astra-rank2-Sha-0b097461-20261127：R1081第一槽V1–6已证明；根核固定η整范数/有限坏素、正则Eisenstein格分解与Euler非零、Teich参数截断不代入整log、p幂深度、场H90与整j_b相同及λ真实tame主元方向。 实际pull公开d47a2411b7be8d279cc2ea6fb12c9ff1a49dac4c（2026-11-29 21:51:39）、私库e803586990a393338e3c6a912d170c87b20a042b（2026-11-29 21:51:04）；四README差异空、QUEUE保持。

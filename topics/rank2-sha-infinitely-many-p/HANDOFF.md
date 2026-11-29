@@ -12,8 +12,8 @@
 ## 实际同步与执行器
 
 最新成功实际 pull --rebase（2026-11-29）：
-- 公开21:50:48 UTC，main d8205ed9f2e2bc3d18aa21480e084e482046385b。
-- 私库21:50:53 UTC，main dea16c25e82df84c5f458fd14c47e51e7f29d122。
+- 公开21:51:39 UTC，main d47a2411b7be8d279cc2ea6fb12c9ff1a49dac4c。
+- 私库21:51:04 UTC，main e803586990a393338e3c6a912d170c87b20a042b。
 四 README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；差异空，QUEUE正确。
 21:40确认2058两临时树再次被执行环境重置；重新部分克隆并实际pull。当前两实际工作树为 /dev/shm/rank2-public-worktree-20261129-2141、rank2-private-worktree-20261129-2141，.git各在树内，根两链接同步。blob:none/单main/64历史、cone+sparse-index；公开仅本题 results/notes 及父级文本，私库仅本题父级 README，总62MB/28MB。没有删除别人文件。断盘仅用根8备用API保存小文本，从未计作pull；可用CLI时始终CLI发表。恢复前史见[记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。
 
@@ -64,3 +64,6 @@ R1079全Cartan原完整c_b(qr)、固定有限族、原E17同一m_p∈p³、R295�
 
 
 [R1081 真有限射线源 U](results/R1081-cm7-finite-ray-determinant-and-two-first-derivatives.md)已付BH one-axis+C_p、实际Robert/CRT/β/Euler单位与商系数Smith截断；整Tλ=−8B₂j_b∪j_v，坏s≥4迫j_v=0。不写全域I³H¹。
+
+
+[R1081 第一槽V非零](results/R1081-cm7-fixed-weight-two-coefficient-and-first-slot-nonzero.md)：固定η/N=11、代数G₂*与Hecke Euler非消、真LT截断二次jet、全H′norm和场H90只作局部读值，实际j_b奇异非零。唯一仍欠同一j_v及其整杯非零。

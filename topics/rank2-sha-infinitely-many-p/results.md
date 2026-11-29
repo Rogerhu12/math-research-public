@@ -98,3 +98,6 @@
 
 
 **R1081 有限射线真源与双首导数已证明**：BH一条研究轴加真实 C_p 的整行列式，经实际 Robert 平滑、±共一次2、β全范数及单位Euler，正是原 v。完整 Tλ=−8B₂j_b∪j_v；坏 s≥4 迫 j_v=0，未无证断整杯非零。 [完整证明](results/R1081-cm7-finite-ray-determinant-and-two-first-derivatives.md)。
+
+
+**R1081 原第一首导数非零已证明**：固定 η=2+√−7 的完整范数把 C_* 二次jet化成固定代数 G₂*≠0，故只排有限 p；实际λ的全H′norm给 ordλ(j_b)=−mℓ(C_*)/ℓζλ≠0。第二角 e_Bϑ 的 j_v 及整杯非零仍缺。 [完整证明](results/R1081-cm7-fixed-weight-two-coefficient-and-first-slot-nonzero.md)。
