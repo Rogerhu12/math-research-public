@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原period理想的socle与两条实际CM周期（已证明）**：[R1270](results/R1270-original-period-ideal-socle-and-two-CM-period-criterion.md)在足够有限unram系数扩张后，每个实际Rk局部Frobenius因子的socle为k线，w=qse是真even-Hecke共同特征向量；I在该因子非unit恰L(U)=L(CσU)=0，两槽共用已定非零尺度。未扩域则须整条κ-socle上双泛函都零，不能只读一个trace。仍保inactive与原混合末jet，未以测试U添whole-MW方向。
+
 - **实际CM同余理想与完整period的整末端商（已证明）**：[R1269](results/R1269-original-integral-CM-congruence-and-terminal-periods.md)原整Frobenius Hecke order中χ-dual a本原且a²=ηa，实际CM范数理想恰χ(Ann kerχ)=ηW；真实Rosati源付η≠0及generic idempotent。R/(q²)=W/η、q²唯一非unit Smith及整fiber product准确。T∞给qw_h=g−(η/ρ)h，R/(I,q²)=W/(η,B(g,v),B(w_h,v))；非unitη时两原读数同尺度为L(TA)、L(b²B~⁻¹TA)，共同非零未付。
 
 - **实际整Hecke正则模与完整period理想饱和（已证明）**：[R1268](results/R1268-original-integral-Hecke-regular-module-and-period-ideal-saturation.md)同一W晶体格的a1有限检测整地给A≅Λ*≅Λ，End饱和/commutant皆A且Q∈Aodd。原完整v=xe+qye在R=Aeven/Ann q给I=(xbar,y)；全部even-Hecke行M=R(y,−xbar)，精确Hom(Msat/M,F/W)=Isat/I，新增modp维数=dimRk/Ik−rkAnn I。不得删除inactive块，饱和仍在原Λ*，最后mixed jet继续。
