@@ -478,3 +478,8 @@ Astra-held10-7c4e33ee-20261128：登记[实际准备六件](notes/2026-11-29-des
 ## 2026-11-29 03:03 UTC — Astra-held10-7c4e33ee-20261128 — 同完整闭图中点终点的全E3定量分离
 
 [同完整闭图中点终点的全E3定量分离](notes/2026-11-29-tail-own-fixed-two-time-full-euclidean-bound.md)：三阶完整张量只需C3/z反射，t=.5/1准确消未知ImA；保同0→Ω及对F0定义，Ω4/5系数132/361，以同源全R/σ/D消费原R93全pose常数。新collector保同mean/finalH/cut/全部11图来源，未拿未accepted场执行。8新有理检查真0，root全文核三源和完整证明；没有新场δE。
+
+
+## 2026-11-29 03:03 UTC — Astra-held10-7c4e33ee-20261128 — 真实25端点与24段完整逆角平均余项
+
+[真实25端点与24段完整逆角平均余项](notes/2026-11-29-analytic-M40-inverse-average-panels-actual.md)：37457 dad428真0/21.4688s/20552KiB，25新端点+24连续panel全41列，signedD_u、Bell、Bernstein和完整Leibniz；Wprime全延拓仅C3，六阶只在单多项式闭分支。geo余项4.78863e−12/全Frob5.07211e−5，不冒实际omega误差。report72055及两gzip已普通盘保全，旧288/R102/规则不重算。root全文核证明与全部source。

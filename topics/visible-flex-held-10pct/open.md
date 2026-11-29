@@ -6,6 +6,8 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[真实25端点与24段完整逆角平均余项](notes/2026-11-29-analytic-M40-inverse-average-panels-actual.md)：37457 dad428真0/21.4688s/20552KiB，25新端点+24连续panel全41列，signedD_u、Bell、Bernstein和完整Leibniz；Wprime全延拓仅C3，六阶只在单多项式闭分支。geo余项4.78863e−12/全Frob5.07211e−5，不冒实际omega误差。report72055及两gzip已普通盘保全，旧288/R102/规则不重算。root全文核证明与全部source。
+
 [一次完整RHS真实命中及同点完整CSR原QR返回](notes/2026-11-29-design-r87-M40-first-RHS-memo-retained-CSR-QR-return.md)：30122真initial后严格匹配69027880B模型状态并消费一次F；完整F2f68/全积分表a680保。首同完整1537状态及三有效数组hash/finite/zero-free真核后186017维原QR factor/solve真返，normwise5.4687e−20而componentwise1，未冒绝对残差或BVP通过。首不可变事件分别保存，不复制活trace。
 
 [逐字恢复后原完整M40唯一生产子进程真实启动](notes/2026-11-29-design-r87-M40-literal-restored-one-shot-recovery-started.md)：83287新metadata真0/2.38024s，原71科学source/四字段全核；f18仅未解历史ref不造占位。c115实际绑定与root0972恢复回执、独立身份，30122于02:47:45真spawn，RAM4983812096/盘18648608768实际满足完整原门。启动不冒任何后继接受。

@@ -4,7 +4,7 @@
 
 ## 1. 授权、规则与目标
 
-- 最近实际pull后双README已读锚 `38929ca5d964f072f7a15842089c55490294c6af`（2026-11-29 03:03 UTC）。
+- 最近实际pull后双README已读锚 `34fbcba5298c1bc4d840876086ef196bb738b8bf`（2026-11-29 03:04 UTC）。
 - 私库02:26:10真pull已读7deab7da19f2705820e13f7c02496403f77cfbd5，双README空diff、QUEUE仍本会话/2026-11-29进行中；最迟03:26 UTC再pull。
 - 每结论单推；每push前pull/rebase核根/课题README，只读变化立即执行并记锚；两库至少每小时pull；NFF立即循环直至成功，不force。PAT仅CLI。H<10KB/单MD<100KB/课题<200MB。§15科学证书数组不进Git/Release；§12不增审批/重复门；§16新agent显式gpt-6.2-astra/ultra/forknone。已见API403不换端点规避，CLI Git正常。
 - 完成：同一完整g/参数/t域的连通闭C²嵌入连续族；D=diamF0，H含内点/径≥.2D/逐点固定，整像δhold≥.1D不对齐，全E3 δE>0，全时reach≥.03D，全域全时metric≤1e−6；空间/频率/时间精化到机器或求解容差，多t小网格、严格存在差距，再提高比例。δhold和δE可在不同t见证；λ<1/有限pair/条件预算不算完成。
@@ -45,7 +45,7 @@ R106理想核/全weighted/position/Γ3–5的25/33列报告已保存；M32几何
 
 72886真实core capture fcb02/全部40参数；047b真0绑定12gx/gw完整位同既付7f72规则，六矩max7.632783294298e−17/ΔK1.4722464835247e−17/binaryK6≤1.37736007323887604952e−10。不移旧场。条件FP11af完整报告已保存，原工具退出码未留不造0；U3角界C0+Cs εsin，RN/libm假设未付。
 
-[M40新288严格点](notes/2026-11-29-analytic-actual-M40-weighted-rational-points.md)曾96af4c真0/91.355s，报告40dfe79f…/全行b81095a8…/gzip1b69733c…；这些/tmp原件在失联前未保存，当前不可读，不能冒现存或重跑为旧记录。源码f7/notes仍在，正补可用性附记。新source534b仅25真端点+24整panel的signedD_u/Bell/局部Bernstein/Leibniz，37457 dad428真0/21.4688s；full41余项geo≤4.78862952484e−12/q≤2.41533641442e−9/maxcol≤2.45313473396e−5/fullFrob≤5.0721047469e−5。完整report72055a…+两gzip在ROOT/analytic-M40-inverse-average-panels-20261129-a，待保存。保C3全延拓与逐panel单侧六阶，非全局D6测度。
+[M40新288严格点](notes/2026-11-29-analytic-actual-M40-weighted-rational-points.md)曾96af4c真0/91.355s，报告40dfe79f…/全行b81095a8…/gzip1b69733c…；这些/tmp原件在失联前未保存，当前不可读，不能冒现存或重跑为旧记录。源码f7/notes仍在，正补可用性附记。[新source534b的25真端点/24段实际计算](notes/2026-11-29-analytic-M40-inverse-average-panels-actual.md)仅新增25真端点+24整panel的signedD_u/Bell/局部Bernstein/Leibniz，37457 dad428真0/21.4688s；full41余项geo≤4.78862952484e−12/q≤2.41533641442e−9/maxcol≤2.45313473396e−5/fullFrob≤5.0721047469e−5。完整report72055a…+两gzip在ROOT/analytic-M40-inverse-average-panels-20261129-a，待保存。保C3全延拓与逐panel单侧六阶，非全局D6测度。
 
 下一新48panel/576点inverse-average参考，对半panel重新算六矩缺陷，只有Peano项按h6改；不用旧丢失288。与30122自然captured全tables逐字同系数/设置后验比较，分别付实际omega/beta/中心/连续partial/全列误差，不假设libm ULP。不得从点区间宽冒原FP误差。
 
