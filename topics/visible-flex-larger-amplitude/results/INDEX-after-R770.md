@@ -334,3 +334,7 @@
 ## Run56完整18+18与三71相7网，原40件退存
 
 [2435B真实末解释](../notes/2026-11-29-run56-three-original-half-transfer-flare-terminals.md)保46188700000/1、PID2890自然0、18stage/18transfer、三家各71phase无error和21真整网。Gram .15251543/254.51765/180.80643，hard-head末网κ9.52381不能遮盖另一同点细求解格κ11.31913超必要1/.0897；spatial-ring真实帽弦超材料长.00450444。完整[41268B源及输出身份](../notes/2026-11-29-run56-original-and-retired-output-identities.json)保21原科学源、真实环境、40原件/21整网全身份和原终态ledger；后继声明输入/控制未使用待退raw。仅退1443261B可复算40件，原真实科学/活父保。
+
+## R829：两负帽完整肩与真实二维全径向贯通
+
+[完整14258B证明](R829-uniform-spatial-opening-through-both-entire-negative-cap-shoulders.md)以紧支且零质量腰钟保两真rigid开collar、finite曲率余量，完整内肩作为一个严格双曲角向Cauchy问题；有限传播/唯一性在两头开放重合，再真Gauss–Weingarten接完整中央宽/全部负lip/同一负帽竖片。两原g、全原相位有统一正角宽，强C²依赖和该片所有自配对.1821切球成立。角宽未数值量化，完整圆周/正帽/其他图配对仍欠；73现有source与任务不更换。
