@@ -4,7 +4,7 @@
 
 ## 1. 规则、授权与完成门
 
-- 最近实际pull后双README已读锚 `8c1a57b73707c84c8639a68e8dca9b2d3b84f8a7`（2026-11-29 04:49 UTC）。
+- 最近实际pull后双README已读锚 `acfdcf58b5e10475ef8c3fd5d6fe26be8e87c1bf`（2026-11-29 04:50 UTC）。
 - 私库04:24:11.346422 UTC真pull，已读4601ac1bc44316ecf2e994ffb41b9c93cc391243；根/课题README空diff。QUEUE本会话/2026-11-29进行中；最迟05:24再pull。
 - 两库至少每小时pull；每结论单commit/push，push前pull/rebase后核双README，变更只读diff立即执行并记锚。NFF/fetchfirst/cannotlockref立即循环，不force。PAT只CLI。H<10KB/单MD<100KB/课题<200MB；§15可再生数组不进Git/Release；§12不加审批或重复门；§16新agent明确gpt-6.2-astra/ultra/forknone。已见API/Actions403不换端点规避，CLI Git正常。
 - 完成须同完整g/参数/t域的闭连通C²嵌入连续族；D=diamF0，H有内点/径≥.2D/逐点固定；不对齐δhold≥.1D、全E3含反射δE>0、全时reach≥.03D、全域全时metric≤1e−6。同g空间/频率/时间精化至机器或求解容差，多t小网格及明确严格存在差距，随后提高比例。两δ可异时；λ<1、有限pair、条件预算、源码准备不算完成。
@@ -39,7 +39,7 @@ ROOT/dn-work-20261129-a原installer真0；native1b47只旧编译的逐字copy。
 
 ## 5. 保存与恢复
 
-[当前完整保存](notes/2026-11-29-first-M48-QR-and-complete-time-source-recovery.md)351件97574809B/实际第12版/indexcc2a63dc…。本批13原件1931933B及manifest共14create真成功，guard11→12，原338映射逐对象不变；新原件/副本再核。含首完整QR/方向/首Newton1d207、五时间来源检查及04:24私库pull。v11含71434完整入口/真实start/初始完整RHS/preJ0523/全表；v9–10完整升模/位置后验/33再次恢复/旧候补控制/M40完整两trace均保留。私有IDs不进Git。
+[当前完整保存](notes/2026-11-29-M48-second-mesh-held-source-complete-recovery.md)362件103453682B/实际第13版/indexffc48d03…。本批11完整原件5878873B及manifest共12create真成功，guard12→13、旧351映射逐对象不变，原件/副本再核。含第二Newton987、1717点preJ6a445/第三Newton177a、原观察清单及held/同M来源检查。此前v12首QR/方向/首Newton与完整时间来源、v11实际入口/初始RHS/preJ/全表等均保留。最新真实接受run/raw/physical及终态61原件另批正在保存，未冒在此批。私有IDs不进Git。
 
 旧32244最后03:50:59/176次RAM门未过、无child/observer；准确nonce请求d4ec6c86已真fsync/e508回执，但旧工具join未知，不冒关闭/OOM。37609准确撤销同样join未知；28569/72886原−9不判因。旧288点输出失联前未保存，不伪恢复/不重跑。
 

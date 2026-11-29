@@ -1,0 +1,21 @@
+{
+  "completed_utc": "2026-11-29T04:48:29.444502+00:00",
+  "actual_creates_succeeded": 12,
+  "new_original_count": 11,
+  "new_original_bytes": 5878873,
+  "all_new_original_and_uploaded_copy_hashes_verified": true,
+  "actual_index_version": 13,
+  "prior_351_mappings_unchanged": true,
+  "total_original_count": 362,
+  "total_original_bytes": 103453682,
+  "index_sha256": "ffc48d03df10f466205610df1a780196255139c3c992b1d6aebc01ea24f24529",
+  "index_replacement_receipt_sha256": "2da8ecda5bd01b1e9fff307010e32e8a35c8f03d84a343ec1a27dc2896f9f40a",
+  "manifest_sha256": "83e6da5e13ccacd7f123eeab3f2377386de91404f45634d1cd0532b00ecc19c0",
+  "all_local_metadata_applied": true,
+  "completed_receipt": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/library-preservation-M48-second-mesh-held-sources-20261129-a/completed-saving-receipt.json",
+    "sha256": "6ee96ebd87bde88322e910d54ca590a654db4f8331485b2a069894f01f9a30b0",
+    "bytes": 672
+  },
+  "scope": "Complete previously unaccepted M48 second Newton, new 1717-node pre-J and third Newton states; whole-image held and accepted same-mode source-only checks. No final accepted field in this batch."
+}
