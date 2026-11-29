@@ -149,3 +149,7 @@
 ### R295§54：真实满级邻点的共同Hasse框与首判别位
 
 满级三次对称与Katz联络消去至p−1的非恒范数系数；DR真实源纤维给物理微分α_C=c₀w_C⁰(1+pO_L)。任意匹配权k的原toric周期与完整径向迹相同mod p^(vp(k)+2)，仅首判别位可直接删框。 [同编号全文](../results/R295-original-s-negative-rays-and-integral-sphere-readers.md)。
+
+### R295§55：全局范数根框与同一原角的完整第三位
+
+在D≠0盘取真Hodge根，全部邻点t_C^d=−p，物理常数c_*与框误差保全；Katz联络u=−γ⁻¹/(e^p−t^d e)。原k=p(p−B)第三位是三项系数之和，含一次Fermat缺陷及必须保到p²的项；非零才付主门。 [同编号全文](../results/R295-original-s-negative-rays-and-integral-sphere-readers.md)。

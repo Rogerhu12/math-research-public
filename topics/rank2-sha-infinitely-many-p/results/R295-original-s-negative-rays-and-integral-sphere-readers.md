@@ -452,3 +452,96 @@ The left side is the true normalised \(\xi^{-k}\) toric reader. This applies to 
 Primary geometric source: P. Deligne and M. Rapoport, [“Les schémas de modules de courbes elliptiques”](https://www.math.uni-bonn.de/people/rapoport/myalggeom/preprints/Lesschemas.pdf), Ch. V, §1.15 (the identity/Frobenius degeneracy maps), Théorème 1.16 (the two transverse components), §§1.17–1.18 (the fine full-level version, including the level transport under the square of the involution), and §§1.19–1.20 (the regular integral node). Ch. VI, Théorème 6.9 also describes the coarse-model automorphism exponent; here the fine level has trivial automorphisms, so the exponent is one. This is the elliptic-curve model itself. The Katz theta/Hasse and the physical finite normalization are those of the preceding original papers.
 
 **状态：本节只付原邻点的共同框及首判别位比较；原第三/四位的独立非零尚未证明。**
+
+## 55. The Hodge root of the divided norm and the third digit on the original fixed angle
+
+We use the fixed tame fine marking and its true inverse-Frobenius source \(A_*\), the actual \(d=p+1\) neighbours \(Q_C\), \(Q=p^2\), and the complete physical angle \(\xi_C\) with the base value 1. Work over an unramified DVR \(R\) containing the chosen marked data and roots of unity, extending unramified when needed. Put \(H=E_{p-1}\), \(N(H)=B_1\), and \(\mathscr D=(B_1-H^d)/p\), of weight \(Q-1\). We take the inert progression of §54, \(p\equiv23\bmod144\), outside the fixed exceptional primes.
+
+### 1. One specified root frame
+
+On the open set of the integral fine curve where \(\mathscr D\) is invertible, the frames \(E_D\) satisfying \(E_D^{Q-1}=\mathscr D\) form a finite étale torsor: \(Q-1\) is a unit. The preceding flat Hasse frame calculation gives invertibility at the specified \(A\). Choose one such root on its complete formal disk by fixing the value in the residue field after an unramified enlargement; this states the whole normalization ambiguity explicitly. Write
+\[
+                         t=H/E_D^{p-1},\qquad \mathrm{KS}(E_D^2)=u(t)\,dt.
+\]
+Then \(t^d=H^d/\mathscr D\) is a *global* weight-zero rational function, without the root ambiguity, and \(t(Q_C)^d=-p\) at every original neighbour. In the cubic eigenframe \(E\) constructed in the previous paper, \(\mathscr D/E^{Q-1}=D_0+O(p,t_E^{p-1})\), \(D_0\) a unit. The ratio \(E_D/E\), normalized by its center constant, is therefore \(1+O(\mathfrak m_L^{p-1})\) at each line, where \(L/\operatorname{Frac}R\) is the true line extension of degree \(d\). The root with that center constant is cubic invariant as a frame *ratio*, since the cubic character of \(D\) has exponent \(Q-1\). As in the previous paper the two nontrivial cubic graded pieces of exponents \(p-1,p\) improve this to \(1+p\mathcal O_L\). Thus the physical frame estimate applies also to \(E_D\). More explicitly, choose \(z=t(Q_{C_0})\), so \(t(Q_C)=\xi_C z\) by the first-order label and \(z^d=-p\). There is one common \(c_*\in R^\times\), independent of weight and line, such that in the new frame
+\[
+   \alpha_C=\varphi_C^*E_D(Q_C)/\omega_*
+       =c_*\xi_C z\,U_C,\qquad U_C\in1+p\mathcal O_L.
+\tag{1}
+\]
+Indeed the old \(w_C^0\) of the previous paper was \(t_E(C)(D_0/D(C))^{1/d}\); the new \(t(Q_C)\) is exactly \(t_E(C)D(C)^{-1/d}\), with the compatible roots. Hence these are proportional by *one base constant*, and the change of the Hodge frame has the indicated constant residue. One does not set \(c_*=1\) unless it actually is so for the chosen source differential. Put \(w=c_*z\).
+
+For any physical matched weight \(k\), \(s=v_p(k)\), write \(f=h/E_D^k\) for the disk series of an integral section. If \(f(0)\equiv0\bmod p\), the original weighted sum \(P_h=\sum_C\xi_C^{-k}\alpha_C^k f(t_C)\) satisfies
+\[
+      \frac{P_h}{d\,w^k}\equiv
+      \frac1d\sum_C f(\xi_C z)=\sum_{\ell\ge0}(-p)^\ell f_{\ell d}
+                 \pmod {p^{s+2}R}.
+\tag{2}
+\]
+All errors are in \(p^{s+1}\mathfrak m_L\) before averaging and in \(p^{s+2}R\) after Galois descent. This digit consequence is independent of the residue-root choice if \(E_D,t,z,w,c_*\) are changed together. In particular it is the original toric reader with its source Néron factor. The condition at the center is needed for the last extra digit.
+
+In this root frame the level-one equation for the divided norm proved in §54 becomes an exact equation for the reduced Kodaira--Spencer function. Set \(e(t)=E_{p+1}/E_D^{p+1}\), \(\gamma_p=-a_p/24\) for the unit \(a_p=-2(p-1)/(pB_{p-1})\). Since the coefficient of \(\mathscr D\) is identically 1, the local Katz formula gives
+\[
+                 \bar u=-\gamma_p^{-1}/(\bar e^{\,p}-t^d\bar e).
+\tag{3}
+\]
+Bars denote reduction in the entire local series. In particular \(\bar e(0)\ne0\) and \(\bar u(0)\ne0\). The full root frame is cubic equivariant, so \(e(t)\in R[[t^3]]\) (weight \(p+1\)). Hence \(\bar u(t)=\bar u(0)\bmod t^d\). These statements about \(u\) in characteristic \(p\) do not replace its true integral lift when a coefficient is divided by \(p\).
+
+### 2. A same-angle comparison with a fixed companion
+
+Choose a positive multiple \(B\) of 24, fixed independently of \(p\), so that the reference auxiliary \(h'_{1,B}(A)\) is nonzero. One may take \(B=24\cdot7^h\) for a sufficiently large fixed \(h\) on the simultaneous nonzero rank-zero Katz branches of the preceding multi-angle proof. Omit the prime divisors of this one fixed algebraic normalized evaluation and take \(p>B+4\). Set
+\[
+                c=B+1,\qquad b=p-B,\qquad k=pb,\qquad m=k-1.
+\]
+Then \(24\mid m\), \(k\equiv c\bmod d\), \(v_p(k)=1\), and \(\Theta^c\eta^{-1}\eta^{-m}=\Lambda^k\) literally. Use the same two-square identity and Kato tensor calculation as the simultaneous-angles paper: its only required exponents here are \(k\equiv c\bmod d,\ k\equiv1\bmod24\). Indeed \(\Theta_j^{-k}=\Theta_j^{-c}\), \(\lambda_{17,k}/\lambda_{1,k}=\rho^{-1}\), and \(\bar\lambda_{j,k}N^{1-k}=\psi_j\Lambda^k\); the common constant is \(\nu_j\Theta^c\eta^{-1}\) in both squares. All finite tests, primitive periods and the actual opposite torus are retained. The fixed low reference auxiliary sum divided by \(d w^c\) is a unit by reduction at \(A\) (the frame unit is the same in the ratio). The opposite high reference and target auxiliary are integral. Thus if the normalized high target \(\widehat P_{17,k}=P_{17,k}/(d w^k)\) is nonzero at valuation 2, it contradicts the lower bound 4 forced by \(T^4\mid\mathcal A\). This proves the original usual-full-Sha implication, not an implication at an altered finite angle.
+
+Use a common-determinant true projected pair with minus monomial \(X^n\), plus monomial \(\bar X^n\), the same finite Schwartz \(\Phi\), and \(X=x/\sqrt{b_0}\) for the fixed rational determinant factor. This is the pair of the Gaussian proof: the rational orthogonal conjugation intertwines the inducing tests with each other and commutes with the entire finite Weil transform, with the same actual tame torus weights. A fixed \(1/\sqrt{b_0}\) common prefactor can be kept in \(\Phi\). Calculations can be performed at any one determining fine cusp; other component charts use the same orthogonal relation and conjugated marked data. No Frobenius is applied to \(\Phi\) in the next calculation. Put \(\epsilon=(\frac{b_0}{p})\). For a \(p\)-unit lattice label, \(\bar X^p\equiv\epsilon X,\ X^p\equiv\epsilon\bar X\). The \(q\)-derivative multiplies by \(N x/b_0=X\bar X\), with the fixed cusp width retained if fractional powers are used. Therefore exact comparison of expansions in the same weight gives
+\[
+ \Theta_k \bar h^{17,+}_{k-1}
+       =\epsilon^b\,\mathrm{Ha}^{b+1}\bar h^{17,-}_{b+1},
+ \qquad
+ \Theta^{[B-1]}\bar h^{17,-}_{b+1}
+       =\epsilon\,\mathrm{Ha}^{B}\bar h^{17,+}_{B}.
+\tag{4}
+\]
+Every positive-degree monomial here vanishes on \(p\)-nonunits in the reduction. The first harmonics use \(X\bar X^{pb}=\epsilon^b X^{b+1}\), the second \(X^p\bar X^{B-1}=\epsilon\bar X^B\). The raises in iterates are the actual \(p+1\), and both displayed Hasse powers follow by comparing the original weights.
+
+### 3. The third digit with its full connection
+
+Let \(D_\ell^{\rm Ser}\) denote the Serre derivative and set
+\[
+ L_\ell h=H D_\ell^{\rm Ser}h-\frac{\ell}{p-1}hD_{p-1}^{\rm Ser}H,\qquad
+ G=\big(L_k h^{17,+}_{k-1}
+            -\epsilon^b H^{b+1}h^{17,-}_{b+1}\big)/p .
+\tag{5}
+\]
+The first equation of (4) proves that \(G\) is an integral modular form of weight \(k+p+1\). Locally put \(f=h^{17,+}_{k-1}/E_D^k,\ g=h^{17,-}_{b+1}/E_D^{b+2},\ G_E=G/E_D^{k+p+1}\). Cancellation of the two connection terms in \(L_k\) and the definition of \(t\) give, in characteristic zero,
+\[
+       t f'=\epsilon^b t^{b+1}u g
+                   +p\big(uG_E+b f/(p-1)\big).
+\tag{6}
+\]
+At the cusp the same cancellation gives \(L_kh=H\theta h-kh\,\theta H/(p-1)\). If \(h_0(q)=(H(q)-1)/p\) and
+\(\delta_X=(\bar X^p/(\epsilon X)-1)/p\) for unit \(X\), expansion of (5) modulo \(p\) gives
+\[
+ \bar G(q)=\epsilon^b b
+       \sum_{p\nmid X}\Phi(x) X^{b+1}
+                       \big(\delta_X-h_0(q)\big)q^{Nx/b_0}.
+\tag{7}
+\]
+Terms from \(k\,\theta H/(p(p-1))\) vanish modulo \(p\), and the nonunit terms of the original difference are zero after division since \(b>1\). The fixed Weil coefficients remain exactly \(\Phi\). In particular this one divided difference contains both the norm and anti-norm parts: \(2\delta_X\equiv((N X)^{p-1}-1)/p+((\bar X/X)^{p+1}-1)/p\bmod p\), by squaring its defining unit. Numerators here always mean the actual \(p\)-adic lattice labels before reduction.
+
+The central value \(f(0)=0\) holds in characteristic zero from the plus toric factor \(L(\psi_{17},1)=0\). We explain integrality of the quotient needed below. By (3), through local degree \(B<d\) every successive operator on the second expression in (4) has indicial factor \((n+2-B+i)/\bar u(0)\), \(0\le i<B-1\), on coefficient of degree \(n\). At \(n=B-1,B\) their products are nonzero in \(k\). The right hand side has both coefficients zero: the lower one by its power \(t^B\), the higher one by \(h^{17,+}_{B}(A)=0\). Hence \(\bar g_{B-1}=\bar g_B=0\) and \([t^B]u g\in pR\). Equation (6) at degree \(d\) now gives \(f_d\in pR\). Use (2) through \(p^3\), for which the frame error is strictly beyond the displayed digit. At degree \(2d\) equation (6) gives \(2d f_{2d}=\epsilon^b[t^{d+B}]u g\bmod p\); at \(d\) divide (6) by \(p\), keeping its \(G_E\) contribution. This gives the residue in the original fixed angular branch
+\[
+ \boxed{\
+ \frac{\widehat P_{17,k}}{p^2}
+ \equiv \frac{\epsilon^b}{2d}[t^{d+B}]u g
+       -\frac{\epsilon^b}{d\,p}[t^B]u g
+       -\frac1d[t^d]uG_E\pmod p .
+ }\tag{8}
+\]
+The base constant \(c_*\) in \(\widehat P_{17,k}\) is the one in (1); the \((-p)^\ell\) on the right of (2) comes from \(z\), not \(w^d\). In the middle term one must evaluate \(u g\) to precision \(p^2\) in the actual chosen lifted root frame. In the other terms the explicit characteristic-\(p\) formula (3) applies. A successful nonzero residue at infinitely many primes would prove the original conclusion. No nonvanishing of (8) is inferred from a central value on the minus axis or from a nonmatched angular coefficient.
+
+Sources and original interfaces: §54 for the true Verschiebung fibre and the norm equation, the Gaussian paper for the common projected finite transform, the simultaneous-angles paper for the CST squares, the primitive Kato comparison and the fixed auxiliary rank-zero progressions, and R303 for the signed coefficient and the usual-full-Sha implication.
+
+**状态：共同根框、实际权k=p(p−B)的第三位公式及原Sha充分门已付；该三项完整剩余式的独立非零仍未证明。**
