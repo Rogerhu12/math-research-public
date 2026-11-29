@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-zero-degree-two-Delta1-unit-3445-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-zero-degree-two-two-parameters-3450-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；degree2旧unit/真四次/剩余二次V0例外、degree3/4-m0及degree3-m≠0插值/碰撞x⁶保档。Δ2=nZ+2δT+4α由四真Ci含γ³整闭；新[Δ1=nZ+δT+4α整闭](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-n-Z-plus-delta-T-plus-four-a-square-exclusion.md)：原四mean普通误差付αH=n，hH=−π(u−2)²和真D付所有条件头。完整CC/CD清分母返回首一H3，真实CA−CB经t0/t1/t2返回七次整数P；模3完整余2u²+u+1/Euclid2且最高头1/8保，QQ普通单位排全部代数根/厚度。续两单位剥除原Q−C三因子的完整剩余图，保四Ci/11H/16P及原物理二次环境，不以有限必要式称完成。
+1. rankH4余211/1⁴；degree2旧单位/真四次/D2-V0例外、degree3/4-m0及三邻m≠0插值/x⁶保档。新[完整degree2剩余两参数重建](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-three-mean-factors-and-two-parameter-four-original-cubics.md)：Q−C精确三因子，前二Δ1/α与Δ2/(2α)既已原闭，第三A=χ(ν+2)B0普通付B0；N/D均由旧n/α乘法付unit。四mean双向恢复，保两个平方环境a²/δ²全部号和所有旧单位像（含ν+4及n(ν+4)²−(ν−2)²）。真四Ci精确等价F_A/F_S/F_D/γ³−G，外围偶奇展开及反向原标签全列；G只在同尺度原式后unit。未执行三式联合、不宣有限/空；下一用真正H节点值，仍保完整11H/16P/实际五列与D2例外。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
