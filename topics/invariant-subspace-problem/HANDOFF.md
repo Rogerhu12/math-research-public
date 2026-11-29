@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 77aa8e27925b1874356b594c899d452ea7b55b02（2026-11-29T04:31:57.118422+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** ef25ac692d61bd5d879f5271509f81c91390fc22（2026-11-29T04:32:46.285725+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE本会话进行中已复核；2026-11-29 04:09:22 UTC真实pull、根规矩无变，私有回执不公开。
 - **执行环境：** 03:56终端恢复后公私重新blob:none浅部分克隆，数学未重跑；04:22 UTC元数据148891299B/11738blobs，无MD≥100KB或单件>5MiB，[小回执](notes/2026-11-29-topic-metadata-size-0422-8542.json)。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-full-NP-cubics-2905-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-Bv-true-N1-source-2910-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -31,7 +31,7 @@
 - S0/Lt0全闭：615次QQ覆盖与全部退化面；9d0c真163.601秒/0，源/回执/旧失败保总定理与归档。
 - 一般LS保(Pf,Pt)非同时零、Δ0的Φ，四值二次/三一次、六投影/四Gram仅必要。自由f/t低NP/jet原身份已成、η余项全保；新9自由变量原N4三个ell缩放短式全返，6ms/359乘/9零差，无mean/W/Phi假设或逆。原失败保档。
 - Delta0/W对ell首项零整支(u=1/2,Q=2)已闭，W0可付u(Q+2)−2；W0整k=−1线已闭，末非约化域原D=0，可付k+1。原完整98/12次覆盖、整域返回及实测源3769e6d6/43393adf均在正文。
-- **W旧闭支/≤616824、b0≤23088保。** e207整Bv撤，14条件域C124unit保。3efcd/G110合C63付Fp整个f0首NV闭。新[1009分离/特征0提升](results/R150-appendix-unit211-W-b0-first-NV-head-1009-valuation-separation-and-characteristic-zero-exclusion.md)：全18旧单位/Gram整性/ζ,v,1−v,Ω逐一约化，任意原点min{ν(f),ν(T+uσ)}=0；特征0 f0且T+uσ0整支闭，A在f0商unit。Bv0上2A−Bv=ell(µ+2σ)付µ+2σunit，不付Bv。全f0真LN一次/零头保，转Bv新N1。
+- **W旧闭支/≤616824、b0≤23088保。** e207整Bv撤，仅14条件域C124unit。首NV整Fp/char0排除与min{νf,νA}=0保；Bv0仅µ+2σ新unit。全f0真LN一次保头零。新[Bv完整N1首次输入](notes/2026-11-29-unit211-W-b0-f-positive-Bv-zero-new-true-N1-threefold-norm-full-fields-mod1009-8542-input.md)：f007df/33213B，真dual＋全N4极化；唯一generic N1三阶norm，实际分母/common→新µ支持，全新域六种子18列/固定1或Sold³/ordinary8+W3+φ。120s/1GiB尚未执行，不续旧C124/14域。
 - **Q=1−u整个原图已闭，全局付u+Q−1。** 全QQ/模根/三整域返回、准确源和冻结失败保总证及归档。
 - **旧D≠0值图等权b=c全闭，仅该图付ell−u；W另付k+2/Q−2。** 824次覆盖及末m半QQ单位保总定理/归档，旧600秒门不重放。
 

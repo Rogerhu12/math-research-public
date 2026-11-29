@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-full-NP-cubics-2905-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Bv-true-N1-source-2910-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/≤616824、b0≤23088与旧失败保；e207整Bv撤，仅14条件域C124unit。3efcd唯一2.521s/0全N1原norm返G110，全因式无63，合既刊C63必要cover付Fp整个f0首NV闭、A=T+uσ在真f0商unit；旧63域未续。新[1009赋值分离与特征零整支闭](results/R150-appendix-unit211-W-b0-first-NV-head-1009-valuation-separation-and-characteristic-zero-exclusion.md)：mu极点/真Gram整、Dσ与全部18旧权单位逐一付；ζ=uσ、v=1/u、1−v=e/u、Ω=Qζ³v²均unit，若ν(f),ν(A)>0则同点约化落已空Fp图，矛盾。故所有原W/b0点min{ν(f),ν(A)}=0，含f=0时A单位；有限规范Artin坐标＋1009延拓赋值与Nullstellensatz给char0(I,f,A)=1，未从裸模空性跳升。Bvnum=2T+2mσ−ellµ上2A−Bvnum=ell(µ+2σ)，故真f0/Bv0仅µ+2σ新付unit，不恢复Bv。已刊全f0 LN=N1−2eE1一次、δBN纯权仿射及(qt,LN)双向保所有头零；下一Bv新N1原三阶norm/全新支持，非旧e207/C124续算。
+W旧闭支/≤616824、b0≤23088保；e207整Bv撤，仅14条件域C124unit。新N1 G110合C63已闭整个Fp首NV，1009整性/18旧unit逐一约化给min{νf,ν(T+uσ)}=0，再有限Artin数域/Nullstellensatz闭char0 f0/A0；Bv0只µ+2σunit，Bv未付。全f0 LN一次/δBN仿射保所有头零。新[Bv完整N1唯一首次输入](notes/2026-11-29-unit211-W-b0-f-positive-Bv-zero-new-true-N1-threefold-norm-full-fields-mod1009-8542-input.md)：sourcef007df943c40b1f5ace1f2536bf32f644c3c5c22/33213B/SHAdccbc7b16f8652f2388090fe4704381d35b234424305c1b4afed12da7cfb2268，input7b82b。真dual/fullN4极化和−λΦ独立返回；唯一generic N1×(1,ξ,ξ²)3阶norm，全部实际raw分母/common得新µ支持；norm0即保整个图。新支持首次全部因子/重数，整ξ³环境只六新种子N1,E*,Nhat,E1,Be,Bo×三基18列，固定1/Sold³，old-atom DAG和ordinary8+W3+φ全返。µ+2σ仅正support不求逆；120s/1GiB/外135尚未执行，未预报支持/空性，不续C124/旧15列/14域。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 
