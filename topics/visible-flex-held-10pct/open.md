@@ -6,7 +6,7 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
-**最新实际输入**：[严格M40第二J后终态](notes/2026-11-29-design-r87-M40-tmpfs-second-J-interrupted.md)28569真child−9/tool247/owned0，原因未知，最高接受仍λ=.128。已付[完整lift](notes/2026-11-28-design-r87-M40-staged-complete-lift-actual.md)、首完整QR/3个Newton全步及1347→1537；原第二完整CSR保留，候选仍safe_for_reuse=false。完整f953 preJ #2保1537/121/40，已存逐C字节同的9cfe四字段恢复包。[独立mapping/ready资源入口](notes/2026-11-29-tail-tmpfs-post-QR-phase-source.md)只source-only真返、无新科学求值，接严格同点首J读取后继续唯一完整求解；不改原方程/资源门/接受阈值。原件[恢复索引89项](notes/2026-11-29-M40-preJ2-weighted-durable-recovery.md)已保存。旧39379原nonce已撤销未来spawn、自身终态未知；下列旧等待与工程来源保留历史，不是当前owner。
+**最新实际输入**：[严格M40第二J后终态](notes/2026-11-29-design-r87-M40-tmpfs-second-J-interrupted.md)28569真child−9/tool247/owned0，原因未知，最高接受仍λ=.128。已付[完整lift](notes/2026-11-28-design-r87-M40-staged-complete-lift-actual.md)、首完整QR/3个Newton全步及1347→1537；原第二完整CSR保留，候选仍safe_for_reuse=false。完整f953 preJ #2保1537/121/40，已存逐C字节同的9cfe四字段恢复包。[独立mapping/ready资源入口](notes/2026-11-29-tail-tmpfs-post-QR-phase-source.md)只source-only真返、无新科学求值，接[严格同点首J读取](notes/2026-11-29-analytic-retained-postprune-CSR-first-J.md)后继续唯一完整求解；不改原方程/资源门/接受阈值。原件[恢复索引89项](notes/2026-11-29-M40-preJ2-weighted-durable-recovery.md)已保存。旧39379原nonce已撤销未来spawn、自身终态未知；下列旧等待与工程来源保留历史，不是当前owner。
 
 [完整积分后继来源准备](notes/2026-11-28-design-r87-complete-integral-followup-prepared.md)两新源实际compile/help0：485e只观察原initial现有调用，不添求值；ef4906在原b231/lifetime/full-J首次core前接eef64，原RHS/J批8与全变量/门保持。该记录当时39379为唯一等待器，未spawn不冒升模成功；现真实全lift已由后继完成，39379撤销见最新状态。
 

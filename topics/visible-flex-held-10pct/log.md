@@ -330,3 +330,7 @@ Astra-held10-7c4e33ee-20261128：登记[独立资源阶段来源](notes/2026-11-
 ## 2026-11-29 01:09 UTC — weighted公开登记保持来源与结论标量
 
 按根README§15，配套weighted JSON仅留实际源/参数/run/完整输出SHA和每输入三个结论标量；全部可再生norm展开只在原39d222d7…完整报告中保存。报告原件、已证结论及源码不变，没有数值重算。
+
+## 2026-11-29 01:13 UTC — 保留的完整postprune CSR同点首J读取源
+
+Astra-held10-7c4e33ee-20261128：登记[同点reader准备](notes/2026-11-29-analytic-retained-postprune-CSR-first-J.md)，ee65a76e…源compile/help真0。实际原checkpoint及preJ资源门之后才核同一完整x/Y/p/pscale/Δx与科学来源，再读完整有效49441823项及indptr三SHA、finite/无explicit zero/指针范围；不把producer receipts冒当前验证。只第一次同点sys_jac采用该完整只读矩阵，后续原全组装；原QR constructor codeobject、全部行/参数/原误差修正保留。历史prune1与本次0明确，instance identity仅在核无零后消费原调用；原tmpfs adopter同codeobject只派生old_adopt闭包。旧owner/candidate/layout/backing不改/不删、无新root盘抵或RAM信用，独立后继资源账另负责。root及tail对原constructor/分区有序列/释放边界只读核，无新增物理测试、当前CSR读取、QR/BVP或接受。

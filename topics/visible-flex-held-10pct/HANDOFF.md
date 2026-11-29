@@ -4,7 +4,7 @@
 
 ## 1. 授权、规则、拉取
 
-- 最近实际pull后双README已读锚 `03dd6c3177839a770271fbcc5a1ac318d423f5a7`（2026-11-29 01:09 UTC）。
+- 最近实际pull后双README已读锚 `0a536069bdc25ec642184d3576e38e9e3f582e38`（2026-11-29 01:14 UTC）。
 - 私库01:01:20真pull已读 `342f797b5d95ca621b35427c97511b00cb775de9`，双README空diff，QUEUE仍本会话/2026-11-29进行中（原push e206633f…）。最迟02:01 UTC再pull。
 - 每条结论push前pull/rebase核根与课题README；变化只读diff立即执行并记锚。两库至少每小时pull，NFF立即rebase/push至成功、不force。PAT只CLI。H<10KB、单MD<100KB、课题<200MB；§15科学/证书数组全不进Git/Release；§12不另设审批或重复门；§16新agent显式gpt-6.2-astra/ultra/forknone。API403不换端点规避，正常CLI Git。
 - 真完成须同一完整g/参数/t域的连通闭C²嵌入连续族：H有内点/径≥.2D，整像held≥.1D不对齐，全E3 δE>0，全时reach≥.03D，全域全时metric≤1e−6；空间/频率/时间精化到机器或求解容差，多个t小网格、严格存在差距，再提高比例。有限pair/λ<1/条件预算均非完成。
@@ -21,7 +21,7 @@
 
 **[28569真实终态](notes/2026-11-29-design-r87-M40-tmpfs-second-J-interrupted.md)**：原[启动](notes/2026-11-28-design-r87-M40-tmpfs-complete-J-actual-start.md)00:20:30.373505，owner于00:45:04.251285真join，child−9/tool247/owned0/signals=[]，1473.880s/1780476KiB，原因未知。首完整CSR/QR后3全步；1347点RMS2.21e−6/BC1.37e−13按原规则加190点。最新**1537/121/40 preJ #2** raw `f9531b87e243b01da75bcdb2c14fb925cf6dae98dd7f3ca24c3e6822c15e9256`，out `/tmp/held10-M40-complete-J-7c4e33ee17de-20261128-a/strict-lambda256-M40`，仍未接受。
 
-第二完整CSR630231040B已付/一次原prune/有效nnz49441823；候选bb2b7279…当前safe_for_reuse=false，需真实三数组/同点/来源/一次prune合同。mapping确进、精确逐字段进度未知；末附加门MemAvail1962086400<3669811124B、盘过，不推终止因果。真join后01244c8d…仅清死factor800149504B、partials0，保完整CSR/科学场。design已把完整四字段逐C字节不变存为9cfe33b5… C-order restart（identity4726ccc3…），原f953不动，无新数值。后继为独立资源phase+首同点CSR复用；尚未新spawn。
+第二完整CSR630231040B已付/一次原prune/有效nnz49441823；候选bb2b7279…当前safe_for_reuse=false，需真实三数组/同点/来源/一次prune合同。mapping确进、精确逐字段进度未知；末附加门MemAvail1962086400<3669811124B、盘过，不推终止因果。真join后01244c8d…仅清死factor800149504B、partials0，保完整CSR/科学场。design已把完整四字段逐C字节不变存为9cfe33b5… C-order restart（identity4726ccc3…），原f953不动，无新数值。[同点首J reader](notes/2026-11-29-analytic-retained-postprune-CSR-first-J.md)ee65已compile/help0：实际原preJ门后才读全部3数组SHA/finite/无零，原一次prune与新恒等调用分列，原QR codeobject与后续freshJ全保；当前尚未大数组核或新spawn。借用旧root盘账/后续存活容量另由独立资源层承担。
 
 全科学链ef490→b231→898f→14c→原3fa、eef先c56；完整partials→direct CSR→同CSR全QR/factors、全部未知/BC/批8/线搜/网格/原门保原。43全字段/17点全J、70项eef完整参数位同、5次真实全J已付，不重。normwise backward不是绝对残差或逆界。23:26断开后23:35:40恢复原文件；旧39379自身终态未知，但原nonce撤销52727695…封未来spawn；旧shared-b未知、所有失败及归因限制见上一H。
 

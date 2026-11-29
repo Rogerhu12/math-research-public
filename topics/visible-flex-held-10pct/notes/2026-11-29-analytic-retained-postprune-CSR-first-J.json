@@ -1,0 +1,49 @@
+{
+  "kind": "retained_complete_postprune_CSR_first_J_source_preparation",
+  "source": {
+    "path": "scripts/resume_20261128/analytic/retained_postprune_csr_restart.py",
+    "sha256": "ee65a76ed23a5697191f24399113488e801165274f304be01905266a1cc9b657",
+    "bytes": 42159
+  },
+  "actual_checks": {
+    "in_memory_compile_exit_code": 0,
+    "help_exit_code": 0,
+    "help_tool_chunk": "6bf7f5",
+    "help_wall_seconds": 1.048959952,
+    "core_constructed": false,
+    "RHS_or_physical_J_evaluated": false,
+    "retained_CSR_mapped_or_rehashed": false,
+    "QR_or_BVP_called": false
+  },
+  "actual_input_evidence": {
+    "candidate_sha256": "bb2b727983a75f516ca82c8e3be6ae3c60223cd897956ba5b38ac03ebd450e83",
+    "old_unaccepted_nodal_sha256": "f9531b87e243b01da75bcdb2c14fb925cf6dae98dd7f3ca24c3e6822c15e9256",
+    "new_C_order_literal_nodal_sha256": "9cfe33b527756f93cda3afa5e2400d38b217901eab1fc93b8b7564e265878601",
+    "complete_storage_identity_sha256": "4726ccc3836cc5bef1991005ca943339bd87024b3165b8ef556b042e72367b3e",
+    "state_components": 121,
+    "nodes": 1537,
+    "parameters": 40,
+    "equations": 186017,
+    "retained_capacity_bytes": 630231040,
+    "producer_postprune_entries": 49441823,
+    "producer_historical_zero_compactions": 1,
+    "current_effective_array_hashes_not_yet_verified_by_this_entry": true,
+    "accepted_BVP": false
+  },
+  "contract": {
+    "first_call_after_actual_original_pre_J_checkpoint_and_resource_gate": true,
+    "complete_x_y_p_pscale_and_h_byte_identity_required": true,
+    "first_mismatch_is_an_error_not_silent_J_recomputation": true,
+    "three_complete_effective_postprune_hashes_verified_at_actual_consumption": true,
+    "all_original_rows_parameters_and_nodes_retained": true,
+    "complete_QR_constructor_code_object_retained": true,
+    "historical_prune_and_new_identity_call_distinguished": true,
+    "subsequent_sys_jac_calls_original": true,
+    "old_backing_readonly_and_never_deleted": true,
+    "second_complete_CSR_created": false,
+    "new_owner_disk_credit_bytes": 0,
+    "logical_RAM_credit_bytes": 0,
+    "actual_old_owner_terminal_required_by_the_outer_entry": true,
+    "new_numerical_acceptance_or_continuous_certificate": false
+  }
+}
