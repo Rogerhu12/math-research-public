@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜已证明：整AD零图中D的两个活动邻居权为1的闭面均为空。** [b1/c1完整四次、Euler分量与原A节点返回](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-AD-zero-unit-neighbor-weight-ordinary-node-exclusion.md)：原P/四mean恢复单参数并付J4，完整Euler精确因式保乘积；高次普通余式与常数7/−392/28的Bezout将全厚度压到Q−。首一二次商上的实际权、边、d/F完全恢复，原NA−PA/2全部交叉项有显示二次倍数来源。真ZA=mPA(vA−1)，由旧同范围六次差闭面单位返1。b−1/c−1与γb/γc现unit，一般AD0仍开，无数学执行。
+
 - **2026-11-29｜已证明：四邻非零矩两半权余图的完整两参数原节点表，及UA+UB原单位。** [原N完整展开、八Pi/Ni与D0付款](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-two-half-weights-complete-node-table-and-opposite-neighbor-sum-unit.md)：保ζ²=ωv(v−2)+1/4全部厚度，原N四项逐项得到全中心二次型及A/B/C/D的实际Pi/Ni。原AB同m³组合的正乘身份2(v−1)YD*²=2D0B−XS只倒既付v、v−1及真Ni乘积，直接付D0；随后原HA−HB给UA²−UB²单位。新UA+UB付款，未知ζ/H/X及cross边仍保，不将必要两参数环境冒作全物理有限商，无数学执行。
 
 - **2026-11-29｜已证明：四邻非零矩两半权图的实际四循环中心η+ax=0为空。** [全mean、四Pi/Ni与原八节点单位证书](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-two-half-weights-original-four-cycle-center-exclusion.md)：完整mean恢复六条实际边，Z²=x²/4按旧x单位作准确CRT；保原孤立零点全部mUi²项。完整原Pi/Ni表给ΣaiPi/(2Ni)=1，原τU=m与Zi给1/2；显示式13直接由八个原H/C返1，乘回旧分母含全部厚度。η+ax与1+η/(ax)现unit，整两半权图仍开，无数学执行。
