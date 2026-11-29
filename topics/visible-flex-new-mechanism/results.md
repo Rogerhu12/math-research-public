@@ -339,3 +339,5 @@
 - [R899：原保护R889材质的完整弱特征与旧底碰撞排除（精确C²，未排非零应变）](results/R899-one-sided-characteristics-rule-out-the-entire-protected-R889-family-at-the-old-bottom.md)
 
 - [R901：新固定深封底、整保护带双序法球净距与完整C²参考闭图（远活动区仍待共同g）](results/R901-a-deeper-marked-stationary-closure-and-clearance-on-the-entire-protected-collar.md)
+
+- [R900：同一真厚闭壳内两片完整展开锥环、八空间幅与单一固定g（四剩余翼未解）](results/R900-two-distinct-developed-annuli-on-one-marked-closed-shell.md)
