@@ -28,7 +28,6 @@ root于2026-11-29T21:39:10.128115+00:00在公共Actions临时partial sparse clon
 <!--run124-fixed-analytic-guide-complete-spheres-standard-reverse-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-standard-reverse-46296788551-1.json) 双README真pull 15045a4366a97f659df769e95c45b4eb8b3d2385
 <!--run124-fixed-analytic-guide-complete-spheres-enriched-reverse-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-enriched-reverse-46296788551-1.json) 双README真pull 286c486952316d8f3c80a4ef4aa0c11a470a7396
 <!--run124-fixed-analytic-guide-complete-spheres-enriched-forward-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-enriched-forward-46296788551-1.json) 双README真pull e962d1af5fd3eb43225f723a85e1ac1bcf627bd0
-<!--run122-curved-dwell-true-metric-triples-middle-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-middle-gc-46287467262-1.json) 双README真pull a826ca49c63279a847d4bfa2eec630c488257f46
 
 - **新输入。** R1031真cap桥/锁岛反法球排126当前reach；全部prepared身份留，未运行。125双高度真实.130拱与128凹握环面包待正式刊/原预算；127另核真实正K帽唇符号，未启动。解析全g/宏观/固定精化尚欠。
 <!--run121-compensated-common-rotation-short-gc-->121 [实测](notes/run121-compensated-common-rotation-short-gc-46285742402-1.json) 双README真pull 63e3f98ca7764b44ecb90093a533b5602e5ab575
@@ -39,3 +38,4 @@ root于2026-11-29T21:39:10.128115+00:00在公共Actions临时partial sparse clon
 <!--run123-strong-end-expanded-affine-annuli-long-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-long-gc-46292713295-1.json) 双README真pull af14f8738742f642a553c6f010d62f355cb90177
 <!--run123-strong-end-expanded-affine-annuli-middle-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-middle-gc-46292713295-1.json) 双README真pull 5dc72761b150e68392e136a4316baa8bd1b6494b
 <!--run123-strong-end-expanded-affine-annuli-short-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-short-gc-46292713295-1.json) 双README真pull 3e2d4523056978c202835bb3d57c93ffd9400908
+<!--run122-curved-dwell-true-metric-triples-middle-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-middle-gc-46287467262-1.json) 双README真pull 8fd9c2a86f1a2a45e9a5c7696bf5cdc0e568bd7e
