@@ -47,4 +47,4 @@ root于2026-11-29 01:44:03 UTC启动本次终端同步；最后真实pull/rebase
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 610c7e7a716f2f05ff7506e1b1d046fcecd6f2aa
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 42b124908474fb4c2150a35a586579f43b4e3539
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 4c0b7337ac3237050a4c07b21c14e7c4436c2bf0
-<!--run76-conformal-inverse-shell-->76 [实测](notes/run76-conformal-inverse-shell-46212626407-1.json) 双README真pull e31c3a38928e64698a78d2f3dde0d976e0c18da4
+<!--run76-conformal-inverse-shell-->76 [实测](notes/run76-conformal-inverse-shell-46212626407-1.json) 双README真pull 775ca6cef7fa43c2673660ddbc90247fe36778a4
