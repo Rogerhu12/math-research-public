@@ -284,3 +284,7 @@ K=−15的两个父均权一，靶属周期由两固定二次扭的精确L/Ω=4�
 ### 2026-11-29 13:56:57 UTC — R295 §68
 
 原有标Teich作用使偶m壳相对原读者差u⁻ᵐ，首正相容为p+1。保所有p极，H_p的第二紧读数首项为−b(2η)^((p−1)/2)、估值恰1/2；Dwork数位界统一支付所有较低项。所乘s_(p+1)单位性是旧充分门，真框与所有更高同相位项未付。 [全文](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。单结论即推；备用API公开81b5f84300750312a100a4e10399881adda48e0d、私库955e1ad0cdf47a9e33efcf29148ae2008e4fa981，四README/QUEUE保持；实际pull待执行器恢复。
+
+### 2026-11-29 13:57:58 UTC — R1079 §8
+
+先定真正q₁，再选范数r≡−389模15m*q₁且原λ₁单位的主射线素；仅用q₂消有限r单位，全部四项CM母在原第一U之后有指定单位首格。最后q₂零锥仍未付，不把其可逆支冒作原双读者。 [全文](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。单结论即推；备用API公开d74f0a546355c0860b25bd28a1e2d5a56f1a90eb、私库b4c632cd5d21794e02a29e50c143eea488b84671，四README/QUEUE保持；实际pull待执行器恢复。

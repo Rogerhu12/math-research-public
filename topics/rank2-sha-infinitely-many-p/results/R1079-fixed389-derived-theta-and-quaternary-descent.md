@@ -249,3 +249,35 @@ $$
        =c_{m_*}\lambda_{q_1}(\beta)\lambda_{q_2}(\beta).
 $$
 排除 $c_{m_*}$ 的有限坏素，便在每个充分大研究素，确有满足全部原约束的两辅助素使这个指定的 Hecke 测试非零。在低层把 $\mathscr Q$ 取为 $e_f$ 的同一固定表达式，因 $(m,M)=1$ 有 $U_M\mathscr Q\mathcal D=e_fU_M\mathcal D$。上述首非零格在 $U_M$ 之前。原坏条件排除的是后式；本文未证明其跨研究素的非零。
+
+## 8. 穿过第一处真实行列式零锥的首项
+
+沿用§§5–7的 $K=\mathbf Q(\sqrt{-15})$、$\delta^2=-15$、$\alpha=(1+\delta)/2$、$\mathfrak a^2=(\alpha)$、$\theta=2/\alpha$ 及 $\mathcal D$。令 $\mathscr Q=\sum c_mT_m$ 是§§5–7的非零固定好 Hecke 算子，$m_*$ 为其最高非零索引。对每个充分大的原普通研究素 $p$ 及每一固定精度 $e$，可按先后次序选择两处 $q_1,q_2$，使
+$$
+                     \mathscr Q U_{q_1}\mathcal D\ne0\bmod p .
+$$
+此处 $\mathcal D$ 使用这两处真实对数；$U_{q_1}$ 已施加第一处的真实秩一条件。结论在 $\mathbf Z/p^e$ 上还有如下单位系数式。
+
+先按§§5–7在固定 Kummer 扩张取复共轭 Frobenius，选择任意大的 $q_1$，使 $\lambda_1(\alpha)=\lambda_1(\theta)=0$，$q_1+1=a_{q_1}(f)=0\bmod p^e$ 且 $q_1$ 在 $K$ 中惰性。取 $q_1$ 远离 $15\cdot389\mathcal S$。这次在 $K$ 的主射线素理想选取里额外指定
+$$
+  r=N\beta\equiv-389\bmod15m_*q_1,\qquad
+  \beta\equiv1\bmod\delta,\qquad
+  \lambda_1(\beta)\in(\mathbf Z/p^e)^\times .
+$$
+确实在 $\mathbf F_{q_1^2}$ 中先择任意范数为 $-389$ 的单位。乘范数一群只改变其角，$\lambda_1$ 在此群为满同态的二倍，所以可任意指定角。其余各处照§§5–7选本地单位，以 CRT 合为 $\mathcal O$ 的一个可逆剩余类。在对应主射线理想类中取度一素理想，令其生成元为该剩余类的 $\beta$。可令 $r$ 足够大并避开 $p,q_1$ 与所有固定例外。
+
+现在只在第二处使用有限 Kummer 消去。列出范数 $\le2(r+389)$ 的所有非零整元中，在两条 $r$ 素处都为单位的元。取 $q_2$ 为§§5–7的 $\tau c$ 的 Frobenius，消这些元及 $\alpha,\theta$ 的 $\lambda_2$，且 $\lambda_2(\beta)$ 为单位。真实扩张在 $r$ 的未分歧性及 $\beta/\bar\beta$ 的两条奇阶数保证这一独立选择。这里分别保留两行对数；没有要求 $\lambda_1$ 消去前述整元。令 $M=q_1q_2$。
+
+置 $n_0=(r+389)/15$。若 $n<n_0$，单位理想格的两角都在同一坐标上，所以该坐标的 $\lambda_2$ 非零要求它被 $\beta$ 或 $\bar\beta$ 整除，其最小范数为 $r$。另一个坐标的范数至少一。故成本 $NZ+389NW$ 至少 $r+389$。在 $\mathfrak a$ 格，虽只一坐标需有非零 $\lambda_2$，但若 $Z\in\mathfrak a$ 被 $\beta$ 或 $\bar\beta$ 整除，则商仍在 $\mathfrak a$，因为这两个主素与 $\mathfrak a$ 互素。$\mathfrak a$ 没有范数二的元，最小归一范数 $NZ/2$ 是二。因此该坐标的归一成本至少 $2r$，另一坐标的归一成本至少二。两种放置的合计至少 $\min(2r+778,2+778r)>r+389$。用到的每个坐标都在 $q_2$ 选取的有限范数界内。这证明 $[Q^n]\mathcal D=0$ 对所有 $n<n_0$ 成立。
+
+在 $n_0$ 处只有 $W=\pm1$ 与 $Z=\pm\beta,\pm\bar\beta$。真实正胶合每个 $Z$ 给一个 $W$，所以
+$$
+                  [Q^{n_0}]\mathcal D=\lambda_1(\beta)\lambda_2(\beta).
+$$
+这批矩阵的归一次数全被 $q_1$ 整除，而各坐标在 $q_1$ 皆为单位，故其行列式的 $q_1$ 零锥确为秩一而无零矩阵。更一般地，$U_{q_1}$ 所保的每个原项都由相同条件进入真实 $q_1$ 秩一支。按所选合同 $m_* q_1\mid n_0$。取 $t=n_0/(m_*q_1)$。好 Hecke 系数涉及的原索引为 $q_1mt/d^2$，$d\mid(m,t)$，其唯一最大者是 $n_0$，从而
+$$
+ [Q^t]\,\mathscr Q U_{q_1}\mathcal D
+       =c_{m_*}\lambda_1(\beta)\lambda_2(\beta)\in(\mathbf Z/p^e)^\times .
+$$
+可把 $\mathscr Q$ 取为低层 $e_f$ 的同一固定表达式。这一系数在第二处 $q_2$ 的可逆矩阵支上（可取 $q_2$ 超过一切这里的指标），还需检验第二处的真实 $U_{q_2}$ 之后的非零。
+
