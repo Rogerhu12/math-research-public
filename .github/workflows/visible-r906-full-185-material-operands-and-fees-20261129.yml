@@ -1,0 +1,59 @@
+name: R906 complete second deeper-shell checkpoint and all 23457 operands
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/visible-r906-full-185-material-operands-and-fees-20261129.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  receive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/computations/request-r906-resume-177-original-deeper-shell-checkpoint-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r906-actual177-complete-9713-operands-and-original-checkpoint-metadata-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r906-actual185-complete-original-deeper-shell-continuation-return-20261129.json
+            /topics/visible-flex-new-mechanism/scripts/r906_receive_all_23457_original_deeper_shell_units_and_two_journals.py
+            /topics/visible-flex-new-mechanism/scripts/r906_receive_all_9713_deeper_shell_units_and_original_checkpoint.py
+            /topics/visible-flex-new-mechanism/scripts/r861_r864_complete_native_geometry_checkpoint.py
+            /topics/visible-flex-new-mechanism/scripts/r851_native_paid_book.py
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Verify the original receiver and install its exact array reader
+        run: |
+          echo 'f8cd19a85993a4622763b9199b57bf6a6b158c416c3e0cb0ccac65aab4a88608  topics/visible-flex-new-mechanism/scripts/r906_receive_all_9713_deeper_shell_units_and_original_checkpoint.py' | sha256sum --check --strict
+          sha256sum --check --strict <<'PINS'
+          e578d7ca995496a56b1ff4675c3fe8b88184dd10db6a92c992785b4fd6c6b2ee  topics/visible-flex-new-mechanism/scripts/r906_receive_all_23457_original_deeper_shell_units_and_two_journals.py
+          3b7dabac0cf2ae53d4d2261d5755ab8cd46f3c20dd5b19e6c9d6e545c05fcd3b  topics/visible-flex-new-mechanism/computations/request-r906-resume-177-original-deeper-shell-checkpoint-20261129.json
+          e65cd5408fe8f0dda754fe38ffee2f2a9295bf919f250c1ffa9878c2a34fac66  topics/visible-flex-new-mechanism/computations/r906-actual185-complete-original-deeper-shell-continuation-return-20261129.json
+          8090ba59361a69a959a4582a1e77835ac46e735a4092538420b87b651c5d5ffa  topics/visible-flex-new-mechanism/computations/r906-actual177-complete-9713-operands-and-original-checkpoint-metadata-20261129.json
+          PINS
+          python -m pip install --disable-pip-version-check numpy==2.3.5
+      - name: Verify every original member and every scientific array and fee
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/r906_receive_all_23457_original_deeper_shell_units_and_two_journals.py --marker topics/visible-flex-new-mechanism/computations/r906-actual177-complete-9713-operands-and-original-checkpoint-metadata-20261129.json --request topics/visible-flex-new-mechanism/computations/request-r906-resume-177-original-deeper-shell-checkpoint-20261129.json --endpoint topics/visible-flex-new-mechanism/computations/r906-actual185-complete-original-deeper-shell-continuation-return-20261129.json
+      - name: Preserve complete fee and member indexes with native originals
+        if: ${{ always() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: r906-complete-original-185-administration-${{ github.run_id }}-${{ github.run_attempt }}
+          path: r906-185-original-administration/
+          retention-days: 30
+          if-no-files-found: warn

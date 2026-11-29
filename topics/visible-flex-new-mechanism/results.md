@@ -393,3 +393,5 @@
 - [R928 — 完整 R900 末翼的严格凹性与不相容锥法向；指定八幅度族整体排除](results/R928-strict-concavity-and-incompatible-cone-normal-at-the-R900-terminal-wing.md)
 
 - [R930 — 全局单值 Killing 势、严格周期材料作用及同一冻结度量的全时空验证](results/R930-a-global-scalar-Killing-potential-and-an-exactly-periodic-material-action.md)
+
+- [R933：双正面积坐标、真实边缘二jet、冻结度量与完整物理μ/ν缺陷（完整条件构造）](results/R933-two-positive-area-coordinates-and-the-complete-fixed-metric-defect.md)
