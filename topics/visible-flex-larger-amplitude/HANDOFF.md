@@ -37,3 +37,4 @@ root于2026-11-29T11:23:23.974758+00:00在公共Actions临时partial sparse clon
 <!--run116-signed-area-normal-spheres-->116 [实测](notes/run116-signed-area-normal-spheres-46255233533-1.json) 双README真pull 713311f3a5f7da842a7e5963af46914d67e76edb
 <!--run115-nonplanar-arclength-counterdwells-->115 [实测](notes/run115-nonplanar-arclength-counterdwells-46251774404-1.json) 双README真pull b83cc1312b28e628dba5a6b3afbc0f91933192f9
 <!--run104-real-marked-area-and-shear-->104 [实测](notes/run104-real-marked-area-and-shear-46239025509-1.json) 双README真pull d36814945f26ac51fe585edd207b8ed83984e4f7
+<!--run119-symmetric-tail-physical-extreme-gram-->119 [实测](notes/run119-symmetric-tail-physical-extreme-gram-46257008692-1.json) 双README真pull f9a0ddfa67c7c80b7aadb8d7dc9c1cc2afac24b2
