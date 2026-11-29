@@ -283,3 +283,5 @@
 - [R873 — A bidirectional full-image certificate for every Euclidean alignment, with an actual original-mesh consumer](results/R873-a-bidirectional-anchor-certificate-for-complete-shell-images.md)
 
 - [R875 — C² Cauchy uniqueness on a negative-curvature band and the actual fixed R874 exterior obstruction](results/R875-Cauchy-uniqueness-on-a-full-negative-curvature-band-for-a-C2-immersion.md)
+
+- [R874：完整原中央材料自然返回、五个唯一根与指定外支的适用范围](results/R874-complete-original-central-material-and-natural-exterior-return.md)

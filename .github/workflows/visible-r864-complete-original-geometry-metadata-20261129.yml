@@ -1,0 +1,47 @@
+name: R864 complete natural spatial fields and all original expenses
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/visible-r864-complete-original-geometry-metadata-20261129.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: r864-whole-natural-geometry-and-journal
+  cancel-in-progress: false
+jobs:
+  receive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r861_r864_complete_native_geometry_checkpoint.py
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/computations/request-r864-actual-physical-harmonic-shell-20261129.json
+      - name: Verify the entire original scientific archive and every saved declaration
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          echo '03ac22b30269332d1ca6424ba46905c62941a0b5ed089f365aa1c60142815063  topics/visible-flex-new-mechanism/scripts/r861_r864_complete_native_geometry_checkpoint.py' | sha256sum --check --strict
+          echo 'f30e44f1a9bc5917dfb0afd8f9549e4152bb77c80fb34f11215270d5bef947a9  topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py' | sha256sum --check --strict
+          echo '6fcf6c8f2a10c5e7eb9fa608e8ecb36352182b81be88dfdc903e2eeff2237f96  topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py' | sha256sum --check --strict
+          echo '8117e92741aa1e21e0a8226daa13b8f2eaa258dabfea602b8cb4f25a22f94313  topics/visible-flex-new-mechanism/computations/request-r864-actual-physical-harmonic-shell-20261129.json' | sha256sum --check --strict
+          python topics/visible-flex-new-mechanism/scripts/r861_r864_complete_native_geometry_checkpoint.py --case 864 --out "$RUNNER_TEMP/r864-original"
+      - name: Preserve the complete verified original ZIP and native geometry journal
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: r864-whole-original-geometry-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/r864-original/
+          include-hidden-files: true
+          retention-days: 30
+          if-no-files-found: error

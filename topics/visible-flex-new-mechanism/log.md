@@ -597,3 +597,7 @@ R875 proves trueC² Cauchy uniqueness on negative bands, including from a simple
 ## 2026-11-29 11:31:51 UTC｜R86294 actual independent finite worlds and full physical trial request
 
 R86294 sourceactual850355eb…11:30:16; fillonlyfourrealrule/source receipts. Independentpositive roots, every crossedclock cell and genuinefinitephysical rows must pass both originalseed andendpoint gates before fullspectral trials. All84originalbindings/3884+18nativeoperations preserved.
+
+## 2026-11-29 11:39:54 UTC｜R874完整原材料返回；接收两份完整空间几何原件
+
+R87415自然完成5490原单元：302中央区间三列均无未定、62外区间止于指定旋转数据的U=-1圈。原证明和全部原费用冻结，实际返回单独登记。R861/R864完整元数据接收器保留两整档和52170/129203每一原单元；R861准确续未付位置，R864完成失败后换真实输入。

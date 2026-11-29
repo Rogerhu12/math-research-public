@@ -137,3 +137,5 @@ Actual source CLIpush96653f23f63bb7073fd3ac275f1afa35c4db19ef11:22:39. R827138/R
 R875 proves trueC² Cauchy uniqueness on negative bands, including from a simple parabolic circle, with explicitAC/C1metric hypotheses. ActualR87415 completed5490newunits/302fullyclassifiedcells/62outerintervals: its prescribed fullrotationaloutertrace forces curvature blowup atU=-1; differentouterdata remainopen. R86294 independentfinite±sources fullyroot/peerread, preserve original84/3884+18 andalloldgates; actualrequest follows.
 
 R86294 sourceactual850355eb…11:30:16; fillonlyfourrealrule/source receipts. Independentpositive roots, every crossedclock cell and genuinefinitephysical rows must pass both originalseed andendpoint gates before fullspectral trials. All84originalbindings/3884+18nativeoperations preserved.
+
+R87415自然完成5490原单元：302中央区间三列均无未定、62外区间止于指定旋转数据的U=-1圈。原证明和全部原费用冻结，实际返回单独登记。R861/R864完整元数据接收器保留两整档和52170/129203每一原单元；R861准确续未付位置，R864完成失败后换真实输入。
