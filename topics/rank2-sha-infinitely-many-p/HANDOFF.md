@@ -18,7 +18,7 @@
 - 私库20:44:50 UTC，main 9a8855e42eebf3a86576d94aecd352b4dbd54655。
 四README依次blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；实际diff空，QUEUE保持。
 
-14:57–19:59及20:24前后执行器失联，期间API仅保小文本，从未计作pull。20:08/20:19两次实际两库pull成功；此前第一导数提交因非FF及进程signal9未推，20:24远端404已核。20:28重建仅所需文本的blob:none稀疏/64历史，两库再次实际pull成功。当前worktree及其内.git在/dev/shm/rank2-public-worktree-20261129-2028与rank2-private-worktree-20261129-2028；根两个符号链接指向它们。持久盘仅11MB空余，未删除别人文件。详[恢复记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。
+14:57–19:59、20:24前后及20:53起执行器失联；最新一轮pull的merge被signal9终止，随后实际探测transport disconnected。此前R1080已于001f791成功终端推送。API只保小文本，从未计作pull；恢复后立即检查残留并实际同步。当前thin sparse工作树路径及全恢复史见[恢复记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。
 
 ## 新中央桥：原整系统到通常全Sha
 
@@ -59,3 +59,8 @@ R1078已推§§1–37、41–60；38–40原字节待执行器，未假登记。
 原生产source53100ada5da2c29b1e03ce5fa06b10dc87590a3f/run46267290603/job141360000052，**19:15:07到21000秒，signal15/exit124，failure**。19:20:38根读完整942591B日志，SHA af5c44ef0f30a6f0390667250e940fc5c445fba657774e2a4ecb873f19c2aa7c，16对RESULT/SHA全部相符。原2255商链与306边界组装完成，随后原canonical完整B乘法仅报告160/306，最终门未完成，禁止原样重跑或称PASS。下一实现须保完整rB=h及全部后续门并另过真实软件。
 19:06:48额度实核15库17未完run但28未完jobs；此生产已终止，不能据此假定账户已低于20，新增前重查全部实际job。精确Manin种子仍只准备源，未触发。
 112/103/software hash、G14先行、两hook、306 B/H/Y/X、8投影、多乘数、postideal/四端点均保。固定系数ℓ的原AJ shadow中r变≠无穷p；生产PASS也非主目标。
+
+
+## R1080 惰性初始层
+
+[惰性扩展](results/R1080-inert-first-prime-and-mixed-norm-cube.md)已付原q²四退化的准确Q_q、混合八层、Q上有限线余维1及F−1=pA的真y公式；条件b_q≠0仍推出usual全Sha零。原同角色的self-q完整trace现审查为零；不得把三分枝尾的单项D≠0作y≠0。继续不同好素读取全域b_q和保活跃T的真背景角色。

@@ -23,3 +23,7 @@
 20:28恢复后原2000临时树亦丢；本次仅稀疏检出所需README/H/open/log/index及结果文本，64历史、blob:none、单main，小缓存/单线程，未完整克隆或删除别会话文件。当前public/private工作树为/dev/shm/rank2-public-worktree-20261129-2028、/dev/shm/rank2-private-worktree-20261129-2028，.git在各树内部；根math-research-public、math-research链接同步。20:28:44公开实际pull到4a91909a896f1d774dfc7a0e931000e7febcdba6，20:29:49私库到e6a4a546c7a71cdaeb167eb06892bed5e03c3d62。
 
 本次发表前再实际pull：公开2026-11-29 20:40:48 UTC/4444328fd00f31cfbb0b6a5b9626b68c7ae10312；私库2026-11-29 20:40:42 UTC/96555f1d5ab179a3cfa001a275b8c09aaf33caee。每次四README差异空，QUEUE正确。所有API快照仍不充作pull；既有原证明由持久草稿哈希还原，依根8直接终端push。
+
+## 20:53 再次失联
+
+R1080第一导数条件定理在001f79135e2ab09d3be1b22c324de2f2b168e681已成功终端推送。其前三次非FF均立即实际pull/rebase并重推；最后成功实际读公开8681eb66a54615af112b440b0e2c60b2ff0c6f98（20:44:44）、私库9a8855e42eebf3a86576d94aecd352b4dbd54655（20:44:50），四README差异空。下一惰性扩展发表前的实际pull返回merge died of signal9/137，20:53后的两次执行探测均transport disconnected；该次没有登记成功。执行器不可用期间仅按根8备用API保小文本，恢复后检查远端已推正文及本地残留，再实际pull，禁止重复重放。

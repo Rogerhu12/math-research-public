@@ -50,3 +50,6 @@
 
 
 **R1080 已证明（条件定理）**：对固定389a1的原兼容整系统，阶p的真实第一环类导数 $b_q\ne0$ 推出通常全 $\Sha[p^\infty]=0$。q/t/u八层同时余循环、完整P̃范数、两次真实finite–singular、q处核与p-parity先于Cassels均已支付。最低q层保留原上层unram读数；其非零未证。 [全文](results/R1080-first-ring-class-derivative-usual-selmer.md)。
+
+
+**R1080 惰性初始素数扩展已证明（条件定理）**：真实原 $q^2$ 层的 norm 为 $a_q(f)^2-(q+1)q^{2h-1}(q-1+2q^h)$，与两枚 split 测试素的八层共同给 $b_q\ne0\Rightarrow\Sha[p^\infty]=0$。取 $F-1=pA$、$A$ 可逆时，本位实际读数满足 $b_q(\tau)=\varepsilon A^{-1}y$；非零输入仍未证明。 [完整证明](results/R1080-inert-first-prime-and-mixed-norm-cube.md)。
