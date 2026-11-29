@@ -8,11 +8,11 @@
 
 **公开两README已读提交：1a95b15a01ea6361f8d6b60788c5ccfb8a82fc8b**（2026-11-29T05:53:08.658125+00:00；公开Actions真实git pull --rebase，两README差异为空，run46231020031/job141246598606）。每次pull立刻检查差异，至少每小时；下次不晚于06:53:08Z。
 
-远端额外规则比对：0f130787b674a76b144d00893547e9bf0940df05（2026-11-29 05:57:03 UTC；两README/本课题差异为空，非CLI pull）。
+远端额外规则比对：15f86595e5db6efb1749e48e77e633eb397b0a26（2026-11-29 06:00:20 UTC；两README/本课题差异为空，非CLI pull）。
 
 本地CLI自03:51Z不可用，04:45:20Z小时pull受阻已记；既有只读serre-terminal-rule-sync现已恢复真实终端pull，非API替称。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-Mobius-global-principal-parts.md)、[最新open前态](open-archive-2026-11-29-before-Mobius-global-principal-parts.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-projective-four-torsion.md)、[最新open前态](open-archive-2026-11-29-before-projective-four-torsion.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -23,6 +23,8 @@ R1003/R1128保full N_ns；整j、变化K、小惯性仍开。R1131–81全部原
 [R1312/14/17/18](results/R1318-original-all-primes-inertia-sign-and-two-division-discriminant.md)：所有p>37有K奇分歧⊆二挠符号域k的奇分歧。k二次非Q(i)、K⊄k(i)时，真实短Gaussian负素位ℓ≤2²⁰D、f1、ℓ1mod4、非p，潜在好给非零p倍迹，否则真负一分母；整j界D≥p²/2²²，全j有效D≫p²/(logp)⁴。D<2⁻²²p²时互异负一分母数≫p²/D、logden(j)≫p³logp/D。原理想/mod16、全二进模式、实际四次范数/结果式及lcm引理沿原文和open。p1mod3的ℓ|D可加强2p迹、R40补K=Q(i)；不移植到全部p。k=Q或Q(i)仅余K=Q(i)、p11mod12，保R21三次差。k=K/实镜像仍开。
 
 [R1320](results/R1320-original-three-Cartan-quotient-and-entangled-discriminant.md)：p1mod3、j=t³∈Q时实际模三射影像D₈，K₃=Q√[−3(t²+12t+144)]。K₃≠K时L=K₃(K*Q√−3)有处处未分歧负号，给ℓ≤128D、ℓ−1mod3的真非零p倍迹；同一模三迹排全部Tate，故任意有理立方j均D≥p²/512，覆盖k=K/实镜像。K₃=K时这两支分别t=12∓3m²，整t迫m∈3Z，仍开。
+
+[R1321](results/R1321-original-projective-four-torsion-sextic-and-entangled-discriminant.md)：p1mod3、整j、k=K=K₃且模四满时，若D奇或v₂(m)≥3（t=12−3m²），原S₄/C₄六次域有非零2p倍真迹且p²≤N𝔩≤2⁹D^(3/2)，故D≥p^(4/3)/64。两个dyadic近CM模型排二处；不把f强降1。剩余偶D相位v₂(m)=2；模四不满迫整Pell (h+1)²−3w²=−2、m=2(h−1)w。实镜像模四满但商号有Q(i)因子，不误套六次域。
 
 ## O1：原两jet及真实p进位
 
@@ -44,7 +46,7 @@ R1179–1267全mask/相位、原标记Kummer/Norm及first-lift已付，公式沿
 
 R1271/72/76原全模2、导子1/2/单位与Tate相位已付；纠缠任意j排h2/4，整j排h≤4，变化大域保留。R1277奇D₂的K形状、dyadic指数与虚二挠h1/3的任意j纠缠沿文。
 
-R1281–83：p>37、p≡1(3)、任意j排h(k_N)=2,3；h4仅(1012,43)，非存在断言。R1282完整8788界/16域survivors=[]；source c348e706987136d14068f26f1a3324dca4fa1938，run46212590954/job141189401610成功，hash见[回执](notes/2026-11-29-original-class-three-trace-check.md)，不重跑；D568的q11,a2,S4=82已纠正。
+R1281–83：p>37、p≡1(3)、任意j排h(k_N)=2,3；h4仅(1012,43)，非存在断言。R1282完整8788界/16域survivors=[]；run46212590954/job141189401610成功，source/hash见[回执](notes/2026-11-29-original-class-three-trace-check.md)，不重跑；D568正确值沿回执。
 
 [R1285](results/R1285-original-fixed-Heegner-full-symplectic-two-p-model-and-Tate-norm.md)、R1287–91/1297–1300：五域−11/19/43/67/163同一F、严格辛模2pg及全相位已付，g1/B无上界；全c高度(2p+O(logp))logB，c0/c₁0真实分母限制沿文，密度不排点。R1302/04六点及Hurwitz真非挠/秩、Res底D₀与tame根数已付，未得足够上界。
 

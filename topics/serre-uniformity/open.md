@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-Mobius-global-principal-parts.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-projective-four-torsion.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -10,17 +10,11 @@
 
 ## O0：完整一般 p；原规范来源与实际未付门
 
-[R1003](results/R1003-global-scope-and-remaining-branches.md)保full N_ns；R317整j/固定K/σ1/二三小域及小惯性C³仍未全关。[R1128](results/R1128-all-prime-linear-good-cuspidal-rank.md)good≥floor(p/16)+3，forced Ω(p/logp)，原候选O(p^1.5logp)；惰性CM不推Q-CM。[R1112](results/R1112-original-simultaneous-cuspidal-Frobenius-selection.md)圆单位/导子/判别式已成，小aux仍太大。[R1115](results/R1115-original-cuspidal-nonintegral-j-branches-and-denominator-Frobenius.md)原abelian −1整支保留。
+R1003保full N_ns；R317整j/固定K/σ1/二三小域及小惯性C³仍开。R1128 good≥floor(p/16)+3、forced Ω(p/logp)，原候选O(p^1.5logp)，惰性CM不推Q-CM。R1112原圆单位/导子/判别式全付，小aux仍过大；R1115原abelian−1整支保留。
 
-[R1131–50](results.md)原DVR/Fricke/odd-K/整K₂/Manin/Hecke/p-norm、四cusp矩、proper修正杯积和完整Heis塔均已付，准确公式沿[本次逐字前态](open-archive-2026-11-28-before-high-packet-log.md)。未修正proper杯积仍非零；MW d0/1与B16/Bp−15门、完整β角色/cross/phase不删。R1147唯一p⁴²源及compatible p^n塔不提升原有限Cartan I；原43格幅14与λ∞=21(1+p⁴)/11仍保。
+R1131–81的DVR/Fricke/odd-K/整K₂/Manin/Hecke/p-norm、43格、四cusp矩、proper修正杯积、完整Heis/同根LT塔与全部尺度逐字沿[本次前态](open-archive-2026-11-29-before-projective-four-torsion.md)及索引，不重算。原rs h−zab、β₃/β₅七支、共同cusp端点及中央mixed/carry仍须实际同纤维；未修正杯积非零、MW d0/1及B16/Bp−15门未消。R1147唯一p⁴²源和compatible p^n塔不提升有限Cartan I，CM塔不代whole盘；原43格幅14、λ∞=21(1+p⁴)/11保留。
 
-R1148同一canonical cusp φ_h(Ξ5,9;14)、全global H¹L3/5/9生成及共享γ5的p⁵群已付；p>C_cyc=exp(9^(224·9⁴))只给全局生成，共同cusp密度1/p²。原局部Bernoulli单位仍开；ℓ>p⁸全部affine labels可实现，不把大Chebotarev素数代affine空。原abelian−1整支与全部端点常数沿原文保留。
-
-### 原完整来源与持续未付门
-
-R1131–81原完整来源、43格、LT同根塔及全部尺度已付，沿[原前态](open-archive-2026-11-29-before-fixed-K4-line.md)。有限非CM Cartan I不自动提升、CM塔不代whole盘；原rs h−zab、β₃/β₅七支、共同cusp端点、中央mixed/carry及全部实际Kummer/Frobenius值仍须同时满足。来源/重建/辅助族/Θ范数不自动排共同纤维，大Chebotarev不代小aux。
-
-[R1125](results/R1125-original-full47-rational-point-classification.md)完整47Q恰八CM、4513 whole盘已成，41/47及旧窗口不重跑；真实source/run/hash沿逐字前态。一般p仍须控制实际SS中央值、相对Frobenius与whole深盘。
+R1148 canonical φ_h(Ξ5,9;14)、全global H¹L3/5/9和共享γ5的p⁵群已付；C_cyc=exp(9^(224·9⁴))只给全局生成，cusp密度1/p²不排点。原Bernoulli单位仍开，ℓ>p⁸全部affine labels可实现，大Chebotarev不代小aux。R1125原full47Q恰八CM及4513 whole盘已成，41/47旧窗不重跑，source/run/hash沿前态；一般p的实际SS中央值、相对Frob及whole深盘仍待。
 
 [R1292](results/R1292-original-small-class-exponent-branches-and-odd-class-quotient-growth.md)：h>1、固定expCl|3·2^r₀或expCl5有绝对非显式p界；小奇商迫二部指数随logloglogp增。完整常数沿文，h1/变化r/其余类群仍开。
 
@@ -33,6 +27,8 @@ R1131–81原完整来源、43格、LT同根塔及全部尺度已付，沿[原�
 [R1318](results/R1318-original-all-primes-inertia-sign-and-two-division-discriminant.md)：所有p>37均有K的奇分歧⊆二挠符号域k的奇分歧；外惯性g²=−1在T₂模4强迫换位。k二次非Q(i)、K⊄k(i)时R1312/14/17的整j二次、全j近二次及分母数量界全推广。k=Q或Q(i)仅余K=Q(i)、p11mod12，保R21三次差特征；不移植旧Gaussian补支或ℓ|D的2p加强。
 
 [R1320](results/R1320-original-three-Cartan-quotient-and-entangled-discriminant.md)：p1mod3、j=t³∈Q时实际模三射影像D₈，K₃=Q√[−3(t²+12t+144)]。K₃≠K时L=K₃(K*Q√−3)有处处未分歧负号，给ℓ≤128D、ℓ−1mod3的真非零p倍迹；同一模三迹排全部Tate，故任意有理立方j均D≥p²/512，覆盖k=K/实镜像。K₃=K时这两支分别t=12∓3m²，整t迫m∈3Z，仍开。
+
+[R1321](results/R1321-original-projective-four-torsion-sextic-and-entangled-discriminant.md)：p1mod3、整j、k=K=K₃且模四满时，若D奇或v₂(m)≥3（t=12−3m²），原S₄/C₄六次域有非零2p倍真迹且p²≤N𝔩≤2⁹D^(3/2)，故D≥p^(4/3)/64。两个dyadic近CM模型排二处；不把f强降1。剩余偶D相位v₂(m)=2；模四不满迫整Pell (h+1)²−3w²=−2、m=2(h−1)w。实镜像模四满但商号有Q(i)因子，不误套六次域。
 
 ## O1：原两jet及真实p进位
 

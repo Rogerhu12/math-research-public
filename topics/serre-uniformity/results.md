@@ -1,5 +1,7 @@
 # 结论索引
 
+- **[R1321](results/R1321-original-projective-four-torsion-sextic-and-entangled-discriminant.md)**：原三商重合整j的满模四六次域给D≥p^(4/3)/64，支付奇D及v₂(m)≥3全部dyadic相位；剩余相位和整Pell支明确保留。
+
 - **[R1316](results/R1316-original-Mobius-period-global-principal-parts-and-Cartier-adjoint.md)**：原完整Möbius周期的唯一全局主部、单极系数零与exact微分；同一Q的全部SS Frobenius伴随移到原CM点，最后I/pI行仍待。
 
 - **[R1319](results/R1319-original-single-elliptic-translation-rows-and-full-adjacent-Cartier-forcing.md)**：原两标记降到同一E₁的六平移读数，完整Ψ/Y₄的有界族首三阶单位；±3裸列修正保全，未据平移参数关闭原两jet。

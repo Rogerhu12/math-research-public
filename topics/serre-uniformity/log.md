@@ -183,3 +183,12 @@
 - R1316提交2b9a6386c38813cdcc6acbd5bda189e8dcea20a9触发既有只读terminal-rule-sync，run46231020031/job141246598606成功。blob:none、depth1、sparse两README后真实git pull --rebase origin main从2b9a6386c快进至1a95b15a01ea6361f8d6b60788c5ccfb8a82fc8b，完成2026-11-29T05:53:08.658125+00:00。根已读完整日志及从ae098bc5ac5046b998647bd20c733b7161716b42起两README精确空diff；root SHA256 539f1ea02feb8a63c5aa734ed560ab6ecbf3ff7f570212e46788413bb072f444，topic SHA256 6ce1403bd2d2587bb9cca70bd0095a1264b1167fe2c4b62f0652ae671e6277a5。已读提交即刻更新，下次真实pull≤06:53:08Z。无数学运行、无artifact、无PAT、工作流只读权限不变。
 - 上一条R1316已推2b9a6386c38813cdcc6acbd5bda189e8dcea20a9，唯一父07b0f306ecf62c0ffc08a48328440d6133f89eae（2026-11-29 05:52:38 UTC）。首父d2b2bc75b18eed12616651c94bdf075d4beda205遇UNKNOWN后即读新head，两README/本课题空diff，第二次安全快进成功。本条只同步已完成pull的真实已读状态。
 - 本push规则：真实pull回执维护API第1次安全快进；唯一父0f130787b674a76b144d00893547e9bf0940df05（2026-11-29 05:57:03 UTC），对2b9a6386c38813cdcc6acbd5bda189e8dcea20a9比两README/本课题无差异；expected_sha/force=false，非API冒称pull。
+
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1321 原射影四挠六次域与重合商判别式
+
+- 根逐项核PGL₂(Z/4)=S₄×C₂的显式乘ζ₃/h截面、中心z及sign=模二号；C₄负号元真实射影阶四，CH保迹2mod4，无独立det假设。复共轭换位在六陪集无固定点，F全虚；回读R1272§1/2核全部奇惯性和p位，换位给温和指数三，交C₄平凡。当地Eisenstein导数各项赋值模e互异，给二处不同≤e−1+e v₂(e)，度六总≤18，不假温和二处。
+- 两个dyadic证明根核：D奇而2惰性迫v₂(m)=1、vj≥15，原好扭短式va≥1/vb=−2；j0三根扰动≥7/3和成对根差的唯一近一平方给同一真实射影四挠域，非仅同抽象群。CM半线性g²为单位标量排整个负分解元。v₂(m)≥3时Hensel有理根、平移判别式与−B同平方类，使两个半点根号的乘积在Q₂，负换根元g²也射影恒等；精确保v₂(m)=2的深度二未分歧相位。普通Minkowski取真实负类，不用射线界；ℓ=p时f奇SS的整数p进阶配Hasse排零，余下同g真迹为非零2p倍，全f保留。
+- 根亲读Dokchitser原Theorem(2)，核j=4v³(8−v)、h=t/(2v)、整h及整Pell条件；实k以j>1728排不满模四，但保χ_K=sign₂·χ_i，未误套虚纠缠。候选b6e7569b8b2b1bf0c99d41563b4599af17f3002a全文通过，无数学程序。H/open前态逐字归档，压缩旧O0来源但不撤其未付条件。
+- 上一真实pull回执维护已推d52715f8a18ffac9e901cab0db4e1dee24c78bb4，唯一父0f130787b674a76b144d00893547e9bf0940df05（2026-11-29 05:57:03 UTC），首次成功、两README/本课题空diff。真实已读仍05:53:08Z、1a95b15a01ea6361f8d6b60788c5ccfb8a82fc8b，下次≤06:53:08Z。
+- 本push规则：本次R1321 API第1次安全快进；真实main 15f86595e5db6efb1749e48e77e633eb397b0a26（2026-11-29 06:00:20 UTC），对父d52715f8a18ffac9e901cab0db4e1dee24c78bb4比两README/本课题差异为空。唯一父、expected_sha及force=false；拒绝即读新head比较重建。API非pull；最近真实终端pull为05:53:08Z，主目标OPEN。
