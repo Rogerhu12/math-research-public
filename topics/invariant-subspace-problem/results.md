@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- 2026-11-29｜[Gν 图六个首项全零的完整固定二次代数](results/R150-appendix-unit211-W-b0-f-zero-Gnu-zero-all-six-linear-heads-fixed-quadratic-algebra-and-original-unit.md)：九原条件先普通支付 µ 单位，精确商 S[z]/(z²−42) 保所有纯权厚度及二次分量；完整十二列的 annihilator 为 c、Fitting 理想为 c²。较大条件模型的 ξ0 单位有显式来源，未知 c 不删除。
+
 - 2026-11-29｜[增生分母的全部固定解析因子与奇阶头费用](results/R12-appendix-fixed-analytic-factors-of-accretive-denominators-and-all-odd-head-orders.md)：完整原回绕加有限整数多项式恒等式，排除 Y²=C(f(C)Pθ)² 的全部固定非零解析芽 f；原闭稳定根域与规范半值域模型同步排除。只付固定次数，不作移动次数或一般 flat 分母结论。
 
 - 2026-11-29｜[完整 singleton NP 的五原 σ 消去、quartic 与两条协同一次式](results/R150-appendix-unit211-W-b0-f-zero-full-singleton-NP-five-original-sigma-elimination-and-quartic.md)：直接普通恒等式给 CNP，不反演新头；tP 差商回返给六原 ΠNP 且 λ 次数≤4。λ 已付单位时才可替换 FPe；不预称多项式非零、头单位或 f0 排空。

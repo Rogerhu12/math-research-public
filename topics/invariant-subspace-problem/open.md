@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/open-before-fixed-analytic-root-denominators-3080-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/open-before-Gnu-six-heads-3085-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/≤616824、b0≤23088保；e207撤，真C130/两NV头/固定T、µ0C40/1009分离保；JN C29/核心≤174尾冻结；hatBN C88九域全闭及char0/Fp真f0的hatBN/AN/zN单位付，不付CN/JN。edaf整Gν0九原/6同ν行/12列及32含新NP必要子式首派实际运行，120s/1GiB外135，不预登记尾。新[CNP完整五原σ消去与quartic](results/R150-appendix-unit211-W-b0-f-zero-full-singleton-NP-five-original-sigma-elimination-and-quartic.md)：CNP=6λellM FPe+2λmM FPo+3mM a0FNo−6λellP U_T E2+8λPδell²E3c；不倒λ/µ/m/D，全部ordinary清分母。tP原差商给六原ΠNP、λ度≤4；λunit才等价替换FPe。另Re/Ro精确σ一次且完整保留四NP；不声称ΠNP非零/头单位/整f0排空。全自由ξ20列与六头零纯稿接续。整f0/W/ISP开。
+W旧闭支/≤616824、b0≤23088、两NV头、µ0C40/1009分离保；e207撤、JN C29/核心≤174尾冻；hatBN C88全闭及hatBN/AN/zN真f0原单位付，不付CN/JN。CNP五原σ消去→六原quartic与Re/Ro同源已刊。edaf整Gν0九原/6行/12列首派实际运行，未返回尾不记闭。新[整六头零九原商](results/R150-appendix-unit211-W-b0-f-zero-Gnu-zero-all-six-linear-heads-fixed-quadratic-algebra-and-original-unit.md)：只倒18权，普通22µ²+140µ+175=−70E2+70(σ+µξ0)Gν/ell−50µ²A3先付µ；九原+全部六头精确S[z]/(z²−42)，z=35ν+14，两分量/权幂零均保。ξ0Vh=L1−A3(ν+1/5)−11/125付较大条件模型的ξ0单位；不重记原物理σ/µ。完整12列给Ann_R=c、Fitt0_R=c²，未知常数理想c保留，不把选定NP子式当ann。自由ξ20列接续，整f0/W/ISP开。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 
