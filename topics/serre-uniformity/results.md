@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1343（已证明）**：[R1343](results/R1343-original-small-prime-divisors-of-an-actual-Mordell-index.md)：四EDS中(m,6)=1时B_m=1 iff m=1，真模6整点的导子d²全表只余两个同j的CM顶点。原B_n=Zᵖ的每个素因子ℓ≫p^η（任η<.1738）：小a|n用q≥2p−1及形式群使B_(n/a)仍同p完幂，重建真实F后以PT/AO固定射线排整比例。若ℓ²≤c p logp则n≥(2p−1)^(p/2)；ℓ1mod3且ℓ≤c′p logp则n≥(p−1)^p。仍无n上界。
+
 - **R1342（已证明）**：[R1342](results/R1342-original-growing-perfect-power-gaps-and-twin-indices.md)：同一EDS两个真完幂素指标r<s，P=min(p_r,p_s)大，则s−r=2或s−r≫P^η（任η<.1738）；孪生另迫τ(r+1)≫P^.08及r+1≥exp(c logP loglogP)。PT/AO有限例外用固定射线避CM非最大导子，Coleman角宽X^−.3369；同位Deuring提升及全CM高度/差最小多项式付增长。孪生用q2mod3、真H_q|q+1,r+1和平方根计数。仍不排孤立或极大孪生指标。
 
 - **R1341（已证明）**：[R1341](results/R1341-original-logarithmic-second-Pade-and-full-Gauss-matrices.md)：原log补R给整S,T及真既约[N/(N+1)]对，Q P̂−PS=D_*x²ᴺ⁺¹、FS−P̂=O(x²ᴺ⁺²)，S首尾单位；−2v²SA₂≡1 mod xQ保全部重数。完整Gauss矩M=(f_i+j)、M₁=(f_i+j+1)均单位，Mq=P_Ne₀；d≥2仍恰M⁻¹e₀末两坐标零。实际三挠H₁两有限端与R(0,0)倒数尺度已付，全秩/有限端单位不代原两最高槽。

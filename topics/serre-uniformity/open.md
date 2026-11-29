@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-growing-index-gaps.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-original-small-factors.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -32,7 +32,7 @@ R1327固定k/[c]的亏格二及模8判据给大p完整二进满；平凡/i/±2�
 
 R1331固定k/[c]大p仅余真cube、k=K负19/43/67/163，同一二次扭F[6p]≅A_d[6p]，t=12−3m²、t²+12t+144=3dn²。ν²/同向p惯性/有限迹全沿原文，阈值依k/[c]。
 
-R1332只固定K=i允许k变化，U1全p排ν⁴三差并给四次扭同模p；固定支集大p迫U1。U1或p7mod12时H/k导子|2，真三轮换同g奇偶迹给p≤4√q，τ导子≤4D及PY/MV给D≫p^(4+η)。五处全相位、p47/e4及原坏位同扩域条件沿原文/前态；无D上界。
+R1332固定K=i允许k变，U1真四次扭模p同构，固定分母支集大p迫U1；U1或p7mod12给H/k导子|2及D≫p^(4+η)。五位相位、p47和原坏位全部条件沿原文，无D上界。
 
 R1335四M_d秩1、挠C₂，δ=[3d]锁原P=nG、(n,6)=1，B_n=Zᵖ支集恰原j分母；最大素r→∞且B_r真完幂、q>r与q≥2p−1、r≫√(p logp)。完整下降/局部条件沿原文。
 
@@ -44,7 +44,9 @@ R1338四整EDS完幂素指标相对密度0，p>P、r≤R时计数≤C R X^−.01
 
 [R1340](results/R1340-original-Eisenstein-index-descent-and-positive-Tate-denominators.md)：四条原同模6p分支的整数指标n，令n₋为2mod3素因子部分，J=(Π_(lᵃ∥n,l1mod3)(2a+1)−1)/2。Streng真CM理想原始除子及收缩a∩Z=nZ给J个不同正Tate分母，另有一个不同原始分母，均q>n；正位还q≥(p−1)²。若n≠n₋，CM次数n n₋及形式群保p赋值给n n₋≫p logn、≫p logp；r1mod3故r≫p logp且至少两分母。惰性指标未排。
 
-[R1342](results/R1342-original-growing-perfect-power-gaps-and-twin-indices.md)：同一EDS两个真完幂素指标r<s，P=min(p_r,p_s)大，则s−r=2或s−r≫P^η（任η<.1738）；孪生另迫τ(r+1)≫P^.08及r+1≥exp(c logP loglogP)。PT/AO有限例外用固定射线避CM非最大导子，Coleman角宽X^−.3369；同位Deuring提升及全CM高度/差最小多项式付增长。孪生用q2mod3、真H_q|q+1,r+1和平方根计数。仍不排孤立或极大孪生指标。
+R1342同列双真完幂差h=2或h≫min(p_i)^η（η<.1738）；h2迫τ(r+1)≫P^.08及r+1≥exp(c logP loglogP)。真射线/同位CM提升/全高度已付，不排孤立点。
+
+[R1343](results/R1343-original-small-prime-divisors-of-an-actual-Mordell-index.md)：四EDS中(m,6)=1时B_m=1 iff m=1，真模6整点的导子d²全表只余两个同j的CM顶点。原B_n=Zᵖ的每个素因子ℓ≫p^η（任η<.1738）：小a|n用q≥2p−1及形式群使B_(n/a)仍同p完幂，重建真实F后以PT/AO固定射线排整比例。若ℓ²≤c p logp则n≥(2p−1)^(p/2)；ℓ1mod3且ℓ≤c′p logp则n≥(p−1)^p。仍无n上界。
 
 ## O1：原两jet及真实p进位
 
@@ -90,7 +92,7 @@ R1179 §§1–12的J4/J6/J8、T3/T5/T7和bad Bp−7/good Bp−5时Hankel det−T
 
 [R1154](results/R1154-original-Gaussian-first-profile-and-joint-finite-Gauss-moments.md)/[R1161](results/R1161-original-Gaussian-all-row-Bol-Legendre-transport.md)：原Qν/carry/3Bp−3/8、全good同权Bol/Cartier/有限log与实际差Res_G r_s dlog(Y_c/Y_c′)已付；保其它SS/Y根trace、低偶余核及真实尺度。p1019仅否无条件旁零，不扩扫；∞已排，Hecke不自动保Gaussian余核，跨盘unit不代盘内注入。
 
-R1228/31/35的完整Fay高边界、实际gauge整化与carry沿[逐字前态](open-archive-2026-11-29-before-growing-index-gaps.md)。先减ℓ=Δη^(p+1)/(p+1)!才整，Bhat保principal、全部低卷积及高极mixed binom(2p+1,p)；G_(2p−2)=−a/(3β²)。S_reg=I−4Bhat+4(η^(p+1)−η′^(p+1))的末项为p乘真极，不赋I/S_reg/Blo/Bhat为零。实际Bhat=b(Z)−b(Z′)，b′=Z^mL(1/Z)/24、b₀0、deg m及S_reg−I=4Δ(Z^(m+1)−b(Z))已付；Z,Z′∈Fp不预设互负，范数非零不代整个表达式。
+R1228/31/35的完整Fay高边界、实际gauge整化与carry沿[逐字前态](open-archive-2026-11-29-before-original-small-factors.md)。先减ℓ=Δη^(p+1)/(p+1)!才整，Bhat保principal、全部低卷积及高极mixed binom(2p+1,p)；G_(2p−2)=−a/(3β²)。S_reg=I−4Bhat+4(η^(p+1)−η′^(p+1))的末项为p乘真极，不赋I/S_reg/Blo/Bhat为零。实际Bhat=b(Z)−b(Z′)，b′=Z^mL(1/Z)/24、b₀0、deg m及S_reg−I=4Δ(Z^(m+1)−b(Z))已付；Z,Z′∈Fp不预设互负，范数非零不代整个表达式。
 
 R1237/39原Teich径向平均隔离I、r±1保平方；gauge保权二w(T+U)。四axis全核κ_p=(37−28(2/p))/4单位，d_m=Δ(L_m−2wF_(m−1))/κ_p是原principal差的严格低层二次读取。双向Lamé相邻矩阵det=(s(s−1))²+4在p3mod4单位，中央d_m=−4λ_(m+1)/5与完整t_s递推保所有低forcing；4t_mλ_(m+1)/5+Σ_3^m v_jλ_j=G_(p−3)(Z−Z′)/2非对角unit。全mask仍为同一Bernoulli-prefix加principal末项的低半和条件；真实端非零尚未同全部观测矛盾，恢复不代排除，低偶例外不删。
 

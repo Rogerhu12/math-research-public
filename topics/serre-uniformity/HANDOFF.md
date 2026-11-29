@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：d3153dfe0ffa8ba41ea51b65b0e9520f45ba495c**（2026-11-29T08:11:29Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：1eea28aba5a71084fd70efc9ac3a9a8aef03ac44**（2026-11-29T08:18:45Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
-CLI06:16Z恢复、06:56:45Z真实pull；06:58Z短暂中断后恢复，旧备用索引清理及sparse-index已解除满盘，恢复真实pull。03:51Z中断/04:45:20Z逾期与当时Actions回执沿归档保留。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
+CLI已恢复；03:51Z中断/04:45:20Z逾期及06:58Z短断完整回执沿归档。08时再次满盘已清自有PDF临时；git objects逐字节比较后迁至/dev/shm/serre-24b8836b-git-objects-20261129，原.git/objects为符号链接，勿删该缓存。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-growing-index-gaps.md)、[最新open前态](open-archive-2026-11-29-before-growing-index-gaps.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-original-small-factors.md)、[最新open前态](open-archive-2026-11-29-before-original-small-factors.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -34,7 +34,7 @@ R1329的k=K=√−2/√−7、U1全p>37由q11再17/43排空；固定支集有界
 
 R1331固定k/[c]大p仅余真cube、k=K负19/43/67/163，同一二次扭F[6p]≅A_d[6p]，t=12−3m²、t²+12t+144=3dn²。ν²/同向p惯性/有限迹全沿原文，阈值依k/[c]。
 
-R1332固定K=i允许k变：U1给原四次扭模p同构，固定分母支集大p迫U1；U1或p7mod12给真H/k导子|2及D≫p^(4+η)，全部五位相位/p47/原坏位条件沿原文。无D上界。
+R1332固定K=i允许k变，U1真四次扭模p同构，固定分母支集大p迫U1；U1或p7mod12给H/k导子|2及D≫p^(4+η)。五位相位、p47和原坏位全部条件沿原文，无D上界。
 
 R1335四M_d秩1、挠C₂，δ=[3d]锁原P=nG、(n,6)=1，B_n=Zᵖ支集恰原j分母；最大素r→∞且B_r真完幂、q>r与q≥2p−1、r≫√(p logp)。完整下降/局部条件沿原文。
 
@@ -46,7 +46,9 @@ R1338四整EDS完幂素指标相对密度0，p>P、r≤R时计数≤C R X^−.01
 
 [R1340](results/R1340-original-Eisenstein-index-descent-and-positive-Tate-denominators.md)：四条原同模6p分支的整数指标n，令n₋为2mod3素因子部分，J=(Π_(lᵃ∥n,l1mod3)(2a+1)−1)/2。Streng真CM理想原始除子及收缩a∩Z=nZ给J个不同正Tate分母，另有一个不同原始分母，均q>n；正位还q≥(p−1)²。若n≠n₋，CM次数n n₋及形式群保p赋值给n n₋≫p logn、≫p logp；r1mod3故r≫p logp且至少两分母。惰性指标未排。
 
-[R1342](results/R1342-original-growing-perfect-power-gaps-and-twin-indices.md)：同一EDS两个真完幂素指标r<s，P=min(p_r,p_s)大，则s−r=2或s−r≫P^η（任η<.1738）；孪生另迫τ(r+1)≫P^.08及r+1≥exp(c logP loglogP)。PT/AO有限例外用固定射线避CM非最大导子，Coleman角宽X^−.3369；同位Deuring提升及全CM高度/差最小多项式付增长。孪生用q2mod3、真H_q|q+1,r+1和平方根计数。仍不排孤立或极大孪生指标。
+R1342同列双真完幂差h=2或h≫min(p_i)^η（η<.1738）；h2迫τ(r+1)≫P^.08及r+1≥exp(c logP loglogP)。真射线/同位CM提升/全高度已付，不排孤立点。
+
+[R1343](results/R1343-original-small-prime-divisors-of-an-actual-Mordell-index.md)：四EDS中(m,6)=1时B_m=1 iff m=1，真模6整点的导子d²全表只余两个同j的CM顶点。原B_n=Zᵖ的每个素因子ℓ≫p^η（任η<.1738）：小a|n用q≥2p−1及形式群使B_(n/a)仍同p完幂，重建真实F后以PT/AO固定射线排整比例。若ℓ²≤c p logp则n≥(2p−1)^(p/2)；ℓ1mod3且ℓ≤c′p logp则n≥(p−1)^p。仍无n上界。
 
 ## O1：原两jet及真实p进位
 
