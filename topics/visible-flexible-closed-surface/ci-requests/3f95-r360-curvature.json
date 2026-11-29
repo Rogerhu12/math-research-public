@@ -1,14 +1,17 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "purpose": "Actual three worst packet rows via signed projected II, and independent literal physical curvature lower witness; unchanged full R21 field. No threshold treated as a conclusion.",
+  "purpose": "Same actual R21 physical points with certified inverse original weighted background; independent mirror tangent-turning lower bound; actual arm diameter lower bound.",
+  "originalWeightedSource": true,
   "rows": [
     28227,
     28228,
     28229
   ],
-  "angular": 256,
-  "radial": 4,
-  "pointRadius": 0.5279640630706416,
+  "point": "4755477515419909/9007199254740992",
   "pointAngle": "pi",
-  "sourceCommit": "de3bb0b94ec8f1c3c54f2ebfd3a3f9b4bf311c45"
+  "sourceCommits": [
+    "ed5d435a03892a0ca9f80c8a58e6850f829d0383",
+    "d22fc7b602a92efc56cb26b51bd13ac2c8d0a519"
+  ],
+  "scope": "Three rows plus point/subarc witnesses. Whole remaining rows retain their own older upper bounds."
 }
