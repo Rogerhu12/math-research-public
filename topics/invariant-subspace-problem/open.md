@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-zero-leaf-equal-peripheral-weights-3260-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-sextic-coefficient-ideal-3265-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧闭支/≤616824、b0≤23088、两NV头/µ0/hatBN单位、HN0真4/44/固定核心≤2保。e207撤，JN C29/≤174及edaf/fea786/38abb4整尾冻；38abb4止首Ue k94，无整体基/目标/cover/域。真六基/21Gram/J=I12+8jets+9余保。新[完整原H几何六次](results/R150-appendix-unit211-original-second-gradient-geometric-sextic-and-four-special-zero-supports.md)：普通Vg四基给6c_Zg4(Z)E=−Σρ_j∂H_j，degree(A,B,C,Z)≤(18,9,9,6)，保原分母/全部厚度；现三SN终端亦有普通来源。三组手算mod7十列秩10及四读数付E在Z=0,2,−6,∞各非恒零，故各特殊纤维三维活动位置支持≤2；未声称原节点商非冗余。十列降秩及E整零、所有零头/∞皆保，续该真正位置零集合上同点P/N/mean。
+W旧界≤616824、b0≤23088、两NV头/µ0/hatBN单位、HN0真4/44/固定核心≤2保。e207撤，JN C29/≤174及edaf/fea786/38abb4整尾冻（无整体基/目标/cover/域）。真六基/21Gram/J=I12+8jets+9余保；原11H给同点E(Z)=0，四特殊Z的位置≤2保。新[七系数与旧rankdrop准确理想](results/R150-appendix-unit211-geometric-sextic-coefficient-ideal-and-original-quadric-rankdrop.md)：固定旧J2逆、首一递推及21×20双分裂给(e0…e6)=I10(Cg)=I10(M_old)，保全部厚度。完整P4旧Z纯二维/局部CM/无嵌入素，χ=23n²−179n+456、degree46；非仅旧P±两线。E整零恰旧Z，其外零点≤6；双点层非平坦交集仍开，不强加全系数0，续同点P/N/mean。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 

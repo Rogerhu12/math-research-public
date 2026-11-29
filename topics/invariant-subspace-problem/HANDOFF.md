@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 5a9749bb028cc2ffc0d8eba66fd09a2f0fbafe88（2026-11-29T09:17:23.552692+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** 17db3424daa08a37d35380d2fe1be77efe688ed2（2026-11-29T09:28:32.997357+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE本会话进行中已复核；2026-11-29 08:33:34 UTC真实pull，根规矩无变、状态相符；私有回执不公开。
 - **执行环境：** native两稀疏库/提交push正常，逐pull比规矩；私库副本迁/tmp，原径保，08:33实pull/状态符。08:51题153006578B无超限，[回执](notes/2026-11-29-topic-metadata-size-0851-8542.json)；09:51前再核，旧数学不重跑。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-zero-leaf-equal-peripheral-weights-3260-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-sextic-coefficient-ideal-3265-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -31,7 +31,7 @@
 - S0/Lt0全闭：615次QQ覆盖与全部退化面；9d0c真163.601秒/0，源/回执/旧失败保总定理与归档。
 - 一般LS保(Pf,Pt)非同时零、Δ0的Φ，四值二次/三一次、六投影/四Gram仅必要。自由f/t低NP/jet原身份已成、η余项全保；新9自由变量原N4三个ell缩放短式全返，6ms/359乘/9零差，无mean/W/Phi假设或逆。原失败保档。
 - Delta0/W对ell首项零整支(u=1/2,Q=2)已闭，W0可付u(Q+2)−2；W0整k=−1线已闭，末非约化域原D=0，可付k+1。原完整98/12次覆盖、整域返回及实测源3769e6d6/43393adf均在正文。
-- **W旧闭支/数值界保。** e207撤；两NV头/µ0/hatBN单位、HN0真4/44保，JN C29/≤174及edaf/fea786/38abb4整尾冻。真实J=I12+8jets+9余/六基保。新[完整H的几何六次](results/R150-appendix-unit211-original-second-gradient-geometric-sextic-and-four-special-zero-supports.md)：6c_Zg4(Z)E=−Σρ_jH_j原标签，degree(18,9,9,6)。四特殊Z各非恒零/位置支持≤2，十列降秩/E整零皆保；未证旧商非冗余或空图，续同点P/N。
+- **W旧闭支/数值界保。** e207撤，JN/edaf/fea786/38abb4尾冻；µ等unit/HN0真4/44保。真六基/8jets/9余/位置E保。新[七系数与旧降秩理想](results/R150-appendix-unit211-geometric-sextic-coefficient-ideal-and-original-quadric-rankdrop.md)：(e0…e6)=I10(Cg)=I10(M_old)，保厚度；完整P4旧簇纯二维/局部CM、degree46。E整零恰该簇，其外零点≤6；不强加全系数0、不传CM到双点层，续同点P/N。
 - **Q=1−u整个原图已闭，全局付u+Q−1。** 全QQ/模根/三整域返回、准确源和冻结失败保总证及归档。
 - **旧D≠0值图等权b=c全闭，仅该图付ell−u；W另付k+2/Q−2。** 824次覆盖及末m半QQ单位保总定理/归档，旧600秒门不重放。
 
