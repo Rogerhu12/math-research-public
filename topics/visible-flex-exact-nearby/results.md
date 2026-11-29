@@ -91,3 +91,5 @@
 - [R150-POSWORLD：Prove actual positive-block elimination preserves the two world and phase pivots](results/R150-finite-actual-positive-block-preserves-phase-and-single-world-pivots.md) — 同一selected Qb/SCAP/单一world下，strictν与共同竖平移在已解正high65/mean/far块的直接列恰零。故先实消此块保原cP∈(.038736784,.038768096)、cH∈(-.02547,-.02513)与三角pivot；一般P_X/H_X、非mean相位、第四Robin和负waist仍保。
 
 - [R150-FARLOW：Bound the actual selected-height perturbation of every remaining low and root row](results/R150-finite-actual-selected-height-perturbation-of-low-body-and-Robin-rows.md) — 在真实余128径向场范数U=body L²+cut even+outer even上，诱生选定height<2^-31223170 U，额外低ordinary体<2^-31223166 U、真physical Robin<2^-31223186 U；原weighted高根/独立root mean/65:96自由odd全列保。未付的非far反馈不能由此极小数替代。
+
+- [R150-ROBIN64：真实余64外Robin、第四scalar及有符号端flux](results/R150-finite-actual-nonfar-low-Robin-exchange-and-fourth-scalar.md) — 已付high65/mean/far块实消后，真实64外Robin端算子距p*I<2.525e−6、逆<7.00013；物理频率4剩余scalar>.14285461，非far低体→这64行<.006179且真端flux有符号界。保真实trace等式，任意lifting须付径向导数/体残差；正radial及负waist全逆未授。

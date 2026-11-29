@@ -263,3 +263,7 @@ results.md的R150前完整索引移至同层results-before-R150.md，保持<100K
 2026-11-29 13:13:28 UTC — **R150-NPENVELOPE-ENTRY**
 
 首次消费原NP四740×193精确dyadic septic，在原739全径窗求raw moving角七sup/五积与两段完整积分；只还原已签载体、不重算旧norm/残差。science SHA70f8569bc38eb9ef02a203aa9f29f17dc73b22a39965d79d7086c01f6bb7b406，输出全行与SHA仅日志，实际数值待收。 完整Bernstein公式、原basis/mean/角与积分单位见入口note，八个单项式只验新构造，无旧科学重跑。H/open压缩前全文固定到7aeb0fcc8571c69971800b43b70519fbf9fcee99，open第1–8节逐字不变。
+
+2026-11-29 13:19:32 UTC — **R150-ROBIN64**
+
+已付high65/mean/far块实消后，真实64外Robin端算子距p*I<2.525e−6、逆<7.00013；物理频率4剩余scalar>.14285461，非far低体→这64行<.006179且真端flux有符号界。保真实trace等式，任意lifting须付径向导数/体残差；正radial及负waist全逆未授。 从同一signed体/端能量与真mean返回推出全部端列，ASQ原第1奇谐波/第四physical行只用一次；一般源、根、jump与mean齐留。
