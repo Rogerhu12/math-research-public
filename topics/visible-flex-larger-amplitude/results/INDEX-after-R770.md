@@ -270,3 +270,7 @@
 ## R823：完整平rim的有限物理第二形谱严格刚性
 
 [完整6984B证明](R823-finite-shape-spectrum-rigidity-of-the-full-flat-rim-system.md)由最高2n的a_n b_n=y_n²与真Codazzi作Z=y_n−in e b_n的正则Volterra，再以running sup能量跨所有复零点，逐模下降仅余原旋转态/零tilt。对真实G₂n同时给定量能量界；有限V的根号mean不解除此障碍。它不同于R817有限height，因为非线性发展本可生无限高度谱；不否正容差搜索，不把G₂n直接当Gram。
+
+## Run71首次真实3/18返回与常二导广播最小修复
+
+[2443B原失败解释](../notes/2026-11-29-run71-first-three-stages-and-broadcast-failure.md)保原46207270813/1、PID2716自然1、供体106371761B开始/末同SHA及三真实粗报告整身份；实际g0 Gram约.428，余15stage、三固定场精化和三69相7网从未返。只把cap-weighted的解析常二导0.90/(B−A)²广播为实际r数组，原18+三终场预算/供体/方程不变。新height11284B/1d961、request24696B/e0dd3、manifest26328B/cf8e同时保旧原绑定；新run重建自己的原三起点，不从旧hash恢复点。

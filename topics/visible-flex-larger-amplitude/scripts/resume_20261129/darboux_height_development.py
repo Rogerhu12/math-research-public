@@ -33,7 +33,9 @@ def radial_basis(r,spec,family):
     spl=space(spec["cells"]);r=np.asarray(r)
     out=[spl(r,nu=k) for k in (0,1,2)]
     if family=="cap-weighted":
-        w=.8+.45*((r-MID)/(B-A))**2;dw=.90*(r-MID)/(B-A)**2;dd=.90/(B-A)**2
+        w=.8+.45*((r-MID)/(B-A))**2
+        dw=.90*(r-MID)/(B-A)**2
+        dd=np.full_like(r,.90/(B-A)**2,dtype=float)
     elif family=="valley-local":
         t=(r-A)/(B-A)
         w=1+.22*np.cos(6*np.pi*t);dw=-.22*6*np.pi*np.sin(6*np.pi*t)/(B-A)

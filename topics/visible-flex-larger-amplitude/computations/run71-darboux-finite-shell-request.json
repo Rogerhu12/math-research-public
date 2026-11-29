@@ -27,9 +27,9 @@
       "role": "height",
       "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/darboux_height_development.py",
       "name": "darboux_height_development.py",
-      "bytes": 11240,
-      "sha256": "682865c89df12d54c3d2fdd0db06c9ab481d35b5be447e156550e98a40f1e408",
-      "git_blob_sha": "98a9ed20a6d37d4249d9d0e7f501592d6b3b4446"
+      "bytes": 11284,
+      "sha256": "7c672a257c86b6ad4707276df4e6f1a68dd33f695b61b58b8627a67f231e1044",
+      "git_blob_sha": "1d9619762e29329326b85d10b16a82daae05f1a5"
     },
     "system": {
       "role": "system",
@@ -289,9 +289,9 @@
       "role": "height",
       "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/darboux_height_development.py",
       "name": "darboux_height_development.py",
-      "bytes": 11240,
-      "sha256": "682865c89df12d54c3d2fdd0db06c9ab481d35b5be447e156550e98a40f1e408",
-      "git_blob_sha": "98a9ed20a6d37d4249d9d0e7f501592d6b3b4446"
+      "bytes": 11284,
+      "sha256": "7c672a257c86b6ad4707276df4e6f1a68dd33f695b61b58b8627a67f231e1044",
+      "git_blob_sha": "1d9619762e29329326b85d10b16a82daae05f1a5"
     }
   },
   "scientific_parameter_summary": {
@@ -474,5 +474,48 @@
     "all_21_meshes": null,
     "global_reach": null,
     "strict_certificate": null
+  },
+  "previous_actual_execution": {
+    "run": 46207270813,
+    "attempt": 1,
+    "source": "f263e083564d5b7222c4678bf722d13d2d5e0205",
+    "job": 141172731615,
+    "finished_utc": "2026-11-29T00:38:04Z",
+    "science_pid": 2716,
+    "science_exit": 1,
+    "original_request": {
+      "role": "Complete R816 three-sphere finite height request",
+      "path": "topics/visible-flex-larger-amplitude/computations/run71-darboux-finite-shell-request.json",
+      "name": "run71-darboux-finite-shell-request.json",
+      "bytes": 22226,
+      "sha256": "4b88a0727c7312b12e8f8ba055ce71c9f7dd820d11658636e11bbf277b3804f9",
+      "git_blob_sha": "917e47817188f6ee348a4678572c7c24be6b7322"
+    },
+    "original_delivery_manifest": {
+      "role": "Complete R816 full-width double-valley and real capped-sphere package",
+      "path": "topics/visible-flex-larger-amplitude/computations/run71-complete-darboux-finite-shell-delivery.json",
+      "name": "run71-complete-darboux-finite-shell-delivery.json",
+      "bytes": 23858,
+      "sha256": "19a4b2de4726f7a385919baa4d00bf0a6cf07058c7722e0c964b7b1df2e2a968",
+      "git_blob_sha": "9a382f81a2c6dbcbfc04c0080c08d026e9ef763e"
+    },
+    "original_height": {
+      "role": "height",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/darboux_height_development.py",
+      "name": "darboux_height_development.py",
+      "bytes": 11240,
+      "sha256": "682865c89df12d54c3d2fdd0db06c9ab481d35b5be447e156550e98a40f1e408",
+      "git_blob_sha": "98a9ed20a6d37d4249d9d0e7f501592d6b3b4446"
+    },
+    "original_returned_stages": 3,
+    "original_returned_final_families": 0,
+    "original_terminal_note": {
+      "git": "2f860887b5863f57ff5c8f8e083c47d1aff7ede5",
+      "bytes": 15220,
+      "sha256": "311725b3619851be418657b750deac2e2857f83a9eb5167fe48cdd75ad8c59cc"
+    },
+    "exception": "TypeError: 'float' object is not subscriptable, cap-weighted constant radial second weight indexed as a vector in radial_basis at original line 43.",
+    "repair": "Repeat exactly the constant 0.90/(B-A)**2 on the actual radial nodes. The original parameters, complete 18-stage solve, three fixed field refinements, three 69-phase and seven-mesh physical shells and original paid R780 input are retained.",
+    "available_state": "Run one contains only published whole state identities. The new runner rebuilds the three same original coarse inputs before proceeding, without claiming cross-job same-point recovery."
   }
 }
