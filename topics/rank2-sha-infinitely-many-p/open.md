@@ -252,3 +252,7 @@ N_p=−Σ_T barρ(T)^p X(T)^(2p)y(T)S_{n−1}(x(T)³)，p=6n±1。
 ### R1076§17：原Fourier的固定有限矩阵与统一层回返
 
 去掉实际barπ^r分母后，所有原Fourier算子属于一个固定有限矩阵集；精确复合给H_{p,r}=H_{p,1}^r及独立于p的统一回返。 [同编号全文](results/R1076-original-shadow-prym-torsion-and-local-readers.md)。
+
+### R1067§142：纯十七Miller、真Wronskian及原同点Cartier角
+
+原反源经真δ下降得到只在E[17]有极的J♯，全部Miller/Weil相位、原点零、三个二点非零和同Q的Cartier角皆付；保原34向量的三个纯2边界及288项补偿。坏到该一次Cartier格零仍缺。 [同编号全文](results/R1067-original-cyclic-traces-and-marked-miller-readers.md)。

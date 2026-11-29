@@ -12,7 +12,7 @@
 
 ## 实际同步和环境
 
-- 最新实际pull --rebase：公开01:49:47 UTC/main 80a62cd86237f300ea515278cd1c481212d2a5bc（2026-11-29），私库01:49:04 UTC/main 10f1f1d176b3ebf0f39fb0c7c343b7b4cbcf25d6（2026-11-29）。
+- 最新实际pull --rebase：公开02:00:23 UTC/main 419cebaf9b4140d4bfc61976ccc78beb3644612a（2026-11-29），私库01:53:21 UTC/main 841522ddb29f150db3b6fe6ccfbf59cbd8fe9924（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；本次diff全空，QUEUE保持。
 两库blob:none/depth1/sparse；public检出本题及.github/workflows，private检出README/QUEUE/本题README。.git指工作区rank2-{public,private}-git-metadata-20261128-persistent。勿手删packs/metadata；写文件先全写临时再原子换。磁盘曾反复暂满，失败index-pack不算pull完成；只清过本会话逐SHA相同的恢复检出副本，独有备份全保。API不等于pull。[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 
@@ -29,7 +29,7 @@ R1067前卷[§§74–97](results/R1067-original-signed-kummer-specialization-and
 - §134原hδ=(y−1)/(y+1)、2δ十二标记、参考与局部商0→Λ₂r→P→Λ₂→0。§§135–137完整BV、LT、Lucas八项；给定五低零，三单槽/三二次关系⇔j2,k1六当地行零，非全域/高k。
 - §138两高槽清分母为固定5+5项序列；坏各只多一位。§139同一1728点/μ6的288代数给P₁及T_p=V^−dP₁(1/V)，N′/N5/N保实际q-Frob、平方根及不同权。
 - §140惰性/普通中间原函数K_mid/K_+及完整补偿均付；导数值不替代全标记原函数值。
-[§141](results/R1067-original-cyclic-traces-and-marked-miller-readers.md)：真正每条p循环商的两个簇、逆簇首位、p+1全线转移与互补驯系数均付；第一簇已在(a²)，第二簇/a是原固定非零邻接量。坏到该逆簇再多一位仍缺。
+[§§141–142](results/R1067-original-cyclic-traces-and-marked-miller-readers.md)：真正每条p循环商的两个簇、逆簇首位、p+1全线转移与互补驯系数均付；第一簇已在(a²)，第二簇/a是原固定非零邻接量。坏到该逆簇再多一位仍缺。 §142真34/17 Weil谱、J♯完整Miller/交替积付清；J♯(O)=0而三个2点值固定非零，同Q一次Cartier角的原坏强迫仍缺。
 
 ## R1073原倒数与邻接
 

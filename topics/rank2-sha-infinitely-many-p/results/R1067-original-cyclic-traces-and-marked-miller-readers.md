@@ -86,3 +86,96 @@ d_m(R)=D^m f(R)/m!，c_m(L)=D_L^m f_L(φ_LR)/m!，
 结合 (141.2)，c_{m,p−m}=(−1)^{m+1}(1−(−p)^m)d_m(R)/(p+1)。在取第一幂基系数前已经折入所有更高 u^{p+1} 的真实项。此计算不需要逐条作非整的 1/p 投影。p 的素性使 [L₀:Φ]=p+1 本地线迹本身无损。
 
 已付的真实倒数母故化为 n 个目标曲线的指定驯系数之和，每个读数都是其原 p 同源范数 f_L 的物理导数，u 的指数为 p−1,p−4,…,h+2。选择性 CM 投影原只有 τ、τ^p 两型；即使已知 (141.1) 和后者的全野低阶消失，仍需证它们对这些 c_{m,p−m} 的完整加权和添付一位。不能仅以其为规范线迹再除 p 的事实宣称该整除。
+
+## 142. 原反角色的纯十七Miller张量、完整Weil谱与一次Cartier角
+
+原曲线是固定$E_{17}:y^2=x^3+17$。按同一个$\theta^6=17$运输至$E:y^2=x^3+1$，$\omega_E=dx/(2y)$，$D=\omega_E^{-1}d$，物理复参数$P(z)$在原点满足$dz=\omega_E$、$y\sim-z^{-3}$。用$\omega$记三次单位，$\delta=1+2\omega$。全稿用R298(12)–(16)的物理标记$T=[c]P_{17}-[u]Q$、$\rho_T=-u\chi_{17}(c)$，$Q=(2\omega,3)=(-\omega,0)-R$，$R=(0,1)$；$c\in\mathbb F_{289}^{\times}$、$u\in\mu_6$、$\chi_{17}(c)=c^{48}$为原提升。$\chi_{17}(u)=1$、$\chi_{17}(2)=1$、$\chi_{17}(\delta)=-1$，后者由$\delta^{17}=-\delta\bmod17$。反角色$\bar\rho$始终是上述同一标记的共轭系数。
+
+写$X_T=\zeta(z_T)-\bar z_T/S_\Lambda$为规范挠抬升的纵坐标，$S_\Lambda=\operatorname{area}(\mathbb C/\Lambda)/\pi$。$F_1(P,Z)=Z$，用通用扩张的真正群平移。对$w=\rho,\bar\rho$，$f_w=\sum_Tw_T F_1(\widetilde P-\widetilde T)=\sum_T w_Ty_T/(x-x_T)$；已用$\sum\rho_T X_T=0$的原中央值及$\sum\bar\rho_T X_T=0$的六单位权。本节$ f=f_{\bar\rho}$，$\Delta_R f=f(P+R)-f(P-R)$，$\operatorname{Tr}_\delta f=f(P)+f(P+R)+f(P-R)$。
+
+### 142.1. 全部三十四层极和三个纯二挠边界
+
+令$V=S_s+U_t\in E[34]=E[2]\oplus E[17]$，$s\in\mathbb F_4,t\in\mathbb F_{289}$为相应加法标号，$U_t=[t]P_{17}$。$S_s=(c_s,0)$对$s\ne0$，$c_s=c_1\eta(s)$，$\eta(u)=u^{-2}$。令$w_V=\bar\rho_{V+R}$在$s,t$均非零时取该物理值，其余置零；于是$\bar\rho_{V+eR}=e w_V$、$e=\pm1$。写$w_{S_s+U_t}=\kappa_0\bar\eta(s)\bar\chi_{17}(t)$，$\kappa_0=w_{S_1+U_1}$，字符在零处扩零。$w$是偶权。置$W=\sum_V w_V F_1(\widetilde P-\widetilde V)$；其质量为零，故$W$是底椭圆曲线上的奇函数。真实三点$F_1$分布及$w_{\delta V}=-w_V$给
+$$
+ f=W(P-R)-W(P+R),\quad \operatorname{Tr}_\delta f=0,\quad
+ \Delta_R f=3W(P)+\delta W([\delta]P).                         \tag{J1}
+$$
+后一式也可比较$\sum_{e=0,\pm1}W(P+eR)=-\delta W(\delta P)$的简单极留数，奇性排常数。
+
+令$X=x([17]P)$、$Y=y([17]P)$，定义固定Kummer张量与斜率
+$$ B=\tfrac1{34}\sum_{c^3=-1}c^{-2}(X-c),\quad b=D\log B=3/Y,$$
+其中乘法张量用加法书写，导数由$3dx/(2(x^3+1))=(1/2)\sum c^{-2}d\log(x-c)$给出。在$T=V+eR$有$[17]T=[u]Q$、$e=u^3$、$b(T)=e$。$H=\Delta_R f+b f$在每个$T$处的$\omega_E$留数是$-w_V+w_V=0$。它在$[17]V=S_s$的简单极留数为
+$$ h_V=2w_V+f(V)/(17c_s^2).                                    \tag{J2}$$
+这里$Dy(S_s)=3c_s^2$。其它处无极，奇性排全纯差；$H=\sum_V h_V F_1(\widetilde P-\widetilde V)$。特别在三个$V=S_s$处，$w_V=0$但第二项应保留。
+
+为核这三项，暂将$T=S_s+U_m$按$E[2]\oplus E[17\delta]$分开，写原$\rho=\eta(s)\chi(m)$（相应CRT基和常相位沿原R298、R307）。$Z_s=\sum_m\bar\chi(m)X_{S_s+U_m}$满足$Z_{us}=u^{-2}\eta(u) Z_s$，故$Z_0=0$、$Z_s=\bar\eta(s)C$。$3C=\sum_T\eta(s)\bar\chi(m)X_T$是R307(6),(7),(12)的原$\varepsilon_5$完整和，$\delta$二次角实，十七角取五次。其非零由同归一$L(E_{17^5},1)/\Omega=6$（R307、R757）给出。因$X_{S_r}=0$，$f(S_r)=-\sum_s\bar\eta(s)Z_{s+r}=-2C\eta(r)$；两个非零Jacobi项各为$\eta(r)$。从而三个留数各为$-2C\eta(s)/(17c_s^2)$。原正支$f_\rho(S_s)=0$来自$[2]$范数、$\mu_3$不变及$f_\rho(O)=0$，它不适用于这三项。
+
+### 142.2. 真δ下降、原点与二挠值
+
+$17R=-R$，$y(P+R)=(y-3)/(y+1)$、$y(P-R)=-(y+3)/(y-1)$。所以
+$$
+ g=\Delta_R b=-6(Y^2+3)/(Y^2-9),\quad
+ \operatorname{Tr}_\delta b=27(Y^2-1)/(Y(Y^2-9)),\quad 3b-\operatorname{Tr}_\delta b=bg.
+$$
+$\operatorname{Tr}_\delta f=0$使$2\operatorname{Tr}_\delta(bf)=(3b-\operatorname{Tr}_\delta b)f+g\Delta_Rf=gH$。取$r(P)=X/Y$；$x([\delta]Z)=-(x_Z^3+4)/(3x_Z^2)$、$y([\delta]Z)=-y_Z(x_Z^3-8)/(3\delta x_Z^3)$给$g=2\delta r(\delta P)/r(P)$。因此$H/r$在整$\delta$核平移下不变，唯一底函数$J_\sharp$满足
+$$ H(P)=r(P)J_\sharp(\delta P).                                \tag{J3}$$
+$[17]P=S_s$时$r$确有简单极，消去$H$可能的简单极。$r$只在$[17]P=O,\pm R$有简单零，这正是$[\delta]^{-1}E[17]$。因此$J_\sharp$仅在$E[17]$有可能简单极。其在$O$正则，因为$H$在$O$奇而正则，$r\sim-17z$。反支$H$与$r$在物理$\mu_6$下皆为权一，故$J_\sharp$是$x^3$的有理函数。由$r$在$[17]V=S_s$的实际留数$1/(51c_s)$读得
+$$ J_\sharp(\delta V)=51c_s h_V=102c_s w_V+3 f(V)/c_s,\qquad J_\sharp(S_s)=-6C/c_1\ne0.   \tag{J4}$$
+原点须另算。$J_\sharp(O)=-2Df(R)/17=4\sum_T\bar\rho_T y_T/(17x_T^2)$。用$x(T-R)-x(T+R)=4y_T/x_T^2$按$T=V\pm R$配对，该和（未乘$4/17$）是$\tfrac14\sum w_V(2x(V)-x(V-R)-x(V+R))=\tfrac34\sum w_V(x(V)+x([\delta]V))$。两平移和为$4/x(V)^2$，$\delta$置换所有本原$V$而$w_{\delta V}=-w_V$，所以$J_\sharp(O)=0$。
+
+### 142.3. 纯十七Miller张量和原两个对数斜率的交替积
+
+$U\in E[17]$，$m_A=\operatorname{res}_A J_\sharp\omega_E$。在$U$处$r\sim-17z$，$b(U)=0$，目标切向$\delta z$，所以
+$$ m_{\delta U}=-\tfrac\delta{17}\Delta_R f(U)=-\tfrac\delta{17}(3W(U)+\delta W(\delta U)),\quad m_O=0.    \tag{J5}$$
+$m_{uA}=u m_A$。在真实$P_{48}$商中（$\Psi_{17}(x)=17P_{48}(x^3)$），完整有理分式为
+$$ J_\sharp(P)=J_\sharp(O)+6\sum_{A\in E[17]^\times/\mu_6}
+          \frac{m_A y_A x_A^2}{x(P)^3-x_A^3}.                  \tag{J6}$$
+可逐个真简单极核定，再在$O$核常数。设$L=x([17]P)$、$a=D\log L=34Y/X$、$h_0=(y-1)/(y+1)$。真平移比$L(P+R)/L(P-R)=-h_0([17]P)^{-1}$，所以$\Delta_R a=-102/X$。从$b/r=3/X$得
+$$ 34 J_\sharp(\delta P)=a(P)\Delta_R f(P)-f(P)\Delta_R a(P).   \tag{J7}$$
+$a,\Delta_Ra$是$[17]$拉回，$f,\Delta_R f$的完整$E[17]$平移和为零，因$\chi_{17}$非平凡。$\delta$置换$E[17]$，故$\sum_AJ_\sharp(P+A)=0$。取任一$\psi_A$有除子$17([A]-[O])$。$\sum_{A\ne0}(m_A/17)d\log\psi_A$与$J_\sharp\omega_E$有相同简单极留数，差为$c\omega_E$；每个$[17]$范数$\operatorname{Nm}\psi_A$为常数，推前后$c=0$。故
+$$ J_\sharp\omega_E=\sum_{A\ne O}\tfrac{m_A}{17}d\log\psi_A.    \tag{J8}$$
+乘法张量可投物理权一的$e_+$，因为微分已具有该权。实际复共轭Frobenius类之惰性$p$满足$p\equiv-1\bmod17$（Weil配对），$[-p]$固定每个$A$，范数与原张量的常数差由$e_+$消去。全部固定系数在该素数的物理$q=p^2$次Frobenius下固定。因此$C^2(J_\sharp\omega_E)=J_\sharp\omega_E$，没有未定的全纯常数；$S_s$处的首Coates–Wiles读数确为(J4)。这里的$C$作算子时指Cartier，与上文固定常数$C$由上下文区别。
+
+### 142.4. 纯十七Weil谱、原六挠参考与固定非零Cauchy和
+
+固定$e_N(t,U)=\operatorname{pair}(-t,NU)$，$\operatorname{pair}(z,w)=\exp((z\bar w-w\bar z)/S_\Lambda)$，及未归一$\widehat A(t)=\sum_Ue_N(t,U)A(U)$；逆变换有因子$1/N^2$。设$K(z,w)=\exp(-z\bar w/S_\Lambda)\sigma(z+w)/(\sigma(z)\sigma(w))$。非零$t\in E[N]$时，
+$$ \sum_{U\in E[N]}e_N(t,U)X(z+U)=N K(Nz,t).                 \tag{J9}$$
+左端先由非平凡字符消$X$的反全纯线性项。两端的$E[N]$平移字符及所有一阶留数相同，正则常数由非平凡字符消去。用$K(z,w)=\operatorname{pair}(w,z)K(w,z)$并保$K$在第二变量的格周期。
+
+对$N=17$记$G(t)=\sum_c\kappa_0\bar\chi_{17}(c)e_{17}(t,U_c)$，$G(0)=0$。$G([d]P_{17})=\bar\chi_{17}(d)G(P_{17})$：$[d]$的Weil伴随是$[\bar d]$，外十七字符在有限共轭下取逆。$G(P_{17})$为非零真Gauss和，和逆角色Gauss和相乘为$289$的单位倍。令$z=[2]^{-1}t\in E[17]$，$x'=x(z),y'=y(z)$。由(J9)及$t=2z$，$K(-17S_s,t)=K(t,S_s)$，交换相位为一，因为$2S_s,17z$皆为格向量；$-17S_s=S_s$。精确有
+$$ K(2z,S_s)=-\frac{x'^2-2c_sx'-2c_s^2}{2y'}.$$
+两侧平方均为$x(2z)-c_s$（直接用倍点式），$z=0$处的$+1/(2z)$主项确定负号。将$W(U)$先对$U$作十七Fourier，$U\mapsto U+U_c$给正$G(t)$，$\sum_s\bar\eta(s)K(2z,S_s)$只保$3c_1x'/y'$。于是$\widehat W(t)=51c_1G(t)x'/y'$（此处$W$指限制在$E[17]$上的值向量）。由(J5)、$\bar\delta=-\delta$，
+$$
+ \widehat m(t)=-\tfrac\delta{17}\{3\widehat W(-\delta t)+\delta\widehat W(t)\}
+      =36c_1G(t)\frac{x'y'}{x'^3-8}
+      =9c_1G(t)\frac{x'^2}{y'x(t)},\qquad \widehat m(0)=0.     \tag{J10}
+$$
+中式用$G(-\delta t)=-G(t)$、$x(-\delta z)/y(-\delta z)=-\delta x'(x'^3+4)/((x'^3-8)y')$；末式用$x(2z)=x'(x'^3-8)/(4y'^2)$。非零十七挠点不在这些分母的零点。
+
+该固定全因子也是原六挠支撑上的实际Kummer斜率。取$A_2=\sum_{a^3=8}a^{-1}(x-a)$为乘法张量，$D\log A_2=6xy/(x^3-8)$，$\widehat m(t)=6c_1G(t)D\log A_2(z)$。它的两条真$\delta$平移之差给$2D\log(\Delta_R A_2)=-36x/(x^3-8)=g_0^-$。在每个$u(2,-3)$其留数为$u^{-1}$，无其它极，故它是R1067 §134原$G_0=e_+h_0((-1,0)+P)$的**外系数共轭**斜率；这是保持标记、对外系数取另一个嵌入。相应原正斜率$g_0^+=-6(y^2+3)/(y^2-9)$在这些点留数为$u$、原点值$-6$。
+
+逆(J9)在底曲线上给$J_\sharp(P)=\frac1{17}\sum_{t\ne0}\widehat m(t)K(17P,t)$：可用(J8)或$\sum m_AX(P-A)$的规范挠形式，因$\sum m_A=0$及全$[17]$迹零没有常数。$P=S_s$时同一交换相位为一，$K(17S_s,t)=K(t,S_s)$。$\sum G(t)=0$且完整$\mu_6$重排只留$x'^2$分子项。因此
+$$
+ \boxed{\displaystyle J_\sharp(S_s)=\frac{144c_1}{17}
+               \sum_{t\ne0}\frac{G(t)}{8-x'^3}
+       =\frac{2c_1}{17}\sum_{t\ne0}G(t)g_0^+(z)=-\frac{6C}{c_1}.}     \tag{J11}
+$$
+直接代(J10)和$K$先得到$-(18c_1/17)\sum G(t)x'^3/(x'^3-8)$。第二种核验是$\widehat m=-c_1G(t)y'g_0^-(z)$及$x'^2g_0^-=4g_0^+-12$；$\mu_6$及$\sum G=0$消其余。六次压缩后(J11)是在真实$P_{48}$上的整份Cauchy和。
+
+对$\xi=\chi_{17},\bar\chi_{17}$定义原纯十七张量$J_\xi(P)=\sum_c\xi(c)F_1(\widetilde P-[c]\widetilde P_{17})=6x(P)^2y(P)\sum_{c/\mu_6}\xi(c)/(x(P)^3-x(U_c)^3)$。$[17]$全迹零和简单极比较同样证明$J_\xi\omega_E=\sum_{c}\xi(c)d\log\psi_{U_c}/17$。$\chi_{17}(2)=1$、$x_Q^2 y_Q=12\omega^2$、$G(t)=G(P_{17})\bar\chi_{17}(t)$，于是(J11)恰为
+$$ J_\sharp(S_s)=\frac{12c_1G(P_{17})}{17\omega^2}J_{\bar\chi_{17}}(Q).
+                                                                    \tag{J12}$$
+原$\rho$中央零是$J_{\chi_{17}}(Q)=0$，因为$\rho_T=-u\chi_{17}(c)$且$J_{\chi_{17}}([u]P)=u^{-1}J_{\chi_{17}}(P)$，因此$f_\rho(O)=-6J_{\chi_{17}}(Q)$。惰性处对每个物理Miller对数微分作Cartier只对外权取$p$次根，精确有
+$$ \mathcal C(J_{\chi_{17}}\omega_E)=J_{\bar\chi_{17}}\omega_E.     \tag{J13}$$
+因此(J12)要求的是同一个原$Q$盘的严格$p-1$格；它不是$J_{\chi_{17}}(Q)$的$p$次根。在真$\rho$物理投影中$f_\rho(P(z))=-\sum_{u\in\mu_6}J_{\chi_{17}}(Q+P(u^{-1}z))$，只见$6\mid k$的那些Taylor系数，而$p-1\equiv4\bmod6$。真实系数外共轭会同时交换十七及二三小角。有关BU的结论仍限于它原有的两列；确切尚缺的是坏全$\Sha$强迫(J12)这一次Cartier角为零。
+
+在原惰性有限层，对$B$还可直接核验Hilbert投影。$G_0$如上，$\Delta_R B=[17]^*G_0/17$源于$D\log$真斜率，非平凡$\mu_6$权消常数。CD6给同一原逆Tate行$Y_+=Y_-=-Y_O/2$。无权三点Hilbert和的测试是$B_0-(B_++B_-)/2$，在$[-1]$下偶；$Y_O$奇、目标$\mu_{p^k}$的行列式在$[-1]$处为一，故此和恒零。有符号两点差则正是$-\langle Y_O,([17]^*/17)G_0\rangle/2$。若只共轭$B$外系数并保持物理标记$c_s$，斜率变为$-3X/Y$，不能沿用$3/Y$。这些精确公式不把(J7)的斜率乘积直接代入Vostokov或Wiles的Frobenius原函数项。
+
+### 142.5. 同一三十四向量的独立有限Fourier核验
+
+以$\phi(V)=1/x(V)$、$\phi(O)=0$。真三挠差$X(Z-R)-X(Z+R)=2/x(Z)$在$Z=O$也给零，故在全部$E[34]$有$f(V)=2(w*\phi)(V)$。令$\lambda(s)=-c_s$、$\lambda(0)=0$，由(J2)其全向量为$h=2w+(2/17)\lambda(w*\phi)$。此处$(s,t)=(0,0)$及$t=0,s\ne0$的边界均照原值，$s=0$的留数全为零。对同一(J9)取$N=34$，$P'=[\delta]^{-1}P\in E[34]$、$P=\delta P'$选相容代表。交换相位$\operatorname{pair}(P,34R)=\operatorname{pair}(34P',\bar\delta R)=1$。$34\equiv1\bmod3$，$K(\delta P',-R)=-(y'+\delta)/(\delta x')$、$K(\delta P',R)=-(y'-\delta)/(\delta x')$：两侧有同样除子（$[\delta]^{-1}(\pm R)$处$x'^3=-4$、$y([\delta]P')=-y'/\delta$）及$O$处主项$1/(\delta z)$。故$\widehat\phi(P)=-34\phi(P')$，$P=0$由三次单位给零。在$\mathbb F_4$上$\widehat\lambda=2\lambda$，由三非零项的交替Weil配对直接相加。在两处完整Gauss给$\widehat w=\kappa w$，$\kappa$依赖真实标记及上述Weil取向、非零。
+
+对$t\ne0$置$X'=x([\delta]^{-1}U_t)$，由二挠因子逆Fourier中的$1/4$得到
+$$ \widehat h(r,t)=2\kappa\kappa_0\bar\chi_{17}(t)B_r(X'),\quad
+ B_0=-9c_1 X'^2/(X'^3-8),\quad B_{r\ne0}=3\bar\eta(r)X'(X'-c_r)(X'+2c_r)/(X'^3-8). $$
+直接核算为$B_r=\bar\eta(r)+\sum_{j\ne0}c_{r-j}\bar\eta(j)/x([\delta]^{-1}U_t+S_j)$，$c_0=0$仅指扩零标号。$1/x(P+S_j)=1/c_j-3/(x(P)+2c_j)$。$r=0$三项相加得第一式；$r\ne0$的两项给$\bar\eta(r)(1+\sum_{d=\omega,\omega^2}(X'-dc_r)/(X'+2d c_r))$，即所列第二式。$t=0$所有谱均零，因$\widehat w(r,0)=0$且$\lambda$仅依赖二挠标号。于是各纯二点的固定非零留数与同一二挠纤维中其余288项的总和严格相消。这里的全部固定Fourier运算都是在真实标记群上进行。
