@@ -145,9 +145,13 @@ def native_rounding(family,ports,cut,d,selected):
                 bound_source=source.inc.core.arc.hashfile(Path(src.__file__)),
                 scope="exact original Hermite cut versus the stored inlet coefficients, with the same analytic Gamma, right collar and spline")
 
+def family(manifest,data):
+    return source.inc.IncomingCuts(manifest,data) if data is not None else load("3f95_r262_ascending_donor").Family(manifest)
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    for k in ("manifest","data","screen","out"):p.add_argument("--"+k,type=Path,required=True)
+    for k in ("manifest","screen","out"):p.add_argument("--"+k,type=Path,required=True)
+    p.add_argument("--data",type=Path)
     p.add_argument("--steps",type=int,default=8)
     p.add_argument("--modal-recovery",action="store_true")
     o=p.parse_args()
@@ -155,7 +159,7 @@ def main():
     sel=json.loads(o.screen.read_text())
     if sel["donor"]!=source.EXPECTED or sel["source"]!=source.inc.core.arc.hashfile(Path(source.__file__)):
         raise ValueError("The physical screen or its complete donor differs")
-    row=sel["final"][0];fam=source.inc.IncomingCuts(o.manifest,o.data);ports=fam.at(row["s0"],0)
+    row=sel["final"][0];fam=family(o.manifest,o.data);ports=fam.at(row["s0"],0)
     if ports.payload_sha!=source.EXPECTED:raise ValueError("Unexpected actual R358 donor")
     left=source.left(ports,source.MID);mean=float(left[0,0,:,0].mean()),float(left[0,0,:,2].mean())
     d=source.Design(row["d"],mean);L=d[3];o.out.mkdir(parents=True,exist_ok=False)
