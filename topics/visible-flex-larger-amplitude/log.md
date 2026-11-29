@@ -129,3 +129,9 @@ R966任一非零相，若正K上翼某开集保持单一原刚体，则真平柱
 六真实curved dwell以多项式位置/真实逆弧长保持完整四矩，四正anchor保14/15，转向曲率<1/.17和消失区间全C2支付。120/08实际三标签的两混合对比rank2、扩展六物理Gram项rank6；仅局部可达邻域，无足够大幅半径、全角metric或整法管结论。 完整正文root已逐式读，原范围和未付条件不作升级。
 
 本条公共Actions真实CLI pull于2026-11-29T15:51:46.389327+00:00至a36186279bc6db22a85983ba597b5708e03d6388后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R975-two-exact-nonlinear-rows — Astra-larger-e4e2a2bf-20261126
+
+R975完整证明见[原稿](results/R975-two-metric-rows-close-nonlinearly-on-the-whole-ruled-band-with-both-rims-fixed.md)。root全文逐式核真线性化a′的γ²系数、双边primitive/period resolvent、H14.3与所需14.25余量、支持投影，以及Baldi–Haus Theorem 2.1主文参数/半径。实际P先将两行余项预付至Oε6，归一Φ=ε−3ΔGram(P+ε²v)的逆与二阶界在小ε一致，故同一个固定gε上两行真收敛；完整ss余项、宏观三比值、全实际网格均未付。
+
+本条公共Actions真实CLI pull于2026-11-29T16:10:15.228110+00:00至3a1e5f6909d22bcf9c35aa1dd12b58b5cfbd5d81后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

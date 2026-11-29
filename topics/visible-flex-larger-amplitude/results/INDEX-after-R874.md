@@ -431,3 +431,5 @@
 - [R973](R973-both-full-fourth-order-projections-vanish-on-a-connected-optical-cell-of-one-embedded-closed-torus.md)：固定镜像嵌入donor上以实际原始范围输出、三角primitive复合和正2/3/5阶copy消去所有四阶投影；最大真实秩+正bridge使整个光学区连通。common场置order2并付两真实reserve后，一个固定初g的全三Gram统一Oε5，四静C2标排全E3同像；固定ε非线性收敛与.2D/reach比例未付。
 
 - [R974](R974-six-physical-curved-dwells-with-exact-four-moments-and-two-observed-contrast-directions.md)：六真实curved dwell以多项式位置/真实逆弧长保持完整四矩，四正anchor保14/15，转向曲率<1/.17和消失区间全C2支付。120/08实际三标签的两混合对比rank2、扩展六物理Gram项rank6；仅局部可达邻域，无足够大幅半径、全角metric或整法管结论。
+
+- **R975** — [两条度量等式在固定输入上非线性闭合](R975-two-metric-rows-close-nonlinearly-on-the-whole-ruled-band-with-both-rims-fixed.md)：真整period/双rim逆与有限Sobolev收敛；uu、su精确，ss仍Oε5，未付宏观全g。
