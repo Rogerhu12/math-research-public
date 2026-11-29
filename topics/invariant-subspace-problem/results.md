@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [第一 NV 因子的完整 8×32 原输入](notes/2026-11-29-unit211-W-b0-f-positive-first-NV-factor-inverse-u-eight-by-thirty-two-original-fields-mod1009-8542-input.md)：真实 dual 第一均值及NV/Lb普通标签；无撤回Bv支持，整ζ和全部因子预定一次输入，未执行。
+
 - [真实根级数第二阶精确隔离与无头长上界范围](results/R267-appendix-exact-second-root-order-coefficient-and-unrestricted-head-schur-range.md)：模次数与popcount给无余项原系数；保e≥2^(d+4)，任意m、全部δ和同列复Schur根列发散。
 
 - [整 Hmix 六个同点原值与几何头零的纯权精确商](results/R150-appendix-unit211-Phi-zero-beta-zero-Hmix-six-original-values-and-geometric-head-pure-weight-quotient.md)：三均值完整标签、六式次数4/3/2/2/3/3及g0的全部几何恢复与普通双向乘子。
