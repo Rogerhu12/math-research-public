@@ -179,3 +179,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082：本原角色的全四元数箭头与split周期已证明**：真实q列角色、两M/M∨迹、全p/3质量和固定Hecke投影给原mixed读数=已付右属单位×完整Θ_q(ρ)。反射使归一Θ实且首个可能为½Σind²φ；非零未证。K−3全局源条件仍单独保留。 [完整证明](results/R1082-faithful-quaternion-arrows-and-split-toric-element.md)。
+
+
+**R1082：普通Petersson与共同diamond真实度数已证明**：在完整旧空间作Poincaré/Petersson伴随，真实拉回度(q−1)(q+1)与Marannino的q−1相消；有理BK等式读未归一q-edge迹，不用Gram逆。此式不支付CM或BK的primitive整格。 [完整证明](results/R1082-ordinary-petersson-and-common-diamond-degree.md)。
