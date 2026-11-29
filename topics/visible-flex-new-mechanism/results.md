@@ -407,3 +407,5 @@
 - **R936（已证明）**：[同一标记Enneper首桥的有界曲率子午转向](results/R936-a-bounded-curvature-meridian-turn-on-the-matched-Enneper-connector.md)。指定低轴角带内整段圆整，在全调平子带得子午曲率<8.1；独立紧支长度根保同一E=1和完整硬口二jet。横向两Gram、另一主曲率及全壳reach仍须解。
 
 - **R935选材补充（已证明）**：[指定面积密度下共同角向度量的圆盘交判据](results/R935-fixed-area-angular-disk-selection.md)。两广义特征值的允许区等价于上半平面欧氏圆盘交；严格裕量给保硬端的全径光滑选择，有限插值后须再测完整实际世界。选定后只冻结一次用于后续真正同g修形。
+
+- **R911（已证明）**：[平面硬弧上的正曲率边界预算](results/R911-a-positive-curvature-boundary-budget-on-a-planar-arc.md)。仅连续二基本形式即得正曲率邻领必须K=o(s)；显式quintic条件族的正线性首项不相容。未证明统一有限误差正下界，不把未刊源的参数范围冒作已验证事实。
