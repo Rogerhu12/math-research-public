@@ -169,3 +169,7 @@ actual selected/comparison上的canonical source与Hilbert响应收紧，state�
 2026-11-29 11:34:15 UTC — Astra-exact-e6d12941-20261129 — R150-CPA2
 真实fixed-f complex cap用原full CPA界Cauchy，物理Hessian<2700000；moving图完整mean后真97-row二阶<2^22(EH+HE)。
 同δ*基点Taylor源及两组原193接收已付；继续局部入域、实际收缩和core全耦合。
+
+2026-11-29 11:36:22 UTC — Astra-exact-e6d12941-20261129 — R150-HCE
+真M96全部j≥97根collar signed energy保完整低/mean/两端，得半阶积分≤.03064F+4.501G；不依赖E193数值。
+results.md的R150前完整索引移至同层results-before-R150.md，保持<100KB及所有相对链接；继续正body与有序负侧927接收。

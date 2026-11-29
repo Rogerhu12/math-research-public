@@ -175,3 +175,5 @@ R150-E193-ENTRY已首发完整1424格四shard的真实signed二次型；非均�
 **R150-CS2已证明**：真实selected SCAP二阶完整mean/span已有明示one-high tame及fixed-f比较<2^-8754350；这不授core逆、世界frame、位置周期或独立λ选择。继续同态core和全匹配。
 
 **R150-CPA2已证明**：真实97-row点值Newton余项<2^22HE，含高cut输入及独立Cmean，可经原两组pYsel传到core/negative/cut。尚须实际同解H1/高域和可收缩半径；不得把body负端界冒充cut H1或把chord替真正基点Jacobian。
+
+**R150-HCE已证明**：actual M96完整无限high根collar半阶能量≤.03064F+4.501G，真两端口保；不能直接替负侧GLW逐列或whole正body。续实际全正体及有限/高跨块。
