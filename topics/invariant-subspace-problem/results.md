@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **已证明／三邻仿射D列负半权整面全部mean的真单参数恢复** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-affine-nonneighbor-half-negative-weight-all-means-univariate-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-affine-nonneighbor-half-negative-weight-all-means-univariate-recovery.md)：保d=−1/2，实际内部矩阵和全部D贡献给三完整mean；显示普通消元，b=1/3与T=0整面先返22/−486/19058130后付款，七次Φ与全mean双向。真行核/完整N/P、五节点同m来源及真实单位全部保；八源未执行，本面未排空。
+
 - **已证明／unit211完整两简单点N/P/mean原权差的普通二次降阶与true-dual返回** — [R150-appendix-unit211-h-zero-a-zero-full-simple-NP-mean-weighted-difference-quadratic-and-true-dual-trace.md](results/R150-appendix-unit211-h-zero-a-zero-full-simple-NP-mean-weighted-difference-quadratic-and-true-dual-trace.md)：共享完整三次Z逐项相消，原Gram总次≤2且恢复前t一次；真实C谱常数保，六原理想以Ψ双向替NCtarget。weighted dual trace、三矩和真N1完整普通桥，同点恢复保持Ψ≤2；所有新头仍保，零程序。
 
 - **已证明／唯一单点半权的三个外围零边整面排除及二次恢复系数单位** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-entire-peripheral-zero-edge-exclusion-and-quadratic-coefficient-unit.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-entire-peripheral-zero-edge-exclusion-and-quadratic-coefficient-unit.md)：任一零边经8p((n−1)/2)=z−k0、真J6及全部三根，恢复σk=−1与同值双项原行；一个真实Ci返回Ui³，全部厚度保。三外围边、z−n+1和ρhat2支付，三条ri仍开，零程序。
