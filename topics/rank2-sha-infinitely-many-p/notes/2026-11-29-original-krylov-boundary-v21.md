@@ -26,3 +26,11 @@
 ## 3. 当前真实状态
 
 仅文本及AST复核；未在本地或code-mode执行数学。待此提交对应的公开run/job真实终态后，才根据结果安排原生产。软件通过不等于原306或shadow通过。
+
+## 4. 真实公开软件成功及根逐字审计
+
+source5ec9fefed80341aab3e8c23b1feb43ad5c144f4b，run46219042982，job141209475488；11-29 03:09:13启动、03:10:09已输出真实PUBLIC PASS，六个job步骤终态均success。根直接取得该job完整log43209B/SHA d8aa0dcb2f6eba78d120984fb30ea9638a95bb8ef98f46c589a548a67fdc2b35（218行），未将可重算log入库。
+新fixture1957B/SHA 9878dc12bb6bbcb35c95ed069dcb252f4b687346be900a39e1cc7b4940c3da27；两域三实际视图d=(2,1,0)、eta=(0,1,2)，零长度、非成员及越界拒绝均实际返回。
+同次完整旧双图为8组（原域4/二次域4），post-ideal污染2、proper-subgraph2全部拒；原三manual含非二项式域[22,1]。旧完整fixture SHA 951d375e5bcc8d9ab5566ae834e4fe084c7869aba01a579b5cf11e3d111b22ea。
+PUBLIC8638B/SHA 5deb43bd9385fb614d17a60440d0e1b461fb0cf58386549447f8b3a3f620b257；HOST819B/SHA a4a167aa5a4a4baa8b308969bf9748aeb094477b54df3ffd123cd65e49999415。三对真实RESULT/SHA逐字一致。45源manifest ac0308ff37568d03ef0afd4c411649ff472c90edb4df0e0aaf0f9191418915b3，host实际Docker退出0、无凭据、完整只读源和4CPU/16GiB均核。运行环境508B/SHA b8fe46a2c1f4cd885f7a20952f8dcb0921ce66cd0b2bee4f567bb9f2c41b1926。
+容器原stdout18631B/SHA 42e42be8b5c25dee81c99b98e0ecc4240497f8da3b0d5de01db2ee08b6267e76。下一步为同一原99源码与全部厚点的v21生产部署；当前软件没有执行原rank306几何。
