@@ -1,7 +1,7 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "source": "f6c3859651b9bc50c4bbd1aa4788700d9c8a88e4",
-  "workflow": "8936fc409b452d6c40093ccaa81236b14d52b3f2",
+  "source": "1f84cbaaeb880113821145d0a22207ff98f64c9e",
+  "workflow": "12241b5e2b67b9bb34de0a91a3d6f2895046b43b",
   "original_parent_run": 46312880134,
   "target": "a1b9686566539dd1d595ff96608057b969af516f55af9f0efa0e5b16e7da36e0",
   "spaces": [
@@ -16,7 +16,7 @@
   ],
   "steps": 12,
   "temporary_only": true,
-  "previous_run": 46315340139,
+  "previous_run": 46316564208,
   "parents": [
     {
       "field": "ef4ace5203db8b066a7314ee1041829638e2a5d7a8d18d8b93d64557a033714b",
@@ -30,5 +30,13 @@
     }
   ],
   "previous_true_16": "367493956c6f0c6e3e75896bc45b00b68748ceae1e7f829a038c3ff774cc3d21",
-  "active_inequality": "actual generalized principal curvature at the membrane wall, both signs; all four true observers and original geometry gates remain mandatory"
+  "active_inequality": "actual generalized principal curvature at the membrane wall, both signs; all four true observers and original geometry gates remain mandatory",
+  "verify": "Full continuous metric and toroidal geometry on the actual last accepted child. Compare to the archived starting 8/8 field at its own four exact radial witnesses and all exact half-cell centers. The reference metric uses the exact 181 real angles.",
+  "certificate": {
+    "halfsector_angular": 4096,
+    "exact_reference_count": 181,
+    "max_radial_depth": 14,
+    "require_parent_strict_decrease": true,
+    "unresolved_reported_separately": true
+  }
 }
