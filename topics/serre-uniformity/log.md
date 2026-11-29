@@ -39,3 +39,11 @@
 - 函数域D^p0及x不在imD由实际Cartier系数直接付，C=D^(p−1)x为非零常数。两近顶导数用p次幂极界和μ3/奇角色独核；普通水平线三点主部给Ui=6D^(i−2)x/i!。Wilson(k!)1与∂B=D/(3x²)逐算得到SH.4准确三次式，保C/W(P)，不称Deuring多项式，不以一般斜率非零排四个实际点。全文纸面。
 - R1353已推d278d2e613a550f172cc5173175dd1ffa0324220，父724d4a90a92f21697401efc92e06bd0bed1bfe86，09:22:07Z真实pull、两README空diff、首次推成。H/open逐字前态归档，活跃摘要缩短但全部原式和边界沿链保留。主目标OPEN。
 - 本push规则：本地真实pull至 b99755ac530eb142ee7ec00b0e89c7b1be534c3e（2026-11-29T09:34:20Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1354 原三挠迹的完整Hodge carry
+
+- root全文独核更新候选f9091900eb8c1d863eb7a50011809ef4369563d1。原C′有界微分最大极m+1<p，所有主原函数分母为单位；Lb最高3j+5逐级单位给准确直和。η₁在两∞的主部与ω₃各配−1/2，故非Hodge；亲读Stacks 0FM6一次共轭正合列，正文局部Cartier及曲线H²0付核维2，同一superspecial模型使核恰Hodge。原角色u′−ν′=2sω₃′，锁b=4se/(δκgap)的准确号。
+- 三盖Trω₂由NmX常数为零，TrF₂是导数零、奇、次数≤p的多项式，Newton最高项锁p_N R^p/16，未只看Laurent首项。Hb在所有有限base点上方正则、∞极≤p−1，三个对称锁RVK(R⁶)。Trη₁=d(RV)/2−42dR/V保完整常项，递推给a−7b=−9p_N108^N(7/6)_N/[4(2/3)_N]，两次反序和p_N比例逐项核为显示binom单位。
+- F₁²先保κX^p，原第二原函数使跨项Cartier零。真实分部给12C(F₁²Hbω₁)−4aC(F₁³ω₄)；前者pth余项指数2mod3且低于3p−1，后者主pth项最低T次已过2N，其余只读p−1槽，准确得到两项同目标及δ²/64尺度。Lb(Rb−RP)也直接核；a非零不代两项不相消。全文纸面。
+- R1355已推95a7b64e88354fcb51ee9ca4aa3c6708548eddf1，父b99755ac530eb142ee7ec00b0e89c7b1be534c3e，09:34:20Z真实pull、两README空diff、首次推成。H/open逐字前态归档，旧一般分支摘要缩短但全约束沿链有效。主目标OPEN。
+- 本push规则：本地真实pull至 15f764d79b7e08c9f842a738128d9426f138df08（2026-11-29T09:37:51Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。

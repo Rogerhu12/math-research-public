@@ -6,25 +6,17 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：b99755ac530eb142ee7ec00b0e89c7b1be534c3e**（2026-11-29T09:34:20Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
+**公开两README已读提交：15f764d79b7e08c9f842a738128d9426f138df08**（2026-11-29T09:37:51Z；本地真实git pull --rebase，两README差异为空）。每次pull检查两README diff，至少每小时；变化只读差异即执行。
 
 CLI正常；03:51Z中断/04:45:20Z逾期及06:58Z短断回执沿归档。08时满盘修复后运行环境重置清了临时objects；08:26Z新blob:none完整历史partial clone已复原本卷.git/objects，不再依赖临时卷。root管main，代理只写candidate/blob；数学程序仅公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra，每结论即推，禁止force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-self-hilbert-odd-pair.md)、[最新open前态](open-archive-2026-11-29-before-self-hilbert-odd-pair.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-fixed-cover-carry.md)、[最新open前态](open-archive-2026-11-29-before-fixed-cover-carry.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
 R1003/R1128、R1131–81旧原输入均沿open/索引；R1175/76未执行，不重算。
 
-[R1292](results/R1292-original-small-class-exponent-branches-and-odd-class-quotient-growth.md)：h>1、固定expCl|3·2^r₀或expCl5有绝对非显式p界；小奇商迫二部指数随logloglogp增。完整常数沿文，h1/变化r/其余类群仍开。
-
-R1312/14/17/18全p奇分歧包含、短负位及D≫p²/(logp)⁴沿open/原文；保指定非纠缠与同g条件。
-
-R1320–32的一般分支：原模3商/整cube小模满射、固定k/[c]亏格二与二进满、指定纠缠小域全排、Euler有权D/U增长、四Heegner余域与Gaussian变化k全相位沿open及原文。保v₂(m)=2、Pell例外、p47、非整范围、五位相位和阈值依固定数据；各D/U增长无上界，固定分支关闭不扩绝对目标。
-
-R1335–38：四M_d秩1挠C₂、G=±P₀、(n,6)=1的真EDS还原及裸完幂反造非CM同模6p曲线均已付；四固定k/[c]核心有界p iff四EDS完幂有限。素指标相对密度0、全指标自然密度0不代有限性；全高度/局部/计数及d163的r≡±1mod9沿原文与前态。
-
-R1340/42/43：真理想原始除子给J个正Tate位另加一位，split指标r≫p logp；同列完幂差增长、孪生τ(r+1)增长及所有指标素因子ℓ≫p^.1738−ε沿三原文/前态。B_m1 iff m1；小ℓ迫n巨大仅下界，不排孤立点/惰性指标。
+R1292及R1312–43的一般分支与四EDS完整结论沿open/索引/本次前态：固定小类群指数支有界，变化域D/U增长仍无上界；指定小域排除保v₂(m)=2/Pell、p47、非整范围及阈值依赖。四M_d秩1、G=±P₀、(n,6)=1、真模6p/EDS双向还原已付；四固定k/[c]核心有界p iff四EDS完幂有限。密度0、同列差/孪生约束、split r≫p logp与所有指标素因子≫p^.1738−ε均不排孤立/惰性点；B_m1 iff m1，强迫n巨大没有n上界。不得重做登记结论。
 
 R1346各q|B_r及1≤k≤v_qB_r−1给Cl_(q)(Q(M[qᵏ]))满射自然M[qᵏ]；split单侧度φ(qᵏ)域给循环qᵏ商。第一层所有Rubin导子范数单位的自然χ幂类零；inert保整两角色，首导数自动零，高阶非消失待。
 
@@ -54,7 +46,9 @@ R1347原CM三挠迹把2δe/v、16ve+4δ²K₄分别化为−9δ²(v²)^N[zᴺ]WY
 
 [R1352](results/R1352-original-full-reciprocal-Cauchy-product-and-derivative-endpoint.md)：全有理𝓑/𝓒=𝓑h(−z)精确含两半原源；负半节点𝓒=−w𝓑′为单位，原e0给𝓑′(1/3)=12A_M及两指定短矩。高半混合保最右极常项，准确回R1294同一H_j，有限Sears付第二W†求积权；其与旧权的差仍待闭合，不把全乘积单位当K₄非零。
 
-当前：R1354待核原三挠迹carry与第四行；R1356待核Hermite全商伴随与真强迫矩。O1继续原一阶Darboux及1/4终端（R1358）；O2继续四固定点有限奇权斜率与真实常数（R1357）；global追R/C余项相消。O4完整Γ/MW/I/pI checkpoint沿open。
+[R1354](results/R1354-original-fixed-cover-de-Rham-carry-and-fourth-Picard-row.md)：同一C′上α=F₂ω₁=dH_b+aω₄+bX⁴dX/W为唯一有界分解；gap总残数−1给κ_gap单位，b=4se/(δκ_gap)。真三盖迹锁a−7b=−9(−27/4)^N/[4 binom(m,N)]单位；e0时b0而a非零。完整第四行K₄=δ²[T²ᴺ](T+16)^mB(12(T+16)R_b−aA)/64保两项，指定相消仍待。
+
+当前：R1354准确carry已核；R1356待核Hermite全商伴随与真强迫矩。O1继续原一阶Darboux及1/4终端（R1358）；O2继续四固定点有限奇权斜率与真实常数（R1357）；global追R/C余项相消。O4完整Γ/MW/I/pI checkpoint沿open。
 
 ## O2/O3：全mask、标记Kummer与变化二次域
 
