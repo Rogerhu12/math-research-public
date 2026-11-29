@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 12:43:47 UTC。
+维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 12:43:59 UTC。
 **总任务未完成，继续推进，不等用户回复。**
 
 ## 规则、接手与环境
 
-终端恢复后已用partial clone、必要小文本sparse检出，公开pull/规则已读 d97ea32e42d1bccde9064f9a1ad463e2e37a1a94；根/topic blob分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库pull/根已读 5f8c42b46764ecf1373acfd361b272fb523bb660，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
+终端恢复后已用partial clone、必要小文本sparse检出，公开pull/规则已读 f0c5a6a881c626382f7d5e696a0a96123390b938；根/topic blob分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库pull/根已读 5f8c42b46764ecf1373acfd361b272fb523bb660，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
 每次pull（至少每小时）核两库根及topic规则、只读差异。子代理全部显式gpt-6.2-astra/ultra。新结论有完整证明才进results，逐条推送，禁止force；非快进立即rebase再推。终端不可用时按根#8只传<100KB完整小文本，以新父树非强制快进直至成功。
 此前私库索引/稀疏操作137且系统executor不可用，已以GitHub小文本持续推进。11:22 UTC系统恢复后重新partial clone，仅检出必要小文本，恢复终端git；共享磁盘紧张，不下载可再生大载体。详见[接手与TC三段续算](notes/2026-11-29-takeover-and-TCF-three-gaps.md)。不公布令牌，不上传可再算大数据。topic≤200000000B、H<10KB/open<30KB/Markdown<100KB；原不可重跑目标及全部旧false/unknown保持。
 
@@ -39,3 +39,5 @@ GitHub小文本API于12:19 UTC额度耗尽已停止轮询，正常终端git持�
 - **R150-RULED已证明**：[完整证明](results/R150-supplement-held-ruled-annulus-with-visible-travel-and-verified-reach.md)；显式U=10^8全C²精确固定metric、完整周向period，D<4.000002、held>.3186、Hdiam≥1、全reach≥.13且含反射非同余；两条移动边界仍需真正同metric闭帽，非最终闭面。
 
 - **R150-FROOT已证明**：[完整证明](results/R150-nonlinear-free-periodic-root-shooting-to-the-entire-waist.md)；原moving strip .0002上任意两反射形状sup≤1e−14，经真实mean/period校正可解回整个腰且raw C0<1e−4；腰只余真奇u(0)=0，实测外端纠正进入此球尚未付。
+
+- **R150-NCOLLAR已证明**：[完整证明](results/R150-nonlinear-exact-entire-root-collar-and-actual-129-port-quadratic-error.md)；同η0/ν*的真腰族已到原positive body cut，全collar raw C0<8e−5；同root/high/cut/−f_b原输入的真实129线性解全程差<1.5e−9，两实际high shells与mean均保。真正外body/cap响应仍须匹配。

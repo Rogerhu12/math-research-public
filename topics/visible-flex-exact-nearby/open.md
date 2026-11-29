@@ -175,3 +175,5 @@ TRC/HFI局部、Laurent闭二形与有限angular-II旋转球面刚性仅封掉�
 **R150-RULED**：显式U=10^8全C²精确固定metric、完整周向period，D<4.000002、held>.3186、Hdiam≥1、全reach≥.13且含反射非同余；两条移动边界仍需真正同metric闭帽，非最终闭面。
 
 **R150-FROOT**：原moving strip .0002上任意两反射形状sup≤1e−14，经真实mean/period校正可解回整个腰且raw C0<1e−4；腰只余真奇u(0)=0，实测外端纠正进入此球尚未付。
+
+**R150-NCOLLAR**：同η0/ν*的真腰族已到原positive body cut，全collar raw C0<8e−5；同root/high/cut/−f_b原输入的真实129线性解全程差<1.5e−9，两实际high shells与mean均保。真正外body/cap响应仍须匹配。
