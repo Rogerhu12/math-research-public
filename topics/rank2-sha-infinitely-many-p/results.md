@@ -139,3 +139,7 @@
 ### R295§17：统一外分母与小坐标恢复原乘法标签
 
 每个固定theta基的全部外素分母统一；真实商格短基给四元正范数和log标签模p^(s−1)，未假设坐标固定素支持。 [同编号全文](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md)。
+
+### R1067§155：完整native低矩与首混合极的原源识别
+
+保全部CM逆点、严格框与外系数；6m<p+1低矩全零，首混合极精确回原A_(p,1)，不把未投影M8移入原角。 [同编号全文](results/R1067-original-wild-weil-roots-and-drift-pairings.md)。

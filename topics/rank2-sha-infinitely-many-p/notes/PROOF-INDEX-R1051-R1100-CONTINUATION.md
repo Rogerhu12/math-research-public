@@ -649,3 +649,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1071§24：完整Krylov边界接入原306生产
 
 相同新算法的公开软件已真实通过；原99代码pin和全部厚点验收保全，新103项生产已部署，终态待实际读取。 [同编号全文](../results/R1071-original-descended-pencils-and-complete-thick-pullbacks.md)。
+
+### R1067§155：完整native低矩与首混合极的原源识别
+
+保全部CM逆点、严格框与外系数；6m<p+1低矩全零，首混合极精确回原A_(p,1)，不把未投影M8移入原角。 [同编号全文](../results/R1067-original-wild-weil-roots-and-drift-pairings.md)。

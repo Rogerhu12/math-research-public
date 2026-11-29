@@ -217,3 +217,21 @@ R295§14非FF后立即实际pull --rebase：公共已读5c099b5c4d03dccbeb505f79
 根全文核同一原源、全部相位、两个p位及精确量词；原草稿SHA 32ab872b6cd4e2fe07f1eef70c3c7d8fae3dc8ec52d46df61c67b0298fe922e9。同编号续登，不把新接口或有限值结论冒充主定理。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
 
 R295§17非FF后立即实际pull --rebase：公共已读493ad23450cc84314fb5c9828a32ca1a39be18ad（2026-11-29 03:34:41 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 03:42:42 UTC：R1067§155：完整native低矩与首混合极的原源识别
+
+根全文核所有母源、物理相位、全纤维及准确未闭项；原草稿SHA c95a9cac8a38f7af18d69678626b610a670f8853a85ae905f6db8cdff201ad89。同编号逐条续登，主定理未完成。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R1067§155非FF后立即实际pull --rebase：公共已读a6e981fa8973fba13e7afbddff9e885daaebd625（2026-11-29 03:42:58 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1067§155非FF后立即实际pull --rebase：公共已读b640b67b11de3a64f1db6e65fd5fb2ae3543ee8d（2026-11-29 03:43:22 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1067§155非FF后立即实际pull --rebase：公共已读0ec409f4cfc5c168d48247b9c343930424e07c0f（2026-11-29 03:43:38 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1067§155非FF后立即实际pull --rebase：公共已读f82aefa8da855dcdf2560e4baaf05d11b5789de9（2026-11-29 03:44:00 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1067§155非FF后立即实际pull --rebase：公共已读1aebf1140385c97f6e79265eff6b38ccbd0db750（2026-11-29 03:44:20 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1067§155非FF后立即实际pull --rebase：公共已读56aa928365438ddb36be75c2061e86b5902441ab（2026-11-29 03:44:41 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R1067§155非FF后立即实际pull --rebase：公共已读ccc0d16324f3ce0864242be294bf1c3fc0db4983（2026-11-29 03:45:00 UTC），根/本题README diff为空；更新本次未发布提交并重推。
