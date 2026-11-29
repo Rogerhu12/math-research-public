@@ -1,0 +1,15 @@
+{
+  "session": "Astra-visible-flex-3f95e8ce-20261129",
+  "version": 1,
+  "scientific_source_commit": "1e561c268ed729dca18ad282dc5c60db1fd29315",
+  "driver": "3f95_strong_smyth_search.py",
+  "purpose": "Use the literal certified R350 coast node 162, exact analytic Smyth donor and actual XYZ design followed by one frozen metric ladder",
+  "cut": 162,
+  "eta": -1.86,
+  "xi": 0.0645,
+  "conformal_radius": 1.994,
+  "pole_height": 1.86,
+  "physical_bridge_length": 0.23,
+  "scope": "The whole analytic donor has separate bounds; numerical rim DCT and bridge need their own continuous enclosure before a completed C2 closed family claim",
+  "artifacts": false
+}
