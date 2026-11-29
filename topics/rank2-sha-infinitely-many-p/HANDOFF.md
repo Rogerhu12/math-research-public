@@ -12,7 +12,7 @@
 
 ## 实际同步和环境
 
-- 最新实际pull --rebase：公开02:17:49 UTC/main ef211d92d6f5d47fc3747fb052ea828bbd7349f1（2026-11-29），私库02:17:36 UTC/main f243b874080e1a14f0d599b77a7d8d5efb43dba1（2026-11-29）。
+- 最新实际pull --rebase：公开02:18:02 UTC/main fb2ad4a745c21db702f4c7c3b31510ddb293470f（2026-11-29），私库02:18:14 UTC/main f4e2b6404514de62f1afd8857d824cb03f305d3c（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；本次diff全空，QUEUE保持。
 两库blob:none/depth1/sparse；public检出本题及.github/workflows，private检出README/QUEUE/本题README。.git指工作区rank2-{public,private}-git-metadata-20261128-persistent。两metadata已于02:05逐字节核验后整体迁至/dev/shm/rank2-0b097461-git-20261129，原路径以符号链接保留；勿手删packs。写文件先全写临时再原子换。磁盘曾反复暂满，失败index-pack不算pull完成；只清过本会话逐SHA相同的恢复检出副本，独有备份全保。API不等于pull。[恢复记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。
 
@@ -29,7 +29,7 @@ R1067前卷[§§74–97](results/R1067-original-signed-kummer-specialization-and
 - §134原hδ=(y−1)/(y+1)、2δ十二标记、参考与局部商0→Λ₂r→P→Λ₂→0。§§135–137完整BV、LT、Lucas八项；给定五低零，三单槽/三二次关系⇔j2,k1六当地行零，非全域/高k。
 - §138两高槽清分母为固定5+5项序列；坏各只多一位。§139同一1728点/μ6的288代数给P₁及T_p=V^−dP₁(1/V)，N′/N5/N保实际q-Frob、平方根及不同权。
 - §140惰性/普通中间原函数K_mid/K_+及完整补偿均付；导数值不替代全标记原函数值。
-[§§141–148](results/R1067-original-cyclic-traces-and-marked-miller-readers.md)：§141真p循环两簇及全线转移；§142纯17 Miller/Weil谱，J♯(O)=0、纯2值非零；§§143–147固定Gauss、二/17 Jacobi、非CM核、Somekawa及两真Brauer转移已付。§§148–148保全Wiles双回路/进位/微分迹与χ²低极补偿；底层p³的额外精度尚须实际使用。原坏全Sha到指定跨角仍缺。
+[§§141–149](results/R1067-original-cyclic-traces-and-marked-miller-readers.md)：§141真p循环两簇及全线转移；§142纯17 Miller/Weil谱，J♯(O)=0、纯2值非零；§§143–147固定Gauss、二/17 Jacobi、非CM核、Somekawa及两真Brauer转移已付。§§148–149保全Wiles双回路/进位/微分迹与χ²低极补偿；底层p³的额外精度尚须实际使用。原坏全Sha到指定跨角仍缺。
 
 ## R1073原倒数与邻接
 

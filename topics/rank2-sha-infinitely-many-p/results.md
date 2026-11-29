@@ -43,3 +43,7 @@
 ### R1067§148：真实互补Wiles双回路、首进位及不拆野权的完整迹
 
 固定三阶驯角的真位移保全部极；最高野位正交只支付首格进位，完整π^k微分迹另精确消归一分母。原正项被测试驯和消去，低极补偿仍在。 [同编号全文](results/R1067-original-cyclic-traces-and-marked-miller-readers.md)。
+
+### R1067§149：保持原十七χ²的零驯角探针及全部低极补偿
+
+固定48轨插值仅用原十二盘，高层野重数完整保留；底层合法零角测试与固定非零Cartier目标之差是实非零补偿。原p³尚需真正高精度读者。 [同编号全文](results/R1067-original-cyclic-traces-and-marked-miller-readers.md)。
