@@ -1,0 +1,31 @@
+{
+  "utc": "2026-11-29T02:26:23+00:00",
+  "tree": "93a45c0d763ad1ae41978de40e908946a503cf9f",
+  "entries": 11754,
+  "blobs": 11608,
+  "totalBytes": 147122161,
+  "truncated": false,
+  "markdownAtLeast100000": [],
+  "largest": [
+    {
+      "path": "notes/r150-saturated-third-global-actions-789f/43674463008-1/publication-file-manifest.json",
+      "size": 548013
+    },
+    {
+      "path": "notes/r150-saturated-third-global-actions-789f/43672221411-1/publication-file-manifest.json",
+      "size": 406799
+    },
+    {
+      "path": "notes/r150-module-actions-789f/43588728414-1/char31/native-nf-console.log",
+      "size": 406099
+    },
+    {
+      "path": "notes/r150-shifted-graph-actions-789f/43597823809-1/native-normal-form-console.log",
+      "size": 406060
+    },
+    {
+      "path": "notes/r150-shifted-graph-actions-789f/43595280823-1/native-normal-form-console.log",
+      "size": 406043
+    }
+  ]
+}

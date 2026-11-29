@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-beta-odd-curve-source-2750-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-Haar-odd-head-2755-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -129,7 +129,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 [同W首位域与正定来源能量](results/R271-appendix-same-w-first-block-domain-and-positive-schur-source-energy.md)已给Sh∈H iff整个偶块在H，准确费用Γ(u)=sup|〈Ju,JHz〉|²/||Kz||²；原N/Y正则化列的全物理范数不能隐藏该费。W仅付g0∈closure RanK*，续同u的Γ有限性及原1/16输出逆权，不换任意闭包来源。
 
 
-原Haar旧逆/平滑/移根强图零、正根/字符深、复强1/2/纯核3/4保；M=o√q。极小离零盘：T*=16^(m0+m+q−d0−3)/[q(2^q+d1)]，非零低根≥e^−T*/2原根列发散，简e^(−4^q)/2亦足；超快贴0仍余。新[实际余类/全尾/解析费用](results/R267-appendix-actual-dyadic-residue-tail-column-recovery-and-analytic-cutoff-cost.md)给角色D²、联合真尾D^(3/2)恢复，D2^L；原标量S_L须扣同ρ实际尾θ=βDρ^−D或E_L=aL Mρρ^−1Rρ²，全部carry/借位保。当前p(F)Y解析圆周Mρ有明界，但有效S_L下界尚未付；Catalan同p混合系数≠实际次数系数。异块/未知闭根继续。
+原Haar旧逆/平滑/移根强图零、正根/字符深、复强1/2/纯核3/4保；Poisson M=o√q。非零低根≥e^−T*/2原根列发散保。新[定量奇头与极小δ同原列](results/R267-appendix-quantitative-odd-head-obstruction-and-ultrasmall-constant-root-column-divergence.md)：N=1+2^m(2d+1)，低Fhat的z p(Fhat)^2(bFhat+δz^v/βv)奇零数；有限Taylor真max≥√(A0/[8(N+1)])δ^−1/(4e)，显式δ*且任意复低根统一。辅助有限多项式圆周与真全纯σ分开；实际列D^−3/2βN及完整carry/cut费、Schur unit逆4^(2^q)e8M均付。允许移动参数充分t/(e·A)→∞，A=2^q+16^m0(d+1)N4+(d+1)log(q+d+2)+m0+m+q+log(t+2)。未覆盖慢δ且超快贴0的一般族；Catalan混合系数不当实际次数，继续新同源输入。
 
 
 [闭平方根的实际gauge分母](results/R12-appendix-regularized-gauge-square-root-actual-flat-denominator.md)已给明确P=RQ与Y，完整C自伴性把PT有界返回PH入原域；奇幂根的R/Q本身也须平坦。继续支付同一未知根的实际GR=RT+Q接口及全C自伴域。R143只有原二阶乘子的该接口，不能把头像反根直接识别为它，也不能把一般平坦源变成分母。

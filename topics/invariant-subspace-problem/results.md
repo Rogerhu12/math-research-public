@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [低头奇零点的定量阻碍与极小常数下的实际根列](results/R267-appendix-quantitative-odd-head-obstruction-and-ultrasmall-constant-root-column-divergence.md)：34e13c7；统一任意复低根的有限真 Taylor 下界、完整原列截断费用及移动充分区间 t/(e·A)→∞。
+
 - [β0 真奇均值首一 λ² 与精确十二列](results/R150-appendix-unit211-Phi-zero-beta-zero-true-odd-mean-monic-lambda-two-and-exact-twelve-column-model.md)：ce094e5；新已付 u 给真头 −32us²/J，完整 NV 同点恒等式及新 E3/NV 低次来源，保留整个 Q+2s² 曲线。
 
 - [Bv0 的 μ 参数首一 ξ 三次与完整 NV 接口](results/R150-appendix-unit211-W-b0-Bv-zero-mu-parameter-monic-xi-cubic-and-original-NV-interface.md)：1992286；两条原单位仿射消元、W3 显示首一头、保留真 E2 与完整 NV；固定权谱纤维至多三，不宣称全局有限。
