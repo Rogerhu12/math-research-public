@@ -399,3 +399,5 @@
 - [R957](R957-four-physical-moments-an-exact-axial-closure-and-the-remaining-closed-characteristic-equation.md)：GQRZ真径向弯曲的四个物理矩已付，两个全ruling/closed-characteristic范围条件及完整Cartesian逆逐式导出。有限正标量IFT严格闭合guu；残余整纵向函数和固定输入非线性收敛未付。
 
 - [R958](R958-the-closed-characteristic-parallel-transmits-the-fixed-cap-for-all-C2-exact-immersions.md)：对R956原真实闭特征parallel，用部分Legendre坐标、真实退化因子和径向四维频率能量证明任意C2精确场的固定帽传递唯一性。只排指定精确延拓，不把它升级为固定1e−6误差底或一般无解。
+
+- [R959](R959-a-positive-closed-ruled-band-donor-cancelling-the-entire-second-order-characteristic-function.md)：构造实际正速度闭球donor和嵌入闭中心线；全部二次closed-characteristic函数归为八真实多项式系数，由有限正控制连同光学/空间周期精确支付。原四矩相容的相位族三Gram统一Oε3，后续非线性/宏观尚欠。
