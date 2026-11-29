@@ -1,0 +1,677 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "created_at": "2026-11-29 20:08:32 UTC",
+  "first_logs_fetched_once_after_all_steps_naturally_completed": true,
+  "records": [
+    {
+      "key": "r906Actual177",
+      "run_id": 46299755145,
+      "official_jobs": {
+        "total_count": 1,
+        "jobs": [
+          {
+            "id": 141461716509,
+            "run_id": 46299755145,
+            "workflow_name": "R906 deep stationary band and full R895 active fields on the genuine R893 parent",
+            "head_branch": "main",
+            "run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/46299755145",
+            "run_attempt": 1,
+            "node_id": "CR_kwDOVt5L2s8AAAAg78Z-HQ",
+            "head_sha": "9e6b4ae61fc4a78ed076eb0d62da253d12773fa7",
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/jobs/141461716509",
+            "html_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46299755145/job/141461716509",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-11-29T19:14:18Z",
+            "started_at": "2026-11-29T19:14:21Z",
+            "completed_at": "2026-11-29T20:02:14Z",
+            "name": "research",
+            "steps": [
+              {
+                "name": "Set up job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 1,
+                "started_at": "2026-11-29T19:14:22Z",
+                "completed_at": "2026-11-29T19:14:23Z"
+              },
+              {
+                "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 2,
+                "started_at": "2026-11-29T19:14:23Z",
+                "completed_at": "2026-11-29T19:14:38Z"
+              },
+              {
+                "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 3,
+                "started_at": "2026-11-29T19:14:38Z",
+                "completed_at": "2026-11-29T19:14:45Z"
+              },
+              {
+                "name": "Prepare the pinned flat artifact uploader",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 4,
+                "started_at": "2026-11-29T19:14:45Z",
+                "completed_at": "2026-11-29T19:14:46Z"
+              },
+              {
+                "name": "Verify every bound Python source and transitive local import",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 5,
+                "started_at": "2026-11-29T19:14:46Z",
+                "completed_at": "2026-11-29T19:14:47Z"
+              },
+              {
+                "name": "Install the scientific request's exact runtime for the native receivers",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 6,
+                "started_at": "2026-11-29T19:14:47Z",
+                "completed_at": "2026-11-29T19:14:57Z"
+              },
+              {
+                "name": "Receive the verified compact from the completed R851 metadata job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 7,
+                "started_at": "2026-11-29T19:14:57Z",
+                "completed_at": "2026-11-29T19:15:01Z"
+              },
+              {
+                "name": "Receive the completed R858 and R859 parent operands and both full cost ledgers",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 8,
+                "started_at": "2026-11-29T19:15:01Z",
+                "completed_at": "2026-11-29T19:15:30Z"
+              },
+              {
+                "name": "Receive the complete R893 world and reopen its original R884 and R879 material sources",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 9,
+                "started_at": "2026-11-29T19:15:30Z",
+                "completed_at": "2026-11-29T19:19:29Z"
+              },
+              {
+                "name": "Measure both right-strip constructions on four full grids and solve all spatial columns",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 10,
+                "started_at": "2026-11-29T19:19:29Z",
+                "completed_at": "2026-11-29T20:00:57Z"
+              },
+              {
+                "name": "Preserve the native state, full ancestor archive, new operands and cost ledger",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 11,
+                "started_at": "2026-11-29T20:00:57Z",
+                "completed_at": "2026-11-29T20:02:10Z"
+              },
+              {
+                "name": "Preserve partial reception and administration on failure",
+                "status": "completed",
+                "conclusion": "skipped",
+                "number": 12,
+                "started_at": "2026-11-29T20:02:10Z",
+                "completed_at": "2026-11-29T20:02:10Z"
+              },
+              {
+                "name": "Retain every generated scientific operand if the full native upload failed",
+                "status": "completed",
+                "conclusion": "skipped",
+                "number": 13,
+                "started_at": "2026-11-29T20:02:10Z",
+                "completed_at": "2026-11-29T20:02:10Z"
+              },
+              {
+                "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 25,
+                "started_at": "2026-11-29T20:02:10Z",
+                "completed_at": "2026-11-29T20:02:10Z"
+              },
+              {
+                "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 26,
+                "started_at": "2026-11-29T20:02:10Z",
+                "completed_at": "2026-11-29T20:02:11Z"
+              },
+              {
+                "name": "Complete job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 27,
+                "started_at": "2026-11-29T20:02:11Z",
+                "completed_at": "2026-11-29T20:02:11Z"
+              }
+            ],
+            "check_run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/check-runs/141461716509",
+            "labels": [
+              "ubuntu-24.04"
+            ],
+            "runner_id": 1000014461,
+            "runner_name": "GitHub Actions 1000014461",
+            "runner_group_id": 0,
+            "runner_group_name": "GitHub Actions"
+          }
+        ]
+      },
+      "official_artifacts": {
+        "artifacts": [
+          {
+            "id": 15326269424,
+            "name": "visible-r906-R895-active-and-deeper-stationary-body-46299755145-1",
+            "size_in_bytes": 1935641063,
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15326269424",
+            "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15326269424/zip",
+            "expired": false,
+            "created_at": "2026-11-29T20:02:10Z",
+            "expires_at": "2026-12-29T20:00:58Z",
+            "updated_at": "2026-11-29T20:02:10Z",
+            "digest": "sha256:98c625fe77357e6db2657a7a12e9abf7bc2d82d3193468022dbc832c678f0a8b",
+            "workflow_run": {
+              "id": 46299755145,
+              "repository_id": 1457408986,
+              "head_repository_id": 1457408986,
+              "head_branch": "main",
+              "head_sha": "9e6b4ae61fc4a78ed076eb0d62da253d12773fa7"
+            }
+          }
+        ]
+      },
+      "first_complete_natural_log": {
+        "path": "computations/r906-actual177-complete-deeper-stationary-and-two-wing-return-20261129-first-complete-natural-log.log",
+        "blob": "7ee502a8f9febcd7d6163306fcecda3b65bec960",
+        "bytes": 403047,
+        "sha256": "e0cff769ac43473fd4b3c23e8d2dd38b39b388277424e42ab46cad594b588463"
+      },
+      "complete_literal_native": {
+        "path": "computations/r906-actual177-complete-deeper-stationary-and-two-wing-return-20261129.json",
+        "blob": "03c9a6fda76a4c9ceeb17a9ccf750d7cbac1664b",
+        "bytes": 5891,
+        "sha256": "8c050ce0cbfd19f1feb16bbb38d891a0f8549141fb1cbe8eb8cb65b7a46991be"
+      },
+      "actual_request": {
+        "path": "topics/visible-flex-new-mechanism/computations/request-r906-registered-R895-active-worlds-and-new-equatorial-band-20261129.json",
+        "blob": "71338881a340652cb97e0085996f4882004f41a0",
+        "bytes": 63663,
+        "sha256": "c2ee3f6fd2511121cdbb6eda3058c118814a39948d8045d27e8b3ca936dcf0ee"
+      }
+    },
+    {
+      "key": "r805EightMetadata",
+      "run_id": 46301891353,
+      "official_jobs": {
+        "total_count": 1,
+        "jobs": [
+          {
+            "id": 141468431422,
+            "run_id": 46301891353,
+            "workflow_name": "Receive the eight-accepted native phase change from the independently reopened R805 capsule",
+            "head_branch": "main",
+            "run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/46301891353",
+            "run_attempt": 1,
+            "node_id": "CR_kwDOVt5L2s8AAAAg8Cz0Pg",
+            "head_sha": "15634eef318e244e5e513a20b396bc70973a4834",
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/jobs/141468431422",
+            "html_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46301891353/job/141468431422",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-11-29T19:36:58Z",
+            "started_at": "2026-11-29T19:37:00Z",
+            "completed_at": "2026-11-29T20:01:18Z",
+            "name": "read-official-capsule",
+            "steps": [
+              {
+                "name": "Set up job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 1,
+                "started_at": "2026-11-29T19:37:01Z",
+                "completed_at": "2026-11-29T19:37:01Z"
+              },
+              {
+                "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 2,
+                "started_at": "2026-11-29T19:37:01Z",
+                "completed_at": "2026-11-29T19:37:03Z"
+              },
+              {
+                "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 3,
+                "started_at": "2026-11-29T19:37:03Z",
+                "completed_at": "2026-11-29T19:37:11Z"
+              },
+              {
+                "name": "Verify the new and inherited readers, both original reports and the complete 131-source request",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 4,
+                "started_at": "2026-11-29T19:37:11Z",
+                "completed_at": "2026-11-29T19:37:11Z"
+              },
+              {
+                "name": "Install the original native array decoder",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 5,
+                "started_at": "2026-11-29T19:37:11Z",
+                "completed_at": "2026-11-29T19:37:15Z"
+              },
+              {
+                "name": "Read all changed native payloads and verify the complete 40045-entry logical paid index",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 6,
+                "started_at": "2026-11-29T19:37:15Z",
+                "completed_at": "2026-11-29T20:01:11Z"
+              },
+              {
+                "name": "Preserve the real reads and every returned native fee document",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 7,
+                "started_at": "2026-11-29T20:01:11Z",
+                "completed_at": "2026-11-29T20:01:16Z"
+              },
+              {
+                "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 13,
+                "started_at": "2026-11-29T20:01:16Z",
+                "completed_at": "2026-11-29T20:01:16Z"
+              },
+              {
+                "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 14,
+                "started_at": "2026-11-29T20:01:16Z",
+                "completed_at": "2026-11-29T20:01:16Z"
+              },
+              {
+                "name": "Complete job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 15,
+                "started_at": "2026-11-29T20:01:16Z",
+                "completed_at": "2026-11-29T20:01:16Z"
+              }
+            ],
+            "check_run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/check-runs/141468431422",
+            "labels": [
+              "ubuntu-24.04"
+            ],
+            "runner_id": 1000014478,
+            "runner_name": "GitHub Actions 1000014478",
+            "runner_group_id": 0,
+            "runner_group_name": "GitHub Actions"
+          }
+        ]
+      },
+      "official_artifacts": {
+        "artifacts": [
+          {
+            "id": 15326993310,
+            "name": "visible-r805-131-eight-accepted-native-metadata-46301891353-1",
+            "size_in_bytes": 80364112,
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15326993310",
+            "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15326993310/zip",
+            "expired": false,
+            "created_at": "2026-11-29T20:01:16Z",
+            "expires_at": "2026-12-29T20:01:11Z",
+            "updated_at": "2026-11-29T20:01:16Z",
+            "digest": "sha256:353877c43b49761fc4a10e518d079ed613363537c5d94f02d0182c47357703d3",
+            "workflow_run": {
+              "id": 46301891353,
+              "repository_id": 1457408986,
+              "head_repository_id": 1457408986,
+              "head_branch": "main",
+              "head_sha": "15634eef318e244e5e513a20b396bc70973a4834"
+            }
+          }
+        ]
+      },
+      "first_complete_natural_log": {
+        "path": "computations/r805-actual131-eight-accepted-complete-original-metadata-20261129-first-complete-natural-log.log",
+        "blob": "bf4b38dc08352c5bbadcbcb7e8e2e1ecca3c5760",
+        "bytes": 32036,
+        "sha256": "ab2826ec5b71a49f9528d9342ccff87fd62ce0b6d9a128d0addb780bc627d708"
+      },
+      "complete_literal_native": {
+        "path": "computations/r805-actual131-eight-accepted-complete-original-metadata-20261129.json",
+        "blob": "7c8b7841ac92c591823ce6171719c97f4799a32f",
+        "bytes": 2091,
+        "sha256": "a3959ac8c584aac1dd7da387c7afed2f5fcba61a289a474ab32d55d4d82f913a"
+      },
+      "actual_request": null
+    },
+    {
+      "key": "r850PagedMetadata",
+      "run_id": 46303602644,
+      "official_jobs": {
+        "total_count": 1,
+        "jobs": [
+          {
+            "id": 141473836023,
+            "run_id": 46303602644,
+            "workflow_name": "Receive every R850-251 operand using its authenticated paged ZIP64 directory",
+            "head_branch": "main",
+            "run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/46303602644",
+            "run_attempt": 1,
+            "node_id": "CR_kwDOVt5L2s8AAAAg8H9r9w",
+            "head_sha": "17cb5e9cf4f2e153529c1f8bcb41c70e82475e24",
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/jobs/141473836023",
+            "html_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46303602644/job/141473836023",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-11-29T19:55:41Z",
+            "started_at": "2026-11-29T19:55:43Z",
+            "completed_at": "2026-11-29T20:05:59Z",
+            "name": "original",
+            "steps": [
+              {
+                "name": "Set up job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 1,
+                "started_at": "2026-11-29T19:55:43Z",
+                "completed_at": "2026-11-29T19:55:44Z"
+              },
+              {
+                "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 2,
+                "started_at": "2026-11-29T19:55:44Z",
+                "completed_at": "2026-11-29T19:55:45Z"
+              },
+              {
+                "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 3,
+                "started_at": "2026-11-29T19:55:45Z",
+                "completed_at": "2026-11-29T19:55:52Z"
+              },
+              {
+                "name": "Authenticate the original allocation and the administrative reader",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 4,
+                "started_at": "2026-11-29T19:55:52Z",
+                "completed_at": "2026-11-29T19:55:55Z"
+              },
+              {
+                "name": "Receive the entire archive and verify every member and nested native array",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 5,
+                "started_at": "2026-11-29T19:55:55Z",
+                "completed_at": "2026-11-29T20:05:31Z"
+              },
+              {
+                "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 6,
+                "started_at": "2026-11-29T20:05:31Z",
+                "completed_at": "2026-11-29T20:05:57Z"
+              },
+              {
+                "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 11,
+                "started_at": "2026-11-29T20:05:57Z",
+                "completed_at": "2026-11-29T20:05:57Z"
+              },
+              {
+                "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 12,
+                "started_at": "2026-11-29T20:05:57Z",
+                "completed_at": "2026-11-29T20:05:57Z"
+              },
+              {
+                "name": "Complete job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 13,
+                "started_at": "2026-11-29T20:05:57Z",
+                "completed_at": "2026-11-29T20:05:57Z"
+              }
+            ],
+            "check_run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/check-runs/141473836023",
+            "labels": [
+              "ubuntu-24.04"
+            ],
+            "runner_id": 1000014494,
+            "runner_name": "GitHub Actions 1000014494",
+            "runner_group_id": 0,
+            "runner_group_name": "GitHub Actions"
+          }
+        ]
+      },
+      "official_artifacts": {
+        "artifacts": [
+          {
+            "id": 15327626447,
+            "name": "r850-251-complete-material-metadata-46303602644-1",
+            "size_in_bytes": 360681756,
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15327626447",
+            "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15327626447/zip",
+            "expired": false,
+            "created_at": "2026-11-29T20:05:56Z",
+            "expires_at": "2026-12-29T20:05:31Z",
+            "updated_at": "2026-11-29T20:05:56Z",
+            "digest": "sha256:ee5d1d409a426f3a34e92d9a8b8f82803c53f13d42b17bea4bd635b5fe8daf6f",
+            "workflow_run": {
+              "id": 46303602644,
+              "repository_id": 1457408986,
+              "head_repository_id": 1457408986,
+              "head_branch": "main",
+              "head_sha": "17cb5e9cf4f2e153529c1f8bcb41c70e82475e24"
+            }
+          }
+        ]
+      },
+      "first_complete_natural_log": {
+        "path": "computations/r850-actual251-complete-material-operand-metadata-20261129-first-complete-natural-log.log",
+        "blob": "ccadf6c83bf13e17aa140d7767b32d1af67f248e",
+        "bytes": 33240,
+        "sha256": "01074f7cb9eac1adc41afedaecae61ca595dd449064c7290ff3b6d1b2134713f"
+      },
+      "complete_literal_native": {
+        "path": "computations/r850-actual251-complete-material-operand-metadata-20261129.json",
+        "blob": "a5cf410a4e95c6c409732c89bfb1b67cf44b3def",
+        "bytes": 3088,
+        "sha256": "451c825d663b2e117f4f3079bbf39f992fd3231f6a84d5d3f7525a8108fa0c6d"
+      },
+      "actual_request": null
+    },
+    {
+      "key": "r908Actual31",
+      "run_id": 46304177022,
+      "official_jobs": {
+        "total_count": 1,
+        "jobs": [
+          {
+            "id": 141475644178,
+            "run_id": 46304177022,
+            "workflow_name": "R908 four compensated seams in two complete isometric disks",
+            "head_branch": "main",
+            "run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/46304177022",
+            "run_attempt": 1,
+            "node_id": "CR_kwDOVt5L2s8AAAAg8JsDEg",
+            "head_sha": "0fecada7c1674153472a4ff77f514a6b02c616fb",
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/jobs/141475644178",
+            "html_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46304177022/job/141475644178",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-11-29T20:02:01Z",
+            "started_at": "2026-11-29T20:02:03Z",
+            "completed_at": "2026-11-29T20:04:57Z",
+            "name": "research",
+            "steps": [
+              {
+                "name": "Set up job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 1,
+                "started_at": "2026-11-29T20:02:04Z",
+                "completed_at": "2026-11-29T20:02:05Z"
+              },
+              {
+                "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 2,
+                "started_at": "2026-11-29T20:02:05Z",
+                "completed_at": "2026-11-29T20:02:19Z"
+              },
+              {
+                "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 3,
+                "started_at": "2026-11-29T20:02:19Z",
+                "completed_at": "2026-11-29T20:02:25Z"
+              },
+              {
+                "name": "Prepare the original artifact uploader and bind all administrative and scientific modules",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 4,
+                "started_at": "2026-11-29T20:02:25Z",
+                "completed_at": "2026-11-29T20:02:33Z"
+              },
+              {
+                "name": "Receive and authenticate all original R907 scientific operands",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 5,
+                "started_at": "2026-11-29T20:02:33Z",
+                "completed_at": "2026-11-29T20:02:35Z"
+              },
+              {
+                "name": "Measure every altered sector and its complete true physical boundary",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 6,
+                "started_at": "2026-11-29T20:02:35Z",
+                "completed_at": "2026-11-29T20:04:52Z"
+              },
+              {
+                "name": "Preserve all directed enclosures, original expenses, full checkpoint and remaining operand",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 7,
+                "started_at": "2026-11-29T20:04:52Z",
+                "completed_at": "2026-11-29T20:04:54Z"
+              },
+              {
+                "name": "Preserve partial administration on failed artifact handling",
+                "status": "completed",
+                "conclusion": "skipped",
+                "number": 8,
+                "started_at": "2026-11-29T20:04:54Z",
+                "completed_at": "2026-11-29T20:04:54Z"
+              },
+              {
+                "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 15,
+                "started_at": "2026-11-29T20:04:54Z",
+                "completed_at": "2026-11-29T20:04:54Z"
+              },
+              {
+                "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 16,
+                "started_at": "2026-11-29T20:04:54Z",
+                "completed_at": "2026-11-29T20:04:55Z"
+              },
+              {
+                "name": "Complete job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 17,
+                "started_at": "2026-11-29T20:04:55Z",
+                "completed_at": "2026-11-29T20:04:55Z"
+              }
+            ],
+            "check_run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/check-runs/141475644178",
+            "labels": [
+              "ubuntu-24.04"
+            ],
+            "runner_id": 1000014501,
+            "runner_name": "GitHub Actions 1000014501",
+            "runner_group_id": 0,
+            "runner_group_name": "GitHub Actions"
+          }
+        ]
+      },
+      "official_artifacts": {
+        "artifacts": [
+          {
+            "id": 15327621250,
+            "name": "visible-r908-complete-seams-46304177022-1",
+            "size_in_bytes": 7283136,
+            "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15327621250",
+            "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15327621250/zip",
+            "expired": false,
+            "created_at": "2026-11-29T20:04:54Z",
+            "expires_at": "2026-12-29T20:04:52Z",
+            "updated_at": "2026-11-29T20:04:54Z",
+            "digest": "sha256:c5501604215418ed0642461f9e77f83333c588fcc1b714babb8fbbf9c3238272",
+            "workflow_run": {
+              "id": 46304177022,
+              "repository_id": 1457408986,
+              "head_repository_id": 1457408986,
+              "head_branch": "main",
+              "head_sha": "0fecada7c1674153472a4ff77f514a6b02c616fb"
+            }
+          }
+        ]
+      },
+      "first_complete_natural_log": {
+        "path": "computations/r908-actual31-complete-four-characteristic-seams-and-registered-boundaries-20261129-first-complete-natural-log.log",
+        "blob": "8319490cb6af787a24bd6708b664ba04d40818e2",
+        "bytes": 347478,
+        "sha256": "84c86644ae918f51e4ed432d7ea21a4f60e45ac052408bb80977d1d5dc8d7214"
+      },
+      "complete_literal_native": {
+        "path": "computations/r908-actual31-complete-four-characteristic-seams-and-registered-boundaries-20261129.json",
+        "blob": "3642cdf381d768ce9b15417d56af5d074011caa8",
+        "bytes": 8202,
+        "sha256": "872f1fa236fe6d32cdef8913f9ebb78c44ed027927bc8886b96b41daa6bfd5dc"
+      },
+      "actual_request": {
+        "path": "computations/request-r908-four-independent-compensated-characteristics-20261129.json",
+        "blob": "cca2169194b763e19d62dec94645265e6e5ed158",
+        "bytes": 8651,
+        "sha256": "d06fd56838f5e320fd7a82b21a08406b862d6a59633a432875b37eb57f8aabf7"
+      }
+    }
+  ]
+}

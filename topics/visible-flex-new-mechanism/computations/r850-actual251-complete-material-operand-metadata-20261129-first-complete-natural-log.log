@@ -1,0 +1,342 @@
+﻿2026-11-29T19:55:43.7866113Z Current runner version: '2.338.2'
+2026-11-29T19:55:43.7896133Z ##[group]Runner Image Provisioner
+2026-11-29T19:55:43.7897169Z Hosted Compute Agent
+2026-11-29T19:55:43.7898119Z Version: 20261111.635
+2026-11-29T19:55:43.7899016Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-11-29T19:55:43.7900111Z Build Date: 2026-11-11T01:49:01Z
+2026-11-29T19:55:43.7900928Z Worker ID: {bc09d65b-cbf3-42bd-af68-6215d3cb5bc7}
+2026-11-29T19:55:43.7902184Z Region: eastus
+2026-11-29T19:55:43.7902909Z Cloud: Azure
+2026-11-29T19:55:43.7903589Z ##[endgroup]
+2026-11-29T19:55:43.7905439Z ##[group]Operating System
+2026-11-29T19:55:43.7906169Z Ubuntu
+2026-11-29T19:55:43.7906767Z 24.04.5
+2026-11-29T19:55:43.7907512Z LTS
+2026-11-29T19:55:43.7908340Z ##[endgroup]
+2026-11-29T19:55:43.7909125Z ##[group]Runner Image
+2026-11-29T19:55:43.7909848Z Image: ubuntu-24.04
+2026-11-29T19:55:43.7910577Z Version: 20261122.23.1
+2026-11-29T19:55:43.7912211Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261122.23/images/ubuntu/Ubuntu2404-Readme.md
+2026-11-29T19:55:43.7914274Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261122.23
+2026-11-29T19:55:43.7915489Z ##[endgroup]
+2026-11-29T19:55:43.7917002Z ##[group]GITHUB_TOKEN Permissions
+2026-11-29T19:55:43.7919573Z Actions: read
+2026-11-29T19:55:43.7920365Z Contents: read
+2026-11-29T19:55:43.7921036Z Metadata: read
+2026-11-29T19:55:43.7921746Z ##[endgroup]
+2026-11-29T19:55:43.7924226Z Secret source: Actions
+2026-11-29T19:55:43.7925393Z Cache mode: write
+2026-11-29T19:55:43.7926243Z Prepare workflow directory
+2026-11-29T19:55:43.8364782Z Prepare all required actions
+2026-11-29T19:55:43.8420131Z Getting action download info
+2026-11-29T19:55:44.0325466Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-11-29T19:55:44.1606354Z Download action repository 'actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-11-29T19:55:44.2846141Z Download action repository 'actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-11-29T19:55:44.5284809Z Complete job name: original
+2026-11-29T19:55:44.6037189Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+2026-11-29T19:55:44.6038255Z with:
+2026-11-29T19:55:44.6038640Z   fetch-depth: 1
+2026-11-29T19:55:44.6039029Z   filter: blob:none
+2026-11-29T19:55:44.6039442Z   persist-credentials: false
+2026-11-29T19:55:44.6039926Z   sparse-checkout-cone-mode: false
+2026-11-29T19:55:44.6046949Z   sparse-checkout: /topics/visible-flex-new-mechanism/scripts/r850_paged_original_large_central_directory.py
+/.github/workflows/visible-r850-251-all-original-material-operands-and-costs-20261129.yml
+/README.md
+/topics/visible-flex-new-mechanism/README.md
+/topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+/topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+/topics/visible-flex-new-mechanism/scripts/r802_receive_completed_cartesian.py
+/topics/visible-flex-new-mechanism/scripts/r760_completed_paid23_prefetch.py
+/topics/visible-flex-new-mechanism/scripts/r827_r829_complete_natural_records.py
+/topics/visible-flex-new-mechanism/scripts/r796_fast_verified_reusable_cartesian_archive.py
+/topics/visible-flex-new-mechanism/scripts/r827_complete_disk_failure_native_checkpoint.py
+/topics/visible-flex-new-mechanism/scripts/r827_r850_r852_complete_three_native_return_archives.py
+/topics/visible-flex-new-mechanism/computations/request-r850-authenticated-source-closure-and-original-545-leaf-state-20261129.json
+/topics/visible-flex-new-mechanism/computations/r850-actual251-complete-axial-material-native-and-unpaid-frontier-20261129.json
+/topics/visible-flex-new-mechanism/computations/r850-233-fourth-complete-native-material-checkpoint-20261129.json
+
+2026-11-29T19:55:44.6054320Z   repository: Rogerhu12/math-research-public
+2026-11-29T19:55:44.6057538Z   token: ***
+2026-11-29T19:55:44.6058221Z   ssh-strict: true
+2026-11-29T19:55:44.6058620Z   ssh-user: git
+2026-11-29T19:55:44.6058999Z   clean: true
+2026-11-29T19:55:44.6059366Z   fetch-tags: false
+2026-11-29T19:55:44.6059765Z   show-progress: true
+2026-11-29T19:55:44.6060181Z   lfs: false
+2026-11-29T19:55:44.6060550Z   submodules: false
+2026-11-29T19:55:44.6060942Z   set-safe-directory: true
+2026-11-29T19:55:44.6061385Z   allow-unsafe-pr-checkout: false
+2026-11-29T19:55:44.6062065Z env:
+2026-11-29T19:55:44.6062449Z   PYTHONDONTWRITEBYTECODE: 1
+2026-11-29T19:55:44.6062900Z   PYTHONUNBUFFERED: 1
+2026-11-29T19:55:44.6063299Z ##[endgroup]
+2026-11-29T19:55:44.8211899Z Syncing repository: Rogerhu12/math-research-public
+2026-11-29T19:55:44.8213662Z ##[group]Getting Git version info
+2026-11-29T19:55:44.8214456Z Working directory is '/home/runner/work/math-research-public/math-research-public'
+2026-11-29T19:55:44.8215481Z [command]/usr/bin/git version
+2026-11-29T19:55:44.8391510Z git version 2.56.1
+2026-11-29T19:55:44.8413115Z ##[endgroup]
+2026-11-29T19:55:44.8426421Z Temporarily overriding HOME='/home/runner/work/_temp/c0a86b03-5294-49b0-80bb-801fe9c7e720' before making global git config changes
+2026-11-29T19:55:44.8428241Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-29T19:55:44.8431397Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/math-research-public/math-research-public
+2026-11-29T19:55:44.8496756Z Deleting the contents of '/home/runner/work/math-research-public/math-research-public'
+2026-11-29T19:55:44.8502513Z ##[group]Initializing the repository
+2026-11-29T19:55:44.8506532Z [command]/usr/bin/git init /home/runner/work/math-research-public/math-research-public
+2026-11-29T19:55:44.8619565Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-11-29T19:55:44.8620773Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-11-29T19:55:44.8621745Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-11-29T19:55:44.8622384Z hint: call:
+2026-11-29T19:55:44.8622872Z hint:
+2026-11-29T19:55:44.8623582Z hint: 	git config --global init.defaultBranch <name>
+2026-11-29T19:55:44.8624365Z hint:
+2026-11-29T19:55:44.8625388Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-11-29T19:55:44.8626497Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-11-29T19:55:44.8627368Z hint:
+2026-11-29T19:55:44.8627861Z hint: 	git branch -m <name>
+2026-11-29T19:55:44.8628586Z hint:
+2026-11-29T19:55:44.8629350Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-11-29T19:55:44.8630846Z Initialized empty Git repository in /home/runner/work/math-research-public/math-research-public/.git/
+2026-11-29T19:55:44.8633140Z [command]/usr/bin/git remote add origin https://github.com/Rogerhu12/math-research-public
+2026-11-29T19:55:44.8683279Z ##[endgroup]
+2026-11-29T19:55:44.8684344Z ##[group]Disabling automatic garbage collection
+2026-11-29T19:55:44.8687268Z [command]/usr/bin/git config --local gc.auto 0
+2026-11-29T19:55:44.8733296Z ##[endgroup]
+2026-11-29T19:55:44.8734223Z ##[group]Setting up auth
+2026-11-29T19:55:44.8759548Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-29T19:55:44.8789626Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-29T19:55:44.9447663Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-29T19:55:44.9484857Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-29T19:55:44.9687282Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-29T19:55:44.9724810Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-29T19:55:44.9925293Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-11-29T19:55:44.9967403Z ##[endgroup]
+2026-11-29T19:55:44.9968356Z ##[group]Fetching the repository
+2026-11-29T19:55:44.9978399Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --filter=blob:none --depth=1 origin +17cb5e9cf4f2e153529c1f8bcb41c70e82475e24:refs/remotes/origin/main
+2026-11-29T19:55:45.4938420Z From https://github.com/Rogerhu12/math-research-public
+2026-11-29T19:55:45.4939938Z  * [new ref]         17cb5e9cf4f2e153529c1f8bcb41c70e82475e24 -> origin/main
+2026-11-29T19:55:45.4943819Z ##[endgroup]
+2026-11-29T19:55:45.4944935Z ##[group]Determining the checkout info
+2026-11-29T19:55:45.4946305Z ##[endgroup]
+2026-11-29T19:55:45.4947448Z ##[group]Setting up sparse checkout
+2026-11-29T19:55:45.4949180Z [command]/usr/bin/git config core.sparseCheckout true
+2026-11-29T19:55:45.4990054Z [command]/usr/bin/git rev-parse --git-path info/sparse-checkout
+2026-11-29T19:55:45.5021023Z .git/info/sparse-checkout
+2026-11-29T19:55:45.5027245Z ##[endgroup]
+2026-11-29T19:55:45.5028732Z ##[group]Checking out the ref
+2026-11-29T19:55:45.5032168Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-11-29T19:55:45.8220060Z Switched to a new branch 'main'
+2026-11-29T19:55:45.8229364Z branch 'main' set up to track 'origin/main'.
+2026-11-29T19:55:45.8243001Z ##[endgroup]
+2026-11-29T19:55:45.8291879Z [command]/usr/bin/git log -1 --format=%H
+2026-11-29T19:55:45.8322805Z 17cb5e9cf4f2e153529c1f8bcb41c70e82475e24
+2026-11-29T19:55:45.8331273Z ##[group]Removing auth
+2026-11-29T19:55:45.8334252Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-29T19:55:45.8368448Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-29T19:55:45.8698666Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-29T19:55:45.8730482Z http.https://github.com/.extraheader
+2026-11-29T19:55:45.8737101Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-11-29T19:55:45.8774344Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-29T19:55:45.9093011Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-29T19:55:45.9132931Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-29T19:55:45.9458935Z ##[endgroup]
+2026-11-29T19:55:45.9852152Z ##[group]Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+2026-11-29T19:55:45.9853494Z with:
+2026-11-29T19:55:45.9854166Z   python-version: 3.12.14
+2026-11-29T19:55:45.9854969Z   check-latest: false
+2026-11-29T19:55:45.9862340Z   token: ***
+2026-11-29T19:55:45.9863068Z   update-environment: true
+2026-11-29T19:55:45.9863904Z   allow-prereleases: false
+2026-11-29T19:55:45.9864722Z   freethreaded: false
+2026-11-29T19:55:45.9865453Z env:
+2026-11-29T19:55:45.9866134Z   PYTHONDONTWRITEBYTECODE: 1
+2026-11-29T19:55:45.9866984Z   PYTHONUNBUFFERED: 1
+2026-11-29T19:55:45.9867724Z ##[endgroup]
+2026-11-29T19:55:46.1415894Z ##[group]Installed versions
+2026-11-29T19:55:46.1429694Z Version 3.12.14 was not found in the local cache
+2026-11-29T19:55:46.1565156Z (node:2181) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-29T19:55:46.1569270Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-29T19:55:46.6537405Z Version 3.12.14 is available for downloading
+2026-11-29T19:55:46.6541010Z Download from "https://github.com/actions/python-versions/releases/download/3.12.14-31661455385/python-3.12.14-linux-24.04-x64.tar.gz"
+2026-11-29T19:55:47.3553710Z Extract downloaded archive
+2026-11-29T19:55:47.3683186Z [command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/14999853-3bad-4f78-b6fc-3c8763051bcd -f /home/runner/work/_temp/25cf38cb-c5f6-4549-93be-1bc06e455b27
+2026-11-29T19:55:49.0265999Z Execute installation script
+2026-11-29T19:55:49.0366815Z Check if Python hostedtoolcache folder exist...
+2026-11-29T19:55:49.0367589Z Create Python 3.12.14 folder
+2026-11-29T19:55:49.0379555Z Copy Python binaries to hostedtoolcache folder
+2026-11-29T19:55:49.4113016Z Create additional symlinks (Required for the UsePythonVersion Azure Pipelines task and the setup-python GitHub Action)
+2026-11-29T19:55:49.4149884Z Upgrading pip...
+2026-11-29T19:55:50.8824379Z Collecting pip
+2026-11-29T19:55:50.9579332Z Downloading pip-26.3-py3-none-any.whl.metadata (4.6 kB)
+2026-11-29T19:55:50.9807472Z Downloading pip-26.3-py3-none-any.whl (2.0 MB)
+2026-11-29T19:55:51.0921204Z ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 27.4 MB/s eta 0:00:00
+2026-11-29T19:55:51.0921635Z 
+2026-11-29T19:55:51.1074885Z Installing collected packages: pip
+2026-11-29T19:55:51.1075354Z Attempting uninstall: pip
+2026-11-29T19:55:51.1092086Z Found existing installation: pip 25.0.1
+2026-11-29T19:55:51.1341132Z Uninstalling pip-25.0.1:
+2026-11-29T19:55:51.1384142Z Successfully uninstalled pip-25.0.1
+2026-11-29T19:55:52.2595128Z Successfully installed pip-26.3
+2026-11-29T19:55:52.3044108Z Create complete file
+2026-11-29T19:55:52.3078605Z Successfully set up CPython (3.12.14)
+2026-11-29T19:55:52.3079215Z ##[endgroup]
+2026-11-29T19:55:52.4181899Z ##[group]Run mkdir -p administrative-input
+2026-11-29T19:55:52.4182289Z [36;1mmkdir -p administrative-input[0m
+2026-11-29T19:55:52.4182799Z [36;1mecho '{"run":46292258687,"job":141438267343,"artifact":15325137943,"scientific_evaluations":0}' > administrative-input/allocation.json[0m
+2026-11-29T19:55:52.4183316Z [36;1msha256sum --check --strict <<'PINS'[0m
+2026-11-29T19:55:52.4183913Z [36;1m4df8926097eb7d85f7520b29ae1f310240f62138983829ecf62565889e6162e7  topics/visible-flex-new-mechanism/scripts/r850_paged_original_large_central_directory.py[0m
+2026-11-29T19:55:52.4184836Z [36;1mcbb933a4327fa298f7647050c4e1a8c48cd81a8ea367ffbff627060d2cc07bd6  .github/workflows/visible-r850-251-all-original-material-operands-and-costs-20261129.yml[0m
+2026-11-29T19:55:52.4185656Z [36;1m6fcf6c8f2a10c5e7eb9fa608e8ecb36352182b81be88dfdc903e2eeff2237f96  topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py[0m
+2026-11-29T19:55:52.4186517Z [36;1mf30e44f1a9bc5917dfb0afd8f9549e4152bb77c80fb34f11215270d5bef947a9  topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py[0m
+2026-11-29T19:55:52.4187352Z [36;1m3c83afa9798eb94f9b7ae40ca4ab1b73962f53b2845ee1a9793ee8dcb229d89a  topics/visible-flex-new-mechanism/scripts/r802_receive_completed_cartesian.py[0m
+2026-11-29T19:55:52.4188378Z [36;1m76d0f476c75480f24f55f858448416161150389cc5e6c881fa962764a804ef69  topics/visible-flex-new-mechanism/scripts/r760_completed_paid23_prefetch.py[0m
+2026-11-29T19:55:52.4189176Z [36;1m323176b7db3ab561e7fe259ee0543cc3fd00fe4076509399a0679654f189d3e4  topics/visible-flex-new-mechanism/scripts/r827_r829_complete_natural_records.py[0m
+2026-11-29T19:55:52.4190029Z [36;1m28768bdfa553246a08d7b40f578cc2abf6ccaadf68bce7d484dc22b92d39817a  topics/visible-flex-new-mechanism/scripts/r796_fast_verified_reusable_cartesian_archive.py[0m
+2026-11-29T19:55:52.4190906Z [36;1mfbdb8c89f4d8dda4f6fac75028888927a15293635ef72c2213470f3e85a03f74  topics/visible-flex-new-mechanism/scripts/r827_complete_disk_failure_native_checkpoint.py[0m
+2026-11-29T19:55:52.4191801Z [36;1mbb134963b616e60db27cd4983b05987d00b065d153e911e59e06147fe2ce39e8  topics/visible-flex-new-mechanism/scripts/r827_r850_r852_complete_three_native_return_archives.py[0m
+2026-11-29T19:55:52.4192866Z [36;1m048bbee0936737405944e6ecfaa4bba044044c60acdfccb40996a35c2ee32c9a  topics/visible-flex-new-mechanism/computations/request-r850-authenticated-source-closure-and-original-545-leaf-state-20261129.json[0m
+2026-11-29T19:55:52.4194253Z [36;1m87f3b8c26a6611c651c44f48c20d9c3dc92b0619e271c4e3ceb636df06056807  topics/visible-flex-new-mechanism/computations/r850-actual251-complete-axial-material-native-and-unpaid-frontier-20261129.json[0m
+2026-11-29T19:55:52.4195345Z [36;1m1f0952107c006d3c2698adc62c37efea7a4b6cc1cbe1d0f249406e9c41472963  topics/visible-flex-new-mechanism/computations/r850-233-fourth-complete-native-material-checkpoint-20261129.json[0m
+2026-11-29T19:55:52.4195954Z [36;1mPINS[0m
+2026-11-29T19:55:52.4196310Z [36;1mpython -m pip install --disable-pip-version-check --no-cache-dir --only-binary=:all: numpy==2.3.5[0m
+2026-11-29T19:55:52.4240699Z shell: /usr/bin/bash -e {0}
+2026-11-29T19:55:52.4240938Z env:
+2026-11-29T19:55:52.4241110Z   PYTHONDONTWRITEBYTECODE: 1
+2026-11-29T19:55:52.4241321Z   PYTHONUNBUFFERED: 1
+2026-11-29T19:55:52.4241575Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.14/x64
+2026-11-29T19:55:52.4241943Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib/pkgconfig
+2026-11-29T19:55:52.4242286Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+2026-11-29T19:55:52.4242587Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+2026-11-29T19:55:52.4242880Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+2026-11-29T19:55:52.4243188Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib
+2026-11-29T19:55:52.4243455Z ##[endgroup]
+2026-11-29T19:55:52.4844195Z topics/visible-flex-new-mechanism/scripts/r850_paged_original_large_central_directory.py: OK
+2026-11-29T19:55:52.4845424Z .github/workflows/visible-r850-251-all-original-material-operands-and-costs-20261129.yml: OK
+2026-11-29T19:55:52.4846178Z topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py: OK
+2026-11-29T19:55:52.4846841Z topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py: OK
+2026-11-29T19:55:52.4847592Z topics/visible-flex-new-mechanism/scripts/r802_receive_completed_cartesian.py: OK
+2026-11-29T19:55:52.4848439Z topics/visible-flex-new-mechanism/scripts/r760_completed_paid23_prefetch.py: OK
+2026-11-29T19:55:52.4849145Z topics/visible-flex-new-mechanism/scripts/r827_r829_complete_natural_records.py: OK
+2026-11-29T19:55:52.4849700Z topics/visible-flex-new-mechanism/scripts/r796_fast_verified_reusable_cartesian_archive.py: OK
+2026-11-29T19:55:52.4850346Z topics/visible-flex-new-mechanism/scripts/r827_complete_disk_failure_native_checkpoint.py: OK
+2026-11-29T19:55:52.4850916Z topics/visible-flex-new-mechanism/scripts/r827_r850_r852_complete_three_native_return_archives.py: OK
+2026-11-29T19:55:52.4851643Z topics/visible-flex-new-mechanism/computations/request-r850-authenticated-source-closure-and-original-545-leaf-state-20261129.json: OK
+2026-11-29T19:55:52.4852481Z topics/visible-flex-new-mechanism/computations/r850-actual251-complete-axial-material-native-and-unpaid-frontier-20261129.json: OK
+2026-11-29T19:55:52.4853198Z topics/visible-flex-new-mechanism/computations/r850-233-fourth-complete-native-material-checkpoint-20261129.json: OK
+2026-11-29T19:55:53.4126344Z Collecting numpy==2.3.5
+2026-11-29T19:55:53.4983889Z   Downloading numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+2026-11-29T19:55:53.5502105Z Downloading numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.6 MB)
+2026-11-29T19:55:53.6824369Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.6/16.6 MB 158.0 MB/s  0:00:00
+2026-11-29T19:55:53.7702706Z Installing collected packages: numpy
+2026-11-29T19:55:55.3676370Z Successfully installed numpy-2.3.5
+2026-11-29T19:55:55.4198995Z ##[group]Run python topics/visible-flex-new-mechanism/scripts/r850_paged_original_large_central_directory.py --case 850 --out complete-material-metadata
+2026-11-29T19:55:55.4199889Z [36;1mpython topics/visible-flex-new-mechanism/scripts/r850_paged_original_large_central_directory.py --case 850 --out complete-material-metadata[0m
+2026-11-29T19:55:55.4238417Z shell: /usr/bin/bash -e {0}
+2026-11-29T19:55:55.4238624Z env:
+2026-11-29T19:55:55.4238799Z   PYTHONDONTWRITEBYTECODE: 1
+2026-11-29T19:55:55.4239011Z   PYTHONUNBUFFERED: 1
+2026-11-29T19:55:55.4239242Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.14/x64
+2026-11-29T19:55:55.4239587Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib/pkgconfig
+2026-11-29T19:55:55.4239918Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+2026-11-29T19:55:55.4240215Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+2026-11-29T19:55:55.4240521Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+2026-11-29T19:55:55.4240865Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib
+2026-11-29T19:55:55.4242843Z   GH_TOKEN: ***
+2026-11-29T19:55:55.4243029Z ##[endgroup]
+2026-11-29T19:55:56.8896253Z COMPLETED_ARCHIVE_TRANSPORT {"administrative_seconds":1.0539765259999996,"bytes":1511,"full_zip_sha256":"8fb54b8ff11a33bca7b74edff71ca1c9324911bfbc80996e1f482cbd77fb169a","measured_disk_capacity":{"free_bytes":90068111360,"required_new_bytes":1511,"reserve_bytes":2147483648},"old_log_requests":0,"provider":{"artifact_id":15326008606,"bytes":1511,"completed_at":"2026-11-29T19:37:16Z","conclusion":"failure","head_sha":"15634eef318e244e5e513a20b396bc70973a4834","job_id":141468431341,"official_digest":"sha256:8fb54b8ff11a33bca7b74edff71ca1c9324911bfbc80996e1f482cbd77fb169a","run_id":46301891367},"ranges":1,"scientific_evaluations":0,"signed_address_acquisitions":1,"strong_etag":"\"0x8DF4E502B4CDDFD\""}
+2026-11-29T20:05:31.4612574Z COMPLETE_MATERIAL_OPERANDS {"accepted":0,"all_leaves":683,"appendices":{"all-file-sha256.json":{"bytes":111618671,"sha256":"5d1dca61dedfc3ac6a324878d7461ace43bde24ffd823c4048f15be4b58dcd40"},"all-paid-native-headers.json":{"bytes":263949715,"sha256":"f092323306afcc29f7f9c9caf70a7702761e5570ce0ec2469898ff9e8faa1de2"},"complete-cost-groups.json":{"bytes":81324,"sha256":"65066dad435a60c0da50f62a4daf3fa2908df7bd413bab2d75501cd2f85671f4"},"complete-zip-central-directory.json":{"bytes":114315494,"sha256":"40936aafd0578dd54e844e8dfb8062a006cab5f71253c492ad817ba4ffef9db3"},"new-deferred-and-failed-transactions.json":{"bytes":3,"sha256":"37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"}},"current":{"dtype":"<f8","sha256":"cc109f74a59a93bfa4540add68325c1b5ce26fe1c151e2535dfed7bcb7d1edd0","shape":[3851]},"exact_next":{"key":[1.0,5,1,"validation",2,{"dtype":"<f8","sha256":"59522378f58102563e8f9942a1c2d8d19e6500b94a70daa72aed196ba69c8384","shape":[3270]},450,456,440,463,3269,3270],"kind":"r829_changed_rows_of_one_true_control_interval","run":"46292258687-1"},"expanded_bytes":51245496168,"native_paid":485585,"native_roots":{"continuation.json":{"bytes":635820,"sha256":"25f8383484e8d554366d52aeef0191be6964e6f1b583227cd44386861f1cb63c"},"cost.jsonl":{"bytes":472914056,"sha256":"29b1de855c1c830884afb4be68b5666a97e59d374085c31108efa7cf54d88c7b"},"input-identity.json":{"bytes":15998,"sha256":"2566e8ecf99925d4c85733a1e6e6f22d77642bd2f63779c607d9cac7e2326e17"},"original-parent-costs-and-independent-frontiers.json":{"bytes":2009,"sha256":"e5dc3f17e84fd55bbb964dfa9362f0ee694147f4f96e099eca337f7e237f52ac"},"terminal.json":{"bytes":33542,"sha256":"87f3b8c26a6611c651c44f48c20d9c3dc92b0619e271c4e3ceb636df06056807"}},"new_leaves":138,"new_paid":112028,"open_at_eof":[],"printed":{"bytes":33542,"sha256":"87f3b8c26a6611c651c44f48c20d9c3dc92b0619e271c4e3ceb636df06056807"},"provider_member":{"bytes":12727,"sha256":"96f0609d14d3f98f7557ba3c89847e92df27b21d2d836a38685b6de40ec5429e"},"scientific_evaluations":0,"source":{"artifact_bytes":49528254413,"artifact_id":15325137943,"artifact_sha256":"d2c10e855a92472f61f552f66923374b8ffb5a04059531e0438b3a2b45ef3f85","expected_conclusion":"success","head_sha":"09e1155452393dad184d4fca3343f6a0d82a44a6","job_id":141438267343,"naturally_completed_at":"2026-11-29T19:10:42Z","run_id":46292258687},"source_request":{"bytes":53767,"sha256":"048bbee0936737405944e6ecfaa4bba044044c60acdfccb40996a35c2ee32c9a"},"terminal_deferred":[],"total_files":485737,"whole":{"additional_attempts":0,"bytes":49528254413,"directory_bytes":107634586,"directory_ranges":103,"local_zip_bytes":0,"maximum_range":33554432,"ordered_full_zip_passes":1,"receive_hash_and_extract_seconds":552.897549011,"sha256":"d2c10e855a92472f61f552f66923374b8ffb5a04059531e0438b3a2b45ef3f85","strong_etag":"\"0x8DF4E4C6EC01F9C\"","successful_ranges":1477,"verified_directory":{"bytes":100720940,"entries":485737,"maximum_logical_page":4194304,"pages":25,"sha256":"2707db8adaca4a73e1ea702215f294fa3f7f42d6c29fba4aa849dcaee80dea39","start":49427533375,"zip64_record_payload_bytes":44},"workers":8}}
+2026-11-29T20:05:31.5585693Z ##[group]Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+2026-11-29T20:05:31.5586038Z with:
+2026-11-29T20:05:31.5586266Z   name: r850-251-complete-material-metadata-46303602644-1
+2026-11-29T20:05:31.5586596Z   path: administrative-input/
+complete-material-metadata/
+
+2026-11-29T20:05:31.5586878Z   include-hidden-files: true
+2026-11-29T20:05:31.5587105Z   retention-days: 30
+2026-11-29T20:05:31.5587296Z   if-no-files-found: error
+2026-11-29T20:05:31.5587489Z   compression-level: 6
+2026-11-29T20:05:31.5587668Z   overwrite: false
+2026-11-29T20:05:31.5587838Z env:
+2026-11-29T20:05:31.5588168Z   PYTHONDONTWRITEBYTECODE: 1
+2026-11-29T20:05:31.5588375Z   PYTHONUNBUFFERED: 1
+2026-11-29T20:05:31.5588625Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.14/x64
+2026-11-29T20:05:31.5588979Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib/pkgconfig
+2026-11-29T20:05:31.5589325Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+2026-11-29T20:05:31.5589677Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+2026-11-29T20:05:31.5590018Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+2026-11-29T20:05:31.5590330Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib
+2026-11-29T20:05:31.5590594Z ##[endgroup]
+2026-11-29T20:05:31.6942378Z (node:2433) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-29T20:05:31.6943348Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-29T20:05:31.7369022Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-11-29T20:05:31.7370402Z The least common ancestor is /home/runner/work/math-research-public/math-research-public. This will be the root directory of the artifact
+2026-11-29T20:05:31.7371289Z With the provided path, there will be 162 files uploaded
+2026-11-29T20:05:31.7371931Z Artifact name is valid!
+2026-11-29T20:05:31.7372233Z Root directory input is valid!
+2026-11-29T20:05:31.9764862Z Beginning upload of artifact content to blob storage
+2026-11-29T20:05:32.4482163Z (node:2433) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-11-29T20:05:32.6102800Z Uploaded bytes 8388608
+2026-11-29T20:05:33.1194555Z Uploaded bytes 16777216
+2026-11-29T20:05:33.4306441Z Uploaded bytes 25165824
+2026-11-29T20:05:33.9421836Z Uploaded bytes 33554432
+2026-11-29T20:05:34.3870181Z Uploaded bytes 41943040
+2026-11-29T20:05:34.9168403Z Uploaded bytes 50331648
+2026-11-29T20:05:35.4153802Z Uploaded bytes 58720256
+2026-11-29T20:05:35.9604265Z Uploaded bytes 67108864
+2026-11-29T20:05:36.4880670Z Uploaded bytes 75497472
+2026-11-29T20:05:36.9925010Z Uploaded bytes 83886080
+2026-11-29T20:05:37.5275267Z Uploaded bytes 92274688
+2026-11-29T20:05:38.0230822Z Uploaded bytes 100663296
+2026-11-29T20:05:38.6398702Z Uploaded bytes 109051904
+2026-11-29T20:05:39.3476660Z Uploaded bytes 117440512
+2026-11-29T20:05:40.0881891Z Uploaded bytes 125829120
+2026-11-29T20:05:40.8673247Z Uploaded bytes 134217728
+2026-11-29T20:05:41.5836799Z Uploaded bytes 142606336
+2026-11-29T20:05:42.1594034Z Uploaded bytes 150994944
+2026-11-29T20:05:42.9547558Z Uploaded bytes 159383552
+2026-11-29T20:05:43.5466553Z Uploaded bytes 167772160
+2026-11-29T20:05:44.0304635Z Uploaded bytes 176160768
+2026-11-29T20:05:44.5233350Z Uploaded bytes 184549376
+2026-11-29T20:05:45.3185253Z Uploaded bytes 192937984
+2026-11-29T20:05:46.0992103Z Uploaded bytes 201326592
+2026-11-29T20:05:46.6086430Z Uploaded bytes 209715200
+2026-11-29T20:05:47.1346268Z Uploaded bytes 218103808
+2026-11-29T20:05:47.5938695Z Uploaded bytes 226492416
+2026-11-29T20:05:48.0518690Z Uploaded bytes 234881024
+2026-11-29T20:05:48.5186453Z Uploaded bytes 243269632
+2026-11-29T20:05:48.9992286Z Uploaded bytes 251658240
+2026-11-29T20:05:49.6695106Z Uploaded bytes 260046848
+2026-11-29T20:05:50.3893285Z Uploaded bytes 268435456
+2026-11-29T20:05:51.0771421Z Uploaded bytes 276824064
+2026-11-29T20:05:51.5264093Z Uploaded bytes 285212672
+2026-11-29T20:05:51.9520547Z Uploaded bytes 293601280
+2026-11-29T20:05:52.3870017Z Uploaded bytes 301989888
+2026-11-29T20:05:52.8394175Z Uploaded bytes 310378496
+2026-11-29T20:05:53.3803232Z Uploaded bytes 318767104
+2026-11-29T20:05:53.9080656Z Uploaded bytes 327155712
+2026-11-29T20:05:54.6321137Z Uploaded bytes 335544320
+2026-11-29T20:05:55.3428486Z Uploaded bytes 343932928
+2026-11-29T20:05:56.0743225Z Uploaded bytes 352321536
+2026-11-29T20:05:56.6969353Z Uploaded bytes 360681756
+2026-11-29T20:05:56.7144775Z Finished uploading artifact content to blob storage!
+2026-11-29T20:05:56.7147517Z SHA256 digest of uploaded artifact zip is ee5d1d409a426f3a34e92d9a8b8f82803c53f13d42b17bea4bd635b5fe8daf6f
+2026-11-29T20:05:56.7149451Z Finalizing artifact upload
+2026-11-29T20:05:57.0350693Z Artifact r850-251-complete-material-metadata-46303602644-1.zip successfully finalized. Artifact ID 15327626447
+2026-11-29T20:05:57.0351795Z Artifact r850-251-complete-material-metadata-46303602644-1 has been successfully uploaded! Final size is 360681756 bytes. Artifact ID is 15327626447
+2026-11-29T20:05:57.0357168Z Artifact download URL: https://github.com/Rogerhu12/math-research-public/actions/runs/46303602644/artifacts/15327626447
+2026-11-29T20:05:57.0606749Z Post job cleanup.
+2026-11-29T20:05:57.1607601Z (node:2456) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-29T20:05:57.1608748Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-29T20:05:57.1785569Z Post job cleanup.
+2026-11-29T20:05:57.2543969Z [command]/usr/bin/git version
+2026-11-29T20:05:57.2588831Z git version 2.56.1
+2026-11-29T20:05:57.2618530Z Temporarily overriding HOME='/home/runner/work/_temp/4de0a7b8-9b1d-4717-bbe1-92cacaad3fe7' before making global git config changes
+2026-11-29T20:05:57.2619710Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-29T20:05:57.2624292Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/math-research-public/math-research-public
+2026-11-29T20:05:57.2666666Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-29T20:05:57.2725365Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-29T20:05:57.3138430Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-29T20:05:57.3203476Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-29T20:05:57.3698919Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-29T20:05:57.3746623Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-29T20:05:57.4232824Z Cleaning up orphan processes
+2026-11-29T20:05:57.4549858Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065, actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
