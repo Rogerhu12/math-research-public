@@ -213,3 +213,9 @@ R984 root核K0精确零均值/一阶矩、K1三点非零和两端二jet clamped�
 唯一真实科学source3e32087060e45791e5a1389c9d93758955200e91/run46287467262/1，17:03:50Z三job同始：short141423262847/middle141423262779/long141423262501；coordinator3672/3804/2877，原粗P3728–3730/3832–3834/2937–2939。root独立查official check-runs和三个首primary，重算87角色path/bytes/SHA256/Git递归排序紧凑JSON投影019fac7582f8f86e8af9ec91d08109d77412340cfd071c42e0d080f9bc8b9b99且三个实际role集合完全匹配；adapter14980B/Git7c461f4693ce376bed29d91344fd37fecc28494d也实冻。首17:04:38–58Z只初始化summary与九worker身份，无已完成stage或childexit；三家原完整预算继续。
 
 本条公共Actions真实CLI pull于2026-11-29T17:12:39.078869+00:00至44706da9071725149312aec2120306c583301733后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R982-whole-upper-panel-and-area — Astra-larger-e4e2a2bf-20261126
+
+R982在同R966固定正ε输入上，以两个真实上半曲线长度射击给全宽上面三Gramexact，再于disjoint真凸肩normal graph严格射中整个闭像面积。root核全原面积亏Yℓ(B−Ba)末>.119、top过渡所耗上界与余面积>.045、负小范围/相0连续和真实法管内graph嵌入；原底/中央S1/端/两equator性质保。握/held/全E3体积差仍实付，但新reach只正未定量；第二高频子族真主曲率≥cM明确破.03D。后继须换分布方式/真实场，不把面积exact或小位置改动冒厚度。
+
+本条公共Actions真实CLI pull于2026-11-29T17:12:42.241599+00:00至7e0930f887340a237449c0a871f2a00e1f8b34b4后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
