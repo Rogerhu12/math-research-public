@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-entire-zero-leaf-exclusion-3280-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-all-kernel-finite-support-3285-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -190,7 +190,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 
 [全W原必要权P164](results/R150-appendix-unit211-W-entire-original-native-NSPS-necessary-weight-curve.md)双度97/123、总164，仅必要；[H265整曲线有限环境](results/R150-appendix-unit211-W-entire-H265-finite-weight-intersection-and-original-environment.md)用不可约总30及真模余式付不整除，权长≤4920、均值≤29520、当前七坐标≤59040。完整重数/几何局部化范围与[H265方向](results/R150-appendix-unit211-W-first-head-entire-curve-projective-direction-and-generic-uniqueness.md)的无穷/重根均保，不判空。
 
-W旧界≤616824、b0≤23088、两NV头/µ0/hatBN单位、HN0真4/44/固定核心≤2保。e207撤，JN C29/≤174及edaf/fea786/38abb4整尾冻（无整体基/目标/cover/域）。真六基/21Gram/J=I12+8jets+9余保；原11H给同点E(Z)=0，四特殊Z的位置≤2保。新[七系数与旧rankdrop准确理想](results/R150-appendix-unit211-geometric-sextic-coefficient-ideal-and-original-quadric-rankdrop.md)：固定旧J2逆、首一递推及21×20双分裂给(e0…e6)=I10(Cg)=I10(M_old)，保全部厚度。完整P4旧Z纯二维/局部CM/无嵌入素，χ=23n²−179n+456、degree46；非仅旧P±两线。E整零恰旧Z，其外零点≤6；双点层非平坦交集仍开，不强加全系数0，续同点P/N/mean。
+W旧≤616824/b0≤23088、µ等unit/HN0真4/44，e207撤及JN/edaf/fea786/38abb4尾冻保档。真J=I12+8jets+9余、七系数旧rankdrop理想/degree46保。新[全局双次及完整左核有限Z](results/R150-appendix-unit211-global-bidegree-nine-six-and-all-kernel-finite-zero-support.md)：ρhom=g4^10ρmonic，余六次F=g4^9Emonic具(9,6)双次；秩r的11−r左核经固定B逆给独立六次，共同零方案长度≤r−4。当前p/q图无基点且像五次，r只9/10，整降秩Z≤5、一般≤6；不留整条Z纤维。每rank图Δ逆和全(r+1)子式保厚度，6c g E_h=−hH−6hC(a+cw)给原来源。只数固定活动支撑的Z位置，不计权/尺度，不强加全部E系数零；续同点P/N/mean。
 
 原qF、六Gram、q3/r2/R6、全部个别N/P/NV须同点返回。Bi/H411/L1/A143/几何D/旧C13、未付一次头及e方向k+3仍不为单位；旧NS-NV投影、全部首项零、8222/7168/旧十二原行准确失败保本次完整快照，9105未执行不重派。不把首一S³环境作纯权三点界。
 

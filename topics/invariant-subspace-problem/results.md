@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜几何余六次的(9,6)规范与全部左核有限位置。** [完整证明](results/R150-appendix-unit211-global-bidegree-nine-six-and-all-kernel-finite-zero-support.md)：真实束体积付ρhom与首一基的准确尺度；固定原平方矩阵逆使每个左核产生独立六次，共同零方案长≤r−4。当前unit211无基点五次像令r仅9/10，降秩支Z长≤5、一般≤6；原11H与全秩子式给普通标签，保scheme厚度和全部P/N。
+
 - **2026-11-29｜零点恰有一个邻点的整原支全闭。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-entire-zero-leaf-exclusion.md)：完整原mean与同三根恢复保两isotropic分支；原节点偏导给全部首一余式，两个普通正乘消元身份产生E6/F7，全度保留的mod5 Euclid证书排复公共根。F0/奇线/非零nilpotent三支及∞全覆盖；故剩余五点Gram图最小度≥2，degree2/3/4继续。
 
 - **2026-11-29｜全部正常矩的严格临界型与真实有限/紧逆列。** [完整证明](results/R230-appendix-all-normal-scalar-moment-critical-type-and-termwise-inverse-calculus.md)：正常泛函dyadic返还给全大半径log⁴ᐟ³正有限型；核正固定A>500W已足。原实际固定逆来源、有限正常列及固定紧运输保真实Ran条件后，同dyadic逆项费/n⁴趋无穷；不预造湮灭向量、无限非紧运输或非逐项闭演算。
