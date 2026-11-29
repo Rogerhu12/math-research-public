@@ -86,8 +86,13 @@ if(typeof require!=="undefined"&&require.main===module){
  if(!old){console.log(JSON.stringify(certificate()));}
  else {
   const bytes=fs.readFileSync(old),cap=certificate(JSON.parse(bytes)),sha=b=>crypto.createHash("sha256").update(b).digest("hex");
+  const p=require("node:path"),r25=fs.readFileSync(p.join(__dirname,"..","notes","2026-11-09-db6f-prefix-m12-segment-ball-budget.json"));
+  const ledger=JSON.parse(r25),radiusSource=sha(r25);
+  if(radiusSource!=="f08875b25cc46328e0c04171fdbf7f50b802dac6951381e4fb2c64d5839c483c"||
+     ledger.complete_all_phase_ball_radius_upper.exact!==cap.r25_whole_original_radius||
+     !ledger.inputs.some(q=>q.sha256===cap.original_meta))throw Error("Different R25 whole-map radius ledger");
   const data={schema:"actual-R349-complete-lower-placement-and-later-cut-box-v1",...cap,
-   earlier_source_receipt:sha(bytes),certificate_sha:sha(fs.readFileSync(__filename))};
+   earlier_source_receipt:sha(bytes),r25_position_ledger:radiusSource,certificate_sha:sha(fs.readFileSync(__filename))};
   if(out)fs.writeFileSync(out,JSON.stringify(data)+"\n",{flag:"wx"});
   console.log(JSON.stringify(data));
  }
