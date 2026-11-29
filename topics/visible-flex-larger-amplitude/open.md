@@ -116,4 +116,6 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 
 [R854](results/R854-a-wider-closed-layout-pays-both-cores-cross-lip-and-complete-meridian-chords.md)：新H=.47/L=.82/r=.143输入，原宽包β/β′/β″联合估计使两真含边界核心的并集reach>.1432；整初D<4.74、整像held>.9587/握≥1不降目标。保半转序的全词付全部外–内lip、远径向核–lip及明确远经度全对；曲率预约基场的小固定正yaw付完整真实横圈任意正常弦且全相嵌入。近对角全II/中角异ψ法球和两余Gram仍欠。原83与宽layout各用自身真实初g，不能合并指标。
 
+[R853](results/R853-the-two-true-cap-disks-both-curved-upper-rolls-and-the-lower-rim-distance.md)：同原R846初g改真实帽Cauchy，以全平面法线扇同时等距实现两整帽/平唇、两完整非平台上卷肩与全中央宽；原0相强C²续接、全部两侧正常球r=.201、真面积握1.53/held>1.29/全E3同付。然而同一真实下rim对距离>2.91，而原下两肩加中央材长<1.137，严格排该宏观扇的1e−6闭延拓。完整真下rim位姿/二jet与生成源一并保，不把切开厚域冒闭解。新方向改两帽共同宏观弯，所有上下实际端距与整端姿须先同时可行，继续求真正二维肩。
+
 全部几何比例、一个固定g、全域1e−6与同输入空间/频率/时间精化须在同一个闭场上同时成立；未做到即接着真实欠项。 根§15保完整源参/run/整身份及必要结论，raw留runner。

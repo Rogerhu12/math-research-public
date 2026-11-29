@@ -510,3 +510,7 @@
 ## Run84：加宽布局的完整二型与异经度正常弦
 
 [完整源参任务](../notes/2026-11-29-run84-wide-layout-full-second-form-and-remaining-normal-pairs.md)：25科学输入、H=.47/L=.82/r=.143，原三族18stage/三冻结17/33/65/三69相7网全保。求同F0两Gram/全II两个符号/未付近角真对，实际积分与端根加密；小yaw基场证书不挪任意词。自然末一份完整有限结论收据及整件身份避免容量重试吞掉返回。
+
+## R853：完整真上肩与两整帽扇，以及实际下材弦阻碍
+
+[完整证明](R853-the-two-true-cap-disks-both-curved-upper-rolls-and-the-lower-rim-distance.md)：同原R846初g改真实帽Cauchy，以全平面法线扇同时等距实现两整帽/平唇、两完整非平台上卷肩与全中央宽；原0相强C²续接、全部两侧正常球r=.201、真面积握1.53/held>1.29/全E3同付。然而同一真实下rim对距离>2.91，而原下两肩加中央材长<1.137，严格排该宏观扇的1e−6闭延拓。完整真下rim位姿/二jet与生成源一并保，不把切开厚域冒闭解。自含原点/二jet生成器为r853_upper_fan_full_caps_and_lower_rim.py，仅登记源，未宣称完整球面计算。

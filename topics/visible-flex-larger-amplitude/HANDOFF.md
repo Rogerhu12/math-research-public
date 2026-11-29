@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29 03:36:58 UTC因02:30终端实际断连/恢复超时按§8从真实main `7541a9b54fb9a8f6ce0898b0dd545bf9ba467f88`整合，双README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变。最后真实终端pull为02:28:25至af8b935af5e166ce95ab54c706b2831740cf0173，末CLI推40070c25454cca26c372b4b88edb95a640784f21。2026-11-29 03:25:29 UTC实际重试终端仍返No usable execution environment，未执行pull。API读取不冒pull；每小时实际同步义务保留、终端可用即恢复。新README仅阅差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-29 03:38:53 UTC因02:30终端实际断连/恢复超时按§8从真实main `8e2e202c143b0fe3aef244afd10e510e18804d35`整合，双README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变。最后真实终端pull为02:28:25至af8b935af5e166ce95ab54c706b2831740cf0173，末CLI推40070c25454cca26c372b4b88edb95a640784f21。2026-11-29 03:25:29 UTC实际重试终端仍返No usable execution environment，未执行pull。API读取不冒pull；每小时实际同步义务保留、终端可用即恢复。新README仅阅差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -24,6 +24,8 @@ R850在原R846同场加两整真帽disk/全.006平唇，任意帽高与整腰/�
 R852真软层弱Codazzi/Gauss迫W≳A^(3/4)，只排按幅值Lipschitz、不排C²时间连续；若r=.1821末相>38%真角段须径κ>−7.5e−6且角κ>1.42，81全域未排。
 
 R854另换H=.47/L=.82/r=.143，双真核心并集reach>.1432，D<4.74/held>.9587/握≥1；全外–内lip与远径/远角对已付。小正yaw基场所有同ψ整横圈正常弦付，近角全II/其余异ψ与两Gram仍欠；[84全源](notes/2026-11-29-run84-wide-layout-full-second-form-and-remaining-normal-pairs.md)25输入/原18stage/三冻结17/33/65/三69相7网，真两Gram/全II正负余量/未付近角对，实run待返；不换83。
+
+R853同原g的完整上两曲肩/全中/两整帽扇已准确等距且r=.201、握1.53/held>1.29；但真下rim对>2.91对原材长<1.137，排此1e−6闭延拓。转R856同向帽弯保上下真弦，再求二维肩；不启动已排的扇全场。
 
 ## 真实终态与原责任
 
