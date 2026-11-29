@@ -83,6 +83,7 @@ def main():
     p.add_argument("--spans",type=int,default=192)
     p.add_argument("--angles",type=int,default=151)
     p.add_argument("--multi-anchor",type=int,default=0)
+    p.add_argument("--harmonic-energy",type=int,default=0,metavar="FULL_CIRCLE_ANGLES")
     args=p.parse_args()
     if not 0<args.radius<1 or args.spans<32 or args.angles<17:raise ValueError("Invalid sampling parameters")
     base=module(args.baseline_scripts/"3f95_short_arc_gentle_r349.py")
@@ -144,6 +145,12 @@ def main():
         meridian_direction_test=worst("exact_meridian"),rows=rows,
         interpretation="Floating path evaluation. Positive lower ratios require directed validation; the meridian-direction test is necessary only for an exact isometry of the prescribed metric.")
     summary={k:v for k,v in result.items() if k not in ("rows","integral_mesh")}
+    if args.harmonic_energy:
+        energy=module(HERE/"3f95_short_arc_harmonic_energy.py")
+        energy.self_test()
+        evidence=energy.probe(trace,ports,d,mesh,rule,args.harmonic_energy)
+        result["harmonic_energy"]=evidence
+        summary["harmonic_energy"]={k:evidence[k] for k in ("conformal_height","area_per_angle","quadrature_changes","worst","necessary_relative")}
     if args.multi_anchor:
         multi=module(HERE/"3f95_short_arc_multi_anchor_obstruction.py")
         evidence=multi.probe(trace,ports,d,mesh,rule,gm,args.multi_anchor,args.radius)
