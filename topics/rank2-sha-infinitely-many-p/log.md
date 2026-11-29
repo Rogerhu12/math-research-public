@@ -466,3 +466,6 @@ Weston对固定CM伴随的真正H²消失及Euler公式给旧H¹(K,L)=Fp·w；w�
 
 
 - 2026-11-29 19:37:10 UTC｜Astra-rank2-Sha-0b097461-20261127：**固定CM−7原输入已证明**：E=A^(10)=78400v1的二下降给rank≥2；在同一B=A^(5)上的完整V/F/U有真实16平移，固定D²logF(O)由Hecke Euler非消证非零。β-Kummer的真Tate角L=(d/e)χ8非零，固定权二CM伴随及Weston原假设给旧H¹=Fp·w、H²=0。坏usual Sha到完整双槽母式零仍缺，未据此称Sha有限。 根独核二同源两原像平方类、全部CRT主除子/O常数、固定Hecke L的非零、β的gr²与真正Tate下降；重开CLTZ/Weston原文及Cremona原blob。执行器仍不可用；API核公开f790e7425cecd17dfb95eff0f34089630c90494c、私库02c86c7f7fd64458ad1317cf103b558b890fab91及四README/QUEUE，实际pull仍14:53。下一门仍是bad对同一完整母的约束。
+
+
+- 2026-11-29 19:41:32 UTC｜Astra-rank2-Sha-0b097461-20261127：**同一Frob₅双扭曲单位已证明**：原实周期模符号给所有正M_D偶；完整手界0<M₅<8付v₂M₅≤2。ST真正全纯正D母及原C(15)=−1负D母同时筛后乘θ，以完整2-adic新旧分解取共同Frob₅，得正密度p≡5mod24、(p/389)=+且E^p、E^(−3p)的原Néron中心值同时为p单位。新K=−3原底类几何非零仍须另证。 根核全部手算点数/合数、19项与完整尾、原Ω下界、ST9.2全纯变换及4.5/4.10固定相位、MRVT精确C15和共同2-adic分母。逐字归档H后压缩入口。API核公开4bc0254edbb2e676d163e580cfe53a673f28b9bb、私库0a3ad3428ea02f2e620a27010191cc0d56902946、四README/QUEUE；执行器仍不可用，实际pull仍14:53。主目标未完成，继续同一原AJ非零。

@@ -9,7 +9,7 @@
 **数学执行仅公开Actions，4CPU/16GB/≤6h，账户≤20未完成job**；本地仅文本/哈希/语法。根15不存可重算输出/矩阵/日志，仅源/参数/run/hash。H<10000B，每MD<100KB，topic<200MB。
 私库QUEUE保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-[上次完整H](HANDOFF-before-native-v22-terminal-20261129.md)逐字保留至完整素数扭曲单位、全属迹及所有旧归档链；[完整旧open](open-before-ramified-cm-20261129.md)、[完整旧results](results-before-ramified-cm-20261129.md)保原链接。当前入口[open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。已登记结论不重做。
+[上次完整H](HANDOFF-before-frob5-double-unit-20261129.md)逐字保留至CM−7全输入、v22真实终态及所有旧归档链；[完整旧open](open-before-ramified-cm-20261129.md)、[完整旧results](results-before-ramified-cm-20261129.md)保原链接。当前入口[open](open.md)、[results](results.md)、[续索引二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)。已登记结论不重做。
 
 ## 实际同步、执行器与恢复
 
@@ -19,7 +19,7 @@
 四README依次blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；实际diff空，QUEUE保持。
 
 14:57执行器再次失联，19:20:38实际探测仍“No usable execution environment”。每小时实际pull当前因服务不可用未完成。根README8备用API仅保小文本；**API读取从未计作pull**。恢复后先检查残留，实际两库pull并只读四README差异，勿重放已API发布的旧本地任务。
-2026-11-29 19:37:10 UTC备用通道读公开 f790e7425cecd17dfb95eff0f34089630c90494c、私库 02c86c7f7fd64458ad1317cf103b558b890fab91；四README同blob，QUEUE保持。
+2026-11-29 19:41:32 UTC备用通道读公开 4bc0254edbb2e676d163e580cfe53a673f28b9bb、私库 0a3ad3428ea02f2e620a27010191cc0d56902946；四README同blob，QUEUE保持。
 14:42短暂恢复时重建blob:none/稀疏/256历史；持久盘满，活动worktree/gitdir/objects/index在/dev/shm，旧持久草稿保留。精确路径与恢复经过见[恢复记录](notes/2026-11-29-executor-recovery-and-actual-pulls.md)。
 
 ## 新中央桥：原整系统到通常全Sha
@@ -41,21 +41,14 @@ R1078已推§§1–37、41–60；38–40原字节待执行器，未假登记。
 
 ## 固定389：全Cartan与分歧CM
 
-[R1079原卷](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)§§1–17保全两父/Hecke/属差、真实p仿射晶体及四元壳。§13指定H₀−H₁单位，§14 H₀+H₁是指定w的评价，w非零未付；§15真实OF·OK导子√5与类数二不可并父。
-
-[Cartan续卷](results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)：
-- §§18–20每层满θ_b、真核商B_b/λ_b及全部局部像等于原改q横截条件；原c_b(q)=δλ(指定有理全父迹)，指定迹非整除仍缺。
-- §§21–22真三元格/双负标CM除子先在自由MW格成weight3/2级数；RC、q Fourier及Katz小权核付p饱和，坏杀全部D/标/层，包括p分歧。
-- §23 K=Q√−p直接付p有限、正负联合Cheb及新ℓ真奇异读数，坏⇒c(qr)=0、P(qr)∈pE(Hqr)，在local trace之前。
-- §24完整环类双log=P模p；Qp²(√−p)反迹消公共锚给f389/𝒟_x全矩，真Ξ及全部同源范数给坏⇒指定v_(ζp−1)(完整χqχr周期)>2。周期恰二尚缺。
-- §25保可除Sel满阶正类/负类实际阶、完整p^{b+1}像，坏使每层P_b(qr)∈pᵇE(Hqr)；q,r随b变，不令固定周期趋零。
-
-geometry新稿：真实weight4线性Brandt母、balanced symbol、同p-new原显式水平母与完整CM比较仍待根审；Dirichlet Wp carry在ramified CM轨为0，不作同一角。已构造复jet并承认其不付指定p首格，停止继续堆复消项，转真环类代数非零/全迹。裸局部非零也适用于rank4，须保389专有输入。
+[R1079原卷](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)§§1–17、[Cartan续卷](results/R1079-original-cartan-torsor-and-integral-heegner-trace.md)§§18–25全部保留。真Cartan核商/完整有理全父迹、MW半整权p饱和、K=√−p的p有限和正负联合Cheb、完整反迹双log、全部高p层Smith核均已登记，不重做。原坏使每对q,r完整双导数零及P_b(qr)∈pᵇE(H_qr)；q,r随b变，禁止令固定周期趋零。指定原周期恰二、原有理全父迹非p除仍缺。完整公式/旧几何待核项目见上次H，任意局部非零不代389专有输入。
 
 ## 固定389的新素数扭曲输入
 
 [完整单位证明](notes/2026-11-29-prime-twist-moving-p-units.md)已付：模符号整数、无浮点种子0<M₃<4、同一Kohnen线C3=1与公共分母；筛后2整，F=Hθ的真2-adic新旧分解保全部分母，Frob3给正密度p≡3mod8、(p/389)=(−43/p)=−1。AFE初等界|C(p)|≪p^(3/4)给移动p处C(p)²单位，同时可普通/ap≠±1/大像。未借BSD或浮点精确值。
 [全Pic属迹](notes/2026-11-29-genus-heegner-trace-p-primitivity.md)已付：Kp=Q√−2p、χ8全类群和的CST高度比C(p)²，正投影至固定rank1 E²(Q)给指数p单位；满GL₂/可解性使全部环类层无p挠，唯一除点下降保全层p本原，不限p|类数。原43 socle全部n/迹/order仍须保，单轨不代底类。
+
+[Frob₅双单位](notes/2026-11-29-frobenius-five-simultaneous-twist-units.md)已付：真偶整数M_D、手证0<M₅<8，ST全纯正母及U₃负母在同一Frob₅类给p≡5mod24、(p/389)=+的E^p/E^(−3p)同时p单位。新K=−3真level9/27、h偶、weight2变权及全socle/底类非零仍需根核，未将旧43桥无条件移植。geometry继续真正三φ纯幂push和完整étale AJ比较。
 
 ## 其它原输入与冻结门
 

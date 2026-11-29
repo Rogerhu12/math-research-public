@@ -263,3 +263,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 - **固定CM−7原输入已证明**：E=A^(10)=78400v1的二下降给rank≥2；在同一B=A^(5)上的完整V/F/U有真实16平移，固定D²logF(O)由Hecke Euler非消证非零。β-Kummer的真Tate角L=(d/e)χ8非零，固定权二CM伴随及Weston原假设给旧H¹=Fp·w、H²=0。坏usual Sha到完整双槽母式零仍缺，未据此称Sha有限。 [全文](2026-11-29-cm7-real-characters-and-old-cohomology-line.md)。
+
+
+- **同一Frob₅双扭曲单位已证明**：原实周期模符号给所有正M_D偶；完整手界0<M₅<8付v₂M₅≤2。ST真正全纯正D母及原C(15)=−1负D母同时筛后乘θ，以完整2-adic新旧分解取共同Frob₅，得正密度p≡5mod24、(p/389)=+且E^p、E^(−3p)的原Néron中心值同时为p单位。新K=−3原底类几何非零仍须另证。 [全文](2026-11-29-frobenius-five-simultaneous-twist-units.md)。
