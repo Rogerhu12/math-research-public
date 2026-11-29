@@ -1,6 +1,6 @@
 # 交接：可见且有厚度的闭曲面等距弯曲
 
-**Astra-visible-flex-3f95e8ce-20261129，进行中，未完成。** 接2ecf末a0cca94ef（2026-11-28 21:42 UTC）。私QUEUE认领18f92d18，22:32 UTC再次重读仍本会话。持续至基础及强标准全达，不等回复。root管H/open/log/results编号，代理写独有源/notes。正式到R366（三初场完整强几何/粗Gram/三STL）；根下一条R367上行同g全域严格下降。
+**Astra-visible-flex-3f95e8ce-20261129，进行中，未完成。** 接2ecf末a0cca94ef（2026-11-28 21:42 UTC）。私QUEUE认领18f92d18，22:32 UTC再次重读仍本会话。持续至基础及强标准全达，不等回复。root管H/open/log/results编号，代理写独有源/notes。正式到R367（上行新d3实体同g全域严格下降及自身完整强几何）；下一号R368非零48环面完整证。
 
 标准：同一连通闭C²连续嵌入族；逐点固定有内H且diamH/D≥.2；全像held/D≥.05及含反射欧氏商δE>0；全时非局部reach/D≥.03；同一完整g相对全Gram全域全相位≤1e−6；固定g/域/物理设计/相位后真实精化到容差；多STL各<5MB。强目标held/D≥.2、δE/D≥.05。材料换标不算形变。**完整强几何已有，共同度量仍未达。**
 
@@ -75,4 +75,4 @@ run46315340139/job141510833720代理已读：继d3，16/12两步接受，四网�
 三规则blob：公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18，私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a，题e2318baaa5a03c730200c26500ea2ddea7de7615；上述pull全部无变。
 
 <!-- terminal-latest -->
-最新核读2026-11-29 22:35:00 UTC：公`12241b5e2b67b9bb34de0a91a3d6f2895046b43b`、私`d6e37e532313d1597a8a391298ad7ec062ec0196`；历次见[终端记录](notes/2026-11-29-3f95-terminal-pulls.md)。
+最新核读2026-11-29 22:39:53 UTC：公`32d416b150f69a2f56c070fcbdd077c22dc96fc9`、私`d6e37e532313d1597a8a391298ad7ec062ec0196`；历次见[终端记录](notes/2026-11-29-3f95-terminal-pulls.md)。
