@@ -44,7 +44,7 @@ R777全30/21输入及R774/49/40/46/48/R769/R771终态保全；33–35取消、41
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull 823477e5abf1df56cddbdc4777b9556fe70d2eca
 <!--run61-wide-track-torus-->61 [实测](notes/run61-wide-track-torus-46199049676-1.json) 双README真pull 4c096cc63402d6a584de9333f28952308de8e211
 <!--run56-half-transfer-flare-->56 [实测](notes/run56-half-transfer-flare-46188700000-1.json) 双README真pull c996b423a3e3f63323fc3013ac1b0c3967464eba
-<!--run68-joint-periodic-quarters-->68 [实测](notes/run68-joint-periodic-quarters-46203673392-1.json) 双README真pull da31e0bbc36d23ec3802495e19495e4f95a315c4
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 829aad35fecf427c7b0380148191f2ff41346610
 <!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 37228787dbfd645fea2f8f3843b241b621616cdf
 <!--run67-longitude-transport-->67 [实测](notes/run67-longitude-transport-46202078993-1.json) 双README真pull 384e6e42486b39ed10df210b1f3d8f7d133df8b5
+<!--run68-joint-periodic-quarters-->68 [实测](notes/run68-joint-periodic-quarters-46203673392-1.json) 双README真pull 65e53a161cbd7a0574ab8d398bd8cd2e7d21a82b
