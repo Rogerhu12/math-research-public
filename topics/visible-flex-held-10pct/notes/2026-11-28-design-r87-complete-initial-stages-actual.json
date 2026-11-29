@@ -1,0 +1,289 @@
+{
+  "kind": "actual_separate_complete_original_initial_stages_for_strict_mode_lift",
+  "recorded_utc": "2026-11-28T23:53:11.753585+00:00",
+  "purpose": "Recover complete original M32 and M40 inlet projections separately before unchanged full mode lift; no accepted BVP or full sixjet assertion.",
+  "source_run": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/run.json",
+    "sha256": "e0d745d22d9079014073a58ebdab8d6aef2b4a192efe20c5cd64e14076a08ea9",
+    "bytes": 25991
+  },
+  "source_raw": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/inner-00.npz",
+    "sha256": "cadad1a16ffc72a712994e62bc7151436f33a0631b015d3291c0f1d6d0a1cb93",
+    "bytes": 5085160
+  },
+  "source_physical": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M32-event-complete-J-recovery-20261128/physical.npz",
+    "sha256": "b1c79a3701d8352484b8fdb276adf760b7947894fe845ca7413a7969ac0fdcc2",
+    "bytes": 6081902
+  },
+  "source_role": "RMS/BC converged strict2e-7 but metric gate failed; unaccepted initializer only",
+  "source_lambda": 0.256,
+  "source_metric": 1.285293759938772e-06,
+  "highest_accepted_lambda": 0.128,
+  "actual_enlarged_target_port": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-M40-bounded-point-cache-port-20261128-a/linear-port.json",
+    "sha256": "cae40ae811e5b50276435f88436a1d0a58fb0c5c38638a281634ba86fd41597f",
+    "bytes": 4876
+  },
+  "stage_sources": {
+    "complete_lift_initial_cache.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_lift_initial_cache.py",
+      "sha256": "1e9e2f4967a357b48215f7a58300fefc5a7a6d1e05f48784f45238d9e2f327a5",
+      "bytes": 17580
+    },
+    "produce_complete_lift_initial.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/produce_complete_lift_initial.py",
+      "sha256": "e388564bc3caf95193a8a3e058490cf6e9623fedfa2097c197452dd7ba8d6f07",
+      "bytes": 10335
+    },
+    "lift_converged_metric_seed_staged_initials.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/lift_converged_metric_seed_staged_initials.py",
+      "sha256": "7bc5a2db2119f8254aaefa3428e37c025bb778d6833f5fa1231826467463de22",
+      "bytes": 6585
+    },
+    "complete_lift_initial_cache_v2.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/complete_lift_initial_cache_v2.py",
+      "sha256": "e375d236947fe9dbb836c99f35e8df37f83c0870bdd11cfbe3dd302481df26c0",
+      "bytes": 6430
+    },
+    "lift_converged_metric_seed_staged_initials_v2.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/lift_converged_metric_seed_staged_initials_v2.py",
+      "sha256": "c8f8503499ba22f3e3aca88ce6fd6ce077b8777464cd26c50a8a35f833bf0dcf",
+      "bytes": 1075
+    },
+    "launch_staged_lift_when_available.py": {
+      "path": "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_20261128/design/launch_staged_lift_when_available.py",
+      "sha256": "d5c7df61d4dfe3cb953042bb7353ec57ba0eebb3d1fef0831f71f0855ee584d6",
+      "bytes": 5242
+    }
+  },
+  "bound_input_and_source_manifest": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-staged-complete-lift-20261128/source-bindings.json",
+    "sha256": "035cfbbb8001895c1fc73c37b2b6871c446918dad32c342af5174675d6229e4a",
+    "bytes": 33013
+  },
+  "stages": [
+    {
+      "stage": "old",
+      "TTY": 24603,
+      "actual_started_utc": "2026-11-28T23:49:02.946395+00:00",
+      "actual_joined_utc": "2026-11-28T23:49:13.126220+00:00",
+      "tool_exit_code": 0,
+      "actual_child_returncode": 0,
+      "remaining_live_members": 0,
+      "signals": [],
+      "stage_seconds": 8.167501101001108,
+      "joined_children_peak_RSS_KiB": 154168,
+      "modes": 32,
+      "angular": 1024,
+      "original_projection_angular": 4096,
+      "complete_array_metadata": {
+        "initial": {
+          "shape": [
+            97
+          ],
+          "dtype": "<f8",
+          "values_sha256": "3c45e71c556a0dfc8a4f8cdf83ad1e4ef4de07121b16ce182f87eeda99d40698"
+        },
+        "initial_jac": {
+          "shape": [
+            97,
+            32
+          ],
+          "dtype": "<f8",
+          "values_sha256": "244050273fd4df571f5fad60a949f192f7d701f4e6fdb2fe1a384381b79ad25b"
+        },
+        "p": {
+          "shape": [
+            32
+          ],
+          "dtype": "<f8",
+          "values_sha256": "2dfb9374e91008bf07ea9cd6f6d2c49a9515a5b120ce5dbf074b08918d019ac1"
+        },
+        "pscale": {
+          "shape": [
+            31
+          ],
+          "dtype": "<f8",
+          "values_sha256": "947e4309804c6d218b446d7c58d4762e700b826c287e7f67578b1d4967719617"
+        }
+      },
+      "unlifted_projection_diagnostics": {
+        "position": 5.950205042788273e-09,
+        "first": 6.534989525306632e-07,
+        "second": 7.46435364352481e-05,
+        "metric_l1": 4.4654177234785745e-08
+      },
+      "records": {
+        "command": {
+          "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-staged-complete-lift-20261128/initial-old-command.json",
+          "sha256": "3387526810255a01522aa7efd29d7bb045a060e2d0e7d72c4b685298e4c525fe",
+          "bytes": 34273
+        },
+        "first_start": {
+          "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-staged-complete-lift-20261128/initial-old-observer/first-original-command-started.json",
+          "sha256": "1385681962313ded001dc523624a5ead102b2297b13bbc5e51de61680606a13d",
+          "bytes": 6738
+        },
+        "actual_terminal": {
+          "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-staged-complete-lift-20261128/initial-old-observer/actual-original-command-terminal.json",
+          "sha256": "4fe9c0f0c90db64d257e3bd7dfbf489e2c3a87ec1ea9b29e2286a67ecf9f8b4a",
+          "bytes": 10490
+        },
+        "stage_execution": {
+          "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-staged-complete-lift-20261128/initial-old-stage-execution.json",
+          "sha256": "2c9508c6eb987f72e410dd82ae810b11837a6bb4daacb613ddc2bc5daec0a916",
+          "bytes": 43271
+        },
+        "complete_initial_record": {
+          "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-staged-complete-lift-20261128/initial-old/complete-initial.json",
+          "sha256": "a2f73041c19278b80a5b5c20a9a6fd9da0d9051a8fc68894812b7cb0374cead5",
+          "bytes": 41248
+        },
+        "complete_initial_arrays": {
+          "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-staged-complete-lift-20261128/initial-old/complete-initial.npz",
+          "sha256": "a46971aa501c307bbdfaa2e26159f1d27e5c877b2735c3553958771595620f04",
+          "bytes": 17500
+        }
+      },
+      "original_full_reference_sixjet_gate_paid": false,
+      "output_accepted": false,
+      "new_BVP_or_full_collocation_Jacobian_called": false
+    },
+    {
+      "stage": "new",
+      "TTY": 47574,
+      "actual_started_utc": "2026-11-28T23:50:35.562438+00:00",
+      "actual_joined_utc": "2026-11-28T23:50:47.744079+00:00",
+      "tool_exit_code": 0,
+      "actual_child_returncode": 0,
+      "remaining_live_members": 0,
+      "signals": [],
+      "stage_seconds": 9.999795928997628,
+      "joined_children_peak_RSS_KiB": 202352,
+      "modes": 40,
+      "angular": 1280,
+      "original_projection_angular": 5120,
+      "complete_array_metadata": {
+        "initial": {
+          "shape": [
+            121
+          ],
+          "dtype": "<f8",
+          "values_sha256": "585b02d7dbb9d12acd14cd1eb775b3baa71ee4d8502f90363428668060ba3b8e"
+        },
+        "initial_jac": {
+          "shape": [
+            121,
+            40
+          ],
+          "dtype": "<f8",
+          "values_sha256": "b69bf5f2b9ce3d72dd37a591d52cbb69fd7e33ef6f5902eb51bafd506cfda82d"
+        },
+        "p": {
+          "shape": [
+            40
+          ],
+          "dtype": "<f8",
+          "values_sha256": "05164dd04916ef5844667965e6f67aeabf5434140ce2b09422c558f4e58566d5"
+        },
+        "pscale": {
+          "shape": [
+            39
+          ],
+          "dtype": "<f8",
+          "values_sha256": "fd62f1abb524489125206535168bd7cde9d219493b06d4af5d44170c50b14555"
+        }
+      },
+      "unlifted_projection_diagnostics": {
+        "position": 9.827468197805403e-10,
+        "first": 1.3134008809025063e-07,
+        "second": 1.7648193847120286e-05,
+        "metric_l1": 4.909671751009142e-09
+      },
+      "records": {
+        "command": {
+          "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-staged-complete-lift-20261128/initial-new-command.json",
+          "sha256": "89e3ed53d4a18a0422f79d6cfa083b3f7d2d395b10a8220bff4ae3b1785b0200",
+          "bytes": 34273
+        },
+        "first_start": {
+          "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-staged-complete-lift-20261128/initial-new-observer/first-original-command-started.json",
+          "sha256": "c158726a5f6b6706045ca800c789110c0ca6c13cb8899161928e1776cac30bf9",
+          "bytes": 6738
+        },
+        "actual_terminal": {
+          "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-staged-complete-lift-20261128/initial-new-observer/actual-original-command-terminal.json",
+          "sha256": "d0a08fd4e51a8e5f0bf0981b393baf3e68046a0ba3640e7e05f2a1baf4ecc6d7",
+          "bytes": 10493
+        },
+        "stage_execution": {
+          "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-staged-complete-lift-20261128/initial-new-stage-execution.json",
+          "sha256": "5e565be23a20c342e6457acd6ed3e0e38d22138c9a53bb8e9b85935de6c43dc7",
+          "bytes": 43273
+        },
+        "complete_initial_record": {
+          "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-staged-complete-lift-20261128/initial-new/complete-initial.json",
+          "sha256": "305ba8d4112caac8d69b190716a49f73378e112f7fc3cc6be40ce6bdb61365cb",
+          "bytes": 41381
+        },
+        "complete_initial_arrays": {
+          "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-staged-complete-lift-20261128/initial-new/complete-initial.npz",
+          "sha256": "dff3014af8945cc602130366848452b5f7dcbe3f4113c30a38ff10890ab9b48f",
+          "bytes": 26567
+        }
+      },
+      "original_full_reference_sixjet_gate_paid": false,
+      "output_accepted": false,
+      "new_BVP_or_full_collocation_Jacobian_called": false
+    }
+  ],
+  "actual_reader_preflight": {
+    "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-staged-complete-lift-20261128/strict-reader-preflight.json",
+    "sha256": "22c95c8a7ac204ea2fd2491d580d318d0593a742ccdfab10e16700524c0d65de",
+    "bytes": 3301
+  },
+  "actual_preflight_tool_chunks": [
+    "e5a02a",
+    "227dca"
+  ],
+  "resource_gate": {
+    "available_RAM_bytes": 3221225472,
+    "free_disk_bytes": 67108864,
+    "consecutive_observations": 3,
+    "observation_interval_seconds": 5,
+    "previous_gate_lowered": false
+  },
+  "complete_initial_reconstruction_contract": {
+    "all_initial_and_initial_Jacobian_entries_saved": true,
+    "literal_p_and_pscale_checked_by_bytes": true,
+    "actual_unlifted_four_error_diagnostics_saved": true,
+    "same_actual_enlarged_target_port_used_by_both_modes": true,
+    "old_object_released_before_new_producer_constructor": true,
+    "core_and_flow_reconstructed_by_original_factory_and_constructor": true,
+    "outer_exact_lift_initial_remains_original": true,
+    "query_caches_recomputed_in_new_objects": true,
+    "no_initial_cache_used_across_p_change": true,
+    "source_physical_PPoly_and_full1347_mesh_not_approximated": true,
+    "full_mean_and_original_reference_sixjets_remain_separate": true
+  },
+  "old_lost_waiter": {
+    "TTY": 39379,
+    "last_actual_poll": "Unknown process id 39379",
+    "last_observed_utc": "2026-11-28T23:25:56.413079+00:00",
+    "last_observed_iteration": 169,
+    "last_observed_mathematical_child_started": false,
+    "actual_join_observed": false,
+    "matched_original_termination_request": {
+      "path": "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-lambda256-M40-complete-lift-stable-memory-20261128-termination.json",
+      "sha256": "527276953d10923799310481883e588688a9e0a4246d9a5986bf48d0566ef6c1",
+      "bytes": 514
+    },
+    "future_original_observer_checks_request_before_Popen": true,
+    "old_observer_directory_absent_after_request_observed_utc": "2026-11-28T23:46:33.671369+00:00",
+    "no_fake_terminal_record_written": true
+  },
+  "scientific_arrays_in_repository": false,
+  "scope_wording_clarification": "Complete original inlet parameter Jacobians were actually computed; false flags refer only to new full collocation Jacobian/BVP. Original execution receipts remain byte-for-byte unchanged."
+}

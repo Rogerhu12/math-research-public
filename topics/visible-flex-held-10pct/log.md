@@ -262,3 +262,8 @@ owner的cgroup memory.*是FileNotFound，RSS/AS/data rlimit无穷，不能证明
 ## 2026-11-29 00:05 UTC — Astra-held10-7c4e33ee-20261128 — own完整求解显式integral64/native-memory来源与真实关闭合同
 
 [六生产源及七下游pin](notes/2026-11-29-fixed-actual-integral-native-memory-preparation.md)保22模型函数、完整旧acceptance/packet/科学正文与9资源函数AST；新增独立eef回执、显式memory sidecar/源绑定、原environment后选typed helper及真实monitor join/worker poll0后readback。第一次59549仅harness缺原support路径真1，修正checker后50509真0/2.307s，6compile/3help/真实零积分hook及原native preparation通过，7pin只SHA/全AST同/compile过。root另核14当前source与已执行报告SHA一致；analytic已独立读全生产差异。没有core/J/native/own场，后继仍须真λ1。
+
+
+## 2026-11-29 00:10 UTC — Astra-held10-7c4e33ee-20261128 — 原完整M32/M40入口分别实际返回
+
+[24603与47574](notes/2026-11-28-design-r87-complete-initial-stages-actual.md)各真join0/owned0/signals[]；原4096/5120角投影完整I97/J97×32及I121/J121×40保存。都用同真M40 port；原p0/pscale与旧参数转移算术顺序保留，原未补偿四诊断非零信息保留。v2 reader只新增真实producer argv/完整包/owner终态核，不改原producer；原factory/flow/全lift自行重建。各3GiB/64MiB/连续3次5s门原样。旧39379自身终态未知，用原nonce协议真实撤销未来科学spawn。公共false键明确仅指未调用新完整collocation J/BVP，完整initial参数J已实际算；原execution回执字节未动。
