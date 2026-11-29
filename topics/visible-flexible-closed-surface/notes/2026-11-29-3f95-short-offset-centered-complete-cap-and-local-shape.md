@@ -42,6 +42,20 @@ is divided by $1-\epsilon$, using the existing relative metric proof on this sam
 
 The same execution certified the entire placement rectangle $[.8,1.015]\times[-.228,-.175]$ (binary64 endpoints). The actual whole-cap support exceeds .125611675025 and height exceeds .570034509636. Its curvature is below 8.426026665914, norm is at most 1.7780581693322552 and mixed bound is at most 3.58771610374078. These same bounds pay cap radius .115. The separate native continuation did not start in that run, since the requested physical height approximately −.23925 was below this rectangle's lower end. The distinct rectangle starting at scale .82 and height −.25 contains that physical point. No bridge successor was claimed from the unstarted solve.
 
+## Higher placements using the retained norm and mixed bound
+
+Let $Y_T=1.015 X-.175e_z$ be the actual R354 upper size corner. Its whole-cap norm $N_T$ is at most 1.7780581693322552, and its mixed bound $M_T$ is at most 3.58771610374078. For an upper placement $(l,h)$ with $l\le1.015$, put $v=l/1.015$ and $e=h-v(-.175)$. Then $Y=vY_T+e e_z$. The mixed quantity $m(P)=\operatorname{hypot}(2.194+|P_{xy}|,.233+|P_z|)$ is 1-Lipschitz in $P$. Its contraction satisfies $m(vP)\le v m(P)+(1-v)\operatorname{hypot}(2.194,.233)$. Accordingly the upper corner of the new rectangle satisfies
+
+$$N\le vN_T+|e|,\qquad M\le vM_T+(1-v)2.207+|e|.$$
+
+As above, the positivity of original and placed heights permits transferring this upper corner to every point of the new rectangle. This inequality and the four lower-corner formulas can use the small public scalar curvature receipt with SHA-256 `b891a86c33941da08e7f218dde21c69a82685788e478ea607dfd0483d4a4c4a6`. The generic checker is `scripts/3f95_short_r349_height_box.py`.
+
+For $\lambda\in[.8,.9]$, $h\in[-.228,.10]$, integer-rational evaluation gives $W>.122053299391$, $z>.570034509636$, $K<8.426026665914$, $N<1.831775716651$ and $M<3.686452702826$. These pay radius .115. The rectangle $[.776,.9]\times[-.19,.10]$ also pays .115 with $K<8.686625428777$, $W>.122053299391$ and $z>.584093474344$. The rectangle $[.765,.9]\times[-.18,.10]$ pays .113 with $K<8.811531153897$ and $z>.583120499835$. Both have the same upper size corner as the first rectangle.
+
+A separate single rectangle can contain the real four-parameter warm placement and scale .8 simultaneously. On $[.8,1.015]\times[-.24,-.075]$ the bounds are $W>.113611675025$, $z>.558034509636$, $K<8.426026665914$, $N<1.878058169334$ and $M<3.687716103742$, paying radius .113. Raising the lower scale to .802 gives $W>.116476954213$, $K<8.405014130588$ and pays .115. All displayed parameter endpoints represent their actual binary64 values, and the output bounds are rounded outwards.
+
+The underlying strong displacement witnesses are the R351 moving donor's. These are complete retained-cap bounds, and a new joining field still requires its own control of the metric, curvature, support and size on the entire joining region.
+
 ## Actual native receiver at seven cuts
 
 Public run 46289138235, job 141428484421, produced all 141 exact endpoint channels from the same 24 source pieces. The resulting compact NPZ was 21,457 bytes, SHA-256 `122ee45a5f8e71ccf34b9c323264414b67c52393baeae8458a11305389d55023`. The actual common correction starts at physical arclength 1.87216447886765 in the evaluator. The outer prefix ends at 2.021775895105453. At cuts 1.84 and 1.87 the nine reference entries had zero change. At 1.89, 1.92, 1.95, 1.98 and 2.005 the corrected receiver was used. All seven seed observers finished. The best screened Gram values, in that order including the two early cuts, were .0060918189, .032098092, .054521351, .095137386, .093411584, .112284453 and .123167748. None of these transplanted seeds passed the curvature gate. The final summary file was not written in that run because its source-hash call passed a string to the Path interface. Commit `a1403cbc6c04be7425d0feade4ba20dda51e5082` corrects the receipt call. The seven emitted rows are observations of those seeds, not an impossibility result for physical native receiver cuts.
