@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [实际正行幂精确范数与二分之三标量比较尺度](results/R267-appendix-exact-positive-head-power-norms-and-sharp-two-thirds-scalar-comparison-scale.md)：全物理层公式给D~cq^(2/3)时||F^D||→e^(−c³/6)，一般实际norm1的标量比较须付固定或无界费用；临界单项式不保持Ω，高次保Ω仍开。
+
 - [Bv0/f0 完整新N1三阶原范数与新支持全整域首次输入](notes/2026-11-29-unit211-W-b0-f-positive-Bv-zero-new-true-N1-threefold-norm-full-fields-mod1009-8542-input.md)：真极化和dual均值、唯一generic新N1范数；只在本次新支持用含N1六种子18列及ordinary8+W3+φ。120秒/1GiB，未执行。
 
 - [完整singleton N/P四条中心三次与整Hmix十原值模型](results/R150-appendix-unit211-Phi-zero-beta-zero-complete-singleton-NP-Hmix-four-cubics-and-exact-ten-value-model.md)：真Gram五迹给全N/P偶奇原误差，普通qE短除及L/M回代给四个ζ≤3原值；完整十二源标签与精确理想同构，无新头逆或执行。
