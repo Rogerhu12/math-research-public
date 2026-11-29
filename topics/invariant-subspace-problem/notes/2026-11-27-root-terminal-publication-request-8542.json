@@ -1,14 +1,14 @@
 {
-  "message": "ISP: prove free-xi full NP twenty-column model and unit cubic heads",
-  "parentCommit": "00249cd42b84b82b3a0c7e10da2bc851179a39c0",
+  "message": "ISP: prove actual analytic multiples of nonanalytic Haar factors and all-flag sources",
+  "parentCommit": "fa67c5d1ad0735792cac76c2ccbecce4a4807f83",
   "rulesGitBlobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
   },
   "allowedPaths": [
-    "topics/invariant-subspace-problem/results/R150-appendix-unit211-W-b0-f-zero-free-xi-full-singleton-NP-twenty-column-original-model-and-unit-cubic-heads.md",
-    "topics/invariant-subspace-problem/notes/HANDOFF-before-free-xi-full-NP-3090-8542.md",
-    "topics/invariant-subspace-problem/notes/open-before-free-xi-full-NP-3090-8542.md",
+    "topics/invariant-subspace-problem/results/R12-appendix-nonanalytic-quadratic-divisors-actual-analytic-multiples-and-all-flag-source.md",
+    "topics/invariant-subspace-problem/notes/HANDOFF-before-analytic-right-factors-3095-8542.md",
+    "topics/invariant-subspace-problem/notes/open-before-analytic-right-factors-3095-8542.md",
     "topics/invariant-subspace-problem/HANDOFF.md",
     "topics/invariant-subspace-problem/open.md",
     "topics/invariant-subspace-problem/results.md",
