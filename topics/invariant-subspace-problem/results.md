@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜零degree2半权整支排除。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-half-weight-exclusion.md)：两原第三节点付行差，四条完整mean给ω²1，真实Gram两模式恰C5、违旧三角覆盖。原H的AB差倍与CRT差平方全保，NST加有限逆排全部厚度；degree2只余零和m0原分支。
+
 - **2026-11-29｜零degree2的精确两因子与原Gram限制。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-two-exact-weight-components-and-Gram-restrictions.md)：原零mean和零点第三偏导给准确CRT，half保配对差平方与m普通逆；原H(w)保AB差倍及平方零、两triangle开图。零和分支真m0，原H行差和非零quadric迫真实活动支撑旧rankdrop；未以必要条件宣布排空。
 
 - **2026-11-29｜几何余六次的(9,6)规范与全部左核有限位置。** [完整证明](results/R150-appendix-unit211-global-bidegree-nine-six-and-all-kernel-finite-zero-support.md)：真实束体积付ρhom与首一基的准确尺度；固定原平方矩阵逆使每个左核产生独立六次，共同零方案长≤r−4。当前unit211无基点五次像令r仅9/10，降秩支Z长≤5、一般≤6；原11H与全秩子式给普通标签，保scheme厚度和全部P/N。

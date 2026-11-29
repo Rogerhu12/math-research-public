@@ -470,3 +470,8 @@
 - 原零degree2的B2/B3两源通过旧二atom身份得到准确CRT；根逐核两因子逆包含、m普通逆、原N(w)half/零和两种完整展开，保差平方厚度。
 - half原AB是差的明确倍数，故AB²0；只在物理点取AB0后保CD与ACD/BCD两图。零和真m0，原dA−dB=aAB及非零N_B给旧物理rankdrop，不借m单位位置界。
 - 结论只改当前真实分支，全部原十五节点/十一H/十六P及∞保留；继续half原mean与零和物理约束，无数学执行。
+
+2026-11-29 17:56 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 根逐式核f5cabe：半权二atom第三矩、e_A/Dd_A、e_C/Dd_C及全部四mean均无漏项；原零点g³付两行差，后缩减不倒任何权差。
+- abω²=cd与εω=δ给ω²1，两原cross恢复恰C5。以旧完整trianglecover反证，保Δ²/AB∈(Δ)后经NST和有限逆排整非约化half支，未声称执行global单位计算。
+- degree2现只余a+b0/U=V/m0/原行差与实际活动rankdrop；继续该图和degree3/4，全部原P/N/mean/∞保留，无数学执行。
