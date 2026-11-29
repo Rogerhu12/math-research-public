@@ -6,6 +6,8 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[λ=.256/M48原严格门真实接受](notes/2026-11-29-design-lambda256-M48-strict-accepted.md)：71434/bec91a与owner真join0，1717点RMS1.9916980017373248e−7、BC4.768649745586807e−12、原有限metric6.846617353797747e−8全部过；两完整J/QR、8solve和完整终态原件保持。原accepted_original与owner门已由ee1db实际消费，前沿正式推进.256；唯一98651真启动.512，完整闭族与同g精化仍继续。
+
 [真接受后的同M完整incremental执行准备](notes/2026-11-29-design-accepted-same-mode-incremental-preparation.md)：ee1db源root全文核，原40ab全接受/真实owner终结/同mean/PPoly/全部节点门保，四来源变换可逆；只明确15a/8593全相位预算。compile/describe/help真0，无预测/模型/候补，不把当前未接受.256充accepted锚。
 
 [首完整M48 QR与完整时间来源原件保存](notes/2026-11-29-first-M48-QR-and-complete-time-source-recovery.md)：13完整原件1931933B/14create真成功，guard11→actual12，351件97574809B、旧338映射逐对象不变且全新原件/副本再核。首QR/方向/完整首Newton与时间来源/旧pin拒绝均保，零最终BVP或时间完成冒认。
@@ -84,7 +86,7 @@
 
 [完整CSR迁移与旧临时副本真实退休](notes/2026-11-29-design-r87-M40-complete-CSR-ext4-relocation-observed.md)：41928真取消join4无数值child；62012于01:53:58.955452真join0，完整630231040B全SHA及三有效数组SHA核同。92950 metadata真0，69695于02:01:52.851494仅退休原tmpfs bin；全新副本、旧candidate/layout/owner/科学状态保留。root与tail均完整读两helper及其真实join/身份链；没有矩阵算术或接受晋级。
 
-**最新实际输入**：M48全port/两initial/1579点六jet升模已真0，最高accepted仍λ=.128。旧32244最后03:50:59资源门未过、工具join未知；原精确nonce撤销请求已真实fsync，未冒关闭。全3fdb初猜保持，正在独立接完整incremental/page资源来源；每J/参数/BC/metric不改。
+**最新实际输入**：λ=.256/M48原全门和真实owner已通过，完整run/raw/physical与61原件清单见最新接受note。唯一98651以此真实单锚推进同M .512；原全部科学门、同g后续责任保持。旧32244撤销请求与join未知历史不改。
 
 [完整积分后继来源准备](notes/2026-11-28-design-r87-complete-integral-followup-prepared.md)两新源实际compile/help0：485e只观察原initial现有调用，不添求值；ef4906在原b231/lifetime/full-J首次core前接eef64，原RHS/J批8与全变量/门保持。该记录当时39379为唯一等待器，未spawn不冒升模成功；现真实全lift已由后继完成，39379撤销见最新状态。
 

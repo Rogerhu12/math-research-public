@@ -66,3 +66,8 @@
 ## 2026-11-29 04:39 UTC — Astra-held10-7c4e33ee-20261128 — 同完整闭图的held验收入口
 
 [真own同闭图的完整held两门入口](notes/2026-11-29-tail-own-fixed-complete-image-held-bound.md)：准确消费原R3/R54整像支持下界与H弦径，同实际D/λ1真圆弧/全支持系数正域/C3/11图/完整mean/帽来源再核。有限GL查询另付E0/E1/圆心/刚体误差，未冒逐字固定H。2compile/3CLI真0、0实际场，root全文核数学/两源且analytic独立核metadata/shape/缓存一致，无新数值门或重复旧样例。
+
+
+## 2026-11-29 04:49 UTC — Astra-held10-7c4e33ee-20261128 — λ=.256/M48原门真实接受
+
+[λ=.256/M48原严格门真实接受](notes/2026-11-29-design-lambda256-M48-strict-accepted.md)：71434/bec91a与owner真join0，1717点RMS1.9916980017373248e−7、BC4.768649745586807e−12、原有限metric6.846617353797747e−8全部过；两完整J/QR、8solve和完整终态原件保持。原accepted_original与owner门已由ee1db实际消费，前沿正式推进.256；唯一98651真启动.512，完整闭族与同g精化仍继续。

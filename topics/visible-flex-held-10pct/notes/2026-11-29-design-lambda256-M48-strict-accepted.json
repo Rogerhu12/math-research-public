@@ -1,0 +1,264 @@
+{
+  "kind": "actual_original_complete_M48_lambda256_finite_design_accepted",
+  "actual_tool_session": 71434,
+  "actual_tool_terminal_chunk": "bec91a",
+  "actual_tool_returncode": 0,
+  "actual_owner_terminal": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-incremental-full-J-observer-20261129-a/actual-original-command-terminal.json",
+    "sha256": "c62109973a4b9e97aa042f6148bb58f51de363cad49e22fd1e878fd406f74e49",
+    "bytes": 10500
+  },
+  "owner_summary": {
+    "utc": "2026-11-29T04:43:46.758840+00:00",
+    "seconds": 2259.8556343189994,
+    "actual_returncode": 0,
+    "owned_session_cleanup": {
+      "leader": {
+        "pid": 6,
+        "state": "R",
+        "ppid": 5,
+        "pgid": 6,
+        "sid": 6,
+        "start_ticks": 3948850,
+        "uid": 1000
+      },
+      "returncode": 0,
+      "initial_live_members": 0,
+      "remaining_live_members": 0,
+      "signals": [],
+      "leader_observed_with_WNOWAIT": true,
+      "leader_reaped_only_after_session_cleanup": true,
+      "all_signals_bound_to_original_owned_session": true
+    },
+    "kernel_joined_children_maxRSS_KiB": 1220104,
+    "maximum_sampled_single_process_RSS_bytes": 1249636352
+  },
+  "run": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-incremental-full-J-20261129-a/original-prefix/run.json",
+    "sha256": "ab28328112d247e8832ef16cf457609492e6898f6212b25d522bd44342bd56c4",
+    "bytes": 29027
+  },
+  "raw": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-incremental-full-J-20261129-a/original-prefix/inner-00.npz",
+    "sha256": "d83590cedd8c216ce9e9d7e47b57b4e05db5cce04a75095ffdb94d8d98d92876",
+    "bytes": 9697206
+  },
+  "physical": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-incremental-full-J-20261129-a/original-prefix/physical.npz",
+    "sha256": "80e243a131f258b304dc6f70b624e0274da958f099c4d2d048cd4ec0dd3a5184",
+    "bytes": 11591246
+  },
+  "actual_command": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-incremental-full-J-preparation-20261129-a/command.json",
+    "sha256": "62bce07b33dd6d5b73b100e7c4686301769ce6a0203be46d865d03112083bab8",
+    "bytes": 79708
+  },
+  "actual_complete_binding_count": 247,
+  "actual_binding_map_location": "actual_command.source_hashes",
+  "original_portable_source_and_input_bindings": {
+    "source_hashes": {
+      "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/portable_prefix_continue.py": "6dafa9551d5ae4a4f4d59e1b2d4c177efdc6b823e0a7ade826974e4ecdc5c9ea",
+      "/workspace/scratch/7c4e33ee17de/held10-design-work/runtime-source/bundle/topics/visible-flex-larger-amplitude/computations/root_short_bridge.py": "7e00a3336a302ba94c751c09e6f75749d6973c86605269538c8f0b44c60779b4",
+      "/workspace/scratch/7c4e33ee17de/held10-design-work/multistage-source/scripts/db6f-prefix-coupled.py": "37defb33c031fd967ab0e06e086da56f2d67e30dd88bbbcb8e5e13201476511a",
+      "/workspace/scratch/7c4e33ee17de/held10-design-work/multistage-source/scripts/950f-prefix-adaptive-chart-bvp-v2.py": "958a9e2e428f8d64dfc786bed515bad77a208433fa16af7cbbe6f03b1bcc7ebe",
+      "/workspace/scratch/7c4e33ee17de/held10-design-work/multistage-source/scripts/78718-prefix-fourier-jacobian.py": "aaaaafc290401164cbf2eaecd131dd5f866135b69ffe4805b70907fb8e12e462"
+    },
+    "inputs": {
+      "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-single-gentle-linear-calibration-extended-20261128/linear-root-profile.json": "bf3233a3d686a8b04be011cd857477e5ec49bd8200be3aaa5b36fa3ffc1546fb",
+      "/workspace/scratch/7c4e33ee17de/held10-design-work/inputs/reference/chart.json": "dc85dda524e03896b4afa552bd1f859b73cf96f88033565ff910e227034f2f93",
+      "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-bounded-point-cache-port-20261129-b/linear-port.json": "e60ad2956c6a44dc949911a43f4e0e3626f0f9e153dadc78541649a390f6d432",
+      "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-full-J-preparation-20261129-a/literal-initial.npz": "3fdb8bd1ac15f05c4160b296da3463d9349d7a17595feb1c8c0aca195e048175",
+      "/workspace/scratch/7c4e33ee17de/math-research-public/topics/visible-flex-held-10pct/scripts/resume_m3/material_support_factory.py": "29d3b1e74c26a1195034546e4e47bcf784f106021e9a840ea1736445c5597c53",
+      "/workspace/scratch/7c4e33ee17de/held10-design-work/R87-strict-mapped-continuation-small-reference-batches-20261128/attempt-000-core.json": "3d2b3e2afcc8d286701f95fda2d9af6ccb417ddc71e11422985acf5bc7294aed"
+    }
+  },
+  "physical_model": {
+    "lambda": 0.256,
+    "modes": 48,
+    "angular": 1536,
+    "gauge_q": 0.012,
+    "warp_reference": 0.012,
+    "core_config": {
+      "homotopy": 0.256,
+      "curvature_blend": 1,
+      "halfwidth": 0.675,
+      "transition": 0.3,
+      "target_curvature": 0.5,
+      "quadrature_order": 12,
+      "integration_cells": 64,
+      "transition_cells": 24
+    },
+    "fixed_metric_refinement": false,
+    "actual_tail_requested": false
+  },
+  "original_gates": {
+    "tol": 2e-07,
+    "bc_tol": 1e-07,
+    "physical_bc_tol": 2e-09,
+    "max_nodes": 6000,
+    "original_outer_budget": 8
+  },
+  "actual_result": {
+    "solver_success": true,
+    "raw_status": 0,
+    "nodes": 1717,
+    "rms": 1.9916980017373248e-07,
+    "physical_bc_max": 4.768649745586807e-12,
+    "metric_l1": 6.846617353797747e-08,
+    "root_min": 0.003073455942636749,
+    "chart_rho_min": 0.9039999999999999,
+    "samples_s": 3582,
+    "samples_psi": 2320,
+    "core_beta": 1.901739790668893,
+    "core_curvature_lower": 0.7645706356055212,
+    "core_curvature_upper": 1.795462254696028
+  },
+  "original_newton_stats": {
+    "calls": 2,
+    "rejected_domain_trials": 0,
+    "rejected_merit_trials": 2,
+    "accepted_steps": 4,
+    "no_step": 0,
+    "minimum_alpha": 0.25
+  },
+  "original_domain_error_counts": {},
+  "complete_checkpoint_events": [
+    {
+      "file": "unaccepted-nodal-after-newton-call0001-step0000.npz",
+      "sha256": "1d2079927ce104392875e8128104c6ab6e47bc1a645f1d6b77b0193477457ef4",
+      "nodes": 1579,
+      "original_Newton_call": 1,
+      "local_Newton_iteration": 0,
+      "original_accepted_steps": 1,
+      "alpha": 1.0
+    },
+    {
+      "file": "unaccepted-nodal-after-newton-call0001-step0001.npz",
+      "sha256": "987aecfed1bdf4572ffbcb041ee05559413427052b08db09549513ef686b78fd",
+      "nodes": 1579,
+      "original_Newton_call": 1,
+      "local_Newton_iteration": 1,
+      "original_accepted_steps": 2,
+      "alpha": 1.0
+    },
+    {
+      "file": "unaccepted-nodal-after-newton-call0002-step0000.npz",
+      "sha256": "177a0f51aa572473d1042440f9ce2fe106884397104b65f7ee39549a89059551",
+      "nodes": 1717,
+      "original_Newton_call": 2,
+      "local_Newton_iteration": 0,
+      "original_accepted_steps": 3,
+      "alpha": 1.0
+    },
+    {
+      "file": "unaccepted-nodal-after-newton-call0002-step0001.npz",
+      "sha256": "13acdedafa18da49549cc73122fe8c6568e5b1a883e83df5cfafa4104bbdeac7",
+      "nodes": 1717,
+      "original_Newton_call": 2,
+      "local_Newton_iteration": 1,
+      "original_accepted_steps": 4,
+      "alpha": 0.25
+    }
+  ],
+  "original_complete_storage_return_check": {
+    "trace": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-incremental-full-J-20261129-a/original-prefix-csr-prefactor-mapped.jsonl",
+      "sha256": "1a701cd8502aa84153e18a6bd972485db061e06b5f917df77e9d0aa7b20a4491",
+      "bytes": 196294
+    },
+    "returned_complete_factors": 2,
+    "complete_solve_trace_returns": 8,
+    "complete_factor_passes_at_last_return": 15,
+    "zero_J_original_return_is_allowed": true,
+    "only_actual_returned_storage_receipts_checked": true,
+    "no_scientific_acceptance_or_RSS_improvement_inferred": true
+  },
+  "actual_owned_resource_choices_restored": true,
+  "complete_temporary_backing_files_remaining": [],
+  "original_metric_component_observation": {
+    "scope": "Additional observations from the original single metric FFT; all prior scalar outputs retain their original arithmetic. No additional model/flow/integral/FFT or acceptance threshold.",
+    "components": [
+      {
+        "component": "E_minus_1",
+        "metric_l1": 2.5058326264513983e-08,
+        "radial_sample_index": 2018,
+        "s": 0.5235829664310039,
+        "dominant_signed_fft_bin": 147,
+        "dominant_absolute_fft_bin": 147,
+        "dominant_fft_coefficient_abs": 6.4774254426428875e-09,
+        "pointwise_max_abs": 2.5058135344480092e-08,
+        "pointwise_max_psi_index": 0,
+        "pointwise_max_signed_value": 2.5058135344480092e-08
+      },
+      {
+        "component": "F_over_a",
+        "metric_l1": 3.92273356586178e-08,
+        "radial_sample_index": 595,
+        "s": 0.19860775826052465,
+        "dominant_signed_fft_bin": 162,
+        "dominant_absolute_fft_bin": 162,
+        "dominant_fft_coefficient_abs": 2.4431226725470163e-09,
+        "pointwise_max_abs": 2.820938064293754e-08,
+        "pointwise_max_psi_index": 899,
+        "pointwise_max_signed_value": -2.820938064293754e-08
+      },
+      {
+        "component": "G_over_a_squared_minus_1",
+        "metric_l1": 6.846617353797747e-08,
+        "radial_sample_index": 2566,
+        "s": 0.8390377986556122,
+        "dominant_signed_fft_bin": 144,
+        "dominant_absolute_fft_bin": 144,
+        "dominant_fft_coefficient_abs": 1.907080492658609e-08,
+        "pointwise_max_abs": 6.549564468549818e-08,
+        "pointwise_max_psi_index": 1160,
+        "pointwise_max_signed_value": 6.549564468549818e-08
+      }
+    ],
+    "worst": {
+      "component": "G_over_a_squared_minus_1",
+      "metric_l1": 6.846617353797747e-08,
+      "radial_sample_index": 2566,
+      "s": 0.8390377986556122,
+      "dominant_signed_fft_bin": 144,
+      "dominant_absolute_fft_bin": 144,
+      "dominant_fft_coefficient_abs": 1.907080492658609e-08,
+      "pointwise_max_abs": 6.549564468549818e-08,
+      "pointwise_max_psi_index": 1160,
+      "pointwise_max_signed_value": 6.549564468549818e-08
+    },
+    "observed_radial_samples": 3582,
+    "angular_samples": 2320,
+    "worst_matches_original_metric": true,
+    "diagnostic_errors": [],
+    "frequency_scope": "Signed bin of the original uniformly sampled audit psi grid; not a physical high-mode remainder, continuous-angle bound or error-source proof.",
+    "tie_rule": "First original radial sample and first FFT bin at an exactly tied maximum.",
+    "original_gate_unchanged": true
+  },
+  "actual_original_accepted_input_validation": {
+    "operation": "ee1db original accepted_original and true joined-owner checks within next-stage preparation",
+    "tool_session": 56765,
+    "terminal_chunk": "d902ec",
+    "returncode": 0,
+    "true_accepted_source": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-incremental-full-J-20261129-a/original-prefix/run.json",
+      "sha256": "ab28328112d247e8832ef16cf457609492e6898f6212b25d522bd44342bd56c4",
+      "bytes": 29027
+    },
+    "next_command_reference": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-preparation-20261129-a/command.json",
+      "sha256": "a70c83579921752b4fbddda762208bd404c72a86d823e68d8180a264f37be216",
+      "bytes": 83225
+    },
+    "no_new_model_or_audit_called": true
+  },
+  "highest_finite_design_accepted_lambda": 0.256,
+  "accepted_finite_design": true,
+  "continuous_isometry_closure_reach_and_held_target_claimed": false,
+  "nonlinear_tail_and_final_same_g_refinement_remain_unpaid": true,
+  "complete_output_preservation_inputs": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda256-accepted-final-preservation-inputs-20261129-a.json",
+    "sha256": "a3fe83350639917649c6b51c9cccae338ee199c75ad47cb96448555959ccd5f6",
+    "bytes": 23260
+  }
+}

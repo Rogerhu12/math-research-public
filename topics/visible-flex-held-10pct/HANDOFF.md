@@ -4,24 +4,22 @@
 
 ## 1. 规则、授权与完成门
 
-- 最近实际pull后双README已读锚 `24be4071fde56cf7cb24e96ec753ef585a4bc9bb`（2026-11-29 04:39 UTC）。
+- 最近实际pull后双README已读锚 `8c1a57b73707c84c8639a68e8dca9b2d3b84f8a7`（2026-11-29 04:49 UTC）。
 - 私库04:24:11.346422 UTC真pull，已读4601ac1bc44316ecf2e994ffb41b9c93cc391243；根/课题README空diff。QUEUE本会话/2026-11-29进行中；最迟05:24再pull。
 - 两库至少每小时pull；每结论单commit/push，push前pull/rebase后核双README，变更只读diff立即执行并记锚。NFF/fetchfirst/cannotlockref立即循环，不force。PAT只CLI。H<10KB/单MD<100KB/课题<200MB；§15可再生数组不进Git/Release；§12不加审批或重复门；§16新agent明确gpt-6.2-astra/ultra/forknone。已见API/Actions403不换端点规避，CLI Git正常。
 - 完成须同完整g/参数/t域的闭连通C²嵌入连续族；D=diamF0，H有内点/径≥.2D/逐点固定；不对齐δhold≥.1D、全E3含反射δE>0、全时reach≥.03D、全域全时metric≤1e−6。同g空间/频率/时间精化至机器或求解容差，多t小网格及明确严格存在差距，随后提高比例。两δ可异时；λ<1、有限pair、条件预算、源码准备不算完成。
 
-## 2. 唯一活数值：M48 第二网格继续验收
+## 2. 真接受前沿 λ=.256 / M48；唯一活数值推进 .512
 
-ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129，0700普通ext4/dev65056，owner af689fae…。TTY71434，04:06:06.905159真start，PID/PGID/SID6/startticks3948850。完整command62bce07b33dd6d5b73b100e7c4686301769ce6a0203be46d865d03112083bab8/247绑定；源15a42/7633/8593保持。numeric=ROOT/M48-strict-lambda256-incremental-full-J-20261129-a/original-prefix；observer=ROOT/M48-strict-lambda256-incremental-full-J-observer-20261129-a。原λ=.256/tol2e−7/RHS8/全部均值/BC/metric门不变。
+ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129，0700普通ext4/dev65056，owner af689fae…。设计q=warp=.012,k=.5,S=.675,b=.3、phase4/5、held27/50、六缓坡；线性δ=.06809451565377872已付。
 
-[首完整CSR/QR/方向](notes/2026-11-29-design-M48-first-complete-incremental-QR-and-direction-return.md)已真返：229003维/77403014项/1579节点/145状态/48参数；1577records/6314arrays齐，首solve三全pass，normwise4.767956361909215e−26/componentwise1如实保留。此前HWM1127088KiB非最终峰；不重做矩阵。原前两Newton全步α=1已接受，完整状态1d207992、987aecfe；均非BVP接受。
+[λ=.256/M48原门真接受](notes/2026-11-29-design-lambda256-M48-strict-accepted.md)：71434工具bec91a真0，owner04:43:46.758840真join0/remaining0/signals[]，2259.855634s、终态kernel HWM1220104KiB。完整1717点/145状态/48p/47scale；RMS1.9916980017373248e−7≤2e−7，physicalBC4.768649745586807e−12≤2e−9，原3582×2320有限metric6.846617353797747e−8≤1e−6。最高有限设计接受由.128推进.256，不冒全域连续闭族。
 
-原第1mesh RMS约1.49e−6/BC约1.45e−11，原规则增138点→1717。新preJ2完整6a445b8dd78b539e77f7f2a3e2be859d45f55e9c0cc04493ffb30da50842c7b7比987更新；旧CSR/factor原流程真删除，新动态门RAMextra1744231818B/盘2498740224B真过，第二完整CSR/QR/方向亦真返，1715records/6866arrays全齐；第3个Newton α=1已接受，最新1717点完整checkpoint177a0f51aa572473d1042440f9ce2fe106884397104b65f7ee39549a89059551比6a445更新，第二mesh最终结果尚未出。2NPZ/2pointer原观察清单ROOT/M48-first-mesh-complete-states-preservation-inputs-20261129-a.json，14b7b2f5…，下一批保存；全部仍非整场接受。
+run=ROOT/M48-strict-lambda256-incremental-full-J-20261129-a/original-prefix/run.json，ab28328112d247e8832ef16cf457609492e6898f6212b25d522bd44342bd56c4；raw d83590cedd8c216ce9e9d7e47b57b4e05db5cce04a75095ffdb94d8d98d92876；physical80e243a131f258b304dc6f70b624e0274da958f099c4d2d048cd4ec0dd3a5184。完整61原件清单ROOT/M48-lambda256-accepted-final-preservation-inputs-20261129-a.json，a3fe8335…/38951950B，含已存可去重，终态后封存待下一批保存。
 
-完整初猜来自M40→M48真port e60ad295/N1024和全1579×145 lift3fdb8bd1/dc557266：102×4640全部六jet原门通过，共同mean/完整p/47scale/参考系数1保。此初猜与M40来源未接受。M40最终30122真0/1579点RMS1.9916984393790988e−7、BC9.444048874635187e−13过，但全metric1.2172887152626452e−6真拒；全run/raw/physical8d35/7e45/6b1c已保存。
+两完整J/QR、8solve真返，四Newton接受/minα.25/merit拒2；1579→1717，最新完整Newton13acdedaf…，原全部记录/端点/精修保持。首方向normwise4.767956361909215e−26/componentwise1不改历史。临时CSR/factor原流程真清；checkpoint/raw/physical保持。M40完整终态metric1.2172887152626452e−6真拒，只旧初猜；M48原port e60ad/全lift3fdb/dc557不重做。
 
-最高完整接受仍R87 λ=.128/M24/1185点/mean1168/metric6.362597622681736e−7/run683d916f。设计q=warp=.012,k=.5,S=.675,b=.3、phase4/5、held27/50、六缓坡；线性δ=.06809451565377872已付。M32→M40首遗漏频率96→120支持此次升模，但不能把全部metric归因角截断。若本次整体metric略超且内层收敛，优先同完整M/同最终场收紧tol检验径向影响；原scaled RMS不可直接当归一metric或C²误差。源若需改tol须独立明示，绝不热改活代码。
-
-[接受后同M incremental准备](notes/2026-11-29-design-accepted-same-mode-incremental-preparation.md)ee1db完整保40ab真accepted/owner join/原PPoly/mean/全部节点门，仅选15a/8593及来源metadata；四逆变换全文同原main，compile/help/describe真0。未接受.256不生成预测或owner，tol2e−7不变。
+[同M完整incremental桥](notes/2026-11-29-design-accepted-same-mode-incremental-preparation.md)ee1db已实际消费原accepted_original、完整physical/mean及真owner门，56765/d902ec真0。新唯一98651于04:45:34.757081真start（660997），PID/PGID/SID6/start4185635，目标.512；command ROOT/M48-lambda512-incremental-full-J-preparation-20261129-a/command.json，a70c83579921752b4fbddda762208bd404c72a86d823e68d8180a264f37be216/259绑定，原单accepted raw分支保全1717×145，无伪secant。numeric=ROOT/M48-lambda512-incremental-full-J-20261129-a/original-prefix。fresh RAM3626397696≥1913793930/盘18344337408≥2507128832真过；15a/7633/8593、tol2e−7、RHS8、所有原门不变。备用a63c严格tol仅source-only检查，未选未跑。
 
 ## 3. λ1之后的实际完整链
 
