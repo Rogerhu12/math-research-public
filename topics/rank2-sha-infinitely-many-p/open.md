@@ -62,3 +62,7 @@ R1076原Prym/103-Soulé的hδ=0单位门、原BK整p²格、p−3jet、全Fourie
 ### R1077§6：原C中性固定梯度非零与单槽native的完整零
 
 同一R′_h给真实中性Cauchy全和非零；CDκ与原CB8又逐盘使单槽native部分为零。剩余p-Δ角不可由共同参数协变消掉。 [同编号全文](results/R1077-e63-full-sha-robert-source-and-invariant-readers.md)。
+
+### R1071§24：完整Krylov边界接入原306生产
+
+相同新算法的公开软件已真实通过；原99代码pin和全部厚点验收保全，新103项生产已部署，终态待实际读取。 [同编号全文](results/R1071-original-descended-pencils-and-complete-thick-pullbacks.md)。
