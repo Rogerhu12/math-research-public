@@ -1,0 +1,173 @@
+{
+  "kind": "actual_lambda512_M48_original_incremental_QR_engineering_terminal",
+  "observed_utc": "2026-11-29T05:27:35.835413+00:00",
+  "scope": "True owner termination after complete third CSR and before third QR return. No final BVP, metric or source-acceptance result is inferred.",
+  "actual_tool": {
+    "session": 98651,
+    "terminal_chunk": "dfb76c",
+    "exit_code": 247
+  },
+  "actual_owner": {
+    "terminal": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-observer-20261129-a/actual-original-command-terminal.json",
+      "sha256": "b10a7c5e5144b73070047806b9ee467755e00dce6ab9a45d04958f9bace39762",
+      "bytes": 10501
+    },
+    "first_start": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-observer-20261129-a/first-original-command-started.json",
+      "sha256": "3bad61b10ea6fc0df26ad900a86b63cfa953807260cf1e3df1f76673f8ffa427",
+      "bytes": 9011
+    },
+    "utc": "2026-11-29T05:23:33.907548+00:00",
+    "child_returncode": -9,
+    "elapsed_seconds": 2279.152502703997,
+    "cleanup": {
+      "leader": {
+        "pid": 6,
+        "state": "R",
+        "ppid": 5,
+        "pgid": 6,
+        "sid": 6,
+        "start_ticks": 4185635,
+        "uid": 1000
+      },
+      "returncode": -9,
+      "initial_live_members": 0,
+      "remaining_live_members": 0,
+      "signals": [],
+      "leader_observed_with_WNOWAIT": true,
+      "leader_reaped_only_after_session_cleanup": true,
+      "all_signals_bound_to_original_owned_session": true
+    },
+    "kernel_joined_children_maxRSS_KiB": 1197476,
+    "maximum_sampled_single_process_RSS_bytes": 1226424320
+  },
+  "actual_command": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-preparation-20261129-a/command.json",
+    "sha256": "a70c83579921752b4fbddda762208bd404c72a86d823e68d8180a264f37be216",
+    "bytes": 83225
+  },
+  "complete_bound_source_and_input_count": 259,
+  "target": {
+    "homotopy": 0.512,
+    "modes": 48,
+    "angular": 1536,
+    "nodes": 1717,
+    "state_components": 145,
+    "parameters": 48,
+    "requested_tol": 2e-07,
+    "whole_BVP_accepted": false,
+    "whole_original_solver_returned": false,
+    "final_raw_and_physical_return_available": false
+  },
+  "highest_whole_accepted_frontier": {
+    "homotopy": 0.256,
+    "modes": 48,
+    "source_run": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-strict-lambda256-incremental-full-J-20261129-a/original-prefix/run.json",
+      "sha256": "ab28328112d247e8832ef16cf457609492e6898f6212b25d522bd44342bd56c4",
+      "bytes": 29027
+    }
+  },
+  "actual_accepted_Newton_steps": [
+    {
+      "original_accepted_steps": 1,
+      "alpha": 1.0,
+      "nodes": 1717,
+      "checkpoint": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-20261129-a/original-prefix/unaccepted-nodal-after-newton-call0001-step0000.npz",
+        "sha256": "0fdb57c3c0f6cb794215a0ca3a6d05b86c7ea1167aa939e0edf74c89923fdc76",
+        "bytes": 2007184
+      },
+      "local_factor_count": 1
+    },
+    {
+      "original_accepted_steps": 2,
+      "alpha": 1.52587890625e-05,
+      "nodes": 1717,
+      "checkpoint": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-20261129-a/original-prefix/unaccepted-nodal-after-newton-call0001-step0001.npz",
+        "sha256": "08b1d470e73f9af79810835c0418a5bf2ab6648ebb502d813a40d639a84d75e1",
+        "bytes": 2007184
+      },
+      "local_factor_count": 1
+    },
+    {
+      "original_accepted_steps": 3,
+      "alpha": 0.00048828125,
+      "nodes": 1717,
+      "checkpoint": {
+        "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-20261129-a/original-prefix/unaccepted-nodal-after-newton-call0001-step0002.npz",
+        "sha256": "445dc0a1319fc609374c50c6bfd39b36dc15160795a79b758143e4a48623a883",
+        "bytes": 2007184
+      },
+      "local_factor_count": 2
+    }
+  ],
+  "latest_complete_pre_J": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-20261129-a/original-prefix/latest-unaccepted-nodal-checkpoint.json",
+    "sha256": "2376d901747049a69c7b59faac31f89cf47496513d11bacc0f07afe5c0e57ab1",
+    "bytes": 2907
+  },
+  "actual_third_CSR": {
+    "event": "complete_CSR_assembly_return",
+    "elapsed_seconds": 2263.584089156997,
+    "assembly_seconds": 119.59599948200048,
+    "dimensions": {
+      "n": 145,
+      "nodes": 1717,
+      "parameters": 48
+    },
+    "complete_intervals_written": 1716,
+    "original_full_width_endpoint_rows_written": true,
+    "original_middle_parameter_update_retained": true,
+    "complete_trace": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-20261129-a/original-prefix-direct-csr.jsonl",
+      "sha256": "ab366e19a50808e842dc9aee085984c2cc213923ab08cca5912c16c86d4ddb02",
+      "bytes": 10571
+    }
+  },
+  "actual_QR": {
+    "starts": 3,
+    "complete_returns": 2,
+    "complete_solve_returns": 5,
+    "last_event": {
+      "event": "factor_start",
+      "seconds": 2263.6496394440037,
+      "factor": 3
+    },
+    "original_full_trace": {
+      "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-20261129-a/original-prefix-block-qr.jsonl",
+      "sha256": "5a056f0eefc73db9d9ca77f8c78aca52ef2213756a16e911790ffad13f66a6ce",
+      "bytes": 20895
+    },
+    "third_constructor_returned": false,
+    "third_full_factor_not_inferred_from_preallocation": true
+  },
+  "retained_complete_CSR_candidate": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-incremental-full-J-20261129-a/original-prefix/retained-complete-CSR-candidate.json",
+    "sha256": "16605a70216d5d4d24f9a3ff475f6480e7b6692bb0b6a6470df6a9a1667c689d",
+    "bytes": 81776
+  },
+  "current_CSR_reuse_safe_not_yet_established": true,
+  "storage_disposition": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-terminal-evidence-20261129-a/storage-disposition.json",
+    "sha256": "80e19328b4a9d4e7710f59234d5b0acc82f6d9aaf7092679b1088c2f89268ee1",
+    "bytes": 4473
+  },
+  "termination_reason": {
+    "unknown": true,
+    "cgroup_memory_files_unreadable": true,
+    "OOM_not_established": true,
+    "observer_owned_signals": [],
+    "engineering_failure_not_a_lambda_bisection_trigger": true
+  },
+  "preservation_manifest": {
+    "path": "/workspace/library-files/held10-execution-7c4e33ee17de-20261129/M48-lambda512-engineering-terminal-preservation-inputs-20261129-a.json",
+    "sha256": "3503db9a4f0f42717d3d2b3347e8a8bf7ff6875563d122ac5f3fc3a7b26b9c9e",
+    "bytes": 19273
+  },
+  "next_scope": "Keep the same target and full state. Validate a narrow first-J replay of the complete retained postprune CSR with all original state/source/shape/hash/prune/QR/refinement gates. No numeric restart is claimed here.",
+  "new_numeric_process_started": false,
+  "scientific_arrays_embedded_in_this_public_note": false
+}

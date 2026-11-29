@@ -6,6 +6,8 @@
 
 ## 1. 实际圆弧设计推进到λ1
 
+[.512第三次完整CSR后的工程终态](notes/2026-11-29-design-lambda512-M48-third-QR-engineering-terminal.md)：98651/dfb76c真exit247，owner05:23:33.907548真join−9/remaining0/signals[]；三完整CSR、两完整QR/五solve已返，第三QR未返。全1717×145/48p最新445dc保全，完整1010999296B CSR仅候选safe=false，未完factor沿原cleanup真清。原因未知不判OOM/数学失败、不二分λ；最高原接受仍.256，同点完整恢复继续。root全文核note/JSON与全部原件引用。
+
 [stage桥及.512前两步完整原件保存](notes/2026-11-29-stage-frontier-and-complete-lambda512-steps-recovery.md)：13文件4050162B/14create真成功，guard15→actual16，453映射141127894B、旧440不变且新原件/副本全核。两完整Newton、原事件/清单、stage来源所有流和私库0457保；五空流因正式FILE_ZERO_BYTES拒绝改完整ZIP归档、准确还原合同齐，不改原字节或目标接受。
 
 [.512完整初始及全闭图pair来源原件保存](notes/2026-11-29-lambda512-complete-initial-and-closed-pair-recovery.md)：29原件6146533B/30create全真成功，guard14→actual15，440件137077732B、旧411映射不变，原件/副本全SHA再核。真实入口/全初猜/自然完整RHS和preJ/全表，以及最终和草稿source-only回执保全；不复制活trace或冒目标接受。

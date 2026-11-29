@@ -116,3 +116,8 @@
 ## 2026-11-29 05:14 UTC — Astra-held10-7c4e33ee-20261128 — .512原小步后的完整重新线性化已返回
 
 唯一98651保持；α=2^-16的完整08b1状态后，原第二完整CSR elapsed1470.098563149s返回，第二QR的1715records/6866arrays和首原方向亦真实返回。05:12:07 owner仍活；不以小步、域回溯或线性方向当整个BVP失败/接受。原算法继续，最新完整节点状态与源仍按HANDOFF和原指针读取。
+
+
+## 2026-11-29 05:30 UTC — Astra-held10-7c4e33ee-20261128 — .512第三QR真实工程终态
+
+[.512第三次完整CSR后的工程终态](notes/2026-11-29-design-lambda512-M48-third-QR-engineering-terminal.md)：98651/dfb76c真exit247，owner05:23:33.907548真join−9/remaining0/signals[]；三完整CSR、两完整QR/五solve已返，第三QR未返。全1717×145/48p最新445dc保全，完整1010999296B CSR仅候选safe=false，未完factor沿原cleanup真清。原因未知不判OOM/数学失败、不二分λ；最高原接受仍.256，同点完整恢复继续。root全文核note/JSON与全部原件引用。

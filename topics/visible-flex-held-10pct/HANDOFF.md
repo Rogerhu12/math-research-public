@@ -4,12 +4,12 @@
 
 ## 1. 规则、授权与完成门
 
-- 最近实际pull后双README已读锚 `ad935f22b784dcb19ebb4be293518e9d0c241ba6`（2026-11-29 05:15 UTC）。
+- 最近实际pull后双README已读锚 `1a6d253453d430157de966ae1c585f0a59fac10b`（2026-11-29 05:29 UTC）。
 - 私库04:57:44 UTC真pull，已读c1013114738f8deeb8bbc736d68bf84a70e47d75；根/课题README空diff。QUEUE本会话/2026-11-29进行中；最迟05:57再pull。
 - 两库至少每小时pull；每结论单commit/push，push前pull/rebase后核双README，变更只读diff立即执行并记锚。NFF/fetchfirst/cannotlockref立即循环，不force。PAT只CLI。H<10KB/单MD<100KB/课题<200MB；§15可再生数组不进Git/Release；§12不加审批或重复门；§16新agent明确gpt-6.2-astra/ultra/forknone。已见API/Actions403不换端点规避，CLI Git正常。
 - 完成须同完整g/参数/t域的闭连通C²嵌入连续族；D=diamF0，H有内点/径≥.2D/逐点固定；不对齐δhold≥.1D、全E3含反射δE>0、全时reach≥.03D、全域全时metric≤1e−6。同g空间/频率/时间精化至机器或求解容差，多t小网格及明确严格存在差距，随后提高比例。两δ可异时；λ<1、有限pair、条件预算、源码准备不算完成。
 
-## 2. 真接受 .256/M48；唯一活数值 .512/M48
+## 2. 真接受 .256/M48；.512第三QR工程终态待同点恢复
 
 ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129，0700普通ext4/dev65056，owner af689fae…。R87设计q=warp=.012,k=.5,S=.675,b=.3、phase4/5、held27/50、六缓坡；线性δ=.06809451565377872已付。
 
@@ -19,7 +19,9 @@ ROOT=/workspace/library-files/held10-execution-7c4e33ee17de-20261129，0700普�
 
 [唯一.512后继](notes/2026-11-29-design-lambda512-M48-incremental-actual-start.md)：ee1db实际通过原accepted_original/完整mean/真owner，56765/d902ec真0。98651于04:45:34.757081真start（660997），PID/PGID/SID6/start4185635；command ROOT/M48-lambda512-incremental-full-J-preparation-20261129-a/command.json，a70c83579921752b4fbddda762208bd404c72a86d823e68d8180a264f37be216/259绑定。全1717×145/48p初猜76d66为单accepted raw原分支，无伪secant。numeric=ROOT/M48-lambda512-incremental-full-J-20261129-a/original-prefix。15a/7633/8593、tol2e−7/RHS8/原全部门保持。
 
-初域18.7406s真过，首CSR449.012145655s、完整QR1715records/6866arrays/原方向已返。前两原Newton α1、2^-16真接受，完整0fdb57c3/08b1d470，后者与preJ2逐字同；全部已保存。05:03:38仍live，RHS38/BC4均真返，原第二完整J已按原规则刷新；门RAMextra1744199050/盘2498740224B真过，旧CSR/factor真清。第二完整CSR已elapsed1470.098563149s真返，第二完整QR/原direction亦真返（1715records/6866arrays/constructor=true），05:12:07仍live；小步和域拒绝不冒数学失败或目标BVP通过，继续等原全验收。当前新增小清单b253e03b及64e73cbd原观察已保存。备用a63c仅source-only、未选未跑。
+[.512第三完整CSR后的真实工程终态](notes/2026-11-29-design-lambda512-M48-third-QR-engineering-terminal.md)：98651/dfb76c真exit247；owner05:23:33.907548真join child−9，2279.152503s，remaining0/signals[]、WNOWAIT后cleanup再reap，terminal b10a7c5e。kernel1197476KiB/sample1226424320B，不判OOM或数学失败。三完整CSR已返、前两完整QR/五solve已返，第三factor仅start未return。三Newton α1、2^-16、2^-11完整0fdb/08b1/445dc；最新445dc与preJ3同，仍非全BVP接受。
+
+第三完整CSR含1716区间/全部endpoint/参数，postprune1/只读三数组布局齐；1010999296B backing保为候选，retained-complete-CSR-candidate.json/16605a70明确safe=false。真实join后原cleanup仅清未完factor，不动CSR；storage-disposition80e193。62sealed小原件/完整状态清单3503db9a待外存，第三步已保存。design独占核最窄同点完整CSR reader→15a恢复，analytic/tail只读核绑定和真实阶段；尚无新数值owner。工程终止不二分λ，原全节点/模数/mean/β/所有门保持。备用a63c仅source-only、未选未跑。
 
 ## 3. λ1之后的实际完整链
 
