@@ -306,6 +306,12 @@ def refine(proj,stage,x,steps,top):
                       exact_target=row['target_sha'],common_target=row['common_target_sha'])
             break
     proj.emit('fixed_spectral_selected',selected=row,steps_sha=proj.arc.hashfile(stage.records))
+    radial_test=int(os.environ.get('ASTRA_FIXED_INTRINSIC_BALLS','0'))
+    if radial_test:
+        disk=proj.module('3f95_short_arc_intrinsic_test_disks')
+        proj.emit('fixed_intrinsic_disk_fixture',**disk.self_test())
+        proj.emit('fixed_intrinsic_disk_comparison',target=row['target_sha'],
+                  common_target=row['common_target_sha'],**disk.stage_diagnostic(proj,stage,radial_test))
     frame_steps=int(os.environ.get('ASTRA_FIXED_FRAME_STEPS','0'))
     if frame_steps<0:
         raise ValueError('ASTRA_FIXED_FRAME_STEPS must be nonnegative')
