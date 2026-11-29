@@ -7,10 +7,7 @@ including the G12 numerical backend are those of the registered reconstruction.
 import argparse
 import hashlib
 import importlib.util
-import json
-import os
 from pathlib import Path
-import shutil
 import subprocess
 import sys
 import urllib.request
@@ -63,6 +60,8 @@ def main():
     parser.add_argument('--scripts', required=True, type=Path)
     parser.add_argument('--directory', required=True, type=Path)
     parser.add_argument('--prefix-file', type=Path)
+    parser.add_argument('--bounded-final', action='store_true',
+                        help='Recompute byte-checked packets in the same final inplace H2 core')
     args = parser.parse_args()
     work, scripts = args.directory.resolve(), args.scripts.resolve()
     prior = load(scripts / '2ecf-r262-four-field-reconstruction.py')
@@ -86,6 +85,8 @@ def main():
             '6a65-m12-stream-tail-multiple-diagnostic-windows.py',
         ):
             command = [sys.executable, __file__, 'local-source', str(work/'raw-cache'), *command[1:]]
+        if args.bounded_final and len(command)>=2 and Path(command[1]).name=='2ecf-m12-h2-inplace-cached-lm.py':
+            command=[command[0],str(scripts/'3f95_r262_bounded_lm.py'),*command[2:]]
         return original_run(command, *params, **kwargs)
     subprocess.run = stage_run
     sys.argv = [str(prior.__file__), '--scripts', str(scripts), '--directory', str(work)]

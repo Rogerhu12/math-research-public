@@ -40,6 +40,8 @@ def main():
     parser.add_argument('--scripts',type=Path,default=Path(__file__).resolve().parent)
     parser.add_argument('--work',type=Path,required=True)
     parser.add_argument('--out',type=Path,required=True)
+    parser.add_argument('--bounded-packets',action=argparse.BooleanOptionalAction,default=True,
+        help='Recompute repeated exact-value source packets in the same H2 core')
     args=parser.parse_args()
     s,w,o=args.scripts.resolve(),args.work.resolve(),args.out.resolve()
     d=w/'h2-c2-m48-g12-04r1'
@@ -122,10 +124,11 @@ def main():
     if not source.exists():
         run('6a65-m12-original-common-cut-prefix-source-bounds.py',*common,'--tail-report',q,'--tail-cache',
             str(q)+'.npz','--out',source)
+    solver=s/('3f95_r262_bounded_lm.py' if args.bounded_packets else '2ecf-m12-h2-inplace-cached-lm.py')
     run('2ecf-m12-refinement-execute.py',*common,'--old-grid',g,'--old-field',f,'--old-result',r,
         '--old-correction-bounds',bounds,'--new-grid',new,'--query-report',q,'--query-cache',
         str(q)+'.npz','--source-bounds',source,'--out-dir',o,
-        '--solver-entry',s/'2ecf-m12-h2-inplace-cached-lm.py','--lambda-step','1e-13',
+        '--solver-entry',solver,'--lambda-step','1e-13',
         '--steps',1,'--hessian-step-cap','.05','--block',24,'--normal-assembly-block',8)
 
 
