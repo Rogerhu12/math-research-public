@@ -1,0 +1,14 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "kind": "actual-local-git-pull-rebase",
+  "before": "97f974d03866fcd02c1dd275ce0280fac901fa43",
+  "after": "2b2196d846d214cf941cba49c70e9375fa2bff2a",
+  "afterLocalHead": "2b2196d846d214cf941cba49c70e9375fa2bff2a",
+  "utc": "2026-11-29T23:46:30.377684+00:00",
+  "rules": {
+    "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+    "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+  },
+  "rulesUnchanged": true,
+  "partialCloneFilter": "blob:none"
+}
