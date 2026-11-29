@@ -389,3 +389,5 @@
 - [R931 — 正负双模拱及某一真实源点对整个首桥的两法球；90项待首次公开核验](results/R931-alternating-height-arches-and-two-complete-marked-normal-balls.md)
 
 - [R932 — 真有限静帽、完整壳的几何界与所有刚配准的体惯量下界；676项待首证](results/R932-a-visible-fixed-cap-and-an-inertia-bound-for-every-rigid-registration.md)
+
+- [R928 — 完整 R900 末翼的严格凹性与不相容锥法向；指定八幅度族整体排除](results/R928-strict-concavity-and-incompatible-cone-normal-at-the-R900-terminal-wing.md)
