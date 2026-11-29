@@ -313,3 +313,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1078 §52：固定权三 CM 系数的真实椭圆单位射线
 
 **已证明。** 固定E₁的三二点函数F在真β盘二阶首系数6给权e₁²的非p幂W，其系数正是CM跨曲线Hom块。完整ℓ挠范数和Hilbert90给同一全辅助素射线Zℓ(W)，真实ℓ估价为−ind(W^h)，保全部共轭位；不是任择局部同型类。 [完整证明](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。
+
+### R1078 §53：相对二点符号中的原秩二函数和真实高层读数
+
+**已证明。** 带真实驯平移的两槽符号经规范Miller修边，水平剩余准确为4U(aA−bB−Z₀)([−aA]−[−bB])，其中U是原秩二函数。真高层Hilbert读数保同一剪切和一次p成本；平移的一次行与未平移二次行的Galois权不同，不能混用；原usual坏到该剪切的映射仍未付。 [完整证明](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。

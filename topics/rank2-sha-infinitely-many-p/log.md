@@ -384,3 +384,7 @@ K=−15的两个父均权一，靶属周期由两固定二次扭的精确L/Ω=4�
 ### 2026-11-29 15:39:46 UTC — R1078 §52
 
 固定E₁的三二点函数F在真β盘二阶首系数6给权e₁²的非p幂W，其系数正是CM跨曲线Hom块。完整ℓ挠范数和Hilbert90给同一全辅助素射线Zℓ(W)，真实ℓ估价为−ind(W^h)，保全部共轭位；不是任择局部同型类。 [全文](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。单结论即推；备用API公开febd62356842dc6c0f87801742f91f7fd38a3b21、私库f89763315651f5604b3a79e39034848327a071ab，四README/QUEUE保持；最新实际pull公开14:53:03/私库14:53:10，执行器仍不可用。
+
+### 2026-11-29 15:40:04 UTC — R1078 §53
+
+带真实驯平移的两槽符号经规范Miller修边，水平剩余准确为4U(aA−bB−Z₀)([−aA]−[−bB])，其中U是原秩二函数。真高层Hilbert读数保同一剪切和一次p成本；平移的一次行与未平移二次行的Galois权不同，不能混用；原usual坏到该剪切的映射仍未付。 [全文](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。单结论即推；备用API公开21d286b5b83b72bbc9b1f7c9f3e84fe8f94bff7c、私库5065210b1bdab18ec7dbf81d0a113c79fd8e62bf，四README/QUEUE保持；最新实际pull公开14:53:03/私库14:53:10，执行器仍不可用。
