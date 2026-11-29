@@ -327,3 +327,5 @@
 - [R942](R942-the-addressed-trailing-turn-defect-and-symmetric-true-arclength-response.md)：115首真实尾点限制，新独立对称弧模式、实际长度积分/全g0谱导数；不授全Gram或全reach。
 
 - [R943](R943-exact-positive-shoulders-amplify-the-cap-pulse-in-world-position.md)：精确原正K肩必须放大真实帽一阶脉冲；归一化世界位移不一致紧，非全强C²存在性否定。
+
+- 116：[官方三家错误与完整原身份](../notes/2026-11-29-run116-official-terminal-and-three-original-family-errors.json)，实际0/18、0/9、0/207、0/21；双进程exit0不冒科学成功，继续原预算修复。
