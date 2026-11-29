@@ -27,7 +27,6 @@ root于2026-11-29T20:32:22.578618+00:00在公共Actions临时partial sparse clon
 <!--run124-fixed-analytic-guide-complete-spheres-standard-forward-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-standard-forward-46296788551-1.json) 双README真pull 99c6a4779d853fd7422ba8e08dc4919a4c8a7145
 <!--run120-null-moment-straight-intervals-short-gc-->120 [实测](notes/run120-null-moment-straight-intervals-short-gc-46272412520-1.json) 双README真pull 41e48ea4fc4c8646e0319e9c6b67cca8a6d3ed9e
 <!--run120-null-moment-straight-intervals-long-gc-->120 [实测](notes/run120-null-moment-straight-intervals-long-gc-46272412520-1.json) 双README真pull 1321b0b13e7fd2d7bcb0a0ddd0f0cb3f4d24b389
-<!--run121-compensated-common-rotation-middle-gc-->121 [实测](notes/run121-compensated-common-rotation-middle-gc-46285742402-1.json) 双README真pull 4c67d7ff003a04a5bb15d11c175b0e8834fac83c
 <!--run123-strong-end-expanded-affine-annuli-long-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-long-gc-46292713295-1.json) 双README真pull 839aac504bc9732c135eb356ba439b0da5177887
 <!--run123-strong-end-expanded-affine-annuli-middle-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-middle-gc-46292713295-1.json) 双README真pull edc854ee3698c2bf16c1767ce438a7c5f5a52d0e
 <!--run123-strong-end-expanded-affine-annuli-short-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-short-gc-46292713295-1.json) 双README真pull 998c64bc19cb393ee623bb7a09d797e332bec7ea
@@ -40,3 +39,4 @@ root于2026-11-29T20:32:22.578618+00:00在公共Actions临时partial sparse clon
 <!--run124-fixed-analytic-guide-complete-spheres-enriched-reverse-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-enriched-reverse-46296788551-1.json) 双README真pull 286c486952316d8f3c80a4ef4aa0c11a470a7396
 <!--run122-curved-dwell-true-metric-triples-short-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-short-gc-46287467262-1.json) 双README真pull 191219b91b2a92d1a5a0ff370e790e2fa3be9880
 <!--run124-fixed-analytic-guide-complete-spheres-enriched-forward-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-enriched-forward-46296788551-1.json) 双README真pull e962d1af5fd3eb43225f723a85e1ac1bcf627bd0
+<!--run121-compensated-common-rotation-middle-gc-->121 [实测](notes/run121-compensated-common-rotation-middle-gc-46285742402-1.json) 双README真pull 2036487513148032a7aef50239ddba0738dd0d11
