@@ -90,7 +90,10 @@ def main():
     p.add_argument("--peak-steps",type=int,default=12)
     p.add_argument("--top",type=int,default=3)
     p.add_argument("--angles",type=int,default=16384)
+    p.add_argument("--exchange-rounds",type=int,default=0)
+    p.add_argument("--exchange-steps",type=int,default=12)
     o=p.parse_args()
+    if o.exchange_rounds<0 or o.exchange_steps<1:raise ValueError("Invalid physical peak exchange budgets")
     if min(o.steps,o.peak_steps,o.top)<1 or o.angles<16384 or o.angles&(o.angles-1):
         raise ValueError("Positive genuine solves and a power-of-two dense angular grid are required")
     fp=o.historical_scripts/"3f95_short_arc_native_homotopy.py"
@@ -243,6 +246,10 @@ def main():
               old_peak=max(a,key=lambda z:z["peak"]),new_peak=max(b,key=lambda z:z["peak"]),receipt=sha(path))
     if not messages["union_decreased"] or not bmax<amax:
         raise ArithmeticError("The actual 192 field did not improve both same-site comparisons")
+    if o.exchange_rounds:
+        exchange=load(HERE/"3f95_short_native_a192_peak_exchange.py")
+        exchange.refine(proj,old,final,y,child_row,o.out/"actual-192-peak-exchange",
+                        o.exchange_rounds,o.exchange_steps,o.top,o.allow_new_target)
 
 
 if __name__=="__main__":
