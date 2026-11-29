@@ -21,9 +21,9 @@ root于2026-11-29T15:35:17.316107+00:00在公共Actions临时partial sparse clon
 ## 各原runner真实规则读取与实际运行
 
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) e2007954fc771545c4d93ef45e219ee079f3d55f
-<!--run120-null-moment-straight-intervals-long-gc-->120 [实测](notes/run120-null-moment-straight-intervals-long-gc-46272412520-1.json) 双README真pull 4f3f76f19ae94089e63dae8b9ba04980dae3e81b
 <!--run119-symmetric-tail-physical-extreme-gram-->119 [实测](notes/run119-symmetric-tail-physical-extreme-gram-46257008692-1.json) 双README真pull e9a67211f7a8c680d911daed94b1d9556d600831
 <!--run120-null-moment-straight-intervals-short-gc-->120 [实测](notes/run120-null-moment-straight-intervals-short-gc-46272412520-1.json) 双README真pull 288776cda07a3f2367489255c2e0365bcd4b2d88
 <!--run120-null-moment-straight-intervals-middle-gc-->120 [实测](notes/run120-null-moment-straight-intervals-middle-gc-46272412520-1.json) 双README真pull f928347b4fcdb2ea4072c6bfe074cb4165c5acd3
 <!--run118-signed-return-positive-island-spheres-->118 [实测](notes/run118-signed-return-positive-island-spheres-46260937449-1.json) 双README真pull ed4634b41fde5d2ebbf8c514dd2f40276cd287dd
 <!--run115-nonplanar-arclength-counterdwells-->115 [实测](notes/run115-nonplanar-arclength-counterdwells-46251774404-1.json) 双README真pull a903fc78e932ef2dc940ea83b19f93e61e4d1fc4
+<!--run120-null-moment-straight-intervals-long-gc-->120 [实测](notes/run120-null-moment-straight-intervals-long-gc-46272412520-1.json) 双README真pull a93524d096cf6791a92f01f3c52e4c8b1ae7491e
