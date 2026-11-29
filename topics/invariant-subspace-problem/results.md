@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜已证明：零点 degree2 整个原分支为空。** [R150 七原普通数域排除](results/R150-appendix-essential-four-unit-four-reduced-points-entire-zero-degree-two-ordinary-seven-source-exclusion.md)：唯一首次3505为1.830936秒exit0；准确Rν度66五因子及原重数20/9/10/2/1全覆盖，ν/ν±2旧unit、另线性与25次整域全部x6根原gcd得1，五份ordinary七原+φ和35actualden末返；乘原重数返原理想1并保厚度，结合已闭半权/邻边零及所有旧边界关闭整个degree2。零点现余degree3/4；R150/ISP未解。
+
 - **2026-11-29｜三邻非零矩的相邻两缺边图完整 Gram 恢复。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-adjacent-missing-edges-original-Gram-recovery.md)以真CA/EA/H(A)/H(w)付同一q³和新y+z−1单位，所有四条余边由三个原邻值恢复；原m尺度、全部根/分母与物理范围保留。没有排空本型，仍须其余原梯度。
 
 - **2026-11-29｜三邻非零矩的三对相对零活动边含厚度排空。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-nonzero-moment-opposite-zero-edge-faces-are-empty.md)由四个原普通节点偏导与Ew给μ²和p2普通源，再用已付邻值差单位返1；另外四边全部允许为零。几何活动图准确余三型，保留减两邻边且中心ABC，未排这些余型。

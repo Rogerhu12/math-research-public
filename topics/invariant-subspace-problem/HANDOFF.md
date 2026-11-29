@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 26acaf01612b769dec31e1a6315f4132c76144e9（2026-11-29T13:10:21.323968+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** e1f28b4c5002ca2ea5bf8fe3879074d6131de034（2026-11-29T13:22:13.765549+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE本会话进行中；2026-11-29 12:37:43 UTC恢复部分检出后真实pull，根规则无变、状态相符；私有回执不公开。
 - **执行环境：** 本地终端真实pull/rebase/push持续；API限流后停用。题12:39:47核155574766B、无MD≥100KB/单件>5MiB[回执](notes/2026-11-29-topic-metadata-size-1239-8542.json)，13:39前复核。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-new-seven-first-3500-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-entire-degree2-3505-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5仅Cat3/dimW4/y∉W；rankH3闭，rankH4余211/1⁴。degree3相邻缺边Gram恢复/三型及degree4保档。degree2核心≤972的新[七原QQ首源](notes/2026-11-29-unit1111-zero-degree-two-H9-C9-seven-original-QQ-field-first-8542-input.md)已登记、尚未执行：07fde4b37d9e，120s/1GiB/外135；唯一12列Rν+第一adj→全QQ因子重数→同x固定七原→literal旧unit^6，末ordinary七原+φ及全部actualden。根紧接唯一native运行3505，未返尾冻结；不触旧unit211冻目标，不宣整空。
+- 外均值5仅Cat3/dimW4/y∉W；rankH3闭，rankH4余211/1⁴。新[零点degree2整个分支已闭](results/R150-appendix-essential-four-unit-four-reduced-points-entire-zero-degree-two-ordinary-seven-source-exclusion.md)：3505唯一首次七原QQ运行1.830936秒exit0，Rν度66五因子原重数20/9/10/2/1全部ordinary七原+φ及实际den返回；ν/ν±2旧unit，其余线性/25次整域全x6给1，保全部厚度。零点现只余degree3/4；degree3相邻缺边Gram恢复/已闭碰撞及相对零边保档，继续剩余；ISP未解。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭

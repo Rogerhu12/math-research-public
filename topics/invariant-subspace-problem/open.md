@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-new-seven-first-3500-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-entire-degree2-3505-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；degree3三邻碰撞/相对零边已闭、相邻缺边Gram恢复及degree4保档。degree2新[七真原值唯一首次输入](notes/2026-11-29-unit1111-zero-degree-two-H9-C9-seven-original-QQ-field-first-8542-input.md)已完整登记但未执行：源07fde4b37d9e/21218B，输入5a8e5569；固定120秒/1GiB、外135。只做H9/C9固定12列R及第一伴随、全QQ因子原重数、各整域全部x6根按固定七原顺序，末目标1/整域恒零旧atom/选定literal旧unit乘积^6；普通七分子+φ再乘全部实际原den，Gtilde靠γ³=G付款，不倒norm/M/未知头。全局乘积保原重数普通返还。根安排唯一3505 native；超时/断言等未返字段全部冻，不重序/续预算/换目标。其它原物理条件仍保。
+1. rankH4余211/1⁴；[零点degree2整闭](results/R150-appendix-essential-four-unit-four-reduced-points-entire-zero-degree-two-ordinary-seven-source-exclusion.md)，连此前半权/AB0及完整旧边界。3505唯一首次07fde4b源，13:10:37.763176–13:10:39.595410 UTC，1.830936秒exit0/RSS33376KiB；Rν度66五因子原重数20/9/10/2/1，前三旧unit，另线性域gcd6,1,1,1,1,0及25次整域6,1,0，全部ordinary七分子+φ和35actualden回返，零保留域；原重数乘积普通提升，不弃厚度或γ³=G，未重跑。零点只余degree3/4：degree3碰撞/相对零边整闭，相邻缺边已有完整Gram恢复，继续尚余原图；degree4原物理与全部m分支保留。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
