@@ -29,5 +29,5 @@ root于2026-11-29T12:18:43.722383+00:00在公共Actions临时partial sparse clon
 <!--run118-signed-return-positive-island-spheres-->118 [实测](notes/run118-signed-return-positive-island-spheres-46260937449-1.json) 双README真pull 92274db2fc44164ec872a5cadd8c7d71f9c5261e
 <!--run100-screened-physical-two-rim-tori-->100 [实测](notes/run100-screened-physical-two-rim-tori-46234388745-1.json) 双README真pull c9dd1859c02c0b292c005765920c15cf9a58fdcb
 <!--run104-real-marked-area-and-shear-->104 [实测](notes/run104-real-marked-area-and-shear-46239025509-1.json) 双README真pull bd18df2a497c43c6a2dba303b95cab3294d0ed80
-<!--run116-signed-area-normal-spheres-->116 [实测](notes/run116-signed-area-normal-spheres-46255233533-1.json) 双README真pull 9aab33b3911d61601027638e05483747c579ad0c
 <!--run115-nonplanar-arclength-counterdwells-->115 [实测](notes/run115-nonplanar-arclength-counterdwells-46251774404-1.json) 双README真pull 4302e8a5e64a1e76ae25c4bf8f6c13ed68e644ec
+<!--run116-signed-area-normal-spheres-->116 [实测](notes/run116-signed-area-normal-spheres-46255233533-1.json) 双README真pull 9e3cda2dc88e537c611a668789e1057c58ee9bbc
