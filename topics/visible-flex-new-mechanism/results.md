@@ -365,3 +365,5 @@
 - [R927｜有限解析材料的全曲率层C² Cauchy传播；完整原中央与末圈的固定材料矛盾](results/R927-propagation-across-all-curvature-layers-of-the-two-rim-frozen-material.md)
 
 - [R921｜真实全圈弧长归一与全径零端矩三姿态校正；完整混合行积分严格下降](results/R921-circumferential-arclength-and-global-mixed-metric-correction.md)
+
+- [R925：非特征ambient传播与两个真正非刚体硬端（全桥仍待）](results/R925-a-noncharacteristic-ambient-interface-and-two-nonrigid-circle-ports.md)
