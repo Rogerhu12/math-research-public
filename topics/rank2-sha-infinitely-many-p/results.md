@@ -351,3 +351,7 @@
 ### R1078§13：真实深移动K₂母量与原第二除层非零闭纤维
 
 非零代数深点给真正有限K₂剩余的固定4M首格；全Faddeev两专化差及顶单位Hilbert配对给实际非零，逆像严格是24条原F₂/F₁轨。该非零未经native投影，不能当作坏条件的矛盾。 [同编号全文](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)。
+
+### R295§30：原曲面真相位的固定同余模与完整四元theta系数
+
+任意split格链的正指标投影严格复合，已刊Prasad–Rapinchuk定理给固定同余模；原A与正归一的跨N相位恰消。完整四元theta权及每轴四项删除、6s_a重数保留，未付总外分母高度或原J′非零。 [同编号全文](results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。

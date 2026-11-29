@@ -49,3 +49,7 @@
 ### R295§29：按真实最短线范数与导子内共同理想校正完整标记
 
 所有共同N轴及全吞轴有显式范数一校正C，双轴同余与固定线性因子高度均付。双侧单位的完整包总e为零，x外素仅唯一负二次角色奇指数可能留下；仍须跨范数求和及处理非实y角色。 [同编号全文](../results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。
+
+### R295§30：原曲面真相位的固定同余模与完整四元theta系数
+
+任意split格链的正指标投影严格复合，已刊Prasad–Rapinchuk定理给固定同余模；原A与正归一的跨N相位恰消。完整四元theta权及每轴四项删除、6s_a重数保留，未付总外分母高度或原J′非零。 [同编号全文](../results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。
