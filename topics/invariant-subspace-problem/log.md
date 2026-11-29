@@ -443,3 +443,8 @@
 - 2740完整纯证1992286745f69f1e578059ef07cfd8da1cf65ef5（9670B/SHAed888487ab56fe943f9c17f353a73e2b35f8ced4cff01a88aa696fe376ff1c4f）：整Bv0已付µ/Y/Bµ/cJ，F3/RH两个unit仿射步骤双向消κ,u。
 - 原W权EW完整乘回2µ³BµY·EW=W3，ξ³头µ²Bµ²，保E*=4m²ellE2；只有固定µ权谱子系统长≤3，依ξ的旧unit局部化不自动全局有限，f0以外未抹去f。
 - f0 Nhat=YS+ucJwGv完整原组合ucJ·NV/2+uS·QB/(2ell)−ucJS·E2/ell，对角unit；未计算均值/系数/核/投影，不重生C14/17/20。
+
+2026-11-29 10:16 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 2745完整纯证ce094e54e12224c3cff7ea07b0f1b526c974f39f：β原仿射线x0+(2u−3)y0=2s，真EBo全式的λ²系数−32us²/J在刚付u的原商中为unit，产生qB首一λ²。
+- 完整dual迹逐式推出(NV+2fE2)/2=RE−f(R+4λ−3)−w[u(λ−3/2)+θσ]，含全部F2原项且t精确消失；六剩余原式及λ倍给A[u^-1][t]真free2环境的精确2×12呈示。
+- E3/NV同三次的六项Plücker恒等式给cross t≤4、NVnorm≤6；未付Q+2s²整曲线全s参数/oldUu，降≤2/3；仅新纯接口，不执行或预报非零/因子/空性。
