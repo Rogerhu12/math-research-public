@@ -4,8 +4,8 @@
 
 ## Rules and actual synchronization
 
-公开最近成功的终端 pull／双 README 检查为 **2026-11-29 14:29:38 UTC / e05dc6aa9c3b91dd333399c820e3efc051c8e413**。
-私库最近实际终端 pull 为 **2026-11-29 14:29:40 UTC / 3870fe84721252dfc5cd7553ab0498fd11e5d150**；QUEUE 本课题仍为本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-11-29 14:40:22 UTC / cffb35c0428456f22dc6711a188463f297574015**。
+私库最近实际终端 pull 为 **2026-11-29 14:40:24 UTC / 43b42bccea19e9416b2b8ca4ea03ca20c615cde7**；QUEUE 本课题仍为本会话进行中。
 
 Rules read unchanged: public root99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, topicd0432faff569c8e9af7ed4809847e12880976c11, private1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a. Actual partial-clone/pull BOTH ≥hourly; compare both README EVERYpull, immediately read ONLY changes and record readcommit. APIref is notpull. Each conclusion actualCLIpush; NFF immediate pull--rebase/retry. Publisher performs actualCLI while root executor unavailable. Serialize publications; exact failed publisher receipts remain retained.
 
