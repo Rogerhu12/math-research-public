@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **纯证明／唯一2+2反向块内权边T0完整原trace、一参数整二次曲线** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-opposite-internal-edges-original-weighted-trace-and-quadratic-curve.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-opposite-internal-edges-original-weighted-trace-and-quadratic-curve.md)：原全mean付S≠0，完整4点G/d/F及universal mean误差给τ(P−2N)/g³=8(rH−d)，先付H/h/k；普通身份(r³+2048)d²−r⁵=−2048(rH−d)(rH+d)保全部厚度；真τN=3H(r−32)(r+16)²/128再付两头与F，二次两根/全部符号仍保，0执行、整曲线未闭。
+
 - **纯证明／λ=−μ第二真线性头j的普通单位及全原无新分母投影** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-lambda-minus-mu-second-linear-head-unit-and-ordinary-rho-projection.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-lambda-minus-mu-second-linear-head-unit-and-ordinary-rho-projection.md)：j=b+1/2为0时Lx/Le/L0完整误差回旧ρq²unit，付j并给真T/V换基；四原mean/PD组合C=A−3Dρ全自由四参成立，每个实际节点以差幂Πf=(3D)^d f+C Q返原，D与A=D0仍保，0执行。
 
 - **真实FIRST／唯一2+2等块内权边整个原分量排空** — [2026-11-29-unique-two-pair-equal-internal-edges-eight-original-entire-fields-first-success-8542.md](notes/2026-11-29-unique-two-pair-equal-internal-edges-eight-original-entire-fields-first-success-8542.md)：run46313198959/job141504061652，46.683522051秒/0/RSS80808；3.216847807全八原正乘成，5.613664618普通D78，全部QQ因子次数/原重数(1,13)(1,17)(9,2)(30,1)，两linear旧W返、QQ9/QQ30全八+phi普通1于6.01575/46.62969秒返；46.63008字面W30粘合保nil，整个U0闭，唯一2+2全图付α−β、余J0。
