@@ -91,25 +91,73 @@ class Setup:
         return jets
 
     def native_entrance(self,u):
-        # All six physical seam jets are the original direct analytic evaluator.
-        # Higher angular derivatives here occur only inside an added C2 residual
-        # lift. Evaluate those mixed derivatives with fourth-order differences
-        # in a common physical frame. The analytic field uses literal derivatives.
-        raw=self.point(self.s0,u)
+        """All nine physical mixed jets by exact chain rules in the native angular chart."""
+        u=np.asarray(u,dtype=joint.LD)
+        s=joint.LD(self.s0)*self.src.metric.lam
+        e,ep,epp=self.src.chart_all(s)
+        psi=u.copy()
+        for _ in range(12):psi-=(psi-e*np.sin(3*psi)/3-u)/(1-e*np.cos(3*psi))
+        if np.max(abs(psi-e*np.sin(3*psi)/3-u))>joint.LD("2e-17"):
+            raise ArithmeticError("Native material inverse residual")
+        cell=min(max(0,int(np.searchsorted(self.src.mesh,s,side="right")-1)),len(self.src.h)-1)
+        c,dc=self.src.coefficients(cell,s)
+        power=self.src.power[cell]
+        t=(s-self.src.mesh[cell])/self.src.h[cell]
+        dd=20*power[5]
+        for m in range(4,1,-1):dd=dd*t+m*(m-1)*power[m]
+        dd/=self.src.h[cell]**2
+        M=self.src.M
+        modes=3*np.arange(1,M+1)
+        plane_orders=np.r_[1,1+modes,1-modes]
+        plane_phase=np.exp(1j*psi[:,None]*plane_orders)
+        vert_phase=np.exp(1j*psi[:,None]*modes)
+        def derivatives(row,degree):
+            # Planar coordinates are e^(i psi)*(R+iT).
+            cc=np.r_[row[0],(row[1:M+1]+row[M+1:2*M+1])/2,
+                     (row[1:M+1]-row[M+1:2*M+1])/2]
+            out=[]
+            for b in range(degree+1):
+                plane=plane_phase@(((1j*plane_orders)**b)*cc)
+                zz=(vert_phase@(((1j*modes)**b)*row[2*M+1:3*M+1])).real
+                if not b:zz+=row[-1]
+                out.append(np.stack((plane.real,plane.imag,zz),axis=-1))
+            return out
+        X=derivatives(c,4)
+        Xs=derivatives(dc,3)
+        Xss=derivatives(dd,2)
+        sn,cs=np.sin(3*psi),np.cos(3*psi)
+        # Scalar triples store value, first, second ordinary psi derivatives.
+        SJ=np.stack((sn,3*cs,-9*sn))
+        CJ=np.stack((cs,-3*sn,-9*cs))
+        rho=-e*CJ
+        rho[0]+=1
+        def prod(x,y):
+            return np.stack((x[0]*y[0],x[1]*y[0]+x[0]*y[1],
+                             x[2]*y[0]+2*x[1]*y[1]+x[0]*y[2]))
+        rc=1/rho[0]
+        inv=np.stack((rc,-rho[1]*rc**2,2*rho[1]**2*rc**3-rho[2]*rc**2))
+        ps=prod(ep*SJ/3,inv)
+        uss=-epp*SJ/3
+        usp=-ep*CJ
+        upp=3*e*SJ
+        p2=prod(ps,ps)
+        pss=-prod(uss+2*prod(usp,ps)+prod(upp,p2),inv)
+        pos=np.asarray(X[:3])
+        vel=np.asarray(Xs[:3])+prod(ps[:,:,None],np.asarray(X[1:4]))
+        acc=(np.asarray(Xss[:3])+2*prod(ps[:,:,None],np.asarray(Xs[1:4]))
+             +prod(p2[:,:,None],np.asarray(X[2:5]))+prod(pss[:,:,None],np.asarray(X[1:4])))
         table=np.empty((3,3,len(u),3))
-        for key,rr in zip(KEYS,raw):table[key]=rr
-        h=2e-4
-        side={}
-        for m in (-2,-1,1,2):
-            z=self.point(self.s0,u+m*h)[[1,3]].copy()
-            c=np.cos(m*h);si=np.sin(m*h)
-            x,y=z[:,:,0].copy(),z[:,:,1].copy()
-            z[:,:,0]=c*x-si*y
-            z[:,:,1]=si*x+c*y
-            side[m]=z
-        for j,a in enumerate((1,2)):
-            table[a,2]=(-side[-2][j]+16*side[-1][j]-30*raw[(1,3)[j]]+16*side[1][j]-side[2][j])/(12*h*h)
-        table[2,1]=(side[-2][1]-8*side[-1][1]+8*side[1][1]-side[2][1])/(12*h)
+        for a,jets in enumerate((pos,vel,acc)):
+            factor=self.scale**(1-a)*self.src.metric.lam**a
+            mapped=(jets[0],rc[:,None]*jets[1],
+                    rc[:,None]**2*jets[2]-(upp[0]*rc**3)[:,None]*jets[1])
+            for b,vec in enumerate(mapped):table[a,b]=factor*base.rotate_to_cyl(vec,u)
+        table[0,0,:,2]+=self.height
+        # The six actually prescribed traces have the original direct evaluator
+        # as a separate implementation of the same physical chain rule.
+        raw=self.point(self.s0,u)
+        error=max(float(abs(table[a,b]-z).max()) for (a,b),z in zip(KEYS,raw))
+        if error>5e-10:raise ArithmeticError(f"Native analytic six-jet disagreement: {error}")
         return table
 
     def target(self,t):
