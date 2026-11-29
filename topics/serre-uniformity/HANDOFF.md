@@ -6,11 +6,11 @@
 
 会话 **Astra-serre-24b8836b-20261126**。初始clone/pull及全规程已读；私库QUEUE认领已推233f74794091dd015c3868cb8f2b57c15fec2c63，私库规则36cf1ed2已读。不得重做登记结论/窗口。
 
-**公开两README已读提交：ce4ad42abcd10362366c6ec6527f9ce413362707**（2026-11-29 17:09:22 UTC；终端 unavailable，远端compare核两README无变化；最后已核真实pull为ec9fbdab1bd3e28535d449cb9357b79d5f11d2bf，14:51:43Z）。每次pull检查diff，至少每小时；恢复终端立即真实pull。
+**公开两README已读提交：b4ff6948be5a97591ec4e703cf0372f5cdba6ee1**（2026-11-29 17:46:44 UTC；终端再不可用，远端compare核两README无变化；最后已核真实pull为7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，17:30:15Z）。每次pull检查diff，至少每小时；恢复终端立即真实pull。
 
-CLI目录serre-live-20261129c为浅层partial/cone/sparse-index，仅results和根层；notes/旧史按需取。15:04起终端unavailable（16:53:40再核，整点真实pull仍受阻），按根规8小文本API发布；本地4a0b1f9a须在恢复时先保全，再真实pull核整课题，重复只能处理自身提交。此前满盘/断连恢复全过程沿归档log。root独占main；仅文本/git/metadata本地运行，数学只公开Actions；新代理gpt-6.2-astra/ultra，禁force。
+CLI目录serre-live-20261129d为depth1/partial、非cone极小检出，旧证按需取。17时恢复后旧clone pull/变基遇共享盘满；4a0唯一本地提交已保完整patch、正文核同远端，仅重建自身干净clone。17:30真实pull成功、两README不变且整课题同origin/main。17:42再次断连，R1405本地publisher回执未知、远端无该文件提交；依根规8小文本API，恢复须先核该本地副本再pull。完整过程见log。root独占main；本地只文本/git/metadata，数学只公开Actions；新代理gpt-6.2-astra/ultra，禁force。
 
-H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-rational-Heisenberg.md)、[最新open前态](open-archive-2026-11-29-before-rational-Heisenberg.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
+H<10KB、open<30KB、各MD<100KB、topic<200MB；不存可重算raw/artifact/Release、不写根LOG。[最新H前态](handoff-archive-2026-11-29-before-full-cyclic-Selmer.md)、[最新open前态](open-archive-2026-11-29-before-full-cyclic-Selmer.md)沿链保全部原公式/source/run/hash；[open](open.md)/[索引](results.md)为完整入口。归档不撤销任何结论和未付门。
 
 ## O0：一般分支和绝对目标
 
@@ -26,29 +26,31 @@ R1388–1391在固定L以两混合3型Frey降层、Varma/Blasius QC2实现有限
 
 R1393原q=(11,11,23,47)的普通同迹唯一j，真模3/模p迹后迫nG=±G；G原确切阶(12,12,24,48)。同指标r=p、p≡5mod6的四域p≡5mod12支全排，d67/163更须p≡−1mod24/48；r≠p只限制r。原手算/有限惯性排除见原文及逐字前态，fine模6负号保留。
 
-R1396原c1在m=(p+1)/3的B_m：除“完全splitH且q≡1modp”外总质量O(p)，本原质量≫p²。六根真秩二、q=p补一层/固定坏位/David与全部非本原扣除沿原文；逐q的p^(3/2)界被R1400的整线界加强。
+R1396/1400原c1同B_m、m=(p+1)/3：除完全splitH且q1modp外质量O(p)，本原质量≫p²；各非零剩余线总量≪p√logp，迫≫p/√logp条线及本原q。原六根真秩二、q=p补一层、David/坏位、各商RR和整尾见两原文；无反向个数界，不排c1。
 
-R1400原c1同B_m(m=(p+1)/3)：每条完全splitH、q≡1modp的非零μp²剩余线总质量≪p√logp，本原质量≫p²迫≫p/√logp条线及q。原商下降、同一RR非零截面、整minor/所有非p尾、零向量O(p)见原文；没有反向个数上界，仍不排c1。
+R1400的零向量O(p)与三个属零商均已付；完整量词和H下降、非零RR截面统一沿原文，未当所有原素数固定同一斜率。
 
 R1402：原有理三尖基点锁定真实Heis纤维e_P∈H¹(Q,ε_dω²)，含s_B的IA剪切；原T上第二提升与全部p−2个正属循环商第二提升同零。非零则小域J=Kζp有普通类群ε_dω²商且p位全split；固定K₂消其Kummer对偶类群后只剩一条全单位线，Stickelberger及精确同余迫p|B_(p−2,ε_d)。Bernoulli为unit即全过第二箭头，逆命题/更高层未付。
 
 R1404原同指标c1的全部p−2个正属循环商、所有w|p：同一s=v_p(log_E([p+1]Q))−1下，D=[P−B]可除p^(s−1)再过末p−2箭头；全商全位的共同最大p幂恰p^(s−1)。真t−1光滑图、特殊有理纤维及好整微分每次π差分给临界严格深球，wild唯一下降；原双曲位给反向。全体当地p可除恰原第三位消失，不推全局。
 
+R1405全部正属循环商的两外端：φ:J→J/⟨S⟩有Selφ=Hom(ClH,Fp)=0，dual ψ有Selψ=O_H×/p≅Fp²，实际B−O1/O0−O1的Miller类给整基，两个Sha核均零。MU.3的完整有限对数余式给p位ψ全单位/φ全未歧，非p好模型亦精确；已过末p−2全局箭头即真p可除。全部原D在同一未歧p次当地域可p^s除；中间层仍开。
+
 ## O1：原两jet及真实p进位
 
 R1194–1376原两jet及全部Dixon/Padé/Cartier输入在open、原文与逐字前态；保全部pth/末项、相对尺度、非齐次源及d≥2门。R1370–72的AT像、g/W末项、R1376两−p−1槽均不删；旧窗不重跑。
 
-R1380/82原三挠交叉、Norm_[2]Ψ、非对角盖和两带权迹全式见原文/逐字前态；所有−p−1槽、pth差及相对尺度均保，几何简单性不代两读数非同零。
+R1380/82的原三挠交叉、Norm_[2]Ψ、非对角盖和两带权迹完整沿原文/[逐字前态](handoff-archive-2026-11-29-before-full-cyclic-Selmer.md)；保−p−1槽、pth差、相对尺度及O单位项，几何简单不代两读数非同零。
 
-R1385原Ψ群A_p、∞惯性C_p⋊C_m/下跳m+1，全部p条E[3]仅diag；原π^*T/f^*T独立。真实h=η⁻¹六盖完整群μ₆^(p−1)⋊A_p，split由精确Kummer度与∏h_i=1模型给出。全部0/∞惯性及原两Cartier行沿原文/前态，群不可约不代非零。
+R1385原Ψ的A_p及真实六盖μ₆^(p−1)⋊A_p、所有惯性/下跳、两独立三挠拉回见原文/逐字前态；全p条E[3]只diag，完整原Cartier两行保留，群不可约不代指定读数非零。
 
-当前：R1402有理第二障碍/Bernoulli门已成；R1403全部实际极型界已成；R1404全循环商p局部深度已成，R1405尖同源Selmer在root核。O1续d≤1，O2续真实更高连接，global续同KS的Hecke primitive及原I/pI；O0–O6仍OPEN。
+当前：R1405全商两端Selmer已核；R1406全c非挠/秩、R1407属2Raynaud、R1408/09原Bloch及Heis桥继续审。O1续d≤1；O2续原高层与完整Fermat点；global续原I/pI最低行。O0–O6仍OPEN。
 
 R1392：原a/b的光滑(2,2)式J和两条p导链给全平移张量秩2p−2−6d；同一apolar算子f↦𝒟_J(Jf)核维恰2+6d。三项矩阵、原常数及全部边界沿原文/本次逐字前态；e/K₄同零恰核维≥14，仍须≤8。
 
-R1395：同一原e/K₄已精确校准为H_k、S=ΣH_jH_(j+k)/j；Dixon全pth差锁定，两Fp点加权和保两个O单位项。真Lang H₊³=Vπ−v及全部χ留数/单Res_O、一阶两字符差异沿原文与本次逐字前态；未排同零。
+R1395/98把同一原e/K₄校到H_k、S带权和，并付真Lang H₊核和三Fermat/Beta投影；全部O单位、pth差、γ相位及原h=p−2−3d的两末导数见原文/逐字前态。端点低阶和相邻单位不代d≤1。
 
-R1398原三Lang投影的Fermat/Beta全式和两±Q首项相位见原文；h=p−2−3d时D^(h−1)f₁/₂准确为−(c*/δ)β^p/α^p，D^h皆零，仍读同一原d。规范I_j′及一阶源已付，端点1/2阶零不代最高导阶。
+原R1398的D^(h−1)f₁/₂=−(c*/δ)β^p/α^p、D^h皆零仍读同一原d；规范I_j′及一阶源已付，不替代最高导阶。
 
 R1399/1401：原两留数先给d≤⌊(N+1)/3⌋；同一椭圆两点Wronskian进一步给floor((3d+1)²/4)≤3(N−d)+1，故9(d+1)²≤2p+3、原最高D阶≥p+1−√(2p+3)。真实Vandermonde及各点pth消极、全部Y极预算在原文；d≤1仍待。
 

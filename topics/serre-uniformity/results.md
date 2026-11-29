@@ -244,3 +244,5 @@
 - **原两标记越特征阶消列及全部极型统一界（已证明）**：[R1403](results/R1403-original-all-pole-Wronskian-and-wrapped-jet-defect-bound.md)：同原Y的全部实际极阶j_P满足每个1≤ℓ≤m：(ℓ+1)(2(q−ℓ)_++Σ(j_P−ℓ)_+)≤2(m−ℓ)，q=1+3d、m=(p−1)/2。两标记越p清列和每个大极的Vandermonde共同支付；无需假近顶W非零。故floor((j_P+3)²/4)≤p+1，特别6(N−d−T)+2≤√(4p+5)−3，含d0。d≤1仍待。
 
 - **原全部循环商的p局部末层及准确共同除法深度（已证明）**：[R1404](results/R1404-original-all-cyclic-Fermat-quotients-exact-common-local-p-depth.md)：原同指标c1的全部p−2个正属循环商、所有w|p：同一s=v_p(log_E([p+1]Q))−1下，D=[P−B]可除p^(s−1)再过末p−2箭头；全商全位的共同最大p幂恰p^(s−1)。真t−1光滑图、特殊有理纤维及好整微分每次π差分给临界严格深球，wild唯一下降；原双曲位给反向。全体当地p可除恰原第三位消失，不推全局。
+
+- **原全部循环商的两端精确Selmer及最后全局提升（已证明）**：[R1405](results/R1405-original-cusp-isogenies-exact-Selmer-groups-and-last-global-lift.md)：全部正属循环商的两外端：φ:J→J/⟨S⟩有Selφ=Hom(ClH,Fp)=0，dual ψ有Selψ=O_H×/p≅Fp²，实际B−O1/O0−O1的Miller类给整基，两个Sha核均零。MU.3的完整有限对数余式给p位ψ全单位/φ全未歧，非p好模型亦精确；已过末p−2全局箭头即真p可除。全部原D在同一未歧p次当地域可p^s除；中间层仍开。

@@ -129,3 +129,11 @@
 - 完整积分js−v_p(j)≥s与原复合逆log ell^(p−1−m)/p^s 给临界m=p−2仍有1/e_L严格余量；深exp真点经Galois整模型唯一性下降野扩域，再用W/H_w素p限制–核限制。逐箭头惯性角色及s>1只断言存在的边界保留。
 - root亲读R1387 §1全部未歧高挠/Rosati与Frob差点段，原T_v=H_w上Z=2D的准确最大幂s−1给反向，2可逆；无局部到全局偷换。R1403已推481c6ac066fcfbd3ba346e8db30bfa103c298061，父/README核f2d02b38a3a930b1d811c3dd7ef2b4c1e3f75695。全文无数学程序；终端仍不可用。
 - 本push规则：2026-11-29 17:09:22 UTC读取main ce4ad42abcd10362366c6ec6527f9ce413362707，与前次已核版无本课题/两README差异；根规8小文本API，force=false且expected_sha租约，冲突立即读新头重建；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1405 两端Selmer全算与CLI真实pull恢复
+
+- root全文纸核c8ac9c5a59cf5a994b015fc0e3350d5045eb2b91。div(x)=pS的Miller尺度、所有闭点的整赋值及范数剩余次数全核；p位Teich两方程逐项付L(Z)正号。MU.3真模Z^(p²)−Z取余后次数≤p²−p，p²−3真点迫恒零而孤立jp高槽矛盾，故单位两维全被原曲线点取满。
+- root亲读Česnavičius Appendix B PropB.1完整局部正交证明；dual两像精确单位/未歧，所有非p位的自由群概形商/好模型/étale同源和Lang给同样精确像。固定ClH无p给Selφ零、Selψ全单位；并非只上界。
+- 尖O0的真局参am+pn1、tame符号首单位和两实际Miller类α、α+(b/a)β全核；S3三循环迫固定两单位独立，有限指数除外后整基实现Selψ，两个Sha核零。最后实际A→J与φ复合[p]，R1404当地Y经过同一未歧p次域可除，未跳中间层。全文纸面，无数学程序。
+- R1404已推1e7d1d69e699bfe157f73f2462caf215a7e2cdae，父/README核ce4ad42abcd10362366c6ec6527f9ce413362707。17时终端恢复；旧clone pull取得a835dc61后因共享盘满失败，4a0唯一本地提交完整22KBpatch已保、正文同远端且R1388在main，只删自身干净clone重建20MB极小partial。17:30:15核新clone真实pull至7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf、两README blob不变，全课题对origin/main无差；H/open前态逐字保全后缩入口。
+- 本push规则：2026-11-29 17:46:44 UTC读取main b4ff6948be5a97591ec4e703cf0372f5cdba6ee1，与已发布R1404无本课题/两README差异。17:42终端再不可用，R1405本地publisher断连且远端该文件提交列表空，当前根规8小文本API，expected_sha租约/force=false；拒绝即核新头重建。最后已核真实pull仍17:30:15Z的7a8ab48；恢复先保全/核本地副本，主目标OPEN。

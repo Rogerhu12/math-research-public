@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-前态在[最新open归档](open-archive-2026-11-29-before-rational-Heisenberg.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
+前态在[最新open归档](open-archive-2026-11-29-before-full-cyclic-Selmer.md)，沿链保原公式、来源/pins/边界；[HANDOFF](HANDOFF.md)记最新真实run与两README已读提交。归档不撤销结论，不重算。
 
 ## 原最低型：准确未付入口
 
@@ -40,30 +40,13 @@ R1396原c1在m=(p+1)/3的B_m：除“完全splitH且q≡1modp”外总质量O(p)
 
 [R1404](results/R1404-original-all-cyclic-Fermat-quotients-exact-common-local-p-depth.md)：原同指标c1的全部p−2个正属循环商、所有w|p：同一s=v_p(log_E([p+1]Q))−1下，D=[P−B]可除p^(s−1)再过末p−2箭头；全商全位的共同最大p幂恰p^(s−1)。真t−1光滑图、特殊有理纤维及好整微分每次π差分给临界严格深球，wild唯一下降；原双曲位给反向。全体当地p可除恰原第三位消失，不推全局。
 
+[R1405](results/R1405-original-cusp-isogenies-exact-Selmer-groups-and-last-global-lift.md)：全部正属循环商的两外端：φ:J→J/⟨S⟩有Selφ=Hom(ClH,Fp)=0，dual ψ有Selψ=O_H×/p≅Fp²，实际B−O1/O0−O1的Miller类给整基，两个Sha核均零。MU.3的完整有限对数余式给p位ψ全单位/φ全未歧，非p好模型亦精确；已过末p−2全局箭头即真p可除。全部原D在同一未歧p次当地域可p^s除；中间层仍开。
+
 ## O1：原两jet及真实p进位
 
 R1194–1345的原Dixon/Hahn、Racah、全部Fourier/Cartier/Padé、三挠和相对Picard公式/source/run/hash逐字保于[本次前态](open-archive-2026-11-29-before-rational-Heisenberg.md)及各原文。不重跑旧窗；WZ τ1/2无末shift、τ3timeout、τ4未试和M₂端值未付均保。所有pth差、外参数相位、两指定读数和最高两槽未付门均未撤。R1305原d=ord₀H_p=ord₀q_N=ord₀r_N；R1399/1401已给9(d+1)²≤2p+3，仍须排d≥2。原CM Picard twist/全Cauchy配对与真正指定第四读数沿前态，不用相邻单位替代。
 
-R1347/48/50/52/54/56/58/59的完整原读数、pth补及两端尺度沿[逐字前态](open-archive-2026-11-29-before-ML-logarithmic-boundary.md)和各原文：同Y=F₀²两卷积、原第二primitive含κ₁Xᵖ、半格Cauchy/Sears与H_j、e0的gap0及a单位、Hermite全求积和真伴随、Darboux两因子/整数臂、I_N互补及三挠加法均已付。e0的ℒ(xG)与ℒ(JF)单位、真端被积值a⁴/9单位只属相邻读数；原ℒ(H)/第四指定系数仍待，不删任何原高项或用端点替代。
-
-[R1362](results/R1362-original-two-critical-values-and-complete-Cartier-rows.md)：原F₁=Gᵖ(𝓑−b₄)，𝓑′=(1−z)^N(1−z/4)^M，b₁=−b₄/2、b₄=−4υ(a−7b)单位。d≥2恰两角色ℒ(𝓑ʳ)=ℒ((1−z)^m𝓑ʳ)=0，1≤r≤7、全部槽；原e与e0时K₄的尺度为16κ_e/X*与23040κ₄(1−x/4)/X*。两临界整商U/V及导数单位已付，Joukowski身份锁同一R1313输入；第四指定系数非零仍待。
-
-[R1364](results/R1364-original-trace-zero-primitive-and-fourth-Cartier-row.md)：H_I=π*TrH_b/3使原第四行的整个aω₄贡献与迹部分恒等抵消，余C(F₁ⁿω₂)=n(n−1)C(F₁^(n−2)H⊥ω₁)。H⊥=X²YZ S有六个p−1极，S在[−2N−2,N−1]；S=(T+16)S°且S°(−16)=−1/20736。κ₁新T⁻¹槽逐K_j准确抵消，原K₄=(3δ²/16)[T²ᴺ](T+16)^(m+2)B S°。端导数单位仍不代指定系数非零。
-
-R1365/67完整原加权/倒数迹、Newton除p全高项及s108的m/m+1-jet沿[本次前态](open-archive-2026-11-29-before-ML-logarithmic-boundary.md)与两原文。原K₄=(3δ²/16)[s^(N−1)]B_E L；L₋全端unit、两个真实微分源互素、所有Cauchy插值系数显式，仍未付指定B_E配对非零。真第四权为36V_(j+1)，不得换成相邻ℒ(xG)的权。
-
-R1370/71原Newton末规范、同一Jacobi配对及完整尾见原文/本次前态。e0给T=G/(s²−1/16)、K₄=−η⟨T,AT⟩_Λ/(12A_G²)，K₄0恰AT∈imL_t；所有内部unit和顶项保留，端值unit不付指定像排除。
-
-
-R1372原Beta(2/3,2/3)完整第四伴随及所有有限Saalschütz权见[原文](results/R1372-original-Hermite-Beta-model-and-fourth-adjoint-pairing.md)/本次前态；必须保g的非齐次−2b_Nz^N/9、W的N+1末项和K₄指定整和，e0的原相邻矩unit不付整和非零。
-
-R1376共同四次盖、[2]两−p−1槽、完整四面体末项与原Y4相位沿原文/逐字前态；低Gauss反演误差L_N两端unit不代第四留数。
-
-R1380真三挠交叉给κN(q)=−9e、κ²N(F)=72(4ve+δ²K₄)；F′=(8δv²/κ²)C Norm_[2]Ψ/U，F′/C全简单且与C互素。全部阶/相位/模C²插值沿原文/前态，未排两原读数同零。
-
-R1382原Ψ全非对角盖D:y²=16Norm_[2]Ψ属m，两个∞在Fp√δ，ω_P₂=−δω_W/y，共值x=V y A及2D_*A′+D_*′A=−δ²。原F_Q比保半权(p+1)/2与全部2(p−2)简单零极；带y^p迹读−2δe、e0时−8δ³K₄。全公式/标记见原文/逐字前态，未排同零。
-
-R1385原Ψ群A_p、∞惯性C_p⋊C_m/下跳m+1，全部p条E[3]仅diag；原π^*T/f^*T独立。真实h=η⁻¹六盖完整群μ₆^(p−1)⋊A_p，split由精确Kummer度与∏h_i=1模型给出。全部0/∞惯性及原两Cartier行沿原文/前态，群不可约不代非零。
+R1347–1385的原完整两读数、所有有限Cartier行、四阶伴随、SS/∞/三挠尺度和末pth项沿[本次逐字前态](open-archive-2026-11-29-before-full-cyclic-Selmer.md)及原文。R1370/71的K₄0恰AT∈imL_t、R1372的g/W末项、R1376两个−p−1槽、R1380/82的两迹O单位和非对角盖以及R1385的A_p/完整六盖均保；未将相邻unit、几何简单或群不可约当作原e/K₄非同零。旧窗口/source/run/hash不重算。
 
 [R1392](results/R1392-original-translation-tensor-and-bidegree-apolar-corank.md)：原a=(V−v)/U、b=(V+v)/U给光滑(2,2)式J=su w²−u²rw−2vs²r²。真实全平移张量K=(b(P)−b(T))^p F_Q(P+T)在H=L(pO+pQ)两条p链上恰秩2p−2−6d；原R1305常数尺度已付。等价地原apolar矩阵f↦𝒟_J(Jf)的核维恰2+6d，原e/K₄同零 iff该维≥14。三项系数及全部边界保留；仍须证明核维≤8。
 
