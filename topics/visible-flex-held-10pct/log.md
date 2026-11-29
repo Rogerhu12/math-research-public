@@ -329,3 +329,12 @@ R7二重固定帽使极点在同半径球交中孤立，帽Hessian又排连续�
 q20续算run46275715895/job141386404967已于14:58:06 UTC真启动，9件原长/SHA实际核过；14:58:30 UTC原源恢复/py_compile过并进入科学步骤。使用同一完整失败endpoint而非重走前缀恢复。原G/S58/S36仍运行。
 
 发布前API核读public 01ae606589b1319f203773d68465bd79d8cdaf13，双README blob同前，未计作实际pull。
+
+
+## 2026-11-29 15:08 UTC — 启动R120+B真实独立全BVP链
+
+专属slow36 workflow/原CI --slow36绑定R120准确六段profile、R119 B全部24物理核。保base δ=.0645，先从原完整401节点seed直接求G=.1422；若原域/原全BVP失败，保真实初值和返回，再在同一新profile中从Gwarm继续。所有物理控制、全state/mean、原21回溯、RMS/BC/metric门均不删；真DN设计δ自由，接受后才冻结最终g，并实际首个radial2/tol1e−7 fixed。专属入口使TARGET=.1422跨真实execv保留，源记录另含共用first_fixed_actual.py。旧三个job不可变head未动，旧workflow未触发。
+
+发布包含原Python编译/三个原CLI --help及每50分钟实际pull规则检查/读头记录；完整暂存字段3天artifact，Git仅代码参数标量。没有以启动入口冒称BVP/尾/闭图接受。
+
+发布前API核读public 3adf17f6ed149038bc38aa790f365cc4950c79ad，双规则blob同前；未计作实际pull。

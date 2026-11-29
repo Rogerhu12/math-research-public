@@ -56,9 +56,15 @@ def main():
     parser.add_argument("--work",type=Path)
     parser.add_argument("--save",type=Path)
     parser.add_argument("--cold-input",type=Path)
+    parser.add_argument("--slow36",action="store_true",help="Use the slow36 radial profile and the R119-B physical nucleus")
     args=parser.parse_args()
     if args.cold_input:
-        return cold(args.cold_input)
+        try:
+            return cold(args.cold_input)
+        except Exception as exc:
+            write(args.cold_input.with_name("cold-seed-error.json"),
+                  dict(error_type=type(exc).__name__,error=str(exc),accepted=False))
+            raise
     import numpy as np
     from scipy.interpolate import PPoly
     from resume_f9f458c8_gauge.accepted import accepted_gauge,digest
@@ -95,16 +101,30 @@ def main():
         if digest(work/name)!=expected:
             raise ValueError("Changed native bootstrap "+name)
     warm=read(topic/"notes/2026-11-29-f9f458c8-math-plain-gap-warm.json")
-    aim=read(topic/"notes/2026-11-29-f9f458c8-math-cap-held-q1235.json")
+    if args.slow36:
+        cores_path=topic/"notes/2026-11-29-f9f458c8-math-compact-gap-cores.json"
+        cores=read(cores_path)["exact_inputs"]
+        [aim]=[item for item in cores if item["name"]=="near_G_M24"]
+    else:
+        aim=read(topic/"notes/2026-11-29-f9f458c8-math-cap-held-q1235.json")
     numerators=list(map(int,aim["integer_normal_support_numerators"]))
     den=int(aim["common_denominator"])
     target=sum(numerators[::2])/den
     target_coeff=np.asarray(numerators,dtype=float)/den
     initialG=max((r for r in warm["levels"] if r["mode_count"]==48),key=lambda r:r["nodes"])["odd_sum"]
     state.update(start_gauge=initialG,target_gauge=target,bootstrap_sha256=digest(work/"recovery-setup.json"))
-    original_profile=read(topic/"notes/2026-11-28-design-single-gentle-linear-root-observed.json")
-    profile=original_profile["actual_linear_seed_profile"]["parameters"].copy()
-    profile["delta"]=warm["seed_frozen_delta"]
+    if args.slow36:
+        source_profile=scripts/"geometry_f9f458c8_cap_slow36_profile.json"
+        profile=read(source_profile)
+        if (target!=.1422 or len(numerators)!=24 or numerators[0]/den!=.1238 or
+                profile["delta"]!=.0645 or profile["vu"]!=.36):
+            raise ValueError("The slow36 radial profile or the R119-B nucleus changed")
+        state.update(case="slow36_near_G_M24",profile_sha256=digest(source_profile),
+                     target_coefficients_sha256=digest(cores_path),direct_target_first=True)
+    else:
+        original_profile=read(topic/"notes/2026-11-28-design-single-gentle-linear-root-observed.json")
+        profile=original_profile["actual_linear_seed_profile"]["parameters"].copy()
+        profile["delta"]=warm["seed_frozen_delta"]
     profile_path=work/"gauge-profile.json"
     write(profile_path,profile)
     chart=work/"inputs/reference/chart.json"
@@ -144,6 +164,7 @@ def main():
                 "--source-topic",work/"shared-source","--config",baseline,"--baseline-port",port,"--outdir",portdir)
             port=portdir/"linear-port.json"
         goal=np.pad(target_coeff,(0,modes-len(target_coeff)))
+        direct=args.slow36 and modes==24 and prior is None
         if prior is not None:
             lam,source_run=prior
             lifted=work/f"gauge-M{modes}-lift"
@@ -152,7 +173,7 @@ def main():
                 "--check-angular",32*(3*modes+1),"--outdir",lifted)
             initial=lifted/"initial.npz"
         else:
-            lam=initialG
+            lam=target if direct else initialG
             initial=None
         anchor=None
         older=None
@@ -185,12 +206,26 @@ def main():
                 np.savez_compressed(initial,x=x,y=y,p=p,pscale=scale)
             elif initial is None:
                 high=np.asarray(warm["physical_normal_support_coefficients"])
-                physical=np.pad(high[:modes],(0,max(0,modes-len(high))))
+                physical=goal.copy() if direct else np.pad(high[:modes],(0,max(0,modes-len(high))))
                 initial=directory/"initial.npz"
                 request=directory/"cold-input.json"
                 write(request,dict(options=options,physical=physical.tolist(),output=str(initial)))
-                run(f"cold-M{modes}",Path(__file__),"--cold-input",request)
-                artifact("cold-seed",[initial,request,directory/"cold-seed-result.json",profile_path,chart,port,config])
+                label=f"cold-{ordinal:03d}-M{modes}" if args.slow36 else f"cold-M{modes}"
+                cold_rc=run(label,Path(__file__),"--cold-input",request,required=False)
+                if cold_rc:
+                    error_file=directory/"cold-seed-error.json"
+                    detail=read(error_file) if error_file.is_file() else {"error_type":"process_exit"}
+                    state["attempts"].append(dict(stage=directory.name,gauge=lam,modes=modes,
+                          accepted=False,phase="original cold seed",returncode=cold_rc,detail=detail))
+                    artifact("cold-failed-"+directory.name,[request,error_file,profile_path,chart,port,config])
+                    phase("original cold seed returned "+directory.name)
+                    if direct and detail["error_type"] in ("FloatingPointError","ValueError","ArithmeticError","OverflowError"):
+                        direct=False
+                        lam,initial=initialG,None
+                        continue
+                    raise RuntimeError(label+" "+str(detail))
+                label="cold-seed-"+directory.name if args.slow36 else "cold-seed"
+                artifact(label,[initial,request,directory/"cold-seed-result.json",profile_path,chart,port,config])
             command=directory/"command.json"
             write(command,dict(kind="new_plain_gauge_scientific_options",command=options,raw_sha256=digest(initial)))
             local=directory/"solve"
@@ -227,7 +262,13 @@ def main():
                 artifact("accepted",[runfile,field,out/"physical.npz",out/"gauge-first-boundary.json",
                                       initial,config,profile_path,chart,port,baseline,command])
             else:
-                artifact("last-unaccepted",[runfile,field,out/"gauge-first-boundary.json",config,command])
+                fail_label="direct-target-unaccepted" if direct else "last-unaccepted"
+                pointer=out/"latest-unaccepted-nodal-checkpoint.json"
+                fallback=out/"latest-unaccepted-newton-nodal.json"
+                if not pointer.is_file():
+                    pointer=fallback
+                latest=out/read(pointer)["file"] if pointer.is_file() else None
+                artifact(fail_label,[runfile,field,latest,pointer,out/"gauge-first-boundary.json",config,command])
             print(json.dumps(row,allow_nan=False),flush=True)
             phase("returned "+directory.name)
             # All complete fields, checksums and real logs survive. Retire only
@@ -235,13 +276,15 @@ def main():
             for tmp in local.glob("linear-[0-9][0-9][0-9]"):
                 if tmp.is_dir():
                     shutil.rmtree(tmp)
-            if (rc not in (0,-9,137) or
-                    (row["error"] and not row["error"].startswith(("FloatingPointError(","MemoryError(")))):
+            numerical_error=(row["error"] or "").startswith(("FloatingPointError(","MemoryError(","ArithmeticError(","OverflowError("))
+            if ((rc not in (0,-9,137) and not numerical_error) or
+                    (row["error"] and not numerical_error)):
                 raise RuntimeError("Original process or provider error at "+directory.name+": "+str(row["error"]))
             if row["accepted"] and lam==target:
                 phase("accepted target G; attach the actual nonlinear tail and solve its design delta")
                 dn=work/"plain-gauge-actual-dn"
-                dn_rc=run("actual-nonlinear-dn",scripts/"resume_f9f458c8_gauge/continue_plain_actual_dn.py",
+                dn_rc=run("actual-nonlinear-dn",scripts/("resume_f9f458c8_gauge/slow36_actual.py" if args.slow36 else
+                            "resume_f9f458c8_gauge/continue_plain_actual_dn.py"),
                     "--repo",repo,"--work",work,"--source-run",runfile,"--tail-config",baseline,"--outdir",dn,required=False)
                 summary=read(dn/"summary.json")
                 files=[dn/"summary.json",dn/"plain-gauge-frozen-design.json",baseline,port]
@@ -263,7 +306,8 @@ def main():
                     raise RuntimeError("Full actual nonlinear DN did not pass")
                 phase("freeze the returned nonlinear-DN metric and launch the first fixed-metric solve")
                 fixed=work/"plain-gauge-first-fixed"
-                fixed_rc=run("first-fixed-metric",scripts/"resume_f9f458c8_gauge/first_fixed_actual.py",
+                fixed_rc=run("first-fixed-metric",scripts/("resume_f9f458c8_gauge/slow36_actual.py" if args.slow36 else
+                               "resume_f9f458c8_gauge/first_fixed_actual.py"),
                     "--repo",repo,"--work",work,"--coupling-summary",dn/"summary.json",
                     "--outdir",fixed,"--tol","1e-7","--radial-refine",2,required=False)
                 fixed_files=sorted(fixed.rglob("run.json"))
@@ -292,6 +336,10 @@ def main():
                 continue
             if finite and isinstance(row["metric"],(int,float)) and row["metric"]>1e-6:
                 break
+            if direct:
+                direct=False
+                lam,initial,prior=initialG,None,None
+                continue
             if anchor is None:
                 break
             step=(lam-anchor[0])/2
