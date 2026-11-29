@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- 2026-11-29｜[一个真实共同全部幂分母及全部固定奇阶平方源排除](results/R12-appendix-one-actual-common-flat-product-all-fixed-odd-square-sources-excluded.md)：单一自适应乘积 R 有原收缩强*单位、全旗准亲和及 B 上范数稠密像，却对全部固定 k 和 Reθ>0 都没有 Y²=C^(2k+1)(RPθ)²。完整尾误差和增长幂在同一 Ω 上支付；此类 RεPθ 可在范数中逼近 Pθ，范围限于所构造选择。
+
 - 2026-11-29｜[六头零常数理想中 σ-free 四次的精确替换](results/R150-appendix-unit211-W-b0-f-zero-Gnu-zero-six-heads-sigma-free-quartic-and-exact-constant-ideal-replacement.md)：完整 q* 余式 R0/R1 保留 A3 误差；用旧单位 3ellM 将 Pe 常数精确替成 R0，R1 的冗余依赖保留 No。普通 Fµ 身份支付九原加头的回返；未知常数理想及全部 Fitting 厚度保持。
 
 - 2026-11-29｜[完整四 NP 的新 C7、CNP–C7 同 λ 四标量与十原来源](results/R150-appendix-unit211-W-b0-f-zero-new-C7-CNP-same-lambda-four-scalars-and-ten-original-model.md)：C7=BoRe−BeRo 消去同一 σ，保全部四原及零头，次数≤7；与 CNP 在真均值首一 λ² 环境给完整四列和四必要标量。两 Pjet 差商、十原乘子及全 σ 四元环境均准确保留，无计算、非零或排空预记。
