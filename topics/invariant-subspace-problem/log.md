@@ -443,3 +443,9 @@
 - 第1次0.114584s运行期NameError真实保；新input/driver明确数学attempt2，源内历史first/version文案不改变计数，内部retries0不代表总调用0。
 - 全部原定义、3mean/5NP/Theta、付款支持/固定目标/算法和120s/1GiB/外135预算不变；这是实现修复续行，不是独立验证重跑，旧数学冻尾不重开。
 - 终端18:45恢复，真实部分重克隆/pull查两README并原生push；专用corrective workflow/request触发第2次，课题外workflow在此登记，结果未预报。
+
+2026-11-30 02:50 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 新一般D-star不使用仿射/邻值坐标/Nw，普通边对称量与加权mu/Q分开；Cayley给2PD=nW−muDelta−2κQ，三内部真边给fDelta+RQκ=−κED/2−2ND+2dPD。
+- 合成全误差Delta(Rmu−2f)=RnW+κED+4ND−2PD，完整K4只付W/R；nunit图才付Delta与Rmu−2f，两个整零面准确归n0，不删d1。
+- n0再加mu=Q0时，cτT²−2ctmu−mu²+2bxmu=−abx²和y=−bx/c给边差J²0；旧常数D面1=F+xA+yB经1=F(2−F)+(1−F)²普通提升，付(mu,Q)=1而非分别unit。
+- 完整纯证明和原同源身份直接登记；0数学程序，不重复旧常数面计算。继续n0各新支/一般非仿射，仿射修错第二次仍等实际回执。
