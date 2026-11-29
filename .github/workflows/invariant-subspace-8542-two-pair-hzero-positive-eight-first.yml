@@ -1,0 +1,103 @@
+name: ISP 8542 two-pair h-zero positive eight first
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/invariant-subspace-problem/notes/2026-11-29-two-pair-hzero-positive-eight-first-request-8542.json'
+permissions:
+  contents: read
+concurrency:
+  group: isp-8542-two-pair-hzero-positive-eight-first
+  cancel-in-progress: false
+jobs:
+  exact:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      ISP_PIN: ${{ github.sha }}
+      ISP_STEM: 2026-11-29-unit-four-unique-two-pair-h-zero-eight-positive-original-one-variable-first-8542
+      ISP_INVOCATION: ISP-8542-20261129-two-pair-hzero-positive-eight-3872-first
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      FLINT_NUM_THREADS: '1'
+    steps:
+      - name: Exact Python runtime
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.14'
+      - name: Install pinned arithmetic before mathematical budget
+        run: python -m pip install --no-cache-dir --quiet --target "$RUNNER_TEMP/isp-first-deps" python-flint==0.9.0
+      - name: Actual partial checkout pull and immutable unique first invocation
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/isp-two-pair-hzero-positive-eight-first"
+          cd "$RUNNER_TEMP/isp-two-pair-hzero-positive-eight-first"
+          git init -q
+          git remote add origin https://github.com/Rogerhu12/math-research-public.git
+          git config remote.origin.promisor true
+          git config remote.origin.partialclonefilter blob:none
+          git sparse-checkout init --no-cone
+          git sparse-checkout set --no-cone '/README.md' '/topics/invariant-subspace-problem/README.md'
+          timeout 120s git fetch --no-tags --filter=blob:none --depth=1 origin main
+          git checkout -b main FETCH_HEAD
+          git pull --rebase origin main
+          python - <<'PY'
+          import datetime,json,subprocess
+          expected={'README.md':'99c5ad8d06e939e6cfbbab1afdeffa5463f15f18','topics/invariant-subspace-problem/README.md':'5fbd905291dd044c88d35bd9c07ac0e586ff795a'}
+          actual={p:subprocess.check_output(['git','rev-parse','HEAD:'+p],text=True).strip() for p in expected}
+          head=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+          for p,sha in expected.items():
+              if actual[p]!=sha:
+                  subprocess.run(['git','diff',sha,actual[p]],check=True)
+                  raise SystemExit('README changed; report diff before any mathematical invocation')
+          print(json.dumps({'kind':'actual-actions-git-pull-rebase-rules-read','after':head,'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'rules':actual,'rulesUnchanged':True}),flush=True)
+          PY
+          timeout 120s git fetch --no-tags --filter=blob:none --depth=1 origin "$ISP_PIN"
+          git show "$ISP_PIN:topics/invariant-subspace-problem/notes/2026-11-29-registered-first-local-driver-8542.py" > "$RUNNER_TEMP/isp-registered-first-driver.py"
+          python -u "$RUNNER_TEMP/isp-registered-first-driver.py" "$PWD" "$ISP_PIN" "$ISP_STEM" 8dbcaf28dcf6de049ec53f5a968438b6be48e80a3438ed7a5f0f36ef4694fbe5 9a386189a9e832ae0dfe7466eea1ab4652a6c45a2688b7990aab71b89e9dc8d8 "$ISP_INVOCATION" "$RUNNER_TEMP/isp-first-deps"
+      - name: Return bounded temporary metadata and execution receipt
+        if: always()
+        shell: bash
+        run: |
+          python - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          root=Path('/tmp/isp-8542-first-runs')/os.environ['ISP_INVOCATION']
+          print(json.dumps({'actionsRunId':os.environ['GITHUB_RUN_ID'],'actionsRunAttempt':os.environ['GITHUB_RUN_ATTEMPT'],'invocation':os.environ['ISP_INVOCATION']}),flush=True)
+          bulk={'allSixteenRaw','samePointOriginalTagProfiles','trueMonicTOriginalTags','geometricOldUnitImageTags','allOriginalBasisColumns','allSixteenOrdinaryMultipliers','allFourteenNumerators','allFourteenDenominators','ordinaryFourteenNumeratorMultipliers','actualFourteenSourceMultipliers','thickMultiplierProfiles','ordinaryNumeratorMultipliers','actualOriginalMultipliers','allTwelveNumerators','allTwelveActualDenominators','allTwelveOrdinaryNumeratorMultipliers','allTwelveOrdinaryNecessaryTags','allEightProjections','allEightOriginalNormalizedDenominators','allTwelveActualNumerators','eightProjectedMultipliers','ordinaryTwelveNumeratorMultipliers','actualTwelveSourceMultipliers'}
+          def compact_item(x):
+              if isinstance(x,list): return [compact_item(v) for v in x]
+              if not isinstance(x,dict): return x
+              out={}
+              for key,value in x.items():
+                  if key in bulk:
+                      out[key+'Count']=len(value)
+                      out[key+'ProfileSha256']=hashlib.sha256(json.dumps(value,sort_keys=True,separators=(',',':')).encode()).hexdigest()
+                  else: out[key]=compact_item(value)
+              return out
+          for name in ['execution.json','first.stdout','first.stderr']:
+              p=root/name
+              if not p.exists():
+                  print(json.dumps({'temporaryFile':name,'exists':False}),flush=True)
+                  continue
+              data=p.read_bytes()
+              print(json.dumps({'temporaryFile':name,'bytes':len(data),'sha256':hashlib.sha256(data).hexdigest()}),flush=True)
+              if name=='first.stdout':
+                  records=[]
+                  for line in data.decode('utf-8',errors='replace').splitlines():
+                      try: item=json.loads(line)
+                      except json.JSONDecodeError: continue
+                      if isinstance(item,dict): records.append(compact_item(item))
+                  compact=json.dumps(records,separators=(',',':'))
+                  if len(compact.encode())<=64000:
+                      print(compact,flush=True)
+                  else:
+                      print(json.dumps({'returnedRecordCount':len(records),'lastReturnedRecord':records[-1] if records else None}),flush=True)
+              elif len(data)<=65536:
+                  print(data.decode('utf-8',errors='replace'),flush=True)
+              else:
+                  print('Bounded text return exceeded; raw output remains temporary only.',flush=True)
+          PY

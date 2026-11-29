@@ -252,3 +252,9 @@
 - 真四元(1,k,z,kz)全部根保；全四Gram行和PN按原型形成。FA1=kz(SA−SB)/2、FB1=k(SC−SD)/2皆必要正乘，三个同点矩及Nzero全原标签保。
 - 固定八源先形成，再QQ[t] gcd与字面W_old^degree(g)普通返回；输入有所有基商/实际分母/有限差幂来源。全文静读但数学0，不预告gcd或空性。
 - 旧S0源不改；本稿只补冻结时序说明，仍允许z0的更大输入。h0全闭后才可用真块交换付k0；下一提交单独登记唯一FIRST及执行workflow。
+
+2026-11-30 07:47 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 登记3872新目标：整h0 a=b=1/4，区别旧单点半权及S0/T0/U0。源5271dbb、input70f438原字节保持，冻结于S0返回前，不借新S/η单位删面。
+- root全部源码/输入已读，静态AST172及字节/SHA核合；数学预执行0。完整四行mean/PN、四元全16基商、全部八必要正源先成，再固定QQ[t] gcd与字面W_old^degree(g)。
+- 原真m/三个同点矩/Nzero及实际分母全部普通回填；FA1=kz正乘，k/z所有根与z0厚度保。固定120s/1GiB/外135，任何未返只记实际前缀，禁止自动重跑或换目标。
+- 题外新增workflow .github/workflows/invariant-subspace-8542-two-pair-hzero-positive-eight-first.yml，仅本请求push pin与attempt1触发；先真实部分pull/两README差异检查，再唯一执行已推送source。仅传小元数据/哈希，不提交可再生系数。
