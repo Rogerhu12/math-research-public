@@ -33,6 +33,6 @@ root于2026-11-29T10:44:50.148491+00:00在公共Actions临时partial sparse clon
 <!--run89-exact-material-sleeves-central-height-->89 [实测](notes/run89-exact-material-sleeves-central-height-46226456445-1.json) 双README真pull c3d651a861b9a9eb05a7eff060ceb411bde044e7
 <!--run102-physical-cartesian-response-tori-->102 [实测](notes/run102-physical-cartesian-response-tori-46237795502-1.json) 双README真pull 019d568731815a0a1429dbf00aded330ba4720d2
 <!--run104-real-marked-area-and-shear-->104 [实测](notes/run104-real-marked-area-and-shear-46239025509-1.json) 双README真pull 2e24ac6d0a8cdd94ec6529adc5983f4e9214e848
-<!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull 8d06fc5e12a988eb7b838f0c2f39f2005ab2d69b
 <!--run91-positive-packet-periodic-cauchy-->91 [实测](notes/run91-positive-packet-periodic-cauchy-46226665358-1.json) 双README真pull 5ae4a7bd30d00f917c8bd68872d90c2f37035aa6
 <!--run115-nonplanar-arclength-counterdwells-->115 [实测](notes/run115-nonplanar-arclength-counterdwells-46251774404-1.json) 双README真pull f9907ab73b68bc7a0c1ccc867172b9f66e3b6ee8
+<!--run92-rotating-gram-physical-moments-return-->92 [实测](notes/run92-rotating-gram-physical-moments-return-46226859703-1.json) 双README真pull 5e5e0f13a17c59ec6031663758e2b8e53c341bc1
