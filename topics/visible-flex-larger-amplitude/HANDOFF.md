@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29 02:35:09 UTC因02:30终端实际断连/恢复超时按§8从真实main `793fceeb2b892a17882f23e2f959d66983ffcdb8`整合，双README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变。最后真实终端pull为02:28:25至af8b935af5e166ce95ab54c706b2831740cf0173，末CLI推40070c25454cca26c372b4b88edb95a640784f21。API读取不冒pull；每小时实际同步义务保留、终端可用即恢复。新README仅阅差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
+root于2026-11-29 02:35:15 UTC因02:30终端实际断连/恢复超时按§8从真实main `798ca60cb50862725580b78649abfdd3240b89b2`整合，双README仍为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec，未变。最后真实终端pull为02:28:25至af8b935af5e166ce95ab54c706b2831740cf0173，末CLI推40070c25454cca26c372b4b88edb95a640784f21。API读取不冒pull；每小时实际同步义务保留、终端可用即恢复。新README仅阅差异即遵守。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3，新派gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -22,7 +22,7 @@ root于2026-11-29 02:35:09 UTC因02:30终端实际断连/恢复超时按§8从�
 
 ## 真实终态与原责任
 
-完整原终态见上方固定提交H、续索引及各全末note：74/75各18/三冻结三级69/7自然0，74三家及75前二连续宏观成立而真实Gram/κ失败；75第三只有下界不足。71/67/61/66各全预算终败；56/57/55/R787/60/65/58/50/51同样已完整解释，原身份/供体/整网保，不凭标量补坐标。52取消仅16/18、child exit未知/末三未返，24源16NPZ17整身份保后退644179B raw；[53全解释](notes/2026-11-29-run53-shared-rim-science-through-cancellation.md)取消前8/11完整stage，child exit未知/两末未返；27源8NPZ及9整件身份保后退118093B raw。54全解释待单条落库。47取消未完及43/44/45旧坐标失存责任、R777/R774/49/40/46/48/R769/R771、RET100H–S均按历史完整H原分责。活input/父/唯一状态不退，不以子问题、局部返回、时长或失败停止。
+完整原终态见上方固定提交H、续索引及各全末note：74/75各18/三冻结三级69/7自然0，74三家及75前二连续宏观成立而真实Gram/κ失败；75第三只有下界不足。71/67/61/66各全预算终败；56/57/55/R787/60/65/58/50/51同样已完整解释，原身份/供体/整网保，不凭标量补坐标。52取消仅16/18、child exit未知/末三未返，24源16NPZ17整身份保后退644179B raw；[53全解释](notes/2026-11-29-run53-shared-rim-science-through-cancellation.md)取消前8/11完整stage，child exit未知/两末未返；27源8NPZ及9整件身份保后退118093B raw。[54全末](notes/2026-11-29-run54-three-complete-prebent-waist-terminals.md)18/三71相7网科学自然0，外job取消在postcheckout；Gram .08252/.10299/.11628，原最细κ11.15273不由终端小值代替，16源18NPZ21网/22原件身份保后退1061805B raw。47取消未完及43/44/45旧坐标失存责任、R777/R774/49/40/46/48/R769/R771、RET100H–S均按历史完整H原分责。活input/父/唯一状态不退，不以子问题、局部返回、时长或失败停止。
 
 ## 各原runner真实规则读取与实际运行
 
@@ -30,7 +30,6 @@ root于2026-11-29 02:35:09 UTC因02:30终端实际断连/恢复超时按§8从�
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) e2007954fc771545c4d93ef45e219ee079f3d55f
 <!--run64-shared-rim-continuation-->64 [实测](notes/run64-shared-rim-continuation-46200361420-1.json) 双README真pull f1597bb9f67841d6cdb520e54af012ddb1099ad6
 <!--run73-multiaxis-middle-true-cap-chords-->73 [实测](notes/run73-multiaxis-middle-true-cap-chords-46212994496-1.json) 双README真pull e34c90b52f7cf9e2330f900f264742c8f74434e3
-<!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 196313614cd959247c36003149feec1e12c1abcc
 <!--run76-conformal-inverse-shell-->76 [实测](notes/run76-conformal-inverse-shell-46212626407-1.json) 双README真pull 8a6fdea4aa3af3deb3c536957d28f2e5a3bb3fc8
 <!--run68-joint-periodic-quarters-->68 [实测](notes/run68-joint-periodic-quarters-46203673392-1.json) 双README真pull 5923c4b7e72444d24086ba8f029f717dfc2fc85b
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull deb42a0e236cd811ef524baf2418af20fa0daa46

@@ -410,3 +410,7 @@
 ## Run53：原共享rim任务的真实取消范围
 
 [完整解释](../notes/2026-11-29-run53-shared-rim-science-through-cancellation.md)与[27源/8NPZ/9原件完整身份](../notes/2026-11-29-run53-original-cancelled-return-identities.json)：实际8/11完整stage，released三层Gram236.48/100.25/336.42，末κ1.951e9；tube三精化及两末未返、child exit未知，原job日志404不补。9件118093B非活输入raw按原身份退，完整科学与规则观察保。
+
+## Run54：全部科学自然结束与外job取消分别记录
+
+[完整三闭面结论](../notes/2026-11-29-run54-three-complete-prebent-waist-terminals.md)及[16源/18NPZ/21原网/22原件整身份](../notes/2026-11-29-run54-original-and-retired-output-identities.json)：child3186于02:07:04自然0，原18stage/三71相7网全返，job取消时postcheckout尚在。Gram .08251755/.10298903/.11627616；hard-head最细κ11.15272664仍高于由D≥2.99迫出的上限，不能以较小终端采样代证。22无活依赖raw1061805B退，原观察/规则读保。
