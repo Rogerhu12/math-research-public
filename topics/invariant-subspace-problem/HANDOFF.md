@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 0f5b1c2e8f660e3f7b354614b2247ef115899b06（2026-11-29T16:48:14.251076+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** 4aedddf60413fe50dd6474825b5525b5ddce0a60（2026-11-29T16:51:08.906255+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE本会话进行中；2026-11-29 16:05:41 UTC真实部分重克隆/pull，根规则未变、状态相符；私有回执不公开。
 - **执行环境：** AD0/v0首算全闭。两half3691实际run46285394361/job141416759628：0.264553838秒/1、stdout0，RAW.base纯参数断言失败；数学已启，整12原桥/联合/覆盖尾均未返冻结，不重跑。16:36真重克隆、15:55尺寸无超限。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只留源/参数定义/run/SHA/小回执，禁编码或分片搬运数据；旧缓存已按8/15移除，不写根LOG。课题外workflow改动已记本题log。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-constant-D-star-3705-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-29-HANDOFF-before-two-pair-entire-3710-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [compact原E1平方错误](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)已确认；所有沿错R2/Rbar的原推论撤回，旧闭合标签不得抵触本更正。已核受影响页逐篇加撤回。W原链/十三单位已核正确；Haar/R271独立。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5仅Cat3/dimW4/y∉W；rankH3/degree2闭，rankH4余211/1⁴。三邻AD/AB缺边闭仅K4；新[D三等边整面闭](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-constant-nonneighbor-star-is-empty.md)：原D节点/mean付d1/F0，真实三维基与原H/Q/mean返k³、r⁶单位；只付(BD−AD,CD−AD)单位理想，非各差unit。四邻两等对新trace整排成文中；两half首算失败冻，续新输入。
+- 外均值5仅Cat3/dimW4/y∉W；rankH3/degree2闭，rankH4余211/1⁴。三邻缺边闭仅K4，D三等边面闭给两差开覆盖。新[四邻两等对整族闭](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-entire-two-equal-pairs-original-weighted-node-unit-exclusion.md)：完整weighted节点差返4a²b²d²R³旧unit，全部mean误差/厚度保，合旧R0全闭；七式无需执行。两half首算失败整尾冻，转新原trace条件。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭

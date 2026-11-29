@@ -44,6 +44,8 @@
 
 ## 新增结论
 
+- **已证明／四邻非零矩两对等权整个原族为空** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-entire-two-equal-pairs-original-weighted-node-unit-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-entire-two-equal-pairs-original-weighted-node-unit-exclusion.md)：完整原N/P行对展开保全部mean误差，原weighted节点差精确返4a²b²d²R³旧单位；同差为八原节点与Ew/Pw组合。合已闭R0分量，所有活动边型/平方头/碰撞/厚度与标签置换全排。七式模型及奇斜率单位作为支持定义保留，无七式执行；两half不同族仍开。
+
 - **已证明／三邻非零矩D三等边整面为空** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-constant-nonneighbor-star-is-empty.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-constant-nonneighbor-star-is-empty.md)：D原节点/mean先支付d=1、F=0；真实三维矩基保原零对角，原H/Q与三mean普通返k³=0、r⁶单位矛盾，保所有厚度。只给(BD−AD,CD−AD)单位理想与两开覆盖，不报各差单位或K4全闭，零执行。
 
 - **已证明／真实NV头零面上的Lcal整面排空** — [R150-appendix-unit211-h-zero-a-zero-true-NV-head-zero-L-unit-and-four-dimensional-ordinary-certificate.md](results/R150-appendix-unit211-h-zero-a-zero-true-NV-head-zero-L-unit-and-four-dimensional-ordinary-certificate.md)：原NV同点普通桥把Lcal0送到显式Fj/Gj；固定四维QQ矩阵与adjugate给普通常数身份，mod3手算仅认证常数det≠0。Hcal0付Lcal单位，保全四次根/厚度及八余原值，零执行。
