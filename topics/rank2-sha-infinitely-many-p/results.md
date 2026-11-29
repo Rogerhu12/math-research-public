@@ -807,3 +807,7 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 ### R1079 §15：实二次基变换保留原两父及确切属导子
 
 **已证明。** 在F=Q(√5)、H=FQ(√−3)，最大阶类数一，但原OF·OK的真实导子为(√5)，其阶类群恰二。原非主父延至最大阶虽主，在实际非最大阶仍非主；模5四阶角色的真实限制精确给属差，不能将原有理未扭Selmer零转给该差。 [完整证明](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。
+
+### R295 §74：同导本原参考谱全部非零及完整Galois相位
+
+**已证明。** 真实符号迹保p倍与−号；末野lower break给参考原值差的确切阶，排周期降层。任意野根Galois共轭在两物理源上只作同一驯相位和同一平移，因此每个同导本原参考读数都非零；没有假设环类层与cyclotomic层不交。 [完整证明](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。

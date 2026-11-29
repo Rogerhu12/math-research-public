@@ -221,3 +221,7 @@
 ### R295 §73：第一野跳与原 λ 的有限 jet 读数
 
 **已证明。** 实际环类 lower break p+1 给 g_γ=t+c t^(p+2)+…，同一微分作用的 n 次首项为 H(0)c^n n!t^(n(p+1))（n<p）。结合原 Rubin µ=0，λ<p 时目标投影阶=(p+1)λ；<4(p+1) 仍只是旧单位门。全特征零 D⁴ 像及无穷 p 的 b₂ 非零尚未排除。 [完整证明](../results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
+
+### R295 §74：同导本原参考谱全部非零及完整Galois相位
+
+**已证明。** 真实符号迹保p倍与−号；末野lower break给参考原值差的确切阶，排周期降层。任意野根Galois共轭在两物理源上只作同一驯相位和同一平移，因此每个同导本原参考读数都非零；没有假设环类层与cyclotomic层不交。 [完整证明](../results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。

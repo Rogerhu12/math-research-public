@@ -348,3 +348,7 @@ K=−15的两个父均权一，靶属周期由两固定二次扭的精确L/Ω=4�
 ### 2026-11-29 15:00:09 UTC — R1079 §15
 
 在F=Q(√5)、H=FQ(√−3)，最大阶类数一，但原OF·OK的真实导子为(√5)，其阶类群恰二。原非主父延至最大阶虽主，在实际非最大阶仍非主；模5四阶角色的真实限制精确给属差，不能将原有理未扭Selmer零转给该差。 [全文](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。单结论即推；备用API公开9cbc348ebaed21962622aa0b50d0f4f646e9f38b、私库02fbc817b1037d9ad819405289a38ef44e9389d5，四README/QUEUE保持；最新实际pull公开14:53:03/私库14:53:10，14:57执行器再次断连。
+
+### 2026-11-29 15:16:45 UTC — R295 §74
+
+真实符号迹保p倍与−号；末野lower break给参考原值差的确切阶，排周期降层。任意野根Galois共轭在两物理源上只作同一驯相位和同一平移，因此每个同导本原参考读数都非零；没有假设环类层与cyclotomic层不交。 [全文](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。单结论即推；备用API公开f77bfc802eea35aa11b3ee74f3a6a0974668914e、私库772879535eeb638a269d2642a99796096439750f，四README/QUEUE保持；最新实际pull公开14:53:03/私库14:53:10，14:57执行器再次断连。

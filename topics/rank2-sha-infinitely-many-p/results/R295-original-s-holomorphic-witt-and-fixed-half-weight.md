@@ -821,3 +821,25 @@ Serre–Tate 的带 mark 对象等价把 (E★,G,ι:G_k≃E★[p∞]) 送到该�
 若 λ≥p，左边至少 pd。这个公式给真正固定权一 source 的有限 jet/原 λ 读数。仅用其 <4d 的结论，强度仍等价原 s_(p+1) 单位门：λ=3 不可能；否则 R303(6) 强迫 ord_(T=0)A_p=2 且 v A₂ 为正偶数，A₃ 单位，在 v(x_d)=1 处使 v A_p(x_d)=3，与 R303(25) 的偶数矛盾。λ=2 正是 A₂ 单位、§49.4 的原单位条件。整个特征零有界恒等 (I) 保留全部更深精度，允许研究 s_(p+1) 非单位而 J′ 仍非零的情况；本文未排除原完整 D⁴ 像，也未据有限阶读数宣布无穷多 p。
 
 原来源为 R303 (3),(6)–(16),(23),(25)，R295 §§46,49；K. Kato, Astérisque 295 (2004) §15.8, Prop.15.9, pp.257–260，https://archive.numdam.org/item/AST_2004__295__117_0.pdf ；J.-K. Yu, Compositio Math. 96 (1995) §6, pp.301–302，https://www.numdam.org/article/CM_1995__96_3_293_0.pdf ；A. Burungale, W. He, S. Kobayashi, K. Ota, Theorem 1.5，https://arxiv.org/abs/2408.13932 。
+## 74. 同导本原参考谱全部非零及完整 Galois 相位
+
+固定已核全野权一恒等的进展、两条物理曲线、theta 和共同基。q=u/ū，γ 由 norm-one v=u 的 arithmetic Artin 给出，D=q⋆γ−1。记 b_i=C_p [T^i]A_p^σ(T)，b₀=b₁=0。取奇 s≥3 使两条源的 fine tame 标号与已核奇层参考单位盘相同；可沿 s=1 mod M 单一等差类，M 偶数，在此序列取可用的 M。固定有限未分歧底 L/K_p 包含物理两组全部 prime-to-p 5F 除点、CM标、局部同构θ和 tame Δ 的所有根单位。
+
+### 74.1. 精确符号迹和参考最大导子
+
+对任一选定相容 cyclic C_s，写 Z_(j,s)(C)=(e_ΛH_(j,s))(C)。它是源 E_j 上原有理函数的加权挠点和，几何 Fourier 平均不除任何野次数。令 N=p^(s−1)，取 h_(j,s)(X)=Σ_(i=0)^(N−1) Z_(j,s)(γ^i C_s)X^i。两曲线下 C_s 对同一局部 F_θ 取共同标号。Tr_(s/s−1)指把 s−1 的每一循环核的 p 个 cyclic 延伸求和。真实 primitive 迹为 H_(j,s)−eH_(j,s−1)，e=ε_j(p)=−1。按 [p] 把这些延伸的全部 primitive generators 送到低层，每个低 primitive 点取得其全部 p² 个逆像，且 T_(s−1)=pT_s。g₅ 的全 [p] 迹是 p g₅，故
+ Tr_(s/s−1)(H_(j,s)−eH_(j,s−1))=p(H_(j,s−1)−eH_(j,s−2))，
+ Tr_(s/s−1) Z_(j,s)=p Z_(j,s−2)（拉回）。
+因此 conductor s−1 的 primitive 野读数在高一层的 Z_s 中为零，对任意不相容的较低非平凡层由迭代同理。以下只用同导各奇 s 自身的 primitive 读取。
+
+对参考在奇盘取 H=e_Λ^⋆G₁，有 H(0) 单位。令 v=u^(N/p)；这是末野子群的生成元，v 仍是 1 mod p 的 norm-one 单位。真环类局部群 O×/(Z_p×(1+p^sO)) 的上编号 1,…,s−1，在 i≥1 后的每个开区间指数 d p^(i−1)，d=p+1。所以末 lower break b=d(1+p+⋯+p^(s−2))，全分歧度 e_s=d p^(s−1)，b/e_s=(1−p^(1−s))/(p−1)<1。Gross–Yu 物理 t_C 是 uniformizer，g_v(t_C) 是来自同一局部 Galois Artin 的 t_(vC)，于是 v_p(g_v(t_C)−t_C)=(b+1)/e_s。Hasse 模 p 同源自然性给 j(v,t)^(p−1)·g_v(t)≡t mod p。若特征零 t 仅任取 Hasse 的中心化提升，则两边误差属于 p t·O_L[[t]]：g_v(0)=0，故各自都可被 t 除；一般 pO[[t]] 误差亦足，因为 1−1/e_s>b/e_s。代入 t_C 并除 g_v(t_C)，得 v_p(j(v,t_C)^(p−1)−1)=b/e_s。在 R 的极大理想上 j≡1、p−1单位，且 v−1∈pO，所以 v_p(j(v,t_C)/v−1)=b/e_s。H(t_C) 单位，H(g_v(t_C))−H(t_C) 的阶至少 (b+1)/e_s。由真实 α 拉回同源方块，
+ v_p(Z_(1,s)(vC)−Z_(1,s)(C))=v_p(α_C)+b/e_s。
+特别 h_(1,s) 并非由长度 N/p 的周期序列给出，所以至少有一个 ord ζ=N 的 h_(1,s)(ζ) 非零。此处真正的有限群 Fourier 论证是：所有本原 Fourier 系数若为零，系数函数在平移 N/p 下不变，与上式相矛盾。
+
+### 74.2. 全共轭与完整相位
+
+现在证明每个 ord ζ=N 都非零，不假设 L_s 与 L(µ_N) 不交。L 有限未分歧，L(µ_N)/L 的 Galois 群为全 (Z/N)×。任一 k∈(Z/N)× 可取 σ∈G_L 使 σζ=ζ^k。因 E_j 在这里有完整未分歧 CM 标，σ 在 E_j[p^s] 按相同的 a∈(O/p^s)× 标量作用（两曲线经定义在 L 上的 F_θ 识别）。其 cyclic 类在 Δ×Γ_N 写成 δ_a γ^l，余下 rational unit 固定子群 C。σ 同时固定 L 中的 µ_(p²−1)、ε_j(a) 的根单位、5F 标记、ζ 函数的代数平滑 g₅、两组 Néron 框及 θ；无需通过 σ 搬运任何 PF/超越周期。故逐项的物理式给
+ σ Z_(j,s)(γ^iC)=Z_(j,s)(δ_aγ^(i+l)C)=χ_Λ(δ_a)^−1 Z_(j,s)(γ^(i+l)C)，
+这里 χ_Λ(δ) 是平均 Σδ χ_Λ(δ)H(δ C)/d 的权，逆号由直接换元确定，两源一律相同。在指数为 N 的根上取值便得
+ σ h_(j,s)(ζ)=χ_Λ(δ_a)^−1 ζ^(−kl) h_(j,s)(ζ^k)。
+二次 tame 交至多改变 δ_a，绝不声称 σ 可以固定 L_s 逐点。所得相位非零，两源相同，因此参考的所有 primitive 读数都非零。相位在 h17/h1 中恰消。q∈K_p 被每个 σ 固定，Kato coefficient Frobenius 已单独吸收进 A_p^σ，并未同时改 Galois 自变量。若需字面复代数标量可选 u=(1+pδ)/(1−pδ)，其 principal norm-one 模 p² 非零，故给 Γ 生成元，q=u²；所有有限和此时都用真代数标签与权。
