@@ -1,0 +1,97 @@
+{
+  "schema": "actual-R21-203-signed-remaining-rows-scalar-receipt-v1",
+  "scientific_commit": "4bc0254edbb2e676d163e580cfe53a673f28b9bb",
+  "run": 46302148370,
+  "job": 141469259905,
+  "actual": {
+    "scope": "whole actual R21 W0 closed surface, all phases",
+    "threshold": "6.54867",
+    "scale": 0.74,
+    "radius": ".113",
+    "counts": {
+      "original_direct": 28696,
+      "actual_recomputed": 203,
+      "original_121": 121,
+      "original_three": 3
+    },
+    "raw_counts": {
+      "3": 13,
+      "5": 142,
+      "7": 48
+    },
+    "old_rows_sha": "cb88576c24f831803b5fc2cf99bbb3dfa9a5be57e6337821c5d3bf7dc43fbaab",
+    "manifest_sha": "cc23977e25a09c34db91723dd784cab4b18b89e325fc2ca2fb8dd7ee6866a104",
+    "packet_sha": "47509eb91f8b714dc78bd02a17f5386737582a88fb50c72fcee604a8b9a6ff69",
+    "inputs_121": "b891a86c33941da08e7f218dde21c69a82685788e478ea607dfd0483d4a4c4a6",
+    "original_121_upper": 5.886530587548836,
+    "original_three": {
+      "run": 46301335440,
+      "job": 141466707896,
+      "upper": {
+        "28227": 6.537789813537186,
+        "28228": 6.538076547030774,
+        "28229": 6.537830775988332
+      }
+    },
+    "inherited_upper": 6.548590485080611,
+    "untouched_original_upper": 6.548590485080611,
+    "whole_upper": 6.548590485080611,
+    "required": true,
+    "recalculated_peak": {
+      "row": 28244,
+      "span": 18063,
+      "bound": 6.4311183471992885,
+      "radial": [
+        "1/2",
+        "3/4"
+      ],
+      "ref_kr": [
+        5.922359472081274,
+        5.924229542562904
+      ],
+      "x": [
+        0.095740579506014,
+        0.09670733889186067
+      ],
+      "raw": [
+        0,
+        7
+      ]
+    },
+    "raw_background": {
+      "primitive": "6a828623f4727a11e4ef46e0522fd651b910a54b3fbe4df873bcbc896faf34c5",
+      "background": {
+        "calibrations": "bcfaba00aec62290b5b29432836c9e76ef6cf0d582b06c046677b0f8688ca9f4",
+        "alpha": "04aae85c19f78fd82808ac32b104537dbb584c39cac8a648107722c855685c62",
+        "checkpoint": "d23b03e4ce5cd7aaf4ac9d1134f8a23ee274be3a1d0a0192a7b294f1195e43f0",
+        "cell_zero_A": "2f41f4a2a5879e9363f4e12aa52576aaa758a860c338f19e959e6f387c1b33de",
+        "inner_A": "23f67ca7d0bfb981b29f9bddd5bbdd3f8fbb55720c0866c67db3194c858f7bba",
+        "outer_B": "53676270742794da8af79d539aece0b7f88dc98d1c73ab1668157ebe700ba185"
+      },
+      "alpha": [
+        97.64534740775791,
+        97.64534740780157
+      ],
+      "raw0_seg7_source_points": {
+        "99/1024": [
+          0.5279640630705383,
+          0.5279640630707464
+        ],
+        "99/256": [
+          0.5411854112870289,
+          0.541185411291523
+        ]
+      }
+    },
+    "angular": 256,
+    "radial": 4,
+    "max_bisections": 3,
+    "total_radial_cells": 812,
+    "sources": {
+      "3f95_short_r349_receiving_scale_074.py": "4b71fb929e41a120c3af58dbabc5a1b499bd836ff288cf0432b58c6b9077ddee",
+      "3f95_short_r349_signed_background.py": "b1728b789129e84f6e1ca48357a73e19758c2a9a1f124225a0c14988d8f0d732",
+      "3f95_short_r349_projected_tail_curvature.py": "7de4209050aa255202f1025ca02192220b78344d0e353ed0f982100361dc2fd6",
+      "3f95_short_r349_local_tail_curvature.py": "e334ed1e081a27811ab5bd350d5253a0d4ed6739449f6bbb9798eb60f52a1c8d"
+    }
+  }
+}
