@@ -1,0 +1,15 @@
+{
+  "schema": "isp-topic-metadata-size-audit-v1",
+  "session": "Astra-ISP-8542378f-20261127",
+  "observedUTC": "2026-11-29 10:43:26 UTC",
+  "topicTreeSHA": "e7b90d6443b57bfc6ff43d2343f51389fe206ca1",
+  "recursive": true,
+  "truncated": false,
+  "entryCount": 12270,
+  "blobCount": 12124,
+  "blobBytes": 154164049,
+  "markdownAtLeast100000": [],
+  "filesOver5MiB": [],
+  "readOnlyMetadata": true,
+  "mathematicalExecutions": 0
+}

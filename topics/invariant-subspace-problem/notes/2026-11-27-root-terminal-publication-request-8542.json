@@ -1,14 +1,15 @@
 {
-  "message": "ISP: prove original tangency returns and the complete rank-nine marked sixteen-position cover",
-  "parentCommit": "43428312b60d353cb2cb777a38a2d4428abf4c1b",
+  "message": "ISP: extend original shifted-root escape to analytic inputs and preselected moving-row output costs",
+  "parentCommit": "495e79841bc6f1240b5d2edfa3d575e725a87ed3",
   "rulesGitBlobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
   },
   "allowedPaths": [
-    "topics/invariant-subspace-problem/results/R150-appendix-unit211-original-double-activity-tangency-and-entire-rank-nine-sixteen-position-cover.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-physical-tangency-rank-nine-3335-8542.md",
-    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-physical-tangency-rank-nine-3335-8542.md",
+    "topics/invariant-subspace-problem/results/R267-appendix-analytic-image-shifted-roots-and-preselected-moving-row-output-cost.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-topic-metadata-size-1043-8542.json",
+    "topics/invariant-subspace-problem/notes/2026-11-29-HANDOFF-before-analytic-image-output-cost-3340-8542.md",
+    "topics/invariant-subspace-problem/notes/2026-11-29-open-before-analytic-image-output-cost-3340-8542.md",
     "topics/invariant-subspace-problem/HANDOFF.md",
     "topics/invariant-subspace-problem/open.md",
     "topics/invariant-subspace-problem/results.md",
