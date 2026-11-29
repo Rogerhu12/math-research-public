@@ -1,0 +1,32 @@
+{
+  "schema": "R827-complete148-native-and-accepted-ring-material",
+  "metadata_source": {
+    "run_id": 46286772459,
+    "job_id": 141421079715,
+    "head_sha": "3b53068d5cd85bb7c834c0b3886a265e0ee95ead",
+    "naturally_completed_at": "2026-11-29T17:03:46Z",
+    "expected_conclusion": "success",
+    "artifact_id": 15320363203,
+    "artifact_bytes": 40194088,
+    "artifact_sha256": "88090023d0486edfa9e3d6b44d27eef05aafa2f73f3635dad79afb997a06162c"
+  },
+  "metadata_member": {
+    "bytes": 17794,
+    "sha256": "3eb23f4f53bcd3a69afc27c271e132eebf32b9730c8fd18b6ccf43987f1f556c"
+  },
+  "completed_scientific_source": {
+    "artifact_bytes": 55805639809,
+    "artifact_id": 15318285735,
+    "artifact_sha256": "ae82b8ce7e78ff943b90a1a7d0a3c209186e9ddb60862292f29419200c4bcfcb",
+    "expected_conclusion": "success",
+    "head_sha": "f21557a311108a5a3dfda8e69d736ac05baeb596",
+    "job_id": 141378288372,
+    "naturally_completed_at": "2026-11-29T15:52:20Z",
+    "run_id": 46273120289
+  },
+  "true_printed_metadata": {
+    "path": "topics/visible-flex-new-mechanism/computations/r827-actual148-full-original-accepted-material-metadata-20261129.json",
+    "bytes": 3482,
+    "sha256": "5423a1cc68d937c3299507141ed6194cf384682f0302ecc9aea6c4786b95895c"
+  }
+}

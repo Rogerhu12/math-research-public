@@ -1,0 +1,182 @@
+{
+  "schema": "R850_actual246_original_natural_closure_path_failure_v1",
+  "run": 46288795887,
+  "job": 141427426024,
+  "head": "e333ee2b096e7762e93ae1cf11634a2358f3a1d1",
+  "completed_at": "2026-11-29T17:23:47Z",
+  "conclusion": "failure",
+  "all_job_steps_completed": true,
+  "first_complete_log": {
+    "blob": "098fd3bd2a5b76b6c3070b98224f0e093bb55a03",
+    "bytes": 360302,
+    "sha256": "5199b7771a81063c39175ca78993b5736662e2cf294bd5013eb9ce6a5465476c",
+    "path": "topics/visible-flex-new-mechanism/computations/r850-actual246-first-natural-original-closure-path-failure-20261129.log"
+  },
+  "official_artifacts": [
+    {
+      "id": 15320884732,
+      "name": "r850-fourth-administration-46288795887-1",
+      "size_in_bytes": 185391051,
+      "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15320884732",
+      "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15320884732/zip",
+      "expired": false,
+      "created_at": "2026-11-29T17:23:45Z",
+      "expires_at": "2026-12-29T17:23:40Z",
+      "updated_at": "2026-11-29T17:23:45Z",
+      "digest": "sha256:942c889fdec30b497e78c82964d08c91acda80030610ca5ec8906cc62b483542",
+      "workflow_run": {
+        "id": 46288795887,
+        "repository_id": 1457408986,
+        "head_repository_id": 1457408986,
+        "head_branch": "main",
+        "head_sha": "e333ee2b096e7762e93ae1cf11634a2358f3a1d1"
+      }
+    }
+  ],
+  "actual_request": {
+    "path": "topics/visible-flex-new-mechanism/computations/request-r850-original242-finite-local-reader-closure-and-complete-state-20261129.json",
+    "blob": "1a6b707563100c44a18e09e876c82b628c2c3168",
+    "bytes": 52817,
+    "sha256": "d7b119c269f39733cfd88b04705d6fc87920b1b7332f9743e2288f00993ce7be"
+  },
+  "failed_step": "Authenticate all external material providers and preserve their original accounting",
+  "exception": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/_temp/material-python-closure.json'",
+  "source_owner_actual_operation": "r811_r850_stage_immutable_ancestors_and_run_original.py:162 shutil.copyfile(Path(os.environ['RUNNER_TEMP'])/'material-python-closure.json',out/'material-python-closure.json')",
+  "source_gate_completed": true,
+  "source_restore_started": false,
+  "administrative_provider_restore_started": true,
+  "scientific_evaluations": 0,
+  "full_original_checkpoint_restore_skipped": true,
+  "old_scientific_fees_unchanged": true,
+  "successfully_fetched_first_logs": 1,
+  "steps": [
+    {
+      "name": "Set up job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 1,
+      "started_at": "2026-11-29T17:17:52Z",
+      "completed_at": "2026-11-29T17:17:53Z"
+    },
+    {
+      "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 2,
+      "started_at": "2026-11-29T17:17:53Z",
+      "completed_at": "2026-11-29T17:18:03Z"
+    },
+    {
+      "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 3,
+      "started_at": "2026-11-29T17:18:03Z",
+      "completed_at": "2026-11-29T17:18:08Z"
+    },
+    {
+      "name": "Verify the complete scientific schedule and every previous and current source",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 4,
+      "started_at": "2026-11-29T17:18:08Z",
+      "completed_at": "2026-11-29T17:18:11Z"
+    },
+    {
+      "name": "Bootstrap the pinned wide-directory uploader",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 5,
+      "started_at": "2026-11-29T17:18:11Z",
+      "completed_at": "2026-11-29T17:18:12Z"
+    },
+    {
+      "name": "Reserve the full live checkpoint, future output and kernel transport space",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 6,
+      "started_at": "2026-11-29T17:18:12Z",
+      "completed_at": "2026-11-29T17:18:34Z"
+    },
+    {
+      "name": "Authenticate all external material providers and preserve their original accounting",
+      "status": "completed",
+      "conclusion": "failure",
+      "number": 7,
+      "started_at": "2026-11-29T17:18:34Z",
+      "completed_at": "2026-11-29T17:23:40Z"
+    },
+    {
+      "name": "Recover the whole original live state and verify each current semantic header",
+      "status": "completed",
+      "conclusion": "skipped",
+      "number": 8,
+      "started_at": "2026-11-29T17:23:40Z",
+      "completed_at": "2026-11-29T17:23:40Z"
+    },
+    {
+      "name": "Open the original immutable operands and resume the unchanged full annulus solve",
+      "status": "completed",
+      "conclusion": "skipped",
+      "number": 9,
+      "started_at": "2026-11-29T17:23:40Z",
+      "completed_at": "2026-11-29T17:23:40Z"
+    },
+    {
+      "name": "Archive all original arrays, new material columns and their actual complete frontiers",
+      "status": "completed",
+      "conclusion": "skipped",
+      "number": 10,
+      "started_at": "2026-11-29T17:23:40Z",
+      "completed_at": "2026-11-29T17:23:40Z"
+    },
+    {
+      "name": "Check for an interrupted checkpoint directory",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 11,
+      "started_at": "2026-11-29T17:23:40Z",
+      "completed_at": "2026-11-29T17:23:40Z"
+    },
+    {
+      "name": "Retain any interrupted original-byte restoration under its actual path",
+      "status": "completed",
+      "conclusion": "skipped",
+      "number": 12,
+      "started_at": "2026-11-29T17:23:40Z",
+      "completed_at": "2026-11-29T17:23:40Z"
+    },
+    {
+      "name": "Retain original administrative receipts after any result",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 13,
+      "started_at": "2026-11-29T17:23:40Z",
+      "completed_at": "2026-11-29T17:23:45Z"
+    },
+    {
+      "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+      "status": "completed",
+      "conclusion": "skipped",
+      "number": 25,
+      "started_at": "2026-11-29T17:23:45Z",
+      "completed_at": "2026-11-29T17:23:45Z"
+    },
+    {
+      "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 26,
+      "started_at": "2026-11-29T17:23:45Z",
+      "completed_at": "2026-11-29T17:23:45Z"
+    },
+    {
+      "name": "Complete job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 27,
+      "started_at": "2026-11-29T17:23:45Z",
+      "completed_at": "2026-11-29T17:23:45Z"
+    }
+  ]
+}
