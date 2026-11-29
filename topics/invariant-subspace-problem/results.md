@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [整个 f=0、Bv=0 的十四整域原排除](results/R150-appendix-unit211-W-b0-f-zero-entire-Bv-zero-complete-mu-fields-original-exclusion.md)：e207 唯一10.054秒；C124全部14域、五个秩二旧单位正幂及四重厚度完整处理，支付当前1009 f正阶支Bv单位。
+
 - [保内部 carry 的混合截断与全空间逆费用](results/R267-appendix-hybrid-head-tail-truncation-and-linear-log-inverse-cost.md)：bc37ae0；原误差和独立位幂零完整支付，固定局部圆周费用由4^(2^q)降至4^(q+O(q^1/4))，相应改善小δ移动区间。
 
 - [整个奇均值 t 头曲线的原排除与二次头单位](results/R150-appendix-unit211-Phi-zero-beta-zero-entire-odd-mean-t-head-curve-original-exclusion-and-quadratic-head-unit.md)：a418 唯一实际35.670秒；109次支持31²·47的两个整QQ域均E2/E3原回1，完整厚度排除，支付Q+2s²及真t²头。

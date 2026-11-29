@@ -479,3 +479,9 @@
 - 2775新源e207f66feecb80956918149eb05418ffc2cdbde7，27565B/SHA2562366552ac1f5cebb27f5bea724a980c90c20a08ed31c0a59c5e7c09ada050ce9，最终输入454e0ef24fe6ecddcf5516ffaa857b8bb763bdfc（只将d9d562d四行独立$改$$，数学不变）先发布。
 - 新µ参数完整qξ三次、真五seed×(1,ξ,ξ²)全15列；q2/E2/H/NV/真均值全部ordinary桥保W3，generic固定1/Sold³、终端八原乘子及目标共同纯µ内容；所有新µ因子整域保整ξ³，普通七原+φ+W3并实际原分母返回。
 - Sold仅正乘和逐因子qξ短除DAG，未知ξ原子及其norm不反演；原因子重数以CRT和已付(I,W3,φ)=1排完整主分量。当前仅输入冻结、未执行，不预记秩/因子/空性，固定120s/1GiB/外135唯一首次。
+
+2026-11-29 10:57 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 2780登记e207f66feecb80956918149eb05418ffc2cdbde7唯一首次，源提交2a137d55a5910b4423733e44b6fce851b9eb7649，02:44:46.406477→02:44:56.460237 UTC，10.053735941s/31884KiB/0；stdout64787B SHA d37c6e4bb8dfcf8b92caabd080cb0dd2dc15905a81dec97b3ef018b5dcf69b72，33记录全部静读。
+- 新泛完整3×15 rank3原1，末端真实µ156仅旧单位剥32→C124；全部14因子域返回：0/1/4/6/7 rank2给Sold³，九域rank3给1。225列、14次ordinary七原+W3+φ及原den返回；无absent/retained，field0四重以原DAG/CRT完整恢复。
+- 正式稿778457d94fd08115f285db9358b2afe10d0096a4（SHAf61bc1a8bc7a73154b6de77dab3306f7ffc89859a9d64ec723839d1a81de2633）与小metadata35b3f4eb636d24bed8f35b597b4a30f81174d059：仅Fp1009整f0/Bv0排空，付当前f正阶支Bv单位；不付µ/J/f/A1/G36全W，不外推QQ空。
+- 完整可再生stdout/系数/大JSON不入库，只源/参数/实际身份/SHA/小profile。后继转真正新first-NV-head原输入，不重放本次15列/14域或旧冻结尾。
