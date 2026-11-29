@@ -1,0 +1,81 @@
+name: Receive every R850-251 operand using its authenticated paged ZIP64 directory
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/visible-r850-251-paged-complete-original-native-metadata-20261129.yml
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+concurrency:
+  group: r850-251-paged-original-material-metadata
+  cancel-in-progress: false
+jobs:
+  original:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r850_paged_original_large_central_directory.py
+            /.github/workflows/visible-r850-251-all-original-material-operands-and-costs-20261129.yml
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+            /topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+            /topics/visible-flex-new-mechanism/scripts/r802_receive_completed_cartesian.py
+            /topics/visible-flex-new-mechanism/scripts/r760_completed_paid23_prefetch.py
+            /topics/visible-flex-new-mechanism/scripts/r827_r829_complete_natural_records.py
+            /topics/visible-flex-new-mechanism/scripts/r796_fast_verified_reusable_cartesian_archive.py
+            /topics/visible-flex-new-mechanism/scripts/r827_complete_disk_failure_native_checkpoint.py
+            /topics/visible-flex-new-mechanism/scripts/r827_r850_r852_complete_three_native_return_archives.py
+            /topics/visible-flex-new-mechanism/computations/request-r850-authenticated-source-closure-and-original-545-leaf-state-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r850-actual251-complete-axial-material-native-and-unpaid-frontier-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r850-233-fourth-complete-native-material-checkpoint-20261129.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Authenticate the original allocation and the administrative reader
+        run: |
+          mkdir -p administrative-input
+          echo '{"run":46292258687,"job":141438267343,"artifact":15325137943,"scientific_evaluations":0}' > administrative-input/allocation.json
+          sha256sum --check --strict <<'PINS'
+          4df8926097eb7d85f7520b29ae1f310240f62138983829ecf62565889e6162e7  topics/visible-flex-new-mechanism/scripts/r850_paged_original_large_central_directory.py
+          cbb933a4327fa298f7647050c4e1a8c48cd81a8ea367ffbff627060d2cc07bd6  .github/workflows/visible-r850-251-all-original-material-operands-and-costs-20261129.yml
+          6fcf6c8f2a10c5e7eb9fa608e8ecb36352182b81be88dfdc903e2eeff2237f96  topics/visible-flex-new-mechanism/scripts/r754_ranged_zip.py
+          f30e44f1a9bc5917dfb0afd8f9549e4152bb77c80fb34f11215270d5bef947a9  topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py
+          3c83afa9798eb94f9b7ae40ca4ab1b73962f53b2845ee1a9793ee8dcb229d89a  topics/visible-flex-new-mechanism/scripts/r802_receive_completed_cartesian.py
+          76d0f476c75480f24f55f858448416161150389cc5e6c881fa962764a804ef69  topics/visible-flex-new-mechanism/scripts/r760_completed_paid23_prefetch.py
+          323176b7db3ab561e7fe259ee0543cc3fd00fe4076509399a0679654f189d3e4  topics/visible-flex-new-mechanism/scripts/r827_r829_complete_natural_records.py
+          28768bdfa553246a08d7b40f578cc2abf6ccaadf68bce7d484dc22b92d39817a  topics/visible-flex-new-mechanism/scripts/r796_fast_verified_reusable_cartesian_archive.py
+          fbdb8c89f4d8dda4f6fac75028888927a15293635ef72c2213470f3e85a03f74  topics/visible-flex-new-mechanism/scripts/r827_complete_disk_failure_native_checkpoint.py
+          bb134963b616e60db27cd4983b05987d00b065d153e911e59e06147fe2ce39e8  topics/visible-flex-new-mechanism/scripts/r827_r850_r852_complete_three_native_return_archives.py
+          048bbee0936737405944e6ecfaa4bba044044c60acdfccb40996a35c2ee32c9a  topics/visible-flex-new-mechanism/computations/request-r850-authenticated-source-closure-and-original-545-leaf-state-20261129.json
+          87f3b8c26a6611c651c44f48c20d9c3dc92b0619e271c4e3ceb636df06056807  topics/visible-flex-new-mechanism/computations/r850-actual251-complete-axial-material-native-and-unpaid-frontier-20261129.json
+          1f0952107c006d3c2698adc62c37efea7a4b6cc1cbe1d0f249406e9c41472963  topics/visible-flex-new-mechanism/computations/r850-233-fourth-complete-native-material-checkpoint-20261129.json
+          PINS
+          python -m pip install --disable-pip-version-check --no-cache-dir --only-binary=:all: numpy==2.3.5
+      - name: Receive the entire archive and verify every member and nested native array
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/r850_paged_original_large_central_directory.py --case 850 --out complete-material-metadata
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: r850-251-complete-material-metadata-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            administrative-input/
+            complete-material-metadata/
+          include-hidden-files: true
+          retention-days: 30
+          if-no-files-found: error

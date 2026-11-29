@@ -1,0 +1,148 @@
+{
+  "schema": "complete-natural-administrative-failure-v1",
+  "source_head": "15634eef318e244e5e513a20b396bc70973a4834",
+  "whole_jobs": {
+    "total_count": 1,
+    "jobs": [
+      {
+        "id": 141468431341,
+        "run_id": 46301891367,
+        "workflow_name": "Receive and verify every original R850-251 physical operand and charge",
+        "head_branch": "main",
+        "run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/46301891367",
+        "run_attempt": 1,
+        "node_id": "CR_kwDOVt5L2s8AAAAg8Czz7Q",
+        "head_sha": "15634eef318e244e5e513a20b396bc70973a4834",
+        "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/jobs/141468431341",
+        "html_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46301891367/job/141468431341",
+        "status": "completed",
+        "conclusion": "failure",
+        "created_at": "2026-11-29T19:36:58Z",
+        "started_at": "2026-11-29T19:37:00Z",
+        "completed_at": "2026-11-29T19:37:16Z",
+        "name": "original",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1,
+            "started_at": "2026-11-29T19:37:01Z",
+            "completed_at": "2026-11-29T19:37:01Z"
+          },
+          {
+            "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2,
+            "started_at": "2026-11-29T19:37:01Z",
+            "completed_at": "2026-11-29T19:37:03Z"
+          },
+          {
+            "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3,
+            "started_at": "2026-11-29T19:37:03Z",
+            "completed_at": "2026-11-29T19:37:09Z"
+          },
+          {
+            "name": "Authenticate the original allocation and the administrative reader",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4,
+            "started_at": "2026-11-29T19:37:09Z",
+            "completed_at": "2026-11-29T19:37:11Z"
+          },
+          {
+            "name": "Receive the entire archive and verify every member and nested native array",
+            "status": "completed",
+            "conclusion": "failure",
+            "number": 5,
+            "started_at": "2026-11-29T19:37:11Z",
+            "completed_at": "2026-11-29T19:37:13Z"
+          },
+          {
+            "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6,
+            "started_at": "2026-11-29T19:37:13Z",
+            "completed_at": "2026-11-29T19:37:14Z"
+          },
+          {
+            "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+            "status": "completed",
+            "conclusion": "skipped",
+            "number": 11,
+            "started_at": "2026-11-29T19:37:14Z",
+            "completed_at": "2026-11-29T19:37:14Z"
+          },
+          {
+            "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 12,
+            "started_at": "2026-11-29T19:37:14Z",
+            "completed_at": "2026-11-29T19:37:14Z"
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 13,
+            "started_at": "2026-11-29T19:37:14Z",
+            "completed_at": "2026-11-29T19:37:14Z"
+          }
+        ],
+        "check_run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/check-runs/141468431341",
+        "labels": [
+          "ubuntu-24.04"
+        ],
+        "runner_id": 1000014477,
+        "runner_name": "GitHub Actions 1000014477",
+        "runner_group_id": 0,
+        "runner_group_name": "GitHub Actions"
+      }
+    ]
+  },
+  "artifacts": {
+    "artifacts": [
+      {
+        "id": 15326008606,
+        "name": "r850-251-complete-material-metadata-46301891367-1",
+        "size_in_bytes": 1511,
+        "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15326008606",
+        "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15326008606/zip",
+        "expired": false,
+        "created_at": "2026-11-29T19:37:14Z",
+        "expires_at": "2026-12-29T19:37:13Z",
+        "updated_at": "2026-11-29T19:37:14Z",
+        "digest": "sha256:8fb54b8ff11a33bca7b74edff71ca1c9324911bfbc80996e1f482cbd77fb169a",
+        "workflow_run": {
+          "id": 46301891367,
+          "repository_id": 1457408986,
+          "head_repository_id": 1457408986,
+          "head_branch": "main",
+          "head_sha": "15634eef318e244e5e513a20b396bc70973a4834"
+        }
+      }
+    ]
+  },
+  "unique_first_log": {
+    "path": "topics/visible-flex-new-mechanism/computations/r850-first251-metadata-complete-natural-directory-read-failure-20261129.log",
+    "blob": "0afcfc0b24882047c313e943b48a2d4eed4d1c05",
+    "bytes": 28512,
+    "sha256": "d3ebcc31840d58da5a616d9e9620ddb45c6a331bb40f07db61c6f84ed030ffaa"
+  },
+  "actual_request": {
+    "path": "topics/visible-flex-new-mechanism/computations/request-r850-authenticated-source-closure-and-original-545-leaf-state-20261129.json",
+    "blob": "e56a06a5bdcbb526d1002da7629bef00f57937de",
+    "bytes": 53767,
+    "sha256": "048bbee0936737405944e6ecfaa4bba044044c60acdfccb40996a35c2ee32c9a"
+  },
+  "traceback": "2026-11-29T19:37:13.4815310Z Traceback (most recent call last):\n2026-11-29T19:37:13.4821459Z   File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-new-mechanism/scripts/r827_r850_r852_complete_three_native_return_archives.py\", line 365, in <module>\n2026-11-29T19:37:13.4822170Z     if __name__=='__main__':main()\n2026-11-29T19:37:13.4822393Z                             ^^^^^^\n2026-11-29T19:37:13.4828447Z   File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-new-mechanism/scripts/r827_r850_r852_complete_three_native_return_archives.py\", line 359, in main\n2026-11-29T19:37:13.4829016Z     try:print('COMPLETE_MATERIAL_OPERANDS '+plain(receive(a.case,a.out)),flush=True)\n2026-11-29T19:37:13.4829283Z                                                   ^^^^^^^^^^^^^^^^^^^^^\n2026-11-29T19:37:13.4829727Z   File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-new-mechanism/scripts/r827_r850_r852_complete_three_native_return_archives.py\", line 305, in receive\n2026-11-29T19:37:13.4830263Z     with TemporaryDirectory(dir=out.parent) as scratch, OrderedOriginal(spec) as archive, ZipFile(archive) as z:\n2026-11-29T19:37:13.4830552Z                                                                                           ^^^^^^^^^^^^^^^^\n2026-11-29T19:37:13.4830850Z   File \"/opt/hostedtoolcache/Python/3.12.14/x64/lib/python3.12/zipfile/__init__.py\", line 1371, in __init__\n2026-11-29T19:37:13.4831105Z     self._RealGetContents()\n2026-11-29T19:37:13.4831374Z   File \"/opt/hostedtoolcache/Python/3.12.14/x64/lib/python3.12/zipfile/__init__.py\", line 1456, in _RealGetContents\n2026-11-29T19:37:13.4831632Z     data = fp.read(size_cd)\n2026-11-29T19:37:13.4831752Z            ^^^^^^^^^^^^^^^^\n2026-11-29T19:37:13.4832125Z   File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-new-mechanism/scripts/r796_fast_verified_reusable_cartesian_archive.py\", line 125, in read\n2026-11-29T19:37:13.4832604Z     require(0<=self.pos and end-self.pos<=96*2**20,'unexpected unbounded ZIP read')\n2026-11-29T19:37:13.4833069Z   File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-new-mechanism/scripts/completed_artifact_prefetch_20261128.py\", line 29, in require\n2026-11-29T19:37:13.4833467Z     raise ValueError(message)\n2026-11-29T19:37:13.4833616Z ValueError: unexpected unbounded ZIP read\n2026-11-29T19:37:13.5016875Z ##[error]Process completed with exit code 1.",
+  "scientific_controller_started": false,
+  "new_paid_scientific_operations": 0,
+  "scope": "The metadata-only reader failed at central-directory loading because the original 96 MiB single-read bound was exceeded. No source mathematical operations were run or discarded. A bounded segmented-directory reader must preserve the original full archive and its SHA."
+}
