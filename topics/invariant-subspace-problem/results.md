@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- **2026-11-29｜完整singleton N/P的已付行列式替代。** [完整纯证明](results/R150-appendix-unit211-W-b0-f-zero-complete-NP-original-second-third-moment-sigma-elimination-and-paid-two-condition-replacement.md)：H+=2mDσ−K给σ-free五原Ue/Uo及清ell身份；保两N/E2/E3时(CNP,Ue)行列式2m²MD全旧unit，完整四NP原理想两向等价，含HN0及幂零厚度。Pjet差商后λ≤4/6；未计算或判空。
+
 - **2026-11-29｜CNP/C7四个实际普通十原必要标量。** [正式实录](results/R150-appendix-unit211-W-b0-f-zero-CNP-C7-four-ten-original-weight-scalars-and-frozen-same-k-tail.md)及[小metadata](notes/2026-11-29-unit211-W-b0-f-zero-full-CNP-C7-four-same-lambda-scalars-and-e-fields-8542-execution-metadata.json)：唯一run46236065889，纯权总次111/134/145/146、k次78/92/99/102全部十原返回。首norm单项monic后120.057s SIGALRM；无两输入gcd/cover/整域，全部未返尾冻结，不给有限性或判空。
 
 - **2026-11-29｜原奇阶系数的精确二次幂指数。** [完整证明](results/R12-appendix-sharp-quadratic-nilpotence-order-of-complete-odd-head-coefficient-ideal.md)：首一规约+反向权给整数d^(W+1)源，W=(k+1)(k+2)/2；符号置换交错和与明确高项专化证d^W非零，平方变量确nilindex(k+1)(k+2)+2，有限交换矩阵实现。无运行；实际Haar费用/根另保原接口。
