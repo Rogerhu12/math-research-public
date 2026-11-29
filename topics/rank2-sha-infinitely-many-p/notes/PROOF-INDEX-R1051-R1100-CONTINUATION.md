@@ -777,3 +777,7 @@ j=k+1层实际Y_k=Σa⁻¹ binom(−s(a),2)[a]d_j在完整有限Kummer群为零�
 ### R1077§19：原单槽首深格与全除层的单位轴反对角
 
 二次Γ原像的精确首格回到−2(1−β⁻¹)h(O)；每层全π^k去p公式及其完整反对角积分均在原单位轴成立，固定非零张量不随k更换。 [同编号全文](../results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
+
+### R1077§20：原二挠自相关、全层携带与真实β对偶
+
+原f精确是同一q的ε全平移；任意层Γ转置保留真实非零扭点携带，全β Fourier的两种递推带物理切向常数。曲线点上的Frob是[π]，与共轭局部标量β分清。 [同编号全文](../results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
