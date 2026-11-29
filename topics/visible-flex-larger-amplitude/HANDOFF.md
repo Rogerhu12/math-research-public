@@ -43,10 +43,10 @@ root于2026-11-29 01:23:26 UTC启动本次终端同步；最后真实pull/rebase
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull 63c3896a30e6e4541c191cbc171f600aad76ee3b
 <!--run59-spindle-cap-flare-->59 [实测](notes/run59-spindle-cap-flare-46196066872-1.json) 双README真pull 726d7fa57fa676e940148915fbe280b943366ec3
 <!--run54-prebent-waist-->54 [实测](notes/run54-prebent-waist-46184263875-1.json) 双README真pull 461a3e430b4d8bc64cdb738c677f0b431358bce9
-<!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 87e94cdfadd744a291362bf1804e899769b5b4f0
 <!--run75-parity-gauss-kernel-shell-->75 [实测](notes/run75-parity-gauss-kernel-shell-46210425774-1.json) 双README真pull 9f79d09ffa624f08ffb93031287acf35f7c6f78c
 <!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 6061d0aedc5b86694f4377179661b387d90338dc
 <!--run73-multiaxis-middle-true-cap-chords-->73 [实测](notes/run73-multiaxis-middle-true-cap-chords-46210785423-1.json) 双README真pull 28b2402286f337c460ba309399ec4defaed6a963
 <!--run68-joint-periodic-quarters-->68 [实测](notes/run68-joint-periodic-quarters-46203673392-1.json) 双README真pull 378b62213cc15e3f86d6cd2ee1825da4cbab6480
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull f99957d7a1b75bdf95a603199b58a294bbd61121
 <!--run74-full-angular-codazzi-shell-->74 [实测](notes/run74-full-angular-codazzi-shell-46209779968-1.json) 双README真pull 548afaa30e9bbaf386be00ab3d0e4c22da5abe94
+<!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 0ae24c33c472e8daec83062480108b112352b026
