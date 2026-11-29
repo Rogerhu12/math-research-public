@@ -9,10 +9,10 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-e63-and-original-s.md)保至 R1067§154、R1073§46、R1076§17 及所有旧归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)。
 
-- 最新实际pull --rebase：公开06:43:52 UTC/main d1ee72fe3a7a48835c0f95801d7de8e7de663cee（2026-11-29），私库06:43:30 UTC/main 384d3cc21d1a3f110c9971d3dc3f52c2bc30cf9b（2026-11-29）。
+- 最新实际pull --rebase：公开06:49:23 UTC/main 28b1cf33bef7a3c819a7be11ef43b6bd31d096be（2026-11-29），私库06:48:47 UTC/main b83787e54547b30b71e96ff8671c054ddcebc1bb（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse，后续pull不加depth1。06:09恢复executor后，两缓存失效，已从main重新部分克隆并实际pull。公开Git/工作树在/dev/shm/rank2-public-cache-20261129-0612，私库在/dev/shm/rank2-private-cache-20261129-0612；两个原路径是符号链接。旧私库工作树保留，审稿仍在checkpoints；重启若缓存失效同法恢复。详见 [环境记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。勿手删packs。
-05:46–06:09失联期间仅API读核与更新H，未冒称pull。恢复后R295至§38、R1077至§29、R1078至§20已逐结论推送；正在复核新单点辅助素与真实Kummer反向，继续研究跨p非零。
+05:46–06:09失联期间仅API读核与更新H，未冒称pull。恢复后R295至§38、R1077至§29、R1078至§21已逐结论推送；新辅助素全r交未增原阶，继续原wild Miller比较与跨p非零。
 
 ## 原 E17 的真实全 Sha 输入与现有充分门
 
@@ -40,8 +40,8 @@ R295续登记至§38。选定实际Katz生成元后，原f伴随L值与Gamma完�
 
 ## 固定 E±89 的两条真实源
 
-R1078已登记至§20，见 [两符号原源](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)及 [全本原与全域Frob续卷](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。各两点手证rank≥2；h=89δ、f+=2h、f−=4h，原N3=Cauchy≠0、N5同一∞量。两条原usual全Selmer与1069平滑、两位I^s、N4逐12盘原角均付；raw负支的负号、2⁻¹[g₂]⁻¹及θ−=iθ+不得省。
-原整BU截断经同一GKS系数方形和主理想长正合给真全域单轴T³；同一个辅助素的短权重保非零AJ与Weil非幂。正支循环kerε的真Frob将完整原驯和逐点分离，所有f-supported函数受坏条件控制；真正wild Miller商仍待比较。 主定理未完成。
+R1078已登记至§21，见 [两符号原源](results/R1078-e89-sign-pair-full-sources-and-four-division-readers.md)及 [全本原与全域Frob续卷](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。各两点手证rank≥2；h=89δ、f+=2h、f−=4h，原N3=Cauchy≠0、N5同一∞量。两条原usual全Selmer与1069平滑、两位I^s、N4逐12盘原角均付；raw负支的负号、2⁻¹[g₂]⁻¹及θ−=iθ+不得省。
+真全域T³在新辅助ray无短和给固定144标函数的任意j单点p^j幂；取逆消O极。全q条件精确等价数域整一差，保Kummer提升offset与β下降。有限群双射表明全部β参数仍只读原native槽，原T³已付其交；非剩余存在及跨p结论仍缺。 主定理未完成。
 
 ## 其他未闭原路线和禁重开边界
 

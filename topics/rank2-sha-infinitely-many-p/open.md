@@ -398,3 +398,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R295§38：原移动边伴随值约分与单CM环面字面平方
 
 选定实际Katz生成元后，原f伴随L值与Gamma完全约分，仍保变权tame及两p位成本。固定g环面用真实对偶得到字面平方；最优ω基、代数微分和两枚p-Euler给同一固定代数C及Tₚ²=C·Kψ(W)Kψχ(0)，故原Tₚ′非零等价J′非零。CM值的阶乘增长仍在，未付跨p简单零。 [同编号全文](results/R295-original-fixed-cm-projection-and-oriented-hecke-readers.md)。
+
+### R1078§21：固定单点全精度与原Frobenius的Kummer充要门
+
+真全域T³在新辅助ray无短和给固定144标函数的任意j单点p^j幂；取逆消O极。全q条件精确等价数域整一差，保Kummer提升offset与β下降。有限群双射表明全部β参数仍只读原native槽，原T³已付其交；非剩余存在及跨p结论仍缺。 [同编号全文](results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。

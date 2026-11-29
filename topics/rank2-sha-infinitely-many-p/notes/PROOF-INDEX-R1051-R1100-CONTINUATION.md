@@ -865,3 +865,7 @@ Streng理想本原除子给固定P在所有大p、所有层的完整O-ann；两�
 ### R1077§29：同一固定全对数的首Witt位与完整普通环带
 
 实际β核碰撞与Cartier给固定全log首Witt读者，原native首位仍由rank2消。全β^k管保精确卷积与全部负矩，归一后反对角质量不能删；固定六角与互补真实Hecke单位log、独立乘法等型证明非原角总和非零，未移作原坏控制。 [同编号全文](../results/R1077-e63-collapsed-native-mother-and-full-logarithms.md)。
+
+### R1078§21：固定单点全精度与原Frobenius的Kummer充要门
+
+真全域T³在新辅助ray无短和给固定144标函数的任意j单点p^j幂；取逆消O极。全q条件精确等价数域整一差，保Kummer提升offset与β下降。有限群双射表明全部β参数仍只读原native槽，原T³已付其交；非剩余存在及跨p结论仍缺。 [同编号全文](../results/R1078-e89-full-primitive-divisors-and-global-frobenius-readers.md)。

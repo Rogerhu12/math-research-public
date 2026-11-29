@@ -707,3 +707,9 @@ R295§37非FF后立即实际pull --rebase：公共已读9361dcd21e8a1be92fb2ff3f
 R295§38非FF后立即实际pull --rebase：公共已读b103d73d2b67a64089fe7e1cf29551a2165619ac（2026-11-29 06:43:42 UTC），根/本题README diff为空；更新本次未发布提交并重推。
 
 R295§38非FF后立即实际pull --rebase：公共已读d1ee72fe3a7a48835c0f95801d7de8e7de663cee（2026-11-29 06:43:52 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+## 2026-11-29 06:48:47 UTC：R1078§21：固定单点全精度与原Frobenius的Kummer充要门
+
+根逐式核p射线CRT/gcd144、同域µ深度、原T³作用和Teich单点合并；手核加权范数望远镜、每个Frob提升的常数、β惯性下降及完整有限群双射。模m群环与精确Zp格区别明确，未从全球O极或多r交声称新矛盾。 两份原稿SHA：6a15c26a7369ea51262e6b23031e103dde99f58cafe06e30983bc3f34fd2001e；d58175f1c0c029bc51ef2bb3f4904aab8edde601932d443b26d776687cfd669d。全部为手证；主目标未完成。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R1078§21非FF后立即实际pull --rebase：公共已读28b1cf33bef7a3c819a7be11ef43b6bd31d096be（2026-11-29 06:49:23 UTC），根/本题README diff为空；更新本次未发布提交并重推。
