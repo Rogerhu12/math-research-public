@@ -37,3 +37,5 @@ Original R851 nonzero phase-floor waves are not C²; microscopic finite-shift kn
 Next free R863. Do not reopen rigid-arc R299/R302/R309/R317/R319. Continue open until genuine completion; no final for phase reports.
 
 R805 paid3 全元数据已自然完成并首读；14原文与20910目录、41762成本行（20881 start/20880 saved/1原失败）按原词法保留。新93输入只增字节恢复/完整校验及同卷不可变件复用，原84源与1800秒/8次、全部列和物理门不变；root已全文审接收器/WF/范围/真实provider。先推完整源，再只填两个真实pull字段，从884、885→886原未付合并继续。
+
+R80593 源已实际fa609423…；现只填两个真实pull字段推请求，保原所有字面量及84科学输入，从原3250q、叶884/885→886续1800秒/8次。全原件验证后才付新单元，全部费用和失败保留。
