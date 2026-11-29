@@ -313,3 +313,5 @@
 - [R936](R936-two-actual-central-arm-moments-match-the-whole-four-lens-waist-in-both-radial-directions.md)：真实上下两臂矩、整平腰三Gram/r1；非平肩未付，完整输入受R938精确排除。
 
 - [R938](R938-the-exposed-R936-peaks-require-more-positive-Gauss-area-than-the-unlocked-sphere-contains.md)：两真实暴露峰所需正Gauss面积超过未锁总量；只排指定全场精确嵌入。
+
+- [R939](R939-a-clamped-quarter-power-cap-layer-and-the-necessary-divergence-of-the-normalized-time-gradient.md)：真实四分之一次帽层、两rim二阶jet与小相法管；精确解的归一化时间梯度必要发散。
