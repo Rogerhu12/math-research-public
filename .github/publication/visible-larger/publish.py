@@ -862,6 +862,104 @@ def capture_current_json_whitespace(repo,item,head,when):
         raise ValueError("inventory binding exceeds its declared bound")
     return {JSON_WHITESPACE_BINDING:data}
 
+
+CAPACITY_REVIEW_INPUT = {"path":".github/publication/visible-larger/ten-capacity-review-candidates.json","bytes":4535,"git_blob_sha":"1498d442a4b6080f953b1b9d2212ba6b027d910b","sha256":"3e3fe0586cd2e759fd209b8a571bcf3347683703ec93486a1fccd5132ae8ae64"}
+CAPACITY_REVIEW_FULL = TOPIC+"notes/2026-11-29-ten-capacity-current-reference-audit.json"
+CAPACITY_REVIEW_BINDING = TOPIC+"notes/2026-11-29-ten-capacity-current-reference-binding.json"
+
+def capture_ten_capacity_references(repo,item,head,when):
+    global nav_scan_cache
+    key="ten_capacity_reference_capture"
+    if key not in item:
+        return {}
+    if (set(item)!={"id","message",key,"files","edits"} or item["files"]
+            or item[key]!={"binding_path":CAPACITY_REVIEW_BINDING}
+            or file_at(repo,head,CAPACITY_REVIEW_BINDING) is not None
+            or any(e["path"] not in (HANDOFF,TOPIC+"log.md")
+                   or e["op"] not in ("root_pull_ledger","replace","append") for e in item["edits"])):
+        raise ValueError("capacity reference capture is read-only except its exact binding and H/log")
+    prepared=json.loads(source(CAPACITY_REVIEW_INPUT))
+    candidates=prepared["candidates"]
+    if len(candidates)!=10:
+        raise ValueError("fixed capacity review requires exactly its ten candidates")
+    tracked,gitlinks=nav_tree(repo,head)
+    four_history_commit(repo,prepared["public_main"])
+    originals=[];words=[]
+    for c in candidates:
+        path=path_ok(c["path"])
+        if (tracked.get(path)!=("100644",c["git_blob_sha"])
+                or file_at(repo,prepared["public_main"],path)!=c["git_blob_sha"]):
+            raise ValueError("candidate current/history identity changed: "+path)
+        raw=identity(call(repo,"cat-file","blob",c["git_blob_sha"]).stdout,c)
+        row=dict(c)
+        if c["kind"]=="whitespace-only-review":
+            after=json_tokens_unchanged(raw)
+            if (len(after)!=c["formatted_bytes"] or sha(after)!=c["formatted_sha256"]
+                    or gitsha(after)!=c["formatted_git_blob"]):
+                raise ValueError("candidate complete whitespace identity changed")
+            obj=json.loads(raw.decode("utf8"),parse_int=str,parse_float=str,parse_constant=reject_json_constant)
+            row["whole_json_kind"]=type(obj).__name__
+            if isinstance(obj,dict):
+                row["all_top_level_keys"]=list(obj)
+                row["all_top_level_structure"]={k:dict(type=type(v).__name__,items=len(v) if isinstance(v,(dict,list)) else None) for k,v in obj.items()}
+                allowed={"schema","status","success","message","method","run","run_id","attempt","terminal","finished","source_commit","child_returncode","observed_utc","final_observed_utc"}
+                row["administrative_top_level_flags"]={k:v for k,v in obj.items()
+                    if k in allowed and (v is None or type(v) in (str,bool)) and len(str(v))<2000}
+            row["scientific_values_evaluated"]=False
+        originals.append(row)
+        relative=path[len(TOPIC):]
+        words.extend(w.encode("ascii") for w in (path,relative,PurePosixPath(path).name,c["git_blob_sha"],c["sha256"]))
+    if len(words)!=50 or len(set(words))!=50:
+        raise ValueError("capacity literal set is not distinct")
+    pattern=re.compile(b"|".join(map(re.escape,words)))
+    retain=max(map(len,words))-1
+    prior_cache=nav_scan_cache
+    nav_scan_cache={}
+    try:
+        scan_nav_archive(repo,head,tracked,words,pattern,retain)
+        cache=nav_scan_cache
+        for oid in sorted({oid for _,oid in tracked.values()}-cache.keys()):
+            cache[oid]=direct_nav_blob(repo,oid,words,pattern,retain)
+    finally:
+        nav_scan_cache=prior_cache
+    rows=[];mdrows=[];other=[];addresses=0
+    for path,(mode,oid) in tracked.items():
+        size,digest,hits=cache[oid]
+        if not hits:
+            continue
+        markdown=path.lower().endswith((".md",".markdown"))
+        (mdrows if markdown else other).append(len(rows))
+        rows.append([path,mode,oid,size,digest,markdown,hits])
+        addresses+=len(hits)
+    result=dict(schema="ten-capacity-candidate-complete-current-reference-audit-v1",
+        complete=True,head=head,tree=line(repo,"rev-parse",head+"^{tree}"),actual_pull_utc=when,
+        run=os.environ["GITHUB_RUN_ID"],attempt=os.environ["GITHUB_RUN_ATTEMPT"],
+        candidates=originals,literal_set_sha256=sha(b"\0".join(words)),
+        literal_order="Each of the ten listed candidates: full path, topic-relative path, basename, original Git blob, original SHA256; zero-based ids.",
+        tracked_blob_paths=len(tracked),distinct_verified_blobs=len({oid for _,oid in tracked.values()}),
+        gitlinks=gitlinks,matched_file_count=len(rows),match_address_count=addresses,
+        markdown_match_rows=mdrows,non_markdown_match_rows=other,
+        match_columns=["path","mode","git_blob","bytes","sha256","markdown","addresses"],
+        address_columns=["literal_id","zero_based_byte_offset","one_based_line","one_based_byte_column"],
+        matched_files=rows,
+        scope="Read-only complete current-tree byte identity and literal-reference audit for these exact ten objects. Every original byte remains unchanged. JSON values are not evaluated scientifically. All matches are reported without exceptions; dynamic path construction, compressed contents, untracked and external uses are outside literal scope. No navigation replacement, formatting, scientific deletion or change is authorized.")
+    data=(json.dumps(result,ensure_ascii=True,separators=(",",":"))+"\n").encode("ascii")
+    if len(data)>=90000:
+        raise ValueError("complete capacity audit exceeds small-text bound; no truncated audit emitted")
+    obj=api("git/blobs",post={"content":data.decode("ascii"),"encoding":"utf-8"})
+    if obj.get("sha")!=gitsha(data):
+        raise ValueError("full capacity audit object identity mismatch")
+    binding=dict(schema="ten-capacity-candidate-reference-binding-v1",
+        full_audit=dict(path=CAPACITY_REVIEW_FULL,bytes=len(data),git_blob_sha=obj["sha"],sha256=sha(data)),
+        head=head,actual_pull_utc=when,run=os.environ["GITHUB_RUN_ID"],attempt=os.environ["GITHUB_RUN_ATTEMPT"],
+        matched_files=len(rows),matched_addresses=addresses,
+        scope="Temporary complete read-only administrative audit for root review; all ten originals and all science unchanged. Any separately approved navigation/formatting publication must include this complete audit in the topic.")
+    packed=(json.dumps(binding,separators=(",",":"))+"\n").encode("ascii")
+    if len(packed)>=1300:
+        raise ValueError("capacity binding exceeds bound")
+    emit("complete_ten_capacity_reference_audit",head=head,files=len(rows),addresses=addresses,bytes=len(data))
+    return {CAPACITY_REVIEW_BINDING:packed}
+
 def install(repo,item,head,when):
     changes,formatted_names=install_formats(repo,item,head,when)
     changes.update(completed_publication_log(repo,item,head,when))
@@ -870,6 +968,7 @@ def install(repo,item,head,when):
     changes.update(guard_historical_handoff_navigation(repo,item,head,when))
     changes.update(inventory_current_json_whitespace(repo,item,head,when))
     changes.update(capture_current_json_whitespace(repo,item,head,when))
+    changes.update(capture_ten_capacity_references(repo,item,head,when))
     for f in item.get("files",[]):
         name=path_ok(f["path"])
         if name in changes:
@@ -976,6 +1075,9 @@ def main():
             paths.add(path_ok(item["current_json_whitespace_inventory"]["receipt_path"]))
         if "current_json_whitespace_capture" in item:
             paths.add(path_ok(item["current_json_whitespace_capture"]["binding_path"]))
+            paths.add(TOPIC+"notes/")
+        if "ten_capacity_reference_capture" in item:
+            paths.add(path_ok(item["ten_capacity_reference_capture"]["binding_path"]))
             paths.add(TOPIC+"notes/")
     with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
         repo=Path(tmp)/"main"
