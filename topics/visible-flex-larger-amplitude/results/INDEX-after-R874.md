@@ -433,3 +433,5 @@
 - [R974](R974-six-physical-curved-dwells-with-exact-four-moments-and-two-observed-contrast-directions.md)：六真实curved dwell以多项式位置/真实逆弧长保持完整四矩，四正anchor保14/15，转向曲率<1/.17和消失区间全C2支付。120/08实际三标签的两混合对比rank2、扩展六物理Gram项rank6；仅局部可达邻域，无足够大幅半径、全角metric或整法管结论。
 
 - **R975** — [两条度量等式在固定输入上非线性闭合](R975-two-metric-rows-close-nonlinearly-on-the-whole-ruled-band-with-both-rims-fixed.md)：真整period/双rim逆与有限Sobolev收敛；uu、su精确，ss仍Oε5，未付宏观全g。
+
+- **R976** — [全弯两侧与双端真实frame的任意有限度量阶](R976-a-two-sided-equatorial-strip-across-the-entire-bend-with-both-end-frames-to-all-finite-metric-orders.md)：全x真正宽二维带、退化radial逆和6实height jets；只有预选有限m与初相，右水平费用仍正。

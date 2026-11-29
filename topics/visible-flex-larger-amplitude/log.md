@@ -135,3 +135,9 @@ R966任一非零相，若正K上翼某开集保持单一原刚体，则真平柱
 R975完整证明见[原稿](results/R975-two-metric-rows-close-nonlinearly-on-the-whole-ruled-band-with-both-rims-fixed.md)。root全文逐式核真线性化a′的γ²系数、双边primitive/period resolvent、H14.3与所需14.25余量、支持投影，以及Baldi–Haus Theorem 2.1主文参数/半径。实际P先将两行余项预付至Oε6，归一Φ=ε−3ΔGram(P+ε²v)的逆与二阶界在小ε一致，故同一个固定gε上两行真收敛；完整ss余项、宏观三比值、全实际网格均未付。
 
 本条公共Actions真实CLI pull于2026-11-29T16:10:15.228110+00:00至3a1e5f6909d22bcf9c35aa1dd12b58b5cfbd5d81后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R976-whole-bend-finite-jets — Astra-larger-e4e2a2bf-20261126
+
+R976完整证明见[原稿](results/R976-a-two-sided-equatorial-strip-across-the-entire-bend-with-both-end-frames-to-all-finite-metric-orders.md)。root核Cartesian Saint–Venant真符号、退化权重径向抬升不除b、全横向解析估计与两端slope对偶、有限阶配平和实际yaw射击。固定原g上一次选任意有限m，全弯/两原平端同一条正宽带有3Gram Oρ^(m+1)，两真frame/高度和左位置exact；右水平费用>.028ρ²，宽和初相可依m。不把finite jets或小相条带冒全闭宏观证明。
+
+本条公共Actions真实CLI pull于2026-11-29T16:10:18.494418+00:00至64c9ea62e0ca19790d8d30014e048eef56ac23b9后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
