@@ -403,3 +403,5 @@
 - [R959](R959-a-positive-closed-ruled-band-donor-cancelling-the-entire-second-order-characteristic-function.md)：构造实际正速度闭球donor和嵌入闭中心线；全部二次closed-characteristic函数归为八真实多项式系数，由有限正控制连同光学/空间周期精确支付。原四矩相容的相位族三Gram统一Oε3，后续非线性/宏观尚欠。
 
 - [R960](R960-a-nonrotational-shell-with-a-moving-saddle-face-two-whole-end-bodies-and-all-path-shortness.md)：一真实非旋转闭壳的活动鞍面、两完整端体、全路径shortness及比较reach>.05/D0<1.38/held>.296/开握>.42成立；单一真底面g精确，余肩metric不齐。后继R964另给该指定末底面真实曲率障碍。
+
+- [R961](R961-a-mirror-symmetric-closed-donor-and-a-full-third-order-deformation-on-one-endpoint-metric.md)：镜像闭donor同时支付八系数与半圈两空间周期，并用实际有限横截扰动去全部自交；真实128 signed profile控制闭合完整cubic ruling和angular范围。一个固定初g上的三Gram误差降到Oε4，真端像非全等，未付收敛或宏观。

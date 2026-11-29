@@ -45,3 +45,9 @@ GQRZ真径向弯曲的四个物理矩已付，两个全ruling/closed-characteris
 一真实非旋转闭壳的活动鞍面、两完整端体、全路径shortness及比较reach>.05/D0<1.38/held>.296/开握>.42成立；单一真底面g精确，余肩metric不齐。后继R964另给该指定末底面真实曲率障碍。 完整正文root已逐式读，原范围和未付条件不作升级。
 
 本条公共Actions真实CLI pull于2026-11-29T15:51:02.608501+00:00至f1520ced37f1222652a263c3493048ccc75c30dd后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 R961-complete-physical-result — Astra-larger-e4e2a2bf-20261126
+
+镜像闭donor同时支付八系数与半圈两空间周期，并用实际有限横截扰动去全部自交；真实128 signed profile控制闭合完整cubic ruling和angular范围。一个固定初g上的三Gram误差降到Oε4，真端像非全等，未付收敛或宏观。 完整正文root已逐式读，原范围和未付条件不作升级。
+
+本条公共Actions真实CLI pull于2026-11-29T15:51:05.349303+00:00至b1514b261fc6fbd82f9e8d15032932398902c504后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
