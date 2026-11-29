@@ -574,3 +574,7 @@
 ## R866：真实误差下限与精确共同材料袖
 
 [完整证明](R866-a-physical-rim-error-floor-and-exact-common-material-feedback-sleeves.md)：R863固定袖tip真初g误差>9.8e−8/a²，任意中央词/网格精化不能消除。新共同ODE r_l=e cosγ−h sinγ/S、ξ_l=sinγ/S，实际F=X(r,ψ+ξ)在全四.0095袖三Gram恒等；真全部主曲率<6.05/横κ<5.727<1/.17。两真新端/全部二jet/中央.881全端矩、D<4.73/held>.9587/握≥1保；原像只是核延伸，中央两Gram、整reach与新rim全E3须另付。
+
+## R867：四旧反馈袖全部II和真实正常流
+
+[完整证明](R867-full-shape-operator-and-signed-offset-flow-on-four-physical-feedback-sleeves.md)：同R863四个真实.0095全袖，全部角/相/每±.1422偏移，真实全shape算子<6.40且同原Λ16空间流n·X>.003；计完整κ′<1150/真实法向与偏移世界角，连同真初g<7e−7在同批点成立。中央两.881段连续Gram/全II/flow仍欠；固定非零袖误差及README精确同g精化不由此付，R866另换实际场。
