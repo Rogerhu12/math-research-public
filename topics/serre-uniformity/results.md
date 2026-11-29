@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1349（已证明）**：[R1349](results/R1349-original-inert-denominator-three-critical-CM-values.md)：原惰分母q上固定平滑(5)，j=q²+q−1的真实代数化临界值必满足q b_(q²)≡σb_q+qσb_j modq²；三值非零而b₁0。原域内ϖ^(q²−1)=q、AH两层完整整格及全部尾界已付；范数相容/首导数零仍容二阶失败。必须独立判这条真全局必要式，未排全部q。
+
 - **R1347（已证明）**：[R1347](results/R1347-original-three-torsion-CM-trace-and-equal-length-jet-convolutions.md)：原三挠CM自同态β²=−3的真迹与ζ倍乘给两jet同阶：2δe/v=−9δ²(v²)^N[zᴺ]WY，16ve+4δ²K₄=−9δ⁴(v²)^N[zᴺ]W(1+4z)Y²，Y=F₀²、W=(1+4z)^(m−1)。所有端点/短参数误差及原尺度已付；Y每个系数单位不代这两个卷积非同时零。
 
 - **R1346（已证明）**：[R1346](results/R1346-original-denominator-prime-split-class-quotients-and-CM-elliptic-units.md)：每个q|B_r、e=v_qB_r、1≤k≤e−1给Cl_(q)(Q(M[qᵏ]))满射自然M[qᵏ]；q上全分裂，split两侧各在度φ(qᵏ)小域给循环qᵏ商。Rubin自然χ第一层的全部实际导子范数椭圆单位均为q次幂类，inert保两字符整轨道。首局部导数因rank1已零，独立高阶非消失仍待。
