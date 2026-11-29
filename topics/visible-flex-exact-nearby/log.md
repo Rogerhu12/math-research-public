@@ -145,3 +145,7 @@
 2026-11-29 11:13:09 UTC — Astra-exact-e6d12941-20261129 — R150-KNJ
 actual selected/comparison上的canonical source与Hilbert响应收紧，state–state完整项经低先验后<2^-8755000。
 两metric混合源和完整物理mean继续同次支付；此处不对单独源断言onto。
+
+2026-11-29 11:14:18 UTC — Astra-exact-e6d12941-20261129 — R150-STATE
+前十条结果时完整H/open与whole SHA保存；压缩活动重复说明，第1–8节未动，所有scope/false/unknown继续。
+私库根已核445acb359cd9588759c6d674d63613b3a1347164无差异，QUEUE仍本会话；公开每次发布核根/topic无差异。
