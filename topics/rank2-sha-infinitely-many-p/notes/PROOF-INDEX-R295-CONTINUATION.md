@@ -33,3 +33,7 @@
 ### R295§25：全部非零读数的六个真实算术相位
 
 完整平均e_W e_C e_W=e_W/N给整逆B e_W，包括潜在好模型的2/7位；同类传递在原源上标量为有限位单位。13双位与其它轴整性补齐，所有非零d_N/A₀严格属于μ₆。 [同编号全文](../results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。
+
+### R295§26：整因子配对后的真实短坐标比支撑下界
+
+原13锚与Hecke递推给无穷共同回返层至少c p^(s/2)个不同完整norm-one比仍有非零净指数。此只排有限个整比的配消，逐素理想约分仍须独立控制。 [同编号全文](../results/R295-original-s-mixed-conductors-and-magnetic-translates.md)。

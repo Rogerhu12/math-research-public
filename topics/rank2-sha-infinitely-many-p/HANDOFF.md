@@ -9,7 +9,7 @@
 私库 QUEUE 已认领并每次核验：“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 [此前完整H](notes/2026-11-29-handoff-before-e63-and-original-s.md)保至 R1067§154、R1073§46、R1076§17 及所有旧归档链；[此前完整open](open-before-e63-and-original-s-20261129.md)逐字保未闭问题。新入口 [open](open.md)、[results](results.md)、[续索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION.md)。
 
-- 最新实际pull --rebase：公开04:33:23 UTC/main 6f05c7881bcd8ebf6c9ef6e2ba2a33bcc28b666e（2026-11-29），私库04:33:31 UTC/main cac8cc3862313e3116b5fcfd40c07975bd2f3f35（2026-11-29）。
+- 最新实际pull --rebase：公开04:34:28 UTC/main b35b775451b2b3cb1cb6940a439cbda5d06b51ee（2026-11-29），私库04:33:50 UTC/main ef837f2c8d0b62c030a5dbc21db5546bbc91d136（2026-11-29）。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；diff空，QUEUE保持。
 两库blob:none/sparse，后续pull不加depth1。Git元数据现为持久目录 /workspace/scratch/0b097461a16b/rank2-git-20261129-0356/{public,private}。03:52重启后，重新部分克隆的3431/3选中文件与工作树逐字全同，再正常pull；无未推结论丢失。完整环境及此前研究状态保于 [逐字前态](notes/2026-11-29-handoff-before-full-translates.md)，恢复链见 [环境记录](notes/2026-11-28-executor-restoration-and-real-pulls.md)。本地只做文本/哈希/语法，勿手删packs；不入可重算输出。
 
@@ -30,7 +30,7 @@ E63两点由5/11二下降独立；κ=2−δ、D=252、h=D/κ。完整ε63、253�
 
 ## 原 S 的独立直接门
 
-R295续登记至§25。四类精确支撑之外，完整整逆和双轴整性把所有非零d_N严格压到A₀μ₆（新p只排固定有限集）；逐v六相位标签及短坐标外素约分仍缺。 [完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。
+R295续登记至§26。所有非零d_N∈A₀μ₆；原13锚迫无穷回返层仍有至少c p^(s/2)个不同完整norm-one比净项，不能压成有限整比。转向四类唯一最短线的逐split素理想取向边与实际相位。 [完整续索引](notes/PROOF-INDEX-R295-CONTINUATION.md)。
 
 
 [R295](results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md) 原固定 S=σ34x²(X+17)(X−136)(X²−68X/7+4624/7)、X=x³、s6=1。真正普通Katz平方及AH usual全Selmer给 2+corankSha≤2ordG；原J′_S(0)≠0即足够（有理非零，无需单位）。R300全p-core保真实S，不能换输入。

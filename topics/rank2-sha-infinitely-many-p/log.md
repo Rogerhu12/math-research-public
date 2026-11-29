@@ -415,3 +415,13 @@ R295 section 24 非FF后立即实际pull --rebase：公共已读0fae6cf97d677131
 ## 2026-11-29 04:33:31 UTC：R295§25：全部非零读数的六个真实算术相位
 
 根全文独核最短基分类、三真参考、二级符号、完整奇阶平均的整逆及所有外处；原稿SHA 64d2181b864ec2e3e6729c628d315f24bbc311c7c16acd7cddfc1b0b44565dce。同编号实证续登，原无穷p主定理尚未完成。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+## 2026-11-29 04:33:51 UTC：R295§26：整因子配对后的真实短坐标比支撑下界
+
+根全文独核最短基分类、三真参考、二级符号、完整奇阶平均的整逆及所有外处；原稿SHA cb0042cb7241ee1e5df2558548e30fceb691235491f94bbde68d393337aeae70。同编号实证续登，原无穷p主定理尚未完成。 两库最新实际pull及四README空diff、QUEUE认领保持已核，已读提交入H。
+
+R295 section 26 非FF后立即实际pull --rebase：公共已读5da5b0e854b37503d6fb436df77c571fbed343e8（2026-11-29 04:34:02 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R295 section 26 非FF后立即实际pull --rebase：公共已读3d736ac15e4fde1606eab7ff8caeda0ab078d425（2026-11-29 04:34:13 UTC），根/本题README diff为空；更新本次未发布提交并重推。
+
+R295 section 26 非FF后立即实际pull --rebase：公共已读b35b775451b2b3cb1cb6940a439cbda5d06b51ee（2026-11-29 04:34:28 UTC），根/本题README diff为空；更新本次未发布提交并重推。
