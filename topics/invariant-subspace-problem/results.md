@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [Bv 零头上的 J 原单位与 f0 完整 NV 新首一 mu 二次](results/R150-appendix-unit211-W-b0-Bv-zero-J-unit-and-f-zero-full-NV-monic-mu-two.md)：整个 Bv0∩J0 由原 q2/E2/H 排除；N2 完整四原组合有旧单位二次头，七原+Bv 真二元包络及两向呈示，不用旧均值首一式。
+
 - [A1 完整加权 N/P 的十五条六原必要式及固定 70 阶投影边界](results/R150-appendix-unit211-W-b0-A1-zero-complete-NP-fifteen-six-original-scalars-and-frozen-seventy-projection.md)：53760785 唯一 120.084868 秒/60436 KiB/−14；十五原式全成，固定 27+43 投影无返回，整个尾冻结。
 
 - [整三均值头四次曲线原单位、Delta 全图恢复与长度 7821](results/R150-appendix-unit211-Phi-zero-beta-zero-entire-mean-head-quartic-exclusion-and-length-7821.md)：32198 唯一 0.320444 秒，Cν24 全域原 1 及普通 QQ+φ 末返回；五原已付 Δt，真三元包络将全 β 七原长度收紧到 7821。
