@@ -548,3 +548,166 @@ $g=\widetilde\chi(\mathcal H)$。在 $A$ 中已成立的 (CT28) 保其 $q$ 奇�
 
 这一结论提供了原通常坏对真实 $p$ 分歧 CM 父的额外必要零。它没有证明 (CT29) 在有限同源商中非零。下一步仍须在同一原曲线、同一标记、同一 $\lambda_b$ 上找到实际非零系数；这些新父不能仅由形式的非零微分或另一空间的非零形式代替。
 
+
+## 23. 在 p 分歧的真实 CM 域上，原双导数仍由通常坏条件杀掉
+
+**已证明。** 本节始终固定 $E=389a1$、$N=389$ 及以无穷尖点为零的原参数化
+$\phi:X_0(N)\to E$。取充分大的 $p\equiv3\pmod4$，使 $K=\mathbf Q(\sqrt{-p})$ 中
+$N$ 分裂、$\rho_{E,p^2}$ 满，并且 $E$ 在 $p$ 普通且
+$a_p(E)\not\equiv\pm1\pmod p$。令 $V=E[p]$。本节证明
+$$
+ \dim_{\mathbf F_p}\operatorname{Sel}_p(E/\mathbf Q)\ge3
+ \quad\Longrightarrow\quad
+ c(qr)=0
+ \quad\Longrightarrow\quad P(qr)\in pE(H_{qr})
+\tag{CR1}
+$$
+对每一对不同的好惰性 Kolyvagin 素 $q,r$ 成立。这里
+$p\mid q+1,a_q,r+1,a_r$，$H_n$ 是实际导子 $n$ 的环类域，
+$P(n)$ 和 $c(n)$ 是下文保完整父迹的原点及原类。通常全
+$\Sha[p^\infty]$ 无限时，原秩二曲线当然满足左端条件。
+不把 $p\nmid D_K$ 的定理直接套给本节的 $D_K=-p$。
+
+### 23.1. 原完整点、唯一下降和 p 处条件
+
+对平方自由允许导子 $n$，有实际环类群正合列
+$$
+ 1\longrightarrow G_n^0=\prod_{s\mid n}T_s
+ \longrightarrow G_n=\operatorname{Pic}(\mathcal O_n)
+ \longrightarrow\operatorname{Pic}(\mathcal O_K)\longrightarrow1,
+ \qquad T_s=\mathbf F_{s^2}^{\times}/\mathbf F_s^\times .
+$$
+固定实际生成元 $\tau_s$，令
+$$
+ D_s=\sum_{j=1}^{s}j\tau_s^j,\qquad
+ P(n)=\sum_{a\in S_n}a\prod_{s\mid n}D_s\,\phi(y_n)\in E(H_n),
+\tag{CR2}
+$$
+$S_n$ 是所有最大阶父类的完整代表集，$y_n$ 是固定 $N$ 取向的真 CM 点。
+原范数关系及群环恒等式是
+$$
+ \operatorname{Tr}_{s}\phi(y_n)=a_s\phi(y_{n/s}),\qquad
+ (\tau_s-1)D_s=(s+1)-\operatorname{Tr}_{s}.
+\tag{CR3}
+$$
+故 $\prod D_s\phi(y_n)$ 模 $p$ 在每个 $T_s$ 下不变。
+任意 $G_n$ 元只把 $S_n$ 换成另一套完整父代表，代表差由同一个
+$G_n^0$ 的作用产生；于是 $P(n)\bmod p$ 在全 $G_n$ 下不变。
+
+$K$ 是 $\mathbf Q(\mu_p)$ 的二次子域，而
+$$
+ \operatorname{Gal}(\mathbf Q(V)/K)
+   =\{g\in\mathrm{GL}_2(\mathbf F_p):
+                (\det g/p)=1\}
+$$
+含 $\mathrm{SL}_2(\mathbf F_p)$ 及 $-I$。环类扩张阿贝尔，
+而 $p>3$ 时 $\mathrm{SL}_2(\mathbf F_p)$ 完美，故
+$E(H_n)[p]=0$。膨胀限制因此把 $\kappa_p(P(n))$ 唯一下降为
+$c(n)\in H^1(K,V)$。这里唯一的是下降类；在代数闭包选取的
+$p$ 除点本身不唯一。
+
+复共轭在环类群上取逆，原 Fricke 作用为 $-1$；
+尖点差的像为零。由 (CR3) 取逆，每个 $D_s$ 模 $p$ 再贡献一个
+负号，得到
+$$
+                 c(n)^c=(-1)^{1+\nu(n)}c(n).
+\tag{CR4}
+$$
+这是原完整 Heegner 类的符号计算；见 W. Zhang,
+*Selmer groups and the indivisibility of Heegner points* (2014),
+[§3.7, (3.20)–(3.24)](https://math.mit.edu/~wz2113/math/online/Kconj.pdf)。
+本节下面直接补上其分歧 $p$ 的局部论证。
+
+设 $\pi=\sqrt{-p}$。素于 $n$ 的可逆理想
+$\mathfrak p_n=(\pi)\mathcal O_K\cap\mathcal O_n$ 满足
+$\mathfrak p_n^2=(p)\mathcal O_n$；这是素于导子的理想扩缩双射。
+因此 $p$ 在 **全环类群** $G_n$ 的 Frobenius 阶至多二，
+$H_{n,w}/K_p$ 未分歧且次数至多二。限制后的 $c(n)_p$ 为真实
+Kummer 类，再用 corestriction 和次数的模 $p$ 逆，知
+$c(n)_p$ 属于完整有限 Kummer 条件。
+
+在 $v\nmid npN$，良约化和未分歧环类扩张给未分歧条件。
+在 $N$，原曲是分裂 $I_1$，$p>N+1$ 使 $H^0(K_v,V)=0$；
+局部对偶和 Euler 特征给 $H^1(K_v,V)=0$。故本节只容许
+$n$ 的素因子处改变条件。未要求这些素因子处已经有一套
+$p\nmid D_K$ 的横截定理。
+
+### 23.2. 同时检测正负两类的真实辅助素
+
+反设 $z=c(qr)\ne0$。由 (CR4)，$z$ 属于负号。
+$\operatorname{Sel}_p(E/K)^+$ 与原有理 Selmer 群相同。
+每个惰性 $q,r$ 的正有限槽至多一维，所以可选非零
+$$
+ u\in\operatorname{Sel}_p(E/K)^+,\qquad
+                   \operatorname{loc}_q u=\operatorname{loc}_r u=0.
+\tag{CR5}
+$$
+置 $M=\mathbf Q(V)$。中央元 $-I$ 在 $V$ 上为负，Sah 引理给
+$H^1(\operatorname{Gal}(M/K),V)=0$。因此 $u,z$ 的限制都是非零
+等变同态；若线性相关，下降后会使相反共轭符号的两类相关，矛盾。
+两个非零像各为整个 $V$。绝对不可约性及
+$\operatorname{End}_{G_K}(V)=\mathbf F_p$ 表明它们的联合像为
+$V\oplus V$：否则子直积只能是一个标量图像。
+
+这两个核的合扩张在 $\mathbf Q$ 上正规。它与
+$\mathbf Q(E[p^2])/M$ 无非平凡交：后者的共轭模是
+$\operatorname{ad}V$ 的子商，$-I$ 作用恒等；前者两个 $V$ 上
+$-I$ 为负，不存在共同非零子商。故可同时规定两类的值和真正
+$p^2$ 层 Frobenius。
+
+取真复共轭 $c$，其模 $p$ 矩阵为 $C=\operatorname{diag}(1,-1)$。
+在两类核扩张中选 $h\in G_M$；对 $\gamma=hc$，
+$$
+ u(\gamma^2)=(1+C)u(h),\qquad
+ z(\gamma^2)=(1-C)z(h).
+$$
+联合像满，故可使二者都非零；同时规定 $\gamma$ 在 $E[p^2]$ 上为
+$\operatorname{diag}(1+p,-1-p)$。Chebotarev 给新的好素数
+$\ell\nmid npN$ 实现这个共轭类。于是
+$$
+ a_\ell\equiv0,\qquad \ell+1\equiv-2p\pmod{p^2},
+ \qquad F_\ell^2-1\equiv2pI\pmod{p^2},
+\tag{CR6}
+$$
+且 $\ell$ 在 $K$ 惰性，$u_\ell,z_\ell$ 的有限槽都非零。
+
+### 23.3. 不借分歧版本定理的有限—奇异计算
+
+令 $n=qr$、$P=P(n)$。有理主理想 $(\ell)$ 使惰性 $\ell$
+在 $H_n/K$ 完全分裂，而 $H_{n\ell}/H_n$ 在 $\ell$ 全分歧，
+惯性阶为 $\ell+1$。取保留所有父代表与 $D_qD_r$、仅去掉
+$D_\ell$ 的实际点 $Q$，则
+$$
+ \operatorname{Tr}Q=a_\ell P,\qquad
+                         \overline Q=F_\ell\overline P.
+\tag{CR7}
+$$
+第二式是原惰性 $\ell$ 同源在特殊纤维为 Frobenius，逐父相加所得。
+
+选任意 $pR=D_\ell Q$，令 $\sigma$ 为映至 $\tau_\ell$ 的惯性元。
+由 (CR3)，下降类在 $\sigma$ 上的代表为
+$$
+ (\sigma-1)R-\frac{\ell+1}{p}Q+\frac{a_\ell}{p}P.
+\tag{CR8}
+$$
+整校正点由 (CR3) 给出。惯性在代数闭剩余域上平凡，
+所以 $(\sigma-1)R$ 的约化为零；此处没有假定 $R$ 有理或唯一。
+
+(CR6) 使 $E(\mathbf F_{\ell^2})[p^\infty]=E[p]$：
+两个 $p$ 进 elementary divisor 的赋值都恰一。
+因此有限 Kummer 类 $z_\ell\ne0$ 等价于
+$\overline P$ 的 $p$ 初级分量非零。把 (CR6)、(CR7) 代入
+(CR8)，奇异值严格为
+$$
+                        2F_\ell(\overline P)_p\ne0.
+\tag{CR9}
+$$
+由 (CR4)，$c(qr\ell)$ 属于正号。局部 Tate 配对在正有限线和
+正奇异线之间完美，故 (CR5) 的 $u_\ell$ 与 (CR9) 配对非零。
+在 $q,r$，$u$ 严格为零；其余处两类都有限且有限条件自正交。
+全局互反遂给矛盾。于是 $c(qr)=0$；限制到 $H_{qr}$ 再用
+Kummer 单射，即得 (CR1) 的实际全域点可除性，发生在取局部迹之前。
+
+本节只证明原坏条件杀这些指定双导数。它对其它满足输入的曲线也有
+同样形式，不能由参数化非零或局部函数非恒推得某个双导数非零；
+下一节须保完整父迹去读取原指定周期。
