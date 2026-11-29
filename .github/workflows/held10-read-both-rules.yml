@@ -1,0 +1,74 @@
+name: Held10 dual repository rule read
+
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-read-both-rules.yml]
+  workflow_dispatch:
+  workflow_call:
+    secrets:
+      MR_TOKEN:
+        required: false
+
+permissions: {}
+
+jobs:
+  read-rules:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Pull both rule heads and verify the current task claim
+        env:
+          PRIVATE_RULE_READ: ${{ secrets.MR_TOKEN }}
+        shell: python
+        run: |
+          import base64, hashlib, json, os, subprocess, tempfile
+          from pathlib import Path
+
+          token = os.environ.pop("PRIVATE_RULE_READ", "")
+          topic = "topics/visible-flex-held-10pct"
+          expected = "1c38dca00ec31934d06c6de7c33be3259a0b90f9716c39b558fde24fde25f488"
+          base = {k:v for k,v in os.environ.items() if not k.startswith("GIT_TRACE")}
+          base.update(GIT_TERMINAL_PROMPT="0", GIT_CONFIG_GLOBAL="/dev/null",
+                      GIT_CONFIG_NOSYSTEM="1", GIT_ASKPASS="/bin/false", LC_ALL="C")
+          def git(env, *args):
+              p = subprocess.run(["git", "-c", "credential.helper=", "-c", "core.hooksPath=/dev/null",
+                                  *map(str,args)], env=env, capture_output=True, timeout=100)
+              if p.returncode:
+                  raise RuntimeError("git_read_failed")
+              return p.stdout
+          def read_head(repo, files, root, env):
+              target = root/repo.split("/")[-1]
+              git(env, "clone", "--quiet", "--filter=blob:none", "--depth=1", "--no-tags",
+                  "--single-branch", "--branch", "main", "--no-checkout", "https://github.com/"+repo+".git", target)
+              git(env, "-C", target, "sparse-checkout", "set", "--no-cone", *["/"+f for f in files])
+              git(env, "-C", target, "checkout", "--quiet", "main")
+              git(env, "-C", target, "pull", "--quiet", "--rebase", "origin", "main")
+              head = git(env, "-C", target, "rev-parse", "HEAD").decode().strip()
+              ids, contents = {}, {}
+              for f in files:
+                  data = (target/f).read_bytes()
+                  oid = git(env, "-C", target, "rev-parse", "HEAD:"+f).decode().strip()
+                  if hashlib.sha1(b"blob "+str(len(data)).encode()+b"\0"+data).hexdigest()!=oid:
+                      raise RuntimeError("checked_out_rule_differs")
+                  ids[f], contents[f] = oid, data
+              return {"head":head,"blobs":ids}, contents
+          with tempfile.TemporaryDirectory() as folder:
+              root = Path(folder)
+              public,_ = read_head("Rogerhu12/math-research-public",["README.md",topic+"/README.md"],root,base)
+              result = {"public": public, "private": {"status": "secret_unavailable"}, "claim_matches":None}
+              if token:
+                  auth=base.copy()
+                  auth.update(GIT_CONFIG_COUNT="1", GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",
+                              GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+token).encode()).decode())
+                  try:
+                      private,files=read_head("Rogerhu12/math-research",["README.md","QUEUE.md"],root,auth)
+                      rows=[line.strip().strip("|").split("|") for line in files["QUEUE.md"].decode("utf-8-sig").splitlines()
+                            if topic in line and line.lstrip().startswith("|")]
+                      def field_matches(s):
+                          return hashlib.sha256(s.strip().encode()).hexdigest()==expected
+                      result.update(private={"status":"pulled",**private},
+                                    claim_matches=len(rows)==1 and sum(map(field_matches,rows[0]))==1)
+                  except (RuntimeError,OSError,UnicodeError,subprocess.TimeoutExpired):
+                      result["private"]={"status":"read_unavailable"}
+              print(json.dumps(result,sort_keys=True))

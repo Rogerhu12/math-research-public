@@ -34,7 +34,10 @@ def main():
     parser.add_argument("--case", choices=("r107", "r111"), default="r107")
     parser.add_argument("--prepared-bootstrap", action="store_true",
                         help="Use the complete bootstrap from an earlier step of this same job")
+    parser.add_argument("--resume-r107", type=Path, help="Directory of the complete accepted R107 Actions artifact")
     args = parser.parse_args()
+    if args.resume_r107 and args.case != "r107":
+        parser.error("--resume-r107 is bound to the original 0.58 window")
     tall = args.case == "r111"
     halfwidth = .36 if tall else .58
     geometry = {"halfwidth": halfwidth, "phase_end": .70 if tall else .61,
@@ -111,6 +114,89 @@ def main():
     sys.path.insert(0, str(scripts / "resume_20261126"))
     from material_design_continue import original_finite_checks
     from material_design_secant_predictor import accepted_original
+
+    def restored_r107(archive, port):
+        import numpy as np
+        archive = archive.resolve()
+        prior_file = archive / "receipt.json"
+        if digest(prior_file) != "2ab2b405ae387080fdf275431e629973cb25e473a5ee02d5809a9f0eceeb81d6":
+            raise ValueError("Wrong original S=.58 run receipt")
+        prior = read(prior_file)
+        accepted = archive / "accepted"
+        manifest = read(accepted / "field-manifest.json")
+        saved_row = prior["accepted_prefixes"][-1]
+        if (prior["source_commit"] != "713311f3a5f7da842a7e5963af46914d67e76edb"
+                or prior["geometry"]["halfwidth"] != .58 or manifest["accepted"] is not True
+                or manifest["stage"] != saved_row["stage"] or saved_row["target"] != .03484046310055957):
+            raise ValueError("Wrong accepted R107 field")
+        files = manifest["files"]
+        for name, expected in files.items():
+            if Path(name).name != name or digest(accepted/name) != expected:
+                raise ValueError("Incomplete accepted field bundle")
+        original = read(accepted/"run.json")
+        raw_name = original["raw_return"]["file"]
+        if (Path(raw_name).name != raw_name or files.get("run.json") != saved_row["run_sha256"]
+                or saved_row["run_sha256"] != "d41d64e303f9953ff8f4367de14838776485befc49cba985475730380ee92470"
+                or files.get(raw_name) != saved_row["field_sha256"]
+                or saved_row["field_sha256"] != "bc87834c5574e9b9701736b69738aef2f0970eb2dd9addbf52a21b6284c53ea9"):
+            raise ValueError("Original field/run digests differ")
+        old_stage = work/saved_row["stage"]
+        old_stage.mkdir()
+        for name in ("run.json", raw_name, "physical.npz"):
+            shutil.copyfile(accepted/name, old_stage/name)
+        # The old record binds its exact saved chart and full M48 physical port.
+        for filename, expected in original["inputs"].items():
+            dest = Path(filename).resolve()
+            if dest.is_relative_to(work) and files.get(dest.name) == expected:
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(accepted/dest.name, dest)
+        for dest in (chart, port, profile_file):
+            if digest(dest) != files[dest.name]:
+                raise ValueError("Active chart/port/profile differ from the old exact inputs")
+        actual, arrays = accepted_original(old_stage/"run.json", repo)
+        if actual["core_settings"]["homotopy"] != saved_row["target"] or actual["core_settings"]["halfwidth"] != .58:
+            raise ValueError("The original accepted material has changed")
+        shutil.copytree(accepted, save/"accepted")
+        pending = prior["attempts"][-1]
+        if (pending["stage"] != "prefix-006-M48-L0.05226069465"
+                or prior["phase"] != "running "+pending["stage"] or pending.get("accepted") is not False):
+            raise ValueError("Different interrupted stage")
+        guess = None
+        directory = archive / "last-full-Newton-input"
+        pointer = directory/"latest-unaccepted-nodal-checkpoint.json"
+        cfile = directory/(pending["stage"]+"-core.json")
+        if pointer.is_file() and cfile.is_file():
+            checkpoint = read(pointer)
+            name = checkpoint["file"]
+            settings = read(cfile)
+            if (Path(name).name != name or checkpoint["kind"] != "unaccepted_complete_nodal_restart"
+                    or checkpoint["accepted_bvp"] is not False or not checkpoint["before_full_J_assembly"]
+                    or settings != dict(actual["core_settings"],homotopy=pending["target"])
+                    or checkpoint["original_source_hashes"].get(str(work/cfile.name)) != digest(cfile)
+                    or checkpoint["original_source_hashes"].get(str(old_stage/raw_name)) != saved_row["field_sha256"]
+                    or digest(directory/name) != checkpoint["sha256"]):
+                raise ValueError("Saved interrupted original Jacobian has a different identity")
+            for filename, expected in checkpoint["original_source_hashes"].items():
+                if Path(filename).resolve() == work/cfile.name:
+                    continue
+                if digest(Path(filename)) != expected:
+                    raise ValueError("Changed original Jacobian input: "+filename)
+            with np.load(directory/name, allow_pickle=False) as nodal:
+                x,y,p,scales = [nodal[k] for k in ("x","y","p","pscale")]
+                if not (y.shape==(145,len(x)) and p.shape==(48,) and x[0]==0 and x[-1]==1
+                        and np.all(np.diff(x)>0) and np.array_equal(scales,arrays["pscale"])
+                        and all(np.isfinite(v).all() for v in (x,y,p,scales))):
+                    raise ValueError("Interrupted Newton state is incomplete")
+            guess = directory/name
+        state["attempts"] = prior["attempts"]
+        state["accepted_prefixes"] = prior["accepted_prefixes"]
+        state["restored"] = dict(source_run=46256332689, artifact=15318979140,
+            anchored_run_sha256=saved_row["run_sha256"], field_sha256=saved_row["field_sha256"],
+            manifest_sha256=digest(accepted/"field-manifest.json"), returned_delta=actual["frozen_profile"]["delta"],
+            pending_target=pending["target"], pending_nodal_sha256=digest(guess) if guess else None,
+            active_chart_sha256=digest(chart), active_port_sha256=digest(port))
+        save_state("restored actual accepted R107 field and checked interrupted state")
+        return saved_row["target"], old_stage/raw_name, pending["target"], guess
 
     def port_for(modes):
         cfg = read(work / "m24-tail-settings.json")
@@ -215,6 +301,11 @@ def main():
         direct = True
         anchor = 0.
         raw = None
+        first_guess = None
+        if args.resume_r107 and modes == 48:
+            anchor, raw, next_target, first_guess = restored_r107(args.resume_r107, port)
+            direct = False
+            targets = deque([next_target,warm_lambda/4,warm_lambda/2,warm_lambda,.512,.75,1.])
         while targets:
             target = targets.popleft()
             controls = work / f"unaccepted-controls-M{modes}-attempt{len(state['attempts']):03d}.json"
@@ -230,7 +321,8 @@ def main():
                              "role": "unaccepted physical controls; a supplied complete raw field takes precedence",
                              "old_lambda002_seed": digest(low_file),
                              "short_window_core_seed": digest(warm_file) if warm else None})
-            row, run_file, returned, passed_bvp = attempt(modes, target, port, raw, controls)
+            row, run_file, returned, passed_bvp = attempt(modes, target, port, first_guess or raw, controls)
+            first_guess = None
             if row["accepted"]:
                 anchor, raw = target, returned
                 if target == 1.:

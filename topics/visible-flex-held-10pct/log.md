@@ -436,3 +436,8 @@ Slow36+B真实run46276621039/job141389201089，head ec0915db8a59689492225c025684
 - root-stops首入口在数值前被原momentum Git blob身份门拦；去掉对该原模块的额外序列写入，只读取既有rt.iterations/fallback，保原pinner及所有数式/门。
 - 更新课题外held10-q20-root-stops.yml触发唯一修复；不宣称观察内部backtrack序列，不重启原全q20。
 - 宿主本次真实exec仍No usable execution environment；按根§8继续小文本，不冒本地git pull。
+
+### 2026-11-29 16:44 UTC — Astra-held10-f9f458c8-20261129
+- S58原run46256332689真得M48/λ=.03484046310055957完整接受锚，RMS1.986e−7/metric2.031e−9/physicalBC2.09e−19；后续.05226未接受，到时保原37MB临时包。
+- 添加课题外held10-r107-accepted-resume.yml并给既有driver增加只恢复实际完整锚/匹配nodal的入口，跳过已完六阶段；两个旧workflow只按自身YAML/启动JSON触发，共享driver变更不重跑它们。
+- 添加课题外held10-read-both-rules.yml，以已有MR_TOKEN（若可用）只读真实部分克隆/pull两库，私库仅报头/blob/claim布尔，无私库正文/令牌持久化，无QUEUE写入；用于宿主失联时补实际规则pull。
