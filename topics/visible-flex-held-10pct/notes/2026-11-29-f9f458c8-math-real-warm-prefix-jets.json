@@ -1,0 +1,187 @@
+{
+  "source_run_sha256": "a3e2d2576546df393fd0c0f4ded32790cc2e8bef00d94c21134c0d56ae0d1b5a",
+  "physical_sha256": "1c49d6ecd4e13588b83f8b1f5804a4baf1a633e4d69bc9c73fd28f2afcf211ce",
+  "raw_sha256": "138139cd2c0281a59fa55b6220c9c41f7f032cd9de934dabfeb33a50a5646246",
+  "original_finite_checks": {
+    "tolerances": true,
+    "solver": true,
+    "rms": true,
+    "physical_bc": true,
+    "solver_and_boundary_pass": true
+  },
+  "original_finite_metric": 4.231501576191741e-08,
+  "lambda_design": 0.3754538333421505,
+  "frozen_delta": 0.06810713680013404,
+  "stage": "accepted design prefix before DN/own or Cartesian cut repair",
+  "continuous_bounds": false,
+  "rows": [
+    {
+      "radial": 193,
+      "angular": 192,
+      "mean_rule": "GL6 on stated hybrid partition, finite angular mean",
+      "inlet_z": 0.5020813286811556,
+      "cut_z": 0.8826945571887621,
+      "maxima_and_minima": {
+        "cycle_hessian": {
+          "value": 7.732493592269766,
+          "s": 0.4421255106662892,
+          "psi_index": 160
+        },
+        "cycle_K": {
+          "value": 7.697205962786659,
+          "s": 0.4421255106662892,
+          "psi_index": 160
+        },
+        "cycle_metric": {
+          "value": 5.7831874511471426e-08,
+          "s": 0.1980718416625366,
+          "psi_index": 64
+        },
+        "cycle_boosted_D_via_radius": {
+          "value": 2.5718767180288173,
+          "s": 0.5283945506131257,
+          "psi_index": 0
+        },
+        "cycle_support": {
+          "value": 0.7307350641996547,
+          "s": 0.1980718416625366,
+          "psi_index": 96
+        },
+        "bridge_hessian": {
+          "value": 4.174837290271403,
+          "s": 0.8055375155102013,
+          "psi_index": 32
+        },
+        "bridge_K": {
+          "value": 4.100886501489661,
+          "s": 0.8055375155102013,
+          "psi_index": 32
+        },
+        "bridge_metric": {
+          "value": 4.148520849067694e-08,
+          "s": 0.8511339786522881,
+          "psi_index": 96
+        },
+        "bridge_boosted_D_via_radius": {
+          "value": 2.806249676836168,
+          "s": 0.8359351576049258,
+          "psi_index": 0
+        },
+        "bridge_support": {
+          "value": 0.8996151189223435,
+          "s": 1.0936405422717241,
+          "psi_index": 0
+        },
+        "bridge_reference_e1": {
+          "value": 0.057395051162629336,
+          "s": 0.5283945506131257,
+          "psi_index": 64
+        },
+        "bridge_reference_e2": {
+          "value": 0.22047696834246328,
+          "s": 0.5283945506131257,
+          "psi_index": 51
+        },
+        "bridge_V_left": {
+          "value": 0.014239418477128674,
+          "s": 0.5283945506131257,
+          "psi_index": 0
+        },
+        "bridge_V_middle": {
+          "value": 0.0062841369156282694,
+          "s": 0.7295434102733898,
+          "psi_index": 96
+        },
+        "bridge_V_right": {
+          "value": 0.0016146663188328302,
+          "s": 0.9727245470311864,
+          "psi_index": 96
+        }
+      }
+    },
+    {
+      "radial": 385,
+      "angular": 384,
+      "mean_rule": "GL6 on stated hybrid partition, finite angular mean",
+      "inlet_z": 0.5020813293527777,
+      "cut_z": 0.8826945578612535,
+      "maxima_and_minima": {
+        "cycle_hessian": {
+          "value": 7.732493547126169,
+          "s": 0.4421255106662892,
+          "psi_index": 320
+        },
+        "cycle_K": {
+          "value": 7.697205906358886,
+          "s": 0.4421255106662892,
+          "psi_index": 320
+        },
+        "cycle_metric": {
+          "value": 2.8388646766686065e-08,
+          "s": 0.42318520338189075,
+          "psi_index": 128
+        },
+        "cycle_boosted_D_via_radius": {
+          "value": 2.5718767188566307,
+          "s": 0.5283945506131257,
+          "psi_index": 0
+        },
+        "cycle_support": {
+          "value": 0.7307159970912585,
+          "s": 0.20085083168173076,
+          "psi_index": 64
+        },
+        "bridge_hessian": {
+          "value": 4.174837290271403,
+          "s": 0.8055375155102013,
+          "psi_index": 64
+        },
+        "bridge_K": {
+          "value": 4.100886501489661,
+          "s": 0.8055375155102013,
+          "psi_index": 64
+        },
+        "bridge_metric": {
+          "value": 4.208329673627276e-08,
+          "s": 0.8435345681286069,
+          "psi_index": 64
+        },
+        "bridge_boosted_D_via_radius": {
+          "value": 2.8062496778624655,
+          "s": 0.8359351576049258,
+          "psi_index": 0
+        },
+        "bridge_support": {
+          "value": 0.8996151195934481,
+          "s": 1.0936405422717241,
+          "psi_index": 0
+        },
+        "bridge_reference_e1": {
+          "value": 0.057395051162629336,
+          "s": 0.5283945506131257,
+          "psi_index": 128
+        },
+        "bridge_reference_e2": {
+          "value": 0.2205002735224986,
+          "s": 0.5283945506131257,
+          "psi_index": 229
+        },
+        "bridge_V_left": {
+          "value": 0.014239418477128674,
+          "s": 0.5283945506131257,
+          "psi_index": 0
+        },
+        "bridge_V_middle": {
+          "value": 0.006284136914972533,
+          "s": 0.7295434102733898,
+          "psi_index": 192
+        },
+        "bridge_V_right": {
+          "value": 0.0016146663180479999,
+          "s": 0.9727245470311864,
+          "psi_index": 192
+        }
+      }
+    }
+  ]
+}

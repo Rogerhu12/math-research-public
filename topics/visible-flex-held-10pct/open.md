@@ -20,7 +20,7 @@
 
 真λ1后按[完整执行链](notes/2026-11-29-analytic-final-lambda-one-complete-execution-chain.md)的stage→DN→own/升频接口执行。必须保全高度全部模/零模、β、物理材料角、真实mean、cut、完整DN及8outer；Robin与旧场响应不能替代新边界。
 
-中央柱、上下半面、桥尾、深圆领、平盘共享完整Cartesian两jet，形成连通闭C²嵌入。R73–R90仅适用于原低λ图；新场须自行付连续metric、完整几何、标记、活动矩。R85/R92的公式可用，具体数值须同源。
+中央柱、上下半面、桥尾、深圆领、平盘共享完整Cartesian两jet，形成连通闭C²嵌入。新warm接受场的[两层实际前缀/桥六jet](notes/2026-11-29-f9f458c8-math-real-warm-prefix-jets.md)已返回，可用同入口随新λ监测真实余量；GL均值和参考桥仍只是有限查询，不冒全域证明。R73–R90仅适用于原低λ图；新场须自行付连续metric、完整几何、标记、活动矩。R85/R92的公式可用，具体数值须同源。
 
 ## O3. 冻结最终g再精化
 
