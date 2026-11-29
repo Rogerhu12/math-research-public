@@ -1,0 +1,15 @@
+{
+  "schema": "isp-8542-public-topic-metadata-audit-v1",
+  "utc": "2026-11-29 00:33:06 UTC",
+  "repository": "Rogerhu12/math-research-public",
+  "topic": "topics/invariant-subspace-problem",
+  "topicTree": "82cb4191a305fc45667fbb85e47686f19f185990",
+  "recursive": true,
+  "truncated": false,
+  "entryCount": 11596,
+  "blobCount": 11450,
+  "totalBlobBytes": 144711217,
+  "markdownAtOrAbove100000Bytes": [],
+  "method": "GitHub recursive tree metadata only; no blob hydration or mathematical execution",
+  "privateDataIncluded": false
+}
