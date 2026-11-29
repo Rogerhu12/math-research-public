@@ -383,3 +383,5 @@
 - [Run110真实终态](notes/2026-11-29-run110-continuous-material-dwell-official-terminal.json)：110 run46241134473/job141277950919于14:12:53Z cancelled；17/18阶段，05/12完成、15失败；12的33相Gram5.101467635312367，15的65相Gram5.378441869215159、最大主曲率1944.5340262222358；stage17及三冻结207相21网未返，PID2823退出未知。
 
 - [R951](results/R951-a-closed-torus-with-an-enlarged-return-opposite-arm-bends-and-an-incompatible-cap-continuation.md)：同一新闭torus以扩大返回与反向长臂达all-t reach>1.057、D0<35.2、whole held>7.22、开握>13.59及δE>.70；完整帽与上侧g精确，余下侧gss>.12。真实正K五阶口的指定下帽分支不连续相容，仅排这组精确边界。
+
+- [R952](results/R952-two-compatible-cap-ports-and-a-thick-closed-torus-with-alternating-signed-arm-curvature.md)：在R951式同一闭实体付相容双帽端口与真实gsu=a′；固定N=2^20交替曲率词的全周期、whole法管与宏观比实际核，帽之外gss仍>.10。旧单元光学楔失败不推出其他输入不存在。
