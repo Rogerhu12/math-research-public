@@ -4,8 +4,8 @@
 
 ## Rules and actual synchronization
 
-公开最近成功的终端 pull／双 README 检查为 **2026-11-29 10:33:33 UTC / 1c34cc06bc2b8d22fb6be80212d9ce02bb96d77a**。
-私库最近实际终端 pull 为 **2026-11-29 10:33:35 UTC / d14a1060ece7a681de638227c93a57077d00cb43**；QUEUE 本课题仍为本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-11-29 10:35:03 UTC / cb9fcd45dd6057833ac7baf1d671a3c8e32ed559**。
+私库最近实际终端 pull 为 **2026-11-29 10:35:04 UTC / e1e6c53e0a1a4e6fe82cdff813bb2853f06e461e**；QUEUE 本课题仍为本会话进行中。
 
 Root99c5ad8d06e939e6cfbbab1afdeffa5463f15f18; topicd0432faff569c8e9af7ed4809847e12880976c11; private1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a read/unchanged. Actual partial clone/pull BOTH≥hourly; EVERYpull diffbothREADMEs/readonlychanges/recordcommits. API≠pull. Everyconclusion actualterminalpush, NFFpull--rebase/retry. Preserve Chinese sync lines.
 Executorunavailable10:14; ActionsperformactualCLIcontinuously. Preserve olddetached3eafa33c…rebase andactivepartialclone. Lastlocalpulls09:12:13/8cf58578…;09:14:02/a276eec8…;255MBfree. ScienceONLYpublicActions. WholejobINCLUDINGuploadnaturallycompletesBEFORE FIRSTfulllog; saveonce, no live/repeatedlogs,cancellation,paidreplay. Metadatapoll~10min,last10:20. H<10KB/open<30KB/md<100KB/topic<200MB(lastfulltree123.4MB). Do notcommit scientificdata/arrays; sources/params/run/hash only.
