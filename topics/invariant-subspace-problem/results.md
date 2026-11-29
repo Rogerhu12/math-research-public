@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- 2026-11-29｜[自由 ξ 的完整 singleton NP、二十列原呈示与单位三次头](results/R150-appendix-unit211-W-b0-f-zero-free-xi-full-singleton-NP-twenty-column-original-model-and-unit-cubic-heads.md)：十二个明确原条件给同一二次环境的十行／二十列，µ 清幂和全部基倍有普通原回返。N 偶、奇余式的 ξ³ 头为旧单位，给真实相对首一三次；不将联立二变量商误称全权有限或自由。
+
 - 2026-11-29｜[Gν 图六个首项全零的完整固定二次代数](results/R150-appendix-unit211-W-b0-f-zero-Gnu-zero-all-six-linear-heads-fixed-quadratic-algebra-and-original-unit.md)：九原条件先普通支付 µ 单位，精确商 S[z]/(z²−42) 保所有纯权厚度及二次分量；完整十二列的 annihilator 为 c、Fitting 理想为 c²。较大条件模型的 ξ0 单位有显式来源，未知 c 不删除。
 
 - 2026-11-29｜[增生分母的全部固定解析因子与奇阶头费用](results/R12-appendix-fixed-analytic-factors-of-accretive-denominators-and-all-odd-head-orders.md)：完整原回绕加有限整数多项式恒等式，排除 Y²=C(f(C)Pθ)² 的全部固定非零解析芽 f；原闭稳定根域与规范半值域模型同步排除。只付固定次数，不作移动次数或一般 flat 分母结论。

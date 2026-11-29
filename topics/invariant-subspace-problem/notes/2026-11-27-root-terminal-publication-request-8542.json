@@ -1,14 +1,14 @@
 {
-  "message": "ISP: identify entire six-head-zero Gnu algebra and exact Fitting square",
-  "parentCommit": "d628ee99d9605ea262df4ceef12bbd8e4b63e3ee",
+  "message": "ISP: prove free-xi full NP twenty-column model and unit cubic heads",
+  "parentCommit": "00249cd42b84b82b3a0c7e10da2bc851179a39c0",
   "rulesGitBlobs": {
     "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
     "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
   },
   "allowedPaths": [
-    "topics/invariant-subspace-problem/results/R150-appendix-unit211-W-b0-f-zero-Gnu-zero-all-six-linear-heads-fixed-quadratic-algebra-and-original-unit.md",
-    "topics/invariant-subspace-problem/notes/HANDOFF-before-Gnu-six-heads-3085-8542.md",
-    "topics/invariant-subspace-problem/notes/open-before-Gnu-six-heads-3085-8542.md",
+    "topics/invariant-subspace-problem/results/R150-appendix-unit211-W-b0-f-zero-free-xi-full-singleton-NP-twenty-column-original-model-and-unit-cubic-heads.md",
+    "topics/invariant-subspace-problem/notes/HANDOFF-before-free-xi-full-NP-3090-8542.md",
+    "topics/invariant-subspace-problem/notes/open-before-free-xi-full-NP-3090-8542.md",
     "topics/invariant-subspace-problem/HANDOFF.md",
     "topics/invariant-subspace-problem/open.md",
     "topics/invariant-subspace-problem/results.md",
