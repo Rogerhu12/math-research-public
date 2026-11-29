@@ -91,35 +91,33 @@ function rowLocation(block, i, depth, M, spacing, cells) {
     physical_mode:spacing*(i%M+1)};
 }
 function stopComparison(rows, baseline) {
-  const histogram={}, stage14Histogram={}, backtracks={}, stage14Backtracks={}, changed=[];
+  const histogram={}, stage14Histogram={}, changed=[];
   let fallbacks=0, stage14Fallbacks=0, changedAll=0, changed14=0, max14=0, closest=Infinity, closest14=Infinity;
   for(let i=0;i<rows.length;i++){
-    const r=rows[i], prior=baseline?.[i], h=String(r.iterations), pattern=r.steps.join(',')||'none';
+    const r=rows[i], prior=baseline?.[i], h=String(r.iterations);
     closest=Math.min(closest,Math.abs(8e-14-r.relative));
     histogram[h]=(histogram[h]??0)+1;
-    backtracks[pattern]=(backtracks[pattern]??0)+1;
     if(r.fallback) fallbacks++;
     if(r.stage===14){
       stage14Histogram[h]=(stage14Histogram[h]??0)+1;
-      stage14Backtracks[pattern]=(stage14Backtracks[pattern]??0)+1;
       if(r.fallback) stage14Fallbacks++;
       max14=Math.max(max14,r.relative);closest14=Math.min(closest14,Math.abs(8e-14-r.relative));
     }
     if(!prior) continue;
     insist(r.stage===prior.stage && r.local===prior.local && r.radius===prior.radius && r.x===prior.x,
       'Root observations no longer align on the same physical RK grid');
-    if(r.iterations!==prior.iterations || r.fallback!==prior.fallback || pattern!==(prior.steps.join(',')||'none')){
+    if(r.iterations!==prior.iterations || r.fallback!==prior.fallback){
       changedAll++;
       if(r.stage===14){
         changed14++;
-        if(changed.length<16) changed.push({index:r.local,x:r.x,radius:r.radius,previous_steps:prior.steps,
-          steps:r.steps,previous_fallback:prior.fallback,fallback:r.fallback,relative:r.relative});
+        if(changed.length<16) changed.push({index:r.local,x:r.x,radius:r.radius,previous_iterations:prior.iterations,
+          iterations:r.iterations,previous_fallback:prior.fallback,fallback:r.fallback,relative:r.relative});
       }
     }
   }
   if(baseline) insist(rows.length===baseline.length,'Different numbers of physical RK roots');
-  return {returned_root_iteration_count:histogram,returned_step_exponents:backtracks,roundoff_fallbacks:fallbacks,
-    stage14_iteration_count:stage14Histogram,stage14_step_exponents:stage14Backtracks,
+  return {returned_root_iteration_count:histogram,roundoff_fallbacks:fallbacks,
+    stage14_iteration_count:stage14Histogram,
     stage14_roundoff_fallbacks:stage14Fallbacks,stage14_max_returned_root_relative:max14,
     min_absolute_distance_to_original_convergence_threshold:closest,
     stage14_min_absolute_distance_to_original_convergence_threshold:closest14,
@@ -137,10 +135,10 @@ function trialReplays(dn, base, states, target, scales, delta, savedNorm, rootSt
     let currentStage=-1, localIndex=0;
     const rootRows=[];
     if(rootStops) globalThis[Symbol.for('held10.q20.stage')]=n=>{currentStage=n;localIndex=0;};
-    globalThis[observer]=(a,d,s,relative,its,fallback,steps,radius,x)=>{
+    globalThis[observer]=(a,d,s,relative,its,fallback,radius,x)=>{
       if(rootStops){
-        insist(currentStage>=0 && Array.isArray(steps) && steps.length===its,'Incomplete original root update history');
-        rootRows.push({stage:currentStage,local:localIndex++,relative,iterations:its,fallback,steps,radius,x});
+        insist(currentStage>=0 && Number.isInteger(its) && its>=0 && its<30,'Incomplete original root iteration count');
+        rootRows.push({stage:currentStage,local:localIndex++,relative,iterations:its,fallback,radius,x});
       }
       guards.returned_rk_roots++;
       guards.minA=Math.min(guards.minA,a); guards.minD=Math.min(guards.minD,d); guards.minS=Math.min(guards.minS,s);
@@ -281,22 +279,10 @@ function run() {
       code.split(checkpoint).length===2,'Different original physical split-flux evaluation');
     let observe="if(!knownRoot)globalThis[Symbol.for('held10.q20.returned.root')]?.(rt.e.minA,rt.e.minD,rt.e.minS,rt.err/rt.scale);";
     if(a['root-stops']){
-      const rootFile=path.join(path.dirname(flux),'general_root_tail_momentum.mjs');
-      let original=fs.readFileSync(rootFile,'utf8');
-      insist(hash(Buffer.from(original))==='182847f2ff1b27ff211364729c2969e4b417973efe0bba5977b2ef26e500528c',
-        'Different physical momentum root source');
-      const edits=[
-        ['let last;\n  for(let it=0;it<30;it++){',
-         'const seenSteps=globalThis[Symbol.for("held10.q20.stage")]?[]:null;let last;\n  for(let it=0;it<30;it++){'],
-        ['last={L,e,g,err,scale,iterations:it};','last={L,e,g,err,scale,iterations:it,seenSteps};'],
-        ['L=trial;accepted=true;break;','seenSteps?.push(k);L=trial;accepted=true;break;']
-      ];
-      for(const [before,after] of edits){
-        insist(original.split(before).length===2,'Ambiguous momentum-root observation point');
-        original=original.replace(before,after);
-      }
-      fs.writeFileSync(rootFile,original);
-      observe=observe.replace('rt.err/rt.scale);','rt.err/rt.scale,rt.iterations,!!rt.roundoffFallback,rt.seenSteps,rt.g.r,x);');
+      const general=path.join(path.dirname(flux),'general_root_tail_momentum.mjs');
+      insist(hash(fs.readFileSync(general))==='182847f2ff1b27ff211364729c2969e4b417973efe0bba5977b2ef26e500528c',
+        'Different original physical momentum-root source');
+      observe=observe.replace('rt.err/rt.scale);','rt.err/rt.scale,rt.iterations,!!rt.roundoffFallback,rt.g.r,x);');
     }
     fs.writeFileSync(flux,code.replace(checkpoint,observe+'\n'+checkpoint));
     sourceRoot=shadow;

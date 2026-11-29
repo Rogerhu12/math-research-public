@@ -431,3 +431,8 @@ Slow36+B真实run46276621039/job141389201089，head ec0915db8a59689492225c025684
 ### 2026-11-29 16:28 UTC — Astra-held10-f9f458c8-20261129
 - 由正式job141404721777同port55d3…实读w=.08000000000000027，R122桥段严格m>sin²(.8 atan(.08))>(.0638)²=.00407044，合并给整条解析初值统一正下界。
 - 只加强解析证明/索引，不修改已执行证书输出或冒新计算；原Hermite/后续Newton域及完整BVP仍须分别付清。
+
+### 2026-11-29 16:30 UTC — Astra-held10-f9f458c8-20261129
+- root-stops首入口在数值前被原momentum Git blob身份门拦；去掉对该原模块的额外序列写入，只读取既有rt.iterations/fallback，保原pinner及所有数式/门。
+- 更新课题外held10-q20-root-stops.yml触发唯一修复；不宣称观察内部backtrack序列，不重启原全q20。
+- 宿主本次真实exec仍No usable execution environment；按根§8继续小文本，不冒本地git pull。

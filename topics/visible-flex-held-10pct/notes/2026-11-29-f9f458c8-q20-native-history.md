@@ -58,4 +58,10 @@ run46282373186/job141407234582真实成功，source092e5b2bb29904d547a4c34a9785d
 
 每次评价实际经过18,552个原RK根；minA=.998847726819391、minD=.9999992531771242、minS=.9999999999974969，均未触及原.01正域门；返回root最大规范余量约7.6986422e−14。因此大步确由原有限步非线性数值残差拒绝，原方向/几何分支/基点两F差的上述解释没有得到支持。但1/8到1/16的跃迁仍不能单凭这些数字归因为真非线性或浮点误差。
 
-原general_root_tail_momentum.mjs的inner root准停硬编码为8e−14·scale，最多30步/20级回退；另有无进展时5e−12·scale的roundoffFallback。新只读held10-q20-root-stops.yml在同七次评价读取原RT迭代数、回退序列和fallback，按同一原RK位置对齐，特别检查node14。仅添观察值，不改变阈值或数式；若以后改内层数值精度，会另记算法版本及同物理方程对照，外层1e−9不放宽。
+原general_root_tail_momentum.mjs的inner root准停硬编码为8e−14·scale，最多30步/20级回退；另有无进展时5e−12·scale的roundoffFallback。新只读held10-q20-root-stops.yml在同七次评价读取原RT迭代数和roundoffFallback标志，按同一原RK位置对齐，特别检查node14。仅添观察值，不改变阈值或数式；若以后改内层数值精度，会另记算法版本及同物理方程对照，外层1e−9不放宽。
+
+### 停止次数观察入口的源身份修复
+
+run46283906948/job141412042412在原general_root_tail_momentum模块身份检查时拒绝，尚未产生科学评价。额外记录内部backtrack序列曾改动该临时模块字节，原pinner正确指出Git blob由d9330384760a740c04b0e0fccad22ec218643d9a变为732f44b5cbd549be8086671eafba13bf464055b4。
+
+修复保持整个原momentum模块和其校验器不动，只从已有返回对象读取iterations与roundoffFallback，按原RK位置对齐；不再主张读取内部backtrack序列。同迭代次数/fallback时不能据此排除内部步长差异。新的实际结果另记，原内外阈值和物理方程仍完全不改。
