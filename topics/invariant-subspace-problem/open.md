@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-g0-full-NP-2940-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-principal-cone-2945-8542.md)及其归档链。以下压缩只更新明确已闭的部分；任何省略项都不算关闭，仍按原顺序接续。全部已证结论见[结果索引](results.md)，操作状态见[HANDOFF](HANDOFF.md)。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -129,7 +129,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 [同W首位域与正定来源能量](results/R271-appendix-same-w-first-block-domain-and-positive-schur-source-energy.md)已给Sh∈H iff整个偶块在H，准确费用Γ(u)=sup|〈Ju,JHz〉|²/||Kz||²；原N/Y正则化列的全物理范数不能隐藏该费。W仅付g0∈closure RanK*，续同u的Γ有限性及原1/16输出逆权，不换任意闭包来源。
 
 
-原Haar旧逆/平滑/强图、强1/2/纯核3/4及全参数Schur/临界窗保。[实际半值域模型](results/R12-appendix-actual-polar-half-range-model-and-completely-contractive-commutant-source.md)由现成全幂P构造K=UJ、X=√|P*|和完全收缩ρ，XXᵗ=P、T_P=ρ(C)复对称/双向准亲和、全旗来源均付。具体T_P的有界根及与G交换尚缺；同P二次Y须付|P|半源形式费。一般临界单项式不保Ω，高次保Ω/不同平方/普通ISP仍开。
+原Haar旧逆/平滑/强图与全部Schur/临界窗保；单项式临界例不保Ω。现成全幂P已构造X=√|P*|、K=UJ、完全收缩ρ及真实T_P，仍缺外部有界根/同P二次双来源费。新[实际主理想无增生元](results/R12-appendix-actual-principal-ideal-empty-accretive-cone-and-tail-cost.md)：完整头2^L个对角块同Φ_L，正块Cauchy给||ReZ||≤2^L||Φ_LZ||；Z=CR的真实回绕≤α_(m0+L)||R||使ReZ0，再正规拟幂零迫Z0。全部固定矩阵放大同常数，非零元0在数值域内部。closure(CB)=B不推出CP增生；未排相似后数值域或一般复Y²=CP²。继续实际T_P非解析半阶源/高次保Ω，普通ISP开。
 
 
 [闭平方根的实际gauge分母](results/R12-appendix-regularized-gauge-square-root-actual-flat-denominator.md)已给明确P=RQ与Y，完整C自伴性把PT有界返回PH入原域；奇幂根的R/Q本身也须平坦。继续支付同一未知根的实际GR=RT+Q接口及全C自伴域。R143只有原二阶乘子的该接口，不能把头像反根直接识别为它，也不能把一般平坦源变成分母。
