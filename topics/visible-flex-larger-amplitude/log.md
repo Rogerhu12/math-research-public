@@ -307,3 +307,9 @@ Root核官方job及7894B完整原note：source1a7d6bfeae9949f7ceeca2f9b27dfa9aa1
 119完整85交付、66科学（58原源固定+7新物理py及参数）已逐名核65py、参数和workflow实际checkout全一致；8个新科学件、两份控制正文与原物理闭包已全文/精确差异审阅，谱正反求导另获数学代理独立核。新6/8/10/12对称位置模式保原3/4/5/6非平词与零新词旧场，实际C、∫W²缩放保两端≥1/2驻留和真径向κ≤1/.17。每原验证相在完整中央网重搜真实signed广义谱两支，同时保原115首材料点及前接受极值；JVP/VJP都含δg0和实际位置链。原18阶段、三家固定17/33/65及独立CK1/1.5/2、207末相21完整网、所有原II/法弦/接缝预算不缩。相重根只给选定Rayleigh线性模型，整平方和梯度范围明确，实际eigengap/差分另返。正常CLI push一次自动触发独立新run；不用115旧坐标作为状态，原115预算继续，动态极值可移离首标点。当前没有1e−6/完整reach证书，实际source/run/job/PID待新原回证。
 
 本条公共Actions真实CLI pull于2026-11-29T11:23:23.974758+00:00至15061846f873ef4e89ee161bc81611e3b51ff6a5后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-29 historical-science-json-format62 — Astra-larger-e4e2a2bf-20261126
+
+62份已结束历史科学JSON在原路径仅去字符串外SP/HT/LF/CR并保一个末LF；全部精确数字拼写、转义、字段顺序、科学测量与完整源/输出身份无损保留，不删文件/值，不编码归档，不运行科学。root逐件核原Git/SHA/字节及词法不变、全部解析值不变；六个有Actions身份的原run终态独立核实，早期无run/PID者明确不推断。15份活/待发request零依赖及原工作流触发范围见notes/2026-11-29-lossless-complete-historical-scientific-json-format-62.json。gross节省178681B，完整审计41557B，净137124B；不触Run46/48/49及此前拒绝删除36件。119唯一正式run/66绑定/PID同步入H/open。11:37工具缓存重置后从原Git/audit恢复全部已写blob，未重复运行科学或重推已刊结论。
+
+本条公共Actions真实CLI pull于2026-11-29T11:40:42.439105+00:00至c014325aeb878d37a07c08adf7d5222ff7b60f1d后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
