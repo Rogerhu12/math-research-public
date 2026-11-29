@@ -189,3 +189,7 @@
 ### R295 §65：真Hermitian覆盖、全部残数与原第二compact类
 
 **已证明。** 原sigma首壳和真Miller lift给Hermitian临界覆盖及完整Heisenberg作用；严格邻域上的Teich标架由原O唯一固定。指定compact基的同一高jet赋值恰m，Π在完整p³纤维上消全部残数，保原第二读数；其第二compact类非零严格等价原c′及J′非零。该微分在O非零已付，其类非零仍须独立证明。 [完整证明](../results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。
+
+### R295 §66：全部有限极的真实Gaussian紧投影
+
+**已证明。** 在原Hermitian循环商的规范Dwork芯，q-Frobenius和簇内ODE给完整有限极投影；双正交、Lucas及Wilson精确结算三单项，六阶Hermite窗的全部p管首值为21/2。它只是同一芯的值，原物理框及高尾尚不能删去。 [完整证明](../results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。

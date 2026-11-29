@@ -272,3 +272,7 @@ K=−15的两个父均权一，靶属周期由两固定二次扭的精确L/Ω=4�
 ### 2026-11-29 13:50:05 UTC — R1078 §45
 
 原剪切差精确化为同一全部驯标上的双野Miller弦；固定实三次底的二点商及Res三因子保通常Selmer。全β范数先降真实单π野层，唯一上方素的Hilbert转置不损p；完整M₂多余支及全闭点双对偶角均保留。原坏到该弦之零仍未付。 [全文](results/R1078-e89-physical-second-frame-and-cubic-toric-nonvanishing.md)。单结论即推；备用API公开c7828027e433a5775fe7fb22307aafe52ddb7fba、私库6db7a9a9459a872a5ab4ab7f5ae489df6d1cf2ca，四README/QUEUE保持；实际pull仍待执行器恢复。
+
+### 2026-11-29 13:56:01 UTC — R295 §66
+
+在原Hermitian循环商的规范Dwork芯，q-Frobenius和簇内ODE给完整有限极投影；双正交、Lucas及Wilson精确结算三单项，六阶Hermite窗的全部p管首值为21/2。它只是同一芯的值，原物理框及高尾尚不能删去。 [全文](results/R295-original-s-holomorphic-witt-and-fixed-half-weight.md)。单结论即推；备用API公开8378b1d527a9ce8ef4f2b56af4a0331c2ac24785、私库337926e7f4dd4a5bb6eafaf87897f665dc591b18，四README/QUEUE保持；实际pull待执行器恢复。
