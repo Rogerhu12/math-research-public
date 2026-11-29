@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/open-before-six-head-CNP-bridge-3115-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/open-before-one-flat-source-3120-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -129,7 +129,7 @@ Deddens自伴MASA/可分重数有限成本投影、全平移/odometer/加权复�
 [同W首位域与正定来源能量](results/R271-appendix-same-w-first-block-domain-and-positive-schur-source-energy.md)已给Sh∈H iff整个偶块在H，准确费用Γ(u)=sup|〈Ju,JHz〉|²/||Kz||²；原N/Y正则化列的全物理范数不能隐藏该费。W仅付g0∈closure RanK*，续同u的Γ有限性及原1/16输出逆权，不换任意闭包来源。
 
 
-原Haar旧逆/平滑/强图、幂尺度/全射线/power1、偶×unit/尖锐费用、P=C外部R/图核心、固定解析fPθ及真实解析右倍数F Pθ排除保。新[奇阶显式整数常数与增长真实尾幂](results/R12-appendix-explicit-integer-odd-order-cost-and-growing-actual-tail-powers.md)：整数低变量权wi=1+(2k+1)i−i²让d2i首项xi²两两互素，完整除法树给Ck≤2(2k+3)^[2^(k+1)(k²+k+2)+1]。同一完整原尾费用保Ck/Bn/βn；实际Gamma给||Q_L^N x−x||≤NθD0||Λx||/√L，N=2^(k+2)，故实θ且k≤(1/2−ε)log₂L可合法用移动幂≥1/2。logmax(1,||Y_L||)≥770·16^(m0+L−1)/2^(k+2)−O_m0((k+1)^4)，排exp(O(L^b))来源。复θ只按显示Gamma比条件，不偷收缩/全空间强界。未把一般flat分母当纯尾；同一共同flat分母的真实逆/强单位/小误差构造继续，普通格与ISP开。
+原Haar旧逆/平滑/强图、全射线/power1、偶×unit/尖锐费用、外部R/图核心、解析及真右倍数排除、显式奇阶费用/移动尾幂保。新[同一个真实共同flat乘积的全部固定奇阶排除](results/R12-appendix-one-actual-common-flat-product-all-fixed-odd-square-sources-excluded.md)：R=∏Fνi在构造时固定，R=C^iG_iT_i；真实RW_i=T_iF_μi^i收缩强*I且L后norm付R≠0、全普通旗/固定放大quasi及RB范数稠密。每步先前缀再cut/δ，所有k≤i和复θ紧集付e^(−i2^(i+k+2))；实际删低头Fν^[ell]仅≤1+d，完整norm误差保。Gamma直接付移动幂，纯尾Q_i^rΩ→Ω，而任意固定Y给||Q_i^r||≤(1+||Y||)^r e^−ir→0，故全固定k/Reθ>0无平方分子；固定f及实际解析右倍数也排。RPθ∈F∩Ω(B)，RεPθ在θ紧集norm逼近Pθ。仅本次选择族；一般flat/未知根域/普通ISP继续。
 
 
 [闭平方根的实际gauge分母](results/R12-appendix-regularized-gauge-square-root-actual-flat-denominator.md)已给明确P=RQ与Y，完整C自伴性把PT有界返回PH入原域；奇幂根的R/Q本身也须平坦。继续支付同一未知根的实际GR=RT+Q接口及全C自伴域。R143只有原二阶乘子的该接口，不能把头像反根直接识别为它，也不能把一般平坦源变成分母。
