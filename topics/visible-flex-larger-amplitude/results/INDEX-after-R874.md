@@ -235,3 +235,7 @@
 ## R916 — 完整闭腰正宽片的全三Gram与signed半径一
 
 [完整证明](R916-a-true-complete-closed-waist-with-unit-signed-radius-and-all-three-Grams-on-the-R915-input.md)，16163B/Gitdbbf0afc3b19f8cbcfe818786a3b64d20094728b。真实四肩/双中段/全帽弦闭周，预扣π/2+2φ真实转角的r1长度及向量，余量严格入圆弧凸包；指数正密度重排原物质弧长保两端2jet和0相强C²。上下完整图/帽弦的nested signed offsets付全闭周法管；固定.006纵宽乘积全3Gram，同一全球slant场可嵌且保持其余一Gram。R918全场反证仍在，子片radius不转其他肩；113 prepared无run，R920/921另用不同帽。
+
+## R910 — 真全相出口、同位置C²肩及全宽成本
+
+[完整证明](R910-all-phase-physical-exit-rims-and-the-cost-of-returning-the-true-Cauchy-collar.md)，12318B/Git0e35eebe590bbf84b098ee0f950d4ad4d634788b。实际R895同位置/同director新两圆C=P_N+(a+e(w+d))u_N及下移.5/±eu_N，全相真p>.727，R905中央连续正矩/驻留条件在此输入实付。原CK全宽保，真实d=.004/.024/.052的quintic匹配回原六jet，共同材料.004用单调C²钟；原参考长度.960/1/1.056，各实际F0独立。完整Bernstein Gram与曲率PSD成本、前CK/全角/全时缺项明确，不授中央或全唇Gram。
