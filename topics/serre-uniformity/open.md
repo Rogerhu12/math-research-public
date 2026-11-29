@@ -133,6 +133,8 @@ R1221第二PD给redD=A_aT，2n非零Smithunit；actual CM image识别kerT为饱�
 
 [R1268](results/R1268-original-integral-Hecke-regular-module-and-period-ideal-saturation.md)同一W晶体格的a1有限检测整地给A≅Λ*≅Λ，End饱和/commutant皆A且Q∈Aodd。原完整v=xe+qye在R=Aeven/Ann q给I=(xbar,y)；全部even-Hecke行M=R(y,−xbar)，精确Hom(Msat/M,F/W)=Isat/I，新增modp维数=dimRk/Ik−rkAnn I。不得删除inactive块，饱和仍在原Λ*，最后mixed jet继续。
 
+[R1269](results/R1269-original-integral-CM-congruence-and-terminal-periods.md)原整Frobenius Hecke order中χ-dual a本原且a²=ηa，实际CM范数理想恰χ(Ann kerχ)=ηW；真实Rosati源付η≠0及generic idempotent。R/(q²)=W/η、q²唯一非unit Smith及整fiber product准确。T∞给qw_h=g−(η/ρ)h，R/(I,q²)=W/(η,B(g,v),B(w_h,v))；非unitη时两原读数同尺度为L(TA)、L(b²B~⁻¹TA)，共同非零未付。
+
 ## O5：原固定 Y 的有效断点
 
 R805–930 固定源/全jets/两图/Norm/trace/锚/运行 pins 见[逐字前态](open-archive-2026-11-28-before-exact-Lame-conjugation.md)沿链，不重算。R907原四artifact真404，producer_inputs_pending；不能据摘要重造数组。五目标128→672、E2176九NormΦ/两端格仍需原 producer。未付 real Rcal I_Z³、YP/FM128/634、508主部rank507、P1 c/a、原σ/cY、活跃eη、d/N、nonp/Poincaré/splitting。R870的16ni/1959位d*须合法好约化非零；YL1=0非rank0、UE=dY+2period、End⁰G=F、torus≥g+1、μ3qφ*=0均不删Y。

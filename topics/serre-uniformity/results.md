@@ -1,5 +1,7 @@
 # 结论索引
 
+- **实际CM同余理想与完整period的整末端商（已证明）**：[R1269](results/R1269-original-integral-CM-congruence-and-terminal-periods.md)原整Frobenius Hecke order中χ-dual a本原且a²=ηa，实际CM范数理想恰χ(Ann kerχ)=ηW；真实Rosati源付η≠0及generic idempotent。R/(q²)=W/η、q²唯一非unit Smith及整fiber product准确。T∞给qw_h=g−(η/ρ)h，R/(I,q²)=W/(η,B(g,v),B(w_h,v))；非unitη时两原读数同尺度为L(TA)、L(b²B~⁻¹TA)，共同非零未付。
+
 - **实际整Hecke正则模与完整period理想饱和（已证明）**：[R1268](results/R1268-original-integral-Hecke-regular-module-and-period-ideal-saturation.md)同一W晶体格的a1有限检测整地给A≅Λ*≅Λ，End饱和/commutant皆A且Q∈Aodd。原完整v=xe+qye在R=Aeven/Ann q给I=(xbar,y)；全部even-Hecke行M=R(y,−xbar)，精确Hom(Msat/M,F/W)=Isat/I，新增modp维数=dimRk/Ik−rkAnn I。不得删除inactive块，饱和仍在原Λ*，最后mixed jet继续。
 
 - **整j原全标记Hilbert配对及Gaussian全盘消去（已证明）**：[R1267](results/R1267-original-integral-j-full-marked-Hilbert-pair-and-Gaussian-cancellation.md)整j使原全标记包与Tate对偶包在唯一p位满足逐有序Hilbert必要式；四个真实单位层须用整Artin–Hasse坐标，BV公式独核全部非临界项与p!进位。Appell最后两端点和同a真CM标定给s5及增长s≡3(mod4)族在全部Gaussian first lifts上恒自动，非中心非零radical不能由此排去。
