@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- [整 JN=0 原曲线的新 N1–NV 唯一输入](notes/2026-11-29-unit211-W-b0-f-zero-entire-JN-curve-new-N1-NV-twelve-environment-original-fields-8542-input.md)：首一 k³/λ²/σ²完整环境、真实九原标签和终端纯 e 覆盖；全部新域保重数，首次运行前登记。
+
 - [完整 f0/μ0 面的八原式到六权值精确运输](results/R150-appendix-unit211-W-b0-f-zero-mu-zero-entire-original-eight-to-six-weight-model.md)：完整 NV 的恢复头全为旧单位；σ/t 普通差商保八原标签与厚度，为加入真 N1/Pjet/均值的新输入提供同点来源。
 
 - [原 Haar 全部非零列的预解 power 指数为一](results/R230-appendix-all-vector-resolvent-power-one-and-actual-half-range-models.md)：固定 dyadic 半径、同向量实际柱路径和 Cauchy 选角给匹配下界；真实 T_P、非零限制及可能有界整数根均可运输。

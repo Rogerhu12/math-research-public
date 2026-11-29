@@ -153,3 +153,9 @@
 - 2985完整纯证058412a2e0d3f7997f9f4e18aa3f8aa0dfb5abb4/10848B/SHAa25bbc35bd856d17f033c1fdd61cc9043081b2354c07a429b3dead67b828c3c1，无数学执行；r150确认未有f0/µ0加真N1/完整NV的既登同目标。
 - H+明确正号=ell²E3−2mellσE2，给σ0=7ell/(10m)和Rµ原倍。完整NV在该面化为2σ²(Zµ+2mubct)/ell²−Mσ/ell，cv0=49bc u/(25m)仅旧unit，不新倒权头。
 - 五个F*通过Qt/Qv普通差商返E2/E3/NV/N1/Pjet/三均值完整8原，I8=(σ−σ0,t−t0)+J6；旧t像分子保局部化。旧free-f的失败µ0三标量/投影不恢复，后继六新同点权值尚未执行。
+
+2026-11-29 13:22 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 2990首次登记b431bf9ed34b21d158b898f283c78fd2654151ea/37221B/SHA27e11ed38af72cc986828fa36485258acabb8704e11cf96b894609aeb4c8b54d；输入9b0de24892d5d88d8cb3a3a8bb36a0163539af3c/16091B。root全文读942行及输入；无数学执行。
+- 新原信息为整JN权三次+真RN/NV同点约束；七seed×12原列，泛域仅目标1。终端普通九原/真实JN分母后实际cover；全新因子域保k/λ/σ厚度、旧权正幂与全部原分母回升，不付未知norm为e单位。
+- 发布后根唯一120s/1GiB外135；任何未返只登记冻结，不续旧minor/投影/域。µ0的新真N1/Pjet面另由独立新原输入准备，不与本目标混跑。
+- 05:18 UTC仅递归树metadata核topic150032127B/11822blobs/11968entries，未截断，无MD≥100KB或单件>5MiB；小metadata留存，未读大payload。
