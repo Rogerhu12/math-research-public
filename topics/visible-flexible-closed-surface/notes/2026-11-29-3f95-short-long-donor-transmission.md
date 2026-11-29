@@ -69,3 +69,28 @@ This time extend the *actual shoulder-modified unperforated mother* past its gen
 The R341 arm–arm and old arm–belt inequalities apply at all phases, with every old arm-side open ball in $|z|<.348$. All new points have $|z|>.39999$, so they avoid these balls. R341's common tangent planes at the two shoulders and retained mother surface handle the remaining closest-point cases. Finally $|X_{xy}|\le R+d_r$, $|z|\le .781$ on the new part, giving $|X|<1.915$ and $(2.194+|X_{xy}|)^2+(.233+|z|)^2<3.830^2$ as required by the R317 two-arm budget. The validated exterior is still open.
 
 All numerical inequalities in this proof use exact integer outward intervals of scale $2^{-90}$. Run `node scripts/3f95_short_long_donor_budget.cjs`; its reported endpoint numbers are integer units of $10^{-12}$. Source revision 85c99ec2707c05669fa34909cdde3897930c83a6. The new travel and curvature figures refer to the exact Cauchy immersion. A finite numerical reconstruction has separate monodromy and Gram errors.
+
+## Horizontal support for attaching a closed cap
+
+The actual Cauchy background, including both complete new sleeves, has the stronger transverse estimate
+$$ X_{xy}\cdot\nu_{xy}>.1592385138 $$
+for its outward normal. This uses the correlation of the mixed and meridional second-form coefficients. Let $B=(w_+-w_-)/(w_++w_-)$ and let $H$ be their harmonic mean. Then $m=\mu B$, $l=-\mu^2H$, and $H\le Q(1-|B|)$ because $H=\max(w_+,w_-)(1-|B|)$. The Weingarten equation therefore gives $|\nu_s|=\sqrt{l^2+m^2}\le\max(\mu^2Q,\mu)$. With $\phi=\arcsin(f'/k)$ we have $\phi'=\mu^2Q$. From the end of the cubic ramp onwards $\mu Q\ge1$. On the preceding part
+$$
+ \int_0^{a+d}\mu\,ds\le \sqrt{.12}a^2/2+\mu_*d <.034912=:\epsilon_0 .
+$$
+Consequently $\angle(\nu(t),\nu(s))\le\phi(s)-\phi(t)+\epsilon_0$ for $0\le t\le s$. R333 gives $|\nu_z(t)|\le\sin\phi(t)$. Using the Lipschitz bound for cosine gives
+$$
+ \nu_{xy}(t)\cdot\nu_{xy}(s)
+ \ge \cos(\phi(s)-\phi(t))-\epsilon_0-\sin\phi(t)\sin\phi(s)
+ =\cos\phi(t)\cos\phi(s)-\epsilon_0>0 .
+$$
+Moreover $e_{1,s}=|l|\nu$ since $l\le0$ in the inward frame. The horizontal displacement $D_{xy}=X_{xy}-\gamma=\int_0^s(s-t)|l(t)|\nu_{xy}(t)\,dt$ thus has nonnegative projection on the *current* horizontal outward normal. No displacement-error subtraction is needed.
+
+In the original horizontal frame, $\nu\cdot N_0\ge\cos(\phi(s)+\epsilon_0)$. Because $\nu\cdot e_2=0$ and $|(e_2)_s|=|m|$, its component on the original tangent satisfies $|\nu\cdot T_0|\le\sin I$, where
+$$
+ I=\frac{Q(.781)-.16}{Q(.781)+.16}
+ [\sqrt{.12}\,a^2/2+\mu_*(d+Y)]<.447545 .
+$$
+The exact high-axis inlet support $B_\gamma=\int_0^U r\cos v\,dv/\sin U$ is at least $[(\sin V)/k+.16(\sin U-\sin V)]/\sin U$. Thus the whole inlet satisfies $h\ge\min(A,B_\gamma-.445469(U-V))>.86418849$. Together with $|h'|<.445469$ the preceding estimates give the claimed lower bound by $\gamma\cdot\nu_{xy}\ge h\cos(\phi+\epsilon_0)-|h'|\sin I$, using the unrounded directed constants in the checker. On the two modified upper/lower R341 graphs use their own horizontal support estimate from the R341 proof (horizontal projection before normal normalization above $.9029\cos(\pi/6)-2(.020985)-1.397(.25)$ and slope below $.404$). This exceeds $.115$ after dividing by $\sqrt{1+.404^2}$. The exact perforated/arm geometry is handled as before.
+
+Hence a closed-kernel proof using the meridionally variable ambient field $(x,y,\lambda(z))$ may set $\lambda=0$ on the entire existing mother slab $|z|\le.781$. Both true sleeves pay the strict normal-offset margin required for radius $.115$. A future cap and bridge must pay their own margin, degree, joined second-form bound, two true boundary traces and confinement. The current scalar source is revision 3b87f17078cea6aac2b0a9dd715e50813e3aa583.
