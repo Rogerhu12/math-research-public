@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-U0-eight-originals-3835-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-kappa-second-zero-resultant-3836-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；单半整闭、全n0付f、211pa2/Z2−6 node含Z闭，κ0修错2待实际。[2+2 U0邻和值单位及ηρ全八原模型](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-equal-internal-edges-neighbor-sum-units-and-full-two-parameter-eight-source-model.md)：旧δ显式回返付两Usum/N奇斜率；整q(t)两块根/同点四S_i给E0/E1/O0/O1，原P/(2N)三矩及完整N(upsilon)再四源，实际D_N四节点乘积付款；所有原误差/尺度/未付头保，未宣空。U J/λ=−μ及其余图继续。
+1. rankH4余211/1⁴；单半整闭、全n0付f，211pa2/Z2−6 node含Z闭，2+2 U0邻和/全八原模型已刊。[κ0修错2准确结果](notes/2026-11-29-nzero-kappa-zero-corrective-second-all-originals-and-zero-resultant-8542.md)：0.966849332秒/0，真四点/mean及N逆、全部14来源完整；固定Ψ/Euler度3/8的11阶结式恒零，无adj/非零投影/排空。转三个同m节点+三矩+原零点N的完整14新生成，不重跑该pair；λ=−μ与U J继续。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
