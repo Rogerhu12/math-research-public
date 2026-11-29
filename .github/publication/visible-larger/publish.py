@@ -237,10 +237,125 @@ def edit_text(text,e):
     raise ValueError("unrecognized text operation "+op)
 
 
-def install(repo,item,head,when):
+
+def reject_json_constant(word):
+    raise ValueError("non-JSON numerical constant: "+word)
+
+
+def json_tokens_unchanged(raw):
+    # Validate syntax without converting any decimal spelling to binary floating point.
+    json.loads(raw.decode("utf8"),parse_int=lambda x:x,parse_float=lambda x:x,
+               parse_constant=reject_json_constant)
+    out=bytearray()
+    quoted=False
+    escaped=False
+    for byte in raw:
+        if quoted:
+            out.append(byte)
+            if escaped:
+                escaped=False
+            elif byte==92:
+                escaped=True
+            elif byte==34:
+                quoted=False
+        elif byte==34:
+            quoted=True
+            out.append(byte)
+        elif byte not in (9,10,13,32):
+            out.append(byte)
+    if quoted or escaped:
+        raise ValueError("unterminated JSON string")
+    after=bytes(out)+b"\n"
+    json.loads(after.decode("utf8"),parse_int=lambda x:x,parse_float=lambda x:x,
+               parse_constant=reject_json_constant)
+    return after
+
+
+def prepare_formats(item):
+    fmt=item.get("format_json")
+    if fmt is None:
+        return
+    table=json.loads(source(fmt["input"]))
+    columns=["repository_path","old_git_blob","old_sha256","old_bytes","new_bytes","terminal_evidence"]
+    if table.get("schema")!="original-completed-report-whitespace-candidates-v1" or table.get("columns")!=columns:
+        raise ValueError("unrecognized completed-record table")
+    rows=table["rows"]
+    seen=set()
+    for row in rows:
+        if not isinstance(row,list) or len(row)!=6:
+            raise ValueError("malformed formatting identity row")
+        name,oldgit,oldhash,oldbytes,newbytes,evidence=row
+        path_ok(name)
+        if not name.startswith(TOPIC+"notes/") or not name.endswith(".json") or name in seen:
+            raise ValueError("formatting requires distinct existing note JSON paths")
+        if re.search(r"(?:^|[/_-])(?:run(?:46|48|49)|r48)(?:[/_.-]|$)",name,re.I):
+            raise ValueError("protected historical group is not eligible")
+        if not re.fullmatch("[0-9a-f]{40}",oldgit) or not re.fullmatch("[0-9a-f]{64}",oldhash):
+            raise ValueError("complete original identities required")
+        if (type(oldbytes) is not int or not 0<oldbytes<5000000 or not evidence or
+                (newbytes is not None and (type(newbytes) is not int or not 0<newbytes<oldbytes))):
+            raise ValueError("explicit completed scope and a strict lossless saving required")
+        seen.add(name)
+    if not rows or len(rows)!=fmt["expected_count"]:
+        raise ValueError("empty or changed formatting group")
+    expected=fmt.get("expected_gross_bytes")
+    if expected is not None and (any(row[4] is None for row in rows) or sum(row[3]-row[4] for row in rows)!=expected):
+        raise ValueError("prepared formatting saving differs")
+    receipt=path_ok(fmt["receipt_path"])
+    if not receipt.startswith(TOPIC+"notes/") or not receipt.endswith(".json") or receipt in seen:
+        raise ValueError("invalid separate formatting receipt")
+    item["_format_rows"]=rows
+
+
+def install_formats(repo,item,head,when):
+    fmt=item.get("format_json")
+    if fmt is None:
+        return {},set()
     changes={}
+    canonical=[]
+    for name,oldgit,oldhash,oldbytes,newbytes,evidence in item["_format_rows"]:
+        if file_at(repo,head,name)!=oldgit:
+            raise ValueError("formatting original Git changed: "+name)
+        raw=safe_destination(repo,name).read_bytes()
+        if len(raw)!=oldbytes or sha(raw)!=oldhash or gitsha(raw)!=oldgit:
+            raise ValueError("formatting original whole identity changed: "+name)
+        after=json_tokens_unchanged(raw)
+        if len(after)>=len(raw) or (newbytes is not None and len(after)!=newbytes):
+            raise ValueError("formatting exact new byte count differs or no saving: "+name)
+        changes[name]=after
+        canonical.append([name,oldgit,oldhash,oldbytes,gitsha(after),sha(after),len(after)])
+    canonical.sort(key=lambda row:row[0])
+    packed="".join(json.dumps(row,ensure_ascii=False,separators=(",",":"))+"\n" for row in canonical).encode()
+    receipt=fmt["receipt_path"]
+    if "expected_receipt_sha" not in fmt or file_at(repo,head,receipt)!=fmt["expected_receipt_sha"]:
+        raise ValueError("formatting receipt destination changed")
+    desc=fmt["input"]
+    audit=dict(fmt["audit"])
+    audit.update(schema="original-json-token-preserving-formatting-v1",
+        actual_pull_head=head,actual_pull_utc=when,count=len(canonical),
+        original_bytes=sum(row[3] for row in canonical),
+        new_bytes=sum(row[6] for row in canonical),
+        gross_bytes_saved=sum(row[3]-row[6] for row in canonical),
+        canonical_columns=["path","old_git","old_sha256","old_bytes","new_git","new_sha256","new_bytes"],
+        canonical_rows_sha256=sha(packed),
+        canonical_encoding="Sort full paths; UTF-8 compact JSON for each seven-column row and one LF after each row, including the last; no outer array.",
+        first_path=canonical[0][0],last_path=canonical[-1][0],
+        source_table={k:desc[k] for k in ("path","git_blob_sha","sha256","bytes")},
+        reconstruction="The ordinary commit first adding this receipt and its first parent retain all original and formatted records at their same paths; compare changed pre-existing JSON notes to reconstruct every canonical row.")
+    changes[receipt]=(json.dumps(audit,ensure_ascii=False,separators=(",",":"))+"\n").encode()
+    if len(changes[receipt])>=fmt["receipt_max_bytes"] or fmt["receipt_max_bytes"]>=MAX_FILE:
+        raise ValueError("formatting compact receipt exceeds declared bound")
+    emit("completed_json_tokens_preserved",count=len(canonical),
+         gross_bytes_saved=audit["gross_bytes_saved"],canonical_rows_sha256=sha(packed))
+    return changes,{row[0] for row in canonical}
+
+
+def install(repo,item,head,when):
+    changes,formatted_names=install_formats(repo,item,head,when)
     for f in item.get("files",[]):
         name=path_ok(f["path"])
+        if name in changes:
+            raise ValueError("overlapping whole-file and formatting operations")
         have=file_at(repo,head,name)
         if have==f["git_blob_sha"]:
             continue
@@ -275,7 +390,7 @@ def install(repo,item,head,when):
     delta=0
     for name,data in changes.items():
         dest=safe_destination(repo,name)
-        limit=10000 if name==HANDOFF else 30000 if name==TOPIC+"open.md" else MAX_FILE
+        limit=5000000 if name in formatted_names else 10000 if name==HANDOFF else 30000 if name==TOPIC+"open.md" else MAX_FILE
         if not data or len(data)>=limit:
             raise ValueError("empty or oversized result: "+name)
         if name.startswith(TOPIC):
@@ -326,7 +441,11 @@ def main():
     items=get_input(plan,control)
     paths=set(RULES)
     for item in items:
+        prepare_formats(item)
         paths.update(path_ok(e["path"]) for e in item.get("files",[])+item.get("edits",[]))
+        paths.update(row[0] for row in item.get("_format_rows",[]))
+        if "format_json" in item:
+            paths.add(path_ok(item["format_json"]["receipt_path"]))
     with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
         repo=Path(tmp)/"main"
         call(tmp,"clone","--filter=blob:none","--single-branch","--branch","main","--depth=16",
