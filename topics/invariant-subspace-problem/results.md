@@ -42,6 +42,8 @@
 
 ## 新增结论
 
+- 2026-11-29｜[CNP/C7 同 λ 四标量的唯一首次原输入](notes/2026-11-29-unit211-W-b0-f-zero-full-CNP-C7-four-same-lambda-scalars-and-e-fields-8542-input.md)：源码 fea78684 固定十真原、同 σ／t 全回返及四目标次序；仅终端十乘子的纯 e 分母给覆盖，整域目标采用字面旧原子正幂。首次执行前静修已完成，120秒／1GiB、外层135秒，发布后由 Actions 唯一启动。
+
 - 2026-11-29｜[完整 NP 两个 σ 首项的普通原覆盖与 CNP/C7 剩余头](results/R150-appendix-unit211-W-b0-f-zero-complete-NP-two-sigma-heads-original-cover-and-CNP-C7-exceptional-head.md)：D² 普通身份给物理图 (Be,Bo)=1，保完整方案；另一组合头 H_N 仍未付。在 H_N=0 上支付 a0 单位，保真正 η 二次、二矩及新判别头零面，不以两个相关必要式替代完整 NP。
 
 - 2026-11-29｜[一个真实共同全部幂分母及全部固定奇阶平方源排除](results/R12-appendix-one-actual-common-flat-product-all-fixed-odd-square-sources-excluded.md)：单一自适应乘积 R 有原收缩强*单位、全旗准亲和及 B 上范数稠密像，却对全部固定 k 和 Reθ>0 都没有 Y²=C^(2k+1)(RPθ)²。完整尾误差和增长幂在同一 Ω 上支付；此类 RεPθ 可在范数中逼近 Pθ，范围限于所构造选择。
