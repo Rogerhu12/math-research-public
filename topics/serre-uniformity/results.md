@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原四次 Cartan 签名排尽类数三商域（已证明）**：[R1282](results/R1282-original-quartic-Cartan-character-and-all-class-three-quotients.md)：对全部p>37、p≡1(3)及任意j，原商域h(k_N)≠3。p≡7(12)的λ⁴在p外无分歧、主理想映至α⁴；保四相位得S₃²≡T²或DY²。无范数q排整数零差，首q≤13给完整p≤8788，十六域全部整数迹逐项排尽；907/67须最后q23，不能提前删。公开脚本待限额恢复补执行回执，不把机械核验作纸证登记门。
+
 - **原 Fourier–Padé 共同零阶与不同极点下界（已证明）**：[R1284](results/R1284-original-Fourier-Pade-common-zero-and-distinct-pole-bound.md)：原实际Padé对约去g=gcd(P,Q)，c=deg g、d=ord₀g；原contact单位使Q₀³MR在0恰有2N−d阶零且非零。逐点计算全部极点及高重分子零，得2deg radQ₀≥N+c−d+ε₁+B，故3c−d+ε₁+B≤N、d≤⌊N/2⌋。保原e=K₄=0恰d≥2；本界尚未排d=2，继续。
 
 - **原 Cartan 平方签名与虚二挠类数三的全范围排除（已证明）**：[R1281](results/R1281-original-square-Cartan-character-and-class-three-exclusion.md)：λ²的真实p外无分歧及一次p惯性取向给μ((α))=α²；同一次二次扭使全部q≤23及p好，纯q³主化迫整数S₃(a,q)≡±Trα。十六域的完整Hasse迹表排尽：p≡1(12)时h(k_N)≠3；p≡1(3)且纠缠时h(k_N)≠3；结合R1277得到虚二挠h(k₂)≠3，均允许非整j。不把此结论扩至全部更高类数或p≡2(3)。

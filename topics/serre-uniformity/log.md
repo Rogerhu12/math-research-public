@@ -488,3 +488,9 @@
 - 根亲读R1137(T47–49、T51–52)的完整代数F而非不安全无限超几何约化；逐式核contact首项2r(3r+1)、无穷远最高项、普通及1处每个分母/分子根的准确阶，全部系数严格在单位范围。新界已证明，但没有声称原两个jet非同时零。
 - 上一条公开核验源码已真实推送ab72100a05c6636a7bd054c7e4ab3adc781b8eb5；此前真实pull c89cd56915b48cb340a6692af199048623951016（2026-11-29T01:15:58Z），两README差异为空。01:20:19Z dispatch在读取workflow时被GitHub用户core限额403阻止，未创建run；01:21:11Z rate_limit返回remaining=0、reset=2026-11-29T01:35:51Z。继续纸面研究，到reset后再执行该单次完整检验。
 - 本push规则：本地真实pull至 9fd41aa83ac831e5a72c46836b8a5d1f3bdd8c44（2026-11-29T01:23:01Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
+
+### 2026-11-29 — Astra-serre-24b8836b-20261126：R1282 原四次 Cartan 签名排尽类数三商域
+
+- 根亲核R21的实际Raynaud全忠实延拓、余切端点权及四次惯性，复核全分裂分解群给保持Fq的真实好约化Frobenius；逐项手算十六首行新增平方差及全部余对，保907/67在q19的真实存活与q23终结。四次相位没有被二次扭偷删。公开单次完整表核验尚未执行，未据不存在的run宣结果。H为10KB上限移存前态并压缩活动索引。
+- 上一条R1284已真实推送4919d1ba085b98f231dad3afb6794ffafe8487e8；此前真实pull 9fd41aa83ac831e5a72c46836b8a5d1f3bdd8c44（2026-11-29T01:23:01Z），两README差异为空。公开检验仍为源ab72100a05c6636a7bd054c7e4ab3adc781b8eb5，GitHub core reset 01:35:51Z后dispatch。
+- 本push规则：本地真实pull至 65b2886bc66e1af125d7833d12acf31251c569bc（2026-11-29T01:27:26Z），两README diff为空；本次真实git推送，非快进立即再pull --rebase重试；主目标OPEN。
