@@ -281,3 +281,21 @@ $$
 $$
 可把 $\mathscr Q$ 取为低层 $e_f$ 的同一固定表达式。这一系数在第二处 $q_2$ 的可逆矩阵支上（可取 $q_2$ 超过一切这里的指标），还需检验第二处的真实 $U_{q_2}$ 之后的非零。
 
+
+## 9. 两条原 Cartan 零锥与 389 处的实际局部旧分量
+
+记 $\ell=389,\ M=q_1q_2,\ K=\mathbf Q(\sqrt{-15}),\delta=\sqrt{-15}$，沿§§5–8保留两父、属特征靶与质量。设 $R_k$ 在 $\ell$ 外与 $R$ 相同，在 $\ell$ 为 $\mathcal O_{K,\ell}+j\ell^k\mathcal O_{K,\ell}$。此为整环，因为 $j^2=-\ell$。$\gamma=(Z+j\ell^k W)/\delta$ 的原胶合为 $Z\equiv\ell^kW\bmod\delta$。对 $i,j$ 的真实同态整格，将 $R$ 换成 $R_k$ 后原式只把 $389 NW$ 换成 $D NW$，$D=\ell^{2k+1}$。$\ell$ 为有理数，在两条 $q$ 角均为零。取 $\ell^k\equiv1\bmod15M m_*$，两父各自的归一、胶合差、非单位相消和 $\mathfrak a$ 的奇角分解均如初稿。于是令 $\mathcal D_k$ 为四个二元乘积中把 $T(\ell\tau)$ 换成 $T(D\tau)$ 的级数。$U_M\mathcal D_k$ 逐项施加了两条真秩一条件。在这段证明中靶数按带完整局部层结构的同构类约分；直接采用四格的带符号全元素和与初稿的 $1/16$ 已计入该因子。
+
+给定任一真固定好 Hecke 算子 $Q=\sum_{m\le m_*}a_mT_m,\ a_{m_*}\ne0$，先选两素 $q_i$ 避开支撑并满足原 $p^e$ 的 Frobenius 条件及 $\lambda_i(\alpha)=\lambda_i(\theta)=0$。在 $\mathcal O$ 选择度一主射线素 $(\beta)$，使 $r=N\beta\equiv-\ell\bmod15m_*M,\ \beta\equiv1\bmod\delta$，并使 $\lambda_i(\beta)$ 为单位。各 $q_i$ 处范数 $-\ell$ 的纤维是范数一群的扭集，$\lambda_i$ 在范数一群上为原满角的二倍；在 $3,5$ 取同于一的局部平方根，其余处用未分歧单位范数满射。由 CRT 与主射线类的素理想定理得 $\beta$，并可使 $r>\ell,m_*$。取 $k$ 为 $\ell$ 在 $(\mathbf Z/15m_*M)^\times$ 中阶的充分大倍数，使 $D>\max(1,m_*-1)r$。置 $t_0=(D+r)/(15M)$。
+
+在所有 $n<D/(15M)$ 的壳层，$U_M\mathcal D_k$ 为零，因为每个候选 $W$ 是非零整元且归一范数至少一。在 $t_0$，非主格的 $NW/N\mathfrak a\ge2$，故只剩主格的 $W=\pm1$ 与 $Z=\pm\beta,\pm\bar\beta$。每个 $Z$ 唯配一个 $W$ 提供正胶合，负胶合为空。两辅助素处都是实际秩一矩阵，因 $r\equiv-\ell\bmod q_i$，两坐标均为单位。由两原 $-1/2$ 及四个 $Z$，真值为 $\lambda_1(\beta)\lambda_2(\beta)$。在 $t_0/m_*$ 的好 Hecke 系数中，除 $m=m_*,d=1$ 外，$mt_0/(m_*d^2)<D/(15M)$。故
+$
+ [q_\tau^{t_0/m_*}]\,Q U_M\mathcal D_k
+      =a_{m_*}\lambda_1(\beta)\lambda_2(\beta)\ne0\bmod p
+$
+（排除 $a_{m_*}$ 分子分母）。此处允许把 $Q$ 取为原固定级上投影 $e_f$ 的同一算子。上述等级上它仅是有限 Hecke 对应。
+
+实际旧分量可独立算出。$K_\ell/\mathbf Q_\ell$ 未分歧；极大环中 $z+jw$ 为单位当且仅当 $z\in\mathcal O_{K,\ell}^\times$。模去中心单位，在 $\ell$ 处写 $G=R_\ell^\times/\mathbf Z_\ell^\times,\ H_k=R_{k,\ell}^\times/\mathbf Z_\ell^\times$。约去 $1+\ell^kR_\ell$，两群的基数比为 $\ell^{2k}$，因为 $z$ 可取相同的全部单位，而 $w$ 在前者有 $\ell^{2k}$ 个剩余，在后者为零。对任一极大环单位 $\gamma$，有且仅有一个 $uH_k\in G/H_k$ 满足 $u^{-1}\gamma\in R_{k,\ell}$。所以真正左局部平均在任何 $\ell$ 单位壳逐点为 $\ell^{-2k}$ 乘原完整壳；在上述 $t_0$（以及 $t_0/m_*$ 的所有相应好 Hecke 项，只要其索引有贡献）范数均是 $\ell$ 单位。深标记首格从这个平均的一项来，其余陪集仍有原来两个 $q$ 的源权。
+
+最后，普通 $U_\ell$ 在这批核中真正需要的尺度也可以逐点复核。在 $0\le a\le k$ 时，$U_{\ell^{2a}}U_M\mathcal D_k$ 的壳条件迫 $\ell^a\mid Z$，因为 $K_\ell$ 未分歧且另一项已被 $\ell^{2k+1}$ 整除。换 $Z=\ell^a Z'$ 后，所得全系数正是 $U_M\mathcal D_{k-a}$，其中较浅格的胶合须用真正 $\ell^{k-a}\bmod\delta$，而不擅作一。此等式同时保留两真实 $q$ 零锥，因为有理单位 $\ell$ 不改两角且齐次行列式按原整式除以 $\ell^{2a}$。相应奇步 $U_\ell^{2a+1}$ 在 $a<k$ 时仅含 $\ell$ 倍指数（范数的两项阶的奇偶不同）。所以已得未平均真实双零锥的首个特指单位，而当地旧投影或 $2k$ 次降层才回到原通常全 $\Sha$ 读者；上述首格本身没有支付其余 $\ell$ 标记补项。
+

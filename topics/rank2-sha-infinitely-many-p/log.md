@@ -288,3 +288,7 @@ K=−15的两个父均权一，靶属周期由两固定二次扭的精确L/Ω=4�
 ### 2026-11-29 13:57:58 UTC — R1079 §8
 
 先定真正q₁，再选范数r≡−389模15m*q₁且原λ₁单位的主射线素；仅用q₂消有限r单位，全部四项CM母在原第一U之后有指定单位首格。最后q₂零锥仍未付，不把其可逆支冒作原双读者。 [全文](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。单结论即推；备用API公开d74f0a546355c0860b25bd28a1e2d5a56f1a90eb、私库b4c632cd5d21794e02a29e50c143eea488b84671，四README/QUEUE保持；实际pull待执行器恢复。
+
+### 2026-11-29 13:58:15 UTC — R1079 §9
+
+实际389局部子环R_k使两个原U后的指定首格为单位；同时算出真正旧平均逐单位壳为389^(−2k)倍完整原壳，及U_389^(2a)逐格回R_(k−a)。其余局部陪集仍在，深标首格不等于原本征读数。 [全文](results/R1079-fixed389-derived-theta-and-quaternary-descent.md)。单结论即推；备用API公开b03fd4b4262528f49c2c46ed38e965c404ec7c66、私库5e68d374112924887023b514a8e5febcca5d4ee7，四README/QUEUE保持；实际pull待执行器恢复。
