@@ -36,7 +36,8 @@ def scalar(v):return F.pt(float(v))
 
 def coefficients(manifest):
     j=json.loads(manifest.read_text());path=manifest.parent/j["payload_file"]
-    if (j["payload_sha256"]!=PAYLOAD or F.sha(path)!=PAYLOAD or j["case"]!="gentle07" or
+    if (F.sha(manifest)!="7953a3b79fa2f372e34bb7fca033b4b7aaebe7fb72b235f1c3cd17861673531e" or
+        j["payload_sha256"]!=PAYLOAD or F.sha(path)!=PAYLOAD or j["case"]!="gentle07" or
         tuple(j["shape"])!=(385,3,3,961)):raise ValueError("Wrong original finite donor")
     mesh=j["s"];i=int(np.searchsorted(mesh,float(CUT),side="right"))-1
     lo,hi=map(lambda z:Q(float(z)),mesh[i:i+2]);h=hi-lo;u=(CUT-lo)/h
