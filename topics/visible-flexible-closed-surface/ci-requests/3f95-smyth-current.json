@@ -1,7 +1,8 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "request": "register actual input, same-current-g joint whole cap and bridge, nonlinear Darboux cap controls, full sleeve bounds",
-  "source": "ec76a97385aebdcee552f1fd7083695aaa135b5d",
+  "request": "actual current input; corrected nonlinear Darboux closed solver; all four frozen-g control levels; actual finite caps and directed Hermite seam repair",
+  "source": "53e64440acf71106661b62fa34089358e6da8aff",
   "historicalIdentityChecksRemain": true,
-  "saveArtifacts": false
+  "saveArtifacts": false,
+  "requestedAtUTC": "2026-11-29T16:38:00Z"
 }
