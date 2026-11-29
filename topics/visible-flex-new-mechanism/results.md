@@ -291,3 +291,5 @@
 - [R877：实际两弧严格排除原冻结材料、完整新角桥材料区间返回](results/R877-natural-strict-two-arc-budget-and-new-fixed-material-return.md)
 
 - [R878：同一新材料的真实非轴外部、两折返发展与整圈接合余量](results/R878-a-genuine-nonaxisymmetric-marked-exterior-across-two-radius-folds.md)
+
+- [R879｜同一 R877 真材料、两份已完成非轴空间位形、原矩阵精确复用条件与完整物理求解源（闭壳资格尚未通过）](results/R879-a-registered-extended-material-on-two-retained-nonaxisymmetric-Enneper-shells.md)
