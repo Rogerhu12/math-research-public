@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 10:57 UTC。
+维护会话：Astra-exact-e6d12941-20261129；更新：2026-11-29 11:10:32 UTC。
 **总任务未完成，继续推进，不等用户回复。**
 
 ## 规则、接手与环境
 
-公开部分克隆已 pull 到 eac667da6e2c54d30e4364884e53455865cb1e8a，根/topic README 无差异；API发布前读到 b747143eb3ffebfcdafed43bb201cf7a394e4097，两 blob 分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。私库根核至945024ce5d27c66ffefb04ffbb533293b4343742，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功 a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
+公开部分克隆已 pull 到 eac667da6e2c54d30e4364884e53455865cb1e8a，根/topic README 无差异；API发布前读到 5b5f167bc8258795cd16f61587b4bdbe3dacbc6f，两 blob 分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。私库根核至945024ce5d27c66ffefb04ffbb533293b4343742，blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE接手成功 a8c8fe7e5195b28b5e6583da4f9587b7b1fe3d36。
 每次pull（至少每小时）核两库根及topic规则、只读差异。子代理全部显式gpt-6.2-astra/ultra。新结论有完整证明才进results，逐条推送，禁止force；非快进立即rebase再推。终端不可用时按根#8只传<100KB完整小文本，以新父树非强制快进直至成功。
 本次私库索引85MB，pull/稀疏索引操作出现137；其后系统将executor标unavailable。公开终端已恢复过但现同样不可调用；不等待环境恢复，继续GitHub小文本与公开Actions。详见[接手与TC三段续算](notes/2026-11-29-takeover-and-TCF-three-gaps.md)。不公布令牌，不上传可再算大数据。topic≤200000000B、H<10KB/open<30KB/Markdown<100KB；原不可重跑目标及全部旧false/unknown保持。
 
@@ -45,3 +45,5 @@ Zdef6a71cb8109b095cd242823d181e7c1ef525355b9b90bf8c59f88668b68231d04。
 - **R150-PH2W已证明**：[固定真实γ及其第二参数的tail Hessian](results/R150-nonlinear-fixed-input-tail-state-Hessian.md)。全ordinary图/远端chart在state上真C²，有限胞元导数及深尾uniform收敛；实际两个L²响应的canonical Z1794二阶state源<2^-7000000，holonomy mean保ΠD²f、两个DΠDf和D²Πf全式。另付seed/slopes的L²×A0混合导；varyingγ mixed/第二参数全方向、core和world未由此闭合。
 
 - **R150-TRC已证明**：[横向一阶height的真实旋转领圈](results/R150-alternative-transverse-first-harmonic-rotational-collars.md)。只限制一笛卡尔height的三项，不限制embedding Fourier带宽；每圈normal变号强制完整II独立角度，从而同轴真实circle action。给五系数Darboux方程、signed零处Gauss–Codazzi/height frame延拓及初始真实领圈消全角period的完整重建。零均值无扭双平面口简单支由全曲率严格排除；正在求非零均值/变化相位跨带，尚无闭族或几何门。
+
+- **R150-MSS484已证明**：[MSS原正标量证书的实际自反馈障碍](results/R150-finite-MSS-cell484-excludes-positive-weight-gate.md)。完整79921B actual SHA cff8c08b0600416b0c22f37c8cbc72d416911cdeeee3c58fe9199d149cfae667及原apply已核；cell484第一自块已保存上界标量>18.4537，suffix首叶系数1使任何2850正权都θ>18.4537。因此不补原模式余行来尝试该门；保485行/1424双流、原未执行门和全部false，转保符号矩阵缺陷及新局部pivot。此结论不证明真实算子奇异。

@@ -613,3 +613,5 @@
 - [R150-PH2W：固定真实输入的完整tail state Hessian](results/R150-nonlinear-fixed-input-tail-state-Hessian.md)：Banach C²、深尾、far chart及实际两L²响应的Z1794源<2^-7000000。
 
 - [R150-TRC：横向一阶height的真实旋转领圈与全period重建](results/R150-alternative-transverse-first-harmonic-rotational-collars.md)：完整I/II旋转判据、五系数系统及signed零延拓；更一般跨带仍待。
+
+- [R150-MSS484：原MSS权重证书的严格自反馈障碍](results/R150-finite-MSS-cell484-excludes-positive-weight-gate.md)：原cell484迫使任意正权θ>18.4537；仅排除既定证书，保留真实低逆任务。
