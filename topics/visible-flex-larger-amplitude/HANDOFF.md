@@ -42,8 +42,8 @@ root于2026-11-29 01:31:38 UTC启动本次终端同步；最后真实pull/rebase
 <!--run52-mild-cap-stress-->52 [实测](notes/run52-mild-cap-stress-46182901571-1.json) 双README真pull 6061d0aedc5b86694f4377179661b387d90338dc
 <!--run73-multiaxis-middle-true-cap-chords-->73 [实测](notes/run73-multiaxis-middle-true-cap-chords-46210785423-1.json) 双README真pull 28b2402286f337c460ba309399ec4defaed6a963
 <!--run68-joint-periodic-quarters-->68 [实测](notes/run68-joint-periodic-quarters-46203673392-1.json) 双README真pull 378b62213cc15e3f86d6cd2ee1825da4cbab6480
-<!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 903145dce25558e73fcbffcd2a1addd22285b4d8
 <!--run75-parity-gauss-kernel-shell-->75 [实测](notes/run75-parity-gauss-kernel-shell-46210425774-1.json) 双README真pull 432d785ee3039ba33ede913169245f2f06762065
 <!--run63-curved-fermi-continuation-->63 [实测](notes/run63-curved-fermi-continuation-46200722433-1.json) 双README真pull 3fc5c1a147058dc7c54d15d7ff2587469e6c3c33
 <!--run74-full-angular-codazzi-shell-->74 [实测](notes/run74-full-angular-codazzi-shell-46209779968-1.json) 双README真pull a07791878e0ffb330dbad61c06e2c90ab8aeef12
 <!--run62-scaled-spindle-ports-->62 [实测](notes/run62-scaled-spindle-ports-46201508355-1.json) 双README真pull 7b09442ba1cd9a879403b50121424da0b40d2e3d
+<!--run53-shared-rim-transport-->53 [实测](notes/run53-shared-rim-transport-46183731999-1.json) 双README真pull 800e6dc37aa05774d5dff00f08b3b3f8589b7c7f
