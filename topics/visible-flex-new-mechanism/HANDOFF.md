@@ -22,9 +22,11 @@
 
 ## 当前真实计算与继续方向
 
-**R935：同g800ba02b…，中央真弧长6/5、共享96片turn。** H5十六+H6十二+H8九同链37；H7从H5独立九步。H9 run46422122999/job141859674466已自然成功13:35:08：6耦合+1奇支撑宽种=7新空间，累计44；另12宽种、90建模trial，23163新/2784578851291ns。官档15383177660/1603930B/SHA1b6872cc916907d755a1117303df46af590639fe58e923f24c748732de111977。同独立49×55：η .923769→.926334、κτ3.226975→2.535675，球−.05026345，最好相2.796017距.816764，D3.167015，仍0全壳资格；六缝4.55e−13、开腰Gram8.9e−16不替代全域。
+**R935：同g800ba02b…，中央真弧长6/5、共享96片turn。** H5十六+H6十二+H8九同链37；H7从H5独立九步。[H9实际记录](notes/2026-11-30-r935-seven-released-waist-changes-and-the-whole-image-phase-return.md) run46422122999/job141859674466已自然成功13:35:08：6耦合+1奇支撑宽种=7新空间，累计44；另12宽种、90建模trial，23163新/2784578851291ns。官档15383177660/1603930B/SHA1b6872cc916907d755a1117303df46af590639fe58e923f24c748732de111977。同独立49×55：η .923769→.926334、κτ3.226975→2.535675，球−.05026345，最好相2.796017距.816764，D3.167015，仍0全壳资格；六缝4.55e−13、开腰Gram8.9e−16不替代全域。
 
-H10从真44准备[单一可积高度的精确Gram双支](results/R935-finite-single-axis-Gram-bands-for-one-integrable-height-on-the-retimed-shell.md)，同一f的两导/共同倾斜轴，不用不可积点态最优。H12从同一44独立准备[双静帽初始pose](results/R935-releasing-the-stationary-grip-positions-on-a-common-rotation-axis.md)：γ(y)/a(y)保同g、G逐纬不变，H在族内逐t固定；真帽点/法向/实际D一起变化，新两内球半径门代替旧GRIP/RSTAR。两条后继尚无实际新接受。
+H10实际入口已从H9真44态提交：同800b、50×57独立新网，两个经过全采样重读的真倾斜轴、同一C²标量高度及其全部六导，精确上/下Gram支共同用系数；两序法球将有限空间对的负yaw全半转精确消去，原坏点和同见证两色/全像继续真测。新空间接受尚未返回。
+
+H10从真44使用[单一可积高度的精确Gram双支](results/R935-finite-single-axis-Gram-bands-for-one-integrable-height-on-the-retimed-shell.md)，同一f的两导/共同倾斜轴，不用不可积点态最优。H12从同一44独立准备[双静帽初始pose](results/R935-releasing-the-stationary-grip-positions-on-a-common-rotation-axis.md)：γ(y)/a(y)保同g、G逐纬不变，H在族内逐t固定；真帽点/法向/实际D一起变化，新两内球半径门代替旧GRIP/RSTAR。H12待实际入口，H10新结果未返。
 
 H11 [柱半径与全周期共同角](results/R935-a-cylindrical-radius-and-the-angular-equation-for-an-entire-material-circle.md) run46426353242/job141874203378独立从H8真37科学中，不混44链。ψp=B、ψy=H；径积分E精确不授F/G闭合或两周期。共同C²位置六导/完整硬端/真正空间变化继续。旧65f8保开腰精确类及原固定帽短turn已排，不续原H2/H4，真实末账见notes。
 

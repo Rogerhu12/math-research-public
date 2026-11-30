@@ -338,3 +338,5 @@
 - [R940C：宽自由帽和收腰材料的精确闭参照](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)：固定新g、完整嵌入/端迹、D<10.8、中央绝对Gauss质量>9；参照宏动为0，独立实际完整空间求解已启动。
 
 - [R938：完整闭球面导线与全仿射带两序法球](results/R938-closed-spherical-directrices-and-two-sided-balls-on-the-full-affine-component.md)：小非圆导线的全带精确g/嵌入/.405法球；自由源径标/角、真正左右两翼的完整公开求解已启动。
+
+- [R935：完整释放腰部的七次真实空间变化](notes/2026-11-30-r935-seven-released-waist-changes-and-the-whole-image-phase-return.md)：同链44态，2784578851291ns，新独立曲率改善但全g/reach/宏动失败；该真末态的一条可积高度后继已实际提交。
