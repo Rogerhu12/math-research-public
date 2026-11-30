@@ -49,7 +49,7 @@ jobs:
       NUMEXPR_NUM_THREADS: '1'
       PYTHONUNBUFFERED: '1'
       PYTHONDONTWRITEBYTECODE: '1'
-      M12_RECOVERY_TOKEN: ${{ secrets.MR_TOKEN }}
+      M12_RECOVERY_TOKEN: ${{ github.token }}
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4

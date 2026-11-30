@@ -1,7 +1,8 @@
 {
-  "request": 2,
+  "request": 3,
   "targets": [
-    "strong"
+    "torus-a",
+    "torus-b"
   ],
-  "purpose": "Reconstruct only original 2d9f9774 / b02ccbaa with six authenticated historical controls"
+  "purpose": "Recover original public M12 data via partial git history, preserving byte identity"
 }

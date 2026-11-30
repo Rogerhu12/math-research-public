@@ -117,8 +117,23 @@ def common_inputs(scripts, shared):
     with (shared / "m12-prefix.lock").open("w") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
         if not data.exists():
-            fetch = load(scripts, "2ecf-r262-four-field-reconstruction")
-            fetch.fetch_blob(fetch.PREFIX_BLOB, 3112330, PREFIX, data)
+            # The deletion commit's first parent still contains the original 3 MB prefix.
+            # Fetch through public git so API quota or a private-repository token cannot
+            # change the reconstruction. Verify both the Git object and payload digests.
+            deletion = "2f72b274f8647dbf6ce236ff2185cbe22153f8e1"
+            old_name = TOPIC + "/notes/2026-11-09-db6f-root-flat17-coupled-m12f24-data.npz.gz"
+            old_blob = "26ce0426c60ef868c53597a82252e0559c1cc21e"
+            repo = Path(subprocess.check_output(["git", "rev-parse", "--show-toplevel"], text=True).strip())
+            g = ["git", "-C", repo]
+            subprocess.run([*g, "fetch", "--no-tags", "--filter=blob:none", "--depth=2",
+                            "origin", deletion], check=True)
+            obj = subprocess.check_output([*g, "rev-parse", deletion+"^:"+old_name], text=True).strip()
+            if obj != old_blob:
+                raise ValueError("Deleted historical input path no longer identifies the frozen blob")
+            contents = subprocess.check_output([*g, "cat-file", "blob", obj])
+            if len(contents) != 3112330 or hashlib.sha256(contents).hexdigest() != PREFIX:
+                raise ValueError("Historical material prefix differs")
+            data.write_bytes(contents)
         if digest(data) != PREFIX:
             raise ValueError("Different original material prefix")
     return manifest, data
@@ -315,7 +330,7 @@ def sample(name, case, manifest, data, chart, final, science, audit, work, share
             "whole_gram_upper": .0007333431190080278, "point_gram_lower": .0006545584628741242,
             "whole_geometry": True, "uncovered_rows": 0, "paid_radial_units": 20480,
             "bridge_norm_upper": 1.6996845984342974, "bridge_mixed_upper": 3.633617394106409,
-            "mounted_geometry_source": "R365 section 5 and R372 section 3 with the same original arm/port bounds",
+            "mounted_geometry_source": "R365 sections 5-6 and R372 section 3 with the same original arm/port bounds",
             "initial_D_upper": 3.759, "reach_lower": .115, "held_over_D_lower": .22137004,
             "diam_H_over_D_lower": .38828677, "euclidean_quotient_over_D_lower": .06480047,
             "reach_over_D_lower": .03059324})
