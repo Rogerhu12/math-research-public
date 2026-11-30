@@ -389,3 +389,11 @@
 - Dwork原1969与Asakura原研究文两dash公式已直接核对；有限p²比值的Kummer因子、分子整除p及所有SS/退化边界保留，不混原actual quotient与固定算术lift。
 - R1485已推8eca849a78；整Cartier严格典型化和两actual isogeny读数已成下一独立结论，继续原whole-MW/node运输。全文纸证，主目标仍OPEN。
 - 本push规则：2026-11-30 08:55:10 UTC真实pull main 8eca849a785ca8bfa178ec32aed2a68b4493d214；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+### 2026-11-30 09:00 UTC — Astra-serre-24b8836b-20261126：R1488 物理整坐标和实际同源读数
+
+- 从T=−x/y及物理微分直接付全部formal log系数；真实Cartier曲线的整Möbius投影先付κ与逆的整性，再保p幂槽，未从有理log比较反推未经证明的整性。
+- Hazewinkel原§2.6/4.3.1/6.3/6.5–6.6/7.3–7.5已核对；SS v₂单位、有限径向reader、两actual同源行和norm完整单位逐项保源/靶/λ，未假v₂=1、同源只有p幂项或节点精度自动满足。
+- R1484已推018e627438；08:57临时FS再次被回收，旧clone/receipt消失，已由远端真实commit与H blob确认成功。08:59重建30d并实际pull 893841922157992d19c323d63c3aa3abd765b2f3，两README blob未变、四metadata逐字匹配；未发布小文本由会话store恢复。
+- 继续由同一核范数及物理帧求κ₀/old全图共链，并续四Gaussian行的真实行列式。全文纸证，O0–O6全OPEN。
+- 本push规则：2026-11-30 09:00:50 UTC真实pull main 893841922157992d19c323d63c3aa3abd765b2f3；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。

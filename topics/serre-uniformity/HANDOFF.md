@@ -4,9 +4,9 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：8eca849a785ca8bfa178ec32aed2a68b4493d214**（2026-11-30 08:55:10 UTC；真实pull后两README差异为空）。最后成功真实pull为 **8eca849a785ca8bfa178ec32aed2a68b4493d214，2026-11-30 08:55:10 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：893841922157992d19c323d63c3aa3abd765b2f3**（2026-11-30 09:00:50 UTC；真实pull后两README差异为空）。最后成功真实pull为 **893841922157992d19c323d63c3aa3abd765b2f3，2026-11-30 09:00:50 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
-CLI为/tmp/serre-24b8836b-live-20261130c，depth1/tree:0/极小非cone；07:01环境丢失，07:05从main重建，原未发布小文本已恢复，06:54旧pull成功但请求尚未写入。root独占main；终端可用必git push，非FF立即pull --rebase重推至成功，不force；PAT只CLI。数学只公开Actions，本地/V8仅文本/git/metadata；新代理显式gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB，不存可重算raw/artifact/Release，不写根LOG。恢复细节沿log。
+CLI /tmp/serre-24b8836b-live-20261130d，08:57临时FS回收后08:59从main重建depth1/tree:0非cone；root独占main，终端git push，非FF立即pull --rebase重推至成功，不force。PAT只CLI；数学只公开Actions，本地/V8仅文本/git/metadata；新代理gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB；不存可重算raw/artifact/Release，不写根LOG。
 
 [本轮完整H前态](handoff-archive-2026-11-30-before-original-two-torsion-translation.md)逐字保此前全部公式、source、run/hash、旧规及零支；[完整open前态](open-archive-2026-11-30-before-actual-centre-top.md)沿链保旧未付入口。以下压缩不撤任何假设；[open](open.md)、[结论索引](results.md)为入口。
 
@@ -16,7 +16,7 @@ CLI为/tmp/serre-24b8836b-live-20261130c，depth1/tree:0/极小非cone；07:01�
 
 [R1483](results/R1483-original-sixth-order-image-two-global-null-states-and-elliptic-square-pair.md)原零重数≥2 iff 有degW≤N−2使H†RHW=J_N，真实长二链消去末rank1；全像的两个指定正交解T₁/T₂及Z首高格完整付清。实际Pfaff/六盖送到E:y²=ξ³−1上唯一A_E=ξ⁻¹ℬ(u)，D_E²A_E=−(1−u)^kJ_N(u)/4；e0 iffℬ(1)=0 iff(1−u)^(k+1)|ℬ。原V(1−u)读取同A_E双导平方，K₄读取−∫ℬ²/(1−u)，整pth端点补和V_p保留，两个指定正交仍未排。
 
-R1481付原q_s固定源S、λ=(27/2)ΔH、全六阶平方/短rank1、三Fuchs指标和HT=J_N唯一有界双Beta原函数；K₄为精确单位乘指定平方范数。R1475–76付移动属五/三椭圆商、两Cartier槽整除p、Legendre xᵖ/n共振及完整分支高尾，全部SS双极留数零，B_geo与Q互素。原e及K₄仍保≤N前缀；长和单位、首共振、简单谱与有限域平方正性都不代原两行共同非零。R1471全双向边界及R1468/61/58原标记差别沿完整前态。
+R1481的原谱λ=(27/2)ΔH、六阶平方/短rank1及有界双Beta原函数已付；K₄仍为指定有限域平方范数。R1475–76的两Cartier槽、xᵖ/n共振及完整分支高尾已付，SS双极留数全零且B_geo与Q互素。原两行保≤N前缀；R1471/68/61/58的端项、标记差别沿前态，长和单位或简单谱不代共同非零。
 
 ## O0：原同指标完幂与真实平移
 
@@ -24,11 +24,13 @@ R1481付原q_s固定源S、λ=(27/2)ΔH、全六阶平方/短rank1、三Fuchs指
 
 [R1482](results/R1482-original-odd-Kummer-values-by-two-degree-n-polynomials.md)原H_e/H_l在全函数域作真正Frob下降，保B的全部Leibniz缺陷及μ₆极界，唯一降到次数n的S/L。原点K_p0消去q_p(3)，两读数同零iff 2L=A(J+1)B_n³、2CS=2B_nT−A(B_n+2L)，J=A³；B_n0仍保且迫L=S=0。全部系数仅有限调和和与向下递推，不用τ或c非零，四指定A同时满足仍待排。
 
-R1480以全部素于p迹、μ₆及原T₆规范严格得B^(p−1)∂^(p−3)X=K_p；同一真h′盘的p槽由K_p(P)=0消，τ非零第三跳在V²≠A为2p³+1、V²=A为p³+p+1。R1479同一[p]Q=P的s/H(Q)/三F_q给真自由类4指数p群阶p⁸，修正h′给类3阶p⁵，p外未歧。τ0类3全split，类4当地严格读H(P)：OR.4双零iff类4在p全split，否则当地p²且跳2p+1或p+2。完整角色、Kummer过滤与Herbrand沿原文，不据未歧大群宣矛盾。
+R1480严证全函数B^(p−1)∂^(p−3)X=K_p及真h′第三跳；R1479真类4指数p群阶p⁸/修正类3阶p⁵均p外未歧。τ0类3全split，类4恰读H(P)：OR.4双零iff在p全split，否则当地p²、跳2p+1或p+2。全部角色/过滤/Herbrand保于原文，不据大未歧群宣矛盾。
 
-R1474真[π]/[2]原像W乘积与三低种子≥2非零；τ非零时固定S₃单位每p位秩2，三中心独立，唯一小跳线3s_P−(1−c)V[u₀]/h₀。全三位同时底扭小跳iffV0，Norm6τV保。R1472真Heis/两中心跳已付；R1470真有向Z_v模底域维2，但返回偶权仍可能零；同Z的Frob(by,y)，y0保真p²挠值/碰撞。R1469奇平面首槽e−p/e−1的实际大B系数、R1465rank≫p、R1466全部l的Norm谱和近socle真维5沿前态。未付的是原指定偶谐权/奇两值的全球共同零，不重复登记这些谱。
+R1474三原像种子≥2非零、固定S₃单位秩2/唯一小跳线及Norm6τV，R1472真Heis两跳、R1470有向维2但偶返回、R1469奇平面两实际首槽、R1465rank≫p/R1466全l谱及近socle维5全已付并沿前态保完整式。τ0/V0/c1/y0与真p²碰撞不删；未付原指定偶谐权/奇双值的全球共同零。
 
 ## O4：实际首p、Cartier像及整I/pI
+
+[R1488](results/R1488-original-physical-formal-log-Cartier-typification-and-isogeny-jets.md)实际T=−x/y给log系数H_n/n；真实Cartier曲线的Möbius投影构造整严格κ及整逆，保持全部p幂log槽。v₁=H_p、v₂=(H_{p²}−H_p^(p+1))/p，SS上v₂单位而未归一。径向模p²的κ/S、κ′有有限整reader；每条actual同源的首两行保source/target/物理λ，真循环核norm附完整非恒定U_q。Honda scaling、高v_i、原Ω/node/old收缩仍待，不把局部unit转给主行。
 
 [R1484](results/R1484-original-physical-elliptic-Gauss-Manin-and-first-p-period-source.md)同一E_u/E_b的字面方程、物理微分、两exact primitive及整GM全付；节点周期尺度为1/(2√3)。literal H_p模p恰原f，P H_p/p最高系数−4h_d为真单位。固定u↦u^p的首p周期余项B保完整Frob微分列，并由Dwork两dash周期的p²截断给有限有理式，全部SS的p阶分母及z=0边界仍保。此lift不冒充actual Honda商，源单位不代u_N/Ω收缩。
 
@@ -52,4 +54,4 @@ O2/O3全部good-mask、CM α/isogeny尺度、低forcing、Euler/Bernoulli零因�
 
 **永久边界：**一般D/U及n/B无界，四M_d不代全部E。R1433仅c12=0，R1434仅指标下界；R1412¼+¾预算满，R1415高度7/6不足；bareψ/Robert/Heis不包装新障碍。外Selmer/Sha已付不代中间全球门；JKP/Zhang立方CM排支撤回不恢复。全部τ0/c1/Bernoulli/Wieferich/本位全零保留；固定m不外推增长m。
 
-R1486已推df7a8e3086，R1487已推064aea8690，R1485已推8eca849a78，R1484本提交；历史沿log。root续四Gaussian条件与固定点全球共同零，O1续同一Q的两branch-log余数/真实平方，O2续原高B幂与固定四点，global续实际物理首p及整形式坐标/actual Ω。O0–O6全OPEN，继续。
+R1486已推df7a8e3086，R1487已推064aea8690，R1485已推8eca849a78，R1484已推018e627438，R1488本提交；历史沿log。root续四Gaussian条件与固定点全球共同零，O1续同一Q的两branch-log余数/真实平方，O2续原高B幂与固定四点，global续实际物理首p及整形式坐标/actual Ω。O0–O6全OPEN，继续。

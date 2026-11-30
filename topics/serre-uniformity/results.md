@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原物理形式群的整严格典型化与真实同源行（已证明）**：[R1488](results/R1488-original-physical-formal-log-Cartier-typification-and-isogeny-jets.md)实际T=−x/y给log系数H_n/n；真实Cartier曲线的Möbius投影构造整严格κ及整逆，保持全部p幂log槽。v₁=H_p、v₂=(H_{p²}−H_p^(p+1))/p，SS上v₂单位而未归一。径向模p²的κ/S、κ′有有限整reader；每条actual同源的首两行保source/target/物理λ，真循环核norm附完整非恒定U_q。Honda scaling、高v_i、原Ω/node/old收缩仍待，不把局部unit转给主行。
+
 - **原物理周期的整连接与真实首p源（已证明）**：[R1484](results/R1484-original-physical-elliptic-Gauss-Manin-and-first-p-period-source.md)同一E_u/E_b的字面方程、物理微分、两exact primitive及整GM全付；节点周期尺度为1/(2√3)。literal H_p模p恰原f，P H_p/p最高系数−4h_d为真单位。固定u↦u^p的首p周期余项B保完整Frob微分列，并由Dwork两dash周期的p²截断给有限有理式，全部SS的p阶分母及z=0边界仍保。此lift不冒充actual Honda商，源单位不代u_N/Ω收缩。
 
 - **原二挠平移分母与四个指定平移参数的五处迹（已证明）**：[R1485](results/R1485-original-rational-two-torsion-translate-and-prime-five-obstruction.md)同一有理二挠平移给C_p=tD_p、B_p(G+T)=(t/3)D_p，t=3/9/21/231；D_p与Z及6dt互素，支撑阶2p/原Z阶p严格分离。除法多项式比例及真二同源分母Z^p(t/3)D_p完全付清，固定因子和新D_p不能借非整首项EDS结果消去。原六标记像落±G+2M(Q)，奇平移有二挠分量；更强地，所有四个指定平移j在5的迹集合与原A_d不交，排其任意twist的模p同构。原四完幂分支与全部E仍未排。
