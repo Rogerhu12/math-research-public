@@ -1,0 +1,112 @@
+{
+  "identity": "R938-complete-weak-reference-horizontal-layer-and-spatial-controls-on-the-actual-153-change-state-v1",
+  "fixed_reference": "unbent original template plus the initial weak full turn F_epsilon; freeze (1+h epsilon alpha_prime)^2 du^2+dy^2+dh^2 on all material, independently of the old scale-four F0 metric and old run coefficients",
+  "initial_bend": "1/4096",
+  "endpoint_bend": 1,
+  "spatial_scope": "Compare nested turns, arclength shears and actual layer-dependent planar rotations on two complete meshes. Preserve the original weak reference at time zero. Carry the official earlier complete spatial correction into real new spatial columns. The lower witnesses may move freely together at the terminal time. Read full metric, principal curvature, both normal balls, both registration parities and the signed change of the two mark-center chord.",
+  "entry_point": "topics/visible-flex-new-mechanism/scripts/r938_fit_three_horizontal_layer_families_to_the_complete_weak_initial_metric.py",
+  "workflow": ".github/workflows/visible-r938-three-complete-horizontal-layer-families.yml",
+  "radius": 0.2696,
+  "meshes": [
+    {
+      "nr": 4,
+      "na": 16
+    },
+    {
+      "nr": 6,
+      "na": 24
+    },
+    {
+      "nr": 8,
+      "na": 35
+    }
+  ],
+  "time_nodes": [
+    0,
+    0.12,
+    0.28,
+    0.45,
+    0.6,
+    0.74,
+    0.86,
+    0.94,
+    0.98125,
+    1
+  ],
+  "independent_times": [
+    0.06,
+    0.2,
+    0.36,
+    0.505,
+    0.67,
+    0.8,
+    0.895,
+    0.9625,
+    0.974,
+    0.988,
+    1
+  ],
+  "sweeps": 32,
+  "solver_wall_seconds": 1330,
+  "trust": [
+    0.39,
+    0.17,
+    0.65
+  ],
+  "regularization": [
+    0.052,
+    0.085,
+    0.027
+  ],
+  "fractions": [
+    1,
+    0.5,
+    0.25,
+    0.1,
+    0.035
+  ],
+  "hot_count": 40,
+  "source_sha256": {
+    "topics/visible-flex-new-mechanism/scripts/r938_joint_cartesian_derivatives_for_the_actual_disk_bend_and_return.py": "6f2f12392c3dcacd5b9657958c6b308aa574541ac417f9ad7d519558ac97edb3",
+    "topics/visible-flex-new-mechanism/scripts/r938_true_meshes_and_fixed_reference_grams_for_the_bending_disk.py": "86f0e1590ead496c8bc46f53eb140318218e45e6ebbdc988f237b36f63b3752e",
+    "topics/visible-flex-new-mechanism/scripts/r938_two_rigid_parities_for_the_labelled_material_amplitude.py": "7c7e0fe7606501fce93aa100509ed3e7c4a45f9220e33c5f0332d12d722ffc0e",
+    "topics/visible-flex-new-mechanism/scripts/r938_a_continuously_bent_marked_disk_and_the_complete_reference_sphere.py": "d6f1a70d5c4017bd5bb906dc61c697d704bcc4802101541d879fbc2238200833",
+    "topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py": "ed72eecd027dc76124b741fbbe4f886dc79cd1821dd4063af8eb2f4e15f392da",
+    "topics/visible-flex-new-mechanism/scripts/r938_a_transverse_reference_chart_and_the_full_turned_back_bending_sphere.py": "48c22a4cce4b00db0af8ade9a1972a86eec62798fd35b46f3c0d0b0b10c7ed5f",
+    "topics/visible-flex-new-mechanism/scripts/r938_the_two_quarter_witnesses_and_initial_mild_curvature.py": "54a84b6a042b2268b81f43fdc4909df26c367bc633fd3782f31875de4bbffdd2",
+    "topics/visible-flex-new-mechanism/scripts/r938_released_cartesian_fields_on_the_turned_back_scale_four_sphere.py": "b465c8e204f696b641c4f2114f481037f62557f1022003a1f4c8af4d58e33e0f",
+    "topics/visible-flex-new-mechanism/scripts/r938_fit_the_turned_back_closed_sphere_with_its_witnesses_and_released_lower_turn.py": "dc6b3436b02f28b441ef228f207ab32a1d06332ccce4a341863414be35f15766",
+    "topics/visible-flex-new-mechanism/scripts/r938_widening_only_the_moving_turn_on_the_same_scale_four_reference.py": "38f3971b61dafac3e5a5ade4e029511b7f37fc24a8d0e3e48aad80afce89b936",
+    "topics/visible-flex-new-mechanism/scripts/r938_a_warm_cartesian_turned_back_sphere_with_resolved_ramp_and_two_quarter_constraints.py": "d76dd396d04dc8779952d153a74061c249c2e89089980ef5f890164af7743db0",
+    "topics/visible-flex-new-mechanism/scripts/r938_one_weakly_bent_reference_and_its_polynomial_planar_velocity_fields.py": "8de3a96dea9fb4635a86d1c067e54472c4490dd678d9c728b397911016ffedc2",
+    "topics/visible-flex-new-mechanism/scripts/r938_affine_and_section_shape_fields_on_the_new_weakly_bent_sphere.py": "b96bcd883e1a14e50507e665cbdeb7029df6d404533076629b7d2b57a67f0e11",
+    "topics/visible-flex-new-mechanism/scripts/r938_joint_full_cartesian_and_material_section_directions_on_the_weak_reference.py": "e6caf391fb8d63d8494000400516f82c599757d54d1b52282ab384b10ad8c7a0",
+    "topics/visible-flex-new-mechanism/scripts/r938_solve_for_the_released_sections_of_the_new_weak_initial_bend.py": "ea08b4a1224bec925fb437d009911bdc0e4778bf2f1623d581bee70ad93b80a9",
+    "topics/visible-flex-new-mechanism/scripts/r938_arclength_on_nested_turning_curves_and_the_complete_cartesian_second_jet.py": "0aced73c57b21dcd9692e09a0c0b68ad9c77b070cc8519e656d189686e48f42f",
+    "topics/visible-flex-new-mechanism/scripts/r938_released_cartesian_sections_of_the_graded_sphere_and_the_official_weak_shape.py": "84e3f20f8c3714137c379a98c17160bdc926545c3664957a81f17376e9354953",
+    "topics/visible-flex-new-mechanism/scripts/r938_joint_cartesian_and_horizontal_layer_directions_on_a_graded_turn.py": "2d896fb1da2c6eabca7a49f1bb43534c83e67d785718a09462c3f6a058eccb29",
+    "topics/visible-flex-new-mechanism/scripts/r938_fit_three_horizontal_layer_families_to_the_complete_weak_initial_metric.py": "2c4603e339ec23bb4695bd0b5b0286b21dee2fa66c00b673a738656db80696bc"
+  },
+  "parent": {
+    "run": 46509300350,
+    "job": 142167987316,
+    "source": "92f264e6790cd7a5855de1d035fd1d23f334476b",
+    "artifact": 15422437212,
+    "bytes": 113042,
+    "sha256": "e4cd0a46379b2f6ecb796e7d1425a91ede59020ba20710bc050ef53f2b195f3f",
+    "identity": "R938-new-epsilon-over-4096-initial-metric-with-released-cross-sections-v1",
+    "coefficient_sha256": "dbe4cb9e827c4281f13fe87cc9d26d3392f2941d509ccf31ccf3453d529971a6",
+    "exclusive_ns": 466784648034
+  },
+  "layer_families": [
+    "nested",
+    "shear",
+    "yaw"
+  ],
+  "donor_factors": [
+    0,
+    0.35,
+    0.7,
+    1
+  ]
+}

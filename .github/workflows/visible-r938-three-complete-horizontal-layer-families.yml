@@ -1,0 +1,76 @@
+name: R938 complete layer shapes on the actual weak-reference sphere
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/request-r938-three-horizontal-layer-families-from-the-real-weak-sphere-20261130.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve-complete-sphere:
+    runs-on: ubuntu-latest
+    timeout-minutes: 59
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/request-r938-three-horizontal-layer-families-from-the-real-weak-sphere-20261130.json
+            /topics/visible-flex-new-mechanism/scripts/r938_joint_cartesian_derivatives_for_the_actual_disk_bend_and_return.py
+            /topics/visible-flex-new-mechanism/scripts/r938_true_meshes_and_fixed_reference_grams_for_the_bending_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r938_two_rigid_parities_for_the_labelled_material_amplitude.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_continuously_bent_marked_disk_and_the_complete_reference_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_transverse_reference_chart_and_the_full_turned_back_bending_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_two_quarter_witnesses_and_initial_mild_curvature.py
+            /topics/visible-flex-new-mechanism/scripts/r938_released_cartesian_fields_on_the_turned_back_scale_four_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_turned_back_closed_sphere_with_its_witnesses_and_released_lower_turn.py
+            /topics/visible-flex-new-mechanism/scripts/r938_widening_only_the_moving_turn_on_the_same_scale_four_reference.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_warm_cartesian_turned_back_sphere_with_resolved_ramp_and_two_quarter_constraints.py
+            /topics/visible-flex-new-mechanism/scripts/r938_one_weakly_bent_reference_and_its_polynomial_planar_velocity_fields.py
+            /topics/visible-flex-new-mechanism/scripts/r938_affine_and_section_shape_fields_on_the_new_weakly_bent_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_joint_full_cartesian_and_material_section_directions_on_the_weak_reference.py
+            /topics/visible-flex-new-mechanism/scripts/r938_solve_for_the_released_sections_of_the_new_weak_initial_bend.py
+            /topics/visible-flex-new-mechanism/scripts/r938_arclength_on_nested_turning_curves_and_the_complete_cartesian_second_jet.py
+            /topics/visible-flex-new-mechanism/scripts/r938_released_cartesian_sections_of_the_graded_sphere_and_the_official_weak_shape.py
+            /topics/visible-flex-new-mechanism/scripts/r938_joint_cartesian_and_horizontal_layer_directions_on_a_graded_turn.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_three_horizontal_layer_families_to_the_complete_weak_initial_metric.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read the physical inputs and common original reference
+        run: |
+          python - <<'PY'
+          import ast,hashlib,json
+          from pathlib import Path
+          path=Path('topics/visible-flex-new-mechanism/computations/request-r938-three-horizontal-layer-families-from-the-real-weak-sphere-20261130.json')
+          assert hashlib.sha256(path.read_bytes()).hexdigest()=='fbe4420222e6f75edbd9e934435d89bafe417fd5578e938f121941d88da071fe'
+          for name,digest in json.loads(path.read_bytes())['source_sha256'].items():
+              raw=Path(name).read_bytes()
+              assert hashlib.sha256(raw).hexdigest()==digest,name
+              ast.parse(raw,filename=name)
+          PY
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Receive the original weak-reference controls and measured peaks
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/artifacts/15422437212/zip > weak-donor.zip
+      - name: Fit three complete horizontal-layer families and released spatial controls
+        run: |
+          python 'topics/visible-flex-new-mechanism/scripts/r938_fit_three_horizontal_layer_families_to_the_complete_weak_initial_metric.py' 'topics/visible-flex-new-mechanism/computations/request-r938-three-horizontal-layer-families-from-the-real-weak-sphere-20261130.json' weak-donor.zip actual-layer-sphere
+      - name: Keep the attained fields and their real costs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r938-complete-weak-horizontal-layer-sphere-${{ github.run_id }}
+          path: actual-layer-sphere/
+          if-no-files-found: warn

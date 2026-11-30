@@ -26,7 +26,7 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 [H23真49](notes/2026-11-30-r935-actual-equatorial-gauss-transport-and-folded-shoulder-return.md)官档15412154533；[H24另一49](notes/2026-11-30-r935-actual-finite-spherical-twist-and-matched-material-return.md)官档15421020005。同原48但两独立实体，不能合步/平均异点误差。
 [H25](notes/2026-11-30-r935-six-actual-independent-cap-trials-on-the-forty-ninth-shell.md)0/6，仍H23真49。
 [H26真53](notes/2026-11-30-r935-actual-four-free-terminal-frame-steps-and-full-registered-shell.md) run46506957051真4/40，官档15420469364；费用/完整hash见note。独η.738491、κτ1.613903、球−.0600161、有限材料比.129347，三标距有理区间严格负但δE仍须嵌入/正则。全幅材料约.40候选因η>1.69/κτ>32拒。[H28逆Gauss切相](results/R935-recovering-the-tangent-phase-of-a-prescribed-Gauss-map.md)十源接此真53：法向相r=B+iC、闭环spin/向量期/真端债独列；宽S5肩只借被拒大幅试的两帽SE3，重建全肩，字面开尾二jet同体另测。H27由两个真49同点六迹另成体。
-[Gauss局部初领](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md)、[两帽独轴](results/R935-two-independently-placed-cap-axes-and-material-sliding-on-a-fixed-annulus.md)、[自由体速度](results/R935-six-body-velocities-on-a-registered-annulus-with-free-cap-poses.md)均保完整条件；理想ODE不替有限六迹。[两圈/真实腰帽弦](results/R935-the-exact-material-half-turn-discrepancy-of-two-parallel-cap-circles.md)已修原box装不下当前凸腰。全同g/reach/材料幅仍开。
+Gauss初领/两帽独轴/自由体速度完整范围沿open原结果；理想ODE不替有限六迹。[两圈/真实腰帽弦](results/R935-the-exact-material-half-turn-discrepancy-of-two-parallel-cap-circles.md)已修原box装不下当前凸腰。全同g/reach/材料幅仍开。
 
 [H27共同标签组合](results/R935-two-registered-equatorial-Gauss-shots-and-a-complete-spatial-field.md)已[实返真52](notes/2026-11-30-r935-three-updates-from-two-registered-gauss-fields.md)：run46511175521，3/19、772unit/201616848263ns，官档15423102728。独η.65045994/κτ1.569396/球−.06348672，有限材料/采样D=.10790278；.46物理步η.5788但κτ25.76而拒。H24只供方向，不叠其步，H26真53另支。
 
@@ -44,11 +44,11 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 ## R938：原λ4两U和另选的弱初g
 
 [原初球](results/R938-a-common-enclosing-ball-for-the-complete-initial-scale-four-sphere.md)给D0<2.682，624比较已付，目标reach.2682/材料幅.8046。
-[硬锁符号排除](results/R938-the-signed-curvature-at-the-earlier-hinge-boundary-of-the-scale-four-reference.md)仅排原λ4锁整转区的精确同g路径，不能扩成1e−6排除。
+原λ4硬锁符号排除沿open，仅限原整转区精确同g，非1e−6门。
 [完整U几何种](results/R938-a-complete-turned-back-bending-sphere-with-a-large-labelled-amplitude.md)原5/32幅≥.819、宽11/40半径/1/20入口的7/32幅>.813；解析嵌入不自动转给有限原函数。
-[U20](notes/2026-11-30-r938-twenty-real-updates-of-the-released-turned-back-sphere.md)官档15415966457、数组047e667b…，全g失败但大材料见证保留。
+原U20父官档15415966457/数组047e667b…，已完整登记。
 [两U多轮实际返回](notes/2026-11-30-r938-two-multisweep-returns-on-the-original-and-wider-turned-back-spheres.md)46505863929：原181/843，官档15421567111；末工作η.58177、独η.817197/κτ14.82674。宽202/848，官档15422021344；独η.935653/κτ2.49909，全观测κτ2.593768(t=.67)。原/宽费用数组独立，仍0全门。六源分别接真181/202，加局部Gauss/三协变Hessian、真坏点两半径邻域，释放见证共同运动和尾点；2训练/1试验/1新独网，原g不变。
-[弱初gε](results/R938-a-weak-initial-bend-with-one-direction-of-strain-on-the-complete-turned-back-sphere.md)是另选初Fε、ε1/4096，Dε<2.696、解析幅≥.824；新g仅du²余项。[截面刚性/有限原函数](results/R938-rigid-labelled-cross-sections-and-the-polynomial-velocity-on-the-weakly-bent-sphere.md)要求释放截面形状；P38/128Gauss同一位置六迹，binary另测。七源actual main92f264e…，不承接原λ4数组/步数。[嵌套转层/水平弧反标](results/R938-nested-turning-curves-preserve-the-entire-upper-cap-and-the-lower-material-witness.md)解析全嵌入、上盖exact、材料幅≥.824及独立δE；反标族marks会动，不能继承母族marks处exact metric，剩混/径误差由完整XYZ消。
+[弱初gε](results/R938-a-weak-initial-bend-with-one-direction-of-strain-on-the-complete-turned-back-sphere.md)是另选初Fε、ε1/4096，Dε<2.696、解析幅≥.824；新g仅du²余项。[截面刚性/有限原函数](results/R938-rigid-labelled-cross-sections-and-the-polynomial-velocity-on-the-weakly-bent-sphere.md)要求释放截面形状；P38/128Gauss同一位置六迹，binary另测。[弱g真153](notes/2026-11-30-r938-153-spatial-changes-and-an-independent-curvature-peak-on-the-weak-sphere.md)run46509300350/官档15422437212，153/612、466784648034ns，独η1.720237/κτ25.999562，0全门。[层剪切与二导](results/R938-uniform-shear-and-ramp-independent-second-derivatives-on-the-weak-sphere.md)八源接真153，nested/shear/真实旋层三种加donor修正/全XYZ；原λ4谱系独立。[嵌套转层/水平弧反标](results/R938-nested-turning-curves-preserve-the-entire-upper-cap-and-the-lower-material-witness.md)解析全嵌入、上盖exact、材料幅≥.824及独立δE；反标族marks会动，不能继承母族marks处exact metric，剩混/径误差由完整XYZ消。
 
 [闭体单谐/固定物质生成元刚性](results/R940B-one-temporal-Fourier-harmonic-on-a-closed-isometric-surface.md)已证，任意闭定向拓扑；不排非交换变率/非线性复合，也不授有限误差数值隙。
 
