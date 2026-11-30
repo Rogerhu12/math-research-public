@@ -1,4 +1,4 @@
-name: Held10 full position norm and fixed rim metric on the exact joined protected disk
+name: Held10 exact Fourier length of the complete actual physical cut
 on:
   push:
     branches: [main]
@@ -8,7 +8,7 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: held10-605683e0-r052-joined-norm-077571875
+  group: held10-605683e0-r052-physical-length-077571875
   cancel-in-progress: false
 jobs:
   continuous-cap:
@@ -33,34 +33,23 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
-          run-id: 46421846673
-          artifact-ids: '15379292858'
-          path: ${{ runner.temp }}/joint
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
           run-id: 46425741409
           artifact-ids: '15380468418'
           path: ${{ runner.temp }}/tensor
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
-          run-id: 46429711437
-          artifact-ids: '15382943094'
-          path: ${{ runner.temp }}/joined
-      - name: Certify the full position vector norm and the prescribed rim metric
+      - name: Integrate the exact Fourier moments of the squared normalized cut velocity
         run: |
           python -m pip install numpy==2.3.5 scipy==1.16.3 mpmath==1.3.0
           python - <<'PY'
-          import os,sys,subprocess
+          import hashlib,os,sys,subprocess
           from pathlib import Path
           t=Path(os.environ["RUNNER_TEMP"]);d=Path(os.environ["DIR"])
-          one=lambda root,name:next((t/root).rglob(name))
-          subprocess.run([sys.executable,d/"regular_tensor_position.py","--config",d/"regular_cap_r052_w030.json","--tensor",one("tensor","protected-tensor.npz"),"--field",one("joint","cap-field.npz"),"--basis",one("joined","cartesian-cap-basis.npz"),"--certificate",one("joined","continuous-cartesian-cap.json"),"--out",t/"complete-radius.json"],check=True)
+          f,=(t/"tensor").rglob("protected-tensor.npz")
+          assert hashlib.sha256(f.read_bytes()).hexdigest()=="f105e343850c2ee0c1dc4a17036dd2d6ef32d373f4225fafcb4609c960b0b451"
+          subprocess.run([sys.executable,d/"regular_cut_arclength.py","--config",d/"regular_cap_r052_w030.json","--tensor",f,"--out",t/"complete-cut-length.json"],check=True)
           PY
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: held10-true-norm-of-protected-r052-cap-${{ github.run_id }}
-          path: ${{ runner.temp }}/complete-radius.json
+          name: held10-physical-full-cut-length-${{ github.run_id }}
+          path: ${{ runner.temp }}/complete-cut-length.json
           retention-days: 10
