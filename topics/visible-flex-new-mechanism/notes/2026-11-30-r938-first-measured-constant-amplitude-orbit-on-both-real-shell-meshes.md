@@ -1,0 +1,10 @@
+# R938. The first positive-constant-amplitude orbit measurement on both complete physical meshes
+
+Public [run 46352953237](https://github.com/Rogerhu12/math-research-public/actions/runs/46352953237) used commit 28d181b1167c3b94f6f736fe7d7ee46bfc73d1ba and completed at 04:25:13 UTC on 30 November 2026. The complete archive 15346683223 is 569590 bytes, SHA-256 795c5021760659df951d400b9a45c816979e8a70aca2ed88ca1ad65ca447a418. The source is the declared fully inserted initial buffered Cartesian shell at phase zero, with its positive amplitude .08 at both ends of the new history. Each rotated moving vertex was tested against the entire reference triangle mesh, with both the attaining integer barycentric address and a strict rounding allowance. The endpoint stores the original and new spatial-coordinate identities and both complete meshes.
+
+| Mesh | Swept PL to base PL lower | Swept PL to base PL upper | Reference PL diameter interval | Swept distance / diameter lower |
+|---|---:|---:|---:|---:|
+| First | $18435089/16777216$ | $1244379041/402653184$ | $[74220399/16777216,18555101/4194304]$ | $18435089/74220404$ |
+| Independent | $9202557/8388608$ | $1995879779/805306368$ | $[19066051/4194304,76264209/16777216]$ | $876434/3631629$ |
+
+The independent ratio lower bound is about .241, with an attained absolute separation greater than 1.09. The diameter on this mesh exceeds 4.54. The conditional 3.99 smooth diameter estimate requires the actual uniform Gram premise and cannot be assigned to this initial shape. Both recorded lower bounds are below .3. The upper bounds are for the directed swept PL source against the complete base PL target. The recorded intervals permit values on either side of .3 after division by the corresponding reference diameter. Smooth qualification would additionally require approximation bounds for the source and target images and all the original material and reach checks. The attained source, face and diameter addresses can be used as fixed labels in a subsequent signed proposal; each proposed shape requires a new whole-target comparison.
