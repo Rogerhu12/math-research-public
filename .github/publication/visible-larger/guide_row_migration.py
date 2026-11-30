@@ -205,6 +205,7 @@ def install_guide_rows(repo,item,head,when,p):
         actual_pull_head=head,actual_pull_utc=when,baseline=spec["baseline"],identities=spec["table"],
         decoder=decoder,decoder_dependencies=spec.get("decoder_dependencies",[]),count=len(restored),original_bytes=sum(r[3] for r in restored),
         columnar_bytes=sum(r[6] for r in restored),complete_original_rows=sum(r[7] for r in restored),
+        declared_count_unit=spec.get("count_unit","complete rows in the explicitly declared original tables"),
         gross_saved_bytes=spec["expected_gross_bytes"],all_original_bytes_equal_after_independent_python_restore=True,
         restored_identity_rows_sha256=p.sha((json.dumps(restored,separators=(",",":"))+"\n").encode()),
         complete_changed_non_markdown_paths=len(changed),complete_new_blobs_scanned=len(scanned),
