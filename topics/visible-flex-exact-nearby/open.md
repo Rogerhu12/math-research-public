@@ -164,7 +164,7 @@ R175旧双末端已收；R183旧128共真root正33/负32虽全收，两组upper 
 
 R151/R159真实(1−t)支/两pin局部族，R178去旧端A3门；R185消末端退出，R195保原94步/Nash选择扩cap付全频hybrid cut<7.82e−8/高窗/真Z<5.70e−10。仅原s=0剩body≤8e−4退出，t1未付，s>0不自动继承。R184/R186三强小值仅trial，真tangent区间含0。R189实际误差E<4.966e−9t/总弱root<1.604e−8t；R202四真cut双sign A0<5.82411e−10未授旧门。新全r双端mean与1–12低波三组首发，body余高另付。
 
-ASQ28原whole1.1994e259/false保；R177unitdisk全收finite77.317404711/whole86.284148259 false，R187/R188换费45.302240630仍false。R188两high+∞<2.633882607；R187任意preJ8.553825，R199真physical≥12/24/40/64费4.451603/4.083652/4.030121/4.028063。新fixed-lag正交接收在审；完整mean/positive/nonlocal/∞反馈不混费。
+ASQ28原whole1.1994e259/false保；R177unitdisk全收finite77.317404711/whole86.284148259 false，R187/R188换费45.302240630仍false。R188两high+∞<2.633882607；R187任意preJ8.553825，R199真physical≥12/24/40/64费4.451603/4.083652/4.030121/4.028063。R203同一真P97全支撑费4.394308，新fixed-lag正交接收首发；完整mean/positive/nonlocal/∞反馈不混费。
 
 平极R152/R153/R157/R160/R163已付形式/三阶/四周期/主下阶；R167/R173真非线性极帽，R176任意小Hs单incoming真mixed半球/固定metric/mean/C²；R180只在两bank先匹配后消剩余腰mean。R172仅d4静参考reach；R181q与预补k主散射重复，R190真flux给单图|a|=(Φ′)^2，不授多图逆。R192d6/d8真静参考reach/D>.0354/.0449及五独立径向支集已付，非控制逆。镜像有限cap在核，非零bank+共同静开片+有限可见振幅仍待。
 

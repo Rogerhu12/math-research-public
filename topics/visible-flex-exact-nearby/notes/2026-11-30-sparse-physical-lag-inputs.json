@@ -1,0 +1,46 @@
+{
+  "kind": "genuine_sparse_original_columns_and_signed_physical_lag_joint_v1",
+  "source_sha256": "2d46ef0561d1efc608063889a894f9629fa398026c7e7c9371ff56c1e7cf12ee",
+  "source_path": "topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_sparse_physical_lag_reception.py",
+  "contract_sha256": "0d1d8c075083a1f8cc6912cc1297a3d42e4d51914f765af808154c56279fad64",
+  "original_322_input_closure": "d85c0d55f82e50d9f061756a4d132db6780992654f3c01fbf5ae9a03657c44df",
+  "original_R177_manifest_sha256": "84bb749ed2efa5a4bf585f0d87af0f107170b634ab4caee8cda8d2555d7bd762",
+  "original_source_inputs": 112,
+  "natural_low": [
+    97,
+    1023
+  ],
+  "native_original_direct_inputs": [
+    97,
+    2240
+  ],
+  "old_finite_alpha_support": [
+    97,
+    4288
+  ],
+  "real_grid": 8192,
+  "radial_slabs": 16,
+  "physical_lags": [
+    -128,
+    128
+  ],
+  "physical_cutoffs": [
+    12,
+    24,
+    32,
+    40,
+    48,
+    64
+  ],
+  "threshold_denominators": [
+    256,
+    128,
+    64,
+    32,
+    16
+  ],
+  "full_analytic_remainder": true,
+  "original_scientific_norm_targets_recomputed": 0,
+  "unrestricted_final_projected_WPL_gain": "4.394308",
+  "original_glw_whole_actual_sha256": "034c7d25da0149f16dd5270d4daf1a3a11c052976b2bc2e3427fdddf851ea260"
+}

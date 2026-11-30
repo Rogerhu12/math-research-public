@@ -265,3 +265,5 @@
 - [R192：多绕真静参考与全局reach](results/R192-extra-winding-arithmetic-spheres-with-strict-reach.md)：d6/8全512区间与无穷极尾、全两点normal quotient；D<13.81/6.90、reach≥.49/.31，五光程支集独立不等于response独立。
 
 - [R193：实际四访角Jacobian的均匀差](results/R193-uniform-four-site-angular-jacobian-gap.md)：真实R176 cap第一变分与完整射线ODE、2048有向区间；d6/8小ε gap>.05ε/.02ε，不能替代全两bank控制和有限可见族。
+
+- [R203：全支撑physical pre-J到真P97 WPL费<4.394308](results/R203-unrestricted-projected-physical-pre-J-receiver.md)：同一adjoint的强norm与54个真实high-tail约束，精确平方≤48274856501/2500000000；不改原圈/投影顺序，普通mean和其他列独立。
