@@ -257,3 +257,8 @@
 ### R1082：原 conductor-p² torus 的全角及真实增广首项（2026-11-30）
 
 每个真实 tame ζ 的整个 p-仿射纤维严格满足 Σ_k h_{ζ,k}=−h_z。故完整 signed 积分的非平凡 tame 常数全消，0角保精确 finite-log，±1 两整槽消，余 j=2,…,p−1 是 D_j(c)Σζ^j k h 的完整和。原 C_p 群环元素 B_j 的增广整为0，B_j(ξ)/(ξ−1) modϖ恰读该第一矩；没有 Gauss 分母或逐父自由插值。全 PGL₂ 与 connected deck 的角别名明确区分。 [完整证明](../results/R1082-actual-toric-augmentation-and-full-angle-moments.md)。
+
+
+### R1082：完整标记 ray 的整平方递推（2026-11-30）
+
+逐真实 primitive/非primitive边计数给完整 ℓ²-Hecke 三项，保 φ_(ℓ⁻¹)、φ_ℓ、ℓ^n(−b/ℓ)、ℓ^(2n+1)和全部stab。原radial模p本征关系由whole lattice Θ⊂p传给Θ/p；a=d m²精确返至A_d(φ_m)，无Hecke值或class数分母。规范s_v(d)=s_v(a)/m保同有向local embedding，各有限根取向分列；bad令每条已付物理ray的全部系数为零，p整除指标另由零锥和旧全theta处理。尚未给该完整series非零。 [完整证明](../results/R1082-integral-square-recursion-on-complete-marked-rays.md)。
