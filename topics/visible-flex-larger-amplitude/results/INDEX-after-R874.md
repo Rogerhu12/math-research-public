@@ -275,3 +275,5 @@
 - [R1126](R1126-a-held-thick-spherical-cone-torus-and-the-full-period-nonlinear-characteristic-return.md)：真R=2宏闭torus全强几何/开握/E3；一角metric及实际第二deck/mixed尚欠，整cut两真速度只近相。
 
 - [R1129](results/R1129-exact-nonlinear-shooting-of-the-entire-marked-return-and-an-embedded-macroscopic-ring-of-controlled-cells.md): 整函数非线性终端与真闭宏环付清；同g0^N全Gram O_b(1/N)但归一厚度≤C_b/N，不冒大N达标。
+
+- [R1132](results/R1132-opposite-shoulder-bends-restore-the-whole-area-and-every-radial-length-while-an-oblique-cap-chord-excludes-the-prescribed-poses.md): 真双腿同体付整面积/每径Gram与厚宏几何；异角帽点6.60>6.426严格排规定末姿，改真实纵降继续。
