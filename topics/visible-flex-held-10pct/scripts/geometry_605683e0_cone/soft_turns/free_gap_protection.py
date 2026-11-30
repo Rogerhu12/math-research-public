@@ -79,14 +79,14 @@ def stage(a):
     if not np.isfinite(g) or r["peak"]!=design["peak"]:raise ValueError("Invalid physical support or meridian")
     if r.get("complement_core_anchor")!=design.get("complement_core_anchor"):
         raise ValueError("Incompatible angular material anchor")
-    broad.GROWTH=r["support_gap_lambda_derivative"];broad.TRANSITION=r["broad_outer_transition"]
+    broad.GROWTH=r["support_gap_lambda_derivative"];broad.TRANSITION=r["broad_outer_transition"]+dr.get("selected_transition_rate",0.)*(a.lam-r["protection_homotopy"])
     broad.HALFWIDTH=r["material_halfwidth"]+dr.get("selected_width_rate",0.)*(a.lam-r["protection_homotopy"])
     broad.K=r["target_curvature"]+dr.get("selected_curvature_rate",0.)*(a.lam-r["protection_homotopy"])
     if "complement_core_anchor" in r:
         from broad_complement_basis import install
         install(r["complement_core_anchor"])
     angle=r["intermediate_cone_angle"]+dr.get("selected_angle_rate",0.)*(a.lam-r["protection_homotopy"])
-    a.new_physical_profile=("selected_angle_rate" in dr)
+    a.new_physical_profile=(angle!=r["intermediate_cone_angle"])
     class Actual(PlateauTurns):
         intermediate_angle=angle
     def connect(l,mu,controls):
@@ -103,13 +103,13 @@ def stage(a):
          keep_reference=True)
     out=read(a.out)
     if (out["frozen_core_gap"]!=g or out["peak"]!=design["peak"] or out["intermediate_cone_angle"]!=angle
-        or out["material_halfwidth"]!=broad.HALFWIDTH or out["target_curvature"]!=broad.K or not out["fixed"]
+        or out["broad_outer_transition"]!=broad.TRANSITION or out["material_halfwidth"]!=broad.HALFWIDTH or out["target_curvature"]!=broad.K or not out["fixed"]
         or out["protection_homotopy"]!=a.lam or abs(out["axis_support_gap"]-g)>2e-11
         or out["support_gap_q_derivative"]!=0.):raise ValueError("Physical field readback disagrees")
     out.update(gap_continuation_source=digest(__file__),previous_complete_field=r["raw_sha256"],
                support_path_derivative=dr["selected_rate"],meridian_angle_path_derivative=dr.get("selected_angle_rate",0.),
                new_physical_meridian_in_design=a.new_physical_profile,material_width_derivative=dr.get("selected_width_rate",0.),
-               exact_curvature_derivative=dr.get("selected_curvature_rate",0.),parameter_normalization="physical-curvature",
+               exact_curvature_derivative=dr.get("selected_curvature_rate",0.),outer_transition_derivative=dr.get("selected_transition_rate",0.),parameter_normalization="physical-curvature",
                full_protection_refinement=False)
     write(a.out/"summary.json",out);(a.out/"controlled-ready").write_text(out["raw_sha256"]+"\n")
     print(json.dumps({"true_controlled_gap":dict(l=a.lam,g=g,rms=out["rms"],metric=out["audit"]["metric_l1"],

@@ -18,10 +18,10 @@ from solve import digest,model,setup,write
 import turn_profile
 
 
-def native(source,seed,lam,gap=None,angle=None,width=None,curvature=None):
+def native(source,seed,lam,gap=None,angle=None,width=None,curvature=None,transition=None):
     r,x,y,p,sc,s,poly=warm.read(seed)
     if not r["fixed"] or "frozen_core_gap" not in r:raise ValueError("Require the truly fixed physical gap seed")
-    broad.GROWTH=r["support_gap_lambda_derivative"];broad.TRANSITION=r["broad_outer_transition"]
+    broad.GROWTH=r["support_gap_lambda_derivative"];broad.TRANSITION=r["broad_outer_transition"] if transition is None else float(transition)
     broad.HALFWIDTH=r["material_halfwidth"] if width is None else float(width)
     broad.K=r["target_curvature"] if curvature is None else float(curvature)
     if "complement_core_anchor" in r:
