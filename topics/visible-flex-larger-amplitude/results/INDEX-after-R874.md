@@ -385,3 +385,5 @@
 - [R1185](R1185-the-original-full-domain-interval-run-certifies-the-R1180-tenth-diameter-tube.md)：原149全域全时.917 tube真证与.930焦点反例；同场混合Gram和具体正η未付。
 
 - [R1186](R1186-finite-free-graph-caps-close-through-the-periodic-waist-at-a-tenth-diameter-normal-tube-with-all-angular-lengths.md)：真实有限帽与整周期腰同场全.94管/宏比值/全纬行，核心径差>.61仍欠；完整六jet源同刊。
+
+- [R1181](R1181-a-closed-two-speed-spatial-elliptic-return-and-the-curvature-cost-of-its-finite-clock.md)：全五图空间ellipse回程，真实mixed>.31/κ>1.045排该钟.1D管。

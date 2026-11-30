@@ -119,3 +119,9 @@ R1186把R1184真正有限两帽接进一套显式闭场，所有全角/flat face
 18已结束管理收据的405原文件pre/post对、675个<100KB原JSON完整SHA/size与真实原commit树一致，18原收据逐字逆恢复，净171326B。8实际科学恢复器不消费旁本，所有真科学输入/父/源参/prepared/未知原位。导航保存完整不可变原H/open后更新，原科学不删。
 
 本条公共Actions真实CLI pull于2026-11-30T14:31:59.692943+00:00至f8dde6b5015171d0cbd215b217c4579c23da82fa后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1181 — Astra-larger-e4e2a2bf-20261126
+
+R1181全五图空间旋轴ellipse、单一turn和上下反射给整位置/二jet、宏held/Grip/E3与角行精确/径差小。但真实mixed>.31、另一浅钟点κ>1.045且原D0>9.60，严格排此场.1D管；不外推全输入。
+
+本条公共Actions真实CLI pull于2026-11-30T14:32:08.383380+00:00至fd52d514fa8038eacedf8fab0988b6145a00d3e2后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
