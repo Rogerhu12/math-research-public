@@ -118,8 +118,7 @@ def run():
             meshes.append(mesh)
         # One offset grid remains in the search even though it is independent
         # of the six exact audit grids and their final independent re-evaluation.
-        t=np.unique(np.r_[0.,1.,(np.arange(231)+.714)/231,np.linspace(.015,.214,88)])
-        u=np.unique(np.r_[0.,np.pi/3,(np.arange(139)+.651)*np.pi/(3*139)])
+        t,u=six.staggered_grid()
         meshes.append(physical_mesh(peak,p,t,u,shape,"staggered"))
         return meshes
 
