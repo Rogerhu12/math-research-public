@@ -15,8 +15,8 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 06:57执行端短暂恢复，旧worktree/scratch已丢失；根重新两库partial clone blob:none/单main/depth1024/cone+sparse-index，checkout后实际pull --rebase成功。07:01:12是两条成功回执的接收UTC；四README原生blob均未变。新目录/dev/shm/rank2-public-worktree-20261130-0657、rank2-private-worktree-20261130-0657；未建旧workspace链接，旧脚本不可假定仍在。随后执行端再次断连，07:01:50真实两pull均报No usable execution environment；仅依根8暂API小文本备份，不计pull，恢复即两库实际补拉并核README。后续pull不截短浅历史；令牌不落文件。
 
-API读取（非pull）：公开 51fc355a06135d8fc4c0ad1ea41c2f5d4714cb57；私库 87f983eccf378bdfcff1ffaad3f7a6c16bd3f9e1；2026-11-30 09:34:37 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 09:34:36 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 61cf4aeafd4c502a5285877154cc2956ec7d4178；私库 93e1c65e91a3b97adf316f74e6fe67581fe06e2a；2026-11-30 09:35:26 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 09:35:25 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## E137：原点首Kummer、Miller与完整角
 
@@ -51,3 +51,6 @@ API读取（非pull）：公开 51fc355a06135d8fc4c0ad1ea41c2f5d4714cb57；私�
 
 
 [真低极Hecke窗](results/R1084-actual-low-pole-hecke-window.md)：H⁰O(sSS)_m=0(0≤s<p)，仅取good/U389本征，q系数归一后389-depletion的du′=f^[389]全纯，低于p极阶迫常数矛盾。首Igusa ζ给Vη=(η/ζ)^pζ、CVη=η，Vf真双极。simple residue块排SS E[p]；0→O→F_*O((r−1)SS)→B_r→0及H¹O_m维1给整个H⁰Ω(rSS)_m=〈f,Vf〉(2≤r≤p)，含广义向量，不声称变q层重数一。
+
+
+[原Hasse真Cartier返回](results/R1084-actual-hasse-cartier-predecessor-return.md)：L的q系数2Σ_(d|n,p∤d)d⁻¹满足Lpn=Ln，S_L=L^p−L下方且C(S_Lζ)=0；每真箭K_i^p−K_i=d_i*S_L−S_L，故C(K_iζ)=K_iζ。于是对真实meromorphic η有Cℛq(Vη)=ℛq(η)。ℛq(Vf)至多三极，真投〈f,Vf〉后矩阵[[c,bq],[0,c]]，det c²单位。尚需原完整Pic输入及非零回接。

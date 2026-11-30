@@ -587,3 +587,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1084：固定真Hecke块的全部低极函数与二维微分窗**：0≤s<p时H⁰O(sSS)_m=0，经good/U389和真N-depletion证明，不用Tp稳定。原Igusa V给CVf=f、Vf至多双极；simple residue排SS E[p]与精确Frobenius sheaf序列给H⁰Ω(rSS)_m=〈f,Vf〉对2≤r≤p成立，包含所有广义向量。该真实定义域尚不保证原完整Pic输入非零。 [完整证明](results/R1084-actual-low-pole-hecke-window.md)。
+
+
+**R1084：原Hasse算子对Cartier前驱的实际返回与真二维可逆性**：原Lpn=Ln使C((L^p−L)ζ)=0；各真K_i满足C(K_iζ)=K_iζ，逐箭得Cℛq(Vη)=ℛqη。ℛq(Vf)的真实极≤3，投到已证整个〈f,Vf〉窗后矩阵[[c,bq],[0,c]]，det=c²单位；没有从holomorphic矩阵擅推有极输入，也未付款原完整Pic读数。 [完整证明](results/R1084-actual-hasse-cartier-predecessor-return.md)。
