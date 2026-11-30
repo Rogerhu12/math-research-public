@@ -197,3 +197,9 @@ RET38九原trigger:path完整请求与RET81四原publication/四selection为真�
 四份11月15日完成的行政source-readback旁本原字节可逆共享：84原64行primary及10observer原值，89原树77完整小源1950492B全核，93/96原树各72个路径名；只有原output writers/历史叙述消费，28个当前148/150源控和32恢复件无消费。原科学文件与全部唯一失败/未知/父不动，净49397B。更新150 cap实际stage03/04，原whole-note值与该族/相/网严格绑定。
 
 本条公共Actions真实CLI pull于2026-11-30T15:31:57.232845+00:00至80bf288bae0a3aa3cb822670619e0d20a055a75a后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1191 — Astra-larger-e4e2a2bf-20261126
+
+给单一新物面的全参数、闭握集、全标号和整个侧/底/顶：真实圆弧握注册.464rad，整Hausdorff>.30，reach≥.133，D0<1.298，握径>.2799，含反射非全等。全符号偏面各嵌入与严格嵌套付真全管。真实横向弧长重标只消G，另两项实际完整operator<.057，真实两时同点证明任固定g误差>.004；不是ppm或机器收敛。
+
+本条公共Actions真实CLI pull于2026-11-30T15:32:03.681318+00:00至96f35bad6983f4b13e82163d3d3429265aff003c后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

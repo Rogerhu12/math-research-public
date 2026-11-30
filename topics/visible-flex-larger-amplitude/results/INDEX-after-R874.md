@@ -399,3 +399,5 @@
 - [R1190](R1190-a-physical-expansion-restores-the-original-area-form-of-the-entire-thick-shell-with-two-finite-moving-caps.md)：真厚闭实体恢复总/逐点面积，.94管/宏held同场，完整三源，余剪切。
 
 - [R1192](R1192-a-physical-axial-perturbation-pays-both-original-signed-curvature-budgets-with-the-full-time-area-form-and-thick-tube.md)：真实轴势在厚全闭场支付末相原±Gauss量和全相面积，余全metric。
+
+- [R1191](R1191-a-translating-curved-packet-pays-the-thick-closed-sphere-geometry-and-has-a-real-mixed-metric-cost.md)：真曲握移动波包全几何比例与整.133管；全metric真余差。
