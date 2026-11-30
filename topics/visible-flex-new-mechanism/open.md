@@ -85,3 +85,7 @@ R875/R882/R886/R899/R905、R927完整中央/trim传播、R915完整R910高度指
 ### R938 只能外域见证；材料高度与同源法向继续筛（2026-11-30）
 
 首4D真核已将内支53胞/27叶全域排尽，外支仍有6333个严格过所选硬条件的盒和72069未访盒。[内支推论](results/R938-a-macroscopic-witness-must-be-outside-the-opposing-body.md)及[真实最短线高度证明](results/R938-a-one-point-zero-five-height-cap-from-nearly-minimizing-meridians.md)已完整刊：README逐项1e−6对应算子2e−6，全相−2.35<z<1.05。新核恢复原剩域，增加同一φ/ξ两端弦长≤3.750004，以及同一个源内心W−τn至静内心整圈/对跖高盘均方的直径约束。旧排除不重核；剩余或未访仍不能冒空集。只以真正合材料条件的W造新空间片。
+
+### R940B 释放真实硬端外的两折弯量（2026-11-30）
+
+[真实两符号障碍](results/R940B-the-two-terminal-fold-signs-in-the-accepted-upper-cap.md)排除仍冻结两正上翼幅的续类，范围是该Cauchy数据；固定材料/H本身容许改变它们。[整圈强制第二形式](results/R940B-the-second-form-forced-by-a-complete-spatial-latitude.md)给横向两迹及完整reach必要门，不能单圈冒全解。新实际包先在原width .025末态重构五种完整两帽输入，再以32个真位置场联合邻圈位移与速度/加速度积分，在六网至127角及原坏点上测真度量/曲率，球距已消去整个2π时间但仍只有限空间点。继续真实全壳改形，禁续冻结已排上翼。

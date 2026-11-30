@@ -1,0 +1,56 @@
+name: R940B released upper face and adjacent complete Frenet rings on the restored S bend
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_actual_folded_end_caps_and_independent_tube_shoulder_traces.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_forced_transverse_Frenet_ring_fields.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_coupled_ring_velocities_and_accelerations_on_true_Cartesian_steps.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_complete_Frenet_sleeve_on_the_retained_spatial_repair.py'
+      - '.github/workflows/visible-r940b-complete-periodic-Frenet-fields-and-true-physical-steps.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  large-rounded-shell:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the numerical geometry runtime
+        run: >-
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Receive the actual broadened curvature repair and frozen material
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-parent-broadened"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15377855742/zip" -o "$p/parent.zip"
+          echo 'aae088213215954686593d5d6496a0451d693c0e10f859c8a2693e5debaacb63  parent.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/parent.zip" -d "$p"
+      - name: Fit the true transverse ring velocities and accelerations with full spatial checks
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r940b_complete_Frenet_sleeve_on_the_retained_spatial_repair.py "$RUNNER_TEMP/r940b-parent-broadened" "$RUNNER_TEMP/r940b-frenet" --run 46416643913 --artifact 15377855742
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: r940b-complete-transverse-ring-Cartesian-state
+          path: ${{ runner.temp }}/r940b-frenet
+          if-no-files-found: warn
+          retention-days: 7
