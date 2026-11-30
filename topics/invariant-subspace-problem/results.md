@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **完整原相邻jet／P14、H9及D分歧的两整分支** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-P14-H9-unit-normal-head-and-D-cusp-original-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-P14-H9-unit-normal-head-and-D-cusp-original-model.md)。ED全误差付法向2×2头，差值对Bézout给κjet·Ddet；真实D子式理想精确，分歧面二三jet行列式为旧单位。两面与nil均保，未声称排空。数学0。
+
 - **完整原低次组合／N2与EB的χ二次及非恒零必要曲线** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-actual-Nsecond-Bmean-quadratic-chi-and-nonzero-base-norm-curve.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-actual-Nsecond-Bmean-quadratic-chi-and-nonzero-base-norm-curve.md)。真N2带N(T1)，全部ε/ζ/Δ/f费用返原；固定四维伴随与S分母给普通H，完整有理点及mod7只证非恒零。数学0；保全15与物理开部，未闭一般3+2。
 
 - **一般原图首一呈示／χ四次与完整十五来源** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-general-monic-chi-quartic-and-actual-fifteen-source-finite-four-presentation.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-general-monic-chi-quartic-and-actual-fifteen-source-finite-four-presentation.md)。已付J0恢复D，两个真实B行四次头普通组合成首一M4；保全部低源误差及15×4列。自由4/8只属构造环境，额外原开部按逐纤维范围；数学0，一般3+2未闭。
