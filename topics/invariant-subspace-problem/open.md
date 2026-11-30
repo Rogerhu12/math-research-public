@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-HB-true-B23-monic-b-4051-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-whole-Jzero-FIRST-4052-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -21,7 +21,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 当前依次处理：
 
 1. rankH4 unit211余cross/nil与QE非零；光滑(1,4)原e3/e4闭，e2原R0/∞、HA整面、HB/HC交闭。HB且τgB0已有Λ/α/(2b±1)/标记S，4037 A/C四位置与4041有序RZ真K运输沿用。新增[4051真B二三jet、首一权重二次和完整位置来源模型](results/R150-appendix-unit211-single-B-zero-mean-true-second-third-jets-monic-weight-quadratic-and-complete-position-source-model.md)：真germ支付σA，θA=−czl/σA、t=cTpos、f=c²zTpos/2并保真实fhat−f=−c²EG/2；真DB=H(T)(T−B)[L1(T−B)+L0]+全Hermite余式，P2给纯位置EP2及L0单位。P3给qb=b²−(1/2+3lhL0/α²)b+3lhL1/(2α³)，与第二三jet的真K曲率N3普通双向，保EN/E2/qb全误差；只付L1−2bαL0，L1/各f头不反。全16P+11N+CB+4mean+EZ=33源按同qb普通呈示66列，尚未消元；保amplitude/实际尺度与原支撑，未倒b范数/未称局部化平坦或HBx0空。三邻u0分歧4050 actual只有eta16，纯支撑/ell/四源/30/Sy960/普通尾全冻；转新真P13/H8含r4²与共同尺度，不重开3971/3988及4049尾。
-2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5/4+1及3+2 p0/t0/v=p/Γ0已闭，原p/t/v−p/Γ付、Δ入I。新增[4048整χ0/C54全部字段与原重数普通排除](notes/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-C54-all-fields-original-multiplicities-ordinary-exclusion.md)及[完整4046实返](notes/2026-11-30-chi0-whole-C54-all-fields-FIRST-metadata-8542.json)：唯一16.061615353s/exit0/RSS67220KiB/66数学记录，全4因子(deg,m)=(1,12),(2,5),(3,1),(29,1)，各31模数余商、全8源与真15二变量DEN/RAW/Quad。e=2,2,0,0，原m有限差幂与全产品DAG得E34/Fopen1；最终Σ(K26 Ai+Bacc Oi)di RAWi=K26 S^34，640节点13规则，整χ0闭，χ在一般原3+2付。未借4043xunit筛任何因子；χ0局部J0/x不升一般单位。4047独立J0x0纯闭，仅整J0面x付；整J0全15/固定8新输入续，物理Sphys和字面Sphys·J3·numV不变，纯x仅剥Sphys·J3不加x。一般3+2与其他分拆仍开，旧冻结尾不动。
+2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5/4+1及3+2 p0/t0/v=p/Γ0/χ0闭，原p/t/v−p/Γ/χ付、Δ入I。4048全C54因子原m与真二变量DEN普通排除见[完整结果](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-C54-all-fields-original-multiplicities-ordinary-exclusion.md)；4047 J0x0仅付J0面x。现[4052整J0全15真原源/固定8/QQ(x)[D] FIRST](notes/R150-unit32-entire-Jzero-full15-fixed8-QxD-original-ordinary-first-input.md)，根全文审source293ace3d265bdb1322a79104ce4971af23aafb41/32974B/933行及inputfda1a2e19c8500d3fb966636124afe5d2bf7770b/18328B/728行。物理分母仅cyBR2(3x−2)，完整奇jet与t²=VJ自由两基；15源及真NUMDEN全成、七零/15odd返，PB1真头−12cA、EB头−2c只核恒等不换源。八序[3,4,7,8,9,12,13,14]全扫，唯一S^deg(gD)，S=Sphys·J3·numV；所有泛域分母清回原标签/RAW/Quad，纯x仅剥Sphys·J3，x纤维/原m全保。120s1GiB外135含全部，0预执行；当前无本次gcd/覆盖/整J0闭断言。一般3+2继续不倒未知头的真PB/PB1/EB消V组合，其余冻结尾不动。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
 全部 ess$T_3\le3$ 已给 matched Bell 零；原 $W_\pm$ 上确有 Cat3 真临界点，不能把 Cat3 整层判空。Bell 非零只可能在 V≠0 且 ess4/5/6。原两原子开集的例外和有限32全参数模型仍按原范围，不能先删 $D=0$ 或合流。

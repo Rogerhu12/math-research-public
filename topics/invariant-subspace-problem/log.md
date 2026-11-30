@@ -117,3 +117,9 @@
 - 在当前HBx0真K图，DB=(QC−QA)/z−U/UB，真分母z kAB kRC已付。DB=H(T)(T−B)[L1(T−B)+L0]+完整余式，E2*=2PB L0+A0及原A值给纯位置EP2。真实最高三jet准确P3=(3+6hbα)E2*+2(1−b)α³qb+6hεP(L1−2bαL0)+全RΦ差，qb首一且系数纯位置，未反L1。
 - 根以完整cross-polar BN(e,X)=(2b+1)J(X)+bf XB−bφ(X)/2独核式44。真曲率χB=QB''(B)/α、ηB=α/(hF(B))均由固定K/旧差付款；完整第二三jet与qb,N3普通双向且EN/E2及ζ/余式全保。两f头可整零不反；2b−1只在当前图付款给L1−2bαL0。
 - 实际四列/零列与原m,ρ幅度定义全保；16P+11N+CB+4mean+EZ共33源，首一qb的完整b²/b³/b⁴差给66列呈示。未计算秩/未执行/未声称成员或图空；未将反b等原支撑变成范数逆或全局平坦性。当前继续b=−1真mean/trace与同K四位置全部相容。
+
+2026-11-30 20:58 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4052整J0 NEW FIRST source293ace3d265bdb1322a79104ce4971af23aafb41，32974B/933行，SHA256 6acdfec672ccce8878ebee362202a10588f6c49e0a74af3a908213648ce13bdc；inputfda1a2e19c8500d3fb966636124afe5d2bf7770b，18328B/728行，SHA256 47a1457c52ee16d88c7a82b617e0e00b699c51ec49c8a723cfd6a743ed44fc2a。根两份逐行完整核读，0数学/import/AST/pilot；源交后未改。
+- 全原J0恢复保f/J0/Delta含2pAJ0D、正确E0/N0、P1/N1及P2差；K=BH4/(2yR2)，χ=−2J3/(yR2)，VJ仿射D但其头不倒。物理分母仅c,y,B,R2,3x−2，真实Loc/奇jet/完整T1²与自由Quad全部15先成；PB1真三次头−12cA、PB1+12cA PB二次及EB真头−2c仅核对，不改变原八源。
+- 固定全8序[3,4,7,8,9,12,13,14]和全部15标签；唯一字面S^deg(gD)，S=Sphys·J3·numV，J3来源4036/numV来源原t单位P2。泛域所有QQ(x)新分母实际清回Dclear(x)，全15真实DEN/RAW/Quad返回后仅剥Sphys·J3；不预剥x、不提取numV新纯x内容、不作任何因式或字段目标。
+- invocation ISP-8542-20261130-Jzero-whole-full15-fixed8-4052-first。120s/1GiB/外135从最初计时至完整输出，包含全部定义/导入/原源/扫描/普通回填；实际登记及再pull读两README、核源/input字节后只派一次。当前不声称本次gcd/未决覆盖或J0排空；后继只按实返继续。
