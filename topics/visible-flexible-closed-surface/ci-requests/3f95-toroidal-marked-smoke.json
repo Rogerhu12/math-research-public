@@ -1,7 +1,7 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "experiment": "Actual C2-equator fixed metric 64/128/256 and independent 64 design; radial derivative/angle Bernstein whole proofs; full actual 256 geometry",
-  "scientific_commit": "592414e7e1973da023308f43fff7af754b9f5303",
-  "workflow": "420d4493283e5d6930a29d0b1bc09322d0a3abb9",
+  "experiment": "True rotational waist physical angular degree 19/37/55 and independently frozen rich 128 successor with exact equatorial observers and full continuous proofs",
+  "scientific_commit": "1616dd47d8d63a40e18ad80799be7c5e3338df85",
+  "workflow": "6445763aeb0dea435b8756338086355c322bf785",
   "artifacts": false
 }
