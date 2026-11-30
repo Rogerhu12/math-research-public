@@ -177,3 +177,9 @@
 - root全452核AF转置/首一差商res对偶、r4/r3/r2、全部EF value/一阶、B mean/Z只U(Z)、A真Mf′−σA Mf、三系数普通双向、θ0 CE n及EF全符号与两R图权。geometry全文452独审通过；全部原PN/A²C/EZ/相位及旧mean来源费用保，不自由化位置。
 - 新增§5.1由root独立手展E=I−Fvec e5^t、T=ES与T²，geometry对最终49ee第207–269行独立补审，全部反馈项抵消准确，Rj=zg rj在未取Cn/EF/mean商字面成立；Fvec始终几何F，§9 fvec仍物理f。只用旧zg和对角1变换给同三个真实mean，0数学/import/AST/pilot，不报新的unit或图空。
 - 4146已实际push621465a84868fb27f0a1f4209a540905af5a5261于23:08:24.926921；真pull/read8d35ec970d5652e015372ac2a92322d0416e10a1于23:08:21.502144，两README未变。当前δ0有限新输入仅静写，尚未注册/执行FIRST；旧成功源不重播、失败尾全冻，私库真实pull缺口仍按HANDOFF准确保留。
+
+2026-12-01 07:19 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4148 canonical784895a4d91267c9ef3c196ad0f24d7faa74f4f1，22050B/618换行，SHA25688c8fb718b60d6c215b10a8db19b279fe29cf97790a040e2fc3ca20e203b1274，fetch与作者回读同。原3bb4ee5ba4de281df48280eb658c173313c650d1为21515B/610换行；仅更正旧527的raw节点次数段并补准确归一公式，另四display单$改$$；编号1–43未动。
+- 作者自查发现旧raw节点≤6过低，正确C≤9/H≤8，只有付ν后的C/ν³、H/ν²各≤6；literature承认初次笼统度界审漏此句并对更正段独核。root最终618全读，手核所有度数及六边/四尺度/Enorm负号、qfrak/三次t/payment、qeta全极化、全部27和实际J0 epsilon_m。
+- 完整四mean/Ew/Pw/Nw/八节点/命名面/omega恢复行及其全D-d-f随动核合；F4/F6的8/16常数、Gamma41、反向eta三根和五实际列、射影代表及∞图尺度全手核。root全618、literature全610加更正段覆盖最终文本；不迁裸参数单位、不宣原商free3/非零/有限，0数学/import/AST/pilot。
+- 4147已实际pushca9c029d0a3dfb5a8ea1fdc5ab38abdb9b31dd2e于2026-11-30T23:15:12.712116+00:00；最后真pull/read80c32daa766f687bc6bd59128636362b6aa799c2于2026-11-30T23:15:10.533932+00:00，两README未变。δ0新全因子4维64列方案仅静写，未注册/未执行；当前所有成功源不重播、失败尾仍冻，private实际pull缺口继续如实保留。

@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **四邻总和二／真实六条 K 边、共同尺度与四次—六次相容** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-sum-two-true-six-K-edges-common-scale-and-quartic-sextic-compatibilities.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-sum-two-true-six-K-edges-common-scale-and-quartic-sextic-compatibilities.md)。六实际边与全部五尺度同时恢复，完整 27 系数及全部原均值/节点双向返回；共同尺度与整个三次保留，未付高头及所有无穷远覆盖完整。
+
 - **unit211／余下真实均值的三伴随迹与三条线性位置行** — [R150-appendix-unit211-marked-cubic-entire-zero-remaining-original-means-three-companion-traces-and-complete-position-return.md](results/R150-appendix-unit211-marked-cubic-entire-zero-remaining-original-means-three-companion-traces-and-complete-position-return.md)。完整首一差商与五维伴随矩阵给普通双向返回；同一三点五次系数的三条一次组合无需挑 A/C，保真实双点 germ、B/Z 原来源及全部恢复误差。
 
 - **311 等基边交差零面／原 E₂ 恢复与非零次数至多 26 的必要式** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-zero-cross-difference-original-E2-recovery-and-nonzero-degree-26-necessary-polynomial.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-zero-cross-difference-original-E2-recovery-and-nonzero-degree-26-necessary-polynomial.md)。完整原 E₂/N₂ 支付 m+1 并恢复 S、ℓ；加权原 P 给显式非零一元必要多项式，保全幂零的归一 Gram 必要环境至多 104 生成元，完整物理图与余源另保。
