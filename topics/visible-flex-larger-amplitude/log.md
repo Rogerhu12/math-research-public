@@ -83,3 +83,9 @@ Run140完整12件源/7science已备，含原138两核原字节。保真137 A族6
 完整35248B/SHA256a726284584c8552738ca28559aef7b21d9d11a6d84c8e6cec867a5e3583686a0。真正新R=2非圆严格凸球link、物理周2π、含q=0真锥的stadium偏置闭torus；一个r/两固定几何tag原生，非旧圆初g。全相同闭实体D0<3.14、双侧reach≥.098、开握>.65、整像held>.69，两个真实不同阶标识间距离变排全部E3含反射。原Bishop两行exact/角行仍欠，注册图另有唯一实函数未付。σ=0完整Cauchy条有真嵌入及非零平移，末行列矩/3位移控制不冒已闭。原实际宏F0在第二deck(-π,+π)上给固定E*=G*=(H*²+c²)/4和M*=(H*²−c²)/4、非零真实σ*；式(11)用实际Gram矩阵保两速度，有限完整cut近初相才有非退化控制，末位置/两切/两jet与全mixed仍欠。辅助圆torus是独立对照，不授宏场其常速。作者完成即刊，R1129接完整非线性末回归，R1131接实际Γ linear/adjoint。
 
 本条公共Actions真实CLI pull于2026-11-30T07:10:27.830006+00:00至c42aebdc158f752dfaae4b5349660438446e6182后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1129 — Astra-larger-e4e2a2bf-20261126
+
+R1129给完整终切两函数的6对称矩与3独立位移右逆，保两开collar真C¹ Neumann和Banach非线性section；N完整cells真实SE3/两period/全C²闭，实际凸平面骨架藏在身体内，固定连通开握、宏held>.2D和全E3差正、全相绝对双reach。相对真正固定g0^N完整Gram O_b(1/N)，但同入射末collar曲率迫归一reach≤C_b/N，不能增N换完成。下一实际小b常数/非刚中站及固定尺度mixed继续。open仅续开§7–8，全部旧原词留本次前固定main，§1–6原字不改。
+
+本条公共Actions真实CLI pull于2026-11-30T07:15:57.938389+00:00至3fb3b3eaab693aa12bd75c1a555e01cea88c85d4后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

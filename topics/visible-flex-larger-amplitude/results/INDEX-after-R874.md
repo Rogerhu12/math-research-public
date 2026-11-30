@@ -273,3 +273,5 @@
 - [R1130](R1130-a-finite-bent-mount-preserves-the-whole-signed-tube-and-lowers-all-three-metric-errors-with-nonplanar-material-sections.md)：真宏弯闭体全signed reach>.222/held>1.62/握>1.99与E3；实出平面标号全Gram<.84而站>.740，继续改实体。
 
 - [R1126](R1126-a-held-thick-spherical-cone-torus-and-the-full-period-nonlinear-characteristic-return.md)：真R=2宏闭torus全强几何/开握/E3；一角metric及实际第二deck/mixed尚欠，整cut两真速度只近相。
+
+- [R1129](results/R1129-exact-nonlinear-shooting-of-the-entire-marked-return-and-an-embedded-macroscopic-ring-of-controlled-cells.md): 整函数非线性终端与真闭宏环付清；同g0^N全Gram O_b(1/N)但归一厚度≤C_b/N，不冒大N达标。

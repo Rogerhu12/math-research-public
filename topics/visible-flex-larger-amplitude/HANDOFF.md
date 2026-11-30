@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T07:10:27.830006+00:00在公共Actions临时partial sparse clone真实git pull --rebase至c42aebdc158f752dfaae4b5349660438446e6182；随即核双README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变。每结论普通CLI push，NFF即pull --rebase重推，至少每小时真pull。已读§16；子代理gpt-6.2-astra/ultra/fork none。本地exec仍不可用；完整原读取/授权/规则/环境史保本页原历史链接，API快照不冒pull。
+root于2026-11-30T07:15:57.938389+00:00在公共Actions临时partial sparse clone真实git pull --rebase至3fb3b3eaab693aa12bd75c1a555e01cea88c85d4；随即核双README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变。每结论普通CLI push，NFF即pull --rebase重推，至少每小时真pull。已读§16；子代理gpt-6.2-astra/ultra/fork none。本地exec仍不可用；完整原读取/授权/规则/环境史保本页原历史链接，API快照不冒pull。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -16,7 +16,7 @@ root于2026-11-30T07:10:27.830006+00:00在公共Actions临时partial sparse clon
 
 
 
-- **解析。** R1104–R1128全部实场/完整结论/参数/失败限定及更早链保[此前完整H](https://github.com/Rogerhu12/math-research-public/blob/c3d20368c1f21eedf043f6179b23d710f01999b3/topics/visible-flex-larger-amplitude/HANDOFF.md)和原论文。R1126新R=2闭torus全相D0<3.14/reach≥.098/握>.65/held>.69/E3>0；真Bishop两行exact而角行欠。非圆F0的真实(11)两特征速度只小相，整period/mixed未付，R1129联末端、R1131用真Γ。R1125三整正环稠密DN未付固定非零相，R1128小锚宏幅阻碍已付。新R1130真短弯安装.376<Θ<.420，整signed normal product至.222含全部非邻/真端，D0<7.384、held>1.62、握>1.99、体积差>1排全E3。角依径clock让实材料圈出平面，原固定g全相2×2相对Gram<.84，但真站径缺>.740，未完成。原未定小γ按全相紧集阈值一次固定，另一另定γ不转授全λ。R1132续真实体三行；再重标不能补真实面积/体积。
+- **解析。** R1104–R1130原场/完整证明/全部限定保[此前完整H](https://github.com/Rogerhu12/math-research-public/blob/342e64324d42b48a4fde033b53f15755848166ee/topics/visible-flex-larger-amplitude/HANDOFF.md)和原论文。R1126真厚宏torus两Bishop行exact而角行欠；actual非圆F0式(11)保两特征速度但period/mixed未付。R1129付整终端6对称+3位移右逆、非线性section及N cells两周期/全C²/宏几何；相对同g0^N fullGram O_b(1/N)，reach/D≤C_b/N，增N不达标。R1131根真Γ线性/伴随，R1133实际小b/新scan。R1130真短弯整signed tube .222、D0<7.384、held>1.62、握>1.99、体积差>1；原固定g完整算子<.84而真径缺>.740，R1132继续三行。原γ一次按全相选，另指定γ不转授。
 - **137/138/135原终态。** 完整源参/PID/退出/身份与限定见[此前完整H](https://github.com/Rogerhu12/math-research-public/blob/8d7b36a6a5f5814808e9818ab39a369ceef443d1/topics/visible-flex-larger-amplitude/HANDOFF.md)及原notes：137六220轮×13正步0接受/全域真L>.000326；138谱前A/B父不同，0新算法；135真60报84网全返exit0仍败g/厚度/held。R1122六真行及R1127上活壁null直线阻碍/抛物二阶/全实四次均有完整证明，实值由140在原父求，未返不冒floor。
 - **保全。** 36拒删维持且37实用原件；46/48/49与旧R48、全部真输入/参数/源/父/唯一状态不退。既有保护和完整表示史保[此前H](https://github.com/Rogerhu12/math-research-public/blob/38673b35f3ae236ba99e2ae36a0b13ac103e152f/topics/visible-flex-larger-amplitude/HANDOFF.md)。依根§15仅退51已完可再生行政输出662918B；每件源/完整固定参数/run/旧Git+SHA与历史入口在[再生表](notes/2026-11-30-reproducible-administrative-outputs-source-and-parameters.json)，18真参数/独有诊断原件保。所有原科学记录与可逆表示原值不改。
 
@@ -31,7 +31,7 @@ root于2026-11-30T07:10:27.830006+00:00在公共Actions临时partial sparse clon
 
 
 
-- **134实跑。** sourceac6e6c89e7f44c7d0429468585cc23075aae4859/run46332716721/1，三个job于01:05:09–10Z实起，positive-density/normal-reserve/azimuthal-correction科学PID2735/2568/3156，14/14源实绑。原18训练、9冻结+9同初g refit、207相21网全保；实际有限初quaternion及真clamp/JVP/三Gram/整法弦不套理想定理。131/133仍prepared，旧解析阻碍不跨实际有限输入。
+- **134官方已终。** sourceac6e6c89e7f44c7d0429468585cc23075aae4859/run46332716721/1，三原job141565997838/141565998136/141565998203于07:10:09/09/10Z官方cancelled；原科学PID2735/2568/3156的真实退出/末阶段由唯一原log另付，不把宿主cancel代science失败或未返。原14源、18训练/9冻结+9同g refit/207相21网预算不曾改；此前normal 69相7网非三家全终。
 - **136实跑。** sourcea046a6001617309c6bccd5bc87c12b48ae7e0d81/run46337214243/1于01:50:08Z实起；三科学PID3495/2764/3518，各18/18源实绑。原18训练/9冻结+9同初g refit/207相21网；02:18返18/9/6，终场尚null。真实.10刚袖、自由弦图/正长度根/逆弧长，F0固定；三Gram/II/全法弦原预算继续。
 <!--run134-positive-clamped-mast-spheres-normal-reserve-->134 [实测](notes/run134-positive-clamped-mast-spheres-normal-reserve-46332716721-1.json) 双README真pull b91e17aee1656ff2cfb25f4f43af7462371258ec
 <!--run134-positive-clamped-mast-spheres-positive-density-->134 [实测](notes/run134-positive-clamped-mast-spheres-positive-density-46332716721-1.json) 双README真pull 6f469c7df3377a4da87f4929bf6e11c7dccafa47
