@@ -343,3 +343,9 @@ On the finer mesh the curvature maximum was at $(s,\phi)=(3.640625,7\pi/4)$. The
 另在同一半径1/2材料上加入独立的高瓣空间输入：五组明确角/高/径参数都已有完整闭C²嵌入和D<4证明；公开visible-r938-half-disk-angular-lobe-entire-smooth-macro-witness.yml用有向整数盒把一个真实π/2源点对全硬盘/全袖/全静体比较6/5。尚未返回，不能预报宏观通过，陡瓣曲率/Gram仍须真实求解；与246分支分别记录，不冒用前者四次接受。
 
 完整正文db3732852db415bc58238ab3f768bf0f5f1b3bba，实际核da28e1a1397062e2ec1c3032b98422340b60c492及visible WF398d069f30bcc19c6ddde80c5dd983cec3ad401b。每个有界参数例的访问/正叶/反例或未决、独占ns由公开原生输出记录；没有重算原51/J。
+
+## 2026-11-30｜R935 原真腰条件下的C²排除实际闭合
+
+实际核run46404751566/job141800064716已自然10/10全真，6315200独占ns，官档15371068511/1035B/SHA66d4c70f…；具体65f8保原开腰类的精确排除已闭。H2实际BroadSeed及ring/chain全在腰两jet为零，亦属此具体类；不排改腰数据的一切65f8嵌入，不宣称η=1e−6定量排除。旧H4未启动。新中央D(s)=R0+dS5(s/(6/5))、整共享96片turn及三维端点矩的H5最终八件已齐，正直接部署；原7步只作空间种子，新g重新固定和计费。
+
+实际10:57:38 UTC结束，科学head4474b5de5320158de5ab948997a125359a04aae1；stdout SHA353f453b1c45479c00d7d4675847ba13997a93d71a0712e0a6c72a3c2b4e6de0，官档SHA66d4c70f5dd6befb539ea85b3b69df08f264a433505395a49ad8569e5c6ad32c。rounded/unrounded差值在实际常数上相同，有理核去重为一行。正文补完整实际严格余量；未把它说成定量近似排除。
