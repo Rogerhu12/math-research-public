@@ -344,3 +344,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082：完整tame型标记核已证明**：同曲线Weil分量乘法与整型自扭S实现原χd/43返回；gK₁(ℓ²)g⁻¹到D的真实ℓ纤维与第一旧线全保。惯性型得Tw(α)/(ℓ+1)·ℓ⁻ʰTℓ，split型得全部邻线的Tw−U平均二次权；仅非平凡Jordan有Tw，两个迹±2a贡献同号。zero-U mixed要求det=389r逐ℓ为平方，正号c可r=389⁻¹(d)，整体Frr²互逆标量消。未证全返回和非零。 [完整证明](results/R1082-full-tame-local-types-and-marked-return-kernels.md)。
+
+
+**R1082：全q框及真forward-Uq图核已证明**：原e_mD为δ(s)/m全生成元核；无U权为δ(kn1/n2)(e−2J_L)/m。真正向第二U以α=ι̂1Ψ̂λι2给αQ=skn1P，τ≠0时全权−2δ(τ/(kn1))/m乘(Tq−I−K)，τ0包括nilpotent全消；I/K在实际CM order确为两horizontal。两真根、unsigned carry、两389位置及原Tate箭全保。可以令δ3890，但这不证明全和非零；单U的det=q389r须另核。 [完整证明](results/R1082-full-q-marking-and-forward-u-graph.md)。
