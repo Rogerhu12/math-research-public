@@ -77,3 +77,5 @@
 已证明：先定B再选原U，所有1≤b≤B真Strict_p^b=(Q/p^b)⊕(Z/p^b){v0,v1,Z}自由秩p²+2；U内双norm付一位给完整旧零，全global coefficient单射及WCusual反射完成上界，无固定导子无限精度断言。 [完整证明](results/R1084-strict-selmer-through-each-prescribed-integral-depth-on-the-original-plane.md)。
 
 已证明：原U上xyα usual即在原p^b精度已是真点，两个norm以本原整列消v0/v1；双整norm的Smith cokernel指数p，至多一位入共同核。预选B≥exp_p(S_K)+2后，xy消掉完整usual Sha(U)[p∞]，不是只finite商。 [完整证明](results/R1084-the-mixed-usual-class-is-an-actual-point-and-annihilates-the-whole-usual-sha.md)。
+
+已证明：固定−55完整属包、实际四分之一平移β与原−7包给kerN²内真实有限Tate测试点U；Λ0=[NU,D−]为本原p次根，原−959完整属读数Λ=[U,4YDη]=Λ0^(4H′)。原p射线另加χ−11(p)=−，保所有Pic标及剩余域norm；本原性仅属于比较分母，无无限p分子非零宣称。 [完整证明](results/R1082-two-fixed-horizontal-cm-packets-detect-the-original-first-coefficient.md)。

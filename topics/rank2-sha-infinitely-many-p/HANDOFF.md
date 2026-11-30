@@ -13,8 +13,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-11-30 23:40:30 UTC，main 825da1fe34af5a13b424d1b88446aecfd5bb8e9b。
-私库：2026-11-30 23:40:34 UTC，main 0d073957306e159091c8d79a9472f24b2d871b63。
+公开：2026-11-30 23:43:06 UTC，main b5d652061985addb8a0a919efce6baa974a96b4e。
+私库：2026-11-30 23:43:10 UTC，main c269d5e93d6fe57455a99f35420a6ff568542b12。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -54,12 +54,8 @@ E389 SS Cartan完整FixSum与同一原算子trace门；O7/E17、E63、R295S、�
 
 [此前完整交接与已推结论](HANDOFF-before-native-plane-full-strict-selmer-20261130.md)，逐字正常归档；主目标仍未完成。
 
+[此前完整交接与已推结论](HANDOFF-before-native-fixed-minus55-complete-periods-20261130.md)，逐字正常归档；主目标仍未完成。
+
 ## 本轮已核并逐条发表
 
-- 已证[plane-full-strict-selmer](results/R1084-the-full-ordinary-selmer-subgroup-strict-at-every-original-mark-of-the-plane.md)：原真平面 Strict_p=W⊕kv0⊕kv1⊕kZ、维p²+2；原完全split transvection对全部实际λ的双纤维二次恒等式给正商两条Bockstein，整essential wedge排除负余线。W旧处完整零由U内两norm及额外一位证明；兼容负Sha的全部旧finite读取为同构。
-
-- 已证[specified-old-positive-p2](results/R1084-two-usual-order-p-squared-classes-and-the-exact-tester-norm.md)：同一原U上两条正usual p²类满足pΘ=res b′，在旧两块对真P/Q有指定相反partial charges；纯轴最高循环差有限非零，但实际residual顶属于NtTq、整个点格、紧v0及原保护类，冻结后没有额外独立Frobenius自由。
-
-- 已证[plane-strict-integral-depth](results/R1084-strict-selmer-through-each-prescribed-integral-depth-on-the-original-plane.md)：先定B再选原U，所有1≤b≤B真Strict_p^b=(Q/p^b)⊕(Z/p^b){v0,v1,Z}自由秩p²+2；U内双norm付一位给完整旧零，全global coefficient单射及WCusual反射完成上界，无固定导子无限精度断言。
-
-- 已证[plane-mixed-usual-annihilator](results/R1084-the-mixed-usual-class-is-an-actual-point-and-annihilates-the-whole-usual-sha.md)：原U上xyα usual即在原p^b精度已是真点，两个norm以本原整列消v0/v1；双整norm的Smith cokernel指数p，至多一位入共同核。预选B≥exp_p(S_K)+2后，xy消掉完整usual Sha(U)[p∞]，不是只finite商。
+- 已证[两完整CM有限周期](results/R1082-two-fixed-horizontal-cm-packets-detect-the-original-first-coefficient.md)：固定−55完整属包、实际四分之一平移β与原−7包给kerN²内真实有限Tate测试点U；Λ0=[NU,D−]为本原p次根，原−959完整属读数Λ=[U,4YDη]=Λ0^(4H′)。原p射线另加χ−11(p)=−，保所有Pic标及剩余域norm；本原性仅属于比较分母，无无限p分子非零宣称。

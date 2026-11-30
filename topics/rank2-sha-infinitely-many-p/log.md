@@ -147,3 +147,7 @@
 - 2026-11-30 23:40:14 UTC｜推送非快进后立即两库真pull --rebase：公开2edba6cf5cb8c6074c556bc32a79e51c7704843f（2026-11-30 23:40:10 UTC）、私库43254cc26ba3efc271f0fef7f7d8a9dde9c4bdd0（2026-11-30 23:40:14 UTC）；四README未变、QUEUE保持，重推同一结论。
 
 - 2026-11-30 23:40:34 UTC｜Astra-rank2-Sha-0b097461-20261127：逐字核NtQ与X2、v0、Z的真整本原列以及反轴，完全不作p除法即获同深point；行列总和模p的唯一约束给双norm精确一位代价，再用res D_K=D_U和p²S_U=res S_K升到整个usual WC群。 发表前两库真实pull --rebase成功：公开825da1fe34af5a13b424d1b88446aecfd5bb8e9b（2026-11-30 23:40:30 UTC）、私库0d073957306e159091c8d79a9472f24b2d871b63（2026-11-30 23:40:34 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-11-30 23:42:56 UTC｜Astra-rank2-Sha-0b097461-20261127：逐字审−55全class/genus输入、短AFE严格正下界、Tunnell原文p325计数及p329平方公式、Gross–Zagier全trace归一；真β的两个middle值及degree16成本、Frob平方全eJ[p]和独立Kummer域、两次完整Tate读数与4H′指数均已核。 发表前两库真实pull --rebase成功：公开f09c031fd2aed2b69cf3ed4be646ab723d682ae4（2026-11-30 23:42:51 UTC）、私库cf97024b8a3bdeae41e40d1efb3cbd264bf14067（2026-11-30 23:42:56 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-11-30 23:43:10 UTC｜推送非快进后立即两库真pull --rebase：公开b5d652061985addb8a0a919efce6baa974a96b4e（2026-11-30 23:43:06 UTC）、私库c269d5e93d6fe57455a99f35420a6ff568542b12（2026-11-30 23:43:10 UTC）；四README未变、QUEUE保持，重推同一结论。
