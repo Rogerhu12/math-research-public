@@ -122,6 +122,16 @@ def model_directions(fixed, curvature, opt, models, jets, before, guard, gj, cap
                 pool[key]=site
             J,offset = build_rows(models,jets,pool.values(),raw,peak,scale)
             post = offset+J@y
+            # Independent all-grid contractions include the original nonzero
+            # donor, 32-span base and the actual retained 64-span field.
+            if iteration:
+                check=[]
+                for _,h,i,k,sign,phi in pool.values():
+                    a,b,c=predicted[h][i,k]
+                    co,si=np.cos(phi),np.sin(phi)
+                    check.append(sign*(co*co*a+2*co*si*b+si*si*c))
+                if np.max(abs(post-check))>3e-10:
+                    raise ArithmeticError("The sparse rows differ from the whole ten-grid physical Jacobian")
             select = np.maximum(post,offset) > goal-.045
             if not np.any(select):break
             w = np.sqrt(np.clip((post[select]-goal+.045)/.045,.08,6.))
@@ -153,9 +163,9 @@ def model_directions(fixed, curvature, opt, models, jets, before, guard, gj, cap
                               predicted_union=score(0.),blend=alpha,predicted_shape_excess=miss*.08))
             if alpha==0. and iteration>0:break
         d=scale*y
-        if np.linalg.norm(d)>0:
-            yield name,d,dict(trace=trace,physical_norm=float(np.linalg.norm(d)),peak=peak,
-                              source_shape=[nr,na],original_rows=len(original),curvature_rows=K.shape[0])
+        norm=float(np.linalg.norm(d))
+        yield name,(d if norm else None),dict(trace=trace,physical_norm=norm,peak=peak,
+                                              source_shape=[nr,na],original_rows=len(original),curvature_rows=K.shape[0])
 
 
 def fixture():
