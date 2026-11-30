@@ -111,3 +111,9 @@ RET39已完成行政旁本14条原shell命令逐一在各自真实run commit的�
 Nov13已exit0的只读Git运维旁本仅共享与独立原inputs逐字同的performance_observations，保94次操作/时间/退出/浮点词形、其余观察局限全原文，既有恢复器净11305B。此项不执行Git操作，不触科学或true parent。
 
 本条公共Actions真实CLI pull于2026-11-30T18:18:14.598966+00:00至2e36407be79be90ae931a1365f91c169291223bf后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1205-C — Astra-larger-e4e2a2bf-20261126
+
+R1205 §3把法投影的C′x因子单独写明，完整sign(C′x det(C′,C″)θ′)及上/下半区别原式保持。该解释修订不改变已经证明的全管、held/握/D/E3界或同g余项；原已刊版本和变更历史完整可查。
+
+本条公共Actions真实CLI pull于2026-11-30T18:18:18.086093+00:00至b0fc21e13911d62ea641d83cfef843bc2c0a208b后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
