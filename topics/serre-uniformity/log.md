@@ -392,3 +392,11 @@
 - 全RC+CM analytic的低卷积消去；真实新增极项留下−9/4，两个deck公式同框，不把部分非零当全行。
 - root回读1213/1555并核极界、相位与两数值；继续SS critical差、static、完整FP及两接口。
 - 规则：最后真实pull e9b07bb35dc5ca9098c9be63c8073765ee8517fc /2026-11-30 18:13:35 UTC；2026-11-30 18:24:57 UTC读47221643f01be8c9a76dcedeb6ac0f7e67b7d822，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1574 真二覆盖与全 Z 奇指数掩码
+
+- 构造同δ₂U、同F[2]标记的实际圆锥；未歧循环代数和碰撞根深给每个原分母位的精确值。
+- 读Raynaud原e=1边界且核SS biconnected；四个d逐T₂整格/未歧扭处理，2/d/∞偏移全为零。
+- 全支集互反给奇偶式，负位等价固定S₄半点四循环；原三次域与唯一p挠原像准确选同理想标签。
+- 只排奇掩码的全负支持，未以新有限域或Chebotarev保证原Z具某标签；其余全负与全p进零仍开。
+- 规则：最后真实pull e9b07bb35dc5ca9098c9be63c8073765ee8517fc /2026-11-30 18:13:35 UTC；2026-11-30 18:26:36 UTC读3c431ea81fd242cfa5d1836ea053e9a1bee5eaa2，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
