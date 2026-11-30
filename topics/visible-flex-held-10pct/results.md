@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R143：同一完整q120闭球面的原固定物理指标](results/R143-closed-q120-original-physical-metric.md)：已证R140同张量与R141同帽全域相对metric<7.582e−7，并继承同像D<2.988724/reach≥5/16；准确逆角因子展开和原解析剖面传递均已付。仍为单态，准确保护窗、可见族和最终同g精化继续。
+
 - [R142：准确圆弧与真实支撑差的材料控制](results/R142-monotone-physical-gap-outside-the-exact-circle-arc.md)：已证固定k=.55、半宽S=.70的准确圆弧和G=.16同时存在，全角曲率在(.447,2.55)；互补材料控制的导数>.126。附录用同场真实G给|O|>.906121、H弦>.689794、整像位移>.344747，握持预算容D≤3.4474，三维reach仍另付。
 
 - [R141：准确共同Cartesian二jet的完整闭球面](results/R141-closed-cartesian-regular-joint-spheres.md)：R140两个真实肩配实际全极盘，以有理Hermite校正准确闭合成C²嵌入球面，已证全点对reach≥5/16及D<2.988724/2.993488。q120帽metric<1.061e−7，q145帽真实超门；两个单态不是满足固定H的同一族。
