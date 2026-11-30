@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **全原位置模型／整D分歧两二次与完整十六元环境** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-D-ramification-fixed-K-two-quadratics-and-sixteen-dimensional-original-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-D-ramification-fixed-K-two-quadratics-and-sixteen-dimensional-original-model.md)。三实际根Lagrange双向回D分歧，整个K8上A/B/C付款后Q1首一2；保Q2/实际a误差与全部nil。数学0，固定目标1尚未执行，未闭D面。
+
 - **普通运输／B–C两零均值面及活动交模真实迹逆** — [R150-appendix-unit211-simple-residual-zero-mean-B-C-symmetry-original-units-and-active-intersection-module.md](results/R150-appendix-unit211-simple-residual-zero-mean-B-C-symmetry-original-units-and-active-intersection-module.md)。未规范原G/迹/真实列置换给C整面，准确仅面内mean单位；保HA平方provenance，以原CRT与confluent基显示τq逆。数学0，不删外部H根或无活动图。
 
 - **完整原相邻jet／P14、H9及D分歧的两整分支** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-P14-H9-unit-normal-head-and-D-cusp-original-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-P14-H9-unit-normal-head-and-D-cusp-original-model.md)。ED全误差付法向2×2头，差值对Bézout给κjet·Ddet；真实D子式理想精确，分歧面二三jet行列式为旧单位。两面与nil均保，未声称排空。数学0。
