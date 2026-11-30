@@ -96,7 +96,8 @@ def edge_aggregate(graph,eta,flow,space,C,warp,frozen,columns=True):
 
 
 def invariant_rows(graph,space,C,warp,frozen):
-    # These rows are unchanged by any additional degree-one angular relabelling.
+    # For the continuous latitude the Schur extrema and the integrated circumference are invariant.
+    # The sampled extrema and quadrature below are finite model rows. Save their actual labels.
     n=graph.n;rows=[];der=[];circ=[];cder=[];sites=[]
     for i in range(len(graph.t)):
         ix=(2*i)*(2*n)+2*np.arange(n)
