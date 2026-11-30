@@ -1,0 +1,57 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "invocation": "ISP-8542-20261130-xi-zero-missing-chart-two-entire-curves-3943-first",
+  "source": "2026-11-30-unit-four-unique-two-pair-xi-zero-missing-chart-two-entire-curves-first-8542.py",
+  "input": "2026-11-30-unit-four-unique-two-pair-xi-zero-missing-chart-two-entire-curves-first-8542-input.md",
+  "sourceBlob": "cd4aa534f2cb904310f3e5e962912c74035e9d8e",
+  "sourceBytes": 50128,
+  "sourceSha256": "f1edf98585e048a9a0b9f4585e273aa6df674a8574711ad6542341ba93201816",
+  "inputBlob": "1c1e98ac28e90bf45dbff18cbbef2bfe574b9ffb",
+  "inputBytes": 11677,
+  "inputSha256": "5fbc1bcf92ffd9c063685873c43c0589e5a4e08563880428e719fc033441412f",
+  "priorMathematicalInvocations": 0,
+  "rootFullSourceAndInputRead": true,
+  "staticASTPerformed": false,
+  "localExecutionEnvironmentUnavailable": true,
+  "modelProofBlob": "f840c2eaed366ad2de45b7900f51c6d6a552fe39",
+  "scope": "entire original Xi=0 exact v_plus=0 missing boundary, two complete coprime rho curves",
+  "curveOrder": [
+    "t=2/D,rho=D/2",
+    "t=2/D,rho=4/D^2-D/2"
+  ],
+  "fixedSourceOrder": [
+    "n1A",
+    "p1A",
+    "LA",
+    "LBN",
+    "LBP",
+    "LN",
+    "FQ"
+  ],
+  "wholeQQD": true,
+  "allSevenBeforeEuclid": true,
+  "allSevenPrefixesEvenAfterOne": true,
+  "wholeWeightDimension": 4,
+  "originalSourceCount": 17,
+  "additionalBoundaryCount": 2,
+  "actualUnitAtomCount": 16,
+  "fixedTarget": "1 if final gcd constant; otherwise literal product of all 16 actual old-unit numerators to degree(gcd)",
+  "allOriginalDenominatorsReturned": true,
+  "fullParameterRationalDifferenceDag": true,
+  "branchZeroOriginalExpressionsPreserved": true,
+  "noBranchNumeratorDeclaredGlobalUnit": true,
+  "priorOpenConclusion": {
+    "run": "46350226351",
+    "job": "141621808974",
+    "scope": "v_plus invertible and Xi=0",
+    "notRegenerated": true
+  },
+  "noFactorizationConstantFieldOrOldC26Regeneration": true,
+  "budget": {
+    "innerSeconds": 120,
+    "addressSpaceBytes": 1073741824,
+    "outerSeconds": 135,
+    "importsDefinitionsBothCurvesAndAllOrdinaryReturnsIncluded": true
+  },
+  "coefficientPayloadPersisted": false
+}
