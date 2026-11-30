@@ -326,3 +326,14 @@ The root directly read the three complete original job logs and checked each pub
 | 46352797481 / 141629904097 | 04:22:19 / 4255fd4a4ba26feb1a841b6aab915d6485ebc73f | 04:23:05 / 3b977987d9a057e7af7b01434dbed7ecea3af894 |
 
 The root separately read QUEUE.md at the first and latest exact private HEADs; both retain this topic in progress under the current session. The latest QUEUE blob is d324b893fc70c6936316ca49fb86466113ca1a40. Next actual dual-pull deadline: **05:22 UTC**. The first priced run stopped at its actual parent identity, the second reconstructed c4b3 exactly and then hit a missing CLI attribute; neither failure cancels the successful recorded pulls.
+
+## 2026-11-30 04:26–04:43 UTC — R373 and the round-cap fixture
+
+The root directly read both complete original job logs and their actual public README diff/private README identity gates. All three README blobs remain unchanged: public root 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, topic e2318baaa5a03c730200c26500ea2ddea7de7615, private root 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a.
+
+| Actual run / job | Public literal pull UTC / HEAD | Private literal pull UTC / HEAD |
+|---|---|---|
+| 46353209359 / 141631212721 | 04:26:16 / 90907cfd7423d57a14b638c4dd67a74151c75ef3 | 04:27:05 / 01c2527f2152042d9699bb6b24d8c920bcf7bb64 |
+| 46354927347 / 141636702626 | 04:42:34 / 36b219691bf78a1c8e324433b221ec00b28eac2f | 04:43:16 / 86035d51feb3ea6d09e1b4d68c1a234ee0c1ef48 |
+
+Root separately fetched QUEUE.md at both exact private HEADs; this topic remains in progress under Astra-visible-flex-3f95e8ce-20261129 / 2026-11-29, QUEUE blob d324b893fc70c6936316ca49fb86466113ca1a40. The first run completed its own strict full-domain descent and strong geometry (R373). The second passed the actual cap fixture but failed the original 1e-9 coupled spectral fixture before reconstructing any actual bridge input. These scientific outcomes do not change either successful literal pull. The latest fully read actual public/private pulls are 04:42:34/04:43:16 UTC; next dual literal-pull deadline: **05:42 UTC**.
