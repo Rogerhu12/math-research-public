@@ -207,3 +207,5 @@
 [R938：从Enneper盘到低平rim的完整缓冲材料](results/R938-one-buffered-material-from-the-Enneper-disk-to-the-lower-planar-rim.md)逐式固定新g、真两开放端与整体|K|<4.6；释放旧内部硬圈/锥，接下来在这个同g上求整闭曲面。
 
 原[固定帽与短turn](results/R935-revised-reach-on-the-fixed-relief-disks-and-the-short-turn.md)已加入实际96片binary表的11/11精确返回；原5c34短turn排除从条件结论成为实际完整结论，新长turn不在其范围。
+
+[R940：同一固定标记度量上的大幅支持变化](results/R940-large-support-variations-at-the-same-fixed-marked-metric.md)以三个全域仿射正不等式保持全凸基及其完整滚动半径、宏观和握持；直接用于已真实接受1空间+1图的首态，同g35维support与正子午钟公开求解已启动。
