@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：c7cf51b73d8b247708b1dacbddc24663ec431dce**（2026-11-30 17:14:28 UTC；远端完整compare无两README变化，未冒称实际pull）。最后成功真实pull为 **a12f673a1dbbe03fa5ded9dc548442f6e1064884，2026-11-30 16:36:38 UTC**，由公开rules-sync run 46429182677 / job 142007019943 / source 969be89895cb8adce7354df7dd7b05edd976c8a4 完成部分clone及pull；两README diff为空，filter=blob:none且clean。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：bbca64fffa40fcaf35533ab0aefad2cf7e9b7f7e**（2026-11-30 17:29:59 UTC；本地实际pull --rebase及完整两README diff检查已完成，无变化）。filter=blob:none；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。每次pull只读两README差异并立刻遵守，至少每小时。
 
-执行环境：最近终端重试仍报No such file or directory、无法创建process；R1541最后CLI推送已确认。按根8仅用现有GitHub集成提交<100KB证明文本，期望HEAD/非force保全main；已有rules-sync在终端中断期间每小时实际部分clone/pull，根逐次读取全部README diff；本地恢复再真实pull。PAT仅CLI不落文件。root独占main、代理给blob；数学只公开Actions。本地仅文本/git/metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不存可重算raw、不写根LOG。
+执行环境：本地终端已恢复；旧cwd缺失，显式/tmp与/bin/bash成功，已在/workspace/scratch/24b8836b87e3/math-research-public重建部分克隆。恢复CLI提交/pull --rebase/push，非快进立即重基重推，绝不force；root独占main、代理给blob。PAT仅CLI不落文件。数学只公开Actions；本地仅文本/git/metadata。H<10KB/open<30KB/MD<100KB/topic<200MB，不存可重算raw、不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-bad-p-and-short-inert-prime.md)、[完整open前态](open-archive-2026-11-30-before-fixed-weight-four-source.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-native-terminal-recovery.md)、[完整open前态](open-archive-2026-11-30-before-fixed-weight-four-source.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 

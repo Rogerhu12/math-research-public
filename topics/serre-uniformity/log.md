@@ -296,3 +296,11 @@
 - 该规范线f14/f2=50，实际分裂T7母CM本征值20，差30对全p>37单位；故原某inert良ℓ<p的cℓ非零，非有限探针。
 - root独核所有尺度、次数、Padé满性和Q⁴纸展开；H归档，原P2/P3与两指定S比例仍OPEN。
 - 规则：最后真实pull a12f673a1dbbe03fa5ded9dc548442f6e1064884 /16:36:38 UTC（公开rules-sync run46429182677/job142007019943）；2026-11-30 17:14:28 UTC读c7cf51b73d8b247708b1dacbddc24663ec431dce，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：本地终端恢复及真实部分拉取
+
+- 旧cwd缺失，/tmp与显式/bin/bash运行成功；root重建本会话目录及--filter=blob:none --depth=1部分克隆，sparse仅原课题与workflows。
+- 17:18:18 UTC前完成真实部分clone/pull；非快进立即重基，最近2026-11-30 17:29:59 UTC至bbca64fffa40fcaf35533ab0aefad2cf7e9b7f7e；完整README diff为空，两blob与已读规则一致。
+- 已读SHA写回HANDOFF；恢复CLI逐结论提交/推送，非快进立即pull --rebase、只读规则差异并重推；此前公开rules-sync小时拉取记录全部保留。
+- H完整前态归档；原R1557–R1564结论和O0–O6全部开放边界不变，未运行本地数学程序。
+
