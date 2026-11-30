@@ -111,3 +111,7 @@
 ## R935：同一有限域中的Cartesian和正角图
 
 [原有限Cartesian论文](results/R935-a-finite-Cartesian-full-step-after-freezing-the-material-chart.md)保留§1–5并追加§6。原同g，raw框中B和目标拉回框T分别仿射；上界以T的正平方切域、下界以B的正平方切域给两个真实有限凸LMI。中心零阶/一阶一致，离中心只作充分域。完整逆角二jet和原raw几何标点须共同保留；纯角登记不算空间改变。
+
+## R938：两真硬端之间全第一桥的严格正投影
+
+[完整构造与证明](results/R938-a-uniformly-regular-horizontal-projection-on-the-first-buffered-bridge.md)。保原缓冲g/两真Enneper开领，宽1/8径钟及固定物理角径混合给整桥水平有向面积>.015；未控基场归一最小伸长>1e−4，与高度无关。10径、10角正密度自由量仍有>.015k/maxN的全域面积；任意匹配高度不损秩。给首桥及相邻硬片图嵌入，未授全壳reach/宏观/三Gram，须接实际新实体。
