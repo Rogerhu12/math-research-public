@@ -623,3 +623,5 @@ H30两实际闭壳的共同材料/曲率求解：scripts/r935_repair_both_measur
 [有限真实材料锚及全O3放大铅笔](results/R940B11-prescribed-material-displacement-at-finitely-many-labels-during-a-spatial-metric-correction.md)：三源从真实B非交换双proposal修整个固定g，8段含中间压缩，不虚加原1+1。
 
 H31从真实57收紧三网共同阈值：scripts/r935_tighten_both_finite_tangent_bounds_on_the_registered_shell.py，官档15424721248，原.44不是地板，三网/独网实际继续。
+
+[共享系数Gram、真实3D提取与双端二矩](results/R935-a-shared-coefficient-Gram-matrix-and-finite-three-dimensional-shell-updates.md)：H32五件从真57独立，实际只§§1–3，全部均值/真实成员范围明确。
