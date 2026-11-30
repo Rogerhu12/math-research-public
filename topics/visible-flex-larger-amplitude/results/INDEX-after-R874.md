@@ -351,3 +351,5 @@
 - [R1165 — long flat grip and eight exact spatial cap passages on a new thick sphere](R1165-a-long-flat-grip-two-exact-spatial-caps-and-eight-negative-curvature-passages-in-one-thick-sphere.md)：一次g*全reach≥1/held>1.990，两帽与8出口精确；全g未付，完整比较/六jet源保。
 
 - [R1166 — spatial meridian return and central geometric repair](R1166-spatial-meridian-return-with-a-central-stop-repairs-the-diameter-chord-radial-curvature-and-held-witness.md)：held/两旧站/中心经曲率/半壳分离实付，全reach与两角行未付。
+
+- [R1167](R1167-entire-isometric-moving-cap-collars-and-a-forced-transverse-width-in-the-real-prebent-shoulder.md) — 两整角运动帽collar跨真实flat/负K界面，强C²全相等距并接8条2.00长负K出口；深肩若两刚翼夹持，真实材弦给有限宽度障碍，不能只缩条。全2.85道/角隙/共同turn未付。
