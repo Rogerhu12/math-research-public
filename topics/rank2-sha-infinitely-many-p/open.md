@@ -457,3 +457,7 @@ Howard 原 finite/singular 分子的精确 endomorphism 恒等式给 Uℓ=Fℓ�
 ### R1082：原两个高权贡献是指定平方；在明确子列上不能互相抵消（2026-11-30）
 
 完整Sym^(2r)det^(−r)路径标签给原d_r的绝对交数；L∩wL的实际middle格使两个untwisted参考c_r°模p分别为−C_p、+C_p，同一C_p单位。两参考中央值因此非零。Sirolli–Tornaría在真正level32p、原W32=−1/Wp=(−1)^r、全部dyadic及p type-II权上比较D=1,137，给同一真实系数比u_r∈Q_p，u_r²=137^r d_r/c_r°；前条p²整除使u_r∈pZ_p。限制p≡67(mod168)、(137/p)=+1，原(d₂+3d₁)/p²模p为C_p(137⁻²z₂²−3·137⁻¹z₁²)，z_r=u_r/p；因(3·137/p)=−1，该二次型各向异性。原目标门等价于两个指定u_r至少一个p价1，尚未证明此事发生于无穷p。 [完整证明](results/R1082-decorated-central-windings-and-two-original-square-roots.md)。
+
+### R1082：未平移的原 D4 theta 乘积在两个固定坏处都给零投影（2026-11-30）
+
+原ρ的真实conductor为2508p，故两字面ideal theta及其ℓ-depletion在2只有指数2、137指数0。原f=E137在2指数5、137指数2；把两者写到共同大level不会改变原输入的不变性。各辅助角色上的Petersson端点均由2或137任一处的自伴旧向量平均独立消去，故完整特征零群环中的全部P_j严格为零，p-trace、另一p尖点和Uℓ均保此零。早期AA/AB非零问题在该输入上关闭，两原稿逐字附录；真正固定2/137平移及其全部局部公式另行核验。此诊断不涉及不同的两因子BF参考配对。 [完整证明](results/R1082-untranslated-dihedral-product-is-old-at-two-fixed-places.md)。
