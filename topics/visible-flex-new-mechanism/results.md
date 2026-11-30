@@ -521,3 +521,7 @@
 ## R937：真硬直径与所有局部近对的双法球
 
 完整证明 [R937-the-hard-diameter-and-local-moving-normal-ball-pairs.md](results/R937-the-hard-diameter-and-local-moving-normal-ball-pairs.md)。真硬点给 $D^2\ge3233/400$；全局 reach 的局部必要式与固定源法向的矩形全近对充分式分列。独立0/1/2喷流紧支撑场给实际改形方向。七步真输入已由公开46334829478证明全时混对、held与握持；同g、嵌入、动动reach未授。原8角同g的两条曲线/Clairaut硬端必要核随本提交运行。
+
+## R938：两真实 Enneper 硬领要求无限角谱
+
+完整证明 [R938-the-two-Enneper-collars-require-an-unbounded-angular-spectrum.md](results/R938-the-two-Enneper-collars-require-an-unbounded-angular-spectrum.md)。C²精确等距浸入的弱 Gauss–Codazzi 足以导出最高模守恒式；高于二次的有限最高模不能从零硬领中生成，剩余二次模的强制增长与右硬领幅值矛盾。因此二型及 Cartesian 位置均无共同有限 Fourier 截止的精确解。没有给指定阶数的定量误差下界，也没有排除真正无限谱输入或频数递增的近似序列；后续全壳实体须按其真实连续定义计算。
