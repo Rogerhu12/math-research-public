@@ -1,32 +1,47 @@
 {
-  "number": 4037,
-  "message": "ISP 4037: recover the true double activity from a cubic over four positions",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-true-cubic-four-position-4037-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-true-cubic-four-position-4037-8542.md",
+  "number": 4038,
+  "message": "ISP 4038: register the whole C58 all-fields original-multiplicity unique first",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-Gamma0-C58-all-fields-FIRST-4038-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-Gamma0-C58-all-fields-FIRST-4038-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4032 Γ0仅C58，整字段源/输入已根读未跑；4033 Γ非零/4034 J0恢复，4036整J0χ0闭；4037 HB真三次唯一A/C恢复到四位置；4028同y全27；旧尾冻。"
+      "- 外均值5：4038整Γ0 C58全字段/原重数唯一FIRST登记，1639/503全根审，120s/1GiB/135待返；4036整J0χ0闭；4037 HB真A/C四位置，4028同y全27；旧尾冻。"
     ]
   ],
   "openLines": [
     [
-      "1. rankH4",
-      "1. rankH4余211/1⁴；4004固定K/e2整HA、3980HBHC交面已闭。三邻u0分歧4008整f*0闭，4011η位置≤16/4012η付，4024D两头、4025四θ真值、4026全27二次D、4027θ≤960、4028同y首一10/全30列及27/六mean已成；全B固定S_y^960新FIRST仅静态准备。HBx0 4013q/4014f/4022Λ切向、4030真二jet/markedS、4035两真Bjet位置式与V=ζf5后，现[4037真实三次双活动恢复与四位置原模型](results/R150-appendix-unit211-single-B-zero-mean-true-cubic-double-activity-recovery-and-four-position-original-model.md)先用kRZ真误差修V再按(T−B)(T−Z)普通短除，c3=ζ已付。原A−C差付Δ=p²−3q，A*=(9r−pq)/(2Δ)、C*=−p−2A*带全部普通误差；D三差商及完整反向因式保非约化厚度，精确恢复真实A²C。MR/Sym5同时运固定K，原位置仅余R/B/S/Z；全部16P/11N、活动/Z mean、原weights/scales/germ逐差保，不把四必要式说成全临界或有限/空。当前HBx0整图和其它分拆/交层nil仍开放；3971等旧尾冻，普通ISP未完成。"
+      "2. rankH5",
+      "2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5、4+1及3+2 p0整C43已闭；4016整t0闭付t且Δ入I，4020整v=p闭付v−p。4032整Γ0仅C58普通必要覆盖，旧14记录完整成功；现[4038整C58全部字段/原重数唯一FIRST登记](notes/2026-11-30-Gamma0-whole-C58-all-fields-FIRST-registration-8542.md)：源1639/输入503全根审、登记前新目标0调用；同一120s/1GiB/135内完整再生成功必要输入，然后一次QQ全分解/回乘。每域15NUM+15真实DEN+S共31普通cofactor及固定8扫描，唯一S^deg(g)或整支持零直接来源；全15 NUM/DEN/RAW/Quad基实际展开返，再以明确有限多项式DAG保原重数与全部乘积，终端Kold Fopen S^E，未返字段整幂保。待实际结果，不能预称Γ0闭。4033 Γ非零原三参数、4034整J0两参数/PB首一三次、4036整J0χ0闭已成；整个χ0原恢复纯稿继续，旧资源尾冻结，其它分拆和普通ISP开放。"
     ]
   ],
-  "indexEntry": "- **纯普通位置恢复／真三次唯一恢复双活动 A 与简单 C** — [R150-appendix-unit211-single-B-zero-mean-true-cubic-double-activity-recovery-and-four-position-original-model.md](results/R150-appendix-unit211-single-B-zero-mean-true-cubic-double-activity-recovery-and-four-position-original-model.md)。kRZ误差修正后完整短除，旧zeta及A−C来源付首一化/subdiscriminant；A*/C*全部差、判别式三差商与全厚度反向因式双向保原A²C。固定K随MR/Sym5运输，全部原条件回四位置，未称有限或空，0数学执行。",
+  "indexEntry": "- **新 FIRST 登记／整 C58 的全部 QQ 字段与原重数 ordinary 回返** — [4038登记](notes/2026-11-30-Gamma0-whole-C58-all-fields-FIRST-registration-8542.md)。1639行源/503行输入全文根审，0新目标预执行；同一预算必要输入生成、全因子/全31cofactor/固定8源/单一目标、实际15 RAW/Quad基与原重数完整DAG。120s/1GiB/135，待实际返回。",
   "logLines": [
-    "4037纯稿ff2d4fc57858419e68e2ccc890ff1ad204869e8a/13949B/368拆行/SHA25614428380a13f095ddd8fbe4044fbc0cac950c7b6124873356e0281651f06ba89根全文核；0程序/导入/试跑。",
-    "根核Vhat的kRZ修正使B/Z字面同零、两个首一因子的完整普通短除、最高c3=ζ及度≤2原余式；Δ−(A−C)²和A*/C*两个误差逐项重推，全部旧位置差原支持随替换保。",
-    "判别式D的三有限差商逐项核；根用depressed cubic独立核完整反向factor两D误差与K3²−4Δ³=−27D，所有nil厚度保，A双点与C简单点不交换/选根。只给真实因子关联双向，不代全临界理想。",
-    "明确MR=[[r,1],[1,0]]/det−1与Sym5同时运输固定K，旧无穷点保。原16P/11N、活动/Z mean、真实A derivative、weights/scales全按有限差商运输；S/R不加mean，不付未知kRS/ell(R)/新头。四位置相容继续，未称有限或空。"
+    "4038新FIRST源10661b2b9311dc3bda65c3877858efd74e9c3fbf/63537B/1639拆行/SHA256f6c886b1a96cd7495f627b040d7a8b36f8bc846a798ef0a4ffb276918c6d6e6a；输入最终ea2e1e13b3c772953410b1b1b892d11f564c964b/15937B/503拆行/SHA2568c96368c80aee36f9694bb199a8aa4f8e2f9d1aa55e1888eaf441f49a4b68a0e。",
+    "根全文读新header/尾862–1639和完整503输入，逐字确认旧4031从import time起28601字符完整相同，必要生成全在同一新预算；输入仅排版补一个ASCII空格且反向比较，其余与源全冻结。新目标0程序/import/AST/pilot/预因式。",
+    "一次完整QQ全分解/原幂回乘，每域全部15NUM/15实际DEN/S共31普通cofactor再固定8全扫描；唯一S^deg(g)，支持零用实际S=phi cofactor。全部实际15 NUM-DEN-RAW-Quad基展开返，高次原重数/全产品用明确有限DAG，最后旧C58/content代入返Kold Fopen S^E。",
+    "唯一120s/1GiB、外135，导入定义/成功输入再生/全域/普通返回/输出全计时；发布后真实pull核两README再入口。未返字段全原幂保，未预报Gamma0空；资源失败尾禁止改算法/顺序/预算续跑。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-unit211-single-B-zero-mean-true-cubic-double-activity-recovery-and-four-position-original-model.md",
-      "blob": "ff2d4fc57858419e68e2ccc890ff1ad204869e8a",
-      "sha256": "14428380a13f095ddd8fbe4044fbc0cac950c7b6124873356e0281651f06ba89"
+      "path": "topics/invariant-subspace-problem/notes/R150-unit32-entire-gamma-zero-whole-C58-all-fields-original-multiplicities-first.py",
+      "blob": "10661b2b9311dc3bda65c3877858efd74e9c3fbf",
+      "sha256": "f6c886b1a96cd7495f627b040d7a8b36f8bc846a798ef0a4ffb276918c6d6e6a"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/R150-unit32-entire-gamma-zero-whole-C58-all-fields-original-multiplicities-first-input.md",
+      "blob": "ea2e1e13b3c772953410b1b1b892d11f564c964b",
+      "sha256": "8c96368c80aee36f9694bb199a8aa4f8e2f9d1aa55e1888eaf441f49a4b68a0e"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-Gamma0-whole-C58-all-fields-FIRST-registration-8542.md",
+      "content": "# 4038：整 C58 全字段、原重数与完整十五来源的唯一 FIRST 登记\n\n日期：2026-11-30 UTC。会话 Astra-ISP-8542378f-20261127。AI-assisted GPT-6 Astra Pro。\n\n## 已成输入与真正新目标\n\n4031/4032的实际单次计算已完整返回整Gamma0必要C58，结果主提交7caa279a5c75615393451c2e51ceda3e09a7714e。run46407488773/job141809498242/1实际0.264770063秒、exit0、14记录全成；没有失败尾。本次目标是尚未执行的整C58全部QQ不可约因子及原重数的普通原来源回返，不能把泛gcd1当作整Gamma0空。\n\n- 唯一源：R150-unit32-entire-gamma-zero-whole-C58-all-fields-original-multiplicities-first.py；blob10661b2b9311dc3bda65c3877858efd74e9c3fbf，63537 bytes / 1639拆行；SHA256 f6c886b1a96cd7495f627b040d7a8b36f8bc846a798ef0a4ffb276918c6d6e6a。\n- 完整输入：R150-unit32-entire-gamma-zero-whole-C58-all-fields-original-multiplicities-first-input.md；最终blob ea2e1e13b3c772953410b1b1b892d11f564c964b，15937 bytes / 503拆行；SHA256 8c96368c80aee36f9694bb199a8aa4f8e2f9d1aa55e1888eaf441f49a4b68a0e。\n- 唯一调用名：ISP-8542-20261130-Gamma0-whole-C58-all-fields-4038-first。\n- 新目标登记前数学调用数0：无import、AST、预因式、字段试算、pilot或预算外系数生成。\n\n## 全文静态根审核\n\n根已读新增header1–25和新字段/DAG尾862–1639，且逐字符确认旧成功4031从import time起到末尾的28601字符完整等于新源offset1442起的块。旧4031全854行曾根审并已实际全部成功。这次不调用旧文件或入口：必要输入生成位于同一新程序、同一个120秒绝对时钟内。\n\n完整数学输入503行全文根读；最终input仅把一个无效LaTeX命令补ASCII空格，已经逐字反向比较确认，数学内容和源没有变化。源码与输入现冻结。\n\n## 固定范围、全部字段与唯一目标\n\n全五物理行、真实D/P/N/mean、全十五Quad先成，实际十五奇零和七恢复零全返。由真正NUM/DEN及完整普通清算再生精确C58和旧Kpaid，核对应profile与原ordinary身份。\n\n只一次完整QQ分解，并实际回乘所有因子和原重数。每个整域QQ[x]/phi先返15 NUM、15实际DEN和S的31个普通模数cofactor，再固定八源3,4,7,8,9,12,13,14全扫描。非零支持及非零gcd只尝试一次S^deg(g)；S整体为零时用已返S=phi*(S/phi)的直接ordinary来源。全零八源或目标不整除时保整个phi^m，不删共轭、零头或原厚度。\n\nS=x*c*(3x−1)*R2*(6x−5)*num(VGamma)，只有已刊实际原单位来源；不使用J0/chi新稿支持，不倒K多项式或未知x因子。\n\n## 普通基、原重数与整个乘积\n\n每个成功字段必须实际展开并核：\nsum Li*NUMi+B*phi=S^e；\n随后全部15真正DEN乘回RAW，在原完整Quad里再返同一式。\n\n更高原重数乘子由明确有限差幂多项式DAG给出，全部原phi^m保留；完整产品按固定普通乘积规则合成。根逐项核这两个整数恒等式和最后用旧C58身份、非零有理factor_content替换的终端：\nsum finalLi*NUMi=Kold*Fopen*S^E。\n基层实际展开返回与高层有限DAG严格区分，不声称未展开的高次系数已实际算出。\n\n所有字段/原重数及全部节点/普通规则都记入输出。Fopen非常数仅给剩余必要覆盖；只有Fopen为非零常数且完整返回成功，才可按原恢复误差/自由二次尺度下降给整Gamma0 ordinary1。一般3+2和普通ISP仍未完成。\n\n## 一次资源与执行前规则\n\n唯一120秒 / 1 GiB address space，外135秒；必要成功输入再生、导入、定义、全QQ分解、全部域/原cofactor/厚度/产品和输出全计同一时钟。Python3.12.14、python-flint0.9.0依赖安装只在数学预算前，源不另作预运行。\n\n本登记实际推送后再真实pull --rebase，检查根和本题README；有变化先读差异后按新规处理。实际run/job/attempt、退出码、时长、每个已返边界及未返回尾必须完整登记。资源失败不得更改算法、顺序或预算重跑其未返尾。\n"
     }
-  ]
+  ],
+  "firstRun": {
+    "stem": "R150-unit32-entire-gamma-zero-whole-C58-all-fields-original-multiplicities-first",
+    "invocation": "ISP-8542-20261130-Gamma0-whole-C58-all-fields-4038-first",
+    "sourceSha256": "f6c886b1a96cd7495f627b040d7a8b36f8bc846a798ef0a4ffb276918c6d6e6a",
+    "inputSha256": "8c96368c80aee36f9694bb199a8aa4f8e2f9d1aa55e1888eaf441f49a4b68a0e"
+  }
 }
