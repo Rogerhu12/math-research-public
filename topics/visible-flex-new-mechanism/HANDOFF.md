@@ -30,7 +30,7 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 
 [真圆弧10态](results/R935-ten-changes-from-rounded-meridians-and-their-independent-transverse-failure.md)run46533288314/官档15432857310：5共同设计后5同g，冻SHAf2ee9b72cff68b4abdc81d1d14c60533897102b656416689d239a4ed55a194a1。独η114.95233/κτ180.91743/球−.28182883，有限材料比.47201/Dsample5.30917；同对.03113→1.66857、应短≥1.06183。初比较4/3208065154ns、主175/167582158486ns；空间把手只点格正而独圈失败，未混进母优化。
 
-[真斜中段/round力](results/R935-oblique-spatial-meridians-and-the-fixed-metric-round-sphere-force.md)及[正纬钟/真实周长](results/R935-the-actual-rounded-latitude-lengths-and-their-positive-material-clocks.md)各自接真10/同f2ee：原q、整末圈、XYZ和固定g力同体；固定G不重置，纯钟不改像/reach。77纬两求积，旧短/长相各锚新对，完整三Gram/双谱/双球/两O3/D仍开。
+[真斜中段/round力](results/R935-oblique-spatial-meridians-and-the-fixed-metric-round-sphere-force.md)及[正纬钟/真实周长](results/R935-the-actual-rounded-latitude-lengths-and-their-positive-material-clocks.md)各自接真10/同f2ee：原q、整末圈、XYZ和固定g力同体；固定G不重置，纯钟不改像/reach。77纬两求积，旧短/长相各锚新对，全g/reach仍开。[有限容差双环比较](results/R935-two-concentric-material-annuli-at-finite-metric-error-and-positive-reach.md)5件只对重构有限系数及显式余量给有向结论，原父未存表SHA/解析模型未排；不拦两真实空间续算。
 
 ## R940B：同固定B11初g的两真路径与全空间正框
 
@@ -52,7 +52,7 @@ C19/C21→C24及独C10的真源/费/峰沿notes，不合步。[Green实际0增](
 
 [等面积实体收短/展宽](results/R938-a-thick-area-preserving-contraction-that-retains-the-labelled-Gaussian-curvature-measure.md)保持同强初g：真实j从1至.1、全转区不改标签曲率方向，横面真展宽，以A=A00+P(l+2w)+4wl定w。解析母全时K dA逐材不变/总面积不变/reach≥.102，末l=.1005、w<.314、D1<.847、δmat>.338/δE>.070；全g仍变。8件接真58原q，迁移倍率1/.35/0分别记录，全部帽/宽面XYZ释放并容许>.29实变。原四幅点不再硬锁；新母reach/幅不授任意修后候选，三Gram/双球/曲率/实际全K面积/两O3同体读。
 
-[整转平移](results/R938-a-translating-complete-turn-with-two-rigid-caps-and-exact-longitudinal-length.md)D0<.600/τ=.0600，同g全侧仍开。真123官档15429211465后释放两像径点，[新145/1006](notes/2026-11-30-r938-two-mobile-diameter-labels-and-145-new-cartesian-updates-of-the-translating-turn.md)run46527121561/官档15431591535/1042962219957ns，q9e531f…3fae4b，原钟.5、另母幅0。末独η2.5740144/κτ2.505156/球1.9921495，全时球2.117644@.625，0全门。二固定材料幅.2089204；实两手性.229928/.230031，移动弦.6164783给像见证.008239扣位置误差；另两短路尚超.03090/.02949。独横测地残差−14.42150与曲率邻峰保留，五源接真145全部q，原123仅定12局部中心原顺序；添独峰常/线/二次窗及两整帽广列，固定F0六迹算Γ/K，局部主值Gauss框与全XYZ拟合/原全J交替，末留出15格。
+[整转平移母族](results/R938-a-translating-complete-turn-with-two-rigid-caps-and-exact-longitudinal-length.md)D0<.600/τ=.0600、同g全侧未成。真123后[另加145](notes/2026-11-30-r938-two-mobile-diameter-labels-and-145-new-cartesian-updates-of-the-translating-turn.md)run46527121561/官档15431591535/1042962219957ns，q9e531f…3fae4b，原钟.5。独η2.57401/κτ2.50516/球1.99215，全时球2.11764@.625；实两O3.229928/.230031，移动弦.616478给像见证须扣误差。横测地残差−14.4215及近谱峰保留；5源接完整真145与原123仅定的12中心，添局部二次窗/两帽广XYZ，固定F0六迹的Gauss框与真实全空间修形同跑。
 
 硬像点、整硬帽及裸母纯重标的限定排除沿结果索引；当前全XYZ/横圈/帽释放均保，精确测地/传播不冒1e−6界。
 

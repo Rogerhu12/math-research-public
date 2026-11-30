@@ -24,3 +24,5 @@
 
 - [螺旋真实6步与相近标签的直接法球读数](notes/2026-11-30-r938-the-six-real-updates-and-the-short-directed-contacts-of-the-helical-sphere.md)：真父/全费/两网失败及数值相消局限。
 - [两有限旋场的闭非平面横圈与径向全g传播](results/R938-closed-nonplanar-transverse-curves-with-exact-material-speed-and-two-finite-rotation-fields.md)：精确横速、真实小C²厚闭族与必要II范围；9件直接继续真6，闭全g仍开。
+
+- [有限度量误差和正reach下的两同心材料环带比较](results/R935-two-concentric-material-annuli-at-finite-metric-error-and-positive-reach.md)：真实闭面距离、C²比较传递与四半径Loewner界；5件对明确重构有限模型作有向求值，原解析输入未被冒称排除。
