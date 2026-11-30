@@ -483,3 +483,7 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 ### R940C：完整自由盘的球坐标消元和空间微分同胚
 
 [完整证明](results/R940C-the-full-free-disk-Dirichlet-problem-for-the-physical-radius-and-spherical-map.md)包含双Dirichlet、能量差与真球面积、C²边迹、固定R定量界、半径驻值及δL/密度微分；紧支世界射线图条件性保各相嵌入。完整厚度、同g及宏观仍开，不从有限能量上估作不可能判断。
+
+### R938：全角正宽 C² 领
+
+[完整正构造与第五阶条件障碍](results/R938-a-uniform-all-angle-collar-and-the-forced-change-of-its-leading-normal-coefficient.md)给 analytic 输入上的全角 O(x⁸) 三Gram、任意正容差共同正宽、下盘和整领含自对的全部 .28 有序球；限定第五阶连续残量不能精确等距。实际有限原函数和完整肩仍保独立缺口。
