@@ -1,12 +1,6 @@
 name: Held10 actual q20 full-depth fixed-input Fourier refinement
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/held10-605683e0-q20-frequency.yml'
-      - 'topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/frequency_refine.py'
-      - 'topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/frequency_fingerprint.mjs'
 permissions:
   contents: read
   actions: read

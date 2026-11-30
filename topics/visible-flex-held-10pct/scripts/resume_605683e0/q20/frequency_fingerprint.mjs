@@ -4,7 +4,7 @@ import {endianness} from 'node:os';
 // The complete finite residual and lossless block encoding of its nodal Jacobian.
 export function fingerprint(ev, states, target, scales, far) {
   const M=target.length, K=2*M, depth=1152;
-  if(endianness()!=='LE' || ![24,32].includes(M) || states.length!==depth+1 ||
+  if(endianness()!=='LE' || ![24,32,48].includes(M) || states.length!==depth+1 ||
      scales.length!==depth+1 || far.length!==M || ev.residuals.length!==depth || ev.flows.length!==depth)
     throw Error('Different complete frequency-refinement domain');
   const f=createHash('sha256'),j=createHash('sha256'),w=createHash('sha256');

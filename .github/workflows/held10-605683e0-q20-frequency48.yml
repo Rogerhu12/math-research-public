@@ -1,0 +1,137 @@
+name: Held10 actual q20 full-depth M48 Fourier refinement
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/held10-605683e0-q20-frequency48.yml'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-605683e0-q20-frequency48
+  cancel-in-progress: false
+jobs:
+  solve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: f4b13ad4e86fb0c43e760c1642d88408d937e9c2
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      FREQUENCY_MODES: '48'
+      PARENT_MODES: '24'
+      PARENT_RUN: '46380551932'
+      PARENT_ARTIFACT: '15358657029'
+      PARENT_SHA: 'e5b57a9e9d18c7da16b4b7a3bbd8b30515b49e619bd39b8a9c5cfb6588f68752'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-held-10pct
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Recover numerical runtime and immutable source revisions
+        run: |
+          python -m pip install numpy==2.3.5 scipy==1.17.0
+          npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/q20-sdk" @actions/artifact@2.3.2
+          python - <<'PY'
+          import json,os,subprocess
+          from pathlib import Path
+          scripts=Path(os.environ['TOPIC'])/'scripts'
+          manifests=[scripts/'prefix_recovery_manifest.json',scripts/'smallcut_manifest_patch.json',
+                     scripts/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json']
+          revs={r['revision'] for m in manifests for r in json.loads(m.read_text())['files']}
+          for rev in sorted(revs|{os.environ['RULES_READ']}):
+              subprocess.run(['git','fetch','--depth=1','--filter=blob:none','--no-tags','origin',rev],check=True)
+          PY
+          git worktree add --detach --no-checkout "$RUNNER_TEMP/q20-rules" HEAD
+          git -C "$RUNNER_TEMP/q20-rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/q20-rules" checkout --detach HEAD
+          git -C "$RUNNER_TEMP/q20-rules" pull --rebase origin main
+          git -C "$RUNNER_TEMP/q20-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/q20-rules" rev-parse HEAD > "$RUNNER_TEMP/q20-rules-heads.txt"
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15328869956'
+          run-id: 46289401719
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/q20-input
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: ${{ env.PARENT_ARTIFACT }}
+          run-id: ${{ env.PARENT_RUN }}
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/q20-full-source
+      - name: Select the runner native Node arithmetic
+        uses: actions/github-script@v8
+        with:
+          script: |
+            require('node:fs').appendFileSync(process.env.GITHUB_PATH,require('node:path').dirname(process.execPath)+'\n');
+      - name: Preserve the actual first field, then solve all original equations and audit
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
+            const {spawn,spawnSync}=require('node:child_process'),tmp=process.env.RUNNER_TEMP,repo=process.env.GITHUB_WORKSPACE;
+            const mode=Number(process.env.FREQUENCY_MODES),work=path.join(tmp,'q20-frequency');
+            if(mode!==48||!['24','32'].includes(process.env.PARENT_MODES))throw Error('Unexpected Fourier mode count');
+            const args=['--kill-after=30s','305m','python','-u',path.join(repo,process.env.TOPIC,'scripts/resume_605683e0/q20/frequency48.py'),
+              '--repo',repo,'--archive',path.join(tmp,'q20-input'),'--source',path.join(tmp,'q20-full-source'),'--work',work,'--parent-modes',process.env.PARENT_MODES,'--source-sha',process.env.PARENT_SHA];
+            const env=Object.fromEntries(Object.entries(process.env).filter(([k])=>!/token|secret|password/i.test(k)));
+            env.NODE_OPTIONS='--max-old-space-size=5100';
+            const client=new (require(path.join(tmp,'q20-sdk/node_modules/@actions/artifact')).DefaultArtifactClient)();
+            const child=spawn('timeout',args,{env,cwd:repo,detached:true,stdio:['ignore','pipe','inherit']});
+            const ended=new Promise((resolve,reject)=>{child.on('error',reject);child.on('close',resolve)});
+            const git=(...args)=>spawnSync('git',['-C',path.join(tmp,'q20-rules'),...args],{encoding:'utf8'});
+            const timer=setInterval(()=>{
+              const pull=git('pull','--rebase','origin','main'),diff=git('diff','--exit-code',process.env.RULES_READ,'HEAD','--','README.md',process.env.TOPIC+'/README.md');
+              if(pull.status!==0||diff.status!==0){try{process.kill(-child.pid,'SIGTERM')}catch{};return}
+              fs.appendFileSync(path.join(tmp,'q20-rules-heads.txt'),git('rev-parse','HEAD').stdout);
+            },3000000);
+            try{
+              for await(const line of require('node:readline').createInterface({input:child.stdout,crlfDelay:Infinity})){
+                console.log(line);let row;try{row=JSON.parse(line)}catch{continue}
+                if(row.event!=='q20_frequency_packet')continue;
+                if(row.modes!==mode||!['initial','accepted','rejected'].includes(row.kind)||
+                    !/^(initial|packet-\d{4})\.json\.gz$/.test(row.file))throw Error('Unexpected actual native return');
+                const file=path.join(work,row.file);
+                if(crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex')!==row.sha256)throw Error('Complete native field changed');
+                const dir=path.join(tmp,'transport-'+mode+'-'+(row.call||0));fs.mkdirSync(dir);
+                fs.copyFileSync(file,path.join(dir,row.file));
+                for(const n of ['config.json','ready.json','full-H.json','node-arithmetic.json','first-FJ.json'])
+                  if(fs.existsSync(path.join(work,n)))fs.copyFileSync(path.join(work,n),path.join(dir,n));
+                fs.writeFileSync(path.join(dir,'return.json'),JSON.stringify(row,null,2)+'\n');
+                const name='held10-q20-frequency-M'+mode+'-'+row.kind+'-'+(row.call||0)+'-'+process.env.GITHUB_RUN_ID+'-'+process.env.GITHUB_RUN_ATTEMPT;
+                const files=fs.readdirSync(dir).map(n=>path.join(dir,n));
+                try{await client.uploadArtifact(name,files,dir,{retentionDays:7,compressionLevel:1})}
+                catch(e){console.error(e.message);await client.uploadArtifact(name+'-retry',files,dir,{retentionDays:7,compressionLevel:1})}
+              }
+              const code=await ended;if(code!==0)throw Error('Original finite problem process exit '+code);
+            }finally{clearInterval(timer)}
+      - name: Read final project rules
+        if: always()
+        run: |
+          git -C "$RUNNER_TEMP/q20-rules" pull --rebase origin main
+          git -C "$RUNNER_TEMP/q20-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/q20-rules" rev-parse HEAD >> "$RUNNER_TEMP/q20-rules-heads.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-q20-frequency-terminal-M48-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/q20-frequency/*.json
+            ${{ runner.temp }}/q20-frequency/*.jsonl
+            ${{ runner.temp }}/q20-frequency/*.gz
+            ${{ runner.temp }}/q20-rules-heads.txt
+          retention-days: 7
+          compression-level: 1

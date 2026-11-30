@@ -5,8 +5,8 @@
 ## 接手、规则和同步
 
 - 双仓已部分/sparse克隆并实际`pull --rebase origin main`。读公根全部授权/规则、题README、HANDOFF、open、当前log和相关notes；无AGENTS。另读私根/QUEUE及母题D/H/Hausdorff定义。三个子代理均按根§16明确astra/ultra。
-- 公开规则已读提交：`5bc5241835f7707a97f929c81d822d3834bebfd1`（2026-11-30 08:38 UTC实际pull）；相对初读`0ad3c0a3713b95c86c88c76a7a90982a867481ad`两README无差异。根/题blob仍`99c5ad8d06e939e6cfbbab1afdeffa5463f15f18`/`35d9acd0fe2eb3c1d411383c804ee23dc8b44266`。
-- 私库规则初读`95eea390b88022dda515a35b2fb1d331840a3ac0`；最新实际pull至`dff12067fde201b488d4a481adc2847fa00620c6`（2026-11-30 07:49 UTC实际pull并核），私根无差异。成功认领提交`cdfcbc018a079404d1acba128ae25e9aedbbeaab`；QUEUE仍准确为“进行中（Astra-held10-605683e0-20261130 / 2026-11-30）；在 math-research-public”。
+- 公开规则已读提交：`b4a8b95de3765471812a37eef19060b5321d475b`（2026-11-30 08:40 UTC实际pull）；相对初读`0ad3c0a3713b95c86c88c76a7a90982a867481ad`两README无差异。根/题blob仍`99c5ad8d06e939e6cfbbab1afdeffa5463f15f18`/`35d9acd0fe2eb3c1d411383c804ee23dc8b44266`。
+- 私库规则初读`95eea390b88022dda515a35b2fb1d331840a3ac0`；最新实际pull至`fa03a86b12a58db7c8822fd68812d080e3e744ec`（2026-11-30 08:31 UTC实际pull并核），私根无差异。成功认领提交`cdfcbc018a079404d1acba128ae25e9aedbbeaab`；QUEUE仍准确为“进行中（Astra-held10-605683e0-20261130 / 2026-11-30）；在 math-research-public”。
 - 每次pull检查两README差异，至少每小时双仓真pull；每条结论终端commit/push，非快进立即pull --rebase再推至成功，不force。令牌只在命令行。再生大数据不进Git/Release。H<10KB，单MD<100KB。
 - 当前公树`/workspace/scratch/605683e0e161/visible-flex-public`，私树`../private-queue`，07:02 UTC宿主更换后旧本地字节丢失，双仓已重克隆/真pull；按原Actions ID恢复所需完整场到`/tmp/held10-605683e0-artifacts/`，未取回者不得冒路径仍可用。
 - [接手时完整原H](https://github.com/Rogerhu12/math-research-public/blob/0ad3c0a3713b95c86c88c76a7a90982a867481ad/topics/visible-flex-held-10pct/HANDOFF.md)保全部旧读头、原完整来源、本地未推状态。原R1–R127保留，不重做已登记结论。当前文献复核继续；Hu 2026-11原文与本仓库同源，不当作独立量化10%结论。
@@ -21,9 +21,9 @@
 
 原S36 λ=.3754538333421505/M48真接受的完整field/QR随旧host丢失，当前只有SHA/旧路径，已查归档无完整副本；新S58转入不冒超过旧.375。原.40/.3875仅部分Newton。
 
-实际新续算：G run46363198090已新增8档原接受，[最新完整G009](notes/2026-11-30-605683e0-slow36-G009-field.md)为G=.06884835774662057/M48/1387点，RMS1.9746256e−7/metric2.5989671e−8，artifact15357665526全场已回收，仍是线性端口；原作业继续。S36 run46363198290尚无新接受回执。二者源`1eedcedfc`；q20原4×16 run46363534336（`f30ddb59`）仍续算。mixed64 run46364730029/job141667663757（`0fe13c815`）从真post-Newton场接新J，max_nodes=12000而原门不变，暂无新接受。
+实际新续算：G run46363198090已新增8档原接受，[最新完整G009](notes/2026-11-30-605683e0-slow36-G009-field.md)为G=.06884835774662057/M48/1387点，RMS1.9746256e−7/metric2.5989671e−8，artifact15357665526全场已回收，仍是线性端口；原作业继续。S36 run46363198290尚无新接受回执。二者源`1eedcedfc`；q20原4×16 run46363534336已真接受.01（15356453573，包7d99fa6a…，原残差9.77746e−10），继续后续；旧warmup失败不再冒最新状态。mixed64 run46364730029/job141667663757（`0fe13c815`）从真post-Newton场接新J，max_nodes=12000而原门不变，暂无新接受。
 
-q20 [16×4实际原返回](notes/2026-11-30-605683e0-q20-finer-accepted.md)首次.01全55344行4.06302348e−11通过，旧4×16收缩仍2.759e−8未过，非收敛证明。run46366984180继续同源全高度倍率；[当前.06375完整场的24→32模入口](notes/2026-11-30-605683e0-q20-full-frequency-input.md)已绑定15355836649/完整SHA2a28cb52…，实际Q/L升模及全DN/audit进行中，初场/首全F/J指纹逐一远存。
+q20 [16×4实际原返回](notes/2026-11-30-605683e0-q20-finer-accepted.md)首次.01全55344行4.06302348e−11通过，旧4×16收缩仍2.759e−8未过，非收敛证明。run46366984180继续同源全高度倍率；[当前.06375完整场的24→32模入口](notes/2026-11-30-605683e0-q20-full-frequency-input.md)已绑定15355836649/完整SHA2a28cb52…，run46380551932的M24完整DN/audit已回（15358657029，包e5b57a9e…，metric5.83175e−10），M32仍求解；[M48/512](notes/2026-11-30-605683e0-q20-frequency48-entry.md)直接从该真M24父场并行全110688行。初场/全F/J即时远存。
 
 新恢复代码集中`scripts/resume_605683e0/`；q20、G/λ和几何/文献代理并行，根统一提交/推送/Actions。代码入口不算求解结果。新真接受须立即保完整场，避免只依宿主退出上传。
 
@@ -41,12 +41,12 @@ q20 [16×4实际原返回](notes/2026-11-30-605683e0-q20-finer-accepted.md)首�
 - R108/R115固定帽及相位群可证全E(3)非全等，必须同一闭图；R111/R118插柱与整像距离须先有同场reach。R97–R101/R110/R114固定g精化/全时接口须实际导数/逆界，有限差不是Cauchy证明。
 - R119/R120/R123/R124是不同物理输入；R125必要值约束最终几何，不能拒合法中间小G。
 
-mixed15/M64 新诊断：[完整计数](notes/2026-11-30-605683e0-mixed15-m64-mesh-return.md)实读2414格RMS，原加点需2415+437+2×1575=6002，恰超资源上限6000；只有1个J/1次满步/21次merit拒/0域拒。已保存post-Newton全场SHA6557ef80…，新点未组装过下一个J。可增加网格容量而不动RMS/BC/metric接受门；当前仍未接受。
-
-[真实metric分量](notes/2026-11-30-605683e0-mixed15-metric-components.md)重建原M48五次场，三项E/F/G均越1e−6；三峰的省略角速度比保留模径向误差大多个量级。原同G的M24/M48实际δ也不同，不是同g精化。M64/M96同场投影仅用于选择下一实际求解空间，不改变旧场metric或原接受状态。
+mixed15/M64 [原6002点需求](notes/2026-11-30-605683e0-mixed15-m64-mesh-return.md)与[真实metric三分量](notes/2026-11-30-605683e0-mixed15-metric-components.md)已登记：2415点post-Newton全场SHA6557ef80…起续，原6000资源门扩大12000而科学门不变。旧M48三项metric均失败，省略高角速主导；虚拟投影和不同δ的场不算固定g精化。
 
 ## 当前继续
 
-1. 原53完整场已逐字恢复：run46372353310/artifact15355222179，SHA f89b074e…；[384修补及真实DN](notes/2026-11-30-605683e0-q20-384-audit-and-short-DN.md)保原F/J，原54×48场/74×24DN已实际返回，metric6.1858e−6仍失败。原prefix因旧FFT退出，修补后直接续归档场。原全深双场stitch仍运行，λ<1只算带48行临时接口项，最新λ=.03125已远存15357791748（全场SHA7b25bff4…）；须λ=1归零并独验全55344行/真DN。原fine run46366984180已真到.064375（15357907175，残差4.0483e−10），并非满幅；cone run46372470126已恢复新.24原58完整SHA c8f8ef90…至15355362203，[新前缀联解/全深入口](notes/2026-11-30-605683e0-cone58-DN-and-full-input.md)已发布；[58同g升模](notes/2026-11-30-605683e0-geometry-cone58-frequency.md)真M40 metric1.99645e−7/残差4.07504e−10，只有58段取样，未付完整尾/接缝/全时；[58重网格域故障](notes/2026-11-30-605683e0-cone58-new-mesh-domain.md)已定位原209→625中点，直接R130重建625真实正域初猜，保原方程/RMS/BC，专属cone625立即真联解；cone-full46376693206首F/J前的raw计数已修9，不改1152段，继续实际升模/全深。
+1. 原53完整场已逐字恢复：run46372353310/artifact15355222179，SHA f89b074e…；[384修补及真实DN](notes/2026-11-30-605683e0-q20-384-audit-and-short-DN.md)保原F/J，原54×48场/74×24DN已实际返回，metric6.1858e−6仍失败。原53修补后run46376400483终包15356997865确认MemoryError，真实网1725点；保全矩阵分块/直接CSC重入准备中。原全深双场stitch仍运行，λ<1只算带48行临时接口项，最新λ=.03125已远存15357791748（全场SHA7b25bff4…）；须λ=1归零并独验全55344行/真DN。原fine run46366984180已真到.064375（15357907175，残差4.0483e−10），并非满幅；cone run46372470126已恢复新.24原58完整SHA c8f8ef90…至15355362203，[新前缀联解/全深入口](notes/2026-11-30-605683e0-cone58-DN-and-full-input.md)已发布；[58同g升模](notes/2026-11-30-605683e0-geometry-cone58-frequency.md)真M40 metric1.99645e−7/残差4.07504e−10，只有58段取样，未付完整尾/接缝/全时；[58重网格域故障](notes/2026-11-30-605683e0-cone58-new-mesh-domain.md)已定位原209→625中点，直接R130重建625真实正域初猜，保原方程/RMS/BC，专属cone625立即真联解；cone-full46376693206首F/J前的raw计数已修9，不改1152段，继续实际升模/全深。
 2. G/λ接最新完整pre-J，保原BC/RMS/metric、升模/缩步和最终DN/fixed控制流。拿到更高原场则优先续它；字段不存在不冒保留。
 3. 全尾/深领/帽共享Cartesian两jet后冻结最终g/t域，付全域全时几何、metric、精化和网格。未完成不标完成、不以条件窗口或阶段报告收尾。
+
+[原低A局域谱与换图](notes/2026-11-30-605683e0-q20-low-A-physical-angle.md)已推8220e318：已解带外缺陷决定升模方向；换图四边二jet未合，单cell九个真实解不冒全深。
