@@ -111,4 +111,4 @@ root于2026-11-30T13:58:17.040225+00:00在公共Actions临时partial sparse clon
 <!--run147-r1155-finite-geometry-joint-cartesian-->147 [实测](notes/run147-r1155-finite-geometry-joint-cartesian-46418667512-1.json) 双README真pull 61a5629a8a5e2688cd1253e97a00b80b0ccef2a2
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 321956e9c18d83ae34acd1098d2a0f779bc01d7e
 <!--run147-r1155-finite-geometry-cap-and-rim-->147 [实测](notes/run147-r1155-finite-geometry-cap-and-rim-46418667512-1.json) 双README真pull 888667434bf5a756306b19015f49c5906ce4c8f8
-<!--run149-r1180-full-signed-tube-interval-->149 [实测](notes/run149-r1180-full-signed-tube-interval-46433859874-1.json) 双README真pull 19338e26ab95545483a024c1f5db55a6c5b4c6d3
+<!--run149-r1180-full-signed-tube-interval-->149 [实测](notes/run149-r1180-full-signed-tube-interval-46433859874-1.json) 双README真pull 09d894ebf7527bbd9e69f31d290b17b311cc27d6
