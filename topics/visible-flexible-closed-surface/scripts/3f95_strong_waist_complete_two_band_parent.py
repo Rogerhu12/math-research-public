@@ -1,4 +1,4 @@
-"""Importable complete R395 physical parent, including the literal 62de or 93a two-band field."""
+"""Importable complete R395 physical parent, including the literal 62de or 93a or e7df two-band field."""
 import argparse
 import hashlib
 import importlib.util
@@ -15,7 +15,9 @@ S=load('3f95_short_waist_rolled_two_bands')
 FIELDS={'362426ffb723cfa8f65db18897cacc24e3bd86c8c1cbb81e69840980f58ec392':
         '62deb2256445ec3e63295c2f81e90c928b09f4f8e47bab6a0867a1a663af6432',
         '9f09643cfa49631c23047149661c6581c37d0348bf437d43de031588aeb78d64':
-        '93a22f7f141d9c1fcb7696cab2dc2bae150d9bdcdaeccb07a290525c56974d45'}
+        '93a22f7f141d9c1fcb7696cab2dc2bae150d9bdcdaeccb07a290525c56974d45',
+        '5e7e9572bdd6327eb559dee0309e916fe4ab1513af03df8b36fb1203dd1fa5b4':
+        'e7df5e2c39b8910df612217c53884b8b932ef97e36104eaca88ca6602f37b17a'}
 class Outer(R.Outer):
     def __init__(self,shoulder,field):
         super().__init__(shoulder)
