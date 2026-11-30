@@ -1,0 +1,359 @@
+{
+  "kind": "finite_component_peak_and_fixed_field_velocity_decomposition",
+  "source_artifacts": {
+    "mixed15_full": 15338811444,
+    "hash_identical_M48_port": 15334753534,
+    "hash_identical_M64_port": 15327106363
+  },
+  "script_sha256": "69ec0d29e90e7b0e3759b6976ee6e62e3614d6881ce428207fe272e64c49d35b",
+  "fields": [
+    {
+      "case": "accepted24",
+      "source_run": "9a1534e8aea2f0d0f996860448716a27981230433c54009c1115e98c2f182ce3",
+      "source_G": 0.005659015962462307,
+      "original_finite_metric": 3.477989481631607e-07,
+      "physical_sha256": "fee4fbdd58b8e22ea722f410978088716413466db692ce4ec6af9f5d071f6c89",
+      "radial_nodes": 4886,
+      "angles": 1168,
+      "components": [
+        {
+          "component": "E-1",
+          "l1": 1.710110893264789e-07,
+          "s": 0.20513527349825939,
+          "grid_index": 1752,
+          "dominant_signed_frequency": -75,
+          "dominant_abs": 1.9878611754705645e-08,
+          "fft_angle": "psi",
+          "physical_chart": "original material theta derivatives",
+          "velocity_split": {
+            "resolved": {
+              "velocity_linf": 1.844810125917444e-10,
+              "arclength_rate_l1": 5.377368209629567e-10
+            },
+            "omitted": {
+              "velocity_linf": 2.3337900469231423e-06,
+              "arclength_rate_l1": 1.2285538615664092e-05
+            },
+            "total": {
+              "velocity_linf": 2.3338935237366808e-06,
+              "arclength_rate_l1": 1.2285949053511413e-05
+            },
+            "recombination_linf": 0.0,
+            "virtual_cutoffs_on_same_field": [
+              {
+                "cut_modes": 24,
+                "velocity_tail_linf": 2.3337900469927244e-06,
+                "arclength_rate_tail_l1": 1.2285538630977086e-05,
+                "native_projection_linf_difference": 2.8737795021265e-16
+              },
+              {
+                "cut_modes": 26,
+                "velocity_tail_linf": 1.1226348038131984e-06,
+                "arclength_rate_tail_l1": 8.24656941444775e-06
+              },
+              {
+                "cut_modes": 32,
+                "velocity_tail_linf": 7.466979965702073e-09,
+                "arclength_rate_tail_l1": 4.3160471786793665e-07
+              },
+              {
+                "cut_modes": 40,
+                "velocity_tail_linf": 7.554638742912951e-10,
+                "arclength_rate_tail_l1": 5.13198616557056e-09
+              },
+              {
+                "cut_modes": 48,
+                "velocity_tail_linf": 2.388953751192305e-11,
+                "arclength_rate_tail_l1": 1.061520702293202e-09
+              }
+            ]
+          }
+        },
+        {
+          "component": "F/a",
+          "l1": 1.2734649288927265e-07,
+          "s": 0.21027029545030904,
+          "grid_index": 1810,
+          "dominant_signed_frequency": 75,
+          "dominant_abs": 1.5819071204142217e-08,
+          "fft_angle": "psi",
+          "physical_chart": "original material theta derivatives",
+          "velocity_split": {
+            "resolved": {
+              "velocity_linf": 1.6903191668737228e-10,
+              "arclength_rate_l1": 5.259679068294528e-10
+            },
+            "omitted": {
+              "velocity_linf": 2.754312018317145e-06,
+              "arclength_rate_l1": 1.3256559506916871e-05
+            },
+            "total": {
+              "velocity_linf": 2.7543934664601846e-06,
+              "arclength_rate_l1": 1.3256886726555453e-05
+            },
+            "recombination_linf": 0.0,
+            "virtual_cutoffs_on_same_field": [
+              {
+                "cut_modes": 24,
+                "velocity_tail_linf": 2.7543120183762226e-06,
+                "arclength_rate_tail_l1": 1.32565595171704e-05,
+                "native_projection_linf_difference": 2.5673907444456745e-16
+              },
+              {
+                "cut_modes": 26,
+                "velocity_tail_linf": 1.2328874300876196e-06,
+                "arclength_rate_tail_l1": 9.453156021217246e-06
+              },
+              {
+                "cut_modes": 32,
+                "velocity_tail_linf": 7.518460546978285e-09,
+                "arclength_rate_tail_l1": 5.024280033589369e-07
+              },
+              {
+                "cut_modes": 40,
+                "velocity_tail_linf": 9.403139483800868e-10,
+                "arclength_rate_tail_l1": 6.842569226765495e-09
+              },
+              {
+                "cut_modes": 48,
+                "velocity_tail_linf": 5.1309181350836146e-11,
+                "arclength_rate_tail_l1": 1.410743365794028e-09
+              }
+            ]
+          }
+        },
+        {
+          "component": "G/a^2-1",
+          "l1": 3.477989481779712e-07,
+          "s": 0.23089891811974986,
+          "grid_index": 1995,
+          "dominant_signed_frequency": 72,
+          "dominant_abs": 4.475820376903957e-08,
+          "fft_angle": "psi",
+          "physical_chart": "original material theta derivatives",
+          "velocity_split": {
+            "resolved": {
+              "velocity_linf": 5.068184548964655e-15,
+              "arclength_rate_l1": 2.2920485358205177e-14
+            },
+            "omitted": {
+              "velocity_linf": 8.997726398621284e-07,
+              "arclength_rate_l1": 4.6445950807750075e-06
+            },
+            "total": {
+              "velocity_linf": 8.997726391007118e-07,
+              "arclength_rate_l1": 4.6445950795750295e-06
+            },
+            "recombination_linf": 2.407412430484045e-35,
+            "virtual_cutoffs_on_same_field": [
+              {
+                "cut_modes": 24,
+                "velocity_tail_linf": 8.997726398797371e-07,
+                "arclength_rate_tail_l1": 4.6445950844918745e-06,
+                "native_projection_linf_difference": 9.540979117872439e-17
+              },
+              {
+                "cut_modes": 26,
+                "velocity_tail_linf": 3.2282188881754693e-07,
+                "arclength_rate_tail_l1": 2.954037112820162e-06
+              },
+              {
+                "cut_modes": 32,
+                "velocity_tail_linf": 2.0860370497071635e-08,
+                "arclength_rate_tail_l1": 1.1669523567051044e-07
+              },
+              {
+                "cut_modes": 40,
+                "velocity_tail_linf": 1.0962707324550309e-10,
+                "arclength_rate_tail_l1": 7.528757231072103e-09
+              },
+              {
+                "cut_modes": 48,
+                "velocity_tail_linf": 2.0699118846476883e-11,
+                "arclength_rate_tail_l1": 2.0966221582436227e-10
+              }
+            ]
+          }
+        }
+      ],
+      "metric": 3.477989481779712e-07,
+      "difference_from_original_metric": 1.4810476961859848e-17
+    },
+    {
+      "case": "lifted48",
+      "source_run": "fdac27b3d502ea37140b45bb17cc0e9d8e30789568a42640abb056935883c6c0",
+      "source_G": 0.007669671549324115,
+      "original_finite_metric": 2.059713295798823e-06,
+      "upper_before_J_sha256": "e78e0770203a063e8b8b37a5a9df928654f8c29dc7849c9b9693f48737a13e35",
+      "nodes": 2415,
+      "forward_replay_linf": 1.0339757656912846e-24,
+      "forward_replay_exact": false,
+      "common_projection_difference_max": 1.1495342472237022e-15,
+      "radial_nodes": 4978,
+      "angles": 2320,
+      "components": [
+        {
+          "component": "E-1",
+          "l1": 1.7178928950204138e-06,
+          "s": 0.19475896624658676,
+          "grid_index": 1642,
+          "dominant_signed_frequency": 141,
+          "dominant_abs": 2.17321356742185e-07,
+          "fft_angle": "psi",
+          "physical_chart": "original material theta derivatives",
+          "velocity_split": {
+            "resolved": {
+              "velocity_linf": 1.2094888086788417e-14,
+              "arclength_rate_l1": 2.873177606860181e-13
+            },
+            "omitted": {
+              "velocity_linf": 1.3918220186660295e-05,
+              "arclength_rate_l1": 0.00015671250790573693
+            },
+            "total": {
+              "velocity_linf": 1.3918220186739812e-05,
+              "arclength_rate_l1": 0.00015671250791798457
+            },
+            "recombination_linf": 0.0,
+            "virtual_cutoffs_on_same_field": [
+              {
+                "cut_modes": 48,
+                "velocity_tail_linf": 1.3918220186707806e-05,
+                "arclength_rate_tail_l1": 0.0001567125079634219,
+                "native_projection_linf_difference": 5.169475958410885e-16
+              },
+              {
+                "cut_modes": 50,
+                "velocity_tail_linf": 7.867846079437117e-06,
+                "arclength_rate_tail_l1": 0.00012519882993292949
+              },
+              {
+                "cut_modes": 56,
+                "velocity_tail_linf": 6.278530235508165e-07,
+                "arclength_rate_tail_l1": 1.572860776046634e-05
+              },
+              {
+                "cut_modes": 64,
+                "velocity_tail_linf": 3.7411286418431015e-07,
+                "arclength_rate_tail_l1": 3.08635073605923e-06
+              },
+              {
+                "cut_modes": 96,
+                "velocity_tail_linf": 3.011920138112965e-09,
+                "arclength_rate_tail_l1": 1.4441615164013192e-07
+              }
+            ]
+          }
+        },
+        {
+          "component": "F/a",
+          "l1": 1.62230091605474e-06,
+          "s": 0.22522960005559406,
+          "grid_index": 1975,
+          "dominant_signed_frequency": 150,
+          "dominant_abs": 2.4577198132821547e-07,
+          "fft_angle": "psi",
+          "physical_chart": "original material theta derivatives",
+          "velocity_split": {
+            "resolved": {
+              "velocity_linf": 1.2003133454350192e-14,
+              "arclength_rate_l1": 1.4694487445082883e-13
+            },
+            "omitted": {
+              "velocity_linf": 2.3460874578334144e-05,
+              "arclength_rate_l1": 0.0004056893790079177
+            },
+            "total": {
+              "velocity_linf": 2.346087457904569e-05,
+              "arclength_rate_l1": 0.00040568937900869973
+            },
+            "recombination_linf": 4.235164736271502e-22,
+            "virtual_cutoffs_on_same_field": [
+              {
+                "cut_modes": 48,
+                "velocity_tail_linf": 2.3460874578341824e-05,
+                "arclength_rate_tail_l1": 0.00040568937901907316,
+                "native_projection_linf_difference": 2.0469737016526324e-16
+              },
+              {
+                "cut_modes": 50,
+                "velocity_tail_linf": 9.902399879640791e-06,
+                "arclength_rate_tail_l1": 0.0002122258919571088
+              },
+              {
+                "cut_modes": 56,
+                "velocity_tail_linf": 9.975389419565915e-07,
+                "arclength_rate_tail_l1": 1.9867986034101494e-05
+              },
+              {
+                "cut_modes": 64,
+                "velocity_tail_linf": 8.476743958254171e-07,
+                "arclength_rate_tail_l1": 6.871590708972003e-06
+              },
+              {
+                "cut_modes": 96,
+                "velocity_tail_linf": 1.3328825895400588e-08,
+                "arclength_rate_tail_l1": 6.320162119291263e-07
+              }
+            ]
+          }
+        },
+        {
+          "component": "G/a^2-1",
+          "l1": 2.0597132957925226e-06,
+          "s": 0.23178108999431812,
+          "grid_index": 2011,
+          "dominant_signed_frequency": 150,
+          "dominant_abs": 3.5813245052612725e-07,
+          "fft_angle": "psi",
+          "physical_chart": "original material theta derivatives",
+          "velocity_split": {
+            "resolved": {
+              "velocity_linf": 6.856179056110276e-11,
+              "arclength_rate_l1": 5.460259395001201e-10
+            },
+            "omitted": {
+              "velocity_linf": 1.345367213126398e-05,
+              "arclength_rate_l1": 0.00017280721565736444
+            },
+            "total": {
+              "velocity_linf": 1.3453681765769817e-05,
+              "arclength_rate_l1": 0.00017280705550978164
+            },
+            "recombination_linf": 4.235164736271502e-22,
+            "virtual_cutoffs_on_same_field": [
+              {
+                "cut_modes": 48,
+                "velocity_tail_linf": 1.3453672131273517e-05,
+                "arclength_rate_tail_l1": 0.0001728072156590615,
+                "native_projection_linf_difference": 1.3183898417423734e-16
+              },
+              {
+                "cut_modes": 50,
+                "velocity_tail_linf": 5.7209972913757035e-06,
+                "arclength_rate_tail_l1": 0.00016116710739723182
+              },
+              {
+                "cut_modes": 56,
+                "velocity_tail_linf": 9.965064354033557e-07,
+                "arclength_rate_tail_l1": 1.5866534626556008e-05
+              },
+              {
+                "cut_modes": 64,
+                "velocity_tail_linf": 4.326822654010042e-07,
+                "arclength_rate_tail_l1": 5.14187298472668e-06
+              },
+              {
+                "cut_modes": 96,
+                "velocity_tail_linf": 1.0692261234886767e-08,
+                "arclength_rate_tail_l1": 3.895451537496905e-07
+              }
+            ]
+          }
+        }
+      ],
+      "metric": 2.0597132957925226e-06,
+      "difference_from_original_metric": -6.300231061677486e-18
+    }
+  ]
+}
