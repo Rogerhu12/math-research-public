@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **完整有限位置商／三邻u0分歧的整个η两行商至多16维** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-entire-eta-position-quotient-and-sixteen-dimensional-bound.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-entire-eta-position-quotient-and-sixteen-dimensional-bound.md)：新六行/15子式证书在纯位置环付两η头理想1；真首一ω二次给16维底环，完整Fitting与31次普通返回保双头nil厚度并恢复η。没有把单头先设单位，不称整个临界方案16维，θ/邻根/权和尺度仍保。
+
 - **实际完整首算／准确t0全十五原来源的必要C39普通覆盖** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-full-fifteen-first-necessary-C39-ordinary-cover.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-full-fifteen-first-necessary-C39-ordinary-cover.md)；[实际12记录与执行回执](notes/2026-11-30-unit32-zero-odd-jet-full15-fixed7-first-8542-metadata.json)。0.364579160秒、exit0；七源全扫gcd1但QQ(x)真分母清为Dx48，完整15 NUM/DEN与RAW普通返回后仅剥旧c九次，得到C39必要条件。全部未知x纤维和重数保留，不称t0已空，无本次失败尾。
 
 - **唯一新数学目标登记／准确t0全十五原源与固定七源普通投影** — [完整输入](notes/2026-11-30-unit32-zero-odd-jet-full15-fixed7-first-8542-input.md)；[完整源码](notes/2026-11-30-unit32-zero-odd-jet-full15-fixed7-first-8542.py)。808行source、324行input全文静核，0预执行。完整真乘法/D/T1及P/N/mean先形成，固定七源带全十五标签，唯一S^deg(g)目标；成功必须清全QQ(x)分母及回所有RAW来源，仅剥已付c并保未知x纤维。内120秒/1GiB/外135，当前不预报结果。
