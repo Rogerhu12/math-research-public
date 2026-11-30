@@ -356,3 +356,6 @@
 
 
 **R1082：标量Frobenius下原完整Heegner轨的整分点和**：在全部实际Yg的p²分点域选中央化驯H的真lift，Fr=(1+p)I modp⁴给E(F(r^p))p=E[p²]、每个Yg,p=m⁻¹Pq,p∈E[p]；全q−1条原线逐p-Frobenius轨取相容p分点，整和严格等于Pq,p。受限单点非零可检测原首导；不以无约束单点不可除性替该非零。 [完整证明](results/R1082-classical-scalar-centralizer-full-physical-orbit.md)。
+
+
+**R1082：经典条件判据适用于固定E389的所有充分大超奇异p**：p在K−7分裂或惰均可，H⁰=0、usual semilocal负singular维1给负strict H²≤2；实际R₂ strict局部零复形不需要环类层在p分裂。usual p∞ parity及随后Cassels–Tate把d≤2转成原全Sha[p∞]=0。Elkies保无限SS候选集，仍须原完整导数或指定点测试非零。 [完整证明](results/R1082-classical-supersingular-usual-local-conditions.md)。
