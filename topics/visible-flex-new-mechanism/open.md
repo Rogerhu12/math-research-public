@@ -22,7 +22,7 @@
 
 [新完整几何](results/R940-a-large-rounded-closed-shell-at-one-tenth-of-its-diameter.md)给出凸支持曲面+.36平行体、微小负K腰带、两真非环境硬口和共同浅帽。整球面族全时C²嵌入、reach≥.335、D<3.31、固定有内点H且diamH>.2D、未配准整像δhold>1.09>.3D、四异Hölder圆心保严格δE>0均有完整证明。它尚未与指定固定g等距，不能关闭完成标准。
 
-新固定g来自中心超椭圆的完整平行子午线（轴高1.05），在物理肩标签用明确正钟接回同一硬腰和终平翼的二jet，再接真静盘图度量。所有空间与材料步骤保这一个g。当前直接把198完整Cartesian空间方向及正径钟/角剪送入三网格真实Gram求解，每个空间步保全域几何预算并重验13相两序球。需要进一步求三Gram全时空≤1e−6后同g真实加密至机器精度，几何余量随新步真实计算。
+新固定g来自中心超椭圆的完整平行子午线（轴高1.05），在物理肩标签用明确正钟接回同一硬腰和终平翼的二jet，再接真静盘图度量。所有空间与材料步骤保这一个g。新工作流visible-r940-large-fillet-actual-spatial-and-metric-first-steps.yml把198完整Cartesian空间方向及正径钟/角剪送入三网格真实Gram求解，每个空间步保全域几何预算并重验13相两序球。需要进一步求三Gram全时空≤1e−6后同g真实加密至机器精度，几何余量随新步真实计算。
 
 R937原8角物质及其旧完整静片已在新.1D标准下受排，不继续旧整壳优化；旧主44和独立43的自然返回仅作为已付历史几何。此前[真44登记](notes/2026-11-30-r937-another-radial-registration-on-the-actual-44-step-shell.md)、[独立43登记](notes/2026-11-30-r937-a-transferred-meridian-chart-on-the-independent-43-step-shell.md)及实际官档保持各自谱系。[点上指定两基本形式](results/R937-a-finite-spatial-step-prescribing-both-fundamental-forms-at-a-material-point.md)、[完整边界路径](results/R937-angular-registration-as-a-boundary-path-problem.md)、[严格一阶双材料框](results/R937-a-first-order-sharp-frozen-frame-for-simultaneous-material-and-spatial-steps.md)可供新输入复用，各自的局部/有限范围不提升为整壳结论。
 
