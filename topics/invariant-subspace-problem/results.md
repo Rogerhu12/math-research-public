@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **纯证明／rankH5单五重原三角恢复与完整mean双曲线** — [R150-appendix-essential-four-local-five-unit-rank-five-original-triangular-recovery-and-mean-conic.md](results/R150-appendix-essential-four-local-five-unit-rank-five-original-triangular-recovery-and-mean-conic.md)：同一τ/K核的真实P0/P1/P2/E0/E1/P3/E2在已付κ/p/h局部化双向等价于完整系数恢复与F=24ρ²+69ρχ+42χ²+40ρ+2χ+18；AB=27F−2774付两个线性单位，整F曲线以Aunit双向参数化，81Aq²+ph(A²+296A+22192)=0保q0。11666B/SHA c6b467c4，0数学程序；仅七源等价，余原梯度/固定K仍开。
+
 - **纯证明／u=β=0的c=3−2n整头面普通排除** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-beta-zero-c-leading-face-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-beta-zero-c-leading-face-exclusion.md)：真D节点给E9/J全误差，两个完整mean保零头后的线性项，普通得到α二次A2/B2；L=32B2−27A2与明确整数身份返回6724435968，整个c0含nil闭。只在β0付款c，M1/c给系数分母纯n的首一b二次，与原k四次配合仍保全12原源/同m。4dff0f14/7517B/SHA24364153，0程序。
 
 - **纯证明／2+2单同块零差面的实际三邻值与完整二次恢复** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-single-zero-neighbor-difference-three-value-original-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-single-zero-neighbor-difference-three-value-original-model.md)：x=vA=vB，Δx=4x²−4x+9与全部Qω原误差齐；C/D保完整二次，两差乘积−1/2、Δx原unit，权双向恢复。真实H平均将x固定为(Jn0+9BTN)/(2JTN)，全部FQ厚度/七原低值/同尺度三根保。1ad47234/10086B/SHA236fcae6，0程序，不合并A/B物理点、不宣空。
