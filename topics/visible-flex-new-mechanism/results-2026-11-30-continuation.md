@@ -187,3 +187,5 @@
 - [R938整首桥正高度归一化与精确角度量](results/R938-vertical-length-normalization-and-a-regular-entire-first-bridge.md)：在明确全径圈长余量条件下，构造保真硬端、水平嵌入且角Gram精确为原D²的完整首桥；余量的真实公开区间任务另行返回，其余两Gram、reach与整像宏观仍未解。
 
 - [R938同一两缓冲度量上的完整首桥精确角等距](results/R938-a-complete-angular-isometric-first-bridge-for-the-measured-two-buffer-metric.md)：实际全径334次区间访问付清正圈长容量和第二高度模式下界；唯一正高度根与正弧长角标给全桥G=D²、嵌入及两端硬领六迹。E/F、整壳reach与宏观继续。
+
+- [R935闭圈Cauchy数据新增：共享圈最优常平移](results/R935-closed-ring-conormals-and-the-spatial-Cauchy-data-of-the-two-coordinate-shoulder.md)：给定两径迹和夹紧端点，显式解唯一最小的Hermite位移径三导平方积分；圈位真变而五个微分迹不变，整壳几何另验。

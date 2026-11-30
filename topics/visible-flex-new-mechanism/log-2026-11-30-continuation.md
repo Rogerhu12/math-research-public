@@ -155,3 +155,7 @@ run46386195179/job141737022318/head916d4bb581be65832af215721c81ee52ffda1743自�
 ## 2026-11-30 09:24:30 UTC｜R938实际全径正容量及整第一桥角等距
 
 [results/R938-a-complete-angular-isometric-first-bridge-for-the-measured-two-buffer-metric.md](results/R938-a-complete-angular-isometric-first-bridge-for-the-measured-two-buffer-metric.md)完整应用已刊。真实run46389398714/job141747777280/head14206a9b143d183b96b746ce28b61692d8a810ce，09:19:44自然success；官档15361218566/9474B/SHAd6ba3f76e6ce6e3a8420f0eaf87a5d14fcb5f7279b22ed9e0ababf6a72fb5173。原同宽的前五充分测试访问93、101、115、129、217次而未决，不作原像排除；n=10、epsilon=1/32用334次访问覆盖整个闭径区间，严格正容量及幅值分数见正文。合并安装/科学step为09:19:31–09:19:41，脚本未记独占算子秒，不能把该step或末输出时戳当精确独占费用。全解析高度根/真弧长角标满足G=D²；有限Jackson实现误差仍独立测量，E/F/全壳条件继续，不以单项完成代替本题完成。
+
+## 2026-11-30 09:26:01 UTC｜R935共享圈真实平移的完整解析式
+
+原[results/R935-closed-ring-conormals-and-the-spatial-Cauchy-data-of-the-two-coordinate-shoulder.md](results/R935-closed-ring-conormals-and-the-spatial-Cauchy-data-of-the-two-coordinate-shoulder.md)前三节逐字保留，追加完整证明：径五次位移为三次Hermite速度的原函数加R_i S5，S5'''与线性正交且平方积分720，故角平均相关能量恰1440π Σ|mean(R_i)+b_{i+1}−b_i|²/h_i^5。两端b=0下唯一最优差分为h_i^5 Σmean(R_j)/Σh_j^5−mean(R_i)。圈位置真实改变、其他五个微分迹不变；结论只针对新增位移的逐格径三导，不对仅C²父形索取三导，不声称整壳曲率下降。本条纯解析，未作新科学数值。H后继可直接使用该方向，仍按实际整个壳接收。
