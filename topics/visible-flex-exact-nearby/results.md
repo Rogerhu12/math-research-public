@@ -289,3 +289,7 @@
 ### R205 — 同轴双握窗与条件性宏观像集位移
 
 [完整证明](results/R205-two-disjoint-coaxial-grip-windows-at-the-degree-four-waist.md)：两条光滑严格凸四折平面腰的分离圆弧恰同中心；若同固定旋转metric闭模板实现且D≤2.6，静开片diamH>.684/.589、像集held>.134/.137。非微小腰曲率9/16或47/53的真实全闭实现未付；无marker相移仍δE=0。实际λ=.5静参考D<2.4、reach>1/6已整型interval核证，不转授到宏观模板。
+
+### R208 — 双中性四轨与真实第16腰行同时消去
+
+[完整证明](results/R208-joint-neutral-four-cycles-and-sixteenth-physical-waist-row.md)：λ=.5真R198 cap，以α/m16/m20三个O(ε²)控制同解钉±.16两中性四轨并消物理混合腰sin16行；强制Neumann二阶完整pole积分/八ray legs给|K|>.0285，三阶真余和ε⁻¹逆用Brouwer盒支付。其余无限腰行与宏观闭模板未付。

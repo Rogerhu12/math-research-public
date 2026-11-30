@@ -85,3 +85,7 @@ root通读planar闭合/同中心3moment消去、双hyperbolic静片、支持函�
 ### 2026-11-30 09:56:59 UTC — 首次实际三角导与连续全高尾入口
 
 root通读完整合同与源：逐阶Gauss余、普通源最高导反对称抵消、三层compact cutoff、独立mean/双实际角/真实moving径向方程与H5/2径向trace逐项核。新目标只消费原1347 cap行及源，不重producer；15闭窗1.125..3.0、每一threshold都是真正无限尾，未接两端明确保留。最初/每1790秒/最终git pull并核同源及两规则。两README在b05062d2ff7319b58c341080a1d485a4b0b9776a无变。
+
+### 2026-11-30 10:00:29 UTC — R208 三个有限真实控制联合
+
+root逐项审完整forced Neumann源符号、全pole尾、八腿复合相位/实cos归一、非共振二次抵消、R198真差估计三阶余与1/ε Brouwer盒；100bit有向脚本源cbeba0a6…和stdout4ab805e3…独立核同。只授真实第16腰行加两中性轨，其余无限匹配保留。H/open压缩前完整逐字在父80819419d644229441a3a2955a981d11831ad503，§1–8不动；两README无差异。
