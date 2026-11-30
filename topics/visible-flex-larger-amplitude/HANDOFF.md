@@ -110,5 +110,5 @@ root于2026-11-30T13:58:17.040225+00:00在公共Actions临时partial sparse clon
 - **149原全域入口。** R1180 η=0同场两帽/五图/全角/全t，真实outward区间三层FIFO全余盒继承；90000+410000+1500000细分、2400+5400+10200s不减，查r=.93/.917/.877六判据。star失败只拒该心；.877曲率真败才否.1D。全源参/原控制/输出定义在149 complete-delivery，待真run/PID，不借未决称证。
 <!--run147-r1155-finite-geometry-cap-and-rim-->147 [实测](notes/run147-r1155-finite-geometry-cap-and-rim-46418667512-1.json) 双README真pull b80e2c29443822473e94215554e77ec3b0b3c6b2
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull bee90db5019c733b602e00aab5ca9aa88fcbd8b9
-<!--run149-r1180-full-signed-tube-interval-->149 [实测](notes/run149-r1180-full-signed-tube-interval-46433859874-1.json) 双README真pull a28a1fff5fc32c7a08545045388683bf3971b749
 <!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull dab8fedeb0bc430a1bf8489c7dac6c55e3187f1a
+<!--run149-r1180-full-signed-tube-interval-->149 [实测](notes/run149-r1180-full-signed-tube-interval-46433859874-1.json) 双README真pull 6a03093c0b23676680ebc441e2013045ee99f68e
