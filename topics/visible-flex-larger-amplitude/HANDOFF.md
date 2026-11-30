@@ -111,5 +111,5 @@ root于2026-11-30T15:11:22.186106+00:00在公共Actions临时partial sparse clon
 
 - **R1192。** R1190原终负Gauss量<1.34而原g为(1.83,1.972)，纯重标不能趋零（无ppm下界）。真实固定有限高频轴势+原面积根在全相.94管/帽/握/held/逐点det下，终负量可跨[1.34,2.06]并取原值，正量由GB同配。全时曲率分布/全trace-free metric仍未付；未指定数值m。
 <!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull 85fe8283e9bc0fe03a7464a353a37d8de394c745
-<!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull c946f5bc279f0400523005aa98857469c55fcdb9
 <!--run150-r1165-temporal-block-cap-and-rim-->150 [实测](notes/run150-r1165-temporal-block-cap-and-rim-46444205787-1.json) 双README真pull f091388461fcb5360c362aa6c46684bccad9e7c3
+<!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 1f34aa74a3893570e3be62d6f05e93c8cbee19e4
