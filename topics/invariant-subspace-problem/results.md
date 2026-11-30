@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **完整普通付款／真R0四次头与六元幅度尺度环境** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-R0-fourth-head-unit-and-six-amplitude-scale-environment.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-R0-fourth-head-unit-and-six-amplitude-scale-environment.md)。已有整E8证书接实际r4，真H8/节点付款Γ/PbarA；首一q2、q3精确替换两原尺度关系，保G13全两列/全部K边。数学0，未称整个原商自由或空。
+
 - **完整原模型／Dmean、Nw 的旧单位头与三边两参** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-D-mean-Nw-unit-linear-head-and-two-edge-original-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-D-mean-Nw-unit-linear-head-and-two-edge-original-model.md)。全误差给MD，Vandermonde后头dgD²旧付；三真K边/真实幅度/原G13/H8/Ψ双向保留，新增y≤11必要式。数学0，整图未闭。
 
 - **整个原面普通排除／J0 的完整 C57 全字段与原重数** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-C57-all-fields-original-multiplicities-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-C57-all-fields-original-multiplicities-ordinary-exclusion.md)，[实际元数据](notes/2026-11-30-Jzero-whole-C57-all-fields-FIRST-metadata-8542.json)。唯一4.223140213s/exit0；C57完整不可约57次/m1，全31cofactor及8gcd3,1,0,0,0,0,0,0。实际全15 NUM/DEN/RAW/Quad base、原m/全积235节点4规则普通拼成Kpaid7，回原得1∈(I,J0)，J0成为一般3+2单位；一般3+2仍开，专属面单位未迁。
