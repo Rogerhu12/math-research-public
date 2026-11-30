@@ -32,7 +32,7 @@ H15由45加2至独立47（官档15394865201）；H17三层三径因g−dr²非�
 
 [半径二jet与双势](results/R935-the-two-jet-of-a-physical-cylindrical-radius-and-global-height-directions.md)：d=1−|dr|²>0、k=g−dr²、J须有单位零向，还须真实闭形式/周期/端迹。任意r(p)在整圈非零K带精确不可能；一般二维r仍开，无1e−6排除。§5全局势投影给未混合三Gram谱≤2ρ+ρ²，积分小不冒全域sup。
 
-**R940B：原单帽g。** [实际7空间3图](notes/R940B-the-actual-joint-minimax-return-with-no-new-spatial-or-coordinate-step.md) run46438956185为0新增；官档15389730098。独η.25638951/D10.24277883/κτ.87483327/held3.17603378/partner+.17408364，未成连续全g/reach。新径向三SPD材料与共同XYZ选择run46443231206运行，旧物理峰和89×211/97角全像球保留；若选新g，另做同新g真空间加密。精确法圈必要式$a=Ib$已刊，不冒C⁰近g排除。
+**R940B：原单帽g，原真实7空间3图。** [共同minimax实返](notes/R940B-the-actual-joint-minimax-return-with-no-new-spatial-or-coordinate-step.md)0新，η.25638951/D10.24277883/κτ.87483327/held3.17603378，完整同g仍开。材料选择run46443231206达120min，部分官档15401810265/1895733B/SHA1ac69617…；旧C8部分档同次只读原summary/NPZ成员，不补零计数或未知费用。新源恢复实存物理/径向场，以真实纬圈平均和平滑径场选固定SPD三Gram，先保两套完整几何和目标Kτ²，再立即在同新g做全XYZ二jet四轮/101×239独网；未实返不登记新料或接受。
 
 **R940C：固定宽帽/收腰g，当前独立真C13。** [四整母线实步](notes/R940C-four-full-meridian-updates-and-the-real-thirteen-step-body.md) run46458281734/job141987165828从C9增4空间/0图至13/0，1467087629366ns；官档15399491928/227818B/SHA6b1c4e67…。独127×271 η.1313416707，D9.906506992/κτ1.059902304/held比.327474436，仍未过曲率或同g；保上肩(.5208928571,5.1663580891)等全部原峰。
 

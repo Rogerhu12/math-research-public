@@ -475,3 +475,7 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 ### R938：实十节点、真刚框与短领
 
 [节点实返](notes/2026-11-30-r938-ten-time-node-changes-and-the-remaining-upper-return-defect.md)如实记录两数组、10节点更新/0整轨及新中点曲率21.09061。[刚框完整恒等式](results/R938-two-rigid-open-parts-of-the-return-and-the-exact-strip-metric.md)与[外缘运动必要条件、短领通过单径门](results/R938-the-outer-lower-rim-forces-further-upper-motion-but-a-short-rigid-collar-clears-the-meridian-test.md)直接入正文。实际后继保1/32领、释放外缘和上盘，继续整个固定g闭族。
+
+### R940B：实际部分状态后的固定材料求解
+
+两个超时分支的已存状态按原官档字面读取，未完成工作不补零。B后继从真实系数选择完整正径向三Gram；若实际取得改进，立即固定新g并继续全空间二jet、曲率/球/整像和新网，而非把换材料当同g收敛。源图a777fe778fcae5fc0e608cbfaaade5ed174c799a。
