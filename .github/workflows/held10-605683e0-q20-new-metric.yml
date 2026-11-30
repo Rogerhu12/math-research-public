@@ -1,4 +1,4 @@
-name: Held10 smooth threefold physical disk with original G rim two-jet and true G input
+name: Held10 fixed-metric compact q120 refinement and original native shoulder continuation
 on:
   push:
     branches: [main]
@@ -8,21 +8,21 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: held10-605683e0-threefold-physical-pole
+  group: held10-605683e0-q20-fixed-q120
   cancel-in-progress: false
 env:
   TOPIC: topics/visible-flex-held-10pct
   DIR: topics/visible-flex-held-10pct/scripts/resume_605683e0/q20
-  RULES_READ: a00982506ba72938e1f9696b29a3e8e063f4af5f
+  RULES_READ: f2ad99e0021e80b135990336607ab42fc4151221
   PYTHONUNBUFFERED: '1'
   PYTHONDONTWRITEBYTECODE: '1'
   OPENBLAS_NUM_THREADS: '1'
   OMP_NUM_THREADS: '1'
 
 jobs:
-  cartesian-disk:
+  fixed-history:
     runs-on: ubuntu-24.04
-    timeout-minutes: 59
+    timeout-minutes: 55
     steps:
       - uses: actions/checkout@v4
         with:
@@ -41,26 +41,117 @@ jobs:
         run: |
           python -m pip install numpy==2.3.5 mpmath==1.3.0 scipy==1.16.3
           python "$DIR/new_metric_restore.py"
+      - name: Recover original physical prefix meridian and boundary source tables
+        run: |
+          python - <<'PY'
+          import os,subprocess,json,hashlib
+          from pathlib import Path
+          t=Path(os.environ['RUNNER_TEMP']);s=Path(os.environ['TOPIC'])/'scripts';dest=t/'new-tail-native'
+          rows=[r for name in ('prefix_recovery_manifest.json','smallcut_manifest_patch.json') for r in json.loads((s/name).read_text())['files']]
+          for rev in sorted({r['revision'] for r in rows}):subprocess.run(['git','fetch','--depth=1','--filter=blob:none','--no-tags','origin',rev],check=True)
+          for r in rows:
+              f=dest/r['target'];data=f.read_bytes() if f.exists() else subprocess.check_output(['git','show',r['revision']+':'+r['path']])
+              assert len(data)==r['bytes'] and hashlib.sha256(data).hexdigest()==r['sha256']
+              if not f.exists():f.parent.mkdir(parents=True,exist_ok=True);f.write_bytes(data)
+          PY
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: '15372386100'
-          run-id: 46406506634
+          artifact-ids: '15371893116,15371159024,15371103783,15370789156'
+          run-id: 46404846129
           github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/m3-measured-input
-      - name: Solve the genuinely new central disk for all measured threefold physical heights and refine
+          path: ${{ runner.temp }}/paid-four
+      - name: Measure the original four accepted fields against the same metric and fixed width
         run: |
           python - <<'PY'
           import os,sys,subprocess
           from pathlib import Path
-          t=Path(os.environ['RUNNER_TEMP']);d=Path(os.environ['DIR']);p,=(t/'m3-measured-input').rglob('linear-growth.json')
-          subprocess.run([sys.executable,d/'threefold_regular_cap.py','--config',d/'threefold_cap_config.json','--request',p,'--out',t/'threefold-cap'],check=True)
+          t=Path(os.environ['RUNNER_TEMP']);d=Path(os.environ['DIR']);src=t/'new-tail-native/bundle/topics/visible-flexible-closed-surface'
+          packets=sorted((t/'paid-four').rglob('response.json'));assert len(packets)==4
+          for i,p in enumerate(packets,1):
+              subprocess.run([sys.executable,d/'regular_cap_fixed_refinement.py','--source',src,'--packet',p.parent,'--out',t/'history'/str(i)],check=True)
           PY
-      - uses: actions/upload-artifact@v4
-        if: always()
+      - if: always()
+        uses: actions/upload-artifact@v4
         with:
-          name: held10-G-threefold-regular-disk-${{ github.run_id }}-${{ github.run_attempt }}
-          path: |
-            ${{ runner.temp }}/threefold-cap
-            ${{ runner.temp }}/new-tail-rules.txt
+          name: held10-q120-fixed-earlier-fields-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/history
+          retention-days: 7
+  higher:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-held-10pct
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/github-script@v8
+        with:
+          script: |
+            require('node:fs').appendFileSync(process.env.GITHUB_PATH,require('node:path').dirname(process.execPath)+'\n');
+      - name: Recover immutable native solver source and read the current rules
+        run: |
+          python -m pip install numpy==2.3.5 mpmath==1.3.0 scipy==1.16.3
+          python "$DIR/new_metric_restore.py"
+      - name: Recover original physical prefix meridian and boundary source tables
+        run: |
+          python - <<'PY'
+          import os,subprocess,json,hashlib
+          from pathlib import Path
+          t=Path(os.environ['RUNNER_TEMP']);s=Path(os.environ['TOPIC'])/'scripts';dest=t/'new-tail-native'
+          rows=[r for name in ('prefix_recovery_manifest.json','smallcut_manifest_patch.json') for r in json.loads((s/name).read_text())['files']]
+          for rev in sorted({r['revision'] for r in rows}):subprocess.run(['git','fetch','--depth=1','--filter=blob:none','--no-tags','origin',rev],check=True)
+          for r in rows:
+              f=dest/r['target'];data=f.read_bytes() if f.exists() else subprocess.check_output(['git','show',r['revision']+':'+r['path']])
+              assert len(data)==r['bytes'] and hashlib.sha256(data).hexdigest()==r['sha256']
+              if not f.exists():f.parent.mkdir(parents=True,exist_ok=True);f.write_bytes(data)
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15370794055'
+          run-id: 46404846129
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/genuine-M12
+      - name: Continue the original fixed-metric coupled state to M14
+        timeout-minutes: 21
+        run: |
+          python "$DIR/regular_cap_fixed_refinement.py" --source "$RUNNER_TEMP/new-tail-native/bundle/topics/visible-flexible-closed-surface" --refine 14 --packet "$RUNNER_TEMP/genuine-M12" --freeze "$RUNNER_TEMP/genuine-M12" --out "$RUNNER_TEMP/joint14"
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: held10-original-q120-higher-14-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/joint14
+          retention-days: 7
+      - name: Measure the same fixed collar on the new accepted M14 field
+        run: |
+          python "$DIR/regular_cap_fixed_refinement.py" --source "$RUNNER_TEMP/new-tail-native/bundle/topics/visible-flexible-closed-surface" --packet "$RUNNER_TEMP/joint14" --out "$RUNNER_TEMP/checked14"
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: held10-original-q120-higher-cartesian-14-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/checked14
+          retention-days: 7
+      - name: Continue the original fixed-metric coupled state to M16
+        timeout-minutes: 21
+        run: |
+          python "$DIR/regular_cap_fixed_refinement.py" --source "$RUNNER_TEMP/new-tail-native/bundle/topics/visible-flexible-closed-surface" --refine 16 --packet "$RUNNER_TEMP/joint14" --freeze "$RUNNER_TEMP/genuine-M12" --out "$RUNNER_TEMP/joint16"
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: held10-original-q120-higher-16-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/joint16
+          retention-days: 7
+      - name: Measure the same fixed collar on the new accepted M16 field
+        run: |
+          python "$DIR/regular_cap_fixed_refinement.py" --source "$RUNNER_TEMP/new-tail-native/bundle/topics/visible-flexible-closed-surface" --packet "$RUNNER_TEMP/joint16" --out "$RUNNER_TEMP/checked16"
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: held10-original-q120-higher-cartesian-16-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/checked16
           retention-days: 7
