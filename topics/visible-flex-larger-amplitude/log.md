@@ -107,3 +107,9 @@ R1133对真实b=b0/N把6矩+3位移整右逆统一到b=0，真斜横向degree1�
 R1131以R1126真正非圆宏F0及(-π,+π)第二deck为唯一输入，推全actual Gram Frechet并保δE/δG，证明两速度传播；混合项+两个完整返回函数同一算子的周期adjoint保真实A/B与全部边界。全测试有界比等价exact L² range，kernel正交仅dense closure；actual有限C¹系数下C¹控制共模连续紧性给C²，未冒弱解/密性即非线性场。全infinitesimal kernel有真closed rotation form及两rotation、两displacement vector periods，过零曲率不除法。固定profile c∈(.22,.229)、H>.94把完整相对误差精确化为2|δmixed|/c²，1ppm阈2.42–2.62205e−8；未填实际非零target解/全相逆界，继续R1136。同条按官方实进更新140于07:19:25进入Optimize，六行/接受仍待原log。
 
 本条公共Actions真实CLI pull于2026-11-30T07:26:25.701128+00:00至1ee812b9c319dc5c64a85eed0afb7f7dc3cbaf08后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 Run134-terminal — Astra-larger-e4e2a2bf-20261126
+
+Run134源ac6e6c89原三job官方07:10:09/09/10Z cancelled。三份原job日志均HTTP404，另整run档实际22B/0成员；原科学PID3156/2568/2735的退出码未取得，绝不从宿主状态补写。三原primary实际18训练/9冻结+9同g refit、194/207相及18/21整网；azimuthal58/5、normal69/7真family-return、positive67/6。normal固定终场F0 D14.9119012、g .0441098466@α1.71805848、II2.0784344/法弦2.0783937，有限r/D .0322649/held .2584968/Grip .4962479，0记录接触不冒连续证；全g未过。完整源参/各字段/不同refit/末身份和未知边界在18773B原终态，不缩预算或用别run填缺。
+
+本条公共Actions真实CLI pull于2026-11-30T07:31:52.206880+00:00至444879e36e0965bbbadd13d6c0dcf8f3e504bc56后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

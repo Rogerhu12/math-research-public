@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T07:26:25.701128+00:00在公共Actions临时partial sparse clone真实git pull --rebase至1ee812b9c319dc5c64a85eed0afb7f7dc3cbaf08；随即核双README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变。每结论普通CLI push，NFF即pull --rebase重推，至少每小时真pull。已读§16；子代理gpt-6.2-astra/ultra/fork none。本地exec仍不可用；完整原读取/授权/规则/环境史保本页原历史链接，API快照不冒pull。
+root于2026-11-30T07:31:52.206880+00:00在公共Actions临时partial sparse clone真实git pull --rebase至444879e36e0965bbbadd13d6c0dcf8f3e504bc56；随即核双README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变。每结论普通CLI push，NFF即pull --rebase重推，至少每小时真pull。已读§16；子代理gpt-6.2-astra/ultra/fork none。本地exec仍不可用；完整原读取/授权/规则/环境史保本页原历史链接，API快照不冒pull。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -31,7 +31,7 @@ root于2026-11-30T07:26:25.701128+00:00在公共Actions临时partial sparse clon
 
 
 
-- **134官方已终。** sourceac6e6c89e7f44c7d0429468585cc23075aae4859/run46332716721/1，三原job141565997838/141565998136/141565998203于07:10:09/09/10Z官方cancelled；原科学PID2735/2568/3156的真实退出/末阶段由唯一原log另付，不把宿主cancel代science失败或未返。原14源、18训练/9冻结+9同g refit/207相21网预算不曾改；此前normal 69相7网非三家全终。
+- **134原已返范围。** sourceac6e6c89e7f44c7d0429468585cc23075aae4859/run46332716721三官方07:10:09–10Z cancelled；科学PID3156/2568/2735退出码均未返，三job原log404、整run ZIP仅22B空档，不能补science结论。[原终态](notes/2026-11-30-run134-mast-three-original-official-returns.json)保完整源参/逐场/预算：实194/207相、18/21整网。normal终69/7、D14.9119、g .04410985、有限r/D .0322649/held .258497/握 .496248，未过全g；azimuthal58/5、positive67/6，未返后缀保。
 - **136实跑。** sourcea046a6001617309c6bccd5bc87c12b48ae7e0d81/run46337214243/1于01:50:08Z实起；三科学PID3495/2764/3518，各18/18源实绑。原18训练/9冻结+9同初g refit/207相21网；02:18返18/9/6，终场尚null。真实.10刚袖、自由弦图/正长度根/逆弧长，F0固定；三Gram/II/全法弦原预算继续。
 <!--run134-positive-clamped-mast-spheres-normal-reserve-->134 [实测](notes/run134-positive-clamped-mast-spheres-normal-reserve-46332716721-1.json) 双README真pull b91e17aee1656ff2cfb25f4f43af7462371258ec
 <!--run134-positive-clamped-mast-spheres-positive-density-->134 [实测](notes/run134-positive-clamped-mast-spheres-positive-density-46332716721-1.json) 双README真pull 6f469c7df3377a4da87f4929bf6e11c7dccafa47
