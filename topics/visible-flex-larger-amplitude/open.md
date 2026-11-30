@@ -63,3 +63,5 @@ R1209在R1205真实整.625纵区间与完整两侧返回中，以两真实肩窗
 R1211依新定义用全τ=B/4材料滑移：同真实闭面D0<4.70/全reach>.55，两个真实相反材料点弦从2+l变≤2.08，任含反射配准给δmat>.9597>.2D，独立标帽证明δE>0。全材料det及真全周负K窄带/两帽圆领三Gram准确；剩静态空间环两角函数，真实平面比较误差>.5，仍非全g。旧短相held只作历史子路径。 详见[完整R1211](results/R1211-an-eccentric-circular-grip-on-a-noncircular-periodic-waist-and-two-static-functions-for-the-whole-moving-metric.md)；必须同场解静态空间返回，换返回重核宏材料chord、reach与商正。
 
 R1213在原R1205全经线显式可逆空间流完成两真实纵向被动帽、位置框/全部2jet返回；两单位速度exact，全mixed仍实站>.39。新δmat/D<.027，故宏握旋转不再付新材料幅度。另一独立全周期rectifying平带释放两帽后全三Gram准确，两个纵向曲域trace未匹配；不同输出不可拼接冒完成。 详见[完整R1213](results/R1213-a-spatial-full-meridian-reversal-closes-both-passive-ends-and-a-free-rectifying-strip-realizes-all-three-rows-on-the-original-flat-cylinder.md)。原R1205小控制不能达新材料门槛，转向真实材料chord改变的输入；原R1193有限实现与dense .002窗的新界正核。
+
+五原run148/150/151/152/153的15 job实际Fit均failed，原source/run/job/PID与最后14主线小note完整身份及观察UTC逐一登记；14原note terminal=false/exit=null，150 signed无主线note，五原artifact目录均0。旧supervisor仅有except BaseException终止child的代码路径，不据此猜实际异常/信号/科学退出或末结果。所有科学源参、预算、原件和未返责任保留。 见[完整原状态记录](notes/2026-11-30-five-original-workflow-failures-and-last-published-child-identities.json)。

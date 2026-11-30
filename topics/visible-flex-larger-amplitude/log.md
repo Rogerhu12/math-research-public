@@ -196,3 +196,9 @@ R1213在原R1205全经线显式可逆空间流完成两真实纵向被动帽、�
 两份Nov14/15已完source-byte旁表共享原94的69/69、原66的53/55行，余两行逐字保；原compact与首次发布pretty完整三重身份均可恢复。保全部原科学报告/源参/真父与实际冻结表不动，净22204B。140原完整日志已核：topic超过上限4210B，RET140A/B已推而R1211当时未刊，141已补刊。H只接续导航，全部旧原H逐字固定保存。
 
 本条公共Actions真实CLI pull于2026-11-30T19:40:43.072461+00:00至19eb1bbd6f26656cca699b82b7b300ca58a66da9后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 RUN148-153-HOST-STATE — Astra-larger-e4e2a2bf-20261126
+
+五原run148/150/151/152/153的15 job实际Fit均failed，原source/run/job/PID与最后14主线小note完整身份及观察UTC逐一登记；14原note terminal=false/exit=null，150 signed无主线note，五原artifact目录均0。旧supervisor仅有except BaseException终止child的代码路径，不据此猜实际异常/信号/科学退出或末结果。所有科学源参、预算、原件和未返责任保留。
+
+本条公共Actions真实CLI pull于2026-11-30T19:40:48.748230+00:00至c6b08fe4ea5cd96e1f904742399ed99fe509d64d后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
