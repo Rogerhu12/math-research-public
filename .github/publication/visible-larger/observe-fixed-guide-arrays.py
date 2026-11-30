@@ -1,4 +1,4 @@
-"""Record the original completed administrative publication 76 log and actual current main pull."""
+"""Record the original completed administrative original Run137 science terminal and actual current main pull."""
 import hashlib,json,os,subprocess,tempfile
 from pathlib import Path,PurePosixPath
 import publish as p
@@ -7,36 +7,29 @@ def put(raw):
     r=p.api("git/blobs",post={"content":raw.decode("utf8"),"encoding":"utf-8"})
     if r["sha"]!=p.gitsha(raw): raise ValueError("whole Git identity")
     return dict(bytes=len(raw),git_blob_sha=r["sha"],sha256=p.sha(raw))
-job=141653951290
-out={"schema":"completed-original-administration-publication76-log-v1","publication_run":46360376406,"publication_job":job,"control":"f7851ccd14fe35d488da0c2a95be67a18c237fe0"}
+job=141616891703
+out=dict(original_run=46348673087,original_job=job,original_scientific_source="08da3184f0dbbeab30044e039dd610e0d2f056dc",original_log_sha256="56a3fc19c374c47ed6cb66b9620f38af1d5b9172e02e81ac2101e4e88650c6c3")
 with tempfile.TemporaryFile() as buf:
-    done=subprocess.run(["gh","api","--allow-escape-sequences","repos/"+p.REPO+"/actions/jobs/"+str(job)+"/logs"],env=dict(os.environ,GH_TOKEN=p.api_token),stdout=buf,stderr=subprocess.PIPE)
-    buf.seek(0,2); n=buf.tell(); buf.seek(0)
-    if done.returncode:
-        out["capture_error"]={"returncode":done.returncode,"text":done.stderr.decode("utf-8",errors="replace")[:480]}
-    else:
-        h=hashlib.sha256(); gid=hashlib.sha1(("blob "+str(n)+"\0").encode())
-        commits=[];readouts=[];errors=[]
-        for raw in buf:
-            h.update(raw);gid.update(raw)
-            line=raw.decode("utf8",errors="replace").rstrip("\r\n")
-            offset=line.find("{")
-            try: obj=json.loads(line[offset:]) if offset!=-1 else {}
-            except (ValueError,TypeError): obj={}
-            event=obj.get("event") if isinstance(obj,dict) else None
-            if event=="published":
-                commits.append({k:obj[k] for k in ("item","source","parent","attempt","pull_utc","topic_before","topic_after")})
-            if event=="complete_original_tables_actual_restoration_receipt":
-                readouts.append({k:obj[k] for k in ("schema","count","actual_pull_head","complete_original_rows","gross_saved_bytes","all_original_bytes_equal_after_independent_python_restore","restored_identity_rows_sha256","complete_changed_non_markdown_paths") if k in obj})
-            if ("##[error]" in line or "Error:" in line or "Traceback " in line) and len(line)<1400:
-                errors.append(line[:750])
-        identity=dict(bytes=n,sha256=h.hexdigest(),git_blob_sha=gid.hexdigest())
-        if n<100000:
-            buf.seek(0)
-            published=put(buf.read())
-            if published!=identity: raise ValueError("complete administrative log identity mismatch")
-        out.update(whole_original_log=identity,original_blob_returnable=n<100000,
-                   published=commits,source_projection_receipts=readouts,errors=errors[-10:])
+    subprocess.run(["gh","api","--allow-escape-sequences","repos/"+p.REPO+"/actions/jobs/"+str(job)+"/logs"],env=dict(os.environ,GH_TOKEN=p.api_token),stdout=buf,check=True)
+    buf.seek(0);h=hashlib.sha256();found=[]
+    for idx,raw_line in enumerate(buf,1):
+        h.update(raw_line)
+        if b"actual-correlated-chart-Gram-result" not in raw_line: continue
+        line=raw_line.decode("utf8","strict");start=line.find("{")
+        try:doc=json.loads(line[start:])
+        except ValueError:continue
+        if doc.get("stage")!="actual-correlated-chart-Gram-result":continue
+        sha=doc.pop("receipt");doc.pop("stage")
+        if sha!="8de1f643064583ea1def0abb28a8365f070bc1da7a5077da3f3ac63c45514434":continue
+        # The original writer used precisely these JSON options before emitting
+        # dict(stage=...,receipt=...,**out). No binary state is reconstructed.
+        content=(json.dumps(doc,indent=2,allow_nan=False)+"\n").encode()
+        if len(content)!=9089 or p.sha(content)!=sha:
+            raise ValueError("Original correlated-Gram JSON whole identity did not reproduce")
+        found.append(dict(original_stdout_line=idx,token_accurate_original_report=put(content)))
+    if h.hexdigest()!=out["original_log_sha256"] or len(found)!=1:
+        raise ValueError("Missing or ambiguous original Run137 terminal geometry proof")
+    out.update(original_report=found[0])
 with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
     repo=Path(tmp)/"main"
     p.call(tmp,"clone","--filter=blob:none","--single-branch","--branch","main","--depth=8","--no-checkout","https://github.com/"+p.REPO+".git",str(repo))
