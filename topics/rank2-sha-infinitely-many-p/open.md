@@ -349,3 +349,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1084：同一旧非 core 循环域的真正二步配对与全 WC 注入（2026-11-30）
 
 在原偶 R 同时保留 H(R)^+=(P,X)、H(R)^−=Z，通过实际两个 Heisenberg 中心控制完整余链，使每个全支持旧 degree-p 方向的 MS 配对 Bχ(P,Z)=0、Bχ(X,Z)为单位。真 A[π²]、split p/389 Kummer、q 的字面零 cocycle 及全部其它局部项均已对齐；MS 左核将 Selπ² 的像压到 kP。真实 0→E→Res_C E→A→0 遂给整个 Weil–Châtelet 群限制核0，允许冻结此旧 C 全 MW 除点后仍保 X 满平移。MR 奇性进一步给 faithful Sel 一 divisible 加两个 π 杀有限因子；不把 divisible 自动当真实点。 [完整证明](results/R1084-genuine-first-bockstein-on-the-old-noncore-cyclic-field.md)。
+
+### R1082：真正 p³ companion 的残余 finite Kummer 线等于原 usual 线（2026-11-30）
+
+参考 Heegner 迹及偶层 Nekovář 给参考 A/Q 的 rank0 与 whole Sha 有限。对真实全实 Hecke 作用，在全部 p 素位同时最大阶化后，用全正弱逼近调 inverse different，再用真实 [p^b] 因解清分母，得到供 CT 使用的 prime-to-p 极化；原 proper p² 极化仍用于原高度比较。有限 O-平衡交替配对给参考残余 Sel 偶维。旧 E1 的零 usual 群和 Poitou–Tate 双曲平面于是强制新旧 p-Kummer 线相同；实际单位 twist 传给 E137 与 E959，识别整个 usual 残 Sel。原正 Sel 的上界仍待证明。 [完整证明](results/R1082-reference-fixes-the-actual-residual-kummer-line-at-p3.md)。

@@ -14,8 +14,8 @@
 - 私库2026-11-30 12:59:53 UTC，main 12c72233da6b9f8ca414d65faafaee7ff0bea3bd。
 已读四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32恢复时重建两库blob:none/单main/depth1024/cone+sparse-index；现/dev/shm/rank2-{public,private}-worktree-20261130-1232，之后不截浅历史。
-API读取（非pull）：公开 dce2bbe365a25a40cffc1641d1cde1258973e5d3；私库 4573097a0eaaa67ccc0746fdd112b5b9a662b748；2026-11-30 16:08:56 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 16:08:50 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 6469637509bca886e3072610082da56cb3454466；私库 aaea348eb02800dfee6b9a6d071b60518ac0e51b；2026-11-30 16:11:05 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 16:10:55 UTC，均因执行端No usable execution environment失败；不计成功pull。
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
 ## E137：原全周期与真实 D4 源
@@ -35,6 +35,7 @@ API读取（非pull）：公开 dce2bbe365a25a40cffc1641d1cde1258973e5d3；私�
 [真proper本原](results/R1082-proper-three-edge-heegner-primitivity-and-common-negative-twist.md)：自由Γ/非Eis exact换底给M=R²、M[t]=G_t(N)M饱和，残底两middle旧E[p]。f′=πtχ−1096、K′=√−959，完整Pic迹残2P_old单位，共负fχ−7=f′χ−959的L′非零。
 [真极化/共同点指数](results/R1082-exact-proper-polarization-and-common-heegner-index-at-p3.md)：M→Q为X×unit，G_t根差补λ^(p−2)，两实际proper配对均恰p²×perfect；137全Gauss D†D单位。Nek3.2偶32层、7排K′诱导，仅付共负有理rank1；真GZ/Waldspurger含2/137/Ad/Petersson，得vλb_t=vλP_t(L)=vλH_L(x_t)。
 [有限两位Heegner界](results/R1082-finite-two-digit-heegner-bound-at-the-wild-level-prime.md)：真T商同源模型，p的H⁰/H²0使finite线饱和/cartesian/selfdual。真深ℓ、p′迹cℓ、除p^h的FS相差−ℓF⁻¹单位；Howard有限1/2/3层归纳给bad strict+≥3加本原negative⇒y modλ²0。连真指数得全部原P_t首位0，即B(L)=0。**独立非零仍未付。**
+[真通常p线比较](results/R1082-reference-fixes-the-actual-residual-kummer-line-at-p3.md)：参考Nek wholeSha有限、正rank0；全实Hecke/Rosati与各p素位最大阶格，经全正弱逼近和实际[p^b]因解给prime-to-p真极化。finite CT的O平衡交替性迫残Sel偶维；旧E1严格群0、relaxed像为双曲面的另一线，故新finite=旧finite。χ137/−7真局部平凡传给原E137和E959的整个usual残Sel。
 
 ## E389：原整点格、匹配与全Sha
 
