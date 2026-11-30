@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T14:22:25.949784+00:00在公共Actions临时partial sparse clone真实git pull --rebase至e700b80f26bc0b18c0ce2398e689bec4c556a260；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
+root于2026-11-30T14:31:59.692943+00:00在公共Actions临时partial sparse clone真实git pull --rebase至f8dde6b5015171d0cbd215b217c4579c23da82fa；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.1D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -18,7 +18,7 @@ root于2026-11-30T14:22:25.949784+00:00在公共Actions临时partial sparse clon
 
 - **解析主线。** R1151厚双道和R1152真平行壳各有全.1D几何，完整1ppm未付。R1153–1157所有环/有限宽、误差、同g极限障碍的准确范围完整保原稿及本次前H；不能将局部带或未量化下降冒全肩、全闭体或收敛。
 
-- **容量保全。** 本批3份已结束RET100O/P/Q Actions旁本只共享424条准确source/member路径，原66run/121job及全部status原位，整原JSON字节两SHA可逆，净26369B。三真正恢复manifest/所有源参/父/活输入/prepared/未知不动；旧各组保完整spec。
+- **容量保全。** 本批18已结束管理收据的405历史pre/post对共享真实原commit树身份，675个原小JSON全文两SHA核对，18整原字节可逆，净171326B。只改收据/2823B恢复器，8实际恢复器不消费它们；科学真输入/父/源参/prepared/未知与原官方状态全保。
 
 
 
@@ -30,14 +30,14 @@ root于2026-11-30T14:22:25.949784+00:00在公共Actions临时partial sparse clon
 
 
 
-- **旧原终态。** 134/136部分返回且science退出未知；135全60报84网exit0仍败；137零接受、138原父不同算法前止；139八实接受但全域L>.000326。每件完整数字、预算、父和未返边界全保本次前H及原终态，不由宿主标签补science。
+- **134–146原范围。** 134/136 science退出仍未知；135全60报84网仍败，137零接受、138真父不同算法前止。139/140八实接受而原proximal赢家L=.0003261402500118/U=.005895507790764、220669未决；142拟合败/143仅冻结成功；144–146各全18/9/9与207相21网而g/II实败。全部原源/预算/PID/退出未知、精化/数组身份/峰站和准确数值逐字保[本次前H](https://github.com/Rogerhu12/math-research-public/blob/5ec401fcdc0f63a8e4b14ca219ffebf39e4f77af/topics/visible-flex-larger-amplitude/HANDOFF.md)及各唯一终态；宿主不补science。
 
 
 
 
 
 
-- **140原科学终态。** 原PID2830/exit0，8步接受仍原proximal赢家；全域L=.0003261402500118/U=.005895507790764、220669未决。全部源参/六行真谱/8场身份/与139逐项比较/4原pull完整保[原终态](notes/2026-11-30-run140-six-physical-riesz-rows-and-parabolic-official-terminal.json)，不得重跑或冒新算法改善。
+
 
 所有已结束原runner的完整pull/source/argv/PID/退出和未返范围保原终态与前H。147 run46418667512/1/sourcefdd44b1857003921c218a457a02f027dbf73fe91三原完整预算仍活，不能由宿主状态补science。
 
@@ -49,7 +49,7 @@ root于2026-11-30T14:22:25.949784+00:00在公共Actions临时partial sparse clon
 
 
 
-- **142–145完整自然终态。** 四个原run及每family source/PID/argv/退出、全阶段/冻结/refit数表、每相/整网身份和实际pull逐字保[本次前H](https://github.com/Rogerhu12/math-research-public/blob/fde5d09b1941ff527c62bca96639f030a25bb1df/topics/visible-flex-larger-amplitude/HANDOFF.md)与四份原总终态。142全拟合失败，143仅9冻结成功；144/145全18/9/9 complete与207相21网。144最好g=.01700090且两厚度败；145全g约.436–.498但II/法球全败。145原峰地址已完整入唯一总note，均下握边；不以宿主补任何科学返回。
+
 
 
 
@@ -76,7 +76,7 @@ root于2026-11-30T14:22:25.949784+00:00在公共Actions临时partial sparse clon
 - **R1165新g*。** µ=.000020一次固定；真全闭比较D₀<9.90、全reach≥1、开握径≥2、held>1.990、含反射δE>0，整Gram .016..038。两预弯真空间帽等距，8真负K出口穿全.36裙及2.00/2.85道，exact部分signed .996。五图六jet源同刊；全角空隙/余.85/共同turn未付。
 
 
-- **146完整自然终态。** 原source10ecbad76/run46414563513三PID3554/2618/3459均自然exit0，18训练/9冻结/9refit complete、207相21整网全核。doubled g=.38984131/.38958737/.39063384；三II/法弦超1/.865且球缺口>0。held下比约.1775不能排真实held≥.2；这些拟合词固定g已实败。完整所有源参/阶段/精化/原网身份保唯一146总note。
+
 
 
 
