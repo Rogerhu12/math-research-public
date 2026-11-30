@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原Norm一次权的全挠平移与同分母处同时消失（已证明必要条件）**：[R1460](results/R1460-original-quadratic-norm-translation-and-full-denominator-splitting.md)对原Norm一次权函数F付L_u[F]=4N(u)[Ψ_p/c_p]；除p后的偶p挠除子为主，CM旋转把常数二次型降N(u)K₁，全部2/3/p赋值锁K₁=4[2]/3+[3]=−4[c_p]。同一DP.1使全部P+V的值为仿射Fp线性；每个原ℓ|Z处全部p²点的类同时为零。中心全球[F(P)]=β_P C^(3)_−1，原N.3与满3p奇Bernoulli首层给(β_P−1/(3δ))(−3πB_(p−2,ε)/2)=eΓ_M^(−s)d_s^M(A)，s=p−2。未除β_P、Bernoulli或τ；β_P0支与局部全零均保，未证仿射三方向独立。
+
 - **原属四三维配对与短系数平方和（已证明等价式）**：[R1458](results/R1458-original-genus-four-primitive-block-and-short-coefficient-norm.md)在同一属四覆盖w³=1−q⁶上取实际j_−/j₀=f²/2/j_+，完整Cartier矩阵只有Uq′²、Vq′、U三对交叉，U/V均为已锁单位乘K₄，秩恰0或3。原r5全行与R1451线性迹给kc=40K₄/(81δ²ρ⁵)。同一J_−=t^(3k)(1−t)^aT、degT=a−2，真实两对角递推在j=k断臂且末条件等价e0；K₄=−81c*ρ⁵aβΣT_j²。T端值及三源独立已付，有限域范数可各向同性，仍须排指定平方和零。
 
 - **原偶除法函数的挠平移及同Z有理Tate首单位（已证明必要条件）**：[R1457](results/R1457-original-even-division-translation-and-rational-Tate-residue.md)对偶除法函数f、任意k有理p挠V，由平移比常数类的加法性和偶性证明f(U+V)/f(U)是真pth，不须全p挠或µp。原每ℓ|Z仅在固定二次域唯一提升P̄得V、D=P−V，ψ_p(D)首项和Tate j首单位给[ψ_p(P)]=[2]+[3]/2；同一Q₆的DP.1给−[2]/3−[3]/4，所以2^16·3^9在Qℓ为pth。此为加号新零式，旧MJ.9差号右边不可直接置零。与两固定混合单位给真次数p³扩张全Z分裂；c₀0时2/3分别split而次数p⁴。负一位有理单位本已自动，未证明给定Z有违例素因子。

@@ -4,15 +4,17 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6仍OPEN，未达README标准；继续，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2已读；初始部分clone/pull及全部规程已读，不重算登记结论/窗口。
 
-**公开两README已读提交：bea3d69af7f6bc104d27e7c2476c61d85a594e70**（2026-11-30 04:34:52 UTC；真实pull后两README差异为空）。最后成功真实pull为 **bea3d69af7f6bc104d27e7c2476c61d85a594e70，2026-11-30 04:34:52 UTC**。每次pull后查两README差异、至少每小时；历史断线/API读取只记compare，不记pull。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：54de70de642c6101939e459e090a5622b8343379**（2026-11-30 04:38:09 UTC；真实pull后两README差异为空）。最后成功真实pull为 **54de70de642c6101939e459e090a5622b8343379，2026-11-30 04:38:09 UTC**。每次pull后查两README差异、至少每小时；历史断线/API读取只记compare，不记pull。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI现为/workspace/scratch/24b8836b87e3/serre-live-20261130a，depth1/tree:0/极小非cone检出。04:15旧环境恢复，R1405旧本地87d944已备份后fetch到4b0d2ac；04:26环境整体更换使旧目录消失，未确认其rebase完成。已重新部分clone并真实pull；R1405及后续数学成果早已在main，未重做。root独占main；终端可用必git，不可用按根规8小文本API。非FF立即rebase重推，绝不force。数学只公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra。
 
-H<10KB、open<30KB、每MD<100KB、topic<200MB；不存可重算raw/artifact/Release，不写根LOG。[本轮完整H前态](handoff-archive-2026-11-30-before-Shabat-cross-pair.md)、[完整open前态](open-archive-2026-11-30-before-connected-three-preimages.md)沿链保所有公式/source/run/hash/边界；[open](open.md)、[索引](results.md)为入口。下列压缩不撤任何原条件。
+H<10KB、open<30KB、每MD<100KB、topic<200MB；不存可重算raw/artifact/Release，不写根LOG。[本轮完整H前态](handoff-archive-2026-11-30-before-quadratic-norm-translation.md)、[完整open前态](open-archive-2026-11-30-before-connected-three-preimages.md)沿链保所有公式/source/run/hash/边界；[open](open.md)、[索引](results.md)为入口。下列压缩不撤任何原条件。
 
 ## O0：一般域、四固定序列和同尖单位
 
-[R1457](results/R1457-original-even-division-translation-and-rational-Tate-residue.md)对偶除法函数f、任意k有理p挠V，由平移比常数类的加法性和偶性证明f(U+V)/f(U)是真pth，不须全p挠或µp。原每ℓ|Z仅在固定二次域唯一提升P̄得V、D=P−V，ψ_p(D)首项和Tate j首单位给[ψ_p(P)]=[2]+[3]/2；同一Q₆的DP.1给−[2]/3−[3]/4，所以2^16·3^9在Qℓ为pth。此为加号新零式，旧MJ.9差号右边不可直接置零。与两固定混合单位给真次数p³扩张全Z分裂；c₀0时2/3分别split而次数p⁴。负一位有理单位本已自动，未证明给定Z有违例素因子。
+[R1460](results/R1460-original-quadratic-norm-translation-and-full-denominator-splitting.md)对原Norm一次权函数F付L_u[F]=4N(u)[Ψ_p/c_p]；除p后的偶p挠除子为主，CM旋转把常数二次型降N(u)K₁，全部2/3/p赋值锁K₁=4[2]/3+[3]=−4[c_p]。同一DP.1使全部P+V的值为仿射Fp线性；每个原ℓ|Z处全部p²点的类同时为零。中心全球[F(P)]=β_P C^(3)_−1，原N.3与满3p奇Bernoulli首层给(β_P−1/(3δ))(−3πB_(p−2,ε)/2)=eΓ_M^(−s)d_s^M(A)，s=p−2。未除β_P、Bernoulli或τ；β_P0支与局部全零均保，未证仿射三方向独立。
+
+[R1457](results/R1457-original-even-division-translation-and-rational-Tate-residue.md)原偶除法函数对任意有理p挠平移的比为pth，原每ℓ|Z的形式参数与Tate首单位给2^16·3^9∈Qℓ^p。与两固定混合单位给真p³全Z split；c₀0时p⁴。旧MJ.9差号不可置零，负一位有理类自动，违例素因子仍待。
 
 完整R1003–1454公式/source/run/hash及各零支沿[本轮前态](handoff-archive-2026-11-30-before-Shabat-cross-pair.md)和open，以下不撤条件。一般D/U与n/B无界，四固定M_d不代表全部E。R1433只排同指标c12=0；R1434变化r只给下界；R1435混合a1⇒τ0；R1436原固定Kummer包全Z split没有违例素因子结论。
 
@@ -28,7 +30,7 @@ R1443原固定偶r高包A/圆分线全球非零、全Robert导子下降和固定
 
 [R1458](results/R1458-original-genus-four-primitive-block-and-short-coefficient-norm.md)在同一属四覆盖w³=1−q⁶上取实际j_−/j₀=f²/2/j_+，完整Cartier矩阵只有Uq′²、Vq′、U三对交叉，U/V均为已锁单位乘K₄，秩恰0或3。原r5全行与R1451线性迹给kc=40K₄/(81δ²ρ⁵)。同一J_−=t^(3k)(1−t)^aT、degT=a−2，真实两对角递推在j=k断臂且末条件等价e0；K₄=−81c*ρ⁵aβΣT_j²。T端值及三源独立已付，有限域范数可各向同性，仍须排指定平方和零。
 
-[R1455](results/R1455-original-Shabat-cross-arm-Gram-and-central-autocorrelation-pair.md)把R1451同一A/P♯拉回x=(u+u⁻¹)/2、t=u²，原Shabat B的H_±/J_±四个规范原函数及常数补偿全部锁定。e0由R1313整行0…4使十个对称Cartier配对中九个全零，只余C(J_−J_+dB)=K₄t′(t′−1)dt′/(81c*ρ⁵)。对同一Y=(1−t)^N J_−，支持宽5k−3<p且t1恰m阶，原有限相关c_m+c_(m+1)=(−1)^mβ²，差准确等于−K₄/[81c*ρ⁵aβ(−1)^N]。共同零迫两尾均为同一明确半单位；和非零不代差非零，继续两真实尾。
+[R1455](results/R1455-original-Shabat-cross-arm-Gram-and-central-autocorrelation-pair.md)同一H_±/J_±及P♯常数补偿给九个零配对，唯余C(J_−J_+dB)=K₄t′(t′−1)dt′/(81c*ρ⁵)。Y=(1−t)^N J_−的两原有限尾和为(−1)^mβ²、差锁K₄；共同零迫两尾同半单位，非零的和不排此情形。
 
 R1449原首格是二项式短方和27/32；e0的K₄=s₄Res x^(−p)W²dx/y₁由真实第三分支锁定。R1450全三∞支/两探针整除及完整尺度给𝒲=G₁D₁h−h的原平方留数。R1451在x=V/R³把整微分降P¹三极≤k/5k/(2k−2)，相对C给4K₄R′²ω₁′/c*；原三盖4y³−3y=x与α迹付A′=c_A(1−x²)^N、P♯=∫₁ˣAA′T_(2k)。两端准确、C(P♯²dA)=2K₄dx′/(81c*)；三极有界primitive尚未排。
 
@@ -52,4 +54,4 @@ R1442全部CM整支/Teich线、ram3/6/twister full12ma及R1446真Ñ/χ平均、
 
 O2/O3全部Gaussian mask、五域辛模2pg/carry沿open；h3十六域8788/run46212590954已付，h4仅(1012,43)不称存在。R1375六点迹非挠、R1377只排有界关系；full47八CM/4513 whole盘/41–47窗不重跑。O5 R907 artifact404不据摘要重造；O6须导子无关q<p²/4、εq−1且aq非零。K₂/K₈、3511/1093、p1019与全部未定零支永久保；已撤JKP/Zhang错误立方CM排支不恢复。
 
-R1457已推3a31c003；R1458随本提交，各前篇commit见log。root续R1447真实Frob双标量；O1续短T实际范数与同源Ward；O2续同Z范数权全挠平移；global续低首p矩同原Ω完整收缩。O0–O6全OPEN，继续不等阶段回复。
+R1458已推cf161711；R1460随本提交，各前篇commit见log。root续R1447真实Frob双标量；O1续短T范数/真实Ward；O2续Norm二次权全平移和相同Z；global续低首p矩同原Ω完整收缩。O0–O6全OPEN，继续不等阶段回复。
