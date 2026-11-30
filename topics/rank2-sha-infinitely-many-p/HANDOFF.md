@@ -7,7 +7,7 @@
 固定E/Q、rank≥2，对无穷不同p证明通常全Sha[p∞]有限；固定有限族可鸽巢。条件桥、有限p、变曲线不算完成。每条完整结论独立提交立即推；根独占refs/H/open/log/index；非FF立即真实pull --rebase核规则再推，禁force。两库发表前且至少每小时pull；四README有变只读差异、读点记H。根8仅执行端真故障时许可API小文本备份，API不计pull；根12不加批准门；根16新代理gpt-6.2-astra/ultra、fork:none。令牌仅CLI临时进程，禁落文件。
 数学执行只准公开Actions≤4CPU/16GB/6h、全账户≤20未完jobs，launch前扫全账户；根15不提交可重算输出。H<10000B、MD<100KB、topic<200MB。QUEUE保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-[此前9897B完整H逐字归档](HANDOFF-before-one-sided-multi-conductor-20261130.md)，其中保留rankin-original/high-toric/complete-horizontal/miller及所有更早逐字链。同步[open](open.md)、[results](results.md)、[续三索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-3.md)；续二不删除，旧log逐字保于[上一卷](log-before-full-companion-cw-20261130.md)。
+[此前9629B完整H逐字归档](HANDOFF-before-two-edge-signed-reader-20261130.md)，其中保留one-sided/rankin-original/high-toric/complete-horizontal/miller及所有更早逐字链。同步[open](open.md)、[results](results.md)、[续三索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-3.md)；续二不删除，旧log逐字保于[上一卷](log-before-full-companion-cw-20261130.md)。
 
 最近成功实际pull --rebase：
 - 公开2026-11-30 07:01:12 UTC，main d637b87fd661081dc78e33ff925a9f869e068eae。
@@ -15,17 +15,17 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 06:57执行端短暂恢复，旧worktree/scratch已丢失；根重新两库partial clone blob:none/单main/depth1024/cone+sparse-index，checkout后实际pull --rebase成功。07:01:12是两条成功回执的接收UTC；四README原生blob均未变。新目录/dev/shm/rank2-public-worktree-20261130-0657、rank2-private-worktree-20261130-0657；未建旧workspace链接，旧脚本不可假定仍在。随后执行端再次断连，07:01:50真实两pull均报No usable execution environment；仅依根8暂API小文本备份，不计pull，恢复即两库实际补拉并核README。后续pull不截短浅历史；令牌不落文件。
 
-API读取（非pull）：公开 08163b405573c9eb0e62edb59558766b9f2cae39；私库 c342debf3dcc5b3d2fc4387f639dba3a238f64cd；2026-11-30 11:52:13 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 11:52:12 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 c2eda383d64ccc4a5901106b4c6d4a9c8c8d2bae；私库 068d790597db35d1e0b7a59bdf78f6e98609b95b；2026-11-30 11:53:49 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 11:53:47 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## E137：原完整周期、rank2高格与实际首项
 
 固定E:y²=x³−137²x、rank≥2已付，原p≡11 mod56。[原CW](results/R1082-original-cw-heegner-index-square.md)同物理位v(Cnorm)=2vλt≥2，bad⇒vλt≥2；原首槽为overline(t/p)κ(y₀)。**仍须∞p原vλt=1，正Sel未知余秩未丢。** 原genus/完整J_m维8/一次p交、Miller全支撑/conductor4/H₄、同Artin母及同g′完整CM包全部在前H链，禁重复或用随ℓ函数冒固定数。
-[−2/I真class-one](results/R1082-two-class-one-actual-split-nonsplit-packets.md)固定同πgχ8/Hamilton轴，p处D/T β单位、2/137真标保全；E274只是rank0参考。[整old/new projector](results/R1082-integral-old-new-projector-first-carry.md)付eτ+e1整rankp、C=(K−1)/p及完整深整R(Tℓ)；[finite-log](results/R1082-actual-cuspidal-first-carry-finite-logarithm.md)付实际C(g)=ℒ₁(Na/(Na+Nb))、全split平均及端点。[低/高modp²](results/R1082-low-high-complete-period-mod-p-squared.md)付真dual格/全标同投影、Kτ≡3−2KX及完整周期比；指定高线θ(ψ₁^(p+2))χ−p，2类型已恢复。
-[真实toric方向](results/R1082-actual-high-toric-directions-and-phases.md)付Φ_L(E_D)=2(p+1)Φ_L(X^pY)、Φ_I(E_i)=Φ_I((X+iY)^(p+1))/i、137middle shell及全2相位。[Rankin](results/R1082-complete-rankin-reader-and-quadratic-correction.md)付两∞Eis/2、137Euler/Γ及右原投影单位；J-real与实际Weyl保证同物理p位左投影valuation=2v(P_L^H/P_I^H)，不把Frob当复共轭。全[B,H]/p²非零，**原f投影val2未付**，Eis均值项保留。[Gaussian两阶/全角](results/R1082-fixed-gaussian-orders-and-complete-angle-correction.md)真M=64·137²、t=8·137²，原全格变为Gaussian conductors548/274；B/p=eG_L^p含constant，B₂整。原同L标C_j奇j0、C_(m−j)=−C_j，完整2^m iΦXpY=2C₀+Σ_even a_jC_j，端点/内角除p后全保留。
+[−2/I真class-one](results/R1082-two-class-one-actual-split-nonsplit-packets.md)、[整old/new格](results/R1082-integral-old-new-projector-first-carry.md)、[finite-log](results/R1082-actual-cuspidal-first-carry-finite-logarithm.md)、[低/高modp²](results/R1082-low-high-complete-period-mod-p-squared.md)付原全部2/137及D/T测试，C(g)=ℒ₁(Na/(Na+Nb))，完整Kτ≡3−2KX与周期比。E274只为rank0参考，指定高线θψ₁^(p+2)χ−p。
+[Rankin及同物理位](results/R1082-complete-rankin-reader-and-quadratic-correction.md)与[真相位](results/R1082-actual-high-toric-directions-and-phases.md)付Φ_L(E_D)=2(p+1)Φ_L(X^pY)、Φ_I(E_i)=Φ_I((X+iY)^(p+1))/i、全部∞/2/137因子、右原投影单位；J-real/真实Weyl给左原投影valuation=2v(P_L^H/P_I^H)。**全[B,H]/p²非零尚不给原f投影val2**，Eis均值项保留。[Gaussian548/274及全角](results/R1082-fixed-gaussian-orders-and-complete-angle-correction.md)保真M=64·137²、B/p=eG_L^p含constant及B₂整；同L标2^m iΦXpY=2C₀+Σ_even a_jC_j，端点/内角除p后全保留。
 
 [全d carry](results/R1082-uniform-complete-periods-and-ternary-carry.md)原ray全部平方自由d、unaveraged B(d)无h_L限制，真β/类质量精确消，bad⇒p²|B(d)。P_b=Q^hℒ₁(1/2)+ΣQ^(h−k)(x,b)^(2k)/(2k)，ΔP_b=Q^(h−1)、零锥非零值−1。[Legendre整块](results/R1082-legendre-harmonic-lift-and-full-integral-block.md)付(Z_b−Q^h)/p=P_b、锥限制唯一elementary divisor p；H̄=St⊕(1→E→W)，原整块rank2。St是权2 Iwahori旧线；任意有限p-Schwartz的全old theta因L(E137)=0，故整个rank2格Θ⊂p。[真高T_p](results/R1082-actual-research-prime-harmonic-hecke-lattice.md)付Tr=0、Ts=r、TR/p=s+c r、detT≡−p modp²；O[T]ramified quadratic DVR、格rank1其上，两根slope1/2。[全整p过滤](results/R1082-integral-p-filter-and-three-primitive-shells.md)非原全格T³=T modp，D=T²(1−T²)²/p保r杀补谱到p²；实际primitive/stab/tame给norm p⁴d,p⁸d,p¹²d三壳(1,−2,1)全Fermat和，分别保φ(p⁻²·),φ(p⁻⁴·),φ(p⁻⁶·)。
-新e470两长壳在(d/p)=1时各自全消、剩P¹(Z/p²)读者及St切向待根发表；reference必须全固定tame协变平均且独立原x。geometry追同完整signed树分布/CM toric比较，不能裸用d(Hasse f)或单SS点非零。
+[真两旗读者](results/R1082-two-edge-reader-and-actual-steinberg-tangent.md)在(d/p)=1时两长壳分别全消，原首项只读P¹(Z/p²)的完整Fermat和；同固定ν_z参考平均独立原x/d且tame协变。准确resultant D(x)及μ_a=[X^(p−2)Y]H_w共同补偿frame变化；真St高线θψ₁^pχ−p唯一。geometry同完整signed树分布/真实torus分解已冻待根审，不能裸用d(Hasse f)或单SS点非零。
 
 ## E389：完整混合源、群环迹与新多素数
 

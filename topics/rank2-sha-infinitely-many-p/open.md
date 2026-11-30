@@ -114,3 +114,8 @@ O7/E17原高阶共同整除、E63真完整Robert两变量读数、R295原S的J�
 ### R1084：共同非零 Selmer 局部行与通常余秩四的预算（2026-11-30）
 
 完整 Selmer 仿射翻译空间确为 V^dimY，固定实际所有 modular 精度、cyclotomic 和 solvable CM 标签后仍满。因此所有 planned q 的 rational 有限局部读数可指定为同一任意 λ:Y→Fp，特别可共同检测固定非零 Mordell–Weil 类。DD 对全部 p 的奇偶性给 bad usual Sha 时余秩≥4；kerλ≥3，使任意多 q 的全混合 p可除定理和两完整 Pic 读数继续成立。全部 planned q 合计只花一个严格条件，未把它们当作独立维数。 [完整证明](results/R1084-common-nonzero-selmer-row-and-parity-budget.md)。
+
+
+### R1082：真正两旗读者、完整 resultant 与 St 切向（2026-11-30）
+
+在原允许的 (d/p)=1 家族中，三壳的两长壳分别因完整后缀和及原 old 周期为零消去；首项严格化为 P¹(Z/p²) 上的全两旗 Fermat 和。ν_z 为固定 tame 协变、独立原 x/d 的 norm-one 参考平均。全式同时含 Teich resultant D(x) 与 μ_a∂logR，μ_a 精确等真 St 多项式的 [X^(p−2)Y] 系数；其唯一高权提升为 θψ₁^pχ−p。没有把逐 x 的参照或单点导数当作原完整周期。 [完整证明](results/R1082-two-edge-reader-and-actual-steinberg-tangent.md)。
