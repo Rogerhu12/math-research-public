@@ -1,126 +1,92 @@
-name: Held10 transport the complete accepted shoulder and nonlinear cap into the frozen physical chart
+name: Held10 nonlinear 49-state seven-cycle M2 annulus with physical template tangent
 on:
-  workflow_dispatch:
   push:
-    branches: [main]
-    paths: [.github/workflows/held10-605683e0-q20-new-metric.yml]
+    paths:
+      - .github/workflows/held10-605683e0-q20-new-metric.yml
+  workflow_dispatch:
+concurrency:
+  group: held10-fixed-twofold-nonlinear-annulus
+  cancel-in-progress: false
 permissions:
   contents: read
   actions: read
-concurrency:
-  group: held10-q20-r295-q151-disk-transport
-  cancel-in-progress: false
 jobs:
-  full-source:
+  nonlinear-tail:
     runs-on: ubuntu-24.04
-    timeout-minutes: 320
+    timeout-minutes: 350
     env:
       TOPIC: topics/visible-flex-held-10pct
-      RULES_READ: f2eede0572291ce5628a01cce8fc9bd54bb685a3
+      RULES_READ: 9c6a066277d3a462ad4de05fa2832304f4cad1ec
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
-      MALLOC_ARENA_MAX: '1'
-      PYTHONUNBUFFERED: '1'
-      PYTHONDONTWRITEBYTECODE: '1'
     steps:
       - uses: actions/checkout@v4
         with:
-          filter: blob:none
-          sparse-checkout: topics/visible-flex-held-10pct
           fetch-depth: 1
+          filter: blob:none
           persist-credentials: false
+          sparse-checkout: topics/visible-flex-held-10pct
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Restore numerical dependencies and published source revisions
-        run: |
-          python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
-          npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/cone-sdk" @actions/artifact@2.3.2
-          python - <<'PY'
-          import json, os, subprocess
-          from pathlib import Path
-          scripts=Path(os.environ['TOPIC'])/'scripts'
-          manifests=[scripts/'prefix_recovery_manifest.json',scripts/'smallcut_manifest_patch.json',
-                     scripts/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json']
-          revs={r['revision'] for m in manifests for r in json.loads(m.read_text())['files']}
-          for rev in sorted(revs | {os.environ['RULES_READ']}):
-              subprocess.run(['git','fetch','--depth=1','--filter=blob:none','--no-tags','origin',rev],check=True)
-          PY
-          git worktree add --detach --no-checkout "$RUNNER_TEMP/q20-rules" HEAD
-          git -C "$RUNNER_TEMP/q20-rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
-          git -C "$RUNNER_TEMP/q20-rules" checkout --detach HEAD
-          git -C "$RUNNER_TEMP/q20-rules" pull --rebase origin main
-          git -C "$RUNNER_TEMP/q20-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
-          git -C "$RUNNER_TEMP/q20-rules" rev-parse HEAD > "$RUNNER_TEMP/q20-rules-heads.txt"
-      - name: Materialize all original physical and prefix sources from pinned manifests
-        run: |
-          python - <<'PY'
-          import hashlib,json,os,subprocess
-          from pathlib import Path
-          scripts=Path(os.environ['TOPIC'])/'scripts'
-          dest=Path(os.environ['RUNNER_TEMP'])/'turn-native'
-          manifests=[scripts/'prefix_recovery_manifest.json',scripts/'smallcut_manifest_patch.json',
-                     scripts/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json']
-          for fn in manifests:
-              for row in json.loads(fn.read_text())['files']:
-                  p=dest/row['target']
-                  data=p.read_bytes() if p.exists() else subprocess.check_output(['git','show',row['revision']+':'+row['path']])
-                  if len(data)!=row['bytes'] or hashlib.sha256(data).hexdigest()!=row['sha256']:
-                      raise ValueError('Different source for '+row['target'])
-                  if not p.exists():
-                      p.parent.mkdir(parents=True,exist_ok=True)
-                      p.write_bytes(data)
-          PY
-          python -m py_compile "$TOPIC/scripts/geometry_605683e0_cone/soft_turns/"*.py
-          echo "6d838a020a439d130010569986af80a980550bc4781219ede80044fecc94fa9b  $TOPIC/scripts/geometry_605683e0_cone/reach_tenth_tail.json" | sha256sum -c -
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: '15387699461'
-          run-id: 46438971886
+          run-id: '46445785360'
+          artifact-ids: '15391722567'
           github-token: ${{ github.token }}
           merge-multiple: true
-          path: ${{ runner.temp }}/seed
-      - name: Continue through the actual nonlinear regular disk and upload each complete accepted field
+          path: ${{ runner.temp }}/linear
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: '46443437427'
+          artifact-ids: '15389649022,15390703640'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/first-two
+      - name: Read exact earlier native outcomes and source rules
+        run: |
+          python - <<'PY'
+          import json,os,gzip
+          from pathlib import Path
+          for fn in (Path(os.environ['RUNNER_TEMP'])/'first-two').rglob('packet.json.gz'):
+              rec=json.loads(gzip.decompress(fn.read_bytes()));r=rec['response']
+              print("ORIGINAL-TWO",rec['scale'],{k:r.get(k) for k in ('converged','error','norm','residual','minA','minD')})
+              for k in ('diagnostic','solve','nonlinear','branch','trace'):
+                  if isinstance(r.get(k),dict):print(k,{a:b for a,b in r[k].items() if isinstance(b,(str,bool,float,int))})
+          PY
+          git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+          git diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+          npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/q20sdk" @actions/artifact@2.3.2
+      - name: Solve all represented nonlinear radial and angular equations
         uses: actions/github-script@v8
         with:
           script: |
-            const fs=require('node:fs'), path=require('node:path'), {spawn,spawnSync}=require('node:child_process');
-            const temp=process.env.RUNNER_TEMP, work=path.join(temp,'turn-fields'), rules=path.join(temp,'q20-rules');
-            const owner=path.join(process.env.GITHUB_WORKSPACE,process.env.TOPIC,'scripts/resume_605683e0/q20');
-            const recovery=path.join(temp,'turn-native/bundle/topics/visible-flexible-closed-surface');
-            const client=new (require(path.join(temp,'cone-sdk/node_modules/@actions/artifact')).DefaultArtifactClient)();
-            const child=spawn('python',['-u',path.join(owner,'regular_lock_large_amplitude.py'),'--source',recovery,'--out',work,'--seed',path.join(temp,'seed')],{stdio:'inherit'});
-            const outcome=new Promise(resolve=>child.once('exit',(code,signal)=>resolve({code,signal})));
-            const seen=new Set();
-            async function upload() {
-              if(!fs.existsSync(work))return;
-              for(const name of fs.readdirSync(work).sort()){
-                const dir=path.join(work,name);
-                if(!/^design-[0-9]+$|^frozen-[0-9]+$/.test(name)||seen.has(name)||!fs.existsSync(path.join(dir,'accepted-ready')))continue;
-                const files=['summary.json','state.npz','physical.npz','response.json','cap-field.npz'].map(f=>path.join(dir,f));
-                await client.uploadArtifact('regular-r295-q151-'+name+'-'+process.env.GITHUB_RUN_ID+'-'+process.env.GITHUB_RUN_ATTEMPT,files,dir,{retentionDays:14});
-                seen.add(name);
+            const fs=require('node:fs'), cp=require('node:child_process'), path=require('node:path');
+            const tmp=process.env.RUNNER_TEMP,out=path.join(tmp,'annular');
+            const client=new(require(path.join(tmp,'q20sdk/node_modules/@actions/artifact')).DefaultArtifactClient)();
+            const child=cp.spawn('python',['-u',path.join(process.env.TOPIC,'scripts/resume_605683e0/q20/twofold_floquet_annulus.py'),'--seed',path.join(tmp,'linear'),'--out',out],{stdio:'inherit'});
+            const done=new Promise((resolve,reject)=>{child.once('exit',resolve);child.once('error',reject)});
+            const sent=new Set();let rules=Date.now();
+            async function save(){
+              if(!fs.existsSync(out))return;
+              for(const d of fs.readdirSync(out).filter(k=>k.startsWith('trial-')).sort()){
+                const p=path.join(out,d);
+                if(sent.has(d)||!fs.existsSync(path.join(p,'ready')))continue;
+                await client.uploadArtifact('twofold-annulus-'+d+'-'+context.runId,fs.readdirSync(p).map(f=>path.join(p,f)),p,{retentionDays:14});
+                sent.add(d);
               }
             }
-            let lastCheck=Date.now();
             while(child.exitCode===null&&child.signalCode===null){
-              await upload();
-              if(Date.now()-lastCheck>50*60*1000){
-                for(const args of [['pull','--rebase','origin','main'],['diff','--exit-code',process.env.RULES_READ,'HEAD','--','README.md',process.env.TOPIC+'/README.md']]){
-                  const rc=spawnSync('git',['-C',rules,...args],{stdio:'inherit'}).status;
-                  if(rc!==0){child.kill('SIGTERM');throw Error('Repository rules changed during continuation');}
-                }
-                lastCheck=Date.now();
-              }
-              await Promise.race([outcome,new Promise(r=>setTimeout(r,3000))]);
+              await save();
+              if(Date.now()-rules>50*60*1000){rules=Date.now();for(const a of [['fetch','--no-tags','--depth=1','--filter=blob:none','origin','main'],['diff','--exit-code','HEAD','FETCH_HEAD','--','README.md',process.env.TOPIC+'/README.md']]){
+                if(cp.spawnSync('git',a,{stdio:'inherit'}).status){child.kill();throw Error('Author rules changed');}}}
+              await Promise.race([done,new Promise(r=>setTimeout(r,3000))]);
             }
-            await upload();
-            const result=await outcome;
-            if(result.code!==0)throw Error('Finite two-turn continuation stopped at '+JSON.stringify(result));
-      - if: always()
-        uses: actions/upload-artifact@v4
+            await save();if(await done!==0)throw Error('Whole physical annulus failed');
+      - uses: actions/upload-artifact@v4
+        if: always()
         with:
-          name: r295-complete-frozen-amplitude-${{ github.run_id }}
-          path: ${{ runner.temp }}/turn-fields
+          name: twofold-annulus-chronology-${{ github.run_id }}
+          path: ${{ runner.temp }}/annular/history.json
           retention-days: 14
