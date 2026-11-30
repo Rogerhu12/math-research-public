@@ -309,3 +309,5 @@
 - [R1142](R1142-a-physical-normal-correction-prescribes-the-two-dimensional-residual-and-a-generic-marking-admits-a-strict-whole-maximum-decrease.md) 二维真实物理余量处方与generic前态完整最大值下降。
 
 - [R1145](R1145-two-genuine-off-axis-radial-disks-give-a-full-amplitude-held-conformal-sphere-and-the-exact-cost-of-its-transported-peak.md) 两偏心径盘的全幅共形闭球、真实峰值和单调移丘子类的最优代价。
+
+- [R1146](R1146-the-actual-displaced-endcaps-force-a-Gauss-direction-box-beyond-the-fixed-central-curvature-budget.md) 指定两帽末姿的Gauss方向盒超过固定中央与左翼的曲率面积。
