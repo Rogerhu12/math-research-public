@@ -10,6 +10,8 @@
 
 ## O0：完整一般 p；原规范来源与实际未付门
 
+[R1465](results/R1465-original-torsion-factor-height-gap-and-faithful-Cartan-spectrum.md)同原B_p=Z^p>1的u_v=(A−X(V_v))/(2−X(V_v))均虚单位；一个原ℓ的共轭位逐标签独占，故任意非零整数乘积非根单位。固定7的一个K位Frob及逆元处理给所有非根U∈D高度≥((log7)/2−log2)/8；单挠因子高度有界，真pth关系ℓ¹≥c_dp。子集计数给rank≫p；整数筛子E=∏_(l|m)(1−g^(m/l))、不交支集及2^ω(m)=p^o(1)给≥p^(1−o(1))个忠实Δ角色。f_v同界，不保证指定harmonic角色或全M在Z分裂，不与单位秩臆比。
+
 [R1463](results/R1463-original-harmonic-quadratic-translation-and-two-supersingular-layers.md)把L_b[F_Q]=4Q(b)[Ψ_p/c_p]付到全部Fp二次型。非Norm v²/v^(2p)分Fp基用真整数幂，常数只降K₀，PID和全部素位赋值锁−4[c_p]；全P+V在每个同Z位消失。中心harmonic像或0或真实维2，非零时给p²全分裂，和非零Norm中心独立。外/内W张量的真首层I_−=e−2p、I_+=e−2（2I_−>e）由原B^(p−3)D^(p−3)X及B^(p−1)D^(p−5)X在P减T=(0,1)的差检测，系数均−4e。未认定指定A至少一层非零，也不把两层零代全球像零。
 
 [固定一次收缩](notes/2026-11-30-fixed-mixed-derivative-and-signed-six-point-linear-contraction.md)已在特征零证原混合导数h_j与真六标记一次列s_i的同S₃配对Σh_js_i=0：两三根的中心不变量J_h+J_s=1/6，唯一正交配对必为原等变标号。只封闭这条r1形变差路线，不消SX.6–7平方横坐标条件，也不排τ0/混合a=1。

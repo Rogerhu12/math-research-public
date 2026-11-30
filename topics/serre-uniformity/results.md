@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原单挠因子短关系与忠实Cartan谱（已证明必要下界）**：[R1465](results/R1465-original-torsion-factor-height-gap-and-faithful-Cartan-spectrum.md)同原B_p=Z^p>1的u_v=(A−X(V_v))/(2−X(V_v))均虚单位；一个原ℓ的共轭位逐标签独占，故任意非零整数乘积非根单位。固定7的一个K位Frob及逆元处理给所有非根U∈D高度≥((log7)/2−log2)/8；单挠因子高度有界，真pth关系ℓ¹≥c_dp。子集计数给rank≫p；整数筛子E=∏_(l|m)(1−g^(m/l))、不交支集及2^ω(m)=p^o(1)给≥p^(1−o(1))个忠实Δ角色。f_v同界，不保证指定harmonic角色或全M在Z分裂，不与单位秩臆比。
+
 - **原Dixon全谱Euler与反序第四行（已证明）**：[R1464](results/R1464-original-Dixon-infinity-Euler-spectrum-and-reversed-fourth-row.md)用原Dixon u=θ/A^p、D₀u=−1及A/C→−1支的全主部，付Σh_(j−i)π_i/(3(j−i)+1)=(1+3λ∂λ)q_j。负−2→1与正1→−2系数均零，PP严格交换T；[u,T]=3D₀²及PP(D₀²C²)=−TC锁全谱。反序第四行恰4q′_N(0)，所有1+3l为单位，故同零重数，不能当独立新门。
 
 - **原connected源一次p收缩与纯Ω补偿（已证明）**：[R1459](results/R1459-original-connected-source-first-p-contraction-and-pure-omega-compensation.md)在PF固定Q改元保全raw Jacobian/共轭level后，真实低Teich矩与Honda carry的完整普通源收缩为R_src=(1−A_N)R_old，A_N=Σ₀^⌊(N−1)/2⌋binom(m,l)binom(m,l+1)，A₀0。纯p e_Vm e_N自伴，连同Weil分支的N轨规模e=p²−1为单位，迫实际首p修正Res(S̄_h Ξ̄_N)=γ_N A_N R_old；A₁=A₂=−1/2、A₃=A₄=−11/16。物理γ/常Moore参考/真正Ω未混，未计算未加权Res(B^dh Ξ)、全fixed-P log或whole-MW/I/pI。
