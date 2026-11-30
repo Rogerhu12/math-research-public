@@ -138,45 +138,29 @@ jobs:
           cmd=[sys.executable,"-u",s/"3f95_r262_ascending_tail_continue.py","--manifest",r/"g07fine/manifest.json",
                "--warm",r/"crown-selected/fixed","--report",r/"direct-local/quadratic-receipt.json",
                "--out",r/"released64","--replay-recipe",recipe,"--expect-parent",request["parent"],request["coefficient"],
-               "--release-tail","--price-rows","--material-cone","--steps",request["steps"]]
+               "--release-tail","--price-rows","--steps",0]
           subprocess.run(list(map(str,cmd)),check=True)
           PY
           python - <<'PY'
-          import hashlib,json,os,pathlib
-          import numpy as np
-          r=pathlib.Path(os.environ["RUNNER_TEMP"]);work=r/"released64"
-          p=json.loads((work/"additive-receipt.json").read_bytes())
-          def sha(q): return hashlib.sha256(q.read_bytes()).hexdigest()
-          request=json.loads((r/"ascending-nested-request.json").read_bytes())
-          replayed=p["replayed_steps"]
-          if (replayed<=4 or p["new_steps"]!=len(p["history"])-replayed or p["base"]!=request["base"] or
-              p["history"][replayed-1]["field"]!=request["parent"] or p["history"][replayed-1]["coefficient"]!=request["coefficient"]):
-              raise ValueError("The recorded released physical parent was not restored")
-          prior=p["base"];old=p["base_observations"];outer=None
-          for row in p["history"]:
-              f=work/row["path"]
-              if sha(f)!=row["field"] or row["parent"]!=prior or row["target"]!=p["target"] or row["space"]!=[64,16]:
-                  raise ValueError("Broken field archive chain")
-              with np.load(f,allow_pickle=False) as z:
-                  if (hashlib.sha256(np.ascontiguousarray(z["x"],dtype="<f8").tobytes()).hexdigest()!=row["coefficient"] or
-                      str(z["additive_base_field"])!=p["base"] or str(z["additive_base_coefficient"])!=p["base_coefficient"] or
-                      ("physical_support_end" in z)!=(row["step"]>4) or (row["step"]>4 and str(z["physical_support_end"])!="1")):
-                      raise ValueError("The binary physical position or permitted support differs")
-              pairs=list(zip(row["observations"],old,strict=True))
-              if row["step"]>4:
-                  if len(row["tail_input"])!=4 or len(row["tail_observations"])!=4 or row["support_end"]!="1":
-                      raise ValueError("Missing actual exterior observations")
-                  if outer and any(abs(x["gram"]-y["gram"])>1e-12 for x,y in zip(outer,row["tail_input"],strict=True)):
-                      raise ValueError("Different exterior parent on the next real material grid")
-                  pairs+=list(zip(row["tail_observations"],row["tail_input"],strict=True));outer=row["tail_observations"]
-              if not all(a["gram"]<b["gram"] and a["violation"]==0 for a,b in pairs):
-                  raise ArithmeticError("A physical full or exterior nonlinear objective failed")
-              prior=row["field"];old=row["observations"]
-          with open(os.environ["GITHUB_OUTPUT"],"a") as f:print("accepted="+str(p["new_steps"]),file=f)
-          print(json.dumps(dict(stage="actual_released_parent_and_eight_grid_chain",parent_32=p["base"],parent_64=p["history"][replayed-1]["field"],terminal=prior,accepted=p["new_steps"],new_exterior=outer)),flush=True)
+          import json,os,pathlib,subprocess,sys
+          r=pathlib.Path(os.environ["RUNNER_TEMP"]);s=r/"ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
+          req=json.loads((r/"ascending-nested-request.json").read_bytes())
+          p=json.loads((r/"released64/additive-receipt.json").read_bytes())
+          if (p["replayed_steps"]!=10 or p["new_steps"] or len(p["history"])!=10 or
+              p["history"][-1]["field"]!=req["parent"] or p["history"][-1]["coefficient"]!=req["coefficient"]):
+              raise ValueError("Different actual released 8333 lineage")
+          cmd=[sys.executable,"-u",s/"3f95_r262_ascending_released_curvature_repair.py","--manifest",r/"g07fine/manifest.json",
+               "--warm",r/"crown-selected/fixed","--report",r/"direct-local/quadratic-receipt.json","--replay",r/"released64",
+               "--out",r/"guarded64","--steps",req["steps"]]
+          subprocess.run(list(map(str,cmd)),check=True)
+          p=json.loads((r/"guarded64/guarded-result.json").read_bytes());last=p["history"][-1]
+          if (p["replayed_parent"]!=req["parent"] or p["base"]!=req["base"] or
+              any(q["guard"]["K"]>p["prescribed_curvature_cap"] or q["guard"]["violation"] for q in p["history"])):
+              raise ValueError("Different curvature-repaired parent or angular guard")
+          print(json.dumps(dict(stage="verified_released_dense_curvature_chain",chosen=last["field"],coefficient=last["coefficient"],
+                          further_steps=p["accepted"],guard=last["guard"],base=p["base"],from_archive=p["replayed_parent"])),flush=True)
           PY
       - name: Cover the entire physical child and compare the old and new marked outer latitudes
-        if: steps.released.outputs.accepted != '0'
         shell: bash
         run: |
           set -euo pipefail
@@ -189,9 +173,10 @@ jobs:
           import hashlib,json,os,pathlib,subprocess,sys
           r=pathlib.Path(os.environ["RUNNER_TEMP"])
           s=r/"ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
-          p=r/"released64";data=json.loads((p/"additive-receipt.json").read_bytes())
-          fixed=pathlib.Path(data["base_path"]);old=data["history"][data["replayed_steps"]-1];cur=data["history"][-1]
-          parent=p/old["path"];child=p/cur["path"]
+          p=r/"guarded64";data=json.loads((p/"guarded-result.json").read_bytes())
+          replay=r/"released64";history=json.loads((replay/"additive-receipt.json").read_bytes())["history"]
+          fixed=pathlib.Path(data["base_path"]);old=history[3];cur=data["history"][-1]
+          parent=replay/old["path"];child=p/cur["path"]
           def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
           if (sha(fixed)!=data["base"] or sha(parent)!=old["field"] or sha(child)!=cur["field"] or old["field"]==cur["field"]):
               raise ValueError("Incomplete actual additive physical pair")
@@ -205,3 +190,10 @@ jobs:
           for v in (15/16,121/128,61/64,31/32,63/64,1.):cmd.extend(["--parent-probe-t",v,"--compare-latitude",v])
           subprocess.run(list(map(str,cmd)),check=True)
           PY
+      - name: Independently remeasure the released 8333 terminal two spans for the separate short-arm budget
+        if: always() && steps.released.outcome == 'success'
+        shell: bash
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -u "$S/3f95_r262_ascending_8333_short_arm_tail.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --frame "$RUNNER_TEMP/crown-frame-4096.json" --field "$RUNNER_TEMP/released64/actual-additive64-010.npz" --base "$RUNNER_TEMP/direct-local/space32-16-quadratic-012.npz" --out "$RUNNER_TEMP/8333-two-physical-terminal-spans.json"
