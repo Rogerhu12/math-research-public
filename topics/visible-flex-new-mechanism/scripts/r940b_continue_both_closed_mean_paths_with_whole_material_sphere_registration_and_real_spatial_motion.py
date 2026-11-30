@@ -36,9 +36,9 @@ def main(donor,returned,partial,out):
         q=out/'motion.tmp.npz';np.savez_compressed(q,**arr);q.replace(out/'full-material-motion.npz')
     try:
         previous=json.loads(next(partial.rglob('summary.json')).read_text())
-        if previous['complete'] or previous['parent']!=46525836522 or previous['error']!="TypeError: chain() missing 1 required positional argument: 'dd'" or previous['branches'][0]['full']:
+        if previous['complete'] or previous['parent']!=46525836522 or previous['error']!='ValueError: lost the true physical meridian inverse':
             raise ValueError('wrong original partial material evaluation')
-        st['retained_partial']=dict(run=46527651207,exclusive_scientific_ns=previous['exclusive_scientific_ns'])
+        st['retained_partial']=dict(run=46528749066,exclusive_scientific_ns=previous['exclusive_scientific_ns'],earlier=previous.get('retained_partial'))
         p=next(returned.rglob('mean-curvature-paths.npz'));old=json.loads(p.with_name('summary.json').read_text())
         if not old['complete'] or old['parent']!=46522027566 or old['fixed_metric']!=ID or len(old['branches'])!=2:
             raise ValueError('wrong closed mean-curvature parent or incomplete physical curves')
@@ -65,41 +65,51 @@ def main(donor,returned,partial,out):
             key=('accepted_' if b['new_spatial'] else 'origin_')+str(no);original=f[key];arr['origin_'+str(no)]=original
             zero=np.zeros((len(original),len(axes()),6));br=dict(index=no,parent_array=key,mean_field_spatial=b['new_spatial'],
                    new_spatial=0,new_material_maps=0,proposals=[],full=[]);st['branches'].append(br)
-            baseline=[replay(atlas,aa,pp,original,zero,contacts if j==0 else (),D,9,True) for j,(aa,pp) in
-                      enumerate(zip(sets[:3],points[:3],strict=True))]
+            retained=next((r for r in previous['branches'] if r['index']==no),{})
+            if retained.get('parent_rules'):
+                baseline=retained['parent_rules']
+            else:
+                baseline=[replay(atlas,aa,pp,original,zero,contacts if j==0 else (),D,9,True) for j,(aa,pp) in
+                          enumerate(zip(sets[:3],points[:3],strict=True))]
             br['parent_rules']=[flat(v) for v in baseline];save()
-            pool=[]
-            for i,(amp,trace,trust,pure) in enumerate(((1.,.2,.05,True),(1.,.85,.06,True),(1.,.4,.06,False),
-                          (1.5,.75,.13,False),(2.5,.8,.18,False),(5.,.9,.23,False))):
-                try:
-                    nodes,rates=problem.solve(original,amp,trace,trust,pure)
-                    coarse=replay(atlas,fit,problem.P,nodes,rates,(),D,5,False)
-                    br['proposals'].append(dict(index=i,physical_amplification=amp,trace_weight=trace,trust=trust,pure_material=pure,observed=flat(coarse)))
-                    pool.append((i,nodes,rates,pure,coarse))
-                except (ValueError,ArithmeticError,np.linalg.LinAlgError) as e:br['proposals'].append(dict(index=i,error=str(e)))
-                save()
-            for i,(angle,axis,amplification) in enumerate(((0.,0,1.),(.09,2,1.),(.34,2,1.),(.18,0,1.60)),start=6):
-                pure=amplification==1.;nodes=original*amplification
-                try:
-                    rates,detail=canonical.register(problem,nodes,angle,np.eye(3)[axis],.24)
-                    coarse=replay(atlas,fit,problem.P,nodes,rates,(),D,5,False)
-                    br['proposals'].append(dict(index=i,physical_amplification=amplification,pure_material=pure,
-                        canonical=detail,observed=flat(coarse)))
-                    pool.append((i,nodes,rates,pure,coarse))
-                except (ValueError,ArithmeticError,np.linalg.LinAlgError) as e:br['proposals'].append(dict(index=i,error=str(e)))
+            first=((1.,.2,.05,True),(1.,.85,.06,True),(1.,.4,.06,False),(1.5,.75,.13,False),(2.5,.8,.18,False),(5.,.9,.23,False))
+            second=((0.,0,1.),(.09,2,1.),(.34,2,1.),(.18,0,1.60))
+            def build(i):
+                if i<6:
+                    amp,trace,trust,pure=first[i];nn,rr=problem.solve(original,amp,trace,trust,pure)
+                    return nn,rr,pure,dict(physical_amplification=amp,trace_weight=trace,trust=trust,pure_material=pure)
+                angle,ax,amp=second[i-6];nn=original*amp;pure=amp==1.
+                rr,info=canonical.register(problem,nn,angle,np.eye(3)[ax],.24)
+                return nn,rr,pure,dict(physical_amplification=amp,pure_material=pure,canonical=info)
+            done={x['index']:x for x in retained.get('proposals',[])};pool=[];cache={}
+            for i in range(10):
+                r=done.get(i)
+                if r is None or 'meridian inverse' in r.get('error',''):
+                    try:
+                        nn,rr,pure,info=build(i);cache[i]=(nn,rr,pure)
+                        zz=replay(atlas,fit,problem.P,nn,rr,(),D,5,False)
+                        r=dict(index=i,observed=flat(zz),**info)
+                    except (ValueError,ArithmeticError,np.linalg.LinAlgError) as exp:r=dict(index=i,error=str(exp))
+                else:r=r|dict(retained_from_run=46528749066)
+                br['proposals'].append(r)
+                if 'observed' in r:pool.append((i,r['observed']))
                 save()
             choices=[]
             for ceiling in (.015,.045,.13,.4):
-                allowed=[v for v in pool if v[4]['eta']<=ceiling and v[4]['curvature']<1.04]
-                if allowed:
-                    item=max(allowed,key=lambda v:v[4]['lower']);choices.append(item[0])
-            if pool:choices.insert(0,min(pool,key=lambda v:v[4]['eta'])[0])
+                allowed=[v for v in pool if v[1]['eta']<=ceiling and v[1]['curvature']<1.04]
+                if allowed:choices.append(max(allowed,key=lambda v:v[1]['lower'])[0])
+            if pool:choices.insert(0,min(pool,key=lambda v:v[1]['eta'])[0])
             best=None
-            for i,nodes,rates,pure,_ in pool:
-                if i not in list(dict.fromkeys(choices))[:3]:continue
+            for i in list(dict.fromkeys(choices))[:3]:
+                if i in cache:nodes,rates,pure=cache[i]
+                else:nodes,rates,pure,_=build(i)
+                arr[f'proposal_{no}_{i}_nodes']=nodes;arr[f'proposal_{no}_{i}_rates']=rates;save()
                 values=[];valid=True
                 for j,(aa,pp) in enumerate(zip(sets[:3],points[:3],strict=True)):
-                    s=replay(atlas,aa,pp,nodes,rates,contacts if j==0 else (),D,9,True);values.append(s)
+                    try:s=replay(atlas,aa,pp,nodes,rates,contacts if j==0 else (),D,9,True)
+                    except (ValueError,ArithmeticError,np.linalg.LinAlgError) as exc:
+                        values.append(dict(grid=j,error=type(exc).__name__+': '+str(exc)));valid=False;break
+                    values.append(s)
                     o=baseline[j]
                     valid=valid and s['curvature']<=1. and s['ball']<=3.e-8 and (
                         (s['eta']<o['eta']*.97 and s['lower']>=o['lower']*.98) or

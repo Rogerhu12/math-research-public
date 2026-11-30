@@ -54,15 +54,15 @@ jobs:
           curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15429228058/zip" -o "$p/parent.zip"
           echo '8bb30a4d8648bc4f6b3c55e77b098cb2a00659b71b47de9cc0946710910bd9a9  parent.zip' | (cd "$p" && sha256sum -c -)
           unzip -q "$p/parent.zip" -d "$p"
-      - name: Restore the recorded material identity comparison before the cosine derivative failure
+      - name: Restore completed coarse trials and the three true parent rules before the meridian inverse interruption
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           p="$RUNNER_TEMP/r940b-partial-material-sphere"
           mkdir -p "$p"
-          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15430861287/zip" -o "$p/parent.zip"
-          echo '59bcc1b7f3d6fcac6822a3cc41902d5968eac36d3b757c9a99bb5d9dc4698220  parent.zip' | (cd "$p" && sha256sum -c -)
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15430784108/zip" -o "$p/parent.zip"
+          echo 'eb0cbc96e3c674ef7a129a1f4dba20b0a75e4348ce5787ff16a7bbeb61f9fc4f  parent.zip' | (cd "$p" && sha256sum -c -)
           unzip -q "$p/parent.zip" -d "$p"
       - name: Apply the complete material sphere maps and physically evaluate the distinct spatial continuations
         timeout-minutes: 108

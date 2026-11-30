@@ -80,12 +80,16 @@ def pull(y,u,v):
 class Actual:
     def __init__(self,w,space,donor):
         self.w=w;self.space=space;self.donor=donor
-        self.bands=[]
+        self.bands=[];self.inverse_grids={}
         for n,a,b in (('lower-flat',0.,.32),('lower',1.,0.),('tube',L,0.),('upper',0.,1.),('upper-flat',1.16,1.13),('upper-disk',1.13,0.)):
             u=coordinate(n,np.array([a,b]))[0]
             if u[1]<=u[0]:raise ValueError('the true reference meridian is not increasing')
             if self.bands and abs(self.bands[-1][4]-u[0])>2.e-8:raise ValueError('disconnected reference sphere coordinate')
             self.bands.append((n,a,b,u[0],u[1]))
+            if n in ('lower','upper'):
+                nodes=np.linspace(a,b,2049);values=coordinate(n,nodes)[0]
+                if np.min(np.diff(values))<=0:raise ArithmeticError(f'nonmonotone true reference cap {n}')
+                self.inverse_grids[n]=(values,nodes)
         self.bounds=np.array([r[4] for r in self.bands])
     def read(self,name,t,p,q):
         y=reference(self.w,name,t,p)
@@ -115,14 +119,24 @@ class Actual:
                 if not len(ii):continue
                 th=theta[ii];goal=th[:,0];t=a+(b-a)*(goal-u0)/(u1-u0)
                 if name in ('lower','upper'):
-                    lo=np.full_like(goal,min(a,b));hi=np.full_like(goal,max(a,b))
-                    for _ in range(48):
-                        val,rate,_=coordinate(name,t);d=val-goal
-                        if np.max(abs(d))<2e-14:break
-                        above=d*rate>0;hi=np.where(above,t,hi);lo=np.where(above,lo,t)
-                        new=t-d/rate;t=np.where((new>=lo)&(new<=hi),new,(lo+hi)/2)
+                    mesh,nodes=self.inverse_grids[name];m0=np.clip(np.searchsorted(mesh,goal),1,len(mesh)-1)
+                    left=nodes[m0-1];right=nodes[m0]
+                    t=left+(right-left)*np.clip((goal-mesh[m0-1])/(mesh[m0]-mesh[m0-1]),0,1)
+                    for _ in range(4):
+                        val,rate,_=coordinate(name,t)
+                        t=np.clip(t-(val-goal)/rate,np.minimum(left,right),np.maximum(left,right))
+                    error=abs(coordinate(name,t)[0]-goal)
+                    bad=np.flatnonzero(error>2.e-13)
+                    if bad.size:
+                        lo=left[bad].copy();hi=right[bad].copy()
+                        for _ in range(48):
+                            mid=(lo+hi)/2;v=coordinate(name,mid)[0]
+                            lo=np.where(v<=goal[bad],mid,lo);hi=np.where(v>goal[bad],mid,hi)
+                        t[bad]=(lo+hi)/2
                 val,rate,acc=coordinate(name,t)
-                if np.max(abs(val-goal))>1e-10 or np.min(abs(rate))<1.e-7:raise ValueError('lost the true physical meridian inverse')
+                residual=abs(val-goal);bad=np.flatnonzero((residual>1e-10)|(~np.isfinite(rate))|(rate==0))
+                if bad.size:
+                    k0=int(bad[0]);raise ValueError(f'true meridian inverse {name} angle={goal[k0]:.17g} t={t[k0]:.17g} residual={residual[k0]:.6g} dtheta_dt={rate[k0]:.6g}')
                 u=th/rate[:,None];u[:,0]=t
                 for a0,b0,k0 in ((1,1,3),(1,2,4),(2,2,5)):u[:,k0]-=acc*th[:,a0]*th[:,b0]/rate**3
                 v=phi[ii];Z[ids[ii]]=pull(self.read(name,t,v[:,0],q),u,v)

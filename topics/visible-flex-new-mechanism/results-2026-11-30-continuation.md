@@ -683,3 +683,5 @@ H33五源直接接真实65/独立大幅4：统一W的全g、真初D与双O3材�
 
 - [强弯的有限位置修正与曲率面积障碍](results/R938-a-curvature-area-obstruction-to-bounded-corrections-of-the-strongly-turned-sphere.md)：两高帽Morse计数迫负K质量，排指定精确小修类。
 - [释放整中央圈的全环境剪切与独立像径界](results/R938-an-ambient-shear-releasing-the-central-circle-with-a-separate-image-diameter-bound.md)：初g/四幅点保留，空间输入实际越过.180类，完整g/reach仍须解。
+
+- [B移动材料标签的帽坐标反解中断](notes/2026-11-30-r940b11-unresolved-cap-inverse-at-a-moved-material-label.md)：实际费用/已付状态、原日志不确定性与真函数夹区续算。
