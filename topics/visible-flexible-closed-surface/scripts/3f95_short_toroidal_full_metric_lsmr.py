@@ -29,7 +29,11 @@ class MetricJacobian:
         self.residual=self.strain(v,u)
         x,y,z=np.moveaxis(self.residual,-1,0)
         spectral=np.abs(.5*(x+z))+np.hypot(.5*(x-z),y/np.sqrt(2))
-        self.weights=(.08+.92*(spectral/max(float(spectral.max()),1e-18))**power)/np.sqrt(spectral.size)
+        self.relative_peak=spectral/max(float(spectral.max()),1e-18)
+        self.reweight(power)
+
+    def reweight(self,power):
+        self.weights=(.08+.92*self.relative_peak**power)/np.sqrt(self.relative_peak.size)
 
     @staticmethod
     def dot(a,b):
@@ -182,12 +186,13 @@ def directions(peak,p,shape,fixture=False):
     F=SimpleNamespace(nw=shape[0]+1,cap=1.,L=p.port.length,desc=desc,br=peak.D.base)
     t,u,jac=system(peak,p,shape,128,2,fixture)
     groups=np.asarray([k//3 for _,k in desc]);columns=[];audits=[]
-    configs=[(.02,.001,50)] if fixture else [(.021,.001,85),(.008,.00025,115)]
-    for ell,damp,it in configs:
+    configs=[(.02,.001,50,2)] if fixture else [(.021,.001,85,2),(.008,.00025,115,5)]
+    for ell,damp,it,power in configs:
+        jac.reweight(power)
         H=peak.green.RadialRiesz(F,ell);pre=SobolevCoordinates(H)
         h,info=solve(jac,pre,damp,it,349)
         info["original_tangent_error"],info["original_finite_metric_error"]=original_tangent_check(peak,p,t,u,jac,h)
-        info.update(smoothing=ell,damping=damp,material_shape=[len(t),len(u)],physical_shape=list(shape))
+        info.update(smoothing=ell,damping=damp,peak_power=power,material_shape=[len(t),len(u)],physical_shape=list(shape))
         if not np.all(np.isfinite(h)) or info["linear_weighted"]>info["original_weighted"]*(1+1e-8):
             raise ArithmeticError(("Invalid full-dimensional metric correction",info))
         audits.append(info)
