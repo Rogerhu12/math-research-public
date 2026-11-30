@@ -15,9 +15,9 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32执行恢复、旧scratch再失；两库重新blob:none/单main/depth1024/cone+sparse-index，12:34:04及12:35:05原生pull成功，随后继续发表前补拉。当前/dev/shm/rank2-public-worktree-20261130-1232及/dev/shm/rank2-private-worktree-20261130-1232。执行可用即CLI写入推送，不再用故障期API writer；后续不截浅历史。历史失败与API读点在前H，不冒充pull。
 
-API读取（非pull）：公开 61ec2957656196737ab2badf1cd3222928a61cba；私库 697d15181594345db770c046c19ee5d8c17b37bb；2026-11-30 13:35:54 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 774e5e31f099b925dfed7d83011ea4ce07de2927；私库 0a7a79b7b4ae36d134040fc5b4287caa99d2bd02；2026-11-30 13:41:10 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 13:35:52 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 13:41:04 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
@@ -49,7 +49,9 @@ API读取（非pull）：公开 61ec2957656196737ab2badf1cd3222928a61cba；私�
 
 [同循环塔多数阶全非零](results/R1084-single-cyclic-tower-heegner-nonvanishing-and-faithful-sha.md)每个够深单C_{p^k}中至多δ个primitive阶全和为零：原整多项式低t项深p整除、第t项恰p^δ，Φ乘积常数p^(δ+1)给矛盾。其余各阶的真faithful A_j有O_j-MW rank1、通常全Sha[p∞]=0，由实际MR末层norm/两Witt线及Sel_π=ky兑现。A_j维数/域变，不代主E。
 
-待根登记：真实p-log稿94b03a1ac6851cafc56d5b3ae511f6f3b7671d08；严格norm精确成本稿70b7552daf0c02e3f951c209290aaa908a0de2b2。各稿保输入/局部假设。
+[同物理p-log](results/R1084-single-physical-p-adic-logs-of-full-heegner-sums.md)以真实p-prime relation radicals使每个C两p位全裂；λ=p⁻¹log固定，正真P的d=v_pλP保留。原整多项式第t项精确δ+d，Newton给除至多δ+d阶外真log≤δ+d+t/φ(p^j)。ordinary可由弱逼近选负真P与2,p,389分裂K，λP unit，保负core而得每阶精确t/φ(p^j)，仍t随Sel维不固定。根补M0≥m精度。
+
+严格norm精确成本稿70b7552daf0c02e3f951c209290aaa908a0de2b2待登记，保全部局部/faithful-MW假设。
 
 ## 旧门与执行
 

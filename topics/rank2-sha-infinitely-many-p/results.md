@@ -156,3 +156,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1084：同一循环塔中多数阶的原 Heegner 非零及 faithful 全 Sha 消失（2026-11-30）
 
 每个充分深的单一循环环类商 C_{p^k}，至多 δ 个 primitive 阶的完整原 Heegner 和为零；其余各阶所有共轭角色均非挠。证明以原点格的整多项式和 monic cyclotomic 乘积进行，旧类群及全 Artin 纤维均保留。MR 的真实最后一步局部范数把各层的通常 Sel_π 恰认作指定的一维 core，因此每个非零层的 faithful 因子具有 O-rank 1，通常全 Sha[p∞]=0。这些辅助因子的维数、域和导子可变，未证明原固定 E/Q 的全 Sha 结论。 [完整证明](results/R1084-single-cyclic-tower-heegner-nonvanishing-and-faithful-sha.md)。
+
+### R1084：完整 Heegner 和在同一物理 p 位的对数界（2026-11-30）
+
+实际旧类关系的根条件可同时使单循环商的两个 p 位全裂。对固定真正有理点 P，保留 d=v_p(p⁻¹log P)，原整多项式的精确首项给除至多 δ+d 个阶以外的完整角色对数上界 δ+d+t/φ(p^j)。普通分支可用弱逼近选辅助 K 和实际负点，使两 p 位的归一对数为单位，从而每一阶都精确等于 t/φ(p^j)。根补入 M0≥m，所有整数除法先在同 C_j 内下降；没有对大环类域局部饱和或有理点非 Wieferich 作假设。t 仍取决于 Selmer 维数，主命题未闭。 [完整证明](results/R1084-single-physical-p-adic-logs-of-full-heegner-sums.md)。
