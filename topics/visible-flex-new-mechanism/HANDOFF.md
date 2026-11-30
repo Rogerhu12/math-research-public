@@ -37,11 +37,11 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，$E(3)$�
 
 原.37只是未选择的材料提案；原单体相位律换非轴对称g仍受R892/R923的全相位必要界，不能假称新g已解决。另开真实F_t时间空间场时须明确一次选定g、真F0及新增时间方向。新入口去除旧held/grip/partner接受门，原物理曲率/全序球仍保。
 
-## R940C：固定宽帽/收腰g，真C16
+## R940C：固定宽帽/收腰g，真C19
 
-[C16实返](notes/R940C-two-spatial-coordinate-updates-and-one-spherical-twist-on-the-thirteen-update-surface.md)：run46468127147从13加2真实XYZ和1球扭至16空间0图，4272461999587ns；官档15408196371/SHA36b024e7…。新53033点η.12191381546、D9.890451121、κτ1.050295144，旧宏比.321985990；曲率与同g未过，新δmat未测。旧C10独立分支不与16相加。
+[C19真实完整盘返回](notes/2026-11-30-r940c-three-real-spatial-steps-on-the-complete-free-disk.md)：run46485861287/job142085131693从16加3真实空间至19/0图，1657888395091新ns；官档15411233184/167700B/SHA77060762…。三步分别环境.009、真球向/半径.29、含局部二阶曲率修复；独58637标签η.12027648769963295、RMS.06516978720137281，峰(.5270270270,4.86439294545)。D9.888547867740675、κτ1.0403913912883669、有限球6.328271240363392e−15。曲率仍超；旧未配准比.3224440635仅历史，新δmat未测。后继接这个真实19体，不再从旧16或9重算。
 
-run46485861287直接从真16求 [全自由盘Dirichlet](results/R940C-the-full-free-disk-Dirichlet-problem-for-the-physical-radius-and-spherical-map.md)、真实半径和两角，含 [轴心全盘嵌入](results/R940C-an-axial-center-and-an-embedded-free-disk-at-every-phase.md)、可移极点和实际曲率修复，末149×307；自然返回后接真实父态。数学全局嵌入不授近g/reach，有限能量和通量不冒连续证书。
+已刊[全自由盘Dirichlet](results/R940C-the-full-free-disk-Dirichlet-problem-for-the-physical-radius-and-spherical-map.md)和[轴心全盘](results/R940C-an-axial-center-and-an-embedded-free-disk-at-every-phase.md)，有限能量/通量不授连续同g/reach。下一完整Cartesian场/材料联合方向直接接C19。
 [两材料速度消元](results/R940C-eliminating-the-two-material-velocities-from-a-spatial-step-on-the-marked-disk.md)用实际h的Lie导和原物理曲率行；纯图物理曲率列可零，但新δmat材料列通常非零。后继单一可加密Cartesian场与空间/材料联合步，含δFt−QδF0，两手性/真初相直径及全相位材料标签。
 
 ## R938：同一λ4初g、新早铰链和完整肩
