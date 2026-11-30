@@ -180,7 +180,7 @@ C19真正时变XYZ三件直接恢复19个真空间改形与run46493814983零新�
 
 [固定一个材料Cartesian坐标的全闭路径刚性](results/R938-a-closed-isometric-path-preserving-one-labelled-cartesian-coordinate-is-rigid.md)：精确C²同g路径只剩全刚体；F0嵌入、固定曲率帽与正宏幅时，闭测度/低正则紧致性给定性Gram正隙，不给1e−6值。保持旧y的平面层构造可作几何种，完整求解必须允许y随材料变；不同片不同方向、一般XYZ未排。
 
-[可动见证和局部有界框的两个真实返回](notes/2026-11-30-r938-mobile-quarter-pairs-and-two-bounded-frame-returns.md)：run46512945954原/宽新增170/182工作，全部费用/数组/新独网峰已登记，0全门。后续原λ4须改变实际几何自由度并保真状态，弱g及新完整几何输入不合谱系。
+[原/宽局部框实返](notes/2026-11-30-r938-mobile-quarter-pairs-and-two-bounded-frame-returns.md)新增170/182；弱g另有[三层121实返](notes/2026-11-30-r938-121-real-spatial-updates-of-the-weak-reference-horizontal-layers.md)：真实shear且旧q倍率0，末独η.775969/κτ1.74711/球2.20472，中途t.67 κτ9.182831，0全门，各数组/费用已登记。8件后继接真121官档15425197472，闭凸下环精确角向g和两经线、真正法高释放后15列加旧全XYZ，交替攻实坏中时；两已证完整种的g/reach仍须全体解，不合原λ4谱系。
 
 ## 6. 其他保留的正向子问题与排除范围
 
