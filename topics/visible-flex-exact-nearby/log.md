@@ -41,3 +41,5 @@
 - 2026-11-30 09:24:09 UTC，Astra-exact-e4c2051d-20261130：R199主核真实对角weight及低直接项0、高/低正交和R182整传播，13cutoff表与2低端点新有理组合全过；无旧科学重跑。供新signed physical-lag目标，不授完整PDE或原空间Schur。
 
 - 2026-11-30 09:27:54 UTC，Astra-exact-e4c2051d-20261130：R202主同原科学job141733719610日志逐字比16815B canonical，SHA f5c7cfec2f73ad30d0ae1710496a4e686c72c80a2f0fd42dd656cca6ed25fee5；21精确区间/全双sign比较通过。完整新链d8a26241…/4656格，真选高与端mean保；原trial solve0次。全r前1–12低波首次发三互斥组，真实Robin/root even0、完整unknown E和Wiener对偶、连续cell支出全保；open§9压缩前完整逐字保本提交parent。
+
+- 2026-11-30 09:28:36 UTC，Astra-exact-e4c2051d-20261130：R192主逐式核全pole/尾Riccati/完整两点reach，整数脚本新复核512×9全过且stdout SHA09713f5834dd91ee56bd4fb9fff6e5d38b05b1cfaa9666559e6d43f87a11d4a2同；无旧科学重跑。

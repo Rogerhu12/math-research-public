@@ -261,3 +261,5 @@
 - [R199：真实物理小cutoff的全负scalar接收](results/R199-lower-physical-cutoffs-in-the-negative-scalar-receiver.md)：pre-J支撑≥12/24/40/64的WPL费4.451603/4.083652/4.030121/4.028063；完整weighted Neumann、physical低漏回与独立mean流保留。天然频率不能替代物理支撑。
 
 - [R202：真非线性正支四物理cut系数](results/R202-actual-four-nonlinear-selected-positive-cut-adjoint-observations.md)：原4656格全adjoint/源/δ/mean/∞已收；前四模完整双边A0<5.82411e−10，首模已知接收余项主导，不能授旧cut门；同R195支可消费，剩余body另付。
+
+- [R192：多绕真静参考与全局reach](results/R192-extra-winding-arithmetic-spheres-with-strict-reach.md)：d6/8全512区间与无穷极尾、全两点normal quotient；D<13.81/6.90、reach≥.49/.31，五光程支集独立不等于response独立。
