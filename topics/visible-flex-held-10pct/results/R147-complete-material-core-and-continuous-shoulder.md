@@ -210,3 +210,90 @@ cut SHA-256 cee9aa579838a56b4d1f3e299d67cd1e61b9b653b2c0b16c725824f49368331f；
 d788f1bd6cb415f77b9d42c653de5f7c71da9c4f、
 753bbefab16ddd1a754d787fb132bb9070866411；
 根/题 README 差异均为空。所有可再生数组、证书、完整返回仅保 Actions；仓库保源、参数和身份。
+
+## 7. 同一 λ=.77571875 场的完整闭 C² 球面
+
+本节只消费上文同一个 f105e343… 张量和它的**原联合非线性帽**，不换肩、不换固定 g。帽物理配置仍为 R=.52、W=.30。原 cap-field.npz 的 SHA-256 为
+e0b66a4e2c60ab7fc7b6ce7e08deb10ee609102ba58b6e368f0e925306f7f02a。
+
+[regular_tensor_cap.py](../scripts/resume_605683e0/q20/regular_tensor_cap.py)
+将同一非线性帽写成有限 Cartesian 多项式：
+\[
+ X_j(r,\theta)=\sum_m p_{jm}(r/R)\,T_{jm}(\theta),
+\]
+x,z 分量用 cos，y 用 sin。p 的系数是准确有理数；每个非零幂为 m+2l，故在普通 Cartesian 极点坐标中光滑。保留每个原真实模式，再以
+\(x^{m+2L}(c_0+c_1x^2+c_2x^4)\)
+的三个准确有理系数匹配同一肩末端的全部位置、一阶、二阶径向 jet。原肩末端 A=A′=A″=0，因此没有被遗忘的材料余项。端口由 r_s=−1078416525301911/1125899906842624、r_ss=0 准确换算；逐模式代数恒等式验证三 jet，角向及混合二阶导数随之相同。
+
+此定义含281个 Cartesian 模式标签、最高径次93；高阶零模式不贡献曲面。基文件 SHA-256 为
+b4c185fbc7aa3f3950cc3189bbef28c684a128d458133c4071d7ee80d70448df。
+下片是准确水平反射，上下中心共享 Γ_N、F_s=e_z、F_ss=0。因此产生一个 S² 上的 C² 浸入，包括两个普通 Cartesian 极点。
+
+实际 [run46429711437](https://github.com/Rogerhu12/math-research-public/actions/runs/46429711437)
+对同一完整多项式帽证明
+\[
+ \|g^{-1/2}(X^*I-g)g^{-1/2}\|<.002174290,\qquad
+ |\kappa_i|<1.313405,\qquad X\cdot n>1.0755353.
+\]
+水平图的最小伸长大于 .9896018，故极点也正则。
+证书 SHA-256 为 c2246722489d47945e35107584bea1935348f7dc3b2487b0edeb1f9297291ec4。
+job141885902157/art15382943094，ZIP SHA-256
+f5e982642938a5b4c8098e1ae2230f6b75758b781cc8d76fef6128e754296ec8。
+
+初次把最大水平半径与最大高度分别取界只得1.78754，未当作充分直径。随后
+[regular_tensor_position.py](../scripts/resume_605683e0/q20/regular_tensor_position.py)
+直接包住**同一准确多项式**的
+\(X^2+Y^2+Z^2-2.2985906917614467\)，保留半径和高度相关性；两向 Bernstein/全角余项给上界 .051407679638161195。因此整帽
+\[
+ |X|<1.532970441,
+\]
+小于上文整肩的1.5363854。结果在
+[run46430062533](https://github.com/Rogerhu12/math-research-public/actions/runs/46430062533)，
+job141887127654/art15385240015，
+ZIP SHA-256 1a605c927ce014306ea5828059a750f2f0bef3aac480f622f750f8b976c72925。
+
+合并全部连续盒，整个闭浸入满足正支撑>.4361888、主曲率绝对值<3.1、位置范数<1.5363854。
+[R23](R23-shared-jets-closed-c2-geometry.md) 的正支撑法向层证明给出全局嵌入及所有点对的 reach；因此同一个闭面满足
+\[
+ \boxed{D<3.072771,\quad \operatorname{reach}\ge10/31>.1D,\quad
+ \|g^{-1/2}(F^*I-g)g^{-1/2}\|<.002475701196.}
+\]
+这是完整新闭单态，reach 门已过，等距门明确未过。上/下半片的半空间性质由正支撑径向单层覆盖和占满水平射线的严格凸赤道推出。
+[R111](R111-reflected-column-reach-and-threefold-diameter.md)
+故允许再插全长 .02 的准确直柱而不降低绝对 reach，直径只需增加 .02。此时仍未取得最终 λ=1 的准确圆窗，不据此宣布握持族。
+
+## 8. 当前切曲线的实际指标下界
+
+上述同一准确切曲线在
+\(\theta=2\pi\cdot465/2048\) 处满足严格区间
+\[
+ {|\partial_\theta X(R,\theta)|^2\over R^2}-1
+ \in[.0011909579153981384,.001190957919365854].
+\]
+该值由准确切曲线的 Fourier 多项式区间求得，已含求值舍入。任何保留此材料切曲线的 C¹ 帽必须保留它的角切向量，故其最坏相对指标误差至少 .0011909579153981384。单改帽内部无法让这个场通过10⁻⁶。
+
+进一步，即使任意重新标定这条**相同几何曲线**的材料角，仍不能达标。令
+\(e(\theta)=|\partial_\theta X|^2/R^2-1\)；
+它是最高频48的准确有限 Laurent 多项式。其 Wiener 范数小于 .001411732049。准确卷积取出 e、e²、e³、e⁴ 的常数项，代入
+\[
+ \sqrt{1+e}=1+\tfrac12e-\tfrac18e^2+\tfrac1{16}e^3-\tfrac5{128}e^4+\mathcal R,
+ \quad |\mathcal R|\le {7\over256}{\|e\|_{\rm W}^5\over1-\|e\|_{\rm W}},
+\]
+后者小于1.536×10⁻¹⁶，得到整条切曲线长度
+\[
+ {L_{\rm cut}\over2\pi R}-1
+ \in[-6.091486291762654\,10^{-6},-6.091486291455564\,10^{-6}].
+\]
+若一个重新标定的材料角使相对角指标处处在 [1−ε,1+ε] 内，则周长平均速度至少为 \(\sqrt{1-\epsilon}\)，从而
+\[
+ \epsilon\ge 1-\left({L_{\rm cut}\over2\pi R}\right)^2
+ >1.2182935476\,10^{-5}.
+\]
+常速重标达到这一单曲线极小值，但不能减少该几何周长缺陷。
+
+复现源为
+[regular_cut_arclength.py](../scripts/resume_605683e0/q20/regular_cut_arclength.py)，
+[run46430687126](https://github.com/Rogerhu12/math-research-public/actions/runs/46430687126)，
+job141889333383/art15384558265，
+ZIP SHA-256 711306ee71a841ca09d1c17ac1b6caabbb8bbed55f30f5784e63947530cfebd9。
+此下界只属于该实际切曲线；新的全肩方程/同 g 精化可以改变几何切曲线，不能误称整个题目或固定 g 无解。
