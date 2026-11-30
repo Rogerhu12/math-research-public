@@ -38,6 +38,6 @@ R398原R395 g两真16/64后继U .00355545586/.00314444613，各自新厚度；16
 
 私QUEUE简介非快进高频竞争后继续正常pull --rebase/push，已用独立私循环，公开逐条结论正常Git另推；公开索引操作加本地串行锁，私循环每十轮再做双拉，其余每次私拉仍核三README并逐HEAD落账。中断公仓rebase留下的第9个读规则提交已原样提交后续完29/29，没有删科学提交或读记录。所有根README及课题README变则只读差异并立即遵循。
 
-最新根直接读的双partial/sparse clone+literal pull：**14:32:17 UTC publicf8dde6b5015171d0cbd215b217c4579c23da82fa，private701759305a61e3e0aed8c2204dfbd4a9ffc2c4a8**；两仓pull均正常退出且三README逐blob核不变后才允许单独推送，任一失败即退出。精确私QUEUE仍本会话进行中。下次最迟**15:32 UTC**。完整已读HEAD在[拉取账](notes/2026-11-29-3f95-completed-runs-literal-pulls.md)。
+最新根直接读的双partial/sparse clone+literal pull：**14:42:19 UTC public126cc02aecc8e149c5389ee456f68f688edce2a4，private94c036111c2deb6dcdc2db8de51e543b3fa0f1de**；两仓pull均正常退出且三README逐blob核不变后才允许单独推送，任一失败即退出。精确私QUEUE仍本会话进行中。下次最迟**15:42 UTC**。完整已读HEAD在[拉取账](notes/2026-11-29-3f95-completed-runs-literal-pulls.md)。
 
 规则blob公99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题612306433cb794ac70a51af85982b308e990c43a、私1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每pull查三README，变则只读差异；先pull再推，非快进立刻pull --rebase再推至成功。令牌只瞬时命令。H<10KB、md<100KB、topic<200MB，不写根LOG；§15可再生数组/mesh/完整证/Actions输出不入Git/Release/artifact/cache；只源/真实控制/run/SHA。旧误存回执已7ac1c25c删除。新代理遵§16。继续实际任务。
