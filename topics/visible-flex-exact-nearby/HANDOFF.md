@@ -1,14 +1,14 @@
 # 交接：可见振幅的精确闭等距族
 
-会话Astra-exact-e4c2051d-20261130；更新2026-11-30 09:56 UTC。
+会话Astra-exact-e4c2051d-20261130；更新2026-11-30 09:51 UTC。
 **未达README完成标准；持续实际闭合，不等用户回复，不以阶段报告收尾。**
 [压缩前完整逐字H及递归历史](https://github.com/Rogerhu12/math-research-public/blob/489a19ac5a71e80b59075ab51913ae4629473a20/topics/visible-flex-exact-nearby/HANDOFF.md)保全部旧球、单位、端口、mean、失败/lost/unknown和未付义务；摘要不撤任何条件。
 
 ## 执行、规则、授权
 
-公开已部分克隆，最后本地pull并核两README为4f1fba1170ef9397485e027a4960d0495e3a1c34；06:10 UTC执行环境断连，09:20复试仍无环境。根规8允许小文本GitHub接口，最新远端规则检查489a19ac5a71e80b59075ab51913ae4629473a20，根/topic blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无差异。API不冒充pull；真实CI每30分pull并核规则。恢复先保本地R153旧draft，再pull --rebase核diff/消重复。每次pull且至少每小时核两README，变则只读diff立即遵守；拒推即重取head/重放循环，不force。
+公开已部分克隆，最后本地pull并核两README为4f1fba1170ef9397485e027a4960d0495e3a1c34；06:10 UTC执行环境断连，09:20复试仍无环境。根规8允许小文本GitHub接口，最新远端规则检查469c10dfbc6a3195a64ac2f69fe36f3ac824b530，根/topic blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无差异。API不冒充pull；真实CI每30分pull并核规则。恢复先保本地R153旧draft，再pull --rebase核diff/消重复。每次pull且至少每小时核两README，变则只读diff立即遵守；拒推即重取head/重放循环，不force。
 私库最后本地pull7a07832a48d7e75ace2736e62503a247d5454519；09:20 API核a8d5fc086366f63533dd5b7c566d7ddec64b57f5根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无变，QUEUE仍本会话/2026-11-30进行中，认领55170193ecd37366867d3c54dd0566f38c55d5ff。子代理显式gpt-6.2-astra/ultra，令牌仅临时CLI未落盘。
-旧成功科学目标禁重；只准同字节carrier恢复/只读完整log。只入源/参数/run/SHA，不入可重算数值输出/artifact/release。topic<200000000B/H<10000B/open<30000B/MD<100000B。已普通删旧4份pilot JSON676837B，历史身份见notes/2026-11-30-four-generated-pilot-summaries-history.md；当前余量须继续监控。
+旧成功科学目标禁重；只准同字节carrier恢复/只读完整log。只入源/参数/run/SHA，不入可重算数值输出/artifact/release。topic<200000000B/H<10000B/open<30000B/MD<100000B。已普通删旧4份pilot JSON676837B，历史身份见notes/2026-11-30-four-generated-pilot-summaries-history.md；另普通删旧两weight摘要119066B，完整历史身份见notes/2026-11-30-two-obsolete-positive-weight-summaries-history.md；余量继续监控。
 
 ## 同一对象与最终验收
 
